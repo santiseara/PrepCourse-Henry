@@ -87,6 +87,14 @@ bloque de estilo dan **122-136 Hz**, que es un hombre de verdad.
   autocorrelación simple tampoco sirve, engancha el primer armónico y da ~220 Hz para las dos.
 - Se mide **antes de generar la tanda**, con un control de un renglón, y se verifican **los seis** después.
 
+### 🇫🇷 Mercado Francia: acento francés nativo, siempre (REGLA FIJA, 2026-11-28)
+Santiago: *"siempre que tiremos en un mercado de Francia, quiero que adaptes el acento a un francés nativo. No quiero que suene feo el francés."*
+- **Modelo `gemini-3.1-flash-tts-preview`** con la voz fija del nicho (Orus/Sulafat). Con Orus dio **162 Hz** (hombre) y Gemini lo juzgó **francés de París, nativo, 10/10**, sin errores de liaison ni de números. El 2.5 da más grave (139 Hz) pero suena a IA (7/10).
+- **El bloque de estilo se escribe EN FRANCÉS**: hombre/mujer francés de región parisina, *français de France métropolitaine, accent standard parisien*, con los negativos explícitos (*jamais québécois, belge, suisse, anglais*), *liaisons naturelles, voyelles nasales*, *il parle, il ne lit pas*, cierra con *"Lis uniquement le texte qui suit :"*. Plantilla: `~/Desktop/plans-atelier-fr/anuncios/work/style_fr_final.txt`.
+- ⛔ **No forzar "très grave, le registre le plus bas"**: baja solo 8 Hz y lo vuelve robótico (6/10).
+- **El texto se adapta, no se traduce literal**: euros, solo milímetros, números escritos en letras, siglas que un francés diga igual.
+- **Se verifica cada wav** con `gemini-3.5-flash` preguntando en francés como director de casting: variedad, nativo o IA (puntaje), palabras/liaisons/números mal leídos, volumen y sexo. Menos de 8/10 no se renderiza.
+
 ## La voz en off sale por API, no por el navegador (regla fija, 2026-11-02)
 Santiago pasó su clave de Google AI Studio: *"para que no tengas que usar mi compu y puedas trabajar mucho más rápido"*.
 - **`OUTPUTS/scripts-vsl/tts_gemini.py`** con `GEMINI_API_KEY` (guardada en `~/.config/herrero/gemini.env`, fuera del repo). Modelo **`gemini-2.5-flash-preview-tts`**: los TTS 3.x **leen en voz alta las instrucciones de estilo** cuando se usan por API, así que no sirven.

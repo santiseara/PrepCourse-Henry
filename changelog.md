@@ -3,6 +3,12 @@
 - Relevados los 185 ads de `studio-quadri.impultienda.ar`: 125 videos, 44 duplicados (x2, todos en italiano). Bajados los 12 duplicados top y sus 8 ads en francés a `~/Desktop/studio-quadri-fr/anuncios/material/`, transcriptos y con hoja de contactos.
 - WIKI: [[studio-quadri-fr]] (nueva) y regla fija de **voz francesa nativa** en [[internacionalizacion]].
 
+
+## 2026-11-28 — Plans d'Équipement d'Atelier (Francia)
+- Nuevo `WIKI/plans-atelier-fr.md`: despiece de los 24 ads de shoptools.creativodigital.shop, 5 videos duplicados, su edición y la adaptación a Francia.
+- `WIKI/como-trabajar-con-santiago.md`: regla fija del acento francés nativo (modelo, estilo en francés, verificación).
+- `OUTPUTS/2026-11-28-plans-atelier-fr-guiones.md`: tanda 1, 5 clones + 1 variable, FR + ES.
+
 ## 2026-11-28 (II) — Caminata Japonesa: el ad 1 «La pileta», para corregir
 
 Santiago: *"Primero igual quiero que me hagas uno solo para que yo lo corrija"*.

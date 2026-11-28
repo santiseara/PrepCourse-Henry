@@ -1,3 +1,8 @@
+## 2026-11-28 (III) — Studio Quadri → Francia: análisis de duplicados + regla del francés nativo
+
+- Relevados los 185 ads de `studio-quadri.impultienda.ar`: 125 videos, 44 duplicados (x2, todos en italiano). Bajados los 12 duplicados top y sus 8 ads en francés a `~/Desktop/studio-quadri-fr/anuncios/material/`, transcriptos y con hoja de contactos.
+- WIKI: [[studio-quadri-fr]] (nueva) y regla fija de **voz francesa nativa** en [[internacionalizacion]].
+
 ## 2026-11-28 (II) — Caminata Japonesa: el ad 1 «La pileta», para corregir
 
 Santiago: *"Primero igual quiero que me hagas uno solo para que yo lo corrija"*.

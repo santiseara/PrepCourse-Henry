@@ -330,3 +330,13 @@ incluido— aunque no quede ni un MP4. Script: `OUTPUTS/scripts-vsl/render_en2.p
 - OUTPUTS/2026-11-02-guiones-piedras-ruso-RU1-RU4.md
 - RAW/2026-10-10-wiki-previa/internacionalizacion.md (página de la wiki previa, actualizada el 2026-08-10)
 - Fuentes originales citadas (todavía no están en este cerebro): RAW/contexto-chatgpt.md, RAW/formacion/lecciones/multiidioma.md, RAW/formacion/lecciones/escalar-en-otras-cuentas-publicitarias-testear-varias-cuentas-publicitarias-para-relojear-el-cpm.md, RAW/youtube/_indice.md
+
+## 🇫🇷 Francia: la voz tiene que sonar a francés nativo (regla fija, 2026-11-28)
+Santiago: *"siempre que tiremos en un mercado de Francia, quiero que adaptes el acento a un francés nativo. No quiero que suene feo el francés"*.
+- **Variedad:** francés de Francia metropolitana, acento parisino estándar. Nunca quebequense, belga ni "francés de anglófono".
+- **El guion se escribe en francés real**, con todas las tildes (é, è, à, ç), elisiones (*l'app*, *j'ai*, *c'est*) y la puntuación francesa: Gemini lee lo que ve, y un texto sin acentos o calcado del italiano suena extranjero.
+- **Las indicaciones de estilo van en francés** y con personaje, como se resolvió el acento argentino: *"Un électricien français d'une trentaine d'années, de Paris, qui se filme avec son téléphone sur un chantier. Il ne lit pas : il parle à un collègue. Accent parisien naturel, liaisons naturelles, intonation vivante et détendue."* Nombrar la variedad y el personaje; un adjetivo solo ("nativo") no alcanza.
+- **Registro:** tuteo (*tu*), como los ads de Studio Quadri en francés; nada de *vous* de folleto.
+- **Voz:** la del nicho ([[voces-fijas-sulafat-orus]]); Orus solo en `gemini-2.5-flash-preview-tts`.
+- **Control antes de la tanda:** una línea de prueba, se mide el F0 y se le pide a Gemini (audio) que identifique **el origen del hablante**: si no dice "France / Paris", se reescribe la indicación. Además, escucharla con oído de nativo: liaisons (*les‿outils*), la R uvular y la E muda que no se pronuncia.
+- Fuentes: [Gemini API, speech generation](https://ai.google.dev/gemini-api/docs/speech-generation) (acento y ritmo se controlan con lenguaje natural) · [Gemini 3.1 Flash TTS en Google Cloud](https://cloud.google.com/blog/products/ai-machine-learning/gemini-3-1-flash-tts-on-google-cloud/) (acento regional pidiéndolo en la indicación). Ver [[studio-quadri-fr]].

@@ -1,3 +1,9 @@
+## 2026-11-28 (IV) — Quadro Studio FR: ad 1 «Sin AutoCAD», prueba de blur
+
+- Clon del duplicado #2 de Studio Quadri con sus visuales: letras italianas borradas (inpaint + blur solo sobre la letra) y texto francés encima, mismo tamaño y lugar. Voz Orus (2.5) en francés de Francia, cama original.
+- Nombre real **Quadro Studio** (de la landing); se descartó un render con un nombre de otra oferta. El "simulador de regalo" del original pasa a "guía del simulador gratuito", que es lo que se entrega.
+- Nuevo motor `OUTPUTS/scripts-vsl/render_sq.py` con base limpia reutilizable.
+
 ## 2026-11-28 (III) — Caminata Japonesa: tanda 1 completa (6 videos) con la corrección de Santiago
 
 Santiago: *"quedó muy bien el video… cortá un poco más los silencios… metele un 1.2, 1.3 de velocidad… podés seguir con los otros 5"*.

@@ -128,6 +128,13 @@ La regla general sigue ([[guiones-y-anuncios]]): nada de stock, nada de mockups,
   - **Nunca se corta antes de 0,4 s de una toma**: los primeros cuadros son el morph desde la foto. En la acción del prompt va *"she waits one second before speaking"*, así el habla nunca arranca en el segundo 0.
   - Un intercambio corto de dos personajes al final (pregunta + respuesta de 3 palabras) va **en una sola toma**, no en dos.
 
+- ⛔ **2026-11-28 · "Se va descoordinando cada vez más": el audio se corría por el pegado, no por Veo.** Santiago, sobre la tanda de [[caminata-japonesa]]: *"Porque se ven trabados cuando se llega al final del video? Se va descoordinando cada vez mas"*. Medido en el video 2: el `raw.mp4` tenía **65,06 s de imagen y 65,90 s de audio decodificado**, o sea **0,84 s de desfase acumulado** al final. La causa: `montar.py` corta cada pedazo con `-ss/-to` a AAC y después los pega con `concat -c copy`; **cada pedazo arrastra el relleno del AAC** (~20-40 ms) que el concat sin recodificar no descuenta. Con el corte de silencios al ras del 28/11 cada toma pasó a tener 2-4 pedazos (**40 en un video**) y el error se volvió visible. Arreglo, ya en `montar_cj.py`:
+  - Los bordes de cada pedazo se **redondean al cuadro de la toma** (Veo sale a 24 fps), así imagen y audio miden exactamente lo mismo.
+  - Cada toma se corta con **`trim`/`atrim` en un solo ffmpeg** y se une con el filtro `concat` (nada de `-c copy`).
+  - El `raw.mp4` se arma con el **filtro `concat` decodificando** todas las partes.
+  - **Control obligatorio antes de entregar:** duración del video contra largo del audio decodificado del `raw.mp4` (`ffmpeg -i raw.mp4 -vn -ac 1 -ar 48000 -f s16le - | wc -c` / 96000). Tiene que dar menos de 0,05 s de diferencia. Después del arreglo: 64,62 contra 64,62.
+  - ⚠️ El video 1 (la pileta) también lo tenía, más leve (menos pedazos), y es lo que Santiago vio como "se traban al final".
+
 ## Preguntas abiertas
 
 - ✅ **Resuelto el 11/11: sale de Veo 3.1 Fast por [[apimart]]** (mirá la Regla 0). Se probó `wan2.7-r2v` con voz de Gemini TTS como `reference_voice` y se descartó el mismo día: audio plano y visual que se nota. HeyGen queda para doblaje.

@@ -47,7 +47,6 @@
 - 🐞 **ApiMart devolvió "FALLO" en 4 retratos que sí había hecho (y cobrado)**: lo que falló fue la descarga del CDN. Se recuperan con `GET /v1/tasks/<id>` → `data.result.images[0].url[0]` y `curl --retry 3`. No se regeneran.
 - 🐞 **Continuidad: en W1 ella suelta el vestido al piso y en V5 lo vuelve a tener.** Se sacó la toma del medio (W2) y la frase quedó "Dame 28 días → ¿Apostamos?". Se ve en la hoja de 6 cuadros por toma, no en la del render.
 - 🐞 **El aligner marcó el arranque de "Caminata" 0,5 s tarde** (S2) y el corte al ras se comió "Cami". El `qc.py` lo cazó ("ponesa"): con el colchón de 0,08 s, **toda línea que empieza con el nombre del producto se mira en el QC**; se arregla con `ajustes.json`.
-- ⛔ **Sin carpeta de Drive para esta oferta (28/11).** Santiago, mientras la creaba: *"No le hagas una carpeta de drive"*. Los 6 videos quedan en `~/Desktop/caminata-japonesa/anuncios/` (másters) y comprimidos a 8,8 MB en el scratchpad de la sesión. Quedó creada y vacía `Ebook Dami / Ebook Caminata Japonesa (AR)` antes de que lo dijera: está para borrar. ⚠️ Choca con la regla de "toda tanda va al Drive" ([[como-trabajar-con-santiago]]): falta saber si es solo para esta oferta o para todas.
 - **Costo de la tanda: ~US$ 34 en total** (ad 1 ~10,40 + videos 2-6 ~23,70). Saldo de Juan: **US$ 15,91**.
 
 ## Los ads del original (despiece del 28/11)

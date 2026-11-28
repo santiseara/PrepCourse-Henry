@@ -9,8 +9,10 @@ import base64, io, os, re, sys
 from PIL import Image
 
 ORIG, NUEVAS, SALIDA = sys.argv[1:4]
-CHECKOUT = os.environ.get("CHECKOUT", "/checkout")
+CHECKOUT = os.environ.get("CHECKOUT", "https://caminatajaponesa.impultienda.ar/checkout")
 PIXEL = os.environ.get("PIXEL_ID", "")
+PRECIO = os.environ.get("PRECIO", "15990")
+TACHADO = os.environ.get("TACHADO", "49990")
 
 
 def decode(x):
@@ -41,6 +43,7 @@ PARES = [
     ('metaPixelId:"27539384562427720"', 'metaPixelId:"%s"' % PIXEL),
     ('collectUrl:"api/track.php"', 'collectUrl:""'),
     ('checkoutUrl:"https://pago.caminata-oriental.com/"', 'checkoutUrl:"%s"' % CHECKOUT),
+    ('price:8799,anchorPrice:39799,', 'price:%s,anchorPrice:%s,' % (PRECIO, TACHADO)),
     # checkout relativo: new URL necesita base
     ('t=new URL(v.checkoutUrl);', 't=new URL(v.checkoutUrl,location.href);'),
     # regla 14/11: el quiz arranca SIEMPRE en la portada

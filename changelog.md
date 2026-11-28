@@ -1,3 +1,11 @@
+## 2026-11-28 (III) — Caminata Japonesa: tanda 1 completa (6 videos) con la corrección de Santiago
+
+Santiago: *"quedó muy bien el video… cortá un poco más los silencios… metele un 1.2, 1.3 de velocidad… podés seguir con los otros 5"*.
+
+- Reglas nuevas en [[estilo-de-video-ia]]: **VEL 1,25**, colchones de 0,08/0,15 s, y **nunca dos tomas seguidas desde la misma foto** (lo que "se trababa" al final del ad 1).
+- Videos 2-6 (fiesta del ex, avión, graduación, vestido, playa) sobre dos diarios fijos; ad 1 remontado gratis (72 → 56 s).
+- `~/Desktop/caminata-japonesa/anuncios/` + Drive. Guiones en `OUTPUTS/2026-11-28-caminata-japonesa-guiones-2-a-6.md`.
+
 ## 2026-11-28 (III) — Studio Quadri → Francia: análisis de duplicados + regla del francés nativo
 
 - Relevados los 185 ads de `studio-quadri.impultienda.ar`: 125 videos, 44 duplicados (x2, todos en italiano). Bajados los 12 duplicados top y sus 8 ads en francés a `~/Desktop/studio-quadri-fr/anuncios/material/`, transcriptos y con hoja de contactos.

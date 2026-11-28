@@ -36,7 +36,17 @@
 - ✅ Quiz: `~/Desktop/caminata-japonesa/landing/caminata-japonesa-quiz.txt` (+ `PRUEBA.html`) y `OUTPUTS/2026-11-28-quiz-caminata-japonesa.html`.
 - ⏳ Checkout y precio: los pasa Santiago. **Hoy queda el precio de ellos ($8.799).**
 - ✅ **Ad 1 «La pileta» (28/11), esperando la corrección de Santiago:** `~/Desktop/caminata-japonesa/anuncios/28-11 - 1 La pileta.mp4` (72 s de habla + 60 s de contador = 2:12, 1080x1920). Guion: `OUTPUTS/2026-11-28-caminata-japonesa-guion-1-la-pileta.md`. Proyecto: `~/Desktop/caminata-japonesa/work/v1/`.
-- ⏳ Los otros 5 de la tanda, **recién después de su corrección**.
+- ✅ **Corrección de Santiago al ad 1 (28/11):** *"quedó muy bien… cortá un poco más los silencios… metele un 1.2, 1.3 de velocidad… podés seguir con los otros 5"*. Más el aviso: *"al final medio como que se traban un poco los videos"*. Las tres van como regla en [[estilo-de-video-ia]] (registro del 28/11). El ad 1 se volvió a montar gratis con lo nuevo: **de 72 a 56 s** de historia, guion contra audio 1,000, cero silencios de más de 0,25 s.
+- ✅ **Tanda 1 completa, 6 videos (28/11)** en `~/Desktop/caminata-japonesa/anuncios/28-11 - N <título>.mp4`: 1 La pileta · 2 La fiesta del ex · 3 El avión · 4 La graduación · 5 El vestido · 6 La playa. **49 a 57 s de historia + 60 s de contador.** Guiones: `OUTPUTS/2026-11-28-caminata-japonesa-guiones-2-a-6.md`. Proyecto: `~/Desktop/caminata-japonesa/work/tanda1/`.
+
+### Cómo se armó la tanda (lo que conviene repetir)
+- **El diario es un cuerpo fijo y la escena rota**, igual que ellos: dos diarios (A = Marta 54, reusado del ad 1; B = Rosa 61, nuevo con el texto de su segundo diario) y cinco escenas nuevas. Así un video nuevo cuesta **4-6 tomas** y no 16. Diario A en los videos 1, 2, 4 y 6; B en el 3 y el 5.
+- **Un segundo encuadre por escena** (letras T, Y, W) para la toma que vuelve a la foto: se lee como corte de cámara y no como salto para atrás.
+- `cj2/armar.py <n> <título> <ids…>` arma cada video desde el banco de tomas (guion filtrado + links a los clips + su `bordes.json`), monta y pega el contador.
+- 🐞 **ApiMart devolvió "FALLO" en 4 retratos que sí había hecho (y cobrado)**: lo que falló fue la descarga del CDN. Se recuperan con `GET /v1/tasks/<id>` → `data.result.images[0].url[0]` y `curl --retry 3`. No se regeneran.
+- 🐞 **Continuidad: en W1 ella suelta el vestido al piso y en V5 lo vuelve a tener.** Se sacó la toma del medio (W2) y la frase quedó "Dame 28 días → ¿Apostamos?". Se ve en la hoja de 6 cuadros por toma, no en la del render.
+- 🐞 **El aligner marcó el arranque de "Caminata" 0,5 s tarde** (S2) y el corte al ras se comió "Cami". El `qc.py` lo cazó ("ponesa"): con el colchón de 0,08 s, **toda línea que empieza con el nombre del producto se mira en el QC**; se arregla con `ajustes.json`.
+- **Costo de la tanda: ~US$ 34 en total** (ad 1 ~10,40 + videos 2-6 ~23,70). Saldo de Juan: **US$ 15,91**.
 
 ## Los ads del original (despiece del 28/11)
 - **53 ads activos levantados, 43 con video, todos creativos distintos** (ninguno duplicado), casi todos de **80 a 250 s**. Se bajó y transcribió una muestra de 10 (los de más impresiones).

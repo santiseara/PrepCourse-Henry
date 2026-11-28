@@ -6,6 +6,12 @@ Santiago: *"quedó muy bien el video… cortá un poco más los silencios… met
 - Videos 2-6 (fiesta del ex, avión, graduación, vestido, playa) sobre dos diarios fijos; ad 1 remontado gratis (72 → 56 s).
 - `~/Desktop/caminata-japonesa/anuncios/` + Drive. Guiones en `OUTPUTS/2026-11-28-caminata-japonesa-guiones-2-a-6.md`.
 
+
+## 2026-11-28 — Plans d'Atelier FR: tanda 1 renderizada
+- Los 6 videos en `~/Desktop/plans-atelier-fr/anuncios/` (5 clones de los duplicados + la variable de la prensa 20 t).
+- Scripts nuevos: `fr_paginas_atelier.py`, `escenas_atelier.py`, `edit_atelier.py`, `gen_atelier_plans.py`, `recorte_objeto.swift`.
+- `WIKI/plans-atelier-fr.md`: cómo se hizo, el juez de acento por pares y los bugs.
+
 ## 2026-11-28 (III) — Studio Quadri → Francia: análisis de duplicados + regla del francés nativo
 
 - Relevados los 185 ads de `studio-quadri.impultienda.ar`: 125 videos, 44 duplicados (x2, todos en italiano). Bajados los 12 duplicados top y sus 8 ads en francés a `~/Desktop/studio-quadri-fr/anuncios/material/`, transcriptos y con hoja de contactos.

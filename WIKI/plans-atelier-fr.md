@@ -29,8 +29,19 @@ El resto (lijadora 2x72, mesa 4x8, "Stop buying shop tools", "Your welder can bu
 - Euros en lugar de dólares, **solo milímetros**, números escritos en letras para la voz, "vous".
 - Voz: ver la regla del acento francés en [[como-trabajar-con-santiago]].
 
+## Lo que hicimos (tanda 1, 2026-11-28)
+- **6 videos** en `~/Desktop/plans-atelier-fr/anuncios/28-11 - 1..6.mp4` (29,5 · 32,3 · 28,8 · 15,7 · 14,7 · 32,3 s). Santiago los sube al Drive.
+- **Voces:** Orus con `gemini-3.1-flash-tts-preview`, 162-176 Hz. Tres salieron con el estilo de personaje en francés (*Julien, soudeur à Montreuil, se filme pour un pote*), que da voz más grave (162 Hz) sin perder naturalidad. La V4 salió de AI Studio en Chrome porque se acabó la cuota del 3.1 por API.
+- ⛔ **El juez de acento de Gemini es ruidoso**: la misma muestra sacó 10, 6 y 8. Lo confiable es **comparar de a pares** (y repetir con el orden invertido, porque premia al audio A). Así quedó claro: el 2.5 es robótico (3/10 siempre) y el 3.8 apurado (5 vs 9).
+- **Mockup en francés:** su PNG editado en el ChatGPT de Santiago (`imagenes/mockup-plans-atelier-fr.png`) y recortado con Vision (`scripts-vsl/recorte_objeto.swift`, `VNGenerateForegroundInstanceMaskRequest`: recorta objetos oscuros sobre negro sin comerse el libro).
+- **Páginas del plano y tomos traducidos por código** (`scripts-vsl/fr_paginas_atelier.py`) sobre las imágenes de su landing. ⛔ Didot no trae la raya "—" y usa cifras antiguas: va **Bodoni 72**.
+- **Tablet en mano:** foto de ChatGPT con pantalla verde #00FF00, keyeada por código con las páginas adentro (`scripts-vsl/escenas_atelier.py`), una escena por proyecto (martillo, prensa 24 t, pórtico, prensa 20 t).
+- **Editor:** `scripts-vsl/edit_atelier.py` (copia de `edit_soldador.py`) con **tramos** (un rango de palabras donde todos los cortes salen de una lista fija: la tablet ocupa 8 cortes seguidos), placa final como overlay de pantalla completa y sin SFX. Planes: `gen_atelier_plans.py`.
+- 🐞 Con una placa fija (`fixed`) el cálculo del fin de subtítulos agarraba la píldora y **el video salía sin subtítulos**. Arreglado con `N_OV`.
+- **B-roll:** 1.084 ids de 13 tags → 302 bajados → **92 curados a mano** por hoja de contactos (los tags traen Thor, gimnasio, bowling, juegos) → filtro de ventanas limpias. Los tags útiles: `tirehammer`, `powerhammer`, `forgingpress`, `anvilstand`, `coalforge`, `shoppress`, `beltgrinder`, `weldingprojects`, `weldingtable`.
+
 ## Preguntas abiertas
-- Nombre final del producto en francés y si ya hay landing/producto en francés.
+- Falta landing y producto en francés.
 - Los cortos Black Friday / Cyber Monday vencen el 1/12: después hay que cambiarles la píldora.
 
 ## Relacionado

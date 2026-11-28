@@ -1,6 +1,12 @@
-# Studio Quadri → Francia
+# Quadro Studio (Francia) — clon de Studio Quadri
 
 > Oferta nueva para **Francia**, clonada de **Studio Quadri** (`studio-quadri.impultienda.ar`): una **app web para diseñar tableros eléctricos** (arrastrar componentes al riel DIN; el unifilar y la lista de materiales salen solos; PDF con logo para el cliente). Pago único (~19 € en IT, 17 € en PT, 69 zł en PL). Pedido de Santiago del 28/11/2026: clonar **exactamente igual** los ads que el original tiene duplicados.
+
+## Nuestra oferta
+- **Nombre: Quadro Studio.** Landing: `https://quadro-studiofrance.impultienda.ar/` (en francés, trata de *vous*). **23 €** pago único (tachado 65 €), 5 bonos, garantía 30 días, sin abono, anda en el navegador.
+- Bonos: guía del simulador gratuito **CADe SIMU**, biblioteca de +200 componentes, protocolo de 7 pasos de diagnóstico, las 23 errores de diagnóstico, plan 90 días.
+- ⚠️ **El ad original promete "un simulador eléctrico realista de regalo"; nosotros damos la GUÍA de un simulador gratuito.** En el guion y en el cartel va lo que se entrega: *"tu reçois en cadeau le guide d'un simulateur électrique gratuit"* / *"Guide du simulateur offert"*. Lo que no se entrega no se promete (reclamos y disputas).
+- Los ads tutean (*tu*) como los del competidor en francés, aunque la landing trate de *vous*.
 
 ## Radiografía (relevada el 28/11/2026, orden por impresiones)
 | Dato | Valor |
@@ -30,8 +36,13 @@ Banco: 1294736082766732 (= #1 con hook *"Se usi ancora Excel o Paint…"*), 1157
 
 Material: `~/Desktop/studio-quadri-fr/anuncios/material/originales/` (12 IT) y `originales-fr/` (sus 8 FR).
 
+## Ad 1 «Sin AutoCAD» (clon del duplicado #2), 28/11
+- Base: `sq_03` (versión vertical del #2). Visuales del original con **las letras borradas** (inpaint + blur solo sobre la máscara de letra amarilla con borde negro, más la marca "PARTE 1") y encima el texto francés en el mismo lugar y tamaño (Montserrat ExtraBold 56, cartel 44 con letras que rebotan). Música: la cama original separada con `stems.py`.
+- Motor: `OUTPUTS/scripts-vsl/render_sq.py`. La base limpia queda en `work/_base/<ID>_limpio.mp4` y **no depende del idioma ni del nombre**: cambiar el guion es rehacer solo voz y texto.
+- 2026-11-28 · Santiago pasó primero un nombre equivocado ("Studio Solaire", de otra oferta) y se renderizó con él. Se cortó antes de entregar. **Regla: el nombre del producto se saca de la landing, no de un mensaje suelto; antes de grabar la voz, pedir la landing** (ya era regla del 05/11 en [[guiones-y-anuncios]]).
+
 ## Preguntas abiertas
-- ¿Tenemos app propia para Francia (nombre, landing, precio)? Las visuales son **la app de ellos con su marca**: sin producto propio no se puede mostrar.
+- Precio del ad #6 (*"19 euro, una volta sola"*): el nuestro es 23 €.
 
 ## Relacionado
 [[internacionalizacion]] · [[guiones-y-anuncios]] · [[voces-con-google-ai-studio]]

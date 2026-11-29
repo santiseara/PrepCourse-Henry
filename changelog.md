@@ -1,3 +1,9 @@
+## 2026-11-29 — Caza mercado inglés: cinco ofertas nuevas
+
+- Caza en la Biblioteca (frase exacta, US) con los filtros de la última caza + destino TSL/VSL/quiz, nunca WhatsApp.
+- Entregadas: red dgdownload (590 ads), Knitting Bible (170), Gift Box Blueprint (280), Mini Bible Collection (140), Craftify (116). Reserva: CraftFiles Art.
+- Output: `OUTPUTS/2026-11-29-caza-ingles-cinco-ofertas.md`. WIKI: registro nuevo en [[caza-de-ofertas]] (molde de la fábrica brasileña en inglés, footprints nuevos, trampa del page_id), enlace en el índice.
+
 ## 2026-11-28 (V) — Studio Solaire FR: tanda 1 de 6 ads
 
 Santiago: *"vamos a hacer la oferta de los paneles solares… 6 anuncios de testeo. Misma lógica que con los que estuvimos haciendo hoy"*.

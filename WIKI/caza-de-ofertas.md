@@ -497,3 +497,17 @@ Santiago, al ver la shortlist: *"Son solo de whatsapp? No me sirve de wpp, si es
 - **Trampa técnica: el display link de la Biblioteca miente.** Fiora Ferrara muestra `INSTAGRAM.COM.BR` y en realidad manda a **landings propias en Vercel, una por producto** (`trilhosderenda`, `joiasdejardim`, `banheirocharmoso`, `buque-secreto`…). El destino real se saca del **href del botón CTA**: es un redirect de Facebook con el parámetro `u`, y ahí está el dominio verdadero. Hay que mirar eso siempre antes de dar una oferta por buena.
 - **Lista final de la tanda:** Fiora Ferrara 350 ads / 4.981 seg (la mejor: VSL de 0:44–1:13 y landing por producto), Certiva Concursos 210 / 441 / R$27,90, Carla Figurinhas 84 / 151 / R$5,99, Rafa Planilhas 70 / 61 / R$29,90, Chefe Fernanda Araujo 57 / 5.236.
 - **Fuera por modelo, no por filtro:** Clube de Psicologia (170 ads, 1.556 seg) es **suscripción mensual**, no pago único. Se menciona aparte, nunca dentro de la shortlist.
+
+## Registro 29/11/2026 — caza en inglés: la fábrica brasileña ya vende en inglés
+
+Santiago: *"mismas indicaciones que te di en la última investigación… No quiero embudos de whatsapp, quiero solo landings tipo TSL o VSL. O sino tmb quiz"*. Filtros: 50+ ads, menos de 10.000 seguidores, infoproducto low ticket, sin marca personal, nada repetido, destino TSL/VSL/quiz.
+
+**Las cinco** (detalle en `OUTPUTS/2026-11-29-caza-ingles-cinco-ofertas.md`): red **dgdownload** (Digital books 170 + Labdigital 420, Farmstead Build Blueprint US$27, 53 días), **Elena Martin** / Knitting Bible (170, Impultienda), **Olivia Davies** / Gift Box Blueprint (280 en 12 días, US$19,99), **Hannah Brooks** / Mini Bible Collection (140, US$28) y **Craftify + Craft By Melanie Smith** (116, US$27, desde el 30/07). Reserva: CraftFiles Art (56, 4,5 meses, pero tienda Shopify).
+
+### Lo que enseñó esta caza
+1. **El molde que gana en inglés es la fábrica brasileña traducida:** fanpage con nombre genérico de mujer y menos de 2.000 seguidores, TSL (sin video) a US$19-28 con precio tachado, nombre "Blueprint / Bible / Collection", un subdominio por producto (`farmstead.dgdownload.com`, `gb.lumora-dp.com`, `mini-bible-collection.clickystore.org`) y creativo de 30-45 s. Mini Bible es literalmente las mini bíblias de Brasil en inglés.
+2. **Dos de las cinco corren en Impultienda** (Knitting Bible y Craftify): operadores argentinos vendiendo en inglés con el mismo stack que Santiago. Knitting Bible ya está clonada a Italia por el mismo dueño.
+3. **Footprints nuevos que pescan:** `ready-made templates` (~330), `print, cut and assemble` (~150), `materials list` (~450), `7-day guarantee` (~1.800). `commercial license included` sigue siendo la mejor (~520). **Muerta:** `exact measurements` (cortinas, alfombras, sastrería).
+4. **Trampa técnica: el `facebook.com/<id>` del link de la tarjeta NO es el `page_id` de la Biblioteca** (es el id del perfil nuevo y `view_all_page_id` devuelve 0). El `page_id` real sale del JSON: enganchar `fetch` antes de scrollear y emparejar `"page_id"` con `"page_name"` en las respuestas.
+5. **"Book" en inglés puede ser papel:** The Lost Skills of Independence (990 ads, 5 meses) vende un paperback con envío. Siempre abrir la landing antes de contar como infoproducto.
+6. Las apps (NatureCraft, Magical dream, Wls-003) aparecen con 160-1.100 ads en `ready-made templates` y `materials list`: se tiran por el dominio del botón (`onelink.me`, `adjust.com`, Play Store).

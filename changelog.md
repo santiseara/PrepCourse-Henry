@@ -1,3 +1,13 @@
+## 2026-11-28 (V) — Studio Solaire FR: tanda 1 de 6 ads
+
+Santiago: *"vamos a hacer la oferta de los paneles solares… 6 anuncios de testeo. Misma lógica que con los que estuvimos haciendo hoy"*.
+
+- Relevados los 81 ads de `studio-solare.impultienda.ar` (3 duplicados x2). Bajados los 16 top en **HD** (el `video_hd_url` del HTML de la Biblioteca, cruzado por nombre con el SD de la tarjeta).
+- 6 clones con **un gancho distinto cada uno** (identidad + lista, historia de las 21 h, objeción CAO, arrepentimiento, izquierda/derecha, advertencia). Guiones FR + ES en `OUTPUTS/2026-11-28-studio-solaire-fr-guiones.md`.
+- **Motor nuevo `render_ss.py`** + OCR de Vision con cajas (`ocr_cajas.swift` → `ocrcajas`): borra subtítulos por máscara de letra y reemplaza carteles, pastillas, manuscrita y tarjeta final por su versión francesa, siguiendo cada etiqueta cuadro a cuadro. `voz_fr_control.py`: corta el estilo leído por el 3.8, mide F0 y juez de acento.
+- ⚠️ Cuota diaria de Gemini TTS 3.1 y 3.8 agotada: voces provisorias (3.8 y 3.8-lite, Orus, 130-143 Hz). Pendiente rehacerlas con 3.1.
+- WIKI nueva: [[studio-solaire-fr]].
+
 ## 2026-11-28 (V) — Quadro Studio FR: los 6 duplicados terminados
 
 - Los otros 5 duplicados de Studio Quadri clonados con sus visuales y voz francesa: `~/Desktop/studio-quadri-fr/anuncios/28-11 - 2…6 (FR).mp4`.

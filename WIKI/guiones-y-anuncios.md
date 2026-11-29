@@ -291,6 +291,14 @@
 - 🐞 **2026-11-27 · Una ficha en el pool general se come el video.** Con las ventanas de ficha mezcladas con las de b-roll, el puntaje del editor las elegía por "frescas" y el V9 salió con **6 fichas de 13 planos**. Se arregla **sembrando `usage.json`** con un conteo alto (60) para cada ventana de ficha: las anclas la siguen forzando donde corresponde y el reparto general ya no las toca.
 - 🐞 **2026-11-27 · Whisper `small` escucha "claros" donde la voz dice "planos".** Dos transcriptores (Whisper `small` y Gemini `3.5-flash-lite`) coincidieron en el error, así que parecía real; con Whisper **`medium`** sobre la misma ventana de 5 s dice "planos". Antes de regenerar una voz por una palabra, el desempate va con **el modelo grande sobre la ventana**, no con un segundo ASR chico.
 
+
+### ⛔ Una tanda nunca repite el gancho, aunque el ganador lo repita (REGLA FIJA, 2026-11-28)
+Santiago, sobre la tanda 1 de [[plans-atelier-fr]]: *"Me hiciste todos anuncios con el mismo hook. Te dije que tienen que ser distintos, son todos iguales."*
+- Había clonado los 5 videos duplicados del ganador, pero 4 abrían igual ("Power hammers sell for…") y los otros 2 con la misma fórmula de precio ancla. Resultado: 6 ads con un solo gancho.
+- **"Clonar los duplicados" = clonar los GANCHOS distintos que el ganador tiene duplicados.** Si varios duplicados comparten gancho (o la misma fórmula, solo cambiando el objeto), cuentan **como uno** y se clona el mejor.
+- El resto de la tanda va con **ángulos de gancho distintos de verdad**: identidad, orden directa, plata/oportunidad, historia en primera persona, pregunta, curiosidad. Cambiar solo el objeto o el precio dentro de la misma frase **no es otro gancho**.
+- Antes de producir, listar los 6 ganchos en una línea cada uno y chequear que no haya dos con la misma estructura.
+
 ## Estructura
 - 📐 **2026-11-27 · El banner fijo de arriba va a y=270 y se APAGA a los 12 s.** Santiago, sobre la tanda de [[navidad-3d]]: *"tratá de bajar un poco los headlines de arriba, porque no llegan a verse después cuando subo el anuncio, porque hay formatos que no se ven. Bajalos un poco y que a los 10, 15 segundos desaparezcan del video y queden solo los subtítulos andando."*
   - **y=270 sobre 1920 es el 14 %**, que es lo que se come la interfaz de Reels y Stories arriba; a y=96 (como lo tenía el ganador) se recorta en algunos formatos. El **titular baja de 290 a 500** para no pisarse con el banner en su nueva posición.

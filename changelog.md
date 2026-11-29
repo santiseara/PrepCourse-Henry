@@ -2,6 +2,12 @@
 
 Santiago: *"Se va descoordinando cada vez mas"*. El `concat -c copy` de `montar.py` acumulaba el relleno del AAC de cada pedazo (0,84 s al final del video 2). `montar_cj.py` corta con `trim/atrim` al cuadro y une con el filtro `concat`. Desfase medido al final de los 6: **0,000 a 0,003 s**. Regla en [[estilo-de-video-ia]].
 
+
+## 2026-11-28 — Plans d'Atelier FR: ganchos distintos (corrección de Santiago)
+- *"Me hiciste todos anuncios con el mismo hook"*: quedan el 1 y el 2; el 3-6 rehechos con ganchos de identidad, orden, plata e historia.
+- Regla nueva en `WIKI/guiones-y-anuncios.md`: una tanda nunca repite gancho; duplicados con el mismo hook cuentan como uno.
+- `OUTPUTS/2026-11-28-plans-atelier-fr-guiones-v2.md` (FR + ES).
+
 ## 2026-11-28 (IV) — Quadro Studio FR: ad 1 «Sin AutoCAD», prueba de blur
 
 - Clon del duplicado #2 de Studio Quadri con sus visuales: letras italianas borradas (inpaint + blur solo sobre la letra) y texto francés encima, mismo tamaño y lugar. Voz Orus (2.5) en francés de Francia, cama original.

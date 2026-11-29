@@ -19,7 +19,7 @@ AUT = {}
 for l in open(f'{WK}/pool_autores.txt'):
     if '/' in l: u, i = l.strip().split('/', 1); AUT[i.split()[0]] = u
 SEG = 1.6
-PPM = {1: 178, 2: 170, 3: 175, 4: 172, 5: 196, 6: 178}   # su ritmo, medido sobre cada original
+PPM = {1: 178, 2: 170, 3: 178, 4: 178, 5: 178, 6: 178}   # su ritmo, medido sobre cada original
 
 def clave(i): return 'c' + i[-7:]
 
@@ -73,7 +73,22 @@ V = {
         ('marteaupilon', 'hammer', 0), ('ponceuse', 'grinder', 0), ('propane', 'propane', 0), ('table', 'table', 0),
         ('Gardez', 'soudure', 0, 1), ('récupérez', 'atelier', 0, 1)]),
 }
-FIN_DUR = {1: 2.6, 2: 2.6, 3: 3.4, 4: 3.4, 5: 3.0, 6: 2.6}
+# 28/11, correccion de Santiago: "son todos el mismo hook". Quedan el 1 y el 2; el 3-6 son ganchos de otro angulo.
+V.update({
+    3: dict(first='soudure', proy='marteau', mock='MK1', fin='C', tab=['Voici', 'illustrées.'], anc=[
+        ('presses', 'shoppress', 0), ('palan', 'gantry', 0), ('table', 'table', 0), ('ponceuse', 'grinder', 0),
+        ('Arrêtez', 'atelier', 0), ('Plans', 'MK', 0), ('volumes', 'GR', 0), ('Téléchargement', 'hammer', 0, 1)]),
+    4: dict(first='shoppress', proy='presse24', mock='MK2', fin='B', tab=['Voici', 'illustrées.'], anc=[
+        ('Fabriquezles', 'soudure', 0), ('cordon', 'soudure', 0, 1), ('presse', 'shoppress', 0, 1), ('palan', 'gantry', 0),
+        ('forge', 'propane', 0), ('table', 'table', 0), ('Plans', 'MK', 0), ('volumes', 'GR', 0), ('Téléchargement', 'presse', 0)]),
+    5: dict(first='atelier', proy='presse20', mock='MK1', fin='G', tab=['Voici', 'illustrées.'], anc=[
+        ('presse', 'shoppress', 0), ('revend', 'atelier', 0, 1), ('Plans', 'MK', 0), ('trentesix', 'GR', 0),
+        ('vendre.', 'soudure', 0), ('Téléchargement', 'hammer', 0)]),
+    6: dict(first='atelier', proy='table', mock='MK2', fin='F', tab=['Voici', 'illustrées.'], anc=[
+        ('Dimanche', 'soudure', 0), ('trous.', 'table', 0), ('Plans', 'MK', 0), ('volumes', 'GR', 0),
+        ('presse', 'presse', 0), ('forges', 'charbon', 0), ('marteaupilon', 'hammer', 0)]),
+})
+FIN_DUR = {1: 2.6, 2: 2.6, 3: 2.6, 4: 2.6, 5: 2.6, 6: 2.6}
 
 for n, cfg in V.items():
     pool, clips = pool_y_clips()

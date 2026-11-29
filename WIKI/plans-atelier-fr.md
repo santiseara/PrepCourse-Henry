@@ -40,9 +40,11 @@ El resto (lijadora 2x72, mesa 4x8, "Stop buying shop tools", "Your welder can bu
 - 🐞 Con una placa fija (`fixed`) el cálculo del fin de subtítulos agarraba la píldora y **el video salía sin subtítulos**. Arreglado con `N_OV`.
 - **B-roll:** 1.084 ids de 13 tags → 302 bajados → **92 curados a mano** por hoja de contactos (los tags traen Thor, gimnasio, bowling, juegos) → filtro de ventanas limpias. Los tags útiles: `tirehammer`, `powerhammer`, `forgingpress`, `anvilstand`, `coalforge`, `shoppress`, `beltgrinder`, `weldingprojects`, `weldingtable`.
 
+### Corrección del 28/11: ganchos distintos
+- Santiago: *"me hiciste todos anuncios con el mismo hook"*. Quedaron el 1 (marteau-pilon 15 000 €) y el 2 (presse 24 t); el 3-6 se rehicieron con ganchos de otro ángulo: **identidad** ("Votre poste à souder peut fabriquer tous les outils de cet atelier"), **orden** ("Arrêtez d'acheter vos outils d'atelier. Fabriquez-les."), **plata** ("Et si votre atelier vous rapportait de l'argent ce mois-ci ?", con el derecho de fabricar para vender) e **historia** ("Samedi matin, j'avais un tas de chutes d'acier…"). Guiones: `OUTPUTS/2026-11-28-plans-atelier-fr-guiones-v2.md`. Regla en [[guiones-y-anuncios]].
+
 ## Preguntas abiertas
 - Falta landing y producto en francés.
-- Los cortos Black Friday / Cyber Monday vencen el 1/12: después hay que cambiarles la píldora.
 
 ## Relacionado
 [[tesoro-del-soldador]] · [[herrero-de-finde]] · [[guiones-y-anuncios]]

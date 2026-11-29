@@ -1,3 +1,12 @@
+## 2026-11-29 (II) — Solar Studio: la tanda de solar, ahora en inglés
+
+Santiago: *"los anuncios de la oferta de solar que hicimos ayer… exactamente iguales, pero para el mercado inglés, que suene en inglés nativo"*. Eligió el nombre **Solar Studio** y **acento británico**.
+
+- Los 6 ads de [[studio-solaire-fr]] clonados al inglés: mismo visual, misma cama, mismo largo, mismos ganchos. Videos en `~/Desktop/solar-studio/anuncios/29-11 - 1 … 6 (EN).mp4` y en Drive (Ebook Dami → Solar Studio EN).
+- **Nada del video se rehizo:** fuentes recortadas, stems y OCR copiados de la carpeta francesa. Scripts nuevos: `render_en_ss.py` (etiquetas en inglés + tope `maxw` por etiqueta) y `voz_en_control.py` (corte del estilo leído, F0, juez de acento británico).
+- **Voz:** Orus con `gemini-3.8-flash-tts`, F0 **133-148 Hz**. Las del 3.1 salieron a 159-203 Hz (fino) y se tiraron. El inglés se leía lento (tempo 1,6): se arregló pidiéndole ritmo de publicidad al Style, no recortando el guion.
+- Guiones EN + ES: `OUTPUTS/2026-11-29-solar-studio-en-guiones.md`. WIKI nueva: [[solar-studio-en]], enlace en el índice.
+
 ## 2026-11-29 — Caza mercado inglés: cinco ofertas nuevas
 
 - Caza en la Biblioteca (frase exacta, US) con los filtros de la última caza + destino TSL/VSL/quiz, nunca WhatsApp.

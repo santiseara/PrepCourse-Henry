@@ -41,6 +41,21 @@ Material: `~/Desktop/studio-quadri-fr/anuncios/material/originales/` (12 IT) y `
 - Motor: `OUTPUTS/scripts-vsl/render_sq.py`. La base limpia queda en `work/_base/<ID>_limpio.mp4` y **no depende del idioma ni del nombre**: cambiar el guion es rehacer solo voz y texto.
 - 2026-11-28 · Santiago pasó primero un nombre equivocado ("Studio Solaire", de otra oferta) y se renderizó con él. Se cortó antes de entregar. **Regla: el nombre del producto se saca de la landing, no de un mensaje suelto; antes de grabar la voz, pedir la landing** (ya era regla del 05/11 en [[guiones-y-anuncios]]).
 
+## La tanda completa (6 ads, 28/11) — `~/Desktop/studio-quadri-fr/anuncios/`
+| # | Archivo | Clon de | Cómo se tapó el italiano |
+|---|---|---|---|
+| 1 | `28-11 - 1 Sin AutoCAD (FR).mp4` | dup #2 (33 s) | letras amarillas borradas + texto encima |
+| 2 | `28-11 - 2 Regarde ça (FR).mp4` | dup #1 (24 s) | ídem |
+| 3 | `28-11 - 3 Un clic (FR).mp4` | dup #3 (21 s) | barra "Ton tableau en [15] minutes", subtítulo en mayúsculas con la palabra activa en amarillo, pastillas "Paiement unique / Pour toujours", botón "Découvre Quadro Studio" |
+| 4 | `28-11 - 4 Électricien (FR).mp4` | dup #4 (14 s) | ídem + logo "Quadro [Studio]". ⚠️ abre con un hombre hablando 1,5 s: el labial no coincide |
+| 5 | `28-11 - 5 Trois étapes (FR).mp4` | dup #5 (27 s) | plantilla azul marino: 8 pastillas+títulos traducidos en sus tiempos, subtítulo amarillo |
+| 6 | `28-11 - 6 Vingt-trois euros (FR).mp4` | dup #6 (30 s) | tarjeta "QUADRO STUDIO 23 €", pastillas verdes con tilde y caja negra **tapadas cuadro a cuadro** (la caja nueva = unión de la detectada y la del texto) |
+
+- Voces: Orus. #1 en `gemini-2.5-flash-preview-tts`; #2-#6 en `gemini-3.8-flash-tts` (la cuota del 2.5 se terminó: 10 por día), con el bloque de estilo cortado por Whisper (`cortar_estilo.py` en el scratchpad). F0 132-145 Hz, salvo **#6 a 162 Hz** (una sola toma; rehacer cuando haya cuota).
+- 🐞 El subtítulo en mayúsculas se corta midiendo en minúsculas: con `maxw=640` tocaba el borde. Va `maxw=480`, `maxpal=3`, y una palabrita suelta ("tu", "et") se pega al bloque siguiente.
+- 🐞 Una toma del 3.8 puede empezar el guion **antes** de terminar el estilo y el corte no la agarra (A1 toma A, 46 s): se descarta por duración.
+- Guiones FR + traducción: `OUTPUTS/2026-11-28-guiones-quadro-studio-FR.md`.
+
 ## Preguntas abiertas
 - Precio del ad #6 (*"19 euro, una volta sola"*): el nuestro es 23 €.
 

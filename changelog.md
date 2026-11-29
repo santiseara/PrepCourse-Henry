@@ -1,3 +1,10 @@
+## 2026-11-28 (V) — Quadro Studio FR: los 6 duplicados terminados
+
+- Los otros 5 duplicados de Studio Quadri clonados con sus visuales y voz francesa: `~/Desktop/studio-quadri-fr/anuncios/28-11 - 2…6 (FR).mp4`.
+- `render_sq.py` suma: subtítulo en mayúsculas con palabra activa, borrado de texto blanco, barra fija, placas sólidas (pastilla, botón), tarjeta de precio y tapado cuadro a cuadro de cajas detectadas.
+- Guiones FR + ES en `OUTPUTS/2026-11-28-guiones-quadro-studio-FR.md`.
+- Drive pendiente: el conector estaba desconectado; los 6 quedaron comprimidos (≤5,4 MB) para subir.
+
 ## 2026-11-28 (IV) — Caminata Japonesa: los 6 videos remontados sin desfase de audio
 
 Santiago: *"Se va descoordinando cada vez mas"*. El `concat -c copy` de `montar.py` acumulaba el relleno del AAC de cada pedazo (0,84 s al final del video 2). `montar_cj.py` corta con `trim/atrim` al cuadro y une con el filtro `concat`. Desfase medido al final de los 6: **0,000 a 0,003 s**. Regla en [[estilo-de-video-ia]].

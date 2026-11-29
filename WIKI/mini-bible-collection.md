@@ -39,6 +39,14 @@
 - **Motor nuevo `OUTPUTS/scripts-vsl/render_mb.py`:** arma cada video con **su** b-roll según una lista de planos anclados a frases del guion (la fuente se estira entre 0,65x y 1,6x), sin un solo plano de la avatar. Tapa sus etiquetas rosas con las nuestras (tamaño ≥ la suya), borra sus subtítulos de letra en la banda medida de cada fuente, borra sus cajas negras y amarillas y pone las nuestras ($21.99, licencia comercial, garantía, CTA).
 - **Raspador nuevo `OUTPUTS/scripts-vsl/biblioteca_cdp.py`:** baja TODOS los ads de una búsqueda de la Biblioteca con Chrome sin ventana + DevTools (interceptor de GraphQL instalado antes de cargar + rueda real), sin necesitar Claude in Chrome. 141 de 141 en 12 vueltas.
 
+### 🐞 Cinco cosas medidas armando la tanda (29/11)
+- **La cara entra ANTES del corte que detecta el script.** Con ventanas que terminaban justo en el corte detectado, la avatar se coló en 3 de 6 videos (la transición es un fundido de ~0,3 s). Regla: las ventanas se fijan con **detección de caras a 10 cuadros/s** sobre la fuente (`scanbin`), no con el corte, y el editor **no puede pasarse del final de la ventana** (si falta tiempo, frena hasta 0,5x o congela el último cuadro).
+- **El control final es automático:** caras a 4 cuadros/s + OCR del render buscando `$28`, `learn more`, `mini bible collection`. Los 6 terminaron en 0 caras.
+- **Sus cajas negras de abajo se encuentran por la LETRA, no por la caja:** blanca o amarilla pegada a negro (umbral < 48, porque la del `$28` es gris translúcida). Por componente negro no se separan cuando se pegan a un fondo oscuro (tablero del auto, canasta). Se borran siempre y se dibuja la nuestra encima.
+- **Su precio es letra amarilla sobre caja negra**, no caja amarilla: se clonó igual con `$21.99`.
+- 🐞 **`pgrep -f "<patrón>"` dentro de un loop de espera se encuentra a sí mismo** (el patrón está en la línea de comando del propio loop) y la espera nunca termina sola. Se espera por PID (`ps -p <pid>`).
+- ⚠️ Lo que queda: en los planos de la cocina, el título dorado de la tapa ("Born to Save Us") cae en la banda de sus subtítulos y sale desenfocado, y en 2-3 fundidos se ve 0,2 s de su palabra a medio borrar.
+
 ## Preguntas abiertas
 - **Nombre y landing nuestra:** los guiones dicen "this collection / this mini Bible collection" (genérico) para no atarse a un nombre. Falta la landing a US$21.99 con los mismos 12 bonos, la garantía de 7 días y la licencia comercial, porque los ads los prometen.
 - Texto principal (primary text) en inglés: falta.

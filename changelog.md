@@ -1,3 +1,22 @@
+## 2026-11-29 (III) — Workshop Build Plans: la tanda de Plans d'Atelier, en inglés
+
+Santiago, después de Solar Studio: *"ahora vamos a hacer la que hicimos ayer de Plans, en inglés también"*. Eligió el nombre **Workshop Build Plans** y acento americano con dólares.
+
+- Los 6 ads de [[plans-atelier-fr]] en inglés: mismo formato, mismas escenas, mismos ganchos. Videos en `~/Desktop/workshop-build-plans/anuncios/29-11 - 1 … 6 (EN).mp4`.
+- Acá el ganador **ya es inglés y del mismo mercado**, así que las páginas del plano y los tomos salieron de los PNG originales (no de los traducidos) y solo se reemplazó la marca: `en_paginas_atelier.py`. Escenas: `escenas_atelier_en.py`.
+- **Mockup re-titulado por código** (`work/mk_mockup.py`): se borró el título de tres líneas del hero y se redibujó en dos con Bodoni 72 Bold, plateado y 1,81° de inclinación medidos sobre la raya naranja; el lomo también.
+- Voz Orus con 3.8, **145-160 Hz**. B-roll: el mismo pool de 292 clips, por symlink.
+- Guiones EN + ES: `OUTPUTS/2026-11-29-workshop-build-plans-en-guiones.md`. WIKI nueva: [[workshop-build-plans-en]], enlace en el índice.
+
+## 2026-11-29 (II) — Mini Bible Collection (EN): tanda 1 de 6 ads a US$21.99
+
+Santiago: *"la vamos a tirar en el mismo mercado, en el mercado inglés… lo vamos a cobrar 21.99… 6 anuncios de testeo… 100% en la misma comunicación, las mismas estructuras de guiones y los mismos ángulos ganadores… bien dirigidos a generar ingresos extra"*.
+
+- Relevados los **141 ads** de Hannah Brooks (41 videos, 17 textos), 28 bajados en HD y transcriptos, landing leída (80 plantillas + 12 bonos, $336 → $28).
+- 6 guiones EN + ES con ganchos distintos llevados a la plata (llavero de $15, pocos domingos antes de Navidad, bazar, 68 años, pedido de 40, objeción). `OUTPUTS/2026-11-29-guiones-mini-bible-EN.md`.
+- Videos con **su b-roll IA, sin la avatar**, voz Sulafat, cama `nastelbom`. Motor nuevo `render_mb.py`; raspador nuevo de la Biblioteca sin Claude in Chrome `biblioteca_cdp.py`.
+- WIKI nueva: [[mini-bible-collection]].
+
 ## 2026-11-29 (II) — Solar Studio: la tanda de solar, ahora en inglés
 
 Santiago: *"los anuncios de la oferta de solar que hicimos ayer… exactamente iguales, pero para el mercado inglés, que suene en inglés nativo"*. Eligió el nombre **Solar Studio** y **acento británico**.

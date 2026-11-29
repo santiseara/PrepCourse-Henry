@@ -67,7 +67,7 @@ ADS = {
  'M2': dict(style='caps', hl=YEL, cy=857, out='29-11 - 2 Pocos domingos antes de Navidad.mp4', shots=[
     ('there are only', 'r04', 36.2, 42.0),
     ('mini bibles are one', 'r20', 9.0, 12.0),
-    ('and thats exactly why', 'r06', 4.0, 7.0),
+    ('and thats exactly why', 'r06', 4.4, 6.9),
     ('you dont need a big', 'r20', 12.0, 14.0),
     ('just pick one', 'r20', 25.0, 28.0),
     ('make a few samples', 'r20', 17.0, 19.0),
@@ -81,8 +81,8 @@ ADS = {
     ('sellready kit', 'r20', 37.0, 41.0),
     ('and the stepbystep', 'r20', 41.0, 44.0),
     ('plus you risk', 'r17', 38.0, 44.0),
-    ('tap the button', 'r20', 50.0, 50.95),
-    ('see everything', 'r06', 4.0, 7.0),
+    ('tap the button', 'r20', 50.4, 51.4),
+    ('see everything', 'r06', 4.4, 6.9),
     ('and start turning', 'r04', 36.2, 42.0)],
   labels=[('make a few samples', 'when an order comes', 0, [('START WITH 2 SAMPLES', 'blk')]),
           ('you print only', 'this collection gives', 0, [('PRINT ONLY WHAT YOU SELL', 'blk')]),
@@ -102,7 +102,7 @@ ADS = {
     ('slide in the rings', 'r09', 19.0, 21.2),
     ('and add a keychain', 'r04', 16.6, 19.0),
     ('and look how', 'r04', 19.0, 20.3),
-    ('each one costs', 'r06', 4.0, 7.0),
+    ('each one costs', 'r06', 4.4, 6.9),
     ('last sunday', 'r20', 9.0, 12.0),
     ('the files i use', 'r20', 28.0, 31.0),
     ('commercial license', 'r20', 35.0, 37.0),
@@ -166,7 +166,7 @@ ADS = {
     ('in this collection', 'r17', 7.0, 12.0),
     ('plus the printing', 'r17', 12.0, 18.0),
     ('and the sellready kit', 'r20', 37.0, 41.0),
-    ('church craft fairs', 'r06', 4.0, 7.0),
+    ('church craft fairs', 'r06', 4.4, 6.9),
     ('just buy', 'r17', 18.0, 20.0),
     ('receive it on', 'r17', 20.0, 21.6),
     ('print and follow', 'r17', 21.6, 23.0),
@@ -311,7 +311,7 @@ def cajas_txt(f, band=(950, 1150)):
     Agarra tambien las que se pegan a un fondo oscuro, que por componente no se separan."""
     y0, y1 = band; c = f[y0:y1]
     b, g, r = [c[..., i].astype(int) for i in range(3)]
-    neg = (c.max(2) < 26).astype(np.uint8)
+    neg = (c.max(2) < 48).astype(np.uint8)
     letra = ((c.min(2) > 205) | ((r > 220) & (g > 170) & (b < 80))) & (cv2.dilate(neg, K3, iterations=2) > 0)
     m = cv2.morphologyEx(letra.astype(np.uint8), cv2.MORPH_CLOSE, np.ones((9, 25), np.uint8))
     n, lab, st, _ = cv2.connectedComponentsWithStats(m, 8)

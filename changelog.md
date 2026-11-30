@@ -1,3 +1,22 @@
+## 2026-11-30 (III) — Atelier Botanico: los 6 videos de la tanda 1
+
+- Producidos los **6 ads de voz en off** (39 a 45 s) clonando el montaje de Clara Hayes: subtitulo blanco
+  en mayusculas a y=1319 con la palabra que suena en caja carmin, dos hojas del producto ancladas a la
+  palabra, sin caja de hook y sin placa de cierre.
+- Voces Sulafat rioplatenses, las 6 verificadas. La cuota del 3.1 se agoto en la cuarta: la V4 salio con
+  `gemini-2.5-flash-preview-tts`.
+- Pool: 117 clips de TikTok -> 54 con ventana limpia -> 38 tras el pase a ojo -> **31** tras el barrido de
+  marcas de agua. **Tres re-renders completos de la tanda** hasta dejarla limpia.
+- Lo que se cayo en cada vuelta: un teclado de Apple con "command/option" legible y la firma de la
+  creadora; una foto de referencia que al recortar parecia un recuadro pegado; y despues tres marcas de
+  agua de creadora (`Katisiri ART`, `blissofcolours`, el handle `ahmarelle`), un cartel quemado en ingles
+  y una caja de lapices con una frase entera en ingles.
+- Lo que se dejo, por la regla del laser: las marcas de **material** (`REMBRANDT`, `MEEDEN`, `VAN GOGH`).
+- Scripts nuevos: `ventanas_acuarela.py`, `gfx_acua.py`, `gen_acua_plans.py`, `edit_acua.py`.
+- Reglas nuevas en `WIKI/guiones-y-anuncios.md`: el barrido del pool a 2 cuadros/s antes de renderizar,
+  el teclado y la firma en nichos de escritorio, la foto de referencia que entra como overlay, y el OCR
+  que inventa texto sobre fondos desenfocados.
+
 ## 2026-11-30 (II) — Anesthesia Study System (mercado inglés), tanda 1
 
 - Analizado **ANESTHESIA STUDY SYSTEM™** (`anesthesiastudysystem.dgdownload.com`, Labdigital / readify labs LLC):

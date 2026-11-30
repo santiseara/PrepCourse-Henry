@@ -534,3 +534,4 @@
 8. **Lo último de la wiki previa:** los 2 temas ⏳ (`stack-de-herramientas`, `mentalidad-y-habitos`) y la skill `ad-builder`, que tu nomenclatura cita.
 
 - [[cabello-fuerte]] — replica de los 8 creativos de Fernanda Lucas (caida de pelo, mujeres 45-65) para Argentina.
+- [[planos-para-tu-campo]] — clon LATAM de Farmstead Build Blueprint: 120 proyectos de construcción de campo, ballena de 45 días con 98 ads.

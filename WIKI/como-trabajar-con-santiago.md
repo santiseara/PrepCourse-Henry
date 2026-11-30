@@ -271,3 +271,13 @@ Para despiezar un ganador con 100+ ads, el método que funcionó:
 5. El **id del video** para deduplicar sale de decodificar el parámetro `efg` de la URL (base64 → JSON con
    `xpv_asset_id` y `duration_s`). Así se ve de una si corren 125 creativos distintos o 10 duplicados.
 6. El JSON sale del navegador con un `Blob` + `<a download>`, que lo deja en `~/Downloads`.
+
+## ⛔ Siempre su cuenta de Google, nunca otra (REGLA FIJA, 2026-11-30)
+Santiago: *"Labura siempre en mi Google, en el de searasantiago58@gmail.com. En ese quiero que labures. Nunca abras otra pestaña en un Google que no sea el mío."*
+- Vale para **AI Studio, Drive, Gmail, Flow y cualquier servicio de Google**. Antes de generar nada,
+  se mira qué cuenta está activa en la esquina de la página: en la tanda de [[vrf-field-system]]… no,
+  en la de **Planos para tu Campo** (30/11) AI Studio abrió con la sesión de otra persona
+  (`damianmartinangular@…`) y la foto del avatar se generó ahí.
+- Si la pestaña abre con otra cuenta, se cambia de cuenta **antes** de trabajar; no se genera nada
+  en una cuenta ajena "porque ya estaba abierta".
+- Su cuenta es **searasantiago58@gmail.com**.

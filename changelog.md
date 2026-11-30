@@ -1,3 +1,15 @@
+## 2026-11-30 — Planos para tu Campo (LATAM), tanda 1
+
+- Analizado **FARMSTEAD BUILD BLUEPRINT** (farmstead.dgdownload.com): 98 ads activos, 45 días, un solo
+  body y un solo título, corre en Impultienda. `OUTPUTS/2026-11-29-analisis-farmstead-build-blueprint.md`.
+- 6 guiones en español neutro + descripción clonada.
+- Medido su formato: barra inferior del 29,8 %, caja de hook ámbar, voz de hombre a 122-140 Hz.
+- Producidos los 6 videos (17,9 a 39,5 s) con mockup, barra, placa final y 6 fichas de proyecto
+  dibujadas por código en metros. Subidos a `Ebook Dami / Ebook Planos para tu Campo (LATAM)`.
+- Scripts nuevos: `tiktok_cdp.py`, `filtro_pool_campo.py`, `cortar_estilo.py`, `gfx_campo.py`,
+  `gfx_mockup_campo.py`, `gfx_fichas_campo.py`, `gen_campo_plans.py`, `edit_campo.py`.
+- Regla nueva: trabajar siempre en la cuenta de Google de Santiago.
+
 ## 2026-11-30
 - **Regla nueva (Santiago):** se trabaja SIEMPRE en su Mac y con su Google; no se abre nada fuera de su computadora (ni navegador remoto, ni sandbox en la nube, ni otra cuenta). Si la extensión de Chrome se cuelga, se reintenta con `browser_batch` y se le pide reconectar; no se cambia de navegador. Sumada a `WIKI/como-trabajar-con-santiago.md` y a la memoria `laburar-en-su-compu`.
 - **Caza mercado inglés (en curso):** verificadas Emma Girard (Print & Sell, 190 ads, TSL en Impultienda, US$26,99 de US$197) y Clara Hayes (acuarela, floralsketch.com, 110 ads, 67 días). Reservas: Master Crafts DIY (160 ads, 321 días, pero Shopify) y The Clay Blueprints (93 ads, Shopify). Caída: Daniel Brooks = Welder's Treasure, ya clonado. Quedan por cerrar WoodSense (54 ads en "cut list"), The Weekend Fabricator y WoodHive: la extensión de Chrome se cayó en plena caza.

@@ -1,3 +1,23 @@
+## 2026-11-30 (II) — Anesthesia Study System (mercado inglés), tanda 1
+
+- Analizado **ANESTHESIA STUDY SYSTEM™** (`anesthesiastudysystem.dgdownload.com`, Labdigital / readify labs LLC):
+  96 ads activos, **el más viejo del 7/10 → 54 días**, una sola página, un solo link, **un solo texto principal
+  y un solo titular**. 51 videos (2 con avatar) + 45 estáticos. US$30 de US$60, 6 volúmenes + 5 bonos en PDF.
+- 19 de sus videos bajados y transcriptos → **4 cuerpos** despiezados (institucional, testimonio, pregunta con
+  reloj, repaso de 20 minutos) y su montaje medido (chips verdes, subtítulo en itálica minúscula con la palabra
+  activa en verde #3BE36B, placa final azul marino con botón verde, **sin precio**).
+- **6 guiones EN + ES**, un gancho distinto cada uno, con sus estructuras y su comunicación.
+- **6 voces** Sulafat (`gemini-3.1-flash-tts-preview`), General American 8/10, F0 205-231 Hz, las seis verificadas
+  contra el guion. Cama: `atlasaudio`, balanceada.
+- **Pool de TikTok:** 476 clips bajados, 58 pasaron el filtro, **25 el pase a ojo**. Se cayeron dos por mostrar la
+  cara de una paciente real y uno se enderezó porque venía espejado de origen.
+- **6 videos de 36,2 a 43,7 s**, subidos a `Ebook Dami / Ebook Anesthesia Study System (EN) / Videos terminados`.
+- Scripts nuevos: `gen_anes_plans.py`, `edit_anes.py` (banderas `upper`, `flip` y `fixflip`), `ventanas_anes.py`.
+- Reglas nuevas en `WIKI/guiones-y-anuncios.md`: **el rinde del pool se mide por tag antes de bajar la tanda**
+  (Santiago: *"¿por qué bajás tantos clips si después no los usás todos?"*), **un clip puede venir espejado de
+  origen** y **la cara de un paciente no es b-roll**. Memoria nueva: trabajar siempre en el Chrome de
+  searasantiago58@gmail.com.
+
 ## 2026-11-30 (II) — Acuarela de flores (Clara Hayes → Argentina), análisis y tanda 1
 
 - Desarmada la oferta de **acuarela** de `floralsketch.com` (Clara Hayes). La página corre **dos** ofertas

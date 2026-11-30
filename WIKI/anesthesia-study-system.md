@@ -50,7 +50,9 @@
 
 - **Voz: Sulafat (mujer)** — el nicho de enfermería anestésica es de mujeres y la cohorte de ellos que aguanta 54 días también es de mujer. `gemini-3.1-flash-tts-preview`, estilo de estudiante de anestesia hablándole a otra en la sala de descanso. **F0 205-231 Hz**, juez: *General American, volumen normal, energía dinámica, 8/10*.
 - **Música:** `atlasaudio-advertising-marketing-617541.mp3`, la pista de oficio/taller de Santiago, balanceada con `cama_acm.py`.
-- **Visuales: 100 % clips de TikTok** del nicho (`#anesthesia`, `#anesthesiology`, `#crna`, `#operatingroom`, `#intubation`, `#nurseanesthetist`, `#anesthesiaresident`, `#orlife`, `#anesthesiatech`, `#surgicaltech`), como pidió Santiago.
+- **Visuales: 100 % clips de TikTok** del nicho, como pidió Santiago. Se bajaron **476 clips de 8 tags**, el filtro denso dejó **58** y el pase a ojo **25**: ventilación con máscara, inducción, laringoscopio con monitor, maniquí de vía aérea, máquina de anestesia, bombas, monitores de UTI, instrumental sobre el campo azul, quirófano con el equipo y pasillos. El rinde por tag está medido en [[guiones-y-anuncios]] (regla del 30/11): `#intubation` y `#surgicaltech` rinden, `#anesthesia` y `#anesthesiology` no dan un solo plano.
+- **Duraciones:** 39,9 · 43,7 · 38,6 · 43,0 · 39,5 · 36,2 s, dentro de su rango de 25-58 s, con 16 a 20 planos de ~2,2 s cada uno.
+- **Entregados en el Drive:** `Mi unidad / Ebook Dami / Ebook Anesthesia Study System (EN) / Videos terminados`, cada uno con el arranque de su hook. https://drive.google.com/drive/folders/1Or1PDkaf8p0yIs8AsM0Er9_UoWETiAFq
 - **Sin precio en el video**, igual que ellos.
 - Scripts nuevos: `OUTPUTS/scripts-vsl/gen_anes_plans.py`, `edit_anes.py`, `ventanas_anes.py`.
 - Guiones EN + ES: `OUTPUTS/2026-11-30-guiones-anesthesia-study-system-EN.md` y `-ES.md`. Texto principal: `OUTPUTS/2026-11-30-descripcion-ads-anesthesia-study-system-EN.md`.
@@ -58,6 +60,7 @@
 ## Lo que se aprendió acá
 
 - ⛔ **2026-11-30 · "end tidal" y "end title" son homófonos en inglés americano.** Whisper `small` y `medium` escribieron las dos *"end title dropping"* sobre el gancho del Guion 2. Con la T flapeada de General American *tidal* y *title* suenan igual, así que no es un error del ASR: es una ambigüedad real para el que escucha. Se arregló como manda la regla del 7/11 (la palabra se cambia, no se pelea con la voz): **"Why is the end tidal CO2 dropping?"**, que además es como lo dice un clínico.
+- ⛔ **2026-11-30 · Una cara de PACIENTE no es b-roll, aunque el clip esté limpio.** El primer render de la tanda sacó a una paciente inconsciente, boca abajo en la camilla, con la cara entera en cuadro. El clip había pasado el filtro (no tiene texto y la cara no llega al 45 % de los cuadros) y el pase a ojo del pool tampoco la mostró, porque en la miniatura se lee como "alguien acostado". Regla: en un nicho de quirófano, al pase a ojo se le suma **¿se le ve la cara a un paciente?**, y el clip se cae entero — el ganador usa actores y gente con barbijo, nunca un paciente identificable. Se cayeron dos clips por esto.
 - **2026-11-30 · Sus subtítulos NO van en mayúscula.** Van en **itálica y minúscula**, con una sola palabra en verde. `edit_anes.py` suma la bandera **`upper`** al plan (por defecto `True`, acá `False`): hasta ahora todos los editores de la casa mayusculizaban a la fuerza.
 - **2026-11-30 · Claude in Chrome se cayó seis veces seguidas** (la pestaña se cerraba sola entre llamada y llamada) y la salida fue **`biblioteca_cdp.py`**, el raspador de Chrome sin ventana con perfil temporal: 96 ads en 9 vueltas, sin abrir una pestaña en el Chrome de Santiago.
 

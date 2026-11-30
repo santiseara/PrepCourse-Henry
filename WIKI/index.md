@@ -180,6 +180,7 @@
 - ✅ [[prep-course-henry]] — Origen del repo: práctica del Prep Course de Henry.
 
 ## Outputs
+- [2026-11-30 — Caza mercado inglés: cinco ofertas nuevas (2ª pasada)](../OUTPUTS/2026-11-30-caza-ingles-cinco-ofertas.md) — Print & Sell (190 ads, US$27 en Impultienda), Photzy (260 ads, 14 meses, US$7), PsychAtlas (78 ads, fichas de DSM-5-TR a US$27), Clara Hayes acuarela (110 ads) y Master Crafts DIY (160 ads, 321 días, 8 idiomas) · la veta nueva: fichas de estudio · ver [[caza-de-ofertas]]
 - [2026-11-29 — Caza mercado inglés: cinco ofertas nuevas](../OUTPUTS/2026-11-29-caza-ingles-cinco-ofertas.md) — red dgdownload (590 ads, Farmstead Blueprint US$27), Knitting Bible (170), Gift Box Blueprint (280), Mini Bible Collection (140) y Craftify (116), todas TSL con checkout y menos de 2.000 seguidores · ver [[caza-de-ofertas]]
 - [2026-11-28 — Descripción de los ads de +500 Actividades ABA (LATAM)](../OUTPUTS/2026-11-28-descripcion-ads-aba-tools-LATAM.md) — el texto único del ganador traducido, dos cortas (mecanismo y terapia de mesa) y seis de dos renglones, una por hook de la tanda · ver [[actividades-aba-naturalistas]]
 - `OUTPUTS/2026-11-28-quiz-caminata-japonesa.html` — quiz de Caminata Japonesa ([[caminata-japonesa]])

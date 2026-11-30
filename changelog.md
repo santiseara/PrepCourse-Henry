@@ -12,7 +12,7 @@
 
 ## 2026-11-30
 - **Regla nueva (Santiago):** se trabaja SIEMPRE en su Mac y con su Google; no se abre nada fuera de su computadora (ni navegador remoto, ni sandbox en la nube, ni otra cuenta). Si la extensión de Chrome se cuelga, se reintenta con `browser_batch` y se le pide reconectar; no se cambia de navegador. Sumada a `WIKI/como-trabajar-con-santiago.md` y a la memoria `laburar-en-su-compu`.
-- **Caza mercado inglés (en curso):** verificadas Emma Girard (Print & Sell, 190 ads, TSL en Impultienda, US$26,99 de US$197) y Clara Hayes (acuarela, floralsketch.com, 110 ads, 67 días). Reservas: Master Crafts DIY (160 ads, 321 días, pero Shopify) y The Clay Blueprints (93 ads, Shopify). Caída: Daniel Brooks = Welder's Treasure, ya clonado. Quedan por cerrar WoodSense (54 ads en "cut list"), The Weekend Fabricator y WoodHive: la extensión de Chrome se cayó en plena caza.
+- **Caza mercado inglés, 2ª pasada (5 ofertas nuevas):** Print & Sell / Emma Girard (190 ads, TSL Impultienda, US$26,99 de US$197), Photzy (260 ads, ads activos desde sep 2025, fichas de fotografía a US$7), PsychAtlas / Zentra Digital (78 ads, 210 fichas de DSM-5-TR, US$27 de US$97), Clara Hayes (110 ads, acuarela, US$32 de US$79) y Master Crafts DIY (160 ads, 321 días, 8 idiomas, pero Shopify). Caídas: Daniel Brooks = Welder's Treasure (repetida), Weekend Fabricator (otro clon argentino del mismo pack, 640 ads), Mastering.com (binder físico), WoodSense y WoodHive (apps). Veta nueva: fichas de estudio y de oficio. Output en `OUTPUTS/2026-11-30-caza-ingles-cinco-ofertas.md`.
 
 ## 2026-11-29 (III) — Solar Studio EN: descripción de los ads
 

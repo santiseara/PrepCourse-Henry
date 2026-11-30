@@ -246,19 +246,7 @@ lst = f'{tmp}/all.txt'; open(lst, 'w').write(''.join(f"file '{p}'\n" for p in pa
 # el concat se re-encodea a CFR real (regla del 27/11: con -c copy el overlay congela el fondo)
 run([FF, '-v', 'error', '-y', '-f', 'concat', '-safe', '0', '-i', lst,
      '-fps_mode', 'cfr', '-r', str(FPS), '-c:v', 'libx264', '-preset', 'veryfast', '-crf', '16', f'{tmp}/cat0.mp4'])
-# BARRA INFERIOR FIJA (clon del ganador): el video ocupa el 70,2 % de arriba y abajo va la barra verde.
-if P.get('barra'):
-    BH_ = P.get('barra_h', 574)          # 29,8 % de 1920, medido sobre sus ads
-    VH_ = H - BH_
-    run([FF, '-v', 'error', '-y', '-i', f'{tmp}/cat0.mp4', '-loop', '1', '-i', F(P['barra']),
-         '-filter_complex',
-         f"[0:v]scale={W}:{VH_}:force_original_aspect_ratio=increase,crop={W}:{VH_},setsar=1[v];"
-         f"color=c=0x{P.get('barra_bg','123B17')}:s={W}x{H}:r={FPS}[bg];[bg][v]overlay=0:0[b1];"
-         f"[1:v]scale={W}:{BH_}[bar];[b1][bar]overlay=0:{VH_}:shortest=1[o]",
-         '-map', '[o]', '-r', str(FPS), '-c:v', 'libx264', '-preset', 'veryfast', '-crf', '16',
-         f'{tmp}/cat.mp4'])
-else:
-    os.replace(f'{tmp}/cat0.mp4', f'{tmp}/cat.mp4')
+os.replace(f'{tmp}/cat0.mp4', f'{tmp}/cat.mp4')
 
 # 4) placas en PNG (hook, etiquetas, precio, plano, placa final)
 def font(sz, path=FONT): return ImageFont.truetype(path, sz)
@@ -310,20 +298,25 @@ def png_money(o, path):
     im.save(path)
 
 def png_hook(txt, path):
-    """Su titular de arranque: SIN caja, mayuscula, renglon 1 blanco y renglon 2 AMARILLO,
-    con borde negro grueso para que se lea sobre cualquier b-roll.
-    El texto se parte con | ("YOUR LASER SITTING IDLE|EARNS YOU NOTHING")."""
+    """Su caja de hook: rectangulo AMBAR con el texto en NEGRO, dos renglones, arriba.
+    El texto se parte con | ("POR QUE UNA OBRA|TERMINA COSTANDO EL DOBLE")."""
     im = Image.new('RGBA', (W, H)); d = ImageDraw.Draw(im)
+    AMBAR = P.get('hook_bg', (232, 163, 61))
     lines = [l.strip().upper() for l in txt.split('|') if l.strip()]
-    f = font(P.get('hook_size', 96), BC)
-    while max(d.textlength(l, font=f) for l in lines) > 960 and f.size > 46:
-        f = font(f.size - 3, BC)
-    lh = int(f.size * 1.08); y0 = P.get('hook_y', 180)
+    f = font(P.get('hook_size', 74), BC)
+    MAXW = P.get('hook_w', 900)
+    while max(d.textlength(l, font=f) for l in lines) > MAXW and f.size > 34:
+        f = font(f.size - 2, BC)
+    lh = int(f.size * 1.12)
+    pad_x, pad_y = 26, 14
+    y0 = P.get('hook_y', 250)
     for i, l in enumerate(lines):
-        col = (255, 255, 255) if i % 2 == 0 else ORANGE
-        d.text((W / 2 + 6, y0 + i * lh + 7), l, font=f, fill=(0, 0, 0, 170), anchor='mt')
-        d.text((W / 2, y0 + i * lh), l, font=f, fill=col, anchor='mt',
-               stroke_width=7, stroke_fill=(0, 0, 0))
+        tw = d.textlength(l, font=f)
+        x0 = (W - tw) / 2 - pad_x
+        yy = y0 + i * (lh + 10)
+        d.rectangle((x0 + 7, yy + 8, x0 + tw + 2 * pad_x + 7, yy + lh + 2 * pad_y + 8), fill=(0, 0, 0, 90))
+        d.rectangle((x0, yy, x0 + tw + 2 * pad_x, yy + lh + 2 * pad_y), fill=AMBAR + (252,))
+        d.text((W / 2, yy + pad_y), l, font=f, fill=(22, 18, 10), anchor='mt')
     im.save(path)
 
 def png_flecha(o, path):
@@ -703,6 +696,15 @@ elif AV:
            f"[0:v][1:v]overlay=0:0:format=auto[ovv];[ovv][av]overlay={ax}:{ay}:shortest=0[ov];")
 else:
     pre = "[0:v][1:v]overlay=0:0:format=auto[ov];"
+# BARRA INFERIOR FIJA (clon del ganador): el video ocupa el 70,2 % de arriba y abajo la barra verde.
+if P.get('barra'):
+    BH_ = P.get('barra_h', 574); VH_ = H - BH_
+    av_in = ['-loop', '1', '-i', F(P['barra'])] + av_in
+    idx_av = 3 if AV else 2
+    pre = (f"[0:v]scale={W}:{VH_}:force_original_aspect_ratio=increase,crop={W}:{VH_},setsar=1[vt];"
+           f"color=c=0x{P.get('barra_bg','143B19')}:s={W}x{H}:r={FPS}[bg];"
+           f"[bg][vt]overlay=0:0:shortest=1[b1];[2:v]scale={W}:{BH_}[bar];"
+           f"[b1][bar]overlay=0:{VH_}:shortest=1[base];") + pre.replace('[0:v]', '[base]')
 run([FF, '-v', 'error', '-y', '-i', f'{tmp}/cat.mp4', '-i', f'{tmp}/ov.mov'] + av_in + ['-filter_complex',
      pre + f"[ov]ass={tmp}/subs.ass:fontsdir={FD}[s0];"
      + (f"color=c=0x{'%02X%02X%02X' % GREEN}:s={W}x14:r={FPS}[pb];[s0][pb]overlay=x='-W+W*t/{L:.3f}':y=0:shortest=1[v]" if P.get('progress') else "[s0]null[v]"),

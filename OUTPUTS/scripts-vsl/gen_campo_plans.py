@@ -52,29 +52,29 @@ def velocidad(n):
 
 # hook: la caja ambar de arriba, dos lineas, igual que la de ellos
 V = {
- 1: dict(hook=['POR QUE UNA OBRA', 'TERMINA COSTANDO EL DOBLE'], hasta='adivinar',
+ 1: dict(hook=['POR QUÉ UNA OBRA', 'TERMINA COSTANDO EL DOBLE'], hasta='adivinar',
          fichas=[('gallineros', 'gallinero'), ('galpones', 'galpon'), ('invernaderos', 'invernadero')],
-         anc=[('madera', 'madera', 0), ('medida', 'obra', 0), ('comprar', 'ferreteria', 0),
-              ('experiencia', 'obra', 0, 1), ('celular', 'obra', 0, 2)]),
- 2: dict(hook=['LA LISTA DE OBRAS', 'QUE VENIS POSTERGANDO'], hasta='postergando',
+         anc=[('madera', 'obra', 0), ('medida', 'obra', 0, 1), ('comprar', 'obra', 0, 2),
+              ('experiencia', 'gallinero', 0), ('celular', 'gallinero', 0, 1)]),
+ 2: dict(hook=['LA LISTA DE OBRAS', 'QUE VIENES POSTERGANDO'], hasta='postergando',
          fichas=[('gallinero', 'gallinero'), ('cobertizos', 'deposito'), ('agua', 'agua')],
-         anc=[('cabras', 'cabras', 0), ('herramientas', 'obra', 0), ('corrales', 'corral', 0),
-              ('viaje', 'ferreteria', 0), ('bonos', 'obra', 0, 1)]),
+         anc=[('cabras', 'aves', 0), ('herramientas', 'obra', 0), ('corrales', 'gallinero', 0),
+              ('viaje', 'obra', 0, 1), ('bonos', 'campo', 0)]),
  3: dict(hook=['TU CAMPO, PLANIFICADO', 'ANTES DE GASTAR UN PESO'], hasta='materiales',
          fichas=[('gallinero', 'gallinero'), ('planos', 'corral')],
-         anc=[('cabras', 'cabras', 0), ('huerta', 'huerta', 0), ('ciegas', 'obra', 0),
-              ('terreno', 'campo', 0), ('obra', 'obra', 1, 1)]),
+         anc=[('cabras', 'aves', 0), ('huerta', 'campo', 0), ('ciegas', 'obra', 0),
+              ('terreno', 'gallinero', 0, 1), ('medidas', 'obra', 0, 1)]),
  4: dict(hook=['EMPEZASTE CON SEIS GALLINAS', 'Y AHORA QUIEREN CABRAS'], hasta='cabras',
          fichas=[('gallineros', 'gallinero'), ('corral', 'corral'), ('deposito', 'deposito')],
-         anc=[('gallinas', 'gallinero', 0), ('cabras', 'cabras', 0), ('bebederos', 'agua', 0),
+         anc=[('gallinas', 'aves', 0), ('cabras', 'aves', 0, 1), ('bebederos', 'agua', 0),
               ('tamano', 'obra', 0), ('campo', 'campo', 0)]),
- 5: dict(hook=['LA PRIMERA HELADA', 'SE LLEVO MEDIA HUERTA'], hasta='huerta',
+ 5: dict(hook=['LA PRIMERA HELADA', 'SE LLEVÓ MEDIA HUERTA'], hasta='huerta',
          fichas=[('invernadero', 'invernadero'), ('apiario', 'agua')],
-         anc=[('comida', 'huerta', 0), ('temporada', 'campo', 0), ('abejas', 'huerta', 0, 1),
-              ('familia', 'campo', 0, 1), ('tierra', 'huerta', 0, 2)]),
+         anc=[('comida', 'aves', 0), ('temporada', 'campo', 0), ('abejas', 'gallinero', 0),
+              ('familia', 'aves', 0, 1), ('tierra', 'gallinero', 0, 1)]),
  6: dict(hook=['EL PLANO GRATIS', 'QUE NO SIRVE PARA NADA'], hasta='comprar',
          fichas=[('gallineros', 'gallinero')],
-         anc=[('gallinero', 'gallinero', 0), ('medidas', 'obra', 0), ('cercas', 'corral', 0)]),
+         anc=[('gallinero', 'gallinero', 0, 1), ('medidas', 'obra', 0), ('cercas', 'obra', 0, 1)]),
 }
 FICHA_PNG = {'gallinero': 'gfx/ficha_gallinero.png', 'galpon': 'gfx/ficha_galpon.png',
              'corral': 'gfx/ficha_corral.png', 'deposito': 'gfx/ficha_deposito.png',
@@ -92,7 +92,7 @@ for n, cfg in V.items():
         w, grupo, occ = a[0], a[1], a[2]; idx = a[3] if len(a) > 3 else 0
         x = ancla(w, grupo, occ, idx + n)
         if x: anchors.append(x)
-    fi = ancla('x', 'obra', 0, n) or ancla('x', 'broll', 0, n)
+    fi = ancla('x', 'obra', 0, n) or ancla('x', 'gallinero', 0, n)
     plan = dict(
         vo=f'voces/V{n}.wav', script=f'guiones/V{n}.txt', lang='es',
         speed=velocidad(n), silence=[0.26, 0.12], cut=[1.9, 2.4, 2.9], words=3,
@@ -101,7 +101,7 @@ for n, cfg in V.items():
         base='&H00FFFFFF&', hi='&H0000E0FF&', hibox='&H0000E0FF&', hibord=0,
         capy=1120, pop=True, font='Montserrat ExtraBold', fsize=62, spacing=2,
         outline=7, shadow=2, margin=70,
-        hook=' '.join(cfg['hook']), hook_size=74, hook_y=250, hook_until=cfg['hasta'],
+        hook='|'.join(cfg['hook']), hook_size=74, hook_y=250, hook_until=cfg['hasta'],
         seed=n * 977, usage='usage.json', whoosh=[], flash=0,
         clips=clips, pool=pool, anchors=anchors,
         first=[fi[2], fi[3]] if fi else None, sfx=[],

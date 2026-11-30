@@ -71,7 +71,7 @@ ANCLAS = {
     5: [('contornos', 0, 'h1'), ('etapa', 0, 'h3')],
     6: [('contorno', 0, 'h2'), ('páginas', 0, 'h1')],
 }
-ULTIMO = {1: 'c27', 2: 'c34', 3: 'c38', 4: 'c14', 5: 'c32', 6: 'c15'}
+ULTIMO = {1: 'c27', 2: 'c34', 3: 'c38', 4: 'c14', 5: 'c24', 6: 'c15'}
 
 usage = {}
 for n in range(1, 7):

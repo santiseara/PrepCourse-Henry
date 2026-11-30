@@ -781,3 +781,36 @@ extensión ni la cuenta: era **la duración de cada acción**.
 - `navigate` sin `tabId` crea el grupo solo y devuelve el id; sirve para arrancar cuando el grupo murió.
 - Las descargas se disparan **sin esperarlas**: un `setTimeout` escalonado por archivo que hace
   `fetch → blob → <a download>` y se devuelve al toque. Los 10 mp4 cayeron en `~/Downloads` igual.
+
+### 2026-11-30 · Tres cosas medidas armando [[acuarela-flores]] (Atelier Botánico, AR)
+
+- **En un nicho de escritorio, lo que caza el OCR del render no es un cartel: es el TECLADO.** De los
+  6 renders, el único texto ajeno real fue **"command" y "option"** de un teclado de Apple asomando arriba
+  a la izquierda en un clip de acuarela, más la **firma de la creadora** ("Jennifer…") pintada abajo a la
+  derecha de su propia hoja. Ninguna de las dos cosas la marca el filtro del pool (el teclado queda fuera
+  de la ventana muestreada y la firma mide dos píxeles). Regla: en nichos que se filman sobre un escritorio
+  (acuarela, lettering, scrapbook, uñas, bordado) al OCR del render hay que leerle también **las palabras
+  de teclado** (`command`, `option`, `shift`, `enter`) y **cualquier nombre propio** sobre la obra.
+- **La foto de referencia apoyada en el escritorio entra como un RECUADRO PEGADO.** Un clip impecable de
+  una camelia tenía, arriba del encuadre, la foto impresa que la artista estaba copiando: al recortar a
+  9:16 y hacerle zoom, eso se lee como una imagen superpuesta mal pegada, no como parte de la escena.
+  Se vio recién en el render y **no** en la hoja del pool, porque ahí el cuadro entero se mira chico.
+  Al pase a ojo del pool se le suma: *¿hay algo apoyado en el borde del encuadre que al recortar va a
+  parecer un overlay?*
+- ⛔⛔ **Antes de renderizar, al pool se le pasa el OCR entero a 2 cuadros/s y se MIRA la lista de textos.**
+  El filtro de ventana del 22/11 pregunta *¿este cuadro tiene texto?* y tira el cuadro; eso no alcanza para
+  una **marca de agua semitransparente**, que el OCR lee una vez cada diez cuadros y por lo tanto deja
+  ventanas "limpias" de sobra. En Atelier Botánico aparecieron recién en el render **tres marcas de
+  creadora** (`Katisiri ART`, `blissofcolours`, el handle `ahmarelle` impreso en la hoja) y un cartel
+  quemado en inglés. El barrido —2 cuadros por segundo de cada ventana, juntando los textos por clip y
+  mirando la lista— tarda tres minutos y los cazó los cuatro de una.
+  **Cómo se lee la lista:** el texto que se repite en 3+ cuadros y se parece al **nombre del creador** tira
+  el clip entero. Lo que se queda son las **marcas de material** (`REMBRANDT`, `MEEDEN`, `VAN GOGH`,
+  `Fabriano`), igual que en láser: el ganador también las muestra. Y lo que no es texto: en un clip las
+  "letras" eran los **números de una plancha de corte** (`$80:000`).
+  ⚠️ Una caja de producto con una **frase entera en otro idioma** (*"Woodless Watercolour Pencils"*) sí se
+  cae, aunque sea marca de material: es la regla del 30/10 (el cartel también habla).
+- 🐞 **El OCR del render inventa texto sobre fondos desenfocados.** Marcó *"ORESSO"* y *"OBLESSO"* en dos
+  cuadros de un plano cuyo tercio superior es una pared beige fuera de foco: ampliado al 200 % no hay una
+  sola letra. Antes de tirar un clip por un hallazgo del OCR, **se mira el cuadro ampliado**; un texto que
+  aparece una o dos veces y con grafía distinta cada vez suele ser ruido del detector, no un cartel.

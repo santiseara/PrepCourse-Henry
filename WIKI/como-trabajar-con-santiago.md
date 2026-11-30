@@ -281,3 +281,13 @@ Santiago: *"Labura siempre en mi Google, en el de searasantiago58@gmail.com. En 
 - Si la pestaña abre con otra cuenta, se cambia de cuenta **antes** de trabajar; no se genera nada
   en una cuenta ajena "porque ya estaba abierta".
 - Su cuenta es **searasantiago58@gmail.com**.
+
+### 🐞 2026-11-30 · El tope del conector de Drive son ~7 MB, también con la referencia `sha256:`
+Subiendo la tanda de [[acuarela-flores]] probé un mp4 de **9,57 MB** pasando `base64Content` como
+`sha256:<hash>:<ruta>` (la forma que evita mandar el base64 entero) y el servidor contestó igual
+**`Request payload size exceeds the limit: 10000000 bytes`**. O sea que la referencia ahorra el viaje del
+base64 por el chat, pero **no levanta el límite**: el techo del archivo sigue siendo el de la regla del
+18/11, ~7 MB.
+- **El objetivo que entra es 5,4 MB** (confirmado el 20/11 con 5,5). A 6,8 MB el conector ya falla.
+- ⏱️ **`-preset veryslow` a 1080x1920 tarda ~17 minutos por video**: para una tanda de seis son casi dos
+  horas. Con **`-preset slow`** la diferencia de calidad a 1 Mbps no se ve y tarda menos de la mitad.

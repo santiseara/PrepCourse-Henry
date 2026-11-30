@@ -129,6 +129,26 @@ diciembre, los diez cuadritos para regalar. El gancho y el cuerpo quedan calcado
   ExtraBold 66. **Sin caja de hook, sin chips y sin placa de cierre**, igual que ellos. Cortes de 2,2 a
   3,0 s. Cama `nastelbom` a −6 con ducking 6.
 
+## ✅ Entrega (30/11)
+Los 6 en `~/Desktop/acuarela-flores/anuncios/` como **`30-11 - 1`** a **`30-11 - 6`** (másters de ~30 MB) y
+en el Drive, `Ebook Dami / Ebook Atelier Botanico (ARGENTINA) / Videos terminados`, nombrados por el arranque
+de su gancho y recomprimidos a 5,6 MB (PSNR 36,7 dB contra el máster: se nota apenas en las texturas del
+papel, Meta recomprime igual).
+
+| # | Gancho | Largo |
+|---|---|---|
+| 1 | Esta flor parece complicadísima | 43,7 s |
+| 2 | ¿No sabés por dónde empezar con la acuarela? | 44,2 s |
+| 3 | No necesitás saber por dónde empezar | 39,0 s |
+| 4 | Mirás la hoja en blanco con la caja abierta | 44,1 s |
+| 5 | La caja de acuarelas sigue en el cajón | 40,2 s |
+| 6 | Lo difícil nunca fue pintar | 45,2 s |
+
+**Costaron tres re-renders completos de la tanda**, todos por material sucio que el filtro del pool no ve y
+el render sí: el teclado y la firma de la creadora, la foto de referencia que al recortar parece un overlay,
+y tres marcas de agua semitransparentes. El barrido del pool a 2 cuadros/s (regla nueva en
+[[guiones-y-anuncios]]) los habría cazado todos en la primera vuelta.
+
 ## Preguntas abiertas
 - ¿Entra también el formato sin locución (41 s de pintura + un cartel) como séptima pieza de testeo?
 - ¿Se arma landing propia en Impultienda o se manda a un quiz?

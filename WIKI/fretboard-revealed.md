@@ -45,19 +45,32 @@
 - **Nombre:** **The Fretboard Revealed**, US$25, mercado inglés.
 - **6 guiones, un gancho distinto cada uno**, y dos de ellos avatar clonados del Cuerpo D:
 
-| # | Formato | Cuerpo | Gancho | Palabras |
-|---|---|---|---|---|
-| 1 | 🎭 Avatar | D | *If you play guitar, stop scrolling and look at this* (orden directa) | 79 |
-| 2 | 🎭 Avatar | D | *Twelve years of guitar, and nobody ever showed me this* (identidad + tiempo) | 82 |
-| 3 | Voz en off | A | *Open this book on any page and look* (demostración) | 108 |
-| 4 | Voz en off | B | *At the barbecue somebody picks up the guitar… and it isn't you* (escena social) | 110 |
-| 5 | Voz en off | C | *You print the chords out and clip them to a music stand* (objeto de vergüenza) | 112 |
-| 6 | Voz en off | B/C | *The singer says let's take it down a tone* (escena con un tercero) | 118 |
+| # | Formato | Cuerpo | Gancho | Palabras | Duración |
+|---|---|---|---|---|---|
+| 1 | 🎭 Avatar | D | *If you play guitar, you need to see this* (orden directa) | 68 | 25 s |
+| 2 | 🎭 Avatar | D | *Twelve years of guitar and nobody ever showed me this* (identidad + tiempo) | 66 | 24 s |
+| 3 | Voz en off | A | *Open this book on any page* (demostración) | 95 | 35 s |
+| 4 | Voz en off | B | *At the barbecue somebody picks up the guitar… and it isn't you* (escena social) | 104 | 38 s |
+| 5 | Voz en off | C | *You print the chords out and clip them to a music stand* (objeto de vergüenza) | 107 | 39 s |
+| 6 | Voz en off | B/C | *The singer says let's take it down a tone* (escena con un tercero) | 98 | 36 s |
 
 - **Banners de los dos avatares** (van en el montaje, no en el guion): V1 → `PLAY BY EAR? LOOK AT THIS`. V2 → `YOU DON'T COUNT NOTES. YOU SEE THEM.`
 - **Voz: hombre (Orus)** — nicho de guitarristas autodidactas, y el avatar de ellos es hombre. Modelo `gemini-2.5-flash-preview-tts` para que el F0 dé de hombre (regla del 26/11).
 - **Sin precio en el video**, igual que ellos.
 - Guiones EN + ES: `OUTPUTS/2026-11-30-guiones-fretboard-revealed-EN.md` y `-ES.md`. El texto principal clonado va al final de los dos archivos.
+
+### El largo medido de sus videos (30/11)
+
+Sobre los 22 transcriptos, y contra las 298 duraciones del catálogo: **mínimo 26 s, mediana 31 s, p75 36 s, máximo 50 s**.
+
+| Cuerpo | Duración | Palabras | Ritmo |
+|---|---|---|---|
+| 🎭 Avatar (D) | **26,2 s en los nueve** | **68** | 156 ppm |
+| Escena social (B) | 28-37 s | 83-106 | 169-177 ppm |
+| Libro (A) | 35-37 s | 87-99 | 149-158 ppm |
+| Atril (C) | 37 s | 103 | 167 ppm |
+
+El avatar es **el formato más corto y el más rígido**: los nueve duran exactamente lo mismo y dicen exactamente las mismas 68 palabras. Lo único que cambia es la cara y el banner.
 
 ## Pendiente
 

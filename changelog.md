@@ -13,6 +13,9 @@
   celeste en la cohorte vieja, amarillo en la nueva, banner de gancho de 4 s en los avatares).
 - **Tanda 1 de 6 guiones** en `OUTPUTS/2026-11-30-guiones-fretboard-revealed-EN.md` y `-ES.md`: dos con
   avatar clonados del cuerpo D y cuatro de voz en off, un gancho distinto cada uno, sin precio.
+- Medido el largo real del ganador (mediana 31 s; **los nueve ads con avatar duran 26,2 s y 68 palabras
+  exactas**) y reescritos los seis a su medida: 24-25 s los de avatar, 35-39 s los de voz en off. Queda
+  como regla en `WIKI/guiones-y-anuncios.md`: cuando se clona, el largo sale de medir al ganador.
 
 ## 2026-11-30 (III) — Atelier Botanico: los 6 videos de la tanda 1
 

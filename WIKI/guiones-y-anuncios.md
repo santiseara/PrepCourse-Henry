@@ -661,6 +661,12 @@ Avatar V):
   - **El arreglo no es tirar el clip:** `edit_anes.py` suma **`fixflip`** por clip (se da vuelta SIEMPRE, y se combina con el espejado normal por XOR). Un clip espejado de origen se endereza y queda usable.
   - En un nicho con carteles y marcas de equipo conviene además **apagar el espejado de toda la tanda** (`"flip": false` en el plan): es la regla del 24/11 de [[fuga-perfecta]] llevada del clip al ad entero.
 
+- 📏 **2026-11-30 · El largo de un clon sale de MEDIR al ganador, no de la regla de la casa.** Santiago, sobre la tanda 1 de [[fretboard-revealed]]: *"¿Son así de cortos los originales?"*. Yo había escrito los seis con el largo de casa (45-50 s, 130-145 palabras) sobre un ganador que corre **mediana de 31 s**.
+  - **Cómo se mide, y cuesta un minuto:** la duración de cada video sale del parámetro `efg` de la URL (base64 → `duration_s`), así que se tienen **las 298 duraciones sin bajar un solo archivo**; las palabras salen de las transcripciones. Con eso se arma la tabla de **segundos, palabras y ppm por cuerpo** antes de escribir.
+  - **El ritmo también se clona:** Il Manico Svelato corre a **149-158 ppm** en los cuerpos explicativos y a **169-177 ppm** en los de escena. Escribir "a 150 palabras por minuto" como regla general deja el guion largo en los formatos rápidos y corto en los lentos.
+  - ⛔ **Un formato de avatar puede ser rígido de verdad:** sus nueve ads con avatar duran **26,2 s exactos** y dicen **las mismas 68 palabras**. Lo único que rota es la cara y el banner. Clonar eso con 80 palabras ya es otro formato.
+  - La regla de la casa (45-50 s) sigue valiendo para una tanda propia. **Cuando se clona, manda la medición del ganador.**
+
 ## Relacionado
 [[scented-stones]] · [[angulos-publicitarios]] · [[biblioteca-de-prompts]] · [[como-trabajar-con-santiago]] · [[landings-funnels-y-upsells]]
 

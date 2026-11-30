@@ -189,9 +189,13 @@ for n in range(len(cuts) - 1):
                     + (6 if s[2] - s[1] < d * 0.75 else 0) + rnd.random())
         seg = min(cand, key=score)
     sid = f'{seg[0]}@{seg[1]}'; used.add(sid)
-    plan.append((seg[0], seg[1], seg[2], P.get('flip', True) and usage.get(sid, 0) % 2 == 1
-                 and not P['clips'][seg[0]].get('still')
-                 and P['clips'][seg[0]].get('flip', True)))   # 30/11: en un nicho con equipos y carteles el espejado escribe el texto al reves; 'flip': false en el plan lo apaga para toda la tanda
+    _c = P['clips'][seg[0]]
+    _base = (P.get('flip', True) and usage.get(sid, 0) % 2 == 1
+             and not _c.get('still') and _c.get('flip', True))
+    # 30/11: 'flip': false en el plan apaga el espejado de toda la tanda (en quirofano hay carteles
+    # y marcas de equipo); 'fixflip': true en un clip lo da vuelta SIEMPRE, para enderezar un clip
+    # que el creador grabo con la camara selfie y tiene los carteles al reves en origen.
+    plan.append((seg[0], seg[1], seg[2], bool(_base) ^ bool(_c.get('fixflip'))))
     usage[sid] = usage.get(sid, 0) + 1
 if upath: json.dump(usage, open(upath, 'w'), indent=0)
 print('planos:', ' '.join(f'{k}:{s:g}{"↔" if f else ""}' for k, s, e, f in plan))

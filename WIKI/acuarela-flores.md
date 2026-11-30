@@ -104,6 +104,31 @@ diciembre, los diez cuadritos para regalar. El gancho y el cuerpo quedan calcado
 - **Música:** `nastelbom-advertising-424209.mp3` (la de manualidades y hogar).
 - **Sin precio en el guion.**
 
+## 🎬 Producción de la tanda 1 (30/11)
+
+- **Producto:** se llama **Atelier Botánico** (nombre que puso Santiago el 30/11).
+- **Voz:** Sulafat (mujer, el nicho es de mujeres) con `gemini-3.1-flash-tts-preview`, bloque de estilo
+  rioplatense con los negativos de siempre y el contraste a propósito (*"las palabras hablan de calma,
+  pero ELLA NO ESTÁ CALMA"*), porque el contenido es de pintar despacio y el modelo lee el ánimo del texto.
+  Las seis verificadas: rioplatense de Buenos Aires, volumen normal, energía alta, sin leer el estilo.
+  🐞 A la cuarta voz el 3.1 dio **429 de cuota diaria**; V4 salió con `gemini-2.5-flash-preview-tts` y se
+  verificó igual.
+- **Ritmo:** las voces salieron a **179-210 ppm en crudo**, o sea ya por encima del objetivo. El `speed`
+  bajó a **0,95-1,04** en vez del 1,20 de costumbre: el ganador corre a ~160 ppm y este nicho es calmo.
+  Videos de **39 a 45 s**, dentro de su rango (30-51 s).
+- **Pool:** 117 clips de `#watercolorflowers` y `#watercolorpainting` → 54 con ventana limpia → **38**
+  después del pase a ojo. Lo que tiró el pase: **paisajes, arquitectura y bodegones** (el b-roll tiene que
+  mostrar *flores*, regla del 4/11), abstractos sucios, hojas casi en blanco y **un clip con la cara de un
+  nene** (regla del 22/11). 911 s limpios para 6 videos de 40 s.
+- **Hojas del producto:** tres páginas de referencia dibujadas por código (`gfx_acua.py`) clonando la suya
+  —cabecera de proyecto, título serif en carmín, bajada en itálica, Materiales y Colores sugeridos con seis
+  muestras, pastilla PUNTOS CLAVE y la grilla de pasos a la derecha— con las fotos sacadas de su propio
+  b-roll. Van **ancladas a la palabra** que las nombra, dos por video.
+- **Montaje:** `edit_acua.py` (el motor de `edit_anes.py`, todo lo específico en el plan). Subtítulo
+  **blanco en mayúsculas a y=1319**, 4 palabras, la que suena en **caja carmín `#D6303F`**, Montserrat
+  ExtraBold 66. **Sin caja de hook, sin chips y sin placa de cierre**, igual que ellos. Cortes de 2,2 a
+  3,0 s. Cama `nastelbom` a −6 con ducking 6.
+
 ## Preguntas abiertas
 - ¿Entra también el formato sin locución (41 s de pintura + un cartel) como séptima pieza de testeo?
 - ¿Se arma landing propia en Impultienda o se manda a un quiz?

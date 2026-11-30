@@ -656,6 +656,11 @@ Avatar V):
   - **Procedimiento:** 10 clips por tag, hoja de contactos, y recién ahí se baja la tanda **solo de los tags que dieron planos**. Cuesta cinco minutos y evita bajar y filtrar trescientos clips para tirar el 92 %.
   - El filtro automático **no caza lo que sobra acá**: los clips de comida, las caricaturas, el veterinario y el aparato de depilación que se colaron no tienen ni texto ni caras. Eso lo tira el ojo, siempre.
 
+- 🐞 **2026-11-30 · Un clip de TikTok puede venir ESPEJADO DE ORIGEN, y el texto al revés no siempre es culpa del editor.** En el V1 de [[anesthesia-study-system]] el OCR del render devolvió *"MOORXROW"*, *"XROW"* y *"CROJO FOOd"*. Lo primero que hice fue apagar el espejado del editor (`usage % 2`) y rehacer los seis videos: **salieron idénticos**. El cartel de la puerta decía *ANESTHESIA WORK ROOM* **al revés en el clip original**, porque el creador grabó con la cámara selfie del teléfono.
+  - **Cómo se distingue en un renglón:** si el texto al revés aparece en **todos** los usos del clip, es del origen; si aparece solo en la segunda vez que el plano entra, es el `usage % 2` del editor.
+  - **El arreglo no es tirar el clip:** `edit_anes.py` suma **`fixflip`** por clip (se da vuelta SIEMPRE, y se combina con el espejado normal por XOR). Un clip espejado de origen se endereza y queda usable.
+  - En un nicho con carteles y marcas de equipo conviene además **apagar el espejado de toda la tanda** (`"flip": false` en el plan): es la regla del 24/11 de [[fuga-perfecta]] llevada del clip al ad entero.
+
 ## Relacionado
 [[scented-stones]] · [[angulos-publicitarios]] · [[biblioteca-de-prompts]] · [[como-trabajar-con-santiago]] · [[landings-funnels-y-upsells]]
 

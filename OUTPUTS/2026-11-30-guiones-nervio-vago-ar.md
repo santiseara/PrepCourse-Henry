@@ -1,0 +1,28 @@
+Guion 1 - Este es tu nervio vago
+
+Este es tu nervio vago. Cuando el estrés de años te desborda, te apaga la energía. No por un día. Te puede dejar trabada así durante años. Y nadie lo revisa. Fuiste a tres, cuatro, cinco médicos. Te miran la tiroides, el hierro, el cortisol, y todo da bien. ¿Y entonces por qué no podés hacer la cena sin tener que acostarte después? Porque te revisan las piezas. No el sistema que les dice a esas piezas si pueden funcionar. Ese es tu nervio vago. Es como la térmica de tu casa. Y la tuya saltó. Por un virus, un divorcio, años con el tanque vacío. Y nunca se volvió a subir. Así que tu cuerpo quedó trabado en modo emergencia. Y en emergencia no produce energía: la guarda. Por eso no salís con suplementos, ni durmiendo más, ni a fuerza de voluntad. Tu nervio vago no entiende palabras. Entiende señales del cuerpo, cinco a quince minutos por día, en casa. Tocá abajo y completá el test de un minuto. Ves tu nivel de alerta y te armamos tu plan. Tu cuerpo no está roto. Solo necesita una señal que todavía no recibió.
+
+
+Guion 2 - La espalda
+
+Este nervio de acá te está drenando la energía. Y ningún análisis te lo va a mostrar. Fuiste a tres, cuatro, cinco médicos. Te miran la tiroides, el hierro, el cortisol, y todo da bien. ¿Y entonces por qué no podés hacer la cena sin tener que acostarte después? Porque te revisan las piezas. No el sistema que les dice a esas piezas si pueden funcionar. Ese es tu nervio vago. Es como la térmica de tu casa. Y la tuya saltó. Por un virus, un divorcio, años con el tanque vacío. Y nunca se volvió a subir. Así que tu cuerpo quedó trabado en modo emergencia. Y en emergencia no produce energía: la guarda. Por eso no salís con suplementos, ni durmiendo más, ni a fuerza de voluntad. Tu nervio vago no entiende palabras. Entiende señales del cuerpo, cinco a quince minutos por día, en casa. Tocá abajo y completá el test de un minuto. Ves tu nivel de alerta y te armamos tu plan. Tu cuerpo no está roto. Solo necesita una señal que todavía no recibió.
+
+
+Guion 3 - El esqueleto
+
+Este es el nervio vago. Va del cerebro al corazón, a los pulmones y a la panza. Fuiste a tres, cuatro, cinco médicos. Te miran la tiroides, el hierro, el cortisol, y todo da bien. ¿Y entonces por qué no podés hacer la cena sin tener que acostarte después? Porque te revisan las piezas. No el sistema que les dice a esas piezas si pueden funcionar. Ese es tu nervio vago. Es como la térmica de tu casa. Y la tuya saltó. Por un virus, un divorcio, años con el tanque vacío. Y nunca se volvió a subir. Así que tu cuerpo quedó trabado en modo emergencia. Y en emergencia no produce energía: la guarda. Por eso no salís con suplementos, ni durmiendo más, ni a fuerza de voluntad. Tu nervio vago no entiende palabras. Entiende señales del cuerpo, cinco a quince minutos por día, en casa. Tocá abajo y completá el test de un minuto. Ves tu nivel de alerta y te armamos tu plan. Tu cuerpo no está roto. Solo necesita una señal que todavía no recibió.
+
+
+Guion 4 - Las cuatro de la mañana
+
+Otra vez despierta a las cuatro de la mañana. Y no es insomnio. Es mi nervio vago. Fuiste a tres, cuatro, cinco médicos. Te miran la tiroides, el hierro, el cortisol, y todo da bien. ¿Y entonces por qué no podés hacer la cena sin tener que acostarte después? Porque te revisan las piezas. No el sistema que les dice a esas piezas si pueden funcionar. Ese es tu nervio vago. Es como la térmica de tu casa. Y la tuya saltó. Por un virus, un divorcio, años con el tanque vacío. Y nunca se volvió a subir. Así que tu cuerpo quedó trabado en modo emergencia. Y en emergencia no produce energía: la guarda. Por eso no salís con suplementos, ni durmiendo más, ni a fuerza de voluntad. Tu nervio vago no entiende palabras. Entiende señales del cuerpo, cinco a quince minutos por día, en casa. Tocá abajo y completá el test de un minuto. Ves tu nivel de alerta y te armamos tu plan. Tu cuerpo no está roto. Solo necesita una señal que todavía no recibió.
+
+
+Guion 5 - Todo me dio bien
+
+Me hice todos los análisis y todo me dio bien. ¿Entonces por qué estoy tan cansada? Porque te revisaron las piezas. Nadie revisó el nervio que las prende: tu nervio vago. Ese es tu nervio vago. Es como la térmica de tu casa. Y la tuya saltó. Por un virus, un divorcio, años con el tanque vacío. Y nunca se volvió a subir. Así que tu cuerpo quedó trabado en modo emergencia. Y en emergencia no produce energía: la guarda. Por eso no salís con suplementos, ni durmiendo más, ni a fuerza de voluntad. Tu nervio vago no entiende palabras. Entiende señales del cuerpo, cinco a quince minutos por día, en casa. Tocá abajo y completá el test de un minuto. Ves tu nivel de alerta y te armamos tu plan. Tu cuerpo no está roto. Solo necesita una señal que todavía no recibió.
+
+
+Guion 6 - La pileta
+
+Cuello duro, mareo frente a la pileta y dolor de cabeza. No es el cuello. Es tu nervio vago. Fuiste a tres, cuatro, cinco médicos. Te miran la tiroides, el hierro, el cortisol, y todo da bien. ¿Y entonces por qué no podés hacer la cena sin tener que acostarte después? Porque te revisan las piezas. No el sistema que les dice a esas piezas si pueden funcionar. Ese es tu nervio vago. Es como la térmica de tu casa. Y la tuya saltó. Por un virus, un divorcio, años con el tanque vacío. Y nunca se volvió a subir. Así que tu cuerpo quedó trabado en modo emergencia. Y en emergencia no produce energía: la guarda. Por eso no salís con suplementos, ni durmiendo más, ni a fuerza de voluntad. Tu nervio vago no entiende palabras. Entiende señales del cuerpo, cinco a quince minutos por día, en casa. Tocá abajo y completá el test de un minuto. Ves tu nivel de alerta y te armamos tu plan. Tu cuerpo no está roto. Solo necesita una señal que todavía no recibió.

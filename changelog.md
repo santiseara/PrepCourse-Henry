@@ -1,3 +1,11 @@
+## 2026-11-30 (VI) — Nervio Vago Argentina: análisis, quiz y tanda 1 de 6 videos
+
+- **Análisis** de *Patricia Vega MD* (80 ads activos en AR, todos a `nervio-vago.impultienda.ar`, 15 videos bajados y transcriptos): su hook ganador es **«Este es tu nervio vago»** (4 de sus 10 top son el mismo guion) y tienen un segundo cuerpo fijo (cuello duro / vértigo frente a la pileta). `OUTPUTS/2026-11-30-analisis-nervio-vago-ar.md`.
+- **Quiz:** clon del de hoy (37 pasos) a **33**, en **orquídea** (`#9B43CD`), **$16.990 tachado $39.999**, bandas de puntaje reescaladas, sin su Whop / A/B de precio / pixel / Supabase. Checkout `/checkout` hasta que Santiago pase el link. `OUTPUTS/scripts-quiz/build_nervio_vago_ar.py`.
+- **6 videos de Veo** (39-53 s): su guion apenas retocado, **cuerpo fijo de 10 tomas + 6 ganchos**, cuenta de Juan (US$ 12,17, quedan 3,74). Montaje nuevo con todas las correcciones de Caminata: `OUTPUTS/scripts-vsl/montar_veo.py`.
+- Wiki: nueva [[nervio-vago-ar]]; reglas nuevas en [[quizzes-reglas-de-armado]] (reescalar bandas, CDN anti-bots) y [[estilo-de-video-ia]]; [[apimart]] con el saldo.
+- Pendiente: link del checkout y reconectar Drive (`/mcp`) para subir la tanda.
+
 ## 2026-11-30 (V) — The Fretboard Revealed: los 6 videos de la tanda 1
 
 - Producidos los **6 ads**: dos con **avatar** clonando el cuerpo D del ganador (26-27 s, la misma

@@ -87,7 +87,7 @@ En un `<iframe>` de 390 px servido por `http.server`, recorrido entero por códi
 - Faltan los anuncios y el producto real. ✅ Descripción para ads lista: `OUTPUTS/2026-11-16-descripcion-ads-nervio-vago.md`.
 
 ## Relacionado
-[[quizzes-reglas-de-armado]] · [[gluteo-despierto]] · [[dancego]] · [[energia-vital]] · [[internacionalizacion]]
+[[nervio-vago-ar]] (la versión argentina del 30/11, con el quiz nuevo de 37 pasos) · [[quizzes-reglas-de-armado]] · [[gluteo-despierto]] · [[dancego]] · [[energia-vital]] · [[internacionalizacion]]
 
 ## Fuentes
 - `https://nervio-vago.impultienda.ar/` (bajado con `curl -sL` el 2026-11-16)

@@ -1066,3 +1066,14 @@ Vale para **todos** los contadores del quiz (portada y oferta): un timer en 00:0
 quiz está viejo. El fin guardado sigue sirviendo para lo que se inventó —que al navegar entre pasos no se regale tiempo
 nuevo—, pero sólo mientras esté vigente. Va de la mano de la regla de arranque de más arriba: **el quiz no hereda
 estado de la prueba anterior**, ni el paso ni el reloj.
+
+## 2026-11-30 · Sacar pantallas de un quiz por puntaje: reescalar las bandas
+Pedido de Santiago para [[nervio-vago-ar]]: *"sacale alguna slide que no veas muy necesaria, como para que quede un poco más corto"*.
+- **Primero las que no suman puntos** (placas que repiten otra placa, gráficos duplicados). Si sale una **pregunta con puntaje**, el máximo baja y las bandas de resultado quedan corridas hacia "leve": se **reescalan en proporción** (161 → 141 puntos: 0-45/46-85/86+ pasó a 0-39/40-74/75+) en **todas** las pantallas con `outcome` (perfiles + resultados), con `assert` de cuántas se tocaron.
+- Se verifica recorriendo **los tres caminos** (todas las primeras opciones, las del medio y las últimas) y viendo que cada uno cae en su perfil.
+
+## 2026-11-30 · El CDN de ImpulTienda frena a curl: imágenes y CSS desde su Chrome
+`curl` a `cdn.impultienda.ar` (y a `/_astro/*.css`) devuelve la página **"Just a moment…"** del control anti-bots con código 200 y 5,9 KB: **parece un archivo y es HTML**. Control obligatorio después de bajar: `file img/*` (tiene que decir imagen, no "HTML document").
+- **No se fuerza** con headers de navegador. Se bajan desde **su Chrome**: una página local (`http://127.0.0.1:<puerto>/` con un servidor de 20 líneas) hace `fetch` al CDN (responde con CORS) y POST al mismo servidor. Desde la página de la tienda no anda (Chrome bloquea la descarga y el fetch a `127.0.0.1` se cuelga).
+- El CSS `q-home.<hash>.css`: si el hash coincide con uno ya clonado, se reusa de ese entregable.
+- 🐞 Una barra fija que el motor cuelga del `<body>` (fuera de `.quiz-wrap`) hereda la fuente de la página: en el `custom_html` hay que fijarle la tipografía.

@@ -135,6 +135,8 @@ La regla general sigue ([[guiones-y-anuncios]]): nada de stock, nada de mockups,
   - **Control obligatorio antes de entregar:** duración del video contra largo del audio decodificado del `raw.mp4` (`ffmpeg -i raw.mp4 -vn -ac 1 -ar 48000 -f s16le - | wc -c` / 96000). Tiene que dar menos de 0,05 s de diferencia. Después del arreglo: 64,62 contra 64,62.
   - ⚠️ El video 1 (la pileta) también lo tenía, más leve (menos pedazos), y es lo que Santiago vio como "se traban al final".
 
+- **2026-11-30 · El montaje con las correcciones del 28/11 vive en el repo: `OUTPUTS/scripts-vsl/montar_veo.py <proyecto> <n> <salida>`.** El `montar_cj.py` de Caminata no estaba ni en el repo ni en el Escritorio (la carpeta se había borrado): se reescribió sobre los `bordes.json` de la skill y se usa para todo ad de Veo. Lee `VIDEOS = {n: (título, [ids])}` del `guion.py`, así una tanda de **cuerpo fijo + ganchos** sale de un solo banco de tomas. Además: **la hoja de contacto se mira siempre**, porque verif.py da r=1,00 aunque la toma traiga subtítulos quemados (C2 de [[nervio-vago-ar]]).
+
 ## Preguntas abiertas
 
 - ✅ **Resuelto el 11/11: sale de Veo 3.1 Fast por [[apimart]]** (mirá la Regla 0). Se probó `wan2.7-r2v` con voz de Gemini TTS como `reference_voice` y se descartó el mismo día: audio plano y visual que se nota. HeyGen queda para doblaje.

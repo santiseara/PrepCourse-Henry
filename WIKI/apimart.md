@@ -110,6 +110,9 @@ Para [[limpia-dolor]] había que reemplazar 4 videos de pacientes reales de un q
 - Las imágenes siguen baratas: retrato con `gpt-image-2` US$ 0,0085, edición con `gemini-nano-banana-2.1-ext` US$ 0,014.
 - **Cuenta de Juan Piñeiro** (la que pidió Santiago para Caminata Japonesa): `~/.config/apimart/juan.env`. Se carga con `set -a; . ~/.config/apimart/juan.env; set +a`. La de `~/.config/apimart/env` es otra cuenta.
 
+## 30/11 · Saldo de Juan después de Nervio Vago AR: US$ 3,74
+- 20 tomas de `veo3.1-fast` (sigue a **US$ 0,60**) + 10 imágenes = US$ 12,17. Alcanza para ~6 tomas más: una tanda nueva necesita carga. Ver [[nervio-vago-ar]].
+
 ## Preguntas abiertas
 
 - **Costo real medido el 11/11:** 3 ads de 22-26 s con 4-5 escenas cada uno (8 imágenes con gpt-image-2 + 18 tomas de wan2.7-r2v en 720P, con 3 regeneraciones) = **US$8,63**. O sea ~US$2,90 por ad.

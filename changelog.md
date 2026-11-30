@@ -1,3 +1,22 @@
+## 2026-11-30 (V) — The Fretboard Revealed: los 6 videos de la tanda 1
+
+- Producidos los **6 ads**: dos con **avatar** clonando el cuerpo D del ganador (26-27 s, la misma
+  duracion exacta que los suyos) y cuatro de **voz en off** (34 a 39 s), todos sin precio y sin placa
+  de cierre, como ellos.
+- **El producto no existe y se dibujo por codigo** (`gfx_fret.py`): tapa con sello 2026, cinco paginas
+  interiores con mastiles a colores y tres mockups de la app.
+- **El avatar sostiene NUESTRO libro:** foto generada en AI Studio con un libro liso y `libro_en_mano.py`
+  le estampa la tapa en perspectiva, con la luz de la escena y los dedos recuperados. HeyGen Avatar IV,
+  6 creditos por video, con la voz de Orus en vez de la de HeyGen.
+- **Pool de 27 planos:** 127 clips (115 de TikTok + 12 generados con `seedance_2_0` fast, 96 creditos)
+  -> 33 con ventana limpia -> 27 tras el pase a ojo. El TikTok de guitarra esta tomado por tutoriales
+  con tablatura quemada y por cursos de la competencia promocionandose adentro del clip.
+- **El primer plano de cada guion es su gancho** (patio con guirnaldas, atril con partitura, sala de
+  ensayo): se generaron a proposito. Queda como regla en `WIKI/guiones-y-anuncios.md`.
+- Control con OCR de Vision sobre el render entero de los seis: limpio, todo el texto en pantalla sale
+  de nuestras propias paginas.
+- Subidos al Drive en `Ebook Dami / Ebook The Fretboard Revealed (EN) / Videos terminados`.
+
 ## 2026-11-30 (IV) — The Fretboard Revealed: la oferta de guitarra despiezada y la tanda 1 de 6
 
 - Raspados con `biblioteca_cdp.py` los **318 ads activos** de `ilmanicosvelato.shop` (página **Acordes en

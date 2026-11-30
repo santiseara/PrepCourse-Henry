@@ -72,6 +72,30 @@ Sobre los 22 transcriptos, y contra las 298 duraciones del catálogo: **mínimo 
 
 El avatar es **el formato más corto y el más rígido**: los nueve duran exactamente lo mismo y dicen exactamente las mismas 68 palabras. Lo único que cambia es la cara y el banner.
 
+## La producción de la tanda 1
+
+- **Voces:** las seis con **Orus** (`gemini-2.5-flash-preview-tts`), **F0 130-152 Hz**, juez de casting *General American, hombre, volumen normal, 9-10/10*. El nicho es de hombres y el presentador de ellos también.
+- **Velocidad por cuerpo, no global:** cada guion se ajusta al ppm del cuerpo de ellos que clona (156 el avatar, 153 el del libro, 167 el del atril, 174 los de escena), y el `speed` sale de dividir. Los dos de avatar cayeron en **26,2 y 25,4 s**, la duración exacta de los suyos.
+- **El producto está dibujado por código** (`gfx_fret.py`): tapa con el sello *2026 EDITION* y las fichas 225/11/55/12, cinco páginas interiores con mástiles a colores (escala mayor, CAGED, los siete modos, acordes, octavas) y tres mockups de la app. La oferta todavía no existe.
+- **El avatar:** foto generada con Nano Banana en AI Studio (un hombre de unos 50 en una biblioteca, con una guitarra en la falda y un **libro liso** en la mano) y después `libro_en_mano.py` le estampa nuestra tapa en perspectiva sobre el libro, con la luz de la escena y los dedos recuperados. De ahí a **HeyGen Avatar IV** con nuestra voz: **6 créditos por video**.
+- **Pool: 27 planos.** 127 clips (115 de TikTok + 12 generados) → 33 con ventana limpia → **27 tras el pase a ojo**.
+- **Montaje clonado:** subtítulo en y=1580, mayúscula, blanco con borde negro, 3 palabras, la que suena en **#FBD700** (muestreado de su creativo 274), sin caja · banner negro de gancho los primeros segundos en los de avatar · pastilla amarilla `+ FREE APP` · **sin placa de cierre** y **sin precio**, igual que ellos.
+- **Duraciones:** 27,0 · 26,2 · 38,1 · 36,6 · 39,4 · 34,6 s. Las seis dentro de su rango (26-50, mediana 31).
+- **Control:** OCR de Vision sobre el render entero de los seis. Todo el texto en pantalla sale de nuestras propias páginas: ni un cartel de creador, ni marca de agua, ni promoción de competencia.
+- **Entregados en el Drive:** `Mi unidad / Ebook Dami / Ebook The Fretboard Revealed (EN) / Videos terminados`, cada uno nombrado por el arranque de su gancho. https://drive.google.com/drive/folders/1QMKAAtvOL-XbmIp1NWGLogHEhDs0Li8n
+- Scripts nuevos: `gfx_fret.py`, `libro_en_mano.py`, `ventanas_fret.py`, `gen_fret_plans.py`, `edit_fret.py`, `gen_fret_avatar_plans.py`, `edit_fret_avatar.py`.
+
+## Lo que se aprendió acá
+
+- ⛔ **2026-11-30 · El nicho de guitarra en TikTok está tomado por los tutoriales Y por la competencia.** Rinde medido tag por tag: `#campfiresongs` **0 de 10** (dibujitos de Bob Esponja, águilas, coros), `#fingerstyle` **1 de 10**, `#acousticguitar` **3 de 10**. Lo que lo ensucia no es solo el texto quemado: son **tablaturas y cajas de acordes dibujadas encima del video** —justo lo que el producto dice que no hace falta— y **cursos de guitarra promocionándose adentro del clip** (*"Full Lesson at ActiveMelody.com"*, *"Tabs + voicings on Patreon"*). Hasta se coló la **captura de una app de mástil**, que es competencia directa. Es la regla del 17/11 de [[tarot-2-dias]] en otro nicho: cuando el b-roll vende lo mismo que nosotros, se cambia de fuente.
+  - Los tags de **escena** (`#busking`, `#openmic`, `#jamsession`) tampoco sirven: son covers cantando al micrófono, y una boca cantando abajo de nuestra voz en off no se puede usar.
+  - **Lo que resolvió:** 12 clips generados con `seedance_2_0` en modo `fast`, 720p, 9:16, 5 s, sin audio — **8 créditos cada uno, 96 en total**. Salen con el look exacto del ganador (hora dorada, cámara en mano, sin texto).
+- ⭐ **2026-11-30 · El primer plano no se sortea: ES el gancho.** En el primer render, V4 abría con unas manos cualquiera mientras la voz decía *"en el asado alguien agarra la guitarra"*. Con `first` en el plan, cada guion abre con la escena exacta de su gancho — el patio con guirnaldas, el atril con la partitura, la sala de ensayo con la cantante en el micrófono — y para eso se generan **esos tres planos a propósito**. La primera imagen tiene que ser la frase que se escucha.
+- 🐞 **2026-11-30 · Para estampar una tapa sobre una foto, PIL pide PERSPECTIVE, no QUAD.** `Image.QUAD` interpreta el cuadrilátero como la región **de origen**, así que pasarle las esquinas del destino devuelve un recorte de la tapa, no la tapa entera: el libro salió negro con unas rayas. Lo correcto es resolver los 8 coeficientes del mapeo **destino → origen** y usar `Image.PERSPECTIVE`.
+  - Y la tapa impresa **no se multiplica por la luminancia local**: el libro original era gris oscuro, así que el factor la apagaba entera. Va un atenuado suave (0,90) con un degradé que siga la luz de la escena, y los dedos se recuperan con una máscara de piel.
+- 🔧 **2026-11-30 · HeyGen no expone un `input[type=file]` para el audio: hay que inyectarlo.** El botón *"Elige un archivo de audio"* abre el diálogo nativo del sistema, que no se puede manejar. La salida: crear un `<input type=file>` propio en la página, cargarle el archivo con la herramienta de subida, y despachar un `drop` con un `DataTransfer` que lleve ese File a la zona del uploader. Funcionó a la primera con las dos voces.
+- ⏱️ **2026-11-30 · HeyGen mete 0,80 s de silencio al principio y devuelve el audio recomprimido.** Se le sube un mp3 chico de 32 kbps solo para el lipsync y después **se le reemplaza la pista** por el wav original precedido de 0,80 s de silencio. El desfase se mide por correlación cruzada de la envolvente, no se adivina.
+
 ## Pendiente
 
 - Producir los 6 videos: avatares en HeyGen (Avatar IV), b-roll de TikTok del nicho, montaje con su estilo (amarillo, banner de 4 s, pastilla de la app).

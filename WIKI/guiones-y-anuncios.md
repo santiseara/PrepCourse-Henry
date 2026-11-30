@@ -667,6 +667,14 @@ Avatar V):
   - ⛔ **Un formato de avatar puede ser rígido de verdad:** sus nueve ads con avatar duran **26,2 s exactos** y dicen **las mismas 68 palabras**. Lo único que rota es la cara y el banner. Clonar eso con 80 palabras ya es otro formato.
   - La regla de la casa (45-50 s) sigue valiendo para una tanda propia. **Cuando se clona, manda la medición del ganador.**
 
+- ⭐ **2026-11-30 · El PRIMER plano de un ad no se sortea: es el gancho.** En la tanda 1 de [[fretboard-revealed]] el primer render abría con unas manos cualquiera del pool mientras la voz decía *"en el asado alguien agarra la guitarra"*. El pool reparte bien el resto, pero el plano 1 es el que decide si frenan el scroll: va **forzado** (`first` en el plan) al clip que muestra la escena que se escucha.
+  - **Y si ese plano no existe, se consigue a propósito.** Los tres que abren V4, V5 y V6 —el patio con guirnaldas, el atril con la partitura, la sala de ensayo con la cantante en el micrófono— se generaron para eso. Cuesta 8 créditos cada uno y es el plano más caro de perder.
+- ⛔ **2026-11-30 · Hay nichos donde el b-roll de TikTok ES la competencia, y encima dibuja lo que vos decís que no hace falta.** Midiendo tag por tag en guitarra ([[fretboard-revealed]]): `#campfiresongs` **0 de 10**, `#fingerstyle` **1 de 10**, `#acousticguitar` **3 de 10**. Lo que lo ensucia:
+  - **tablaturas y cajas de acordes quemadas** sobre el video — justo lo que el producto promete volver innecesario, así que el plano argumenta en contra;
+  - **cursos de guitarra promocionándose adentro del clip** (*"Full Lesson at ActiveMelody.com"*, *"Tabs + voicings on Patreon"*) y hasta **la captura de una app de mástil**, competencia directa;
+  - los tags de **escena** (`#busking`, `#openmic`, `#jamsession`) son covers **cantando al micrófono**: una boca cantando debajo de una voz en off no se usa.
+  - Es la regla del 17/11 de [[tarot-2-dias]] con una vuelta más: no alcanza con que el nicho "venda guías", el problema es cuando **el propio b-roll muestra el método viejo**. Ahí se mide el rinde con 10 clips por tag y se pasa a generar.
+
 ## Relacionado
 [[scented-stones]] · [[angulos-publicitarios]] · [[biblioteca-de-prompts]] · [[como-trabajar-con-santiago]] · [[landings-funnels-y-upsells]]
 

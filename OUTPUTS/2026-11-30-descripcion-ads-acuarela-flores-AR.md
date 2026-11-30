@@ -54,3 +54,22 @@ Bonus incluidos. PDF para imprimir · Descarga instantánea.
 Para fin de mes tenés diez cuadritos terminados: uno colgado y nueve para regalar.
 
 👉 Elegí tu primera flor y abrí esa caja.
+
+
+=== DESCRIPCION FINAL (corta, la que va en los 6 ads) — 30/11 ===
+
+Mirás la hoja en blanco con la caja de acuarelas abierta y no sabés qué color tocar primero. 🌸
+
+No es que la acuarela sea difícil: nadie te mostró el orden. Atelier Botánico te lleva flor por flor — primero el contorno, después la mezcla, después el pincel.
+
+✓ 50 flores paso a paso, de pétalos simples a peonías y flores de campo
+✓ Contornos para calcar: no hace falta saber dibujar
+✓ Hojas de mezcla con el tono exacto de cada flor
+
+Más los bonus: Tarjetas de Técnica de Pincel y el Laboratorio de Mezclas.
+
+120 páginas. PDF para imprimir, acceso instantáneo.
+
+Para fin de mes tenés diez cuadritos terminados: uno colgado y nueve para regalar.
+
+👉 Elegí tu primera flor y empezá hoy.

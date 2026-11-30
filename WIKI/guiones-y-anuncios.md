@@ -651,6 +651,11 @@ Avatar V):
 - 🐞 **2026-11-20 · El techo real del conector de Drive es ~5,5 MB, no 7,3 MB.** Subiendo la tanda de [[crochet-painting]], los seis videos comprimidos a **7,15 MB** (payload base64 de 9,5 MB, teóricamente por debajo del tope de 10 MB) fallaron con **`EPROTO: The TLS handshake failed`**, dos veces seguidas y con el mismo archivo. Recomprimidos a **5,5 MB** entraron los seis a la primera. Regla: `comprimir_drive.py` apunta a **5,2 MB**, no a 6,8. Y un `EPROTO` en el conector **no es un problema de red**: es el archivo que no entra, así que no se reintenta igual, se recomprime.
 
 
+- ⛔ **2026-11-30 · Santiago: "¿por qué bajás tantos clips si después no los usás todos?" El rinde se mide POR TAG antes de bajar la tanda.** Armando [[anesthesia-study-system]] bajé **256 clips de 8 tags a ciegas**: pasaron el filtro 42 y el pase a ojo dejó **20**. Midiendo el rinde tag por tag, tres tags se llevaron **77 descargas para CERO planos** — `#anesthesia` (41 → 0), `#anesthesiatech` (28 → 0) y `#anesthesiology` (8 → 0): en TikTok son médicos hablando a cámara y memes del oficio. Lo que rindió fue el tag del **procedimiento**, no el de la especialidad: `#intubation` (29 → 7), `#surgicaltech` (41 → 7) y `#nurseanesthetist` (33 → 4).
+  - **El procedimiento se filma sin hablar; la especialidad se cuenta a cámara.** Es la misma lección del 23/11 de [[vrf-field-system]] (el tag del oficio, no la herramienta) con una vuelta más: entre el oficio y el acto concreto, **gana el acto concreto**.
+  - **Procedimiento:** 10 clips por tag, hoja de contactos, y recién ahí se baja la tanda **solo de los tags que dieron planos**. Cuesta cinco minutos y evita bajar y filtrar trescientos clips para tirar el 92 %.
+  - El filtro automático **no caza lo que sobra acá**: los clips de comida, las caricaturas, el veterinario y el aparato de depilación que se colaron no tienen ni texto ni caras. Eso lo tira el ojo, siempre.
+
 ## Relacionado
 [[scented-stones]] · [[angulos-publicitarios]] · [[biblioteca-de-prompts]] · [[como-trabajar-con-santiago]] · [[landings-funnels-y-upsells]]
 
@@ -757,3 +762,17 @@ Avatar V):
   - **Dos pasadas, no una.** La primera a `1k/medium` (1,25 creditos) es para ver si la composicion cerro; la segunda a `2k/high` (7 creditos) toma la primera **como referencia** y corrige ortografia y detalles. Pedirle todo de una a `2k` sale 6 veces mas caro por cada intento fallido.
   - **La Ñ y los acentos no los pone.** Tres pedidos seguidos escribieron "LA CABANA". Lo que funciona es **dibujar el acento por codigo**: se resta la `N` de la `Ñ` renderizadas en la misma tipografia, se escala el glifo de la tilde al ancho de la letra real (la proporcion tilde/N de la fuente) y se estampa con el color de tinta medido sobre el propio trazo. Una tilde de 17x8 px no se nota y evita quemar otra generacion.
   - **Los nombres y lugares que inventa son del mercado de la referencia.** La lista de pasajeros salio con Madrid, Barcelona y Sevilla porque el ad modelo es de España: en la segunda pasada se le dictan las filas exactas con ciudades argentinas.
+
+### 🐞 2026-11-30 · La extensión de Chrome se cae con las esperas largas, no con el navegador
+Barriendo la Biblioteca de Anuncios para [[acuarela-flores]], **cada acción devolvía `No tab with id` o
+`Tab is not in Claude's tab group`** y el grupo de pestañas se destruía entre llamada y llamada. No era la
+extensión ni la cuenta: era **la duración de cada acción**.
+- ⛔ **`computer: wait` mata el grupo de pestañas.** Y cualquier `javascript_tool` que tarde más de ~1 s
+  (un bucle de scroll con `await`, una transcripción, un `fetch` grande) hace lo mismo.
+- ✅ **Lo que funciona:** meter todo en **un solo `browser_batch`** donde cada paso es corto. Dentro del
+  batch, un paso que se cuelga devuelve `{}` y el batch **sigue**, así que el último paso (la extracción)
+  igual llega. Para que la página pagine, el que sirve es **`computer: scroll`**: devuelve una captura, y
+  ese segundo de ida y vuelta es justo el tiempo que la página necesita para traer la tanda siguiente.
+- `navigate` sin `tabId` crea el grupo solo y devuelve el id; sirve para arrancar cuando el grupo murió.
+- Las descargas se disparan **sin esperarlas**: un `setTimeout` escalonado por archivo que hace
+  `fetch → blob → <a download>` y se devuelve al toque. Los 10 mp4 cayeron en `~/Downloads` igual.

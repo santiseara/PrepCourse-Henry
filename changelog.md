@@ -1,3 +1,20 @@
+## 2026-11-30 (II) — Acuarela de flores (Clara Hayes → Argentina), análisis y tanda 1
+
+- Desarmada la oferta de **acuarela** de `floralsketch.com` (Clara Hayes). La página corre **dos** ofertas
+  (acuarela y dibujo a lápiz/naturaleza): Santiago pidió la de acuarela, que se aísla buscando por palabra
+  clave `floralsketch.com/pages/watercolor` (37 ads activos), no por anunciante.
+- Bajados y transcriptos sus **4 videos únicos** (51,2 s en 1:1 y 9:16, 30 s y 41,4 s sin locución). Corren
+  **un solo guion en tres largos**; el de 51 s está en 6 anuncios, dos con 3 duplicados.
+- Medida la edición: 720x1280, visual 100 % manos pintando, apertura con la flor terminada, subtítulo blanco
+  en mayúsculas con una palabra en caja carmín, dos insertos de hojas reales del producto, sin placa final.
+- Leída la landing: US$67 → US$27, garantía de 30 días, 120 páginas, 50 flores, 2 bonus.
+- Nueva página `WIKI/acuarela-flores.md` con la DNA del guion y los 6 ganchos que más corren.
+- **Tanda 1 argentina:** `OUTPUTS/2026-11-30-guiones-acuarela-flores-AR.md` (6 guiones en voseo, 123-133
+  palabras) y `OUTPUTS/2026-11-30-descripcion-ads-acuarela-flores-AR.md` (3 descripciones).
+- 🐞 La extensión de Chrome se caía en cada acción (`No tab with id`): la causa era la acción `wait` y
+  cualquier `javascript_tool` de más de ~1 s. Se resolvió metiendo todo en un `browser_batch` con pasos
+  cortos. Anotado para la próxima.
+
 ## 2026-11-30 — Planos para tu Campo (LATAM), tanda 1
 
 - Analizado **FARMSTEAD BUILD BLUEPRINT** (farmstead.dgdownload.com): 98 ads activos, 45 días, un solo

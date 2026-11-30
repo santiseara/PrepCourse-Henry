@@ -1,11 +1,13 @@
 # Índice del segundo cerebro
 
-> Lo mantiene Claude. No editar a mano. Última actualización: 2026-11-28.
+> Lo mantiene Claude. No editar a mano. Última actualización: 2026-11-30.
 > Dominio: **vender productos digitales low ticket con Meta Ads, salir rentable en el front y remonetizar con backend.**
 > ✅ = ya está en la WIKI · ⏳ = existe en tu wiki previa y todavía no lo subiste (la descripción viene de su índice).
 
 ## 🧠 Tu operación (empezar acá)
 - ✅ [[como-trabajar-con-santiago]] — **Leer primero.** Rol, herramientas, reglas de interacción y glosario.
+- 🆕 [[acuarela-flores]] — **Oferta nueva 🇦🇷 Argentina: acuarela de flores** (clon de Clara Hayes / `floralsketch.com/pages/watercolor`, US$27 de US$67): cuaderno imprimible de 120 páginas para pintar 50 flores. **37 ads activos sobre esa oferta, el más viejo del 26/09 → 65 días**; 4 videos únicos (uno en 6 anuncios con duplicados x3) y 20 estáticos; 12 textos principales. Guion único transcripto y despiezado, edición medida (subtítulo blanco en mayúsculas con caja carmín, insertos de las hojas del producto, sin placa de cierre). **Tanda 1 de 6 guiones en voseo del 30/11**, ganchos clonados y remate alineado a ingresos extra.
+- 🆕 [[anesthesia-study-system]] — **Oferta nueva 🇺🇸 inglés: Anesthesia Study System** (clon de Labdigital, `anesthesiastudysystem.dgdownload.com`, US$30 de US$60): 6 volúmenes + 5 bonos visuales de anestesia y cuidado perioperatorio en PDF. **Ganador viejo: 96 ads activos, el más antiguo del 7/10 → 54 días**, una página, un link, **un solo texto principal y un solo titular**. 51 videos (2 con avatar, el resto voz en off) + 45 estáticos. Sus 4 cuerpos despiezados sobre 19 transcripciones. **Tanda 1 de 6 ads de voz en off del 30/11**, visual 100 % TikTok del quirófano, voz Sulafat 205-231 Hz, motor `edit_anes.py`. Falta la landing nuestra.
 - 🆕 [[mini-bible-collection]] — **Oferta nueva 🇺🇸 inglés: Mini Bible Collection** a **US$21.99** (el ganador, Hannah Brooks, cobra $28). 141 ads / 41 videos despiezados: 4 cuerpos (pila de bonos, empezá a vender, POV cocina, objeción). **Tanda 1 de 6 ads del 29/11** con su b-roll IA, sin la avatar, todos apuntados a ingresos (motor `render_mb.py`).
 - 🆕 [[workshop-build-plans-en]] — **Workshop Build Plans (mercado inglés)**: la tanda de Plans d'Atelier en inglés americano, con dólares y pulgadas. 6 ads del 29/11, mockup re-titulado por código y páginas del plano con nuestra marca.
 - 🆕 [[solar-studio-en]] — **Solar Studio (mercado inglés)**: la misma tanda de Studio Solaire, en inglés británico. 6 ads del 29/11 con el mismo visual, la misma cama y los mismos ganchos (motor `render_en_ss.py`), voz Orus 3.8 a 133-148 Hz. US · CA · UK · AU · NZ.

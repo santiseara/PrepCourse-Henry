@@ -4,7 +4,7 @@
 - **Quiz:** clon del de hoy (37 pasos) a **33**, en **orquídea** (`#9B43CD`), **$16.990 tachado $39.999**, bandas de puntaje reescaladas, sin su Whop / A/B de precio / pixel / Supabase. Checkout `/checkout` hasta que Santiago pase el link. `OUTPUTS/scripts-quiz/build_nervio_vago_ar.py`.
 - **6 videos de Veo** (39-53 s): su guion apenas retocado, **cuerpo fijo de 10 tomas + 6 ganchos**, cuenta de Juan (US$ 12,17, quedan 3,74). Montaje nuevo con todas las correcciones de Caminata: `OUTPUTS/scripts-vsl/montar_veo.py`.
 - Wiki: nueva [[nervio-vago-ar]]; reglas nuevas en [[quizzes-reglas-de-armado]] (reescalar bandas, CDN anti-bots) y [[estilo-de-video-ia]]; [[apimart]] con el saldo.
-- Pendiente: link del checkout y reconectar Drive (`/mcp`) para subir la tanda.
+- Pendiente: link del checkout. La tanda NO se sube al Drive (pedido de Santiago).
 
 ## 2026-11-30 (V) — The Fretboard Revealed: los 6 videos de la tanda 1
 

@@ -39,7 +39,7 @@ Las imágenes y el CSS bajados con `curl` eran **la página del control anti-bot
 - 🐞 **B9 dijo "haz" en vez de "hacé"** (tuteo). Se reescribió la línea con **"completá"** (el arreglo de la skill) y salió bien a la primera.
 - 🐞 **El `ffprobe` de la Mac es un shim que solo devuelve la duración**: `montar_veo.py` lee los fps de `ffmpeg -i` y la duración real de la imagen contando cuadros decodificados.
 - 🐞 **El piso de 0,4 s se comía la primera palabra** en las tomas que arrancan con `prev` (C2 habla en el 0,14): el piso vale solo para tomas que arrancan de foto y nunca corta antes de la primera palabra.
-- ⚠️ **Drive no está conectado** (el conector pide `/mcp`): la tanda queda en el Escritorio hasta que Santiago lo reconecte.
+- **Drive: no se sube** (Santiago, 30/11: *"No, no lo subas"*). La tanda queda en el Escritorio.
 
 ## Preguntas abiertas
 - **El link del checkout** (Santiago lo pasa después).

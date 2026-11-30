@@ -1,3 +1,19 @@
+## 2026-11-30 (IV) — The Fretboard Revealed: la oferta de guitarra despiezada y la tanda 1 de 6
+
+- Raspados con `biblioteca_cdp.py` los **318 ads activos** de `ilmanicosvelato.shop` (página **Acordes en
+  Claro**, oferta italiana **Il Manico Svelato**): un link, un CTA, **un solo texto principal para 266
+  anuncios**, 298 videos distintos de 26 a 50 s y 19 estaticos. El mas viejo arranco el 17/10 (43 dias).
+- Transcriptos 22 videos con faster-whisper en italiano y armadas 5 hojas de contactos con las 298
+  miniaturas: salieron **4 cuerpos** (demostracion del libro, escena social "a vos no te pasan la
+  guitarra", el atril y las tablaturas, y el **avatar UGC con el libro en la mano**) y la matriz de ~50
+  ocasiones que usan como motor de ganchos.
+- Leida entera la landing: 225 paginas, 11 modulos, 55 ejercicios, 5 bonos para imprimir y la **app de
+  regalo** (bono 6, el diferencial de noviembre). US$19,90 de US$89,90.
+- Nueva pagina `WIKI/fretboard-revealed.md` con el analisis completo y el montaje medido (subtitulo
+  celeste en la cohorte vieja, amarillo en la nueva, banner de gancho de 4 s en los avatares).
+- **Tanda 1 de 6 guiones** en `OUTPUTS/2026-11-30-guiones-fretboard-revealed-EN.md` y `-ES.md`: dos con
+  avatar clonados del cuerpo D y cuatro de voz en off, un gancho distinto cada uno, sin precio.
+
 ## 2026-11-30 (III) — Atelier Botanico: los 6 videos de la tanda 1
 
 - Producidos los **6 ads de voz en off** (39 a 45 s) clonando el montaje de Clara Hayes: subtitulo blanco

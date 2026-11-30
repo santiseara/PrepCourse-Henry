@@ -184,6 +184,7 @@
 - [2026-11-28 — Descripción de los ads de +500 Actividades ABA (LATAM)](../OUTPUTS/2026-11-28-descripcion-ads-aba-tools-LATAM.md) — el texto único del ganador traducido, dos cortas (mecanismo y terapia de mesa) y seis de dos renglones, una por hook de la tanda · ver [[actividades-aba-naturalistas]]
 - `OUTPUTS/2026-11-28-quiz-caminata-japonesa.html` — quiz de Caminata Japonesa ([[caminata-japonesa]])
 - [2026-11-27 — Caza Brasil: cinco ofertas nuevas](../OUTPUTS/2026-11-27-caza-brasil-cinco-ofertas-nuevas.md) — Luana Oliveira (830 ads, R$10), Fiora Ferrara, Certiva Concursos, Carla Figurinhas y Chefe Fernanda Araujo, con links de la Biblioteca, las caídas por el filtro de 10.000 seguidores y las keywords de la tanda · ver [[caza-de-ofertas]]
+- [2026-11-29 — Descripción de los ads Solar Studio EN](../OUTPUTS/2026-11-29-descripcion-ads-solar-studio-EN.md) — A clon del texto único del ganador + B larga + C corta, EN (UK) + ES · ver [[solar-studio-en]]
 - [2026-11-29 — Guiones Mini Bible Collection EN, tanda 1](../OUTPUTS/2026-11-29-guiones-mini-bible-EN.md) — 6 clones de Hannah Brooks con ganchos de ingreso distintos, EN + ES con voseo · ver [[mini-bible-collection]]
 - [2026-11-29 — Guiones Workshop Build Plans EN, tanda 1](../OUTPUTS/2026-11-29-workshop-build-plans-en-guiones.md) — los 6 en inglés americano + ES con voseo · ver [[workshop-build-plans-en]]
 - [2026-11-29 — Guiones Solar Studio EN, tanda 1](../OUTPUTS/2026-11-29-solar-studio-en-guiones.md) — los 6 clones en inglés británico + ES con voseo y el texto principal · ver [[solar-studio-en]]

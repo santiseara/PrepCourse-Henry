@@ -1,3 +1,7 @@
+## 2026-11-29 (III) — Solar Studio EN: descripción de los ads
+
+- `OUTPUTS/2026-11-29-descripcion-ads-solar-studio-EN.md` (copia en `~/Desktop/solar-studio/anuncios/descripcion-ads.md`): A clon del texto único del ganador, B larga, C corta, inglés británico + ES con voseo. Sin precio.
+
 ## 2026-11-29 (III) — Workshop Build Plans: la tanda de Plans d'Atelier, en inglés
 
 Santiago, después de Solar Studio: *"ahora vamos a hacer la que hicimos ayer de Plans, en inglés también"*. Eligió el nombre **Workshop Build Plans** y acento americano con dólares.

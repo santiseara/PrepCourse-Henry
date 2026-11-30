@@ -30,6 +30,8 @@
 - **Juez de acento (`voz_en_control.py juez`, gemini-3.5-flash):** ad 4 → *Estuary English, native, 10/10*; ad 2 → *Standard Southern British, AI, 7/10*; ad 6 → *SSBE, ai, 6/10*. Los otros tres devolvieron 503 (modelo saturado). La tanda francesa se entregó con 5/10, así que esta sale mejor.
 - ⚠️ **Cuota de Gemini TTS:** el 3.1 dejó pasar dos pedidos y después devolvió 429 "per day". Da igual: el modelo que sirve para voz de hombre es el 3.8.
 
+- **Descripción de los ads (29/11):** A = el texto único del ganador, B larga con la lista de lo que hace, C corta. Sin precio: solo "pay once, no subscription". `OUTPUTS/2026-11-29-descripcion-ads-solar-studio-EN.md`.
+
 ## Preguntas abiertas
 - ¿La landing en inglés ya existe? Los guiones y la tarjeta final dicen **Solar Studio**; falta confirmar la URL.
 - ¿Se corre también la versión americana de la voz, o el testeo arranca solo con la británica?

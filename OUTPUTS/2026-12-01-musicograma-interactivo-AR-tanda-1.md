@@ -1,0 +1,97 @@
+MUSICOGRAMA INTERACTIVO - ARGENTINA - TANDA 1 (6 anuncios)
+Clon de Anna Majewska / muzykogram.com (Polonia). 137 ads activos desde el 4/11/2026.
+
+
+=========================================================
+LOS 3 DUPLICADOS DE ELLOS, CLONADOS EXACTOS (sin voz, solo musica + cartel)
+=========================================================
+
+Video 1 - su POV de 39,12 s (multiplano, caja blanca fija arriba los 39 s)
+
+POV: EL EJERCICIO DE LA HOJA SE TRABO.
+CONVERTIS LA PANTALLA EN UN RECREO ACTIVO.
+NADA PARA IMPRIMIR. NADA PARA PREPARAR.
+
+
+Video 2 - su plano unico de 26,11 s (caja blanca + dos pastillas que se relevan)
+
+Asi entrenamos
+la escucha activa
+con Mozart
+
+   pastilla a los 9,4 s:  2 minutos y toda la sala concentrada
+   pastilla a los 18,5 s: esto se llama musicograma - link abajo
+
+
+Video 3 - su plano unico de 35,31 s (cartel centrado en italica)
+
+Como entrenar
+la ESCUCHA ACTIVA
+con los chicos
+gracias a Mozart
+
+
+=========================================================
+LOS 3 CON VOZ EN OFF (sus otros tres angulos ganadores)
+=========================================================
+
+Video 4 - objecion (clon de su ad de 32,4 s)
+
+No se nada de musica. No tengo tiempo. Es lo que mas escucho de las senos. Y sabes que? Con el musicograma no necesitas saber ni una nota. Pones el video en la pantalla y los chicos siguen una linea de color con la mano, al ritmo de la musica clasica. La musica y la linea hacen todo por vos. Dos minutos, y la sala esta tranquila y lista para trabajar. Sin preparar nada. Sin imprimir nada. Tengo veinticinco musicogramas listos para vos, y salen baratisimo. Te dejo el link aca abajo.
+
+   cartel fijo arriba:
+   No sabes de musica
+   y no tenes tiempo?
+   No es ningun problema.
+
+
+Video 5 - desafio interactivo (clon de su ad de 39,6 s)
+
+Te tengo un desafio de quince segundos. Pone el dedo sobre el punto y no lo despegues. Lista? Arranca! Vas bien, segui la linea. Ahora mas rapido. Y? Llegaste hasta el final? Recien tus ojos, tu mano y tu atencion trabajaron juntos, al ritmo de la musica. Eso mismo hacen los chicos en dos minutos de musicograma: miran, escuchan y mueven la mano en el mismo tempo. Son veinticinco musicogramas listos. Lo pones en la pizarra, en la tele o en el celular, y listo. Te dejo el link aca abajo.
+
+   cartel fijo arriba:
+   DESAFIO DE 15 SEGUNDOS
+   Pone el dedo sobre el punto
+   y no lo despegues
+
+
+Video 6 - mecanismo del ritmo (clon de su ad de 37,0 s)
+
+Por que el ritmo funciona tan bien con los chicos? Porque el cerebro de un chico ama lo que puede anticipar. Cuando escucha un ritmo parejo, sabe lo que viene, y le resulta muchisimo mas facil bajar un cambio. El ritmo ordena el movimiento, y tambien ordena la atencion. El chico escucha, mira y mueve la mano en el mismo tempo. Son las mismas habilidades que despues le sirven para leer y para escribir. En eso se apoya el musicograma: una linea de color que fluye al ritmo de la musica clasica, y los chicos la van siguiendo con la mano. Veinticinco musicogramas listos. Te dejo el link aca abajo.
+
+   cartel fijo arriba:
+   EL RITMO ORDENA
+   EL CEREBRO DEL CHICO.
+   POR QUE?
+
+
+=========================================================
+DESCRIPCION PARA LOS ADS (texto principal)
+Ellos corren UN SOLO texto principal en 112 de sus 137 ads: lo unico que cambia es
+el titular entre corchetes de la primera linea. Se clona igual.
+=========================================================
+
+[ACA VA EL TITULAR DEL VIDEO, ENTRE CORCHETES Y EN MAYUSCULA]
+
+Convertí unos minutos del día en un juego con el Musicograma Interactivo.
+
+Cuando los chicos siguen la línea al ritmo de la música, ejercitan:
+✅ la atención y la percepción visual
+✅ la coordinación motriz
+✅ el ritmo y la escucha activa
+✅ la orientación en el espacio
+
+🎵 25 musicogramas listos para poner en la pizarra, en la tele o en el celular.
+🎁 En el Pack Completo te llevás además 8 bonos para imprimir.
+📲 Acceso online al instante.
+
+Pedilo ahora y metele más música, más movimiento y más atención al día de los chicos.
+
+
+TITULO (rota por video, como ellos):
+25 musicogramas listos para seguir con el dedo 🎶
+Un recreo activo sin imprimir nada 🎶
+Dos minutos de música y toda la sala concentrada 🎶
+
+DESCRIPCION DEL ENLACE (fija en 112 de sus 137 ads):
+25 videos listos para poner. El chico guía la línea con el dedo y en 2–3 minutos vuelve tranquilo y listo para trabajar.

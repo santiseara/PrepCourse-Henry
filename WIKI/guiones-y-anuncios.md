@@ -675,6 +675,34 @@ Avatar V):
   - los tags de **escena** (`#busking`, `#openmic`, `#jamsession`) son covers **cantando al micrófono**: una boca cantando debajo de una voz en off no se usa.
   - Es la regla del 17/11 de [[tarot-2-dias]] con una vuelta más: no alcanza con que el nicho "venda guías", el problema es cuando **el propio b-roll muestra el método viejo**. Ahí se mide el rinde con 10 clips por tag y se pasa a generar.
 
+### 🆕 2026-12-01 · Cuatro cosas medidas clonando [[musicograma-interactivo]] (Muzykogram, PL→AR)
+
+- ⭐ **Los ads DUPLICADOS de un ganador pueden ser los que NO tienen locución, y eso se mide antes de escribir.**
+  De los 137 ads de Muzykogram, los **3 duplicados** (39,1 · 26,1 · 35,3 s) son clip real de aula + cartel
+  blanco + música, sin una palabra hablada. **El atajo para detectarlo cuesta un minuto:** faster-whisper
+  devuelve texto vacío y, sobre todo, **el pico del wav los separa solos** — con locución el pico queda en
+  ~0,58 (la voz va normalizada y la cama por debajo) y sin locución sube a **0,74-0,85**. Antes de escribir
+  seis guiones, mirar si el formato que banca el gasto necesita guion.
+- ⛔ **Si el b-roll sale de SUS creativos, su caja de texto quemada obliga a apagar el zoom.** Su caja vive
+  siempre en la misma banda (medido en sus 24 videos: entre y 240 y y 530 sobre 1080x1920), así que se tapa
+  con una caja propia en la misma posición y **más grande**. Pero el zoom del editor (1,0 → 1,07 más el golpe
+  de 1,16 por corte) **le corre la caja de ellos** y la deja asomando por el borde. Por eso `edit_mz.py` suma
+  **`kenburns: false`**: plano quieto, z=1 y sin golpe. Además es más fiel — sus ads sin voz son planos fijos.
+  Si el plano tiene que respirar, hay que recortar la caja, no taparla.
+- ⛔ **Una caja de tapado va OPACA.** Con alfa 250 (de 255) el texto polaco de abajo **se transparentaba** y se
+  leía en el render. Se ve recién mirando el cuadro al 100 %, no en la hoja de contactos.
+- ⛔ **Borrar un texto quemado por mediana temporal no sirve si la cámara está quieta.** Probado en su ad de
+  35 s: el movimiento entre cuadros es de ±1 px, así que el fondo detrás del cartel nunca se revela. Y cruzar
+  varios de sus ads tampoco: comparten **3 segundos** de la misma toma, no la toma entera (30 de 352 cuadros).
+  Medirlo cuesta dos minutos y evita escribir un reconstructor que no puede funcionar.
+- 🐞 **Un emoji que no está en la lista de la casa sale como cuadradito.** En `gfx_mz.py` el 👆 (U+1F446) no
+  estaba en `EMO` y Arial lo dibujó como caja vacía al lado de "DESAFÍO DE 15 SEGUNDOS". Hermana del bug del
+  25/11 con ⚙️. Y en un script nuevo hay que **importar `ImageFont`**: sin eso el `try/except` del emoji se
+  traga un `NameError` y el emoji desaparece sin un solo aviso.
+- 📐 **Sus cortes son LENTOS: 5,1 a 8,1 s por plano.** Nada que ver con los 2,2 s de casa. Clonar la edición
+  es clonar también el ritmo del corte: se mide con la diferencia media entre cuadros sobre la mitad de abajo
+  del cuadro (la de arriba la tapa su caja fija).
+
 ## Relacionado
 [[scented-stones]] · [[angulos-publicitarios]] · [[biblioteca-de-prompts]] · [[como-trabajar-con-santiago]] · [[landings-funnels-y-upsells]]
 

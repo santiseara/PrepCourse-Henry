@@ -128,3 +128,91 @@ VIDEOS = {
     5: ("Todo me dio bien", ["C1", "C2"] + [f"B{i}" for i in range(4, 11)]),
     6: ("La pileta", ["P1"] + [f"B{i}" for i in range(1, 11)]),
 }
+
+# =====================================================================================================
+# TANDA 1 · CUERPOS NUEVOS (01/12/2026): el video 2 y el 6 llevan su propio cuerpo, calcado de otros dos
+# guiones ganadores de la competencia (su ad 01 «el sábado tranquilo» y su ad 08 «la neuróloga: dejá de estirar»).
+# =====================================================================================================
+ESTILO = ("Realistic candid smartphone footage, natural skin texture, amateur vertical video look. "
+          "Absolutely no captions, no subtitles, no on-screen text, no letters or words anywhere in the image")
+
+PERSONAJES["oficina"] = "(cuadro de la escena E, se usa solo como referencia de lugar)"
+PERSONAJES["living"] = "(cuadro de la escena S, referencia de lugar)"
+PERSONAJES["banio"] = "(cuadro de la escena P, se usa solo como referencia de lugar)"
+
+ESCENAS.update({
+    # cuerpo O · la especialista sola en la oficina de la espalda (video 2)
+    "O": ("The specialist (ref 1) sits alone at a wooden desk in EXACTLY the same office as reference 2 (same bookshelf with "
+          "colored binders, same plants, same window light), facing the camera, medium shot from the waist up, eye level, "
+          "both hands resting on the desk. Nobody else in the room.", ["doc", "oficina"]),
+    "U": ("Closer shot from the chest up of the specialist (ref 1) in EXACTLY the same office as reference 2, camera slightly to her "
+          "left, bookshelf with binders and plants softly out of focus behind her, she looks straight into the camera, eye level. "
+          "Nobody else in the room.", ["doc", "oficina"]),
+    # cuerpo Q · la mujer de la pileta cuenta su historia (video 6)
+    "R": ("Closer shot from the chest up of the woman in the white bathrobe (ref 1) in EXACTLY the same small white tiled bathroom "
+          "as reference 2, standing by the sink, one hand rubbing the side of her stiff neck, looking straight into the phone "
+          "camera at eye level, morning light.", ["pileta", "banio"]),
+    "S": ("The same woman (ref 1), now dressed in a soft grey sweatshirt with her chestnut hair in the same low ponytail, sits "
+          "comfortably on a beige sofa in a bright, modest Buenos Aires living room with a plant and a lamp, looking straight "
+          "into the phone camera at eye level, relaxed and rested, medium shot from the waist up, morning light from a window.",
+          ["pileta"]),
+    "T": ("Closer shot from the chest up of the same woman (ref 1) in the soft grey sweatshirt with the low ponytail on the "
+          "beige sofa in EXACTLY the same living room as reference 2 (same sofa, plant, lamp and window), camera slightly to her right, "
+          "smiling softly, looking straight into the camera, eye level.", ["pileta", "living"]),
+})
+
+POS.update({
+    "O": {"D": "the woman at the desk"},
+    "Q": {"P": "the woman speaking to the camera"},
+})
+
+VIVA = "She speaks at normal conversational volume, with energy and a full chest voice, never whispering. "
+
+TOMAS += [
+    # --- CUERPO O · el sábado tranquilo (video 2, después de E1) ------------------------------------------
+    ("O1", "O", W1 + VIVA + "She leans forward over the desk and raises her eyebrows, as if revealing something surprising.",
+     [("D", "surprised, lively", "Por eso un sábado tranquilo te destruye más que un martes caótico en el laburo.")]),
+    ("O2", "prev", W1 + VIVA + "She taps the desk with her fingers as she explains, looking into the camera.",
+     [("D", "explanatory, lively", "Tu cuerpo todavía junta energía para una crisis. Pero no para doblar la ropa.")]),
+    ("O3", "U", W1 + VIVA + "She counts on her fingers as she lists, with an empathetic expression.",
+     [("D", "empathetic", "Ni para tenerles paciencia a tus hijos, ni para cocinar sin sentarte a la mitad.")]),
+    ("O4", "prev", W1 + VIVA + "She lowers both hands slowly, showing something that switches off.",
+     [("D", "serious", "Y cada vez que las cosas se calman, tu cuerpo se apaga.")]),
+    ("O5", "O", W1 + VIVA + "She opens her hands toward the camera and nods, explaining clearly.",
+     [("D", "clear, convinced", "Porque para un cuerpo trabado, la calma significa que la crisis pasó. Y toca desplomarse.")]),
+    ("O6", "prev", W1 + VIVA + "She shakes her head and waves one hand, discarding each thing she lists.",
+     [("D", "firm", "De esto no salís con suplementos, ni durmiendo más, ni remándola.")]),
+    ("O7", "U", W1 + VIVA + "She touches her chest and then her throat lightly as she explains, warm and hopeful.",
+     [("D", "warm, hopeful", "Pero podés mandarle señales concretas del cuerpo, que le hablan directo al nervio vago.")]),
+    ("O8", "prev", W1 + VIVA + "She shakes her head on the first words and then nods, smiling.",
+     [("D", "warm, convinced", "No palabras. No fuerza de voluntad. Señales que tu cuerpo reconoce como seguras.")]),
+    ("O9", "O", W1 + VIVA + "She points down toward the bottom of the screen with her index finger, smiling, inviting.",
+     [("D", "warm, inviting, energetic", "Tocá abajo y completá el test cortito. Te muestra por qué descansar te venía empeorando.")]),
+    ("O10", "prev", W1 + VIVA + "She places a hand on her chest and smiles warmly at the camera.",
+     [("D", "warm, reassuring", "Así miles de mujeres recuperaron su energía, sin sumar nada más a su lista.")]),
+
+    # --- CUERPO Q · la neuróloga: dejá de estirar (video 6, después de P1) -----------------------------------
+    ("Q1", "R", W1 + VIVA + "She rubs her stiff neck and tries to turn her head, wincing, then looks back into the camera.",
+     [("P", "tired, frustrated", "Cinco años me desperté así: mareada y sin poder girar el cuello.")]),
+    ("Q2", "prev", W1 + VIVA + "She counts on her fingers as she lists, rolling her eyes, annoyed.",
+     [("P", "annoyed, ironic", "Kinesiólogo cada quince días, almohada nueva, magnesio. Me duraba dos días y volvía todo.")]),
+    ("Q3", "P", W1 + VIVA + "She lets go of the sink, raises her index finger and looks into the camera, revealing something important.",
+     [("P", "revealing, serious", "Hasta que una neuróloga me dijo: dejá de estirar. Tu nervio vago está trabado.")]),
+    ("Q4", "prev", W1 + VIVA + "She mimes stretching her neck and then stops, shaking her head.",
+     [("P", "convinced", "Y cada vez que estirás, lo apretás más. Por eso nada te dura.")]),
+    ("Q5", "S", W1 + VIVA + "She sits up on the sofa and holds up seven fingers, then rests her hands on her knees, smiling.",
+     [("P", "hopeful, lively", "Me hizo empezar un reseteo del nervio vago. Siete minutos por día, sentada en el sillón.")]),
+    ("Q6", "prev", W1 + VIVA + "She touches the side of her neck gently and her face lights up with surprise.",
+     [("P", "surprised, happy", "Día uno: se me soltó algo en el cuello que ningún masaje había tocado.")]),
+    ("Q7", "T", W1 + VIVA + "She nods and smiles, relieved, touching her forehead lightly.",
+     [("P", "relieved, happy", "Día ocho: el mareo empezó a aflojar y los dolores de cabeza, a irse.")]),
+    ("Q8", "prev", W1 + VIVA + "She turns her head easily to the left and to the right, then looks into the camera beaming.",
+     [("P", "joyful", "Día veintiocho: me levanté sin mareo y giré la cabeza como nueva.")]),
+    ("Q9", "S", W1 + VIVA + "She laughs a little and spreads her arms along the back of the sofa, proud.",
+     [("P", "proud, lively", "Lo que no me dio ningún masaje carísimo, lo hice yo sola en el sillón.")]),
+    ("Q10", "prev", W1 + VIVA + "She points down toward the bottom of the screen with her index finger, smiling, inviting.",
+     [("P", "warm, inviting", "Si te pasa lo mismo, tocá abajo y completá el test. Son siete minutos por día.")]),
+]
+
+VIDEOS[2] = ("La espalda", ["E1"] + [f"O{i}" for i in range(1, 11)])
+VIDEOS[6] = ("La pileta", ["P1"] + [f"Q{i}" for i in range(1, 11)])

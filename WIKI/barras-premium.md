@@ -73,6 +73,24 @@ Esas 6 familias son **68 de los 162 videos (42 %)**. Agrupado por tema de hook, 
 - "Guía de compras país por país" → "dónde se compra acá".
 - Mercado Pago ya está en el checkout del ganador: no hay que resolver cobro.
 
+## Tanda 1 (2026-12-01) — producida
+Seis ads de voz en off, uno por angulo escalado, en `~/Desktop/barras-premium/anuncios/` como `01-12 - 1..6.mp4`.
+
+| Video | Ángulo | Dura |
+|---|---|---|
+| 1 | Precio ancla: la caja a sesenta y nueve mil | 24,0 s |
+| 2 | Calendario argentino: Reyes, Pascua, egresados | 23,6 s |
+| 3 | Antes de comprar el molde | 22,4 s |
+| 4 | Doce cajas para un regalo de empresa | 23,8 s |
+| 5 | La objeción del templado | 21,8 s |
+| 6 | No cambies la receta, cambiá la caja | 21,1 s |
+
+- **Voz:** Despina de Google AI Studio (`gemini-3.8-flash-tts`, sin bloque de estilo), elegida por Santiago entre Gacrux, Achernar y Despina. F0 176 Hz con 4,6 % de desvío entre las seis. Speed por video de 1,03 a 1,30 para caer en los 183 WPM del ganador.
+- **Visual:** 17 clips de TikTok con ventana limpia, de @jma_chocolatier (14), @boldchocolatier y otros, todos con recorte central porque el nicho narra con carteles.
+- **Montaje:** `gen_bp_plans.py` + `edit_bp.py` (clon de `edit_n3d.py` con el titular cambiado). Titular blanco con el segundo renglón en amarillo que se apaga a los 4-6 s, subtítulos de 3 palabras abajo con la que suena en amarillo sin caja, pastillas negras ancladas, sin banner fijo, sin barra de progreso y sin placa de cierre: todo como el ganador.
+- **Control:** cero cuadros negros, cero planos congelados (racha máxima 1,8 s contra planos de 2 s), 0-2 cuadros tapados por video, −14 LUFS y guion completo en los seis.
+- **El punto flojo:** 17 clips para 6 videos, y 14 de un solo autor. Se repiten planos entre videos y hay tomas que no son barras (huevos de Pascua, pasta de pistacho). Para la tanda 2 hay que ampliar el pool con búsquedas de cajas de regalo y de chocolate volcándose en molde de barras, que es lo que falta.
+
 ## Preguntas abiertas
 - ¿Se clona el CTA fijo o se rota igual? Lo medido dice que el fijo es lo que escaló.
 - ¿Entra la foto fija de las páginas del libro, que el ganador sí usa?

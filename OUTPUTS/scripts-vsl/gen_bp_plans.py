@@ -56,37 +56,37 @@ def pool_y_clips():
 # Los seis angulos que el ganador tiene escalados, uno por video, con su titular clonado y en voseo.
 VIDEOS = [
     # V1 - precio ancla (su angulo #1: 16 ads activos)
-    dict(n=1, hook='¿CUÁNTO SALE ESTA CAJA|EN UNA CHOCOLATERÍA?', hasta=('cocina', 0),
+    dict(n=1, hook='¿CUÁNTO SALE ESTA CAJA|EN UNA CHOCOLATERÍA?', hasta=('libre', 0),
          overlays=[
              dict(type='chip', text='la planilla te dice cuánto cobrar', icon='💰', word='planilla', occ=0, dur=2.6),
              dict(type='chip', text='48 sabores, un solo molde', icon='🍫', word='sabores', occ=0, dur=2.6),
          ]),
     # V2 - calendario argentino (su angulo #2: 15 ads activos)
-    dict(n=2, hook='NAVIDAD ES UNA|SOLA FECHA', hasta=('semanas', 0),
+    dict(n=2, hook='NAVIDAD ES UNA|SOLA FECHA', hasta=('Pascua', 0),
          overlays=[
              dict(type='chip', text='el calendario de fechas que venden', icon='📅', word='calendario', occ=0, dur=2.8),
              dict(type='chip', text='las barras duran semanas', icon='📦', word='duran', occ=0, dur=2.6),
          ]),
     # V3 - antes de comprar el molde (su angulo #3: 14 ads activos)
-    dict(n=3, hook='ANTES DE COMPRAR|EL MOLDE, MIRÁ ESTO', hasta=('chocolate', 0),
+    dict(n=3, hook='ANTES DE COMPRAR|EL MOLDE, MIRÁ ESTO', hasta=('respuesta', 0),
          overlays=[
              dict(type='chip', text='la guía de compras, país por país', icon='🛒', word='compras', occ=0, dur=2.8),
              dict(type='chip', text='tu primera caja el fin de semana', icon='📦', word='receta', occ=0, dur=2.6),
          ]),
     # V4 - el pedido de empresa (su angulo #4: 10 ads activos)
-    dict(n=4, hook='DOCE CAJAS PARA UN|REGALO DE EMPRESA', hasta=('mesa', 0),
+    dict(n=4, hook='DOCE CAJAS PARA UN|REGALO DE EMPRESA', hasta=('armé', 0),
          overlays=[
              dict(type='chip', text='seis barras por caja', icon='🎁', word='barras', occ=0, dur=2.6),
              dict(type='chip', text='el precio sale de la planilla', icon='💰', word='planilla', occ=0, dur=2.6),
          ]),
     # V5 - la objecion del templado (su angulo #5: 7 ads activos)
-    dict(n=5, hook='CHOCOLATE QUE BRILLA|SIN TEMPLAR', hasta=('cobertura', 0),
+    dict(n=5, hook='CHOCOLATE QUE BRILLA|SIN TEMPLAR', hasta=('templás', 0),
          overlays=[
              dict(type='chip', text='sin termómetro y sin mármol', icon='🚫', word='mármol', occ=0, dur=2.6),
              dict(type='chip', text='48 sabores con este método', icon='🍫', word='sabores', occ=0, dur=2.6),
          ]),
     # V6 - la caja vende, no la barra (su angulo #6: 6 ads activos)
-    dict(n=6, hook='NO CAMBIES LA RECETA|CAMBIÁ LA CAJA', hasta=('casera', 0),
+    dict(n=6, hook='NO CAMBIES LA RECETA|CAMBIÁ LA CAJA', hasta=('precio', 0),
          overlays=[
              dict(type='chip', text='etiquetas listas para imprimir', icon='🏷️', word='etiquetas', occ=0, dur=2.8),
              dict(type='chip', text='misma barra, el doble de precio', icon='💰', word='doble', occ=0, dur=2.6),

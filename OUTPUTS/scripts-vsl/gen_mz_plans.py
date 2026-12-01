@@ -64,8 +64,8 @@ def pool_y_clips(n):
     if n == 5:   # la pantalla del desafio: 4 ventanas, una por corte de los primeros 22 s
         rp = os.path.join(WK, 'clips', 'reto.mp4')
         d = dur_mp4(rp)
-        paso = (d - 0.4) / 4
-        for i in range(4):
+        paso = (d - 0.4) / 5
+        for i in range(5):
             k = 'r%d' % (i + 1)
             clips[k] = dict(src='clips/reto.mp4', fam='reto%d' % (i + 1), flip=False)
             pool.append([k, round(0.2 + i * paso, 2), round(0.2 + (i + 1) * paso, 2)])
@@ -83,7 +83,10 @@ def velocidad(n, tail):
 # anclas, porque la caja "reto" no puede repetirse en planos contiguos por el filtro de familia.
 ANCLAS = {
     4: [],
-    5: [('desafío', 0, 'r1'), ('despegues', 0, 'r2'), ('llegaste', 0, 'r3'), ('ritmo', 0, 'r4')],
+    # 5 anclas seguidas: su desafio ocupa la pantalla oscura sin un solo corte a otra cosa.
+    # Si dos anclas caen en el mismo plano el editor avisa e ignora la segunda, que es inofensivo.
+    5: [('desafío', 0, 'r1'), ('despegues', 0, 'r2'), ('llegaste', 0, 'r3'),
+        ('mano', 0, 'r4'), ('ritmo', 0, 'r5')],
     6: [],
 }
 TAIL = {4: 0.8, 5: 1.2, 6: 0.8}

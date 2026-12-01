@@ -95,3 +95,21 @@ Dos minutos de música y toda la sala concentrada 🎶
 
 DESCRIPCION DEL ENLACE (fija en 112 de sus 137 ads):
 25 videos listos para poner. El chico guía la línea con el dedo y en 2–3 minutos vuelve tranquilo y listo para trabajar.
+
+
+=========================================================
+DE DONDE SALE CADA VISUAL (no hay TikTok en esta tanda: es el material de ellos)
+=========================================================
+
+Video 1 -> su propio ad, clip entero + su musica
+https://www.facebook.com/ads/library/?id=2655557031556291
+
+Video 2 -> su propio ad, clip entero + su musica
+https://www.facebook.com/ads/library/?id=1831179528010232
+
+Video 3 -> su propio ad, clip entero + su musica
+https://www.facebook.com/ads/library/?id=1799593044616415
+
+Videos 4, 5 y 6 -> b-roll de esos dos ads de aula (los unicos suyos sin subtitulo quemado)
+mas los musicogramas animados que dibujamos por codigo (linea neon sobre fondo oscuro,
+igual que los insertos suyos) y la pantalla del desafio con el dedo.

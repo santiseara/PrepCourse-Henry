@@ -476,6 +476,7 @@ Santiago, al ver 5 páginas de México/Colombia/Argentina que solo había contad
 - **Contar anuncios no es revisar.** Una página entra en la lista recién cuando se abrió en el navegador: botón del anuncio (destino real por el parámetro `u`), landing con checkout, precio, producto, seguidores y fecha del anuncio más viejo. Si falta cualquiera de esos datos, la página no se muestra, ni siquiera como "pre-filtro sin verificar".
 - **Si no hay navegador, se frena antes de entregar.** Sin Chrome (o la herramienta que abra la Biblioteca y la landing) se dice eso y nada más: no se manda una lista para que él la revise. Hacer la verificación es el trabajo, no un paso opcional.
 - **LATAM es mayoritariamente WhatsApp.** En la caza del 01/12, 4 de 5 páginas con 68 a 178 anuncios mandaban a WhatsApp. En este mercado el filtro de destino se aplica **primero**, antes de contar el arsenal; el volumen solo no dice nada.
+- **Caza pendiente:** el estado completo para retomar está en `OUTPUTS/2026-12-01-caza-latam-EN-CURSO.md`.
 - Lo que sí sirvió para pescar (queda como banco): formato + oficio (`moldes en PDF`, `kit imprimible`, `recetario`, `devocional`) y la duplicación x8+ del mismo título. Los footprints genéricos (`pago único`, `acceso inmediato`, `garantía de 7 días`, `hotmart`) solo devolvieron testers del día.
 
 ## Registro 27/11/2026 — el filtro de seguidores y la caza de las cinco de Brasil

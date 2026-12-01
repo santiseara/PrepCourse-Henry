@@ -43,7 +43,14 @@ Dos minutos de música clásica con una **línea de color que se dibuja en la pa
 - YouTube en el recreo: publicidad, gritos, sobreestimulación → hay algo más tranquilo.
 
 ## Tanda 1 (AR, 1/12/2026)
-Seis videos: los **3 duplicados clonados exactos** (su mismo clip, su misma música, su misma duración, el cartel traducido y tapándole el polaco) + **3 con voz en off** de Sulafat (objeción, desafío, mecanismo).
+Seis videos. Los **3 con voz en off** (objeción, desafío de 15 s, mecanismo del ritmo) salieron con pool de su aula + musicogramas animados por código.
+
+Los **3 de los duplicados** se hicieron primero clonados literales (clip + cartel + música, sin voz) y Santiago los rechazó: *"quedaron medio aburridos porque no tienen nada"*. Se rehicieron en **su formato de avatar** (ad `3636861283137228`), que es el que de verdad hay que clonar:
+- **0 a 3,22 s**: aula a pantalla completa con el sticker de gancho y **solo música**, sin una palabra.
+- **Desde 3,22 s**: la **avatar de HeyGen recortada**, pegada abajo y a la derecha (silueta de y 960 a 1920 en 1080x1920, medida con Vision sobre su propio ad), hablando mientras el b-roll sigue cortando atrás cada ~6 s.
+- **Stickers que se relevan**: blanco con la segunda línea en rojo → amarillo rotado → amarillo con pastillas de ✓ → caja blanca + botón amarillo con flecha. El **subtítulo va arriba de la cabeza** (y 860).
+- **Voz: «voz roma»** de HeyGen (clon de ElevenLabs). La avatar es **MUSICOGRAMA seno aula**, creada desde una foto generada gratis en AI Studio: maestra de jardín con cárdigan mostaza, igual que la del ganador.
+- 📐 Su caja quemada ocupa casi todo el ancho (x 39 a 1045), así que **el sticker de gancho va de x 30 a 1050 y de y 158 a 452**: con una caja al ancho del texto le asomaban los costados en polaco.
 Textos en `OUTPUTS/2026-12-01-musicograma-interactivo-AR-tanda-1.md`.
 
 ## Preguntas abiertas

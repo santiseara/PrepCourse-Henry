@@ -3,32 +3,56 @@ Clon de Anna Majewska / muzykogram.com (Polonia). 137 ads activos desde el 4/11/
 
 
 =========================================================
-LOS 3 DUPLICADOS DE ELLOS, CLONADOS EXACTOS (sin voz, solo musica + cartel)
+LOS 3 DUPLICADOS DE ELLOS, EN SU FORMATO DE AVATAR
+(3,2 s de aula sin voz con el sticker, y despues entra la seno de HeyGen
+recortada, hablando sobre el b-roll. Es el formato de su ad 3636861283137228.)
+Voz: "voz roma" de HeyGen.
 =========================================================
 
-Video 1 - su POV de 39,12 s (multiplano, caja blanca fija arriba los 39 s)
+Video 1 - POV: el ejercicio de la hoja se trabo
 
-POV: EL EJERCICIO DE LA HOJA SE TRABO.
-CONVERTIS LA PANTALLA EN UN RECREO ACTIVO.
-NADA PARA IMPRIMIR. NADA PARA PREPARAR.
+   sticker blanco (segunda linea en rojo), los 26 s:
+   POV: el ejercicio de la hoja
+   SE TRABO
+
+   lo que dice la seno, a partir del segundo 3,2:
+
+Cuando el ejercicio de la hoja se traba, no insisto. Convierto la pantalla en un recreo activo. Dos minutos: musica clasica, una linea de color, y los chicos que la van siguiendo con la mano. Se les ordena el cuerpo, se les ordena la atencion, y vuelven a la hoja enteros. Nada para imprimir, nada para preparar. Son veinticinco musicogramas listos. Te dejo el link aca abajo.
+
+   stickers amarillos que se relevan:
+   9 s  -> Pongo 2 minutos de musicograma
+   16 s -> Y vuelven a la hoja enteros  + ATENCION / RITMO / ESCUCHA
+   cierre -> 25 musicogramas listos + boton SABER MAS
 
 
-Video 2 - su plano unico de 26,11 s (caja blanca + dos pastillas que se relevan)
+Video 2 - Asi entrenamos la escucha activa con Mozart
 
-Asi entrenamos
-la escucha activa
-con Mozart
+   sticker blanco:
+   Asi entrenamos
+   LA ESCUCHA ACTIVA
 
-   pastilla a los 9,4 s:  2 minutos y toda la sala concentrada
-   pastilla a los 18,5 s: esto se llama musicograma - link abajo
+   lo que dice la seno:
+
+Asi entrenamos la escucha activa con Mozart. Pongo el musicograma en la pantalla y los chicos siguen la linea con la mano. La musica sube, la linea sube. Hay una pausa, la linea se queda quieta. Y en dos minutos toda la sala esta concentrada, sin que yo levante la voz ni una vez. Son veinticinco musicogramas listos para poner. Te dejo el link aca abajo.
+
+   stickers amarillos:
+   9 s  -> 2 minutos y la sala se concentra
+   16 s -> Esto se llama musicograma  + ATENCION / RITMO / ESCUCHA
 
 
-Video 3 - su plano unico de 35,31 s (cartel centrado en italica)
+Video 3 - Como entrenar la escucha activa gracias a Mozart
 
-Como entrenar
-la ESCUCHA ACTIVA
-con los chicos
-gracias a Mozart
+   sticker blanco:
+   Como entreno la escucha activa?
+   CON MOZART
+
+   lo que dice la seno:
+
+Queres saber como entreno la escucha activa con los chicos? Con Mozart y dos minutos. Ellos siguen una linea de color con la mano, al ritmo de la musica, y ahi estan trabajando atencion, coordinacion y ritmo sin darse cuenta. Lo pongo en la pizarra, en la tele o en el celular, y arranco la clase con la sala entera. Veinticinco musicogramas listos. Link aca abajo.
+
+   stickers amarillos:
+   9 s  -> Dos minutos y una linea de color
+   16 s -> 25 musicogramas listos para poner  + ATENCION / RITMO / ESCUCHA
 
 
 =========================================================

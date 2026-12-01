@@ -711,6 +711,30 @@ Avatar V):
   es clonar también el ritmo del corte: se mide con la diferencia media entre cuadros sobre la mitad de abajo
   del cuadro (la de arriba la tapa su caja fija).
 
+### ⛔⛔ 2026-12-01 · Un ad "sin guion" no se entrega pelado: arranca mudo y DESPUES entra el avatar
+Santiago, sobre los 3 clones de los duplicados de [[musicograma-interactivo]]: *"Los que son sin guión
+quedaron medio aburridos porque no tienen nada. Tratemos de, fíjate en los originales... empiezan sin
+sonido y después les agrega un video de Hey Gen, un avatar, y lo agregan con eso, con guión, para que
+sean más entretenidos."*
+- Yo había clonado literal sus 3 duplicados: clip de aula + cartel fijo + música, sin una palabra. Es
+  lo que ellos corren, pero **ellos también corren el formato bueno** y hay que mirar la biblioteca
+  entera antes de decidir que un formato "no tiene voz".
+- **El formato que pidió, medido en su ad 3636861283137228 (27,4 s):**
+  **0 a 3,22 s** b-roll a pantalla completa con el sticker de gancho y **solo música** (la voz arranca
+  recién en el segundo 3,22, medido con `word_timestamps`); de ahí hasta el final **la avatar de HeyGen
+  recortada**, pegada abajo y a la derecha (silueta de y 960 a 1920 en 1080x1920, medida con el
+  segmentador de Vision sobre su propio ad), hablando sobre el b-roll que sigue cortando atrás.
+- **Los stickers se relevan:** blanco con la segunda línea en ROJO al principio, después uno amarillo
+  apenas rotado, después otro amarillo con pastillas blancas de ✓, y cierra con caja blanca + botón
+  amarillo con flecha. El subtítulo va **arriba de la cabeza de la avatar** (y 860), no abajo.
+- 🐞 **La cabeza de silencio se la come el editor.** `silenceremove=start_periods=1` borra el silencio
+  inicial, así que los 3,2 s mudos desaparecían. Rellenar con ruido a −48 dB tampoco alcanza (queda
+  bajo el umbral de −55 dB). Lo que sirve es la bandera **`no_trim`** del plan: con avatar no se corta
+  silencio, porque la voz ya viene medida de HeyGen.
+- 📐 **Si el b-roll sale de sus creativos, el sticker de gancho tiene que ser más alto que el texto.**
+  Su caja quemada ocupa y 240-441; el sticker "natural" de dos líneas mide 190 px y la dejaba asomando.
+  Se le fuerza el alto a **294 px (y 158 a 452)** y queda tapada todo el video.
+
 ## Relacionado
 [[scented-stones]] · [[angulos-publicitarios]] · [[biblioteca-de-prompts]] · [[como-trabajar-con-santiago]] · [[landings-funnels-y-upsells]]
 

@@ -68,6 +68,22 @@ Santiago: *"Usa las voces que siempre usas, si es de hombre usa de hombre, si es
 - Solo se estrena una voz nueva **si él la pide**. Extiende la regla del 27/10 ("usá siempre las voces que te digo que sirven, no innoves una nueva cada vez") a todas las ofertas y herramientas.
 
 
+### ⛔⛔ La voz de mujer es ROMA, no Sulafat (REGLA FIJA, 2026-12-01)
+Santiago, sobre la tanda de [[musicograma-interactivo]]: *"Y no me gustó la voz que usaste de mujer,
+no la uses más, quiero una que suene más real, una que ya te haya dicho que me gustó"*.
+- **Mujer → «voz roma»**, el clon de ElevenLabs que él mismo eligió el 16/10 después de rechazar a
+  Sofía (*"quedó mal la voz, suena muy rara, habla lento y feo"*). Está en **HeyGen → Mis voces →
+  «voz roma»** (Clon de Voz, Female) y es la que usan sus avatares validadas (Karina testimonio,
+  Caro Pilates, Cocinera diabetes). Suena a persona porque **es un clon**, no un TTS.
+- **Sulafat queda fuera para los ads en español.** Era la voz fija de mujer desde el 1/11 y la eligió
+  él mismo para [[vence-al-parkinson]], pero en voseo argentino suena sintética y la rechazó.
+- **Cómo se usa:** si el ad lleva avatar, se escribe el guion en HeyGen con «voz roma» asignada al
+  avatar y sale la voz y el lipsync en el mismo render (Avatar IV, 720p, vertical). Si el ad es de voz
+  en off sin avatar, se genera igual en HeyGen con una avatar y **se le saca el audio con ffmpeg**
+  (receta del 17/10 de [[patitas-felices]]), o por ElevenLabs si tiene créditos.
+- **Hombre sigue siendo Orus** mientras él no diga lo contrario; para avatar de hombre en español, la
+  validada es **«damian»** (también clon, también en Mis voces).
+
 ### ⛔ El sexo de la voz lo decide el NICHO, no el ganador (REGLA FIJA, 2026-11-26)
 Santiago, sobre la tanda 1 de [[puertas-de-acm]]: *"Es un nicho de hombres, cuando es así la voz tiene
 que ser de hombre, ajustalo con alguna que quede bien."*

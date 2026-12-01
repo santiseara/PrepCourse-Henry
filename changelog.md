@@ -1,3 +1,10 @@
+## 2026-12-01 (VI) · Musicograma: los 3 duplicados rehechos en su formato de AVATAR y voz nueva
+- Santiago rechazó los tres clones sin locución (*"quedaron medio aburridos porque no tienen nada"*) y pasó el ad **3636861283137228** como referencia: **3,22 s de aula sin voz** (sticker + música) y después **la avatar de HeyGen recortada**, pegada abajo a la derecha, hablando sobre el b-roll, con stickers que se relevan y cierre con botón amarillo. Rehechos los tres así.
+- ⛔⛔ **La voz de mujer pasó a ser «voz roma»** (clon de ElevenLabs en *Mis voces* de HeyGen), no Sulafat: *"no la uses más, quiero una que suene más real, una que ya te haya dicho que me gustó"*. Regla fija nueva en [[como-trabajar-con-santiago]].
+- Avatar nueva **MUSICOGRAMA seno aula**, creada en HeyGen desde una foto generada gratis en AI Studio (Nano Banana, su cuenta): maestra de jardín con cárdigan mostaza, igual que la del ganador. Recortada con Vision y ubicada midiendo la silueta de la de ellos (y 960 a 1920, pegada al borde derecho).
+- Herramientas nuevas: `gfx_mz_av.py` (sus tres stickers y la placa de cierre), `edit_mz_av.py` (avatar recortado con entrada diferida, `no_trim` para la cabeza muda y `pngs` con ventana de tiempo) y `gen_mz_av_plans.py`.
+- 💸 Un render de HeyGen se perdió: el botón de enviar no disparó y el guion 3 se tipeó encima del 2, así que salió un video de 47 s con los dos textos pegados.
+
 ## 2026-12-01 (V) · Barras Premium despiezada entera: 162 guiones transcriptos y 6 para Argentina
 - Pedido: *"corre en LATAM únicamente y quiero que hagamos anuncios para lo que es Argentina, con acento argentino… tenemos que analizar absolutamente todos sus guiones para descubrir cuál es la fórmula ganadora… fíjate qué hooks son los que más se repiten, qué estructuras de cuerpo y qué CTA"*. Es la oferta #4 de la caza del 1/12 (II).
 - Relevados los **212 anuncios activos** de Gemas Digitales (desde el 1/10, dos meses): **162 videos distintos bajados, pasados a audio y transcriptos uno por uno** con Whisper, y agrupados por similitud → **139 guiones distintos en 83 familias**.

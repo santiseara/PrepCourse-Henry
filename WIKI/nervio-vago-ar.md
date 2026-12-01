@@ -52,3 +52,7 @@ Las imágenes y el CSS bajados con `curl` eran **la página del control anti-bot
 - Biblioteca de anuncios, página `1036241786243717` (80 ads, 15 videos bajados y transcriptos)
 - `https://nervio-vago.impultienda.ar/` (bajado el 30/11)
 - `OUTPUTS/2026-11-30-pedido-nervio-vago-AR.md`
+
+## Correcciones de Santiago (01/12)
+- **Quiz:** *"en la ultima slide, en vez de decir plan de 28 dias, quiero que diga Plan Personalizado + 3 Bonos"*. Cambiado en la tarjeta de precio de los 3 resultados (6 lugares), en el script con `assert`. En 390 px entra en su columna sin pisar el precio (124/124 px, 12 px de aire).
+- **Videos:** *"me hiciste todos iguales, con el mismo video explicativo, lo unico que varian son los hooks"*. Ver la regla en [[estilo-de-video-ia]] (registro del 01/12). Cargó 200 créditos y pidió cambiar el cuerpo de **2 videos** (el 5 ya era distinto), *"hacelos como ellos"*, y dejar los ganchos tal cual. El 2 (La espalda) pasa al cuerpo de su ad 01 («un sábado tranquilo te destruye más que un martes caótico») y el 6 (La pileta) al de su ad 08 («una neuróloga me dijo: dejá de estirar», Día 1/8/28, en primera persona).

@@ -137,6 +137,11 @@ La regla general sigue ([[guiones-y-anuncios]]): nada de stock, nada de mockups,
 
 - **2026-11-30 · El montaje con las correcciones del 28/11 vive en el repo: `OUTPUTS/scripts-vsl/montar_veo.py <proyecto> <n> <salida>`.** El `montar_cj.py` de Caminata no estaba ni en el repo ni en el Escritorio (la carpeta se había borrado): se reescribió sobre los `bordes.json` de la skill y se usa para todo ad de Veo. Lee `VIDEOS = {n: (título, [ids])}` del `guion.py`, así una tanda de **cuerpo fijo + ganchos** sale de un solo banco de tomas. Además: **la hoja de contacto se mira siempre**, porque verif.py da r=1,00 aunque la toma traiga subtítulos quemados (C2 de [[nervio-vago-ar]]).
 
+- ⛔ **2026-12-01 · En una tanda de testeo cada video lleva su PROPIO cuerpo, no solo otro gancho (corrección de Santiago).** *"Quedaron bien, pero me hiciste todos iguales, con el mismo video explicativo, lo unico que varian son los hooks, porque?"* En [[nervio-vago-ar]] armé los 6 con el mismo cuerpo de 10 tomas porque el saldo de Juan no daba para más, y lo decidí solo. Reglas:
+  - **El cuerpo cambia entre videos**: cada uno sale de otro guion ganador de la competencia (tienen varios cuerpos fijos: se buscan en el despiece), no solo de otro gancho.
+  - **Si el saldo no alcanza para cuerpos distintos, se avisa ANTES de generar** con la cuenta (tomas × US$ 0,60) y las opciones, y decide él (cargar o repetir). Nunca se resuelve en silencio repitiendo.
+  - Cuando un cuerpo nuevo pasa en el mismo lugar que su gancho, el cuadro del gancho entra como **referencia de lugar** ("EXACTLY the same office as reference 2").
+
 ## Preguntas abiertas
 
 - ✅ **Resuelto el 11/11: sale de Veo 3.1 Fast por [[apimart]]** (mirá la Regla 0). Se probó `wan2.7-r2v` con voz de Gemini TTS como `reference_voice` y se descartó el mismo día: audio plano y visual que se nota. HeyGen queda para doblaje.

@@ -139,6 +139,11 @@ def main():
     assert bruto.count("$19.990") == 6 and bruto.count("$39.999") == 6, "cambiaron los precios del original"
     bruto = bruto.replace("$19.990", PRECIO).replace("$39.999", TACHADO)
 
+    # Nombre del producto en la tarjeta de precio (Santiago, 01/12: "en vez de decir plan de 28 dias, quiero que
+    # diga Plan Personalizado + 3 Bonos")
+    assert bruto.count(">Plan de 28 días + 3 bonos<") == 6, "cambio la tarjeta de precio del original"
+    bruto = bruto.replace(">Plan de 28 días + 3 bonos<", ">Plan Personalizado + 3 Bonos<")
+
     # --- color ---------------------------------------------------------------
     bruto = girar_texto(bruto)
 

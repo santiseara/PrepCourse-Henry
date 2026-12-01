@@ -101,17 +101,26 @@ ya tiene tanda 1 escrita y la misma promesa para el mismo mercado.
 | Análisis | `OUTPUTS/2026-12-01-analisis-cocina-resuelta.md` |
 
 ### Decisiones de la tanda 1
-- **Reparto por peso real**: 3 de los 6 guiones son de la familia A (41 %), 1 de prueba social del grupo,
-  1 de pregunta + demo y 1 de espejo del problema. **Seis hooks distintos**, ninguno repetido
-  ([[guiones-y-anuncios]], regla de ganchos distintos).
+- ⛔ **Corrección de Santiago del 1/12** (*"no repitamos hooks super similares, deben tener otros buenos
+  también"*): la primera entrega tenía **tres guiones abriendo con la misma confesión de chisme**, porque
+  esa familia se lleva el 41 % del peso del ganador. Mal: el reparto de presupuesto de él no es el reparto
+  de una tanda nuestra. Regla nueva en [[guiones-y-anuncios]] (registro del 1/12).
+- **Reparto final: 6 de sus 7 estructuras, una cada uno.** Guion 1 = tercero que nota el cambio (41 %) ·
+  2 = futuro binario, **reanclado de "el verano" a "fin de año"** (11 %) · 3 = contraste con la categoría
+  vecina, el frasco de suplementos (2 %) · 4 = prueba social del grupo, **abriendo por la captura** y no por
+  la confesión (3 %) · 5 = pregunta + demo (22 %) · 6 = espejo del problema (15 %). Queda afuera solo el
+  calendario ("Septiembre es el enero de verdad"), que depende del mes y del hemisferio.
+- **Las seis primeras frases no comparten estructura**, no solo palabras.
 - **Se cae la estacionalidad de hemisferio sur.** "Quedan semanas para el verano" (11 % de su peso) **no
   viaja** a México, Colombia ni Centroamérica en diciembre. Lo que sí viaja es **Navidad / fin de año**.
+- **Sin prueba social con número.** El ganador dice "más de 7.000 personas ya cocinan con nuestras recetas";
+  una oferta nueva no tiene 7.000 clientes, así que esa cifra se saca y queda solo el contraste.
 - **Se cae el calendario** ("Septiembre es el enero de verdad"): depende del mes y del hemisferio.
 - Localización: chusma → chismosa · panza → barriga · heladera → refrigerador · freezer → congelador ·
   celular → teléfono · "clásicos navideños **argentinos**" → "recetario navideño" a secas.
 - **Sin precio**, como ellos. Queda "cincuenta por ciento de descuento".
 - Los kilos van en la línea de tiempo y **chicos** (2-3), nunca en el hook.
-- Largo: **198 a 230 palabras** por guion, para caer en los 62-72 s (su mediana es 68 s).
+- Largo: **185 a 230 palabras** por guion, para caer en los 62-72 s (su mediana es 68 s).
 
 ## Preguntas abiertas
 - ¿Se funde con [[alivio-en-cada-plato]] o va como oferta separada? (misma promesa, mismo mercado)

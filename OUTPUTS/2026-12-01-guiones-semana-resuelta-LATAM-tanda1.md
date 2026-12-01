@@ -13,34 +13,31 @@ Y lo mejor: además viene la aplicación donde eliges los ingredientes que tiene
 
 Guion 2
 
-No soy de andar comentando, pero en el cumpleaños de mi tía vi a mi prima servirse de todo, postre incluido, y estaba más desinflamada que yo, que llevaba tres meses midiendo cada bocado.
-No dije nada en la mesa. Esperé a que se levantara a buscar café y la seguí a la cocina.
-Le pregunté directo: ¿qué estás haciendo?
-Se rió y me dijo bajito: nada raro. Encontré un recetario y dejé de improvisar. Como de todo, solo que sin harina y sin azúcar.
-Le pedí el link ahí mismo, paradas al lado de la cafetera.
-Era Semana Resuelta Antiinflamatoria. Más de doscientas recetas sin harina y sin azúcar, armadas para el metabolismo después de los cuarenta, con lista de compras y un plan de siete días que te dice qué comer cada día. Desayuno, almuerzo y cena. Todo en el teléfono.
-Lo abrí esa misma noche. A los diez días la ropa me quedaba más cómoda y se me fue esa pesadez de después de comer.
-Yo creía que me faltaba voluntad. Me faltaba saber qué poner en el plato.
+Faltan tres semanas de brindis, mesa larga y sobremesa. Y tienes dos opciones.
+La primera, seguir como hasta ahora y llegar a enero igual que el año pasado: pesada, hinchada y sin saber qué cambiar de lo que comes.
+La segunda, empezar ahora, pasar las fiestas comiendo rico sin terminar tirada en el sillón, y arrancar enero liviana en vez de arrepentida.
+No necesitas una dieta estricta ni pasar hambre en diciembre. Necesitas tener opciones ricas y prácticas para dejar de improvisar todos los días.
+Por eso armamos Semana Resuelta Antiinflamatoria. Más de doscientas recetas fáciles, ricas y antiinflamatorias, sin harina y sin azúcar, con ingredientes de cualquier supermercado.
+Un plan de siete días que te dice qué comer cada día, y un sistema para dejar la semana entera resuelta en menos de dos horas.
+Y el recetario navideño en versión antiinflamatoria, para que la mesa de las fiestas no te pase factura.
+La diferencia entre llegar a enero igual o llegar distinta empieza con una decisión que tomas hoy.
 Toca el botón de más información y accede a Semana Resuelta Antiinflamatoria con cincuenta por ciento de descuento.
 
 Guion 3
 
-No soy chismosa, pero en la peluquería escuché a la señora de al lado contar que había dejado de hincharse después de comer. Y yo llevaba años con eso.
-Me hice la que leía la revista, pero no me perdí una palabra.
-Cuando se levantó a pagar la frené y le pregunté sin vergüenza: perdón, ¿qué hiciste?
-Me dijo: ningún milagro. Un recetario digital. Dejé la harina y el azúcar, y empecé a organizar la semana en una sola tarde.
-Salí de ahí con el nombre anotado en el teléfono.
-Era Semana Resuelta Antiinflamatoria. Más de doscientas recetas antiinflamatorias, ricas y fáciles, con ingredientes de cualquier supermercado, y un sistema para dejar la comida lista en el congelador y no cocinar todos los días.
-Cociné dos horas el domingo. El lunes abrí el refrigerador y la semana entera estaba ahí.
-A la semana se me fue esa barriga de globo que se me inflaba todas las tardes. Y nunca pasé hambre.
-No era mi cuerpo el problema. Era que todos los días improvisaba.
+Un frasco de suplementos te dura un mes. Lo que pones en el plato lo comes tres veces al día, todos los días.
+Por eso el cambio no empieza en una cápsula. Empieza en lo que cocinas.
+Semana Resuelta Antiinflamatoria son más de doscientas recetas antiinflamatorias, pensadas para organizar tus comidas y disfrutar platos ricos con ingredientes que encuentras en cualquier supermercado. Verduras, pescado, legumbres, carnes y postres. Todo sin harina y sin azúcar.
+Nada raro, nada caro y nada que tengas que encargar por internet.
+Entras desde el teléfono, eliges la receta y sigues el paso a paso. Y si no se te ocurre nada, marcas los ingredientes que tienes en el refrigerador y la aplicación te dice qué puedes preparar con ellos.
+De regalo te llevas el recetario navideño en versión antiinflamatoria, para pasar las fiestas sin terminar pesada.
+Es un pago único y el acceso te queda de por vida: lo abres el año que viene y sigue estando ahí.
+El frasco se termina. El plato lo tienes tres veces al día. Esa es la parte que conviene resolver.
 Toca el botón de más información y obtén Semana Resuelta Antiinflamatoria con cincuenta por ciento de descuento.
-Además viene la aplicación: eliges lo que tienes en el refrigerador y te dice qué cocinar.
 
 Guion 4
 
-No soy de comentar la vida de nadie, pero en el grupo de las chicas hay una que siempre decía empiezo el lunes, y para el miércoles ya había abandonado.
-Esta semana mandó una foto de su almuerzo y escribió: diez días sin fallar una sola vez, y dos kilos menos.
+Diez días sin fallar una sola vez, y dos kilos menos. Eso escribió en el grupo, con una foto de su almuerzo, la que siempre decía empiezo el lunes y para el miércoles ya había abandonado.
 Nadie lo podía creer. Le escribí por privado y le pregunté: ¿qué hiciste distinto esta vez?
 Me contestó: esta vez no tuve que inventar qué cocinar. Está todo escrito. Sin harina y sin azúcar, y la semana se organiza en menos de dos horas.
 Le pedí el link antes de que dejara de contestarme.

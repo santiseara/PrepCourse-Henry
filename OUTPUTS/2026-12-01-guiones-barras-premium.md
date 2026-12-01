@@ -1,7 +1,7 @@
 GUION 1 — PRECIO ANCLA (el ángulo #1 del ganador: 16 ads activos)
 
 ¿Sabés cuánto sale esta caja en una chocolatería?
-En Mercado Libre, una caja de trescientos gramos está sesenta y nueve mil pesos. Frená el video y fijate vos.
+Sesenta y nueve mil pesos. Fijate vos en Mercado Libre.
 Esta la hacés en tu cocina. Microondas y un solo molde, sin templar nada.
 Derretís, llenás y coronás con frutos secos.
 La planilla te dice cuánto cobrar cada caja, así nunca perdés plata.

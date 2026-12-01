@@ -15,6 +15,8 @@
 - 🧬 **La fórmula está validada dos veces**: es el mismo esqueleto de [[alivio-en-cada-plato]] (el recetario israelí). Dos ganadores independientes, dos mercados, los mismos ocho bloques. Queda abierto si las dos ofertas se funden.
 - **Tanda 1 de 6 guiones** en español neutro (`OUTPUTS/2026-12-01-guiones-semana-resuelta-LATAM-tanda1.md`), repartidos por el peso real de sus estructuras y con seis hooks distintos. Se cae la estacionalidad de hemisferio sur ("quedan semanas para el verano", 11 % de su peso) porque no viaja a México ni Centroamérica en diciembre.
 - Análisis completo en `OUTPUTS/2026-12-01-analisis-cocina-resuelta.md`. Nueva [[cocina-resuelta]]. Material en `~/Desktop/cocina-resuelta/espionaje/`.
+- ⛔ **Corrección en el momento**: *"no repitamos hooks super similares, deben tener otros buenos tmb"*. La primera entrega tenía **3 de 6 guiones abriendo con la misma confesión de chisme** (41 % del peso del ganador). Reescritos: la tanda cubre ahora **6 de sus 7 estructuras, una cada una**, con el futuro binario **reanclado de "el verano" a "fin de año"** y la prueba social del grupo abriendo **por la captura** en vez de por la confesión. Regla nueva en [[guiones-y-anuncios]]: el hook cambia **la primera frase entera**, no el nombre ni el lugar; y las estructuras de 2-3 % de peso **no son relleno**. Control antes de entregar: las primeras 9 palabras de los 6 guiones en una columna.
+- ⚠️ Se saca la prueba social con número del ganador ("más de 7.000 personas ya cocinan con nuestras recetas"): una oferta nueva no tiene 7.000 clientes.
 - ⏳ Esperando las correcciones de Santiago a los guiones antes de producir los videos.
 
 ## 2026-12-01 (III) · Oferta nueva: Musicograma Interactivo (AR), clon de Muzykogram (PL)

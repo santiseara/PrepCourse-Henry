@@ -97,7 +97,9 @@ ya tiene tanda 1 escrita y la misma promesa para el mismo mercado.
 | Nombre | **Semana Resuelta Antiinflamatoria** (a confirmar) |
 | Mercado | 🌎 LATAM multipaís → **español neutro, sin voseo**, sin precio y sin moneda |
 | Formato | Voz en off femenina sobre b-roll de TikTok de cocina casera, subtítulo quemado |
-| Tanda 1 | 1/12/2026 — 6 guiones (`OUTPUTS/2026-12-01-guiones-semana-resuelta-LATAM-tanda1.md`) |
+| Tanda 1 | 1/12/2026 — **6 guiones y los 6 videos producidos** (`OUTPUTS/2026-12-01-guiones-semana-resuelta-LATAM-tanda1.md` · `OUTPUTS/2026-12-01-semana-resuelta-tanda1-produccion.md`) |
+| Voz | **Leda** por Google AI Studio, `gemini-3.8-flash-tts` sin bloque de estilo, speed 1.00. F0 de la tanda 195,9 Hz (desvíos −4,3 a +2,1 %) |
+| Entrega | Drive: *Ebook Dami / Semana Resuelta Antiinflamatoria (LATAM)* |
 | Análisis | `OUTPUTS/2026-12-01-analisis-cocina-resuelta.md` |
 
 ### Decisiones de la tanda 1
@@ -129,6 +131,31 @@ ya tiene tanda 1 escrita y la misma promesa para el mismo mercado.
 - ¿Se copia la **app por ingredientes**? Es su diferencial más nombrado y aparece en 11 de 17 guiones.
   Sin app, esos bloques hay que reemplazarlos.
 - ¿Se clonan los 6 bonos o se arma el backend con el molde de piedras ([[embudo-vsl-post-pago]])?
+
+## 🎬 La producción (1/12/2026) — cuatro renders, y por qué
+El pool fue de **207 clips bajados a 30 entregados**, en seis pasadas: filtro denso (112) → caras sobre
+el clip entero (53) → pase a ojo (36) → OCR a 1080 px con recorte de ventanas (32) → mirar a ojo lo que
+el OCR había dado por ruido (30).
+
+**Cada render destapó algo que el anterior escondía:**
+1. El OCR a **1080 px sobre el MP4** —la escala a la que el editor lo ve, no los 640 px del filtro—
+   encontró **KIRKLAND**, **TAHARI ORGANICS / CRUSHED TOMATOES**, una receta escrita en pantalla
+   (*"volví a añadir la carne"*) colada en V1 y V4, texto en **turco**, **francés** e inglés, y dos
+   marcas de agua de creador. Se recortó cada ventana a su tramo limpio en vez de tirar el clip.
+2. ⛔ **SIEMENS impreso en la hornalla.** Yo lo había metido en la lista de "ruido del OCR" por el
+   patrón `siemen|temen` **sin abrir el clip**. Regla: antes de declarar algo ruido del OCR, se mira
+   el clip. Lo que sí es ruido se confirma mirando, no deduciendo del texto.
+3. Un **tomacorriente doble** en la pared (regla del 11/11): en una oferta multipaís marca el país.
+4. Limpio.
+
+**Control final:** cero caras en los seis a 2 cuadros/s, racha máxima de cuadros quietos de 2-3 s
+(el largo normal de un plano, sin el congelado del `concat`), y cero texto ajeno: todo lo que lee el
+OCR son lecturas erradas de nuestros propios subtítulos y de la tapa.
+
+**Dos cosas más que salieron en la producción:**
+- El ancla de la tapa buscaba `semana resuelta` y en V6 enganchaba *"la semana resuelta sin cocinar"*,
+  ocho segundos antes del nombre del producto. Ahora exige **las tres palabras** y aborta si no las encuentra.
+- V6 decía *"preparándolo primero que encuentras"*: el TTS pegó "preparando lo". Se reescribió la línea.
 
 ## Relacionado
 [[alivio-en-cada-plato]] · [[guiones-y-anuncios]] · [[internacionalizacion]] · [[dieta-3-fases]] ·

@@ -64,7 +64,7 @@ Toca el botón de más información y accede a Semana Resuelta Antiinflamatoria 
 Guion 6
 
 Si terminas de comer y sientes la barriga hinchada, o llegas a tu casa sin saber qué cocinar, esto es para ti.
-Llegas cansada, abres el refrigerador y terminas preparando lo primero que encuentras. Y no es que no quieras comer mejor: cuando no hay nada listo, improvisar es lo más fácil.
+Llegas cansada, abres el refrigerador y al final preparas lo primero que encuentras. Y no es que no quieras comer mejor: cuando no hay nada listo, improvisar es lo más fácil.
 La buena noticia es que puedes tener la comida de toda la semana resuelta sin cocinar todos los días.
 Eso es Semana Resuelta Antiinflamatoria: un sistema para organizar tus comidas, aprovechar el congelador y dejar de pensar cada día qué preparar.
 Más de doscientas recetas antiinflamatorias, fáciles y ricas, con ingredientes de cualquier supermercado y el paso a paso de cada plato.

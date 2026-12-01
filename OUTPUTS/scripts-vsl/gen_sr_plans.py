@@ -52,15 +52,17 @@ def pool_y_clips(seg):
 
 
 def ancla_producto(n):
-    """La ocurrencia de 'semana' que va seguida de 'resuelta': ahi entra la tapa."""
+    """La ocurrencia de 'semana' que arranca el NOMBRE del producto: las tres palabras
+    seguidas (semana resuelta antiinflamatoria). Con solo dos, V6 anclaba en
+    "la semana resuelta sin cocinar" y la tapa entraba ocho segundos antes (1/12)."""
     w = [norm(x) for x in open(os.path.join(WK, 'guiones', f'V{n}.txt')).read().split()]
     occ = -1
     for i, x in enumerate(w):
         if x == 'semana':
             occ += 1
-            if i + 1 < len(w) and w[i + 1] == 'resuelta':
+            if w[i+1:i+3] == ['resuelta', 'antiinflamatoria']:
                 return occ
-    return 0
+    raise SystemExit(f'V{n}: no encontre el nombre completo del producto en el guion')
 
 
 # cortes por familia de guion: storytime lento, demo rapido (como ellos)
@@ -79,8 +81,8 @@ for v in VIDEOS:
     pool, clips = pool_y_clips(v['seg'])
     first_k = PRIMEROS.get(str(v['n']))
     plan = dict(
-        vo=f"voz/V{v['n']}.wav", script=f"guiones/V{v['n']}.txt", lang='es',
-        speed=1.20, silence=[0.26, 0.12], cut=v['cut'], words=4,
+        vo=f"voz_final/V{v['n']}.wav", script=f"guiones/V{v['n']}.txt", lang='es',
+        speed=1.00,   # Leda ya lee al ritmo del ganador: acelerar le mete maquina (1/12) silence=[0.26, 0.12], cut=v['cut'], words=4,
         music='music/bed.wav', music_db=-11,
         hi=AMARILLO, hibox=NEGRO, hibord=0, capy=1400, pop=False, italic=False, margin=60,
         font='Montserrat ExtraBold', fsize=66, spacing=2, outline=5, shadow=3,

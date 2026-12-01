@@ -63,7 +63,7 @@ def tapa(food_path):
     d.rectangle((LOMO_W + 22, 22, CW - 23, CH - 23), outline=GRIS, width=2)
 
     # sello chico arriba
-    ctr(d, cx, 58, '❧', f(SERIF_R, 26), VERDE)
+    hoja(d, cx, 70, 28, VERDE)
     ctr(d, cx, 92, 'SEMANA', f(BC, 22), VERDE, sp=3)
     ctr(d, cx, 112, 'RESUELTA', f(BC, 22), VERDE, sp=3)
 
@@ -92,7 +92,7 @@ def tapa(food_path):
     bx, by, br = LOMO_W + 52, 624, 98
     d.ellipse((bx, by, bx + br * 2, by + br * 2), fill=(176, 186, 162))
     bc = bx + br
-    ctr(d, bc, by + 34, '❧', f(SERIF_R, 20), CREMA)
+    hoja(d, bc, by + 44, 22, CREMA)
     for i, t in enumerate(['COME BIEN', 'SIENTETE MEJOR', 'TODOS LOS DIAS']):
         ctr(d, bc, by + 74 + i * 27, t, f(BC, 22), CREMA, sp=2)
 

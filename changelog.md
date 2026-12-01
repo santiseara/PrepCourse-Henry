@@ -1,7 +1,7 @@
-## 2026-11-30 (VI) — Nervio Vago Argentina: análisis, quiz y tanda 1 de 6 videos
-
 ## 2026-12-01 · Nervio Vago AR: checkout real en el quiz
 - Todos los CTAs del quiz van a `https://nerviovagoo.impultienda.ar/checkout` (con UTMs y fbclid). Quiz regenerado en `~/Desktop/nervio-vago-ar/landing/`. Descripción de los ads en `OUTPUTS/2026-12-01-descripcion-ads-nervio-vago-AR.md`.
+
+## 2026-11-30 (VI) — Nervio Vago Argentina: análisis, quiz y tanda 1 de 6 videos
 
 - **Análisis** de *Patricia Vega MD* (80 ads activos en AR, todos a `nervio-vago.impultienda.ar`, 15 videos bajados y transcriptos): su hook ganador es **«Este es tu nervio vago»** (4 de sus 10 top son el mismo guion) y tienen un segundo cuerpo fijo (cuello duro / vértigo frente a la pileta). `OUTPUTS/2026-11-30-analisis-nervio-vago-ar.md`.
 - **Quiz:** clon del de hoy (37 pasos) a **33**, en **orquídea** (`#9B43CD`), **$16.990 tachado $39.999**, bandas de puntaje reescaladas, sin su Whop / A/B de precio / pixel / Supabase. Checkout `/checkout` hasta que Santiago pase el link. `OUTPUTS/scripts-quiz/build_nervio_vago_ar.py`.

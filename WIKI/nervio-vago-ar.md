@@ -16,7 +16,7 @@
 - **Precio $16.990, tachado $39.999** (el tachado de ellos; Santiago eligió ese).
 - **Color:** violeta azulado `#6E4FD0` → **orquídea `#9B43CD`**: se gira el tono de toda la familia violeta (+24°) en el CSS, los bloques HTML y el tema, y también en las imágenes-ícono (logo, baterías, barras, el brillo del nervio). Las fotos de ropa lila quedan iguales y combinan. Contraste del botón contra blanco: 5,15:1.
 - **Fuera su stack:** Whop (`biz_JG4IGhy9TH9ZyY`), su A/B de precio (fetch a `/checkout/precio14990` que reescribía el precio en la página), sus 3 targets de checkout, Supabase, Sentry y su pixel `1854699171876741`.
-- **Checkout relativo `/checkout`** hasta que Santiago pase el link (*"Desp te lo mando"*). Se cambia con `CHECKOUT=https://… python3 build_nervio_vago_ar.py …`.
+- **Checkout: `https://nerviovagoo.impultienda.ar/checkout`** (lo pasó Santiago el 01/12). Se regenera con `CHECKOUT=https://nerviovagoo.impultienda.ar/checkout python3 build_nervio_vago_ar.py <trabajo> <salida>`. Los 6 botones «QUIERO MI PLAN» (2 por resultado) y el botón de la tarjeta del contador pasan todos por `checkoutHref()`, que lee `CONFIG_QUIZ.CHECKOUT`: no queda ningún target por banda ni otro link.
 - 🐞 **La barra fija del contador salía en Times:** el motor la cuelga del `<body>`, fuera de `.quiz-wrap`, y hereda la fuente de la página. Se fija `.nvbar{font-family:Inter…}`.
 - **Verificado en un iframe de 390 px:** 33 pantallas, barra 4 % → 100 %, cero desborde, cero imágenes rotas, cero errores, y los 2 CTAs llegan a `/checkout` con `utm_*` y `fbclid`. **1088 KB** (tope 1,5 MB).
 - Entregables: `~/Desktop/nervio-vago-ar/landing/nervio-vago-ar-quiz.txt` + `PRUEBA.html` · copia en `OUTPUTS/2026-11-30-quiz-nervio-vago-ar.html`.
@@ -42,7 +42,6 @@ Las imágenes y el CSS bajados con `curl` eran **la página del control anti-bot
 - **Drive: no se sube** (Santiago, 30/11: *"No, no lo subas"*). La tanda queda en el Escritorio.
 
 ## Preguntas abiertas
-- **El link del checkout** (Santiago lo pasa después).
 - ¿Se testean también los formatos 3D (el nervio como personaje) que ellos corren?
 
 ## Relacionado

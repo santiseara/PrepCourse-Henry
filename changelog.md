@@ -37,6 +37,9 @@
 - **Control final:** cero caras en los seis a 2 cuadros/s, sin cuadros congelados y sin texto ajeno. 65 a 81 s (mediana del ganador: 68).
 - Dos bugs propios corregidos: el escaneo de caras parseaba JSON cuando `scanbin` devuelve `ruta FACES=n textos` (daba **cero caras en 112 clips**), y el ancla de la tapa enganchaba *"la semana resuelta sin cocinar"* en vez del nombre del producto.
 - Herramientas nuevas: `edit_sr.py`, `gen_sr_plans.py`, `gfx_sr.py`. Entrega en Drive: *Ebook Dami / Semana Resuelta Antiinflamatoria (LATAM)*.
+- ⛔⛔ **Error mio en la entrega: los subí a Drive comprimidos y se veían borrosos.** Santiago: *"Las visuales se ven horribles, parecen borrosas"* y después *"En la carpeta del escritorio se ven bien, debio ser cuando lo subiste al drive"*. Medido: el render está a **9357 kbps** y lo que subí quedó en **381 kbps** a 1080x1920. Comprimí a ~5 MB para respetar el tope del conector: tomé un límite de **transporte** como presupuesto de **calidad**. Los 6 malos se borraron de Drive.
+- **No hay ruta para subir un ad de 1080x1920 de 70-80 s:** el tope es de 10 MB por llamada, también **con referencia `sha256:`** (no es solo la inflación del base64), y `file_upload` del navegador topa igual en 10 MB. Los videos los sube Santiago desde el Finder; por el conector van solo los guiones. Regla en [[subir-archivos-grandes-a-drive]].
+- Queda también una copia `buena-calidad/` a `crf 21` (54-66 MB, 6-6,7 Mbps), idéntica a ojo al master y 40 % más liviana.
 - ⏳ Falta: confirmar el nombre, decidir si se funde con [[alivio-en-cada-plato]], y la landing con precio para LATAM.
 
 ## 2026-12-01 (III) · Oferta nueva: Musicograma Interactivo (AR), clon de Muzykogram (PL)

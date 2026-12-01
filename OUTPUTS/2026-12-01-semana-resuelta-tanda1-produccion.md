@@ -74,10 +74,17 @@ ARCHIVOS NUEVOS EN OUTPUTS/scripts-vsl/
   gfx_sr.py           la tapa dibujada y compuesta sobre un cuadro real, con la hojita por codigo
 
 ENTREGA
-  ~/Desktop/semana-resuelta/anuncios/              los 6 mp4 (75-92 MB) y los guiones
-  ~/Desktop/semana-resuelta/anuncios/comprimidos/  los 6 a ~5 MB
-  ~/Desktop/semana-resuelta/imagenes/              la tapa
-  Drive: Ebook Dami / Semana Resuelta Antiinflamatoria (LATAM)
+  ~/Desktop/semana-resuelta/anuncios/                los 6 mp4 MASTER (75-92 MB, 8,5-9,5 Mbps)
+  ~/Desktop/semana-resuelta/anuncios/buena-calidad/  los 6 a crf 21 (54-66 MB, 6-6,7 Mbps): identicos a ojo
+  ~/Desktop/semana-resuelta/imagenes/                la tapa
+  Drive: Ebook Dami / Semana Resuelta Antiinflamatoria (LATAM) -> SOLO los guiones
+
+⛔ LOS VIDEOS NO SE SUBEN POR EL CONECTOR DE DRIVE
+  Los subi comprimidos a ~5 MB para respetar el tope y Santiago los vio borrosos. Medido: el render
+  esta a 9357 kbps y lo subido quedo en 381 kbps a 1080x1920. A 70-80 s, 5,5 MB son ~600 kbps.
+  El tope es de 10 MB por llamada, TAMBIEN con referencia sha256 (no es solo el base64), y la subida
+  por el navegador tiene el mismo tope. No hay ruta: los videos los sube Santiago desde el Finder.
+  La carpeta `comprimidos/` se borro para que nadie la use por error.
 
 PENDIENTE
   El NOMBRE: "Semana Resuelta" lo puse yo, a confirmar.

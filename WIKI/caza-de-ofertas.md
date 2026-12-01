@@ -283,6 +283,30 @@ En la **fuente** se buscan ofertas de nivel 3-5. En el **destino** se mide el ni
 - **Si ya aparecen testers con anuncios de pocos días en el destino, la ventana se está cerrando.**
 - **Puntaje de 4 señales:** longevidad 45+ días · 80+ anuncios · mismo creativo 10+ veces · hueco de arbitraje. 4/4 = candidata A, 3/4 = B, 2 o menos = observar.
 
+## Registro 01/12/2026 (III) — caza inglés + Sudáfrica, Francia, Alemania e Italia: diez ofertas
+
+Santiago: *"veo más potentes las que me mandaste de los mercados de inglés… buscar más ofertas en el mercado inglés, pero tmb agregando más países, como sudáfrica, francia, alemania y Italia. Quiero que me des mínimo 10 ofertas… no quiero de whatsapp, no quiero marca personal, no quiero que me des ofertas que ya me hayas dado o que ya haya hecho. Investiga la oferta de arriba a abajo antes de mandarme todo"*.
+
+**Las diez** (detalle en `OUTPUTS/2026-12-01-caza-ingles-europa-diez-ofertas.md`): **Crearis Digital** 734 ads / 179 días / 7.243 seg (la licencia de electricista sudafricana a R349 y seis idiomas más), **The Ascent Club** 425 / 55 d (161 fichas de banco de diagnóstico a US$27, 12 verticales), **Therapy Toolkit** 369 / 66 d (US$17, inglés y alemán), **Open Invite Co** 208 / 62 d (invitaciones animadas), **allsetvault** (Zonaebook 105 + DigitalCenter 87) / 173 d (Instructor Atlas a US$27), **Marco Rinaldi** 178 / 33 d (200 proyectos con tubo de PVC a €9-17), **Giulia Ferraresi** 166 / 46 d (contabilidad italiana a €18,90), **BagCraft PRO** 83 / 17 d (US$19, italiano y húngaro), **The Bake Academy** 75 / 133 d (US$49 de por vida, UK) y **Atelier delle Emozioni** 58 / 34 d (Método 3P, el único con landing propia en alemán).
+
+### Los tres hallazgos de mercado
+
+1. **Alemania no tiene jugadores locales de este modelo.** 16 keywords alemanas (`zum Ausdrucken`, `Sofort-Download`, `Materialliste`, `kommerzielle Lizenz`, `Bauanleitung`, `Häkelanleitung`, `Druckvorlagen`, `Schnittmuster`, `Nähanleitung`, `PDF-Vorlagen`, `Bastelvorlagen`, `einmalige Zahlung`, `keine Vorkenntnisse`, `Sofortiger Zugang`, `lebenslangen Zugang`, `statt 97`) y **ni un solo infoproducto low ticket alemán con landing propia y 50+ ads**. Lo que hay es ecommerce (Hobbii, NH-Stoffe, Wollbiene, EPODEX), academias de belleza y marcas personales con cara. A Alemania la atacan **desde afuera**: Therapy Toolkit, Cutify Studio, Welder's Treasure, Atelier der Gefühle y L'Atelier des Makers, todos traducidos. → **Alemania no es mercado fuente, es mercado DESTINO con el hueco abierto.** Es el mejor lugar para tirar una oferta traducida ([[internacionalizacion]]).
+2. **Sudáfrica no es un mercado aparte, es una moneda.** Los winners en inglés corren con `country=ALL` y caen igual en ZA (Photzy aparece con 427 días). Lo único específico de ZA que apareció es Crearis, y lo que lo hace sudafricano no es el idioma: es el **precio en rands (R349)** y la **certificación local obligatoria** (licencia de electricista, guardia PSIRA). Si se entra a ZA, se entra por la habilitación que piden ahí, no por un hobby en inglés.
+3. **La veta nueva es el profesional que tiene que diagnosticar o enseñar.** Es el escalón siguiente a las fichas de estudio del 30/11: ya no es el que rinde un examen, es **el que cobra por saber**. Ascent Club (fichas de banco para diagnosticar motores), allsetvault (6 volúmenes para *dar* la clase de soldadura), Crearis (aprobar la licencia), Therapy Toolkit (herramientas para la sesión), Giulia Ferraresi (llevar la contabilidad). Los cinco con la estructura de las piedras y 50+ ads. El dolor no es "quiero un hobby" ni "quiero ganar plata": es **"no quiero equivocarme delante del cliente, del alumno o del inspector"**.
+
+### Lo que cambió en la técnica
+
+- **La Biblioteca devuelve 30 anuncios por búsqueda y no carga más por scroll** (medido: `da stampare` tiene 3.400 resultados y bajó 30 igual, con el scroll parcheado y corriendo solo). Pero **ordenados por `total_impressions` esos 30 son los de más gasto**: la caza se hace con **muchas búsquedas de 30, no con pocas profundas**. 60 búsquedas salieron más baratas y pescaron más que 10 scrolleadas a fondo.
+- **La escalera de fechas se lee con `view_all_page_id` + `sort_data[mode]=total_impressions`.** Sin el orden por impresiones salen los 30 de hoy y no se ve la historia: así apareció que Zonaebook tiene **173 días y no 8**, y Open Invite **62 y no 35**.
+- `biblioteca_cdp.py` devuelve el **`link_url` real** de cada anuncio y el **`collation_count`** (duplicación del creativo) gratis. En esta caza **no cayó ninguna por WhatsApp**: en inglés y Europa el destino por defecto es landing con checkout, al revés de LATAM (registro del 01/12).
+- **Las fábricas de verticales ya no son la excepción, son el modelo.** 5 de las 10 son un formato fijo replicado por nicho y por idioma con un subdominio por producto: `crearis.online` (7 idiomas), `theascentclub.shop` (12 oficios y deportes), `allsetvault.com` (19 profesiones), `*.online` de Marco Rinaldi (6 verticales), `atelier*.shop` (5 dominios en 3 idiomas).
+
+### Caídas que enseñan
+- **Companion Archive** 926 ads (el número más grande de la caza) y **Sajada** 399: las dos **físicas** (retratos de mascotas enmarcados; alfombras de oración). El volumen alto en inglés suele ser físico: hay que abrir la landing siempre.
+- **Elvasma + Pastor Samuel Greene** 311 ads y **428 días** — la más longeva que vi. Dos fanpages al mismo dominio para esconderse, pero `elvasma.com` es tienda Shopify de resaltadores, anillos y frascos de versículos: el PDF es un ítem del carrito, no la oferta.
+- **Repetidas**: Las Habilidades de los Abuelos (= [[habilidades-perdidas]], otro operador), Centerline Pilates (= [[pilates-sin-vueltas]]), Supper's Ready (= [[cocina-resuelta]]), Mon/Tuto Airfryer (nicho ya trabajado), Acordes en Claro (= [[fretboard-revealed]]).
+
 ## Relacionado
 [[funnel-hacking]] · [[seleccion-y-modelado-de-oferta]] · [[validacion-de-oferta]] · [[investigacion-de-mercado]] · [[claude-con-meta-ads]] · [[internacionalizacion]] · [[modelo-low-ticket]] · [[angulos-publicitarios]] · [[como-trabajar-con-santiago]]
 

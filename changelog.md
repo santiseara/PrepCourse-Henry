@@ -1,3 +1,6 @@
+## 2026-12-01 · Corrección de caza LATAM: no se entrega nada sin abrirlo
+- Santiago rechazó una lista de 5 páginas MX/CO/AR contadas solo por API: 4 de 5 iban a WhatsApp. Regla nueva en [[caza-de-ofertas]]: ninguna página se muestra sin verificar en el navegador destino, checkout, precio, seguidores y antigüedad; sin navegador se frena antes de entregar. En LATAM el filtro de WhatsApp va primero.
+
 ## 2026-12-01 · Nervio Vago AR: checkout real en el quiz
 - Todos los CTAs del quiz van a `https://nerviovagoo.impultienda.ar/checkout` (con UTMs y fbclid). Quiz regenerado en `~/Desktop/nervio-vago-ar/landing/`. Descripción de los ads en `OUTPUTS/2026-12-01-descripcion-ads-nervio-vago-AR.md`.
 

@@ -1,3 +1,15 @@
+## 2026-12-01 (IX) · Corrección de Santiago: el arsenal se cuenta por landing, no por fanpage
+
+- *"Me estás mandando las páginas completas… una página puede tener varias ofertas dentro. Si tiene muchas ofertas, yo no sé cuál es la que le está funcionando."* Pidió buscar **por el link del sitio web al que redirigen los anuncios**, y mandar la página entera solo cuando vende una sola oferta.
+- **Regla nueva (reemplaza al 50+ en la fanpage):** el piso de 50 se mide sobre los anuncios que apuntan a **una misma landing**, y la entrega lleva el link de la búsqueda por landing.
+- **El link correcto usa `search_type=keyword_unordered`, NO `keyword_exact_phrase`**: con frase exacta `openinviteco.shop` da 61 y con no ordenada 210 (la API dice 208). Con frase exacta busca el dominio en el texto del anuncio, no el destino.
+- **Para contar barato:** `ads_library_search` con `search_terms: "<subdominio>"` + `limit: 1`. Hay que verificar el `page_name` que devuelve: los dominios con guiones y palabras comunes se tokenizan y dan basura (`learning-skills-activity.online` devolvió 729 con un gimnasio de artes marciales arriba).
+- **Para descubrir todas las landings de una página grande:** partir por ventanas de fecha con `start_date[min]`/`start_date[max]`, porque la vista de página devuelve 30 y no scrollea más.
+- **Aplicado a la caza del día, de 10 ofertas quedaron 6.** Pasan: Open Invite Co (208 a una sola landing), Giulia Ferraresi (166), Teen Therapy Toolkit (147), ptp.abatools.pro / kit para niños (129, la versión alemana es la más corrida), BagCraft PRO (102 — más que su fanpage: hay otro front apuntando ahí) y The Bake Academy (75). Al borde: Atelier delle Emozioni (58 repartidos en 5 dominios por idioma).
+- **Se caen por laboratorio:** The Ascent Club (425 ads en **54 landings**, máx 15), Crearis Digital (734 en 33+, máx 10), allsetvault (192 en 24, máx 16) y Marco Rinaldi (178 en 5, y la top es Farmstead que ya estaba entregada).
+- **El hallazgo grande:** las fábricas de verticales que venía entregando como ballenas son **laboratorios de testeo con un subdominio por apuesta**, no ofertas escaladas. De esas no se copia la oferta: se copia el molde y el método de testeo.
+- Actualizados: `WIKI/caza-de-ofertas.md` (registro 01/12 IV con la tabla de las 10), `OUTPUTS/2026-12-01-caza-ingles-europa-diez-ofertas.md` (desglose por landing al final).
+
 ## 2026-12-01 (VIII) · Caza inglés + Sudáfrica, Francia, Alemania e Italia: diez ofertas
 
 - Pedido: más ofertas del mercado inglés sumando Sudáfrica, Francia, Alemania e Italia. Mínimo 10, sin WhatsApp, sin marca personal, nada repetido, y cada oferta investigada de arriba a abajo antes de entregar.

@@ -307,6 +307,47 @@ Santiago: *"veo más potentes las que me mandaste de los mercados de inglés… 
 - **Elvasma + Pastor Samuel Greene** 311 ads y **428 días** — la más longeva que vi. Dos fanpages al mismo dominio para esconderse, pero `elvasma.com` es tienda Shopify de resaltadores, anillos y frascos de versículos: el PDF es un ítem del carrito, no la oferta.
 - **Repetidas**: Las Habilidades de los Abuelos (= [[habilidades-perdidas]], otro operador), Centerline Pilates (= [[pilates-sin-vueltas]]), Supper's Ready (= [[cocina-resuelta]]), Mon/Tuto Airfryer (nicho ya trabajado), Acordes en Claro (= [[fretboard-revealed]]).
 
+## ⛔ 2026-12-01 (IV) · El arsenal se cuenta POR LANDING, no por fanpage
+
+Santiago, al ver los links de la caza: *"me estás mandando las páginas originales, las completas… una página puede tener varias ofertas dentro. Si tiene muchas ofertas dentro de una misma página, yo no sé cuál es la que le está funcionando… en vez de mandarme las páginas completas, tenés que entrar a cada página y fijarte cuáles son las ofertas que más están corriendo. Para darte cuenta tenés que buscar, en vez de por nombre de la página, por el link del sitio web al que redirigen los anuncios… Puede pasar que ingreses a una página y vendan una única oferta: entonces ahí sí me mandás directamente la página."*
+
+**La regla, que reemplaza al filtro de "50+ ads en la fanpage":** el piso de 50 anuncios se mide sobre **los anuncios que apuntan a una misma landing**. El total de la fanpage no sirve: puede ser una sola oferta escalada o cincuenta pruebas de 8 anuncios. Y **la entrega lleva el link de la búsqueda por landing**, no el `view_all_page_id` — salvo cuando la página corre una sola oferta, y entonces se dice eso explícitamente.
+
+**El link que sirve** (medido el 01/12: coincide con la API, 210 contra 208):
+
+```
+https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=ALL&q=%22<dominio>%22&search_type=keyword_unordered&media_type=all
+```
+
+⚠️ **Tiene que ser `keyword_unordered`, no `keyword_exact_phrase`.** Con frase exacta la Biblioteca busca el dominio en el *texto* del anuncio y subcuenta feo: `openinviteco.shop` dio **61** con frase exacta y **210** con no ordenada. Es el mismo error que el display link: mide otra cosa.
+
+**Las tres formas de contar una landing, de más barata a más caras:**
+1. `ads_library_search` con **`search_terms: "<subdominio>"`** y `limit: 1` → el `estimated_total_count` es el arsenal de esa oferta, por ~300 tokens. **Hay que mirar el `page_name` que devuelve:** si no es la página esperada, el dominio se tokenizó y el número es basura. Pasa con los dominios con guiones y palabras comunes: `learning-skills-activity.online` devolvió **729** y el primer resultado era un gimnasio de artes marciales.
+2. Para esos dominios sucios, el conteo sale del raspado (`biblioteca_cdp.py` trae el `link_url` real) agrupando por host + primer tramo de path.
+3. **Para descubrir todas las landings de una página grande hay que partir por ventanas de fecha**, porque la Biblioteca devuelve 30 por vista y no scrollea más: `view_all_page_id` + `start_date[min]`/`start_date[max]` mes por mes. Cada ventana da hasta 30 distintos (y a veces se destraba y baja 300).
+
+### Lo que destapó aplicar esto a la caza del 01/12: de 10 ofertas quedaron 6
+
+| Página | Ads en la fanpage | Landings | La más corrida | Veredicto |
+|---|---|---|---|---|
+| Open Invite Co | 208 | **1** | 208 | oferta única ✅ |
+| Giulia Ferraresi | 166 | **1** | 166 | oferta única ✅ |
+| Therapy Toolkit | 369 | 11 | **147** (teentherapytoolkit) + **129** (ptp.abatools) | dos ofertas reales ✅ |
+| BagCraft PRO | 83 | 1 (+HU) | **102** (más que la página: hay otro front apuntando ahí) | oferta única ✅ |
+| The Bake Academy | 75 | **1** | 75 | oferta única ✅ |
+| Atelier delle Emozioni | 58 | 5 (un idioma cada uno) | 26 | una oferta, pero ninguna landing llega a 50 ⚠️ |
+| **The Ascent Club** | 425 | **54** | **15** | laboratorio ❌ |
+| **Crearis Digital** | 734 | 33+ | 10 | laboratorio ❌ |
+| **allsetvault** (Zonaebook + DigitalCenter) | 192 | 24 | 16 | laboratorio ❌ |
+| **Marco Rinaldi** | 178 | 5 | 15 (y es Farmstead, ya entregada) | laboratorio ❌ |
+
+**La lección de mercado, que es más grande que la corrección:** las fábricas de verticales que venía entregando como "ballenas" no son ofertas escaladas, son **laboratorios de testeo con un subdominio por apuesta**. The Ascent Club tiene 54 landings de 5 a 15 anuncios: está buscando cuál pega, igual que nosotros con una tanda nueva. Contarlas por fanpage las hace parecer ballenas de 400 y 700 anuncios cuando ninguna apuesta individual pasó todavía el test.
+
+**Cómo se lee cada una, entonces:**
+- **Landing con 50+ y meses de historia** = oferta validada, se copia.
+- **Fanpage con 400+ repartidos en 50 landings de 10** = no se copia la oferta, se copia **el molde y el método de testeo** (mismo template, un subdominio por nicho, 5-10 creativos por apuesta, y escalan la que prende).
+- Y ojo: una landing puede tener **más** anuncios que su fanpage, porque hay varios fronts apuntando al mismo lugar (BagCraft: 83 en la página, 102 en la landing). Ese es el escondite de [[funnel-hacking]] y es señal buena.
+
 ## Relacionado
 [[funnel-hacking]] · [[seleccion-y-modelado-de-oferta]] · [[validacion-de-oferta]] · [[investigacion-de-mercado]] · [[claude-con-meta-ads]] · [[internacionalizacion]] · [[modelo-low-ticket]] · [[angulos-publicitarios]] · [[como-trabajar-con-santiago]]
 

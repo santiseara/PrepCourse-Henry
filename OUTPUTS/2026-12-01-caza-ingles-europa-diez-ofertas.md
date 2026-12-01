@@ -297,3 +297,52 @@ NOTA TECNICA PARA LA PROXIMA (lo que cambie en el metodo)
   y no se ve la historia. Asi aparecio que Zonaebook tiene 173 dias y no 8.
 - El campo collation_count del JSON trae la duplicacion del creativo gratis, sin
   contar a mano.
+CAZA 01/12/2026 — LINKS POR OFERTA (no por pagina)
+Formato: busqueda por la landing a la que redirigen los anuncios, pais=ALL, solo activos.
+
+=== LAS QUE PASAN: 50+ ANUNCIOS A UNA MISMA LANDING ===
+
+1. OPEN INVITE CO — 208 anuncios a una sola landing — 62 dias — US$39,99 de US$74,99
+   Invitaciones animadas. La pagina vende UNA sola oferta: el total de la pagina es el
+   total de la oferta. openinviteco.shop (EN) + it.openinviteco.shop (IT)
+https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=ALL&q=%22openinviteco.shop%22&search_type=keyword_unordered&media_type=all
+
+2. GIULIA FERRARESI — 166 anuncios a una sola landing — 46 dias — 18,90 EUR de 59 EUR
+   Kit Contabile Pratico 2027 (Italia). Una sola oferta en toda la pagina.
+https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=ALL&q=%22kitcontabilepratico.impultienda.ar%22&search_type=keyword_unordered&media_type=all
+
+3. TEEN THERAPY TOOLKIT — 147 anuncios a esa landing — 66 dias — US$17 de US$97
+   Kit de 80+ herramientas para terapia con ADOLESCENTES. Corre en EN, IT, FR y DE.
+https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=ALL&q=%22teentherapytoolkit.online%22&search_type=keyword_unordered&media_type=all
+
+4. KIT DE MATERIAL TERAPEUTICO PARA NINOS (ptp.abatools.pro) — 129 anuncios — 51 dias
+   Es la hermana de la de arriba, del mismo operador, y la version ALEMANA es la mas
+   corrida de las dos (81 de los 129). Therapiematerial-Kit fur Kinder.
+https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=ALL&q=%22ptp.abatools.pro%22&search_type=keyword_unordered&media_type=all
+
+5. BAGCRAFT PRO — 102 anuncios a una sola landing — 17 dias — US$19 de US$63
+   +200 cartamodelli de bolsos en PDF. IT + HU. Una sola oferta.
+https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=ALL&q=%22bagcraftpro.impultienda.ar%22&search_type=keyword_unordered&media_type=all
+
+6. THE BAKE ACADEMY — 75 anuncios a una sola landing — 133 dias — US$49 de por vida
+   Recetas y teoria en PDF, mercado UK. Una sola oferta en toda la pagina.
+https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=ALL&q=%22thebakeacademy.com%22&search_type=keyword_unordered&media_type=all
+
+=== AL BORDE: UNA OFERTA, PERO REPARTIDA EN IDIOMAS ===
+
+7. ATELIER DELLE EMOZIONI — 58 anuncios en TOTAL, pero en 5 dominios por idioma:
+   26 italiano / 13 impultienda / 8 aleman / 7 frances. Ninguna landing sola llega a 50.
+   Es una sola oferta (Metodo 3P, US$20 de US$79), no una fabrica. Vos decidis si entra.
+https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=ALL&q=%22atelierdelleemozioni.shop%22&search_type=keyword_unordered&media_type=all
+
+=== LAS QUE SE CAEN CON EL FILTRO NUEVO: SON LABORATORIOS, NO GANADORES ===
+
+THE ASCENT CLUB — 425 anuncios repartidos en 54 LANDINGS. La mas corrida tiene 15.
+  Testea 54 oficios y deportes a la vez con 5 a 15 anuncios cada uno. No hay ganador.
+CREARIS DIGITAL — 734 anuncios en 33+ landings detectadas, en 8 idiomas. La mas
+  corrida que pude medir tiene 10. La de Sudafrica (licencia de electricista) es una
+  prueba mas, no la oferta que les funciona.
+ALLSETVAULT (Zonaebook + DigitalCenter) — 192 anuncios en 24 landings. Maximo 16
+  (fire.allsetvault.com). Instructor Atlas es un molde que estan probando por profesion.
+MARCO RINALDI — 178 anuncios en 5 landings. La mas corrida es farm-building-plans
+  con 15, y esa es Farmstead / Planos para tu Campo, que ya tenes.

@@ -1,3 +1,8 @@
+## 2026-12-01 (II) · Caza LATAM entregada: 5 ofertas verificadas
+- Las 5 abiertas en Chrome (destino real, landing, checkout, precio, seguidores, fecha del ad más viejo): **Edu Digital / La Mente del Estratega** (~530 ads, 15 mercados, AR$ 23.967), **Cocina Resuelta Antiinflamatoria** (~260 ads, AR$ 19.999), **Elevify** (~210 ads y 27 landings por nicho e idioma, AR$ 19.999), **Gemas Digitales / Barras Premium** (~220 ads, $27.990) y **M primer baño / Caritas de Navidad** (69 ads, AR$ 17.999). `OUTPUTS/2026-12-01-caza-latam-cinco-ofertas.md`.
+- De las 5 del pre-filtro anterior, **4 cayeron por WhatsApp** (Recursos creativos 178/178, Tus Clases Online 174/174, Isabela Costurera 157/157, José y Patricia). Descartadas también Humo Barriles (212 ads, producto físico) y Walter Lui (76 ads, 41 mil seguidores, chef de TV).
+- Wiki: registro nuevo en [[caza-de-ofertas]] con las tres técnicas de verificación (raspar el `link_url` antes de contar, contar por API con `limit: 1` y de a grupos, leer los dominios del `innerText` de la Biblioteca) y el hallazgo de las **fábricas de verticales**. Se borró el archivo EN-CURSO.
+
 ## 2026-12-01 · Corrección de caza LATAM: no se entrega nada sin abrirlo
 - Santiago rechazó una lista de 5 páginas MX/CO/AR contadas solo por API: 4 de 5 iban a WhatsApp. Regla nueva en [[caza-de-ofertas]]: ninguna página se muestra sin verificar en el navegador destino, checkout, precio, seguidores y antigüedad; sin navegador se frena antes de entregar. En LATAM el filtro de WhatsApp va primero.
 

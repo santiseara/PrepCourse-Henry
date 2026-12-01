@@ -476,8 +476,20 @@ Santiago, al ver 5 páginas de México/Colombia/Argentina que solo había contad
 - **Contar anuncios no es revisar.** Una página entra en la lista recién cuando se abrió en el navegador: botón del anuncio (destino real por el parámetro `u`), landing con checkout, precio, producto, seguidores y fecha del anuncio más viejo. Si falta cualquiera de esos datos, la página no se muestra, ni siquiera como "pre-filtro sin verificar".
 - **Si no hay navegador, se frena antes de entregar.** Sin Chrome (o la herramienta que abra la Biblioteca y la landing) se dice eso y nada más: no se manda una lista para que él la revise. Hacer la verificación es el trabajo, no un paso opcional.
 - **LATAM es mayoritariamente WhatsApp.** En la caza del 01/12, 4 de 5 páginas con 68 a 178 anuncios mandaban a WhatsApp. En este mercado el filtro de destino se aplica **primero**, antes de contar el arsenal; el volumen solo no dice nada.
-- **Caza pendiente:** el estado completo para retomar está en `OUTPUTS/2026-12-01-caza-latam-EN-CURSO.md`.
+- **Caza entregada:** las 5 verificadas están en `OUTPUTS/2026-12-01-caza-latam-cinco-ofertas.md`. De las 5 del pre-filtro, 4 cayeron por WhatsApp y solo entró M primer baño.
 - Lo que sí sirvió para pescar (queda como banco): formato + oficio (`moldes en PDF`, `kit imprimible`, `recetario`, `devocional`) y la duplicación x8+ del mismo título. Los footprints genéricos (`pago único`, `acceso inmediato`, `garantía de 7 días`, `hotmart`) solo devolvieron testers del día.
+
+## 2026-12-01 (II) · Cómo se verifica una caza de LATAM sin perder el día
+
+Las tres técnicas que salieron de la segunda pasada, en el orden en que se usan:
+
+1. **El destino primero, y de a cientos.** `OUTPUTS/scripts-vsl/biblioteca_cdp.py` sobre la URL de la Biblioteca (de una página o de una búsqueda) devuelve el `link_url` de cada anuncio. Con eso el filtro de WhatsApp se aplica sobre cientos de ads en un paso, **antes** de contar nada. En LATAM mata entre el 60 % y el 100 % de cada página.
+2. **Contar barato por API.** `ads_library_search` con `page_ids` y **`limit: 1`** devuelve el `estimated_total_count` de esa página sin traer los anuncios. Y con **varias páginas en una sola llamada** se descartan de a grupos: si el total de 6 páginas es 34, las 6 están afuera en una llamada. Solo se separa de a una cuando el grupo pasa de 50.
+3. **Leer los destinos en el navegador sin abrir anuncio por anuncio.** En la página de la Biblioteca, el dominio de cada tarjeta está en el texto en MAYÚSCULAS arriba del titular. Scroll largo + un regex sobre `document.body.innerText` cuenta todos los destinos y todas las fechas de «En circulación desde» de una página de una sola pasada. Es lo que reemplaza al clic en el botón de cada ad.
+
+**Hallazgo de mercado:** los dos whales de LATAM con landing no son de un solo nicho, son **fábricas de verticales** — un formato fijo (pack/guía en PDF) replicado por nicho y por idioma, con un subdominio por mercado: Elevify tiene 27 landings en `elevifylab.com` (gym, kinesiología, colorimetría, yoga, tarot, uñas… × 7 idiomas) y Edu Digital corre la misma oferta en ~15 mercados entre `mentisclassics.com` e `impultienda.ar`. Es el molde a copiar, no el nicho.
+
+**Dato duro de LATAM:** sobre 4.205 anuncios únicos raspados en MX/CO/AR, las páginas con landing propia **y cero WhatsApp** y 50+ ads activos fueron **cinco**. El resto del mercado vende por chat.
 
 ## Registro 27/11/2026 — el filtro de seguidores y la caza de las cinco de Brasil
 

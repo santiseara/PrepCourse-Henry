@@ -1067,3 +1067,29 @@ Esto es la regla 7 del manual («nunca regenerar porque falló la descarga») ll
 
 12. **Whisper escribe las cifras con dígitos** («10 días») y el guion las lleva en letras («diez días»), así
     que la comparación daba falso negativo. `norm()` ahora mapea 0-20, 30 y 100 a palabras en los dos lados.
+
+### 🔴 2026-12-02 (noche, 5) · Corrección de Santiago: la carpeta de entrega se abre y están los videos
+
+> «Limpiame bien la carpeta. Me aparecen millones de carpetas, no sé ni dónde están los videos.
+> Dame, en cuanto yo entro a anuncios, tienen que estar los 6 anuncios ahí, no es muy complicado.»
+
+**Regla fija para toda oferta:** `~/Desktop/<oferta>/anuncios/` contiene **únicamente los MP4 terminados,
+numerados `1-<titulo>.mp4` … `N-<titulo>.mp4`**. Nada más: ni `lib/`, ni `build/`, ni `v1/`, ni `entrega/`,
+ni un LEEME.
+
+Todo el taller (scripts, tomas, imágenes, música, b-roll, intermedios) va a **`~/Desktop/<oferta>/.taller/`**,
+oculta en Finder. El montador escribe el MP4 **directo** a `anuncios/`, así no hay que copiarlo a mano
+ni se vuelve a ensuciar:
+
+```python
+SALIDA = os.path.join(os.path.dirname(os.path.dirname(LIB)), "anuncios")
+NUMERO = {"v2": 1, "v3": 2, "v4": 3, "v5": 4, "v6": 5, "v7": 6}
+final  = f"{SALIDA}/{NUMERO[os.path.basename(P)]}-{_t}.mp4"
+```
+
+**Numerar de 1 a N, no por el nombre interno.** Los descartados no ocupan número: el v1 de Jardín Sano
+quedó afuera, así que los seis buenos son 1 a 6 aunque adentro se llamen v2 a v7.
+
+**Qué se borra y qué no al limpiar:** los `build/` se regeneran gratis (eran 180 MB por anuncio, 1 GB en
+total) → se borran, menos `build/palabras.json` (la caché de Whisper). Las `clips/` y las `img/`
+**costaron plata** → no se tocan nunca. Y fuera los `.DS_Store`.

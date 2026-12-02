@@ -1043,3 +1043,27 @@ esperaban la última toma**. Las tareas ya estaban mandadas y pagadas del lado d
 
 Esto es la regla 7 del manual («nunca regenerar porque falló la descarga») llevada un paso más atrás:
 **nunca regenerar porque falló la ESPERA**. Y para eso el ID tiene que estar en disco desde el segundo cero.
+
+### 🆕 2026-12-02 (noche, 4) · Cuatro cosas más, cerrando la tanda de 6 de [[jardin-sano]]
+
+8. **`WrapStyle: 2` en el ASS corta las tarjetas largas en el borde de la pantalla.** Con ese valor libass
+   no ajusta línea: la tarjeta «DADO POR MUERTA EN LA BOLSA» a 94 px se salió del cuadro y se leyó
+   «ODO POR MUERTA EN LA BOLSA». **Va `WrapStyle: 0`** (ajuste inteligente, parte en dos líneas con la de
+   arriba más ancha) y el tope duro de palabras por tarjeta baja de 6 a 5.
+
+9. **Whisper alucina en las pausas largas DENTRO de una toma, no solo en los silencios entre tomas.**
+   En v5/T4 la actriz hace una pausa mientras lee el teléfono y la transcripción del MP4 entero metió
+   «Si es ese jabón, no es que me quedo» ahí. **Cómo se distingue de habla inventada de verdad:
+   el texto cambia en cada pasada** («…de que tome» / «…como el de Ketor» / «…muy asombrado»). El habla real
+   transcribe igual siempre. Confirmar siempre contra el clip aislado antes de regenerar nada.
+
+10. **El relleno que el modelo agrega AL FINAL se cae solo con el recorte por palabras del guion**, pero el
+    que mete EN EL MEDIO no. En v5/T5 agregó «y no gasté el bolo» entre las dos frases: ahí sí hay que
+    regenerar. La causa era la pausa entre dos frases → **una sola frase corrida de ~15 palabras** y salió limpia.
+
+11. **La carpeta temporal del renderizador tiene que ser única por proceso.** Dos corridas sobre el mismo
+    proyecto (mi comando y la cola automática) se borraban los PNG entre ellas y el render moría con
+    `FileNotFoundError: build/_ui/0098.png`. Ahora es `build/_ui_<pid>`.
+
+12. **Whisper escribe las cifras con dígitos** («10 días») y el guion las lleva en letras («diez días»), así
+    que la comparación daba falso negativo. `norm()` ahora mapea 0-20, 30 y 100 a palabras en los dos lados.

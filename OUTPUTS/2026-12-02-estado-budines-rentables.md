@@ -10,12 +10,19 @@ junto con las descripciones y titulares.
 
 | # | ángulo | formato | dur |
 |---|---|---|---|
-| 1 | lista de espera | avatar, **sin banner** | 53,6 s |
-| 2 | dos budines, un precio al doble | avatar, **con banner** | 49,9 s |
-| 3 | doce budines cobrados antes | voz en off + b-roll | 49,3 s |
-| 4 | me preguntó cuánto cobro | voz en off + b-roll | 49,7 s |
-| 5 | la cola de la farmacia | voz en off + b-roll | 47,6 s |
-| 6 | frená y buscá en Mercado Libre | voz en off + b-roll | 47,0 s |
+| 1 | lista de espera | avatar, **sin banner** | 47,8 s |
+| 2 | dos budines, un precio al doble | avatar, **con banner** | 44,5 s |
+| 3 | doce budines cobrados antes | voz en off + b-roll | 44,2 s |
+| 4 | me preguntó cuánto cobro | voz en off + b-roll | 44,2 s |
+| 5 | la cola de la farmacia | voz en off + b-roll | 42,5 s |
+| 6 | frená y buscá en Mercado Libre | voz en off + b-roll | 41,9 s |
+
+**Ritmo (2/12 a la tarde): Santiago los vio y pidió velocidad en los seis.**
+- Los de avatar ya no son un plano fijo: **9 encuadres + 3 tramos de b-roll** cada uno, a `vel` 1,12
+  (video y audio con el mismo factor, así los labios siguen en hora). No costó un crédito más.
+- Los de voz en off: voz a **188 ppm** (era 168) y cortes de **2,1 s** (eran 2,6), o sea 20-21
+  planos por video en vez de 17. Quedaron por debajo de la ventana de 47-51 s que corren ellos.
+- Las versiones lentas quedaron en la papelera de Drive por si hay que compararlas.
 
 Los masters sin comprimir quedan en `~/Desktop/budines-rentables/anuncios/work/V1..V6.mp4`
 (35-54 MB). Al Drive van recomprimidos a 6,8 MB porque el conector corta a ~7,5 MB de archivo.

@@ -332,6 +332,17 @@ Ampliando el pool de b-roll de [[budines-rentables]].
 - ✅ **Los ids salen de `OUTPUTS/scripts-vsl/tiktok_cdp.py`** (Chrome headless + DevTools sobre `tiktok.com/tag/<tag>`). Cinco tags dieron **596 ids de 364 perfiles distintos** en un par de minutos.
 - Queda `OUTPUTS/scripts-vsl/tikwm_buscar.py` escrito por si Cloudflare afloja, pero hoy no sirve.
 
+### ⚡ 2026-12-02 (quater) · Un ad de avatar NO es un plano fijo, y se puede acelerar
+Santiago vio los dos de avatar de [[budines-rentables]] y dijo **"se ven muy aburridos"**, y después pidió velocidad **también en los de voz en off**. Tenía razón: eran 50 s de un plano único mientras los de b-roll tenían 18 cortes.
+- 📏 **Regla: un ad de avatar se monta con línea de tiempo, nunca como plano continuo.** El ganador tampoco lo hace: medido sobre su creativo `1748571343118116`, cambia de encuadre varias veces y mete dos tramos de b-roll en el último tercio.
+- 🎥 **Cómo, sin gastar un crédito más de HeyGen:** el editor arma tramos. Los de avatar sacan su video del **mismo tiempo del clip original**, así que los labios siguen en hora aunque se corte; los de b-roll tapan la imagen mientras la voz sigue sonando.
+- 🏃 **Acelerar SÍ se puede: video y audio con el MISMO factor** (`vel` de `solo`, 1,12 acá). Lo que sigue prohibido es el recorte de silencios, que corre la pista por dentro y descoloca los labios.
+- ⚠️ **El error que costó una vuelta:** en ffmpeg `-t` después de `-i` limita la **salida**, y la salida ya sale acelerada. Pedirle `d * vel` daba tramos 12 % largos y el desfase se acumulaba: a los 42 s el video iba **2,7 s atrasado** y mostraba b-roll donde tocaba la avatar. Va `d`, la duración final.
+- 🕳️ **La línea de tiempo no puede tener huecos.** El video se concatena y el audio va aparte: medio segundo de hueco corre toda la imagen. Los bordes del b-roll mandan y los cortes de cámara sólo entran si no quedan pegados a otro. El generador lo verifica con `assert`.
+- 🔭 **Los encuadres tienen que separarse para que se lean como cortes.** De 1,04 a 1,30 casi no se notaba, porque el recorte mantiene el alto y la cara crece poco. Van de **1,09 a 1,46**, y los cerrados suben a la cara (`ybias` chico).
+- ✨ **Piso de zoom 1,08, no se baja.** El recorte es lo que saca la estrellita de SynthID de Nano Banana; con 1,02 volvió a entrar en cuadro. 1,06 es el mínimo que la saca.
+- 🏃 **En los de voz en off la velocidad son dos cosas:** la voz (`PPM` 168 → **188**) y los cortes (`SEG` 2,6 → **2,15 s**). Quedaron en 42-45 s, por debajo de la ventana de 47-51 s que corren ellos.
+
 ### 👁️ 2026-12-02 (ter) · El filtro mira higiene, no mira QUÉ se ve
 En [[budines-rentables]] los cuatro ads de voz en off salieron con **una paella, una iglesia, el interior de una cabaña, el mar y una calle con edificios**. Los cinco habían pasado el filtro denso con bandera verde.
 - 📏 **Regla: después de filtrar y ANTES de renderizar, se mira un cuadro de cada clip del pool en un mosaico etiquetado.** Un contacto de 16 por imagen alcanza; tres imágenes para un pool de 45. Lo que no muestre el producto o su producción se saca por **id de TikTok** (no por `cNN`, que se renumera al regenerar el pool) en la lista `NADA_QUE_VER` de `mk_vent_br.py`.

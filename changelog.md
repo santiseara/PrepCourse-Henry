@@ -1,3 +1,24 @@
+## 2026-12-02 (noche IV) · Musicograma: vendió UN creativo, y la tanda 2 alineada a la landing
+
+- **El chequeo madre respondido con el panel de Meta** (9 conjuntos, 93,10 USD, 304 clics): **las 4 compras
+  atribuidas salieron todas de `CJTO 6 - Foto 3`**, un estático. Los **6 videos juntos: 162 clics y cero
+  ventas**. Y la correlación salió **inversa**: los dos de CTR más alto (6,28 % y 4,93 %, con el clic a
+  0,15-0,16 USD) dieron cero con 117 clics, mientras el que vendió tiene CTR 2,51 % y el clic al doble.
+- **Salvedad que marcó Santiago:** Impultienda da 7 ventas y Meta atribuye 4 — *"faltan ventas que no se
+  trackearon"*. Regalándole las 3 huérfanas a los otros ocho conjuntos el estático sigue 5× arriba: la
+  dirección aguanta, la magnitud no. Aparte, **43 % sin atribuir** = la CBO optimiza con media señal.
+- **Leída la landing entera** (`musicograma-interactivo.impultienda.ar`): está completa y bien armada, así
+  que no es la página. **Lo desalineado eran los ads:** la landing abre con el dolor ("El recreo terminó.
+  Los únicos que todavía no se enteraron son los chicos") y los 6 videos abrían explicando el mecanismo.
+- **Tanda 2: 3 guiones de 47-49 s**, con las piezas de cierre de la landing (acceso al instante, 8 bonos,
+  acceso sin vencimiento, garantía de 7 días). El **Guion 2 es el clon hablado del estático ganador**: el
+  hook son sus tres renglones literales y en pantalla va la misma caja y la misma pastilla (pedido suyo).
+  → `OUTPUTS/2026-12-02-musicograma-tanda-2-alineada-a-la-landing.md`.
+- **Wiki:** `musicograma-interactivo.md` (la tabla por conjunto + la landing en una línea),
+  `lectura-de-resultados.md` (la correlación CTR→ventas inversa, el ad de descuento y la cuenta de
+  (1−p)^n para juzgar un conjunto sin ventas), `guiones-y-anuncios.md` (el ad se escribe contra la
+  primera sección de la landing, no contra el mecanismo).
+
 ## 2026-12-02 (noche III) · Corregido el diagnóstico del musicograma: el checkout no habla del tráfico
 
 - **Santiago marcó el error:** *"es muy raro que de 330 personas solo 12 lleguen al checkout, es un 3 %,

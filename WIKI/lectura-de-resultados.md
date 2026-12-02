@@ -83,6 +83,28 @@ convive perfectamente con un tráfico ancho y curioso.
   dibujándose con Mozart) trae a cualquiera; un creativo de **dolor** trae al que tiene el problema.
   Mismo corolario que los relevos de la sección 2: menos gente y mejor supera a muchísima gente y peor.
 
+### 📊 Medido el mismo día: la correlación CTR → ventas salió INVERSA
+
+Los 9 conjuntos del [[musicograma-interactivo]] (304 clics, 93 USD) ordenados por CTR: los **dos de CTR
+más alto** (6,28 % a 0,15 USD y 4,93 % a 0,16 USD) dieron **cero ventas con 117 clics**, y el único que
+vendió tiene **CTR 2,51 % y el clic a 0,37**, el doble de caro.
+
+- 📏 **Regla: en una oferta con visual-espectáculo, el CTR no se lee como calidad.** El ranking por CTR
+  puede ser el ranking **al revés**. Se apaga por ventas o por paso al checkout, nunca por CTR o CPC.
+- 💸 **El ad de descuento trae cazadores de descuento.** Los dos estáticos que gritaban "−79 %" y
+  "$17.990 en vez de $84.950" trajeron 79 clics baratos y cero ventas. El que vendió lleva el mismo
+  precio, pero **en una pastilla al pie y sin gritar oferta**: lo que cambia no es mostrar el precio, es
+  que el titular prometa un **beneficio** en vez de un descuento.
+- 🎯 **Lo que tenía el ganador y ninguno de los otros 8:** beneficio concreto en el usuario final + el
+  producto **funcionando** en pantalla + precio sin estridencia. Los videos explicaban el **mecanismo**,
+  que es contenido, no oferta.
+- 🧮 **Cómo se juzga un conjunto sin ventas en una tanda chica:** si el mejor conviertió 4 de 63 (6,3 %),
+  la probabilidad de que otro con 241 clics saque cero por azar es (1−0,063)^241 ≈ **1 en 7 millones**.
+  Esa cuenta de un renglón convierte "no vendió todavía" en "no vende".
+- ⚠️ **Antes de la cuenta, mirar cuántas ventas NO se trackearon.** Acá Impultienda marcó 7 y Meta
+  atribuyó 4: **43 % sin atribuir**. No alcanza para dar vuelta la conclusión, pero sí para que la
+  magnitud sea discutible — y significa que la CBO está optimizando con la mitad de la señal.
+
 ## El orden para revisar
 
 1. ¿Los números están completos (comisiones y pendientes)?

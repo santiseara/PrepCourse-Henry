@@ -767,6 +767,26 @@ sean más entretenidos."*
   Su caja quemada ocupa y 240-441; el sticker "natural" de dos líneas mide 190 px y la dejaba asomando.
   Se le fuerza el alto a **294 px (y 158 a 452)** y queda tapada todo el video.
 
+### ⭐ 2026-12-02 · El ad se escribe contra la PRIMERA SECCIÓN de la landing, no contra el mecanismo
+
+Los 6 videos de la tanda 1 de [[musicograma-interactivo]] trajeron **162 clics y cero ventas**; el único
+creativo que vendió fue un estático. Leída la landing entera, la causa estaba a la vista: **abre con una
+escena de dolor** (*"El recreo terminó. Los únicos que todavía no se enteraron son los chicos"*) y los seis
+ads abrían **explicando el mecanismo** (*"Así entrenamos la escucha activa con Mozart"*).
+
+- 📏 **Regla: antes de escribir una tanda para una oferta propia, se lee la landing y el hook sale de su
+  primera sección.** El que clickea tiene que encontrar en la página **la misma frase** que lo trajo. Si el
+  ad promete una curiosidad pedagógica y la página vende dejar de gastar la energía en calmarlos, el paso
+  landing → checkout se cae aunque las dos piezas estén bien escritas por separado.
+- 🧲 **Explicar el mecanismo es contenido, no oferta.** "Cómo funciona" se gana el clic de cualquiera y no
+  vende; el **beneficio concreto en el usuario final** sí. El estático que vendió decía *"el ritmo ordena el
+  cerebro, regula la atención, fortalece la memoria"*. El mecanismo va en el cuerpo, nunca en el hook.
+- 🧾 **Lo que la landing tiene y el ad casi nunca: las piezas de cierre.** Acceso al instante, bonos,
+  acceso sin vencimiento y **garantía de 7 días** no son relleno — son lo que hace que la persona llegue
+  sabiendo qué compra. Van al final del guion, después del inventario.
+- ✅ Es la hermana de la regla del 5/11 (*el inserto de producto se dibuja con la landing real en la mano*),
+  llevada del gráfico al guion.
+
 ## Relacionado
 [[scented-stones]] · [[angulos-publicitarios]] · [[biblioteca-de-prompts]] · [[como-trabajar-con-santiago]] · [[landings-funnels-y-upsells]]
 

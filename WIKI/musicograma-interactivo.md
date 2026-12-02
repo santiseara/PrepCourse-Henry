@@ -99,6 +99,55 @@ alineado a la izquierda (pad 40, cap 37 px → cuerpo ~46, paso de línea 79) y 
 - Generador: `OUTPUTS/scripts-vsl/gfx_mz_estaticos.py`. Textos en
   `OUTPUTS/2026-12-02-estaticos-musicograma-4-variables.md`.
 
+## 🔬 El chequeo madre, respondido (2/12/2026): vendió UN creativo y es un estático
+
+Panel de Meta del 2/12, 9 conjuntos, 93,10 USD, 9.921 impresiones, 304 clics de enlace, CTR 3,06 %,
+CPC 0,31 USD. **Las 4 compras que Meta atribuye salieron todas del mismo conjunto.**
+
+| Conjunto | Qué comunica | Clics | CTR | CPC | Compras |
+|---|---|---|---|---|---|
+| **CJTO 6 · Foto 3** ✅ | **beneficio en el chico** + la tele encendida + precio | 63 | 2,51 % | 0,37 | **4** |
+| CJTO 4 · Foto 1 | descuento −79 % | 56 | 4,93 % | 0,16 | 0 |
+| CJTO 5 · Foto 2 | descuento −79 % en pizarrón | 23 | 2,10 % | 0,37 | 0 |
+| CJTO 9 · Como entreno | mecanismo / Mozart | 61 | 6,28 % | 0,15 | 0 |
+| CJTO 8 · Así entrenamos | mecanismo / Mozart | 33 | 3,87 % | 0,26 | 0 |
+| CJTO 1 · No sabés | objeción | 30 | 2,38 % | 0,33 | 0 |
+| CJTO 7 · POV el | POV hoja trabada | 18 | 1,49 % | 0,52 | 0 |
+| CJTO 3 · El ritmo | mecanismo | 12 | 2,70 % | 0,66 | 0 |
+| CJTO 2 · Desafío | interactivo | 8 | 1,81 % | 0,91 | 0 |
+
+- ⭐ **La correlación es INVERSA: cuanto más alto el CTR y más barato el clic, menos vendió.** Los dos de
+  CTR más alto (Como entreno 6,28 % a 0,15 USD y Foto 1 4,93 % a 0,16 USD) dieron **cero** con 117 clics.
+  El que vendió tiene el CTR más normal y el clic más caro. **Acá el CTR alto es síntoma de curiosidad**,
+  no de interés: confirma la hipótesis del imán de curiosos ([[lectura-de-resultados]]).
+- 🔴 **Los 6 videos juntos: 162 clics, 0 ventas.** Los 3 estáticos: 142 clics, 4 ventas, todas del mismo.
+  Si la tasa del ganador (4/63 = 6,3 %) valiera para todos, los otros 241 clics habrían dado ~15 ventas.
+  La probabilidad de sacar cero es ~1 en 7 millones: no es azar.
+- ⚠️ **Salvedad: Impultienda marcó 7 ventas y Meta atribuye 4.** Santiago: *"faltan ventas que no se
+  trackearon, nc de qué ad vinieron"*. Aun regalándole las 3 huérfanas a los otros ocho conjuntos
+  (3/241 = 1,2 %), el estático sigue cinco veces arriba. **La dirección aguanta, la magnitud no.**
+- 🚨 **43 % de las ventas sin trackear es un problema aparte y grave:** la CBO está optimizando con poco
+  más de la mitad de la señal. Hay que revisar el pixel / la API de conversiones antes de escalar.
+- 📌 **Qué tiene el que vendió, y los otros no:** dice un **beneficio concreto en el chico** ("el ritmo
+  ordena el cerebro, regula la atención, fortalece la memoria"), se ve **el producto funcionando** (la tele
+  con la línea neón y los chicos con cintas) y lleva el precio **sin gritar oferta**. Los dos que gritan
+  −79 % traen cazadores de descuento; los 6 videos explican **el mecanismo**, que es contenido, no oferta.
+- 📐 **La landing está bien y eso cierra el diagnóstico.** Leída entera el 2/12: hero con video, mecanismo
+  en 3 pasos, 6 beneficios, para quién, 3 contextos, prueba social, la autora (Juliana Alves), 8 bonos,
+  ancla 84.950 → 17.990, garantía de 7 días y FAQ con la objeción madre. No es una página de 3,75 %.
+  **Lo que estaba desalineado eran los ads**, que abrían con pedagogía mientras la landing abre con el
+  dolor ("El recreo terminó. Los únicos que todavía no se enteraron son los chicos").
+- 🎬 **Tanda 2 (3 videos) escrita contra esa apertura:** el recreo que terminó · el ritmo le ordena el
+  cerebro (el copy del estático que vendió, en voz) · los 25 videos y cero preparación. Textos en
+  `OUTPUTS/2026-12-02-musicograma-tanda-2-alineada-a-la-landing.md`.
+
+## La landing, en una línea (leída el 2/12/2026)
+
+`musicograma-interactivo.impultienda.ar` · H1 **"Dos minutos de música y todo el grupo vuelve a mirar para
+el mismo lado"** · autora **Juliana Alves** (15 años en jardín y primer ciclo, terapeuta de integración
+sensorial) · **$17.990** desde $84.950 · 25 videos · 12+ compositores · 8 bonos PDF · acceso sin
+vencimiento · garantía 7 días · chicos de 3 a 10 años · aula, consultorio y casa.
+
 ## Preguntas abiertas
 - Falta armar el backend entero: bump + los 4 OTOs (hoy el AOV es igual al front).
 - 🥇 **¿De qué ad salieron las 7 ventas?** Es el chequeo que separa "el ad trae curiosos" de "la landing

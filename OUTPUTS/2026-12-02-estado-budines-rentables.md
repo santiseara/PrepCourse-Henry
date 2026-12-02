@@ -1,20 +1,34 @@
 # ESTADO — Budines Rentables (Argentina) · tanda 1
 Palabra clave para retomar: BUDINES
-Última actualización: 2026-12-02, segunda sesión (la primera se cortó por el MCP de HeyGen).
+Última actualización: 2026-12-02 16:31 — **TANDA ENTREGADA**. (La primera sesión se cortó por el MCP de HeyGen; la segunda la terminó.)
 
-## QUÉ HAY QUE HACER AL VOLVER, EN ORDEN
-1. Terminar de bajar y filtrar el **segundo pool de b-roll** (120 clips de 80 perfiles, en
-   `work/clips2/`). Correr `filtro_pool_campo.py` en 4 lotes y después
-   `filtro_pool_centro.py` sobre los que caigan por texto.
-2. `python3 mk_vent_br.py` → escribe `vent_br.py` juntando los 4 lotes del pool 1, los
-   recortados y los del pool 2.
-3. `python3 gen_br_plans.py .` → escribe V3.json a V6.json.
-4. Renderizar los 4 de voz en off: `python3 edit_br.py V3.json V3.mp4` … **los cuatro en orden**
-   (`usage.json` es compartido, regla del 28/11).
-5. Bajar los 2 de avatar de HeyGen (ya están renderizando, ids abajo) y montarles
-   subtítulos + banner + descargo con el mismo editor.
-6. Control final de los 6 y subida al Drive: `Ebook Dami / Ebook Budines Rentables (AR) / Videos terminados`.
-7. Actualizar `WIKI/budines-rentables.md` y `changelog.md`, commit y push.
+## ✅ TANDA 1 TERMINADA Y ENTREGADA (2026-12-02, 16:31)
+Los **6 anuncios están renderizados, revisados uno por uno y subidos** a
+`Ebook Dami / Budines Rentables AR - 02-12`
+(https://drive.google.com/drive/folders/1vNlr0f2Sa7Bcn66oBowhCjW7h0RFWU5R),
+junto con las descripciones y titulares.
+
+| # | ángulo | formato | dur |
+|---|---|---|---|
+| 1 | lista de espera | avatar, **sin banner** | 53,6 s |
+| 2 | dos budines, un precio al doble | avatar, **con banner** | 49,9 s |
+| 3 | doce budines cobrados antes | voz en off + b-roll | 49,3 s |
+| 4 | me preguntó cuánto cobro | voz en off + b-roll | 49,7 s |
+| 5 | la cola de la farmacia | voz en off + b-roll | 47,6 s |
+| 6 | frená y buscá en Mercado Libre | voz en off + b-roll | 47,0 s |
+
+Los masters sin comprimir quedan en `~/Desktop/budines-rentables/anuncios/work/V1..V6.mp4`
+(35-54 MB). Al Drive van recomprimidos a 6,8 MB porque el conector corta a ~7,5 MB de archivo.
+
+**Lo que falta para lanzar (no es producción, es cuenta):** la landing de checkout, y armar la
+campaña siguiendo [[manejo-cbo]].
+
+## SI HAY QUE HACER UNA TANDA 2
+- El pool ya está filtrado y limpio: `work/vent_br.py`, **38 clips de 23 perfiles**.
+  Mirá la lista `NADA_QUE_VER` de `mk_vent_br.py` antes de sumar clips nuevos.
+- Guiones nuevos: `gen_br_plans.py` ya tiene la estructura; hay que cambiar hook, chips y guion.
+- **Antes de renderizar, el mosaico de contacto del pool es obligatorio**
+  ([[como-trabajar-con-santiago]], regla del 2/12 ter).
 
 ## LO QUE YA ESTÁ HECHO EN ESTA SESIÓN
 - **Las 4 voces en off, en disco y verificadas** (`work/voces/V3..V6.wav`).

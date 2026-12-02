@@ -1,3 +1,13 @@
+## 2026-12-02 (XIX) · Budines Rentables: la tanda de 6 terminada, y el filtro que no mira qué se ve
+
+- **Los 6 anuncios de [[budines-rentables]] entregados** (AR, checkout, sin precio): 2 de avatar con la cocinera generada gratis con Nano Banana + 4 de voz en off sobre b-roll de TikTok. Subidos a `Ebook Dami / Budines Rentables AR - 02-12`.
+- **El par de avatar calca al ganador:** misma cocinera en los dos, **banner sólo en el segundo**, porque sus dos creativos más duplicados se diferencian justo en eso (`1748571343118116` sin rótulo, `1139111701900431` con rótulo rojo). Con el mismo banner en los dos se perdía esa variante.
+- **Regla nueva (la cara cara de hoy):** el filtro denso valida **higiene** —texto quemado, caras, bandas negras— y **no valida que lo que se vea tenga algo que ver con la oferta**. Los cuatro de voz en off salieron con una paella, una iglesia, una cabaña, el mar y una calle, todas con bandera verde. Ahora se mira **un cuadro de cada clip en un mosaico etiquetado antes de renderizar**, y lo que no sirve se saca por id de TikTok en `NADA_QUE_VER`. Cayeron 7 de 45.
+- **Corolario:** el filtro busca bandas **negras**; las **blancas** pasan. Y un perfil de repostería sin TACC también sube sus vacaciones, así que el perfil no garantiza el contenido.
+- **Tope por perfil en `mk_vent_br.py`:** ningún creador aporta más de 12 clips, haya material o no. Arreglaba el monocultivo de `@gleve_bakery` (30 de 32) sin tener que bajar más.
+- **El límite del conector de Drive, medido:** corta por **tamaño de payload**, no de archivo. Dice "10 MB" pero son 10.000.000 bytes de payload y el base64 infla 33 %, así que el techo real del archivo es ~7,5 MB. `comprimir_drive_rapido.py` ahora toma el objetivo por `OBJ_MB` y va a **6,5** (antes 5,2 fijo): entra igual y se ve mejor.
+- **Descripciones de los 6 ads** escritas y guardadas: `OUTPUTS/2026-12-02-descripcion-ads-budines-rentables-AR.md`. No se clona el copy del ganador: sus 117 anuncios llevan el mismo texto y habla de "barritas saludables" mientras el video vende budines.
+
 ## 2026-12-02 (XVIII) · La muestra no es la landing: corrección de método y la fábrica de 1.196 anuncios
 
 - Santiago: *"en cada nicho hay muchas ganadoras, quiero muchas por nicho"*. Tenía razón y el motivo era un **error de medición mío**: la Biblioteca carga ~141 anuncios por búsqueda, así que en piletas de 800–2.000 estaba midiendo mi muestra, no las landings. Por eso concluí "mercado atomizado".

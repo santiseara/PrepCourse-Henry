@@ -332,6 +332,14 @@ Ampliando el pool de b-roll de [[budines-rentables]].
 - ✅ **Los ids salen de `OUTPUTS/scripts-vsl/tiktok_cdp.py`** (Chrome headless + DevTools sobre `tiktok.com/tag/<tag>`). Cinco tags dieron **596 ids de 364 perfiles distintos** en un par de minutos.
 - Queda `OUTPUTS/scripts-vsl/tikwm_buscar.py` escrito por si Cloudflare afloja, pero hoy no sirve.
 
+### 👁️ 2026-12-02 (ter) · El filtro mira higiene, no mira QUÉ se ve
+En [[budines-rentables]] los cuatro ads de voz en off salieron con **una paella, una iglesia, el interior de una cabaña, el mar y una calle con edificios**. Los cinco habían pasado el filtro denso con bandera verde.
+- 📏 **Regla: después de filtrar y ANTES de renderizar, se mira un cuadro de cada clip del pool en un mosaico etiquetado.** Un contacto de 16 por imagen alcanza; tres imágenes para un pool de 45. Lo que no muestre el producto o su producción se saca por **id de TikTok** (no por `cNN`, que se renumera al regenerar el pool) en la lista `NADA_QUE_VER` de `mk_vent_br.py`.
+- 🧠 **Por qué pasa:** `filtro_pool_campo.py` valida **texto quemado, caras y bandas negras**. Eso es higiene. Que lo que se vea tenga algo que ver con la oferta **no lo valida nadie**, y el perfil tampoco lo garantiza: una cuenta de repostería sin TACC también sube sus vacaciones.
+- 🎯 **De dónde viene el problema:** bajar el pool de **tags genéricos** (`#glutenfreebaking`, `#reposteriasingluten`) eligiendo **por perfil** sin abrir el clip. Cuanto más genérico el tag, más obligatorio el mosaico.
+- ⚪ **El filtro busca bandas NEGRAS: las BLANCAS pasan.** Un clip con márgenes blancos a los costados pasó limpio. Si aparece uno, afuera.
+- 📉 En esta tanda: **7 de 45 a la basura** (16 %), y quedaron 38 clips de 23 perfiles, que alcanzan de sobra.
+
 ### 🎬 2026-12-02 · Un pool de b-roll de un solo perfil no se entrega
 En [[budines-rentables]] el filtro denso dejó **32 clips útiles de 142… y 30 eran de `@gleve_bakery`**. Los cuatro ads habrían parecido del mismo canal.
 - 📏 **Regla: antes de armar los planes se cuenta el pool POR PERFIL, no sólo en total.** Si un perfil pasa de la mitad, se amplía el pool con otros tags antes de renderizar, no después.

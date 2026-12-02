@@ -1,7 +1,31 @@
-## 2026-12-02 (XVI) · Regla: una oferta por nicho y por molde
+## 2026-12-02 — Budines Rentables: análisis, 6 guiones y producción a mitad (palabra clave BUDINES)
+
+- **Oferta nueva:** [[budines-rentables]], clon argentino de **Budines Que Venden** (page_id `1012628035277020`).
+  Recetario sin TACC + manual de ventas + guía de empaques, a checkout (ellos capturan por WhatsApp).
+- **Análisis del ganador, verificado contra frames y no contra el .md que trajo Santiago:** 117 anuncios
+  activos → **6 creativos únicos**, deduplicados por `xpv_asset_id` del parámetro `efg`. Reparto **plano**
+  (16/18/18/18/23/24, o sea 14 %-21 %): no hay creativo dominante. Los 117 van a `api.whatsapp.com` y el
+  `body.text` es uno solo, idéntico, que habla de "barritas saludables" mientras el video vende budines.
+- **Tanda 1 de 6 guiones** entregada: 4 de voz en off + 2 de avatar IA (estos dos clonan los dos creativos
+  más duplicados). Seis aperturas con estructura distinta. Cifras sacadas de Mercado Libre el mismo día
+  (premezcla sin TACC $7.100-8.400 el kilo, budín industrial de 200 g $5.690-8.600) y citadas por debajo
+  del mercado. → `OUTPUTS/2026-12-02-guiones-budines-rentables-tanda1.md`
+- **Producción a mitad:** 4 voces generadas en HeyGen con «voz roma» (1 crédito c/u) y **pool de TikTok
+  completo, 142 de 142 clips**. Quedó cortada porque **Chrome tiene bloqueadas todas las descargas de
+  `app.heygen.com`** y solo entró la primera voz; Santiago conectó el MCP de HeyGen y reinició la terminal
+  para seguir sin navegador. Estado completo en `OUTPUTS/2026-12-02-estado-budines-rentables.md`.
+- **Reglas nuevas en la wiki:** la voz en off de HeyGen sale de Estudio Creativo → Voz a 1 crédito
+  (mucho más barato que renderizar una avatar para sacarle el audio); el bloqueo de descargas de Chrome y
+  que pasar bytes a un servidor local desde https **no funciona** ni con `Allow-Private-Network`; que un
+  conector recién agregado no aparece en una sesión ya abierta; y que **cuando un trabajo se corta, el
+  estado se deja escrito con palabra clave antes de cerrar**. → [[como-trabajar-con-santiago]],
+  [[guiones-y-anuncios]]
+
 
 - Santiago rechazó la entrega de siete: cinco eran de música y tres el mismo libro con otro instrumento. **El mismo molde con otra variante no es otra oferta.** Máximo una por nicho y por molde; el mismo producto traducido no cuenta. Siete ofertas = siete nichos y siete operadores.
 - Registro XI en `WIKI/caza-de-ofertas.md`.
+
+## 2026-12-02 (XVI) · Regla: una oferta por nicho y por molde
 
 ## 2026-12-02 (XV) · Caza desde cero: siete ofertas nuevas y el método de la plataforma
 

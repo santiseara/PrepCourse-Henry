@@ -317,3 +317,19 @@ base64 por el chat, pero **no levanta el límite**: el techo del archivo sigue s
 - **El objetivo que entra es 5,4 MB** (confirmado el 20/11 con 5,5). A 6,8 MB el conector ya falla.
 - ⏱️ **`-preset veryslow` a 1080x1920 tarda ~17 minutos por video**: para una tanda de seis son casi dos
   horas. Con **`-preset slow`** la diferencia de calidad a 1 Mbps no se ve y tarda menos de la mitad.
+
+### 🆕 2026-12-02 · HeyGen: la voz sale de Estudio Creativo, y Chrome bloquea sus descargas
+Armando [[budines-rentables]].
+- ✅ **La cuenta de HeyGen ya es la suya, `searasantiago58@gmail.com`** (plan Pro, 3.000 créditos mensuales, renueva el 30/12). La nota del 28/10 que decía que usábamos la de Juan quedó vieja.
+- 🔑 **La voz en off sale por `app.heygen.com/apps/creative-studio/voice`** (Estudio creativo → pestaña **Voz**), a **1 crédito por toma**, con «voz roma» ya seleccionada. Es muchísimo más barato que renderizar una avatar para sacarle el audio, que era lo que decía la regla del 1/12.
+  - El textarea es **TipTap/ProseMirror**: setear `innerText` no sincroniza el estado. Lo que funciona es enfocar, seleccionar todo con un Range y `document.execCommand('insertText', false, txt)`.
+  - Las tomas generadas y **sus URLs de audio** salen de `GET https://api2.heygen.com/v1/apps/recents?limit=30` (campo `data.items[].file_url`, mp3). Anda con una llamada pelada desde la página, sin hookear nada.
+- ⛔⛔ **Chrome tiene bloqueadas TODAS las descargas de `app.heygen.com`.** Entra **la primera** descarga de blob y después nada: ni el botón de descarga de cada toma, ni el modal de descarga de un video de avatar, ni más blobs, ni siquiera recargando la página entre medio. Cero error en consola y cero pedido de red. **No es global**: en la misma sesión bajaron los 6 creativos del competidor desde la Biblioteca de Anuncios sin problema. Se destraba con un clic suyo (candado de la barra de direcciones → Configuración del sitio → Descargas automáticas → Permitir), **o se evita usando el MCP de HeyGen**, que no pasa por el navegador.
+- ⛔ **Confirmado y ampliado lo del 17/11: no se puede pasar bytes a un servidor local desde una página https.** Probado con un `python3 http.server` en `127.0.0.1:8777` con CORS abierto **y** `Access-Control-Allow-Private-Network: true`: el `fetch` desde la página devuelve *Failed to fetch* igual. Desde `curl` el mismo servidor anda. No volver a intentarlo.
+- 🐞 **Un conector recién agregado NO aparece en una sesión que ya estaba abierta.** `claude mcp list` lo muestra *✔ Connected* y `ToolSearch` igual no encuentra sus herramientas: la lista se arma al arrancar la sesión. Hay que reiniciar la terminal. Si él conecta algo a mitad de un trabajo, **lo primero es dejar el estado escrito** (ver la regla de abajo) y recién ahí pedirle que reinicie.
+
+### 🔑 2026-12-02 · Si la sesión se va a cortar, el estado se deja escrito y con palabra clave
+Santiago, antes de reiniciar para cargar el MCP de HeyGen: *"Yo cierro la sesion, pero quiero una palabra clave para que cuando vuelva a abrir la terminal, sigas desde donde estabas, no quiero que se pierda nada"*.
+- **Regla: cuando un trabajo se corta por el motivo que sea, antes de cerrar va un archivo `OUTPUTS/AAAA-MM-DD-estado-<oferta>.md`** con la palabra clave arriba de todo, por qué se cortó, **qué hacer al volver en orden numerado**, todo lo ya hecho con rutas absolutas, las decisiones que él ya confirmó, los créditos gastados y los que quedan, y lo que está pendiente de su OK.
+- La **palabra clave** es el nombre corto de la oferta en mayúsculas (acá **BUDINES**). Cuando él la escriba, lo primero que hago es leer ese archivo y la página de la wiki de la oferta, y seguir desde el paso 1 de la lista.
+- También se deja la página `WIKI/<oferta>.md` creada y enlazada en `index.md`, y se hace commit y push **antes** de que cierre: lo que no está commiteado no existe para la sesión que viene.

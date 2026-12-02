@@ -454,6 +454,14 @@ Todo lo demás con 50+ anuncios en estos nichos cae en **cinco baldes**, y convi
 - **El molde más copiable del día:** `modernpack.shop` corre el MISMO PDF de mapas y reconstrucciones 3D en tres idiomas a la vez, un subdominio y una página por idioma — y el más grande es el **malayo** (111 ads), no el inglés. Arbitraje de mercado hecho manual.
 - (fuente: OUTPUTS/2026-12-02-caza-cero-siete-ofertas-nuevas.md)
 
+## 2026-12-02 (XI) · Una oferta por nicho: el mismo molde con otro instrumento no es otra oferta
+
+- *"Muy malas, de las 7 hay como 4 de música, son iguales, no sirve de nada eso."* Entregué siete landings y cinco eran música, tres de ellas el mismo libro cambiando instrumento (guitarra / bajo / teclado) del mismo operador. **Pasar el filtro por landing no alcanza: si el producto es el mismo molde, es UNA oferta, no tres.**
+- **Regla: máximo UNA oferta por nicho y por molde en cada entrega.** No cuentan como ofertas distintas: el mismo producto traducido a otro idioma, el mismo producto con otra variante (otro instrumento, otro oficio, otro país), ni dos landings del mismo operador con el mismo contenido. De una familia va **la más grande, una sola**, y el resto se menciona en una línea como "el mismo molde replicado".
+- Corolario para el conteo: antes de escribir la entrega, listar el nicho de cada candidata. Si hay dos del mismo nicho, una se cae y hay que seguir buscando. **Siete ofertas significa siete nichos distintos y siete operadores distintos.**
+- Es la segunda vez en el día que entrego volumen en vez de variedad (primero el mismo operador que ya le había dado, después el mismo molde cinco veces). La causa es la misma: medir la oferta por el número de anuncios y no por si es realmente otra oferta.
+- (fuente: conversación del 02/12/2026)
+
 ## Relacionado
 [[funnel-hacking]] · [[seleccion-y-modelado-de-oferta]] · [[validacion-de-oferta]] · [[investigacion-de-mercado]] · [[claude-con-meta-ads]] · [[internacionalizacion]] · [[modelo-low-ticket]] · [[angulos-publicitarios]] · [[como-trabajar-con-santiago]]
 

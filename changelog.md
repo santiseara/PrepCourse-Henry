@@ -1,3 +1,8 @@
+## 2026-12-02 (XVI) · Regla: una oferta por nicho y por molde
+
+- Santiago rechazó la entrega de siete: cinco eran de música y tres el mismo libro con otro instrumento. **El mismo molde con otra variante no es otra oferta.** Máximo una por nicho y por molde; el mismo producto traducido no cuenta. Siete ofertas = siete nichos y siete operadores.
+- Registro XI en `WIKI/caza-de-ofertas.md`.
+
 ## 2026-12-02 (XV) · Caza desde cero: siete ofertas nuevas y el método de la plataforma
 
 - Santiago rechazó Bag Pattern Vault por repetida (mismo operador que Gift Box Blueprint, 29/11) y pidió empezar de cero con vara exacta: 50+ ads, landing TSL/VSL o quiz, nada famoso, nada físico, 5 días mínimo, mínimo 7.

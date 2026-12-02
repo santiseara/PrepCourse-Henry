@@ -53,9 +53,51 @@ Los **3 de los duplicados** se hicieron primero clonados literales (clip + carte
 - 📐 Su caja quemada ocupa casi todo el ancho (x 39 a 1045), así que **el sticker de gancho va de x 30 a 1050 y de y 158 a 452**: con una caja al ancho del texto le asomaban los costados en polaco.
 Textos en `OUTPUTS/2026-12-01-musicograma-interactivo-AR-tanda-1.md`.
 
+## 📊 Primeros números en el aire (2/12/2026): volumen sí, plata no
+
+Panel de Impultienda con la tanda 1 corriendo: **320 visitas · 12 checkouts · 7 compras · ticket 17.990 ·
+125.930 facturados · bumps 0 %**. Santiago lo vivió como "muchísimo volumen" (35 personas en vivo al
+mismo tiempo, ~400 en la landing) y break-even.
+
+| Paso | Dio | KPI | |
+|---|---|---|---|
+| Visita → checkout | **3,75 %** | ≥ 10 % | 🔴 el cuello |
+| Checkout → compra | **58,33 %** | 25–30 % | ✅ el doble |
+| Comprate | **2,19 %** | ≥ 2 % | ✅ en el piso |
+| AOV ÷ front | **1,00** | ≥ 1,5 | 🔴 no hay backend |
+
+- ⭐ **El 58 % de cierre en el checkout descarta precio, confianza y "tráfico malo" de una sola vez.** Un
+  tráfico que no quiere comprar no cierra el doble del KPI. El ad trae gente buena y barata; **el único
+  ratio roto es landing → checkout**.
+- 📐 **Con las mismas 320 visitas al 10 %**: 32 checkouts × 58 % = **18-19 ventas** en vez de 7 (2,7× la
+  facturación, mismo gasto). Y con el backend al 1,9 de ratio, las 7 ventas de hoy ya valdrían ~240.000.
+- ⛔ **Un comprate en el piso del KPI con AOV = front da break-even por aritmética.** En low ticket la
+  ganancia sale del backend, no del front: acá todavía no existe ni el bump.
+- 🐞 **Contó ~400 en la landing y el panel marcó 320 visitas:** ~20 % del tráfico pagado no llegó a
+  cargar. Con 35 en vivo, comprimir (Squoosh → TinyPNG) y lazy-load no es cosmético.
+- El análisis completo, con el orden de trabajo y la escalera de OTOs propuesta, en
+  `OUTPUTS/2026-12-02-analisis-musicograma-volumen-sin-ventas.md`.
+
+## 🖼️ Los estáticos (2/12/2026)
+
+El estático que funcionó es el **mismo esqueleto del cartel de sus videos**, medido sobre el archivo de
+Santiago (1122×1402, 4:5): caja blanca redondeada `x 114..1006` con texto **monoespaciado en MAYÚSCULA**
+alineado a la izquierda (pad 40, cap 37 px → cuerpo ~46, paso de línea 79) y **pastilla amarilla
+#FAD646** `x 165..957` de 104 de alto con el precio en Montserrat ExtraBold.
+
+- **Las 4 variables del 2/12** reusan ese esqueleto y mueven solo foto, texto y altura de las piezas:
+  dos sobre la foto ganadora (objeción "no sé música" · cero fotocopias) y dos sobre fotos nuevas de
+  Nano Banana (la sala sentada en silencio · el dedo siguiendo la línea en la pantalla, con el copy de
+  "25 videos listos" para que la persona llegue sabiendo qué compra).
+- **En la foto nueva la caja se mueve, no se achica:** si la banda del medio tapa el musicograma o el
+  dedo, la caja se va arriba (variable 3) o abajo con la pastilla arriba (variable 4). Ellos mismos
+  mueven el cartel de ad en ad.
+- Generador: `OUTPUTS/scripts-vsl/gfx_mz_estaticos.py`. Textos en
+  `OUTPUTS/2026-12-02-estaticos-musicograma-4-variables.md`.
+
 ## Preguntas abiertas
-- Falta el link del checkout de ImpulTienda para la landing y para la descripción.
-- Precio en pesos de la oferta argentina (en el ad no va; hace falta para la landing).
+- Falta armar el backend entero: bump + los 4 OTOs (hoy el AOV es igual al front).
+- ¿Cuántos de los 5 checkouts que no cerraron fueron rechazo de tarjeta y cuántos abandono?
 - ¿Se arma quiz o va directo a la página de ventas? Ellos van directo a la landing larga.
 
 ## Relacionado

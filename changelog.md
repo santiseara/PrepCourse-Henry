@@ -1,3 +1,18 @@
+## 2026-12-02 (noche II) · Musicograma: el diagnóstico de los primeros números y 4 estáticos nuevos
+
+- **Analizados los números reales de la tanda 1** (320 visitas · 12 checkouts · 7 ventas · 125.930 ·
+  bumps 0 %). El **58,33 % de checkout → compra** (el doble del KPI) descarta precio, confianza y
+  "tráfico malo"; el único ratio roto es **landing → checkout: 3,75 % contra el 10 %**, y el **AOV es
+  igual al front** (no hay bump ni OTOs). Con las mismas visitas al 10 % serían 18-19 ventas.
+  → `OUTPUTS/2026-12-02-analisis-musicograma-volumen-sin-ventas.md`.
+- **4 variables del estático ganador**, con el esqueleto medido con numpy sobre su propio PNG
+  (caja blanca mono + pastilla #FAD646): dos sobre la foto ganadora y dos sobre fotos nuevas de
+  Nano Banana. Generador `OUTPUTS/scripts-vsl/gfx_mz_estaticos.py`, textos en
+  `OUTPUTS/2026-12-02-estaticos-musicograma-4-variables.md`, imágenes en
+  `~/Desktop/muzykogram/imagenes/`.
+- **Wiki:** `musicograma-interactivo.md` (los números + el esqueleto del estático),
+  `imagenes-y-mockups.md` (cómo variar un estático ganador y el bug de los acentos), `index.md`.
+
 ## 2026-12-02 (noche) · Corrección de personajes y los 3 anuncios nuevos escritos
 
 - **Santiago marcó tres defectos del v1:** voces cruzadas (habla la que no era), lip sync corrido, y un

@@ -149,3 +149,24 @@ Reglas que salieron de armarlo:
 - **Las dos piezas de una tanda son distintas entre sí**: otra foto, otra pregunta y otras respuestas.
   Lo que no cambia es el esqueleto.
 - Generador: `OUTPUTS/scripts-vsl/gfx_preguntas_macetas.py`.
+
+
+## 🆕 2026-12-02 · Variar un estático ganador: se mide el esqueleto, no se vuelve a generar
+
+Con el estático del [[musicograma-interactivo]] que ya traía volumen, Santiago pidió **4 variables
+distintas**. Lo que salió de armarlas:
+
+- **El estático ganador se mide con numpy, no se describe a ojo.** Máscara de blanco puro y de amarillo
+  sobre el PNG y salen las cajas exactas (caja `x 114..1006, y 605..921`; pastilla `x 165..957`, alto
+  104, `#FAD646`). El perfil de píxeles oscuros dentro de la caja da **cap height 37 px → cuerpo ~46 y
+  paso de línea 79**. Cuesta dos minutos y la variable queda indistinguible del original.
+- **Las variables sobre la MISMA foto se repintan encima**, con la caja nueva en la posición exacta de
+  la vieja: texto nuevo sin tener que reconstruir el fondo. Solo hay que respetar que la caja nueva
+  **nunca sea más chica** que la que tapa.
+- **Las fotos nuevas se piden sin una sola letra** ("no text, no letters, no numbers") y el texto se
+  compone después con PIL. Así los acentos y el precio salen exactos, que es donde cualquier modelo de
+  imagen falla.
+- 🐞 **Si cada línea se posiciona por su propio `getbbox`, las que llevan tilde quedan corridas.**
+  MÚSICA y PREPARACIÓN se alinean por el acento y abren un hueco visible entre renglones. El offset se
+  toma **una sola vez** con `f.getbbox('A')` y se usa para todas.
+- Generador reutilizable: `OUTPUTS/scripts-vsl/gfx_mz_estaticos.py`.

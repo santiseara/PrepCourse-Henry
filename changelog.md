@@ -1,3 +1,13 @@
+## 2026-12-02 (XV) · Caza desde cero: siete ofertas nuevas y el método de la plataforma
+
+- Santiago rechazó Bag Pattern Vault por repetida (mismo operador que Gift Box Blueprint, 29/11) y pidió empezar de cero con vara exacta: 50+ ads, landing TSL/VSL o quiz, nada famoso, nada físico, 5 días mínimo, mínimo 7.
+- Primero armé la **lista negra de 200 dominios** ya entregados y la metí como regex en el extractor.
+- **Pasan siete:** Il Manico Svelato (320 ads a una landing, 46 días con escalera diaria, PDF 225 págs, €20,99), El Bajo Revelado (160, PDF 285 págs, US$29), Teclas en Claro (94, 30 días, PDF 226 págs) — las tres de "Acordes en Claro", operador argentino con 2.434 seguidores; Business Explained (96 ads a un **quiz**, eBook 109 págs US$39, página de 1.991); My Musicogram (87 ads, 19 días, 25 videos a **US$7,90**, página "Amy Callahan" de **47 seguidores**); The Solo Map (50 ads, 23 días, libro de guitarra con QR que suena, ~US$24, 23 seguidores); Apocalipse Revelado 3D (53 ads, 35 días, guía visual con reconstrucciones 3D, R$27, 63 seguidores).
+- **Hallazgo de método:** el género funciona con *una plataforma, un subdominio por oferta, una página por oferta*. Buscar el dominio de la plataforma lista todas sus ofertas de un saque. Y la huella que destapa familias enteras es el bonus (`bonos imprimibles` / `printable bonuses` / `bônus imprimíveis` / `download immediato`).
+- **Correcciones técnicas:** con Chrome logueado la Biblioteca carga ~141 anuncios por búsqueda (el tope de 30 era de la sesión anónima); **sí indexa el slug de la ruta** (`consulting-readiness-quiz` → 96); las fechas salen de "En circulación desde el X"; hay que partir puntos y guiones del host al extraer o el cliente censura al más grande.
+- Caídas: My Nerdy Teacher (163 mil seguidores, "by Alina V"), Musiciangoods (físico con envío), aprendia.shop y downloadstudio.online (laboratorios de testeo), Música Sin Vueltas (otro argentino clonando el molde de música en Impultienda).
+- Creado `OUTPUTS/2026-12-02-caza-cero-siete-ofertas-nuevas.md`; registro X en `WIKI/caza-de-ofertas.md`; línea en `WIKI/index.md`.
+
 ## 2026-12-02 (XIV) · Vuelta al molde paquete: Bag Pattern Vault, y cazar con el Chrome logueado
 
 - Santiago corrigió el rumbo: quiere el molde **paquete** (mini biblias, música, planos), US$17-30, descarga instantánea, sin cara, con ángulo de ingreso extra. Registrado como preferencia por defecto.

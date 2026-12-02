@@ -187,6 +187,7 @@
 - ✅ [[prep-course-henry]] — Origen del repo: práctica del Prep Course de Henry.
 
 ## Outputs
+- [Caza 02/12 (III): desde cero, siete ofertas nuevas](../OUTPUTS/2026-12-02-caza-cero-siete-ofertas-nuevas.md) — Il Manico Svelato 320 ads, Bajo Revelado, Teclas en Claro, Business Explained, My Musicogram, The Solo Map, Apocalipse Revelado 3D; y la búsqueda por dominio de plataforma.
 - [Caza 02/12 (II): estilo paquete, The Bag Pattern Vault](../OUTPUTS/2026-12-02-caza-estilo-paquete-bag-pattern-vault.md) — 270 ads a una landing a US$19,99; NurseAtlas y el hueco de imprimibles para maestras; cazar con el Chrome logueado da 141 anuncios por búsqueda.
 - [Caza 02/12: el eje del texto del libro, dos ofertas nuevas](../OUTPUTS/2026-12-02-caza-eje-del-libro-dos-ofertas-nuevas.md) — Divinely Feminine (211 ads a una landing, US$18,95) y Comeback Code (55 ads, 141 días, US$47); el eje de frases que pesca y la fábrica fenix-books.
 - [2026-12-01 — Caza big niches, 2ª pasada con vara dura](../OUTPUTS/2026-12-01-caza-big-niches-segunda-pasada.md) — ~200 búsquedas en 8 mercados y pasa UNA sola: Heroic Husband (ebook de US$8,99, una landing, 46 anuncios) · el mapa de los 5 baldes donde cae todo lo que tiene 50+ en estos nichos (físico, app, marca personal, high ticket, multi-oferta) · ver [[caza-de-ofertas]]

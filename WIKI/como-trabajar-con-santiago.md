@@ -236,6 +236,16 @@ Directo, sin preámbulos · negritas y emojis de sección · 🇬🇧/🇪🇸 c
 | OTO | Upsell después del pago |
 | **BCL / B CL** | **Es "VSL".** Se lo come el dictado por voz. Si pide "un BCL", quiere el **VSL** (el video largo con avatar que va después del quiz). Aclarado el 2026-11-22: *"Es vsl, solo que me lo traduce mal"* |
 
+### ⛔ 2026-12-01 · Toda oferta se entrega CON su link, siempre, sin que lo pida
+
+Santiago: *"Dame los links, mandámelos siempre, no te los quiero pedir más"*.
+
+- **Cada oferta que entrego lleva su link pegado al lado, en la misma entrega.** No se entrega una lista de nombres y números para que él después pida los links: eso lo obliga a pedir dos veces lo mismo. Vale para cazas, análisis de competencia, bancos de ángulos y cualquier mención de una oferta de otro.
+- **El link es el de la búsqueda por landing**, no el de la fanpage ([[caza-de-ofertas]], registro del 01/12 IV):
+  `https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=ALL&q=%22<dominio>%22&search_type=keyword_unordered&media_type=all`
+- Si una oferta cae del filtro, **también va con link**: la caída con link le sirve de banco; la caída sin link no sirve para nada.
+- Es hermana de la regla de la entrega lista para copiar: el material se entrega **usable**, no para que él complete el último paso.
+
 ## Relacionado
 [[guiones-y-anuncios]] · [[scented-stones]] · [[perfil-y-negocio]]
 

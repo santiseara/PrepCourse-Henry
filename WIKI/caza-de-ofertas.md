@@ -379,6 +379,14 @@ Detalle en `OUTPUTS/2026-12-01-caza-big-niches-salud-dinero-relaciones.md`. **El
 - **Muertas:** `chronic pain`, `knee pain`, `neuropathy`, `plantar fasciitis`, `frozen shoulder`, `tinnitus`, `blood pressure naturally`, `insulin resistance`, `thyroid`, `gut health` (nutra y ortopedia) · `pay off debt`, `credit score`, `no degree` (bancos y tarjetas) · `Rückenschmerzen`, `Beckenboden`, `mal de dos`, `dolore cervicale`, `pavimento pelvico` (almohadas, fajas y clínicas de barrio) · `only $17`, `just $19`, `for only $27`, `$9 today` (ecommerce puro: gomerías y remeras — **el eje del precio en el texto, que es el mejor de Brasil, NO funciona en inglés**) · `instant download ebook` (1 resultado: nadie lo escribe así).
 - **El próximo paso que quedó sin probar:** el embudo que funciona en estos nichos es **advertorial → ebook de un dígito**. Para encontrar más hay que entrar por el **texto del advertorial**, no por el dolor ni por el precio: frases de historia en primera persona de 4-5 palabras (`I was 47 when`, `my therapist told me`, `the night she said`, `nobody tells you this`). Es lo que la Biblioteca indexa del cuerpo del anuncio.
 
+### ⛔ 2026-12-01 (VI) · El link va siempre, también en las caídas
+
+Santiago: *"Dame los links, mandámelos siempre, no te los quiero pedir más"*. Cada oferta de la shortlist **y cada caída del banco** se entrega con su link de búsqueda por landing en la misma entrega. Detalle de la regla en [[como-trabajar-con-santiago]].
+
+Dos límites técnicos que condicionan el link, medidos el 01/12:
+- **La Biblioteca no indexa la ruta.** `newmindstart.com/bundle/speech-therapy-kids` devuelve **0**; solo el dominio pesca. Cuando un dominio tiene varias ofertas, el link es al dominio y adentro se separan **mirando el título del anuncio**.
+- **Buscar por el nombre de la oferta no sirve para contar:** con `keyword_unordered` parte la frase en palabras e infla (`Speech Therapy Kids` → 2.500 contra 67 reales). El nombre sirve para mirar, nunca para medir.
+
 ## Relacionado
 [[funnel-hacking]] · [[seleccion-y-modelado-de-oferta]] · [[validacion-de-oferta]] · [[investigacion-de-mercado]] · [[claude-con-meta-ads]] · [[internacionalizacion]] · [[modelo-low-ticket]] · [[angulos-publicitarios]] · [[como-trabajar-con-santiago]]
 

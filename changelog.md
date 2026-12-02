@@ -1,3 +1,11 @@
+## 2026-12-01 (XI) · Regla fija: toda oferta se entrega con su link
+
+- *"Dame los links, mandámelos siempre, no te los quiero pedir más."* Cada oferta entregada lleva su link al lado en la misma entrega, incluidas las caídas del banco (la caída con link es banco; sin link no sirve).
+- El link es el de la búsqueda por landing con `search_type=keyword_unordered`, nunca el de la fanpage.
+- **Dos límites técnicos medidos hoy:** la Biblioteca **no indexa la ruta** (`newmindstart.com/bundle/speech-therapy-kids` devuelve 0, solo pesca el dominio), así que cuando un dominio tiene varias ofertas el link va al dominio y adentro se separan por el título del anuncio; y buscar por el **nombre** de la oferta no sirve para contar porque `keyword_unordered` parte la frase en palabras e infla (`Speech Therapy Kids` → 2.500 contra 67 reales).
+- Entregados los links de las 7 ofertas de los big niches + 4 del banco, sumados al final de `OUTPUTS/2026-12-01-caza-big-niches-salud-dinero-relaciones.md`.
+- Actualizados: `WIKI/como-trabajar-con-santiago.md` (regla de entrega), `WIKI/caza-de-ofertas.md` (registro 01/12 VI).
+
 ## 2026-12-01 (X) · Corrección: las ofertas tienen que resolver dolores de los 3 big niches
 
 - *"No me gustaron estas, no resuelven buenos dolores, tenemos que encontrar ofertas que resuelvan problemas de los 3 Big niches."* Las diez de la caza de Europa pasaban volumen, precio y landing pero eran hobby o herramienta de trabajo.

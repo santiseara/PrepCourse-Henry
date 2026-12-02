@@ -153,3 +153,57 @@ Para encontrar más hay que entrar por el TEXTO DEL ADVERTORIAL, no por el dolor
 el precio: frases como "I was 47 when", "my therapist told me", "the night she said",
 "nobody tells you this about". Son frases de historia en primera persona, de 4-5
 palabras, que es justo lo que la Biblioteca indexa del cuerpo del anuncio.
+CAZA 3 BIG NICHES — 01/12/2026 — LINKS POR OFERTA
+Busqueda por la landing a la que redirigen los anuncios. Pais=ALL, solo activos.
+
+--- PASAN TODOS LOS FILTROS ---
+
+1. HEROIC HUSBAND · relaciones · 46 ads · 93 dias · 2.102 seg · ebook US$8,99 de US$47
+https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=ALL&q=%22theheroichusband.com%22&search_type=keyword_unordered&media_type=all
+
+2. PRESENCE COLLEGE · dinero/vocacion · 237 ads · 22 dias · 6.079 seg · US$67 de US$395
+https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=ALL&q=%22presencecollege.com%22&search_type=keyword_unordered&media_type=all
+
+--- ROMPEN UN SOLO FILTRO (los moldes que valen) ---
+
+3. MOBILITY BASICS (reboryn) · salud · 280 ads · 174 dias · US$326 a US$19 de por vida
+   Rompe: fanpage Elastaboy, 1,1 millon de seguidores
+https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=ALL&q=%22reboryn.com%22&search_type=keyword_unordered&media_type=all
+
+4. HELD & HONEST · salud mental · 1.467 ads · 177 dias · 4 fanpages al mismo dominio
+   Rompe: el producto es un journal fisico de US$49,95 con envio
+https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=ALL&q=%22heldhonest.com%22&search_type=keyword_unordered&media_type=all
+
+5. NEWMINDSTART · salud + crianza · 648 ads · 183 dias
+   Rompe: entra a US$1 pero es trial de membresia mensual
+   Son 4 ofertas en el mismo dominio; adentro se separan por el titulo del anuncio:
+     Neuro Games Kids (116) · Speech Therapy Kids (67) · Orgasmic Pelvis (61) ·
+     Kegel Yoga For Men's Health (59)
+https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=ALL&q=%22newmindstart.com%22&search_type=keyword_unordered&media_type=all
+
+6. HIGH LEVEL HUSBAND · relaciones · 99 ads · 232 dias · maridos cristianos
+   Rompe: 19 mil seguidores
+https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=ALL&q=%22highlevelhusband.com%22&search_type=keyword_unordered&media_type=all
+
+7. SENTERIA / COMEBACK CODE · relaciones · 55 ads · 133 dias · recuperar al ex
+   Rompe: no pude verificar el precio (VSL sin precio visible, fanpage no carga)
+https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=ALL&q=%22senteriabio.com%22&search_type=keyword_unordered&media_type=all
+
+--- BANCO (abajo de 50, pero el angulo sirve) ---
+
+STEP TOGETHER · obesidad infantil a US$27 · 33 ads
+https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=ALL&q=%22steptogether.us%22&search_type=keyword_unordered&media_type=all
+
+THE NARCISSISTIC LIFE · 389 dias corriendo
+https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=ALL&q=%22thenarcissisticlife.com%22&search_type=keyword_unordered&media_type=all
+
+UNIVERSAL BUSINESS BUILDERS · "$38K Receptionist a $82K Bookkeeper en 8 semanas"
+https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=ALL&q=%22universalbusinessbuilders.com%22&search_type=keyword_unordered&media_type=all
+
+PAIRGROW · "Stop living like roommates" · 101 dias
+https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=ALL&q=%22pairgrow.com%22&search_type=keyword_unordered&media_type=all
+
+NOTA: el link tiene que ir con search_type=keyword_unordered. Con frase exacta
+subcuenta (openinviteco dio 61 en vez de 208). Y la Biblioteca no indexa la ruta:
+por eso el link es siempre al dominio, y las ofertas de un mismo dominio se
+separan adentro mirando el titulo del anuncio.

@@ -1,12 +1,41 @@
-# PlantaCura (oferta propia, clon de [[plantapp]])
+# Jardín Sano (oferta propia, clon de [[plantapp]])
 
 > Oferta nueva en armado: **curar plantas con lo que ya tenés en la cocina**, pago único, para LatAm
 > hispanohablante. Clona el formato de video y la gramática visual de [[plantapp]] (app turca con
 > suscripción) pero cambia la monetización: donde ellos cobran suscripción y cortan a las tres fotos,
 > nosotros vendemos acceso de por vida.
-> **Estado: definido el producto, el nombre y la estructura de página. Falta la decisión de la Parte 11
-> (cómo se entrega) antes de diseñar nada.**
+> **Estado (2/12, tarde): el nombre es Jardín Sano, la app YA ESTÁ HECHA y el primer anuncio está
+> renderizado y verificado.** Lo que falta es el precio y cuántos creativos salen en la primera tanda.
 > (fuente: RAW/2026-12-02-analisis-anuncios-plantapp-y-propuesta-plantacura.md, OUTPUTS/2026-12-02-analisis-plantapp-lucia-fernandez.md)
+
+---
+
+## 🆕 2/12 · Decisiones de Santiago y el primer anuncio
+
+**El nombre es «Jardín Sano».** (Antes figuraba como PlantaCura; esa palabra ya no se usa en ningún lado.)
+
+**No es un pack de remedios: es una app, y ya está hecha.** Eso cierra la decisión de la Parte 11 que
+tenía frenada la página: no hay que elegir entre acceso web, PDF o membresía — se vende la app.
+Las 15 fichas y los 5 problemas de más abajo siguen valiendo, pero como **contenido de la app**,
+no como entregable suelto.
+
+### El anuncio v1 «El regalo de mamá» (hecho y verificado)
+- `~/Desktop/jardin-sano/anuncios/v1/final/jardin-sano-v1.mp4` · 50,9 s · castellano neutro LatAm (tuteo).
+- Clona los 7 bloques medidos de [[plantapp]], incluido el **módulo mudo de cierre** y el
+  antes/después en el **mismo encuadre** (generado editando el cuadro del antes, no desde cero).
+- Costó **US$ 5,03** en ApiMart. Los tres bloques de app (demo, módulo de 4 escaneos y placa final)
+  costaron **US$ 0**: están dibujados por código en `app_ui.py`.
+- Historia: Vale esconde la monstera que le regaló su mamá porque se le está muriendo → Dani la pilla
+  → «le puse de todo, lo que decía internet» → «estás adivinando» → la app → canela en polvo →
+  un mes después, mamá toca la planta enorme y pregunta qué le hizo.
+- Guion listo para copiar: `OUTPUTS/2026-12-02-guion-jardin-sano-v1.md`.
+- Falta para subirlo: las **insignias oficiales de App Store y Google Play** (no las tengo) y, si existe,
+  el logo real (hoy el isotipo lo dibuja el código).
+
+### Lo que todavía no está decidido
+1. **El precio.** La página habla de US$19,99 de pago único, pero eso era cuando el producto era un pack.
+   Si es una app, hay que decidir si es pago único, freemium o suscripción propia.
+2. **Cuántos creativos en la primera tanda:** 3 (variable) o 6 (oferta nueva).
 
 ## Ideas clave
 

@@ -1,3 +1,17 @@
+## 2026-12-02 (tarde) · Jardín Sano: el primer anuncio, con la app dibujada por código
+
+- **Decisiones de Santiago:** la oferta se llama **Jardín Sano** (antes figuraba como PlantaCura) y
+  **la app ya está hecha**, lo que cierra la decisión de la Parte 11 que tenía frenada la página.
+  `WIKI/plantacura.md` → `WIKI/jardin-sano.md`, con todos los enlaces de la wiki actualizados.
+- **Anuncio v1 «El regalo de mamá»** hecho de punta a punta en `~/Desktop/jardin-sano/anuncios/v1/`:
+  50,9 s, 1080x1920, −15,0 LUFS, 21 tarjetas de subtítulo, cero SFX. Clona los 7 bloques de [[plantapp]]
+  incluido el módulo mudo de cierre y el antes/después en el mismo encuadre.
+  5 tomas de Veo 3.1 fast + 4 b-rolls de Grok = **US$ 5,03**; los 3 bloques de app, **US$ 0** (código).
+- **Nuevo en `WIKI/guiones-y-anuncios.md`:** interfaz de app por código, el teléfono con la pantalla
+  perforada, el bug del `MarginV` del ASS (la coma al inicio de cada subtítulo) y la alineación de
+  subtítulos contra el guion en vez de contra Whisper.
+- **Guardado:** `OUTPUTS/2026-12-02-guion-jardin-sano-v1.md` (guion listo para copiar).
+
 ## 2026-12-02 (XXII) · Analizada la oferta que pasó Santiago: [[oficina-lucrativa]]
 
 - **Pedido:** *"¿Qué opinás de esta oferta?"* + link a la biblioteca de `view_all_page_id=1144887012051677`.
@@ -7,10 +21,10 @@
 - 🚨 **El hallazgo que cambia el veredicto: el arbitraje BR→español ya está hecho.** *Presupuesto Justo* (`presupuesto-justo.educaonline.online`, quiz "Maestro Mecánico") clonó el quiz 1:1 al voseo, corre **~49 ads desde el 3/11** con un solo copy y cobra **AR$ 29.900 pago único** — 2,5× el precio del original. *Zakao Digital* (24/11), *AppsResuelve* (27/11, ya horizontal por oficios: moto, carnicería, pescadería, lavadero) y *Jorge Muñoz* (1/12) van detrás.
 - **Veredicto:** molde excelente y copiable, pero **no entrar a mecánicos en Argentina**: llevarlo a un oficio virgen (gasista, electricista, frigorista, herrero) o a México / mercado inglés, donde no hay un solo infoproducto de esto corriendo.
 
-## 2026-12-02 (XXI) · Procesado el análisis de PlantApp de Santiago: nace [[plantacura]]
+## 2026-12-02 (XXI) · Procesado el análisis de PlantApp de Santiago: nace [[jardin-sano]]
 
 - **Procesado** `RAW/2026-12-02-analisis-anuncios-plantapp-y-propuesta-plantacura.md` (el .md que dejó Santiago, 9 creativos medidos a 1 cuadro/segundo con faster-whisper large-v3 y `ebur128`).
-- 🆕 **Página nueva [[plantacura]]**: la oferta propia. Curar plantas con lo que ya tenés en la cocina, pago único contra su suscripción. Los 15 remedios planta→problema→cura, los 5 problemas que explican el 100 % de sus anuncios, el nombre (**PlantaCura**, contra Doctor Planta y Cura Verde), los 9 bloques de página, los 5 bonos, el precio sugerido de US$19,99 y el registro **castellano neutro, NO voseo** (`es-419`).
+- 🆕 **Página nueva [[jardin-sano]]**: la oferta propia. Curar plantas con lo que ya tenés en la cocina, pago único contra su suscripción. Los 15 remedios planta→problema→cura, los 5 problemas que explican el 100 % de sus anuncios, el nombre (**PlantaCura**, contra Doctor Planta y Cura Verde), los 9 bloques de página, los 5 bonos, el precio sugerido de US$19,99 y el registro **castellano neutro, NO voseo** (`es-419`).
 - ⚠️ **Queda una decisión pendiente que bloquea el diseño:** cómo se entrega — **A** acceso web con cara de app (la recomendada) · **B** guía digital con estética de app · **C** app real. En las tres, la página nunca puede decir «descargala de Google Play» ni mostrar insignias de tiendas. Anotado también en [[ofertas]], sección nueva «En armado».
 - ⭐ **El hallazgo que yo no había visto: el test de producción con el guion congelado.** Dos creativos con el guion **palabra por palabra idéntico**, misma duración y mismos rótulos, uno hecho con IA y otro filmado con gente real. Si uno gana, saben que ganó **la producción**, no el mensaje. Confirmado en mi propio lote (`835396abf46e` real contra `d514fa6da977` con IA).
 - ⭐ **La cola sin voz mide 20 s exactos en 6 de 9** (`MÓDULO A escena 25-33 s` + `MÓDULO B demo mudo ~16 s` + `MÓDULO C cierre ~4 s`), y el módulo B es siempre los mismos cinco escaneos en el mismo orden: Tronco de Brasil → Planta ZZ → Lirio de la paz → Lengua de suegra → Orquídea.

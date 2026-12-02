@@ -925,3 +925,27 @@ extensión ni la cuenta: era **la duración de cada acción**.
 - 🔑 **El creativo NO se identifica por la duración que dice un análisis viejo: se identifica mirando un cuadro.** El .md que trajo Santiago daba c01=54 s y c04=55 s; las duraciones reales de la Biblioteca eran 53,87 y 52,99, así que el apareo por duración cruzaba dos creativos. Sacando **un frame a los 2 s de cada uno y armando una hoja de 3x2** quedó resuelto en un minuto: se ve la ropa de la avatar, el rótulo de arriba y si abre con b-roll. **Antes de decidir qué clonar, un cuadro de cada creativo.**
 - 📊 **Contar duplicados cambia la conclusión, y a veces la conclusión es "no hay ganador".** De 117 anuncios activos salieron 6 creativos únicos repartidos **16, 18, 18, 18, 23, 24** — de 14 % a 21 %. Un reparto así dice que **corren los seis en partes iguales** y que no hay un creativo dominante que valga la pena clonar por encima del resto. Es lo contrario del caso de [[plans-atelier-fr]], donde 5 duplicados compartían gancho. Cuando el reparto es plano, "hacé los que más duplicados tengan" se traduce en **clonar los dos primeros y cubrir las demás familias de gancho con ángulos propios**.
 - 🔗 **El destino y el copy escrito se leen del payload, no del video.** Los 117 iban a `api.whatsapp.com` con CTA "Enviar mensaje de WhatsApp", y el `body.text` era **uno solo, idéntico en los 117**… hablando de "barritas saludables" mientras los seis videos venden budines. Dos minutos de regex sobre las respuestas de `/api/graphql/` (`link_url`, `cta_text`, `body.text`) y se sabe si el embudo del otro es el mismo que el nuestro. Acá no lo era: ellos capturan por WhatsApp y nosotros vamos a checkout, así que **los CTAs de los 6 guiones hubo que reescribirlos** y no clonar su "guía 100 % gratis".
+
+### 🆕 2026-12-02 (tarde) · Cuatro cosas aprendidas armando el anuncio de [[jardin-sano]]
+
+1. **La interfaz de la app se dibuja por código y sale gratis.** En el anuncio de Jardín Sano los tres
+   bloques de app (demo de 5,2 s, módulo mudo de 4 escaneos y placa final) son PNG por cuadro con PIL
+   compuestos sobre el plate con `overlay`: US$ 0 contra ~US$ 2,40 si fueran cuatro tomas de Veo, y
+   además el texto no se deforma (Veo y Kling destrozan las letras de una pantalla).
+   El renderizador está en `~/Desktop/jardin-sano/anuncios/v1/app_ui.py` y se reusa cambiando `DEMO` y `MOD`.
+
+2. **El teléfono se dibuja con la pantalla PERFORADA, no rellena.** Si se rellena, la pantalla queda negra
+   y el anuncio parece una maqueta. Se dibuja el marco en una capa aparte y se le borra el rectángulo
+   redondeado de la pantalla con `fill=(0,0,0,0)`; detrás va el plate recortado con `foco=(fx, fy, zoom)`
+   para que la planta caiga justo adentro. Encima, un velo verde de alfa 38 lo hace leer como visor de cámara.
+
+3. **El `Format:` de la sección `[Events]` del ASS tiene que incluir `MarginV`.** Si falta, libass corre
+   el texto un campo y **aparece una coma pegada al inicio de cada subtítulo**. La línea correcta es
+   `Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text`.
+   Síntoma exacto: subtítulos que se ven «,ME LA REGALÓ MAMÁ».
+
+4. **Las palabras del subtítulo salen del guion; de Whisper solo salen los tiempos.** Whisper le agregó
+   un «pero» al arranque que nadie dice. Se alinean las palabras del guion contra las de Whisper con
+   `difflib.SequenceMatcher` y se interpolan los huecos (`alinear()` en `montar_js.py`). Además hay que
+   cerrar cada tarjeta antes de que abra la siguiente (dos `Dialogue` pisados del mismo estilo se apilan
+   y titilan) y no cortar nunca en palabra función ni partir el nombre de la app.

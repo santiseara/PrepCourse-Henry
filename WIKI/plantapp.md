@@ -4,7 +4,7 @@
 > **La oferta no es nuestra (app con suscripción), pero el formato de video es de los mejores que vimos**:
 > hook de interrupción familiar + demo del mecanismo + antes/después en el mismo encuadre + módulo fijo
 > de cierre. Radiografiada el 2026-12-02 sobre 77 anuncios activos en AR y 24 videos en HD.
-> **La versión nuestra del ángulo está en [[plantacura]].**
+> **La versión nuestra del ángulo está en [[jardin-sano]].**
 > (fuente: OUTPUTS/2026-12-02-analisis-plantapp-lucia-fernandez.md, RAW/2026-12-02-analisis-anuncios-plantapp-y-propuesta-plantacura.md)
 
 ## Ideas clave
@@ -96,7 +96,7 @@ Lo que agrega o corrige respecto del primero:
   votada de toda la ficha de Google Play (37 "útil"): *«te dice que tienes 3 días de prueba, pero apenas sacas
   3 fotos y ya te manda a pagar la suscripción»* (23 nov 2026), y **la respuesta oficial del desarrollador el
   mismo día admite el problema**. En una línea: **te prometen una guía gratis y te cobran suscripción después
-  de tres fotos.** Es la palanca entera de [[plantacura]].
+  de tres fotos.** Es la palanca entera de [[jardin-sano]].
 - **Ficha de Google Play:** `com.scaleup.plantid`, **4,2★ · 552 mil opiniones · 10 M+ descargas**. (El 4,7★ con
   56.000 reseñas del primer análisis es el **App Store de EE. UU.**: son dos tiendas, los dos números son
   correctos.) Precio: en la ficha de App Store de México figuran suscripciones anuales de **499 y 599 MXN**
@@ -150,7 +150,7 @@ de ventas están en [[pagina-de-ventas]] y las de armado de quiz en [[quizzes-re
 - ¿El montaje fijo de cierre conviene en nuestras ofertas, o nos come los 15 s más caros del video?
 
 ## Relacionado
-[[plantacura]] · [[caza-de-ofertas]] · [[guiones-y-anuncios]] · [[estilo-de-video-ia]] · [[hooks]] · [[cocina-resuelta]] ·
+[[jardin-sano]] · [[caza-de-ofertas]] · [[guiones-y-anuncios]] · [[estilo-de-video-ia]] · [[hooks]] · [[cocina-resuelta]] ·
 [[ingles-mapas-mentales]] · [[angulos-publicitarios]] · [[renovacion-de-creativos]]
 
 ## Fuentes

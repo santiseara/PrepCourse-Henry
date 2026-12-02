@@ -115,7 +115,7 @@
 - ✅ [[organizacion-y-registro]] — Registro diario por oferta (en OUTPUTS/), tres cuentas con tres trabajos, recorrido de herramientas.
 
 ## Oferta y producto
-- 🆕 [[plantacura]] — ⭐ **Oferta propia en armado (2/12)**: curar plantas con lo que ya tenés en la cocina, pago único contra la suscripción de [[plantapp]]. Los 15 remedios, los 5 problemas, el nombre, los 9 bloques de la página y la ficha de diagnóstico como sistema de diseño. ⚠️ **Falta decidir cómo se entrega (A, B o C) antes de diseñar nada.**
+- 🆕 [[jardin-sano]] — ⭐ **Oferta propia, con su primer anuncio hecho (2/12)**: la app de diagnóstico y curas caseras. Se llama **Jardín Sano** y ya está hecha, así que la duda de cómo se entrega quedó cerrada. El anuncio v1 «El regalo de mamá» está renderizado y verificado (50,9 s, US$ 5,03). ⚠️ **Falta el precio y si la primera tanda son 3 o 6 creativos.**
 - ✅ [[segmentos-de-mercado]] — Salud, dinero y relaciones (urgencia de compra), patrón de segmento y matriz nicho × mercado.
 - 🆕 [[caza-de-ofertas]] — Las skills `cazar` (barrido mundial, 50+ ads con 3+ días) y `caza-de-ofertas` (el método largo con arbitraje de sofisticación). Escalera de certeza hasta WHALE, score de 4 señales y veredicto. **Manda la regla madre del 27/10: fecha e impresiones antes que volumen, y la marca personal se descarta antes de contar nada.**
 - ✅ [[funnel-hacking]] — Cómo espiar y filtrar ofertas que escalan (3 días, mismo URL, sin marcas personales) y cómo defenderte.
@@ -157,7 +157,7 @@
 - ✅ [[ugc-y-video-generativo]] — Reglas fijas de UGC, avatares, testimonios para Sora 2 (14 s), Flow/VEO 3, avatar de VSL en HeyGen.
 - ✅ [[imagenes-y-mockups]] — NO FLAT COVERS, "Rules of $100K design", prompts de mockup e imagen, mockups transparentes para el checkout.
 - 🆕 [[efectos-de-sonido]] — ⭐ **La biblioteca de SFX de Santiago es la única fuente (25/11)**: 31 sonidos de su carpeta de Drive, copia local en `/Users/santiagoseara/SFX/` y 25 alias `.wav` listos para montar con los nombres que ya usan los scripts. `sfx.py` retirado.
-- 🆕 [[plantapp]] — ⭐ **El mejor esqueleto de video que vimos (2/12)**: hook de interrupción familiar, demo del mecanismo en 3 s, antes/después en el mismo encuadre y un **módulo fijo de cierre** que les deja sacar 35 creativos en 12 días. La oferta es una app con suscripción (no es nuestra), el formato sí. Dos mediciones cruzadas y la grieta admitida por el propio desarrollador → [[plantacura]].
+- 🆕 [[plantapp]] — ⭐ **El mejor esqueleto de video que vimos (2/12)**: hook de interrupción familiar, demo del mecanismo en 3 s, antes/después en el mismo encuadre y un **módulo fijo de cierre** que les deja sacar 35 creativos en 12 días. La oferta es una app con suscripción (no es nuestra), el formato sí. Dos mediciones cruzadas y la grieta admitida por el propio desarrollador → [[jardin-sano]].
 - ✅ [[natives-ganadoras]] — Las 3 natives ganadoras de piedras (imagen + descripción de 900 a 1.200 palabras), sus 13 patrones y la plantilla para armar nuevas.
 
 ## Conversión y operación

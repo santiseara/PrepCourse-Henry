@@ -39,9 +39,9 @@
 ## 🛠 En armado
 | Oferta | Qué es | Precio | Mercado |
 |---|---|---|---|
-| **[[plantacura]]** | Diagnóstico y curas caseras para plantas (15 fichas, 5 enfermedades, remedios de cocina). Clon del formato de [[plantapp]] con **pago único** contra su suscripción | US$19,99 (sugerido, sin confirmar) | 🌎 LatAm, castellano neutro |
+| **[[jardin-sano]]** | Diagnóstico y curas caseras para plantas (15 fichas, 5 enfermedades, remedios de cocina). Clon del formato de [[plantapp]] con **pago único** contra su suscripción | US$19,99 (sugerido, sin confirmar) | 🌎 LatAm, castellano neutro |
 
-⚠️ **PlantaCura está frenada en una decisión, no en trabajo:** falta elegir cómo se entrega (acceso web con
+⚠️ **Jardín Sano está frenada en una decisión, no en trabajo:** falta elegir cómo se entrega (acceso web con
 cara de app / guía digital / app real) antes de diseñar la página. Ver la Parte 11 en
 `RAW/2026-12-02-analisis-anuncios-plantapp-y-propuesta-plantacura.md`.
 
@@ -55,7 +55,7 @@ cara de app / guía digital / app real) antes de diseñar la página. Ver la Par
 - ⚠️ **Pilates Hormonal ya no es historial.** El contexto maestro la marcaba como "vieja", pero el 12 y 13 de octubre se le armó el quiz (`OUTPUTS/2026-10-12-quiz-pilates-hormonal.html`), el VSL (`OUTPUTS/2026-10-12-vsl-pilates-hormonal-guion.md`) y las descripciones para ads (`OUTPUTS/2026-10-13-descripciones-pilates-hormonal.md`). Avatar: Maestra Caro, pilates asiático, mujeres 45+, $14.990 de $49.990, checkout en ImpulTienda. Falta: guiones de video y datos de performance.
 
 ## Relacionado
-[[scented-stones]] · [[plantacura]] · [[plantapp]] · [[perfil-y-negocio]] · [[landings-funnels-y-upsells]]
+[[scented-stones]] · [[jardin-sano]] · [[plantapp]] · [[perfil-y-negocio]] · [[landings-funnels-y-upsells]]
 
 ## Fuentes
 - RAW/2026-10-10-contexto-maestro-santiago.md (sección 4)

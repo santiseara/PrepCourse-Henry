@@ -1,3 +1,10 @@
+## 2026-12-02 (XVII) · Una por nicho: pasan tres, y la medición de por qué no hay siete
+
+- Aplicada la regla nueva (una oferta por nicho y por molde) sobre la caza del día: de las siete quedan **tres**, y son tres nichos distintos — Il Manico Svelato (música, 320 ads, 46 días, €20,99), Apocalipse Revelado 3D (religión, 53 ads, 35 días, R$27) y Business Explained (negocios, 96 ads a un quiz, US$39).
+- ~20 búsquedas más en los nichos que faltaban (salud, dinero, crianza, estudio, cocina, oficios, mascotas, idiomas) en cuatro idiomas: **ninguna ballena nueva.** Dato estructural medido: el mercado está atomizado en 2 a 15 anuncios por landing; el 50+ a una sola landing se concentra en pocos operadores y hoy existe sólo en música, religión, negocios, artesanía, relaciones y fichas profesionales.
+- Cuatro laboratorios mapeados como lista de nichos ya testeados por otros: **notonia.com** (14 exámenes de habilitación profesional por país, ninguno arriba de 13 ads), **aprendia.shop** (15 guías visuales por oficio en español), **slidesde\*.netlify.app** (6 materias escolares), **downloadstudio.online** (6 oficios). Y el molde 3D religioso lo corren tres operadores en siete idiomas, con el malayo arriba del inglés.
+- Creado `OUTPUTS/2026-12-02-caza-una-por-nicho-tres-pasan.md`.
+
 ## 2026-12-02 — Budines Rentables: análisis, 6 guiones y producción a mitad (palabra clave BUDINES)
 
 - **Oferta nueva:** [[budines-rentables]], clon argentino de **Budines Que Venden** (page_id `1012628035277020`).

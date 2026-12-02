@@ -188,6 +188,7 @@
 - ✅ [[prep-course-henry]] — Origen del repo: práctica del Prep Course de Henry.
 
 ## Outputs
+- [Caza 02/12 (IV): una por nicho, pasan tres](../OUTPUTS/2026-12-02-caza-una-por-nicho-tres-pasan.md) — Il Manico Svelato, Apocalipse Revelado 3D y Business Explained; y la medición de por qué no hay siete nichos con ballena al mismo tiempo.
 - [2026-12-02 — Budines Rentables: estado de la tanda 1](../OUTPUTS/2026-12-02-estado-budines-rentables.md) — palabra clave **BUDINES**: qué hay hecho, qué falta y en qué orden · los guiones en [`guiones-budines-rentables-tanda1.md`](../OUTPUTS/2026-12-02-guiones-budines-rentables-tanda1.md) · ver [[budines-rentables]]
 - [Caza 02/12 (III): desde cero, siete ofertas nuevas](../OUTPUTS/2026-12-02-caza-cero-siete-ofertas-nuevas.md) — Il Manico Svelato 320 ads, Bajo Revelado, Teclas en Claro, Business Explained, My Musicogram, The Solo Map, Apocalipse Revelado 3D; y la búsqueda por dominio de plataforma.
 - [Caza 02/12 (II): estilo paquete, The Bag Pattern Vault](../OUTPUTS/2026-12-02-caza-estilo-paquete-bag-pattern-vault.md) — 270 ads a una landing a US$19,99; NurseAtlas y el hueco de imprimibles para maestras; cazar con el Chrome logueado da 141 anuncios por búsqueda.

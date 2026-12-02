@@ -57,10 +57,38 @@ Qué tocar en la landing: [[pagina-de-ventas]].
 - **Corte sano: ~2 veces el ticket**, o 2–3 veces el CPA objetivo ([[metodo-v3]]).
 - La cuenta: la probabilidad de cero ventas en un conjunto sano es más o menos e^(−gasto ÷ CPA). A 8 USD con CPA de 20 USD da 0,67. A 40 USD da 0,14.
 
+## 🆕 2026-12-02 · Un cierre alto en el checkout NO dice que el tráfico sea bueno
+
+Con el [[musicograma-interactivo]] leí **58 % de checkout → compra** (el doble del KPI) y concluí que
+eso descartaba "tráfico malo, precio y confianza de una sola vez". **Está mal, y Santiago lo marcó:**
+*"es muy raro que de 330 personas solo 12 lleguen al checkout, es un 3 %, nosotros ahí con buenas
+ofertas tenemos el 20 % más o menos"*.
+
+**La regla:** el ratio checkout → compra se calcula **sobre los que ya se auto-seleccionaron**. Es sesgo
+de selección: habla del puñado que decidió comprar, no del 96 % que se fue antes. Un cierre del 58 %
+convive perfectamente con un tráfico ancho y curioso.
+
+- **El cierre del checkout solo descarta lo que pasa DESPUÉS del botón:** pasarela, formulario, confianza
+  del checkout, rechazo de tarjeta. Nada más.
+- **El precio tampoco queda descartado:** el que llegó al checkout ya lo aceptó. Los que se fueron en la
+  landing pueden haberse ido por el precio sin dejar rastro en ese ratio.
+- **Para la calidad del tráfico hay tres lugares donde mirar, y ninguno es el checkout:** de qué ad
+  salieron las ventas, el CTR del enlace y el CPC contra lo normal de la casa, y el breakdown de
+  edad / género / plataforma.
+- 📐 **Fuera de rango ≠ flojo.** Ganadores ~15 de cada 100 al pago, neutros ~12,5, perdedores ~10, las
+  buenas ofertas de la casa 20. Un **3,75 %** está debajo de la peor landing medida. Cuando un número se
+  sale del rango entero, lo primero que se revisa es el **match ad ↔ oferta**, no el copy de la página:
+  una landing floja te deja en 8-10, no en 3.
+- ⭐ **El creativo que hipnotiza no es el creativo que vende.** Un visual-espectáculo (el musicograma
+  dibujándose con Mozart) trae a cualquiera; un creativo de **dolor** trae al que tiene el problema.
+  Mismo corolario que los relevos de la sección 2: menos gente y mejor supera a muchísima gente y peor.
+
 ## El orden para revisar
 
 1. ¿Los números están completos (comisiones y pendientes)?
-2. ¿El anuncio trae clics baratos? Si sí, pasá al siguiente punto.
+2. ¿El anuncio trae clics baratos? Si sí, pasá al siguiente punto. **Clics baratos no es lo mismo que
+   clics buenos:** si el paso landing → pago está fuera del rango (menos de ~8 de cada 100), mirá de qué
+   ad salieron las ventas y el breakdown demográfico **antes** de tocar la página.
 3. ¿Cuántos pasan de la landing al pago? Si son menos de ~12 de cada 100, el trabajo está en la landing.
 4. ¿Cuántos pagos se aprueban? Si son menos del ~85%, el trabajo está en el checkout.
 5. ¿El AOV llega a 1,5 veces el front?

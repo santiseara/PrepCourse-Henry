@@ -14,25 +14,84 @@ el estático ganador y los 6 videos de la tanda 1. Relacionado: [[musicograma-in
 | AOV ÷ front | **1,00** (7 × 17.990 exactos) | ≥ 1,5 · ideal 2 | 🔴 no hay backend |
 | Bumps | **0 %** | — | 🔴 |
 
-## Lo que los datos descartan
+## Lo que los datos descartan (y lo que NO descartan)
 
-**No es el tráfico.** Un tráfico "malo, que ni siquiera quiere comprar" no cierra el **58 %** de los
-checkouts ni deja un comprate de 2,19 % (el KPI es 2 %). La gente que llega está interesada: el ad hizo
-su trabajo y lo hizo barato.
+**No es el checkout ni el procesador.** 58,33 % de cierre es el doble del KPI. El que llega al checkout,
+paga. Después del botón no hay nada roto.
 
-**No es el checkout ni el precio.** 58,33 % es el doble del KPI. Nadie se está cayendo por desconfianza
-ni porque 17.990 le parezca caro. Si el valor percibido estuviera por debajo del precio, ese número
-estaría en 20 % ([[diagnostico-de-checkout]], causa 2). **No tocar el precio ni el checkout.**
+**No es que "convirtió poco".** Convirtió en el piso del comprate. El problema es que un 2,19 % con
+**AOV igual al front** da break-even por aritmética: en low ticket la ganancia nunca sale del front.
 
-**No es que "convirtió poco".** Convirtió en el piso del KPI. El problema es que un comprate de 2,19 %
-con **AOV igual al front** da break-even sí o sí, por aritmética: en low ticket la ganancia nunca sale
-del front, sale del backend.
+⚠️ **Corrección de la primera lectura: el 58 % NO descarta que el tráfico sea ancho.** Los 12 que
+iniciaron el pago son los que ya se auto-seleccionaron; que ese puñado cierre bien no dice **nada** de
+los 308 que se fueron antes. Es sesgo de selección puro. Lo mismo con el precio: el que llegó al
+checkout ya aceptó los 17.990, y los que se fueron en la landing pueden haberse ido justamente por eso
+sin dejar rastro en ese ratio. **El precio vuelve a estar sobre la mesa; el checkout no.**
+
+## Por qué 3,75 % y no 20 %: esto no es "una landing floja"
+
+El benchmark propio, de [[lectura-de-resultados]]: de cada 100 que ven la landing, los **ganadores**
+llevan ~15 al pago, los **neutros** ~12,5, los **perdedores** ~10, y las buenas ofertas de la casa
+llegan a **20**. Acá: **3,75**. Está **por debajo de la peor landing medida, a un tercio.**
+
+Una landing con copy flojo te deja en 8-10, no en 3,75. Cuando un número se sale del rango entero, lo
+que falla casi nunca es el copy: es el **match entre lo que promete el ad y lo que vende la página.**
+Tres candidatos, en orden de probabilidad:
+
+### A. El creativo es un imán de curiosos (lo más probable)
+
+El musicograma es el creativo más scroll-stopper que existe: una línea de color que se dibuja con Mozart.
+**Hipnotiza a cualquiera, no solo a una maestra.** Y el clic que provoca es *"quiero ver más de ese
+video"*, no *"quiero comprar eso"*. De ahí sale exactamente lo que viste: CPM barato, volumen brutal de
+golpe (35 en vivo), clic baratísimo y una llegada al pago de un quinto de lo normal.
+
+Por qué las otras ofertas dan 20 %: ahí el creativo es **un dolor** (me pincho el dedo, no bajo de peso).
+El que clickea ya tiene el problema encima. Acá el creativo no tiene dolor: tiene espectáculo.
+
+El fenómeno ya está medido en casa, al revés: *"los relevos tenían un hook rate más bajo (0,45 contra
+0,60) pero casi el doble de gente que pasaba al pago — atraían menos gente, pero gente mejor"*
+([[lectura-de-resultados]]). Acá pasó lo contrario: muchísima gente, mucho peor.
+
+### B. El producto parece gratis
+
+25 videos de una línea con música clásica: la maestra piensa *"esto lo busco en YouTube"*. Y el polaco
+cobra **29 zł ≈ 7 USD** en un mercado con varias veces el poder de compra argentino; nosotros 17.990
+≈ 12-13 USD acá. **Medido en poder adquisitivo le estamos cobrando varias veces más que el ganador.**
+Eso no aparece en el 58 % de cierre y **sí** aparece en landing → checkout, que es justo el ratio roto.
+
+### C. La landing
+
+Hay que arreglarla igual (los 6 puntos de abajo siguen en pie), pero sola no explica un factor 5.
+
+## Los 4 chequeos que separan A de B y C (10 minutos, con datos que ya tenés)
+
+1. 🥇 **¿De qué ad salieron las 7 ventas?** Con 6 videos corriendo: si 1 o 2 ads se llevaron todas las
+   ventas y los otros trajeron 150 visitas y cero, el problema **no es la landing ni el precio**, son
+   los ads que traen curiosos — y se arregla **apagando**, no reescribiendo. Es el chequeo número uno.
+2. **CTR del enlace y CPC contra lo normal de la casa.** CTR arriba de ~3 % con el CPC en el piso = A
+   confirmado: el ad está vendiendo el video, no la oferta. CTR y CPC normales = el problema es la página.
+3. **Breakdown de edad, género y plataforma.** Si no es mayoría mujeres de 25 a 55, o si entra mucho por
+   Audience Network o Reels de público joven, no son maestras. Es la prueba definitiva de A.
+4. **Hasta dónde bajan en la landing.** Si se van arriba, a los pocos segundos, sin llegar al precio:
+   *"no era para mí"* (A). Si llegan abajo, leen el precio y no clickean: oferta y precio (B).
+
+## Si es A, lo que se hace (y es lo más barato de todo)
+
+- **Precalificar en los primeros 2 segundos del ad.** Que suene *"maestras de jardín"* o *"para tu sala"*
+  antes del espectáculo. Los 3 ads de la tanda con voz en off precalifican; los 3 clonados del formato
+  sin locución son espectáculo puro. Mirá el chequeo 1 con eso en la cabeza.
+- **El precio dentro del creativo.** Baja el CTR y sube la calidad: es el filtro más barato que existe.
+  El ganador lo hace (pastilla con "29 zł de 59") y los 4 estáticos nuevos ya lo llevan.
+- **Cortar el inventario que no es:** excluir Audience Network, edad 24-60, solo mujeres.
+- ⛔ **No se corta la oferta.** Traer volumen barato es la parte difícil y ya está resuelta. Falta un
+  filtro, no otro producto.
 
 ## Los dos agujeros, con la plata que cuestan
 
-### 🔴 1. La landing: 3,75 % en vez de 10 %
+### 🔴 1. El paso landing → checkout: 3,75 % en vez de 10 %
 
-Es el único ratio que está roto, y está roto a menos de la mitad. Con las **mismas 320 visitas** y el
+Es el único ratio roto, y está roto a menos de la mitad. Ojo: ese paso lo arruinan **dos cosas distintas**
+— a quién trae el ad (arriba) y qué dice la página (acá abajo). Con las **mismas 320 visitas** y el
 **mismo 58 %** de cierre que ya demostró el checkout:
 
 - 320 × 10 % = **32 checkouts** → × 58,33 % = **18–19 ventas** en vez de 7.
@@ -77,18 +136,22 @@ procesador cuántos de esos 5 fueron **rechazos** antes de culpar a la página (
 
 ## El tamaño de la muestra
 
-320 visitas y 7 ventas es una muestra chica: el 3,75 % y el 58 % tienen margen de error ancho. Pero la
-brecha de la landing (3,75 contra 10) es demasiado grande para ser azar, y el AOV = 1,00 **no es
-estadística, es un hecho**: los bumps y los OTOs no existen. Las dos cosas se arreglan sin esperar más
+320 visitas y 7 ventas es una muestra chica: el 3,75 % y el 58 % tienen margen de error ancho. Pero
+12 de 320 da un intervalo de **~2 % a ~6,5 %**: incluso el techo del margen de error queda **debajo
+del KPI de 10 y a un tercio del 20 % de las buenas ofertas**. La brecha es real, no ruido. Y el
+AOV = 1,00 **no es estadística, es un hecho**: los bumps y los OTOs no existen. Las dos cosas se arreglan sin esperar más
 data. **La oferta no se corta**: trajo volumen barato y cerró el 58 % de los checkouts, que es la parte
 difícil de conseguir.
 
 ## El orden de trabajo
 
+0. **Los 4 chequeos de arriba**, arrancando por de qué ad salieron las 7 ventas. Son 10 minutos y
+   deciden si lo que sigue es apagar ads o reescribir la landing.
 1. **Backend** (bump + 4 OTOs clonados del molde). Sube la plata por visita sin tocar nada más.
 2. **Landing**: musicograma en loop arriba, botón abajo de la oferta, precio visible, prueba social,
    garantía, FAQ de "no sé música".
 3. **Técnico**: comprimir y lazy-load → recuperar el ~20 % que se pierde antes de cargar.
 4. **Creativos**: el estático ganador + las 4 variables nuevas, y que el copy diga **"25 videos listos"**
    para que la persona llegue sabiendo qué compra (eso mismo empuja el paso landing → checkout).
-5. **No tocar**: el precio y el checkout.
+5. **No tocar**: el checkout. (El precio sí entra en discusión si el chequeo 4 dice que llegan abajo
+   y no clickean.)

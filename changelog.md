@@ -1,9 +1,28 @@
+## 2026-12-02 (noche III) · Corregido el diagnóstico del musicograma: el checkout no habla del tráfico
+
+- **Santiago marcó el error:** *"es muy raro que de 330 personas solo 12 lleguen al checkout, es un 3 %,
+  nosotros ahí con buenas ofertas tenemos el 20 %"*. Yo había escrito que el **58 % de checkout → compra**
+  descartaba "tráfico malo" y el precio. **No lo descarta:** ese ratio se mide sobre los 12 que ya se
+  auto-seleccionaron — sesgo de selección. Solo descarta lo que pasa **después** del botón.
+- **Regla nueva en `WIKI/lectura-de-resultados.md`:** fuera de rango ≠ flojo. Ganadores ~15 de cada 100
+  al pago, perdedores ~10, las buenas de casa 20; un **3,75 %** está debajo de la peor landing medida, así
+  que lo primero a revisar es el **match ad ↔ oferta**, no el copy. Y el corolario: *el creativo que
+  hipnotiza no es el creativo que vende* — un visual-espectáculo trae a cualquiera, uno de dolor trae al
+  que tiene el problema.
+- **Análisis reescrito** con las 3 hipótesis (A: el musicograma es un imán de curiosos · B: el producto
+  parece gratis, y el polaco cobra 29 zł ≈ 7 USD · C: la landing) y **los 4 chequeos que las separan en
+  10 minutos**, empezando por *de qué ad salieron las 7 ventas*.
+  → `OUTPUTS/2026-12-02-analisis-musicograma-volumen-sin-ventas.md`.
+- **Meta Ads:** revisadas las 20 cuentas que el conector puede leer — ninguna tiene campañas activas hoy,
+  la del musicograma no está entre ellas. El breakdown de edad/género/plataforma lo tiene que abrir él.
+- **Wiki:** `lectura-de-resultados.md`, `musicograma-interactivo.md`.
+
 ## 2026-12-02 (noche II) · Musicograma: el diagnóstico de los primeros números y 4 estáticos nuevos
 
 - **Analizados los números reales de la tanda 1** (320 visitas · 12 checkouts · 7 ventas · 125.930 ·
-  bumps 0 %). El **58,33 % de checkout → compra** (el doble del KPI) descarta precio, confianza y
-  "tráfico malo"; el único ratio roto es **landing → checkout: 3,75 % contra el 10 %**, y el **AOV es
+  bumps 0 %). El único ratio roto es **landing → checkout: 3,75 % contra el 10 %**, y el **AOV es
   igual al front** (no hay bump ni OTOs). Con las mismas visitas al 10 % serían 18-19 ventas.
+  ⚠️ Corregido más abajo (noche III): el 58 % de cierre **no** descartaba el tráfico ni el precio.
   → `OUTPUTS/2026-12-02-analisis-musicograma-volumen-sin-ventas.md`.
 - **4 variables del estático ganador**, con el esqueleto medido con numpy sobre su propio PNG
   (caja blanca mono + pastilla #FAD646): dos sobre la foto ganadora y dos sobre fotos nuevas de

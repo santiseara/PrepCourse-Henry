@@ -66,9 +66,13 @@ mismo tiempo, ~400 en la landing) y break-even.
 | Comprate | **2,19 %** | ≥ 2 % | ✅ en el piso |
 | AOV ÷ front | **1,00** | ≥ 1,5 | 🔴 no hay backend |
 
-- ⭐ **El 58 % de cierre en el checkout descarta precio, confianza y "tráfico malo" de una sola vez.** Un
-  tráfico que no quiere comprar no cierra el doble del KPI. El ad trae gente buena y barata; **el único
-  ratio roto es landing → checkout**.
+- ⚠️ **El 58 % de cierre solo descarta lo que pasa después del botón** (pasarela, formulario, rechazo de
+  tarjeta). **No descarta tráfico ancho ni precio:** se mide sobre los 12 que ya se auto-seleccionaron
+  — sesgo de selección ([[lectura-de-resultados]]). Primera lectura corregida el mismo día.
+- 🔴 **El cuello es landing → checkout y 3,75 % está fuera de rango:** ganadores ~15 de cada 100,
+  perdedores ~10, las buenas ofertas de la casa 20. Una landing floja deja 8-10, no 3,75. Lo primero a
+  revisar es el **match ad ↔ oferta**: el musicograma es un creativo hipnótico que trae curiosos, no una
+  promesa que trae gente con un dolor. **El chequeo madre: de qué ad salieron las 7 ventas.**
 - 📐 **Con las mismas 320 visitas al 10 %**: 32 checkouts × 58 % = **18-19 ventas** en vez de 7 (2,7× la
   facturación, mismo gasto). Y con el backend al 1,9 de ratio, las 7 ventas de hoy ya valdrían ~240.000.
 - ⛔ **Un comprate en el piso del KPI con AOV = front da break-even por aritmética.** En low ticket la
@@ -97,7 +101,11 @@ alineado a la izquierda (pad 40, cap 37 px → cuerpo ~46, paso de línea 79) y 
 
 ## Preguntas abiertas
 - Falta armar el backend entero: bump + los 4 OTOs (hoy el AOV es igual al front).
+- 🥇 **¿De qué ad salieron las 7 ventas?** Es el chequeo que separa "el ad trae curiosos" de "la landing
+  no persuade", y decide si el trabajo es apagar ads o reescribir la página.
 - ¿Cuántos de los 5 checkouts que no cerraron fueron rechazo de tarjeta y cuántos abandono?
+- ¿Cuánto cobra el polaco medido en poder adquisitivo? A 29 zł ≈ 7 USD, nuestros 17.990 en Argentina
+  pueden ser varias veces más caros en términos reales.
 - ¿Se arma quiz o va directo a la página de ventas? Ellos van directo a la landing larga.
 
 ## Relacionado

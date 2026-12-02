@@ -949,3 +949,31 @@ extensión ni la cuenta: era **la duración de cada acción**.
    `difflib.SequenceMatcher` y se interpolan los huecos (`alinear()` en `montar_js.py`). Además hay que
    cerrar cada tarjeta antes de que abra la siguiente (dos `Dialogue` pisados del mismo estilo se apilan
    y titilan) y no cortar nunca en palabra función ni partir el nombre de la app.
+
+### 🔴 2026-12-02 · Corrección de Santiago: los personajes son lo que más hay que cuidar
+
+Vio el anuncio v1 de [[jardin-sano]] y marcó tres defectos. **La animación y la idea le gustaron; los
+personajes salieron mal.** Sus palabras: *«el mayor error que vas a estar teniendo en estos videos es en
+los personajes, es donde más atención le tenés que poner»*.
+
+**1. Una sola persona habla por toma. Siempre.**
+Le mandé dos diálogos en la misma toma de 8 s («Dani dice… Then Vale dice…») y Veo **cruzó las voces**:
+la línea de una salía por la boca de la otra, y el lip sync quedó corrido y con delay. Con dos bocas en
+8 s el modelo no sabe cuál sincronizar. La conversación se arma **alternando tomas**: en la toma 1 habla A
+y B reacciona en silencio, en la toma 2 contesta B y A reacciona. El prompt tiene que decir explícitamente
+que la otra no habla y mantiene la boca cerrada.
+
+**2. Ningún personaje aparece a mitad de video.**
+En la última toma metí a la mamá, que no había aparecido nunca: *«de la nada aparece una vieja que no
+apareció nunca»*. Todos los personajes tienen que estar en cuadro **en la primera toma**. Si hace falta
+un tercero, se lo menciona en el diálogo, no se lo muestra.
+
+**3. Un solo lugar por anuncio.**
+*«No da que cambiemos así de escenas ni de personajes».* Nada de patio → cocina → patio. Única excepción:
+el **después** en el mismo encuadre del antes, que es justamente la prueba del formato.
+
+**4. Formato de prompt de Veo 3, siempre.** No prosa corrida. Bloques explícitos y separados:
+`SUBJECT / CONTEXT / ACTION / CAMERA / LIGHTING / AUDIO / STYLE / NEGATIVE`,
+con el diálogo en el bloque AUDIO, entre comillas y con el personaje nombrado, más la instrucción de
+lip sync y el negativo (`no subtitles, no text, no second voice, no voice-over`). El constructor quedó en
+`~/Desktop/jardin-sano/anuncios/v1/veo3.py`.

@@ -216,3 +216,29 @@ contenido, no la forma. **Una app es una interfaz que se repite.**
 ## Fuentes
 - RAW/2026-12-02-analisis-anuncios-plantapp-y-propuesta-plantacura.md
 - OUTPUTS/2026-12-02-analisis-plantapp-lucia-fernandez.md
+
+### 🔑 PALABRA CLAVE: ORQUÍDEA · estado de la tanda de 3 (2/12, tarde)
+
+Santiago vio el v1 y pidió **3 anuncios más** con los personajes corregidos. Está TODO escrito y probado;
+falta solo generar, porque **`APIMART_API_KEY` no está en el entorno** (ni en `.zshrc` ni en ningún archivo).
+
+**Para arrancar:** `export APIMART_API_KEY=... && cd ~/Desktop/jardin-sano/anuncios && python3 lib/veo3.py v2 plates && python3 lib/veo3.py v2 T1`
+
+| Anuncio | Hook | Lugar | Planta / cura |
+|---|---|---|---|
+| **v2 · No la tires** | Está por tirar la orquídea a la basura y la amiga la frena | galería con el tacho | Orquídea · falta de nutrientes → cáscara de huevo |
+| **v3 · El remedio de internet** | «¿Qué le estás echando? ¿Eso es leche?» | living con la repisa | Lirio de la paz · exceso de riego → canela |
+| **v4 · Le hablaba a la planta** | «Romi… ¿le estás hablando a la planta?» | balcón al sol | Lengua de suegra · quemaduras solares → luz indirecta |
+
+Los tres con **una sola persona hablando por toma** (T1 habla A, T2 contesta B, T3 A, T4 B, T5 B),
+**dos personajes en cuadro desde la toma 1** y **un solo lugar** (más el después en el mismo encuadre).
+
+**Lo que ya está hecho y probado:**
+- `anuncios/lib/veo3.py` — prompts en formato Veo 3 por bloques (`--dry` los imprime sin gastar).
+- `anuncios/lib/verificar.py` — detector de voz cruzada por F0 + transcripción contra el guion + mapa de
+  movimiento. Probado contra el v1: canta A1 y C1, justo las dos tomas que Santiago marcó.
+- `anuncios/lib/ui.py` y `anuncios/lib/montar.py` — interfaz y montaje parametrizados por proyecto, probados.
+- `anuncios/broll/p1..p4.mp4` — el módulo mudo es **fijo** para los tres y ya está pago.
+
+**Costo estimado de los tres:** US$ 9,22 (15 tomas de Veo 3.1 fast a US$0,60 + ~US$0,22 de plates).
+Bloques de app y módulo mudo: US$ 0.

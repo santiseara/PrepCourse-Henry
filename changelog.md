@@ -1,3 +1,17 @@
+## 2026-12-02 (noche) · Corrección de personajes y los 3 anuncios nuevos escritos
+
+- **Santiago marcó tres defectos del v1:** voces cruzadas (habla la que no era), lip sync corrido, y un
+  personaje nuevo (la mamá) apareciendo en la última toma. Causa: le mandé **dos diálogos en la misma
+  toma de 8 s** en prosa corrida. Quedó como regla en `WIKI/guiones-y-anuncios.md`.
+- **Reglas nuevas:** una sola persona habla por toma, ningún personaje nuevo a mitad de video, un solo
+  lugar por anuncio, y **formato de prompt de Veo 3 por bloques** (`SUBJECT/CONTEXT/ACTION/CAMERA/
+  LIGHTING/AUDIO/STYLE/NEGATIVE`), nunca prosa.
+- **Escritos los 3 anuncios** (v2 «No la tires», v3 «El remedio de internet», v4 «Le hablaba a la planta»),
+  con hooks distintos, dos personajes en cuadro desde la toma 1 y un solo lugar cada uno.
+- **Herramientas nuevas en `~/Desktop/jardin-sano/anuncios/lib/`:** `veo3.py` (prompts Veo 3),
+  `verificar.py` (detector de voz cruzada por F0, probado contra el v1), `ui.py` y `montar.py` parametrizados.
+- ⏸️ **Frenado en generar: falta `APIMART_API_KEY` en el entorno.** Palabra clave **ORQUÍDEA**.
+
 ## 2026-12-02 (tarde) · Jardín Sano: el primer anuncio, con la app dibujada por código
 
 - **Decisiones de Santiago:** la oferta se llama **Jardín Sano** (antes figuraba como PlantaCura) y

@@ -1,3 +1,14 @@
+## 2026-12-01 (XII) · Si rompe un filtro NO se entrega: aclararlo no alcanza
+
+- *"Horrible todo… me diste todas páginas que son ultra famosas. En las páginas hay 1500 ofertas en cada página. Ninguno ofrece un producto digital."* Entregué cinco ofertas con el filtro roto escrito al lado (Elastaboy 1,1 M de seguidores, Fierce Marriage 758 mil, High Level Husband 19 mil, Held & Honest físico y multi-oferta, Newmindstart membresía). **Marcar el incumplimiento no habilita la entrega.**
+- **Regla:** si rompe un filtro no va, ni como "molde que vale igual" ni como reserva. Solo puede ir con aclaración una oferta que cumple todo y tiene un número al límite. Y el filtro se aplica releyendo la lista contra cada candidata **antes de escribir**.
+- Era la tercera vez en el día que la misma causa daba el mismo error: multi-oferta después de la corrección del registro IV, y páginas famosas teniendo el filtro de 10.000 seguidores desde el 27/11.
+- **Segunda pasada con vara dura: ~200 búsquedas en 8 mercados (US, GB, AU, ZA, FR, DE, IT, BR) y pasa UNA sola oferta** — Heroic Husband (theheroichusband.com, ebook de US$8,99 de US$47, descarga inmediata, pago único, una única landing, 93 días, 2.102 seguidores, página sin cara, dolor = "mi mujer habló con un abogado"). Le faltan 4 anuncios para los 50 y está dicho.
+- **El mapa de los 5 baldes** donde cae todo lo que tiene 50+ en estos nichos: físico disfrazado de info (elfoyo.de 708 ads parecía perfecto y es un dispositivo), app o suscripción, marca personal o página famosa, high ticket por webinar, y página multi-oferta. La forma correcta existe pero vive abajo de 50 anuncios.
+- **Técnica:** la Biblioteca limita el raspador después de ~200 búsquedas y devuelve 0 donde hay resultados (`nervo vago` BR: 486 por API, 0 por navegador). Y el eje del precio en el texto, el mejor de Brasil, no funciona en inglés.
+- **Hueco medido:** la caminata japonesa no llegó a Europa (`camminata giapponese` 0, `japanisches Gehen` 0, `marche japonaise` 3).
+- Nuevo: `OUTPUTS/2026-12-01-caza-big-niches-segunda-pasada.md`. Actualizados: `WIKI/caza-de-ofertas.md` (registro VII), `WIKI/index.md`.
+
 ## 2026-12-01 (XI) · Regla fija: toda oferta se entrega con su link
 
 - *"Dame los links, mandámelos siempre, no te los quiero pedir más."* Cada oferta entregada lleva su link al lado en la misma entrega, incluidas las caídas del banco (la caída con link es banco; sin link no sirve).

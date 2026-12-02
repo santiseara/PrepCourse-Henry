@@ -387,6 +387,36 @@ Dos límites técnicos que condicionan el link, medidos el 01/12:
 - **La Biblioteca no indexa la ruta.** `newmindstart.com/bundle/speech-therapy-kids` devuelve **0**; solo el dominio pesca. Cuando un dominio tiene varias ofertas, el link es al dominio y adentro se separan **mirando el título del anuncio**.
 - **Buscar por el nombre de la oferta no sirve para contar:** con `keyword_unordered` parte la frase en palabras e infla (`Speech Therapy Kids` → 2.500 contra 67 reales). El nombre sirve para mirar, nunca para medir.
 
+## ⛔ 2026-12-01 (VII) · Si rompe un filtro, NO se entrega — aclararlo no alcanza
+
+Santiago, al ver la lista de los big niches con las siete ofertas (dos limpias y cinco marcadas como "rompen un filtro"): *"Horrible todo, me diste las peores ofertas que vi en mi vida. Me diste todas páginas que son ultra famosas. En las páginas hay 1500 ofertas en cada página. Ninguno ofrece un producto digital."*
+
+- **Marcar el incumplimiento no habilita la entrega.** Entregué Elastaboy (1,1 M de seguidores), Fierce Marriage (758 mil), High Level Husband (19 mil), Held & Honest (1.467 anuncios y producto físico) y Newmindstart (648 anuncios, varias ofertas, membresía) con el filtro roto escrito al lado. **Eso es entregar basura con una etiqueta.** Si rompe un filtro no va: ni en la lista, ni como "molde que vale igual", ni como reserva.
+- Lo único que puede ir con una aclaración es una oferta que **cumple todo** y tiene un dato faltante o un número al límite, y se dice en una línea (ej: Heroic Husband cumple todo y tiene 46 anuncios en vez de 50).
+- **Es la tercera vez en el día que la misma causa produce el mismo error:** entregué páginas multi-oferta después de que él corrigiera exactamente eso (registro IV), y entregué páginas famosas teniendo el filtro de 10.000 seguidores escrito desde el 27/11. El filtro se aplica **antes de escribir**, releyendo la lista de filtros contra cada candidata, no después y con una nota.
+
+### El mapa medido de los big niches (2ª pasada, ~200 búsquedas en 8 mercados)
+
+Con la vara dura —una sola oferta digital por landing, pago único, precio verificado, menos de 10.000 seguidores, 50+ anuncios a esa landing— **pasó una sola oferta y le faltan 4 anuncios**: *Heroic Husband* (`theheroichusband.com`, ebook de **US$8,99 de US$47**, descarga inmediata, garantía total, pago único, 46 anuncios a una única landing, 93 días, 2.102 seguidores, página sin cara; el dolor es "mi mujer habló con un abogado").
+
+Todo lo demás con 50+ anuncios en estos nichos cae en **cinco baldes**, y conviene tenerlos a mano para descartar rápido:
+
+| Balde | Ejemplos medidos |
+|---|---|
+| **Físico disfrazado de infoproducto** | elfoyo.de **708** (parecía perfecto: 4 fanpages tapándose y "Schluss mit Depressionen" — es un **dispositivo** con envío gratis), Held & Honest 1.467 (journal de US$49,95), relavie.de 93 (almohada), Companion Archive 926, Sajada 399, Elvasma 311, t-vns 13 |
+| **App o suscripción** | blossomup 1.952, newmindstart 648 (trial de US$1 → membresía), BetterMe 229, educly.app 46, nexera-app 45 |
+| **Marca personal o página famosa** | Elastaboy **1,1 M**, Fierce Marriage 758 mil, Chelsea Mae 235 ads, Helena Marlowe 144, High Level Husband 19 mil. En Brasil, el nicho entero: Gustavo Cobra, Dra Valeria Montes, Oficina da Dra. Rô |
+| **High ticket por webinar** | Marriage Reset, Eric Deeran, James Smith: la landing dice "training" y no hay precio |
+| **Página multi-oferta** | Ascent Club 425 en 54 landings, Crearis 734 en 33+, allsetvault 192 en 24 |
+
+**La lectura que sirve:** el PDF de pago único de 9 a 27 dólares en los big niches tiene demanda probada —hay decenas de landings de esa forma exacta— pero **nadie lo escala a 50+ anuncios en inglés ni en Europa**; el que escala vende un aparato, una suscripción o su cara. Los que tienen la forma correcta viven abajo de 50: Step Together (33, obesidad infantil a US$27), mental-reprogramming-protocols.online (30), lekitvagal.impultienda.ar (64 cartas del nervio vago, en francés), fitsolutions.it/video-ebook-nervo-vago, der-gesundheits-kompass.de/vagusnerv (214 días), visuelles.lovable.app (210 fichas de trastornos mentales en francés), pairgrow.com (101 días).
+
+### Límites técnicos y huecos medidos
+- **La Biblioteca limita el raspador después de ~200 búsquedas:** devuelve 0 donde hay resultados (`nervo vago` en BR tiene 486 activos por API y el navegador dio 0). Cuando aparecen ceros en cadena, es throttling y no un nicho vacío: se corta y se sigue después.
+- **El eje del precio en el texto, que es el mejor de Brasil, NO funciona en inglés:** `only $17`, `just $19`, `for only $27`, `$9 today` devuelven ecommerce puro (gomerías, remeras).
+- **Hueco verificado:** la caminata japonesa no llegó a Europa — `camminata giapponese` 0, `japanisches Gehen` 0, `marche japonaise` 3 ([[caminata-japonesa]] · [[internacionalizacion]]).
+- **Lo que falta probar y es el próximo paso:** entrar por el **texto del advertorial** en primera persona (`the night she said`, `I was 47 when`, `my therapist told me`), que es el embudo del único que pasó.
+
 ## Relacionado
 [[funnel-hacking]] · [[seleccion-y-modelado-de-oferta]] · [[validacion-de-oferta]] · [[investigacion-de-mercado]] · [[claude-con-meta-ads]] · [[internacionalizacion]] · [[modelo-low-ticket]] · [[angulos-publicitarios]] · [[como-trabajar-con-santiago]]
 

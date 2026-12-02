@@ -242,3 +242,19 @@ Los tres con **una sola persona hablando por toma** (T1 habla A, T2 contesta B, 
 
 **Costo estimado de los tres:** US$ 9,22 (15 tomas de Veo 3.1 fast a US$0,60 + ~US$0,22 de plates).
 Bloques de app y módulo mudo: US$ 0.
+
+### 🔑 PALABRA CLAVE: ORQUÍDEA · la tanda de 6 (2/12, noche)
+
+Santiago pidió **6 anuncios buenos**. El v1 no cuenta (es el de los personajes mal, quedó como referencia).
+
+| # | Anuncio | Hook | Lugar | Ficha de la app |
+|---|---|---|---|---|
+| 1 | **v2 · No la tires** | la está por tirar a la basura | galería del lavadero | Orquídea · falta de nutrientes → cáscara de huevo |
+| 2 | **v3 · El remedio de internet** | «¿eso es leche?» | living | Lirio de la paz · exceso de riego → canela |
+| 3 | **v4 · Le hablaba a la planta** | «¿le estás hablando a la planta?» | balcón al sol | Lengua de suegra · quemaduras → luz indirecta |
+| 4 | **v5 · Los puntos blancos** | «¿qué son estos puntos blancos?» | living con repisa | Ficus · cochinilla → agua con jabón neutro |
+| 5 | **v6 · La compré el lunes** | murió en siete días | comedor | Helecho · falta de humedad → agua de arroz |
+| 6 | **v7 · Las mosquitas** | «¿de dónde salen estas mosquitas?» | mesada de la cocina | Potus · mosquita del sustrato → trampa de vinagre |
+
+Seis hooks distintos, seis plantas distintas, seis curas distintas, seis lugares distintos. Todos con una
+sola persona hablando por toma, dos personajes en cuadro desde la toma 1 y el después en el mismo encuadre.

@@ -977,3 +977,48 @@ el **después** en el mismo encuadre del antes, que es justamente la prueba del 
 con el diálogo en el bloque AUDIO, entre comillas y con el personaje nombrado, más la instrucción de
 lip sync y el negativo (`no subtitles, no text, no second voice, no voice-over`). El constructor quedó en
 `~/Desktop/jardin-sano/anuncios/v1/veo3.py`.
+
+### 🆕 2026-12-02 (noche) · Tres cosas medidas generando la tanda de [[jardin-sano]]
+
+1. **El detector de voz cruzada por F0 NO sirve.** Lo armé y lo medí contra los dos casos conocidos: el v1
+   (dos personas hablando por toma) da 5,0-12,7 semitonos de dispersión y el v2 (una sola) da 5,9-11,3.
+   **No discrimina.** Quedó como dato informativo. Lo que sí vale: comparar palabra por palabra contra el
+   guion, y mirar una tira de caras (`ffmpeg fps=1.1, crop al tercio superior, tile=8x1`) para ver qué boca
+   se abre. Eso se ve en dos segundos y no miente.
+
+2. **Si la línea es corta para la duración, el modelo REPITE la primera frase.** En v3/T2 mandé 11 palabras
+   en una toma de 8 s y Veo devolvió «Lo vi en un video. Lo vi en un video. Dicen que…». No es un defecto
+   del modelo: es el hueco. Con 16 palabras salió perfecta a la primera. Confirma la regla de 18-20 palabras
+   por toma de 8 s: **la causa de las repeticiones es el hueco, no el azar.**
+
+3. **Veo rechaza por filtro de contenido las descripciones de ropa mínima.** En v4 describí a la actriz con
+   «white tank top and light blue shorts, barefoot» y la tarea volvió `content_policy_violation` (reembolsada,
+   US$ 0). Cambiada a «plain white t-shirt and long blue jeans, wearing trainers» pasó sin problema.
+   Además el registro mejora: en este formato la protagonista tiene que estar vestida de entrecasa normal,
+   no en ropa mínima, porque si no la atención se va de la planta.
+
+4. **El «después» hay que pedirlo como edición cerrada, o cambia el encuadre.** Si el prompt dice «y la
+   maceta ahora está en otro lado», nano-banana re-encuadra y se pierde la prueba del antes/después, que es
+   lo más fuerte del formato. La fórmula que funciona: *«Change ONLY the plant and X, nothing else… the pot
+   stays in exactly the same spot, she is in exactly the same position… Identical camera position, identical
+   framing, identical clothes.»* Pasó en v2 y en v4; las dos veces se arregló por US$ 0,014.
+
+### 🆕 2026-12-02 (noche, 2) · Dos bugs más del montaje y dos falsos positivos de Whisper
+
+5. **El piso de duración mínima de la tarjeta anulaba el anti-solape.** Tenía `if t1 - t0 < 0.25: t1 = t0 + 0.25`
+   después de recortar contra la tarjeta siguiente, así que en el empalme entre tomas se veían **dos subtítulos
+   a la vez en la misma línea**. El recorte contra la siguiente tiene que ser **absoluto**: si la tarjeta queda
+   aplastada por debajo de 0,12 s, se descarta, no se estira. Chequeo rápido sobre `build/subs.json`:
+   `[(a,b) for a,b in zip(d,d[1:]) if b['t0'] < a['t1']]` tiene que dar vacío.
+
+6. **Whisper confunde /b/ con /v/ y se come vocales átonas.** Medido: «probé de todo» → «provee de todo»,
+   «en la alacena» → «en la lacena». Las dos pasadas (temperatura 0 y 0,4) oyen lo mismo, así que la regla del
+   manual «si dos pasadas coinciden el error es real» **no alcanza para estos casos**. Criterio que sí sirve:
+   si todo el desvío es **una sola palabra parecida** (ratio > 0,6) y lo que dice el guion es lo único que tiene
+   sentido en contexto, es la transcripción y no el modelo → no se regenera, y el subtítulo (que sale del guion)
+   refuerza la palabra correcta. Ya está implementado en `lib/verificar.py`.
+
+7. **El filtro de contenido de Veo es intermitente.** La misma toma v4/T1 con el mismo prompt y el mismo plate
+   falló por `content_policy_violation` en un intento y pasó en otro, con minutos de diferencia. Las tareas
+   rechazadas se reembolsan (`billing_status: refunded`, cost 0), así que **reintentar una vez antes de tocar
+   el prompt** es gratis.

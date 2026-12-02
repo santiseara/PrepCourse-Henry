@@ -5,3 +5,4 @@ OUTPUTS/scripts-vsl/ocrbin
 # binarios compilados del escaner de Vision (se rehacen con swiftc -O scan.swift -o scanbin)
 OUTPUTS/scripts-vsl/scanbin
 OUTPUTS/scripts-vsl/scanbin2
+.subida/

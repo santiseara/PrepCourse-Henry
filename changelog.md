@@ -1,3 +1,13 @@
+## 2026-12-02 (XVIII) · La muestra no es la landing: corrección de método y la fábrica de 1.196 anuncios
+
+- Santiago: *"en cada nicho hay muchas ganadoras, quiero muchas por nicho"*. Tenía razón y el motivo era un **error de medición mío**: la Biblioteca carga ~141 anuncios por búsqueda, así que en piletas de 800–2.000 estaba midiendo mi muestra, no las landings. Por eso concluí "mercado atomizado".
+- **Prueba:** `norenpublishing.com` aparecía con 11 anuncios en la muestra de `"crochet patterns"`. Medido: **1.196 anuncios activos**, 20 landings, una por nicho.
+- **Regla nueva:** la muestra sólo genera candidatos; el conteo se mide siempre con búsqueda propia del dominio. Y la **API** lo hace por ~300 tokens (4× más barato que el navegador), con el límite de que ignora comillas.
+- **Oferta nueva verificada:** `norenpublishing.com/whys-collection` — 71 ads a esa landing, 15 días, US$19,90 de $59,70, ebooks (digital confirmado en la política de reembolso), página Emily Carter 7.549 seg. Ya la clonan fresh-deals.store y primenaturals.store.
+- **Caída que sólo aparece verificando:** `tryneralle.com`, 1.122 ads y ~1.000 a una landing, 83 días — físico (Shipping Policy, Track Your Order, cookbook impreso US$39,99).
+- Corregida la regla del registro XI: varias ofertas por nicho sí, de distinto operador y distinto producto; lo prohibido es el mismo molde repetido.
+- Creado `OUTPUTS/2026-12-02-correccion-metodo-muestra-vs-landing.md`.
+
 ## 2026-12-02 (XVII) · Una por nicho: pasan tres, y la medición de por qué no hay siete
 
 - Aplicada la regla nueva (una oferta por nicho y por molde) sobre la caza del día: de las siete quedan **tres**, y son tres nichos distintos — Il Manico Svelato (música, 320 ads, 46 días, €20,99), Apocalipse Revelado 3D (religión, 53 ads, 35 días, R$27) y Business Explained (negocios, 96 ads a un quiz, US$39).

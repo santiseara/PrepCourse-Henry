@@ -11,7 +11,12 @@ import os, re, subprocess, sys
 FF = os.path.expanduser('~/bin/ffmpeg')
 SRC, DST = sys.argv[1], sys.argv[2]
 os.makedirs(DST, exist_ok=True)
-OBJ_MB = 5.2   # 20/11/2026: a 6,8 (archivo de 7,15 MB) el conector devuelve EPROTO; a 5,5 entra
+OBJ_MB = float(os.environ.get('OBJ_MB', 6.5))
+# 2/12/2026, medido: el conector corta por el TAMANO DEL PAYLOAD, no del archivo. El mensaje de
+# arriba dice "over the 10 MB limit", pero 10.000.000 bytes son de payload y el base64 infla un
+# 33 %, asi que el techo real del archivo es ~7,5 MB. Un mp4 de 9,31 MB fue rechazado con
+# "Request payload size exceeds the limit: 10000000 bytes". 6,5 entra con margen y se ve mejor
+# que los 5,2 de antes. Mas arriba de 7 no intentarlo.
 
 def dur(f):
     r = subprocess.run([FF, '-i', f], capture_output=True, text=True).stderr
@@ -22,7 +27,7 @@ for f in sorted(os.listdir(SRC)):
     if not f.endswith('.mp4'):
         continue
     ent, sal = os.path.join(SRC, f), os.path.join(DST, f)
-    if os.path.exists(sal) and os.path.getsize(sal) < 7.2e6:
+    if os.path.exists(sal) and os.path.getsize(sal) < OBJ_MB * 1.38e6:
         print('ya esta', f); continue
     D = dur(ent)
     br = int((OBJ_MB * 8192) / D - 130)

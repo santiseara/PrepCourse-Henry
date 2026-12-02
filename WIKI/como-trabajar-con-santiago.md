@@ -318,6 +318,26 @@ base64 por el chat, pero **no levanta el límite**: el techo del archivo sigue s
 - ⏱️ **`-preset veryslow` a 1080x1920 tarda ~17 minutos por video**: para una tanda de seis son casi dos
   horas. Con **`-preset slow`** la diferencia de calidad a 1 Mbps no se ve y tarda menos de la mitad.
 
+### 🆕 2026-12-02 (bis) · Descargas de Chrome: el nombre repetido mata la segunda
+Armando [[budines-rentables]], bajando tres imágenes de Nano Banana de su AI Studio.
+- ⛔ **Chrome descarta en silencio una descarga cuyo nombre de archivo ya existe en `~/Downloads`, en vez de renombrarla a `(1)`.** AI Studio llama a todas sus imágenes `Generated Image <fecha> - <hora>.png`, así que de tres clics al botón de descarga entró **una sola**, sin error en consola ni pedido de red. Es la misma pinta que el bloqueo de `app.heygen.com` y **no es lo mismo**: acá el sitio tiene permiso.
+- ✅ **La vuelta que funciona** es no usar el botón del sitio: `const a=document.createElement('a'); a.href=img.src; a.download='nombre_propio.png'; a.click()` con **un nombre distinto por archivo**. Con eso entraron las tres.
+- 🔎 Para saber cuál de los dos problemas es: si la **primera** descarga del sitio entra y las siguientes no, es el nombre; si no entra **ninguna**, es el permiso del sitio.
+- 📌 Y el botón de descarga de AI Studio **sólo existe con el mouse encima de la imagen**: un `.click()` programático sobre él no hace nada hasta que se hace `hover` sobre la imagen.
+
+### ⛔ 2026-12-02 · tikwm: la búsqueda cayó, la descarga sigue viva
+Ampliando el pool de b-roll de [[budines-rentables]].
+- **`tikwm.com/api/feed/search` y `/api/user/posts` devuelven el challenge de Cloudflare** ("Just a moment…"). No se tocan los CAPTCHAs: se busca por otro lado.
+- ✅ **`https://www.tikwm.com/api/?hd=1&url=…` (la descarga de un id suelto) sigue funcionando perfecto.** O sea: tikwm ya no sirve para *encontrar* clips, pero sí para *bajarlos*.
+- ✅ **Los ids salen de `OUTPUTS/scripts-vsl/tiktok_cdp.py`** (Chrome headless + DevTools sobre `tiktok.com/tag/<tag>`). Cinco tags dieron **596 ids de 364 perfiles distintos** en un par de minutos.
+- Queda `OUTPUTS/scripts-vsl/tikwm_buscar.py` escrito por si Cloudflare afloja, pero hoy no sirve.
+
+### 🎬 2026-12-02 · Un pool de b-roll de un solo perfil no se entrega
+En [[budines-rentables]] el filtro denso dejó **32 clips útiles de 142… y 30 eran de `@gleve_bakery`**. Los cuatro ads habrían parecido del mismo canal.
+- 📏 **Regla: antes de armar los planes se cuenta el pool POR PERFIL, no sólo en total.** Si un perfil pasa de la mitad, se amplía el pool con otros tags antes de renderizar, no después.
+- 🔎 **Lo que se cae y por qué, medido acá:** 85 de 142 por **caras** y 41 por **texto**. El recorte central (60 % del cuadro) recupera **los de texto** — salvó 16 de 41 —, pero **ninguno de los de caras**: la cara está justo en el centro.
+- ⚠️ **Un perfil que habla a cámara se cae entero.** `@ladelkilodeharina` aportó 49 clips y sobrevivió 1. Conviene mirarle un clip al perfil antes de bajarle 49.
+
 ### 🆕 2026-12-02 · HeyGen: la voz sale de Estudio Creativo, y Chrome bloquea sus descargas
 Armando [[budines-rentables]].
 - ✅ **La cuenta de HeyGen ya es la suya, `searasantiago58@gmail.com`** (plan Pro, 3.000 créditos mensuales, renueva el 30/12). La nota del 28/10 que decía que usábamos la de Juan quedó vieja.

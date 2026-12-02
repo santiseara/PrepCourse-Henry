@@ -24,13 +24,13 @@
 9:16, 48-55 s, ritmo lento y voz cálida (público grande). Banner arriba que se apaga a los 12 s, subtítulos quemados en mayúsculas con la palabra que suena en amarillo sin caja, y el **descargo de IA** abajo en letra chica, que ellos mismos ponen.
 
 ## Producción
-- Voz: **«voz roma»** por HeyGen ([[como-trabajar-con-santiago]], regla del 1/12).
-- Visual de los 4 de voz en off: 142 clips de TikTok de `@ladelkilodeharina`, `@gleve_bakery` y `@mar_singluten`.
-- Los 2 de avatar: Avatar IV, clonando sus dos creativos más duplicados.
+- Voz: **«voz roma»** por HeyGen ([[como-trabajar-con-santiago]], regla del 1/12). De las **dos** «voz roma» guardadas en la cuenta, la buena es `31e9525dfbba4b559f24ad341df1bca5`, elegida midiendo cuál pega con la V6 validada (coseno 0,9752 contra 0,9436); son el mismo clon subido dos veces. Generadas por el MCP a **speed 0,90**, porque a 1,00 salían a 193-206 ppm y rompían el ritmo lento del formato.
+- Visual de los 4 de voz en off: el pool arrancó con 142 clips de `@ladelkilodeharina`, `@gleve_bakery` y `@mar_singluten`, pero el filtro denso dejó **32 útiles y 30 eran de un solo perfil**, así que se amplió con 120 clips de 80 perfiles nuevos sacados de cinco tags con `tiktok_cdp.py` ([[como-trabajar-con-santiago]], reglas del 2/12).
+- Los 2 de avatar: **Avatar 6 Turbo** (el barato de HeyGen hoy; "Avatar IV" ya no existe en el MCP), 1080p, 9:16, con la cocinera `BUDINES cocinera AR` generada gratis con Nano Banana y la «voz roma» por `engine_type: heygen_voice` **sin locale** (locale vacío = acento original = el argentino del clon).
 - ApiMart queda sin usar: Santiago pidió no mezclar las dos herramientas.
 
 ## Preguntas abiertas
-- Qué avatar usar para los 2 de IA: no hay ninguna cocinera entre sus 16 avatares guardados.
+- ~~Qué avatar usar para los 2 de IA~~ **resuelto el 2/12**: no había ninguna cocinera entre sus avatares (las tres mujeres eran una maestra, una abuela asiática en un plano de a dos y una doctora), así que se generó una. Santiago eligió **una sola cocinera de ~45 para los dos videos**, que es lo que hace el ganador: sus dos creativos más duplicados son la misma mujer y lo único que cambia es el rótulo rojo.
 - Si la landing propia va a repetir su estructura (oportunidad → prueba → objeciones → oferta) o arrancar por el dolor, que es donde ellos no están.
 
 ## Relacionado

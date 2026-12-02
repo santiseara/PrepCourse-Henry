@@ -1,3 +1,12 @@
+## 2026-12-02 (XXII) · Analizada la oferta que pasó Santiago: [[oficina-lucrativa]]
+
+- **Pedido:** *"¿Qué opinás de esta oferta?"* + link a la biblioteca de `view_all_page_id=1144887012051677`.
+- 🆕 **Página nueva [[oficina-lucrativa]]** y `OUTPUTS/2026-12-02-analisis-oficina-lucrativa.md`: ballena brasileña que vende una **app de presupuestos por audio para mecánicos** a **R$ 47 pago único** por Payt. **~300 ads activos, el más viejo del 1/11 → 31 días**, un solo dominio, un solo checkout, **un solo texto principal** (*"Recomendo para Mecânicos, é top mesmo, me ajuda muito!"*) y el titular *"Todo Mecânico deveria usar"* duplicado en **58 de 86** tarjetas.
+- ⭐ **Sus creativos son mini novelas 3D estilo Pixar de 4 minutos** — el formato de las skills `mini-novela` y `fruti-novela`, validado a esa duración dentro del feed. En la landing los personajes tienen cabeza de calabaza y de banana.
+- **El embudo recorrido entero:** quiz de 8 preguntas → interludios de historia (placa de *Marcão*, mockup del presupuesto con total en rojo y botón verde de WhatsApp, captura real de WhatsApp) → **barra de carga falsa** → demo 1-2-3 → landing larga con *Tu vida sin / Tu vida con* → checkout Payt.
+- 🚨 **El hallazgo que cambia el veredicto: el arbitraje BR→español ya está hecho.** *Presupuesto Justo* (`presupuesto-justo.educaonline.online`, quiz "Maestro Mecánico") clonó el quiz 1:1 al voseo, corre **~49 ads desde el 3/11** con un solo copy y cobra **AR$ 29.900 pago único** — 2,5× el precio del original. *Zakao Digital* (24/11), *AppsResuelve* (27/11, ya horizontal por oficios: moto, carnicería, pescadería, lavadero) y *Jorge Muñoz* (1/12) van detrás.
+- **Veredicto:** molde excelente y copiable, pero **no entrar a mecánicos en Argentina**: llevarlo a un oficio virgen (gasista, electricista, frigorista, herrero) o a México / mercado inglés, donde no hay un solo infoproducto de esto corriendo.
+
 ## 2026-12-02 (XXI) · Procesado el análisis de PlantApp de Santiago: nace [[plantacura]]
 
 - **Procesado** `RAW/2026-12-02-analisis-anuncios-plantapp-y-propuesta-plantacura.md` (el .md que dejó Santiago, 9 creativos medidos a 1 cuadro/segundo con faster-whisper large-v3 y `ebur128`).

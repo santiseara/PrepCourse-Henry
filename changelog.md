@@ -1,3 +1,16 @@
+## 2026-12-02 (XX) · PlantApp: el esqueleto de 7 bloques y el módulo fijo que fabrica 35 creativos en 12 días
+
+- **Radiografiada la oferta de "Lucía Fernández - Amante de las Plantas"** (`view_all_page_id=1519865391202762`): es **PlantApp: Plant Identifier** de SCALEUP YAZILIM HIZMETLERI (ScaleUp AS, Turquía), **app gratis con suscripción**, 56.000 reseñas. Fábrica de apps (Nova, PhotoApp, DanceHit, ListenMe). Nueva página de wiki: [[plantapp]]. Análisis completo en `OUTPUTS/2026-12-02-analisis-plantapp-lucia-fernandez.md`.
+- **El volumen:** 77 activos en AR, **120 en todo el mundo**, 7 inactivos sobre 84, el más viejo del 20/11 → **12 días con 8 % de tasa de muerte**.
+- 🆕 **Los 77 anuncios son 35 creativos.** Se midió hasheando los primeros 128 KB de cada MP4 con `crypto.subtle` y un `Range` de 128 KB (no hace falta bajar los 700 MB). Y **cada anuncio sube 4 relaciones de aspecto del mismo video** (720x1280, 720x720 ×2, 1280x720): sin deduplicar uno cuenta 308 videos donde hay 35.
+- 🐞 **El prefijo de `"video_hd_url":"` son 16 caracteres, no 17.** Cortar uno de más deja la URL empezando en `ttps://` y `fetch` devuelve *Failed to fetch* en los 40 archivos sin más explicación. Lo mismo con `"video_sd_url":"` (16) y `"original_image_url":"` (22).
+- 🐞 **El `ffprobe` de `~/.local/bin` es un shim** que **solo** entiende `-show_entries format=duration` y devuelve la duración pase lo que pase: pedirle `width`/`height` da la duración otra vez, sin error. Para resolución, fps y audio hay que leer `~/bin/ffmpeg -i`.
+- ⭐ **El hallazgo copiable: el módulo fijo de cierre.** Sus videos son 7 bloques y los dos últimos (montaje de 5-6 plantas escaneadas + placa final, 15-18 s) **son idénticos cuadro por cuadro entre creativos distintos**. Escriben 25-30 s de skit nuevo y pegan el resto. Por eso sacan 35 creativos en 12 días.
+- ⭐ **El mecanismo real que venden no es la IA: son las curas caseras** (agua de ajo, canela, cáscara de plátano, agua de arroz, yema de huevo). Eso es un recetario, y un recetario es un PDF: ahí está la versión low ticket del ángulo.
+- **12 aperturas distintas en 24 videos transcriptos, ninguna repetida** — ellos ya cumplen la regla del 1/12 de [[guiones-y-anuncios]].
+- **Veredicto:** la oferta **no pasa** el filtro madre de [[caza-de-ofertas]] (app con suscripción, no infoproducto low ticket); **el formato sí** y es lo que hay que robar. Nicho plantas LATAM: sin tocar.
+- Material en `~/Desktop/plantapp/`: 24 videos HD, 24 hojas de contactos, 24 transcripciones (faster-whisper small).
+
 ## 2026-12-02 (XIX) · Budines Rentables: la tanda de 6 terminada, y el filtro que no mira qué se ve
 
 - **Los 6 anuncios de [[budines-rentables]] entregados** (AR, checkout, sin precio): 2 de avatar con la cocinera generada gratis con Nano Banana + 4 de voz en off sobre b-roll de TikTok. Subidos a `Ebook Dami / Budines Rentables AR - 02-12`.

@@ -99,6 +99,25 @@
   TikTok), nunca como el visual entero de la tanda. Si el material del ganador no alcanza, se bajan más
   creativos suyos, no se dibuja el reemplazo.
 
+### 🆕 2026-12-02 · Tres cosas medidas radiografiando [[plantapp]] (77 ads activos en AR)
+
+- 🐞 **El prefijo de `"video_hd_url":"` son 16 caracteres, no 17.** Cortando uno de más la URL queda empezando en
+  `ttps://` y `fetch` falla con *Failed to fetch* en los 40 archivos **sin una sola pista de por qué**. Lo mismo
+  con `"video_sd_url":"` (16) y `"original_image_url":"` (22). Antes de disparar una bajada en lote: un `fetch`
+  de control que devuelva `status` y `content-length`.
+- 🆕 **Para contar los creativos REALES de una página no hace falta bajar nada.** Los anuncios de la Biblioteca
+  vienen duplicados dos veces: cada anuncio sube **4 relaciones de aspecto del mismo video** (`720x1280`,
+  `720x720` ×2, `1280x720`, misma duración ±0,4 s) y el mismo creativo se **relanza** con `ad_archive_id`
+  distinto varios días seguidos. En PlantApp eso daba **308 videos donde había 35**. Se resuelve pidiendo
+  `Range: bytes=0-131071` de la `video_hd_url` y hasheando ese pedazo con `crypto.subtle.digest('SHA-256', …)`:
+  los duplicados caen solos y se baja uno por grupo. Ojo: `content-range` **no está expuesto por CORS**, así
+  que agrupar por tamaño no sirve.
+- 🐞 **El `ffprobe` de `~/.local/bin` es un shim de 4 líneas** que solo entiende
+  `-show_entries format=duration -of csv=p=0` y **devuelve la duración pase lo que pase**: pedirle `width`,
+  `height`, `r_frame_rate` o el códec de audio devuelve la duración otra vez, sin un solo error, y una tabla de
+  resoluciones sale llena de `47.15x47.15`. Para cualquier cosa que no sea la duración hay que leer la salida
+  de `~/bin/ffmpeg -i <archivo>`.
+
 ### 🆕 2026-11-22 · Cinco cosas medidas clonando [[ingles-mapas-mentales]] (Fluente com Legenda, BR→AR)
 
 - ⛔ **SE CAE la regla del 18/11 de que "la Biblioteca de Anuncios sirve los videos a 360x640".** Eso es lo que

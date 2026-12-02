@@ -155,6 +155,7 @@
 - ✅ [[ugc-y-video-generativo]] — Reglas fijas de UGC, avatares, testimonios para Sora 2 (14 s), Flow/VEO 3, avatar de VSL en HeyGen.
 - ✅ [[imagenes-y-mockups]] — NO FLAT COVERS, "Rules of $100K design", prompts de mockup e imagen, mockups transparentes para el checkout.
 - 🆕 [[efectos-de-sonido]] — ⭐ **La biblioteca de SFX de Santiago es la única fuente (25/11)**: 31 sonidos de su carpeta de Drive, copia local en `/Users/santiagoseara/SFX/` y 25 alias `.wav` listos para montar con los nombres que ya usan los scripts. `sfx.py` retirado.
+- 🆕 [[plantapp]] — ⭐ **El mejor esqueleto de video que vimos (2/12)**: hook de interrupción familiar, demo del mecanismo en 3 s, antes/después en el mismo encuadre y un **módulo fijo de cierre** que les deja sacar 35 creativos en 12 días. La oferta es una app con suscripción (no es nuestra), el formato sí.
 - ✅ [[natives-ganadoras]] — Las 3 natives ganadoras de piedras (imagen + descripción de 900 a 1.200 palabras), sus 13 patrones y la plantilla para armar nuevas.
 
 ## Conversión y operación
@@ -188,6 +189,7 @@
 - ✅ [[prep-course-henry]] — Origen del repo: práctica del Prep Course de Henry.
 
 ## Outputs
+- [Análisis PlantApp — Lucía Fernández, Amante de las Plantas](../OUTPUTS/2026-12-02-analisis-plantapp-lucia-fernandez.md) — 77 ads activos en AR y 120 en el mundo en 12 días, 35 creativos reales, el esqueleto de 7 bloques medido cuadro por cuadro, los 12 hooks y qué se puede hacer con lo que tenemos · ver [[plantapp]]
 - [Caza 02/12 (V): la muestra no es la landing](../OUTPUTS/2026-12-02-correccion-metodo-muestra-vs-landing.md) — el error de medición que tapaba las ballenas, la API para contar dominios barato, y norenpublishing (1.196 ads en 20 nichos).
 - [Caza 02/12 (IV): una por nicho, pasan tres](../OUTPUTS/2026-12-02-caza-una-por-nicho-tres-pasan.md) — Il Manico Svelato, Apocalipse Revelado 3D y Business Explained; y la medición de por qué no hay siete nichos con ballena al mismo tiempo.
 - [2026-12-02 — Budines Rentables: estado de la tanda 1](../OUTPUTS/2026-12-02-estado-budines-rentables.md) — palabra clave **BUDINES**: qué hay hecho, qué falta y en qué orden · los guiones en [`guiones-budines-rentables-tanda1.md`](../OUTPUTS/2026-12-02-guiones-budines-rentables-tanda1.md) · ver [[budines-rentables]]

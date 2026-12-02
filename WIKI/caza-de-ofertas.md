@@ -462,6 +462,14 @@ Todo lo demás con 50+ anuncios en estos nichos cae en **cinco baldes**, y convi
 - Es la segunda vez en el día que entrego volumen en vez de variedad (primero el mismo operador que ya le había dado, después el mismo molde cinco veces). La causa es la misma: medir la oferta por el número de anuncios y no por si es realmente otra oferta.
 - (fuente: conversación del 02/12/2026)
 
+## 2026-12-02 (XII) · Mostrada una vez = quemada. Vive en un archivo, no en mi memoria
+
+- *"Pero me estás mandando las mismas que antes, ya te dije que no me gustaron."* Volví a entregar Il Manico Svelato, Apocalipse Revelado 3D y Business Explained después de que rechazara el lote entero que las contenía. **Un rechazo de lote quema TODAS las ofertas del lote, no sólo las que nombró.**
+- **Regla: toda oferta que le muestro queda quemada en el momento, en `OUTPUTS/.ofertas-quemadas.txt`.** Antes de escribir cualquier entrega hay que correr la lista contra los candidatos. No alcanza con acordarme: dentro de una misma sesión larga reciclé candidatos tres veces.
+- La causa de fondo de los tres errores del día es la misma: **llenar el número pedido con lo que ya tenía a mano en vez de con lo que encontré nuevo.** Si faltan ofertas, faltan; se dice el número real y se sigue buscando.
+- **Eje nuevo descubierto hoy y sin explotar: la Biblioteca indexa los TOKENS DE LA URL DE DESTINO,** no sólo el texto del anuncio (`"consulting-readiness-quiz"` devolvió 96 resultados de esa landing, y ese slug no aparece en el copy). Eso permite buscar por **convención de slug de landing** —`advertorial`, `vsl`, `pagina-de-vendas`, `pdv`, `oferta-especial`, `upsell`— y pescar TSL y VSL de cualquier nicho sin depender de la palabra del nicho.
+- (fuente: conversación del 02/12/2026)
+
 ## Relacionado
 [[funnel-hacking]] · [[seleccion-y-modelado-de-oferta]] · [[validacion-de-oferta]] · [[investigacion-de-mercado]] · [[claude-con-meta-ads]] · [[internacionalizacion]] · [[modelo-low-ticket]] · [[angulos-publicitarios]] · [[como-trabajar-con-santiago]]
 

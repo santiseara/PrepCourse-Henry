@@ -78,3 +78,60 @@ RINDE:  quiz emagrecer (420 resultados, la mejor para quiz funnels de peso)
         ganhar dinheiro celular casa (2.200, de aca salio Radar UGC)
 NO RINDE: renda extra (frase exacta, revendedoras) / assista o video (5.800, todo
         marca personal) / emagrecer solo (atomizado entre nutra fisica y clinicas)
+
+=============================================================
+SEGUNDA PASADA: LATAM HISPANO COMPLETO (MX, CO, AR, CL, PE, EC, VE, BO, GT)
+=============================================================
+Santiago: "no te dije solo en brasil, te dije todo LATAM". Corri el hispano entero.
+
+4. BELU FITNESS - 170 anuncios - ARGENTINA - digital, pero OJO
+   belufitness.com - pagina "Belu Fitness". Moneda ARS, voseo, empresa MBV SERVICES
+   GROUP LLC (Miami). Todo digital, sin envio.
+   https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=ALL&q=%22belufitness%22&search_type=keyword_unordered&media_type=all
+   CATALOGO (precios en ARS):
+     Chau Panza en 4 semanas - metodo de entrenamiento + alimentacion  $43.998
+     Desintoxica tu cuerpo en 21 dias                                  $39.998
+     Cobra el doble: asociate con un nutricionista                      $21.999
+     Perde grasa en 4 semanas                                          $19.999
+     Abdomen de acero - 10 rutinas extra                                $9.998
+     Quema grasa en 15 minutos - 10 rutinas HIIT                        $9.998
+     De cero a 10km sin morir en el intento                             $7.998
+     Adios hinchazon - plan jugos detox de 7 dias                       $5.998
+     Gluteos de acero, cintura de avispa
+     La formula de prompts que llena tu agenda
+   LO MARCO COMO BORDERLINE: es TIENDA con 10 productos (no una landing unica) y
+   varios son rutinas de entrenamiento, que es justo el tipo "basica" que no queres.
+   Lo que SI vale: el angulo "Chau Panza" a US$28 y el cruce de productos para el
+   PROFESIONAL (cobra el doble asociandote con un nutricionista, prompts para llenar
+   la agenda). Ese segundo eje no lo tiene nadie mas en el nicho.
+
+=============================================================
+EL MAPA DE LATAM HISPANO, MEDIDO (esto es el hallazgo de la pasada)
+=============================================================
+EN BAJAR DE PESO EN ESPANOL NO HAY QUIZ NI VSL DIGITAL ESCALADO, salvo Argentina.
+Lo que domina cada pileta, ordenado por impresiones:
+  "bajar de peso" (ES)   -> suplementos (Lipoboost, Nutricost, proteina Lean),
+    cremas, fajas (Fajas Salome), clinicas bariatricas (Clinica Los Carrera,
+    Bariatrica BA, Allurion), GLP-1 medico (TrimRx). Maximo 8 por landing.
+  "sin pasar hambre"     -> Belu Fitness (170, ARG) y despues suplementos.
+  "plan personalizado"   -> Clinicas del Azucar (MX), seguros, oposiciones.
+  "segun tu edad"        -> seguros de vida y salud (Cuidasalud, Falabella, IUL).
+  "quiz adelgazar"       -> solo 36 resultados en total: Ayuno Turbo (ARG) y apps
+    internacionales (Muscle Monster, Sculpiflex, iFasting, SpoiledChild).
+EN INGRESOS EXTRA EN ESPANOL NO HAY INFOPRODUCTO ARRIBA, SOLO VENTA DIRECTA:
+  "ingresos extra" (ES)  -> Belcorp (uneteabelcorp en CL, MX, EC, GT, CO, CR, PR, SV),
+    Boticario Colombia, Leonisa, Fora Travel. Ningun infoproducto.
+  "desde tu celular"     -> bancos y fintech: Stori, Santander MX, Aplazo, Kueski,
+    BancoSol, Produbanco, Plata, BCP. Ningun infoproducto.
+CONCLUSION: Argentina es el UNICO mercado hispano con jugadores digitales escalados
+en estos dos nichos (Ayuno Turbo 82, Belu Fitness 170). Mexico, Colombia, Chile y
+Peru tienen el nicho tomado por suplementos, clinicas, bancos y venta directa.
+Para el hispano, el hueco esta abierto: no hay quiz de peso escalado fuera de ARG.
+
+PENDIENTE DE MEDIR (proxima pasada)
+  protocolo-sem-caneta.vercel.app y protocolo-tirzepatida.lovable.app (BR, el angulo
+    de bajar de peso SIN la pluma de GLP-1: es la veta del momento)
+  pg.zanon40mais.com.br/vsl02 (VSL, 40+)
+  dados.meufluxoultrainteligencia.com/go/dietadas3fases
+  secajejumturbo, pahornation, bodyweightacademy, quiz.fuertafit.com
+  fabn.fit (12 en muestra, sin medir)

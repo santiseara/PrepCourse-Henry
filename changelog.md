@@ -1,3 +1,13 @@
+## 2026-12-02 (XIV) · Vuelta al molde paquete: Bag Pattern Vault, y cazar con el Chrome logueado
+
+- Santiago corrigió el rumbo: quiere el molde **paquete** (mini biblias, música, planos), US$17-30, descarga instantánea, sin cara, con ángulo de ingreso extra. Registrado como preferencia por defecto.
+- **La Biblioteca bloqueó mi IP** (descartaba el parámetro `q`). Pasé al Chrome logueado con Claude in Chrome: carga **~141 anuncios por búsqueda en vez de 30**. El tope de 30 anotado el 01/12 era de la sesión sin login, no de la Biblioteca. Método nuevo documentado, con el extractor por DOM y el truco de partir puntos y guiones del host.
+- **Pasa: THE BAG PATTERN VAULT** (`bpv.lumora-dp.com`) — 270 anuncios a una sola landing, US$19,99, 500+ patrones de bolsos en PDF en 3 volúmenes, plantillas a tamaño real, **licencia comercial** de bonus, descarga instantánea, página Olivia Davies con 196 seguidores. Mismo operador que Gift Box Blueprint (29/11), oferta nueva: el dominio tiene 440 anuncios.
+- **Subiendo: NURSEATLAS** (30 anuncios, bajo la vara) — US$27 pago único, 240 fichas visuales de enfermería. Y el dato: **PsychAtlas ya lo clonan cinco operadores** → imprime. Veta abierta: el "Atlas visual por carrera".
+- **Caída que vale como hueco: My Nerdy Teacher** — 970 anuncios, dos landings de ~90 a US$17,99, todo digital, pero "by Alina V" con 163 mil seguidores. El nicho de imprimibles para maestras no tiene competidor sin cara arriba de 25 anuncios.
+- Otras caídas: Musiciangoods 290 (físico, con envío), Fun With Drawing 56 (5 landings), Solución Express 65 (12 subdominios de testeo), Create Your Digital Dream 15, Appisi, Ultimate Bundle Deals (NGN).
+- Creado `OUTPUTS/2026-12-02-caza-estilo-paquete-bag-pattern-vault.md`; registro IX en `WIKI/caza-de-ofertas.md`; línea en `WIKI/index.md`.
+
 ## 2026-12-02 (XIII) · El eje del texto del libro: dos ofertas nuevas que pasan la vara dura
 
 - Cambié la puerta de entrada: en vez de palabras de nicho (quemadas), busqué por el **texto del advertorial en primera persona** y por el **texto con el que se vende el libro**, frase exacta y `country=ALL`. ~120 búsquedas.

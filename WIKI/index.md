@@ -191,6 +191,7 @@
 - ✅ [[prep-course-henry]] — Origen del repo: práctica del Prep Course de Henry.
 
 ## Outputs
+- [2026-12-02 · Registro: Jardín Sano, tanda de 6 anuncios](../OUTPUTS/2026-12-02-registro-jardin-sano-tanda-de-6.md) — los 6 MP4 terminados, qué se verificó y el costo
 - [Musicograma — por qué el volumen no se convirtió en plata](../OUTPUTS/2026-12-02-analisis-musicograma-volumen-sin-ventas.md) — 320 visitas, 12 checkouts, 7 ventas: el 58 % de cierre descarta precio, checkout y "tráfico malo"; el único ratio roto es landing → checkout (3,75 contra 10) y el AOV es igual al front · la escalera de OTOs propuesta y el orden de trabajo · ver [[musicograma-interactivo]]
 - [Musicograma — 4 variables del estático ganador](../OUTPUTS/2026-12-02-estaticos-musicograma-4-variables.md) — mismo esqueleto medido (caja mono + pastilla amarilla), dos sobre la foto ganadora y dos sobre fotos nuevas · ver [[imagenes-y-mockups]]
 - [Oficina Lucrativa — análisis de la oferta](../OUTPUTS/2026-12-02-analisis-oficina-lucrativa.md) — la app de presupuestos por audio para mecánicos: 300 ads, 31 días, R$ 47, el embudo paso por paso, los cuatro clones hispanos y qué haría yo · ver [[oficina-lucrativa]]

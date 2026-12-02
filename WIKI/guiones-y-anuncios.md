@@ -1113,3 +1113,39 @@ quedó afuera, así que los seis buenos son 1 a 6 aunque adentro se llamen v2 a 
 **Qué se borra y qué no al limpiar:** los `build/` se regeneran gratis (eran 180 MB por anuncio, 1 GB en
 total) → se borran, menos `build/palabras.json` (la caché de Whisper). Las `clips/` y las `img/`
 **costaron plata** → no se tocan nunca. Y fuera los `.DS_Store`.
+
+### 🔴 2026-12-02 (noche, 6) · Correcciones de Santiago sobre los videos: ritmo y susurros
+
+> «Metele a todos velocidad, porque se ve todo muy lento, muy IA… fíjate que el video 3 tiene muchos
+> silencios, recortáselos… después de que dice agua con jabón neutro es como que susurra y está todo
+> en silencio. Ese susurro sacalo. En todos los videos que veas ese susurro, sacalo.»
+
+**Cuatro reglas nuevas, todas en `lib/montar.py`:**
+
+1. **`SP = 1.15`, y se aplica a TODO**, también a los bloques hechos con código (la demo de la app, el
+   módulo, la placa). A 1.0 «se ve lento, muy IA». Los mudos se aceleran con `setpts=PTS/SP` y su
+   `anullsrc` se genera ya con la duración final, si no el `-shortest` corta de más.
+2. **`GAP = 0.22` y `KEEP = 0.08`** (venían de 0.60 y 0.20). Y lo más importante: **antes no había
+   ningún recorte ADENTRO de la toma**, solo de los bordes. `GAP` estaba definido y no se usaba.
+3. **El arranque de cada toma va en el valle de energía de los 350 ms previos a la primera palabra del
+   guion** (`inicio_limpio`), no en `palabra - 0.12`. Con el offset fijo quedaba la cola de lo que el
+   modelo agregó antes: en el video 1 se oía media sílaba del «mira» y se cortaba.
+4. **El susurro no se saca con un umbral de energía: suena al mismo volumen que la voz.** Y Whisper
+   **estira el FIN de la palabra anterior hasta el inicio de la siguiente**, así que el susurro queda
+   *adentro* de una palabra y no deja ningún hueco que detectar (a la palabra «y» le daba 2,28 s).
+   Se corta por **duración imposible**: `esperado = min(1.05, max(0.30, 0.14 + 0.085 * letras))`, y lo
+   que pase de `esperado + GAP + 2·KEEP` se tira. El piso de 0,30 s es obligatorio: con 0,18 s se comía
+   los «y», «si», «le» en los empalmes.
+
+**Y una causa de fondo que valía por todas:** el alineador comparaba palabras exactas, así que cuando
+Whisper escribe mal un nombre («Naty» por «Nati», «Romy» por «Romi», «provee» por «probé») esa palabra
+no matcheaba, su tiempo se interpolaba mal y **el recorte se la comía**: el video 6 perdió el «Nati»
+del gancho. Ahora, en cada bloque `replace` de difflib se emparejan posicionalmente las que tengan
+`ratio > 0.6` y se les da el tiempo real.
+
+**Resultado:** los seis pasaron de 43-51 s a **33-40 s**, 0 subtítulos pisados, 0 cuadros negros,
+−14,6 a −15,3 LUFS, y 93-99 % de coincidencia con el guion (lo que falta es cómo escribe Whisper).
+
+**Un defecto real que apareció en el control:** el cierre del v3 lo decía dos veces y cambiado
+(«Yo echándose leche como bebé. Leche como una tonta.»). Eso no se corta, se regenera: línea
+reescrita más simple y un poco más larga, salió limpia a la primera (US$ 0,60).

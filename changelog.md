@@ -14,6 +14,13 @@
   acceso sin vencimiento, garantía de 7 días). El **Guion 2 es el clon hablado del estático ganador**: el
   hook son sus tres renglones literales y en pantalla va la misma caja y la misma pastilla (pedido suyo).
   → `OUTPUTS/2026-12-02-musicograma-tanda-2-alineada-a-la-landing.md`.
+- **Los 3 videos PRODUCIDOS y verificados** (`~/Desktop/muzykogram/anuncios/2-12 - 1/2/3.mp4`,
+  **46,4 / 42,2 / 46,1 s**, 7-8 planos de 5,8-6,0 s): formato avatar del ad 3636861283137228, avatar
+  *MUSICOGRAMA seno aula* con «voz roma», engine `avatar_iii` (6 de 3.000 créditos). B-roll, animaciones
+  y cama musical **reusados del taller del 1/12**, sin regenerar nada.
+- **Control del tapado, medido en vez de estimado:** la caja quemada en polaco de ellos vive en
+  **y 240-443, x 38-1041**; los stickers `s1` de la tanda cubren **y 158-458, x 30-1053** y van con
+  `t0=0, t1=-1`, así que la tapan el video entero. **OCR de los 3 renders: cero texto ajeno.**
 - **Wiki:** `musicograma-interactivo.md` (la tabla por conjunto + la landing en una línea),
   `lectura-de-resultados.md` (la correlación CTR→ventas inversa, el ad de descuento y la cuenta de
   (1−p)^n para juzgar un conjunto sin ventas), `guiones-y-anuncios.md` (el ad se escribe contra la

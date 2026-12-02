@@ -141,6 +141,27 @@ CPC 0,31 USD. **Las 4 compras que Meta atribuye salieron todas del mismo conjunt
   cerebro (el copy del estático que vendió, en voz) · los 25 videos y cero preparación. Textos en
   `OUTPUTS/2026-12-02-musicograma-tanda-2-alineada-a-la-landing.md`.
 
+## Tanda 2 (AR, 2/12/2026) — terminada
+
+Tres videos en **su formato de avatar**, los tres escritos contra la **primera sección de la landing** y
+cerrando con sus piezas de cierre (acceso al instante, 8 bonos, acceso sin vencimiento, garantía de 7 días).
+`~/Desktop/muzykogram/anuncios/2-12 - 1/2/3.mp4` · **46,4 / 42,2 / 46,1 s** · 7-8 planos de 5,8-6,0 s.
+
+| # | Gancho | Sticker de apertura |
+|---|---|---|
+| 1 | *"El recreo terminó hace cinco minutos y vos todavía estás juntando a la sala"* | blanco · "Terminó el recreo / **Y NADIE SE ENTERÓ** 😳" |
+| 2 | las **tres líneas literales del estático que vendió**, dichas en voz | la **misma caja del estático, calcada**: mono en MAYÚSCULA, 3 renglones, a la izquierda |
+| 3 | *"Veinticinco videos, y no tenés que preparar ni uno"* | blanco · "25 videos listos / **CERO PREPARACIÓN** ✅" |
+
+- 🎙️ Avatar **MUSICOGRAMA seno aula** con **«voz roma»**, engine `avatar_iii` (el barato): 6 créditos los tres.
+- ♻️ **B-roll, animaciones y cama musical reusados del taller del 1/12**: no se regeneró ni un asset.
+- 📐 **El tapado, medido y no estimado:** su caja quemada en polaco vive en **y 240-443, x 38-1041** (igual
+  en los 6 planos de aula, porque los planos van `kenburns: false`). Los stickers `s1` cubren
+  **y 158-458, x 30-1053** y van `t0=0, t1=-1`, o sea el video entero. **OCR de los 3 renders: cero texto ajeno.**
+- 💸 Pendiente de decisión de Santiago: si el *"desde $17.990"* se queda en los stickers de cierre.
+
+Textos en `OUTPUTS/2026-12-02-musicograma-tanda-2-alineada-a-la-landing.md`.
+
 ## La landing, en una línea (leída el 2/12/2026)
 
 `musicograma-interactivo.impultienda.ar` · H1 **"Dos minutos de música y todo el grupo vuelve a mirar para

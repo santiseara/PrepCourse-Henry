@@ -4,7 +4,8 @@
 > **La oferta no es nuestra (app con suscripción), pero el formato de video es de los mejores que vimos**:
 > hook de interrupción familiar + demo del mecanismo + antes/después en el mismo encuadre + módulo fijo
 > de cierre. Radiografiada el 2026-12-02 sobre 77 anuncios activos en AR y 24 videos en HD.
-> (fuente: OUTPUTS/2026-12-02-analisis-plantapp-lucia-fernandez.md)
+> **La versión nuestra del ángulo está en [[plantacura]].**
+> (fuente: OUTPUTS/2026-12-02-analisis-plantapp-lucia-fernandez.md, RAW/2026-12-02-analisis-anuncios-plantapp-y-propuesta-plantacura.md)
 
 ## Ideas clave
 
@@ -71,6 +72,76 @@
 - **Plantas en LATAM es un nicho que nunca tocamos.** Mujeres 35-65 con intención de cuidado, misma temperatura
   que [[cocina-resuelta]].
 
+## Lo que sumó el segundo análisis (9 creativos, otra medición)
+
+Segundo pase sobre la misma página, con 9 creativos medidos a 1 cuadro por segundo (432 cuadros),
+transcripción con faster-whisper large-v3 y medición de audio con `ebur128` para separar voz de música.
+Lo que agrega o corrige respecto del primero:
+
+- ⭐ **El test limpio que no había visto: dos creativos con el GUION PALABRA POR PALABRA IDÉNTICO**, misma
+  duración, mismos rótulos y mismo bloque final — **uno hecho con IA y el otro filmado con gente real**
+  (abuela y nieta reales en un patio real, con buganvilla en vez de limonero). **Están testeando el método de
+  producción con la variable del guion congelada:** si uno gana, saben que ganó la producción, no el mensaje.
+  Es la lectura más valiosa de toda la oferta y la confirmé en mi propio lote (`835396abf46e` real contra
+  `d514fa6da977` con IA).
+- ⭐ **La cola sin voz mide exactamente 20 segundos en seis de los nueve.** 48,0 → última voz 27,6 · 47,1 → 26,9 ·
+  53,5 → 33,4 · 52,3 → sin voz · 45,0 → 24,9 · 55,3 → ~35. Los otros dos (el del vecino Fernández y el del
+  papá con la sierra) **no llevan el módulo mudo** y terminan con 5 s de cola.
+  → `MÓDULO A: la escena (25-33 s, cambia)` + `MÓDULO B: demo mudo (~16 s, idéntico)` + `MÓDULO C: cierre
+  animado (~4 s, idéntico)`.
+- **El módulo B es siempre la misma secuencia de cinco escaneos en el mismo orden:** Tronco de Brasil →
+  Planta ZZ → Lirio de la paz → Lengua de suegra → Orquídea. Recortado distinto en cada creativo (los cuadros
+  no alinean), pero es el mismo material.
+- 🩹 **La grieta, y está admitida por ellos.** La app es freemium con paywall temprano. La segunda opinión más
+  votada de toda la ficha de Google Play (37 "útil"): *«te dice que tienes 3 días de prueba, pero apenas sacas
+  3 fotos y ya te manda a pagar la suscripción»* (23 nov 2026), y **la respuesta oficial del desarrollador el
+  mismo día admite el problema**. En una línea: **te prometen una guía gratis y te cobran suscripción después
+  de tres fotos.** Es la palanca entera de [[plantacura]].
+- **Ficha de Google Play:** `com.scaleup.plantid`, **4,2★ · 552 mil opiniones · 10 M+ descargas**. (El 4,7★ con
+  56.000 reseñas del primer análisis es el **App Store de EE. UU.**: son dos tiendas, los dos números son
+  correctos.) Precio: en la ficha de App Store de México figuran suscripciones anuales de **499 y 599 MXN**
+  (≈25-30 USD/año) además de semanales y *lifetime* — ⚠️ dato flojo, sin confirmar para Argentina. Lo que sí
+  está verificado es que **hay paywall y es por suscripción**.
+- **Hay DOS maquetas de interfaz, no una:** la tarjeta blanca/verde del grueso del lote y una **ficha azul con
+  la palabra `CURA` escrita en vertical**, que aparece en los creativos de maleza y crotón.
+- **El recurso visual más barato y más fuerte: blanco y negro + sello rojo** sobre lo que la gente hace mal
+  (`Incorrecto`, `¡NO!`, `¡MAL!`, `¡ALTO!`). Se entiende sin audio.
+- ⭐ **La cajita blanca que explica POR QUÉ funciona el remedio** (*«El agua de cáscara de plátano enriquece el
+  suelo y nutre las raíces de la Monstera»*). Aparece en un solo creativo y es **lo que más valor percibido
+  construye por segundo**: convierte un truco en un mecanismo.
+- **Nueve de nueve son faceless.** Cero avatares hablando a cámara, **cero testimonios**, **cero números de
+  resultado** (aunque la ficha de la app los tenga) y **cero precio y cero descuento**: jamás se menciona plata.
+- **Los rótulos de plazo cambian según el caso** — `¡UN MES DESPUÉS!`, `4 SEMANAS DESPUÉS`,
+  `3 MESES DE RECUPERACIÓN`, `Proceso de tratamiento de 3 semanas`. **No prometen que es instantáneo:
+  prometen un plazo creíble**, y eso es más fuerte que decir "en 7 días".
+- **Las tres objeciones que derriban, siempre en ese orden:** "no tengo mano" (lo derriba el personaje: la que
+  no sabe nada es la protagonista) · "es complicado" ("solo tomas una foto", "así de fácil", "te enseño
+  rapidito") · "no va a funcionar" (**no lo argumentan, lo muestran**: rótulo + destello + planta sana).
+- **La cadena de tres eslabones, dicha casi textual en tres creativos:** *qué planta es → qué le pasa → qué
+  hacer*. Esa cadena es la estructura de la landing; no hay que inventarla.
+- **Los dolores que NO tocan, y que son nuestros:** la plata ya gastada en plantas muertas · la vergüenza del
+  regalo muerto (la ficha de la app lo nombra textual y los anuncios no) · el tiempo googleando · el miedo a
+  mover, trasplantar o podar la planta.
+- **Un remedio que no estaba en mi lote:** Planta ZZ con **infestación de gusanos → solución de aceite de neem
+  y agua**. Y el césped con **cal en polvo**.
+
+### Cómo se reconcilian las dos mediciones (los tres números son correctos)
+La Biblioteca sirve el mismo material en tres capas y según cuál mires te da un número distinto:
+**~77 anuncios en AR** (lo que cuenta Meta, incluidas las copias) = **~46 tarjetas visibles** (lo que ves al
+scrollear, porque cada tarjeta agrupa las copias con el cartel «5 anuncios usan este contenido y texto») =
+**35 videos distintos** (lo que queda al hashear el archivo). Y encima cada anuncio sube 4 relaciones de
+aspecto del mismo video. **Al informar el arsenal hay que decir cuál de los tres se está contando.**
+
+### Una corrección al segundo análisis
+Dice que el destino es «directo a Google Play / App Store, no hay landing». **Catorce de los 77 anuncios de AR
+—todo el grupo del 20/11— apuntan a `plantapp.app/w2a/get-started-v3`**, un bridge web-to-app propio. No es
+una landing de venta (en escritorio redirige derecho a la App Store), pero existe y es suyo. El resto sí va
+directo a las tiendas.
+
+### Un detalle de nomenclatura
+El segundo análisis cita `[[reglas-de-landings]]`, que en esta wiki **no existe**: las reglas fijas de página
+de ventas están en [[pagina-de-ventas]] y las de armado de quiz en [[quizzes-reglas-de-armado]].
+
 ## Preguntas abiertas
 - ¿Arrancamos el Manual de curas caseras como oferta propia, o solo robamos el esqueleto de 7 bloques para
   las ofertas que ya están en la fila?
@@ -79,10 +150,11 @@
 - ¿El montaje fijo de cierre conviene en nuestras ofertas, o nos come los 15 s más caros del video?
 
 ## Relacionado
-[[caza-de-ofertas]] · [[guiones-y-anuncios]] · [[estilo-de-video-ia]] · [[hooks]] · [[cocina-resuelta]] ·
+[[plantacura]] · [[caza-de-ofertas]] · [[guiones-y-anuncios]] · [[estilo-de-video-ia]] · [[hooks]] · [[cocina-resuelta]] ·
 [[ingles-mapas-mentales]] · [[angulos-publicitarios]] · [[renovacion-de-creativos]]
 
 ## Fuentes
 - OUTPUTS/2026-12-02-analisis-plantapp-lucia-fernandez.md
 - Biblioteca de Anuncios de Meta, `view_all_page_id=1519865391202762` (AR y ALL), 2026-12-02
 - 24 creativos en HD + transcripciones en `~/Desktop/plantapp/`
+- RAW/2026-12-02-analisis-anuncios-plantapp-y-propuesta-plantacura.md (segundo pase, 9 creativos)

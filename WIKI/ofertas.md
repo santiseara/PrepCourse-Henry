@@ -36,6 +36,15 @@
 | Pack de la Calma | Arteterapia (abandonada) | — | — |
 | **Fitia** | App de pérdida de peso pensada como marca a largo plazo. Además, el nombre ya lo usa una app mexicana conocida | — | Marca propia |
 
+## 🛠 En armado
+| Oferta | Qué es | Precio | Mercado |
+|---|---|---|---|
+| **[[plantacura]]** | Diagnóstico y curas caseras para plantas (15 fichas, 5 enfermedades, remedios de cocina). Clon del formato de [[plantapp]] con **pago único** contra su suscripción | US$19,99 (sugerido, sin confirmar) | 🌎 LatAm, castellano neutro |
+
+⚠️ **PlantaCura está frenada en una decisión, no en trabajo:** falta elegir cómo se entrega (acceso web con
+cara de app / guía digital / app real) antes de diseñar la página. Ver la Parte 11 en
+`RAW/2026-12-02-analisis-anuncios-plantapp-y-propuesta-plantacura.md`.
+
 ## Lectura del catálogo
 - **Las craft "hidden" tienen la misma estructura que Scented Stones** ($27, ancla $97, persona, inglés), pero solo una funcionó. Lo que diferencia a Scented Stones parece ser el **ángulo de ingreso extra con margen visible** y un producto que se **vende físicamente a terceros** (bodas, regalos). Ver [[scented-stones]].
 - **💡 Explicación según [[segmentos-de-mercado]]:** Scented Stones se vende como "ganá plata con un oficio", el segmento prioritario. Las craft que no funcionaron se parecen más a "hobby", que no tiene urgencia de compra.
@@ -46,8 +55,9 @@
 - ⚠️ **Pilates Hormonal ya no es historial.** El contexto maestro la marcaba como "vieja", pero el 12 y 13 de octubre se le armó el quiz (`OUTPUTS/2026-10-12-quiz-pilates-hormonal.html`), el VSL (`OUTPUTS/2026-10-12-vsl-pilates-hormonal-guion.md`) y las descripciones para ads (`OUTPUTS/2026-10-13-descripciones-pilates-hormonal.md`). Avatar: Maestra Caro, pilates asiático, mujeres 45+, $14.990 de $49.990, checkout en ImpulTienda. Falta: guiones de video y datos de performance.
 
 ## Relacionado
-[[scented-stones]] · [[perfil-y-negocio]] · [[landings-funnels-y-upsells]]
+[[scented-stones]] · [[plantacura]] · [[plantapp]] · [[perfil-y-negocio]] · [[landings-funnels-y-upsells]]
 
 ## Fuentes
 - RAW/2026-10-10-contexto-maestro-santiago.md (sección 4)
 - RAW/2026-10-10-guiones-ganadores-scented-stones.md (notas de Santiago)
+- RAW/2026-12-02-analisis-anuncios-plantapp-y-propuesta-plantacura.md

@@ -348,6 +348,37 @@ https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=A
 - **Fanpage con 400+ repartidos en 50 landings de 10** = no se copia la oferta, se copia **el molde y el método de testeo** (mismo template, un subdominio por nicho, 5-10 creativos por apuesta, y escalan la que prende).
 - Y ojo: una landing puede tener **más** anuncios que su fanpage, porque hay varios fronts apuntando al mismo lugar (BagCraft: 83 en la página, 102 en la landing). Ese es el escondite de [[funnel-hacking]] y es señal buena.
 
+## ⛔ 2026-12-01 (V) · Las ofertas tienen que resolver dolores de los 3 big niches
+
+Santiago, al ver las diez de la caza de Europa: *"no me gustaron estas, no resuelven buenos dolores, tenemos que encontrar ofertas que resuelvan problemas de los 3 Big niches"*.
+
+- **El filtro que faltaba, y va antes que todos los demás:** la oferta tiene que atacar un dolor de **salud, dinero o relaciones** con urgencia de compra ([[segmentos-de-mercado]]). Una biblioteca de patrones de bolsos, un kit de contabilidad, invitaciones animadas o recetas de pastelería pasan el volumen, el precio y la landing, y aun así **no se entregan**: son hobby o herramienta de trabajo, no dolor.
+- "Gana dinero con un oficio" **sí** es el nicho dinero. "Hacé bolsos lindos" no lo es. La diferencia es si el avatar compra para dejar de sufrir algo o para pasar el rato.
+- Se aplica **en la elección de la keyword**, no al final: si el barrido arranca por `commercial license included` o `download immediato`, lo que vuelve es artesanía por construcción. Para los big niches hay que arrancar por el dolor o por la forma del embudo.
+
+### La caza del mismo día en los 3 big niches: 133 búsquedas, 2 verificadas
+
+Detalle en `OUTPUTS/2026-12-01-caza-big-niches-salud-dinero-relaciones.md`. **El hallazgo estructural, que vale más que la lista:** en artesanía y oficio, el que tiene 200 anuncios vende un PDF de pago único; en salud, dinero y relaciones el volumen se parte en cuatro baldes y **los cuatro rompen un filtro de Santiago**:
+
+| Balde | Medido en esta caza |
+|---|---|
+| **Producto físico** (el más grande, y disfrazado de info) | Held & Honest **1.467 ads** (journal de US$49,95 + envío), Companion Archive 926, Sajada 399, Elvasma 311 |
+| **App o suscripción** | blossomup **1.952** (quiz → app), newmindstart **648** (trial de US$1 → membresía), BetterMe wall pilates 229, Lasta |
+| **Marca personal** | Elastaboy **1,1 M de seguidores**, Fierce Marriage 758 mil, Chelsea Mae 235 ads, Helena Marlowe 144, High Level Husband 19 mil |
+| **High ticket por webinar** | Marriage Reset, Eric Deeran, James Smith: la landing es "training" y no hay precio |
+
+**El PDF de pago único de 9 a 27 dólares, en estos nichos, es una rendija y no una avenida.** Por eso no se rellena la lista: se entrega lo que hay y **qué filtro rompe cada una**, para que él decida.
+
+**Las dos que pasaron:** *Heroic Husband* (theheroichusband.com, **ebook de US$8,99 de US$47**, descarga inmediata, garantía total, 2.102 seguidores, faceless, 93 días — le faltan 4 anuncios para los 50) y *Presence College* (237 ads, 6.079 seguidores, **US$67 de US$395**, garantía 15 días, consejería cristiana **en español**, pero es catálogo de cursos y tiene 22 días).
+
+**Las que rompen un solo filtro y son las que valen para modelar:** *Mobility Basics* de reboryn.com (279 ads, 174 días, **US$326 → US$19 de por vida**, VSL, dolor crónico y rigidez — rompe por la fanpage de 1,1 M), *Held & Honest* (1.467 ads, **cuatro fanpages tapándose sobre el mismo dominio**, hooks clonables: *"18 Years of Therapy. Still Numb."*, villano = la terapia de palabra — rompe por físico) y *Newmindstart* (648 ads y **cuatro ofertas que pasan los 50 por separado**: Neuro Games Kids 116, Speech Therapy Kids 67, Orgasmic Pelvis 61, Kegel Yoga men 59 — rompe por membresía).
+
+### Keywords: lo que pesca y lo que no en los big niches
+
+- **Pescan:** `save my marriage`, `wants a divorce`, `get your ex back`, `christian marriage`, `posture`, `hip flexor`, `intimacy`, `narcissist`. Y `wall pilates` / `chair yoga` sirven como **ruido útil**: devuelven la flota de apps, que muestra qué promesa compra el avatar aunque no se pueda copiar el modelo.
+- **Muertas:** `chronic pain`, `knee pain`, `neuropathy`, `plantar fasciitis`, `frozen shoulder`, `tinnitus`, `blood pressure naturally`, `insulin resistance`, `thyroid`, `gut health` (nutra y ortopedia) · `pay off debt`, `credit score`, `no degree` (bancos y tarjetas) · `Rückenschmerzen`, `Beckenboden`, `mal de dos`, `dolore cervicale`, `pavimento pelvico` (almohadas, fajas y clínicas de barrio) · `only $17`, `just $19`, `for only $27`, `$9 today` (ecommerce puro: gomerías y remeras — **el eje del precio en el texto, que es el mejor de Brasil, NO funciona en inglés**) · `instant download ebook` (1 resultado: nadie lo escribe así).
+- **El próximo paso que quedó sin probar:** el embudo que funciona en estos nichos es **advertorial → ebook de un dígito**. Para encontrar más hay que entrar por el **texto del advertorial**, no por el dolor ni por el precio: frases de historia en primera persona de 4-5 palabras (`I was 47 when`, `my therapist told me`, `the night she said`, `nobody tells you this`). Es lo que la Biblioteca indexa del cuerpo del anuncio.
+
 ## Relacionado
 [[funnel-hacking]] · [[seleccion-y-modelado-de-oferta]] · [[validacion-de-oferta]] · [[investigacion-de-mercado]] · [[claude-con-meta-ads]] · [[internacionalizacion]] · [[modelo-low-ticket]] · [[angulos-publicitarios]] · [[como-trabajar-con-santiago]]
 

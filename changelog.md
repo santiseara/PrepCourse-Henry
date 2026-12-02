@@ -1,3 +1,14 @@
+## 2026-12-01 (X) · Corrección: las ofertas tienen que resolver dolores de los 3 big niches
+
+- *"No me gustaron estas, no resuelven buenos dolores, tenemos que encontrar ofertas que resuelvan problemas de los 3 Big niches."* Las diez de la caza de Europa pasaban volumen, precio y landing pero eran hobby o herramienta de trabajo.
+- **Filtro nuevo, y va antes que todos los demás:** la oferta tiene que atacar un dolor de salud, dinero o relaciones con urgencia de compra. Se aplica al elegir la keyword, no al final: si el barrido arranca por `commercial license included`, lo que vuelve es artesanía por construcción.
+- **Caza nueva el mismo día: 133 búsquedas en 7 mercados (US, GB, AU, ZA, FR, DE, IT) y solo 2 verificadas.** No se rellenó la lista.
+- **Hallazgo estructural:** en los big niches el volumen se parte en cuatro baldes y los cuatro rompen un filtro — físico (Held & Honest 1.467 ads con journal de US$49,95 + envío; Companion Archive 926; Sajada 399), app o suscripción (blossomup 1.952; newmindstart 648 con trial de US$1 a membresía; BetterMe 229), marca personal (Elastaboy 1,1 M de seguidores; Fierce Marriage 758 mil) y high ticket por webinar (Marriage Reset, Eric Deeran). El PDF de pago único de 9 a 27 dólares acá es una rendija, no una avenida.
+- **Las dos que pasan:** Heroic Husband (ebook de US$8,99 de US$47, descarga inmediata, faceless, 2.102 seguidores, 93 días — le faltan 4 anuncios para los 50) y Presence College (237 ads, US$67 de US$395, consejería cristiana en español, 6.079 seguidores — catálogo de cursos y 22 días).
+- **Los moldes que valen aunque rompan un filtro:** Mobility Basics / reboryn.com (279 ads, 174 días, US$326 → US$19 de por vida, VSL, dolor crónico), Held & Honest (cuatro fanpages tapándose sobre el mismo dominio y hooks clonables) y Newmindstart (cuatro ofertas que pasan los 50 solas: Neuro Games Kids 116, Speech Therapy Kids 67, Orgasmic Pelvis 61, Kegel Yoga men 59).
+- **Keywords:** el eje del precio en el texto, que es el mejor de Brasil, NO funciona en inglés (`only $17`, `just $19` devuelven gomerías y remeras). El próximo paso es entrar por el texto del advertorial en primera persona.
+- Nuevo: `OUTPUTS/2026-12-01-caza-big-niches-salud-dinero-relaciones.md`. Actualizados: `WIKI/caza-de-ofertas.md` (registro 01/12 V), `WIKI/index.md`.
+
 ## 2026-12-01 (IX) · Corrección de Santiago: el arsenal se cuenta por landing, no por fanpage
 
 - *"Me estás mandando las páginas completas… una página puede tener varias ofertas dentro. Si tiene muchas ofertas, yo no sé cuál es la que le está funcionando."* Pidió buscar **por el link del sitio web al que redirigen los anuncios**, y mandar la página entera solo cuando vende una sola oferta.

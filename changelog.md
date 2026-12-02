@@ -1,3 +1,14 @@
+## 2026-12-02 (XIII) · El eje del texto del libro: dos ofertas nuevas que pasan la vara dura
+
+- Cambié la puerta de entrada: en vez de palabras de nicho (quemadas), busqué por el **texto del advertorial en primera persona** y por el **texto con el que se vende el libro**, frase exacta y `country=ALL`. ~120 búsquedas.
+- **Pasan dos nuevas.** Divinely Feminine: 300 anuncios al dominio, **211 a una sola landing**, 188 días, **US$18,95** pago único leído del objeto de Shopify (una sola variante), libro de 80 páginas, "read it tonight on your phone", 6 páginas empujando el mismo dominio y una satélite de **3 seguidores** vendiendo el mismo libro. Comeback Code (Senteria): 55 anuncios, **1 landing**, 141 días, **US$47**, VSL disfrazada de video de YouTube con persona inventada, página de Facebook sin presencia pública.
+- Heroic Husband recontado: sigue en 46, no subió.
+- **Caídas con número de ballena:** selavra.com 155 ads a una landing (es una pulsera: "va en tu muñeca izquierda"), aurencex.com 291 ads a una landing (sensor TPMS), yourflirtmethod.com 510 ads pero 22 landings de opt-in (lead gen).
+- Trampa nueva registrada: los **sitios de arbitraje de contenido** (plumbertip.com, jeansvibe.com) tienen titular de infoproducto y no venden nada.
+- Hallazgo estructural: **fenix-books.com**, fábrica europea de guías visuales de examen en 10+ idiomas, en fase de testeo. Mapa de nichos, no oferta.
+- La Biblioteca volvió a throttlear a las ~120 búsquedas. Quedan contados y sin raspar los 6 pools del eje del libro (450 / 420 / 370 / 320 / 210 / 130).
+- Creado `OUTPUTS/2026-12-02-caza-eje-del-libro-dos-ofertas-nuevas.md`; registro VIII en `WIKI/caza-de-ofertas.md`; línea en `WIKI/index.md`.
+
 ## 2026-12-01 (XII) · Si rompe un filtro NO se entrega: aclararlo no alcanza
 
 - *"Horrible todo… me diste todas páginas que son ultra famosas. En las páginas hay 1500 ofertas en cada página. Ninguno ofrece un producto digital."* Entregué cinco ofertas con el filtro roto escrito al lado (Elastaboy 1,1 M de seguidores, Fierce Marriage 758 mil, High Level Husband 19 mil, Held & Honest físico y multi-oferta, Newmindstart membresía). **Marcar el incumplimiento no habilita la entrega.**

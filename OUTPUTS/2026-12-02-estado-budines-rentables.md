@@ -22,7 +22,9 @@ junto con las descripciones y titulares.
   (video y audio con el mismo factor, así los labios siguen en hora). No costó un crédito más.
 - Los de voz en off: voz a **188 ppm** (era 168) y cortes de **2,1 s** (eran 2,6), o sea 20-21
   planos por video en vez de 17. Quedaron por debajo de la ventana de 47-51 s que corren ellos.
-- Las versiones lentas quedaron en la papelera de Drive por si hay que compararlas.
+- **Titular de los de avatar bajado a `hook_y=900`** (era 620): a media altura le tapaba la boca
+  y el mentón ([[como-trabajar-con-santiago]], regla del 2/12 quinquies).
+- Las versiones viejas quedaron en la papelera de Drive por si hay que compararlas.
 
 Los masters sin comprimir quedan en `~/Desktop/budines-rentables/anuncios/work/V1..V6.mp4`
 (35-54 MB). Al Drive van recomprimidos a 6,8 MB porque el conector corta a ~7,5 MB de archivo.

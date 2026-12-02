@@ -332,6 +332,12 @@ Ampliando el pool de b-roll de [[budines-rentables]].
 - ✅ **Los ids salen de `OUTPUTS/scripts-vsl/tiktok_cdp.py`** (Chrome headless + DevTools sobre `tiktok.com/tag/<tag>`). Cinco tags dieron **596 ids de 364 perfiles distintos** en un par de minutos.
 - Queda `OUTPUTS/scripts-vsl/tikwm_buscar.py` escrito por si Cloudflare afloja, pero hoy no sirve.
 
+### 🙈 2026-12-02 (quinquies) · El titular no se le pone sobre la cara a un avatar
+Santiago: **"bajale un poco el headline que le tapa la cara al avatar"**. A `hook_y=620` el bloque de dos renglones (2 × 112 px) caía justo sobre la boca y el mentón.
+- 📏 **Regla: en un ad con cara a cámara el titular va DEBAJO del mentón, no a media altura.** Medido acá: el mentón está cerca de `y=880` de 1920, así que el titular arranca en **900**. En los de b-roll puro `620` sigue bien, porque no hay cara que tapar.
+- 📐 **Cómo se chequea sin adivinar:** se saca un cuadro mientras el titular está en pantalla y se le dibujan líneas en las alturas candidatas. Hay que mirar **el encuadre más cerrado de los que se ven mientras dura el titular**, no el primero: en el abierto nunca molesta.
+- ⚠️ **El piso:** el chip está en `y=1150`. Con el titular en 900 el bloque termina en 1124, a 26 px, y además no coinciden en el tiempo (el titular se apaga a los ~10 s y el primer chip entra a los 15).
+
 ### ⚡ 2026-12-02 (quater) · Un ad de avatar NO es un plano fijo, y se puede acelerar
 Santiago vio los dos de avatar de [[budines-rentables]] y dijo **"se ven muy aburridos"**, y después pidió velocidad **también en los de voz en off**. Tenía razón: eran 50 s de un plano único mientras los de b-roll tenían 18 cortes.
 - 📏 **Regla: un ad de avatar se monta con línea de tiempo, nunca como plano continuo.** El ganador tampoco lo hace: medido sobre su creativo `1748571343118116`, cambia de encuadre varias veces y mete dos tramos de b-roll en el último tercio.

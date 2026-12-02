@@ -1022,3 +1022,24 @@ lip sync y el negativo (`no subtitles, no text, no second voice, no voice-over`)
    falló por `content_policy_violation` en un intento y pasó en otro, con minutos de diferencia. Las tareas
    rechazadas se reembolsan (`billing_status: refunded`, cost 0), así que **reintentar una vez antes de tocar
    el prompt** es gratis.
+
+### 🔴 2026-12-02 (noche, 3) · El agujero que hace pagar dos veces: el ID de tarea
+
+Generando el v5 y el v7 de [[jardin-sano]], **los dos procesos murieron con `socket.timeout` mientras
+esperaban la última toma**. Las tareas ya estaban mandadas y pagadas del lado de ApiMart, pero:
+
+- `comun.video()` pide el `task_id`, lo guarda en `costos.jsonl` **recién cuando termina bien**, y
+  `comun.esperar()` **no atrapa los cortes de red**: cualquier timeout del polling mata el proceso.
+- ApiMart **no tiene endpoint para listar tareas** (`/tasks`, `/tasks?limit=10` y `/videos/generations`
+  devuelven 404), así que sin el ID la toma pagada es irrecuperable.
+- Resultado: US$ 1,20 tirados y dos tomas regeneradas.
+
+**Arreglado en `~/Desktop/jardin-sano/anuncios/lib/veo3.py`:**
+1. `_video()` escribe el `task_id` en `tareas.jsonl` **apenas lo recibe, antes de esperar**.
+2. `_esperar_firme()` aguanta hasta 40 cortes de red seguidos reintentando cada 10 s; solo un `failed`
+   del servidor o el vencimiento del plazo cortan la espera.
+3. `python3 lib/veo3.py <proy> rescatar <archivo.mp4> <task_id>` baja una toma ya pagada **sin volver a
+   generarla**, leyendo el ID de `tareas.jsonl`.
+
+Esto es la regla 7 del manual («nunca regenerar porque falló la descarga») llevada un paso más atrás:
+**nunca regenerar porque falló la ESPERA**. Y para eso el ID tiene que estar en disco desde el segundo cero.

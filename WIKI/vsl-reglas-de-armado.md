@@ -858,3 +858,85 @@ Santiago tuvo que pedírmelo dos veces el mismo día. El parche de muteo **muere
 que el `javascript_tool` que mutea (`video/audio` + `HTMLMediaElement.play` + `createGain`) va
 **inmediatamente después de cada `navigate`**, antes de cualquier captura o clic, y deja un
 `setInterval` de 200 ms para lo que aparezca después.
+
+## 13. 🆕 2026-12-03 · Clonar un VSL entero de un competidor (Protocolo de la Reconquista)
+Primer clon completo de un VSL de 12 minutos: [[protocolo-de-la-reconquista]]. Lo que quedó aprendido.
+
+### 13a. Bajar el VSL cuando el player es VTurb / converteai
+El embed carga un `player.js` que trae el HLS adentro:
+`https://cdn.converteai.net/<cuenta>/<video>/main.m3u8`. Ese master lista las calidades;
+`video_0.m3u8` es la mejor (acá 404x720, 29,97 fps). Se baja con `-c copy` mandando
+`-user_agent` y `Referer:` del sitio. **La duración sale sin bajar nada**: sumando los `#EXTINF`
+del m3u8 (acá 739,2 s = 12:19), y con eso ya se sabe si hay que recortar guion o no.
+
+### 13b. El mapa de edición sale de los CORTES, no de "qué tan distinto es del avatar"
+Probé medir la distancia de cada cuadro contra una huella del avatar: **no separa** (la avatar
+se mueve y hay zoom, y el VSL es 50 % b-roll, así que la mediana ya es b-roll). Lo que sí funciona:
+1. `select='gt(scene,0.25)',showinfo` → lista de cortes (acá 271, con falsos por movimiento);
+2. fusionar los que estén a menos de 1,2 s → **185 tramos**;
+3. un cuadro del medio de cada tramo en una hoja de contactos con el índice y el minuto.
+Con esa hoja se lee el montaje entero: qué es b-roll, qué es placa, dónde está el precio y el cierre.
+⚠️ **Clasificar a ojo desde una hoja chica falla**: marqué 85 tramos como b-roll y 42 eran la
+presentadora del competidor. Hay que mirar 2 cuadros por clip **ya procesado** antes de usarlos.
+
+### 13c. ⭐ El subtítulo quemado del competidor vive en DOS alturas distintas
+Lo más caro de descubrir. En su VSL el subtítulo va:
+- **sobre el avatar, a y 0,78** del alto;
+- **sobre un b-roll a pantalla completa, a y 0,60** — lo sube para que no tape la acción.
+Si uno mide la altura sobre un cuadro del avatar y hace la banda con esa medida, **todos los
+b-rolls salen con el subtítulo de ellos a la vista** (me pasó, y el degradado suave tampoco tapa:
+donde vive el texto el alpha todavía era casi 0). La banda que funciona: **desde y 1060, opaca
+desde y 1185**, `boxblur=44:3` + `brightness=-0.45`, aplicada con una máscara de gradiente por
+`alphamerge`. Queda como una viñeta inferior y el subtítulo propio cae encima.
+
+### 13d. HeyGen por API: `avatar_iii` sobre un photo avatar ES el Avatar IV de la web
+Por API no existe ningún engine llamado "Avatar IV". El de la web es `{"type":"avatar_iii"}`
+aplicado a un **photo_avatar** (la doc del MCP lo dice: *resolves to Photo Avatar for photo_avatar looks*).
+⛔ **El default del MCP es `heygen-avatar-6-turbo`**, que es el prohibido de §3c: hay que pasar el
+engine explícito en cada llamada. Medido acá: 151 s de video = **56 créditos → 22 cr/min**, que es
+Avatar IV (Avatar 6 Pro son 48). Los 13:00 del VSL salieron **~290 créditos**.
+- Ventaja grande sobre el navegador: no hay selector que se resetee, los 5 bloques se mandan en
+  paralelo y tardan 6-11 minutos **todos juntos**.
+- Con avatar la voz va por **texto** con «voz roma» (`voice_id` de *Mis voces*), no por AI Studio:
+  [[voz-de-mujer-roma]]. Ritmo medido: **180 ppm**, así que 2.410 palabras = 13:00.
+- La foto del avatar se sube como asset (`create_asset_upload` → PUT → `complete_asset_upload`) y
+  con ella `create_photo_avatar`. En 9:16 exacto (1080x1920) no aparecen las barras blancas de §0d.
+
+### 13e. Subtítulo con UNA PALABRA SOBRE CAJA ROJA, en ASS
+El estilo del competidor es condensada ExtraBold en mayúscula, blanca con borde negro, y la palabra
+clave con **caja roja #E8192C** (no texto rojo). En libass se hace con **dos estilos** y `\r` inline:
+`Sub` (BorderStyle 1, Outline 7, Shadow 4) y `Caja` (**BorderStyle 3** = opaque box, BackColour y
+OutlineColour en el rojo, Outline 5 de padding). La línea queda `PARA {\rCaja}TENER{\rSub} ACCESO`.
+La fuente es **Barlow Condensed ExtraBold** (ya instalada), cuerpo 80 sobre 1080x1920, `MarginV 360`.
+Se elige como destacada la palabra más larga del bloque si tiene 5+ letras.
+
+### 13f. Dos cosas del clonado que hay que decidir antes de escribir el guion
+- **El párrafo de la moneda no se traduce, se reemplaza.** El original explica que el precio va en
+  dólares "porque es la referencia internacional" y se convierte solo. En una oferta argentina con
+  checkout en pesos eso es mentira y confunde: va una línea de medios de pago locales
+  (tarjeta, débito, Mercado Pago, efectivo, cuotas).
+- **Los testimonios en video del competidor no se copian con IA** (§2). Se convierten en
+  testimonios que la avatar **lee**, presentándolos con nombre y ciudad, mientras en pantalla va la
+  captura de chat que ya existe en el quiz. Es la misma información y no fabrica una persona.
+
+### 13g. ⚠️ `zoompan` es inusable para animar una imagen grande
+Para los 31 B-rolls hechos con fotos del quiz (regla 3b-bis) el `zoompan` de ffmpeg con una
+imagen de entrada de 1404x2496 se quedó **7 minutos por clip sin terminar** (recalcula el
+escalado completo en cada cuadro). La solución que anda: **armar los cuadros con Pillow**
+(crop + resize bilineal sobre una base a 1,13x) y escribirlos a ffmpeg por **stdin en rawvideo**.
+Los 31 clips de 4,5 s salieron en menos de dos minutos.
+
+### 13h. El volumen de la música se despeja, no se elige
+Repetido de §4b y confirmado acá: `volume=-19dB` sobre la cama parecía razonable y dejaba la
+música a **13 dB** de la voz (se comía el VSL). La cuenta: voz -17,2 dB, cama cruda -11,3 dB,
+objetivo 19 dB abajo → `volume = (-17,2 - 19) - (-11,3) =` **-25 dB**. Siempre se miden las dos
+pistas en el mismo tramo antes de mezclar.
+
+### 13i. Dos trampas de ffmpeg que costaron renders enteros
+1. ⛔ **`-t` después del segundo `-i` no recorta la salida**: en
+   `ffmpeg -i video.mp4 -ss 143 -t 2.9 -i mascara.png …` el `-t` queda pegado a la máscara y el
+   comando codifica **el video entero** (acá: 198 MB y subiendo antes de matarlo). El `-t` de
+   salida va **después de todas las entradas**, junto a `-c:v`.
+2. **`-ss` antes del `-i` cae en el keyframe anterior** cuando además hay `-t`: el clip sale de
+   otro plano sin avisar. Para recortar un segundo exacto de un VSL ajeno, `-ss` **después** del
+   `-i` (seek preciso), y mirar un cuadro del resultado antes de usarlo.

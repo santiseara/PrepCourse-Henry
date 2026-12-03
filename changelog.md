@@ -1,3 +1,25 @@
+## 2026-12-03 · Protocolo de la Reconquista: el VSL de 13 minutos, clonado plano por plano
+
+- Pedido: *"copiá absolutamente todo su guion… y quiero que la edición sea exactamente la de ellos"*,
+  con el avatar de **Renata Camargo** y **Avatar IV** de HeyGen.
+- **El original dura 12:19**, así que **el guion va entero, sin recortar** (el pedido era 10-15 min).
+  La versión argentina quedó en **13:00**: 2.410 palabras en voseo, misma estructura bloque por bloque.
+- **Avatar:** foto nueva de Renata en 9:16 (Higgsfield, con la cara del quiz como referencia), photo avatar
+  en HeyGen y 5 bloques por API con `engine avatar_iii` (= el Avatar IV de la web) y voz «voz roma».
+  **56 créditos cada 2:31 → 22 cr/min, ~290 en total.**
+- **Edición:** se desarmó el original en **185 tramos** con detección de cortes para leer su montaje.
+  Se copiaron los subtítulos (3 palabras en mayúscula, una sobre **caja roja**), las placas rojas de cada
+  entregable y de cada bono, la placa de precio con el número en verde y el cierre con grilla roja y flecha.
+  **102 eventos** anclados a frases del guion, 52 b-rolls (21 del competidor con su subtítulo tapado,
+  31 armados con las imágenes del quiz).
+- **Cambios obligados:** el párrafo de la conversión de dólares se reemplazó por los medios de pago
+  argentinos, y los dos testimonios en video del original los **lee la avatar** (no se fabrica gente con IA).
+- **El precio se dice a los 9:11** → `SEGUNDOS_OFERTA` del quiz pasó de 508 a **551**.
+- Entregado en `~/Desktop/protocolo-de-la-reconquista/vsl/`. WIKI: `vsl-reglas-de-armado.md` §13
+  (bajar un VSL de VTurb, el subtítulo quemado que vive en dos alturas, Avatar IV por API, la caja roja
+  en ASS, zoompan y las dos trampas de `-ss`/`-t`).
+- **Falta:** el link de checkout, el pixel, y subir el VSL para ponerlo en `CONFIG.VIDEO_URL`.
+
 ## 2026-12-03 · Protocolo de la Reconquista: el quiz del competidor clonado a Argentina
 
 - Pedido: *"quiero que hagamos este quiz para el mercado de Argentina… exactamente igual"* sobre

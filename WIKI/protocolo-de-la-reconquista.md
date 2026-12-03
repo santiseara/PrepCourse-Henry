@@ -1,7 +1,7 @@
 # Protocolo de la Reconquista
 
 > Oferta de reconquista para hombres (volver con la ex en 7 días) clonada de `protocolodelreconquista.shop`
-> al mercado argentino: quiz de 12 pantallas + página de venta con VSL. El VSL todavía no está hecho.
+> al mercado argentino: quiz de 12 pantallas + página de venta con VSL de 13 minutos. Quiz y VSL listos.
 
 ## Ideas clave
 - **Qué es:** quiz corto (12 pantallas, 5 preguntas reales) que termina en una **página de venta con VSL** y
@@ -36,9 +36,29 @@
 - Fuentes y scripts en `OUTPUTS/scripts-quiz/protocolo-reconquista/` (`quiz.html`, `chats.py`, `bono6.py`,
   `mockup.py`, `empaquetar.py`).
 
+## VSL (2026-12-03)
+- **13:00** contra los 12:19 del original: **el guion va entero, sin recortes** (entra en los 10-15 min
+  que pidió Santiago). 2.410 palabras a 180 ppm.
+- **Avatar: Renata Camargo** en HeyGen **Avatar IV** (`engine avatar_iii` sobre un photo avatar por API),
+  voz **«voz roma»**, 720p, 5 bloques de 444 a 521 palabras. Costó **~290 créditos**. La foto se generó en
+  Higgsfield con la cara del quiz como referencia: plano medio, sentada en un sillón de cuero con una
+  biblioteca detrás, igual al encuadre del competidor.
+- **Edición copiada plano por plano** de los 185 tramos del original: subtítulos de 3 palabras en
+  mayúscula con una palabra sobre **caja roja #E8192C**, b-roll a pantalla completa cada 10-20 s,
+  placas rojas con el nombre de cada entregable y de cada bono, placa de precio con el número en verde,
+  cierre con grilla roja y flecha. **102 eventos** anclados a frases del guion.
+- **B-rolls:** 21 recortados del VSL del competidor (con su subtítulo quemado tapado) y 31 armados con
+  las imágenes del quiz y zoom lento. Ningún testimonio en video fabricado: los dos del original los
+  **lee la avatar** sobre las capturas de chat.
+- **El precio se dice a los 9:11**, así que `SEGUNDOS_OFERTA` pasó de 508 a **551**.
+- Lo que no se tradujo: el párrafo de "el valor aparece en dólares y se convierte a tu moneda" se
+  reemplazó por los medios de pago argentinos.
+- Todo en `~/Desktop/protocolo-de-la-reconquista/vsl/` (`guion/`, `heygen/`, `broll/`, `placas/`,
+  `edit_reconquista.py`, `plan.json`).
+
 ## Preguntas abiertas
-- Falta el **VSL** (guion, avatar y edición) y ajustar `SEGUNDOS_OFERTA` al momento en que diga el precio.
 - Falta el **link de checkout** de ImpulTienda y el **pixel**.
+- Falta subir el VSL y poner su URL en `CONFIG.VIDEO_URL`, y volver a empaquetar el `.txt`.
 - Falta decidir el **backend** (OTOs): el molde son los 4 de [[scented-stones]].
 
 ## Relacionado

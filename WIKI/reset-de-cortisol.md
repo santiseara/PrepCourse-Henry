@@ -29,7 +29,11 @@
 - Léxico: palta→aguacate, manteca→mantequilla, panceta→tocino, carne vacuna→carne de res, TACC→gluten, talle→talla, panza→abdomen, súper→supermercado, mail→correo, compu→computadora, cachetes→mejillas, "y pico"→"y tantos", "todo bárbaro"→"todo excelente", "mi mujer"→"mi esposa". Sacado el **mate** de la pregunta de bebidas.
 - Testimonios: 10 nombres y ciudades argentinas → Bogotá, Guadalajara, Ciudad de México, Lima, Santiago, Monterrey, Quito, Medellín, Guayaquil y Puebla.
 - **Precio:** AR$ → **US$ 60 tachado / US$ 12 hoy / ahorro US$ 48**, el mismo 80% OFF de la raspadita. Vive en `CONFIG`, no hardcodeado.
-- **Checkout:** `CONFIG.LINK_CHECKOUT = '/checkout'` relativo, con los UTMs y el `fbclid` de la URL pegados, y un `ligarCTAs()` idempotente que engancha los 5 CTAs de la oferta (el original llevaba `href="/checkout"` pelado, sin un solo UTM).
+- **Checkout:** `CONFIG.LINK_CHECKOUT = 'https://reset-de-cortisol.impultienda.ar/checkout'` (puesto y verificado el
+  3/12: **200 y 0 redirecciones**), con los UTMs y el `fbclid` de la URL pegados, y un `ligarCTAs()` idempotente que
+  engancha **los 5 CTAs de la última slide** (el original llevaba `href="/checkout"` pelado, sin un solo UTM).
+  Verificado con clicks reales sobre una copia instrumentada: los 5 aterrizan en el checkout con los 6 parámetros, y
+  sin parámetros dan la URL exacta, sin un `?` colgado.
 - **Pie legal:** el del competidor traía razón social, domicilio, teléfono y correo de **ORIGIN ESTUDIO LLC** y nombraba a Mercado Pago. Se reemplazó por un bloque neutro sin datos de empresa, para pegarle el de la tienda propia.
 
 ## Las 19 que se sacaron (3/12)
@@ -42,7 +46,7 @@ de otro avatar: `movilidad` · `ayuda` · `extrana`; y `frase2`, porque de tres 
 Quedó: perfil 4 pasos · hábitos 13 · salud 3 · metas 3, y de la pantalla de carga se salta a la raspadita y a la oferta.
 
 ## Preguntas abiertas
-- ¿Qué precio final y qué moneda va a tener la tienda LATAM? (hoy el quiz dice US$ 12, se cambia en una línea del `CONFIG`).
+- ¿Qué precio final va a tener? (hoy el quiz dice US$ 12 de US$ 60; se cambia en una línea del `CONFIG`). El checkout ya está puesto.
 - La historia de la mujer dice "bajó 25 kg" y la del hombre titula "34 kg" pero el texto dice 32: **es un error del original y se respetó**. ¿Se corrige?
 
 ## Relacionado

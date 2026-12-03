@@ -25,7 +25,13 @@
   restricciones, última vez, movilidad, ayuda, extraña, frase2) y **3 pantallas repetidas** (riesgos del IMC, la
   segunda predicción y el resumen). Pasos renumerados, `titleF`/`subF` huérfanos sacados de `q()`, assert de que cada
   placa sigue adentro, barra de progreso reverificada (4/13/3/3) y el quiz recaminado entero hasta la oferta.
-- 📌 Pendiente: el link real del checkout y el precio definitivo (se cambian en una línea del `CONFIG`).
+- 🔗 **Checkout puesto: `https://reset-de-cortisol.impultienda.ar/checkout`** (200 y 0 redirecciones con UA de
+  navegador; sin UA da 403, que es el anti-bot). Vive en un solo lugar (`CONFIG.LINK_CHECKOUT`) y los **5 CTAs de la
+  última slide** —la barra de urgencia, los 2 botones y las 2 cajas de precio— se enganchan con `ligarCTAs()`.
+  Probado con clicks de verdad sobre una **copia instrumentada** (`location.href` → `window.__DESTINO`, así no le
+  manda ni una visita de prueba a la tienda): los 5 aterrizan con los 6 parámetros, y sin parámetros dan la URL
+  exacta sin `?` colgado.
+- 📌 Pendiente: solo el precio definitivo (hoy US$ 12 de US$ 60, una línea del `CONFIG`).
 - WIKI: nueva `reset-de-cortisol.md` + 4 reglas nuevas en `quizzes-reglas-de-armado.md` (el documento anidado del
   `custom_html`, el pie legal ajeno que no se clona, el `AR$\xa0` del precio y el barrido por los dos géneros).
 

@@ -139,7 +139,7 @@ print('pares aplicados:', len(PARES))
 CFG = """
 /* ═══════ CONFIGURACION · lo unico que hay que tocar ═══════ */
 var CONFIG={
- LINK_CHECKOUT : '/checkout',   /* relativo: cae en el checkout de la misma tienda. Se le pegan los UTMs y el fbclid de la URL */
+ LINK_CHECKOUT : 'https://reset-de-cortisol.impultienda.ar/checkout',   /* verificado 3/12: 200 y 0 redirecciones. Se le pegan los UTMs y el fbclid de la URL */
  PRECIO        : 'US$ 12',      /* precio de hoy */
  PRECIO_VIEJO  : 'US$ 60',      /* tachado */
  AHORRO        : 'US$ 48',      /* PRECIO_VIEJO - PRECIO */
@@ -183,7 +183,8 @@ d = d.replace('\nrender();\n', '\nrender();ligarCTAs();\n')
 
 # ───── 4. control: nada de AR$ ni de voseo suelto ─────
 assert 'AR$' not in d, 'quedo un AR$'
-assert '/checkout' in d
+assert 'reset-de-cortisol.impultienda.ar/checkout' in d
+assert d.count('reset-de-cortisol.impultienda.ar') == 1, 'el checkout tiene que estar en UN solo lugar'
 BLANCAS = {'Después','después','además','estás','Estás','más','Más','estrés','quizás','país','decidí','Bajé','bajé','Empecé','Probé','recordó','Imagen','Gráfico'}
 sospechosas = sorted(set(w for w in re.findall(r'[A-Za-zÁÉÍÓÚÑáéíóúñ]+', d)
                          if re.search(r'(ás|és|ís)$', w) and len(w) > 3 and w not in BLANCAS))

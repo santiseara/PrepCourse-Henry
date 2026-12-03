@@ -29,8 +29,8 @@ d = d.replace('<script src="/precos.js?v=37"></script>\n', '')
 
 CONFIG = r'''/* ===== CONFIG (lo único que se toca para salir al aire) ===== */
 const CONFIG={
-  CHECKOUT:'/checkout',            /* ImpulTienda: el /checkout de la tienda (relativo = mismo host) */
-  CHECKOUT_SALIDA:'/checkout',     /* el de la oferta de salida, cuando esté */
+  CHECKOUT:'https://retrato-del-amor.impultienda.ar/checkout',         /* ImpulTienda (3/12) */
+  CHECKOUT_SALIDA:'https://retrato-del-amor.impultienda.ar/checkout',  /* la salida usa el mismo checkout hasta que haya uno propio */
   PRECIO:16990,                    /* precio del retrato */
   PRECIO_SALIDA:11490,             /* oferta de salida: el mismo 67 % del original (24,90 / 37) */
   CARTAS_PCT:50,                   /* % que arranca por el abanico de 10 cartas; el resto, por "¿Cómo está tu corazón?" (igual que ellos) */

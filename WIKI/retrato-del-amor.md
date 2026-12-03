@@ -39,8 +39,8 @@
 - Fuentes: `OUTPUTS/scripts-quiz/retrato-amor/`, con `build_retrato.py` (cerca de 100 pares con `assert` sobre su HTML), los clips, los cuadros clave, las voces y el caminador.
 
 ## Preguntas abiertas
-- **El link de ImpulTienda** (Santiago lo pasa después) y si la salida tiene su propio checkout a $11.490.
-- **Empaquetado para ImpulTienda:** 1,5 MB como máximo. Los 6 videos (3,2 MB) van a *Recursos* por URL y los audios se embeben (1,2 MB), según las reglas del 18/11.
+- **Checkout (3/12):** `https://retrato-del-amor.impultienda.ar/checkout`, en `CONFIG.CHECKOUT`. La salida usa el mismo link hasta que haya uno propio a $11.490.
+- **Empaquetado (3/12):** `empaquetar_retrato.py` arma un solo archivo de **1,22 MB**, con las fuentes y el audio embebidos (a 40 kbps mono). Las 16 imágenes y los 6 videos van por URL de *Recursos*, porque con las imágenes adentro pesaba 1,87 MB. Se probó con URLs locales y con un recorrido entero: 0 errores, y el destino es el checkout real con UTMs. **Falta subir las 22 piezas a Recursos de la tienda «Retaros del amor»** (están en `~/Desktop/retrato-del-amor/subir-a-recursos/`), y para eso hace falta Claude in Chrome.
 - **El producto:** el original entrega el retrato en una app propia. ¿Qué recibe la clienta acá (PDF con el retrato nítido, el lugar y el nombre)?
 
 ## Relacionado

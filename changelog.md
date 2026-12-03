@@ -21,6 +21,12 @@
 - **Control del tapado, medido en vez de estimado:** la caja quemada en polaco de ellos vive en
   **y 240-443, x 38-1041**; los stickers `s1` de la tanda cubren **y 158-458, x 30-1053** y van con
   `t0=0, t1=-1`, así que la tapan el video entero. **OCR de los 3 renders: cero texto ajeno.**
+- **Entregada al Drive** (*Ebook Dami / Ebook Musicograma Interactivo (AR) / Videos terminados*): los 3
+  MP4 + los guiones y el copy. **Corregida una creencia mía equivocada:** había dado la subida por imposible
+  por el tope de 10 MB del conector, pero los 6 de la tanda del 1/12 ya estaban ahí **pesando 5,4 MB cada
+  uno**. El techo real: **>10 MB rechaza, 7-10 MB corta la conexión, <6 MB entra a la primera**; con
+  `scale=720:1280 -crf 28` un vertical de 45 s da 4-6 MB y no se pierde detalle real, porque las fuentes ya
+  son 720x1280 y el 1080x1920 del render es upscale. El original en CRF 18 queda en el Escritorio.
 - **Wiki:** `musicograma-interactivo.md` (la tabla por conjunto + la landing en una línea),
   `lectura-de-resultados.md` (la correlación CTR→ventas inversa, el ad de descuento y la cuenta de
   (1−p)^n para juzgar un conjunto sin ventas), `guiones-y-anuncios.md` (el ad se escribe contra la

@@ -192,6 +192,18 @@ Santiago, después de que le entregara los 6 de [[tarot-2-dias]] diciendo que no
 - El conector de Drive y el uploader de Chrome cortan en **10 MB**. Eso **no es un motivo para no subir**: es un paso más del trabajo.
 - **Cómo se resuelve:** se recomprime cada video con **x264 en dos pasadas**, `-preset veryslow`, apuntando a **9,3 MB** (`bitrate = (9.3*8192)/duración - 130 kbps`, audio AAC 128k). Verificado el 17/11 en un video de 56 s: de **42 MB a 9,2 MB** con la imagen **indistinguible** al comparar cuadros. Meta recomprime todo lo que subís igual, así que el máster pesado no aporta nada en destino.
 - Antes de reemplazar, se **compara un cuadro** del original contra el comprimido. Si se degradó, se sube igual pero se avisa en una línea; no se deja de subir.
+- 🆕 **Corregido el 2026-12-02: apuntar a 9,3 MB NO alcanza.** Volví a caer en la excusa del peso con la
+  tanda 2 de [[musicograma-interactivo]] y, al subir, descubrí que el conector tiene **dos techos**, no uno:
+  **más de 10 MB lo rechaza** con un error claro, pero **entre ~7 y 10 MB la conexión se corta sola**
+  (`ECONNRESET`, o un timeout de ~316 s sin respuesta). **Hay que bajar a ~5-6 MB, no a 9,3.** Receta de una
+  pasada que entra a la primera en un vertical de 45 s: `-vf scale=720:1280 -c:v libx264 -crf 28
+  -preset slow -c:a aac -b:a 96k` → **4,2-6,0 MB**. Y bajar a 720x1280 **no pierde detalle real**: las
+  fuentes (HeyGen, clips de TikTok, los creativos del ganador) ya son 720x1280, así que el 1080x1920 del
+  render es upscale. Es además el peso que ya tenían los 6 del 1/12 en el Drive (**5,4 MB cada uno**):
+  mirar primero qué pesa lo que ya está en la carpeta ahorra toda la discusión.
+- ⛔ **Lo que tampoco funciona** (2026-12-02): bajar el binario de `rclone` queda **bloqueado por el
+  verificador de seguridad**, y en la Mac no hay `brew`, `rclone`, `gdrive` ni `gcloud`. El `file_upload` de
+  Chrome tiene el **mismo tope de 10 MB** combinados. No hay atajo: el atajo es comprimir.
 - ⛔ **Lo que NO funciona** (probado el 17/11, no volver a intentarlo): servir los videos desde un `http://127.0.0.1` con CORS y hacerles `fetch` desde la página de Drive. Chrome bloquea el pedido **http** desde una página **https** y la promesa queda colgada sin error; el servidor no registra ni una petición. Tampoco hay Google Drive para escritorio en su Mac.
 
 ## "La tanda" que sube al Drive son TODOS los creativos, no solo los videos (regla fija, 2026-11-22)

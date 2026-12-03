@@ -4,12 +4,13 @@
 
 ## Ideas clave
 - **Mecanismo:** "Reset de Cortisol" = dieta mediterránea a base de plantas + grasas buenas, vendida como forma de *bajar la panza de cortisol* y manejar el estrés diario. Promete 0,5-1 kg por semana.
-- **Formato:** quiz de **58 pantallas** tipo Yazio/Noom, mobile-first (430 px), sin VSL y sin video. Toda la venta la hace el recorrido.
+- **Formato:** quiz tipo Yazio/Noom, mobile-first (430 px), sin VSL y sin video. Toda la venta la hace el recorrido.
+  El original tiene **58 pantallas**; **el nuestro quedó en 44**: el 3/12 se podaron 14 por largo (detalle en [[quizzes-reglas-de-armado]]).
 - **Producto:** plan de comidas de 12 semanas + recetas + reto de 21 días + lista de compras + seguimiento. Pago único.
 - **Precio original (AR):** AR$ 79.999 tachado → **AR$ 19.999**, 80% OFF, garantía de 7 días.
 - **La raspadita es el truco del precio:** el 80% OFF no se anuncia, se "descubre" raspando un círculo (canvas) en el anteúltimo paso. Llega al precio con el descuento ya ganado.
 
-## Estructura del quiz (los 58 pasos)
+## Estructura del quiz (los 58 pasos del original)
 1. **Perfil (0-9):** género con dos fotos → objetivo de kilos → rueda de edad → altura (con casilla de consentimiento de datos de salud) → peso (muestra el IMC en vivo) → placa de riesgos del IMC → peso ideal → placa "¡Genial!" → actividad → tarjeta de perfil personal (IMC + ahora/objetivo + 4 datos + riesgos).
 2. **Hábitos (10-35):** qué conoce del método → qué es el método (foto del plato) → historia con antes/después → zona donde vive → rebote → **pantalla de carga con gráfico animado** (4,3 s) → nombre → **predicción de fecha** ("vas a llegar a 70 kg el 12 de marzo") con reseñas que rotan cada 4 s → talla actual y deseada → hábitos de comida → alimentos y carnes (multi, con "Lo sumamos a tu plan de comidas") → alergias → agua → sueño → horario de trabajo → predicción otra vez.
 3. **Salud (36-44):** medicación → restricciones → riesgos → energía → movilidad → ayuda → actividades que extraña.
@@ -29,6 +30,12 @@
 - **Precio:** AR$ → **US$ 60 tachado / US$ 12 hoy / ahorro US$ 48**, el mismo 80% OFF de la raspadita. Vive en `CONFIG`, no hardcodeado.
 - **Checkout:** `CONFIG.LINK_CHECKOUT = '/checkout'` relativo, con los UTMs y el `fbclid` de la URL pegados, y un `ligarCTAs()` idempotente que engancha los 5 CTAs de la oferta (el original llevaba `href="/checkout"` pelado, sin un solo UTM).
 - **Pie legal:** el del competidor traía razón social, domicilio, teléfono y correo de **ORIGIN ESTUDIO LLC** y nombraba a Mercado Pago. Se reemplazó por un bloque neutro sin datos de empresa, para pegarle el de la tienda propia.
+
+## Las 14 que se sacaron (3/12)
+Preguntas que no cambian el plan: `zona` · `talle_meta` · `finde` · `horarios` · `trabajo` · `restricciones` · `ayuda`.
+Pantallas repetidas: `riesgos_imc` · `prediccion2` · `resumen`. Placas de relleno: `mitad` · `casi` · `gracias` ·
+`metas_realidad`. Quedó: perfil 4 pasos · hábitos 18 · salud 5 · metas 5, y de la pantalla de carga se salta a la
+raspadita y a la oferta.
 
 ## Preguntas abiertas
 - ¿Qué precio final y qué moneda va a tener la tienda LATAM? (hoy el quiz dice US$ 12, se cambia en una línea del `CONFIG`).

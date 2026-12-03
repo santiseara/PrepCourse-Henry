@@ -17,6 +17,11 @@
 - **Verificado en su Chrome:** las 58 pantallas renderizadas en los dos géneros (0 fotos rotas, 0 desbordes a
   390 px, 0 errores de consola), el quiz caminado entero con clicks reales hasta la oferta, y los 5 CTAs
   aterrizando en `/checkout` con los 2 parámetros puestos.
+- ✂️ **Podado el mismo día, a pedido suyo** (*"lo noto muy largo, se hace demasiado aburrido, sacá al menos 5"*):
+  **14 pantallas afuera, de 58 a 44** y el archivo en 444 KB. Siete preguntas que no cambiaban el plan (zona,
+  talla deseada, findes, horarios, trabajo, restricciones, ayuda), tres pantallas repetidas (riesgos del IMC,
+  la segunda predicción y el resumen) y cuatro placas de relleno (mitad, casi, gracias, metas). Pasos renumerados,
+  `titleF`/`subF` huérfanos sacados de `q()`, barra de progreso reverificada (4/18/5/5) y el quiz recaminado entero.
 - 📌 Pendiente: el link real del checkout y el precio definitivo (se cambian en una línea del `CONFIG`).
 - WIKI: nueva `reset-de-cortisol.md` + 4 reglas nuevas en `quizzes-reglas-de-armado.md` (el documento anidado del
   `custom_html`, el pie legal ajeno que no se clona, el `AR$\xa0` del precio y el barrido por los dos géneros).

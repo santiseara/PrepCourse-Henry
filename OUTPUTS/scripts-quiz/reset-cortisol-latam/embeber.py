@@ -3,8 +3,8 @@ import re, base64, io, os
 from PIL import Image
 
 BASE = '/private/tmp/claude-501/s/584404476331/scratchpad/juli'
-SRC  = BASE + '/quiz_latam.html'
-OUT  = BASE + '/quiz_latam_embebido.html'
+SRC  = BASE + '/quiz_latam_corto.html'
+OUT  = BASE + '/quiz_latam_corto_embebido.html'
 IMGD = BASE + '/img'
 
 # rol -> (ancho maximo, calidad) segun el tamano REAL en el que se ve

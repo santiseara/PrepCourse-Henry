@@ -1,5 +1,34 @@
 # Quizzes: reglas de armado (checklist viva)
 
+### 🆕 2026-12-03 · Podar un quiz largo: las tres familias que se sacan (y las que NO)
+Santiago, sobre [[reset-de-cortisol]] ya entregado: *"saca algunas slides, preguntas innecesarias, lo noto muy
+largo, se hace demasiado aburrido, saca al menos 5"*. Salieron **14 de 58** (quedó en 44) y el criterio se repite
+en todos los quizzes clonados de este molde (Yazio/Noom):
+
+1. **Preguntas que no cambian una línea del plan ni del precio** (8): dónde vive, talla deseada (ya la dijo en kilos
+   y en peso ideal), *"¿te cuesta comer sano los findes?"*, *"¿comés a la misma hora?"*, el horario de trabajo (7
+   opciones, la pantalla más larga de leer), *"¿tenés restricción en la comida?"* (redundante con alergias) y las
+   dos de autonomía (*"¿necesitás ayuda para tus actividades diarias?"*), que vienen de un quiz de adultos mayores.
+2. **Pantallas repetidas** (3): la placa de riesgos del IMC (la barra y el texto vuelven enteros en *Tu perfil
+   personal*), la **segunda predicción** (es la misma pantalla que ya vio) y el resumen con el gráfico por tercera vez.
+3. **Placas de relleno** (4): *"¡Ya vas por la mitad!"*, *"¡Ya casi terminamos!"*, *"¡Gracias por contarnos!"* y
+   *"Tus metas crean tu realidad"*. Son un clic cada una y no dicen nada nuevo.
+
+**Lo que NO se toca, aunque sea una placa:** la que responde a la pregunta anterior (*"El Reset es distinto"* después
+del rebote, *"Es rico"* después de cocina), las dos historias con antes/después, la tarjeta de perfil con el IMC, la
+primera predicción, la foto de la cara, las dos pantallas de carga y la raspadita. Son las que venden.
+
+**Cómo se corta sin romper nada:** el array de pasos se parte por los comentarios `/* N */` del arranque de línea,
+se descartan por `id` con un `assert` por cada uno, y se **renumera** al rejuntar (regla del 19/11). Después:
+- **Barrido de huérfanos:** acá quedaron `titleF`/`subF` en `q()` (los usaba solo el paso del horario de trabajo) y
+  se sacaron. Los helpers compartidos (`bmiBar`, `prediccion`, `chartSvg`, `revAuto`, `decada`, `gente`) se cuentan
+  antes de tocarlos: todos seguían en uso.
+- **Control de la barra de progreso:** `pbar()` calcula el porcentaje con `S.filter(s=>s.pb===sec)`, así que se
+  reajusta sola — pero hay que verificar que **ninguna de las 4 secciones quedó vacía** (acá 4/18/5/5) y mirar el
+  relleno en una pantalla de cada sección.
+- Y se vuelve a caminar el quiz entero con clicks: 44 pantallas, 0 desbordes a 390 px, 0 errores de consola.
+
+
 ### 🆕 2026-12-03 · Un quiz `custom_html` de ImpulTienda es un documento ENTERO adentro del `<body>` del vendedor
 El quiz de [[reset-de-cortisol]] (`julifitness.lat`) no es el motor de la plataforma (no hay `quiz-data` ni
 `q-home.css`): es la hermana de la familia `custom_html`. Se reconoce por `<body data-template-style="custom_html">`

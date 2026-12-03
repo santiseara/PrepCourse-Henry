@@ -1,3 +1,19 @@
+## 2026-12-02 (noche VI) · Círculo Astral: el checkout real en los 4 CTAs
+
+- Santiago pasó `https://circuloastral.impultienda.ar/checkout`. **El subdominio es `circuloastral`, sin
+  guion** (el del competidor es `circulo-astral`): no se deduce de la marca.
+- 🐞 **`curl -sIL` pelado devolvió 403.** Es el anti-bot de ImpulTienda pidiendo User-Agent de navegador, no
+  la URL: con UA da **200 y 0 redirecciones**, tanto la tienda como el `/checkout`.
+- La URL vive en **un solo lugar** (`CONFIG.CHECKOUT`): verificado que aparece 1 vez y que no queda ningún
+  `/checkout` suelto en el documento.
+- **Probado sobre una copia instrumentada** (`window.location.href` → `window.__DESTINO`), para no mandarle
+  visitas de prueba a la tienda real: los **4 CTAs** —el de la mini lectura y los 3 de la página de venta—
+  salen con el **host completo** y los **6 parámetros** (5 UTMs + `fbclid`), y **sin parámetros queda el
+  checkout exacto, sin `?` colgado**. O sea que nuestro motor no tiene el bug del host del 14/11.
+- ⚠️ Aprendizaje del control: el candado anti-doble-clic de 4 s se come el click del botón siguiente. Entre
+  CTA y CTA hay que esperar 4 s o el primero da falso negativo.
+- Rehechos el `.txt`, el `PRUEBA.html`, la copia en `OUTPUTS/` y el portapapeles.
+
 ## 2026-12-02 (noche V) · Círculo Astral: el quiz de alma gemela, clonado a LATAM en neutro
 
 - **Oferta nueva**: `circuloastral.online/comenzar/` (checkout en `circulo-astral.impultienda.ar`), un quiz

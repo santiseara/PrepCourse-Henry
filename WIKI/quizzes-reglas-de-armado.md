@@ -56,6 +56,12 @@ comía el host): es que directamente no los pasa.
   parámetros queda `/checkout` exacto, sin un `?` colgado**.
 - Se prueba **con un click de verdad sobre la copia local**: el `/checkout` de `127.0.0.1` da 404 y no le manda
   una sola visita de prueba a la tienda real, así que no hace falta instrumentar nada.
+- 🆕 **Con la URL real ya puesta, la copia local no alcanza: hay que instrumentarla** (`window.location.href = url`
+  → `window.__DESTINO = url`), porque un click de verdad le manda una visita a la tienda. Y **el candado de 4 s**
+  (`yendo`) se come el click del botón siguiente: entre CTA y CTA van 4 s, o el control da falso negativo en el
+  primero que se toque después de otro.
+- 🐞 **`curl -sIL` sin User-Agent de navegador da 403 en ImpulTienda**, no 200: es el anti-bot, no la URL. Es la
+  hermana de la regla del 30/11 (el CDN que frena a curl). Se chequea siempre con `-A "Mozilla/5.0 …"`.
 
 ### 🆕 2026-11-20 · Un quiz de Lovable en React se desarma por componentes, no por JSON
 El original de [[secreto-de-la-insulina]] (`segredo-insulina-quiz.vercel.app`) es una **SPA de React
@@ -963,6 +969,7 @@ Santiago: *"El emoji de las baterías se ve muy mal."* Eran las opciones de nive
 ## Registro de correcciones
 | Fecha | Quiz | Corrección | Regla |
 |---|---|---|---|
+| 2026-12-02 | Quiz Círculo Astral (LATAM) | "Aca te dejo el link del checkout, todos los botohes de cta de la ultima slide tienen que redirigir aca: `https://circuloastral.impultienda.ar/checkout`" | 🐞 **`curl -sIL` pelado devolvió 403**: el anti-bot de ImpulTienda pide User-Agent de navegador. Con UA da **200 y 0 redirecciones** (la tienda y el `/checkout`). **El subdominio es `circuloastral`, sin guion** — el del competidor es `circulo-astral`: no se deduce de la marca. Va en **un solo lugar** (`CONFIG.CHECKOUT`, verificado: aparece 1 vez y no queda ningún `/checkout` suelto). Probado sobre una **copia instrumentada** (`window.location.href` → `window.__DESTINO`) para no mandarle visitas de prueba a la tienda: los **4 CTAs** (el de la mini lectura y los 3 de la página de venta) salen con el host completo y los 6 parámetros, y **sin parámetros queda el checkout exacto, sin `?` colgado**. ⚠️ El candado anti-doble-clic de 4 s se come el click siguiente: entre botón y botón hay que esperar 4 s o el control da falso negativo |
 | 2026-11-18 | Quiz Protocolo Limpia Dolor (AR) | "este es el link de checkout, `https://protocolo-desparacitacion-intestinal.impultienda.ar/checkout`. Agregalo en todos los botones de cta de la ultima slide" | `curl -sIL` → **200 y 0 redirecciones** antes de ponerla. Va en **un solo lugar** (`CONFIG.CHECKOUT`, verificado: aparece 1 vez y no queda ningún `/checkout` suelto). Probado sobre una copia instrumentada: los **6 CTAs** salen con el host completo y los 6 parámetros, y sin parámetros queda el checkout exacto. ⚠️ **El subdominio no se deduce**: dice *desparacitacion* (con c) y *intestinal*, no *articular* |
 | 2026-11-18 | Quiz Protocolo Limpia Dolor (AR) | "Me dice esto, entra a impultienda y hacelo" (captura: *"El HTML pesa 3,1 MB y el máximo es 1,5 MB… subilas en Diseño → Recursos y pegá su link"*) | **El tope de ImpulTienda es 1,5 MB.** Las 19 imágenes y los 6 videos subidos a **Diseño → Recursos** (acepta múltiples; **no acepta mp3**, así que los 3 audios quedan embebidos) y el quiz apuntado a sus URLs: de 3,1 MB a **662 KB**. Pegado en *Contenido → HTML propio* y guardado. Verificado en vivo: las 28 pantallas sin imágenes rotas y un CTA aterrizando en `/checkout` con UTMs y `fbclid` |
 | 2026-11-18 | Quiz Protocolo Limpia Dolor (AR) | "metele un poco mas de velocidad a los audios, 1.3" (con 1.20 ya puesto) | **La voz de un quiz va a `atempo=1.30`**, no a 1.20 como la de los ads: 192/179/193 ppm (75 s, 46 s y 31 s). Se rehace **desde el wav original a 1.0**, nunca encadenando sobre el mp3 ya acelerado |

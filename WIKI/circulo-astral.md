@@ -35,10 +35,10 @@
 - **Medios de pago:** Mercado Pago es solo Argentina → "tarjeta de crédito, débito o el medio de pago de tu país".
 - **Lo que no se copia:** su Utmify (UTMs y pixel ofuscados), su player de vturb/ConverteAI, su `window.__RUNTIME__` de Railway y su checkout.
 - **Lo que se agrega:** `CONFIG` arriba de todo (CHECKOUT relativo, PIXEL_ID, PRECHECKOUT, PRECIO, LECTORA), pixel de Meta opcional con `AddToCart` + `InitiateCheckout`, y el **arrastre de UTMs y `fbclid`** al checkout, que su versión no hace.
+- **Checkout (puesto el 2/12):** `https://circuloastral.impultienda.ar/checkout` — subdominio **sin guion**, verificado con UA de navegador (200, 0 redirecciones) y probado sobre copia instrumentada: los 4 CTAs salen con el host completo y los 6 parámetros.
 - **La página de venta (pantalla 18) viene incluida y apagada** (`PRECHECKOUT:false`), igual que en el original. Con `true` la mini lectura lleva a la oferta completa y recién ahí al checkout. Le falta la foto de la vidente (`CONFIG.FOTO_LECTORA`).
 
 ## Preguntas abiertas
-- El subdominio del checkout de la tienda LATAM (hoy va relativo, `/checkout`).
 - ¿Vamos con la página de venta prendida o con el salto directo al checkout, como él?
 - Los 4 regalos hay que producirlos (PDF + un audio).
 

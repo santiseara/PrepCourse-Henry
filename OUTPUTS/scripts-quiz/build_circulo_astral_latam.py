@@ -38,7 +38,7 @@ rep(corta('const cardBlocks = {', '/* Reemplaza [Nombre]'), BLOQUE_TEXTOS)
 
 # ═══ 2 · CONFIGURACION: la nuestra, sin servidor ni utmify ════════════════
 rep(corta('const RT = window.__RUNTIME__', '/* ═══════════════════════════════════════════════════════\n   ESTADO'), '''const CONFIG = {
-  CHECKOUT    : '/checkout',    /* relativo: resuelve al checkout de la tienda donde se pegue el HTML */
+  CHECKOUT    : 'https://circuloastral.impultienda.ar/checkout',   /* verificado 2/12: 200 y 0 redirecciones */
   PIXEL_ID    : '',             /* id del pixel de Meta (vacio = sin pixel) */
   PRECHECKOUT : false,          /* true = la mini lectura lleva a la pagina de venta y recien ahi al checkout */
   PRECIO      : 12,             /* dolares */

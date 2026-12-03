@@ -1,0 +1,50 @@
+# Círculo Astral (quiz de alma gemela)
+
+> Quiz funnel de tarot que corre **solo en Argentina** (`circuloastral.online/comenzar/`, checkout en `circulo-astral.impultienda.ar`) y que clonamos al **mercado LATAM** en español neutro el 2026-12-02. 17 pantallas, mini lectura personalizada y un low ticket de AR$ 17.990. (fuente: su HTML, leído el 2026-12-02)
+
+## Ficha del original
+| Campo | Valor |
+|---|---|
+| Mercado | 🇦🇷 Argentina (voseo) |
+| Precio | AR$ 17.990 · valor tachado AR$ 49.950 · pago único con Mercado Pago |
+| Persona | **Aldana Rivas**, "vidente de Círculo Astral" |
+| Producto | **Lectura Completa de Alma Gemela** escrita con las respuestas del quiz, se abre en "tu Mapa" 8 h después |
+| Regalos | 4: *El Mapa del Alma Gemela* (libro), *21 días de sincronicidad*, *El Diccionario de las Señales* y una meditación en audio |
+| Promesa | Las **iniciales** de tu alma gemela, cómo es, cuándo y dónde se cruzan, y el bloqueo que lo frena |
+| Link | https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=ALL&q=%22circuloastral.online%22&search_type=keyword_unordered&media_type=all |
+
+## 🧠 Cómo está hecho el embudo
+- **17 pantallas**: abanico de 10 cartas (barajado de verdad en cada entrada) → género → quién te interesa → signo → **situación** (la que define todo) → placa de pausa → qué querés manifestar (multi) → qué te desgasta → emoción → señales → qué probaste → carrusel + objeción → tu pregunta #1 → urgencia → "¿querés saber la verdad?" → **pantalla de carga con 3 popups** → **la mini lectura** → CTA al checkout.
+- **El mecanismo es la bifurcación por arquetipo.** La pantalla 5 asigna `SB` (ex), `IS` (vínculo confuso), `SD` (sin pareja), `IR` (en pareja) u `Other`, y **ocho pantallas cambian de texto** según eso: la placa de pausa, las opciones de manifestación, la frustración, las emociones, la pregunta #1, la tarea 3 de la carga y el cuerpo entero de la lectura final.
+- **La lectura final son dos bloques cosidos:** el de **la carta** que eligió (10 textos distintos) + el de **su situación** (5 textos), con `[Nombre]`, `[Signo]`, `[Rasgo]` y los pronombres (`[el]/[su]/[sus]`) resueltos según a quién le interesa. Por eso "no hay dos iguales" es verdad y no promesa vacía.
+- **Corta justo antes de la respuesta.** La mini lectura diagnostica y lista con viñetas lo que *sí* está en la Lectura Completa (las iniciales, las fechas, el bloqueo). El clásico open loop del nicho psíquico.
+- **Los 3 popups de la pantalla de carga** ("¿te sentís espiritual?", "¿creés en el amor a primera vista?", "¿te gustaría conocer a tu alma gemela?") son micro compromisos mientras el anillo llega al 100 %.
+- **Sin urgencia falsa:** no hay contador, ni cupos, ni notificaciones de prueba social. Es la excepción al patrón del nicho.
+
+## 🎨 El diseño (lo que hay que copiar)
+- **Sistema de temas propio:** `index.html` es neutro y la piel la pone `temas/<tema>.css` sobre `html[data-tema]`, que gana por especificidad a las clases de Tailwind. El que corre es **`lana`**: azul medianoche `#050A17` con campo de estrellas en `radial-gradient`, filete champán `#EFCBA9`, títulos en **Playfair Display**, lectura en **Lora**, UI en **DM Sans**, botón en píldora oro rosa y cartas azul noche con un emblema en el dorso.
+- Debajo del tema, el documento está escrito con el violeta `#8800A3` y Tailwind: **el tema lo reasigna todo por variable**. Si se cambia `data-tema`, cambia la piel entera sin tocar una línea del quiz.
+- **Animaciones:** el abanico entra carta por carta con `cubic-bezier(.34,1.56,.64,1)` y 30 ms de desfase; la carta elegida hace `rotateY(180deg)` en 3D y después crece a `scale(1.6)` 2,5 s antes de avanzar; anillo de carga SVG por `stroke-dashoffset`; lista de tareas que se va tildando con un `pulse`; carrusel que pasa solo cada 2 s y se frena 4 s si lo tocan.
+- 🐞 **En su página las dos animaciones de Tailwind están rotas:** las clases dicen `anímate-pulse` y `anímate-bounce` (con tilde). Se la metió su propio script de traducción al castellano. Nosotros las escribimos bien, así que el CTA late y la flecha rebota.
+
+## 🇦🇷→🌎 Lo que cambió en nuestro clon (2026-12-02)
+- **Acento:** voseo → español neutro, verificado contando formas sobre el texto renderizado, no leyendo. Los dos diccionarios largos (10 cartas + 5 situaciones) se reescribieron enteros; el resto salió con 40 pares de reemplazo con `assert`.
+- **Marca:** se mantiene **Círculo Astral** (decisión suya), así que el logo y el emblema se reusan tal cual.
+- **Vidente: Selene Vargas** (antes Aldana Rivas).
+- **Precio: US$ 12**, con el multiplicador del original (×2,78): valor total US$ 33, regalos US$ 21 (9 / 5 / 4 / 3).
+- **Medios de pago:** Mercado Pago es solo Argentina → "tarjeta de crédito, débito o el medio de pago de tu país".
+- **Lo que no se copia:** su Utmify (UTMs y pixel ofuscados), su player de vturb/ConverteAI, su `window.__RUNTIME__` de Railway y su checkout.
+- **Lo que se agrega:** `CONFIG` arriba de todo (CHECKOUT relativo, PIXEL_ID, PRECHECKOUT, PRECIO, LECTORA), pixel de Meta opcional con `AddToCart` + `InitiateCheckout`, y el **arrastre de UTMs y `fbclid`** al checkout, que su versión no hace.
+- **La página de venta (pantalla 18) viene incluida y apagada** (`PRECHECKOUT:false`), igual que en el original. Con `true` la mini lectura lleva a la oferta completa y recién ahí al checkout. Le falta la foto de la vidente (`CONFIG.FOTO_LECTORA`).
+
+## Preguntas abiertas
+- El subdominio del checkout de la tienda LATAM (hoy va relativo, `/checkout`).
+- ¿Vamos con la página de venta prendida o con el salto directo al checkout, como él?
+- Los 4 regalos hay que producirlos (PDF + un audio).
+
+## Relacionado
+[[quizzes-reglas-de-armado]] · [[tarot-2-dias]] · [[internacionalizacion]] · [[embudo-post-compra]]
+
+## Fuentes
+- https://circuloastral.online/comenzar/ (HTML, tw.css, temas/base.css, temas/lana.css, iconos.js, logo.png, temas/emblema.png)
+- OUTPUTS/2026-12-02-quiz-circulo-astral-LATAM.html · OUTPUTS/scripts-quiz/build_circulo_astral_latam.py

@@ -1,3 +1,37 @@
+## 2026-12-02 (noche V) · Círculo Astral: el quiz de alma gemela, clonado a LATAM en neutro
+
+- **Oferta nueva**: `circuloastral.online/comenzar/` (checkout en `circulo-astral.impultienda.ar`), un quiz
+  de tarot de **17 pantallas** que termina en una **mini lectura de alma gemela** escrita con las respuestas
+  y cortada justo antes de las iniciales, las fechas y el bloqueo. **Tira solo en Argentina**, a AR$ 17.990
+  con 4 regalos. Él no usa urgencia: ni contador, ni cupos, ni notificaciones.
+- **El mecanismo es la bifurcación por arquetipo** (ex / vínculo confuso / sin pareja / en pareja /
+  complicado): la pantalla 5 lo asigna y **ocho pantallas más la lectura entera** cambian de texto. La
+  lectura final cose dos bloques (la carta elegida + su situación) con `[Nombre]`, `[Signo]`, `[Rasgo]` y
+  los pronombres resueltos por a quién le interesa.
+- **Clonado sobre SU HTML** (regla del 14/11), con `OUTPUTS/scripts-quiz/build_circulo_astral_latam.py`:
+  su `<style>`, su `tw.css`, su sistema de temas (`temas/base.css` + `temas/lana.css`), su sprite de íconos
+  y su motor, todo embebido. **288 KB**, bien abajo del tope de 1,5 MB de ImpulTienda.
+- **Decisiones suyas**: la marca **queda igual** (Círculo Astral, así que el logo y el emblema se reusan tal
+  cual), precio **US$ 12** y la vidente pasa a ser **Selene Vargas**.
+- **El acento**: voseo → español neutro. Los dos diccionarios largos (13.800 caracteres) se reescribieron
+  enteros en `textos_circulo_latam.py` y el resto salió con **40 pares verificados con `assert`**. Barrido
+  final sobre el texto **renderizado** de las 17 pantallas y de la página de venta: cero voseo, cero `vos`,
+  cero `acá`, cero «Mercado Pago», cero pesos.
+- **Lo que se le sacó**: su Utmify (UTMs y pixel ofuscados), su player de vturb/ConverteAI, su
+  `window.__RUNTIME__` de Railway y su checkout. **Lo que se le puso**: el bloque `CONFIG` arriba de todo,
+  pixel de Meta opcional con `AddToCart` + `InitiateCheckout` y el **arrastre de UTMs y `fbclid`** al
+  checkout, que su versión no hacía.
+- 🐞 **Dos animaciones rotas en el original**: sus clases dicen `anímate-pulse` y `anímate-bounce`, con
+  tilde, porque su propio pasaje al castellano acentuó la palabra `animate`. En el nuestro laten.
+- **Verificado en su Chrome a 390 px**, recorriendo las 17 pantallas por código: cero errores de consola,
+  cero imágenes rotas, cero desbordes, barra de progreso estrictamente creciente (6,25 % → 100 %) y el CTA
+  aterrizando en `/checkout` con los 6 parámetros (y en `/checkout` exacto sin parámetros).
+- Archivos: `~/Desktop/circulo-astral/` (`landing/circulo-astral-quiz.txt`, `landing/PRUEBA.html`,
+  `imagenes/`), copia en `OUTPUTS/2026-12-02-quiz-circulo-astral-LATAM.html`, página nueva
+  `WIKI/circulo-astral.md` y 4 reglas nuevas en `WIKI/quizzes-reglas-de-armado.md`.
+- **Pendiente**: el subdominio del checkout de la tienda LATAM (hoy relativo), decidir si prendemos la
+  página de venta (`PRECHECKOUT`) y producir los 4 regalos.
+
 ## 2026-12-02 (noche IV) · Musicograma: vendió UN creativo, y la tanda 2 alineada a la landing
 
 - **El chequeo madre respondido con el panel de Meta** (9 conjuntos, 93,10 USD, 304 clics): **las 4 compras

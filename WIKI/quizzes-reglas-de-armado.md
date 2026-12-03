@@ -1,4 +1,62 @@
 # Quizzes: reglas de armado (checklist viva)
+### 🆕 2026-12-02 · Un quiz con SISTEMA DE TEMAS: la piel no está en el markup, está en `html[data-tema]`
+El original de [[circulo-astral]] se ve **azul medianoche con filete champán** y en su HTML no hay un solo
+color oscuro: el documento está escrito con el violeta `#8800A3` y clases de Tailwind. La piel entra por
+**`temas/base.css` + `temas/<tema>.css`**, que reasignan esas mismas clases desde `html[data-tema]` —
+`html[data-tema] .bg-\[\#8800A3\]{ background: var(--t-primary) }` — y le ganan a Tailwind por especificidad.
+
+- **Antes de clonar el diseño, mirar el `<html>`.** Si tiene `data-tema="x"`, **el archivo que manda es
+  `temas/x.css`**, no el `<style>` de la página. Clonar solo el markup da un quiz violeta que no se parece
+  en nada al que corre.
+- **Los `<link>` relativos cuelgan de la carpeta de la URL, no de la raíz:** `circuloastral.online/tw.css`
+  da 404 y `circuloastral.online/comenzar/tw.css` da 200. Si todos los assets dan 404, es eso.
+- **Las imágenes del tema también están adentro del CSS:** acá el dorso de las cartas es
+  `--t-card-dorso-arte: url(emblema.png)`, que no aparece en el HTML. Hay que barrer `url(` en cada CSS
+  antes de dar la lista de archivos por cerrada.
+- **Al embeber, el orden de los `<style>` es el orden de sus `<link>`** (página → tw → base → tema). Si el
+  tema queda antes que Tailwind, se pierde la piel entera.
+
+### 🆕 2026-12-02 · 🐞 `anímate-pulse`: un script de traducción le puso tilde a una clase de Tailwind
+En el quiz de [[circulo-astral]] el CTA no late y la flecha de la portada no rebota, y **no hay ningún error
+en consola**: las clases dicen `anímate-pulse` (3 veces) y `anímate-bounce` (1). Se las acentuó su propio
+pasaje al castellano, junto con los textos.
+- **Regla: después de traducir o localizar un documento, se listan las clases que llevan tilde**
+  (`re.findall(r'class="[^"]*[áéíóú][^"]*"', doc)`). Una clase con acento es casi siempre un falso amigo del
+  corrector: `animate`, `translate`, `rotate`, `title`, `label`.
+- **Esto SÍ se corrige al clonar**, aunque la regla de fidelidad diga no tocar ni los errores de tipeo: no es
+  copy, es una clase rota, y lo que se pierde es una animación que el diseño sí tiene. Se avisa en una línea.
+- **Cómo se verifica:** `getComputedStyle(el).animationName` tiene que devolver `pulse` y `bounce`, no `none`.
+
+### 🆕 2026-12-02 · Pasar un quiz a LATAM: los dos textos largos se REESCRIBEN, el resto va por pares
+[[circulo-astral]] tiene toda la venta en dos diccionarios de JS (10 textos de carta + 5 de situación,
+13.800 caracteres con `[Nombre]`, `[Signo]` y los pronombres adentro). Ahí el voseo está en cada renglón.
+- **Esos dos bloques se reemplazan ENTEROS por una versión neutra escrita a mano**, en un módulo aparte
+  (`textos_circulo_latam.py`), no con 90 reemplazos micro adentro de un literal de plantilla: un `replace`
+  de `tenés` también pisa el `tenés` de otro bloque y nadie lo ve.
+- **El resto del documento sí va por pares con `assert`** (acá 40). Pares que fallaron y por qué:
+  `Pago seguro con Mercado Pago` aparecía **2 veces** (una en un `<span>` y otra como argumento de `boton()`),
+  así que el par se ancla con `</span>` y con `')`.
+- ⚠️ **Hay formas que NO cambian y parecen voseo:** `estás`, `más`, `después`, `quizás`, `país`, y todo lo que
+  queda pegado a un `\n` dentro de una plantilla (`nEstás`, `nMás`). Van en la lista blanca del control o el
+  barrido nunca da limpio.
+- ⚠️ **`data-lucide="mail"` no es la palabra «mail»:** los pares de localización se anclan con su contexto
+  (`por mail</span>`, `un mail con`), nunca sueltos, o se rompen los íconos.
+- **El barrido final se hace sobre el texto RENDERIZADO** (`#content-area .innerText` en cada pantalla y en la
+  página de venta), no sobre el archivo: es lo único que prueba que no quedó voseo donde la persona mira.
+- **Mercado Pago es solo Argentina.** En LATAM va *"tarjeta de crédito, débito o el medio de pago de tu país"*.
+
+### 🆕 2026-12-02 · El checkout del competidor puede no llevar los UTMs: eso se agrega siempre
+El motor de [[circulo-astral]] navega con `window.location.href = CFG.checkoutURL` **pelado**: el tráfico
+pagado llega al checkout sin un solo UTM y sin `fbclid`. No es un bug dormido como el del 14/11 (el que se
+comía el host): es que directamente no los pasa.
+- **Regla: al clonar un motor ajeno se revisa cómo arma el link del checkout antes de darlo por bueno.** Si no
+  arrastra el query de la página, se agrega — es nuestra regla, no un cambio de diseño.
+- Acá quedó en un solo lugar (`PAGO.destino()`), con `CONFIG.CHECKOUT` relativo y los parámetros concatenados.
+  Verificado con los 6 parámetros puestos: el CTA aterriza en `/checkout` del mismo host con los 6, y **sin
+  parámetros queda `/checkout` exacto, sin un `?` colgado**.
+- Se prueba **con un click de verdad sobre la copia local**: el `/checkout` de `127.0.0.1` da 404 y no le manda
+  una sola visita de prueba a la tienda real, así que no hace falta instrumentar nada.
+
 ### 🆕 2026-11-20 · Un quiz de Lovable en React se desarma por componentes, no por JSON
 El original de [[secreto-de-la-insulina]] (`segredo-insulina-quiz.vercel.app`) es una **SPA de React
 hecha en Lovable**, y a diferencia de los Lovable del 15/10 **no trae un array `STEPS` ni un `funnel`

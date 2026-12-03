@@ -5,7 +5,8 @@
 ## Ideas clave
 - **Mecanismo:** "Reset de Cortisol" = dieta mediterránea a base de plantas + grasas buenas, vendida como forma de *bajar la panza de cortisol* y manejar el estrés diario. Promete 0,5-1 kg por semana.
 - **Formato:** quiz tipo Yazio/Noom, mobile-first (430 px), sin VSL y sin video. Toda la venta la hace el recorrido.
-  El original tiene **58 pantallas**; **el nuestro quedó en 44**: el 3/12 se podaron 14 por largo (detalle en [[quizzes-reglas-de-armado]]).
+  El original tiene **58 pantallas** y **36 preguntas**; **el nuestro quedó en 39 pantallas y 20 preguntas**:
+  el 3/12 se podaron 16 preguntas y 3 pantallas repetidas, **con las 8 placas intactas** (detalle en [[quizzes-reglas-de-armado]]).
 - **Producto:** plan de comidas de 12 semanas + recetas + reto de 21 días + lista de compras + seguimiento. Pago único.
 - **Precio original (AR):** AR$ 79.999 tachado → **AR$ 19.999**, 80% OFF, garantía de 7 días.
 - **La raspadita es el truco del precio:** el 80% OFF no se anuncia, se "descubre" raspando un círculo (canvas) en el anteúltimo paso. Llega al precio con el descuento ya ganado.
@@ -31,11 +32,14 @@
 - **Checkout:** `CONFIG.LINK_CHECKOUT = '/checkout'` relativo, con los UTMs y el `fbclid` de la URL pegados, y un `ligarCTAs()` idempotente que engancha los 5 CTAs de la oferta (el original llevaba `href="/checkout"` pelado, sin un solo UTM).
 - **Pie legal:** el del competidor traía razón social, domicilio, teléfono y correo de **ORIGIN ESTUDIO LLC** y nombraba a Mercado Pago. Se reemplazó por un bloque neutro sin datos de empresa, para pegarle el de la tienda propia.
 
-## Las 14 que se sacaron (3/12)
-Preguntas que no cambian el plan: `zona` · `talle_meta` · `finde` · `horarios` · `trabajo` · `restricciones` · `ayuda`.
-Pantallas repetidas: `riesgos_imc` · `prediccion2` · `resumen`. Placas de relleno: `mitad` · `casi` · `gracias` ·
-`metas_realidad`. Quedó: perfil 4 pasos · hábitos 18 · salud 5 · metas 5, y de la pantalla de carga se salta a la
-raspadita y a la oferta.
+## Las 19 que se sacaron (3/12)
+**16 preguntas** — no cambian el plan: `conoce` · `zona` · `talle` · `talle_meta` · `habitos_comida` · `agua` ·
+`finde` · `horarios` · `trabajo` · `solo`; redundantes: `restricciones` (con alergias) y `ultima_vez` (con rebote);
+de otro avatar: `movilidad` · `ayuda` · `extrana`; y `frase2`, porque de tres frases de autoestima seguidas quedan dos.
+**3 pantallas repetidas:** `riesgos_imc` · `prediccion2` · `resumen`.
+**Las 8 placas se quedan todas** (`genial` · `distinto` · `mitad` · `rico` · `casi` · `gracias` · `motivacion` ·
+`metas_realidad`): *"esas están buenas, no las saques"*.
+Quedó: perfil 4 pasos · hábitos 13 · salud 3 · metas 3, y de la pantalla de carga se salta a la raspadita y a la oferta.
 
 ## Preguntas abiertas
 - ¿Qué precio final y qué moneda va a tener la tienda LATAM? (hoy el quiz dice US$ 12, se cambia en una línea del `CONFIG`).

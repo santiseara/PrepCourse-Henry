@@ -1,33 +1,60 @@
 # Quizzes: reglas de armado (checklist viva)
 
-### 🆕 2026-12-03 · Podar un quiz largo: las tres familias que se sacan (y las que NO)
-Santiago, sobre [[reset-de-cortisol]] ya entregado: *"saca algunas slides, preguntas innecesarias, lo noto muy
-largo, se hace demasiado aburrido, saca al menos 5"*. Salieron **14 de 58** (quedó en 44) y el criterio se repite
-en todos los quizzes clonados de este molde (Yazio/Noom):
+### 🆕 2026-12-03 · ⛔ Podar un quiz largo se hace SACANDO PREGUNTAS. Las placas NO se tocan
+Primera entrega del recorte de [[reset-de-cortisol]]: saqué 14 pantallas, 4 de ellas placas de aliento
+(*"¡Ya vas por la mitad!"*, *"¡Ya casi terminamos!"*, *"¡Gracias por contarnos!"*, *"Tus metas crean tu realidad"*).
+Santiago: *"esas de ya casi terminamos y eso están buenas, no las saques. Quiero que saques preguntas, hay millones
+de preguntas que no me interesan tanto"*.
 
-1. **Preguntas que no cambian una línea del plan ni del precio** (8): dónde vive, talla deseada (ya la dijo en kilos
-   y en peso ideal), *"¿te cuesta comer sano los findes?"*, *"¿comés a la misma hora?"*, el horario de trabajo (7
-   opciones, la pantalla más larga de leer), *"¿tenés restricción en la comida?"* (redundante con alergias) y las
-   dos de autonomía (*"¿necesitás ayuda para tus actividades diarias?"*), que vienen de un quiz de adultos mayores.
-2. **Pantallas repetidas** (3): la placa de riesgos del IMC (la barra y el texto vuelven enteros en *Tu perfil
-   personal*), la **segunda predicción** (es la misma pantalla que ya vio) y el resumen con el gráfico por tercera vez.
-3. **Placas de relleno** (4): *"¡Ya vas por la mitad!"*, *"¡Ya casi terminamos!"*, *"¡Gracias por contarnos!"* y
-   *"Tus metas crean tu realidad"*. Son un clic cada una y no dicen nada nuevo.
+- **REGLA FIJA: las placas de `t:'info'` (emoji + título + una frase) se quedan todas.** No son relleno: son el
+  descanso entre preguntas, el refuerzo de la respuesta anterior y lo que hace que el quiz se sienta una conversación
+  y no un formulario. **Lo que cansa son las preguntas, no las placas.**
+- **El recorte sale de las preguntas, y el tramo gordo es HÁBITOS.** De 36 preguntas salieron 16 y el quiz quedó en
+  **39 pantallas (de 58) con 20 preguntas**, con las 8 placas intactas.
 
-**Lo que NO se toca, aunque sea una placa:** la que responde a la pregunta anterior (*"El Reset es distinto"* después
-del rebote, *"Es rico"* después de cocina), las dos historias con antes/después, la tarjeta de perfil con el IMC, la
-primera predicción, la foto de la cara, las dos pantallas de carga y la raspadita. Son las que venden.
+**Las tres familias de PREGUNTA que se sacan** (pasó entero en este quiz y se repite en todos los de este molde):
+1. **La que no cambia una línea del plan ni del precio:** dónde vive, la talla (actual y deseada: ya salen del peso,
+   la altura y el IMC), *"¿cuánto conocés la dieta?"*, *"¿te cuesta comer sano los findes?"*, *"¿comés a la misma
+   hora?"*, el horario de trabajo (7 opciones, la pantalla más larga de leer), *"¿vas a hacer la dieta solo/a?"*,
+   los vasos de agua y *"¿cómo describirías tus hábitos de comida?"*.
+2. **La redundante:** *"¿tenés restricción en la comida?"* después de la de alergias; *"¿cuándo estuviste en tu peso
+   ideal?"* después de la del rebote.
+3. **La que viene de otro avatar:** las de autonomía y movilidad (*"¿necesitás ayuda para tus actividades diarias?"*,
+   *"¿tenés limitaciones para moverte?"*, *"¿extrañás alguna actividad?"*) son de un quiz de adultos mayores y no
+   pegan en uno de comida.
+Y **de una tanda de preguntas idénticas en formato, se deja menos**: las 3 frases de autoestima seguidas quedaron en 2.
 
-**Cómo se corta sin romper nada:** el array de pasos se parte por los comentarios `/* N */` del arranque de línea,
-se descartan por `id` con un `assert` por cada uno, y se **renumera** al rejuntar (regla del 19/11). Después:
-- **Barrido de huérfanos:** acá quedaron `titleF`/`subF` en `q()` (los usaba solo el paso del horario de trabajo) y
-  se sacaron. Los helpers compartidos (`bmiBar`, `prediccion`, `chartSvg`, `revAuto`, `decada`, `gente`) se cuentan
-  antes de tocarlos: todos seguían en uso.
-- **Control de la barra de progreso:** `pbar()` calcula el porcentaje con `S.filter(s=>s.pb===sec)`, así que se
-  reajusta sola — pero hay que verificar que **ninguna de las 4 secciones quedó vacía** (acá 4/18/5/5) y mirar el
-  relleno en una pantalla de cada sección.
-- Y se vuelve a caminar el quiz entero con clicks: 44 pantallas, 0 desbordes a 390 px, 0 errores de consola.
+**Lo que NO se toca, además de las placas:** la tarjeta de perfil con el IMC, la primera predicción con la fecha, las
+dos historias con antes/después, el multi de alimentos y el de carnes (son la personalización que justifica el
+"plan a tu medida"), las de salud (alergias, medicación, riesgos), la foto de la cara, las dos pantallas de carga y
+la raspadita.
 
+**Lo repetido sí se saca, aunque no sea pregunta** (acá 3): la placa de riesgos del IMC (la barra y el texto vuelven
+enteros en *Tu perfil personal*), la **segunda predicción** (es la misma pantalla que ya vio) y el resumen con el
+gráfico por tercera vez (regla del 19/11: de la carga se salta derecho a la oferta).
+
+**Cómo se corta sin romper nada:** el array de pasos se parte por los comentarios `/* N */` del arranque de línea, se
+descartan por `id` con un `assert` por cada uno y se **renumera** al rejuntar (regla del 19/11). Después:
+- **Assert explícito de que las placas siguen adentro**, una por una. Es la red contra esta misma corrección.
+- **Barrido de huérfanos:** acá quedaron `titleF`/`subF` en `q()` (los usaba solo el paso del horario de trabajo).
+  Los helpers compartidos (`bmiBar`, `prediccion`, `chartSvg`, `revAuto`, `decada`, `gente`) se cuentan antes de tocarlos.
+- **Control de la barra de progreso:** `pbar()` saca el porcentaje de `S.filter(s=>s.pb===sec)`, así que se reajusta
+  sola, pero hay que verificar que **ninguna de las 4 secciones quedó vacía** (acá 4/13/3/3).
+- Y se vuelve a caminar el quiz entero con clicks: 39 pantallas, 0 desbordes a 390 px, 0 errores de consola.
+- ⚠️ **Al sacar una pregunta se puede armar un par de placas pegadas.** Acá, sacando *"¿vas a hacer la dieta solo/a?"*,
+  *"La motivación es clave"* quedó seguida de *"Tus metas crean tu realidad"*. Se mira el recorrido final, no la lista
+  de bajas.
+
+### 🆕 2026-12-03 · 🐞 Un `var` en la consola puede pisar una función del quiz (y parece un bug del quiz)
+Caminando [[reset-de-cortisol]] el caminador se clavó en *Tu perfil personal* con *"SIN ACCIÓN"*: la pantalla salía
+sin el botón **Continuar**. No era el quiz: mi caminador tenía `var cta = document.getElementById('cta')` **en el
+nivel superior del REPL**, y el motor define `function cta(texto, fn)` como **global**. El `var` pisó la función, y
+desde la primera pantalla que llamaba a `cta(...)` el `render()` tiraba excepción y dejaba el HTML anterior.
+- **Regla: el caminador va SIEMPRE adentro de una función** (`async function todo(){…}`), nunca suelto en el REPL, y
+  sus variables no se llaman como los helpers del motor (`cta`, `rev`, `q`, `nx`, `render`, `track`, `esc`).
+- Es la hermana de la regla del 16/11: **un caminador que se cuelga no es un bug del quiz**. Antes de anotar nada,
+  imprimir qué hay en pantalla — y ahora, además, verificar que los helpers globales siguen siendo funciones
+  (`typeof cta === 'function'`).
 
 ### 🆕 2026-12-03 · Un quiz `custom_html` de ImpulTienda es un documento ENTERO adentro del `<body>` del vendedor
 El quiz de [[reset-de-cortisol]] (`julifitness.lat`) no es el motor de la plataforma (no hay `quiz-data` ni

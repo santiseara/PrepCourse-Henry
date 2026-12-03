@@ -17,11 +17,14 @@
 - **Verificado en su Chrome:** las 58 pantallas renderizadas en los dos géneros (0 fotos rotas, 0 desbordes a
   390 px, 0 errores de consola), el quiz caminado entero con clicks reales hasta la oferta, y los 5 CTAs
   aterrizando en `/checkout` con los 2 parámetros puestos.
-- ✂️ **Podado el mismo día, a pedido suyo** (*"lo noto muy largo, se hace demasiado aburrido, sacá al menos 5"*):
-  **14 pantallas afuera, de 58 a 44** y el archivo en 444 KB. Siete preguntas que no cambiaban el plan (zona,
-  talla deseada, findes, horarios, trabajo, restricciones, ayuda), tres pantallas repetidas (riesgos del IMC,
-  la segunda predicción y el resumen) y cuatro placas de relleno (mitad, casi, gracias, metas). Pasos renumerados,
-  `titleF`/`subF` huérfanos sacados de `q()`, barra de progreso reverificada (4/18/5/5) y el quiz recaminado entero.
+- ✂️ **Podado el mismo día, a pedido suyo** (*"lo noto muy largo, se hace demasiado aburrido"*). Primera pasada:
+  14 afuera, 4 de ellas placas de aliento. **Corrección suya:** *"esas de ya casi terminamos y eso están buenas, no
+  las saques. Quiero que saques preguntas, hay millones de preguntas que no me interesan tanto"*.
+- ✅ **Versión final: 39 pantallas (de 58) y 20 preguntas (de 36), con las 8 placas intactas.** Salieron **16
+  preguntas** (conoce, zona, talle, talla deseada, hábitos de comida, agua, findes, horarios, trabajo, solo,
+  restricciones, última vez, movilidad, ayuda, extraña, frase2) y **3 pantallas repetidas** (riesgos del IMC, la
+  segunda predicción y el resumen). Pasos renumerados, `titleF`/`subF` huérfanos sacados de `q()`, assert de que cada
+  placa sigue adentro, barra de progreso reverificada (4/13/3/3) y el quiz recaminado entero hasta la oferta.
 - 📌 Pendiente: el link real del checkout y el precio definitivo (se cambian en una línea del `CONFIG`).
 - WIKI: nueva `reset-de-cortisol.md` + 4 reglas nuevas en `quizzes-reglas-de-armado.md` (el documento anidado del
   `custom_html`, el pie legal ajeno que no se clona, el `AR$\xa0` del precio y el barrido por los dos géneros).

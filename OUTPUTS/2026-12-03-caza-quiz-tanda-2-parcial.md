@@ -32,3 +32,10 @@ Pedido: *"quiero que busquemos más, esa onda estuvo muy bien, necesitamos más 
 - **Medir:** secarcomjejum.com.br, codigometabolico.pro, rendacomcomidas.com.br, elmundodemusgo.com.br, metodomascaralucrativa.lovable.app, bruxinhaalice.com.br, secajejumbr.com, lm-quiz-black.vercel.app.
 - **Ver la ruta real del anuncio:** miprotocolo.site (71 ads; la raíz es un quiz de perros).
 - **Buscar:** ayuno intermitente MX, yoga facial, pilates en la pared, apego ansioso. Dieron cero por el límite, no porque estén vacíos.
+
+## Segundo intento del mismo día
+
+- Santiago avisó que las que le mandé **ya las hizo**: las 9 de la tanda 1, Tai Chi na Cadeira y Coach Luca quedaron en `OUTPUTS/.ofertas-quemadas.txt`.
+- La Biblioteca seguía limitada. No se usa otra cuenta de Facebook para esquivarlo. La vía es el conector oficial de Meta Ads, que espera su autorización.
+- **Quiz de bajar de peso confirmados, falta contar los anuncios:** `codigometabolico.pro` (ayuno según la edad) y `quiz.secarcomjejum.com.br` (ayuno, arranca pidiendo el nombre).
+- **Descartados:** rendacomcomidas.com.br y metodomascaralucrativa.lovable.app (páginas de venta), lm-quiz-black.vercel.app (trasplante capilar).

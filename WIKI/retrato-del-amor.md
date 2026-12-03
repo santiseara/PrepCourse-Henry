@@ -40,7 +40,7 @@
 
 ## Preguntas abiertas
 - **Checkout (3/12):** `https://retrato-del-amor.impultienda.ar/checkout`, en `CONFIG.CHECKOUT`. La salida usa el mismo link hasta que haya uno propio a $11.490.
-- **Empaquetado (3/12):** `empaquetar_retrato.py` arma un solo archivo de **1,22 MB**, con las fuentes y el audio embebidos (a 40 kbps mono). Las 16 imágenes y los 6 videos van por URL de *Recursos*, porque con las imágenes adentro pesaba 1,87 MB. Se probó con URLs locales y con un recorrido entero: 0 errores, y el destino es el checkout real con UTMs. **Falta subir las 22 piezas a Recursos de la tienda «Retaros del amor»** (están en `~/Desktop/retrato-del-amor/subir-a-recursos/`), y para eso hace falta Claude in Chrome.
+- **Empaquetado (3/12):** `empaquetar_retrato.py` arma un solo archivo de **1,22 MB**, con las fuentes y el audio embebidos (a 40 kbps mono). Las 16 imágenes y los 6 videos van por URL de *Recursos*, porque con las imágenes adentro pesaba 1,87 MB. Se probó con URLs locales y con un recorrido entero: 0 errores, y el destino es el checkout real con UTMs. **Subidas a Recursos (3/12)** por Santiago, tienda `828ca677-…`: los links están en `recursos.json`, y el .txt final (1,23 MB) se probó con esos links reales en un recorrido entero: fotos, videos y checkout andan.
 - **El producto:** el original entrega el retrato en una app propia. ¿Qué recibe la clienta acá (PDF con el retrato nítido, el lugar y el nombre)?
 
 ## Relacionado

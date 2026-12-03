@@ -1,3 +1,8 @@
+## 2026-12-03 · Análisis de Chef Bernadete Megumi (Brasil) para Argentina
+
+- Biblioteca, landings, checkout, 8 anuncios y VSL completo. Veredicto: no lanzarla así (público nikkei, marca personal, R$197).
+- Creado `OUTPUTS/2026-12-03-analisis-chef-bernadete-megumi.md` y enlazado en el índice.
+
 ## 2026-12-03 · Reset de Cortisol: el quiz de julifitness clonado a LATAM en neutro
 
 - Pedido: *"hacéme exactamente este mismo quiz, pero lo voy a tirar en LATAM, ponele el acento neutro"* sobre

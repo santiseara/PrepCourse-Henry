@@ -192,6 +192,7 @@
 - ✅ [[prep-course-henry]] — Origen del repo: práctica del Prep Course de Henry.
 
 ## Outputs
+- [2026-12-03 · Caza de embudos quiz — 7 ofertas nuevas](../OUTPUTS/2026-12-03-caza-quiz-funnels-siete-ofertas.md) — solo embudo quiz, 30+ ads, AR/BR: 4 de espiritualidad (ángel de la guarda BR y ES, numerología de 132 días, tarot), 2 de peso (calistenia militar de 134 días, glúteos fit) y 1 de ingresos extra · de 20 candidatas con 30+ ads solo 7 eran quiz de verdad · ver [[quiz-funnel]] · [[caza-de-ofertas]]
 - [2026-12-02 · Registro: Jardín Sano, tanda de 6 anuncios](../OUTPUTS/2026-12-02-registro-jardin-sano-tanda-de-6.md) — los 6 MP4 terminados, qué se verificó y el costo
 - [Musicograma — por qué el volumen no se convirtió en plata](../OUTPUTS/2026-12-02-analisis-musicograma-volumen-sin-ventas.md) — 320 visitas, 12 checkouts, 7 ventas: el único ratio roto es landing → checkout (3,75 contra 10, y contra el 20 % de las buenas ofertas) y el AOV es igual al front · las 3 hipótesis, los 4 chequeos y la escalera de OTOs · ⚠️ el 58 % de cierre **no** descartaba el tráfico ni el precio · ver [[musicograma-interactivo]]
 - [Musicograma — tanda 2 alineada a la landing](../OUTPUTS/2026-12-02-musicograma-tanda-2-alineada-a-la-landing.md) — 3 guiones de 47-49 s con las piezas de cierre de la landing; el 2 es el clon hablado del estático que vendió · ver [[guiones-y-anuncios]]

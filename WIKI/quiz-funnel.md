@@ -97,3 +97,22 @@ Relacionado: [[pagina-de-ventas]] · [[metricas-y-kpis]] · [[tracking-y-atribuc
 ## Fuentes
 - RAW/2026-10-10-wiki-previa/quiz-funnel.md (página de la wiki previa, actualizada el 2026-08-10)
 - Fuentes originales citadas (todavía no están en este cerebro): RAW/formacion/lecciones/quiz-funnel.md, RAW/formacion/lecciones/creando-una-web-con-magic-patterns.md
+
+## Banco de embudos quiz cazados (03/12/2026)
+
+Caza pedida por Santiago: solo embudos quiz, 30+ ads activos, AR/BR/LATAM, nichos peso + ingresos extra + espiritualidad. Las 7 que pasaron, con su mecánica, están en `OUTPUTS/2026-12-03-caza-quiz-funnels-siete-ofertas.md`. Referencia de estilo del socio: `circuloastral.online`, `retratosdelalma.app`, `vuelvetuex.com`, `metodo-calistenia-asiatica.online`, `julifitness.lat`, `test.caminata-oriental.com`, `planmetodo217.com`, `taichi-yoga-en-silla.profeloretorti.com`.
+
+**Lo que tienen en común las 7 primeras pantallas** (el patrón a copiar, ver [[quizzes-reglas-de-armado]]):
+
+1. **Una sola pregunta por pantalla, sin header ni menú.** Ninguna tiene logo navegable ni nada clicable que no sea una respuesta.
+2. **El paso 1 no pide datos, pide un clic:** tu signo (12 botones), tu edad en 4 rangos, una carta de tarot entre 10, o un Sí/No. Los datos personales (nombre, fecha de nacimiento) vienen recién cuando ya está metido.
+3. **Contador de avance explícito:** "Passo 1 de 8" o barra de progreso en 6 %.
+4. **Promesa de duración en la primera línea:** 30 segundos, 1 minuto, "2 breves preguntas".
+5. **Escasez aplicada al quiz, no al producto:** *"solo un test gratuito por persona"*, *"oportunidad disponible apenas hoy <fecha de hoy>"*. Es la variante que no habíamos usado.
+6. **Prueba social con número raro:** "más de 50.638 personas ya descubrieron su ángel", "98 % de satisfacción".
+7. **Sello de privacidad debajo del quiz:** "tus respuestas son 100 % anónimas", "protegidas con encriptación avanzada". Reemplaza la confianza que daría una cara.
+
+**Dónde vive el embudo quiz y dónde no:** espiritualidad lo usa casi exclusivamente (ángel de la guarda, numerología, tarot, alma gemela); bajar de peso lo usa con la fórmula *mecanismo exótico + "seleccioná tu edad"*; en ingresos extra está casi vacío y la única variante que funciona es el **quiz de selección** ("¿calificás para el acceso gratuito?"), que no promete plata sino admisión.
+
+## Relacionado
+[[caza-de-ofertas]] · [[quizzes-reglas-de-armado]] · [[circulo-astral]]

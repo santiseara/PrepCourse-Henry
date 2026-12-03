@@ -731,3 +731,31 @@ Santiago: *"mismas indicaciones que te di en la última investigación… No qui
 4. **Trampa técnica: el `facebook.com/<id>` del link de la tarjeta NO es el `page_id` de la Biblioteca** (es el id del perfil nuevo y `view_all_page_id` devuelve 0). El `page_id` real sale del JSON: enganchar `fetch` antes de scrollear y emparejar `"page_id"` con `"page_name"` en las respuestas.
 5. **"Book" en inglés puede ser papel:** The Lost Skills of Independence (990 ads, 5 meses) vende un paperback con envío. Siempre abrir la landing antes de contar como infoproducto.
 6. Las apps (NatureCraft, Magical dream, Wls-003) aparecen con 160-1.100 ads en `ready-made templates` y `materials list`: se tiran por el dominio del botón (`onelink.me`, `adjust.com`, Play Store).
+
+## Cazar embudos quiz: el método por dominio (registro 03/12/2026)
+
+Pedido de Santiago: *"únicamente ofertas de quiz … mínimo 30 anuncios … mayormente las vas a encontrar en Argentina y en Brasil … bajar de peso, ingresos extra y espiritualidad … mínimo 7 … y no me mandes nada que ya me hayas mandado"*. Resultado: `OUTPUTS/2026-12-03-caza-quiz-funnels-siete-ofertas.md`.
+
+**La regla nueva: en una caza de quiz, la unidad no es la fanpage, es el DOMINIO de destino.** Un embudo quiz rota fanpages (Calistenia Militar corre con 2, Meno Argentina con 4) pero mantiene una sola landing. Contar por página subestima el arsenal y pierde a los que se esconden.
+
+### Cómo se cuenta y se descubre (técnica verificada)
+
+1. **Descubrir:** búsqueda en la Biblioteca por frase exacta del copy (`search_type=keyword_exact_phrase`) cruzando footprint de quiz × nicho, con `country=AR|BR|MX` e `is_targeted_country=true`. Después **agrupar los resultados por dominio del link de destino** y ordenar por volumen.
+2. **Contar:** `q=<dominio>&country=ALL&search_type=keyword_unordered`. El total de esa búsqueda es el arsenal real de la oferta, sumando todas sus fanpages. Es exactamente lo que manda el socio en sus links.
+3. **Verificar (no se puede saltear):** abrir la landing. **De 20 candidatas con 30+ ads, solo 7 eran quiz de verdad.** El resto eran páginas de venta directa, catálogos Shopify, suplementos o blogs de arbitraje. El dominio no lo dice: `masterclasstuttotico.com.br` (69 ads, 9 meses) es página de ventas, y `eureka.portaltrinity.com.br` también.
+4. Dato técnico: el HTML inicial de `facebook.com/ads/library` ya trae los anuncios embebidos (campos `link_url`, `page_name`, `start_date`, `collation_count`). Se pueden leer varias búsquedas por `fetch` desde una pestaña ya abierta en la Biblioteca, sin renderizar nada: es ~20 veces más barato que scrollear. **Tope: después de ~70 búsquedas seguidas Facebook devuelve HTML vacío** (no da error, da cero resultados) — ahí hay que frenar o cambiar a la API del conector.
+5. `collation_count` es la cantidad de creativos idénticos colapsados en una tarjeta: es la señal ③ de duplicación servida gratis.
+
+### Footprints de quiz que funcionan
+
+- **🇧🇷:** `faça o teste`, `teste de 1 minuto`, `faça o quiz`, `teste gratuito`, `seu anjo`, `anjo da guarda`, `numerologia`, `mapa astral`, `chama gêmea`, `tipo de corpo`, `sem academia`, `após os 40`, `ritual japonês`.
+- **🇦🇷/ES:** `hacé el test`, `haz el test`, `test de 1 minuto`, `test gratuito`, `tu ángel`, `carta astral`, `alma gemela`, `metabolismo lento`, `plan personalizado`, `sin gimnasio`, `después de los 40`, `volver con tu ex`, `cuánto podés ganar`.
+- **Solo traen ruido:** `quiz` suelto (cae todo el mundo anglo), `responda 3 perguntas` (puro servicio local brasileño: contadores, abogados, inmobiliarias), `vercel`/`lovable`/`railway` como footprint técnico (los quiz que escalan usan dominio propio), y cualquier keyword de nicho sin cruzar con footprint de quiz.
+
+### Lo que dice el mercado (hallazgo del 03/12)
+
+- **El embudo quiz es un embudo de espiritualidad.** 4 de las 7 ofertas limpias son de ángeles, numerología o tarot. Las dos mecánicas probadas: *elegí tu signo* (12 botones) y *elegí una carta* entre 10 cartas de tarot dibujadas en pantalla.
+- **El par BR→ES ya está corriendo adentro del nicho:** el mismo quiz de ángel de la guarda está en portugués (`testedosanjos.misteriosdaalma.com`, 31 ads, 36 días) y en español (`miangel.store`, 76 ads, 12 días). El hispano escala más rápido. Arbitraje de sofisticación en vivo.
+- **En bajar de peso el quiz está tomado**, pero no por infoproducto: apps globales (BetterMe, WalkFit, Welmi, WiseMeal), coaches con cara y suplementos físicos (MenLab 193 ads, Meno Argentina 109). Lo modelable es *mecanismo exótico + "seleccioná tu edad"*.
+- **En ingresos extra el quiz es celda casi vacía:** una sola oferta real (`quiz.mundoartesanal.site`). El giro que funciona ahí es el **quiz de selección** — no promete plata, promete admisión al acceso gratuito.
+- **La marca personal se cuela igual en el quiz:** `ar.ramainfinito.com` (39 ads) y `avaliacaogratuitapaizao.com.br` (59 ads) son quiz impecables que se descartan solo al abrir la landing y ver el Instagram del dueño. El `page_name` no alcanza: hay que mirar la landing.

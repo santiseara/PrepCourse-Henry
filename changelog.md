@@ -1,3 +1,26 @@
+## 2026-12-03 · Caza de embudos quiz: 7 ofertas nuevas
+
+- Pedido: solo embudo quiz, 30+ ads activos, AR/BR/LATAM, nichos peso + ingresos extra + espiritualidad,
+  mínimo 7, nada repetido. Referencia de estilo: las 8 del socio (circuloastral, retratosdelalma, vuelvetuex,
+  calistenia asiática, julifitness, caminata oriental, planmetodo217, taichi en silla).
+- ~70 búsquedas en la Biblioteca (AR, BR, MX), ~2.600 anuncios leídos, agrupados por **dominio de destino**
+  (no por fanpage: el quiz rota páginas y mantiene una sola landing).
+- **Las 7:** `testedosanjos.misteriosdaalma.com` (31 ads, 36 d), `meutestenumerologico.com.br` (49 ads, 132 d),
+  `miangel.store` (76 ads, 12 d), `quiz-brasil-production.up.railway.app` (tarot, 53 ads, 18 d),
+  `calisteniamilitar.site` (33 ads, 134 d, 2 fanpages), `metodogluteosfit.site` (27 ads, 37 d),
+  `quiz.mundoartesanal.site` (31 ads, 88 d). Más 2 extra de reconquista.
+- 🔎 **De 20 candidatas con 30+ ads, solo 7 eran quiz de verdad.** El resto: páginas de venta (TuttoTico 69 ads
+  y 9 meses, Portal Trinity R$37), suplementos físicos (MenLab 193, Meno Argentina 109), apps globales y blogs
+  de arbitraje. El dominio no lo dice: hay que abrir la landing.
+- 📌 Hallazgos: el embudo quiz es un embudo de **espiritualidad**; el mismo quiz de ángel corre en portugués y
+  en español y el hispano escala más rápido; en ingresos extra está casi vacío y el giro que funciona es el
+  **quiz de selección** ("¿calificás para el acceso gratuito?").
+- 🛠️ Técnica nueva: el HTML inicial de la Biblioteca ya trae los anuncios embebidos (`link_url`, `page_name`,
+  `start_date`, `collation_count`) — se leen varias búsquedas por `fetch` sin renderizar. Tope real: ~70
+  búsquedas seguidas y Facebook empieza a devolver HTML vacío sin dar error.
+- Wiki: `quiz-funnel.md` (banco de ofertas + los 7 patrones de la primera pantalla) y `caza-de-ofertas.md`
+  (método por dominio, footprints que funcionan y los que son ruido).
+
 ## 2026-12-02 (noche VI) · Círculo Astral: el checkout real en los 4 CTAs
 
 - Santiago pasó `https://circuloastral.impultienda.ar/checkout`. **El subdominio es `circuloastral`, sin

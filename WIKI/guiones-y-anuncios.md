@@ -1149,3 +1149,29 @@ del gancho. Ahora, en cada bloque `replace` de difflib se emparejan posicionalme
 **Un defecto real que apareció en el control:** el cierre del v3 lo decía dos veces y cambiado
 («Yo echándose leche como bebé. Leche como una tonta.»). Eso no se corta, se regenera: línea
 reescrita más simple y un poco más larga, salió limpia a la primera (US$ 0,60).
+
+### 🆕 2026-12-03 · Seis cosas medidas montando los 10 ads de avatar de [[retrato-del-amor]]
+
+1. **Los silencios se sacan DESPUÉS de HeyGen, cortando audio y video juntos** (`.taller/apretar.py`).
+   Avatar IV deja pausas de 0,4-0,6 s entre frases aunque la voz venga apretada. Se busca con
+   `silencedetect=-35dB:d=0.30`, se dejan 0,12 s a cada lado y **cada borde se redondea a la grilla de
+   25 fps (0,04 s)**: si no, el audio se corre un cuadro por corte y a los 30 cortes se nota en los labios.
+   Los 10 bajaron entre 5 y 11 s (87,7 → 80,4 en el más largo) y quedaron con 0 pausas de más de 0,32 s.
+2. **Cada corte de pausa es un cambio de plano**, si no se ve el salto de la cara. Los planos alternan
+   dos encuadres (abierto 1,11× / cerca 1,34×), y los bordes del b-roll y del desenfoque se pegan al corte
+   más cercano (hasta 0,65 s). El montador imprime `cortes a la vista: [...]` y tiene que dar vacío; con
+   un plano mínimo de 0,6 s quedaban 4 a la vista en dos videos: el mínimo bajó a 0,4 s.
+3. **Whisper sin `initial_prompt`**: con el guion como prompt se salteó 11 s enteros del video 1 (dio las
+   palabras por "ya dichas"). El texto se alinea después contra el guion con difflib.
+4. **Cada tramo del pool de b-roll se revisa en TODA su ventana**, no solo en el primer cuadro: el mismo
+   clip de lápiz tenía un recuadro PiP a los 3 s y una toma del cuarto a los 8,6 s. El pool guarda
+   `[archivo, desde, largo_limpio]` y el elegidor solo usa un tramo si cubre el corte.
+5. **Cuando TikTok no da (yt-dlp falló 3 de 40), b-roll con Veo** `veo3.1-fast` a US$ 0,60 el clip,
+   y se revisa igual: uno salió con una franja negra y se tiró.
+6. **El subtítulo de abajo se corta cuando arranca el desenfoque del CTA**, y la flecha entra en el mismo
+   cuadro que el desenfoque: si no, queda medio segundo de "con vos" abajo sobre un fondo ya borroso.
+7. **⚠️ Cada tramo del montaje se corta en cuadros exactos** (`-frames:v`, con los bordes redondeados a la
+   grilla de salida), nunca con `-t` en segundos sueltos. Con `-t` cada tramo perdía una fracción de cuadro
+   y, con 23-35 tramos, **el video terminaba 0,26 s adelantado al audio**: los labios se despegan y el
+   desenfoque del CTA entra antes que la flecha. Se detectó mirando 5 cuadros alrededor del CTA; se mide
+   sumando la duración real de cada tramo contra la planeada.

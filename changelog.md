@@ -1,3 +1,9 @@
+## 2026-12-03 · Retrato del Amor: tanda de 10 anuncios con Marta
+
+- 10 ads de avatar (HeyGen Avatar IV + voz Leda a 1.20) con los guiones clonados del competidor. Son 10 por pedido de Santiago: el tope normal es 6.
+- Silencios recortados después de HeyGen, con audio y video cortados juntos sobre la grilla de 25 fps, y 0 cortes a la vista. Verificados los 10: 0 cuadros negros, 0 pausas de más de 0,32 s, −14 LUFS.
+- Sumadas 6 cosas medidas a `WIKI/guiones-y-anuncios.md` y una sección de anuncios a `WIKI/retrato-del-amor.md`. Videos en `~/Desktop/retrato-del-amor/anuncios/` y en Drive.
+
 ## 2026-12-03 · Retrato del Amor: el quiz ya no retoma donde quedó
 
 - Corrección de Santiago: al recargar quedaba clavado en "Subí el volumen". Ahora siempre arranca de la portada; la única excepción es volver del checkout (menos de 30 min), que muestra la oferta de salida.

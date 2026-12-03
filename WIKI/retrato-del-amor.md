@@ -43,6 +43,13 @@
 - **Empaquetado (3/12):** `empaquetar_retrato.py` arma un solo archivo de **1,22 MB**, con las fuentes y el audio embebidos (a 40 kbps mono). Las 16 imágenes y los 6 videos van por URL de *Recursos*, porque con las imágenes adentro pesaba 1,87 MB. Se probó con URLs locales y con un recorrido entero: 0 errores, y el destino es el checkout real con UTMs. **Subidas a Recursos (3/12)** por Santiago, tienda `828ca677-…`: los links están en `recursos.json`, y el .txt final (1,23 MB) se probó con esos links reales en un recorrido entero: fotos, videos y checkout andan.
 - **El producto:** el original entrega el retrato en una app propia. ¿Qué recibe la clienta acá (PDF con el retrato nítido, el lugar y el nombre)?
 
+## 🎬 Anuncios (tanda de 10, 2026-12-03)
+- **Pedido:** 10 ads con el avatar de Marta clonando los guiones del competidor (*"sus mismos anuncios… pero distintos. No inventemos la rueda"*). Son 10 porque Santiago lo pidió: el tope normal es 6 por tanda.
+- **Guiones:** `OUTPUTS/2026-12-03-guiones-retrato-del-amor.md`. Hooks distintos: llama gemela "ya se cruzó", señal antes de Navidad, "si yo me muriera mañana", la escéptica, "un hombre llorando con tu foto", el del buen día, "las cartas me mostraron por qué se mantiene lejos", "si te quedaste sola", "guardá esto para vos" y "pará todo".
+- **Pipeline:** voz Leda (Google AI) a 1.20 → HeyGen Avatar IV 720p, un look de Marta por video → `apretar.py` (pausas) → `montar.py N` (planos alternados, b-roll anclado a palabras, desenfoque + flecha en cada "Tocá", subtítulos de 2-3 palabras, música con ducking, −14 LUFS) → `verificar.py` (negro, pausas, LUFS, orden de palabras, hoja de contacto).
+- **Costo:** HeyGen ≈ 85 créditos; ApiMart ≈ US$ 5,53 (looks ≈ 0,13 + 9 clips de Veo para b-roll 5,40).
+- **Dónde:** `~/Desktop/retrato-del-amor/anuncios/` (los 10 MP4 finales) y el taller en `~/Desktop/retrato-del-amor/.taller/`. Copia comprimida en Drive → *Ebook Retrato del Amor (AR) / Videos terminados*.
+
 ## Relacionado
 [[quizzes-reglas-de-armado]] · [[circulo-astral]] · [[apimart]] · [[quiz-funnel]]
 

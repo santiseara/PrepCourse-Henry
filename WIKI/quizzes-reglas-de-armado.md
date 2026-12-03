@@ -1,4 +1,50 @@
 # Quizzes: reglas de armado (checklist viva)
+
+### 🆕 2026-12-03 · Un quiz `custom_html` de ImpulTienda es un documento ENTERO adentro del `<body>` del vendedor
+El quiz de [[reset-de-cortisol]] (`julifitness.lat`) no es el motor de la plataforma (no hay `quiz-data` ni
+`q-home.css`): es la hermana de la familia `custom_html`. Se reconoce por `<body data-template-style="custom_html">`
+y porque **adentro hay un segundo `<!DOCTYPE html><html lang="es-AR">` completo**, con su `<head>`, su `<style>` y su
+`<script>`.
+- **Se recorta del segundo `<!DOCTYPE html>` hasta el PRIMER `</html>`**, no hasta el último: después del cierre del
+  quiz la tienda sigue con sus `<input type="hidden">` (`store-id`, `store-currency`, `upsells-flow`) y su propio
+  `</html>`. Cortar por el último se trae media plataforma.
+- Todo el entregable sale de ahí: 364 líneas, 63 KB, cero dependencias. **El entregable es su motor con nuestros
+  textos**, igual que la regla del 14/11.
+- 🐞 **`cdn.impultienda.ar` SÍ contesta a `curl`** si va con User-Agent de navegador **y `-e` con el dominio de la
+  tienda**: las 17 fotos bajaron a la primera. La regla del 30/11 (bajarlas desde su Chrome) sigue siendo el plan B,
+  no el primer intento. **El control no cambia:** `file img/*` tiene que decir *Web/P image*, nunca *HTML document*.
+
+### 🆕 2026-12-03 · ⛔ El pie legal del competidor NO se clona: son los datos de otra empresa real
+El quiz de `julifitness.lat` termina con un bloque legal de 3 modales (términos, privacidad, reembolso) con la
+**razón social, el domicilio en Miami, el teléfono y el correo de soporte de ORIGIN ESTUDIO LLC**, y nombrando a
+Mercado Pago como procesador.
+- **Eso se borra entero antes de tocar nada más.** Copiarlo sería publicar una página que dice ser otra empresa y
+  manda sus reclamos al correo de ellos.
+- En su lugar va un **bloque neutro, sin datos de empresa**: aceptación de términos, pago seguro, producto digital
+  con entrega inmediata y el descargo de "no reemplaza la consulta con un profesional". Después se le pega el pie
+  legal propio de la tienda.
+- Vale para cualquier quiz o landing ajena: **el pie legal no es diseño, es identidad**.
+
+### 🆕 2026-12-03 · 🐞 El precio del competidor lleva un espacio DURO: `AR$\xa019.999`
+Los pares de localización de [[reset-de-cortisol]] fallaban en el `priceBox()` sin motivo aparente: el archivo dice
+`AR$\xa079.999`, con un **espacio de no separación**, y yo había tipeado un espacio común.
+- **Regla: un par que incluya un precio, una unidad o un `·` se copia del `repr()` de la línea**, nunca se tipea a
+  mano. Es la hermana de la regla de las clases con tilde del 2/12: lo que no se ve es lo que rompe el barrido.
+- De paso, el arreglo definitivo es no tener el precio escrito: pasó a `CONFIG.PRECIO`, `PRECIO_VIEJO`, `AHORRO` y
+  `OFF`, y el markup lo concatena. Así se cumple sola la regla del 19/11 (el precio no vive en 15 lugares).
+
+### 🆕 2026-12-03 · El barrido de LATAM se cierra recorriendo el quiz DOS veces, una por género
+[[reset-de-cortisol]] se bifurca por género en el paso 0 y las historias, las fotos y media docena de textos cambian.
+- **El sweep se corre con `F.gender='female'` y otra vez con `'male'`**, concatenando el `innerText` de las 58
+  pantallas: 24 KB de texto renderizado donde se buscan los 52 marcadores (voseo + léxico + ciudades + AR$).
+  Con un solo género, los testimonios del hombre (*"Con mi mujer…"*, *Jorge, Córdoba*) no aparecen nunca.
+- **El mismo recorrido mide el desborde a 390 px** dentro de un `<iframe>` (regla del 27/10) y los `naturalWidth===0`.
+  Acá: 58 × 2 pantallas, 0 desbordes, 0 fotos rotas, 0 errores de consola.
+- **Y después se camina de verdad, con clicks**, no solo renderizando: es lo único que prueba que la rueda de edad,
+  los `multi` con `min`, los popups de la pantalla de carga y la raspadita dejan pasar. El caminador raspa el canvas
+  por código (`globalCompositeOperation='destination-out'` sobre los 280×280) y contesta los popups con
+  `document.querySelector('.pop button').click()`.
+
 ### 🆕 2026-12-02 · Un quiz con SISTEMA DE TEMAS: la piel no está en el markup, está en `html[data-tema]`
 El original de [[circulo-astral]] se ve **azul medianoche con filete champán** y en su HTML no hay un solo
 color oscuro: el documento está escrito con el violeta `#8800A3` y clases de Tailwind. La piel entra por

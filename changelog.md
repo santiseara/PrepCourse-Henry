@@ -1,3 +1,26 @@
+## 2026-12-03 · Reset de Cortisol: el quiz de julifitness clonado a LATAM en neutro
+
+- Pedido: *"hacéme exactamente este mismo quiz, pero lo voy a tirar en LATAM, ponele el acento neutro"* sobre
+  `julifitness.lat` (una de las 8 referencias del socio de la caza de ayer).
+- **Qué es:** quiz de **58 pantallas** tipo Yazio/Noom que vende un plan de comidas de 12 semanas para "bajar la
+  panza de cortisol". Sin VSL. ImpulTienda `custom_html`, tienda `resetdecortisol`, de ORIGIN ESTUDIO LLC,
+  AR$ 19.999 de 79.999.
+- **Entregado:** `~/Desktop/Reset de Cortisol LATAM/landing/reset-cortisol-quiz-LATAM.txt` (**448 KB**, un solo
+  archivo, 17 fotos embebidas, ya en el portapapeles) + `PRUEBA.html` + copia en
+  `OUTPUTS/2026-12-03-quiz-reset-cortisol-LATAM.html` + los dos scripts en `OUTPUTS/scripts-quiz/reset-cortisol-latam/`.
+- **Localización:** 77 pares con `assert` (voseo → tuteo neutro, palta/manteca/panceta/carne vacuna/TACC/talle/
+  panza/súper/mail/compu/cachetes/"y pico"/"todo bárbaro", el **mate** afuera) y los 10 testimonios mudados a
+  Bogotá, Guadalajara, CDMX, Lima, Santiago, Monterrey, Quito, Medellín, Guayaquil y Puebla.
+- **Nuestro, no del original:** precio en `CONFIG` (US$ 60 → **US$ 12**, mismo 80% OFF de la raspadita),
+  `LINK_CHECKOUT` relativo con UTMs y `fbclid`, `ligarCTAs()` idempotente sobre los 5 CTAs de la oferta, y el
+  **pie legal de ORIGIN ESTUDIO LLC borrado** y reemplazado por uno neutro sin datos de empresa.
+- **Verificado en su Chrome:** las 58 pantallas renderizadas en los dos géneros (0 fotos rotas, 0 desbordes a
+  390 px, 0 errores de consola), el quiz caminado entero con clicks reales hasta la oferta, y los 5 CTAs
+  aterrizando en `/checkout` con los 2 parámetros puestos.
+- 📌 Pendiente: el link real del checkout y el precio definitivo (se cambian en una línea del `CONFIG`).
+- WIKI: nueva `reset-de-cortisol.md` + 4 reglas nuevas en `quizzes-reglas-de-armado.md` (el documento anidado del
+  `custom_html`, el pie legal ajeno que no se clona, el `AR$\xa0` del precio y el barrido por los dos géneros).
+
 ## 2026-12-03 · Caza de embudos quiz: 7 ofertas nuevas
 
 - Pedido: solo embudo quiz, 30+ ads activos, AR/BR/LATAM, nichos peso + ingresos extra + espiritualidad,

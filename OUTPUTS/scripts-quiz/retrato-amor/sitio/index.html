@@ -1067,7 +1067,7 @@ TELAS.forEach(n=>{ const f=window[n]; window[n]=function(...a){ ev('tela_'+n); t
 const regrava=()=>{ try{ const g=JSON.parse(localStorage.getItem(RET)); if(g){ g.S=S; localStorage.setItem(RET,JSON.stringify(g)); } }catch(e){} };
 setInterval(regrava,2000); addEventListener('pagehide',regrava); document.addEventListener('visibilitychange',regrava);
 { const c0=capa; capa=function(){ try{ localStorage.removeItem(RET); }catch(e){} return c0(); }; }
-function retoma(){ let g; try{ g=JSON.parse(localStorage.getItem(RET)); }catch(e){} if(!g||!window[g.tela]||Date.now()-g.quando>RET_DIAS*864e5) return false;
+function retoma(){ let g; try{ g=JSON.parse(localStorage.getItem(RET)); }catch(e){} if(!g||g.tela!=='checkout'||!window[g.tela]||Date.now()-g.quando>30*6e4){ try{ localStorage.removeItem(RET); }catch(e){} return false; }
   let t=g.tela; if(t==='desenho') t='avisoSom';   /* voz não toca sozinha depois de recarregar: volta no "aumenta o volume" */
   run++; S=g.S||{}; $('top').hidden=!COM_TOPO.includes(t);
   if(t==='checkout') t=(S.dsVista?'guardado':'saida');   /* volvió del checkout de ImpulTienda sin comprar: la oferta de salida, como en el original */

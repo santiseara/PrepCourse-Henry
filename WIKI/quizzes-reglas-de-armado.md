@@ -1,5 +1,11 @@
 # Quizzes: reglas de armado (checklist viva)
 
+### ⛔ 2026-12-03 · El quiz NO retoma donde quedó: si cerrás o recargás, vuelve al principio (REGLA FIJA)
+Santiago, sobre [[retrato-del-amor]]: *"lo dejé en la slide subí el volumen, cerré, actualicé, y ahora siempre que lo abro me queda esa slide. Poné una regla de que cuando se cierra siempre vuelva al principio."*
+- El original brasileño guarda la pantalla en `localStorage` 7 días y al volver cae donde estaba. **No se clona**: el que vuelve tiene que ver la portada, y el que prueba el quiz no queda trabado en una pantalla.
+- **Única excepción:** si la pantalla guardada es `checkout` y tiene menos de 30 min (la persona fue a pagar y volvió con "atrás"), se muestra la **oferta de salida**. Cualquier otra cosa se borra y arranca de cero.
+- Checklist: después de empaquetar, guardar a mano una pantalla del medio en `localStorage`, recargar y ver la portada (`reload_test.py`).
+
 ### 🆕 2026-12-03 · Cambiar las manos (o la persona) de un video de Veo SIN mover el fondo: primer y último cuadro
 En [[retrato-del-amor]] los dos mini VSL son manos sobre una mesa, y **el quiz proyecta un canvas en la pantalla de
 una notebook del video con una homografía de coordenadas fijas**. Si se regenera el clip con un prompt, la notebook

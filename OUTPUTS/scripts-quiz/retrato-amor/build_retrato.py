@@ -208,6 +208,11 @@ P = [
   "const TELAS=['cartas','q1','apres','q2','nasc','mapa','quer','abre','padrao','olhar','virou','depo','avisoSom','desenho','borrado','data','papel','vsl','saida','guardado','checkout'];", 1),
  ("  if(t==='ck3') ckDev();\n", "  if(t==='checkout') t=(S.dsVista?'guardado':'saida');   /* volvió del checkout de ImpulTienda sin comprar: la oferta de salida, como en el original */\n", 1),
  ("const lista=['edna','prova',", "const lista=['edna','prova',", 1),
+ # 3/12, pedido de Santiago: el quiz NO retoma donde quedó. Si cerrás o recargás, arranca de cero.
+ # Única excepción: vuelve del checkout de ImpulTienda (pantalla 'checkout' guardada hace menos de
+ # 30 min) → la oferta de salida, como en el original. Cualquier otra cosa se borra y va a la portada.
+ ("function retoma(){ let g; try{ g=JSON.parse(localStorage.getItem(RET)); }catch(e){} if(!g||!window[g.tela]||Date.now()-g.quando>RET_DIAS*864e5) return false;",
+  "function retoma(){ let g; try{ g=JSON.parse(localStorage.getItem(RET)); }catch(e){} if(!g||g.tela!=='checkout'||!window[g.tela]||Date.now()-g.quando>30*6e4){ try{ localStorage.removeItem(RET); }catch(e){} return false; }", 1),
  ("function preDesenho(){ preVid('v/desenho_ini.mp4','v/desenho_loop.mp4','v/desenho_volta.mp4','a/desenho5-64.mp3'); }", "function preDesenho(){ preVid('v/desenho_ini.mp4','v/desenho_loop.mp4','v/desenho_volta.mp4','a/dibujo-64.mp3'); }", 1),
 ]
 

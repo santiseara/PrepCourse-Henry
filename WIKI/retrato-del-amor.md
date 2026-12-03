@@ -18,7 +18,7 @@
 - **Los dos mini VSL son solo manos** sobre una mesa de terciopelo rojo, con una notebook al fondo. En la pantalla de la notebook **el quiz proyecta su propio canvas del mapa astral con una homografía** (`TELA=[[234,142],[733,141],[727,443],[240,444]]` sobre un cuadro de 941×1672). Los videos son clips de Veo de 8 s que empalman: `desenho_ini` → `desenho_loop` (en bucle mientras habla) → `desenho_volta`, y `fala_a/b/c` en rueda para el recado.
 - **Subtítulos palabra por palabra** (5 por vez, la activa en dorado), con la tabla de tiempos escrita en el JS. El precio **aparece cuando la voz lo dice** (`PRECO_T`), con el video todavía andando.
 - **Oferta de salida:** si vuelve atrás desde el checkout, *"Esperá, mi amor"* con el precio bajado y *"el resto lo pongo yo de mi bolsillo"*; si lo rechaza, *"Queda guardado"*.
-- **Retoma:** cada pantalla se guarda en `localStorage` 7 días; si vuelve, cae donde estaba.
+- **Retoma:** el original guarda cada pantalla en `localStorage` 7 días. **En el clon se sacó (3/12, pedido de Santiago):** al recargar arranca de cero, salvo que vuelva del checkout en menos de 30 min, que ve la oferta de salida.
 
 ## 🇧🇷→🇦🇷 Lo que cambió en el clon (2026-12-03)
 - **Su HTML, su CSS y su motor sin tocar** (regla del 14/11): mismas animaciones, colores, abanico, mapa, cartas y el mismo A/B 50/50, ahora por `CONFIG.CARTAS_PCT` en lugar de su servidor.

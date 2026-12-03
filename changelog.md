@@ -1,3 +1,8 @@
+## 2026-12-03 · Retrato del Amor: el quiz ya no retoma donde quedó
+
+- Corrección de Santiago: al recargar quedaba clavado en "Subí el volumen". Ahora siempre arranca de la portada; la única excepción es volver del checkout (menos de 30 min), que muestra la oferta de salida.
+- Regla nueva en `WIKI/quizzes-reglas-de-armado.md`. Nuevo `.txt` en `~/Desktop/retrato-del-amor/` (1,23 MB), probado recargando en 3 pantallas.
+
 ## 2026-12-03 · Retrato del Amor: el quiz de la tarotista que dibuja, clonado a Argentina con Marta
 
 - Pedido: *"hagamos exactamente este mismo quiz, pero para Argentina"* sobre `retrato-amor.vercel.app`, con el avatar de Santiago en lugar de Edna, los dos mini VSL de manos y todas las opciones iguales.

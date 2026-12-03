@@ -1,5 +1,23 @@
 # Quizzes: reglas de armado (checklist viva)
 
+### 🆕 2026-12-03 · Cambiar las manos (o la persona) de un video de Veo SIN mover el fondo: primer y último cuadro
+En [[retrato-del-amor]] los dos mini VSL son manos sobre una mesa, y **el quiz proyecta un canvas en la pantalla de
+una notebook del video con una homografía de coordenadas fijas**. Si se regenera el clip con un prompt, la notebook
+se corre y el mapa queda flotando.
+- **Se editan los cuadros clave del ORIGINAL** (primero y último de cada clip; acá eran 3 poses distintas para 6
+  clips) con `gemini-nano-banana-2.1-ext`: *"replace ONLY the hands… keep EXACTLY the same positions… everything else
+  identical"*, con la foto del avatar como 2ª referencia. Los cuadros 2 y 3 llevan el 1º ya editado como referencia,
+  para que las manos y las joyas sean las mismas.
+- **Se anima con `veo3.1-fast` en modo `generation_type:"frame"` y dos `image_urls` (inicio y fin).** Así cada clip
+  arranca y termina en la pose del cuadro clave, los empalmes del motor (`CORTE`, el bucle, la rueda de 3 tomas)
+  siguen funcionando y **la notebook queda a 1-2 px**: no hubo que tocar `TELA`.
+- **Se mide, no se mira:** las esquinas de la pantalla con un umbral de oscuro en el tercio de arriba, y el cuadro de
+  empalme con la diferencia media contra el primer cuadro del bucle (acá el papel salía a los 7,70 s y no a los 5,83).
+- 🐞 **`subir()` de las skills manda el archivo con `curl -F file=@ruta`: una ruta con espacios (las fotos de WhatsApp)
+  da un 400 sin explicación.** Se copia antes a un nombre sin espacios.
+- 🐞 **Gemini TTS con un estilo de "señora pausada" sale a 130 palabras por minuto:** 74 s para un texto de 46. Se
+  recortan las pausas de más de 0,4 s (`silenceremove … stop_threshold=-35dB`) y recién ahí va el `atempo=1.30`.
+
 ### 🆕 2026-12-03 · ⛔ Podar un quiz largo se hace SACANDO PREGUNTAS. Las placas NO se tocan
 Primera entrega del recorte de [[reset-de-cortisol]]: saqué 14 pantallas, 4 de ellas placas de aliento
 (*"¡Ya vas por la mitad!"*, *"¡Ya casi terminamos!"*, *"¡Gracias por contarnos!"*, *"Tus metas crean tu realidad"*).

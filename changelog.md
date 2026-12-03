@@ -1,3 +1,11 @@
+## 2026-12-03 · Retrato del Amor: el quiz de la tarotista que dibuja, clonado a Argentina con Marta
+
+- Pedido: *"hagamos exactamente este mismo quiz, pero para Argentina"* sobre `retrato-amor.vercel.app`, con el avatar de Santiago en lugar de Edna, los dos mini VSL de manos y todas las opciones iguales.
+- Creado `WIKI/retrato-del-amor.md` y enlazado en el índice. Sumada una regla a `WIKI/quizzes-reglas-de-armado.md` (cambiar las manos de un video de Veo sin mover el fondo).
+- Entregado en `~/Desktop/retrato-del-amor/quiz/`. Las fuentes quedan en `OUTPUTS/scripts-quiz/retrato-amor/`.
+- Respuestas de Santiago: tarotista **Marta Ríos**, precio **16.990**, checkout en ImpulTienda (link pendiente) y voz a elección (se usó Leda).
+- Memoria: las preguntas van siempre en el diálogo para seleccionar.
+
 ## 2026-12-03 · Caza de embudos quiz, tanda 2 (parcial)
 
 - 4 ofertas limpias de un mínimo de 5; la Biblioteca limitó las búsquedas. Se retoma con la palabra clave QUIZ TANDA 2.

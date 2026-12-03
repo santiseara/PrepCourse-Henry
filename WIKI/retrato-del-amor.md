@@ -1,0 +1,51 @@
+# Retrato del Amor (quiz con tarotista que dibuja la cara)
+
+> Clon para **Argentina** del quiz brasileño `retrato-amor.vercel.app` ("Retrato do Amor", taróloga **Edna Soares**): la tarotista "dibuja la cara del hombre de tu vida" con tus respuestas y vende el retrato sin borrones. En el clon la tarotista es **Marta Ríos**, el avatar de Santiago, y el retrato sale **AR$ 16.990**. Clonado el 2026-12-03. (fuente: su HTML y sus assets, bajados el 2026-12-03)
+
+## Ficha del original
+| Campo | Valor |
+|---|---|
+| Mercado | 🇧🇷 Brasil |
+| Precio | R$ 37 · salida R$ 24,90 (en el código, un R$ 14,90 apagado el 28/10) |
+| Persona | **Edna Soares**, "taróloga há 24 anos · vista na TV" (señora negra con turbante) |
+| Motor | un solo `index.html` vanilla de 168 KB, sin framework, en Vercel, con `/api/site-quiz` propio |
+| Checkout | **adentro del quiz**: nombre + CPF + Pix con QR, generado por su servidor; entrega por un "aplicativo da Edna" con upsells |
+| A/B | `/api/site-quiz/config` → `cartas_pct: 50`: mitad arranca por un abanico de 10 cartas, mitad por "¿Cómo está tu corazón?" |
+
+## 🧠 Cómo está hecho
+- **17 pantallas:** (abanico de 10 cartas) → portada con la primera pregunta (3 opciones) → eco + presentación ("el dibujante de la policía") → cómo buscás el amor (3, el título cambia según la 1ª) → fecha de nacimiento → **mapa astral animado en canvas** → "¿le acerté?" → qué querés (3) → a qué no renunciás (3) → cómo te lastimás (3) → **3 cartas sobre la mesa** → la carta del Ojo → testimonio según la respuesta anterior → "subí el volumen" → **video del dibujo** → retrato borroso + 3 cartas de la Fecha → la hoja anotada → **recado (mini VSL)** → precio + "Acepto, universo".
+- **Cada respuesta "le da un pedazo de la cara"** (la sonrisa, el pelo y la frente, la expresión): la personalización es el mecanismo.
+- **Los dos mini VSL son solo manos** sobre una mesa de terciopelo rojo, con una notebook al fondo. En la pantalla de la notebook **el quiz proyecta su propio canvas del mapa astral con una homografía** (`TELA=[[234,142],[733,141],[727,443],[240,444]]` sobre un cuadro de 941×1672). Los videos son clips de Veo de 8 s que empalman: `desenho_ini` → `desenho_loop` (en bucle mientras habla) → `desenho_volta`, y `fala_a/b/c` en rueda para el recado.
+- **Subtítulos palabra por palabra** (5 por vez, la activa en dorado), con la tabla de tiempos escrita en el JS. El precio **aparece cuando la voz lo dice** (`PRECO_T`), con el video todavía andando.
+- **Oferta de salida:** si vuelve atrás desde el checkout, *"Esperá, mi amor"* con el precio bajado y *"el resto lo pongo yo de mi bolsillo"*; si lo rechaza, *"Queda guardado"*.
+- **Retoma:** cada pantalla se guarda en `localStorage` 7 días; si vuelve, cae donde estaba.
+
+## 🇧🇷→🇦🇷 Lo que cambió en el clon (2026-12-03)
+- **Su HTML, su CSS y su motor sin tocar** (regla del 14/11): mismas animaciones, colores, abanico, mapa, cartas y el mismo A/B 50/50, ahora por `CONFIG.CARTAS_PCT` en lugar de su servidor.
+- **Marta Ríos** en la cabecera, la portada, los testimonios y las voces. **Sin "vista en la TV" y sin la foto con Silvio Santos**: el original muestra a Edna abrazada al conductor en su programa. Es un aval falso de una persona real y no se clona (misma regla que la captura falsa del G1, 18/11). En su lugar va una foto de Marta en su cuarto con las cartas.
+- **Las manos se rehicieron con las de Marta** (piel clara, uñas bordó, anillo de piedra granate, brazalete dorado, mangas violetas con guarda dorada). Se editaron los **3 cuadros clave** del original con `gemini-nano-banana-2.1-ext` y se generaron los **6 clips con `veo3.1-fast` en modo primer y último cuadro** (`generation_type:"frame"`, dos `image_urls`). Así la mesa y la notebook quedan en el mismo lugar: las esquinas de la pantalla medidas en los clips nuevos quedaron a 1-2 px de las del original, y **`TELA` no se tocó**. Costo total: **US$ 3,66** (6 × 0,60 + 5 imágenes × 0,014).
+- **Voz: Leda** (Google AI, `gemini-3.1-flash-tts-preview`), elegida entre Gacrux, Despina, Leda y Vindemiatrix. Gemini la escuchó como una señora de 55-60 años rioplatense, 9/10 de natural. A 1.30 y con las pausas recortadas: dibujo 56 s, recado 94 s. Los tiempos por palabra salen de faster-whisper alineado contra el guion (3 y 9 tramos distintos), y **"dieciséis mil novecientos noventa" se muestra como `$16.990`**.
+- **La hoja anotada** se rehízo en castellano con la misma letra (*iniciales / signo: Virgo / altura: 1,78 m / encuentro: día 27, mes que viene*). Las cartas, el retrato borroso y la foto de la pareja no tienen texto: se reusan.
+- **Checkout:** se borró el Pix con CPF y la entrega por app. El botón sale a `CONFIG.CHECKOUT` (ImpulTienda) con los UTMs, `fbclid`, `ttclid` y `gclid`, y la oferta de salida aparece cuando vuelve del checkout (`pageshow` desde la caché, o `retoma()` con la pantalla `checkout` guardada).
+- **Precios:** `CONFIG.PRECIO = 16990` y `CONFIG.PRECIO_SALIDA = 11490`. El de salida es el mismo 67 % del original (24,90 / 37), porque Santiago no lo pasó.
+- Sin utmify ni sus píxeles; pixel de Meta opcional por `CONFIG.PIXEL_ID` (`AddToCart` cuando sale el precio, `InitiateCheckout` en el botón).
+
+## Verificado (2026-12-03)
+- Recorrido con clicks reales en Chrome headless a 390 px, **por las dos portadas y las 3 ramas de cada pregunta**: 0 errores de consola, 0 desbordes y 0 imágenes rotas. Las tres llegan a `/checkout?utm_source=…&fbclid=…`.
+- Oferta de salida: $16.990 tachado → **$11.490**, y a la segunda vuelta *"Queda guardado"*.
+
+## Dónde está
+- Sitio: `~/Desktop/retrato-del-amor/quiz/` (index.html + `i/`, `v/`, `a/`, `f/`; 5,1 MB).
+- Fuentes: `OUTPUTS/scripts-quiz/retrato-amor/`, con `build_retrato.py` (cerca de 100 pares con `assert` sobre su HTML), los clips, los cuadros clave, las voces y el caminador.
+
+## Preguntas abiertas
+- **El link de ImpulTienda** (Santiago lo pasa después) y si la salida tiene su propio checkout a $11.490.
+- **Empaquetado para ImpulTienda:** 1,5 MB como máximo. Los 6 videos (3,2 MB) van a *Recursos* por URL y los audios se embeben (1,2 MB), según las reglas del 18/11.
+- **El producto:** el original entrega el retrato en una app propia. ¿Qué recibe la clienta acá (PDF con el retrato nítido, el lugar y el nombre)?
+
+## Relacionado
+[[quizzes-reglas-de-armado]] · [[circulo-astral]] · [[apimart]] · [[quiz-funnel]]
+
+## Fuentes
+- https://retrato-amor.vercel.app/ (HTML, `precos.js` y assets, 2026-12-03)
+- Avatar de Marta: foto que pasó Santiago por WhatsApp, 2026-12-03

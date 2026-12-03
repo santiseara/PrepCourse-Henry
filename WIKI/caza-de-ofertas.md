@@ -759,3 +759,10 @@ Pedido de Santiago: *"únicamente ofertas de quiz … mínimo 30 anuncios … ma
 - **En bajar de peso el quiz está tomado**, pero no por infoproducto: apps globales (BetterMe, WalkFit, Welmi, WiseMeal), coaches con cara y suplementos físicos (MenLab 193 ads, Meno Argentina 109). Lo modelable es *mecanismo exótico + "seleccioná tu edad"*.
 - **En ingresos extra el quiz es celda casi vacía:** una sola oferta real (`quiz.mundoartesanal.site`). El giro que funciona ahí es el **quiz de selección** — no promete plata, promete admisión al acceso gratuito.
 - **La marca personal se cuela igual en el quiz:** `ar.ramainfinito.com` (39 ads) y `avaliacaogratuitapaizao.com.br` (59 ads) son quiz impecables que se descartan solo al abrir la landing y ver el Instagram del dueño. El `page_name` no alcanza: hay que mirar la landing.
+
+### Tanda 2 del mismo día: lo que se aprendió (03/12/2026)
+
+- **Los seguidores salen gratis del mismo HTML:** el campo `page_like_count` de cada anuncio. Floripa Calistenia parecía la mejor (644 ads) y cayó por 295 mil seguidores.
+- **El límite de la Biblioteca apareció después de unas 150 lecturas en la sesión.** El total de resultados se sigue devolviendo, pero sin anuncios adentro. Ahí se frena y se espera.
+- **Buscar en `WIKI/` y `OUTPUTS/` antes de abrir la landing:** el HIIT Dance ya estaba mostrado desde el 17/10.
+- Detalle y pendientes: `OUTPUTS/2026-12-03-caza-quiz-tanda-2-parcial.md`.

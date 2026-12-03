@@ -1,3 +1,8 @@
+## 2026-12-03 · Caza de embudos quiz, tanda 2 (parcial)
+
+- 4 ofertas limpias de un mínimo de 5; la Biblioteca limitó las búsquedas. Se retoma con la palabra clave QUIZ TANDA 2.
+- Creado `OUTPUTS/2026-12-03-caza-quiz-tanda-2-parcial.md`, sumado lo aprendido a `WIKI/caza-de-ofertas.md` y enlazado en el índice.
+
 ## 2026-12-03 · Análisis de Chef Bernadete Megumi (Brasil) para Argentina
 
 - Biblioteca, landings, checkout, 8 anuncios y VSL completo. Veredicto: no lanzarla así (público nikkei, marca personal, R$197).

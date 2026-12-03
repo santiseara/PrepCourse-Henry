@@ -1,3 +1,26 @@
+## 2026-12-03 · Protocolo de la Reconquista: el quiz del competidor clonado a Argentina
+
+- Pedido: *"quiero que hagamos este quiz para el mercado de Argentina… exactamente igual"* sobre
+  `protocolodelreconquista.shop`. Solo el quiz: el VSL se arma después.
+- **Qué es:** 12 pantallas (5 preguntas) + página de venta con VSL y oferta diferida, para hombres que quieren
+  volver con su ex. HTML propio del competidor, con VTurb, UTMify, test A/B, back-redirect y checkout de Kiwify:
+  nada de eso se clonó.
+- **Entregado:** `~/Desktop/protocolo-de-la-reconquista/landing/protocolo-reconquista-quiz.txt` (**770 KB**, un
+  solo archivo con las 35 imágenes embebidas, ya en el portapapeles) + `PRUEBA.html` + `imagenes/` + copia en
+  `OUTPUTS/2026-12-03-quiz-protocolo-reconquista.html` y los scripts en
+  `OUTPUTS/scripts-quiz/protocolo-reconquista/`.
+- **Decisiones de Santiago:** precio **AR$ 19.990 de 79.990**, experta propia **Renata Camargo**, todo argentino
+  y en voseo, y el link del checkout lo manda después.
+- **Lo que se rehizo:** las 10 capturas de chat con texto (a 2×, en voseo, con las fotos recortadas de las
+  originales), la tarjeta de Instagram de la experta (ahora en HTML), la nota de pago en pesos (antes decía
+  "US$ 19,90 se convierte a tu moneda"), el cartel del Bono 6 y su miniatura en el mockup (*CONTIGO* → *CON VOS*),
+  y los 7 bonos pasados a pesos (suman $80.300).
+- **Verificado:** 12 pantallas caminadas con clicks, 0 desbordes a 390 px, 0 imágenes rotas, 0 errores de consola;
+  los 6 CTA aterrizan en `/checkout` con los UTMs y el `fbclid`, y sin parámetros queda el link exacto; al recargar
+  vuelve siempre a la portada.
+- Creado `WIKI/protocolo-de-la-reconquista.md`, enlazado en el índice, y 4 reglas nuevas en
+  `WIKI/quizzes-reglas-de-armado.md`.
+
 ## 2026-12-03 · Retrato del Amor: tanda de 10 anuncios con Marta
 
 - 10 ads de avatar (HeyGen Avatar IV + voz Leda a 1.20) con los guiones clonados del competidor. Son 10 por pedido de Santiago: el tope normal es 6.

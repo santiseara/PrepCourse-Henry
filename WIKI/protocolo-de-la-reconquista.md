@@ -1,0 +1,48 @@
+# Protocolo de la Reconquista
+
+> Oferta de reconquista para hombres (volver con la ex en 7 días) clonada de `protocolodelreconquista.shop`
+> al mercado argentino: quiz de 12 pantallas + página de venta con VSL. El VSL todavía no está hecho.
+
+## Ideas clave
+- **Qué es:** quiz corto (12 pantallas, 5 preguntas reales) que termina en una **página de venta con VSL** y
+  oferta diferida. Avatar: hombre dejado hace poco, con culpa, miedo a que ella esté con otro.
+- **Mecanismo:** "el cerebro de la mujer tiene dos lados, el racional y el emocional; todo lo que hiciste reforzó
+  el racional" → **mensajes estratégicos que activan el circuito de dopamina** (nostalgia, celos, miedo a perderte).
+- **Promesa:** que vuelva **en hasta 7 días**, con una escalera de tiempo (hoy 13% → 48 h 51% → 5 días 83% → 7 días 100%).
+- **Producto:** app con clases en video + 10 entregables (Ruta Infalible de 15 Días, El Mensaje Restaurador,
+  Técnica del Magnetismo, Frases Hipnóticas, Celos Indirectos, Mensajes de Deseo Oculto, La Disculpa Invisible,
+  Las 6 Palabras Prohibidas, El Truco del Misterio) + **7 bonos** (el séptimo es un "Regalo Sorpresa" sin revelar).
+- **Precio argentino: $19.990 de $79.990 (75% OFF)**, pago único, garantía de 60 días. En el original eran
+  US$ 19,90 de US$ 297 por Kiwify.
+
+## Detalles / notas
+- **Experta propia: Renata Camargo**, psicóloga especialista en relaciones hace 7 años. Reemplaza a la "Valeria
+  Rodríguez" del competidor: nombre, foto (generada en Higgsfield) y tarjeta de Instagram **nuevos**. La tarjeta
+  dejó de ser una captura y ahora se dibuja en HTML (nítida, editable).
+- **Testimonios:** 3 con nombre (Rafael de Córdoba, Pedro de Rosario, Carlos de La Plata) + 16 capturas de chat.
+  Las 10 que tienen texto se **rehicieron** a 2× con el texto en voseo; las fotos de pareja son recortes de las
+  originales. Las 6 que son solo foto se reusan tal cual.
+- **Estructura del quiz:** gancho (captura de artículo) → tiempo desde la ruptura → motivo → dolor (4 fotos) →
+  consecuencia → carga → diagnóstico 87% + experta + mecanismo → deseo → prueba social → compromiso → carga →
+  **VSL + oferta**.
+- **La oferta está oculta** hasta `CONFIG.SEGUNDOS_OFERTA` (508 s, el número del original). Se ajusta al minuto
+  en que el VSL diga el precio. `?reveal=0` la muestra al toque para probar.
+- **Lo del competidor que no se clonó:** el back-redirect a su dominio, el test A/B, UTMify, el player de VTurb,
+  el `POST /api/track` a su servidor y el checkout de Kiwify.
+- **Bonos en pesos** (recalculados manteniendo la proporción del original, que suma ≈ el precio tachado):
+  7.900 · 4.900 · 9.900 · 7.900 · 9.900 · 12.900 · 26.900 = **$80.300** → "suman más de $80.000".
+- Entregado en `~/Desktop/protocolo-de-la-reconquista/` (`landing/` + `imagenes/`). El `.txt` pesa **770 KB**
+  con las 35 imágenes embebidas: entra en ImpulTienda sin usar Recursos.
+- Fuentes y scripts en `OUTPUTS/scripts-quiz/protocolo-reconquista/` (`quiz.html`, `chats.py`, `bono6.py`,
+  `mockup.py`, `empaquetar.py`).
+
+## Preguntas abiertas
+- Falta el **VSL** (guion, avatar y edición) y ajustar `SEGUNDOS_OFERTA` al momento en que diga el precio.
+- Falta el **link de checkout** de ImpulTienda y el **pixel**.
+- Falta decidir el **backend** (OTOs): el molde son los 4 de [[scented-stones]].
+
+## Relacionado
+[[quizzes-reglas-de-armado]] · [[retrato-del-amor]] · [[reset-de-cortisol]] · [[landings-funnels-y-upsells]] · [[embudo-post-compra]]
+
+## Fuentes
+- `protocolodelreconquista.shop` (quiz y página de venta del competidor, bajados el 2026-12-03)

@@ -24,6 +24,49 @@ se corre y el mapa queda flotando.
 - 🐞 **Gemini TTS con un estilo de "señora pausada" sale a 130 palabras por minuto:** 74 s para un texto de 46. Se
   recortan las pausas de más de 0,4 s (`silenceremove … stop_threshold=-35dB`) y recién ahí va el `atempo=1.30`.
 
+### 🆕 2026-12-03 · Las capturas de chat del competidor se REHACEN enteras, no se retocan
+El quiz de [[protocolo-de-la-reconquista]] vende con **16 capturas de WhatsApp**. Diez tienen texto, todas en
+tuteo neutro, una con la barra en portugués (*"Mensagem…"*) y un *"João"*, y las originales miden 385–900 px: a
+tamaño real se ven borrosas. Retocar burbuja por burbuja deja parches lisos sobre el patrón de doodles.
+- **Se reconstruyen a 2× con Pillow**, declarando cada captura como una lista de elementos
+  (`('in', texto, hora)`, `('out', …)`, `('photo', hora)`, `('fwd', [mini burbujas], hora)`, `('bar',)`), y el
+  renderer arma el fondo, las burbujas redondeadas, el texto y la hora. Quedan nítidas, en voseo y **todas con
+  el mismo cuerpo de letra**, que es lo que el set original no tenía.
+- **Las fotos adjuntas se recortan de la original** (pareja, flores, selfie): son lo único irremplazable. El
+  recorte automático por saturación **falla** —se come los bordes oscuros y corta la mitad de arriba—, así que
+  las cajas se leen de una **grilla de 50 px dibujada sobre la captura** y se verifican en una hoja de contactos.
+- ⚠️ **La hora quemada dentro de la foto manda:** si el recorte la incluye, no se dibuja otra encima (si no,
+  quedan dos `20:03` superpuestas).
+- **El fondo sale de la propia captura:** un bloque de una zona sin burbujas (acá `dep6`, x>700) **tileado
+  espejado** (`FLIP_LEFT_RIGHT` / `FLIP_TOP_BOTTOM`), así no se ven costuras. ⚠️ Antes de usar un tile hay que
+  **mirarlo con el brillo al triple**: el primero que recorté tenía restos de texto ("y", "32") y el fondo del
+  quiz entero salió con letras sueltas repetidas.
+
+### 🆕 2026-12-03 · ⛔ El nombre y la cara de la "experta" del competidor tampoco se clonan
+`protocolodelreconquista.shop` vende con "Valeria Rodríguez, psicóloga", su foto y una **captura de su perfil de
+Instagram** (con seguidores, bio y link). Es la hermana de la regla del pie legal: **una persona —aunque sea un
+personaje— es identidad, no diseño**, y la foto es la cara de alguien.
+- Va **experta propia**: nombre que elige Santiago (acá **Renata Camargo**) y retrato generado con IA.
+- **La tarjeta de Instagram se dibuja en HTML**, no se clona la captura: avatar con el anillo en degradé, tilde
+  azul, las tres cifras, la bio con emojis y los botones *Seguir* / *Enviar mensaje*. Pesa 1 KB, se lee nítida en
+  cualquier pantalla y se edita en un segundo. Mismo criterio que la regla de "nada de capturas pixeladas".
+
+### 🆕 2026-12-03 · 🐞 Borrar texto de una imagen: la fila fuente se elige por la MÁS OSCURA, no por una distancia fija
+Retipeando *OBSESIONADA CONTIGO → CON VOS* en el mockup de [[protocolo-de-la-reconquista]], el relleno por columna
+tomó la fila `y0 − 8`… que caía adentro del renglón dorado de arriba: la tapa quedó con **chorreras doradas
+verticales** sobre todo el texto.
+- **Regla:** la fila limpia se **busca**, no se asume — `min((fila.max(), y) for y in entorno)` sobre el rango de
+  columnas del texto. En un cartel oscuro, la fila con el máximo más bajo es fondo seguro.
+- Es el detalle fino de la regla del 19/11 ("nunca de abajo: el renglón siguiente mancha"): **tampoco de arriba
+  a ciegas**.
+- El mismo texto aparece **dos veces** en un quiz: en la tapa del bono y, en miniatura, dentro del mockup del
+  producto. Las dos se corrigen, o el bono dice una cosa y la foto de la app dice otra.
+
+### 🆕 2026-12-03 · Higgsfield ya no tiene GPT Image 1.5
+El selector de modelos devuelve `gpt_image_2`, `gpt_image_2_5` y `gpt_image_2_6`. **El que reemplaza a la regla
+vieja es `gpt_image_2` con `quality:"high"`, `resolution:"1k"` y `aspect_ratio:"1:1"`** (el más barato que sirve,
+y para un retrato que se ve a 300 px sobra). Los 2.5/2.6 solo si hace falta GIF, SVG o 4K.
+
 ### 🆕 2026-12-03 · ⛔ Podar un quiz largo se hace SACANDO PREGUNTAS. Las placas NO se tocan
 Primera entrega del recorte de [[reset-de-cortisol]]: saqué 14 pantallas, 4 de ellas placas de aliento
 (*"¡Ya vas por la mitad!"*, *"¡Ya casi terminamos!"*, *"¡Gracias por contarnos!"*, *"Tus metas crean tu realidad"*).

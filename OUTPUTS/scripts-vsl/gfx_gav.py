@@ -158,15 +158,29 @@ if INSERTOS:
         ruta, a_, b_ = spec.rsplit(":", 2)
         # los tiempos se dan sobre el CRUDO y se mapean al video ya recortado
         a_, b_ = mapa(float(a_)), mapa(float(b_))
-        ins_in.append(os.path.expanduser(ruta.strip()))
+        dur_i = max(0.25, b_ - a_)
         zw, zh = (int(W*1.14)//2)*2, (int(H*1.14)//2)*2
-        # el inserto entra escalado y se mueve despacio: una foto quieta en un ad se nota
         dx, dy = (zw-W)/2, (zh-H)/2
-        pre.append(f"[ins{k}]scale={zw}:{zh}:force_original_aspect_ratio=increase,crop={zw}:{zh},setsar=1[ip{k}];")
-        x = f"-{dx:.0f}+{dx*0.55:.0f}*sin((t-{a_:.2f})*0.45)"
-        y = f"-{dy:.0f}-{dy*0.45:.0f}*cos((t-{a_:.2f})*0.35)"
+        x = f"-{dx:.0f}+{dx*0.55:.0f}*sin(t*0.45)"
+        y = f"-{dy:.0f}-{dy*0.45:.0f}*cos(t*0.35)"
+        # REGLA 4/12: el paneo se renderiza APARTE, finito y ya a tamano final.
+        # Meter el PNG con -loop 1 y overlay por expresion dentro del grafo grande
+        # hacia que ffmpeg girara horas y escribiera un intermedio de 700 MB.
+        clip = f"{TMP}/{base}-ins{k}.mov"
+        run(["ffmpeg","-v","error","-y","-loop","1","-framerate",str(FPS),
+             "-t",f"{dur_i:.3f}","-i",os.path.expanduser(ruta.strip()),
+             "-filter_complex",
+             f"[0:v]scale={zw}:{zh}:force_original_aspect_ratio=increase,crop={zw}:{zh},setsar=1[z];"
+             f"color=c=black:s={W}x{H}:r={FPS}:d={dur_i:.3f}[bg];"
+             f"[bg][z]overlay=x='{x}':y='{y}'[o]",
+             "-map","[o]","-r",str(FPS),"-c:v","libx264","-crf","18","-preset","veryfast",
+             "-pix_fmt","yuv420p", clip])
+        ins_in.append(clip)
+        # se corre al momento justo con tpad (negro antes, que nunca se ve por el enable)
+        pre.append(f"[ins{k}]tpad=start_duration={a_:.3f}:start_mode=add:color=black,setsar=1[ip{k}];")
         sal_ = f"[oi{k}]" if k < len(INSERTOS)-1 else "[vi]"
-        pre.append(f"{ent}[ip{k}]overlay=x='{x}':y='{y}':enable='between(t,{a_:.2f},{b_:.2f})'{sal_};")
+        pre.append(f"{ent}[ip{k}]overlay=x=0:y=0:eof_action=pass:"
+                   f"enable='between(t,{a_:.2f},{b_:.2f})'{sal_};")
         ent = sal_
     FUENTE_V = "[vi]"
 
@@ -214,7 +228,7 @@ etq = "".join(f"[{k+1}:v]null[ins{k}];" for k in range(len(ins_in)))
 cadena = (etq + "".join(pre) + f"{FUENTE_V}ass={ass}:fontsdir={FUENTES}[v0];" + ";".join(filtros)
           + f";[vo]setpts=PTS/{VEL}[vf]")
 cmd = ["ffmpeg","-v","error","-y","-i",rec]
-for p_ in ins_in: cmd += ["-loop","1","-i", p_]
+for p_ in ins_in: cmd += ["-i", p_]
 for p_ in ov: cmd += ["-i", p_]
 cmd += ["-filter_complex", cadena, "-map","[vf]","-map","0:a",
         "-af", f"volume={gdb:.2f}dB,atempo={VEL},alimiter=limit=0.89",

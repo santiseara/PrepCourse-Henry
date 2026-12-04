@@ -428,3 +428,20 @@ Santiago, antes de reiniciar para cargar el MCP de HeyGen: *"Yo cierro la sesion
 - **Regla: cuando un trabajo se corta por el motivo que sea, antes de cerrar va un archivo `OUTPUTS/AAAA-MM-DD-estado-<oferta>.md`** con la palabra clave arriba de todo, por qué se cortó, **qué hacer al volver en orden numerado**, todo lo ya hecho con rutas absolutas, las decisiones que él ya confirmó, los créditos gastados y los que quedan, y lo que está pendiente de su OK.
 - La **palabra clave** es el nombre corto de la oferta en mayúsculas (acá **BUDINES**). Cuando él la escriba, lo primero que hago es leer ese archivo y la página de la wiki de la oferta, y seguir desde el paso 1 de la lista.
 - También se deja la página `WIKI/<oferta>.md` creada y enlazada en `index.md`, y se hace commit y push **antes** de que cierre: lo que no está commiteado no existe para la sesión que viene.
+
+### ⛔⛔⛔ 2026-12-04 · «Va bien» no se dice sin haber mirado si AVANZA
+Santiago, después de dos partes mías diciéndole que faltaba poco: *"Pero hace 2 horas me dijiste lo mismo, metele pata dios"*.
+Tenía razón: los dos montajes que faltaban estaban **trabados hace 3 horas** y yo le había contestado dos veces
+que iban bien, mirando sólo que el proceso **existiera** (`pgrep` daba vivo) y no que estuviera **progresando**.
+- 📏 **Regla: un proceso vivo no es un proceso que avanza.** Antes de decirle cómo va, se compara contra algo:
+  el **tamaño y la hora del intermedio** (`ls -la` del directorio de build), el `etime` del proceso, y lo que
+  tardó el mismo paso en los casos que SÍ terminaron. Si un paso que a los otros les llevó 2 minutos lleva 3 horas,
+  está roto, no lento.
+- 📏 **Todo trabajo en segundo plano va con vigilante que avise de los dos lados**: cuando termina **y** cuando
+  se desboca (un `Monitor` que mire el tamaño del intermedio contra un techo). Un job sin vigilante de freno
+  se transforma en tres horas perdidas que él descubre antes que yo.
+- 📏 **Nunca inventar la causa de una demora.** Le dije que el cuello de botella era la cama musical: era mentira,
+  no lo había medido. Si no está medido, se dice «no sé, lo miro».
+- 🧰 **Dos cosas de esta Mac que hicieron perder el primer relanzamiento:** `timeout` **no existe** (es `gtimeout`,
+  de coreutils), y en **zsh un glob sin coincidencias aborta el comando entero** — un `rm -f a* b* c*` donde
+  `c*` no matchea no borra **nada**. Para borrar por patrón: `find ... | xargs -r rm -f`.

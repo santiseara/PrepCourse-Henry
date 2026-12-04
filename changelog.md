@@ -1,3 +1,16 @@
+## 2026-12-04 — Gel de Arroz Violeta: tanda de 5 testimonios (v3)
+
+- **Arreglado un bug de `OUTPUTS/scripts-vsl/gfx_gav.py` que colgaba el montaje 3 horas**: los insertos de
+  foto entraban al grafo de ffmpeg con `-loop 1` (entrada infinita) y el paneo se calculaba con una expresión
+  por fotograma sobre el PNG a tamaño completo. Intermedio de 688 MB contra 22 MB de los videos sin inserto.
+  Ahora el paneo se pre-renderiza aparte, finito y a tamaño final, y entra con `overlay` de posición fija.
+  Respaldo del original en `gfx_gav.bak-insertos.py`.
+- `WIKI/guiones-y-anuncios.md`: regla nueva con el código del inserto correcto y la de montar de a uno.
+- `WIKI/como-trabajar-con-santiago.md`: regla ⛔⛔⛔ «va bien» no se dice sin haber mirado si avanza, más
+  `timeout` que no existe en esta Mac y el glob de zsh que aborta el comando.
+- `OUTPUTS/2026-12-04-guiones-testimonio-gel-arroz-violeta.md`: los 5 guiones de testimonio listos para copiar.
+- Los 7 renders de HeyGen rehechos con **Avatar IV** por la web (no por la API).
+
 ## 2026-12-04 (noche III) · Las fanpages de las 9 ofertas + regla fija
 
 - Santiago: *"Dame las páginas de Facebook, ya me cansé de pedírtelo."*

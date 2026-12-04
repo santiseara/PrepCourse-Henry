@@ -1294,3 +1294,37 @@ El hook se pierde en cada navegación: **se vuelve a poner en cada pantalla**.
 → Empezar → Subir foto → nombre → Continuar → Continuar → elegir cualquier voz → Usar esta voz`. La voz da
 igual porque el video va con nuestro WAV. Las voces de esa pantalla **tardan unos segundos en cargar**: si
 se hace clic antes, el botón "Usar esta voz" queda gris.
+
+## 🐞 2026-12-04 · Los insertos de foto: el paneo se renderiza APARTE o ffmpeg gira horas
+Montando los 5 testimonios de [[gel-arroz-violeta]]. Los dos videos **sin** inserto salieron en ~2 minutos
+cada uno; los tres **con** inserto quedaron 3 horas girando al 350 % de CPU y escribiendo un intermedio de
+**688 MB** (contra 22 MB de los buenos). Nunca iban a terminar.
+
+**La causa, en `gfx_gav.py`:** el PNG del inserto entraba al grafo grande como `-loop 1 -i foto.png`
+— una entrada **infinita** — y el paneo se calculaba con una **expresión por fotograma**
+(`overlay=x='...sin(t)...'`) sobre la imagen **a tamaño completo**. Overlay con x/y por expresión pierde el
+camino rápido y además hay que escalar el PNG gigante en cada frame.
+
+**La regla:** un inserto se **pre-renderiza una sola vez, finito y ya a tamaño final**, y entra al montaje
+como un clip de video con `overlay` de posición **fija**:
+
+```python
+# 1) el paneo, aparte, con -t (finito) y sobre un lienzo del tamaño del video
+run(["ffmpeg","-v","error","-y","-loop","1","-framerate",str(FPS),
+     "-t",f"{dur_i:.3f}","-i",foto,
+     "-filter_complex",
+     f"[0:v]scale={zw}:{zh}:force_original_aspect_ratio=increase,crop={zw}:{zh},setsar=1[z];"
+     f"color=c=black:s={W}x{H}:r={FPS}:d={dur_i:.3f}[bg];"
+     f"[bg][z]overlay=x='{x}':y='{y}'[o]",
+     "-map","[o]","-r",str(FPS),"-c:v","libx264","-crf","18","-preset","veryfast",
+     "-pix_fmt","yuv420p", clip])
+# 2) en el grafo grande: se corre al momento justo con tpad y se pega con overlay FIJO
+pre.append(f"[ins{k}]tpad=start_duration={a_:.3f}:start_mode=add:color=black,setsar=1[ip{k}];")
+pre.append(f"{ent}[ip{k}]overlay=x=0:y=0:eof_action=pass:enable='between(t,{a_:.2f},{b_:.2f})'{sal_};")
+```
+
+El negro del `tpad` no se ve nunca porque el `enable` sólo lo deja entrar en su ventana. Los insertos
+**ya no van con `-loop 1`** en la pasada 1: son clips de video, van con `-i` pelado.
+
+**Y los montajes van de a uno, no en paralelo.** Dos ffmpeg peleándose la CPU de la Mac tardan más que los
+dos en fila, y encima no se sabe cuál es el que está mal.

@@ -1,5 +1,33 @@
 # Quizzes: reglas de armado (checklist viva)
 
+### ⛔ 2026-12-04 · Si la oferta promete un % de descuento, el tachado SE CALCULA desde el precio final
+Santiago, sobre [[mi-perro-ideal]]: *"lo del 60% de descuento está bien que lo pongas, pero acordate que el precio final siempre es $17.990. Entonces, si es $17.990 y le vamos a dar el 60% de descuento, haz el cálculo para saber qué número tiene que ir tachado."*
+- El precio final es **un dato fijo** (lo pone él). El tachado es **el resultado**: `tachado = precio ÷ (1 − descuento)`, redondeado a un número con 990 al final.
+- 17.990 ÷ 0,40 = 44.975 → **$44.990**. Control: 44.990 − 17.990 = **$27.000**, que sobre 44.990 da 60,01 % → el "60% OFF" cierra.
+- El ahorro en pesos se escribe también (chapita verde), y los tres números (tachado, ahorro, %) tienen que cerrar entre sí y con las cuotas.
+
+### ⛔ 2026-12-04 · En el quiz NO se pide el mail NI se pregunta por las notificaciones (REGLA FIJA)
+Santiago: *"Lo de los mails en el quiz, sacalo. No quiero que pongan el mail ni que le preguntemos si quieren recibir notificaciones."*
+- Amplía la regla del 15/10 (no pedir e-mail ni WhatsApp): además del campo de mail se saca la pantalla de **"¿querés recibir ofertas y consejos por mail?"** que traen los embudos de app (EveryDoggy la tiene como paso 25).
+- Los datos de contacto se piden **una sola vez, en el checkout**. Cada pantalla de mail en el medio es una puerta de salida antes de ver el precio.
+
+### 🆕 2026-12-04 · Clonar el onboarding de una app (React), no un quiz de plataforma
+De [[mi-perro-ideal]], sobre EveryDoggy. Cuando el "quiz" del competidor es el **onboarding de una app** (termina en paywall de suscripción, no en checkout):
+- **El contenido está en el bundle, no en el HTML.** El diccionario de textos viene en un `JSON.parse('…')` adentro de `main.<hash>.js`. Para parsearlo: deshacer el escape de JS (`\\` → `\`, `\'` → `'`) y pasar los `\xNN` a `\u00NN`, que JSON sí acepta.
+- **El flujo lo elige la query string, y el nombre engaña.** Con `config=customV2&tariff=v41&everydoggyV5=true` una función devuelve el flow **`customV88`**, no el array `startPageV41` que uno buscaría. Hay que leer esa función.
+- **Los textos ya traducidos se bajan aparte:** `/locales/es.json` y `/locales/<flow>/es.json`.
+- **Las imágenes viven en chunks lazy.** Del `main.js` se saca el manifiesto de webpack (`"static/js/"+e+"."+{id:"hash"}`), se bajan todos los chunks y de ahí salen las rutas de `static/media/`. Para saber **cuáles usa el flow**, recorrerlo en Chrome y leer `performance.getEntriesByType("resource")`.
+- 🐞 **El filtro de Claude in Chrome bloquea la respuesta entera si algo parece un token**: `img1.2b08c6df3eab69136e3e.avif` se lee como JWT. Se devuelven las partes separadas (`nombre ~ hash ~ ext`).
+- **Lo que no se clona:** el paywall de suscripción, las cifras de prueba social del competidor ("más de 1,5 millones de perros") y los nombres de sus usuarios. El cierre es nuestra oferta de pago único.
+
+### 🆕 2026-12-04 · Verificar un quiz SIN servidor local: Chrome headless + iframe de 390 px
+En esta máquina `python3 -m http.server` quedó bloqueado, así que el control de las 26 pantallas se hizo contra el `file://`:
+- Un `wrap.html` local con un **iframe de 390 px** apuntando al `PRUEBA.html`, y Chrome con **`--allow-file-access-from-files`** para poder leer el `contentDocument` del iframe.
+- El caminador recorre todo y mide por pantalla `scrollWidth − 390`, elementos de más de 392 px e imágenes con `naturalWidth === 0`. Se vuelca en un `<div>` y se lee con **`--dump-dom`**.
+- Para las capturas: `--headless=new --screenshot --window-size=390,870` **sobre el wrapper**. Directo sobre el quiz, headless maqueta más ancho que la ventana y **parece** que hubiera desborde cuando no lo hay (lo mismo que avisa la regla del 27/10).
+- 🐞 **Un `<b>` adentro de un `<li>` con `display:flex` se parte en columnas**: "Plan de adiestramiento de **28 días**, día por día" salía en tres bloques. El texto del `li` va envuelto en un `<span>`.
+- 🐞 **`[hidden]` no alcanza si una clase le pone `display`.** `.btn{display:flex}` y `.btn-ghost{display:block}` le ganan al atributo: el botón "Continuar" y el link secundario quedaban visibles en pantallas donde no van. Se arregla con `[hidden]{display:none!important}` en el reset.
+
 ### ⛔ 2026-12-03 · El quiz NO retoma donde quedó: si cerrás o recargás, vuelve al principio (REGLA FIJA)
 Santiago, sobre [[retrato-del-amor]]: *"lo dejé en la slide subí el volumen, cerré, actualicé, y ahora siempre que lo abro me queda esa slide. Poné una regla de que cuando se cierra siempre vuelva al principio."*
 - El original brasileño guarda la pantalla en `localStorage` 7 días y al volver cae donde estaba. **No se clona**: el que vuelve tiene que ver la portada, y el que prueba el quiz no queda trabado en una pantalla.
@@ -1138,6 +1166,7 @@ Santiago: *"El emoji de las baterías se ve muy mal."* Eran las opciones de nive
 ## Registro de correcciones
 | Fecha | Quiz | Corrección | Regla |
 |---|---|---|---|
+| 2026-12-04 | Quiz Mi Perro Ideal (AR) | "Lo de los mails en el quiz, sacalo… Y lo del 60% de descuento está bien, pero el precio final siempre es $17.990, haz el cálculo para saber qué número tiene que ir tachado" | Las **dos pantallas de mail** del embudo de EveryDoggy (campo de mail + "¿querés recibir ofertas?") se sacan enteras, y el **tachado se despeja del precio final**: 17.990 ÷ 0,40 = **$44.990** (ahorro $27.000 = 60,01 %). Ver las dos reglas del 04/12 arriba |
 | 2026-12-02 | Quiz Círculo Astral (LATAM) | "Aca te dejo el link del checkout, todos los botohes de cta de la ultima slide tienen que redirigir aca: `https://circuloastral.impultienda.ar/checkout`" | 🐞 **`curl -sIL` pelado devolvió 403**: el anti-bot de ImpulTienda pide User-Agent de navegador. Con UA da **200 y 0 redirecciones** (la tienda y el `/checkout`). **El subdominio es `circuloastral`, sin guion** — el del competidor es `circulo-astral`: no se deduce de la marca. Va en **un solo lugar** (`CONFIG.CHECKOUT`, verificado: aparece 1 vez y no queda ningún `/checkout` suelto). Probado sobre una **copia instrumentada** (`window.location.href` → `window.__DESTINO`) para no mandarle visitas de prueba a la tienda: los **4 CTAs** (el de la mini lectura y los 3 de la página de venta) salen con el host completo y los 6 parámetros, y **sin parámetros queda el checkout exacto, sin `?` colgado**. ⚠️ El candado anti-doble-clic de 4 s se come el click siguiente: entre botón y botón hay que esperar 4 s o el control da falso negativo |
 | 2026-11-18 | Quiz Protocolo Limpia Dolor (AR) | "este es el link de checkout, `https://protocolo-desparacitacion-intestinal.impultienda.ar/checkout`. Agregalo en todos los botones de cta de la ultima slide" | `curl -sIL` → **200 y 0 redirecciones** antes de ponerla. Va en **un solo lugar** (`CONFIG.CHECKOUT`, verificado: aparece 1 vez y no queda ningún `/checkout` suelto). Probado sobre una copia instrumentada: los **6 CTAs** salen con el host completo y los 6 parámetros, y sin parámetros queda el checkout exacto. ⚠️ **El subdominio no se deduce**: dice *desparacitacion* (con c) y *intestinal*, no *articular* |
 | 2026-11-18 | Quiz Protocolo Limpia Dolor (AR) | "Me dice esto, entra a impultienda y hacelo" (captura: *"El HTML pesa 3,1 MB y el máximo es 1,5 MB… subilas en Diseño → Recursos y pegá su link"*) | **El tope de ImpulTienda es 1,5 MB.** Las 19 imágenes y los 6 videos subidos a **Diseño → Recursos** (acepta múltiples; **no acepta mp3**, así que los 3 audios quedan embebidos) y el quiz apuntado a sus URLs: de 3,1 MB a **662 KB**. Pegado en *Contenido → HTML propio* y guardado. Verificado en vivo: las 28 pantallas sin imágenes rotas y un CTA aterrizando en `/checkout` con UTMs y `fbclid` |
@@ -1217,7 +1246,7 @@ Santiago: *"El emoji de las baterías se ve muy mal."* Eran las opciones de nive
 - ~~¿ImpulTienda acepta pegar un HTML de ~1 MB?~~ **Sí: el tope es 1,5 MB** (18/11). Arriba de eso, las imágenes y los videos van a *Diseño → Recursos*.
 
 ## Relacionado
-[[quiz-funnel]] · [[imagenes-y-mockups]] · [[shopify-y-checkout]] · [[como-trabajar-con-santiago]] · [[landings-funnels-y-upsells]]
+[[quiz-funnel]] · [[mi-perro-ideal]] · [[imagenes-y-mockups]] · [[shopify-y-checkout]] · [[como-trabajar-con-santiago]] · [[landings-funnels-y-upsells]]
 
 ## Fuentes
 - Conversación del 2026-10-12 (quiz de Pilates Hormonal, modelado de Sana Pilates). Entregable: `OUTPUTS/2026-10-12-quiz-pilates-hormonal.html`

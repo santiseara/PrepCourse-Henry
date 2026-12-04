@@ -1,3 +1,24 @@
+## 2026-12-04 (noche) · Mi Perro Ideal: el quiz de perros, clonado de EveryDoggy
+
+Santiago preguntó si estaba hecho el quiz de la oferta de perros (no: lo único de perros era [[patitas-felices]], sin landing) y pasó el link del onboarding de **EveryDoggy**. Decidió: Argentina con voseo, marca **Mi Perro Ideal**, **$17.990**, y cierre como el original (regalo + oferta, sin VSL).
+
+**Qué se hizo**
+- Se desarmó el onboarding de EveryDoggy: el bundle de React, el flow real que sirve esa URL (`customV88`, 27 pantallas), los textos en español de `/locales/` y las imágenes repartidas en 68 chunks lazy.
+- **Quiz de 26 pantallas** en un solo HTML autocontenido, con el skin del original (crema `#FFFBF1`, violeta `#BA61FE`, Nunito) y 67 imágenes suyas embebidas en base64: 883 KB, bajo el tope de 1,5 MB de ImpulTienda.
+- La oferta se armó entera: maqueta del celular dibujada en CSS, caja de precio de lanzamiento, 4 bonos, 3 testimonios, sello de garantía en SVG, FAQ y dos CTA.
+- **Verificación completa** con Chrome headless (`python3 -m http.server` está bloqueado en esta máquina): las 26 pantallas en un iframe de 390 px, **0 desbordes y 0 imágenes rotas**, y los 4 CTA llevando al checkout con los UTM y el `fbclid` arrastrados.
+
+**Correcciones de Santiago registradas en [[quizzes-reglas-de-armado]]**
+- *"Lo de los mails en el quiz, sacalo"* → se sacan las **dos** pantallas de mail (campo + "¿querés recibir ofertas?"). Los datos se piden solo en el checkout.
+- *"El precio final siempre es $17.990, haz el cálculo para saber qué número tiene que ir tachado"* → **el tachado se despeja del descuento**: 17.990 ÷ 0,40 = **$44.990**, ahorro $27.000, 60 % OFF.
+
+**Archivos**
+- `WIKI/mi-perro-ideal.md` (nuevo) · `WIKI/quizzes-reglas-de-armado.md` (4 reglas nuevas + fila en el registro) · `WIKI/index.md` (tema, output y gap 1).
+- `~/Desktop/mi-perro-ideal/` → `landing/mi-perro-ideal-quiz.txt` (el que se pega en ImpulTienda, ya en el portapapeles), `landing/mi-perro-ideal-PRUEBA.html`, `landing/quiz.html` e `imagenes/` (67).
+- Copia en `OUTPUTS/2026-12-04-quiz-mi-perro-ideal.html`.
+
+🔴 **Falta el subdominio real del checkout** (hoy `/checkout` relativo) y el `PIXEL_ID` de Meta.
+
 ## 2026-12-04 (tarde, 3) · Gel de Arroz Violeta: música, velocidad y cortes de plano
 
 Santiago preguntó si los originales tenían música o b-roll. Se midió sobre sus archivos en vez de

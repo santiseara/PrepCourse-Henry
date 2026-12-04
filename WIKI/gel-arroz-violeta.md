@@ -75,3 +75,30 @@
 - Biblioteca de anuncios de Meta, página Dra. Hana Seo (`view_all_page_id=1347939248411717`), 2026-12-04
 - `gelarrozvioleta.impultienda.ar` y su checkout, 2026-12-04
 - Muestra de 11 creativos bajados en `~/Desktop/gel-arroz-violeta/espionaje/videos-hana/`
+
+## 🎬 2026-12-04 · La tanda de 5 testimonios (v3) — ENTREGADA
+
+Santiago, después de la primera tanda: *"lo que quiero que hagamos para los otros 5 es que sean 5 videos
+tipo testimonio… No hagamos todos iguales, vayamos variando los formatos."* Pidió explícitamente una mujer
+contando en retrospectiva que el método funcionó, **un antes y después de la cara**, y uno con **la mujer
+sentada y la coreana señalándole la cara**; y que el testimonio **no termine siempre en el testimonio**:
+en alguno la coreana cierra, en otro va el testimonio solo.
+
+| # | Archivo | Formato | Duración |
+|---|---|---|---|
+| T1 | `T1-la-amiga.mp4` | testimonio solo | 32,3 s |
+| T2 | `T2-veintiun-dias.mp4` | antes/después de la cara (inserto 0-9,2 s) | 33,8 s |
+| T3 | `T3-botox-casero.mp4` | testimonio + la coreana cerrando | 38,4 s |
+| T4 | `T4-donde-te-pasa.mp4` | la coreana señalándole la cara + testimonio cerrando | 37,6 s |
+| T5 | `T5-somos-hermanas.mp4` | testimonio solo, prueba social con la madre | 28,2 s |
+
+- **Originales** en `~/Desktop/gel-arroz-violeta/anuncios/videos-v3/`, crudos de HeyGen en `crudos/iv/`.
+- **Copias livianas (4,9-5,7 MB) subidas a Drive → Ebook Dami → Videos terminados**, con nombre por el
+  arranque del hook.
+- **Guiones** listos para copiar en `OUTPUTS/2026-12-04-guiones-testimonio-gel-arroz-violeta.md`.
+- Los 7 renders se hicieron con **Avatar IV por la web de HeyGen**, no por la API (ver [[guiones-y-anuncios]]).
+  T3 y T4 son dos videos concatenados con ffmpeg porque llevan dos personajes.
+- Cama musical medida a **21,5-21,9 dB bajo el habla** en los cinco; silencios recortados (entre 3,3 y 10,2 s
+  por video); placas de 3 palabras en mayúscula con la palabra clave en amarillo.
+- 🐞 **Lo que costó caro:** los tres videos con inserto de foto colgaron el montaje **3 horas** por un bug de
+  `gfx_gav.py` (ver la regla del 4/12 en [[guiones-y-anuncios]]). Arreglado: con el fix salen en ~2 minutos.

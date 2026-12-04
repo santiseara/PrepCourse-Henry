@@ -1,7 +1,7 @@
 # Protocolo de la Reconquista
 
 > Oferta de reconquista para hombres (volver con la ex en 7 días) clonada de `protocolodelreconquista.shop`
-> al mercado argentino: quiz de 12 pantallas + página de venta con VSL de 13 minutos. Quiz y VSL listos.
+> al mercado argentino: quiz de 12 pantallas + página de venta con VSL de 10:50. Quiz y VSL listos.
 
 ## Ideas clave
 - **Qué es:** quiz corto (12 pantallas, 5 preguntas reales) que termina en una **página de venta con VSL** y
@@ -37,8 +37,8 @@
   `mockup.py`, `empaquetar.py`).
 
 ## VSL (2026-12-03)
-- **13:00** contra los 12:19 del original: **el guion va entero, sin recortes** (entra en los 10-15 min
-  que pidió Santiago). 2.410 palabras a 180 ppm.
+- **10:50** contra los 12:19 del original: **el guion va entero, sin recortes** (entraba en los 10-15 min
+  aun a ritmo natural, que daban 13:00). 2.410 palabras, aceleradas a **1.20** por pedido de Santiago → 216 ppm.
 - **Avatar: Renata Camargo** en HeyGen **Avatar IV** (`engine avatar_iii` sobre un photo avatar por API),
   voz **«voz roma»**, 720p, 5 bloques de 444 a 521 palabras. Costó **~290 créditos**. La foto se generó en
   Higgsfield con la cara del quiz como referencia: plano medio, sentada en un sillón de cuero con una
@@ -50,11 +50,17 @@
 - **B-rolls:** 21 recortados del VSL del competidor (con su subtítulo quemado tapado) y 31 armados con
   las imágenes del quiz y zoom lento. Ningún testimonio en video fabricado: los dos del original los
   **lee la avatar** sobre las capturas de chat.
-- **El precio se dice a los 9:11**, así que `SEGUNDOS_OFERTA` pasó de 508 a **551**.
+- **El precio se dice a los 7:39**, así que `SEGUNDOS_OFERTA` pasó de 508 a **459**.
 - Lo que no se tradujo: el párrafo de "el valor aparece en dólares y se convierte a tu moneda" se
   reemplazó por los medios de pago argentinos.
+- **Densidad de corte:** 51 b-rolls en 650 s, uno cada 12,8 s. El competidor corta **menos** (uno cada
+  17 s, con huecos de hasta un minuto de presentadora sola): se verificó mirando su propio VSL en la
+  misma zona antes de dar la nuestra por floja.
+- ⚠️ **Renata queda bastante quieta**: Avatar IV anima una foto fija y la presentadora de ellos es video
+  real, que gesticula. Se nota en los tramos largos sin b-roll. Arreglarlo = regenerar los 5 bloques con
+  un modelo más caro.
 - Todo en `~/Desktop/protocolo-de-la-reconquista/vsl/` (`guion/`, `heygen/`, `broll/`, `placas/`,
-  `edit_reconquista.py`, `plan.json`).
+  `edit_reconquista.py`, `plan.json`) + `VSL-protocolo-reconquista.mp4` (223 MB).
 
 ## Preguntas abiertas
 - Falta el **link de checkout** de ImpulTienda y el **pixel**.

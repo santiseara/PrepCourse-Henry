@@ -14,7 +14,12 @@
   31 armados con las imágenes del quiz).
 - **Cambios obligados:** el párrafo de la conversión de dólares se reemplazó por los medios de pago
   argentinos, y los dos testimonios en video del original los **lee la avatar** (no se fabrica gente con IA).
-- **El precio se dice a los 9:11** → `SEGUNDOS_OFERTA` del quiz pasó de 508 a **551**.
+- **Velocidad 1.20** (la eligió Santiago): de 13:00 a **10:50**, 216 ppm. Se aplica al render terminado,
+  no dentro del editor, así el montaje no se toca.
+- **El precio se dice a los 7:39** → `SEGUNDOS_OFERTA` del quiz pasó de 508 a **459**.
+- **Dos defectos encontrados en la revisión y corregidos**: el video acumulaba **3,5 s de deriva** contra
+  la voz (los segmentos se medían en segundos y cada uno perdía un cuadro: ahora van en **cuadros**), y
+  `-shortest` dejaba **los últimos 7 s mudos**, justo el cierre (ahora cada pista se procesa aparte).
 - Entregado en `~/Desktop/protocolo-de-la-reconquista/vsl/`. WIKI: `vsl-reglas-de-armado.md` §13
   (bajar un VSL de VTurb, el subtítulo quemado que vive en dos alturas, Avatar IV por API, la caja roja
   en ASS, zoompan y las dos trampas de `-ss`/`-t`).

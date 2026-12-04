@@ -940,3 +940,40 @@ pistas en el mismo tramo antes de mezclar.
 2. **`-ss` antes del `-i` cae en el keyframe anterior** cuando además hay `-t`: el clip sale de
    otro plano sin avisar. Para recortar un segundo exacto de un VSL ajeno, `-ss` **después** del
    `-i` (seek preciso), y mirar un cuadro del resultado antes de usarlo.
+
+### 13j. ⭐ La velocidad se aplica al render terminado, no al editor
+La regla §0a-quater obliga a escalar por `1/SPEED` la duración de las placas y el umbral entre
+b-rolls cuando el atempo entra **dentro** del editor. Hay una forma más corta y sin riesgo: dejar
+que el editor arme el VSL a **velocidad natural** y después comprimir el resultado entero con una
+sola pasada —`setpts=PTS/SPEED` sobre el video y `atempo=SPEED` sobre la mezcla—. Como los
+subtítulos van quemados y las placas ya están en el video, **todo se comprime junto** y el montaje
+queda idéntico por construcción: no hay nada que re-verificar. Acá: 13:00 a 1.20 → **10:50**.
+Lo único que hay que recalcular aparte es el `SEGUNDOS_OFERTA` del quiz (se divide por SPEED).
+
+### 13k. ⛔ Los segmentos se miden en CUADROS, no en segundos
+El primer render de este VSL salió con el video **3,5 s más corto que la voz**: `-t <segundos>`
+con `fps=30` deja `floor(d*30)` cuadros, así que cada uno de los 139 segmentos perdía hasta un
+cuadro y la deriva se acumulaba — al minuto 12 los subtítulos y los b-rolls iban casi cuatro
+segundos adelantados. Dos arreglos, los dos necesarios:
+1. Los límites de segmento se **cuantizan a cuadro** (`f = round(t*FPS)`) y el largo se pide con
+   **`-frames:v (f1-f0)`**, nunca con `-t`. Así la suma da exactamente `round(total*FPS)`.
+   A las entradas se les deja un colchón (`-t d+0.25`) y corta `-frames:v`.
+2. Los cortes separados por menos de ~2,5 cuadros se **fusionan** con el anterior. Descartarlos
+   (`if c[i+1]-c[i] > 0.08`) abría un hueco del mismo tamaño en la línea de tiempo.
+**Control de entrega:** la duración del video final y la de la mezcla tienen que diferir en
+**menos de un cuadro**. Si difieren en segundos, hay deriva y no se entrega.
+
+### 13l. ⛔ `-shortest` con filtros corta la voz antes de tiempo
+En el mux final del VSL —`-i video.mp4 -i mix.wav -filter_complex "[0:v]setpts…;[1:a]atempo…" -shortest`—
+el archivo salió con **643,5 s de audio contra 650,4 de video**: los últimos **7 segundos quedaron
+mudos**, justo el cierre ("te veo adentro de la app"). El mismo `atempo` corrido solo daba 650,3 s,
+así que el filtro estaba bien: `-shortest` evalúa la duración al vuelo y, con filtros en medio, cierra
+el audio antes. **Se procesa cada pista por separado y se multiplexan después, sin `-shortest`.**
+**Control de entrega:** `ffprobe` de la pista de audio (`-vn`) y de la de video por separado; si no
+coinciden dentro de un cuadro, hay silencio al final y no se entrega.
+
+### 13m. ⚠️ `-ss` después de `-i` tampoco es fiable en un MP4 grande
+Al verificar la sincronía de este VSL (223 MB), `ffmpeg -i final.mp4 -ss 315 -t 3` devolvía audio de
+**otro momento** del video y parecía un desfase de 6 s que no existía. Para comprobar la sincronía de
+un entregable largo: **extraer la pista entera** (`-vn -ar 16000 -ac 1 full.wav`) y recortar sobre
+ese WAV. Dos falsos positivos seguidos costaron media hora de diagnóstico.

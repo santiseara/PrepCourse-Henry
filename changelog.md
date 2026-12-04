@@ -1,3 +1,18 @@
+## 2026-12-04 (noche II) · Caza de embudos quiz en el mercado inglés
+
+- Pedido: solo mercados de habla inglesa, otros nichos (peso, ingresos extra, nichos escondidos pero escalados).
+- ~75 búsquedas por frase exacta en US/GB/AU/CA/ALL con el método de agrupar los destinos del HTML embebido;
+  conteo real por dominio leído del encabezado y las 9 landings abiertas una por una.
+- **9 ofertas**: myiq.com (~2.100), blossomup.co (~2.000), thepsychology.online (~1.000), mindprofile.co (~880),
+  iqnio.com (~470), quiz.soulmi.app (~310), lineageandheritage.com (~260), brainsmate.com (~220, página de 87
+  seguidores), newquiz.iqverse.university (~140). Detalle en `OUTPUTS/2026-12-04-caza-quiz-mercado-ingles.md`.
+- Hallazgos: en inglés el quiz **no** vende infoproducto imprimible (el PDF va directo a la tienda); el filón
+  es el **test psicométrico digital** con trial de US$1 → US$30/28 días; **peso con quiz = suplemento o aparato**
+  (arcticgoddess ~1.600, sculpiflex ~1.300); **ingresos extra con quiz = celda vacía**; el **subdominio repetido**
+  (`easy-quiz.*`) destapa familias enteras.
+- Sumado a `WIKI/caza-de-ofertas.md` (registro XIV) y `WIKI/quiz-funnel.md` (banco inglés + 5 mecánicas de
+  primera pantalla nuevas), 20 dominios nuevos en `OUTPUTS/.ofertas-quemadas.txt`, enlazado en `WIKI/index.md`.
+
 ## 2026-12-04 (noche, 4) · Mi Perro Ideal: el quiz está publicado y vendiendo
 
 Santiago intentó pegarlo y le saltó **`TypeError: Failed to fetch (sb.impultienda.ar)`**, y pidió que lo subiera yo.

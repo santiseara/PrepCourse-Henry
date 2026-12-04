@@ -198,6 +198,7 @@
 - ✅ [[prep-course-henry]] — Origen del repo: práctica del Prep Course de Henry.
 
 ## Outputs
+- [Caza de quiz en el mercado inglés — 9 ofertas](../OUTPUTS/2026-12-04-caza-quiz-mercado-ingles.md) — el filón invisible del test psicométrico (myIQ ~2.100, BlossomUp ~2.000, The Psychology Online ~1.000, MindProfile ~880), el escudo del apellido y el retrato del alma gemela; en inglés el quiz no vende PDF, y en peso vende frasco · ver [[quiz-funnel]] · [[caza-de-ofertas]]
 - [Keywords de espiritualidad/manifestación en español e inglés](../OUTPUTS/2026-12-04-keywords-espiritualidad-es-en.md) — el banco de Brasil traducido y adaptado: 8 ejes (técnica, espiritualidad práctica, cristiano, señales y números, objeto y gesto, audio, calendario, mecánica de entrega), las 10 de arranque en los dos idiomas y las que no usar · ver [[caza-de-ofertas]]
 - [Caza de quiz LATAM — 8 ofertas nuevas](../OUTPUTS/2026-12-04-caza-quiz-latam-ocho-ofertas.md) — Comunidad Reparando (~1.200 ads en CO/MX/AR/CL), Muses, Lovon, Celesse, Noctra, Tu Luna, Astrelaria y Clirin; ingresos extra pasa a ENTRAR y peso queda confirmado como callejón · ver [[caza-de-ofertas]]
 - [2026-12-04 · Quiz Mi Perro Ideal (HTML listo)](../OUTPUTS/2026-12-04-quiz-mi-perro-ideal.html) — las 26 pantallas del clon de EveryDoggy en voseo, con la oferta de $17.990 y los 4 bonos · ver [[mi-perro-ideal]] · [[quizzes-reglas-de-armado]]

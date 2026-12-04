@@ -114,5 +114,21 @@ Caza pedida por Santiago: solo embudos quiz, 30+ ads activos, AR/BR/LATAM, nicho
 
 **Dónde vive el embudo quiz y dónde no:** espiritualidad lo usa casi exclusivamente (ángel de la guarda, numerología, tarot, alma gemela); bajar de peso lo usa con la fórmula *mecanismo exótico + "seleccioná tu edad"*; en ingresos extra está casi vacío y la única variante que funciona es el **quiz de selección** ("¿calificás para el acceso gratuito?"), que no promete plata sino admisión.
 
+
+## Banco de embudos quiz del mercado inglés (04/12/2026)
+
+Caza solo en inglés (US, GB, AU, CA): `OUTPUTS/2026-12-04-caza-quiz-mercado-ingles.md`. **El embudo quiz en inglés no es el del PDF low ticket** (el imprimible va directo a la tienda); es el del **test psicométrico digital**: CI, personalidad, TDAH, autismo, BPD, narcisismo → informe + suscripción, con trial de US$1 por 7 días y ~US$30 cada 28 días.
+
+Las 9 que pasaron: `myiq.com` (~2.100), `blossomup.co` (~2.000, con versión en francés), `thepsychology.online` (~1.000, ocho fanpages con nombres falsos), `mindprofile.co` + `64personality.com` + `personalityhub.ai` (~880, quiz de 100 preguntas), `iqnio.com` (~470), `quiz.soulmi.app` (~310), `lineageandheritage.com` (~260, el escudo del apellido), `brainsmate.com` (~220, página de 87 seguidores), `newquiz.iqverse.university` (~140).
+
+**Mecánicas de primera pantalla nuevas, para copiar:**
+- **El acertijo como paso 1** (IQVerse): la portada ya es el ejercicio ("Can you see the right number?" con 12 botones de números). No hay promesa antes.
+- **Sexo como paso 1** (BrainsMate, Soulmi): Male / Female (/ Non-binary), más barato de responder que la edad.
+- **La edad en 5 rangos con la duración arriba** (Sculpiflex, HerBodhi): *"Quiz duration: 1 Minute — How old are you?"* con Under 30 / 30-39 / 40-49 / 50-59 / Over 60.
+- **El contra-gancho de resultado** (Sculpiflex): *"9 out of 10 people don't expect what they see on the final screen"*.
+- **"No hace falta iniciar sesión"** (MindProfile) como sello de fricción cero, en el lugar donde LATAM pone "tus respuestas son anónimas".
+
+En **peso** el quiz inglés es siempre suplemento, aparato o app; en **ingresos extra** el quiz no existe (0 resultados). Ver [[caza-de-ofertas]].
+
 ## Relacionado
 [[caza-de-ofertas]] · [[quizzes-reglas-de-armado]] · [[circulo-astral]]

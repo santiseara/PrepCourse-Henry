@@ -481,6 +481,21 @@ Todo lo demás con 50+ anuncios en estos nichos cae en **cinco baldes**, y convi
 - **Y la caída que sólo aparece verificando:** `tryneralle.com`, 1.122 anuncios y ~1.000 a una sola landing con 83 días y red de satélites — **físico** (Shipping Policy, Track Your Order, EVERGREEN ECOM LLC, cookbook impreso a US$39,99).
 - (fuente: OUTPUTS/2026-12-02-correccion-metodo-muestra-vs-landing.md)
 
+## 2026-12-04 (XIV) · Caza de quiz en el mercado inglés: el embudo quiz no es el embudo del PDF
+
+Pedido: *"más ofertas de quiz, pero de otros nichos, bajar de peso, generar ingresos extra, nichos que poca gente ve pero que están muy escalados… only mercados inglés"*. Resultado: `OUTPUTS/2026-12-04-caza-quiz-mercado-ingles.md` (9 ofertas).
+
+- **En inglés el quiz NO vende infoproducto imprimible.** Corrí los 5 footprints de entrega que pescan en inglés (`instant download`, `printable PDF`, `print at home`, `mega bundle`, `commercial license included`): **cero quiz**. El PDF low ticket va directo a la tienda. El quiz vive en cuatro celdas: test psicométrico digital, suplemento físico, app de fitness y lead-gen de servicios.
+- **El filón invisible: el test psicométrico.** CI, personalidad, TDAH, autismo, BPD, narcisismo. Cuatro operadores de CI (myiq ~2.100, iqnio ~470, brainsmate ~220, iqverse ~140) y tres de test clínico/identidad (blossomup ~2.000, thepsychology.online ~1.000, mindprofile ~880). **Todos faceless, con páginas de 2 a 400 seguidores moviendo cientos de anuncios.** Precio de entrada verificado en myIQ: **trial US$1 por 7 días → US$29,99 cada 28 días**.
+- **Peso con quiz en inglés = frasco.** Las tres más grandes son suplemento o aparato: `arcticgoddess.com` (~1.600), `quiz.sculpiflex.com` (~1.300, *"Quiz duration: 1 Minute — How old are you?"*), `quiz.herbodhi.com` (~170, *"Trouble losing weight? Choose your age"*). **Infoproducto de peso con quiz: cero limpio en toda la caza.**
+- **Ingresos extra con quiz: celda vacía, igual que en LATAM.** `side hustle quiz`, `extra income quiz`, `earn from home quiz`, `see if you qualify for free access` → **0 resultados**; `which side hustle` → 9 anuncios en total.
+- **El subdominio es la firma de la fábrica (técnica nueva).** Buscar `easy-quiz` como frase exacta destapó cinco negocios del mismo operador de un saque (`easy-quiz.lazyyoga.me`, `.musclemonster.fit`, `.dancefit.me`, `.walkup.fit`, `.dailyyoga.com`, todos con el path `/en/age_select`). Vale más un subdominio repetido que diez frases de nicho. (Cayeron igual: son apps con páginas de 13.000 a 123.000 seguidores.)
+- **Footprints que pescan en inglés:** `easy-quiz`, `2-minute quiz`, `take the free quiz`, `your personalized report`, `ADHD test`, `IQ test`, `personality test`, `hormone type quiz`, `menopause weight gain`, `weight loss quiz`, `soulmate sketch`.
+- **Footprints quemados en inglés:** `take the quiz` (~30.000: dentistas y nutra), `choose your age` (seguros de vida), `select your age range` (beneficios para mayores), `find out in 60 seconds` (odontología), `takes less than 2 minutes` (abogados), `start the quiz` (trivia de diarios), `1-min quiz` (clínicas), `web2wave`/`involve.me`/`perspective.co` (no existen como footprint), `scoreapp` (coaches B2B).
+- **⚠️ Conteo: el HTML trae creativos, el encabezado trae tarjetas.** `datafit.net` da 180 links en el HTML embebido y **~26** en el contador; `erethereal` da 47 y **~12**. El número que se entrega es el del encabezado ("~N resultados"), que es el que mira el socio.
+- **Dos landings no se pudieron abrir desde Argentina:** `lineageandheritage.com` devuelve **502** y `blossomup.co` tira challenge de Cloudflare. No es la página, es el geo-filtro; se entregan con la aclaración y quedan pendientes de ver con VPN.
+- (fuente: OUTPUTS/2026-12-04-caza-quiz-mercado-ingles.md)
+
 ## Relacionado
 [[funnel-hacking]] · [[seleccion-y-modelado-de-oferta]] · [[validacion-de-oferta]] · [[investigacion-de-mercado]] · [[claude-con-meta-ads]] · [[internacionalizacion]] · [[modelo-low-ticket]] · [[angulos-publicitarios]] · [[como-trabajar-con-santiago]]
 

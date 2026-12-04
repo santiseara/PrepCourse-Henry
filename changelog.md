@@ -4,7 +4,7 @@ Santiago revisó el quiz: *"quedó bien"*, con cuatro arreglos. Los cuatro hecho
 
 1. **"Otra raza" con campo para escribir** — card punteada con "?" al final de la grilla; abre un input y un link de vuelta a la lista.
 2. **La escala ahora se desliza** — se midió la del original: pulgar en forma de píldora violeta de 36×28 con dos flechitas `‹ ›` adentro, sobre 5 segmentos grises. Anda con arrastre y con tap, arranca en el extremo izquierdo y lleva una línea de ayuda ("Deslizá o tocá la barra") que desaparece al primer toque.
-3. **El regalo, rehecho: 4 naipes que se dan vuelta** — dorso con gradiente profundo, marco punteado y emblema; al tocar uno hace flip 3D y muestra el 60 %, los otros tres se apagan y recién ahí aparece "Reclamar mi 60%".
+3. **El regalo, rehecho: 4 naipes en grilla 2×2** — las cuatro a la vista, dos arriba y dos abajo, con dorso de gradiente profundo, marco punteado y emblema; al tocar una hace flip 3D y muestra el 60 %, las otras tres se apagan y recién ahí aparece "Reclamar mi 60%". *(Salió primero en carrusel; Santiago pidió verlas las 4 juntas y se rehízo.)*
 4. **La maqueta del celular, copiada de la app real** — está en la portada de `everydoggy.com`: marco negro con isla dinámica, barra de estado dibujada, pills de pestañas y tarjetas de color con la foto del perro recortada a la derecha. Antes era una lista gris con tildes.
 
 Verificado otra vez de punta a punta: **0 desbordes, 0 imágenes rotas** en las 26 pantallas, y el regalo encadenando bien con el premio y la oferta. Reglas nuevas en [[quizzes-reglas-de-armado]] (dos entradas del 04/12 + fila en el registro).

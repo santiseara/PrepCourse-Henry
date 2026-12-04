@@ -283,43 +283,42 @@ p.sub{text-align:center;font-size:14.5px;color:var(--txt2);font-weight:600;margi
 .foto-exp img{border-radius:22px;border:4px solid var(--ac);transform:rotate(-2deg)}
 
 /* ---------- regalo ---------- */
-.regalos{display:flex;gap:14px;overflow-x:auto;padding:10px 2px 16px;scroll-snap-type:x mandatory;
-  -webkit-overflow-scrolling:touch;perspective:1100px}
-.regalos::-webkit-scrollbar{display:none}
-.regalo{flex:0 0 68%;scroll-snap-align:center;position:relative;aspect-ratio:3/4.1;border:0;background:none;padding:0;
-  transform-style:preserve-3d;transition:transform .6s cubic-bezier(.3,.9,.3,1),opacity .35s;cursor:pointer}
-.regalo:active{transform:scale(.985)}
-.regalo .lado{position:absolute;inset:0;border-radius:22px;backface-visibility:hidden;-webkit-backface-visibility:hidden;
-  overflow:hidden;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:10px;padding:18px 14px}
+.regalos{display:grid;grid-template-columns:1fr 1fr;gap:12px;padding:8px 0 4px;perspective:1200px}
+.regalo{position:relative;aspect-ratio:1/1.3;border:0;background:none;padding:0;transform-style:preserve-3d;
+  transition:transform .62s cubic-bezier(.3,.9,.3,1),opacity .35s;cursor:pointer}
+.regalo:active{transform:scale(.97)}
+.regalo .lado{position:absolute;inset:0;border-radius:19px;backface-visibility:hidden;-webkit-backface-visibility:hidden;
+  overflow:hidden;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:7px;padding:13px 9px}
 
 /* dorso: el naipe cerrado */
 .regalo .dorso{box-shadow:0 12px 26px #18171626, inset 0 0 0 1.5px #ffffff38}
-.regalo .dorso:before{content:"";position:absolute;inset:11px;border-radius:15px;border:1px dashed #ffffff4d}
+.regalo .dorso:before{content:"";position:absolute;inset:8px;border-radius:13px;border:1px dashed #ffffff4d}
 .regalo .dorso:after{content:"";position:absolute;inset:-40% -60% auto auto;width:150%;height:150%;
   background:radial-gradient(circle at 70% 25%,#ffffff2e,transparent 58%)}
-.regalo .emb{width:74px;height:74px;border-radius:50%;background:#ffffff1f;border:1.5px solid #ffffff5c;
+.regalo .emb{width:54px;height:54px;border-radius:50%;background:#ffffff1f;border:1.5px solid #ffffff5c;
   display:flex;align-items:center;justify-content:center;position:relative;z-index:1}
-.regalo .emb svg{width:38px;height:38px;fill:#fff;opacity:.95}
-.regalo .dorso b{font-size:17px;font-weight:900;color:#fff;letter-spacing:.3px;position:relative;z-index:1;text-align:center;line-height:1.2}
-.regalo .dorso i{font-style:normal;font-size:11px;font-weight:800;color:#ffffffbf;letter-spacing:1.6px;
+.regalo .emb svg{width:27px;height:27px;fill:#fff;opacity:.95}
+.regalo .dorso b{font-size:13.5px;font-weight:900;color:#fff;letter-spacing:.2px;position:relative;z-index:1;
+  text-align:center;line-height:1.18;padding:0 2px}
+.regalo .dorso i{font-style:normal;font-size:8.5px;font-weight:800;color:#ffffffbf;letter-spacing:1.3px;
   text-transform:uppercase;position:relative;z-index:1}
 
 /* cara: el descuento revelado */
 .regalo .cara{transform:rotateY(180deg);background:var(--card);border:2px solid var(--ac);
-  box-shadow:0 12px 26px #BA61FE2e;text-align:center}
-.regalo .cara .chapa-ok{background:var(--okl);color:var(--ok);font-size:11px;font-weight:900;padding:6px 12px;
-  border-radius:var(--rf);letter-spacing:.3px}
-.regalo .cara .pct{font-size:52px;font-weight:900;color:var(--ac);line-height:1}
-.regalo .cara small{font-size:13.5px;font-weight:800;color:var(--txt);line-height:1.35;display:block}
-.regalo.abierta{transform:rotateY(180deg)}
-.regalos.jugada .regalo:not(.abierta){opacity:.4;transform:scale(.9);pointer-events:none}
+  box-shadow:0 10px 24px #BA61FE33;text-align:center;gap:4px}
+.regalo .cara .chapa-ok{background:var(--okl);color:var(--ok);font-size:8.5px;font-weight:900;padding:4px 8px;
+  border-radius:var(--rf);letter-spacing:.2px}
+.regalo .cara .pct{font-size:40px;font-weight:900;color:var(--ac);line-height:1}
+.regalo .cara small{font-size:10.5px;font-weight:800;color:var(--txt);line-height:1.3;display:block}
+.regalo.abierta{transform:rotateY(180deg);z-index:2}
+.regalos.jugada .regalo:not(.abierta){opacity:.34;transform:scale(.93);pointer-events:none}
 .r1 .dorso{background:linear-gradient(155deg,#8B3DD6,#4B1480)}
 .r2 .dorso{background:linear-gradient(155deg,#129E78,#06513E)}
 .r3 .dorso{background:linear-gradient(155deg,#E0A42A,#8A5308)}
 .r4 .dorso{background:linear-gradient(155deg,#D94C78,#7A1138)}
 .swipe-hint{display:flex;align-items:center;justify-content:center;gap:7px;text-align:center;font-size:12.5px;
   font-weight:700;color:var(--txt2)}
-.swipe-hint svg{flex:none;width:30px;height:13px;fill:none;stroke:var(--ac);stroke-width:2.2;stroke-linecap:round}
+.swipe-hint svg{flex:none;width:15px;height:15px;fill:none;stroke:var(--ac);stroke-width:1.7;stroke-linejoin:round}
 .premio{text-align:center;display:flex;flex-direction:column;align-items:center;gap:12px}
 .premio .badge{background:var(--okl);color:var(--ok);font-size:12.5px;font-weight:900;padding:8px 16px;border-radius:var(--rf);
   letter-spacing:.3px}
@@ -958,7 +957,7 @@ R.regalo = function () {
 
   var nodo = el('<section class="step">' +
     '<h1 class="q">Elegí tu regalo de bienvenida</h1>' +
-    '<p class="sub">Tocá la carta que más te guste y mirá lo que esconde.</p>' +
+    '<p class="sub">Tocá la carta que más te guste: adentro está tu bono de bienvenida.</p>' +
     '<div class="regalos">' + G.map(function (g) {
       return '<button type="button" class="regalo ' + g[1] + '" data-v="' + g[0] + '">' +
         '<div class="lado dorso"><span class="emb">' + g[3] + "</span><b>" + g[0] + "</b><i>" + g[2] + "</i></div>" +
@@ -966,7 +965,7 @@ R.regalo = function () {
           '<span class="pct">' + OFF + '</span><small>de descuento en<br>el plan de ' + esc(nom()) + "</small></div>" +
         "</button>";
     }).join("") + "</div>" +
-    '<p class="swipe-hint"><svg viewBox="0 0 40 16"><path d="M8 8h24M26 3l6 5-6 5"/></svg>Todas las cartas tienen el mismo descuento</p></section>');
+    '<p class="swipe-hint"><svg viewBox="0 0 16 16"><path d="M8 2.6 9.7 6l3.8.5-2.8 2.6.7 3.7L8 11.1 4.6 12.8l.7-3.7L2.5 6.5 6.3 6 8 2.6Z"/></svg>Las cuatro cartas tienen el mismo descuento</p></section>');
 
   var caja = nodo.querySelector(".regalos"), listo = false;
   caja.addEventListener("click", function (e) {
@@ -976,7 +975,7 @@ R.regalo = function () {
     b.classList.add("abierta");
     caja.classList.add("jugada");
     b.scrollIntoView({ behavior: "smooth", inline: "center", block: "nearest" });
-    nodo.querySelector(".swipe-hint").textContent = "Tu descuento queda reservado en el paso siguiente.";
+    nodo.querySelector(".swipe-hint").textContent = "Listo: tu descuento queda reservado en el paso siguiente.";
     timers.push(setTimeout(function () {
       pie({ texto: "Reclamar mi " + OFF, on: function () { ir(i + 1); } });
     }, 650));

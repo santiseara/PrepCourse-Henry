@@ -1150,6 +1150,36 @@ del gancho. Ahora, en cada bloque `replace` de difflib se emparejan posicionalme
 («Yo echándose leche como bebé. Leche como una tonta.»). Eso no se corta, se regenera: línea
 reescrita más simple y un poco más larga, salió limpia a la primera (US$ 0,60).
 
+### 🔴🔴 2026-12-04 · Cuatro correcciones de Santiago sobre [[gel-arroz-violeta]]
+
+Santiago, al ver la primera tanda: *"hiciste todo mal. Primero me hiciste acento gallego, cuando te dije
+justamente que la oferta es para LATAM… Después, el avatar se ve súper cerca, no le pusiste la edición, no le
+hiciste nada. A mí no me interesa cómo sabe HeyGen, me interesa el video terminado… te dije, hacele más
+avatares en distintas escenas… Igual que los de ellos los quiero, exactamente iguales que los mejores de
+ellos. Por eso te dije, hacer un análisis a sus videos, de absolutamente todo, de sus mejores videos, de los
+que más duplicados tengan, analizarle los guiones, etc. Y así armar nuestros videos."*
+
+1. ⛔ **Clonar una voz en HeyGen copia su acento, no solo su timbre.** Santiago mandó una voz de ElevenLabs
+   (*Jhenny*) y se clonó con `similarity: max`: salió **castellano de España** en una oferta para LATAM.
+   Regla que ya estaba escrita (28/10) y hay que respetar: **oferta a LATAM = voz hecha en AI Studio**
+   (`gemini-2.5-flash-preview-tts`, Despina) con el acento dirigido desde el bloque de estilo
+   ("español latinoamericano NEUTRO del doblaje, jamás castellano, jamás rioplatense"). La voz que él manda
+   fija **el timbre y el tono**, no el acento: si la muestra es de España, se replica el personaje en AI Studio.
+2. ⛔ **El entregable es el video TERMINADO, nunca el render crudo de HeyGen.** *"A mí no me interesa cómo sabe
+   HeyGen, me interesa el video terminado."* Un render pelado, sin subtítulos, sin placa de titular y sin
+   cierre, no se entrega ni se muestra: se monta primero.
+3. ⛔ **El avatar NO va en primerísimo plano.** Una foto cuadrada recortada a 9:16 con `fit: cover` deja la cara
+   ocupando todo el cuadro y el video queda estático. Va en **plano medio**, con el torso, el escenario y
+   **las manos siempre a la vista**, y se le pasa `motion_prompt` con los gestos. Para eso se generan
+   **varias escenas del mismo personaje** (misma cara, distinto ambiente y vestuario) con `img_gemini.py` o,
+   si Gemini está sin cuota, con `nano_banana` en Higgsfield pasando la foto como `image_references`.
+4. ⛔ **Antes de escribir un solo guion: anatomía de sus MEJORES videos, no de una muestra al azar.** El
+   "mejor" se mide por **duplicados**: en la Biblioteca cada tarjeta dice *"N anuncios usan este contenido"*,
+   y un creativo **relanzado semanas después con el mismo md5** es su ganador confirmado. Se bajan esos, se
+   transcriben enteros con tiempos y se desarma todo: quién actúa, qué escenario, qué props hay en cuadro, qué
+   plano, qué gestos, la estructura del guion, la tipografía, las placas y el cierre. Recién ahí se escriben
+   los nuestros. En esta oferta el ganador (8 anuncios) **no era el personaje que estábamos copiando**.
+
 ### 🆕 2026-12-03 · Seis cosas medidas montando los 10 ads de avatar de [[retrato-del-amor]]
 
 1. **Los silencios se sacan DESPUÉS de HeyGen, cortando audio y video juntos** (`.taller/apretar.py`).

@@ -1,3 +1,21 @@
+## 2026-12-04 (tarde, 2) · Gel de Arroz Violeta: la tanda se rehace entera
+
+Santiago rebotó la primera tanda completa: acento gallego en una oferta de LATAM, avatar en primerísimo
+plano, renders crudos sin edición y guiones escritos sin haber analizado los mejores videos del ganador.
+Las cuatro correcciones quedaron en `WIKI/guiones-y-anuncios.md`.
+
+- **Anatomía de sus ganadores** (anexo en `OUTPUTS/2026-12-04-analisis-gel-arroz-violeta-dra-hana-seo.md`):
+  111 creativos únicos / 161 anuncios. El mejor es un video de **3:06 con 8 copias, relanzado el 30/11 con
+  el mismo md5**: una **abuela coreana en kimono bordó** en una casa tradicional, plano medio, con la mesa de
+  ingredientes delante. El segundo (2:51, 6 copias) es el testimonio de una latina de 50 que arranca con el
+  **sticker de caja de preguntas de Instagram**. Los 5 cortos ganadores transcritos enteros.
+- **Hallazgos que cambian la oferta:** la promesa estrella es **"piel de vidrio"**, el posicionamiento es
+  **"bótox casero"**, el dolor es **"pánico a que te pinchen"**, son **tres ingredientes** (arroz violeta,
+  miel y **agua de arroz** para ojeras) y la dosis es **2 o 3 noches por semana**.
+- **Tanda nueva de 5, terminada:** 5 escenas del mismo avatar (Nari Lee) con `nano_banana`, voz **Despina de
+  Gemini TTS en neutro latino**, y montaje propio `gfx_gav.py` con subtítulos de palabra amarilla, placa de
+  titular y cierre "TOCA ABAJO" + flecha. En `~/Desktop/gel-arroz-violeta/anuncios/videos-v2/`.
+
 ## 2026-12-04 (noche) · Keywords de espiritualidad/manifestación en español e inglés
 
 - Santiago pidió las palabras clave con las que cazo espiritualidad/manifestación, en los dos idiomas.

@@ -111,3 +111,80 @@ sobre la cara.
 - Biblioteca de Anuncios de Meta, página Dra. Hana Seo (page_id `1347939248411717`), 2026-12-04
 - `gelarrozvioleta.impultienda.ar` y `/checkout`, 2026-12-04
 - 11 creativos en `~/Desktop/gel-arroz-violeta/espionaje/videos-hana/` + `transcripciones.json`
+
+---
+
+# ANEXO · Anatomía de sus MEJORES videos (los más duplicados)
+
+De los **111 creativos únicos / 161 anuncios**, estos son los que más veces duplican. Un creativo
+relanzado semanas después con el mismo archivo (md5 idéntico) es su señal de ganador.
+
+| Creativo | Dur. | Copias | Fechas | Qué es |
+|---|---|---|---|---|
+| **A** `1296371372649584` + `2044829912736761` | 3:06 | **4 + 4 = 8** | 19/11 y **relanzado el 30/11** | La abuela coreana en su casa |
+| **B** `1803739910880679` + `1479022804338562` | 2:51 | **3 + 3 = 6** | 19/11 y **relanzado el 30/11** | Testimonio de la mujer de 50 |
+| C `3060660394283190` | 2:34 | 3 | 19/11 | El peel-off del cuello |
+| Cortos | 0:22 a 0:35 | 2 c/u | 23-30/11 | UGC con el frasco en la mano |
+
+## A · El ganador máximo (3:06, 8 anuncios)
+
+**Quién:** una **abuela coreana de unos 70**, kimono de seda **bordó con flores doradas**, sentada a una
+**mesa de madera en una casa tradicional coreana** (estantes con teteras y vasijas, ventanas de papel).
+**Plano medio**: se ve la mesa entera y sus manos todo el tiempo.
+
+**En la mesa, siempre a la vista:** bol grande de cerámica con el gel violeta, bol chico de arroz violeta
+crudo, vaso de leche, frasco de miel, botella de aceite, botella squeeze amarilla, cuchara de madera.
+
+**Su apertura, palabra por palabra:**
+> *"Tengo 50 años y todavía me piden el documento." / "¿Puedo usar este gel?" / "De ninguna manera, señora.
+> Si empiezas a usarlo, nos vas a dejar mal a todas las demás." // "Si tu cara se ve caída y tu cuello está
+> delatando tu edad, NO prepares este gel de arroz violeta coreano, porque te pueden empezar a acusar de
+> haberte puesto bótox a escondidas." // "Queridas, agarren papel y lapicera, porque esta es la última vez
+> que voy a enseñar esta receta completa acá."*
+
+**Su argumento de autoridad:** *"Yo no vendo cremas. Yo enseño lo que las mujeres de mi familia coreana se
+ponen en la cara desde hace generaciones. Lo aprendí de mi mamá, que lo aprendió de la suya, mucho antes de
+que existiera el bótox, el retinol o los sueros de lujo."*
+
+**Estructura:** gancho de diálogo con otra mujer → prohibición invertida ("no lo prepares porque…") →
+"agarren papel y lápiz" → autoridad familiar → por qué el gel tiene que ser violeta → el ritual paso a paso
+→ **testimonios de mujeres latinas intercalados** (una rubia preparándolo en su cocina, otra en su living)
+→ cierre al test.
+
+## B · El segundo (2:51, 6 anuncios)
+
+Una **mujer latina de unos 50**, pelo largo castaño con canas plateadas, musculosa blanca, en su comedor
+luminoso con plantas. **Arranca con el sticker de caja de preguntas de Instagram**:
+*"Haceme una pregunta — no puedo creer que tengas más de 50 años ¿¿Cuál es el secreto??"*
+
+Insertos: ella con **líneas violetas dibujadas en la cara** marcando las zonas · la coreana preparando el gel
+en el auto · una amiga en un restaurante · **la abuela coreana del ganador A** (reciclan material entre videos).
+Cierre al **test gratis de 8 preguntas**.
+
+## Los 5 cortos ganadores, completos
+
+1. **0:22 — agradecimiento a un tercero.** *"Le quiero agradecer a la chica que recomendaba este gel de arroz
+   violeta. Decía que es como un bótox casero… Si a vos como a mí te da pánico que te pinchen la cara, esto es
+   lo que tenés que usar."*
+2. **0:28 — la alerta.** *"Si lo que te pones en la cara no tiene arroz, ni miel, ni nada natural y tenés piel
+   madura, alejate… y hay muchas imitaciones dando vueltas. Yo te dejo acá abajo la receta original."*
+3. **0:31 — la mamá de 60.** *"¿Qué hacen las mamás coreanas para cuidarse la piel después de los 50? Mi mamá
+   tiene 60… Hoy nos reímos porque siempre nos preguntan si somos hermanas."*
+4. **0:32 — el mecanismo.** *"Con miel estimula el colágeno, reduce arrugas… forma una película finita que hace
+   penetrar todo a fondo. Por su fuerza, úsalo solo dos o tres noches por semana."*
+5. **0:35 — el modo de uso.** *"El gel de arroz violeta va en toda la cara… y el agua de arroz a la noche, en
+   ojeras, bolsitas y líneas finas."*
+
+## ⭐ Lo que sale de acá y hay que copiar
+
+- **La promesa estrella es "PIEL DE VIDRIO" / "piel de porcelana"**, no "menos arrugas".
+- **El posicionamiento es "bótox casero"**, y el dolor es **"pánico a que te pinchen la cara"**.
+- **Son TRES ingredientes: arroz violeta + miel + AGUA DE ARROZ.** El agua de arroz es un producto aparte,
+  para ojeras, bolsas y líneas finas. Eso explica el *"de 3 ingredientes"* de uno de sus ads.
+- **Dosis: 2 o 3 noches por semana**, no todas las noches ("por su fuerza").
+- **Mecanismo que repiten:** estimula colágeno · antioxidantes · **forma una película finita** que hace
+  penetrar todo a fondo.
+- **Prueba social firma:** *"nos preguntan si somos hermanas"*.
+- **Defensa contra copias:** *"hay muchas imitaciones dando vueltas, esta es la receta original"*.
+- **Recurso gráfico:** líneas o puntos violetas dibujados sobre la cara marcando las zonas.
+- **Plano:** medio, nunca primerísimo plano; manos SIEMPRE a la vista, tocándose la cara o sosteniendo el frasco.

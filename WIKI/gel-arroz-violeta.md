@@ -38,12 +38,20 @@
   arriba en caja blanca o negra (*"MAQUILLADOR PRUEBA EL GEL COREANO EN SU MAMÁ DE 68"*,
   *"EL RITUAL VIOLETA COREANO PARA UNA PIEL DE PORCELANA"*).
 
-## Nuestra versión
-- Avatar propio: **Nari Lee**, dermatóloga coreana de ~50 (foto en `~/Desktop/gel-arroz-violeta/imagenes/`).
-  El nombre sale de la voz que mandó Santiago; **no se usa "Hana"**, que es del ganador.
-- Voz: clon en HeyGen del audio de ElevenLabs *Jhenny – Soft, Calm, Sweet* que mandó Santiago
-  (`voice_id 100e9da36b6a4f7bb9621622663cf686`), español latino neutro, speed 1.08.
-- Guiones: 10 escritos, **tanda 1 son 5** (V01, V03, V05, V07, V09); los otros 5 quedan de banco.
+## Nuestra versión (tanda 1, 4/12/2026)
+- **Mercado: LATAM entero** → todo en **español neutro**, nunca voseo (ellos corren solo en AR y van en voseo).
+- Avatar propio: **Nari Lee**, coreana de ~50. **Cinco escenas del mismo rostro**, generadas con `nano_banana`
+  de Higgsfield pasando su foto como `image_references` (Gemini imagen estaba sin cuota):
+  `~/Desktop/gel-arroz-violeta/imagenes/escenas/` — mesa coreana tradicional con el set de ingredientes
+  (calcada del ganador A), cocina revolviendo el bol, baño aplicándose el gel, living y consultorio.
+  Todas en **plano medio y con las manos a la vista**.
+- Voz: **Gemini `gemini-2.5-flash-preview-tts`, voz Despina**, con el bloque de estilo de
+  `anuncios/guiones-v2/estilo-neutro-latam.txt`, acelerada a 1.08. ⛔ El clon de la voz de ElevenLabs en
+  HeyGen salió **castellano** y se descartó entero (ver [[guiones-y-anuncios]], 4/12).
+- Montaje propio: `OUTPUTS/scripts-vsl/gfx_gav.py` — subtítulos MAYÚSCULA Poppins ExtraBold con **la palabra
+  clave en amarillo**, placa de titular arriba en caja blanca y cierre **"TOCA ABAJO" + flecha**, calcado de ellos.
+- Los 5 ads terminados: `~/Desktop/gel-arroz-violeta/anuncios/videos-v2/` (29 a 35 s).
+  La tanda vieja (primer plano, acento castellano, sin edición) quedó en `anuncios/_descartado-v1/`.
 
 ## Preguntas abiertas
 - ¿Nuestra landing va a clonar el quiz + VSL de ellos, o arrancamos con VSL directo?

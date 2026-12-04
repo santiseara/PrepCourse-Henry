@@ -1,3 +1,12 @@
+## 2026-12-04 (noche) · Keywords de espiritualidad/manifestación en español e inglés
+
+- Santiago pidió las palabras clave con las que cazo espiritualidad/manifestación, en los dos idiomas.
+- Se tradujo y adaptó el banco de Brasil (27/10 + 29/10 + 08/11) a **español LATAM e inglés**:
+  `OUTPUTS/2026-12-04-keywords-espiritualidad-es-en.md`. 8 ejes, ~140 términos por idioma,
+  las 10 de arranque y la lista negra de cada idioma (en inglés, `law of attraction` sola queda afuera:
+  la revientan los coaches de marca personal; el eje cristiano del Bible Belt es el más virgen).
+- Enlazado en `WIKI/index.md`.
+
 ## 2026-12-04 (tarde) · Gel de Arroz Violeta: radiografía del ganador y los primeros 5 videos
 
 - Santiago pasó su avatar (la dermatóloga coreana) y una voz de ElevenLabs (*Jhenny – Soft, Calm, Sweet*).

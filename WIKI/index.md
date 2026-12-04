@@ -197,6 +197,7 @@
 - ✅ [[prep-course-henry]] — Origen del repo: práctica del Prep Course de Henry.
 
 ## Outputs
+- [Keywords de espiritualidad/manifestación en español e inglés](../OUTPUTS/2026-12-04-keywords-espiritualidad-es-en.md) — el banco de Brasil traducido y adaptado: 8 ejes (técnica, espiritualidad práctica, cristiano, señales y números, objeto y gesto, audio, calendario, mecánica de entrega), las 10 de arranque en los dos idiomas y las que no usar · ver [[caza-de-ofertas]]
 - [Caza de quiz LATAM — 8 ofertas nuevas](../OUTPUTS/2026-12-04-caza-quiz-latam-ocho-ofertas.md) — Comunidad Reparando (~1.200 ads en CO/MX/AR/CL), Muses, Lovon, Celesse, Noctra, Tu Luna, Astrelaria y Clirin; ingresos extra pasa a ENTRAR y peso queda confirmado como callejón · ver [[caza-de-ofertas]]
 - [2026-12-03 · Chef Bernadete Megumi — análisis para Argentina](../OUTPUTS/2026-12-03-analisis-chef-bernadete-megumi.md) — cocina japonesa de Brasil, 204 ads y VSL: no lanzarla así; se rescata el ángulo del arroz
 - [2026-12-03 · Caza de embudos quiz, tanda 2 (parcial)](../OUTPUTS/2026-12-03-caza-quiz-tanda-2-parcial.md) — 4 ofertas limpias, faltan más; palabra clave QUIZ TANDA 2

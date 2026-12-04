@@ -1,0 +1,39 @@
+{
+ "musica": "/Users/santiagoseara/Desktop/budines-rentables/anuncios/work/music/bed.wav",
+ "eventos": [
+  {
+   "t": "sfx",
+   "a": "Felicitaciones por haber",
+   "src": "ding",
+   "db": -10
+  },
+  {
+   "t": "broll",
+   "a": "Como mandar mensajes enormes",
+   "off": 0.2,
+   "dur": 3.4,
+   "src": "chat1"
+  },
+  {
+   "t": "broll",
+   "a": "o directamente desaparecer",
+   "off": 0.1,
+   "dur": 2.8,
+   "src": "t007"
+  },
+  {
+   "t": "broll",
+   "a": "dando vueltas en círculo",
+   "off": 0.1,
+   "dur": 2.6,
+   "src": "t011"
+  },
+  {
+   "t": "placa",
+   "a": "Soy Renata Camargo",
+   "off": 0.1,
+   "dur": 3.6,
+   "src": "nombre"
+  }
+ ]
+}

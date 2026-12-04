@@ -59,8 +59,13 @@
 - ⚠️ **Renata queda bastante quieta**: Avatar IV anima una foto fija y la presentadora de ellos es video
   real, que gesticula. Se nota en los tramos largos sin b-roll. Arreglarlo = regenerar los 5 bloques con
   un modelo más caro.
-- Todo en `~/Desktop/protocolo-de-la-reconquista/vsl/` (`guion/`, `heygen/`, `broll/`, `placas/`,
-  `edit_reconquista.py`, `plan.json`) + `VSL-protocolo-reconquista.mp4` (223 MB).
+- **Entrega (limpia el 3/12 a pedido de Santiago):** en `~/Desktop/protocolo-de-la-reconquista/vsl/`
+  queda **solo** `VSL-protocolo-reconquista.mp4` (223 MB).
+  - Los **5 bloques de HeyGen** (239 MB, los ~290 créditos) están en la carpeta oculta
+    `~/Desktop/protocolo-de-la-reconquista/.fuente-vsl/`: son lo único que no se puede rehacer gratis.
+    Sirven para re-montar el VSL (más b-rolls, otra velocidad) sin volver a pagar la voz.
+  - Guion, plan de edición y los 6 scripts están versionados en
+    `OUTPUTS/scripts-vsl/protocolo-reconquista/`. Con eso se regeneran placas y b-rolls de cero.
 
 ## Preguntas abiertas
 - Falta el **link de checkout** de ImpulTienda y el **pixel**.

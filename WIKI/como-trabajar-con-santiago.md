@@ -153,7 +153,21 @@ y `gemini-2.5-pro-preview-tts` (este con `limit: 0`) devolvieron todos 429.
 
 ## Créditos (regla fija, 2026-10-24)
 - **Siempre la opción más barata que sirva, en todo**: modelo, resolución y cantidad de generaciones. Santiago: *"acordate de usar siempre lo mas barato, para todo"*. El modelo caro solo si lo pide.
-- En HeyGen, **siempre Avatar IV**, nunca el modelo caro que viene por defecto ([[vsl-reglas-de-armado]] §3c).
+- ⛔⛔⛔ **REGLA FIJA, NO SE PREGUNTA MÁS (reafirmada el 2026-12-04, con Santiago ya cansado de repetirla:
+  *"Acordate de usar el avatar 4. PONELO COMO REGLA, YA ME CANSÉ DE DECIRLO"*): en HeyGen el motor es
+  SIEMPRE el más barato que sirva — Avatar IV cuando está, nunca el caro que viene por defecto**
+  ([[vsl-reglas-de-armado]] §3c). Esto se chequea ANTES de mandar un render, no después.
+  - **Cómo se pide en cada vía (verificado el 4/12/2026):**
+    - **Por el conector MCP, `create_video_from_image` / `create_video_from_avatar`:** Avatar IV **ya no
+      figura**; el `engine` solo acepta `heygen-avatar-6-turbo` (el barato, y el que sale por defecto si
+      no se manda nada) y `heygen-avatar-6` (Pro, mucho más caro). ⛔ **Nunca `heygen-avatar-6`.**
+      Esto ya se había anotado el 2/12 en [[budines-rentables]] y hay que tenerlo presente: dejar el
+      `engine` sin mandar NO es un descuido, es el barato — pero **se escribe explícito en el pedido**
+      (`engine: {"type": "heygen-avatar-6-turbo"}`) para que quede a la vista que se eligió.
+    - **Por la web de HeyGen:** Avatar IV sigue estando, es el **"motor 4", tercero en el desplegable**,
+      abajo de Avatar 6 y Avatar 6 Pro. Si una tanda tiene que ir en Avatar IV sí o sí, va por la web.
+  - **Referencia de costo** (de las tandas ya hechas): Avatar III con lipsync de un WAV ~7 créditos/minuto ·
+    Avatar IV ~25 por texto · Avatar 6 Pro ~48. Antes de una tanda larga, calcular y avisar.
 - **No se estrena nada en una entrega.** (2026-10-27, voz gallega del VSL de Calistenia Rusa: *"usá siempre las voces que te digo que sirven, no innoves una nueva cada vez que hacemos otro"*.) Voz, avatar o herramienta: si ya hay una validada para ese perfil, se usa esa. Si hace falta una nueva, primero una **muestra gratis** y recién con su OK se gastan créditos.
 - Antes de mandar una tanda larga a renderizar, **calcular el costo y avisarle**. Si el saldo no alcanza para todo, avisar primero y no quemar el saldo en el primer bloque.
 

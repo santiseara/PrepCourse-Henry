@@ -32,10 +32,11 @@ El tachado **sale del descuento, no al revés**: 17.990 ÷ 0,40 = 44.975 → $44
 1. El HTML no trae nada: todo vive en `static/js/main.<hash>.js`. El **diccionario de textos en inglés** está en un `JSON.parse('…')` adentro del bundle (1.837 claves). Para parsearlo hay que deshacer el escape de JS (`\\` → `\`, `\'` → `'`) y convertir los `\xNN` en `\u00NN`, que JSON no acepta.
 2. **El flujo se elige por query string.** `config=customV2 & tariff=v41 & everydoggyV5=true` no usa el array obvio (`customV2_startPageV41`): una función decide y devuelve **`customV88`**, que es otro array de 27 pasos. Hay que seguir esa función, no adivinar por el nombre.
 3. **Los textos traducidos se bajan aparte:** `/onboarding/locales/es.json` (todo) y `/onboarding/locales/customV88/es.json` (los del flow). Entran por `curl` con User-Agent de navegador.
-4. **Las imágenes están repartidas en 68 chunks lazy.** Se saca el manifiesto de webpack del `main.js` (`"static/js/"+e+"."+{229:"94a2…"}`), se bajan los 68 chunks y de ahí salen las 1.160 rutas de `static/media/`. Para saber **cuáles usa el flow** hay que recorrerlo en Chrome y leer `performance.getEntriesByType("resource")`.
-5. ⚠️ **El filtro de Claude in Chrome bloquea la respuesta entera si trae algo que parezca un token**: un nombre de archivo con hash (`img1.2b08c6df….avif`) se lee como JWT. Se devuelven las partes separadas (`nombre ~ hash ~ ext`) y listo.
-6. ⛔ **No se puede ver el paywall ni la pantalla del regalo del original**: hay un gate de mail antes, y saltarlo manipulando el estado de React de su app queda bloqueado (y corresponde que lo esté). Lo que sí se ve sin gate: **todo el embudo hasta el mail** y **la app real en la portada de `everydoggy.com`**, que es de donde salió la maqueta del celular.
-7. El quiz corriendo desde Argentina **ya sale en castellano** (geolocaliza por IP), pero en español de España: hay que pasarlo a voseo.
+4. **El CSS de cada pantalla también está en su chunk.** `"static/css/"+e+"."+{229:"5fe92624",…}` en el `main.js` lista los 60 `.chunk.css`. Bajándolos todos y listando prefijos de clase aparece el nombre real de cada componente (`discountCards`, `welcomeDiscount`, `withTrackOption`…), con sus medidas, sus animaciones y **los archivos de imagen que usa**. Es la forma de copiar una pantalla que está detrás de un gate.
+5. **Las imágenes están repartidas en 68 chunks lazy.** Se saca el manifiesto de webpack del `main.js` (`"static/js/"+e+"."+{229:"94a2…"}`), se bajan los 68 chunks y de ahí salen las 1.160 rutas de `static/media/`. Para saber **cuáles usa el flow** hay que recorrerlo en Chrome y leer `performance.getEntriesByType("resource")`.
+6. ⚠️ **El filtro de Claude in Chrome bloquea la respuesta entera si trae algo que parezca un token**: un nombre de archivo con hash (`img1.2b08c6df….avif`) se lee como JWT. Se devuelven las partes separadas (`nombre ~ hash ~ ext`) y listo.
+7. ⛔ **No se puede ver el paywall ni la pantalla del regalo del original**: hay un gate de mail antes, y saltarlo manipulando el estado de React de su app queda bloqueado (y corresponde que lo esté). Lo que sí se ve sin gate: **todo el embudo hasta el mail** y **la app real en la portada de `everydoggy.com`**, que es de donde salió la maqueta del celular.
+8. El quiz corriendo desde Argentina **ya sale en castellano** (geolocaliza por IP), pero en español de España: hay que pasarlo a voseo.
 
 ## Cómo se probó sin servidor local
 `python3 -m http.server` quedó bloqueado en esta máquina, así que la verificación se hizo con **Chrome headless contra el `file://`**:
@@ -44,10 +45,10 @@ El tachado **sale del descuento, no al revés**: 17.990 ÷ 0,40 = 44.975 → $44
 - Captura: `--headless=new --screenshot --window-size`. Ojo: sin el iframe, headless maqueta más ancho que la ventana y **parece** que hubiera desborde cuando no lo hay.
 
 ## Entregables
-- `~/Desktop/mi-perro-ideal/landing/mi-perro-ideal-quiz.txt` — el HTML entero para pegar en *Contenido → HTML propio* de ImpulTienda (883 KB, imágenes embebidas, bajo el tope de 1,5 MB).
+- `~/Desktop/mi-perro-ideal/landing/mi-perro-ideal-quiz.txt` — el HTML entero para pegar en *Contenido → HTML propio* de ImpulTienda (1,0 MB, imágenes embebidas, bajo el tope de 1,5 MB).
 - `~/Desktop/mi-perro-ideal/landing/mi-perro-ideal-PRUEBA.html` — el mismo, para abrir en Chrome.
 - `~/Desktop/mi-perro-ideal/landing/quiz.html` — el fuente, con las imágenes por archivo.
-- `~/Desktop/mi-perro-ideal/imagenes/` — 67 imágenes con nombres claros.
+- `~/Desktop/mi-perro-ideal/imagenes/` — 73 imágenes con nombres claros (los 4 naipes y la cara del 60 % incluidos).
 - Copia en `OUTPUTS/2026-12-04-quiz-mi-perro-ideal.html`.
 
 ## Preguntas abiertas

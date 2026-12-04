@@ -30,6 +30,9 @@ MUSICA  = os.environ.get("MUSICA", os.path.expanduser(
 # la cama NO se fija en dB a ciegas: se mide el habla real y se la deja MUS_BAJO dB por debajo
 # (regla de [[mini-plaster-studio]] 25/11: el music_db del plan no es la distancia que uno escucha)
 MUS_BAJO = float(os.environ.get("MUS_BAJO", "16"))   # objetivo MEDIDO en el mix final
+# insertos: fotos que tapan la imagen (el audio sigue corriendo), con paneo lento para que no sean estaticas.
+# formato "ruta.png:inicio:fin,otra.png:inicio:fin", tiempos del video ya recortado y antes de acelerar.
+INSERTOS = [x for x in os.environ.get("INSERTOS", "").split(",") if x.strip()]
 FUENTES = os.path.expanduser("~/.claude/skills/antes-despues-ia/fuentes")
 NEGRA   = FUENTES + "/Poppins-Black.ttf"
 CAMA    = os.path.expanduser("~/PrepCourse-Henry/OUTPUTS/scripts-vsl/cama_acm.py")
@@ -147,6 +150,26 @@ if por_nivel:
         ent = sal_
     FUENTE_V = "[vz]"
 
+# ---- 2c. insertos de foto (el "antes", la consulta, la foto de las dos)
+ins_in = []
+if INSERTOS:
+    ent = FUENTE_V
+    for k, spec in enumerate(INSERTOS):
+        ruta, a_, b_ = spec.rsplit(":", 2)
+        # los tiempos se dan sobre el CRUDO y se mapean al video ya recortado
+        a_, b_ = mapa(float(a_)), mapa(float(b_))
+        ins_in.append(os.path.expanduser(ruta.strip()))
+        zw, zh = (int(W*1.14)//2)*2, (int(H*1.14)//2)*2
+        # el inserto entra escalado y se mueve despacio: una foto quieta en un ad se nota
+        dx, dy = (zw-W)/2, (zh-H)/2
+        pre.append(f"[ins{k}]scale={zw}:{zh}:force_original_aspect_ratio=increase,crop={zw}:{zh},setsar=1[ip{k}];")
+        x = f"-{dx:.0f}+{dx*0.55:.0f}*sin((t-{a_:.2f})*0.45)"
+        y = f"-{dy:.0f}-{dy*0.45:.0f}*cos((t-{a_:.2f})*0.35)"
+        sal_ = f"[oi{k}]" if k < len(INSERTOS)-1 else "[vi]"
+        pre.append(f"{ent}[ip{k}]overlay=x='{x}':y='{y}':enable='between(t,{a_:.2f},{b_:.2f})'{sal_};")
+        ent = sal_
+    FUENTE_V = "[vi]"
+
 # ---- 3. placas PNG (titular arriba y cierre)
 def caja(alto_px, radio, lineas):
     f = ImageFont.truetype(NEGRA, alto_px)
@@ -161,7 +184,7 @@ def caja(alto_px, radio, lineas):
         d.text(((w-a)//2, y), l, font=f, fill=(17,17,17,255)); y += int(alto_px*1.32)
     return img
 
-ov, filtros, idx = [], [], 1
+ov, filtros, idx = [], [], 1 + len(ins_in)
 if TITULAR:
     im = caja(int(H*0.026), int(H*0.012), [l.strip() for l in TITULAR.upper().split("|")])
     if im.width > W*0.9:
@@ -187,9 +210,11 @@ m2 = subprocess.run(["ffmpeg","-hide_banner","-i",rec,"-af","loudnorm=I=-14:TP=-
                      "-f","null","-"], capture_output=True, text=True).stderr
 gdb = -14 - float(re.search(r'"input_i"\s*:\s*"([-\d.]+)"', m2).group(1))
 paso1 = f"{TMP}/{base}-p1.mp4"
-cadena = ("".join(pre) + f"{FUENTE_V}ass={ass}:fontsdir={FUENTES}[v0];" + ";".join(filtros)
+etq = "".join(f"[{k+1}:v]null[ins{k}];" for k in range(len(ins_in)))
+cadena = (etq + "".join(pre) + f"{FUENTE_V}ass={ass}:fontsdir={FUENTES}[v0];" + ";".join(filtros)
           + f";[vo]setpts=PTS/{VEL}[vf]")
 cmd = ["ffmpeg","-v","error","-y","-i",rec]
+for p_ in ins_in: cmd += ["-loop","1","-i", p_]
 for p_ in ov: cmd += ["-i", p_]
 cmd += ["-filter_complex", cadena, "-map","[vf]","-map","0:a",
         "-af", f"volume={gdb:.2f}dB,atempo={VEL},alimiter=limit=0.89",
@@ -232,4 +257,4 @@ run(["ffmpeg","-v","error","-y","-i",paso1,"-i",mix,"-map","0:v","-map","1:a","-
      "-c:a","aac","-b:a","160k","-ar","48000","-movflags","+faststart", SAL])
 
 print(f"OK {SAL} · {DURF:.1f}s (crudo {DUR0:.1f}, -{quitado:.1f}s de silencio, x{VEL}) · "
-      f"{len(placas)} placas · {len(tramos)} encuadres · cama {real:.1f} dB bajo el habla · voz {gdb:+.1f} dB")
+      f"{len(placas)} placas · {len(tramos)} encuadres · {len(ins_in)} insertos · cama {real:.1f} dB bajo el habla · voz {gdb:+.1f} dB")

@@ -1,3 +1,13 @@
+## 2026-12-04 (noche, 3) · Mi Perro Ideal: los naipes del regalo, los de ellos
+
+Santiago: *"ahí quedó bien, pero ahora quiero que le pongas un buen diseño a las tarjetas, están súper básicas, poneles el mismo que ellos"* (antes había pedido verlas **las 4 juntas, 2 arriba y 2 abajo**, y eso ya estaba).
+
+Las cartas de EveryDoggy **no son CSS, son imágenes**: marco dorado, fondo violeta con huellitas en relieve y un medallón con pelota, hueso, corazón o huella. Esa pantalla está detrás de su gate de mail, así que se llegó por otro lado: **el CSS de cada pantalla vive en su propio `static/css/<id>.chunk.css`**, cuyo manifiesto está en el `main.js`. Bajando los 60 y listando los prefijos de clase aparece el componente `discountCards`, y ahí están los nombres de los archivos y las animaciones exactas.
+
+Entonces se trajeron tal cual: los 4 dorsos, la cara del 60 %, el **halo dorado de fondo** (`radial-gradient` cálido), la **entrada escalonada** de las cartas y el **flip de .6s**. Más el resplandor pulsante en la ganadora y las otras tres apagadas.
+
+El quiz pasó de 891 KB a **1,0 MB** (el tope de ImpulTienda sigue siendo 1,5 MB). Verificado de punta a punta otra vez: 0 desbordes, 0 imágenes rotas. Regla nueva en [[quizzes-reglas-de-armado]] (04/12 (4)), que además deja anotado cómo sacar el diseño de una pantalla que no se puede abrir.
+
 ## 2026-12-04 (noche, 2) · Mi Perro Ideal: la segunda pasada del quiz
 
 Santiago revisó el quiz: *"quedó bien"*, con cuatro arreglos. Los cuatro hechos, con el original de EveryDoggy abierto al lado para copiarlo de verdad.

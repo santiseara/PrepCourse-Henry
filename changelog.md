@@ -1,3 +1,22 @@
+## 2026-12-04 (tarde) · Gel de Arroz Violeta: radiografía del ganador y los primeros 5 videos
+
+- Santiago pasó su avatar (la dermatóloga coreana) y una voz de ElevenLabs (*Jhenny – Soft, Calm, Sweet*).
+  La voz dice **"mi nombre es Nari Lee"**: el personaje pasa a llamarse así (lo que estaba guardado como
+  "dra. Hana" era el nombre del ganador, no el nuestro).
+- **Voz clonada en HeyGen** desde los 10 s de ElevenLabs (`voice_id 100e9da36b6a4f7bb9621622663cf686`),
+  verificada con Whisper. ElevenLabs no tiene conector, así que el clon es la única vía autónoma.
+- **Tanda 1: 5 videos** (V01 bótox, V03 series coreanas, V05 receta de la abuela, V07 cosmética coreana,
+  V09 zonas de la cara) con Avatar 6 Turbo, 9:16, 720p, speed 1.08. Los otros 5 guiones quedan de banco.
+- **Radiografía del ganador** (`OUTPUTS/2026-12-04-analisis-gel-arroz-violeta-dra-hana-seo.md` y nueva
+  página `WIKI/gel-arroz-violeta.md`): **Dra. Hana Seo**, ~150 ads activos desde el 14/11,
+  `gelarrozvioleta.impultienda.ar` (VSL de VTurb) → checkout de Impultienda a **AR$ 17.990** con bump de
+  envío de 3.990 y garantía de 7 días. Un solo primary text para los ~150 ads.
+- **Tres cosas que cambian el plan de creativos:** 1) sus ads de feed son **UGC con actores latinos y el
+  frasquito en la mano** — la doctora coreana solo aparece en el VSL; 2) hablan **voseo argentino** y
+  nuestros guiones están en neutro latino; 3) **V03 y V07 son calcos casi literales** de dos de sus ads.
+- Cierre calcado en el 100 % de sus ads: placa **"TOCÁ ABAJO"** + flecha ↓ con la actriz señalando.
+- Muestra de 11 creativos bajados y transcritos en `~/Desktop/gel-arroz-violeta/espionaje/`.
+
 ## 2026-12-04 · Biblia de los hooks: 955 moldes entran al cerebro
 
 - Santiago dejó `Biblia de los hooks.pdf` (41 páginas, **955 fórmulas de hook en inglés**). Copiado a

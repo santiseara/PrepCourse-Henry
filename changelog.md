@@ -11,7 +11,10 @@ contestar de memoria, y lo que salió cambió el montador entero (reglas en `WIK
   recorte de silencios con el salto escondido dentro de un corte de plano, velocidad x1,10 sobre imagen
   y audio juntos (control de desfase: 3 ms) y cama musical `nastelbom` fijada por **medición en lazo** a
   16 dB bajo el habla — pedirla a −9 dB a ciegas la dejaba 30,6 dB abajo, inaudible.
-- Los 5 ads quedaron en 25-32 s (venían de 29-35).
+- Los 5 ads quedaron en 25-28 s (venían de 29-35). Santiago pidió bajar la cama: quedó a **21 dB** bajo
+  el habla (se rehizo solo la mezcla desde los `-p1.mov`, sin volver a transcribir ni re-renderizar).
+- **Entregados en el Drive**, carpeta nueva `Ebook Dami / Ebook Gel de Arroz Violeta (LATAM) / Videos
+  terminados`: https://drive.google.com/drive/folders/1QRi80FK2hHbCzs6pwEhzu99kNjKSugOL
 
 ## 2026-12-04 (tarde, 2) · Gel de Arroz Violeta: la tanda se rehace entera
 

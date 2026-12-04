@@ -53,10 +53,14 @@
   Además, lo que salió de medirles el audio y los cortes (ver [[guiones-y-anuncios]], 4/12):
   **corte de encuadre cada ~5 s** (abierto / medio / cerrado, alternando), **silencios recortados** con el
   salto escondido dentro de un corte de plano, **velocidad x1,10** sobre imagen y audio juntos (≈1,19 con el
-  TTS) y **cama musical `nastelbom` a 16 dB bajo el habla**, medida y corregida en un lazo.
+  TTS) y **cama musical `nastelbom` a 21 dB bajo el habla** (arrancó en 16, Santiago pidió bajarla), medida y corregida en un lazo.
   Ellos **no llevan música**: su fondo es el ruido de sala de una grabación con celular (piso −35/−50 dB,
   autocorrelación 0,07). La cama nuestra ocupa ese lugar.
-- Los 5 ads terminados: `~/Desktop/gel-arroz-violeta/anuncios/videos-v2/` (29 a 35 s).
+- **Entregados en el Drive:** `Mi unidad / Ebook Dami / Ebook Gel de Arroz Violeta (LATAM) / Videos terminados`
+  — https://drive.google.com/drive/folders/1QRi80FK2hHbCzs6pwEhzu99kNjKSugOL — nombrados por el arranque
+  de su hook: *Si tu cara se ve caída* · *Dos ingredientes y una olla* · *Cuando este surco se empieza a
+  marcar* · *Toda mujer de más de cincuenta* · *El bótox lo necesitás cada tres meses*. Masters en
+  `~/Desktop/gel-arroz-violeta/anuncios/videos-v2/` (25 a 28 s).
   La tanda vieja (primer plano, acento castellano, sin edición) quedó en `anuncios/_descartado-v1/`.
 
 ## Preguntas abiertas

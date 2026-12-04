@@ -266,6 +266,12 @@ Directo, sin preámbulos · negritas y emojis de sección · 🇬🇧/🇪🇸 c
 | OTO | Upsell después del pago |
 | **BCL / B CL** | **Es "VSL".** Se lo come el dictado por voz. Si pide "un BCL", quiere el **VSL** (el video largo con avatar que va después del quiz). Aclarado el 2026-11-22: *"Es vsl, solo que me lo traduce mal"* |
 
+### ⛔ 2026-12-04 (bis) · Los links van CRUDOS, nunca en markdown
+
+- *"Pero dame los links, no me los escondas."* Se los entregué como `[ver sus anuncios](url)`: en su terminal el markdown renderiza el texto y **tapa la URL**.
+- **Regla: todo link se escribe completo y visible.** Nunca `[texto](url)`. Si son varios, van en **bloque de código**, uno por línea con el nombre arriba, y además en un `.txt` en OUTPUTS + `pbcopy`.
+- Vale para links de Biblioteca, landings, Drive, TikTok y cualquier URL que le pase.
+
 ### ⛔⛔ 2026-12-04 · "Su link" incluye LA PÁGINA DE FACEBOOK, y todas (REGLA FIJA)
 
 - *"Dame las páginas de Facebook, ya me cansé de pedírtelo."* Tercera vez que las pide. **Nunca más se entrega una oferta sin su fanpage.**

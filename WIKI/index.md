@@ -223,6 +223,7 @@
 - `OUTPUTS/2026-11-30-quiz-nervio-vago-ar.html` — quiz de Nervio Vago Argentina ([[nervio-vago-ar]])
 - [2026-11-30 — Análisis de la oferta Nervio Vago AR](../OUTPUTS/2026-11-30-analisis-nervio-vago-ar.md) — 80 ads, el hook «Este es tu nervio vago», los dos cuerpos fijos y el quiz de ellos · ver [[nervio-vago-ar]]
 - [2026-11-30 — Guiones Nervio Vago AR (tanda 1)](../OUTPUTS/2026-11-30-guiones-nervio-vago-ar.md) — 6 guiones: cuerpo fijo + 6 ganchos · ver [[nervio-vago-ar]]
+- [2026-12-03 — Descripción de Reset de Cortisol](../OUTPUTS/2026-12-03-descripcion-reset-de-cortisol.md) — storytime de 1.054 palabras en neutro: la modista que devuelve el pantalón sin tocarlo · ver [[reset-de-cortisol]] · [[natives-ganadoras]]
 - `OUTPUTS/2026-12-03-quiz-protocolo-reconquista.html` — quiz del Protocolo de la Reconquista en voseo argentino, listo para pegar ([[protocolo-de-la-reconquista]])
 - [2026-12-03 — VSL del Protocolo de la Reconquista](../OUTPUTS/2026-12-03-vsl-protocolo-reconquista.md) — el guion entero del competidor (12:19) clonado al voseo, leído por Renata Camargo, 10:50 a velocidad 1.20 · ver [[protocolo-de-la-reconquista]] · [[vsl-reglas-de-armado]]
 - `OUTPUTS/2026-12-03-quiz-reset-cortisol-LATAM.html` — quiz de Reset de Cortisol en neutro, listo para pegar ([[reset-de-cortisol]])

@@ -45,7 +45,16 @@ de otro avatar: `movilidad` · `ayuda` · `extrana`; y `frase2`, porque de tres 
 `metas_realidad`): *"esas están buenas, no las saques"*.
 Quedó: perfil 4 pasos · hábitos 13 · salud 3 · metas 3, y de la pantalla de carga se salta a la raspadita y a la oferta.
 
+## Anuncios
+- **Descripción (storytime) del 3/12:** `OUTPUTS/2026-12-03-descripcion-reset-de-cortisol.md`. 1.054 palabras
+  en neutro, con la DNA del 23/11 para nichos de peso: abre **la modista que devuelve el pantalón sin tocarlo**
+  (un tercero que nota el cambio, nunca una promesa), el producto llega al 65 % traído por una compañera de 27,
+  metáfora propia ("sacar el agua de la tina con la llave abierta") y **el precio no se dice**, para no quemar
+  el 80 % OFF que se descubre raspando.
+
 ## Preguntas abiertas
+- Falta **relevar la Ads Library de julifitness.lat** y contar cuántos `body` distintos corre: si corre uno solo,
+  la tanda se diferencia por imagen y no por copy (regla del 23/11).
 - ¿Qué precio final va a tener? (hoy el quiz dice US$ 12 de US$ 60; se cambia en una línea del `CONFIG`). El checkout ya está puesto.
 - La historia de la mujer dice "bajó 25 kg" y la del hombre titula "34 kg" pero el texto dice 32: **es un error del original y se respetó**. ¿Se corrige?
 

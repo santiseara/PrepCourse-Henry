@@ -266,6 +266,17 @@ Directo, sin preámbulos · negritas y emojis de sección · 🇬🇧/🇪🇸 c
 | OTO | Upsell después del pago |
 | **BCL / B CL** | **Es "VSL".** Se lo come el dictado por voz. Si pide "un BCL", quiere el **VSL** (el video largo con avatar que va después del quiz). Aclarado el 2026-11-22: *"Es vsl, solo que me lo traduce mal"* |
 
+### ⛔⛔ 2026-12-04 · "Su link" incluye LA PÁGINA DE FACEBOOK, y todas (REGLA FIJA)
+
+- *"Dame las páginas de Facebook, ya me cansé de pedírtelo."* Tercera vez que las pide. **Nunca más se entrega una oferta sin su fanpage.**
+- Una oferta cazada se entrega con **cuatro** cosas, siempre, sin que las pida:
+  1. la **landing** (URL completa, abierta y verificada),
+  2. el link de la **Biblioteca de Anuncios** del dominio,
+  3. **todas** sus **páginas de Facebook**: `facebook.com/<page_id>`, con el nombre y los seguidores de cada una,
+  4. y el link de **todos los ads de esa página**: `…/ads/library/?active_status=active&ad_type=all&country=ALL&view_all_page_id=<page_id>`.
+- **Van todas las fanpages, no una de muestra.** En un embudo quiz la flota de páginas *es* el dato (The Psychology Online corre con 11, Soulmi con 4, IQnio con 4). Si son muchas, van todas igual, con los seguidores al lado.
+- **Cómo se sacan sin abrir tarjetas:** el HTML embebido de la Biblioteca trae `page_id`, `page_name` y `page_like_count` por anuncio; se agrupa por `page_id` y se arma el link. Verificado que `facebook.com/<page_id>` abre la página real.
+
 ### ⛔ 2026-12-01 · Toda oferta se entrega CON su link, siempre, sin que lo pida
 
 Santiago: *"Dame los links, mandámelos siempre, no te los quiero pedir más"*.

@@ -113,3 +113,60 @@ El precio de entrada del género psicométrico es siempre el mismo: **trial de U
 5. **Footprints quemados en inglés:** `take the quiz` (~30.000, dentistas y nutra), `choose your age` (seguros de vida), `select your age range` (beneficios para mayores), `find out in 60 seconds` (odontología), `takes less than 2 minutes` (abogados), `start the quiz` (trivia de diarios), `1-min quiz` (clínicas).
 6. **Técnica nueva:** el subdominio es la firma de la fábrica. Buscar `easy-quiz` como frase exacta devolvió cinco negocios distintos del mismo operador de un saque. Vale más encontrar un subdominio repetido que diez frases de nicho.
 7. **Ojo con el conteo:** el HTML trae los creativos (colación incluida) y el encabezado trae las tarjetas. `datafit.net` da 180 links en el HTML y **~26** en el contador; `erethereal` da 47 y **~12**. El número que manda es el del encabezado.
+
+---
+
+## Las páginas de Facebook de cada oferta (pedido explícito, 04/12/2026)
+
+Formato: `facebook.com/<page_id>` abre la fanpage; `…/ads/library/?view_all_page_id=<id>` abre **todos los anuncios activos de esa página**. Verificado que el page_id de la Biblioteca resuelve a la página real (Brainsmate IQ Test → 87 seguidores, categoría Salud/belleza, link brainsmate.com).
+
+**1. myIQ** (`myiq.com`, ~2.100 ads) — 2 fanpages
+- *Ella Maren* · 4.636 seg · https://www.facebook.com/1053745714498661 · [sus ads](https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=ALL&view_all_page_id=1053745714498661)
+- *Nora Vale* · 2.269 seg · https://www.facebook.com/1106278499241965 · [sus ads](https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=ALL&view_all_page_id=1106278499241965)
+
+**2. BrainsMate** (`brainsmate.com`, ~220 ads) — 1 fanpage
+- *Brainsmate IQ Test* · **87 seg** · https://www.facebook.com/1104620119392214 · [sus ads](https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=ALL&view_all_page_id=1104620119392214)
+
+**3. IQnio** (`iqnio.com`, ~470 ads) — 4 fanpages
+- *Kelly Rogers* · 428 seg · https://www.facebook.com/652067614666720
+- *Funny baby animals* (camuflaje) · https://www.facebook.com/111643478576363
+- *Signoj* · 37 seg · https://www.facebook.com/110012961751087
+- *Jess Calleys* · 0 seg · https://www.facebook.com/120880771100846
+
+**4. IQVerse** (`newquiz.iqverse.university`, ~140 ads) — 1 fanpage
+- *IQVerse* · 234 seg · https://www.facebook.com/945127815354791 · [sus ads](https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=ALL&view_all_page_id=945127815354791)
+
+**5. BlossomUp** (`blossomup.co`, ~2.000 ads) — 4 fanpages, una por vertical
+- *Political Identity* · https://www.facebook.com/774857119052969
+- *Maya Bennett - Love & Personality* · https://www.facebook.com/1008609722334729
+- *Quizzes for You* · 1.051 seg · https://www.facebook.com/897913513405935
+- *Human Behavior Lab* · 366 seg · https://www.facebook.com/1018485781348164
+
+**6. MindProfile** (`mindprofile.co` + `64personality.com` + `personalityhub.ai`, ~880 ads) — 3 fanpages
+- *MindProfile* · 165 seg · https://www.facebook.com/1447040751817481
+- *MindProfile Lab* · 19 seg · https://www.facebook.com/101983802774513
+- *MindProfile: Neuro* · **2 seg** · https://www.facebook.com/1520723671121990
+
+**7. The Psychology Online** (`thepsychology.online`, ~1.000 ads) — **11 fanpages** (eran 8 en la primera pasada)
+- *Clara Sage* · 4.982 seg · https://www.facebook.com/100421102084104
+- *James Kowalski* · 977 seg · https://www.facebook.com/687647811097600
+- *Robert Chen* · https://www.facebook.com/642017105664359
+- *Arthur Vance* · https://www.facebook.com/1195528840307791
+- *Hugo Sabater* · https://www.facebook.com/1134898169717084
+- *Diana Poem* · https://www.facebook.com/1435295936336611
+- *Ronald Sage* · https://www.facebook.com/105032731919865
+- *Monica Sage* · https://www.facebook.com/108937547507231
+- *Raymond Clarté* · https://www.facebook.com/1098393623366322
+- *The Healing Mind* · https://www.facebook.com/1424989074031820
+- *Soul & Mind Space* · https://www.facebook.com/1436393869564145
+
+**8. Lineage & Heritage** (`lineageandheritage.com`, ~260 ads) — 1 fanpage
+- *Lineage & Heritage* · 2.570 seg · https://www.facebook.com/1232764406579528 · [sus ads](https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=ALL&view_all_page_id=1232764406579528)
+
+**9. Soulmi** (`quiz.soulmi.app`, ~310 ads) — 4 fanpages
+- *Luna Hartwell* · 81 seg · https://www.facebook.com/1347339178462480
+- *Nora Vellis* · **3 seg** · https://www.facebook.com/1344275918777122
+- *Soulmi* · https://www.facebook.com/1425653730631662
+- *SULMY* · 2.884 seg · https://www.facebook.com/101179384587616
+
+**Cómo se saca (técnica):** en el HTML embebido de la Biblioteca cada anuncio trae `page_id`, `page_name` y `page_like_count`. Agrupando por `page_id` sale la lista de fanpages de la oferta sin abrir una sola tarjeta, y el link se arma con `facebook.com/<page_id>`.

@@ -496,6 +496,14 @@ Pedido: *"más ofertas de quiz, pero de otros nichos, bajar de peso, generar ing
 - **Dos landings no se pudieron abrir desde Argentina:** `lineageandheritage.com` devuelve **502** y `blossomup.co` tira challenge de Cloudflare. No es la página, es el geo-filtro; se entregan con la aclaración y quedan pendientes de ver con VPN.
 - (fuente: OUTPUTS/2026-12-04-caza-quiz-mercado-ingles.md)
 
+## ⛔ 2026-12-04 (XV) · La entrega de una oferta incluye sus páginas de Facebook, todas
+
+- *"Dame las páginas de Facebook, ya me cansé de pedírtelo."* Entregué las 9 ofertas de la caza inglesa con landing y link de Biblioteca, y otra vez sin las fanpages.
+- **Regla: cada oferta va con landing + link de Biblioteca del dominio + TODAS sus páginas de Facebook (`facebook.com/<page_id>`, con nombre y seguidores) + el link `view_all_page_id` de cada una.** Ver [[como-trabajar-con-santiago]].
+- **Se saca gratis del mismo HTML:** cada anuncio trae `page_id`, `page_name` y `page_like_count`; agrupando por `page_id` sale la flota completa sin abrir una tarjeta. Agrupar por `page_id` y no por `page_name` destapó **11 fanpages** en The Psychology Online (había contado 8) y una segunda página en myIQ.
+- Listado completo de la caza del día: `OUTPUTS/2026-12-04-caza-quiz-mercado-ingles.md` (sección "Las páginas de Facebook de cada oferta").
+- (fuente: conversación del 04/12/2026)
+
 ## Relacionado
 [[funnel-hacking]] · [[seleccion-y-modelado-de-oferta]] · [[validacion-de-oferta]] · [[investigacion-de-mercado]] · [[claude-con-meta-ads]] · [[internacionalizacion]] · [[modelo-low-ticket]] · [[angulos-publicitarios]] · [[como-trabajar-con-santiago]]
 

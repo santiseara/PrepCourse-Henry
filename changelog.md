@@ -1,3 +1,12 @@
+## 2026-12-04 (noche III) · Las fanpages de las 9 ofertas + regla fija
+
+- Santiago: *"Dame las páginas de Facebook, ya me cansé de pedírtelo."*
+- Extraídas las **31 fanpages** de las 9 ofertas inglesas agrupando por `page_id` del HTML de la Biblioteca
+  (The Psychology Online tiene 11, no 8; myIQ tiene 2). Sumadas a la caza del día con nombre, seguidores,
+  link de la página y link de todos sus ads (`view_all_page_id`).
+- **Regla fija nueva** en `WIKI/como-trabajar-con-santiago.md` y `WIKI/caza-de-ofertas.md` (registro XV):
+  toda oferta se entrega con landing + Biblioteca del dominio + TODAS sus páginas de Facebook + los ads de cada página.
+
 ## 2026-12-04 (noche II) · Caza de embudos quiz en el mercado inglés
 
 - Pedido: solo mercados de habla inglesa, otros nichos (peso, ingresos extra, nichos escondidos pero escalados).

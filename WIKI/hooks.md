@@ -132,3 +132,6 @@ Relacionado: [[guiones-de-video-ads]] · [[testeo-de-creativos]] · [[metricas-y
   (fuente: virlo.ai/data/viral-hooks)
 - **En Facebook** la gente le da al hook 3 a 5 segundos, contra 1 a 2 en TikTok. Funcionan la brecha de curiosidad, la consecuencia (loss aversion) y la confesión o el contraste, más que la promesa grandilocuente. (fuente: gethookd.ai, webtonic.io)
 - **Aplicado a piedras:** `OUTPUTS/2026-10-22-guiones-piedras-v20-hooks-ganadores.md` usa plan de emergencia, contar la plata del mes, confesión de finanzas, PSA contra cursos caros, 30 días con cero seguidores y loss aversion.
+
+## Banco de moldes (2026-12-04)
+Santiago sumó un PDF de **955 fórmulas de hook en inglés**. Está volcado y agrupado en 12 familias en [[biblia-de-los-hooks]], con el listado completo en `RAW/2026-12-04-biblia-de-los-hooks.txt`. Esta página sigue siendo el *por qué* del hook (hook rate, qué rinde, qué no); la Biblia es el *de dónde saco el molde*.

@@ -766,3 +766,15 @@ Pedido de Santiago: *"únicamente ofertas de quiz … mínimo 30 anuncios … ma
 - **El límite de la Biblioteca apareció después de unas 150 lecturas en la sesión.** El total de resultados se sigue devolviendo, pero sin anuncios adentro. Ahí se frena y se espera.
 - **Buscar en `WIKI/` y `OUTPUTS/` antes de abrir la landing:** el HIIT Dance ya estaba mostrado desde el 17/10.
 - Detalle y pendientes: `OUTPUTS/2026-12-03-caza-quiz-tanda-2-parcial.md`.
+
+## Método rápido: agrupar por dominio de destino (2026-12-04)
+Leer anuncio por anuncio en la Biblioteca es lento y se come el límite de búsquedas. Lo que funciona:
+
+1. **Buscar con una frase de quiz, no con el nicho.** Las que rinden: `"responde este test de"`, `"test de 2 minutos"`, `"test de 1 minuto"`, `"respondé el test"`, `"haz el test"`, `"tienes perfil para"`, `"descubre si puedes"`. Con `search_type=keyword_exact_phrase` el ruido baja muchísimo. Buscar por nicho ("grasa abdominal", "carta astral") trae marcas grandes y suplementos físicos.
+2. **Sacar los destinos del DOM.** Cada anuncio enlaza por `l.facebook.com/l.php?u=<url>`. Con un scroll de 6-7 pasadas y un contador por `hostname` sale la lista de dominios ordenada por cantidad de anuncios cargados, sin leer una sola tarjeta.
+3. **Medir cada dominio aparte**: `q="<dominio sin tld>"` con `keyword_exact_phrase` y leer el "~N resultados" del encabezado. El `keyword_unordered` infla (parte el término y matchea "plan", "test").
+4. **Fecha del más viejo**: misma búsqueda con `sort_data[direction]=asc` y leer todos los "En circulación desde el …".
+5. **Confirmar que es quiz abriendo la landing**, siempre. La mitad de los dominios con volumen son página de venta, suscripción o producto físico.
+6. **Un dominio que aparece con volumen parecido en CO, MX, AR y CL al mismo tiempo no es un mercado: es un embudo replicado por país.** Ahí está el whale (así salió Comunidad Reparando, ~1.200 ads).
+
+⚠️ Si la landing devuelve `[BLOCKED: Cookie/query string data]`, no es el sitio: es la extensión. Se ve igual con una captura de pantalla.

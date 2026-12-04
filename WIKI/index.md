@@ -153,6 +153,7 @@
 
 ## Creatividades
 - ✅ [[hooks]] — Los 3 segundos que sostienen el funnel: hook rate de más del 50%, lo visual pesa más que el guión, método de los "influencers quebrados".
+- 🆕 [[biblia-de-los-hooks]] — **Banco de 955 moldes de hook (4/12)**, agrupados en 12 familias y con el listado entero en `RAW/` para grepear. Se elige el molde, se traduce a voseo y se rellena con el dolor de la oferta.
 - ✅ [[guiones-de-video-ads]] — Método general: fórmula de 7 pasos, variación modular, niveles de conciencia, formatos por duración, diagnosticar antes de variar.
 - ✅ [[angulos-publicitarios]] — Variación real, niveles de conciencia, cómo encontrar ángulos, rotar formatos, 90/10.
 - ✅ [[psicologia-del-comprador]] — Confianza primero. Tres compradores (emocional, lógico, FOMO) y qué bloque de la landing le habla a cada uno.
@@ -195,6 +196,7 @@
 - ✅ [[prep-course-henry]] — Origen del repo: práctica del Prep Course de Henry.
 
 ## Outputs
+- [Caza de quiz LATAM — 8 ofertas nuevas](../OUTPUTS/2026-12-04-caza-quiz-latam-ocho-ofertas.md) — Comunidad Reparando (~1.200 ads en CO/MX/AR/CL), Muses, Lovon, Celesse, Noctra, Tu Luna, Astrelaria y Clirin; ingresos extra pasa a ENTRAR y peso queda confirmado como callejón · ver [[caza-de-ofertas]]
 - [2026-12-03 · Chef Bernadete Megumi — análisis para Argentina](../OUTPUTS/2026-12-03-analisis-chef-bernadete-megumi.md) — cocina japonesa de Brasil, 204 ads y VSL: no lanzarla así; se rescata el ángulo del arroz
 - [2026-12-03 · Caza de embudos quiz, tanda 2 (parcial)](../OUTPUTS/2026-12-03-caza-quiz-tanda-2-parcial.md) — 4 ofertas limpias, faltan más; palabra clave QUIZ TANDA 2
 - [2026-12-03 · Caza de embudos quiz — 7 ofertas nuevas](../OUTPUTS/2026-12-03-caza-quiz-funnels-siete-ofertas.md) — solo embudo quiz, 30+ ads, AR/BR: 4 de espiritualidad (ángel de la guarda BR y ES, numerología de 132 días, tarot), 2 de peso (calistenia militar de 134 días, glúteos fit) y 1 de ingresos extra · de 20 candidatas con 30+ ads solo 7 eran quiz de verdad · ver [[quiz-funnel]] · [[caza-de-ofertas]]

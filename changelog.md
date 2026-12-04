@@ -1,3 +1,28 @@
+## 2026-12-04 · Biblia de los hooks: 955 moldes entran al cerebro
+
+- Santiago dejó `Biblia de los hooks.pdf` (41 páginas, **955 fórmulas de hook en inglés**). Copiado a
+  `RAW/2026-12-04-biblia-de-los-hooks.pdf` y extraído a `.txt` (una línea por hook, para grepear).
+- Nueva página `WIKI/biblia-de-los-hooks.md`: las 955 agrupadas en **12 familias** (prueba en carne propia,
+  freno al scroll, secreto, mito, confesión, pregunta al dolor, lista, dato que choca, "ojalá lo hubiera
+  sabido", antes y después, hipótesis, curiosidad), cada una con los moldes clave y cómo se pasan a voseo.
+- Enlazada desde `WIKI/hooks.md` (el *por qué* del hook) y desde el índice.
+
+## 2026-12-04 · Caza de embudos quiz en LATAM entero: 8 ofertas nuevas
+
+- ~35 búsquedas en la Biblioteca (AR, BR, MX, CO, CL, PE, EC y ALL) con un **método nuevo**: extraer del DOM
+  los links de destino de cada anuncio y agrupar por dominio, en vez de leer tarjeta por tarjeta. Anotado
+  en `WIKI/caza-de-ofertas.md`.
+- **El hallazgo: Comunidad Reparando** (`landing.comunidadreparando.com`), **~1.200 anuncios activos** desde
+  el 6 de agosto, corriendo **a la vez en CO, MX, AR y CL** (~1.000 en cada uno). Quiz de 2 minutos con la
+  edad como paso 1, un oficio por quiz (reparación de tecnología, instalación de Starlink), sin marca personal.
+- Las otras 7: Muses Academy (~1.200), Celesse (~380), Lovon (~310, en inglés), Clirin — test de fertilidad
+  (~260), Noctra alma gemela (~68), Tu Luna (~32), Astrelaria (~40, 3 días de vida).
+- **Cambia un veredicto del 03/12:** ingresos extra pasa de "celda casi vacía" a **ENTRAR** — estaba vacía de
+  quizzes chicos porque la tiene tomada un solo jugador grande.
+- **Confirmado:** bajar de peso en español no tiene quiz modelable (todo app global, suplemento físico o
+  página de venta). La salida es salud femenina puntual, como el test de fertilidad de Clirin.
+- Output: `OUTPUTS/2026-12-04-caza-quiz-latam-ocho-ofertas.md`. Los 8 dominios quedaron en `.ofertas-quemadas.txt`.
+
 ## 2026-12-03 · Protocolo de la Reconquista: checkout cableado, y no coincide con el embudo
 
 - `CONFIG.CHECKOUT` → `https://protocolodelareconquista.impultienda.ar/checkout`. Los 6 CTA lo toman

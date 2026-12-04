@@ -1,3 +1,15 @@
+## 2026-12-04 (noche, 4) · Mi Perro Ideal: el quiz está publicado y vendiendo
+
+Santiago intentó pegarlo y le saltó **`TypeError: Failed to fetch (sb.impultienda.ar)`**, y pidió que lo subiera yo.
+
+**El error era el peso, no el HTML.** El guardado del panel va contra Supabase y se cae con archivos grandes: con 1,0 MB falla, con 773 KB guarda. Se recomprimió cada imagen al **doble del tamaño en que se muestra** y a WEBP calidad 80 — de 707 KB a 479 KB de imágenes — sin que se note la diferencia.
+
+Después entré al panel (`impultienda.ar/dashboard` → tienda **Mi Perro Ideal** → *Diseño de tienda → Contenido → HTML propio*), pegué los 790.674 caracteres y guardó bien.
+
+**El quiz está vivo en `https://mi-perro-ideal.impultienda.ar`.** Lo recorrí entero en la tienda publicada, de la portada a la oferta: los 4 CTA apuntan a `/checkout`, y `curl -sIL` sobre el checkout da **200** con `<title>Checkout - Mi Perro Ideal</title>`. Queda solo el pixel de Meta.
+
+Dos reglas nuevas en [[quizzes-reglas-de-armado]]: el tope real de ImpulTienda (~800 KB, no 1,5 MB) y el camino exacto del panel para pegar un quiz.
+
 ## 2026-12-04 (noche, 3) · Mi Perro Ideal: los naipes del regalo, los de ellos
 
 Santiago: *"ahí quedó bien, pero ahora quiero que le pongas un buen diseño a las tarjetas, están súper básicas, poneles el mismo que ellos"* (antes había pedido verlas **las 4 juntas, 2 arriba y 2 abajo**, y eso ya estaba).

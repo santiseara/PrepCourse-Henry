@@ -45,14 +45,19 @@ El tachado **sale del descuento, no al revés**: 17.990 ÷ 0,40 = 44.975 → $44
 - Captura: `--headless=new --screenshot --window-size`. Ojo: sin el iframe, headless maqueta más ancho que la ventana y **parece** que hubiera desborde cuando no lo hay.
 
 ## Entregables
-- `~/Desktop/mi-perro-ideal/landing/mi-perro-ideal-quiz.txt` — el HTML entero para pegar en *Contenido → HTML propio* de ImpulTienda (1,0 MB, imágenes embebidas, bajo el tope de 1,5 MB).
+- `~/Desktop/mi-perro-ideal/landing/mi-perro-ideal-quiz.txt` — el HTML entero para pegar en *Contenido → HTML propio* de ImpulTienda (773 KB: con 1,0 MB el panel no guardaba).
 - `~/Desktop/mi-perro-ideal/landing/mi-perro-ideal-PRUEBA.html` — el mismo, para abrir en Chrome.
 - `~/Desktop/mi-perro-ideal/landing/quiz.html` — el fuente, con las imágenes por archivo.
 - `~/Desktop/mi-perro-ideal/imagenes/` — 73 imágenes con nombres claros (los 4 naipes y la cara del 60 % incluidos).
 - Copia en `OUTPUTS/2026-12-04-quiz-mi-perro-ideal.html`.
 
+## Publicación
+- Tienda: **`mi-perro-ideal.impultienda.ar`** · Checkout: **`mi-perro-ideal.impultienda.ar/checkout`**.
+- Se pegó en *Diseño de tienda → Contenido → **HTML propio** → HTML completo de la tienda*.
+- ⚠️ El `TypeError: Failed to fetch (sb.impultienda.ar)` que daba al guardar era **el peso del HTML**, no el HTML. Ver [[quizzes-reglas-de-armado]].
+
 ## Preguntas abiertas
-- 🔴 **Falta el checkout.** Va con `/checkout` relativo (funciona apenas se pegue en la tienda). Cuando esté el subdominio real se cambia **una línea**: `CONFIG.CHECKOUT`. El subdominio **no se deduce** del nombre ([[quizzes-reglas-de-armado]]).
+- ✅ **Publicado el 04/12.** Está vivo en **`https://mi-perro-ideal.impultienda.ar`** y el checkout (**`/checkout` relativo**) responde 200 con `<title>Checkout - Mi Perro Ideal</title>`.
 - Falta el `PIXEL_ID` de Meta (hoy vacío = no carga nada).
 - ¿Los 4 bonos se producen o se clonan de un backend existente? Ver [[embudo-vsl-post-pago]] y la regla del molde de piedras.
 

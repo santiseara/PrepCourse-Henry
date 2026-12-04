@@ -1242,3 +1242,55 @@ que más duplicados tengan, analizarle los guiones, etc. Y así armar nuestros v
    y, con 23-35 tramos, **el video terminaba 0,26 s adelantado al audio**: los labios se despegan y el
    desenfoque del CTA entra antes que la flecha. Se detectó mirando 5 cuadros alrededor del CTA; se mide
    sumando la duración real de cada tramo contra la planeada.
+
+### 🧭 2026-12-04 · Cómo se hace un video de avatar **por la web de HeyGen** (y no por la API)
+
+Santiago: *"Acordate de usar el avatar 4. PONELO COMO REGLA, YA ME CANSÉ DE DECIRLO"* y, enseguida,
+*"Abrilo en el navegador"* / *"No uses la api"*. Desde acá, **los renders de avatar se arman a mano en
+`app.heygen.com`**, en su Chrome. El conector MCP queda para mirar estado y saldo ([[como-trabajar-con-santiago]]).
+
+**Por qué:** por el conector el `engine` solo ofrece `heygen-avatar-6-turbo` y `heygen-avatar-6`; **Avatar IV
+no figura**. En la web sí está, es el **tercero del desplegable** ("motor 4"), y sale **8 créditos un video
+de 29 s en 720p**.
+
+**El flujo, paso por paso (3 pantallas):**
+1. `app.heygen.com/avatar-video/new` → **Elige tu look**. Hay que hacer clic en el **nombre** del avatar
+   (no en el borde del panel) para abrir el desplegable. Los 6 últimos usados salen listados; el resto por
+   "Todos los avatares", que tiene buscador por nombre.
+   ⛔ **Verificar SIEMPRE con la vista previa de la izquierda que el avatar cambió antes de seguir.** El
+   primer render del 4/12 salió con la maestra del musicograma porque el clic en la lista no se aplicó y
+   nadie miró la vista previa: 8 créditos tirados.
+2. **Guion** → pestaña **Subir** → el WAV. HeyGen lo transcribe solo en ~10 s y esa transcripción es solo
+   para el lipsync: manda el audio.
+3. **Entrega** → **Modelo de avatar**. ⛔ Viene en **Avatar 6 · Pro**, el caro. Se cambia a **Avatar IV** y,
+   cuando aparece "Calidad de renderizado", a **720p** (viene 1080p). Recién ahí **Aplicar cambios** →
+   **Generar video**. Si la conexión se corta a mitad, el modelo **vuelve solo a Avatar 6 Pro**: hay que
+   mirar que el panel diga "Avatar IV" antes de generar, siempre.
+
+**El truco para subir archivos sin abrir el diálogo del sistema.** HeyGen no tiene el `input[type=file]`
+en el DOM: lo crea en el handler del botón y le llama `.click()`, que abriría el diálogo nativo y dejaría
+la pestaña colgada. Se intercepta antes:
+
+```js
+window.__capt=null;
+if(!window.__hooked){ window.__hooked=1;
+  const orig=HTMLInputElement.prototype.click;
+  HTMLInputElement.prototype.click=function(){
+    if(this.type==='file'){ window.__capt=this;
+      if(!this.isConnected) document.body.appendChild(this);
+      this.setAttribute('id','capt-file');
+      this.style.cssText='position:fixed;bottom:0;left:0;width:200px;height:30px;opacity:0.01;z-index:99999';
+      return; }                      // no abrimos el dialogo nativo
+    return orig.apply(this,arguments); };
+}
+```
+Después se hace clic en el botón de la página, se busca el input con `find` y se sube con `file_upload`.
+El hook se pierde en cada navegación: **se vuelve a poner en cada pantalla**.
+
+**Y los archivos tienen que estar en el scratchpad de la sesión**: `file_upload` rechaza cualquier ruta de
+`~/Desktop`. Se copian antes con `cp` a `.../scratchpad/subir_heygen/`.
+
+**Los avatares de foto se crean aparte**, antes de los videos: `Avatar → Nuevo Avatar → Un personaje nuevo
+→ Empezar → Subir foto → nombre → Continuar → Continuar → elegir cualquier voz → Usar esta voz`. La voz da
+igual porque el video va con nuestro WAV. Las voces de esa pantalla **tardan unos segundos en cargar**: si
+se hace clic antes, el botón "Usar esta voz" queda gris.

@@ -1,5 +1,17 @@
 # Quizzes: reglas de armado (checklist viva)
 
+### ⛔ 2026-12-04 (5) · El tope real de ImpulTienda es ~800 KB, no 1,5 MB
+Santiago intentó pegar el quiz de [[mi-perro-ideal]] y le saltó **`TypeError: Failed to fetch (sb.impultienda.ar)`**. No es un error de HTML: es el **guardado contra Supabase que se cae por tamaño**.
+- Con **1,0 MB** falla. Con **773 KB** guarda sin chistar. Apuntar a **menos de 800 KB**, no al tope teórico.
+- **Cómo bajarlo sin perder calidad visible:** recomprimir cada imagen al **doble del tamaño en que se muestra** y a `quality=80` WEBP. Fotos de 150 px de ancho en pantalla → 300 px de archivo. Así el quiz bajó de 1,0 MB a 773 KB (imágenes de 707 KB a 479 KB) sin que se note nada.
+- El error aparece **recién al guardar**, no al pegar: el textarea acepta el millón de caracteres igual.
+
+### 📍 2026-12-04 · Dónde se pega, paso a paso
+`impultienda.ar` → **Ir al Dashboard** → selector de tiendas arriba a la izquierda → la tienda → menú **PERSONALIZACIÓN → Diseño de tienda → Contenido** → tarjeta **"HTML propio"** (al lado de "Estilo y paleta") → campo **"HTML completo de la tienda"** → pegar → **Guardar cambios**. Cuando guarda, el panel muestra "Guardado".
+- El propio panel confirma el botón de compra: **`<a href="/checkout">`**. O sea que **el `/checkout` relativo es lo correcto** y no hay que poner el dominio: funciona apenas se pega, porque el quiz vive en la misma tienda.
+- Control final, siempre: `curl -sIL <tienda>/checkout` tiene que dar **200** y el `<title>` tiene que decir **"Checkout — <tienda>"**.
+
+
 ### ⛔ 2026-12-04 (2) · Las pantallas que el competidor hace con gesto, se hacen con gesto
 Santiago, revisando [[mi-perro-ideal]]: *"en las slides que hay barras que yo hago clic y se completan, quiero que des una indicación como que insinúes que tienen que deslizar"* y *"lo quiero exactamente como lo tienen ellos, que ponga las 4 cartas y si tocan, les sale el 60%"*.
 - **Escala de acuerdo ("¿te identificás con la frase?"): barra con pulgar, no botoncitos.** EveryDoggy usa un **thumb en forma de píldora violeta de 36×28 con dos flechitas `‹ ›` adentro**, apoyado sobre 5–6 segmentos grises, y arranca en el extremo izquierdo. La flechita es la que dice "arrastrame". Debajo va una línea de ayuda ("Deslizá o tocá la barra"), que se esconde en cuanto la tocan. Tiene que andar con **drag y con tap** (mouse y touch), y **no avanza sola**: se sigue con Continuar.
@@ -1186,6 +1198,7 @@ Santiago: *"El emoji de las baterías se ve muy mal."* Eran las opciones de nive
 ## Registro de correcciones
 | Fecha | Quiz | Corrección | Regla |
 |---|---|---|---|
+| 2026-12-04 | Quiz Mi Perro Ideal, al publicarlo | "Me tiró este error cuando quise poner el quiz: TypeError: Failed to fetch (sb.impultienda.ar). Entrá a mi Google, a la tienda de Mi Perro Ideal, y ponelo vos" | El error era **el peso**: 1,0 MB no guarda, 773 KB sí. Se recomprimieron las imágenes al doble de su tamaño de uso y se publicó desde el panel. **El quiz ya está vivo en `mi-perro-ideal.impultienda.ar`** y el checkout responde 200. Ver las dos entradas del 04/12 (5) |
 | 2026-12-04 | Quiz Mi Perro Ideal, 3ª pasada | "Quiero que las 4 cartas aparezcan juntas, 2 arriba y 2 abajo" · "Ponele un buen diseño a las tarjetas, están súper básicas, poneles el mismo que ellos" | Grilla 2×2 y **los naipes de ellos tal cual** (imágenes `backBall/backBone/backHeart/backPaw` + la cara del 60 %), con su halo dorado, su entrada escalonada y su flip. Ver la regla del 04/12 (4) |
 | 2026-12-04 | Quiz Mi Perro Ideal, 2ª pasada | "En las slides que hay barras… insinúa que tienen que deslizar" · "Lo quiero exactamente como lo tienen ellos, las 4 cartas y si tocan les sale el 60%" · "La app que pusiste quedó re peruano, fíjate el que tienen ellos" | Escala con **pulgar arrastrable** y línea de ayuda; regalo con **4 naipes que se dan vuelta**; mockup del celular copiado del de EveryDoggy (tarjetas de color con foto de perro); y **"Otra raza"** con campo para escribir. Ver las dos reglas del 04/12 (2) y (3) |
 | 2026-12-04 | Quiz Mi Perro Ideal (AR) | "Lo de los mails en el quiz, sacalo… Y lo del 60% de descuento está bien, pero el precio final siempre es $17.990, haz el cálculo para saber qué número tiene que ir tachado" | Las **dos pantallas de mail** del embudo de EveryDoggy (campo de mail + "¿querés recibir ofertas?") se sacan enteras, y el **tachado se despeja del precio final**: 17.990 ÷ 0,40 = **$44.990** (ahorro $27.000 = 60,01 %). Ver las dos reglas del 04/12 arriba |

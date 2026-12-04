@@ -157,6 +157,10 @@ y `gemini-2.5-pro-preview-tts` (este con `limit: 0`) devolvieron todos 429.
   *"Acordate de usar el avatar 4. PONELO COMO REGLA, YA ME CANSÉ DE DECIRLO"*): en HeyGen el motor es
   SIEMPRE el más barato que sirva — Avatar IV cuando está, nunca el caro que viene por defecto**
   ([[vsl-reglas-de-armado]] §3c). Esto se chequea ANTES de mandar un render, no después.
+  - ⛔ **Y los videos de HeyGen NO se hacen por la API / el conector MCP: se hacen por la WEB, en su
+    Chrome** (2026-12-04, Santiago, justo después de la regla de arriba: *"Abrilo en el navegador"* /
+    *"No uses la api"*). El conector sirve para mirar el estado y el saldo; el render se arma a mano en
+    `app.heygen.com`, que es donde está Avatar IV.
   - **Cómo se pide en cada vía (verificado el 4/12/2026):**
     - **Por el conector MCP, `create_video_from_image` / `create_video_from_avatar`:** Avatar IV **ya no
       figura**; el `engine` solo acepta `heygen-avatar-6-turbo` (el barato, y el que sale por defecto si

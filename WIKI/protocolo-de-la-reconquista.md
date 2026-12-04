@@ -74,8 +74,19 @@
   arranca solo en mudo con el overlay de Panda y la oferta aparece completa debajo.
   ID del video: `9777bb4c-66d3-481d-8b89-d35dea915bd4`.
 
+- **Checkout (3/12):** `https://protocolodelareconquista.impultienda.ar/checkout` en `CONFIG.CHECKOUT`.
+  Los **6 CTA** lo toman solos y le pegan utm_source/campaign/content/term/id, fbclid, gclid y ttclid de
+  la URL de entrada; sin parámetros el link queda exacto, sin `?` colgado. Probado en Chrome con y sin UTMs.
+- ⚠️ **El checkout no dice lo mismo que el embudo** (visto el 3/12 al abrirlo):
+  cobra **AR$ 16.990** mientras el quiz y el VSL prometen **$19.990**, y ofrece **garantía de 7 días**
+  contra los **60 días** que promete el embudo. También trae dos order bumps propios (AR$ 2.990 y 4.990)
+  y 3 bonos gratis. **Hay que alinear los tres números antes de mandar tráfico.**
+
 ## Preguntas abiertas
-- Falta el **link de checkout** de ImpulTienda y el **pixel**.
+- **Decidir qué precio y qué garantía mandan**: si el checkout queda en 16.990 y 7 días, hay que cambiar
+  el quiz (`PRECIO`) y **regenerar los bloques del VSL que dicen el número** (~56 créditos cada uno).
+  Si manda el embudo, se cambia el producto en ImpulTienda, que es gratis.
+- Falta el **pixel**.
 - El overlay de Panda dice *"Pulse aquí para activar el sonido"* (neutro, no voseo). Se cambia en el
   panel de Panda, no desde el embed.
 - Falta decidir el **backend** (OTOs): el molde son los 4 de [[scented-stones]].

@@ -1,3 +1,11 @@
+## 2026-12-03 · Protocolo de la Reconquista: checkout cableado, y no coincide con el embudo
+
+- `CONFIG.CHECKOUT` → `https://protocolodelareconquista.impultienda.ar/checkout`. Los 6 CTA lo toman
+  solos con los UTMs y el fbclid; sin parámetros el link queda exacto. Probado en Chrome de las dos formas.
+- ⚠️ **Al abrir el checkout aparecieron dos diferencias con lo que promete el embudo**: cobra
+  **AR$ 16.990** (el quiz y el VSL dicen **$19.990**) y da **garantía de 7 días** (el embudo promete **60**).
+  Avisado a Santiago: cambiar el checkout es gratis, cambiar el VSL cuesta créditos.
+
 ## 2026-12-03 · Protocolo de la Reconquista: el VSL entra al quiz por Panda
 
 - Santiago pasó el embed de Panda Video. Va dentro de `<template id="vsl-template">` y `VIDEO_URL`

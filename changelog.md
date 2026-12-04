@@ -1,3 +1,14 @@
+## 2026-12-03 · Protocolo de la Reconquista: el VSL entra al quiz por Panda
+
+- Santiago pasó el embed de Panda Video. Va dentro de `<template id="vsl-template">` y `VIDEO_URL`
+  queda vacío: con el player en iframe la oferta la destraba el temporizador, no el `currentTime`.
+- **Probado en Chrome de punta a punta**: el iframe monta a 9:16 (ratio 1,778), el VSL arranca solo en
+  mudo con el overlay de Panda y la oferta aparece completa debajo del video.
+- `.txt` re-empaquetado: **770 KB** con las 35 imágenes embebidas, entra en ImpulTienda sin Recursos.
+- Antes de eso, limpieza a pedido suyo: en `~/Desktop/protocolo-de-la-reconquista/vsl/` quedó **solo**
+  el MP4. Guion, plan y los 6 scripts se versionaron en `OUTPUTS/scripts-vsl/protocolo-reconquista/`;
+  los 5 bloques de HeyGen (los ~290 créditos) quedaron en `.fuente-vsl/`, oculta.
+
 ## 2026-12-03 · Protocolo de la Reconquista: el VSL de 13 minutos, clonado plano por plano
 
 - Pedido: *"copiá absolutamente todo su guion… y quiero que la edición sea exactamente la de ellos"*,

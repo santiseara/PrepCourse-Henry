@@ -67,9 +67,17 @@
   - Guion, plan de edición y los 6 scripts están versionados en
     `OUTPUTS/scripts-vsl/protocolo-reconquista/`. Con eso se regeneran placas y b-rolls de cero.
 
+- **El VSL vive en Panda Video** (3/12): el embed va dentro de `<template id="vsl-template">` y
+  `CONFIG.VIDEO_URL` se deja **vacío a propósito** (solo se usa si algún día se sirve un MP4 propio).
+  Con el player en iframe la oferta no puede mirar el `currentTime`: la revela el **temporizador** de
+  `SEGUNDOS_OFERTA`. Probado de punta a punta en Chrome: el iframe monta a 9:16 (ratio 1,778),
+  arranca solo en mudo con el overlay de Panda y la oferta aparece completa debajo.
+  ID del video: `9777bb4c-66d3-481d-8b89-d35dea915bd4`.
+
 ## Preguntas abiertas
 - Falta el **link de checkout** de ImpulTienda y el **pixel**.
-- Falta subir el VSL y poner su URL en `CONFIG.VIDEO_URL`, y volver a empaquetar el `.txt`.
+- El overlay de Panda dice *"Pulse aquí para activar el sonido"* (neutro, no voseo). Se cambia en el
+  panel de Panda, no desde el embed.
 - Falta decidir el **backend** (OTOs): el molde son los 4 de [[scented-stones]].
 
 ## Relacionado

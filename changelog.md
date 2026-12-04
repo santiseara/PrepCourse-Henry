@@ -1,3 +1,18 @@
+## 2026-12-04 (tarde, 3) · Gel de Arroz Violeta: música, velocidad y cortes de plano
+
+Santiago preguntó si los originales tenían música o b-roll. Se midió sobre sus archivos en vez de
+contestar de memoria, y lo que salió cambió el montador entero (reglas en `WIKI/guiones-y-anuncios.md`).
+
+- **Sus ganadores no tienen música ni b-roll de stock:** piso de audio −35/−50 dB con toda la energía
+  en graves y autocorrelación 0,07 (= ruido de sala de una grabación con celular, no cama musical).
+  Lo que sí tienen es **un corte de encuadre cada 4-6 s**: 50 cortes en el video de 3:06, 34 en el de
+  0:31. Nuestra tanda tenía **cero**: un plano fijo de 33 s.
+- **`gfx_gav.py` rehecho:** corte de encuadre cada ~5 s en el límite de frase (abierto/medio/cerrado),
+  recorte de silencios con el salto escondido dentro de un corte de plano, velocidad x1,10 sobre imagen
+  y audio juntos (control de desfase: 3 ms) y cama musical `nastelbom` fijada por **medición en lazo** a
+  16 dB bajo el habla — pedirla a −9 dB a ciegas la dejaba 30,6 dB abajo, inaudible.
+- Los 5 ads quedaron en 25-32 s (venían de 29-35).
+
 ## 2026-12-04 (tarde, 2) · Gel de Arroz Violeta: la tanda se rehace entera
 
 Santiago rebotó la primera tanda completa: acento gallego en una oferta de LATAM, avatar en primerísimo

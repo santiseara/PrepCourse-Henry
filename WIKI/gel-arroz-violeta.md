@@ -50,6 +50,12 @@
   HeyGen salió **castellano** y se descartó entero (ver [[guiones-y-anuncios]], 4/12).
 - Montaje propio: `OUTPUTS/scripts-vsl/gfx_gav.py` — subtítulos MAYÚSCULA Poppins ExtraBold con **la palabra
   clave en amarillo**, placa de titular arriba en caja blanca y cierre **"TOCA ABAJO" + flecha**, calcado de ellos.
+  Además, lo que salió de medirles el audio y los cortes (ver [[guiones-y-anuncios]], 4/12):
+  **corte de encuadre cada ~5 s** (abierto / medio / cerrado, alternando), **silencios recortados** con el
+  salto escondido dentro de un corte de plano, **velocidad x1,10** sobre imagen y audio juntos (≈1,19 con el
+  TTS) y **cama musical `nastelbom` a 16 dB bajo el habla**, medida y corregida en un lazo.
+  Ellos **no llevan música**: su fondo es el ruido de sala de una grabación con celular (piso −35/−50 dB,
+  autocorrelación 0,07). La cama nuestra ocupa ese lugar.
 - Los 5 ads terminados: `~/Desktop/gel-arroz-violeta/anuncios/videos-v2/` (29 a 35 s).
   La tanda vieja (primer plano, acento castellano, sin edición) quedó en `anuncios/_descartado-v1/`.
 

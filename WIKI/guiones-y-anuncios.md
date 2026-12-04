@@ -1150,6 +1150,43 @@ del gancho. Ahora, en cada bloque `replace` de difflib se emparejan posicionalme
 («Yo echándose leche como bebé. Leche como una tonta.»). Eso no se corta, se regenera: línea
 reescrita más simple y un poco más larga, salió limpia a la primera (US$ 0,60).
 
+### 🔴 2026-12-04 · Un ad de avatar sin cortes de plano grita IA (medido en los ganadores de [[gel-arroz-violeta]])
+
+Santiago, mirando la tanda ya montada: *"¿Los originales no tienen música ni b-rolls?"* y después
+*"si tienen música, quiero que les agregues música… que sea medio movida, de las que solemos usar
+siempre… y lo otro, que le metas un poco de velocidad a los videos, sacándole los silencios."*
+
+**Lo que se midió en sus 10 creativos más duplicados** (no se contestó de memoria):
+
+| | Ellos | Nuestra tanda antes |
+|---|---|---|
+| Piso de audio | −35 a −50 dB, toda la energía en graves y casi nada arriba de 2 kHz | **−67 dB**: silencio digital, suena a estudio |
+| Pulso musical | autocorrelación **0,07** en el ganador de 3:06 | — |
+| Cortes | **uno cada 4-6 s**: 50 en 3:06, 34 en 0:31 | **cero**: un plano fijo de 33 s |
+| B-roll | nada de stock: son **tomas distintas del mismo escenario** (cambia el encuadre, a veces entra otra persona) + testimonios intercalados en los largos | — |
+
+1. ⛔ **Un avatar quieto 30 s se nota.** Lo que hacen ellos no es b-roll: es **cortar el encuadre cada
+   4-6 segundos**, siempre en el límite de una frase, alternando abierto / medio / cerrado. Es gratis
+   (se recorta y escala el mismo render) y es la diferencia más visible entre su ad y el nuestro.
+   Implementado en `gfx_gav.py`: `ZOOM = [1.0, 1.13, 1.27, 1.13]`, con el cuadro subiendo hacia la cara
+   al cerrar, aplicado con `split` + `overlay:enable=between(t,…)` **antes** de los subtítulos.
+2. ⛔ **El corte de silencio se esconde dentro de un corte de encuadre.** Al quitar un hueco queda un
+   salto de imagen; si en ese punto además cambia el plano, no se ve. Por eso los puntos de recorte son
+   **cortes obligados** de encuadre. Así se puede limpiar el silencio de un render con lipsync.
+3. ⛔ **Velocidad: se acelera imagen y audio juntos** (`setpts=PTS/VEL` + `atempo=VEL`), nunca solo el
+   audio, o se rompe el lipsync. Con la voz ya a 1,08 en el TTS, un `VEL=1,10` deja el ad en ~1,19.
+   Control obligatorio: imagen contra audio decodificado, **< 50 ms** (en esta tanda: 3 ms).
+4. ⛔ **La cama musical NO se fija en un dB a ciegas: se mide y se corrige en un lazo.** Pedir
+   `−9 dB` dejó la música **30,6 dB** bajo el habla (inaudible), porque el ducking y el limitador se
+   comen la ganancia. Lo que funciona: medir el **habla real** (percentil 70 de las ventanas de 50 ms,
+   no el RMS global), mezclar, **medir el resultado** y corregir hasta caer en el objetivo.
+   **El objetivo es 16 dB bajo el habla**, que es exactamente lo que miden sus cortes ganadores (16,7).
+5. **Que el ganador no tenga música no quiere decir que la nuestra no lleve.** El fondo de ellos es
+   **ruido de sala** de una grabación real con el celular, algo que un render de HeyGen no tiene. La
+   cama cumple esa función y además es lo que Santiago pide. Pista: [[gel-arroz-violeta]] es belleza
+   casera → `nastelbom-advertising-424209.mp3` (la liviana, de manualidades y hogar).
+   ⛔ **Un room tone no se sintetiza**: si hiciera falta, sale de `~/SFX` como cualquier efecto.
+
 ### 🔴🔴 2026-12-04 · Cuatro correcciones de Santiago sobre [[gel-arroz-violeta]]
 
 Santiago, al ver la primera tanda: *"hiciste todo mal. Primero me hiciste acento gallego, cuando te dije

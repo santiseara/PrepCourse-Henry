@@ -170,3 +170,61 @@ Formato: `facebook.com/<page_id>` abre la fanpage; `…/ads/library/?view_all_pa
 - *SULMY* · 2.884 seg · https://www.facebook.com/101179384587616
 
 **Cómo se saca (técnica):** en el HTML embebido de la Biblioteca cada anuncio trae `page_id`, `page_name` y `page_like_count`. Agrupando por `page_id` sale la lista de fanpages de la oferta sin abrir una sola tarjeta, y el link se arma con `facebook.com/<page_id>`.
+
+---
+
+## Los links de la Biblioteca de Anuncios de cada fanpage (04/12/2026)
+
+Formato verificado (abre los anuncios activos de esa página, ordenados por impresiones):
+
+`https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=ALL&is_targeted_country=false&media_type=all&search_type=page&view_all_page_id=<page_id>&sort_data[direction]=desc&sort_data[mode]=total_impressions`
+
+**1. myIQ — ~2.100 ads**
+- *Ella Maren* · 4.636 seg · https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=ALL&is_targeted_country=false&media_type=all&search_type=page&view_all_page_id=1053745714498661&sort_data[direction]=desc&sort_data[mode]=total_impressions
+- *Nora Vale* · 2.269 seg · https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=ALL&is_targeted_country=false&media_type=all&search_type=page&view_all_page_id=1106278499241965&sort_data[direction]=desc&sort_data[mode]=total_impressions
+
+**2. BrainsMate — ~220 ads**
+- *Brainsmate IQ Test* · 87 seg · https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=ALL&is_targeted_country=false&media_type=all&search_type=page&view_all_page_id=1104620119392214&sort_data[direction]=desc&sort_data[mode]=total_impressions
+
+**3. IQnio — ~470 ads**
+- *Kelly Rogers* · 428 seg · https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=ALL&is_targeted_country=false&media_type=all&search_type=page&view_all_page_id=652067614666720&sort_data[direction]=desc&sort_data[mode]=total_impressions
+- *Funny baby animals* · — seg · https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=ALL&is_targeted_country=false&media_type=all&search_type=page&view_all_page_id=111643478576363&sort_data[direction]=desc&sort_data[mode]=total_impressions
+- *Signoj* · 37 seg · https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=ALL&is_targeted_country=false&media_type=all&search_type=page&view_all_page_id=110012961751087&sort_data[direction]=desc&sort_data[mode]=total_impressions
+- *Jess Calleys* · 0 seg · https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=ALL&is_targeted_country=false&media_type=all&search_type=page&view_all_page_id=120880771100846&sort_data[direction]=desc&sort_data[mode]=total_impressions
+
+**4. IQVerse — ~140 ads**
+- *IQVerse* · 234 seg · https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=ALL&is_targeted_country=false&media_type=all&search_type=page&view_all_page_id=945127815354791&sort_data[direction]=desc&sort_data[mode]=total_impressions
+
+**5. BlossomUp — ~2.000 ads**
+- *Political Identity* · — seg · https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=ALL&is_targeted_country=false&media_type=all&search_type=page&view_all_page_id=774857119052969&sort_data[direction]=desc&sort_data[mode]=total_impressions
+- *Maya Bennett - Love & Personality* · — seg · https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=ALL&is_targeted_country=false&media_type=all&search_type=page&view_all_page_id=1008609722334729&sort_data[direction]=desc&sort_data[mode]=total_impressions
+- *Quizzes for You* · 1.051 seg · https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=ALL&is_targeted_country=false&media_type=all&search_type=page&view_all_page_id=897913513405935&sort_data[direction]=desc&sort_data[mode]=total_impressions
+- *Human Behavior Lab* · 366 seg · https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=ALL&is_targeted_country=false&media_type=all&search_type=page&view_all_page_id=1018485781348164&sort_data[direction]=desc&sort_data[mode]=total_impressions
+
+**6. MindProfile — ~880 ads**
+- *MindProfile* · 165 seg · https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=ALL&is_targeted_country=false&media_type=all&search_type=page&view_all_page_id=1447040751817481&sort_data[direction]=desc&sort_data[mode]=total_impressions
+- *MindProfile Lab* · 19 seg · https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=ALL&is_targeted_country=false&media_type=all&search_type=page&view_all_page_id=101983802774513&sort_data[direction]=desc&sort_data[mode]=total_impressions
+- *MindProfile: Neuro* · 2 seg · https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=ALL&is_targeted_country=false&media_type=all&search_type=page&view_all_page_id=1520723671121990&sort_data[direction]=desc&sort_data[mode]=total_impressions
+
+**7. The Psychology Online — ~1.000 ads**
+- *Clara Sage* · 4.982 seg · https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=ALL&is_targeted_country=false&media_type=all&search_type=page&view_all_page_id=100421102084104&sort_data[direction]=desc&sort_data[mode]=total_impressions
+- *James Kowalski* · 977 seg · https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=ALL&is_targeted_country=false&media_type=all&search_type=page&view_all_page_id=687647811097600&sort_data[direction]=desc&sort_data[mode]=total_impressions
+- *Robert Chen* · — seg · https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=ALL&is_targeted_country=false&media_type=all&search_type=page&view_all_page_id=642017105664359&sort_data[direction]=desc&sort_data[mode]=total_impressions
+- *Arthur Vance* · — seg · https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=ALL&is_targeted_country=false&media_type=all&search_type=page&view_all_page_id=1195528840307791&sort_data[direction]=desc&sort_data[mode]=total_impressions
+- *Hugo Sabater* · — seg · https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=ALL&is_targeted_country=false&media_type=all&search_type=page&view_all_page_id=1134898169717084&sort_data[direction]=desc&sort_data[mode]=total_impressions
+- *Diana Poem* · — seg · https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=ALL&is_targeted_country=false&media_type=all&search_type=page&view_all_page_id=1435295936336611&sort_data[direction]=desc&sort_data[mode]=total_impressions
+- *Ronald Sage* · — seg · https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=ALL&is_targeted_country=false&media_type=all&search_type=page&view_all_page_id=105032731919865&sort_data[direction]=desc&sort_data[mode]=total_impressions
+- *Monica Sage* · — seg · https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=ALL&is_targeted_country=false&media_type=all&search_type=page&view_all_page_id=108937547507231&sort_data[direction]=desc&sort_data[mode]=total_impressions
+- *Raymond Clarté* · — seg · https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=ALL&is_targeted_country=false&media_type=all&search_type=page&view_all_page_id=1098393623366322&sort_data[direction]=desc&sort_data[mode]=total_impressions
+- *The Healing Mind* · — seg · https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=ALL&is_targeted_country=false&media_type=all&search_type=page&view_all_page_id=1424989074031820&sort_data[direction]=desc&sort_data[mode]=total_impressions
+- *Soul & Mind Space* · — seg · https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=ALL&is_targeted_country=false&media_type=all&search_type=page&view_all_page_id=1436393869564145&sort_data[direction]=desc&sort_data[mode]=total_impressions
+
+**8. Lineage & Heritage — ~260 ads**
+- *Lineage & Heritage* · 2.570 seg · https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=ALL&is_targeted_country=false&media_type=all&search_type=page&view_all_page_id=1232764406579528&sort_data[direction]=desc&sort_data[mode]=total_impressions
+
+**9. Soulmi — ~310 ads**
+- *Luna Hartwell* · 81 seg · https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=ALL&is_targeted_country=false&media_type=all&search_type=page&view_all_page_id=1347339178462480&sort_data[direction]=desc&sort_data[mode]=total_impressions
+- *Nora Vellis* · 3 seg · https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=ALL&is_targeted_country=false&media_type=all&search_type=page&view_all_page_id=1344275918777122&sort_data[direction]=desc&sort_data[mode]=total_impressions
+- *Soulmi* · — seg · https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=ALL&is_targeted_country=false&media_type=all&search_type=page&view_all_page_id=1425653730631662&sort_data[direction]=desc&sort_data[mode]=total_impressions
+- *SULMY* · 2.884 seg · https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=ALL&is_targeted_country=false&media_type=all&search_type=page&view_all_page_id=101179384587616&sort_data[direction]=desc&sort_data[mode]=total_impressions
+

@@ -273,7 +273,9 @@ Directo, sin preámbulos · negritas y emojis de sección · 🇬🇧/🇪🇸 c
   1. la **landing** (URL completa, abierta y verificada),
   2. el link de la **Biblioteca de Anuncios** del dominio,
   3. **todas** sus **páginas de Facebook**: `facebook.com/<page_id>`, con el nombre y los seguidores de cada una,
-  4. y el link de **todos los ads de esa página**: `…/ads/library/?active_status=active&ad_type=all&country=ALL&view_all_page_id=<page_id>`.
+  4. y el link de la **Biblioteca de Anuncios de cada página** (es lo que él llama "las páginas de la Biblioteca", y es lo que mira de verdad):
+     `https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=ALL&is_targeted_country=false&media_type=all&search_type=page&view_all_page_id=<page_id>&sort_data[direction]=desc&sort_data[mode]=total_impressions`
+     (formato verificado el 04/12: con `search_type=page` abre los ads activos de esa página ordenados por impresiones).
 - **Van todas las fanpages, no una de muestra.** En un embudo quiz la flota de páginas *es* el dato (The Psychology Online corre con 11, Soulmi con 4, IQnio con 4). Si son muchas, van todas igual, con los seguidores al lado.
 - **Cómo se sacan sin abrir tarjetas:** el HTML embebido de la Biblioteca trae `page_id`, `page_name` y `page_like_count` por anuncio; se agrupa por `page_id` y se arma el link. Verificado que `facebook.com/<page_id>` abre la página real.
 

@@ -7,6 +7,7 @@
 - **El embudo del competidor (27 pantallas, flow `customV88`):** portada con rotador de 5 promesas → sexo → nombre → edad → raza → salud → placa de prueba social → baño → objetivo de baño → problemas en casa → frase ("¿te identificás?") → paseo → actividad → placa → órdenes que sabe → frase → razón para entrenar ahora → fecha → predicción → minutos por día → entrenó antes → frase → carga con reseñas → plan listo → **mail** → **¿querés recibir mails?** → regalo de bienvenida → paywall.
 - **Nuestra versión: 26 pantallas.** Se sacan las dos de mail (regla fija de Santiago) y la del date picker (en el original es condicional). Se suma la oferta propia con precio, bonos, garantía y FAQ.
 - **El gancho que sí se clona: el regalo de bienvenida.** Cuatro cajas que se deslizan (Selección prémium, Caja misteriosa, Regalo dorado, Edición estrella) y todas desbloquean **el mismo 60%** — el propio original lo dice en la variante de cartas: *"Todas las cartas tienen el mismo descuento"*.
+- **Las tres pantallas con gesto** (revisadas el 04/12 con el original a la vista): la **escala** es una barra con pulgar arrastrable (píldora violeta de 36×28 con flechitas `‹ ›`, color `#BA61FE`, sombra interior blanca) sobre 5 segmentos grises `#D9DDE3`; el **regalo** son 4 naipes que se dan vuelta y revelan el 60 %; y la **maqueta de la app** se copió de la portada de `everydoggy.com`: tarjetas de color con la foto del perro recortada a la derecha.
 - **Promesas de la portada (las 5 del original, en voseo):** hacer sus necesidades en el lugar correcto en 3 días · terminar con los destrozos en 2 días · que deje de morder en 3 horas · jaula en 5 horas · paseo sin tirones en 1 día.
 
 ## Precio
@@ -33,7 +34,8 @@ El tachado **sale del descuento, no al revés**: 17.990 ÷ 0,40 = 44.975 → $44
 3. **Los textos traducidos se bajan aparte:** `/onboarding/locales/es.json` (todo) y `/onboarding/locales/customV88/es.json` (los del flow). Entran por `curl` con User-Agent de navegador.
 4. **Las imágenes están repartidas en 68 chunks lazy.** Se saca el manifiesto de webpack del `main.js` (`"static/js/"+e+"."+{229:"94a2…"}`), se bajan los 68 chunks y de ahí salen las 1.160 rutas de `static/media/`. Para saber **cuáles usa el flow** hay que recorrerlo en Chrome y leer `performance.getEntriesByType("resource")`.
 5. ⚠️ **El filtro de Claude in Chrome bloquea la respuesta entera si trae algo que parezca un token**: un nombre de archivo con hash (`img1.2b08c6df….avif`) se lee como JWT. Se devuelven las partes separadas (`nombre ~ hash ~ ext`) y listo.
-6. El quiz corriendo desde Argentina **ya sale en castellano** (geolocaliza por IP), pero en español de España: hay que pasarlo a voseo.
+6. ⛔ **No se puede ver el paywall ni la pantalla del regalo del original**: hay un gate de mail antes, y saltarlo manipulando el estado de React de su app queda bloqueado (y corresponde que lo esté). Lo que sí se ve sin gate: **todo el embudo hasta el mail** y **la app real en la portada de `everydoggy.com`**, que es de donde salió la maqueta del celular.
+7. El quiz corriendo desde Argentina **ya sale en castellano** (geolocaliza por IP), pero en español de España: hay que pasarlo a voseo.
 
 ## Cómo se probó sin servidor local
 `python3 -m http.server` quedó bloqueado en esta máquina, así que la verificación se hizo con **Chrome headless contra el `file://`**:

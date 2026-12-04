@@ -174,6 +174,13 @@ p.sub{text-align:center;font-size:14.5px;color:var(--txt2);font-weight:600;margi
 .card span{font-size:14px;font-weight:800;line-height:1.2;display:block}
 .sexo{display:grid;grid-template-columns:1fr 1fr;gap:12px}
 .sexo .card img{height:120px}
+.card.otra{display:flex;flex-direction:column;align-items:center;justify-content:center;gap:9px;min-height:152px;
+  border-style:dashed;border-color:#D9CFBB;background:var(--cream)}
+.card.otra .ico{width:58px;height:58px;border-radius:50%;background:var(--bg);border:1.5px dashed #CFC3AB;
+  display:flex;align-items:center;justify-content:center;font-size:26px;font-weight:900;color:var(--ac)}
+.otra-caja{margin-top:16px}
+.otra-caja .vuelta{display:inline-flex;align-items:center;gap:6px;background:none;border:0;font:inherit;
+  font-size:14px;font-weight:800;color:var(--ac);padding:12px 0;cursor:pointer}
 
 /* ---------- chips (órdenes) ---------- */
 .chips{display:flex;flex-wrap:wrap;gap:8px;justify-content:center}
@@ -193,18 +200,23 @@ p.sub{text-align:center;font-size:14.5px;color:var(--txt2);font-weight:600;margi
 .placa .ring b{width:120px;height:120px;border-radius:50%;background:var(--bg);display:flex;align-items:center;
   justify-content:center;font-size:30px;font-weight:900;color:var(--ac)}
 
-/* ---------- escala de las frases ---------- */
-.escala{display:flex;flex-direction:column;gap:6px;margin-top:4px}
-.escala-bars{display:flex;gap:6px}
-.escala-bars button{flex:1;height:11px;border-radius:var(--rf);background:var(--line);position:relative;transition:background .15s}
-.escala-bars button[data-v="1"].lit{background:#FF7A45}
-.escala-bars button[data-v="2"].lit{background:#FFA62B}
-.escala-bars button[data-v="3"].lit{background:#D7C800}
-.escala-bars button[data-v="4"].lit{background:#7FC241}
-.escala-bars button[data-v="5"].lit{background:var(--ok)}
-.escala-bars button.cur:after{content:"";position:absolute;left:50%;top:50%;transform:translate(-50%,-50%);
-  width:26px;height:26px;border-radius:50%;background:var(--ac);border:3px solid var(--bg);box-shadow:0 2px 8px #BA61FE55}
-.escala-labels{display:flex;justify-content:space-between;font-size:12.5px;font-weight:700;color:var(--txt2)}
+/* ---------- escala de las frases: barra con pulgar que se desliza ---------- */
+.escala{display:flex;flex-direction:column;gap:9px;margin-top:6px;width:100%}
+.escala-track{position:relative;height:30px;display:flex;align-items:center;touch-action:none;cursor:grab}
+.escala-track:active{cursor:grabbing}
+.escala-segs{display:flex;gap:7px;width:100%}
+.escala-segs span{flex:1;height:9px;border-radius:var(--rf);background:#D9DDE3;transition:background .18s}
+.escala-segs span.lit{background:var(--ac)}
+.escala-thumb{position:absolute;top:50%;width:40px;height:30px;border-radius:21px;background:var(--ac);
+  box-shadow:inset 1px -3px 7px #ffffff99, 0 3px 10px #BA61FE4d;display:flex;align-items:center;justify-content:center;
+  transform:translate(-50%,-50%);transition:left .16s cubic-bezier(.3,1.4,.5,1);pointer-events:none}
+.escala-thumb svg{width:19px;height:13px;fill:none;stroke:#fff;stroke-width:2.4;stroke-linecap:round;stroke-linejoin:round}
+.escala-track.mueve .escala-thumb{transition:none;transform:translate(-50%,-50%) scale(1.07)}
+.escala-labels{display:flex;justify-content:space-between;font-size:12.5px;font-weight:800;color:var(--txt2)}
+.escala-hint{display:flex;align-items:center;justify-content:center;gap:6px;font-size:12.5px;font-weight:700;
+  color:var(--txt2);opacity:.85;margin-top:2px}
+.escala-hint svg{flex:none;width:30px;height:13px;fill:none;stroke:var(--ac);stroke-width:2.2;stroke-linecap:round}
+.escala-hint.ya{visibility:hidden}
 
 /* ---------- entrada de texto ---------- */
 .inp{width:100%;border:0;border-bottom:2px solid var(--line);background:none;padding:14px 2px;font-size:19px;
@@ -271,24 +283,43 @@ p.sub{text-align:center;font-size:14.5px;color:var(--txt2);font-weight:600;margi
 .foto-exp img{border-radius:22px;border:4px solid var(--ac);transform:rotate(-2deg)}
 
 /* ---------- regalo ---------- */
-.regalos{display:flex;gap:12px;overflow-x:auto;padding:4px 2px 12px;scroll-snap-type:x mandatory;-webkit-overflow-scrolling:touch}
+.regalos{display:flex;gap:14px;overflow-x:auto;padding:10px 2px 16px;scroll-snap-type:x mandatory;
+  -webkit-overflow-scrolling:touch;perspective:1100px}
 .regalos::-webkit-scrollbar{display:none}
-.regalo{flex:0 0 74%;scroll-snap-align:center;border-radius:24px;padding:18px 14px 16px;text-align:center;
-  border:2px solid transparent;transition:transform .15s,border-color .15s}
-.regalo:active{transform:scale(.98)}
-.regalo.on{border-color:var(--txt)}
-.regalo .caja{width:118px;height:112px;margin:0 auto 12px;position:relative}
-.regalo .caja .cuerpo{position:absolute;left:0;right:0;bottom:0;height:72px;border-radius:12px}
-.regalo .caja .tapa{position:absolute;left:-6px;right:-6px;bottom:66px;height:26px;border-radius:9px}
-.regalo .caja .cinta{position:absolute;left:50%;transform:translateX(-50%);bottom:0;width:20px;height:98px;border-radius:4px;background:#ffffff8c}
-.regalo .caja .mono{position:absolute;left:50%;transform:translateX(-50%);bottom:86px;width:54px;height:30px}
-.regalo b{display:block;font-size:17px;font-weight:900;color:#fff}
-.regalo span{display:block;font-size:12.5px;font-weight:700;color:#ffffffd9;margin-top:3px}
-.r1{background:linear-gradient(160deg,#C77DFF,#9333EA)}
-.r2{background:linear-gradient(160deg,#5BD6A8,#00A36F)}
-.r3{background:linear-gradient(160deg,#FFC24B,#F0930C)}
-.r4{background:linear-gradient(160deg,#FF9DB8,#E8456F)}
-.swipe-hint{text-align:center;font-size:12.5px;font-weight:700;color:var(--txt2)}
+.regalo{flex:0 0 68%;scroll-snap-align:center;position:relative;aspect-ratio:3/4.1;border:0;background:none;padding:0;
+  transform-style:preserve-3d;transition:transform .6s cubic-bezier(.3,.9,.3,1),opacity .35s;cursor:pointer}
+.regalo:active{transform:scale(.985)}
+.regalo .lado{position:absolute;inset:0;border-radius:22px;backface-visibility:hidden;-webkit-backface-visibility:hidden;
+  overflow:hidden;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:10px;padding:18px 14px}
+
+/* dorso: el naipe cerrado */
+.regalo .dorso{box-shadow:0 12px 26px #18171626, inset 0 0 0 1.5px #ffffff38}
+.regalo .dorso:before{content:"";position:absolute;inset:11px;border-radius:15px;border:1px dashed #ffffff4d}
+.regalo .dorso:after{content:"";position:absolute;inset:-40% -60% auto auto;width:150%;height:150%;
+  background:radial-gradient(circle at 70% 25%,#ffffff2e,transparent 58%)}
+.regalo .emb{width:74px;height:74px;border-radius:50%;background:#ffffff1f;border:1.5px solid #ffffff5c;
+  display:flex;align-items:center;justify-content:center;position:relative;z-index:1}
+.regalo .emb svg{width:38px;height:38px;fill:#fff;opacity:.95}
+.regalo .dorso b{font-size:17px;font-weight:900;color:#fff;letter-spacing:.3px;position:relative;z-index:1;text-align:center;line-height:1.2}
+.regalo .dorso i{font-style:normal;font-size:11px;font-weight:800;color:#ffffffbf;letter-spacing:1.6px;
+  text-transform:uppercase;position:relative;z-index:1}
+
+/* cara: el descuento revelado */
+.regalo .cara{transform:rotateY(180deg);background:var(--card);border:2px solid var(--ac);
+  box-shadow:0 12px 26px #BA61FE2e;text-align:center}
+.regalo .cara .chapa-ok{background:var(--okl);color:var(--ok);font-size:11px;font-weight:900;padding:6px 12px;
+  border-radius:var(--rf);letter-spacing:.3px}
+.regalo .cara .pct{font-size:52px;font-weight:900;color:var(--ac);line-height:1}
+.regalo .cara small{font-size:13.5px;font-weight:800;color:var(--txt);line-height:1.35;display:block}
+.regalo.abierta{transform:rotateY(180deg)}
+.regalos.jugada .regalo:not(.abierta){opacity:.4;transform:scale(.9);pointer-events:none}
+.r1 .dorso{background:linear-gradient(155deg,#8B3DD6,#4B1480)}
+.r2 .dorso{background:linear-gradient(155deg,#129E78,#06513E)}
+.r3 .dorso{background:linear-gradient(155deg,#E0A42A,#8A5308)}
+.r4 .dorso{background:linear-gradient(155deg,#D94C78,#7A1138)}
+.swipe-hint{display:flex;align-items:center;justify-content:center;gap:7px;text-align:center;font-size:12.5px;
+  font-weight:700;color:var(--txt2)}
+.swipe-hint svg{flex:none;width:30px;height:13px;fill:none;stroke:var(--ac);stroke-width:2.2;stroke-linecap:round}
 .premio{text-align:center;display:flex;flex-direction:column;align-items:center;gap:12px}
 .premio .badge{background:var(--okl);color:var(--ok);font-size:12.5px;font-weight:900;padding:8px 16px;border-radius:var(--rf);
   letter-spacing:.3px}
@@ -317,29 +348,44 @@ p.sub{text-align:center;font-size:14.5px;color:var(--txt2);font-weight:600;margi
 
 
 /* ---------- maqueta del celular (dibujada en HTML, nítida en cualquier pantalla) ---------- */
-.mock{width:224px;margin:0 auto;border-radius:30px;background:#181716;padding:9px;box-shadow:0 14px 34px #1817163d}
-.mock-in{background:var(--bg);border-radius:23px;overflow:hidden}
-.mock-bar{display:flex;justify-content:space-between;align-items:center;padding:7px 13px 3px;font-size:9px;font-weight:800;color:var(--txt)}
-.mock-bar i{font-style:normal;letter-spacing:1px}
-.mock-head{display:flex;align-items:center;gap:6px;padding:6px 12px 10px;font-size:11.5px;font-weight:900}
-.mock-head b{width:17px;height:17px;border-radius:6px;background:#FFE86B;display:flex;align-items:center;justify-content:center;font-size:9px}
-.mock-card{margin:0 12px;background:var(--ac);border-radius:15px;padding:11px;color:#fff}
-.mock-card span{font-size:8.5px;font-weight:800;opacity:.85;letter-spacing:.6px}
-.mock-card b{display:block;font-size:13px;font-weight:900;margin:3px 0 8px;line-height:1.2}
-.mock-card .pr{height:5px;border-radius:9px;background:#ffffff40;overflow:hidden}
-.mock-card .pr i{display:block;height:100%;width:46%;background:#fff;border-radius:9px}
-.mock-card .pr-t{font-size:8.5px;font-weight:800;margin-top:5px;opacity:.9}
-.mock-list{padding:11px 12px 0;display:flex;flex-direction:column;gap:7px}
-.mock-row{display:flex;align-items:center;gap:8px;background:var(--card);border:1px solid var(--line);border-radius:11px;padding:7px 9px}
-.mock-row em{width:19px;height:19px;border-radius:6px;background:var(--okl);color:var(--ok);font-size:9px;font-weight:900;
-  display:flex;align-items:center;justify-content:center;flex:none;font-style:normal}
-.mock-row em.off{background:var(--cream);color:var(--txt2)}
-.mock-row span{font-size:9.5px;font-weight:800;line-height:1.2}
-.mock-row i{margin-left:auto;font-style:normal;font-size:8.5px;color:var(--txt2);font-weight:800}
-.mock-tabs{display:flex;justify-content:space-around;padding:10px 0 11px;margin-top:11px;border-top:1px solid var(--line)}
-.mock-tabs span{width:17px;height:17px;border-radius:5px;background:var(--line)}
-.mock-tabs span:first-child{background:var(--ac)}
-.mock-pie{text-align:center;font-size:12.5px;font-weight:800;color:var(--txt2);margin-top:14px;line-height:1.5}
+.mock{width:252px;margin:0 auto;border-radius:38px;background:#111; padding:7px;
+  box-shadow:0 2px 0 #3a3a3a inset, 0 20px 44px #18171640, 0 3px 10px #18171626}
+.mock-in{background:#fff;border-radius:32px;overflow:hidden;position:relative}
+.mock-isla{position:absolute;top:8px;left:50%;transform:translateX(-50%);width:62px;height:17px;border-radius:12px;background:#111;z-index:3}
+.mock-bar{display:flex;justify-content:space-between;align-items:center;padding:9px 16px 2px;font-size:9.5px;font-weight:800;color:#111}
+.mock-bar .sig{display:flex;align-items:center;gap:3px}
+.mock-bar .sig i{display:block;width:2.5px;background:#111;border-radius:1px}
+.mock-bar .sig i:nth-child(1){height:3.5px}.mock-bar .sig i:nth-child(2){height:5px}
+.mock-bar .sig i:nth-child(3){height:6.5px}.mock-bar .sig i:nth-child(4){height:8px}
+.mock-bar .bat{width:16px;height:8px;border:1.2px solid #111;border-radius:2.5px;position:relative;margin-left:2px}
+.mock-bar .bat:before{content:"";position:absolute;inset:1.3px;right:4px;background:#111;border-radius:1px}
+.mock-bar .bat:after{content:"";position:absolute;right:-3px;top:2.4px;width:1.6px;height:3px;background:#111;border-radius:0 1px 1px 0}
+.mock-top{display:flex;align-items:center;justify-content:space-between;padding:10px 14px 9px}
+.mock-top h5{font-size:20px;font-weight:900;color:#111;letter-spacing:-.3px}
+.mock-top .av{width:27px;height:27px;border-radius:50%;background:#EFEFF2;display:flex;align-items:center;justify-content:center}
+.mock-top .av svg{width:14px;height:14px;fill:#8A8A8E}
+.mock-pills{display:flex;gap:4px;margin:0 14px 11px;padding:3px;border:1px solid #E6E3DC;border-radius:999px}
+.mock-pills span{flex:1;text-align:center;font-size:9px;font-weight:800;color:#9B9690;padding:5px 2px;border-radius:999px}
+.mock-pills span.on{background:var(--ac);color:#fff;box-shadow:0 2px 6px #BA61FE4d}
+.mock-cards{display:flex;flex-direction:column;gap:9px;padding:0 14px}
+.mock-c{position:relative;height:74px;border-radius:15px;overflow:hidden;display:flex;align-items:flex-end;padding:10px 11px}
+.mock-c img{position:absolute;right:0;top:0;height:100%;width:50%;object-fit:cover;object-position:center 32%}
+.mock-c .tapa{position:absolute;inset:0}
+.mock-c .txt{position:relative;z-index:2;max-width:62%}
+.mock-c .txt b{display:block;font-size:11.5px;font-weight:900;color:#fff;line-height:1.15;text-shadow:0 1px 3px #0000004d}
+.mock-c .txt small{display:block;font-size:8.5px;font-weight:700;color:#ffffffdb;margin-top:2px;line-height:1.25;text-shadow:0 1px 3px #0000004d}
+.mock-c .ch{position:absolute;top:8px;left:11px;z-index:3;background:#fff;color:#111;font-size:7.5px;font-weight:900;
+  padding:3px 7px;border-radius:999px;letter-spacing:.2px}
+.mock-c1{background:#6FC8E8}.mock-c1 .tapa{background:linear-gradient(90deg,#6FC8E8 38%,#6FC8E800 78%)}
+.mock-c2{background:#E8B339}.mock-c2 .tapa{background:linear-gradient(90deg,#E8B339 38%,#E8B33900 78%)}
+.mock-c3{background:#8FA7E0}.mock-c3 .tapa{background:linear-gradient(90deg,#8FA7E0 38%,#8FA7E000 78%)}
+.mock-tabs{display:flex;justify-content:space-around;align-items:center;padding:9px 6px 11px;margin-top:11px;border-top:1px solid #EFEDE8}
+.mock-tabs span{width:20px;height:20px;border-radius:7px;background:#EFEDE8;position:relative}
+.mock-tabs span.on{background:var(--ac)}
+.mock-tabs span.on:after{content:"";position:absolute;left:50%;bottom:-6px;transform:translateX(-50%);width:4px;height:4px;
+  border-radius:50%;background:var(--ac)}
+.mock-pie{text-align:center;font-size:12.5px;font-weight:800;color:var(--txt2);margin-top:16px;line-height:1.5}
+
 /* ---------- oferta ---------- */
 .urg{position:sticky;top:0;z-index:25;margin:-12px -16px 14px;background:var(--txt);color:#fff;
   padding:9px 16px;display:flex;align-items:center;justify-content:center;gap:8px;font-size:13px;font-weight:800}
@@ -654,16 +700,38 @@ R.single = function (p) {
 };
 
 R.razas = function (p) {
-  var nodo = el('<section class="step">' + titulo(p) + '<div class="cards"></div></section>');
-  var g = nodo.querySelector(".cards");
+  var nodo = el('<section class="step">' + titulo(p) + '<div class="cards"></div><div class="otra-caja" hidden></div></section>');
+  var g = nodo.querySelector(".cards"), caja = nodo.querySelector(".otra-caja");
+
   p.op.forEach(function (o) {
     g.insertAdjacentHTML("beforeend", '<button type="button" class="card" data-v="' + o.v + '" data-img="' + o.img + '"><img src="' + IM(o.img) + '" alt=""><span>' + o.v + "</span></button>");
   });
+  g.insertAdjacentHTML("beforeend", '<button type="button" class="card otra" data-otra="1"><span class="ico">?</span><span>Otra raza</span></button>');
+
+  function elegir(v, img) { S.raza = v; S.razaImg = img || "raza-mestizo.webp"; ir(i + 1); }
+
+  // pantalla de "otra raza": se escribe a mano
+  function abrirOtra() {
+    g.hidden = true; caja.hidden = false;
+    caja.innerHTML = '<input class="inp" type="text" maxlength="28" placeholder="Escribí la raza" autocomplete="off">' +
+                     '<button type="button" class="vuelta">\u2039 Ver las razas de la lista</button>';
+    var inp = caja.querySelector(".inp");
+    inp.addEventListener("input", function () { btn.disabled = inp.value.trim().length < 2; });
+    caja.querySelector(".vuelta").addEventListener("click", function () {
+      caja.hidden = true; caja.innerHTML = ""; g.hidden = false;
+      pie({ ghost: p.ghost, onGhost: function () { elegir("Mestizo"); } });
+    });
+    pie({ texto: "Continuar", off: true, on: function () { elegir(inp.value.trim()); } });
+    try { inp.focus(); } catch (e) {}
+  }
+
   g.addEventListener("click", function (e) {
     var b = e.target.closest(".card"); if (!b) return;
-    S.raza = b.dataset.v; S.razaImg = b.dataset.img; ir(i + 1);
+    if (b.dataset.otra) { abrirOtra(); return; }
+    elegir(b.dataset.v, b.dataset.img);
   });
-  pie({ ghost: p.ghost, onGhost: function () { S.raza = "Mestizo"; S.razaImg = "raza-mestizo.webp"; ir(i + 1); } });
+
+  pie({ ghost: p.ghost, onGhost: function () { elegir("Mestizo"); } });
   return nodo;
 };
 
@@ -709,21 +777,59 @@ R.placa = function (p) {
 };
 
 R.escala = function (p) {
+  var N = 5;
   var nodo = el('<section class="step placa"><h1 class="q">' + p.q + '</h1><p class="sub">' + p.sub + "</p>" +
     '<img class="ilu" src="' + IM(p.img) + '" alt="">' +
-    '<div class="escala"><div class="escala-bars">' +
-      [1, 2, 3, 4, 5].map(function (v) { return '<button type="button" data-v="' + v + '"></button>'; }).join("") +
-    '</div><div class="escala-labels"><span>Para nada</span><span>Totalmente</span></div></div></section>');
-  var bars = nodo.querySelectorAll(".escala-bars button");
-  bars.forEach(function (b) {
-    b.addEventListener("click", function () {
-      var v = Number(b.dataset.v);
-      bars.forEach(function (o, n) { o.classList.toggle("lit", n < v); o.classList.toggle("cur", n === v - 1); });
-      S[p.k] = v; btn.disabled = false;
-      timers.push(setTimeout(function () { ir(i + 1); }, 420));
-    });
-  });
-  pie({ texto: "Continuar", off: true, on: function () { ir(i + 1); } });
+    '<div class="escala">' +
+      '<div class="escala-track"><div class="escala-segs">' +
+        "<span></span><span></span><span></span><span></span><span></span>" +
+      '</div><div class="escala-thumb"><svg viewBox="0 0 24 16"><path d="M9 3 5 8l4 5M15 3l4 5-4 5"/></svg></div></div>' +
+      '<div class="escala-labels"><span>Para nada</span><span>Totalmente</span></div>' +
+      '<p class="escala-hint"><svg viewBox="0 0 40 16"><path d="M8 8h24M26 3l6 5-6 5"/></svg>Deslizá o tocá la barra</p>' +
+    "</div></section>");
+
+  var track = nodo.querySelector(".escala-track"),
+      segs  = nodo.querySelectorAll(".escala-segs span"),
+      thumb = nodo.querySelector(".escala-thumb"),
+      hint  = nodo.querySelector(".escala-hint"),
+      val   = 1, tocado = false;
+
+  function pintar(v) {
+    val = Math.min(N, Math.max(1, v));
+    segs.forEach(function (s, n) { s.classList.toggle("lit", n < val); });
+    thumb.style.left = ((val - 0.5) / N * 100) + "%";
+    S[p.k] = val;
+  }
+  function desdeX(x) {
+    var r = track.getBoundingClientRect();
+    return Math.floor((x - r.left) / r.width * N) + 1;
+  }
+  function mover(e) {
+    var x = e.touches ? e.touches[0].clientX : e.clientX;
+    pintar(desdeX(x));
+    if (!tocado) { tocado = true; hint.classList.add("ya"); }
+  }
+  function soltar() {
+    track.classList.remove("mueve");
+    document.removeEventListener("mousemove", mover);
+    document.removeEventListener("touchmove", mover);
+    document.removeEventListener("mouseup", soltar);
+    document.removeEventListener("touchend", soltar);
+  }
+  function agarrar(e) {
+    track.classList.add("mueve");
+    mover(e);
+    document.addEventListener("mousemove", mover);
+    document.addEventListener("touchmove", mover, { passive: true });
+    document.addEventListener("mouseup", soltar);
+    document.addEventListener("touchend", soltar);
+    if (e.cancelable) e.preventDefault();
+  }
+  track.addEventListener("mousedown", agarrar);
+  track.addEventListener("touchstart", agarrar, { passive: false });
+  pintar(1);
+
+  pie({ texto: "Continuar", on: function () { ir(i + 1); } });
   return nodo;
 };
 
@@ -839,20 +945,41 @@ R.plan = function () {
 };
 
 R.regalo = function () {
-  var G = [["Selección prémium", "r1"], ["Caja misteriosa", "r2"], ["Regalo dorado", "r3"], ["Edición estrella", "r4"]];
+  var HUELLA = '<svg viewBox="0 0 48 48"><path d="M14.5 20.5c2.6 0 4.2-3 3.6-6.6C17.5 10.3 15.3 8 12.9 8S9 11 9.6 14.6c.6 3.5 2.4 5.9 4.9 5.9zm19 0c2.5 0 4.3-2.4 4.9-5.9C39 11 37 8 34.6 8s-4.6 2.3-5.2 5.9c-.6 3.6 1 6.6 4.1 6.6zM6.8 31.6c2.3.9 4.8-.9 5.6-4 .8-3.1-.4-6.4-2.7-7.3-2.3-.9-4.8.9-5.6 4-.8 3.1.4 6.4 2.7 7.3zm34.4 0c2.3-.9 3.5-4.2 2.7-7.3-.8-3.1-3.3-4.9-5.6-4-2.3.9-3.5 4.2-2.7 7.3.8 3.1 3.3 4.9 5.6 4zM24 24c-5.4 0-10.4 6.3-10.4 11.4 0 3.1 2.3 4.6 5 4.6 2.1 0 3.8-1 5.4-1s3.3 1 5.4 1c2.7 0 5-1.5 5-4.6C34.4 30.3 29.4 24 24 24z"/></svg>',
+      CORONA = '<svg viewBox="0 0 48 48"><path d="M6 36h36l3-21-10.5 7L24 9 13.5 22 3 15l3 21zm0 4v3a2 2 0 0 0 2 2h32a2 2 0 0 0 2-2v-3H6z"/></svg>',
+      ESTRELLA = '<svg viewBox="0 0 48 48"><path d="M24 4l6 13.4L44 19l-10 9.6L36.6 43 24 36.1 11.4 43 14 28.6 4 19l14-1.6L24 4z"/></svg>',
+      INTERR = '<svg viewBox="0 0 48 48"><path d="M24 4C12.9 4 4 12.9 4 24s8.9 20 20 20 20-8.9 20-20S35.1 4 24 4zm2 32h-4v-4h4v4zm3.6-13.3-1.8 1.9c-1.5 1.5-2.3 2.8-2.3 5.4h-3.6v-.9c0-2.6.8-4.3 2.3-5.8l2.5-2.5c.7-.7 1.2-1.7 1.2-2.8 0-2.2-1.8-4-4-4s-4 1.8-4 4h-3.6c0-4.2 3.4-7.6 7.6-7.6s7.6 3.4 7.6 7.6c0 1.7-.7 3.2-1.9 4.7z"/></svg>';
+
+  var G = [["Selección prémium", "r1", "Plan completo", CORONA],
+           ["Caja misteriosa",   "r2", "Sorpresa",      INTERR],
+           ["Regalo dorado",     "r3", "Edición oro",   HUELLA],
+           ["Edición estrella",  "r4", "Favorito",      ESTRELLA]];
+  var OFF = CFG.OFF || "60%";
+
   var nodo = el('<section class="step">' +
     '<h1 class="q">Elegí tu regalo de bienvenida</h1>' +
-    '<p class="sub">Deslizá y tocá la caja que quieras: es el bono de bienvenida de tu plan.</p>' +
+    '<p class="sub">Tocá la carta que más te guste y mirá lo que esconde.</p>' +
     '<div class="regalos">' + G.map(function (g) {
       return '<button type="button" class="regalo ' + g[1] + '" data-v="' + g[0] + '">' +
-        '<div class="caja"><div class="cuerpo" style="background:#ffffff26"></div><div class="tapa" style="background:#ffffff40"></div>' +
-        '<div class="cinta"></div><svg class="mono" viewBox="0 0 60 34" fill="#ffffffd0"><path d="M30 34c-6-10-14-14-21-12C2 24 0 16 4 10 8 4 18 3 24 9c3 3 5 7 6 11 1-4 3-8 6-11 6-6 16-5 20 1 4 6 2 14-5 12-7-2-15 2-21 12z"/></svg></div>' +
-        "<b>" + g[0] + "</b><span>Tocá para abrir</span></button>";
+        '<div class="lado dorso"><span class="emb">' + g[3] + "</span><b>" + g[0] + "</b><i>" + g[2] + "</i></div>" +
+        '<div class="lado cara"><span class="chapa-ok">¡Lo desbloqueaste!</span>' +
+          '<span class="pct">' + OFF + '</span><small>de descuento en<br>el plan de ' + esc(nom()) + "</small></div>" +
+        "</button>";
     }).join("") + "</div>" +
-    '<p class="swipe-hint">Todas las cajas tienen el mismo descuento 🎁</p></section>');
-  nodo.querySelector(".regalos").addEventListener("click", function (e) {
-    var b = e.target.closest(".regalo"); if (!b) return;
-    S.regalo = b.dataset.v; ir(i + 1);
+    '<p class="swipe-hint"><svg viewBox="0 0 40 16"><path d="M8 8h24M26 3l6 5-6 5"/></svg>Todas las cartas tienen el mismo descuento</p></section>');
+
+  var caja = nodo.querySelector(".regalos"), listo = false;
+  caja.addEventListener("click", function (e) {
+    var b = e.target.closest(".regalo"); if (!b || listo) return;
+    listo = true;
+    S.regalo = b.dataset.v;
+    b.classList.add("abierta");
+    caja.classList.add("jugada");
+    b.scrollIntoView({ behavior: "smooth", inline: "center", block: "nearest" });
+    nodo.querySelector(".swipe-hint").textContent = "Tu descuento queda reservado en el paso siguiente.";
+    timers.push(setTimeout(function () {
+      pie({ texto: "Reclamar mi " + OFF, on: function () { ir(i + 1); } });
+    }, 650));
   });
   pie(null);
   return nodo;
@@ -902,19 +1029,23 @@ R.oferta = function () {
 
     '<h2>Empezá hoy y en 28 días tenés otro perro</h2>' +
 
-    '<div><div class="mock"><div class="mock-in">' +
-      '<div class="mock-bar"><i>9:41</i><i>▮▮▮</i></div>' +
-      '<div class="mock-head"><b>🐶</b>Mi Perro Ideal</div>' +
-      '<div class="mock-card"><span>DÍA 4 DE 28</span><b>Quedarse quieto con la puerta abierta</b>' +
-        '<div class="pr"><i></i></div><div class="pr-t">46% del plan completado</div></div>' +
-      '<div class="mock-list">' +
-        '<div class="mock-row"><em>✓</em><span>Pedir la puerta para hacer afuera</span><i>4 min</i></div>' +
-        '<div class="mock-row"><em>✓</em><span>Cortar el mordisqueo de manos</span><i>5 min</i></div>' +
-        '<div class="mock-row"><em class="off">3</em><span>Caminar sin tirar de la correa</span><i>6 min</i></div>' +
-      '</div>' +
-      '<div class="mock-tabs"><span></span><span></span><span></span><span></span></div>' +
-    '</div></div>' +
-    '<p class="mock-pie">Lo abrís en el celular y seguís el plan día por día.<br>Sin apps que descargar: entra directo desde el navegador.</p></div>' +
+    '<div><div class="mock"><div class="mock-in"><div class="mock-isla"></div>' +
+      '<div class="mock-bar"><span>9:41</span><span class="sig"><i></i><i></i><i></i><i></i>' +
+        '<span class="bat"></span></span></div>' +
+      '<div class="mock-top"><h5>Entrenamiento</h5><span class="av">' +
+        '<svg viewBox="0 0 24 24"><path d="M12 12a5 5 0 1 0 0-10 5 5 0 0 0 0 10zm0 2c-5 0-9 2.6-9 5.8V22h18v-2.2c0-3.2-4-5.8-9-5.8z"/></svg></span></div>' +
+      '<div class="mock-pills"><span class="on">Mi plan</span><span>Órdenes</span><span>Trucos</span></div>' +
+      '<div class="mock-cards">' +
+        '<div class="mock-c mock-c1"><img src="' + IM("raza-labrador.webp") + '" alt=""><div class="tapa"></div>' +
+          '<span class="ch">Día 4 de 28</span><div class="txt"><b>Quedarse quieto</b><small>Con la puerta abierta · 6 min</small></div></div>' +
+        '<div class="mock-c mock-c2"><img src="' + IM("raza-golden.webp") + '" alt=""><div class="tapa"></div>' +
+          '<div class="txt"><b>Venir cuando lo llamás</b><small>Dentro y fuera de casa · 5 min</small></div></div>' +
+        '<div class="mock-c mock-c3"><img src="' + IM("raza-pastor.webp") + '" alt=""><div class="tapa"></div>' +
+          '<div class="txt"><b>Caminar sin tirar</b><small>El método de la correa floja · 7 min</small></div></div>' +
+      "</div>" +
+      '<div class="mock-tabs"><span class="on"></span><span></span><span></span><span></span><span></span></div>' +
+    "</div></div>" +
+    '<p class="mock-pie">Así lo vas a ver en el celular: una lección por día.<br>Sin apps que descargar, entra directo desde el navegador.</p></div>' +
 
     '<div class="promo">' +
       '<span class="chapa">★ PRECIO DE LANZAMIENTO ★</span>' +

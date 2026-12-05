@@ -1,3 +1,19 @@
+## 2026-12-05 (VI) — Subtítulos sincronizados de verdad y silencios cortados (Emergency Medicine US)
+
+Santiago: *"la voz va atrasada, los subtítulos van muy acelerados… y cortame los silencios"*.
+
+- **Causa 1**: los tiempos se estimaban repartiendo palabras entre bloques de `silencedetect`.
+  Ahora cada palabra trae **su tiempo medido** con el reconocedor de macOS (`stt.swift`,
+  on-device, sin API ni Whisper) y el texto sale del guion, alineado con `difflib`.
+- **Causa 2**: la capa de subtítulos se armaba **encadenando duraciones** y el redondeo a 30 fps
+  acumulaba **1,3 s de adelanto**. Ahora cada límite se calcula en **cuadros absolutos**.
+- **Silencios**: todo hueco de más de 0,26 s se recorta a 0,11 s. Se fueron **1,3 a 5,7 s por
+  video**; la tanda quedó en 36-43 s.
+- **Control**: medido con Vision sobre los mp4 terminados — **desfase 0,00 s** en 8 de 10 videos,
+  y los otros dos verificados a ojo, correctos.
+- Los 10 corregidos **reemplazados en el Drive** (los anteriores a la papelera).
+- Siete reglas nuevas en [[guiones-y-anuncios]], scripts en `OUTPUTS/scripts-vsl/`.
+
 ## 2026-12-05 (VI) — Retrato del Amor: 5 renovaciones del AD01 (26 ventas a $3,11)
 
 - **Lectura de la campaña (2 días, $118,39):** 32 compras a $3,70. El **AD01 "Hay un hombre"** se lleva

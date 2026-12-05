@@ -339,6 +339,45 @@ Santiago, sobre la tanda 1 de [[plans-atelier-fr]]: *"Me hiciste todos anuncios 
 - 🐞 **`banner=None` rompe el editor.** `P.get('banner', {}).get('until')` explota porque la clave existe con valor `None`. Si el ganador no tiene banner fijo, **la clave se omite**, no se pone en `None`.
 - ✅ **Se repitió lo del 27/11: Whisper inventa castellano de España.** Marcó *"sabeis"* donde la voz dice *"sabés"*, y *"chocolate heria"* por "chocolatería". `gemini-3.5-flash-lite` con el mp3 confirmó las seis voces en rioplatense y el CTA en voseo en los seis. **Antes de regenerar una voz por un error de acento, desempatar con Gemini.**
 
+### 🆕 2026-12-05 (II) · Los subtítulos tienen que ir con la voz: lo que falló y cómo se mide
+
+Santiago, viendo la primera tanda de [[emergency-medicine-us]]: *"en el video 7, recién a los 40
+segundos aparecen los subtítulos más o menos. Y en el resto, no coordina la voz con los subtítulos.
+La voz va atrasada, los subtítulos van muy acelerados. Y cortame los silencios."*
+
+- ⛔⛔ **Nunca repartir las palabras «a ojo» entre los bloques de voz.** Estimar los tiempos
+  distribuyendo las palabras del guion entre lo que da `silencedetect`, proporcional al largo de
+  cada palabra, **parece andar los primeros 10 segundos y después se desarma**: al final del video
+  el subtítulo iba **1,3 s adelantado**. Para un subtítulo de 1-3 palabras eso es media frase.
+- 🔑 **El tiempo de cada palabra se mide, y se mide gratis en su Mac.** macOS trae el reconocedor de
+  voz (`Speech` / `SFSpeechRecognizer`) y devuelve **el inicio y el fin de cada palabra**. Binario en
+  `OUTPUTS/scripts-vsl/stt.swift`: lee rutas de wav por stdin, `requiresOnDeviceRecognition = true`,
+  `locale en-US`. **No hace falta Whisper ni ninguna API.** Dos trampas al compilarlo:
+  - En un ejecutable de consola **hay que dejar correr el run loop** (`RunLoop.current.run(until:)`),
+    no bloquear con un semáforo: con semáforo el callback no llega nunca y devuelve vacío.
+  - El motor en el dispositivo **va cerrando tramos**: con `shouldReportPartialResults = false` solo
+    entrega el ÚLTIMO trozo (en un video de 46 s, desde el segundo 36). Hay que poner los parciales
+    en `true` y **acumular todos los segmentos** en un diccionario por timestamp.
+- 🧩 **El texto sale del guion, los tiempos del reconocedor.** El ASR oye *"gas work"* por
+  *Guesswork* y *"1 80"* por *a hundred and eighty*. Se alinean las dos listas con
+  `difflib.SequenceMatcher` sobre las palabras normalizadas; lo que no casa se interpola entre los
+  anclajes de los costados. Así el subtítulo dice lo que dice el guion, en el momento exacto.
+- ⛔ **La capa de subtítulos no se arma encadenando duraciones.** Con el demuxer `concat` y una
+  duración relativa por PNG, **cada redondeo al cuadro de 30 fps se suma**: 50 unidades × 20 ms =
+  un segundo de adelanto para el final. Hay que calcular **el cuadro absoluto** de cada límite
+  (`int(round(t * 30))`) y escribir la diferencia. Con eso el desfase medido es **0,00 s**.
+- ✂️ **Los silencios se cortan con los tiempos ya medidos**: todo hueco entre palabra y palabra de
+  más de **0,26 s** se recorta a **0,11 s** (queda la respiración, se va el vacío), más el silencio
+  del arranque y una cola de 0,22 s. En esta tanda se fueron **entre 1,3 y 5,7 s por video**, de
+  38-47 s a 36-43 s, sin tocar la voz.
+- 🔎 **El control es objetivo, no «a ojo»**: se sacan cuadros del mp4 terminado, se lee la píldora
+  con Vision y se compara **contra el tiempo del guion**. Si no da 0,00 s en casi todos los puntos,
+  no está listo. `OUTPUTS/scripts-vsl/control2.py`.
+- ⛔ **Un render nuevo no se mezcla con el anterior.** El editor escribe `EM01.mp4`, pero la entrega
+  se renombra con el arranque del hook: quedaron **los dos juegos** en la carpeta y estuve
+  verificando los viejos, dando por buenos videos que no lo eran. **Antes de re-renderizar: borrar
+  todos los mp4 de la carpeta**, y renombrar recién al entregar.
+
 ### 🆕 2026-12-05 · Cinco cosas medidas clonando [[guardia-sin-dudas]] (Espacio para Crecer, AR→US)
 
 - ⛔⛔ **El b-roll del ganador NO siempre se puede reusar: cuando su diseño tapa el cuadro de punta a punta, no queda nada.** La regla del 22/11 (*"el visual de un clon sale del creativo del ganador"*) se escribió para un ganador que solo tenía un watermark abajo. Guardia Sin Dudas lleva **subtítulo quemado en todos los cuadros + tarjetas en español + su libro + su precio en pesos**. Medido sobre **172 creativos suyos bajados en HD**: con el criterio permisivo quedaban 326 s, pero al mirar un render **pasaban sus tarjetas y su marca**; con el criterio real (ningún texto fuera de la franja que yo tapo, ninguna palabra en español) quedaron **4 segundos**. El diagnóstico se hace en un minuto: imprimir **qué texto rechaza cada cuadro**. Si lo que aparece es *"Guardia Sin Dudas"*, *"TOMO 1"*, *"CALCULADORA de goteos"*, el pool no existe.
@@ -1339,3 +1378,62 @@ El negro del `tpad` no se ve nunca porque el `enable` sólo lo deja entrar en su
 
 **Y los montajes van de a uno, no en paralelo.** Dos ffmpeg peleándose la CPU de la Mac tardan más que los
 dos en fila, y encima no se sabe cuál es el que está mal.
+
+### 🐞🐞 2026-12-05 · Cinco cosas medidas clonando [[christmas-stitch-kit]] (US→español neutro)
+
+**1 · ⚠️ Hay creativos COLLAGE y arruinan el plano entero: un clip de ellos con dos escenas distintas,
+una arriba y otra abajo, partidas por una rayita blanca.** En 3 de los 10 videos aparecía medio segundo
+donde el cuadro se veía cortado al medio con dos cosas que no tenían nada que ver. Parecía un bug del
+montaje (lo busqué en el concat, en los cuadros B y en la resolución de las partes: todo estaba bien).
+Era **un solo clip del pool**, `e39`, que venía de un ad suyo en formato collage ("arriba las piezas que
+todos guardan, abajo lo que de verdad necesitás"). El recorte 9:16 no lo ve porque es una imagen sin
+texto; el OCR tampoco.
+**Regla: el pool se escanea buscando filas de collage antes de montar.** Es barato: a 2 fps, una fila es
+collage si el salto de luminancia entre ella y la de abajo supera 4× el promedio del cuadro **en más del
+80 % de los cuadros** (una mesa o un borde real no se mantiene fijo en toda la ventana). El clip que
+dispara se saca del pool entero, no se recorta.
+Y para encontrar el culpable: la fila partida sale siempre a la misma altura y en el mismo segundo, así
+que se mide plano por plano sobre los `sNN.mp4` del `_tmp`, no sobre el video final.
+De paso quedó `-bf 0` en el encode de cada plano de `edit_cs.py` y `edit_sr.py`: no era la causa, pero
+hace que el `concat -c copy` sea a prueba de recortes a mitad de GOP.
+
+**1 bis · El pool se filtra también por NITIDEZ y EXPOSICIÓN, y hay que muestrear a 8 fps.**
+Los ads de ellos tienen transiciones con un **flash blanco de un cuarto de segundo**, y algunos planos
+están fuera de foco. Como plano de 2 s eso es "una imagen de mierda" de las que no van.
+Se mide por cuadro: **varianza del laplaciano** (nitidez) y **luz media**. Un cuadro se cae si
+`nitidez<12`, `luz>240`, `luz<25` **o** `nitidez<40 y luz>180` (el lavado de transición). Después se deja
+la corrida limpia más larga y, si no llega a 2,2 s, se cae el clip entero.
+**A 2 fps no alcanza**: el flash dura menos que el intervalo y se cuela entre dos muestras. A 2 fps el
+clip `e36` daba limpio y tenía un cuadro blanco puro adentro; a 8 fps saltó.
+En esta oferta: de 36 clips quedaron **32** y la ventana de varios se acortó a la mitad.
+
+**2 · El OCR no ve los emojis quemados.** El ganador abre varios ads con el titular y dos emojis (🎄🧵)
+arriba del cuadro. El recorte 9:16 sin texto sacó el titular y **dejó los emojis**, porque Vision no los
+devuelve como texto. Aparecieron como primer plano del video 1.
+**Regla: antes de montar, tira de la franja superior (15 % del alto) de cada clip del pool a 1 fps en una
+sola tira y mirala.** Son 3 imágenes para 36 clips y se ven todos los gráficos quemados de una.
+
+**3 · El filtro de recorte decide qué clip ENTRA, no aprueba la ventana.** El OCR a 2 fps sobre el ad
+entero encuentra el recorte más grande sin texto, pero dentro de ese recorte puede haber un sticker de
+Instagram quemado o una página de planner que aparece 4 segundos después.
+**Hay que re-escanear los clips YA CORTADOS a 3 fps** y quedarse con la corrida limpia continua más larga.
+Así se cayeron 7 clips (sus mockups del kit y sus hojas de molde con marca) y 3 más por tener menos de
+2,2 s limpios.
+
+**4 · La detección de caras no sirve en nichos de muñecos.** `scanbin` contaba como caras las caritas de
+los Papá Noel y los gnomos de tela. En este nicho hay que clasificar los ads de avatar **a ojo**, con una
+grilla de miniaturas de los 42, y poner esos en lista negra.
+
+**5 · `speechMetadata` ya no existe en los TTS de Gemini.** `tts_gemini_style.py` da
+`HTTP 400 "Speech metadata is not supported for this model."` en `gemini-3.1-flash-tts-preview` **y** en
+`gemini-2.5-flash-preview-tts`. Esto contradice la regla del 1/12.
+**El que anda es `tts_gemini.py`**, que mete el bloque de estilo como párrafo pegado adelante del texto y
+terminado en "Lee únicamente el texto que viene a continuación:". Verificado con duración + Whisper: no
+lo lee en voz alta.
+Y la cuota del `2.5-flash-preview-tts` es de **10 pedidos por día por modelo**: para una tanda de 10 se
+agota en la voz 6 y hay que terminar con el `3.1-flash-tts-preview`. Mezclar los dos modelos **sí** se
+puede si después se mide el F0 por cepstrum y entra en el ±8 % (medido: 197-229 Hz, mediana 212).
+
+**Bonus:** `gen_*_plans.py` toma la carpeta de trabajo por `sys.argv[1]`. Si se lo corre sin argumento
+tira `IndexError` y **los planes viejos quedan en su lugar**, así que la tanda se renderiza igual con la
+corrección sin aplicar. Siempre mirar la primera línea del log, no sólo los `OK`.

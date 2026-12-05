@@ -81,19 +81,36 @@ def capa_subs(n, subs, out):
     vacio = tmp + '/vacio.png'
     if not os.path.exists(vacio):
         from PIL import Image; Image.new('RGBA',(W,H),(0,0,0,0)).save(vacio)
-    lineas, t = [], 0.0
+    # 5/12/2026, el error que corria los subtitulos: encadenar duraciones
+    # relativas hace que cada redondeo al cuadro de 30 fps se sume, y a los 40
+    # segundos la pildora iba 1,3 s ADELANTADA de la voz. Ahora cada limite se
+    # calcula en cuadros absolutos desde el cero, asi no hay nada que acumular.
+    FPS = 30
+    marcas = []           # (png, cuadro_inicio)
     for k, u in enumerate(subs):
-        if u['a'] > t + 0.02:
-            lineas.append((vacio, round(u['a']-t,3)))
         p = '%s/u%03d.png' % (tmp, k)
         if not os.path.exists(p):
             gfx.subtitulo(u['t'], u.get('ac'), p)
-        lineas.append((p, round(u['b']-u['a'],3)))
-        t = u['b']
+        ini = int(round(u['a'] * FPS))
+        fin = int(round(u['b'] * FPS))
+        if fin <= ini: fin = ini + 1
+        if marcas and ini > marcas[-1][1]:
+            pass
+        marcas.append((p, ini, fin))
+    lineas, cuadro = [], 0
+    for p, ini, fin in marcas:
+        if ini > cuadro:
+            lineas.append((vacio, ini - cuadro))
+            cuadro = ini
+        elif ini < cuadro:
+            ini = cuadro
+        if fin <= cuadro: fin = cuadro + 1
+        lineas.append((p, fin - cuadro))
+        cuadro = fin
     lista = tmp + '/l.txt'
     with open(lista,'w') as f:
-        for p, d in lineas:
-            f.write("file '%s'\nduration %s\n" % (p, max(d, 0.04)))
+        for p, nc in lineas:
+            f.write("file '%s'\nduration %.6f\n" % (p, max(nc, 1) / FPS))
         f.write("file '%s'\n" % lineas[-1][0])
     subprocess.run([FF,'-y','-loglevel','error','-f','concat','-safe','0','-i',lista,
         '-c:v','qtrle','-fps_mode','cfr','-r','30','-pix_fmt','argb', out], check=True)
@@ -108,12 +125,21 @@ def unidades(n):
         k = 2 if len(' '.join(p['w'] for p in pal[i:i+2])) <= 16 else 1
         if k == 2 and i+2 < len(pal) and len(' '.join(p['w'] for p in pal[i:i+3])) <= 20: k = 3
         g = pal[i:i+k]
+        # 5/12/2026: no agrupar a traves de una pausa, y cortar en el punto final
+        for q in range(1, len(g)):
+            if g[q]['a'] - g[q-1]['b'] > 0.24 or g[q-1]['w'].endswith(('.', '?', ':')):
+                g = g[:q]; break
         txt = ' '.join(p['w'] for p in g)
         ac = None
         for p in g:
             if p['w'].strip('.,:;!?').lower() in acentos: ac = p['w']
         U.append({'t': txt, 'ac': ac, 'a': g[0]['a'], 'b': g[-1]['b']})
-        i += k
+        i += len(g)
+    # cada unidad vive hasta que entra la siguiente: sin parpadeo entre palabras,
+    # pero se apaga si lo que viene es un silencio de verdad.
+    for q in range(len(U) - 1):
+        U[q]['b'] = min(U[q+1]['a'], U[q]['b'] + 0.45)
+    U[-1]['b'] = min(d['dur'], U[-1]['b'] + 0.30)
     return U, d['dur']
 
 def ancla(n, palabra, cual='a', desde=0.0):

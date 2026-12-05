@@ -198,6 +198,8 @@
 - ✅ [[prep-course-henry]] — Origen del repo: práctica del Prep Course de Henry.
 
 ## Outputs
+- [Entre Almas — la última slide, bloque por bloque](../OUTPUTS/2026-12-05-ultima-slide-entrealmas.md) — el competidor de la misma oferta cobra con **el mismo ImpulPay/Whop en dólares** y vende más caro (US$ 14.99): la pasarela queda descartada. Sus 10 bloques de cierre, con el retrato del alma gemela gratis y el ancla ×4 · ver [[circulo-astral]] · [[quizzes-reglas-de-armado]]
+- [Quiz Círculo Astral v2 — la última slide calcada](../OUTPUTS/2026-12-05-quiz-circulo-astral-LATAM-v2.html) — solo cambia la pantalla 17: candados con blur, retrato embebido, videollamada, precio con ancla, confianza, barra fija y popup de salida · ver [[circulo-astral]]
 - [Círculo Astral — 26 inicios de checkout y 0 ventas](../OUTPUTS/2026-12-05-circulo-astral-26-checkouts-cero-ventas.md) — 0 de 26 no es azar (0,056 %): el único medio de pago del checkout LATAM es **tarjeta internacional en dólares por Whop**, sin un solo medio local; más el salto al pago sin ver el precio (`PRECHECKOUT:false`) y el checkout todavía argentino (+54 y voseo) · ver [[circulo-astral]] · [[diagnostico-de-checkout]]
 - [Guiones de testimonio — Gel de Arroz Violeta (4/12)](../OUTPUTS/2026-12-04-guiones-testimonio-gel-arroz-violeta.md)
 - [Caza de quiz LATAM — 6 nuevos](../OUTPUTS/2026-12-05-caza-quiz-latam-seis-nuevos.md) — la huella de quiz en español es `test de 1 minuto` (1.516); Piernas Livianas (431), Reseteo del Nervio Vago (236) y Entre Almas (153) con volumen, más 3 de nicho virgen; mecánica nueva: la segmentación como paso 1 declarando que ramifica · ver [[quiz-funnel]] · [[caza-de-ofertas]]

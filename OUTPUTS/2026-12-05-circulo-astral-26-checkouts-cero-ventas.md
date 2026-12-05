@@ -1,5 +1,11 @@
 # Círculo Astral LATAM — 26 inicios de checkout, 0 ventas (5/12/2026)
 
+> ⚠️ **CORRECCIÓN del mismo día.** El competidor **Entre Almas** (`entrealmas.online`), la misma oferta
+> en la misma plataforma, cobra con **el mismo stack**: ImpulPay (Whop), en USD, con Stripe, PayPal,
+> dLocal y Mercado Pago en `false`. Y vende a **US$ 14.99**, más caro que nosotros. **El medio de pago
+> no explica el 0 %** — el arreglo 1 de abajo deja de ser la prioridad. Lo que queda en pie es el
+> salto al checkout sin mostrar el precio. Ver `OUTPUTS/2026-12-05-ultima-slide-entrealmas.md`.
+
 Datos: panel de Impultienda (61 landing · 26 checkout · 0 compras · bumps 0 %) y la inspección en vivo
 del quiz y del checkout hechos hoy. Relacionado: [[circulo-astral]], [[diagnostico-de-checkout]],
 [[procesadores-de-pago]], [[internacionalizacion]], [[metricas-y-kpis]].

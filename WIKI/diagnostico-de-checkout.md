@@ -117,6 +117,13 @@ local) deja afuera a la mayoría, que paga con **débito local sin compras inter
 Un mercado nuevo necesita **un medio local** (PIX, OXXO/SPEI, PSE/Nequi, Mercado Pago del país) o al
 menos **moneda local**. Ver [[procesadores-de-pago]] e [[internacionalizacion]].
 
+⚠️ **Corrección del mismo día, y es la parte importante:** en Círculo Astral esta causa quedó
+**descartada**. El competidor que sí vende la misma oferta (`entrealmas.online`) cobra con **el mismo
+ImpulPay/Whop en dólares**, sin un solo medio local, y lo hace a un precio **25 % más alto**. O sea:
+en LATAM el cobro internacional en USD **sí vende** cuando la página construyó el valor antes. La
+regla útil que queda no es "el medio de pago no sirve" sino **mirar siempre al competidor que vende
+antes de culpar a la pasarela**: si corre con tu mismo stack, el problema está en tu página.
+
 **El chequeo de 2 minutos que parte el diagnóstico:** el recuadro **"Estado de órdenes"**.
 Rechazados/fallidos → es el medio de pago. Abandonados → es precio, moneda y valor percibido.
 

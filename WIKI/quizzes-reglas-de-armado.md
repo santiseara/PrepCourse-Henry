@@ -1283,6 +1283,30 @@ Santiago: *"El emoji de las baterías se ve muy mal."* Eran las opciones de nive
 ## Relacionado
 [[quiz-funnel]] · [[mi-perro-ideal]] · [[imagenes-y-mockups]] · [[shopify-y-checkout]] · [[como-trabajar-con-santiago]] · [[landings-funnels-y-upsells]]
 
+
+## Registro · 2026-12-05 · La última pantalla del quiz es la página de venta
+
+Un quiz que termina listando lo que está bloqueado y manda al checkout **no vende**: genera clics de
+curiosos que se enteran del precio recién en el pago (Círculo Astral: 42,6 % al checkout y **0 %** de
+cierre sobre 26 intentos). La última pantalla tiene que traer la oferta entera. El orden medido sobre
+`entrealmas.online`, que corre la misma oferta con la misma pasarela y a mayor precio:
+
+1. **Chips** de contexto (carta · signo · situación).
+2. La mini lectura.
+3. **Los candados con blur de verdad**, no viñetas — y una pista a la vista (las iniciales `A·R·S`).
+4. **Un regalo visual con valor**: el retrato borroneado con su ficha, *"normalmente cuesta X · hoy
+   gratis"*, con X = **precio × 2**.
+5. **El upsell sembrado** antes de pagar (la videollamada).
+6. **El precio con ancla ×4** y "pago único · sin suscripción".
+7. Botón.
+8. **Confianza**: acceso inmediato · pago seguro · garantía de 7 días.
+9. **Prueba social** (solo con números reales) y capturas de reseñas propias.
+10. Cierre y firma, con **barra fija** abajo desde el primer scroll y **popup de salida**.
+
+**La regla corta: el precio nunca puede aparecer por primera vez en el checkout.**
+
+(fuente: OUTPUTS/2026-12-05-ultima-slide-entrealmas.md · [[circulo-astral]] · [[diagnostico-de-checkout]])
+
 ## Fuentes
 - Conversación del 2026-10-12 (quiz de Pilates Hormonal, modelado de Sana Pilates). Entregable: `OUTPUTS/2026-10-12-quiz-pilates-hormonal.html`
 

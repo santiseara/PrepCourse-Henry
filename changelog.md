@@ -1,3 +1,21 @@
+## 2026-12-05 (III) — Entre Almas: la última slide calcada, y la pasarela queda descartada
+
+- **Corrección del diagnóstico de la mañana.** `entrealmas.online` corre la misma oferta en la misma
+  Impultienda y cobra con **el mismo stack**: ImpulPay (Whop) en USD, con Stripe, PayPal, dLocal y
+  Mercado Pago en `false`. Y vende a **US$ 14.99**, 25 % más caro. **El medio de pago no explica
+  nuestro 0 %.** Corregidos el output de la mañana y la "causa 0" de [[diagnostico-de-checkout]].
+- `OUTPUTS/2026-12-05-ultima-slide-entrealmas.md`: los 10 bloques de su pantalla final, con el
+  **retrato del alma gemela gratis** (valor = precio × 2, lo agregaron el 30/11), el ancla de precio
+  ×4, la videollamada sembrada antes de pagar, la barra fija y el popup de salida. Más Clarity y
+  cupones por URL.
+- `OUTPUTS/2026-12-05-quiz-circulo-astral-LATAM-v2.html`: esos 10 bloques calcados sobre nuestro quiz,
+  **solo tocando la pantalla 17**. Los dos retratos a lápiz van **embebidos en base64** (el de hombre
+  sale de [[retrato-del-amor]]; el de mujer, z_image + blur de ffmpeg, 0,15 créditos), así que sigue
+  siendo un solo archivo. Todo configurable desde `CONFIG`. Copia para subir en
+  `~/Desktop/circulo-astral/landing/circulo-astral-quiz-v2.txt`. Probado en el navegador.
+- **Regla nueva en [[quizzes-reglas-de-armado]]:** la última pantalla del quiz es la página de venta, y
+  el precio nunca puede aparecer por primera vez en el checkout. Con el orden de los 10 bloques.
+
 ## 2026-12-05 (ter) — Caza de quiz en LATAM: 6 nuevos y la huella que los destapa
 
 - `OUTPUTS/2026-12-05-caza-quiz-latam-seis-nuevos.md` + links crudos en

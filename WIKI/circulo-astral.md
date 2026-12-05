@@ -62,6 +62,38 @@ No es "convirtió poco", está roto. Verificado hoy sobre el HTML servido del ch
 
 Análisis completo y los arreglos por orden de plata: `OUTPUTS/2026-12-05-circulo-astral-26-checkouts-cero-ventas.md`.
 
+## 🥊 El competidor que sí vende: Entre Almas (5/12/2026)
+
+`entrealmas.online` corre **la misma oferta en la misma plataforma** (Impultienda) y a **US$ 14.99**,
+un 25 % más caro que nosotros.
+
+- **Cobra con el mismo stack que nosotros:** ImpulPay (Whop) en USD, con Stripe, PayPal, dLocal y
+  Mercado Pago en `false`. **Esto descarta la pasarela como causa de nuestro 0 %.**
+- **La diferencia está entera en la última pantalla:** la suya no salta al checkout, vende. Chips,
+  4 candados con texto borroso, **el retrato del alma gemela gratis** (valor = precio × 2, agregado
+  el 30/11), la videollamada con la vidente sembrada antes de pagar, el precio con ancla ×4, barra de
+  confianza, prueba social, barra fija y popup de salida. Radiografía completa en
+  `OUTPUTS/2026-12-05-ultima-slide-entrealmas.md`.
+- Tienen **Clarity** instalado (grabaciones y mapas de calor) y cupones por URL (`?cupon=`).
+
+## 🆕 Quiz v2 (5/12/2026) · la última slide calcada
+
+`OUTPUTS/2026-12-05-quiz-circulo-astral-LATAM-v2.html` (copia para subir en
+`~/Desktop/circulo-astral/landing/circulo-astral-quiz-v2.txt`). **Solo cambia la pantalla 17**; las
+otras 16 y el precheckout quedan intactos.
+
+- Bloques nuevos: chips, 4 candados con blur e iniciales **A·R·S**, **retrato del alma gemela**,
+  videollamada con Selene, precio **~~US$ 48~~ → US$ 12**, barra de confianza, prueba social,
+  barra fija abajo y popup de salida (escritorio por `mouseout`, celular por el botón atrás).
+- **Los dos retratos a lápiz van embebidos en base64** (el de hombre es el `borrado.webp` de
+  [[retrato-del-amor]]; el de mujer se generó con z_image y se borroneó con ffmpeg, 0,15 créditos).
+  El quiz sigue siendo **un solo archivo**: no hay que subir ninguna imagen.
+- Todo sale de `CONFIG`: `PRECIO_TACHADO`, `RETRATO_VALOR`, `VIDEOLLAMADA`, `SOCIAL`, `EXIT_POPUP`,
+  `CUPON_SALIDA`.
+- ⚠️ **Dos promesas que hay que poder cumplir:** el **retrato** (hay que producirlo y entregarlo con
+  la lectura) y la **videollamada con Selene** (`VIDEOLLAMADA:false` la saca). Y `SOCIAL` arranca
+  **vacío**: el número de compradoras se pone cuando sea real, nunca inventado.
+
 ## Preguntas abiertas
 - ¿Vamos con la página de venta prendida o con el salto directo al checkout, como él? (el 5/12 el salto directo quedó señalado como uno de los sospechosos)
 - ¿Cómo terminaron los 26 checkouts del panel: rechazados o abandonados? Es lo que parte el diagnóstico en dos.

@@ -1,3 +1,14 @@
+## 2026-12-04 (bis) — Mi Perro Ideal: la descripción para los ads
+
+- `OUTPUTS/2026-12-04-descripcion-ads-mi-perro-ideal-AR.md`: texto principal para los ads del quiz de perros.
+  La principal con la forma de la regla del 11/11 (hook del mecanismo + 3 bullets ✅ + la línea de los 4
+  regalos + CTA de 👉), **6 variantes por ángulo** para rotar con cada video (el baño, los destrozos, el
+  paseo, el perro adulto o adoptado, que se quede solo, el cachorro recién llegado), 6 titulares y la
+  descripción del enlace.
+- **Sin precio ni descuento**: el destino es el quiz, así que la plata se cuenta adentro ([[guiones-y-anuncios]],
+  regla del 11/11). El ángulo del mecanismo es "no son cuatro problemas distintos, es uno solo".
+- Copia en `~/Desktop/mi-perro-ideal/anuncios/descripcion-ads.md` y enlazada en `WIKI/index.md`.
+
 ## 2026-12-04 — Gel de Arroz Violeta: tanda de 5 testimonios (v3)
 
 - **Arreglado un bug de `OUTPUTS/scripts-vsl/gfx_gav.py` que colgaba el montaje 3 horas**: los insertos de

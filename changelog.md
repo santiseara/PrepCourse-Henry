@@ -1,3 +1,31 @@
+## 2026-12-05 (VII) — Christmas Stitch Kit: análisis del ganador y los 10 videos en español neutro
+
+Santiago pasó la biblioteca de `christmasstitchkit.impultienda.ar` y pidió el análisis de siempre
+y **10 videos en español neutro**, con guiones clonados de los mejores de ellos.
+
+- **Radiografía del ganador**: 72 ads activos (42 video + 30 estáticos), 40 creativos de video
+  distintos, **una sola fanpage** (Mariana Williams Creations, 331 seguidores), arrancaron el
+  **2/11** y los más viejos llevan **32 días**. Tres formatos: voz en off + b-roll, tutorial paso
+  a paso (el que escalaron en diciembre, también **mudo con música**) y avatar recortada.
+- **Estructura fija del guion clonada**: HOOK → inventario de piezas → el kit → los tres "no" →
+  los tres usos → CTA. 20-26 s, 58-72 palabras, 160-170 PPM. Sin precio y sin nombrar el producto.
+- **10 guiones** entregados en `OUTPUTS/2026-12-05-guiones-christmas-stitch-kit.md`.
+- **10 videos montados** con voz Despina (español latinoamericano neutro, F0 197-229 Hz), titular
+  de dos renglones **sin caja** y subtítulo karaoke amarillo. Motor nuevo `edit_cs.py`.
+- **B-roll de ellos**, no de TikTok: sus 42 videos son 720x1280 limpios. Pool final **32 clips**
+  tras tres filtros encadenados: texto quemado → collage → nitidez y exposición.
+- **Tres bichos nuevos, los tres registrados en [[guiones-y-anuncios]]**:
+  1. un clip del pool era un **creativo collage** suyo (dos escenas partidas por una rayita) y se
+     veía como un error de montaje; ahora el pool se escanea buscando filas de collage;
+  2. el OCR **no ve los emojis quemados**, hay que mirar la franja de arriba de cada clip;
+  3. el filtro de nitidez/exposición hay que correrlo **a 8 fps**: a 2 fps los flashes blancos de
+     un cuarto de segundo se cuelan entre dos muestras.
+  Además: `speechMetadata` ya no existe en ningún TTS de Gemini (contradice la regla del 1/12), y
+  la cuota del `2.5-flash-preview-tts` es de 10 pedidos por día.
+- **Entregado** en `~/Desktop/christmas-stitch-kit/anuncios/` como `5-12 - N.mp4` y subido al Drive
+  → Ebook Dami → Ebook Christmas Stitch Kit (LATAM) → Videos terminados.
+- Nueva página: `WIKI/christmas-stitch-kit.md`, enlazada en el índice.
+
 ## 2026-12-05 (VI) — Subtítulos sincronizados de verdad y silencios cortados (Emergency Medicine US)
 
 Santiago: *"la voz va atrasada, los subtítulos van muy acelerados… y cortame los silencios"*.

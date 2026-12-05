@@ -533,6 +533,13 @@ Pedido: *"más ofertas de quiz, pero de otros nichos, bajar de peso, generar ing
 - **El número grande miente dos veces:** las dos cifras más altas del barrido eran físicas — `sedanza` (995) es suero coreano y `feelmagnetic` (773, un año corriendo, 60.768 seguidores) es perfume con feromonas. Y `vitastral` tiene **10 fanpages con 9 anuncios**: flota armada sin munición.
 - (fuente: conversación del 05/12/2026)
 
+### Registro XVIII · 2026-12-05 (bis) · El tope de lecturas de la Biblioteca, medido
+
+- La Biblioteca corta por sesión en dos escalones, y conviene planificar el barrido sabiéndolo: **a las ~90 lecturas** el `fetch` del SSR empieza a devolver el `"count"` correcto pero **sin los anuncios** (ni `link_url`, ni `page_name`, ni fechas), y un poco después **la página renderizada da 0 tarjetas** aunque el encabezado siga mostrando el total.
+- **Consecuencia práctica: cosechar primero, medir después.** Los harvest con DOM + scroll (que son los que descubren dominios) hay que hacerlos al principio de la sesión; las mediciones con `"count"` sobreviven más tiempo y se pueden dejar para el final.
+- En la caza de quiz del 05/12 el corte dejó sin cosechar tres huellas limpias: `hacé el test` (279), `descubrí tu` (171) y `selecciona tu edad` (163). Quedan anotadas como el punto de arranque de la próxima.
+- (fuente: conversación del 05/12/2026)
+
 ## Relacionado
 [[funnel-hacking]] · [[seleccion-y-modelado-de-oferta]] · [[validacion-de-oferta]] · [[investigacion-de-mercado]] · [[claude-con-meta-ads]] · [[internacionalizacion]] · [[modelo-low-ticket]] · [[angulos-publicitarios]] · [[como-trabajar-con-santiago]]
 

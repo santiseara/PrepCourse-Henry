@@ -1,3 +1,21 @@
+## 2026-12-05 (ter) — Caza de quiz en LATAM: 6 nuevos y la huella que los destapa
+
+- `OUTPUTS/2026-12-05-caza-quiz-latam-seis-nuevos.md` + links crudos en
+  `OUTPUTS/2026-12-05-links-biblioteca-quiz-latam.txt`. Con volumen: **Piernas Livianas** (431),
+  **Reseteo del Nervio Vago 28** (236) y **Entre Almas** (153). Chicas pero quiz real y nicho virgen:
+  Pancita Sana / Desparasita Kids (26), Verbalia (18) y Ayuno Consciente (9).
+- **Huella nueva:** `test de 1 minuto` (1.516) es la de quiz en español. Validada porque el mismo barrido
+  devolvió nuestras propias ofertas y las referencias del socio. `un test gratuito por persona` y
+  `100% anónimas`, que pescaban en Brasil, en español dan **0**.
+- **Mecánicas nuevas** en [[quiz-funnel]]: la segmentación como paso 1 *declarando que ramifica el quiz*
+  ("esto define todas las pantallas que siguen"), el disclaimer legal pegado al primer clic, el precio y el
+  contador 1/17 dentro del quiz con downsell de abandono, el quiz sobre un tercero (la edad del hijo) y el
+  countdown de descuento arrancando antes de la primera pregunta.
+- **Registro XVIII en [[caza-de-ofertas]]:** medido el tope de lecturas de la Biblioteca (~90 lecturas →
+  SSR sin anuncios; después 0 tarjetas renderizadas). Regla: **cosechar primero, medir después**.
+- Sporty (436 ads en 3 verticales de Impultienda) anotada como molde de fábrica, no de quiz: usa
+  "test de 1 minuto" en el ad pero manda a landing directa. 13 dominios a `.ofertas-quemadas.txt`.
+
 ## 2026-12-05 (bis) — Caza en los nichos grandes de LATAM: 7 ofertas y dos técnicas nuevas
 
 - `OUTPUTS/2026-12-05-caza-big-niches-latam.md` + links crudos en

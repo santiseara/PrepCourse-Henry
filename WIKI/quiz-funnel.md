@@ -137,5 +137,23 @@ En **peso** el quiz inglés es siempre suplemento, aparato o app; en **ingresos 
 - **Soulmi queda afuera** aunque parezca el nicho de la casa: es el `soulmate sketch` de LATAM corriendo en inglés, o sea el arbitraje ya hecho al revés, y del lado hispano está quemado.
 - La regla de filtrado quedó en [[caza-de-ofertas]] (registro XVI): la suscripción se descarta como molde por más grande que sea, y menos de 6 semanas no prueba nada aunque haya 880 anuncios.
 
+## Banco de embudos quiz de LATAM español — segunda tanda (05/12/2026)
+
+Seis nuevos, ninguno de la caza del 04/12: `OUTPUTS/2026-12-05-caza-quiz-latam-seis-nuevos.md`.
+
+**⭐ La huella de quiz en español es `test de 1 minuto` (1.516 anuncios).** Validación de que es la correcta: el mismo barrido devolvió [[gel-de-arroz-violeta]] y [[monjaro-violeta]] (nuestras) y `planmetodo217` y `metodo-calistenia-asiatica` (las referencias del socio). Medidas hoy: `haz el test` 6.850 (ruidosa, mexicana), `test gratuito` 4.504 (ruidosa), `en menos de 1 minuto` 2.427, **`test de 1 minuto` 1.516**, `hacé el test` 279 (voseo, limpia), `descubrí tu` 171, `selecciona tu edad` 163, `test personalizado` 75, `responde estas preguntas` 65, `según tu edad` 12. Y dos que en español **no existen**: `un test gratuito por persona` = 0 y `100% anónimas` = 0 — son de Brasil y no se tradujeron.
+
+**Con volumen:** `piernas-livianas-ar.impultienda.ar` (431), `start-ar.calmandbody.com` (236, *Reseteo del Nervio Vago 28*), `entrealmas.online` (153, tarot). **Chicas pero quiz real y nicho nuevo:** `pancitasana.digitalheartpro.com` (26, desparasitación infantil), `verbaliapp.online` (18, carisma), `quiz.ayunosconsciente.com` (9, ayuno).
+
+**Mecánicas de primera pantalla nuevas, para copiar:**
+- **⭐ La segmentación como paso 1, declarando que ramifica** (Piernas Livianas): *"¿Qué te describe mejor hoy? **Esto define todas las pantallas que siguen**"*, con 6 opciones y un subtítulo explicativo en cada una (*"Trabajo muchas horas parada / Comercio, salud, casa, turnos"*). Es lo contrario de "elegí tu edad": sube el valor percibido del primer clic en vez de pedir un dato.
+- **El disclaimer legal pegado al primer clic** (Calm&Body): *"Al elegir tu edad aceptás los términos y la política de privacidad"*, debajo de los botones de edad. El consentimiento entra como parte de la pregunta y no interrumpe después.
+- **El contador de pasos con el precio ya a la vista** (Entre Almas): *1/17* y US$ 59.96 tachado → US$ 14.99 **en la misma pantalla del quiz**. Y **downsell de abandono**, el único de las dos cazas: *"¡Esperá! Tenemos un regalo para vos…"*.
+- **El quiz sobre un tercero** (Pancita Sana): *"Seleccioná la edad de tu hijo/a"*. La madre responde por el hijo, no por sí misma. No lo hace nadie del banco.
+- **El countdown de descuento arrancando en la pantalla 1 del quiz** (Ayuno Consciente): *"EL DESCUENTO EXPIRA EN 05:00"* antes de la primera pregunta. La escasez empieza antes de la oferta.
+- **Prueba social de país en el encabezado** (Verbalia *"+100.000 argentinos entrenando"*, Piernas Livianas *"+2.000 argentinas ya hicieron el test · +140 ya empezaron su plan"*): dos números, uno del test y uno de la compra.
+
+**Lo que NO es quiz aunque lo diga el anuncio:** la fábrica **Sporty** (`sporty-en-casa` 248, `sporty-embarazo` 96, `sporty-mama` 92, todas Impultienda, $19.990 pago único) usa *"test de 1 minuto"* en el texto del ad y manda a **landing directa**. Vale como molde de fábrica (un dominio por público), no de quiz. Ver [[caza-de-ofertas]].
+
 ## Relacionado
 [[caza-de-ofertas]] · [[quizzes-reglas-de-armado]] · [[circulo-astral]]

@@ -1,3 +1,21 @@
+## 2026-12-05 (bis) — Círculo Astral: 26 inicios de checkout y 0 ventas
+
+- `OUTPUTS/2026-12-05-circulo-astral-26-checkouts-cero-ventas.md`: diagnóstico sobre el panel (61 landing,
+  26 checkout, 0 compras) y la inspección en vivo del quiz y del checkout. **0 de 26 no es azar**: con el
+  KPI de 25 % la probabilidad es 0,056 %.
+- **Lo que se encontró:** el único medio de pago habilitado es **ImpulPay (Whop) con tarjeta en dólares**
+  — Stripe, PayPal, dLocal y Mercado Pago están en `false`, y la SDK de dLocal apunta al sandbox—, así que
+  en LATAM sólo puede comprar quien tenga una tarjeta habilitada para compras internacionales. Más:
+  `PRECHECKOUT:false` (el precio aparece recién dentro del pago, y en dólares) y el checkout todavía
+  argentino (+54 fijo y voseo). El checkout **no está roto**: carga, tiene Google Pay y el pixel con
+  `InitiateCheckout` y `Purchase`. Y la tienda vieja `circulo-astral.impultienda.ar` sigue viva con
+  Aldana y AR$ 11.990 por Mercado Pago.
+- **Regla nueva en [[diagnostico-de-checkout]] (la causa 0):** cierre 0 % redondo con 20+ inicios no es
+  ninguna de las 9 causas clásicas — es que el medio de pago no sirve en ese mercado, y el panel lo tapa
+  porque "Métodos de pago" sólo muestra ventas aprobadas. El chequeo es "Estado de órdenes"
+  (rechazados = pasarela / abandonados = precio) y el test es comprarse el producto uno mismo.
+- Registro del 5/12 en [[circulo-astral]] y línea en `WIKI/index.md`.
+
 ## 2026-12-05 — El filtro de la caza inglesa: de 9 ofertas, 3 pasan
 
 - `OUTPUTS/2026-12-05-filtro-las-3-que-pasan-quiz-ingles.md`: jerarquía de las 9 ofertas de quiz del 04/12

@@ -1,6 +1,6 @@
 # Índice del segundo cerebro
 
-> Lo mantiene Claude. No editar a mano. Última actualización: 2026-12-03.
+> Lo mantiene Claude. No editar a mano. Última actualización: 2026-12-05.
 > Dominio: **vender productos digitales low ticket con Meta Ads, salir rentable en el front y remonetizar con backend.**
 > ✅ = ya está en la WIKI · ⏳ = existe en tu wiki previa y todavía no lo subiste (la descripción viene de su índice).
 
@@ -198,6 +198,7 @@
 - ✅ [[prep-course-henry]] — Origen del repo: práctica del Prep Course de Henry.
 
 ## Outputs
+- [Círculo Astral — 26 inicios de checkout y 0 ventas](../OUTPUTS/2026-12-05-circulo-astral-26-checkouts-cero-ventas.md) — 0 de 26 no es azar (0,056 %): el único medio de pago del checkout LATAM es **tarjeta internacional en dólares por Whop**, sin un solo medio local; más el salto al pago sin ver el precio (`PRECHECKOUT:false`) y el checkout todavía argentino (+54 y voseo) · ver [[circulo-astral]] · [[diagnostico-de-checkout]]
 - [Guiones de testimonio — Gel de Arroz Violeta (4/12)](../OUTPUTS/2026-12-04-guiones-testimonio-gel-arroz-violeta.md)
 - [Filtro de la caza inglesa — las 3 que pasan](../OUTPUTS/2026-12-05-filtro-las-3-que-pasan-quiz-ingles.md) — de 9 ofertas pasan 3: BlossomUp (7 meses, ya traducida al francés) como mapa, **Lineage & Heritage** como la única lanzable tal cual (digital confirmado, escalera de 3 productos, mercado hispano virgen) y myIQ como vara de precio; MindProfile en vigilancia y 5 descartadas · ver [[caza-de-ofertas]] · [[quiz-funnel]]
 - [Caza de quiz en el mercado inglés — 9 ofertas](../OUTPUTS/2026-12-04-caza-quiz-mercado-ingles.md) — el filón invisible del test psicométrico (myIQ ~2.100, BlossomUp ~2.000, The Psychology Online ~1.000, MindProfile ~880), el escudo del apellido y el retrato del alma gemela; en inglés el quiz no vende PDF, y en peso vende frasco · ver [[quiz-funnel]] · [[caza-de-ofertas]]

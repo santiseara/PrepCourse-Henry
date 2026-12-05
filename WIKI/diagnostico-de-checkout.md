@@ -98,6 +98,32 @@ Relacionado: [[shopify-y-checkout]] · [[metricas-y-kpis]] · [[pagina-de-ventas
 - **Causa 8 (promesa imposible):** tus guiones prometen $1,200–3,500 al mes. Funcionan porque vienen con cuentas creíbles (costo menor a $1, 200 piezas, 2 tardes). Mantener siempre las cuentas junto a la cifra.
 - **Causa 6:** si el ratio cae justo después de una tanda nueva de variables, el problema es el nivel de conciencia de los creativos, no la landing.
 
+## Registro · 2026-12-05 · La causa 0: el medio de pago no existe en ese mercado
+
+Antes de las 9 causas de arriba hay una que las precede y que en una oferta recién clonada a otro
+mercado es la primera a mirar: **que el único medio de pago habilitado no sirva en el país al que le
+estás tirando.**
+
+**Síntoma inconfundible: cierre 0 % redondo con 20+ inicios de checkout.** Ninguna de las 9 causas de
+arriba da 0 %; dan 5, 10, 15 %. El 0 absoluto es siempre algo binario: o nadie puede pagar, o el botón
+no anda. (Círculo Astral LATAM: 26 inicios, 0 ventas, probabilidad por azar 0,056 %.)
+
+**Por qué es invisible en el panel:** el recuadro "Métodos de pago" muestra *ventas aprobadas*. Sin
+ventas dice "sin datos para este período", justo donde uno va a buscar el problema. Y "el método de
+pago está bien" suele querer decir "el checkout carga", que es otra cosa.
+
+**La regla:** en LATAM, cobrar sólo con **tarjeta internacional en dólares** (Whop, Stripe sin moneda
+local) deja afuera a la mayoría, que paga con **débito local sin compras internacionales habilitadas**.
+Un mercado nuevo necesita **un medio local** (PIX, OXXO/SPEI, PSE/Nequi, Mercado Pago del país) o al
+menos **moneda local**. Ver [[procesadores-de-pago]] e [[internacionalizacion]].
+
+**El chequeo de 2 minutos que parte el diagnóstico:** el recuadro **"Estado de órdenes"**.
+Rechazados/fallidos → es el medio de pago. Abandonados → es precio, moneda y valor percibido.
+
+**El test de 5 minutos y 12 dólares:** comprar tu propio producto con tu tarjeta. Si rebota, listo.
+
+(fuente: OUTPUTS/2026-12-05-circulo-astral-26-checkouts-cero-ventas.md · [[circulo-astral]])
+
 ## Fuentes
 - RAW/2026-10-10-wiki-previa/diagnostico-de-checkout.md (página de la wiki previa, actualizada el 2026-08-10)
 - Fuentes originales citadas (todavía no están en este cerebro): RAW/youtube/many-initiated-checkouts-but-zero-sales-how-to-fix-it-in-less-than-5-minutes.md, RAW/youtube/how-to-increase-your-checkout-conversion-rate-digital-products.md, RAW/youtube/i-tested-a-new-checkout-to-sell-my-digital-products-for-30-days-and-this-was.md

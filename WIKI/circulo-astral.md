@@ -38,8 +38,33 @@
 - **Checkout (puesto el 2/12):** `https://circuloastral.impultienda.ar/checkout` — subdominio **sin guion**, verificado con UA de navegador (200, 0 redirecciones) y probado sobre copia instrumentada: los 4 CTAs salen con el host completo y los 6 parámetros.
 - **La página de venta (pantalla 18) viene incluida y apagada** (`PRECHECKOUT:false`), igual que en el original. Con `true` la mini lectura lleva a la oferta completa y recién ahí al checkout. Le falta la foto de la vidente (`CONFIG.FOTO_LECTORA`).
 
+## 📉 Registro 2026-12-05 · 26 inicios de checkout y 0 ventas
+
+Primeros días en LATAM: **61 landing → 26 checkout (42,62 %) → 0 compras**. Con el KPI de la casa
+(25-30 % de cierre) deberían haber salido 6-8 ventas; 0 de 26 tiene una probabilidad de **0,056 %**.
+No es "convirtió poco", está roto. Verificado hoy sobre el HTML servido del checkout:
+
+- **El único medio de pago es ImpulPay (Whop) con tarjeta, cobrando en dólares.** `stripe-enabled=false`,
+  `paypal-enabled=false`, `dlocal-card-enabled=false` (y su SDK en `checkout-sbx`, sandbox),
+  `mp-marketplace-enabled=false`. En LATAM eso exige una tarjeta habilitada para compras
+  internacionales: el débito local, que es con lo que paga la mayoría, rebota. Ni PIX, ni OXXO/SPEI,
+  ni PSE/Nequi, ni MP local, ni cuotas.
+- **El 42,62 % de landing → checkout no es una buena métrica: son inicios falsos.** Con
+  `PRECHECKOUT:false` la mini lectura salta directo al pago, así que **el precio aparece recién adentro
+  del checkout, y en dólares**.
+- **El checkout sigue siendo argentino:** teléfono con **+54 y bandera argentina fijos** y voseo en el
+  copy de pago ("o pagá con tarjeta"), adentro de un embudo escrito en neutro.
+- Lo que **sí** está bien: el checkout carga y el formulario de tarjeta aparece, hay Google Pay, el
+  pixel `2953542721694953` está en el quiz y en el checkout con `InitiateCheckout` y `Purchase`, y los
+  CTAs salen al checkout correcto (el `__RUNTIME__` con guion que quedó en el HTML **no se usa**).
+- ⚠️ **La tienda vieja `circulo-astral.impultienda.ar` sigue viva**, con Aldana y AR$ 11.990 por
+  Mercado Pago. Ningún ad ni link viejo puede estar apuntando ahí.
+
+Análisis completo y los arreglos por orden de plata: `OUTPUTS/2026-12-05-circulo-astral-26-checkouts-cero-ventas.md`.
+
 ## Preguntas abiertas
-- ¿Vamos con la página de venta prendida o con el salto directo al checkout, como él?
+- ¿Vamos con la página de venta prendida o con el salto directo al checkout, como él? (el 5/12 el salto directo quedó señalado como uno de los sospechosos)
+- ¿Cómo terminaron los 26 checkouts del panel: rechazados o abandonados? Es lo que parte el diagnóstico en dos.
 - Los 4 regalos hay que producirlos (PDF + un audio).
 
 ## Relacionado

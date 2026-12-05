@@ -28,6 +28,18 @@ Experto en **ofertas de infoproductos low ticket** y **anuncios de direct respon
 - **Las natives también van completas en el chat (regla fija, 2026-11-02).** Santiago: *"Dame los prompt y descripciones, no me sirve que me las mandes así"*, después de que le entregara las natives 15 y 16 con un **resumen** de cada una y el link al archivo. Regla: una native entregada es **el prompt de imagen y la descripción enteros, cada uno en su bloque de código en el chat**, listos para copiar y pegar, igual que un guion. El resumen (narradora, objeto, ángulo) va **además**, nunca en lugar del texto. Vale para prompts, descripciones, natives, hooks y cualquier pieza que tenga que copiar: si no está el texto completo en el chat, la entrega no está hecha.
 - **Oferta en inglés:** guiones y hooks siempre en 🇬🇧 inglés y 🇪🇸 español con voseo, las dos versiones completas. **Excepción: las natives van solo en inglés** (prompt y descripción), sin versión en español (2026-10-14).
 
+## ⛔ 2026-12-05 · Los links de la Biblioteca van LIMPIOS, sin corchetes (REGLA FIJA)
+
+Santiago: *"Mandámelas con el link limpio, porque mi socio no las puede abrir"*.
+
+- Los parámetros `sort_data[mode]` y `sort_data[direction]` llevan **corchetes sin codificar**: al pegar el link en WhatsApp o Telegram se corta ahí y llega partido. El socio no lo puede abrir.
+- **Formato fijo, cinco parámetros y cero corchetes:**
+  `https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=ALL&q=<frase>&search_type=keyword_exact_phrase`
+- Se sacan `sort_data[...]`, `media_type` y `is_targeted_country`: **Facebook los vuelve a poner solo al abrir** (verificado el 05/12 — la URL final del navegador los trae de nuevo), así que no se pierde ni el orden por impresiones ni nada.
+- Las comillas `%22` tampoco hacen falta: `search_type=keyword_exact_phrase` ya fuerza la frase exacta. Verificado: `guardia sin dudas` → ~330 resultados, `checontame` → ~100, iguales que con la URL larga.
+- Lo mismo vale para el link por página: dejar sólo `…/ads/library/?active_status=active&ad_type=all&country=ALL&search_type=page&view_all_page_id=<id>`.
+- **Todo link que vaya a compartirse con el socio se manda en esta forma**, y conviene usarla siempre: es más corta y no se rompe en ningún lado.
+
 ## Quizzes y landings en HTML
 - Antes de armar o editar uno, leer [[quizzes-reglas-de-armado]] y recorrer su checklist.
 - Cada corrección suya que sirva para el futuro se anota ahí **en el momento** (registro con fecha + regla), sin que lo pida. Después, commit y push.

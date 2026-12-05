@@ -1,3 +1,12 @@
+## 2026-12-05 (quater) — Regla: los links de la Biblioteca van limpios
+
+- Santiago: *"Mandámelas con el link limpio, porque mi socio no las puede abrir"*. Los corchetes sin
+  codificar de `sort_data[mode]` y `sort_data[direction]` cortan el link al pegarlo en WhatsApp o Telegram.
+- **Formato fijo** en [[como-trabajar-con-santiago]]: cinco parámetros, cero corchetes
+  (`active_status`, `ad_type`, `country`, `q`, `search_type`). Verificado que Facebook vuelve a agregar
+  `sort_data`, `media_type` e `is_targeted_country` al abrir, y que los conteos no cambian
+  (`guardia sin dudas` ~330, `checontame` ~100). Las comillas `%22` tampoco hacen falta.
+
 ## 2026-12-05 (III) — Entre Almas: la última slide calcada, y la pasarela queda descartada
 
 - **Corrección del diagnóstico de la mañana.** `entrealmas.online` corre la misma oferta en la misma

@@ -1,3 +1,20 @@
+## 2026-12-05 (IV) — Guardia Sin Dudas al mercado inglés: análisis y los 10 guiones
+
+- **Regla nueva de Santiago: las tandas son de 10 videos, no de 6.** Actualizadas las dos memorias.
+- `OUTPUTS/2026-12-05-analisis-guardia-sin-dudas.md`: radiografía de **Espacio para Crecer** (~330 ads
+  activos, **208 leídos, 143 copies únicos**). Guía PDF de 180 cuadros de urgencias, uno por página,
+  para residentes y generalistas. Corre en **7 mercados** (AR, MX, CL, UY, ES, CR y ya **US$ 29**) con
+  localización real, no traducción. La estructura de copy en 8 pasos, **los 12 ángulos ganadores** y los
+  **3 formatos de video** (nota de voz del jefe de guardia con onda lima, tarjeta ORDERS que se completa,
+  tarjetas de triage con EL ORDEN 1-2-3), más el código visual (lima = correcto, rojo = error).
+- `OUTPUTS/2026-12-05-guiones-emergency-medicine-US.md`: **los 10 guiones**, mercado **US**, precio
+  **$27 con ancla de $97**, en inglés y en español con voseo. Diez aperturas distintas verificadas en
+  columna, un formato del ganador rotando en cada uno y el b-roll pedido por guion. Copia en
+  `~/Desktop/emergency-medicine/`.
+- **Dos avisos levantados:** el mockup entregado tiene los lomos de otra oferta (*What to Eat · Healthy
+  Foods · Toxins at Home*) y dice *Mexico Edition* en un producto en inglés; y el precio quedó dicho en
+  el cierre de los 10 porque es el patrón del ganador, contra la regla fija del 27/11.
+
 ## 2026-12-05 (quater) — Regla: los links de la Biblioteca van limpios
 
 - Santiago: *"Mandámelas con el link limpio, porque mi socio no las puede abrir"*. Los corchetes sin

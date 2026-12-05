@@ -198,6 +198,8 @@
 - ✅ [[prep-course-henry]] — Origen del repo: práctica del Prep Course de Henry.
 
 ## Outputs
+- [Guardia Sin Dudas — radiografía de la oferta ganadora](../OUTPUTS/2026-12-05-analisis-guardia-sin-dudas.md) — ~330 ads activos, 143 copies únicos leídos: la guía PDF de 180 cuadros para médicos de guardia, corriendo en 7 mercados (ya con US$ 29), los 12 ángulos y los 3 formatos de video · ver [[caza-de-ofertas]] · [[guiones-y-anuncios]]
+- [Emergency Medicine: No Guesswork — 10 guiones US](../OUTPUTS/2026-12-05-guiones-emergency-medicine-US.md) — la tanda de 10 en inglés US y español voseo, un ángulo y un formato distinto cada uno, $27 con ancla de $97 · ver [[internacionalizacion]]
 - [Entre Almas — la última slide, bloque por bloque](../OUTPUTS/2026-12-05-ultima-slide-entrealmas.md) — el competidor de la misma oferta cobra con **el mismo ImpulPay/Whop en dólares** y vende más caro (US$ 14.99): la pasarela queda descartada. Sus 10 bloques de cierre, con el retrato del alma gemela gratis y el ancla ×4 · ver [[circulo-astral]] · [[quizzes-reglas-de-armado]]
 - [Quiz Círculo Astral v2 — la última slide calcada](../OUTPUTS/2026-12-05-quiz-circulo-astral-LATAM-v2.html) — solo cambia la pantalla 17: candados con blur, retrato embebido, videollamada, precio con ancla, confianza, barra fija y popup de salida · ver [[circulo-astral]]
 - [Círculo Astral — 26 inicios de checkout y 0 ventas](../OUTPUTS/2026-12-05-circulo-astral-26-checkouts-cero-ventas.md) — 0 de 26 no es azar (0,056 %): el único medio de pago del checkout LATAM es **tarjeta internacional en dólares por Whop**, sin un solo medio local; más el salto al pago sin ver el precio (`PRECHECKOUT:false`) y el checkout todavía argentino (+54 y voseo) · ver [[circulo-astral]] · [[diagnostico-de-checkout]]

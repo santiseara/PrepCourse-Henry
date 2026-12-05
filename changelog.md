@@ -1,3 +1,23 @@
+## 2026-12-05 (VI) — Retrato del Amor: 5 renovaciones del AD01 (26 ventas a $3,11)
+
+- **Lectura de la campaña (2 días, $118,39):** 32 compras a $3,70. El **AD01 "Hay un hombre"** se lleva
+  **26 ventas a $3,11 de CPA** con $80,78 de gasto; el resto reparte 6 ventas y el AD10 quemó $13,16 sin vender.
+- **Pedido de Santiago:** 3 renovaciones con **solo el hook cambiado** (mismo ángulo, cuerpo y CTA textuales)
+  y 2 **nuevas** armadas con lo ganador de todos los que vendieron (AD01, AD05, AD07, AD08, AD09).
+- **AD11-AD13:** tres aperturas de estructura distinta que dicen lo mismo que el AD01 (declaración, corrección,
+  pregunta) + el cuerpo y el CTA copiados palabra por palabra. **AD14:** el "cuando menos lo esperes / yo te digo
+  el día" del AD08 + el diagnóstico del AD07 + la llama gemela del AD01. **AD15:** la foto guardada del AD05 +
+  la paciencia del AD09 + el cierre validado.
+- **Producción:** voz Leda (Google AI, `gemini-3.1-flash-tts-preview`) a 182-185 ppm, igual que el ganador
+  (186) → HeyGen **Avatar IV** 720p vertical por la web, un look de Marta por video y **ninguno es el L1 mesa
+  del AD01** → `apretar.py` → `montar.py 11..15` → `verificar.py`.
+- 🐞 **La cuota diaria de TTS se agotó a mitad de tanda** (10/día y por modelo, el 2.5 también): el g11 y el g15
+  salieron por **AI Studio en su Chrome**, modelo 3.1 Flash TTS, estilo en el campo *Scene*.
+- 🐞 **HeyGen resetea el motor a "Avatar 6 - Pro" cada vez que se cambia el avatar**: hay que volver a elegir
+  Avatar IV antes de cada envío, no una vez por sesión.
+- Guiones en `OUTPUTS/2026-12-05-guiones-retrato-del-amor-renovaciones.md`; sección nueva en
+  `WIKI/retrato-del-amor.md` con la tabla de resultados y las renovaciones.
+
 ## 2026-12-05 (V) — Los 10 videos de Emergency Medicine: No Guesswork (US)
 
 - ✅ **Tanda entregada**: `~/Desktop/emergency-medicine/anuncios/EM01..EM10`, 38 a 47 s, 1080x1920,

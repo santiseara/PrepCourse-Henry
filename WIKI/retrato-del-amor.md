@@ -50,6 +50,28 @@
 - **Costo:** HeyGen ≈ 85 créditos; ApiMart ≈ US$ 5,53 (looks ≈ 0,13 + 9 clips de Veo para b-roll 5,40).
 - **Dónde:** `~/Desktop/retrato-del-amor/anuncios/` (los 10 MP4 finales) y el taller en `~/Desktop/retrato-del-amor/.taller/`. Copia comprimida en Drive → *Ebook Retrato del Amor (AR) / Videos terminados*.
 
+## 📊 Resultado de la tanda 1 (lectura del 2026-12-05, 2 días de pauta)
+| Ad | Hook | Compras | CPA | Gasto | Alcance |
+|---|---|---|---|---|---|
+| **AD01** | *Hay un hombre que ya se cruzó* | **26** | **$3,11** | $80,78 | 3.615 |
+| AD07 | *Las cartas me acaban de mostrar* | 2 | $1,95 | $3,90 | 227 |
+| AD08 | *Si te quedaste sola* | 2 | $2,26 | $4,52 | 357 |
+| AD05 | *Un hombre llorando con tu foto* | 1 | $2,18 | $2,18 | 169 |
+| AD09 | *Guardá esto para vos* | 1 | $4,15 | $4,15 | 288 |
+| AD02 · AD03 · AD04 · AD06 · AD10 | — | 0 | — | $22,86 | 1.357 |
+| **Total** | | **32** | **$3,70** | **$118,39** | 4.629 · frec. 1,67 |
+
+- **El AD01 se lleva el 81 % de las ventas con el 68 % del gasto.** Es el creativo validado de la oferta.
+- **Todavía no está saturado:** frecuencia 1,32 y $80 de gasto. Por la regla del 26/11 de [[renovacion-de-creativos]], con esos números lo que falta es presupuesto, no estética. Las renovaciones salen igual porque Santiago las pidió, y van como **forma n.º 1** (hook nuevo, cuerpo intacto).
+- **El AD10 es el que más quemó sin vender** ($13,16 y 773 de alcance, 0 compras): candidato a apagar.
+
+## 🔁 Renovaciones del AD01 (tanda de 5, 2026-12-05)
+- **Pedido de Santiago:** *"3 renovaciones variando únicamente el hook, que apunte al mismo ángulo… el cuerpo y el call to action exactamente el mismo"* + *"2 renovaciones nuevas agarrando todo lo ganador de los que vendieron"*.
+- **AD11-AD13 · hook nuevo, cuerpo y CTA textuales del AD01.** Tres aperturas de estructura distinta que dicen lo mismo: *"A ese hombre ya lo viste"* (declaración sobre el pasado), *"El que va a llegar no es un desconocido"* (corrección), *"¿Nunca te pasó de cruzarte con alguien…?"* (pregunta).
+- **AD14-AD15 · nuevos, armados con lo que vendió.** El 14 cruza el *"cuando menos lo esperes / yo te digo el día"* del AD08 con el diagnóstico del AD07 (*no es que no le importes: tiene miedo de mostrarse frágil*) y el bloque de llama gemela del AD01. El 15 cruza la foto guardada del AD05 con la paciencia del AD09 y el mismo cierre validado.
+- **La estética cambia sin tocar la edición:** look de Marta distinto en cada uno (L4 verde, L7 living, L8 bordo, L5 rosa, L6 azul — ninguno es el L1 mesa del AD01) y `uso.json` compartido, que penaliza el b-roll ya usado, así ningún plano se repite del ad que el segmento ya vio.
+- **Guiones:** `OUTPUTS/2026-12-05-guiones-retrato-del-amor-renovaciones.md`.
+
 ## Relacionado
 [[quizzes-reglas-de-armado]] · [[circulo-astral]] · [[apimart]] · [[quiz-funnel]]
 

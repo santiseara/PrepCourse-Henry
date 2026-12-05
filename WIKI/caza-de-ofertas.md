@@ -518,6 +518,21 @@ Pedido: *"más ofertas de quiz, pero de otros nichos, bajar de peso, generar ing
 - **Técnica nueva: `link_url` destapa la escalera de precios.** Los `link_url` de un mismo dominio en el HTML dieron `/coat-of-arms/`, `/family-legacy/` y `/the-heritage-volume/`: tres productos, o sea el backend ya diseñado por el competidor, sin entrar al checkout.
 - (fuente: conversación del 05/12/2026)
 
+### Registro XVII · 2026-12-05 · La huella del low ticket en español, y el conteo exacto sin navegar
+
+- *"No me gustaron, volvamos a los big niches"* + *"quiero todos los nichos"*. Barrido de los cuatro nichos grandes en **español LATAM**: `OUTPUTS/2026-12-05-caza-big-niches-latam.md` (7 ofertas).
+- **⭐ La huella que destapa el infoproducto low ticket en español es `te llega al mail` (1.139 anuncios).** Una sola frase destapó el ecosistema entero, Impultienda incluida. Las huellas genéricas de entrega **no sirven en español**: `descarga inmediata` devuelve autoescuelas y Adobe, `pdf imprimible` devuelve fundaciones, `pago único` devuelve ecommerce. En inglés se caza por licencia y entrega; en español, por **cómo llega el archivo al mail**.
+- **⭐ Técnica: el conteo exacto está en el HTML, no hay que navegar.** El SSR de la Biblioteca trae el total en la clave `"count"`. Validado contra el encabezado renderizado: **1387** vs "~1400", **258** vs "~260", **2194** vs "~2200", **8** vs "~8", **765** vs "~770". Se miden 16 dominios en un solo `fetch`. Reemplaza al método de navegar y leer "~N resultados" (registro XIV), que queda sólo como verificación.
+  ```js
+  const t = await (await fetch(url,{credentials:'include'})).text();
+  [...t.matchAll(/(?<!\w)"count":(\d{1,7})/g)].map(x=>+x[1])[0]   // total exacto
+  ```
+- **⭐ Corrección al método: el `fetch` sólo ve la primera tanda.** Medir un nicho con `fetch` da la **punta** del resultado, no el mercado — por eso los primeros barridos del día parecían vacíos. **Descubrir = DOM + scroll** (~210 tarjetas por búsqueda); **medir = fetch + `"count"`**. Confundir las dos cosas hace descartar un nicho que sí tiene volumen.
+- **Celda nueva en el mapa: el PDF PROFESIONAL DE OFICIO.** No es peso, ni dinero, ni espiritualidad: es la **guía de consulta de un oficio, vendida a quien ya tiene el título**. Guardia Sin Dudas (médicos de guardia, **324 ads en 3 semanas**, $19.980 pago único, 5 dominios espejo AR/MX/CL/ES/UY) y sus hermanos del mismo barrido, todos en Impultienda: `computodeobra` (40, constructores), `evalua-psicope` (33, psicopedagogas), `auladeenfermeria-farmacologico`, `capacita-hys`. El dolor no es "quiero aprender" sino "estoy de guardia a las 3 de la mañana y no me acuerdo de la dilución". **Es el eje de la próxima caza.**
+- **Veredictos por nicho, ahora con número:** peso **cerrado** (`bajar de peso sin dieta` = 8 anuncios en todo el mundo; `metabolismo lento` = 2.194 y todo suplemento); ingresos extra **vacío por tercera vez** (`empezando de cero` = 400, repartidos en apps, Skool y webinars); espiritualidad **el filón** (`carta natal` = 1.387), pero lo que se vende es un **informe personalizado por mail**, no tarot ni manifestación; relaciones **pantanoso** (765 en `recuperar a tu ex`, 90 % amarres y coaches con nombre propio) con una sola salida limpia: vender un **juego**, no una solución.
+- **El número grande miente dos veces:** las dos cifras más altas del barrido eran físicas — `sedanza` (995) es suero coreano y `feelmagnetic` (773, un año corriendo, 60.768 seguidores) es perfume con feromonas. Y `vitastral` tiene **10 fanpages con 9 anuncios**: flota armada sin munición.
+- (fuente: conversación del 05/12/2026)
+
 ## Relacionado
 [[funnel-hacking]] · [[seleccion-y-modelado-de-oferta]] · [[validacion-de-oferta]] · [[investigacion-de-mercado]] · [[claude-con-meta-ads]] · [[internacionalizacion]] · [[modelo-low-ticket]] · [[angulos-publicitarios]] · [[como-trabajar-con-santiago]]
 

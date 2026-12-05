@@ -1,3 +1,20 @@
+## 2026-12-05 (bis) — Caza en los nichos grandes de LATAM: 7 ofertas y dos técnicas nuevas
+
+- `OUTPUTS/2026-12-05-caza-big-niches-latam.md` + links crudos en
+  `OUTPUTS/2026-12-05-links-biblioteca-caza-big-niches-latam.txt`. Siete ofertas: Aprende Astrología (361),
+  **Guardia Sin Dudas** (324 en 3 semanas, la mejor), Universo Místico (116), Che Contame (103),
+  Abuela Elena (95), Cielo Natal (63) y Rama Infinito (51).
+- **Huella nueva:** `te llega al mail` (1.139 ads) es la que destapa el low ticket en español. Las genéricas
+  de entrega no sirven en este idioma.
+- **Celda nueva:** el **PDF profesional de oficio** (médicos, constructores, psicopedagogas, enfermería),
+  todo en Impultienda y todo invisible. Eje de la próxima caza.
+- **Técnica nueva:** el total exacto de una búsqueda está en la clave `"count"` del SSR — 16 dominios medidos
+  en un solo `fetch`, sin navegar. Y la corrección que lo acompaña: **descubrir = DOM + scroll, medir = fetch**;
+  el `fetch` sólo ve la primera tanda, y por eso los primeros barridos del día parecían vacíos.
+- Veredictos con número: peso cerrado (8 ads), ingresos extra vacío por tercera vez (400 fragmentados),
+  espiritualidad el filón (1.387) pero vendiendo informe por mail, relaciones sólo vía juego.
+- Registro XVII en [[caza-de-ofertas]], 16 dominios sumados a `.ofertas-quemadas.txt`.
+
 ## 2026-12-05 (bis) — Círculo Astral: 26 inicios de checkout y 0 ventas
 
 - `OUTPUTS/2026-12-05-circulo-astral-26-checkouts-cero-ventas.md`: diagnóstico sobre el panel (61 landing,

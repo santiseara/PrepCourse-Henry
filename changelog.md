@@ -15,6 +15,12 @@
   salieron por **AI Studio en su Chrome**, modelo 3.1 Flash TTS, estilo en el campo *Scene*.
 - 🐞 **HeyGen resetea el motor a "Avatar 6 - Pro" cada vez que se cambia el avatar**: hay que volver a elegir
   Avatar IV antes de cada envío, no una vez por sesión.
+- **Entregados:** los 5 MP4 en `~/Desktop/retrato-del-amor/anuncios/` (68,5 a 79,0 s, 0 negros,
+  0 pausas de más de 0,32 s, −14 LUFS, b-roll sin repetir del AD01) y la copia liviana (~6,8 MB) en
+  Drive → *Ebook Retrato del Amor (AR) / Videos terminados*.
+- 🐞 **`.subida/` es compartida entre sesiones:** otra sesión que corría en paralelo limpió la carpeta y
+  se llevó dos comprimidos ya hechos. Desde ahora cada tanda comprime a **su propia subcarpeta**
+  (`.subida/<oferta>-<tanda>/`).
 - Guiones en `OUTPUTS/2026-12-05-guiones-retrato-del-amor-renovaciones.md`; sección nueva en
   `WIKI/retrato-del-amor.md` con la tabla de resultados y las renovaciones.
 

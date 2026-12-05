@@ -182,6 +182,13 @@ y `gemini-2.5-pro-preview-tts` (este con `limit: 0`) devolvieron todos 429.
       (`engine: {"type": "heygen-avatar-6-turbo"}`) para que quede a la vista que se eligió.
     - **Por la web de HeyGen:** Avatar IV sigue estando, es el **"motor 4", tercero en el desplegable**,
       abajo de Avatar 6 y Avatar 6 Pro. Si una tanda tiene que ir en Avatar IV sí o sí, va por la web.
+    - 🐞 **5/12/2026 · El motor se RESETEA a "Avatar 6 - Pro" cada vez que se cambia el avatar.** En
+      `app.heygen.com/apps/avatar-shots` (Escena única) el desplegable vuelve solo al caro apenas elegís
+      otro look, aunque ya hubieras puesto Avatar IV para el video anterior. **Se elige Avatar IV como
+      último paso, con el audio ya cargado, y se mira el desplegable en la captura antes de apretar la
+      flecha.** La resolución (720p) y la orientación (Retrato) sí se quedan pegadas entre videos.
+    - **Para un ad con voz propia:** el mp3 se sube en *Guion de video → subir/grabar → Subir audio*
+      (quedan listados los de tandas anteriores), *Reflejo de Voz* apagado, y recién ahí el motor.
   - **Referencia de costo** (de las tandas ya hechas): Avatar III con lipsync de un WAV ~7 créditos/minuto ·
     Avatar IV ~25 por texto · Avatar 6 Pro ~48. Antes de una tanda larga, calcular y avisar.
 - **No se estrena nada en una entrega.** (2026-10-27, voz gallega del VSL de Calistenia Rusa: *"usá siempre las voces que te digo que sirven, no innoves una nueva cada vez que hacemos otro"*.) Voz, avatar o herramienta: si ya hay una validada para ese perfil, se usa esa. Si hace falta una nueva, primero una **muestra gratis** y recién con su OK se gastan créditos.

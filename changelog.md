@@ -1,3 +1,21 @@
+## 2026-12-05 — El filtro de la caza inglesa: de 9 ofertas, 3 pasan
+
+- `OUTPUTS/2026-12-05-filtro-las-3-que-pasan-quiz-ingles.md`: jerarquía de las 9 ofertas de quiz del 04/12
+  con los 4 criterios a la vista y el motivo de cada descarte. **Pasan 3**: BlossomUp (7 meses y ya
+  traducida al francés → el molde viaja entre idiomas), **Lineage & Heritage** (la única lanzable tal cual)
+  y myIQ (vara de precio, con versión en español corriendo). **Vigilancia**: MindProfile (5 semanas).
+  **Caen 5**, tres de ellas conservando sólo una técnica cada una.
+- **Lineage & Heritage quedó confirmada como DIGITAL**, lo que faltaba desde ayer. La landing sigue dando 502,
+  así que se resolvió desde el HTML de la Biblioteca: *"Your personalized report is ready in minutes"*,
+  39 `digital`, 27 `download` y **cero** menciones de envío en 629 KB. Los `link_url` destaparon además la
+  escalera de tres productos (`/coat-of-arms/`, `/family-legacy/`, `/the-heritage-volume/`).
+- **Regla nueva en [[caza-de-ofertas]] (registro XVI):** toda caza se entrega jerarquizada, y el ranking
+  no lo ordena el número de anuncios. Primero clonable con su stack (una suscripción es mapa, no molde),
+  después antigüedad (menos de 6 semanas no prueba nada aunque haya 880 ads), después volumen, después
+  mercado destino libre. Más las dos técnicas nuevas (verificar la entrega desde el texto del ad, y leer
+  el backend del competidor en los `link_url`).
+- Nota del filtro sumada a [[quiz-funnel]] y línea en `WIKI/index.md`.
+
 ## 2026-12-04 (bis) — Mi Perro Ideal: la descripción para los ads
 
 - `OUTPUTS/2026-12-04-descripcion-ads-mi-perro-ideal-AR.md`: texto principal para los ads del quiz de perros.

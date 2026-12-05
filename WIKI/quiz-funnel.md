@@ -130,5 +130,12 @@ Las 9 que pasaron: `myiq.com` (~2.100), `blossomup.co` (~2.000, con versión en 
 
 En **peso** el quiz inglés es siempre suplemento, aparato o app; en **ingresos extra** el quiz no existe (0 resultados). Ver [[caza-de-ofertas]].
 
+**El filtro (05/12/2026):** de esas 9 sólo 3 pasan, y la más grande no es la mejor. `OUTPUTS/2026-12-05-filtro-las-3-que-pasan-quiz-ingles.md`.
+- **BlossomUp** pasa por antigüedad (7 meses) y porque **ya está traducida al francés**: es la única prueba de que el molde psicométrico viaja entre idiomas. Es el mapa de qué vertical abrir, no la oferta a copiar (es suscripción).
+- **Lineage & Heritage** es la única de las 9 **lanzable tal cual**: infoproducto digital confirmado (*"Your personalized report is ready in minutes"*, cero menciones de envío en el HTML de la Biblioteca), 4 meses con **una sola fanpage** de 2.570 seguidores (el ángulo no quema cuentas), escalera de tres productos ya diseñada (`/coat-of-arms/`, `/family-legacy/`, `/the-heritage-volume/`), entregable de costo cero (los escudos y los registros parroquiales son dominio público) y **no existe en español ni portugués**.
+- **myIQ** se queda sólo como vara: precio verificado (US$1 / 7 días → US$29,99 / 28 días), quiz de 40 preguntas y **versión en español ya corriendo** — la única prueba directa de que el test psicométrico funciona en hispano.
+- **Soulmi queda afuera** aunque parezca el nicho de la casa: es el `soulmate sketch` de LATAM corriendo en inglés, o sea el arbitraje ya hecho al revés, y del lado hispano está quemado.
+- La regla de filtrado quedó en [[caza-de-ofertas]] (registro XVI): la suscripción se descarta como molde por más grande que sea, y menos de 6 semanas no prueba nada aunque haya 880 anuncios.
+
 ## Relacionado
 [[caza-de-ofertas]] · [[quizzes-reglas-de-armado]] · [[circulo-astral]]

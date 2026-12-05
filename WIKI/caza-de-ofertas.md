@@ -504,6 +504,20 @@ Pedido: *"más ofertas de quiz, pero de otros nichos, bajar de peso, generar ing
 - Listado completo de la caza del día: `OUTPUTS/2026-12-04-caza-quiz-mercado-ingles.md` (sección "Las páginas de Facebook de cada oferta").
 - (fuente: conversación del 04/12/2026)
 
+### Registro XVI · 2026-12-05 · La más grande no es la mejor: cómo filtrar una caza
+
+- *"Filtrame por las mejores, estoy seguro que me tiraste todas por tirar, pero analizalas y filtrame."* Tenía razón: entregar 9 ofertas sin jerarquía es entregar el barrido, no el trabajo.
+- **Regla: toda caza se entrega jerarquizada.** Después de la lista va el filtro, con los criterios a la vista y el motivo de cada descarte. El número de anuncios ordena el barrido, **no** el ranking.
+- **Los 4 criterios, en este orden de peso:**
+  1. **Clonable con su stack** — infoproducto digital de un pago vs suscripción con motor de test propio y cobro recurrente. Una suscripción no se lanza con Impultienda: por más grande que sea, es mapa, no molde.
+  2. **Antigüedad** — meses corriendo. Tres a cinco semanas no prueban nada, aunque haya 880 anuncios: es un test grande.
+  3. **Volumen** — arsenal real (encabezado, no creativos).
+  4. **Mercado destino libre** — si no existe en español ni portugués, es arbitraje puro; si en el lado hispano ya está quemado, el arbitraje ya lo hizo el otro (caso Soulmi: es el `soulmate sketch` de LATAM corriendo en inglés, copiarlo es traer de vuelta lo que ya volvió).
+- **Aplicado a la caza inglesa del 04/12:** de 9 ofertas pasaron 3 (BlossomUp por 7 meses y por estar ya traducida al francés = prueba de que el molde viaja entre idiomas; **Lineage & Heritage** como la única lanzable tal cual; myIQ como vara de precio porque ya tiene versión en español), 1 quedó en vigilancia (MindProfile, 5 semanas) y 5 cayeron, tres de ellas conservando sólo una técnica cada una. `OUTPUTS/2026-12-05-filtro-las-3-que-pasan-quiz-ingles.md`.
+- **Técnica nueva: el modelo de entrega se verifica desde el texto del anuncio, sin abrir la landing.** Lineage & Heritage devolvía 502 y quedó sin confirmar si era PDF o impreso. Se resolvió bajando el HTML de la Biblioteca y contando palabras de entrega: *"Your personalized report is ready in minutes"*, 39 `digital`, 27 `download` y **cero** `shipping` / `shipped` / `ships` en 629 KB. Es digital. Sirve para cualquier landing geo-bloqueada o caída.
+- **Técnica nueva: `link_url` destapa la escalera de precios.** Los `link_url` de un mismo dominio en el HTML dieron `/coat-of-arms/`, `/family-legacy/` y `/the-heritage-volume/`: tres productos, o sea el backend ya diseñado por el competidor, sin entrar al checkout.
+- (fuente: conversación del 05/12/2026)
+
 ## Relacionado
 [[funnel-hacking]] · [[seleccion-y-modelado-de-oferta]] · [[validacion-de-oferta]] · [[investigacion-de-mercado]] · [[claude-con-meta-ads]] · [[internacionalizacion]] · [[modelo-low-ticket]] · [[angulos-publicitarios]] · [[como-trabajar-con-santiago]]
 

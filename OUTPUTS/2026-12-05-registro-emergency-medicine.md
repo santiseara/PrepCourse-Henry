@@ -1,0 +1,35 @@
+# Registro de operación · Emergency Medicine (US) — 5/12/2026
+
+**Palabra clave para retomar: `GUARDIA US`**
+
+## Hecho
+- ✅ Biblioteca de Anuncios de *Guardia Sin Dudas*: **208 ads leídos de ~330, 143 copies únicos**.
+  Análisis en `OUTPUTS/2026-12-05-analisis-guardia-sin-dudas.md` (12 ángulos, 3 formatos, código visual).
+- ✅ **Los 10 guiones** en inglés US + español voseo:
+  `OUTPUTS/2026-12-05-guiones-emergency-medicine-US.md` y `~/Desktop/emergency-medicine/guiones-10-US.md`.
+  Mercado **US**, precio **$27 (reg. $97)**, 10 aperturas distintas verificadas en columna.
+- ✅ Carpeta de la oferta creada: `~/Desktop/emergency-medicine/{anuncios,imagenes,landing}`.
+- ✅ Regla nueva aplicada: **tandas de 10**, no de 6.
+
+## Pendiente de producción (en este orden)
+1. 🔑 **Las voces necesitan `GEMINI_API_KEY` en el entorno.** `tts_gemini_style.py` la lee de ahí y en
+   esta sesión no está exportada (no busqué dónde está guardada). Plan: voz **masculina**, inglés US,
+   speed 1.20, un solo modelo para los 10 (la cuota es de 10 pedidos por día **por modelo**, así que
+   los 10 entran justo y no se puede cambiar de modelo a mitad de tanda).
+2. 🎞️ **El pool de b-roll.** Decisión tomada tras probar las dos vías:
+   - TikTok en inglés rinde poco para este nicho: la búsqueda devuelve **13 clips** y casi todos son
+     **médicos hablando a cámara** con texto quemado — prohibido por la regla de clips limpios.
+   - El ganador **no usa TikTok: usa stock médico** (manos, vías, jeringas, pasillos, ambulancias).
+   - ➡️ Por la regla ⛔⛔ del 22/11 (*"el visual de un clon sale del creativo del ganador... si no
+     alcanza, se bajan más creativos suyos"*), el pool sale de **sus propios 143 creativos bajados en
+     HD** (`video_hd_url` a 720x1280, método del 22/11), limpiando su subtítulo quemado, sus tarjetas en
+     español, su marca y su precio en pesos. Complemento con TikTok solo para lo que falte.
+3. 🧩 Montaje: tarjetas en inglés (`ORDERS`, `THE ORDER`, fichas de triage), subtítulos palabra por
+   palabra, onda de audio lima del formato A, placa de cierre `$97 → $27`.
+4. 🎵 Cama musical: copiar la pista que corresponda a `~/Desktop/emergency-medicine/anuncios/musica/`.
+
+## Decisiones que esperan a Santiago
+- **El mockup está mal**: los lomos dicen *What to Eat · Healthy Foods · Toxins at Home · Surgery & More*
+  (de otra oferta) y la tapa dice *Mexico Edition* en un producto en inglés.
+- **El precio dicho en el guion**: lo dejé en el cierre de los 10 porque es el patrón del ganador en sus
+  143 copies, pero contradice la regla fija del 27/11 ("sin precio en el guion").

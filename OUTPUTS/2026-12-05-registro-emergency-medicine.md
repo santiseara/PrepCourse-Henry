@@ -17,6 +17,19 @@
 Voz **Orus** en inglés US a 1.20 (por la interfaz de AI Studio), subtítulos palabra por palabra,
 tarjetas del ganador replicadas en inglés y cierre `$97 → $27` en los diez.
 
+
+## 📤 Entregados en el Drive
+
+`Mi unidad / Ebook Dami / Ebook Emergency Medicine (US) / Videos terminados`
+https://drive.google.com/drive/folders/16UReAktAy0v_dL4OPTpqZ_hg_I6zbD3J
+
+Los diez, recomprimidos a ~6,8 MB y nombrados por el arranque de su hook:
+*4 AM chest pain tearing straight through to the back* · *You're the only doctor in the ED* ·
+*The textbook says one thing, the app says another* · *Same patient, two residents* ·
+*Three things everybody gets wrong at 4 AM* · *Myth - a COPD patient at a hundred percent is a win* ·
+*This is one page. Hyperkalemia* · *I graded the five ways to settle a doubt on shift* ·
+*Thirty-five years in the ED* · *The expensive thing in an ED isn't buying a guide*
+
 ## Lo que fue pendiente y cómo se resolvió
 1. 🔑 **Las voces necesitan `GEMINI_API_KEY` en el entorno.** `tts_gemini_style.py` la lee de ahí y en
    esta sesión no está exportada (no busqué dónde está guardada). Plan: voz **masculina**, inglés US,

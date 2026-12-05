@@ -10,6 +10,8 @@
 - **Gráficos nuevos** en `OUTPUTS/scripts-vsl/em_gfx.py` (píldora de subtítulo, orden numerada, triage,
   nota de voz con onda lima, mito/realidad, puntaje, la página del protocolo y el cierre $97 → $27),
   editor en `em_edit_em.py`, plan por anuncio en `em_planes.py`, alineación sin ASR en `em_alinear.py`.
+- **Subidos al Drive**: `Ebook Dami / Ebook Emergency Medicine (US) / Videos terminados`
+  https://drive.google.com/drive/folders/16UReAktAy0v_dL4OPTpqZ_hg_I6zbD3J
 - Seis reglas nuevas registradas en [[guiones-y-anuncios]].
 
 ## 2026-12-05 (IV) — Guardia Sin Dudas al mercado inglés: análisis y los 10 guiones

@@ -11,7 +11,13 @@
 - ✅ Carpeta de la oferta creada: `~/Desktop/emergency-medicine/{anuncios,imagenes,landing}`.
 - ✅ Regla nueva aplicada: **tandas de 10**, no de 6.
 
-## Pendiente de producción (en este orden)
+## ✅ ENTREGADO — los 10 videos
+
+`~/Desktop/emergency-medicine/anuncios/EM01..EM10`, 38 a 47 s, 1080x1920.
+Voz **Orus** en inglés US a 1.20 (por la interfaz de AI Studio), subtítulos palabra por palabra,
+tarjetas del ganador replicadas en inglés y cierre `$97 → $27` en los diez.
+
+## Lo que fue pendiente y cómo se resolvió
 1. 🔑 **Las voces necesitan `GEMINI_API_KEY` en el entorno.** `tts_gemini_style.py` la lee de ahí y en
    esta sesión no está exportada (no busqué dónde está guardada). Plan: voz **masculina**, inglés US,
    speed 1.20, un solo modelo para los 10 (la cuota es de 10 pedidos por día **por modelo**, así que

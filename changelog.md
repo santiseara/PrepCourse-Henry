@@ -1,3 +1,17 @@
+## 2026-12-05 (V) — Los 10 videos de Emergency Medicine: No Guesswork (US)
+
+- ✅ **Tanda entregada**: `~/Desktop/emergency-medicine/anuncios/EM01..EM10`, 38 a 47 s, 1080x1920,
+  voz Orus en inglés US a 1.20, subtítulos palabra por palabra y las tarjetas del ganador en inglés.
+- **Voces**: las 10 por la interfaz de **Google AI Studio** (no había `GEMINI_API_KEY` en el entorno),
+  modelo `gemini-3.8-flash-tts`, voz **Orus**, estilo de médico de guardia en voz de pecho.
+- **B-roll**: 157 clips de TikTok por 12 búsquedas apuntadas al objeto → **1.173 s limpios**, pase a ojo
+  con hojas numeradas → **50 clips aprobados (602 s)**. Los 172 creativos del ganador **no sirvieron**:
+  su diseño tapa el cuadro entero y quedaban 4 segundos limpios.
+- **Gráficos nuevos** en `OUTPUTS/scripts-vsl/em_gfx.py` (píldora de subtítulo, orden numerada, triage,
+  nota de voz con onda lima, mito/realidad, puntaje, la página del protocolo y el cierre $97 → $27),
+  editor en `em_edit_em.py`, plan por anuncio en `em_planes.py`, alineación sin ASR en `em_alinear.py`.
+- Seis reglas nuevas registradas en [[guiones-y-anuncios]].
+
 ## 2026-12-05 (IV) — Guardia Sin Dudas al mercado inglés: análisis y los 10 guiones
 
 - **Regla nueva de Santiago: las tandas son de 10 videos, no de 6.** Actualizadas las dos memorias.

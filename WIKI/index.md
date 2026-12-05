@@ -198,6 +198,7 @@
 - ✅ [[prep-course-henry]] — Origen del repo: práctica del Prep Course de Henry.
 
 ## Outputs
+- [Emergency Medicine: No Guesswork — la tanda de 10 videos US](../OUTPUTS/2026-12-05-registro-emergency-medicine.md) — los 10 ads montados: voces Orus por AI Studio, b-roll de TikTok (el del ganador no servía) y las tarjetas del ganador en inglés · ver [[guiones-y-anuncios]]
 - [Guardia Sin Dudas — radiografía de la oferta ganadora](../OUTPUTS/2026-12-05-analisis-guardia-sin-dudas.md) — ~330 ads activos, 143 copies únicos leídos: la guía PDF de 180 cuadros para médicos de guardia, corriendo en 7 mercados (ya con US$ 29), los 12 ángulos y los 3 formatos de video · ver [[caza-de-ofertas]] · [[guiones-y-anuncios]]
 - [Emergency Medicine: No Guesswork — 10 guiones US](../OUTPUTS/2026-12-05-guiones-emergency-medicine-US.md) — la tanda de 10 en inglés US y español voseo, un ángulo y un formato distinto cada uno, $27 con ancla de $97 · ver [[internacionalizacion]]
 - [Entre Almas — la última slide, bloque por bloque](../OUTPUTS/2026-12-05-ultima-slide-entrealmas.md) — el competidor de la misma oferta cobra con **el mismo ImpulPay/Whop en dólares** y vende más caro (US$ 14.99): la pasarela queda descartada. Sus 10 bloques de cierre, con el retrato del alma gemela gratis y el ancla ×4 · ver [[circulo-astral]] · [[quizzes-reglas-de-armado]]

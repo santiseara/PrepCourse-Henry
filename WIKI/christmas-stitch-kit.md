@@ -36,6 +36,11 @@ Largo: **20 a 26 s**, 58 a 72 palabras, 160-170 PPM. Nada más largo.
 - **Subtítulo karaoke**: mayúsculas blancas, palabra activa en **amarillo `&H0000D4FD&`**, sin caja (`hibord=0`), a `capy=1440` de 1920.
 - **Voz**: Gemini TTS por API, **Despina**, español latinoamericano neutro de doblaje. F0 medido de los 10: 197-229 Hz (mediana ~212), dentro del ±8 % de la regla de la casa.
 - **B-roll: el de ellos.** Sus 42 videos son 720x1280 limpios; se recortan al 9:16 máximo sin texto y quedan mejor que cualquier TikTok del nicho. Pool final: **32 clips, 209,7 s**, después de tres filtros encadenados (texto quemado → collage → nitidez y exposición).
+- **Música: `music_db -9`** (`nastelbom-advertising`). La primera entrega salió a `-7`, que medido
+  sobre el habla real daba **−11,5 dB**, y Santiago pidió bajarla: quedó en **−13,5 dB**, el mismo
+  número que aprobó en [[mini-plaster-studio]]. Se corrigió **sin re-renderizar**: con `video.mp4`,
+  `vo.wav` y `music.wav` de las carpetas `_tmp` alcanza con rehacer la mezcla y remuxear con
+  `-c:v copy` (segundos por video, en vez de 20 minutos de tanda).
 - Quedó un **banco de 156 clips de TikTok** filtrados (55 con ventana limpia) en el scratchpad, por si hace falta variedad en una tanda futura.
 
 ## Lo que NO entra en el ad

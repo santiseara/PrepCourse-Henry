@@ -25,6 +25,10 @@ y **10 videos en español neutro**, con guiones clonados de los mejores de ellos
 - **Entregado** en `~/Desktop/christmas-stitch-kit/anuncios/` como `5-12 - N.mp4` y subido al Drive
   → Ebook Dami → Ebook Christmas Stitch Kit (LATAM) → Videos terminados.
 - Nueva página: `WIKI/christmas-stitch-kit.md`, enlazada en el índice.
+- **Corrección de Santiago (21:20): la música estaba fuerte.** De `music_db -7` (−11,5 dB sobre el
+  habla) a **`-9` (−13,5 dB)**, el nivel que ya había aprobado en [[mini-plaster-studio]]. Hecho
+  **sin re-renderizar**, rehaciendo la mezcla desde las carpetas `_tmp` y remuxeando con `-c:v copy`;
+  los 10 del Drive reemplazados.
 
 ## 2026-12-05 (VI) — Subtítulos sincronizados de verdad y silencios cortados (Emergency Medicine US)
 

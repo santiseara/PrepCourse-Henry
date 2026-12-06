@@ -1434,6 +1434,15 @@ Y la cuota del `2.5-flash-preview-tts` es de **10 pedidos por día por modelo**:
 agota en la voz 6 y hay que terminar con el `3.1-flash-tts-preview`. Mezclar los dos modelos **sí** se
 puede si después se mide el F0 por cepstrum y entra en el ±8 % (medido: 197-229 Hz, mediana 212).
 
+**6 · La música se corrige SIN re-renderizar la tanda.** Santiago pidió *"bajale un poco el volumen
+a la música"* con los diez ya entregados. No hace falta rehacer nada: las carpetas `_tmp` del render
+guardan `video.mp4` (el video terminado, mudo), `vo.wav` y `music.wav`. Se rehace la mezcla con el
+nuevo volumen y se remuxea con `-c:v copy`: **segundos por video** en vez de 20 minutos de tanda, y
+el video queda bit a bit igual. Después hay que **recomprimir y reemplazar los archivos del Drive**
+(el conector no cambia el contenido de un archivo: se manda a la papelera y se sube el nuevo).
+Nivel medido antes `-11,5 dB` sobre el habla (`music_db -7`), después **`-13,5 dB`** (`music_db -9`),
+que es el número que ya había aprobado en [[mini-plaster-studio]].
+
 **Bonus:** `gen_*_plans.py` toma la carpeta de trabajo por `sys.argv[1]`. Si se lo corre sin argumento
 tira `IndexError` y **los planes viejos quedan en su lugar**, así que la tanda se renderiza igual con la
 corrección sin aplicar. Siempre mirar la primera línea del log, no sólo los `OK`.

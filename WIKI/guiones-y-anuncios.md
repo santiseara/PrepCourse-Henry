@@ -370,6 +370,18 @@ La voz va atrasada, los subtítulos van muy acelerados. Y cortame los silencios.
   más de **0,26 s** se recorta a **0,11 s** (queda la respiración, se va el vacío), más el silencio
   del arranque y una cola de 0,22 s. En esta tanda se fueron **entre 1,3 y 5,7 s por video**, de
   38-47 s a 36-43 s, sin tocar la voz.
+- ⛔⛔ **El subtítulo va SIEMPRE en la capa de más arriba, y ninguna tarjeta puede pisar su franja.**
+  En el 7 no se veía un subtítulo hasta el final y la causa no era el tiempo: la **página del
+  protocolo** iba de y=180 a y=1480 sobre 1920, y la píldora vive en **1295-1470** — la tapaba
+  entera. Y en el montaje las tarjetas se superponían DESPUÉS de los subtítulos, o sea encima.
+  Dos reglas, las dos obligatorias: **el overlay del subtítulo es el último del filtro**, y
+  **ninguna pieza puede tener píxeles opacos entre y=1295 e y=1470**. Se comprueba en un segundo
+  sobre los PNG antes de montar: `(np.array(img)[1295:1470,:,3] > 40).mean()` tiene que dar ~0.
+  (De paso: la caja de la página ahora se recorta al contenido, no al alto fijo.)
+- ⚠️ **Si una tarjeta tapa la píldora, el control de OCR no lo canta: lo esconde.** Esos videos
+  devolvían *menos puntos medidos* (2 y 5 de 9) en vez de un error, porque donde no hay texto que
+  leer no hay nada que comparar. **Pocos puntos leídos = sospechar, no celebrar.**
+
 - 🔎 **El control es objetivo, no «a ojo»**: se sacan cuadros del mp4 terminado, se lee la píldora
   con Vision y se compara **contra el tiempo del guion**. Si no da 0,00 s en casi todos los puntos,
   no está listo. `OUTPUTS/scripts-vsl/control2.py`.

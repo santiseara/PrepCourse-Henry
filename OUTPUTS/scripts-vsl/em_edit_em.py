@@ -206,10 +206,12 @@ def montar(n):
     f.append("color=black@1:s=%dx520:d=1[sh];[sh]format=rgba,geq=r=0:g=0:b=0:a='min(190,(Y/520)*190)'[grad];" % W)
     f.append("[b1][grad]overlay=0:1400:format=auto[v0];")
     cur = 'v0'
-    f.append("[%d:v]format=rgba[sb];[%s][sb]overlay=0:0:format=auto[v1];" % (1, cur)); cur='v1'
+    # 5/12/2026: primero las tarjetas, el SUBTITULO ULTIMO. Al reves, la pagina del
+    # protocolo tapaba la pildora y el 7 se veia sin un solo subtitulo.
     for k,(p,a,b) in enumerate(tar):
         f.append("[%s][%d:v]overlay=0:0:enable='between(t,%s,%s)':format=auto[v%d];" % (cur, 2+k, a, b, k+2))
         cur = 'v%d' % (k+2)
+    f.append("[%d:v]format=rgba[sb];[%s][sb]overlay=0:0:format=auto[vS];" % (1, cur)); cur='vS'
     if hay_mus:
         f.append("[%d:a]volume=1.0[va];[%d:a]volume=0.085,atrim=0:%s,afade=t=out:st=%s:d=1.2[ma];[va][ma]amix=inputs=2:duration=first:dropout_transition=0[aout]" % (iv, iv+1, dur, dur-1.2))
         amap = '[aout]'

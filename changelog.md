@@ -43,6 +43,10 @@ Santiago: *"la voz va atrasada, los subtítulos van muy acelerados… y cortame 
   video**; la tanda quedó en 36-43 s.
 - **Control**: medido con Vision sobre los mp4 terminados — **desfase 0,00 s** en 8 de 10 videos,
   y los otros dos verificados a ojo, correctos.
+- **Segunda vuelta (Santiago: *"el 7 sigue sin subtítulos, por qué?"*)**: no era el tiempo sino la
+  capa — la página del protocolo tapaba la píldora, y las tarjetas se montaban ENCIMA de los
+  subtítulos. Ahora el subtítulo es el último overlay y ninguna pieza entra en la franja 1295-1470.
+  Afectaba al 4 y al 7; esos dos reemplazados en el Drive.
 - Los 10 corregidos **reemplazados en el Drive** (los anteriores a la papelera).
 - Siete reglas nuevas en [[guiones-y-anuncios]], scripts en `OUTPUTS/scripts-vsl/`.
 

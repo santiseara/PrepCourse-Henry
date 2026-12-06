@@ -215,14 +215,21 @@ def nota_puntaje(valor, etiqueta, y=380, salida=None):
     if salida: im.save(salida)
     return im
 
-def pagina(titulo, reconoces, gravedad, orden, nunca, antes, y=180, salida=None):
+def pagina(titulo, reconoces, gravedad, orden, nunca, antes, y=150, salida=None):
     """La pagina del protocolo, una por cuadro. Es lo que el ganador muestra al cerrar."""
     im = Image.new('RGBA', (W, H), (0,0,0,0)); d = ImageDraw.Draw(im)
-    ancho, alto = 900, 1300
+    # 5/12/2026: la pagina tiene que terminar ARRIBA de la pildora del subtitulo
+    # (la franja 1295-1470). Antes iba de 180 a 1480 y lo tapaba todo: en el 7 no
+    # se veia un solo subtitulo hasta el final. Alto y pasos se ajustan al contenido.
+    ancho, alto = 900, 1120
     x0 = (W-ancho)//2
     d.rounded_rectangle([x0, y+14, x0+ancho, y+alto+14], 30, fill=(0,0,0,100))
     d.rounded_rectangle([x0, y, x0+ancho, y+alto], 30, fill=BLANCO)
-    fr = f_med(24); ft = f_bold(52); fb = f_bold(32); fn = f_bold(28)
+    nlineas = len(reconoces) + len(gravedad) + len(orden) + len(nunca) + len(antes)
+    alto_util = alto - 150 - 40                     # titulo y margen de abajo
+    paso = min(48, max(34, int((alto_util - 5*62 - 30) / max(nlineas, 1))))
+    fsb  = min(32, max(23, paso - 16))
+    fr = f_med(24); ft = f_bold(52); fb = f_bold(fsb); fn = f_bold(min(28, fsb - 3))
     d.rounded_rectangle([x0, y, x0+ancho, y+120], 30, fill=AZUL)
     d.rectangle([x0, y+70, x0+ancho, y+120], fill=AZUL)
     d.text((x0+38, y+28), 'EMERGENCY MEDICINE - NO GUESSWORK', font=f_med(22), fill=(150,200,215,255))
@@ -231,26 +238,39 @@ def pagina(titulo, reconoces, gravedad, orden, nunca, antes, y=180, salida=None)
     def bloque(rot, lineas, col=TINTA, num=False, rotcol=GRIS):
         nonlocal yy
         d.text((x0+38, yy), rot.upper(), font=fr, fill=rotcol)
-        yy += 38
+        yy += 36
         for i, l in enumerate(lineas, 1):
             if num:
-                d.rounded_rectangle([x0+38, yy+2, x0+38+34, yy+36], 9, fill=ROJO)
+                d.rounded_rectangle([x0+38, yy+2, x0+38+paso-14, yy+paso-12], 9, fill=ROJO)
                 wn = medir(d, str(i), fn)[0]
-                d.text((x0+38+17-wn//2, yy+6), str(i), font=fn, fill=(255,255,255,255))
+                d.text((x0+38+(paso-14)//2-wn//2, yy+5), str(i), font=fn, fill=(255,255,255,255))
                 d.text((x0+90, yy+2), l, font=fb, fill=col)
             else:
-                d.ellipse([x0+40, yy+13, x0+54, yy+27], fill=col)
+                d.ellipse([x0+40, yy+paso//2-7, x0+54, yy+paso//2+7], fill=col)
                 d.text((x0+70, yy+2), l, font=fb, fill=TINTA)
-            yy += 48
-        yy += 24
+            yy += paso
+        yy += 22
     bloque('how it shows up', reconoces)
     bloque('how bad it is', gravedad)
     d.line([(x0+38, yy-12), (x0+ancho-38, yy-12)], fill=(228,228,232,255), width=3)
     bloque('the order', orden, num=True)
-    d.rounded_rectangle([x0+30, yy-10, x0+ancho-30, yy+len(nunca)*48+56], 20, fill=(253,235,232,255))
+    d.rounded_rectangle([x0+30, yy-10, x0+ancho-30, yy+len(nunca)*paso+54], 20, fill=(253,235,232,255))
     yy += 14
     bloque('never', nunca, col=ROJO, rotcol=ROJO)
     yy += 16
     bloque('before you hand over', antes)
+    # recorta la caja a lo que ocupa el contenido: nada de blanco de sobra
+    usado = yy + 26
+    if usado < y + alto:
+        rec = Image.new('RGBA', (W, H), (0,0,0,0)); dr = ImageDraw.Draw(rec)
+        dr.rounded_rectangle([x0, y+14, x0+ancho, usado+14], 30, fill=(0,0,0,100))
+        dr.rounded_rectangle([x0, y, x0+ancho, usado], 30, fill=BLANCO)
+        dr.rounded_rectangle([x0, y, x0+ancho, y+120], 30, fill=AZUL)
+        dr.rectangle([x0, y+70, x0+ancho, y+120], fill=AZUL)
+        contenido = im.crop((0, y+120, W, usado))
+        rec.paste(contenido, (0, y+120), contenido)
+        enc = im.crop((0, y, W, y+120))
+        rec.paste(enc, (0, y), enc)
+        im = rec
     if salida: im.save(salida)
     return im

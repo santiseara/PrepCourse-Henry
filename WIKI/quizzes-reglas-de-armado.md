@@ -1,5 +1,36 @@
 # Quizzes: reglas de armado (checklist viva)
 
+### ⛔ 2026-12-06 · "Igual que ellos" NO incluye lo que a ellos se les ve mal
+Santiago, a mitad del clon de [[vidas-pasadas]]: *"Pero que se vea bien, el de ellos algunas partes se ven medio mal"*.
+Clonar un embudo es clonar **el orden de las pantallas y la mecánica**, no su terminación. Antes de escribir el HTML
+hay que recorrer el original anotando **dónde se le ve el apuro**, porque esos son los arreglos gratis:
+- **Botones blancos sobre fondo oscuro.** Astranumerica pone 12 píldoras blancas para el mes: chillan y rompen la
+  piel mística de todo el resto. Van tarjetas del mismo material que el fondo, con borde de acento.
+- **Grilla con la última fila huérfana** (31 días en 7 columnas deja un tile solo). Se mantiene el ancho de celda
+  y se le da contexto arriba (el mes ya elegido) para que la fila corta no se lea como un error.
+- **Emoji pegado al texto** (`💰Dinero`, `💍Casado(a)/junto`). El emoji va en un chip de 40 px con gap propio.
+- **Media pantalla vacía debajo de las opciones.** O entra el contador de pasos, o entra el pie: el vacío se lee
+  como que la página no terminó de cargar.
+- **Listas en formato `(a)`** (`Casado(a)`, `Eu mesmo(a)`). En castellano se resuelve con el género que ya eligió
+  en la portada: `g('Casada','Casado')`. Es gratis y es la diferencia entre un formulario y una conversación.
+- **Aro de carga sin porcentaje.** Anillo con degradé, el número real y una lista que se va tildando.
+**Regla corta: se copia la estructura y se sube la terminación.** Y se anota cada defecto del original, porque el
+competidor que escala con eso mal hecho está dejando plata arriba de la mesa.
+
+### 🆕 2026-12-06 · La fecha de nacimiento se pide en CUATRO pantallas, no en una
+En [[vidas-pasadas]] el embudo entero son 9 pasos y **cuatro son la misma fecha**: mes → día → década → año.
+Parece relleno y es lo contrario: son cuatro clics que no cuestan nada de pensar, suben el compromiso antes de la
+primera pregunta incómoda y **permiten mostrar la década acotando el año** (10 botones en vez de 80). Un `<input
+type=date>` ahorra tres pantallas y mata el embudo.
+
+### 🆕 2026-12-06 · El dato que se deja con candado puede ser un NÚMERO, no un párrafo
+El cierre de Astranumerica muestra `7 – 1 – ?`: dos números calculados de la fecha a la vista y el tercero con
+candado. Es más barato y más fuerte que un párrafo borroneado: **se entiende de un vistazo, no hay que leer nada,
+y la persona ya vio que el sistema funciona** (los dos primeros salieron de su fecha real).
+- Los tres se calculan igual (`red()` sobre la suma de dígitos); el tercero solo no se muestra.
+- Va con `filter:blur()` sobre el dígito real **más** un 🔒 encima sin blur: si se blurea el candado también, se
+  lee como un error de render.
+
 ### ⛔ 2026-12-04 (5) · El tope real de ImpulTienda es ~800 KB, no 1,5 MB
 Santiago intentó pegar el quiz de [[mi-perro-ideal]] y le saltó **`TypeError: Failed to fetch (sb.impultienda.ar)`**. No es un error de HTML: es el **guardado contra Supabase que se cae por tamaño**.
 - Con **1,0 MB** falla. Con **773 KB** guarda sin chistar. Apuntar a **menos de 800 KB**, no al tope teórico.

@@ -1,3 +1,18 @@
+## 2026-12-06 — Quiz de Vidas Pasadas (clon argentino de Astranumerica)
+
+- Recorrido entero el quiz de `quiz.astranumerica.com/vidas-passadas` (Brasil, 1.541 anuncios activos):
+  9 pasos, carga, resultado con tres números (uno con candado) y cierre con VSL de VTurb.
+- Armado el clon argentino: **OUTPUTS/2026-12-06-quiz-vidas-pasadas-ar.html** (y el `.txt` para pegar en
+  ImpulTienda). 105 KB, copy propio en voseo, precio AR$ 16.999 / tachado $49.990 / 66 % OFF / 3 cuotas de $5.666.
+- Imágenes: hero generado con `gpt_image_2` (1 crédito, 2 variantes) y los dos retratos borroneados **reusados del
+  banco de Círculo Astral**, sin gastar créditos. Sello de garantía dibujado en SVG (el del banco decía 60 días).
+- Verificado: 11 pantallas, 0 desbordes a 390 px, 0 imágenes rotas, 0 errores de consola, los dos géneros, la
+  aritmética del precio y los CTAs a `/checkout`.
+- WIKI: nuevo tema `vidas-pasadas.md`; tres reglas nuevas en `quizzes-reglas-de-armado.md`
+  (terminación por encima del original, la fecha en cuatro pantallas, el candado sobre un número).
+- Carpeta de la oferta en `~/Desktop/Vidas Pasadas/` (landing + imagenes).
+- Pendiente: el VSL (hay `<template id="vsl-template">` esperando) y la tienda de ImpulTienda.
+
 ## 2026-12-06 — Caza de 5 quiz + 5 landings nuevas
 
 - Nuevo: `OUTPUTS/2026-12-06-caza-quiz-y-landings-nuevas.md` y `OUTPUTS/2026-12-06-links-biblioteca-caza.txt`.

@@ -7,7 +7,75 @@ precio y entrega. Una por ángulo, emparejada con su video.
 
 ---
 
-## LA PRINCIPAL (la que va en todos si querés arrancar con una sola)
+## ⭐ LA CORTA CON EMOJIS (la que va)
+
+### Inglés
+
+```
+🚨 180 emergency protocols for adults. One page each: how it shows up, what you order,
+and in what order — written for the hour you're actually using it.
+
+✅ 180 protocols, always the same layout
+✅ What NOT to do, in red, on every page
+✅ What has to be done before you hand over
+
+Plus pocket doses, 40 scores and scales, and the drip-rate calculator.
+$27, one payment. PDF in your inbox the second you pay.
+
+👉 Tap "Learn More" and see one page before you decide.
+```
+
+### Español (voseo)
+
+```
+🚨 180 protocolos de urgencias de adultos. Uno por página: cómo se presenta, qué pedís y en
+qué orden — escrito para la hora en la que de verdad lo estás usando.
+
+✅ 180 protocolos, siempre con la misma distribución
+✅ Lo que NO hay que hacer, en rojo, en cada página
+✅ Lo que tiene que estar hecho antes del pase
+
+Más las dosis de bolsillo, 40 scores y escalas, y la calculadora de goteos.
+27 dólares, pago único. El PDF te llega al mail apenas pagás.
+
+👉 Tocá en "Más información" y mirá una página antes de decidir.
+```
+
+### Variante A — el caso (inglés / español)
+
+```
+🚨 Tearing chest pain and an EKG that says inferior MI. If you antiplatelet him and it's a
+dissection, you just made it faster.
+
+180 protocols, one page each, in the order you actually do them 👉 Tap "Learn More".
+```
+
+```
+🚨 Dolor desgarrante y un ECG que dice IAM inferior. Si lo antiagregás y es una disección,
+lo acabás de acelerar.
+
+180 protocolos, uno por página, en el orden en que se hacen 👉 Tocá en "Más información".
+```
+
+### Variante B — el orden (inglés / español)
+
+```
+🚨 You don't need more information. You need the order.
+
+Which drug first, how much, over how many minutes, and what not to do — one page per
+protocol, 180 of them 👉 Tap "Learn More".
+```
+
+```
+🚨 No te falta información. Te falta un orden.
+
+Qué droga primero, cuánto, en cuántos minutos y qué no hay que hacer — una página por
+protocolo, 180 en total 👉 Tocá en "Más información".
+```
+
+---
+
+## LA LARGA, FORMATO DEL GANADOR (si querés probar su estructura de caso)
 
 ### Inglés
 

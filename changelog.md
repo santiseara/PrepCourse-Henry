@@ -6,6 +6,8 @@
   hora → caso en dos renglones → la pregunta del reflejo equivocado → el freno en una palabra →
   el orden numerado → el perdón → el puente → público, precio y entrega.
 - El precio va adentro del copy, como en los 143 del ganador y como en los videos.
+- **Agregada la versión corta con emojis** (la forma de la casa) tras su pedido: es la que va, y la
+  clonada del ganador queda como testeo. Regla nueva en [[guiones-y-anuncios]].
 
 ## 2026-12-05 (VII) — Christmas Stitch Kit: análisis del ganador y los 10 videos en español neutro
 

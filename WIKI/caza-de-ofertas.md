@@ -837,3 +837,68 @@ Leer anuncio por anuncio en la Biblioteca es lento y se come el límite de búsq
 6. **Un dominio que aparece con volumen parecido en CO, MX, AR y CL al mismo tiempo no es un mercado: es un embudo replicado por país.** Ahí está el whale (así salió Comunidad Reparando, ~1.200 ads).
 
 ⚠️ Si la landing devuelve `[BLOCKED: Cookie/query string data]`, no es el sitio: es la extensión. Se ve igual con una captura de pantalla.
+
+## Registro 06/12/2026 — buscar por el LINK, no solo por el texto
+
+Hallazgo que cambia el método (caza de 5 quiz + 5 landings, ver `OUTPUTS/2026-12-06-caza-quiz-y-landings-nuevas.md`):
+
+**1. La Biblioteca indexa el link del anuncio, no solo el copy.** Buscar `impultienda` como frase exacta devuelve 50.001 anuncios (el tope del contador). Buscar un dominio completo devuelve **el arsenal exacto de esa oferta**. Es la forma más barata que existe de contar: una consulta por dominio.
+
+**2. `keyword_unordered` funciona como Y lógico.** `impultienda adelgazar` = 139 anuncios que tienen las dos cosas. Sirve para cruzar **plataforma × nicho** y sacar el ruido de golpe.
+
+**3. Ordenar por impresiones totales entierra al faceless low ticket.** El que gasta mucho **por anuncio** es la clínica, la app (BetterMe, Noom) y el suplemento. El operador de infoproducto tiene muchos anuncios con pocas impresiones cada uno. → el orden por impresiones sirve para **medir**, no para **descubrir**.
+
+**4. El título de la pestaña del navegador delata el embudo entero.** En `flui-fascia` decía "Patitas · Test gratuito" (les quedó de otra oferta); en `higado-sano` el título **es** el anuncio: "El doctor revela: 3 alimentos que están matando tu hígado (El #3 te va a impactar)".
+
+**5. `/checkout` existe en todas las de Impultienda.** Atajo directo a precio, bonos y order bump sin caminar el quiz entero.
+
+**6. El corte de la Biblioteca.** Después de ~90 consultas devuelve `"edges":[]` con `has_next_page:true` y cursor válido: resultados vacíos pero el **contador sigue funcionando**. Si pasa, se pueden seguir midiendo dominios, no descubrir nuevos. Es el mismo corte del 05/12.
+
+**7. Siempre verificar físico vs digital abriendo la página.** En este barrido cayeron tres candidatas que por la Biblioteca parecían perfectas: `pulseofpotential.com` (2.416 ads, **16 meses**, 5 fanpages, nervio vago en inglés) resultó ser un **aparato** con "free shipping"; `mentralabs.co` ("Test gratis del zumbido en el oído") es un **frasco de suplemento**; `es.pelvitpet.com` (628 ads) es una **chaqueta para perro**. El filtro de envío (`shipping` / `envío`) en el texto de la landing las descarta en un segundo.
+
+### Huellas medidas el 06/12 (contadores reales)
+
+| Idioma | Huella | Anuncios activos | Nota |
+|---|---|---|---|
+| ES | quiz de 1 minuto | 2.077 | nueva |
+| ES | test de 1 minuto | 1.338 | cosechada el 05/12 |
+| ES | responde 5 preguntas | 321 | |
+| ES | hace el test | 265 | cosechada el 06/12 |
+| ES | test gratis de 1 minuto | 212 | |
+| EN | 60-second quiz | 8.722 | ruidosa: apps grandes |
+| EN | what your body needs | 6.041 | |
+| EN | 1-minute quiz | 6.492 | ruidosa |
+| EN | take the free quiz | 5.197 | ruidosa: seguros US |
+| EN | your personalized plan | 4.692 | |
+| EN | answer 3 quick questions | 3.701 | |
+| EN | **instant digital download** | 2.861 | **sin cosechar** |
+| EN | choose your age | 2.648 | el molde de peso |
+| EN | **sell digital products** | 2.406 | **sin cosechar** |
+| EN | law of attraction | 2.224 | todo marca personal |
+| EN | chair yoga for seniors | 1.738 | |
+| EN | vagus nerve reset | 644 | |
+| EN | manifest money | 467 | |
+| Plataforma | impultienda | 50.001 (tope) | la mina LATAM |
+| Plataforma | hotmart | 24.175 | linkea al checkout, no sirve para landings |
+| Plataforma | cakto | 6.402 | |
+| Plataforma | payhip | 1.706 | |
+| Plataforma | samcart | 701 | |
+| Plataforma | kirvano | 698 | |
+| Plataforma | digistore24 | 190 | |
+
+### Mecánicas nuevas que destapó esta caza
+
+- **VSL vertical personalizado por signo** (Astranumerica, 1.541 ads): el quiz de 7 pasos termina en un video 9:16 que arranca con la carta de tu signo. Uno por signo, fabricable con el stack de video IA.
+- **Un personaje conduce el quiz** (Hilo Rojo, "la Sensei"): a mitad de camino te habla por nombre. Sostiene 25 pantallas sin abandono.
+- **Resultado gratis abundante + bloqueo visual**: el retrato de la alma gemela sale tapado, pero te dan signo, elemento, inicial y vibración gratis.
+- **Advertorial embebido adentro del quiz** (MindRituals, pantalla 8 de 23).
+- **Doctoras inventadas, una por vertical** (MindRituals: "Dr. Olivia Higgins", "Olivia Williams").
+- **Post de Facebook falso como landing** (Yogur Bariátrico, 743 ads): cabecera de posteo, reacciones, y comentarios fabricados que hacen de copy (uno pregunta la objeción, otro la responde).
+- **Precio en USD con la conversión a la vista** (Cabello Pleno): "US$ 9.90 ≈ ARS 16.029 en tu moneda · tu banco hace la conversión". Una sola página para 18 países.
+- **Order bump que resuelve la objeción del producto principal** (MODO BESTIA: +AR$ 5.990 de recetas sobre un reto de AR$ 19.990 = +30 % de AOV).
+- **Bonos nombrados por la escena, no por el tema** (Matrimonio Blindado: "Después de la Pelea", "Lo Que Él No Te Dice").
+- **La edad de mayor a menor** (Plan Control 28: 55+ arriba de todo) y **"sin pastillas"** para posicionar el infoproducto contra el suplemento.
+- **Segmentación por situación en el paso 1** (El Reino del Amor) + **"100 % anónimo"** + contador social **en presente** ("2.861 personas están haciendo el test ahora").
+
+## Relacionado
+[[quizzes-reglas-de-armado]] · [[quiz-funnel]] · [[funnel-hacking]] · [[angulos-publicitarios]] · [[aumento-de-aov]]

@@ -199,6 +199,8 @@
 - ✅ [[prep-course-henry]] — Origen del repo: práctica del Prep Course de Henry.
 
 ## Outputs
+- [Caza 06/12 — 5 quiz + 5 landings nuevas](../OUTPUTS/2026-12-06-caza-quiz-y-landings-nuevas.md) — la Biblioteca indexa **el link**, así que buscar un dominio devuelve su arsenal exacto; quiz: Astranumerica (1.541 ads, quiz→**VSL vertical por signo**), Hilo Rojo (115, la Sensei conduce, AR$ 16.999), MindRituals (828, hipnosis en inglés), El Reino del Amor (64), Flui Fascia (35); landings: Yogur Bariátrico (743, **post de Facebook falso**), Ritual Rojo del Hígado (605), Domina Claude (140), MODO BESTIA (42), Matrimonio Blindado (13); 3 descartadas por físicas tras abrirlas · ver [[caza-de-ofertas]] · [[quiz-funnel]]
+- [Links de Biblioteca de la caza 06/12](../OUTPUTS/2026-12-06-links-biblioteca-caza.txt) — un link por oferta, listo para pegar
 - [Descripciones de los ads — Emergency Medicine US](../OUTPUTS/2026-12-06-descripciones-emergency-medicine-US.md) — 11 copies (1 principal + 1 por ángulo) en inglés y español, con la estructura de 8 pasos del ganador · ver [[guiones-y-anuncios]]
 - [Emergency Medicine: No Guesswork — la tanda de 10 videos US](../OUTPUTS/2026-12-05-registro-emergency-medicine.md) — los 10 ads montados: voces Orus por AI Studio, b-roll de TikTok (el del ganador no servía) y las tarjetas del ganador en inglés · ver [[guiones-y-anuncios]]
 - [Guardia Sin Dudas — radiografía de la oferta ganadora](../OUTPUTS/2026-12-05-analisis-guardia-sin-dudas.md) — ~330 ads activos, 143 copies únicos leídos: la guía PDF de 180 cuadros para médicos de guardia, corriendo en 7 mercados (ya con US$ 29), los 12 ángulos y los 3 formatos de video · ver [[caza-de-ofertas]] · [[guiones-y-anuncios]]

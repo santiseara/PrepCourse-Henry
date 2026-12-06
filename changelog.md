@@ -1,3 +1,14 @@
+## 2026-12-06 — Caza de 5 quiz + 5 landings nuevas
+
+- Nuevo: `OUTPUTS/2026-12-06-caza-quiz-y-landings-nuevas.md` y `OUTPUTS/2026-12-06-links-biblioteca-caza.txt`.
+- 10 ofertas nuevas verificadas una por una (arsenal medido por dominio, landing abierta, precio y bonos leídos en el checkout). Cruzadas contra `.ofertas-quemadas.txt` (108 dominios) y 418 dominios ya nombrados en la wiki o en outputs anteriores.
+  - Quiz: Astranumerica (1.541 ads), Hilo Rojo (115), MindRituals (828), El Reino del Amor (64), Flui Fascia (35). Bonus: Plan Control 28 (25), Cabello Pleno (18), Batido Mal-Aliento (9).
+  - Landings: Yogur Bariátrico (743), Ritual Rojo del Hígado (605), Domina Claude en 7 Días (140), MODO BESTIA (42), Matrimonio Blindado (13).
+- Descartadas tras abrirlas: `pulseofpotential.com` (2.416 ads y 16 meses, pero es un aparato físico), `mentralabs.co` (suplemento en frasco), `es.pelvitpet.com` (chaqueta para perro), `bellastra.store` (físico), `militapiadigital.online` (marca personal).
+- `WIKI/caza-de-ofertas.md`: registro del 06/12 con el hallazgo de que la Biblioteca indexa el link del anuncio, el Y lógico de `keyword_unordered`, por qué el orden por impresiones entierra al faceless low ticket, la tabla de 25 huellas medidas y las 10 mecánicas nuevas de la caza.
+- `OUTPUTS/.ofertas-quemadas.txt`: +26 dominios (incluida Cocina Resuelta, que Santiago avisó que ya hizo).
+- Pendiente: el barrido de landings en inglés. Huellas medidas y sin cosechar: `instant digital download` (2.861) y `sell digital products` (2.406). La Biblioteca cortó los resultados a mitad del barrido (mismo corte del 05/12).
+
 ## 2026-12-06 — Descripciones para los 10 ads de Emergency Medicine (US)
 
 - 11 copies en **inglés y español con voseo**: una principal y una por ángulo, emparejada con su

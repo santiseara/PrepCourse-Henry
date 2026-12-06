@@ -1,3 +1,12 @@
+## 2026-12-06 — Descripciones para los 10 ads de Emergency Medicine (US)
+
+- 11 copies en **inglés y español con voseo**: una principal y una por ángulo, emparejada con su
+  video. `OUTPUTS/2026-12-06-descripciones-emergency-medicine-US.md`
+- Clonan la estructura que [[guardia-sin-dudas]] repite en sus **143 copies únicos**: escena con
+  hora → caso en dos renglones → la pregunta del reflejo equivocado → el freno en una palabra →
+  el orden numerado → el perdón → el puente → público, precio y entrega.
+- El precio va adentro del copy, como en los 143 del ganador y como en los videos.
+
 ## 2026-12-05 (VII) — Christmas Stitch Kit: análisis del ganador y los 10 videos en español neutro
 
 Santiago pasó la biblioteca de `christmasstitchkit.impultienda.ar` y pidió el análisis de siempre

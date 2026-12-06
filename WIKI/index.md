@@ -199,6 +199,7 @@
 - ✅ [[prep-course-henry]] — Origen del repo: práctica del Prep Course de Henry.
 
 ## Outputs
+- [Descripciones de los ads — Emergency Medicine US](../OUTPUTS/2026-12-06-descripciones-emergency-medicine-US.md) — 11 copies (1 principal + 1 por ángulo) en inglés y español, con la estructura de 8 pasos del ganador · ver [[guiones-y-anuncios]]
 - [Emergency Medicine: No Guesswork — la tanda de 10 videos US](../OUTPUTS/2026-12-05-registro-emergency-medicine.md) — los 10 ads montados: voces Orus por AI Studio, b-roll de TikTok (el del ganador no servía) y las tarjetas del ganador en inglés · ver [[guiones-y-anuncios]]
 - [Guardia Sin Dudas — radiografía de la oferta ganadora](../OUTPUTS/2026-12-05-analisis-guardia-sin-dudas.md) — ~330 ads activos, 143 copies únicos leídos: la guía PDF de 180 cuadros para médicos de guardia, corriendo en 7 mercados (ya con US$ 29), los 12 ángulos y los 3 formatos de video · ver [[caza-de-ofertas]] · [[guiones-y-anuncios]]
 - [Emergency Medicine: No Guesswork — 10 guiones US](../OUTPUTS/2026-12-05-guiones-emergency-medicine-US.md) — la tanda de 10 en inglés US y español voseo, un ángulo y un formato distinto cada uno, $27 con ancla de $97 · ver [[internacionalizacion]]

@@ -17,13 +17,13 @@
   4. Media pantalla vacía debajo de las opciones. → "Paso N de 8" y pie compacto.
   5. Aro de carga pelado al 65 %. → anillo con degradé, porcentaje real y lista de 4 ítems que se van tildando.
 - **El pie legal de ellos no se clona:** la página lleva aviso de copyright propio de "Vidana Astranumerica" (INPI/Biblioteca Nacional) y datos de otra empresa real. El nuestro lleva marca propia y el descargo de entretenimiento.
-- **Aritmética del precio:** 16.999 ÷ 0,34 = 49.997 → tachado **$49.990**. Ahorro 32.991 = **66 % OFF**. Cuotas: 3 × $5.666. Los cuatro números cierran entre sí.
+- **Aritmética del precio:** ~~tachado $49.990 (66 % OFF)~~ → desde el 2026-12-07 el tachado es el **stack del VSL, $374.700** (270.000 + 29.900 + 44.900 + 29.900). Ahorro $357.701 = **95 % OFF**. Cuotas: 3 × $5.666.
 - **El retrato de vida pasada es regalo visual**, borroneado y con candado, "normalmente $33.998 · hoy GRATIS" (precio × 2, regla del 5/12). Las dos fotos salieron del banco de [[circulo-astral]]: cero créditos.
 - **Peso: 105 KB** con las 3 imágenes embebidas. Muy por debajo del tope de 800 KB de ImpulTienda.
 - Verificado: 11 pantallas, 0 desbordes a 390 px, 0 imágenes rotas, 0 errores de consola, los dos géneros, y los CTAs resueltos a `/checkout`.
 
 ## Preguntas abiertas
-- Falta el **VSL**: hasta que esté, `SEGUNDOS_OFERTA` queda en 0 y la oferta se destapa sola. Hay un `<template id="vsl-template">` esperando el `<iframe>`.
+- El **VSL está terminado** ([[vidas-pasadas-vsl]]) y la oferta del quiz ya está alineada a él (2026-12-07: Ritual de Saldo Kármico, stack $374.700 → $16.999, garantía de 30 días, `SEGUNDOS_OFERTA = 750`). Falta subirlo a Panda/VTurb y pegar el `<iframe>` en el `<template id="vsl-template">`.
 - Falta decidir la **tienda de ImpulTienda** (el checkout va relativo, así que funciona apenas se pegue).
 - Falta el **backend**: los 4 OTOs se clonan del molde de Scented Stones.
 

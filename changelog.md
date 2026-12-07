@@ -1,3 +1,8 @@
+## 2026-12-07 · VIDAS PASADAS: VSL terminado con subtítulos y quiz alineado
+- VSL: subtítulos quemados con el estilo del original (Montserrat SemiBold 36, caja translúcida, 2–3 palabras), 1.143 bloques con el texto exacto del guion. `~/Desktop/Vidas Pasadas/vsl/VSL-VIDAS-PASADAS.mp4`, 14:28.
+- Quiz: oferta alineada al VSL (Ritual de Saldo Kármico, stack $374.700 → $16.999, 3 regalos, garantía de 30 días) y `SEGUNDOS_OFERTA = 750`.
+- WIKI: `vidas-pasadas-vsl.md` (secciones 7 y 8, lo que falta) y `vidas-pasadas.md`.
+
 ## 2026-12-06 (4) — VSL de Vidas Pasadas MONTADO
 
 - **`VSL-VIDAS-PASADAS.mp4`: 14:28,65 · 720x1280 · 25 fps · 95 MB.** 169 cortes, los 169 clips

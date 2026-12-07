@@ -2,8 +2,8 @@
 
 > Clon argentino del VSL de Astranumerica para la oferta [[vidas-pasadas]].
 > **Palabra clave para retomar: `VIDAS PASADAS`.**
-> Estado al 2026-12-06 23:40: **el VSL está montado y armado — `VSL-VIDAS-PASADAS.mp4`, 14:28, 95 MB.**
-> Faltan los subtítulos quemados, el embed en el quiz y alinear la oferta del quiz al VSL.
+> Estado al 2026-12-07 00:00: **VSL TERMINADO con subtítulos — `VSL-VIDAS-PASADAS.mp4`, 14:28, 86 MB.**
+> Quiz ya alineado al VSL y con `SEGUNDOS_OFERTA = 750`. Sólo falta subir el video a Panda/VTurb y pegar el iframe.
 
 ## Qué pidió Santiago (textual)
 
@@ -117,17 +117,33 @@ Los tres scripts de la carpeta `plan/` hacen todo solos y se pueden correr las v
 - `plan/pegar.sh` — pega los 169 y les mete la voz. Tiene que dar ~869 s.
 - `plan/render.sh` — los 169 comandos, por si hay que mirar uno suelto.
 
+### 7 · Subtítulos — QUEMADOS (2026-12-07)
+Copia del estilo de ellos, medido en un cuadro del original: **Montserrat SemiBold 36 px** (en 720x1280), blanco,
+**caja negra translúcida** (`BorderStyle 3`, `&H70000000`, padding 9), centrados con `MarginV 232` (caen en y≈1030),
+**2–3 palabras por bloque** (corta en puntuación, en 3 palabras o en 17 caracteres). En minúscula normal, sin amarillo.
+- Tiempos: faster-whisper `small` con `word_timestamps` sobre `avatar-render/voz-final.m4a` → `plan/words.json`.
+- Texto: el **exacto** de `voz/b1..b6.txt`, alineado con `difflib`. Matchea el **95,1 %**; el resto se reparte a
+  prorrata del largo de cada palabra (regla §4h de [[vsl-reglas-de-armado]]). **1.143 bloques.**
+- Scripts: `plan/subs_whisper.py` y `plan/subs_armar.py` → `plan/subs.ass`. Quemado con `ass=` + `fontsdir=~/Library/Fonts`.
+- La Montserrat SemiBold se bajó del repo oficial a `~/Library/Fonts` (antes sólo estaba la ExtraBold).
+- El de antes quedó como `VSL-VIDAS-PASADAS-sin-subs.mp4`.
+- **Segundos clave**: el precio ("Hoy sale dieciséis mil…") en el **12:23**; "Abajo del video hay un botón" en el **12:30**.
+
+### 8 · Quiz alineado al VSL — HECHO (2026-12-07)
+`OUTPUTS/2026-12-06-quiz-vidas-pasadas-ar.html` (y las dos copias de `~/Desktop/Vidas Pasadas/landing/`):
+- Oferta = **El Ritual de Saldo Kármico de <nombre>**, stack con los valores del VSL: ritual $270.000 · Mapa incluido ·
+  Alivio de la Primera Noche $29.900 · Vínculos Kármicos $44.900 · Calendario de Días de Mayor Fuerza $29.900.
+- "Todo sumado: ~~$374.700~~" → **$16.999** · 95 % OFF · 3 cuotas de $5.666. `PRECIO_TACHADO = 374700`.
+- Garantía **de 7 a 30 días** ("apretón de manos"), también en el sello dibujado. Entrega: audio al instante, Mapa en hasta 24 h.
+- El retrato borroneado ya no es un "regalo" aparte (el VSL dice 3 regalos): pasa a ser "Adentro de tu Mapa".
+- `SEGUNDOS_OFERTA = 750`. Sin iframe la oferta se sigue destapando al toque, así que no rompe nada.
+
 ## Lo que FALTA (en orden)
 
-1. **Subtítulos quemados**, estilo de la casa. El texto exacto sale de `voz/b1..b6.txt`;
-   los tiempos, de faster-whisper sobre `avatar-render/voz-final.m4a` (`plan/ver.py` tiene el molde).
-2. **Pegar el embed en el quiz**: `OUTPUTS/2026-12-06-quiz-vidas-pasadas-ar.html`, adentro de
-   `<template id="vsl-template">`, y poner `SEGUNDOS_OFERTA` ≈ **780** (la oferta arranca cerca del
-   minuto 13 del VSL; hoy está en 0 porque no había video).
-3. **Deuda de coherencia**: el bloque de oferta del quiz todavía tiene bonos genéricos. Hay que
-   alinearlo al VSL: Ritual de Saldo Kármico + Mapa de las Vidas Pasadas + los 3 regalos
-   ($29.900 + $44.900 + $29.900), stack **$374.700 → $16.999** (o 3 cuotas de $5.666).
-4. **Subir la tanda terminada a Drive** (Ebook Dami), por la regla fija.
+1. **Subir `VSL-VIDAS-PASADAS.mp4` a Panda o VTurb** y pegar el `<iframe>` en `<template id="vsl-template">` del quiz.
+2. **Drive**: con 14 minutos no entra en el tope de 10 MB del conector (quedaría a ~90 kbps), así que queda en el Escritorio
+   para arrastrarlo a mano a `Ebook Dami`.
+3. Elegir la **tienda de ImpulTienda** y armar el **backend** (4 OTOs del molde de Scented Stones).
 
 ## Trampas que ya costaron tiempo (no repetirlas)
 

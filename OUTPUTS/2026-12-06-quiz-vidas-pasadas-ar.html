@@ -210,6 +210,9 @@ body{
   transform:rotate(45deg) translate(-1px,-1px)}
 .inc span{flex:1}
 .inc b{color:var(--oro2);font-weight:700}
+.inc .val{display:block;font-style:normal;font-size:.8rem;color:var(--mut2);margin-top:3px;letter-spacing:.02em}
+.vtot{font-size:.95rem;color:var(--mut)}
+.vtot s{color:var(--mut2);text-decoration-color:rgba(248,113,113,.8)}
 .precio{text-align:center;margin:4px 0 18px}
 .antes{font-size:1rem;color:var(--mut2);text-decoration:line-through;text-decoration-color:rgba(248,113,113,.8)}
 .hoy{font-family:Fraunces,serif;font-weight:900;font-size:3.05rem;line-height:1;margin:4px 0 6px;
@@ -309,9 +312,9 @@ const CONFIG = {
   MARCA          : 'Vidas Pasadas',
   EMPRESA        : 'Vidas Pasadas',
   PRECIO         : 16999,
-  PRECIO_TACHADO : 49990,         /* 16.999 ÷ 0,34 = 49.997 → 49.990 · ahorro 32.991 = 66% OFF */
+  PRECIO_TACHADO : 374700,        /* el stack del VSL: 270.000 + 29.900 + 44.900 + 29.900 = 374.700 · ahorro 357.701 = 95% OFF */
   CUOTAS         : 3,
-  SEGUNDOS_OFERTA: 0,             /* segundos de VSL antes de destapar la oferta. 0 = al toque (sin video todavía) */
+  SEGUNDOS_OFERTA: 750,           /* el VSL dice el precio en el 12:23 y "abajo del video hay un botón" en el 12:30. Sin embed, la oferta igual se destapa al toque */
   PIXEL_ID       : '',
   TERMINOS       : '#',
   PRIVACIDAD     : '#',
@@ -541,39 +544,43 @@ function pantallaFinal(){
   /* la oferta se arma aparte para poder destaparla con el reloj */
   window.__oferta = ''
     + '<div class="oferta">'
-    +   '<div class="ofKick">Tu lectura está lista</div>'
-    +   '<h3 class="ofTit">La <em>Lectura de Vida Pasada</em> de ' + esc(E.nombre) + '</h3>'
+    +   '<div class="ofKick">Tu cuenta ya está encontrada</div>'
+    +   '<h3 class="ofTit">El <em>Ritual de Saldo Kármico</em> de ' + esc(E.nombre) + '</h3>'
     +   '<div class="panel">'
     +     '<ul class="inc">'
-    +       '<li><span class="tk"></span><span>Tu <b>número kármico</b> revelado: el que te falta y el que explica el resto.</span></li>'
-    +       '<li><span class="tk"></span><span><b>Quién fuiste</b>: época, lugar y el papel que te tocó en esa vida.</span></li>'
-    +       '<li><span class="tk"></span><span>El <b>asunto que quedó abierto</b> y por qué vuelve siempre en ' + esc(areaTxt()) + '.</span></li>'
-    +       '<li><span class="tk"></span><span>Tu <b>retrato de vida pasada</b>, revelado con tu lectura.</span></li>'
-    +       '<li><span class="tk"></span><span>Los <b>3 pasos</b> para cortar el patrón que te viene frenando.</span></li>'
+    +       '<li><span class="tk"></span><span><b>Ritual de Saldo Kármico</b>: Elías encuentra todas las vidas que te siguen cobrando y cierra cada cuenta, una por una, a mano, en 24 horas.' + val(270000) + '</span></li>'
+    +       '<li><span class="tk"></span><span><b>Tu Mapa de las Vidas Pasadas</b>: tu número kármico, el nombre que llevaste en otra vida, por qué la cuenta vuelve siempre en ' + esc(areaTxt()) + ' y la prueba de cada cuenta cerrada.' + val(0) + '</span></li>'
+    +       '<li><span class="tk"></span><span><b>Regalo 1 · El Alivio de la Primera Noche</b>: un audio de 7 minutos para escuchar hoy mismo antes de dormir.' + val(29900) + '</span></li>'
+    +       '<li><span class="tk"></span><span><b>Regalo 2 · El Mapa de los Vínculos Kármicos</b>: quién de tu familia carga una cuenta vieja con vos.' + val(44900) + '</span></li>'
+    +       '<li><span class="tk"></span><span><b>Regalo 3 · El Calendario de tus Días de Mayor Fuerza</b>: el año entero, calculado desde tu fecha.' + val(29900) + '</span></li>'
     +     '</ul>'
     +     '<div class="regalo">'
-    +       '<div class="kk">Incluido hoy sin cargo</div>'
+    +       '<div class="kk">Adentro de tu Mapa</div>'
     +       '<h4>Tu retrato de vida pasada</h4>'
     +       '<div class="marco"><img src="' + ret + '" alt="" width="168" height="224"></div>'
-    +       '<div class="vale">Normalmente <s>' + pesos(CONFIG.PRECIO * 2) + '</s> &middot; hoy <b>GRATIS</b></div>'
+    +       '<div class="vale">Se revela con tu Mapa, junto a tu nombre de otra vida</div>'
     +     '</div>'
     +     '<div class="precio">'
-    +       '<div class="antes">' + pesos(CONFIG.PRECIO_TACHADO) + '</div>'
+    +       '<div class="vtot">Todo sumado: <s>' + pesos(CONFIG.PRECIO_TACHADO) + '</s></div>'
     +       '<div class="hoy">' + pesos(CONFIG.PRECIO) + '</div>'
     +       '<span class="ahorro">Ahorrás ' + pesos(ahorro) + ' · ' + off + '% OFF</span>'
     +       '<div class="cuotas">o <b>' + CONFIG.CUOTAS + ' cuotas de ' + pesos(cuota) + '</b> con Mercado Pago</div>'
     +     '</div>'
-    +     '<a class="btn oro js-cta" href="#">QUIERO MI LECTURA COMPLETA</a>'
-    +     '<div class="conf"><span>⚡ Acceso inmediato</span><span>🔒 Pago seguro</span><span>↩️ Garantía de 7 días</span></div>'
-    +     '<div class="gar"><svg class="selloSvg" viewBox="0 0 100 100" aria-hidden="true"><defs><linearGradient id="sg" x1="0" y1="0" x2="0" y2="1"><stop offset="0%" stop-color="#F7E2A8"/><stop offset="100%" stop-color="#C79A36"/></linearGradient></defs><circle cx="50" cy="50" r="46" fill="none" stroke="url(#sg)" stroke-width="3"/><circle cx="50" cy="50" r="39" fill="rgba(233,196,118,.12)" stroke="url(#sg)" stroke-width="1.4" stroke-dasharray="3 3"/><text x="50" y="45" text-anchor="middle" font-family="Fraunces,Georgia,serif" font-weight="900" font-size="30" fill="url(#sg)">7</text><text x="50" y="60" text-anchor="middle" font-family="Inter,sans-serif" font-weight="800" font-size="10.5" letter-spacing="1.2" fill="url(#sg)">DIAS</text><text x="50" y="73" text-anchor="middle" font-family="Inter,sans-serif" font-weight="700" font-size="7" letter-spacing=".8" fill="#A99CC4">GARANTIA</text></svg>'
-    +       '<p>Si leés tu informe y sentís que no te habla, <b>escribinos dentro de los 7 días</b> y te devolvemos cada peso. Sin explicaciones.</p></div>'
+    +     '<a class="btn oro js-cta" href="#">QUIERO MI RITUAL DE SALDO</a>'
+    +     '<div class="conf"><span>⚡ El audio, al instante</span><span>🔒 Pago seguro</span><span>↩️ Garantía de 30 días</span></div>'
+    +     '<div class="gar"><svg class="selloSvg" viewBox="0 0 100 100" aria-hidden="true"><defs><linearGradient id="sg" x1="0" y1="0" x2="0" y2="1"><stop offset="0%" stop-color="#F7E2A8"/><stop offset="100%" stop-color="#C79A36"/></linearGradient></defs><circle cx="50" cy="50" r="46" fill="none" stroke="url(#sg)" stroke-width="3"/><circle cx="50" cy="50" r="39" fill="rgba(233,196,118,.12)" stroke="url(#sg)" stroke-width="1.4" stroke-dasharray="3 3"/><text x="50" y="45" text-anchor="middle" font-family="Fraunces,Georgia,serif" font-weight="900" font-size="27" fill="url(#sg)">30</text><text x="50" y="60" text-anchor="middle" font-family="Inter,sans-serif" font-weight="800" font-size="10.5" letter-spacing="1.2" fill="url(#sg)">DIAS</text><text x="50" y="73" text-anchor="middle" font-family="Inter,sans-serif" font-weight="700" font-size="7" letter-spacing=".8" fill="#A99CC4">GARANTIA</text></svg>'
+    +       '<p><b>Garantía de apretón de manos.</b> Si en cualquier momento de los <b>30 días</b> sentís que no es para vos, escribinos y te devolvemos cada peso. Sin preguntas. Y los tres regalos te quedan igual.</p></div>'
     +   '</div>'
     +   '<p style="text-align:center;color:var(--mut2);font-size:.78rem;margin-top:16px;line-height:1.6">'
-    +     'Pago único · Sin suscripción · Lo recibís por mail al instante</p>'
+    +     'Pago único · Sin suscripción · El audio te llega al instante y tu Mapa, al mail en hasta 24 horas</p>'
     + '</div>';
 
   window.__retrato = ret;
   return h;
+}
+
+function val(n){
+  return '<em class="val">' + (n ? 'Valor ' + pesos(n) : 'Incluido') + '</em>';
 }
 
 function areaTxt(){

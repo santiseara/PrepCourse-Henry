@@ -16,7 +16,11 @@
 
 ## Dónde está TODO (carpeta durable)
 
-`~/Desktop/Vidas Pasadas/vsl/` — 933 MB. **Nada vive sólo en el scratchpad de la sesión.**
+⭐ **Desde el 2026-12-07: en `~/Desktop/Vidas Pasadas/vsl/` está SOLO `VSL-VIDAS-PASADAS.mp4`** (Santiago: *"Dejame solo
+el vsl en la carpeta, hay mil cosas y nc donde esta"*). Todo el taller de abajo vive en
+**`~/Desktop/Vidas Pasadas/.taller/vsl/`** (oculta en Finder). Las rutas del árbol son relativas a esa carpeta;
+ojo: `plan/pegar.sh` escribe su salida en `.taller/vsl/`, hay que mover el resultado a `vsl/` a mano.
+**Nada vive sólo en el scratchpad de la sesión.**
 
 ```
 vsl/
@@ -192,4 +196,4 @@ Copia del estilo de ellos, medido en un cuadro del original: **Montserrat SemiBo
 
 ## Fuentes
 - RAW/ — (ninguna; el material salió del VSL de la competencia, bajado del CDN de ConverteAI)
-- `~/Desktop/Vidas Pasadas/vsl/` — todos los archivos
+- `~/Desktop/Vidas Pasadas/.taller/vsl/` — todos los archivos de trabajo · `~/Desktop/Vidas Pasadas/vsl/` — sólo el VSL final

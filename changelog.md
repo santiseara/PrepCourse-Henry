@@ -1,3 +1,7 @@
+## 2026-12-07 · VSL: la carpeta del VSL lleva sólo el MP4 final
+- Vidas Pasadas: todo lo que no es `VSL-VIDAS-PASADAS.mp4` pasó a `~/Desktop/Vidas Pasadas/.taller/vsl/`.
+- Regla nueva en `vsl-reglas-de-armado.md` §0a-quinquies; rutas actualizadas en `vidas-pasadas-vsl.md`.
+
 ## 2026-12-07 · GUARDIA US: pospagos de Emergency Medicine armados en Impultienda
 - 3 OTOs elegidos y creados (Assistant $37, Pediatric Dose System $27, Winter Surge $18) con portada IA; 3 VSL de voz en off + b-roll (3:41 / 1:57 / 0:39).
 - Embudo "Disparar siempre": 6 páginas en HTML propio generadas desde una tabla (`pp_em_paginas.py`), descuentos de DS en $ fijo, ramas DS1→UP2 y DS2→UP3 conectadas, probado con el demo. Queda pausado.

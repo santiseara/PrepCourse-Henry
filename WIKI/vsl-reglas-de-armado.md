@@ -123,6 +123,12 @@ Seis bloques, 16:23 de avatar, y todo lo que sigue se hizo sin tocar el botón d
   filtro único de 60 capas, que es justo lo que tardó 8 horas en Calistenia), y **se lanza con `python3 -u`**:
   con la salida redirigida, Python la bufferea y el log queda vacío justo cuando hace falta mirarlo.
 
+## 0a-quinquies. 🆕 2026-12-07 · En la carpeta del VSL va SOLO el MP4 final
+Santiago, con Vidas Pasadas: *"Dejame solo el vsl en la carpeta, hay mil cosas y nc donde esta"*. En
+`~/Desktop/<oferta>/vsl/` queda **un solo archivo**: `VSL-<OFERTA>.mp4`. Guion, voces, renders del avatar, b-roll,
+placas, scripts, el original de la competencia y las versiones intermedias van a **`~/Desktop/<oferta>/.taller/vsl/`**
+(oculta en Finder), igual que la regla de `anuncios/`. Se arma así **desde el primer archivo**, no se ordena al final.
+
 ## 0a-quater. 🆕 2026-11-22 · La velocidad del VSL la fija Santiago, y arrastra tres cosas
 Sobre el VSL de Desparasitación Articular, ya aprobado: *"ponele velocidad 1.25, a todo el video, despues deja
 todo igual"*. De 15:35 pasó a **12:28** (236 ppm). **El default es velocidad natural**: el atempo no se pone solo,

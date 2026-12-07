@@ -1,3 +1,6 @@
+## 2026-12-07 · VSL: subtítulos y labios sincronizados (regla con control obligatorio)
+- `vsl-reglas-de-armado.md` §0a-sexies: causa del desfase (redondeo de cuadros acumulado en 169 clips, +0,56 s al final), regla de cuadros absolutos y control de 3 mediciones antes de entregar.
+
 ## 2026-12-07 · VSL: la carpeta del VSL lleva sólo el MP4 final
 - Vidas Pasadas: todo lo que no es `VSL-VIDAS-PASADAS.mp4` pasó a `~/Desktop/Vidas Pasadas/.taller/vsl/`.
 - Regla nueva en `vsl-reglas-de-armado.md` §0a-quinquies; rutas actualizadas en `vidas-pasadas-vsl.md`.

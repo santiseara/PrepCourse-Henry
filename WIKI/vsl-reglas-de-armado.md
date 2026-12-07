@@ -123,6 +123,23 @@ Seis bloques, 16:23 de avatar, y todo lo que sigue se hizo sin tocar el botón d
   filtro único de 60 capas, que es justo lo que tardó 8 horas en Calistenia), y **se lanza con `python3 -u`**:
   con la salida redirigida, Python la bufferea y el log queda vacío justo cuando hace falta mirarlo.
 
+## 0a-sexies. ⛔ 2026-12-07 · Subtítulos, labios y voz tienen que ir JUNTOS (problema repetido)
+Santiago, con Vidas Pasadas: *"fijate que los subtítulos están acelerados nuevamente. Siempre tenés el mismo problema.
+Guardalo en el cerebro: tienen que coordinar los subtítulos con los labios y lo que va diciendo el avatar."*
+- **Causa medida esta vez:** los subtítulos estaban bien contra la voz (desfase mediano −0,03 s), pero **la imagen se
+  corría**: 169 clips, cada uno con su duración redondeada a cuadros **por separado**, y el error se sumaba. Los labios
+  iban +0,08 s adelantados al 1:40 y **+0,56 s al 14:20** (el video mudo duraba 868,65 s contra 869,4 s de voz).
+- **Regla de armado:** los cortes se calculan en **cuadros absolutos** (`f0=round(t0*fps)`, `f1=round(t1*fps)`,
+  `frames=f1-f0`), nunca redondeando cada duración suelta. Mismo principio que la capa de subtítulos de
+  [[internacionalizacion]]: instantes absolutos, no duraciones acumuladas.
+- **Control obligatorio antes de entregar (los tres):**
+  1. duración del video mudo = duración de la voz (± 1 cuadro);
+  2. **labios:** en 4–5 ventanas de avatar repartidas (sobre todo las del final) comparar el cuadro del montaje contra
+     el render original del avatar → desfase ≤ 0,04 s;
+  3. **subtítulos:** el arranque de cada bloque contra el arranque real de la voz después de cada pausa
+     (`silencedetect`) → mediana dentro de ±0,05 s y sin tendencia a lo largo del video.
+- Si uno falla, no se entrega: se corrige y se vuelve a medir.
+
 ## 0a-quinquies. 🆕 2026-12-07 · En la carpeta del VSL va SOLO el MP4 final
 Santiago, con Vidas Pasadas: *"Dejame solo el vsl en la carpeta, hay mil cosas y nc donde esta"*. En
 `~/Desktop/<oferta>/vsl/` queda **un solo archivo**: `VSL-<OFERTA>.mp4`. Guion, voces, renders del avatar, b-roll,

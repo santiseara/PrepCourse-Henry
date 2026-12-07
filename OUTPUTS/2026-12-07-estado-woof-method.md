@@ -25,3 +25,17 @@ repetidos) y después 10 videos de testeo de 1:00-1:30 (los de ellos duran ~4 mi
    scratchpad, transcribir con faster-whisper, sacar hooks/patrones.
 2. Entregar el análisis. 3. Armar los 10 guiones (1:00-1:30, español neutro, hooks distintos).
 - 07/12: 10 guiones escritos (OUTPUTS/2026-12-07-guiones-metodo-guau.md), programa = solo «Método Guau». Próximo: OK de Santiago y producción de los videos.
+
+## Producción (07/12 tarde) — palabra clave WOOF
+- Santiago pidió: **5 terminados primero** (1-5) para revisar; los otros 5 recién después de sus ajustes.
+- Voces: ~/Desktop/woof-method/anuncios/work/voz/final/*.mp3 (Despina/Orus, Gemini).
+- HeyGen: 11 renders Avatar IV 720p LISTOS (g01, g02o, g02t, g03…g10). Bajados 1-5 a
+  ~/Desktop/woof-method/anuncios/work/heygen/. IDs de proyecto de los 6-10:
+  g06 0e1aec2505894316b46515669a40a764 · g07 6940136e4d304b159dd0393164c77650 ·
+  g08 2665291d50b84ee0afa19c4b994d49d3 · g09 eb57824f7b5843cca847e13098903453 · g10 83f35b77122b464a9c8dbd956c70355e
+- B-roll: ids de TikTok sacados de las páginas de tag en Chrome (tikwm search está con captcha),
+  bajados con dl_tikwm.py y filtrados con filtro_pool_campo.py → scratchpad woof/pool. Excluidos a mano:
+  work/broll_excluir.json.
+- Editor: OUTPUTS/scripts-vsl/edit_guau.py + gen_guau_plans.py (planes en work/planes/). Video 2 alterna
+  dueña/entrenador con work/g02_cortes.json.
+- Próximo: render 1-5 → control → entregar en ~/Desktop/woof-method/anuncios/ → ajustes → 6-10.

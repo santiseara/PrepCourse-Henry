@@ -17,6 +17,21 @@ Análisis completo, hooks y plan de la tanda de 10: `OUTPUTS/2026-12-07-analisis
 Estado y palabra clave **WOOF**: `OUTPUTS/2026-12-07-estado-woof-method.md`.
 - 07/12: la Biblioteca frenó la cuenta (lista vacía, contador vivo) por la caza del día; volvió sola **~2 h 20 min después** del primer vacío (12:40 → 15:03), con reintentos de una búsqueda cada 10 min.
 
+### Producción en HeyGen (07/12/2026)
+- **HeyGen web toma de a ~2 renders por vez.** Si mandás más, muestra «Creando tu video» igual pero
+  el proyecto queda en **Borrador** sin generarse. Regla: mandar de a 2 y confirmar en
+  Proyectos → Video de Avatar que aparezca «N % Listo»; los Avatar IV de 1 min tardan ~2 min.
+- **Audio propio sin input de archivo:** inyectar un `input[type=file]` propio, cargarle el mp3 con
+  file_upload y parchear `HTMLInputElement.prototype.click` para que el input de HeyGen tome ese
+  archivo (sin abrir nunca el selector del sistema si el propio está vacío).
+- **Descargas:** Chrome bloquea las descargas automáticas repetidas de app.heygen.com (sale
+  «Descargado» y no llega nada). Lo que anda: botón inyectado que con un clic real copia la URL del
+  `<video>` al portapapeles, y `curl` desde la terminal leyendo `pbpaste` (sin imprimir la URL).
+- **Elegir avatar:** en /avatar-video/new el selector de arriba («GUAU pNN ⌄») es lo más seguro;
+  buscar la tarjeta en «Mis avatares» por texto puede agarrar la vecina.
+- **tikwm search** pide captcha (Cloudflare) desde diciembre: los ids salen de tiktok.com/tag/<tag>
+  en Chrome (≈60 por tag) y la descarga por id con tikwm sigue andando.
+
 ## Preguntas abiertas
 - Mecanismo: decidido 07/12, el programa se llama solo «Método Guau» (no "Reto Nivel Perro de Servicio").
 - ¿El quiz va a ImpulTienda como los demás?

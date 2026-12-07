@@ -1,7 +1,13 @@
+## 2026-12-07 (noche) — MÉTODO GUAU: producción
+- HeyGen: 11 renders Avatar IV; reglas de concurrencia y descarga en WIKI/metodo-guau.md. Editor edit_guau.py.
+
 ## 2026-12-07 · Skill «renovacion-creativos» instalada
 - Copiada de `~/Downloads/skill-renovacion-creativos.zip` a `~/.claude/skills/renovacion-creativos/`; scripts revisados (Meta solo lectura, ApiMart, catbox para referencias locales). yt-dlp instalado.
 - SKILL.md con sección «Ajustes del segundo cerebro» (WIKI y memoria mandan, carpeta `~/Desktop/<oferta>/renovaciones/`, conectores primero).
 - WIKI `renovacion-de-creativos.md` con la sección de la skill + índice.
+
+## 2026-12-07 (noche) — MÉTODO GUAU: producción
+- HeyGen: 11 renders Avatar IV; reglas de concurrencia y descarga en WIKI/metodo-guau.md. Editor edit_guau.py.
 
 ## 2026-12-07 · MÉTODO GUAU: análisis de los ads de Woof Method
 - 115 ads activos raspados (64 videos / 53 creativos, 51 estáticos de hoy), 10 videos bajados al scratchpad y transcriptos.

@@ -10,7 +10,7 @@ import difflib, json, os, random, re, shutil, subprocess, sys
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 import em_gfx as gfx
 
-RAIZ = '/Users/santiagoseara/Desktop/emergency-medicine/pospagos'
+RAIZ = '/Users/santiagoseara/Desktop/emergency-medicine/.pospagos-trabajo'
 WORK = RAIZ + '/work'
 ADS  = '/Users/santiagoseara/Desktop/emergency-medicine/anuncios/work'
 FF   = os.path.expanduser('~/bin/ffmpeg')

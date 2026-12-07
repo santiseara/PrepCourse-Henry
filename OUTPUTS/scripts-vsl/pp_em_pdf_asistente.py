@@ -8,7 +8,7 @@ Uso: python3 pp_em_pdf_asistente.py salida.pdf
 """
 import html, os, subprocess, sys, tempfile
 
-ACT = open('/Users/santiagoseara/Desktop/emergency-medicine/pospagos/operator/asistente-instrucciones.txt').read().strip()
+ACT = open('/Users/santiagoseara/Desktop/emergency-medicine/.pospagos-trabajo/operator/asistente-instrucciones.txt').read().strip()
 ACT = ACT + "\n\nReply now only with: \"Ready. Tell me the case: age, sex, vitals, key labs, current drugs, and your question.\""
 
 P = [

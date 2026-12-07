@@ -68,5 +68,5 @@ Los diez, recomprimidos a ~6,8 MB y nombrados por el arranque de su hook:
 
 - DS1→UP2 y DS2→UP3 conectados en las dos ramas; recorrido entero probado con "Compartir demo" hasta la página de gracias.
 - Entregables: el PDF del asistente (texto de activación + 50 Case Prompts, 18 págs) y el de pediatría (tabla por peso de 9 bandas calculada + 60 cards, 72 págs) **los hice yo** y reemplazaron a los de la IA. Winter Surge quedó el de la IA (25 cards + hoja de triage: cumple lo que promete el VSL, pero es genérico).
-- Archivos: `~/Desktop/emergency-medicine/pospagos/` (`P1-3.mp4`, `paginas/`, `entregables/`, `web/urls.json`, `guiones-vsl-pospagos.md`). Scripts: `OUTPUTS/scripts-vsl/pp_em_*.py`. Guiones: [2026-12-07-vsl-pospagos-emergency-medicine.md](2026-12-07-vsl-pospagos-emergency-medicine.md).
+- Archivos: `~/Desktop/emergency-medicine/pospagos/` solo los 3 VSL finales; todo el material de trabajo (`paginas/`, `entregables/`, `web/urls.json`, `work/`, `operator/`) en `~/Desktop/emergency-medicine/.pospagos-trabajo/`. Scripts: `OUTPUTS/scripts-vsl/pp_em_*.py`. Guiones: [2026-12-07-vsl-pospagos-emergency-medicine.md](2026-12-07-vsl-pospagos-emergency-medicine.md).
 - **Pendiente de Santiago:** revisar las dosis de pediatría antes de activar · subir los 3 VSL al Drive (el conector no estaba autenticado y el VSL1/VSL2 pasan el tope) · activar el embudo.

@@ -36,18 +36,24 @@ Santiago: *"Creá vos la tienda en ImpulTienda y hacé todo, meté el quiz, cre�
   - *Regalo 2 · El Mapa de los Vínculos Kármicos* (10 págs.): tabla 9×9 con 5 tipos de vínculo y un gesto para cada uno.
   - *Regalo 3 · El Calendario de tus Días de Mayor Fuerza 2027* (12 págs.): días calculados de verdad (número del día = tu número)
     y días de cierre (número anterior al tuyo).
-- **Regalo 1 · El Alivio de la Primera Noche (audio)**: guion en `.taller/producto/audio/b1..b4.txt`, voz Orus con
-  `gemini-2.5-flash-preview-tts`. Listos b1, b2, b3 y b4a (97–99 % de palabras). **Falta `b4b` (el cierre, 75 palabras)**:
-  el TTS se colgó dos veces (655 s de casi silencio) y se agotó la **cuota gratis diaria (10 pedidos por día)** del 2.5;
-  el 3.1 devolvió vacío. Al retomar: generar `b4b` con el 2.5, verificar con whisper y pegar los 5 bloques.
-  Ojo: los bloques suman ~9:50 y el VSL promete **7 minutos**: recortar pausas largas a ~1,2 s para llegar a ~7:30.
-- **Tienda**: NO creada. Claude in Chrome no estaba conectado en la sesión. Falta: tienda es-AR en ARS con Mercado Pago,
-  pegar el quiz en *Diseño de tienda → Contenido → HTML propio*, subir los 3 PDFs + el audio y cargar los regalos en
-  *Diseño de ebooks* con sus valores (29.900 / 44.900 / 29.900).
+- **Regalo 1 · El Alivio de la Primera Noche (audio)** — TERMINADO (2026-12-07): `producto/Regalo 1 - El Alivio de la Primera Noche.mp3`,
+  **9:01**, voz Orus con `gemini-2.5-flash-preview-tts`. El cierre que faltaba: `b4b.wav` (el intento colgado) traía la voz bien
+  hasta "sólo estaba tapado" (se cortó en 34 s) y las últimas 4 frases (`b4c`) salieron de **AI Studio web**, que tiene cuota
+  aparte de la API (la del 2.5 flash y la del 2.5 pro estaban en 429). Pausas recortadas a 1,2 s: 10:36 → 9:01.
+  También hay `Regalo 1 - El Alivio de la Primera Noche.mp4` (tapa fija + audio, 7,5 MB) y `Regalo 1 - tapa.jpg`.
+- **Tienda — CREADA (2026-12-07)**: **`tu-vida-pasada.impultienda.ar`** (`vidas-pasadas` estaba tomado), es-AR, pesos,
+  mail de soporte **losebooksvirtuales@gmail.com** (lo eligió Santiago).
+  - Quiz pegado en *Contenido → HTML propio* (108.927 caracteres) y verificado en vivo; `/checkout` da 200 ("Checkout - Vidas Pasadas").
+  - Principal: *Ritual de Saldo Kármico + Mapa de las Vidas Pasadas*, **$16.999** tachado **$374.700**, PDF y tapa subidos → "Listo".
+  - Bonos con su valor: Regalo 1 ($29.900), Regalo 2 ($44.900, PDF + tapa), Regalo 3 ($29.900, PDF + tapa). Tapas = 1ª página del PDF (`sips`).
+  - ⚠️ **Regalo 1 sin archivo**: el bono no acepta audio y Recursos no acepta MP3. El MP4 en Recursos dio *Failed to fetch* y la
+    extensión de Chrome se cortó 3 veces con `file_upload` de 5–7 MB. Falta arrastrar a mano `producto/Regalo 1 - El Alivio de la Primera Noche.mp4`
+    a *Diseño → Recursos* y pegar su URL en el *Link de descarga externa* del Regalo 1 (o un link de Drive público).
+  - **Pagos y pixel: SIN configurar a propósito** (Santiago: *"No, eso dejalo sin"*). El diagnóstico marca esos dos en rojo.
 
 ## Preguntas abiertas
 - El **VSL está terminado** ([[vidas-pasadas-vsl]]) y la oferta del quiz ya está alineada a él (2026-12-07: Ritual de Saldo Kármico, stack $374.700 → $16.999, garantía de 30 días, `SEGUNDOS_OFERTA = 572` con el VSL de 10:58). Falta subirlo a Panda/VTurb y pegar el `<iframe>` en el `<template id="vsl-template">`.
-- Falta decidir la **tienda de ImpulTienda** (el checkout va relativo, así que funciona apenas se pegue).
+- Tienda creada: `tu-vida-pasada.impultienda.ar`. Faltan el archivo del Regalo 1, los pagos y el pixel (estos dos, cuando Santiago diga).
 - Falta el **backend**: los 4 OTOs se clonan del molde de Scented Stones.
 
 ## Relacionado

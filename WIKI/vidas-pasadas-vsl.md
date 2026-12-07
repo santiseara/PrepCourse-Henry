@@ -178,7 +178,7 @@ Todo en `.taller/vsl/plan2/`: `master.py` → `subs2.py` → `timeline2.py` → 
 1. **Subir `VSL-VIDAS-PASADAS.mp4` a Panda o VTurb** y pegar el `<iframe>` en `<template id="vsl-template">` del quiz.
 2. **Drive**: con 14 minutos no entra en el tope de 10 MB del conector (quedaría a ~90 kbps), así que queda en el Escritorio
    para arrastrarlo a mano a `Ebook Dami`.
-3. Elegir la **tienda de ImpulTienda** y armar el **backend** (4 OTOs del molde de Scented Stones).
+3. Tienda creada (`tu-vida-pasada.impultienda.ar`, ver [[vidas-pasadas]]). Falta el **backend** (4 OTOs del molde de Scented Stones).
 
 ## Trampas que ya costaron tiempo (no repetirlas)
 

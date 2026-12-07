@@ -1,3 +1,8 @@
+## 2026-12-07 · VIDAS PASADAS: tienda creada en ImpulTienda y audio del Regalo 1 terminado
+- `tu-vida-pasada.impultienda.ar`: quiz pegado y en vivo, principal $16.999 (tachado $374.700) con PDF, 3 bonos con valores, PDFs y tapas.
+- Audio del Regalo 1 (9:01): cierre generado en AI Studio web (cuota aparte de la API). Falta subir su MP4 a Recursos a mano.
+- Pagos y pixel sin configurar, por pedido de Santiago.
+
 ## 2026-12-07 · VIDAS PASADAS: embed de Panda en el quiz y los 3 ebooks
 - Quiz con el iframe de Panda y la oferta disparada por `panda_timeupdate` (572 s).
 - Ebooks: Mapa de las Vidas Pasadas, Vínculos Kármicos y Calendario 2027 (`producto/`). Audio del Regalo 1 a falta del cierre (cuota de TTS).

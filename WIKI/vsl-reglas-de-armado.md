@@ -140,6 +140,21 @@ Guardalo en el cerebro: tienen que coordinar los subtítulos con los labios y lo
      (`silencedetect`) → mediana dentro de ±0,05 s y sin tendencia a lo largo del video.
 - Si uno falla, no se entrega: se corrige y se vuelve a medir.
 
+**🆕 Segunda vuelta, mismo día (Santiago: *"los subtítulos van rapidísimo… terminan adelantándose un montón… ponelos vos"*):**
+- **Causa real:** los tiempos de whisper venían del audio de `avatar-full`, que tiene **huecos de ~0,8 s entre bloques de HeyGen
+  marcados sólo por timestamp**. Whisper (PyAV) los pierde al decodificar: cada bloque nuevo sumaba ~0,7 s de adelanto
+  (+0,7 s al minuto 2, +2 s al 5, +3 s al final). Pasar esos tiempos por el mapa de cortes arrastró el error.
+- ⛔ **Mi control anterior era circular**: comparaba cada arranque de voz con el subtítulo *más cercano*. Con subtítulos
+  cada 0,6 s siempre hay uno cerca, así que daba "mediana 0" con 3 s de error. **No sirve; no usarlo más.**
+- **Regla:** los subtítulos se sacan **transcribiendo el audio del video FINAL** (o del master ya cortado), extraído con
+  ffmpeg a WAV. Nunca con tiempos de otro audio pasados por un mapa.
+- **Control obligatorio (no circular):** `plan2/verificar_subs.py subs.ass 40` en [[vidas-pasadas-vsl]]. Para 40 subtítulos
+  repartidos, recorta el audio en ±2–3 s alrededor del arranque, lo transcribe suelto y mide cuándo suena su primera palabra.
+  Tiene que dar **mediana ≤ 0,10 s, sin tendencia del principio al final** y ≥ 90 % encontrados. Acá: v2 daba +0,72 s
+  y subiendo; v3 da **+0,04 s** parejo.
+- **Ritmo:** a ~270 ppm los bloques de 2–3 palabras cambian cada 0,6 s y "van rapidísimo". Con voz rápida, bloques de
+  **3–4 palabras (≤ 22 caracteres)**.
+
 ## 0a-septies. 🆕 2026-12-07 · B-roll del VSL de la competencia: encuadrar, no blurear
 Santiago: *"podés utilizar los de ellos blurreando los subtítulos y poniendo los nuestros… van a quedar mejor que todo imágenes"*.
 - **Blurear la franja del subtítulo de ellos queda mal**: la caja borroneada asoma como una franja fantasma a los costados del nuestro.

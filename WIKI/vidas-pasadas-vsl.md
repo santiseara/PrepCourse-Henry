@@ -167,7 +167,10 @@ Todo en `.taller/vsl/plan2/`: `master.py` → `subs2.py` → `timeline2.py` → 
     Su caja queda fuera de cuadro y la imagen sigue nítida en el celular.
 - **Proporción v2**: avatar **38 %** (52 ventanas: arranque, cada dos párrafos, toda la oferta del precio, la garantía y el cierre),
   video de ellos 41 %, placas nuestras 16 %, imágenes fijas 4,5 %. 202 cortes en cuadros absolutos.
-- Precio en el **9:22**, "abajo del video hay un botón" en el **9:28** → `SEGUNDOS_OFERTA = 570` en el quiz.
+- **v3 (subtítulos rehechos)**: el v2 tenía los subtítulos cada vez más adelantados (hasta +3 s). Se transcribió el audio
+  del master (`whisper_master.py` → `words_master.json`) y `subs2.py` ya no usa mapa. Bloques de 3–4 palabras.
+  Verificado con `verificar_subs.py`: mediana +0,04 s en 38/40. Sólo se volvió a quemar: el montaje no cambió.
+- Precio en el **9:25**, "abajo del video hay un botón" en el **9:31** → `SEGUNDOS_OFERTA = 572` en el quiz.
 - El v1 quedó en `.taller/vsl/VSL-VIDAS-PASADAS-v1.mp4`.
 
 ## Lo que FALTA (en orden)

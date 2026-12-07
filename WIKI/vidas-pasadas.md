@@ -23,7 +23,7 @@
 - Verificado: 11 pantallas, 0 desbordes a 390 px, 0 imágenes rotas, 0 errores de consola, los dos géneros, y los CTAs resueltos a `/checkout`.
 
 ## Preguntas abiertas
-- El **VSL está terminado** ([[vidas-pasadas-vsl]]) y la oferta del quiz ya está alineada a él (2026-12-07: Ritual de Saldo Kármico, stack $374.700 → $16.999, garantía de 30 días, `SEGUNDOS_OFERTA = 570` con el VSL v2 de 10:58). Falta subirlo a Panda/VTurb y pegar el `<iframe>` en el `<template id="vsl-template">`.
+- El **VSL está terminado** ([[vidas-pasadas-vsl]]) y la oferta del quiz ya está alineada a él (2026-12-07: Ritual de Saldo Kármico, stack $374.700 → $16.999, garantía de 30 días, `SEGUNDOS_OFERTA = 572` con el VSL de 10:58). Falta subirlo a Panda/VTurb y pegar el `<iframe>` en el `<template id="vsl-template">`.
 - Falta decidir la **tienda de ImpulTienda** (el checkout va relativo, así que funciona apenas se pegue).
 - Falta el **backend**: los 4 OTOs se clonan del molde de Scented Stones.
 

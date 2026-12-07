@@ -1,3 +1,8 @@
+## 2026-12-07 · VIDAS PASADAS: subtítulos del VSL rehechos desde el audio final
+- Causa: huecos entre bloques de HeyGen perdidos por whisper (+0,7 s por bloque). Control anterior era circular.
+- Subtítulos nuevos transcribiendo el master, 3–4 palabras, verificador independiente (mediana +0,04 s). Quiz a 572 s.
+- `vsl-reglas-de-armado.md` §0a-sexies ampliada; `vidas-pasadas-vsl.md` §9.
+
 ## 2026-12-07 · VIDAS PASADAS: VSL v2 (10:58)
 - Silencios recortados en voz y avatar con el mismo corte y ×1,05; avatar 38 %, b-roll en video del VSL de ellos (encuadrado por arriba de su subtítulo), labios y subtítulos medidos.
 - Quiz: `SEGUNDOS_OFERTA = 570`.

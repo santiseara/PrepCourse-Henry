@@ -1,3 +1,16 @@
+## 2026-12-06 (4) — VSL de Vidas Pasadas MONTADO
+
+- **`VSL-VIDAS-PASADAS.mp4`: 14:28,65 · 720x1280 · 25 fps · 95 MB.** 169 cortes, los 169 clips
+  verificados contra su duración esperada.
+- 🐞 Se encontró y arregló un bug que arruinaba todos los clips: **`zoompan` con `-loop 1` genera
+  `d` cuadros por CADA cuadro de entrada**, así que un clip de 5 s salía de 650 s. Sin `-loop`,
+  con una sola imagen y `-frames:v N`. De paso quedó ~40x más rápido: los 169 en 2 minutos.
+- Quedan en `plan/`: `seguir.sh` (renderiza sólo lo que falta), `pegar.sh` (pega y muxea) y
+  `render.sh`. Se pueden correr las veces que haga falta.
+- Palabra clave unificada para toda la oferta: **VIDAS PASADAS** (guardada también en la memoria).
+- Falta: subtítulos quemados, embed en el quiz con `SEGUNDOS_OFERTA` ≈ 780, alinear la oferta del
+  quiz al stack del VSL, y subir a Drive.
+
 ## 2026-12-06 (3) — VSL de Vidas Pasadas: voz, avatar, b-roll y placas listos
 
 - **Voz**: Google AI Studio, Gemini 3.8 Flash TTS, voz **Orus** con estilo rioplatense en

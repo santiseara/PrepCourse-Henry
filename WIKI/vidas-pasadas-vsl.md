@@ -1,9 +1,9 @@
 # VSL de Vidas Pasadas (Argentina)
 
 > Clon argentino del VSL de Astranumerica para la oferta [[vidas-pasadas]].
-> **Palabra clave para retomar: `VIDAS PASADAS VSL`.**
-> Estado al 2026-12-06 23:10: voz lista, avatar renderizado entero, b-roll y placas listas,
-> **falta el montaje final, los subtítulos y pegar el embed en el quiz.**
+> **Palabra clave para retomar: `VIDAS PASADAS`.**
+> Estado al 2026-12-06 23:40: **el VSL está montado y armado — `VSL-VIDAS-PASADAS.mp4`, 14:28, 95 MB.**
+> Faltan los subtítulos quemados, el embed en el quiz y alinear la oferta del quiz al VSL.
 
 ## Qué pidió Santiago (textual)
 
@@ -100,42 +100,34 @@ como 116–120 en estilo fotográfico, con "a woman in her late fifties" para qu
 24 HORAS y garantía · ámbar = la oferta · violeta = lo místico.
 El script que las genera está dentro de la historia de la sesión; el resultado está en `placas/`.
 
-### 6 · Montaje — EN CURSO (acá quedó)
-`plan/timeline.json`: **169 cortes**, sin huecos, 869,34 s de 869,44.
+### 6 · Montaje — HECHO
+`plan/timeline.json`: **169 cortes**, sin huecos.
 - **avatar 120 s (14 %)** · **imágenes 606 s (70 %)** · **placas 144 s (17 %)**
   → casi la misma proporción que el VSL de ellos.
 - Ventanas de avatar a cámara (relativas al arranque de cada bloque):
   b1 `0–15` y `96–106` · b2 `0–8`, `80–88` · b3 `0–8`, `76–84` · b4 `0–8`, `86–94` ·
   b5 `0–8`, `70–78`, `138–148.5` (la revelación del precio va a cámara) · b6 `0–8`, `74–86` (cierre).
-- Los planos duran 4,4–6,6 s; las placas 2,9–3,6 s.
-- Cada clip se renderiza a 720x1280 25 fps con **Ken Burns por `zoompan`**, alternando acercar /
-  alejar / paneo lateral según `i%3`. Las placas llevan un acercamiento más suave (hasta 1,07).
-- `plan/render.sh` tiene los 169 comandos ya escritos.
+- Los planos duran 4,4–6,6 s; las placas 2,9–3,6 s. Ken Burns por `zoompan`, alternando acercar /
+  alejar / paneo lateral según `i%3`.
+- **Resultado: `~/Desktop/Vidas Pasadas/vsl/VSL-VIDAS-PASADAS.mp4` — 14:28,65 · 720x1280 · 25 fps · 95 MB.**
+  Los 169 clips verificados uno por uno contra la duración esperada: ninguno mal.
+
+Los tres scripts de la carpeta `plan/` hacen todo solos y se pueden correr las veces que haga falta:
+- `plan/seguir.sh` — renderiza **sólo los clips que falten o estén truncos**. Si están todos, no hace nada.
+- `plan/pegar.sh` — pega los 169 y les mete la voz. Tiene que dar ~869 s.
+- `plan/render.sh` — los 169 comandos, por si hay que mirar uno suelto.
 
 ## Lo que FALTA (en orden)
 
-> 🔁 **Si el render de los clips quedó a medio hacer:** fijate primero cuántos hay en
-> `~/Desktop/Vidas Pasadas/vsl/clips/`. Un proceso aparte (`espejo.sh`, lanzado con `nohup`) los va
-> copiando ahí a medida que salen, así que sobreviven aunque se haya cerrado la sesión que los hizo.
-> Se numeran `0000.mp4 … 0168.mp4` y el número es la posición en `timeline.json`: los que falten son
-> los que falten, se vuelven a correr sólo esos con las líneas correspondientes de `plan/render.sh`.
-
-1. **Terminar de renderizar los 169 clips** → `clips/0000.mp4 … 0168.mp4`.
-   Correrlos de a 8 en paralelo. 🐞 `xargs -P 8 -I{} sh -c "{}"` falla con *"command line cannot be
-   assembled, too long"*: hay que escribir cada comando en su propio `.sh` y hacer
-   `ls cmd/*.sh | xargs -P 8 -n 1 sh`.
-2. **Pegar los clips** con el demuxer `concat` (`-c copy`, todos tienen el mismo perfil).
-3. **Pegarle el audio** `avatar-render/voz-final.m4a` (`-map 0:v -map 1:a -c:v copy -c:a copy`).
-   La pista maestra es esa: el video armado tiene que dar 869,4 s.
-4. **Subtítulos quemados**, estilo de la casa. El texto exacto sale de `voz/b1..b6.txt`;
-   los tiempos, de faster-whisper sobre `voz-final.m4a` (`ver.py` ya tiene el molde).
-5. **Pegar el embed en el quiz**: `OUTPUTS/2026-12-06-quiz-vidas-pasadas-ar.html`, adentro de
+1. **Subtítulos quemados**, estilo de la casa. El texto exacto sale de `voz/b1..b6.txt`;
+   los tiempos, de faster-whisper sobre `avatar-render/voz-final.m4a` (`plan/ver.py` tiene el molde).
+2. **Pegar el embed en el quiz**: `OUTPUTS/2026-12-06-quiz-vidas-pasadas-ar.html`, adentro de
    `<template id="vsl-template">`, y poner `SEGUNDOS_OFERTA` ≈ **780** (la oferta arranca cerca del
    minuto 13 del VSL; hoy está en 0 porque no había video).
-6. **Deuda de coherencia**: el bloque de oferta del quiz todavía tiene bonos genéricos. Hay que
+3. **Deuda de coherencia**: el bloque de oferta del quiz todavía tiene bonos genéricos. Hay que
    alinearlo al VSL: Ritual de Saldo Kármico + Mapa de las Vidas Pasadas + los 3 regalos
    ($29.900 + $44.900 + $29.900), stack **$374.700 → $16.999** (o 3 cuotas de $5.666).
-7. **Subir la tanda terminada a Drive** (Ebook Dami), por la regla fija.
+4. **Subir la tanda terminada a Drive** (Ebook Dami), por la regla fija.
 
 ## Trampas que ya costaron tiempo (no repetirlas)
 
@@ -152,6 +144,13 @@ El script que las genera está dentro de la historia de la sesión; el resultado
 - **Moderación de HeyGen**: el bloque 3 entero quedó dos veces en `moderation_pending` (no es un fallo:
   queda esperando aprobación humana). **Partido al medio, las dos mitades pasaron.** Lo que lo dispara
   es la concentración de cifras de plata del testimonio de Teresa. Si vuelve a pasar: partir el bloque.
+- ⛔ **`zoompan` con `-loop 1` multiplica la duración por los cuadros.** `-loop 1 -t 5` entrega 127
+  cuadros de entrada y `zoompan` hace `d` cuadros **por cada uno**: un clip de 5 s salía de **650 s**
+  y 61 MB. Lo correcto es **una sola imagen de entrada** (sin `-loop` ni `-t`), `d=N` y `-frames:v N`.
+  Además es ~40 veces más rápido: los 169 clips salen en 2 minutos, no en horas.
+- **Los espacios en "Vidas Pasadas" rompen `xargs`.** Hay que usar `find ... -print0 | xargs -0`.
+  Y `xargs -I{} sh -c "{}"` con comandos largos tira *"command line cannot be assembled, too long"*:
+  cada comando va en su propio `.sh`.
 - **Higgsfield: tope de 8 trabajos a la vez.** `generate_image_batch` acepta 12 pero rechaza los que
   pasan de 8 con *"Rate limit reached"*. Mandar de a 8.
 - **`~/bin/ffprobe` no es ffprobe**: es un shim que SÓLO devuelve la duración. Para resolución hay que

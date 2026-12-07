@@ -51,3 +51,8 @@ Estado y palabra clave **WOOF**: `OUTPUTS/2026-12-07-estado-woof-method.md`.
 
 ## Fuentes
 - Biblioteca de Anuncios de woofmethod.com (07/12/2026), 10 videos transcriptos con faster-whisper.
+
+### Subida a Drive sin conector (07/12/2026)
+Si el conector de Google Drive pide re-login, se sube desde su Chrome: input file inyectado + `file_upload` + DragEvent (dragenter/dragover/drop) sobre la lista de la carpeta. Drive no tiene input file en la página.
+- Un archivo por vez; si `file_upload` corta la conexión, el input queda con el archivo anterior: **chequear el nombre antes de soltar** (si no, se duplica).
+- Al final, recargar la carpeta y contar que estén los 10 sin duplicados.

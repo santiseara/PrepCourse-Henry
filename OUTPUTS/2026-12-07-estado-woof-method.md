@@ -38,4 +38,4 @@ repetidos) y después 10 videos de testeo de 1:00-1:30 (los de ellos duran ~4 mi
   work/broll_excluir.json.
 - Editor: OUTPUTS/scripts-vsl/edit_guau.py + gen_guau_plans.py (planes en work/planes/). Video 2 alterna
   dueña/entrenador con work/g02_cortes.json.
-- 07/12 noche: LOS 10 ENTREGADOS en ~/Desktop/woof-method/anuncios/ («7-12 - N.mp4»), audio arreglado (sin saltos). Copias de 5,3 MB listas en ~/PrepCourse-Henry/.subida/metodo-guau-t1/ — FALTA subirlas a Drive (Ebook Dami / Ebook Método Guau (LATAM) / Videos terminados): el conector de Drive pide re-login (/mcp).
+- 07/12 noche: LOS 10 ENTREGADOS en ~/Desktop/woof-method/anuncios/ y SUBIDOS a Drive: Ebook Dami / Ebook Metodo Guau (LATAM) / Videos terminados (carpeta creada hoy). Pendiente: correcciones de Santiago.

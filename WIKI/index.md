@@ -163,7 +163,7 @@
 - ✅ [[guiones-de-video-ads]] — Método general: fórmula de 7 pasos, variación modular, niveles de conciencia, formatos por duración, diagnosticar antes de variar.
 - ✅ [[angulos-publicitarios]] — Variación real, niveles de conciencia, cómo encontrar ángulos, rotar formatos, 90/10.
 - ✅ [[psicologia-del-comprador]] — Confianza primero. Tres compradores (emocional, lógico, FOMO) y qué bloque de la landing le habla a cada uno.
-- ✅ [[renovacion-de-creativos]] — El ganador no muere, se satura su público. Cuerpo fijo y de 20 a 50 hooks nuevos, de 4 maneras.
+- ✅ [[renovacion-de-creativos]] — El ganador no muere, se satura su público. Cuerpo fijo y de 20 a 50 hooks nuevos, de 4 maneras. Skill `renovacion-creativos` instalada (70/30, calendario semanal, research y ApiMart).
 - 🆕 [[estilo-de-video-ia]] — ⭐ **La onda fija para cualquier video con IA (4/11)**: clips de 8 s desde una sola imagen de referencia, una voz a 185 ppm, cero silencio, subtítulos karaoke y la prueba adentro del plano. Sale del ad brasileño de pilates 50+.
 - ✅ [[ugc-y-video-generativo]] — Reglas fijas de UGC, avatares, testimonios para Sora 2 (14 s), Flow/VEO 3, avatar de VSL en HeyGen.
 - ✅ [[imagenes-y-mockups]] — NO FLAT COVERS, "Rules of $100K design", prompts de mockup e imagen, mockups transparentes para el checkout.

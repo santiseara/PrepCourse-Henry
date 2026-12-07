@@ -23,6 +23,17 @@ Toda la técnica se apoya en separar el creativo en dos:
 
 Es la misma lógica modular de [[guiones-de-video-ads]] (pasos 1–2 variables, 3–7 fijos), aplicada aquí a video ya editado.
 
+
+## Skill «renovacion-creativos» (instalada el 2026-12-07)
+
+Motor del método de Santiago Bilbao, en `~/.claude/skills/renovacion-creativos/`. Lee los 7 días por anuncio, detecta winners y cuerpos, elige la regla 70/30 (ROAS ≥ 1,8) o 50/50 (ROAS < 1,8, fatiga o comoditización), investiga competidores directos, indirectos y orgánico, arma el calendario de 7 días (5-10 renovaciones por día) y produce por ApiMart + ffmpeg.
+- Un anuncio tiene 6 componentes (formato, guion, hook, cuerpo, CTA y avatar) y cada variación cambia solo uno. El hook tiene 4 aristas: verbal, visual, musical y palabra clave.
+- Nomenclatura `C<cuerpo>_<TIPO>_<detalle>_<AAMMDD>` (HV, HVIS, KW, FH, FV, CB, ED, AV, CU, CTA, NEW) para que la semana siguiente agrupe sola.
+- Comandos: «renovaciones de la semana de <oferta>», «hacé las renovaciones de hoy», arrastrar un winner + «¿qué le hago?», «buscame ideas nuevas para <oferta>», «se me cae la oferta».
+- Le agregué una sección «Ajustes del segundo cerebro» que hace mandar sus reglas (WIKI y memoria) sobre las de la skill. Guarda en `~/Desktop/<oferta>/renovaciones/`.
+- Falta configurar: `APIMART_API_KEY` en `~/.zshrc` para que corran sus scripts. El token de Meta es opcional porque está el conector.
+(fuente: ~/Downloads/skill-renovacion-creativos.zip)
+
 ## Registro 2026-11-26 · Cuándo una renovación NO cambia la edición
 
 En [[mini-plaster-studio]] la tanda 1 llevaba **US$ 111 de gasto, 1.175 de alcance y frecuencia 1,26**.

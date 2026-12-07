@@ -72,6 +72,15 @@
 - **La estética cambia sin tocar la edición:** look de Marta distinto en cada uno (L4 verde, L7 living, L8 bordo, L5 rosa, L6 azul — ninguno es el L1 mesa del AD01) y `uso.json` compartido, que penaliza el b-roll ya usado, así ningún plano se repite del ad que el segmento ya vio.
 - **Guiones:** `OUTPUTS/2026-12-05-guiones-retrato-del-amor-renovaciones.md`.
 
+## 💸 Pospagos (7/12/2026) · palabra clave **POSPAGOS RETRATO**
+- **Elegidos por Santiago (Opción 1, con el orden cambiado por él):** UP1 **El Ritual de Año Nuevo para el Amor 🥂🌙** $32.990 (tachado 79.990) · UP2 **El Asistente Personal de Marta 🔮✨** $23.990 (tachado 59.990) · UP3 **Las 7 Señales de tu Llama Gemela 💞🔥** $15.990 (tachado 39.990). Downsells con ruleta: $15.990 / $10.990 / $7.990.
+- **Precios:** *"las mismas diferencias de precio que el primero (Emergency 37/27/18), pero que el más caro sea de 32.990"* → misma proporción.
+- **Los dos upsells viejos** (*Vínculos con calma* y *El lenguaje del amor*) **se sacan** (pedido de Santiago).
+- **Los VSL van con Marta en HeyGen (Avatar IV 720p) y b-roll en VIDEO** (pedido explícito). VSL1 L3 navidad, VSL2 L8 bordo, VSL3 L6 azul. Voz Leda (3.1 flash tts) a 1.20; el cupo gratis de la API es de 10 por día, los 2 tramos que faltaron salieron de AI Studio por navegador con el mismo modelo.
+- **HeyGen:** el look L3 navidad no tenía voz asignada y HeyGen no deja usarlo ("Selected avatar has no available voice"): se le asignó una voz pública cualquiera (Annie), porque el audio igual es el nuestro. Subida de audio: parchear `HTMLInputElement.prototype.click` para que el input que crea el botón reciba el archivo (el drop sobre la caja ya no anda).
+- Guiones: `OUTPUTS/2026-12-07-vsl-pospagos-retrato-del-amor.md`. Taller: `~/Desktop/retrato-del-amor/.pospagos-trabajo/`.
+- **Estado:** voces listas; los 3 videos de HeyGen mandados a render (VSL1 `5cdae8fa…`, VSL2 `42e64de0…`, VSL3 `1fb2fa05…`). Falta: bajar, b-roll, montaje, PDFs, productos y portadas en Impul, páginas y árbol.
+
 ## Relacionado
 [[quizzes-reglas-de-armado]] · [[circulo-astral]] · [[apimart]] · [[quiz-funnel]]
 

@@ -16,8 +16,12 @@ repetidos) y después 10 videos de testeo de 1:00-1:30 (los de ellos duran ~4 mi
   Segmenta por tipo de perro: grande amistoso / chico peludo / serio-reactivo / rescatado.
 - Carpeta creada: ~/Desktop/woof-method/{imagenes,landing,anuncios}
 
-## Falta
+## Hecho después (07/12 15:10)
+- Raspado y análisis completos: OUTPUTS/2026-12-07-analisis-ads-woof-method.md. Videos de muestra en el scratchpad (woof/vids, woof/tx).
+
+## Falta (viejo)
 1. Cuando la Biblioteca vuelva: raspar los 114 (interceptor graphql + WheelEvent), deduplicar
    por hash de los primeros 128 KB, ranking por antigüedad/duplicados, bajar muestra de ~10 al
    scratchpad, transcribir con faster-whisper, sacar hooks/patrones.
 2. Entregar el análisis. 3. Armar los 10 guiones (1:00-1:30, español neutro, hooks distintos).
+- Próximo paso: escribir los 10 guiones (plan en la sección 6 del análisis) cuando Santiago dé el OK.

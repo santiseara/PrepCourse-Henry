@@ -1,3 +1,8 @@
+## 2026-12-07 · MÉTODO GUAU: análisis de los ads de Woof Method
+- 115 ads activos raspados (64 videos / 53 creativos, 51 estáticos de hoy), 10 videos bajados al scratchpad y transcriptos.
+- `OUTPUTS/2026-12-07-analisis-ads-woof-method.md` (mejores videos, 13 hooks, patrones, formato visual, plan de la tanda de 10) y WIKI `metodo-guau.md` nueva + índice.
+- La Biblioteca estuvo frenada ~2 h 20 min por la caza del día; volvió sola.
+
 ## 2026-12-07 · ESPALDA LIBRE: tienda creada, quiz pegado y ebooks generados
 - `espalda-libre-ar.impultienda.ar` (último lugar de la cuenta, 10/10), soporte losebooksvirtuales@gmail.com. Quiz verificado en vivo (40 pantallas, 0 fotos rotas, CTAs a /checkout con UTMs).
 - Diseño de ebooks: principal $18.990 (tachado $48.990) + 2 bonos ($12.990 c/u), generados con IA estilo Revista. Sin upsells. Pagos y pixel sin tocar.

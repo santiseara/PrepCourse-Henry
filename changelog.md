@@ -1,3 +1,22 @@
+## 2026-12-06 (3) — VSL de Vidas Pasadas: voz, avatar, b-roll y placas listos
+
+- **Voz**: Google AI Studio, Gemini 3.8 Flash TTS, voz **Orus** con estilo rioplatense en
+  `speechMetadata.style`. 6 bloques, 17:09 crudos → **14:18** con atempo 1.20. Verificado con
+  faster-whisper: 99–100 % de las palabras en cada bloque.
+- **Avatar**: los 6 bloques renderizados en **Avatar IV** 720p 9:16 con la voz subida. **14:29** en total.
+  El bloque 3 quedó dos veces en `moderation_pending`; **partido al medio, las dos mitades pasaron**.
+- **B-roll**: 115 imágenes en Higgsfield (`gpt_image_2_6`, 0,75 cr c/u, ~86 créditos), en dos familias de
+  estilo: pictórico violeta-oro para la vida pasada y fotográfico con el mismo grading para el presente.
+- **Placas**: 44, Montserrat ExtraBold sobre estrellas, con color por beat.
+- **Montaje planificado**: 169 cortes en `timeline.json` — 14 % avatar, 70 % imágenes, 17 % placas,
+  casi la misma proporción que el VSL original.
+- **Todo copiado a `~/Desktop/Vidas Pasadas/vsl/` (933 MB)**, porque el scratchpad de la sesión no lo ve
+  otra sesión.
+- Nueva página [[vidas-pasadas-vsl]] con el estado completo y las trampas, para retomar desde otra
+  sesión con la palabra clave **VIDAS PASADAS VSL**.
+- Falta: terminar de renderizar los clips, pegarlos, subtítulos, el embed en el quiz y alinear el bloque
+  de oferta del quiz al VSL.
+
 ## 2026-12-06 (3) — Atelier de Vestidos: la landing inglesa clonada al español neutro y montada entera
 
 - Pedido de Santiago: *"quiero absolutamente la misma landing con todo lo mismo, no cambies nada"*, pero

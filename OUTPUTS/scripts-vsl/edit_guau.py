@@ -214,15 +214,23 @@ mus = mus * (rv / rm) * 10 ** (P.get('music_db', -9) / 20)
 fo = int(1.2 * sr); mus[-fo:] *= np.linspace(1, 0, fo)[:, None]
 sf.write(f'{TMP}/music.wav', np.clip(mus, -1, 1), sr)
 
-# 8) render final
+# 8) audio final aparte, continuo (sin saltos de tiempo): voz + música + loudnorm a WAV
+run([FF, '-y', '-i', f'{TMP}/vo.wav', '-i', f'{TMP}/music.wav', '-filter_complex',
+     f"[0:a]aresample=48000,apad=pad_dur={TAIL}[vo];[1:a]aresample=48000[mu];"
+     f"[vo][mu]amix=inputs=2:duration=first:normalize=0,loudnorm=I=-14:TP=-1.5:LRA=11,"
+     f"aresample=48000,asetpts=N/SR/TB[a]", '-map', '[a]', '-t', f'{LT:.3f}', '-c:a', 'pcm_s16le', '-ar', '48000', f'{TMP}/final.wav'])
+# 9) render final
 ass_path = f'{TMP}/subs.ass'.replace(':', r'\:')
 fc = (f"[0:v]tpad=stop_mode=clone:stop_duration={TAIL},ass='{ass_path}':fontsdir='{DIR}/fonts'[s];"
-      f"[s][2:v]overlay=0:0:enable='gte(t,{CTA:.2f})*lt(mod(t,0.7),0.35)'[s1];"
-      f"[s1][3:v]overlay=0:0:enable='gte(t,{CTA:.2f})*gte(mod(t,0.7),0.35)'[v];"
-      f"[1:a]apad=pad_dur={TAIL}[vo];[vo][4:a]amix=inputs=2:duration=first:normalize=0,"
-      f"loudnorm=I=-14:TP=-1.5:LRA=11[a]")
-run([FF, '-y', '-i', f'{TMP}/cat.mp4', '-i', f'{TMP}/vo.wav', '-loop', '1', '-i', f'{TMP}/p0.png', '-loop', '1',
-     '-i', f'{TMP}/p1.png', '-i', f'{TMP}/music.wav', '-filter_complex', fc, '-map', '[v]', '-map', '[a]',
+      f"[s][1:v]overlay=0:0:enable='gte(t,{CTA:.2f})*lt(mod(t,0.7),0.35)'[s1];"
+      f"[s1][2:v]overlay=0:0:enable='gte(t,{CTA:.2f})*gte(mod(t,0.7),0.35)'[v]")
+run([FF, '-y', '-i', f'{TMP}/cat.mp4', '-loop', '1', '-i', f'{TMP}/p0.png', '-loop', '1', '-i', f'{TMP}/p1.png',
+     '-i', f'{TMP}/final.wav', '-filter_complex', fc, '-map', '[v]', '-map', '3:a',
      '-t', f'{LT:.3f}', '-c:v', 'libx264', '-preset', 'medium', '-crf', '19', '-pix_fmt', 'yuv420p', '-r', str(FPS),
      '-c:a', 'aac', '-b:a', '160k', '-ar', '48000', '-movflags', '+faststart', OUT])
-print(json.dumps({'out': OUT, 'dur': round(LT, 2), 'cta': round(CTA, 2), 'cortes': [[x[0], round(x[1], 2), round(x[2], 2)] + x[3:] for x in plan]}, ensure_ascii=False))
+# control: el audio del mp4 no puede tener saltos de tiempo
+cr = subprocess.run([FF, '-v', 'error', '-i', OUT, '-map', '0:a', '-c', 'copy', '-f', 'framecrc', '-'], capture_output=True, text=True).stdout
+pts = [int(l.split(',')[2]) for l in cr.splitlines() if l and not l.startswith('#')]
+saltos = [(round(a / 48000, 2), round(b / 48000, 2)) for a, b in zip(pts, pts[1:]) if b - a > 1100 or b < a]
+if saltos: raise SystemExit(f'AUDIO CON SALTOS en {OUT}: {saltos[:5]}')
+print(json.dumps({'out': OUT, 'dur': round(LT, 2), 'cta': round(CTA, 2), 'saltos_audio': 0, 'cortes': [[x[0], round(x[1], 2), round(x[2], 2)] + x[3:] for x in plan]}, ensure_ascii=False))

@@ -1,3 +1,6 @@
+## 2026-12-07 (noche) — Corrección: audio cortado en los videos
+- Causa: loudnorm dentro del render dejaba saltos de timestamps en el AAC. Ahora el audio va en WAV continuo y el editor controla saltos. Regla en WIKI/metodo-guau.md.
+
 ## 2026-12-07 (noche) — MÉTODO GUAU: producción
 - HeyGen: 11 renders Avatar IV; reglas de concurrencia y descarga en WIKI/metodo-guau.md. Editor edit_guau.py.
 

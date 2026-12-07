@@ -32,6 +32,16 @@ Estado y palabra clave **WOOF**: `OUTPUTS/2026-12-07-estado-woof-method.md`.
 - **tikwm search** pide captcha (Cloudflare) desde diciembre: los ids salen de tiktok.com/tag/<tag>
   en Chrome (≈60 por tag) y la descarga por id con tikwm sigue andando.
 
+### Corrección de Santiago (07/12/2026): «se corta el audio»
+- **Regla:** el audio no se puede cortar nunca. La causa fue `loudnorm` mezclado dentro del render
+  final: deja **saltos de timestamps** en la pista AAC (ej. de 3,09 s a 7,10 s) y los reproductores
+  muestran silencio ahí, aunque el audio decodificado parezca entero.
+- **Cómo se hace ahora:** voz + música + loudnorm se arman **aparte en un WAV continuo**
+  (`aresample=48000,asetpts=N/SR/TB`) y recién después se pegan al video. El editor
+  (`edit_guau.py`) **aborta** si la pista del mp4 tiene saltos (control con `ffmpeg -f framecrc`).
+- Ojo: `~/bin/ffprobe` y `~/.local/bin/ffprobe` son *shims* que solo devuelven la duración; para
+  streams y paquetes usar `ffmpeg -i` / `-f framecrc`.
+
 ## Preguntas abiertas
 - Mecanismo: decidido 07/12, el programa se llama solo «Método Guau» (no "Reto Nivel Perro de Servicio").
 - ¿El quiz va a ImpulTienda como los demás?

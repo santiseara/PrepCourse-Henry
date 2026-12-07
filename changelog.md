@@ -1,3 +1,9 @@
+## 2026-12-07 · GUARDIA US: pospagos de Emergency Medicine armados en Impultienda
+- 3 OTOs elegidos y creados (Assistant $37, Pediatric Dose System $27, Winter Surge $18) con portada IA; 3 VSL de voz en off + b-roll (3:41 / 1:57 / 0:39).
+- Embudo "Disparar siempre": 6 páginas en HTML propio generadas desde una tabla (`pp_em_paginas.py`), descuentos de DS en $ fijo, ramas DS1→UP2 y DS2→UP3 conectadas, probado con el demo. Queda pausado.
+- PDFs propios del asistente y de pediatría (dosis calculadas) en reemplazo de los de la IA.
+- WIKI: `embudo-vsl-post-pago.md` (montaje en Impultienda, playlist por tramos, asistente sin Gem); registro de la oferta; índice.
+
 ## 2026-12-07 · VIDAS PASADAS: VSL terminado con subtítulos y quiz alineado
 - VSL: subtítulos quemados con el estilo del original (Montserrat SemiBold 36, caja translúcida, 2–3 palabras), 1.143 bloques con el texto exacto del guion. `~/Desktop/Vidas Pasadas/vsl/VSL-VIDAS-PASADAS.mp4`, 14:28.
 - Quiz: oferta alineada al VSL (Ritual de Saldo Kármico, stack $374.700 → $16.999, 3 regalos, garantía de 30 días) y `SEGUNDOS_OFERTA = 750`.

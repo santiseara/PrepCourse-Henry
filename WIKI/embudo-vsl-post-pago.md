@@ -206,6 +206,18 @@ Desde el 3/11 está instalado el Manual del Embudo Post-Compra de Launch Expert 
 - **Entregables:** PDFs con Chrome headless dejando fluir el contenido con `@page` (nada de divs de alto fijo), un dataset que alimenta varios productos, el asistente IA como Gem compartido (link verificado en incógnito, sin material de otros OTOs en la base) y planillas entregadas con link `/copy`.
 - **Antes de cerrar:** comparar cada promesa de cada VSL contra el entregable. Si dice "300 mockups" y hay 21, se cambia el guion o se completa el producto.
 
+## Montaje en Impultienda: lo aprendido con Emergency Medicine (7/12/2026)
+
+Primer árbol armado de punta a punta sin intervención (fuente: [registro](../OUTPUTS/2026-12-05-registro-emergency-medicine.md)):
+
+- **"Disparar siempre" arma solo UP1→UP2→UP3, cada uno con su DS** (el mismo producto con descuento). Trae descuentos de fábrica (UP2 20 %, UP3 25 %, DS 40/45/50 %) y timer de 10 min: **hay que pisarlos**. Los UP van en 0 y los DS en **"$ Off" fijo contra "Precio de tienda"**, así el precio de la ruleta coincide exacto.
+- **Modo "HTML propio"** = un `<textarea>` común: se pega con portapapeles (`pbcopy` + cmd+A / cmd+V) y "Guardar". Variables `{price}`, `{compare}`, `{product-image}`, `{product-title}`; botones con `data-pp-accept` / `data-pp-decline`.
+- **Conectar ramas:** en la pestaña Upsells cada rama abierta tiene un `<select>` "Conectar a una existente…". DS1 (las dos ramas) → UpSell 2, DS2 → UpSell 3. Se guarda solo: se confirma recargando (quedan abiertas solo UP3-aceptado y DS3).
+- **"Compartir demo"** da un link `…/post-purchase/demo?t=…` que recorre el embudo real **sin cobrar**: ahí se prueba todo el árbol rechazando cada oferta y girando las ruletas.
+- **Recursos (videos):** el servidor de subida corta archivos grandes con "Failed to fetch (sb.impultienda.ar)" aunque el tope diga 100 MB. Un día entró uno de 18 MB y al siguiente fallaron hasta 9,5 MB; **4 MB entran siempre**. Solución robusta: **partir el VSL en tramos de ~1 min** (`-force_key_frames` cada 56 s + `-f segment -c copy`) y reproducirlos como **playlist** en la página: en `ended` se cambia el `src` al siguiente tramo y el delay del botón se mide como `offset del tramo + currentTime`. Probado en el demo: pasa de tramo solo y el botón sale en el segundo exacto.
+- **Asistente IA sin Gem:** los Gems de Gemini ahora son "Habilidades" sin link para compartir y la creación de GPTs figura "no disponible". El asistente se entrega como **texto de activación** que la persona pega una vez en ChatGPT o Gemini gratis (dentro del PDF del OTO). El guion del VSL se ajustó a ese modelo.
+- **Contenido IA de los ebooks:** el generador de Impultienda arma PDFs largos pero genéricos (en pediatría puso "midpoint order" sin un solo número). **Todo producto con dosis se rehace con dosis calculadas** (tabla por peso generada por script: dosis/kg × peso, tope máximo y ml según concentración) y se carga con "Reemplazar PDF".
+
 ## Fuentes
 - RAW/2026-10-10-wiki-previa/embudo-vsl-post-pago.md (página de la wiki previa, actualizada el 2026-08-10)
 - Fuentes originales citadas (todavía no están en este cerebro): RAW/formacion/lecciones/creando-embudo-vsl-post-pago-criminal.md, RAW/formacion/lecciones/vsl-con-heygen.md, RAW/prompts/prompt-vsl-oto-post-purchase.md, RAW/formacion/lecciones/crea-un-gpt-personalizado-para-sumar-a-tu-oferta.md

@@ -52,3 +52,21 @@ Los diez, recomprimidos a ~6,8 MB y nombrados por el arranque de su hook:
   (de otra oferta) y la tapa dice *Mexico Edition* en un producto en inglés.
 - **El precio dicho en el guion**: lo dejé en el cierre de los 10 porque es el patrón del ganador en sus
   143 copies, pero contradice la regla fija del 27/11 ("sin precio en el guion").
+
+## 🧾 Pospagos (backend) — armado el 6-7/12/2026 · palabra clave **GUARDIA US**
+
+**Embudo** `4caafd9a-15c8-4bc5-9970-a2926ffb531b` (Disparar siempre) — **queda PAUSADO**, activarlo es un clic.
+
+| Paso | Producto | Precio | Video | Botón |
+|---|---|---|---|---|
+| UP1 | Personalized 1-on-1 Assistant 🤖✨ | US$37 (tachado 97) | 3:41, 4 tramos en playlist | 186 s |
+| DS1 | mismo | US$18 ($19 off, ruleta 50 %) | — | al frenar |
+| UP2 | The Pediatric Emergency Dose System™ 👶💉 | US$27 (tachado 79) | 1:57 | 103 s |
+| DS2 | mismo | US$12 ($15 off, ruleta 53 %) | — | al frenar |
+| UP3 | The Winter Surge System™ ❄️🚑 | US$18 (tachado 49) | 0:39 | 32 s |
+| DS3 | mismo | US$9 ($9 off, ruleta 47 %) | — | al frenar |
+
+- DS1→UP2 y DS2→UP3 conectados en las dos ramas; recorrido entero probado con "Compartir demo" hasta la página de gracias.
+- Entregables: el PDF del asistente (texto de activación + 50 Case Prompts, 18 págs) y el de pediatría (tabla por peso de 9 bandas calculada + 60 cards, 72 págs) **los hice yo** y reemplazaron a los de la IA. Winter Surge quedó el de la IA (25 cards + hoja de triage: cumple lo que promete el VSL, pero es genérico).
+- Archivos: `~/Desktop/emergency-medicine/pospagos/` (`P1-3.mp4`, `paginas/`, `entregables/`, `web/urls.json`, `guiones-vsl-pospagos.md`). Scripts: `OUTPUTS/scripts-vsl/pp_em_*.py`. Guiones: [2026-12-07-vsl-pospagos-emergency-medicine.md](2026-12-07-vsl-pospagos-emergency-medicine.md).
+- **Pendiente de Santiago:** revisar las dosis de pediatría antes de activar · subir los 3 VSL al Drive (el conector no estaba autenticado y el VSL1/VSL2 pasan el tope) · activar el embudo.

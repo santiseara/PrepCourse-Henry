@@ -114,6 +114,12 @@ El script que las genera está dentro de la historia de la sesión; el resultado
 
 ## Lo que FALTA (en orden)
 
+> 🔁 **Si el render de los clips quedó a medio hacer:** fijate primero cuántos hay en
+> `~/Desktop/Vidas Pasadas/vsl/clips/`. Un proceso aparte (`espejo.sh`, lanzado con `nohup`) los va
+> copiando ahí a medida que salen, así que sobreviven aunque se haya cerrado la sesión que los hizo.
+> Se numeran `0000.mp4 … 0168.mp4` y el número es la posición en `timeline.json`: los que falten son
+> los que falten, se vuelven a correr sólo esos con las líneas correspondientes de `plan/render.sh`.
+
 1. **Terminar de renderizar los 169 clips** → `clips/0000.mp4 … 0168.mp4`.
    Correrlos de a 8 en paralelo. 🐞 `xargs -P 8 -I{} sh -c "{}"` falla con *"command line cannot be
    assembled, too long"*: hay que escribir cada comando en su propio `.sh` y hacer

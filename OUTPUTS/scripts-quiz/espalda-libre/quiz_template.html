@@ -1,0 +1,844 @@
+<!DOCTYPE html>
+<html lang="es-AR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="format-detection" content="telephone=no">
+<title>Test de Dolor de Espalda — Gratis</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Urbanist:wght@400;500;600;700;800;900&display=swap" rel="stylesheet">
+<style>
+/* ═════════ RESET ═════════ */
+*,*::before,*::after{box-sizing:border-box;margin:0;padding:0}
+[hidden]{display:none!important}
+html{-webkit-text-size-adjust:100%}
+img{max-width:100%;height:auto;display:block}
+button,input{font:inherit;color:inherit;background:none;border:0}
+button{cursor:pointer;-webkit-tap-highlight-color:transparent}
+ul{list-style:none}
+
+/* ═════════ BASE (la piel del original) ═════════ */
+:root{
+  --ink:#171717; --mut:rgba(23,23,23,.56); --brd:#e4e6eb; --opt:#f6f7f9; --opt2:#EFF1F4;
+  --azul:#123cbb; --azul2:#1558E6; --rojo:#CD0020; --verde:#2BDEB3; --verde2:#16a37f;
+  --r:14px;
+}
+body{font-family:Urbanist,Inter,-apple-system,"Segoe UI",Roboto,sans-serif;color:var(--ink);background:#fff;
+  -webkit-font-smoothing:antialiased;overflow-x:hidden;transition:background .25s}
+body.rojo{background:var(--rojo)} body.pizarra{background:#44536E}
+.shell{max-width:440px;margin:0 auto;padding:0 18px;min-height:100vh;min-height:100dvh;display:flex;flex-direction:column}
+
+/* ═════════ BARRA DE ARRIBA ═════════ */
+.top{position:sticky;top:0;z-index:20;background:#fff;padding:12px 0 6px;display:flex;align-items:center;gap:12px}
+.top .atras{flex:0 0 auto;width:30px;height:30px;display:flex;align-items:center;justify-content:center;border-radius:50%}
+.top .atras svg{width:20px;height:20px}
+.top .track{flex:1;height:4px;border-radius:2px;background:var(--brd);overflow:hidden}
+.top .fill{height:100%;width:0;border-radius:2px;background:var(--ink);transition:width .3s ease}
+.top .marca{flex:0 0 auto;font-weight:800;font-size:13px;letter-spacing:.02em}
+
+/* ═════════ PANTALLA ═════════ */
+#app{flex:1;display:flex;flex-direction:column}
+.pant{flex:1;display:flex;flex-direction:column;padding-bottom:18px;animation:ent .35s cubic-bezier(.22,1,.36,1) both}
+@keyframes ent{from{opacity:0;transform:translateY(10px)}to{opacity:1;transform:none}}
+.t{font-size:26px;font-weight:800;text-align:center;margin:18px 0 10px;line-height:1.22;letter-spacing:-.01em}
+.t.chico{font-size:23px}
+.t u{text-decoration-thickness:2px;text-underline-offset:3px}
+.p{text-align:center;font-size:16px;line-height:1.5;margin:8px 0;color:var(--ink)}
+.p.gris{color:var(--mut);font-size:14px}
+.azul{color:var(--azul)}
+.esp{flex:1;min-height:14px}
+
+/* botón negro pegado abajo, como el original */
+.btn{display:block;width:100%;padding:17px;font-size:17px;font-weight:800;letter-spacing:.02em;color:#fff;background:var(--ink);
+  border-radius:var(--r);text-align:center;text-decoration:none;transition:opacity .2s,transform .1s}
+.btn:active{transform:translateY(1px)}
+.btn[disabled]{opacity:.45;pointer-events:none}
+.btnPie{position:sticky;bottom:0;padding:12px 0 calc(10px + env(safe-area-inset-bottom));margin-top:auto;
+  background:linear-gradient(180deg,rgba(255,255,255,0),#fff 30%)}
+body.rojo .btnPie,body.pizarra .btnPie{background:none}
+body.rojo .btn,body.pizarra .btn{background:#fff;color:var(--ink)}
+
+/* ═════════ OPCIONES ═════════ */
+.ops{display:flex;flex-direction:column;gap:12px;margin:16px 0}
+.op{display:flex;align-items:center;gap:12px;width:100%;padding:17px 16px;font-size:16px;font-weight:600;text-align:left;
+  background:var(--opt);border:2px solid transparent;border-radius:var(--r);transition:border-color .12s,background .12s,transform .1s}
+.op:active{transform:scale(.985)}
+.op.sel{border-color:var(--ink);background:var(--opt2)}
+.op span{flex:1;line-height:1.3}
+.op .ck{flex:0 0 auto;width:22px;height:22px;border:2px solid #c9cdd6;border-radius:6px;display:flex;align-items:center;justify-content:center;background:#fff}
+.op.sel .ck{background:var(--ink);border-color:var(--ink)}
+.op.sel .ck::after{content:"";width:5px;height:10px;border:solid #fff;border-width:0 2.4px 2.4px 0;transform:rotate(45deg) translate(-1px,-1px)}
+.op.gen{padding:10px 16px}
+.op.gen img{width:58px;height:52px;object-fit:contain}
+.grupo{font-weight:800;font-size:16px;margin:14px 0 -4px}
+
+/* escala 1–5 */
+.ev{margin:22px 0}
+.evRow{display:flex;gap:10px;justify-content:center}
+.evB{flex:1;max-width:72px;padding:18px 0;font-size:18px;font-weight:700;background:var(--opt);border:2px solid transparent;border-radius:12px}
+.evB.sel{border-color:var(--ink);background:var(--opt2)}
+.evLb{display:flex;justify-content:space-between;margin-top:9px;font-size:13px;color:var(--mut)}
+
+/* deslizador */
+.rg{margin:30px 0 8px}
+.rgVal{text-align:center;font-size:30px;font-weight:800;margin-bottom:14px}
+.rg input{width:100%;-webkit-appearance:none;appearance:none;height:6px;border-radius:3px;outline:none;
+  background:linear-gradient(90deg,var(--ink) var(--p,50%),var(--brd) var(--p,50%))}
+.rg input::-webkit-slider-thumb{-webkit-appearance:none;width:28px;height:28px;border-radius:50%;background:#fff;border:3px solid var(--ink);box-shadow:0 2px 8px rgba(0,0,0,.2);cursor:pointer}
+.rg input::-moz-range-thumb{width:24px;height:24px;border-radius:50%;background:#fff;border:3px solid var(--ink);cursor:pointer}
+.rgLb{display:flex;justify-content:space-between;margin-top:12px;font-size:13px;color:var(--mut)}
+.rgAy{text-align:center;font-size:13px;color:var(--mut);margin-top:16px}
+
+/* campos */
+.in{width:100%;padding:16px;font-size:17px;font-weight:600;border:2px solid var(--brd);border-radius:12px;margin:7px 0 2px;outline:none;background:#fff}
+.in:focus{border-color:var(--ink)}
+.err{color:#c0392b;font-size:13px;margin:2px 2px 4px;display:none}
+.err.on{display:block}
+
+/* tarjetas */
+.caja{background:#f2f2f2;border-radius:12px;padding:16px;margin:8px 0}
+.resena{background:#f9f9f9;border-radius:12px;padding:16px;margin:8px 0;box-shadow:0 2px 8px rgba(0,0,0,.05);font-size:15px;line-height:1.5}
+.resena .cab{display:flex;justify-content:space-between;align-items:center;margin-bottom:3px}
+.resena .cab b{font-size:16px}
+.resena .cab i{font-style:normal;color:#999;font-size:13px}
+.resena .est{color:#ffa500;font-size:16px;margin-bottom:5px;letter-spacing:1px}
+
+/* placas con foto */
+.dots{display:flex;gap:10px;justify-content:center;padding:14px 0 6px}
+.dots i{width:9px;height:9px;border-radius:50%;background:#bbb}
+.dots i.on{background:#444;box-shadow:0 0 0 2px #44455a33}
+body.rojo .dots i,body.pizarra .dots i{background:rgba(0,0,0,.4)}
+body.rojo .dots i.on,body.pizarra .dots i.on{background:#fff;box-shadow:0 0 0 2px rgba(255,255,255,.35)}
+.foto{width:100%;margin:6px auto 0;border-radius:14px}
+.foto.chica{max-width:300px}
+body.rojo .t,body.rojo .p,body.pizarra .t,body.pizarra .p{color:#fff}
+
+/* gráficos */
+.graf{position:relative;width:100%;margin:6px auto 0}
+.graf svg{width:100%;height:auto;display:block}
+.graf .lb{position:absolute;font-size:13px;color:#7c7f84}
+.graf .tag{position:absolute;font-weight:800;font-size:12px;padding:5px 11px;border-radius:14px;white-space:nowrap}
+.graf .ej{display:flex;justify-content:space-between;padding:4px 2px 0;font-size:12px;color:#7c7f84}
+.linea{stroke-dasharray:1;stroke-dashoffset:1;animation:dib 2.5s ease forwards}
+.tarde{opacity:0;animation:apa .45s ease 2.25s forwards}
+@keyframes dib{to{stroke-dashoffset:0}}
+@keyframes apa{to{opacity:1}}
+.fuente{font-size:13px;line-height:1.45;margin-top:12px}
+.fuente .gr{color:var(--mut);font-weight:700;margin-bottom:3px}
+
+/* carga */
+.circ{position:relative;width:170px;height:170px;margin:40px auto 10px;display:flex;align-items:center;justify-content:center}
+.circ svg{position:absolute;inset:0;transform:rotate(-90deg)}
+.circ b{font-size:34px;font-weight:800}
+.cambia{text-align:center;font-size:18px;font-weight:600;min-height:26px}
+
+/* perfil */
+.perfil{position:relative;display:flex;align-items:center;background:#f2f2f2 no-repeat right center;background-size:auto 100%;
+  border-radius:12px;padding:16px;margin:10px 0 14px;min-height:210px;overflow:hidden}
+.perfil .col{display:flex;flex-direction:column;gap:13px;max-width:58%;position:relative;z-index:1}
+.perfil small{display:block;font-size:12px;color:#555}
+.perfil div>span{font-size:16px;font-weight:600;line-height:1.25}
+.riesgo .fila{display:flex;justify-content:space-between;align-items:center;font-size:14px;font-weight:600}
+.riesgo .pct{background:#e67e22;border-radius:12px;padding:4px 12px;font-weight:800}
+.riesgo .barra{position:relative;margin:12px 0 6px}
+.riesgo .segs{display:flex;border-radius:4px;overflow:hidden}
+.riesgo .segs i{flex:1;height:8px}
+.riesgo .aguja{position:absolute;top:-3px;width:3px;height:14px;background:#000;border-radius:2px;transform:translateX(-1px)}
+.riesgo .ejes{display:flex;justify-content:space-between;font-size:12px;color:#555}
+.riesgo p{margin-top:14px;font-size:15.5px;line-height:1.45}
+
+/* fecha */
+.fecha{display:inline-flex;align-items:center;gap:6px;background:#f2f3f5;border-radius:10px;padding:8px 16px;font-size:17px;margin:4px auto 0}
+.det{font-size:16px;line-height:1.6;margin-top:14px}
+.nota{border-left:4px solid var(--azul2);padding-left:10px;margin-top:10px;font-size:15.5px;line-height:1.45}
+
+/* máquina de escribir */
+.tipeo{font-size:26px;font-weight:800;text-align:center;line-height:1.3;margin:90px 0 0;min-height:110px}
+.tipeo::after{content:"|";font-weight:400;animation:parp 1s steps(1) infinite;margin-left:2px}
+@keyframes parp{50%{opacity:0}}
+.plan{position:relative;display:flex;align-items:center;background:#f2f2f2 no-repeat right center;background-size:auto 100%;
+  border-radius:12px;padding:16px;margin-top:24px;min-height:200px;overflow:hidden;animation:ent .5s both}
+.plan .col{display:flex;flex-direction:column;gap:12px;max-width:60%}
+.plan small{display:block;font-size:12px;color:#555;margin-bottom:3px}
+.plan .nom{font-weight:800;font-size:18px}
+.plan .obj div{font-size:15px;line-height:1.3}
+
+/* ═════════ OFERTA ═════════ */
+.reloj{position:sticky;top:0;z-index:25;margin:0 -18px;padding:10px 14px;background:#e9f5f3;display:flex;align-items:center;justify-content:center;gap:10px;font-size:14px;font-weight:700;text-align:center}
+.reloj b{background:var(--ink);color:#fff;border-radius:8px;padding:4px 9px;font-variant-numeric:tabular-nums;font-size:15px}
+.chips{display:flex;flex-wrap:wrap;justify-content:center;gap:7px;margin:18px 0 4px}
+.chips span{padding:6px 12px;border-radius:99px;background:var(--opt);font-size:13px;font-weight:700}
+.h1{font-size:28px;font-weight:900;text-align:center;line-height:1.15;margin:12px 0 8px;letter-spacing:-.015em}
+.h1 em{font-style:normal;color:var(--azul)}
+.lead{text-align:center;font-size:16px;line-height:1.5;color:#333}
+.vsl{position:relative;border-radius:16px;overflow:hidden;background:#000;margin-top:16px}
+.vsl .ratio{position:relative;width:100%;aspect-ratio:9/16}
+.vsl .ratio>*{position:absolute;inset:0;width:100%;height:100%;border:0}
+
+.vs{display:grid;grid-template-columns:1fr 1fr;gap:10px;margin-top:20px}
+.vs .lado{border-radius:14px;overflow:hidden;background:#f6f7f9}
+.vs .lado img{width:100%;aspect-ratio:1/1;object-fit:cover;object-position:center 20%}
+.vs .cab{padding:9px 10px;font-weight:800;font-size:14px;text-align:center;color:#fff}
+.vs .ahora .cab{background:#e5484d} .vs .luego .cab{background:var(--verde2)}
+.vs ul{padding:10px 12px 12px;display:flex;flex-direction:column;gap:9px}
+.vs li small{display:block;font-size:11.5px;color:var(--mut);font-weight:600}
+.vs li b{font-size:14.5px}
+.vs .ahora li b{color:#c62828} .vs .luego li b{color:var(--verde2)}
+
+.panel{position:relative;margin-top:34px;padding:30px 18px 20px;border-radius:20px;border:2px solid var(--ink);background:#fff;box-shadow:0 14px 40px rgba(18,60,187,.10)}
+.chapa{position:absolute;top:-14px;left:50%;transform:translateX(-50%);white-space:nowrap;background:var(--azul);color:#fff;
+  font-size:11.5px;font-weight:800;letter-spacing:.14em;padding:6px 14px;border-radius:99px}
+.prod{text-align:center;font-size:24px;font-weight:900;line-height:1.15}
+.bajada{text-align:center;font-size:11.5px;font-weight:800;letter-spacing:.12em;color:var(--mut);margin-top:6px}
+.precio{text-align:center;margin:18px 0 6px}
+.antes{font-size:17px;color:#8a8d93;text-decoration:line-through;text-decoration-color:#e5484d;text-decoration-thickness:2px}
+.ahorro{display:inline-block;margin-left:6px;padding:4px 10px;border-radius:99px;font-size:12.5px;font-weight:800;color:#0b3d2c;background:#c9f2e3;vertical-align:2px}
+.hoy{font-size:52px;font-weight:900;line-height:1;margin:8px 0 4px;letter-spacing:-.02em}
+.unico{font-size:13.5px;font-weight:700;color:var(--ink)}
+.cuotas{font-size:13.5px;color:var(--mut);margin-top:3px}
+.incl{margin-top:18px;background:#f6f7f9;border-radius:14px;padding:16px}
+.incl h4{font-size:15px;font-weight:800;margin-bottom:12px}
+.incl li{display:flex;gap:10px;align-items:flex-start;font-size:15px;line-height:1.4;margin-bottom:10px}
+.incl li:last-child{margin-bottom:0}
+.tk{flex:0 0 auto;width:20px;height:20px;border-radius:50%;background:var(--ink);display:flex;align-items:center;justify-content:center;margin-top:1px}
+.tk::after{content:"";width:4px;height:8px;border:solid #fff;border-width:0 2px 2px 0;transform:rotate(45deg) translate(-1px,-1px)}
+.incl li span{flex:1}
+.vida{margin-top:10px;display:flex;align-items:center;gap:10px;background:#fff;border:1px solid var(--brd);border-radius:12px;padding:11px 12px;font-size:14.5px;font-weight:700}
+.vida .ic{font-size:20px}
+.regalos{margin-top:14px;border:2px dashed #c8ccd4;border-radius:14px;padding:14px}
+.regalos .tt{display:flex;align-items:center;gap:8px;font-weight:800;font-size:15px}
+.regalos li{font-size:14.5px;line-height:1.4;margin-top:9px;padding-left:22px;position:relative}
+.regalos li::before{content:"🎁";position:absolute;left:0;top:0;font-size:13px}
+.regalos .val{display:flex;align-items:center;justify-content:space-between;margin-top:12px;font-size:13.5px;color:var(--mut)}
+.regalos .val s{text-decoration-color:#e5484d}
+.gratis{background:#c9f2e3;color:#0b3d2c;font-weight:900;font-size:12.5px;padding:5px 10px;border-radius:99px;letter-spacing:.04em}
+.panel .btn{margin-top:18px;font-size:18px;padding:19px;box-shadow:0 10px 24px rgba(23,23,23,.25);animation:lat 2.4s ease-in-out infinite}
+@keyframes lat{0%,100%{transform:scale(1)}50%{transform:scale(1.025)}}
+.conf{display:flex;justify-content:center;flex-wrap:wrap;gap:6px 14px;margin-top:12px;font-size:12.5px;color:var(--mut);font-weight:700}
+
+.gar{display:flex;align-items:center;gap:14px;margin-top:22px;padding:16px;border-radius:16px;background:#f6f7f9}
+.gar svg{flex:0 0 auto;width:66px;height:66px}
+.gar p{font-size:14.5px;line-height:1.5}
+.sec{font-size:24px;font-weight:900;text-align:center;margin:34px 0 14px;line-height:1.2}
+.car{display:flex;gap:12px;overflow-x:auto;scroll-snap-type:x mandatory;margin:0 -18px;padding:0 18px 6px;scrollbar-width:none}
+.car::-webkit-scrollbar{display:none}
+.res{flex:0 0 82%;scroll-snap-align:center;border-radius:16px;overflow:hidden;background:#f6f7f9}
+.res img{width:100%;aspect-ratio:1/1;object-fit:cover}
+.res div{padding:12px 14px}
+.res b{font-size:15px}
+.res p{font-size:14px;line-height:1.45;margin-top:3px;color:#333}
+.puntos{display:flex;justify-content:center;gap:7px;margin-top:10px}
+.puntos i{width:7px;height:7px;border-radius:50%;background:#cfd2d8}
+.puntos i.on{background:var(--ink)}
+.faq{border-bottom:1px solid var(--brd)}
+.faq button{width:100%;display:flex;justify-content:space-between;align-items:center;gap:12px;padding:16px 2px;text-align:left;font-size:16px;font-weight:700;line-height:1.35}
+.faq button::after{content:"+";font-size:22px;font-weight:500;transition:transform .2s}
+.faq.ab button::after{transform:rotate(45deg)}
+.faq p{display:none;padding:0 2px 16px;font-size:15px;line-height:1.55;color:#333}
+.faq.ab p{display:block}
+.cierre{margin-top:30px;text-align:center}
+.cierre .hoy{font-size:40px}
+.legal{margin-top:20px;font-size:12px;line-height:1.55;color:var(--mut);text-align:center}
+
+/* barra fija */
+.fija{position:fixed;left:0;right:0;bottom:0;z-index:40;padding:10px 16px calc(10px + env(safe-area-inset-bottom));
+  background:rgba(255,255,255,.97);backdrop-filter:blur(8px);border-top:1px solid var(--brd);
+  transform:translateY(110%);transition:transform .3s cubic-bezier(.22,1,.36,1)}
+.fija.on{transform:none}
+.fija .in2{max-width:440px;margin:0 auto;display:flex;align-items:center;gap:12px}
+.fija .pr{flex:0 0 auto;line-height:1.1}
+.fija .pr s{display:block;font-size:12px;color:#8a8d93}
+.fija .pr b{font-size:20px;font-weight:900}
+.fija .btn{flex:1;padding:14px 10px;font-size:15.5px}
+
+.pie{padding:26px 0 90px;text-align:center;font-size:12px;color:var(--mut);line-height:1.6}
+body.rojo .pie,body.pizarra .pie{color:rgba(255,255,255,.6)}
+
+@media(max-width:360px){.t{font-size:23px}.h1{font-size:25px}.hoy{font-size:44px}.evB{padding:15px 0}}
+</style>
+</head>
+<body>
+<div class="shell">
+  <header class="top" id="top" hidden>
+    <button class="atras" id="atras" aria-label="Volver"><svg viewBox="0 0 24 24" fill="none" stroke="#171717" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M15 5l-7 7 7 7"/></svg></button>
+    <div class="track"><div class="fill" id="fill"></div></div>
+    <div class="marca" id="marcaTop"></div>
+  </header>
+  <main id="app"></main>
+  <footer class="pie" id="pie"></footer>
+</div>
+
+<div class="fija" id="fija">
+  <div class="in2">
+    <div class="pr"><s class="jsAntes"></s><b class="jsHoy"></b></div>
+    <a class="btn js-cta" href="/checkout" rel="noopener">QUIERO MI PLAN</a>
+  </div>
+</div>
+
+<!-- ═══ EMBED DEL VSL (opcional): pegar acá adentro SOLO el <iframe> de Panda. Si queda vacío, la oferta se ve de una ═══ -->
+<template id="vsl-template"></template>
+
+<script>
+/* ═══════════════════════════════════════════════════════════
+   CONFIGURACIÓN — lo único que tenés que tocar
+   ═══════════════════════════════════════════════════════════ */
+const CONFIG = {
+  CHECKOUT       : '/checkout',   /* relativo: resuelve al checkout de la tienda de ImpulTienda */
+  MARCA          : 'Espalda Libre',
+  PRODUCTO       : 'Plan de Terapia Postural',
+  PRECIO         : 18990,
+  PRECIO_TACHADO : 48990,         /* 18.990 ÷ (1 − 0,61) = 48.684 → 48.990 · ahorro 30.000 = 61% OFF */
+  CUOTAS         : 3,
+  VALOR_REGALOS  : 25980,
+  MINUTOS_RESERVA: 10,
+  SEGUNDOS_OFERTA: 0              /* sólo si pegás un VSL: segundo en que dice el precio */
+};
+const IMG = __IMGS__;
+
+(function(){
+'use strict';
+
+/* ───────── estado ───────── */
+var A = {};                 /* respuestas */
+var hist = [];              /* pantallas visitadas, para el botón de volver */
+var cur = 0;
+var timers = [];
+function later(fn, ms){ var t = setTimeout(fn, ms); timers.push(t); return t; }
+function clearTimers(){ timers.forEach(clearTimeout); timers = []; }
+
+var $app = document.getElementById('app');
+function esc(s){ return String(s == null ? '' : s).replace(/[&<>"']/g, function(c){ return {'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]; }); }
+function pesos(n){ return '$' + Math.round(n).toLocaleString('es-AR'); }
+function g(f, m){ return A.gen === 'm' ? m : f; }          /* femenino por defecto hasta que elijan */
+function im(k){ return IMG[k] || ''; }
+function imG(base){ return im(base + (A.gen === 'm' ? 'M' : 'F')); }
+function nombre(){ var n = (A.nombre || '').trim().split(/\s+/)[0] || ''; return n ? n.charAt(0).toUpperCase() + n.slice(1) : ''; }
+
+var LOC = {
+  cuello : { lbl:'Cuello',                     dolor:'dolor de cuello' },
+  alta   : { lbl:'Parte alta de la espalda',   dolor:'dolor de espalda alta' },
+  lumbar : { lbl:'Zona lumbar (espalda baja)', dolor:'dolor lumbar' }
+};
+function dolor(){ return (LOC[A.zona] || {dolor:'dolor de espalda'}).dolor; }
+
+/* ───────── piezas ───────── */
+function T(txt, cls){ return '<h1 class="t' + (cls ? ' ' + cls : '') + '">' + txt + '</h1>'; }
+function P(txt, cls){ return '<p class="p' + (cls ? ' ' + cls : '') + '">' + txt + '</p>'; }
+function boton(txt, id){ return '<div class="btnPie"><button class="btn" id="' + (id || 'sig') + '">' + txt + '</button></div>'; }
+function dots(n, on){ var h = '<div class="dots">'; for (var i = 0; i < n; i++) h += '<i' + (i === on ? ' class="on"' : '') + '></i>'; return h + '</div>'; }
+function foto(src, cls){ return src ? '<img class="foto' + (cls ? ' ' + cls : '') + '" src="' + src + '" alt="">' : ''; }
+
+/* una sola opción: avanza sola */
+function unica(clave, ops){
+  return { html: '<div class="ops">' + ops.map(function(o){
+      return '<button class="op" data-v="' + esc(o[0]) + '"><span>' + o[1] + '</span></button>'; }).join('') + '</div>',
+    bind: function(){
+      $app.querySelectorAll('.op').forEach(function(b){ b.onclick = function(){
+        $app.querySelectorAll('.op').forEach(function(x){ x.classList.remove('sel'); });
+        b.classList.add('sel'); A[clave] = b.dataset.v; later(sig, 260);
+      }; });
+    } };
+}
+/* varias: tildes + Continuar */
+function varias(clave, grupos, excl){
+  var h = '';
+  grupos.forEach(function(gr){
+    if (gr.titulo) h += '<div class="grupo" style="color:' + gr.color + '">' + gr.titulo + '</div>';
+    h += '<div class="ops">' + gr.ops.map(function(o){
+      return '<button class="op" data-v="' + esc(o[0]) + '"' + (o[0] === excl ? ' data-x="1"' : '') + '><span>' + o[1] + '</span><i class="ck"></i></button>'; }).join('') + '</div>';
+  });
+  return { html: h, bind: function(){
+    var bs = $app.querySelectorAll('.op'), btn = document.getElementById('sig');
+    function act(){ var v = []; bs.forEach(function(b){ if (b.classList.contains('sel')) v.push(b.dataset.v); }); A[clave] = v; btn.disabled = !v.length; }
+    bs.forEach(function(b){ b.onclick = function(){
+      if (b.dataset.x) bs.forEach(function(x){ if (x !== b) x.classList.remove('sel'); });
+      else bs.forEach(function(x){ if (x.dataset.x) x.classList.remove('sel'); });
+      b.classList.toggle('sel'); act();
+    }; });
+    act(); btn.onclick = sig;
+  } };
+}
+/* escala 1–5: avanza sola */
+function escala(clave, izq, der){
+  var h = '<div class="ev"><div class="evRow">';
+  for (var i = 1; i <= 5; i++) h += '<button class="evB" data-v="' + i + '">' + i + '</button>';
+  h += '</div><div class="evLb"><span>' + izq + ' ←</span><span>→ ' + der + '</span></div></div>';
+  return { html: h, bind: function(){
+    $app.querySelectorAll('.evB').forEach(function(b){ b.onclick = function(){
+      $app.querySelectorAll('.evB').forEach(function(x){ x.classList.remove('sel'); });
+      b.classList.add('sel'); A[clave] = +b.dataset.v; later(sig, 260);
+    }; });
+  } };
+}
+/* deslizador */
+function deslizador(clave, etiquetas, ini, izq, der){
+  var h = '<div class="rg"><div class="rgVal" id="rgVal"></div>'
+        + '<input type="range" min="0" max="' + (etiquetas.length - 1) + '" step="1" value="' + ini + '" id="rgIn" aria-label="valor">'
+        + '<div class="rgLb"><span>' + izq + '</span><span>' + der + '</span></div>'
+        + '<div class="rgAy" id="rgAy">Deslizá o tocá la barra</div></div>';
+  return { html: h, bind: function(){
+    var inp = document.getElementById('rgIn'), val = document.getElementById('rgVal'), ay = document.getElementById('rgAy');
+    function pinta(){ var v = +inp.value; A[clave] = v; val.textContent = etiquetas[v]; inp.style.setProperty('--p', (v / (etiquetas.length - 1) * 100) + '%'); }
+    inp.oninput = function(){ pinta(); ay.style.visibility = 'hidden'; };
+    pinta(); document.getElementById('sig').onclick = sig;
+  } };
+}
+
+/* ───────── gráficos del original ───────── */
+function grafEnsayo(){
+  var p = A.intensidad; var sev = (p == null) ? '' : ': ' + p;
+  return '<div class="graf"><svg viewBox="0 0 320 215">'
+    + '<defs><linearGradient id="gTrad" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#F7260E"/><stop offset=".45" stop-color="#F7A20E"/><stop offset="1" stop-color="#F7E516"/></linearGradient>'
+    + '<linearGradient id="gPost" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#F7260E"/><stop offset=".5" stop-color="#86D58F"/><stop offset="1" stop-color="#2BDEB3"/></linearGradient></defs>'
+    + '<g stroke="#e4e6eb" stroke-dasharray="5 5"><line x1="16" y1="58" x2="312" y2="58"/><line x1="16" y1="108" x2="312" y2="108"/><line x1="16" y1="158" x2="312" y2="158"/></g>'
+    + '<line x1="16" y1="18" x2="16" y2="182" stroke="#d6d9e0" stroke-width="1.5"/><line x1="16" y1="182" x2="312" y2="182" stroke="#d6d9e0" stroke-width="1.5"/>'
+    + '<path class="linea" pathLength="1" d="M22,34 C120,30 175,78 306,90" fill="none" stroke="url(#gTrad)" stroke-width="4.5" stroke-linecap="round"/>'
+    + '<path class="linea" pathLength="1" d="M22,34 C120,42 180,150 306,166" fill="none" stroke="url(#gPost)" stroke-width="4.5" stroke-linecap="round"/>'
+    + '<circle cx="22" cy="34" r="5" fill="#F7260E"/><circle class="tarde" cx="306" cy="90" r="5" fill="#F7E516"/><circle class="tarde" cx="306" cy="166" r="5" fill="#2BDEB3"/></svg>'
+    + '<div class="lb" style="left:8%;top:22%">Intensidad del dolor' + sev + '</div>'
+    + '<div class="tag tarde" style="left:30%;top:29%;background:#F7E516;color:#1a1a1a">Atención médica tradicional</div>'
+    + '<div class="tag tarde" style="left:44%;top:60%;background:#2BDEB3;color:#fff">Terapia postural</div>'
+    + '<div class="ej"><span>3 meses</span><span>6 meses</span><span>9 meses</span><span>12 meses</span></div></div>';
+}
+function grafPrediccion(){
+  var p = A.intensidad; var sp = (p == null) ? 'Dolor inicial' : 'Dolor inicial: ' + p;
+  return '<div class="graf"><svg viewBox="0 0 320 185"><defs><linearGradient id="gDP" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#F7260E"/><stop offset=".5" stop-color="#F7C20E"/><stop offset="1" stop-color="#2BDEB3"/></linearGradient></defs>'
+    + '<g stroke="#dfe2e8" stroke-width="1" stroke-dasharray="3 4"><line x1="14" y1="40" x2="312" y2="40"/><line x1="14" y1="77" x2="312" y2="77"/><line x1="14" y1="114" x2="312" y2="114"/><line x1="14" y1="40" x2="14" y2="150"/><line x1="113" y1="40" x2="113" y2="150"/><line x1="213" y1="40" x2="213" y2="150"/><line x1="312" y1="40" x2="312" y2="150"/></g>'
+    + '<line x1="14" y1="150" x2="312" y2="150" stroke="#d6d9e0" stroke-width="1.5"/>'
+    + '<path class="linea" pathLength="1" d="M22,40 C120,40 165,122 235,130 C268,133 292,133 300,133" fill="none" stroke="url(#gDP)" stroke-width="4.5" stroke-linecap="round"/>'
+    + '<circle cx="22" cy="40" r="5" fill="#F7260E"/><circle class="tarde" cx="300" cy="133" r="5" fill="#2BDEB3"/></svg>'
+    + '<div class="lb" style="left:7%;top:5%">' + sp + '</div>'
+    + '<div class="tag tarde" style="left:44%;top:50%;background:#2BDEB3;color:#fff">Nivel final de dolor: 0</div>'
+    + '<div class="ej"><span>Semana 1</span><span>Semana 4</span><span>Semana 8</span><span>Semana 12</span></div></div>';
+}
+
+/* ───────── textos que dependen de las respuestas ───────── */
+var TIPO = {
+  sordo:'Dolor sordo y constante', punzante:'Dolor punzante / de golpe', ardor:'Sensación de ardor', raro:'Difícil de describir: una molestia'
+};
+var TIPO_FRASE = { sordo:'un dolor sordo y constante', punzante:'un dolor punzante, que aparece de golpe', ardor:'una sensación de ardor e irritación', raro:'una molestia profunda y difícil de describir' };
+var DIAG = [
+  ['hernia','Hernia o protrusión de disco'],['degen','Discopatía degenerativa'],['espond','Espondilosis'],['esten','Estenosis del canal'],
+  ['artrosis','Artrosis'],['fract','Fracturas por compresión'],['lesion','Lesión'],['escol','Escoliosis'],['otro','Otro']
+];
+var PROBO = [
+  ['analg','Analgésicos','los analgésicos'],['infil','Infiltraciones','las infiltraciones'],['radio','Radiofrecuencia del nervio','la radiofrecuencia'],
+  ['quiro','Quiropraxia','la quiropraxia'],['kine','Kinesiología','la kinesiología'],['parches','Parches de frío / calor','los parches de frío y calor'],
+  ['ciru','Cirugía','la cirugía'],['otro','Otra cosa','']
+];
+var AÑOS = ['Menos de 1 año','1 año','2 años','3 años','4 años','5 años','6 años','7 años','8 años','9 años','Más de 10 años'];
+var OBJ = [
+  ['sin','Vivir sin dolor y disfrutar'],['hijos','Seguirles el ritmo a mis hijos'],['ciru','Evitar la cirugía y los remedios'],
+  ['postura','Mejorar mi postura y mi confianza'],['edad','Llegar a grande sin dolor'],['humor','Mejor humor y más alegría'],['energia','Más energía y motivación']
+];
+function lbl(lista, v){ for (var i = 0; i < lista.length; i++) if (lista[i][0] === v) return lista[i][1]; return v; }
+function lista(arr){ return arr.length < 2 ? (arr[0] || '') : arr.slice(0, -1).join(', ') + ' y ' + arr[arr.length - 1]; }
+
+/* ═════════════════ LAS PANTALLAS ═════════════════ */
+var S = [
+
+/* 1 · portada + género */
+{ id:'genero', r:function(){ return {
+  html: T('Descubrí cómo <u>eliminar el dolor de espalda y de cuello</u> en solo 15 min por día. <span class="azul"><br>Sin pastillas, sin turnos y sin aparatos</span>', 'chico')
+      + P('Según tu género y tu historia', '')
+      + '<div class="ops">'
+      + '<button class="op gen" data-v="f"><img src="' + im('genF') + '" alt=""><span>Mujer</span></button>'
+      + '<button class="op gen" data-v="m"><img src="' + im('genM') + '" alt=""><span>Hombre</span></button></div>'
+      + P('⏱️ Test gratis · tarda 2 minutos', 'gris'),
+  bind: function(){ $app.querySelectorAll('.op').forEach(function(b){ b.onclick = function(){ b.classList.add('sel'); A.gen = b.dataset.v; later(sig, 260); }; }); }
+}; } },
+
+/* 2 · zona */
+{ id:'zona', bar:1, r:function(){ var o = unica('zona', [['cuello','Cuello'],['alta','Parte alta de la espalda'],['lumbar','Zona lumbar (espalda baja)']]);
+  return { html: T('¿Dónde sentís más el dolor?') + P('Elegí la principal, para enfocarnos ahí') + o.html, bind: o.bind }; } },
+
+/* 3 · placa de la zona */
+{ id:'placaZona', bar:1, r:function(){ return {
+  html: '<div class="esp"></div>' + T('🩻 El ' + dolor() + ' es uno de los motivos más comunes por los que la gente arranca con ' + esc(CONFIG.MARCA) + '. <br><br>Y es justo donde mejor funciona.')
+      + P('Veamos qué programa es el mejor para vos') + '<div class="esp"></div>' + boton('Continuar'),
+  bind: function(){ document.getElementById('sig').onclick = sig; } }; } },
+
+/* 4 · ¿se te va a las piernas / brazos? */
+{ id:'irradia', bar:1, r:function(){ var o = unica('irradia', [['si','Sí'],['no','No']]);
+  var t = A.zona === 'lumbar' ? '¿El dolor te baja por las piernas?' : (A.zona ? '¿El dolor te baja por los brazos?' : '¿El dolor te baja por los brazos o las piernas?');
+  return { html: T(t) + o.html, bind: o.bind }; } },
+
+/* 5 · frecuencia */
+{ id:'frecuencia', bar:1, r:function(){ var o = unica('frecuencia', [['siempre','Todo el tiempo'],['seguido','Seguido'],['poco','Pocas veces']]);
+  return { html: T('¿Qué tan seguido tenés dolor?') + o.html, bind: o.bind }; } },
+
+/* 6 · tipo de dolor */
+{ id:'tipo', bar:1, r:function(){ var o = unica('tipo', Object.keys(TIPO).map(function(k){ return [k, TIPO[k]]; }));
+  return { html: T('¿Cuál describe mejor lo que te pasa?') + o.html, bind: o.bind }; } },
+
+/* 7 · intensidad */
+{ id:'intensidad', bar:1, r:function(){ var d = deslizador('intensidad', ['0','1','2','3','4','5','6','7','8','9','10'], 7, '0 · Sin dolor', 'Dolor terrible · 10');
+  return { html: T(A.zona ? '¿Qué tan fuerte se pone tu ' + dolor() + '?' : '¿Qué tan fuerte se pone el dolor?') + d.html + boton('Continuar'), bind: d.bind }; } },
+
+/* 8 · hace cuánto */
+{ id:'hace', bar:1, r:function(){ var d = deslizador('hace', AÑOS, 4, 'Menos de 1 año', 'Más de 10 años');
+  return { html: T('¿Hace cuánto que convivís con el ' + dolor() + '?') + d.html + boton('Continuar'), bind: d.bind }; } },
+
+/* 9 · diagnósticos */
+{ id:'diag', bar:1, r:function(){ var o = varias('diag', [{ ops: DIAG }], 'otro');
+  return { html: T('¿Te diagnosticaron alguna de estas?') + P('Elegí todas las que correspondan') + o.html + boton('Continuar'), bind: o.bind }; } },
+
+/* 10 · placa del diagnóstico */
+{ id:'placaDiag', bar:1, r:function(){
+  var ART = { hernia:'la', degen:'la', espond:'la', esten:'la', artrosis:'la', fract:'las', lesion:'una', escol:'la' };
+  var d = (A.diag || []).filter(function(x){ return x !== 'otro'; }).slice(0, 2);
+  var fr = TIPO_FRASE[A.tipo] || 'una molestia que no se va';
+  function nom(x){ var l = lbl(DIAG, x); return ART[x] + ' ' + l.charAt(0).toLowerCase() + l.slice(1); }
+  var t;
+  if (!d.length) t = 'Los problemas de columna como el tuyo suelen causar rigidez, irritación de los nervios y ' + fr + '.';
+  else {
+    var suj = d.map(nom).join(' y '), plural = d.length > 1 || d[0] === 'fract';
+    t = suj.charAt(0).toUpperCase() + suj.slice(1) + (plural ? ' suelen' : ' suele') + ' causar rigidez, irritación de los nervios y ' + fr + '.';
+  }
+  return { html: '<div class="esp"></div>' + T('⚕️ ' + t) + P('Vemos este patrón muy seguido, y tu plan está pensado para contrarrestarlo paso a paso') + '<div class="esp"></div>' + boton('Continuar'),
+    bind: function(){ document.getElementById('sig').onclick = sig; } }; } },
+
+/* 11 · sentado */
+{ id:'sentado', bar:1, r:function(){ var o = unica('sentado', [['siempre','Todo el tiempo'],['seguido','Seguido'],['poco','Pocas veces'],['nunca','Nunca']]);
+  return { html: T('¿Qué tan seguido te duele después de estar mucho tiempo <u>' + g('sentada','sentado') + '</u>?') + P('(por ejemplo, trabajando en la compu o manejando)', 'gris') + o.html, bind: o.bind }; } },
+
+/* 12 · agacharse */
+{ id:'agacharse', bar:1, r:function(){ var o = unica('agacharse', [['siempre','Todo el tiempo'],['seguido','Seguido'],['poco','Pocas veces'],['nunca','Nunca']]);
+  return { html: T('¿Qué tan seguido te duele al <u>agacharte</u>?') + P('(por ejemplo, al ponerte las medias o levantar las bolsas del súper)', 'gris') + o.html, bind: o.bind }; } },
+
+/* 13 · sueño */
+{ id:'sueno', bar:1, r:function(){ var o = unica('sueno', [['siempre','Todo el tiempo'],['seguido','Seguido'],['poco','Pocas veces'],['nunca','Nunca']]);
+  return { html: T('¿El dolor te está afectando el <u>sueño</u>?') + P('(por ejemplo, te cuesta encontrar una posición cómoda para dormir)', 'gris') + o.html, bind: o.bind }; } },
+
+/* 14 · empeora */
+{ id:'empeora', bar:1, r:function(){ var o = unica('empeora', [['peor','Sí, cada vez peor'],['igual','Sigue igual'],['mejor','No, está mejorando']]);
+  return { html: T('¿El dolor empeora con el tiempo?') + o.html, bind: o.bind }; } },
+
+/* 15 · qué probaste */
+{ id:'probo', bar:1, r:function(){ var o = varias('probo', [{ ops: PROBO }], 'otro');
+  return { html: T('¿Qué probaste hasta ahora para el <b>' + dolor() + '</b>?') + P('Elegí todas las que correspondan') + o.html + boton('Continuar'), bind: o.bind }; } },
+
+/* 16 · buenas manos */
+{ id:'buenasManos', bar:1, r:function(){
+  var m = (A.probo || []).filter(function(x){ return x !== 'otro'; }).slice(0, 3).map(function(x){ for (var i = 0; i < PROBO.length; i++) if (PROBO[i][0] === x) return PROBO[i][2]; return x; });
+  var txt = m.length ? lista(m) : 'muchos tratamientos comunes';
+  return { html: '<div class="esp"></div>' + T('🔰 ¡Estás en buenas manos!') + P('Aunque la terapia postural es más nueva y por eso menos conocida que ' + txt + ', es más efectiva ➡️') + '<div class="esp"></div>' + boton('Continuar'),
+    bind: function(){ document.getElementById('sig').onclick = sig; } }; } },
+
+/* 17 · ensayo clínico */
+{ id:'ensayo', r:function(){ return {
+  html: T('<u>Resultados de un ensayo clínico de 2022:</u> la terapia postural logra un 77% más de mejora del dolor que la atención médica tradicional', 'chico')
+      + grafEnsayo()
+      + '<div class="fuente"><div class="gr">Fuente:</div><b>Effect of a Biopsychosocial Intervention or Postural Therapy on Disability and Health Care Spending Among Patients With Acute and Subacute Spine Pain: The SPINE CARE Randomized Clinical Trial.</b> <em>Choudhry NK, Fifer S, Fontanet CP, et al. JAMA, dic. 2022. doi: 10.1001/jama.2022.22625</em></div>'
+      + boton('Entendido'),
+  bind: function(){ document.getElementById('sig').onclick = sig; } }; } },
+
+/* 18 · nombre y edad */
+{ id:'datos', bar:1, r:function(){ return {
+  html: T('Por último') + P('Contanos un poco más <b>sobre vos</b>')
+      + '<div style="margin-top:14px"><input class="in" id="inNom" type="text" placeholder="Tu nombre" autocomplete="given-name" maxlength="30" value="' + esc(A.nombre || '') + '">'
+      + '<div class="err" id="errNom">Escribí tu nombre (solo letras)</div>'
+      + '<input class="in" id="inEdad" type="tel" inputmode="numeric" placeholder="Tu edad" maxlength="3" value="' + esc(A.edad || '') + '">'
+      + '<div class="err" id="errEdad">Escribí tu edad (solo números)</div></div>'
+      + boton('TERMINAR EL CUESTIONARIO'),
+  bind: function(){
+    var n = document.getElementById('inNom'), e = document.getElementById('inEdad');
+    document.getElementById('sig').onclick = function(){
+      var okN = /^[A-Za-zÀ-ÿñÑ][A-Za-zÀ-ÿñÑ .'-]*$/.test(n.value.trim());
+      var ed = parseInt(e.value, 10), okE = ed >= 12 && ed <= 110;
+      document.getElementById('errNom').classList.toggle('on', !okN);
+      document.getElementById('errEdad').classList.toggle('on', !okE);
+      if (okN && okE){ A.nombre = n.value.trim(); A.edad = ed; n.blur(); e.blur(); sig(); }
+    };
+  } }; } },
+
+/* 19 · calculando */
+{ id:'calculando', r:function(){
+  var R = 74, C = 2 * Math.PI * R;
+  return { html: '<div class="circ"><svg viewBox="0 0 170 170"><circle cx="85" cy="85" r="' + R + '" fill="none" stroke="#e4e6eb" stroke-width="11"/>'
+      + '<circle id="arco" cx="85" cy="85" r="' + R + '" fill="none" stroke="#171717" stroke-width="11" stroke-linecap="round" stroke-dasharray="' + C + '" stroke-dashoffset="' + C + '"/></svg><b id="pc">0%</b></div>'
+      + T('Calculando') + '<div class="cambia" id="cambia">Entendiendo tus respuestas...</div>',
+    bind: function(){
+      var msgs = ['Entendiendo tus respuestas...','Analizando qué te dispara el dolor...','Armando tu plan a medida...'], i = 0, t0 = Date.now(), DUR = 6000;
+      var arco = document.getElementById('arco'), pc = document.getElementById('pc'), ca = document.getElementById('cambia');
+      (function paso(){
+        var f = Math.min(1, (Date.now() - t0) / DUR);
+        arco.setAttribute('stroke-dashoffset', C * (1 - f)); pc.textContent = Math.round(f * 100) + '%';
+        var k = Math.min(2, Math.floor(f * 3)); if (k !== i){ i = k; ca.textContent = msgs[i]; }
+        if (f < 1) later(paso, 50); else later(sig, 400);
+      })();
+    } }; } },
+
+/* 20 · perfil */
+{ id:'perfil', r:function(){
+  var RIESGO = 74, segs = '';
+  for (var i = 1; i <= 30; i++){ var f = i / 30; segs += '<i style="background:' + (f <= .33 ? '#27ae60' : f <= .66 ? '#f39c12' : '#e74c3c') + '"></i>'; }
+  var dx = (A.diag || []).map(function(x){ return lbl(DIAG, x); }).join(', ') || 'Ninguno';
+  var n = nombre();
+  return { html: T('Análisis completo ✅') + P('<b>' + (n ? esc(n) + ', tenemos' : 'Tenemos') + ' algo que contarte...</b>')
+      + '<div class="perfil" style="background-image:url(' + imG('dolor') + ')"><div class="col">'
+      + '<div><small>Perfil del dolor</small><span>' + (TIPO[A.tipo] || '—') + '</span></div>'
+      + '<div><small>Hace cuánto</small><span>' + (AÑOS[A.hace] || '—') + '</span></div>'
+      + '<div><small>Diagnóstico</small><span>' + esc(dx) + '</span></div></div></div>'
+      + '<div class="caja riesgo"><div class="fila"><span>Riesgo de que el dolor se vuelva crónico</span><span class="pct">' + RIESGO + '%</span></div>'
+      + '<div class="barra"><div class="segs">' + segs + '</div><div class="aguja" style="left:' + RIESGO + '%"></div></div>'
+      + '<div class="ejes"><span>Bajo</span><span>Medio</span><span>Alto</span></div>'
+      + '<p>Tu perfil indica un <b>' + RIESGO + '%</b> de riesgo de que el dolor se vuelva crónico (el promedio es 40%). Cada día que esperás, cuesta más revertir el daño y recuperar el equilibrio natural de tus músculos.</p></div>'
+      + P('*Este resultado es orientativo, no es un diagnóstico médico.', 'gris')
+      + boton('VER MIS SÍNTOMAS'),
+    bind: function(){ document.getElementById('sig').onclick = sig; } }; } },
+
+/* 21 · síntomas */
+{ id:'sintomas', r:function(){
+  var o = varias('sintomas', [
+    { titulo:'Físicos', color:'#6A0DAD', ops:[['cans','Cansancio y poca energía'],['rig','Rigidez o menos movilidad'],['deb','Debilidad en la espalda o en el abdomen'],['miedo','Miedo a los movimientos bruscos']] },
+    { titulo:'Mentales', color:'#B22222', ops:[['dist','El dolor me distrae'],['enojo','Enojo e irritabilidad'],['ganas','Pocas ganas de moverme'],['ans','Ansiedad en general']] },
+    { titulo:'Sociales', color:'#CC5500', ops:[['auto','Baja autoestima'],['atr', g('Sentirme poco atractiva o que no merezco amor','Sentirme poco atractivo o que no merezco amor')],['salir','Menos ganas de salir y ver gente'],['aisl', g('Sentirme aislada de los demás','Sentirme aislado de los demás')]] },
+    { ops:[['ninguno','Ninguno de estos']] }
+  ], 'ninguno');
+  return { html: T('El ' + dolor() + ' también puede traer efectos físicos y psicológicos', 'chico') + P('Marcá tus síntomas:') + o.html + boton('Continuar'), bind: o.bind }; } },
+
+/* 22 · evitar actividades */
+{ id:'evita', bar:1, r:function(){ var o = unica('evita', [['nunca','Nunca'],['aveces','A veces'],['seguido','Seguido'],['siempre','Todo el tiempo']]);
+  return { html: T('¿Qué tan seguido dejás de hacer cosas por el <b>' + dolor() + '</b>?') + o.html, bind: o.bind }; } },
+
+/* 23 · vida personal */
+{ id:'vida', bar:1, r:function(){ var e = escala('vida', 'No la afecta', 'La afecta mucho');
+  return { html: T('¿Cuánto afecta el <b>' + dolor() + '</b> tu vida personal?') + P('(por ejemplo, la relación con tu pareja, tu familia o tus hijos)', 'gris') + e.html, bind: e.bind }; } },
+
+/* 24 · autoestima */
+{ id:'autoestima', bar:1, r:function(){ var e = escala('autoestima', 'No la afecta', 'La afecta mucho');
+  return { html: T('¿Cuánto afecta el <b>' + dolor() + '</b> tu confianza y tu autoestima?') + e.html, bind: e.bind }; } },
+
+/* 25–29 · las placas rojas + el camino */
+{ id:'rojo1', fondo:'rojo', r:function(){ return placa(dots(5,0), im('rojo1'), 'El dolor se vuelve crónico',
+  'Si dejás pasar el ' + dolor() + ', se puede convertir en algo permanente. Una vez que el dolor se vuelve crónico, es mucho más difícil —y a veces imposible— revertirlo del todo.', 'chica'); } },
+{ id:'rojo2', fondo:'rojo', r:function(){ return placa(dots(5,1), im('rojo2'), 'El dolor se extiende y empeora',
+  'Un dolor de espalda que no se trata hace que el cuerpo compense con una mala postura, y eso trae dolor nuevo en el cuello, los hombros, las caderas y las rodillas.'); } },
+{ id:'rojo3', fondo:'rojo', r:function(){ return placa(dots(5,2), im('rojo3'), 'El dolor te desgasta la cabeza',
+  'Vivir con dolor constante aumenta el riesgo de depresión, ansiedad y problemas para dormir, y te va sacando la energía y las ganas.'); } },
+{ id:'rojo4', fondo:'rojo', r:function(){ return placa(dots(5,3), im('rojo4'), 'El dolor te roba el futuro',
+  'Según la Organización Mundial de la Salud, el dolor lumbar es la principal causa de discapacidad en el mundo. Si no se trata, trae rigidez, pérdida de músculo y de movilidad.'); } },
+{ id:'camino', fondo:'pizarra', r:function(){ return placa(dots(5,4), imG('camino'), 'El camino a la recuperación',
+  'Recuperarte es posible. Al <b>corregir tu postura, le sacás carga a la columna y a las articulaciones</b>, y eso te devuelve la movilidad y una <b>vida sin dolor</b>.'); } },
+
+/* 30–34 · las placas buenas */
+{ id:'bueno1', r:function(){ return placa(dots(5,0), imG('ejerc'), 'Recuperá tu cuerpo',
+  'Ejercicios respaldados por la ciencia que te ayudan a corregir la postura, fortalecer los músculos débiles y proteger la columna y las articulaciones, para que vuelvas a sentirte bien.'); } },
+{ id:'bueno2', r:function(){ return placa(dots(5,1), imG('postura'), 'Resultados que duran',
+  esc(CONFIG.MARCA) + ' te da resultados duraderos porque recupera el equilibrio natural de tus músculos: de forma segura, natural y sin tratamientos eternos.'); } },
+{ id:'bueno3', r:function(){ return placa(dots(5,2), im('analisis'), 'Chau prueba y error',
+  'Tu plan se arma 100% a la medida de tu cuerpo, según tus respuestas, para que avances más rápido y sin adivinar.'); } },
+{ id:'bueno4', r:function(){ return placa(dots(5,3), imG('semanas'), 'Mantené la motivación',
+  'Recuperar tu cuerpo puede ser un desafío. Tu rutina diaria te mantiene ' + g('motivada','motivado') + ' mientras te convertís en tu mejor versión.'); } },
+{ id:'bueno5', r:function(){ return placa(dots(5,4), imG('ad'), 'Volvé a vivir sin límites',
+  'No dejes que el ' + dolor() + ' decida lo que podés hacer y lo que no: recuperá la libertad de moverte, de jugar y de vivir a tu manera.'); } },
+
+/* 35 · testimonios */
+{ id:'testimonios', r:function(){
+  function rs(t, u, x){ return '<div class="resena"><div class="cab"><b>' + t + '</b><i>' + u + '</i></div><div class="est">★★★★★</div><div>' + x + '</div></div>'; }
+  return { html: T('Esto es lo que dicen:')
+      + rs('Me alegra haber encontrado estos ejercicios', 'JorgeM_123', 'Hace 2 semanas que hago la terapia postural y la verdad que mejoré la columna. Me siento más seguro con mi espalda. Pruébenlo ustedes también.')
+      + rs('Me encanta', 'Caro_629', '¡Me encanta! Probé un montón de cosas para la espalda y esta es lejos la más cómoda.')
+      + rs('Tenés que probarlo', 'Martinnnnn', 'Seguí este plan de terapia postural y ahora estoy en mi mejor momento. Te cambia todo, no te lo pierdas.')
+      + rs('Me cambió el día a día', 'LuGomezz', 'Se me fue el dolor de espalda de estar tantas horas sentada en la oficina. ¡Fácil de seguir y en 15 minutos por día!')
+      + boton('Continuar'),
+    bind: function(){ document.getElementById('sig').onclick = sig; } }; } },
+
+/* 36 · fecha */
+{ id:'fecha', r:function(){ return {
+  html: T('Según tu perfil, estimamos que VOS podés aliviar tu ' + dolor() + ' para el', 'chico')
+      + '<div style="text-align:center"><span class="fecha" id="fecha">&nbsp;</span></div>'
+      + grafPrediccion() + P('*solo a modo ilustrativo', 'gris')
+      + '<div class="det"><div><b>⏱️ Duración:</b> 15 min por día</div><div><b>👟 Aparatos:</b> no hacen falta</div>'
+      + '<div class="nota"><b>Nota:</b> <i>Todos los ejercicios del plan se pueden hacer en casa o en el trabajo, sin nada especial, así que podés arrancar cuando quieras.</i></div></div>'
+      + boton('Continuar'),
+  bind: function(){
+    var el = document.getElementById('fecha'), hoy = new Date(), d = 97;
+    (function paso(){
+      var x = new Date(hoy); x.setDate(hoy.getDate() + d);
+      el.innerHTML = '<b>' + x.toLocaleDateString('es-AR', { day:'numeric', month:'long', year:'numeric' }) + '</b> 🏆';
+      if (d > 90){ d--; later(paso, 400); }
+    })();
+    document.getElementById('sig').onclick = sig;
+  } }; } },
+
+/* 37 · objetivos */
+{ id:'objetivos', r:function(){ var o = varias('objetivos', [{ ops: OBJ }]);
+  return { html: T('Para terminar, elegí tus objetivos:') + P('(Por qué te va a ir bien una vez que arranques)', 'gris') + o.html + boton('Continuar'), bind: o.bind }; } },
+
+/* 38 · máquina de escribir 1 */
+{ id:'tipeo1', r:function(){ return {
+  html: '<div class="tipeo" id="tip"></div>',
+  bind: function(){
+    var el = document.getElementById('tip'), n = nombre();
+    var a = '¡Hola' + (n ? ', ' + n : '') + '!', b = g('Bienvenida','Bienvenido') + ' a ' + CONFIG.MARCA + ', tu camino a la libertad.';
+    escribir(el, a, function(){ later(function(){ borrar(el, function(){ escribir(el, b, function(){ later(sig, 1300); }); }); }, 700); });
+  } }; } },
+
+/* 39 · máquina de escribir 2 + tarjeta del plan */
+{ id:'tipeo2', r:function(){
+  var ob = (A.objetivos || []).slice(0, 3).map(function(x){ return '<div>' + lbl(OBJ, x) + '</div>'; }).join('') || '<div>Vivir sin dolor</div>';
+  return { html: '<div class="tipeo" id="tip" style="margin-top:50px;min-height:100px"></div>'
+      + '<div class="plan" style="background-image:url(' + imG('bien') + ')"><div class="col">'
+      + '<div class="nom">' + esc(nombre() || 'Tu plan') + '</div>'
+      + '<div class="obj"><small>Objetivos</small>' + ob + '</div>'
+      + '<div><small>Detalles del plan</small><div style="font-size:16px;font-weight:600">12 semanas · 15 min por día</div></div></div></div>'
+      + boton('VER MI PLAN'),
+    bind: function(){
+      var el = document.getElementById('tip'), btn = document.getElementById('sig');
+      var txt = ['Con tus respuestas, armamos un plan solo para vos', 'Está pensado para sacarte el ' + dolor() + ' para siempre', 'Ahora, es momento de invertir en vos.'];
+      btn.disabled = true; later(function(){ btn.disabled = false; }, 15000);
+      var k = 0;
+      (function uno(){ escribir(el, txt[k], function(){ if (k < txt.length - 1){ later(function(){ el.textContent = ''; k++; uno(); }, 1000); } else btn.disabled = false; }); })();
+      btn.onclick = sig;
+    } }; } },
+
+/* 40 · la oferta */
+{ id:'oferta', oferta:1, r: oferta }
+];
+
+function placa(dt, src, tit, txt, cls){
+  return { html: dt + foto(src, cls) + T(tit) + P(txt) + boton('Siguiente &gt;'), bind: function(){ document.getElementById('sig').onclick = sig; } };
+}
+function escribir(el, txt, fin){ var i = 0; el.textContent = ''; (function p(){ if (i < txt.length){ el.textContent += txt.charAt(i++); later(p, 55); } else fin && fin(); })(); }
+function borrar(el, fin){ (function p(){ var t = el.textContent; if (t.length){ el.textContent = t.slice(0, -1); later(p, 35); } else fin && fin(); })(); }
+
+/* ═════════════════ LA ÚLTIMA SLIDE ═════════════════ */
+function oferta(){
+  var ahorro = CONFIG.PRECIO_TACHADO - CONFIG.PRECIO;
+  var off = Math.round(ahorro / CONFIG.PRECIO_TACHADO * 100);
+  var cuota = Math.ceil(CONFIG.PRECIO / CONFIG.CUOTAS);
+  var n = nombre();
+  var nivel = (A.intensidad == null ? 7 : A.intensidad);
+  var chips = [(LOC[A.zona] || {}).lbl, 'Dolor ' + nivel + '/10', AÑOS[A.hace]].filter(Boolean);
+  var tpl = document.getElementById('vsl-template');
+  var tieneVSL = !!(tpl && tpl.innerHTML.trim());
+  var RES = A.gen === 'm'
+    ? [['resM1','Daniel, 30 años · CABA','Se me fue el dolor de espalda de las mañanas. Me siento 10 años más joven.'],
+       ['resM2','Juan, 45 años · La Plata','Volví a alzar a mis hijos sin nada de dolor.'],
+       ['resM3','Marcos, 52 años · Mendoza','A las 3 semanas la espalda me dejó de doler.']]
+    : [['resF1','Helena, 30 años · Rosario','A las 8 semanas, el dolor lumbar por fin se me fue.'],
+       ['resF2','Inés, 27 años · Córdoba','Ahora aguanto las reuniones sentada sin que me duela la espalda.'],
+       ['resF3','Olga, 43 años · Mar del Plata','Por primera vez en años, estoy sin dolor.']];
+
+  function caja(){
+    return '<div class="panel"><div class="chapa">★ PRECIO DE LANZAMIENTO ★</div>'
+      + '<div class="prod">' + esc(CONFIG.PRODUCTO) + '</div>'
+      + '<div class="bajada">12 SEMANAS · 15 MIN POR DÍA · SIN APARATOS</div>'
+      + '<div class="precio"><span class="antes jsAntes">' + pesos(CONFIG.PRECIO_TACHADO) + '</span><span class="ahorro">Ahorrás ' + pesos(ahorro) + ' · ' + off + '% OFF</span>'
+      + '<div class="hoy jsHoy">' + pesos(CONFIG.PRECIO) + '</div>'
+      + '<div class="unico">Pago único · sin suscripción</div>'
+      + '<div class="cuotas">o ' + CONFIG.CUOTAS + ' cuotas de ' + pesos(cuota) + ' con Mercado Pago</div></div>'
+      + '<div class="incl"><h4>Todo lo que te llevás</h4><ul>'
+      + '<li><i class="tk"></i><span><b>Plan de Terapia Postural de 12 semanas</b>, armado según tus respuestas para el ' + dolor() + '</span></li>'
+      + '<li><i class="tk"></i><span>Rutinas de <b>15 minutos</b> para fortalecer y aflojar la espalda, el cuello y los hombros</span></li>'
+      + '<li><i class="tk"></i><span>Ejercicios para principiantes, aunque haga años que no te movés</span></li>'
+      + '<li><i class="tk"></i><span>Todo en casa o en el trabajo: <b>sin aparatos</b> ni turnos</span></li>'
+      + '<li><i class="tk"></i><span>Pensado para un alivio que dure, para que sigas ' + g('activa','activo') + ' y sin dolor</span></li>'
+      + '</ul><div class="vida"><span class="ic">♾️</span><span>Acceso de por vida, sin vencimiento</span></div></div>'
+      + '<div class="regalos"><div class="tt">+ 2 regalos incluidos, sin costo</div><ul>'
+      + '<li><b>Rutina SOS de 5 minutos</b> para cuando te agarra el dolor</li>'
+      + '<li><b>Guía de postura para el día a día:</b> cómo sentarte, manejar y dormir sin cargar la columna</li></ul>'
+      + '<div class="val"><span>Valor: <s>' + pesos(CONFIG.VALOR_REGALOS) + '</s></span><span class="gratis">HOY: GRATIS</span></div></div>'
+      + '<a class="btn js-cta" href="/checkout" rel="noopener">QUIERO MI PLAN</a>'
+      + '<div class="conf"><span>🔒 Pago seguro</span><span>⚡ Acceso inmediato por mail</span><span>🛡️ Garantía de 7 días</span></div></div>';
+  }
+
+  var html = '<div class="reloj">⏳ Tu descuento del ' + off + '% está reservado por <b id="reloj">' + CONFIG.MINUTOS_RESERVA + ':00</b></div>'
+    + '<div class="chips">' + chips.map(function(c){ return '<span>' + esc(c) + '</span>'; }).join('') + '</div>'
+    + '<h1 class="h1">' + (n ? esc(n) + ', tu' : 'Tu') + ' <em>Plan de Terapia Postural</em> está listo</h1>'
+    + '<p class="lead">Rutinas simples y suaves para aliviar el ' + dolor() + ' desde tu casa.</p>'
+    + (tieneVSL ? '<div class="vsl"><div class="ratio">' + tpl.innerHTML + '</div></div>' : '')
+    + '<div id="ofertaWrap"' + (tieneVSL && CONFIG.SEGUNDOS_OFERTA > 0 ? ' hidden' : '') + '>'
+    + '<div class="vs"><div class="lado ahora"><div class="cab">Ahora</div><img src="' + imG('dolor') + '" alt="">'
+    +   '<ul><li><small>Nivel de dolor</small><b>' + nivel + '/10</b></li><li><small>Movilidad</small><b>Limitada</b></li><li><small>Riesgo de cronicidad</small><b>74%</b></li></ul></div>'
+    + '<div class="lado luego"><div class="cab">Con tu plan</div><img src="' + imG('bien') + '" alt="">'
+    +   '<ul><li><small>Nivel de dolor</small><b>0–2/10</b></li><li><small>Movilidad</small><b>Libre</b></li><li><small>Riesgo de cronicidad</small><b>Bajo</b></li></ul></div></div>'
+    + caja()
+    + '<div class="gar"><svg viewBox="0 0 66 66"><circle cx="33" cy="33" r="31" fill="#171717"/><circle cx="33" cy="33" r="25" fill="none" stroke="#fff" stroke-width="1.5" stroke-dasharray="2 3"/>'
+    +   '<text x="33" y="31" text-anchor="middle" fill="#fff" font-family="Urbanist,sans-serif" font-weight="900" font-size="17">7</text><text x="33" y="44" text-anchor="middle" fill="#fff" font-family="Urbanist,sans-serif" font-weight="800" font-size="8.5" letter-spacing="1">DÍAS</text></svg>'
+    +   '<p><b>Garantía de 7 días.</b> Probalo tranquil' + g('a','o') + '. Si en 7 días sentís que no es para vos, te devolvemos el 100% de tu plata. Sin preguntas.</p></div>'
+    + '<h2 class="sec">Resultados que nos enorgullecen</h2>'
+    + '<div class="car" id="car">' + RES.map(function(r){ return '<div class="res"><img src="' + im(r[0]) + '" alt=""><div><b>' + r[1] + '</b><p>' + r[2] + '</p></div></div>'; }).join('') + '</div>'
+    + '<div class="puntos" id="puntos">' + RES.map(function(_, i){ return '<i' + (i ? '' : ' class="on"') + '></i>'; }).join('') + '</div>'
+    + '<h2 class="sec">Lo que más nos preguntan</h2>'
+    + faq('Ya probé de todo: analgésicos, kinesio, quiropraxia. ¿Por qué esto funcionaría?', 'Esos tratamientos más que nada calman los síntomas. La terapia postural va a la raíz: los desequilibrios musculares y los hábitos de postura que hay detrás de tu dolor, con un plan armado según tus respuestas, tus síntomas y tus objetivos. En un ensayo clínico de 2022, la terapia postural logró un 77% más de mejora del dolor que la atención médica tradicional.')
+    + faq('¿Sirve si mi dolor viene de una hernia de disco, una ciática o una estenosis?', 'Sí. El movimiento correcto es una de las formas más efectivas —y más recomendadas por los médicos— de manejar estas condiciones. Tu plan se arma alrededor de lo tuyo y fortalece los músculos que sostienen la columna.')
+    + faq('Hace años que tengo este dolor. ¿No es tarde?', 'Casi nunca es tarde. La postura y el equilibrio muscular mejoran a cualquier edad, y el plan va subiendo de a poco, así que el progreso se suma semana a semana.')
+    + faq('¿Cómo lo recibo? ¿Hay que pagar todos los meses?', 'Apenas se confirma el pago te llega el acceso por mail. Es un pago único: no hay suscripción ni cobros mensuales.')
+    + '<div class="cierre"><h2 class="sec" style="margin-top:28px">Empezá hoy a vivir sin dolor</h2>'
+    + '<div class="antes jsAntes">' + pesos(CONFIG.PRECIO_TACHADO) + '</div><div class="hoy jsHoy">' + pesos(CONFIG.PRECIO) + '</div><div class="unico" style="margin-bottom:6px">Pago único · acceso de por vida</div>'
+    + '<a class="btn js-cta" href="/checkout" rel="noopener" style="margin-top:12px">QUIERO MI PLAN</a></div>'
+    + '<p class="legal">Los resultados pueden variar de persona a persona. Este plan no reemplaza la consulta con un profesional de la salud: si tenés un dolor fuerte o reciente, consultá a tu médico antes de empezar.</p>'
+    + '</div>';
+
+  return { html: html, bind: function(){
+    ligarCTAs();
+    document.querySelectorAll('.faq button').forEach(function(b){ b.onclick = function(){ b.parentNode.classList.toggle('ab'); }; });
+    var car = document.getElementById('car'), pts = document.querySelectorAll('#puntos i');
+    car.addEventListener('scroll', function(){ var i = Math.round(car.scrollLeft / (car.firstChild.offsetWidth + 12)); pts.forEach(function(p, k){ p.classList.toggle('on', k === i); }); }, { passive:true });
+    /* reloj de la reserva */
+    var fin = Date.now() + CONFIG.MINUTOS_RESERVA * 60000, rl = document.getElementById('reloj');
+    (function tic(){ var s = Math.max(0, Math.round((fin - Date.now()) / 1000)); rl.textContent = String(Math.floor(s / 60)).padStart(2, '0') + ':' + String(s % 60).padStart(2, '0'); if (s > 0) later(tic, 1000); })();
+    /* VSL: la oferta se destapa en el segundo del precio */
+    if (tieneVSL && CONFIG.SEGUNDOS_OFERTA > 0) later(function(){ document.getElementById('ofertaWrap').hidden = false; }, CONFIG.SEGUNDOS_OFERTA * 1000);
+    /* barra fija desde el primer scroll */
+    var fija = document.getElementById('fija');
+    window.onscroll = function(){ fija.classList.toggle('on', cur === S.length - 1 && window.scrollY > 380 && !document.getElementById('ofertaWrap').hidden); };
+  } };
+}
+function faq(q, a){ return '<div class="faq"><button>' + q + '</button><p>' + a + '</p></div>'; }
+
+/* ───────── los botones de compra: un solo lugar ───────── */
+function destino(){
+  var q = location.search.replace(/^\?/, '').split('&').filter(function(p){ return p && p.indexOf('paso=') !== 0; }).join('&');
+  return CONFIG.CHECKOUT + (q ? (CONFIG.CHECKOUT.indexOf('?') < 0 ? '?' : '&') + q : '');
+}
+function ligarCTAs(){
+  document.querySelectorAll('.js-cta').forEach(function(a){
+    a.href = destino();
+    if (a.dataset.cta) return; a.dataset.cta = '1';
+    a.addEventListener('click', function(){ try { if (window.fbq) fbq('track', 'AddToCart', { value: CONFIG.PRECIO, currency: 'ARS' }); } catch (e) {} });
+  });
+  document.querySelectorAll('.jsAntes').forEach(function(e){ e.textContent = pesos(CONFIG.PRECIO_TACHADO); });
+  document.querySelectorAll('.jsHoy').forEach(function(e){ e.textContent = pesos(CONFIG.PRECIO); });
+}
+
+/* ───────── motor ───────── */
+var BAR = S.map(function(s, i){ return s.bar ? i : -1; }).filter(function(i){ return i >= 0; });
+function render(){
+  clearTimers();
+  var s = S[cur], v = s.r();
+  document.body.className = s.fondo || '';
+  var top = document.getElementById('top');
+  top.hidden = !s.bar;
+  if (s.bar){ var k = BAR.indexOf(cur); document.getElementById('fill').style.width = Math.round((k + 1) / BAR.length * 100) + '%'; }
+  if (!s.oferta) document.getElementById('fija').classList.remove('on');
+  document.getElementById('pie').hidden = !(s.oferta || cur === 0);
+  $app.innerHTML = '<section class="pant" data-id="' + s.id + '">' + v.html + '</section>';
+  window.scrollTo(0, 0);
+  v.bind && v.bind();
+}
+function ir(i, apilar){ if (apilar !== false) hist.push(cur); cur = Math.max(0, Math.min(S.length - 1, i)); render(); }
+function sig(){ ir(cur + 1); }
+document.getElementById('atras').onclick = function(){
+  /* se saltean las pantallas que pasan solas (la carga y el tipeo) */
+  var p = hist.pop(); while (p != null && (S[p].id === 'calculando' || S[p].id === 'tipeo1')) p = hist.pop();
+  if (p != null) ir(p, false);
+};
+document.getElementById('marcaTop').textContent = CONFIG.MARCA;
+document.getElementById('pie').innerHTML = '© ' + new Date().getFullYear() + ' ' + esc(CONFIG.MARCA) + '. Todos los derechos reservados.<br>Este sitio no reemplaza la consulta con un profesional de la salud.';
+ligarCTAs();
+
+/* arranque: siempre en la portada. ?paso=N sólo para probar */
+try { Object.keys(localStorage).forEach(function(k){ if (k.indexOf('el_') === 0) localStorage.removeItem(k); }); } catch (e) {}
+var pedido = parseInt((location.search.match(/[?&]paso=(\d+)/) || [])[1], 10);
+cur = (pedido >= 0 && pedido < S.length) ? pedido : 0;
+render();
+window.__QUIZ = { S: S, A: A, ir: ir, sig: sig };
+})();
+</script>
+</body>
+</html>

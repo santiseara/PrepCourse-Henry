@@ -1,3 +1,8 @@
+## 2026-12-07 · ESPALDA LIBRE: quiz de dolor de columna (clon de Postureletics)
+- Quiz en voseo de 40 pantallas (de 47): sin mail, consentimiento ni términos, y 5 de relleno afuera. Última slide en nuestro estilo, pago único $18.990.
+- Entrega en `~/Desktop/Espalda Libre/`, copia en `OUTPUTS/2026-12-07-quiz-espalda-libre-ar.html`, scripts en `OUTPUTS/scripts-quiz/espalda-libre/`.
+- WIKI: `espalda-libre.md` nueva + índice.
+
 ## 2026-12-07 · POSPAGOS RETRATO: árbol completo con Panda, probado en demo
 - UP1-3 con los embeds de Panda y el botón al minuto (corrección de Santiago, sumada a `WIKI/embudo-vsl-post-pago.md`). Recorrido completo en el demo: OK. Funnel pausado.
 

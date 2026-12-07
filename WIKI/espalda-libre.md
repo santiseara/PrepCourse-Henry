@@ -1,0 +1,27 @@
+# Espalda Libre
+
+> Oferta nueva 🇦🇷 Argentina: quiz de dolor de columna clonado de **Postureletics** (`assessment.postureletics.com/q/quiz-qtr-start-web`, app de terapia postural por suscripción en EE. UU.), en voseo y con **pago único de AR$ 18.990**.
+
+## Ideas clave
+- **El original:** 47 pantallas en un JSON (`window.QUIZ`) que pinta su propio player, más un paywall aparte (`/pw/posture-quiz-pw`) con 3 planes de suscripción a US$ 15,19 / 36,99 / 99,99 (61 % OFF) y un downsell si cierran el checkout. Diseño blanco, Urbanist, opciones en gris claro, botón negro y placas rojas a sangre.
+- **Su mecanismo:** la *terapia postural* contra los tratamientos que "solo calman" (analgésicos, kinesio, quiropraxia), apoyado en un ensayo real (SPINE CARE, JAMA 2022: 77 % más de mejora del dolor). Sus tres golpes son el **74 % de riesgo de que el dolor se vuelva crónico**, las **4 placas rojas** (se vuelve crónico / se extiende / te desgasta / te roba el futuro) y la **predicción de fecha**.
+- **Nuestro quiz (7/12): 40 pantallas.** Sacados: mail + consentimiento de datos + términos (pedido de Santiago) y 5 de relleno: *¿te lo recomendó un médico?*, *¿movés libre las articulaciones?*, *¿qué tan satisfecho estás con tu cuerpo?*, *¿cuánto te preocupa?* y la placa *Bienvenido a Postureletics, +10.000 usuarios*. La de *8 de cada 10 eliminaron el dolor* se fundió con los testimonios: son cifras de usuarios de ellos, no se clonan.
+- **Última slide en nuestro estilo** (no su paywall de planes): reloj de reserva, chips con sus respuestas, "Ahora / Con tu plan", caja de precio de lanzamiento ($48.990 tachado → $18.990, 61 % OFF, 3 cuotas de $6.330, pago único), todo lo que te llevás, 2 regalos, garantía de 7 días, resultados antes/después, FAQ, cierre y barra fija.
+
+## Detalles / notas
+- Marca inventada: **Espalda Libre** · producto **Plan de Terapia Postural** (12 semanas, 15 min por día, sin aparatos). Se cambia en el `CONFIG`.
+- Imágenes de ellos, reusadas y embebidas (27, 421 KB el archivo entero). Rehechas con Pillow: las chapitas BEFORE/AFTER → ANTES/DESPUÉS y las 4 etiquetas del análisis de postura; recortados los ejes "1 week / 4 weeks". **No se usaron:** logos de Stanford/Harvard, laureles de App Store, estrellas de Trustpilot, el mapa de testimonios en inglés.
+- Checkout relativo `/checkout` con UTMs. Slot de VSL opcional (`<template id="vsl-template">`).
+- Entrega: `~/Desktop/Espalda Libre/landing/PEGAR-EN-IMPULTIENDA.txt` · scripts en `OUTPUTS/scripts-quiz/espalda-libre/`.
+
+## Preguntas abiertas
+- Tienda en ImpulTienda y checkout (Santiago todavía no lo mandó).
+- Producir el plan y los 2 regalos (Rutina SOS de 5 min · Guía de postura para sentarse, manejar y dormir).
+- ¿Va con VSL o sin VSL?
+
+## Relacionado
+[[quizzes-reglas-de-armado]] · [[quiz-funnel]] · [[limpia-dolor]]
+
+## Fuentes
+- `assessment.postureletics.com/q/quiz-qtr-start-web` y `/pw/posture-quiz-pw` (bajados el 7/12)
+- Pedido de Santiago, conversación del 2026-12-07

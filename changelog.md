@@ -1,13 +1,10 @@
-## 2026-12-07 (noche) — Corrección: audio cortado en los videos
+## 2026-12-07 (noche) — MÉTODO GUAU: subida a Drive
+- 10 videos subidos a Ebook Dami / Ebook Metodo Guau (LATAM) / Videos terminados. WIKI/metodo-guau.md: método de subida por Chrome.
 
-## 2026-12-07 (noche)
-- MÉTODO GUAU: 10 videos subidos a Drive (Ebook Metodo Guau (LATAM) / Videos terminados). WIKI/metodo-guau.md: método de subida por Chrome.
+## 2026-12-07 (noche) — Corrección: audio cortado en los videos
 - Causa: loudnorm dentro del render dejaba saltos de timestamps en el AAC. Ahora el audio va en WAV continuo y el editor controla saltos. Regla en WIKI/metodo-guau.md.
 
 ## 2026-12-07 (noche) — MÉTODO GUAU: producción
-
-## 2026-12-07 (noche)
-- MÉTODO GUAU: 10 videos subidos a Drive (Ebook Metodo Guau (LATAM) / Videos terminados). WIKI/metodo-guau.md: método de subida por Chrome.
 - HeyGen: 11 renders Avatar IV; reglas de concurrencia y descarga en WIKI/metodo-guau.md. Editor edit_guau.py.
 
 ## 2026-12-07 · Skill «renovacion-creativos» instalada

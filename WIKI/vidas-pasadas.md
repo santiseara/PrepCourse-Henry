@@ -22,6 +22,29 @@
 - **Peso: 105 KB** con las 3 imágenes embebidas. Muy por debajo del tope de 800 KB de ImpulTienda.
 - Verificado: 11 pantallas, 0 desbordes a 390 px, 0 imágenes rotas, 0 errores de consola, los dos géneros, y los CTAs resueltos a `/checkout`.
 
+## Producto y tienda (2026-12-07)
+Santiago: *"Creá vos la tienda en ImpulTienda y hacé todo, meté el quiz, creá los ebooks"*.
+- **Quiz**: embed de Panda (`5a00be80-…`) pegado en `<template id="vsl-template">` **sólo el iframe** (el marco ya tiene
+  `aspect-ratio:9/16`). Se agregó el listener de `panda_timeupdate`: la oferta sale con el tiempo REAL del video
+  (`SEGUNDOS_OFERTA = 572`) y el reloj queda de respaldo. Probado por `postMessage`: oculta a 100 s, visible a 600 s.
+  Entregable: `~/Desktop/Vidas Pasadas/landing/PEGAR-EN-IMPULTIENDA.txt` (110 KB).
+- **Ebooks** (`~/Desktop/Vidas Pasadas/producto/`, fuente en `.taller/producto/build.py` + `contenido_mapa.py`), A5, estética del quiz:
+  - *Mapa de las Vidas Pasadas* (26 págs.): enseña a calcular el número kármico **con la misma fórmula del quiz**
+    (`red(camino + día + letras del nombre)`) y trae **9 registros** con lo que el VSL promete (quién fuiste, nombre que
+    llevaste, la cuenta abierta, cuántas vidas te cobran, dónde te cobran hoy, quién caminó con vos, tu señal), el
+    "qué esperar a las 24 h / 7 / 30 / 90 días", diario de señales y garantía de 30 días.
+  - *Regalo 2 · El Mapa de los Vínculos Kármicos* (10 págs.): tabla 9×9 con 5 tipos de vínculo y un gesto para cada uno.
+  - *Regalo 3 · El Calendario de tus Días de Mayor Fuerza 2027* (12 págs.): días calculados de verdad (número del día = tu número)
+    y días de cierre (número anterior al tuyo).
+- **Regalo 1 · El Alivio de la Primera Noche (audio)**: guion en `.taller/producto/audio/b1..b4.txt`, voz Orus con
+  `gemini-2.5-flash-preview-tts`. Listos b1, b2, b3 y b4a (97–99 % de palabras). **Falta `b4b` (el cierre, 75 palabras)**:
+  el TTS se colgó dos veces (655 s de casi silencio) y se agotó la **cuota gratis diaria (10 pedidos por día)** del 2.5;
+  el 3.1 devolvió vacío. Al retomar: generar `b4b` con el 2.5, verificar con whisper y pegar los 5 bloques.
+  Ojo: los bloques suman ~9:50 y el VSL promete **7 minutos**: recortar pausas largas a ~1,2 s para llegar a ~7:30.
+- **Tienda**: NO creada. Claude in Chrome no estaba conectado en la sesión. Falta: tienda es-AR en ARS con Mercado Pago,
+  pegar el quiz en *Diseño de tienda → Contenido → HTML propio*, subir los 3 PDFs + el audio y cargar los regalos en
+  *Diseño de ebooks* con sus valores (29.900 / 44.900 / 29.900).
+
 ## Preguntas abiertas
 - El **VSL está terminado** ([[vidas-pasadas-vsl]]) y la oferta del quiz ya está alineada a él (2026-12-07: Ritual de Saldo Kármico, stack $374.700 → $16.999, garantía de 30 días, `SEGUNDOS_OFERTA = 572` con el VSL de 10:58). Falta subirlo a Panda/VTurb y pegar el `<iframe>` en el `<template id="vsl-template">`.
 - Falta decidir la **tienda de ImpulTienda** (el checkout va relativo, así que funciona apenas se pegue).

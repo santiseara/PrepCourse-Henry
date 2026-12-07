@@ -301,7 +301,7 @@ body{
 </div>
 
 <!-- ═══ EMBED DEL VSL: pegar acá adentro SOLO el <iframe> de VTurb/Panda ═══ -->
-<template id="vsl-template"></template>
+<template id="vsl-template"><iframe id="panda-5a00be80-bc29-466e-b514-0d25d010e934" src="https://player-vz-c3e8527f-c25.tv.pandavideo.com/embed/?v=5a00be80-bc29-466e-b514-0d25d010e934" style="border:none;" allow="accelerometer;gyroscope;autoplay;encrypted-media;picture-in-picture" allowfullscreen="true" width="100%" height="100%" fetchpriority="high"></iframe></template>
 
 <script>
 /* ═══════════════════════════════════════════════════════════
@@ -689,7 +689,15 @@ function montarFinal(){
   }
 
   var seg = tieneVSL ? CONFIG.SEGUNDOS_OFERTA : 0;
-  if (seg > 0) setTimeout(destapar, seg * 1000);
+  if (seg > 0){
+    /* tiempo REAL del video de Panda; el reloj queda de respaldo */
+    window.addEventListener('message', function(e){
+      var d = e.data;
+      if (typeof d === 'string'){ try{ d = JSON.parse(d); }catch(_){ return; } }
+      if (d && d.message === 'panda_timeupdate' && +d.currentTime >= seg) destapar();
+    });
+    setTimeout(destapar, seg * 1000);
+  }
   else destapar();
 }
 

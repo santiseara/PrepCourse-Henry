@@ -1,3 +1,8 @@
+## 2026-12-07 · VIDAS PASADAS: embed de Panda en el quiz y los 3 ebooks
+- Quiz con el iframe de Panda y la oferta disparada por `panda_timeupdate` (572 s).
+- Ebooks: Mapa de las Vidas Pasadas, Vínculos Kármicos y Calendario 2027 (`producto/`). Audio del Regalo 1 a falta del cierre (cuota de TTS).
+- Tienda pendiente: sin Claude in Chrome en la sesión.
+
 ## 2026-12-07 · VIDAS PASADAS: subtítulos del VSL rehechos desde el audio final
 - Causa: huecos entre bloques de HeyGen perdidos por whisper (+0,7 s por bloque). Control anterior era circular.
 - Subtítulos nuevos transcribiendo el master, 3–4 palabras, verificador independiente (mediana +0,04 s). Quiz a 572 s.

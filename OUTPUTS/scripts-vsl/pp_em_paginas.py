@@ -65,6 +65,7 @@ CSS = r"""
 #emp .vw{position:relative;width:100%;max-width:380px;margin:0 auto;aspect-ratio:9/16;border-radius:18px;overflow:hidden;background:#000;
  box-shadow:0 0 0 1px var(--line),0 18px 50px rgba(0,0,0,.45)}
 #emp video{width:100%;height:100%;object-fit:cover;display:block}
+#emp .vw iframe{position:absolute;inset:0;width:100%;height:100%;border:0}
 #emp .play{position:absolute;inset:0;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:12px;border:0;cursor:pointer;
  background:linear-gradient(rgba(6,38,43,.15),rgba(6,38,43,.55));color:#fff;font:700 15px Poppins,sans-serif}
 #emp .play b{display:grid;place-items:center;width:84px;height:84px;border-radius:50%;background:linear-gradient(#9ff0de,#5fe3c8);color:#06262b;font-size:30px;
@@ -100,6 +101,7 @@ CSS = r"""
 
 def pagina_up(o, n):
     u = URLS[o['k']]
+    if u.get('panda'): return pagina_up_panda(o, n, u)
     memo = 'emng_up%d_cta' % n
     segs = u['video'] if isinstance(u['video'], list) else [u['video']]
     durs = u.get('durs', [0])
@@ -150,6 +152,58 @@ def pagina_up(o, n):
   if (v) {{ var t = (OFF[S.i] || 0) + (typeof v.currentTime === 'number' ? v.currentTime : 0);
            if (t > 0.5) S.vivo = true; if (t >= CTA_DELAY_SEC) show(); }}
   if (!S.vivo && Date.now() - S.t0 > (CTA_DELAY_SEC + 20) * 1000) show();
+  apply();
+ }}
+ setInterval(tick, 500); tick();
+}})();
+</script>
+"""
+
+def pagina_up_panda(o, n, u):
+    memo = 'emng_up%d_cta' % n
+    return CSS + f"""
+<div id="emp">
+ <div class="brand"><i>+</i>EMERGENCY MEDICINE: NO GUESSWORK</div>
+ <h1>{o['titulo']}</h1>
+ <div class="vw">
+  <iframe id="panda-{u['panda']}" src="{u['host']}/embed/?v={u['panda']}" allow="accelerometer;gyroscope;autoplay;encrypted-media;picture-in-picture" allowfullscreen="true" fetchpriority="high"></iframe>
+ </div>
+ <p class="wait" id="emp-wait{n}"><span></span>Your offer appears right here while you watch.</p>
+ <div class="cta" id="emp-cta{n}">
+  <img src="{{product-image}}" alt="">
+  <h2>{{product-title}}</h2>
+  <div class="px"><s>${o['tachado']}</s><b>{{price}}</b></div>
+  <p class="ln">{o['linea']}</p>
+  <button class="yes" data-pp-accept>{o['boton']}</button>
+  <button class="no" data-pp-decline>{o['no']}</button>
+  <p class="safe">&#128274; Charged to the same card, no need to type it again &middot; 7-day guarantee</p>
+ </div>
+</div>
+<script>
+(function(){{
+ var CTA_DELAY_SEC = {o['delay']}, N = {n}, MEMO = '{memo}', VID = 'panda-{u['panda']}';
+ var S = window.__empUp{n} || (window.__empUp{n} = {{shown:false, t:0, got:false, play0:0, t0:Date.now(), on:false}});
+ try {{ if (localStorage.getItem(MEMO) === '1') S.shown = true; }} catch(e) {{}}
+ if (S.on) return; S.on = true;
+ function show(){{ if (!S.shown) {{ S.shown = true; try {{ localStorage.setItem(MEMO, '1'); }} catch(e) {{}} }} }}
+ window.addEventListener('message', function(e){{
+  if (!/pandavideo/.test(e.origin || '')) return;
+  var d = e.data; if (typeof d === 'string') {{ try {{ d = JSON.parse(d); }} catch(x) {{ return; }} }}
+  if (!d) return; var m = String(d.message || d.event || d.type || '');
+  if (typeof d.currentTime === 'number' && /time/i.test(m)) {{ S.got = true; S.t = d.currentTime; if (!S.play0) S.play0 = Date.now() - d.currentTime * 1000; }}
+  if (/play/i.test(m) && !S.play0) S.play0 = Date.now();
+  if (/ended/i.test(m)) show();
+ }});
+ window.addEventListener('blur', function(){{ setTimeout(function(){{
+  var a = document.activeElement; if (a && a.id === VID && !S.play0) S.play0 = Date.now(); }}, 0); }});
+ function apply(){{
+  var c = document.getElementById('emp-cta' + N), w = document.getElementById('emp-wait' + N);
+  if (S.shown) {{ if (c && !c.classList.contains('on')) c.classList.add('on'); if (w) w.style.display = 'none'; }}
+ }}
+ function tick(){{
+  if (S.got) {{ if (S.t >= CTA_DELAY_SEC) show(); }}
+  else if (S.play0) {{ if (Date.now() - S.play0 >= CTA_DELAY_SEC * 1000) show(); }}
+  if (!S.play0 && Date.now() - S.t0 > (CTA_DELAY_SEC + 20) * 1000) show();
   apply();
  }}
  setInterval(tick, 500); tick();

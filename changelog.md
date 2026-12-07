@@ -1,3 +1,6 @@
+## 2026-12-07 (2) · GUARDIA US: VSL de los pospagos en Panda
+- UP1-3 con el player de Panda; el botón sale por `panda_timeupdate` (probado en el demo). WIKI `embudo-vsl-post-pago.md` actualizada.
+
 ## 2026-12-07 · VSL: subtítulos y labios sincronizados (regla con control obligatorio)
 - `vsl-reglas-de-armado.md` §0a-sexies: causa del desfase (redondeo de cuadros acumulado en 169 clips, +0,56 s al final), regla de cuadros absolutos y control de 3 mediciones antes de entregar.
 

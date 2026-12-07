@@ -2,8 +2,8 @@
 
 > Clon argentino del VSL de Astranumerica para la oferta [[vidas-pasadas]].
 > **Palabra clave para retomar: `VIDAS PASADAS`.**
-> Estado al 2026-12-07 00:00: **VSL TERMINADO con subtítulos — `VSL-VIDAS-PASADAS.mp4`, 14:28, 86 MB.**
-> Quiz ya alineado al VSL y con `SEGUNDOS_OFERTA = 750`. Sólo falta subir el video a Panda/VTurb y pegar el iframe.
+> Estado al 2026-12-07 08:45: **VSL v2 TERMINADO — `vsl/VSL-VIDAS-PASADAS.mp4`, 10:58, 123 MB.** Sin silencios, ×1,05,
+> avatar 38 %, b-roll en video de ellos, subtítulos y labios medidos. Falta subirlo a Panda/VTurb y pegar el iframe.
 
 ## Qué pidió Santiago (textual)
 
@@ -141,6 +141,34 @@ Copia del estilo de ellos, medido en un cuadro del original: **Montserrat SemiBo
 - Garantía **de 7 a 30 días** ("apretón de manos"), también en el sello dibujado. Entrega: audio al instante, Mapa en hasta 24 h.
 - El retrato borroneado ya no es un "regalo" aparte (el VSL dice 3 regalos): pasa a ser "Adentro de tu Mapa".
 - `SEGUNDOS_OFERTA = 750`. Sin iframe la oferta se sigue destapando al toque, así que no rompe nada.
+
+### 9 · VSL v2 (2026-12-07) — lo que pidió Santiago sobre el v1
+*"Termina aburriendo que sea solo imágenes… podés utilizar los de ellos blurreando los subtítulos… los subtítulos están
+acelerados nuevamente… quiero que aparezca más el avatar… metele un poco de velocidad, tiene muchos silencios."*
+Todo en `.taller/vsl/plan2/`: `master.py` → `subs2.py` → `timeline2.py` → `render2.py` (se corren en ese orden).
+- **Master**: los silencios de más de 0,30 s quedan en 0,22 s, cortados **igual en voz y en avatar** (449 cortes), y después ×1,05.
+  869 s → **658 s (10:58)**, ~270 ppm. Recortando a 0,10 s y ×1,10 quedaba en 9:40 y 285 ppm: demasiado rápido, sin respiro.
+  - ⚠️ `aselect` corta el audio **por bloques** (no por muestra) y lo dejó 3,5 s corto. El audio se corta en numpy por
+    muestra exacta (1 cuadro = 1.920 muestras a 48 kHz).
+  - ⚠️ `avatar-full` tiene **huecos de ~0,8 s entre bloques marcados sólo por timestamp**. Al decodificar a crudo se pierden
+    y el audio se adelanta. Hay que extraer con `aresample=async=1000:first_pts=0`.
+  - Control: los arranques de voz del original pasados por el mapa contra los del master dan **−0,015 s constante** en los 15 minutos.
+- **Desfase del v1 (la causa de "subtítulos acelerados")**: los labios se iban adelantando hasta +0,56 s por el redondeo de
+  cuadros clip por clip. Regla en [[vsl-reglas-de-armado]] §0a-sexies. En el v2: **labios 0,00 s** en 6 ventanas
+  y **subtítulos con mediana 0,000 s** contra la voz en cada minuto.
+- **B-roll de ellos**: el VSL de ellos se volvió a bajar en **404x720** (`.taller/vsl/vsl-ellos-720.mp4`; los segmentos `720p/`
+  del CDN también son públicos; no hay `1080p`). Sus planos **son video de IA**, no fotos.
+  - Quedan afuera: su presentador a cámara, los videos selfie de testimonios y los chats, los círculos "DIA 5/21", las placas
+    y mockups en portugués, y los planos con billetes de reales (lista `EXCL` en `timeline2.py`).
+  - Cada clip se elige por **alineación de guiones por cognados** PT↔ES (`anclas.json`, 175 anclas, monótonas): cae el plano
+    que ellos usaban para esa misma frase.
+  - ⛔ **El blur sobre su subtítulo NO sirve**: deja una franja fantasma a los costados del nuestro. Lo que funciona es
+    **encuadrar por arriba de su subtítulo**: `crop=308:548:48:0,scale=720:1280:flags=lanczos,unsharp=5:5:0.5`.
+    Su caja queda fuera de cuadro y la imagen sigue nítida en el celular.
+- **Proporción v2**: avatar **38 %** (52 ventanas: arranque, cada dos párrafos, toda la oferta del precio, la garantía y el cierre),
+  video de ellos 41 %, placas nuestras 16 %, imágenes fijas 4,5 %. 202 cortes en cuadros absolutos.
+- Precio en el **9:22**, "abajo del video hay un botón" en el **9:28** → `SEGUNDOS_OFERTA = 570` en el quiz.
+- El v1 quedó en `.taller/vsl/VSL-VIDAS-PASADAS-v1.mp4`.
 
 ## Lo que FALTA (en orden)
 

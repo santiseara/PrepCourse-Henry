@@ -1,3 +1,8 @@
+## 2026-12-07 · VIDAS PASADAS: VSL v2 (10:58)
+- Silencios recortados en voz y avatar con el mismo corte y ×1,05; avatar 38 %, b-roll en video del VSL de ellos (encuadrado por arriba de su subtítulo), labios y subtítulos medidos.
+- Quiz: `SEGUNDOS_OFERTA = 570`.
+- WIKI: `vidas-pasadas-vsl.md` §9, `vsl-reglas-de-armado.md` §0a-septies (encuadrar, no blurear), `vidas-pasadas.md`.
+
 ## 2026-12-07 (2) · GUARDIA US: VSL de los pospagos en Panda
 - UP1-3 con el player de Panda; el botón sale por `panda_timeupdate` (probado en el demo). WIKI `embudo-vsl-post-pago.md` actualizada.
 

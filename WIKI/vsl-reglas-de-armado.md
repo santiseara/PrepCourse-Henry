@@ -140,6 +140,15 @@ Guardalo en el cerebro: tienen que coordinar los subtítulos con los labios y lo
      (`silencedetect`) → mediana dentro de ±0,05 s y sin tendencia a lo largo del video.
 - Si uno falla, no se entrega: se corrige y se vuelve a medir.
 
+## 0a-septies. 🆕 2026-12-07 · B-roll del VSL de la competencia: encuadrar, no blurear
+Santiago: *"podés utilizar los de ellos blurreando los subtítulos y poniendo los nuestros… van a quedar mejor que todo imágenes"*.
+- **Blurear la franja del subtítulo de ellos queda mal**: la caja borroneada asoma como una franja fantasma a los costados del nuestro.
+- **Se encuadra por arriba de su subtítulo** (zoom ~1,3×) y su caja queda fuera de cuadro. En un 404x720 con la caja en y 555–600:
+  `crop=308:548:48:0,scale=720:1280:flags=lanczos,unsharp=5:5:0.5`.
+- Afuera siempre: su presentador, testimonios con cara o chats, placas y mockups con texto en su idioma, y la moneda de su país.
+- El plano se elige alineando los dos guiones (cognados) para que ilustre la misma frase. Ver [[vidas-pasadas-vsl]] §9.
+- Pedir la mejor calidad del CDN (`720p/` en vez de `360p/`): de 202x360 a 404x720.
+
 ## 0a-quinquies. 🆕 2026-12-07 · En la carpeta del VSL va SOLO el MP4 final
 Santiago, con Vidas Pasadas: *"Dejame solo el vsl en la carpeta, hay mil cosas y nc donde esta"*. En
 `~/Desktop/<oferta>/vsl/` queda **un solo archivo**: `VSL-<OFERTA>.mp4`. Guion, voces, renders del avatar, b-roll,

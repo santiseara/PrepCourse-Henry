@@ -79,7 +79,7 @@
 - **Los VSL van con Marta en HeyGen (Avatar IV 720p) y b-roll en VIDEO** (pedido explícito). VSL1 L3 navidad, VSL2 L8 bordo, VSL3 L6 azul. Voz Leda (3.1 flash tts) a 1.20; el cupo gratis de la API es de 10 por día, los 2 tramos que faltaron salieron de AI Studio por navegador con el mismo modelo.
 - **HeyGen:** el look L3 navidad no tenía voz asignada y HeyGen no deja usarlo ("Selected avatar has no available voice"): se le asignó una voz pública cualquiera (Annie), porque el audio igual es el nuestro. Subida de audio: parchear `HTMLInputElement.prototype.click` para que el input que crea el botón reciba el archivo (el drop sobre la caja ya no anda).
 - Guiones: `OUTPUTS/2026-12-07-vsl-pospagos-retrato-del-amor.md`. Taller: `~/Desktop/retrato-del-amor/.pospagos-trabajo/`.
-- **Estado:** voces listas; los 3 videos de HeyGen mandados a render (VSL1 `5cdae8fa…`, VSL2 `42e64de0…`, VSL3 `1fb2fa05…`). Falta: bajar, b-roll, montaje, PDFs, productos y portadas en Impul, páginas y árbol.
+- **Estado (7/12, se cortó por límite de uso):** PDFs hechos (`OUTPUTS/scripts-vsl/pp_ra_pdfs.py` → `.pospagos-trabajo/entregables/`, lunas nuevas 2027 calculadas con Meeus); los 2 upsells viejos borrados en Impul; b-roll: 175 clips de TikTok bajando a `.pospagos-trabajo/broll/clips` (búsqueda por tikwm desde el navegador: el `feed/search` por curl da Cloudflare, el download por curl anda). Voces listas; los 3 videos de HeyGen mandados a render (VSL1 `5cdae8fa…`, VSL2 `42e64de0…`, VSL3 `1fb2fa05…`). Falta: bajar, b-roll, montaje, PDFs, productos y portadas en Impul, páginas y árbol.
 
 ## Relacionado
 [[quizzes-reglas-de-armado]] · [[circulo-astral]] · [[apimart]] · [[quiz-funnel]]

@@ -26,7 +26,7 @@ for n in map(int, sys.argv[1:]):
     plan = {'piezas': piezas, 'guion': g, 'pools': [f'{POOL}/clips/{p}{b}' for p in PO[n] for b in ('', '_b')],
             'filtros': [f'{POOL}/f_{p}{b}.json' for p in PO[n] for b in ('', '_b')], 'usados': WK + '/broll_usados.json',
             'music': os.path.expanduser('~/Desktop/woof-method/anuncios/musica/nastelbom-advertising-424209.mp3'),
-            'music_db': -9, 'seed': n * 11, 'claves': CLAVES, 'hook_s': 3.0,
+            'music_db': -9, 'seed': n * 11, 'claves': CLAVES, 'hook_s': 14.1 if n == 2 else 3.0,
             'excluir': json.load(open(WK + '/broll_excluir.json')) if os.path.exists(WK + '/broll_excluir.json') else []}
     os.makedirs(WK + '/planes', exist_ok=True)
     json.dump(plan, open(f'{WK}/planes/g{n:02d}.json', 'w'), ensure_ascii=False, indent=1)

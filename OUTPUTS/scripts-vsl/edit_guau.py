@@ -39,34 +39,48 @@ def dur(p):
 def norm(w): return re.sub(r'[^\wáéíóúñü]', '', w.lower())
 
 
+REUSE = os.environ.get('REUSE') == '1' and os.path.exists(f'{TMP}/plan_cortes.json')
 # 1) A-roll: los tramos del avatar, en orden, a 1080x1920 30 fps con su audio
 parts = []
-for i, pz in enumerate(P['piezas']):
+for i, pz in enumerate([] if REUSE else P['piezas']):
     o = f'{TMP}/a{i:02d}.mov'
     e = pz.get('e') or dur(pz['src'])
     run([FF, '-y', '-ss', f"{pz.get('s', 0):.3f}", '-to', f'{e:.3f}', '-i', pz['src'],
          '-vf', f'scale={W}:{H}:flags=lanczos,fps={FPS},setsar=1', '-af', 'aresample=48000',
          '-c:v', 'libx264', '-preset', 'veryfast', '-crf', '17', '-c:a', 'pcm_s16le', o])
     parts.append(o)
-open(f'{TMP}/al.txt', 'w').write(''.join(f"file '{p}'\n" for p in parts))
 AR = f'{TMP}/aroll.mov'
-run([FF, '-y', '-f', 'concat', '-safe', '0', '-i', f'{TMP}/al.txt', '-c', 'copy', AR])
-run([FF, '-y', '-i', AR, '-vn', '-ac', '1', '-ar', '16000', f'{TMP}/vo16.wav'])
-run([FF, '-y', '-i', AR, '-vn', '-ac', '2', '-ar', '48000', f'{TMP}/vo.wav'])
+if not REUSE:
+  open(f'{TMP}/al.txt', 'w').write(''.join(f"file '{p}'\n" for p in parts))
+  run([FF, '-y', '-f', 'concat', '-safe', '0', '-i', f'{TMP}/al.txt', '-c', 'copy', AR])
+  run([FF, '-y', '-i', AR, '-vn', '-ac', '1', '-ar', '16000', f'{TMP}/vo16.wav'])
+  run([FF, '-y', '-i', AR, '-vn', '-ac', '2', '-ar', '48000', f'{TMP}/vo.wav'])
 L = dur(f'{TMP}/vo.wav')
 
 # 2) palabras con tiempo (Whisper) escritas como en el guion
-from faster_whisper import WhisperModel
-m = WhisperModel('small', device='cpu', compute_type='int8')
-segs, _ = m.transcribe(f'{TMP}/vo16.wav', language='es', word_timestamps=True, vad_filter=False,
-                       condition_on_previous_text=False)
-heard = [(w.word.strip(), w.start, w.end) for s in segs for w in s.words if w.word.strip() and w.end - w.start > 0.015]
+if REUSE:
+    heard = [tuple(x) for x in json.load(open(f'{TMP}/words.json'))]
+else:
+    from faster_whisper import WhisperModel
+    m = WhisperModel('small', device='cpu', compute_type='int8')
+    segs, _ = m.transcribe(f'{TMP}/vo16.wav', language='es', word_timestamps=True, vad_filter=False,
+                           condition_on_previous_text=False)
+    heard = [(w.word.strip(), w.start, w.end) for s in segs for w in s.words if w.word.strip() and w.end - w.start > 0.015]
 gw = P['guion'].replace('—', ' ').split()
 sm = difflib.SequenceMatcher(a=[norm(x) for x in gw], b=[norm(h[0]) for h in heard], autojunk=False)
 words = [list(h) for h in heard]
-for tag, a0, a1, b0, b1 in sm.get_opcodes():
+for tag, a0, a1, b0, b1 in reversed(sm.get_opcodes()):
     if tag == 'equal' or (tag == 'replace' and a1 - a0 == b1 - b0):
         for k in range(b1 - b0): words[b0 + k][0] = gw[a0 + k]
+    elif tag == 'replace':   # Whisper partió o juntó palabras: repartir las del guion en ese mismo tramo
+        t0, t1 = words[b0][1], words[b1 - 1][2]; tot = sum(len(x) for x in gw[a0:a1]) or 1; acc = t0; nw = []
+        for x in gw[a0:a1]:
+            d = (t1 - t0) * len(x) / tot; nw.append([x, acc, acc + d]); acc += d
+        words[b0:b1] = nw
+    elif tag == 'delete' and b0 > 0 and b0 < len(words):   # palabra del guion que Whisper no oyó: pegarla a la anterior
+        words[b0 - 1][0] = words[b0 - 1][0] + ' ' + ' '.join(gw[a0:a1])
+    elif tag == 'insert':    # Whisper oyó algo que no está en el guion: se saca
+        del words[b0:b1]
 json.dump(words, open(f'{TMP}/words.json', 'w'), ensure_ascii=False, indent=0)
 
 # 3) dónde va el CTA (se queda en el avatar con la placa) y los cortes de b-roll
@@ -80,16 +94,17 @@ CTA = find_cta()
 starts = [w[1] for w in words]
 def snap(t):  # al comienzo de palabra más cercano, 60 ms antes
     return max(0.0, min(starts, key=lambda s: abs(s - t)) - 0.06)
-plan, t, use_b = [], 0.0, False
+if REUSE: plan = json.load(open(f'{TMP}/plan_cortes.json'))
+plan, t, use_b = (plan, 0.0, False) if REUSE else ([], 0.0, False)
 first = snap(P.get('hook_s', 3.0))
-plan.append(['A', 0.0, first]); t = first; use_b = True
-while t < CTA - 1.2:
+if not REUSE: plan.append(['A', 0.0, first]); t = first; use_b = True
+while not REUSE and t < CTA - 1.2:
     d = rnd.uniform(2.1, 2.8) if use_b else rnd.uniform(2.4, 3.4)
     t1 = snap(t + d)
     if t1 <= t + 1.2: t1 = t + d
     if t1 > CTA - 1.0: t1 = CTA - 0.06
     plan.append(['B' if use_b else 'A', t, t1]); t = t1; use_b = not use_b
-plan.append(['A', t, L])
+if not REUSE: plan.append(['A', t, L])
 
 # 4) b-roll: clips limpios de los pools del video, sin repetir dentro del video
 win = {}
@@ -104,7 +119,7 @@ for pool in P['pools']:
     cands += [(pool, i) for i in ids]
 seen = set()
 vparts = []
-for k, (kind, t0, t1) in enumerate(plan):
+for k, (kind, t0, t1, *_r) in enumerate([] if REUSE else plan):
     o = f'{TMP}/v{k:02d}.mp4'; F0 = round(t0 * FPS); F1 = round(t1 * FPS); NF = F1 - F0; d = NF / FPS
     if kind == 'A':
         run([FF, '-y', '-ss', f'{F0 / FPS:.4f}', '-i', AR, '-frames:v', str(NF), '-an', '-c:v', 'libx264', '-preset', 'veryfast',
@@ -122,9 +137,10 @@ for k, (kind, t0, t1) in enumerate(plan):
              '-c:v', 'libx264', '-preset', 'veryfast', '-crf', '17', '-r', str(FPS), '-pix_fmt', 'yuv420p', o])
         plan[k].append(cid)
     vparts.append(o)
-if P.get('usados'): json.dump(used_g, open(P['usados'], 'w'))
-open(f'{TMP}/vl.txt', 'w').write(''.join(f"file '{p}'\n" for p in vparts))
-run([FF, '-y', '-f', 'concat', '-safe', '0', '-i', f'{TMP}/vl.txt', '-c', 'copy', f'{TMP}/cat.mp4'])
+if P.get('usados') and not REUSE: json.dump(used_g, open(P['usados'], 'w'))
+if not REUSE:
+  open(f'{TMP}/vl.txt', 'w').write(''.join(f"file '{p}'\n" for p in vparts))
+  run([FF, '-y', '-f', 'concat', '-safe', '0', '-i', f'{TMP}/vl.txt', '-c', 'copy', f'{TMP}/cat.mp4'])
 json.dump(plan, open(f'{TMP}/plan_cortes.json', 'w'), indent=0)
 
 # 5) subtítulos ASS: 1-2 palabras, mayúsculas, palabra clave sola en caja lila

@@ -38,4 +38,4 @@ repetidos) y después 10 videos de testeo de 1:00-1:30 (los de ellos duran ~4 mi
   work/broll_excluir.json.
 - Editor: OUTPUTS/scripts-vsl/edit_guau.py + gen_guau_plans.py (planes en work/planes/). Video 2 alterna
   dueña/entrenador con work/g02_cortes.json.
-- Próximo: render 1-5 → control → entregar en ~/Desktop/woof-method/anuncios/ → ajustes → 6-10.
+- 07/12 noche: 1-5 ENTREGADOS en ~/Desktop/woof-method/anuncios/ («7-12 - N.mp4»). Esperando ajustes de Santiago; después 6-10 (renders HeyGen ya hechos, falta bajarlos con el truco del portapapeles y editarlos). Drive: subir cuando apruebe.

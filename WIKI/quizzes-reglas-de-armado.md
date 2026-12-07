@@ -1430,3 +1430,46 @@ Pedido de Santiago para [[nervio-vago-ar]]: *"sacale alguna slide que no veas mu
 - **No se fuerza** con headers de navegador. Se bajan desde **su Chrome**: una página local (`http://127.0.0.1:<puerto>/` con un servidor de 20 líneas) hace `fetch` al CDN (responde con CORS) y POST al mismo servidor. Desde la página de la tienda no anda (Chrome bloquea la descarga y el fetch a `127.0.0.1` se cuelga).
 - El CSS `q-home.<hash>.css`: si el hash coincide con uno ya clonado, se reusa de ese entregable.
 - 🐞 Una barra fija que el motor cuelga del `<body>` (fuera de `.quiz-wrap`) hereda la fuente de la página: en el `custom_html` hay que fijarle la tipografía.
+
+## 2026-12-06 · Clonar una landing a otro idioma: las imágenes y los términos también se traducen
+Pedido de Santiago para [[atelier-de-vestidos]]: *"quiero absolutamente la misma landing con todo lo mismo, no cambies nada"*,
+pero al preguntarle por las imágenes y la jerga, eligió las dos localizaciones. **Reglas, para no volver a preguntar:**
+- **Toda imagen con texto quemado se rehace en el idioma destino.** No se deja una tapa de bono en inglés en una
+  landing en español. Se repinta y se re-tipea reusando la foto original: **no se gastan créditos de IA en rehacerlas**.
+- **La jerga técnica va en el idioma destino**, no transliterada (crochet: *punto bajo*, *punto alto*, *cadena*,
+  *gancho*, *hilera*, *vuelta* — nunca *sc*, *dc*, *ch*). Si el FAQ del original tiene una pregunta sobre la
+  terminología, se **reescribe** para que la respuesta siga teniendo sentido.
+- **Primero se audita qué imágenes tienen texto.** De 39 recursos, 28 no tenían nada: se revisan los contact sheets
+  y, para el video, una grilla de frames con `ffmpeg`. Sólo se rehacen las que hace falta.
+
+### Cómo se rehacen sin créditos
+- **Tapas y placas** (texto sobre fondo plano): repintar la banda con el color de fondo y re-tipear con Pillow.
+  Playfair Display **estático no se baja** (devuelve HTML): usar la variable `PlayfairDisplay[wght].ttf` con
+  `font.set_variation_by_name('Bold')`. Para texto sobre un degradé, repintar por **interpolación vertical por
+  columna** (`vfill`): conserva la luz de la foto.
+- **Páginas enteras de producto**: rehacerlas en **HTML + CSS** y capturarlas con
+  `chrome --headless --window-size=W,H --screenshot=`, reusando las fotos recortadas del original.
+- **Pantallas en perspectiva** (una tablet, un cuaderno abierto): rectificar con el warp inverso, rehacer el
+  contenido plano, y volver a pegarlo con `Image.PERSPECTIVE` (8 coeficientes por `numpy.solve`). El polígono de
+  la máscara se **expande 2 px** hacia afuera desde el centroide y se le pasa `GaussianBlur(0.8)`, si no queda un
+  filo blanco dentado. Para que recupere el tinte de la foto, multiplicar por el color medio de la pantalla original.
+
+## 2026-12-06 · Tienda nueva en ImpulTienda: la moneda no se toca en Configuración, se toca en el asistente de pagos
+Una tienda nueva nace en **ARS**. Si el producto vale US$ 15,90, la landing renderiza `{{price}}` como **"AR$ 16"**
+y no se nota hasta mirar la página en vivo.
+- La moneda **sólo** se cambia en `Configuración → Pagos → Comenzar / Cambiar modo`, y **se guarda recién al
+  terminar los dos pasos del asistente**: elegir modo *y* dejar un procesador habilitado. Salirse en el paso 1 no
+  persiste nada.
+- Para vender afuera va **Multidivisa + Impul Pay** (el molde de Mi Taller Navideño): la tienda liquida en USD y
+  cada comprador ve su moneda local. `store-currency` pasa a `USD` y `price-format` a `{"prefix":"US$"}`.
+- **El SSR tarda cerca de un minuto en tomar el cambio.** Después de guardar, `curl` a la tienda sigue diciendo
+  `ARS` un rato: hay que reconsultar antes de dar por rota la configuración.
+- Control final, siempre con `curl` a la tienda: `store-currency`, `price-format` y el precio ya renderizado
+  en el HTML (no el del panel).
+
+## 2026-12-06 · La meta descripción de la landing vive en Configuración → General
+El `<meta name="description">` de una tienda de ImpulTienda **no** sale del HTML propio: se escribe en
+`Configuración → General → Descripción al compartir el link` (la misma de `Diseño → SEO`), y se guarda con su
+propio botón **"Guardar descripción"**. Ahí al lado van **"Producto principal"** (lo que la IA del panel toma como
+contexto) y **"Descripción corta"**. En una tienda clonada quedan vacíos: si no se llenan, el link compartido por
+WhatsApp sale pelado.

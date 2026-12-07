@@ -1,3 +1,33 @@
+## 2026-12-06 (3) — Atelier de Vestidos: la landing inglesa clonada al español neutro y montada entera
+
+- Pedido de Santiago: *"quiero absolutamente la misma landing con todo lo mismo, no cambies nada"*, pero
+  para el mercado hispano en **español neutro "de tú"** (ni argentino ni gallego), a **$15,90** y con el
+  nombre **Atelier de Vestidos**. Y que la montara yo mismo en ImpulTienda.
+- Origen: `dolldressatelier.impultienda.ar` (The Doll Dress Atelier) — 101 patrones de vestidos de muñeca
+  a crochet para muñecas de moda de 29 cm, 7 colecciones y 6 bonos.
+- **La landing es la misma**: se extrajo el bloque de HTML propio del original (34,8 KB) y se tradujo
+  sólo el markup. El `<style>` de 11.769 caracteres y el `<script>` del ticker van **byte por byte**.
+  La plataforma ya maneja las UTM de forma nativa, así que no hace falta sumar script.
+- **Tres decisiones de Santiago** (consultadas antes de arrancar): cobrar en **US$ 15,90** con el
+  comprador viendo su moneda; **rehacer las imágenes con texto en inglés**; y **terminología de crochet
+  en español** (punto bajo, punto alto, cadena), con el FAQ reescrito.
+- **11 de los 39 recursos tenían texto quemado y se rehicieron sin gastar un crédito de IA**: las 6 tapas
+  de bonos con Pillow (Playfair variable, porque la estática se baja rota), las 3 páginas de patrón en
+  HTML + Chrome headless reusando las fotos originales, y el mockup del libro y la tablet `m-pattern`
+  rectificados y re-warpeados con `Image.PERSPECTIVE`. Los otros 28 se auditaron (contact sheets + grilla
+  de frames del MP4 con ffmpeg) y no tenían texto.
+- **Tienda montada y verificada en vivo**: `atelier-de-vestidos.impultienda.ar`, es-419, **Multidivisa +
+  Impul Pay**, 39 recursos subidos (38 webp + `hero.mp4` de 2,5 MB), landing pegada, **US$ 15.90**
+  renderizando bien, 3 CTAs a `/checkout`, cero imágenes rotas y meta descripción cargada.
+- 🐞 Una tienda nueva nace en **ARS** y la landing mostraba *"AR$ 16"*: la moneda sólo se cambia
+  terminando los **dos** pasos del asistente de Pagos, y el SSR tarda ~1 minuto en tomarlo.
+- Cuatro reglas nuevas en `quizzes-reglas-de-armado.md` (traducir imágenes y jerga al clonar, cómo
+  rehacerlas sin créditos, la moneda de una tienda nueva, dónde vive la meta descripción).
+- Página nueva `WIKI/atelier-de-vestidos.md`. Copia local en `~/Desktop/atelier-de-vestidos/`.
+  → `OUTPUTS/2026-12-06-landing-atelier-de-vestidos.txt`
+- **Falta**: subir los PDFs del ebook y los 6 bonos, cargar los bonos en `Diseño de ebooks` (el original
+  los tiene con valores 10/7/6/17/17/17) y el backend.
+
 ## 2026-12-06 (2) — VSL de Vidas Pasadas: guion adaptado y avatar creado
 
 - Bajado entero el VSL de Astranumerica desde VTurb (457 segmentos `.ts` del CDN, el `.m3u8` está cerrado):

@@ -14,9 +14,13 @@
 - Checkout relativo `/checkout` con UTMs. Slot de VSL opcional (`<template id="vsl-template">`).
 - Entrega: `~/Desktop/Espalda Libre/landing/PEGAR-EN-IMPULTIENDA.txt` · scripts en `OUTPUTS/scripts-quiz/espalda-libre/`.
 
+- **Tienda — CREADA (7/12):** **`espalda-libre-ar.impultienda.ar`** (`espalda-libre` estaba tomado), es-AR, pesos, soporte **losebooksvirtuales@gmail.com**. Era el último lugar libre de la cuenta (10/10).
+  - Creada con *"Omitir: voy a pegar mi propio HTML"* en el paso de contenido del asistente. Quiz pegado en *Contenido → HTML propio* (429.626 caracteres) y verificado en vivo: 40 pantallas, 0 imágenes rotas por los dos géneros, CTAs a `/checkout` con UTMs, `/checkout` da 200 ("Checkout - Espalda Libre"). **Al guardar, la plataforma mudó sola 13 de las 27 fotos embebidas a `cdn.impultienda.ar/store-resources/…/inline/…`**: no hay que subirlas a mano.
+  - Diseño de ebooks: principal *Plan de Terapia Postural: 12 semanas para vivir sin dolor de espalda* **$18.990 tachado $48.990**; bonos *Rutina SOS de 5 minutos* y *Guía de postura para el día a día* (valor $12.990 c/u = los $25.980 del quiz). Upsells: ninguno. Generados con IA en estilo clásico **Revista**.
+  - Pagos y pixel: sin tocar, a propósito.
+
 ## Preguntas abiertas
-- Tienda en ImpulTienda y checkout (Santiago todavía no lo mandó).
-- Producir el plan y los 2 regalos (Rutina SOS de 5 min · Guía de postura para sentarse, manejar y dormir).
+- Pagos y pixel de la tienda (los configura Santiago).
 - ¿Va con VSL o sin VSL?
 
 ## Relacionado

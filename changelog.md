@@ -1,3 +1,7 @@
+## 2026-12-07 · ESPALDA LIBRE: tienda creada, quiz pegado y ebooks generados
+- `espalda-libre-ar.impultienda.ar` (último lugar de la cuenta, 10/10), soporte losebooksvirtuales@gmail.com. Quiz verificado en vivo (40 pantallas, 0 fotos rotas, CTAs a /checkout con UTMs).
+- Diseño de ebooks: principal $18.990 (tachado $48.990) + 2 bonos ($12.990 c/u), generados con IA estilo Revista. Sin upsells. Pagos y pixel sin tocar.
+
 ## 2026-12-07 · ESPALDA LIBRE: quiz de dolor de columna (clon de Postureletics)
 - Quiz en voseo de 40 pantallas (de 47): sin mail, consentimiento ni términos, y 5 de relleno afuera. Última slide en nuestro estilo, pago único $18.990.
 - Entrega en `~/Desktop/Espalda Libre/`, copia en `OUTPUTS/2026-12-07-quiz-espalda-libre-ar.html`, scripts en `OUTPUTS/scripts-quiz/espalda-libre/`.

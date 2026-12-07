@@ -1,3 +1,9 @@
+## 2026-12-07 · POSPAGOS RETRATO: funnel armado en Impul, PDFs y VSL montados
+- Impul (retrato-del-amor): 3 upsells con portada IA y nuestros PDFs; funnel "Disparar siempre" con DS1→UP2 y DS2→UP3 en las dos ramas; descuentos corregidos (UPs en 0, DS con $ Off fijo); HTML de los 3 downsells pegado. Pausado.
+- VSL con Marta + b-roll de TikTok: `montar_vsl.py` y `apretar.py` en el taller; finales en `~/Desktop/retrato-del-amor/pospagos/`. Delays 221 / 98 / 40 s.
+- Generador `OUTPUTS/scripts-vsl/pp_ra_paginas.py`. Falta: embeds de Panda → UP1-3 → prueba con demo.
+- WIKI: `retrato-del-amor.md` (estado) y `embudo-vsl-post-pago.md` (descuentos por defecto del funnel de Impul).
+
 ## 2026-12-07 · VIDAS PASADAS: tienda creada en ImpulTienda y audio del Regalo 1 terminado
 
 ## 2026-12-07 — caza landings inglés + quiz LATAM (parcial, cortada por límite de uso)

@@ -1,5 +1,35 @@
 # VSL: reglas de armado (checklist viva)
 
+## ⛔ 2026-12-06 · HeyGen VUELVE SOLO a «Avatar 6 · Pro» en CADA video nuevo
+Santiago: *"No uses avatar 6, usá el 4, te lo dije mil veces, ya me cansé"*. La regla ya existía; lo que
+faltaba escribir es **por qué se lo ve aparecer igual**:
+- En el asistente (Look → Guion → Entrega), el paso 3 muestra `Modelo de avatar` y **siempre arranca en
+  "Avatar 6 · Pro"**. No se acuerda de lo que se eligió en el video anterior, ni aunque se hayan hecho diez
+  seguidos en la misma sesión. **Cada render de una tanda hay que cambiarlo de nuevo.**
+- El orden del selector es: Avatar 6 (con Estándar/Pro y 720p/1080p/2K) · Avatar V · **Avatar IV** · Avatar III.
+  Avatar IV abre su propio `Calidad de renderizado` con 720p / 1080p: va **720p**, que alcanza de sobra para un
+  VSL vertical embebido y es lo más barato.
+- **El control es mirar el renglón `Modelo de avatar` con zoom DESPUÉS de "Aplicar cambios" y ANTES de
+  "Generar video".** Tiene que decir `Avatar IV`. Una captura del medio del proceso siempre va a decir
+  "Avatar 6 · Pro": eso NO es que se esté usando el 6.
+- ⚠️ **Avatar IV no existe en la API ni en el MCP de HeyGen**: `create_video_from_avatar` sólo acepta
+  `avatar_iii`, `heygen-avatar-6-turbo` y `heygen-avatar-6`. Por eso una tanda con Avatar IV **va sí o sí por
+  el navegador**, no por la API. (Es exactamente el motivo por el que Santiago pide "desde el navegador".)
+
+## 🆕 2026-12-06 · Subir el audio a HeyGen desde el navegador: el botón abre el diálogo nativo
+En el paso Guion, la pestaña **Subir** no tiene ningún `input[type=file]` en el DOM: el botón crea uno al vuelo
+y abre el selector de archivos de macOS, que no se puede tocar. La vuelta que funciona, sin red:
+1. Inyectar un `<input type="file">` propio en la página por JS.
+2. Cargarle el MP3 con `file_upload` del MCP (ref del input propio). **El archivo tiene que estar en el
+   scratchpad de la sesión**: una ruta del Escritorio la rechaza.
+3. Tomar `input.files[0]`, armar un `DataTransfer` y despachar `dragenter`/`dragover`/`drop` sobre la caja
+   "Elige un archivo de audio". HeyGen lo levanta igual que un drag real y arranca a transcribir.
+4. Esperar a que desaparezca "Transcribiendo…" (aparece "Editar texto") antes de pasar a Entrega.
+- 🐞 **No sirve `fetch` a un server local**: la página es https y Chrome corta el mixed content
+  (`TypeError: Failed to fetch`), aunque sea 127.0.0.1.
+- Cuando el audio entra bien, el paso Entrega muestra `Voz: Desde tu grabación` con un candado. Ese renglón es
+  la prueba de que está usando la voz de Google AI Studio y no una de HeyGen.
+
 ## 🆕 2026-12-06 · Bajar un VSL de VTurb / ConverteAI: el m3u8 está cerrado, los segmentos NO
 El VSL de [[vidas-pasadas]] (Astranumerica) corre en un `vturb-smartplayer`. Lo que sirve:
 - El player pide `m3u8.vturb.net/<token>/<cuenta>/<video>/video_0.m3u8` — **ese lleva token y `curl` no lo saca**.

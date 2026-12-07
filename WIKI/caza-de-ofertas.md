@@ -902,3 +902,10 @@ Hallazgo que cambia el método (caza de 5 quiz + 5 landings, ver `OUTPUTS/2026-1
 
 ## Relacionado
 [[quizzes-reglas-de-armado]] · [[quiz-funnel]] · [[funnel-hacking]] · [[angulos-publicitarios]] · [[aumento-de-aov]]
+
+## ⛔ 2026-12-07 · Cruzar contra las ofertas HECHAS por producto, no por dominio
+- *"Ese de las articulaciones ya lo hice, te dije que los que hice no me des."* Llevé Sistema Titanio y el Protocolo Limpa Dor brasileño: los dos ya están hechos (su clon vive en otro dominio, así que la lista de quemadas no los atrapó).
+- **Regla:** antes de abrir una landing, `grep -i` del nicho y el mecanismo en `WIKI/index.md`. Si el molde ya está hecho, se descarta aunque el operador sea otro.
+- **Técnica:** la sesión logueada cortó a ~45 lecturas; el raspador sin ventana `OUTPUTS/scripts-vsl/biblioteca_cdp.py` siguió andando toda la caza (~400 anuncios por huella; el campo es `link`). Los dominios se miden con el **host completo** (`quiz.dominio.site`): sin subdominio da 0.
+- **Trampa:** cloaker en la entrada (`entrada.oracaodosorixas.site` muestra un sitio "cultural" a IP argentina). La página de oferta del mismo dominio sí abre y trae precio y checkout.
+- (fuente: OUTPUTS/2026-12-07-caza-landings-ingles-y-quiz-latam.md)

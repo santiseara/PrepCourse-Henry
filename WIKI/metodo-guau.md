@@ -18,7 +18,7 @@ Estado y palabra clave **WOOF**: `OUTPUTS/2026-12-07-estado-woof-method.md`.
 - 07/12: la Biblioteca frenó la cuenta (lista vacía, contador vivo) por la caza del día; volvió sola **~2 h 20 min después** del primer vacío (12:40 → 15:03), con reintentos de una búsqueda cada 10 min.
 
 ## Preguntas abiertas
-- ¿Usamos el mismo nombre de mecanismo ("Reto Nivel Perro de Servicio") o uno propio?
+- Mecanismo: decidido 07/12, el programa se llama solo «Método Guau» (no "Reto Nivel Perro de Servicio").
 - ¿El quiz va a ImpulTienda como los demás?
 
 ## Relacionado

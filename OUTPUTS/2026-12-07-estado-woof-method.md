@@ -24,4 +24,4 @@ repetidos) y después 10 videos de testeo de 1:00-1:30 (los de ellos duran ~4 mi
    por hash de los primeros 128 KB, ranking por antigüedad/duplicados, bajar muestra de ~10 al
    scratchpad, transcribir con faster-whisper, sacar hooks/patrones.
 2. Entregar el análisis. 3. Armar los 10 guiones (1:00-1:30, español neutro, hooks distintos).
-- Próximo paso: escribir los 10 guiones (plan en la sección 6 del análisis) cuando Santiago dé el OK.
+- 07/12: 10 guiones escritos (OUTPUTS/2026-12-07-guiones-metodo-guau.md), programa = solo «Método Guau». Próximo: OK de Santiago y producción de los videos.

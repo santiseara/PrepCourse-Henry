@@ -1,4 +1,7 @@
 ## 2026-12-07 · VIDAS PASADAS: tienda creada en ImpulTienda y audio del Regalo 1 terminado
+
+## 2026-12-07 — caza landings inglés + quiz LATAM (parcial, cortada por límite de uso)
+- Estado y lo que falta: `OUTPUTS/2026-12-07-caza-landings-ingles-y-quiz-latam-ESTADO.md` (palabra clave CAZA 07-12).
 - `tu-vida-pasada.impultienda.ar`: quiz pegado y en vivo, principal $16.999 (tachado $374.700) con PDF, 3 bonos con valores, PDFs y tapas.
 - Audio del Regalo 1 (9:01): cierre generado en AI Studio web (cuota aparte de la API). Falta subir su MP4 a Recursos a mano.
 - Pagos y pixel sin configurar, por pedido de Santiago.

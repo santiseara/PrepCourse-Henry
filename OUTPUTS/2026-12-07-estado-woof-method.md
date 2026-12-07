@@ -1,6 +1,6 @@
 # Estado — Woof Method (palabra clave: WOOF)
 
-Oferta nueva para español neutro. Producto a US$14,90 (dato interno: NO va en los ads).
+Oferta nueva para español neutro. Nombre: **MÉTODO GUAU**. Producto a US$14,90 (dato interno: NO va en los ads).
 Pedido: análisis completo de los ads de woofmethod.com (mejores videos, patrones, hooks
 repetidos) y después 10 videos de testeo de 1:00-1:30 (los de ellos duran ~4 min).
 

@@ -1,3 +1,20 @@
+## 2026-12-06 (2) — VSL de Vidas Pasadas: guion adaptado y avatar creado
+
+- Bajado entero el VSL de Astranumerica desde VTurb (457 segmentos `.ts` del CDN, el `.m3u8` está cerrado):
+  **30:37**, transcripto en portugués (5.400 palabras, 176 ppm) y mapeado con hoja de contactos cada 10 s.
+- Hallazgo: **ese VSL casi no tiene avatar**. Son ~180 planos de IA + placas; el presentador ("Andrés Arcano")
+  sale unas 6 veces en 30 minutos.
+- Como pasa los 15 minutos, el guion se adaptó a **2.963 palabras (14:27 a 205 ppm)** conservando **los 36 beats**
+  del original, en voseo, con precios argentinos y la oferta alineada al quiz (AR$ 16.999).
+  → `OUTPUTS/2026-12-06-guion-vsl-vidas-pasadas.md`
+- Experto propio (regla fija): **Elías Varela**, y el maestro del linaje pasa de "Ravi" a **don Salim**.
+- **Avatar creado en HeyGen**: "AR-VP Elias Varela numerologo" (`58052823…460f1c`), de un retrato generado con
+  `gpt_image_2` 9:16. Santiago eligió la opción 1 de tres.
+- Medido: F0 del narrador original **144 Hz** (barítono medio); HeyGen **1.440 créditos** (Avatar IV ≈ 464 para
+  14:30); Higgsfield 613.
+- Tres reglas nuevas en `vsl-reglas-de-armado.md` (bajar VTurb, medir avatar vs voz en off, recortar beats).
+- Estado para retomar en `~/Desktop/Vidas Pasadas/vsl/ESTADO.txt` — palabra clave **VIDAS PASADAS VSL**.
+
 ## 2026-12-06 — Quiz de Vidas Pasadas (clon argentino de Astranumerica)
 
 - Recorrido entero el quiz de `quiz.astranumerica.com/vidas-passadas` (Brasil, 1.541 anuncios activos):

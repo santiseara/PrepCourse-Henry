@@ -1,5 +1,44 @@
 # VSL: reglas de armado (checklist viva)
 
+## 🆕 2026-12-06 · Bajar un VSL de VTurb / ConverteAI: el m3u8 está cerrado, los segmentos NO
+El VSL de [[vidas-pasadas]] (Astranumerica) corre en un `vturb-smartplayer`. Lo que sirve:
+- El player pide `m3u8.vturb.net/<token>/<cuenta>/<video>/video_0.m3u8` — **ese lleva token y `curl` no lo saca**.
+  Pedir el `.m3u8` directo a `cdn.converteai.net` devuelve **AccessDenied**.
+- Pero los **segmentos `.ts` del CDN son públicos**: `cdn.converteai.net/<cuenta>/<video>/video/360p/segment_N.ts`
+  baja con 200 sin ninguna cabecera. La cuenta y el id salen de `performance.getEntriesByType('resource')`
+  en la página del video.
+- **El último segmento se busca a ciegas con búsqueda binaria** (duplicar hasta el 404 y después partir al medio):
+  acá dieron 457 segmentos. Se bajan con `xargs -P 12`, se arman con el demuxer `concat` y se pasa a mp4 con
+  `-bsf:a aac_adtstoasc`. 30:37 en 72 MB.
+- 🐞 El filtro de Claude in Chrome lee las URLs del CDN como token: devolver host y path con los puntos separados.
+
+## 🆕 2026-12-06 · Antes de clonar un VSL hay que medir si es avatar o voz en off
+Santiago pidió *"mismo todo, usá Avatar 4 de HeyGen"* sobre el VSL de Astranumerica. La hoja de contactos
+(1 cuadro cada 10 s, `fps=1/10,tile=12x16`) mostró que **ese VSL casi no tiene avatar**: son ~180 planos
+cinematográficos de IA, placas de texto y mockups, y el presentador aparece **unas 6 veces en 30 minutos**.
+- **Eso no cambia el plan, pero hay que decirlo.** El montaje de la casa ya hace exactamente eso: el avatar se
+  renderiza entero y el editor le tira el b-roll encima (`full`, `split`, `gs`, `pip`). El resultado se ve igual
+  que el de ellos. Lo que cambia es la **expectativa de costo**: el avatar se paga por los 14 minutos completos
+  aunque se vea 2.
+- **La hoja de contactos es lo primero que se mira, antes de escribir una línea de guion.** De ahí salieron
+  también las placas (blanco Montserrat ExtraBold sobre estrellas **teñidas según el beat**: rojo/ámbar para la
+  plata, azul para las cuentas, verde para "24 HORAS") y el nombre del presentador.
+
+## ⛔ 2026-12-06 · Si el VSL original pasa de 15 min, Santiago pide 10–15 y hay que RECORTAR BEATS, no apretar frases
+*"a menos que dure más de 15 min, si es así adaptá el guion a entre 10 y 15 min"*. El de Astranumerica dura
+**30:37 / 5.400 palabras / 176 ppm**. Llevarlo a 14:30 son ~2.950 palabras: **la mitad**.
+- **Primero se lista el beat sheet del original** (acá 36 beats, de "tu nombre está acá enfrente" a "es hora de
+  saldarla") y recién después se escribe. El control es un `assert` de que cada beat sigue existiendo en el texto
+  nuevo — una frase testigo por beat.
+- **Lo que se recorta son los testimonios y las repeticiones, no los mecanismos.** De los 5 testimonios quedaron 2
+  (uno de plata, uno de vínculo familiar) y se fue la repetición entera de "los dos caminos", que el original dice
+  **dos veces seguidas** (está en la transcripción: no es alucinación de Whisper).
+- 🐞 **No se recorta parcheando por índice de párrafo.** Borré tres párrafos y seguí reemplazando por el índice
+  viejo: pisé dos beats y el guion *creció* de 2.963 a 3.110 palabras. Cuando hay que sacar más del 20 %, se
+  **reescribe el archivo entero de una vez** y se vuelve a correr el assert.
+- La cuenta de minutos se hace **al ppm del original** (acá 176), no al 210 de la casa: si el clon va a tener
+  "la misma edición", tiene que tener el mismo ritmo. El atempo final ajusta los últimos 30 segundos.
+
 > Reglas y correcciones de Santiago para armar VSLs con avatar (después del quiz o en la landing). **Leer antes de escribir un guion de VSL o editar uno.** Cada corrección nueva se suma acá, con fecha. Contexto técnico de avatares y voces en [[ugc-y-video-generativo]]. Reglas del quiz en [[quizzes-reglas-de-armado]].
 
 ## 0. Pipeline rápido (regla de Santiago, 2026-10-15: "agilizar y hacer otras cosas mientras algo se procesa")

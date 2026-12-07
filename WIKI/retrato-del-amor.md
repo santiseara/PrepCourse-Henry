@@ -82,8 +82,10 @@
 - **Estado (7/12, tarde):**
   - **Impul:** 3 upsells "solo post-compra" con portada de la IA de Impul (estilo Editorial) y **nuestros PDFs** reemplazando los de la IA (verificado bajando el de Llama Gemela: 7 páginas, el nuestro). Funnel **Disparar siempre** `925facea…` creado: UP1→UP2→UP3, cada DS en la rama de rechazo, **DS1→UP2 y DS2→UP3 en las dos ramas** (verificado recargando). Descuentos: UPs en 0 (Impul les pone 15/20/25 % por defecto: **hay que sacarlos siempre**), DS con **$ Off fijo**: 17.000 / 13.000 / 8.000 → $15.990 / $10.990 / $7.990. HTML de los 3 DS pegado (ruleta 50/53/47). Queda **pausado**.
   - **VSL:** `apretar.py` (pausas >0,30 s a 0,24) + `montar_vsl.py` (clon de `.taller/montar.py`: Marta con saltos de encuadre, b-roll de TikTok anclado a palabras, relleno cada ≤7,5 s, subtítulos, flecha y desenfoque en "Tocá", música con ducking, −14 LUFS). Pool `broll/pool.json`: 67 clips pasaron el filtro de texto/caras, 20 descartados a ojo (oscuros, franjas negras, collages, caras, animados) + P/N/T del pool de los anuncios. Rotación por clip (no por tramo: si no, el mismo clip sale 3 veces seguidas). Finales en `~/Desktop/retrato-del-amor/pospagos/`.
-  - **Delays del botón** (segundo en que dice el precio, medido en el montaje): UP1 221 · UP2 98 · UP3 40.
-  - **Falta:** Santiago sube los 3 VSL a Panda y pasa los embeds → `pp_ra_paginas.py urls.json` genera UP1-3 con el iframe → pegarlos en Impul → probar con "Compartir demo" → dejar pausado.
+  - **Botón al minuto en los 3 upsells** (pedido de Santiago, 7/12): `delay: 60` en `urls.json`; el UP3 dura 48 s y el botón sale con el `ended`.
+  - **Panda:** VSL1 `cc438c44…`, VSL2 `aed65f4d…`, VSL3 `a774b541…`. UP1-3 pegados con el iframe.
+  - **Probado con "Compartir demo" (7/12):** UP1 (botón al minuto, $32.990) → DS1 ruleta 50 % $15.990 → UP2 (oculto a los 45 s, visible a los 70 s, $23.990) → DS2 53 % $10.990 → UP3 (botón al terminar, 48 s, $15.990) → DS3 47 % $7.990 → gracias. Todo bien.
+  - **El funnel se activó solo al completarse** ("Activo"): lo pausé hasta que Santiago diga. Panda arranca en autoplay muteado con "Pulse aquí para activar el sonido".
 
 ## Relacionado
 [[quizzes-reglas-de-armado]] · [[circulo-astral]] · [[apimart]] · [[quiz-funnel]]

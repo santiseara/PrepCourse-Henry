@@ -111,6 +111,8 @@ La plataforma es **Impultienda** (confirmado en `mentoria-2026-06-07`, donde apa
 
 - **Impul, funnel "Disparar siempre" (visto 7/12/2026 en Retrato del Amor):** el funnel autogenerado les pone **15 / 20 / 25 % de descuento a los UPs** y 40-50 % a los DS. Siempre: UPs en 0 y DS con **"$ Off" fijo** (precio UP − precio DS), en el widget Descuento de cada oferta. Los DS quedan sin salida: conectarlos a mano. Para reemplazar un PDF de upsell: input oculto `accept=application/pdf` de la tarjeta, archivo desde el scratchpad (no desde el Escritorio). (fuente: sesión 7/12/2026)
 
+- **Corrección de Santiago (7/12/2026, Retrato del Amor): el botón de compra aparece AL MINUTO (60 s) en todos los upsells**, no en el segundo del precio. Si el VSL dura menos de un minuto, el botón sale al terminar el video (evento `ended` de Panda). Aplicarlo por defecto en los próximos embudos. (fuente: chat 7/12/2026)
+
 ## Downsells con ruleta
 
 **Cada downsell es una página con una ruleta de descuento.** La persona gira, la ruleta frena en su descuento y recién ahí aparece el botón de pago. La ruleta reemplaza al delay del video.

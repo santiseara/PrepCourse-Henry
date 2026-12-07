@@ -1,3 +1,6 @@
+## 2026-12-07 · POSPAGOS RETRATO: árbol completo con Panda, probado en demo
+- UP1-3 con los embeds de Panda y el botón al minuto (corrección de Santiago, sumada a `WIKI/embudo-vsl-post-pago.md`). Recorrido completo en el demo: OK. Funnel pausado.
+
 ## 2026-12-07 · POSPAGOS RETRATO: funnel armado en Impul, PDFs y VSL montados
 - Impul (retrato-del-amor): 3 upsells con portada IA y nuestros PDFs; funnel "Disparar siempre" con DS1→UP2 y DS2→UP3 en las dos ramas; descuentos corregidos (UPs en 0, DS con $ Off fijo); HTML de los 3 downsells pegado. Pausado.
 - VSL con Marta + b-roll de TikTok: `montar_vsl.py` y `apretar.py` en el taller; finales en `~/Desktop/retrato-del-amor/pospagos/`. Delays 221 / 98 / 40 s.

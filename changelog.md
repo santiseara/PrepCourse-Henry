@@ -1,3 +1,6 @@
+## 2026-12-08 · Caza landings inglés + quiz LATAM, tanda 2
+- `OUTPUTS/2026-12-08-caza-landings-ingles-y-quiz-latam-tanda-2.md`: 3 nuevas en inglés (Sewing Foundry, Embroidery DS, fábrica "90% Off Pattern"); quiz LATAM sin nuevas. 15 dominios a quemadas. Script `biblioteca_contar.py`. WIKI caza-de-ofertas.
+
 ## 2026-12-07 (noche) — MÉTODO GUAU: subida a Drive
 - 10 videos subidos a Ebook Dami / Ebook Metodo Guau (LATAM) / Videos terminados. WIKI/metodo-guau.md: método de subida por Chrome.
 

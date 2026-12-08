@@ -909,3 +909,9 @@ Hallazgo que cambia el método (caza de 5 quiz + 5 landings, ver `OUTPUTS/2026-1
 - **Técnica:** la sesión logueada cortó a ~45 lecturas; el raspador sin ventana `OUTPUTS/scripts-vsl/biblioteca_cdp.py` siguió andando toda la caza (~400 anuncios por huella; el campo es `link`). Los dominios se miden con el **host completo** (`quiz.dominio.site`): sin subdominio da 0.
 - **Trampa:** cloaker en la entrada (`entrada.oracaodosorixas.site` muestra un sitio "cultural" a IP argentina). La página de oferta del mismo dominio sí abre y trae precio y checkout.
 - (fuente: OUTPUTS/2026-12-07-caza-landings-ingles-y-quiz-latam.md)
+
+## 2026-12-08 · Segunda tanda landings inglés + quiz LATAM
+- **Fábricas de patrones en PDF (inglés):** Sewing Foundry (100) y Embroidery DS (50), del mismo operador con plantilla "60% Off", y una flota "90% Off Pattern" de 11 tiendas gemelas (~180 ads, un dominio y una fanpage por oficio, US$9,99 tachado US$100, upsell "Full Website Bundle"). Ninguna tienda de esa flota pasa los 50 por su cuenta: se cuenta la flota. Huella que la destapa: `90% off pattern pdf` con `keyword_unordered`.
+- **Quiz LATAM:** el barrido ya devuelve casi todo hecho por Santiago (calistenia, insulina, caminata, inflamación). Lo que queda grande es marca personal (Yoga Facial, Profe Lore Torti, 470 ads).
+- **Técnica:** el raspador headless pierde la paginación tras ~5 huellas en paralelo (devuelve 25); la sesión de Chrome sigue andando. Para medir: `OUTPUTS/scripts-vsl/biblioteca_contar.py dominio1 dominio2 …` (headless, lee "~N resultados").
+- (fuente: OUTPUTS/2026-12-08-caza-landings-ingles-y-quiz-latam-tanda-2.md)

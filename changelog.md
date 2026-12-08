@@ -1,3 +1,7 @@
+## 2026-12-08 · Quiz Reto Deshincha Barriga (AR)
+- Clonado `retomamaenforma.site` para Argentina: 15 pantallas en voseo, $17.990, entrenadora propia Caro Medina (3 fotos IA), diagnóstico reetiquetado al castellano, checkout relativo con UTMs.
+- Nuevo: `WIKI/reto-deshincha-barriga.md`, `OUTPUTS/2026-12-08-quiz-reto-deshincha-barriga.html`. Index actualizado.
+
 ## 2026-12-08 · Caza de 7 nichos nuevos
 - `OUTPUTS/2026-12-08-caza-siete-nichos-nuevos.md`: Efficient Coach, Naturalistico, Cinevolve, The Content Wizards, Neurokit Clínico, Mapa Fiscal MX, Teórico sin Trampas PR. 9 dominios a quemadas. WIKI caza-de-ofertas e índice.
 

@@ -126,6 +126,7 @@
 - ✅ [[organizacion-y-registro]] — Registro diario por oferta (en OUTPUTS/), tres cuentas con tres trabajos, recorrido de herramientas.
 
 ## Oferta y producto
+- [[pulpito-claro]] — Púlpito Claro (AR): clon de Biblioteca del Predicador (app IA para pastores, 915 ads / 62 creativos); fórmula del guion largo, su edición y nuestra tanda de 10 con Avatar IV
 - 🆕 [[jardin-sano]] — ⭐ **Oferta propia, con su primer anuncio hecho (2/12)**: la app de diagnóstico y curas caseras. Se llama **Jardín Sano** y ya está hecha, así que la duda de cómo se entrega quedó cerrada. El anuncio v1 «El regalo de mamá» está renderizado y verificado (50,9 s, US$ 5,03). ⚠️ **Falta el precio y si la primera tanda son 3 o 6 creativos.**
 - ✅ [[segmentos-de-mercado]] — Salud, dinero y relaciones (urgencia de compra), patrón de segmento y matriz nicho × mercado.
 - 🆕 [[caza-de-ofertas]] — Las skills `cazar` (barrido mundial, 50+ ads con 3+ días) y `caza-de-ofertas` (el método largo con arbitraje de sofisticación). Escalera de certeza hasta WHALE, score de 4 señales y veredicto. **Manda la regla madre del 27/10: fecha e impresiones antes que volumen, y la marca personal se descarta antes de contar nada.**
@@ -205,6 +206,7 @@
 - 🆕 [[vidas-pasadas-vsl]] — **el VSL de esa oferta, MONTADO.** `VSL-VIDAS-PASADAS.mp4`, **14:28**, 720x1280: guion argentino de 2.963 palabras, voz Orus, avatar **Elías Varela** en **Avatar IV**, 115 imágenes de b-roll, 44 placas y 169 cortes. Faltan los subtítulos, el embed en el quiz y alinear la oferta. Todo en `~/Desktop/Vidas Pasadas/vsl/` — palabra clave: **VIDAS PASADAS**.
 
 ## Outputs
+- [Guiones de Púlpito Claro](../OUTPUTS/2026-12-08-guiones-pulpito-claro.md) — 10 guiones con los hooks del ganador y el cuerpo reescrito · ver [[pulpito-claro]]
 - [Análisis de ads de Woof Method → Método Guau](../OUTPUTS/2026-12-07-analisis-ads-woof-method.md) — 07/12
 - [OUTPUTS/2026-12-07-quiz-espalda-libre-ar.html](../OUTPUTS/2026-12-07-quiz-espalda-libre-ar.html) — quiz de Espalda Libre listo para pegar en ImpulTienda (421 KB, 40 pantallas, verificado) · ver [[espalda-libre]]
 - [Landing de Atelier de Vestidos (español neutro)](../OUTPUTS/2026-12-06-landing-atelier-de-vestidos.txt) — el HTML propio completo (34.710 bytes) ya pegado en `atelier-de-vestidos.impultienda.ar`: markup traducido al neutro, `{{price}}` para los US$ 15,90, 3 CTAs a `/checkout` y las 40 URLs de Recursos · ver [[atelier-de-vestidos]]

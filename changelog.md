@@ -1,3 +1,7 @@
+## 2026-12-08 · Púlpito Claro (AR): análisis de Biblioteca del Predicador y tanda de 10
+- Nuevo `WIKI/pulpito-claro.md`: 915 ads / 62 creativos, fórmula del guion largo, su edición, precios. Guiones en `OUTPUTS/2026-12-08-guiones-pulpito-claro.md`, descripción en `OUTPUTS/2026-12-08-descripcion-ads-pulpito-claro.md`, estado en `OUTPUTS/2026-12-08-estado-pulpito-claro.md` (PÚLPITO).
+- Montador automático calcado de su edición (b-roll del hook filtrado por cortes de escena para que nunca aparezca su pastor).
+
 ## 2026-12-08 · Tienda Le Portrait de l’Amour (Francia) en ImpulTienda
 - Tienda creada a mano (sin clonar), con el quiz francés pegado y sus 22 recursos subidos, y los 7 ebooks cargados en francés con precios en €. Falta generar el contenido de los ebooks y elegir la moneda EUR en Pagos. Memoria nueva: tienda a mano, nunca clonar.
 

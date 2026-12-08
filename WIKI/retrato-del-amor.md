@@ -87,6 +87,19 @@
   - **Probado con "Compartir demo" (7/12):** UP1 (botón al minuto, $32.990) → DS1 ruleta 50 % $15.990 → UP2 (oculto a los 45 s, visible a los 70 s, $23.990) → DS2 53 % $10.990 → UP3 (botón al terminar, 48 s, $15.990) → DS3 47 % $7.990 → gracias. Todo bien.
   - **El funnel se activó solo al completarse** ("Activo"): lo pausé hasta que Santiago diga. Panda arranca en autoplay muteado con "Pulse aquí para activar el sonido".
 
+## 🇫🇷 Versión Francia: Le Portrait de l’Amour (8/12/2026)
+- **Pedido:** *"es exactamente el mismo quiz pero en francés… los 2 videos que tiene dentro del quiz, en francés… quiero las mismas visuales. IMPORTANTE, NO CAMBIES NADA"*.
+- **Lo que cambió (lo demás quedó intacto: motor, pantallas, A/B, manos, notebook, cartas y fotos):**
+  - Tarotista **Martine Rivière** (la eligió Santiago), con el tuteo de una tarotista parisina («ma chérie»). El «mapa» pasa a ser **thème astral**, los signos y planetas van en francés y la puntuación usa el espacio fino antes de « : ? ».
+  - **Precio 14,90 €, salida 9,90 €** (Santiago: «salida igual»). El formato es `fr-FR` (`14,90 €`), y el pixel manda `EUR`. Checkout relativo `/checkout`, porque el quiz va a vivir en la tienda nueva.
+  - **Voces: ElevenLabs, «Loulou - Social Media Narrator», Multilingual v2**, con velocidad 1,12, estabilidad 0,44, similitud 0,43 y estilo 0,30 (voz fija desde el 8/12: «usala siempre»). Dibujo de 52,7 s y mensaje de 99,1 s, sin pausas que recortar. Se igualaron al volumen de las argentinas (−20,6 y −18,4 LUFS).
+  - **Los tiempos que enganchan las manos con la voz se rehicieron con Whisper:** `VOZ_PRONTO 5,3 · LAPIS_INI 8,8 · LAPIS_FIM 45,4 · VOLTA 46,0` y `PRECO_T 77,3`, que es cuando dice «quatorze euros quatre-vingt-dix». En el subtítulo el precio se ve como `14,90 €`.
+  - **La hoja anotada** se repintó con *inpaint* de OpenCV y se reescribió con **Coming Soon**, la letra de Google Fonts más parecida a la original, a 7,6° y con la tinta de birome. Sin créditos de IA. El círculo «L.F.» y la raya son los originales.
+- **Verificado:** recorrido con clicks reales en Chrome headless por las dos portadas y tres ramas de respuestas, más el paquete final con los links reales de Recursos. Dio 0 errores, 0 desbordes, 0 imágenes rotas, y todos terminan en `/checkout`.
+- **Dónde:** `~/Desktop/retrato-del-amor/frances/` (`.txt` para pegar, de 1,28 MB, como el argentino; también `PRUEBA.html`, las voces y la hoja). Las fuentes están en `OUTPUTS/scripts-quiz/retrato-amor/fr/` (`build_fr.py`, con unos 100 pares y `assert`; `palabras_fr.py`; `papel/hoja_fr.py`).
+- 🐞 **ElevenLabs:** si los deslizadores se mueven con el teclado, la pantalla muestra el valor pero **no se guarda** (salió `se47` en vez de `se30`). Hay que **arrastrarlos con el mouse** y controlar el nombre del archivo bajado (`sp112_s44_sb43_se30`). Además, al cambiar de pestaña los deslizadores vuelven a los valores por defecto.
+- ⚠️ La cuenta de ElevenLabs del Chrome de Santiago está en el **plan Free**, y las voces del plan Free no tienen licencia comercial. Para pautar hace falta un plan pago (Starter o superior).
+
 ## Relacionado
 [[quizzes-reglas-de-armado]] · [[circulo-astral]] · [[apimart]] · [[quiz-funnel]]
 

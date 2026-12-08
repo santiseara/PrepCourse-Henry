@@ -72,6 +72,9 @@ Santiago, al ver los 6 videos de [[orzzen-automatas]] duplicados: *"Porque tengo
 
 - **Mutear las páginas que uso (regla fija, 2026-10-26).** Santiago: *"y mutea las paginas que uses"*. Antes de generar nada en AI Studio (o en cualquier página que reproduzca audio), inyectar: mute de todos los `<audio>`/`<video>` con un MutationObserver para los que aparezcan después, y un Proxy sobre `AudioContext` que mande la salida por un gain en 0 (AI Studio reproduce por WebAudio, así que mutear el `<audio>` solo no alcanza). Se reinyecta en cada pestaña nueva.
 
+## 🆕 Voz ElevenLabs «Loulou» (2026-12-08)
+Santiago pasó una captura de ElevenLabs en medio del quiz francés de [[retrato-del-amor]]: *"Para la voz vas a usar la de esta imagen, usala siempre"*. La voz es **Loulou - Social Media Narrator**, con el modelo **Eleven Multilingual v2**, velocidad 1,12, estabilidad 0,44, similitud 0,43 y estilo 0,30. Los deslizadores van **arrastrados con el mouse**, y se controla el nombre del archivo bajado. Rige para todo lo que sea en francés; para los demás idiomas hay que preguntarle antes de cambiar la voz fija.
+
 ## Voces fijas (REGLA FIJA, 2026-11-01)
 Santiago: *"Usa las voces que siempre usas, si es de hombre usa de hombre, si es mujer usa mujer, no quiero una nueva por cada oferta, si la quisiera te lo voy a decir."*
 - **Mujer → Sulafat** (AI Studio, Warm). **Hombre → Orus** (AI Studio, Firm, lower middle pitch).

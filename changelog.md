@@ -1,3 +1,7 @@
+## 2026-12-08 · Retrato del Amor en francés (Le Portrait de l’Amour)
+- El mismo quiz para Francia: Martine Rivière, 14,90 € (salida 9,90 €), las 2 voces del quiz con Loulou (ElevenLabs), subtítulos y tiempos de las manos rehechos, y la hoja anotada reescrita en francés. Verificado en Chrome headless. Entregable en `~/Desktop/retrato-del-amor/frances/`.
+- Nueva voz fija: ElevenLabs Loulou (WIKI/como-trabajar-con-santiago.md). B-roll de los anuncios 1-10 subido al Drive.
+
 ## 2026-12-08 · Caza Argentina: 10 ofertas buenas
 - `OUTPUTS/2026-12-08-caza-argentina-diez-ofertas.md` + links. Creativos verificados (sin fotos ni slideshows). 10 dominios a quemadas. Técnica nueva (Chrome logueado + hoja de fotogramas) en WIKI/caza-de-ofertas.md.
 

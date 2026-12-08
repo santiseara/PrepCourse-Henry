@@ -291,6 +291,11 @@ Directo, sin preámbulos · negritas y emojis de sección · 🇬🇧/🇪🇸 c
 - **Regla: todo link se escribe completo y visible.** Nunca `[texto](url)`. Si son varios, van en **bloque de código**, uno por línea con el nombre arriba, y además en un `.txt` en OUTPUTS + `pbcopy`.
 - Vale para links de Biblioteca, landings, Drive, TikTok y cualquier URL que le pase.
 
+### ⛔ 2026-12-08 · Ofertas iguales = UNA sola
+
+- *"No me mandes las mismas, mandame 1."* Le pasé tres tiendas de patrones en PDF del mismo molde (Sewing Foundry, Embroidery DS y una flota de 11 tiendas "90% Off") con 11 links.
+- **Regla:** si varias candidatas son la misma oferta (mismo operador, tiendas gemelas o el mismo molde), se entrega **una**, la mejor, con **un** link de Biblioteca. Las gemelas no cuentan para el mínimo de 5.
+
 ### ⛔⛔ 2026-12-08 · Link de la BIBLIOTECA, nunca la fanpage (REEMPLAZA la regla del 04/12)
 
 - *"No quiero la fanpage, quiero el link de la biblioteca de ads, no me sirve la fanpage."*

@@ -1,3 +1,6 @@
+## 2026-12-08 · Corrección: ofertas iguales = una sola
+- *"No me mandes las mismas, mandame 1"*: de las 3 tiendas de patrones queda Sewing Foundry. Regla en WIKI/como-trabajar-con-santiago.md.
+
 ## 2026-12-08 · Corrección: link de Biblioteca, no fanpage
 - Santiago no quiere `facebook.com/<page_id>`: sólo links de la Biblioteca (dominio + view_all_page_id). Regla en WIKI/como-trabajar-con-santiago.md (reemplaza la del 04/12). Links de la caza: `OUTPUTS/2026-12-08-links-biblioteca-caza.txt`.
 

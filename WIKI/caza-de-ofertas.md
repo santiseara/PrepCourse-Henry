@@ -928,3 +928,10 @@ Hallazgo que cambia el método (caza de 5 quiz + 5 landings, ver `OUTPUTS/2026-1
 - Medir el % de `display_format = VIDEO` por dominio y revisar a ojo una muestra de miniaturas (variedad de ganchos y personas).
 - Sigue valiendo todo lo demás: infoproducto digital low ticket, sin marca personal, vende por landing o quiz, 50+ ads, 1 link de Biblioteca por oferta y nada más.
 - Pedido de esta vez: **sólo Argentina** (country=AR), mínimo 10. Si no aparecen buenas, seguir buscando; no rellenar.
+
+## 2026-12-08 (ter) · Caza Argentina, 10 buenas: técnica que funcionó
+Resultado: `OUTPUTS/2026-12-08-caza-argentina-diez-ofertas.md`.
+- **El scraper headless sin sesión se corta en 30 anuncios por búsqueda** (pagina sólo a veces). Para descubrir sirvió mucho más **scrollear la Biblioteca en el Chrome logueado** (40 pasadas, `media_type=video`, `country=AR`) y agrupar los `l.php?u=` por hostname: `"impultienda"` devolvió 355 tiendas; `garantía acceso pdf`, `lo recibís mail`, `test gratis`, `pago único` y `acceso inmediato` trajeron dominios propios.
+- **Contar desde la pestaña con `fetch` + `"count":N`**. Ojo: algunos TLD no se indexan (`.lat`, subdominios largos): si el dominio completo da 0, buscar la palabra sin TLD (`"bibliotecadelpredicador"` = 2.065).
+- **Hoja de fotogramas dentro de la página**: un `<canvas>` fijo con 4 cuadros (5/30/55/85 %) de 6 videos de la grilla, y captura de pantalla. En 1 minuto se ve si los creativos son UGC/avatar/b-roll real o slideshow de imágenes. La página de la Biblioteca no permite `eval` (CSP): la función va entera en cada llamada.
+- **Molde que se repite en AR:** el kit/guía profesional (psicólogos, abogados, médicos, electricistas, mecánicos) con avatar IA de un profesional + b-roll del material. Y el **certificado por examen online** (CertiVolt, CertificaPro): 20 preguntas, aprobás y pagás el certificado.

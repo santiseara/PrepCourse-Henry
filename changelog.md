@@ -1,3 +1,6 @@
+## 2026-12-08 · Caza Argentina: 10 ofertas buenas
+- `OUTPUTS/2026-12-08-caza-argentina-diez-ofertas.md` + links. Creativos verificados (sin fotos ni slideshows). 10 dominios a quemadas. Técnica nueva (Chrome logueado + hoja de fotogramas) en WIKI/caza-de-ofertas.md.
+
 ## 2026-12-08 · Corrección: ofertas buenas = creativos de verdad
 - *"Las ofertas que son todas fotos o videos iguales de imágenes son malísimas"*: nuevo filtro de creativos en WIKI/caza-de-ofertas.md (videos reales y variados; fuera estáticos y slideshows). Caza pedida: sólo Argentina, mínimo 10.
 

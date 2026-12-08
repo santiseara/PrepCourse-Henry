@@ -1,3 +1,6 @@
+## 2026-12-08 · Tanda Consultorio Nutri Listo (neutro) entregada
+- 5 videos (sus guiones y su edición, voz Despina neutra, 1 con avatar) + 5 fotos de ellos neutralizadas, en ~/Desktop/consultorio-nutri-listo y en Drive (Ebook Consultorio Nutri Listo (LATAM)). Estado: `OUTPUTS/2026-12-08-estado-nutri-listo.md` (NUTRI).
+
 ## 2026-12-08 · Tienda Reto Deshincha Barriga en ImpulTienda
 - Creada `reto-deshincha-barriga.impultienda.ar`, quiz pegado y verificado, 3 ebooks (plan de 7 días $17.990/$211.990 + Guía de Alimentos + Lista de Compras) con PDF y tapa, descripción para compartir. Pagos y pixel sin tocar.
 

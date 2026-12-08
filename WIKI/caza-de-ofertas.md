@@ -921,3 +921,10 @@ Hallazgo que cambia el método (caza de 5 quiz + 5 landings, ver `OUTPUTS/2026-1
 - **Veta nueva:** guías de trámite o examen con fecha (reforma fiscal 2027, examen teórico de manejo): escalan rápido (69 ads en 9 días).
 - **Técnica:** cuando la Biblioteca corta la paginación, el raspador sin ventana **en serie** (no en paralelo) sigue trayendo la primera página (~30 ads por huella), y alcanza para descubrir dominios. `fetch` desde la sesión logueada corta a las ~10 consultas.
 - (fuente: OUTPUTS/2026-12-08-caza-siete-nichos-nuevos.md)
+
+## ⛔ 2026-12-08 · Corrección: ofertas BUENAS = creativos de verdad (no fotos ni slideshows)
+> *"Las ofertas esas que entro y son todas fotos. O son todos videos que son iguales, mostrando imágenes en los videos. Son malísimas esas ofertas, no las quiero."*
+- **Regla:** antes de mandar una oferta, abrir sus anuncios en la Biblioteca y mirar los creativos. Se descarta si (a) son todas fotos/estáticos, o (b) los videos son todos el mismo molde de imágenes pasando (slideshow, carrusel animado). Pasa sólo si hay **videos de verdad y variados**: UGC, avatar/persona a cámara, demostración, voz en off sobre clips, ángulos distintos.
+- Medir el % de `display_format = VIDEO` por dominio y revisar a ojo una muestra de miniaturas (variedad de ganchos y personas).
+- Sigue valiendo todo lo demás: infoproducto digital low ticket, sin marca personal, vende por landing o quiz, 50+ ads, 1 link de Biblioteca por oferta y nada más.
+- Pedido de esta vez: **sólo Argentina** (country=AR), mínimo 10. Si no aparecen buenas, seguir buscando; no rellenar.

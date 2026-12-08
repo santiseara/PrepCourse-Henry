@@ -1,3 +1,6 @@
+## 2026-12-08 · Corrección: ofertas buenas = creativos de verdad
+- *"Las ofertas que son todas fotos o videos iguales de imágenes son malísimas"*: nuevo filtro de creativos en WIKI/caza-de-ofertas.md (videos reales y variados; fuera estáticos y slideshows). Caza pedida: sólo Argentina, mínimo 10.
+
 ## 2026-12-08 · Tanda Consultorio Nutri Listo (neutro) entregada
 - 5 videos (sus guiones y su edición, voz Despina neutra, 1 con avatar) + 5 fotos de ellos neutralizadas, en ~/Desktop/consultorio-nutri-listo y en Drive (Ebook Consultorio Nutri Listo (LATAM)). Estado: `OUTPUTS/2026-12-08-estado-nutri-listo.md` (NUTRI).
 

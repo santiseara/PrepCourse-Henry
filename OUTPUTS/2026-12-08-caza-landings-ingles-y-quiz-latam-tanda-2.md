@@ -9,7 +9,7 @@ Las 3 nuevas son tiendas de patrones en PDF: el anuncio lleva a la pagina de un 
    Creativo: foto de lo cosido + bullets ("Instant digital download", talles, "beginner-friendly").
    Landing: https://sewingfoundry.com/
    Biblioteca: https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=ALL&is_targeted_country=false&media_type=all&search_type=keyword_exact_phrase&q=%22sewingfoundry.com%22
-   Fanpage: Sewing Foundry https://www.facebook.com/1004014596126136  https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=ALL&view_all_page_id=1004014596126136
+   Fanpage: Sewing Foundry https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=ALL&view_all_page_id=1004014596126136
 
 2. EMBROIDERY DS - 50 ads - desde 03/08/2026 (4 meses) - fanpage 2.781 seg, sin cara
    Misma plantilla y mismo operador que Sewing Foundry ("Summer Special: 60% Off").
@@ -17,7 +17,7 @@ Las 3 nuevas son tiendas de patrones en PDF: el anuncio lleva a la pagina de un 
    OJO: es para el que ya tiene bordadora. No es tu Christmas Stitch Kit (punto cruz a mano).
    Landing: https://embroideryds.com/
    Biblioteca: https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=ALL&is_targeted_country=false&media_type=all&search_type=keyword_exact_phrase&q=%22embroideryds.com%22
-   Fanpage: Embroidery DS https://www.facebook.com/864446623426895  https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=ALL&view_all_page_id=864446623426895
+   Fanpage: Embroidery DS https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=ALL&view_all_page_id=864446623426895
 
 3. FABRICA "90% OFF PATTERN" - ~180 ads en 11 tiendas gemelas - la mas vieja desde 27/05/2026 (6 meses)
    Un patron por anuncio a US$9,99 (tachado US$100), cuenta regresiva, "Frequently Bought Together"
@@ -32,12 +32,12 @@ Las 3 nuevas son tiendas de patrones en PDF: el anuncio lleva a la pagina de un 
    Ninguna llega a 50 sola: el molde es la fabrica (como Elevify), no una tienda.
    Pasan los 50 si se cuenta la flota entera.
    Biblioteca de la flota: https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=ALL&is_targeted_country=false&media_type=all&search_type=keyword_unordered&q=90%25%20off%20pattern%20pdf
-   Fanpages: Sew in Love https://www.facebook.com/712316641975269  https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=ALL&view_all_page_id=712316641975269
-             Cozy Crochet https://www.facebook.com/729470303593432  https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=ALL&view_all_page_id=729470303593432
-             Knitting Memories https://www.facebook.com/111213628297241  https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=ALL&view_all_page_id=111213628297241
-             Cozy Quilt https://www.facebook.com/1584429884989974  https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=ALL&view_all_page_id=1584429884989974
-             Happy Hook Crochet https://www.facebook.com/105510652163299  https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=ALL&view_all_page_id=105510652163299
-             Calm Corner Kids https://www.facebook.com/112034961488967  https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=ALL&view_all_page_id=112034961488967
+   Fanpages: Sew in Love https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=ALL&view_all_page_id=712316641975269
+             Cozy Crochet https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=ALL&view_all_page_id=729470303593432
+             Knitting Memories https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=ALL&view_all_page_id=111213628297241
+             Cozy Quilt https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=ALL&view_all_page_id=1584429884989974
+             Happy Hook Crochet https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=ALL&view_all_page_id=105510652163299
+             Calm Corner Kids https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=ALL&view_all_page_id=112034961488967
 
 === QUIZ LATAM - NUEVAS: NINGUNA ===
 Las 3 del 07/12 (Oracao do Orixa, Sensitiva/Atractaes, Estrela Guia) siguen siendo las de esta caza.

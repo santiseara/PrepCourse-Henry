@@ -1,3 +1,6 @@
+## 2026-12-08 · Corrección: link de Biblioteca, no fanpage
+- Santiago no quiere `facebook.com/<page_id>`: sólo links de la Biblioteca (dominio + view_all_page_id). Regla en WIKI/como-trabajar-con-santiago.md (reemplaza la del 04/12). Links de la caza: `OUTPUTS/2026-12-08-links-biblioteca-caza.txt`.
+
 ## 2026-12-08 · Caza landings inglés + quiz LATAM, tanda 2
 - `OUTPUTS/2026-12-08-caza-landings-ingles-y-quiz-latam-tanda-2.md`: 3 nuevas en inglés (Sewing Foundry, Embroidery DS, fábrica "90% Off Pattern"); quiz LATAM sin nuevas. 15 dominios a quemadas. Script `biblioteca_contar.py`. WIKI caza-de-ofertas.
 

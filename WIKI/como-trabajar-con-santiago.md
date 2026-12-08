@@ -291,13 +291,19 @@ Directo, sin preámbulos · negritas y emojis de sección · 🇬🇧/🇪🇸 c
 - **Regla: todo link se escribe completo y visible.** Nunca `[texto](url)`. Si son varios, van en **bloque de código**, uno por línea con el nombre arriba, y además en un `.txt` en OUTPUTS + `pbcopy`.
 - Vale para links de Biblioteca, landings, Drive, TikTok y cualquier URL que le pase.
 
-### ⛔⛔ 2026-12-04 · "Su link" incluye LA PÁGINA DE FACEBOOK, y todas (REGLA FIJA)
+### ⛔⛔ 2026-12-08 · Link de la BIBLIOTECA, nunca la fanpage (REEMPLAZA la regla del 04/12)
+
+- *"No quiero la fanpage, quiero el link de la biblioteca de ads, no me sirve la fanpage."*
+- **Nunca más `facebook.com/<page_id>`.** Una oferta cazada va con: la **landing**, el link de la **Biblioteca del dominio** y el link de la **Biblioteca de cada página** (`view_all_page_id`, con el nombre al lado). Los seguidores se usan para filtrar, pero no se le pasan como link.
+- Formato de la Biblioteca de cada página: `https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=ALL&is_targeted_country=false&media_type=all&search_type=page&view_all_page_id=<page_id>&sort_data[direction]=desc&sort_data[mode]=total_impressions`
+
+### ⛔⛔ 2026-12-04 (REEMPLAZADA el 08/12: sin facebook.com/<page_id>) · "Su link" incluye LA PÁGINA DE FACEBOOK, y todas (REGLA FIJA)
 
 - *"Dame las páginas de Facebook, ya me cansé de pedírtelo."* Tercera vez que las pide. **Nunca más se entrega una oferta sin su fanpage.**
 - Una oferta cazada se entrega con **cuatro** cosas, siempre, sin que las pida:
   1. la **landing** (URL completa, abierta y verificada),
   2. el link de la **Biblioteca de Anuncios** del dominio,
-  3. **todas** sus **páginas de Facebook**: `facebook.com/<page_id>`, con el nombre y los seguidores de cada una,
+  3. ~~todas sus páginas de Facebook `facebook.com/<page_id>`~~ → **ya no** (08/12): sólo el nombre de cada página,
   4. y el link de la **Biblioteca de Anuncios de cada página** (es lo que él llama "las páginas de la Biblioteca", y es lo que mira de verdad):
      `https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=ALL&is_targeted_country=false&media_type=all&search_type=page&view_all_page_id=<page_id>&sort_data[direction]=desc&sort_data[mode]=total_impressions`
      (formato verificado el 04/12: con `search_type=page` abre los ads activos de esa página ordenados por impresiones).

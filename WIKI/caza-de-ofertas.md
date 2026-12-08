@@ -915,3 +915,9 @@ Hallazgo que cambia el método (caza de 5 quiz + 5 landings, ver `OUTPUTS/2026-1
 - **Quiz LATAM:** el barrido ya devuelve casi todo hecho por Santiago (calistenia, insulina, caminata, inflamación). Lo que queda grande es marca personal (Yoga Facial, Profe Lore Torti, 470 ads).
 - **Técnica:** el raspador headless pierde la paginación tras ~5 huellas en paralelo (devuelve 25); la sesión de Chrome sigue andando. Para medir: `OUTPUTS/scripts-vsl/biblioteca_contar.py dominio1 dominio2 …` (headless, lee "~N resultados").
 - (fuente: OUTPUTS/2026-12-08-caza-landings-ingles-y-quiz-latam-tanda-2.md)
+
+## 2026-12-08 (bis) · Siete nichos nuevos: lo que rindió
+- **Huellas que dieron ofertas limpias:** `lifetime access` (escuelas de certificación: Efficient Coach 680, Naturalistico 380), `PDF para imprimir` (Neurokit Clínico 170, BR), `guía en pdf` (fábrica de guías de Impultienda: Mapa Fiscal MX 73, Teórico sin Trampas PR 69).
+- **Veta nueva:** guías de trámite o examen con fecha (reforma fiscal 2027, examen teórico de manejo): escalan rápido (69 ads en 9 días).
+- **Técnica:** cuando la Biblioteca corta la paginación, el raspador sin ventana **en serie** (no en paralelo) sigue trayendo la primera página (~30 ads por huella), y alcanza para descubrir dominios. `fetch` desde la sesión logueada corta a las ~10 consultas.
+- (fuente: OUTPUTS/2026-12-08-caza-siete-nichos-nuevos.md)

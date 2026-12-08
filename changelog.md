@@ -1,3 +1,6 @@
+## 2026-12-08 · Caza de 7 nichos nuevos
+- `OUTPUTS/2026-12-08-caza-siete-nichos-nuevos.md`: Efficient Coach, Naturalistico, Cinevolve, The Content Wizards, Neurokit Clínico, Mapa Fiscal MX, Teórico sin Trampas PR. 9 dominios a quemadas. WIKI caza-de-ofertas e índice.
+
 ## 2026-12-08 · Corrección: ofertas iguales = una sola
 - *"No me mandes las mismas, mandame 1"*: de las 3 tiendas de patrones queda Sewing Foundry. Regla en WIKI/como-trabajar-con-santiago.md.
 

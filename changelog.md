@@ -1,3 +1,6 @@
+## 2026-12-08 · Tienda Reto Deshincha Barriga en ImpulTienda
+- Creada `reto-deshincha-barriga.impultienda.ar`, quiz pegado y verificado, 3 ebooks (plan de 7 días $17.990/$211.990 + Guía de Alimentos + Lista de Compras) con PDF y tapa, descripción para compartir. Pagos y pixel sin tocar.
+
 ## 2026-12-08 · Quiz Reto Deshincha Barriga (AR)
 - Clonado `retomamaenforma.site` para Argentina: 15 pantallas en voseo, $17.990, entrenadora propia Caro Medina (3 fotos IA), diagnóstico reetiquetado al castellano, checkout relativo con UTMs.
 - Nuevo: `WIKI/reto-deshincha-barriga.md`, `OUTPUTS/2026-12-08-quiz-reto-deshincha-barriga.html`. Index actualizado.

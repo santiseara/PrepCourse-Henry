@@ -101,6 +101,16 @@
 - 🐞 **ElevenLabs:** si los deslizadores se mueven con el teclado, la pantalla muestra el valor pero **no se guarda** (salió `se47` en vez de `se30`). Hay que **arrastrarlos con el mouse** y controlar el nombre del archivo bajado (`sp112_s44_sb43_se30`). Además, al cambiar de pestaña los deslizadores vuelven a los valores por defecto.
 - ⚠️ La cuenta de ElevenLabs del Chrome de Santiago está en el **plan Free**, y las voces del plan Free no tienen licencia comercial. Para pautar hace falta un plan pago (Starter o superior).
 
+## 🌎 Versión español neutro: tienda «ESP Retrato del Amor» (8/12/2026)
+- **Pedido:** *"exactamente el mismo quiz… en español neutro, los videos dejalos igual, los de argentina… El precio es de $12,90 usd"*. Va en la tienda `esp-retrato-del-amor.impultienda.ar`.
+- **Qué cambió (nada más):** los textos del quiz pasaron del voseo a **«tú»** (*Elige, Toca, Respóndeme, ¿Acerté contigo?, Acabo de terminar, aquí, dinero…*). El precio es **US$ 12,90** y la salida **US$ 8,90**, el mismo ~67 % del original. Se muestra como `$12,90 USD`, el pixel manda `USD` y el checkout es relativo (`/checkout`). Marta Ríos, las manos, las cartas, la hoja en castellano y el A/B 50/50 quedaron iguales.
+- **Las voces son las argentinas (Leda), sin tocar,** con una sola excepción: del recado se **cortó «dieciséis mil novecientos noventa pesos»** (de 71,30 a 74,08 s), porque contradecía el precio en dólares. Ahora dice *«…y es chiquita. No es por el papel»*, y el precio aparece en pantalla en ese momento (`PRECO_T 71,1`). Los subtítulos se corrieron 2,78 s y Whisper confirmó el empalme limpio.
+- **SEO de la tienda:** «Conocé/Descargá» → «Conoce/Descárgala».
+- **Recursos:** la tienda ya venía con las 16 imágenes y los 6 videos (`ae1518ae-…`), más la `mesa-papel-fr`, que no se usa. Se usa la `mesa-papel` en castellano. Los links están en `esp/recursos_esp.json` y los 22 dan 200.
+- **Verificado:** 5 recorridos locales (las dos portadas y todas las ramas), el paquete con los links reales y **uno en vivo en la tienda**. Dio 0 errores, 0 desbordes y 0 imágenes rotas, y todos terminan en `/checkout`.
+- **Dónde:** `~/Desktop/retrato-del-amor/espanol-neutro/` (el `.txt` de 1,27 MB y `PRUEBA.html`). Las fuentes están en `OUTPUTS/scripts-quiz/retrato-amor/esp/build_esp.py`.
+- **No se cargaron ebooks** (no se pidieron): falta el producto principal a US$ 12,90 en esta tienda.
+
 ## Relacionado
 [[quizzes-reglas-de-armado]] · [[circulo-astral]] · [[apimart]] · [[quiz-funnel]]
 

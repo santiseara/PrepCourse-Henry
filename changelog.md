@@ -1,6 +1,10 @@
 ## 2026-12-08 · Tienda Le Portrait de l’Amour (Francia) en ImpulTienda
 - Tienda creada a mano (sin clonar), con el quiz francés pegado y sus 22 recursos subidos, y los 7 ebooks cargados en francés con precios en €. Falta generar el contenido de los ebooks y elegir la moneda EUR en Pagos. Memoria nueva: tienda a mano, nunca clonar.
 
+
+## 2026-12-08 · Retrato del Amor en español neutro (tienda ESP Retrato del Amor)
+- Quiz argentino → neutro con «tú», US$ 12,90 (salida 8,90), con las voces argentinas intactas salvo el precio en pesos cortado del recado. Pegado en `esp-retrato-del-amor` con los Recursos que ya tenía y verificado en vivo.
+- Nuevo: `OUTPUTS/scripts-quiz/retrato-amor/esp/` (`build_esp.py`, `recursos_esp.json`, el audio del recado recortado). Actualizado: `WIKI/retrato-del-amor.md`.
 ## 2026-12-08 · Retrato del Amor en francés (Le Portrait de l’Amour)
 - El mismo quiz para Francia: Martine Rivière, 14,90 € (salida 9,90 €), las 2 voces del quiz con Loulou (ElevenLabs), subtítulos y tiempos de las manos rehechos, y la hoja anotada reescrita en francés. Verificado en Chrome headless. Entregable en `~/Desktop/retrato-del-amor/frances/`.
 - Nueva voz fija: ElevenLabs Loulou (WIKI/como-trabajar-con-santiago.md). B-roll de los anuncios 1-10 subido al Drive.

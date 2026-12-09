@@ -1,3 +1,5 @@
+## 2026-12-08 — Pospagos Francia: árbol armado en Impul, probado y ACTIVO; regla nueva: los embudos quedan activos al terminarlos (WIKI/retrato-del-amor.md)
+
 ## 2026-12-08 — Pospagos Francia: 3 VSL en francés montados, PDFs y generador de páginas FR (WIKI/retrato-del-amor.md, OUTPUTS/2026-12-08-vsl-pospagos-retrato-del-amor-FR.md)
 
 ## 2026-12-08 — Reto Deshincha Barriga: barriga → panza

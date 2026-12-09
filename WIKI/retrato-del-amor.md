@@ -127,8 +127,12 @@
   - UP: 28,90 / 20,90 / 13,90 €.
   - DS: 13,90 / 9,90 / 6,90 €.
   - La rueda del DS2 canta 52 % (no 53) para que el descuento real (52,6 %) nunca sea menor que el cantado.
-- Falta, en este orden:
-  1. Que Santiago suba los VSL a Panda y pase los links.
-  2. Generar las páginas.
-  3. Cambiar los PDFs de los 3 ebooks en la tienda FR.
-  4. Armar el árbol en Impul igual que el de AR y dejarlo pausado.
+- **Árbol hecho y ACTIVO (8/12).** Es el funnel «Disparar siempre» `ab5da688…` de la tienda FR.
+  - Panda: VSL1 `872211a2…`, VSL2 `6433825a…` y VSL3 `12d64b36…`, con el botón al minuto.
+  - Upsells sin descuento. Downsells con descuento fijo en $ Off de 15 / 11 / 7, que da 13,90 / 9,90 / 6,90.
+  - DS1→UP2 y DS2→UP3 conectados en las dos ramas.
+  - Los 3 PDFs nuestros reemplazaron a los de la IA en los ebooks, verificado abriéndolos.
+  - **Probado entero con «Compartir demo»**: UP1, botón al minuto → DS1 50 % → UP2 → DS2 52 % → UP3, botón al terminar el video → DS3 47 % → gracias.
+- ⚠️ **La tienda todavía cobra en USD**: `{price}` muestra «US$ 28,90» al lado del tachado «69,90 €», que está escrito en el HTML. Se arregla cuando Santiago ponga EUR en Configuración → Pagos.
+- ⚠️ El aviso de Panda «Pulse aquí para activar el sonido» sale en castellano. Es la configuración del player en Panda.
+- 📌 **Regla (Santiago, 8/12):** *"Cuando termines el flujo activalo, no lo dejes desactivado"*. Los embudos post-compra quedan **activos** al terminarlos y probarlos, y ya no pausados como en AR.

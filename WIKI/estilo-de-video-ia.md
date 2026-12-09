@@ -79,6 +79,8 @@ La regla general sigue ([[guiones-y-anuncios]]): nada de stock, nada de mockups,
 
 ## Registro de correcciones
 
+- **2026-12-08 · Música de suspenso bajita en los ads con avatar (Púlpito Claro).** Santiago: *"le podés poner una música de suspenso bajita? Como la que usábamos"*. Es la de Pixabay `musica-de-suspense-335486` (https://pixabay.com/es/music/construir-escenas-musica-de-suspense-335486/). Copia fija en `~/Desktop/pulpito-claro/.taller/musica/suspenso.mp3`, porque la de Descargas se había borrado. Se usa en loop a `volume=0.025` fijo, unos **21 dB bajo la voz**, con fade de entrada de 1 s y de salida de 1,5 s. El sidechain no sirve para dejarla "bajita", porque iguala el nivel aunque cambie el volumen.
+
 - **2026-12-08 · Siempre 9:16, subtítulos más arriba y avatar a 1.20 (Púlpito Claro).** Copié el 4:5 del ganador con la franja de subtítulos pegada abajo. Santiago: *"aumentale un poco la velocidad, a 1.20. Subile los subtitulos un poco, estan muy abajo. El video tiene que estar en 9:16."* Reglas:
   - **Salida 720x1280 aunque el ganador sea 4:5.** El avatar va a pantalla completa; el b-roll y las pantallas en 4:5 van como bloque centrado sobre la misma imagen desenfocada.
   - **Subtítulos a ~75 % de la altura** (y≈960), con caja negra, arriba de los botones de la app.

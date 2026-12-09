@@ -1,3 +1,11 @@
+## 2026-12-08 — Reto Deshincha Barriga: barriga → panza
+- Quiz: "Reto Deshinchá la Panza" y todas las "barriga" pasadas a "panza", incluida la etiqueta de la imagen del diagnóstico. Pegado y guardado en `reto-deshincha-barriga.impultienda.ar` y verificado en vivo.
+- Actualizados `OUTPUTS/2026-12-08-quiz-reto-deshincha-barriga.html`, el `.txt` del Escritorio y `WIKI/reto-deshincha-barriga.md`.
+
+
+## 2026-12-08 · Púlpito Claro en 9:16, subtítulos altos y velocidad 1.20
+- Corrección de Santiago → `WIKI/estilo-de-video-ia.md` (registro): ads siempre 9:16, subtítulos a ~75 % de la altura y avatar acelerado a 1.20. Los 10 videos re-montados y resubidos.
+
 ## 2026-12-08 · Púlpito Claro (AR): análisis de Biblioteca del Predicador y tanda de 10
 - Nuevo `WIKI/pulpito-claro.md`: 915 ads / 62 creativos, fórmula del guion largo, su edición, precios. Guiones en `OUTPUTS/2026-12-08-guiones-pulpito-claro.md`, descripción en `OUTPUTS/2026-12-08-descripcion-ads-pulpito-claro.md`, estado en `OUTPUTS/2026-12-08-estado-pulpito-claro.md` (PÚLPITO).
 - Montador automático calcado de su edición (b-roll del hook filtrado por cortes de escena para que nunca aparezca su pastor).

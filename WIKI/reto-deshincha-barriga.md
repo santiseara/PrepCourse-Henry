@@ -1,4 +1,4 @@
-# Reto Deshincha Barriga (AR)
+# Reto Deshincha Barriga (AR) — hoy "Reto Deshinchá la Panza"
 
 > Oferta nueva 🇦🇷 Argentina: reto de 7 días para mamás que no perdieron la barriga del posparto (diástasis, suelo pélvico). Clon del quiz de `retomamaenforma.site` (LATAM, US$ 16,90 de US$ 199, checkout de Hotmart), a **$17.990**.
 
@@ -28,6 +28,13 @@ Santiago: *"haceme todo lo de Impultienda, lo que venís haciendo siempre. Y met
 - **Pagos y pixel: SIN configurar a propósito** (regla [[tienda-solo-quiz-y-ebooks]]).
 - 🐞 `file_upload` de Claude in Chrome sólo sube archivos de carpetas que la sesión puede leer: el Escritorio no. Se copian al scratchpad (sin espacios en el nombre) y se suben desde ahí.
 - 🐞 La tapa de un bono puede no aparecer en la tarjeta aunque se haya subido: abrir *Precio, título y más* y mirar el mockup antes de volver a subirla.
+
+## 2026-12-08 · Barriga → panza
+Santiago: *"en todas las partes donde dice barriga, hay que poner reto deshinchá la panza"* y *"solamente poné el quiz ajustado"*.
+- En el quiz: el nombre pasa a **"Reto Deshinchá la Panza"** (`<title>`, `og:title`, la página de oferta) y las otras 23 "barriga" a **"panza"** (tipos de panza, preguntas, diagnóstico, titular y los dos CTAs). La etiqueta de la imagen del diagnóstico se rehízo con Pillow: **"EXCESO DE GRASA EN LA PANZA"** (`imagenes/diagnostico-ar.png`).
+- Pegado en la tienda editando el HTML que ya estaba guardado (209 KB, con las fotos ya mudadas al CDN de Impultienda), no el de 680 KB. Verificado en vivo: 28 "panza", la imagen nueva cargando desde el CDN y `/checkout` en 200.
+- **Quedó como estaba, porque pidió tocar sólo el quiz:** el `<title>` y la meta descripción que pone la tienda ("Reto Deshincha Barriga", "bajar la barriga del embarazo"), el subdominio `reto-deshincha-barriga` y el nombre de la tienda, que ya decía "Reto Desincha La Panza" (sin la h).
+- 🐞 Un `fetch` a `127.0.0.1` desde el panel de Impultienda se queda colgado: el HTML hay que armarlo adentro de la página (con `javascript_tool`) o pegarlo a mano.
 
 ## Preguntas abiertas
 - Faltan pagos y pixel (cuando Santiago diga), los anuncios y el backend (OTOs del molde de Scented Stones).

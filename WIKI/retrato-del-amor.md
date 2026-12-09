@@ -111,6 +111,12 @@
 - **Dónde:** `~/Desktop/retrato-del-amor/espanol-neutro/` (el `.txt` de 1,27 MB y `PRUEBA.html`). Las fuentes están en `OUTPUTS/scripts-quiz/retrato-amor/esp/build_esp.py`.
 - **No se cargaron ebooks** (no se pidieron): falta el producto principal a US$ 12,90 en esta tienda.
 
+## 🔁 Renovaciones del 9/12/2026 (tanda de 5, skill renovacion-creativos)
+- **Métricas (capturas del 9/12):** la tanda 1 lleva $469, 114 compras, CPA $4,11 y ROAS 2,77, así que la regla es **70/30**. **AD01 = C01**: 83 compras, CPA $3,93, ROAS 3,00, $326, frecuencia ~1,34, sin saturar. **AD08 = C02**: 12 compras a $5,09, ROAS 2,05; es el segundo cuerpo y nunca se había renovado. **AD07 = C03**: 5 a $2,52, ROAS 4,15. **AD03** (*Si yo me muriera* delante del hook del AD01): 4 a $1,80, ROAS 5,81, lo que **valida el "hook delante del hook" sobre el C01**. El AD09 se apagó (ROAS 0,46).
+- **Tanda 2** (AD11-15 + 5 edits de Damián en Drive: *hay-un-hombre, esta-navidad-puede, tu-verdadero-hombre, ya-te-cruzaste, un-hombre-te*): solo $19 de gasto, sin entrega, no se juzga. Los hooks con *"cruzaste"* metieron 3 de esas 4 ventas: es una señal, todavía no una prueba.
+- **Los 5 de esta tanda:** 16 C01 con un hook delante del hook (*"Antes de pasar al siguiente video…"*), 17 C01 con un hook de Navidad (*"vas a brindar pensando en… el que vuelve"*), 18 C02 con un hook de identidad (*"la mujer que, a nuestra edad, ya dejó de esperar"*), 19 C03 con una situación concreta (*"te mira, te habla, y nunca da el paso"*) y 20 nuevo, con el ángulo de **la inicial de su nombre**.
+- Guiones: `OUTPUTS/2026-12-09-renovaciones-retrato-del-amor.md`. Plan: `~/Desktop/retrato-del-amor/renovaciones/semana-2026-12-09/plan.md`.
+
 ## Relacionado
 [[quizzes-reglas-de-armado]] · [[circulo-astral]] · [[apimart]] · [[quiz-funnel]]
 

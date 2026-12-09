@@ -1,5 +1,8 @@
 ## 2026-12-08 — Pospagos Francia: árbol armado en Impul, probado y ACTIVO; regla nueva: los embudos quedan activos al terminarlos (WIKI/retrato-del-amor.md)
 
+## 2026-12-09 — Retrato del Amor: 5 renovaciones
+- Se leyeron las métricas de las 2 tandas, en las capturas de Santiago y en Drive para los 5 edits de Damián. Se escribieron 5 guiones (4 variaciones de C01/C02/C03 y 1 cuerpo nuevo). Se cargaron en `OUTPUTS/2026-12-09-renovaciones-retrato-del-amor.md`, en [[retrato-del-amor]] y en el index.
+
 ## 2026-12-08 — Pospagos Francia: 3 VSL en francés montados, PDFs y generador de páginas FR (WIKI/retrato-del-amor.md, OUTPUTS/2026-12-08-vsl-pospagos-retrato-del-amor-FR.md)
 
 ## 2026-12-08 — Reto Deshincha Barriga: barriga → panza

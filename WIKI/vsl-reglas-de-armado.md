@@ -1,5 +1,13 @@
 # VSL: reglas de armado (checklist viva)
 
+## 🆕 2026-12-09 · Reusar el VSL del competidor en otro idioma: borrar sus subtítulos con inpainting, no con una franja
+Santiago, con [[carta-canalizada]]: *"podemos usar exactamente el mismo que tiene él, blurreando los subtítulos… la única que no podés blurrear es cuando pone la pantalla completa y va escribiendo: eso hacelo vos con código"*.
+- **Inpainting por componentes de letra:** en la franja de sus subtítulos se marcan los píxeles blancos (mín > 175 y poca saturación). Se quedan solo los componentes con tamaño de letra (alto ≤ 30 y área ≤ 450 en 404x720), se dilatan 9 px y van a `cv2.inpaint` TELEA. Encima va un blur suave solo sobre esa máscara. **No queda la franja fantasma** que deja blurear la banda entera.
+- **Las placas grandes** (texto quemado) se borronean con una caja difuminada, un 28 % más oscura, y nuestra placa va encima en el mismo lugar.
+- **Retiempo:** cada frase del original se estira al largo de su frase traducida (cuadros absolutos). Si el factor pasa de 1,6, el plano se ve en cámara lenta: se toma más metraje vecino.
+- **Las pantallas que se escriben solas** (listas sobre estrellas) se rehacen enteras por código.
+- 🐞 Al reusar un plano en otro tramo, revisar que no tenga una placa borroneada: trae la mancha sin texto encima.
+
 ## ⛔ 2026-12-06 · HeyGen VUELVE SOLO a «Avatar 6 · Pro» en CADA video nuevo
 Santiago: *"No uses avatar 6, usá el 4, te lo dije mil veces, ya me cansé"*. La regla ya existía; lo que
 faltaba escribir es **por qué se lo ve aparecer igual**:

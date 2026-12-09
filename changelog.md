@@ -1,3 +1,10 @@
+## 2026-12-09 (VI) — Carta Canalizada FR: landing, VSL y tienda
+
+- **Landing** clonada de `cartacanalizada.yedaserena.com` en francés: 15,90 €, tarotista **Céleste Moreau** sin foto (sello SVG), entrega instantánea y el formulario de 4 pasos sin mail antes del `/checkout`. Está en `~/Desktop/carta-canalizada/landing/index.html` (155 KB).
+- **VSL** de 5:17 en `~/Desktop/carta-canalizada/vsl/VSL-LETTRE-CANALISEE.mp4`. Es el video de ellos con los subtítulos borrados por inpainting, 24 placas propias, la lista hecha por código, voz Leda (3.8 sin estilo) y su música separada con demucs. Está esperando que Santiago lo suba a Panda.
+- **Tienda** `lettre-canalisee.impultienda.ar` creada a mano en francés, con la landing pegada y verificada en vivo. Producto principal a 15,90 (tachado 39,90) con portada. Falta el PDF.
+- Correcciones de Santiago anotadas en `WIKI/carta-canalizada.md`: la experta no aparece, entrega al instante, Panda lo sube él. Técnica de inpainting en `WIKI/vsl-reglas-de-armado.md`.
+
 ## 2026-12-09 (V) — Carta Canalizada FR: los 10 videos terminados, solo sobre la oferta de Yeda
 
 - Corrección de Santiago: la oferta es solo la de **Yeda Serena** (`cartacanalizada.yedaserena.com`); la búsqueda de la Biblioteca mezclaba otras. Regla en `WIKI/carta-canalizada.md` + memoria.

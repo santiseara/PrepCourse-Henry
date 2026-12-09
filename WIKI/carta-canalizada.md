@@ -52,6 +52,33 @@
   - Desenfoque y flecha en el "clique".
   - Música con ducking, −14 LUFS y salida 720x1280.
 
+
+## Landing + VSL en francés (9/12/2026)
+Pedido: *"Haceme esta página… exactamente igual, pero en francés, y el VSL también"*, sobre `cartacanalizada.yedaserena.com` (Yeda Serena, R$ 37,90). Precio nuestro: **15,90 €** (tachado 39,90 €, ancla de consulta 120 €).
+
+**Decisiones de Santiago (9/12, regla para esta oferta):**
+- **Tarotista con nombre inventado que NO aparece nunca**: *"inventale otro nombre, pero no quiero que aparezca, quiero que sea solo voz en off"*. Es **Céleste Moreau**. En la landing no hay foto: va un sello SVG con su nombre. En el VSL, los 13 s de las dos mujeres a cámara (3:07–3:20 del original) se taparon con b-roll del mismo video.
+- **Entrega: "al instante"** (*"El producto se lo enviamos al instante"*). En toda la página y en el VSL dice *instantanément dans ta boîte mail*. Por eso se sacaron del original las frases que la contradicen: "cada carta escrita a mano, una por una", "cuidado con los resultados demasiado instantáneos" y el WhatsApp.
+- **Voz del VSL: Google, no ElevenLabs.** Loulou no alcanzaba (~500 créditos en el plan Free, sin licencia comercial). Se usó **Leda con `gemini-3.8-flash-tts` SIN estilo**, porque la cuota diaria del 3.1 estaba gastada y el 3.8 lee el estilo en voz alta. El juez dio París 9/10 y naturalidad 8/10. Va a 1.20 y dura 5:17, contra 5:26 del original.
+- **Panda:** el VSL se deja solo en `~/Desktop/carta-canalizada/vsl/`. Santiago lo sube y pasa el embed, que va en `<template id="vsl-template">` de la landing.
+- **Tienda:** cuando está todo, crear la tienda en ImpulTienda y pegarle la landing completa.
+
+**Cómo se hizo el VSL** (`.taller/vsl/`):
+- El original está en `/assets/vsl-karyne-fast.mp4`, en 404x720: no hay una versión más grande.
+- `guion_fr.py`: 85 tramos anclados al tiempo del original, más las 22 placas con su caja.
+- `limpiar.py`: borra sus subtítulos cuadro por cuadro con **inpainting por componentes de letra** (franja y 462–612) y blur suave. Queda mucho mejor que una franja blureada. Las placas se borronean con una caja difuminada y nuestra placa va encima.
+- `placas.py`: Cinzel blanco, verde o rojo, y un sello de garantía propio.
+- `lista.py`: "Tu vas recevoir :" hecho por código (cielo de estrellas, ítems que se escriben, destello dorado).
+- `armar.py`: cada tramo del original se estira al largo de su frase francesa, con cuadros absolutos. Los subtítulos salen de transcribir la voz final y van alineados al guion. La música es la del original, separada con demucs, y va con ducking.
+- 🐞 **Hay un `ffprobe` falso en `~/.local/bin`** (solo da la duración): demucs por línea de comando se cae. Hay que correrlo desde Python (`work/separar.py`).
+- 🐞 Un tramo que cae dentro de la zona "no limpiar" (la lista) arrastra sus subtítulos. Y reusar un plano que tenía placa trae la mancha de la placa: se elige otro plano.
+
+**Landing** (`.taller/landing/`, `build.py` → `out/index.html`, ~155 KB):
+- Es su HTML y su CSS traducidos al francés con tuteo.
+- Imágenes WEBP en base64 y sello SVG en lugar de su foto y su logo.
+- Antes del `/checkout`, el formulario de ellos (4 pasos, **sin mail**) en overlay.
+- **Tienda `lettre-canalisee.impultienda.ar`** (francés, HTML propio): landing pegada y verificada en vivo, con el formulario completo hasta `/checkout`. Producto principal "Lettre Canalisée" a 15,90 (tachado 39,90) con portada. **Falta el PDF del producto**: sin contenido, `/checkout` vuelve a la portada. La moneda EUR y los pagos los configura Santiago.
+
 ## Detalles / notas
 - **HeyGen web, 9/12:** después del primer audio, todos los que se subieron quedaron en "Transcribiendo…" / gris y no se pueden elegir. Pasó en los dos editores, con mp3 y wav y con el archivo renombrado. La descarga del video terminado también se colgó en "Procesando…".
   - El video se bajó desde el `<video>` de la página.

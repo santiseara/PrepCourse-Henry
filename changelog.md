@@ -1,3 +1,8 @@
+## 2026-12-09 (III) — Vidas Pasadas: VSL v4 con las placas sincronizadas a la voz
+- Las 44 placas (precio, cuotas, testimonios, regalos) estaban hasta 48 s adelantadas; ahora arrancan en la palabra que las nombra (`plan2/sync_placas.py`). Subtítulos y b-roll sin tocar.
+- Quiz: `SEGUNDOS_OFERTA = 450` (oferta a los 7:30). No se pegó en ImpulTienda; falta subir el v4 a Panda cuando Santiago lo apruebe.
+- Regla nueva en `WIKI/vsl-reglas-de-armado.md`: las placas se anclan a la palabra, nunca se heredan de un montaje anterior.
+
 ## 2026-12-09 — Caza landings low ticket en habla inglesa: 7 ofertas
 - 46 huellas raspadas (US con video; GB y AU cortaron en 30), ~60 dominios contados, creativos revisados con hoja de miniaturas.
 - Pasan 7: My Estate Kit, Custody Logs, The Beauty Crafts, Sproutpals, Starring You, Vice City Secrets, The Ascent Club. Output: `OUTPUTS/2026-12-09-caza-landings-ingles-siete-ofertas.md` + links `.txt`.

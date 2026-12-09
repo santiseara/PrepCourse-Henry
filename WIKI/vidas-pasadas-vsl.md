@@ -173,6 +173,21 @@ Todo en `.taller/vsl/plan2/`: `master.py` → `subs2.py` → `timeline2.py` → 
 - Precio en el **9:25**, "abajo del video hay un botón" en el **9:31** → `SEGUNDOS_OFERTA = 572` en el quiz.
 - El v1 quedó en `.taller/vsl/VSL-VIDAS-PASADAS-v1.mp4`.
 
+### 10 · VSL v4 (2026-12-09) — placas sincronizadas con la voz y oferta en el 7:30
+Santiago: *"las imágenes que aparecen escritas, tipo del precio, de las cuotas y de los casos de éxito… aparecen antes de que
+los diga… los subtítulos están perfectos… los B-rolls déjalo igual… todo lo de abajo… quiero que aparezca en el minuto 7:30"*.
+- **Causa**: en el v2 las placas se heredaron del timeline v1 pasadas por el mapa de silencios (`nuevo()`), y en el v1 ya
+  estaban puestas "por bloque", no por palabra. Resultado: hasta **48 s adelantadas** (HOY $16.999 en el 8:37, dicho en el 9:25).
+- **Arreglo**: `plan2/sync_placas.py` toma `timeline2-v2-placas-adelantadas.json`, saca las 44 placas y las pone en el
+  **arranque de la palabra** (`palabras.json`), 2,8 s o hasta la placa siguiente. Avatar y b-roll quedan como estaban; el hueco
+  de cada placa vieja pasa a avatar. Pedazos de < 1 s se los come el vecino (una placa nunca se estira hacia atrás).
+  Después `render2.py <dir nuevo>` (carpeta nueva sí o sí: el caché de clips es por índice).
+- Segundos clave del v4: Teresa 4:54 · $7.400.000 4:57 · Mirta 7:13 · "Recibí a mi hijo" 7:27 · $374.700 9:22 ·
+  **HOY $16.999 9:25** · 3 cuotas 9:28 · garantía 9:38.
+- Quiz: `SEGUNDOS_OFERTA = 450` (7:30) en `landing/` y en OUTPUTS. **No se pegó en ImpulTienda** (Santiago primero mira el VSL).
+  ⚠️ El iframe de Panda del TXT todavía es el video viejo: cuando lo apruebe hay que subir el v4 a Panda y cambiar el embed.
+- El v3 quedó en `.taller/vsl/VSL-VIDAS-PASADAS-v3.mp4`.
+
 ## Lo que FALTA (en orden)
 
 1. **Subir `VSL-VIDAS-PASADAS.mp4` a Panda o VTurb** y pegar el `<iframe>` en `<template id="vsl-template">` del quiz.

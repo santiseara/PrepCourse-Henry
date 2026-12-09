@@ -1093,3 +1093,9 @@ Al verificar la sincronía de este VSL (223 MB), `ffmpeg -i final.mp4 -ss 315 -t
 **otro momento** del video y parecía un desfase de 6 s que no existía. Para comprobar la sincronía de
 un entregable largo: **extraer la pista entera** (`-vn -ar 16000 -ac 1 full.wav`) y recortar sobre
 ese WAV. Dos falsos positivos seguidos costaron media hora de diagnóstico.
+
+🆕 **2026-12-09 · Las placas se anclan a la PALABRA, nunca se heredan de un montaje anterior.** En [[vidas-pasadas-vsl]]
+el v2 reusó las placas del v1 pasadas por el mapa de silencios y salieron hasta 48 s antes de que el avatar dijera el
+precio, las cuotas o el nombre del testimonio. Santiago lo notó enseguida. Regla: cada placa con texto (precio, cuotas,
+nombres, cifras, regalos) arranca en el `start` de la palabra que la nombra, medido sobre la transcripción del audio
+final; los subtítulos y el b-roll no se tocan. Control antes de entregar: imprimir placa → minuto → frase que se dice ahí.

@@ -1,3 +1,6 @@
+## 2026-12-09 — Emergency Medicine US: 5 renovaciones
+- Se leyó la captura del Administrador del 9/12 ($119,34, 5 compras, CPA $23,87). AD01 "4AM" es el único winner; regla 50/50. Se escribieron 5 guiones EN + ES: 3 variaciones de hook sobre C01 (quiz, confesión, hook delante del hook) y 2 cuerpos nuevos (cetoacidosis, ACV) modelados de Guardia Sin Dudas. Archivo: `OUTPUTS/2026-12-09-renovaciones-emergency-medicine.md`, también en `~/Desktop/emergency-medicine/renovaciones/`.
+
 ## 2026-12-08 — Pospagos Francia: árbol armado en Impul, probado y ACTIVO; regla nueva: los embudos quedan activos al terminarlos (WIKI/retrato-del-amor.md)
 
 ## 2026-12-09 — Retrato del Amor: 5 renovaciones

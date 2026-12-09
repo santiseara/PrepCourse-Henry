@@ -72,3 +72,6 @@ Los diez, recomprimidos a ~6,8 MB y nombrados por el arranque de su hook:
 - **Pendiente de Santiago:** revisar las dosis de pediatría antes de activar · subir los 3 VSL al Drive (el conector no estaba autenticado y el VSL1/VSL2 pasan el tope) · activar el embudo.
 
 - **7/12:** los 3 VSL pasaron a **Panda** (ids `3748bf90…`, `f3897c80…`, `bd55a6b6…`); las páginas UP leen el tiempo del player por `panda_timeupdate`. Recorrido probado de nuevo en el demo.
+
+## 🔁 9/12 · Renovaciones R1-R5
+5 guiones entregados (`OUTPUTS/2026-12-09-renovaciones-emergency-medicine.md`). Falta: renderizar los 5 videos con el montaje de AD01.

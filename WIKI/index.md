@@ -206,6 +206,7 @@
 - 🆕 [[vidas-pasadas-vsl]] — **el VSL de esa oferta, MONTADO.** `VSL-VIDAS-PASADAS.mp4`, **14:28**, 720x1280: guion argentino de 2.963 palabras, voz Orus, avatar **Elías Varela** en **Avatar IV**, 115 imágenes de b-roll, 44 placas y 169 cortes. Faltan los subtítulos, el embed en el quiz y alinear la oferta. Todo en `~/Desktop/Vidas Pasadas/vsl/` — palabra clave: **VIDAS PASADAS**.
 
 ## Outputs
+- [Renovaciones Emergency Medicine US — 9/12](../OUTPUTS/2026-12-09-renovaciones-emergency-medicine.md) — AD01 "4AM" es el único winner (64 % del gasto, CPA $25,33, frec. 1,15); regla 50/50 con ROAS front ~1,13; 3 variaciones de hook sobre C01 + 2 cuerpos nuevos del caso con trampa (cetoacidosis, ACV) · ver [[renovacion-de-creativos]]
 - [Guiones de Púlpito Claro](../OUTPUTS/2026-12-08-guiones-pulpito-claro.md) — 10 guiones con los hooks del ganador y el cuerpo reescrito · ver [[pulpito-claro]]
 - [Análisis de ads de Woof Method → Método Guau](../OUTPUTS/2026-12-07-analisis-ads-woof-method.md) — 07/12
 - [OUTPUTS/2026-12-07-quiz-espalda-libre-ar.html](../OUTPUTS/2026-12-07-quiz-espalda-libre-ar.html) — quiz de Espalda Libre listo para pegar en ImpulTienda (421 KB, 40 pantallas, verificado) · ver [[espalda-libre]]

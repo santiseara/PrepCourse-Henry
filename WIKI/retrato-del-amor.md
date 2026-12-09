@@ -117,3 +117,18 @@
 ## Fuentes
 - https://retrato-amor.vercel.app/ (HTML, `precos.js` y assets, 2026-12-03)
 - Avatar de Marta: foto que pasó Santiago por WhatsApp, 2026-12-03
+
+## Pospagos Francia (8/12/2026) — palabra clave POSPAGOS FRANCIA
+- Los 3 VSL en francés están hechos, en `~/Desktop/retrato-del-amor/frances/pospagos/`: VSL1 dura 3:40, VSL2 1:30 y VSL3 0:38. Son un clon fiel de los argentinos. La voz es Leda en AI Studio, con estilo parisino y a 1.20. Martine sale en HeyGen, en la cuenta nueva "Ebooks" (losebooksvirtuales). Esa cuenta solo ofrece Avatar 6 y III: se usó **III** y costó 48 créditos los tres.
+- Al bajar de HeyGen, la pantalla de "edición mágica" a veces deja marcada una plantilla con subtítulos. Hay que elegir **Conservar el original** antes de tocar Descargar.
+- El taller está en `~/Desktop/retrato-del-amor/.pospagos-fr/` y usa `montar_vsl.py` y `pool_fr.json`. El pool excluye 24 clips que quedaron trabados en iCloud.
+- Los PDFs de los entregables los arma `OUTPUTS/scripts-vsl/pp_ra_pdfs_fr.py`. Las lunas nuevas están en hora de París. Los teléfonos de ayuda son de Francia: 3919 y 3114.
+- Las páginas las arma `OUTPUTS/scripts-vsl/pp_ra_paginas_fr.py`, con montos en céntimos.
+  - UP: 28,90 / 20,90 / 13,90 €.
+  - DS: 13,90 / 9,90 / 6,90 €.
+  - La rueda del DS2 canta 52 % (no 53) para que el descuento real (52,6 %) nunca sea menor que el cantado.
+- Falta, en este orden:
+  1. Que Santiago suba los VSL a Panda y pase los links.
+  2. Generar las páginas.
+  3. Cambiar los PDFs de los 3 ebooks en la tienda FR.
+  4. Armar el árbol en Impul igual que el de AR y dejarlo pausado.

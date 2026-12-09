@@ -79,6 +79,11 @@ La regla general sigue ([[guiones-y-anuncios]]): nada de stock, nada de mockups,
 
 ## Registro de correcciones
 
+- **2026-12-08 · Siempre 9:16, subtítulos más arriba y avatar a 1.20 (Púlpito Claro).** Copié el 4:5 del ganador con la franja de subtítulos pegada abajo. Santiago: *"aumentale un poco la velocidad, a 1.20. Subile los subtitulos un poco, estan muy abajo. El video tiene que estar en 9:16."* Reglas:
+  - **Salida 720x1280 aunque el ganador sea 4:5.** El avatar va a pantalla completa; el b-roll y las pantallas en 4:5 van como bloque centrado sobre la misma imagen desenfocada.
+  - **Subtítulos a ~75 % de la altura** (y≈960), con caja negra, arriba de los botones de la app.
+  - **Videos con avatar de HeyGen a 1.20:** se acelera el final entero (video y audio) para no romper labios ni subtítulos.
+
 - **2026-11-11 · El modelo es Veo, siempre.** Está arriba, en la Regla 0. La primera tanda de DanceGo salió con `wan2.7-r2v` y Santiago la rechazó entera: *"mal los audios, mal lo visual, se re nota que es IA"*. **Nunca más elegir modelo de video por precio.** La voz clonada sobre una foto fija es el defecto, no la solución; lo barato salió caro (US$8,63 tirados). Si el saldo no alcanza para hacerlo con Veo, se avisa antes de generar, no se baja de modelo.
 - **2026-11-11 · El largo por defecto son 4 o 5 escenas, no 88 segundos.** Pedido textual: *"videos de 4/5 escenas, podés repetir algunas, no siempre, pero a veces sí, que salgan bien, metele un poco de velocidad, cortá silencios, y que suenen reales, que hablen fluido, cuidado con las entonaciones o el acento, tiene que sonar argentino, no raro"*. Lo que cambia de las 8 reglas de arriba:
   - **4 o 5 tomas por video, de 5 a 9 s cada una → 22 a 26 s de ad.** Los 88 s de la referencia brasileña son el techo del formato, no el molde.

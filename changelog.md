@@ -1,3 +1,8 @@
+## 2026-12-09 — Caza landings low ticket en habla inglesa: 7 ofertas
+- 46 huellas raspadas (US con video; GB y AU cortaron en 30), ~60 dominios contados, creativos revisados con hoja de miniaturas.
+- Pasan 7: My Estate Kit, Custody Logs, The Beauty Crafts, Sproutpals, Starring You, Vice City Secrets, The Ascent Club. Output: `OUTPUTS/2026-12-09-caza-landings-ingles-siete-ofertas.md` + links `.txt`.
+- Knitting Bible y Teen Therapy Toolkit pasaban pero ya se habían mostrado (29/11 y 01/12): sumadas a `.ofertas-quemadas.txt` con las 7 nuevas. Registro en `WIKI/caza-de-ofertas.md`.
+
 ## 2026-12-09 — Emergency Medicine US: 5 renovaciones
 - Se leyó la captura del Administrador del 9/12 ($119,34, 5 compras, CPA $23,87). AD01 "4AM" es el único winner; regla 50/50. Se escribieron 5 guiones EN + ES: 3 variaciones de hook sobre C01 (quiz, confesión, hook delante del hook) y 2 cuerpos nuevos (cetoacidosis, ACV) modelados de Guardia Sin Dudas. Archivo: `OUTPUTS/2026-12-09-renovaciones-emergency-medicine.md`, también en `~/Desktop/emergency-medicine/renovaciones/`.
 

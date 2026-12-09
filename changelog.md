@@ -1,3 +1,9 @@
+## 2026-12-09 (IV) — Carta Canalizada (FR): oferta nueva, tanda 1
+- Raspados los 66 ads de `cartacanalizada.com` (40 videos transcriptos); 10 guiones FR + ES clonados sin inventar (`OUTPUTS/2026-12-09-guiones-carta-canalizada-fr.md`), voces Loulou.
+- Videos 7-10 (b-roll + VO) montados con `.taller/montar.py` y subidos a Drive (Ebook Carta Canalizada (FR) / Videos terminados). Pool de b-roll TikTok filtrado con OCR + caras.
+- Sticker de IG «Pose-moi une question» hecho por código. Videos 1-6 pendientes: Santiago pidió no usar Martine y la voz desde HeyGen o Google AI; HeyGen web no procesa audios ni genera avatares y Gemini da 429.
+- WIKI nueva `carta-canalizada.md`; memoria de muteo ampliada (ElevenLabs por AudioContext).
+
 ## 2026-12-09 (IV) — Vidas Pasadas: VSL v4 en la tienda
 - Embed nuevo de Panda (`a828a5b2-…`) y oferta a los 7:30 pegados en `tu-vida-pasada.impultienda.ar`, sobre el HTML en vivo (con imágenes en Recursos). Verificado en la tienda pública.
 

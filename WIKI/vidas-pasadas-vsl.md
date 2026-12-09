@@ -185,7 +185,10 @@ los diga… los subtítulos están perfectos… los B-rolls déjalo igual… tod
 - Segundos clave del v4: Teresa 4:54 · $7.400.000 4:57 · Mirta 7:13 · "Recibí a mi hijo" 7:27 · $374.700 9:22 ·
   **HOY $16.999 9:25** · 3 cuotas 9:28 · garantía 9:38.
 - Quiz: `SEGUNDOS_OFERTA = 450` (7:30) en `landing/` y en OUTPUTS. **No se pegó en ImpulTienda** (Santiago primero mira el VSL).
-  ⚠️ El iframe de Panda del TXT todavía es el video viejo: cuando lo apruebe hay que subir el v4 a Panda y cambiar el embed.
+  ✅ Santiago lo aprobó y lo subió él a Panda: **`a828a5b2-9264-44a2-94f0-5043d50644ac`** (el viejo era `5a00be80-…`).
+  Pegado en la tienda en vivo el 9/12 (embed nuevo + `SEGUNDOS_OFERTA = 450`), verificado en `tu-vida-pasada.impultienda.ar`.
+  ⚠️ La tienda ya tiene las imágenes pasadas a **Recursos** (ImpulTienda las sacó del base64: 47 KB en el editor contra 110 KB del TXT).
+  Para cambios chicos se edita **lo que está en vivo** (reemplazo puntual en el textarea), no se repega el TXT entero.
 - El v3 quedó en `.taller/vsl/VSL-VIDAS-PASADAS-v3.mp4`.
 
 ## Lo que FALTA (en orden)

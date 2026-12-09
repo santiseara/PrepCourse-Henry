@@ -1,3 +1,6 @@
+## 2026-12-09 (IV) — Vidas Pasadas: VSL v4 en la tienda
+- Embed nuevo de Panda (`a828a5b2-…`) y oferta a los 7:30 pegados en `tu-vida-pasada.impultienda.ar`, sobre el HTML en vivo (con imágenes en Recursos). Verificado en la tienda pública.
+
 ## 2026-12-09 (III) — Vidas Pasadas: VSL v4 con las placas sincronizadas a la voz
 - Las 44 placas (precio, cuotas, testimonios, regalos) estaban hasta 48 s adelantadas; ahora arrancan en la palabra que las nombra (`plan2/sync_placas.py`). Subtítulos y b-roll sin tocar.
 - Quiz: `SEGUNDOS_OFERTA = 450` (oferta a los 7:30). No se pegó en ImpulTienda; falta subir el v4 a Panda cuando Santiago lo apruebe.

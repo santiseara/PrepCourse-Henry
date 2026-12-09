@@ -46,6 +46,9 @@
   - Subtítulos medidos contra la voz final: desfase mediano de 0 ms, p90 de 20 ms.
 - El hook del Salmo 91 viene de un original de ellos en 9:16 con el pastor grande: se usa sólo la mitad izquierda de la escena, ampliada.
 
+- **Tanda 1 entregada (08/12):** 10 videos de 1:14–1:26 en Drive (Ebook Púlpito Claro (AR) / Videos terminados). Unos 23 créditos de HeyGen por video.
+- **Lecciones del montaje:** dos de sus originales (Yugo, Salmo 91) vienen en 9:16 con el 4:5 metido adentro, corrido 190 px; el de la Madrugada trae el pastor más grande. Con esos originales se recorta distinto o se agranda nuestro avatar. Revisar siempre la hoja de fotogramas: que no asome su pastor.
+
 ## Preguntas abiertas
 - Precio y checkout en Argentina (¿ImpulTienda en ARS?) y si armamos el producto real (la app) o lo revendemos.
 - Descripción del anuncio en voseo.

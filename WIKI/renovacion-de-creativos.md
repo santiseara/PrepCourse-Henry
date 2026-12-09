@@ -51,6 +51,14 @@ Lo que sí se varía, y es gratis: el **orden de los planos**. Los cuatro videos
 con un `usage.json` compartido, que penaliza ×10 un recorte ya usado; así cuatro videos con el mismo
 cuerpo no comparten un solo plano aunque la edición sea idéntica.
 
+## Registro 2026-12-09 · Un clip aprobado en la tanda 1 puede tener una cara en otro tramo
+
+Emergency Medicine (US), renovaciones R1-R5. El pool de TikTok había pasado el filtro de caras de la tanda 1, pero un clip era **el vlog de una paciente hablando a cámara con la máscara de oxígeno**: el filtro había aprobado ventanas sueltas (la pared, la almohada) y la renovación cayó en otra donde se le veía la cara entera. Y el clip de apertura «nuevo» (uno que la tanda 1 no había usado) traía un **logo ajeno quemado** en el borde.
+- Una renovación reusa el pool, así que **hereda lo que se le escapó a la tanda 1**: la hoja de contactos de cada render se mira igual, aunque el pool ya esté «aprobado».
+- Cuando un clip sale mal, se veta **el clip entero** (`VETO` en el editor) y se mira en qué ads de la tanda 1 cayó: acá estaba en AD01, el ganador, del segundo 2,5 al 4,5.
+- Los clips que la tanda 1 no usó sirven como plano de apertura nuevo, pero que no se hayan usado no quiere decir que estén limpios: se revisan antes, igual que los demás.
+(fuente: sesión del 2026-12-09)
+
 ## Las cuatro formas de renovar
 
 ### 1. Nuevos hooks del mismo ángulo

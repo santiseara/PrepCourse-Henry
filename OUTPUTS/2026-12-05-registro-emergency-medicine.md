@@ -75,3 +75,6 @@ Los diez, recomprimidos a ~6,8 MB y nombrados por el arranque de su hook:
 
 ## 🔁 9/12 · Renovaciones R1-R5
 5 guiones entregados (`OUTPUTS/2026-12-09-renovaciones-emergency-medicine.md`). Falta: renderizar los 5 videos con el montaje de AD01.
+- ✅ 9/12: **los 5 videos hechos** — `~/Desktop/emergency-medicine/anuncios/EM11_R1…EM15_R5`, 40-46 s, voz Orus 2.5 a 1.20 (F0 110-115 Hz, igual que AD01), montaje de AD01, plano de apertura nuevo en cada uno. En el Drive, en `Videos terminados` (`9-12 - R1…R5`).
+- 📁 B-roll de la tanda 1 (41 clips + links) en `Ebook Emergency Medicine (US) / B-roll de los anuncios (TikTok)`.
+- ⚠️ Vetados del pool: `7596810228499254550` (vlog de una paciente con la cara; **AD01 la muestra del seg 2,5 al 4,5**, sin ojos) y `7668260203996990728` (logo TBM quemado). Scripts: `OUTPUTS/scripts-vsl/em_*_renov.py`.

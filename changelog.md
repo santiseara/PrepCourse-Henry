@@ -1,3 +1,9 @@
+## 2026-12-09 (V) — Carta Canalizada FR: los 10 videos terminados, solo sobre la oferta de Yeda
+
+- Corrección de Santiago: la oferta es solo la de **Yeda Serena** (`cartacanalizada.yedaserena.com`); la búsqueda de la Biblioteca mezclaba otras. Regla en `WIKI/carta-canalizada.md` + memoria.
+- Videos 1-6 rehechos con avatares nuevos (Sylvie y Monique, sin Martine) por la API de HeyGen; 7-10 reescritos y producidos sobre los ads 22, 37, 23 y 15 de Yeda. Los 4 viejos al tacho en Drive.
+- `montar.py`: formato `titulo` y fix de los signos franceses. Guiones 7-10 nuevos en `OUTPUTS/2026-12-09-guiones-carta-canalizada-fr.md`.
+
 ## 2026-12-09 (IV) — Carta Canalizada (FR): oferta nueva, tanda 1
 - Raspados los 66 ads de `cartacanalizada.com` (40 videos transcriptos); 10 guiones FR + ES clonados sin inventar (`OUTPUTS/2026-12-09-guiones-carta-canalizada-fr.md`), voces Loulou.
 - Videos 7-10 (b-roll + VO) montados con `.taller/montar.py` y subidos a Drive (Ebook Carta Canalizada (FR) / Videos terminados). Pool de b-roll TikTok filtrado con OCR + caras.

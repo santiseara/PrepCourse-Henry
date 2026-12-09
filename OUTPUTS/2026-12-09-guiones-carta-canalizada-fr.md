@@ -151,3 +151,48 @@ Et si tu recevais une lettre d'amour de lui, qui te dit tout ce qu'il ressent po
 ```
 ¿Y si recibieras una carta de amor de él que te dice todo lo que siente por vos? Si ya te gusta tirar las cartas para saber sus sentimientos, imaginate el tarot en forma de carta de amor, escrita en primera persona. La carta canalizada es una lectura distinta de todo lo que viste. Recibís una carta que responde tus dudas: por qué ese silencio, por qué ese alejamiento. Y creeme, no vas a quedarte más ansiosa sin saber qué pasa. Todo por solo 15,90 €. Te va a encantar la experiencia. Tocá el link de acá abajo.
 ```
+
+
+## Videos 7-10 rehechos sobre ads de Yeda (9/12/2026)
+
+Los 7-10 anteriores salieron de Nogueira y cartacanalizada.com.br y se descartaron.
+
+### 7 · pregunta · 22 Yeda
+
+```
+Après la lettre canalisée, je fais quoi de l'information ? C'est la question qu'on me pose le plus après une lecture. Et c'est justement la plus importante. La lettre te montre ce qu'il ressent et ce qu'il pense. Mais elle ne décide pas à ta place. Si elle montre que le sentiment est encore là, l'étape suivante, c'est de comprendre ce qui bloque. L'orgueil, la peur, une blessure. Et si elle montre qu'il n'y a plus rien, l'information sert aussi. Elle t'évite de gaspiller ton énergie pour quelqu'un qui est vraiment parti. Tu veux savoir ce que la lettre montrerait dans ton cas ? Clique sur le lien juste en dessous.
+```
+
+```
+¿Después de la carta canalizada, qué hago con la información? Es la pregunta que más me hacen después de una lectura. Y es justamente la más importante. La carta te muestra lo que él siente y lo que piensa. Pero no decide por vos. Si muestra que el sentimiento sigue ahí, el paso siguiente es entender qué lo está trabando. El orgullo, el miedo, una herida. Y si muestra que ya no queda nada, la información también sirve. Te evita gastar energía en alguien que ya se fue de verdad. ¿Querés saber qué mostraría la carta en tu caso? Tocá el link de acá abajo.
+```
+
+### 8 · pregunta · 37 Yeda
+
+```
+C'est quoi, une lettre canalisée ? Dans la lettre canalisée, on canalise les pensées de l'autre personne envers toi, avec les cartes du tarot. J'ai des questions précises que je pose, et à travers elles, j'interprète les cartes. Beaucoup croient que la lettre sera écrite exactement comme il parle. Mais c'est moi qui l'écris. Ce qu'on travaille, c'est l'énergie. Et ce qu'elle t'apporte, ce sont ses pensées. Des sentiments cachés, des trahisons, des choses qu'il garde pour lui et ne dit jamais. Ça t'aide à comprendre ce qui se passe dans sa tête, sans conclusion hâtive. Tu veux recevoir la tienne ? Clique sur le lien juste en dessous.
+```
+
+```
+¿Qué es una carta canalizada? En la carta canalizada se canalizan los pensamientos de la otra persona hacia vos, con las cartas del tarot. Tengo preguntas específicas que hago, y a través de ellas interpreto las cartas. Muchas creen que la carta va a salir escrita exactamente como él habla. Pero la escribo yo. Lo que se trabaja es la energía. Y lo que te trae son sus pensamientos. Sentimientos ocultos, traiciones, cosas que guarda y nunca dice. Te ayuda a entender qué pasa por su cabeza, sin sacar conclusiones apuradas. ¿Querés recibir la tuya? Tocá el link de acá abajo.
+```
+
+### 9 · titulo · 23/45 Yeda
+
+```
+Lettre canalisée : mythe ou vérité ? On va droit au but. La lettre écrit exactement les mots qu'il utiliserait ? Mythe. C'est moi qui l'écris. Elle capte l'énergie et le sentiment, pas un dialogue mot pour mot. On peut savoir s'il y a une trahison grâce à la lettre ? Vérité. Ça apparaît très clairement quand quelque chose est caché. N'importe qui peut faire une lettre canalisée juste en regardant les cartes ? Mythe. Sans les bonnes questions avant, la lecture devient une simple supposition. Tu veux la vérité sur ta situation ? Clique sur le lien juste en dessous.
+```
+
+```
+Carta canalizada: ¿mito o verdad? Vamos directo al punto. ¿La carta escribe exactamente las palabras que él usaría? Mito. La escribo yo. Capta la energía y el sentimiento, no un diálogo palabra por palabra. ¿Se puede saber si hay una traición con la carta? Verdad. Aparece muy claro cuando hay algo escondido. ¿Cualquiera puede hacer una carta canalizada solo mirando las cartas? Mito. Sin las preguntas correctas antes, la lectura se vuelve pura suposición. ¿Querés la verdad sobre tu situación? Tocá el link de acá abajo.
+```
+
+### 10 · titulo · 15 Yeda
+
+```
+Comment se passe une lettre canalisée, de l'intérieur ? Je vais te montrer comment ça marche vraiment, parce que beaucoup l'expliquent mal. Première étape : je pose des questions précises sur ta situation. Rien de générique. Deuxième étape : je tire les cartes avec ces questions en tête, et j'interprète chaque réponse. Troisième étape : je transforme tout ça en texte, écrit par moi, avec son sentiment et son énergie. Pas une copie de ses mots. Ta lettre ne sert à personne d'autre. Elle est construite sur l'énergie de ton histoire. Tu veux recevoir la tienne ? Clique sur le lien juste en dessous.
+```
+
+```
+¿Cómo es una carta canalizada por dentro? Te voy a mostrar cómo funciona de verdad, porque muchas la explican mal. Primer paso: hago preguntas específicas sobre tu situación. Nada genérico. Segundo paso: tiro las cartas con esas preguntas en mente e interpreto cada respuesta. Tercer paso: transformo todo eso en texto, escrito por mí, con su sentimiento y su energía. No una copia de sus palabras. Tu carta no le sirve a nadie más. Está armada sobre la energía de tu historia. ¿Querés recibir la tuya? Tocá el link de acá abajo.
+```

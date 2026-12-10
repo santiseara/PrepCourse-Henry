@@ -1,3 +1,9 @@
+## 2026-12-10 (II) — Espalda Libre: VSLs de pospago y árbol en Impul
+
+- 4 VSL de voz en off, menos de 1 minuto cada uno (57/49/50/42 s), con los b-rolls de Santiago. Guiones en `OUTPUTS/2026-12-10-guiones-vsl-pospagos-espalda-libre.md`.
+- 4 PDFs de entregable y generador de páginas (`OUTPUTS/scripts-vsl/pp_el_pdfs.py`, `pp_el_paginas.py`).
+- Impul: 4 upsells, funnel Disparar siempre con descuentos, conexiones y HTML de los DS. Queda pausado esperando los embeds de Panda.
+
 ## 2026-12-10 — Espalda Libre: escalera de pospagos aprobada
 
 - 4 OTOs pensados sobre las placas rojas del quiz que el front no cierra: Kinesióloga de Bolsillo 24/7 ($34.990) · Articulaciones Libres ($24.990) · Cocina Desinflamante ($16.990) · Espalda sin Tensión ($9.990). `OUTPUTS/2026-12-10-propuesta-upsells-espalda-libre.md`.

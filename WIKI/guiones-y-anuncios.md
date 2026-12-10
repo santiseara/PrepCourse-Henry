@@ -1316,6 +1316,8 @@ que más duplicados tengan, analizarle los guiones, etc. Y así armar nuestros v
 
 ### 🧭 2026-12-04 · Cómo se hace un video de avatar **por la web de HeyGen** (y no por la API)
 
+> ⚠️ **Actualización 10/12/2026:** la web ya **no muestra Avatar IV**. En el desplegable solo quedan Avatar 6 (Estándar o Pro) y Avatar III, que es solo lipsync. Lo más barato con movimiento es **Avatar 6 · Estándar · 720p**, y viene en Pro en cada video, así que hay que cambiarlo siempre. Estos videos no salen por la API: se bajan con el truco del portapapeles, ver [[volley-ready]].
+
 Santiago: *"Acordate de usar el avatar 4. PONELO COMO REGLA, YA ME CANSÉ DE DECIRLO"* y, enseguida,
 *"Abrilo en el navegador"* / *"No uses la api"*. Desde acá, **los renders de avatar se arman a mano en
 `app.heygen.com`**, en su Chrome. El conector MCP queda para mirar estado y saldo ([[como-trabajar-con-santiago]]).

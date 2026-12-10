@@ -127,6 +127,7 @@
 - ✅ [[organizacion-y-registro]] — Registro diario por oferta (en OUTPUTS/), tres cuentas con tres trabajos, recorrido de herramientas.
 
 ## Oferta y producto
+- 🆕 [[volley-ready]] — Oferta en inglés de 465 ejercicios de vóley en video (US$19,90), clon de Base Volley. Tanda 1 de 10 videos el 10/12, con el editor `vr_armar.py`.
 - [[pulpito-claro]] — Púlpito Claro (AR): clon de Biblioteca del Predicador (app IA para pastores, 915 ads / 62 creativos); fórmula del guion largo, su edición y nuestra tanda de 10 con Avatar IV
 - 🆕 [[jardin-sano]] — ⭐ **Oferta propia, con su primer anuncio hecho (2/12)**: la app de diagnóstico y curas caseras. Se llama **Jardín Sano** y ya está hecha, así que la duda de cómo se entrega quedó cerrada. El anuncio v1 «El regalo de mamá» está renderizado y verificado (50,9 s, US$ 5,03). ⚠️ **Falta el precio y si la primera tanda son 3 o 6 creativos.**
 - ✅ [[segmentos-de-mercado]] — Salud, dinero y relaciones (urgencia de compra), patrón de segmento y matriz nicho × mercado.
@@ -207,6 +208,7 @@
 - 🆕 [[vidas-pasadas-vsl]] — **el VSL de esa oferta, MONTADO.** `VSL-VIDAS-PASADAS.mp4`, **14:28**, 720x1280: guion argentino de 2.963 palabras, voz Orus, avatar **Elías Varela** en **Avatar IV**, 115 imágenes de b-roll, 44 placas y 169 cortes. Faltan los subtítulos, el embed en el quiz y alinear la oferta. Todo en `~/Desktop/Vidas Pasadas/vsl/` — palabra clave: **VIDAS PASADAS**.
 
 ## Outputs
+- [Volley Ready — análisis de Base Volley, 10 guiones y descripciones](../OUTPUTS/2026-12-10-volley-ready-analisis-y-guiones.md) — clon en inglés del vóley italiano (140 ads), tanda 1 de 10 videos (4 con avatar en pantalla dividida + 6 con voz en off) · ver [[volley-ready]]
 - [Guiones VSL pospago Espalda Libre](../OUTPUTS/2026-12-10-guiones-vsl-pospagos-espalda-libre.md) — 4 VSL de voz en off de menos de 1 min (Kinesióloga, Articulaciones, Cocina, Sin Tensión) · ver [[espalda-libre]]
 - [Caza 10/12 — landings Brasil (molde Emergency) + quiz LATAM](../OUTPUTS/2026-12-10-caza-landings-brasil-y-quiz-latam.md) — 5 de Brasil: la fábrica de "material de consulta por oficio" (Piscina ~340, Aire Split, Componentes, Leyes), Atlas de Auriculoterapia (60, de 3 a 60 en un mes), Fichas de Jung (~120), plantillas Canva para fonos (57), Rei do Laboratório (45). Quiz LATAM: no llegó a 5 nuevas (Meta frenó el conteo); en lista Mi Hijo Come de Todo, Secreto de la Sábila canino, Perfil Alimentario canino · links en `2026-12-10-links-caza-brasil-quiz-latam.txt` · ver [[caza-de-ofertas]]
 - [Renovaciones Vidas Pasadas AR — 10/12](../OUTPUTS/2026-12-10-renovaciones-vidas-pasadas.md) — el podcast "3 - Todos nacemos" mete las 19 compras (CPA $4,39, frec. 1,16); 5 hooks nuevos con la misma señora y su voz (wan2.7), cuerpo textual · ver [[vidas-pasadas]] · [[renovacion-de-creativos]]

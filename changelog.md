@@ -1,3 +1,9 @@
+## 2026-12-10 (V) — Volley Ready: análisis, 10 guiones y tanda 1 de 10 videos
+
+- Análisis de Base Volley (140 ads) y 10 guiones EN + ES con descripciones en `OUTPUTS/2026-12-10-volley-ready-analisis-y-guiones.md`.
+- 10 ads en `~/Desktop/Volley Ready/anuncios/` (4 avatar Avatar 6 Estándar, 6 voz en off). Editor nuevo `OUTPUTS/scripts-vsl/vr_armar.py`.
+- WIKI: página nueva [[volley-ready]]. En [[guiones-y-anuncios]], aviso de que HeyGen web ya no tiene Avatar IV y truco de descarga.
+
 ## 2026-12-10 (IV) — Caza en países random
 
 - Barrido en FR, HU, PL, RO, CZ, DE, IT, NL, GR, ZA y otros. Cinco ofertas: Petits Artistes, Escuela de Embutidos (HU+FR), MniamMniam, Bystra Klasa y Sikeres szülők. Informe en `OUTPUTS/2026-12-10-caza-paises-random.md`, links en `OUTPUTS/2026-12-10-links-caza-paises-random.txt`, 13 dominios sumados a `.ofertas-quemadas.txt`.

@@ -60,6 +60,7 @@ Santiago: *"Creá vos la tienda en ImpulTienda y hacé todo, meté el quiz, cre�
 - **Números (captura del 10/12):** el AD03 *Todos nacemos* (formato **podcast**: señora de pelo blanco + entrevistador, b-roll de animales; ángulo **animal de poder**, hecho por Damián) mete **las 19 compras** de la tanda: CPA US$4,39, US$83,47 de gasto, ROAS ~2,38, **frecuencia 1,16**. Los otros 9 no llegaron a US$1. Por la regla del 26/11 no está saturado: le falta presupuesto.
 - **AD11-15, solo cambia el hook verbal** (cuerpo y CTA textuales desde 8,3 s): 11 pregunta (*¿Vos sabés cuál es tu animal de poder?*), 12 corrección (*No es mala suerte*), 13 storytime (*Yo tenía 62 años…*), 14 dato escondido (*Tu fecha de nacimiento esconde…*), 15 hook delante del hook (*Si este video te apareció hoy, no es casualidad*).
 - **Cómo se hicieron:** la misma señora con `wan2.7-r2v` (ApiMart) desde un cuadro limpio del ganador y una muestra de su voz. Montaje con ffmpeg y subtítulos al estilo del ganador. Costo: US$3,26. En `~/Desktop/Vidas Pasadas/anuncios/` y en el Drive, carpeta *Test de vida pasada*.
+- **Corrección de Santiago (10/12):** *"aumentale la velocidad y cortá silencios"* → los 5 a 1,20 y sin pausas (37-42 s). Se reemplazaron en el Drive. Las versiones sin apretar quedan en el taller, en `dia-1/sin-apretar/`.
 - Guiones: `OUTPUTS/2026-12-10-renovaciones-vidas-pasadas.md`. Taller: `~/Desktop/Vidas Pasadas/renovaciones/semana-2026-12-10/`.
 
 ## Relacionado

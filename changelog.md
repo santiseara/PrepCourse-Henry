@@ -8,6 +8,7 @@
 - AD11-15: hook verbal nuevo con la señora del ganador (wan2.7-r2v + su voz) y el cuerpo textual. En el Escritorio y en el Drive (*Test de vida pasada*).
 - WIKI: sección nueva en `vidas-pasadas.md` y registro del 10/12 en `renovacion-de-creativos.md`. Output: `OUTPUTS/2026-12-10-renovaciones-vidas-pasadas.md`.
 - Skill renovacion-creativos: `subir()` ahora usa el hosting de ApiMart.
+- Corrección de Santiago: AD11-15 a velocidad 1,20 y sin silencios (cortes de video y audio juntos), con el subtítulo pisado del gancho arreglado. Reemplazados en el Drive. Registro (b) en `renovacion-de-creativos.md` y nota en `guiones-y-anuncios.md`.
 
 ## 2026-12-09 (VI) — Carta Canalizada FR: landing, VSL y tienda
 

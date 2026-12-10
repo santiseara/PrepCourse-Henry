@@ -59,6 +59,13 @@ Emergency Medicine (US), renovaciones R1-R5. El pool de TikTok había pasado el 
 - Los clips que la tanda 1 no usó sirven como plano de apertura nuevo, pero que no se hayan usado no quiere decir que estén limpios: se revisan antes, igual que los demás.
 (fuente: sesión del 2026-12-09)
 
+## Registro 2026-12-10 (b) · Podcast con avatar: también a 1,20 y sin silencios
+
+Santiago, sobre los AD11-15 de Vidas Pasadas: *"aumentale la velocidad y corta silencios"*. La regla vieja de [[guiones-y-anuncios]] dejaba el UGC con avatar a 1,08 y **sin** cortar silencios, para no romper el lipsync. En el formato podcast eso no pasa si **video y audio se cortan juntos**: cada pausa de más de 0,18 s (−26 dB) se saca dejando 0,06 s de aire de cada lado, y después se acelera todo junto (`setpts` + `atempo` 1,20). La boca sigue en sincro y el corte se lee como edición de podcast. Los videos bajaron de 49-59 s a 37-42 s (`apretar_vp.py`).
+- **Bug que se coló en la primera entrega:** la última palabra de cada grupo de subtítulos quedaba 0,15 s más en pantalla y **se pisaba con el grupo siguiente** (*NACANIMAL DE PODER*). El fin de cada subtítulo se topa con el inicio del grupo siguiente. Se ve con una hoja del gancho a 4 cuadros por segundo: un cuadro cada 4 s no lo muestra.
+- Cuando Whisper no oye el final (*"Apretá ahí"*), se transcribe la cola suelta con un segundo de silencio adelante antes de creer que se cortó.
+(fuente: sesión del 2026-12-10)
+
 ## Registro 2026-12-10 · Hook nuevo con el avatar y la voz del ganador (wan por ApiMart)
 
 Vidas Pasadas, AD11-15 sobre el podcast ganador. Se hizo hablar a la **misma señora** con `wan2.7-r2v` usando un cuadro **sin subtítulo** del ganador (hay que buscar uno entre palabras) y una muestra de 7-8 s de **su** voz. El tono salió en 174 Hz contra 180-205 Hz de ella: el empalme no se nota.

@@ -119,6 +119,16 @@
 - 🐞 **HeyGen, "Moderation review triggered":** el primer render quedó en revisión y la pantalla de edición dijo "No pudimos crear tu video". **No hay que reenviarlo:** a los 5 minutos pasó solo y salió terminado. Se cobra al mandarlo.
 - Guiones: `OUTPUTS/2026-12-09-renovaciones-retrato-del-amor.md`. Plan: `~/Desktop/retrato-del-amor/renovaciones/semana-2026-12-09/plan.md`.
 
+## 🔎 Research de competencia + renovaciones 21-30 (10/12/2026)
+- **Pedido:** *"renovaciones para la oferta de retratos… pegá un buen análisis a todos los competidores y hagamos sus mejores anuncios, alineados a nuestra oferta"*. Es el paso 4 de la skill, que había quedado pendiente el 9/12.
+- **108 ads de 20 anunciantes en 4 idiomas + 11 TikToks**, bajados y transcriptos en `~/Desktop/retrato-del-amor/renovaciones/research/2026-12-10/` (`research.md` tiene el mapa completo).
+- **El directo (Maria de Lourdes / Edna Soares → retrato-amor.vercel.app) renueva todo cada semana:** sus 36 ads son del 1 al 7/12. **El de más impresiones es una mini novela de 5 min** (la madrina en el casamiento de la hermana), después un testimonio en 3D estilo Pixar, Edna "dibujando en los próximos 32 s" sobre **nuestro mismo cuerpo C01** y 13 estáticos de "¿Ya te cruzaste con esta cara?".
+- **Ballenas:** Celesse (~350 ads, UGC llorando + split foto|dibujo, one-liners de 15-25 s), Hint/Selene Arden (~1.200, vivos desde el 4/10: frase + vela + desenfoque + botón, 10-15 s), Bençãos de fé + Luna García (ES, desde el 13/10: *"¿Sabés cuánto cuesta…? Primero hago el dibujo y después decidís"*), Entre Almas (ES: tarotista en vivo en un escenario, 1 cuerpo × 7 hooks).
+- **Lo validado afuera que nunca probamos:** los ángulos *"ya lo conocés"* (verdulería / compañero / vecino del 3.° B) y *"la clienta que quiso que le devolviera la plata"* (5 anunciantes), y **cualquier formato que no sea Marta a cámara** (AD01-AD20 son todos iguales de formato).
+- **Tanda 21-30:** 21 = C01 textual con el hook del directo (*"Esta es la cara de tu marido"*); 22-26 = cuerpos nuevos con Marta (reembolso, ver antes de pagar, primera cita, el del pasado, "demasiado para él"); 27 = one-liner de 12 s; 28 = en vivo en escenario; 29 = Pixar; 30 = UGC llanto + split. Guiones: `OUTPUTS/2026-12-10-renovaciones-retrato-del-amor.md`.
+- **Lo que no se clona:** las cifras inventadas (3.400 mujeres, 89 %), el "no pagás nada" (acá se cobra antes; se reescribió como *"lo ves aparecer antes de decidir"*, que es lo que hace el quiz) y el ad de violencia doméstica (catastrófico).
+- **Truco de la Biblioteca:** ordenada por `sort_data[mode]=total_impressions`, el primero de la lista es el que más se mostró. Sirve más que la fecha cuando el anunciante renueva todo cada semana.
+
 ## Relacionado
 [[quizzes-reglas-de-armado]] · [[circulo-astral]] · [[apimart]] · [[quiz-funnel]]
 

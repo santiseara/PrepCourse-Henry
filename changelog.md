@@ -4,6 +4,12 @@
 - 10 ads en `~/Desktop/Volley Ready/anuncios/` (4 avatar Avatar 6 Estándar, 6 voz en off). Editor nuevo `OUTPUTS/scripts-vsl/vr_armar.py`.
 - WIKI: página nueva [[volley-ready]]. En [[guiones-y-anuncios]], aviso de que HeyGen web ya no tiene Avatar IV y truco de descarga.
 
+
+## 2026-12-10 — Retrato del Amor: research de competencia y renovaciones 21-30
+- Skill renovacion-creativos, paso 4 completo: 108 ads de 20 anunciantes (BR, PT, ES, EN) + 11 TikToks, transcriptos y con hojas cuadro por cuadro en `~/Desktop/retrato-del-amor/renovaciones/research/2026-12-10/`.
+- `OUTPUTS/2026-12-10-renovaciones-retrato-del-amor.md`: análisis, plan y 10 guiones (21-30), con 6 cuerpos nuevos y 4 formatos nuevos.
+- `WIKI/retrato-del-amor.md` (sección de research), `WIKI/index.md` y `estado.md` de la oferta, con los competidores a seguir.
+
 ## 2026-12-10 (IV) — Caza en países random
 
 - Barrido en FR, HU, PL, RO, CZ, DE, IT, NL, GR, ZA y otros. Cinco ofertas: Petits Artistes, Escuela de Embutidos (HU+FR), MniamMniam, Bystra Klasa y Sikeres szülők. Informe en `OUTPUTS/2026-12-10-caza-paises-random.md`, links en `OUTPUTS/2026-12-10-links-caza-paises-random.txt`, 13 dominios sumados a `.ofertas-quemadas.txt`.

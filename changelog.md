@@ -4,6 +4,11 @@
 - 40 búsquedas en BR + ~20 de quiz en MX/CO/AR/CL/PE. Informe `OUTPUTS/2026-12-10-caza-landings-brasil-y-quiz-latam.md` y links `.txt`; 14 dominios sumados a `.ofertas-quemadas.txt`.
 - Hallazgo: fábrica brasileña de "material de consulta por oficio" (mismo molde que Guardia Sin Dudas). Quiz LATAM quedó corto: Meta frenó el conteo por página.
 
+## 2026-12-10 — Vidas Pasadas: 5 renovaciones del "3 - Todos nacemos"
+- AD11-15: hook verbal nuevo con la señora del ganador (wan2.7-r2v + su voz) y el cuerpo textual. En el Escritorio y en el Drive (*Test de vida pasada*).
+- WIKI: sección nueva en `vidas-pasadas.md` y registro del 10/12 en `renovacion-de-creativos.md`. Output: `OUTPUTS/2026-12-10-renovaciones-vidas-pasadas.md`.
+- Skill renovacion-creativos: `subir()` ahora usa el hosting de ApiMart.
+
 ## 2026-12-09 (VI) — Carta Canalizada FR: landing, VSL y tienda
 
 - **Landing** clonada de `cartacanalizada.yedaserena.com` en francés: 15,90 €, tarotista **Céleste Moreau** sin foto (sello SVG), entrega instantánea y el formulario de 4 pasos sin mail antes del `/checkout`. Está en `~/Desktop/carta-canalizada/landing/index.html` (155 KB).

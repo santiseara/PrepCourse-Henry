@@ -208,6 +208,7 @@
 
 ## Outputs
 - [Caza 10/12 — landings Brasil (molde Emergency) + quiz LATAM](../OUTPUTS/2026-12-10-caza-landings-brasil-y-quiz-latam.md) — 5 de Brasil: la fábrica de "material de consulta por oficio" (Piscina ~340, Aire Split, Componentes, Leyes), Atlas de Auriculoterapia (60, de 3 a 60 en un mes), Fichas de Jung (~120), plantillas Canva para fonos (57), Rei do Laboratório (45). Quiz LATAM: no llegó a 5 nuevas (Meta frenó el conteo); en lista Mi Hijo Come de Todo, Secreto de la Sábila canino, Perfil Alimentario canino · links en `2026-12-10-links-caza-brasil-quiz-latam.txt` · ver [[caza-de-ofertas]]
+- [Renovaciones Vidas Pasadas AR — 10/12](../OUTPUTS/2026-12-10-renovaciones-vidas-pasadas.md) — el podcast "3 - Todos nacemos" mete las 19 compras (CPA $4,39, frec. 1,16); 5 hooks nuevos con la misma señora y su voz (wan2.7), cuerpo textual · ver [[vidas-pasadas]] · [[renovacion-de-creativos]]
 - [Renovaciones Emergency Medicine US — 9/12](../OUTPUTS/2026-12-09-renovaciones-emergency-medicine.md) — AD01 "4AM" es el único winner (64 % del gasto, CPA $25,33, frec. 1,15); regla 50/50 con ROAS front ~1,13; 3 variaciones de hook sobre C01 + 2 cuerpos nuevos del caso con trampa (cetoacidosis, ACV) · ver [[renovacion-de-creativos]]
 - [Guiones de Púlpito Claro](../OUTPUTS/2026-12-08-guiones-pulpito-claro.md) — 10 guiones con los hooks del ganador y el cuerpo reescrito · ver [[pulpito-claro]]
 - [Análisis de ads de Woof Method → Método Guau](../OUTPUTS/2026-12-07-analisis-ads-woof-method.md) — 07/12

@@ -59,6 +59,16 @@ Emergency Medicine (US), renovaciones R1-R5. El pool de TikTok había pasado el 
 - Los clips que la tanda 1 no usó sirven como plano de apertura nuevo, pero que no se hayan usado no quiere decir que estén limpios: se revisan antes, igual que los demás.
 (fuente: sesión del 2026-12-09)
 
+## Registro 2026-12-10 · Hook nuevo con el avatar y la voz del ganador (wan por ApiMart)
+
+Vidas Pasadas, AD11-15 sobre el podcast ganador. Se hizo hablar a la **misma señora** con `wan2.7-r2v` usando un cuadro **sin subtítulo** del ganador (hay que buscar uno entre palabras) y una muestra de 7-8 s de **su** voz. El tono salió en 174 Hz contra 180-205 Hz de ella: el empalme no se nota.
+- **wan mastica las listas rápidas y a veces la primera frase.** *"Lobo, águila, búho, oso"* salió *"loboena, búhala"*, y en otra toma *"¿Vos sabés cuál es…?"* salió *"Wallsabog"*. Cada toma se transcribe antes de montar (con un segundo de silencio adelante, para descartar un error de Whisper), y las listas se dejan para el cuerpo.
+- **Una toma con una parte mala se rescata** pegando sus tramos limpios con un *punch-in* (zoom de 1,14) en el corte, que en un podcast se lee como edición. Así se ahorra otra generación.
+- **ApiMart no baja de catbox** (`media_download_failed`): `apimart.py subir()` de la skill ahora sube primero al hosting de ApiMart (`/v1/uploads/<tipo>`), igual que mini-novela.
+- **Esta Mac no tiene un ffprobe real** (`~/.local/bin/ffprobe` es un shim que solo da la duración), así que `montar.py` de la skill falla. Se montó con ffmpeg directo (`montar_vp.py`).
+- **wan tarda:** la primera toma estuvo unos 34 minutos en cola y el lote de 5 en paralelo, unos 4 minutos.
+(fuente: sesión del 2026-12-10)
+
 ## Las cuatro formas de renovar
 
 ### 1. Nuevos hooks del mismo ángulo

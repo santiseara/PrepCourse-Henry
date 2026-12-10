@@ -192,6 +192,7 @@ Relacionado: [[aumento-de-aov]] · [[guiones-de-video-ads]] · [[ugc-y-video-gen
 ## Registro de correcciones
 | Fecha | Oferta | Corrección | Regla |
 |---|---|---|---|
+| 2026-12-10 | Espalda Libre | Rebotó el OTO "Fiestas y Vacaciones sin Dolor": "no sirve de nada, si el producto principal ya resuelve ese dolor" | Un OTO nunca es el mismo dolor del front en otro escenario (viaje, fiestas, trabajo). Tiene que ser un dolor distinto que el front no toca: otra parte del cuerpo, la comida, el estrés, el sueño. En ofertas de salud, el slot "de temporada" del molde de piedras no se traduce como fecha: se reemplaza por un dolor nuevo |
 | 2026-10-15 | Mounjaro Humilde | "Ponele 1.2 o 1.3 a la velocidad del video, así se ve mejor" | Exportar los OTO a 1.2–1.3x |
 | 2026-10-15 | Mounjaro Humilde | "Que vayan siendo un poco más cortos" y "poné solo 2 cosas como entregable" | Duración decreciente; 2 entregables |
 | 2026-10-15 | Mounjaro Humilde | "No tenemos que felicitar siempre; que tengan correlación entre sí y no repitan cosas como si fuera una IA"; 4–5 min | Reglas de Santiago para los VSL de OTO |

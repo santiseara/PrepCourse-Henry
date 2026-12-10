@@ -19,6 +19,16 @@
   - Diseño de ebooks: principal *Plan de Terapia Postural: 12 semanas para vivir sin dolor de espalda* **$18.990 tachado $48.990**; bonos *Rutina SOS de 5 minutos* y *Guía de postura para el día a día* (valor $12.990 c/u = los $25.980 del quiz). Upsells: ninguno. Generados con IA en estilo clásico **Revista**.
   - Pagos y pixel: sin tocar, a propósito.
 
+## 💸 Pospagos (10/12/2026): escalera aprobada
+Propuesta completa: `OUTPUTS/2026-12-10-propuesta-upsells-espalda-libre.md`. Cada OTO ataca una placa roja del quiz que el plan de 12 semanas no cierra:
+| # | Nombre | Precio (tachado) | Dolor |
+|---|---|---|---|
+| OTO1 | Tu Kinesióloga de Bolsillo 24/7 (asistente IA) | $34.990 ($89.990) | el día que duele más no sabe qué hacer y abandona |
+| OTO2 | Protocolo Articulaciones Libres: cadera, rodillas y hombros | $24.990 ($59.990) | "se extiende" a otras articulaciones |
+| OTO3 | Cocina Desinflamante para la Columna | $16.990 ($39.990) | "te desgasta": inflamación, kilos que cargan la lumbar |
+| OTO4 | Espalda sin Tensión: estrés y sueño | $9.990 ($24.990) | nervios que se cargan en la espalda y el dolor que no la deja dormir |
+DS con ruleta 50 / 53 / 47 / 55 %. Dos entregables por OTO. ❌ Rebotado: *Fiestas y Vacaciones sin Dolor* ("no sirve de nada, si el producto principal ya resuelve ese dolor").
+
 ## Preguntas abiertas
 - Pagos y pixel de la tienda (los configura Santiago).
 - ¿Va con VSL o sin VSL?

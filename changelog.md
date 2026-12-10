@@ -1,3 +1,8 @@
+## 2026-12-10 — Espalda Libre: escalera de pospagos aprobada
+
+- 4 OTOs pensados sobre las placas rojas del quiz que el front no cierra: Kinesióloga de Bolsillo 24/7 ($34.990) · Articulaciones Libres ($24.990) · Cocina Desinflamante ($16.990) · Espalda sin Tensión ($9.990). `OUTPUTS/2026-12-10-propuesta-upsells-espalda-libre.md`.
+- Corrección de Santiago: el OTO "Fiestas y Vacaciones sin Dolor" no sirve porque el front ya resuelve ese dolor. Quedó como regla en `WIKI/embudo-vsl-post-pago.md` y en `WIKI/espalda-libre.md`.
+
 ## 2026-12-10 — Caza: landings Brasil (molde Emergency Medicine) + quiz LATAM
 
 - Piso de la caza bajado a **30+ ads** (corrección de Santiago) en `WIKI/caza-de-ofertas.md` y memoria.

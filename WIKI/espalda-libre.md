@@ -33,11 +33,10 @@ DS con ruleta 50 / 53 / 47 / 55 %. Dos entregables por OTO. ❌ Rebotado: *Fiest
 - **4 VSL de voz en off** (Despina, 1,20, sin cara, solo los b-rolls de Santiago): 57 / 49 / 50 / 42 s. En `~/Desktop/Espalda Libre/pospagos/`. Guiones: `OUTPUTS/2026-12-10-guiones-vsl-pospagos-espalda-libre.md`. Taller y scripts en `.taller/pospagos/` (`montar.py`, `render.sh`, `plan_v1..4.json`).
 - Pool de b-roll: se sacaron los clips con subtítulos o etiquetas en inglés, logos y glitches; los de la competencia van con zoom 1,32 para tapar su banda de subtítulos borrosa.
 - **Entregables PDF** (`OUTPUTS/scripts-vsl/pp_el_pdfs.py`) en `~/Desktop/Espalda Libre/producto/pospagos/`.
-- **Impul**: 4 upsells "solo post-compra"; funnel *Disparar siempre* (id `c6ace92a…`) con UP a precio lleno y DS con $ Off fijo (17.500 / 13.500 / 8.000 / 5.500 → $17.490 / $11.490 / $8.990 / $4.490); DS1→UP2, DS2→UP3, DS3→UP4 en las dos ramas; HTML de los 4 DS pegado (`OUTPUTS/scripts-vsl/pp_el_paginas.py`). **Pausado** hasta tener los embeds de Panda de los UP.
+- **Impul**: 4 upsells "solo post-compra"; funnel *Disparar siempre* (id `c6ace92a…`) con UP a precio lleno y DS con $ Off fijo (17.500 / 13.500 / 8.000 / 5.500 → $17.490 / $11.490 / $8.990 / $4.490); DS1→UP2, DS2→UP3, DS3→UP4 en las dos ramas; HTML de los 4 DS pegado (`OUTPUTS/scripts-vsl/pp_el_paginas.py`). UP1-4 con los embeds de Panda (botón al terminar el video: delay 56/48/49/41 s, que es la duración de cada uno). Probado con demo el 10/12 (rechazar → DS con ruleta, aceptar → siguiente UP, total y descargas bien) y **ACTIVO**.
 
 ## Preguntas abiertas
 - Pagos y pixel de la tienda (los configura Santiago).
-- Embeds de Panda de los 4 VSL de pospago (los sube Santiago) → generar UP1-4, probar con demo y activar.
 
 ## Relacionado
 [[quizzes-reglas-de-armado]] · [[quiz-funnel]] · [[limpia-dolor]]

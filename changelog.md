@@ -1,3 +1,7 @@
+## 2026-12-10 (III) — Espalda Libre: pospagos activos
+
+- Embeds de Panda en UP1-4 (delay = duración de cada video). Demo recorrida entera por las dos ramas; funnel *Disparar siempre* **activo**.
+
 ## 2026-12-10 (II) — Espalda Libre: VSLs de pospago y árbol en Impul
 
 - 4 VSL de voz en off, menos de 1 minuto cada uno (57/49/50/42 s), con los b-rolls de Santiago. Guiones en `OUTPUTS/2026-12-10-guiones-vsl-pospagos-espalda-libre.md`.

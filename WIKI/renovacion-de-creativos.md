@@ -76,6 +76,16 @@ Vidas Pasadas, AD11-15 sobre el podcast ganador. Se hizo hablar a la **misma se�
 - **wan tarda:** la primera toma estuvo unos 34 minutos en cola y el lote de 5 en paralelo, unos 4 minutos.
 (fuente: sesión del 2026-12-10)
 
+## Registro 2026-12-10 (c) · "Más originales con los videos": cambiar el FORMATO, no el cuerpo
+
+Santiago, sobre Emergency Medicine US: *"tenemos que ser más originales con los videos y seguir respetando lo que funciona"*. Las AD11-15 del 9/12 cambiaban hook y plano de apertura, pero **se veían iguales que AD01** (b-roll, tarjetas, píldora). Para las AD16-20:
+- **Lo que funciona va textual:** el cuerpo C01 completo, la voz Orus a 1,20, las tarjetas del cuerpo, el pool y el cierre $97 → $27.
+- **La variable es el formato del video**, uno que la cuenta no haya corrido nunca, con un hook escrito *para* ese formato: chat de guardia (la duda entra como mensajes y el STOP es la respuesta), cuenta regresiva 01:30 que se congela en rojo en el «Stop.», monitor de signos vitales con trazo animado y los números cuando la voz los dice, respuesta a un comentario y pantalla dividida (lo que pide la mayoría tachado arriba, lo que lo salva abajo).
+- Todo sale del editor y no gasta créditos: `em_gfx2.py` + `em_edit_renov2.py`. Una capa de formato por video, armada como secuencia de PNG con tiempos anclados a las palabras.
+- 🐞 **Gemini 2.5 TTS puede cortar el audio a los 10 s y devolver el resto en silencio** (33 s de wav con 24 s mudos). Hay que chequear con `silencedetect d=1.5` que no haya huecos largos y reintentar con `TTS_TEMP=0.7`, que salió bien las 5 veces.
+- La apertura no se repite entre los videos de la tanda, ni siquiera en la mitad de una pantalla dividida.
+(fuente: sesión del 2026-12-10)
+
 ## Las cuatro formas de renovar
 
 ### 1. Nuevos hooks del mismo ángulo

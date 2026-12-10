@@ -1,3 +1,9 @@
+## 2026-12-10 — Caza: landings Brasil (molde Emergency Medicine) + quiz LATAM
+
+- Piso de la caza bajado a **30+ ads** (corrección de Santiago) en `WIKI/caza-de-ofertas.md` y memoria.
+- 40 búsquedas en BR + ~20 de quiz en MX/CO/AR/CL/PE. Informe `OUTPUTS/2026-12-10-caza-landings-brasil-y-quiz-latam.md` y links `.txt`; 14 dominios sumados a `.ofertas-quemadas.txt`.
+- Hallazgo: fábrica brasileña de "material de consulta por oficio" (mismo molde que Guardia Sin Dudas). Quiz LATAM quedó corto: Meta frenó el conteo por página.
+
 ## 2026-12-09 (VI) — Carta Canalizada FR: landing, VSL y tienda
 
 - **Landing** clonada de `cartacanalizada.yedaserena.com` en francés: 15,90 €, tarotista **Céleste Moreau** sin foto (sello SVG), entrega instantánea y el formulario de 4 pasos sin mail antes del `/checkout`. Está en `~/Desktop/carta-canalizada/landing/index.html` (155 KB).

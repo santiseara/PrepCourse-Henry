@@ -10,7 +10,7 @@ Es el **paso cero** de la operación, la versión automatizada de [[funnel-hacki
 
 Registro 2026-10-24 — lo pidió explícito al cargar la skill:
 
-- **50+ ads activos, mínimo 5 ofertas.** Piso vigente desde el 6/11/2026: primero subió a 70 y el mismo día Santiago lo bajó a 50 ("te voy a bajar un poco la vara") porque con 70 el mercado inglés no devolvía nada. Abajo de 50 no entra, y si no junto 5 que pasen, lo digo (ver los dos registros del 06/11/2026 al final).
+- **30+ ads activos, mínimo 5 ofertas.** Piso vigente desde el **10/12/2026**: Santiago lo bajó de 50 a 30 (*"Vamos a bajar a que tengan mínimo 30 ads"*) para que entren más ofertas nuevas de landing en Brasil y de quiz en LATAM. Historia: desde el 6/11/2026 era 50: primero subió a 70 y el mismo día Santiago lo bajó a 50 ("te voy a bajar un poco la vara") porque con 70 el mercado inglés no devolvía nada. Abajo de 50 no entra, y si no junto 5 que pasen, lo digo (ver los dos registros del 06/11/2026 al final).
 - **Low ticket.** Nada de high ticket ni escalera de valor con tickets de 1.000+ USD. Solo infoproducto: nada de productos físicos ni servicios.
 - **Que no la vea nadie.** No las comunes, no las obvias, no las básicas que ya están en todos los swipe files. Si la encuentra cualquiera, está quemada.
 - **Sin marca personal.** El activo no puede ser la persona: no es modelable y además pujan por CPAs de 100–200 USD que te revientan los CPM ([[funnel-hacking]]).
@@ -942,3 +942,6 @@ Resultado: `OUTPUTS/2026-12-08-caza-argentina-diez-ofertas.md`.
 - **Antes de entregar, buscar el dominio en `OUTPUTS/*caza*`, no sólo en `.ofertas-quemadas.txt`:** Knitting Bible y Teen Therapy Toolkit no estaban en la lista de quemadas y ya se habían mostrado.
 - **Técnica:** raspador sin ventana en serie con `country=US&media_type=video` trae ~200 ads por huella; con GB/AU corta en 30. Las huellas que rindieron: `instant digital download`, `digital download`, `ready-to-print`, `delivered by email`, `no physical`. La extensión de Chrome se cae al abrir tiendas de Impultienda: leerlas con `--dump-dom` sin ventana.
 - **Nicho nuevo grande:** película animada personalizada del hijo con IA (Starring You ~6.000, Little Premiere 740, Kedino 390). Mismo molde de "producto personalizado con IA" que Retrato del Amor.
+
+
+**Registro 2026-12-10 — piso de 30 ads.** Santiago: *"necesito que encontremos ofertas buenas y nuevas… Vamos a bajar a que tengan mínimo 30 ads"*. Regla: el filtro de volumen pasa a **30+ ads activos** (por página o por dominio). El resto de los filtros sigue igual (infoproducto low ticket, sin marca personal, creativos en video variados, mínimo 5, una por molde, cruzar contra lo hecho).

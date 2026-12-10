@@ -1,3 +1,7 @@
+## 2026-12-10 (IV) — Caza en países random
+
+- Barrido en FR, HU, PL, RO, CZ, DE, IT, NL, GR, ZA y otros. Cinco ofertas: Petits Artistes, Escuela de Embutidos (HU+FR), MniamMniam, Bystra Klasa y Sikeres szülők. Informe en `OUTPUTS/2026-12-10-caza-paises-random.md`, links en `OUTPUTS/2026-12-10-links-caza-paises-random.txt`, 13 dominios sumados a `.ofertas-quemadas.txt`.
+
 ## 2026-12-10 (III) — Espalda Libre: pospagos activos
 
 - Embeds de Panda en UP1-4 (delay = duración de cada video). Demo recorrida entera por las dos ramas; funnel *Disparar siempre* **activo**.

@@ -2,6 +2,16 @@
 
 - Barrido en FR, HU, PL, RO, CZ, DE, IT, NL, GR, ZA y otros. Cinco ofertas: Petits Artistes, Escuela de Embutidos (HU+FR), MniamMniam, Bystra Klasa y Sikeres szülők. Informe en `OUTPUTS/2026-12-10-caza-paises-random.md`, links en `OUTPUTS/2026-12-10-links-caza-paises-random.txt`, 13 dominios sumados a `.ofertas-quemadas.txt`.
 
+## 2026-12-10 — Espalda Libre: 5 renovaciones del AD3 armadas y subidas al Drive
+- R1-R5 renderizados (hook nuevo + cuerpo del AD3) y subidos a la carpeta `Espalda Libre` del Drive.
+- WIKI/espalda-libre.md: sección de renovaciones. Script `OUTPUTS/scripts-vsl/el_armar_renov.py`.
+
+## 2026-12-10 (IV) — Emergency Medicine US: 5 renovaciones con formatos nuevos (AD16-20)
+
+- El cuerpo C01 (AD01) textual en 5 formatos nuevos: chat, cuenta regresiva, monitor, comentario y pantalla dividida. Guiones EN + ES en `OUTPUTS/2026-12-10-renovaciones-emergency-medicine-formatos.md`.
+- Editor nuevo `OUTPUTS/scripts-vsl/em_gfx2.py`, `em_edit_renov2.py` y `em_voz_renov2.py`. El pool de TikTok pasó de la carpeta temporal a `anuncios/work/pool_tt`.
+- Registro en `WIKI/renovacion-de-creativos.md` (cambiar el formato y no el cuerpo; el bug de los silencios en Gemini TTS).
+
 ## 2026-12-10 (III) — Espalda Libre: pospagos activos
 
 - Embeds de Panda en UP1-4 (delay = duración de cada video). Demo recorrida entera por las dos ramas; funnel *Disparar siempre* **activo**.

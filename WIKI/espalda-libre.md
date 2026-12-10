@@ -35,6 +35,11 @@ DS con ruleta 50 / 53 / 47 / 55 %. Dos entregables por OTO. ❌ Rebotado: *Fiest
 - **Entregables PDF** (`OUTPUTS/scripts-vsl/pp_el_pdfs.py`) en `~/Desktop/Espalda Libre/producto/pospagos/`.
 - **Impul**: 4 upsells "solo post-compra"; funnel *Disparar siempre* (id `c6ace92a…`) con UP a precio lleno y DS con $ Off fijo (17.500 / 13.500 / 8.000 / 5.500 → $17.490 / $11.490 / $8.990 / $4.490); DS1→UP2, DS2→UP3, DS3→UP4 en las dos ramas; HTML de los 4 DS pegado (`OUTPUTS/scripts-vsl/pp_el_paginas.py`). UP1-4 con los embeds de Panda (botón al terminar el video: delay 56/48/49/41 s, que es la duración de cada uno). Probado con demo el 10/12 (rechazar → DS con ruleta, aceptar → siguiente UP, total y descargas bien) y **ACTIVO**.
 
+### Renovaciones del AD3 (10/12/2026)
+- 5 renovaciones, variable única = hook verbal (guiones en `OUTPUTS/2026-12-10-renovaciones-espalda-libre.md`). Hook con voz Orus (gemini-3.8, 1,20, sin silencios, normalizado a -14 LUFS como el cuerpo) sobre b-roll del pool de pospagos, + cuerpo del AD3 (EL-v03) cortado a 8,12 s, justo cuando entra "Cuando tuve dolor".
+- Subtítulos del hook al estilo del ganador (Montserrat ExtraBold, palabra clave en amarillo); **el texto sale del guion y Whisper solo da los tiempos** (Whisper escribió "tenías" por "tenía" y se comió las tildes del voseo).
+- Script: `OUTPUTS/scripts-vsl/el_armar_renov.py`. MP4 en `~/Desktop/Espalda Libre/renovaciones/semana-2026-12-10/`, subidos al Drive (carpeta `Espalda Libre`, sueltos como los de Dami) a ~5,3 MB.
+
 ## Preguntas abiertas
 - Pagos y pixel de la tienda (los configura Santiago).
 

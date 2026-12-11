@@ -1,3 +1,9 @@
+## 2026-12-11 — Vies Antérieures: Vidas Pasadas en francés
+
+- Quiz FR (`OUTPUTS/scripts-quiz/vidas-pasadas/fr/build_fr.py`) a 14,90 €, con testimonios franceses. Tienda `ta-vie-anterieure.impultienda.ar` creada a mano, con el quiz y los ebooks (principal, Cadeau 2 y Cadeau 3).
+- VSL FR de 10:55: voz Orus 3.8 (API + AI Studio web), montaje AR trasladado por oraciones, 44 placas en francés y avatar en la cuenta de ebooks solo en sus ventanas (129 créditos). Está en `~/Desktop/Vidas Pasadas/frances/vsl/` para Panda.
+- WIKI: página nueva [[vies-anterieures-fr]], con el molde para clonar un VSL a otro idioma y las lecciones de TTS, HeyGen y ffmpeg.
+
 ## 2026-12-10 (VII) — Retrato del Amor: renovaciones 21-23 terminadas
 
 - 21, 22 y 23 renderizados en la cuenta de ebooks de HeyGen (web, Avatar 6 Estándar 720p, 64 créditos), montados y verificados. Las 5 de la tanda están listas en `anuncios/`.

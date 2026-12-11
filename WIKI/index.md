@@ -206,6 +206,7 @@
 - ✅ [[prep-course-henry]] — Origen del repo: práctica del Prep Course de Henry.
 - [[vidas-pasadas]] — clon argentino del quiz de vida pasada de Astranumerica: 9 pasos, tercer número con candado, AR$ 16.999, cierra con VSL.
 - 🆕 [[vidas-pasadas-vsl]] — **el VSL de esa oferta, MONTADO.** `VSL-VIDAS-PASADAS.mp4`, **14:28**, 720x1280: guion argentino de 2.963 palabras, voz Orus, avatar **Elías Varela** en **Avatar IV**, 115 imágenes de b-roll, 44 placas y 169 cortes. Faltan los subtítulos, el embed en el quiz y alinear la oferta. Todo en `~/Desktop/Vidas Pasadas/vsl/` — palabra clave: **VIDAS PASADAS**.
+- 🆕 [[vies-anterieures-fr]] — **Vidas Pasadas en francés (Francia), 1:1.** Quiz, VSL de 10:55 (montaje del argentino trasladado por oraciones, avatar solo en sus ventanas), ebooks y tienda `ta-vie-anterieure`. 14,90 €. Palabra clave: **VIES ANTERIEURES**.
 
 ## Outputs
 - [Volley Ready — análisis de Base Volley, 10 guiones y descripciones](../OUTPUTS/2026-12-10-volley-ready-analisis-y-guiones.md) — clon en inglés del vóley italiano (140 ads), tanda 1 de 10 videos (4 con avatar en pantalla dividida + 6 con voz en off) · ver [[volley-ready]]

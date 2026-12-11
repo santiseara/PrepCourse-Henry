@@ -1,0 +1,64 @@
+# Vies Antérieures (Vidas Pasadas en francés)
+
+> Esta es la oferta argentina de [[vidas-pasadas]] **copiada 1:1 al francés para Francia**: el quiz, el VSL, los ebooks y la tienda. La consigna de Santiago (11/12/2026) fue «todo igual, no le cambies absolutamente nada». Palabra clave para retomarla: **VIES ANTERIEURES**.
+
+## Ideas clave
+- **Todo igual al argentino.** Los únicos cambios son la moneda (€), las estaciones (hemisferio norte) y los nombres de los testimonios: Teresa pasa a ser Thérèse (de Limoges), Mirta pasa a ser Monique (de Nantes) y don Salim pasa a ser maître Salim. Elías Varela queda como está.
+- **Precios:**
+  - Rituel de Solde Karmique + Carte des Vies Antérieures a **14,90 €**, con un tachado de 338 €.
+  - El stack es 247 + 27 + 37 + 27. El descuento se muestra como −96 % y las cuotas como «ou 3 × 4,97 € sans frais».
+- **Tienda:** `ta-vie-anterieure.impultienda.ar`. La creé a mano, sin Clonar ni Markets ([[tienda-a-mano-sin-clonar]]). Ahí están el quiz y los ebooks; los pagos, el pixel y la moneda los configura Santiago.
+- **VSL:** `~/Desktop/Vidas Pasadas/frances/vsl/VSL-VIES-ANTERIEURES.mp4`, de 10:55 y 720x1280. Santiago lo sube a Panda y pasa el embed ([[vsl-a-panda-lo-sube-el]]).
+- **La oferta aparece a los 435 s (7:15).** Es la misma frase que en el 7:30 argentino: «laisse-moi te dire ce qui y sera écrit».
+
+## Cómo se hizo el VSL (molde para clonar un VSL a otro idioma)
+1. **Guion.** Se traduce con **el mismo número de párrafos y de oraciones por párrafo** que el original: eso permite el paso 4.
+2. **Voz.** Voz Orus con `gemini-3.8-flash-tts`, sin estilo, en tramos de ≤260 palabras. Cuando se corta la cuota de la API, se sigue en AI Studio web con tramos de ≤90 palabras, el mismo modelo y la misma voz.
+   - El master se arma como el argentino: 0,35 s entre tramos → ×1,20 → se recortan los silencios de más de 0,30 s → ×1,05 → loudnorm.
+   - Resultado: 655 s, contra 658 s del argentino.
+3. **Tiempos por palabra.** whisper `small` en francés sobre el master, alineado con difflib al texto del guion (`plan/palabras.json`).
+4. **Montaje** (`plan/timeline_fr.py`).
+   - Toma el `timeline2.json` argentino (194 cortes) y lo traslada al tiempo francés con un mapa lineal por tramos.
+   - El mapa se ancla en el arranque de cada oración: 294 anclas, todas encontradas.
+   - Los planos de b-roll se estiran hasta ×1,15; si hace falta más, se ralentizan (vel ≥ 0,8).
+5. **Placas.**
+   - Se rehicieron en francés sobre fondos limpios por color: la mediana de las placas originales con el texto tapado (`fondos.py`).
+   - El texto es Montserrat ExtraBold con sombra dura (`placas_fr.py`).
+   - Cada placa se coloca en la palabra francesa que la dice.
+6. **Avatar.**
+   - **Solo se renderizan las ventanas donde Elías está a cámara**, unos 346 s en dos audios de unos 3 min. Costó 129 créditos en la cuenta de ebooks, con Avatar 6 Estándar 720p.
+   - El avatar se armó con la foto exacta `Elias Varela.png` y se llama «VA FR Elias Varela VSL».
+   - `avatar_armar.py` vuelve a poner cada ventana en su tiempo.
+7. **Render** con el mismo `render2.py` (`render_fr.py`) y subtítulos con el mismo estilo (`subs_fr.py`).
+8. **Control.**
+   - Sincronía labios/voz: el pico de correlación queda en −1/−2 cuadros. El argentino queda en −4.
+   - Subtítulos contra whisper del final: coinciden.
+   - Hoja de cuadros: revisada.
+
+Los scripts están en `~/Desktop/Vidas Pasadas/frances/.taller/vsl/plan/`.
+
+## Lecciones (11/12/2026)
+- **API de Gemini TTS, cuota gratis:** 10 pedidos por día y por modelo. Con un VSL entero se corta. La salida es **AI Studio web con el mismo modelo y la misma voz**, en tramos de ≤90 palabras; el audio se captura con un receptor local.
+- **`gemini-2.5-flash-preview-tts` se rompe en bloques largos.**
+  - En el regalo de audio pasó esto: silencios de 15 a 20 s, un bloque de 33 palabras que duró 655 s y otro de 270 palabras que quedó cortado a los 30 s.
+  - Regla: tramos de ≤80 palabras y **verificar cada uno con whisper** (`revisar.py`: ratio texto/guion, palabras y último segundo hablado) antes de unirlos.
+- **HeyGen web agrega 0,8 s al principio** del video cuando se le sube un audio. Hay que medirlo por correlación con el audio subido y compensarlo; si no, los labios quedan corridos.
+- **ffmpeg concat:** si los pedazos tienen distinto tag de color (bt709 contra unknown), el filtro se reconfigura y `setpts=N` vuelve a 0, así que el video sale de 34 s. Todos los pedazos tienen que llevar el mismo `-colorspace bt709`. Los cuadros quietos se hacen desde un PNG con `-loop 1`, no con el filtro `loop`.
+- **AI Studio web ya no deja el audio en un elemento `<audio>`** (ahora usa Web Audio). Se baja con su botón de descarga a ~/Downloads (`sig.sh` lo renombra y rechaza duplicados). Para silenciar la página se engancha `AudioNode.connect` a una ganancia 0.
+- **Descarga de HeyGen:** el botón **Descargar** de la página del video lo deja en `~/Downloads`. El truco de copiar el src con un botón inyectado fue bloqueado esta vez.
+
+## Estado (11/12/2026)
+- ✅ Quiz FR construido (`OUTPUTS/scripts-quiz/vidas-pasadas/fr/build_fr.py`) y pegado en la tienda.
+- ✅ Ebooks en la tienda: el principal, el Cadeau 2 y el Cadeau 3, con PDF y portada.
+- ✅ VSL FR renderizado y controlado, en `frances/vsl/`.
+- ✅ Cadeau 1 (audio «Le Soulagement de la Première Nuit»): son 9:10 de voz Orus con el modelo 3.8, sacados de AI Studio web en 15 tramos verificados con whisper.
+  - Archivos: `frances/producto/Cadeau 1 - ….mp3/.mp4` y su portada. La portada ya está cargada en la tienda.
+  - ⚠️ **El MP4 lo arrastra Santiago**, igual que en el argentino: el bono no acepta audio y el MP4 pesa 11 MB. Va en Diseño → Recursos, y la URL se pega en el link de descarga del Cadeau 1.
+- ⏳ Falta que Santiago pase el embed de Panda. Con eso: `python3 build_fr.py iframe.txt`, volver a pegar el quiz y probarlo en vivo.
+
+## Relacionado
+[[vidas-pasadas]] · [[vidas-pasadas-vsl]] · [[frances-nativo]] · [[quizzes-reglas-de-armado]] · [[vsl-reglas-de-armado]]
+
+## Fuentes
+- Conversación con Santiago del 11/12/2026.
+- `~/Desktop/Vidas Pasadas/frances/`.

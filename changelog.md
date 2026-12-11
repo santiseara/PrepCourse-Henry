@@ -19,6 +19,7 @@
 - Quiz FR con el VSL pegado en `ta-vie-anterieure`, verificado en vivo (VSL, oferta a los 435 s, checkout con los 3 bonos). Pendiente: idioma del reproductor de Panda, moneda EUR y MP4 del Cadeau 1.
 
 ## 2026-12-11 · Felt Book Kit (inglés)
+- 10 videos de voz en off terminados (Despina EN, b-roll de TikTok de quiet books de fieltro), en el Escritorio y en el Drive. WIKI con lo aprendido (tikwm search bloqueado, pool sin papel ni licencias).
 - Nueva oferta: clon de FeltProfit MasterKit. 10 guiones clonados de sus 10 mejores (hook variado, cuerpo igual, sin precio ni marca), EN + ES. Creado `WIKI/felt-book-kit.md` y `OUTPUTS/2026-12-11-guiones-felt-book-kit-EN.md`.
 
 ## 2026-12-11 — Vies Antérieures: Vidas Pasadas en francés

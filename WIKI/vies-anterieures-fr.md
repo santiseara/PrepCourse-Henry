@@ -54,7 +54,13 @@ Los scripts están en `~/Desktop/Vidas Pasadas/frances/.taller/vsl/plan/`.
 - ✅ Cadeau 1 (audio «Le Soulagement de la Première Nuit»): son 9:10 de voz Orus con el modelo 3.8, sacados de AI Studio web en 15 tramos verificados con whisper.
   - Archivos: `frances/producto/Cadeau 1 - ….mp3/.mp4` y su portada. La portada ya está cargada en la tienda.
   - ⚠️ **El MP4 lo arrastra Santiago**, igual que en el argentino: el bono no acepta audio y el MP4 pesa 11 MB. Va en Diseño → Recursos, y la URL se pega en el link de descarga del Cadeau 1.
-- ⏳ Falta que Santiago pase el embed de Panda. Con eso: `python3 build_fr.py iframe.txt`, volver a pegar el quiz y probarlo en vivo.
+- ✅ Embed de Panda (`354f79ae…`) puesto en el quiz y pegado en la tienda (Diseño de tienda → Contenido → Guardar cambios). Verificado en vivo el 11/12: el VSL carga en el paso final, la oferta sale a los 435 s y /checkout abre con los 3 bonos.
+  - Va **solo el `<iframe>`** con `style="border:none;"`, sin el `<div>` de padding de Panda: el quiz ya tiene su caja 9:16 (`iframe.txt` en la carpeta del script).
+  - ⚠️ El primer pegado del quiz (antes del embed) no había quedado guardado: el editor mostraba el HTML por defecto. **Después de guardar, recargar el panel y confirmar.**
+- ⏳ Lo que queda para Santiago:
+  - El reproductor de Panda dice «Pulse aquí para activar el sonido» en castellano: hay que poner ese video en francés en Panda.
+  - En el checkout la moneda está en AR$ y el texto en castellano: moneda EUR, pagos y pixel los configura él.
+  - Subir el MP4 del Cadeau 1.
 
 ## Relacionado
 [[vidas-pasadas]] · [[vidas-pasadas-vsl]] · [[frances-nativo]] · [[quizzes-reglas-de-armado]] · [[vsl-reglas-de-armado]]

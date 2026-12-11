@@ -129,6 +129,16 @@
 - **Lo que no se clona:** las cifras inventadas (3.400 mujeres, 89 %), el "no pagás nada" (acá se cobra antes; se reescribió como *"lo ves aparecer antes de decidir"*, que es lo que hace el quiz) y el ad de violencia doméstica (catastrófico).
 - **Truco de la Biblioteca:** ordenada por `sort_data[mode]=total_impressions`, el primero de la lista es el que más se mostró. Sirve más que la fecha cuando el anunciante renueva todo cada semana.
 
+### Producción de la tanda (10/12/2026, noche) · palabra clave **RETRATO 21**
+- Se producen 5 de los 10 guiones (21, 22, 23, 27 y 30). Los otros 5 quedan como banco.
+- ✅ **27** (una frase, L8 bordo, 9,5 s), hecho con `.taller/montar27.py`: está en el Drive.
+- ✅ **30** (voz en off, split MI EX / MI DIBUJO, 23 s), hecho con `.taller/montar30.py`. Pesa 16 MB, así que lo sube Santiago a mano.
+- ⏸ **21, 22 y 23**: las voces están hechas y subidas a HeyGen, pero el render falló porque HeyGen se quedó sin créditos (se renuevan el 30/12). ApiMart también está sin saldo. Los pasos para retomar están en `renovaciones/estado.md`.
+- **Lecciones de AI Studio (voz Leda, por la web):**
+  - Un texto de más de ~100 palabras corta el stream ("audio stream could not be completed"). Hay que generar en tramos de ≤ 90 palabras, cortando por párrafo, y unirlos con 0,35 s de aire antes del atempo.
+  - Whisper sobre los tramos ya unidos alucina repeticiones del primer tramo. El control se hace tramo por tramo.
+  - "enero" salió una vez como "en hilo": se volvió a generar y quedó bien.
+
 ## Relacionado
 [[quizzes-reglas-de-armado]] · [[circulo-astral]] · [[apimart]] · [[quiz-funnel]]
 

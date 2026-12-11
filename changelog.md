@@ -1,3 +1,10 @@
+## 2026-12-10 (VI) — Retrato del Amor: producción de las renovaciones (5 de 10)
+
+- Voces de Marta (Leda) para los guiones 21, 22, 23, 27 y 30, generadas en AI Studio por tramos.
+- ✅ 27 (una frase) y ✅ 30 (split mi ex / mi dibujo) en `~/Desktop/retrato-del-amor/anuncios/`. El 27 está en el Drive.
+- ⏸ 21-23 frenados porque HeyGen se quedó sin créditos. La forma de retomarlos está en `renovaciones/estado.md` (palabra clave RETRATO 21).
+- WIKI/retrato-del-amor.md: estado de la tanda y lecciones de AI Studio (tramos de ≤ 90 palabras).
+
 ## 2026-12-10 (V) — Volley Ready: análisis, 10 guiones y tanda 1 de 10 videos
 
 - Análisis de Base Volley (140 ads) y 10 guiones EN + ES con descripciones en `OUTPUTS/2026-12-10-volley-ready-analisis-y-guiones.md`.

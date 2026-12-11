@@ -5,6 +5,7 @@
 > ✅ = ya está en la WIKI · ⏳ = existe en tu wiki previa y todavía no lo subiste (la descripción viene de su índice).
 
 ## 🧠 Tu operación (empezar acá)
+- 🆕 [[felt-book-kit]] — **Oferta nueva 🇺🇸 inglés: Felt Book Kit** (clon de FeltProfit MasterKit, ~170 ads): moldes de fieltro para libros sensoriales. 10 guiones clonados de sus mejores (11/12).
 - ✅ [[como-trabajar-con-santiago]] — **Leer primero.** Rol, herramientas, reglas de interacción y glosario.
 - 🆕 [[reto-deshincha-barriga]] — **Oferta nueva 🇦🇷 Argentina: Reto Deshincha Barriga** (clon de `retomamaenforma.site`, LATAM, US$ 16,90): reto de 7 días para mamás con la barriga del posparto. **Quiz de 15 pantallas clonado el 8/12** sobre su HTML, en voseo, a **$17.990** (tachado $211.990), entrenadora propia **Caro Medina** con fotos IA y checkout `/checkout` con UTMs. **Tienda creada el 8/12: `reto-deshincha-barriga.impultienda.ar`**, con el quiz en vivo y 3 ebooks cargados (plan de 7 días + 2 bonos). Faltan pagos, pixel y ads.
 - 🆕 [[metodo-guau]] — **Oferta nueva 🌎 español neutro: Método Guau** (clon de **Woof Method**, `woofmethod.com`, 115 ads activos, 40 días, ya tiran 2 en español): adiestramiento de perros "Reto Nivel Perro de Servicio", 7 min/día, quiz gratis. Análisis de ads hecho; tanda de 10 videos en camino.

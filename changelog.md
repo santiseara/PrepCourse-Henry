@@ -2,6 +2,9 @@
 
 - Quiz FR con el VSL pegado en `ta-vie-anterieure`, verificado en vivo (VSL, oferta a los 435 s, checkout con los 3 bonos). Pendiente: idioma del reproductor de Panda, moneda EUR y MP4 del Cadeau 1.
 
+## 2026-12-11 · Felt Book Kit (inglés)
+- Nueva oferta: clon de FeltProfit MasterKit. 10 guiones clonados de sus 10 mejores (hook variado, cuerpo igual, sin precio ni marca), EN + ES. Creado `WIKI/felt-book-kit.md` y `OUTPUTS/2026-12-11-guiones-felt-book-kit-EN.md`.
+
 ## 2026-12-11 — Vies Antérieures: Vidas Pasadas en francés
 
 - Quiz FR (`OUTPUTS/scripts-quiz/vidas-pasadas/fr/build_fr.py`) a 14,90 €, con testimonios franceses. Tienda `ta-vie-anterieure.impultienda.ar` creada a mano, con el quiz y los ebooks (principal, Cadeau 2 y Cadeau 3).

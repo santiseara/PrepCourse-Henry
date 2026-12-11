@@ -63,6 +63,16 @@ Santiago: *"Creá vos la tienda en ImpulTienda y hacé todo, meté el quiz, cre�
 - **Corrección de Santiago (10/12):** *"aumentale la velocidad y cortá silencios"* → los 5 a 1,20 y sin pausas (37-42 s). Se reemplazaron en el Drive. Las versiones sin apretar quedan en el taller, en `dia-1/sin-apretar/`.
 - Guiones: `OUTPUTS/2026-12-10-renovaciones-vidas-pasadas.md`. Taller: `~/Desktop/Vidas Pasadas/renovaciones/semana-2026-12-10/`.
 
+## 🌎 Versión LATAM en español neutro (2026-12-11)
+Santiago: *"Necesito que me hagas el quiz de vidas pasadas en español neutro, exactamente con todo igual, el vsl queda el mismo, por más que esté en acento argentino, lo único que quiero en acento neutro es el quiz, y el precio es de 14,90 usd"*.
+- **Archivo:** `~/Desktop/Vidas Pasadas/neutro/landing/quiz-vidas-pasadas-neutro.html` + `PEGAR-EN-IMPULTIENDA.txt` (106 KB). Copia en `OUTPUTS/2026-12-11-quiz-vidas-pasadas-neutro.html`.
+- **Igual que el AR:** las mismas pantallas, imágenes, motor, el **mismo embed de Panda** (VSL argentino) y `SEGUNDOS_OFERTA = 450`. Checkout relativo `/checkout`.
+- **Lo que cambió:** tuteo (Descubre, Responde, Eres, Escribe, TOCA, arrastras, contigo, sientes/escríbenos), VARÓN → HOMBRE, *trabarse* → *estancarse*, *me trabo* → *me freno*, *mail* → *correo*, *cada peso* → *cada centavo*, *Adentro* → *Dentro*.
+- **Las estaciones se sacaron del paso del mes:** "Verano · Diciembre – Febrero" es del hemisferio sur; para México y Colombia queda mal. Ahora se agrupa por trimestre (Enero – Marzo…).
+- **Precio en USD:** US$ 14,90, stack **US$ 288** (Ritual 197 + Regalo 1 27 + Regalo 2 37 + Regalo 3 27), ahorro US$ 273,10 = **95 % OFF** (el mismo % que el AR). Se fueron las cuotas de Mercado Pago; en su lugar: *"Precio en dólares (USD) · pagas en tu moneda local"*.
+- Verificado: 0 formas de voseo (contadas), 10 pantallas a 390 px sin desbordes y sin imágenes rotas, precios renderizados correctos.
+- **Ojo:** el VSL dice los precios en pesos. Santiago lo aceptó así. La tienda para esta versión tiene que ir en **USD (Multidivisa + Impul Pay)**, ver la regla del 6/12 en [[quizzes-reglas-de-armado]].
+
 ## Relacionado
 [[circulo-astral]] · [[quizzes-reglas-de-armado]] · [[caza-de-ofertas]] · [[quiz-funnel]]
 

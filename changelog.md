@@ -1,3 +1,8 @@
+## 2026-12-11 (V) — Vidas Pasadas: quiz en español neutro (US$ 14,90)
+
+- Clon del quiz AR pasado a tuteo neutro, con el mismo VSL y el mismo embed de Panda. Precio US$ 14,90 con stack US$ 288 (95 % OFF), sin cuotas de MP, meses por trimestre en vez de estaciones.
+- `~/Desktop/Vidas Pasadas/neutro/landing/` + `OUTPUTS/2026-12-11-quiz-vidas-pasadas-neutro.html`; WIKI [[vidas-pasadas]] e índice actualizados.
+
 ## 2026-12-11 (IV) — Retrato del Amor: 5 renovaciones "una frase" (31-35)
 
 - Lectura: el 27 «Una frase antes» es el mejor de la tanda 21-30 (2 compras a $1,81). Santiago pidió 5 más de ese estilo.

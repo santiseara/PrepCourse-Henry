@@ -78,7 +78,8 @@ Pedido de Santiago: *"Hacele los mismos pospagos que en español… hacelos exac
 - ✅ Guiones FR: `OUTPUTS/2026-12-11-vsl-pospagos-vies-anterieures-FR.md`, partidos en tramos en `frances/.taller/pospagos/voz/`.
 - ⏳ Voz Orus 3.8: ya están los tramos up1_0 a up1_2. El resto se cortó por la cuota diaria, que se acabó en la API y también en AI Studio web; se renueva a las ~5 AM de Argentina. Sigue con `voz/sig.sh upN_k` después de cada descarga.
 - ✅ 8 páginas FR: `frances/pospagos/paginas/` (generadas con `OUTPUTS/scripts-vsl/pp_vp_paginas_fr.py`). Faltan los embeds de Panda: se pasan con `panda.json`, y los segundos del CTA van en `delays.json`.
-- ⏳ PDFs FR: los 4 AR (47 a 66 páginas) se traducen a `frances/.taller/pospagos/pdf/upN_fr.md` y se renderizan con el mismo diseño.
+- ✅ PDFs FR: los 4 traducidos completos (12.400 a 16.600 palabras cada uno) y renderizados con el mismo diseño que los AR, con sus fotos: `frances/producto/pospagos/` (52, 58, 57 y 67 páginas). Generador: `OUTPUTS/scripts-vsl/pp_vp_pdfs_fr.py` (lee `.taller/pospagos/pdf/upN_fr.md`). Adaptaciones: el mate pasa a ser una infusión de hierbas secas, el colectivo un bus y el kiosco un tabac.
+- ✅ Tapas FR de los 4 upsells (mismo molde que las tapas FR): `frances/producto/pospagos/tapa - ….jpg`, armadas con `frances/.taller/producto/tapas_upsells.py`.
 - ⏳ Después: avatar en HeyGen → montaje 720x1280 → Santiago los sube a Panda → productos y embudo en ta-vie-anterieure → probar con «Compartir demo» → dejarlo ACTIVO.
 
 ## Relacionado

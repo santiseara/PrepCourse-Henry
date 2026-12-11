@@ -4,7 +4,7 @@
 - Corregido el bug de zsh que repetía el primer tramo de la voz unida. Lección en WIKI/retrato-del-amor.md.
 
 ## 2026-12-10 · Emergency Medicine US: 4.º pospago de US$97
-- Santiago eligió The Bulletproof Chart System™ (documentación anti-demanda + MDM) de UP2. VSL de 67 s, PDF de 60 notas + 12 guiones, producto cargado en Impul. Falta el id de Panda para reordenar el árbol.
+- Santiago eligió The Bulletproof Chart System™ (documentación anti-demanda + MDM) de UP2. VSL de 67 s, PDF de 60 notas + 12 guiones, producto cargado en Impul. Con el Panda de Santiago, árbol reordenado (Bulletproof de UP2), probado con el demo por las dos ramas y ACTIVO. Método de inserción en el medio sumado a [[embudo-vsl-post-pago]].
 - Registro y outputs: `OUTPUTS/2026-12-10-vsl-oto-bulletproof-chart-emergency-medicine.md`, scripts `pp_em_pdf_chart.py`, `pp_em_paginas.py` (P4), `pp_em_edit.py` (P4 + clips dataless).
 
 ## 2026-12-10 (VI) — Retrato del Amor: producción de las renovaciones (5 de 10)

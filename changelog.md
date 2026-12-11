@@ -1,13 +1,13 @@
-## 2026-12-11 (VII) — Vidas Pasadas LATAM: la tienda ahora es copia de la AR (con pospagos)
-
-- Borrada la tienda armada a mano. Se usó "Copiar una tienda que ya tengo" en USD → «Vidas Pasadas LATAM» con 4 upsells y post-compra activo; quiz neutro pegado, precios 14,90/288 y 27/37/27, botón del checkout en neutro. Corrección guardada en memoria.
-
-
 ## 2026-12-11 (VIII) — Vies Antérieures: pospagos FR en curso
 - Guiones de los 4 VSL de upsell en francés: `OUTPUTS/2026-12-11-vsl-pospagos-vies-anterieures-FR.md`.
 - 8 páginas UP/DS en francés: `OUTPUTS/scripts-vsl/pp_vp_paginas_fr.py`.
 - Estado y precios en `WIKI/vies-anterieures-fr.md` → «Pospagos FR».
 - Memoria nueva: no abrirle pestañas a Santiago en su Chrome.
+
+## 2026-12-11 (VII) — Vidas Pasadas LATAM: la tienda ahora es copia de la AR (con pospagos)
+
+- Borrada la tienda armada a mano. Se usó "Copiar una tienda que ya tengo" en USD → «Vidas Pasadas LATAM» con 4 upsells y post-compra activo; quiz neutro pegado, precios 14,90/288 y 27/37/27, botón del checkout en neutro. Corrección guardada en memoria.
+
 
 ## 2026-12-11 (VI) — Vidas Pasadas LATAM: tienda creada
 

@@ -77,6 +77,7 @@ Pedido de Santiago: *"Hacele los mismos pospagos que en español… hacelos exac
   Los DS van al 50 %, como en el AR.
 - ✅ Guiones FR: `OUTPUTS/2026-12-11-vsl-pospagos-vies-anterieures-FR.md`, partidos en tramos en `frances/.taller/pospagos/voz/`.
 - ⏳ Voz Orus 3.8: ya están los tramos up1_0 a up1_2. El resto se cortó por la cuota diaria, que se acabó en la API y también en AI Studio web; se renueva a las ~5 AM de Argentina. Sigue con `voz/sig.sh upN_k` después de cada descarga.
+  - 11/12, 19:25: el VSL 1 ya tiene master (`voz/master.py up1`, 61 s, verificado con whisper). Hoy no quedó cuota gratis en ningún modelo de voz de Google (3.8, 3.1, 2.5 Flash y 2.5 Pro). Santiago: *"Bueno, espera y hacelo"*. Sigue el 12/12 a las 5 AM con el 3.8: voz → HeyGen → montaje → carpeta `frances/pospagos/vsl/`.
 - ✅ 8 páginas FR: `frances/pospagos/paginas/` (generadas con `OUTPUTS/scripts-vsl/pp_vp_paginas_fr.py`). Faltan los embeds de Panda: se pasan con `panda.json`, y los segundos del CTA van en `delays.json`.
 - ✅ PDFs FR: los 4 traducidos completos (12.400 a 16.600 palabras cada uno) y renderizados con el mismo diseño que los AR, con sus fotos: `frances/producto/pospagos/` (52, 58, 57 y 67 páginas). Generador: `OUTPUTS/scripts-vsl/pp_vp_pdfs_fr.py` (lee `.taller/pospagos/pdf/upN_fr.md`). Adaptaciones: el mate pasa a ser una infusión de hierbas secas, el colectivo un bus y el kiosco un tabac.
 - ✅ Tapas FR de los 4 upsells (mismo molde que las tapas FR): `frances/producto/pospagos/tapa - ….jpg`, armadas con `frances/.taller/producto/tapas_upsells.py`.

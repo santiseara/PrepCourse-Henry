@@ -1,3 +1,9 @@
+## 2026-12-11 (IV) — Retrato del Amor: 5 renovaciones "una frase" (31-35)
+
+- Lectura: el 27 «Una frase antes» es el mejor de la tanda 21-30 (2 compras a $1,81). Santiago pidió 5 más de ese estilo.
+- 31-35 con frases nuevas y aperturas distintas; voces Leda en AI Studio web, HeyGen Avatar III por el conector (5 créditos), `montar_frase.py` (clon parametrizado de `montar27.py`). En el Escritorio y en Drive.
+- `OUTPUTS/2026-12-11-renovaciones-una-frase-retrato-del-amor.md`; WIKI [[retrato-del-amor]] actualizada.
+
 ## 2026-12-11 (III) — Caza de quiz por huellas: 4 ofertas nuevas
 
 - 7 barridos de CTA de quiz en 30 idiomas. Pasan Mapa del Nombre, Oração dos Orixás, Dejar de fumar con hipnosis (Livra) y Volvé a Mirarme. Santiago pidió las 4 sin esperar la quinta.

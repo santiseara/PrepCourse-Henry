@@ -210,6 +210,7 @@
 - 🆕 [[vies-anterieures-fr]] — **Vidas Pasadas en francés (Francia), 1:1.** Quiz, VSL de 10:55 (montaje del argentino trasladado por oraciones, avatar solo en sus ventanas), ebooks y tienda `ta-vie-anterieure`. 14,90 €. Palabra clave: **VIES ANTERIEURES**.
 
 ## Outputs
+- [2026-12-11 — Retrato del Amor: 5 renovaciones "una frase" (31-35)](../OUTPUTS/2026-12-11-renovaciones-una-frase-retrato-del-amor.md) — el formato del 27 (CPA $1,81, el mejor de la tanda) con 5 frases nuevas de ~10 s · ver [[retrato-del-amor]]
 - [2026-12-11 — Caza de quiz por huellas en 30 idiomas: 4 nuevas](../OUTPUTS/2026-12-11-caza-quiz-huellas-cuatro-ofertas.md) — Mapa del Nombre (10 idiomas, sin español), Oração dos Orixás (BR, R$ 39,70), Dejar de fumar con hipnosis (Livra BR + FR/IT/PL) y Volvé a Mirarme (pareja, AR) · [links](../OUTPUTS/2026-12-11-links-caza-quiz-huellas.txt) · ver [[caza-de-ofertas]]
 - [Volley Ready — análisis de Base Volley, 10 guiones y descripciones](../OUTPUTS/2026-12-10-volley-ready-analisis-y-guiones.md) — clon en inglés del vóley italiano (140 ads), tanda 1 de 10 videos (4 con avatar en pantalla dividida + 6 con voz en off) · ver [[volley-ready]]
 - [Guiones VSL pospago Espalda Libre](../OUTPUTS/2026-12-10-guiones-vsl-pospagos-espalda-libre.md) — 4 VSL de voz en off de menos de 1 min (Kinesióloga, Articulaciones, Cocina, Sin Tensión) · ver [[espalda-libre]]

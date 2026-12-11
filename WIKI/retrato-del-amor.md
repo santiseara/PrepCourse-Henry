@@ -145,6 +145,14 @@
   - Un texto de más de ~100 palabras corta el stream ("audio stream could not be completed"). Hay que generar en tramos de ≤ 90 palabras, cortando por párrafo, y unirlos con 0,35 s de aire antes del atempo.
   - "enero" salió una vez como "en hilo": se volvió a generar y quedó bien.
 
+## 📊 Lectura de la tanda 21-30 + 5 renovaciones "una frase" (11/12/2026)
+- **Captura de Santiago (11/12, $29,92 entre 10 ads, 7 compras, CPA $4,27, ROAS 2,44):** el **27 «Una frase antes»** es el mejor: 2 compras a **$1,81**, ROAS 5,75. Le siguen «Esta esperando» (1 a $1,72), «No me pidas» (22: 1 a $2,35) y «Esta es la» (21: 2 a $4,18). «Cuánto te cobro» (23), «Mi ex y» (30) y otros tres no vendieron todavía con $0,26-3,14 de gasto.
+- **Pedido:** *"5 renovaciones que sean las 5 de ese mismo estilo, que digan cosas distintas… fue el único distinto que hiciste, así que apuntemos a eso"* (el de "una frase antes", ~10 s).
+- **31-35, una estructura de apertura distinta cada uno:** 31 declaración (*"Este hombre ya te vio, y nunca se animó a hablarte"*), 32 condicional (*"Si este video te apareció hoy, es porque él está pensando en vos"*), 33 Marta en primera persona (*"Anoche dibujé su cara, y ya sé el día en que lo conocés"*), 34 pregunta (*"¿Y si el hombre de tu vida es alguien que ya saludaste?"*), 35 orden (*"No le escribas más a tu ex. El que viene es otro"*). Todos cierran con *"Tocá para ver su cara"*.
+- **Producción:** voces Leda en **AI Studio web** (3.1 Flash TTS Preview, modo Text, perfil de Marta en *Audio Profile*), porque la clave de la API no está en el entorno del shell. Se recortó el aire y se aceleró a 1.20 (4,5-5,4 s). HeyGen por el **conector** con Avatar III 720p y el audio subido como asset: **5 créditos los 5** (quedan 3). Looks: 31 y 35 L8 bordo (el del 27), 32 L7 living, 33 L6 azul, 34 L5 rosa.
+- **Montaje:** `.taller/montar_frase.py N`, que es `montar27.py` con el texto, los cortes y la salida como parámetro (más una letra que se achica si la línea no entra). Duran 9,0-9,9 s, a −16,9 LUFS como el 27. Están en `~/Desktop/retrato-del-amor/anuncios/31-35` y en Drive, en *Videos terminados* (4-5 MB, sin recomprimir).
+- Para hacer más: sumar una entrada a `FRASES` en `montar_frase.py` (texto, índice de palabra donde arranca cada tramo, las 2 líneas de cada tramo y el nombre) y correrlo. Guiones: `OUTPUTS/2026-12-11-renovaciones-una-frase-retrato-del-amor.md`.
+
 ## Relacionado
 [[quizzes-reglas-de-armado]] · [[circulo-astral]] · [[apimart]] · [[quiz-funnel]]
 

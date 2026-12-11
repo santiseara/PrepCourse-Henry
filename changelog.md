@@ -1,3 +1,8 @@
+## 2026-12-10 (VII) — Retrato del Amor: renovaciones 21-23 terminadas
+
+- 21, 22 y 23 renderizados en la cuenta de ebooks de HeyGen (web, Avatar 6 Estándar 720p, 64 créditos), montados y verificados. Las 5 de la tanda están listas en `anuncios/`.
+- Corregido el bug de zsh que repetía el primer tramo de la voz unida. Lección en WIKI/retrato-del-amor.md.
+
 ## 2026-12-10 (VI) — Retrato del Amor: producción de las renovaciones (5 de 10)
 
 - Voces de Marta (Leda) para los guiones 21, 22, 23, 27 y 30, generadas en AI Studio por tramos.

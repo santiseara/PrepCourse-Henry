@@ -133,10 +133,16 @@
 - Se producen 5 de los 10 guiones (21, 22, 23, 27 y 30). Los otros 5 quedan como banco.
 - ✅ **27** (una frase, L8 bordo, 9,5 s), hecho con `.taller/montar27.py`: está en el Drive.
 - ✅ **30** (voz en off, split MI EX / MI DIBUJO, 23 s), hecho con `.taller/montar30.py`. Pesa 16 MB, así que lo sube Santiago a mano.
-- ⏸ **21, 22 y 23**: las voces están hechas y subidas a HeyGen, pero el render falló porque HeyGen se quedó sin créditos (se renuevan el 30/12). ApiMart también está sin saldo. Los pasos para retomar están en `renovaciones/estado.md`.
+- ✅ **21, 22 y 23**: la cuenta del conector de HeyGen se quedó sin créditos, así que se renderizaron en la **cuenta de ebooks** desde la web.
+  - Ahí están los looks de Marta como "RETRATO FR Martine" (L3 navidad, L6 azul y L8 bordo).
+  - Modelo Avatar 6 Estándar 720p: costó 64 créditos en total (28 + 21 + 15).
+  - Los videos pesan 35-60 MB, así que los sube Santiago.
+- 🐞 **Bug de zsh al unir tramos de voz:** `"[$i:a]"` dentro de comillas aplica el modificador `:a` de zsh, y el resultado fue que se repitió el primer tramo.
+  - Se detectó porque la transcripción de HeyGen mostraba el texto repetido. No era una alucinación de Whisper.
+  - Las voces de varios tramos se unen con Python (`subprocess`), nunca con un bucle de zsh.
+  - Antes de renderizar, siempre se transcribe un pedazo del medio y el final.
 - **Lecciones de AI Studio (voz Leda, por la web):**
   - Un texto de más de ~100 palabras corta el stream ("audio stream could not be completed"). Hay que generar en tramos de ≤ 90 palabras, cortando por párrafo, y unirlos con 0,35 s de aire antes del atempo.
-  - Whisper sobre los tramos ya unidos alucina repeticiones del primer tramo. El control se hace tramo por tramo.
   - "enero" salió una vez como "en hilo": se volvió a generar y quedó bien.
 
 ## Relacionado

@@ -945,3 +945,10 @@ Resultado: `OUTPUTS/2026-12-08-caza-argentina-diez-ofertas.md`.
 
 
 **Registro 2026-12-10 — piso de 30 ads.** Santiago: *"necesito que encontremos ofertas buenas y nuevas… Vamos a bajar a que tengan mínimo 30 ads"*. Regla: el filtro de volumen pasa a **30+ ads activos** (por página o por dominio). El resto de los filtros sigue igual (infoproducto low ticket, sin marca personal, creativos en video variados, mínimo 5, una por molde, cruzar contra lo hecho).
+
+## 2026-12-11 · Caza por huellas de CTA de quiz en 30 idiomas: 4 nuevas
+- **Técnica que rindió**: buscar el CTA del quiz con frase exacta en cada idioma ("faites le quiz", "zrób test", "testi çöz", "hacé el test de 2 minutos", "descubrí por qué"…), solo video, mundo, y agrupar por dominio. Las nuevas salieron de **"teste gratuito"** (Orixás), **"descubrí por qué" / "test de 2 minutos"** (AR) y los idiomas raros (GR, TR, HE, CZ → Mapa del Nombre).
+- **Señal fuerte**: un mismo operador con el mismo test en 5-10 idiomas en subdominios (`onomatos-xartis.`, `isim-haritasi.`, `mapa-jmena.`…). Y las tiendas `*.impultienda.ar` en Europa: son colegas clonando ofertas a otros idiomas (sirve para ver qué ya está validado).
+- **Freno de la Biblioteca**: después de ~60-80 búsquedas seguidas devuelve 0 o se clava en **30 ads exactos** sin scrollear (también en el Chrome de Santiago). 20-30 min de pausa lo levantan a medias; varias horas, del todo. Si muchas frases dan exactamente 30, el conteo no es real.
+- **Error mío**: marqué Nervio Vago como nueva y ya existía [[nervio-vago-ar]]. Al cruzar, abrir la línea del índice y no quedarse con el conteo del grep.
+(fuente: `OUTPUTS/2026-12-11-caza-quiz-huellas-cuatro-ofertas.md`)

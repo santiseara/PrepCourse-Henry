@@ -1,3 +1,8 @@
+## 2026-12-11 (III) — Caza de quiz por huellas: 4 ofertas nuevas
+
+- 7 barridos de CTA de quiz en 30 idiomas. Pasan Mapa del Nombre, Oração dos Orixás, Dejar de fumar con hipnosis (Livra) y Volvé a Mirarme. Santiago pidió las 4 sin esperar la quinta.
+- `OUTPUTS/2026-12-11-caza-quiz-huellas-cuatro-ofertas.md` + links; dominios a quemadas; lecciones de huellas y del freno de la Biblioteca en [[caza-de-ofertas]].
+
 ## 2026-12-11 (II) — Vies Antérieures: embed de Panda puesto y quiz en vivo
 
 - Quiz FR con el VSL pegado en `ta-vie-anterieure`, verificado en vivo (VSL, oferta a los 435 s, checkout con los 3 bonos). Pendiente: idioma del reproductor de Panda, moneda EUR y MP4 del Cadeau 1.

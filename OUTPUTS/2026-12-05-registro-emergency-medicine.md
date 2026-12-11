@@ -78,3 +78,12 @@ Los diez, recomprimidos a ~6,8 MB y nombrados por el arranque de su hook:
 - ✅ 9/12: **los 5 videos hechos** — `~/Desktop/emergency-medicine/anuncios/EM11_R1…EM15_R5`, 40-46 s, voz Orus 2.5 a 1.20 (F0 110-115 Hz, igual que AD01), montaje de AD01, plano de apertura nuevo en cada uno. En el Drive, en `Videos terminados` (`9-12 - R1…R5`).
 - 📁 B-roll de la tanda 1 (41 clips + links) en `Ebook Emergency Medicine (US) / B-roll de los anuncios (TikTok)`.
 - ⚠️ Vetados del pool: `7596810228499254550` (vlog de una paciente con la cara; **AD01 la muestra del seg 2,5 al 4,5**, sin ojos) y `7668260203996990728` (logo TBM quemado). Scripts: `OUTPUTS/scripts-vsl/em_*_renov.py`.
+
+### 10/12 · OTO de US$97: The Bulletproof Chart System™ ⚖️🩺 (decisión de Santiago: va de **UP2**)
+
+- Escalera nueva: UP1 Asistente $37 → **UP2 Bulletproof $97** (tachado $297, DS $43 = ruleta 55 %) → UP3 Pediatría $27 → UP4 Winter $18.
+- VSL corto (pedido: "simple, de menos de 1:30"): **67 s**, voz Orus 2.5 a 1.20, b-roll del pool de TikTok, 8 tarjetas. `~/Desktop/emergency-medicine/pospagos/VSL4 - Bulletproof Chart (97).mp4`. Guion EN/ES: [2026-12-10-vsl-oto-bulletproof-chart-emergency-medicine.md](2026-12-10-vsl-oto-bulletproof-chart-emergency-medicine.md). Plan `P4` en `pp_em_edit.py`.
+- Entregable: PDF de 39 págs (60 notas + 12 guiones de alta + página de nivel 5 AMA 2023), `pp_em_pdf_chart.py`. Producto creado en Impul ("Agregar upsell" 4/4) con portada (el mockup de Pediatría con el título reescrito).
+- Páginas: `UP4.html` / `DS4.html` en `.pospagos-trabajo/paginas-p4/` (botón al minuto, garantía 30 días). **Falta el id de Panda** (`PANDA_ID` en `web/urls.json`).
+- **Pendiente:** con el id de Panda → regenerar UP4.html → reordenar el árbol: UP2/DS2 = Bulletproof (HTML UP4/DS4, DS $54 off), UP3/DS3 = Pediatría (HTML UP2/DS2, $15 off), crear UP4/DS4 = Winter copiando UpSell 3/DownSell 3, DS3 → UP4 en las dos ramas, probar con el demo y dejar Activo.
+- 🐞 El pool de TikTok en el Escritorio tenía **26 de 50 clips "dataless"** (iCloud los subió y no los baja: `brctl download` no avanza). `ffmpeg` da "Operation timed out". `pp_em_edit.py` ahora saltea los archivos con el flag `SF_DATALESS` (0x40000000).

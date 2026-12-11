@@ -15,7 +15,7 @@ WORK = RAIZ + '/work'
 ADS  = '/Users/santiagoseara/Desktop/emergency-medicine/anuncios/work'
 FF   = os.path.expanduser('~/bin/ffmpeg')
 FP   = os.path.expanduser('~/bin/ffprobe')
-TMP  = '/private/tmp/claude-501/s/908233039757/scratchpad/pp'
+TMP  = '/private/tmp/claude-501/s/299712169885/scratchpad/pp'
 W, H, FPS = 1080, 1920, 30
 CORTE = (1.9, 2.6)
 SPEED = 1.20
@@ -126,6 +126,17 @@ PLANES = {
    {'tipo':'orden','titulo':'THE WINTER SURGE SYSTEM','filas':[['25 winter cards, one page each','25 winter'],['1-page surge triage sheet','triage']],'y':420,'desde':'Surge','hasta':'viruses.'},
    {'tipo':'cierre','viejo':'$49','nuevo':'$18','linea':'one payment - same guarantee','y':560,'desde':'Normally','hasta':0},
   ]},
+ 'P4': {'acentos': ["note.","lawyer,","coder.","Bulletproof","Sixty","twelve","lawsuit-proof.","ninety-seven.","kids."],
+  'overlays': [
+   {'tipo':'nota_voz','ini':'EM','rotulo':'Bed 6 - your note','reloj':'4:12 AM','y':250,'desde':'One','hasta':'note.'},
+   {'tipo':'orden','titulo':'WHO READS YOUR NOTE','filas':[['A lawyer','lawyer'],['The coder','coder']],'y':420,'desde':'year','hasta':'happen.'},
+   {'tipo':'placa','numero':'Level 5','bajada':'work, paid like a level 3','y':640,'desde':'Since','hasta':'three.@2'},
+   {'tipo':'triage','rotulo':'NEW - ONLY ON THIS PAGE','items':['The Bulletproof Chart System'],'y':330,'desde':'built','hasta':'System.'},
+   {'tipo':'orden','titulo':'PART 1 - 60 READY-MADE NOTES','filas':[['The differential you ruled out','differential'],['Data reviewed + risk','data'],['Return precautions','return'],['What supports a level 5','supports']],'y':400,'desde':'Sixty','hasta':'five.'},
+   {'tipo':'orden','titulo':'PART 2 - HIGH-RISK DISCHARGES','filas':[['12 moments lawsuits come from','twelve'],['Chest pain sent home','chest'],['Leaving against advice','against'],['What to say + what to write','say']],'y':400,'desde':'High-Risk','hasta':'word.@2'},
+   {'tipo':'mito','mito':'It makes you lawsuit-proof','realidad':'It makes your chart show your work','y':420,'desde':'legal','hasta':'did.'},
+   {'tipo':'cierre','viejo':'$297','nuevo':'$97','linea':'one payment - 30-day guarantee','y':560,'desde':'regular','hasta':0},
+  ]},
 }
 
 def ancla(pal, palabra, cual='a', desde=0.0):
@@ -164,6 +175,7 @@ def ventanas():
     for base, tr in json.load(open(ADS + '/tt.json')).items():
         src = WORK + '/tiktok/' + base + '.mp4'
         if not os.path.exists(src): continue
+        if os.stat(src).st_flags & 0x40000000: continue  # en la nube de iCloud (dataless): no se puede leer
         for a, b in tr:
             t = a
             while b - t >= CORTE[0]:
@@ -188,7 +200,7 @@ def montar(k):
     d = json.load(open(WORK + '/subs/%s.json' % k)); D = d['dur']; pal = d['palabras']
     P = PLANES[k]; tmp = TMP + '/' + k; os.makedirs(tmp, exist_ok=True)
     # b-roll
-    sec = plan_broll({'P1':11,'P2':22,'P3':33}[k], D + 0.5, ventanas())
+    sec = plan_broll({'P1':11,'P2':22,'P3':33,'P4':44}[k], D + 0.5, ventanas())
     partes = []
     for n, (src, a, dd) in enumerate(sec):
         o = '%s/c%03d.mp4' % (tmp, n)

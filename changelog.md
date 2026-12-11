@@ -3,6 +3,10 @@
 - 21, 22 y 23 renderizados en la cuenta de ebooks de HeyGen (web, Avatar 6 Estándar 720p, 64 créditos), montados y verificados. Las 5 de la tanda están listas en `anuncios/`.
 - Corregido el bug de zsh que repetía el primer tramo de la voz unida. Lección en WIKI/retrato-del-amor.md.
 
+## 2026-12-10 · Emergency Medicine US: 4.º pospago de US$97
+- Santiago eligió The Bulletproof Chart System™ (documentación anti-demanda + MDM) de UP2. VSL de 67 s, PDF de 60 notas + 12 guiones, producto cargado en Impul. Falta el id de Panda para reordenar el árbol.
+- Registro y outputs: `OUTPUTS/2026-12-10-vsl-oto-bulletproof-chart-emergency-medicine.md`, scripts `pp_em_pdf_chart.py`, `pp_em_paginas.py` (P4), `pp_em_edit.py` (P4 + clips dataless).
+
 ## 2026-12-10 (VI) — Retrato del Amor: producción de las renovaciones (5 de 10)
 
 - Voces de Marta (Leda) para los guiones 21, 22, 23, 27 y 30, generadas en AI Studio por tramos.

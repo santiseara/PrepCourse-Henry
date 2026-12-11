@@ -39,6 +39,16 @@ OFERTAS = [
   'ds_titulo':'Before you go: one last spin.',
   'ds_texto':'The 25 cards that surge from December to February, plus the one-page sheet for the night the waiting room is full.',
   'ds_no':'No thanks, take me to my guide'},
+ {'k':'P4', 'precio':97, 'tachado':297, 'delay':None,
+  'titulo':'Now, the part nobody trains you for: <em>the note.</em>',
+  'boton':'Yes, add the Bulletproof Chart System for {price}',
+  'no':'No thanks, I\'ll keep charting the way I do now',
+  'linea':'60 ready-made notes + 12 high-risk discharge scripts · PDF to your inbox',
+  'garantia':'30-day guarantee',
+  'ds_off':54, 'ds_rueda':[35, 20, 75, 45, 30, 55, 25, 60], 'ds_gana':55,
+  'ds_titulo':'Wait. Your next chart will be read by someone.',
+  'ds_texto':'The 60 notes for the complaints that end up in court the most, and the 12 discharge scripts, word by word. Spin once for a one-time discount.',
+  'ds_no':'No thanks, I\'ll skip the Bulletproof Chart System'},
 ]
 
 def validar():
@@ -122,7 +132,7 @@ def pagina_up(o, n):
   <p class="ln">{o['linea']}</p>
   <button class="yes" data-pp-accept>{o['boton']}</button>
   <button class="no" data-pp-decline>{o['no']}</button>
-  <p class="safe">&#128274; Charged to the same card, no need to type it again &middot; 7-day guarantee</p>
+  <p class="safe">&#128274; Charged to the same card, no need to type it again &middot; {o.get('garantia','7-day guarantee')}</p>
  </div>
 </div>
 <script>
@@ -176,7 +186,7 @@ def pagina_up_panda(o, n, u):
   <p class="ln">{o['linea']}</p>
   <button class="yes" data-pp-accept>{o['boton']}</button>
   <button class="no" data-pp-decline>{o['no']}</button>
-  <p class="safe">&#128274; Charged to the same card, no need to type it again &middot; 7-day guarantee</p>
+  <p class="safe">&#128274; Charged to the same card, no need to type it again &middot; {o.get('garantia','7-day guarantee')}</p>
  </div>
 </div>
 <script>
@@ -241,7 +251,7 @@ def pagina_ds(o, n):
   <p class="ln">One payment &middot; only on this screen</p>
   <button class="yes" data-pp-accept>Yes, add it for {{price}}</button>
   <button class="no" data-pp-decline>{o['ds_no']}</button>
-  <p class="safe">&#128274; Charged to the same card &middot; 7-day guarantee</p>
+  <p class="safe">&#128274; Charged to the same card &middot; {o.get('garantia','7-day guarantee')}</p>
  </div>
 </div>
 <script>
@@ -271,11 +281,13 @@ def pagina_ds(o, n):
 """
 
 if __name__ == '__main__':
+    OFERTAS[:] = [o for o in OFERTAS if o['k'] in URLS]
     for o in OFERTAS: o['delay'] = URLS[o['k']]['delay']
     validar()
-    for i, o in enumerate(OFERTAS, 1):
+    for o in OFERTAS:
+        i = int(o['k'][1:])
         open(os.path.join(OUT, 'UP%d.html' % i), 'w').write(pagina_up(o, i))
         open(os.path.join(OUT, 'DS%d.html' % i), 'w').write(pagina_ds(o, i))
     json.dump([{k: o[k] for k in ('k','precio','tachado','ds_off','ds_precio','ds_gana','delay')} for o in OFERTAS],
               open(os.path.join(OUT, 'tabla.json'), 'w'), indent=1)
-    print('6 paginas en', OUT)
+    print(2*len(OFERTAS), 'paginas en', OUT)

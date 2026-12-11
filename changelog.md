@@ -2,6 +2,13 @@
 
 - Borrada la tienda armada a mano. Se usó "Copiar una tienda que ya tengo" en USD → «Vidas Pasadas LATAM» con 4 upsells y post-compra activo; quiz neutro pegado, precios 14,90/288 y 27/37/27, botón del checkout en neutro. Corrección guardada en memoria.
 
+
+## 2026-12-11 (VIII) — Vies Antérieures: pospagos FR en curso
+- Guiones de los 4 VSL de upsell en francés: `OUTPUTS/2026-12-11-vsl-pospagos-vies-anterieures-FR.md`.
+- 8 páginas UP/DS en francés: `OUTPUTS/scripts-vsl/pp_vp_paginas_fr.py`.
+- Estado y precios en `WIKI/vies-anterieures-fr.md` → «Pospagos FR».
+- Memoria nueva: no abrirle pestañas a Santiago en su Chrome.
+
 ## 2026-12-11 (VI) — Vidas Pasadas LATAM: tienda creada
 
 - `tu-vida-pasada-latam.impultienda.ar` (español neutro, a mano): quiz neutro pegado y verificado en vivo, principal a 14,90 (tachado 288) y los 3 regalos con tapa y archivo (Regalo 1 con el MP4 en Recursos). Moneda, pagos y pixel: pendientes de Santiago.

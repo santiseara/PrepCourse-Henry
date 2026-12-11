@@ -62,6 +62,25 @@ Los scripts están en `~/Desktop/Vidas Pasadas/frances/.taller/vsl/plan/`.
   - En el checkout la moneda está en AR$ y el texto en castellano: moneda EUR, pagos y pixel los configura él.
   - Subir el MP4 del Cadeau 1.
 
+## Pospagos FR (en curso, 11/12/2026)
+Pedido de Santiago: *"Hacele los mismos pospagos que en español… hacelos exactamente igual para el francés, armame los VSL y te los paso a Panda"*.
+- **Molde:** las 8 páginas y los 4 VSL del embudo AR «Disparar siempre» (UP1 → UP4, cada uno con su DS de ruleta). Están extraídos en `~/Desktop/Vidas Pasadas/.taller/pospagos-ar/` (HTML, VSL, transcripciones y los 4 PDF en `pdf/`).
+- **Precios FR** (en proporción a 14,90 €):
+
+  | Upsell | Tachado | Precio |
+  |---|---|---|
+  | Le Cahier de maître Salim | 41,80 € | 20,90 € |
+  | Le Compte des Tiens | 57,80 € | 28,90 € |
+  | La Coupure de Lignée | 29,80 € | 14,90 € |
+  | Élias, Chaque Jour | 25,80 € | 12,90 € |
+
+  Los DS van al 50 %, como en el AR.
+- ✅ Guiones FR: `OUTPUTS/2026-12-11-vsl-pospagos-vies-anterieures-FR.md`, partidos en tramos en `frances/.taller/pospagos/voz/`.
+- ⏳ Voz Orus 3.8: ya están los tramos up1_0 a up1_2. El resto se cortó por la cuota diaria, que se acabó en la API y también en AI Studio web; se renueva a las ~5 AM de Argentina. Sigue con `voz/sig.sh upN_k` después de cada descarga.
+- ✅ 8 páginas FR: `frances/pospagos/paginas/` (generadas con `OUTPUTS/scripts-vsl/pp_vp_paginas_fr.py`). Faltan los embeds de Panda: se pasan con `panda.json`, y los segundos del CTA van en `delays.json`.
+- ⏳ PDFs FR: los 4 AR (47 a 66 páginas) se traducen a `frances/.taller/pospagos/pdf/upN_fr.md` y se renderizan con el mismo diseño.
+- ⏳ Después: avatar en HeyGen → montaje 720x1280 → Santiago los sube a Panda → productos y embudo en ta-vie-anterieure → probar con «Compartir demo» → dejarlo ACTIVO.
+
 ## Relacionado
 [[vidas-pasadas]] · [[vidas-pasadas-vsl]] · [[frances-nativo]] · [[quizzes-reglas-de-armado]] · [[vsl-reglas-de-armado]]
 

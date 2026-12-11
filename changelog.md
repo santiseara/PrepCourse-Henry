@@ -1,3 +1,7 @@
+## 2026-12-11 (VII) — Vidas Pasadas LATAM: la tienda ahora es copia de la AR (con pospagos)
+
+- Borrada la tienda armada a mano. Se usó "Copiar una tienda que ya tengo" en USD → «Vidas Pasadas LATAM» con 4 upsells y post-compra activo; quiz neutro pegado, precios 14,90/288 y 27/37/27, botón del checkout en neutro. Corrección guardada en memoria.
+
 ## 2026-12-11 (VI) — Vidas Pasadas LATAM: tienda creada
 
 - `tu-vida-pasada-latam.impultienda.ar` (español neutro, a mano): quiz neutro pegado y verificado en vivo, principal a 14,90 (tachado 288) y los 3 regalos con tapa y archivo (Regalo 1 con el MP4 en Recursos). Moneda, pagos y pixel: pendientes de Santiago.

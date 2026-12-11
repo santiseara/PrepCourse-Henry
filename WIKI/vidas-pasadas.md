@@ -71,6 +71,12 @@ Santiago: *"Necesito que me hagas el quiz de vidas pasadas en español neutro, e
 - **Las estaciones se sacaron del paso del mes:** "Verano · Diciembre – Febrero" es del hemisferio sur; para México y Colombia queda mal. Ahora se agrupa por trimestre (Enero – Marzo…).
 - **Precio en USD:** US$ 14,90, stack **US$ 288** (Ritual 197 + Regalo 1 27 + Regalo 2 37 + Regalo 3 27), ahorro US$ 273,10 = **95 % OFF** (el mismo % que el AR). Se fueron las cuotas de Mercado Pago; en su lugar: *"Precio en dólares (USD) · pagas en tu moneda local"*.
 - Verificado: 0 formas de voseo (contadas), 10 pantallas a 390 px sin desbordes y sin imágenes rotas, precios renderizados correctos.
+- **Tienda — CREADA (2026-12-11): `tu-vida-pasada-latam.impultienda.ar`**, a mano, idioma *Español neutro (LATAM)*, soporte losebooksvirtuales@gmail.com. Era el **último lugar libre (10/10 tiendas)**.
+  - Quiz pegado en *Contenido → HTML propio* y verificado en vivo: el VSL de Panda carga, `CONFIG.PRECIO = 14.9`, el botón va a `/checkout` con UTMs.
+  - Principal *Ritual de Saldo Kármico + Mapa de las Vidas Pasadas* a **14,90 tachado 288**, PDF y tapa. Bonos: Regalo 1 (27), Regalo 2 (37) y Regalo 3 (27), todos con tapa y archivo, los cuatro en "Listo". Los ebooks son los mismos del AR (en voseo).
+  - **El Regalo 1 esta vez SÍ quedó con archivo:** el MP4 (7,4 MB) subió a *Recursos* al primer intento y su URL de `cdn.impultienda.ar/store-resources/…` se pegó con *⋮ → Pegar link* (curl: 200, video/mp4).
+  - Truco de subida: `file_upload` sólo acepta archivos de la sesión → se copian al scratchpad antes. Cada tarjeta de ebook tiene sus **dos inputs propios** (imagen y PDF): se sube directo al de cada tarjeta, sin abrir el menú.
+  - ⚠️ El checkout muestra **AR$ 15**: la moneda (USD, Multidivisa + Impul Pay), los pagos y el pixel los configura Santiago. Además el checkout dice "Garantía 7 días" y el quiz, 30.
 - **Ojo:** el VSL dice los precios en pesos. Santiago lo aceptó así. La tienda para esta versión tiene que ir en **USD (Multidivisa + Impul Pay)**, ver la regla del 6/12 en [[quizzes-reglas-de-armado]].
 
 ## Relacionado

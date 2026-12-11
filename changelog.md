@@ -1,3 +1,7 @@
+## 2026-12-11 (VI) — Vidas Pasadas LATAM: tienda creada
+
+- `tu-vida-pasada-latam.impultienda.ar` (español neutro, a mano): quiz neutro pegado y verificado en vivo, principal a 14,90 (tachado 288) y los 3 regalos con tapa y archivo (Regalo 1 con el MP4 en Recursos). Moneda, pagos y pixel: pendientes de Santiago.
+
 ## 2026-12-11 (V) — Vidas Pasadas: quiz en español neutro (US$ 14,90)
 
 - Clon del quiz AR pasado a tuteo neutro, con el mismo VSL y el mismo embed de Panda. Precio US$ 14,90 con stack US$ 288 (95 % OFF), sin cuotas de MP, meses por trimestre en vez de estaciones.

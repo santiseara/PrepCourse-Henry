@@ -220,8 +220,11 @@ def ts(x):
 col = AD['col']; bgr = col[4:6] + col[2:4] + col[0:2]
 en_blur = lambda x: any(a <= x < b for a, b in blur)
 cards, cur = [], []
+LARGA = 12
 for i, w in enumerate(vw):
+    if len(w[2]) > LARGA and cur: cards.append(cur); cur = []      # palabra larga: sola en su tarjeta
     cur.append(i)
+    if len(w[2]) > LARGA: cards.append(cur); cur = []; continue
     corte = re.search(r'[.,;:?!]$', w[2]) or len(cur) == 3 or (len(cur) == 2 and len(''.join(vw[j][2] for j in cur)) > 13)
     if i + 1 < len(vw) and en_blur(vw[i + 1][0]) != en_blur(w[0]): corte = True
     if corte: cards.append(cur); cur = []
@@ -254,6 +257,8 @@ for ci, c in enumerate(cards):
         txt = ' '.join(("{\\c&H00%s&}%s{\\c&H00%s&}" % (bgr if not amar else 'FFFFFF', vw[q][2].upper(), 'FFFFFF' if not amar else bgr))
                        if q == j else vw[q][2].upper() for q in c)
         txt = re.sub(r'[.,;:«»"“”]', '', txt)
+        n_ch = len(re.sub(r'[.,;:«»"“”]', '', ' '.join(vw[q][2] for q in c)))
+        if n_ch > 15: txt = '{\\fs%d}' % int((86 if not amar else 92) * 15 / n_ch) + txt   # que entre en el ancho
         ev.append(f'Dialogue: 0,{ts(a)},{ts(b)},S,,0,0,0,,{{\\pos({W // 2},{y})}}{txt}')
 ass_p = f'{B}/subs.ass'; open(ass_p, 'w').write(cab + '\n'.join(ev) + '\n')
 

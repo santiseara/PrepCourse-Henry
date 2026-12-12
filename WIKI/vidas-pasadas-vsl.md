@@ -211,8 +211,8 @@ los diga… los subtítulos están perfectos… los B-rolls déjalo igual… tod
   `dragenter`/`dragover`/`drop` con un `DataTransfer` sobre la caja "Elige un archivo de audio".
   `fetch` a un server local NO sirve: la página es https y Chrome corta el mixed content.
 - **Moderación de HeyGen**: el bloque 3 entero quedó dos veces en `moderation_pending` (no es un fallo:
-  queda esperando aprobación humana). **Partido al medio, las dos mitades pasaron.** Lo que lo dispara
-  es la concentración de cifras de plata del testimonio de Teresa. Si vuelve a pasar: partir el bloque.
+  queda esperando aprobación humana). Lo que lo dispara es la concentración de cifras de plata del testimonio de Teresa.
+  Si vuelve a pasar: **esperar la revisión de HeyGen** y avisarle a Santiago. No se parte el audio para esquivar la moderación (12/12/2026).
 - ⛔ **`zoompan` con `-loop 1` multiplica la duración por los cuadros.** `-loop 1 -t 5` entrega 127
   cuadros de entrada y `zoompan` hace `d` cuadros **por cada uno**: un clip de 5 s salía de **650 s**
   y 61 MB. Lo correcto es **una sola imagen de entrada** (sin `-loop` ni `-t`), `d=N` y `-frames:v N`.

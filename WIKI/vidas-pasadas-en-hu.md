@@ -44,7 +44,11 @@
   - Llevo `web/v00..v12` de 27, más `web/w00..w10` (los bloques 5–6).
   - **Falta v13..v26**, que es el final del b2, el b3 y el b4. La cuota de AI Studio web se agotó el 12/12 a las 10:08.
   - Los `b1..b4.wav` de la API quedan sin usar. `plan/master_voz.py` ya toma `v*` + `w*`.
-- ⏳ **VSL EN:** falta whisper del master → `timeline_fr.py` → `avatar_audio.py` → HeyGen web, cuenta de ebooks, avatar «VA FR Elias Varela VSL», Avatar 6 Estándar 720p, unos 130 créditos → `avatar_armar.py` → `subs_fr.py` → `render_fr.py`.
+- ⏳ **VSL EN, avatar en HeyGen (12/12, cuenta de ebooks, avatar «VA FR Elias Varela VSL», Avatar 6 Estándar 720p):**
+  - Parte 1 (206 s): en render.
+  - Parte 2 (202 s, la de los precios y las cifras de plata): quedó en **«Moderation review triggered»**, esperando la revisión humana de HeyGen. No se parte para esquivarla: se espera o decide Santiago.
+  - Ya están hechos `timeline_fr.json` (294 anclas, 44 placas), `subs.ass` y `avatar_parte1/2`. La oferta entra a los **495 s (8:15)** y el quiz EN ya tiene `SEGUNDOS_OFERTA` = 495.
+- (plan original del VSL EN:) falta whisper del master → `timeline_fr.py` → `avatar_audio.py` → HeyGen web, cuenta de ebooks, avatar «VA FR Elias Varela VSL», Avatar 6 Estándar 720p, unos 130 créditos → `avatar_armar.py` → `subs_fr.py` → `render_fr.py`.
 
 ## Lecciones
 - **Gemini 3.8 en bloques largos (~470 palabras) puede repetir el último párrafo** al final del audio. El chequeo con whisper medium lo detecta.

@@ -108,4 +108,4 @@ Pedido de Santiago: *"Hacele los mismos pospagos que en español… hacelos exac
 - Conversación con Santiago del 11/12/2026.
 - `~/Desktop/Vidas Pasadas/frances/`.
 
-> **12/12/2026 — Pospagos pasados a TSL** (sin VSL, mismos productos) y downsells fijos en 50 %. Detalle en [[tsl-pospago]] Los VSL FR de los upsells quedan fuera de uso en Impul.
+> **12/12/2026 — Pospagos pasados a TSL** (sin VSL, mismos productos) y downsells fijos en 50 %. Detalle en [[tsl-pospago]]. Los VSL FR de los upsells quedan fuera de uso en Impul.

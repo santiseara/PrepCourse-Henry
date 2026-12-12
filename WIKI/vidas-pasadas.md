@@ -86,4 +86,4 @@ Santiago: *"Necesito que me hagas el quiz de vidas pasadas en español neutro, e
 - `quiz.astranumerica.com/vidas-passadas` recorrido entero el 06/12/2026
 - OUTPUTS/2026-12-06-quiz-vidas-pasadas-ar.html
 
-> **12/12/2026 — Pospagos pasados a TSL** (sin VSL, mismos productos) y downsells fijos en 50 %. Detalle en [[tsl-pospago]] Tiendas: tu-vida-pasada (AR) y tu-vida-pasada-latam (tachado corregido a US$).
+> **12/12/2026 — Pospagos pasados a TSL** (sin VSL, mismos productos) y downsells fijos en 50 %. Detalle en [[tsl-pospago]]. Tiendas: tu-vida-pasada (AR) y tu-vida-pasada-latam (tachado corregido a US$).

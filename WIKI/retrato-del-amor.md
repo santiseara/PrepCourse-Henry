@@ -227,4 +227,4 @@
 - ⚠️ El aviso de Panda «Pulse aquí para activar el sonido» sale en castellano. Es la configuración del player en Panda.
 - 📌 **Regla (Santiago, 8/12):** *"Cuando termines el flujo activalo, no lo dejes desactivado"*. Los embudos post-compra quedan **activos** al terminarlos y probarlos, y ya no pausados como en AR.
 
-> **12/12/2026 — Pospagos pasados a TSL** (sin VSL, mismos productos) y downsells fijos en 50 %. Detalle en [[tsl-pospago]] Tiendas: EN, HU y FR (FR: downsells pasados de $ Off a 50 %). DE sigue sin funnel.
+> **12/12/2026 — Pospagos pasados a TSL** (sin VSL, mismos productos) y downsells fijos en 50 %. Detalle en [[tsl-pospago]]. Tiendas: EN, HU y FR (FR: downsells pasados de $ Off a 50 %). DE sigue sin funnel.

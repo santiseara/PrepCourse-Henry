@@ -90,3 +90,9 @@
 - Avatar: HeyGen web (cuenta ebooks), «VA FR Elias Varela VSL», Avatar 6 Estándar 720p, 2 partes (3:55 + 3:42, 79 + 74 créditos). Pasaron moderación con el cierre suavizado (sin «si cerrás este video…», sin anclas de deuda).
 - Truco: la concatenación de `avatar_armar.py` dejaba timestamps estirados (798 s para 19 512 cuadros) → re-sellar con `setpts=N/25/TB -r 25` antes de renderizar.
 - Final: `hungaro/vsl/VSL-ELOZO-ELETEK.mp4`, 13:00, 720x1280. Oferta («hadd mondjam el, mi lesz benne leírva») en 555 s → quiz HU reconstruido con `build_idioma.py hu - 555`, falta el embed de Panda.
+
+## 12/12/2026 (noche) — Tienda HU
+- Embed Panda HU `6c8e0123…` (en `hungaro/vsl/embed-panda.txt`); quiz reconstruido con `build_idioma.py hu <iframe> 555`.
+- **Tienda `elozo-eletek-terkep.impultienda.ar`**, «Előző Életek (Vidas Pasadas)», idioma Magyar, creada a mano. Quiz pegado y verificado en vivo.
+- Ebooks HU (`hungaro/.taller/producto/build_hu.py`, molde del EN, autor Varga Gábor): principal «Karmikus adósságrendező rituálé + Előző Életeid Térképe» 5 990 (tachado 97 900) + bonos A Karmikus Kötelékek Térképe (14 900) y A Legerősebb Napjaid Naptára 2027 (10 900), todos «Listo».
+- ⚠️ Pendiente de Santiago: moneda HUF, pagos y pixel. Falta el regalo 1 (audio) igual que en EN. Ojo: el quiz nombra el producto «A Korábbi Életeid Térképe» y el ebook «Előző Életeid Térképe».

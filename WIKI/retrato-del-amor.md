@@ -178,10 +178,15 @@
   | UP4 Marta a mano 90 días | *Martha, Close at Hand: 90 Days* 14,90 | *Márta kéznél: 90 nap* 4990 | doble |
   Downsells: la mitad de cada uno, con ruleta.
 - **VSL (~60 s, Marta a cámara):** guiones en `OUTPUTS/2026-12-12-vsl-pospagos-retrato-en-hu.md` y `OUTPUTS/scripts-quiz/retrato-amor/pp/<lg>/upN.txt`. Voz Leda 3.1 con el `estilo.txt` del quiz de cada idioma.
-  - ✅ EN up1-up3 (`pp/en/voz/`). ⏳ EN up4 y los 4 HU: **se terminó la cuota gratis de la API (10/día)**, se hacen con el mismo modelo cuando se renueve.
-  - HeyGen: Santiago eligió **Avatar 6 Estándar 720p** (~170 créditos los 8); **faltan créditos** (16 en ebooks, 3 en el conector).
-  - Montaje: clon de `~/Desktop/retrato-del-amor/.pospagos-trabajo/montar_vsl.py` + placas de precio tachado/amarillo como VP.
-- **Falta:** voces → HeyGen → montaje → MP4 a Santiago para Panda → 8 páginas VP (CTA a los 30 s, precio chico) → embudo Disparar siempre, DS $ Off a la mitad, ramas conectadas, demo, **activo**. Pagos y moneda: Santiago (hoy el checkout sale en AR$ y castellano).
+  - ⛔ **Corrección de Santiago (12/12):** las voces van **siempre por AI Studio web en su Chrome**, nunca por API (las 3 que salieron por API quedaron en `pp/<lg>/voz_api/`, sin usar). Se hicieron las 8 en AI Studio: 3.1 Flash TTS Preview, modo *Text*, voz Leda, el estilo como párrafo arriba del guion; control con Whisper de que arranque y termine con el guion.
+  - 🐞 **AI Studio corta las generaciones largas a veces** (HU up3 salió 3 veces cortado en 52-66 s): se generó la segunda mitad aparte y se empalmó en la pausa después de «megy tovább.» (tono 172/160 Hz, dentro de lo que varía una misma toma).
+  - 🐞 **Mutear AI Studio:** el reproductor suena por WebAudio, no por `<audio>`. Lo que sirve es enganchar `AudioNode.prototype.connect` para que todo lo que va a `destination` pase por una ganancia 0. **No** suspender el `AudioContext` ni anular `play()`: frena la reproducción y el audio sale cortado.
+  - Voces a 1.20 con pausas apretadas (`apretar_voz.py`): EN 69/54/56/56 s, HU 68/64/65/65 s → `pp/heygen_audio/`.
+  - **HeyGen (cuenta de ebooks, Avatar 6 Estándar 720p, ~22-23 créditos c/u, ~180 los 8):** UP1 y UP3 con «RETRATO FR Martine L8 bordo», UP2 y UP4 con «L6 azul». Subida de audio: parche de `HTMLInputElement.prototype.click` + `file_upload`. Bajada: `/avatar-video/<id>/magic-edit` → «Original» → Descargar. HeyGen agrega 0,8 s al principio (se mide por correlación).
+  - **Montaje:** `.pospagos-trabajo/montar_enhu.py en|hu upN` (clon de `montar_vsl.py`): Marta con saltos de encuadre, b-roll de TikTok anclado a palabras, subtítulos, desenfoque + flecha en «Tap/Koppints», **placas de precio** (tachado blanco con raya roja al decir «worth/értéke», amarillo al decir «half/feléért»), sin b-roll en el tramo del precio, música con ducking, −14 LUFS, salida 720x1280. Finales en `~/Desktop/retrato-del-amor/ingles|hungaro/pospagos/`.
+  - 🐞 **La mitad del pool de b-roll (90 de 178) está sólo en iCloud** y `brctl download` no los baja: el montaje filtra los clips locales (34). No hay clips locales de «celular de noche» (N): esos cortes van con luna (L).
+  - **Páginas:** `OUTPUTS/scripts-vsl/pp_retrato_paginas_enhu.py en|hu [panda.json]` → 8 páginas por idioma en `.../pospagos/paginas/` (molde VP, botón a los 30 s, precio chico abajo, tachado fijo US$ 49,80/69,80/35,80/29,80 y 16 980/23 980/11 980/9980 Ft; ajustarlo al formato del `{price}` cuando Santiago ponga la moneda).
+- **Falta:** embeds de Panda (los sube Santiago) → páginas con los ids → embudo Disparar siempre, DS $ Off a la mitad, ramas conectadas, demo, **activo**. Pagos y moneda: Santiago (hoy el checkout sale en AR$ y castellano).
 
 ## Relacionado
 [[quizzes-reglas-de-armado]] · [[circulo-astral]] · [[apimart]] · [[quiz-funnel]]

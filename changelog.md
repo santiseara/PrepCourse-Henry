@@ -1,3 +1,8 @@
+## 2026-12-12 (V) — Retrato del Amor EN/HU: tiendas, ebooks y pospagos en curso
+- Tiendas `portrait-of-love` y `a-szerelem-portreja` creadas, quiz pegado y verificado en vivo; 4 ebooks en cada una (principal + 3 bonos, IA de Impul, Editorial).
+- 4 upsells «solo post-compra» por tienda, molde Vidas Pasadas (precios en `WIKI/retrato-del-amor.md`). Guiones: `OUTPUTS/2026-12-12-vsl-pospagos-retrato-en-hu.md`. Voces EN up1-3 hechas; el resto espera la cuota de la API.
+- Corrección de Santiago: tiendas en otro idioma con «(Nombre de la oferta)» en el nombre de la tienda → `WIKI/quizzes-reglas-de-armado.md` y memoria.
+
 ## 2026-12-12 (IV) — Retrato del Amor en inglés y húngaro
 - Quiz completo traducido (108 pares, `build_gen.py en|hu`): *Portrait of Love* (Martha Rivers, US$ 17,90 / salida 11,90) y *A Szerelem Portréja* (Rácz Márta, 5990 Ft / salida 3990).
 - Los 2 videos del quiz con voz Leda nativa en cada idioma (juez Gemini 10/10), subtítulos y anclas de las manos con Whisper; hoja anotada repintada (húngaro con Patrick Hand por ő/ű).

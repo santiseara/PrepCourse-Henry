@@ -212,6 +212,7 @@
 
 ## Outputs
 - [2026-12-12 — Retrato del Amor: voces del quiz en inglés y húngaro](../OUTPUTS/2026-12-12-voces-retrato-del-amor-en-hu.md) — guiones del dibujo y del mensaje + estilo de voz · ver [[retrato-del-amor]]
+- [2026-12-12 · VSL pospagos Retrato EN/HU](../OUTPUTS/2026-12-12-vsl-pospagos-retrato-en-hu.md) — 4 guiones molde Vidas Pasadas, inglés, húngaro y castellano
 - [2026-12-11 — Retrato del Amor: 5 renovaciones "una frase" (31-35)](../OUTPUTS/2026-12-11-renovaciones-una-frase-retrato-del-amor.md) — el formato del 27 (CPA $1,81, el mejor de la tanda) con 5 frases nuevas de ~10 s · ver [[retrato-del-amor]]
 - [2026-12-11 — Caza de quiz por huellas en 30 idiomas: 4 nuevas](../OUTPUTS/2026-12-11-caza-quiz-huellas-cuatro-ofertas.md) — Mapa del Nombre (10 idiomas, sin español), Oração dos Orixás (BR, R$ 39,70), Dejar de fumar con hipnosis (Livra BR + FR/IT/PL) y Volvé a Mirarme (pareja, AR) · [links](../OUTPUTS/2026-12-11-links-caza-quiz-huellas.txt) · ver [[caza-de-ofertas]]
 - [Volley Ready — análisis de Base Volley, 10 guiones y descripciones](../OUTPUTS/2026-12-10-volley-ready-analisis-y-guiones.md) — clon en inglés del vóley italiano (140 ads), tanda 1 de 10 videos (4 con avatar en pantalla dividida + 6 con voz en off) · ver [[volley-ready]]

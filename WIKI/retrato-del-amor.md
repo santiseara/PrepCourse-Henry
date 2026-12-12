@@ -161,7 +161,27 @@
 - **Hoja anotada:** `fr/papel/hoja_gen.py` (genérico de `hoja_fr.py`). Inglés con Coming Soon (*height: 5'10"*); **Coming Soon no tiene ő/ű**, así que la húngara va con **Patrick Hand** a 102 (*monogram / csillagjegy: Szűz / magasság: 178 cm / találkozás: jövő hónap 27-én*). Va **embebida** en el paquete (data URI); el resto usa los links de Recursos de la tienda ESP.
 - **Verificado:** 6 recorridos locales (dos portadas y las tres ramas en cada idioma) + el paquete final con los links reales: 0 errores, 0 desbordes, 0 imágenes rotas, todos terminan en `/checkout` con UTMs.
 - **Dónde:** `~/Desktop/retrato-del-amor/ingles/` y `.../hungaro/` (`.txt` para pegar de 1,26 y 1,34 MB, `PRUEBA.html`, voces e imagen de la hoja). Guiones de voz: `OUTPUTS/2026-12-12-voces-retrato-del-amor-en-hu.md`.
-- **Falta:** las tiendas (no se pidieron): crear a mano, pegar el `.txt` y cargar los ebooks; moneda USD/HUF en Configuración → Pagos la elige Santiago.
+- ~~Falta:~~ (hecho abajo) las tiendas (no se pidieron): crear a mano, pegar el `.txt` y cargar los ebooks; moneda USD/HUF en Configuración → Pagos la elige Santiago.
+
+### Tiendas y pospagos EN/HU (12/12/2026) · palabra clave **RETRATO EN HU**
+- **Tiendas creadas a mano** (Omitir → HTML propio), quiz pegado y **verificado en vivo**:
+  - `portrait-of-love.impultienda.ar` · nombre **Portrait of Love (Retrato del Amor)** · idioma English.
+  - `a-szerelem-portreja.impultienda.ar` · nombre **A Szerelem Portréja (Retrato del Amor)** · idioma Magyar.
+  - El paréntesis con la oferta va **sólo en el Nombre de la tienda** (regla de Santiago, 12/12); el de checkout quedó sin paréntesis.
+- **Ebooks (IA de Impul, estilo Editorial, todos «Listo»):** principal 17,90 (tachado 89,50) / 5990 Ft (tachado 29 950) + 3 bonos gratis: *Letters to Come Back to Yourself* 15,90 · *The True Connection Checklist* 10,90 · *Emotional Closure Rituals* 8,90 / *Levelek, hogy visszatalálj önmagadhoz* 5490 · *Az igazi kapcsolat ellenőrzőlistája* 3790 · *Érzelmi lezáró rituálék* 2890.
+- **Pospagos nuevos, molde Vidas Pasadas** (pedido: *"más parecidos a los de vidas pasadas, ya que esos están funcionando más"*; AR y FR no se tocan). 4 upsells «solo post-compra», contenido generándose con la IA de Impul:
+  | | EN | HU | vale (tachado) |
+  |---|---|---|---|
+  | UP1 cuaderno de Marta (21 rituales de cocina hasta el 27) | *Martha's Kitchen Notebook* 24,90 | *Márta konyhai füzete* 8490 | doble |
+  | UP2 retrato de alguien que quieras | *The Portrait of Someone You Love* 34,90 | *Annak a portréja, akit szeretsz* 11 990 | doble |
+  | UP3 corte de linaje | *The Lineage Cut* 17,90 | *A családi minta elvágása* 5990 | doble |
+  | UP4 Marta a mano 90 días | *Martha, Close at Hand: 90 Days* 14,90 | *Márta kéznél: 90 nap* 4990 | doble |
+  Downsells: la mitad de cada uno, con ruleta.
+- **VSL (~60 s, Marta a cámara):** guiones en `OUTPUTS/2026-12-12-vsl-pospagos-retrato-en-hu.md` y `OUTPUTS/scripts-quiz/retrato-amor/pp/<lg>/upN.txt`. Voz Leda 3.1 con el `estilo.txt` del quiz de cada idioma.
+  - ✅ EN up1-up3 (`pp/en/voz/`). ⏳ EN up4 y los 4 HU: **se terminó la cuota gratis de la API (10/día)**, se hacen con el mismo modelo cuando se renueve.
+  - HeyGen: Santiago eligió **Avatar 6 Estándar 720p** (~170 créditos los 8); **faltan créditos** (16 en ebooks, 3 en el conector).
+  - Montaje: clon de `~/Desktop/retrato-del-amor/.pospagos-trabajo/montar_vsl.py` + placas de precio tachado/amarillo como VP.
+- **Falta:** voces → HeyGen → montaje → MP4 a Santiago para Panda → 8 páginas VP (CTA a los 30 s, precio chico) → embudo Disparar siempre, DS $ Off a la mitad, ramas conectadas, demo, **activo**. Pagos y moneda: Santiago (hoy el checkout sale en AR$ y castellano).
 
 ## Relacionado
 [[quizzes-reglas-de-armado]] · [[circulo-astral]] · [[apimart]] · [[quiz-funnel]]

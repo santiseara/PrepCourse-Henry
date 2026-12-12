@@ -77,3 +77,10 @@
 - Deriva de sincronía: concatenar segmentos con atempo/setpts deja el audio ~4 s más largo en 13 min. `grok/alinear.py` recorta/rellena el audio de cada segmento al largo exacto de su video.
 - Resultado: `ingles/vsl/VSL-PAST-LIVES.mp4`, 13:04. Oferta a los **567 s**; quiz EN reconstruido con ese segundo.
 - HU: voz completa (v15+ con 3.8 Flash Lite, tono bajado ×0,945; cierre suavizado igual que el EN). Falta avatar HeyGen y montaje.
+
+## 12/12/2026 — Tienda EN
+- Santiago pasó el embed de Panda del VSL EN (`105c2714…`, en `ingles/vsl/embed-panda.txt`) y pidió «dejalo todo completo en la tienda».
+- Ebooks EN hechos con el molde FR (`ingles/.taller/producto/build_en.py`): Map of Past Lives (26 p.), Gift 2 The Map of Karmic Bonds (10 p.), Gift 3 The Calendar of Your Most Powerful Days 2027 (12 p.), con tapas. Ejemplo: Linda; testimonio Gift 2: Margaret.
+- **Tienda `past-lives-map.impultienda.ar`**, nombre «Past Lives (Vidas Pasadas)», idioma English, creada a mano (Omitir → HTML propio). Quiz pegado (embed + oferta 567 s) y verificado en vivo.
+- Ebooks: principal «Karmic Debt Settlement Ritual + Map of Past Lives» 17,90 (tachado 247) + bonos Gift 2 (37) y Gift 3 (27), con PDF y tapa, todos «Listo». En el precio de Impul va coma decimal (17,90; con punto queda 1790).
+- ⚠️ Pendiente de Santiago: moneda USD (hoy sale AR$), pagos y pixel. Falta el **Gift 1** (audio The Relief of the First Night en inglés): no existe todavía.

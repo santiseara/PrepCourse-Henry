@@ -38,6 +38,16 @@
 - Sitio: `~/Desktop/retrato-del-amor/quiz/` (index.html + `i/`, `v/`, `a/`, `f/`; 5,1 MB).
 - Fuentes: `OUTPUTS/scripts-quiz/retrato-amor/`, con `build_retrato.py` (cerca de 100 pares con `assert` sobre su HTML), los clips, los cuadros clave, las voces y el caminador.
 
+## Alemán — *Das Porträt der Liebe* (12/12/2026)
+- **Tienda:** `das-portrat-der-liebe.impultienda.ar` · nombre **Das Porträt der Liebe (Retrato del Amor)** · checkout «Das Porträt der Liebe» · idioma Deutsch. Creada a mano (Omitir → HTML propio). Pedido de Santiago: *solo quiz, tienda y ebooks* (sin pospagos por ahora).
+- **Oferta:** 17,90 € (salida 11,90 €), tarotista **Martha Richter**, tuteo cálido con «meine Liebe». Euros con `de-DE` (`17,90 €`).
+- **Quiz:** `OUTPUTS/scripts-quiz/retrato-amor/de/trad_de.py` (108 pares) → `build_gen.py de`. Recorrido headless sin errores hasta el checkout. Paquete: `~/Desktop/retrato-del-amor/aleman/`.
+- **Voces:** AI Studio web, 3.1 Flash TTS, Leda, estilo en alemán (`de/voz/estilo.txt`). El mensaje (recado) salió cortado a los 82 s: se generó la segunda mitad aparte y se empalmó después de «als du denkst.» (tono 205/195 Hz). Apretadas a ×1,22.
+- **Hoja anotada:** `de/papel/lineas.json` con `TAM=78` (con el tamaño por defecto «Sternzeichen: Jungfrau» chocaba con el círculo de las iniciales).
+- **Pegar sin portapapeles:** el HTML de 1,4 MB se cargó con un `<input type=file>` oculto que inyecta el panel + `file_upload`, y el setter nativo del textarea. El archivo tiene que estar dentro del proyecto (el Escritorio lo rechaza).
+- **Ebooks** (IA de Impul, Editorial): principal 17,90 (tachado 89,50) + bonos *Briefe, um zu dir selbst zurückzufinden* 15,90 · *Die Checkliste der wahren Verbindung* 10,90 · *Rituale für den emotionalen Abschluss* 8,90.
+- **Pendiente de Santiago:** moneda EUR, pagos y pixel.
+
 ## Preguntas abiertas
 - **Checkout (3/12):** `https://retrato-del-amor.impultienda.ar/checkout`, en `CONFIG.CHECKOUT`. La salida usa el mismo link hasta que haya uno propio a $11.490.
 - **Empaquetado (3/12):** `empaquetar_retrato.py` arma un solo archivo de **1,22 MB**, con las fuentes y el audio embebidos (a 40 kbps mono). Las 16 imágenes y los 6 videos van por URL de *Recursos*, porque con las imágenes adentro pesaba 1,87 MB. Se probó con URLs locales y con un recorrido entero: 0 errores, y el destino es el checkout real con UTMs. **Subidas a Recursos (3/12)** por Santiago, tienda `828ca677-…`: los links están en `recursos.json`, y el .txt final (1,23 MB) se probó con esos links reales en un recorrido entero: fotos, videos y checkout andan.

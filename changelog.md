@@ -1,5 +1,10 @@
 - 12/12/2026 — Vidas Pasadas EN/HU: el avatar del VSL pasa a Grok (Premium); tramos de 15 s, cortar pausas y ×1,2.
 
+## 2026-12-12 (VII) — Retrato del Amor en alemán
+- Quiz *Das Porträt der Liebe* (Martha Richter, 17,90 € / salida 11,90 €): 108 pares, voces Leda en AI Studio web (mensaje empalmado en dos tomas), hoja anotada, recorrido sin errores.
+- Tienda `das-portrat-der-liebe` creada a mano, quiz pegado (por input de archivo, sin portapapeles) y verificado en vivo; 4 ebooks generándose (principal + 3 bonos).
+- WIKI: sección alemana en `retrato-del-amor.md`.
+
 ## 2026-12-12 (VI) — Retrato EN/HU: pospagos terminados
 - 8 VSL de pospagos montados (`montar_enhu.py`, subtítulos largos achicados), subidos a Panda por Santiago.
 - 16 páginas (`pp_retrato_paginas_enhu.py`) cargadas en los embudos Disparar siempre de portrait-of-love y a-szerelem-portreja; ramas DS→UP siguiente; UPs 0 %, DS 50 %; probados en demo; activos.

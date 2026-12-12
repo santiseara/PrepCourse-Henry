@@ -1,3 +1,7 @@
+## 2026-12-12 (III) — Pospagos: precio chiquito abajo, botón grande (5 tiendas)
+- Corrección de Santiago aplicada en vivo a las 36 páginas UP/DS de Vidas Pasadas AR, Vidas Pasadas LATAM, Vies Antérieures, Retrato del Amor AR y Le Portrait de l'Amour: precio al final y chico, botón de aceptar grande y sin el precio. Verificado recargando.
+- Regla en `WIKI/embudo-vsl-post-pago.md`; script `OUTPUTS/scripts-vsl/pp_precio_chico.js`.
+
 ## 2026-12-12 (II) — Vies Antérieures: embudo de pospagos FR activo
 - 4 upsells creados en ta-vie-anterieure (US$, tapa + PDF), funnel «Disparar siempre» con las 8 páginas, embeds de Panda, DS al 50 % y ramas conectadas. Probado con demo y ACTIVO.
 - Corrección de Santiago: botón e info a los 30 s de llegar al pospago → `WIKI/embudo-vsl-post-pago.md` y `pp_vp_paginas_fr.py`.

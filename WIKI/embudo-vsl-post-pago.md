@@ -232,6 +232,10 @@ Primer árbol armado de punta a punta sin intervención (fuente: [registro](../O
 - **12/12/2026 — Botón e info a los 30 s de llegar al pospago.** Pedido: *"Quiero que los botones de cta y toda la info aparezca a los 30 segundos de que llegan al pospago"*.
   - Regla: el bloque CTA (tapa, título, precio y botones) aparece a los 30 s **desde que la página carga**, sin importar el video. Se acabó el delay por segundo del VSL.
   - Script: `tick(){ if (Date.now() - S.t0 >= 30000) show(); }`.
+- **12/12/2026 — Precio chiquito abajo de todo, botón de compra grande.** Pedido: *"Quiero probar de esconder un poco el precio… bien chiquito abajo de todo y que el botón de CTA… aparezca bien grande"*.
+  - Regla: en UP y DS el bloque de precio (tachado + `{price}`) va **último**, debajo del "Se cobra en la misma tarjeta", a ~11 px y en gris. El botón de aceptar va a 22 px, más alto y con un pulso suave, y **sin el precio en el texto** («Sí, quiero el cuaderno», no «… por {price}»).
+  - Aplicado en vivo el 12/12 a las 36 páginas de Vidas Pasadas AR y LATAM, Vies Antérieures, Retrato del Amor AR y FR. Transformación reutilizable: `OUTPUTS/scripts-vsl/pp_precio_chico.js` (idempotente, marca `/*precio-chico*/`). El HTML anterior de cada página quedó en `localStorage` del panel (`bk_precio_<offer-id>`).
+  - En los próximos embudos, armar las páginas ya con este formato.
 - **12/12/2026 — Tienda en US$ con oferta en €:** con descuento 0, `{compare}` sale vacío, así que el tachado se escribe fijo con el mismo formato que `{price}` («US$ 45,06»).
 
 ## Fuentes

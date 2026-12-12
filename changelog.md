@@ -1,6 +1,9 @@
 - 12/12/2026 — Vidas Pasadas EN/HU: el avatar del VSL pasa a Grok (Premium); tramos de 15 s, cortar pausas y ×1,2.
 
 
+## 2026-12-12 (noche)
+- Vidas Pasadas: tienda EN past-lives-map completa (quiz + 3 ebooks) y VSL HU terminado (HeyGen, oferta 555 s).
+
 ## 2026-12-12 (X) — Pospagos en TSL en todas las tiendas + downsells al 50 %
 - 27 upsells pasados de VSL a TSL con los mismos productos: Vidas Pasadas AR (4), LATAM (4), FR (4); Retrato EN (4), HU (4), FR (3); Emergency EN (4). Generadores `OUTPUTS/scripts-vsl/tsl_textos.py` + `tsl_pospagos_todas.py`.
 - LATAM: el precio tachado estaba en pesos con la tienda en US$ → corregido.

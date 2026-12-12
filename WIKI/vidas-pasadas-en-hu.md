@@ -84,3 +84,9 @@
 - **Tienda `past-lives-map.impultienda.ar`**, nombre «Past Lives (Vidas Pasadas)», idioma English, creada a mano (Omitir → HTML propio). Quiz pegado (embed + oferta 567 s) y verificado en vivo.
 - Ebooks: principal «Karmic Debt Settlement Ritual + Map of Past Lives» 17,90 (tachado 247) + bonos Gift 2 (37) y Gift 3 (27), con PDF y tapa, todos «Listo». En el precio de Impul va coma decimal (17,90; con punto queda 1790).
 - ⚠️ Pendiente de Santiago: moneda USD (hoy sale AR$), pagos y pixel. Falta el **Gift 1** (audio The Relief of the First Night en inglés): no existe todavía.
+
+## 12/12/2026 (noche) — VSL HU terminado
+- Voz: AI Studio web, Orus; v00–v14 en Gemini 3.8 Flash TTS, el resto en **3.8 Flash Lite TTS** (la cuota del 3.8 se agotó), con corrección de tono ×0,945 para igualar el timbre. Master 780,48 s.
+- Avatar: HeyGen web (cuenta ebooks), «VA FR Elias Varela VSL», Avatar 6 Estándar 720p, 2 partes (3:55 + 3:42, 79 + 74 créditos). Pasaron moderación con el cierre suavizado (sin «si cerrás este video…», sin anclas de deuda).
+- Truco: la concatenación de `avatar_armar.py` dejaba timestamps estirados (798 s para 19 512 cuadros) → re-sellar con `setpts=N/25/TB -r 25` antes de renderizar.
+- Final: `hungaro/vsl/VSL-ELOZO-ELETEK.mp4`, 13:00, 720x1280. Oferta («hadd mondjam el, mi lesz benne leírva») en 555 s → quiz HU reconstruido con `build_idioma.py hu - 555`, falta el embed de Panda.

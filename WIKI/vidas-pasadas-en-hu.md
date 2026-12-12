@@ -61,3 +61,10 @@
 
 ## Fuentes
 - Conversación con Santiago del 12/12/2026.
+
+## 12/12/2026 — El avatar pasa a Grok
+- HeyGen frenó la parte 2 del inglés por moderación. Santiago pagó **Grok Premium** (cuenta Ebooks Virtuales), vio un clip de prueba de Elías («quedó impecable») y pidió hacer **todo el avatar en Grok**, con más velocidad al editar.
+- Método: el guion se corta en tramos de ~45 palabras (inglés: 80; húngaro: 85 de ~36). Cada tramo es un clip de 15 s de Grok con la foto de Elías adjunta. Al editar: puntas recortadas, pausas >0,3 s cortadas a 0,2 s y ×1,2 → ~3,9 palabras/s. La voz del VSL pasa a ser la de Grok; las placas van encima con el mismo timeline (anclas por frase).
+- Scripts: `.taller/vsl/grok/cortar.py`, `procesar.py`; montaje en `.taller/vsl/plan_grok/` (copias de whisper_master, timeline_fr, subs_fr, render_fr).
+- Grok deja ~2 generaciones a la vez: ~2 min por clip → ~2 h 30 por idioma.
+- Lo de HeyGen (parte 1 en Avatar 6) queda descartado.

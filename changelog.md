@@ -1,3 +1,4 @@
+- 12/12/2026 — Vidas Pasadas EN/HU: el avatar del VSL pasa a Grok (Premium); tramos de 15 s, cortar pausas y ×1,2.
 ## 2026-12-12 (V) — Retrato del Amor EN/HU: tiendas, ebooks y pospagos en curso
 - Tiendas `portrait-of-love` y `a-szerelem-portreja` creadas, quiz pegado y verificado en vivo; 4 ebooks en cada una (principal + 3 bonos, IA de Impul, Editorial).
 - 4 upsells «solo post-compra» por tienda, molde Vidas Pasadas (precios en `WIKI/retrato-del-amor.md`). Guiones: `OUTPUTS/2026-12-12-vsl-pospagos-retrato-en-hu.md`. Voces EN up1-3 hechas; el resto espera la cuota de la API.

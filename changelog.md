@@ -1,3 +1,8 @@
+## 2026-12-12 (IV) — Retrato del Amor en inglés y húngaro
+- Quiz completo traducido (108 pares, `build_gen.py en|hu`): *Portrait of Love* (Martha Rivers, US$ 17,90 / salida 11,90) y *A Szerelem Portréja* (Rácz Márta, 5990 Ft / salida 3990).
+- Los 2 videos del quiz con voz Leda nativa en cada idioma (juez Gemini 10/10), subtítulos y anclas de las manos con Whisper; hoja anotada repintada (húngaro con Patrick Hand por ő/ű).
+- 8 recorridos con clicks reales: 0 errores, todos al checkout. Paquetes en `~/Desktop/retrato-del-amor/ingles|hungaro/`. Sección nueva en `WIKI/retrato-del-amor.md`.
+
 ## 2026-12-12 (III) — Pospagos: precio chiquito abajo, botón grande (5 tiendas)
 - Corrección de Santiago aplicada en vivo a las 36 páginas UP/DS de Vidas Pasadas AR, Vidas Pasadas LATAM, Vies Antérieures, Retrato del Amor AR y Le Portrait de l'Amour: precio al final y chico, botón de aceptar grande y sin el precio. Verificado recargando.
 - Regla en `WIKI/embudo-vsl-post-pago.md`; script `OUTPUTS/scripts-vsl/pp_precio_chico.js`.

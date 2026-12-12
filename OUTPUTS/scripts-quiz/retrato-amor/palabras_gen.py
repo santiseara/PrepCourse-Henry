@@ -1,0 +1,45 @@
+# Tiempos por palabra (Whisper alineado contra el guion) + anclas de las manos. Uso: python3 palabras_gen.py en|hu
+import sys, json, difflib, unicodedata, re
+from faster_whisper import WhisperModel
+LG=sys.argv[1]; V=f'{LG}/voz'
+def norm(s): return re.sub(r'[^a-z0-9]','',unicodedata.normalize('NFD',s.lower()).encode('ascii','ignore').decode())
+m=WhisperModel('small',device='cpu',compute_type='int8')
+PRECIO={'en':(['seventeen','dollars','and','ninety','cents.'],'$17.90.'),'hu':(['ötezer-kilencszázkilencven','forintot.'],'5990 Ft-ot.')}[LG]
+ANC={'en':{'desenho':{'VOZ_PRONTO':'There,','LAPIS_INI':'Let me start','LAPIS_FIM':'deserves.','VOLTA':'There...'},'recado':{'PRECO_T':'seventeen'}},
+     'hu':{'desenho':{'VOZ_PRONTO':'Így, most','LAPIS_INI':'Hadd kezdjem','LAPIS_FIM':'gondossággal.','VOLTA':'Így...'},'recado':{'PRECO_T':'ötezer-kilencszázkilencven'}}}[LG]
+res={}; anc={}
+for n in ['desenho','recado']:
+    segs,_=m.transcribe(f'{V}/{n}_f.wav',language=LG,word_timestamps=True,vad_filter=False)
+    W=[w for s in segs for w in s.words]
+    G=open(f'{V}/{n}.txt').read().split()
+    a=[norm(w.word) for w in W]; b=[norm(g) for g in G]
+    sm=difflib.SequenceMatcher(None,a,b,autojunk=False)
+    T=[None]*len(G); diffs=[]
+    for op,i1,i2,j1,j2 in sm.get_opcodes():
+        if op!='equal': diffs.append((op,' '.join(w.word for w in W[i1:i2]),' '.join(G[j1:j2])))
+        if op=='equal' or (op=='replace' and i2-i1==j2-j1):
+            for k in range(j2-j1): T[j1+k]=(W[i1+k].start,W[i1+k].end)
+        elif op=='replace' and i2>i1:
+            s,e=W[i1].start,W[i2-1].end; L=j2-j1
+            for k in range(L): T[j1+k]=(s+(e-s)*k/L, s+(e-s)*(k+1)/L)
+    for k in range(len(G)):
+        if T[k] is None:
+            p=next((T[j] for j in range(k-1,-1,-1) if T[j]),(0,0)); q=next((T[j] for j in range(k+1,len(G)) if T[j]),(p[1]+.3,p[1]+.3))
+            T[k]=(p[1],q[0] if q[0]>p[1] else p[1]+.2)
+    R=[{'w':g,'s':round(t[0],2),'e':round(t[1],2)} for g,t in zip(G,T)]
+    # anclas
+    for key,frase in ANC[n].items():
+        fw=frase.split(); idx=[i for i in range(len(G)) if G[i:i+len(fw)]==fw]
+        assert idx,(key,frase)
+        i=idx[0] if key!='VOLTA' else idx[-1]
+        anc[key]=R[i+len(fw)-1]['e'] if key=='LAPIS_FIM' else R[i]['s']
+    pw,pv=PRECIO
+    for i in range(len(R)):
+        if [r['w'] for r in R[i:i+len(pw)]]==pw:
+            R[i:i+len(pw)]=[{'w':pv,'s':R[i]['s'],'e':R[i+len(pw)-1]['e']}]; break
+    else:
+        if n=='recado': raise SystemExit('no encontré el precio')
+    res[n]=R
+    print(n,len(G),'palabras; diferencias con whisper:',diffs,'· fin',R[-1]['e'])
+json.dump(res,open(f'{V}/leg.json','w'),ensure_ascii=False)
+json.dump(anc,open(f'{V}/anclas.json','w')); print('anclas',anc)

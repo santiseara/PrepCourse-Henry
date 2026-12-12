@@ -45,7 +45,8 @@
   - **Falta v13..v26**, que es el final del b2, el b3 y el b4. La cuota de AI Studio web se agotó el 12/12 a las 10:08.
   - Los `b1..b4.wav` de la API quedan sin usar. `plan/master_voz.py` ya toma `v*` + `w*`.
 - ⏳ **VSL EN, avatar en HeyGen (12/12, cuenta de ebooks, avatar «VA FR Elias Varela VSL», Avatar 6 Estándar 720p):**
-  - Parte 1 (206 s): en render.
+  - Parte 1 (206 s): ✅ renderizada (69 créditos) y bajada a `plan/heygen_parte1.mp4`.
+  - ⛔ **Sin créditos (12/12, 11:15):** a la cuenta de ebooks le quedan 16 y a la del conector, 3. Faltan unos 68 para la parte 2 EN y unos 130 para el HU. Los compra Santiago.
   - Parte 2 (202 s, la de los precios y las cifras de plata): quedó en **«Moderation review triggered»**, esperando la revisión humana de HeyGen. No se parte para esquivarla: se espera o decide Santiago.
   - Ya están hechos `timeline_fr.json` (294 anclas, 44 placas), `subs.ass` y `avatar_parte1/2`. La oferta entra a los **495 s (8:15)** y el quiz EN ya tiene `SEGUNDOS_OFERTA` = 495.
 - (plan original del VSL EN:) falta whisper del master → `timeline_fr.py` → `avatar_audio.py` → HeyGen web, cuenta de ebooks, avatar «VA FR Elias Varela VSL», Avatar 6 Estándar 720p, unos 130 créditos → `avatar_armar.py` → `subs_fr.py` → `render_fr.py`.

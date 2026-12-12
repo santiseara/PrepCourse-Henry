@@ -1,5 +1,9 @@
 - 12/12/2026 — Vidas Pasadas EN/HU: el avatar del VSL pasa a Grok (Premium); tramos de 15 s, cortar pausas y ×1,2.
 
+## 2026-12-12 (VIII) — Pospagos en TSL (estructura ganadora)
+- Nueva página `WIKI/tsl-pospago.md` con la estructura de TSL que mandó Santiago (molde en `OUTPUTS/moldes/tsl-pospago-ejemplo.html`); aviso en `embudo-vsl-post-pago.md` e índice.
+- Retrato del Amor AR: los 3 upsells pasados de VSL a TSL y pegados en Impul (`tsl_retrato_ar.py`); downsells con ruleta sin tocar; probado en demo.
+
 ## 2026-12-12 (VII) — Retrato del Amor en alemán
 - Quiz *Das Porträt der Liebe* (Martha Richter, 17,90 € / salida 11,90 €): 108 pares, voces Leda en AI Studio web (mensaje empalmado en dos tomas), hoja anotada, recorrido sin errores.
 - Tienda `das-portrat-der-liebe` creada a mano, quiz pegado (por input de archivo, sin portapapeles) y verificado en vivo; 4 ebooks generándose (principal + 3 bonos).

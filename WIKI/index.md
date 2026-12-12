@@ -147,6 +147,7 @@
 - 🆕 [[welmi]] — Contador de calorías con IA (637 ads activos, 9 idiomas, 7 meses corriendo). No es para cazar: es el manual del quiz de 35 pantallas, el paywall con boleto raspable, el upsell de 1 clic y la plantilla de copy de 6 líneas repetida 233 veces.
 - 🆕 [[dip-art-hanako]] — Flores de cristal con alambre y resina UV (AR, guía PDF + 7 bonos). La DNA de sus 7 videos: dos carriles (bizop y calma), la frase firma "no te dejo sola con la técnica" y **cero cifras de dinero**. La replicamos en inglés.
 - ✅ [[embudo-vsl-post-pago]] — OTOs con VSL de avatar, downsells con ruleta, escalera por mercado, guión en 8 puntos.
+- ✅ [[tsl-pospago]] — ⭐ desde 12/12/2026 los pospagos son TSL (texto, sin VSL): carga, relato, tarjeta borrosa, 2 botones Sí, precio sólo en la línea legal del final.
 
 ## Adquisición — Meta Ads
 - ✅ [[metodo-v3]] — La estructura base: una CBO por oferta, un conjunto por tanda de 5 a 10 anuncios, renovaciones adentro, campaña de winners.

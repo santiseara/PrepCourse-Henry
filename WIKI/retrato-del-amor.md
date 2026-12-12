@@ -97,6 +97,8 @@
   - **Probado con "Compartir demo" (7/12):** UP1 (botón al minuto, $32.990) → DS1 ruleta 50 % $15.990 → UP2 (oculto a los 45 s, visible a los 70 s, $23.990) → DS2 53 % $10.990 → UP3 (botón al terminar, 48 s, $15.990) → DS3 47 % $7.990 → gracias. Todo bien.
   - **El funnel se activó solo al completarse** ("Activo"): lo pausé hasta que Santiago diga. Panda arranca en autoplay muteado con "Pulse aquí para activar el sonido".
 
+- ⭐ **12/12/2026 — Pasaron a TSL** (pedido de Santiago, estructura en [[tsl-pospago]]): los 3 upsells ya **no tienen VSL**; son texto con carga, relato, tarjeta borrosa, 2 botones «Sí» sin precio y el precio sólo en la línea legal de abajo (`{price}`, con el valor normal al lado). Los 3 downsells siguen con la ruleta. Generador `OUTPUTS/scripts-vsl/tsl_retrato_ar.py`, páginas en `OUTPUTS/scripts-vsl/tsl_retrato_ar/` y `~/Desktop/retrato-del-amor/pospagos-tsl/`. El HTML con VSL quedó en el `localStorage` del panel (`ra_ar_upN_previo_vsl`). Probado en demo: UP1 → DS1 → UP2 → DS2 → UP3 → gracias, precios $32.990 / $23.990 / $15.990.
+
 ## 🇫🇷 Versión Francia: Le Portrait de l’Amour (8/12/2026)
 - **Pedido:** *"es exactamente el mismo quiz pero en francés… los 2 videos que tiene dentro del quiz, en francés… quiero las mismas visuales. IMPORTANTE, NO CAMBIES NADA"*.
 - **Lo que cambió (lo demás quedó intacto: motor, pantallas, A/B, manos, notebook, cartas y fotos):**

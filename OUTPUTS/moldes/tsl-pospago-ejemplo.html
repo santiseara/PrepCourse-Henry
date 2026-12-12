@@ -1,0 +1,300 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+
+<!-- ═══ 1 · TOKEN DE LA COMPRA EN UN CLIC ════════════════════════════
+     Va PRIMERO en el <head>. Cuando la persona paga en el checkout, el
+     checkout la manda a esta página con "#hp=..." en la URL. Este bloque
+     guarda ese token para que el botón "Sí" pueda cobrar sin volver a
+     pedir la tarjeta. No se toca.
+     ════════════════════════════════════════════════════════════════ -->
+<script>
+(function (w) {
+  try {
+    var h = w.__hilvapay;
+    if (!h || typeof h !== 'object') { h = { token: null }; w.__hilvapay = h; }
+    var m = /(?:^#|[#&])hp=([^&]+)/.exec(w.location.hash || '');
+    if (!m) return;
+    var t = decodeURIComponent(m[1]);
+    h.token = t;
+    w.sessionStorage.setItem('hilvapay_funnel', t);
+    w.history.replaceState(w.history.state, '', w.location.pathname + w.location.search);
+  } catch (e) {}
+})(window);
+</script>
+
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Tu plan · Paso extra</title>
+<meta name="robots" content="noindex">
+<meta name="theme-color" content="#F4F7F2">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Poppins:wght@500;600;700&family=Inter:wght@400;500;600;700&display=swap">
+
+<!-- ═══ 2 · TRACKING ═════════════════════════════════════════════════
+     Acá van tu pixel y tu script de UTMs (Utmify u otro).
+     ════════════════════════════════════════════════════════════════ -->
+<!-- <script> ... pixel ... </script> -->
+<!-- <script> ... UTMs ... </script> -->
+
+<style>
+/* Paleta de ejemplo: fondo claro, verde y naranja */
+:root{
+  --fondo:#F4F7F2; --fondo2:#E8EFE4; --tarjeta:#FFFFFF;
+  --texto:#1F2A24; --texto2:#4B5A51; --suave:#8A978F;
+  --verde:#2F8F5B; --verde-osc:#1F6B42; --verde-l:rgba(47,143,91,.12);
+  --naranja:#F08A2E; --linea:rgba(31,42,36,.10);
+  --titulo:'Poppins',system-ui,sans-serif;
+}
+*{box-sizing:border-box}
+html,body{margin:0;padding:0}
+body{background:var(--fondo);color:var(--texto);font:400 16.5px/1.65 'Inter',system-ui,-apple-system,sans-serif;-webkit-font-smoothing:antialiased;overflow-x:hidden}
+p{margin:0 0 14px}
+.col{max-width:520px;margin:0 auto;padding:0 22px;position:relative;z-index:1}
+
+/* ── transición de entrada ── */
+#intro{position:fixed;inset:0;z-index:50;background:var(--fondo);display:flex;flex-direction:column;align-items:center;justify-content:center;gap:16px;transition:opacity .7s ease}
+#intro.fuera{opacity:0;pointer-events:none}
+.carga{width:64px;height:64px;border-radius:50%;border:5px solid var(--verde-l);border-top-color:var(--verde);animation:gira 1s linear infinite}
+@keyframes gira{to{transform:rotate(360deg)}}
+#intro p{font:600 16px var(--titulo);color:var(--texto2);margin:0}
+
+/* ── relato inicial (aparece línea por línea) ── */
+.relato{padding:64px 0 6px;min-height:58vh}
+.relato p{font:600 23px/1.4 var(--titulo);color:var(--texto);margin:0 0 14px;opacity:0;transform:translateY(8px);transition:opacity 1s ease,transform 1s ease}
+.relato p.on{opacity:1;transform:none}
+.relato em{font-style:normal;color:var(--verde)}
+.flecha{text-align:center;color:var(--verde);margin:20px 0 6px;font-size:14px}
+.eyebrow{font-size:12px;font-weight:700;letter-spacing:.16em;text-transform:uppercase;color:var(--naranja);margin:0 0 10px}
+.h1{font:700 32px/1.15 var(--titulo);color:var(--texto);margin:0 0 10px;letter-spacing:-.01em;text-wrap:balance}
+.bajada{font-size:17px;color:var(--texto2);margin:0 0 26px}
+
+/* ── tarjeta con el contenido "bloqueado" ── */
+.ficha{background:var(--tarjeta);border:1px solid var(--linea);border-radius:20px;padding:20px 18px 16px;box-shadow:0 18px 40px -22px rgba(31,42,36,.35)}
+.ficha .cab{display:flex;gap:14px;align-items:center}
+.icono{width:52px;height:52px;border-radius:14px;flex:none;background:var(--verde-l);display:flex;align-items:center;justify-content:center;font-size:26px}
+.ficha .cab small{display:block;font-size:11px;font-weight:700;letter-spacing:.14em;text-transform:uppercase;color:var(--verde)}
+.ficha .cab b{display:block;font:600 19px/1.25 var(--titulo);color:var(--texto)}
+.linea{position:relative;display:grid;grid-template-columns:repeat(3,1fr);margin:20px 4px 6px;text-align:center}
+.linea::before{content:'';position:absolute;left:16%;right:16%;top:7px;border-top:2px dashed var(--linea)}
+.linea div{position:relative;font-size:12.5px;font-weight:600;color:var(--texto)}
+.linea div i{display:block;width:15px;height:15px;border-radius:50%;margin:0 auto 6px;border:2px solid var(--suave);background:var(--tarjeta)}
+.linea div:nth-child(2) i{background:var(--naranja);border-color:var(--naranja)}
+.linea div:nth-child(3) i{background:var(--verde);border-color:var(--verde)}
+.linea small{display:block;font-size:11px;font-weight:400;color:var(--suave);line-height:1.3}
+.campo{border-top:1px solid var(--linea);padding:13px 0 11px}
+.campo:first-of-type{border-top:0}
+.campo small{display:block;font-size:11px;font-weight:700;letter-spacing:.14em;text-transform:uppercase;color:var(--verde-osc);margin-bottom:4px}
+.campo span{font-size:15.5px;color:var(--texto)}
+.oculto{display:inline-block;filter:blur(5px);user-select:none;background:var(--verde-l);border-radius:4px;padding:0 3px}
+.candado{display:flex;align-items:center;justify-content:center;gap:7px;margin-top:12px;font-size:13px;color:var(--verde-osc);font-weight:600}
+.escribe{display:flex;align-items:center;gap:10px;margin:16px 4px 0;font-size:15px;color:var(--texto2);min-height:26px}
+.escribe .sp{width:18px;height:18px;border:2px solid var(--verde-l);border-top-color:var(--verde);border-radius:50%;animation:gira .9s linear infinite;flex:none}
+.escribe .cur{display:inline-block;width:1px;height:18px;background:var(--verde);margin-left:1px;animation:parpa .8s steps(2) infinite;vertical-align:-3px}
+@keyframes parpa{50%{opacity:0}}
+
+/* ── cuerpo ── */
+section{padding:32px 0 0}
+.cita{margin:0;border:1px solid var(--linea);border-radius:16px;padding:16px 18px;text-align:center;font:600 18px/1.45 var(--titulo);color:var(--texto);background:var(--tarjeta)}
+.texto p{color:var(--texto2)}
+.texto b{color:var(--texto)}
+.mark{background:rgba(240,138,46,.18);color:var(--texto);font-weight:600;padding:1px 4px;border-radius:3px}
+.abre{background:var(--tarjeta);border:1px solid var(--linea);border-radius:20px;padding:4px 18px}
+.abre div{padding:15px 0;border-top:1px solid var(--linea)}
+.abre div:first-child{border-top:0}
+.abre h3{margin:0 0 3px;font:600 15px var(--titulo);color:var(--texto)}
+.abre p{margin:0;font-size:15px;color:var(--texto2);line-height:1.5}
+.abre .todo{text-align:center;color:var(--suave);font-size:13.5px}
+
+/* ── botones ── */
+.cierre{text-align:center;padding-top:30px}
+.cierre .frase{font-size:18px;color:var(--texto2);margin:0 0 6px}
+.cta-medio{padding-top:30px}
+.btn{display:block;width:100%;border:0;border-radius:14px;background:linear-gradient(180deg,#3BA56C 0%,var(--verde-osc) 100%);color:#fff;font:700 17px/1.25 'Inter',sans-serif;padding:18px;cursor:pointer;box-shadow:0 12px 26px -12px rgba(31,107,66,.7);margin-top:18px;transition:transform .15s}
+.btn:active{transform:scale(.98)}
+.no{display:block;margin:0 auto 40px;background:none;border:0;color:var(--suave);font:500 13.5px 'Inter',sans-serif;text-decoration:underline;text-underline-offset:3px;cursor:pointer;padding:6px}
+.pd{margin-top:30px;border-left:3px solid var(--naranja);padding:4px 0 4px 16px;font-size:15px;color:var(--texto2)}
+.pd b{color:var(--texto)}
+.legal{font-size:11px;color:var(--suave);text-align:center;line-height:1.55;margin:30px 0 14px}
+.fade{opacity:0;transform:translateY(14px);transition:opacity .9s ease,transform .9s ease}
+.fade.on{opacity:1;transform:none}
+@media(max-width:380px){.h1{font-size:28px}.relato p{font-size:20px}}
+</style>
+</head>
+<body>
+
+<!-- ═══ 3 · PANTALLA DE CARGA ════════════════════════════════════════
+     Aparece 1,7 segundos al entrar: da sensación de "estamos preparando
+     tu resultado" y conecta con la compra que acaba de hacer.
+     ════════════════════════════════════════════════════════════════ -->
+<div id="intro" aria-hidden="true">
+  <div class="carga"></div>
+  <p>Guardando tu plan…</p>
+</div>
+
+<main class="col">
+
+  <!-- ═══ 4 · RELATO: 3 líneas cortas que abren el deseo ═══════════ -->
+  <div class="relato" id="relato">
+    <p>Tu plan de comidas ya está listo.</p>
+    <p>Pero falta una sola cosa.</p>
+    <p>La que hace que lo cumplas: <em>la lista de compras</em>.</p>
+  </div>
+
+  <!-- ═══ 5 · TITULAR DE LA OFERTA ════════════════════════════════ -->
+  <div class="flecha fade">↓</div>
+  <p class="eyebrow fade" style="text-align:center">Espera · todavía no cierres</p>
+  <h1 class="h1 fade" style="text-align:center">Si te llevas algo más,<br>que sea esto.</h1>
+  <p class="bajada fade" style="text-align:center">Es lo que convierte un plan en algo que de verdad haces.</p>
+
+  <!-- ═══ 6 · TARJETA "BLOQUEADA" ═════════════════════════════════
+       Muestra la forma del producto con los datos clave borrosos:
+       la persona ve que existe y que es para ella, pero no lo puede leer.
+       ══════════════════════════════════════════════════════════ -->
+  <div class="ficha fade">
+    <div class="cab">
+      <span class="icono" aria-hidden="true">🛒</span>
+      <div><small>Tu semana</small><b>Lista lista para el súper</b></div>
+    </div>
+    <div class="linea">
+      <div><i></i>Hoy<small>Ya tienes tu plan</small></div>
+      <div><i></i>Sábado<small>Haces una sola compra</small></div>
+      <div><i></i>Lunes<small>Arrancas sin improvisar</small></div>
+    </div>
+    <div class="campo"><small>Cuánto vas a gastar</small><span>entre <span class="oculto">$42</span> y <span class="oculto">$55</span> por semana</span></div>
+    <div class="campo"><small>Lo que más rinde</small><span><span class="oculto">7 ingredientes</span> que usas en <span class="oculto">12 comidas</span></span></div>
+    <p class="candado">🔒 Se desbloquea al agregarlo a tu plan.</p>
+  </div>
+  <p class="escribe fade"><span class="sp"></span><span id="tipeo"></span><span class="cur"></span></p>
+
+  <!-- ═══ 7 · ARGUMENTO ═══════════════════════════════════════════ -->
+  <section class="texto fade">
+    <p>El plan te dice qué comer. La lista te dice qué comprar. Sin la lista, el martes estás frente a la heladera sin nada de lo que el plan pedía.</p>
+    <p>Por eso va aparte: <b>es lo que hace que la primera semana no se caiga</b>.</p>
+  </section>
+
+  <!-- ═══ 8 · PRIMER BOTÓN "SÍ" (a mitad de página) ═══════════════
+       Todos los botones visibles llevan data-pp-accept o data-pp-decline.
+       NO cobran solos: el script del final los conecta con los botones
+       ocultos del bloque 12.
+       ══════════════════════════════════════════════════════════ -->
+  <div class="cta-medio fade"><button type="button" class="btn" data-pp-accept>Sí, agregar mi lista de compras</button><p class="hp-mensaje" role="status" aria-live="polite"></p></div>
+
+  <!-- ═══ 9 · QUÉ INCLUYE ═════════════════════════════════════════ -->
+  <section class="fade">
+    <div class="abre">
+      <div><h3>La lista por pasillo</h3><p>Ordenada como el súper, para comprar en 20 minutos.</p></div>
+      <div><h3>Cantidades exactas</h3><p>Para la semana completa, sin que sobre ni falte.</p></div>
+      <div><h3>Cambios fáciles</h3><p>Qué reemplazar si algo no consigues o no te gusta.</p></div>
+      <div class="todo">La pieza que completa tu plan.</div>
+    </div>
+  </section>
+
+  <section class="texto fade">
+    <p class="cita">Hacer la compra bien una vez lleva veinte minutos.<br>Improvisar todos los días cansa la semana entera.</p>
+  </section>
+
+  <!-- ═══ 10 · CIERRE + SEGUNDO BOTÓN "SÍ" ═════════════════════════ -->
+  <div class="cierre fade">
+    <p class="frase">Si te quedas con una sola cosa extra, que sea saber <span class="mark">qué comprar</span>.</p>
+    <button type="button" class="btn" data-pp-accept>Sí, agregar mi lista de compras</button><p class="hp-mensaje" role="status" aria-live="polite"></p>
+  </div>
+
+  <div class="pd fade"><b>P. D.</b> — Se suma a tu plan en el mismo acceso, sin volver a poner la tarjeta.</div>
+
+  <!-- ═══ 11 · LEGAL + BOTÓN "NO, GRACIAS" ═════════════════════════
+       El "no" es chico y discreto, pero siempre visible.
+       ══════════════════════════════════════════════════════════ -->
+  <p class="legal">Precio: US$ 19,90. Pago único.<br>Al tocar el botón aceptas los Términos y Condiciones, incluido el cobro del monto indicado en esta pantalla por esta oferta adicional.</p>
+  <button type="button" class="no" data-pp-decline>No, gracias</button>
+</main>
+
+<!-- Animaciones de la página (carga, relato, aparición al hacer scroll y texto que se escribe) -->
+<script>
+(function(){
+  /* En el ejemplo, los botones aparecen siempre (sin esperar el scroll) */
+  document.querySelectorAll('.cta-medio, .cierre').forEach(function(el){ el.classList.add('on'); });
+  var lineas = document.querySelectorAll('#relato p');
+  setTimeout(function(){
+    document.getElementById('intro').classList.add('fuera');
+    lineas.forEach(function(p, i){ setTimeout(function(){ p.classList.add('on'); }, 350 + i*650); });
+  }, 1700);
+
+  var io = new IntersectionObserver(function(es){ es.forEach(function(e){ if(e.isIntersecting){ e.target.classList.add('on'); io.unobserve(e.target); } }); }, {rootMargin:'0px 0px -30px 0px', threshold:.05});
+  document.querySelectorAll('.fade').forEach(function(el){ io.observe(el); });
+
+  var frases = ['Tu lista ya está armada…', 'Ordenada por pasillo…', 'Solo falta agregarla.'];
+  var el = document.getElementById('tipeo'), fi = 0, ci = 0, borra = false;
+  (function tipea(){
+    var f = frases[fi];
+    if(!borra){ ci++; el.textContent = f.slice(0, ci); if(ci === f.length){ borra = true; return setTimeout(tipea, 1800); } }
+    else { ci--; el.textContent = f.slice(0, ci); if(ci === 0){ borra = false; fi = (fi + 1) % frases.length; } }
+    setTimeout(tipea, borra ? 22 : 55);
+  })();
+})();
+</script>
+
+<!-- ═══ 12 · BOTONES REALES DE LA PLATAFORMA DE PAGO (ocultos) ═══════
+     Esto es lo que cobra. Va escondido fuera de la pantalla.
+     - data-hilvapay-paso = el ID de ESTE paso del funnel (lo da la plataforma).
+     - aceptar = cobra en un clic y lleva al paso siguiente.
+     - rechazar = no cobra y lleva al downsell o al siguiente paso.
+     Cada página de upsell/downsell tiene UN solo bloque como este.
+     ════════════════════════════════════════════════════════════════ -->
+<div data-hilvapay-paso="ID-DEL-PASO-EN-LA-PLATAFORMA" style="position:absolute;left:-9999px;width:1px;height:1px;overflow:hidden" aria-hidden="true">
+  <button type="button" data-hilvapay-accion="aceptar" id="hp-acc">ok</button>
+  <button type="button" data-hilvapay-accion="rechazar" id="hp-dec">no</button>
+</div>
+
+<!-- ═══ 13 · PUENTE ENTRE TUS BOTONES Y LOS BOTONES REALES ════════════
+     - Al tocar cualquier botón con data-pp-accept, hace clic en el
+       botón oculto "aceptar"; con data-pp-decline, en "rechazar".
+     - Solo actúa cuando la plataforma marcó el paso como listo.
+     - Muestra debajo de cada botón los mensajes de la plataforma
+       ("procesando…", errores de pago, etc.).
+     ════════════════════════════════════════════════════════════════ -->
+<script>
+(function(){
+  var c = document.querySelector('[data-hilvapay-paso]');
+  var avisos = document.querySelectorAll('.hp-mensaje');
+  function sync(){
+    document.documentElement.setAttribute('data-hp', (c && c.getAttribute('data-hilvapay-estado')) || '');
+    var region = c && c.querySelector('.hilvapay-estado-mensaje');
+    var texto = region ? region.textContent : '';
+    for (var i = 0; i < avisos.length; i++) { if (avisos[i].textContent !== texto) avisos[i].textContent = texto; }
+  }
+  if (c && window.MutationObserver) {
+    new MutationObserver(sync).observe(c, { attributes: true, attributeFilter: ['data-hilvapay-estado'], childList: true, subtree: true, characterData: true });
+  }
+  sync();
+  document.addEventListener('click', function(ev){
+    var b = ev.target.closest && ev.target.closest('[data-pp-accept],[data-pp-decline]');
+    if (!b || b.disabled) return;
+    ev.preventDefault();
+    var estado = c ? c.getAttribute('data-hilvapay-estado') : null;
+    if (estado !== 'activo' && estado !== 'error') return;
+    var oculto = document.getElementById(b.hasAttribute('data-pp-accept') ? 'hp-acc' : 'hp-dec');
+    if (oculto) oculto.click();
+  });
+})();
+</script>
+<style>
+/* Mientras cobra, los botones se atenúan */
+html[data-hp="procesando"] [data-pp-accept], html[data-hp="procesando"] [data-pp-decline] { opacity: .6; pointer-events: none; }
+/* En producción también se usa esta regla, que esconde los botones si la persona
+   no viene de una compra (no hay a quién cobrarle). En este ejemplo está apagada
+   para que los botones se vean siempre:
+html[data-hp="sin-sesion"] [data-pp-accept], html[data-hp="sin-sesion"] [data-pp-decline] { display: none; }
+*/
+.hp-mensaje { text-align: center; font-size: 14px; line-height: 1.4; margin: 8px 0 0; }
+.hp-mensaje:empty { display: none; }
+</style>
+
+<!-- ═══ 14 · SCRIPT DE LA PLATAFORMA ═════════════════════════════════
+     Va al final. Lee el token del bloque 1, activa los botones ocultos
+     del bloque 12 y hace el cobro en un clic. Una sola vez por página.
+     ════════════════════════════════════════════════════════════════ -->
+<script src="https://pay.hilvapay.com/loader.js" defer></script>
+</body>
+</html>

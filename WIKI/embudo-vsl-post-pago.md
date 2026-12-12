@@ -1,4 +1,5 @@
 # Embudo VSL post-pago
+> ⭐ **12/12/2026 — Corrección de Santiago:** los upsells ahora van como **TSL** (texto, sin VSL, precio sólo abajo de todo). Estructura en [[tsl-pospago]].
 
 > El backend más potente: OTOs con VSL de avatar, un downsell con ruleta por cada uno, escalera de precios por mercado y el guión de OTO en 8 puntos. (fuente: RAW/2026-10-10-wiki-previa/embudo-vsl-post-pago.md)
 

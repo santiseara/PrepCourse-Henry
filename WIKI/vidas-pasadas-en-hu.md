@@ -96,3 +96,10 @@
 - **Tienda `elozo-eletek-terkep.impultienda.ar`**, «Előző Életek (Vidas Pasadas)», idioma Magyar, creada a mano. Quiz pegado y verificado en vivo.
 - Ebooks HU (`hungaro/.taller/producto/build_hu.py`, molde del EN, autor Varga Gábor): principal «Karmikus adósságrendező rituálé + Előző Életeid Térképe» 5 990 (tachado 97 900) + bonos A Karmikus Kötelékek Térképe (14 900) y A Legerősebb Napjaid Naptára 2027 (10 900), todos «Listo».
 - ⚠️ Pendiente de Santiago: moneda HUF, pagos y pixel. Falta el regalo 1 (audio) igual que en EN. Ojo: el quiz nombra el producto «A Korábbi Életeid Térképe» y el ebook «Előző Életeid Térképe».
+
+## 12/12/2026 (noche) — Pospagos EN y HU + precios HU en dólares
+- **Pospagos (molde AR, estructura TSL):** 4 upsells de texto + 4 downsells con ruleta al 50 % en `past-lives-map` y `elozo-eletek-terkep`. Funnel «Disparar siempre» en las dos, DS1→UP2, DS2→UP3, DS3→UP4 en las dos ramas, ambos **ACTIVOS**. Páginas: `OUTPUTS/scripts-vsl/tsl_textos_vp2.py` + `tsl_vp2.py` (UP) y `pp_vp_ds_en_hu.py` (DS) → `{ingles,hungaro}/pospagos/paginas/`. PDFs: `pp_vp_pdfs_en/hu.py`, tapas `pp_vp_tapas_en/hu.py`.
+- **Productos EN:** Master Salim's Notebook 24,90 (49,80) · Your Family's Account 34,90 (69,80) · The Lineage Cut 17,90 (35,80) · Elías, Every Day 15,90 (31,80).
+- **⚠️ Corrección de Santiago (12/12):** las tiendas están en **Multidivisa con base US$**: el precio se carga **en dólares** y el comprador ve la conversión a su moneda. Yo había cargado 5990 «Ft» y el checkout cobraba **US$ 5,990**. Convertido a 340,58 Ft/US$ (open.er-api, 12/12) y redondeado a ,90: principal **17,90** (tachado 287,90), bonos 43,90 y 31,90, upsells **24,90 / 34,90 / 17,90 / 14,90** (tachados 49,80 / 69,80 / 35,80 / 29,80). El tachado de las páginas UP también pasó a US$.
+- `{price}` de Impul sale con coma («US$ 24,90») también en inglés: el tachado escrito a mano va igual, con coma.
+- Pendiente: **Retrato del Amor HU (`a-szerelem-portreja`) tiene el mismo error** (US$ 5,990), y el tachado de sus páginas UP está en Ft. El quiz HU dice 5990 Ft; con US$ 17,90 el comprador ve ≈ 6100 Ft.

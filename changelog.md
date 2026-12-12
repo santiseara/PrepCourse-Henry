@@ -1,3 +1,8 @@
+## 2026-12-12 — Vies Antérieures: los 4 VSL de pospagos en francés, terminados
+- Voz Orus de los 4, avatar de Elías en HeyGen (Estándar, 81 créditos) y montaje 720x1280: `~/Desktop/Vidas Pasadas/frances/pospagos/vsl/`.
+- Scripts de montaje: `OUTPUTS/scripts-vsl/pp_vp_vsl_fr/`. Páginas regeneradas con el segundo del botón (`delays.json`).
+- WIKI `vies-anterieures-fr.md` → «Pospagos FR» al día. Falta: embeds de Panda → productos y embudo en ta-vie-anterieure.
+
 ## 2026-12-11 (VIII) — Vies Antérieures: pospagos FR en curso
 - Guiones de los 4 VSL de upsell en francés: `OUTPUTS/2026-12-11-vsl-pospagos-vies-anterieures-FR.md`.
 - 8 páginas UP/DS en francés: `OUTPUTS/scripts-vsl/pp_vp_paginas_fr.py`.

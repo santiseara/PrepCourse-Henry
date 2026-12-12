@@ -76,12 +76,16 @@ Pedido de Santiago: *"Hacele los mismos pospagos que en español… hacelos exac
 
   Los DS van al 50 %, como en el AR.
 - ✅ Guiones FR: `OUTPUTS/2026-12-11-vsl-pospagos-vies-anterieures-FR.md`, partidos en tramos en `frances/.taller/pospagos/voz/`.
-- ⏳ Voz Orus 3.8: ya están los tramos up1_0 a up1_2. El resto se cortó por la cuota diaria, que se acabó en la API y también en AI Studio web; se renueva a las ~5 AM de Argentina. Sigue con `voz/sig.sh upN_k` después de cada descarga.
-  - 11/12, 19:25: el VSL 1 ya tiene master (`voz/master.py up1`, 61 s, verificado con whisper). Hoy no quedó cuota gratis en ningún modelo de voz de Google (3.8, 3.1, 2.5 Flash y 2.5 Pro). Santiago: *"Bueno, espera y hacelo"*. Sigue el 12/12 a las 5 AM con el 3.8: voz → HeyGen → montaje → carpeta `frances/pospagos/vsl/`.
+- ✅ Voz Orus 3.8 de los 4 (`voz/upN_master.wav`, 55 a 62 s, verificada con whisper). Salió de AI Studio web en el navegador de Santiago, que dejaba pasar 1 a 3 generaciones por vez con la cuota agotada.
+- ✅ **4 VSL FR terminados** (12/12, madrugada): `frances/pospagos/vsl/VSL-UP1-FR.mp4` … `VSL-UP4-FR.mp4`, 720x1280.
+  - Avatar «VP OTO Elias Varela» (el mismo de los OTO AR), Avatar 6 Estándar, cuenta de ebooks: 81 créditos los 4. HeyGen agrega 0,8 s al principio y el script lo compensa.
+  - Montaje con `OUTPUTS/scripts-vsl/pp_vp_vsl_fr/` (`whisper.py` → `alinear.py` → `montar.py upN`). El b-roll va por frase según `cues.json`, que mezcla fotos de `.taller/vsl/broll`, fotos del PDF de cada upsell y la tapa FR del producto cuando se lo presenta.
+  - El precio tachado sale en blanco con raya roja y el rebajado en amarillo, arriba de la cabeza. Los subtítulos van en mayúsculas al ~75 % de la altura.
+  - Botón de las páginas en `paginas/delays.json` (cuando dice el precio rebajado): 53 / 55 / 45 / 49 s.
 - ✅ 8 páginas FR: `frances/pospagos/paginas/` (generadas con `OUTPUTS/scripts-vsl/pp_vp_paginas_fr.py`). Faltan los embeds de Panda: se pasan con `panda.json`, y los segundos del CTA van en `delays.json`.
 - ✅ PDFs FR: los 4 traducidos completos (12.400 a 16.600 palabras cada uno) y renderizados con el mismo diseño que los AR, con sus fotos: `frances/producto/pospagos/` (52, 58, 57 y 67 páginas). Generador: `OUTPUTS/scripts-vsl/pp_vp_pdfs_fr.py` (lee `.taller/pospagos/pdf/upN_fr.md`). Adaptaciones: el mate pasa a ser una infusión de hierbas secas, el colectivo un bus y el kiosco un tabac.
 - ✅ Tapas FR de los 4 upsells (mismo molde que las tapas FR): `frances/producto/pospagos/tapa - ….jpg`, armadas con `frances/.taller/producto/tapas_upsells.py`.
-- ⏳ Después: avatar en HeyGen → montaje 720x1280 → Santiago los sube a Panda → productos y embudo en ta-vie-anterieure → probar con «Compartir demo» → dejarlo ACTIVO.
+- ⏳ Después: Santiago sube los 4 VSL a Panda y pasa los embeds (`panda.json`) → productos y embudo en ta-vie-anterieure → probar con «Compartir demo» → dejarlo ACTIVO.
 
 ## Relacionado
 [[vidas-pasadas]] · [[vidas-pasadas-vsl]] · [[frances-nativo]] · [[quizzes-reglas-de-armado]] · [[vsl-reglas-de-armado]]

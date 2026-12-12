@@ -1,5 +1,8 @@
 - 12/12/2026 — Vidas Pasadas EN/HU: el avatar del VSL pasa a Grok (Premium); tramos de 15 s, cortar pausas y ×1,2.
 
+
+## 2026-12-12 (IX) — Caza de quiz y landings
+- 38 frases nuevas (quiz EN/ES/PT y landing en 6 idiomas) por la Biblioteca sin ventana; 5 ofertas pasan el filtro: `OUTPUTS/2026-12-12-caza-quiz-y-landings-cinco-ofertas.md` + links `.txt`. Dominios sumados a `.ofertas-quemadas.txt`.
 ## 2026-12-12 (tarde)
 - Vidas Pasadas EN: VSL terminado (Grok + final en HeyGen con voz clonada); oferta 567 s. HU: voz lista.
 

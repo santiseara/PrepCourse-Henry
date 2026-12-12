@@ -1,0 +1,58 @@
+# Vidas Pasadas en inglés y en húngaro
+
+> La oferta argentina de [[vidas-pasadas]] clonada a **inglés (EE. UU., US$ 17,90)** y a **húngaro (5 990 Ft)**: el quiz y el VSL. Es el mismo molde que [[vies-anterieures-fr]]. Palabra clave para retomarla: **PAST LIVES** (o **ELŐZŐ ÉLETEK**). Pedido de Santiago el 12/12/2026: «el quiz y el VSL, todo traducido a la perfección; el VSL te lo paso a Panda y vos ponés el embed».
+
+## Ideas clave
+- **Qué entra:** solo el quiz y el VSL. Tienda, ebooks y pospagos no entran en este pedido.
+- **Inglés:**
+  - Precio US$ 17,90, elegido por Santiago. El stack tachado es US$ 338 (247 + 27 + 37 + 27), un −95 %.
+  - No hay cuotas: donde el AR dice «tres cuotas con Mercado Pago», el EN dice «less than a single dinner out».
+  - Testimonios: Teresa de Morón pasa a ser **Theresa, from Ohio**; Mirta de La Plata, **Margaret, retired schoolteacher from Tennessee**. Norma queda igual y don Salim pasa a ser **Master Salim**.
+  - La plata del relato: 3 800 US$ que debía un cliente y una herencia de 74 000 US$. La espera del cardiólogo es «through her insurance».
+- **Húngaro:**
+  - Precio 5 990 Ft. El stack tachado es 134 700 Ft (97 900 + 10 900 + 14 900 + 10 900), un −96 %.
+  - **Elías pasa a ser Varga Gábor**, pedido de Santiago: «un nombre más conocido de ahí». El avatar es el mismo.
+  - Testimonios: Teresa pasa a ser **Teréz Debrecenből**, Mirta pasa a ser **Margit, nyugdíjas tanítónő Szegedről** y Norma pasa a ser **Ilona**. Don Salim es **Salim mester**.
+  - La plata: másfél millió forint y una herencia de huszonnyolc millió forint. El turno del cardiólogo es «TB-s időpont».
+  - Va en tegezés, con comillas húngaras „…”.
+  - El producto se llama **A Korábbi Életeid Térképe**, igual en la voz, las placas y el quiz.
+- **Guiones:** tienen **el mismo número de párrafos y de oraciones por párrafo** que el AR (controlado bloque por bloque). Eso permite trasladar el montaje con `timeline_fr.py`.
+
+## Archivos
+- Quiz: `OUTPUTS/scripts-quiz/vidas-pasadas/build_idioma.py en|hu [iframe.txt] [segundos_oferta]`.
+  - Salida EN: `~/Desktop/Vidas Pasadas/ingles/landing/quiz-past-life.html`.
+  - Salida HU: `~/Desktop/Vidas Pasadas/hungaro/landing/quiz-elozo-elet.html`.
+  - Cada uno queda también como `PEGAR-EN-IMPULTIENDA.txt`.
+- VSL: `~/Desktop/Vidas Pasadas/{ingles,hungaro}/.taller/vsl/`.
+  - `voz/b1..b6.txt` son los guiones.
+  - `placas.json` y `placas_ancla.json` son los textos de las placas y la frase donde entra cada una.
+  - `plan/` tiene los scripts del FR adaptados.
+- Herramientas: `OUTPUTS/scripts-vsl/vp_idiomas/`.
+  - `generar_api.sh`: TTS por bloques.
+  - `chequeo.py`: whisper medium contra el guion, marca lo que sobra y lo que falta.
+  - `timbre.py`: tono medio y espectro, para comparar tomas.
+  - `voz/web/sign.sh`: asigna las descargas de AI Studio en orden.
+
+## Estado (12/12/2026, mediodía)
+- ✅ Guiones EN y HU escritos y revisados.
+- ✅ Quizzes EN y HU construidos, con control de que no quede castellano. Falta el embed de Panda y `SEGUNDOS_OFERTA`: es el segundo del VSL donde dice «let me tell you what will be written inside it» / «hadd mondjam el, mi lesz benne leírva».
+- ✅ Placas EN y HU renderizadas (44 cada una).
+- ✅ **Voz EN completa:** 6 bloques por API, Orus con `gemini-3.8-flash-tts`, cobertura de whisper 98–99 % y sin repeticiones. El master dura 704,9 s.
+- ⏳ **Voz HU, en curso.**
+  - Primero salieron los bloques 1–4 por API (el b1 tenía el último párrafo repetido y se cortó) y el 5–6 en 11 tramos web.
+  - Al compararlos, los tramos cortos de AI Studio daban unos 10 Hz más de tono que los bloques largos de la API. Por la regla de Santiago («que sea la misma voz; si es distinta, hacela de 0»), **se rehace todo el HU en tramos cortos de AI Studio**.
+  - Llevo `web/v00..v12` de 27, más `web/w00..w10` (los bloques 5–6).
+  - **Falta v13..v26**, que es el final del b2, el b3 y el b4. La cuota de AI Studio web se agotó el 12/12 a las 10:08.
+  - Los `b1..b4.wav` de la API quedan sin usar. `plan/master_voz.py` ya toma `v*` + `w*`.
+- ⏳ **VSL EN:** falta whisper del master → `timeline_fr.py` → `avatar_audio.py` → HeyGen web, cuenta de ebooks, avatar «VA FR Elias Varela VSL», Avatar 6 Estándar 720p, unos 130 créditos → `avatar_armar.py` → `subs_fr.py` → `render_fr.py`.
+
+## Lecciones
+- **Gemini 3.8 en bloques largos (~470 palabras) puede repetir el último párrafo** al final del audio. El chequeo con whisper medium lo detecta.
+- **Los tramos cortos (≤85 palabras) salen más cantados y algo más agudos** que los bloques largos. En una misma voz no hay que mezclar tramos largos y cortos.
+- La cuota de AI Studio web también se termina: hoy fueron unas 24 generaciones.
+
+## Relacionado
+[[vidas-pasadas]] · [[vidas-pasadas-vsl]] · [[vies-anterieures-fr]] · [[quizzes-reglas-de-armado]] · [[vsl-reglas-de-armado]]
+
+## Fuentes
+- Conversación con Santiago del 12/12/2026.

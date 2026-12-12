@@ -1,5 +1,9 @@
 - 12/12/2026 — Vidas Pasadas EN/HU: el avatar del VSL pasa a Grok (Premium); tramos de 15 s, cortar pausas y ×1,2.
 
+## 2026-12-12 (tarde)
+- Vidas Pasadas EN: VSL terminado (Grok + final en HeyGen con voz clonada); oferta 567 s. HU: voz lista.
+
+
 ## 2026-12-12 (VIII) — Pospagos en TSL (estructura ganadora)
 - Nueva página `WIKI/tsl-pospago.md` con la estructura de TSL que mandó Santiago (molde en `OUTPUTS/moldes/tsl-pospago-ejemplo.html`); aviso en `embudo-vsl-post-pago.md` e índice.
 - Retrato del Amor AR: los 3 upsells pasados de VSL a TSL y pegados en Impul (`tsl_retrato_ar.py`); downsells con ruleta sin tocar; probado en demo.

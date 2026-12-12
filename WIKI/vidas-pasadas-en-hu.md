@@ -68,3 +68,12 @@
 - Scripts: `.taller/vsl/grok/cortar.py`, `procesar.py`; montaje en `.taller/vsl/plan_grok/` (copias de whisper_master, timeline_fr, subs_fr, render_fr).
 - Grok deja ~2 generaciones a la vez: ~2 min por clip → ~2 h 30 por idioma.
 - Lo de HeyGen (parte 1 en Avatar 6) queda descartado.
+
+## 12/12/2026 (tarde) — VSL EN terminado
+- Grok se quedó sin créditos en el clip 58 de 80 (se renuevan el 19/12). Santiago: «hacé lo que falta con HeyGen y unilo».
+- Final (tramos 58-79) en HeyGen web (cuenta ebooks), Avatar 6 Estándar 720p, con la **voz de Grok clonada** en HeyGen («Elias EN Grok», muestra de 150 s de los clips).
+- HeyGen frenó por moderación el cierre tal cual (2 veces). Santiago: «decí algo distinto para que no lo bloqueen». Se sacaron las promesas con plazo (7/30/90 días, «tu vida cambia por completo»), la urgencia falsa («mañana puede no haber lugar»), el ancla de «no te cobro 150 / 50» y «vi tu deuda». Precio, regalos y garantía quedan. Pasó la moderación (79 créditos).
+- Bug del runner de Grok: al mandar el clip siguiente a veces anotaba el chat del anterior → dos números con el mismo video. Arreglo: exigir chat id nuevo y bajar sólo chats con un único video.
+- Deriva de sincronía: concatenar segmentos con atempo/setpts deja el audio ~4 s más largo en 13 min. `grok/alinear.py` recorta/rellena el audio de cada segmento al largo exacto de su video.
+- Resultado: `ingles/vsl/VSL-PAST-LIVES.mp4`, 13:04. Oferta a los **567 s**; quiz EN reconstruido con ese segundo.
+- HU: voz completa (v15+ con 3.8 Flash Lite, tono bajado ×0,945; cierre suavizado igual que el EN). Falta avatar HeyGen y montaje.

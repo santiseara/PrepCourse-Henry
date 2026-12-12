@@ -1,3 +1,7 @@
+## 2026-12-12 (II) — Vies Antérieures: embudo de pospagos FR activo
+- 4 upsells creados en ta-vie-anterieure (US$, tapa + PDF), funnel «Disparar siempre» con las 8 páginas, embeds de Panda, DS al 50 % y ramas conectadas. Probado con demo y ACTIVO.
+- Corrección de Santiago: botón e info a los 30 s de llegar al pospago → `WIKI/embudo-vsl-post-pago.md` y `pp_vp_paginas_fr.py`.
+
 ## 2026-12-12 — Vies Antérieures: los 4 VSL de pospagos en francés, terminados
 - Voz Orus de los 4, avatar de Elías en HeyGen (Estándar, 81 créditos) y montaje 720x1280: `~/Desktop/Vidas Pasadas/frances/pospagos/vsl/`.
 - Scripts de montaje: `OUTPUTS/scripts-vsl/pp_vp_vsl_fr/`. Páginas regeneradas con el segundo del botón (`delays.json`).

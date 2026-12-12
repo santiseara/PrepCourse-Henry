@@ -228,6 +228,12 @@ Primer árbol armado de punta a punta sin intervención (fuente: [registro](../O
 - **"Conectar a una existente…" no ofrece los ancestros de esa rama** (ni la oferta propia). Ojo al leer los `<select>`: los de un nodo recién creado aparecen antes que los del nodo hermano, y es fácil confundir las ramas.
 - **Producto de upsell nuevo:** Diseño de ebooks → "Agregar upsell (n/4)" con precio, precio original y "solo post-compra"; los dos inputs ocultos de la tarjeta son portada (`image/*`) y PDF (`application/pdf`). Portada rápida y con el mismo estilo: el mockup de otro upsell de la tienda con el título tapado (relleno fila por fila con el degradé de la tapa) y reescrito.
 
+## Correcciones de Santiago
+- **12/12/2026 — Botón e info a los 30 s de llegar al pospago.** Pedido: *"Quiero que los botones de cta y toda la info aparezca a los 30 segundos de que llegan al pospago"*.
+  - Regla: el bloque CTA (tapa, título, precio y botones) aparece a los 30 s **desde que la página carga**, sin importar el video. Se acabó el delay por segundo del VSL.
+  - Script: `tick(){ if (Date.now() - S.t0 >= 30000) show(); }`.
+- **12/12/2026 — Tienda en US$ con oferta en €:** con descuento 0, `{compare}` sale vacío, así que el tachado se escribe fijo con el mismo formato que `{price}` («US$ 45,06»).
+
 ## Fuentes
 - RAW/2026-10-10-wiki-previa/embudo-vsl-post-pago.md (página de la wiki previa, actualizada el 2026-08-10)
 - Fuentes originales citadas (todavía no están en este cerebro): RAW/formacion/lecciones/creando-embudo-vsl-post-pago-criminal.md, RAW/formacion/lecciones/vsl-con-heygen.md, RAW/prompts/prompt-vsl-oto-post-purchase.md, RAW/formacion/lecciones/crea-un-gpt-personalizado-para-sumar-a-tu-oferta.md

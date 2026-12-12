@@ -62,7 +62,7 @@ Los scripts están en `~/Desktop/Vidas Pasadas/frances/.taller/vsl/plan/`.
   - En el checkout la moneda está en AR$ y el texto en castellano: moneda EUR, pagos y pixel los configura él.
   - Subir el MP4 del Cadeau 1.
 
-## Pospagos FR (en curso, 11/12/2026)
+## Pospagos FR (activo desde el 12/12/2026)
 Pedido de Santiago: *"Hacele los mismos pospagos que en español… hacelos exactamente igual para el francés, armame los VSL y te los paso a Panda"*.
 - **Molde:** las 8 páginas y los 4 VSL del embudo AR «Disparar siempre» (UP1 → UP4, cada uno con su DS de ruleta). Están extraídos en `~/Desktop/Vidas Pasadas/.taller/pospagos-ar/` (HTML, VSL, transcripciones y los 4 PDF en `pdf/`).
 - **Precios FR** (en proporción a 14,90 €):
@@ -85,7 +85,21 @@ Pedido de Santiago: *"Hacele los mismos pospagos que en español… hacelos exac
 - ✅ 8 páginas FR: `frances/pospagos/paginas/` (generadas con `OUTPUTS/scripts-vsl/pp_vp_paginas_fr.py`). Faltan los embeds de Panda: se pasan con `panda.json`, y los segundos del CTA van en `delays.json`.
 - ✅ PDFs FR: los 4 traducidos completos (12.400 a 16.600 palabras cada uno) y renderizados con el mismo diseño que los AR, con sus fotos: `frances/producto/pospagos/` (52, 58, 57 y 67 páginas). Generador: `OUTPUTS/scripts-vsl/pp_vp_pdfs_fr.py` (lee `.taller/pospagos/pdf/upN_fr.md`). Adaptaciones: el mate pasa a ser una infusión de hierbas secas, el colectivo un bus y el kiosco un tabac.
 - ✅ Tapas FR de los 4 upsells (mismo molde que las tapas FR): `frances/producto/pospagos/tapa - ….jpg`, armadas con `frances/.taller/producto/tapas_upsells.py`.
-- ⏳ Después: Santiago sube los 4 VSL a Panda y pasa los embeds (`panda.json`) → productos y embudo en ta-vie-anterieure → probar con «Compartir demo» → dejarlo ACTIVO.
+- ✅ **Embudo FR ACTIVO (12/12/2026)** en ta-vie-anterieure: funnel «Disparar siempre» `5b46e41a…`.
+  - **Productos:** 4 upsells «solo post-compra» con tapa y PDF FR. La tienda cobra en **US$** (el principal está a US$16.06 = 14,90 €), así que van al mismo cambio:
+
+    | Upsell | Precio | Tachado |
+    |---|---|---|
+    | UP1 | US$ 22,53 | 45,06 |
+    | UP2 | US$ 31,15 | 62,30 |
+    | UP3 | US$ 16,06 | 32,12 |
+    | UP4 | US$ 13,90 | 27,81 |
+
+  - **Ofertas:** los UP van sin descuento y los DS al 50 % (la ruleta cae en 50 %). DS1 → UP2, DS2 → UP3 y DS3 → UP4 en las dos ramas.
+  - **Páginas:** las 8 están pegadas en HTML propio, con los embeds de Panda de Santiago. El tachado está fijo en US$, porque con descuento 0 `{compare}` no muestra nada.
+  - **Botón:** aparece a los **30 s de llegar a la página** (pedido de Santiago).
+  - **Prueba:** recorrí el árbol entero con «Compartir demo» (rechazar → DS → UP siguiente, aceptar → UP siguiente, total y descargas OK).
+  - **Pendiente de Santiago:** el cartel de sonido de Panda sale en español («Pulse aquí…»; hay que pasar el player a francés), y la página de gracias de Impul también sale en español.
 
 ## Relacionado
 [[vidas-pasadas]] · [[vidas-pasadas-vsl]] · [[frances-nativo]] · [[quizzes-reglas-de-armado]] · [[vsl-reglas-de-armado]]

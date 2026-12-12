@@ -9,6 +9,7 @@ PANDA = json.load(open(sys.argv[1])) if len(sys.argv) > 1 else {}
 AR_VID = {1:'ff14527a-946a-428e-9101-ab69864dbb04', 2:'60140b69-75c7-46e1-95e7-e557d17d3fbd',
           3:'3c211ad9-56dc-4ad9-9fb5-0d898eb82c79', 4:'0962b2e3-48a8-4da8-9d7e-2c0e7960236c'}
 DELAY = {1:46, 2:47, 3:42, 4:45}   # se recalcula con los VSL franceses (segundo en que aparece el precio)
+TACH_US = {1:'US$ 45,06', 2:'US$ 62,30', 3:'US$ 32,12', 4:'US$ 27,81'}   # la tienda FR cobra en US$ (14,90 € = US$16.06)
 DELAY_FR = json.load(open(os.path.join(OUT, 'delays.json'))) if os.path.exists(os.path.join(OUT, 'delays.json')) else {}
 
 COMUN = [
@@ -79,11 +80,19 @@ for n in range(1, 5):
         if a in t: t = t.replace(a, b)
     t = sub1(t, r'<h1>.*?</h1>', '<h1>' + (H1_FR.get(n) or u['h1'][1]) + '</h1>', f)
     for k in ('s', 'ln', 'yes', 'no'): t = rep(t, u[k][0], u[k][1], f)
+    t = t.replace(u['s'][1], TACH_US[n])   # la tienda cobra en US$: el tachado sale de la tienda
     vid = PANDA.get(f'up{n}', f'PANDA_UP{n}')
     t = t.replace(AR_VID[n], vid)
     t = rep(t, f'CTA_DELAY_SEC = {DELAY[n]}', f'CTA_DELAY_SEC = {DELAY_FR.get(f"up{n}", DELAY[n])}', f)
     t = rep(t, f"MEMO = 'vp_up{n}_cta'", f"MEMO = 'va_up{n}_cta'", f)
     t = t.replace(f'__empUp{n}', f'__vaUp{n}')
+    # Santiago 12/12: botón e info a los 30 s de llegar a la página, mire o no el video
+    t = rep(t, """ function tick(){
+  if (S.got) { if (S.t >= CTA_DELAY_SEC) show(); }
+  else if (S.play0) { if (Date.now() - S.play0 >= CTA_DELAY_SEC * 1000) show(); }
+  if (!S.play0 && Date.now() - S.t0 > (CTA_DELAY_SEC + 20) * 1000) show();""",
+           """ function tick(){
+  if (Date.now() - S.t0 >= CTA_DELAY_SEC * 1000) show();""", f)
     open(os.path.join(OUT, f), 'w').write(t)
     d = DS[n]; f = f'DS{n}.html'; t = open(os.path.join(SRC, f)).read()
     for a, b in COMUN + PASO:

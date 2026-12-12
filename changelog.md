@@ -1,6 +1,12 @@
 - 12/12/2026 — Vidas Pasadas EN/HU: el avatar del VSL pasa a Grok (Premium); tramos de 15 s, cortar pausas y ×1,2.
 
 
+## 2026-12-12 (X) — Pospagos en TSL en todas las tiendas + downsells al 50 %
+- 27 upsells pasados de VSL a TSL con los mismos productos: Vidas Pasadas AR (4), LATAM (4), FR (4); Retrato EN (4), HU (4), FR (3); Emergency EN (4). Generadores `OUTPUTS/scripts-vsl/tsl_textos.py` + `tsl_pospagos_todas.py`.
+- LATAM: el precio tachado estaba en pesos con la tienda en US$ → corregido.
+- Regla nueva (Santiago): **downsell siempre 50 %**. Retrato FR y Emergency pasados de `$ Off` a 50 % y ruedas (52/53/55/47) a 50; las otras 20 verificadas. WIKI: `tsl-pospago.md`, `embudo-vsl-post-pago.md`, `vidas-pasadas.md`, `vies-anterieures-fr.md`, `retrato-del-amor.md`.
+- Los 7 funnels quedan ACTIVOS. Retrato DE sigue sin funnel.
+
 ## 2026-12-12 (IX) — Caza de quiz y landings
 - 38 frases nuevas (quiz EN/ES/PT y landing en 6 idiomas) por la Biblioteca sin ventana; 5 ofertas pasan el filtro: `OUTPUTS/2026-12-12-caza-quiz-y-landings-cinco-ofertas.md` + links `.txt`. Dominios sumados a `.ofertas-quemadas.txt`.
 ## 2026-12-12 (tarde)

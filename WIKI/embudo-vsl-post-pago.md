@@ -118,7 +118,7 @@ La plataforma es **Impultienda** (confirmado en `mentoria-2026-06-07`, donde apa
 
 **Cada downsell es una página con una ruleta de descuento.** La persona gira, la ruleta frena en su descuento y recién ahí aparece el botón de pago. La ruleta reemplaza al delay del video.
 
-- **Un descuento distinto en cada downsell**, por ejemplo **50% · 53% · 47% · 45%**. Con cuatro pantallas iguales al 50%, en la segunda la persona se da cuenta de que está arreglado.
+- ~~Un descuento distinto en cada downsell (50 · 53 · 47 · 45 %)~~ **Corregido por Santiago (12/12/2026): el downsell es SIEMPRE 50 %, en todos. «Nada más, no le pongas más».** Lo que cambia entre pantallas es la rueda (otros valores alrededor), no el premio: `GANA = 50` y descuento `% Off` 50 en Impul. Ver [[tsl-pospago]].
 - **Cada pantalla tiene su propia rueda.** Solo en el primer downsell el premio es el máximo de la rueda. En los demás hay valores más altos que no le tocan.
 - **Nunca resaltes el número ganador** con tamaño o color: lo delata antes de girar.
 - Los precios se redondean **hacia abajo** a dólar entero, así el descuento real siempre es igual o mayor al que se anuncia (37 → 18 USD es 51,4%, y se anuncia 50%).

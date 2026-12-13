@@ -1,6 +1,12 @@
 ## 2026-12-13 (III) — Regla: los videos los sube Claude al Drive, siempre
 - Corrección de Santiago: nunca más "arrastralos vos". Primero calidad completa por Drive web; si pasa 10 MB, se recomprime lo justo y se sube. WIKI: `como-trabajar-con-santiago.md`.
 
+
+## 2026-12-13 · Emergency Medicine FR: EM01-EM10 en francés
+- 10 videos copia exacta de EM01-EM10 (mismo b-roll detectado plano por plano), voz Orus FR (3.8 Flash TTS), precio 97 € → 19,90 €. Subidos a `Ebook Emergency Medicine (FR) / Videos terminados`.
+- Nuevo: `OUTPUTS/2026-12-13-guiones-emergency-medicine-FR.md`, scripts `em_edit_fr.py`, `em_voz_fr.py`, `em_gfx_fr.py`, `em_planes_fr.json`.
+- WIKI/guiones-y-anuncios.md: clonar a otro idioma desde el MP4 terminado; voz FR del 3.8 sin ×1,20.
+
 ## 2026-12-13 (II) — Retrato del Amor AR: 10 renovaciones «una frase» largas (36-45)
 - 10 guiones (20-40 s, una apertura distinta por video) → voces Leda en AI Studio web (3.1, y 3.8 cuando se cortó la cuota) → HeyGen, cuenta de ebooks, Avatar 6 Estándar 720p (68 créditos) → `montar_largo.py` → Drive, *Videos terminados*, en calidad completa.
 - WIKI: `retrato-del-amor.md` (sección RETRATO 36) e índice. Guiones: `OUTPUTS/2026-12-13-renovaciones-una-frase-largas-retrato-del-amor.md`.

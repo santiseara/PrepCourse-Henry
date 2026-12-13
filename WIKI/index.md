@@ -213,6 +213,7 @@
 
 ## Outputs
 - [2026-12-12 — Retrato del Amor: voces del quiz en inglés y húngaro](../OUTPUTS/2026-12-12-voces-retrato-del-amor-en-hu.md) — guiones del dibujo y del mensaje + estilo de voz · ver [[retrato-del-amor]]
+- [2026-12-13 · Guiones Emergency Medicine FR (EM01-EM10 en francés)](../OUTPUTS/2026-12-13-guiones-emergency-medicine-FR.md)
 - [2026-12-12 · VSL pospagos Retrato EN/HU](../OUTPUTS/2026-12-12-vsl-pospagos-retrato-en-hu.md) — 4 guiones molde Vidas Pasadas, inglés, húngaro y castellano
 - [2026-12-11 — Retrato del Amor: 5 renovaciones "una frase" (31-35)](../OUTPUTS/2026-12-11-renovaciones-una-frase-retrato-del-amor.md) — el formato del 27 (CPA $1,81, el mejor de la tanda) con 5 frases nuevas de ~10 s · ver [[retrato-del-amor]]
 - [2026-12-12 — Caza de quiz y landings: 5 nuevas](../OUTPUTS/2026-12-12-caza-quiz-y-landings-cinco-ofertas.md) — Mapa Fácil da Reforma Tributária (BR, 126), Begin Early +500 actividades de jardín (99, 5 idiomas), 500 sesiones de fútbol (IT, 39), +400 recetas de tu país (África, 46), Preço Certo Pedreiro (app, 45). Links: [txt](../OUTPUTS/2026-12-12-links-caza-quiz-y-landings.txt)

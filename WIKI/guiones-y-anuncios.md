@@ -1469,3 +1469,6 @@ que es el número que ya había aprobado en [[mini-plaster-studio]].
 **Bonus:** `gen_*_plans.py` toma la carpeta de trabajo por `sys.argv[1]`. Si se lo corre sin argumento
 tira `IndexError` y **los planes viejos quedan en su lugar**, así que la tanda se renderiza igual con la
 corrección sin aplicar. Siempre mirar la primera línea del log, no sólo los `OK`.
+
+- **2026-12-13 · Clonar una tanda a otro idioma "exactamente igual": el b-roll se saca de los MP4 terminados, no del plan.** El pool y el `tt.json` cambian después de cada tanda (vetos, clips nuevos), así que repetir la semilla de `plan_broll` ya no da los mismos planos. Lo que sí funciona: comparar cada cuadro del original (36x64 gris, 10 fps, solo arriba de la franja del subtítulo, percentil 40 del error) contra todos los cuadros del pool. Donde una tarjeta grande tapa el cuadro (la "página" de [[emergency-medicine]]), se compara solo con las franjas laterales y de arriba. Después, cada plano dura lo del original × (dur_nuevo/dur_original) con `setpts`. Hecho con EM01-EM10 en francés.
+- **2026-12-13 · La voz francesa de `gemini-3.8-flash-tts` no lleva el ×1,20.** Ya habla a 4,8-6,1 sílabas por segundo; acelerada quedaba en +5 palabras/s. Regla: medir sílabas/s de la voz cruda contra el ad original terminado y acelerar solo si va más lenta.

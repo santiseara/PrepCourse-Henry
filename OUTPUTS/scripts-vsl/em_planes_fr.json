@@ -1,0 +1,657 @@
+{
+ "1": {
+  "acentos": [
+   "dissection",
+   "Stop",
+   "tues",
+   "d'abord",
+   "180",
+   "Dix-neuf"
+  ],
+  "overlays": [
+   {
+    "tipo": "nota_voz",
+    "ini": "DR",
+    "rotulo": "Senior de garde",
+    "reloj": "00:06",
+    "y": 250,
+    "desde": "Une",
+    "hasta": "téléphone."
+   },
+   {
+    "tipo": "triage",
+    "rotulo": "BOX 3",
+    "items": [
+     "Homme, 68 ans",
+     "Douleur thoracique déchirante",
+     "Irradie dans le dos"
+    ],
+    "y": 300,
+    "desde": "Personne",
+    "hasta": "gauche."
+   },
+   {
+    "tipo": "orden",
+    "titulo": "DANS CET ORDRE",
+    "filas": [
+     [
+      "La fréquence d'abord",
+      "fréquence"
+     ],
+     [
+      "Puis la tension",
+      "tension"
+     ],
+     [
+      "Angioscanner maintenant",
+      "Angioscanner"
+     ]
+    ],
+    "y": 420,
+    "desde": "fréquence",
+    "hasta": "maintenant."
+   },
+   {
+    "tipo": "placa",
+    "numero": "180",
+    "bajada": "protocoles, une page chacun",
+    "y": 640,
+    "desde": "protocoles",
+    "hasta": "appeler."
+   },
+   {
+    "tipo": "cierre",
+    "viejo": "97 €",
+    "nuevo": "19,90 €",
+    "linea": "un seul paiement - PDF immédiat",
+    "y": 560,
+    "desde": "Dix-neuf",
+    "hasta": 0
+   }
+  ]
+ },
+ "2": {
+  "acentos": [
+   "Personne",
+   "anaphylaxie",
+   "d'abord",
+   "maintenant",
+   "choc",
+   "Dix-neuf"
+  ],
+  "overlays": [
+   {
+    "tipo": "triage",
+    "rotulo": "BOX 4 - TRI",
+    "items": [
+     "Urticaire partout",
+     "Lèvres qui gonflent",
+     "Commence à siffler"
+    ],
+    "y": 330,
+    "desde": "l'urticaire",
+    "hasta": "anaphylaxie."
+   },
+   {
+    "tipo": "orden",
+    "titulo": "L'ORDRE",
+    "filas": [
+     [
+      "Adrénaline IM dans la cuisse",
+      "Adrénaline IM"
+     ],
+     [
+      "À répéter dans 5 à 15 min",
+      "répéter"
+     ],
+     [
+      "Surveiller 6 heures",
+      "6 heures"
+     ]
+    ],
+    "y": 430,
+    "desde": "L'adrénaline",
+    "hasta": "minimum."
+   },
+   {
+    "tipo": "placa",
+    "numero": "180",
+    "bajada": "protocoles adultes, dans l'ordre",
+    "y": 640,
+    "desde": "cent",
+    "hasta": "là."
+   },
+   {
+    "tipo": "cierre",
+    "viejo": "97 €",
+    "nuevo": "19,90 €",
+    "linea": "un seul paiement - PDF immédiat",
+    "y": 560,
+    "desde": "Dix-neuf",
+    "hasta": 0
+   }
+  ]
+ },
+ "3": {
+  "acentos": [
+   "convulse",
+   "l'ordre",
+   "page",
+   "rouge",
+   "sous-doser",
+   "Dix-neuf"
+  ],
+  "overlays": [
+   {
+    "tipo": "orden",
+    "titulo": "PRESCRIPTIONS",
+    "filas": [
+     [
+      "Dose de charge",
+      "charge"
+     ],
+     [
+      "Diluée dans ? mL",
+      "?"
+     ],
+     [
+      "Sur ? minutes",
+      "?"
+     ]
+    ],
+    "y": 420,
+    "desde": "bouquin",
+    "hasta": "marche"
+   },
+   {
+    "tipo": "mito",
+    "mito": "Il te faut plus d'informations",
+    "realidad": "Il te faut l'ordre",
+    "y": 420,
+    "desde": "n'as",
+    "hasta": "l'ordre."
+   },
+   {
+    "tipo": "orden",
+    "titulo": "UNE PAGE PAR PROTOCOLE",
+    "filas": [
+     [
+      "Comment la reconnaître",
+      "reconnaître"
+     ],
+     [
+      "Ce que tu demandes en premier",
+      "en premier"
+     ],
+     [
+      "Ce que tu donnes, et quand",
+      "donnes"
+     ],
+     [
+      "Ce qu'il ne faut pas faire, en rouge",
+      "pas faire"
+     ]
+    ],
+    "y": 380,
+    "desde": "reconnaître.",
+    "hasta": "l'aide."
+   },
+   {
+    "tipo": "cierre",
+    "viejo": "97 €",
+    "nuevo": "19,90 €",
+    "linea": "180 protocoles - PDF immédiat",
+    "y": 560,
+    "desde": "Dix-neuf",
+    "hasta": 0
+   }
+  ]
+ },
+ "4": {
+  "acentos": [
+   "minutes",
+   "secondes",
+   "l'ordre",
+   "rouge",
+   "Dix-neuf"
+  ],
+  "overlays": [
+   {
+    "tipo": "nota",
+    "valor": "20",
+    "etiqueta": "minutes dans le bouquin",
+    "y": 380,
+    "desde": "Index,",
+    "hasta": "minutes."
+   },
+   {
+    "tipo": "nota",
+    "valor": "30",
+    "etiqueta": "secondes sur une page",
+    "y": 380,
+    "desde": "ouvre",
+    "hasta": "secondes."
+   },
+   {
+    "tipo": "pagina",
+    "titulo": "Douleur thoracique",
+    "reconoces": [
+     "4 h du matin, douleur déchirante",
+     "Irradie dans le dos"
+    ],
+    "gravedad": [
+     "Tension aux deux bras",
+     "ECG avant tout"
+    ],
+    "orden": [
+     "La fréquence d'abord",
+     "Puis la tension",
+     "Angioscanner maintenant"
+    ],
+    "nunca": [
+     "Ne pas thrombolyser une dissection"
+    ],
+    "antes": [
+     "Deuxième troponine",
+     "L'appel passé"
+    ],
+    "y": 150,
+    "desde": "Voilà",
+    "hasta": "pièce."
+   },
+   {
+    "tipo": "cierre",
+    "viejo": "97 €",
+    "nuevo": "19,90 €",
+    "linea": "180 protocoles - un seul paiement",
+    "y": 560,
+    "desde": "Dix-neuf",
+    "hasta": 0
+   }
+  ]
+ },
+ "5": {
+  "acentos": [
+   "premier",
+   "potassium",
+   "92",
+   "Calcium",
+   "rouge",
+   "Dix-neuf"
+  ],
+  "overlays": [
+   {
+    "tipo": "nota_voz",
+    "ini": "DR",
+    "rotulo": "Senior de garde",
+    "reloj": "00:08",
+    "y": 230,
+    "desde": "Trois",
+    "hasta": "rate"
+   },
+   {
+    "tipo": "orden",
+    "titulo": "1 - ACIDOCÉTOSE",
+    "filas": [
+     [
+      "Le potassium avant l'insuline",
+      "avant l'insuline"
+     ],
+     [
+      "Le potassium tue, pas le sucre",
+      "tue"
+     ]
+    ],
+    "y": 420,
+    "desde": "L'acidocétose.",
+    "hasta": "sucre."
+   },
+   {
+    "tipo": "orden",
+    "titulo": "2 - BPCO",
+    "filas": [
+     [
+      "Cible 88 à 92",
+      "88 à 92"
+     ],
+     [
+      "Pas cent",
+      "Pas"
+     ]
+    ],
+    "y": 420,
+    "desde": "BPCO",
+    "hasta": "l'intuber."
+   },
+   {
+    "tipo": "orden",
+    "titulo": "3 - POTASSIUM À 7",
+    "filas": [
+     [
+      "Calcium d'abord",
+      "Calcium"
+     ],
+     [
+      "Puis dans la cellule",
+      "cellule"
+     ],
+     [
+      "Hors du corps en dernier",
+      "en dernier"
+     ]
+    ],
+    "y": 420,
+    "desde": "potassium#3",
+    "hasta": "dernier."
+   },
+   {
+    "tipo": "cierre",
+    "viejo": "97 €",
+    "nuevo": "19,90 €",
+    "linea": "180 protocoles - PDF immédiat",
+    "y": 560,
+    "desde": "Dix-neuf",
+    "hasta": 0
+   }
+  ]
+ },
+ "6": {
+  "acentos": [
+   "risque",
+   "pire",
+   "tue",
+   "fausses",
+   "Dix-neuf"
+  ],
+  "overlays": [
+   {
+    "tipo": "mito",
+    "mito": "Un BPCO à 100 %, c'est une victoire",
+    "realidad": "C'est un risque. Cible 88 à 92",
+    "y": 400,
+    "desde": "Mythe",
+    "hasta": "92."
+   },
+   {
+    "tipo": "mito",
+    "mito": "Il ne siffle plus, donc il va mieux",
+    "realidad": "Un thorax silencieux, c'est pire",
+    "y": 400,
+    "desde": "l'asthmatique",
+    "hasta": "mieux.#2"
+   },
+   {
+    "tipo": "mito",
+    "mito": "L'hyponatrémie se corrige vite",
+    "realidad": "Plafond de 8 à 10 en 24 heures",
+    "y": 400,
+    "desde": "hyponatrémie,",
+    "hasta": "heures."
+   },
+   {
+    "tipo": "placa",
+    "numero": "180",
+    "bajada": "protocoles adultes, un par page",
+    "y": 640,
+    "desde": "page",
+    "hasta": "ennuis."
+   },
+   {
+    "tipo": "cierre",
+    "viejo": "97 €",
+    "nuevo": "19,90 €",
+    "linea": "un seul paiement - PDF immédiat",
+    "y": 560,
+    "desde": "Dix-neuf",
+    "hasta": 0
+   }
+  ]
+ },
+ "7": {
+  "acentos": [
+   "Hyperkaliémie",
+   "biologie",
+   "Calcium",
+   "rouge",
+   "Dix-neuf"
+  ],
+  "overlays": [
+   {
+    "tipo": "pagina",
+    "titulo": "Hyperkaliémie",
+    "reconoces": [
+     "Faiblesse, patient dialysé",
+     "Insuffisant rénal « juste fatigué »"
+    ],
+    "gravedad": [
+     "Ondes T pointues, QRS larges",
+     "L'ECG avant la biologie"
+    ],
+    "orden": [
+     "Protéger le cœur : calcium",
+     "Le faire rentrer dans la cellule",
+     "Le sortir du corps"
+    ],
+    "nunca": [
+     "Ne pas attendre le labo pour traiter l'ECG"
+    ],
+    "antes": [
+     "ECG de contrôle",
+     "Kaliémie recontrôlée",
+     "L'appel passé"
+    ],
+    "y": 150,
+    "desde": "Voici",
+    "hasta": "passé."
+   },
+   {
+    "tipo": "placa",
+    "numero": "180",
+    "bajada": "toujours la même mise en page",
+    "y": 640,
+    "desde": "quatre-vingts.",
+    "hasta": "regarder."
+   },
+   {
+    "tipo": "cierre",
+    "viejo": "97 €",
+    "nuevo": "19,90 €",
+    "linea": "un seul paiement - PDF immédiat",
+    "y": 560,
+    "desde": "Dix-neuf",
+    "hasta": 0
+   }
+  ]
+ },
+ "8": {
+  "acentos": [
+   "Quatre",
+   "Cinq",
+   "deux",
+   "Dix",
+   "Dix-neuf"
+  ],
+  "overlays": [
+   {
+    "tipo": "nota",
+    "valor": "4",
+    "etiqueta": "le bouquin",
+    "y": 420,
+    "desde": "bouquin",
+    "hasta": "Quatre."
+   },
+   {
+    "tipo": "nota",
+    "valor": "5",
+    "etiqueta": "l'appli sur ton téléphone",
+    "y": 420,
+    "desde": "L'appli",
+    "hasta": "Cinq."
+   },
+   {
+    "tipo": "nota",
+    "valor": "2",
+    "etiqueta": "ton senior à 4 h du matin",
+    "y": 420,
+    "desde": "Envoyer",
+    "hasta": "deux."
+   },
+   {
+    "tipo": "nota",
+    "valor": "1",
+    "etiqueta": "chercher sur Google",
+    "y": 420,
+    "desde": "Chercher",
+    "hasta": "mélangé."
+   },
+   {
+    "tipo": "nota",
+    "valor": "10",
+    "etiqueta": "zéro doute",
+    "y": 420,
+    "desde": "Médecine",
+    "hasta": "Dix."
+   },
+   {
+    "tipo": "cierre",
+    "viejo": "97 €",
+    "nuevo": "19,90 €",
+    "linea": "180 protocoles - PDF immédiat",
+    "y": 560,
+    "desde": "Dix-neuf",
+    "hasta": 0
+   }
+  ]
+ },
+ "9": {
+  "acentos": [
+   "rien",
+   "infection",
+   "premier",
+   "toilettes",
+   "Dix-neuf"
+  ],
+  "overlays": [
+   {
+    "tipo": "nota_voz",
+    "ini": "DR",
+    "rotulo": "35 ans aux urgences",
+    "reloj": "00:10",
+    "y": 230,
+    "desde": "Trente-cinq",
+    "hasta": "garde."
+   },
+   {
+    "tipo": "orden",
+    "titulo": "CE QUE J'AURAIS AIMÉ SAVOIR",
+    "filas": [
+     [
+      "Un ECG normal n'élimine rien",
+      "n'élimine rien"
+     ],
+     [
+      "Confusion récente = infection",
+      "infection"
+     ],
+     [
+      "Savoir ce qui passe en premier",
+      "en premier"
+     ]
+    ],
+    "y": 400,
+    "desde": "Une",
+    "hasta": "premier."
+   },
+   {
+    "tipo": "placa",
+    "numero": "180",
+    "bajada": "protocoles, une page chacun",
+    "y": 640,
+    "desde": "protocoles,",
+    "hasta": "l'ordre."
+   },
+   {
+    "tipo": "cierre",
+    "viejo": "97 €",
+    "nuevo": "19,90 €",
+    "linea": "un seul paiement - PDF immédiat",
+    "y": 560,
+    "desde": "Dix-neuf",
+    "hasta": 0
+   }
+  ]
+ },
+ "10": {
+  "acentos": [
+   "attendre",
+   "centimes",
+   "café",
+   "paiement"
+  ],
+  "overlays": [
+   {
+    "tipo": "triage",
+    "rotulo": "4 H DU MATIN",
+    "items": [
+     "Le patient ne peut pas attendre",
+     "L'infirmière attend la prescription",
+     "Tu fais le calcul"
+    ],
+    "y": 330,
+    "desde": "d'être",
+    "hasta": "prescription."
+   },
+   {
+    "tipo": "orden",
+    "titulo": "FAIS LE CALCUL",
+    "filas": [
+     [
+      "180 protocoles",
+      "180"
+     ],
+     [
+      "11 centimes chacun",
+      "11 centimes"
+     ],
+     [
+      "Moins cher que le café d'en bas",
+      "café"
+     ]
+    ],
+    "y": 420,
+    "desde": "Dix-neuf",
+    "hasta": "bas."
+   },
+   {
+    "tipo": "orden",
+    "titulo": "CELLES QUI ARRIVENT À 4 H",
+    "filas": [
+     [
+      "Sepsis - Hyperkaliémie",
+      "Sepsis"
+     ],
+     [
+      "Acidocétose - AVC",
+      "Acidocétose"
+     ],
+     [
+      "Pneumothorax suffocant - GEU rompue",
+      "Pneumothorax"
+     ]
+    ],
+    "y": 420,
+    "desde": "Sepsis.",
+    "hasta": "vraiment."
+   },
+   {
+    "tipo": "cierre",
+    "viejo": "97 €",
+    "nuevo": "19,90 €",
+    "linea": "un seul paiement - PDF immédiat",
+    "y": 560,
+    "desde": "seul",
+    "hasta": 0
+   }
+  ]
+ }
+}

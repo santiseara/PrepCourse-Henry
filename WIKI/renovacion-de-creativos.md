@@ -86,6 +86,15 @@ Santiago, sobre Emergency Medicine US: *"tenemos que ser más originales con los
 - La apertura no se repite entre los videos de la tanda, ni siquiera en la mitad de una pantalla dividida.
 (fuente: sesión del 2026-12-10)
 
+## Registro 2026-12-13 · Ganó el FORMATO, no el cuerpo: la tanda siguiente se queda en ese formato
+
+Emergency Medicine US. El socio armó una campaña nueva con los ads renombrados (AD01-AD10), así que hubo que cruzar nombre por nombre contra nuestros archivos: **«AD03 - New message» es EM16, el chat de guardia del 10/12**, con 5 compras, CPA $9,42 y ROAS 2,87. Con el mismo cuerpo C01 textual, el monitor («Both arms») dio CPA $42 y el comentario («Every doctor») $37. **La única variable que cambiaba entre esos ads era el formato, así que lo validado es el formato.**
+- La ronda siguiente (EM21-25) deja el chat fijo: 3 variaciones del **mensaje de entrada** con C01 (llamadas perdidas, el jefe que no atiende, grupo de la guardia) y **2 cuerpos nuevos dentro del chat** (cetoacidosis, ACV). Si los nuevos venden, el chat sirve para cualquier caso del libro y abre 180 cuerpos.
+- Cuando el socio renombra en Meta, los nombres de la captura no coinciden con los nuestros: se cruza por el **hook** (el nombre del ad es la primera frase) antes de concluir quién lo hizo.
+- Voces en AI Studio web (2.5 Flash TTS, Orus, mismo Style): F0 109 Hz contra 106 Hz del ganador. Una generación se colgó más de 2 min: se toca **Stop** y **Run** de nuevo, sin recargar.
+- El pool «aprobado» volvió a traer **6 clips malos** en una sola tanda: texto quemado (*PARAMEDIC EDITION*), 3 con caras de pacientes o de una médica, uno que **se va a negro a mitad del plano** (cayó como apertura: el hook arrancaba en negro) y una mano con sangre. Los 6 quedaron en `veto_extra.txt`. Hizo falta mirar las hojas de las 5 renders **dos veces**, porque cada veto cambia el sorteo y puede traer un clip que antes no había salido. Al rehacer solo algunos videos, se pasan las aperturas de los otros (`EXCLUIR_APERTURA`) para que no se repitan.
+(fuente: sesión del 2026-12-13)
+
 ## Las cuatro formas de renovar
 
 ### 1. Nuevos hooks del mismo ángulo

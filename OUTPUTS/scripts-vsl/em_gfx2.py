@@ -52,6 +52,14 @@ def chat(cabecera, msgs, escribiendo=False, y=170, salida=None):
         bh = 34 + len(lineas) * 52
         if lado == 'in':
             bx0, bx1, fondo, tinta = x0, x0 + tw + 64, GRIS_IOS, TINTA
+            if col and col[0] == 'rojo': fondo, tinta = ROJO, BLANCO
+        elif lado == 'info':   # rotulo centrado gris (llamadas perdidas, "Delivered")
+            fi2 = f_med(30); wi2 = medir(d, texto, fi2)[0]
+            px0 = x0 + ancho // 2 - wi2 // 2 - 28
+            d.rounded_rectangle([px0, yy, px0 + wi2 + 56, yy + 54], 27, fill=(20, 22, 26, 200))
+            d.text((px0 + 28, yy + 9), texto, font=fi2, fill=(240, 240, 245, 255))
+            yy += 76
+            continue
         else:
             fondo = ROJO if (col and col[0] == 'rojo') else AZUL_IOS
             bx0, bx1, tinta = x0 + ancho - tw - 64, x0 + ancho, BLANCO

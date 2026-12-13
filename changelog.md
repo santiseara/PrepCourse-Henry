@@ -1,3 +1,9 @@
+## 2026-12-13 (II) — Emergency Medicine US: 5 renovaciones en formato chat (EM21-25)
+- Captura del 13/12: el winner es **AD03 «New message» = EM16** (chat de guardia + C01; CPA $9,42, ROAS 2,87). Monitor y comentario perdieron con el mismo cuerpo → la tanda nueva va toda en chat. Regla 50/50 (ROAS de la cuenta 1,52).
+- EM21-23: hooks nuevos del chat sobre C01 (llamadas perdidas, el jefe que no atiende, grupo de la guardia); EM24 cetoacidosis y EM25 ACV como cuerpos nuevos dentro del chat. Guiones EN + ES en `OUTPUTS/2026-12-13-renovaciones-emergency-medicine-chat.md`.
+- Voces en AI Studio web (2.5 Flash TTS, Orus). Editor nuevo `OUTPUTS/scripts-vsl/em_edit_renov3.py` (+ burbuja roja entrante y píldora de info en `em_gfx2.py`). 6 clips vetados del pool.
+- Videos en `~/Desktop/emergency-medicine/anuncios/EM21..EM25` en calidad completa (~20 MB, los arrastra Santiago al Drive). WIKI: registro del 13/12 en `renovacion-de-creativos.md`, índice y `estado.md` de la oferta.
+
 ## 2026-12-13 — Retrato del Amor: ads FR de la tanda 10/12
 - FR-21, 22, 23 y 27 hechos en francés, clonando el montaje ES (b-roll reusado). WIKI: `retrato-del-amor.md`.
 

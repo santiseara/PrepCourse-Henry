@@ -1,3 +1,8 @@
+## 2026-12-13 (IV) — Retrato del Amor 🇮🇹 italiano: quiz + tienda + ebooks
+- Quiz *Il Ritratto dell’Amore* (Marta Ricci, 17,90 € / salida 11,90 €): `it/trad_it.py` (108 pares), voces Leda en AI Studio web (dibujo 3.8, mensaje 2.5 Flash por cuota), hoja anotada en italiano, 3 recorridos sin errores.
+- Tienda `il-ritratto-dell-amore.impultienda.ar` creada a mano, quiz pegado, 4 ebooks en US$ (18,90 / 16,90 / 11,90 / 9,90) generados con la IA de Impul.
+- `palabras_gen.py`: soporte `it` y `condition_on_previous_text=False` (Whisper en bucle). WIKI: `retrato-del-amor.md` (sección RITRATTO) e índice.
+
 ## 2026-12-13 (III) — Regla: los videos los sube Claude al Drive, siempre
 - Corrección de Santiago: nunca más "arrastralos vos". Primero calidad completa por Drive web; si pasa 10 MB, se recomprime lo justo y se sube. WIKI: `como-trabajar-con-santiago.md`.
 

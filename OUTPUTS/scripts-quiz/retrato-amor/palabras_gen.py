@@ -4,14 +4,14 @@ from faster_whisper import WhisperModel
 LG=sys.argv[1]; V=f'{LG}/voz'
 def norm(s): return re.sub(r'[^a-z0-9]','',unicodedata.normalize('NFD',s.lower()).encode('ascii','ignore').decode())
 m=WhisperModel('small',device='cpu',compute_type='int8')
-PRECIO={'en':(['seventeen','dollars','and','ninety','cents.'],'$17.90.'),'hu':(['ötezer-kilencszázkilencven','forintot.'],'5990 Ft-ot.'),'de':(['siebzehn','Euro','neunzig.'],'17,90 €.')}[LG]
+PRECIO={'en':(['seventeen','dollars','and','ninety','cents.'],'$17.90.'),'hu':(['ötezer-kilencszázkilencven','forintot.'],'5990 Ft-ot.'),'de':(['siebzehn','Euro','neunzig.'],'17,90 €.'),'it':(['diciassette','euro','e','novanta.'],'17,90 €.')}[LG]
 ANC={'en':{'desenho':{'VOZ_PRONTO':'There,','LAPIS_INI':'Let me start','LAPIS_FIM':'deserves.','VOLTA':'There...'},'recado':{'PRECO_T':'seventeen'}},
      'hu':{'desenho':{'VOZ_PRONTO':'Így, most','LAPIS_INI':'Hadd kezdjem','LAPIS_FIM':'gondossággal.','VOLTA':'Így...'},'recado':{'PRECO_T':'ötezer-kilencszázkilencven'}},
      'de':{'desenho':{'VOZ_PRONTO':'So, jetzt','LAPIS_INI':'Ich fange','LAPIS_FIM':'verdient.','VOLTA':'So...'},'recado':{'PRECO_T':'siebzehn'}},
-     'de':{'desenho':{'VOZ_PRONTO':'So, jetzt','LAPIS_INI':'Ich fange','LAPIS_FIM':'verdient.','VOLTA':'So...'},'recado':{'PRECO_T':'siebzehn'}}}[LG]
+     'it':{'desenho':{'VOZ_PRONTO':'Ecco, ora','LAPIS_INI':'Comincio il tuo','LAPIS_FIM':'merita.','VOLTA':'Ecco...'},'recado':{'PRECO_T':'diciassette'}}}[LG]
 res={}; anc={}
 for n in ['desenho','recado']:
-    segs,_=m.transcribe(f'{V}/{n}_f.wav',language=LG,word_timestamps=True,vad_filter=False)
+    segs,_=m.transcribe(f'{V}/{n}_f.wav',language=LG,word_timestamps=True,vad_filter=False,condition_on_previous_text=False)
     W=[w for s in segs for w in s.words]
     G=open(f'{V}/{n}.txt').read().split()
     a=[norm(w.word) for w in W]; b=[norm(g) for g in G]

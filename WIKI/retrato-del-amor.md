@@ -48,6 +48,19 @@
 - **Ebooks** (IA de Impul, Editorial): principal 17,90 (tachado 89,50) + bonos *Briefe, um zu dir selbst zurückzufinden* 15,90 · *Die Checkliste der wahren Verbindung* 10,90 · *Rituale für den emotionalen Abschluss* 8,90.
 - **Pendiente de Santiago:** moneda EUR, pagos y pixel.
 
+## 🇮🇹 Italiano — *Il Ritratto dell’Amore* (13/12/2026) · palabra clave **RITRATTO**
+- **Pedido:** *"la tienda de retrato, el quiz con los videos… sin los anuncios, solamente el embudo… en italiano… los ebooks y así"*. Mismo alcance que el alemán: quiz + tienda + ebooks (sin pospagos).
+- **Oferta:** tarotista **Marta Ricci**, «tesoro mio», del *tu*. **17,90 € en el quiz** (salida 11,90 €), formato `it-IT`. ⭐ **Regla de Santiago (13/12):** *"en el quiz aparece en euros, en Impul ponés la conversión en USD"* → ver [[precios-en-dolares-multidivisa]].
+- **Quiz:** `OUTPUTS/scripts-quiz/retrato-amor/it/trad_it.py` (108 pares) → `build_gen.py it`. Hoja anotada con Coming Soon a 84 (*iniziali / segno: Vergine / altezza: 1,78 m / incontro: il 27 / del mese prossimo*), embebida en el paquete. Resto de imágenes y videos: los links de Recursos de la tienda ESP (`it/recursos_it.json`).
+- **Voces (AI Studio web, Leda):** el 3.1 cortaba el *stream* a los 11-32 s y después tiró «Quota limit» → **dibujo en 3.8 Flash TTS** (estilo en el desplegable *Style* del bloque, no en el texto; juez 10/10 nativo) y, cuando el 3.8 se cortó en el último tramo, **mensaje entero rehecho en 2.5 Flash TTS** (modo *Text*, estilo como párrafo). Una voz por video. Tramos de ≤85 palabras, empalmados con 0,5 s y apretados ×1,22: dibujo 53,8 s, mensaje 100,2 s. Anclas `VOZ_PRONTO 6,7 · LAPIS_INI 8,5 · LAPIS_FIM 47,1 · VOLTA 47,4 · PRECO_T 77,6`.
+  - 🐞 **3.8 sin modo Text:** el *Composer* no muestra `<audio>`; se baja con el botón *Download* del reproductor (va a Descargas como «Generated Audio …wav»).
+  - 🐞 **Empalmar en zsh:** `"[$i:a]"` se lee como modificador `:a` y repite el primer tramo. Usar Python o `${i}`.
+  - 🐞 **Whisper en bucle** (repite el primer tramo y la alineación sale basura): `palabras_gen.py` ahora transcribe con `condition_on_previous_text=False`.
+- **Verificado:** 3 recorridos headless (las dos portadas, todas las ramas): 0 errores, 0 desbordes, todos a `/checkout?utm…`.
+- **Tienda:** `il-ritratto-dell-amore.impultienda.ar` (idioma Italiano, creada a mano: Omitir → HTML propio, quiz pegado 1,35 M caracteres). **Ebooks** (IA de Impul, Editorial), en **US$ a 1,0796 US$/€ (open.er-api, 13/12)**: principal *Il Ritratto dell’Amore* **18,90** (tachado 96,90) + bonos *Lettere per ritrovare te stessa* 16,90 · *La checklist della vera connessione* 11,90 · *Rituali di chiusura emotiva* 9,90.
+- **Dónde:** `~/Desktop/retrato-del-amor/italiano/` (`.txt` de 1,29 MB, `PRUEBA.html`, voces y la hoja).
+- **Pendiente de Santiago:** pagos (multidivisa US$), pixel y dominio.
+
 ## Preguntas abiertas
 - **Checkout (3/12):** `https://retrato-del-amor.impultienda.ar/checkout`, en `CONFIG.CHECKOUT`. La salida usa el mismo link hasta que haya uno propio a $11.490.
 - **Empaquetado (3/12):** `empaquetar_retrato.py` arma un solo archivo de **1,22 MB**, con las fuentes y el audio embebidos (a 40 kbps mono). Las 16 imágenes y los 6 videos van por URL de *Recursos*, porque con las imágenes adentro pesaba 1,87 MB. Se probó con URLs locales y con un recorrido entero: 0 errores, y el destino es el checkout real con UTMs. **Subidas a Recursos (3/12)** por Santiago, tienda `828ca677-…`: los links están en `recursos.json`, y el .txt final (1,23 MB) se probó con esos links reales en un recorrido entero: fotos, videos y checkout andan.

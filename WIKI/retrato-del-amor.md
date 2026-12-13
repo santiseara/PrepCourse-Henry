@@ -58,6 +58,7 @@
   - 🐞 **Whisper en bucle** (repite el primer tramo y la alineación sale basura): `palabras_gen.py` ahora transcribe con `condition_on_previous_text=False`.
 - **Verificado:** 3 recorridos headless (las dos portadas, todas las ramas): 0 errores, 0 desbordes, todos a `/checkout?utm…`.
 - **Tienda:** `il-ritratto-dell-amore.impultienda.ar` (idioma Italiano, creada a mano: Omitir → HTML propio, quiz pegado 1,35 M caracteres). **Ebooks** (IA de Impul, Editorial), en **US$ a 1,0796 US$/€ (open.er-api, 13/12)**: principal *Il Ritratto dell’Amore* **18,90** (tachado 96,90) + bonos *Lettere per ritrovare te stessa* 16,90 · *La checklist della vera connessione* 11,90 · *Rituali di chiusura emotiva* 9,90.
+- **Nombre:** «🇮🇹 Il Ritratto dell'Amore (Retrato del Amor)»; checkout y pestaña «Il Ritratto dell'Amore». Los 4 ebooks en «Listo». **Verificado en vivo** desde Chrome (curl lo frena Cloudflare): italiano, 17,90 €, `/checkout`, 0 imágenes rotas.
 - **Dónde:** `~/Desktop/retrato-del-amor/italiano/` (`.txt` de 1,29 MB, `PRUEBA.html`, voces y la hoja).
 - **Pendiente de Santiago:** pagos (multidivisa US$), pixel y dominio.
 

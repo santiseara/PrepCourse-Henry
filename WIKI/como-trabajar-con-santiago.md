@@ -246,6 +246,12 @@ Santiago, después de que le entregara los 6 de [[tarot-2-dias]] diciendo que no
   Chrome tiene el **mismo tope de 10 MB** combinados. No hay atajo: el atajo es comprimir.
 - ⛔ **Lo que NO funciona** (probado el 17/11, no volver a intentarlo): servir los videos desde un `http://127.0.0.1` con CORS y hacerles `fetch` desde la página de Drive. Chrome bloquea el pedido **http** desde una página **https** y la promesa queda colgada sin error; el servidor no registra ni una petición. Tampoco hay Google Drive para escritorio en su Mac.
 
+## ⛔⛔ 2026-12-13 · Los videos los subo YO al Drive, siempre (REEMPLAZA "si pesa más de 10 MB lo sube él")
+Santiago: *"Estoy cansado que no puedas subirlos al drive, busca la manera… si se pierde un poco de calidad no pasa nada, pero subilas"*.
+- **Nunca más "arrastralos vos".** Hasta ~6 MB va por el conector. De 6 a 10 MB va por **Drive web en su Chrome**, en calidad completa: `Nuevo → Subir archivo`, input file enganchado y un `file_upload` por llamada, con un input nuevo por archivo. Pasados los 10 MB, se recomprime **lo justo** (~9,4 MB, 2 pasadas) y se sube igual.
+- Al terminar se cuentan los archivos en la carpeta (`search_files` por título, porque los resultados vienen en páginas) y se le avisa en una línea dónde están.
+- Los 10 de Retrato 36-45 (6-8,4 MB) se subieron así el 13/12, sin recomprimir.
+
 ## "La tanda" que sube al Drive son TODOS los creativos, no solo los videos (regla fija, 2026-11-22)
 Santiago, después de recibir Laboratorio Wow con los 4 videos en el Drive y los 3 estáticos solo en el Escritorio:
 *"no me subiste las fotos al drive"*.

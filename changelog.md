@@ -1,3 +1,6 @@
+## 2026-12-13 (III) — Regla: los videos los sube Claude al Drive, siempre
+- Corrección de Santiago: nunca más "arrastralos vos". Primero calidad completa por Drive web; si pasa 10 MB, se recomprime lo justo y se sube. WIKI: `como-trabajar-con-santiago.md`.
+
 ## 2026-12-13 (II) — Retrato del Amor AR: 10 renovaciones «una frase» largas (36-45)
 - 10 guiones (20-40 s, una apertura distinta por video) → voces Leda en AI Studio web (3.1, y 3.8 cuando se cortó la cuota) → HeyGen, cuenta de ebooks, Avatar 6 Estándar 720p (68 créditos) → `montar_largo.py` → Drive, *Videos terminados*, en calidad completa.
 - WIKI: `retrato-del-amor.md` (sección RETRATO 36) e índice. Guiones: `OUTPUTS/2026-12-13-renovaciones-una-frase-largas-retrato-del-amor.md`.

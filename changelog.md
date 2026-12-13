@@ -1,3 +1,7 @@
+## 2026-12-13 (II) — Retrato del Amor AR: 10 renovaciones «una frase» largas (36-45)
+- 10 guiones (20-40 s, una apertura distinta por video) → voces Leda en AI Studio web (3.1, y 3.8 cuando se cortó la cuota) → HeyGen, cuenta de ebooks, Avatar 6 Estándar 720p (68 créditos) → `montar_largo.py` → Drive, *Videos terminados*, en calidad completa.
+- WIKI: `retrato-del-amor.md` (sección RETRATO 36) e índice. Guiones: `OUTPUTS/2026-12-13-renovaciones-una-frase-largas-retrato-del-amor.md`.
+
 ## 2026-12-13 (II) — Emergency Medicine US: 5 renovaciones en formato chat (EM21-25)
 - Captura del 13/12: el winner es **AD03 «New message» = EM16** (chat de guardia + C01; CPA $9,42, ROAS 2,87). Monitor y comentario perdieron con el mismo cuerpo → la tanda nueva va toda en chat. Regla 50/50 (ROAS de la cuenta 1,52).
 - EM21-23: hooks nuevos del chat sobre C01 (llamadas perdidas, el jefe que no atiende, grupo de la guardia); EM24 cetoacidosis y EM25 ACV como cuerpos nuevos dentro del chat. Guiones EN + ES en `OUTPUTS/2026-12-13-renovaciones-emergency-medicine-chat.md`.

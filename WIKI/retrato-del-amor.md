@@ -199,6 +199,18 @@
   - 🐞 **La mitad del pool de b-roll (90 de 178) está sólo en iCloud** y `brctl download` no los baja: el montaje filtra los clips locales (34). No hay clips locales de «celular de noche» (N): esos cortes van con luna (L).
   - **Páginas:** `OUTPUTS/scripts-vsl/pp_retrato_paginas_enhu.py en|hu [panda.json]` → 8 páginas por idioma en `.../pospagos/paginas/` (molde VP, botón a los 30 s, precio chico abajo, tachado fijo US$ 49,80/69,80/35,80/29,80 y 16 980/23 980/11 980/9980 Ft; ajustarlo al formato del `{price}` cuando Santiago ponga la moneda).
 - ✅ **Embudos armados y ACTIVOS (12/12):** EN `98d7900c…` (portrait-of-love), HU `506699d0…` (a-szerelem-portreja). Disparar siempre → UP1-4 en cadena + DS1-4; DS1→UP2, DS2→UP3, DS3→UP4 en las dos ramas; UPs sin descuento, DS 50 % (las 4 ruletas cantan 50). Las 16 páginas cargadas con los videos de Panda y probadas en el demo rechazando todo (UP1→DS1 ruleta→UP2→…→DS4→gracias).
+- ⚠️ **13/12/2026 · Corrección de Santiago: «¿Por qué estás poniendo que cobro $5.990? Tenés que hacer la conversión de 5.990 FT a dólares».** La tienda HU está en **multidivisa con base US$** (`currency: USD`) y el checkout cobraba **US$ 5,990** (bonos US$ 5,490 / 3,790 / 2,890; «total» US$ 42,120). Es el mismo error que ya se había arreglado en Vidas Pasadas HU. Precios convertidos a **340,77 Ft/US$** (open.er-api, 13/12), al ,90 más cercano. En el campo de Impul van **con coma** (17,90; con punto queda 1790):
+  | Producto | Ft | **US$** | tachado US$ |
+  |---|---|---|---|
+  | Principal *A Szerelem Portréja* | 5990 | **17,90** | 87,90 |
+  | Bono 1 *Levelek…* | 5490 | **15,90** | — |
+  | Bono 2 *Az igazi kapcsolat…* | 3790 | **10,90** | — |
+  | Bono 3 *Érzelmi lezáró rituálék* | 2890 | **8,90** | — |
+  | UP1 *Márta konyhai füzete* | 8490 | **24,90** | 49,80 |
+  | UP2 *Annak a portréja, akit szeretsz* | 11 990 | **34,90** | 69,80 |
+  | UP3 *A családi minta elvágása* | 5990 | **17,90** | 35,80 |
+  | UP4 *Márta kéznél: 90 nap* | 4990 | **14,90** | 29,80 |
+  Los downsells siguen al 50 % (salen solos). El tachado escrito a mano en las 4 páginas UP pasa de «16 980 / 23 980 / 11 980 / 9980 Ft» a «US$ 49,80 / 69,80 / 35,80 / 29,80», con coma como sale `{price}`. **Estado:** ⏳ sin cargar todavía. La pestaña de Claude in Chrome se cerró sola en el panel (13/12) y se frenó para no insistir. Queda igual que en EN: son los mismos números en dólares.
 - ⚠️ **Pendiente de Santiago:** moneda e idioma del checkout. Hoy `{price}` sale en **ARS** («$ 25» en vez de US$ 24,90; «$ 8.490» en HU) y la página de gracias en castellano. El tachado de los UP está escrito fijo (US$ 49,80 / 16 980 Ft): revisarlo cuando cambie la moneda.
 
 ## Relacionado

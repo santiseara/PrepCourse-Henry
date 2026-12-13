@@ -2610,6 +2610,10 @@ dicen *dos ingredientes* y contradice el pitch en pantalla; avatar = el doctor a
 
 # Changelog
 
+## 2026-12-13 — Retrato del Amor HU: precios a dólares (pendiente de cargar)
+- **Corrección de Santiago:** «Tenés que hacer la conversión de 5.990 FT a dólares». El checkout de `a-szerelem-portreja` cobraba US$ 5,990.
+- **Cambiado:** `WIKI/retrato-del-amor.md` (tabla Ft → US$ a 340,77 Ft/US$: principal 17,90, bonos 15,90/10,90/8,90, UPs 24,90/34,90/17,90/14,90). Falta cargarlo en el panel: Claude in Chrome perdió la pestaña.
+
 ## 2026-11-20 (noche) — Crochet Painting: oferta nueva clonada de crochetpaint.com, tanda 1 de 6 videos
 
 Santiago, con el link de la Biblioteca de Anuncios de `www.crochetpaint.com`: *"le vamos a copiar

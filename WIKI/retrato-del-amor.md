@@ -240,3 +240,10 @@
 - 📌 **Regla (Santiago, 8/12):** *"Cuando termines el flujo activalo, no lo dejes desactivado"*. Los embudos post-compra quedan **activos** al terminarlos y probarlos, y ya no pausados como en AR.
 
 > **12/12/2026 — Pospagos pasados a TSL** (sin VSL, mismos productos) y downsells fijos en 50 %. Detalle en [[tsl-pospago]]. Tiendas: EN, HU y FR (FR: downsells pasados de $ Off a 50 %). DE sigue sin funnel.
+
+## Ads FR clonados de la tanda 10/12 (13/12/2026) — palabra clave RETRATO FR 21
+- Pedido: *"todos los anuncios que hayamos subido el 10 de diciembre en español… los vas a hacer en francés… exactamente igual"*. Son 21, 22, 23 y 27 (el 30 nunca se subió).
+- Voz Leda en AI Studio web (3.1 Flash TTS, persona parisina), ×1.20. HeyGen en la cuenta de ebooks, Avatar 6 Estándar 720p, con los mismos looks (L6 azul, L3 navidad, L8 bordo).
+- "Exactamente igual": `montar_fr.py` **reusa los segmentos de b-roll ya renderizados del ES** (`.taller/build/aNN/sXX.mp4`), con el mismo orden y duración, anclados a la palabra francesa equivalente. Los subtítulos, desenfoques y música no cambian.
+- Salida: `~/Desktop/retrato-del-amor/frances/anuncios/FR-21/22/23/27-*.mp4`. «Videos FRANCIA» es de Damián y el conector no puede escribir ahí; además pesan >10 MB, así que **los arrastra Santiago**.
+- Lecciones: la CSP de HeyGen bloquea POST a localhost, así que el video se baja con blob + `<a download>`. Chrome frena desde la 2.ª descarga automática hasta que Santiago habilita «descargas múltiples» para app.heygen.com (ya quedó habilitado).

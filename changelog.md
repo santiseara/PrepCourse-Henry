@@ -1,3 +1,6 @@
+## 2026-12-13 — Retrato del Amor: ads FR de la tanda 10/12
+- FR-21, 22, 23 y 27 hechos en francés, clonando el montaje ES (b-roll reusado). WIKI: `retrato-del-amor.md`.
+
 ## 2026-12-12 (noche II) — Pospagos Vidas Pasadas EN y HU
 - 4 UP (TSL) + 4 DS (ruleta 50 %) en past-lives-map y elozo-eletek-terkep, con PDFs y tapas; funnels conectados y ACTIVOS.
 - Corrección de Santiago: tiendas en dólares (multidivisa) → precios HU convertidos de Ft a US$ (17,90 el principal). Tachados de las páginas UP en US$ con coma.

@@ -4,8 +4,11 @@
 - Voces en AI Studio web (2.5 Flash TTS, Orus). Editor nuevo `OUTPUTS/scripts-vsl/em_edit_renov3.py` (+ burbuja roja entrante y píldora de info en `em_gfx2.py`). 6 clips vetados del pool.
 - Videos en `~/Desktop/emergency-medicine/anuncios/EM21..EM25` en calidad completa (~20 MB, los arrastra Santiago al Drive). WIKI: registro del 13/12 en `renovacion-de-creativos.md`, índice y `estado.md` de la oferta.
 
-## 2026-12-13 — Retrato del Amor: ads FR de la tanda 10/12
-- FR-21, 22, 23 y 27 hechos en francés, clonando el montaje ES (b-roll reusado). WIKI: `retrato-del-amor.md`.
+## 2026-12-13 — Retrato del Amor: ads FR de la tanda 10/12 (los 10)
+- FR-21, 22, 23 y 27 hechos en francés, clonando el montaje ES (b-roll reusado).
+- Corrección «eran 10»: se sumaron FR-01…05 (de Damián: OCR + inpainting + re-temporizado) y FR-30. El error fue filtrar el Drive en UTC.
+- Corrección: si AI Studio corta la cuota, cambiar de modelo y seguir (memoria + WIKI).
+- WIKI: `retrato-del-amor.md`.
 
 ## 2026-12-12 (noche II) — Pospagos Vidas Pasadas EN y HU
 - 4 UP (TSL) + 4 DS (ruleta 50 %) en past-lives-map y elozo-eletek-terkep, con PDFs y tapas; funnels conectados y ACTIVOS.

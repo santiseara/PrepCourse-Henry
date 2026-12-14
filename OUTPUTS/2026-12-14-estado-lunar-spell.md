@@ -9,7 +9,15 @@ con lo que más repiten. Se puede cortar por límite de Claude: retomar desde "F
 - Carpeta: ~/Desktop/lunar-spell/{imagenes,landing,anuncios}
 - Clave del formato: video de 6-10 s SIN VOZ (clip de pareja + texto arriba + "Read the caption."); vende el copy.
 
+## Hecho (14/12, tarde)
+- 10 videos terminados (720x1280, 6,5-8 s, sin voz, pista nastelbom): ~/Desktop/lunar-spell/anuncios/LS-EN-V01..V10.mp4
+- Clips de TikTok (tags #cinematiccouple #proposalvideo #oldcouplegoals #redthreadoffate vía tiktok_cdp.py + dl_tikwm.py).
+- Render: OUTPUTS/scripts-vsl/render_lunar_spell.py (tabla ADS: clip, inicio, duración, textos).
+
 ## Falta (en orden)
+0. Subir la tanda a Drive (Ebook Dami / Lunar Spell EN) y esperar correcciones de Santiago.
+
+## Falta (viejo, ya hecho)
 1. Clips: bajar de TikTok (tikwm / OUTPUTS/scripts-vsl/dl_tikwm.py) clips cinematográficos de pareja en vertical
    (tags EN: #couplegoals #cinematiccouple #rainkiss #lovestory #proposal #oldcouple), los 10 de la lista del archivo de ads.
    V03 y V10 son IA (sacerdotisa / cara con kanji) → imagen + image-to-video lo más barato.

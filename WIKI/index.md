@@ -215,6 +215,7 @@
 - [[lunar-spell]] — ritual de amor del hilo rojo en inglés: análisis de 640 ads y 10 ads de testeo (LUNAR)
 
 ## Outputs
+- 2026-12-14 · [VSL Memoria Activa AR](../OUTPUTS/2026-12-14-vsl-memoria-activa-AR.md) · [plan de edición](../OUTPUTS/2026-12-14-vsl-memoria-activa-plan-edicion.md) · ver [[memoria-activa]]
 - 2026-12-14 · [Análisis ads Lunar Spell](../OUTPUTS/2026-12-14-analisis-ads-lunar-spell.md) · [10 ads EN](../OUTPUTS/2026-12-14-ads-lunar-spell-EN.md)
 - [Quiz CertiObra LATAM](../OUTPUTS/2026-12-14-quiz-certiobra-latam.html) — clon en español neutro, US$ 16,90 · ver [[certiobra]]
 - [2026-12-12 — Retrato del Amor: voces del quiz en inglés y húngaro](../OUTPUTS/2026-12-12-voces-retrato-del-amor-en-hu.md) — guiones del dibujo y del mensaje + estilo de voz · ver [[retrato-del-amor]]

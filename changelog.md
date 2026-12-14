@@ -1,3 +1,6 @@
+## 2026-12-14 (VI) — Memoria Activa AR: guion del VSL
+- Guion propio + plan de edición con fuentes. Faltan precio, garantía, voz y render. WIKI: `memoria-activa.md` nuevo, índice.
+
 ## 2026-12-14 (V) — Lunar Spell EN: música del competidor
 - Re-render de los 10 con la pista más repetida en los ads de lunarspell.com; reemplazados en Drive (viejos a la papelera).
 - WIKI: `guiones-y-anuncios.md` (regla: al clonar, la música es la de sus ads).

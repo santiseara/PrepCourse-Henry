@@ -15,7 +15,7 @@ con lo que más repiten. Se puede cortar por límite de Claude: retomar desde "F
 - Render: OUTPUTS/scripts-vsl/render_lunar_spell.py (tabla ADS: clip, inicio, duración, textos).
 
 ## Falta (en orden)
-0. Subir la tanda a Drive (Ebook Dami / Lunar Spell EN) y esperar correcciones de Santiago.
+0. ✅ Subida a Drive (14/12): Ebook Dami / Ebook Lunar Spell (EN) / Videos terminados (10 videos + copys) https://drive.google.com/drive/folders/15euKyLfu9mW-g_fP7IoG18E3tfi7tDmh — falta: correcciones de Santiago.
 
 ## Falta (viejo, ya hecho)
 1. Clips: bajar de TikTok (tikwm / OUTPUTS/scripts-vsl/dl_tikwm.py) clips cinematográficos de pareja en vertical

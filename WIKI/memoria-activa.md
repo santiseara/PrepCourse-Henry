@@ -24,7 +24,8 @@
 - VSL en Panda: video `09a672e7-1a2c-49af-a5e7-a446d2a2fbde`, pull zone `vz-c3e8527f-c25`.
 - Principal: guía de 21 días a $19.990, sin tachado. Bono gratis: hoja de preguntas para el médico. PDFs propios, no de la IA de Impul.
 - Verificado en vivo: el botón aparece en el precio con el tiempo real de Panda, las UTMs pasan y el checkout cobra $19.990 con garantía de 30 días.
-- Pagos y pixel: sin tocar, a propósito.
+- **Tapas nuevas** (pedido de Santiago: "unas buenas portadas"): papel recortado; perfil con sendero y sol (guía) y anotador (hoja). Ilustración en Gemini web, título en HTML (`OUTPUTS/scripts-vsl/tapas_memoria.py`). La guía lleva la misma tapa en la página 1 del PDF.
+- ⚠️ 14/12, 19 h: la tienda pasó a **Multidivisa con Impul Pay** y el precio quedó en **US$ 19,990**. Hay que pasarla a pesos (Mercado Pago) o cargar el precio en dólares. Avisado a Santiago.
 
 ## Landing (14/12/2026)
 - Misma estructura que `drpauloportoneuro.com.br/resgate-da-memoria/`: titular → VSL → botón que aparece en el precio → ficha del presentador → pie. Entregable: `~/Desktop/Memoria Activa/landing/`.

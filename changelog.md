@@ -1,3 +1,6 @@
+## 2026-12-14 (XI) — Memoria Activa AR: tapas nuevas
+- Tapas ilustradas para la guía y la hoja, subidas a la tienda, y PDF de la guía con la tapa nueva. WIKI: `imagenes-y-mockups.md` (método de tapas), `memoria-activa.md`.
+
 ## 2026-12-14 (X) — Memoria Activa AR: tienda publicada
 - `plan-memoria-activa.impultienda.ar` creada a mano, con landing, VSL de Panda, guía y bono. Faltan cobro y pixel (Santiago).
 - WIKI: `memoria-activa.md` (Tienda), `quizzes-reglas-de-armado.md` (garantía del checkout, imágenes extraídas, salto en Panda).

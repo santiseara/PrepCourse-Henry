@@ -170,3 +170,8 @@ distintas**. Lo que salió de armarlas:
   MÚSICA y PREPARACIÓN se alinean por el acento y abren un hueco visible entre renglones. El offset se
   toma **una sola vez** con `f.getbbox('A')` y se usa para todas.
 - Generador reutilizable: `OUTPUTS/scripts-vsl/gfx_mz_estaticos.py`.
+
+## Tapas de ebook para la tienda (2026-12-14)
+- Santiago rechazó de hecho la tapa de fondo liso con texto: pidió "unas buenas portadas". **Toda tapa lleva una ilustración protagonista**, y los productos de una misma oferta van en la misma familia visual.
+- Método: ilustración 2:3 sin texto, con el tercio de arriba vacío, en **gemini.google.com** (gratis; la API tiene cuota 0 para imágenes). La segunda se pide en el mismo chat para que salga hermana. El título se compone en HTML, nunca lo escribe la IA. Ejemplo: `OUTPUTS/scripts-vsl/tapas_memoria.py`.
+- Control: verla a 56 px de ancho, que es como sale en el checkout, y poner la misma tapa en la página 1 del PDF.

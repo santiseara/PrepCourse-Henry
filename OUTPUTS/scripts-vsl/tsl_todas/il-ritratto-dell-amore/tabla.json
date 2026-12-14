@@ -1,0 +1,29 @@
+[
+ {
+  "k": "P1",
+  "precio": 3090,
+  "tachado": 7590,
+  "ds_off": 1545,
+  "ds_precio": 1545,
+  "ds_gana": 50,
+  "delay": null
+ },
+ {
+  "k": "P2",
+  "precio": 2290,
+  "tachado": 5690,
+  "ds_off": 1145,
+  "ds_precio": 1145,
+  "ds_gana": 50,
+  "delay": null
+ },
+ {
+  "k": "P3",
+  "precio": 1490,
+  "tachado": 3790,
+  "ds_off": 745,
+  "ds_precio": 745,
+  "ds_gana": 50,
+  "delay": null
+ }
+]

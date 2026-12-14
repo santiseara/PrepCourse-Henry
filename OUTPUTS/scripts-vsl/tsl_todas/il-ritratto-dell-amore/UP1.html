@@ -1,0 +1,126 @@
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@600;700;800&family=Poppins:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+#tsl{--fondo:#1c060d;--tarjeta:#2e0c17;--texto:#fff3e6;--texto2:#e3c3bd;--suave:#b08f8a;--oro:#e9c77b;--oro2:#f6dfa5;--oro-osc:#d4a64a;--oro-l:rgba(233,199,123,.13);--rosa:#f08aa4;--linea:rgba(233,199,123,.22);--titulo:'Playfair Display',Georgia,serif;
+ background:radial-gradient(120% 50% at 50% 0%,#5a1426 0%,var(--fondo) 60%);color:var(--texto);font:400 16.5px/1.65 Poppins,system-ui,-apple-system,sans-serif;-webkit-font-smoothing:antialiased;min-height:100vh;margin:0;overflow-x:hidden;text-align:left}
+#tsl *{box-sizing:border-box}
+#tsl p{margin:0 0 14px}
+#tsl .col{max-width:520px;margin:0 auto;padding:0 22px 10px;position:relative;z-index:1}
+#tsl-intro{position:fixed;inset:0;z-index:9999;background:var(--fondo,#1c060d);display:flex;flex-direction:column;align-items:center;justify-content:center;gap:16px;transition:opacity .7s ease}
+#tsl-intro.fuera{opacity:0;pointer-events:none}
+#tsl-intro .carga{width:64px;height:64px;border-radius:50%;border:5px solid rgba(233,199,123,.15);border-top-color:#e9c77b;animation:tsl-gira 1s linear infinite}
+#tsl-intro p{font:600 16px Poppins,sans-serif;color:#e3c3bd;margin:0}
+@keyframes tsl-gira{to{transform:rotate(360deg)}}
+#tsl .marca{text-align:center;padding-top:22px;font-weight:700;font-size:11.5px;letter-spacing:.1em;color:var(--oro)}
+#tsl .relato{padding:46px 0 6px;min-height:52vh}
+#tsl .relato p{font:700 24px/1.38 var(--titulo);color:var(--texto);margin:0 0 14px;opacity:0;transform:translateY(8px);transition:opacity 1s ease,transform 1s ease}
+#tsl .relato p.on{opacity:1;transform:none}
+#tsl .relato em,#tsl .h1 em{font-style:normal;color:var(--oro)}
+#tsl .flecha{text-align:center;color:var(--oro);margin:20px 0 6px;font-size:14px}
+#tsl .eyebrow{text-align:center;font-size:12px;font-weight:700;letter-spacing:.16em;text-transform:uppercase;color:var(--rosa);margin:0 0 10px}
+#tsl .h1{text-align:center;font:800 32px/1.15 var(--titulo);color:var(--texto);margin:0 0 10px;text-wrap:balance}
+#tsl .bajada{text-align:center;font-size:17px;color:var(--texto2);margin:0 0 26px}
+#tsl .ficha{background:var(--tarjeta);border:1px solid var(--linea);border-radius:20px;padding:20px 18px 16px;box-shadow:0 18px 40px -20px rgba(0,0,0,.6)}
+#tsl .cab{display:flex;gap:14px;align-items:center}
+#tsl .icono{width:52px;height:52px;border-radius:14px;flex:none;background:var(--oro-l);display:flex;align-items:center;justify-content:center;font-size:26px}
+#tsl .cab small{display:block;font-size:11px;font-weight:700;letter-spacing:.14em;text-transform:uppercase;color:var(--oro)}
+#tsl .cab b{display:block;font:700 19px/1.25 var(--titulo);color:var(--texto)}
+#tsl .linea{position:relative;display:grid;grid-template-columns:repeat(3,1fr);margin:20px 4px 6px;text-align:center}
+#tsl .linea::before{content:'';position:absolute;left:16%;right:16%;top:7px;border-top:2px dashed var(--linea)}
+#tsl .linea div{position:relative;font-size:12.5px;font-weight:600;color:var(--texto)}
+#tsl .linea div i{display:block;width:15px;height:15px;border-radius:50%;margin:0 auto 6px;border:2px solid var(--suave);background:var(--tarjeta)}
+#tsl .linea div:nth-child(2) i{background:var(--rosa);border-color:var(--rosa)}
+#tsl .linea div:nth-child(3) i{background:var(--oro);border-color:var(--oro)}
+#tsl .linea small{display:block;font-size:11px;font-weight:400;color:var(--suave);line-height:1.3}
+#tsl .campo{border-top:1px solid var(--linea);padding:13px 0 11px}
+#tsl .campo:first-of-type{border-top:0}
+#tsl .campo small{display:block;font-size:11px;font-weight:700;letter-spacing:.14em;text-transform:uppercase;color:var(--oro);margin-bottom:4px}
+#tsl .campo span{font-size:15.5px;color:var(--texto)}
+#tsl .oculto{display:inline-block;filter:blur(5px);user-select:none;-webkit-user-select:none;background:var(--oro-l);border-radius:4px;padding:0 3px}
+#tsl .candado{display:flex;align-items:center;justify-content:center;gap:7px;margin:12px 0 0;font-size:13px;color:var(--oro);font-weight:600}
+#tsl .escribe{display:flex;align-items:center;gap:10px;margin:16px 4px 0;font-size:15px;color:var(--texto2);min-height:26px}
+#tsl .escribe .sp{width:18px;height:18px;border:2px solid var(--oro-l);border-top-color:var(--oro);border-radius:50%;animation:tsl-gira .9s linear infinite;flex:none}
+#tsl .escribe .cur{display:inline-block;width:1px;height:18px;background:var(--oro);margin-left:1px;animation:tsl-parpa .8s steps(2) infinite;vertical-align:-3px}
+@keyframes tsl-parpa{50%{opacity:0}}
+#tsl section{padding:32px 0 0}
+#tsl .cita{margin:0;border:1px solid var(--linea);border-radius:16px;padding:16px 18px;text-align:center;font:600 18px/1.45 var(--titulo);color:var(--texto);background:var(--tarjeta)}
+#tsl .texto p{color:var(--texto2)}
+#tsl .texto b{color:var(--texto)}
+#tsl .mark{background:rgba(240,138,164,.22);color:var(--texto);font-weight:600;padding:1px 4px;border-radius:3px}
+#tsl .abre{background:var(--tarjeta);border:1px solid var(--linea);border-radius:20px;padding:4px 18px}
+#tsl .abre div{padding:15px 0;border-top:1px solid var(--linea)}
+#tsl .abre div:first-child{border-top:0}
+#tsl .abre h3{margin:0 0 3px;font:600 15px Poppins,sans-serif;color:var(--texto)}
+#tsl .abre p{margin:0;font-size:15px;color:var(--texto2);line-height:1.5}
+#tsl .abre .todo{text-align:center;color:var(--suave);font-size:13.5px}
+#tsl .cierre{text-align:center;padding-top:30px}
+#tsl .cierre .frase{font-size:18px;color:var(--texto2);margin:0 0 6px}
+#tsl .cta-medio{padding-top:30px}
+#tsl .btn{display:block;width:100%;border:0;border-radius:16px;background:linear-gradient(180deg,var(--oro2) 0%,var(--oro-osc) 100%);color:#3a0a17;font:700 17.5px/1.25 Poppins,sans-serif;padding:19px 16px;cursor:pointer;box-shadow:0 12px 28px -10px rgba(212,166,74,.55);margin-top:18px;transition:transform .15s;animation:tsl-late 1.8s ease-in-out infinite}
+#tsl .btn:active{transform:scale(.98)}
+@keyframes tsl-late{50%{transform:scale(1.025)}}
+#tsl .no{display:block;margin:0 auto 40px;background:none;border:0;color:var(--suave);font:500 13.5px Poppins,sans-serif;text-decoration:underline;text-underline-offset:3px;cursor:pointer;padding:6px}
+#tsl .pd{margin-top:30px;border-left:3px solid var(--rosa);padding:4px 0 4px 16px;font-size:15px;color:var(--texto2)}
+#tsl .pd b{color:var(--texto)}
+#tsl .legal{font-size:11px;color:var(--suave);text-align:center;line-height:1.55;margin:30px 0 14px}
+#tsl .fade{opacity:0;transform:translateY(14px);transition:opacity .9s ease,transform .9s ease}
+#tsl .fade.on{opacity:1;transform:none}
+@media(max-width:380px){#tsl .h1{font-size:28px}#tsl .relato p{font-size:21px}}
+@media(prefers-reduced-motion:reduce){#tsl .btn{animation:none}}
+</style>
+
+<div id="tsl-intro" aria-hidden="true"><div class="carga"></div><p>Sto salvando il tuo ritratto…</p></div>
+<div id="tsl"><main class="col">
+  <div class="marca">&#10022; IL RITRATTO DELL’AMORE &middot; MARTA</div>
+  <div class="relato" id="tsl-relato"><p>Il tuo ritratto è già disegnato.</p><p>Ma le carte mi hanno mostrato un’altra cosa.</p><p>Qualcosa dell’anno che se ne va <em>ti è ancora addosso</em>.</p></div>
+
+  <div class="flecha fade">&darr;</div>
+  <p class="eyebrow fade">Aspetta &middot; non chiudere ancora</p>
+  <h1 class="h1 fade">Se prendi ancora qualcosa,<br>che sia <em>questo</em>.</h1>
+  <p class="bajada fade">È ciò che gli apre la strada perché arrivi.</p>
+
+  <div class="ficha fade">
+    <div class="cab"><span class="icono" aria-hidden="true">🥂</span><div><small>La tua notte del 31</small><b>Il Rituale di Capodanno per l’Amore</b></div></div>
+    <div class="linea"><div><i></i>Oggi<small>Hai il suo volto</small></div><div><i></i>Il 31<small>Fai il rituale</small></div><div><i></i>2027<small>Le 12 lune lo portano</small></div></div>
+    <div class="campo"><small>La candela che lo guida</small><span>una candela <span class="oculto">rosa</span> accesa alle <span class="oculto">23:47</span>, accanto al tuo ritratto</span></div>
+    <div class="campo"><small>Ciò che lasci andare il 30</small><span>un bagno di <span class="oculto">rose</span> e <span class="oculto">sale grosso</span>, con le parole che ti detto io</span></div>
+    <div class="campo"><small>La tua prima luna nuova</small><span>il <span class="oculto">18 gennaio</span>, con un rituale di <span class="oculto">5 minuti</span></span></div>
+    <p class="candado">&#128274; Si sblocca aggiungendolo al tuo ritratto.</p>
+  </div>
+  <p class="escribe fade"><span class="sp"></span><span id="tsl-tipeo"></span><span class="cur"></span></p>
+
+  <section class="texto fade"><p>Il vostro incontro è vicino, ma la strada non è ancora del tutto aperta. Un legame che non hai chiuso, una delusione che fa ancora male: finché resta lì, lui è in cammino ma gira in tondo.</p><p>E c’è una sola notte all’anno in cui tutto si sblocca: <b>la mezzanotte del 31, che è una porta</b>. Quello che fai in quei minuti segna i dodici mesi che arrivano.</p></section>
+
+  <div class="cta-medio"><button type="button" class="btn" data-pp-accept>Sì, voglio il mio rituale del 31</button></div>
+
+  <section class="fade"><div class="abre"><div><h3>La pulizia del 30</h3><p>Il bagno di rose e sale per lasciare andare ciò che l’anno vecchio ti ha lasciato.</p></div><div><h3>Il rituale di mezzanotte</h3><p>Cosa indossare, i 12 desideri con i 12 chicchi d’uva, il foglio da bruciare e la candela perché lui ti trovi.</p></div><div><h3>La lettera all’universo</h3><p>Come scrivere l’amore che vuoi vivere e dove custodirla tutto l’anno.</p></div><div><h3>Le 12 lune nuove del 2027</h3><p>Le date e un rituale di 5 minuti per ognuna, perché la strada non si richiuda.</p></div><div class="todo">Tutto con quello che hai già in casa. Lo ricevi in PDF, insieme al tuo ritratto.</div></div></section>
+
+  <section class="texto fade"><p class="cita">Mia nonna lo faceva ogni 31.<br>Mentre tutti brindavano, lei apriva la porta.</p></section>
+
+  <div class="cierre">
+    <p class="frase">Se prendi una sola cosa in più, che sia <span class="mark">aprirgli la strada</span>.</p>
+    <button type="button" class="btn" data-pp-accept>Sì, voglio il mio rituale del 31</button>
+  </div>
+
+  <div class="pd fade"><b>P.S.</b> — Il 31 arriva prestissimo. Se lasci passare questa volta, la prossima porta così si apre solo fra un anno. Si aggiunge al tuo ritratto nella stessa e-mail, senza reinserire la carta.</div>
+
+  <p class="legal">Prezzo: {price} (valore normale US$ 75,90). Pagamento unico, addebitato sulla stessa carta del tuo acquisto.<br>Toccando il pulsante accetti i Termini e Condizioni, incluso l’addebito dell’importo indicato in questa schermata per questa offerta aggiuntiva.</p>
+  <button type="button" class="no" data-pp-decline>No grazie, passerò il 31 come sempre</button>
+</main></div>
+<script>
+(function(){
+  var intro=document.getElementById('tsl-intro'), lineas=document.querySelectorAll('#tsl-relato p');
+  setTimeout(function(){ intro.classList.add('fuera'); setTimeout(function(){ intro.style.display='none'; },800);
+    lineas.forEach(function(p,i){ setTimeout(function(){ p.classList.add('on'); },350+i*650); }); },1700);
+  var fades=document.querySelectorAll('#tsl .fade');
+  if('IntersectionObserver' in window){
+    var io=new IntersectionObserver(function(es){ es.forEach(function(e){ if(e.isIntersecting){ e.target.classList.add('on'); io.unobserve(e.target); } }); },{rootMargin:'0px 0px -30px 0px',threshold:.05});
+    fades.forEach(function(el){ io.observe(el); });
+  } else fades.forEach(function(el){ el.classList.add('on'); });
+  var frases=["Il tuo rituale è già scritto…", "Passo dopo passo, con il suo orario…", "Manca solo aggiungerlo."], el=document.getElementById('tsl-tipeo'), fi=0, ci=0, borra=false;
+  (function tipea(){ var f=frases[fi];
+    if(!borra){ ci++; el.textContent=f.slice(0,ci); if(ci===f.length){ borra=true; return setTimeout(tipea,1800); } }
+    else { ci--; el.textContent=f.slice(0,ci); if(ci===0){ borra=false; fi=(fi+1)%frases.length; } }
+    setTimeout(tipea, borra?22:55); })();
+})();
+</script>

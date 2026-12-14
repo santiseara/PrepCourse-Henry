@@ -3,6 +3,9 @@
 - Tienda `il-ritratto-dell-amore.impultienda.ar` creada a mano, quiz pegado, 4 ebooks en US$ (18,90 / 16,90 / 11,90 / 9,90) generados con la IA de Impul (los 4 «Listo»). Nombre «🇮🇹 Il Ritratto dell’Amore (Retrato del Amor)», checkout y pestaña sin bandera. Verificado en vivo desde Chrome.
 - `palabras_gen.py`: soporte `it` y `condition_on_previous_text=False` (Whisper en bucle). WIKI: `retrato-del-amor.md` (sección RITRATTO) e índice.
 
+## 2026-12-13 (V) — Retrato IT: pospagos
+- 3 upsells TSL en italiano + 3 downsells con ruleta al 50 %, PDFs propios, funnel «Disparar siempre» probado en demo y activo. Scripts: `tsl_textos.py` (RA_IT), `pp_ra_paginas_it.py`, `pp_ra_pdfs_it.py`. WIKI: retrato-del-amor.md.
+
 ## 2026-12-13 (III) — Regla: los videos los sube Claude al Drive, siempre
 - Corrección de Santiago: nunca más "arrastralos vos". Primero calidad completa por Drive web; si pasa 10 MB, se recomprime lo justo y se sube. WIKI: `como-trabajar-con-santiago.md`.
 

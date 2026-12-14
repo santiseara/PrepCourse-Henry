@@ -5,6 +5,7 @@
 > ✅ = ya está en la WIKI · ⏳ = existe en tu wiki previa y todavía no lo subiste (la descripción viene de su índice).
 
 ## 🧠 Tu operación (empezar acá)
+- 🆕 [[certiobra]] — **Oferta nueva 🌎 español neutro: CertiObra** (clon exacto de `certiobra.impultienda.ar`, 78 ads, AR$ 19.990): evaluación de 20 preguntas de albañilería que vende el *Certificado de competencia Profesional* con QR a **US$ 16,90**. Quiz clonado el 14/12 (voseo → tú, términos neutros, testimonios rehechos en HTML con ciudades LATAM). Falta tienda, certificado PDF y bonos.
 - 🆕 [[felt-book-kit]] — **Oferta nueva 🇺🇸 inglés: Felt Book Kit** (clon de FeltProfit MasterKit, ~170 ads): moldes de fieltro para libros sensoriales. 10 guiones clonados de sus mejores (11/12).
 - ✅ [[como-trabajar-con-santiago]] — **Leer primero.** Rol, herramientas, reglas de interacción y glosario.
 - 🆕 [[reto-deshincha-barriga]] — **Oferta nueva 🇦🇷 Argentina: Reto Deshincha Barriga** (clon de `retomamaenforma.site`, LATAM, US$ 16,90): reto de 7 días para mamás con la barriga del posparto. **Quiz de 15 pantallas clonado el 8/12** sobre su HTML, en voseo, a **$17.990** (tachado $211.990), entrenadora propia **Caro Medina** con fotos IA y checkout `/checkout` con UTMs. **Tienda creada el 8/12: `reto-deshincha-barriga.impultienda.ar`**, con el quiz en vivo y 3 ebooks cargados (plan de 7 días + 2 bonos). Faltan pagos, pixel y ads.
@@ -212,6 +213,7 @@
 - 🆕 [[vies-anterieures-fr]] — **Vidas Pasadas en francés (Francia), 1:1.** Quiz, VSL de 10:55 (montaje del argentino trasladado por oraciones, avatar solo en sus ventanas), ebooks y tienda `ta-vie-anterieure`. 14,90 €. Palabra clave: **VIES ANTERIEURES**.
 
 ## Outputs
+- [Quiz CertiObra LATAM](../OUTPUTS/2026-12-14-quiz-certiobra-latam.html) — clon en español neutro, US$ 16,90 · ver [[certiobra]]
 - [2026-12-12 — Retrato del Amor: voces del quiz en inglés y húngaro](../OUTPUTS/2026-12-12-voces-retrato-del-amor-en-hu.md) — guiones del dibujo y del mensaje + estilo de voz · ver [[retrato-del-amor]]
 - [2026-12-13 · Guiones Emergency Medicine FR (EM01-EM10 en francés)](../OUTPUTS/2026-12-13-guiones-emergency-medicine-FR.md)
 - [2026-12-12 · VSL pospagos Retrato EN/HU](../OUTPUTS/2026-12-12-vsl-pospagos-retrato-en-hu.md) — 4 guiones molde Vidas Pasadas, inglés, húngaro y castellano

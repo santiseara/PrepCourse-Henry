@@ -1,0 +1,528 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Certificado de competencia Profesional para Albañiles | CertiObra Latinoamérica</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&family=Cinzel:wght@700;900&family=Great+Vibes&display=swap" rel="stylesheet">
+<style>
+:root{--ink:#14151a;--mut:#5d6270;--bg:#f2f2f0;--card:#fff;--line:#dcdcd8;--y:#ff8a1f;--y2:#e8630a;--yd:#8f3f00;--ys:#ffead6;--dark:#23262b;--ok:#15803d;--oks:#e5f6ea;--no:#c62828;--nos:#fdeaea}
+*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:Inter,system-ui,sans-serif;background:var(--bg);color:var(--ink);line-height:1.55;-webkit-font-smoothing:antialiased}
+.wrap{max-width:520px;margin:0 auto;padding:22px 16px 40px}
+.screen{display:none}.screen.on{display:block;animation:in .35s ease}
+@keyframes in{from{transform:translateY(10px)}to{transform:none}}
+svg.i{width:1.15em;height:1.15em;fill:none;stroke:currentColor;stroke-width:1.9;stroke-linecap:round;stroke-linejoin:round;flex:none;vertical-align:-.2em}
+.center{text-align:center}
+.card{background:var(--card);border:1px solid var(--line);border-radius:20px;padding:20px;margin-bottom:18px;box-shadow:0 12px 30px -22px rgba(20,21,26,.45)}
+.logo{width:140px;height:140px;display:block;margin:0 auto 10px;filter:drop-shadow(0 12px 22px rgba(232,99,10,.45))}
+.brand{font-size:30px;font-weight:900;letter-spacing:-.02em;text-align:center}
+.brand span{background:linear-gradient(90deg,var(--y2),#b84a00);-webkit-background-clip:text;background-clip:text;color:transparent}
+.sub{color:var(--mut);font-size:13px;text-align:center;margin-bottom:18px}
+.hz{height:10px;background:repeating-linear-gradient(135deg,var(--y) 0 14px,var(--dark) 14px 28px)}
+h2{font-size:19px;line-height:1.35;font-weight:800}
+.qhead{display:flex;gap:11px;align-items:flex-start;margin-bottom:14px}
+.ic{width:38px;height:38px;border-radius:12px;background:var(--dark);color:var(--y);display:grid;place-items:center;font-size:18px;flex:none}
+.card p+p{margin-top:13px}
+.bul{list-style:none;margin:18px 0}
+.bul li{display:flex;gap:10px;margin-bottom:11px;font-size:14.5px}
+.bul li .i{color:var(--y2);margin-top:3px}
+.btn{display:flex;width:100%;align-items:center;justify-content:center;gap:9px;border:0;border-radius:999px;cursor:pointer;font:900 15px/1.3 Inter,sans-serif;letter-spacing:.01em;padding:18px 22px;color:var(--dark);background:linear-gradient(135deg,#ffa03d,#f97316);box-shadow:0 14px 28px -12px rgba(232,99,10,.85);transition:transform .15s,opacity .15s;text-transform:uppercase;text-decoration:none;text-align:center}
+.btn:hover{transform:translateY(-2px)}.btn:disabled{opacity:.4;cursor:not-allowed;transform:none;box-shadow:none}
+.pulse{animation:pulse 1.8s infinite}@keyframes pulse{50%{transform:scale(1.025)}}
+.meta{display:flex;justify-content:center;gap:20px;font-size:12.5px;color:var(--mut);margin-top:13px}
+.legal{font-size:11px;color:#8a8e99;text-align:center;border-top:1px solid var(--line);padding-top:16px;margin-top:24px;line-height:1.7}
+/* areas */
+.area{display:flex;gap:13px;align-items:center;width:100%;text-align:left;font:inherit;background:var(--card);border:2px solid var(--line);border-radius:18px;padding:14px;margin-bottom:11px;cursor:pointer;transition:.15s;color:var(--ink)}
+.area b{display:block;font-size:14.5px;line-height:1.35}.area small{display:block;color:var(--mut);font-size:12.5px;line-height:1.45;margin-top:2px}
+.area .ic{background:#e8e8e5;color:var(--mut)}
+.area .box{width:22px;height:22px;border-radius:7px;border:2px solid #c4c4be;margin-left:auto;flex:none;display:grid;place-items:center;color:transparent}
+.area.sel{border-color:var(--y2);background:#fff4ea}.area.sel .ic{background:var(--dark);color:var(--y)}
+.area.sel .box{background:var(--y);border-color:var(--y);color:var(--dark)}
+/* quiz */
+.qtop{font-size:11.5px;font-weight:800;letter-spacing:.08em;text-align:center;color:var(--yd);margin-bottom:12px;text-transform:uppercase}
+.prow{display:flex;justify-content:space-between;font-size:13px;font-weight:700;margin-bottom:7px}
+.bar{height:9px;background:#dfdfdb;border-radius:99px;overflow:hidden}.bar i{display:block;height:100%;width:0;background:linear-gradient(90deg,var(--y),var(--y2));transition:width .35s}
+.min{font-size:11.5px;color:var(--mut);text-align:right;margin:5px 0 16px}
+.opt{display:flex;gap:12px;width:100%;text-align:left;font:500 14.5px/1.45 Inter,sans-serif;background:var(--card);border:2px solid var(--line);border-radius:16px;padding:14px;margin-bottom:10px;cursor:pointer;color:var(--ink)}
+.opt em{font-style:normal;font-weight:800;width:28px;height:28px;border-radius:9px;background:#e8e8e5;display:grid;place-items:center;flex:none;font-size:13px}
+.opt:hover,.opt.sel{border-color:var(--y2);background:#fff4ea}.opt.sel em{background:var(--y)}
+/* loader */
+.ring{width:130px;height:130px;border-radius:50%;margin:40px auto 28px;display:grid;place-items:center;background:conic-gradient(var(--y2) calc(var(--p)*1%),#dfdfdb 0)}
+.ring span{width:110px;height:110px;border-radius:50%;background:var(--bg);display:grid;place-items:center;font-size:30px;font-weight:900}
+.chk{display:flex;gap:10px;color:var(--ok);font-size:14px;margin-bottom:12px;opacity:.18;transition:opacity .4s}.chk.on{opacity:1}
+/* result */
+.big{font-size:56px;font-weight:900;line-height:1.1;color:var(--y2)}
+.pill{display:inline-flex;align-items:center;gap:8px;border-radius:999px;padding:8px 18px;font-size:13px;font-weight:800;background:var(--oks);color:var(--ok);margin:6px 0 10px}
+.pill.y{background:var(--ys);color:var(--yd)}
+input{width:100%;font:500 16px Inter,sans-serif;padding:15px 16px;border-radius:14px;border:2px solid var(--line);margin:7px 0 14px;outline:0}
+input:focus{border-color:var(--y2)}
+.lbl{font-size:10.5px;font-weight:800;letter-spacing:.14em;color:#9a9ea9;text-align:center;margin:20px 0 9px}
+.cert{width:100%;height:auto;display:block;border-radius:6px;box-shadow:0 18px 40px -20px rgba(0,0,0,.55)}
+.hl{color:#d25a05;font-weight:800}
+.two{display:grid;grid-template-columns:1fr 1fr;gap:10px;margin-bottom:14px}
+.two>div{border-radius:16px;padding:13px;border:1px solid}
+.two h4{display:flex;gap:6px;font-size:13px;line-height:1.35;margin-bottom:9px}
+.two li{list-style:none;display:flex;gap:6px;font-size:12px;line-height:1.45;margin-bottom:9px}.two li .i{margin-top:2px}
+.sin{background:var(--nos);border-color:#f5c2c2}.sin h4,.sin .i{color:var(--no)}
+.con{background:var(--oks);border-color:#bfe5cb}.con h4,.con .i{color:var(--ok)}
+.three{display:grid;grid-template-columns:repeat(3,1fr);gap:9px;margin-bottom:14px}
+.three div{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:13px 6px;text-align:center;font-size:11.5px;font-weight:600;line-height:1.35}
+.three .i{display:block;margin:0 auto 6px;font-size:22px;color:var(--y2)}
+.note{background:var(--dark);color:#f3f1ea;border-radius:20px;padding:20px;text-align:center;font-size:14px;margin-bottom:22px}
+.note .i{font-size:26px;color:var(--y);margin-bottom:8px}.note b{color:var(--y)}
+.fbw{background:#fff;border:1px solid var(--line);border-radius:18px;padding:16px 12px 6px}
+.fbc{display:flex;gap:9px;margin-bottom:16px}
+.prov img.fbav{width:44px;height:44px;border:0;border-radius:50%;object-fit:cover;flex:none}
+.fbb{flex:1;min-width:0}
+.fbq{background:#eff0f2;border-radius:16px;padding:9px 12px;font-size:14px;line-height:1.4;color:#1c1e21}
+.fbq b{display:block;font-size:14.5px;font-weight:800;margin-bottom:2px}
+.fbm{display:flex;justify-content:space-between;align-items:center;gap:6px;font-size:12px;font-weight:600;color:#65676b;padding:5px 4px 0}
+.fbl{display:flex;align-items:center;gap:5px;color:#1877f2;font-weight:700;font-size:13px;white-space:nowrap}
+.fbl svg{width:17px;height:17px}
+.fbr{font-size:13px;font-weight:700;color:#1877f2;padding:4px 4px 0}
+.rvw{background:#eef0f2;border:1px solid var(--line);border-radius:18px;padding:14px 12px 2px}
+.rvc{display:flex;gap:12px;align-items:flex-start;background:#fff;border:1px solid #e1e3e6;border-radius:16px;padding:14px 13px;margin-bottom:12px;box-shadow:0 3px 8px -4px rgba(0,0,0,.18)}
+.prov img.rvav{width:62px;height:62px;border:0;border-radius:50%;object-fit:cover;flex:none}
+.rvh{font-size:14px;color:#1c1e21;line-height:1.3;margin-bottom:5px}
+.rvh b{font-weight:800}
+.rvs{display:block;color:#f5b800;font-size:15px;letter-spacing:1px;margin-top:2px}
+.rvc p{font-size:13.5px;font-style:italic;line-height:1.45;color:#2a2c31}
+.prov{margin-bottom:24px}.prov img{display:block;width:100%;height:auto;border-radius:18px;border:1px solid var(--line)}.prov figcaption{font-size:13px;font-weight:700;color:#6d5200;background:#fff3cd;border:1.5px dashed #b98900;border-radius:12px;padding:30px 12px;text-align:center}
+.qr{background:var(--ys);border:1px solid #f5bd8a;border-radius:16px;padding:15px;margin-top:14px}
+.qr h4{display:flex;justify-content:center;gap:8px;font-size:13.5px;margin-bottom:8px}
+.li{list-style:none;text-align:left}.li li{display:flex;gap:9px;font-size:13px;margin-bottom:8px}.li .i{color:var(--ok);margin-top:3px}
+.offer{border:3px solid var(--y);box-shadow:0 24px 50px -26px rgba(232,99,10,.9);text-align:center}
+.tag{background:var(--dark);color:var(--y);border-radius:12px;padding:9px;font-size:12.5px;font-weight:800;margin-bottom:14px}
+.price{font-size:clamp(32px,9vw,44px);font-weight:900;letter-spacing:-.03em;line-height:1.15}.price small{font-size:13px;font-weight:600;color:var(--mut);letter-spacing:0}
+.once{background:var(--ys);border-radius:12px;padding:11px;font-size:13px;margin:12px 0 16px}
+.bonus{background:var(--oks);border:1px solid #bfe5cb;border-radius:16px;padding:14px;margin:8px 0 14px;text-align:left}
+.bonus h4{display:flex;gap:8px;color:var(--ok);font-size:13.5px;margin-bottom:9px}
+.guar{border:1px solid var(--line);border-radius:16px;padding:16px;margin-bottom:13px}.guar svg{width:104px;height:104px}
+.pay{display:flex;flex-wrap:wrap;justify-content:center;gap:6px 14px;font-size:11.5px;color:var(--mut);margin-bottom:15px;border-bottom:1px solid var(--line);padding-bottom:13px}
+.recv{background:linear-gradient(135deg,#ffead6,#eaf7ee);border:1px solid var(--line);border-radius:18px;padding:17px;margin-bottom:14px;font-size:13px}
+.recv h4{display:flex;gap:8px;margin-bottom:11px;font-size:14px}.recv .r{display:flex;gap:11px;margin-bottom:11px}
+.row{display:flex;gap:13px;margin-bottom:16px;font-size:13px}.row>.i{font-size:24px;color:var(--ok)}.row b{display:block;font-size:14px}
+.checks{display:flex;flex-wrap:wrap;justify-content:center;gap:6px 14px;font-size:11.5px;color:var(--mut);border-top:1px solid var(--line);padding-top:13px}.checks .i{color:var(--ok)}
+.warn{background:#fff3cd;border:1.5px dashed #b98900;border-radius:12px;padding:10px;font-size:12px;margin-top:10px;display:none}
+
+/* Acabado visual de garantía y elementos de confianza */
+.wrap .meta{display:grid;grid-template-columns:1fr 1fr;gap:10px;margin:18px auto 0;max-width:360px;text-align:center}
+.wrap .meta>span{display:flex;flex-direction:column;align-items:center;justify-content:center;gap:7px;padding:12px 5px;background:#f8f7f3;border:1px solid #dcdcd8;border-radius:14px;color:#30323a;font-size:12px;font-weight:800;line-height:1.35}
+.wrap .meta svg.i,.wrap .pay svg.i,.wrap .delivery-info svg.i{display:block;width:22px;height:22px;margin:0;flex:none;stroke-width:2;vertical-align:middle}
+.wrap .meta svg.i{color:#9c4a05}
+.wrap .guar{display:flex;flex-direction:column;align-items:center;justify-content:center;text-align:center;gap:10px;padding:22px 16px;background:radial-gradient(ellipse at top,#ffead6 0%,#fffaf5 55%,#fff 100%);border:1px solid #f5bd8a;border-radius:20px;box-shadow:0 8px 24px -20px #8f3f00;margin:18px 0}
+.wrap .guar>svg{display:block;width:132px;height:132px;margin:0 auto;filter:drop-shadow(0 7px 7px rgba(232,99,10,.22))}
+.wrap .guar .guarantee-title{font-size:16px;font-weight:900;line-height:1.35;color:#14151a;margin:0;text-align:center}
+.wrap .guar .guarantee-copy{font-size:13px;font-weight:600;line-height:1.6;color:#444751;margin:0;max-width:330px;text-align:center}
+.wrap .guar .guarantee-copy b{color:#14151a;font-weight:900}
+.wrap .pay{display:grid;grid-template-columns:1fr 1fr;gap:8px;padding:0 0 16px;margin:0 0 17px;text-align:center}
+.wrap .pay>span{display:flex;flex-direction:column;align-items:center;justify-content:center;gap:7px;min-width:0;background:#f7f8f5;border:1px solid #e2e6dc;border-radius:13px;padding:11px 5px;color:#30323a;font-weight:800;font-size:12px;line-height:1.4}
+.wrap .pay svg.i{color:#15803d}
+.wrap .delivery-info{display:grid;gap:8px;margin:16px 0 0;text-align:center}
+.wrap .delivery-info>div{display:flex;align-items:center;justify-content:center;gap:10px;padding:10px 8px;background:#f8f7f3;border:1px solid #dcdcd8;border-radius:12px;color:#30323a;font-size:12px;font-weight:750;line-height:1.45}
+.wrap .delivery-info svg.i{color:#9c4a05}
+.wrap .delivery-info .hl{color:#15803d;font-weight:900}
+@media(max-width:360px){.wrap .guar>svg{width:112px;height:112px}.wrap .pay>span,.wrap .meta>span,.wrap .delivery-info>div{font-size:11px}}
+</style>
+</head>
+<body>
+<div class="hz"></div>
+
+<svg style="display:none" xmlns="http://www.w3.org/2000/svg">
+  <symbol id="bolt" viewBox="0 0 24 24"><path d="m3 21 4-11 7 7zM10.5 13.5 14 10l3 1 4-5-3-3-5 4 1 3"/></symbol>
+  <symbol id="target" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><circle cx="12" cy="12" r="5"/><circle cx="12" cy="12" r="1"/></symbol>
+  <symbol id="check" viewBox="0 0 24 24"><path d="M5 13l4 4L19 7"/></symbol>
+  <symbol id="okc" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="m8 12 3 3 5-6"/></symbol>
+  <symbol id="xc" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="m9 9 6 6M15 9l-6 6"/></symbol>
+  <symbol id="shield" viewBox="0 0 24 24"><path d="M12 3 4 6v6c0 5 3.5 8 8 9 4.5-1 8-4 8-9V6z"/><path d="m9 12 2 2 4-4"/></symbol>
+  <symbol id="medal" viewBox="0 0 24 24"><circle cx="12" cy="9" r="6"/><path d="m8.5 14-1.5 8 5-3 5 3-1.5-8"/></symbol>
+  <symbol id="users" viewBox="0 0 24 24"><circle cx="9" cy="8" r="4"/><path d="M2 21a7 7 0 0 1 14 0M16 4a4 4 0 0 1 0 8M18 15a6 6 0 0 1 4 6"/></symbol>
+  <symbol id="case" viewBox="0 0 24 24"><rect x="3" y="7" width="18" height="13" rx="2"/><path d="M9 7V4h6v3M3 12h18"/></symbol>
+  <symbol id="mail" viewBox="0 0 24 24"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="m3 7 9 6 9-6"/></symbol>
+  <symbol id="lock" viewBox="0 0 24 24"><rect x="5" y="11" width="14" height="10" rx="2"/><path d="M8 11V7a4 4 0 0 1 8 0v4"/></symbol>
+  <symbol id="doc" viewBox="0 0 24 24"><path d="M6 2h9l5 5v15H6zM15 2v5h5M9 13h7M9 17h7"/></symbol>
+  <symbol id="gift" viewBox="0 0 24 24"><path d="M4 11h16v10H4zM3 7h18v4H3zM12 7v14M12 7S10 2 7.500 4 9 7 12 7zm0 0s2-5 4.500-3S15 7 12 7z"/></symbol>
+  <symbol id="help" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M9.500 9a2.500 2.500 0 1 1 3.500 2.300c-.7.4-1 1-1 1.7M12 17h.01"/></symbol>
+  <symbol id="down" viewBox="0 0 24 24"><path d="M12 3v12m-5-5 5 5 5-5M4 21h16"/></symbol>
+  <symbol id="arrow" viewBox="0 0 24 24"><path d="M5 12h14m-6-6 6 6-6 6"/></symbol>
+  <symbol id="clock" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></symbol>
+  <!-- iconos de áreas -->
+  <symbol id="ruler" viewBox="0 0 24 24"><path d="M3 16 16 3l5 5L8 21zM7 12l2 2M10 9l2 2M13 6l2 2"/></symbol>
+  <symbol id="brick" viewBox="0 0 24 24"><path d="M3 5h18v14H3zM3 9.7h18M3 14.3h18M12 5v4.700M8 9.700v4.600M16 9.700v4.600M12 14.300V19"/></symbol>
+  <symbol id="trowel" viewBox="0 0 24 24"><path d="m3 21 4-11 7 7zM10.500 13.500 14 10l3 1 4-5-3-3-5 4 1 3"/></symbol>
+  <symbol id="grid" viewBox="0 0 24 24"><path d="M3 3h18v18H3zM12 3v18M3 12h18"/></symbol>
+  <symbol id="drop" viewBox="0 0 24 24"><path d="M12 3s7 7.500 7 12a7 7 0 0 1-14 0c0-4.500 7-12 7-12z"/></symbol>
+  <symbol id="helmet" viewBox="0 0 24 24"><path d="M3 18h18M5 18v-3a7 7 0 0 1 14 0v3M10 8.500V5h4v3.500"/></symbol>
+  <symbol id="polish" viewBox="0 0 24 24"><path d="M9 3h6v7H9zM7 10h10l1 3v8H6v-8z"/></symbol>
+  <symbol id="spark" viewBox="0 0 24 24"><path d="M11 3l2 6 6 2-6 2-2 6-2-6-6-2 6-2zM19 15v6M16 18h6"/></symbol>
+  <symbol id="hand" viewBox="0 0 24 24"><path d="M7 12V5a1.500 1.500 0 0 1 3 0v6M10 11V3.500a1.500 1.500 0 0 1 3 0V11M13 11V5a1.500 1.500 0 0 1 3 0v7M16 12V8a1.500 1.500 0 0 1 3 0v6c0 5-3 8-7 8-3 0-5-1.500-7-5l-2-3.500c1-1.500 2.500-1 4 .5"/></symbol>
+  <symbol id="brush" viewBox="0 0 24 24"><path d="m14 4 6 6-8 4-2-2zM10 12c-4 0-3 6-7 7 3 3 11 2 9-5"/></symbol>
+  <symbol id="scissors" viewBox="0 0 24 24"><circle cx="6" cy="6" r="3"/><circle cx="6" cy="18" r="3"/><path d="M8.5 8 20 19M8.5 16 20 5"/></symbol>
+  <symbol id="palette" viewBox="0 0 24 24"><path d="M12 3a9 9 0 1 0 0 18c1.500 0 2-1 1.500-2.500S14 16 16 16h2a3 3 0 0 0 3-3c0-5.500-4-10-9-10zM7.500 11h.01M10 7.500h.01M15 7.500h.01"/></symbol>
+  <symbol id="dryer" viewBox="0 0 24 24"><path d="M3 8c0-3 3-5 7-5l11 2v6l-11 2c-4 0-7-2-7-5zM9 13l2 8h4l-2-8M10 8h.01"/></symbol>
+  <symbol id="comb" viewBox="0 0 24 24"><path d="M3 7h18v5H3zM5 12v6M8 12v6M11 12v6M14 12v6M17 12v6M20 12v6"/></symbol>
+  <symbol id="razor" viewBox="0 0 24 24"><path d="M3 8l12-4 2 5-12 4zM15 9l5 11-3 1-5-10"/></symbol>
+  <symbol id="clipper" viewBox="0 0 24 24"><path d="M8 8h8l1 11a2 2 0 0 1-2 2H9a2 2 0 0 1-2-2zM8 8V6h8v2M9 6V3M12 6V3M15 6V3M12 12v4"/></symbol>
+  <symbol id="mustache" viewBox="0 0 24 24"><path d="M12 11c2-3 5-3 6 0s3 3 4 1c0 5-3 6-6 6s-4-2-4-4c0 2-1 4-4 4s-6-1-6-6c1 2 3 2 4-1s4-3 6 0z"/></symbol>
+</svg>
+
+<!-- Logo propio (símbolo reutilizable) -->
+<svg width="0" height="0" style="position:absolute" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="gold" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#ffd9b0"/><stop offset=".45" stop-color="#ff8a1f"/><stop offset="1" stop-color="#b84a00"/></linearGradient>
+    <path id="arcTop" d="M 30 110 A 80 80 0 0 1 190 110"/>
+    <path id="arcBot" d="M 23 110 A 87 87 0 0 0 197 110"/>
+  </defs>
+  <symbol id="logo" viewBox="0 0 220 220">
+    <circle cx="110" cy="110" r="107" fill="url(#gold)"/>
+    <circle cx="110" cy="110" r="99" fill="#23262b"/>
+    <circle cx="110" cy="110" r="68" fill="none" stroke="url(#gold)" stroke-width="2.5"/>
+    <text font-family="Inter,sans-serif" font-weight="800" font-size="12.5" letter-spacing="1.6" fill="#ffb266"><textPath href="#arcTop" startOffset="50%" text-anchor="middle">CERTIFICACIÓN PROFESIONAL</textPath></text>
+    <text font-family="Inter,sans-serif" font-weight="800" font-size="12" letter-spacing="2" fill="#ffb266"><textPath href="#arcBot" startOffset="50%" text-anchor="middle">ALBAÑILES · LATINOAMÉRICA</textPath></text>
+    <g transform="translate(74 46) scale(3)" fill="none" stroke="url(#gold)" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="m3 21 4-11 7 7zM10.5 13.5 14 10l3 1 4-5-3-3-5 4 1 3"/></g>
+    <rect x="46" y="116" width="128" height="33" rx="8" fill="#23262b" stroke="url(#gold)" stroke-width="2.5"/>
+    <text x="110" y="140" text-anchor="middle" font-family="Inter,sans-serif" font-weight="900" font-size="22" fill="#fff">Certi<tspan fill="#ff8a1f">Obra</tspan></text>
+  </symbol>
+</svg>
+
+<main class="wrap">
+
+<!-- 1 · PORTADA -->
+<section class="screen on" id="s-home">
+  <svg class="logo" role="img" aria-label="CertiObra Latinoamérica"><use href="#logo"/></svg>
+  <h1 class="brand">CertiObra <span>Latinoamérica</span></h1>
+  <p class="sub">CertiObra — Desafío de Evaluación Técnica · CertiObra Latinoamérica</p>
+  <div class="card">
+    <div class="qhead"><span class="ic"><svg class="i"><use href="#bolt"/></svg></span><h2>¿Ya trabajas o trabajaste como Albañil?</h2></div>
+    <p>Este Certificado de competencia Profesional está pensado para quienes ya trabajan en obra como <b>Albañil</b> en Latinoamérica y buscan comprobar su dominio práctico y conocimientos aplicados en construcción, reformas y terminaciones.</p>
+    <p>Vas a elegir tus áreas de desempeño y responder <b>20 preguntas prácticas basadas en el trabajo real</b>: mezclas y materiales, mampostería, revoques y contrapisos, colocación de recubrimientos, humedad e impermeabilización y seguridad en obra. Al finalizar, puedes emitir tu certificado y recibir en tu correo electrónico el enlace para descargarlo.</p>
+    <p>La evaluación está orientada a quienes trabajan con la cuchara, el nivel y la plomada. Es tu oportunidad de <b>registrar tu participación y experiencia declarada</b> y confianza ante clientes, condominios y empresas en toda Latinoamérica.</p>
+    <ul class="bul">
+      <li><svg class="i"><use href="#okc"/></svg><span><b>Credibilidad ante tus clientes</b> — demuestra lo que sabes de mezclas, muros y terminaciones</span></li>
+      <li><svg class="i"><use href="#medal"/></svg><span><b>Destacamiento profesional</b> — muestra tu oficio ante particulares, condominios, arquitectos y constructoras</span></li>
+      <li><svg class="i"><use href="#case"/></svg><span><b>Mejores presupuestos</b> — defiende tu precio en cada pared, contrapiso y remodelación</span></li>
+      <li><svg class="i"><use href="#target"/></svg><span><b>20 preguntas</b> para completar la evaluación</span></li>
+    </ul>
+    <p class="center" style="font-weight:800;margin-bottom:14px">¿Estás listo(a) para comprobar tu experiencia?</p>
+    <button class="btn pulse" data-go="s-areas">Comenzar evaluación de competencias <svg class="i"><use href="#arrow"/></svg></button>
+    <div class="meta"><span><svg class="i"><use href="#clock"/></svg> ~10 min</span><span><svg class="i"><use href="#lock"/></svg> 100% seguro</span></div>
+  </div>
+</section>
+
+<!-- 2 · ÁREAS -->
+<section class="screen" id="s-areas">
+  <h2 class="center">¿En qué áreas trabajas?</h2>
+  <p class="sub" style="margin-top:6px">Selecciona todas las áreas en las que tienes experiencia práctica. Tus 20 preguntas priorizan las áreas elegidas.</p>
+  <div id="areas"></div>
+  <button class="btn" id="startQuiz" disabled>Iniciar evaluación <svg class="i"><use href="#arrow"/></svg></button>
+</section>
+
+<!-- 3 · PREGUNTAS -->
+<section class="screen" id="s-quiz">
+  <div class="qtop">Desafío de evaluación técnica de albañilería</div>
+  <div class="prow"><span id="qn"></span><span id="qp"></span></div>
+  <div class="bar"><i id="qb"></i></div>
+  <div class="min"></div>
+  <h2 id="qt" style="margin-bottom:16px"></h2>
+  <div id="opts"></div>
+</section>
+
+<!-- 4 · CARGA -->
+<section class="screen" id="s-load">
+  <div class="ring" id="ring" style="--p:0"><span id="rp">0%</span></div>
+  <div class="chk"><svg class="i"><use href="#okc"/></svg>Verificando respuestas con base técnica en albañilería...</div>
+  <div class="chk"><svg class="i"><use href="#okc"/></svg>Validando competencias en mampostería, revoques y colocaciones...</div>
+  <div class="chk"><svg class="i"><use href="#okc"/></svg>Revisando criterios de seguridad y calidad en obra...</div>
+  <div class="chk"><svg class="i"><use href="#okc"/></svg>Generando tu resultado de competencia profesional...</div>
+</section>
+
+<!-- 4b · NO APROBADO -->
+<section class="screen" id="s-fail">
+  <div class="card center">
+    <div class="big" id="failPct"></div>
+    <h2 style="margin:8px 0">Todavía no llegaste al 70%</h2>
+    <p style="margin-bottom:18px">Repasa dosificaciones, impermeabilización y seguridad, y vuelve a intentarlo. No tiene costo.</p>
+    <button class="btn" data-go="s-areas">Volver a intentar</button>
+  </div>
+</section>
+
+<!-- 5 · RESULTADO + NOMBRE -->
+<section class="screen" id="s-result">
+  <div class="center">
+    <svg class="i" style="font-size:52px;color:var(--ok)"><use href="#medal"/></svg>
+    <div class="pill"><svg class="i"><use href="#bolt"/></svg><span class="level"></span></div>
+    <p style="font-size:14px;color:var(--mut);margin-bottom:18px">Completaste la evaluación técnica de albañilería.</p>
+  </div>
+  <div class="card">
+    <div class="pill" style="display:flex;justify-content:center"><svg class="i"><use href="#okc"/></svg>¡Evaluación completada!</div>
+    <h2>Mira cómo va a quedar:</h2>
+    <p style="font-size:14px">Escribe tu nombre tal como debe aparecer en tu Certificado de competencia Profesional:</p>
+    <label for="name" style="display:block;font-size:13px;font-weight:700;margin-top:13px">Nombre completo</label>
+    <input id="name" maxlength="40" placeholder="Ej: Ramón Alberto Hernández" autocomplete="name">
+    <button class="btn" id="secure" disabled>Asegurar mi Certificado de competencia Profesional <svg class="i"><use href="#arrow"/></svg></button>
+  </div>
+  <div class="certs"></div>
+</section>
+
+<!-- 6 · OFERTA -->
+<section class="screen" id="s-offer">
+  <div class="center">
+    <div class="pill y"><svg class="i"><use href="#users"/></svg>Para albañiles de toda Latinoamérica</div><br>
+    <div class="pill"><svg class="i"><use href="#medal"/></svg><span class="level"></span></div>
+    <h2 style="font-size:23px;margin-bottom:10px"><span class="uname"></span>, ¡lo lograste! Ahora asegura tu Certificado de competencia Profesional.</h2>
+    <p style="font-size:14px;color:var(--mut)">Completaste la evaluación en las áreas declaradas: <b id="myAreas" style="color:var(--ink)"></b>. Tu Certificado de competencia Profesional está listo. <span class="hl">Emítelo ahora y recíbelo en el E-MAIL registrado.</span></p>
+  </div>
+  <div class="certs"></div>
+
+  <h2 class="center" style="margin:26px 0 13px">Lo que cambia en tu carrera:</h2>
+  <div class="two">
+    <div class="sin"><h4><svg class="i"><use href="#xc"/></svg>SIN certificado:</h4><ul>
+      <li><svg class="i"><use href="#xc"/></svg>Tienes años de oficio levantando paredes y haciendo reformas, pero nada para mostrarlo</li>
+      <li><svg class="i"><use href="#xc"/></svg>Pierdes obras en condominios, comercios y constructoras frente a quienes presentan un respaldo</li>
+      <li><svg class="i"><use href="#xc"/></svg>Te regatean el presupuesto y te comparan con improvisados que no usan nivel ni impermeabilizan</li>
+    </ul></div>
+    <div class="con"><h4><svg class="i"><use href="#okc"/></svg>CON Certificado de competencia Profesional:</h4><ul>
+      <li><svg class="i"><use href="#okc"/></svg>Documento con código QR para que tu cliente, condominio o empresa lo verifique</li>
+      <li><svg class="i"><use href="#okc"/></svg>Destácate al cotizar ampliaciones, revoques, pisos y remodelaciones completas</li>
+      <li><svg class="i"><use href="#okc"/></svg>Preséntalo junto a tus presupuestos y defiende el precio de cada trabajo</li>
+    </ul></div>
+  </div>
+  <div class="three">
+    <div><svg class="i"><use href="#target"/></svg>Súmalo a tu currículum</div>
+    <div><svg class="i"><use href="#users"/></svg>Muéstralo en cada visita</div>
+    <div><svg class="i"><use href="#case"/></svg>Envíalo con tu presupuesto</div>
+  </div>
+  <div class="note"><svg class="i"><use href="#case"/></svg><br>Esto no es un curso. Es un <b>registro de tu competencia profesional</b> con AÑOS de oficio en obra: mezclas, mampostería, revoques, contrapisos, colocaciones, impermeabilización y seguridad. Un documento para mostrarle a cada cliente tu nivel técnico.</div>
+
+  <h2 class="center" style="margin-bottom:13px">Esto es lo que dicen los colegas que se han certificado.</h2>
+ <figure class="prov"><div class="fbw"><div class="fbc"><img class="fbav" src="data:image/webp;base64,UklGRqwQAABXRUJQVlA4IKAQAABwTACdASqgAKAAPmEmkUYkIaGhJ7C+mIAMCWMAx9w5rGd+iNfkvxb+fd0kFKoh4w4tegP5/oi5F+zDUj7y8dfCngNP5zF9SNNg84H2AwJeLYACPFiffHR/uFQfSpkUVau5wEjLzcpzp9WK9uzTbt7ohqEnQmDoieduhe90qqkemPzFxqRvtbU2qikGaq49E+4z2q8knsTag9B3+pIDSm3Cbsmn/Gmqcc8sW9llLthhqUCXpHL+hxV+FXWv7/2SD/Dq1dSPzrjY0ZzPlUgEDsv/4bmrENVYCPPtrFm5EfNYPcJg8IoowcD74gY5VdW50ckti58VhxPkAAoYx7a9Q8paCK5YYUekHH7nslmg7lz8+2c6LmaeVp7e0otZSseER5wHmd/U+XW/FF/T7hAJBBwIJvMdyjfYVWNNAWwuWblL1R6ljfQ09QTIr8Z7jARuWGRe3yr/SQkj/SG2+EdOut6h0GebXcZ6Wy/g0UysWpt+IO1nipJvu8deoIV0h12ve3945579g2o5yWctPrWjN/W8/V2UNo5vKA75Vvpq1W9OvbyH5pWjBrBRYMdpwdsYywn/fKliAVbg6TTlQQbUtGBVUTo7SC8aDuFasQFWYXTQhid1vSofkw8gA7MsIYFIAzmXgRsm7yUmNvs/uPmI6KDrsP/YU2f+J9YKxBRWoW9mJ3LZMIa/9hvdIYWLuR95I32S7aQuOT4bbGVktFLRLe1imnDVvg4amNS7W3eYBZXSMo8QM48CrS6LsGzd2jReVJE9QJxYfMNWEaU8C4rO1gtf+DN6q6eb7L/BEwlpCXgbyuyvep0tQjqEFFpqAAD+/k3gjfz8vKeX9S6kahFjAOisBfXoTmkImqx9UPCFlvmYcftyjzk79nEyqEqce882ucNiKaasOKQhMd4nui2+zKTddbT60QkLA/uv/nQcVi8aWulMdReznl6qTe6Ut7rztU4oMNWvqIYnEMa3VlDEz04gYJ6zUpkUPvddVdAMkArHyoZE6g0iNwIvdsLC9S6Ugwcp+nO5iJJTAY85mDTwllN4pCe81YWhyICU4f/VHE9StszOgQOVXl6CDn9B2YJKTtyKVGS7qRKUT4PRULFjrD7dfX9i7Lrwfxc68k90HJvjhjgfnYhxVnxnV1YRYtK15XYQz+gS9x5qPVqADI1V36WFdM+Y3EuUTKV423Xt1xXtqDYFBT/aKmmlRDOHBzy50dX+Lgr+DYKtBIlBROiym+6CiiX3/j3zMaIcys3QXmq5WCjvw8JfEQTElJlQevucLD+fRO8CTj8wJG8AxXpSLrp7GEEp1D0zVkRnaNbNfi42ngAJNj4Wft8p2dG7FcD9RXoelVAvNrqQK9yVNKZw97Si34SHIeu3H4jrkZEpaWnPEmJo4qpPqLBpyIUAveBn6l2xfZgTTg4jYkrtWKpZTwatjqqyn99rO7VmtuROCw97bYawKp75lOws6C2b4tdQjcVS2kn1L71WSFpv/QSRl3XwgfKK4Ok7nlKPE0az0N1rCw+8wA7fUUMdmCy/b5J8uF35YXGZW+o6vLz9Z7vE7epeNxtkndeie1LQPNhEw/EBKl/G5Lc6m65qHHSpmRKGJifWhNJS4UTWfoM+ChOzp5tZVXM3J4wUg0oenpnfMFhed9TejqjIm3n4KJvoISgDHLatdFHDbAVGnSQUbndQv6VoW5BElif6ZFN8+EopNwAjs+nAiy3QZ8xalU7r3TX5dnBelQ94EHgdllvmNVAhnkSZUQNzRpK4rTskoSxTm5wGONN3iBVV+TrQQtyDd0SYASI8jlqgTQ7Iki9guA0YNSME7FINZw7y/pVslgo0FyLuVXCnqhOZO9JPEXF5EH5lO4T7Gg5MW1J43zKp5PutbvHLw+a16YNUlUihu5tpqzlYUhG1nv/jCoju15GHY/TWOVq/89WYs1uCEKkhaSheOGIpTsw/zt/uea0Q3XuwrnWnIr8BwqbIPqaHLE9bZS3LNyn4+ADTuvEiiQnkh7CQXQ/yE3VuK3Ruw5yk4DGCxRCiA8V5+6k8+gll1C7Z5axmJMpcdqRPQ52j8j3tLa8jISDf2nh8xu/mMPpbfQejKP0yT3RWDFaufJ52BoUvLKjGqbB7MxP984EHsz8AEAKO1fgUlT8MVRXy5vPGGQofch1T8VEFe/xI11e4iOfNuSZMDcHP73BFHjOMWRoWmcOvTTJqFcqf5QWDbgw6xMt8HxMUaTNFxlUw+8B88DTSPC4m/F0s0/iXFFIVbBq+fYuJfTnG+GOrypJugkpBd42S/ECSgC6LpFuMixxyV/XvMzsvDity0dtvJR0FjjLvDrL0w+zryt9zr//Cq2mrFQdlCH4QGPkeWFxl1vKcBxt+pjQcz6miLKWfrb+Biuvz8B6d71LanCOQsQUslWnBy80hyrzK+a5GN93aPd37zqfV6o5s6qGuZA0P9rqhjnsuSwJW/zYDxlpkDjq7Nboz8geDI20MLDzO6y++csES3qC/gcSe1ym93utu0FfLQnTVIkq5/bmvCtRu4qUz2AZoAU8zOlAfIHxyRRC8+KeCX+k07J0p3LAPt21eXK+rVqUHEL1JKKllZSui93C6YZmnRDYdJhDNd9oaGKL/+9jaLQMjnw4k+A+HvQki+E2Yik0Y121xiRJ2v482gnQVueQcLpTSqar0Jlsuoccw8wE6EBBRxd7rMCSZtpa3C3c5PJY8ifaSHBNVsvOz+9qiXvJZtu4Idym+gU389Gcolje14Ppnc06ITRPNeW0caTai8iIouUI0p44W0l0GQ8NrTRfod0YnkrFPRo8SzgvEz7xGM5Ml77AjCiJkkYO2ayC6CnskjScntpkK0kuKFxTRw6dHgfgrpUlsqzRMvTf8j9iBdLn2bGt57QLsaEeBTuyFSpHKdcwtQ77TzbqI5quFV+SECs3zWJMuVitZbzfyvZESzoy++FDla0C4ezmRsKZooag/PPOH4sdblFRiB6XgeD2tH+uXB5H6ZgIoo7EDyHVKlDPSCaVjqs4k6av1/3rx/+dc26wsV4t9yZAiffCMOFDgoKD57O5GKEGE638DFcejJ5qldpm69ngh8PbIFBY4mJ3KJq5iZuIAptGttX91xIO5h3WMUPKHL5aCIPCDSmLRvlxwF/Lti/zQLzAyXluq1cOBX7fm/tQ+WMMK6k1x8qP2e2RUfAcl7eUxDTqrBw8+3n6ElxKSmkCpRpgVEKZVQUFT+p8Lz5wQAXDJFnD3FkXhYP0W0VpKtcKAThz4XfZG6mrW6TiZ0gjHVDrl8wWcW6k5+TQlkZyFBImcb8G3QLG5eWY+SSA8Fv4iWK1VcnDGVfIn/zoQoOpChGuwi1Hzz3uW6gsbXzmjpF8B6DUyxCZZ2KZaoAFWF3+qm6OQWg7LtuCmtPFchMU/5S6cv2+MjZbGZdydBmoeLNiuycB35GoTZSCvrp5pHEUoscUXPqQtipXCAz2lkNHw8n0Ko9ztbp7CqAMQynxjOa/Ok6YZw+5VUSV475fVx16C45Y5uTpCwr8S9kS833c2nshKftyW0GIpOaNcrTD96j/7gAI+JuOWaUTtSxhnCLUmQ8biYohexK6VZF8PVKP5cF+jggFF2zRmoHtAuDQgQxcuuer++CGsFDtnwASRIHK9IDyMcnHUjydEMxmzRh0voskPEo1n0DFX8IECO11HjAcZMpcy3XCeprTspO1+Cf1LUYeXCTv5Ct3VDJxOhadyYO8iEtiT/wlAYYz3NNudp9VW/wbqXQrfOeDjEjde2s0rnXp5mxLb66aDvpkNV4vtVmZFdwLaaoemTPAZBHDFLXSfIt8CeGss5egOBc0918Rp+BYdbHdb7e5uIGlTQZJaXolA9P2YPi5QT5ly3wOvrDLG7/nf/CrpTC7HMR2p5VeYA0dwwDN/0IZ341Wxmz5x1s3d/pBvPnVLyqi/WGLhGP1sGUU5/no/QeKjpY2NjCPuGXKK63ByUSNvxvQ56zTLSqutUcfi4KMnCNiVbaO5P9qprezwmXlqx2ujtjoYvua3ODlKiRU42XR++zb4Rmcrr/ou+wJIZ/9WNpsqQcsEBo6png3wEMRF324cBnh6TESymPPHOfWK/RZoOSO7CLSTSgIfzKuUHWlq5sCRxiJbw5e04eqttqyvPK7JN0COd39FAuhxgt0TkwgoIv+dUJ6+GON/5zMZ3ZZ1cRNX0s7Z+kytiJ9lIyIgMuNErTaCUZHGjwVOLzYiEY/nJhTSzX7GAQyY93YuxNaSnWrpMC+e24MlH+orjW+rhl7raV5+/BgRjlcMmrC3zmiS6/a8t2kVxkHiR4csd661wg6L9Kps1gvxSWTCsfW34JNmUVllyxiwnpZEGW/cy7YqKIojoChjHjfEWZcvOXq3gZ+GzZTTuMB2M6aupNJrlJu6HvAW021S5ReoDKyAzmC/ryJf9TLhFod1TNPAJsk4CUtLKIn13EnH6IBbT4yC9oXCgfZNme5xUw1jmZ4hMTuu7pSVmtqtwrTsl9Tdj55+9d2We/HmP0QRxjbrgq70vgyVcVj7Hch2/+zPH7GCIh0PSUiX18AaO3PNm8z+psZqa7YISLLR95Nb41KbhwcucJvuqnGjNNNT5ZFYzx0Fb5QJKusK2sijimlP2y0svMoruOxn5tZYi9ZwAPEvlp5YeWDrUz+BxpXNfsGQA5UGmeaCeqksxbj++II7ynzZ1b4F0xd4gRXfobm8TTepip+7dcLqRAZTXUnOsSRQJdpaRrsEq/kgUSz4hrKB50E4fOoIQiRxJMr3RFkyc8tLikyB5w0lF16zCIeSsNLlPNEFa6pb0D58k7JAsHG91K8kAdvQYTg8GPjDhU60xAqy74Azcag/L5JXpQ8XmkxUVUnvfjRHJ1p58Iaoea6esK1/1PzSX7AhYmOOvG1TwiDhV0yCCFicHOBc+6VyoT+4htX3zF2gpD69XdU1LhsFjm74c1ap+db1+IL/K8gv2vQur6ehPG6Bo4Nn1TsNX2UOUKlmAKOMytXEw/Mem+TlCAWGA/WjOYQpQVeeT/jyd7bGpKtYK3TC5csLgFWeP9dEZM6jouKv0g83dPGZFFkLOrc2Y/ItT7gc85o7m0x6sCn3iRs/ZEQpK+zFIHUfjKjPAEGRsRjqFMrQpFjAiT6zWSsOkfMF7paCjIwDvwcVk8MvfzVH0mquWFORArBhRb8iTgzaz3iEV0xYA+oG5qM2gAAABuAHkeGM3t+YrkFv1r5iyuC+zJU7f79yz2iRVNE7ijz9KVuHOszbpiGu3fvjv6kSFGLEMjN7lAKqvsnaHSlFuXC1XxXG0+D8MnQav4NFb+S8/ClgZolYpuWyaQ19/j3/uN+rRRN8vUuolBTFcmynPveMzGsetgiU8WyXb1Sy5Rhn+xSVhHY7CNa9wboaX3fcacmANmcb2tY8g3VRMgiZZW9nseaab1TB7UVaF0I0jd5CaRfW2wCDV2E3c7NLg2H6C4XUcEUXC7XJGqL/eO6w+rWpdb63Fde5TAW7fdf8a0pK2xXB+drOlb29ga2TtiruDAAI9pz+BjOQ7nnj6Vv0ZZy42C2WmW6fHlpCa/+U0TjRAk4T34FS7NNWasZujEe62VqL5Ou2XV2GY6faM2JspFLa57+O7gn/fXAXzKIylq89o16NwQBWX1+3/iXREo1NCSZpveJcHgV3s2z0Fj98TGpjCAB8WwAAAA==" alt="" width="160" height="160"><div class="fbb"><div class="fbq"><b>Ramón Alberto Hernández</b>Acabo de recibir mi Certificado de competencia Profesional. Lo adjunté a un presupuesto para una ampliación en un local de Guadalajara y el dueño me eligió por la seriedad y el código QR. ¡Recomendado, colegas!</div><div class="fbm"><span>Me gusta · Responder · 1 día</span><span class="fbl"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="12" fill="#1877f2"/><path d="M7 11h2.4v6.5H7zM10.4 17.5V11l2.7-4.2c.5-.7 1.6-.4 1.6.5V10h2.6c.8 0 1.4.7 1.2 1.5l-1.1 5c-.1.6-.7 1-1.3 1z" fill="#fff"/></svg>47 likes</span></div><div class="fbr">↳ 2 respuestas</div></div></div><div class="fbc"><img class="fbav" src="data:image/webp;base64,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" alt="" width="160" height="160"><div class="fbb"><div class="fbq"><b>Hugo Daniel Restrepo</b>Llevo más de 12 años en la obra en Medellín y nunca había tenido un documento que muestre mi experiencia en mampostería, revoques y porcelanato. Ahora me confían remodelaciones grandes. ⭐⭐⭐⭐⭐</div><div class="fbm"><span>Me gusta · Responder · 5 días</span><span class="fbl"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="12" fill="#1877f2"/><path d="M7 11h2.4v6.5H7zM10.4 17.5V11l2.7-4.2c.5-.7 1.6-.4 1.6.5V10h2.6c.8 0 1.4.7 1.2 1.5l-1.1 5c-.1.6-.7 1-1.3 1z" fill="#fff"/></svg>63 likes</span></div><div class="fbr">↳ 1 respuesta</div></div></div><div class="fbc"><img class="fbav" src="data:image/webp;base64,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" alt="" width="160" height="160"><div class="fbb"><div class="fbq"><b>Walter Omar Quispe</b>El proceso fue súper claro y rápido. Una constructora de Lima escaneó el QR y me sumó a su lista de proveedores. 👏</div><div class="fbm"><span>Me gusta · Responder · 1 semana</span><span class="fbl"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="12" fill="#1877f2"/><path d="M7 11h2.4v6.5H7zM10.4 17.5V11l2.7-4.2c.5-.7 1.6-.4 1.6.5V10h2.6c.8 0 1.4.7 1.2 1.5l-1.1 5c-.1.6-.7 1-1.3 1z" fill="#fff"/></svg>35 likes</span></div><div class="fbr">↳ 3 respuestas</div></div></div><div class="fbc"><img class="fbav" src="data:image/webp;base64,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" alt="" width="160" height="160"><div class="fbb"><div class="fbq"><b>Julio César Medina</b>Hago remodelaciones y arreglos de humedad en Santiago, y este respaldo me dio otro peso al presentar presupuestos. 👍</div><div class="fbm"><span>Me gusta · Responder · 3 días</span><span class="fbl"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="12" fill="#1877f2"/><path d="M7 11h2.4v6.5H7zM10.4 17.5V11l2.7-4.2c.5-.7 1.6-.4 1.6.5V10h2.6c.8 0 1.4.7 1.2 1.5l-1.1 5c-.1.6-.7 1-1.3 1z" fill="#fff"/></svg>52 likes</span></div><div class="fbr">↳ 1 respuesta</div></div></div></div></figure>
+
+  <h2 class="center" style="margin-bottom:13px"></h2>
+ <figure class="prov"><div class="rvw"><div class="rvc"><img class="rvav" src="data:image/webp;base64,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" alt="" width="160" height="160"><div><div class="rvh"><b>Gabriel M.</b> — Bogotá<span class="rvs">★★★★★</span></div><p>“Presenté mi certificado en un presupuesto en Chapinero para remodelar un baño y una cocina y me aprobaron la obra enseguida.”</p></div></div><div class="rvc"><img class="rvav" src="data:image/webp;base64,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" alt="" width="160" height="160"><div><div class="rvh"><b>Rodrigo C.</b> — Monterrey<span class="rvs">★★★★★</span></div><p>“Trabajo como albañil hace 8 años. Desde que mando mi certificado con el presupuesto, los clientes confían mucho más.”</p></div></div><div class="rvc"><img class="rvav" src="data:image/webp;base64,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" alt="" width="160" height="160"><div><div class="rvh"><b>Federico L.</b> — Quito<span class="rvs">★★★★★</span></div><p>“En menos de 10 minutos ya tenía mi certificado en el correo. Hoy hago las remodelaciones de una cadena de locales.”</p></div></div></div></figure>
+
+  <div class="card center">
+    <svg class="i" style="font-size:34px;color:var(--y2)"><use href="#medal"/></svg>
+    <h2 style="font-size:17px;margin:8px 0">Este documento avala tu competencia profesional práctica</h2>
+    <p style="font-size:13.5px;color:var(--mut)">Tu certificado tiene <b>código de registro único</b> y está <b>disponible en alta resolución</b> para imprimir o compartir.</p>
+    <div class="qr">
+      <h4><svg class="i"><use href="#shield"/></svg>CÓDIGO QR DE VERIFICACIÓN</h4>
+      <ul class="li">
+        <li><svg class="i"><use href="#okc"/></svg>Tu cliente lo escanea y ve tu nombre y el resultado de la evaluación</li>
+        <li><svg class="i"><use href="#okc"/></svg>Cualquier condominio o empresa puede comprobar tu certificado</li>
+        <li><svg class="i"><use href="#okc"/></svg>Cada certificado tiene su propio código</li>
+      </ul>
+    </div>
+  </div>
+
+  <div class="card offer">
+    <div class="tag"><svg class="i"><use href="#bolt"/></svg> Emisión disponible las 24 horas</div>
+    <p style="font-size:13px;color:var(--mut)">Tarifa única de emisión:</p>
+    <div class="price"><span class="precio"></span> <small>único</small></div>
+    <p style="font-size:12.5px;color:var(--mut)">Menos que una salida a comer. Lo recuperas en tu primer trabajo.</p>
+    <div class="once"><b class="hl">Pago único sin mensualidades</b> · Acceso inmediato</div>
+    <p class="lbl" style="margin-top:0">INCLUIDO EN LA EMISIÓN:</p>
+    <ul class="li">
+      <li><svg class="i"><use href="#okc"/></svg>Código de registro único y exclusivo</li>
+      <li><svg class="i"><use href="#shield"/></svg>Código QR para verificarlo desde el celular</li>
+      <li><svg class="i"><use href="#doc"/></svg>Certificado de competencia Profesional en PDF de alta resolución</li>
+      <li><svg class="i"><use href="#bolt"/></svg>Completas tu emisión y se libera automáticamente</li>
+      <li><svg class="i"><use href="#mail"/></svg>Enviado al E-MAIL registrado en la emisión</li>
+      <li><svg class="i"><use href="#down"/></svg>Bonos complementarios incluidos</li>
+    </ul>
+    <div class="bonus"><h4><svg class="i"><use href="#gift"/></svg>BONOS EXCLUSIVOS:</h4><ul class="li">
+      <li><svg class="i"><use href="#okc"/></svg>Checklist de control de calidad para muros, revoques y pisos</li>
+      <li><svg class="i"><use href="#okc"/></svg>Tabla de dosificaciones de mezclas y cómputo de materiales</li>
+      <li><svg class="i"><use href="#okc"/></svg>Plantilla de presupuesto para trabajos de albañilería</li>
+    </ul></div>
+    <div class="guar">
+      <svg viewBox="0 0 120 120" aria-hidden="true">
+        <path fill="url(#gold)" d="M60 2l9 8 12-3 5 11 12 3v12l9 8-6 11 6 11-9 8v12l-12 3-5 11-12-3-9 8-9-8-12 3-5-11-12-3V79l-9-8 6-11-6-11 9-8V29l12-3 5-11 12 3z"/>
+        <circle cx="60" cy="60" r="45" fill="#9c4a05" stroke="#ffd9b0" stroke-width="1.5"/><circle cx="60" cy="60" r="41" fill="#23262b" stroke="url(#gold)" stroke-width="3"/><circle cx="60" cy="60" r="36" fill="none" stroke="#c2620f" stroke-width=".7"/>
+        <text x="60" y="38" text-anchor="middle" font-size="10" font-weight="800" fill="#ffb266" font-family="Inter">GARANTÍA</text>
+        <text x="60" y="73" text-anchor="middle" font-size="38" font-weight="900" fill="#fff" font-family="Inter">7</text>
+        <text x="60" y="89" text-anchor="middle" font-size="12" font-weight="800" fill="#ffb266" font-family="Inter">DÍAS</text>
+      </svg>
+      <p class="guarantee-title">GARANTÍA INCONDICIONAL DE 7 DÍAS</p>
+      <p class="guarantee-copy">Si no quedas 100% conforme, te devolvemos cada centavo. <b>Sin preguntas.</b></p>
+    </div>
+    <div class="pay"><span><svg class="i"><use href="#lock"/></svg> Pago 100% seguro</span><span><svg class="i" viewBox="0 0 24 24"><rect x="2" y="5" width="20" height="14" rx="3"/><path d="M2 10h20M6 15h4"/></svg>Tarjeta de crédito o débito</span></div>
+    <a class="btn pulse cta" href="/checkout">Emitir mi Certificado de competencia Profesional ahora <svg class="i"><use href="#arrow"/></svg></a>
+    <div class="warn" id="noCheckout">Vista previa: todavía falta cargar el link de pago.</div>
+    <div class="delivery-info"><div><svg class="i"><use href="#clock"/></svg><span>Menos de 2 minutos para completar tu emisión</span></div><div><svg class="i"><use href="#mail"/></svg><span>Enviado al E-MAIL registrado · <span class="hl">Entrega automática</span></span></div></div>
+  </div>
+
+  <div class="recv">
+    <h4><svg class="i"><use href="#bolt"/></svg>Cómo lo recibes:</h4>
+    <div class="r"><span class="ic"><svg class="i"><use href="#mail"/></svg></span><div><b>En el E-MAIL registrado</b><br>Al finalizar el pago te enviamos el correo con el enlace para descargar.<br><span class="hl">Revisa la bandeja de entrada, SPAM y papelera.</span></div></div>
+    <div class="r"><span class="ic"><svg class="i"><use href="#lock"/></svg></span><div><b>Acceso automático</b><br>Ahí vas a encontrar las instrucciones paso a paso para descargar tu certificado y los bonos.</div></div>
+    <p class="center" style="font-size:12px"><b class="hl">IMPORTANTE:</b> usa un e-mail al que tengas acceso (ese es el que usamos para liberar tu certificado).</p>
+  </div>
+  <div class="card" style="font-size:13px"><h4 style="display:flex;gap:8px;font-size:14px;margin-bottom:6px"><svg class="i"><use href="#help"/></svg>¿Por qué hay una tarifa de emisión?</h4>La tarifa cubre la plataforma, el código QR, el alojamiento de tu certificado y la entrega automática. Es un <b>valor que recuperas en el primer servicio</b>.</div>
+  <div class="card">
+    <div class="row"><svg class="i"><use href="#bolt"/></svg><div><b>ENTREGA AUTOMÁTICA</b>Certificado y bonos enviados al E-MAIL registrado en la compra.</div></div>
+    <div class="row"><svg class="i"><use href="#lock"/></svg><div><b>PAGO 100% SEGURO</b>Tus datos de pago se procesan cifrados en la pasarela; nosotros no los vemos.</div></div>
+    <div class="checks"><span><svg class="i"><use href="#check"/></svg> Verificación vía QR</span><span><svg class="i"><use href="#check"/></svg> Pago único</span><span><svg class="i"><use href="#check"/></svg> Entrega por e-mail</span></div>
+  </div>
+</section>
+
+<p class="legal"><b>Información importante:</b> esta iniciativa es privada e independiente y reconoce la participación en el desafío técnico de CertiObra Latinoamérica. No es un título oficial, <b>no es una licencia profesional ni habilita para firmar o ejecutar trabajos que la exijan</b>, y no reemplaza formaciones académicas ni permisos de organismos gubernamentales o municipales.</p>
+</main>
+
+<script>
+/* ===== CONFIGURACIÓN (lo único que hay que tocar) ===== */
+const CONFIG = {
+  precio: "US$ 16,90",
+  checkoutUrl: "/checkout"
+};
+
+const AREAS = [
+ ["ruler", "Materiales y Mezclas", "Dosificaciones, cemento, cal, arena, agua y cálculo de materiales"],
+ ["brick", "Mampostería", "Trazo, nivel, plomada, cuatrapeo de ladrillos, dinteles y juntas"],
+ ["trowel", "Revoques y Contrapisos", "Repellado, revoque grueso, fino, contrapisos, firmes y pendientes"],
+ ["grid", "Pisos y Recubrimientos", "Cerámica, porcelanato, adhesivos, juntas y boquilla"],
+ ["drop", "Humedad e Impermeabilización", "Barrera contra la humedad, impermeabilizantes, membranas y filtraciones"],
+ ["helmet", "Seguridad en Obra", "EPP, andamios, escaleras, excavaciones y orden"]
+];
+/* [pregunta, correcta, mal, mal, mal] — agrupadas por área, en el orden de AREAS */
+const BANK = [
+[
+["¿Qué materiales forman un concreto común?", "Cemento, arena, grava y agua", "Cal, yeso y agua", "Cemento y yeso", "Arena, cal y pintura"],
+["¿Qué pasa si se agrega demasiada agua a un concreto?", "Pierde resistencia y se agrieta con más facilidad", "Queda más resistente", "Fragua al instante", "No cambia nada"],
+["¿Qué se hace con el concreto recién colado en los primeros días?", "Curarlo, manteniéndolo húmedo", "Secarlo con calor directo", "Cargarlo enseguida", "Pintarlo"],
+["En una dosificación 1:3:3, ¿qué indica el primer número?", "La parte de cemento", "La parte de agua", "Los días de fraguado", "La cantidad de varillas"],
+["¿Cómo se debe almacenar el cemento en obra?", "En lugar seco, separado del suelo y de las paredes", "A la intemperie", "Directo sobre tierra húmeda", "Dentro de una cubeta con agua"],
+["¿Cuántos metros cúbicos de concreto lleva una losa de 4 × 5 m y 10 cm de espesor?", "2 m³", "20 m³", "0,2 m³", "9 m³"],
+["¿Para qué se usa la cal en una mezcla de pega o revoque?", "Para dar plasticidad y trabajabilidad", "Para dar color rojo", "Para que fragüe en segundos", "Para reemplazar el agua"]
+],
+[
+["¿Con qué se controla que un muro esté vertical?", "Con la plomada o un nivel", "Con una cinta de costura", "Con la cuchara", "Con un hilo suelto en el piso"],
+["¿Por qué se cuatrapean las juntas verticales entre hiladas?", "Para que el muro trabaje en conjunto y sea más resistente", "Para gastar más mezcla", "Solo por estética", "Para que seque más rápido"],
+["¿Qué conviene hacer con los ladrillos de barro o cerámicos muy secos antes de colocarlos?", "Humedecerlos", "Calentarlos", "Engrasarlos", "Pintarlos"],
+["¿Qué elemento va sobre un vano para soportar la mampostería de arriba?", "Un dintel", "Un rodapié", "Un botaguas", "Un contrapiso"],
+["¿Cómo se verifica que una esquina esté a 90 grados con una cinta métrica?", "Con la regla 3-4-5", "Midiendo solo un lado", "Con la regla 2-2-2", "A ojo desde la banqueta"],
+["¿Para qué sirve el hilo o cordel al levantar una pared?", "Para mantener la hilada alineada y a nivel", "Para amarrar los ladrillos", "Para medir la humedad", "Para sostener el andamio"],
+["¿Cuál es la función principal de las columnas de concreto armado?", "Transmitir cargas hacia la cimentación", "Decorar las esquinas", "Aislar del ruido", "Reemplazar las ventanas"]
+],
+[
+["¿Cuál es el orden habitual de un revoque exterior completo?", "Repellado impermeable, grueso y fino", "Fino, grueso y repellado", "Pintura, fino y grueso", "Grueso, pintura y repellado"],
+["¿Para qué se colocan las maestras antes del revoque grueso?", "Como guías para dejar la pared plana y a plomo", "Para reforzar la losa", "Para aislar la electricidad", "Para marcar los muebles"],
+["¿Qué pendiente mínima orientativa se da hacia el desagüe en un piso de ducha o balcón?", "Entre 1 y 2 %", "0 %", "20 %", "50 %"],
+["¿Qué es un firme o capa de nivelación?", "La capa de mortero que nivela y recibe el piso", "El plano de la obra", "La tapa de un registro", "La pintura del cielo raso"],
+["¿Cuándo se aplica el revoque fino?", "Cuando el grueso ya fraguó y está firme", "Antes de levantar la pared", "Sobre el grueso recién tirado y escurriendo", "Antes del repellado"],
+["¿Qué herramienta se usa para emparejar el revoque grueso entre maestras?", "La regla", "El marro", "Las tenazas", "El serrucho"],
+["¿Por qué puede agrietarse un revoque?", "Por secado muy rápido o mezcla mal dosificada", "Por estar nivelado", "Por curarlo con humedad", "Por usar arena limpia"]
+],
+[
+["¿Con qué herramienta se distribuye el adhesivo para cerámica?", "Con llana dentada", "Con brocha", "Con la plomada", "Con una pala ancha"],
+["¿Para qué se usan las crucetas o separadores?", "Para mantener las juntas parejas", "Para pegar el rodapié", "Para cortar piezas", "Para nivelar la losa"],
+["¿Qué adhesivo corresponde para porcelanato?", "Uno específico para piezas de baja absorción", "Yeso", "Cal sola", "Pegamento de carpintero"],
+["¿Qué se hace con las juntas de dilatación existentes en la base?", "Respetarlas en el recubrimiento", "Taparlas con cerámica rígida", "Llenarlas de concreto", "Ignorarlas"],
+["¿Cuándo conviene aplicar la boquilla?", "Cuando el adhesivo ya fraguó, según el fabricante", "Antes de colocar las piezas", "Al instante de apoyar la primera", "Nunca"],
+["¿Qué es la técnica de doble encolado?", "Poner adhesivo en la base y en la pieza", "Pegar dos cerámicas una sobre otra", "Usar dos marcas de boquilla", "Colocar dos veces la misma pieza"],
+["¿Cómo se detecta una cerámica mal adherida?", "Al golpear suave suena hueca", "Cambia de color", "Se pone más pesada", "Huele a cemento"]
+],
+[
+["¿Para qué sirve la barrera horizontal contra la humedad en la base del muro?", "Para evitar que suba humedad del suelo por el muro", "Para aislar el sonido", "Para reforzar el techo", "Para nivelar ventanas"],
+["Manchas y revoque descascarado en la base de la pared suelen indicar:", "Humedad ascendente", "Exceso de ventilación", "Pintura de buena calidad", "Falta de ladrillos"],
+["¿Qué se agrega al mortero de un repellado impermeable?", "Impermeabilizante integral (hidrófugo)", "Yeso", "Aserrín", "Aceite quemado"],
+["¿Qué conviene revisar primero ante una filtración en una azotea?", "Impermeabilizante, botaguas, desagües y juntas", "El color de las baldosas", "La puerta de entrada", "El medidor de gas"],
+["¿Alcanza con pintar encima de una mancha de humedad?", "No, primero hay que resolver el origen", "Sí, siempre", "Sí, con dos manos", "Sí, si es pintura blanca"],
+["¿Qué es un botaguas o tapajuntas?", "El remate que sella la unión entre la cubierta y el muro", "Un tipo de ladrillo", "Una herramienta de corte", "Una columna chica"],
+["La condensación en una pared se reduce principalmente con:", "Ventilación y aislamiento térmico", "Más agua en la mezcla", "Cerrando todo", "Pintura brillante únicamente"]
+],
+[
+["¿Qué elemento protege la cabeza en obra?", "El casco", "La gorra", "La capucha", "Los audífonos"],
+["¿Qué debe tener un andamio en altura para evitar caídas?", "Plataforma completa, barandales y apoyos firmes", "Una sola tabla suelta", "Apoyos sobre ladrillos apilados", "Cuerdas flojas"],
+["¿Qué protección corresponde al cortar con esmeriladora?", "Protección ocular, auditiva y la guarda colocada", "Solo guantes de lana", "Sandalias", "Ninguna si es rápido"],
+["¿Cómo se apoya una escalera de mano?", "Firme, con inclinación segura y sobresaliendo del apoyo superior", "Totalmente vertical", "Sobre una cubeta", "Casi acostada"],
+["¿Qué riesgo principal tiene una excavación profunda sin apuntalar?", "El derrumbe de las paredes", "Que se ensucie la ropa", "Que falte luz", "Que se seque la tierra"],
+["¿Qué se usa al manipular cemento o cal?", "Guantes y protección ocular", "Las manos desnudas", "Solo gorra", "Nada"],
+["¿Por qué es importante mantener la obra ordenada?", "Reduce tropiezos y accidentes", "Gasta más tiempo sin beneficio", "Solo por la foto", "Evita usar casco"]
+]
+];
+
+const $=s=>document.querySelector(s), $$=s=>[...document.querySelectorAll(s)];
+const sleep=ms=>new Promise(r=>setTimeout(r,ms));
+const shuffle=a=>a.map(v=>[Math.random(),v]).sort((x,y)=>x[0]-y[0]).map(x=>x[1]);
+const sel=new Set(); let quiz=[],i=0,good=0,pct=0;
+
+function go(id){$$('.screen').forEach(s=>s.classList.toggle('on',s.id===id));window.scrollTo(0,0)}
+$$('[data-go]').forEach(b=>b.onclick=()=>go(b.dataset.go));
+
+AREAS.forEach(([ico,t,d],k)=>{
+  const b=document.createElement('button');b.className='area';b.type='button';
+  b.innerHTML=`<span class="ic"><svg class="i"><use href="#${ico}"/></svg></span><span><b>${t}</b><small>${d}</small></span><span class="box"><svg class="i"><use href="#check"/></svg></span>`;
+  b.onclick=()=>{sel.has(k)?sel.delete(k):sel.add(k);b.classList.toggle('sel');$('#startQuiz').disabled=!sel.size};
+  $('#areas').appendChild(b);
+});
+
+$('#startQuiz').onclick=()=>{
+  /* primero las áreas elegidas, repartidas; se completa con el resto hasta 20 */
+  const take=keys=>{const pools=keys.map(k=>shuffle(BANK[k])),out=[];while(pools.some(p=>p.length))pools.forEach(p=>p.length&&out.push(p.pop()));return out};
+  const rest=AREAS.map((_,k)=>k).filter(k=>!sel.has(k));
+  quiz=take([...sel]).concat(take(rest)).slice(0,20);i=0;good=0;show();go('s-quiz');
+};
+function show(){
+  const [q,ok,...bad]=quiz[i];
+  $('#qn').textContent=`Pregunta ${i+1}/20`;$('#qp').textContent=`${(i+1)*5}%`;$('#qb').style.width=(i+1)*5+'%';$('#qt').textContent=q;
+  $('#opts').innerHTML='';
+  shuffle([ok,...bad]).forEach((t,n)=>{
+    const b=document.createElement('button');b.className='opt';b.innerHTML=`<em>${'ABCD'[n]}</em><span></span>`;b.lastChild.textContent=t;
+    b.onclick=async()=>{if($('.opt.sel'))return;b.classList.add('sel');if(t===ok)good++;await sleep(380);++i<quiz.length?show():load()};
+    $('#opts').appendChild(b);
+  });
+}
+async function load(){
+  go('s-load');const c=$$('.chk');c.forEach(x=>x.classList.remove('on'));
+  for(let p=0;p<=100;p+=2){$('#ring').style.setProperty('--p',p);$('#rp').textContent=p+'%';if(p%26===0&&c[p/26])c[p/26].classList.add('on');await sleep(75)}
+  c.forEach(x=>x.classList.add('on'));await sleep(500);
+  pct=Math.round(good/quiz.length*100);
+  $$('.level').forEach(e=>e.textContent='EVALUACIÓN FINALIZADA');
+  certs('Tu Nombre');go('s-result');
+}
+
+/* Certificado propio, dibujado en SVG */
+function certSVG(name,back){
+  const n=name.replace(/[<>&]/g,'');
+  const frame=`<rect width="800" height="565" fill="#23262b"/><rect x="14" y="14" width="772" height="537" fill="#fffaf5"/>
+  <rect x="26" y="26" width="748" height="513" fill="none" stroke="#c2620f" stroke-width="3"/><rect x="33" y="33" width="734" height="499" fill="none" stroke="#c2620f" stroke-width="1"/>
+  ${[[26,26,1,1],[774,26,-1,1],[26,539,1,-1],[774,539,-1,-1]].map(([x,y,a,b])=>`<path transform="translate(${x} ${y}) scale(${a} ${b})" d="M0 0h96L74 14H14v60L0 96z" fill="#ff8a1f"/>`).join('')}`;
+  const qr=`<rect x="640" y="418" width="96" height="96" fill="#fff" stroke="#23262b" stroke-dasharray="4 3"/><text x="688" y="456" text-anchor="middle" font-size="11" font-weight="800" fill="#23262b">QR válido</text><text x="688" y="470" text-anchor="middle" font-size="11" fill="#23262b">tras la emisión</text>`;
+  const t=(y,s,o='')=>`<text x="400" y="${y}" text-anchor="middle" ${o.includes('fill=')?'':'fill="#2c2e35"'} ${o.includes('font-size=')?'':'font-size="14"'} ${o}>${s}</text>`;
+  if(!back) return `<svg class="cert" viewBox="0 0 800 565" font-family="Inter,sans-serif">${frame}
+  <use href="#logo" x="352" y="46" width="96" height="96"/>
+  ${t(166,'CertiObra Latinoamérica','font-weight="800" font-size="15"')}
+  ${t(213,'CERTIFICADO','font-family="Cinzel,serif" font-weight="900" font-size="48"')}
+  ${t(238,'DE COMPETENCIA PROFESIONAL','font-family="Cinzel,serif" font-weight="700" letter-spacing="3" fill="#9c4a05"')}
+  ${t(298,n,'font-family="Cinzel,serif" font-weight="700" font-size="36"')}
+  <path d="M190 314h420" stroke="#c2620f" stroke-width="2"/>
+  ${t(344,'Este documento registra que su titular completó el Desafío de Evaluación Técnica')}
+  ${t(364,'para <tspan font-weight="800">Albañil</tspan> de CertiObra Latinoamérica, respondiendo sobre mezclas y materiales,')}
+  ${t(384,'mampostería, revoques, contrapisos, colocaciones, impermeabilización y seguridad en obra.')}
+  <text x="180" y="462" text-anchor="middle" font-family="'Great Vibes',cursive" font-size="28" fill="#23262b">${n}</text><path d="M85 472h190" stroke="#555"/><text x="180" y="488" text-anchor="middle" font-size="10" fill="#555">FIRMA DEL TITULAR</text>
+  <text x="452" y="462" text-anchor="middle" font-family="'Great Vibes',cursive" font-size="22" fill="#23262b">CertiObra Latinoamérica</text><path d="M340 472h200" stroke="#555"/><text x="440" y="488" text-anchor="middle" font-size="10" fill="#555">DIRECCIÓN DE EVALUACIÓN</text>
+  ${qr}</svg>`;
+  const areas=AREAS.filter((_,k)=>sel.has(k)).map((a,k)=>`<text x="110" y="${208+k*34}" font-size="16" fill="#2c2e35"><tspan fill="#c2620f" font-weight="900">■</tspan>  ${a[1]}</text>`).join('');
+  return `<svg class="cert" viewBox="0 0 800 565" font-family="Inter,sans-serif">${frame}
+  ${t(100,'DETALLE DE LA EVALUACIÓN','font-family="Cinzel,serif" font-weight="900" font-size="26"')}
+  ${t(132,'Titular: <tspan font-weight="800">'+n+'</tspan>  ·  Resultado: <tspan font-weight="800">'+pct+'%</tspan>  ·  20 preguntas')}
+  <text x="110" y="174" font-size="12" font-weight="800" letter-spacing="2" fill="#9c4a05">ÁREAS DECLARADAS</text>${areas}
+  <text x="70" y="488" font-size="12" fill="#555">Código de registro: se asigna al emitir</text>${qr}</svg>`;
+}
+function certs(name){$$('.certs').forEach(c=>c.innerHTML=`<p class="lbl">CERTIFICADO</p>${certSVG(name)}<p class="lbl">Con código QR</p>`)}
+
+$('#name').oninput=e=>{const v=e.target.value.trim();$('#secure').disabled=v.length<3;certs(v||'Tu Nombre')};
+$('#secure').onclick=()=>{
+  const n=$('#name').value.trim();$('.uname').textContent=n;certs(n);
+  $('#myAreas').textContent=AREAS.filter((_,k)=>sel.has(k)).map(a=>a[1]).join(', ');go('s-offer');
+};
+
+$$('.precio').forEach(e=>e.textContent=CONFIG.precio);
+$$('.cta').forEach(a=>{ if(CONFIG.checkoutUrl) a.href=CONFIG.checkoutUrl+(location.search.length>1?(CONFIG.checkoutUrl.includes('?')?'&':'?')+location.search.slice(1):''); else a.onclick=e=>{e.preventDefault();$('#noCheckout').style.display='block'} });
+</script>
+
+<script>(function(){function s(){var i=document.getElementById("name");if(!i){return setTimeout(s,600);}var f=function(){try{var v=(i.value||"").trim();if(v.length>2)localStorage.setItem("cv_nombre",v);}catch(e){}};i.addEventListener("input",f);i.addEventListener("change",f);}s();})();</script>
+</body>
+</html>

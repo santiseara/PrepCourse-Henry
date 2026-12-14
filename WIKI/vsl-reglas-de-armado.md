@@ -1,5 +1,12 @@
 # VSL: reglas de armado (checklist viva)
 
+## 🆕 2026-12-14 · AI Studio en cola, y b-roll con tikwm a medias (Memoria Activa)
+- **Cuota web por día:** 2.5 Flash dio 26 tramos y 2.5 Pro, 7. Un VSL de 30 tramos no entra en un modelo: tramos de ~85 palabras, no más chicos.
+- **Chrome congela la pestaña tapada** y la cola se frena sin error. Antes de arrancar: `navigator.locks.request('x',()=>new Promise(()=>{}))`, y consultar la página cada ~2 min.
+- **Orus en 2.5 Pro suena más agudo que en 2.5 Flash** (133-155 Hz contra 101-127), con timbre parecido.
+- **La búsqueda de tikwm pide verificación anti-bots** (devuelve 0). Los ids salen de `tiktok_cdp.py` con `#tag`; portada y duración, de `tikwm.com/api/?url=` de a uno. El oEmbed de TikTok ya no trae miniatura.
+- **Vigilantes en bash, no en zsh:** zsh corta el script si un comodín no encuentra archivos.
+
 ## 🆕 2026-12-09 · Reusar el VSL del competidor en otro idioma: borrar sus subtítulos con inpainting, no con una franja
 Santiago, con [[carta-canalizada]]: *"podemos usar exactamente el mismo que tiene él, blurreando los subtítulos… la única que no podés blurrear es cuando pone la pantalla completa y va escribiendo: eso hacelo vos con código"*.
 - **Inpainting por componentes de letra:** en la franja de sus subtítulos se marcan los píxeles blancos (mín > 175 y poca saturación). Se quedan solo los componentes con tamaño de letra (alto ≤ 30 y área ≤ 450 en 404x720), se dilatan 9 px y van a `cv2.inpaint` TELEA. Encima va un blur suave solo sobre esa máscara. **No queda la franja fantasma** que deja blurear la banda entera.

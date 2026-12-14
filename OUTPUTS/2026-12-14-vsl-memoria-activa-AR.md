@@ -136,9 +136,9 @@ Cada día abrís la guía, ves qué toca, lo hacés y lo marcás. Nada más.
 
 [BLOQUE 13 · LA OFERTA]
 
-¿Cuánto sale? [PRECIO EN PALABRAS], un solo pago. Entrás apenas se confirma, desde el celular o la computadora, y te queda para siempre.
+¿Cuánto sale? Diecinueve mil novecientos noventa pesos, un solo pago. Entrás apenas se confirma, desde el celular o la computadora, y te queda para siempre.
 
-Y tenés [DÍAS] días de garantía. Lo abrís, lo probás, y si sentís que no es para vos, escribís un mail y te devolvemos la plata.
+Y tenés treinta días de garantía. Lo abrís, lo probás, y si sentís que no es para vos, escribís un mail y te devolvemos la plata.
 
 No hay cupos, no hay reloj, no se acaba en diez minutos. Es una decisión sobre tu salud, y la tenés que tomar con tranquilidad.
 

@@ -1,3 +1,7 @@
+## 2026-12-14 (VII) — Memoria Activa AR: voz del VSL completa
+- Precio ($19.990), garantía (30 días) y nombre cerrados en el guion. Voz lista (8:57) y b-roll en búsqueda; falta avatar y montaje.
+- WIKI: `memoria-activa.md` (estado), `vsl-reglas-de-armado.md` (cuota de AI Studio, pestaña congelada, tikwm).
+
 ## 2026-12-14 (VI) — Memoria Activa AR: guion del VSL
 - Guion propio + plan de edición con fuentes. Faltan precio, garantía, voz y render. Estado para retomar con la palabra clave MEMORIA. WIKI: `memoria-activa.md` nuevo, índice.
 

@@ -1,3 +1,7 @@
+## 2026-12-14 (IV) — Lunar Spell EN: análisis + 10 ads
+- Raspados 490 ads de lunarspell.com; análisis y 10 ads de testeo (texto de pantalla + 5 copys, EN y ES). Estado con palabra clave LUNAR.
+- WIKI: `lunar-spell.md` nuevo, índice.
+
 ## 2026-12-14 (III) — CertiObra: tienda + ebooks
 - Tienda `certiobra-latinoamerica.impultienda.ar` creada a mano (es-419), quiz pegado y verificado en vivo, nombres sin bandera en checkout/pestaña, SEO. 4 ebooks (principal 16,90 + 3 bonos) en cola de la IA de Impul (Revista). Sigue en ARS: pagos los deja Santiago.
 - WIKI: `certiobra.md` (sección Tienda), índice.

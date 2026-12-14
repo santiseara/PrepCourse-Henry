@@ -212,7 +212,10 @@
 - 🆕 [[vidas-pasadas-en-hu]] — **Vidas Pasadas en inglés (US$ 17,90) y húngaro (5 990 Ft).** Quiz + VSL, mismo molde que el francés; en húngaro Elías = Varga Gábor. Palabra clave: **PAST LIVES**.
 - 🆕 [[vies-anterieures-fr]] — **Vidas Pasadas en francés (Francia), 1:1.** Quiz, VSL de 10:55 (montaje del argentino trasladado por oraciones, avatar solo en sus ventanas), ebooks y tienda `ta-vie-anterieure`. 14,90 €. Palabra clave: **VIES ANTERIEURES**.
 
+- [[lunar-spell]] — ritual de amor del hilo rojo en inglés: análisis de 640 ads y 10 ads de testeo (LUNAR)
+
 ## Outputs
+- 2026-12-14 · [Análisis ads Lunar Spell](../OUTPUTS/2026-12-14-analisis-ads-lunar-spell.md) · [10 ads EN](../OUTPUTS/2026-12-14-ads-lunar-spell-EN.md)
 - [Quiz CertiObra LATAM](../OUTPUTS/2026-12-14-quiz-certiobra-latam.html) — clon en español neutro, US$ 16,90 · ver [[certiobra]]
 - [2026-12-12 — Retrato del Amor: voces del quiz en inglés y húngaro](../OUTPUTS/2026-12-12-voces-retrato-del-amor-en-hu.md) — guiones del dibujo y del mensaje + estilo de voz · ver [[retrato-del-amor]]
 - [2026-12-13 · Guiones Emergency Medicine FR (EM01-EM10 en francés)](../OUTPUTS/2026-12-13-guiones-emergency-medicine-FR.md)

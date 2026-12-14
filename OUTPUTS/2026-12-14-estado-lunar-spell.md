@@ -1,0 +1,18 @@
+# Estado — Lunar Spell EN (palabra clave: LUNAR)
+
+Pedido de Santiago (14/12): análisis completo de los ads de lunarspell.com y **10 ads de testeo en inglés**
+con lo que más repiten. Se puede cortar por límite de Claude: retomar desde "Falta".
+
+## Hecho (14/12)
+- Raspado 490 de ~640 ads (Chrome headless, sin tocar su Chrome). Análisis: OUTPUTS/2026-12-14-analisis-ads-lunar-spell.md
+- 10 ads escritos (10 textos de pantalla EN/ES + 5 copys largos EN/ES): OUTPUTS/2026-12-14-ads-lunar-spell-EN.md
+- Carpeta: ~/Desktop/lunar-spell/{imagenes,landing,anuncios}
+- Clave del formato: video de 6-10 s SIN VOZ (clip de pareja + texto arriba + "Read the caption."); vende el copy.
+
+## Falta (en orden)
+1. Clips: bajar de TikTok (tikwm / OUTPUTS/scripts-vsl/dl_tikwm.py) clips cinematográficos de pareja en vertical
+   (tags EN: #couplegoals #cinematiccouple #rainkiss #lovestory #proposal #oldcouple), los 10 de la lista del archivo de ads.
+   V03 y V10 son IA (sacerdotisa / cara con kanji) → imagen + image-to-video lo más barato.
+2. Montar cada video 720x1280, 7-9 s: caja blanca serif arriba, sub con ‼️, etiqueta "Read the caption." el último 1,5 s,
+   música de las pistas que ya usa Santiago (WIKI/guiones-y-anuncios.md, regla 26/11).
+3. Entregar en ~/Desktop/lunar-spell/anuncios/ y subir a Drive (Ebook Dami) como siempre.

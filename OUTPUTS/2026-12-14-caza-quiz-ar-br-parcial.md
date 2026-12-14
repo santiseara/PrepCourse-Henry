@@ -27,5 +27,16 @@
 - **Marcas personales:** Basta Sentir (Mariana Rios), Kamily Rebelatto, Edson Burger, Aline Pamplona, Nutri Marina Cardoso, Andrea Cano Arteaga.
 - **Fuera de nicho:** Active Recall (test de memoria lectora, ~82, AR$ 17.990), Presente (dopamina del scroll), LifePages.
 
-## Pendiente
-Segunda pasada con huellas de dominio (`impultienda`, `inlead`) para sumar ingresos extra y otra de peso. Meta bloqueó el raspador el 14/12 y quedó frenada.
+## Segunda pasada (14/12, tras el desbloqueo)
+20 frases más (huellas `impultienda.ar` / `inlead`, "quiz de 1 minuto", "respondé 3 preguntas", "dinero extra", "trabajar desde casa", "tu metabolismo" y sus versiones BR) → ~3.300 ads. Conteos exactos por página.
+
+| # | Oferta | Nicho | Mercado | Ads | Producto / precio |
+|---|---|---|---|---|---|
+| 7 | **CertiObra** (`certiobra.impultienda.ar`) | Ingresos / oficio | AR | **78**, desde 05/12 | Evaluación de 20 preguntas de albañilería (~10 min); si aprobás el 70 % pagás el certificado, **AR$ 19.990**. Horizontal por oficios |
+| extra | **Método Gafanhoto** (`metodogafanhoto.com/quizz117`) | Concursos públicos (fuera de nicho) | BR | **210**, desde 22/10 | Quiz → plan de estudio para concurso (PRF administrativa, R$ 6.700) |
+
+Cayeron en la segunda: **Calisfit/Kiika** (94, calistenia en casa, ya hecha), **Reset do Nervo Vago** (`drenagem-nine.vercel.app`, 69, ya hecho), **MoonMon** (270, físico), BetterMe (app), préstamos y bancos (Credfacil, BV, C6), marcas personales (Renata Concha, Dr. Carlos Jaramillo, Lucas Krausche).
+
+⚠️ **Ojo con Liviandad:** sus preguntas (estrés, mandíbula, "te sentís desconectada de tu cuerpo") son las del quiz de nervio vago, vestidas de drenaje linfático. El ángulo de venta es otro, pero el esqueleto se parece al de [[nervio-vago-ar]].
+
+**Ingresos extra en quiz AR/BR sigue casi vacío:** lo único que aparece es la certificación por oficio (CertiObra). El resto es VSL, préstamos, reventa o apps.

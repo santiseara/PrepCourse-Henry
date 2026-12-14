@@ -4,7 +4,7 @@
 - `palabras_gen.py`: soporte `it` y `condition_on_previous_text=False` (Whisper en bucle). WIKI: `retrato-del-amor.md` (sección RITRATTO) e índice.
 
 ## 2026-12-14 — Caza de quiz AR/BR (parcial)
-- Nuevo: `OUTPUTS/2026-12-14-caza-quiz-ar-br-parcial.md` + `OUTPUTS/2026-12-14-links-caza-quiz-ar-br.txt` (6 ofertas; Meta bloqueó el raspador a mitad del conteo).
+- Nuevo: `OUTPUTS/2026-12-14-caza-quiz-ar-br-parcial.md` + `OUTPUTS/2026-12-14-links-caza-quiz-ar-br.txt` (6 ofertas; Meta bloqueó el raspador a mitad del conteo). Segunda pasada tras el desbloqueo: +CertiObra (78) y Método Gafanhoto como extra.
 - `WIKI/index.md`: enlace en Outputs.
 
 ## 2026-12-13 (V) — Retrato IT: pospagos

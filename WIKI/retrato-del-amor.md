@@ -61,6 +61,7 @@
 - **Nombre:** «🇮🇹 Il Ritratto dell'Amore (Retrato del Amor)»; checkout y pestaña «Il Ritratto dell'Amore». Los 4 ebooks en «Listo». **Verificado en vivo** desde Chrome (curl lo frena Cloudflare): italiano, 17,90 €, `/checkout`, 0 imágenes rotas.
 - **Dónde:** `~/Desktop/retrato-del-amor/italiano/` (`.txt` de 1,29 MB, `PRUEBA.html`, voces y la hoja).
 - **Pendiente de Santiago:** pagos (multidivisa US$), pixel y dominio.
+- ⏳ **Pospagos IT — palabra clave POSPAGOS RITRATTO (pedido 13/12, sin empezar por límite de uso).** Pedido: *"como hicimos con todas las de esa oferta, los mismos precios pero en euros, como la de francia"*. Plan: clonar los 3 TSL de FR (`OUTPUTS/scripts-vsl/tsl_textos.py` + `tsl_pospagos_todas.py`, paleta bordo) al italiano con Marta Ricci: UP1 Rituale di Capodanno · UP2 Assistente di Marta · UP3 7 segnali della Fiamma Gemella. Precios FR en € (28,90 / 20,90 / 13,90; tachado 69,90 / 52,90 / 34,90) → **en Impul en US$ a 1,0796**: **30,90 / 22,90 / 14,90** (tachado 75,90 / 56,90 / 37,90). DS con ruleta al 50 % exacto. Funnel «Disparar siempre», DS1→UP2, DS2→UP3, UPs sin descuento, probar con demo y dejar **Activo**.
 
 ## Preguntas abiertas
 - **Checkout (3/12):** `https://retrato-del-amor.impultienda.ar/checkout`, en `CONFIG.CHECKOUT`. La salida usa el mismo link hasta que haya uno propio a $11.490.

@@ -79,6 +79,11 @@ Santiago: *"Necesito que me hagas el quiz de vidas pasadas en español neutro, e
   - Upsells con el precio convertido automáticamente: Cuaderno de Don Salim US$ 14,74 · La Cuenta de los Tuyos US$ 20 · El Corte de Linaje US$ 10,44 · Elías, Todos los Días US$ 8,59. Sus páginas siguen en voseo y el panel avisa que hay que revisar si tienen montos escritos a mano.
 - **Ojo:** el VSL dice los precios en pesos. Santiago lo aceptó así. La tienda para esta versión tiene que ir en **USD (Multidivisa + Impul Pay)**, ver la regla del 6/12 en [[quizzes-reglas-de-armado]].
 
+## 🇫🇷 Cruce de ads AR ↔ FR (14/12/2026)
+- Drive *Test de vida pasada*: los 20 ads de **ADS ARG** (16 videos y 4 fotos) ya tienen versión en **ADS FRANCES**. No queda nada argentino por traducir: las próximas renovaciones FR tienen que ser nuevas.
+- Equivalencias: v1-v6 = v1-v6 · 11-15 = B1-B5 · de Damián: *si hace* = A1, *Si hay algo* = A2, *si hay alhgo* = A3, *Todos nacemos* = A4, *vos sabes* = A5.
+- En ADS ARG quedó metido un video francés (`VP-FR2-A5-Quest-Probleme-Parce.mp4`).
+
 ## Relacionado
 [[circulo-astral]] · [[quizzes-reglas-de-armado]] · [[caza-de-ofertas]] · [[quiz-funnel]]
 

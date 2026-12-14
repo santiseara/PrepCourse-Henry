@@ -282,3 +282,16 @@
 - "Exactamente igual": `montar_fr.py` **reusa los segmentos de b-roll ya renderizados del ES** (`.taller/build/aNN/sXX.mp4`), con el mismo orden y duración, anclados a la palabra francesa equivalente. Los subtítulos, desenfoques y música no cambian.
 - Salida: `~/Desktop/retrato-del-amor/frances/anuncios/FR-21/22/23/27-*.mp4`. «Videos FRANCIA» es de Damián y el conector no puede escribir ahí; además pesan >10 MB, así que **los arrastra Santiago**.
 - Lecciones: la CSP de HeyGen bloquea POST a localhost, así que el video se baja con blob + `<a download>`. Chrome frena desde la 2.ª descarga automática hasta que Santiago habilita «descargas múltiples» para app.heygen.com (ya quedó habilitado).
+
+## Ads FR-36 a FR-45 «una frase» largas (14/12/2026) — palabra clave RETRATO FR 36
+- **Pedido:** *"haceme 10 videos que no se hayan hecho en francés"*. Cruce previo del Drive: Argentina tenía 55 videos y «Videos FRANCIA» 20. Se eligieron los 36-45 (formato del AD27, el mejor de su tanda).
+- ✅ **Terminados y subidos** a Drive → *Ebook Retrato del Amor (AR) / Videos FRANCIA*, en calidad completa (6-8 MB). Copia en `~/Desktop/retrato-del-amor/frances/anuncios/`. Duran 22-27 s, 720x1280, entre −14,7 y −15,6 LUFS.
+- **Guiones FR + ES:** `OUTPUTS/2026-12-14-renovaciones-una-frase-largas-retrato-FR.md`. «Tu mapa» = *ton thème*; «Tocá para ver su cara» = *Clique pour voir son visage*.
+- **Voz:** Leda, 3.1 Flash TTS en AI Studio web, con el perfil de Martine en *Audio Profile*. Las 10 salieron en una sola carga de página, sin corte de cuota.
+- **HeyGen:** Avatar 6 Estándar 720p, confirmado por Santiago en esta tanda; 7-8 créditos por video. Looks: L8, L6, L1, L5 y L3, en el mismo orden que los argentinos.
+- **Montaje:** `.taller-fr/montar_largo_fr.py N` (copia en `OUTPUTS/scripts-quiz/retrato-amor/ren-fr-1214/`).
+- **Lecciones del montaje:**
+  - Whisper marca la primera palabra en el segundo 0: el arranque se toma del silencio real (`silencedetect`), no de Whisper.
+  - En francés hay que alinear partiendo en apóstrofes y guiones: la cobertura pasó de 89 % a 98-100 %.
+  - El corte automático cada 5 palabras deja frases rotas (*"dès que tu vas le / voir"*). Los tramos se cortan **a mano**, por unidad de sentido.
+- **Todavía sin versión francesa (25):** 11-15, 16-20, 31-35, los 5 de Damián del 5/12 (*hay-un-hombre, esta-navidad-puede, tu-verdadero-hombre, ya-te-cruzaste, un-hombre-te*) y los 5 del 9/12 (*queres-saber, de-cada, si-el, al-hombre, cuantas-veces*).

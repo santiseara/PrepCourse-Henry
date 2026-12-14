@@ -1,3 +1,7 @@
+## 2026-12-14 (XII) — Retrato del Amor FR: 10 ads nuevos (36-45)
+- Cruce de ads AR ↔ FR en Vidas Pasadas (completo) y en Retrato (faltaban 35). Hechos y subidos FR-36 a FR-45; quedan 25.
+- WIKI: `retrato-del-amor.md` (RETRATO FR 36), `vidas-pasadas.md` (cruce), `index.md`. Guiones en `OUTPUTS/2026-12-14-renovaciones-una-frase-largas-retrato-FR.md`.
+
 ## 2026-12-14 (XI) — Memoria Activa AR: tapas nuevas
 - Tapas ilustradas para la guía y la hoja, subidas a la tienda, y PDF de la guía con la tapa nueva. WIKI: `imagenes-y-mockups.md` (método de tapas), `memoria-activa.md`.
 

@@ -1,3 +1,7 @@
+## 2026-12-14 (III) — CertiObra: tienda + ebooks
+- Tienda `certiobra-latinoamerica.impultienda.ar` creada a mano (es-419), quiz pegado y verificado en vivo, nombres sin bandera en checkout/pestaña, SEO. 4 ebooks (principal 16,90 + 3 bonos) en cola de la IA de Impul (Revista). Sigue en ARS: pagos los deja Santiago.
+- WIKI: `certiobra.md` (sección Tienda), índice.
+
 ## 2026-12-14 (II) — CertiObra 🌎 español neutro: quiz
 - Clon exacto de `certiobra.impultienda.ar` a US$ 16,90: `OUTPUTS/scripts-quiz/certiobra/build_certiobra_latam.py` (pares con assert, AREAS/BANK neutros, testimonios en HTML con 7 caras recortadas, sin utmify, checkout con UTMs). Entregable en `~/Desktop/CertiObra/landing/` + `OUTPUTS/2026-12-14-quiz-certiobra-latam.html`.
 - WIKI: `certiobra.md` nuevo, índice.

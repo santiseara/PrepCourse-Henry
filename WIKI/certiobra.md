@@ -18,9 +18,16 @@
 - Verificado en Chrome headless a 390 px: 20 preguntas distintas, 0 desbordes, 0 imágenes rotas, precio US$ 16,90, CTA con y sin UTMs.
 - Entregable: `~/Desktop/CertiObra/landing/CertiObra-quiz.txt` (92 KB, sin imágenes externas) · copia en `OUTPUTS/2026-12-14-quiz-certiobra-latam.html`.
 
+## Tienda (14/12/2026)
+- **`certiobra-latinoamerica.impultienda.ar`**, creada a mano (Tienda → Omitir: HTML propio), idioma **Español neutro (es-419)**, soporte losebooksvirtuales@gmail.com. Era el lugar 13 de 13 de la cuenta.
+- Nombre «🌎 CertiObra Latinoamérica»; checkout y pestaña «CertiObra Latinoamérica». Producto principal, descripción corta y descripción al compartir cargados.
+- Quiz pegado (92.207 caracteres, por un input de archivo oculto) y verificado en vivo: título, US$ 16,90 en la oferta, `/checkout` 200 («CertiObra Latinoamérica»).
+- **Ebooks** (IA de Impul, clásico **Revista**), en cola desde el 14/12 (~150 adelante, ~2 h 50 min): principal *Certificado de Competencia Profesional para Albañiles* **16,90** (sin tachado, como el original) + bonos gratis *Checklist de Control de Calidad para Muros, Revoques y Pisos* (9,90) · *Tabla de Dosificaciones de Mezclas y Cálculo de Materiales* (7,90) · *Plantilla de Presupuesto para Trabajos de Albañilería* (6,90).
+- ⚠️ **La tienda sigue en ARS** (`store-currency=ARS`, precio 16.9): hasta que Santiago ponga Multidivisa en Pagos, el checkout cobraría **$16,90 pesos**. Pagos y pixel: sin tocar, a propósito.
+
 ## Preguntas abiertas
 - Nombre de marca: ¿queda "CertiObra Latinoamérica"?
-- Falta la tienda en Impul (multidivisa, producto a US$ 16,90) y **el entregable**: el certificado en PDF con el nombre del comprador + los 3 bonos. El original no tiene pospagos (`upsells-data` vacío).
+- Falta **el certificado personalizado**: el ebook principal de la IA es un kit/guía, no un PDF con el nombre del comprador. El original no tiene pospagos (`upsells-data` vacío).
 
 ## Relacionado
 [[quizzes-reglas-de-armado]] · [[caza-de-ofertas]]

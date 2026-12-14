@@ -1,3 +1,7 @@
+## 2026-12-14 (X) — Memoria Activa AR: tienda publicada
+- `plan-memoria-activa.impultienda.ar` creada a mano, con landing, VSL de Panda, guía y bono. Faltan cobro y pixel (Santiago).
+- WIKI: `memoria-activa.md` (Tienda), `quizzes-reglas-de-armado.md` (garantía del checkout, imágenes extraídas, salto en Panda).
+
 ## 2026-12-14 (IX) — Memoria Activa AR: landing y VSL limpio
 - VSL sin el cartel de avisos (pasan al pie de la landing). Landing clonada en estructura de la referencia: `OUTPUTS/scripts-quiz/memoria-activa/`. Tienda en espera del aviso de Santiago.
 - WIKI: `memoria-activa.md` (sección Landing, estado).

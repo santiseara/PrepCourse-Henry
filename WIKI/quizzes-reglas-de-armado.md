@@ -37,6 +37,13 @@ Santiago intentó pegar el quiz de [[mi-perro-ideal]] y le saltó **`TypeError: 
 - **Cómo bajarlo sin perder calidad visible:** recomprimir cada imagen al **doble del tamaño en que se muestra** y a `quality=80` WEBP. Fotos de 150 px de ancho en pantalla → 300 px de archivo. Así el quiz bajó de 1,0 MB a 773 KB (imágenes de 707 KB a 479 KB) sin que se note nada.
 - El error aparece **recién al guardar**, no al pegar: el textarea acepta el millón de caracteres igual.
 
+### 🆕 2026-12-14 · Tienda nueva en Impul: tres cosas que aparecen después de pegar (Memoria Activa)
+- **El checkout nace con «Garantía 7 días».** Si la oferta promete otra cosa, se cambia en *Diseño de checkout → Apariencia del checkout → Días de garantía*. Control: leer la garantía en `/checkout` publicado.
+- **Impul saca las imágenes en base64 a sus recursos** al guardar: el HTML pasa de 128 KB a 10 KB. Para editar en el panel, partir de lo que hay ahí y no buscar por largo.
+- **El CSS de la tienda le quita la negrita a los `h2`**: poner `font-weight` a mano.
+- `curl` a la tienda devuelve la verificación de Cloudflare: el control en vivo se hace en Chrome.
+- Para probar el botón sin esperar el VSL: `iframe.contentWindow.postMessage({type:'currentTime',parameter:457},'*')` salta el video de Panda. Después, borrar la marca de `localStorage`.
+
 ### 📍 2026-12-04 · Dónde se pega, paso a paso
 `impultienda.ar` → **Ir al Dashboard** → selector de tiendas arriba a la izquierda → la tienda → menú **PERSONALIZACIÓN → Diseño de tienda → Contenido** → tarjeta **"HTML propio"** (al lado de "Estilo y paleta") → campo **"HTML completo de la tienda"** → pegar → **Guardar cambios**. Cuando guarda, el panel muestra "Guardado".
 - El propio panel confirma el botón de compra: **`<a href="/checkout">`**. O sea que **el `/checkout` relativo es lo correcto** y no hay que poner el dominio: funciona apenas se pega, porque el quiz vive en la misma tienda.

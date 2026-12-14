@@ -16,9 +16,15 @@
 
 **Falta:**
 - Que Santiago escuche el cierre (desde 6:56): esos 4 tramos son de Gemini 2.5 Pro y el resto de Flash. Si se nota, rehacer 27-30 con Flash.
-- Santiago sube el VSL a Panda y pasa el embed → `python3 OUTPUTS/scripts-quiz/memoria-activa/build_landing.py '<iframe…>'`.
-- **Tienda: NO crearla hasta que Santiago avise** (14/12). La cuenta estaba en 13 de 13 tiendas: hay que archivar una o sumar un addon, y eso lo decide él. Al crearla: «🇦🇷 Memoria Activa», $19.990, guía + hoja; tapas en `imagenes/`.
+- **Santiago:** cargar el medio de cobro (el checkout todavía no puede cobrar) y el pixel.
 - **No usar** las dos primeras fotos (`WhatsApp Image 2026-12-14 at 14.46.11` y `14.45.00`).
+
+## Tienda (14/12/2026)
+- **`plan-memoria-activa.impultienda.ar`** (`memoria-activa` estaba tomado). Nombre «🇦🇷 Memoria Activa»; checkout y pestaña sin bandera. Pesos argentinos.
+- VSL en Panda: video `09a672e7-1a2c-49af-a5e7-a446d2a2fbde`, pull zone `vz-c3e8527f-c25`.
+- Principal: guía de 21 días a $19.990, sin tachado. Bono gratis: hoja de preguntas para el médico. PDFs propios, no de la IA de Impul.
+- Verificado en vivo: el botón aparece en el precio con el tiempo real de Panda, las UTMs pasan y el checkout cobra $19.990 con garantía de 30 días.
+- Pagos y pixel: sin tocar, a propósito.
 
 ## Landing (14/12/2026)
 - Misma estructura que `drpauloportoneuro.com.br/resgate-da-memoria/`: titular → VSL → botón que aparece en el precio → ficha del presentador → pie. Entregable: `~/Desktop/Memoria Activa/landing/`.

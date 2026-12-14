@@ -1,3 +1,7 @@
+## 2026-12-14 (IX) — Memoria Activa AR: landing y VSL limpio
+- VSL sin el cartel de avisos (pasan al pie de la landing). Landing clonada en estructura de la referencia: `OUTPUTS/scripts-quiz/memoria-activa/`. Tienda en espera del aviso de Santiago.
+- WIKI: `memoria-activa.md` (sección Landing, estado).
+
 ## 2026-12-14 (VIII) — Memoria Activa AR: VSL y producto terminados
 - VSL final (8:57) y producto (guía de 21 días + hoja para el médico) en `~/Desktop/Memoria Activa/`. Scripts en `OUTPUTS/scripts-vsl/memoria/` y `producto_memoria.py`.
 - WIKI: `memoria-activa.md` (estado), `vsl-reglas-de-armado.md` (labios corridos por `concat -c copy`, control por plano).

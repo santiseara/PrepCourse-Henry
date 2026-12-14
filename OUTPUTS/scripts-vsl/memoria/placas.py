@@ -75,6 +75,7 @@ no=['Buscás una pastilla mágica','Con diagnóstico: primero, tu médico','Con 
 progr([T('No es para vos si'),T('Y si ya tenés un'),T('Lo mismo si hace')],T('Volvamos a esa'),lambda k:lista('NO ES PARA VOS SI…' if k==1 else 'ANTES DE EMPEZAR',no[:1] if k==1 else no[1:],1 if k==1 else k-1))
 add(T('tocá el botón'),Z[-1][1]+9,caja([('TOCÁ EL BOTÓN DE ABAJO',XB(36),AM,0),('Memoria Activa · $19.990',SB(28),BL,4)]))
 add(T('tocá el botón'),Z[-1][1]+9,AV)
+E=[e for e in E if e[2] is not AV]   # pedido de Santiago 14/12: VSL limpio, el aviso va en la landing
 if __name__=='__main__':
     for a,b,_ in E: assert b-a>.35,(a,b)
     n=len(E); c=5; S=Image.new('RGB',(c*360,((n+c-1)//c)*175),(120,130,120))

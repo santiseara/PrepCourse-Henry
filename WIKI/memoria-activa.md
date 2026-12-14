@@ -16,8 +16,15 @@
 
 **Falta:**
 - Que Santiago escuche el cierre (desde 6:56): esos 4 tramos son de Gemini 2.5 Pro y el resto de Flash. Si se nota, rehacer 27-30 con Flash.
-- Santiago sube el VSL a Panda y pasa el embed → tienda + landing.
+- Santiago sube el VSL a Panda y pasa el embed → `python3 OUTPUTS/scripts-quiz/memoria-activa/build_landing.py '<iframe…>'`.
+- **Tienda: NO crearla hasta que Santiago avise** (14/12). La cuenta estaba en 13 de 13 tiendas: hay que archivar una o sumar un addon, y eso lo decide él. Al crearla: «🇦🇷 Memoria Activa», $19.990, guía + hoja; tapas en `imagenes/`.
 - **No usar** las dos primeras fotos (`WhatsApp Image 2026-12-14 at 14.46.11` y `14.45.00`).
+
+## Landing (14/12/2026)
+- Misma estructura que `drpauloportoneuro.com.br/resgate-da-memoria/`: titular → VSL → botón que aparece en el precio → ficha del presentador → pie. Entregable: `~/Desktop/Memoria Activa/landing/`.
+- El botón sale a los **461 s** del video (Martín dice el precio), por `panda_timeupdate`; queda visible si la persona vuelve. Probado.
+- La ficha de Martín no lleva títulos ni cifras inventadas: usa datos del video y del plan.
+- **Aviso fuera del VSL:** Santiago pidió sacar del video el cartel de "generado con IA" y "no reemplaza la consulta médica" (14/12). Los dos avisos van en el pie de la landing.
 
 ## Detalles / notas
 - Del original sirve el ritmo: avatar sobre fondo fijo, placas de dato negro y amarillo, planos 3D del cerebro y subtítulo con la palabra en caja amarilla.

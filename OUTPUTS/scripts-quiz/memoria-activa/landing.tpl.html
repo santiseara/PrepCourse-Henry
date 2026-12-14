@@ -1,0 +1,146 @@
+<!doctype html>
+<html lang="es-AR">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+  <title>Memoria Activa | El plan de 21 días</title>
+  <meta name="description" content="Qué olvidos son comunes, cuáles hay que consultar y qué hábitos podés empezar esta semana.">
+  <meta name="theme-color" content="#ffffff">
+  <link rel="preconnect" href="https://player-vz-c3e8527f-c25.tv.pandavideo.com">
+  <style>
+    :root{--paper:#fff;--soft:#f5f4ef;--ink:#151715;--muted:#5f625c;--red:#bb1824;--red-dark:#94141d;--line:#e5e4dd}
+    *{box-sizing:border-box}
+    html{-webkit-text-size-adjust:100%}
+    body{margin:0;background:var(--paper);color:var(--ink);font-family:Arial,Helvetica,sans-serif;-webkit-font-smoothing:antialiased}
+    img{max-width:100%;height:auto;display:block}
+    a:focus-visible{outline:3px solid var(--red);outline-offset:5px}
+    .wrap{width:min(1000px,calc(100% - 32px));margin-inline:auto}
+    .hero{display:flex;flex-direction:column;align-items:center;gap:20px;padding:32px 0 36px}
+    .hero h1{font-size:clamp(25px,3.4vw,40px);line-height:1.15;letter-spacing:-1px;font-weight:700;text-align:center;max-width:760px;margin:0}
+    .hero h1 em{font-style:normal;color:var(--red)}
+    .hero h1 .tap{display:block;margin-top:10px;font-size:.62em;letter-spacing:0;color:#0a7a3e}
+    .video-column{width:100%}
+    .video-frame{width:100%;max-width:400px;margin:auto;background:#000;box-shadow:0 16px 60px #17231a14}
+    .video-caption{text-align:center;font-size:12px;color:var(--muted);margin:12px 0 0}
+    .video-fallback{font-size:13px;line-height:1.5;text-align:center;margin:12px 0;color:var(--muted)}
+    .video-fallback button{background:none;border:0;text-decoration:underline;color:var(--red);font:inherit;cursor:pointer;min-height:44px}
+    .buy{display:none;width:100%;max-width:400px;margin:4px auto 0;text-align:center}
+    .cta{display:flex;align-items:center;justify-content:center;gap:10px;min-height:62px;padding:18px;border-radius:8px;background:var(--red);color:#fff;text-decoration:none;font-size:17px;line-height:1.3;font-weight:700;box-shadow:0 5px 0 var(--red-dark);animation:pulse 2.2s ease-in-out infinite}
+    .cta:hover{background:#a71520}
+    .cta .arrow{font-size:22px;font-weight:400}
+    .payment-note{font-size:12px;color:var(--muted);margin:14px 0 0}
+    @keyframes pulse{0%,100%{transform:scale(1)}50%{transform:scale(1.03)}}
+    .authority{background:var(--soft);border-top:1px solid var(--line);padding:56px 0 60px}
+    .authority-grid{display:grid;grid-template-columns:300px 1fr;gap:48px;align-items:center;max-width:860px;margin:auto}
+    .authority-photo{border-radius:14px;overflow:hidden;box-shadow:0 18px 50px #1f1a1214}
+    .eyebrow{font-size:11px;letter-spacing:2.2px;text-transform:uppercase;font-weight:700;color:var(--red);margin:0 0 12px}
+    .authority h2{font-size:32px;line-height:1.15;letter-spacing:-1px;margin:0 0 6px}
+    .role{font-size:16px;color:var(--muted);margin:0 0 24px}
+    .facts{list-style:none;padding:0;margin:0 0 24px;display:grid;grid-template-columns:1fr 1fr;gap:12px}
+    .facts li{background:#fff;border:1px solid var(--line);border-radius:10px;padding:14px 16px;font-size:14px;line-height:1.45}
+    .facts strong{display:block;font-size:22px;letter-spacing:-.5px;color:var(--ink);margin-bottom:2px}
+    .signature{font-size:15px;line-height:1.65;color:var(--ink);margin:0;border-left:3px solid var(--red);padding-left:14px}
+    .footer{border-top:1px solid var(--line);padding:26px 0 30px}
+    .footer p{font-size:11px;color:#767770;line-height:1.7;margin:0;max-width:780px}
+    .brand{font-size:14px;font-weight:800;letter-spacing:2px;margin-bottom:12px}
+    .brand span{color:var(--red)}
+    noscript{display:block;font-size:13px;line-height:1.6;padding:12px;color:#7e1420}
+    @media(max-width:760px){
+      .hero{padding:20px 0 28px;gap:16px}
+      .hero h1{font-size:clamp(23px,6.6vw,28px);letter-spacing:-.6px}
+      .hero h1 .tap{margin-top:8px;font-size:17px}
+      .authority{padding:40px 0 44px}
+      .authority-grid{grid-template-columns:1fr;gap:26px}
+      .authority-photo{max-width:220px;margin:auto}
+      .authority-text{text-align:left}
+      .authority h2{font-size:27px}
+      .facts{gap:10px}
+      .facts li{padding:12px 13px;font-size:13px}
+      .facts strong{font-size:19px}
+      .footer{padding-bottom:calc(26px + env(safe-area-inset-bottom))}
+    }
+    @media(prefers-reduced-motion:reduce){.cta{animation:none}}
+  
+    [hidden]{display:none!important}
+    .buy.on{display:block}
+    .hero h1 em{white-space:nowrap}
+    .video-frame{position:relative;aspect-ratio:9/16;overflow:hidden}
+    .video-frame iframe{position:absolute;inset:0;width:100%;height:100%;border:0}
+    .poster{position:absolute;inset:0;width:100%;height:100%;border:0;padding:0;cursor:pointer;background:#000;color:#fff;font:inherit}
+    .poster img{width:100%;height:100%;object-fit:cover;opacity:.62}
+    .poster span{position:absolute;left:16px;right:16px;top:50%;transform:translateY(-50%);font-size:24px;line-height:1.25;font-weight:700;text-shadow:0 2px 14px #000a}
+    .poster svg{display:block;width:84px;height:84px;margin:0 auto 16px;filter:drop-shadow(0 6px 18px #0008)}
+  </style>
+</head>
+<body>
+<main>
+  <section class="hero wrap" aria-labelledby="titulo">
+    <h1 id="titulo">Se te va un nombre y te quedás pensando: <em>¿esto es normal?</em> <span class="tap">Tocá el video y sacate la duda.</span></h1>
+    <div class="video-column" id="video">
+      <div class="video-frame" id="marco">
+        <button type="button" class="poster" id="poster" aria-label="Reproducir el video"><img src="{{POSTER}}" alt=""><span><svg viewBox="0 0 84 84" aria-hidden="true"><circle cx="42" cy="42" r="42" fill="#bb1824"/><path d="M34 26v32l26-16z" fill="#fff"/></svg>Tocá acá para ver el video</span></button>
+      </div>
+      <p class="video-caption">Miralo con el sonido activado.</p>
+    </div>
+    <div class="buy after-pitch" id="compra">
+      <a class="cta" data-checkout href="/checkout">Quiero empezar Memoria Activa <span class="arrow" aria-hidden="true">→</span></a>
+      <p class="payment-note">$19.990 · Un solo pago · 30 días de garantía</p>
+    </div>
+  </section>
+
+  <section class="authority" aria-labelledby="autoridad-titulo">
+    <div class="wrap authority-grid">
+      <div class="authority-photo"><img src="{{FOTO}}" width="540" height="720" alt="Martín Ríos, presentador de Memoria Activa" decoding="async"></div>
+      <div class="authority-text">
+        <p class="eyebrow">Quién te habla en el video</p>
+        <h2 id="autoridad-titulo">Martín Ríos</h2>
+        <p class="role">Divulgación sobre memoria y hábitos</p>
+        <ul class="facts">
+          <li><strong>7 fuentes</strong>citadas en pantalla, para que las busques vos</li>
+          <li><strong>4 señales</strong>para saber cuándo consultar</li>
+          <li><strong>21 días</strong>de hábitos, paso a paso</li>
+          <li><strong>En criollo</strong>sin vueltas ni palabras difíciles</li>
+        </ul>
+        <p class="signature">Martín presenta Memoria Activa: un plan para ordenar el sueño, moverte más, comer mejor y entrenar la cabeza, con una tarea concreta por día. No promete curas. Te muestra qué dicen los estudios y cómo llevarlo a tu semana.</p>
+      </div>
+    </div>
+  </section>
+</main>
+<footer class="footer"><div class="wrap"><div class="brand">MEMORIA <span>ACTIVA</span></div><p>© 2026 Memoria Activa. Contenido educativo. No reemplaza la consulta médica individual. El presentador del video es un personaje generado con inteligencia artificial.</p></div></footer>
+
+<!-- Acá va SOLO el <iframe> del embed de Panda -->
+<template id="vsl-template">{{EMBED}}</template>
+<script>
+(function(){
+  var SEGUNDOS_OFERTA=461; // 7:41, cuando Martín dice el precio
+  var compra=document.getElementById('compra'),marco=document.getElementById('marco'),poster=document.getElementById('poster');
+  var CLAVE='ma_oferta',visto=false,reloj=null;
+  function mostrar(){
+    if(visto)return;visto=true;compra.classList.add('on');
+    try{localStorage.setItem(CLAVE,'1')}catch(e){}
+    try{if(window.fbq)fbq('trackCustom','LlegoAlPrecio',{content_name:'VSL Memoria Activa'})}catch(e){}
+  }
+  try{if(localStorage.getItem(CLAVE)==='1')mostrar()}catch(e){}
+  var fr=document.getElementById('vsl-template').content.querySelector('iframe');
+  if(fr){
+    var v=fr.cloneNode(true);v.removeAttribute('style');v.setAttribute('allow','accelerometer;gyroscope;autoplay;encrypted-media;picture-in-picture');v.setAttribute('allowfullscreen','');
+    marco.appendChild(v);poster.hidden=true;
+    window.addEventListener('message',function(e){
+      if(e.source!==v.contentWindow)return;
+      var d=e.data;if(typeof d==='string'){try{d=JSON.parse(d)}catch(x){return}}
+      if(!d)return;
+      if(d.message==='panda_timeupdate'&&d.currentTime>=SEGUNDOS_OFERTA)mostrar();
+      if(d.message==='panda_ended')mostrar();
+    });
+  }
+  // Las UTMs del anuncio pasan al checkout
+  var p=new URLSearchParams(location.search);
+  document.querySelectorAll('[data-checkout]').forEach(function(a){
+    var u=new URL(a.getAttribute('href'),location.href);
+    p.forEach(function(val,k){if(/^(utm_|fbclid$|src$|sck$)/.test(k))u.searchParams.set(k,val)});
+    a.href=u.pathname+u.search;
+  });
+})();
+</script>
+</body>
+</html>

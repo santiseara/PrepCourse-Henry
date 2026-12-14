@@ -1,3 +1,7 @@
+## 2026-12-14 (VIII) — Memoria Activa AR: VSL y producto terminados
+- VSL final (8:57) y producto (guía de 21 días + hoja para el médico) en `~/Desktop/Memoria Activa/`. Scripts en `OUTPUTS/scripts-vsl/memoria/` y `producto_memoria.py`.
+- WIKI: `memoria-activa.md` (estado), `vsl-reglas-de-armado.md` (labios corridos por `concat -c copy`, control por plano).
+
 ## 2026-12-14 (VII) — Memoria Activa AR: voz del VSL completa
 - Precio ($19.990), garantía (30 días) y nombre cerrados en el guion. Voz lista (8:57) y b-roll en búsqueda; falta avatar y montaje.
 - WIKI: `memoria-activa.md` (estado), `vsl-reglas-de-armado.md` (cuota de AI Studio, pestaña congelada, tikwm).

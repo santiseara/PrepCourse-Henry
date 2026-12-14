@@ -1,5 +1,13 @@
 # VSL: reglas de armado (checklist viva)
 
+## 🆕 2026-12-14 · Labios corridos por pegar clips con `concat -c copy` (Memoria Activa)
+- **Qué pasó:** el avatar armado estaba perfecto, pero al cortarlo con `-ss` los labios quedaban hasta medio segundo corridos. El `concat` con `-c copy` deja tiempos irregulares en cada unión y el corte por tiempo cae en otro cuadro. Contar cuadros no lo detecta.
+- **Regla:** pegar pasando los cuadros crudos en orden y recodificar, completando cada tramo a su largo exacto (`OUTPUTS/scripts-vsl/memoria/avatar_armar.py`).
+- **Control de labios obligatorio:** imagen contra imagen, plano por plano, sobre el MP4 final (`labios2.py`): tiene que dar 0 corridos. Medir solo el audio no sirve, porque la voz sale del máster.
+- **Subtítulo después de una pausa:** whisper marca el inicio en el silencio. Correrlo al arranque real de la voz (`subs.py`).
+- **Placas + subtítulos con PIL** en una sola pasada (3 min para 9 min de video): `render.py`, `placas.py`. Permite la palabra activa en caja amarilla.
+- **HeyGen web:** ~20 créditos por minuto en Avatar 6 Estándar 720p. Soltar el audio sobre `document.elementFromPoint` del centro de la caja; en un contenedor de afuera no lo toma.
+
 ## 🆕 2026-12-14 · AI Studio en cola, y b-roll con tikwm a medias (Memoria Activa)
 - **Cuota web por día:** 2.5 Flash dio 26 tramos y 2.5 Pro, 7. Un VSL de 30 tramos no entra en un modelo: tramos de ~85 palabras, no más chicos.
 - **Chrome congela la pestaña tapada** y la cola se frena sin error. Antes de arrancar: `navigator.locks.request('x',()=>new Promise(()=>{}))`, y consultar la página cada ~2 min.

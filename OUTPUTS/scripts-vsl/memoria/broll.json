@@ -1,0 +1,177 @@
+{
+"asado1": {
+"c": "almuerzofamiliar/6",
+"t": 0.3
+},
+"llaves": {
+"c": "findingkeys/3",
+"t": 0.4,
+"z": 2.25,
+"x": 0.4,
+"y": 1
+},
+"tierra": {
+"c": "earthfromspace/3",
+"t": 3
+},
+"bsas": {
+"c": "avenidacorrientes/11",
+"t": 8
+},
+"cerebro1": {
+"c": "brainanimation/10",
+"t": 0.2
+},
+"cerebro2": {
+"c": "3dbrain/9",
+"t": 3,
+"z": 1.25,
+"x": 0.2,
+"y": 0.35
+},
+"biblio1": {
+"c": "oldlibrary/0",
+"t": 0.5
+},
+"biblio2": {
+"c": "oldlibrary/6",
+"t": 1.5
+},
+"insomnio": {
+"c": "insomnia/6",
+"t": 0.2
+},
+"cerebro3": {
+"c": "neurons/5",
+"t": 20
+},
+"celular": {
+"c": "phoneinbed/0",
+"t": 3.5,
+"z": 1.35,
+"x": 0.5,
+"y": 1
+},
+"oficina": {
+"c": "officelife/11",
+"t": 3,
+"z": 1.6,
+"x": 0.5,
+"y": 1
+},
+"sillon": {
+"c": "watchingtv/7",
+"t": 0.3,
+"z": 1.5,
+"x": 0.5,
+"y": 1
+},
+"mayores1": {
+"c": "gimnasiaadultosmayores/9",
+"t": 24
+},
+"cerebro4": {
+"c": "brainanimation/0",
+"t": 3.5
+},
+"caminar1": {
+"c": "morningwalk/4",
+"t": 1
+},
+"cerebro5": {
+"c": "brainanimation/0",
+"t": 11
+},
+"vasos1": {
+"c": "bloodvessels/0",
+"t": 0.2
+},
+"vasos2": {
+"c": "bloodvessels/1",
+"t": 3.5
+},
+"presion": {
+"c": "tensiometro/1",
+"t": 22.5,
+"z": 1.12,
+"x": 0.3,
+"y": 1
+},
+"cafe1": {
+"c": "coffeewithfriends/2",
+"t": 0.5
+},
+"cafe2": {
+"c": "coffeewithfriends/2",
+"t": 5.5,
+"z": 1.7,
+"x": 0.5,
+"y": 0.75
+},
+"truco": {
+"c": "trucoargentino/1",
+"t": 3
+},
+"convento": {
+"c": "convento/1",
+"t": 2
+},
+"cerebro6": {
+"c": "neurons/5",
+"t": 51.6
+},
+"ciudad1": {
+"c": "dronecity/3",
+"t": 1
+},
+"ciudad2": {
+"c": "dronecity/3",
+"t": 9
+},
+"leer": {
+"c": "readingaesthetic/11",
+"t": 34
+},
+"mayores2": {
+"c": "gimnasiaadultosmayores/9",
+"t": 33
+},
+"guia1": {
+"mock": "guia1"
+},
+"guia2": {
+"mock": "guia2"
+},
+"hoja": {
+"mock": "hoja"
+},
+"dormir": {
+"c": "sleepaesthetic/0",
+"t": 4,
+"z": 1.5,
+"x": 0.5,
+"y": 1
+},
+"caminar2": {
+"c": "walkinginthepark/1",
+"t": 2
+},
+"verdura": {
+"c": "verduleria/6",
+"t": 8.5,
+"z": 1.2,
+"y": 0
+},
+"cocinar": {
+"c": "healthycooking/10",
+"t": 3
+},
+"asado2": {
+"c": "almuerzofamiliar/6",
+"t": 3.6
+},
+"caminar3": {
+"c": "walkinginthepark/3",
+"t": 1
+}
+}

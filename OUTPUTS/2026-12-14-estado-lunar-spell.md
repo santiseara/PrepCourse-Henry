@@ -10,7 +10,7 @@ con lo que más repiten. Se puede cortar por límite de Claude: retomar desde "F
 - Clave del formato: video de 6-10 s SIN VOZ (clip de pareja + texto arriba + "Read the caption."); vende el copy.
 
 ## Hecho (14/12, tarde)
-- 10 videos terminados (720x1280, 6,5-8 s, sin voz, pista nastelbom): ~/Desktop/lunar-spell/anuncios/LS-EN-V01..V10.mp4
+- 10 videos terminados (720x1280, 6,5-8 s, sin voz, música de los ads de ellos: musica/musica-lunar-spell-ganador.m4a): ~/Desktop/lunar-spell/anuncios/LS-EN-V01..V10.mp4
 - Clips de TikTok (tags #cinematiccouple #proposalvideo #oldcouplegoals #redthreadoffate vía tiktok_cdp.py + dl_tikwm.py).
 - Render: OUTPUTS/scripts-vsl/render_lunar_spell.py (tabla ADS: clip, inicio, duración, textos).
 

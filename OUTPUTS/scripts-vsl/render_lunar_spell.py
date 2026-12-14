@@ -7,7 +7,7 @@ def font(sz,w):
 W,H=720,1280
 MAP=sorted(l.split() for l in open('sheet/map.txt'))
 idx={int(a):b for a,b,*_ in MAP}
-MUS=os.path.expanduser('~/Desktop/lunar-spell/anuncios/musica/nastelbom-advertising-424209.mp3')
+MUS=os.path.expanduser('~/Desktop/lunar-spell/anuncios/musica/musica-lunar-spell-ganador.m4a')
 ADS=[
  ('V01',13,4.3,8,'Be EXTREMELY careful\nwith this spell','He will become OBSESSED with you','Read the caption.'),
  ('V02',26,0.5,7,"Don't do this love ritual",'Unless you want him to be\nlost in love with you...','Read the caption.'),
@@ -53,11 +53,11 @@ only=sys.argv[1:]
 for i,(n,ci,ss,dur,top,sub,end) in enumerate(ADS):
     if only and n not in only: continue
     overlay(top,sub,f'ov/{n}_t.png'); endlab(end,f'ov/{n}_e.png')
-    src=f'pool/{idx[ci]}.mp4'; mstart=[3,15,27,39,51,9,21,33,45,57][i]
+    src=f'pool/{idx[ci]}.mp4'; mstart=0
     pre="crop=iw/1.2:ih/1.2:(iw-ow)/2:0," if n=="V09" else ""
     fc=(f"[0:v]{pre}scale={W}:{H}:force_original_aspect_ratio=increase,crop={W}:{H},setsar=1,fps=30,eq=saturation=0.92[b];"
         f"[b][1:v]overlay=0:0[c];[c][2:v]overlay=0:0:enable='gte(t,{dur-1.6})'[v];"
-        f"[3:a]atrim=0:{dur},asetpts=N/SR/TB,afade=t=in:d=0.3,afade=t=out:st={dur-0.6}:d=0.6,volume=0.8[a]")
+        f"[3:a]atrim=0:{dur},asetpts=N/SR/TB,afade=t=out:st={dur-0.4}:d=0.4[a]")
     subprocess.run(['ffmpeg','-loglevel','error','-y','-ss',str(ss),'-t',str(dur),'-i',src,'-loop','1','-t',str(dur),'-i',f'ov/{n}_t.png','-loop','1','-t',str(dur),'-i',f'ov/{n}_e.png','-ss',str(mstart),'-i',MUS,
         '-filter_complex',fc,'-map','[v]','-map','[a]','-t',str(dur),'-c:v','libx264','-crf','20','-preset','medium','-pix_fmt','yuv420p','-c:a','aac','-b:a','160k','-movflags','+faststart',f'out/{n}.mp4'],check=True)
     print(n,'ok')

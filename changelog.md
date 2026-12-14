@@ -1,3 +1,7 @@
+## 2026-12-14 (V) — Lunar Spell EN: música del competidor
+- Re-render de los 10 con la pista más repetida en los ads de lunarspell.com; reemplazados en Drive (viejos a la papelera).
+- WIKI: `guiones-y-anuncios.md` (regla: al clonar, la música es la de sus ads).
+
 ## 2026-12-14 (IV) — Lunar Spell EN: análisis + 10 ads
 - Raspados 490 ads de lunarspell.com; análisis y 10 ads de testeo (texto de pantalla + 5 copys, EN y ES). Estado con palabra clave LUNAR.
 - WIKI: `lunar-spell.md` nuevo, índice.

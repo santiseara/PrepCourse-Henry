@@ -1,3 +1,7 @@
+## 2026-12-15 — Pospagos en polaco: Vidas Pasadas y Retrato del Amor
+- TSL activos y probados en demo: `poprzednie-wcielenie` (4 UP + 4 DS) y `portret-milosci` (3 UP + 3 DS). 7 PDFs nuevos en polaco; página de gracias traducida.
+- WIKI: `vidas-pasadas-pl.md`, `retrato-del-amor.md`, `tsl-pospago.md`, `index.md`.
+
 ## 2026-12-15 — Vidas Pasadas PL: tienda y ebooks (POPRZEDNIE)
 - `poprzednie-wcielenie.impultienda.ar` publicada con quiz + VSL de Panda, Mapa (US$ 16,10 = 66,90 zł) y 2 bonos. 3 ebooks nuevos en polaco.
 - Faltan cobro, pixel y dominio (Santiago) y el audio del Prezent 1. WIKI: `vidas-pasadas-pl.md`, `index.md`. Memoria: no reproducir Panda en su Chrome.

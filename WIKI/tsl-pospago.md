@@ -34,6 +34,11 @@
 - En Impul: oferta → **Descuento** → `% Off` = **50** (nunca `$ Off`). Y la ruleta del HTML tiene que caer en 50: `GANA = 50` y el gajo de `WIN` dice «50 %». Si el gajo decía 52/53/55/47, se cambia el número del gajo, no el resto de la rueda.
 - Corregidos ese día: Retrato FR (DS $15/$11/$7 Off → 50 %, ruedas 52 y 47 → 50) y Emergency (DS $19/$54/$15/$9 Off → 50 %, ruedas 55, 53 y 47 → 50). Las otras 5 tiendas ya estaban en 50 %.
 
+## Polonia y lecciones del 15/12
+- **Polonia (15/12/2026):** `poprzednie-wcielenie` (4+4) y `portret-milosci` (3+3). Textos en `OUTPUTS/scripts-vsl/tsl_textos_pl.py`, armado con `tsl_pl.py` (Python: en esta Mac no hay node).
+- **Página de gracias:** sale en castellano por defecto, pero título, mensaje y botón se editan en el embudo → «Página de Agradecimiento» (en las dos polacas ya están traducidos). El resumen y el aviso los pone Impul.
+- **Subir PDFs a Impul:** menos de 10 MB por tanda y de a uno; a veces falla sin avisar, así que recargar y mirar que diga «Listo».
+
 ## Preguntas abiertas
 - Retrato AR (el modelo) tiene downsells de $15.990/$10.990/$7.990 (≈48–52 %), no exactamente 50: no se tocó porque no estaba en el pedido.
 - Retrato DE (das-portrat-der-liebe) no tiene funnel de post-compra: falta armarlo.

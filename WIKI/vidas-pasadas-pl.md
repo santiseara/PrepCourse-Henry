@@ -3,7 +3,7 @@
 > La oferta de [[vidas-pasadas]] clonada a **polaco, 66,90 zł** (los 14,90 € de Francia convertidos): 10 anuncios, quiz y VSL. Mismo molde que [[vies-anterieures-fr]] y [[vidas-pasadas-en-hu]]. Palabra clave para retomarla: **POPRZEDNIE**. Pedido de Santiago el 15/12/2026.
 
 ## Ideas clave
-- **Qué entró en el pedido:** quiz, VSL y 10 ads. Después, el mismo día, tienda y ebooks. Pospagos no.
+- **Qué entró en el pedido:** quiz, VSL y 10 ads. Después, el mismo día, tienda y ebooks. Más tarde, pospagos.
 - **Precio:** 66,90 zł. En Impul se carga en dólares (unos US$ 16-17 al cambio del día; multidivisa).
 - **Stack tachado 1 506 zł (−96 %):** Rytuał Spłaty Karmicznej 1 099 + Ulga Pierwszej Nocy 119 + Mapa Więzi Karmicznych 169 + Kalendarz Twoich Najsilniejszych Dni 119. Incluye la Mapa Poprzednich Wcieleń.
 - **Personajes:** Elias Varela y mistrz Salim. Garantía de 30 días.
@@ -24,6 +24,8 @@
 - ✅ Embed de Panda puesto (`polaco/vsl/embed-panda.txt`, id `fffd4381…`). En vivo la oferta se abre a los 554 s y el botón va a `/checkout`.
 - ✅ **Ebooks** en `polaco/producto/`: Mapa Poprzednich Wcieleń (26 pág.), Prezent 2 · Mapa Więzi Karmicznych (10) y Prezent 3 · Kalendarz 2027 (12), con tapas. Generadores: `OUTPUTS/scripts-quiz/vidas-pasadas/ebooks-pl/`.
 - ✅ **Tienda** `poprzednie-wcielenie.impultienda.ar` («🇵🇱 Poprzednie Wcielenie (Vidas Pasadas)»), creada a mano en Polski: quiz, principal a US$ 16,10 (66,90 zł al cambio de 4,1541) y 2 bonos.
+- ✅ **Pospagos (15/12, TSL, embudo Activo):** 4 UP + 4 DS, en US$ (tachado): *Zeszyt mistrza Salima* 22,60 (45,20) · *Dług Twoich Bliskich* 31,27 (62,54) · *Odcięcie Długu Rodowego* 16,10 (32,20) · *Elias, Każdego Dnia* 13,94 (27,88). DS con ruleta al 50 %. Demo recorrida por los dos caminos. PDFs y tapas en `polaco/producto/pospagos/`, páginas en `polaco/pospagos/paginas/`.
+- ⚠️ **Distinto a los otros países, a propósito:** UP2 y UP4 describen lo que trae el PDF (no prometen trabajo de Elias en 24 h ni que conteste mensajes) y no van el testimonio de «Margaret» ni «primer dinero al día 30».
 - ⏳ **Falta (Santiago):** cobro y moneda (hoy muestra «AR$ 16»), pixel y dominio.
 - ⏳ **Falta:** audio del Prezent 1 «Ulga Pierwszej Nocy»; quiz y VSL lo prometen «od razu».
 - ⚠️ El checkout de Impul muestra «7-dniowa gwarancja» y la oferta promete 30 días. No encontré dónde cambiarlo en Diseño de checkout.
@@ -44,7 +46,7 @@
 
 ## Preguntas abiertas
 - El quiz promete un ritual personalizado y el entregable de las otras tiendas es un PDF igual para todos.
-- ¿Pospagos en polaco?
+- Los 4 libros de pospago no tienen revisión de un nativo.
 
 ## Relacionado
 [[vidas-pasadas]] · [[vidas-pasadas-vsl]] · [[vies-anterieures-fr]] · [[vidas-pasadas-en-hu]] · [[quizzes-reglas-de-armado]] · [[vsl-reglas-de-armado]]

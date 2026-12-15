@@ -304,3 +304,11 @@
 - **HeyGen:** Avatar 6 Estándar 720p, los mismos looks «RETRATO FR Martine» (la cara es la misma que la de Márta). ⚠️ **El 44 salió con el avatar de un hombre**: otra sesión estaba generando en la misma cuenta y se pisó la selección. Se rehízo, con unos 9 créditos de más. **Regla:** antes de Generar, volver al paso Look y comprobar que diga «Martine Lx»; después de bajar, mirar una imagen de cada render.
 - **Montaje:** `.taller-hu/montar_largo_hu.py N` (copia en `OUTPUTS/scripts-quiz/retrato-amor/ren-hu-1214/`), con los cortes de subtítulos a mano en `cortes_hu.json`.
 - **Todavía sin versión húngara:** 1-35 y los de Damián (algunos de 1-10 pueden coincidir en contenido con HU-01 a HU-10 de Damián; no se verificó uno por uno).
+
+## 🇵🇱 Versión Polonia: Portret Miłości (15/12/2026) — palabra clave **RETRATO PL**
+- **Pedido:** los 10 primeros anuncios de *Videos FRANCIA* (FR-01 a FR-10 de la noche del 8/12 = tanda 1 argentina, guiones 1-10) en polaco, y después el quiz con sus 2 videos en polaco.
+- **Decisiones:** tarotista **Marta Rybicka**. Santiago preguntó si cobrar en euros: se le recomendó **złoty** (Polonia no usa euro y los 3 competidores cobran en zł) → **59,99 zł**, salida 39,99 zł. En Impul va convertido a US$.
+- **Polaco natural (revisor nativo):** nada de «otworzę kosmogram» (zajrzę / przygotuję), «dostaniesz jego twarz» (jego portret), «narysowana twarz» (twarz na rysunku), «czytanie» (wróżba), «w najmniej oczekiwany sposób» (w zupełnie nieoczekiwany sposób).
+- **AI Studio (Composer, 3.1 Flash TTS, Leda):** el `<audio>` recién trae el wav completo **cuando termina de reproducirse**; antes mide 0 s. Chrome deja bajar sólo la primera descarga automática: juntar los `src` en memoria y bajarlos en un solo archivo.
+- **Dónde:** `~/Desktop/retrato-del-amor/polaco/`, taller `.taller-pl/` (`unir_voz.py` → HeyGen → `apretar.py N` → `montar_pl.py N`), quiz en `OUTPUTS/scripts-quiz/retrato-amor/pl/`. Guiones: `OUTPUTS/2026-12-15-guiones-retrato-del-amor-PL.md`.
+- **Estado:** ⏳ voces en AI Studio · ⏳ HeyGen (cuenta de ebooks, Avatar 6 Estándar 720p) · ⏳ montaje y Drive · ⏳ quiz (textos y hoja listos, falta la voz).

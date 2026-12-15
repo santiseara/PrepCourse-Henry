@@ -3,12 +3,13 @@ import sys, json, difflib, unicodedata, re
 from faster_whisper import WhisperModel
 LG=sys.argv[1]; V=f'{LG}/voz'
 def norm(s): return re.sub(r'[^a-z0-9]','',unicodedata.normalize('NFD',s.lower()).encode('ascii','ignore').decode())
-m=WhisperModel('small',device='cpu',compute_type='int8')
-PRECIO={'en':(['seventeen','dollars','and','ninety','cents.'],'$17.90.'),'hu':(['ötezer-kilencszázkilencven','forintot.'],'5990 Ft-ot.'),'de':(['siebzehn','Euro','neunzig.'],'17,90 €.'),'it':(['diciassette','euro','e','novanta.'],'17,90 €.')}[LG]
+m=WhisperModel('medium' if LG=='pl' else 'small',device='cpu',compute_type='int8')
+PRECIO={'en':(['seventeen','dollars','and','ninety','cents.'],'$17.90.'),'hu':(['ötezer-kilencszázkilencven','forintot.'],'5990 Ft-ot.'),'de':(['siebzehn','Euro','neunzig.'],'17,90 €.'),'it':(['diciassette','euro','e','novanta.'],'17,90 €.'),'pl':(['pięćdziesiąt','dziewięć','złotych','dziewięćdziesiąt','dziewięć','groszy.'],'59,99 zł.')}[LG]
 ANC={'en':{'desenho':{'VOZ_PRONTO':'There,','LAPIS_INI':'Let me start','LAPIS_FIM':'deserves.','VOLTA':'There...'},'recado':{'PRECO_T':'seventeen'}},
      'hu':{'desenho':{'VOZ_PRONTO':'Így, most','LAPIS_INI':'Hadd kezdjem','LAPIS_FIM':'gondossággal.','VOLTA':'Így...'},'recado':{'PRECO_T':'ötezer-kilencszázkilencven'}},
      'de':{'desenho':{'VOZ_PRONTO':'So, jetzt','LAPIS_INI':'Ich fange','LAPIS_FIM':'verdient.','VOLTA':'So...'},'recado':{'PRECO_T':'siebzehn'}},
-     'it':{'desenho':{'VOZ_PRONTO':'Ecco, ora','LAPIS_INI':'Comincio il tuo','LAPIS_FIM':'merita.','VOLTA':'Ecco...'},'recado':{'PRECO_T':'diciassette'}}}[LG]
+     'it':{'desenho':{'VOZ_PRONTO':'Ecco, ora','LAPIS_INI':'Comincio il tuo','LAPIS_FIM':'merita.','VOLTA':'Ecco...'},'recado':{'PRECO_T':'diciassette'}},
+     'pl':{'desenho':{'VOZ_PRONTO':'Dobrze, teraz','LAPIS_INI':'Zaczynam twój','LAPIS_FIM':'zasługuje.','VOLTA':'No i...'},'recado':{'PRECO_T':'pięćdziesiąt'}}}[LG]
 res={}; anc={}
 for n in ['desenho','recado']:
     segs,_=m.transcribe(f'{V}/{n}_f.wav',language=LG,word_timestamps=True,vad_filter=False,condition_on_previous_text=False)

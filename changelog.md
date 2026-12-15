@@ -1,3 +1,7 @@
+## 2026-12-15 — Vidas Pasadas PL: 10 ads, quiz y VSL (POPRZEDNIE)
+- 10 anuncios VP-PL en Drive (*ADS POLONIA*), quiz en polaco a 66,90 zł y VSL de 13:14 terminado. Falta el embed de Panda (Santiago).
+- WIKI: `vidas-pasadas-pl.md` nuevo (estado y lecciones de voz, pegado y subtítulos), `index.md`. Guiones en `OUTPUTS/2026-12-15-ads-vidas-pasadas-PL.md`.
+
 ## 2026-12-15 — Retrato del Amor PL: tienda publicada (RETRATO PL)
 - `portret-milosci.impultienda.ar` con el quiz en polaco, ebook principal y 3 bonos. Precio confirmado: 59,99 zł (US$ 14,44). Faltan cobro, pixel y dominio (Santiago).
 - 10 anuncios RETRATO-PL-01 a 10 terminados y subidos a Drive (*ADS POLACO*).

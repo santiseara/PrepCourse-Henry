@@ -1,0 +1,42 @@
+# Vidas Pasadas en polaco (Poprzednie Wcielenie)
+
+> La oferta de [[vidas-pasadas]] clonada a **polaco, 66,90 zł** (los 14,90 € de Francia convertidos): 10 anuncios, quiz y VSL. Mismo molde que [[vies-anterieures-fr]] y [[vidas-pasadas-en-hu]]. Palabra clave para retomarla: **POPRZEDNIE**. Pedido de Santiago el 15/12/2026.
+
+## Ideas clave
+- **Qué entró en el pedido:** quiz, VSL y 10 ads. Tienda, ebooks y pospagos no.
+- **Precio:** 66,90 zł. En Impul se carga en dólares (unos US$ 16-17 al cambio del día; multidivisa).
+- **Stack tachado 1 506 zł (−96 %):** Rytuał Spłaty Karmicznej 1 099 + Ulga Pierwszej Nocy 119 + Mapa Więzi Karmicznych 169 + Kalendarz Twoich Najsilniejszych Dni 119. Incluye la Mapa Poprzednich Wcieleń.
+- **Personajes:** Elias Varela y mistrz Salim. Garantía de 30 días.
+- **Guion del VSL:** mismo número de oraciones por párrafo que el AR, para trasladar el montaje. Se sacaron los testimonios inventados con plata y fechas: Teresa de Radom y Monika de Toruń van como ejemplos.
+
+## Archivos
+- Ads: `~/Desktop/Vidas Pasadas/polaco/anuncios/` (VP-PL-01 a 10) y Drive *Test de vida pasada / ADS POLONIA*.
+- Guiones: `OUTPUTS/2026-12-15-ads-vidas-pasadas-PL.md`.
+- Quiz: `OUTPUTS/scripts-quiz/vidas-pasadas/build_idioma.py pl [iframe.txt] [segundos_oferta]` → `~/Desktop/Vidas Pasadas/polaco/landing/`.
+- VSL: `~/Desktop/Vidas Pasadas/polaco/.taller/vsl/`; final en `polaco/vsl/`.
+- Scripts copiados: `OUTPUTS/scripts-quiz/vidas-pasadas/ads-pl-1215/`.
+
+## Estado
+**Terminado el 15/12/2026:** 10 anuncios, quiz y VSL.
+- ✅ Ads VP-PL-01 a 10 (6 videos y 4 fotos) en la carpeta y en Drive.
+- ✅ VSL `polaco/vsl/VSL-POPRZEDNIE-WCIELENIE.mp4`: 13:14, 720x1280. Avatar «VA FR Elias Varela VSL», Avatar 6 Estándar 720p, 161 créditos, sin freno de moderación. Labios y voz medidos con desfase 0.
+- ✅ Quiz con `SEGUNDOS_OFERTA` = 554 (9:14).
+- ⏳ **Falta:** que Santiago suba el VSL a Panda y pase el embed → guardarlo en `polaco/vsl/embed-panda.txt` y correr `build_idioma.py pl <embed> 554`.
+
+## Lecciones
+- **AI Studio web corta los tramos largos si se captura antes de que termine el run.** Todos los audios salían de ~45 s y parecían buenos. El runner tiene que esperar a que termine la generación y a que el `src` quede estable. Control obligatorio: whisper contra el guion, palabra por palabra, antes de mandar nada al avatar.
+- **La voz de 2.5 Flash sale despareja entre tramos** (ritmo de 11 a 16 car/s, volumen al doble). Se empareja por tramo con `master_voz2.py`: silencios, velocidad propia (×1,05 a ×1,38) y volumen.
+- **Limpiar el subtítulo quemado del b-roll:** máscara generosa (dilatación 25x27) y franja más alta para los acentos; si el fondo se mueve mucho (agua), usar otro tramo del clip.
+- **Subir a Drive web:** hasta 9,36 MB entró y con 9,38 MB se cortó la carga. Recomprimir a ~8,9 MB.
+
+- **Un tramo puede traer silencio en lugar de la última frase.** A w03 le faltaban dos oraciones y tenía 24 s mudos al final; el largo del audio parecía correcto. Controlar con `silencedetect` (silencios de más de 3 s) además de whisper. Se regeneró sólo la frase y se pegó con el volumen igualado.
+- **El demuxer `concat` descartó 1 cuadro por tramo** al pegar el avatar con `setpts` (67 cuadros, 2,7 s de corrimiento al final). Pegar en H.264 crudo y exigir el número exacto de cuadros (`avatar_armar.py`, `render_fr.py`).
+- **`subs_fr.py` pone el espacio francés antes de «: ? !».** En otros idiomas hay que sacarlo y mirarlo en el video.
+- Control final reutilizable: `ads-pl-1215/vsl/ctrl_final.py`.
+
+## Preguntas abiertas
+- El quiz promete un ritual personalizado y el entregable de las otras tiendas es un PDF igual para todos.
+- ¿Tienda, ebooks y pospagos en polaco?
+
+## Relacionado
+[[vidas-pasadas]] · [[vidas-pasadas-vsl]] · [[vies-anterieures-fr]] · [[vidas-pasadas-en-hu]] · [[quizzes-reglas-de-armado]] · [[vsl-reglas-de-armado]]

@@ -229,7 +229,7 @@
   | UP2 *Annak a portréja, akit szeretsz* | 11 990 | **34,90** | 69,80 |
   | UP3 *A családi minta elvágása* | 5990 | **17,90** | 35,80 |
   | UP4 *Márta kéznél: 90 nap* | 4990 | **14,90** | 29,80 |
-  Los downsells siguen al 50 % (salen solos). El tachado escrito a mano en las 4 páginas UP pasa de «16 980 / 23 980 / 11 980 / 9980 Ft» a «US$ 49,80 / 69,80 / 35,80 / 29,80», con coma como sale `{price}`. **Estado:** ⏳ sin cargar todavía. La pestaña de Claude in Chrome se cerró sola en el panel (13/12) y se frenó para no insistir. Queda igual que en EN: son los mismos números en dólares.
+  Los downsells siguen al 50 % (salen solos). El tachado escrito a mano en las 4 páginas UP pasa de «16 980 / 23 980 / 11 980 / 9980 Ft» a «US$ 49,80 / 69,80 / 35,80 / 29,80», con coma como sale `{price}`. **Estado:** ✅ upsells cargados el 15/12/2026 (pedido de Santiago, a 342,49 Ft/US$ dan los mismos números): precio y tachado de los 4 en Diseño de ebooks, y tachado en US$ en las 4 páginas UP del funnel, verificado tras recargar. El principal (US$ 17,70, tachado 59) y los bonos (GRATIS, tachados 34/29/19) ya estaban corregidos en el panel y no se tocaron. ⚠️ Las páginas UP en vivo (TSL, ~11.500 caracteres) **no** son las de `hungaro/pospagos/paginas/` (~7.000, versión con video): editar siempre sobre lo que está en el panel, no pegar la copia local.
 - ⚠️ **Pendiente de Santiago:** moneda e idioma del checkout. Hoy `{price}` sale en **ARS** («$ 25» en vez de US$ 24,90; «$ 8.490» en HU) y la página de gracias en castellano. El tachado de los UP está escrito fijo (US$ 49,80 / 16 980 Ft): revisarlo cuando cambie la moneda.
 
 ## 🔁 10 renovaciones «una frase» largas, 20-40 s (13/12/2026) · palabra clave **RETRATO 36**

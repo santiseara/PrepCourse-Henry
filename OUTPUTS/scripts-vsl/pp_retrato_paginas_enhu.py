@@ -76,7 +76,7 @@ L = {
          ("', el valor más alto de la rueda.'", "', a kerék legnagyobb értéke.'"),
          ("' Vale solo en esta pantalla.'", "' Csak ezen az oldalon érvényes.'")],
   paso='Lépés',
-  tach={1: '16 980 Ft', 2: '23 980 Ft', 3: '11 980 Ft', 4: '9980 Ft'},
+  tach={1: 'US$ 49,80', 2: 'US$ 69,80', 3: 'US$ 35,80', 4: 'US$ 29,80'},
   up={1: dict(h1='Ne zárd be ezt az oldalt: <em>a dátum ismerete nem elég.</em>',
               ln='21 rituálé azzal, ami már ott van a konyhádban · mindegyiknek megvan a napja és a jele',
               yes='Igen, kérem a füzetet', no='Köszönöm, nem, nekem elég a rajz'),

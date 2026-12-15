@@ -2712,6 +2712,10 @@ dicen *dos ingredientes* y contradice el pitch en pantalla; avatar = el doctor a
 
 # Changelog
 
+## 2026-12-15 — Retrato del Amor HU: upsells en dólares
+- `a-szerelem-portreja`: los 4 upsells pasaron de 8490/11 990/5990/4990 a US$ 24,90 / 34,90 / 17,90 / 14,90 (tachados 49,80 / 69,80 / 35,80 / 29,80), también el tachado de las páginas UP.
+- WIKI: `retrato-del-amor.md` (estado y aviso de que las páginas en vivo difieren de la copia local).
+
 ## 2026-12-13 — Retrato del Amor HU: precios a dólares (pendiente de cargar)
 - **Corrección de Santiago:** «Tenés que hacer la conversión de 5.990 FT a dólares». El checkout de `a-szerelem-portreja` cobraba US$ 5,990.
 - **Cambiado:** `WIKI/retrato-del-amor.md` (tabla Ft → US$ a 340,77 Ft/US$: principal 17,90, bonos 15,90/10,90/8,90, UPs 24,90/34,90/17,90/14,90). Falta cargarlo en el panel: Claude in Chrome perdió la pestaña.

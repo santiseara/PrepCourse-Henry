@@ -1,3 +1,7 @@
+## 2026-12-15 — Vidas Pasadas PL: tienda y ebooks (POPRZEDNIE)
+- `poprzednie-wcielenie.impultienda.ar` publicada con quiz + VSL de Panda, Mapa (US$ 16,10 = 66,90 zł) y 2 bonos. 3 ebooks nuevos en polaco.
+- Faltan cobro, pixel y dominio (Santiago) y el audio del Prezent 1. WIKI: `vidas-pasadas-pl.md`, `index.md`. Memoria: no reproducir Panda en su Chrome.
+
 ## 2026-12-15 — Vidas Pasadas PL: 10 ads, quiz y VSL (POPRZEDNIE)
 - 10 anuncios VP-PL en Drive (*ADS POLONIA*), quiz en polaco a 66,90 zł y VSL de 13:14 terminado. Falta el embed de Panda (Santiago).
 - WIKI: `vidas-pasadas-pl.md` nuevo (estado y lecciones de voz, pegado y subtítulos), `index.md`. Guiones en `OUTPUTS/2026-12-15-ads-vidas-pasadas-PL.md`.

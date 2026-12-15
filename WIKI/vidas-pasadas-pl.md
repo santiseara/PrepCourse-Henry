@@ -3,7 +3,7 @@
 > La oferta de [[vidas-pasadas]] clonada a **polaco, 66,90 zł** (los 14,90 € de Francia convertidos): 10 anuncios, quiz y VSL. Mismo molde que [[vies-anterieures-fr]] y [[vidas-pasadas-en-hu]]. Palabra clave para retomarla: **POPRZEDNIE**. Pedido de Santiago el 15/12/2026.
 
 ## Ideas clave
-- **Qué entró en el pedido:** quiz, VSL y 10 ads. Tienda, ebooks y pospagos no.
+- **Qué entró en el pedido:** quiz, VSL y 10 ads. Después, el mismo día, tienda y ebooks. Pospagos no.
 - **Precio:** 66,90 zł. En Impul se carga en dólares (unos US$ 16-17 al cambio del día; multidivisa).
 - **Stack tachado 1 506 zł (−96 %):** Rytuał Spłaty Karmicznej 1 099 + Ulga Pierwszej Nocy 119 + Mapa Więzi Karmicznych 169 + Kalendarz Twoich Najsilniejszych Dni 119. Incluye la Mapa Poprzednich Wcieleń.
 - **Personajes:** Elias Varela y mistrz Salim. Garantía de 30 días.
@@ -21,7 +21,12 @@
 - ✅ Ads VP-PL-01 a 10 (6 videos y 4 fotos) en la carpeta y en Drive.
 - ✅ VSL `polaco/vsl/VSL-POPRZEDNIE-WCIELENIE.mp4`: 13:14, 720x1280. Avatar «VA FR Elias Varela VSL», Avatar 6 Estándar 720p, 161 créditos, sin freno de moderación. Labios y voz medidos con desfase 0.
 - ✅ Quiz con `SEGUNDOS_OFERTA` = 554 (9:14).
-- ⏳ **Falta:** que Santiago suba el VSL a Panda y pase el embed → guardarlo en `polaco/vsl/embed-panda.txt` y correr `build_idioma.py pl <embed> 554`.
+- ✅ Embed de Panda puesto (`polaco/vsl/embed-panda.txt`, id `fffd4381…`). En vivo la oferta se abre a los 554 s y el botón va a `/checkout`.
+- ✅ **Ebooks** en `polaco/producto/`: Mapa Poprzednich Wcieleń (26 pág.), Prezent 2 · Mapa Więzi Karmicznych (10) y Prezent 3 · Kalendarz 2027 (12), con tapas. Generadores: `OUTPUTS/scripts-quiz/vidas-pasadas/ebooks-pl/`.
+- ✅ **Tienda** `poprzednie-wcielenie.impultienda.ar` («🇵🇱 Poprzednie Wcielenie (Vidas Pasadas)»), creada a mano en Polski: quiz, principal a US$ 16,10 (66,90 zł al cambio de 4,1541) y 2 bonos.
+- ⏳ **Falta (Santiago):** cobro y moneda (hoy muestra «AR$ 16»), pixel y dominio.
+- ⏳ **Falta:** audio del Prezent 1 «Ulga Pierwszej Nocy»; quiz y VSL lo prometen «od razu».
+- ⚠️ El checkout de Impul muestra «7-dniowa gwarancja» y la oferta promete 30 días. No encontré dónde cambiarlo en Diseño de checkout.
 
 ## Lecciones
 - **AI Studio web corta los tramos largos si se captura antes de que termine el run.** Todos los audios salían de ~45 s y parecían buenos. El runner tiene que esperar a que termine la generación y a que el `src` quede estable. Control obligatorio: whisper contra el guion, palabra por palabra, antes de mandar nada al avatar.
@@ -34,9 +39,12 @@
 - **`subs_fr.py` pone el espacio francés antes de «: ? !».** En otros idiomas hay que sacarlo y mirarlo en el video.
 - Control final reutilizable: `ads-pl-1215/vsl/ctrl_final.py`.
 
+- **El checkout de Impul sale en el idioma del país del comprador.** Desde Argentina se ve en español; para controlarlo: Diseño de checkout → «Ver como otro país».
+- **No reproducir videos de Panda para probar:** suenan y no se pueden mutear desde la página. Simular `panda_timeupdate` con `postMessage`.
+
 ## Preguntas abiertas
 - El quiz promete un ritual personalizado y el entregable de las otras tiendas es un PDF igual para todos.
-- ¿Tienda, ebooks y pospagos en polaco?
+- ¿Pospagos en polaco?
 
 ## Relacionado
 [[vidas-pasadas]] · [[vidas-pasadas-vsl]] · [[vies-anterieures-fr]] · [[vidas-pasadas-en-hu]] · [[quizzes-reglas-de-armado]] · [[vsl-reglas-de-armado]]

@@ -1,5 +1,6 @@
 ## 2026-12-15 — Retrato del Amor PL: tienda publicada (RETRATO PL)
 - `portret-milosci.impultienda.ar` con el quiz en polaco, ebook principal y 3 bonos. Precio confirmado: 59,99 zł (US$ 14,44). Faltan cobro, pixel y dominio (Santiago).
+- 10 anuncios RETRATO-PL-01 a 10 terminados y subidos a Drive (*ADS POLACO*).
 - WIKI: `retrato-del-amor.md` (tienda, moderación de HeyGen, errores de Impul), `index.md`.
 
 ## 2026-12-15 — Competencia de Retrato y Vidas Pasadas en polaco y neerlandés

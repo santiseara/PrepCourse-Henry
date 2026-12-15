@@ -952,3 +952,9 @@ Resultado: `OUTPUTS/2026-12-08-caza-argentina-diez-ofertas.md`.
 - **Freno de la Biblioteca**: después de ~60-80 búsquedas seguidas devuelve 0 o se clava en **30 ads exactos** sin scrollear (también en el Chrome de Santiago). 20-30 min de pausa lo levantan a medias; varias horas, del todo. Si muchas frases dan exactamente 30, el conteo no es real.
 - **Error mío**: marqué Nervio Vago como nueva y ya existía [[nervio-vago-ar]]. Al cruzar, abrir la línea del índice y no quedarse con el conteo del grep.
 (fuente: `OUTPUTS/2026-12-11-caza-quiz-huellas-cuatro-ofertas.md`)
+
+## 2026-12-15 · Francia y Hungría: 6 ofertas
+- Pasaron Psoas Release, Neurotots, Automatismes Électriques y Maths Prêtes (FR); Ezer Miért y The Learn House (HU). (fuente: OUTPUTS/2026-12-15-caza-francia-hungria.md)
+- **Huellas que rindieron:** `impultienda` (FR 390, HU 220), `e-mailben` (590), `azonnali hozzáférés` (310), `útmutató` (300), `fiches` (460). El resto se clavó en 30.
+- **Contar por página y por país** (`view_all_page_id` + `country=FR`): muestra cuánto corre de verdad en el país pedido; el total de la página engaña en ofertas multilenguaje.
+- **El raspador es compartido entre sesiones:** usar una copia con puerto y prefijo de perfil propios, y frenar sólo por PID, nunca con `pkill -f`.

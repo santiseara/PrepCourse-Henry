@@ -26,6 +26,8 @@ for k in ('desenho', 'recado'):
     d = d[:m.start()] + 'LEG.' + k + '=' + json.dumps(L[k], ensure_ascii=False, separators=(',', ':')) + ';' + d[m.end():]
 txt = re.sub(r'/\*.*?\*/', '', d, flags=re.S); txt = re.sub(r'^LEG\..*$', '', txt, flags=re.M)
 print('castellano que queda (fuera de comentarios):', {w: txt.count(w) for w in tr.RESTO if txt.count(w)})
+FX = f'{H}/{LG}/fuentes_{LG}.css'   # letras que no trae la fuente base (ę ł ś…)
+if os.path.exists(FX): d = d.replace("@font-face{font-family:'Cormorant", open(FX).read() + "@font-face{font-family:'Cormorant", 1)
 OUT = f'{H}/{LG}/sitio_{LG}'
 if os.path.exists(OUT): shutil.rmtree(OUT)
 for s in ('f', 'v', 'i'): shutil.copytree(f'{H}/sitio/{s}', f'{OUT}/{s}')

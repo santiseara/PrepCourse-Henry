@@ -1,9 +1,9 @@
+## 2026-12-15 — Competencia de Retrato y Vidas Pasadas en polaco y neerlandés
+- Nuevo: `OUTPUTS/2026-12-15-competencia-retrato-vidas-pasadas-PL-NL.md` (+ links). Recomendación: polaco primero, con Retrato.
+
 ## 2026-12-14 (XIV) — Vidas Pasadas HU: 10 ads nuevos (HU-11 a HU-20)
 - Cruce ADS ARG ↔ ADS HUNGRIA: faltaban 16 videos. Hechos y subidos VP-HU-11 a VP-HU-20 (hooks con la señora del ganador y voz clonada en HeyGen, presentadora de noticiero, 3 con señora a cámara + b-roll de TikTok).
 - WIKI: `vidas-pasadas.md` (cruce HU + registro), `index.md`. Guiones en `OUTPUTS/2026-12-14-ads-vidas-pasadas-HU-10.md`.
-
-## 2026-12-15 — Competencia de Retrato y Vidas Pasadas en polaco y neerlandés
-- Nuevo: `OUTPUTS/2026-12-15-competencia-retrato-vidas-pasadas-PL-NL.md` (+ links). Recomendación: polaco primero, con Retrato.
 
 ## 2026-12-14 (XIII) — Retrato del Amor HU: 10 ads nuevos (36-45)
 - RETRATO-HU-36 a 45 hechos y subidos a ADS HUNGARO. El 44 se rehízo porque salió con otro avatar (otra sesión en la misma cuenta).

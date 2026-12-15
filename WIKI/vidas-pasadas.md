@@ -84,6 +84,19 @@ Santiago: *"Necesito que me hagas el quiz de vidas pasadas en español neutro, e
 - Equivalencias: v1-v6 = v1-v6 · 11-15 = B1-B5 · de Damián: *si hace* = A1, *Si hay algo* = A2, *si hay alhgo* = A3, *Todos nacemos* = A4, *vos sabes* = A5.
 - En ADS ARG quedó metido un video francés (`VP-FR2-A5-Quest-Probleme-Parce.mp4`).
 
+## 🇭🇺 Cruce de ads AR ↔ HU y tanda HU-11 a HU-20 (14/12/2026)
+- ADS HUNGRIA tenía v1-v6 + Foto 1-4: faltaban **16 videos** argentinos. Se hicieron 10 y se subieron: **VP-HU-11 a VP-HU-20** (guiones HU + ES en `OUTPUTS/2026-12-14-ads-vidas-pasadas-HU-10.md`, montador `OUTPUTS/scripts-quiz/vidas-pasadas/ads-hu-1214/montar_hu.py`).
+- Equivalencias: 11-15 = HU-11 a 15 · *si hace* = HU-16 · *si hay alhgo* = HU-17 · VP-AR-02 = HU-18 · VP-AR-05 = HU-19 · VP-AR-08 = HU-20.
+- **Quedan sin hacer en HU** (descartados por repetir gancho dentro de la tanda; sirven para otra): *vos sabes* (= 11), VP-AR-01 (= *si hay alhgo*), VP-AR-03 (= *si hace*), VP-AR-04 (= 13), *Todos nacemos* y *Si hay algo* (mismo guion que el ganador con otro montaje).
+- Formato: HU-11 a 16 = hook de HeyGen con la señora del podcast + el ganador HU *mindannyian-egy* (desde «Egy barátnő», 8,05 s, o entero en el 15). HU-17 = presentadora de noticiero + ganador entero. HU-18 a 20 = señora a cámara (~12-15 s) + b-roll de TikTok con voz Leda (AI Studio, ×1,2, pausas cortadas).
+
+### Registro de la tanda (14/12)
+- **Voz de los hooks: clon de HeyGen de la señora húngara del ganador** («VP HU Senora podcast»). Excepción aprobada por Santiago para que hook y cuerpo suenen a la misma persona; el resto de las voces sigue saliendo de AI Studio web.
+- ApiMart quedó sin saldo (US$ 0,04) y Grok sin créditos hasta el 19/12: los clips salieron de HeyGen (Avatar 6 Estándar 720p).
+- Borrar subtítulos quemados del b-roll argentino con inpaint deja manchas: descartado, se usa b-roll nuevo de TikTok.
+- **B-roll de TikTok:** la búsqueda de tikwm está bloqueada por Cloudflare; los ids se sacan de las páginas `tiktok.com/tag/<tag>` en su Chrome (muteadas). Tags que sirvieron: `wolfaesthetic`, `owlaesthetic`, `sandtimer`, `foggyforest`, `rainywindow`, `candlesaesthetic`. **No sirven:** `hourglass` (fitness), `vintagephotos` y `journalingaesthetic` (tutoriales con texto), `starrynight` (perfumes), `eagles` (fútbol americano). Descartar planos con luma media < 38 (velas casi negras).
+- HeyGen agrega 0,80 s de aire al principio del audio subido (medido por correlación en los 3).
+
 ## Relacionado
 [[circulo-astral]] · [[quizzes-reglas-de-armado]] · [[caza-de-ofertas]] · [[quiz-funnel]]
 

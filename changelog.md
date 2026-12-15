@@ -1,3 +1,7 @@
+## 2026-12-14 (XIII) — Retrato del Amor HU: 10 ads nuevos (36-45)
+- RETRATO-HU-36 a 45 hechos y subidos a ADS HUNGARO. El 44 se rehízo porque salió con otro avatar (otra sesión en la misma cuenta).
+- WIKI: `retrato-del-amor.md` (RETRATO HU 36), `index.md`. Guiones en `OUTPUTS/2026-12-14-renovaciones-una-frase-largas-retrato-HU.md`. Memoria: Avatar 6 Estándar 720p siempre, sin preguntar.
+
 ## 2026-12-14 (XII) — Retrato del Amor FR: 10 ads nuevos (36-45)
 - Cruce de ads AR ↔ FR en Vidas Pasadas (completo) y en Retrato (faltaban 35). Hechos y subidos FR-36 a FR-45; quedan 25.
 - WIKI: `retrato-del-amor.md` (RETRATO FR 36), `vidas-pasadas.md` (cruce), `index.md`. Guiones en `OUTPUTS/2026-12-14-renovaciones-una-frase-largas-retrato-FR.md`.

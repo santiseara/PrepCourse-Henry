@@ -127,6 +127,7 @@
 - ✅ [[internacionalizacion]] — Una oferta en varios mercados = múltiples ofertas en profit. Países por mercado, localizar en vez de traducir, decisión de moneda.
 - ✅ [[llc-banca-y-fiscal]] — LLC en EE.UU., ITIN, Mercury y Relay, diversificar fondos, cripto para Meta, el Form 5472 y su multa de 25.000 USD, sales tax y los 3 modos de impuestos de Whop.
 - 🆕 [[impuestos-en-argentina]] — Monotributo (tabla agosto 2026), Ingresos Brutos, el IVA del libro digital vs. el curso, retenciones SIRTAC/SIRCUPA y cuándo conviene responsable inscripto.
+- [Descripción de ads · Santa Biblia — 16/12](../OUTPUTS/2026-12-16-descripcion-ads-santa-biblia.md) — corta, con emojis, español neutro · ver [[santa-biblia]]
 - ✅ [[organizacion-y-registro]] — Registro diario por oferta (en OUTPUTS/), tres cuentas con tres trabajos, recorrido de herramientas.
 
 ## Oferta y producto

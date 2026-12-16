@@ -8,4 +8,7 @@ Todo está en `~/Desktop/my-little-book/.taller/`:
 - `orig/` originales, `limpio/NNN_t.mp4` con las tapas en inglés (`tapas.py`), `musica/NNN_inst.wav`.
 - VO1=018 · VO2=016 · VO3=023 · VO4=066 · VO5=035 · AV1=000 · AV2=001 · AV3=014 · AV4=015 · AV5=005
 
-Falta: borrar los subtítulos en español, montar los 10, revisar, Escritorio + Drive (Ebook Dami / Ebook My Little Book (INGLES) / Videos terminados), guiones, WIKI.
+**16/12, 18:17:** los 10 videos están montados en `~/Desktop/my-little-book/anuncios/` (calidad completa) y subidos al Drive, en Ebook Dami / Ebook My Little Book (INGLES) / Videos terminados (copias de hasta 9,4 MB).
+https://drive.google.com/drive/folders/18PGBgB0pnpvfjKkN7EVAZ0LpKjN4g3Nb
+
+Sin confirmar: revisión final de los videos, entrega de los guiones y WIKI.

@@ -57,7 +57,7 @@ window.UP4 = {
   si: 'Tak, chcę, żeby to skończyło się na mnie',
   inc: [['Co przeszło na ciebie', 'Jak narysować miłosną mapę kobiet w twojej rodzinie.'], ['Jak widać to dziś', 'Znaki w twoim życiu uczuciowym, teraz.'], ['Dokładne miejsce odcięcia', 'Gdzie historia się powtarza, żeby zamknąć ją właśnie tam.'], ['Rytuał do zrobienia w domu', 'Żeby zamknąć ją własnymi rękami, krok po kroku.']],
   remate: 'Dostajesz PDF na e-mail, razem ze swoim portretem.',
-  cita: 'Zrób to dla siebie.<br>Ale przede wszystkim dla tych, które przyjdą po tobie.', mark: 'zakończyć to na tobie',
+  cita: 'Zrób to dla siebie.<br>Ale przede wszystkim dla tych, które przyjdą po tobie.', mark: 'koniec tej historii',
   pd: 'Tym razem to naprawdę ostatni ekran. Dodajemy to do twojego portretu w tym samym e-mailu, bez ponownego podawania karty.',
   no: 'Nie, dziękuję, przejdź do mojego portretu',
   dsh1: 'Ostatni obrót, obiecuję.', dslead: 'Odcięcie Rodowego Wzorca: co przeszło na ciebie od kobiet w rodzinie, jak widać to dziś w miłości i rytuał, żeby skończyło się na tobie. Zakręć kołem jeden raz.'
@@ -77,7 +77,7 @@ window.UP4 = {
   si: 'Ja, ik wil dat het bij mij eindigt',
   inc: [['Wat bij jou terechtkwam', 'Hoe je de liefdeskaart van de vrouwen in je familie tekent.'], ['Hoe je het vandaag ziet', 'De tekenen in je liefdesleven, nu.'], ['Het precieze punt van de breuk', 'Waar het verhaal zich herhaalt, om het daar af te sluiten.'], ['Het ritueel om thuis te doen', 'Om het met je eigen handen af te sluiten, stap voor stap.']],
   remate: 'Je ontvangt het als pdf per e-mail, samen met je portret.',
-  cita: 'Doe het voor jezelf.<br>Maar vooral voor de vrouwen die na je komen.', mark: 'het bij jou laten eindigen',
+  cita: 'Doe het voor jezelf.<br>Maar vooral voor de vrouwen die na je komen.', mark: 'het einde van dit verhaal',
   pd: 'Deze keer is het echt het laatste scherm. Het komt bij je portret in dezelfde e-mail, zonder je kaartgegevens opnieuw in te vullen.',
   no: 'Nee bedankt, ga naar mijn portret',
   dsh1: 'De laatste draai, beloofd.', dslead: 'De Breuk in de Bloedlijn: wat je meekreeg van de vrouwen in je familie, hoe je het vandaag ziet in de liefde, en het ritueel om het bij jou te laten eindigen. Draai één keer aan het rad.'

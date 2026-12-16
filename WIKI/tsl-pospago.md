@@ -44,7 +44,9 @@
 - La ruleta se cambia en 3 lugares: gajo de `WIN`, `GANA` y `MAX` (el mayor gajo).
 - **Aplicado el 16/12** en 12 tiendas, releído y OK: VP PL, NL, HU y FR; Retrato EN, HU, FR, IT, PL y NL; Emergency EN y Médecine FR.
 - **4.º upsell nuevo** en Retrato FR, IT, PL y NL: *El Corte de Linaje* (como en EN y HU). Textos y armador: `OUTPUTS/scripts-vsl/up4_retrato_1612.js` (arma UP4/DS4 sobre UP3/DS3 en vivo, y saca «es la última pantalla» del UP3).
-- **Sin embudo:** Psoas Release, Akai Ito y CertiObra LATAM no tienen ningún upsell.
+- **Sin embudo:** Psoas Release, Akai Ito y CertiObra LATAM. Decisión de Santiago (16/12): **se quedan sin upsells**. El precio principal de Médecine FR tampoco se toca.
+- **Agregar un 4.º upsell:** en el árbol, «Copiar de una oferta existente» → UpSell 3 (la copia queda en vivo al instante: cambiarle producto y HTML enseguida); después DownSell 3 en la rama de rechazo, `$ Off` 30, y DS3 → UP4 en las dos ramas. Cada conexión se guarda sola y recarga el árbol.
+- La cola de ebooks de Impul puede marcar 2 h; el producto se crea primero y la oferta recién con el PDF «Listo».
 - 🐞 **Precio por código:** el campo de Impul es `type=number`: por JavaScript va con **punto** (59.90); con coma queda vacío y se guarda sin precio. A mano, con coma.
 - 🐞 **Tiendas holandesas** (`vorige-levens`, `liefdesportret`): los downsells no estaban conectados al upsell siguiente. Conectados el 16/12. Al duplicar una tienda, contar los «↗ Salto a esta oferta»: 6 con 4 upsells, 4 con 3.
 

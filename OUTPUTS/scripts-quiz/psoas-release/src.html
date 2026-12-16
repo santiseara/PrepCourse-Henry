@@ -1,0 +1,325 @@
+<!doctype html>
+<html lang="es-AR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Psoas Release · Liberá el psoas y la cadera desde tu casa</title>
+<link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@500;700;800;900&family=Inter:wght@400;500;600&display=swap" rel="stylesheet" media="print" onload="this.media='all'"><noscript><link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@500;700;800;900&family=Inter:wght@400;500;600&display=swap" rel="stylesheet"></noscript>
+<style>
+.pr-lp{--verde:#1c2420;--verde2:#26302b;--naranja:#f26a2e;--naranja2:#d9561d;--crema:#f7f3ee;--gris:#5b615d;--linea:#e6e0d8;--ok:#2f9e5b;
+font-family:Inter,system-ui,sans-serif;color:#1d1d1d;background:var(--crema);line-height:1.55;font-size:17px;margin:0}
+.pr-lp *{box-sizing:border-box}
+.pr-lp img{max-width:100%;height:auto;display:block}
+.pr-lp h1,.pr-lp h2,.pr-lp h3{font-family:Montserrat,sans-serif;line-height:1.15;margin:0 0 14px}
+.pr-lp h2{font-size:28px;font-weight:800;text-align:center}
+.pr-lp h3{font-size:19px;font-weight:700}
+.pr-lp p{margin:0 0 14px}
+.pr-lp .wrap{max-width:720px;margin:0 auto;padding:0 18px}
+.pr-lp section{padding:48px 0}
+.pr-lp .oscuro{background:var(--verde);color:#fff}
+.pr-lp .blanco{background:#fff}
+.pr-lp .acento{color:var(--naranja)}
+.pr-lp .etq{display:inline-block;font:700 12px Montserrat,sans-serif;letter-spacing:.08em;text-transform:uppercase;color:var(--naranja);margin-bottom:10px}
+.pr-lp .centro{text-align:center}
+/* hero */
+.pr-lp .hero{background:var(--verde);color:#fff;padding:28px 0 40px}
+.pr-lp .marca{font:900 15px Montserrat,sans-serif;letter-spacing:.14em;text-align:center;margin-bottom:18px;color:#fff}
+.pr-lp .marca span{color:var(--naranja)}
+.pr-lp .promesa{font:800 26px/1.22 Montserrat,sans-serif;text-align:center;margin:0 0 16px}
+.pr-lp .promesa b{color:var(--naranja)}
+.pr-lp .hero-img{border-radius:14px;overflow:hidden;margin:18px 0}
+.pr-lp .datos{display:flex;flex-wrap:wrap;justify-content:center;gap:10px 18px;font-size:14px;color:#d8ddd9;margin-top:6px}
+.pr-lp .datos b{color:#fff}
+.pr-lp .estrellas{color:#ffb400;letter-spacing:2px}
+.pr-lp .chip{display:inline-flex;align-items:center;gap:6px;background:var(--verde2);border:1px solid #3a463f;border-radius:999px;padding:6px 12px;font-size:13px;white-space:nowrap}
+/* testimonios */
+.pr-lp .testis-sec{padding:36px 0}
+.pr-lp .testis-sec h2{font-size:22px}
+.pr-lp .testis{display:flex;gap:12px;overflow-x:auto;scroll-snap-type:x mandatory;-webkit-overflow-scrolling:touch;padding:4px 2px 12px;scrollbar-width:none}
+.pr-lp .testis::-webkit-scrollbar{display:none}
+.pr-lp .testis .testi{flex:0 0 78%;max-width:290px;scroll-snap-align:start;padding:14px;box-shadow:0 4px 14px rgba(0,0,0,.06)}
+.pr-lp .testis .testi p{font-size:14px;line-height:1.45}
+.pr-lp .testis .testi-top img{width:40px;height:40px}
+.pr-lp .desliza{text-align:center;font-size:12.5px;color:var(--gris);margin-top:4px}
+.pr-lp .testi{background:#fff;border:1px solid var(--linea);border-radius:14px;padding:16px}
+.pr-lp .testi-top{display:flex;align-items:center;gap:12px;margin-bottom:8px}
+.pr-lp .testi-top img{width:46px;height:46px;border-radius:50%;object-fit:cover}
+.pr-lp .testi-top b{display:block;font-size:15px}
+.pr-lp .testi p{font-size:15.5px;margin:0}
+/* listas */
+.pr-lp .lista{list-style:none;padding:0;margin:0 0 10px}
+.pr-lp .lista li{position:relative;padding:10px 0 10px 34px;border-bottom:1px solid var(--linea)}
+.pr-lp .lista li:before{content:"";position:absolute;left:0;top:12px;width:22px;height:22px;border-radius:50%;background:var(--naranja) url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24'%3E%3Cpath fill='none' stroke='white' stroke-width='3' d='M5 12l5 5 9-10'/%3E%3C/svg%3E") center/14px no-repeat}
+.pr-lp .lista.x li:before{background:#c94a3a url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24'%3E%3Cpath stroke='white' stroke-width='3' d='M6 6l12 12M18 6L6 18'/%3E%3C/svg%3E") center/12px no-repeat}
+.pr-lp .oscuro .lista li{border-color:#3a463f}
+.pr-lp .caja{background:#fff;border:1px solid var(--linea);border-radius:14px;padding:18px;margin-bottom:12px}
+.pr-lp .num{display:inline-flex;align-items:center;justify-content:center;width:34px;height:34px;border-radius:50%;background:var(--naranja);color:#fff;font:800 16px Montserrat,sans-serif;margin-bottom:8px}
+.pr-lp .leccion{display:flex;gap:12px;padding:12px 0;border-bottom:1px solid var(--linea)}
+.pr-lp .leccion span{flex:0 0 auto;font:800 13px Montserrat,sans-serif;color:var(--naranja);min-width:62px}
+.pr-lp .leccion p{margin:0;font-size:15.5px}
+/* bonos */
+.pr-lp .bonos{display:grid;gap:16px}
+.pr-lp .bono{display:flex;gap:14px;background:#fff;border:1px solid var(--linea);border-radius:14px;padding:14px;align-items:center}
+.pr-lp .tapa{flex:0 0 96px;height:128px;border-radius:6px;background:linear-gradient(160deg,var(--verde) 0%,#34433b 100%);color:#fff;padding:10px 8px;display:flex;flex-direction:column;justify-content:space-between;box-shadow:3px 4px 10px rgba(0,0,0,.25)}
+.pr-lp .tapa small{font:800 8px Montserrat,sans-serif;letter-spacing:.1em;color:var(--naranja)}
+.pr-lp .tapa strong{font:800 12px/1.15 Montserrat,sans-serif}
+.pr-lp .tapa em{font-style:normal;font-size:8px;color:#c9d0cb}
+.pr-lp img.tapa-img{flex:0 0 104px;width:104px;height:130px;object-fit:cover;border-radius:8px;box-shadow:3px 4px 10px rgba(0,0,0,.18)}
+.pr-lp .mock.mock-tapa{max-width:420px;box-shadow:none;border-radius:0}
+.pr-lp .bono-txt b{display:block;font:700 16px Montserrat,sans-serif;margin:4px 0}
+.pr-lp .gratis{display:inline-block;background:var(--ok);color:#fff;font:800 11px Montserrat,sans-serif;padding:3px 8px;border-radius:4px;white-space:nowrap}
+.pr-lp .bono-txt span.n{font:700 12px Montserrat,sans-serif;color:var(--gris);margin-right:6px}
+.pr-lp .bono-txt p{margin:0;font-size:14.5px;color:var(--gris)}
+/* oferta */
+.pr-lp .mock{border-radius:14px;overflow:hidden;margin:0 auto 18px;box-shadow:0 12px 30px rgba(0,0,0,.25)}
+.pr-lp .tarjeta{background:#fff;border:3px solid var(--naranja);border-radius:18px;padding:22px 18px;text-align:center;color:#1d1d1d}
+.pr-lp .tarjeta .lanz{font:800 14px Montserrat,sans-serif;text-transform:uppercase;letter-spacing:.06em;color:var(--naranja)}
+.pr-lp .tarjeta .unico{font-size:13.5px;color:var(--gris);margin:4px 0 14px}
+.pr-lp .antes{font-size:18px;color:#8a8f8b;text-decoration:line-through}
+.pr-lp .off{display:inline-block;background:#c94a3a;color:#fff;font:800 13px Montserrat,sans-serif;padding:3px 9px;border-radius:6px;margin-left:8px;white-space:nowrap;text-decoration:none}
+.pr-lp .precio{font:900 48px Montserrat,sans-serif;color:var(--verde);margin:6px 0 2px}
+.pr-lp .tiempo{font-size:13.5px;color:#c94a3a;font-weight:600}
+.pr-lp .ahorro{font-size:15px;font-weight:600;color:var(--ok);margin:4px 0 14px}
+.pr-lp .tarjeta .lista{text-align:left;margin:0 0 18px}
+.pr-lp .tarjeta .lista li{padding:8px 0 8px 32px;font-weight:700;font-size:15.5px}
+.pr-lp .btn{display:block;width:100%;background:var(--naranja);color:#fff;text-decoration:none;font:800 18px Montserrat,sans-serif;padding:18px 12px;border-radius:12px;text-align:center;white-space:nowrap;box-shadow:0 6px 0 var(--naranja2);text-transform:uppercase}
+.pr-lp .btn:active{transform:translateY(3px);box-shadow:0 3px 0 var(--naranja2)}
+.pr-lp .sellos{display:flex;justify-content:center;flex-wrap:wrap;gap:8px 14px;font-size:12.5px;color:var(--gris);margin-top:14px}
+.pr-lp .garantia{display:flex;gap:16px;align-items:center}
+.pr-lp .escudo{flex:0 0 86px;height:86px;border-radius:50%;background:var(--verde);color:#fff;display:flex;flex-direction:column;align-items:center;justify-content:center;font:900 26px/1 Montserrat,sans-serif;border:4px solid var(--naranja)}
+.pr-lp .escudo small{font:700 10px Montserrat,sans-serif;letter-spacing:.06em}
+.pr-lp details{background:#fff;border:1px solid var(--linea);border-radius:12px;margin-bottom:10px;padding:14px 16px}
+.pr-lp summary{font:700 16px Montserrat,sans-serif;cursor:pointer}
+.pr-lp details p{margin:10px 0 0;font-size:15.5px}
+.pr-lp .pie{font-size:12.5px;color:#9aa39d;text-align:center;padding:26px 18px;background:var(--verde)}
+@media(min-width:720px){.pr-lp .promesa{font-size:34px}.pr-lp h2{font-size:34px}.pr-lp .testis{grid-template-columns:1fr 1fr}}
+</style>
+</head>
+<body style="margin:0">
+<div class="pr-lp">
+
+<!-- 1. PROMESA (sin botón de compra) -->
+<section class="hero">
+ <div class="wrap">
+  <div class="marca">PSOAS <span>RELEASE</span></div>
+  <h1 class="promesa">Probaste el kinesiólogo. Estiraste durante años. Y la molestia vuelve. No es tu culpa: <b>en solo 15 minutos por día</b>, desde el piso de tu casa, vas a aflojar la tensión de la cadera, soltar la pelvis y volver a moverte con libertad.</h1>
+  <div class="hero-img"><img src="https://cdn.impultienda.ar/store-resources/5abb725d-0753-4ec1-931b-75cf75212766/1796308200414_1794708373084-es-curso-original-46420752-opt-8f052648.webp" fetchpriority="high" decoding="async" width="780" height="438" alt="Mujer sentada en postura de mariposa con el músculo psoas marcado"></div>
+  <p>Psoas Release es un método paso a paso de liberación miofascial para soltar el psoas justo donde se traba: lumbar, caderas, glúteos y muslos.</p>
+ </div>
+</section>
+
+<!-- 2. TESTIMONIOS (carrusel; se mueve debajo de la garantía por script) -->
+<section id="testimonios" class="testis-sec">
+ <div class="wrap">
+  <div class="centro"><span class="etq">Lo que cuentan las alumnas</span></div>
+  <h2>"Me paré de la silla y la molestia ya no estaba"</h2>
+  <div class="testis">
+   <div class="testi"><div class="testi-top"><img src="@@IN1@@" width="46" height="46" alt="Sara"><div><b>Sara M.</b><span class="estrellas">★★★★★</span></div></div><p>Tuve esa molestia profunda arriba de la zona lumbar durante 7 años. ¡TRES kinesiólogos! Pensé que estar sentada en el escritorio iba a doler para siempre 😩 A las dos semanas me paré de la silla y la molestia… no estaba. Me quedé esperándola. No vino. Me puse a llorar en la cocina 😭</p></div>
+   <div class="testi"><div class="testi-top"><img src="@@IN2@@" width="46" height="46" alt="Diana"><div><b>Diana F.</b><span class="estrellas">★★★★★</span></div></div><p>Sentía las caderas trabadas todas las mañanas. Literalmente rengueaba hasta el baño los primeros 10 minutos del día 😣 Me decía que era la edad… ¡tengo 38! No era la edad. Era UN músculo que nadie había tocado nunca. Siento que recuperé mi cuerpo y se lo quiero contar a todas mis amigas 🙏</p></div>
+   <div class="testi"><div class="testi-top"><img src="@@IN3@@" width="46" height="46" alt="Sofía"><div><b>Sofía R.</b><span class="estrellas">★★★★★</span></div></div><p>Hacía 3 años que estiraba la zona lumbar y se volvía a tensar enseguida, y no entendía por qué 😤 Hasta esta guía. En la primera sesión de liberación se movió algo que ninguna estocada, ningún kinesiólogo y ningún rodillo habían tocado. ¡No podía creer que fuera tan simple!</p></div>
+   <div class="testi"><div class="testi-top"><img src="@@IN4@@" width="46" height="46" alt="Alina"><div><b>Alina V.</b><span class="estrellas">★★★★★</span></div></div><p>Después de mi segundo embarazo sentía que el glúteo izquierdo no funcionaba y lo acepté 😔 Todo el lado izquierdo lo sentía pesado. En la lección 1 explican exactamente por qué pasa y casi me caigo de la silla. Tres semanas después vuelvo a sentir los dos lados del cuerpo 😭🙏</p></div>
+   <div class="testi"><div class="testi-top"><img src="https://cdn.impultienda.ar/store-resources/5abb725d-0753-4ec1-931b-75cf75212766/inline/be5dc17a86c70e3fefe8dd4ef8dbe5c88ef73125f116397b4a6970daf2b865d6.webp" width="46" height="46" alt="Raquel"><div><b>Raquel T.</b><span class="estrellas">★★★★★</span></div></div><p>Lo hago en el almuerzo, en el piso de la oficina, y mis compañeros piensan que estoy loca 😂 ¡No me importa! La molestia en la espalda pasó de despertarme a la noche a casi NADA en 3 semanas. Solo el trabajo de los puntos de liberación ya vale 10 veces el precio 🔥</p></div>
+   <div class="testi"><div class="testi-top"><img src="@@IN5@@" width="46" height="46" alt="Juana"><div><b>Juana M.</b><span class="estrellas">★★★★★</span></div></div><p>Estaba tan desconectada de la parte de abajo de mi cuerpo que no confiaba en que me sostuviera un día normal 😞 No podía caminar mucho, ni entrenar, ni aguantar una cena sentada sin acomodarme. Esto no solo me soltó la cadera: me recordó lo que es vivir en un cuerpo que no está peleando todo el tiempo 💛</p></div>
+  </div>
+ </div>
+</section>
+<!-- FIN TESTIMONIOS -->
+
+<!-- 4. DOLORES -->
+<section>
+ <div class="wrap">
+  <div class="centro"><span class="etq">Tu molestia no es "normal"</span></div>
+  <h2>No es crónica. Es que nadie fue al lugar correcto.</h2>
+  <p class="centro"><b>¿Te suena alguna de estas?</b></p>
+  <ul class="lista x">
+   <li>Molestia profunda en la zona lumbar que nunca se va del todo</li>
+   <li>Caderas trabadas y pesadas todas las mañanas</li>
+   <li>Pararte después de estar sentada te tira en la espalda</li>
+   <li>Glúteos "dormidos", por más que entrenes</li>
+   <li>Muslos y pelvis que siguen tensos por más que estires</li>
+   <li>Un tirón profundo en la cadera que no sabés ubicar</li>
+   <li>Una molestia que baja por la pierna cuando estuviste mucho sentada</li>
+   <li>Un dolor sordo en la cadera y el glúteo que hace insoportable estar sentada</li>
+   <li>Una postura que se te cae por más que te acomodes</li>
+   <li>Te despertás rígida, como si el cuerpo hubiera envejecido de golpe</li>
+  </ul>
+  <p>Tu cuerpo no está roto: tu psoas está tenso y acortado, traba la cadera y la pelvis, y el estiramiento común nunca lo resuelve. Psoas Release, creado por una especialista, va justo ahí.</p>
+ </div>
+</section>
+
+<!-- 3. QUÉ INCLUYE (después de dolores; con video de la app) -->
+<section class="blanco">
+ <div class="wrap">
+  <div class="centro"><span class="etq">La guía incluye</span></div>
+  <h2>13 lecciones paso a paso, para siempre</h2>
+  <ul class="lista">
+   <li><b>App con videos guiados</b> de cada ejercicio, para seguir el paso a paso desde el celu</li>
+   <li><b>13 lecciones</b> con cada ejercicio explicado paso a paso, repeticiones, errores comunes y qué tenés que sentir</li>
+   <li><b>Acceso para siempre</b>: en el celu, en la compu o impresa</li>
+   <li><b>5 bonos</b> de regalo con el plan de 21 días, el mapa de puntos, rutinas express y la guía completa en PDF</li>
+  </ul>
+ </div>
+</section>
+
+<!-- 5. BENEFICIOS -->
+<section class="oscuro">
+ <div class="wrap">
+  <h2>Por fin vas a sentir lo que es moverte <span class="acento">sin que la molestia maneje tu vida</span></h2>
+  <p class="centro">En solo 15 minutos por día con Psoas Release vas a:</p>
+  <ul class="lista">
+   <li>Aflojar la tensión que tira hacia la pierna, desde donde empieza</li>
+   <li>Soltar la pelvis y recuperar el movimiento completo</li>
+   <li>Despertar los glúteos y sentir que vuelven a trabajar</li>
+   <li>Descomprimir la zona lumbar con liberación miofascial dirigida</li>
+   <li>Soltar el piriforme, el músculo del glúteo que tironea la pierna</li>
+   <li>Rehidratar la fascia y ganar la movilidad que el estiramiento nunca alcanzó</li>
+   <li>Acomodar la postura desde adentro: columna, pelvis y cadera alineadas</li>
+   <li>Cortar el círculo de tensión en el que quedó atrapado tu cuerpo</li>
+   <li>Hacer tu día sin estar esperando la próxima puntada</li>
+   <li>Volver a caminar, sentarte y entrenar sin miedo</li>
+  </ul>
+  <p class="centro">Tu cuerpo no es el enemigo. Un psoas trabado, sí. Y ahora tenés un método para trabajarlo entero.</p>
+ </div>
+</section>
+
+<!-- 6. CÓMO FUNCIONA -->
+<section>
+ <div class="wrap">
+  <div class="centro"><span class="etq">El método</span></div>
+  <h2>¿Cómo va a funcionar Psoas Release en vos?</h2>
+  <div class="caja"><div class="num">1</div><h3>Primero, mapeás tu tensión</h3><p>Arrancás con autochequeos simples para saber exactamente dónde está trabado tu psoas y cómo tira de la cadera, la pelvis y la zona lumbar. Sin adivinar: claridad sobre lo que tu cuerpo necesita.</p></div>
+  <div class="caja"><div class="num">2</div><h3>Liberás y descomprimís</h3><p>Aprendés a soltar la tensión profunda de los flexores de la cadera. Puntos de presión miofascial y movimientos suaves que cortan el círculo de tensión.</p></div>
+  <div class="caja"><div class="num">3</div><h3>Rehidratás la fascia</h3><p>Recuperás la movilidad que el estiramiento nunca alcanzó. Técnicas de liberación fascial que le devuelven elasticidad al tejido que mantiene trabado al psoas, sin dolor y sin forzar.</p></div>
+  <div class="caja"><div class="num">4</div><h3>Destrabás la pelvis y los glúteos</h3><p>Reentrenás la pelvis y los glúteos con activaciones específicas. Le sacás compresión, recuperás la alineación y sentís la cadera libre otra vez.</p></div>
+  <div class="caja"><div class="num">5</div><h3>Descomprimís la zona lumbar y el piriforme</h3><p>Soltás los músculos que tironean la espalda baja y la pierna. Trabajás piriforme, ilíaco y psoas juntos: la cadena completa que nadie había tratado a la vez.</p></div>
+  <div class="caja"><div class="num">6</div><h3>Lo integrás a tu vida</h3><p>Caminás, te sentás, trabajás y entrenás sin ponerte en guardia. Llevás la movilidad nueva a todo tu día, y la mantenés.</p></div>
+ </div>
+</section>
+
+<!-- 7. POR QUÉ ESTE MÉTODO -->
+<section class="blanco">
+ <div class="wrap">
+  <h2>Otros programas estiran el músculo. <span class="acento">Este lo libera.</span></h2>
+  <ul class="lista">
+   <li><b>Armado desde la práctica</b>, no con teoría. Cada técnica está porque funciona cuando el estiramiento, el kinesiólogo y el rodillo no alcanzaron.</li>
+   <li><b>Trabaja todo, no solo la espalda</b>: flexores de cadera, fascia, pelvis, glúteos y piriforme. Un método completo para toda la cadena.</li>
+   <li><b>Puntos de liberación miofascial</b>: una herramienta de automasaje precisa que a la mayoría nunca le enseñaron.</li>
+   <li><b>Solo 15 minutos por día</b>: realista, suave y pensado para mujeres que ya están cansadas de convivir con la molestia.</li>
+   <li><b>Sin consultorio, sin turnos y sin pagar por hora</b>: vos, tu piso y 15 minutos.</li>
+   <li><b>Tu cuerpo no está roto</b>: esta guía no te enseña a convivir con la molestia, te enseña a soltar el músculo que la viene causando.</li>
+  </ul>
+ </div>
+</section>
+
+<!-- 8. PLAN DE ESTUDIO -->
+<section>
+ <div class="wrap">
+  <div class="centro"><span class="etq">Plan de estudio</span></div>
+  <h2>Las 13 lecciones</h2>
+  <div class="leccion"><span>INTRO</span><p><b>El músculo que nadie te nombró.</b> Qué es el psoas, por qué estirar no alcanza y los 3 tests de partida.</p></div>
+  <div class="leccion"><span>LECCIÓN 1</span><p><b>Diafragma y psoas.</b> Cómo una respiración corta y un diafragma tenso mantienen trabado al psoas.</p></div>
+  <div class="leccion"><span>LECCIÓN 2</span><p><b>Movilidad del sacro.</b> El hueso que, si queda quieto, hace trabajar de más al psoas.</p></div>
+  <div class="leccion"><span>LECCIÓN 3</span><p><b>Soltar los extensores de cadera.</b> Puente de glúteo para sacarle carga al psoas.</p></div>
+  <div class="leccion"><span>LECCIÓN 4</span><p><b>La cadera como base.</b> El ejercicio de la Sirena para recuperar la rotación.</p></div>
+  <div class="leccion"><span>LECCIÓN 5</span><p><b>Pelvis y cadera en movimiento completo.</b> Fuerza, flexibilidad y movilidad en equilibrio.</p></div>
+  <div class="leccion"><span>LECCIÓN 6</span><p><b>Relajar y activar el suelo pélvico.</b> Primero soltar, después activar.</p></div>
+  <div class="leccion"><span>LECCIÓN 7</span><p><b>Liberar el piriforme.</b> El músculo del glúteo que tironea la pierna.</p></div>
+  <div class="leccion"><span>LECCIÓN 8</span><p><b>Alivio de la zona lumbar.</b> Darle espacio a la espalda baja.</p></div>
+  <div class="leccion"><span>LECCIÓN 9</span><p><b>Cadera nivel avanzado I.</b> La sentadilla terapéutica.</p></div>
+  <div class="leccion"><span>LECCIÓN 10</span><p><b>Cadera nivel avanzado II.</b> Estocada con rotación y paloma con apoyo.</p></div>
+  <div class="leccion"><span>LECCIÓN 11</span><p><b>Estirar y abrir la cadera.</b> La secuencia de 12 minutos para sostener lo que ganaste.</p></div>
+  <div class="leccion"><span>CIERRE</span><p><b>Integrarlo a tu vida.</b> Cómo sentarte, caminar, dormir y mantener los resultados.</p></div>
+ </div>
+</section>
+
+<!-- 9. BONOS (antes de la oferta) -->
+<section class="blanco">
+ <div class="wrap">
+  <div class="centro"><span class="etq">Incluido en tu compra de hoy</span></div>
+  <h2>Llevate 5 bonos de regalo</h2>
+  <div class="bonos">
+   <div class="bono"><img class="tapa-img" src="https://cdn.impultienda.ar/store-resources/5abb725d-0753-4ec1-931b-75cf75212766/1796308206216_1794718945871-01-bono1-4x5-web-57e22f17-opt-2d757749.webp" loading="lazy" decoding="async" width="104" height="130" alt="Bono 1: Plan Psoas Release 21 Días"><div class="bono-txt"><span class="n">BONO 1</span><span class="gratis">GRATIS</span><b>Plan Psoas Release 21 Días</b><p>Qué hacer cada día: semana 1 abrís caderas, semana 2 descomprimís la espalda, semana 3 te movés como vos.</p></div></div>
+   <div class="bono"><img class="tapa-img" src="https://cdn.impultienda.ar/store-resources/5abb725d-0753-4ec1-931b-75cf75212766/1796308211465_1794718950576-02-bono2-4x5-web-6f814787-opt-fe15e5b5.webp" loading="lazy" decoding="async" width="104" height="130" alt="Bono 2: Mapa de Puntos de Liberación"><div class="bono-txt"><span class="n">BONO 2</span><span class="gratis">GRATIS</span><b>Mapa de Puntos de Liberación</b><p>Los 8 puntos de automasaje con pelota y rodillo, zona por zona, y 4 circuitos listos.</p></div></div>
+   <div class="bono"><img class="tapa-img" src="https://cdn.impultienda.ar/store-resources/5abb725d-0753-4ec1-931b-75cf75212766/1796308216347_1794718955943-03-bono3-4x5-web-0d2393ed-opt-6691090c.webp" loading="lazy" decoding="async" width="104" height="130" alt="Bono 3: Rutinas Express para la Oficina y el Auto"><div class="bono-txt"><span class="n">BONO 3</span><span class="gratis">GRATIS</span><b>Rutinas Express para la Oficina y el Auto</b><p>5 rutinas de 3 a 5 minutos, sentada o de pie, para cortar la tensión de estar muchas horas sentada.</p></div></div>
+   <div class="bono"><img class="tapa-img" src="https://cdn.impultienda.ar/store-resources/5abb725d-0753-4ec1-931b-75cf75212766/1796308221988_1794718961273-04-bono4-4x5-web-30c2a62c-opt-fb494720.webp" loading="lazy" decoding="async" width="104" height="130" alt="Bono 4: Rutina de Mañana y Noche"><div class="bono-txt"><span class="n">BONO 4</span><span class="gratis">GRATIS</span><b>Rutina de Mañana y Noche</b><p>7 minutos en la cama para despertarte sin rigidez y 8 para dormir con la cadera suelta.</p></div></div>
+   <div class="bono"><img class="tapa-img" src="https://cdn.impultienda.ar/store-resources/5abb725d-0753-4ec1-931b-75cf75212766/1796308226804_1795964949037-bono5-guia-completa-ar-f1510bf0-opt-fb21219d.webp" loading="lazy" decoding="async" width="104" height="130" alt="Bono 5: Guía completa en PDF (13 lecciones)"><div class="bono-txt"><span class="n">BONO 5</span><span class="gratis">GRATIS</span><b>Guía completa en PDF (13 lecciones)</b><p>La guía completa de las 13 lecciones en PDF, para tenerla siempre a mano, imprimirla o leerla sin conexión.</p></div></div>
+  </div>
+  <p class="centro" style="margin-top:16px"><b>Los 5 van incluidos. No se venden por separado.</b></p>
+ </div>
+</section>
+
+<!-- 10. OFERTA (única) -->
+<section class="oscuro" id="oferta">
+ <div class="wrap">
+  <h2>Empezá hoy a soltar tu psoas</h2>
+  <div class="mock"><img src="https://cdn.impultienda.ar/store-resources/5abb725d-0753-4ec1-931b-75cf75212766/1796308232252_1795965541332-bundle-app-guia-5-bonos-ar-717d7a2c-opt-06d7cbc5.webp" loading="lazy" decoding="async" width="1600" height="900" alt="Psoas Release: la app con videos, la guía de 13 lecciones y 5 bonos"></div>
+  <div class="tarjeta">
+   <div class="lanz">Oferta especial de lanzamiento</div>
+   <div class="unico">Pago único · Sin cuotas mensuales · Tuyo para siempre</div>
+   <div><span class="antes">AR$ 199.900</span><span class="off">-90%</span></div>
+   <div class="precio">AR$ 19.990</div>
+   <div class="tiempo">⏳ Por tiempo limitado</div>
+   <div class="ahorro">Ahorrás AR$ 179.910</div>
+   <ul class="lista">
+    <li>Psoas Release: la guía de 13 lecciones</li>
+    <li>Plan Psoas Release 21 Días</li>
+    <li>Mapa de Puntos de Liberación</li>
+    <li>Rutinas Express para la Oficina y el Auto</li>
+    <li>Rutina de Mañana y Noche</li>
+    <li>Guía completa en PDF (13 lecciones)</li>
+    <li>Acceso para siempre</li>
+    <li>Garantía de 30 días</li>
+   </ul>
+   <a class="btn" href="/checkout">Quiero mi acceso</a>
+   <div class="sellos"><span>🔒 Pago seguro</span><span>📩 Acceso inmediato por mail</span><span>🛡️ Garantía 30 días</span></div>
+  </div>
+ </div>
+</section>
+
+<!-- 11. GARANTÍA -->
+<section class="blanco">
+ <div class="wrap">
+  <div class="garantia"><div class="escudo">30<small>DÍAS</small></div><div><h3>Te devolvemos tu plata</h3><p>Si la guía no cumple lo que esperabas, escribinos dentro de los 30 días de la compra y te devolvemos el 100%, sin preguntas. No corrés ningún riesgo.</p></div></div>
+ </div>
+</section>
+
+<!-- 12. CÓMO ACCEDÉS -->
+<section>
+ <div class="wrap">
+  <h2>Después del pago, arrancás en el momento</h2>
+  <div class="caja"><div class="num">1</div><p>Tocá el botón "Quiero mi acceso", poné tu mail y vas a una página de pago segura.</p></div>
+  <div class="caja"><div class="num">2</div><p>Completá el pago y te llega al instante un mail con el acceso a la guía y a los 5 bonos.</p></div>
+  <div class="caja"><div class="num">3</div><p>Abrila en el celu, en la compu o imprimila, y empezá con la lección 0 hoy mismo.</p></div>
+ </div>
+</section>
+
+<!-- 13. PREGUNTAS -->
+<section class="blanco">
+ <div class="wrap">
+  <h2>Preguntas frecuentes</h2>
+  <details><summary>¿Quién puede hacerlo?</summary><p>Cualquier mujer adulta que quiera trabajar la movilidad de la cadera y la zona lumbar desde su casa. Si tenés una lesión, una operación reciente, estás embarazada o tenés dolor fuerte, consultá antes con tu médico o kinesiólogo.</p></details>
+  <details><summary>¿Por cuánto tiempo tengo acceso?</summary><p>Para siempre. Lo hacés cuando quieras y a tu ritmo.</p></details>
+  <details><summary>¿Cuándo empiezo?</summary><p>Apenas pagás te llega un mail con el acceso a la guía y a los bonos. Podés empezar en el momento.</p></details>
+  <details><summary>¿Cómo recibo la guía?</summary><p>Por mail: te llega el acceso a la app con videos guiados y la guía en PDF. Los abrís en el celu o la compu, o imprimís la guía.</p></details>
+  <details><summary>¿Cómo pago?</summary><p>Con tarjeta de crédito o débito, o con los medios de pago que aparecen en el checkout. Es un pago único, sin cuotas mensuales.</p></details>
+  <details><summary>¿Lo puedo regalar?</summary><p>Sí. En la compra poné el mail de la persona que lo va a recibir y le llega el acceso a ella.</p></details>
+  <details><summary>¿Y si no me gusta?</summary><p>Tenés 30 días de garantía. Si no cumple lo que esperabas, escribinos a <a href="/cdn-cgi/l/email-protection" class="__cf_email__" data-cfemail="4e2b2c2121253d2f3c292b203a27202f7c760e29232f2722602d2123">[email&#160;protected]</a> y te devolvemos todo, sin preguntas.</p></details>
+  <details><summary>¿Necesito elementos?</summary><p>Una colchoneta o una manta, un almohadón firme y una pelota de tenis. Si tenés una banda elástica o una pelota de pilates, mejor, pero no hace falta.</p></details>
+ </div>
+</section>
+
+<!-- 14. CIERRE -->
+<section class="oscuro">
+ <div class="wrap centro">
+  <h2>Tu cuerpo no es el enemigo. <span class="acento">Un psoas trabado, sí.</span></h2>
+  <p>15 minutos por día, en tu casa, con un método paso a paso. Empezá hoy.</p>
+  <a class="btn" href="#oferta">Quiero empezar hoy</a>
+  <p style="margin-top:18px;font-size:14px;color:#c9d0cb">¿Dudas? Escribinos a <a href="/cdn-cgi/l/email-protection" class="__cf_email__" data-cfemail="1a7f78757571697b687d7f746e73747b28225a7d777b737634797577">[email&#160;protected]</a></p>
+ </div>
+</section>
+
+<div class="pie">Psoas Release · Este contenido es educativo y de bienestar. No reemplaza la consulta con un profesional de la salud. Los resultados varían según cada persona.</div>
+</div>
+<script data-cfasync="false" src="/cdn-cgi/scripts/5c5dd728/cloudflare-static/email-decode.min.js"></script><script>(function(){var t=document.getElementById('testimonios');var g=document.querySelector('.pr-lp .garantia');if(!t)return;var s=g&&g.closest('section');if(s&&s.parentNode){s.parentNode.insertBefore(t,s.nextSibling);}var w=t.querySelector('.testis');if(w){var d=document.createElement('div');d.className='desliza';d.textContent='← Deslizá para ver más →';w.parentNode.insertBefore(d,w.nextSibling);}})();</script>
+</body>
+</html>

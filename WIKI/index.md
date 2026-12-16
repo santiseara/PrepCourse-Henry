@@ -129,6 +129,7 @@
 - ✅ [[organizacion-y-registro]] — Registro diario por oferta (en OUTPUTS/), tres cuentas con tres trabajos, recorrido de herramientas.
 
 ## Oferta y producto
+- [[psoas-release]] — landing en inglés a US$ 17,90 (dic-2026); faltan producto y tienda
 - 🆕 [[volley-ready]] — Oferta en inglés de 465 ejercicios de vóley en video (US$19,90), clon de Base Volley. Tanda 1 de 10 videos el 10/12, con el editor `vr_armar.py`.
 - [[pulpito-claro]] — Púlpito Claro (AR): clon de Biblioteca del Predicador (app IA para pastores, 915 ads / 62 creativos); fórmula del guion largo, su edición y nuestra tanda de 10 con Avatar IV
 - 🆕 [[jardin-sano]] — ⭐ **Oferta propia, con su primer anuncio hecho (2/12)**: la app de diagnóstico y curas caseras. Se llama **Jardín Sano** y ya está hecha, así que la duda de cómo se entrega quedó cerrada. El anuncio v1 «El regalo de mamá» está renderizado y verificado (50,9 s, US$ 5,03). ⚠️ **Falta el precio y si la primera tanda son 3 o 6 creativos.**
@@ -216,6 +217,7 @@
 - [[lunar-spell]] — ritual de amor del hilo rojo en inglés: análisis de 640 ads y 10 ads de testeo (LUNAR)
 
 ## Outputs
+- 2026-12-16 · [Landing Psoas Release EN](../OUTPUTS/2026-12-16-landing-psoas-release-en.html) · ver [[psoas-release]]
 - 2026-12-14 · [VSL Memoria Activa AR](../OUTPUTS/2026-12-14-vsl-memoria-activa-AR.md) · [plan de edición](../OUTPUTS/2026-12-14-vsl-memoria-activa-plan-edicion.md) · ver [[memoria-activa]]
 - 2026-12-14 · [Análisis ads Lunar Spell](../OUTPUTS/2026-12-14-analisis-ads-lunar-spell.md) · [10 ads EN](../OUTPUTS/2026-12-14-ads-lunar-spell-EN.md)
 - [Quiz CertiObra LATAM](../OUTPUTS/2026-12-14-quiz-certiobra-latam.html) — clon en español neutro, US$ 16,90 · ver [[certiobra]]

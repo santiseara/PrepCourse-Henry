@@ -42,16 +42,16 @@ bon=[("21-Day Psoas Release Plan","What to do each day: week 1 you open your hip
 ("Release Point Map","The 8 self-massage points with a ball and foam roller, area by area, plus 4 ready-made circuits."),
 ("Express Routines for Office &amp; Car","5 routines of 3 to 5 minutes, sitting or standing, to break up the tension of long hours in a chair."),
 ("Morning &amp; Night Routine","7 minutes in bed to wake up without stiffness, and 8 to fall asleep with looser hips."),
-("Complete PDF Guide (13 Lessons)","All 13 lessons in one PDF, so you can keep it handy, print it or read it offline.")]
+("Quick Exercise Cards","Every move on a printable card, so you can practice without flipping through the guide.")]
 inc=["Psoas Release: the 13-lesson guide"]+[b[0] for b in bon]+["Lifetime access","30-day guarantee"]
 faq=[("Who is it for?","Any adult woman who wants to work on her hip and lower back mobility at home. If you have an injury, recent surgery or severe pain, or if you're pregnant, check with your doctor or physical therapist first."),
 ("How long do I have access?","For life. Do it whenever you want, at your own pace."),
 ("When can I start?","Right away. As soon as you pay, you get an email with access to the guide and the bonuses."),
-("How do I get the guide?","By email: you receive access to the app with guided videos and the PDF guide. Open them on your phone or computer, or print the guide."),
+("How do I get the guide?","By email: you receive access to the illustrated PDF guide and your 5 bonuses. Open them on your phone or computer, or print them."),
 ("How do I pay?","By credit or debit card, or any of the payment methods shown at checkout. It's a one-time payment of US$17.90, with no monthly fees."),
 ("Can I give it as a gift?","Yes. At checkout, enter the email address of the person who will receive it, and the access goes straight to them."),
 ("What if I don't like it?","You have a 30-day guarantee. If it isn't what you expected, reply to your access email and we'll refund you in full, no questions asked."),
-("Do I need any equipment?","A mat or blanket, a firm cushion and a tennis ball. A resistance band or a Pilates ball is nice to have, but not necessary.")]
+("Do I need any equipment?","A mat or blanket, a firm cushion and a tennis ball. A foam roller is nice to have for some of the release points, but not necessary.")]
 html=f'''<!doctype html>
 <html lang="en">
 <head>
@@ -93,10 +93,10 @@ html=f'''<!doctype html>
   <div class="centro"><span class="etq">What's inside</span></div>
   <h2>13 step-by-step lessons, yours for life</h2>
   <ul class="lista">
-   <li><b>App with guided videos</b> for every exercise, so you can follow along on your phone</li>
+   <li><b>24 illustrated exercises</b>, so you can see every position and follow along on your phone</li>
    <li><b>13 lessons</b> with every exercise explained step by step: reps, common mistakes and what you should feel</li>
    <li><b>Lifetime access</b>: on your phone, on your computer or printed</li>
-   <li><b>5 free bonuses</b> with the 21-day plan, the release point map, express routines and the complete PDF guide</li>
+   <li><b>5 free bonuses</b> with the 21-day plan, the release point map, express routines and printable exercise cards</li>
   </ul>
  </div>
 </section>
@@ -157,7 +157,7 @@ html=f'''<!doctype html>
 <section class="oscuro" id="oferta">
  <div class="wrap">
   <h2>Start releasing your psoas today</h2>
-  <div class="mock"><img src="{img('bundle')}" loading="lazy" decoding="async" width="1600" height="900" alt="Psoas Release: the app with videos, the 13-lesson guide and 5 bonuses"></div>
+  <div class="mock"><img src="{img('bundle')}" loading="lazy" decoding="async" width="1600" height="900" alt="Psoas Release: the 13-lesson guide and 5 bonuses"></div>
   <div class="tarjeta">
    <div class="lanz">Special launch offer</div>
    <div class="unico">One-time payment · No monthly fees · Yours for life</div>

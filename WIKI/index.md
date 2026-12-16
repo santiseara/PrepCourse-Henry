@@ -129,7 +129,7 @@
 - ✅ [[organizacion-y-registro]] — Registro diario por oferta (en OUTPUTS/), tres cuentas con tres trabajos, recorrido de herramientas.
 
 ## Oferta y producto
-- [[psoas-release]] — landing en inglés a US$ 17,90 (dic-2026); faltan producto y tienda
+- [[psoas-release]] — guía ilustrada en inglés a US$ 17,90; tienda `psoas-release-method.impultienda.ar` con 6 ebooks (16/12). Faltan cobro, pixel y anuncios
 - 🆕 [[volley-ready]] — Oferta en inglés de 465 ejercicios de vóley en video (US$19,90), clon de Base Volley. Tanda 1 de 10 videos el 10/12, con el editor `vr_armar.py`.
 - [[pulpito-claro]] — Púlpito Claro (AR): clon de Biblioteca del Predicador (app IA para pastores, 915 ads / 62 creativos); fórmula del guion largo, su edición y nuestra tanda de 10 con Avatar IV
 - 🆕 [[jardin-sano]] — ⭐ **Oferta propia, con su primer anuncio hecho (2/12)**: la app de diagnóstico y curas caseras. Se llama **Jardín Sano** y ya está hecha, así que la duda de cómo se entrega quedó cerrada. El anuncio v1 «El regalo de mamá» está renderizado y verificado (50,9 s, US$ 5,03). ⚠️ **Falta el precio y si la primera tanda son 3 o 6 creativos.**

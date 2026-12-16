@@ -1,5 +1,6 @@
 ## 2026-12-16 — Psoas Release EN: landing
 - Landing en inglés a US$ 17,90 con 7 imágenes nuevas. Sin los testimonios del original. WIKI: `psoas-release.md`, `index.md`.
+- Tienda `psoas-release-method.impultienda.ar` creada, con landing, guía de 13 lecciones y 5 bonos propios en PDF. Faltan cobro y pixel (Santiago).
 
 ## 2026-12-15 — Pospagos en polaco: Vidas Pasadas y Retrato del Amor
 - TSL activos y probados en demo: `poprzednie-wcielenie` (4 UP + 4 DS) y `portret-milosci` (3 UP + 3 DS). 7 PDFs nuevos en polaco; página de gracias traducida.

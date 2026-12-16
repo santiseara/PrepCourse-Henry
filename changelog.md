@@ -1,3 +1,7 @@
+## 2026-12-16 — Vidas Pasadas DE: embudo y 10 ads (FRUEHERE LEBEN)
+- Quiz, VSL de 14:55, 10 anuncios (Drive *ADS ALEMANIA*), 3 PDF + audio y 4 pospagos (páginas, libros y tapas). Faltan embed de Panda y tienda.
+- WIKI: `vidas-pasadas-de.md` nuevo, `index.md`.
+
 ## 2026-12-16 — Santa Biblia: 10 videos entregados
 - 10 anuncios en español neutro, en el Escritorio y en Drive (*Ebook Santa Biblia (ESPAÑOL NEUTRO)*).
 - Nuevo: `WIKI/santa-biblia.md`, `OUTPUTS/scripts-vsl/edit_biblia.py`, `planes_biblia.py`, `hoja_biblia.py`. Actualizado: `index.md` y el estado.

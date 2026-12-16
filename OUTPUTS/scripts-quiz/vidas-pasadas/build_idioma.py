@@ -1,11 +1,12 @@
 # Vidas Pasadas EN / HU / PL: traduce el quiz argentino SIN tocar diseño ni lógica (mismo método que fr/build_fr.py).
-# Uso: python3 build_idioma.py en|hu|pl [iframe.txt] [segundos_oferta]
+# Uso: python3 build_idioma.py en|hu|pl|de [iframe.txt] [segundos_oferta]
 import sys, os, re
 L = sys.argv[1]
 SRC = os.path.expanduser('~/Desktop/Vidas Pasadas/landing/quiz-vidas-pasadas.html')
 OUT = os.path.expanduser({'en': '~/Desktop/Vidas Pasadas/ingles/landing/quiz-past-life.html',
                           'hu': '~/Desktop/Vidas Pasadas/hungaro/landing/quiz-elozo-elet.html',
-                          'pl': '~/Desktop/Vidas Pasadas/polaco/landing/quiz-poprzednie-wcielenie.html'}[L])
+                          'pl': '~/Desktop/Vidas Pasadas/polaco/landing/quiz-poprzednie-wcielenie.html',
+                          'de': '~/Desktop/Vidas Pasadas/aleman/landing/quiz-fruehere-leben.html'}[L])
 s = open(SRC, encoding='utf-8').read()
 SEG = sys.argv[3] if len(sys.argv) > 3 else '0'
 K = [  # claves en castellano (orden fijo)
@@ -263,6 +264,70 @@ T['pl'] = [
  "av.innerHTML = '';",
  "'. Wszelkie prawa zastrzeżone.<br>'",
  "'Ten test ma charakter rozrywkowy i służy osobistej refleksji. Nie zastępuje porady lekarskiej, psychologicznej ani finansowej.'",
+ "E.nombre = E.nombre || 'Anna';",
+]
+T['de'] = [
+ '<html lang="de-DE">',
+ '<title>Test der früheren Leben — Kostenloser Test</title>',
+ '>Kontakt</a>', '>Datenschutz</a>', '>Nutzungsbedingungen</a>', '>ICH WILL MEINE LESUNG</a>',
+ '<template id="vsl-template"></template>',
+ "MARCA          : 'Frühere Leben'", "EMPRESA        : 'Frühere Leben'",
+ 'PRECIO         : 14.90,',
+ 'PRECIO_TACHADO : 338,           /* stack del VSL DE: 247 + 27 + 37 + 27 = 338 EUR = 96% (igual que FR) */',
+ 'SEGUNDOS_OFERTA: ' + SEG + ',           /* = el 7:30 del VSL argentino, misma frase («lass mich dir sagen, was darin stehen wird») en el VSL alemán */',
+ "function pesos(n){ return n.toLocaleString('de-DE', { minimumFractionDigits: (n % 1 ? 2 : 0), maximumFractionDigits: 2 }) + ' €'; }",
+ "var ahorro = Math.round((CONFIG.PRECIO_TACHADO - CONFIG.PRECIO) * 100) / 100;",
+ "var f  = String(E.dia).padStart(2,'0') + '.' + String(E.mes + 1).padStart(2,'0') + '.' + E.anio;",
+ "['Januar','Februar','März','April','Mai','Juni','Juli','August','September','Oktober','November','Dezember']",
+ 'data-back>← Zurück</button>', "'Schritt ' + paso + ' von ' + TOTAL_PREG",
+ '<span class="badge">KOSTENLOSER TEST</span>',
+ 'Finde heraus, <b>wer du warst</b> in einem <em>früheren Leben</em>',
+ 'Beantworte 7 kurze Fragen. Deine <strong>Zahlen</strong> zeigen, wer du warst — und warum das so viel von dem erklärt, was heute in deinem Leben passiert.',
+ '<p class="sosTxt">Du bist:</p>', '<div class="lb">EINE FRAU</div>', '<div class="lb">EIN MANN</div>',
+ '⏱ Dauert keine 2 Minuten · 🔒 100 % anonym',
+ "var est = { 0:'Winter', 3:'Frühling', 6:'Sommer', 9:'Herbst' };",
+ "var lbl = { 0:'Januar – März', 3:'April – Juni', 6:'Juli – September', 9:'Oktober – Dezember' };",
+ "titulo('In welchem <em>Monat</em> bist du geboren?')", "titulo('Und an welchem <em>Tag</em>?')",
+ "titulo('In welchem <em>Jahrzehnt</em> bist du geboren?')", "titulo('Und in welchem <em>Jahr</em>?')",
+ "g('Verheiratet oder in einer Beziehung','Verheiratet oder in einer Beziehung')", "g('Getrennt oder geschieden','Getrennt oder geschieden')", "g('Verwitwet','Verwitwet')", "g('Single','Single')",
+ "titulo('Deine <em>Situation</em> heute:')",
+ "[['💰','Geld'], ['❤️','Liebe'], ['🌿','Gesundheit'], ['🧘','Ruhe und Glück']]",
+ "titulo('Welcher Bereich deines Lebens scheint immer an derselben Stelle zu <em>stocken</em>?')",
+ "['🌀','Es zerschlägt sich im letzten Moment']", "['⚡','Etwas Unerwartetes kommt dazwischen']", "['🤝','Am Ende bekommt es jemand anderes']",
+ "g('Ich stehe mir selbst im Weg','Ich stehe mir selbst im Weg')",
+ "titulo('Wenn etwas Gutes kurz davor ist, zu <em>klappen</em>: Was passiert meistens?')",
+ "titulo('Wie ist dein <em>Name</em>?')",
+ 'Deine Lesung entsteht aus deinem Namen und deinem Geburtsdatum. Mehr nicht.',
+ 'placeholder="Gib deinen Namen ein"', '>TIPPEN, UM FORTZUFAHREN</button>',
+ "Deine Antworten werden ausgewertet, ",
+ 'Zahl aus deinem Geburtsdatum wird berechnet', 'Deine Zahl wird mit deinem Namen verbunden', 'Das Muster, das sich wiederholt, wird gesucht', 'Der Eintrag deines früheren Lebens wird geöffnet',
+ '<div class="resKick">Früheres Leben von</div>',
+ '<i>Dein Weg</i>', '<i>Dein Tag</i>', '<i>Deine karmische Zahl</i>',
+ 'Zwei deiner drei Zahlen sind schon sichtbar. Die dritte — die, die du von früher mit dir trägst — öffnet sich in der Lesung.',
+ 'Deine karmische Schuld ist schon sichtbar',
+ "'<h3 class=\"ofTit\"><em>Karmisches Ausgleichsritual</em> · ' + esc(E.nombre) + '</h3>'",
+ "<b>Karmisches Ausgleichsritual</b>: Schritt für Schritt suchst du mit Elias die Leben, die eine Schuld hinterlassen haben, und schließt jede davon, eine nach der anderen.' + val(247)",
+ "<b>Deine Karte der früheren Leben</b>: deine karmische Zahl, dein Name aus einem anderen Leben, warum die Schuld immer wiederkommt, wenn es um ' + esc(areaTxt()) + ' geht, und wie du sie schließt.'",
+ "<b>Geschenk 1 · Die Erleichterung der Ersten Nacht</b>: eine Aufnahme, die du noch heute vor dem Einschlafen hörst.' + val(27)",
+ "<b>Geschenk 2 · Die Karte der Karmischen Bindungen</b>: wer aus deiner Familie mit dir eine alte Schuld trägt.' + val(37)",
+ "<b>Geschenk 3 · Der Kalender deiner Stärksten Tage</b>: das ganze Jahr, berechnet aus deinem Datum.' + val(27)",
+ '<div class="kk">In deiner Karte</div>', '<h4>Dein Porträt aus einem früheren Leben</h4>',
+ 'Es zeigt sich zusammen mit deiner Karte und deinem Namen aus einem anderen Leben',
+ "'<div class=\"vtot\">Gesamtwert: <s>'",
+ "'<span class=\"ahorro\">Du sparst ' + pesos(ahorro) + ' · −' + off + ' %</span>'",
+ "'<div class=\"cuotas\"><b>Einmalige Zahlung</b> · weniger als ein Abendessen im Restaurant</div>'",
+ '>ICH WILL MEIN AUSGLEICHSRITUAL</a>',
+ '<span>⚡ Aufnahme sofort</span><span>🔒 Sichere Zahlung</span><span>↩️ 30 Tage Garantie</span>',
+ 'font-size="10.5" letter-spacing="1.2" fill="url(#sg)">TAGE</text>', 'fill="#A99CC4">GARANTIE</text>',
+ '<p><b>Eine Garantie wie ein Handschlag.</b> Wenn du innerhalb von <b>30 Tagen</b> spürst, dass es nichts für dich ist, schreib uns, und wir geben dir jeden Cent zurück. Ohne Fragen. Und die drei Geschenke behältst du trotzdem.</p>',
+ "'Einmalige Zahlung · Kein Abo · Die Aufnahme bekommst du sofort und deine Karte innerhalb von 24 Stunden per E-Mail</p>'",
+ "(n ? 'Wert: ' + pesos(n) : 'Inklusive')",
+ "['Geld','Liebe','Gesundheit','deine innere Ruhe']",
+ "'<div class=\"tag\">Deine Lesung als Video</div>'",
+ "'<p>Das Video erscheint gleich.</p>'",
+ "av.innerHTML = '';",
+ "'. Alle Rechte vorbehalten.<br>'",
+ "'Dieser Test dient der Unterhaltung und der persönlichen Reflexion. Er ersetzt keine ärztliche, psychologische oder finanzielle Beratung.'",
  "E.nombre = E.nombre || 'Anna';",
 ]
 assert len(K) == len(T[L]), (len(K), len(T[L]))

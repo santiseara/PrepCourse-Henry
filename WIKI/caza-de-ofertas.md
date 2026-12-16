@@ -958,3 +958,10 @@ Resultado: `OUTPUTS/2026-12-08-caza-argentina-diez-ofertas.md`.
 - **Huellas que rindieron:** `impultienda` (FR 390, HU 220), `e-mailben` (590), `azonnali hozzáférés` (310), `útmutató` (300), `fiches` (460). El resto se clavó en 30.
 - **Contar por página y por país** (`view_all_page_id` + `country=FR`): muestra cuánto corre de verdad en el país pedido; el total de la página engaña en ofertas multilenguaje.
 - **El raspador es compartido entre sesiones:** usar una copia con puerto y prefijo de perfil propios, y frenar sólo por PID, nunca con `pkill -f`.
+
+## 2026-12-16 · TSL EN/FR/HU + quiz AR/BR (parcial)
+- **Partir la búsqueda por fecha de inicio** (`&start_date[min]=…&start_date[max]=…`) sube de 30 a ~90-117 anuncios por frase. Script: `OUTPUTS/scripts-vsl/biblioteca_barrer_ventanas.py`.
+- **Huella para landings TSL:** `impultienda` + una palabra del idioma (`sell`, `body`, `vous`, `otthon`), sin frase exacta.
+- **`*.lovable.app` y `*.vercel.app` dan 0 al buscar el dominio:** contar por página.
+- **Freno de Facebook:** también alcanza al Chrome logueado, y una pausa de 55 minutos no alcanzó. Control: si una palabra común ("jewellery" en US) da 0, es el freno y no la oferta. Cortar y esperar horas.
+(fuente: `OUTPUTS/2026-12-16-caza-tsl-y-quiz-parcial.md`)

@@ -1,3 +1,6 @@
+## 2026-12-16 — Caza TSL y quiz (parcial)
+- 2 ofertas firmes y 6 por verificar; Facebook limitó las búsquedas. WIKI: `caza-de-ofertas.md`, `index.md`.
+
 ## 2026-12-16 — Psoas Release EN: landing
 - Landing en inglés a US$ 17,90 con 7 imágenes nuevas. Sin los testimonios del original. WIKI: `psoas-release.md`, `index.md`.
 - Tienda `psoas-release-method.impultienda.ar` creada, con landing, guía de 13 lecciones y 5 bonos propios en PDF. Faltan cobro y pixel (Santiago).

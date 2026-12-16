@@ -19,8 +19,9 @@ Palabra clave: **SANTA BIBLIA**
 - Reels orgánicos: entre 319 y 5.006 vistas, muy parejos (señal débil). Los más vistos son datos bíblicos curiosos: el centurión que admiró a Jesús (5.006), Dios vistió a Adán y Eva (3.341), el velo del Templo (3.187), María Magdalena (3.094), cómo se hizo diablo el diablo (2.842).
 
 ## Hecho
-- Landing leída, reels ordenados por vistas, descarga de clips de TikTok empezada.
+- Análisis de los 396 anuncios, 10 guiones, 10 voces y 10 videos terminados.
+- Videos en `~/Desktop/santa-biblia/anuncios/` y en Drive. Detalle y lecciones: `WIKI/santa-biblia.md`.
 
 ## Falta
-1. **Biblioteca de Anuncios frenada por Meta** (16/12, 9:23): hasta «nike» da cero. Reintento cada 10 min. Sin esto no hay análisis de ganadores.
-2. Análisis, 10 guiones, voces en AI Studio web, montaje 9:16, carpeta del Escritorio y Drive.
+1. Que Santiago escuche las voces y confirme el acento neutro.
+2. Producto propio, landing, tienda, precio, cobro y pixel.

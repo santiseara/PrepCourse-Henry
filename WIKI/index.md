@@ -5,6 +5,7 @@
 > ✅ = ya está en la WIKI · ⏳ = existe en tu wiki previa y todavía no lo subiste (la descripción viene de su índice).
 
 ## 🧠 Tu operación (empezar acá)
+- 🆕 [[santa-biblia]] — **Oferta nueva 🌎 español neutro: Mapa de la Biblia Católica** (clon de `mapasantabiblia.com`, 396 ads activos): los 73 libros explicados uno por uno. Análisis hecho y **tanda de 10 videos entregada el 16/12**. Faltan producto, landing, tienda, cobro y pixel.
 - 🆕 [[certiobra]] — **Oferta nueva 🌎 español neutro: CertiObra** (clon exacto de `certiobra.impultienda.ar`, 78 ads, AR$ 19.990): evaluación de 20 preguntas de albañilería que vende el *Certificado de competencia Profesional* con QR a **US$ 16,90**. Quiz clonado el 14/12 (voseo → tú, términos neutros, testimonios rehechos en HTML con ciudades LATAM). **Tienda `certiobra-latinoamerica.impultienda.ar` creada el 14/12** con el quiz en vivo y los 4 ebooks en cola de la IA de Impul. Falta: pagos en multidivisa (sigue en ARS) y pixel.
 - 🆕 [[felt-book-kit]] — **Oferta nueva 🇺🇸 inglés: Felt Book Kit** (clon de FeltProfit MasterKit, ~170 ads): moldes de fieltro para libros sensoriales. 10 guiones clonados de sus mejores (11/12).
 - ✅ [[como-trabajar-con-santiago]] — **Leer primero.** Rol, herramientas, reglas de interacción y glosario.

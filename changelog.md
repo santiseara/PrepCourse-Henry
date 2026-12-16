@@ -1,3 +1,7 @@
+## 2026-12-16 — Precios nuevos de pospagos en las tiendas internacionales
+- 12 tiendas con UP 59,90 / 39,90 / 20,90 / 59,90 y DS 35,90 / 23,90 / 14,90 / 29,90 (US$). Downsells holandeses conectados.
+- 4.º upsell (*El Corte de Linaje*) en Retrato FR, IT, PL y NL: producto creado, PDF en la cola de la IA de Impul; falta engancharlo al embudo cuando esté «Listo». WIKI: `tsl-pospago.md`.
+
 ## 2026-12-16 — Caza TSL y quiz (parcial)
 - 2 ofertas firmes y 6 por verificar; Facebook limitó las búsquedas. WIKI: `caza-de-ofertas.md`, `index.md`.
 

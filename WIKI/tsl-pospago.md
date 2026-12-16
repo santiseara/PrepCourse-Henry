@@ -29,7 +29,26 @@
 - **12/12/2026 — pasado a todas las tiendas** con los mismos productos que ya tenían: Vidas Pasadas AR, LATAM y FR; Retrato EN, HU y FR; Emergency EN (27 upsells). Textos en `OUTPUTS/scripts-vsl/tsl_textos.py`, armado en `tsl_pospagos_todas.py` → `tsl_todas/<tienda>/UPn.html`. Tres paletas: *bordo* (Retrato), *claro* (Vidas Pasadas y Retrato EN/HU, Urbanist) y *teal* (Emergency, Poppins).
 - **Precio tachado**: sale del VSL viejo, escrito a mano en la línea legal. Ojo con la moneda: en LATAM los VSL tenían pesos ($47.980) pero la tienda cobra en US$, así que se corrigió al doble del precio en dólares. Revisar siempre que el tachado esté en la misma moneda que `{price}`.
 
-## Downsell: siempre 50 % (regla fija)
+## Precios fijos de pospagos internacionales (regla, 16/12/2026)
+- **Santiago:** todas las tiendas internacionales (todas menos las dos argentinas) van con **4 upsells** y estos precios, **siempre en US$** («por más que sea una tienda con otra moneda, porque después al cliente se le convierte automáticamente»):
+
+  | N.º | Upsell | Tachado | Downsell | `$ Off` en Impul | La ruleta canta |
+  |---|---|---|---|---|---|
+  | 1 | 59,90 | 119,80 | 35,90 | 24 | 40 % |
+  | 2 | 39,90 | 79,80 | 23,90 | 16 | 40 % |
+  | 3 | 20,90 | 41,80 | 14,90 | 6 | 28 % |
+  | 4 | 59,90 | 119,80 | 29,90 | 30 | 50 % |
+
+- El tachado es el doble del precio (criterio de siempre; la tabla de Santiago no lo trae) y va escrito a mano en la línea legal de cada UP.
+- El número va por **posición en el embudo** (UpSell 1-4), no por producto.
+- La ruleta se cambia en 3 lugares: gajo de `WIN`, `GANA` y `MAX` (el mayor gajo).
+- **Aplicado el 16/12** en 12 tiendas, releído y OK: VP PL, NL, HU y FR; Retrato EN, HU, FR, IT, PL y NL; Emergency EN y Médecine FR.
+- **4.º upsell nuevo** en Retrato FR, IT, PL y NL: *El Corte de Linaje* (como en EN y HU). Textos y armador: `OUTPUTS/scripts-vsl/up4_retrato_1612.js` (arma UP4/DS4 sobre UP3/DS3 en vivo, y saca «es la última pantalla» del UP3).
+- **Sin embudo:** Psoas Release, Akai Ito y CertiObra LATAM no tienen ningún upsell.
+- 🐞 **Precio por código:** el campo de Impul es `type=number`: por JavaScript va con **punto** (59.90); con coma queda vacío y se guarda sin precio. A mano, con coma.
+- 🐞 **Tiendas holandesas** (`vorige-levens`, `liefdesportret`): los downsells no estaban conectados al upsell siguiente. Conectados el 16/12. Al duplicar una tienda, contar los «↗ Salto a esta oferta»: 6 con 4 upsells, 4 con 3.
+
+## Downsell: 50 % (regla del 12/12; desde el 16/12 sólo vale para las tiendas argentinas)
 - **Registro 12/12/2026, Santiago:** «El downsell siempre tiene que ser de 50 % de descuento. Nada más, no le pongas más.»
 - En Impul: oferta → **Descuento** → `% Off` = **50** (nunca `$ Off`). Y la ruleta del HTML tiene que caer en 50: `GANA = 50` y el gajo de `WIN` dice «50 %». Si el gajo decía 52/53/55/47, se cambia el número del gajo, no el resto de la rueda.
 - Corregidos ese día: Retrato FR (DS $15/$11/$7 Off → 50 %, ruedas 52 y 47 → 50) y Emergency (DS $19/$54/$15/$9 Off → 50 %, ruedas 55, 53 y 47 → 50). Las otras 5 tiendas ya estaban en 50 %.

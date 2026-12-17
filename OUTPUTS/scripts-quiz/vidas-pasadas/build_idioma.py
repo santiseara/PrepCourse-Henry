@@ -1,5 +1,5 @@
 # Vidas Pasadas EN / HU / PL: traduce el quiz argentino SIN tocar diseño ni lógica (mismo método que fr/build_fr.py).
-# Uso: python3 build_idioma.py en|hu|pl|de|pt [iframe.txt] [segundos_oferta]
+# Uso: python3 build_idioma.py en|hu|pl|de|pt|cs [iframe.txt] [segundos_oferta]
 import sys, os, re
 L = sys.argv[1]
 SRC = os.path.expanduser('~/Desktop/Vidas Pasadas/landing/quiz-vidas-pasadas.html')
@@ -7,7 +7,8 @@ OUT = os.path.expanduser({'en': '~/Desktop/Vidas Pasadas/ingles/landing/quiz-pas
                           'hu': '~/Desktop/Vidas Pasadas/hungaro/landing/quiz-elozo-elet.html',
                           'pl': '~/Desktop/Vidas Pasadas/polaco/landing/quiz-poprzednie-wcielenie.html',
                           'de': '~/Desktop/Vidas Pasadas/aleman/landing/quiz-fruehere-leben.html',
-                          'pt': '~/Desktop/Vidas Pasadas/portugues/landing/quiz-vidas-passadas.html'}[L])
+                          'pt': '~/Desktop/Vidas Pasadas/portugues/landing/quiz-vidas-passadas.html',
+                          'cs': '~/Desktop/Vidas Pasadas/checo/landing/quiz-minule-zivoty.html'}[L])
 s = open(SRC, encoding='utf-8').read()
 SEG = sys.argv[3] if len(sys.argv) > 3 else '0'
 K = [  # claves en castellano (orden fijo)
@@ -394,6 +395,70 @@ T['pt'] = [
  "'. Todos os direitos reservados.<br>'",
  "'Este teste é de entretenimento e acompanhamento pessoal. Não substitui aconselhamento médico, psicológico nem financeiro.'",
  "E.nombre = E.nombre || 'Ana';",
+]
+T['cs'] = [
+ '<html lang="cs-CZ">',
+ '<title>Test minulého života — Test zdarma</title>',
+ '>Kontakt</a>', '>Zásady ochrany osobních údajů</a>', '>Podmínky použití</a>', '>CHCI SVŮJ VÝKLAD</a>',
+ '<template id="vsl-template"></template>',
+ "MARCA          : 'Minulé životy'", "EMPRESA        : 'Minulé životy'",
+ 'PRECIO         : 409,',
+ 'PRECIO_TACHADO : 8260,          /* stack del VSL CZ: 5 990 + 690 + 890 + 690 = 8 260 Kč · 17,90 USD x 22,869 (17/12/2026) = 409 Kč */',
+ 'SEGUNDOS_OFERTA: ' + SEG + ',           /* = el 7:30 del VSL argentino, misma frase en el VSL checo */',
+ "function pesos(n){ return n.toLocaleString('cs-CZ') + ' Kč'; }",
+ "var ahorro = CONFIG.PRECIO_TACHADO - CONFIG.PRECIO;",
+ "var f  = E.dia + '. ' + (E.mes + 1) + '. ' + E.anio;",
+ "['Leden','Únor','Březen','Duben','Květen','Červen','Červenec','Srpen','Září','Říjen','Listopad','Prosinec']",
+ 'data-back>← Zpět</button>', "'Krok ' + paso + ' z ' + TOTAL_PREG",
+ '<span class="badge">TEST ZDARMA</span>',
+ 'Zjisti, <b>kým jsi byl/a</b> v <em>minulém životě</em>',
+ 'Odpověz na 7 rychlých otázek. Tvá <strong>čísla</strong> ukážou, kým jsi byl/a — a proč to tolik vysvětluje z toho, co se ti děje dnes.',
+ '<p class="sosTxt">Jsi:</p>', '<div class="lb">ŽENA</div>', '<div class="lb">MUŽ</div>',
+ '⏱ Zabere méně než 2 minuty · 🔒 100% anonymní',
+ "var est = { 0:'Zima', 3:'Jaro', 6:'Léto', 9:'Podzim' };",
+ "var lbl = { 0:'Prosinec – Únor', 3:'Březen – Květen', 6:'Červen – Srpen', 9:'Září – Listopad' };",
+ "titulo('Ve kterém <em>měsíci</em> máš narozeniny?')", "titulo('A který <em>den</em>?')",
+ "titulo('Ve kterém <em>desetiletí</em> je tvůj rok narození?')", "titulo('A který <em>rok</em>?')",
+ "g('Vdaná nebo ve vztahu','Ženatý nebo ve vztahu')", "g('Rozvedená','Rozvedený')", "g('Vdova','Vdovec')", "g('Svobodná','Svobodný')",
+ "titulo('Momentálně <em>jsi</em>:')",
+ "[['💰','Peníze'], ['❤️','Láska'], ['🌿','Zdraví'], ['🧘','Klid a štěstí']]",
+ "titulo('Která oblast tvého života se pořád <em>zasekne</em> na stejném místě?')",
+ "['🌀','Na poslední chvíli se to zhroutí']", "['⚡','Objeví se něco nečekaného']", "['🤝','Skončí to v rukou někoho jiného']",
+ "g('Brzdím se sama','Brzdím se sám')",
+ "titulo('Když se něco dobrého <em>chystá vyjít</em>, co se obvykle stane?')",
+ "titulo('Jaké je tvé <em>křestní jméno</em>?')",
+ 'Tvůj výklad se sestaví z tvého jména a data narození. Nic víc.',
+ 'placeholder="Napiš své křestní jméno"', '>KLEPNI A POKRAČUJ</button>',
+ "Analyzuji tvé odpovědi, ",
+ 'Redukuji tvé datum narození', 'Propojuji tvé číslo s tvým jménem', 'Hledám vzorec, který se opakuje', 'Otevírám záznam tvého minulého života',
+ '<div class="resKick">Minulý život</div>',
+ '<i>Tvoje cesta</i>', '<i>Tvůj den</i>', '<i>Tvé karmické číslo</i>',
+ 'Dvě ze tvých tří čísel už jsou vidět. To třetí — to, které si neseš z dřívějška — se otevře ve výkladu.',
+ 'Tvůj dluh už je nalezený',
+ "'<h3 class=\"ofTit\"><em>Rituál karmického vyrovnání</em> · ' + esc(E.nombre) + '</h3>'",
+ "<b>Rituál karmického vyrovnání</b>: krok za krokem s Eliasem najdeš životy, které zanechaly dluh, a uzavřeš je jeden po druhém.' + val(5990)",
+ "<b>Tvoje Mapa minulých životů</b>: tvé karmické číslo, tvé jméno z jiného života, proč se dluh vždycky vrací v oblasti ' + esc(areaTxt()) + ' a jak ho uzavřít.'",
+ "<b>Dárek 1 · Úleva první noci</b>: audio, které si pustíš ještě dnes před spaním.' + val(690)",
+ "<b>Dárek 2 · Mapa karmických pout</b>: kdo z tvé rodiny s tebou nese starý dluh.' + val(890)",
+ "<b>Dárek 3 · Kalendář tvých nejsilnějších dní</b>: celý rok, spočítaný z tvého data narození.' + val(690)",
+ '<div class="kk">Uvnitř tvé Mapy</div>', '<h4>Tvůj portrét z minulého života</h4>',
+ 'Odhalí se s tvou Mapou, spolu s tvým jménem z jiného života',
+ "'<div class=\"vtot\">Celková hodnota: <s>'",
+ "'<span class=\"ahorro\">Ušetříš ' + pesos(ahorro) + ' · −' + off + '%</span>'",
+ "'<div class=\"cuotas\"><b>Jednorázová platba</b> · méně než večeře v restauraci</div>'",
+ '>CHCI SVŮJ RITUÁL VYROVNÁNÍ</a>',
+ '<span>⚡ Audio ihned</span><span>🔒 Bezpečná platba</span><span>↩️ Záruka 30 dní</span>',
+ 'font-size="10.5" letter-spacing="1.2" fill="url(#sg)">DNÍ</text>', 'fill="#A99CC4">ZÁRUKA</text>',
+ '<p><b>Záruka podáním ruky.</b> Pokud kdykoli během <b>30 dní</b> ucítíš, že to pro tebe není, napiš nám a vrátíme ti každou korunu. Bez otázek. A tři dárky ti zůstanou i tak.</p>',
+ "'Jednorázová platba · Žádné předplatné · Audio dostaneš ihned a svou Mapu e-mailem do 24 hodin</p>'",
+ "(n ? 'Hodnota: ' + pesos(n) : 'V ceně')",
+ "['peněz','lásky','zdraví','vnitřního klidu']",
+ "'<div class=\"tag\">Tvůj výklad na videu</div>'",
+ "'<p>Video se objeví za okamžik.</p>'",
+ "av.innerHTML = '';",
+ "'. Všechna práva vyhrazena.<br>'",
+ "'Tento test slouží pro zábavu a osobní provázení. Nenahrazuje lékařské, psychologické ani finanční poradenství.'",
+ "E.nombre = E.nombre || 'Jana';",
 ]
 assert len(K) == len(T[L]), (len(K), len(T[L]))
 falta = [a[:90] for a in K if a not in s]

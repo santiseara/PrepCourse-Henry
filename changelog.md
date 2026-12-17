@@ -1,3 +1,7 @@
+## 2026-12-17 — Vidas Pasadas CZ (arranque)
+- Quiz en checo a 409 Kč (US$ 17,90 × 22,869), tachado 8 260 Kč; `build_idioma.py` suma el idioma `cs`.
+- Guiones de los 10 ads y del VSL en checo (con el español). WIKI: `vidas-pasadas-cz.md` (nueva), `index.md`.
+
 ## 2026-12-17 — Tienda Vidas Passadas PT
 - Tienda `vidas-passadas.impultienda.ar` copiada de la alemana y pasada entera al portugués: quiz con el VSL de Panda, 8 productos, 8 páginas de pospago, página de gracias. Faltan cobro y pixel (Santiago).
 

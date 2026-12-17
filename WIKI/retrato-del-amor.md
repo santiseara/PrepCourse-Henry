@@ -352,3 +352,4 @@
   - Demo recorrida: UP1 no → DS1 no → UP2 sí → UP3 no → DS3 no → UP4 no → DS4 no → gracias.
   - ⚠️ Mientras la tienda siga en pesos, `{price}` redondea («$ 40» al lado de «US$ 79,80»). Pendiente de Santiago: Pagos (multidivisa US$), pixel y dominio.
 - **Ads:** 10 clones de PT/FR-01..10 con **Avatar 6 Estándar 720p** (Marta). Taller `~/Desktop/retrato-del-amor/.taller-cs/` (`apretar.py N` → `montar_cs.py N` → `sinc.py` → `subir_cs.sh`). Salida `~/Desktop/retrato-del-amor/checo/anuncios/RETRATO-CS-NN-*.mp4` en 720x1280, aviso «Obrázky vytvořené umělou inteligencí», CTA «klikni». Guiones CS + ES: `OUTPUTS/2026-12-17-guiones-retrato-del-amor-CS.md`.
+- ✅ **Terminado (17/12):** los 10 ads montados (57-87 s, 720x1280, sincronía audio 0 ms / imagen ≤1 cuadro, hojas de contacto revisadas) y en Drive → *ADS CHECO* (`18yXoSjh6YvdKSAY8Oexax7d1GqVY60bU`, dentro de *Ebook Retrato del Amor (AR)*), copias de ~9,4 MB subidas por Drive web.

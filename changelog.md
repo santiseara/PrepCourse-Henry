@@ -1,5 +1,6 @@
 ## 2026-12-17 — Retrato del Amor CZ
 - Quiz en checo a 409 Kč (US$ 17,90 × 22,94), voces Leda en la cuenta de AI Studio de Juan, tienda `portret-lasky` con quiz, 4 ebooks y pospagos 4+4 activos y probados en demo; 10 ads en checo.
+- 10 ads en Drive → ADS CHECO.
 - WIKI: sección 🇨🇿 en `retrato-del-amor.md`; index con el output de guiones CS.
 
 ## 2026-12-17 — Vidas Pasadas CZ: producto y pospagos

@@ -1,0 +1,126 @@
+[0] 
+[1] O Retrato do Amor
+[2] O Retrato do Amor
+[7] Tudo isto por apenas[preço]€pagamento único · seguro · acesso imediato
+[8] [preço]€
+[9] Minha querida, se agora andas com o dinheiro contado, não faz mal. Faço-te o retrato por [preço], e o resto ponho eu do meu bolso. 🤍
+[10] `Sim, aceito por [preço]`
+[11] `Não, prefiro pagar [preço]`
+[12] const ECO1={'Estou sozinha':['Estás sozinha, e não é por não aparecer ninguém. É porque já te entregaste a quem não te soube dar valor.','Na verdade, minha querida, não estás só: estás cansada de esperar. E disso trato eu.'],
+ 'Tenho alguém':['Tens alguém e, mesmo assim, sentes que te falta um pedaço. Quem vê de fora acha que está tudo bem.','Não é culpa tua. É a tua alma a avisar-te de que ainda não foste escolhida por inteiro.'],
+ 'Acabou há pouco':['Acabou há pouco tempo, e ainda há momentos do teu dia que são dessa pessoa.','Isso não é fraqueza. É o teu corpo a aprender a largar o que a tua alma já largou.']};
+const P2Q={'Estou sozinha':'Quando procuras o amor, o que costumas fazer?','Tenho alguém':'Antes desta pessoa, como costumavas procurar o amor?','Acabou há pouco':'Antes dessa relação, como costumavas procurar o amor?'};
+const P2F={'Pela internet':['Na internet há gente a mais, e ninguém escolhe ninguém a sério. Mandam um olá, põem um gosto na tua foto e desaparecem.','Não é azar. Já estava escrito no céu no dia em que nasceste.'],
+ 'Espero que aconteça':['A mulher que espera não está parada, minha querida. A mulher que espera está a guardar o lugar para a pessoa certa.','E cada amor tem o seu momento perfeito. O teu, eu vejo-o.'],
+ 'Apresentam-me alguém':['Quando são os outros a apresentar-te alguém, trazem quem lhes parece bem a eles, não a ti.','O amor que é para ti chega quando menos esperas, e o teu mapa astral mostra-o.']};
+const MES=['janeiro','fevereiro','março','abril','maio','junho','julho','agosto','setembro','outubro','novembro','dezembro'];
+function signo(d,m){ const z=[[1,20,'Capricórnio','Terra','♑'],[2,19,'Aquário','Ar','♒'],[3,20,'Peixes','Água','♓'],[4,20,'Carneiro','Fogo','♈'],[5,20,'Touro','Terra','♉'],[6,20,'Gémeos','Ar','♊'],[7,22,'Caranguejo','Água','♋'],[8,22,'Leão','Fogo','♌'],[9,22,'Virgem','Terra','♍'],[10,22,'Balança','Ar','♎'],[11,21,'Escorpião','Água','♏'],[12,21,'Sagitário','Fogo','♐']];
+[13] const TRACO={'Ar':'ouve o que não tens coragem de dizer','Terra':'insiste da forma certa, sem desistir ao primeiro não','Fogo':'escolhe-te à frente de toda a gente','Água':'pergunta-te se estás bem mesmo antes de abrires a boca'};
+[14] const QUER={'Construir a dois':'Já construíste sozinha o que era para ser feito a dois. Ele chega para carregar o peso contigo, e não para ser mais um peso.','Que me escolham':'Já foste a segunda opção de alguém. Ele escolhe-te à frente de toda a gente.','Que me entendam':'Companhia já tiveste. Ele entende até os teus silêncios, e foi por isso que demorou tanto a chegar: pessoas assim são raras.'};
+const ABRE={'Lealdade':'Quem pede lealdade acima de tudo é porque já foi traída, de uma forma ou de outra.','Que seja destino':'Já tentaste à tua maneira, com todas as tuas forças, e não aconteceu. O teu mapa astral tem a marca de um encontro.','Que não arrefeça':'Já tiveste ao teu lado alguém que deixou de olhar para ti como olhava no início. No teu mapa astral há um homem que daqui a dez anos vai olhar para ti da mesma maneira.'};
+const PAD={'Dou muito, recebo pouco':'Só querias que alguém fizesse por ti metade do que tu fazes por toda a gente. Ele vai ser o primeiro a chegar para cuidar de ti.',
+ 'Desaparecem se abro o coração':'O único erro que cometes é confiar. Ele é precisamente o homem que fica depois de abrires o coração.',
+ 'Não deixo que se aproximem':'Ninguém consegue provar nada a uma porta fechada. Ele não te força a porta: espera, e tu abres sem pressa.'};
+const DEPO={'Dou muito, recebo pouco':['Uma mulher tal e qual como tu deu tudo a vida inteira e nunca ninguém a escolheu a ela.','Hoje está com o homem do desenho, e disse-me a chorar:','«Ele escolhe-me todos os dias, Marta. Sem eu ter de lhe pedir.»'],
+ 'Desaparecem se abro o coração':['Uma mulher contava-me que todos os homens desapareciam no momento em que ela abria o coração. Quando viu o desenho, não reconheceu aquele rosto.','Três meses depois, mandou-me uma fotografia, a chorar de alegria. Era ele:','«Pela primeira vez houve alguém que ficou, Marta.»'],
+ 'Não deixo que se aproximem':['Uma mulher disse-me que tinha desistido do amor, que o coração dela tinha secado. Fiz-lhe o desenho na mesma.','Um mês depois, deu de caras com aquele rosto na vida real:','«Eu não estava morta por dentro, Marta. Só estava à espera dele.»']};
+const CARTA_OLHO='A carta do Olho: no dia em que ele olhar para ti, vais sentir no peito que é ele. E ele nunca mais vai conseguir tirar os olhos de ti.';
+[15] im.alt='Marta';
+[16] 'O rosto do homem da tua vida, desenhado a partir do teu mapa astral'
+[17] 'Responde a umas perguntas rápidas. Abro o teu mapa astral e desenho-te o rosto dele.'
+[18] btn(b,'Começar',
+[19] 'Demora cerca de 1 minuto'
+[20] Taróloga há 24 anos
+[21] 'Desenho-te o rosto do homem da tua vida'
+[22] 'A partir do teu mapa astral. Só 3 perguntas e começo.'
+[23] 'Como está hoje o teu coração?'
+[24] [['🤍','Estou sozinha'],['💔','Tenho alguém'],['🥀','Acabou há pouco']]
+[25] 'Toca numa resposta para começar · demora 1 minuto'
+[26]   ['XVII','A Estrela','✧','Esperança e Renovação'],
+  ['VI','Os Namorados','♡','Amor e Escolha'],
+  ['XIV','A Temperança','⚖','Paciência e Equilíbrio'],
+  ['XIX','O Sol','☼','Alegria e Sucesso'],
+  ['III','A Imperatriz','♛','Amor-Próprio'],
+  ['XVIII','A Lua','☾','Intuição e Mistério'],
+  ['II','Dois de Copas','♧','União e Ligação'],
+  ['IX','O Eremita','✦','Reflexão Interior'],
+  ['X','A Roda da Fortuna','✷','Destino e Mudança'],
+  ['VIII','A Força','♌','Coragem e Paixão']
+[27] foto.alt='Marta Rios';
+[28] 'Escolhe uma carta para começar'
+[29] 'Pensa numa pessoa especial e toca na carta que mais te atrai.'
+[30] 'Toca numa carta para descobrir a mensagem.'
+[31] 'Cartas de tarot'
+[32] 'A tua carta revela: '
+[33] `Escolher a carta [preço]`
+[34] 'A tua leitura continua no mesmo mapa astral, com a Marta.'
+[35] ['Chamo-me Marta. Leio as cartas há 24 anos.','Sabes quando a polícia tem de encontrar alguém de quem não tem fotografia? Uma testemunha vai descrevendo o cabelo, os olhos, a boca, e o desenhador faz o retrato-robô no papel sem nunca ter visto essa pessoa.','Comigo é igual. Não precisas de saber como ele é: tu respondes sobre ti e sobre a tua vida amorosa, e cada resposta dá-me um pedaço do rosto dele.','No fim, tenho o rosto inteiro, e o dia em que se vão encontrar.']
+[36] btn(b,'Vamos começar',q2)
+[37] [['📱','Pela internet'],['⏳','Espero que aconteça'],['🤝','Apresentam-me alguém']]
+[38] 'Em que dia nasceste?'
+[39] Dia
+[40] Mês
+[41] 'Abre o meu mapa astral'
+[42] const SIGNOS=['Carneiro','Touro','Gémeos','Caranguejo','Leão','Virgem','Balança','Escorpião','Sagitário','Capricórnio','Aquário','Peixes'];
+[43] const REGENTE={'Carneiro':'Marte','Touro':'Vénus','Gémeos':'Mercúrio','Caranguejo':'Lua','Leão':'Sol','Virgem':'Mercúrio','Balança':'Vénus','Escorpião':'Plutão','Sagitário':'Júpiter','Capricórnio':'Saturno','Aquário':'Úrano','Peixes':'Neptuno'};
+[44] 'A abrir o teu mapa astral'
+[45] [`☉ Posição do Sol a [preço] de [preço]…`,`☽ Lua em [preço]`,`♀ Vénus em [preço] · a tua forma de amar`,'A abrir a Casa 7 · amor e uniões','Encontrei o teu signo ✨']
+[46] 'O teu mapa astral'
+[47] · regente: [preço] · [preço] de [preço]
+[48] ['Por fora és forte: resolves tudo, aguentas tudo calada, és o ombro de toda a gente.','Mas há muito tempo que ninguém te pergunta como estás. A culpa não é tua, minha querida. Só deste o melhor de ti a quem nunca te soube devolver nem metade.',`E a tua alma gémea [preço]. É por aí que o vais reconhecer.`]
+[49] 'Será que acertei?'
+[50] 'Acertaste, Marta'
+[51] 'Em parte'
+[52] 'Eu sabia. O mapa astral nunca me mente.':'A parte que não bateu certo contigo é a que ainda te falta viver.'
+[53] 'Num grande amor, o que é que mais desejas?'
+[54] [['🏡','Construir a dois'],['👑','Que me escolham'],['🫶','Que me entendam']]
+[55] 'Esta resposta deu-me o sorriso dele.'
+[56] 'E do que é que nunca abdicas?'
+[57] [['🔒','Lealdade'],['⭐','Que seja destino'],['🔥','Que não arrefeça']]
+[58] 'Esta resposta deu-me o cabelo e a testa dele.'
+[59] 'No amor, como é que te costumas magoar?'
+[60] 'A pessoa muda, mas a história acaba sempre da mesma maneira.'
+[61] [['🎁','Dou muito, recebo pouco'],['🚪','Desaparecem se abro o coração'],['🛡️','Não deixo que se aproximem']]
+[62] 'Esta resposta deu-me a expressão do rosto dele.'
+[63] 'Escolhe a carta que mais te atrai'
+[64] 'Toca na carta ou num dos botões'
+[65] ['A da esquerda','A do meio','A da direita']
+[66] btn(b,'Continuar',depo)
+[67] 'Aconteceu mesmo'
+[68] ['Não te conto isto para te animar. Conto-te porque hoje o teu mapa astral está igual ao dela naquele dia.']
+[69] 'Já podes começar o meu desenho'
+[70] 'Estou a desenhar o rosto dele'
+[71] a minha mesa
+[72] ['Olhar','Rosto','Sorriso','Cabelo','Contorno']
+[74] 'Aumenta o volume'
+[75] 'Vou falando contigo enquanto desenho o rosto dele.'
+[76] 'Já aumentei, podes começar'
+[77] 'O rosto dele'
+[78] ['Ainda está desfocado porque falta mais uma coisa.','Do teu mapa astral já tirei as iniciais, o signo, a altura e o mês do encontro. Só falta o dia.']
+[79] h(b,'Escolhe uma carta');
+[80] ['Saiu a carta da Data. Era mesmo o que faltava.','Mostrou-me o dia em que se vão encontrar. Deixa-me apontar tudo no papel, junto com o que o teu mapa astral já me tinha dado.']
+[81] 'Vê o que eu escrevi'
+[82] 'Estou a escrever'
+[83] 'O que o teu mapa astral já me deu'
+[84] ['O encontro é no dia 27 do próximo mês. Está muito mais perto do que imaginas.','Antes de te mostrar o rosto dele, tenho uma mensagem urgente para ti, que apareceu no teu mapa astral.']
+[85] '▶ Vê a minha mensagem para ti'
+[86] 'A minha mensagem para ti'
+[87] '▶Toca para ouvir'
+[89] 'O teu desenho está prontoO rosto dele bem nítidoO sítio onde ele te vai verO nome de quem tem inveja de tiAbro-te tudo assim que me disseres que sim.👇'
+[90] 'Aceitas receber o que já é teu?'
+[91] 'Aceito, universo'
+[92] alt="Marta">Martaestá à tua espera
+[93] 'Espera, minha querida'
+[94] ['Ter pouco dinheiro não é falta de fé. Sei-o bem, e o universo também sabe.','Por isso vou fazer uma coisa que nunca faço, e que fica só entre nós.']
+[95] O teu sim, à tua medida
+[96] [preço].`} O resto ponho eu do meu bolso.
+[97] O mesmo retrato completo, bem nítidoO sítio onde ele te vai verO nome de quem tem inveja de tiNão muda nem uma linha
+[98] 'Não quero o meu retrato'
+[99] 'Fica guardado'
+[100] ['O teu desenho fica aqui comigo, minha querida. Não o vou mostrar a mais ninguém.','Mas não pode ficar aqui à espera muito tempo. Quando sentires no coração, volta e diz-me que sim.']
+[101] O rosto dele está pronto, só falta ficar nítido
+[102] Local do encontro anotado
+[103] Nome de quem tem inveja de ti guardado
+[104] `Voltar e dizer que sim · [preço]`
+[105] 'A preparar a tua leitura'
+[106] 'Um momento, minha querida.'

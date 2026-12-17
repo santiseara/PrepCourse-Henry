@@ -3,6 +3,11 @@
 - VSL: voz, placas, línea de tiempo y subtítulos listos; avatar renderizando en HeyGen. Ads 1 y 6 renderizando.
 - WIKI: `vidas-pasadas-pt.md` (nueva, con lecciones de cuota de AI Studio y HeyGen lento), `index.md`.
 
+## 2026-12-17 — Retrato del Amor en portugués (Portugal)
+- Quiz PT-PT (Marta Rios, 15,90 €) con sus 2 voces, probado y empaquetado en `~/Desktop/retrato-del-amor/portugues/`.
+- 8 de 10 anuncios montados y subidos a *ADS PORTUGUES*; el 8 y el 9 esperan créditos de HeyGen en la cuenta de Santiago.
+- WIKI/retrato-del-amor.md: sección 🇵🇹 (cuotas de AI Studio, HeyGen sin créditos = borrador mudo, bajada por blob).
+
 ## 2026-12-16 — Vidas Pasadas DE: tienda creada
 - `fruehere-leben.impultienda.ar`: quiz, principal, 3 regalos (audio incluido), 4 upsells + 4 downsells activos y probados en demo. Ruletas a 40 / 40 / 28 / 50 %.
 - VSL de Panda pegado en el quiz, con la oferta a los 634 s.

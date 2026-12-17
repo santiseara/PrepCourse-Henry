@@ -23,8 +23,13 @@
 - ✅ **10 ads** en `anuncios/` y en Drive: *Test de vida pasada / ADS PORTUGAL* (videos recomprimidos a ~9,3 MB para subir).
 - ✅ **VSL** `vsl/VSL-VIDAS-PASSADAS.mp4`: 12:50, 720x1280. Labios con desfase 0 en los 14 puntos medidos; subtítulos verificados (las 2 diferencias del control eran errores del whisper chico).
 - Los ads 1-5 se renderizaron en la cuenta Ebooks; el ad 6 y el avatar del VSL, en la **cuenta de Santiago** (searasantiago58), que ya tenía los mismos avatares: «AR-VP Elias Varela numerologo» y «BR-AR V6 hombre living». Los 2 VSL costaron 80 + 75 créditos y el ad 6, 24.
-- ⏳ **Santiago:** subir el VSL a Panda y pasar el embed → `python3 build_idioma.py pt <iframe.txt> 672`.
-- ⏳ **Tienda:** se arma cuando Santiago avise.
+- ✅ **VSL en Panda** `c287a984-3881-407b-abac-655cf5911442` (embed en `vsl/iframe-panda.txt`); quiz armado con `build_idioma.py pt … 672`.
+- ✅ **Tienda `vidas-passadas.impultienda.ar`** (17/12), «🇵🇹 Vidas Passadas (Vidas Pasadas)», idioma Português (PT), checkout y pestaña «Vidas Passadas». **Copiada de la alemana** con «Copiar una tienda que ya tengo» (USD): trae los 4 UP + 4 DS y el embudo «Disparar siempre» **Activo**.
+  - Quiz pegado en Contenido y verificado en vivo (lang pt, embed de Panda, 0 imágenes rotas).
+  - Principal «Ritual de Saldo Kármico + Mapa das Vidas Passadas» **US$ 17** (tachado 264,09 = 247 €); regalos 28,87 / 39,56 / 28,87. Checkout: total tachado US$ 361,39 (= 338 €), paga US$ 17.
+  - Presente 1: MP4 recomprimido a 2,7 MB (540 px, 1 fps, AAC 48k mono) en Recursos, como link externo del bono. El de 8 MB dio «Failed to fetch».
+  - Upsells 59,90 / 39,90 / 20,90 / 59,90 (tachados al doble); downsells $ Off 24 / 16 / 6 / 30 (ruletas 40 / 40 / 28 / 50). Las 8 páginas TSL en portugués, verificadas una por una. Página de gracias en portugués.
+- ⏳ **Santiago:** cobro, pixel y dominio.
 
 ## Lecciones
 - **Cuota de AI Studio:** el 3.8 Flash y el 3.8 Flash Lite se agotaron el 17/12. El 2.5 Flash Preview TTS (Orus, hombre, pt-PT 10/10) **no transmite por WebAudio**: deja el WAV en el `<audio>` como data URL, así que hay que bajarlo de ahí. Además tiene 3 cuadros de texto (Scene, Sample Context, Text) y el texto va en el último.
@@ -34,6 +39,10 @@
 - **HeyGen lento:** cuando la biblioteca de avatares no carga, el creador (`/avatar-video/new` → desplegable → «Todos los avatares» → buscador) sí anda. Un render que queda en «Borrador» con el botón «Generar» activo y sin audio nunca se generó: hay que volver a mandarlo. Si el botón está gris, está procesando.
 - **Antes de generar, mirar «Este video usará N créditos / Te quedan M»** en el paso Entrega: si no alcanza, HeyGen deja el borrador colgado en «Borrador» sin avisar.
 - **Bajar de HeyGen:** en la página del video se toma el `src` del `<video>` y se guarda con un `<a download>`.
+
+- **Copiar tienda de otro idioma:** la copia trae todo en el idioma de origen: hay que cambiar título, descripción, tapa y PDF de los 8 productos, las 8 páginas, la página de gracias y en Configuraciones el idioma, el nombre del checkout y el título de la pestaña. Los precios de la copia salen redondeados (60/40/21) y los tachados de los bonos ×100 (US$ 2.900): corregirlos todos.
+- **PDFs de a uno:** si una tanda se corta, no queda claro cuáles entraron. Se verifica con «Ver más opciones → Descargar PDF»: el nombre es un timestamp, y los viejos tienen el de la tienda de origen.
+- **Pegar HTML largo en Impul:** pbcopy y cmd+v en el textarea (más barato que pasarlo por JS).
 
 ## Preguntas abiertas
 - Ningún texto tiene revisión de un nativo de Portugal.

@@ -1,3 +1,6 @@
+## 2026-12-17 — Tienda Vidas Passadas PT
+- Tienda `vidas-passadas.impultienda.ar` copiada de la alemana y pasada entera al portugués: quiz con el VSL de Panda, 8 productos, 8 páginas de pospago, página de gracias. Faltan cobro y pixel (Santiago).
+
 ## 2026-12-17 — Vidas Pasadas PT terminado
 - VSL de 12:50 y ad 6 renderizados en la cuenta de HeyGen de Santiago (la Ebooks se quedó sin créditos). 10 ads en Drive (ADS PORTUGAL). Falta el embed de Panda y la orden para la tienda.
 

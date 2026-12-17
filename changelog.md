@@ -3,6 +3,12 @@
 - 10 ads en Drive → ADS CHECO.
 - WIKI: sección 🇨🇿 en `retrato-del-amor.md`; index con el output de guiones CS.
 
+
+## 2026-12-17 (noche) — Vidas Pasadas CZ terminada (salvo Panda)
+- 10 ads checos montados y subidos a Drive (ADS CHEQUIA); VSL de 12:31 con avatar; Dárek 1; tienda minule-zivoty.impultienda.ar con quiz, ebooks y pospagos activos.
+- Falta: embed de Panda → quiz con la oferta en 652 s; cobro y pixel (Santiago).
+- Nueva regla: Chrome siempre el de su compu (memoria chrome-browser-1).
+
 ## 2026-12-17 — Vidas Pasadas CZ: producto y pospagos
 - Ebooks (26/10/12 pág.) con tapas, 4 PDFs de pospago con tapas y 8 páginas TSL en checo.
 - Voces: cola armada; la cuota de AI Studio de todos los modelos TTS se agotó (la tanda PT del mismo día). Se retoma mañana con el VSL en 9 tramos en 3.8 Flash.

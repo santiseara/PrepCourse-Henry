@@ -1,3 +1,7 @@
+## 2026-12-17 — Vidas Pasadas CZ: producto y pospagos
+- Ebooks (26/10/12 pág.) con tapas, 4 PDFs de pospago con tapas y 8 páginas TSL en checo.
+- Voces: cola armada; la cuota de AI Studio de todos los modelos TTS se agotó (la tanda PT del mismo día). Se retoma mañana con el VSL en 9 tramos en 3.8 Flash.
+
 ## 2026-12-17 — Retrato del Amor PT: pospagos
 - Tienda `o-retrato-do-amor`: 4 upsells TSL + 4 downsells con ruleta (tabla internacional US$ 59,90/39,90/20,90/59,90 → 35,90/23,90/14,90/29,90), PDFs propios en portugués, embudo Activo y probado en demo.
 - Regla nueva de Santiago: en ofertas validadas los pospagos van SIEMPRE (memoria `pospagos-siempre-en-validadas`).

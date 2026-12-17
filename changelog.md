@@ -9,6 +9,7 @@
 ## 2026-12-17 — Retrato del Amor en portugués (Portugal)
 - Quiz PT-PT (Marta Rios, 15,90 €) con sus 2 voces, probado y empaquetado en `~/Desktop/retrato-del-amor/portugues/`.
 - Los 10 anuncios montados y subidos a *ADS PORTUGUES* (el 8 y el 9 desde la cuenta de HeyGen de Santiago).
+- Tienda `o-retrato-do-amor.impultienda.ar` creada a mano: quiz con Recursos propios (hoja en portugués) y 4 ebooks generados; verificada en vivo.
 - WIKI/retrato-del-amor.md: sección 🇵🇹 (cuotas de AI Studio, HeyGen sin créditos = borrador mudo, bajada por blob).
 
 ## 2026-12-16 — Vidas Pasadas DE: tienda creada

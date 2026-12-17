@@ -68,3 +68,5 @@
 - **HeyGen:** «Siguiente: Entrega» no avanza hasta que termina de transcribir; un segundo clic cae en «Generar» con el modelo por defecto (Pro). Esperar a que se habilite, un solo clic, y confirmar «Avatar 6 · Estándar» antes de generar.
 - **Chrome:** con dos navegadores conectados, la sesión quedó en el que no es de Santiago (Drive con otra cuenta, descargas que no llegaban). Regla: siempre su compu (memoria chrome-browser-1). Si su Chrome se desconecta, bajar los videos de HeyGen con el conector (`lookup_videos` → `video_url` → curl) y subir al Drive por el conector a ≤ 6 MB.
 - **Checo hablado:** el VSL dura 12:31 aunque se aceleró a ×1,22-1,31, y el Dárek 1 dura 8:51 con las mismas pausas que el PT: el checo sale más corto.
+
+- ✅ 17/12 noche: embed de Panda (`9c58529c…`) puesto en el quiz con la oferta a los 652 s; quiz repegado en Contenido y verificado en vivo (lang cs, embed y 652 presentes). Ojo: `build_idioma.py` quiere solo el `<iframe>`, sin el `<div>` que trae Panda.

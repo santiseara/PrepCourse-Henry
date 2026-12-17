@@ -20,12 +20,12 @@
 ## Estado (16/12/2026)
 - ✅ Embudo y anuncios terminados.
 - ✅ **Tienda creada y publicada:** `fruehere-leben.impultienda.ar` («🇩🇪 Frühere Leben (Vidas Pasadas)», Deutsch, checkout y pestaña «Frühere Leben»).
-  - Quiz pegado (sin VSL: muestra «Das Video erscheint gleich» y la oferta se ve enseguida).
+  - Quiz pegado con el VSL de Panda (`8c54555c-46d5-482d-ac29-701ca96d5a9f`, embed en `vsl/iframe-panda.txt`); la oferta se abre a los 634 s, probado.
   - Principal US$ 16,03 (= 14,90 € al cambio 1,0756), tachado 265,67 (247 €). Regalos 29,04 / 39,80 / 29,04. El checkout suma el tachado del principal con el de los regalos: total 363,55 = 338 €.
   - Geschenk 1 (audio): MP4 de 4,1 MB en Diseño → Recursos, pegado como link externo del bono.
   - Embudo «Disparar siempre»: 4 UP + 4 DS, 6 saltos, **Activo**, recorrido en demo aceptando y rechazando. Página de gracias en alemán.
-- ⏳ **Santiago:** cobro (elegir **dólares o multidivisa**; mientras no se configure, la tienda está en AR$ y muestra «AR$ 16»), pixel, dominio y embed de Panda.
-- ⏳ Con el embed: `build_idioma.py de <iframe.txt> 634`, volver a pegar el quiz y probarlo. Con el cobro: revisar que el checkout muestre ≈14,90 €.
+- ⏳ **Santiago:** cobro (elegir **dólares o multidivisa**; mientras no se configure, la tienda está en AR$ y muestra «AR$ 16»), pixel y dominio.
+- ⏳ Con el cobro: revisar que el checkout muestre ≈14,90 €.
 - ⚠️ El pie del quiz (Kontakt, Datenschutz, Nutzungsbedingungen) sigue en `#`: la tienda no trae páginas legales propias. El checkout dice «Garantía 7 días» (no se puede editar) y la oferta promete 30.
 
 ## Lecciones
@@ -36,6 +36,8 @@
 
 - **Tienda nueva en Impul:** el PDF a veces da «Failed to fetch» o no entra sin avisar (pasó en 2 de 7); recargar, mirar «Listo» y reintentar.
 - **Tachado del principal:** va sólo su valor, no el stack entero; el checkout le suma los regalos.
+
+- **Probar el VSL sin sonido:** la tienda en vivo frena al Chrome invisible con Cloudflare; se prueba el mismo HTML en un servidor local, con `--headless --mute-audio` y un mensaje `panda_timeupdate`. `build_idioma.py` quiere sólo el `<iframe>`, sin el `<div>` de Panda.
 
 ## Preguntas abiertas
 - Ningún texto tiene revisión de un nativo.

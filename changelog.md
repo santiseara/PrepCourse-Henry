@@ -1,3 +1,8 @@
+## 2026-12-17 — Vidas Pasadas PT (en curso)
+- Embudo completo en portugués de Portugal a 15,90 €: quiz, ebooks, 3 regalos (audio de 10:17), 4 pospagos con sus TSL, 4 fotos y ads 2-5 montados.
+- VSL: voz, placas, línea de tiempo y subtítulos listos; avatar renderizando en HeyGen. Ads 1 y 6 renderizando.
+- WIKI: `vidas-pasadas-pt.md` (nueva, con lecciones de cuota de AI Studio y HeyGen lento), `index.md`.
+
 ## 2026-12-16 — Vidas Pasadas DE: tienda creada
 - `fruehere-leben.impultienda.ar`: quiz, principal, 3 regalos (audio incluido), 4 upsells + 4 downsells activos y probados en demo. Ruletas a 40 / 40 / 28 / 50 %.
 - VSL de Panda pegado en el quiz, con la oferta a los 634 s.

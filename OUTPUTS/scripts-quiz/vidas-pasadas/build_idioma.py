@@ -1,12 +1,13 @@
 # Vidas Pasadas EN / HU / PL: traduce el quiz argentino SIN tocar diseño ni lógica (mismo método que fr/build_fr.py).
-# Uso: python3 build_idioma.py en|hu|pl|de [iframe.txt] [segundos_oferta]
+# Uso: python3 build_idioma.py en|hu|pl|de|pt [iframe.txt] [segundos_oferta]
 import sys, os, re
 L = sys.argv[1]
 SRC = os.path.expanduser('~/Desktop/Vidas Pasadas/landing/quiz-vidas-pasadas.html')
 OUT = os.path.expanduser({'en': '~/Desktop/Vidas Pasadas/ingles/landing/quiz-past-life.html',
                           'hu': '~/Desktop/Vidas Pasadas/hungaro/landing/quiz-elozo-elet.html',
                           'pl': '~/Desktop/Vidas Pasadas/polaco/landing/quiz-poprzednie-wcielenie.html',
-                          'de': '~/Desktop/Vidas Pasadas/aleman/landing/quiz-fruehere-leben.html'}[L])
+                          'de': '~/Desktop/Vidas Pasadas/aleman/landing/quiz-fruehere-leben.html',
+                          'pt': '~/Desktop/Vidas Pasadas/portugues/landing/quiz-vidas-passadas.html'}[L])
 s = open(SRC, encoding='utf-8').read()
 SEG = sys.argv[3] if len(sys.argv) > 3 else '0'
 K = [  # claves en castellano (orden fijo)
@@ -330,6 +331,70 @@ T['de'] = [
  "'Dieser Test dient der Unterhaltung und der persönlichen Reflexion. Er ersetzt keine ärztliche, psychologische oder finanzielle Beratung.'",
  "E.nombre = E.nombre || 'Anna';",
 ]
+T['pt'] = [
+ '<html lang="pt-PT">',
+ '<title>Teste de Vidas Passadas — Teste Gratuito</title>',
+ '>Contacto</a>', '>Política de Privacidade</a>', '>Termos de Utilização</a>', '>QUERO A MINHA LEITURA</a>',
+ '<template id="vsl-template"></template>',
+ "MARCA          : 'Vidas Passadas'", "EMPRESA        : 'Vidas Passadas'",
+ 'PRECIO         : 15.90,',
+ 'PRECIO_TACHADO : 338,           /* stack del VSL PT: 247 + 27 + 37 + 27 = 338 EUR · 17 USD = 15,90 EUR */',
+ 'SEGUNDOS_OFERTA: ' + SEG + ',           /* = el 7:30 del VSL argentino, misma frase en el VSL portugués */',
+ "function pesos(n){ return n.toLocaleString('pt-PT', { minimumFractionDigits: (n % 1 ? 2 : 0), maximumFractionDigits: 2 }) + ' €'; }",
+ "var ahorro = Math.round((CONFIG.PRECIO_TACHADO - CONFIG.PRECIO) * 100) / 100;",
+ "var f  = String(E.dia).padStart(2,'0') + '/' + String(E.mes + 1).padStart(2,'0') + '/' + E.anio;",
+ "['Janeiro','Fevereiro','Março','Abril','Maio','Junho','Julho','Agosto','Setembro','Outubro','Novembro','Dezembro']",
+ 'data-back>← Voltar</button>', "'Passo ' + paso + ' de ' + TOTAL_PREG",
+ '<span class="badge">TESTE GRATUITO</span>',
+ 'Descobre <b>quem foste</b> numa <em>vida passada</em>',
+ 'Responde a 7 perguntas rápidas. Os teus <strong>números</strong> mostram quem foste — e porque é que isso explica tanto do que te acontece hoje.',
+ '<p class="sosTxt">És:</p>', '<div class="lb">MULHER</div>', '<div class="lb">HOMEM</div>',
+ '⏱ Demora menos de 2 minutos · 🔒 100% anónimo',
+ "var est = { 0:'Inverno', 3:'Primavera', 6:'Verão', 9:'Outono' };",
+ "var lbl = { 0:'Janeiro – Março', 3:'Abril – Junho', 6:'Julho – Setembro', 9:'Outubro – Dezembro' };",
+ "titulo('Em que <em>mês</em> nasceste?')", "titulo('E em que <em>dia</em>?')",
+ "titulo('Em que <em>década</em> nasceste?')", "titulo('E em que <em>ano</em>?')",
+ "g('Casada ou numa relação','Casado ou numa relação')", "g('Separada','Separado')", "g('Viúva','Viúvo')", "g('Solteira','Solteiro')",
+ "titulo('Hoje <em>estás</em>:')",
+ "[['💰','Dinheiro'], ['❤️','Amor'], ['🌿','Saúde'], ['🧘','Paz e felicidade']]",
+ "titulo('Que área da tua vida parece <em>emperrar</em> sempre no mesmo ponto?')",
+ "['🌀','Cai no último momento']", "['⚡','Surge um imprevisto']", "['🤝','Acaba nas mãos de outra pessoa']",
+ "g('Sou eu própria que travo','Sou eu próprio que travo')",
+ "titulo('Quando algo bom está prestes a <em>correr bem</em>, o que costuma acontecer?')",
+ "titulo('Qual é o teu <em>nome</em>?')",
+ 'A tua leitura é feita com o teu nome e a tua data de nascimento. Nada mais.',
+ 'placeholder="Escreve o teu nome"', '>TOCA PARA CONTINUAR</button>',
+ "A analisar as tuas respostas, ",
+ 'A reduzir a tua data de nascimento', 'A cruzar o teu número com o teu nome', 'A procurar o padrão que se repete', 'A abrir o teu registo de vida passada',
+ '<div class="resKick">Vida passada de</div>',
+ '<i>O teu caminho</i>', '<i>O teu dia</i>', '<i>O teu número kármico</i>',
+ 'Dois dos teus três números já estão à vista. O terceiro — o que trazes de antes — abre-se na leitura.',
+ 'A tua dívida já foi encontrada',
+ "'<h3 class=\"ofTit\">O <em>Ritual de Saldo Kármico</em> de ' + esc(E.nombre) + '</h3>'",
+ "<b>Ritual de Saldo Kármico</b>: passo a passo, procuras com o Elias as vidas que deixaram uma dívida e fechas cada uma delas, uma a uma.' + val(247)",
+ "<b>O teu Mapa das Vidas Passadas</b>: o teu número kármico, o nome que tiveste noutra vida, porque é que a dívida volta sempre quando se trata de ' + esc(areaTxt()) + ' e como a fechar.'",
+ "<b>Presente 1 · O Alívio da Primeira Noite</b>: um áudio para ouvires hoje mesmo, antes de adormecer.' + val(27)",
+ "<b>Presente 2 · O Mapa dos Vínculos Kármicos</b>: quem da tua família carrega contigo uma dívida antiga.' + val(37)",
+ "<b>Presente 3 · O Calendário dos teus Dias de Maior Força</b>: o ano inteiro, calculado a partir da tua data.' + val(27)",
+ '<div class="kk">Dentro do teu Mapa</div>', '<h4>O teu retrato de vida passada</h4>',
+ 'Revela-se com o teu Mapa, junto com o teu nome de outra vida',
+ "'<div class=\"vtot\">Valor total: <s>'",
+ "'<span class=\"ahorro\">Poupas ' + pesos(ahorro) + ' · −' + off + '%</span>'",
+ "'<div class=\"cuotas\"><b>Pagamento único</b> · menos do que um jantar fora</div>'",
+ '>QUERO O MEU RITUAL DE SALDO</a>',
+ '<span>⚡ Áudio na hora</span><span>🔒 Pagamento seguro</span><span>↩️ Garantia de 30 dias</span>',
+ 'font-size="10.5" letter-spacing="1.2" fill="url(#sg)">DIAS</text>', 'fill="#A99CC4">GARANTIA</text>',
+ '<p><b>Garantia de aperto de mão.</b> Se em qualquer momento dos <b>30 dias</b> sentires que não é para ti, escreve-nos e devolvemos-te cada cêntimo. Sem perguntas. E os três presentes ficam contigo na mesma.</p>',
+ "'Pagamento único · Sem subscrição · O áudio chega-te na hora e o teu Mapa, por e-mail, em até 24 horas</p>'",
+ "(n ? 'Valor: ' + pesos(n) : 'Incluído')",
+ "['dinheiro','amor','saúde','paz interior']",
+ "'<div class=\"tag\">A tua leitura em vídeo</div>'",
+ "'<p>O vídeo aparece já a seguir.</p>'",
+ "av.innerHTML = '';",
+ "'. Todos os direitos reservados.<br>'",
+ "'Este teste é de entretenimento e acompanhamento pessoal. Não substitui aconselhamento médico, psicológico nem financeiro.'",
+ "E.nombre = E.nombre || 'Ana';",
+]
 assert len(K) == len(T[L]), (len(K), len(T[L]))
 falta = [a[:90] for a in K if a not in s]
 assert not falta, 'NO ESTÁN: ' + repr(falta)
@@ -341,7 +406,7 @@ if len(sys.argv) > 2 and sys.argv[2] != '-':
     s = s.replace('<template id="vsl-template"></template>', '<template id="vsl-template">' + ifr + '</template>')
 vis = re.sub(r'data:[^"\')]+', '', s)
 vis = re.sub(r'/\*.*?\*/', '', vis, flags=re.S)
-for w in ['Volver', 'Paso ', 'naciste', 'Ritual de Saldo', 'cuotas de', 'Regalo ', 'Mapa de', 'Tocá', 'Escribí', 'Mercado Pago', 'GRATIS', ' vos ', 'Elías' if L == 'hu' else 'zzz']:
+for w in ['Volver', 'Paso ', 'naciste' if L != 'pt' else 'zzz', 'Ritual de Saldo' if L != 'pt' else 'zzz', 'cuotas de', 'Regalo ', 'Mapa de', 'Tocá', 'Escribí', 'Mercado Pago', 'GRATIS', ' vos ', 'Elías' if L in ('hu', 'pt') else 'zzz']:
     assert w not in vis, 'QUEDÓ: ' + w
 os.makedirs(os.path.dirname(OUT), exist_ok=True)
 open(OUT, 'w', encoding='utf-8').write(s)

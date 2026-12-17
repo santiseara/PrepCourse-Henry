@@ -21,8 +21,9 @@
 ## Estado (17/12/2026)
 - ✅ Quiz, ebooks, regalos, pospagos, Presente 1, 4 fotos, ads 2-5 montados y controlados.
 - ✅ VSL: voz, 44 placas en PT, línea de tiempo (294 anclas), subtítulos (912 bloques), audio del avatar en 2 partes.
-- ⏳ HeyGen (Avatar 6 Estándar 720p, cuenta Ebooks): ads 1 y 6, y las 2 partes del VSL («VA FR Elias Varela VSL») renderizando. Después: `montar_pt.py 1` y `6`; en `vsl/plan/` guardar `heygen_parte1/2.mp4` y correr `avatar_armar.py`, `render_fr.py <carpeta>` y `ctrl_final.py`.
-- ⏳ Subir los 10 ads a Drive: *Test de vida pasada / ADS PORTUGAL*.
+- ✅ Ads 1-5 y las 4 fotos montados y en Drive: *Test de vida pasada / ADS PORTUGAL* (videos recomprimidos a ~9,3 MB).
+- ⛔ **HeyGen sin créditos (17/12, quedan 8):** otra sesión (Retrato del Amor PT, «chama gémea») gastó la cuenta Ebooks. Faltan el **ad 6** (24 créditos, `ads-pt-1217/v6.mp3`, avatar «VP FR v6 hombre living») y las **2 partes del VSL** (~155 créditos, `vsl_parte1.mp3` / `vsl_parte2.mp3`, avatar «VA FR Elias Varela VSL»). Los borradores viejos quedaron en «Borrador» sin generarse.
+- Después: `montar_pt.py 6`; en `vsl/plan/` guardar `heygen_parte1/2.mp4` y correr `avatar_armar.py`, `render_fr.py <carpeta>` y `ctrl_final.py`; subir el ad 6 al Drive.
 - ⏳ Santiago: subir el VSL a Panda y pasar el embed; avisar cuándo armar la tienda.
 
 ## Lecciones
@@ -31,6 +32,7 @@
 - **TTS que se corta:** una parte salió con 33 s de silencio y sin el último párrafo (ratio whisper 0,77): se regenera.
 - **Audio de relajación:** las pausas cortas (< 0,5 s, las comas) quedan como vienen; las de frase pasan a 1,6 s y las de párrafo a 3,4 s. Con eso dura lo mismo que el alemán.
 - **HeyGen lento:** cuando la biblioteca de avatares no carga, el creador (`/avatar-video/new` → desplegable → «Todos los avatares» → buscador) sí anda. Un render que queda en «Borrador» con el botón «Generar» activo y sin audio nunca se generó: hay que volver a mandarlo. Si el botón está gris, está procesando.
+- **Antes de generar, mirar «Este video usará N créditos / Te quedan M»** en el paso Entrega: si no alcanza, HeyGen deja el borrador colgado en «Borrador» sin avisar.
 - **Bajar de HeyGen:** en la página del video se toma el `src` del `<video>` y se guarda con un `<a download>`.
 
 ## Preguntas abiertas

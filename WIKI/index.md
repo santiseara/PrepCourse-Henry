@@ -213,7 +213,7 @@
 - 🆕 [[vidas-pasadas-vsl]] — **el VSL de esa oferta, MONTADO.** `VSL-VIDAS-PASADAS.mp4`, **14:28**, 720x1280: guion argentino de 2.963 palabras, voz Orus, avatar **Elías Varela** en **Avatar IV**, 115 imágenes de b-roll, 44 placas y 169 cortes. Faltan los subtítulos, el embed en el quiz y alinear la oferta. Todo en `~/Desktop/Vidas Pasadas/vsl/` — palabra clave: **VIDAS PASADAS**.
 - 🆕 [[vidas-pasadas-en-hu]] — **Vidas Pasadas en inglés (US$ 17,90) y húngaro (5 990 Ft).** Quiz + VSL, mismo molde que el francés; en húngaro Elías = Varga Gábor. Palabra clave: **PAST LIVES**.
 - 🆕 [[vidas-pasadas-pl]] — **Vidas Pasadas en polaco (66,90 zł).** Tienda publicada con quiz, VSL, 3 ebooks y 4 pospagos activos; 10 ads listos. Faltan cobro, pixel y el audio del Prezent 1. Palabra clave: **POPRZEDNIE**.
-- 🆕 [[vidas-pasadas-de]] — **Vidas Pasadas en alemán (14,90 €, a confirmar).** Quiz, VSL de 14:55, 10 ads, producto con audio y 4 pospagos terminados. Faltan el embed de Panda y la tienda. Palabra clave: **FRUEHERE LEBEN**.
+- 🆕 [[vidas-pasadas-de]] — **Vidas Pasadas en alemán (14,90 €).** Tienda `fruehere-leben.impultienda.ar` publicada con quiz, producto, audio y embudo 4 UP + 4 DS activo; 10 ads. Faltan cobro, pixel y embed de Panda. Palabra clave: **FRUEHERE LEBEN**.
 - 🆕 [[vies-anterieures-fr]] — **Vidas Pasadas en francés (Francia), 1:1.** Quiz, VSL de 10:55 (montaje del argentino trasladado por oraciones, avatar solo en sus ventanas), ebooks y tienda `ta-vie-anterieure`. 14,90 €. Palabra clave: **VIES ANTERIEURES**.
 
 - [[lunar-spell]] — ritual de amor del hilo rojo en inglés: análisis de 640 ads y 10 ads de testeo (LUNAR)

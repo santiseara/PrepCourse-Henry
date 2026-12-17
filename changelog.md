@@ -1,3 +1,7 @@
+## 2026-12-16 — Vidas Pasadas DE: tienda creada
+- `fruehere-leben.impultienda.ar`: quiz, principal, 3 regalos (audio incluido), 4 upsells + 4 downsells activos y probados en demo. Ruletas a 40 / 40 / 28 / 50 %.
+- Faltan (Santiago): cobro en dólares o multidivisa, pixel y embed de Panda. WIKI: `vidas-pasadas-de.md`, `index.md`.
+
 ## 2026-12-16 — Vidas Pasadas DE: embudo y 10 ads (FRUEHERE LEBEN)
 - Quiz, VSL de 14:55, 10 anuncios (Drive *ADS ALEMANIA*), 3 PDF + audio y 4 pospagos (páginas, libros y tapas). Faltan embed de Panda y tienda.
 - WIKI: `vidas-pasadas-de.md` nuevo, `index.md`.

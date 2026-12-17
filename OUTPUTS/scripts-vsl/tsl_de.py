@@ -19,10 +19,17 @@ for n in DS_DE:
      ('One payment · only on this screen','Einmalige Zahlung · nur auf dieser Seite'),('Yes, I want it for {price}','Ja, ich nehme es'),
      ('🔒 Charged to the same card, nothing to re-enter','🔒 Von derselben Karte, ohne erneute Eingabe'),
      ("', the highest value on the wheel.'","', der höchste Wert auf dem Rad.'"),("' Valid only on this screen.'","' Gilt nur auf dieser Seite.'"),("GANA + '% off'","GANA + ' % Rabatt'")]).replace('Step ','Schritt ').replace('lang="en"','lang="de"')
-    guardar(f'DS{n}',chico(cuerpo(h,*DS_DE[n])))
+    h=chico(cuerpo(h,*DS_DE[n]))
+    # el % que canta la ruleta = descuento real en US$ (59,90>35,90 · 39,90>23,90 · 20,90>14,90 · 59,90>29,90)
+    g={1:40,2:40,3:28,4:50}[n]; otro={1:'5',2:'50'}.get(n)
+    if otro: assert h.count('>40%<')==1; h=h.replace('>40%<',f'>{otro}%<') if n==1 else h.replace('>40%<','>@@%<')
+    if g!=50: assert h.count('>50%<')==1; h=h.replace('>50%<',f'>{g}%<').replace('GANA = 50',f'GANA = {g}')
+    h=h.replace('>@@%<','>50%<')
+    if n==1: h=h.replace('MAX = 50','MAX = 40')
+    guardar(f'DS{n}',h)
 for f in sorted(os.listdir(SAL)):
     h=open(f'{SAL}/{f}').read(); tx=re.sub(r'<style.*?</style>','',h,flags=re.S)
-    if f[0]=='D': assert 'GANA = 50' in h and '>50%<' in h and h.count('data-pp-accept')==1 and tx.count('{price}')==1,f
+    if f[0]=='D': g={'1':40,'2':40,'3':28,'4':50}[f[2]]; assert f'GANA = {g}' in h and f'>{g}%<' in h and h.count('data-pp-accept')==1 and tx.count('{price}')==1,f
     vis=re.sub(r'<script.*?</script>|<[^>]+>',' ',tx,flags=re.S)
     bad=re.findall(r'\b(?:the|your|wheel|Yes|Step|Tak|Nie|twoj\w*|się|compra|para|Purchase)\b',vis); assert not bad and 'TACHADO' not in h,(f,bad)
 print('OK')

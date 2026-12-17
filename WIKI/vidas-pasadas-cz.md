@@ -35,3 +35,11 @@
 
 ## Relacionado
 [[vidas-pasadas]] · [[vidas-pasadas-pt]] · [[vidas-pasadas-de]] · [[quizzes-reglas-de-armado]] · [[vsl-reglas-de-armado]]
+
+## Estado 17/12 tarde (palabra clave MINULE ZIVOTY)
+- ✅ Voces todas en AI Studio, cuenta de Juan Piñeiro (3.8 Flash): VSL `checo/.taller/vsl/voz/web/vpCZ_W0..W8.wav`; ads `ads/voz/` (crudo) y `ads/voz/fin/` (×1,2); Dárek 1 `producto/audio/aA..aC.wav`.
+- ✅ HeyGen ads (cuenta de Santiago, avatares «BR-AR V1..V6»): `ads/hg/*.mp4`, 139 créditos (v3s salió en Pro por un doble clic: 29).
+- ✅ Fotos 07-10 en `checo/anuncios/` (`ads/fotos_cz.py`). Descripción: `OUTPUTS/2026-12-17-descripcion-ads-vidas-pasadas-CZ.md`.
+- ⏳ En curso (agentes, verificar al retomar): montaje de ads (`ads/montar_cz.py` → `checo/anuncios/VP-CZ-01..06`); plan del VSL en `vsl/plan/` + Dárek 1 MP3/MP4; tienda copiada de la PT (`minule-zivoty`).
+- Falta: avatar del VSL en HeyGen («AR-VP Elias Varela numerologo», audios `checo/heygen-pendiente/audio VSL parte 1/2.mp3`), render final del VSL, Drive (ADS CHEQUIA), embed de Panda → `build_idioma.py cs`.
+- Lección: en HeyGen, «Siguiente: Entrega» no avanza hasta terminar de transcribir; un segundo clic cae en «Generar video» con el modelo por defecto (Pro). Esperar a que se habilite, un solo clic, y confirmar «Avatar 6 · Estándar» antes de generar.

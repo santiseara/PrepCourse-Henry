@@ -1,3 +1,6 @@
+## 2026-12-17 — Vidas Pasadas PT terminado
+- VSL de 12:50 y ad 6 renderizados en la cuenta de HeyGen de Santiago (la Ebooks se quedó sin créditos). 10 ads en Drive (ADS PORTUGAL). Falta el embed de Panda y la orden para la tienda.
+
 ## 2026-12-17 — Vidas Pasadas PT (en curso)
 - Embudo completo en portugués de Portugal a 15,90 €: quiz, ebooks, 3 regalos (audio de 10:17), 4 pospagos con sus TSL, 4 fotos y ads 2-5 montados.
 - VSL: voz, placas, línea de tiempo y subtítulos listos; avatar renderizando en HeyGen. Ads 1 y 6 renderizando.

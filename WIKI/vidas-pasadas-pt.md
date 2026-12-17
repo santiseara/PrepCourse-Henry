@@ -19,14 +19,12 @@
 - Scripts: `OUTPUTS/scripts-quiz/vidas-pasadas/ads-pt-1217/` (MP3 de los ads y del avatar del VSL), `ebooks-pt/`; taller en `portugues/.taller/` (`chk_pt.py`, `ads/montar_pt.py`, `vsl/plan/`).
 
 ## Estado (17/12/2026)
-- ✅ Quiz, ebooks, regalos, pospagos, Presente 1, 4 fotos, ads 2-5 montados y controlados.
-- ✅ VSL: voz, 44 placas en PT, línea de tiempo (294 anclas), subtítulos (912 bloques), audio del avatar en 2 partes.
-- ✅ Ads 1-5 y las 4 fotos montados y en Drive: *Test de vida pasada / ADS PORTUGAL* (videos recomprimidos a ~9,3 MB).
-- ⛔ **HeyGen sin créditos (17/12, quedan 8):** otra sesión (Retrato del Amor PT, «chama gémea») gastó la cuenta Ebooks. Faltan el **ad 6** (24 créditos, `ads-pt-1217/v6.mp3`, avatar «VP FR v6 hombre living») y las **2 partes del VSL** (~155 créditos, `vsl_parte1.mp3` / `vsl_parte2.mp3`, avatar «VA FR Elias Varela VSL»). Los borradores viejos quedaron en «Borrador» sin generarse.
-- **17/12: Santiago pasa lo que falta a su otra cuenta de HeyGen (la de searasantiago58)** y avisa cuando tenga créditos. Todo lo necesario está en `portugues/heygen-pendiente/`: las 2 fotos de avatar (ad 6 y Elías, la foto exacta del avatar del VSL) y los 3 audios. En esa cuenta hay que crear los 2 avatares de foto y renderizar con Avatar 6 Estándar 720p. Los 6 videos ya hechos están en `.taller/ads/hg/`.
-- **Lanzados en la cuenta de Santiago** (17/12): VSL parte 1 `5d206e163b6c4bf4944dbad48c6414c8` y parte 2 `b14303a12af74f2aafa29560710c05ff` con «AR-VP Elias Varela numerologo» (misma foto); ad 6 `3ac3f744aa244616bb201c77120f5014` con «BR-AR V6 hombre living». Bajar de `app.heygen.com/avatar-video/<id>`.
-- Después: `montar_pt.py 6`; en `vsl/plan/` guardar `heygen_parte1/2.mp4` y correr `avatar_armar.py`, `render_fr.py <carpeta>` y `ctrl_final.py`; subir el ad 6 al Drive.
-- ⏳ Santiago: subir el VSL a Panda y pasar el embed; avisar cuándo armar la tienda.
+- ✅ **Todo terminado.** Quiz, ebooks, regalos (audio de 10:17), pospagos y sus TSL.
+- ✅ **10 ads** en `anuncios/` y en Drive: *Test de vida pasada / ADS PORTUGAL* (videos recomprimidos a ~9,3 MB para subir).
+- ✅ **VSL** `vsl/VSL-VIDAS-PASSADAS.mp4`: 12:50, 720x1280. Labios con desfase 0 en los 14 puntos medidos; subtítulos verificados (las 2 diferencias del control eran errores del whisper chico).
+- Los ads 1-5 se renderizaron en la cuenta Ebooks; el ad 6 y el avatar del VSL, en la **cuenta de Santiago** (searasantiago58), que ya tenía los mismos avatares: «AR-VP Elias Varela numerologo» y «BR-AR V6 hombre living». Los 2 VSL costaron 80 + 75 créditos y el ad 6, 24.
+- ⏳ **Santiago:** subir el VSL a Panda y pasar el embed → `python3 build_idioma.py pt <iframe.txt> 672`.
+- ⏳ **Tienda:** se arma cuando Santiago avise.
 
 ## Lecciones
 - **Cuota de AI Studio:** el 3.8 Flash y el 3.8 Flash Lite se agotaron el 17/12. El 2.5 Flash Preview TTS (Orus, hombre, pt-PT 10/10) **no transmite por WebAudio**: deja el WAV en el `<audio>` como data URL, así que hay que bajarlo de ahí. Además tiene 3 cuadros de texto (Scene, Sample Context, Text) y el texto va en el último.

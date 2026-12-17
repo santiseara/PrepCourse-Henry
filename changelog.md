@@ -1,3 +1,7 @@
+## 2026-12-17 — Retrato del Amor PT: pospagos
+- Tienda `o-retrato-do-amor`: 4 upsells TSL + 4 downsells con ruleta (tabla internacional US$ 59,90/39,90/20,90/59,90 → 35,90/23,90/14,90/29,90), PDFs propios en portugués, embudo Activo y probado en demo.
+- Regla nueva de Santiago: en ofertas validadas los pospagos van SIEMPRE (memoria `pospagos-siempre-en-validadas`).
+
 ## 2026-12-17 — Vidas Pasadas CZ (arranque)
 - Quiz en checo a 409 Kč (US$ 17,90 × 22,869), tachado 8 260 Kč; `build_idioma.py` suma el idioma `cs`.
 - Guiones de los 10 ads y del VSL en checo (con el español). WIKI: `vidas-pasadas-cz.md` (nueva), `index.md`.

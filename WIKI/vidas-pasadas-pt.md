@@ -24,6 +24,7 @@
 - ✅ Ads 1-5 y las 4 fotos montados y en Drive: *Test de vida pasada / ADS PORTUGAL* (videos recomprimidos a ~9,3 MB).
 - ⛔ **HeyGen sin créditos (17/12, quedan 8):** otra sesión (Retrato del Amor PT, «chama gémea») gastó la cuenta Ebooks. Faltan el **ad 6** (24 créditos, `ads-pt-1217/v6.mp3`, avatar «VP FR v6 hombre living») y las **2 partes del VSL** (~155 créditos, `vsl_parte1.mp3` / `vsl_parte2.mp3`, avatar «VA FR Elias Varela VSL»). Los borradores viejos quedaron en «Borrador» sin generarse.
 - **17/12: Santiago pasa lo que falta a su otra cuenta de HeyGen (la de searasantiago58)** y avisa cuando tenga créditos. Todo lo necesario está en `portugues/heygen-pendiente/`: las 2 fotos de avatar (ad 6 y Elías, la foto exacta del avatar del VSL) y los 3 audios. En esa cuenta hay que crear los 2 avatares de foto y renderizar con Avatar 6 Estándar 720p. Los 6 videos ya hechos están en `.taller/ads/hg/`.
+- **Lanzados en la cuenta de Santiago** (17/12): VSL parte 1 `5d206e163b6c4bf4944dbad48c6414c8` y parte 2 `b14303a12af74f2aafa29560710c05ff` con «AR-VP Elias Varela numerologo» (misma foto); ad 6 `3ac3f744aa244616bb201c77120f5014` con «BR-AR V6 hombre living». Bajar de `app.heygen.com/avatar-video/<id>`.
 - Después: `montar_pt.py 6`; en `vsl/plan/` guardar `heygen_parte1/2.mp4` y correr `avatar_armar.py`, `render_fr.py <carpeta>` y `ctrl_final.py`; subir el ad 6 al Drive.
 - ⏳ Santiago: subir el VSL a Panda y pasar el embed; avisar cuándo armar la tienda.
 

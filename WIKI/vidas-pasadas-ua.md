@@ -21,12 +21,13 @@
 - ✅ Quiz en ucraniano (sin VSL de Panda todavía).
 - ✅ 10 ads montados y en Drive *Test de vida pasada / ADS UCRANIA* (videos a ~9,3 MB por Drive web).
 - ✅ Ebooks, Подарунок 1, PDFs de pospagos y 8 páginas TSL.
-- ⏳ VSL: voz, timeline, placas y subtítulos hechos; avatar en HeyGen (2 partes).
-- ⏳ Tienda `mynuli-zhyttia.impultienda.ar` «🇺🇦 (VP) Минулі життя» (copiada de la checa): quiz, nombre, idioma, principal y Подарунок 1 hechos; faltan regalos 2-3, link del regalo 1, 4 pospagos y 8 páginas TSL.
+- ✅ VSL `vsl/VSL-MYNULI-ZHYTTIA.mp4` (14:10, 151 MB): control final con labios 0 cuadros en 15 puntos, voz 0 ms, subtítulos 14/15 (el único «falso» es whisper escribiendo «1790» en cifras). La oferta («Під цим відео є кнопка») arranca a los **731 s**.
+- ✅ Tienda `mynuli-zhyttia.impultienda.ar` «🇺🇦 (VP) Минулі життя» (copiada de la checa): quiz, idioma, los 8 productos en ucraniano (título, descripción, tapa, PDF; el PDF del principal se comparó byte por byte), Подарунок 1 como link externo al MP4 de Recursos, las 8 páginas TSL pegadas y verificadas, página de gracias en ucraniano (sin el aviso fijo en castellano «Revisá tu bandeja»). Embudo **Activo**, probado en el demo por la rama de rechazo: ruletas 60→36, 40→24, 21→15, 60→30.
 - Falta (de Santiago): subir el VSL a Panda y pasar el embed; cobro y pixel.
 
 ## Preguntas abiertas
-- Segundo de la oferta para el quiz (`build_idioma.py uk … <seg>`): se mide en el VSL final, en «Сьогодні це сімсот дев’яносто дев’ять гривень» (~12:07 del master).
+- Segundo de la oferta para el quiz: **731** → `build_idioma.py uk <iframe.txt> 731` cuando Santiago pase el embed de Panda, y repegar el quiz.
+- Precios de pospagos heredados de la checa: US$ 60 / 40 / 21 / 60 (no 59,90 / 39,90 / 20,90 / 59,90).
 
 ## Relacionado
 [[vidas-pasadas]] · [[vidas-pasadas-cz]] · [[vidas-pasadas-pt]] · [[retrato-del-amor]] · [[quizzes-reglas-de-armado]]

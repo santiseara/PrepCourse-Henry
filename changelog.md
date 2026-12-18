@@ -1,3 +1,7 @@
+## 2026-12-18 — Vidas Pasadas UA terminada (salvo Panda, cobro y pixel)
+- VSL renderizado y controlado (oferta a 731 s). Tienda mynuli-zhyttia: 8 productos, 8 páginas TSL, página de gracias en ucraniano, embudo activo y probado en demo.
+- WIKI: `vidas-pasadas-ua.md` (estado), `embudo-vsl-post-pago.md` (cargar páginas por input de archivos; página de gracias; tapa y PDF por tarjeta).
+
 ## 2026-12-18 — Vidas Pasadas UA (en curso)
 - Quiz UA (799 грн), 10 ads montados y en Drive (ADS UCRANIA), Подарунок 1, ebooks y pospagos con «колектор», VSL armándose, tienda mynuli-zhyttia copiada de la checa (a medio cargar).
 - WIKI: `vidas-pasadas-ua.md` (nueva), `index.md`. Outputs: ads, guion VSL y descripción UA.

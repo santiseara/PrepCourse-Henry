@@ -1,3 +1,7 @@
+## 2026-12-18 — Vidas Pasadas UA (en curso)
+- Quiz UA (799 грн), 10 ads montados y en Drive (ADS UCRANIA), Подарунок 1, ebooks y pospagos con «колектор», VSL armándose, tienda mynuli-zhyttia copiada de la checa (a medio cargar).
+- WIKI: `vidas-pasadas-ua.md` (nueva), `index.md`. Outputs: ads, guion VSL y descripción UA.
+
 ## 2026-12-18 — Reglas: nombre de tienda «🇺🇦 (RA) Nombre» y tienda sin esperar
 - `WIKI/quizzes-reglas-de-armado.md`.
 

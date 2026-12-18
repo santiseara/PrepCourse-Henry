@@ -1239,6 +1239,10 @@ Santiago: *"El emoji de las baterías se ve muy mal."* Eran las opciones de nive
 - Ya usados: EN *Martha Rivers* · PT *Marta Rios* · UA *Марта Потоцька* (de «потік», arroyo).
 - Va igual en el quiz, en las voces, en los ads, en los ebooks y en los pospagos.
 
+## ⛔ 2026-12-18 · Nombre de la tienda y tienda sin esperar (REGLA FIJA)
+- *"cuando crees la tienda, la nomenclatura es bandera del país y al lado entre paréntesis las siglas de la oferta, y después el nombre de la tienda"* → **`🇺🇦 (RA) Портрет кохання`** (RA = Retrato del Amor, VP = Vidas Pasadas…). Checkout y pestaña sin bandera ni siglas.
+- *"Cuando termines todo ya podés crear la tienda… no esperes que te lo diga, porque tenemos ilimitadas"* → la tienda (quiz + ebooks + pospagos) se crea sola al final de cada oferta nueva.
+
 ## Registro de correcciones
 | Fecha | Quiz | Corrección | Regla |
 |---|---|---|---|

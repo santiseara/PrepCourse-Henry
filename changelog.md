@@ -1,3 +1,6 @@
+## 2026-12-18 — Reglas: nombre de tienda «🇺🇦 (RA) Nombre» y tienda sin esperar
+- `WIKI/quizzes-reglas-de-armado.md`.
+
 ## 2026-12-18 — Retrato del Amor UA (en curso)
 - Quiz traducido al ucraniano (799 грн), fuentes cirílicas, hoja en Caveat, 10 guiones + voces del quiz revisados por juez nativo; `OUTPUTS/2026-12-18-guiones-retrato-del-amor-UA.md`.
 - WIKI: sección 🇺🇦 en `retrato-del-amor.md`. HeyGen pasa a Avatar IV 720p (cuenta searasantiago58).

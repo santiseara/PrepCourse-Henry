@@ -1,3 +1,6 @@
+## 2026-12-18 — Regla fija: nombre de los ads = 2 primeras frases del hook
+- `guiones-y-anuncios.md`: nueva sección de nombres de archivo. Aplicada a EM01-EM10 PT (local y Drive «EMERGENCY MUNDO / ADS PORTUGUES»).
+
 ## 2026-12-18 — Molde fijo de descripción de ads de Vidas Pasadas
 - WIKI `vidas-pasadas.md`: texto molde (HU, Varga Gábor) que se traduce a cada idioma; versión UA rehecha fiel al molde.
 

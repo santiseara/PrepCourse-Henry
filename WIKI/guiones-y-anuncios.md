@@ -614,6 +614,12 @@ Avatar V):
 - 🐞 **Un render se puede colgar en 99 %**: uno de los seis tardó 25 minutos contra los 5 de los otros. Antes de
   relanzarlo (y pagar dos veces) conviene recargar la página: el mío había terminado y el cartel estaba viejo.
 
+## 🏷️ Nombre de los archivos de los ads (REGLA FIJA, 18/12/2026)
+- Todo ad terminado se llama **`<código> - <las 2 primeras frases del hook>.mp4`**, en el idioma del ad. Ej.: `EM03 - O livro diz uma coisa. A aplicação diz outra.mp4`.
+- Va igual en la carpeta local y en Drive. Si ya están subidos, se renombran en Drive web (clic derecho → Cambiar nombre o ⌥⌘E): el conector no puede editar archivos subidos desde la web.
+- Si la 2.ª frase es una sola palabra («Um.»), se le suma lo que sigue para que se entienda. Los «:» y «/» pasan a « - ».
+- *Pedido de Santiago:* «Poneme de nomenclatura a los ads las primeras 2 frases del hook, siempre».
+
 ## 🔁 Variación real (ver [[angulos-publicitarios]])
 - Una variable cuenta solo si cambia el hook, el mecanismo, el ángulo, la objeción, la emoción, el nivel de conciencia o la forma de presentar el producto. Cambiar palabras no cuenta.
 - Proporción: 90% variables del ganador y 10% ángulos nuevos, con ángulos totalmente nuevos 2 o 3 veces por semana.

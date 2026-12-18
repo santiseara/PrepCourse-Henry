@@ -367,3 +367,21 @@
 - **HeyGen (18/12):** los 10 en **Avatar IV 720p** (≈17-26 créditos c/u, cuenta searasantiago58, 359 créditos al empezar). El panel «Modelo de avatar» arranca en **Avatar 6 · Pro 1080p** en cada video: hay que elegir Avatar IV + 720p **cada vez** y verificar el costo antes de «Generar». Los renders se bajan por el **conector de HeyGen** (`get_video` → `curl` al `video_url`), sin pasar por el navegador. IDs en `.taller-uk/heygen/ids.txt`.
 - ✅ **Tienda `portret-kokhannia.impultienda.ar`** («🇺🇦 (RA) Портрет кохання», checkout/pestaña «Портрет кохання», idioma Українська), **copiada de la checa** con «Copiar una tienda que ya tengo» (USD). Después de copiar: quiz UA pegado (input de archivo + setter nativo), 8 productos renombrados con descripción UA y precios exactos (la copia redondea: 60/40/21/60 y bonos ×100 → corregidos a 59,90/39,90/20,90/59,90 tachados ×2, bonos 16,90/11,90/9,90), PDFs checos removidos y principal + 3 bonos + UP4 regenerados por la IA de Impul (Editorial), UP1-3 con los PDFs UA (`uk/pospagos_pdf/`) y tapas nuevas con título en ucraniano. Embudo `6f918e15…` **ACTIVO**: las 8 páginas UA (`uk/pospagos_html/`), DS con $ Off 24/16/6/30 verificados, gracias «Покупку завершено!». Verificado en vivo: `lang=uk`, 0 imágenes rotas, `/checkout` a US$ 17.90 con los bonos en ucraniano. Falta (de Santiago): cobro multidivisa, pixel y dominio.
 - ✅ **10 ads UA** (`~/Desktop/retrato-del-amor/ucraniano/anuncios/RETRATO-UA-01..10`, 59-95 s): sincronía 0 ms de audio y ≤1 cuadro; copias de ~9,3 MB en Drive **ADS UCRANIANO**. El conector de Drive rechaza ~9 MB (HTTP 413): se suben por Drive web, **un `<input>` nuevo por archivo** (Nuevo → Subir archivo cada vez; reusar el input no dispara la carga). Los 8 ebooks quedaron «Listo» con tapas UA (en la grilla las tapas pueden verse en blanco hasta recargar).
+
+
+## 📝 Descripción de los anuncios — molde fijo para todos los idiomas (18/12/2026)
+- **Regla de Santiago (18/12):** cuando pida «la descripción de los anuncios» de Retrato en otro idioma, se entrega **siempre este mismo texto** traducido a ese idioma, sin cambiar la estructura. La experta va con el nombre local del país (regla Marta Ríos a la local: HU = **Márta Rácz**, UA = **Марта Потоцька**, …), nunca «Marta Ríos».
+- **Molde (húngaro, tal como lo pasó él, con el nombre corregido):**
+
+```
+🔮 Van egy arc, akit még nem láttál.
+
+Márta Rácz vagyok, és évek óta vetek kártyát. A munkám kicsit olyan, mint egy rendőrségi fantomképrajzolóé: nem találok ki semmit, hanem abból állítok össze egy arcot, amit elmesélsz nekem.
+
+Ami megjelenik, nem csupán egy szép rajz, amit kitehetsz a falra. Hanem annak az embernek a portréja, aki már úton van feléd. Mellette a csillagjegyével, a magasságával és azzal a hónappal, amikor találkozni fogtok.
+
+🃏 Mindössze néhány egyszerű kérdésre kell válaszolnod, én pedig már rajzolok is, miközben válaszolsz.
+
+👉 Kattints ide, és fedezd fel annak az embernek az arcát, akit a sors neked szánt.
+```
+- Traducciones hechas: UA → `OUTPUTS/2026-12-18-descripcion-ads-retrato-UA.md`.

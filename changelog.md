@@ -1,3 +1,6 @@
+## 2026-12-18 — Molde fijo de descripción de ads de Retrato
+- WIKI `retrato-del-amor.md`: texto molde (HU, Márta Rácz) que se traduce a cada idioma; versión UA en OUTPUTS.
+
 ## 2026-12-18 — Emergency Medicine PT-PT: tienda, landing, pospagos y 10 ads
 - Tienda `medicina-de-urgencia-zero-duvidas` (copia de la FR): idioma pt-PT, 8 ebooks con título/descripción PT y PDFs regenerados por la IA de Impul (Editorial), landing traducida con 15 imágenes rehechas sin IA, 8 páginas TSL en PT, gracias en PT, embudo activo y probado.
 - Downsells pasados de $ Off a **50 %** (Impul + ruleta del HTML); la copia FR los traía en 24/16/6/30 y ruletas en 40 %.

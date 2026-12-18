@@ -23,6 +23,9 @@
   - La cuota de 3.8 se terminó en la cuenta de Juan a la 3.ª voz: el mismo modelo siguió en la cuenta de Santiago (`/u/1/`), con el mismo resultado de acento.
 - Montaje: `em_voz_pt.py` → `em_edit_pt.py` (+ `em_gfx_pt.py`, `em_planes_pt.json`), mismo b-roll plano por plano que EM01-EM10 (`portugues/.taller/match/mNN.json`, reconstruido por cuadros).
 
+### Descripción de los ads
+- Texto principal en PT-PT (traducido de la descripción US que pasó Santiago): `OUTPUTS/2026-12-18-descripcion-ads-emergency-medicine-PT.md`. Botón de Meta en PT-PT = «Saiba mais».
+
 ## Preguntas abiertas
 - Cobro y pixel de la tienda (Santiago).
 - Las páginas de protocolo rehechas en las imágenes 06-09 de la landing tienen dosis puestas a mano: conviene que las mire alguien del rubro.

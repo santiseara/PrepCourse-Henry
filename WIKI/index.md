@@ -229,6 +229,7 @@
 - 2026-12-14 · [Análisis ads Lunar Spell](../OUTPUTS/2026-12-14-analisis-ads-lunar-spell.md) · [10 ads EN](../OUTPUTS/2026-12-14-ads-lunar-spell-EN.md)
 - [Quiz CertiObra LATAM](../OUTPUTS/2026-12-14-quiz-certiobra-latam.html) — clon en español neutro, US$ 16,90 · ver [[certiobra]]
 - [2026-12-12 — Retrato del Amor: voces del quiz en inglés y húngaro](../OUTPUTS/2026-12-12-voces-retrato-del-amor-en-hu.md) — guiones del dibujo y del mensaje + estilo de voz · ver [[retrato-del-amor]]
+- [2026-12-18 · Descripción de los ads Emergency Medicine (EN original + PT-PT)](../OUTPUTS/2026-12-18-descripcion-ads-emergency-medicine-PT.md)
 - [2026-12-18 · Guiones Emergency Medicine PT (EM01-EM10 en portugués de Portugal)](../OUTPUTS/2026-12-18-guiones-emergency-medicine-PT.md)
 - [2026-12-13 · Guiones Emergency Medicine FR (EM01-EM10 en francés)](../OUTPUTS/2026-12-13-guiones-emergency-medicine-FR.md)
 - [2026-12-12 · VSL pospagos Retrato EN/HU](../OUTPUTS/2026-12-12-vsl-pospagos-retrato-en-hu.md) — 4 guiones molde Vidas Pasadas, inglés, húngaro y castellano

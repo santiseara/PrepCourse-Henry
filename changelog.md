@@ -1,3 +1,6 @@
+## 2026-12-18 — Molde fijo de descripción de ads de Vidas Pasadas
+- WIKI `vidas-pasadas.md`: texto molde (HU, Varga Gábor) que se traduce a cada idioma; versión UA rehecha fiel al molde.
+
 ## 2026-12-18 — Molde fijo de descripción de ads de Retrato
 - WIKI `retrato-del-amor.md`: texto molde (HU, Márta Rácz) que se traduce a cada idioma; versión UA en OUTPUTS.
 

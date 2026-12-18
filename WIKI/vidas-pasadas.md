@@ -105,3 +105,22 @@ Santiago: *"Necesito que me hagas el quiz de vidas pasadas en español neutro, e
 - OUTPUTS/2026-12-06-quiz-vidas-pasadas-ar.html
 
 > **12/12/2026 — Pospagos pasados a TSL** (sin VSL, mismos productos) y downsells fijos en 50 %. Detalle en [[tsl-pospago]]. Tiendas: tu-vida-pasada (AR) y tu-vida-pasada-latam (tachado corregido a US$).
+
+## 📝 Descripción de los anuncios — molde fijo para todos los idiomas (18/12/2026)
+- **Regla de Santiago (18/12):** cuando pida «la descripción de los anuncios» de Vidas Pasadas en un idioma, se entrega **siempre este mismo texto** traducido fiel, sin reescribirlo. El experto va con el nombre local del país (HU = **Varga Gábor**, UA = **Ілля Варченко**, …). El botón se nombra como lo muestra Meta en ese idioma («További információ», «Детальніше», «Más información»).
+- **Molde (húngaro, tal como lo pasó él):**
+
+```
+🔮 A születési dátumod 3 számot rejt. Kettő első pillantásra is látható. A harmadik, a karmikus számod, felfedi, ki voltál egy előző életedben, és milyen elvarratlan ügyet hoztál magaddal.
+
+Varga Gábor numerológus egy kevesebb mint 2 perc alatt elvégezhető tesztet készített, amely a születési dátumod és a neved alapján kiszámítja ezt:
+
+✅ Ki voltál, és milyen nevet viseltél
+✅ A lezáratlan adósság, amely ma is újra és újra megjelenik a pénzügyeidben vagy a szerelmi életedben
+✅ A karmikus számod, és hogyan rendezheted ezt az adósságot
+
+🎁 Tartalmazza az Előző Életeid Térképét + 3 ajándékot, 30 napos garanciával.
+
+👉 Töltsd ki ingyen a tesztet a „További információ” gombra kattintva.
+```
+- Traducciones hechas: UA → `OUTPUTS/2026-12-18-descripcion-ads-vidas-pasadas-UA.md`.

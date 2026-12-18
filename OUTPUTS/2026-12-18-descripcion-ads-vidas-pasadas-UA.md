@@ -1,31 +1,30 @@
-🔮 Твоя дата народження приховує 3 числа. Два видно одразу. Третє, твоє кармічне число, розповідає, ким ти був(-ла) в минулому житті і який борг залишився відкритим.
+# Descripción de los anuncios — Vidas Pasadas UA (Минулі життя) — 18/12/2026
+(Traducción fiel del molde fijo de WIKI/vidas-pasadas.md; reemplaza la versión anterior.)
 
-Нумеролог Ілля Варченко створив тест, який обчислює його за твоєю датою народження та ім’ям менш ніж за 2 хвилини:
+## Ucraniano (para pegar)
 
-✅ Ким ти був(-ла) і яке ім’я носив(-ла)
-✅ Що сьогодні постійно повторюється в грошах чи в коханні
+🔮 Твоя дата народження приховує 3 числа. Два з них видно з першого погляду. Третє — твоє кармічне число — розкриває, ким ти був(-ла) в одному з минулих життів і яку незавершену справу приніс(-ла) із собою.
+
+Нумеролог Ілля Варченко створив тест, який займає менше ніж 2 хвилини і за твоєю датою народження та імʼям обчислює:
+
+✅ Ким ти був(-ла) і яке імʼя носив(-ла)
+✅ Незакритий борг, який і сьогодні знову й знову проявляється у твоїх фінансах або в коханні
 ✅ Твоє кармічне число і як закрити цей борг
 
-🎁 Разом із Картою минулих життів + 3 подарунки і гарантія 30 днів.
+🎁 У комплекті — Карта твоїх минулих життів + 3 подарунки, з гарантією 30 днів.
 
-👉 Пройди тест безкоштовно: натисни «Детальніше».
+👉 Пройди тест безкоштовно — натисни кнопку «Детальніше».
 
+## Español (voseo, para entender)
 
---- ESPAÑOL ---
+🔮 Tu fecha de nacimiento esconde 3 números. Dos se ven a primera vista. El tercero, tu número kármico, revela quién fuiste en una vida pasada y qué asunto pendiente trajiste con vos.
 
-🔮 Tu fecha de nacimiento guarda 3 números. Dos se ven a simple vista. El tercero, tu número kármico, cuenta quién fuiste en una vida pasada y qué cuenta quedó abierta.
+El numerólogo Elías Varela armó un test de menos de 2 minutos que, con tu fecha de nacimiento y tu nombre, calcula:
 
-El numerólogo Ілля Варченко (Elías Varela) armó un test que lo calcula en menos de 2 minutos con tu fecha y tu nombre:
+✅ Quién fuiste y qué nombre llevabas
+✅ La deuda sin cerrar que hoy vuelve a aparecer una y otra vez en tu plata o en tu vida amorosa
+✅ Tu número kármico y cómo saldar esa deuda
 
-✅ Quién fuiste y qué nombre llevaste
-✅ Lo que hoy se repite siempre en la plata o en el amor
-✅ Tu número kármico y cómo cerrar la cuenta
+🎁 Incluye el Mapa de tus Vidas Pasadas + 3 regalos, con 30 días de garantía.
 
-🎁 Con el Mapa de las Vidas Pasadas + 3 regalos y 30 días de garantía.
-
-👉 Hacé el test gratis: tocá «Más información» («Детальніше»).
-
-
---- TÍTULO / TÍTULO ---
-
-Ким ти був(-ла) в минулому житті?   (¿Quién fuiste en una vida pasada?)
+👉 Hacé el test gratis tocando el botón «Más información».

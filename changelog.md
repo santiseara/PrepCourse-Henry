@@ -4,6 +4,9 @@
 - 10 ads EM01_PT-EM10_PT: voz Orus 3.8 en AI Studio web (juez 10/10 PT-PT), mismo b-roll que el original. Nuevos: `em_voz_pt.py`, `em_edit_pt.py`, `em_gfx_pt.py`, `em_planes_pt.json`, `OUTPUTS/2026-12-18-guiones-emergency-medicine-PT.md`.
 - WIKI: `emergency-medicine-pt.md`, index.
 
+## 2026-12-18 — Retrato del Amor UA terminado
+- 10 ads montados, controlados y subidos a Drive (ADS UCRANIANO); 8 ebooks listos en portret-kokhannia.
+
 ## 2026-12-18 — Retrato del Amor UA: voces, quiz, tienda y HeyGen
 - Voces terminadas (3.1 + 3.8 para 3/7/9), quiz empaquetado (1,40 M, audio 32 kbps) y pegado en la tienda nueva `portret-kokhannia` (copia de la checa): 8 productos UA, embudo activo con páginas UA, gracias en ucraniano; verificado en vivo.
 - 10 ads en HeyGen Avatar IV 720p (searasantiago58), bajados por el conector; montaje en curso.

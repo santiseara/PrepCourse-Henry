@@ -1,3 +1,6 @@
+## 2026-12-18 — Vidas Pasadas UA: quiz con el VSL de Panda en vivo
+- `build_idioma.py uk` con el embed de Panda y la oferta a 731 s; pegado en Contenido y verificado en la tienda. Título de pestaña sin el «Укр» de más. El script pide el `<iframe>` pelado: el `<div>` envoltorio de Panda se saca antes.
+
 ## 2026-12-18 — Vidas Pasadas UA terminada (salvo Panda, cobro y pixel)
 - VSL renderizado y controlado (oferta a 731 s). Tienda mynuli-zhyttia: 8 productos, 8 páginas TSL, página de gracias en ucraniano, embudo activo y probado en demo.
 - WIKI: `vidas-pasadas-ua.md` (estado), `embudo-vsl-post-pago.md` (cargar páginas por input de archivos; página de gracias; tapa y PDF por tarjeta).

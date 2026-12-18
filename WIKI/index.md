@@ -214,6 +214,7 @@
 - 🆕 [[vidas-pasadas-en-hu]] — **Vidas Pasadas en inglés (US$ 17,90) y húngaro (5 990 Ft).** Quiz + VSL, mismo molde que el francés; en húngaro Elías = Varga Gábor. Palabra clave: **PAST LIVES**.
 - 🆕 [[vidas-pasadas-pl]] — **Vidas Pasadas en polaco (66,90 zł).** Tienda publicada con quiz, VSL, 3 ebooks y 4 pospagos activos; 10 ads listos. Faltan cobro, pixel y el audio del Prezent 1. Palabra clave: **POPRZEDNIE**.
 - 🆕 [[vidas-pasadas-ua]] — **Vidas Pasadas en ucraniano (799 грн en el quiz, US$ 17,90 en Impul).** 10 ads en Drive (ADS UCRANIA), VSL listo (oferta en 731 s), tienda mynuli-zhyttia terminada con pospagos activos; quiz con VSL de Panda en vivo; faltan cobro y pixel. Palabra clave: **MYNULI ZHYTTIA**.
+- 🆕 [[emergency-medicine-pt]] — **Emergency Medicine en portugués de Portugal** (*Medicina de Urgência: Zero Dúvidas*, 19,90 € en ads/landing): tienda `medicina-de-urgencia-zero-duvidas` con landing PT (15 imágenes rehechas sin IA), 8 ebooks regenerados por la IA de Impul y embudo 4 UP + 4 DS al 50 % activo; 10 ads EM01-EM10 con voz Orus PT-PT. Faltan cobro y pixel. Palabra clave: **MEDICINA URGENCIA PT**.
 - 🆕 [[vidas-pasadas-cz]] — **Vidas Pasadas en checo (409 Kč en el quiz, US$ 17,90 en Impul).** 10 ads en Drive (ADS CHEQUIA), VSL de 12:31, Dárek 1 y tienda minule-zivoty.impultienda.ar con pospagos activos. Quiz con VSL de Panda en vivo; faltan cobro y pixel. Palabra clave: **MINULE ZIVOTY**.
 - 🆕 [[vidas-pasadas-pt]] — **Vidas Pasadas en portugués de Portugal (15,90 €).** Quiz, ebooks, regalos (audio incluido), pospagos, VSL y 10 ads terminados; tienda `vidas-passadas` publicada. Faltan cobro y pixel. Palabra clave: **VIDAS PASSADAS**.
 - 🆕 [[vidas-pasadas-de]] — **Vidas Pasadas en alemán (14,90 €).** Tienda `fruehere-leben.impultienda.ar` publicada con quiz, VSL, producto, audio y embudo 4 UP + 4 DS activo; 10 ads. Faltan cobro y pixel. Palabra clave: **FRUEHERE LEBEN**.
@@ -228,6 +229,7 @@
 - 2026-12-14 · [Análisis ads Lunar Spell](../OUTPUTS/2026-12-14-analisis-ads-lunar-spell.md) · [10 ads EN](../OUTPUTS/2026-12-14-ads-lunar-spell-EN.md)
 - [Quiz CertiObra LATAM](../OUTPUTS/2026-12-14-quiz-certiobra-latam.html) — clon en español neutro, US$ 16,90 · ver [[certiobra]]
 - [2026-12-12 — Retrato del Amor: voces del quiz en inglés y húngaro](../OUTPUTS/2026-12-12-voces-retrato-del-amor-en-hu.md) — guiones del dibujo y del mensaje + estilo de voz · ver [[retrato-del-amor]]
+- [2026-12-18 · Guiones Emergency Medicine PT (EM01-EM10 en portugués de Portugal)](../OUTPUTS/2026-12-18-guiones-emergency-medicine-PT.md)
 - [2026-12-13 · Guiones Emergency Medicine FR (EM01-EM10 en francés)](../OUTPUTS/2026-12-13-guiones-emergency-medicine-FR.md)
 - [2026-12-12 · VSL pospagos Retrato EN/HU](../OUTPUTS/2026-12-12-vsl-pospagos-retrato-en-hu.md) — 4 guiones molde Vidas Pasadas, inglés, húngaro y castellano
 - [2026-12-11 — Retrato del Amor: 5 renovaciones "una frase" (31-35)](../OUTPUTS/2026-12-11-renovaciones-una-frase-retrato-del-amor.md) — el formato del 27 (CPA $1,81, el mejor de la tanda) con 5 frases nuevas de ~10 s · ver [[retrato-del-amor]]

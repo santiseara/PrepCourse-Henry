@@ -1,0 +1,657 @@
+{
+ "1": {
+  "acentos": [
+   "dissecção",
+   "Para",
+   "matas",
+   "Primeiro",
+   "cento",
+   "Dezanove"
+  ],
+  "overlays": [
+   {
+    "tipo": "nota_voz",
+    "ini": "DR",
+    "rotulo": "Especialista de banco",
+    "reloj": "00:06",
+    "y": 250,
+    "desde": "Uma",
+    "hasta": "telefone."
+   },
+   {
+    "tipo": "triage",
+    "rotulo": "BOX 3",
+    "items": [
+     "Homem, 68 anos",
+     "Dor torácica lancinante",
+     "Irradia para as costas"
+    ],
+    "y": 300,
+    "desde": "Ninguém",
+    "hasta": "esquerda."
+   },
+   {
+    "tipo": "orden",
+    "titulo": "POR ESTA ORDEM",
+    "filas": [
+     [
+      "Primeiro a frequência",
+      "frequência"
+     ],
+     [
+      "Depois a tensão",
+      "tensão"
+     ],
+     [
+      "Angio-TAC agora",
+      "Angio-TAC"
+     ]
+    ],
+    "y": 420,
+    "desde": "Primeiro",
+    "hasta": "agora."
+   },
+   {
+    "tipo": "placa",
+    "numero": "180",
+    "bajada": "protocolos, uma página cada",
+    "y": 640,
+    "desde": "protocolos",
+    "hasta": "chamar."
+   },
+   {
+    "tipo": "cierre",
+    "viejo": "97 €",
+    "nuevo": "19,90 €",
+    "linea": "pagamento único - PDF imediato",
+    "y": 560,
+    "desde": "Dezanove",
+    "hasta": 0
+   }
+  ]
+ },
+ "2": {
+  "acentos": [
+   "Ninguém",
+   "anafilaxia",
+   "adrenalina",
+   "agora",
+   "choque",
+   "Dezanove"
+  ],
+  "overlays": [
+   {
+    "tipo": "triage",
+    "rotulo": "BOX 4 - TRIAGEM",
+    "items": [
+     "Urticária generalizada",
+     "Lábios a inchar",
+     "Começa a ter pieira"
+    ],
+    "y": 330,
+    "desde": "Urticária",
+    "hasta": "anafilaxia."
+   },
+   {
+    "tipo": "orden",
+    "titulo": "A ORDEM",
+    "filas": [
+     [
+      "Adrenalina IM na coxa",
+      "Adrenalina IM"
+     ],
+     [
+      "Repetir aos 5 a 15 min",
+      "Repetir"
+     ],
+     [
+      "Vigiar 6 horas",
+      "6 horas"
+     ]
+    ],
+    "y": 430,
+    "desde": "adrenalina.",
+    "hasta": "mínimo."
+   },
+   {
+    "tipo": "placa",
+    "numero": "180",
+    "bajada": "protocolos de adultos, por ordem",
+    "y": 640,
+    "desde": "cento",
+    "hasta": "lá."
+   },
+   {
+    "tipo": "cierre",
+    "viejo": "97 €",
+    "nuevo": "19,90 €",
+    "linea": "pagamento único - PDF imediato",
+    "y": 560,
+    "desde": "Dezanove",
+    "hasta": 0
+   }
+  ]
+ },
+ "3": {
+  "acentos": [
+   "convulsionar",
+   "ordem",
+   "página",
+   "vermelho",
+   "pouco",
+   "Dezanove"
+  ],
+  "overlays": [
+   {
+    "tipo": "orden",
+    "titulo": "PRESCRIÇÃO",
+    "filas": [
+     [
+      "Dose de carga",
+      "carga"
+     ],
+     [
+      "Diluída em ? mL",
+      "?"
+     ],
+     [
+      "Em ? minutos",
+      "?"
+     ]
+    ],
+    "y": 420,
+    "desde": "livro",
+    "hasta": "funciona."
+   },
+   {
+    "tipo": "mito",
+    "mito": "Precisas de mais informação",
+    "realidad": "Precisas da ordem",
+    "y": 420,
+    "desde": "precisas",
+    "hasta": "ordem."
+   },
+   {
+    "tipo": "orden",
+    "titulo": "UMA PÁGINA POR PROTOCOLO",
+    "filas": [
+     [
+      "Como a reconhecer",
+      "reconhecer"
+     ],
+     [
+      "O que pedes primeiro",
+      "primeiro"
+     ],
+     [
+      "O que dás, e quando",
+      "dás"
+     ],
+     [
+      "O que não fazer, a vermelho",
+      "não fazer"
+     ]
+    ],
+    "y": 380,
+    "desde": "reconhecer.",
+    "hasta": "ajuda."
+   },
+   {
+    "tipo": "cierre",
+    "viejo": "97 €",
+    "nuevo": "19,90 €",
+    "linea": "180 protocolos - PDF imediato",
+    "y": 560,
+    "desde": "Dezanove",
+    "hasta": 0
+   }
+  ]
+ },
+ "4": {
+  "acentos": [
+   "minutos",
+   "segundos",
+   "ordem",
+   "vermelho",
+   "Dezanove"
+  ],
+  "overlays": [
+   {
+    "tipo": "nota",
+    "valor": "20",
+    "etiqueta": "minutos no livro",
+    "y": 380,
+    "desde": "Índice,",
+    "hasta": "minutos."
+   },
+   {
+    "tipo": "nota",
+    "valor": "30",
+    "etiqueta": "segundos numa página",
+    "y": 380,
+    "desde": "abre",
+    "hasta": "segundos."
+   },
+   {
+    "tipo": "pagina",
+    "titulo": "Dor torácica",
+    "reconoces": [
+     "4 da manhã, dor lancinante",
+     "Irradia para as costas"
+    ],
+    "gravedad": [
+     "Tensão nos dois braços",
+     "Eletro antes de tudo"
+    ],
+    "orden": [
+     "Primeiro a frequência",
+     "Depois a tensão",
+     "Angio-TAC agora"
+    ],
+    "nunca": [
+     "Não trombolisar uma dissecção"
+    ],
+    "antes": [
+     "Segunda troponina",
+     "A chamada feita"
+    ],
+    "y": 150,
+    "desde": "assim",
+    "hasta": "sala."
+   },
+   {
+    "tipo": "cierre",
+    "viejo": "97 €",
+    "nuevo": "19,90 €",
+    "linea": "180 protocolos - pagamento único",
+    "y": 560,
+    "desde": "Dezanove",
+    "hasta": 0
+   }
+  ]
+ },
+ "5": {
+  "acentos": [
+   "primeiro",
+   "potássio",
+   "noventa",
+   "Cálcio",
+   "vermelho",
+   "Dezanove"
+  ],
+  "overlays": [
+   {
+    "tipo": "nota_voz",
+    "ini": "DR",
+    "rotulo": "Especialista de banco",
+    "reloj": "00:08",
+    "y": 230,
+    "desde": "Três",
+    "hasta": "falha"
+   },
+   {
+    "tipo": "orden",
+    "titulo": "1 - CETOACIDOSE",
+    "filas": [
+     [
+      "O potássio antes da insulina",
+      "antes da insulina"
+     ],
+     [
+      "Mata o potássio, não o açúcar",
+      "Mata"
+     ]
+    ],
+    "y": 420,
+    "desde": "cetoacidose.",
+    "hasta": "açúcar."
+   },
+   {
+    "tipo": "orden",
+    "titulo": "2 - DPOC",
+    "filas": [
+     [
+      "Alvo 88 a 92",
+      "88 a 92"
+     ],
+     [
+      "Não 100",
+      "Não"
+     ]
+    ],
+    "y": 420,
+    "desde": "DPOC",
+    "hasta": "entubá-lo."
+   },
+   {
+    "tipo": "orden",
+    "titulo": "3 - POTÁSSIO DE 7",
+    "filas": [
+     [
+      "Primeiro o cálcio",
+      "cálcio"
+     ],
+     [
+      "Depois para dentro da célula",
+      "célula"
+     ],
+     [
+      "Fora do corpo no fim",
+      "no fim"
+     ]
+    ],
+    "y": 420,
+    "desde": "potássio#3",
+    "hasta": "fim."
+   },
+   {
+    "tipo": "cierre",
+    "viejo": "97 €",
+    "nuevo": "19,90 €",
+    "linea": "180 protocolos - PDF imediato",
+    "y": 560,
+    "desde": "Dezanove",
+    "hasta": 0
+   }
+  ]
+ },
+ "6": {
+  "acentos": [
+   "risco",
+   "pior",
+   "mata",
+   "erradas",
+   "Dezanove"
+  ],
+  "overlays": [
+   {
+    "tipo": "mito",
+    "mito": "Um DPOC a 100 % é uma vitória",
+    "realidad": "É um risco. Alvo 88 a 92",
+    "y": 400,
+    "desde": "Mito:",
+    "hasta": "dois."
+   },
+   {
+    "tipo": "mito",
+    "mito": "Já não tem sibilos, logo está melhor",
+    "realidad": "Um tórax silencioso é pior",
+    "y": 400,
+    "desde": "asmático",
+    "hasta": "melhor.#2"
+   },
+   {
+    "tipo": "mito",
+    "mito": "A hiponatremia corrige-se depressa",
+    "realidad": "Teto de 8 a 10 em 24 horas",
+    "y": 400,
+    "desde": "hiponatremia",
+    "hasta": "horas."
+   },
+   {
+    "tipo": "placa",
+    "numero": "180",
+    "bajada": "protocolos, um por página",
+    "y": 640,
+    "desde": "página",
+    "hasta": "sarilhos."
+   },
+   {
+    "tipo": "cierre",
+    "viejo": "97 €",
+    "nuevo": "19,90 €",
+    "linea": "pagamento único - PDF imediato",
+    "y": 560,
+    "desde": "Dezanove",
+    "hasta": 0
+   }
+  ]
+ },
+ "7": {
+  "acentos": [
+   "Hipercaliemia",
+   "análises",
+   "Cálcio",
+   "vermelho",
+   "Dezanove"
+  ],
+  "overlays": [
+   {
+    "tipo": "pagina",
+    "titulo": "Hipercaliemia",
+    "reconoces": [
+     "Fraqueza, doente em diálise",
+     "Insuficiente renal «só cansado»"
+    ],
+    "gravedad": [
+     "Ondas T apiculadas, QRS largos",
+     "O eletro antes das análises"
+    ],
+    "orden": [
+     "Proteger o coração: cálcio",
+     "Metê-lo para dentro da célula",
+     "Tirá-lo do corpo"
+    ],
+    "nunca": [
+     "Não esperar pelo laboratório para tratar o eletro"
+    ],
+    "antes": [
+     "Eletro de controlo",
+     "Potássio repetido",
+     "A chamada feita"
+    ],
+    "y": 150,
+    "desde": "Aqui",
+    "hasta": "feita."
+   },
+   {
+    "tipo": "placa",
+    "numero": "180",
+    "bajada": "sempre o mesmo formato",
+    "y": 640,
+    "desde": "oitenta.",
+    "hasta": "olhar."
+   },
+   {
+    "tipo": "cierre",
+    "viejo": "97 €",
+    "nuevo": "19,90 €",
+    "linea": "pagamento único - PDF imediato",
+    "y": 560,
+    "desde": "Dezanove",
+    "hasta": 0
+   }
+  ]
+ },
+ "8": {
+  "acentos": [
+   "Quatro",
+   "Cinco",
+   "dois",
+   "Dez",
+   "Dezanove"
+  ],
+  "overlays": [
+   {
+    "tipo": "nota",
+    "valor": "4",
+    "etiqueta": "o livro",
+    "y": 420,
+    "desde": "livro",
+    "hasta": "Quatro."
+   },
+   {
+    "tipo": "nota",
+    "valor": "5",
+    "etiqueta": "a aplicação no telemóvel",
+    "y": 420,
+    "desde": "aplicação",
+    "hasta": "Cinco."
+   },
+   {
+    "tipo": "nota",
+    "valor": "2",
+    "etiqueta": "o especialista às 4 da manhã",
+    "y": 420,
+    "desde": "Mandar",
+    "hasta": "dois."
+   },
+   {
+    "tipo": "nota",
+    "valor": "1",
+    "etiqueta": "pesquisar no Google",
+    "y": 420,
+    "desde": "Pesquisar",
+    "hasta": "misturado."
+   },
+   {
+    "tipo": "nota",
+    "valor": "10",
+    "etiqueta": "zero dúvidas",
+    "y": 420,
+    "desde": "Medicina",
+    "hasta": "Dez."
+   },
+   {
+    "tipo": "cierre",
+    "viejo": "97 €",
+    "nuevo": "19,90 €",
+    "linea": "180 protocolos - PDF imediato",
+    "y": 560,
+    "desde": "Dezanove",
+    "hasta": 0
+   }
+  ]
+ },
+ "9": {
+  "acentos": [
+   "nada",
+   "infeção",
+   "primeiro",
+   "chorar",
+   "Dezanove"
+  ],
+  "overlays": [
+   {
+    "tipo": "nota_voz",
+    "ini": "DR",
+    "rotulo": "35 anos de urgência",
+    "reloj": "00:10",
+    "y": 230,
+    "desde": "Trinta",
+    "hasta": "banco."
+   },
+   {
+    "tipo": "orden",
+    "titulo": "O QUE GOSTAVA DE TER SABIDO",
+    "filas": [
+     [
+      "Eletro normal não exclui nada",
+      "não exclui nada"
+     ],
+     [
+      "Confusão recente = infeção",
+      "infeção"
+     ],
+     [
+      "Saber o que vem primeiro",
+      "primeiro"
+     ]
+    ],
+    "y": 400,
+    "desde": "Uma",
+    "hasta": "primeiro."
+   },
+   {
+    "tipo": "placa",
+    "numero": "180",
+    "bajada": "protocolos, uma página cada",
+    "y": 640,
+    "desde": "protocolos,",
+    "hasta": "ordem."
+   },
+   {
+    "tipo": "cierre",
+    "viejo": "97 €",
+    "nuevo": "19,90 €",
+    "linea": "pagamento único - PDF imediato",
+    "y": 560,
+    "desde": "Dezanove",
+    "hasta": 0
+   }
+  ]
+ },
+ "10": {
+  "acentos": [
+   "esperar",
+   "cêntimos",
+   "café",
+   "único"
+  ],
+  "overlays": [
+   {
+    "tipo": "triage",
+    "rotulo": "4 DA MANHÃ",
+    "items": [
+     "O doente não pode esperar",
+     "A enfermeira espera pela prescrição",
+     "Fazes contas de cabeça"
+    ],
+    "y": 330,
+    "desde": "estar",
+    "hasta": "prescrição."
+   },
+   {
+    "tipo": "orden",
+    "titulo": "FAZ AS CONTAS",
+    "filas": [
+     [
+      "180 protocolos",
+      "180"
+     ],
+     [
+      "11 cêntimos cada",
+      "11 cêntimos"
+     ],
+     [
+      "Mais barato que o café lá de baixo",
+      "café"
+     ]
+    ],
+    "y": 420,
+    "desde": "Dezanove",
+    "hasta": "baixo."
+   },
+   {
+    "tipo": "orden",
+    "titulo": "AS QUE CHEGAM ÀS 4 DA MANHÃ",
+    "filas": [
+     [
+      "Sépsis - Hipercaliemia",
+      "Sépsis"
+     ],
+     [
+      "Cetoacidose - AVC",
+      "Cetoacidose"
+     ],
+     [
+      "Pneumotórax - Ectópica rota",
+      "Pneumotórax"
+     ]
+    ],
+    "y": 420,
+    "desde": "Sépsis.",
+    "hasta": "fazes."
+   },
+   {
+    "tipo": "cierre",
+    "viejo": "97 €",
+    "nuevo": "19,90 €",
+    "linea": "pagamento único - PDF imediato",
+    "y": 560,
+    "desde": "Pagamento",
+    "hasta": 0
+   }
+  ]
+ }
+}

@@ -247,3 +247,8 @@ Primer árbol armado de punta a punta sin intervención (fuente: [registro](../O
 ## Fuentes
 - RAW/2026-10-10-wiki-previa/embudo-vsl-post-pago.md (página de la wiki previa, actualizada el 2026-08-10)
 - Fuentes originales citadas (todavía no están en este cerebro): RAW/formacion/lecciones/creando-embudo-vsl-post-pago-criminal.md, RAW/formacion/lecciones/vsl-con-heygen.md, RAW/prompts/prompt-vsl-oto-post-purchase.md, RAW/formacion/lecciones/crea-un-gpt-personalizado-para-sumar-a-tu-oferta.md
+
+### 🆕 2026-12-18 · Tienda copiada a otro idioma: ebooks con la IA de Impul y DS al 50 % (Emergency PT)
+- **Regenerar un ebook en otro idioma:** primero se pasa título, descripción y el contexto de la IA (Configuración → General) al idioma nuevo; después *Ver más opciones → Remover PDF*. Recién con la tarjeta en *Sin contenido* aparece **Generar con IA** / **Generar todos** (elegir el mismo estilo que el original, p. ej. *Editorial*). La descripción del upsell es el prompt: va traducida entera.
+- **Bajar los PDFs para controlarlos:** interceptar `HTMLAnchorElement.prototype.click` en la grilla de ebooks para juntar los links firmados, pasarlos por `window.name` a la tienda pública y bajar **un solo** Blob con los 8 (Chrome bloquea la segunda descarga por página).
+- ⚠️ **Después de copiar una tienda, mirar el descuento de cada DS:** la copia trae lo que tenía el original ($ Off fijo) y la ruleta del HTML con su propio `GANA`. Regla: **50 % Off** en Impul y `GANA = 50` + etiqueta del gajo ganador en 50 %.

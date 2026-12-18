@@ -30,7 +30,7 @@ tmp = tempfile.mkdtemp()
 AUD = {}
 for a in ('dibujo-64', 'recado-64'):
     o = f'{tmp}/{a}.mp3'
-    subprocess.run(['ffmpeg', '-v', 'error', '-y', '-i', f'{Q}/a/{a}.mp3', '-ac', '1', '-ar', '22050', '-b:a', '40k', o], check=True)
+    subprocess.run(['ffmpeg', '-v', 'error', '-y', '-i', f'{Q}/a/{a}.mp3', '-ac', '1', '-ar', '22050', '-b:a', os.environ.get('ABR', '40k'), o], check=True)
     AUD[a] = b64(o, 'audio/mpeg')
 
 # 4) imágenes: un mapa IMG_D con cada una UNA vez
@@ -62,4 +62,4 @@ open(OUT, 'w', encoding='utf-8').write(d)
 mb = len(d.encode()) / 1024 / 1024
 faltan = [k for k, v in list(IMG_D.items()) + list(VID.items()) if not v.startswith('http')]
 print(f'OK {OUT} {mb:.2f} MB (tope 1,5) · URLs de Recursos faltantes: {len(faltan)} de {len(IMG_D) + len(VID)}')
-assert mb < 1.5
+assert mb < float(os.environ.get('TOPE', '1.5'))

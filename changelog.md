@@ -1,3 +1,8 @@
+## 2026-12-18 — Retrato del Amor UA: voces, quiz, tienda y HeyGen
+- Voces terminadas (3.1 + 3.8 para 3/7/9), quiz empaquetado (1,40 M, audio 32 kbps) y pegado en la tienda nueva `portret-kokhannia` (copia de la checa): 8 productos UA, embudo activo con páginas UA, gracias en ucraniano; verificado en vivo.
+- 10 ads en HeyGen Avatar IV 720p (searasantiago58), bajados por el conector; montaje en curso.
+- WIKI: sección 🇺🇦 de `retrato-del-amor.md`.
+
 ## 2026-12-18 — Vidas Pasadas UA: quiz con el VSL de Panda en vivo
 - `build_idioma.py uk` con el embed de Panda y la oferta a 731 s; pegado en Contenido y verificado en la tienda. Título de pestaña sin el «Укр» de más. El script pide el `<iframe>` pelado: el `<div>` envoltorio de Panda se saca antes.
 

@@ -1,3 +1,8 @@
+## 2026-12-18 — Retrato del Amor UA (en curso)
+- Quiz traducido al ucraniano (799 грн), fuentes cirílicas, hoja en Caveat, 10 guiones + voces del quiz revisados por juez nativo; `OUTPUTS/2026-12-18-guiones-retrato-del-amor-UA.md`.
+- WIKI: sección 🇺🇦 en `retrato-del-amor.md`. HeyGen pasa a Avatar IV 720p (cuenta searasantiago58).
+- Trabado: el Browser 1 no le pasa los audios de AI Studio a la Mac.
+
 ## 2026-12-18 — Regla: Marta Ríos a la local
 - `WIKI/quizzes-reglas-de-armado.md`: la experta lleva «Ríos» traducido a un apellido común del país (UA = Марта Потоцька).
 

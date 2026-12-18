@@ -1,3 +1,6 @@
+## 2026-12-18 — Regla: Marta Ríos a la local
+- `WIKI/quizzes-reglas-de-armado.md`: la experta lleva «Ríos» traducido a un apellido común del país (UA = Марта Потоцька).
+
 ## 2026-12-17 — Retrato del Amor CZ
 - Quiz en checo a 409 Kč (US$ 17,90 × 22,94), voces Leda en la cuenta de AI Studio de Juan, tienda `portret-lasky` con quiz, 4 ebooks y pospagos 4+4 activos y probados en demo; 10 ads en checo.
 - 10 ads en Drive → ADS CHECO.

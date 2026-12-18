@@ -1233,6 +1233,12 @@ Santiago: *"El emoji de las baterías se ve muy mal."* Eran las opciones de nive
 
 **Regla: un emoji por opción, nunca una fila de emojis para representar una escala.** Si hace falta mostrar un nivel, va un medidor dibujado en CSS (barritas) o se saca la pregunta. También conviene revisar que no se repita el mismo emoji en dos opciones del mismo paso: queda sucio.
 
+## ⛔ 2026-12-18 · La experta se llama Marta Ríos «a la local» (REGLA FIJA)
+- **Corrección de Santiago (18/12/2026):** *"siempre el nombre de la experta, Marta Rios, le vas a poner el mismo nombre pero que suene más común en el país en el que testeamos… marta rios pero en ucraniano. Ponelo como regla"*.
+- **Regla:** en toda versión de otro país, la experta es **Marta + el equivalente local de «Ríos»**: un apellido común allá que signifique lo mismo o algo muy cercano (río, arroyo). Nada de apellidos inventados ni sin relación (como fue *Novotná* en checo).
+- Ya usados: EN *Martha Rivers* · PT *Marta Rios* · UA *Марта Потоцька* (de «потік», arroyo).
+- Va igual en el quiz, en las voces, en los ads, en los ebooks y en los pospagos.
+
 ## Registro de correcciones
 | Fecha | Quiz | Corrección | Regla |
 |---|---|---|---|

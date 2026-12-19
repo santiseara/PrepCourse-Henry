@@ -252,3 +252,7 @@ Primer árbol armado de punta a punta sin intervención (fuente: [registro](../O
 - **Regenerar un ebook en otro idioma:** primero se pasa título, descripción y el contexto de la IA (Configuración → General) al idioma nuevo; después *Ver más opciones → Remover PDF*. Recién con la tarjeta en *Sin contenido* aparece **Generar con IA** / **Generar todos** (elegir el mismo estilo que el original, p. ej. *Editorial*). La descripción del upsell es el prompt: va traducida entera.
 - **Bajar los PDFs para controlarlos:** interceptar `HTMLAnchorElement.prototype.click` en la grilla de ebooks para juntar los links firmados, pasarlos por `window.name` a la tienda pública y bajar **un solo** Blob con los 8 (Chrome bloquea la segunda descarga por página).
 - ⚠️ **Después de copiar una tienda, mirar el descuento de cada DS:** la copia trae lo que tenía el original ($ Off fijo) y la ruleta del HTML con su propio `GANA`. Regla: **50 % Off** en Impul y `GANA = 50` + etiqueta del gajo ganador en 50 %.
+
+### 🆕 2026-12-18 · «Copiar una tienda» rompe los precios con decimales (Emergency PL)
+- Al copiar la tienda PT, los upsells pasaron de 59,90/39,90/20,90/59,90 a **60/40/21/60** y el «valor percibido» de los bonos de 14,90/9,90/7,90 a **1500/990/790**. Después de toda copia: abrir «Precio, título y más» de los 8 y corregir. El valor percibido de los bonos se tipea (el setter de JS no lo guarda).
+- En la landing de Emergency hay 4 imágenes «full» (`data-full`, visor al tocar una página de muestra, archivos 19-22): también hay que localizarlas, no solo las 15 visibles.

@@ -1,0 +1,657 @@
+{
+ "1": {
+  "acentos": [
+   "rozwarstwienie",
+   "Stop",
+   "zabijesz",
+   "Najpierw",
+   "osiemdziesięciu",
+   "Siedemdziesiąt"
+  ],
+  "overlays": [
+   {
+    "tipo": "nota_voz",
+    "ini": "DR",
+    "rotulo": "Specjalista dyżurny",
+    "reloj": "00:06",
+    "y": 250,
+    "desde": "Ból",
+    "hasta": "telefonie."
+   },
+   {
+    "tipo": "triage",
+    "rotulo": "SALA 3",
+    "items": [
+     "Mężczyzna, 68 lat",
+     "Ból rozrywający klatkę",
+     "Promieniuje do pleców"
+    ],
+    "y": 300,
+    "desde": "Nikt",
+    "hasta": "lewej."
+   },
+   {
+    "tipo": "orden",
+    "titulo": "W TEJ KOLEJNOŚCI",
+    "filas": [
+     [
+      "Najpierw tętno",
+      "tętno"
+     ],
+     [
+      "Potem ciśnienie",
+      "ciśnienie"
+     ],
+     [
+      "Angio-TK teraz",
+      "Angio-TK"
+     ]
+    ],
+    "y": 420,
+    "desde": "Najpierw",
+    "hasta": "teraz."
+   },
+   {
+    "tipo": "placa",
+    "numero": "180",
+    "bajada": "protokołów, każdy na stronie",
+    "y": 640,
+    "desde": "protokołów",
+    "hasta": "dzwonić."
+   },
+   {
+    "tipo": "cierre",
+    "viejo": "399 zł",
+    "nuevo": "79,99 zł",
+    "linea": "jedna płatność - PDF od razu",
+    "y": 560,
+    "desde": "Siedemdziesiąt",
+    "hasta": 0
+   }
+  ]
+ },
+ "2": {
+  "acentos": [
+   "Nikt",
+   "anafilaksja",
+   "adrenalina",
+   "teraz",
+   "wstrząsu",
+   "Siedemdziesiąt"
+  ],
+  "overlays": [
+   {
+    "tipo": "triage",
+    "rotulo": "SALA 4 - TRIAŻ",
+    "items": [
+     "Pokrzywka uogólniona",
+     "Puchną wargi",
+     "Zaczyna świszczeć"
+    ],
+    "y": 330,
+    "desde": "Pokrzywka",
+    "hasta": "anafilaksja."
+   },
+   {
+    "tipo": "orden",
+    "titulo": "KOLEJNOŚĆ",
+    "filas": [
+     [
+      "Adrenalina IM w udo",
+      "Adrenalina IM"
+     ],
+     [
+      "Powtórz po 5-15 min",
+      "Powtórz"
+     ],
+     [
+      "Obserwuj 6 godzin",
+      "6 godzin"
+     ]
+    ],
+    "y": 430,
+    "desde": "adrenalina.",
+    "hasta": "obserwacji."
+   },
+   {
+    "tipo": "placa",
+    "numero": "180",
+    "bajada": "protokołów dla dorosłych",
+    "y": 640,
+    "desde": "sto",
+    "hasta": "jest."
+   },
+   {
+    "tipo": "cierre",
+    "viejo": "399 zł",
+    "nuevo": "79,99 zł",
+    "linea": "jedna płatność - PDF od razu",
+    "y": 560,
+    "desde": "Siedemdziesiąt",
+    "hasta": 0
+   }
+  ]
+ },
+ "3": {
+  "acentos": [
+   "drgawki",
+   "kolejności",
+   "stronie",
+   "czerwono",
+   "mała",
+   "Siedemdziesiąt"
+  ],
+  "overlays": [
+   {
+    "tipo": "orden",
+    "titulo": "ZLECENIE",
+    "filas": [
+     [
+      "Dawka nasycająca",
+      "nasycająca"
+     ],
+     [
+      "Rozcieńczyć w ? ml",
+      "?"
+     ],
+     [
+      "Przez ? minut",
+      "?"
+     ]
+    ],
+    "y": 420,
+    "desde": "Książka",
+    "hasta": "działa."
+   },
+   {
+    "tipo": "mito",
+    "mito": "Potrzebujesz więcej informacji",
+    "realidad": "Potrzebujesz kolejności",
+    "y": 420,
+    "desde": "potrzebujesz",
+    "hasta": "kolejności."
+   },
+   {
+    "tipo": "orden",
+    "titulo": "JEDNA STRONA NA PROTOKÓŁ",
+    "filas": [
+     [
+      "Jak go rozpoznać",
+      "rozpoznać"
+     ],
+     [
+      "Co zlecasz najpierw",
+      "najpierw"
+     ],
+     [
+      "Co podajesz i kiedy",
+      "podajesz"
+     ],
+     [
+      "Czego nie robić, na czerwono",
+      "nie robić"
+     ]
+    ],
+    "y": 380,
+    "desde": "rozpoznać.",
+    "hasta": "pomoc."
+   },
+   {
+    "tipo": "cierre",
+    "viejo": "399 zł",
+    "nuevo": "79,99 zł",
+    "linea": "180 protokołów - PDF od razu",
+    "y": 560,
+    "desde": "Siedemdziesiąt",
+    "hasta": 0
+   }
+  ]
+ },
+ "4": {
+  "acentos": [
+   "minut",
+   "sekund",
+   "kolejność",
+   "czerwono",
+   "Siedemdziesiąt"
+  ],
+  "overlays": [
+   {
+    "tipo": "nota",
+    "valor": "20",
+    "etiqueta": "minut z książką",
+    "y": 380,
+    "desde": "Spis",
+    "hasta": "minut."
+   },
+   {
+    "tipo": "nota",
+    "valor": "30",
+    "etiqueta": "sekund na stronie",
+    "y": 380,
+    "desde": "otwiera",
+    "hasta": "sekund."
+   },
+   {
+    "tipo": "pagina",
+    "titulo": "Ból w klatce",
+    "reconoces": [
+     "4 nad ranem, ból rozrywający",
+     "Promieniuje do pleców"
+    ],
+    "gravedad": [
+     "Ciśnienie na obu rękach",
+     "EKG przed wszystkim"
+    ],
+    "orden": [
+     "Najpierw tętno",
+     "Potem ciśnienie",
+     "Angio-TK teraz"
+    ],
+    "nunca": [
+     "Nie trombolizować rozwarstwienia"
+    ],
+    "antes": [
+     "Druga troponina",
+     "Wykonany telefon"
+    ],
+    "y": 150,
+    "desde": "wygląda",
+    "hasta": "sali."
+   },
+   {
+    "tipo": "cierre",
+    "viejo": "399 zł",
+    "nuevo": "79,99 zł",
+    "linea": "180 protokołów - jedna płatność",
+    "y": 560,
+    "desde": "Siedemdziesiąt",
+    "hasta": 0
+   }
+  ]
+ },
+ "5": {
+  "acentos": [
+   "pierwsza",
+   "potas",
+   "dziewięćdziesięciu",
+   "Wapń",
+   "czerwono",
+   "Siedemdziesiąt"
+  ],
+  "overlays": [
+   {
+    "tipo": "nota_voz",
+    "ini": "DR",
+    "rotulo": "Specjalista dyżurny",
+    "reloj": "00:08",
+    "y": 230,
+    "desde": "Trzy",
+    "hasta": "robią"
+   },
+   {
+    "tipo": "orden",
+    "titulo": "1 - KWASICA KETONOWA",
+    "filas": [
+     [
+      "Potas przed insuliną",
+      "przed insuliną"
+     ],
+     [
+      "Zabija potas, nie cukier",
+      "Zabija"
+     ]
+    ],
+    "y": 420,
+    "desde": "ketonowa.",
+    "hasta": "cukier."
+   },
+   {
+    "tipo": "orden",
+    "titulo": "2 - POCHP",
+    "filas": [
+     [
+      "Cel: 88 do 92",
+      "88 do 92"
+     ],
+     [
+      "Nie 100",
+      "Nie"
+     ]
+    ],
+    "y": 420,
+    "desde": "POChP,",
+    "hasta": "intubacji."
+   },
+   {
+    "tipo": "orden",
+    "titulo": "3 - POTAS 7",
+    "filas": [
+     [
+      "Najpierw wapń",
+      "wapń"
+     ],
+     [
+      "Potem do komórki",
+      "komórki"
+     ],
+     [
+      "Z organizmu na koniec",
+      "na koniec"
+     ]
+    ],
+    "y": 420,
+    "desde": "Potas#2",
+    "hasta": "koniec."
+   },
+   {
+    "tipo": "cierre",
+    "viejo": "399 zł",
+    "nuevo": "79,99 zł",
+    "linea": "jedna płatność - PDF od razu",
+    "y": 560,
+    "desde": "Siedemdziesiąt",
+    "hasta": 0
+   }
+  ]
+ },
+ "6": {
+  "acentos": [
+   "ryzyko",
+   "gorsza",
+   "zabija",
+   "błędne",
+   "Siedemdziesiąt"
+  ],
+  "overlays": [
+   {
+    "tipo": "mito",
+    "mito": "POChP na 100 % to sukces",
+    "realidad": "To ryzyko. Cel 88 do 92",
+    "y": 400,
+    "desde": "Mit:",
+    "hasta": "dwóch."
+   },
+   {
+    "tipo": "mito",
+    "mito": "Już nie świszczy, więc jest lepiej",
+    "realidad": "Cicha klatka jest gorsza",
+    "y": 400,
+    "desde": "astmatyk",
+    "hasta": "lepsza."
+   },
+   {
+    "tipo": "mito",
+    "mito": "Hiponatremię koryguje się szybko",
+    "realidad": "Limit 8 do 10 na 24 godziny",
+    "y": 400,
+    "desde": "hiponatremię",
+    "hasta": "godzin."
+   },
+   {
+    "tipo": "placa",
+    "numero": "180",
+    "bajada": "protokołów, jeden na stronę",
+    "y": 640,
+    "desde": "stronę",
+    "hasta": "kłopotów."
+   },
+   {
+    "tipo": "cierre",
+    "viejo": "399 zł",
+    "nuevo": "79,99 zł",
+    "linea": "jedna płatność - PDF od razu",
+    "y": 560,
+    "desde": "Siedemdziesiąt",
+    "hasta": 0
+   }
+  ]
+ },
+ "7": {
+  "acentos": [
+   "Hiperkaliemia",
+   "wynikami",
+   "Wapń",
+   "czerwono",
+   "Siedemdziesiąt"
+  ],
+  "overlays": [
+   {
+    "tipo": "pagina",
+    "titulo": "Hiperkaliemia",
+    "reconoces": [
+     "Osłabienie, pacjent dializowany",
+     "Chory nerkowy „tylko zmęczony”"
+    ],
+    "gravedad": [
+     "Szpiczaste T, szerokie QRS",
+     "EKG przed wynikami"
+    ],
+    "orden": [
+     "Chroń serce: wapń",
+     "Wepchnij potas do komórki",
+     "Usuń go z organizmu"
+    ],
+    "nunca": [
+     "Nie czekać na laboratorium z leczeniem EKG"
+    ],
+    "antes": [
+     "Kontrolne EKG",
+     "Powtórzony potas",
+     "Wykonany telefon"
+    ],
+    "y": 150,
+    "desde": "Oto",
+    "hasta": "telefon."
+   },
+   {
+    "tipo": "placa",
+    "numero": "180",
+    "bajada": "zawsze ten sam układ",
+    "y": 640,
+    "desde": "osiemdziesięciu.",
+    "hasta": "patrzeć."
+   },
+   {
+    "tipo": "cierre",
+    "viejo": "399 zł",
+    "nuevo": "79,99 zł",
+    "linea": "jedna płatność - PDF od razu",
+    "y": 560,
+    "desde": "Siedemdziesiąt",
+    "hasta": 0
+   }
+  ]
+ },
+ "8": {
+  "acentos": [
+   "Cztery",
+   "Pięć",
+   "dwa",
+   "Dziesięć",
+   "Siedemdziesiąt"
+  ],
+  "overlays": [
+   {
+    "tipo": "nota",
+    "valor": "4",
+    "etiqueta": "podręcznik",
+    "y": 420,
+    "desde": "Podręcznik",
+    "hasta": "Cztery."
+   },
+   {
+    "tipo": "nota",
+    "valor": "5",
+    "etiqueta": "aplikacja w telefonie",
+    "y": 420,
+    "desde": "Aplikacja",
+    "hasta": "Pięć."
+   },
+   {
+    "tipo": "nota",
+    "valor": "2",
+    "etiqueta": "specjalista o 4 nad ranem",
+    "y": 420,
+    "desde": "Wiadomość",
+    "hasta": "dwa."
+   },
+   {
+    "tipo": "nota",
+    "valor": "1",
+    "etiqueta": "szukanie w Google",
+    "y": 420,
+    "desde": "Wyszukiwanie",
+    "hasta": "wymieszane."
+   },
+   {
+    "tipo": "nota",
+    "valor": "10",
+    "etiqueta": "zero wątpliwości",
+    "y": 420,
+    "desde": "Medycyna",
+    "hasta": "Dziesięć."
+   },
+   {
+    "tipo": "cierre",
+    "viejo": "399 zł",
+    "nuevo": "79,99 zł",
+    "linea": "180 protokołów - PDF od razu",
+    "y": 560,
+    "desde": "Siedemdziesiąt",
+    "hasta": 0
+   }
+  ]
+ },
+ "9": {
+  "acentos": [
+   "niczego",
+   "infekcja",
+   "pierwsze",
+   "płaczących",
+   "Siedemdziesiąt"
+  ],
+  "overlays": [
+   {
+    "tipo": "nota_voz",
+    "ini": "DR",
+    "rotulo": "35 lat na SOR-ze",
+    "reloj": "00:10",
+    "y": 230,
+    "desde": "Trzydzieści",
+    "hasta": "dyżurze."
+   },
+   {
+    "tipo": "orden",
+    "titulo": "CO CHCIAŁBYM WTEDY WIEDZIEĆ",
+    "filas": [
+     [
+      "Dobre EKG nic nie wyklucza",
+      "nic nie wyklucza"
+     ],
+     [
+      "Świeże splątanie = infekcja",
+      "infekcja"
+     ],
+     [
+      "Wiedz, co jest pierwsze",
+      "pierwsze"
+     ]
+    ],
+    "y": 400,
+    "desde": "Raz.",
+    "hasta": "pierwsze."
+   },
+   {
+    "tipo": "placa",
+    "numero": "180",
+    "bajada": "protokołów, każdy na stronie",
+    "y": 640,
+    "desde": "protokołów,",
+    "hasta": "kolei."
+   },
+   {
+    "tipo": "cierre",
+    "viejo": "399 zł",
+    "nuevo": "79,99 zł",
+    "linea": "jedna płatność - PDF od razu",
+    "y": 560,
+    "desde": "Siedemdziesiąt",
+    "hasta": 0
+   }
+  ]
+ },
+ "10": {
+  "acentos": [
+   "czekać",
+   "grosze",
+   "kawa",
+   "płatność"
+  ],
+  "overlays": [
+   {
+    "tipo": "triage",
+    "rotulo": "4 NAD RANEM",
+    "items": [
+     "Pacjent nie może czekać",
+     "Pielęgniarka czeka na zlecenie",
+     "Liczysz w pamięci"
+    ],
+    "y": 330,
+    "desde": "stanie",
+    "hasta": "zlecenie."
+   },
+   {
+    "tipo": "orden",
+    "titulo": "POLICZ",
+    "filas": [
+     [
+      "180 protokołów",
+      "180"
+     ],
+     [
+      "44 grosze każdy",
+      "44 grosze"
+     ],
+     [
+      "Taniej niż kawa z automatu",
+      "kawa"
+     ]
+    ],
+    "y": 420,
+    "desde": "Siedemdziesiąt",
+    "hasta": "dole."
+   },
+   {
+    "tipo": "orden",
+    "titulo": "TE, KTÓRE PRZYCHODZĄ O 4:00",
+    "filas": [
+     [
+      "Sepsa - Hiperkaliemia",
+      "Sepsa"
+     ],
+     [
+      "Kwasica - Udar",
+      "Kwasica"
+     ],
+     [
+      "Odma - Ciąża pozamaciczna",
+      "Odma"
+     ]
+    ],
+    "y": 420,
+    "desde": "Sepsa.",
+    "hasta": "robisz."
+   },
+   {
+    "tipo": "cierre",
+    "viejo": "399 zł",
+    "nuevo": "79,99 zł",
+    "linea": "jedna płatność - PDF od razu",
+    "y": 560,
+    "desde": "Jedna",
+    "hasta": 0
+   }
+  ]
+ }
+}

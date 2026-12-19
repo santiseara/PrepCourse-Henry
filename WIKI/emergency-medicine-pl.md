@@ -1,0 +1,30 @@
+# Emergency Medicine PL — Medycyna Ratunkowa: Zero Wątpliwości (Polonia)
+
+> Clon polaco de la oferta de guardia (copia de la tienda PT): tienda `medycyna-ratunkowa-zero-watpliwosci` con landing PL, 8 ebooks regenerados por la IA de Impul, embudo 4 UP + 4 DS al 50 % y 10 ads EM01-EM10 con voz Orus en polaco. Palabra clave: **MEDYCYNA PL**.
+
+## Ideas clave
+- **Pedido (18/12/2026):** «la oferta de emergency para el idioma polaco… los ads, la página, los postpago, todo».
+- **Precio:** 399 zł → **79,99 zł** en ads y landing (decisión mía, ≈ 19,90 €; avisado a Santiago). En Impul, US$ como la PT: principal 27/72, bonos tachados 14,90/9,90/7,90, UP 59,90/39,90/20,90/59,90 (tachados ×2), DS al 50 %.
+- **Tienda:** «🇵🇱 (EM) Medycyna Ratunkowa: Zero Wątpliwości», *Copiar una tienda que ya tengo* desde la PT; idioma `pl`; checkout/pestaña/SEO «Medycyna Ratunkowa: Zero Wątpliwości».
+
+## Detalles / notas
+### Tienda (TERMINADA, falta cobro y pixel, que son de Santiago)
+- Contexto y descripción de la IA en polaco (Configuración → General). Productos con título/descr. PL (`~/Desktop/emergency-medicine/polaco/.taller/productos_pl.json`), PDFs sacados y **Generar todos · Editorial**: 8 PDFs en polaco (42-95 págs., 0 palabras en portugués), copia en `polaco/.taller/pdfs_pl/`.
+- Landing traducida (466 strings) + 15 imágenes rehechas sin IA (`polaco/.taller/imgs_pl/`) + las 4 páginas «full» del visor (19-22) en polaco.
+- 8 páginas TSL en polaco, gracias en polaco («Zakup zakończony!»), embudo activo; demo: DS1 ruleta 50 % → US$ 30.
+- ⚠️ **La copia de tienda rompe precios con decimales:** los UP quedaron 60/40/21/60 y el valor percibido de los bonos 1500/990/790. Se corrigieron a mano. El campo «Valor percibido» de los bonos no toma el setter de JS: hay que tipearlo.
+### Ads (10, `~/Desktop/emergency-medicine/anuncios-pl/`)
+- Guiones: `OUTPUTS/2026-12-18-guiones-emergency-medicine-PL.md` (PL + ES voseo). Tuteo, SOR/dyżur/rezydent, números en letras, mmHg (180/110 en vez de 18/11).
+- Voz **Orus · gemini-3.8-flash-tts · AI Studio web (searasantiago58, /u/1/)**, estilo «Lekarz SOR-u z Warszawy, 45 lat…» (`anuncios-pl/work/estilo_orus_pl.txt`). Juez de acento: **10/10 polaco nativo**. Speed 1,00; quedan 41-54 s.
+- Scripts: `em_voz_pl.py`, `em_edit_pl.py`, `em_gfx_pl.py`, `em_planes_pl.json` (mismo b-roll que PT).
+- Descripción de los ads: `OUTPUTS/2026-12-18-descripcion-ads-emergency-medicine-PL.md`.
+
+## Preguntas abiertas
+- Cobro y pixel (Santiago).
+- UP2 habla de «niveles de codificación» (en Polonia el SOR no se factura así); se puede localizar a «rozliczenie z NFZ».
+
+## Relacionado
+[[emergency-medicine-pt]] · [[emergency-medicine-us]] · [[embudo-vsl-post-pago]] · [[guiones-y-anuncios]]
+
+## Fuentes
+- Pedido de Santiago en el chat (18/12/2026).

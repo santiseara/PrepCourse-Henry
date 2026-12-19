@@ -26,6 +26,8 @@
 ### Descripción de los ads
 - Texto principal en PT-PT (traducido de la descripción US que pasó Santiago): `OUTPUTS/2026-12-18-descripcion-ads-emergency-medicine-PT.md`. Botón de Meta en PT-PT = «Saiba mais».
 
+- 🆕 18/12: las 4 imágenes «full» del visor de páginas (19-22, `data-full`) seguían en francés; reemplazadas por las páginas PT (`pages_fork/r06-r09.png`).
+
 ## Preguntas abiertas
 - Cobro y pixel de la tienda (Santiago).
 - Las páginas de protocolo rehechas en las imágenes 06-09 de la landing tienen dosis puestas a mano: conviene que las mire alguien del rubro.

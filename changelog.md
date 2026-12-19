@@ -1,3 +1,8 @@
+## 2026-12-19 — Vidas Pasadas BG: quiz, tienda, pospagos y 10 ads (VSL a falta del avatar)
+- Tienda `minali-zhivoti` (copia de la UA): quiz a 16,90 €, 8 productos, audio del regalo 1, 8 TSL, embudo activo recorrido en la demo. 10 ads VP-BG-01 a 10 en Drive ADS BULGARIA.
+- VSL: voz, placas y subtítulos listos; falta el avatar (147 créditos de HeyGen, quedaban 4).
+- WIKI: `vidas-pasadas-bg.md`, index. OUTPUTS: guiones de ads, guion del VSL y descripción (búlgaro y español).
+
 ## 2026-12-19 — Emergency FR y PL: valores y precio corregidos
 - FR: bonos de 14990/9990/7990 a 14,90/9,90/7,90 y portada de «Doses de poche». PL: principal de US$ 27 a US$ 19,30. Verificado en los dos checkouts.
 - WIKI `emergency-medicine-pl.md`: regla de control antes y después de guardar un producto.

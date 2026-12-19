@@ -1,3 +1,9 @@
+## 2026-12-19 — Emergency Medicine IT: tienda, landing, pospagos y 10 ads
+- Tienda `medicina-d-urgenza-zero-dubbi` (copia de la PL): idioma it, 8 ebooks IA en italiano, landing + 22 imágenes, 8 TSL, gracias en italiano, embudo activo recorrido en la demo. 19,90 € en la landing, US$ 21,28 en Impul.
+- 10 ads EM01-EM10 IT (voz Orus). Scripts `em_*_it`, guiones y descripción en OUTPUTS.
+- Hallazgo: la guía principal y el pediátrico casi no traen dosis en números (IT, y también FR/PT/PL).
+- WIKI: `emergency-medicine-it.md`, index.
+
 ## 2026-12-19 — Caza quiz AR/BR: 5 ofertas
 - OUTPUTS: informe y links. Dominios sumados a `.ofertas-quemadas.txt`. Scripts nuevos en `scripts-vsl/`: `biblioteca_agrupar.py` y `quiz_recorrer.py`.
 

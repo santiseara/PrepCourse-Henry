@@ -1,3 +1,7 @@
+## 2026-12-19 — Emergency FR y PL: valores y precio corregidos
+- FR: bonos de 14990/9990/7990 a 14,90/9,90/7,90 y portada de «Doses de poche». PL: principal de US$ 27 a US$ 19,30. Verificado en los dos checkouts.
+- WIKI `emergency-medicine-pl.md`: regla de control antes y después de guardar un producto.
+
 ## 2026-12-19 — Emergency PL: nombres de los bonos corregidos
 - Los 3 bonos mostraban el precio como título; corregidos en vivo. Revisados los títulos del resto de las tiendas.
 

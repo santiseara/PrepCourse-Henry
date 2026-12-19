@@ -4,7 +4,7 @@
 
 ## Ideas clave
 - **Pedido (18/12/2026):** «la oferta de emergency para el idioma polaco… los ads, la página, los postpago, todo».
-- **Precio:** 399 zł → **79,99 zł** en ads y landing (decisión mía, ≈ 19,90 €; avisado a Santiago). En Impul, US$ como la PT: principal 27/72, bonos tachados 14,90/9,90/7,90, UP 59,90/39,90/20,90/59,90 (tachados ×2), DS al 50 %.
+- **Precio:** 399 zł → **79,99 zł** en ads y landing (decisión mía, ≈ 19,90 €; avisado a Santiago). En Impul, US$ como la PT: principal 27/72 (19,30/72 desde el 19/12), bonos tachados 14,90/9,90/7,90, UP 59,90/39,90/20,90/59,90 (tachados ×2), DS al 50 %.
 - **Tienda:** «🇵🇱 (EM) Medycyna Ratunkowa: Zero Wątpliwości», *Copiar una tienda que ya tengo* desde la PT; idioma `pl`; checkout/pestaña/SEO «Medycyna Ratunkowa: Zero Wątpliwości».
 
 ## Detalles / notas
@@ -14,6 +14,9 @@
 - 8 páginas TSL en polaco, gracias en polaco («Zakup zakończony!»), embudo activo; demo: DS1 ruleta 50 % → US$ 30.
 - ⚠️ **La copia de tienda rompe precios con decimales:** los UP quedaron 60/40/21/60 y el valor percibido de los bonos 1500/990/790. Se corrigieron a mano. El campo «Valor percibido» de los bonos no toma el setter de JS: hay que tipearlo.
 - **Corrección de Santiago (19/12/2026):** los 3 bonos habían quedado titulados «14.90 / 9.90 / 7.90» (el precio escrito en el campo Título). Corregidos a Dawki w Kieszeni, 40 Skal Ratunkowych y 30 Kart Zleceń. **Regla:** después de tocar precios, releer los títulos en el checkout en vivo, no sólo en el panel.
+- **Precio corregido (19/12/2026, OK de Santiago):** principal de US$ 27 a **US$ 19,30** (= 79,99 zł de la landing); tachado sigue en 72. Verificado en el checkout.
+- **Tienda francesa (`medecine-d-urgence-zero-approximation`), 19/12/2026:** los bonos estaban cargados 14990/9990/7990 (miles de dólares); corregidos a 14,90/9,90/7,90 y portada nueva para «Doses de poche». Checkout OK (ahorro US$ 77,70). El principal cobra US$ 27 y la landing dice 19,90 € (≈ US$ 21,28): pendiente de decisión.
+- **Regla de Santiago («dejá de tener esos errores»):** al guardar un producto en Impul, comprobar título Y precio ANTES de apretar Guardar (si no coinciden, no guardar) y después mirar el checkout en vivo: nombres, valores, ahorro, portadas y que el precio en US$ equivalga al de la landing.
 ### Ads (10, `~/Desktop/emergency-medicine/anuncios-pl/`)
 - Guiones: `OUTPUTS/2026-12-18-guiones-emergency-medicine-PL.md` (PL + ES voseo). Tuteo, SOR/dyżur/rezydent, números en letras, mmHg (180/110 en vez de 18/11).
 - Voz **Orus · gemini-3.8-flash-tts · AI Studio web (searasantiago58, /u/1/)**, estilo «Lekarz SOR-u z Warszawy, 45 lat…» (`anuncios-pl/work/estilo_orus_pl.txt`). Juez de acento: **10/10 polaco nativo**. Speed 1,00; quedan 41-54 s.

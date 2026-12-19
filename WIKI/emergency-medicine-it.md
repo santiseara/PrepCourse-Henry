@@ -24,7 +24,8 @@
 - Guiones: `OUTPUTS/2026-12-19-guiones-emergency-medicine-IT.md` (IT + ES voseo). Descripción: `OUTPUTS/2026-12-19-descripcion-ads-emergency-medicine-IT.md`.
 - Voz **Orus · gemini-3.8-flash-tts · AI Studio web**; speed 1,00. Texto comparado con el guion; **sin juez de acento**.
 - Scripts: `em_voz_it.py`, `em_edit_it.py`, `em_gfx_it.py`, `em_planes_it.json` (lo genera `em_mk_planes_it.py`), `em_cierre_it.py` (nombres con el hook).
-- Drive: EMERGENCY MUNDO / **ADS ITALIANO** (cuenta searasantiago58, /u/1/).
+- Drive: EMERGENCY MUNDO / **ADS ITALIANO** (id `1wvL8u3ZTNTaITUsimsB9tRcP9LmNE1IP`, cuenta searasantiago58, /u/1/), los 10 recomprimidos a ~9 MB y nombrados con el hook.
+- Subida rápida: input «acumulador» propio (un `file_upload` por archivo) y después un solo `DataTransfer` con los 10 al input de Drive.
 
 ## Preguntas abiertas
 - Cobro, pixel y dominio (Santiago).

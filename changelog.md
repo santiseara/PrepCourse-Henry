@@ -1,3 +1,6 @@
+## 2026-12-19 — Emergency PL: nombres de los bonos corregidos
+- Los 3 bonos mostraban el precio como título; corregidos en vivo. Revisados los títulos del resto de las tiendas.
+
 ## 2026-12-19 — Emergency Medicine IT: tienda, landing, pospagos y 10 ads
 - Tienda `medicina-d-urgenza-zero-dubbi` (copia de la PL): idioma it, 8 ebooks IA en italiano, landing + 22 imágenes, 8 TSL, gracias en italiano, embudo activo recorrido en la demo. 19,90 € en la landing, US$ 21,28 en Impul.
 - 10 ads EM01-EM10 IT (voz Orus). Scripts `em_*_it`, guiones y descripción en OUTPUTS.

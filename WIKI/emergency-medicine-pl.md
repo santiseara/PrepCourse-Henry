@@ -13,6 +13,7 @@
 - Landing traducida (466 strings) + 15 imágenes rehechas sin IA (`polaco/.taller/imgs_pl/`) + las 4 páginas «full» del visor (19-22) en polaco.
 - 8 páginas TSL en polaco, gracias en polaco («Zakup zakończony!»), embudo activo; demo: DS1 ruleta 50 % → US$ 30.
 - ⚠️ **La copia de tienda rompe precios con decimales:** los UP quedaron 60/40/21/60 y el valor percibido de los bonos 1500/990/790. Se corrigieron a mano. El campo «Valor percibido» de los bonos no toma el setter de JS: hay que tipearlo.
+- **Corrección de Santiago (19/12/2026):** los 3 bonos habían quedado titulados «14.90 / 9.90 / 7.90» (el precio escrito en el campo Título). Corregidos a Dawki w Kieszeni, 40 Skal Ratunkowych y 30 Kart Zleceń. **Regla:** después de tocar precios, releer los títulos en el checkout en vivo, no sólo en el panel.
 ### Ads (10, `~/Desktop/emergency-medicine/anuncios-pl/`)
 - Guiones: `OUTPUTS/2026-12-18-guiones-emergency-medicine-PL.md` (PL + ES voseo). Tuteo, SOR/dyżur/rezydent, números en letras, mmHg (180/110 en vez de 18/11).
 - Voz **Orus · gemini-3.8-flash-tts · AI Studio web (searasantiago58, /u/1/)**, estilo «Lekarz SOR-u z Warszawy, 45 lat…» (`anuncios-pl/work/estilo_orus_pl.txt`). Juez de acento: **10/10 polaco nativo**. Speed 1,00; quedan 41-54 s.

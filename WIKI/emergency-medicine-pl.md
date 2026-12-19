@@ -19,6 +19,15 @@
 - Scripts: `em_voz_pl.py`, `em_edit_pl.py`, `em_gfx_pl.py`, `em_planes_pl.json` (mismo b-roll que PT).
 - Descripción de los ads: `OUTPUTS/2026-12-18-descripcion-ads-emergency-medicine-PL.md`.
 
+## ⏭️ Estado para retomar (palabra clave MEDYCYNA PL)
+- HECHO: tienda completa y verificada (landing, ebooks, precios, 8 pospagos, gracias, demo), voces 10/10, EM01-EM06 renderizados.
+- FALTA (en este orden):
+  1. Terminar el render: `cd ~/PrepCourse-Henry/OUTPUTS/scripts-vsl && python3 em_edit_pl.py 7` (después 8, 9, 10) si EM07-EM10 no están en `~/Desktop/emergency-medicine/anuncios-pl/`.
+  2. Revisar las hojas de cuadros (textos que se salgan, nada en portugués).
+  3. Renombrar con la regla «EMxx - <2 primeras frases del hook>.mp4» (local y Drive).
+  4. Recomprimir a ~9,5 MB en `.subida/em-pl-1218/drive/` y subir a Drive **EMERGENCY MUNDO / ADS POLACO** (id `1c0aKvaLM_tmb21vvJ_lcNl1gd62RvX4Q`) por Drive web (input + drop sobre «Suelta archivos aquí»).
+  5. Commit/push y avisar a Santiago.
+
 ## Preguntas abiertas
 - Cobro y pixel (Santiago).
 - UP2 habla de «niveles de codificación» (en Polonia el SOR no se factura así); se puede localizar a «rozliczenie z NFZ».

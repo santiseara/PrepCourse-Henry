@@ -369,6 +369,15 @@
 - ✅ **10 ads UA** (`~/Desktop/retrato-del-amor/ucraniano/anuncios/RETRATO-UA-01..10`, 59-95 s): sincronía 0 ms de audio y ≤1 cuadro; copias de ~9,3 MB en Drive **ADS UCRANIANO**. El conector de Drive rechaza ~9 MB (HTTP 413): se suben por Drive web, **un `<input>` nuevo por archivo** (Nuevo → Subir archivo cada vez; reusar el input no dispara la carga). Los 8 ebooks quedaron «Listo» con tapas UA (en la grilla las tapas pueden verse en blanco hasta recargar).
 
 
+## 🇧🇬 Versión búlgara — *Портретът на любовта* (19/12/2026) · palabra clave **RETRATO BG**
+- Experta **Марта Изворова** (Ríos → río/manantial), «ти», «мила моя», «пламък близнак». Bulgaria usa **euro** desde el 1/1/2026. Precios de siempre: quiz 16,90 € (salida 11,50 €), Impul US$ 17,90, bonos 16,90/11,90/9,90, UP 59,90/39,90/20,90/59,90, DS 35,90/23,90/14,90/29,90.
+- ✅ **Tienda `portretat-na-lyubovta.impultienda.ar`** («🇧🇬 (RET) Портретът на любовта»), copiada de la ucraniana: quiz con los 2 videos, 8 productos, tapas nuevas, principal + 3 bonos + UP4 por la IA (Editorial), UP1-3 con PDF propios, embudo `b49c0c5c…` **activo** con las 8 TSL y gracias en búlgaro. Verificado en vivo: `lang=bg`, checkout US$ 17.90 con los bonos en búlgaro.
+- ⛔ **Regla (19/12): Gemini 3.1 Flash TTS corta finales de toma sin avisar** (faltaban frases en `desenho_1`, `recado_1` y `recado_2`, con duración «razonable»). Antes de usar una voz: transcribirla con Whisper (`vad_filter=False`) y comprobar la **última frase**. HeyGen también transcribe el audio subido: leerlo antes de Generar.
+- En una tienda copiada, los PDF heredados del idioma viejo se sacan siempre, sin preguntar (Santiago, 19/12).
+- ⚠️ La salida del quiz promete 11,50 € pero va al mismo checkout (US$ 17,90), igual que en los otros idiomas. Los cupones de Impul no funcionan con Whop; queda por probar «Downsell pre-compra».
+- ⏳ **Ads:** 10 voces listas (`ads-bg-1219/BG01-10.mp3`). HeyGen hizo el 1 y el 6; faltan 02, 03, 04, 05, 07, 08, 09 y 10 (~155 créditos; quedaban 4). Taller `~/Desktop/retrato-del-amor/.taller-bg/`.
+- Falta (de Santiago): cobro, pixel y dominio.
+
 ## 📝 Descripción de los anuncios — molde fijo para todos los idiomas (18/12/2026)
 - **Regla de Santiago (18/12):** cuando pida «la descripción de los anuncios» de Retrato en otro idioma, se entrega **siempre este mismo texto** traducido a ese idioma, sin cambiar la estructura. La experta va con el nombre local del país (regla Marta Ríos a la local: HU = **Márta Rácz**, UA = **Марта Потоцька**, …), nunca «Marta Ríos».
 - **Molde (húngaro, tal como lo pasó él, con el nombre corregido):**

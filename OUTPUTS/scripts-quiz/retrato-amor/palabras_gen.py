@@ -3,15 +3,16 @@ import sys, json, difflib, unicodedata, re
 from faster_whisper import WhisperModel
 LG=sys.argv[1]; V=f'{LG}/voz'
 def norm(s):
-    if LG=='uk': return re.sub(r'[^\w]|_','',s.lower().replace('ʼ','').replace("'",'').replace('’',''))   # cirílico: no pasar a ascii
+    if LG in ('uk','bg'): return re.sub(r'[^\w]|_','',s.lower().replace('ʼ','').replace("'",'').replace('’',''))   # cirílico: no pasar a ascii
     return re.sub(r'[^a-z0-9]','',unicodedata.normalize('NFD',s.lower()).encode('ascii','ignore').decode())
-m=WhisperModel('medium' if LG in ('pl','pt','cs','uk') else 'small',device='cpu',compute_type='int8')
-PRECIO={'en':(['seventeen','dollars','and','ninety','cents.'],'$17.90.'),'hu':(['ötezer-kilencszázkilencven','forintot.'],'5990 Ft-ot.'),'de':(['siebzehn','Euro','neunzig.'],'17,90 €.'),'it':(['diciassette','euro','e','novanta.'],'17,90 €.'),'pt':(['quinze','euros','e','noventa','cêntimos.'],'15,90 €.'),'cs':(['čtyři','sta','devět','korun.'],'409 Kč.'),'uk':(['сімсот','девʼяносто','девʼять','гривень.'],'799 грн.'),'pl':(['pięćdziesiąt','dziewięć','złotych','dziewięćdziesiąt','dziewięć','groszy.'],'59,99 zł.')}[LG]
+m=WhisperModel('medium' if LG in ('pl','pt','cs','uk','bg') else 'small',device='cpu',compute_type='int8')
+PRECIO={'en':(['seventeen','dollars','and','ninety','cents.'],'$17.90.'),'hu':(['ötezer-kilencszázkilencven','forintot.'],'5990 Ft-ot.'),'de':(['siebzehn','Euro','neunzig.'],'17,90 €.'),'it':(['diciassette','euro','e','novanta.'],'17,90 €.'),'pt':(['quinze','euros','e','noventa','cêntimos.'],'15,90 €.'),'cs':(['čtyři','sta','devět','korun.'],'409 Kč.'),'uk':(['сімсот','девʼяносто','девʼять','гривень.'],'799 грн.'),'bg':(['шестнайсет','евро','и','деветдесет','цента.'],'16,90 €.'),'pl':(['pięćdziesiąt','dziewięć','złotych','dziewięćdziesiąt','dziewięć','groszy.'],'59,99 zł.')}[LG]
 ANC={'en':{'desenho':{'VOZ_PRONTO':'There,','LAPIS_INI':'Let me start','LAPIS_FIM':'deserves.','VOLTA':'There...'},'recado':{'PRECO_T':'seventeen'}},
      'hu':{'desenho':{'VOZ_PRONTO':'Így, most','LAPIS_INI':'Hadd kezdjem','LAPIS_FIM':'gondossággal.','VOLTA':'Így...'},'recado':{'PRECO_T':'ötezer-kilencszázkilencven'}},
      'de':{'desenho':{'VOZ_PRONTO':'So, jetzt','LAPIS_INI':'Ich fange','LAPIS_FIM':'verdient.','VOLTA':'So...'},'recado':{'PRECO_T':'siebzehn'}},
      'it':{'desenho':{'VOZ_PRONTO':'Ecco, ora','LAPIS_INI':'Comincio il tuo','LAPIS_FIM':'merita.','VOLTA':'Ecco...'},'recado':{'PRECO_T':'diciassette'}},
      'pt':{'desenho':{'VOZ_PRONTO':'Muito bem, agora','LAPIS_INI':'Vou começar o teu','LAPIS_FIM':'merece.','VOLTA':'E...'},'recado':{'PRECO_T':'quinze'}},
+     'bg':{'desenho':{'VOZ_PRONTO':'Така, а сега','LAPIS_INI':'Започвам да рисувам.','LAPIS_FIM':'заслужава.','VOLTA':'И...'},'recado':{'PRECO_T':'шестнайсет'}},
      'uk':{'desenho':{'VOZ_PRONTO':'Отже, а тепер','LAPIS_INI':'Починаю малювати.','LAPIS_FIM':'заслуговує.','VOLTA':'І...'},'recado':{'PRECO_T':'сімсот'}},
      'cs':{'desenho':{'VOZ_PRONTO':'Tak, a teď','LAPIS_INI':'Pustím se do','LAPIS_FIM':'zaslouží.','VOLTA':'A...'},'recado':{'PRECO_T':'čtyři'}},
      'pl':{'desenho':{'VOZ_PRONTO':'Dobrze, teraz','LAPIS_INI':'Zaczynam twój','LAPIS_FIM':'zasługuje.','VOLTA':'No i...'},'recado':{'PRECO_T':'pięćdziesiąt'}}}[LG]

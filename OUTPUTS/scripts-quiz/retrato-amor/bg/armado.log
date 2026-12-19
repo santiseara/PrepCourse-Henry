@@ -1,0 +1,7 @@
+desenho 157 palabras; diferencias con whisper: [('replace', ' ще', 'те'), ('replace', ' онси', 'онзи'), ('replace', ' он', 'у'), ('replace', ' моливат', 'моливът'), ('replace', ' твойто', 'твоето'), ('replace', ' свържих.', 'свърших.'), ('replace', ' настрахнах.', 'настръхнах.')] · fin 55.8
+recado 275 palabras; diferencias con whisper: [('replace', ' сиада', 'сяда'), ('replace', ' дума', 'дома'), ('replace', ' най -важното.', 'най-важното.'), ('replace', ' Мяството,', 'мястото,'), ('replace', ' по -близо  от  колкото', 'по-близо, отколкото'), ('replace', ' 24', 'двадесет и четири'), ('replace', ' него', 'не го'), ('replace', ' За  това', 'Затова'), ('replace', ' 16', 'шестнайсет'), ('replace', ' 90', 'деветдесет')] · fin 97.98
+anclas {'VOZ_PRONTO': np.float64(6.36), 'LAPIS_INI': np.float64(8.34), 'LAPIS_FIM': np.float64(49.98), 'VOLTA': np.float64(50.12), 'PRECO_T': np.float64(77.58)}
+castellano que queda (fuera de comentarios): {'dibujo': 2}
+OK /Users/santiagoseara/PrepCourse-Henry/OUTPUTS/scripts-quiz/retrato-amor/bg/sitio_bg 283 KB
+OK bg/quiz-portretat-na-lyubovta.txt 1.24 MB (tope 1,5) · URLs de Recursos faltantes: 1 de 22
+FIN 0

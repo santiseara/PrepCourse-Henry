@@ -1,3 +1,6 @@
+## 2026-12-19 — Caza quiz AR/BR: 5 ofertas
+- OUTPUTS: informe y links. Dominios sumados a `.ofertas-quemadas.txt`. Scripts nuevos en `scripts-vsl/`: `biblioteca_agrupar.py` y `quiz_recorrer.py`.
+
 ## 2026-12-18 — Emergency Medicine PL: tienda, landing, pospagos y 10 ads
 - Tienda `medycyna-ratunkowa-zero-watpliwosci` (copia de la PT): idioma pl, 8 ebooks con PDFs IA en polaco, landing + 19 imágenes en polaco, 8 TSL, gracias en polaco, embudo activo probado (DS 50 %).
 - Precios rotos por la copia (60/40/21/60, bonos 1500/990/790) corregidos. PT: imágenes «full» 19-22 pasadas de francés a portugués.

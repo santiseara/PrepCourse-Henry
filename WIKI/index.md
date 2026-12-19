@@ -224,6 +224,7 @@
 - [[lunar-spell]] — ritual de amor del hilo rojo en inglés: análisis de 640 ads y 10 ads de testeo (LUNAR)
 
 ## Outputs
+- [2026-12-18 · Registro del día, todas las tiendas](../OUTPUTS/2026-12-18-registro-todas-las-tiendas.md) — facturación, gasto, ganancia y ROAS por tienda; true ROAS 1,84
 - [Descripción de ads · Santa Biblia — 16/12](../OUTPUTS/2026-12-16-descripcion-ads-santa-biblia.md) — corta, con emojis, español neutro · ver [[santa-biblia]]
 - 2026-12-16 · [Landing Psoas Release EN](../OUTPUTS/2026-12-16-landing-psoas-release-en.html) · ver [[psoas-release]]
 - 2026-12-14 · [VSL Memoria Activa AR](../OUTPUTS/2026-12-14-vsl-memoria-activa-AR.md) · [plan de edición](../OUTPUTS/2026-12-14-vsl-memoria-activa-plan-edicion.md) · ver [[memoria-activa]]
@@ -237,6 +238,7 @@
 - [2026-12-13 · Guiones Emergency Medicine FR (EM01-EM10 en francés)](../OUTPUTS/2026-12-13-guiones-emergency-medicine-FR.md)
 - [2026-12-12 · VSL pospagos Retrato EN/HU](../OUTPUTS/2026-12-12-vsl-pospagos-retrato-en-hu.md) — 4 guiones molde Vidas Pasadas, inglés, húngaro y castellano
 - [2026-12-11 — Retrato del Amor: 5 renovaciones "una frase" (31-35)](../OUTPUTS/2026-12-11-renovaciones-una-frase-retrato-del-amor.md) — el formato del 27 (CPA $1,81, el mejor de la tanda) con 5 frases nuevas de ~10 s · ver [[retrato-del-amor]]
+- [Caza quiz AR/BR, 5 ofertas](../OUTPUTS/2026-12-19-caza-quiz-ar-br-cinco-ofertas.md) (19/12) — Abuela Gitana (180), Hipnozia (68), Nutrilia perros BR (67), Pombagira (48), Vuelve tu Ex (40)
 - [Caza TSL EN/FR/HU + quiz AR/BR, PARCIAL](../OUTPUTS/2026-12-16-caza-tsl-y-quiz-parcial.md) (16/12) — 2 firmes (Número Maestro, Jewellery From Home) y 6 por verificar
 - [Caza Francia y Hungría, 6 ofertas](../OUTPUTS/2026-12-15-caza-francia-hungria.md) (15/12)
 - [2026-12-14 — Caza de quiz AR/BR (parcial): 6 ofertas](../OUTPUTS/2026-12-14-caza-quiz-ar-br-parcial.md) — Lunar Spell (hechizo de amor ES, 640), Liviandad (drenaje linfático AR, ~100, AR$ 19.999), Una Carta al Día (~97), Tiempo para Florecer (~40), Oração de Santo Antônio (BR, ~33), Ángel de la guarda ES (~81, molde ya visto) + 2.ª pasada: CertiObra (certificado de albañil AR, 78, AR$ 19.990); ingresos extra en quiz casi vacío · [links](../OUTPUTS/2026-12-14-links-caza-quiz-ar-br.txt) · ver [[caza-de-ofertas]]

@@ -1,6 +1,6 @@
-## 2026-12-19 — Retrato del Amor BG: quiz, tienda y pospagos (ads a falta de créditos de HeyGen)
+## 2026-12-19 — Retrato del Amor BG: quiz, tienda y pospagos y 10 ads (terminado)
 - Tienda `portretat-na-lyubovta` publicada: quiz con 2 videos, 8 productos, embudo activo. Verificada en vivo.
-- 10 guiones y voces; 2 avatares hechos, faltan 8 (~155 créditos).
+- 10 ads terminados y en Drive *ADS BULGARO*.
 - WIKI `retrato-del-amor.md` (sección 🇧🇬 y regla de control de finales de voz), index.
 
 ## 2026-12-19 — Vidas Pasadas BG: quiz, tienda, pospagos y 10 ads (VSL terminado)

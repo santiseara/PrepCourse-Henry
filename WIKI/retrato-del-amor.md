@@ -375,7 +375,8 @@
 - ⛔ **Regla (19/12): Gemini 3.1 Flash TTS corta finales de toma sin avisar** (faltaban frases en `desenho_1`, `recado_1` y `recado_2`, con duración «razonable»). Antes de usar una voz: transcribirla con Whisper (`vad_filter=False`) y comprobar la **última frase**. HeyGen también transcribe el audio subido: leerlo antes de Generar.
 - En una tienda copiada, los PDF heredados del idioma viejo se sacan siempre, sin preguntar (Santiago, 19/12).
 - ⚠️ La salida del quiz promete 11,50 € pero va al mismo checkout (US$ 17,90), igual que en los otros idiomas. Los cupones de Impul no funcionan con Whop; queda por probar «Downsell pre-compra».
-- ⏳ **Ads:** 10 voces listas (`ads-bg-1219/BG01-10.mp3`). HeyGen hizo el 1 y el 6; faltan 02, 03, 04, 05, 07, 08, 09 y 10 (~155 créditos; quedaban 4). Taller `~/Desktop/retrato-del-amor/.taller-bg/`.
+- ✅ **10 ads terminados (19/12)**, 57-88 s, 720x1280, −14 LUFS, audio 0 ms / imagen ≤1 cuadro: `~/Desktop/retrato-del-amor/bulgaro/anuncios/RETRATO-BG-01..10` y Drive → *ADS BULGARO* (`1rnbIC4FUCIIcIET8FsSxf8nYFMYO6E0B`, copias de ~9,4 MB). Taller `.taller-bg/`: `recoger.py N` (toma la descarga de HeyGen comprobando el audio), `cola.sh` (monta en orden) y `subir_bg.sh`.
+- ⚠️ HeyGen: si el audio tarda en procesar, el recorrido automático deja **Avatar 6 Pro (47 créditos)**. Antes de Generar, comprobar por código que diga «Avatar IV» y cueste ≤26; esperar 30 s tras subir el audio.
 - Falta (de Santiago): cobro, pixel y dominio.
 
 ## 📝 Descripción de los anuncios — molde fijo para todos los idiomas (18/12/2026)

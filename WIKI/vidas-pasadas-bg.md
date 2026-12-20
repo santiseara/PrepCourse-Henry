@@ -21,9 +21,8 @@
 ## Estado (19/12/2026)
 - ✅ Tienda `minali-zhivoti.impultienda.ar` «🇧🇬 (VP) Минали животи» (copiada de la ucraniana): quiz en vivo, 8 productos, Подарък 1 como link externo, 8 páginas TSL, página de gracias en búlgaro. Embudo **Activo**, recorrido en el demo por la rama de rechazo completa.
 - ✅ 10 ads en Drive *Test de vida pasada / ADS BULGARIA*.
-- ⏳ **VSL: falta el avatar.** La cuenta de HeyGen de Santiago quedó en 4 créditos y hacen falta **147** (76 + 71, Avatar IV 720p). Hay un borrador de la parte 1 con el audio ya subido (`0f4b030793f14fc4a77a7d27ae94af14`); volver a elegir Avatar IV 720p, quedó en Avatar 6 Pro.
-  - Después: bajar a `.taller/vsl/plan/heygen_parte1.mp4` y `heygen_parte2.mp4` → `avatar_armar.py` → `render_fr.py` → `ctrl_final.py`. Salida `vsl/VSL-MINALI-ZHIVOTI.mp4`. La oferta arranca en «Под това видео има бутон».
-  - Luego Santiago lo sube a Panda, pasa el embed, y se rearma y pega el quiz (hoy está en vivo sin VSL).
+- ✅ **VSL `vsl/VSL-MINALI-ZHIVOTI.mp4`** (15:03, 159 MB), avatar en Avatar IV 720p (147 créditos). Control final: labios 0 cuadros en 17 puntos, voz 0 ms, subtítulos 14/16 (los 2 «falsos» son del transcriptor: cifras y palabras partidas). La oferta («Под това видео има бутон») arranca a los **784 s**.
+- ⏳ Santiago lo sube a Panda y pasa el embed → `build_idioma.py bg <iframe.txt> 784` → pegar el quiz en la tienda (hoy está en vivo sin VSL).
 - Falta (de Santiago): cobro y pixel.
 
 ## Preguntas abiertas

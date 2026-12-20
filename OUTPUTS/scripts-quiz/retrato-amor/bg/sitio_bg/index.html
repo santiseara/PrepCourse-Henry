@@ -562,15 +562,13 @@ body.ckesc .sp-agu{background:#0e0a1f;border:1px solid rgba(242,213,147,.18);col
 /* ===== CONFIG (lo único que se toca para salir al aire) ===== */
 const CONFIG={
   CHECKOUT:'/checkout',           /* relativo: el quiz vive en la misma tienda de ImpulTienda */
-  CHECKOUT_SALIDA:'/checkout',    /* la salida usa el mismo checkout hasta que haya uno propio */
   PRECIO:16.90,                   /* precio del retrato en euros (19/12: US$ 17,90 = 16,74 €) */
-  PRECIO_SALIDA:11.50,            /* oferta de salida: ~el mismo 68 % del original */
   CARTAS_PCT:50,                   /* % que arranca por el abanico de 10 cartas; el resto, por "¿Cómo está tu corazón?" (igual que ellos) */
   PIXEL_ID:''                      /* pixel de Meta (opcional) */
 };
 const API='';
 /* preços ativos: 37/24,90 (v2). O reserva abaixo é igual ao precos.js, para nunca mostrar outro valor se ele não carregar. */
-const P = {front:CONFIG.PRECIO,down:CONFIG.PRECIO_SALIDA,cheio:CONFIG.PRECIO,audio:'a/recado-64.mp3',legenda:'',versao:'bg1'};
+const P = {front:CONFIG.PRECIO,cheio:CONFIG.PRECIO,audio:'a/recado-64.mp3',legenda:'',versao:'bg1'};
 /* guarda de onde ela veio (utm_*, fbclid, ttclid) na 1ª abertura */
 const ORIGEM=(()=>{ let o={}; try{ o=JSON.parse(localStorage.getItem('sq-origem'))||{}; }catch(e){}
   const q=new URLSearchParams(location.search); let mudou=false;
@@ -586,12 +584,7 @@ let ck27=false, dsT=null;
 addEventListener('popstate',()=>{ if(DS!=='novo'||!ck27||S.dsVista||S.ped) return;
   S.dsVista=1; ev('saida_aberta',{via:'voltar_celular'}); ckFim(); saida(); });
 function dsParada(){ clearTimeout(dsT); }   /* 28/10: janelinha de R$ 14,90 desligada */
-function dsPop(via){ if(S.dsPop||document.querySelector('.ds-sh')) return; S.dsPop=1; clearTimeout(dsT); ev('saida_janela',{via});
-  const f=el('div','ds-fundo'); const sh=el('div','ds-sh',`<div class="ds-ed"><img src="${I('mesa')}" alt="Марта"><p>Мила моя, ако сега ти се налага да броиш всяко евро, няма страшно. Ще ти направя портрета за <b>${R$(P.down)}</b>, а останалото ще платя аз от джоба си. 🤍</p></div>
-    <div class="ds-pr"><s>${R$(P.front)}</s><b>${R$(P.down)}</b></div>`);
-  const go=el('button','ds-go',`Да, приемам за ${R$(P.down)}`); go.onclick=()=>{ ev('saida_aceitou',{via}); S.dsVista=1; f.remove(); sh.remove(); ckFim(); checkout(P.down); };
-  const no=el('button','ds-no',`Не, предпочитам да платя ${R$(P.front)}`); no.onclick=()=>{ ev('saida_recusou',{via}); f.remove(); sh.remove(); };
-  sh.append(go,no); f.onclick=no.onclick; document.body.append(f,sh); }
+function dsPop(){}
 /* _fbp/_fbc vão junto do pedido para a Conversions API casar a compra com quem clicou no anúncio */
 function metaIds(){ const c=k=>{ const m=document.cookie.match(new RegExp('(?:^|; )'+k+'=([^;]*)')); return m?decodeURIComponent(m[1]):''; };
   let fbc=c('_fbc'); if(!fbc&&ORIGEM.fbclid) fbc='fb.1.'+Date.now()+'.'+ORIGEM.fbclid;
@@ -1025,30 +1018,19 @@ function destino(url){ const q=new URLSearchParams(location.search), o=new URLSe
 let yendo=false;
 function checkout(v){ if(yendo) return; yendo=true; setTimeout(()=>yendo=false,4000); S.preco=v; S.fueCk=1; regrava();
   ev('fazer_pedido',{valor:v}); try{ if(window.fbq) fbq('track','InitiateCheckout',{value:v,currency:'EUR'}); }catch(e){}
-  const url=destino(v===P.down?CONFIG.CHECKOUT_SALIDA:CONFIG.CHECKOUT); if(window.__PRUEBA){ window.__DESTINO=url; return; } location.href=url; }
+  const url=destino(CONFIG.CHECKOUT); if(window.__PRUEBA){ window.__DESTINO=url; return; } location.href=url; }
 /* volvió con la flecha del celular desde el checkout (página guardada en memoria): oferta de salida, después "queda guardado" */
 addEventListener('pageshow',e=>{ if(e.persisted&&S.fueCk&&!S.salidaVista){ S.salidaVista=1; run++; (S.dsVista?guardado:saida)(); } });
 /* recuperação quando ela volta do checkout: 1) oferta do sim do tamanho dela (R$ 14,90) · 2) "tá guardado" */
-async function saida(){ S.dsVista=1; const r=run; $('top').hidden=true; const b=screen(14); try{
-  const ed=el('div','rc-ed',`<img src="${I('mesa')}" alt="Марта"><span><b>Марта</b>те чака</span>`); b.appendChild(ed);
-  h(b,'Почакай, <em>мила моя</em>');
-  await say(b,['Ако сега парите не стигат, това не значи, че нямаш вяра. Аз го знам добре и Вселената също го знае.','Затова ще направя нещо, което никога не правя, и то ще си остане само между нас.'],r);
-  if(r!==run) return;
-  
-  const metade=P.down/P.front<=0.6;
-  b.appendChild(el('div','rc-of',`<span class="tg">Твоето „да“, според възможностите ти</span>
-    <div class="pr"><s>${R$(P.front)}</s><b>${EUR(P.down)}<sup>€</sup></b></div>
-    <p>${metade?'Ти даваш половината.':`Ти даваш <b>${R$(P.down)}</b>.`} <b>Останалото ще платя аз от джоба си.</b></p>
-    <ul><li>Целият портрет, ясен и отчетлив</li><li>Мястото, където ще те види</li><li>Името на човека, който ти завижда</li><li>Няма да се промени нито една черта</li></ul>`));
-  btn(b,`Да, приемам за ${R$(P.down)}`,()=>checkout(P.down));
-  const n=el('button','pular','Не искам портрета си'); n.onclick=guardado; b.appendChild(n); }catch(e){} }
+/* sin descuento: precio único */
+async function saida(){ S.dsVista=1; return guardado(); }
 async function guardado(){ const r=run; $('top').hidden=true; const b=screen(14); try{
   const g=el('div','rc-gd',`<div class="im"><img src="${I('borrado')}" alt=""><span>${ic('lock')}</span></div>`); b.appendChild(g);
   h(b,'Ще го <em>запазя</em>');
   await say(b,['Рисунката ти ще остане тук, при мен, мила моя. Няма да я покажа на никого друг.','Но не може да чака тук дълго. Когато го усетиш със сърцето си, върни се и ми кажи „да“.'],r);
   if(r!==run) return;
   b.appendChild(el('div','rc-lista',`<div><i>✦</i><span>Лицето му е <b>готово</b>, остава само да се проясни</span></div><div><i>✦</i><span>Мястото на срещата е <b>записано</b></span></div><div><i>✦</i><span>Името на човека, който ти завижда, е <b>потвърдено</b></span></div>`));
-  btn(b,`Върни се и кажи „да“ · ${R$(S.preco||P.front)}`,()=>checkout(S.preco||P.front)); }catch(e){} }
+  btn(b,`Върни се и кажи „да“ · ${R$(P.front)}`,()=>checkout(P.front)); }catch(e){} }
 /* imagens: carrega todas em segundo plano, na ordem em que aparecem, logo depois da capa */
 function preImgs(){ if(preImgs.ok) return; preImgs.ok=1; const lista=['edna','prova','olharLeque','olhar1','olhar2','olhar3','borrado','seloLeque','dataE','dataM','dataD','papel'].map(I).concat(['i/w/poster-desenho_ini.webp','i/w/poster-fala_a.webp']);
   let k=0; const prox=()=>{ if(k>=lista.length) return; const im=new Image(); im.decoding='async'; im.onload=im.onerror=prox; im.src=lista[k++]; }; prox(); prox(); }

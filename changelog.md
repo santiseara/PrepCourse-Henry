@@ -1,3 +1,6 @@
+## 2026-12-19 — Retrato BG: precio único
+- Sacada la oferta de salida de 11,50 € del quiz búlgaro (tienda en vivo verificada). Regla sumada a `quizzes-reglas-de-armado.md` y `retrato-del-amor.md`.
+
 ## 2026-12-19 — Retrato del Amor BG: quiz, tienda y pospagos y 10 ads (terminado)
 - Tienda `portretat-na-lyubovta` publicada: quiz con 2 videos, 8 productos, embudo activo. Verificada en vivo.
 - 10 ads terminados y en Drive *ADS BULGARO*.

@@ -1491,3 +1491,5 @@ El `<meta name="description">` de una tienda de ImpulTienda **no** sale del HTML
 propio botón **"Guardar descripción"**. Ahí al lado van **"Producto principal"** (lo que la IA del panel toma como
 contexto) y **"Descripción corta"**. En una tienda clonada quedan vacíos: si no se llenan, el link compartido por
 WhatsApp sale pelado.
+
+- ⛔ **19/12/2026 · Un solo precio en todo el embudo.** El quiz no promete ningún precio que el checkout no cobre, y no se inventan descuentos de salida. Antes de entregar: buscar todos los precios del HTML y compararlos con el checkout.

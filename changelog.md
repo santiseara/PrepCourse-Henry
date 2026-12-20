@@ -5,7 +5,7 @@
 
 ## 2026-12-19 — Vidas Pasadas BG: quiz, tienda, pospagos y 10 ads (VSL terminado)
 - Tienda `minali-zhivoti` (copia de la UA): quiz a 16,90 €, 8 productos, audio del regalo 1, 8 TSL, embudo activo recorrido en la demo. 10 ads VP-BG-01 a 10 en Drive ADS BULGARIA.
-- VSL de 15:03 montado y controlado (avatar: 147 créditos de HeyGen); oferta a los 784 s. Falta el embed de Panda.
+- VSL de 15:03 montado y controlado (avatar: 147 créditos de HeyGen); oferta a los 784 s. Embed de Panda pegado en el quiz y verificado en vivo.
 - WIKI: `vidas-pasadas-bg.md`, index. OUTPUTS: guiones de ads, guion del VSL y descripción (búlgaro y español).
 
 ## 2026-12-19 — Emergency FR y PL: valores y precio corregidos

@@ -22,7 +22,7 @@
 - ✅ Tienda `minali-zhivoti.impultienda.ar` «🇧🇬 (VP) Минали животи» (copiada de la ucraniana): quiz en vivo, 8 productos, Подарък 1 como link externo, 8 páginas TSL, página de gracias en búlgaro. Embudo **Activo**, recorrido en el demo por la rama de rechazo completa.
 - ✅ 10 ads en Drive *Test de vida pasada / ADS BULGARIA*.
 - ✅ **VSL `vsl/VSL-MINALI-ZHIVOTI.mp4`** (15:03, 159 MB), avatar en Avatar IV 720p (147 créditos). Control final: labios 0 cuadros en 17 puntos, voz 0 ms, subtítulos 14/16 (los 2 «falsos» son del transcriptor: cifras y palabras partidas). La oferta («Под това видео има бутон») arranca a los **784 s**.
-- ⏳ Santiago lo sube a Panda y pasa el embed → `build_idioma.py bg <iframe.txt> 784` → pegar el quiz en la tienda (hoy está en vivo sin VSL).
+- ✅ Quiz con el VSL de Panda (v=51eed9d8…) y la oferta a los 784 s, pegado en la tienda y verificado en vivo (19/12): a los 783 s no aparece, a los 784 s sí.
 - Falta (de Santiago): cobro y pixel.
 
 ## Preguntas abiertas

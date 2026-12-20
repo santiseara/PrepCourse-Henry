@@ -965,3 +965,11 @@ Resultado: `OUTPUTS/2026-12-08-caza-argentina-diez-ofertas.md`.
 - **`*.lovable.app` y `*.vercel.app` dan 0 al buscar el dominio:** contar por página.
 - **Freno de Facebook:** también alcanza al Chrome logueado, y una pausa de 55 minutos no alcanzó. Control: si una palabra común ("jewellery" en US) da 0, es el freno y no la oferta. Cortar y esperar horas.
 (fuente: `OUTPUTS/2026-12-16-caza-tsl-y-quiz-parcial.md`)
+
+## 2026-12-20 · Ofertas raras (estilo Pineal Defender): 5 nuevas
+- ⛔ Santiago: *"quiero más este estilo de ofertas, que sean así raras… nichos medios raros, con promesas medias raras"*. La referencia es Pineal Defender (página 1585569271299273, VSL US$ 27, 10 idiomas).
+- Pasaron Onda Cerebral (AR + 4 idiomas, ~200), Cartas de Constelación Familiar (167), Os 7 Améns da Madrugada (BR, ~150), Biodescodificación Femenina (AR, 40) y Oração Secreta do Pergaminho (BR, 40+). (fuente: OUTPUTS/2026-12-20-caza-ofertas-raras.md)
+- **Huellas que rindieron:** el mecanismo raro con frase exacta, solo video, mundo: `parte dormida`, `constelaciones familiares`, `oração secreta`, `biodescodificación`, `hermetismo`, `glándula pineal`. En inglés casi todo lo raro es físico (frecuencias en aparatos, collares, cápsulas).
+- **Trampa:** el molde pineal en español (`eltercerojo.shop`, 300) termina en cápsulas de Haritaki. Abrir siempre el link real del anuncio, no la home.
+- **Técnica:** dos barridos en paralelo rompen la paginación (se clavan en 30). En serie, la segunda tanda volvió a traer cientos por frase.
+

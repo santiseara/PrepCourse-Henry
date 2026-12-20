@@ -1,3 +1,6 @@
+## 2026-12-20 — Caza de ofertas raras (estilo Pineal Defender)
+- Nueva preferencia de Santiago: nichos y promesas raras. 5 ofertas en `OUTPUTS/2026-12-20-caza-ofertas-raras.md` + links. Dominios a `.ofertas-quemadas.txt`. WIKI: caza-de-ofertas, index.
+
 ## 2026-12-20 — Vidas Pasadas SK: quiz, tienda, pospagos, VSL y 10 ads
 - Tienda `tvoj-minuly-zivot` (copia de la BG): quiz a 16,90 €, 8 productos, audio del regalo 1, 8 TSL, gracias, embudo activo recorrido en la demo.
 - VSL de 14:04 montado y controlado (oferta a los 732,8 s); embed de Panda pegado y probado en vivo (733 s). Rótulos de meses del paso 1 corregidos. 10 ads VP-SK-01 a 10 en Drive ADS ESLOVAQUIA.

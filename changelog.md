@@ -1,6 +1,6 @@
 ## 2026-12-20 — Vidas Pasadas SK: quiz, tienda, pospagos, VSL y 10 ads
 - Tienda `tvoj-minuly-zivot` (copia de la BG): quiz a 16,90 €, 8 productos, audio del regalo 1, 8 TSL, gracias, embudo activo recorrido en la demo.
-- VSL de 14:04 montado y controlado (oferta a los 732,8 s); falta el embed de Panda. 10 ads VP-SK-01 a 10 en Drive ADS ESLOVAQUIA.
+- VSL de 14:04 montado y controlado (oferta a los 732,8 s); embed de Panda pegado y probado en vivo (733 s). Rótulos de meses del paso 1 corregidos. 10 ads VP-SK-01 a 10 en Drive ADS ESLOVAQUIA.
 - WIKI: `vidas-pasadas-sk.md`, index. OUTPUTS: guiones de ads, guion del VSL y descripción (eslovaco y español). Scripts `ebooks-sk`, `ads-sk-1220`, `pp_vp_*_sk.py`.
 
 ## 2026-12-19 — Retrato BG: oferta de salida

@@ -611,7 +611,7 @@ T['sk'] = [
  '<p class="sosTxt">Si:</p>', '<div class="lb">ŽENA</div>', '<div class="lb">MUŽ</div>',
  '⏱ Zaberie menej ako 2 minúty · 🔒 100 % anonymné',
  "var est = { 0:'Zima', 3:'Jar', 6:'Leto', 9:'Jeseň' };",
- "var lbl = { 0:'December – Február', 3:'Marec – Máj', 6:'Jún – August', 9:'September – November' };",
+ "var lbl = { 0:'Január – Marec', 3:'Apríl – Jún', 6:'Júl – September', 9:'Október – December' };",
  "titulo('V ktorom <em>mesiaci</em> máš narodeniny?')", "titulo('A ktorý <em>deň</em>?')",
  "titulo('V ktorom <em>desaťročí</em> je tvoj rok narodenia?')", "titulo('A ktorý <em>rok</em>?')",
  "g('Vydatá alebo vo vzťahu','Ženatý alebo vo vzťahu')", "g('Rozvedená','Rozvedený')", "g('Vdova','Vdovec')", "g('Slobodná','Slobodný')",

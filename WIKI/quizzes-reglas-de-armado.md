@@ -1491,3 +1491,5 @@ El `<meta name="description">` de una tienda de ImpulTienda **no** sale del HTML
 propio botón **"Guardar descripción"**. Ahí al lado van **"Producto principal"** (lo que la IA del panel toma como
 contexto) y **"Descripción corta"**. En una tienda clonada quedan vacíos: si no se llenan, el link compartido por
 WhatsApp sale pelado.
+
+- **20/12/2026 — Rótulos de meses por estación (Vidas Pasadas):** el rango escrito tiene que coincidir con los tres botones de la fila (enero a marzo, abril a junio…). Al traducir, no poner los meses «reales» de la estación.

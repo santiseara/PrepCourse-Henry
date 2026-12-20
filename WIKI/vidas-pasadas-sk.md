@@ -19,10 +19,11 @@
 - VSL: `.taller/vsl/plan/` (voz final de 14:04, placas, subtítulos).
 
 ## Estado (20/12/2026)
-- ✅ Tienda `tvoj-minuly-zivot.impultienda.ar` «🇸🇰 (VP) Tvoj minulý život» (copiada de la búlgara, en USD): quiz en vivo (sin video todavía), 8 productos con PDF y tapa en eslovaco, Darček 1 como link externo, 8 páginas TSL, página de gracias. Embudo **Activo**, recorrido en la demo por la rama de rechazo completa, con los 8 precios correctos.
+- ✅ Tienda `tvoj-minuly-zivot.impultienda.ar` «🇸🇰 (VP) Tvoj minulý život» (copiada de la búlgara, en USD): quiz en vivo **con el VSL de Panda** (`946a893b…`), 8 productos con PDF y tapa en eslovaco, Darček 1 como link externo, 8 páginas TSL, página de gracias. Embudo **Activo**, recorrido en la demo por la rama de rechazo completa, con los 8 precios correctos.
 - ✅ 10 ads en Drive *Test de vida pasada / ADS ESLOVAQUIA*. En el 4 y el 6 se sacó el plano `62.03` / `54.90` del b-roll portugués: es una tablet con el logo de **Netflix** justo en el llamado a la acción. Las versiones anteriores que usan ese b-roll lo tienen.
 - ✅ **VSL `vsl/VSL-TVOJ-MINULY-ZIVOT.mp4`** (14:04, 148 MB), avatar en Avatar IV 720p (139 créditos). Control final: labios 0 cuadros en 15 puntos, voz 0 ms, subtítulos 13/15 (los 2 «falsos» son del transcriptor). La oferta («Pod týmto videom je tlačidlo») arranca a los **732,8 s**.
-- ⏳ Falta que Santiago suba el VSL a Panda y pase el embed. Después: `build_idioma.py sk <iframe.txt> 733` y volver a pegar el quiz (ya incluye la corrección de la «v» suelta del título).
+- ✅ Embed pegado y probado en vivo: la oferta sigue tapada a los 730 s y se abre a los 733. El audio de Panda coincide con el VSL local.
+- **Etiquetas de meses (paso 1):** las filas van de a trimestres (enero a marzo…), así que el rótulo tiene que decir «Január – Marec», no «December – Február». Corregido en SK; siguen mal BG, CZ, FR, HU, EN y UA.
 - Falta (de Santiago): cobro, pixel y dominio.
 - **A decidir:** el checkout de Impul dice «Garantía 7 días» y el quiz y el VSL prometen 30. Pasa igual en la búlgara.
 

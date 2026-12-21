@@ -1,8 +1,12 @@
 # Descripción de los anuncios — Vidas Pasadas NO (Ditt tidligere liv) — 21/12/2026
 (Traducción fiel del molde fijo de WIKI/vidas-pasadas.md. Botón de Meta: «Finn ut mer».)
 
-Título: Hvem var du i et tidligere liv?
-(¿Quién fuiste en una vida pasada?)
+Título (molde fijo «Szerezd meg a térképedet!»):
+
+```
+Få kartet ditt!
+```
+(¡Conseguí tu mapa!)
 
 ## Noruego (para pegar)
 

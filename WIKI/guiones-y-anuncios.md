@@ -1479,3 +1479,6 @@ corrección sin aplicar. Siempre mirar la primera línea del log, no sólo los `
 
 - **2026-12-13 · Clonar una tanda a otro idioma "exactamente igual": el b-roll se saca de los MP4 terminados, no del plan.** El pool y el `tt.json` cambian después de cada tanda (vetos, clips nuevos), así que repetir la semilla de `plan_broll` ya no da los mismos planos. Lo que sí funciona: comparar cada cuadro del original (36x64 gris, 10 fps, solo arriba de la franja del subtítulo, percentil 40 del error) contra todos los cuadros del pool. Donde una tarjeta grande tapa el cuadro (la "página" de [[emergency-medicine]]), se compara solo con las franjas laterales y de arriba. Después, cada plano dura lo del original × (dur_nuevo/dur_original) con `setpts`. Hecho con EM01-EM10 en francés.
 - **2026-12-13 · La voz francesa de `gemini-3.8-flash-tts` no lleva el ×1,20.** Ya habla a 4,8-6,1 sílabas por segundo; acelerada quedaba en +5 palabras/s. Regla: medir sílabas/s de la voz cruda contra el ad original terminado y acelerar solo si va más lenta.
+
+### 🆕 2026-12-21 · La descripción va siempre con título
+- Santiago: «siempre dame las dos cosas, en el idioma en el que hagamos». Toda descripción de anuncios se entrega con **título + descripción**, en el idioma de la oferta. En [[vidas-pasadas]] el título es fijo: «¡Conseguí tu mapa!» traducido.

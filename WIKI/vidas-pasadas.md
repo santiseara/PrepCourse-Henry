@@ -126,4 +126,5 @@ Varga Gábor numerológus egy kevesebb mint 2 perc alatt elvégezhető tesztet k
 
 👉 Töltsd ki ingyen a tesztet a „További információ” gombra kattintva.
 ```
+- **Título fijo (Santiago, 21/12/2026):** «Szerezd meg a térképedet!» (¡Conseguí tu mapa!), traducido al idioma de la oferta. «Siempre dame las dos cosas»: título **y** descripción, en el idioma que se esté haciendo. NO = «Få kartet ditt!».
 - Traducciones hechas: UA → `OUTPUTS/2026-12-18-descripcion-ads-vidas-pasadas-UA.md`.

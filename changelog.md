@@ -1,3 +1,6 @@
+## 2026-12-21 — Regla: título + descripción siempre
+- Título fijo de Vidas Pasadas («¡Conseguí tu mapa!», NO = «Få kartet ditt!»). WIKI: `vidas-pasadas.md`, `guiones-y-anuncios.md`.
+
 ## 2026-12-21 — Constelaciones familiares en francés: landing y tienda
 - Landing clonada (15,90 €), 52 imágenes propias, tienda `cartes-constellation-familiale` con 11 productos (US$ 17) y checkout con 14 días. WIKI nueva `constelaciones-familiares-fr.md`, index. Scripts en `OUTPUTS/scripts-quiz/constelaciones-fr/`.
 

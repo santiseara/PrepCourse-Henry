@@ -27,6 +27,14 @@
 - Las fotos salen del área (`sb.impultienda.ar/storage/.../members-public/...`, públicas). **Recursos no acepta PDF:** los libros se guardan con «Guardar el libro en PDF» (imprimir).
 - Pendiente de él: si la quiere como entregable, poner ese link en «Link de descarga externa» del producto principal de `retrato-del-amor` (reemplaza al PDF en el mail). **No hacerlo sin su OK.**
 
+## Checkout propio para cada pospago (21/12/2026)
+- Santiago: el checkout de cada pospago no tiene que ser igual al del front; tiene que hablar de ese producto, sin el banner del front.
+- Impul tiene **un solo diseño de checkout por tienda**, pero en *Diseño de checkout → Arriba del checkout* hay un bloque **«HTML personalizado»** cuyos `<script>` **corren en el checkout real** (no en la vista previa del panel).
+- Bloque (`checkout_ups.py` → `checkout-ups.html`): lee `?p=`; si es uno de los 4 pospagos, oculta con CSS el banner del front (`img[src*="retrato-del-amor-y-las-est"]`) y arma una cabecera con la tapa del producto, título, 4 puntos (3 en celular), precio tachado y precio. Con el front o `/checkout` sin `p` no muestra nada: queda igual.
+- Probado en vivo los 5 (front + 4) en escritorio y a 390 px: banner oculto sólo en los pospagos, formulario y botón intactos; en celular la cabecera mide ~460 px.
+- ⚠️ **Los precios están escritos en el bloque.** Si cambian los precios de los pospagos, hay que regenerarlo.
+- El checkout del pospago no muestra ni el nombre ni el precio del producto (resumen apagado): por eso la cabecera los dice.
+
 ## Lo aprendido de la plataforma
 - El contenido **Texto** acepta HTML con `<style>`, `<details>`, botones e imágenes: así se copia el diseño. La portada de cada contenido se muestra entera adentro.
 - Los **productos de acceso** propios del área cobran sólo en **USD** y necesitan Impul Pay o Stripe conectado ahí. Por eso se usaron los checkouts de la tienda AR. Con productos de acceso, la compra se desbloquearía sola dentro de la app.

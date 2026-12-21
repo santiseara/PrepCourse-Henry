@@ -1,3 +1,6 @@
+## 2026-12-21 — Retrato AR: checkout propio para cada pospago
+- Bloque «HTML personalizado» en el checkout de `retrato-del-amor`: cada uno de los 4 pospagos muestra su cabecera (tapa, puntos, precio) en lugar del banner del front. Probado en vivo. WIKI `app-de-entrega-area-impul.md`; `checkout_ups.py` en scripts.
+
 ## 2026-12-21 — App de Retrato AR: versión web sin login
 - La app como página única pegada en la landing del área (`retratos-del-amor.impultienda.ar`), sin mail para entrar. WIKI `app-de-entrega-area-impul.md`; `web.py` en scripts.
 

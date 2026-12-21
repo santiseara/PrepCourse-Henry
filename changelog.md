@@ -1,6 +1,10 @@
 ## 2026-12-20 — Caza de ofertas raras (estilo Pineal Defender)
 - Nueva preferencia de Santiago: nichos y promesas raras. 5 ofertas en `OUTPUTS/2026-12-20-caza-ofertas-raras.md` + links. Dominios a `.ofertas-quemadas.txt`. WIKI: caza-de-ofertas, index.
 
+## 2026-12-20 — Pospagos AR con el molde Hígado Sano
+- Relevado entero el embudo post-compra de higado-sano.impultienda.ar (4 UP TSL largos + 4 DS con juegos, todo al 50 %), estructura en `WIKI/tsl-pospago.md`.
+- Vidas Pasadas AR y Retrato del Amor AR: precios de ellos (UP1 $ 193.999, UP2-4 $ 74.999, DS 50 %), asistente en UP1, Retrato con 4.º upsell (El Corte de Linaje), DS con tragamonedas / ruleta / cajas / raspadita. Generador `OUTPUTS/scripts-vsl/tsl_hs_ar.py`. Las demás tiendas no se tocaron.
+
 ## 2026-12-20 — Vidas Pasadas SK: quiz, tienda, pospagos, VSL y 10 ads
 - Tienda `tvoj-minuly-zivot` (copia de la BG): quiz a 16,90 €, 8 productos, audio del regalo 1, 8 TSL, gracias, embudo activo recorrido en la demo.
 - VSL de 14:04 montado y controlado (oferta a los 732,8 s); embed de Panda pegado y probado en vivo (733 s). Rótulos de meses del paso 1 corregidos. 10 ads VP-SK-01 a 10 en Drive ADS ESLOVAQUIA.

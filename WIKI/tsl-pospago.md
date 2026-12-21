@@ -60,6 +60,46 @@
 - **Página de gracias:** sale en castellano por defecto, pero título, mensaje y botón se editan en el embudo → «Página de Agradecimiento» (en las dos polacas ya están traducidos). El resumen y el aviso los pone Impul.
 - **Subir PDFs a Impul:** menos de 10 MB por tanda y de a uno; a veces falla sin avisar, así que recargar y mirar que diga «Listo».
 
+## Molde Hígado Sano (relevado el 20/12/2026) — para las 2 tiendas argentinas
+Pedido de Santiago: *"esta misma estructura de tsl para las tiendas de retrato y vidas pasadas, pero solo las de argentina… los precios quiero que sean los mismos que tienen ellos, pero los productos son los mismos que ya tenemos"*. Recorrido entero rechazando (fuente: higado-sano.impultienda.ar/post-purchase, 20/12/2026).
+
+| Paso | Qué es | Precio |
+|---|---|---|
+| UP1 | Asistente IA del experto, 90 días (el más caro) | **$ 193.999** |
+| DS1 | **Tragamonedas** «tirá de la palanca» (5/10/15/25 % y JACKPOT 50 %) | $ 96.999,50 (50 %) |
+| UP2 | Protocolo de 21 días (otro dolor) | **$ 74.999** |
+| DS2 | **Ruleta** verde/roja (5–50 %) | $ 37.499,50 |
+| UP3 | Método 3-30 (otro dolor) | **$ 74.999** |
+| DS3 | **9 cajas de regalo**, «elegí una caja» | $ 37.499,50 |
+| UP4 | «Última oferta · no vuelve», método 28 días | **$ 74.999** |
+| DS4 | **Raspadita** dorada «raspá y ganá» | $ 37.499,50 |
+| fin | Página de descarga con todos los productos | — |
+
+**Estructura de cada UP (TSL largo):**
+1. Barra fija arriba roja «PROCESANDO · ⚠ No cierres esta página · Estamos activando tu acceso» + barra de progreso que sube por paso (80 → 88 → 94 → 98 %).
+2. Relato de 3 líneas: lo que ya tiene → «pero hay algo que no te dije en el video» → el dolor nuevo resaltado.
+3. Eyebrow («ESPERÁ · NO CIERRES TODAVÍA», «UN MOMENTO · ANTES DE QUE SIGAS», «ÚLTIMA OFERTA · NO VUELVE») + H1 de dolor + bajada.
+4. Tarjeta «SOLO EN ESTA PÁGINA» con nombre del producto + **botón «SÍ, QUIERO SUMAR…»** + línea legal **con el precio** («incluido el cobro de $ X (pago único)»).
+5. Maqueta «TUS PRÓXIMOS N DÍAS» (semana/hábito 1-2-3 + 3 cosas que se desbloquean) con 🔒.
+6. Relato largo (3 párrafos: el porqué, el mecanismo, «esto nunca lo vendí por separado»).
+7. Fila de confianza: 🔒 Sin cargar la tarjeta de nuevo · 🛡️ 30 días de garantía · ⚡ Llega a tu mismo correo.
+8. «Lo que se abre cuando tocás el botón»: 5-6 ítems «INCLUIDO · n · DIGITAL», cada uno con **Valor: $ X**, el último «Regalo sorpresa».
+9. Ancla: «Una consulta / diez sesiones… cuestan $ X».
+10. Cita del experto + resumen «Valor total $ X» → «HOY, SOLO ACÁ $ precio · PAGO ÚNICO · SIN SUSCRIPCIÓN» + «no se vende en la tienda».
+11. «Imaginá dos escenas» ✅ si tocás / ❌ si cerrás.
+12. Garantía de 30 días, frase de cierre, P. D. («tu compra ya es tuya de todos modos»), disclaimer y «No gracias, seguir sin esto» (el último: «No gracias, llevame a mi …»).
+- Botón «Sí» repetido ~6 veces, cada uno con la línea legal y el precio. Hay barra fija abajo «Sumar / No, gracias».
+
+**Estructura de cada DS (corto, juego):** «Pará un segundo / No quiero que el precio sea el motivo» → «si fue por el precio, dejame hacer una cosa» → recuadro con la consigna del juego → juego → cartel «¡PREMIO MAYOR! 50 %» + «Cobrar mi premio» → tarjeta «50 % OFF en X · solo en esta pantalla», **temporizador de 2:00**, tachado y precio, «Sí, lo quiero por $ X», ✓ 30 días de garantía ✓ Pago único ✓ Acceso inmediato, «No gracias, prefiero perder el premio». **Cada DS usa un juego distinto** (tragamonedas, ruleta, cajas, raspadita) y siempre cae en 50 %.
+- **Decisiones de Santiago (20/12/2026):** ① el producto asistente pasa a **UP1** ($ 193.999) en las dos tiendas: VP AR «Elías, Todos los Días», Retrato AR «El Asistente Personal de Marta»; ② Retrato AR suma un **4.º upsell, El Corte de Linaje**, y queda 4 + 4; ③ downsells con **4 juegos distintos** (DS1 tragamonedas, DS2 ruleta, DS3 cajas, DS4 raspadita), todos al 50 % y con temporizador de 2:00. Las tiendas de los otros países no se tocan.
+- ✅ **Aplicado y probado el 20/12/2026** (demo recorrida por la rama de rechazo hasta «¡Compra completa!» en las dos tiendas; ambos embudos quedan **Activos**):
+  - **Vidas Pasadas AR** (`tu-vida-pasada`, funnel `0f6a193c…`): UP1 Elías $ 193.999 (tachado 450.000) · UP2 Don Salim · UP3 Cuenta de los Tuyos · UP4 Corte de Linaje a $ 74.999 (tachados 320/220/180 mil). DS con % Off 50 (ya estaban).
+  - **Retrato AR** (`retrato-del-amor`, funnel `925facea…`): UP1 Asistente de Marta $ 193.999 (440.000) · UP2 Ritual de Año Nuevo · UP3 7 Señales · **UP4 El Corte de Linaje ✂️✨ nuevo** (producto creado con la IA de Impul, Editorial, con descripción propia) a $ 74.999 (240/160/180 mil). Los DS pasaron de `$ Off` 17.000/13.000/8.000 a **% Off 50**; UP4/DS4 copiados de UP3/DS3 y DS3 → UP4 en las dos ramas.
+  - Generador: `OUTPUTS/scripts-vsl/tsl_hs_ar.py` + textos `tsl_hs_ar_textos.py` → `tsl_hs_ar/<tienda>/{UP,DS}n.html`. El HTML anterior de cada oferta quedó en el `localStorage` del panel (`hsar_bak_<vp|ra>_<UPn|DSn>`).
+  - Impul redondea el 50 % en pesos: DS1 cobra **$ 97.000** (no 96.999,50) y DS2-4 **$ 37.500**.
+  - Los «incluidos» de cada UP se chequearon contra los PDF reales: no se lista nada que el PDF no tenga.
+- ⚠️ Error de ellos: en las cajas el regalo dice «53 %» y aplica 50 %. En los nuestros el número cantado es 50.
+
 ## Preguntas abiertas
 - Retrato AR (el modelo) tiene downsells de $15.990/$10.990/$7.990 (≈48–52 %), no exactamente 50: no se tocó porque no estaba en el pedido.
 - Retrato DE (das-portrat-der-liebe) no tiene funnel de post-compra: falta armarlo.

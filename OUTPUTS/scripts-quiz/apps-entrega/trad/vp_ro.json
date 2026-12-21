@@ -1,0 +1,89 @@
+{
+ "L": {
+  "back": "Înapoi",
+  "hello": "Bună, sunt Ilie",
+  "your_purchase": "Achiziția ta",
+  "purchase_text": "Ceea ce vezi acum <b>este produsul tău</b>. Harta Vieților Tale Trecute, Ritualul de Echilibrare Karmică și darurile tale sunt aici înăuntru. Nu vei primi nimic prin poștă sau acasă.",
+  "chip1": "100% digital",
+  "chip2": "Se citește pe telefon",
+  "chip3": "Pentru totdeauna",
+  "btn_main": "Deschide Harta mea",
+  "btn_save": "Salvează pe telefon",
+  "hero_kicker": "Socoteala ta karmică",
+  "hero_title": "Harta ta este gata",
+  "hero_btn": "Începe să citești",
+  "plan_kicker": "Harta ta · pas cu pas",
+  "day_short": "PARTEA",
+  "plan_continue": "Continuă cu partea {n}",
+  "plan_start": "Începe cu primul capitol",
+  "all_about": "",
+  "extras_kicker": "Completări",
+  "extras_title": "Ca să închizi mai multe socoteli",
+  "extras_sub": "Dacă vrei să mergi un pas mai departe.",
+  "gifts_title": "Darurile tale",
+  "gifts_sub": "Pentru când ai nevoie de ele",
+  "nav_home": "Acasă",
+  "nav_plan": "Harta mea",
+  "nav_gifts": "Daruri",
+  "nav_shop": "Magazin",
+  "nav_help": "Ajutor",
+  "of_done": "din {n} citite",
+  "day": "Partea",
+  "read_first": "Citește mai întâi asta",
+  "read_of": "{a} din {b} citite",
+  "chapter": "Capitolul",
+  "save_pdf": "Salvează ca PDF",
+  "shop_title": "Magazinul lui Ilie",
+  "shop_sub": "Fiecare se plătește o singură dată și îți vine pe e-mail.",
+  "done": "Citit",
+  "mark_done": "Marchează ca citit",
+  "next": "Următorul",
+  "sheet_q": "Îl adaugi la Harta ta?",
+  "one_payment": "O singură plată. Îl primești pe e-mail.",
+  "buy": "Cumpără acum",
+  "secure": "Plată sigură · Garanție de 30 de zile",
+  "already": "L-ai cumpărat deja? Caută-l în e-mailul cu care ai plătit.",
+  "no_thanks": "Nu, mulțumesc",
+  "listen": "Ascultă-l în seara asta, în pat, cu căștile pe urechi și lumina stinsă.",
+  "audio_title": "Ascultă înregistrarea"
+ },
+ "mods": {
+  "start": {
+   "t": "Începe de aici",
+   "s": "2 minute",
+   "items": [
+    {
+     "t": "Achiziția ta",
+     "s": "Ce ai cumpărat și unde îl găsești",
+     "h": "<div class=\"ra\"><p class=\"lead\">Tot ce ai cumpărat este în această aplicație. Salvează linkul și revino oricând vrei: este a ta pentru totdeauna.</p><h3>Ce găsești înăuntru</h3><ul class=\"ck\"><li><b>Harta Vieților Tale Trecute</b>: viața anterioară care cere să fie înțeleasă, numele pe care l-ai purtat, cine a mers alături de tine, de ce banii se apropie și nu rămân și cum păstrezi echilibrul după închidere.</li><li><b>Ritualul de Echilibrare Karmică</b>: explicat pas cu pas, împreună cu dovada închiderii socotelilor.</li><li><b>Cele trei daruri ale tale</b>, în fila Daruri.</li></ul><div class=\"box\"><b>Important</b>Este un produs 100% digital. Nu vei primi nimic prin poștă sau acasă: ceea ce vezi aici este ceea ce ai cumpărat.</div></div>"
+    },
+    {
+     "t": "De unde să începi",
+     "s": "Ordinea pe care o recomandă Ilie",
+     "h": "<div class=\"ra\"><p class=\"lead\">Nu trebuie să citești totul azi. Urmează această ordine și mergi în ritmul tău.</p><ul><li><b>Azi:</b> citește primul capitol și află ce viață anterioară cere să fie înțeleasă (capitolul 2 din Hartă).</li><li><b>După aceea:</b> citește, pe îndelete, capitolele despre numele pe care l-ai purtat și despre cine a mers alături de tine.</li><li><b>În seara asta:</b> ascultă Liniștea Primei Nopți, în fila Daruri.</li><li><b>În zilele următoare:</b> notează semnele care apar. În Hartă găsești cum să le consemnezi.</li></ul><div class=\"box\"><b>Un sfat</b>Păstrează ce te mișcă pe dinăuntru când citești. Dacă un nume sau o scenă îți spune ceva, nu e întâmplător.</div></div>"
+    },
+    {
+     "t": "Salvează aplicația pe telefon",
+     "s": "Ca s-o ai mereu la îndemână",
+     "h": "<div class=\"ra\"><p class=\"lead\">Salveaz-o ca pe o aplicație și o vei avea mereu la îndemână, fără să mai cauți e-mailul.</p><h3>Pe iPhone (Safari)</h3><ul><li>Atinge butonul de partajare (pătratul cu săgeata în sus).</li><li>Alege „Adaugă pe ecranul principal”.</li><li>Atinge „Adaugă”.</li></ul><h3>Pe Android (Chrome)</h3><ul><li>Atinge cele trei puncte din dreapta sus.</li><li>Alege „Adaugă pe ecranul de pornire” sau „Instalează aplicația”.</li><li>Confirmă.</li></ul><p>Gata: ai pe telefon o pictogramă care îți deschide direct Harta.</p></div>"
+    }
+   ]
+  },
+  "help": {
+   "t": "Ajutor",
+   "s": "Întrebări frecvente",
+   "items": [
+    {
+     "t": "Întrebări frecvente",
+     "s": "",
+     "h": "<div class=\"ra\"><h3>O să primesc ceva acasă?</h3><p>Nu. Este un produs 100% digital: totul este în această aplicație.</p><h3>Cum găsesc socoteala mea karmică?</h3><p>Este explicat pas cu pas în capitolele 1 și 2 din Hartă. Citește-le cu calm și notează ce recunoști din viața ta de acum.</p><h3>Nu mă regăsesc în ce citesc, ce fac?</h3><p>Recitește cu calm: uneori recunoașterea vine abia a doua oară. Dacă tot nu te regăsești, citește din nou capitolul „De ce banii se apropie, dar nu rămân”: aproape întotdeauna acolo se vede.</p><h3>Când o să observ ceva?</h3><p>Fiecare caz are ritmul lui. Citește capitolul „După închidere” de la finalul Hărții și notează tot ce se schimbă, chiar dacă pare mărunt.</p><h3>Am cumpărat ceva din magazin, unde îl găsesc?</h3><p>Îți vine pe e-mailul cu care ai plătit. Dacă nu-l vezi, verifică folderele Spam și Promoții.</p><h3>Pot cere banii înapoi?</h3><p>Da. Ai 30 de zile de garanție: răspunde la e-mailul de cumpărare și îți dăm banii înapoi, fără întrebări.</p></div>"
+    },
+    {
+     "t": "Înainte să continui",
+     "s": "",
+     "h": "<div class=\"ra\"><p>Acest material are scop de orientare spirituală și de divertisment. Nu înlocuiește sfatul medical, psihologic, juridic sau financiar și nu promite rezultate.</p><div class=\"box\"><b>Dacă treci printr-o situație grea</b>Dacă ești în pericol sau treci printr-un moment foarte greu, sună la numărul de urgență din țara ta sau cere ajutorul unui specialist.</div></div>"
+    }
+   ]
+  }
+ }
+}

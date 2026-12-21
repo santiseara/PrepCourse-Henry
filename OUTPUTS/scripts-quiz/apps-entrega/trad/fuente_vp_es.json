@@ -1,0 +1,89 @@
+{
+ "L": {
+  "back": "Volver",
+  "hello": "Hola, soy Elías",
+  "your_purchase": "Tu compra",
+  "purchase_text": "Esto que estás viendo <b>es tu producto</b>. Tu Mapa de las Vidas Pasadas, el Ritual de Saldo Kármico y tus regalos están acá adentro. No te va a llegar nada por correo ni a tu casa.",
+  "chip1": "100 % digital",
+  "chip2": "Se lee en el celular",
+  "chip3": "Para siempre",
+  "btn_main": "Abrir mi Mapa",
+  "btn_save": "Guardar en mi celular",
+  "hero_kicker": "Tu registro kármico",
+  "hero_title": "Tu Mapa está listo",
+  "hero_btn": "Empezar a leer",
+  "plan_kicker": "Tu Mapa · paso a paso",
+  "day_short": "PARTE",
+  "plan_continue": "Seguí con la parte {n}",
+  "plan_start": "Empezá por la carta de Elías",
+  "all_about": "",
+  "extras_kicker": "Complementos",
+  "extras_title": "Para cerrar más cuentas",
+  "extras_sub": "Si querés ir un paso más.",
+  "gifts_title": "Tus regalos",
+  "gifts_sub": "Para cuando los necesites",
+  "nav_home": "Inicio",
+  "nav_plan": "Mi Mapa",
+  "nav_gifts": "Regalos",
+  "nav_shop": "Tienda",
+  "nav_help": "Ayuda",
+  "of_done": "de {n} leídas",
+  "day": "Parte",
+  "read_first": "Leé esto primero",
+  "read_of": "{a} de {b} leídos",
+  "chapter": "Capítulo",
+  "save_pdf": "Guardar en PDF",
+  "shop_title": "Tienda de Elías",
+  "shop_sub": "Cada uno se paga una sola vez y te llega al mail.",
+  "done": "Leído",
+  "mark_done": "Marcar como leído",
+  "next": "Siguiente",
+  "sheet_q": "¿Lo sumás a tu Mapa?",
+  "one_payment": "Un solo pago. Lo recibís en tu mail.",
+  "buy": "Comprar ahora",
+  "secure": "Pago seguro · 30 días de garantía",
+  "already": "¿Ya lo compraste? Buscalo en el mail que usaste para pagar.",
+  "no_thanks": "No gracias",
+  "listen": "Escuchalo esta noche, acostada, con auriculares y la luz apagada.",
+  "audio_title": "Escuchar el audio"
+ },
+ "mods": {
+  "start": {
+   "t": "Empezá acá",
+   "s": "2 minutos",
+   "items": [
+    {
+     "t": "Tu compra",
+     "s": "Qué compraste y dónde está",
+     "h": "<div class=\"ra\"><p class=\"lead\">Todo lo que compraste está en esta app. Guardá el link y volvé cuando quieras: es tuya para siempre.</p><h3>Qué hay adentro</h3><ul class=\"ck\"><li><b>Tu Mapa de las Vidas Pasadas</b>: cómo encontrar tus tres números, los nueve registros (quién fuiste, el nombre que llevaste, la cuenta que quedó abierta y dónde te la cobran hoy) y qué esperar después del saldo.</li><li><b>El Ritual de Saldo Kármico</b>: las tres etapas, explicadas paso a paso.</li><li><b>Tus tres regalos</b>, en la pestaña Regalos.</li></ul><div class=\"box\"><b>Importante</b>Es un producto 100 % digital. No te va a llegar nada por correo ni a tu casa: lo que ves acá es lo que compraste.</div></div>"
+    },
+    {
+     "t": "Por dónde empezar",
+     "s": "El orden que recomienda Elías",
+     "h": "<div class=\"ra\"><p class=\"lead\">No hace falta leer todo hoy. Seguí este orden y andá a tu ritmo.</p><ul><li><b>Hoy:</b> leé la carta de Elías y encontrá tus tres números (Paso 1 del Mapa).</li><li><b>Después:</b> buscá tu número kármico en los nueve registros y leé solamente el tuyo, con calma.</li><li><b>Esta noche:</b> escuchá El Alivio de la Primera Noche, en la pestaña Regalos.</li><li><b>Los próximos días:</b> anotá las señales que aparezcan. Al final del Mapa tenés dónde hacerlo.</li></ul><div class=\"box\"><b>Un consejo</b>Quedate con lo que te haga algo adentro al leerlo. Si un nombre o una escena te resuena, es por algo.</div></div>"
+    },
+    {
+     "t": "Guardar la app en tu celular",
+     "s": "Para tenerla a un toque",
+     "h": "<div class=\"ra\"><p class=\"lead\">Guardala como si fuera una aplicación y la vas a tener siempre a mano, sin buscar el mail.</p><h3>En iPhone (Safari)</h3><ul><li>Tocá el botón de compartir (el cuadrado con la flecha para arriba).</li><li>Elegí «Agregar a inicio».</li><li>Tocá «Agregar».</li></ul><h3>En Android (Chrome)</h3><ul><li>Tocá los tres puntitos de arriba a la derecha.</li><li>Elegí «Agregar a la pantalla principal» o «Instalar app».</li><li>Confirmá.</li></ul><p>Listo: te queda un ícono en el celular que abre directo tu Mapa.</p></div>"
+    }
+   ]
+  },
+  "help": {
+   "t": "Ayuda",
+   "s": "Preguntas frecuentes",
+   "items": [
+    {
+     "t": "Preguntas frecuentes",
+     "s": "",
+     "h": "<div class=\"ra\"><h3>¿Me va a llegar algo a mi casa?</h3><p>No. Es un producto 100 % digital: todo está en esta app.</p><h3>¿Cómo encuentro mi número kármico?</h3><p>Está explicado en el Paso 1 del Mapa. Necesitás tu fecha de nacimiento y tu nombre, los mismos datos que pusiste en tu lectura.</p><h3>No me identifico con mi registro, ¿qué hago?</h3><p>Volvé a hacer la cuenta con calma: un error en una suma cambia el número. Si da igual, leé de nuevo la parte de «Dónde te la cobran hoy»: casi siempre ahí aparece.</p><h3>¿Cuándo voy a notar algo?</h3><p>Cada caso tiene su ritmo. Mirá la sección «Qué esperar, y cuándo» al final del Mapa y anotá todo lo que cambie, aunque parezca chico.</p><h3>Compré algo de la tienda, ¿dónde está?</h3><p>Te llega al mail que usaste para pagar. Si no lo ves, revisá spam y promociones.</p><h3>¿Puedo pedir la devolución?</h3><p>Sí. Tenés 30 días de garantía: respondé el mail de compra y te devolvemos el dinero, sin preguntas.</p></div>"
+    },
+    {
+     "t": "Antes de seguir",
+     "s": "",
+     "h": "<div class=\"ra\"><p>Este material es de orientación espiritual y entretenimiento. No reemplaza el asesoramiento médico, psicológico, legal ni financiero, y no promete resultados.</p><div class=\"box\"><b>Si estás en una situación difícil</b>Si estás en peligro o pasando un momento muy duro, llamá al número de emergencias de tu país o pedí ayuda a un profesional.</div></div>"
+    }
+   ]
+  }
+ }
+}

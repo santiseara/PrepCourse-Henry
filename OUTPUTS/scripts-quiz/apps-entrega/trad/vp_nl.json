@@ -1,0 +1,89 @@
+{
+ "L": {
+  "back": "Terug",
+  "hello": "Hoi, ik ben Élias",
+  "your_purchase": "Je aankoop",
+  "purchase_text": "Wat je nu ziet, <b>is je product</b>. Je Kaart van je Vorige Levens, het Karmisch Vereffeningsritueel en je geschenken staan hier. Je ontvangt niets per post of thuis.",
+  "chip1": "100% digitaal",
+  "chip2": "Te lezen op je telefoon",
+  "chip3": "Voor altijd",
+  "btn_main": "Open mijn Kaart",
+  "btn_save": "Bewaar op mijn telefoon",
+  "hero_kicker": "Je karmische verhaal",
+  "hero_title": "Je Kaart is klaar",
+  "hero_btn": "Begin met lezen",
+  "plan_kicker": "Je Kaart · stap voor stap",
+  "day_short": "DEEL",
+  "plan_continue": "Ga verder met deel {n}",
+  "plan_start": "Begin bij hoofdstuk 1",
+  "all_about": "",
+  "extras_kicker": "Aanvullingen",
+  "extras_title": "Om meer rekeningen te sluiten",
+  "extras_sub": "Als je nog een stap verder wilt.",
+  "gifts_title": "Je geschenken",
+  "gifts_sub": "Voor wanneer je ze nodig hebt",
+  "nav_home": "Home",
+  "nav_plan": "Mijn Kaart",
+  "nav_gifts": "Geschenken",
+  "nav_shop": "Winkel",
+  "nav_help": "Hulp",
+  "of_done": "van {n} gelezen",
+  "day": "Deel",
+  "read_first": "Lees dit eerst",
+  "read_of": "{a} van {b} gelezen",
+  "chapter": "Hoofdstuk",
+  "save_pdf": "Opslaan als pdf",
+  "shop_title": "Winkel van Élias",
+  "shop_sub": "Je betaalt elk product maar één keer en je krijgt het per e-mail.",
+  "done": "Gelezen",
+  "mark_done": "Markeer als gelezen",
+  "next": "Volgende",
+  "sheet_q": "Voeg je het toe aan je Kaart?",
+  "one_payment": "Eenmalige betaling. Je ontvangt het per e-mail.",
+  "buy": "Nu kopen",
+  "secure": "Veilig betalen · 30 dagen garantie",
+  "already": "Heb je het al gekocht? Zoek het in de e-mail waarmee je hebt betaald.",
+  "no_thanks": "Nee, bedankt",
+  "listen": "Luister er vanavond naar in bed, met oortjes in en het licht uit.",
+  "audio_title": "Luister naar de audio"
+ },
+ "mods": {
+  "start": {
+   "t": "Begin hier",
+   "s": "2 minuten",
+   "items": [
+    {
+     "t": "Je aankoop",
+     "s": "Wat je hebt gekocht en waar het staat",
+     "h": "<div class=\"ra\"><p class=\"lead\">Alles wat je hebt gekocht, staat in deze app. Bewaar de link en kom terug wanneer je wilt: de app is voor altijd van jou.</p><h3>Wat zit erin</h3><ul class=\"ck\"><li><b>Je Kaart van je Vorige Levens</b>: hoe je je karmische getal berekent, de rode draad door je vorige levens, wie je was, de schuld die open bleef staan en wat je kunt verwachten na de vereffening.</li><li><b>Het Karmisch Vereffeningsritueel</b>: de voorbereiding en het ritueel, stap voor stap uitgelegd.</li><li><b>Je drie geschenken</b>, op het tabblad Geschenken.</li></ul><div class=\"box\"><b>Belangrijk</b>Het is een 100% digitaal product. Je ontvangt niets per post of thuis: wat je hier ziet, is wat je hebt gekocht.</div></div>"
+    },
+    {
+     "t": "Waar begin je",
+     "s": "De volgorde die Élias aanraadt",
+     "h": "<div class=\"ra\"><p class=\"lead\">Je hoeft niet alles vandaag te lezen. Volg deze volgorde en ga in je eigen tempo.</p><ul><li><b>Vandaag:</b> lees hoofdstuk 1 en bereken je karmische getal (hoofdstuk 2 van de Kaart).</li><li><b>Daarna:</b> lees rustig wat er bij jouw getal staat, en daarna wie je was en de schuld die open bleef staan.</li><li><b>Vanavond:</b> luister naar De Rust van de Eerste Nacht, op het tabblad Geschenken.</li><li><b>De komende dagen:</b> schrijf de tekens op die verschijnen. In de Kaart lees je hoe je dat doet.</li></ul><div class=\"box\"><b>Een tip</b>Houd vast wat je vanbinnen raakt als je het leest. Als een naam of een scène bij je resoneert, is dat niet voor niets.</div></div>"
+    },
+    {
+     "t": "Zet de app op je telefoon",
+     "s": "Zodat je hem met één tik opent",
+     "h": "<div class=\"ra\"><p class=\"lead\">Bewaar hem als een gewone app, dan heb je hem altijd bij de hand en hoef je de e-mail niet te zoeken.</p><h3>Op iPhone (Safari)</h3><ul><li>Tik op de deelknop (het vierkantje met het pijltje omhoog).</li><li>Kies ‘Zet op beginscherm’.</li><li>Tik op ‘Voeg toe’.</li></ul><h3>Op Android (Chrome)</h3><ul><li>Tik op de drie puntjes rechtsboven.</li><li>Kies ‘Toevoegen aan startscherm’ of ‘App installeren’.</li><li>Bevestig.</li></ul><p>Klaar: je hebt nu een icoontje op je telefoon dat meteen je Kaart opent.</p></div>"
+    }
+   ]
+  },
+  "help": {
+   "t": "Hulp",
+   "s": "Veelgestelde vragen",
+   "items": [
+    {
+     "t": "Veelgestelde vragen",
+     "s": "",
+     "h": "<div class=\"ra\"><h3>Krijg ik iets thuisgestuurd?</h3><p>Nee. Het is een 100% digitaal product: alles staat in deze app.</p><h3>Hoe vind ik mijn karmische getal?</h3><p>Dat wordt uitgelegd in hoofdstuk 2 van de Kaart. Je hebt alleen je geboortedatum nodig.</p><h3>Ik herken me niet in mijn getal, wat nu?</h3><p>Reken het rustig opnieuw uit: één fout bij het optellen verandert het getal. Komt er hetzelfde uit, lees dan opnieuw het hoofdstuk ‘De schuld die open bleef staan’: daar zie je het bijna altijd.</p><h3>Wanneer ga ik iets merken?</h3><p>Elk geval heeft zijn eigen tempo. Lees het laatste hoofdstuk, ‘Na het ritueel’, en schrijf alles op wat verandert, ook als het klein lijkt.</p><h3>Ik heb iets in de winkel gekocht, waar vind ik het?</h3><p>Je krijgt het op het e-mailadres waarmee je hebt betaald. Zie je het niet, kijk dan in je spam en bij promoties.</p><h3>Kan ik mijn geld terugvragen?</h3><p>Ja. Je hebt 30 dagen garantie: beantwoord de aankoopmail en je krijgt je geld terug, zonder vragen.</p></div>"
+    },
+    {
+     "t": "Voordat je verdergaat",
+     "s": "",
+     "h": "<div class=\"ra\"><p>Dit materiaal is bedoeld als spirituele begeleiding en ontspanning. Het vervangt geen medisch, psychologisch, juridisch of financieel advies en belooft geen resultaten.</p><div class=\"box\"><b>Als je het moeilijk hebt</b>Ben je in gevaar of maak je een heel zware tijd door, bel dan het noodnummer van je land of vraag hulp aan een professional.</div></div>"
+    }
+   ]
+  }
+ }
+}

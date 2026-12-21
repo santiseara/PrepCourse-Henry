@@ -1,0 +1,245 @@
+{
+ "L": {
+  "back": "Terug",
+  "hello": "Hoi, ik ben Marta Ríos",
+  "your_purchase": "Je aankoop",
+  "purchase_text": "Wat je nu ziet, <b>is je product</b>. Je portret, je plan en je cadeaus staan hierin. Je krijgt niets per mail of per post toegestuurd.",
+  "chip1": "100 % digitaal",
+  "chip2": "Te lezen op je telefoon",
+  "chip3": "Voor altijd",
+  "btn_main": "Bekijk mijn portret",
+  "btn_save": "Opslaan op mijn telefoon",
+  "hero_kicker": "Getekend door Marta",
+  "hero_title": "Je portret is klaar",
+  "hero_btn": "Bekijk zijn gezicht",
+  "plan_kicker": "Mijn plan · 21 dagen",
+  "day_short": "DAG",
+  "plan_continue": "Ga verder met dag {n}",
+  "plan_start": "Begin aan dag 1",
+  "all_about": "Alles over je portret",
+  "extras_kicker": "Aanvullingen",
+  "extras_title": "Bij je portret",
+  "extras_sub": "Als je nog een stap verder wilt gaan.",
+  "gifts_title": "Je cadeaus",
+  "gifts_sub": "Om te lezen wanneer je ze nodig hebt",
+  "nav_home": "Home",
+  "nav_plan": "Mijn plan",
+  "nav_gifts": "Cadeaus",
+  "nav_shop": "Winkel",
+  "nav_help": "Hulp",
+  "of_done": "van {n} gedaan",
+  "day": "Dag",
+  "read_first": "Lees dit eerst",
+  "read_of": "{a} van {b} gelezen",
+  "chapter": "Hoofdstuk",
+  "save_pdf": "Het boek als pdf opslaan",
+  "shop_title": "Winkel van Marta Ríos",
+  "shop_sub": "Je betaalt elk ervan maar één keer en ontvangt het per mail.",
+  "done": "Gedaan",
+  "mark_done": "Markeren als gedaan",
+  "next": "Volgende",
+  "sheet_q": "Wil je het toevoegen aan je portret?",
+  "one_payment": "Eén enkele betaling. Je ontvangt het per mail.",
+  "buy": "Nu kopen",
+  "secure": "Veilig betalen · 30 dagen garantie",
+  "already": "Heb je het al gekocht? Zoek het in de mailbox die je bij het betalen hebt gebruikt.",
+  "no_thanks": "Nee bedankt, ik heb het al"
+ },
+ "weeks": [
+  "Voordat je begint",
+  "Week 1 · Loslaten",
+  "Week 2 · Openen",
+  "Week 3 · Herkennen"
+ ],
+ "mods": {
+  "start": {
+   "t": "Begin hier",
+   "s": "Lees dit eerst, het duurt 2 minuten",
+   "items": [
+    {
+     "t": "Je aankoop",
+     "s": "Wat je hebt gekregen en waar het staat",
+     "h": "<div class=\"ra\"><div class=\"dk\"><p class=\"k\">Hoi, ik ben Marta Ríos</p><p>Wat je nu ziet, <b>is je aankoop</b>. Je portret, je lezing en je drie cadeaus staan in deze app, klaar om te openen.</p></div><ul class=\"ck\"><li>Het is 100 % digitaal: je leest het hier, op je telefoon.</li><li>Je krijgt niets fysieks thuisgestuurd.</li><li>Je hoeft niets te downloaden om het te lezen. Wil je het bewaren, dan heeft elk boek een eigen pdf.</li><li>Je kunt zo vaak terugkomen als je wilt.</li></ul><h3>Dit staat erin</h3><div class=\"card\"><b>Je portret</b><br>Zijn gezicht, de eerste letter van zijn naam, zijn sterrenbeeld, de dag en de tekenen.</div><div class=\"card\"><b>Mijn plan van 21 dagen</b><br>Elke dag een klein ding, zodat je licht en klaar aan de ontmoeting begint.</div><div class=\"card\"><b>Drie cadeaus</b><br>Brieven om bij jezelf terug te komen, Checklist van een echte connectie en Rituelen om emotioneel af te sluiten.</div></div>"
+    },
+    {
+     "t": "Waar je begint",
+     "s": "De volgorde die ik je aanraad",
+     "h": "<div class=\"ra\"><p class=\"lead\">Lees niet alles in één keer. Volg deze volgorde en je haalt er twee keer zoveel uit.</p><ol><li><b>Open Je portret.</b> Alleen, in alle rust, zonder de tv op de achtergrond. Kijk naar het gezicht voordat je iets leest.</li><li><b>Lees zijn sterrenbeeld en de dag.</b> Zet het tijdvenster in de agenda van je telefoon.</li><li><b>Begin aan dag 1 van het plan.</b> Het kost 10 minuten per dag. Ben je klaar, tik dan op «Klaar».</li><li><b>Gebruik de cadeaus wanneer je ze nodig hebt.</b> Het plan vertelt je welk hoofdstuk je elke dag leest.</li></ol><div class=\"box\"><b>Een tip van mij</b>Neem een schrift. Je gebruikt het elke dag, en in maart is het fijn om het terug te lezen.</div></div>"
+    },
+    {
+     "t": "De app op je telefoon zetten",
+     "s": "Zodat je hem met één tik opent",
+     "h": "<div class=\"ra\"><h3>Als je een iPhone hebt</h3><ol><li>Open de app in Safari.</li><li>Tik op de deelknop: het vierkantje met het pijltje omhoog.</li><li>Kies «Zet op beginscherm» en tik op «Voeg toe».</li></ol><h3>Als je Android hebt</h3><ol><li>Open de app in Chrome.</li><li>Tik op de drie puntjes rechtsboven.</li><li>Kies «Toevoegen aan startscherm» of «App installeren».</li></ol><div class=\"box\">Klaar: het icoontje staat nu naast je andere apps.</div></div>"
+    }
+   ]
+  },
+  "main": {
+   "t": "Je portret",
+   "s": "Zijn gezicht, zijn initiaal, zijn sterrenbeeld en de dag",
+   "items": [
+    {
+     "t": "Zijn gezicht",
+     "s": "Kijk naar het gezicht voordat je leest",
+     "h": "<div class=\"ra\"><p>Wat je in handen hebt, is geen mooie tekening. Het is een gezicht dat je al eens hebt gezien.</p><p>Daarom vraag ik je één ding: <b>ga niet op zoek naar iemand. Loop geen namen langs.</b> Kijk alleen naar het gezicht. Laat het even op je inwerken.</p><blockquote>Wat je herkent zonder na te denken, is wat je eigenlijk al wist.</blockquote><p>Voel je iets — een steek in je borst, een «ik weet wie het is» dat eerder komt dan de naam — dan is dat het antwoord. Wat daarna komt, geeft er alleen een datum en een plek aan.</p><h3>Drie dingen die vanzelf kwamen</h3><ol><li><b>Zijn blik is niet helemaal hier.</b> Hij kijkt recht vooruit, maar een deel van hem kijkt naar iets wat voorbij is. Hij draagt een verhaal mee dat nooit is afgesloten, en dat merk je eerder op dan wat ook.</li><li><b>Zijn mond is ingehouden.</b> Dat is geen hardheid: hij leerde al vroeg dat te veel zeggen hem duur kwam te staan. Bij jou glipt die verborgen helft eruit.</li><li><b>De stoppelbaard.</b> Dat is geen slordigheid. Het komt uit een tijd waarin hij eerst voor anderen zorgde en dan pas voor zichzelf.</li></ol></div>"
+    },
+    {
+     "t": "De eerste letter van zijn naam",
+     "s": "En wat niet op papier paste",
+     "h": "<div class=\"ra\"><div class=\"card\"><p class=\"k\">Zijn naam begint met</p><p class=\"big\">M</p></div><p>De letter kwam duidelijk door; de hele naam niet. Dat gebeurt als de naam waaronder je hem leert kennen niet die uit zijn paspoort is: een bijnaam, zijn tweede naam, hoe zijn familie hem noemt.</p><div class=\"dk\"><p class=\"k\">Wat niet op papier paste</p><p><b>Zijn stem.</b> Die is lager dan je op basis van zijn gezicht zou verwachten. Als je hem hoort, herken je hem nog voordat je je omdraait.</p></div></div>"
+    },
+    {
+     "t": "Zijn sterrenbeeld en de dag",
+     "s": "14 maart 2027",
+     "h": "<div class=\"ra\"><div class=\"card\"><p class=\"k\">Hij is geboren onder</p><p class=\"lead\" style=\"margin:0\">Schorpioen · Water · Pluto</p></div><div class=\"dk\"><p class=\"k\">Jullie ontmoeten elkaar op</p><p style=\"font-size:28px;font-family:Georgia,serif;margin:0\">14 maart 2027</p><p>Het venster gaat open tussen 9 en 19 maart.</p></div><p>Een Schorpioen geeft zich niet snel, en dat is goed om meteen te weten, zodat je de eerste ontmoetingen niet verkeerd leest. Hij zal gereserveerd lijken. Dat is hij niet: hij tast af.</p><p>Als hij zich laat zien, doet hij dat helemaal, en die aarzeling waar jij onrustig van wordt, is bij hem een manier om te beschermen wat hij al belangrijk vindt.</p><p>De precieze datum is het midden van het venster. Gebeurt het niet op de 14e, dan kwam het iets eerder of iets later: dat betekent niet dat het niet gaat gebeuren.</p><div class=\"box\"><b>Wat je die dagen doet</b>Gooi je leven niet om. Verander één ding: zeg ja tegen de plannen die je normaal afslaat omdat je moe bent. De ontmoeting vraagt erom dat je ergens bent waar je niet van plan was te zijn.</div></div>"
+    },
+    {
+     "t": "Waar, en waarom nog niet",
+     "s": "Het wordt geen date",
+     "h": "<div class=\"ra\"><p>Niet via een app en niet tijdens een etentje dat geregeld is om elkaar te leren kennen. Het gebeurt op een plek waar jullie allebei met iets anders bezig waren: er lopen mensen voorbij, er wordt ergens op gewacht, en er duikt iemand op die jullie allebei los van elkaar kent, zonder te weten dat hij of zij jullie samenbrengt.</p><p>Het eerste gesprek gaat over iets onbenulligs. Bewaar het toch: over een jaar vertellen jullie het alsof het een film was.</p><h3>Wat het meeste pijn doet</h3><p>Als hij al eens je pad heeft gekruist en er niets gebeurde, is de eerste verklaring die opkomt de ergste: <i>hij had geen interesse in mij</i>. De kaart zegt iets anders.</p><p>Hij kwam in je leven in een periode waarin hij niet het gevoel had dat hij iets te bieden had. Het ontbrak hem niet aan zin: hij was er niet aan toe om iets te kunnen verliezen. En toenadering zoeken tot iemand die echt belangrijk voor je is, betekent dat je het risico loopt te verliezen.</p><div class=\"dk\"><p class=\"k\">Het detail dat drie keer terugkwam</p><p><b>Hij draaide zich om.</b> Op een gegeven moment liep jij door en draaide hij zich om om je na te kijken. Dat heb je nooit geweten. Draag het niet mee als verdriet: de indruk bestaat al aan beide kanten. Wat ontbrak, was het moment.</p></div></div>"
+    },
+    {
+     "t": "Hoe je hem herkent",
+     "s": "De vijf tekenen",
+     "h": "<div class=\"ra\"><p>Het portret is een gids, geen foto: hij kan een paar jaar ouder zijn of zijn baard hebben afgeschoren. Dit verandert niet.</p><div class=\"dk\"><p class=\"k\">Het teken dat nooit faalt</p><p>Je krijgt het gevoel dat je een gesprek <b>voortzet</b>, niet dat je er een begint.</p></div><ol><li><b>Zijn stem bereikt je eerder dan zijn gezicht.</b> Je draait je om door het geluid, niet door wat je ziet.</li><li><b>Hij zwijgt een seconde te lang</b> voordat hij antwoordt. Hij twijfelt niet: hij kiest zijn woorden.</li><li><b>Zijn handen zijn groot voor zijn lichaam</b> en hij gebruikt ze weinig als hij praat. Komt er een hand tevoorschijn, dan is wat hij zegt belangrijk voor hem.</li><li><b>Hij houdt je blik een seconde langer vast dan jij de zijne.</b> Het is geen uitdaging: hij bevestigt iets.</li><li><b>Hij is tussen de 34 en 38, of ziet er zo uit.</b> In zijn gezicht zit een decennium dat hij in één klap heeft geleefd.</li></ol></div>"
+    },
+    {
+     "t": "Van nu tot maart",
+     "s": "Vier dingen, en geen ervan is wachten",
+     "h": "<div class=\"ra\"><ol><li><b>Sluit af wat nog openstaat.</b> Er is een gesprek dat je nog moet voeren met iemand van vroeger. Het nieuwe heeft die lege plek nodig.</li><li><b>Zeg twee keer per week vaker ja</b> tegen wat je afslaat omdat je moe bent. De ontmoeting vraagt erom dat je onder de mensen bent.</li><li><b>Kijk één keer per week naar het portret,</b> niet elke dag. Als je er elke dag naar kijkt, wordt het gewoon een tekening.</li><li><b>Schrijf de vreemde ontmoetingen op,</b> de ontmoetingen waar je meer over blijft nadenken dan ze verdienen. In maart krijgt die lijst betekenis.</li></ol><blockquote>De eerste keer was om hem op te merken. De tweede keer wordt om hem te herkennen.</blockquote><div class=\"box\"><b>Je volgende stap</b>Open «Mijn plan van 21 dagen» en doe dag 1. Deze vier dingen zitten daar al in verwerkt.</div></div>"
+    }
+   ]
+  },
+  "plan": {
+   "t": "Mijn plan van 21 dagen",
+   "s": "10 minuten per dag",
+   "items": [
+    {
+     "t": "Hoe het plan werkt",
+     "s": "Hoe het plan werkt",
+     "h": "<div class=\"ra\"><p class=\"lead\">Elke dag een klein ding. Met je schrift naast je en zonder haast.</p><div class=\"card\"><b>Week 1 · Loslaten</b><br>Je sluit af wat nog openstaat, om ruimte te maken.</div><div class=\"card\"><b>Week 2 · Openen</b><br>Je gaat weer onder de mensen en bent weer bij jezelf.</div><div class=\"card\"><b>Week 3 · Herkennen</b><br>Je leert kijken, luisteren en niets te overhaasten.</div><h3>Als je een dag overslaat</h3><p>Dat geeft niets en je hoeft niet opnieuw te beginnen. Ga verder met de dag waar je bent. Eén dag tegelijk: als je er drie tegelijk doet, komt er geen enkele aan.</p><div class=\"box\">Tik aan het eind van elke dag op «Klaar»: zo zie je hoe ver je al bent.</div></div>"
+    },
+    {
+     "t": "Dag 1 · Eén keer naar hem kijken",
+     "s": "Eén keer naar hem kijken",
+     "h": "<div class=\"ra\"><p class=\"k\">Dag 1 van 21</p><p class=\"lead\">Vandaag doe je niets met het portret. Je kijkt er alleen naar.</p><div class=\"card\"><p class=\"k\">Doe dit vandaag</p><ol><li>Ga alleen zitten, met je telefoon op stil.</li><li>Open «Zijn gezicht» en kijk er twee minuten naar, zonder te lezen.</li><li>Schrijf in je schrift het eerste woord op dat bij je opkwam.</li></ol></div><div class=\"dk\"><p class=\"k\">Marta zegt</p><p>Verbeter het niet. Het eerste woord is het woord dat telt.</p></div></div>"
+    },
+    {
+     "t": "Dag 2 · Het gesprek dat nog openstaat",
+     "s": "Het gesprek dat nog openstaat",
+     "h": "<div class=\"ra\"><p class=\"k\">Dag 2 van 21</p><p class=\"lead\">Er is iemand van vroeger met wie iets onuitgesproken is gebleven. Vandaag geef je het alleen een naam.</p><div class=\"card\"><p class=\"k\">Doe dit vandaag</p><ol><li>Schrijf de naam bovenaan een vel papier.</li><li>Maak daaronder de zin af: «Wat ik je nooit heb gezegd, is …».</li><li>Vouw het vel dubbel en bewaar het. Morgen heb je het nodig.</li></ol></div><div class=\"dk\"><p class=\"k\">Marta zegt</p><p>Het een naam geven is al beginnen met loslaten.</p></div><div class=\"box\"><b>Lees vandaag</b>Rituelen om emotioneel af te sluiten · hoofdstuk 1</div></div>"
+    },
+    {
+     "t": "Dag 3 · De brief die je niet verstuurt",
+     "s": "De brief die je niet verstuurt",
+     "h": "<div class=\"ra\"><p class=\"k\">Dag 3 van 21</p><p class=\"lead\">Pak het vel van gisteren en schrijf de brief helemaal uit. Je geeft hem aan niemand.</p><div class=\"card\"><p class=\"k\">Doe dit vandaag</p><ol><li>Schrijf 15 minuten zonder terug te lezen.</li><li>Sluit af met: «Vanaf vandaag laat ik los …».</li><li>Stop hem in een envelop. Stuur hem niet als bericht.</li></ol></div><div class=\"dk\"><p class=\"k\">Marta zegt</p><p>De brief is niet voor hem. Hij is voor jou.</p></div><div class=\"box\"><b>Lees vandaag</b>Rituelen om emotioneel af te sluiten · hoofdstuk 3</div></div>"
+    },
+    {
+     "t": "Dag 4 · Wat wel en wat niet",
+     "s": "Wat wel en wat niet",
+     "h": "<div class=\"ra\"><p class=\"k\">Dag 4 van 21</p><p class=\"lead\">Vandaag bekijk je dat verhaal met feiten, niet met verlangen.</p><div class=\"card\"><p class=\"k\">Doe dit vandaag</p><ol><li>Verdeel het vel in tweeën: «Wat wel» en «Wat niet».</li><li>Schrijf alleen dingen op die echt gebeurd zijn.</li><li>Lees ze één keer hardop voor.</li></ol></div><div class=\"dk\"><p class=\"k\">Marta zegt</p><p>Feiten doen minder pijn dan blijven malen.</p></div><div class=\"box\"><b>Lees vandaag</b>Rituelen om emotioneel af te sluiten · hoofdstuk 2</div></div>"
+    },
+    {
+     "t": "Dag 5 · De schuld die niet van jou is",
+     "s": "De schuld die niet van jou is",
+     "h": "<div class=\"ra\"><p class=\"k\">Dag 5 van 21</p><p class=\"lead\">We dragen allemaal iets mee wat niet aan ons was om te dragen.</p><div class=\"card\"><p class=\"k\">Doe dit vandaag</p><ol><li>Schrijf een schuldgevoel op dat je al een tijd meesleept.</li><li>Zet ernaast welk deel van jou was en welk deel niet.</li><li>Streep het deel door dat niet van jou was.</li></ol></div><div class=\"dk\"><p class=\"k\">Marta zegt</p><p>Jij hoeft niet te betalen voor wat een ander heeft gedaan.</p></div><div class=\"box\"><b>Lees vandaag</b>Brieven om bij jezelf terug te komen · hoofdstuk 2</div></div>"
+    },
+    {
+     "t": "Dag 6 · Ruimte maken in huis",
+     "s": "Ruimte maken in huis",
+     "h": "<div class=\"ra\"><p class=\"k\">Dag 6 van 21</p><p class=\"lead\">Het nieuwe heeft die lege plek nodig, en dat is ook letterlijk zo.</p><div class=\"card\"><p class=\"k\">Doe dit vandaag</p><ol><li>Kies een la of een nachtkastje.</li><li>Haal er één ding uit dat je aan een oud verhaal bindt.</li><li>Maak die plek schoon en laat hem leeg.</li></ol></div><div class=\"dk\"><p class=\"k\">Marta zegt</p><p>Vul hem niet. Laat de lege plek bestaan.</p></div></div>"
+    },
+    {
+     "t": "Dag 7 · Rust en terugblik",
+     "s": "Rust en terugblik",
+     "h": "<div class=\"ra\"><p class=\"k\">Dag 7 van 21</p><p class=\"lead\">Je hebt de eerste week afgerond. Vandaag is er geen nieuwe opdracht.</p><div class=\"card\"><p class=\"k\">Doe dit vandaag</p><ol><li>Lees terug wat je van dag 1 tot en met 6 hebt geschreven.</li><li>Markeer de zin die je het meest raakte.</li><li>Kijk opnieuw twee minuten naar je portret.</li></ol></div><div class=\"dk\"><p class=\"k\">Marta zegt</p><p>Let op of je vandaag iets ziet wat je de eerste dag niet zag.</p></div></div>"
+    },
+    {
+     "t": "Dag 8 · Het eerste ja",
+     "s": "Het eerste ja",
+     "h": "<div class=\"ra\"><p class=\"k\">Dag 8 van 21</p><p class=\"lead\">Deze week ga je weer onder de mensen. We beginnen klein.</p><div class=\"card\"><p class=\"k\">Doe dit vandaag</p><ol><li>Denk aan een plan dat je steeds afsloeg omdat je moe was.</li><li>Zeg vandaag ja, via een bericht, zonder er lang over na te denken.</li><li>Schrijf op met wie en wanneer.</li></ol></div><div class=\"dk\"><p class=\"k\">Marta zegt</p><p>De ontmoeting vraagt erom dat je ergens bent.</p></div></div>"
+    },
+    {
+     "t": "Dag 9 · Wat heb jij nodig",
+     "s": "Wat heb jij nodig",
+     "h": "<div class=\"ra\"><p class=\"k\">Dag 9 van 21</p><p class=\"lead\">Voordat je naar een ander kijkt, kijk je naar jezelf.</p><div class=\"card\"><p class=\"k\">Doe dit vandaag</p><ol><li>Schrijf drie dingen op die je nodig hebt in een relatie.</li><li>Schrijf drie dingen op die je niet meer accepteert.</li><li>Hang de lijst op een plek waar je hem ziet.</li></ol></div><div class=\"dk\"><p class=\"k\">Marta zegt</p><p>Dit is niet veel vragen. Dit is weten.</p></div><div class=\"box\"><b>Lees vandaag</b>Checklist van een echte connectie · hoofdstuk 1</div></div>"
+    },
+    {
+     "t": "Dag 10 · Een andere route nemen",
+     "s": "Een andere route nemen",
+     "h": "<div class=\"ra\"><p class=\"k\">Dag 10 van 21</p><p class=\"lead\">Vandaag doe je iets wat je altijd doet op een andere manier.</p><div class=\"card\"><p class=\"k\">Doe dit vandaag</p><ol><li>Neem een andere straat, een ander tijdstip of een andere winkel.</li><li>Stop je telefoon zolang weg.</li><li>Kijk naar de gezichten. Zoek niet: kijk.</li></ol></div><div class=\"dk\"><p class=\"k\">Marta zegt</p><p>Het gebeurt waar jullie allebei met iets anders bezig waren.</p></div></div>"
+    },
+    {
+     "t": "Dag 11 · Je kaart van ontmoetingen",
+     "s": "Je kaart van ontmoetingen",
+     "h": "<div class=\"ra\"><p class=\"k\">Dag 11 van 21</p><p class=\"lead\">Iemand kent jullie allebei los van elkaar. Vandaag bedenk je wie dat zou kunnen zijn.</p><div class=\"card\"><p class=\"k\">Doe dit vandaag</p><ol><li>Schrijf vijf mensen op die veel mensen kennen.</li><li>Stuur een van hen een bericht, gewoon om te horen hoe het gaat.</li><li>Vertel nog niets over het portret.</li></ol></div><div class=\"dk\"><p class=\"k\">Marta zegt</p><p>Vraag niemand om je aan iemand voor te stellen. Wees er gewoon weer.</p></div></div>"
+    },
+    {
+     "t": "Dag 12 · De onrust laten zakken",
+     "s": "De onrust laten zakken",
+     "h": "<div class=\"ra\"><p class=\"k\">Dag 12 van 21</p><p class=\"lead\">Als het «en als het niet gebeurt?» je vandaag te pakken had, is deze voor jou.</p><div class=\"card\"><p class=\"k\">Doe dit vandaag</p><ol><li>Adem in op 4, uit op 6. Tien keer.</li><li>Schrijf de vraag op die je dwarszit.</li><li>Schrijf ernaast wat je op dit moment nodig hebt.</li></ol></div><div class=\"dk\"><p class=\"k\">Marta zegt</p><p>De vraag is het voertuig. De behoefte is wat echt is.</p></div><div class=\"box\"><b>Lees vandaag</b>Brieven om bij jezelf terug te komen · hoofdstuk 3</div></div>"
+    },
+    {
+     "t": "Dag 13 · Iets voor jou alleen",
+     "s": "Iets voor jou alleen",
+     "h": "<div class=\"ra\"><p class=\"k\">Dag 13 van 21</p><p class=\"lead\">Niet om hem te behagen. Om bij jezelf terug te komen.</p><div class=\"card\"><p class=\"k\">Doe dit vandaag</p><ol><li>Kies iets wat je goeddeed en waar je mee gestopt bent.</li><li>Besteed er vandaag een halfuur aan.</li><li>Schrijf op hoe je je daarna voelde.</li></ol></div><div class=\"dk\"><p class=\"k\">Marta zegt</p><p>Een vrouw die bij zichzelf is, zie je van ver.</p></div><div class=\"box\"><b>Lees vandaag</b>Brieven om bij jezelf terug te komen · hoofdstuk 4</div></div>"
+    },
+    {
+     "t": "Dag 14 · Het tweede ja",
+     "s": "Het tweede ja",
+     "h": "<div class=\"ra\"><p class=\"k\">Dag 14 van 21</p><p class=\"lead\">Je sluit de week af door nog één keer ja te zeggen.</p><div class=\"card\"><p class=\"k\">Doe dit vandaag</p><ol><li>Zeg ja tegen of stel een simpel plan voor: een koffie, een wandeling.</li><li>Kijk twee minuten naar je portret.</li><li>Schrijf op of er een vreemde ontmoeting was.</li></ol></div><div class=\"dk\"><p class=\"k\">Marta zegt</p><p>De vreemde zijn de ontmoetingen waar je te lang over blijft nadenken.</p></div></div>"
+    },
+    {
+     "t": "Dag 15 · Je oor trainen",
+     "s": "Je oor trainen",
+     "h": "<div class=\"ra\"><p class=\"k\">Dag 15 van 21</p><p class=\"lead\">Zijn stem bereikt je eerder dan zijn gezicht. Deze week leer je herkennen.</p><div class=\"card\"><p class=\"k\">Doe dit vandaag</p><ol><li>Lees «Hoe je hem herkent» opnieuw.</li><li>Luister vandaag op straat naar stemmen, zonder je om te draaien.</li><li>Schrijf op of er een stem was die iets met je deed.</li></ol></div><div class=\"dk\"><p class=\"k\">Marta zegt</p><p>Lager dan je op basis van zijn gezicht zou verwachten.</p></div></div>"
+    },
+    {
+     "t": "Dag 16 · Woorden en daden",
+     "s": "Woorden en daden",
+     "h": "<div class=\"ra\"><p class=\"k\">Dag 16 van 21</p><p class=\"lead\">Zodat je enthousiasme niet verwart met consequent zijn.</p><div class=\"card\"><p class=\"k\">Doe dit vandaag</p><ol><li>Denk aan iemand die je hebt leren kennen.</li><li>Schrijf in twee kolommen op wat hij zei en wat hij deed.</li><li>Kijk of ze overeenkomen.</li></ol></div><div class=\"dk\"><p class=\"k\">Marta zegt</p><p>Of iemand consequent is, zie je pas na verloop van tijd.</p></div><div class=\"box\"><b>Lees vandaag</b>Checklist van een echte connectie · hoofdstuk 2</div></div>"
+    },
+    {
+     "t": "Dag 17 · Respect is de basis",
+     "s": "Respect is de basis",
+     "h": "<div class=\"ra\"><p class=\"k\">Dag 17 van 21</p><p class=\"lead\">Of hij nu op het portret lijkt of niet: hierover valt niet te onderhandelen.</p><div class=\"card\"><p class=\"k\">Doe dit vandaag</p><ol><li>Lees het hoofdstuk over respect.</li><li>Schrijf drie van je grenzen op, elk in een korte zin.</li><li>Oefen er één hardop.</li></ol></div><div class=\"dk\"><p class=\"k\">Marta zegt</p><p>Als hij je niet met zorg behandelt, wie hij ook is, dan is hij niet voor jou.</p></div><div class=\"box\"><b>Lees vandaag</b>Checklist van een echte connectie · hoofdstuk 3</div></div>"
+    },
+    {
+     "t": "Dag 18 · Niet rennen, niet verdwijnen",
+     "s": "Niet rennen, niet verdwijnen",
+     "h": "<div class=\"ra\"><p class=\"k\">Dag 18 van 21</p><p class=\"lead\">Hij zal gereserveerd lijken. Vandaag leer je hem niet op te jagen.</p><div class=\"card\"><p class=\"k\">Doe dit vandaag</p><ol><li>Denk na over wat je doet als iemand lang wacht met antwoorden.</li><li>Schrijf op wat je de volgende keer in plaats daarvan doet.</li><li>Sla het op in de notities van je telefoon.</li></ol></div><div class=\"dk\"><p class=\"k\">Marta zegt</p><p>Hij tast af. Laat hem aftasten.</p></div><div class=\"box\"><b>Lees vandaag</b>Checklist van een echte connectie · hoofdstuk 4</div></div>"
+    },
+    {
+     "t": "Dag 19 · De brief aan wie er komt",
+     "s": "De brief aan wie er komt",
+     "h": "<div class=\"ra\"><p class=\"k\">Dag 19 van 21</p><p class=\"lead\">Vandaag schrijf je vooruit.</p><div class=\"card\"><p class=\"k\">Doe dit vandaag</p><ol><li>Begin met: «Als ik bij jou ben, voel ik me …».</li><li>Schrijf in de tegenwoordige tijd, alsof het al zo is.</li><li>Leg de brief in de la die je op dag 6 hebt leeggemaakt.</li></ol></div><div class=\"dk\"><p class=\"k\">Marta zegt</p><p>Beschrijf niet hoe hij is. Beschrijf hoe jij je voelt.</p></div><div class=\"box\"><b>Lees vandaag</b>Brieven om bij jezelf terug te komen · hoofdstuk 5</div></div>"
+    },
+    {
+     "t": "Dag 20 · De lijst met vreemde ontmoetingen",
+     "s": "De lijst met vreemde ontmoetingen",
+     "h": "<div class=\"ra\"><p class=\"k\">Dag 20 van 21</p><p class=\"lead\">Je verzamelt alle ontmoetingen die je hebt opgeschreven.</p><div class=\"card\"><p class=\"k\">Doe dit vandaag</p><ol><li>Lees je hele schrift terug.</li><li>Onderstreep namen, plekken of zinnen die terugkomen.</li><li>Schrijf ze netjes over op één vel.</li></ol></div><div class=\"dk\"><p class=\"k\">Marta zegt</p><p>In maart krijgt die lijst betekenis.</p></div></div>"
+    },
+    {
+     "t": "Dag 21 · Klaar voor maart",
+     "s": "Klaar voor maart",
+     "h": "<div class=\"ra\"><p class=\"k\">Dag 21 van 21</p><p class=\"lead\">Je bent er. En je bent niet meer dezelfde als toen je begon.</p><div class=\"card\"><p class=\"k\">Doe dit vandaag</p><ol><li>Kijk naar je portret en schrijf het woord op dat vandaag bij je opkomt.</li><li>Vergelijk het met het woord van dag 1.</li><li>Zet het venster in je agenda: van 9 tot 19 maart.</li></ol></div><div class=\"dk\"><p class=\"k\">Marta zegt</p><p>Vanaf nu: één keer per week je portret en twee keer per week ja.</p></div><div class=\"box\"><b>Lees vandaag</b>Rituelen om emotioneel af te sluiten · hoofdstuk 5</div></div>"
+    }
+   ]
+  },
+  "help": {
+   "t": "Hulp",
+   "s": "Veelgestelde vragen",
+   "items": [
+    {
+     "t": "Veelgestelde vragen",
+     "s": "Wat mij het vaakst gevraagd wordt",
+     "h": "<div class=\"ra\"><details><summary>Krijg ik iets thuisgestuurd?</summary><p>Nee. Je aankoop is digitaal en het is deze app. Alles lees je hier, en elk boek heeft daarnaast een eigen pdf om te downloaden.</p></details><details><summary>Hoe kom ik er weer in?</summary><p>Met hetzelfde e-mailadres waarmee je hebt gekocht. Heb je de app op je telefoon gezet, dan tik je gewoon op het icoontje.</p></details><details><summary>En als ik hem niet aan zijn gezicht herken?</summary><p>Het portret is een gids, geen foto. Hij kan een paar jaar ouder zijn of zijn baard hebben afgeschoren. Laat je leiden door de vijf tekenen.</p></details><details><summary>En als het maart wordt en er gebeurt niets?</summary><p>De datum is het midden van een venster, geen afspraak. Het is een symbolische lezing: ze geeft richting, maar geen garantie. Blijf onder de mensen komen en lees je schrift terug.</p></details><details><summary>Ik heb een dag van het plan overgeslagen. Moet ik opnieuw beginnen?</summary><p>Nee. Ga verder met de dag waar je bent.</p></details><details><summary>Ik heb iets in de winkel gekocht. Waar is het?</summary><p>Je ontvangt het binnen een paar minuten op het e-mailadres dat je bij het betalen hebt opgegeven. Zie je het niet, kijk dan in je spam of bij Reclame.</p></details><details><summary>Hoe vraag ik om hulp?</summary><p>Beantwoord de mail die je bij je aankoop hebt gekregen, dan helpen we je daar verder.</p></details></div>"
+    },
+    {
+     "t": "Voordat je verdergaat",
+     "s": "Waar het voor is en waar niet",
+     "h": "<div class=\"ra\"><p>Deze app is digitaal materiaal over tarot en symbolisch lezen, bedoeld voor ontspanning en welzijn. Het vervangt geen professionele hulp en belooft geen resultaten.</p><div class=\"box\"><b>Als je in een moeilijke situatie zit</b>Als iemand je slecht behandelt, je controleert of je bang maakt, is dat geen liefde. Ben je in gevaar, bel dan het alarmnummer van je land of een hulplijn tegen geweld.</div></div>"
+    }
+   ]
+  }
+ }
+}

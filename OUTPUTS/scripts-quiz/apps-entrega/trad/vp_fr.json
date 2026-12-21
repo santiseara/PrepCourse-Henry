@@ -1,0 +1,89 @@
+{
+ "L": {
+  "back": "Retour",
+  "hello": "Bonjour, je suis Elías",
+  "your_purchase": "Ton achat",
+  "purchase_text": "Ce que tu vois ici <b>est ton produit</b>. Ta Carte des Vies Antérieures, le Rituel de Solde Karmique et tes cadeaux sont ici. Tu ne recevras rien par la poste ni chez toi.",
+  "chip1": "100 % numérique",
+  "chip2": "Se lit sur ton téléphone",
+  "chip3": "Pour toujours",
+  "btn_main": "Ouvrir ma Carte",
+  "btn_save": "Enregistrer sur mon téléphone",
+  "hero_kicker": "Ton registre karmique",
+  "hero_title": "Ta Carte est prête",
+  "hero_btn": "Commencer la lecture",
+  "plan_kicker": "Ta Carte · étape par étape",
+  "day_short": "PARTIE",
+  "plan_continue": "Continue avec la partie {n}",
+  "plan_start": "Commence par la lettre d’Elías",
+  "all_about": "",
+  "extras_kicker": "Compléments",
+  "extras_title": "Pour fermer d’autres dettes",
+  "extras_sub": "Si tu veux aller plus loin.",
+  "gifts_title": "Tes cadeaux",
+  "gifts_sub": "Pour quand tu en auras besoin",
+  "nav_home": "Accueil",
+  "nav_plan": "Ma Carte",
+  "nav_gifts": "Cadeaux",
+  "nav_shop": "Boutique",
+  "nav_help": "Aide",
+  "of_done": "sur {n} lues",
+  "day": "Partie",
+  "read_first": "Lis ceci d’abord",
+  "read_of": "{a} sur {b} lus",
+  "chapter": "Chapitre",
+  "save_pdf": "Enregistrer en PDF",
+  "shop_title": "Boutique d’Elías",
+  "shop_sub": "Chacun se paie une seule fois et t’arrive par e-mail.",
+  "done": "Lu",
+  "mark_done": "Marquer comme lu",
+  "next": "Suivant",
+  "sheet_q": "Tu l’ajoutes à ta Carte ?",
+  "one_payment": "Un seul paiement. Tu le reçois par e-mail.",
+  "buy": "Acheter maintenant",
+  "secure": "Paiement sécurisé · Garantie de 30 jours",
+  "already": "Tu l’as déjà acheté ? Cherche-le dans l’e-mail que tu as utilisé pour payer.",
+  "no_thanks": "Non merci",
+  "listen": "Écoute-le ce soir, au lit, avec des écouteurs et la lumière éteinte.",
+  "audio_title": "Écouter l’audio"
+ },
+ "mods": {
+  "start": {
+   "t": "Commence ici",
+   "s": "2 minutes",
+   "items": [
+    {
+     "t": "Ton achat",
+     "s": "Ce que tu as acheté et où le trouver",
+     "h": "<div class=\"ra\"><p class=\"lead\">Tout ce que tu as acheté se trouve dans cette app. Garde le lien et reviens quand tu veux : elle est à toi pour toujours.</p><h3>Ce qu’il y a dedans</h3><ul class=\"ck\"><li><b>Ta Carte des Vies Antérieures</b> : comment trouver tes trois nombres, les neuf registres (qui tu as été, le nom que tu as porté, la dette restée ouverte et où tu la paies aujourd’hui) et à quoi t’attendre après le solde.</li><li><b>Le Rituel de Solde Karmique</b> : les trois temps, expliqués pas à pas.</li><li><b>Tes trois cadeaux</b>, dans l’onglet Cadeaux.</li></ul><div class=\"box\"><b>Important</b>C’est un produit 100 % numérique. Tu ne recevras rien par la poste ni chez toi : ce que tu vois ici, c’est ce que tu as acheté.</div></div>"
+    },
+    {
+     "t": "Par où commencer",
+     "s": "L’ordre que recommande Elías",
+     "h": "<div class=\"ra\"><p class=\"lead\">Pas besoin de tout lire aujourd’hui. Suis cet ordre et avance à ton rythme.</p><ul><li><b>Aujourd’hui :</b> lis la lettre d’Elías et trouve tes trois nombres (Étape 1 de la Carte).</li><li><b>Ensuite :</b> cherche ton nombre karmique parmi les neuf registres et lis seulement le tien, tranquillement.</li><li><b>Ce soir :</b> écoute Le Soulagement de la Première Nuit, dans l’onglet Cadeaux.</li><li><b>Les jours qui viennent :</b> note les signes qui apparaissent. À la fin de la Carte, tu as une place pour ça.</li></ul><div class=\"box\"><b>Un conseil</b>Garde ce qui te remue quelque chose à l’intérieur en le lisant. Si un nom ou une scène résonne en toi, ce n’est pas un hasard.</div></div>"
+    },
+    {
+     "t": "Enregistrer l’app sur ton téléphone",
+     "s": "Pour l’avoir en un geste",
+     "h": "<div class=\"ra\"><p class=\"lead\">Enregistre-la comme une application et tu l’auras toujours sous la main, sans chercher l’e-mail.</p><h3>Sur iPhone (Safari)</h3><ul><li>Touche le bouton de partage (le carré avec la flèche vers le haut).</li><li>Choisis « Sur l’écran d’accueil ».</li><li>Touche « Ajouter ».</li></ul><h3>Sur Android (Chrome)</h3><ul><li>Touche les trois petits points en haut à droite.</li><li>Choisis « Ajouter à l’écran d’accueil » ou « Installer l’application ».</li><li>Confirme.</li></ul><p>C’est fait : tu as une icône sur ton téléphone qui ouvre directement ta Carte.</p></div>"
+    }
+   ]
+  },
+  "help": {
+   "t": "Aide",
+   "s": "Questions fréquentes",
+   "items": [
+    {
+     "t": "Questions fréquentes",
+     "s": "",
+     "h": "<div class=\"ra\"><h3>Est-ce que je vais recevoir quelque chose chez moi ?</h3><p>Non. C’est un produit 100 % numérique : tout est dans cette app.</p><h3>Comment je trouve mon nombre karmique ?</h3><p>C’est expliqué à l’Étape 1 de la Carte. Il te faut ta date de naissance et ton prénom, les mêmes données que pour ta lecture.</p><h3>Je ne me reconnais pas dans mon registre, que faire ?</h3><p>Refais le calcul tranquillement : une erreur dans une addition change le nombre. Si tu retombes sur le même, relis la partie « Où tu la paies aujourd’hui » : c’est presque toujours là que ça apparaît.</p><h3>Quand est-ce que je vais remarquer quelque chose ?</h3><p>Chaque cas a son rythme. Regarde la section « À quoi t’attendre, et quand » à la fin de la Carte et note tout ce qui change, même si ça paraît petit.</p><h3>J’ai acheté quelque chose dans la boutique, où est-ce que je le trouve ?</h3><p>Ça t’arrive à l’adresse e-mail que tu as utilisée pour payer. Si tu ne le vois pas, regarde dans les spams et les promotions.</p><h3>Je peux demander un remboursement ?</h3><p>Oui. Tu as 30 jours de garantie : réponds à l’e-mail d’achat et on te rembourse, sans poser de questions.</p></div>"
+    },
+    {
+     "t": "Avant de continuer",
+     "s": "",
+     "h": "<div class=\"ra\"><p>Ce contenu relève de l’accompagnement spirituel et du divertissement. Il ne remplace pas un avis médical, psychologique, juridique ou financier, et ne promet aucun résultat.</p><div class=\"box\"><b>Si tu traverses une situation difficile</b>Si tu es en danger ou que tu vis un moment très dur, appelle le numéro d’urgence de ton pays ou demande l’aide d’un professionnel.</div></div>"
+    }
+   ]
+  }
+ }
+}

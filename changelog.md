@@ -1,3 +1,6 @@
+## 2026-12-21 — Apps de entrega en todos los idiomas de Retrato y Vidas Pasadas
+- 25 áreas de Impul (`<tienda>-app`), una por tienda, con la app sin login en la landing, el link como entregable del principal y checkout con cabecera propia por pospago. Precios iguales al embudo. WIKI `app-de-entrega-area-impul.md`; motor en `OUTPUTS/scripts-quiz/apps-entrega/`.
+
 ## 2026-12-21 — AR: app como entregable y pospagos a los precios de antes
 - Link de la landing del área en «Link de descarga externa» del principal de Retrato AR.
 - Pospagos de Vidas Pasadas AR y Retrato AR vuelven a sus precios de antes del 20/12; el Corte de Linaje de Retrato a $ 16.990. App y cabeceras del checkout actualizadas. Detalle en `WIKI/tsl-pospago.md`.

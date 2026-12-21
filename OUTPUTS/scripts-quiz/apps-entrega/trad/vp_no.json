@@ -1,0 +1,89 @@
+{
+ "L": {
+  "back": "Tilbake",
+  "hello": "Hei, jeg er Elias Vardal",
+  "your_purchase": "Kjøpet ditt",
+  "purchase_text": "Det du ser nå, <b>er produktet ditt</b>. Kartet over dine tidligere liv, Ritualet for karmisk oppgjør og gavene dine ligger her inne. Du får ingenting tilsendt på e-post eller i posten.",
+  "chip1": "100 % digitalt",
+  "chip2": "Leses på mobilen",
+  "chip3": "For alltid",
+  "btn_main": "Åpne Kartet mitt",
+  "btn_save": "Lagre på mobilen min",
+  "hero_kicker": "Din karmiske opptegnelse",
+  "hero_title": "Kartet ditt er klart",
+  "hero_btn": "Begynn å lese",
+  "plan_kicker": "Kartet ditt · steg for steg",
+  "day_short": "DEL",
+  "plan_continue": "Fortsett med del {n}",
+  "plan_start": "Begynn med brevet fra Elias",
+  "all_about": "",
+  "extras_kicker": "Tillegg",
+  "extras_title": "For å gjøre opp mer gjeld",
+  "extras_sub": "Hvis du vil gå et steg videre.",
+  "gifts_title": "Gavene dine",
+  "gifts_sub": "Til når du trenger dem",
+  "nav_home": "Hjem",
+  "nav_plan": "Kartet mitt",
+  "nav_gifts": "Gaver",
+  "nav_shop": "Butikk",
+  "nav_help": "Hjelp",
+  "of_done": "av {n} lest",
+  "day": "Del",
+  "read_first": "Les dette først",
+  "read_of": "{a} av {b} lest",
+  "chapter": "Kapittel",
+  "save_pdf": "Lagre som PDF",
+  "shop_title": "Elias Vardals butikk",
+  "shop_sub": "Hver av dem betales én gang og kommer på e-post.",
+  "done": "Lest",
+  "mark_done": "Merk som lest",
+  "next": "Neste",
+  "sheet_q": "Vil du legge den til Kartet ditt?",
+  "one_payment": "Én enkelt betaling. Du får den på e-post.",
+  "buy": "Kjøp nå",
+  "secure": "Sikker betaling · 30 dagers garanti",
+  "already": "Har du allerede kjøpt den? Se etter den i e-posten du brukte da du betalte.",
+  "no_thanks": "Nei takk",
+  "listen": "Hør på det i kveld når du har lagt deg, med hodetelefoner og lyset slukket.",
+  "audio_title": "Hør på lydopptaket"
+ },
+ "mods": {
+  "start": {
+   "t": "Begynn her",
+   "s": "2 minutter",
+   "items": [
+    {
+     "t": "Kjøpet ditt",
+     "s": "Hva du kjøpte, og hvor det er",
+     "h": "<div class=\"ra\"><p class=\"lead\">Alt du kjøpte, ligger i denne appen. Lagre lenken og kom tilbake når du vil: Den er din for alltid.</p><h3>Hva som ligger her</h3><ul class=\"ck\"><li><b>Kartet over dine tidligere liv</b>: hvordan du finner de tre tallene dine, de ni opptegnelsene (hvem du var, navnet du bar, gjelden som ble stående åpen og hvor den merkes i dag) og hva du kan vente deg etter oppgjøret.</li><li><b>Ritualet for karmisk oppgjør</b>: de tre stegene, forklart ett for ett.</li><li><b>De tre gavene dine</b>, under fanen Gaver.</li></ul><div class=\"box\"><b>Viktig</b>Dette er et 100 % digitalt produkt. Du får ingenting tilsendt på e-post eller i posten: Det du ser her, er det du kjøpte.</div></div>"
+    },
+    {
+     "t": "Hvor du begynner",
+     "s": "Rekkefølgen Elias anbefaler",
+     "h": "<div class=\"ra\"><p class=\"lead\">Du trenger ikke lese alt i dag. Følg denne rekkefølgen, og ta det i ditt eget tempo.</p><ul><li><b>I dag:</b> Les brevet fra Elias og finn de tre tallene dine (steg 1 i Kartet).</li><li><b>Etterpå:</b> Finn det karmiske tallet ditt blant de ni opptegnelsene, og les bare din egen, i ro og mak.</li><li><b>I kveld:</b> Hør på Den første nattens lettelse, under fanen Gaver.</li><li><b>De neste dagene:</b> Skriv ned tegnene som dukker opp. Bakerst i Kartet finner du tegndagboken.</li></ul><div class=\"box\"><b>Et råd</b>Hold fast ved det som rører ved noe i deg når du leser det. Hvis et navn eller en scene gir gjenklang i deg, er det en grunn til det.</div></div>"
+    },
+    {
+     "t": "Lagre appen på mobilen",
+     "s": "Så du har den ett trykk unna",
+     "h": "<div class=\"ra\"><p class=\"lead\">Lagre den som om den var en app, så har du den alltid for hånden uten å lete etter e-posten.</p><h3>På iPhone (Safari)</h3><ul><li>Trykk på delingsknappen (firkanten med pilen opp).</li><li>Velg «Legg til på Hjem-skjerm».</li><li>Trykk på «Legg til».</li></ul><h3>På Android (Chrome)</h3><ul><li>Trykk på de tre prikkene øverst til høyre.</li><li>Velg «Legg til på startsiden» eller «Installer app».</li><li>Bekreft.</li></ul><p>Ferdig: Nå har du et ikon på mobilen som åpner Kartet ditt direkte.</p></div>"
+    }
+   ]
+  },
+  "help": {
+   "t": "Hjelp",
+   "s": "Vanlige spørsmål",
+   "items": [
+    {
+     "t": "Vanlige spørsmål",
+     "s": "",
+     "h": "<div class=\"ra\"><h3>Får jeg noe tilsendt i posten?</h3><p>Nei. Dette er et 100 % digitalt produkt: Alt ligger i denne appen.</p><h3>Hvordan finner jeg det karmiske tallet mitt?</h3><p>Det er forklart i steg 1 i Kartet. Du trenger fødselsdatoen og navnet ditt, de samme opplysningene du skrev inn i testen.</p><h3>Jeg kjenner meg ikke igjen i opptegnelsen min. Hva gjør jeg?</h3><p>Regn ut på nytt i ro og mak: En feil i én sum endrer tallet. Hvis du får det samme, leser du delen «Hvor den merkes i dag» én gang til: Nesten alltid er det der det viser seg.</p><h3>Når kommer jeg til å merke noe?</h3><p>Alle går i sitt eget tempo. Se delen «Etter oppgjøret» bakerst i Kartet, og skriv ned alt som forandrer seg, selv om det virker lite.</p><h3>Jeg har kjøpt noe i butikken. Hvor er det?</h3><p>Det kommer til e-posten du brukte da du betalte. Hvis du ikke ser det, sjekk søppelpost og kampanjer.</p><h3>Kan jeg få pengene tilbake?</h3><p>Ja. Du har 30 dagers garanti: Svar på e-posten med kjøpsbekreftelsen, så får du tilbake hver krone, uten spørsmål.</p></div>"
+    },
+    {
+     "t": "Før du går videre",
+     "s": "",
+     "h": "<div class=\"ra\"><p>Dette innholdet er av åndelig og underholdende art. Det erstatter ikke medisinsk, psykologisk, juridisk eller økonomisk rådgivning, og det lover ingen resultater.</p><div class=\"box\"><b>Hvis du er i en vanskelig situasjon</b>Hvis du er i fare eller har det veldig tungt, ring nødnummeret i landet ditt eller be en fagperson om hjelp.</div></div>"
+    }
+   ]
+  }
+ }
+}

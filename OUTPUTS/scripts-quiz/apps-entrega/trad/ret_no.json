@@ -1,0 +1,245 @@
+{
+ "L": {
+  "back": "Tilbake",
+  "hello": "Hei, jeg er Marta Elvestad",
+  "your_purchase": "Kjøpet ditt",
+  "purchase_text": "Det du ser nå <b>er produktet ditt</b>. Portrettet ditt, planen din og gavene dine ligger her inne. Du får ingenting tilsendt på e-post eller i posten.",
+  "chip1": "100 % digitalt",
+  "chip2": "Leses på mobilen",
+  "chip3": "For alltid",
+  "btn_main": "Se portrettet mitt",
+  "btn_save": "Lagre på mobilen min",
+  "hero_kicker": "Tegnet av Marta",
+  "hero_title": "Portrettet ditt er klart",
+  "hero_btn": "Se ansiktet hans",
+  "plan_kicker": "Min plan · 21 dager",
+  "day_short": "DAG",
+  "plan_continue": "Fortsett med dag {n}",
+  "plan_start": "Begynn på dag 1",
+  "all_about": "Alt om portrettet ditt",
+  "extras_kicker": "Tillegg",
+  "extras_title": "Til portrettet ditt",
+  "extras_sub": "Hvis du vil gå et steg videre.",
+  "gifts_title": "Gavene dine",
+  "gifts_sub": "Til å lese når du trenger dem",
+  "nav_home": "Hjem",
+  "nav_plan": "Min plan",
+  "nav_gifts": "Gaver",
+  "nav_shop": "Butikk",
+  "nav_help": "Hjelp",
+  "of_done": "av {n} gjort",
+  "day": "Dag",
+  "read_first": "Les dette først",
+  "read_of": "{a} av {b} lest",
+  "chapter": "Kapittel",
+  "save_pdf": "Lagre boken som PDF",
+  "shop_title": "Marta Elvestads butikk",
+  "shop_sub": "Hver av dem betales én gang og kommer på e-post.",
+  "done": "Gjort",
+  "mark_done": "Merk som gjort",
+  "next": "Neste",
+  "sheet_q": "Vil du legge den til portrettet ditt?",
+  "one_payment": "Én enkelt betaling. Du får den på e-post.",
+  "buy": "Kjøp nå",
+  "secure": "Sikker betaling · 30 dagers garanti",
+  "already": "Har du allerede kjøpt den? Se etter den i e-posten du brukte da du betalte.",
+  "no_thanks": "Nei takk, jeg har den allerede"
+ },
+ "weeks": [
+  "Før du begynner",
+  "Uke 1 · Gi slipp",
+  "Uke 2 · Åpne deg",
+  "Uke 3 · Kjenne igjen"
+ ],
+ "mods": {
+  "start": {
+   "t": "Begynn her",
+   "s": "Les dette først, det tar 2 minutter",
+   "items": [
+    {
+     "t": "Kjøpet ditt",
+     "s": "Hva du har fått og hvor det er",
+     "h": "<div class=\"ra\"><div class=\"dk\"><p class=\"k\">Hei, jeg er Marta Elvestad</p><p>Det du ser nå <b>er kjøpet ditt</b>. Portrettet ditt, lesningen din og de tre gavene dine ligger inne i denne appen, klare til å åpnes.</p></div><ul class=\"ck\"><li>Alt er 100 % digitalt: du leser det her, på mobilen.</li><li>Du får ingenting fysisk i posten.</li><li>Du trenger ikke laste ned noe for å lese. Vil du lagre det, har hver bok sin egen PDF.</li><li>Du kan komme tilbake så mange ganger du vil.</li></ul><h3>Dette ligger her inne</h3><div class=\"card\"><b>Portrettet ditt</b><br>Ansiktet hans, forbokstaven i navnet hans, stjernetegnet hans, dagen og tegnene.</div><div class=\"card\"><b>Min plan på 21 dager</b><br>En liten ting hver dag, så du kommer lett og klar til møtet.</div><div class=\"card\"><b>Tre gaver</b><br>Brev som fører deg tilbake til deg selv, Sjekklisten for ekte forbindelse og Ritualer for følelsesmessig avslutning.</div></div>"
+    },
+    {
+     "t": "Hvor du skal begynne",
+     "s": "Rekkefølgen jeg anbefaler",
+     "h": "<div class=\"ra\"><p class=\"lead\">Ikke les alt på én gang. Følg denne rekkefølgen, så får du dobbelt så mye ut av det.</p><ol><li><b>Åpne Portrettet ditt.</b> Alene, i ro, uten TV-en på i bakgrunnen. Se på ansiktet før du leser noe.</li><li><b>Les stjernetegnet hans og dagen.</b> Skriv inn tidsvinduet i kalenderen på mobilen.</li><li><b>Begynn på dag 1 i planen.</b> Det tar 10 minutter om dagen. Når du er ferdig, trykker du «Ferdig».</li><li><b>Bruk gavene når du trenger dem.</b> Planen forteller deg hvilket kapittel du skal lese hver dag.</li></ol><div class=\"box\"><b>Et råd fra meg</b>Finn deg en notatbok. Du kommer til å bruke den hver dag, og i mars blir den fin å lese igjen.</div></div>"
+    },
+    {
+     "t": "Lagre appen på mobilen",
+     "s": "Så du har den ett trykk unna",
+     "h": "<div class=\"ra\"><h3>Hvis du har iPhone</h3><ol><li>Åpne appen i Safari.</li><li>Trykk på dele-knappen: den lille firkanten med pilen opp.</li><li>Velg «Legg til på Hjem-skjerm» og trykk «Legg til».</li></ol><h3>Hvis du har Android</h3><ol><li>Åpne appen i Chrome.</li><li>Trykk på de tre prikkene øverst til høyre.</li><li>Velg «Legg til på startskjermen» eller «Installer app».</li></ol><div class=\"box\">Ferdig: nå ligger ikonet ved siden av de andre appene dine.</div></div>"
+    }
+   ]
+  },
+  "main": {
+   "t": "Portrettet ditt",
+   "s": "Ansiktet hans, forbokstaven, stjernetegnet og dagen",
+   "items": [
+    {
+     "t": "Ansiktet hans",
+     "s": "Se på ansiktet før du leser",
+     "h": "<div class=\"ra\"><p>Det du holder i hendene er ikke en pen tegning. Det er et ansikt du allerede har sett.</p><p>Derfor ber jeg deg om én ting: <b>ikke let etter noen. Ikke gå gjennom navn.</b> Bare se på ansiktet. La det få være en stund.</p><blockquote>Det du kjenner igjen uten å tenke, er det du egentlig visste.</blockquote><p>Kjenner du noe — et rykk i brystet, et «jeg vet hvem det er» som kommer før navnet — så er det svaret. Det som kommer etterpå, gir det bare dato og sted.</p><h3>Tre ting som kom av seg selv</h3><ol><li><b>Blikket er ikke helt her.</b> Han ser rett frem, men en del av ham ser på noe som har skjedd. Han bærer på en historie som aldri ble avsluttet, og det merker du før noe annet.</li><li><b>Munnen er behersket.</b> Det er ikke hardhet: han lærte tidlig at det kostet dyrt å si for mye. Sammen med deg kommer den skjulte halvdelen til å slippe ut.</li><li><b>Skjeggstubbene.</b> Det er ikke slurv. Det kommer fra en tid da han tok seg av andre før seg selv.</li></ol></div>"
+    },
+    {
+     "t": "Forbokstaven i navnet hans",
+     "s": "Og det som ikke fikk plass på papiret",
+     "h": "<div class=\"ra\"><div class=\"card\"><p class=\"k\">Navnet hans begynner på</p><p class=\"big\">M</p></div><p>Bokstaven kom tydelig; hele navnet gjorde det ikke. Det skjer når navnet du kommer til å kjenne ham under, ikke er det som står i passet: et kallenavn, mellomnavnet, det familien kaller ham.</p><div class=\"dk\"><p class=\"k\">Det som ikke fikk plass på papiret</p><p><b>Stemmen hans.</b> Den er dypere enn ansiktet får deg til å vente. Når du hører den, kjenner du den igjen før du snur deg.</p></div></div>"
+    },
+    {
+     "t": "Stjernetegnet hans og dagen",
+     "s": "14. mars 2027",
+     "h": "<div class=\"ra\"><div class=\"card\"><p class=\"k\">Han er født i</p><p class=\"lead\" style=\"margin:0\">Skorpionen · Vann · Pluto</p></div><div class=\"dk\"><p class=\"k\">Dere møtes</p><p style=\"font-size:28px;font-family:Georgia,serif;margin:0\">14. mars 2027</p><p>Tidsvinduet åpner seg mellom 9. og 19. mars.</p></div><p>En Skorpion gir seg ikke hen raskt, og det er lurt å vite det fra starten av, så du ikke leser de første møtene feil. Han kommer til å virke reservert. Det er han ikke: han tar mål av situasjonen.</p><p>Når han viser seg, gjør han det helt, og den nølingen som kommer til å gjøre deg urolig, er hans måte å ta vare på noe han allerede synes er viktig.</p><p>Den nøyaktige datoen er midten av vinduet. Skjer det ikke den 14., kom det litt før eller litt etter: det betyr ikke at det ikke skjer.</p><div class=\"box\"><b>Hva du gjør de dagene</b>Ikke snu opp ned på livet ditt. Endre én eneste ting: si ja til planene du vanligvis sier nei til fordi du er sliten. Møtet trenger at du er et sted du ikke hadde tenkt å være.</div></div>"
+    },
+    {
+     "t": "Hvor, og hvorfor ikke ennå",
+     "s": "Det blir ikke på en date",
+     "h": "<div class=\"ra\"><p>Ikke i en app, og ikke på en middag som er lagt opp for at dere skal møtes. Det blir et sted der dere begge holdt på med noe annet: det går folk forbi, det er noe å vente på, og det dukker opp en som kjenner dere hver for seg uten å vite at hen fører dere sammen.</p><p>Den første samtalen kommer til å handle om noe helt banalt. Ta vare på den likevel: om et år kommer dere til å fortelle om den som om den var en film.</p><h3>Det som gjør mest vondt</h3><p>Hvis han allerede har krysset veien din uten at noe skjedde, er den første forklaringen som dukker opp, den verste: <i>han var ikke interessert i meg</i>. Kortet sier noe annet.</p><p>Han kom inn i livet ditt i en periode der han ikke følte at han hadde noe å by på. Det var ikke lysten som manglet: han var ikke i stand til å tåle å tape. Og å nærme seg noen man virkelig bryr seg om, er å utsette seg for å tape.</p><div class=\"dk\"><p class=\"k\">Detaljen som dukket opp tre ganger</p><p><b>Han snudde seg.</b> På et tidspunkt gikk du videre, og han snudde seg for å se etter deg. Det fikk du aldri vite. Ikke bær på det som en sorg: avtrykket finnes allerede hos dere begge. Det som manglet, var øyeblikket.</p></div></div>"
+    },
+    {
+     "t": "Slik kjenner du ham igjen",
+     "s": "De fem tegnene",
+     "h": "<div class=\"ra\"><p>Portrettet er en veiviser, ikke et fotografi: han kan være noen år eldre eller ha barbert seg. Dette endrer seg ikke.</p><div class=\"dk\"><p class=\"k\">Tegnet som aldri slår feil</p><p>Du får følelsen av å <b>fortsette</b> en samtale, ikke å begynne på en.</p></div><ol><li><b>Stemmen når deg før ansiktet.</b> Du snur deg etter lyden, ikke etter synet.</li><li><b>Han er stille ett sekund for lenge</b> før han svarer. Han nøler ikke: han velger ordet.</li><li><b>Hendene er store for kroppen hans,</b> og han bruker dem lite når han snakker. Når en hånd dukker opp, er det fordi det han sier, betyr noe for ham.</li><li><b>Han holder blikket ett sekund lenger enn deg.</b> Det er ingen utfordring: han bekrefter noe.</li><li><b>Han er mellom 34 og 38 år, eller ser sånn ut.</b> I ansiktet hans er det et tiår han levde på én gang.</li></ol></div>"
+    },
+    {
+     "t": "Herfra og frem til mars",
+     "s": "Fire ting, og ingen av dem er å vente",
+     "h": "<div class=\"ra\"><ol><li><b>Avslutt det som står åpent.</b> Det er en samtale du skylder noen fra før. Det nye trenger den tomme plassen.</li><li><b>Si ja to ganger til i uken</b> til det du sier nei til fordi du er sliten. Møtet trenger at du er ute blant folk.</li><li><b>Se på portrettet én gang i uken,</b> ikke hver dag. Ser du på det hver dag, blir det bare en tegning.</li><li><b>Skriv ned de rare møtene,</b> de som får deg til å tenke mer enn de burde. I mars kommer den listen til å gi mening.</li></ol><blockquote>Første gang var for å merke seg ham. Andre gang blir for å kjenne ham igjen.</blockquote><div class=\"box\"><b>Ditt neste steg</b>Åpne «Min plan på 21 dager» og gjør dag 1. Disse fire tingene er allerede fordelt der inne.</div></div>"
+    }
+   ]
+  },
+  "plan": {
+   "t": "Min plan på 21 dager",
+   "s": "10 minutter om dagen",
+   "items": [
+    {
+     "t": "Slik fungerer planen",
+     "s": "Slik fungerer planen",
+     "h": "<div class=\"ra\"><p class=\"lead\">En liten ting hver dag. Med notatboken ved siden av og uten hastverk.</p><div class=\"card\"><b>Uke 1 · Gi slipp</b><br>Du avslutter det som står åpent, for å gjøre plass.</div><div class=\"card\"><b>Uke 2 · Åpne deg</b><br>Du kommer deg ut igjen og er i ditt eget.</div><div class=\"card\"><b>Uke 3 · Kjenne igjen</b><br>Du lærer å se, å lytte og å ikke forhaste deg.</div><h3>Hvis du hopper over en dag</h3><p>Det gjør ingenting, og du begynner ikke på nytt. Fortsett med den dagen du er på. Én dag om gangen: gjør du tre på én gang, når ingen av dem frem.</p><div class=\"box\">Når du er ferdig med en dag, trykker du «Ferdig»: da ser du hvor langt du har kommet.</div></div>"
+    },
+    {
+     "t": "Dag 1 · Se på ham én gang",
+     "s": "Se på ham én gang",
+     "h": "<div class=\"ra\"><p class=\"k\">Dag 1 av 21</p><p class=\"lead\">I dag gjør du ingenting med portrettet. Du bare ser på det.</p><div class=\"card\"><p class=\"k\">Gjør dette i dag</p><ol><li>Sett deg alene, med mobilen på lydløs.</li><li>Åpne «Ansiktet hans» og se på det i to minutter, uten å lese.</li><li>Skriv ned i notatboken det første ordet som kom til deg.</li></ol></div><div class=\"dk\"><p class=\"k\">Marta sier</p><p>Ikke rett på det. Det første er det som gjelder.</p></div></div>"
+    },
+    {
+     "t": "Dag 2 · Samtalen som venter",
+     "s": "Samtalen som venter",
+     "h": "<div class=\"ra\"><p class=\"k\">Dag 2 av 21</p><p class=\"lead\">Det er noen fra før som det er noe usagt mellom dere. I dag gir du det bare et navn.</p><div class=\"card\"><p class=\"k\">Gjør dette i dag</p><ol><li>Skriv navnet øverst på et ark.</li><li>Under fullfører du: «Det jeg aldri sa til deg, var …».</li><li>Brett arket og legg det bort. Du skal bruke det i morgen.</li></ol></div><div class=\"dk\"><p class=\"k\">Marta sier</p><p>Å sette navn på det er allerede å begynne å gi slipp.</p></div><div class=\"box\"><b>Les i dag</b>Ritualer for følelsesmessig avslutning · kapittel 1</div></div>"
+    },
+    {
+     "t": "Dag 3 · Brevet som ikke sendes",
+     "s": "Brevet som ikke sendes",
+     "h": "<div class=\"ra\"><p class=\"k\">Dag 3 av 21</p><p class=\"lead\">Ta frem arket fra i går og skriv det ferdig. Du skal ikke gi det til noen.</p><div class=\"card\"><p class=\"k\">Gjør dette i dag</p><ol><li>Skriv i 15 minutter uten å lese over.</li><li>Avslutt med: «Fra i dag gir jeg slipp på …».</li><li>Legg det i en konvolutt. Ikke send det som melding.</li></ol></div><div class=\"dk\"><p class=\"k\">Marta sier</p><p>Brevet er ikke til ham. Det er til deg.</p></div><div class=\"box\"><b>Les i dag</b>Ritualer for følelsesmessig avslutning · kapittel 3</div></div>"
+    },
+    {
+     "t": "Dag 4 · Det som var, og det som ikke var",
+     "s": "Det som var, og det som ikke var",
+     "h": "<div class=\"ra\"><p class=\"k\">Dag 4 av 21</p><p class=\"lead\">I dag ser du på den historien med fakta, ikke med lengsel.</p><div class=\"card\"><p class=\"k\">Gjør dette i dag</p><ol><li>Del arket i to: «Det som var» og «Det som ikke var».</li><li>Skriv bare ting som faktisk skjedde.</li><li>Les dem høyt én eneste gang.</li></ol></div><div class=\"dk\"><p class=\"k\">Marta sier</p><p>Fakta gjør ikke så vondt som grubling.</p></div><div class=\"box\"><b>Les i dag</b>Ritualer for følelsesmessig avslutning · kapittel 2</div></div>"
+    },
+    {
+     "t": "Dag 5 · Skylden som ikke er din",
+     "s": "Skylden som ikke er din",
+     "h": "<div class=\"ra\"><p class=\"k\">Dag 5 av 21</p><p class=\"lead\">Alle bærer vi på noe som ikke var vårt å bære.</p><div class=\"card\"><p class=\"k\">Gjør dette i dag</p><ol><li>Skriv ned en skyld du har båret på lenge.</li><li>Ved siden av skriver du hvilken del som var din og hvilken som ikke var det.</li><li>Stryk over den som ikke var din.</li></ol></div><div class=\"dk\"><p class=\"k\">Marta sier</p><p>Du skal ikke betale for det en annen har gjort.</p></div><div class=\"box\"><b>Les i dag</b>Brev som fører deg tilbake til deg selv · kapittel 2</div></div>"
+    },
+    {
+     "t": "Dag 6 · Gjør plass hjemme",
+     "s": "Gjør plass hjemme",
+     "h": "<div class=\"ra\"><p class=\"k\">Dag 6 av 21</p><p class=\"lead\">Det nye trenger den tomme plassen, og det gjelder også helt bokstavelig.</p><div class=\"card\"><p class=\"k\">Gjør dette i dag</p><ol><li>Velg en skuff eller et nattbord.</li><li>Ta ut én eneste ting som binder deg til en gammel historie.</li><li>Gjør rent der og la plassen stå tom.</li></ol></div><div class=\"dk\"><p class=\"k\">Marta sier</p><p>Ikke fyll den. La tomrommet være der.</p></div></div>"
+    },
+    {
+     "t": "Dag 7 · Hvile og repetisjon",
+     "s": "Hvile og repetisjon",
+     "h": "<div class=\"ra\"><p class=\"k\">Dag 7 av 21</p><p class=\"lead\">Du har fullført den første uken. I dag er det ingen ny oppgave.</p><div class=\"card\"><p class=\"k\">Gjør dette i dag</p><ol><li>Les igjen det du har skrevet fra dag 1 til 6.</li><li>Marker setningen som rørte deg mest.</li><li>Se på portrettet ditt igjen, i to minutter.</li></ol></div><div class=\"dk\"><p class=\"k\">Marta sier</p><p>Legg merke til om du ser noe i dag som du ikke så den første dagen.</p></div></div>"
+    },
+    {
+     "t": "Dag 8 · Det første jaet",
+     "s": "Det første jaet",
+     "h": "<div class=\"ra\"><p class=\"k\">Dag 8 av 21</p><p class=\"lead\">Denne uken kommer du deg ut blant folk. Vi begynner i det små.</p><div class=\"card\"><p class=\"k\">Gjør dette i dag</p><ol><li>Tenk på en plan du har sagt nei til fordi du var sliten.</li><li>Si ja i dag, på melding, uten å tenke for mye.</li><li>Skriv ned med hvem og når.</li></ol></div><div class=\"dk\"><p class=\"k\">Marta sier</p><p>Møtet trenger at du er et sted.</p></div></div>"
+    },
+    {
+     "t": "Dag 9 · Hva trenger du",
+     "s": "Hva trenger du",
+     "h": "<div class=\"ra\"><p class=\"k\">Dag 9 av 21</p><p class=\"lead\">Før du ser på en annen, ser du på deg selv.</p><div class=\"card\"><p class=\"k\">Gjør dette i dag</p><ol><li>Skriv ned tre ting du trenger i et forhold.</li><li>Skriv ned tre ting du ikke lenger godtar.</li><li>Heng opp listen et sted der du ser den.</li></ol></div><div class=\"dk\"><p class=\"k\">Marta sier</p><p>Dette er ikke å be om mye. Det er å vite.</p></div><div class=\"box\"><b>Les i dag</b>Sjekklisten for ekte forbindelse · kapittel 1</div></div>"
+    },
+    {
+     "t": "Dag 10 · Ta en annen vei",
+     "s": "Ta en annen vei",
+     "h": "<div class=\"ra\"><p class=\"k\">Dag 10 av 21</p><p class=\"lead\">I dag gjør du noe du alltid gjør, på en annen måte.</p><div class=\"card\"><p class=\"k\">Gjør dette i dag</p><ol><li>Gå en annen gate, på et annet tidspunkt eller til en annen butikk.</li><li>Legg bort mobilen så lenge.</li><li>Se på ansiktene. Ikke let: bare se.</li></ol></div><div class=\"dk\"><p class=\"k\">Marta sier</p><p>Det blir der dere begge holdt på med noe annet.</p></div></div>"
+    },
+    {
+     "t": "Dag 11 · Kartet over møtene dine",
+     "s": "Kartet over møtene dine",
+     "h": "<div class=\"ra\"><p class=\"k\">Dag 11 av 21</p><p class=\"lead\">Noen kjenner dere hver for seg. I dag tenker du på hvem det kan være.</p><div class=\"card\"><p class=\"k\">Gjør dette i dag</p><ol><li>Skriv ned fem personer som kjenner mange.</li><li>Send en melding til én av dem, bare for å høre hvordan det går.</li><li>Ikke fortell noe om portrettet ennå.</li></ol></div><div class=\"dk\"><p class=\"k\">Marta sier</p><p>Ikke be noen om å introdusere deg for noen. Vær til stede igjen.</p></div></div>"
+    },
+    {
+     "t": "Dag 12 · Demp uroen",
+     "s": "Demp uroen",
+     "h": "<div class=\"ra\"><p class=\"k\">Dag 12 av 21</p><p class=\"lead\">Hvis «hva om det ikke skjer?» tok tak i deg i dag, er denne til deg.</p><div class=\"card\"><p class=\"k\">Gjør dette i dag</p><ol><li>Pust inn på 4, pust ut på 6. Ti ganger.</li><li>Skriv ned spørsmålet som presser på.</li><li>Ved siden av skriver du hva du trenger akkurat nå.</li></ol></div><div class=\"dk\"><p class=\"k\">Marta sier</p><p>Spørsmålet er bare veien. Behovet er det som er ekte.</p></div><div class=\"box\"><b>Les i dag</b>Brev som fører deg tilbake til deg selv · kapittel 3</div></div>"
+    },
+    {
+     "t": "Dag 13 · Noe bare for deg",
+     "s": "Noe bare for deg",
+     "h": "<div class=\"ra\"><p class=\"k\">Dag 13 av 21</p><p class=\"lead\">Ikke for å falle i smak hos ham. For å komme tilbake til deg selv.</p><div class=\"card\"><p class=\"k\">Gjør dette i dag</p><ol><li>Velg noe som gjorde deg godt, og som du sluttet med.</li><li>Gi det en halvtime i dag.</li><li>Skriv ned hvordan du hadde det etterpå.</li></ol></div><div class=\"dk\"><p class=\"k\">Marta sier</p><p>En kvinne som er i sitt eget, merkes på lang avstand.</p></div><div class=\"box\"><b>Les i dag</b>Brev som fører deg tilbake til deg selv · kapittel 4</div></div>"
+    },
+    {
+     "t": "Dag 14 · Det andre jaet",
+     "s": "Det andre jaet",
+     "h": "<div class=\"ra\"><p class=\"k\">Dag 14 av 21</p><p class=\"lead\">Du avslutter uken med å si ja én gang til.</p><div class=\"card\"><p class=\"k\">Gjør dette i dag</p><ol><li>Si ja til eller foreslå en enkel plan: en kaffe, en tur.</li><li>Se på portrettet ditt i to minutter.</li><li>Skriv ned om det var noe rart møte.</li></ol></div><div class=\"dk\"><p class=\"k\">Marta sier</p><p>De rare er de som får deg til å tenke for mye.</p></div></div>"
+    },
+    {
+     "t": "Dag 15 · Tren øret",
+     "s": "Tren øret",
+     "h": "<div class=\"ra\"><p class=\"k\">Dag 15 av 21</p><p class=\"lead\">Stemmen når deg før ansiktet. Denne uken lærer du å kjenne igjen.</p><div class=\"card\"><p class=\"k\">Gjør dette i dag</p><ol><li>Les «Slik kjenner du ham igjen» på nytt.</li><li>Lytt til stemmene på gaten i dag, uten å snu deg.</li><li>Skriv ned om noen av dem fikk deg til å kjenne noe.</li></ol></div><div class=\"dk\"><p class=\"k\">Marta sier</p><p>Dypere enn ansiktet får deg til å vente.</p></div></div>"
+    },
+    {
+     "t": "Dag 16 · Ord og handlinger",
+     "s": "Ord og handlinger",
+     "h": "<div class=\"ra\"><p class=\"k\">Dag 16 av 21</p><p class=\"lead\">Så du ikke forveksler begeistring med samsvar.</p><div class=\"card\"><p class=\"k\">Gjør dette i dag</p><ol><li>Tenk på noen du har møtt.</li><li>Skriv hva han sa og hva han gjorde, i to kolonner.</li><li>Se om de stemmer overens.</li></ol></div><div class=\"dk\"><p class=\"k\">Marta sier</p><p>Samsvar måles over tid.</p></div><div class=\"box\"><b>Les i dag</b>Sjekklisten for ekte forbindelse · kapittel 2</div></div>"
+    },
+    {
+     "t": "Dag 17 · Respekt er grunnmuren",
+     "s": "Respekt er grunnmuren",
+     "h": "<div class=\"ra\"><p class=\"k\">Dag 17 av 21</p><p class=\"lead\">Uansett om han ligner på portrettet eller ikke, er dette ikke til forhandling.</p><div class=\"card\"><p class=\"k\">Gjør dette i dag</p><ol><li>Les kapittelet om respekt.</li><li>Skriv ned tre av grensene dine med en kort setning hver.</li><li>Øv på å si én av dem høyt.</li></ol></div><div class=\"dk\"><p class=\"k\">Marta sier</p><p>Behandler han deg ikke med omtanke, uansett hvem han er, så er han ikke for deg.</p></div><div class=\"box\"><b>Les i dag</b>Sjekklisten for ekte forbindelse · kapittel 3</div></div>"
+    },
+    {
+     "t": "Dag 18 · Ikke løpe, ikke forsvinne",
+     "s": "Ikke løpe, ikke forsvinne",
+     "h": "<div class=\"ra\"><p class=\"k\">Dag 18 av 21</p><p class=\"lead\">Han kommer til å virke reservert. I dag lærer du å ikke presse ham.</p><div class=\"card\"><p class=\"k\">Gjør dette i dag</p><ol><li>Tenk på hva du gjør når noen bruker lang tid på å svare.</li><li>Skriv ned hva du skal gjøre i stedet neste gang.</li><li>Lagre det i notatene på mobilen.</li></ol></div><div class=\"dk\"><p class=\"k\">Marta sier</p><p>Han tar mål av situasjonen. La ham gjøre det.</p></div><div class=\"box\"><b>Les i dag</b>Sjekklisten for ekte forbindelse · kapittel 4</div></div>"
+    },
+    {
+     "t": "Dag 19 · Brevet til den som kommer",
+     "s": "Brevet til den som kommer",
+     "h": "<div class=\"ra\"><p class=\"k\">Dag 19 av 21</p><p class=\"lead\">I dag skriver du fremover.</p><div class=\"card\"><p class=\"k\">Gjør dette i dag</p><ol><li>Begynn med: «Når jeg er sammen med deg, føler jeg meg …».</li><li>Skriv det i presens, som om det allerede skjer.</li><li>Legg det i skuffen du tømte på dag 6.</li></ol></div><div class=\"dk\"><p class=\"k\">Marta sier</p><p>Ikke beskriv hvordan han er. Beskriv hvordan du føler deg.</p></div><div class=\"box\"><b>Les i dag</b>Brev som fører deg tilbake til deg selv · kapittel 5</div></div>"
+    },
+    {
+     "t": "Dag 20 · Listen over de rare",
+     "s": "Listen over de rare",
+     "h": "<div class=\"ra\"><p class=\"k\">Dag 20 av 21</p><p class=\"lead\">Du samler alle møtene du har skrevet ned.</p><div class=\"card\"><p class=\"k\">Gjør dette i dag</p><ol><li>Les hele notatboken på nytt.</li><li>Strek under navn, steder eller setninger som går igjen.</li><li>Skriv dem rent på ett enkelt ark.</li></ol></div><div class=\"dk\"><p class=\"k\">Marta sier</p><p>I mars kommer den listen til å gi mening.</p></div></div>"
+    },
+    {
+     "t": "Dag 21 · Klar for mars",
+     "s": "Klar for mars",
+     "h": "<div class=\"ra\"><p class=\"k\">Dag 21 av 21</p><p class=\"lead\">Du har kommet frem. Og du er ikke den samme som da du begynte.</p><div class=\"card\"><p class=\"k\">Gjør dette i dag</p><ol><li>Se på portrettet ditt og skriv ned ordet som kommer til deg i dag.</li><li>Sammenlign det med ordet fra dag 1.</li><li>Sett av tidsvinduet: fra 9. til 19. mars.</li></ol></div><div class=\"dk\"><p class=\"k\">Marta sier</p><p>Fra nå av: ett blikk på portrettet i uken og to ja i uken.</p></div><div class=\"box\"><b>Les i dag</b>Ritualer for følelsesmessig avslutning · kapittel 5</div></div>"
+    }
+   ]
+  },
+  "help": {
+   "t": "Hjelp",
+   "s": "Ofte stilte spørsmål",
+   "items": [
+    {
+     "t": "Ofte stilte spørsmål",
+     "s": "Det jeg oftest får spørsmål om",
+     "h": "<div class=\"ra\"><details><summary>Får jeg noe tilsendt i posten?</summary><p>Nei. Kjøpet ditt er digitalt, og det er denne appen. Alt leses her, og hver bok har i tillegg sin egen PDF som du kan laste ned.</p></details><details><summary>Hvordan kommer jeg inn igjen?</summary><p>Med den samme e-postadressen du brukte da du kjøpte. Har du lagret appen på mobilen, trykker du bare på ikonet.</p></details><details><summary>Hva om jeg ikke kjenner ham igjen på ansiktet?</summary><p>Portrettet er en veiviser, ikke et fotografi. Han kan være noen år eldre eller ha barbert seg. La de fem tegnene vise deg vei.</p></details><details><summary>Hva om mars kommer og ingenting skjer?</summary><p>Datoen er midten av et tidsvindu, ikke en avtale. Det er en symbolsk lesning: den gir retning, men garanterer ingenting. Fortsett å være ute blant folk og les notatboken din igjen.</p></details><details><summary>Jeg hoppet over en dag i planen. Må jeg begynne på nytt?</summary><p>Nei. Fortsett med den dagen du er på.</p></details><details><summary>Jeg kjøpte noe i butikken. Hvor er det?</summary><p>Det kommer til e-postadressen du oppga da du betalte, i løpet av noen minutter. Ser du det ikke, sjekk søppelpost eller Kampanjer.</p></details><details><summary>Hvordan ber jeg om hjelp?</summary><p>Svar på e-posten du fikk med kjøpet ditt, så svarer vi deg der.</p></details></div>"
+    },
+    {
+     "t": "Før du går videre",
+     "s": "Hva dette er, og hva det ikke er",
+     "h": "<div class=\"ra\"><p>Denne appen er digitalt materiale om tarot og symbolsk lesning, ment for underholdning og velvære. Den erstatter ikke profesjonell hjelp og lover ingen resultater.</p><div class=\"box\"><b>Hvis du er i en vanskelig situasjon</b>Hvis noen mishandler deg, kontrollerer deg eller gjør deg redd, er det ikke kjærlighet. Er du i fare, ring nødnummeret i landet ditt eller en hjelpelinje mot vold.</div></div>"
+    }
+   ]
+  }
+ }
+}

@@ -1,0 +1,89 @@
+{
+ "L": {
+  "back": "Indietro",
+  "hello": "Ciao, sono Elia",
+  "your_purchase": "Il tuo acquisto",
+  "purchase_text": "Quello che stai vedendo <b>è il tuo prodotto</b>. La tua guida Vite Passate, il rituale per chiudere il conto rimasto aperto e i tuoi regali sono qui dentro. Non ti arriverà niente per posta né a casa.",
+  "chip1": "100% digitale",
+  "chip2": "Si legge sul telefono",
+  "chip3": "Per sempre",
+  "btn_main": "Apri la mia guida",
+  "btn_save": "Salva sul mio telefono",
+  "hero_kicker": "La tua storia karmica",
+  "hero_title": "La tua guida è pronta",
+  "hero_btn": "Inizia a leggere",
+  "plan_kicker": "La tua guida · passo dopo passo",
+  "day_short": "PARTE",
+  "plan_continue": "Continua con la parte {n}",
+  "plan_start": "Inizia dal primo capitolo",
+  "all_about": "",
+  "extras_kicker": "Approfondimenti",
+  "extras_title": "Per chiudere altri conti",
+  "extras_sub": "Se vuoi fare un passo in più.",
+  "gifts_title": "I tuoi regali",
+  "gifts_sub": "Per quando ne avrai bisogno",
+  "nav_home": "Home",
+  "nav_plan": "La mia guida",
+  "nav_gifts": "Regali",
+  "nav_shop": "Negozio",
+  "nav_help": "Aiuto",
+  "of_done": "su {n} lette",
+  "day": "Parte",
+  "read_first": "Leggi prima questo",
+  "read_of": "{a} su {b} letti",
+  "chapter": "Capitolo",
+  "save_pdf": "Salva in PDF",
+  "shop_title": "Il negozio di Elia",
+  "shop_sub": "Ognuno si paga una volta sola e ti arriva via email.",
+  "done": "Letto",
+  "mark_done": "Segna come letto",
+  "next": "Avanti",
+  "sheet_q": "Lo aggiungi alla tua guida?",
+  "one_payment": "Un solo pagamento. Lo ricevi via email.",
+  "buy": "Acquista ora",
+  "secure": "Pagamento sicuro · Garanzia di 30 giorni",
+  "already": "L’hai già acquistato? Cercalo nell’email che hai usato per pagare.",
+  "no_thanks": "No, grazie",
+  "listen": "Ascoltalo stasera a letto, con le cuffie e la luce spenta.",
+  "audio_title": "Ascolta l’audio"
+ },
+ "mods": {
+  "start": {
+   "t": "Inizia da qui",
+   "s": "2 minuti",
+   "items": [
+    {
+     "t": "Il tuo acquisto",
+     "s": "Cosa hai acquistato e dove si trova",
+     "h": "<div class=\"ra\"><p class=\"lead\">Tutto quello che hai acquistato è in questa app. Salva il link e torna quando vuoi: è tua per sempre.</p><h3>Cosa c’è dentro</h3><ul class=\"ck\"><li><b>La tua guida Vite Passate</b>: come calcolare il tuo numero karmico, il filo rosso delle tue vite passate, i legami karmici, il conto rimasto aperto e cosa aspettarti dopo la chiusura.</li><li><b>Il rituale per chiudere il conto</b>: la preparazione e il rituale, spiegati passo dopo passo.</li><li><b>I tuoi tre regali</b>, nella scheda Regali.</li></ul><div class=\"box\"><b>Importante</b>È un prodotto 100% digitale. Non ti arriverà niente per posta né a casa: quello che vedi qui è ciò che hai acquistato.</div></div>"
+    },
+    {
+     "t": "Da dove iniziare",
+     "s": "L’ordine consigliato da Elia",
+     "h": "<div class=\"ra\"><p class=\"lead\">Non serve leggere tutto oggi. Segui quest’ordine e vai al tuo ritmo.</p><ul><li><b>Oggi:</b> leggi il primo capitolo e calcola il tuo numero karmico (capitolo 3 della guida).</li><li><b>Dopo:</b> leggi solo la parte del tuo numero karmico, con calma, e poi il capitolo sul conto rimasto aperto.</li><li><b>Stasera:</b> ascolta La Quiete della Prima Notte, nella scheda Regali.</li><li><b>Nei prossimi giorni:</b> annota i segnali che compaiono. Nella guida trovi le domande per farlo.</li></ul><div class=\"box\"><b>Un consiglio</b>Tieni quello che ti smuove qualcosa dentro mentre leggi. Se un’immagine o una scena ti risuona, c’è un motivo.</div></div>"
+    },
+    {
+     "t": "Salva l’app sul telefono",
+     "s": "Per averla sempre a portata di mano",
+     "h": "<div class=\"ra\"><p class=\"lead\">Salvala come se fosse un’applicazione e l’avrai sempre con te, senza dover cercare l’email.</p><h3>Su iPhone (Safari)</h3><ul><li>Tocca il pulsante Condividi (il quadrato con la freccia verso l’alto).</li><li>Scegli «Aggiungi alla schermata Home».</li><li>Tocca «Aggiungi».</li></ul><h3>Su Android (Chrome)</h3><ul><li>Tocca i tre puntini in alto a destra.</li><li>Scegli «Aggiungi a schermata Home» o «Installa app».</li><li>Conferma.</li></ul><p>Fatto: avrai sul telefono un’icona che apre direttamente la tua guida.</p></div>"
+    }
+   ]
+  },
+  "help": {
+   "t": "Aiuto",
+   "s": "Domande frequenti",
+   "items": [
+    {
+     "t": "Domande frequenti",
+     "s": "",
+     "h": "<div class=\"ra\"><h3>Mi arriverà qualcosa a casa?</h3><p>No. È un prodotto 100% digitale: è tutto in questa app.</p><h3>Come trovo il mio numero karmico?</h3><p>È spiegato nel capitolo 3 della guida. Ti basta la tua data di nascita.</p><h3>Non mi riconosco nel mio numero, cosa faccio?</h3><p>Rifai il calcolo con calma: un errore in una somma cambia il numero. Se il risultato è lo stesso, rileggi il capitolo «Il conto rimasto aperto»: quasi sempre è lì che lo ritrovi.</p><h3>Quando noterò qualcosa?</h3><p>Ogni caso ha il suo ritmo. Leggi l’ultimo capitolo, «Integrare la nuova linea del destino», e annota tutto quello che cambia, anche se ti sembra piccolo.</p><h3>Ho acquistato qualcosa nel negozio, dov’è?</h3><p>Ti arriva all’email che hai usato per pagare. Se non lo vedi, controlla lo spam e le promozioni.</p><h3>Posso chiedere il rimborso?</h3><p>Sì. Hai 30 giorni di garanzia: rispondi all’email di acquisto e ti restituiamo i soldi, senza domande.</p></div>"
+    },
+    {
+     "t": "Prima di continuare",
+     "s": "",
+     "h": "<div class=\"ra\"><p>Questo materiale ha scopo di orientamento spirituale e di intrattenimento. Non sostituisce la consulenza medica, psicologica, legale o finanziaria, e non promette risultati.</p><div class=\"box\"><b>Se stai vivendo una situazione difficile</b>Se sei in pericolo o stai attraversando un momento molto duro, chiama il numero di emergenza del tuo paese o chiedi aiuto a un professionista.</div></div>"
+    }
+   ]
+  }
+ }
+}

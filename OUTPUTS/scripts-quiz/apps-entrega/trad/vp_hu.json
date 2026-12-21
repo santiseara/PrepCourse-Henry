@@ -1,0 +1,89 @@
+{
+ "L": {
+  "back": "Vissza",
+  "hello": "Szia, Varga Gábor vagyok",
+  "your_purchase": "A vásárlásod",
+  "purchase_text": "Amit most látsz, <b>az maga a termék</b>. Az Előző Életeid Térképe, a Karmikus adósságrendező rituálé és az ajándékaid mind itt vannak. Semmit nem kapsz postán, és házhoz sem érkezik semmi.",
+  "chip1": "100%-ban digitális",
+  "chip2": "Telefonon olvasható",
+  "chip3": "Örökre a tiéd",
+  "btn_main": "Megnyitom a Térképemet",
+  "btn_save": "Mentés a telefonomra",
+  "hero_kicker": "A karmikus feljegyzésed",
+  "hero_title": "Elkészült a Térképed",
+  "hero_btn": "Kezdd el olvasni",
+  "plan_kicker": "A Térképed · lépésről lépésre",
+  "day_short": "RÉSZ",
+  "plan_continue": "Folytasd: {n}. rész",
+  "plan_start": "Kezdd Gábor levelével",
+  "all_about": "",
+  "extras_kicker": "Kiegészítők",
+  "extras_title": "Még több adósság lezárásához",
+  "extras_sub": "Ha szeretnél egy lépéssel tovább menni.",
+  "gifts_title": "Az ajándékaid",
+  "gifts_sub": "Amikor szükséged lesz rájuk",
+  "nav_home": "Kezdőlap",
+  "nav_plan": "Térképem",
+  "nav_gifts": "Ajándékok",
+  "nav_shop": "Bolt",
+  "nav_help": "Súgó",
+  "of_done": "/ {n} elolvasva",
+  "day": "Rész",
+  "read_first": "Ezt olvasd el először",
+  "read_of": "{a}/{b} elolvasva",
+  "chapter": "Fejezet",
+  "save_pdf": "Mentés PDF-be",
+  "shop_title": "Gábor boltja",
+  "shop_sub": "Mindegyiket csak egyszer kell kifizetni, és e-mailben érkezik.",
+  "done": "Elolvasva",
+  "mark_done": "Megjelölés olvasottként",
+  "next": "Tovább",
+  "sheet_q": "Hozzáteszed a Térképedhez?",
+  "one_payment": "Egyszeri fizetés. E-mailben kapod meg.",
+  "buy": "Megveszem most",
+  "secure": "Biztonságos fizetés · 30 napos garancia",
+  "already": "Már megvetted? Keresd abban az e-mail-fiókban, amellyel fizettél.",
+  "no_thanks": "Köszönöm, nem",
+  "listen": "Hallgasd meg ma este, fekve, fülhallgatóval, lekapcsolt villany mellett.",
+  "audio_title": "A hanganyag meghallgatása"
+ },
+ "mods": {
+  "start": {
+   "t": "Itt kezdd",
+   "s": "2 perc",
+   "items": [
+    {
+     "t": "A vásárlásod",
+     "s": "Mit vettél és hol találod",
+     "h": "<div class=\"ra\"><p class=\"lead\">Minden, amit vettél, ebben az alkalmazásban van. Mentsd el a linket, és térj vissza, amikor csak szeretnél: örökre a tiéd.</p><h3>Mi van benne</h3><ul class=\"ck\"><li><b>Az Előző Életeid Térképe</b>: hogyan találd meg a három számodat, a kilenc feljegyzés (ki voltál, milyen nevet viseltél, melyik adósság maradt nyitva, és hol hajtják be rajtad ma), és mire számíts az adósság rendezése után.</li><li><b>A Karmikus adósságrendező rituálé</b>: a három szakasz, lépésről lépésre elmagyarázva.</li><li><b>A három ajándékod</b>, az Ajándékok fülön.</li></ul><div class=\"box\"><b>Fontos</b>Ez 100%-ban digitális termék. Semmit nem kapsz postán, és házhoz sem érkezik semmi: amit itt látsz, azt vásároltad meg.</div></div>"
+    },
+    {
+     "t": "Hol kezdd",
+     "s": "A sorrend, amit Gábor javasol",
+     "h": "<div class=\"ra\"><p class=\"lead\">Nem kell ma mindent elolvasnod. Kövesd ezt a sorrendet, a saját tempódban.</p><ul><li><b>Ma:</b> olvasd el Gábor levelét, és keresd meg a három számodat (a Térkép 1. lépése).</li><li><b>Utána:</b> keresd meg a karmikus számodat a kilenc feljegyzés között, és nyugodtan olvasd el csak a sajátodat.</li><li><b>Ma este:</b> hallgasd meg Az Első Éjszaka Megkönnyebbülését az Ajándékok fülön.</li><li><b>A következő napokban:</b> jegyezd fel a jeleket, amelyek megjelennek. A Térkép végén van rá hely.</li></ul><div class=\"box\"><b>Egy tanács</b>Tartsd meg azt, ami olvasás közben megmozdít benned valamit. Ha egy név vagy egy jelenet rezonál benned, annak oka van.</div></div>"
+    },
+    {
+     "t": "Mentsd el az alkalmazást a telefonodra",
+     "s": "Hogy egy koppintásra legyen",
+     "h": "<div class=\"ra\"><p class=\"lead\">Mentsd el úgy, mintha alkalmazás lenne, és mindig kéznél lesz, nem kell az e-mailt keresgélned.</p><h3>iPhone-on (Safari)</h3><ul><li>Koppints a megosztás gombra (a négyzet a felfelé mutató nyíllal).</li><li>Válaszd a „Főképernyőhöz adás” lehetőséget.</li><li>Koppints a „Hozzáadás” gombra.</li></ul><h3>Androidon (Chrome)</h3><ul><li>Koppints a jobb felső sarokban lévő három pontra.</li><li>Válaszd a „Hozzáadás a kezdőképernyőhöz” vagy az „Alkalmazás telepítése” lehetőséget.</li><li>Erősítsd meg.</li></ul><p>Kész: lesz egy ikon a telefonodon, amely egyenesen a Térképedet nyitja meg.</p></div>"
+    }
+   ]
+  },
+  "help": {
+   "t": "Súgó",
+   "s": "Gyakori kérdések",
+   "items": [
+    {
+     "t": "Gyakori kérdések",
+     "s": "",
+     "h": "<div class=\"ra\"><h3>Kapok valamit postán?</h3><p>Nem. Ez 100%-ban digitális termék: minden ebben az alkalmazásban van.</p><h3>Hogyan találom meg a karmikus számomat?</h3><p>A Térkép 1. lépésében van elmagyarázva. Szükséged lesz a születési dátumodra és a keresztnevedre, ugyanazokra az adatokra, amelyeket a tesztben megadtál.</p><h3>Nem ismerek magamra a feljegyzésemben. Mit tegyek?</h3><p>Számold újra nyugodtan: egyetlen összeadási hiba megváltoztatja a számot. Ha ugyanaz jön ki, olvasd el újra a „Hol hajtják be rajtad ma” részt: szinte mindig ott jelenik meg.</p><h3>Mikor veszek észre valamit?</h3><p>Mindenkinek megvan a maga tempója. Nézd meg a Térkép végén a „Mire számíts, és mikor” részt, és jegyezz fel mindent, ami változik, még ha aprónak tűnik is.</p><h3>Vettem valamit a boltban. Hol találom?</h3><p>Arra az e-mail-címre érkezik, amellyel fizettél. Ha nem látod, nézd meg a spam és a promóciók mappát is.</p><h3>Kérhetem vissza a pénzemet?</h3><p>Igen. 30 napos garanciád van: válaszolj a vásárlási e-mailre, és kérdés nélkül visszaadjuk a pénzedet.</p></div>"
+    },
+    {
+     "t": "Mielőtt továbblépsz",
+     "s": "",
+     "h": "<div class=\"ra\"><p>Ez az anyag spirituális iránymutatást és szórakozást nyújt. Nem helyettesíti az orvosi, pszichológiai, jogi vagy pénzügyi tanácsadást, és nem ígér eredményt.</p><div class=\"box\"><b>Ha nehéz helyzetben vagy</b>Ha veszélyben vagy, vagy nagyon nehéz időszakon mész át, hívd az országod segélyhívó számát, vagy kérj segítséget egy szakembertől.</div></div>"
+    }
+   ]
+  }
+ }
+}

@@ -1,0 +1,245 @@
+{
+ "L": {
+  "back": "Vissza",
+  "hello": "Szia, Márta vagyok",
+  "your_purchase": "A vásárlásod",
+  "purchase_text": "Amit most látsz, <b>az maga a terméked</b>. Az arcképed, a terved és az ajándékaid mind itt vannak benne. Semmi nem érkezik postán vagy házhoz.",
+  "chip1": "100%-ban digitális",
+  "chip2": "Telefonon olvasható",
+  "chip3": "Örökre a tiéd",
+  "btn_main": "Megnézem az arcképemet",
+  "btn_save": "Mentés a telefonomra",
+  "hero_kicker": "Márta rajzolta",
+  "hero_title": "Elkészült az arcképed",
+  "hero_btn": "Nézd meg az arcát",
+  "plan_kicker": "A tervem · 21 nap",
+  "day_short": "NAP",
+  "plan_continue": "Folytasd: {n}. nap",
+  "plan_start": "Kezdd el az 1. napot",
+  "all_about": "Minden az arcképedről",
+  "extras_kicker": "Kiegészítők",
+  "extras_title": "Az arcképed mellé",
+  "extras_sub": "Ha szeretnél egy lépéssel tovább menni.",
+  "gifts_title": "Az ajándékaid",
+  "gifts_sub": "Olvasd el őket, amikor szükséged van rájuk",
+  "nav_home": "Kezdőlap",
+  "nav_plan": "A tervem",
+  "nav_gifts": "Ajándékok",
+  "nav_shop": "Bolt",
+  "nav_help": "Súgó",
+  "of_done": "/ {n} kész",
+  "day": "Nap",
+  "read_first": "Ezt olvasd el először",
+  "read_of": "{a}/{b} elolvasva",
+  "chapter": "Fejezet",
+  "save_pdf": "A könyv mentése PDF-ben",
+  "shop_title": "Márta boltja",
+  "shop_sub": "Mindegyiket egyszer kell kifizetni, és e-mailben érkezik.",
+  "done": "Kész",
+  "mark_done": "Megjelölöm késznek",
+  "next": "Következő",
+  "sheet_q": "Hozzáteszed az arcképedhez?",
+  "one_payment": "Egyszeri fizetés. E-mailben kapod meg.",
+  "buy": "Megveszem most",
+  "secure": "Biztonságos fizetés · 30 napos garancia",
+  "already": "Már megvetted? Keresd abban az e-mailben, amellyel fizettél.",
+  "no_thanks": "Köszönöm, nem, már megvan"
+ },
+ "weeks": [
+  "Mielőtt elkezded",
+  "1. hét · Elengedni",
+  "2. hét · Kinyílni",
+  "3. hét · Felismerni"
+ ],
+ "mods": {
+  "start": {
+   "t": "Itt kezdd",
+   "s": "Ezt olvasd el először, 2 perc az egész",
+   "items": [
+    {
+     "t": "A vásárlásod",
+     "s": "Mit kaptál és hol találod",
+     "h": "<div class=\"ra\"><div class=\"dk\"><p class=\"k\">Szia, Márta vagyok</p><p>Amit most látsz, <b>az maga a vásárlásod</b>. Az arcképed, az olvasatod és a három ajándékod ebben az alkalmazásban van, megnyitásra készen.</p></div><ul class=\"ck\"><li>100%-ban digitális: itt olvasod, a telefonodon.</li><li>Semmilyen fizikai csomag nem érkezik hozzád.</li><li>Semmit nem kell letöltened, hogy elolvasd. Ha meg akarod őrizni, minden könyvnek megvan a PDF-je.</li><li>Ahányszor csak akarod, visszatérhetsz.</li></ul><h3>Ami benne van</h3><div class=\"card\"><b>Az arcképed</b><br>Az arca, a neve kezdőbetűje, a csillagjegye, a nap és a jelek.</div><div class=\"card\"><b>A 21 napos tervem</b><br>Naponta egy apróság, hogy könnyű szívvel érkezz a találkozásra.</div><div class=\"card\"><b>Három ajándék</b><br>Levelek, hogy visszatalálj önmagadhoz; Az igazi kapcsolat ellenőrzőlistája és Érzelmi lezáró rituálék.</div></div>"
+    },
+    {
+     "t": "Hol kezdd",
+     "s": "A sorrend, amit javaslok",
+     "h": "<div class=\"ra\"><p class=\"lead\">Ne olvass el mindent egyszerre. Ebben a sorrendben haladj, és kétszer annyit kapsz belőle.</p><ol><li><b>Nyisd meg Az arcképedet.</b> Egyedül, nyugodtan, a tévé zaja nélkül. Nézd meg az arcot, mielőtt bármit elolvasnál.</li><li><b>Olvasd el a csillagjegyét és a napot.</b> Írd be az időablakot a telefonod naptárába.</li><li><b>Kezdd el a terv 1. napját.</b> Naponta 10 perc. Ha végeztél, koppints a «Kész» gombra.</li><li><b>Használd az ajándékokat, amikor szükséged van rájuk.</b> A terv megmondja, melyik nap melyik fejezetet olvasd.</li></ol><div class=\"box\"><b>Egy tanács tőlem</b>Szerezz be egy füzetet. Minden nap használni fogod, és márciusban jól jön majd, hogy újraolvasd.</div></div>"
+    },
+    {
+     "t": "Az app mentése a telefonodra",
+     "s": "Hogy egy koppintásra legyen",
+     "h": "<div class=\"ra\"><h3>Ha iPhone-od van</h3><ol><li>Nyisd meg az appot a Safariban.</li><li>Koppints a megosztás gombra: a kis négyzetre a felfelé mutató nyíllal.</li><li>Válaszd a «Főképernyőhöz adás» lehetőséget, majd koppints a «Hozzáadás» gombra.</li></ol><h3>Ha Androidod van</h3><ol><li>Nyisd meg az appot a Chrome-ban.</li><li>Koppints a jobb felső sarokban lévő három pöttyre.</li><li>Válaszd a «Hozzáadás a kezdőképernyőhöz» vagy az «Alkalmazás telepítése» lehetőséget.</li></ol><div class=\"box\">Kész is: az ikon ott lesz a többi alkalmazásod mellett.</div></div>"
+    }
+   ]
+  },
+  "main": {
+   "t": "Az arcképed",
+   "s": "Az arca, a kezdőbetűje, a csillagjegye és a nap",
+   "items": [
+    {
+     "t": "Az arca",
+     "s": "Nézd meg az arcot, mielőtt olvasnál",
+     "h": "<div class=\"ra\"><p>Amit a kezedben tartasz, nem egy szép rajz. Egy arc, amelyet már láttál.</p><p>Ezért egyvalamit kérek tőled: <b>ne keress senkit. Ne vedd sorra a neveket.</b> Csak nézd az arcot. Hagyd, hogy egy ideig veled maradjon.</p><blockquote>Amit gondolkodás nélkül felismersz, azt valójában már tudtad.</blockquote><p>Ha érzel valamit — egy rándulást a mellkasodban, egy «tudom, ki az» érzést, ami a név előtt érkezik —, az a válasz. Ami ezután jön, csak dátumot és helyet tesz mellé.</p><h3>Három dolog, ami magától tört elő</h3><ol><li><b>A tekintet nincs egészen itt.</b> Egyenesen rád néz, de egy része valami megtörténtet néz. Egy le nem zárt történetet cipel, és ezt veszed észre legelőször.</li><li><b>A száj visszafogott.</b> Nem keménység: korán megtanulta, hogy a túl sok beszéd drágán jött ki neki. Veled az a visszatartott fele ki fog csúszni.</li><li><b>A borotválatlan szakáll.</b> Nem hanyagság. Abból az időből maradt, amikor másokkal törődött önmaga előtt.</li></ol></div>"
+    },
+    {
+     "t": "A neve kezdőbetűje",
+     "s": "És ami nem fért rá a papírra",
+     "h": "<div class=\"ra\"><div class=\"card\"><p class=\"k\">A neve ezzel kezdődik</p><p class=\"big\">M</p></div><p>A betű tisztán érkezett; a teljes név nem. Ez akkor történik, amikor az a név, amelyen megismered, nem az okmányaiban szereplő: egy becenév, a második neve, ahogy a családja hívja.</p><div class=\"dk\"><p class=\"k\">Ami nem fért rá a papírra</p><p><b>A hangja.</b> Mélyebb, mint amire az arca alapján számítanál. Amikor meghallod, felismered, mielőtt megfordulnál.</p></div></div>"
+    },
+    {
+     "t": "A csillagjegye és a nap",
+     "s": "2027. március 14.",
+     "h": "<div class=\"ra\"><div class=\"card\"><p class=\"k\">Született</p><p class=\"lead\" style=\"margin:0\">Skorpió · Víz · Plútó</p></div><div class=\"dk\"><p class=\"k\">Találkoztok</p><p style=\"font-size:28px;font-family:Georgia,serif;margin:0\">2027. március 14.</p><p>Az időablak március 9. és 19. között nyílik meg.</p></div><p>A Skorpió nem adja meg magát gyorsan, és ezt érdemes előre tudni, hogy ne értsd félre az első találkozásokat. Zárkózottnak fog tűnni. Nem az: mér.</p><p>Amikor megmutatja magát, egészben teszi, és az a késlekedés, amitől te nyugtalan leszel, nála annak a módja, hogy védjen valamit, amit már fontosnak tart.</p><p>A pontos dátum az időablak közepe. Ha nem 14-én történik, akkor kicsit előbb vagy kicsit később esett: ez nem jelenti azt, hogy nem fog megtörténni.</p><div class=\"box\"><b>Mit tegyél azokban a napokban</b>Ne változtasd meg az életed. Egyvalamit változtass: mondj igent azokra a tervekre, amelyeket fáradtságból visszautasítanál. A találkozáshoz az kell, hogy olyan helyen légy, ahol nem tervezted.</div></div>"
+    },
+    {
+     "t": "Hol, és miért még nem",
+     "s": "Nem randin lesz",
+     "h": "<div class=\"ra\"><p>Nem alkalmazáson és nem egy ismerkedésre szervezett vacsorán. Olyan helyen lesz, ahol mindketten mással foglalkoztatok: emberek járnak-kelnek, van valami várakozás, és felbukkan valaki, aki külön-külön ismer benneteket anélkül, hogy tudná: összehoz titeket.</p><p>Az első beszélgetés valami jelentéktelenről fog szólni. Mégis őrizd meg: egy év múlva úgy mesélitek majd, mint egy filmet.</p><h3>Ami a legjobban fáj</h3><p>Ha már keresztezte az utadat és nem történt semmi, az első magyarázat, ami eszedbe jut, a legrosszabb: <i>nem tetszettem neki</i>. A képlet mást mond.</p><p>Olyan szakaszban érkezett az életedbe, amikor nem érezte úgy, hogy bármit is tudna adni. Nem a vágy hiányzott: az hiányzott, hogy olyan állapotban legyen, amelyben veszíthet. És közel kerülni valakihez, aki igazán számít neked, azt jelenti, hogy kiteszed magad a veszteségnek.</p><div class=\"dk\"><p class=\"k\">A részlet, ami háromszor jött elő</p><p><b>Megfordult.</b> Egy adott pillanatban te továbbmentél, ő pedig megfordult, hogy utánad nézzen. Soha nem tudtál róla. Ne bánatként őrizd: a felismerés már mindkét oldalon megvan. Ami hiányzott, az a pillanat volt.</p></div></div>"
+    },
+    {
+     "t": "Hogyan fogod felismerni",
+     "s": "Az öt jel",
+     "h": "<div class=\"ra\"><p>Az arckép útmutató, nem fénykép: lehet pár évvel idősebb vagy leborotvált szakállú. Ez nem változik.</p><div class=\"dk\"><p class=\"k\">A jel, ami soha nem téved</p><p>Az lesz az érzésed, hogy egy beszélgetést <b>folytatsz</b>, nem pedig elkezdesz.</p></div><ol><li><b>A hangja hamarabb ér el hozzád, mint az arca.</b> A hangra fordulsz meg, nem a képre.</li><li><b>Egy másodperccel tovább marad csendben,</b> mielőtt válaszol. Nem bizonytalan: a szót választja ki.</li><li><b>A keze nagy a testéhez képest,</b> és alig használja beszéd közben. Amikor megjelenik egy kéz, az azért van, mert számít neki, amit mond.</li><li><b>Egy másodperccel tovább állja a tekintetedet, mint te.</b> Nem kihívás: megerősít valamit.</li><li><b>34 és 38 év közötti, vagy annyinak látszik.</b> Az arcán ott van egy évtized, amelyet egyszerre élt meg.</li></ol></div>"
+    },
+    {
+     "t": "Innentől márciusig",
+     "s": "Négy dolog, és egyik sem a várakozás",
+     "h": "<div class=\"ra\"><ol><li><b>Zárd le, ami nyitva maradt.</b> Van egy függőben lévő beszélgetésed valakivel a múltból. Az újnak üres hely kell.</li><li><b>Mondj igent hetente kétszer többször</b> arra, amit fáradtságból utasítasz vissza. A találkozáshoz az kell, hogy mozgásban légy.</li><li><b>Nézd meg az arcképet hetente egyszer,</b> ne minden nap. Ha minden nap nézed, rajzzá válik.</li><li><b>Jegyezd fel a furcsa találkozásokat,</b> azokat, amelyek több gondolkodásra késztetnek, mint amennyit érdemelnek. Márciusban értelmet nyer az a lista.</li></ol><blockquote>Az első alkalom a rögzítésről szólt. A második a felismerésről fog.</blockquote><div class=\"box\"><b>A következő lépésed</b>Nyisd meg «A 21 napos tervem» részt, és csináld meg az 1. napot. Ez a négy dolog már el van osztva benne.</div></div>"
+    }
+   ]
+  },
+  "plan": {
+   "t": "A 21 napos tervem",
+   "s": "Napi 10 perc",
+   "items": [
+    {
+     "t": "Hogyan működik a terv",
+     "s": "Hogyan működik a terv",
+     "h": "<div class=\"ra\"><p class=\"lead\">Naponta egy apróság. A füzeteddel az oldaladon, kapkodás nélkül.</p><div class=\"card\"><b>1. hét · Elengedni</b><br>Lezárod, ami nyitva maradt, hogy helyet csinálj.</div><div class=\"card\"><b>2. hét · Kinyílni</b><br>Újra kimozdulsz, és a saját életedre figyelsz.</div><div class=\"card\"><b>3. hét · Felismerni</b><br>Megtanulsz nézni, figyelni, és nem siettetni semmit.</div><h3>Ha kihagysz egy napot</h3><p>Semmi baj, és nem kell elölről kezdened. Folytasd azzal, amelyik következik. Egyszerre egy nap: ha hármat csinálsz egyszerre, egyik sem marad meg.</p><div class=\"box\">Minden nap végén koppints a «Kész» gombra: így látod, mennyit haladtál.</div></div>"
+    },
+    {
+     "t": "1. nap · Egyszer megnézni",
+     "s": "Egyszer megnézni",
+     "h": "<div class=\"ra\"><p class=\"k\">1. nap a 21-ből</p><p class=\"lead\">Ma semmit nem csinálsz az arcképpel. Csak megnézed.</p><div class=\"card\"><p class=\"k\">Ma ezt csináld</p><ol><li>Ülj le egyedül, a telefonod némítva.</li><li>Nyisd meg «Az arca» részt, és nézd két percig, olvasás nélkül.</li><li>Írd fel a füzetedbe az első szót, ami eszedbe jutott.</li></ol></div><div class=\"dk\"><p class=\"k\">Márta üzeni</p><p>Ne javítsd ki. Az első számít.</p></div></div>"
+    },
+    {
+     "t": "2. nap · A függőben lévő beszélgetés",
+     "s": "A függőben lévő beszélgetés",
+     "h": "<div class=\"ra\"><p class=\"k\">2. nap a 21-ből</p><p class=\"lead\">Van valaki a múltból, akinek nem mondtál ki valamit. Ma csak nevet adsz neki.</p><div class=\"card\"><p class=\"k\">Ma ezt csináld</p><ol><li>Írd fel a nevet egy lap tetejére.</li><li>Alá egészítsd ki: «Amit soha nem mondtam el neked, az…».</li><li>Hajtsd össze a lapot, és tedd el. Holnap szükséged lesz rá.</li></ol></div><div class=\"dk\"><p class=\"k\">Márta üzeni</p><p>Ha nevet adsz neki, már elkezdted elengedni.</p></div><div class=\"box\"><b>Mai olvasnivaló</b>Érzelmi lezáró rituálék · 1. fejezet</div></div>"
+    },
+    {
+     "t": "3. nap · A levél, amit nem küldesz el",
+     "s": "A levél, amit nem küldesz el",
+     "h": "<div class=\"ra\"><p class=\"k\">3. nap a 21-ből</p><p class=\"lead\">Vedd elő a tegnapi lapot, és írd meg az egészet. Senkinek nem fogod odaadni.</p><div class=\"card\"><p class=\"k\">Ma ezt csináld</p><ol><li>Írj 15 percig újraolvasás nélkül.</li><li>Így zárd: «Mától elengedem…».</li><li>Tedd egy borítékba. Ne küldd el üzenetben.</li></ol></div><div class=\"dk\"><p class=\"k\">Márta üzeni</p><p>A levél nem neki szól. Neked.</p></div><div class=\"box\"><b>Mai olvasnivaló</b>Érzelmi lezáró rituálék · 3. fejezet</div></div>"
+    },
+    {
+     "t": "4. nap · Ami volt és ami nem",
+     "s": "Ami volt és ami nem",
+     "h": "<div class=\"ra\"><p class=\"k\">4. nap a 21-ből</p><p class=\"lead\">Ma tényekkel nézel arra a történetre, nem vágyakkal.</p><div class=\"card\"><p class=\"k\">Ma ezt csináld</p><ol><li>Oszd ketté a lapot: «Ami volt» és «Ami nem».</li><li>Csak olyat írj, ami tényleg megtörtént.</li><li>Olvasd fel őket hangosan, egyetlen egyszer.</li></ol></div><div class=\"dk\"><p class=\"k\">Márta üzeni</p><p>A tények nem fájnak annyira, mint a rágódás.</p></div><div class=\"box\"><b>Mai olvasnivaló</b>Érzelmi lezáró rituálék · 2. fejezet</div></div>"
+    },
+    {
+     "t": "5. nap · A bűntudat, ami nem a tiéd",
+     "s": "A bűntudat, ami nem a tiéd",
+     "h": "<div class=\"ra\"><p class=\"k\">5. nap a 21-ből</p><p class=\"lead\">Mindannyian cipelünk valamit, ami nem a mi dolgunk lett volna.</p><div class=\"card\"><p class=\"k\">Ma ezt csináld</p><ol><li>Írj le egy bűntudatot, amit régóta magadon hordasz.</li><li>Mellé írd, melyik része volt a tiéd, és melyik nem.</li><li>Húzd át azt, ami nem.</li></ol></div><div class=\"dk\"><p class=\"k\">Márta üzeni</p><p>Nem neked kell megfizetned azért, amit más tett.</p></div><div class=\"box\"><b>Mai olvasnivaló</b>Levelek, hogy visszatalálj önmagadhoz · 2. fejezet</div></div>"
+    },
+    {
+     "t": "6. nap · Helyet csinálni otthon",
+     "s": "Helyet csinálni otthon",
+     "h": "<div class=\"ra\"><p class=\"k\">6. nap a 21-ből</p><p class=\"lead\">Az újnak üres hely kell, és ez szó szerint is igaz.</p><div class=\"card\"><p class=\"k\">Ma ezt csináld</p><ol><li>Válassz egy fiókot vagy egy éjjeliszekrényt.</li><li>Vegyél ki belőle egyetlen dolgot, ami egy régi történethez köt.</li><li>Takarítsd ki azt a helyet, és hagyd üresen.</li></ol></div><div class=\"dk\"><p class=\"k\">Márta üzeni</p><p>Ne töltsd meg. Maradjon ott az üresség.</p></div></div>"
+    },
+    {
+     "t": "7. nap · Pihenés és visszatekintés",
+     "s": "Pihenés és visszatekintés",
+     "h": "<div class=\"ra\"><p class=\"k\">7. nap a 21-ből</p><p class=\"lead\">Befejezted az első hetet. Ma nincs új feladat.</p><div class=\"card\"><p class=\"k\">Ma ezt csináld</p><ol><li>Olvasd újra, amit az 1. és a 6. nap között írtál.</li><li>Jelöld meg a mondatot, ami a legjobban megérintett.</li><li>Nézd meg újra az arcképedet, két percig.</li></ol></div><div class=\"dk\"><p class=\"k\">Márta üzeni</p><p>Figyeld meg, látsz-e ma valamit, amit az első napon nem.</p></div></div>"
+    },
+    {
+     "t": "8. nap · Az első igen",
+     "s": "Az első igen",
+     "h": "<div class=\"ra\"><p class=\"k\">8. nap a 21-ből</p><p class=\"lead\">Ezen a héten kimozdulsz. Kicsiben kezdjük.</p><div class=\"card\"><p class=\"k\">Ma ezt csináld</p><ol><li>Gondolj egy programra, amit fáradtságból eddig visszautasítottál.</li><li>Mondj rá igent még ma, üzenetben, túlgondolás nélkül.</li><li>Írd fel, kivel és mikor.</li></ol></div><div class=\"dk\"><p class=\"k\">Márta üzeni</p><p>A találkozáshoz az kell, hogy valahol ott legyél.</p></div></div>"
+    },
+    {
+     "t": "9. nap · Mire van szükséged",
+     "s": "Mire van szükséged",
+     "h": "<div class=\"ra\"><p class=\"k\">9. nap a 21-ből</p><p class=\"lead\">Mielőtt másra néznél, nézz magadra.</p><div class=\"card\"><p class=\"k\">Ma ezt csináld</p><ol><li>Írj le három dolgot, amire egy kapcsolatban szükséged van.</li><li>Írj le hármat, amit többé nem fogadsz el.</li><li>Ragaszd ki a listát egy olyan helyre, ahol látod.</li></ol></div><div class=\"dk\"><p class=\"k\">Márta üzeni</p><p>Ez nem túl sok kérés. Ez tudás.</p></div><div class=\"box\"><b>Mai olvasnivaló</b>Az igazi kapcsolat ellenőrzőlistája · 1. fejezet</div></div>"
+    },
+    {
+     "t": "10. nap · Más úton menni",
+     "s": "Más úton menni",
+     "h": "<div class=\"ra\"><p class=\"k\">10. nap a 21-ből</p><p class=\"lead\">Ma valami megszokottat másképp csinálsz.</p><div class=\"card\"><p class=\"k\">Ma ezt csináld</p><ol><li>Menj másik utcán, más időpontban vagy másik boltba.</li><li>Erre az időre tedd el a telefonodat.</li><li>Nézd az arcokat. Ne keress: nézz.</li></ol></div><div class=\"dk\"><p class=\"k\">Márta üzeni</p><p>Ott lesz, ahol mindketten mással foglalkoztatok.</p></div></div>"
+    },
+    {
+     "t": "11. nap · A találkozások térképe",
+     "s": "A találkozások térképe",
+     "h": "<div class=\"ra\"><p class=\"k\">11. nap a 21-ből</p><p class=\"lead\">Valaki külön-külön ismer benneteket. Ma azon gondolkodsz, ki lehet az.</p><div class=\"card\"><p class=\"k\">Ma ezt csináld</p><ol><li>Írj fel öt embert, aki sok mindenkit ismer.</li><li>Írj egyiküknek, csak hogy megkérdezd, hogy van.</li><li>Az arcképről még ne mesélj neki semmit.</li></ol></div><div class=\"dk\"><p class=\"k\">Márta üzeni</p><p>Ne kérd, hogy bárkinek is bemutassanak. Légy újra jelen.</p></div></div>"
+    },
+    {
+     "t": "12. nap · A szorongás csillapítása",
+     "s": "A szorongás csillapítása",
+     "h": "<div class=\"ra\"><p class=\"k\">12. nap a 21-ből</p><p class=\"lead\">Ha ma elkapott a «mi van, ha nem történik meg?», ez neked szól.</p><div class=\"card\"><p class=\"k\">Ma ezt csináld</p><ol><li>Lélegezz be négyig, ki hatig. Tízszer.</li><li>Írd le a kérdést, ami szorongat.</li><li>Mellé írd le, mire van most szükséged.</li></ol></div><div class=\"dk\"><p class=\"k\">Márta üzeni</p><p>A kérdés csak eszköz. A szükséglet a valódi.</p></div><div class=\"box\"><b>Mai olvasnivaló</b>Levelek, hogy visszatalálj önmagadhoz · 3. fejezet</div></div>"
+    },
+    {
+     "t": "13. nap · Valami csak neked",
+     "s": "Valami csak neked",
+     "h": "<div class=\"ra\"><p class=\"k\">13. nap a 21-ből</p><p class=\"lead\">Nem azért, hogy tetsszél neki. Hanem hogy visszatalálj önmagadhoz.</p><div class=\"card\"><p class=\"k\">Ma ezt csináld</p><ol><li>Válassz valamit, ami jót tett neked, és abbahagytad.</li><li>Szánj rá ma fél órát.</li><li>Írd fel, hogyan érezted magad utána.</li></ol></div><div class=\"dk\"><p class=\"k\">Márta üzeni</p><p>Egy nőn, aki a saját életét éli, messziről látszik.</p></div><div class=\"box\"><b>Mai olvasnivaló</b>Levelek, hogy visszatalálj önmagadhoz · 4. fejezet</div></div>"
+    },
+    {
+     "t": "14. nap · A második igen",
+     "s": "A második igen",
+     "h": "<div class=\"ra\"><p class=\"k\">14. nap a 21-ből</p><p class=\"lead\">Azzal zárod a hetet, hogy még egyszer igent mondasz.</p><div class=\"card\"><p class=\"k\">Ma ezt csináld</p><ol><li>Fogadj el vagy javasolj egy egyszerű programot: egy kávét, egy sétát.</li><li>Nézd meg az arcképedet, két percig.</li><li>Írd fel, volt-e valami furcsa találkozás.</li></ol></div><div class=\"dk\"><p class=\"k\">Márta üzeni</p><p>A furcsák azok, amelyek a kelleténél jobban elgondolkodtatnak.</p></div></div>"
+    },
+    {
+     "t": "15. nap · A füled edzése",
+     "s": "A füled edzése",
+     "h": "<div class=\"ra\"><p class=\"k\">15. nap a 21-ből</p><p class=\"lead\">A hangja hamarabb ér el hozzád, mint az arca. Ezen a héten a felismerést tanulod.</p><div class=\"card\"><p class=\"k\">Ma ezt csináld</p><ol><li>Olvasd újra a «Hogyan fogod felismerni» részt.</li><li>Ma az utcán figyeld a hangokat, de ne fordulj meg.</li><li>Írd fel, keltett-e valamelyik érzést benned.</li></ol></div><div class=\"dk\"><p class=\"k\">Márta üzeni</p><p>Mélyebb, mint amire az arca alapján számítanál.</p></div></div>"
+    },
+    {
+     "t": "16. nap · Szavak és tettek",
+     "s": "Szavak és tettek",
+     "h": "<div class=\"ra\"><p class=\"k\">16. nap a 21-ből</p><p class=\"lead\">Hogy ne keverd össze a lelkesedést a következetességgel.</p><div class=\"card\"><p class=\"k\">Ma ezt csináld</p><ol><li>Gondolj valakire, akit megismertél.</li><li>Írd le két oszlopba, mit mondott és mit tett.</li><li>Nézd meg, egyeznek-e.</li></ol></div><div class=\"dk\"><p class=\"k\">Márta üzeni</p><p>A következetesség az időben mérhető.</p></div><div class=\"box\"><b>Mai olvasnivaló</b>Az igazi kapcsolat ellenőrzőlistája · 2. fejezet</div></div>"
+    },
+    {
+     "t": "17. nap · Az alap a tisztelet",
+     "s": "Az alap a tisztelet",
+     "h": "<div class=\"ra\"><p class=\"k\">17. nap a 21-ből</p><p class=\"lead\">Akár hasonlít az arcképre, akár nem, ez nem alku tárgya.</p><div class=\"card\"><p class=\"k\">Ma ezt csináld</p><ol><li>Olvasd el a tiszteletről szóló fejezetet.</li><li>Írd le három határodat, mindegyiket egy rövid mondatban.</li><li>Gyakorold, hogy egyet hangosan kimondasz.</li></ol></div><div class=\"dk\"><p class=\"k\">Márta üzeni</p><p>Ha nem bánik veled gondosan, bárki legyen is, nem neked való.</p></div><div class=\"box\"><b>Mai olvasnivaló</b>Az igazi kapcsolat ellenőrzőlistája · 3. fejezet</div></div>"
+    },
+    {
+     "t": "18. nap · Nem rohanni, nem eltűnni",
+     "s": "Nem rohanni, nem eltűnni",
+     "h": "<div class=\"ra\"><p class=\"k\">18. nap a 21-ből</p><p class=\"lead\">Zárkózottnak fog tűnni. Ma azt tanulod, hogyan ne siettesd.</p><div class=\"card\"><p class=\"k\">Ma ezt csináld</p><ol><li>Gondold végig, mit csinálsz, amikor valaki késve válaszol.</li><li>Írd le, mit fogsz helyette csinálni legközelebb.</li><li>Mentsd el a telefonod jegyzetei közé.</li></ol></div><div class=\"dk\"><p class=\"k\">Márta üzeni</p><p>Mér. Hagyd mérni.</p></div><div class=\"box\"><b>Mai olvasnivaló</b>Az igazi kapcsolat ellenőrzőlistája · 4. fejezet</div></div>"
+    },
+    {
+     "t": "19. nap · Levél ahhoz, aki jön",
+     "s": "Levél ahhoz, aki jön",
+     "h": "<div class=\"ra\"><p class=\"k\">19. nap a 21-ből</p><p class=\"lead\">Ma előre írsz.</p><div class=\"card\"><p class=\"k\">Ma ezt csináld</p><ol><li>Így kezdd: «Amikor veled vagyok, úgy érzem…».</li><li>Jelen időben írd, mintha már most történne.</li><li>Tedd abba a fiókba, amit a 6. napon kiürítettél.</li></ol></div><div class=\"dk\"><p class=\"k\">Márta üzeni</p><p>Ne azt írd le, milyen ő. Azt írd le, te hogyan érzel.</p></div><div class=\"box\"><b>Mai olvasnivaló</b>Levelek, hogy visszatalálj önmagadhoz · 5. fejezet</div></div>"
+    },
+    {
+     "t": "20. nap · A furcsa találkozások listája",
+     "s": "A furcsa találkozások listája",
+     "h": "<div class=\"ra\"><p class=\"k\">20. nap a 21-ből</p><p class=\"lead\">Összegyűjtöd az összes találkozást, amit eddig feljegyeztél.</p><div class=\"card\"><p class=\"k\">Ma ezt csináld</p><ol><li>Olvasd újra az egész füzetedet.</li><li>Húzd alá a visszatérő neveket, helyeket vagy mondatokat.</li><li>Írd át őket tisztázva egyetlen lapra.</li></ol></div><div class=\"dk\"><p class=\"k\">Márta üzeni</p><p>Márciusban értelmet nyer az a lista.</p></div></div>"
+    },
+    {
+     "t": "21. nap · Készen márciusra",
+     "s": "Készen márciusra",
+     "h": "<div class=\"ra\"><p class=\"k\">21. nap a 21-ből</p><p class=\"lead\">Megérkeztél. És nem ugyanúgy érkeztél meg, ahogy elindultál.</p><div class=\"card\"><p class=\"k\">Ma ezt csináld</p><ol><li>Nézd meg az arcképedet, és írd le a szót, ami ma eszedbe jut.</li><li>Hasonlítsd össze az 1. napi szóval.</li><li>Írd be a naptáradba az időablakot: március 9. és 19. között.</li></ol></div><div class=\"dk\"><p class=\"k\">Márta üzeni</p><p>Mostantól: hetente egyszer az arckép, és hetente két igen.</p></div><div class=\"box\"><b>Mai olvasnivaló</b>Érzelmi lezáró rituálék · 5. fejezet</div></div>"
+    }
+   ]
+  },
+  "help": {
+   "t": "Súgó",
+   "s": "Gyakori kérdések",
+   "items": [
+    {
+     "t": "Gyakori kérdések",
+     "s": "Amit a legtöbbször kérdeznek tőlem",
+     "h": "<div class=\"ra\"><details><summary>Érkezik valami hozzám postán?</summary><p>Nem. A vásárlásod digitális, és ez az alkalmazás az. Mindent itt olvashatsz, és minden könyvnek van letölthető PDF-je is.</p></details><details><summary>Hogyan lépek be újra?</summary><p>Ugyanazzal az e-mail-címmel, amellyel vásároltál. Ha elmentetted az appot a telefonodra, csak koppints az ikonra, és kész.</p></details><details><summary>És ha nem ismerem fel az arcáról?</summary><p>Az arckép útmutató, nem fénykép. Lehet pár évvel idősebb vagy leborotvált szakállú. Az öt jel alapján tájékozódj.</p></details><details><summary>És ha eljön a március, és nem történik semmi?</summary><p>A dátum egy időablak közepe, nem egy megbeszélt randevú. Ez szimbolikus olvasat: irányt mutat, nem garantál. Mozdulj ki továbbra is, és olvasd újra a füzetedet.</p></details><details><summary>Kihagytam egy napot a tervből. Kezdjem elölről?</summary><p>Nem. Folytasd azzal a nappal, amelyik következik.</p></details><details><summary>Vettem valamit a Boltban. Hol találom?</summary><p>Néhány percen belül megérkezik arra az e-mail-címre, amelyet fizetéskor megadtál. Ha nem látod, nézd meg a levélszemét vagy a Promóciók mappát.</p></details><details><summary>Hogyan kérhetek segítséget?</summary><p>Válaszolj arra az e-mailre, amelyet a vásárlásoddal kaptál, és ott válaszolunk neked.</p></details></div>"
+    },
+    {
+     "t": "Mielőtt továbbmennél",
+     "s": "Mire való és mire nem",
+     "h": "<div class=\"ra\"><p>Ez az alkalmazás tarot- és szimbolikus olvasási digitális anyag, szórakoztató és jóllétet támogató céllal. Nem helyettesíti a szakmai segítséget, és nem ígér eredményt.</p><div class=\"box\"><b>Ha nehéz helyzetben vagy</b>Ha valaki bántalmaz, irányít vagy félelmet kelt benned, az nem szerelem. Ha veszélyben vagy, hívd az országod segélyhívó számát vagy egy erőszak elleni segélyvonalat.</div></div>"
+    }
+   ]
+  }
+ }
+}

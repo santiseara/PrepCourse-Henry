@@ -1,0 +1,245 @@
+{
+ "L": {
+  "back": "Voltar",
+  "hello": "Olá, sou a Marta Rios",
+  "your_purchase": "A tua compra",
+  "purchase_text": "Isto que estás a ver <b>é o teu produto</b>. O teu retrato, o teu plano e as tuas ofertas estão aqui dentro. Não vais receber nada por correio nem em casa.",
+  "chip1": "100 % digital",
+  "chip2": "Lê-se no telemóvel",
+  "chip3": "Para sempre",
+  "btn_main": "Ver o meu retrato",
+  "btn_save": "Guardar no meu telemóvel",
+  "hero_kicker": "Desenhado pela Marta",
+  "hero_title": "O teu retrato está pronto",
+  "hero_btn": "Ver o rosto dele",
+  "plan_kicker": "O meu plano · 21 dias",
+  "day_short": "DIA",
+  "plan_continue": "Continua com o teu dia {n}",
+  "plan_start": "Começa o teu Dia 1",
+  "all_about": "Tudo sobre o teu retrato",
+  "extras_kicker": "Complementos",
+  "extras_title": "Para juntar ao teu retrato",
+  "extras_sub": "Se quiseres ir um passo mais longe.",
+  "gifts_title": "As tuas ofertas",
+  "gifts_sub": "Para ler quando precisares",
+  "nav_home": "Início",
+  "nav_plan": "O meu plano",
+  "nav_gifts": "Ofertas",
+  "nav_shop": "Loja",
+  "nav_help": "Ajuda",
+  "of_done": "de {n} feitos",
+  "day": "Dia",
+  "read_first": "Lê isto primeiro",
+  "read_of": "{a} de {b} lidos",
+  "chapter": "Capítulo",
+  "save_pdf": "Guardar o livro em PDF",
+  "shop_title": "Loja da Marta Rios",
+  "shop_sub": "Cada um paga-se uma única vez e chega-te por e-mail.",
+  "done": "Feito",
+  "mark_done": "Marcar como feito",
+  "next": "Seguinte",
+  "sheet_q": "Juntas isto ao teu retrato?",
+  "one_payment": "Um único pagamento. Recebes no teu e-mail.",
+  "buy": "Comprar agora",
+  "secure": "Pagamento seguro · 30 dias de garantia",
+  "already": "Já compraste? Procura no e-mail que usaste para pagar.",
+  "no_thanks": "Não, obrigada, já tenho"
+ },
+ "weeks": [
+  "Antes de começar",
+  "Semana 1 · Largar",
+  "Semana 2 · Abrir",
+  "Semana 3 · Reconhecer"
+ ],
+ "mods": {
+  "start": {
+   "t": "Começa aqui",
+   "s": "Lê isto primeiro, são 2 minutos",
+   "items": [
+    {
+     "t": "A tua compra",
+     "s": "O que recebeste e onde está",
+     "h": "<div class=\"ra\"><div class=\"dk\"><p class=\"k\">Olá, sou a Marta Rios</p><p>Isto que estás a ver <b>é a tua compra</b>. O teu retrato, a tua leitura e as tuas três ofertas estão dentro desta app, prontos a abrir.</p></div><ul class=\"ck\"><li>É 100 % digital: lê-se aqui, no teu telemóvel.</li><li>Não vais receber nada físico em casa.</li><li>Não precisas de descarregar nada para ler. Se quiseres guardar, cada livro tem o seu PDF.</li><li>Podes voltar as vezes que quiseres.</li></ul><h3>O que tens cá dentro</h3><div class=\"card\"><b>O teu retrato</b><br>O rosto dele, a inicial do nome, o signo, o dia e os sinais.</div><div class=\"card\"><b>O meu plano de 21 dias</b><br>Uma coisa pequenina por dia para chegares leve ao encontro.</div><div class=\"card\"><b>Três ofertas</b><br>Cartas para te reencontrares contigo mesma, A checklist da verdadeira ligação e Rituais de encerramento emocional.</div></div>"
+    },
+    {
+     "t": "Por onde começar",
+     "s": "A ordem que te recomendo",
+     "h": "<div class=\"ra\"><p class=\"lead\">Não leias tudo de uma vez. Faz por esta ordem e vais tirar o dobro.</p><ol><li><b>Abre O teu retrato.</b> Sozinha, com calma, sem a televisão ligada. Olha para o rosto antes de leres seja o que for.</li><li><b>Lê o signo dele e o dia.</b> Aponta a janela no calendário do telemóvel.</li><li><b>Começa o Dia 1 do plano.</b> São 10 minutos por dia. Quando acabares, tocas em «Feito».</li><li><b>Usa as ofertas quando precisares delas.</b> O plano diz-te que capítulo ler em cada dia.</li></ol><div class=\"box\"><b>Um conselho meu</b>Arranja um caderno. Vais usá-lo todos os dias e, em março, vai dar-te jeito para releres.</div></div>"
+    },
+    {
+     "t": "Guardar a app no telemóvel",
+     "s": "Para a teres à mão",
+     "h": "<div class=\"ra\"><h3>Se tens iPhone</h3><ol><li>Abre a app no Safari.</li><li>Toca no botão de partilhar: o quadradinho com a seta para cima.</li><li>Escolhe «Adicionar ao ecrã principal» e toca em «Adicionar».</li></ol><h3>Se tens Android</h3><ol><li>Abre a app no Chrome.</li><li>Toca nos três pontinhos no canto superior direito.</li><li>Escolhe «Adicionar ao ecrã principal» ou «Instalar aplicação».</li></ol><div class=\"box\">Pronto: fica com o ícone ao lado das tuas outras aplicações.</div></div>"
+    }
+   ]
+  },
+  "main": {
+   "t": "O teu retrato",
+   "s": "O rosto, a inicial, o signo e o dia",
+   "items": [
+    {
+     "t": "O rosto dele",
+     "s": "Olha para o rosto antes de leres",
+     "h": "<div class=\"ra\"><p>O que tens nas mãos não é um desenho bonito. É um rosto que já viste.</p><p>Por isso peço-te uma coisa: <b>não procures ninguém. Não passes nomes em revista.</b> Olha só para o rosto. Deixa-o existir um bocado.</p><blockquote>Aquilo que reconheces sem pensar é aquilo que já sabias a sério.</blockquote><p>Se sentires alguma coisa — um aperto no peito, um «eu sei quem é» que chega antes do nome — é essa a resposta. Tudo o que vier a seguir só lhe vai pôr uma data e um sítio.</p><h3>Três coisas que se impuseram sozinhas</h3><ol><li><b>O olhar não está totalmente aqui.</b> Olha de frente, mas uma parte dele olha para alguma coisa que já aconteceu. Arrasta uma história que não ficou fechada, e vais dar por isso antes de qualquer outra coisa.</li><li><b>A boca está contida.</b> Não é dureza: aprendeu cedo que dizer de mais lhe saía caro. Contigo, essa metade guardada vai escapar-lhe.</li><li><b>A barba por fazer.</b> Não é desleixo. Vem de uma altura em que tratou dos outros antes de tratar de si.</li></ol></div>"
+    },
+    {
+     "t": "A inicial do nome dele",
+     "s": "E o que não entrou no papel",
+     "h": "<div class=\"ra\"><div class=\"card\"><p class=\"k\">O nome dele começa por</p><p class=\"big\">M</p></div><p>A letra chegou com clareza; o nome inteiro, não. Isso acontece quando o nome pelo qual o vais conhecer não é o dos documentos: uma alcunha, o segundo nome, a forma como a família lhe chama.</p><div class=\"dk\"><p class=\"k\">O que não entrou no papel</p><p><b>A voz dele.</b> É mais grave do que o rosto te leva a esperar. Quando a ouvires, vais reconhecê-la ainda antes de te virares.</p></div></div>"
+    },
+    {
+     "t": "O signo dele e o dia",
+     "s": "14 de março de 2027",
+     "h": "<div class=\"ra\"><div class=\"card\"><p class=\"k\">Nasceu sob</p><p class=\"lead\" style=\"margin:0\">Escorpião · Água · Plutão</p></div><div class=\"dk\"><p class=\"k\">Cruzam-se a</p><p style=\"font-size:28px;font-family:Georgia,serif;margin:0\">14 de março de 2027</p><p>A janela abre-se entre 9 e 19 de março.</p></div><p>O Escorpião não se entrega depressa, e convém saberes isso à partida para não leres mal os primeiros encontros. Vai parecer reservado. Não é: está a medir.</p><p>Quando se mostra, mostra-se por inteiro, e essa demora que te vai deixar ansiosa é, nele, a maneira de proteger alguma coisa que já considera importante.</p><p>A data exata é o centro da janela. Se não acontecer no dia 14, calhou um pouco antes ou um pouco depois: não quer dizer que não vá acontecer.</p><div class=\"box\"><b>O que fazer nesses dias</b>Não mudes a tua vida. Muda só uma coisa: aceita os planos que normalmente recusarias por cansaço. O encontro precisa que estejas num sítio onde não tinhas planeado estar.</div></div>"
+    },
+    {
+     "t": "Onde, e porque ainda não",
+     "s": "Não vai ser num encontro combinado",
+     "h": "<div class=\"ra\"><p>Nem numa aplicação nem num jantar organizado para vos apresentar. Vai ser num sítio onde os dois estavam a fazer outra coisa: há gente a passar, há uma espera qualquer, e aparece alguém que vos conhece aos dois em separado sem saber que vos está a juntar.</p><p>A primeira conversa vai ser sobre uma banalidade. Guarda-a na mesma: daqui a um ano vão contá-la como um filme.</p><h3>O que dói mais</h3><p>Se ele já se cruzou contigo e não aconteceu nada, a primeira explicação que chega é a pior: <i>não lhe interessei</i>. A carta diz outra coisa.</p><p>Entrou na tua vida numa altura em que não se sentia alguém com nada para oferecer. Não lhe faltava vontade: faltava-lhe estar em condições de perder. E aproximar-se de alguém que te importa a sério é expores-te a perder.</p><div class=\"dk\"><p class=\"k\">O pormenor que apareceu três vezes</p><p><b>Ele virou-se para trás.</b> A certa altura, tu continuaste a andar e ele virou-se para te olhar. Nunca soubeste. Não guardes isso como um arrependimento: o reconhecimento já existe dos dois lados. O que faltou foi o momento.</p></div></div>"
+    },
+    {
+     "t": "Como o vais reconhecer",
+     "s": "Os cinco sinais",
+     "h": "<div class=\"ra\"><p>O retrato é um guia, não uma fotografia: pode ter mais uns anos ou a barba feita. Isso não muda.</p><div class=\"dk\"><p class=\"k\">O sinal que não engana</p><p>Vais ter a sensação de <b>retomar</b> uma conversa, não de a começar.</p></div><ol><li><b>A voz dele chega-te antes do rosto.</b> Vais virar-te para o som, não para a imagem.</li><li><b>Fica calado um segundo a mais</b> antes de responder. Não hesita: escolhe a palavra.</li><li><b>As mãos são grandes para o corpo dele</b> e usa-as pouco a falar. Quando aparece uma mão, é porque aquilo que está a dizer lhe importa.</li><li><b>Aguenta o teu olhar um segundo mais do que tu.</b> Não é um desafio: está a confirmar alguma coisa.</li><li><b>Tem entre os 34 e os 38 anos, ou aparenta.</b> Há no rosto dele uma década que viveu de uma vez.</li></ol></div>"
+    },
+    {
+     "t": "Daqui até março",
+     "s": "Quatro coisas, e nenhuma é esperar",
+     "h": "<div class=\"ra\"><ol><li><b>Fecha o que ficou aberto.</b> Há uma conversa por acabar com alguém de antes. O que é novo precisa que o lugar esteja livre.</li><li><b>Diz que sim mais duas vezes por semana</b> àquilo que recusas por cansaço. O encontro precisa que andes por aí.</li><li><b>Olha para o retrato uma vez por semana,</b> não todos os dias. Olhar todos os dias transforma-o num desenho.</li><li><b>Aponta os encontros estranhos,</b> aqueles que te deixam a pensar mais do que mereciam. Em março, essa lista vai fazer sentido.</li></ol><blockquote>A primeira vez foi para o registar. A segunda vai ser para o reconhecer.</blockquote><div class=\"box\"><b>O teu próximo passo</b>Abre «O meu plano de 21 dias» e faz o Dia 1. Estas quatro coisas já estão distribuídas lá dentro.</div></div>"
+    }
+   ]
+  },
+  "plan": {
+   "t": "O meu plano de 21 dias",
+   "s": "10 minutos por dia",
+   "items": [
+    {
+     "t": "Como funciona o plano",
+     "s": "Como funciona o plano",
+     "h": "<div class=\"ra\"><p class=\"lead\">Uma coisa pequenina por dia. Com o caderno ao lado e sem pressa.</p><div class=\"card\"><b>Semana 1 · Largar</b><br>Fechas o que ficou aberto para abrir espaço.</div><div class=\"card\"><b>Semana 2 · Abrir</b><br>Voltas a sair e a estar no que é teu.</div><div class=\"card\"><b>Semana 3 · Reconhecer</b><br>Aprendes a olhar, a ouvir e a não ter pressa.</div><h3>Se saltares um dia</h3><p>Não faz mal e não começas do zero. Continua no dia que te cabe. Um dia de cada vez: se fizeres três juntos, nenhum te chega.</p><div class=\"box\">No fim de cada dia, toca em «Feito»: assim vês quanto já avançaste.</div></div>"
+    },
+    {
+     "t": "Dia 1 · Olhar para ele uma vez",
+     "s": "Olhar para ele uma vez",
+     "h": "<div class=\"ra\"><p class=\"k\">Dia 1 de 21</p><p class=\"lead\">Hoje não fazes nada com o retrato. Só olhas para ele.</p><div class=\"card\"><p class=\"k\">Hoje faz isto</p><ol><li>Senta-te sozinha, com o telemóvel em silêncio.</li><li>Abre «O rosto dele» e olha durante dois minutos, sem ler.</li><li>Aponta no caderno a primeira palavra que te veio.</li></ol></div><div class=\"dk\"><p class=\"k\">A Marta diz-te</p><p>Não a corrijas. A primeira é a que conta.</p></div></div>"
+    },
+    {
+     "t": "Dia 2 · A conversa por acabar",
+     "s": "A conversa por acabar",
+     "h": "<div class=\"ra\"><p class=\"k\">Dia 2 de 21</p><p class=\"lead\">Há alguém de antes com quem ficou alguma coisa por dizer. Hoje só lhe dás um nome.</p><div class=\"card\"><p class=\"k\">Hoje faz isto</p><ol><li>Escreve o nome no topo de uma folha.</li><li>Por baixo, completa: «O que nunca te disse foi…».</li><li>Dobra a folha e guarda-a. Vais usá-la amanhã.</li></ol></div><div class=\"dk\"><p class=\"k\">A Marta diz-te</p><p>Dar-lhe um nome já é começar a largar.</p></div><div class=\"box\"><b>Para ler hoje</b>Rituais de encerramento emocional · capítulo 1</div></div>"
+    },
+    {
+     "t": "Dia 3 · A carta que não se envia",
+     "s": "A carta que não se envia",
+     "h": "<div class=\"ra\"><p class=\"k\">Dia 3 de 21</p><p class=\"lead\">Pega na folha de ontem e escreve-a por inteiro. Não a vais dar a ninguém.</p><div class=\"card\"><p class=\"k\">Hoje faz isto</p><ol><li>Escreve 15 minutos sem reler.</li><li>Termina com: «A partir de hoje, largo…».</li><li>Guarda-a num envelope. Não a envies por mensagem.</li></ol></div><div class=\"dk\"><p class=\"k\">A Marta diz-te</p><p>A carta não é para ele. É para ti.</p></div><div class=\"box\"><b>Para ler hoje</b>Rituais de encerramento emocional · capítulo 3</div></div>"
+    },
+    {
+     "t": "Dia 4 · O que sim e o que não",
+     "s": "O que sim e o que não",
+     "h": "<div class=\"ra\"><p class=\"k\">Dia 4 de 21</p><p class=\"lead\">Hoje olhas para essa história com factos, não com vontade.</p><div class=\"card\"><p class=\"k\">Hoje faz isto</p><ol><li>Divide a folha em duas: «O que sim» e «O que não».</li><li>Escreve só coisas que aconteceram mesmo.</li><li>Lê-as em voz alta uma única vez.</li></ol></div><div class=\"dk\"><p class=\"k\">A Marta diz-te</p><p>Os factos não magoam tanto como as voltas que lhes damos.</p></div><div class=\"box\"><b>Para ler hoje</b>Rituais de encerramento emocional · capítulo 2</div></div>"
+    },
+    {
+     "t": "Dia 5 · A culpa que não é tua",
+     "s": "A culpa que não é tua",
+     "h": "<div class=\"ra\"><p class=\"k\">Dia 5 de 21</p><p class=\"lead\">Todas carregamos alguma coisa que não nos cabia.</p><div class=\"card\"><p class=\"k\">Hoje faz isto</p><ol><li>Escreve uma culpa que andas a arrastar.</li><li>Ao lado, põe que parte foi tua e que parte não foi.</li><li>Risca a que não foi.</li></ol></div><div class=\"dk\"><p class=\"k\">A Marta diz-te</p><p>Não te cabe pagar o que outra pessoa fez.</p></div><div class=\"box\"><b>Para ler hoje</b>Cartas para te reencontrares contigo mesma · capítulo 2</div></div>"
+    },
+    {
+     "t": "Dia 6 · Abrir espaço em casa",
+     "s": "Abrir espaço em casa",
+     "h": "<div class=\"ra\"><p class=\"k\">Dia 6 de 21</p><p class=\"lead\">O que é novo precisa de um lugar livre, e isso também é a sério.</p><div class=\"card\"><p class=\"k\">Hoje faz isto</p><ol><li>Escolhe uma gaveta ou uma mesa de cabeceira.</li><li>Tira uma só coisa que te prenda a uma história antiga.</li><li>Limpa esse sítio e deixa-o vazio.</li></ol></div><div class=\"dk\"><p class=\"k\">A Marta diz-te</p><p>Não o enchas. Deixa ficar o espaço.</p></div></div>"
+    },
+    {
+     "t": "Dia 7 · Descanso e revisão",
+     "s": "Descanso e revisão",
+     "h": "<div class=\"ra\"><p class=\"k\">Dia 7 de 21</p><p class=\"lead\">Terminaste a primeira semana. Hoje não há tarefa nova.</p><div class=\"card\"><p class=\"k\">Hoje faz isto</p><ol><li>Relê o que escreveste do dia 1 ao 6.</li><li>Marca a frase que mais te tocou.</li><li>Olha outra vez para o teu retrato, dois minutos.</li></ol></div><div class=\"dk\"><p class=\"k\">A Marta diz-te</p><p>Repara se hoje vês alguma coisa que no primeiro dia não viste.</p></div></div>"
+    },
+    {
+     "t": "Dia 8 · O primeiro sim",
+     "s": "O primeiro sim",
+     "h": "<div class=\"ra\"><p class=\"k\">Dia 8 de 21</p><p class=\"lead\">Esta semana voltas a sair. Começamos devagarinho.</p><div class=\"card\"><p class=\"k\">Hoje faz isto</p><ol><li>Pensa num plano que andavas a recusar por cansaço.</li><li>Diz que sim hoje, por mensagem, sem pensar muito.</li><li>Aponta com quem e quando.</li></ol></div><div class=\"dk\"><p class=\"k\">A Marta diz-te</p><p>O encontro precisa que estejas em algum lado.</p></div></div>"
+    },
+    {
+     "t": "Dia 9 · Do que precisas tu",
+     "s": "Do que precisas tu",
+     "h": "<div class=\"ra\"><p class=\"k\">Dia 9 de 21</p><p class=\"lead\">Antes de olhares para outra pessoa, olha para ti.</p><div class=\"card\"><p class=\"k\">Hoje faz isto</p><ol><li>Escreve três coisas de que precisas numa relação.</li><li>Escreve três que já não vais aceitar.</li><li>Cola a lista num sítio onde a vejas.</li></ol></div><div class=\"dk\"><p class=\"k\">A Marta diz-te</p><p>Isto não é pedir muito. É saber.</p></div><div class=\"box\"><b>Para ler hoje</b>A checklist da verdadeira ligação · capítulo 1</div></div>"
+    },
+    {
+     "t": "Dia 10 · Mudar de caminho",
+     "s": "Mudar de caminho",
+     "h": "<div class=\"ra\"><p class=\"k\">Dia 10 de 21</p><p class=\"lead\">Hoje fazes uma coisa de sempre de outra maneira.</p><div class=\"card\"><p class=\"k\">Hoje faz isto</p><ol><li>Vai por outra rua, a outra hora ou a outra loja.</li><li>Guarda o telemóvel durante esse tempo.</li><li>Olha para as caras. Não procures: olha.</li></ol></div><div class=\"dk\"><p class=\"k\">A Marta diz-te</p><p>Vai ser num sítio onde os dois estavam a fazer outra coisa.</p></div></div>"
+    },
+    {
+     "t": "Dia 11 · O teu mapa de encontros",
+     "s": "O teu mapa de encontros",
+     "h": "<div class=\"ra\"><p class=\"k\">Dia 11 de 21</p><p class=\"lead\">Alguém vos conhece aos dois em separado. Hoje pensas em quem poderá ser.</p><div class=\"card\"><p class=\"k\">Hoje faz isto</p><ol><li>Aponta cinco pessoas que conhecem muita gente.</li><li>Manda mensagem a uma, só para saberes como está.</li><li>Ainda não lhe contes nada sobre o retrato.</li></ol></div><div class=\"dk\"><p class=\"k\">A Marta diz-te</p><p>Não peças que te apresentem ninguém. Volta a estar presente.</p></div></div>"
+    },
+    {
+     "t": "Dia 12 · Acalmar a ansiedade",
+     "s": "Acalmar a ansiedade",
+     "h": "<div class=\"ra\"><p class=\"k\">Dia 12 de 21</p><p class=\"lead\">Se hoje te apanhou o «e se não acontecer?», isto é para ti.</p><div class=\"card\"><p class=\"k\">Hoje faz isto</p><ol><li>Inspira em 4, expira em 6. Dez vezes.</li><li>Escreve a pergunta que te aperta.</li><li>Ao lado, escreve do que precisas neste momento.</li></ol></div><div class=\"dk\"><p class=\"k\">A Marta diz-te</p><p>A pergunta é o veículo. A necessidade é o que é real.</p></div><div class=\"box\"><b>Para ler hoje</b>Cartas para te reencontrares contigo mesma · capítulo 3</div></div>"
+    },
+    {
+     "t": "Dia 13 · Uma coisa só para ti",
+     "s": "Uma coisa só para ti",
+     "h": "<div class=\"ra\"><p class=\"k\">Dia 13 de 21</p><p class=\"lead\">Não para lhe agradares a ele. Para voltares a ti.</p><div class=\"card\"><p class=\"k\">Hoje faz isto</p><ol><li>Escolhe uma coisa que te fazia bem e deixaste de fazer.</li><li>Dedica-lhe meia hora hoje.</li><li>Aponta como te sentiste depois.</li></ol></div><div class=\"dk\"><p class=\"k\">A Marta diz-te</p><p>Uma mulher que está no que é seu nota-se ao longe.</p></div><div class=\"box\"><b>Para ler hoje</b>Cartas para te reencontrares contigo mesma · capítulo 4</div></div>"
+    },
+    {
+     "t": "Dia 14 · O segundo sim",
+     "s": "O segundo sim",
+     "h": "<div class=\"ra\"><p class=\"k\">Dia 14 de 21</p><p class=\"lead\">Fechas a semana a dizer que sim mais uma vez.</p><div class=\"card\"><p class=\"k\">Hoje faz isto</p><ol><li>Aceita ou propõe um plano simples: um café, uma caminhada.</li><li>Olha para o teu retrato, dois minutos.</li><li>Aponta se houve algum encontro estranho.</li></ol></div><div class=\"dk\"><p class=\"k\">A Marta diz-te</p><p>Os estranhos são os que te deixam a pensar mais do que deviam.</p></div></div>"
+    },
+    {
+     "t": "Dia 15 · Treinar o ouvido",
+     "s": "Treinar o ouvido",
+     "h": "<div class=\"ra\"><p class=\"k\">Dia 15 de 21</p><p class=\"lead\">A voz dele chega-te antes do rosto. Esta semana aprendes a reconhecer.</p><div class=\"card\"><p class=\"k\">Hoje faz isto</p><ol><li>Relê «Como o vais reconhecer».</li><li>Hoje, na rua, ouve as vozes sem te virares.</li><li>Aponta se alguma te fez sentir alguma coisa.</li></ol></div><div class=\"dk\"><p class=\"k\">A Marta diz-te</p><p>Mais grave do que o rosto te leva a esperar.</p></div></div>"
+    },
+    {
+     "t": "Dia 16 · Palavras e atos",
+     "s": "Palavras e atos",
+     "h": "<div class=\"ra\"><p class=\"k\">Dia 16 de 21</p><p class=\"lead\">Para não confundires entusiasmo com coerência.</p><div class=\"card\"><p class=\"k\">Hoje faz isto</p><ol><li>Pensa em alguém que tenhas conhecido.</li><li>Escreve o que disse e o que fez, em duas colunas.</li><li>Repara se batem certo.</li></ol></div><div class=\"dk\"><p class=\"k\">A Marta diz-te</p><p>A coerência mede-se com o tempo.</p></div><div class=\"box\"><b>Para ler hoje</b>A checklist da verdadeira ligação · capítulo 2</div></div>"
+    },
+    {
+     "t": "Dia 17 · A base é o respeito",
+     "s": "A base é o respeito",
+     "h": "<div class=\"ra\"><p class=\"k\">Dia 17 de 21</p><p class=\"lead\">Pareça-se ou não com o retrato, isto não se negoceia.</p><div class=\"card\"><p class=\"k\">Hoje faz isto</p><ol><li>Lê o capítulo do respeito.</li><li>Escreve três limites teus, numa frase curta cada um.</li><li>Treina dizer um em voz alta.</li></ol></div><div class=\"dk\"><p class=\"k\">A Marta diz-te</p><p>Se não te trata com cuidado, seja quem for, não é para ti.</p></div><div class=\"box\"><b>Para ler hoje</b>A checklist da verdadeira ligação · capítulo 3</div></div>"
+    },
+    {
+     "t": "Dia 18 · Não correr, não desaparecer",
+     "s": "Não correr, não desaparecer",
+     "h": "<div class=\"ra\"><p class=\"k\">Dia 18 de 21</p><p class=\"lead\">Ele vai parecer reservado. Hoje aprendes a não o apressar.</p><div class=\"card\"><p class=\"k\">Hoje faz isto</p><ol><li>Pensa no que fazes quando alguém demora a responder.</li><li>Escreve o que vais fazer da próxima vez, em vez disso.</li><li>Guarda-o nas notas do telemóvel.</li></ol></div><div class=\"dk\"><p class=\"k\">A Marta diz-te</p><p>Está a medir. Deixa-o medir.</p></div><div class=\"box\"><b>Para ler hoje</b>A checklist da verdadeira ligação · capítulo 4</div></div>"
+    },
+    {
+     "t": "Dia 19 · A carta a quem vem aí",
+     "s": "A carta a quem vem aí",
+     "h": "<div class=\"ra\"><p class=\"k\">Dia 19 de 21</p><p class=\"lead\">Hoje escreves para a frente.</p><div class=\"card\"><p class=\"k\">Hoje faz isto</p><ol><li>Começa com: «Quando estou contigo sinto-me…».</li><li>Escreve no presente, como se já estivesse a acontecer.</li><li>Guarda-a na gaveta que esvaziaste no dia 6.</li></ol></div><div class=\"dk\"><p class=\"k\">A Marta diz-te</p><p>Não descrevas como ele é. Descreve como te sentes.</p></div><div class=\"box\"><b>Para ler hoje</b>Cartas para te reencontrares contigo mesma · capítulo 5</div></div>"
+    },
+    {
+     "t": "Dia 20 · A lista dos estranhos",
+     "s": "A lista dos estranhos",
+     "h": "<div class=\"ra\"><p class=\"k\">Dia 20 de 21</p><p class=\"lead\">Juntas todos os encontros que foste apontando.</p><div class=\"card\"><p class=\"k\">Hoje faz isto</p><ol><li>Relê o teu caderno inteiro.</li><li>Sublinha nomes, sítios ou frases que se repitam.</li><li>Passa-os a limpo para uma só folha.</li></ol></div><div class=\"dk\"><p class=\"k\">A Marta diz-te</p><p>Em março, essa lista vai fazer sentido.</p></div></div>"
+    },
+    {
+     "t": "Dia 21 · Pronta para março",
+     "s": "Pronta para março",
+     "h": "<div class=\"ra\"><p class=\"k\">Dia 21 de 21</p><p class=\"lead\">Chegaste. E não chegaste igual a como começaste.</p><div class=\"card\"><p class=\"k\">Hoje faz isto</p><ol><li>Olha para o teu retrato e escreve a palavra que te vem hoje.</li><li>Compara-a com a do dia 1.</li><li>Aponta a janela na agenda: de 9 a 19 de março.</li></ol></div><div class=\"dk\"><p class=\"k\">A Marta diz-te</p><p>Daqui em diante: um retrato por semana e dois sins por semana.</p></div><div class=\"box\"><b>Para ler hoje</b>Rituais de encerramento emocional · capítulo 5</div></div>"
+    }
+   ]
+  },
+  "help": {
+   "t": "Ajuda",
+   "s": "Perguntas frequentes",
+   "items": [
+    {
+     "t": "Perguntas frequentes",
+     "s": "O que mais me perguntam",
+     "h": "<div class=\"ra\"><details><summary>Vou receber alguma coisa em casa?</summary><p>Não. A tua compra é digital e é esta app. Tudo se lê aqui, e cada livro tem também o seu PDF para descarregar.</p></details><details><summary>Como volto a entrar?</summary><p>Com o mesmo e-mail que usaste para comprar. Se guardaste a app no telemóvel, tocas no ícone e pronto.</p></details><details><summary>E se não o reconhecer pelo rosto?</summary><p>O retrato é um guia, não uma fotografia. Pode ter mais uns anos ou a barba feita. Guia-te pelos cinco sinais.</p></details><details><summary>E se chegar março e não acontecer nada?</summary><p>A data é o centro de uma janela, não uma marcação. É uma leitura simbólica: orienta, não garante. Continua a sair e relê o teu caderno.</p></details><details><summary>Saltei um dia do plano. Começo de novo?</summary><p>Não. Continua no dia que te cabe.</p></details><details><summary>Comprei uma coisa na Loja. Onde está?</summary><p>Chega-te ao e-mail que indicaste ao pagar, em poucos minutos. Se não o vires, procura no spam ou em Promoções.</p></details><details><summary>Como peço ajuda?</summary><p>Responde ao e-mail que recebeste com a tua compra e respondemos-te por lá.</p></details></div>"
+    },
+    {
+     "t": "Antes de continuares",
+     "s": "Para que serve e para que não serve",
+     "h": "<div class=\"ra\"><p>Esta app é material digital de tarot e leitura simbólica, para fins de entretenimento e bem-estar. Não substitui ajuda profissional e não promete resultados.</p><div class=\"box\"><b>Se estás numa situação difícil</b>Se alguém te maltrata, te controla ou te mete medo, isso não é amor. Se estás em perigo, liga para o número de emergência do teu país ou para uma linha de apoio contra a violência.</div></div>"
+    }
+   ]
+  }
+ }
+}

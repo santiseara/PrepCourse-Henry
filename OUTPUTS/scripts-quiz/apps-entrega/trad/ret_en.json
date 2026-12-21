@@ -1,0 +1,245 @@
+{
+ "L": {
+  "back": "Back",
+  "hello": "Hi, I'm Martha",
+  "your_purchase": "Your purchase",
+  "purchase_text": "What you're looking at <b>is your product</b>. Your portrait, your plan and your gifts are all in here. Nothing will arrive by post or at your door.",
+  "chip1": "100% digital",
+  "chip2": "Read it on your phone",
+  "chip3": "Yours forever",
+  "btn_main": "See my portrait",
+  "btn_save": "Save to my phone",
+  "hero_kicker": "Drawn by Martha",
+  "hero_title": "Your portrait is ready",
+  "hero_btn": "See his face",
+  "plan_kicker": "My plan · 21 days",
+  "day_short": "DAY",
+  "plan_continue": "Continue with day {n}",
+  "plan_start": "Start your Day 1",
+  "all_about": "All about your portrait",
+  "extras_kicker": "Add-ons",
+  "extras_title": "To add to your portrait",
+  "extras_sub": "If you'd like to go one step further.",
+  "gifts_title": "Your gifts",
+  "gifts_sub": "To read whenever you need them",
+  "nav_home": "Home",
+  "nav_plan": "My plan",
+  "nav_gifts": "Gifts",
+  "nav_shop": "Shop",
+  "nav_help": "Help",
+  "of_done": "of {n} done",
+  "day": "Day",
+  "read_first": "Read this first",
+  "read_of": "{a} of {b} read",
+  "chapter": "Chapter",
+  "save_pdf": "Save the book as PDF",
+  "shop_title": "Martha's Shop",
+  "shop_sub": "Each one is a single payment and arrives in your email.",
+  "done": "Done",
+  "mark_done": "Mark as done",
+  "next": "Next",
+  "sheet_q": "Shall we add it to your portrait?",
+  "one_payment": "One single payment. It arrives in your email.",
+  "buy": "Buy now",
+  "secure": "Secure payment · 30-day guarantee",
+  "already": "Already bought it? Look for it in the email you used to pay.",
+  "no_thanks": "No thanks, I already have it"
+ },
+ "weeks": [
+  "Before you start",
+  "Week 1 · Let go",
+  "Week 2 · Open up",
+  "Week 3 · Recognise"
+ ],
+ "mods": {
+  "start": {
+   "t": "Start here",
+   "s": "Read this first, it takes 2 minutes",
+   "items": [
+    {
+     "t": "Your purchase",
+     "s": "What you received and where it is",
+     "h": "<div class=\"ra\"><div class=\"dk\"><p class=\"k\">Hi, I'm Martha</p><p>What you're looking at <b>is your purchase</b>. Your portrait, your reading and your three gifts are inside this app, ready to open.</p></div><ul class=\"ck\"><li>It's 100% digital: you read it here, on your phone.</li><li>Nothing physical will arrive at your home.</li><li>You don't need to download anything to read it. If you want to keep it, every book has its own PDF.</li><li>You can come back as many times as you like.</li></ul><h3>What you have inside</h3><div class=\"card\"><b>Your portrait</b><br>His face, the initial of his name, his sign, the day and the signs to look for.</div><div class=\"card\"><b>My 21-day plan</b><br>One small thing a day so you arrive at the meeting feeling light.</div><div class=\"card\"><b>Three gifts</b><br>Letters to Come Back to Yourself, The True Connection Checklist and Emotional Closure Rituals.</div></div>"
+    },
+    {
+     "t": "Where to begin",
+     "s": "The order I recommend",
+     "h": "<div class=\"ra\"><p class=\"lead\">Don't read it all at once. Follow this order and you'll get twice as much out of it.</p><ol><li><b>Open Your portrait.</b> Alone, calm, without the TV on in the background. Look at the face before you read anything.</li><li><b>Read his sign and the day.</b> Put the window in your phone's calendar.</li><li><b>Start Day 1 of the plan.</b> It's 10 minutes a day. When you finish, tap «Done».</li><li><b>Use the gifts whenever you need them.</b> The plan tells you which chapter to read each day.</li></ol><div class=\"box\"><b>A tip from me</b>Get yourself a notebook. You'll use it every day, and in March it will be there for you to reread.</div></div>"
+    },
+    {
+     "t": "Save the app to your phone",
+     "s": "So it's always one tap away",
+     "h": "<div class=\"ra\"><h3>If you have an iPhone</h3><ol><li>Open the app in Safari.</li><li>Tap the share button: the little square with the arrow pointing up.</li><li>Choose «Add to Home Screen» and tap «Add».</li></ol><h3>If you have Android</h3><ol><li>Open the app in Chrome.</li><li>Tap the three little dots at the top right.</li><li>Choose «Add to Home screen» or «Install app».</li></ol><div class=\"box\">That's it: the icon will sit right next to your other apps.</div></div>"
+    }
+   ]
+  },
+  "main": {
+   "t": "Your portrait",
+   "s": "His face, his initial, his sign and the day",
+   "items": [
+    {
+     "t": "His face",
+     "s": "Look at the face before you read",
+     "h": "<div class=\"ra\"><p>What you are holding is not a pretty drawing. It is a face you have already seen.</p><p>So I ask one thing of you: <b>do not go looking for anyone. Do not run through names.</b> Just look at the face. Let it sit with you for a while.</p><blockquote>What you recognise without thinking is what you truly already knew.</blockquote><p>If you feel something —a tug in your chest, an «I know who that is» that arrives before the name— that is your answer. Everything that follows will only give it a date and a place.</p><h3>Three things that insisted on their own</h3><ol><li><b>The gaze is not entirely here.</b> He looks straight at you, but part of him is looking at something that happened. He carries a story that never closed, and you will notice it before anything else.</li><li><b>The mouth is held back.</b> It is not hardness: he learned early that saying too much cost him dearly. With you, that withheld half will slip out.</li><li><b>The unshaven beard.</b> It is not neglect. It comes from a time when he took care of others before himself.</li></ol></div>"
+    },
+    {
+     "t": "The initial of his name",
+     "s": "And what did not make it onto the paper",
+     "h": "<div class=\"ra\"><div class=\"card\"><p class=\"k\">His name begins with</p><p class=\"big\">M</p></div><p>The letter came through clearly; the full name did not. That happens when the name you will know him by is not the one on his documents: a nickname, a middle name, what his family calls him.</p><div class=\"dk\"><p class=\"k\">What did not make it onto the paper</p><p><b>His voice.</b> It is lower than his face leads you to expect. When you hear it, you will recognise it before you turn around.</p></div></div>"
+    },
+    {
+     "t": "His sign and the day",
+     "s": "14th of March 2027",
+     "h": "<div class=\"ra\"><div class=\"card\"><p class=\"k\">Born under</p><p class=\"lead\" style=\"margin:0\">Scorpio · Water · Pluto</p></div><div class=\"dk\"><p class=\"k\">You meet on the</p><p style=\"font-size:28px;font-family:Georgia,serif;margin:0\">14th of March 2027</p><p>The window opens between 9 and 19 March.</p></div><p>Scorpio does not give himself away quickly, and it is worth knowing that from the start so you do not misread the first encounters. He will seem reserved. He is not: he is measuring.</p><p>When he does show himself he does it whole, and that delay that will make you anxious is, in him, the way of protecting something he already considers important.</p><p>The exact date sits at the centre of the window. If it does not happen on the 14th, it fell a little before or a little after: it does not mean it will not happen.</p><div class=\"box\"><b>What to do on those days</b>Do not change your life. Change one single thing: say yes to the plans you would normally turn down out of tiredness. The encounter needs you to be somewhere you had not planned to be.</div></div>"
+    },
+    {
+     "t": "Where, and why not yet",
+     "s": "It will not be on a date",
+     "h": "<div class=\"ra\"><p>Not on an app, not over a dinner arranged so you can meet. It will be in a place where you were both doing something else: there are people passing through, there is some waiting involved, and someone turns up who knows you both separately without realising they are bringing you together.</p><p>The first conversation will be about something trivial. Keep it anyway: in a year you will tell it like a film.</p><h3>The part that hurts most</h3><p>If he has already crossed your path and nothing happened, the first explanation that arrives is the worst one: <i>he was not interested</i>. The chart says otherwise.</p><p>He came into your life at a stretch when he did not feel like someone with anything to offer. It was not that he lacked the desire: he lacked being in any condition to lose. And getting close to someone who truly matters to you means exposing yourself to losing.</p><div class=\"dk\"><p class=\"k\">The detail that came up three times</p><p><b>He turned around.</b> At some point you kept walking and he turned to look at you. You never knew. Do not keep it as a regret: the recognition already exists on both sides. What was missing was the moment.</p></div></div>"
+    },
+    {
+     "t": "How you will recognise him",
+     "s": "The five signs",
+     "h": "<div class=\"ra\"><p>The portrait is a guide, not a photograph: he may be a few years older or clean-shaven. This does not change.</p><div class=\"dk\"><p class=\"k\">The sign that never fails</p><p>You will have the feeling of <b>picking up</b> a conversation rather than starting one.</p></div><ol><li><b>His voice reaches you before his face.</b> You will turn towards the sound, not the image.</li><li><b>He stays quiet a second too long</b> before answering. He is not hesitating: he is choosing the word.</li><li><b>His hands are large for his body</b> and he barely uses them when he speaks. When a hand appears, it is because what he is saying matters to him.</li><li><b>He holds your gaze a second longer than you do.</b> It is not a challenge: he is confirming something.</li><li><b>He is between 34 and 38, or looks it.</b> There is a decade in his face that he lived all at once.</li></ol></div>"
+    },
+    {
+     "t": "From here to March",
+     "s": "Four things, and none of them is waiting",
+     "h": "<div class=\"ra\"><ol><li><b>Close what was left open.</b> There is a pending conversation with someone from before. What is new needs the space empty.</li><li><b>Say yes twice more a week</b> to what you turn down out of tiredness. The encounter needs you out and about.</li><li><b>Look at the portrait once a week,</b> not every day. Looking at it every day turns it into a drawing.</li><li><b>Write down the odd encounters,</b> the ones that leave you thinking more than they warrant. In March that list will make sense.</li></ol><blockquote>The first time was to register it. The second will be to recognise it.</blockquote><div class=\"box\"><b>Your next step</b>Open «My 21-day plan» and do Day 1. These four things are already spread out inside it.</div></div>"
+    }
+   ]
+  },
+  "plan": {
+   "t": "My 21-day plan",
+   "s": "10 minutes a day",
+   "items": [
+    {
+     "t": "How the plan works",
+     "s": "How the plan works",
+     "h": "<div class=\"ra\"><p class=\"lead\">One small thing a day. With your notebook beside you and no rush.</p><div class=\"card\"><b>Week 1 · Let go</b><br>You close what was left open to make room.</div><div class=\"card\"><b>Week 2 · Open up</b><br>You get out and about again and come back to your own life.</div><div class=\"card\"><b>Week 3 · Recognise</b><br>You learn to look, to listen and not to rush.</div><h3>If you skip a day</h3><p>Nothing happens and you don't start from scratch. Carry on with the day you're on. One day at a time: if you do three at once, none of them sinks in.</p><div class=\"box\">At the end of each day tap «Done»: that way you can see how far you've come.</div></div>"
+    },
+    {
+     "t": "Day 1 · Look at him once",
+     "s": "Look at him once",
+     "h": "<div class=\"ra\"><p class=\"k\">Day 1 of 21</p><p class=\"lead\">Today you don't do anything with the portrait. You just look at it.</p><div class=\"card\"><p class=\"k\">Today, do this</p><ol><li>Sit down alone, with your phone on silent.</li><li>Open «His face» and look at it for two minutes, without reading.</li><li>Write down in your notebook the first word that came to you.</li></ol></div><div class=\"dk\"><p class=\"k\">Martha says</p><p>Don't correct it. The first one is the one that counts.</p></div></div>"
+    },
+    {
+     "t": "Day 2 · The unfinished conversation",
+     "s": "The unfinished conversation",
+     "h": "<div class=\"ra\"><p class=\"k\">Day 2 of 21</p><p class=\"lead\">There is someone from before with whom something was left unsaid. Today you just give it a name.</p><div class=\"card\"><p class=\"k\">Today, do this</p><ol><li>Write the name at the top of a page.</li><li>Below it, finish the sentence: «What I never told you was…».</li><li>Fold the page and put it away. You'll use it tomorrow.</li></ol></div><div class=\"dk\"><p class=\"k\">Martha says</p><p>Giving it a name is already the start of letting go.</p></div><div class=\"box\"><b>To read today</b>Emotional Closure Rituals · chapter 1</div></div>"
+    },
+    {
+     "t": "Day 3 · The letter you don't send",
+     "s": "The letter you don't send",
+     "h": "<div class=\"ra\"><p class=\"k\">Day 3 of 21</p><p class=\"lead\">Take yesterday's page and write the whole thing. You won't give it to anyone.</p><div class=\"card\"><p class=\"k\">Today, do this</p><ol><li>Write for 15 minutes without rereading.</li><li>Close with: «From today, I let go of…».</li><li>Put it in an envelope. Don't send it as a message.</li></ol></div><div class=\"dk\"><p class=\"k\">Martha says</p><p>The letter isn't for him. It's for you.</p></div><div class=\"box\"><b>To read today</b>Emotional Closure Rituals · chapter 3</div></div>"
+    },
+    {
+     "t": "Day 4 · What was and what wasn't",
+     "s": "What was and what wasn't",
+     "h": "<div class=\"ra\"><p class=\"k\">Day 4 of 21</p><p class=\"lead\">Today you look at that story with facts, not with longing.</p><div class=\"card\"><p class=\"k\">Today, do this</p><ol><li>Split the page in two: «What was» and «What wasn't».</li><li>Write only things that really happened.</li><li>Read them out loud just once.</li></ol></div><div class=\"dk\"><p class=\"k\">Martha says</p><p>Facts don't hurt as much as going round in circles.</p></div><div class=\"box\"><b>To read today</b>Emotional Closure Rituals · chapter 2</div></div>"
+    },
+    {
+     "t": "Day 5 · The guilt that isn't yours",
+     "s": "The guilt that isn't yours",
+     "h": "<div class=\"ra\"><p class=\"k\">Day 5 of 21</p><p class=\"lead\">We all carry something that was never ours to carry.</p><div class=\"card\"><p class=\"k\">Today, do this</p><ol><li>Write down a guilt you've been dragging around.</li><li>Next to it, note which part was yours and which wasn't.</li><li>Cross out the part that wasn't.</li></ol></div><div class=\"dk\"><p class=\"k\">Martha says</p><p>It's not your job to pay for what someone else did.</p></div><div class=\"box\"><b>To read today</b>Letters to Come Back to Yourself · chapter 2</div></div>"
+    },
+    {
+     "t": "Day 6 · Make room in your home",
+     "s": "Make room in your home",
+     "h": "<div class=\"ra\"><p class=\"k\">Day 6 of 21</p><p class=\"lead\">What is new needs the space empty, and that is literally true too.</p><div class=\"card\"><p class=\"k\">Today, do this</p><ol><li>Choose a drawer or a bedside table.</li><li>Take out one single thing that ties you to an old story.</li><li>Clean that spot and leave it empty.</li></ol></div><div class=\"dk\"><p class=\"k\">Martha says</p><p>Don't fill it. Let the gap stay.</p></div></div>"
+    },
+    {
+     "t": "Day 7 · Rest and review",
+     "s": "Rest and review",
+     "h": "<div class=\"ra\"><p class=\"k\">Day 7 of 21</p><p class=\"lead\">You've finished the first week. No new task today.</p><div class=\"card\"><p class=\"k\">Today, do this</p><ol><li>Reread what you wrote from day 1 to day 6.</li><li>Mark the sentence that moved you most.</li><li>Look at your portrait again, for two minutes.</li></ol></div><div class=\"dk\"><p class=\"k\">Martha says</p><p>Notice whether today you see something you didn't see on the first day.</p></div></div>"
+    },
+    {
+     "t": "Day 8 · The first yes",
+     "s": "The first yes",
+     "h": "<div class=\"ra\"><p class=\"k\">Day 8 of 21</p><p class=\"lead\">This week you get out and about. We start small.</p><div class=\"card\"><p class=\"k\">Today, do this</p><ol><li>Think of a plan you've been turning down out of tiredness.</li><li>Say yes today, by message, without overthinking it.</li><li>Write down who with and when.</li></ol></div><div class=\"dk\"><p class=\"k\">Martha says</p><p>The encounter needs you to be somewhere.</p></div></div>"
+    },
+    {
+     "t": "Day 9 · What you need",
+     "s": "What you need",
+     "h": "<div class=\"ra\"><p class=\"k\">Day 9 of 21</p><p class=\"lead\">Before looking at someone else, look at yourself.</p><div class=\"card\"><p class=\"k\">Today, do this</p><ol><li>Write three things you need in a relationship.</li><li>Write three you will no longer accept.</li><li>Stick the list somewhere you can see it.</li></ol></div><div class=\"dk\"><p class=\"k\">Martha says</p><p>This isn't asking for too much. It's knowing.</p></div><div class=\"box\"><b>To read today</b>The True Connection Checklist · chapter 1</div></div>"
+    },
+    {
+     "t": "Day 10 · Change your route",
+     "s": "Change your route",
+     "h": "<div class=\"ra\"><p class=\"k\">Day 10 of 21</p><p class=\"lead\">Today you do something you always do, but differently.</p><div class=\"card\"><p class=\"k\">Today, do this</p><ol><li>Take another street, another time or another shop.</li><li>Put your phone away for that while.</li><li>Look at the faces. Don't search: look.</li></ol></div><div class=\"dk\"><p class=\"k\">Martha says</p><p>It will be where you were both doing something else.</p></div></div>"
+    },
+    {
+     "t": "Day 11 · Your map of encounters",
+     "s": "Your map of encounters",
+     "h": "<div class=\"ra\"><p class=\"k\">Day 11 of 21</p><p class=\"lead\">Someone knows you both separately. Today you think about who it could be.</p><div class=\"card\"><p class=\"k\">Today, do this</p><ol><li>Write down five people who know lots of people.</li><li>Message one of them, just to see how they are.</li><li>Don't tell them anything about the portrait yet.</li></ol></div><div class=\"dk\"><p class=\"k\">Martha says</p><p>Don't ask anyone to introduce you. Just be present again.</p></div></div>"
+    },
+    {
+     "t": "Day 12 · Calm the anxiety",
+     "s": "Calm the anxiety",
+     "h": "<div class=\"ra\"><p class=\"k\">Day 12 of 21</p><p class=\"lead\">If today the «what if it doesn't happen?» got hold of you, this one is for you.</p><div class=\"card\"><p class=\"k\">Today, do this</p><ol><li>Breathe in for 4, out for 6. Ten times.</li><li>Write down the question that's weighing on you.</li><li>Next to it, write what you need right now.</li></ol></div><div class=\"dk\"><p class=\"k\">Martha says</p><p>The question is the vehicle. The need is what's real.</p></div><div class=\"box\"><b>To read today</b>Letters to Come Back to Yourself · chapter 3</div></div>"
+    },
+    {
+     "t": "Day 13 · Something just for you",
+     "s": "Something just for you",
+     "h": "<div class=\"ra\"><p class=\"k\">Day 13 of 21</p><p class=\"lead\">Not to please him. To come back to yourself.</p><div class=\"card\"><p class=\"k\">Today, do this</p><ol><li>Choose something that did you good and that you stopped doing.</li><li>Give it half an hour today.</li><li>Write down how you felt afterwards.</li></ol></div><div class=\"dk\"><p class=\"k\">Martha says</p><p>A woman who is living her own life shows from a mile away.</p></div><div class=\"box\"><b>To read today</b>Letters to Come Back to Yourself · chapter 4</div></div>"
+    },
+    {
+     "t": "Day 14 · The second yes",
+     "s": "The second yes",
+     "h": "<div class=\"ra\"><p class=\"k\">Day 14 of 21</p><p class=\"lead\">You close the week by saying yes once more.</p><div class=\"card\"><p class=\"k\">Today, do this</p><ol><li>Accept or suggest a simple plan: a coffee, a walk.</li><li>Look at your portrait, for two minutes.</li><li>Note whether there was any odd encounter.</li></ol></div><div class=\"dk\"><p class=\"k\">Martha says</p><p>The odd ones are the ones that leave you thinking more than they should.</p></div></div>"
+    },
+    {
+     "t": "Day 15 · Train your ear",
+     "s": "Train your ear",
+     "h": "<div class=\"ra\"><p class=\"k\">Day 15 of 21</p><p class=\"lead\">His voice reaches you before his face. This week you learn to recognise.</p><div class=\"card\"><p class=\"k\">Today, do this</p><ol><li>Reread «How you will recognise him».</li><li>Today, out in the street, listen to the voices without turning around.</li><li>Note whether any of them made you feel something.</li></ol></div><div class=\"dk\"><p class=\"k\">Martha says</p><p>Lower than his face leads you to expect.</p></div></div>"
+    },
+    {
+     "t": "Day 16 · Words and actions",
+     "s": "Words and actions",
+     "h": "<div class=\"ra\"><p class=\"k\">Day 16 of 21</p><p class=\"lead\">So you don't mistake enthusiasm for consistency.</p><div class=\"card\"><p class=\"k\">Today, do this</p><ol><li>Think of someone you've met.</li><li>Write what they said and what they did, in two columns.</li><li>See whether they match.</li></ol></div><div class=\"dk\"><p class=\"k\">Martha says</p><p>Consistency is measured over time.</p></div><div class=\"box\"><b>To read today</b>The True Connection Checklist · chapter 2</div></div>"
+    },
+    {
+     "t": "Day 17 · Respect is the baseline",
+     "s": "Respect is the baseline",
+     "h": "<div class=\"ra\"><p class=\"k\">Day 17 of 21</p><p class=\"lead\">Whether or not he looks like the portrait, this is non-negotiable.</p><div class=\"card\"><p class=\"k\">Today, do this</p><ol><li>Read the chapter on respect.</li><li>Write three of your boundaries, in one short sentence each.</li><li>Practise saying one out loud.</li></ol></div><div class=\"dk\"><p class=\"k\">Martha says</p><p>If he doesn't treat you with care, whoever he is, he's not for you.</p></div><div class=\"box\"><b>To read today</b>The True Connection Checklist · chapter 3</div></div>"
+    },
+    {
+     "t": "Day 18 · Don't chase, don't vanish",
+     "s": "Don't chase, don't vanish",
+     "h": "<div class=\"ra\"><p class=\"k\">Day 18 of 21</p><p class=\"lead\">He will seem reserved. Today you learn not to rush him.</p><div class=\"card\"><p class=\"k\">Today, do this</p><ol><li>Think about what you do when someone takes a while to reply.</li><li>Write what you'll do next time instead.</li><li>Save it in your phone's notes.</li></ol></div><div class=\"dk\"><p class=\"k\">Martha says</p><p>He's measuring. Let him measure.</p></div><div class=\"box\"><b>To read today</b>The True Connection Checklist · chapter 4</div></div>"
+    },
+    {
+     "t": "Day 19 · The letter to the one who's coming",
+     "s": "The letter to the one who's coming",
+     "h": "<div class=\"ra\"><p class=\"k\">Day 19 of 21</p><p class=\"lead\">Today you write looking forward.</p><div class=\"card\"><p class=\"k\">Today, do this</p><ol><li>Begin with: «When I'm with you I feel…».</li><li>Write it in the present, as if it were already happening.</li><li>Keep it in the drawer you emptied on day 6.</li></ol></div><div class=\"dk\"><p class=\"k\">Martha says</p><p>Don't describe what he's like. Describe how you feel.</p></div><div class=\"box\"><b>To read today</b>Letters to Come Back to Yourself · chapter 5</div></div>"
+    },
+    {
+     "t": "Day 20 · The list of odd ones",
+     "s": "The list of odd ones",
+     "h": "<div class=\"ra\"><p class=\"k\">Day 20 of 21</p><p class=\"lead\">You gather all the encounters you've been noting down.</p><div class=\"card\"><p class=\"k\">Today, do this</p><ol><li>Reread your whole notebook.</li><li>Underline names, places or phrases that repeat.</li><li>Copy them out neatly onto a single page.</li></ol></div><div class=\"dk\"><p class=\"k\">Martha says</p><p>In March that list will make sense.</p></div></div>"
+    },
+    {
+     "t": "Day 21 · Ready for March",
+     "s": "Ready for March",
+     "h": "<div class=\"ra\"><p class=\"k\">Day 21 of 21</p><p class=\"lead\">You made it. And you didn't arrive the same as when you started.</p><div class=\"card\"><p class=\"k\">Today, do this</p><ol><li>Look at your portrait and write the word that comes to you today.</li><li>Compare it with the one from day 1.</li><li>Put the window in your diary: 9 to 19 March.</li></ol></div><div class=\"dk\"><p class=\"k\">Martha says</p><p>From here on: one look at the portrait a week and two yeses a week.</p></div><div class=\"box\"><b>To read today</b>Emotional Closure Rituals · chapter 5</div></div>"
+    }
+   ]
+  },
+  "help": {
+   "t": "Help",
+   "s": "Frequently asked questions",
+   "items": [
+    {
+     "t": "Frequently asked questions",
+     "s": "What I'm asked most",
+     "h": "<div class=\"ra\"><details><summary>Will anything arrive at my home?</summary><p>No. Your purchase is digital and it is this app. Everything is read here, and every book also has its own PDF to download.</p></details><details><summary>How do I get back in?</summary><p>With the same email you used to buy. If you saved the app to your phone, just tap the icon.</p></details><details><summary>What if I don't recognise him by his face?</summary><p>The portrait is a guide, not a photograph. He may be a few years older or clean-shaven. Go by the five signs.</p></details><details><summary>What if March comes and nothing happens?</summary><p>The date is the centre of a window, not an appointment. This is a symbolic reading: it guides, it doesn't guarantee. Keep getting out and about and reread your notebook.</p></details><details><summary>I skipped a day of the plan. Do I start again?</summary><p>No. Carry on with the day you're on.</p></details><details><summary>I bought something from the Shop. Where is it?</summary><p>It arrives within a few minutes at the email you entered when paying. If you can't see it, check your spam or Promotions folder.</p></details><details><summary>How do I ask for help?</summary><p>Reply to the email you received with your purchase and we'll answer you there.</p></details></div>"
+    },
+    {
+     "t": "Before you go on",
+     "s": "What it is for and what it isn't",
+     "h": "<div class=\"ra\"><p>This app is digital tarot and symbolic reading material, for entertainment and wellbeing purposes. It does not replace professional help and does not promise results.</p><div class=\"box\"><b>If you are in a difficult situation</b>If someone mistreats you, controls you or frightens you, that is not love. If you are in danger, call your country's emergency number or a domestic violence helpline.</div></div>"
+    }
+   ]
+  }
+ }
+}

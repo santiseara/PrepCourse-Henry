@@ -1,0 +1,245 @@
+{
+ "L": {
+  "back": "Retour",
+  "hello": "Bonjour, je suis Martine",
+  "your_purchase": "Ton achat",
+  "purchase_text": "Ce que tu vois ici <b>est ton produit</b>. Ton portrait, ton programme et tes cadeaux sont tous là-dedans. Rien ne t'arrivera par la poste ni chez toi.",
+  "chip1": "100 % numérique",
+  "chip2": "Se lit sur ton téléphone",
+  "chip3": "Pour toujours",
+  "btn_main": "Voir mon portrait",
+  "btn_save": "Enregistrer sur mon téléphone",
+  "hero_kicker": "Dessiné par Martine",
+  "hero_title": "Ton portrait est prêt",
+  "hero_btn": "Voir son visage",
+  "plan_kicker": "Mon programme · 21 jours",
+  "day_short": "JOUR",
+  "plan_continue": "Continue avec ton jour {n}",
+  "plan_start": "Commence ton Jour 1",
+  "all_about": "Tout sur ton portrait",
+  "extras_kicker": "Compléments",
+  "extras_title": "Pour compléter ton portrait",
+  "extras_sub": "Si tu veux aller un pas plus loin.",
+  "gifts_title": "Tes cadeaux",
+  "gifts_sub": "À lire quand tu en as besoin",
+  "nav_home": "Accueil",
+  "nav_plan": "Mon programme",
+  "nav_gifts": "Cadeaux",
+  "nav_shop": "Boutique",
+  "nav_help": "Aide",
+  "of_done": "sur {n} faits",
+  "day": "Jour",
+  "read_first": "Lis ceci d'abord",
+  "read_of": "{a} sur {b} lus",
+  "chapter": "Chapitre",
+  "save_pdf": "Enregistrer le livre en PDF",
+  "shop_title": "La boutique de Martine",
+  "shop_sub": "Chacun se paie une seule fois et t'arrive par e-mail.",
+  "done": "Fait",
+  "mark_done": "Marquer comme fait",
+  "next": "Suivant",
+  "sheet_q": "Tu l'ajoutes à ton portrait ?",
+  "one_payment": "Un seul paiement. Tu le reçois par e-mail.",
+  "buy": "Acheter maintenant",
+  "secure": "Paiement sécurisé · Garantie 30 jours",
+  "already": "Tu l'as déjà acheté ? Cherche-le dans l'e-mail que tu as utilisé pour payer.",
+  "no_thanks": "Non merci, je l'ai déjà"
+ },
+ "weeks": [
+  "Avant de commencer",
+  "Semaine 1 · Lâcher",
+  "Semaine 2 · S'ouvrir",
+  "Semaine 3 · Reconnaître"
+ ],
+ "mods": {
+  "start": {
+   "t": "Commence ici",
+   "s": "Lis ceci d'abord, ça prend 2 minutes",
+   "items": [
+    {
+     "t": "Ton achat",
+     "s": "Ce que tu as reçu et où le trouver",
+     "h": "<div class=\"ra\"><div class=\"dk\"><p class=\"k\">Bonjour, je suis Martine</p><p>Ce que tu vois ici <b>est ton achat</b>. Ton portrait, ta lecture et tes trois cadeaux sont dans cette application, prêts à être ouverts.</p></div><ul class=\"ck\"><li>C'est 100 % numérique : tu le lis ici, sur ton téléphone.</li><li>Tu ne recevras rien de physique chez toi.</li><li>Tu n'as rien à télécharger pour le lire. Si tu veux le garder, chaque livre a son PDF.</li><li>Tu peux revenir autant de fois que tu veux.</li></ul><h3>Ce que tu trouveras à l'intérieur</h3><div class=\"card\"><b>Ton portrait</b><br>Son visage, l'initiale de son prénom, son signe, le jour et les signes pour le reconnaître.</div><div class=\"card\"><b>Mon programme de 21 jours</b><br>Une petite chose par jour pour arriver légère à la rencontre.</div><div class=\"card\"><b>Trois cadeaux</b><br>Lettres pour revenir à toi, Checklist de la vraie connexion et Rituels de clôture émotionnelle.</div></div>"
+    },
+    {
+     "t": "Par où commencer",
+     "s": "L'ordre que je te conseille",
+     "h": "<div class=\"ra\"><p class=\"lead\">Ne lis pas tout d'un coup. Suis cet ordre et tu en tireras deux fois plus.</p><ol><li><b>Ouvre Ton portrait.</b> Seule, au calme, sans la télé en fond. Regarde le visage avant de lire quoi que ce soit.</li><li><b>Lis son signe et le jour.</b> Note la fenêtre dans l'agenda de ton téléphone.</li><li><b>Commence le Jour 1 du programme.</b> C'est 10 minutes par jour. Quand tu as fini, touche « Fait ».</li><li><b>Utilise les cadeaux quand tu en as besoin.</b> Le programme te dit quel chapitre lire chaque jour.</li></ol><div class=\"box\"><b>Un conseil de ma part</b>Prends-toi un carnet. Tu vas t'en servir tous les jours, et en mars il te servira à relire.</div></div>"
+    },
+    {
+     "t": "Enregistrer l'appli sur ton téléphone",
+     "s": "Pour l'avoir à portée de main",
+     "h": "<div class=\"ra\"><h3>Si tu as un iPhone</h3><ol><li>Ouvre l'appli dans Safari.</li><li>Touche le bouton de partage : le petit carré avec la flèche vers le haut.</li><li>Choisis « Sur l'écran d'accueil » et touche « Ajouter ».</li></ol><h3>Si tu as un Android</h3><ol><li>Ouvre l'appli dans Chrome.</li><li>Touche les trois petits points en haut à droite.</li><li>Choisis « Ajouter à l'écran d'accueil » ou « Installer l'application ».</li></ol><div class=\"box\">Et voilà : l'icône t'attend à côté de tes autres applications.</div></div>"
+    }
+   ]
+  },
+  "main": {
+   "t": "Ton portrait",
+   "s": "Son visage, son initiale, son signe et le jour",
+   "items": [
+    {
+     "t": "Son visage",
+     "s": "Regarde le visage avant de lire",
+     "h": "<div class=\"ra\"><p>Ce que tu as entre les mains n'est pas un joli dessin. C'est un visage que tu as déjà vu.</p><p>Alors je te demande une chose : <b>ne cherche personne. Ne passe pas les noms en revue.</b> Regarde le visage, c'est tout. Laisse-le exister un moment.</p><blockquote>Ce que tu reconnais sans réfléchir, c'est ce que tu savais déjà vraiment.</blockquote><p>Si tu ressens quelque chose — un serrement dans la poitrine, un « je sais qui c'est » qui arrive avant le nom — c'est la réponse. Tout ce qui viendra ensuite ne fera qu'y poser une date et un lieu.</p><h3>Trois choses qui se sont imposées d'elles-mêmes</h3><ol><li><b>Le regard n'est pas tout à fait ici.</b> Il te regarde en face, mais une partie de lui regarde quelque chose qui est arrivé. Il traîne une histoire qui ne s'est pas refermée, et tu le remarqueras avant toute autre chose.</li><li><b>La bouche est retenue.</b> Ce n'est pas de la dureté : il a appris tôt qu'en dire trop lui coûtait cher. Avec toi, cette moitié gardée va lui échapper.</li><li><b>La barbe non rasée.</b> Ce n'est pas de la négligence. Cela vient d'une époque où il s'est occupé des autres avant lui-même.</li></ol></div>"
+    },
+    {
+     "t": "L'initiale de son prénom",
+     "s": "Et ce qui n'est pas entré dans le papier",
+     "h": "<div class=\"ra\"><div class=\"card\"><p class=\"k\">Son prénom commence par</p><p class=\"big\">M</p></div><p>La lettre est arrivée clairement ; le prénom entier, non. Cela arrive quand le nom sous lequel tu vas le connaître n'est pas celui de ses papiers : un surnom, son deuxième prénom, la façon dont sa famille l'appelle.</p><div class=\"dk\"><p class=\"k\">Ce qui n'est pas entré dans le papier</p><p><b>Sa voix.</b> Elle est plus grave que ce que son visage te laisse attendre. Quand tu l'entendras, tu la reconnaîtras avant même de te retourner.</p></div></div>"
+    },
+    {
+     "t": "Son signe et le jour",
+     "s": "14 mars 2027",
+     "h": "<div class=\"ra\"><div class=\"card\"><p class=\"k\">Né sous</p><p class=\"lead\" style=\"margin:0\">Scorpion · Eau · Pluton</p></div><div class=\"dk\"><p class=\"k\">Vous vous croisez le</p><p style=\"font-size:28px;font-family:Georgia,serif;margin:0\">14 mars 2027</p><p>La fenêtre s'ouvre entre le 9 et le 19 mars.</p></div><p>Le Scorpion ne se livre pas vite, et il vaut mieux le savoir d'entrée pour ne pas mal lire les premières rencontres. Il va paraître réservé. Il ne l'est pas : il mesure.</p><p>Quand il se montre, il le fait entièrement, et ce délai qui va te rendre anxieuse est, chez lui, la façon de protéger quelque chose qu'il considère déjà important.</p><p>La date exacte est au centre de la fenêtre. Si cela n'arrive pas le 14, c'est tombé un peu avant ou un peu après : cela ne veut pas dire que cela n'arrivera pas.</p><div class=\"box\"><b>Quoi faire ces jours-là</b>Ne change pas ta vie. Change une seule chose : accepte les plans que tu refuserais normalement par fatigue. La rencontre a besoin que tu sois dans un endroit où tu n'avais pas prévu d'être.</div></div>"
+    },
+    {
+     "t": "Où, et pourquoi pas encore",
+     "s": "Ce ne sera pas lors d'un rendez-vous",
+     "h": "<div class=\"ra\"><p>Ni sur une application ni à un dîner organisé pour faire connaissance. Ce sera dans un endroit où vous étiez tous les deux en train de faire autre chose : il y a des gens qui passent, il y a une attente quelque part, et quelqu'un arrive qui vous connaît tous les deux séparément sans savoir qu'il est en train de vous réunir.</p><p>La première conversation portera sur une banalité. Garde-la quand même : dans un an, vous la raconterez comme un film.</p><h3>Ce qui fait le plus mal</h3><p>S'il a déjà croisé ton chemin et qu'il ne s'est rien passé, la première explication qui arrive est la pire : <i>je ne l'ai pas intéressé</i>. Le tirage dit autre chose.</p><p>Il est arrivé dans ta vie à un moment où il ne se sentait pas quelqu'un ayant quelque chose à offrir. Ce n'est pas l'envie qui lui manquait : il lui manquait d'être en état de perdre. Et s'approcher de quelqu'un qui compte vraiment pour toi, c'est s'exposer à perdre.</p><div class=\"dk\"><p class=\"k\">Le détail qui est apparu trois fois</p><p><b>Il s'est retourné.</b> À un moment, tu as continué à marcher et lui s'est retourné pour te regarder. Tu ne l'as jamais su. Ne le garde pas comme un regret : la reconnaissance existe déjà des deux côtés. Ce qui a manqué, c'est le moment.</p></div></div>"
+    },
+    {
+     "t": "Comment tu vas le reconnaître",
+     "s": "Les cinq signes",
+     "h": "<div class=\"ra\"><p>Le portrait est un guide, pas une photographie : il peut avoir quelques années de plus ou la barbe rasée. Cela ne change pas.</p><div class=\"dk\"><p class=\"k\">Le signe qui ne trompe pas</p><p>Tu auras la sensation de <b>reprendre</b> une conversation, pas de la commencer.</p></div><ol><li><b>Sa voix t'arrive avant son visage.</b> Tu vas te tourner vers le son, pas vers l'image.</li><li><b>Il reste silencieux une seconde de trop</b> avant de répondre. Il n'hésite pas : il choisit le mot.</li><li><b>Ses mains sont grandes pour son corps</b> et il les utilise peu en parlant. Quand une main apparaît, c'est que ce qu'il dit lui tient à cœur.</li><li><b>Il soutient ton regard une seconde de plus que toi.</b> Ce n'est pas un défi : il confirme quelque chose.</li><li><b>Il a entre 34 et 38 ans, ou les paraît.</b> Il y a sur son visage une décennie qu'il a vécue d'un coup.</li></ol></div>"
+    },
+    {
+     "t": "D'ici à mars",
+     "s": "Quatre choses, et aucune n'est d'attendre",
+     "h": "<div class=\"ra\"><ol><li><b>Referme ce qui est resté ouvert.</b> Il y a une conversation en suspens avec quelqu'un d'avant. Ce qui est nouveau a besoin que la place soit libre.</li><li><b>Dis oui deux fois de plus par semaine</b> à ce que tu refuses par fatigue. La rencontre a besoin que tu circules.</li><li><b>Regarde le portrait une fois par semaine,</b> pas tous les jours. Le regarder tous les jours en fait un dessin.</li><li><b>Note les rencontres étranges,</b> celles qui te laissent penser plus qu'elles ne le méritent. En mars, cette liste aura du sens.</li></ol><blockquote>La première fois, c'était pour l'enregistrer. La seconde sera pour le reconnaître.</blockquote><div class=\"box\"><b>Ta prochaine étape</b>Ouvre « Mon programme de 21 jours » et fais le Jour 1. Ces quatre choses y sont déjà réparties.</div></div>"
+    }
+   ]
+  },
+  "plan": {
+   "t": "Mon programme de 21 jours",
+   "s": "10 minutes par jour",
+   "items": [
+    {
+     "t": "Comment fonctionne le programme",
+     "s": "Comment fonctionne le programme",
+     "h": "<div class=\"ra\"><p class=\"lead\">Une petite chose par jour. Avec ton carnet à côté et sans te presser.</p><div class=\"card\"><b>Semaine 1 · Lâcher</b><br>Tu refermes ce qui est resté ouvert pour faire de la place.</div><div class=\"card\"><b>Semaine 2 · S'ouvrir</b><br>Tu recommences à sortir et à vivre ta vie.</div><div class=\"card\"><b>Semaine 3 · Reconnaître</b><br>Tu apprends à regarder, à écouter et à ne pas te précipiter.</div><h3>Si tu sautes un jour</h3><p>Ce n'est pas grave et tu ne repars pas de zéro. Continue avec celui où tu en es. Un jour à la fois : si tu en fais trois d'un coup, aucun ne te reste.</p><div class=\"box\">À la fin de chaque jour, touche « Fait » : comme ça, tu vois tout le chemin parcouru.</div></div>"
+    },
+    {
+     "t": "Jour 1 · Le regarder une fois",
+     "s": "Le regarder une fois",
+     "h": "<div class=\"ra\"><p class=\"k\">Jour 1 sur 21</p><p class=\"lead\">Aujourd'hui, tu ne fais rien avec le portrait. Tu le regardes, c'est tout.</p><div class=\"card\"><p class=\"k\">Aujourd'hui, fais ceci</p><ol><li>Assieds-toi seule, ton téléphone en silencieux.</li><li>Ouvre « Son visage » et regarde-le deux minutes, sans lire.</li><li>Note dans ton carnet le premier mot qui t'est venu.</li></ol></div><div class=\"dk\"><p class=\"k\">Martine te dit</p><p>Ne le corrige pas. C'est le premier qui compte.</p></div></div>"
+    },
+    {
+     "t": "Jour 2 · La conversation en suspens",
+     "s": "La conversation en suspens",
+     "h": "<div class=\"ra\"><p class=\"k\">Jour 2 sur 21</p><p class=\"lead\">Il y a quelqu'un d'avant avec qui quelque chose est resté non dit. Aujourd'hui, tu lui donnes seulement un nom.</p><div class=\"card\"><p class=\"k\">Aujourd'hui, fais ceci</p><ol><li>Écris le prénom en haut d'une feuille.</li><li>En dessous, complète : « Ce que je ne t'ai jamais dit, c'est… ».</li><li>Plie la feuille et range-la. Tu t'en serviras demain.</li></ol></div><div class=\"dk\"><p class=\"k\">Martine te dit</p><p>Mettre un nom dessus, c'est déjà commencer à lâcher.</p></div><div class=\"box\"><b>À lire aujourd'hui</b>Rituels de clôture émotionnelle · chapitre 1</div></div>"
+    },
+    {
+     "t": "Jour 3 · La lettre qu'on n'envoie pas",
+     "s": "La lettre qu'on n'envoie pas",
+     "h": "<div class=\"ra\"><p class=\"k\">Jour 3 sur 21</p><p class=\"lead\">Reprends la feuille d'hier et écris-la en entier. Tu ne la donneras à personne.</p><div class=\"card\"><p class=\"k\">Aujourd'hui, fais ceci</p><ol><li>Écris 15 minutes sans relire.</li><li>Termine par : « À partir d'aujourd'hui, je lâche… ».</li><li>Glisse-la dans une enveloppe. Ne l'envoie pas par message.</li></ol></div><div class=\"dk\"><p class=\"k\">Martine te dit</p><p>La lettre n'est pas pour lui. Elle est pour toi.</p></div><div class=\"box\"><b>À lire aujourd'hui</b>Rituels de clôture émotionnelle · chapitre 3</div></div>"
+    },
+    {
+     "t": "Jour 4 · Ce qui a été et ce qui n'a pas été",
+     "s": "Ce qui a été et ce qui n'a pas été",
+     "h": "<div class=\"ra\"><p class=\"k\">Jour 4 sur 21</p><p class=\"lead\">Aujourd'hui, tu regardes cette histoire avec des faits, pas avec l'envie.</p><div class=\"card\"><p class=\"k\">Aujourd'hui, fais ceci</p><ol><li>Divise la feuille en deux : « Ce qui a été » et « Ce qui n'a pas été ».</li><li>N'écris que des choses qui se sont vraiment passées.</li><li>Lis-les à voix haute une seule fois.</li></ol></div><div class=\"dk\"><p class=\"k\">Martine te dit</p><p>Les faits font moins mal que les ruminations.</p></div><div class=\"box\"><b>À lire aujourd'hui</b>Rituels de clôture émotionnelle · chapitre 2</div></div>"
+    },
+    {
+     "t": "Jour 5 · La culpabilité qui n'est pas la tienne",
+     "s": "La culpabilité qui n'est pas la tienne",
+     "h": "<div class=\"ra\"><p class=\"k\">Jour 5 sur 21</p><p class=\"lead\">Nous portons toutes quelque chose qui ne nous revenait pas.</p><div class=\"card\"><p class=\"k\">Aujourd'hui, fais ceci</p><ol><li>Écris une culpabilité que tu traînes depuis longtemps.</li><li>À côté, note quelle part était la tienne et laquelle ne l'était pas.</li><li>Barre celle qui ne l'était pas.</li></ol></div><div class=\"dk\"><p class=\"k\">Martine te dit</p><p>Ce n'est pas à toi de payer pour ce qu'un autre a fait.</p></div><div class=\"box\"><b>À lire aujourd'hui</b>Lettres pour revenir à toi · chapitre 2</div></div>"
+    },
+    {
+     "t": "Jour 6 · Faire de la place chez toi",
+     "s": "Faire de la place chez toi",
+     "h": "<div class=\"ra\"><p class=\"k\">Jour 6 sur 21</p><p class=\"lead\">Ce qui est nouveau a besoin d'une place libre, et c'est vrai aussi au sens propre.</p><div class=\"card\"><p class=\"k\">Aujourd'hui, fais ceci</p><ol><li>Choisis un tiroir ou une table de chevet.</li><li>Sors une seule chose qui te lie à une vieille histoire.</li><li>Nettoie cet endroit et laisse-le vide.</li></ol></div><div class=\"dk\"><p class=\"k\">Martine te dit</p><p>Ne le remplis pas. Laisse le vide.</p></div></div>"
+    },
+    {
+     "t": "Jour 7 · Repos et révision",
+     "s": "Repos et révision",
+     "h": "<div class=\"ra\"><p class=\"k\">Jour 7 sur 21</p><p class=\"lead\">Tu as fini la première semaine. Pas de nouvelle tâche aujourd'hui.</p><div class=\"card\"><p class=\"k\">Aujourd'hui, fais ceci</p><ol><li>Relis ce que tu as écrit du jour 1 au jour 6.</li><li>Souligne la phrase qui t'a le plus touchée.</li><li>Regarde ton portrait à nouveau, deux minutes.</li></ol></div><div class=\"dk\"><p class=\"k\">Martine te dit</p><p>Vois si aujourd'hui tu remarques quelque chose que tu n'avais pas vu le premier jour.</p></div></div>"
+    },
+    {
+     "t": "Jour 8 · Le premier oui",
+     "s": "Le premier oui",
+     "h": "<div class=\"ra\"><p class=\"k\">Jour 8 sur 21</p><p class=\"lead\">Cette semaine, tu sors et tu circules. On commence petit.</p><div class=\"card\"><p class=\"k\">Aujourd'hui, fais ceci</p><ol><li>Pense à un plan que tu refusais par fatigue.</li><li>Dis oui aujourd'hui, par message, sans trop réfléchir.</li><li>Note avec qui et quand.</li></ol></div><div class=\"dk\"><p class=\"k\">Martine te dit</p><p>La rencontre a besoin que tu sois quelque part.</p></div></div>"
+    },
+    {
+     "t": "Jour 9 · Ce dont tu as besoin",
+     "s": "Ce dont tu as besoin",
+     "h": "<div class=\"ra\"><p class=\"k\">Jour 9 sur 21</p><p class=\"lead\">Avant de regarder un autre, regarde-toi.</p><div class=\"card\"><p class=\"k\">Aujourd'hui, fais ceci</p><ol><li>Écris trois choses dont tu as besoin dans une relation.</li><li>Écris-en trois que tu n'accepteras plus.</li><li>Colle la liste à un endroit où tu la vois.</li></ol></div><div class=\"dk\"><p class=\"k\">Martine te dit</p><p>Ce n'est pas trop demander. C'est savoir.</p></div><div class=\"box\"><b>À lire aujourd'hui</b>Checklist de la vraie connexion · chapitre 1</div></div>"
+    },
+    {
+     "t": "Jour 10 · Changer de chemin",
+     "s": "Changer de chemin",
+     "h": "<div class=\"ra\"><p class=\"k\">Jour 10 sur 21</p><p class=\"lead\">Aujourd'hui, tu fais quelque chose d'habituel autrement.</p><div class=\"card\"><p class=\"k\">Aujourd'hui, fais ceci</p><ol><li>Prends une autre rue, un autre horaire ou un autre commerce.</li><li>Range ton téléphone pendant ce moment-là.</li><li>Regarde les visages. Ne cherche pas : regarde.</li></ol></div><div class=\"dk\"><p class=\"k\">Martine te dit</p><p>Ce sera là où vous étiez tous les deux en train de faire autre chose.</p></div></div>"
+    },
+    {
+     "t": "Jour 11 · Ta carte des rencontres",
+     "s": "Ta carte des rencontres",
+     "h": "<div class=\"ra\"><p class=\"k\">Jour 11 sur 21</p><p class=\"lead\">Quelqu'un vous connaît tous les deux séparément. Aujourd'hui, tu réfléchis à qui ça pourrait être.</p><div class=\"card\"><p class=\"k\">Aujourd'hui, fais ceci</p><ol><li>Note cinq personnes qui connaissent beaucoup de monde.</li><li>Écris à l'une d'elles, juste pour prendre de ses nouvelles.</li><li>Ne lui parle pas encore du portrait.</li></ol></div><div class=\"dk\"><p class=\"k\">Martine te dit</p><p>Ne demande à personne de te présenter qui que ce soit. Redeviens présente.</p></div></div>"
+    },
+    {
+     "t": "Jour 12 · Apaiser l'anxiété",
+     "s": "Apaiser l'anxiété",
+     "h": "<div class=\"ra\"><p class=\"k\">Jour 12 sur 21</p><p class=\"lead\">Si aujourd'hui le « et si ça n'arrivait pas ? » t'a rattrapée, celui-ci est pour toi.</p><div class=\"card\"><p class=\"k\">Aujourd'hui, fais ceci</p><ol><li>Inspire sur 4, expire sur 6. Dix fois.</li><li>Écris la question qui te serre le cœur.</li><li>À côté, écris ce dont tu as besoin en ce moment.</li></ol></div><div class=\"dk\"><p class=\"k\">Martine te dit</p><p>La question est le véhicule. Le besoin, c'est ce qui est réel.</p></div><div class=\"box\"><b>À lire aujourd'hui</b>Lettres pour revenir à toi · chapitre 3</div></div>"
+    },
+    {
+     "t": "Jour 13 · Quelque chose rien que pour toi",
+     "s": "Quelque chose rien que pour toi",
+     "h": "<div class=\"ra\"><p class=\"k\">Jour 13 sur 21</p><p class=\"lead\">Pas pour lui plaire. Pour revenir à toi.</p><div class=\"card\"><p class=\"k\">Aujourd'hui, fais ceci</p><ol><li>Choisis une chose qui te faisait du bien et que tu as arrêtée.</li><li>Consacre-lui une demi-heure aujourd'hui.</li><li>Note comment tu t'es sentie après.</li></ol></div><div class=\"dk\"><p class=\"k\">Martine te dit</p><p>Une femme qui vit sa vie, ça se voit de loin.</p></div><div class=\"box\"><b>À lire aujourd'hui</b>Lettres pour revenir à toi · chapitre 4</div></div>"
+    },
+    {
+     "t": "Jour 14 · Le deuxième oui",
+     "s": "Le deuxième oui",
+     "h": "<div class=\"ra\"><p class=\"k\">Jour 14 sur 21</p><p class=\"lead\">Tu fermes la semaine en disant oui une fois de plus.</p><div class=\"card\"><p class=\"k\">Aujourd'hui, fais ceci</p><ol><li>Accepte ou propose un plan simple : un café, une promenade.</li><li>Regarde ton portrait, deux minutes.</li><li>Note s'il y a eu une rencontre étrange.</li></ol></div><div class=\"dk\"><p class=\"k\">Martine te dit</p><p>Les étranges, ce sont celles qui te font trop réfléchir.</p></div></div>"
+    },
+    {
+     "t": "Jour 15 · Exercer ton oreille",
+     "s": "Exercer ton oreille",
+     "h": "<div class=\"ra\"><p class=\"k\">Jour 15 sur 21</p><p class=\"lead\">Sa voix t'arrive avant son visage. Cette semaine, tu apprends à reconnaître.</p><div class=\"card\"><p class=\"k\">Aujourd'hui, fais ceci</p><ol><li>Relis « Comment tu vas le reconnaître ».</li><li>Aujourd'hui, dans la rue, écoute les voix sans te retourner.</li><li>Note si l'une d'elles t'a fait ressentir quelque chose.</li></ol></div><div class=\"dk\"><p class=\"k\">Martine te dit</p><p>Plus grave que ce que son visage te laisse attendre.</p></div></div>"
+    },
+    {
+     "t": "Jour 16 · Les mots et les actes",
+     "s": "Les mots et les actes",
+     "h": "<div class=\"ra\"><p class=\"k\">Jour 16 sur 21</p><p class=\"lead\">Pour ne pas confondre enthousiasme et cohérence.</p><div class=\"card\"><p class=\"k\">Aujourd'hui, fais ceci</p><ol><li>Pense à quelqu'un que tu as rencontré.</li><li>Écris ce qu'il a dit et ce qu'il a fait, en deux colonnes.</li><li>Vois si ça concorde.</li></ol></div><div class=\"dk\"><p class=\"k\">Martine te dit</p><p>La cohérence se mesure dans le temps.</p></div><div class=\"box\"><b>À lire aujourd'hui</b>Checklist de la vraie connexion · chapitre 2</div></div>"
+    },
+    {
+     "t": "Jour 17 · Le respect, c'est la base",
+     "s": "Le respect, c'est la base",
+     "h": "<div class=\"ra\"><p class=\"k\">Jour 17 sur 21</p><p class=\"lead\">Qu'il ressemble ou non au portrait, ça ne se négocie pas.</p><div class=\"card\"><p class=\"k\">Aujourd'hui, fais ceci</p><ol><li>Lis le chapitre sur le respect.</li><li>Écris trois de tes limites, chacune en une phrase courte.</li><li>Entraîne-toi à en dire une à voix haute.</li></ol></div><div class=\"dk\"><p class=\"k\">Martine te dit</p><p>S'il ne te traite pas avec soin, qui qu'il soit, il n'est pas pour toi.</p></div><div class=\"box\"><b>À lire aujourd'hui</b>Checklist de la vraie connexion · chapitre 3</div></div>"
+    },
+    {
+     "t": "Jour 18 · Ne pas courir, ne pas disparaître",
+     "s": "Ne pas courir, ne pas disparaître",
+     "h": "<div class=\"ra\"><p class=\"k\">Jour 18 sur 21</p><p class=\"lead\">Il va paraître réservé. Aujourd'hui, tu apprends à ne pas le presser.</p><div class=\"card\"><p class=\"k\">Aujourd'hui, fais ceci</p><ol><li>Pense à ce que tu fais quand quelqu'un tarde à répondre.</li><li>Écris ce que tu feras la prochaine fois à la place.</li><li>Enregistre-le dans les notes de ton téléphone.</li></ol></div><div class=\"dk\"><p class=\"k\">Martine te dit</p><p>Il mesure. Laisse-le mesurer.</p></div><div class=\"box\"><b>À lire aujourd'hui</b>Checklist de la vraie connexion · chapitre 4</div></div>"
+    },
+    {
+     "t": "Jour 19 · La lettre à celui qui vient",
+     "s": "La lettre à celui qui vient",
+     "h": "<div class=\"ra\"><p class=\"k\">Jour 19 sur 21</p><p class=\"lead\">Aujourd'hui, tu écris vers l'avant.</p><div class=\"card\"><p class=\"k\">Aujourd'hui, fais ceci</p><ol><li>Commence par : « Quand je suis avec toi, je me sens… ».</li><li>Écris-la au présent, comme si c'était déjà là.</li><li>Range-la dans le tiroir que tu as vidé le jour 6.</li></ol></div><div class=\"dk\"><p class=\"k\">Martine te dit</p><p>Ne décris pas comment il est. Décris comment tu te sens.</p></div><div class=\"box\"><b>À lire aujourd'hui</b>Lettres pour revenir à toi · chapitre 5</div></div>"
+    },
+    {
+     "t": "Jour 20 · La liste des rencontres étranges",
+     "s": "La liste des rencontres étranges",
+     "h": "<div class=\"ra\"><p class=\"k\">Jour 20 sur 21</p><p class=\"lead\">Tu rassembles toutes les rencontres que tu as notées.</p><div class=\"card\"><p class=\"k\">Aujourd'hui, fais ceci</p><ol><li>Relis tout ton carnet.</li><li>Souligne les prénoms, les lieux ou les phrases qui reviennent.</li><li>Recopie-les au propre sur une seule feuille.</li></ol></div><div class=\"dk\"><p class=\"k\">Martine te dit</p><p>En mars, cette liste aura du sens.</p></div></div>"
+    },
+    {
+     "t": "Jour 21 · Prête pour mars",
+     "s": "Prête pour mars",
+     "h": "<div class=\"ra\"><p class=\"k\">Jour 21 sur 21</p><p class=\"lead\">Tu y es arrivée. Et tu n'es pas arrivée comme tu étais au départ.</p><div class=\"card\"><p class=\"k\">Aujourd'hui, fais ceci</p><ol><li>Regarde ton portrait et écris le mot qui te vient aujourd'hui.</li><li>Compare-le avec celui du jour 1.</li><li>Note la fenêtre dans ton agenda : du 9 au 19 mars.</li></ol></div><div class=\"dk\"><p class=\"k\">Martine te dit</p><p>À partir de maintenant : le portrait une fois par semaine et deux oui par semaine.</p></div><div class=\"box\"><b>À lire aujourd'hui</b>Rituels de clôture émotionnelle · chapitre 5</div></div>"
+    }
+   ]
+  },
+  "help": {
+   "t": "Aide",
+   "s": "Questions fréquentes",
+   "items": [
+    {
+     "t": "Questions fréquentes",
+     "s": "Ce qu'on me demande le plus",
+     "h": "<div class=\"ra\"><details><summary>Vais-je recevoir quelque chose chez moi ?</summary><p>Non. Ton achat est numérique, et c'est cette application. Tout se lit ici, et chaque livre a aussi son PDF à télécharger.</p></details><details><summary>Comment je reviens dans l'appli ?</summary><p>Avec le même e-mail que celui utilisé pour l'achat. Si tu as enregistré l'appli sur ton téléphone, tu touches l'icône et c'est bon.</p></details><details><summary>Et si je ne le reconnais pas à son visage ?</summary><p>Le portrait est un guide, pas une photographie. Il peut avoir quelques années de plus ou la barbe rasée. Fie-toi aux cinq signes.</p></details><details><summary>Et si mars arrive et qu'il ne se passe rien ?</summary><p>La date est le centre d'une fenêtre, pas un rendez-vous. C'est une lecture symbolique : elle oriente, elle ne garantit pas. Continue de sortir et relis ton carnet.</p></details><details><summary>J'ai sauté un jour du programme, je recommence ?</summary><p>Non. Continue avec le jour où tu en es.</p></details><details><summary>J'ai acheté quelque chose dans la Boutique, où est-ce ?</summary><p>Ça t'arrive en quelques minutes à l'e-mail que tu as indiqué au paiement. Si tu ne le vois pas, regarde dans les spams ou dans Promotions.</p></details><details><summary>Comment demander de l'aide ?</summary><p>Réponds à l'e-mail que tu as reçu avec ton achat et on te répondra par là.</p></details></div>"
+    },
+    {
+     "t": "Avant d'aller plus loin",
+     "s": "À quoi ça sert et à quoi ça ne sert pas",
+     "h": "<div class=\"ra\"><p>Cette application est un contenu numérique de tarot et de lecture symbolique, à des fins de divertissement et de bien-être. Elle ne remplace pas une aide professionnelle et ne promet pas de résultats.</p><div class=\"box\"><b>Si tu traverses une situation difficile</b>Si quelqu'un te maltraite, te contrôle ou te fait peur, ce n'est pas de l'amour. Si tu es en danger, appelle le numéro d'urgence de ton pays ou une ligne d'aide contre les violences.</div></div>"
+    }
+   ]
+  }
+ }
+}

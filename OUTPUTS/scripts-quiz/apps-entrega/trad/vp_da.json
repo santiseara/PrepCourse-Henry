@@ -1,0 +1,89 @@
+{
+ "L": {
+  "back": "Tilbage",
+  "hello": "Hej, jeg er Elias Kjær",
+  "your_purchase": "Dit køb",
+  "purchase_text": "Det, du ser nu, <b>er dit produkt</b>. Dit Kort over Tidligere Liv, Det Karmiske Udligningsritual og dine gaver ligger her. Du får ikke noget tilsendt med mail eller med posten.",
+  "chip1": "100 % digitalt",
+  "chip2": "Læses på mobilen",
+  "chip3": "For altid",
+  "btn_main": "Åbn mit kort",
+  "btn_save": "Gem på min mobil",
+  "hero_kicker": "Dine tidligere liv",
+  "hero_title": "Dit kort er klar",
+  "hero_btn": "Begynd at læse",
+  "plan_kicker": "Dit kort · trin for trin",
+  "day_short": "DEL",
+  "plan_continue": "Fortsæt med del {n}",
+  "plan_start": "Begynd med Elias' første kapitel",
+  "all_about": "",
+  "extras_kicker": "Tilvalg",
+  "extras_title": "Til at lukke flere regninger",
+  "extras_sub": "Hvis du vil et skridt videre.",
+  "gifts_title": "Dine gaver",
+  "gifts_sub": "Til når du har brug for dem",
+  "nav_home": "Hjem",
+  "nav_plan": "Mit kort",
+  "nav_gifts": "Gaver",
+  "nav_shop": "Butik",
+  "nav_help": "Hjælp",
+  "of_done": "af {n} læst",
+  "day": "Del",
+  "read_first": "Læs dette først",
+  "read_of": "{a} af {b} læst",
+  "chapter": "Kapitel",
+  "save_pdf": "Gem som PDF",
+  "shop_title": "Elias Kjærs butik",
+  "shop_sub": "Hver af dem betales kun én gang og kommer på mail.",
+  "done": "Læst",
+  "mark_done": "Markér som læst",
+  "next": "Næste",
+  "sheet_q": "Vil du føje den til dit kort?",
+  "one_payment": "Én enkelt betaling. Du får den på mail.",
+  "buy": "Køb nu",
+  "secure": "Sikker betaling · 30 dages garanti",
+  "already": "Har du allerede købt den? Find den i den mail, du brugte, da du betalte.",
+  "no_thanks": "Nej tak",
+  "listen": "Lyt til den i aften, når du er gået i seng, med høretelefoner og lyset slukket.",
+  "audio_title": "Lyt til lydfilen"
+ },
+ "mods": {
+  "start": {
+   "t": "Start her",
+   "s": "2 minutter",
+   "items": [
+    {
+     "t": "Dit køb",
+     "s": "Hvad du har købt, og hvor det er",
+     "h": "<div class=\"ra\"><p class=\"lead\">Alt, hvad du har købt, ligger i denne app. Gem linket, og kom tilbage, når du vil: Den er din for altid.</p><h3>Hvad der ligger her</h3><ul class=\"ck\"><li><b>Dit Kort over Tidligere Liv</b>: dit karmiske tal, navnet fra et andet liv, portrættet af den, du var, den karmiske regning, der stadig kræver ind hos dig i dag (i pengene, i kærligheden, i kroppen eller i din indre ro), og hvad der sker, når regningen er betalt.</li><li><b>Det Karmiske Udligningsritual</b>: hele ritualet, forklaret trin for trin.</li><li><b>Dine tre gaver</b>, under fanen Gaver.</li></ul><div class=\"box\"><b>Vigtigt</b>Det er et 100 % digitalt produkt. Du får ikke noget tilsendt med mail eller med posten: Det, du ser her, er det, du har købt.</div></div>"
+    },
+    {
+     "t": "Hvor du skal begynde",
+     "s": "Den rækkefølge, Elias anbefaler",
+     "h": "<div class=\"ra\"><p class=\"lead\">Du behøver ikke læse det hele i dag. Følg denne rækkefølge, og tag det i dit eget tempo.</p><ul><li><b>I dag:</b> Læs Elias' første kapitel, og find dit karmiske tal (kapitel 2 og 3 i dit kort).</li><li><b>Bagefter:</b> Læs om navnet fra et andet liv og portrættet af den, du var, og derefter kun den karmiske regning, der passer til dit område, i ro og mag.</li><li><b>I aften:</b> Lyt til Roen den Første Nat under fanen Gaver.</li><li><b>De næste dage:</b> Skriv de tegn ned, der dukker op. Kapitlet “Når regningen er betalt” sidst i kortet viser dig, hvad du skal holde øje med.</li></ul><div class=\"box\"><b>Et råd</b>Hold fast i det, der rører noget i dig, når du læser det. Hvis et navn eller et billede vækker genklang i dig, er der en grund til det.</div></div>"
+    },
+    {
+     "t": "Gem appen på din mobil",
+     "s": "Så den altid er ét tryk væk",
+     "h": "<div class=\"ra\"><p class=\"lead\">Gem den, som om det var en app, så har du den altid ved hånden uden at lede efter mailen.</p><h3>På iPhone (Safari)</h3><ul><li>Tryk på del-knappen (firkanten med pilen opad).</li><li>Vælg “Føj til hjemmeskærm”.</li><li>Tryk på “Tilføj”.</li></ul><h3>På Android (Chrome)</h3><ul><li>Tryk på de tre prikker øverst til højre.</li><li>Vælg “Føj til startskærm” eller “Installer app”.</li><li>Bekræft.</li></ul><p>Færdig: Nu har du et ikon på mobilen, der åbner dit kort direkte.</p></div>"
+    }
+   ]
+  },
+  "help": {
+   "t": "Hjælp",
+   "s": "Ofte stillede spørgsmål",
+   "items": [
+    {
+     "t": "Ofte stillede spørgsmål",
+     "s": "",
+     "h": "<div class=\"ra\"><h3>Får jeg noget tilsendt med posten?</h3><p>Nej. Det er et 100 % digitalt produkt: Alt ligger i denne app.</p><h3>Hvordan finder jeg mit karmiske tal?</h3><p>Det er forklaret i kapitel 2 og 3 i dit kort. Du skal bruge dit fulde navn og din fødselsdato, de samme oplysninger, som du brugte til din læsning.</p><h3>Jeg kan ikke genkende mig selv i min regning. Hvad gør jeg?</h3><p>Tjek i ro og mag, at du har brugt dit fulde navn og den rigtige fødselsdato: Én fejl ændrer tallet. Hvis det stadig passer, så læs kapitlet om den karmiske regning i dit område igen: Næsten altid viser det sig dér.</p><h3>Hvornår vil jeg mærke noget?</h3><p>Alle har deres eget tempo. Læs kapitlet “Når regningen er betalt” sidst i kortet, og skriv alt ned, der ændrer sig, også selvom det virker småt.</p><h3>Jeg har købt noget i butikken. Hvor er det?</h3><p>Det kommer til den mail, du brugte, da du betalte. Hvis du ikke kan se det, så tjek spam og kampagner.</p><h3>Kan jeg få pengene tilbage?</h3><p>Ja. Du har 30 dages garanti: Svar på kvitteringsmailen, så får du pengene tilbage, uden spørgsmål.</p></div>"
+    },
+    {
+     "t": "Før du går videre",
+     "s": "",
+     "h": "<div class=\"ra\"><p>Dette materiale er åndelig vejledning og underholdning. Det erstatter ikke lægelig, psykologisk, juridisk eller økonomisk rådgivning og lover ingen resultater.</p><div class=\"box\"><b>Hvis du står i en svær situation</b>Hvis du er i fare eller har det meget svært, så ring til dit lands alarmnummer, eller søg hjælp hos en fagperson.</div></div>"
+    }
+   ]
+  }
+ }
+}

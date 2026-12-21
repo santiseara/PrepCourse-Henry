@@ -40,6 +40,21 @@
 - Precios de la app y de las cabeceras del checkout pasados a los de antes ($ 23.990 / 32.990 / 15.990 / 16.990). Para cambiar sólo precios se reemplaza el texto en la página guardada (no hace falta volver a mapear las fotos).
 - Próximo: la misma app en un área por idioma para cada tienda de Retrato y Vidas Pasadas (espera la lista de idiomas de Santiago); pospagos y precios iguales a los del embudo de cada tienda, moneda local en la app y US$ en el checkout.
 
+## Las 25 apps por idioma (21/12/2026)
+Una área de Impul por cada tienda de Retrato y de Vidas Pasadas que ya existe (los idiomas de las tiendas; los de hebreo quedan afuera). Cada una:
+- Área `<tienda>-app.impultienda.ar`, creada como «Área de miembros» en el idioma de la tienda, cobro en USD (no se usa: la app es la landing).
+- La app pegada en «Landing de venta» (sin login) y su link en «Link de descarga externa» del producto principal de la tienda.
+- Bloque «HTML personalizado» en «Arriba del checkout»: en cada pospago muestra su tapa, título, texto corto y precio, y oculta el banner (`img.block-image`). El checkout del principal no cambia.
+- Precios iguales a los del embudo: Retrato y Vidas Pasadas fuera de AR = US$ 59,90 / 39,90 / 20,90 / 59,90 en el orden del embudo. Vidas Pasadas AR en pesos (Elías $ 13.990 · Don Salim $ 23.990 · Cuenta $ 32.990 · Corte $ 16.990). Moneda de la app = la del checkout (US$), así no hay diferencias.
+- Retrato: Empezá acá, Tu retrato, plan de 21 días, los 3 libros regalo de la tienda (sacados de sus PDF), Tienda y Ayuda. Vidas Pasadas: Empezá acá, el Mapa (sacado del PDF principal), los regalos (el audio, cuando la tienda lo tiene como archivo, se escucha en la app) , Tienda y Ayuda.
+- Pospagos arriba de «Tus regalos» en el inicio.
+
+Áreas: portrait-of-love, le-portrait-de-l-amour, a-szerelem-portreja, portret-milosci, o-retrato-do-amor, portret-lasky, portretlasky, portretat-na-lyubovta, kjaerlighetens-portrett, kaerlighedsportraettet, karleksportrattet, to-portreto-tis-agapis, liefdesportret (Retrato); tu-vida-pasada, ta-vie-anterieure, elozo-eletek-terkep, minule-zivoty, tvoj-minuly-zivot, minali-zhivoti, ditt-tidligere-liv, tidligere-liv, tidigare-liv, vieti-trecute, vite-passate1, vorige-levens (Vidas Pasadas) — todas con sufijo `-app`.
+
+Motor: `OUTPUTS/scripts-quiz/apps-entrega/` (desarmar.py, bonos_gen.py + libro_angosto.py para los PDF, pack_ret.py / pack_vp.py, generar.py + app.js, checkout_gen.py). Para actualizar una app: rearmar el pack y volver a pegar la landing.
+
+Ojo: en Vidas Pasadas IT, RO, NL, DA y SV el PDF principal es otro libro (guía de 10-11 capítulos, sin los nueve registros); los textos de ayuda de esas apps remiten a sus capítulos reales.
+
 ## Lo aprendido de la plataforma
 - El contenido **Texto** acepta HTML con `<style>`, `<details>`, botones e imágenes: así se copia el diseño. La portada de cada contenido se muestra entera adentro.
 - Los **productos de acceso** propios del área cobran sólo en **USD** y necesitan Impul Pay o Stripe conectado ahí. Por eso se usaron los checkouts de la tienda AR. Con productos de acceso, la compra se desbloquearía sola dentro de la app.

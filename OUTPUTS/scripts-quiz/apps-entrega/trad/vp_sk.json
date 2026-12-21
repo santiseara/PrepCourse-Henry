@@ -1,0 +1,89 @@
+{
+ "L": {
+  "back": "Späť",
+  "hello": "Ahoj, som Eliáš",
+  "your_purchase": "Tvoj nákup",
+  "purchase_text": "To, čo práve vidíš, <b>je tvoj produkt</b>. Tvoja Mapa minulých životov, Rituál karmického vyrovnania a tvoje darčeky sú tu vnútri. Nič ti nepríde poštou ani domov.",
+  "chip1": "100 % digitálne",
+  "chip2": "Číta sa v mobile",
+  "chip3": "Navždy",
+  "btn_main": "Otvoriť moju Mapu",
+  "btn_save": "Uložiť do mobilu",
+  "hero_kicker": "Tvoj karmický záznam",
+  "hero_title": "Tvoja Mapa je pripravená",
+  "hero_btn": "Začať čítať",
+  "plan_kicker": "Tvoja Mapa · krok za krokom",
+  "day_short": "ČASŤ",
+  "plan_continue": "Pokračuj časťou {n}",
+  "plan_start": "Začni listom od Eliáša",
+  "all_about": "",
+  "extras_kicker": "Doplnky",
+  "extras_title": "Na uzavretie ďalších dlhov",
+  "extras_sub": "Ak chceš ísť o krok ďalej.",
+  "gifts_title": "Tvoje darčeky",
+  "gifts_sub": "Na chvíle, keď ich budeš potrebovať",
+  "nav_home": "Domov",
+  "nav_plan": "Moja Mapa",
+  "nav_gifts": "Darčeky",
+  "nav_shop": "Obchod",
+  "nav_help": "Pomoc",
+  "of_done": "z {n} prečítaných",
+  "day": "Časť",
+  "read_first": "Najskôr si prečítaj toto",
+  "read_of": "{a} z {b} prečítaných",
+  "chapter": "Kapitola",
+  "save_pdf": "Uložiť ako PDF",
+  "shop_title": "Eliášov obchod",
+  "shop_sub": "Každý sa platí len raz a príde ti na e-mail.",
+  "done": "Prečítané",
+  "mark_done": "Označiť ako prečítané",
+  "next": "Ďalej",
+  "sheet_q": "Pridáš si to k svojej Mape?",
+  "one_payment": "Jediná platba. Príde ti na e-mail.",
+  "buy": "Kúpiť teraz",
+  "secure": "Bezpečná platba · 30-dňová záruka",
+  "already": "Už to máš? Nájdeš to v e-maile zadanom pri platbe.",
+  "no_thanks": "Nie, ďakujem",
+  "listen": "Vypočuj si ho dnes večer v ľahu, so slúchadlami a so zhasnutým svetlom.",
+  "audio_title": "Vypočuť audio"
+ },
+ "mods": {
+  "start": {
+   "t": "Začni tu",
+   "s": "2 minúty",
+   "items": [
+    {
+     "t": "Tvoj nákup",
+     "s": "Čo máš a kde to nájdeš",
+     "h": "<div class=\"ra\"><p class=\"lead\">Všetko z tvojho nákupu je v tejto aplikácii. Ulož si odkaz a vracaj sa, kedykoľvek budeš chcieť: je tvoja navždy.</p><h3>Čo je vnútri</h3><ul class=\"ck\"><li><b>Tvoja Mapa minulých životov</b>: ako nájsť svoje tri čísla, deväť záznamov (kým si v tom živote, aké nesieš meno, aký dlh zostal otvorený a kde sa ozýva dnes) a čo čakať po vyrovnaní.</li><li><b>Rituál karmického vyrovnania</b>: tri kroky, vysvetlené jeden po druhom.</li><li><b>Tvoje tri darčeky</b>, v záložke Darčeky.</li></ul><div class=\"box\"><b>Dôležité</b>Je to 100 % digitálny produkt. Nič ti nepríde poštou ani domov: to, čo vidíš tu, je celý tvoj nákup.</div></div>"
+    },
+    {
+     "t": "Kde začať",
+     "s": "Poradie, ktoré odporúča Eliáš",
+     "h": "<div class=\"ra\"><p class=\"lead\">Nemusíš čítať všetko dnes. Drž sa tohto poradia a postupuj svojím tempom.</p><ul><li><b>Dnes:</b> prečítaj si list od Eliáša a nájdi svoje tri čísla (Krok 1 v Mape).</li><li><b>Potom:</b> vyhľadaj svoje karmické číslo medzi deviatimi záznamami a v pokoji si prečítaj len ten svoj.</li><li><b>Dnes večer:</b> vypočuj si Úľavu prvej noci v záložke Darčeky.</li><li><b>V ďalších dňoch:</b> zapisuj si znamenia, ktoré sa objavia. Na konci Mapy na to máš miesto.</li></ul><div class=\"box\"><b>Jedna rada</b>Drž sa toho, čo sa ťa pri čítaní dotkne vnútri. Ak s tebou nejaké meno alebo scéna rezonuje, má to svoj dôvod.</div></div>"
+    },
+    {
+     "t": "Ulož si aplikáciu do mobilu",
+     "s": "Nech je na jedno ťuknutie",
+     "h": "<div class=\"ra\"><p class=\"lead\">Ulož si ju ako aplikáciu a budeš ju mať vždy poruke, bez hľadania e-mailu.</p><h3>Na iPhone (Safari)</h3><ul><li>Ťukni na tlačidlo zdieľania (štvorček so šípkou nahor).</li><li>Vyber „Pridať na plochu“.</li><li>Ťukni na „Pridať“.</li></ul><h3>Na Androide (Chrome)</h3><ul><li>Ťukni na tri bodky vpravo hore.</li><li>Vyber „Pridať na plochu“ alebo „Inštalovať aplikáciu“.</li><li>Potvrď.</li></ul><p>Hotovo: v mobile ti zostane ikona, ktorá otvorí priamo tvoju Mapu.</p></div>"
+    }
+   ]
+  },
+  "help": {
+   "t": "Pomoc",
+   "s": "Časté otázky",
+   "items": [
+    {
+     "t": "Časté otázky",
+     "s": "",
+     "h": "<div class=\"ra\"><h3>Príde mi niečo domov?</h3><p>Nie. Je to 100 % digitálny produkt: všetko je v tejto aplikácii.</p><h3>Ako nájdem svoje karmické číslo?</h3><p>Je to vysvetlené v Kroku 1 v Mape. Potrebuješ svoj dátum narodenia a svoje meno, tie isté údaje ako v teste.</p><h3>Nespoznávam sa vo svojom zázname, čo mám robiť?</h3><p>Spočítaj to znova v pokoji: chyba v jednom súčte zmení číslo. Ak vyjde rovnaké, prečítaj si znova časť „Kde sa ozýva dnes“: takmer vždy sa to ukáže tam.</p><h3>Kedy niečo spozorujem?</h3><p>Každý má svoje tempo. Pozri si časť „Po vyrovnaní“ na konci Mapy a zapisuj si všetko, čo sa zmení, aj keď sa to zdá malé.</p><h3>Kde nájdem nákup z obchodu?</h3><p>Príde ti na e-mail zadaný pri platbe. Ak ho nevidíš, skontroluj spam a priečinok s propagačnými e-mailmi.</p><h3>Môžem požiadať o vrátenie peňazí?</h3><p>Áno. Máš 30-dňovú záruku: odpovedz na e-mail s potvrdením nákupu a vrátime ti peniaze, bez otázok.</p></div>"
+    },
+    {
+     "t": "Skôr než budeš pokračovať",
+     "s": "",
+     "h": "<div class=\"ra\"><p>Tento materiál má duchovnú a zábavnú povahu. Nenahrádza lekárske, psychologické, právne ani finančné poradenstvo a nesľubuje žiadne výsledky.</p><div class=\"box\"><b>Ak prechádzaš ťažkou situáciou</b>Ak si v nebezpečenstve alebo prežívaš veľmi ťažké chvíle, zavolaj na číslo tiesňového volania vo svojej krajine alebo požiadaj o pomoc odborníka.</div></div>"
+    }
+   ]
+  }
+ }
+}

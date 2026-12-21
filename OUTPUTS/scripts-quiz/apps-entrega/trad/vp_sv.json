@@ -1,0 +1,89 @@
+{
+ "L": {
+  "back": "Tillbaka",
+  "hello": "Hej, jag är Elias Kjellberg",
+  "your_purchase": "Ditt köp",
+  "purchase_text": "Det du ser nu <b>är din produkt</b>. Din Karta över Tidigare Liv, Det Karmiska Utjämningsritualet och dina gåvor finns här inne. Du får ingenting skickat via mejl eller med posten.",
+  "chip1": "100 % digitalt",
+  "chip2": "Läses i mobilen",
+  "chip3": "För alltid",
+  "btn_main": "Öppna min karta",
+  "btn_save": "Spara i min mobil",
+  "hero_kicker": "Dina tidigare liv",
+  "hero_title": "Din karta är klar",
+  "hero_btn": "Börja läsa",
+  "plan_kicker": "Din karta · steg för steg",
+  "day_short": "DEL",
+  "plan_continue": "Fortsätt med del {n}",
+  "plan_start": "Börja med Elias första kapitel",
+  "all_about": "",
+  "extras_kicker": "Tillägg",
+  "extras_title": "För att stänga fler räkningar",
+  "extras_sub": "Om du vill ta ett steg till.",
+  "gifts_title": "Dina gåvor",
+  "gifts_sub": "För när du behöver dem",
+  "nav_home": "Hem",
+  "nav_plan": "Min karta",
+  "nav_gifts": "Gåvor",
+  "nav_shop": "Butik",
+  "nav_help": "Hjälp",
+  "of_done": "av {n} lästa",
+  "day": "Del",
+  "read_first": "Läs det här först",
+  "read_of": "{a} av {b} lästa",
+  "chapter": "Kapitel",
+  "save_pdf": "Spara som PDF",
+  "shop_title": "Elias Kjellbergs butik",
+  "shop_sub": "Var och en betalas bara en gång och kommer via mejl.",
+  "done": "Läst",
+  "mark_done": "Markera som läst",
+  "next": "Nästa",
+  "sheet_q": "Vill du lägga till den i din karta?",
+  "one_payment": "En enda betalning. Du får den via mejl.",
+  "buy": "Köp nu",
+  "secure": "Säker betalning · 30 dagars garanti",
+  "already": "Har du redan köpt den? Leta efter den i mejlen du använde när du betalade.",
+  "no_thanks": "Nej tack",
+  "listen": "Lyssna på den i kväll när du har lagt dig, med hörlurar och släckt ljus.",
+  "audio_title": "Lyssna på ljudfilen"
+ },
+ "mods": {
+  "start": {
+   "t": "Börja här",
+   "s": "2 minuter",
+   "items": [
+    {
+     "t": "Ditt köp",
+     "s": "Vad du har köpt och var det finns",
+     "h": "<div class=\"ra\"><p class=\"lead\">Allt du har köpt finns i den här appen. Spara länken och kom tillbaka när du vill: den är din för alltid.</p><h3>Vad som finns här</h3><ul class=\"ck\"><li><b>Din Karta över Tidigare Liv</b>: ditt karmiska tal, namnet du bar i ett annat liv, livet som lämnade den tyngsta räkningen, beviset för varje stängd räkning och hur du håller dörren stängd efter utjämningen.</li><li><b>Det Karmiska Utjämningsritualet</b>: så arbetar Elias, steg för steg.</li><li><b>Dina tre gåvor</b>, under fliken Gåvor.</li></ul><div class=\"box\"><b>Viktigt</b>Det är en 100 % digital produkt. Du får ingenting skickat via mejl eller med posten: det du ser här är det du har köpt.</div></div>"
+    },
+    {
+     "t": "Var du ska börja",
+     "s": "Ordningen som Elias rekommenderar",
+     "h": "<div class=\"ra\"><p class=\"lead\">Du behöver inte läsa allt i dag. Följ den här ordningen och ta det i din egen takt.</p><ul><li><b>I dag:</b> läs Elias första kapitel och hitta ditt karmiska tal (kapitel 4 i kartan).</li><li><b>Sedan:</b> läs om namnet du bar och om livet som lämnade den tyngsta räkningen, i lugn och ro.</li><li><b>I kväll:</b> lyssna på Lugnet den Första Natten, under fliken Gåvor.</li><li><b>De närmaste dagarna:</b> skriv ner tecknen som dyker upp. Kapitlet ”Efter utjämningen” i slutet av kartan visar vad du ska vara uppmärksam på.</li></ul><div class=\"box\"><b>Ett råd</b>Håll fast vid det som väcker något i dig när du läser det. Om ett namn eller en scen ger genklang i dig finns det en anledning.</div></div>"
+    },
+    {
+     "t": "Spara appen i mobilen",
+     "s": "Så att den alltid är ett tryck bort",
+     "h": "<div class=\"ra\"><p class=\"lead\">Spara den som om det vore en app, så har du den alltid nära till hands utan att leta efter mejlet.</p><h3>På iPhone (Safari)</h3><ul><li>Tryck på delningsknappen (fyrkanten med pilen uppåt).</li><li>Välj ”Lägg till på hemskärmen”.</li><li>Tryck på ”Lägg till”.</li></ul><h3>På Android (Chrome)</h3><ul><li>Tryck på de tre prickarna uppe till höger.</li><li>Välj ”Lägg till på startskärmen” eller ”Installera app”.</li><li>Bekräfta.</li></ul><p>Klart: nu har du en ikon i mobilen som öppnar din karta direkt.</p></div>"
+    }
+   ]
+  },
+  "help": {
+   "t": "Hjälp",
+   "s": "Vanliga frågor",
+   "items": [
+    {
+     "t": "Vanliga frågor",
+     "s": "",
+     "h": "<div class=\"ra\"><h3>Kommer jag att få något hem i brevlådan?</h3><p>Nej. Det är en 100 % digital produkt: allt finns i den här appen.</p><h3>Hur hittar jag mitt karmiska tal?</h3><p>Det förklaras i kapitel 4 i kartan. Du behöver ditt födelsedatum och ditt namn, samma uppgifter som du angav för din läsning.</p><h3>Jag känner inte igen mig i min räkning, vad gör jag?</h3><p>Kontrollera i lugn och ro att du har använt rätt namn och födelsedatum: ett enda fel ändrar talet. Om det stämmer, läs kapitlet ”Livet som lämnade den tyngsta räkningen” en gång till: nästan alltid syns det där.</p><h3>När kommer jag att märka något?</h3><p>Alla har sin egen takt. Läs kapitlet ”Efter utjämningen” i slutet av kartan och skriv ner allt som förändras, även om det verkar litet.</p><h3>Jag har köpt något i butiken, var finns det?</h3><p>Det kommer till mejladressen du betalade med. Om du inte ser det, kolla skräpposten och kampanjer.</p><h3>Kan jag få pengarna tillbaka?</h3><p>Ja. Du har 30 dagars garanti: svara på köpbekräftelsen så får du tillbaka pengarna, inga frågor ställs.</p></div>"
+    },
+    {
+     "t": "Innan du går vidare",
+     "s": "",
+     "h": "<div class=\"ra\"><p>Det här materialet är andlig vägledning och underhållning. Det ersätter inte medicinsk, psykologisk, juridisk eller ekonomisk rådgivning och utlovar inga resultat.</p><div class=\"box\"><b>Om du befinner dig i en svår situation</b>Om du är i fara eller har det väldigt tungt, ring ditt lands nödnummer eller be en professionell om hjälp.</div></div>"
+    }
+   ]
+  }
+ }
+}

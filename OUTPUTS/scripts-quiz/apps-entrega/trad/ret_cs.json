@@ -1,0 +1,245 @@
+{
+ "L": {
+  "back": "Zpět",
+  "hello": "Ahoj, jsem Marta Novotná",
+  "your_purchase": "Tvůj nákup",
+  "purchase_text": "To, co právě vidíš, <b>je tvůj produkt</b>. Tvůj portrét, tvůj plán i tvoje dárky jsou tady uvnitř. Nic ti nepřijde e-mailem ani poštou domů.",
+  "chip1": "100% digitální",
+  "chip2": "Čte se v mobilu",
+  "chip3": "Navždy",
+  "btn_main": "Zobrazit můj portrét",
+  "btn_save": "Uložit do mobilu",
+  "hero_kicker": "Nakreslila Marta",
+  "hero_title": "Tvůj portrét je hotový",
+  "hero_btn": "Zobrazit jeho tvář",
+  "plan_kicker": "Můj plán · 21 dní",
+  "day_short": "DEN",
+  "plan_continue": "Pokračuj svým dnem {n}",
+  "plan_start": "Začni svůj Den 1",
+  "all_about": "Vše o tvém portrétu",
+  "extras_kicker": "Doplňky",
+  "extras_title": "K tvému portrétu",
+  "extras_sub": "Pokud chceš jít o krok dál.",
+  "gifts_title": "Tvoje dárky",
+  "gifts_sub": "Na čtení, až je budeš potřebovat",
+  "nav_home": "Domů",
+  "nav_plan": "Můj plán",
+  "nav_gifts": "Dárky",
+  "nav_shop": "Obchod",
+  "nav_help": "Pomoc",
+  "of_done": "z {n} hotovo",
+  "day": "Den",
+  "read_first": "Přečti si nejdřív tohle",
+  "read_of": "{a} z {b} přečteno",
+  "chapter": "Kapitola",
+  "save_pdf": "Uložit knihu jako PDF",
+  "shop_title": "Obchod Marty Novotné",
+  "shop_sub": "Každý platíš jen jednou a přijde ti na e-mail.",
+  "done": "Hotovo",
+  "mark_done": "Označit jako hotové",
+  "next": "Další",
+  "sheet_q": "Přidáš si to k portrétu?",
+  "one_payment": "Jedna platba. Přijde ti na e-mail.",
+  "buy": "Koupit teď",
+  "secure": "Bezpečná platba · 30denní záruka",
+  "already": "Už jsi to koupila? Hledej v e-mailu, který jsi použila k platbě.",
+  "no_thanks": "Ne, děkuji, už to mám"
+ },
+ "weeks": [
+  "Než začneš",
+  "Týden 1 · Pustit",
+  "Týden 2 · Otevřít se",
+  "Týden 3 · Poznat"
+ ],
+ "mods": {
+  "start": {
+   "t": "Začni tady",
+   "s": "Přečti si to nejdřív, jsou to 2 minuty",
+   "items": [
+    {
+     "t": "Tvůj nákup",
+     "s": "Co jsi dostala a kde to je",
+     "h": "<div class=\"ra\"><div class=\"dk\"><p class=\"k\">Ahoj, jsem Marta Novotná</p><p>To, co právě vidíš, <b>je tvůj nákup</b>. Tvůj portrét, tvůj výklad a tvoje tři dárky jsou v této aplikaci, připravené k otevření.</p></div><ul class=\"ck\"><li>Je to 100% digitální: čte se to tady, v tvém mobilu.</li><li>Domů ti nepřijde nic fyzického.</li><li>Abys to mohla číst, nemusíš nic stahovat. Pokud si to chceš uložit, každá kniha má své PDF.</li><li>Můžeš se sem vracet, kolikrát chceš.</li></ul><h3>Co tu máš</h3><div class=\"card\"><b>Tvůj portrét</b><br>Jeho tvář, první písmeno jeho jména, jeho znamení, den a znamení, podle kterých ho poznáš.</div><div class=\"card\"><b>Můj 21denní plán</b><br>Jedna malá věc denně, abys na setkání přišla s lehkým srdcem.</div><div class=\"card\"><b>Tři dárky</b><br>Dopisy, díky kterým se vrátíš sama k sobě, Kontrolní seznam skutečného spojení a Rituály citového uzavření.</div></div>"
+    },
+    {
+     "t": "Kde začít",
+     "s": "Pořadí, které ti doporučuji",
+     "h": "<div class=\"ra\"><p class=\"lead\">Nečti všechno najednou. Postupuj v tomhle pořadí a vytěžíš z toho dvakrát víc.</p><ol><li><b>Otevři Tvůj portrét.</b> Sama, v klidu, bez puštěné televize. Podívej se na tvář dřív, než si cokoli přečteš.</li><li><b>Přečti si jeho znamení a den.</b> Zapiš si to okno do kalendáře v mobilu.</li><li><b>Začni Den 1 plánu.</b> Je to 10 minut denně. Až skončíš, klepni na „Hotovo“.</li><li><b>Dárky používej, když je potřebuješ.</b> Plán ti každý den řekne, kterou kapitolu si přečíst.</li></ol><div class=\"box\"><b>Moje rada</b>Pořiď si sešit. Budeš ho používat každý den a v březnu se ti bude hodit, až si ho budeš znovu číst.</div></div>"
+    },
+    {
+     "t": "Ulož si aplikaci do mobilu",
+     "s": "Abys ji měla po ruce",
+     "h": "<div class=\"ra\"><h3>Pokud máš iPhone</h3><ol><li>Otevři aplikaci v Safari.</li><li>Klepni na tlačítko sdílení: čtvereček se šipkou nahoru.</li><li>Vyber „Přidat na plochu“ a klepni na „Přidat“.</li></ol><h3>Pokud máš Android</h3><ol><li>Otevři aplikaci v Chromu.</li><li>Klepni na tři tečky vpravo nahoře.</li><li>Vyber „Přidat na plochu“ nebo „Instalovat aplikaci“.</li></ol><div class=\"box\">Hotovo: ikonka ti zůstane vedle ostatních aplikací.</div></div>"
+    }
+   ]
+  },
+  "main": {
+   "t": "Tvůj portrét",
+   "s": "Jeho tvář, iniciála, znamení a den",
+   "items": [
+    {
+     "t": "Jeho tvář",
+     "s": "Podívej se na tvář, než začneš číst",
+     "h": "<div class=\"ra\"><p>To, co držíš v rukou, není hezká kresba. Je to tvář, kterou už jsi viděla.</p><p>Proto tě prosím o jedno: <b>nikoho nehledej. Neprocházej v hlavě jména.</b> Dívej se na tvář, nic víc. Nech ji chvíli být.</p><blockquote>Co poznáš bez přemýšlení, to jsi doopravdy věděla.</blockquote><p>Pokud něco ucítíš — sevření na hrudi, „já vím, kdo to je“, které přijde dřív než jméno — to je odpověď. Všechno, co přijde potom, tomu jen dá datum a místo.</p><h3>Tři věci, které se objevily samy</h3><ol><li><b>Jeho pohled není tak úplně tady.</b> Dívá se zpříma, ale jeho část se dívá na něco, co už se stalo. Táhne s sebou příběh, který se neuzavřel, a všimneš si toho dřív než čehokoli jiného.</li><li><b>Ústa jsou zdrženlivá.</b> Není to tvrdost: brzy se naučil, že říct víc, než je třeba, ho draze stálo. S tebou mu ta schovaná polovina uteče.</li><li><b>Neoholené strniště.</b> Není to nedbalost. Pochází z doby, kdy se staral o druhé dřív než o sebe.</li></ol></div>"
+    },
+    {
+     "t": "První písmeno jeho jména",
+     "s": "A to, co se na papír nevešlo",
+     "h": "<div class=\"ra\"><div class=\"card\"><p class=\"k\">Jeho jméno začíná na</p><p class=\"big\">M</p></div><p>Písmeno přišlo jasně; celé jméno ne. To se stává, když jméno, pod kterým ho poznáš, není to z občanky: přezdívka, druhé jméno, nebo jak mu říká rodina.</p><div class=\"dk\"><p class=\"k\">Co se na papír nevešlo</p><p><b>Jeho hlas.</b> Je hlubší, než by ses podle jeho tváře nadála. Až ho uslyšíš, poznáš ho dřív, než se otočíš.</p></div></div>"
+    },
+    {
+     "t": "Jeho znamení a den",
+     "s": "14. března 2027",
+     "h": "<div class=\"ra\"><div class=\"card\"><p class=\"k\">Narodil se ve znamení</p><p class=\"lead\" style=\"margin:0\">Štír · Voda · Pluto</p></div><div class=\"dk\"><p class=\"k\">Vaše cesty se protnou</p><p style=\"font-size:28px;font-family:Georgia,serif;margin:0\">14. března 2027</p><p>Okno se otevírá mezi 9. a 19. březnem.</p></div><p>Štír se nedává rychle a je dobré to vědět hned na začátku, abys špatně nepochopila první setkání. Bude působit uzavřeně. Není: měří si to.</p><p>Když se ukáže, ukáže se celý, a to zdržení, které tě bude znepokojovat, je u něj způsob, jak chránit něco, co už považuje za důležité.</p><p>Přesné datum je střed okna. Pokud se to nestane 14., přišlo to o něco dřív nebo o něco později: neznamená to, že se to nestane.</p><div class=\"box\"><b>Co dělat v těch dnech</b>Neměň svůj život. Změň jen jednu věc: přijímej pozvání, která bys obvykle z únavy odmítla. Setkání potřebuje, abys byla na místě, kde jsi být neplánovala.</div></div>"
+    },
+    {
+     "t": "Kde, a proč ještě ne",
+     "s": "Nebude to na rande",
+     "h": "<div class=\"ra\"><p>Ani v aplikaci, ani na večeři domluvené, abyste se seznámili. Bude to na místě, kde jste oba dělali něco jiného: chodí tam lidé, na něco se čeká, a objeví se někdo, kdo zná každého z vás zvlášť a neví, že vás dává dohromady.</p><p>První rozhovor bude o nějaké hlouposti. Stejně si ho zapamatuj: za rok ho budete vyprávět jako film.</p><h3>Co bolí nejvíc</h3><p>Pokud už ti zkřížil cestu a nic se nestalo, první vysvětlení, které tě napadne, je to nejhorší: <i>nezaujala jsem ho</i>. Karta říká něco jiného.</p><p>Přišel do tvého života v období, kdy necítil, že by měl co nabídnout. Nechyběla mu chuť: chyběla mu připravenost něco ztratit. A přiblížit se někomu, na kom ti opravdu záleží, znamená vystavit se ztrátě.</p><div class=\"dk\"><p class=\"k\">Detail, který se objevil třikrát</p><p><b>Otočil se.</b> V jednu chvíli jsi šla dál a on se otočil, aby se na tebe podíval. Nikdy ses to nedozvěděla. Neber to jako ztrátu: ta stopa už existuje na obou stranách. Chyběla jen ta správná chvíle.</p></div></div>"
+    },
+    {
+     "t": "Jak ho poznáš",
+     "s": "Pět znamení",
+     "h": "<div class=\"ra\"><p>Portrét je vodítko, ne fotografie: může mít o pár let víc nebo oholené vousy. Tohle se nemění.</p><div class=\"dk\"><p class=\"k\">Znamení, které nezklame</p><p>Budeš mít pocit, že <b>navazujete</b> na rozhovor, ne že ho začínáte.</p></div><ol><li><b>Jeho hlas k tobě dorazí dřív než jeho tvář.</b> Otočíš se za zvukem, ne za obrazem.</li><li><b>Mlčí o vteřinu déle,</b> než odpoví. Neváhá: vybírá slovo.</li><li><b>Má velké ruce na svou postavu</b> a při mluvení je skoro nepoužívá. Když se ruka objeví, je to proto, že mu na tom, co říká, záleží.</li><li><b>Udrží pohled o vteřinu déle než ty.</b> Není to výzva: něco si potvrzuje.</li><li><b>Je mu 34 až 38 let, nebo tak vypadá.</b> V jeho tváři je desetiletí, které prožil najednou.</li></ol></div>"
+    },
+    {
+     "t": "Odteď do března",
+     "s": "Čtyři věci a ani jedna není čekání",
+     "h": "<div class=\"ra\"><ol><li><b>Uzavři, co zůstalo otevřené.</b> Je tu nedokončený rozhovor s někým z dřívějška. Nové potřebuje prázdné místo.</li><li><b>Řekni „ano“ dvakrát týdně navíc</b> tomu, co z únavy odmítáš. Setkání potřebuje, abys byla mezi lidmi.</li><li><b>Dívej se na portrét jednou týdně,</b> ne každý den. Když se na něj díváš každý den, stane se z něj jen kresba.</li><li><b>Zapisuj si zvláštní setkání,</b> ta, která ti vrtají hlavou víc, než by měla. V březnu bude ten seznam dávat smysl.</li></ol><blockquote>Poprvé to bylo proto, aby sis ho zapamatovala. Podruhé to bude proto, abys ho poznala.</blockquote><div class=\"box\"><b>Tvůj další krok</b>Otevři „Můj 21denní plán“ a udělej Den 1. Tyhle čtyři věci jsou už v něm rozložené.</div></div>"
+    }
+   ]
+  },
+  "plan": {
+   "t": "Můj 21denní plán",
+   "s": "10 minut denně",
+   "items": [
+    {
+     "t": "Jak plán funguje",
+     "s": "Jak plán funguje",
+     "h": "<div class=\"ra\"><p class=\"lead\">Jedna malá věc denně. Se sešitem vedle sebe a bez spěchu.</p><div class=\"card\"><b>Týden 1 · Pustit</b><br>Uzavíráš, co zůstalo otevřené, abys udělala místo.</div><div class=\"card\"><b>Týden 2 · Otevřít se</b><br>Znovu chodíš mezi lidi a jsi sama sebou.</div><div class=\"card\"><b>Týden 3 · Poznat</b><br>Učíš se dívat, naslouchat a nespěchat.</div><h3>Když nějaký den vynecháš</h3><p>Nic se neděje a nezačínáš od nuly. Pokračuj dnem, který je na řadě. Jeden den po druhém: když uděláš tři najednou, nedojde k tobě ani jeden.</p><div class=\"box\">Na konci každého dne klepni na „Hotovo“: uvidíš, kam ses už dostala.</div></div>"
+    },
+    {
+     "t": "Den 1 · Podívat se na něj jednou",
+     "s": "Podívat se na něj jednou",
+     "h": "<div class=\"ra\"><p class=\"k\">Den 1 z 21</p><p class=\"lead\">Dnes s portrétem nic neděláš. Jen se na něj díváš.</p><div class=\"card\"><p class=\"k\">Dnes udělej tohle</p><ol><li>Posaď se sama, s mobilem ztlumeným.</li><li>Otevři „Jeho tvář“ a dvě minuty se dívej, aniž bys četla.</li><li>Zapiš si do sešitu první slovo, které tě napadlo.</li></ol></div><div class=\"dk\"><p class=\"k\">Marta ti říká</p><p>Neopravuj ho. Platí to první.</p></div></div>"
+    },
+    {
+     "t": "Den 2 · Nedokončený rozhovor",
+     "s": "Nedokončený rozhovor",
+     "h": "<div class=\"ra\"><p class=\"k\">Den 2 z 21</p><p class=\"lead\">Je tu někdo z dřívějška, komu jsi něco neřekla. Dnes tomu jen dáš jméno.</p><div class=\"card\"><p class=\"k\">Dnes udělej tohle</p><ol><li>Napiš to jméno nahoru na papír.</li><li>Pod něj doplň: „Nikdy jsem ti neřekla, že…“.</li><li>Papír slož a schovej. Zítra ho použiješ.</li></ol></div><div class=\"dk\"><p class=\"k\">Marta ti říká</p><p>Pojmenovat to už je začátek pouštění.</p></div><div class=\"box\"><b>Dnes si přečti</b>Rituály citového uzavření · kapitola 1</div></div>"
+    },
+    {
+     "t": "Den 3 · Dopis, který se neposílá",
+     "s": "Dopis, který se neposílá",
+     "h": "<div class=\"ra\"><p class=\"k\">Den 3 z 21</p><p class=\"lead\">Vezmi včerejší papír a napiš to celé. Nikomu to nedáš.</p><div class=\"card\"><p class=\"k\">Dnes udělej tohle</p><ol><li>Piš 15 minut a nečti to po sobě.</li><li>Zakonči větou: „Ode dneška pouštím…“.</li><li>Vlož ho do obálky. Neposílej ho zprávou.</li></ol></div><div class=\"dk\"><p class=\"k\">Marta ti říká</p><p>Ten dopis není pro něj. Je pro tebe.</p></div><div class=\"box\"><b>Dnes si přečti</b>Rituály citového uzavření · kapitola 3</div></div>"
+    },
+    {
+     "t": "Den 4 · Co ano a co ne",
+     "s": "Co ano a co ne",
+     "h": "<div class=\"ra\"><p class=\"k\">Den 4 z 21</p><p class=\"lead\">Dnes se na ten příběh díváš přes fakta, ne přes přání.</p><div class=\"card\"><p class=\"k\">Dnes udělej tohle</p><ol><li>Rozděl papír na dvě části: „Co ano“ a „Co ne“.</li><li>Piš jen věci, které se opravdu staly.</li><li>Přečti si je nahlas jen jednou.</li></ol></div><div class=\"dk\"><p class=\"k\">Marta ti říká</p><p>Fakta nebolí tolik jako točení se v kruhu.</p></div><div class=\"box\"><b>Dnes si přečti</b>Rituály citového uzavření · kapitola 2</div></div>"
+    },
+    {
+     "t": "Den 5 · Vina, která není tvoje",
+     "s": "Vina, která není tvoje",
+     "h": "<div class=\"ra\"><p class=\"k\">Den 5 z 21</p><p class=\"lead\">Každá z nás nese něco, co nebylo naše.</p><div class=\"card\"><p class=\"k\">Dnes udělej tohle</p><ol><li>Napiš vinu, kterou s sebou táhneš.</li><li>Vedle napiš, která část byla tvoje a která ne.</li><li>Tu, která tvoje nebyla, přeškrtni.</li></ol></div><div class=\"dk\"><p class=\"k\">Marta ti říká</p><p>Nemusíš platit za to, co udělal někdo jiný.</p></div><div class=\"box\"><b>Dnes si přečti</b>Dopisy, díky kterým se vrátíš sama k sobě · kapitola 2</div></div>"
+    },
+    {
+     "t": "Den 6 · Udělat místo doma",
+     "s": "Udělat místo doma",
+     "h": "<div class=\"ra\"><p class=\"k\">Den 6 z 21</p><p class=\"lead\">Nové potřebuje prázdné místo, a to i doopravdy.</p><div class=\"card\"><p class=\"k\">Dnes udělej tohle</p><ol><li>Vyber šuplík nebo noční stolek.</li><li>Vyndej jednu jedinou věc, která tě váže ke starému příběhu.</li><li>To místo vyčisti a nech ho prázdné.</li></ol></div><div class=\"dk\"><p class=\"k\">Marta ti říká</p><p>Nezaplňuj ho. Ať tam to prázdno zůstane.</p></div></div>"
+    },
+    {
+     "t": "Den 7 · Odpočinek a ohlédnutí",
+     "s": "Odpočinek a ohlédnutí",
+     "h": "<div class=\"ra\"><p class=\"k\">Den 7 z 21</p><p class=\"lead\">Máš za sebou první týden. Dnes žádný nový úkol není.</p><div class=\"card\"><p class=\"k\">Dnes udělej tohle</p><ol><li>Přečti si, co jsi psala od 1. do 6. dne.</li><li>Označ větu, která tě nejvíc zasáhla.</li><li>Podívej se znovu na svůj portrét, dvě minuty.</li></ol></div><div class=\"dk\"><p class=\"k\">Marta ti říká</p><p>Všimni si, jestli dnes vidíš něco, co jsi první den neviděla.</p></div></div>"
+    },
+    {
+     "t": "Den 8 · První ano",
+     "s": "První ano",
+     "h": "<div class=\"ra\"><p class=\"k\">Den 8 z 21</p><p class=\"lead\">Tento týden vyrážíš mezi lidi. Začneme zlehka.</p><div class=\"card\"><p class=\"k\">Dnes udělej tohle</p><ol><li>Vzpomeň si na pozvání, které jsi z únavy odmítala.</li><li>Dnes řekni ano, zprávou, bez dlouhého přemýšlení.</li><li>Zapiš si s kým a kdy.</li></ol></div><div class=\"dk\"><p class=\"k\">Marta ti říká</p><p>Setkání potřebuje, abys někde byla.</p></div></div>"
+    },
+    {
+     "t": "Den 9 · Co potřebuješ ty",
+     "s": "Co potřebuješ ty",
+     "h": "<div class=\"ra\"><p class=\"k\">Den 9 z 21</p><p class=\"lead\">Než se podíváš na druhého, podívej se na sebe.</p><div class=\"card\"><p class=\"k\">Dnes udělej tohle</p><ol><li>Napiš tři věci, které ve vztahu potřebuješ.</li><li>Napiš tři, které už nepřijmeš.</li><li>Seznam si připevni někam, kde ho uvidíš.</li></ol></div><div class=\"dk\"><p class=\"k\">Marta ti říká</p><p>Tohle není chtít moc. To je vědět.</p></div><div class=\"box\"><b>Dnes si přečti</b>Kontrolní seznam skutečného spojení · kapitola 1</div></div>"
+    },
+    {
+     "t": "Den 10 · Změnit cestu",
+     "s": "Změnit cestu",
+     "h": "<div class=\"ra\"><p class=\"k\">Den 10 z 21</p><p class=\"lead\">Dnes uděláš něco obvyklého jinak.</p><div class=\"card\"><p class=\"k\">Dnes udělej tohle</p><ol><li>Jdi jinou ulicí, v jinou dobu nebo do jiného obchodu.</li><li>Na tu chvíli schovej mobil.</li><li>Dívej se do tváří. Nehledej: dívej se.</li></ol></div><div class=\"dk\"><p class=\"k\">Marta ti říká</p><p>Bude to tam, kde jste oba dělali něco jiného.</p></div></div>"
+    },
+    {
+     "t": "Den 11 · Tvoje mapa setkání",
+     "s": "Tvoje mapa setkání",
+     "h": "<div class=\"ra\"><p class=\"k\">Den 11 z 21</p><p class=\"lead\">Někdo zná každého z vás zvlášť. Dnes přemýšlíš, kdo by to mohl být.</p><div class=\"card\"><p class=\"k\">Dnes udělej tohle</p><ol><li>Zapiš si pět lidí, kteří znají spoustu lidí.</li><li>Napiš jednomu z nich, jen abys věděla, jak se má.</li><li>O portrétu mu zatím nic neříkej.</li></ol></div><div class=\"dk\"><p class=\"k\">Marta ti říká</p><p>Nežádej, aby tě s někým seznámili. Prostě buď zase přítomná.</p></div></div>"
+    },
+    {
+     "t": "Den 12 · Zklidnit úzkost",
+     "s": "Zklidnit úzkost",
+     "h": "<div class=\"ra\"><p class=\"k\">Den 12 z 21</p><p class=\"lead\">Jestli tě dnes přepadlo „a co když se to nestane?“, tohle je pro tebe.</p><div class=\"card\"><p class=\"k\">Dnes udělej tohle</p><ol><li>Nádech na 4, výdech na 6. Desetkrát.</li><li>Napiš otázku, která tě svírá.</li><li>Vedle napiš, co právě teď potřebuješ.</li></ol></div><div class=\"dk\"><p class=\"k\">Marta ti říká</p><p>Otázka je jen prostředek. Skutečná je ta potřeba.</p></div><div class=\"box\"><b>Dnes si přečti</b>Dopisy, díky kterým se vrátíš sama k sobě · kapitola 3</div></div>"
+    },
+    {
+     "t": "Den 13 · Něco jen pro tebe",
+     "s": "Něco jen pro tebe",
+     "h": "<div class=\"ra\"><p class=\"k\">Den 13 z 21</p><p class=\"lead\">Ne proto, abys se mu líbila. Abys se vrátila k sobě.</p><div class=\"card\"><p class=\"k\">Dnes udělej tohle</p><ol><li>Vyber si něco, co ti dělalo dobře a přestala jsi to dělat.</li><li>Věnuj tomu dnes půl hodiny.</li><li>Zapiš si, jak ses potom cítila.</li></ol></div><div class=\"dk\"><p class=\"k\">Marta ti říká</p><p>Žena, která je sama sebou, je vidět už zdálky.</p></div><div class=\"box\"><b>Dnes si přečti</b>Dopisy, díky kterým se vrátíš sama k sobě · kapitola 4</div></div>"
+    },
+    {
+     "t": "Den 14 · Druhé ano",
+     "s": "Druhé ano",
+     "h": "<div class=\"ra\"><p class=\"k\">Den 14 z 21</p><p class=\"lead\">Týden uzavíráš tím, že ještě jednou řekneš ano.</p><div class=\"card\"><p class=\"k\">Dnes udělej tohle</p><ol><li>Přijmi nebo navrhni něco jednoduchého: kávu, procházku.</li><li>Podívej se na svůj portrét, dvě minuty.</li><li>Zapiš si, jestli došlo k nějakému zvláštnímu setkání.</li></ol></div><div class=\"dk\"><p class=\"k\">Marta ti říká</p><p>Zvláštní jsou ta, která ti vrtají hlavou víc, než by měla.</p></div></div>"
+    },
+    {
+     "t": "Den 15 · Trénovat sluch",
+     "s": "Trénovat sluch",
+     "h": "<div class=\"ra\"><p class=\"k\">Den 15 z 21</p><p class=\"lead\">Jeho hlas k tobě dorazí dřív než tvář. Tento týden se učíš poznávat.</p><div class=\"card\"><p class=\"k\">Dnes udělej tohle</p><ol><li>Přečti si znovu „Jak ho poznáš“.</li><li>Dnes na ulici poslouchej hlasy a neotáčej se.</li><li>Zapiš si, jestli v tobě některý něco vyvolal.</li></ol></div><div class=\"dk\"><p class=\"k\">Marta ti říká</p><p>Hlubší, než by ses podle jeho tváře nadála.</p></div></div>"
+    },
+    {
+     "t": "Den 16 · Slova a činy",
+     "s": "Slova a činy",
+     "h": "<div class=\"ra\"><p class=\"k\">Den 16 z 21</p><p class=\"lead\">Abys nezaměnila nadšení za spolehlivost.</p><div class=\"card\"><p class=\"k\">Dnes udělej tohle</p><ol><li>Vzpomeň si na někoho, koho jsi poznala.</li><li>Do dvou sloupců napiš, co říkal a co dělal.</li><li>Podívej se, jestli se to shoduje.</li></ol></div><div class=\"dk\"><p class=\"k\">Marta ti říká</p><p>Spolehlivost se měří časem.</p></div><div class=\"box\"><b>Dnes si přečti</b>Kontrolní seznam skutečného spojení · kapitola 2</div></div>"
+    },
+    {
+     "t": "Den 17 · Základem je respekt",
+     "s": "Základem je respekt",
+     "h": "<div class=\"ra\"><p class=\"k\">Den 17 z 21</p><p class=\"lead\">Ať se portrétu podobá, nebo ne, o tomhle se nevyjednává.</p><div class=\"card\"><p class=\"k\">Dnes udělej tohle</p><ol><li>Přečti si kapitolu o respektu.</li><li>Napiš tři svoje hranice, každou jednou krátkou větou.</li><li>Zkus jednu z nich říct nahlas.</li></ol></div><div class=\"dk\"><p class=\"k\">Marta ti říká</p><p>Pokud se k tobě nechová s péčí, ať je to kdokoli, není pro tebe.</p></div><div class=\"box\"><b>Dnes si přečti</b>Kontrolní seznam skutečného spojení · kapitola 3</div></div>"
+    },
+    {
+     "t": "Den 18 · Nehnat se, nemizet",
+     "s": "Nehnat se, nemizet",
+     "h": "<div class=\"ra\"><p class=\"k\">Den 18 z 21</p><p class=\"lead\">Bude působit uzavřeně. Dnes se učíš ho nepopohánět.</p><div class=\"card\"><p class=\"k\">Dnes udělej tohle</p><ol><li>Zamysli se, co děláš, když ti někdo dlouho neodpovídá.</li><li>Napiš, co uděláš příště místo toho.</li><li>Ulož si to do poznámek v mobilu.</li></ol></div><div class=\"dk\"><p class=\"k\">Marta ti říká</p><p>Měří si to. Nech ho měřit.</p></div><div class=\"box\"><b>Dnes si přečti</b>Kontrolní seznam skutečného spojení · kapitola 4</div></div>"
+    },
+    {
+     "t": "Den 19 · Dopis tomu, který přichází",
+     "s": "Dopis tomu, který přichází",
+     "h": "<div class=\"ra\"><p class=\"k\">Den 19 z 21</p><p class=\"lead\">Dnes píšeš dopředu.</p><div class=\"card\"><p class=\"k\">Dnes udělej tohle</p><ol><li>Začni slovy: „Když jsem s tebou, cítím se…“.</li><li>Piš v přítomném čase, jako by se to už dělo.</li><li>Ulož ho do šuplíku, který jsi 6. den vyprázdnila.</li></ol></div><div class=\"dk\"><p class=\"k\">Marta ti říká</p><p>Nepopisuj, jaký je on. Popiš, jak se cítíš ty.</p></div><div class=\"box\"><b>Dnes si přečti</b>Dopisy, díky kterým se vrátíš sama k sobě · kapitola 5</div></div>"
+    },
+    {
+     "t": "Den 20 · Seznam zvláštních setkání",
+     "s": "Seznam zvláštních setkání",
+     "h": "<div class=\"ra\"><p class=\"k\">Den 20 z 21</p><p class=\"lead\">Dáváš dohromady všechna setkání, která sis zapisovala.</p><div class=\"card\"><p class=\"k\">Dnes udělej tohle</p><ol><li>Přečti si celý svůj sešit.</li><li>Podtrhni jména, místa nebo věty, které se opakují.</li><li>Přepiš je načisto na jeden papír.</li></ol></div><div class=\"dk\"><p class=\"k\">Marta ti říká</p><p>V březnu bude ten seznam dávat smysl.</p></div></div>"
+    },
+    {
+     "t": "Den 21 · Připravená na březen",
+     "s": "Připravená na březen",
+     "h": "<div class=\"ra\"><p class=\"k\">Den 21 z 21</p><p class=\"lead\">Dorazila jsi. A nedorazila jsi stejná, jako když jsi začínala.</p><div class=\"card\"><p class=\"k\">Dnes udělej tohle</p><ol><li>Podívej se na svůj portrét a napiš slovo, které tě dnes napadne.</li><li>Porovnej ho se slovem z 1. dne.</li><li>Zapiš si do kalendáře okno: od 9. do 19. března.</li></ol></div><div class=\"dk\"><p class=\"k\">Marta ti říká</p><p>Odteď: portrét jednou týdně a dvě ano týdně.</p></div><div class=\"box\"><b>Dnes si přečti</b>Rituály citového uzavření · kapitola 5</div></div>"
+    }
+   ]
+  },
+  "help": {
+   "t": "Pomoc",
+   "s": "Časté otázky",
+   "items": [
+    {
+     "t": "Časté otázky",
+     "s": "Na co se mě ptáte nejčastěji",
+     "h": "<div class=\"ra\"><details><summary>Přijde mi něco domů?</summary><p>Ne. Tvůj nákup je digitální a je to tahle aplikace. Všechno se čte tady a každá kniha má navíc své PDF ke stažení.</p></details><details><summary>Jak se sem znovu dostanu?</summary><p>Stejným e-mailem, který jsi použila při nákupu. Pokud sis aplikaci uložila do mobilu, stačí klepnout na ikonku.</p></details><details><summary>A co když ho podle tváře nepoznám?</summary><p>Portrét je vodítko, ne fotografie. Může mít o pár let víc nebo oholené vousy. Řiď se pěti znameními.</p></details><details><summary>A co když přijde březen a nic se nestane?</summary><p>Datum je střed okna, ne domluvená schůzka. Je to symbolický výklad: ukazuje směr, nic nezaručuje. Dál choď mezi lidi a vracej se ke svému sešitu.</p></details><details><summary>Vynechala jsem den plánu. Mám začít znovu?</summary><p>Ne. Pokračuj dnem, který je na řadě.</p></details><details><summary>Koupila jsem něco v Obchodě. Kde to najdu?</summary><p>Přijde ti během pár minut na e-mail, který jsi zadala při platbě. Pokud ho nevidíš, podívej se do spamu nebo do složky Promo akce.</p></details><details><summary>Jak požádám o pomoc?</summary><p>Odpověz na e-mail, který ti přišel s nákupem, a odpovíme ti tam.</p></details></div>"
+    },
+    {
+     "t": "Než budeš pokračovat",
+     "s": "K čemu to je a k čemu ne",
+     "h": "<div class=\"ra\"><p>Tato aplikace je digitální materiál tarotu a symbolického výkladu, určený pro zábavu a pohodu. Nenahrazuje odbornou pomoc a neslibuje výsledky.</p><div class=\"box\"><b>Pokud jsi v těžké situaci</b>Pokud tě někdo týrá, kontroluje nebo v tobě vyvolává strach, to není láska. Pokud jsi v nebezpečí, zavolej na tísňovou linku ve své zemi nebo na linku pomoci obětem násilí.</div></div>"
+    }
+   ]
+  }
+ }
+}

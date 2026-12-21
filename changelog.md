@@ -2,6 +2,9 @@
 - Regla fija de Santiago. Revisadas las 32 tiendas en otros idiomas: 4 ya estaban, a la húngara de Retrato le faltaban sellos y 30 días, y 27 se hicieron (26 con banner nuevo; la holandesa de Retrato conserva el suyo).
 - Banners y generador en `OUTPUTS/scripts-quiz/checkout-banners/`. WIKI: quizzes-reglas-de-armado (receta y checklist), retrato-del-amor, vidas-pasadas.
 
+## 2026-12-21 — Vidas Pasadas NO: 10 ads, VSL y audio del Gave 1
+- 10 ads en Drive ADS NORUEGA, VSL de 13:31 montado y controlado (oferta a los 702,9 s), audio del Gave 1 en la tienda. Falta el embed de Panda. WIKI: `vidas-pasadas-no.md`, index. Scripts en `ads-no-1221/`.
+
 ## 2026-12-21 — Vidas Pasadas NO: quiz, ebooks, tienda y pospagos
 - Tienda `ditt-tidligere-liv` (179 kr / US$ 17,90) copiada de la eslovaca: quiz, 8 productos, 8 TSL, gracias y embudo activo recorrido en la demo. Guiones de ads y VSL en OUTPUTS. Videos y VSL en producción.
 - WIKI nueva `vidas-pasadas-no.md`, index.

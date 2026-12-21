@@ -382,9 +382,9 @@
 ## 🇳🇴 Versión noruega — *Kjærlighetens portrett* (21/12/2026) · palabra clave **RETRATO NO**
 - Elegido por la competencia (`OUTPUTS/2026-12-21-competencia-idiomas-nuevos-retrato-vidas-pasadas.md`) y porque Dinamarca arrancó muy bien. Experta **Marta Elvestad** (Ríos → *elv* = río), bokmål con «du», «vennen min», «tvillingflamme». Cambio 21/12: 1 US$ = 9,99 NOK → quiz **179 kr** (salida 119 kr), Impul US$ 17,90; bonos, UP y DS de siempre.
 - ✅ **Tienda `kjaerlighetens-portrett.impultienda.ar`** («🇳🇴 (RET) Kjærlighetens portrett»), copiada de la checa: quiz con los 2 videos verificado en vivo (22/22 recursos, 0 restos de checo) y recorrido entero por las dos portadas hasta `/checkout` sin errores. Embudo `95e7fe65…` **activo**: 8 TSL en noruego, UP1-3 con PDF y tapa propios, DS 24/16/6/30, gracias en noruego. Demo recorrida rechazando todo.
-- Generados por la IA de Impul (Editorial): principal, 3 bonos y UP4 con sus tapas. @@EBOOKS@@
+- Generados por la IA de Impul (Editorial): principal, 3 bonos y UP4 con sus tapas. **Al 21/12 12:07 seguían en cola: falta controlarlos.**
 - **Voces (Leda, AI Studio web):** quiz y 1-3 en 3.8 Flash TTS, 4-8 en 3.8 Flash Lite, 9-10 en 3.1; acento 10/10 en los dos 3.8. HeyGen: Avatar IV 720p, ~194 créditos los 10.
-- @@ADS@@
+- 10 ads RETRATO-NO-01 a 10 (Marta Elvestad, 4 looks, 54 a 85 s) en `~/Desktop/retrato-del-amor/noruego/anuncios/` y en Drive [ADS NORUEGO](https://drive.google.com/drive/folders/1dOcNarjX0WMmWVcu8R0tjEdVTfrMjx6U). **Falta el 05, retenido en la moderación de HeyGen.**
 - ⚠️ **Mac compartida entre sesiones (21/12):** dos sesiones renderizando a la vez llevaron la carga a más de 300. Whisper va en **un solo proceso** (`transcribir.py`, carga el modelo una vez) y los montajes de a dos (`uno.sh`), con candado en `uso.json`.
 - Falta (de Santiago): cobro, pixel y dominio.
 

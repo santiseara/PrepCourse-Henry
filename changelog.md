@@ -3,6 +3,7 @@
 
 ## 2026-12-21 — Constelaciones familiares en francés: landing y tienda
 - Landing clonada (15,90 €), 52 imágenes propias, tienda `cartes-constellation-familiale` con 11 productos (US$ 17) y checkout con 14 días. WIKI nueva `constelaciones-familiares-fr.md`, index. Scripts en `OUTPUTS/scripts-quiz/constelaciones-fr/`.
+- Checkout con banner al estilo Retrato, 11 ebooks provisorios controlados y tapas propias.
 
 ## 2026-12-21 — Checkout igual al argentino en Retrato y Vidas Pasadas
 - Regla fija de Santiago. Revisadas las 32 tiendas en otros idiomas: 4 ya estaban, a la húngara de Retrato le faltaban sellos y 30 días, y 27 se hicieron (26 con banner nuevo; la holandesa de Retrato conserva el suyo).

@@ -1,3 +1,10 @@
+## 2026-12-21 — Retrato del Amor NO: quiz, tienda y pospagos
+- Tienda `kjaerlighetens-portrett` publicada: quiz a 179 kr con 2 videos, 8 productos, 8 TSL, gracias y embudo activo recorrido en la demo. Guiones y descripción en OUTPUTS (noruego y español). Anuncios en montaje.
+- WIKI: `retrato-del-amor.md` (sección 🇳🇴), index.
+
+## 2026-12-21 — Ondas Cerebrales EN: análisis y 10 ads
+- Análisis de los 103 anuncios de ondascerebrales.digitalrevert.com y tanda OC01-OC10 en inglés (US$ 24). WIKI nueva `ondas-cerebrales.md`, guiones bilingües en OUTPUTS, índice.
+
 ## 2026-12-20 — Caza de ofertas raras (estilo Pineal Defender)
 - Nueva preferencia de Santiago: nichos y promesas raras. 5 ofertas en `OUTPUTS/2026-12-20-caza-ofertas-raras.md` + links. Dominios a `.ofertas-quemadas.txt`. WIKI: caza-de-ofertas, index.
 

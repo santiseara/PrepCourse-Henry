@@ -224,9 +224,11 @@
 - 🆕 [[vidas-pasadas-de]] — **Vidas Pasadas en alemán (14,90 €).** Tienda `fruehere-leben.impultienda.ar` publicada con quiz, VSL, producto, audio y embudo 4 UP + 4 DS activo; 10 ads. Faltan cobro y pixel. Palabra clave: **FRUEHERE LEBEN**.
 - 🆕 [[vies-anterieures-fr]] — **Vidas Pasadas en francés (Francia), 1:1.** Quiz, VSL de 10:55 (montaje del argentino trasladado por oraciones, avatar solo en sus ventanas), ebooks y tienda `ta-vie-anterieure`. 14,90 €. Palabra clave: **VIES ANTERIEURES**.
 
+- 🆕 [[ondas-cerebrales]] — **Onda Cerebral en inglés (US$ 24).** Análisis de los 103 ads argentinos y 10 videos clonados. Faltan producto, landing y tienda. Palabra clave: **ONDAS CEREBRALES**.
 - [[lunar-spell]] — ritual de amor del hilo rojo en inglés: análisis de 640 ads y 10 ads de testeo (LUNAR)
 
 ## Outputs
+- [2026-12-21 · Guiones Ondas Cerebrales EN (OC01-OC10 en inglés + ES)](../OUTPUTS/2026-12-21-guiones-ondas-cerebrales-EN.md) · ver [[ondas-cerebrales]]
 - [2026-12-18 · Registro del día, todas las tiendas](../OUTPUTS/2026-12-18-registro-todas-las-tiendas.md) — facturación, gasto, ganancia y ROAS por tienda; true ROAS 1,84
 - [Descripción de ads · Santa Biblia — 16/12](../OUTPUTS/2026-12-16-descripcion-ads-santa-biblia.md) — corta, con emojis, español neutro · ver [[santa-biblia]]
 - 2026-12-16 · [Landing Psoas Release EN](../OUTPUTS/2026-12-16-landing-psoas-release-en.html) · ver [[psoas-release]]
@@ -260,6 +262,7 @@
 - [Ads Vidas Pasadas SK — 20/12](../OUTPUTS/2026-12-20-ads-vidas-pasadas-SK.md) · [guion del VSL](../OUTPUTS/2026-12-20-guion-vsl-vidas-pasadas-SK.md) · [descripción](../OUTPUTS/2026-12-20-descripcion-ads-vidas-pasadas-SK.md) — eslovaco y español · ver [[vidas-pasadas-sk]]
 - [Ads Vidas Pasadas BG — 19/12](../OUTPUTS/2026-12-19-ads-vidas-pasadas-BG.md) · [guion del VSL](../OUTPUTS/2026-12-19-guion-vsl-vidas-pasadas-BG.md) · [descripción](../OUTPUTS/2026-12-19-descripcion-ads-vidas-pasadas-BG.md) — búlgaro y español · ver [[vidas-pasadas-bg]]
 - [Competencia en idiomas nuevos — 21/12](../OUTPUTS/2026-12-21-competencia-idiomas-nuevos-retrato-vidas-pasadas.md) — noruego y sueco primero (molde Dinamarca), finlandés con Vidas Pasadas vacío, croata se está llenando, turco vacío · ver [[retrato-del-amor]] · [[vidas-pasadas]]
+- [Retrato del Amor NO — guiones 21/12](../OUTPUTS/2026-12-21-guiones-retrato-del-amor-NO.md) · [descripción](../OUTPUTS/2026-12-21-descripcion-ads-retrato-NO.md) — 10 ads, noruego y español · ver [[retrato-del-amor]]
 - [Próximos idiomas para Retrato y Vidas Pasadas — 19/12](../OUTPUTS/2026-12-19-proximos-idiomas-retrato-vidas-pasadas.md) — danés y búlgaro; tercero, eslovaco · ver [[retrato-del-amor]] · [[vidas-pasadas]]
 - [Competencia de Retrato y Vidas Pasadas en polaco y neerlandés — 15/12](../OUTPUTS/2026-12-15-competencia-retrato-vidas-pasadas-PL-NL.md) — polaco primero: Retrato ya se vende ahí a 130 zł con ~170 ads · ver [[retrato-del-amor]] · [[vidas-pasadas]]
 - [Ads Vidas Pasadas CZ — 17/12](../OUTPUTS/2026-12-17-ads-vidas-pasadas-CZ.md) · [guion del VSL](../OUTPUTS/2026-12-17-guion-vsl-vidas-pasadas-CZ.md) · [descripción](../OUTPUTS/2026-12-17-descripcion-ads-vidas-pasadas-CZ.md) — checo y español · ver [[vidas-pasadas-cz]]

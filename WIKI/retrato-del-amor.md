@@ -379,6 +379,15 @@
 - ⚠️ HeyGen: si el audio tarda en procesar, el recorrido automático deja **Avatar 6 Pro (47 créditos)**. Antes de Generar, comprobar por código que diga «Avatar IV» y cueste ≤26; esperar 30 s tras subir el audio.
 - Falta (de Santiago): cobro, pixel y dominio.
 
+## 🇳🇴 Versión noruega — *Kjærlighetens portrett* (21/12/2026) · palabra clave **RETRATO NO**
+- Elegido por la competencia (`OUTPUTS/2026-12-21-competencia-idiomas-nuevos-retrato-vidas-pasadas.md`) y porque Dinamarca arrancó muy bien. Experta **Marta Elvestad** (Ríos → *elv* = río), bokmål con «du», «vennen min», «tvillingflamme». Cambio 21/12: 1 US$ = 9,99 NOK → quiz **179 kr** (salida 119 kr), Impul US$ 17,90; bonos, UP y DS de siempre.
+- ✅ **Tienda `kjaerlighetens-portrett.impultienda.ar`** («🇳🇴 (RET) Kjærlighetens portrett»), copiada de la checa: quiz con los 2 videos verificado en vivo (22/22 recursos, 0 restos de checo) y recorrido entero por las dos portadas hasta `/checkout` sin errores. Embudo `95e7fe65…` **activo**: 8 TSL en noruego, UP1-3 con PDF y tapa propios, DS 24/16/6/30, gracias en noruego. Demo recorrida rechazando todo.
+- Generados por la IA de Impul (Editorial): principal, 3 bonos y UP4 con sus tapas. @@EBOOKS@@
+- **Voces (Leda, AI Studio web):** quiz y 1-3 en 3.8 Flash TTS, 4-8 en 3.8 Flash Lite, 9-10 en 3.1; acento 10/10 en los dos 3.8. HeyGen: Avatar IV 720p, ~194 créditos los 10.
+- @@ADS@@
+- ⚠️ **Mac compartida entre sesiones (21/12):** dos sesiones renderizando a la vez llevaron la carga a más de 300. Whisper va en **un solo proceso** (`transcribir.py`, carga el modelo una vez) y los montajes de a dos (`uno.sh`), con candado en `uso.json`.
+- Falta (de Santiago): cobro, pixel y dominio.
+
 ## 📝 Descripción de los anuncios — molde fijo para todos los idiomas (18/12/2026)
 - **Regla de Santiago (18/12):** cuando pida «la descripción de los anuncios» de Retrato en otro idioma, se entrega **siempre este mismo texto** traducido a ese idioma, sin cambiar la estructura. La experta va con el nombre local del país (regla Marta Ríos a la local: HU = **Márta Rácz**, UA = **Марта Потоцька**, …), nunca «Marta Ríos».
 - **Molde (húngaro, tal como lo pasó él, con el nombre corregido):**
@@ -394,4 +403,4 @@ Ami megjelenik, nem csupán egy szép rajz, amit kitehetsz a falra. Hanem annak 
 
 👉 Kattints ide, és fedezd fel annak az embernek az arcát, akit a sors neked szánt.
 ```
-- Traducciones hechas: UA → `OUTPUTS/2026-12-18-descripcion-ads-retrato-UA.md`.
+- Traducciones hechas: UA → `OUTPUTS/2026-12-18-descripcion-ads-retrato-UA.md` · NO → `OUTPUTS/2026-12-21-descripcion-ads-retrato-NO.md`.

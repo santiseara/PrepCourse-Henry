@@ -231,6 +231,7 @@
 
 ## Outputs
 - [2026-12-21 · Guiones Ondas Cerebrales EN (OC01-OC10 en inglés + ES)](../OUTPUTS/2026-12-21-guiones-ondas-cerebrales-EN.md) · ver [[ondas-cerebrales]]
+- [Título y descripción de los ads Ondas Cerebrales EN — 21/12](../OUTPUTS/2026-12-21-descripcion-ads-ondas-cerebrales-EN.md) — inglés y español · ver [[ondas-cerebrales]]
 - [2026-12-18 · Registro del día, todas las tiendas](../OUTPUTS/2026-12-18-registro-todas-las-tiendas.md) — facturación, gasto, ganancia y ROAS por tienda; true ROAS 1,84
 - [Descripción de ads · Santa Biblia — 16/12](../OUTPUTS/2026-12-16-descripcion-ads-santa-biblia.md) — corta, con emojis, español neutro · ver [[santa-biblia]]
 - 2026-12-16 · [Landing Psoas Release EN](../OUTPUTS/2026-12-16-landing-psoas-release-en.html) · ver [[psoas-release]]

@@ -46,5 +46,6 @@
 [[guiones-y-anuncios]] · [[my-little-book]] · [[caza-de-ofertas]]
 
 ## Fuentes
+- OUTPUTS/2026-12-21-descripcion-ads-ondas-cerebrales-EN.md (título + descripción de los ads)
 - OUTPUTS/2026-12-21-guiones-ondas-cerebrales-EN.md
 - Biblioteca de Anuncios, dominio ondascerebrales.digitalrevert.com (21/12/2026)

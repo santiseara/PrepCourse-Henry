@@ -23,7 +23,8 @@
 - ✅ 10 ads (6 videos + 4 fotos) en Drive *Test de vida pasada / ADS NORUEGA* y en `anuncios/`.
 - ✅ **VSL `vsl/VSL-DITT-TIDLIGERE-LIV.mp4`** (13:31, 145 MB), avatar en Avatar IV 720p. Control final: labios 0 cuadros en 15 puntos, voz 0 ms, subtítulos 11/16 (los 5 «falsos» son del transcriptor o del borde de la muestra). La oferta («Under denne videoen er det en knapp») arranca a los **702,9 s**.
 - ✅ Gave 1 en audio noruego (11:30) enlazado en la tienda. Impul rechazó el MP4 de 10,2 MB («Failed to fetch») y aceptó el de 6,8 MB (audio a 64 kbps).
-- Falta (de Santiago): subir el VSL a Panda y pasar el embed; cobro, pixel y dominio. Con el embed: `build_idioma.py no <iframe.txt> 703` y volver a pegar el quiz.
+- ✅ Embed de Panda (`05301892…`) pegado y probado en vivo el 21/12: la oferta sigue tapada a los 702 s y se abre a los 703. El audio de Panda coincide con el VSL local.
+- Falta (de Santiago): cobro, pixel y dominio.
 - **A decidir:** el checkout de Impul dice «Garantía 7 días» y el quiz y el VSL prometen 30. Pasa igual en las otras versiones.
 
 ## Preguntas abiertas

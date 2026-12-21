@@ -3,7 +3,7 @@
 - Banners y generador en `OUTPUTS/scripts-quiz/checkout-banners/`. WIKI: quizzes-reglas-de-armado (receta y checklist), retrato-del-amor, vidas-pasadas.
 
 ## 2026-12-21 — Vidas Pasadas NO: 10 ads, VSL y audio del Gave 1
-- 10 ads en Drive ADS NORUEGA, VSL de 13:31 montado y controlado (oferta a los 702,9 s), audio del Gave 1 en la tienda. Falta el embed de Panda. WIKI: `vidas-pasadas-no.md`, index. Scripts en `ads-no-1221/`.
+- 10 ads en Drive ADS NORUEGA, VSL de 13:31 montado y controlado (oferta a los 702,9 s), audio del Gave 1 en la tienda. Embed de Panda pegado y probado en vivo (703 s). WIKI: `vidas-pasadas-no.md`, index. Scripts en `ads-no-1221/`.
 
 ## 2026-12-21 — Vidas Pasadas NO: quiz, ebooks, tienda y pospagos
 - Tienda `ditt-tidligere-liv` (179 kr / US$ 17,90) copiada de la eslovaca: quiz, 8 productos, 8 TSL, gracias y embudo activo recorrido en la demo. Guiones de ads y VSL en OUTPUTS. Videos y VSL en producción.

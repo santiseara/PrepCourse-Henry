@@ -3,7 +3,7 @@
 - WIKI nueva `vidas-pasadas-no.md`, index.
 
 ## 2026-12-21 — Retrato del Amor NO: quiz, tienda y pospagos
-- Tienda `kjaerlighetens-portrett` publicada: quiz a 179 kr con 2 videos, 8 productos, 8 TSL, gracias y embudo activo recorrido en la demo. Guiones y descripción en OUTPUTS (noruego y español). 9 de 10 anuncios en Drive ADS NORUEGO (el 05, en moderación de HeyGen); 5 ebooks de la IA de Impul en cola.
+- Tienda `kjaerlighetens-portrett` publicada: quiz a 179 kr con 2 videos, 8 productos, 8 TSL, gracias y embudo activo recorrido en la demo. Guiones y descripción en OUTPUTS (noruego y español). 10 anuncios en Drive ADS NORUEGO; ebooks y checkout controlados. Terminado.
 - WIKI: `retrato-del-amor.md` (sección 🇳🇴), index.
 
 ## 2026-12-21 — Ondas Cerebrales EN: análisis y 10 ads

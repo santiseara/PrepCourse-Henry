@@ -1,6 +1,9 @@
 ## 2026-12-20 — Caza de ofertas raras (estilo Pineal Defender)
 - Nueva preferencia de Santiago: nichos y promesas raras. 5 ofertas en `OUTPUTS/2026-12-20-caza-ofertas-raras.md` + links. Dominios a `.ofertas-quemadas.txt`. WIKI: caza-de-ofertas, index.
 
+## 2026-12-21 — Competencia de idiomas nuevos
+- Biblioteca de Anuncios en NO, SE, FI, HR, TR y DK para Retrato y Vidas Pasadas → `OUTPUTS/2026-12-21-competencia-idiomas-nuevos-retrato-vidas-pasadas.md`, enlazado en el índice.
+
 ## 2026-12-21 — TSL post-compra AR: valores tachados y fotos por incluido
 - Corrección de Santiago: en «Lo que se abre cuando tocás el botón» cada valor va tachado y cada incluido lleva su foto estilo Hígado Sano (libro/tablet/celular). 42 fotos hechas en su ChatGPT con la tapa real como referencia, subidas a Recursos y pegadas en los 8 upsells de Vidas Pasadas AR y Retrato AR. Regla en `WIKI/tsl-pospago.md`.
 

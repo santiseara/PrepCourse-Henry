@@ -1,6 +1,9 @@
 ## 2026-12-20 — Caza de ofertas raras (estilo Pineal Defender)
 - Nueva preferencia de Santiago: nichos y promesas raras. 5 ofertas en `OUTPUTS/2026-12-20-caza-ofertas-raras.md` + links. Dominios a `.ofertas-quemadas.txt`. WIKI: caza-de-ofertas, index.
 
+## 2026-12-21 — TSL post-compra AR: valores tachados y fotos por incluido
+- Corrección de Santiago: en «Lo que se abre cuando tocás el botón» cada valor va tachado y cada incluido lleva su foto estilo Hígado Sano (libro/tablet/celular). 42 fotos hechas en su ChatGPT con la tapa real como referencia, subidas a Recursos y pegadas en los 8 upsells de Vidas Pasadas AR y Retrato AR. Regla en `WIKI/tsl-pospago.md`.
+
 ## 2026-12-20 — Pospagos AR con el molde Hígado Sano
 - Relevado entero el embudo post-compra de higado-sano.impultienda.ar (4 UP TSL largos + 4 DS con juegos, todo al 50 %), estructura en `WIKI/tsl-pospago.md`.
 - Vidas Pasadas AR y Retrato del Amor AR: precios de ellos (UP1 $ 193.999, UP2-4 $ 74.999, DS 50 %), asistente en UP1, Retrato con 4.º upsell (El Corte de Linaje), DS con tragamonedas / ruleta / cajas / raspadita. Generador `OUTPUTS/scripts-vsl/tsl_hs_ar.py`. Las demás tiendas no se tocaron.

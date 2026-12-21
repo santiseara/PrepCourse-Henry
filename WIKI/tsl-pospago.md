@@ -98,6 +98,12 @@ Pedido de Santiago: *"esta misma estructura de tsl para las tiendas de retrato y
   - Generador: `OUTPUTS/scripts-vsl/tsl_hs_ar.py` + textos `tsl_hs_ar_textos.py` → `tsl_hs_ar/<tienda>/{UP,DS}n.html`. El HTML anterior de cada oferta quedó en el `localStorage` del panel (`hsar_bak_<vp|ra>_<UPn|DSn>`).
   - Impul redondea el 50 % en pesos: DS1 cobra **$ 97.000** (no 96.999,50) y DS2-4 **$ 37.500**.
   - Los «incluidos» de cada UP se chequearon contra los PDF reales: no se lista nada que el PDF no tenga.
+- 🔧 **Corrección de Santiago (21/12/2026) — los «incluidos» van como los de ellos:**
+  - **El valor de cada incluido va TACHADO** («Valor: ~~$ 150.000~~», tachado en rojo). Ahí está la oferta: nunca un valor sin tachar.
+  - **Cada incluido lleva su foto** (3:2, 1100×734 WebP): la escena oscura con el libro de la colección, la tablet o el celular con el chat, y el regalo como caja de regalo con los libros. La tapa de cada foto es **un libro de la misma colección con el nombre del incluido** (arriba, chico, el nombre del producto; grande, el del incluido). La pastilla «INCLUIDO · N · DIGITAL» va encima de la foto.
+  - Cómo se hacen: **ChatGPT de Santiago en su Chrome** (Nano Banana en AI Studio ya pide plan pago, 21/12). Una conversación por producto: se adjunta la tapa real del producto (la imagen del ebook en Impul) como referencia de estilo y se mandan las indicaciones de a una; ~20-40 s por foto. Indicaciones en `OUTPUTS/scripts-vsl/tsl_hs_ar_fotos.py`. Se suben a **Recursos** de cada tienda y los links quedan en `tsl_hs_ar_fotos_urls.json`; el generador las pone solo.
+  - ⚠️ Al bajarlas de ChatGPT: cada imagen aparece **dos veces** en la página y las que salen de pantalla se desmontan. Hay que tomarlas por respuesta (`[data-response-body]`) y revisar una hoja de contactos antes de subir: así se cazaron 2 repetidas.
+  - Fotos en `~/Desktop/Vidas Pasadas/.taller/pospagos-ar/fotos-tsl/` y `~/Desktop/retrato-del-amor/pospagos-tsl/fotos-tsl/`.
 - ⚠️ Error de ellos: en las cajas el regalo dice «53 %» y aplica 50 %. En los nuestros el número cantado es 50.
 
 ## Preguntas abiertas

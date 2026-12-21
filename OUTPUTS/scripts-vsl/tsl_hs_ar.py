@@ -80,6 +80,11 @@ CSS = r"""
 #hsar .inc h4{font:800 17px/1.25 Inter;margin:0 0 6px}
 #hsar .inc p{margin:0;color:var(--mu);font-size:14.5px}
 #hsar .inc p b{color:var(--tx);white-space:nowrap}
+#hsar .inc p s{color:var(--tx);font-weight:800;white-space:nowrap;text-decoration-thickness:2px;text-decoration-color:#ff5a4e}
+#hsar .inc.foto{padding:0;overflow:hidden;position:relative}
+#hsar .inc.foto img{display:block;width:100%;aspect-ratio:3/2;object-fit:cover}
+#hsar .inc.foto small{position:absolute;top:10px;left:10px;background:rgba(0,0,0,.62);border:1px solid var(--line);border-radius:99px;padding:5px 10px;backdrop-filter:blur(4px)}
+#hsar .inc.foto .tx{padding:14px 16px 16px}
 #hsar .ancla{text-align:center;font:600 15px/1.5 Inter;margin:22px 0 20px;color:var(--tx)}
 #hsar .cita{display:flex;gap:14px;align-items:flex-start;background:rgba(255,255,255,.04);border-left:3px solid var(--ac);border-radius:12px;padding:16px;margin:8px 0 28px}
 #hsar .cita i{flex:none;width:44px;height:44px;border-radius:50%;background:var(--ac);color:var(--bg);display:flex;align-items:center;justify-content:center;font:800 20px Poppins;font-style:normal}
@@ -90,7 +95,7 @@ CSS = r"""
 #hsar .res li{padding:7px 0;border-bottom:1px solid var(--line);font-size:14.5px}
 #hsar .res li:before{content:'✓';color:#2ecc71;font-weight:800;margin-right:8px}
 #hsar .res .vt{color:var(--mu);font-size:15px}
-#hsar .res .vt s{color:var(--mu)}
+#hsar .res .vt s{color:var(--mu);text-decoration-thickness:2px;text-decoration-color:#ff5a4e}
 #hsar .res .hoy{font:800 12px Inter;letter-spacing:.16em;color:var(--ac);margin-top:10px}
 #hsar .res .px{font:400 46px/1.05 Anton,Impact,sans-serif;color:var(--tx);margin:4px 0}
 #hsar .res .pu{font:800 11px Inter;letter-spacing:.12em;color:var(--mu)}
@@ -225,8 +230,13 @@ def up(t, n, u):
     B = boton(t, u['si'])
     inc = []
     for i, (ti, tx, va) in enumerate(u['incluye'], 1):
-        v = (' Valor: <b>%s</b>' % va) if va else ''
-        inc.append('<div class="inc fx"><small>INCLUIDO · %d · DIGITAL</small><h4>%s</h4><p>%s%s</p></div>' % (i, ti, tx, v))
+        v = (' <b>Valor:</b> <s>%s</s>' % va) if va else ''
+        src = (t.get('fotos') or {}).get((n, i))
+        if src:
+            inc.append('<div class="inc foto fx"><img src="%s" alt="" loading="lazy"><small>INCLUIDO · %d · DIGITAL</small>'
+                       '<div class="tx"><h4>%s</h4><p>%s%s</p></div></div>' % (src, i, ti, tx, v))
+        else:
+            inc.append('<div class="inc fx"><small>INCLUIDO · %d · DIGITAL</small><h4>%s</h4><p>%s%s</p></div>' % (i, ti, tx, v))
         if i == 2:
             inc.append(B)
     lista = ''.join('<li>%s</li>' % ti for ti, _, _ in u['incluye'])
@@ -422,7 +432,19 @@ def ds(t, n, d):
     return CSS_T(t) + h + JS_DS
 
 
+def cargar_fotos():
+    d = json.load(open(os.path.join(os.path.dirname(os.path.abspath(__file__)), 'tsl_hs_ar_fotos_urls.json')))
+    for t in TIENDAS:
+        x = d.get(t['tema'])
+        if not x: continue
+        t['fotos'] = {}
+        for k, v in x['ts'].items():
+            n, i = map(int, k[2:].split('_'))
+            t['fotos'][(n, i)] = 'https://cdn.impultienda.ar/store-resources/%s/%s_%s-up%d-%d.webp' % (x['store'], v, t['tema'], n, i)
+
 if __name__ == '__main__':
+    import json
+    cargar_fotos()
     for t in TIENDAS:
         d = os.path.join(OUT, t['slug']); os.makedirs(d, exist_ok=True)
         for n, u in t['ups'].items():

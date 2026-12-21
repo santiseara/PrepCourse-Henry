@@ -35,6 +35,11 @@
 - ⚠️ **Los precios están escritos en el bloque.** Si cambian los precios de los pospagos, hay que regenerarlo.
 - El checkout del pospago no muestra ni el nombre ni el precio del producto (resumen apagado): por eso la cabecera los dice.
 
+## Entregable conectado (21/12/2026)
+- Pedido de Santiago: el link de la **landing** (`https://retratos-del-amor.impultienda.ar/`) quedó en «Link de descarga externa» del principal «Retratos del Amor» de `retrato-del-amor`. El mail de compra manda la app, sin pedir mail para entrar. El link `/m` del área **no se usa más**.
+- Precios de la app y de las cabeceras del checkout pasados a los de antes ($ 23.990 / 32.990 / 15.990 / 16.990). Para cambiar sólo precios se reemplaza el texto en la página guardada (no hace falta volver a mapear las fotos).
+- Próximo: la misma app en un área por idioma para cada tienda de Retrato y Vidas Pasadas (espera la lista de idiomas de Santiago); pospagos y precios iguales a los del embudo de cada tienda, moneda local en la app y US$ en el checkout.
+
 ## Lo aprendido de la plataforma
 - El contenido **Texto** acepta HTML con `<style>`, `<details>`, botones e imágenes: así se copia el diseño. La portada de cada contenido se muestra entera adentro.
 - Los **productos de acceso** propios del área cobran sólo en **USD** y necesitan Impul Pay o Stripe conectado ahí. Por eso se usaron los checkouts de la tienda AR. Con productos de acceso, la compra se desbloquearía sola dentro de la app.

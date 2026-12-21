@@ -104,6 +104,10 @@ Pedido de Santiago: *"esta misma estructura de tsl para las tiendas de retrato y
   - Cómo se hacen: **ChatGPT de Santiago en su Chrome** (Nano Banana en AI Studio ya pide plan pago, 21/12). Una conversación por producto: se adjunta la tapa real del producto (la imagen del ebook en Impul) como referencia de estilo y se mandan las indicaciones de a una; ~20-40 s por foto. Indicaciones en `OUTPUTS/scripts-vsl/tsl_hs_ar_fotos.py`. Se suben a **Recursos** de cada tienda y los links quedan en `tsl_hs_ar_fotos_urls.json`; el generador las pone solo.
   - ⚠️ Al bajarlas de ChatGPT: cada imagen aparece **dos veces** en la página y las que salen de pantalla se desmontan. Hay que tomarlas por respuesta (`[data-response-body]`) y revisar una hoja de contactos antes de subir: así se cazaron 2 repetidas.
   - Fotos en `~/Desktop/Vidas Pasadas/.taller/pospagos-ar/fotos-tsl/` y `~/Desktop/retrato-del-amor/pospagos-tsl/fotos-tsl/`.
+- ↩️ **21/12/2026 — Santiago: "No funcionó aumentarlo", vuelven los precios de antes** (la estructura TSL, el orden y los DS al 50 % quedan):
+  - **Vidas Pasadas AR:** Elías $ 13.990 · Don Salim $ 23.990 · Cuenta de los Tuyos $ 32.990 · Corte de Linaje $ 16.990.
+  - **Retrato AR:** Asistente $ 23.990 · Ritual de Año Nuevo $ 32.990 · 7 Señales $ 15.990 · Corte de Linaje $ 16.990 (nuevo: mismo precio que en VP, pedido de él).
+  - Sólo se cambió el **Precio** de cada producto en Diseño de ebooks; el precio original (tachado) quedó igual que el «Valor total» de cada TSL. Las páginas usan `{price}`: la demo de Retrato cobra $ 23.990 en el UP1.
 - ⚠️ Error de ellos: en las cajas el regalo dice «53 %» y aplica 50 %. En los nuestros el número cantado es 50.
 
 ## Preguntas abiertas

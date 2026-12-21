@@ -10,10 +10,10 @@ for i,m in enumerate(M):
         if x['tipo']!='Texto': continue
         its.append(dict(t=x['t'],s=x.get('sub',''),h=body(x['h']),img=f'@@it{i}_{k}@@' if x.get('img') else ''))
     D['mods'].append(dict(t=m['t'],s=m['sub'],img=f'@@mod{i}@@',items=its))
-U=[('El Asistente Personal de Marta','Para cuando no sepas qué contestarle','aaaba17a-f1ec-40f9-9703-007d4854947d','193.999','440.000'),
-('El Ritual de Año Nuevo para el Amor','La noche del 31 es una puerta','add2b757-82a3-416a-94cd-3f99d9561f42','74.999','240.000'),
-('Las 7 Señales de tu Llama Gemela','Para saber si es él','cebc1ac7-1f90-47b1-b0d9-33f851a663c9','74.999','160.000'),
-('El Corte de Linaje','Para que la historia termine en vos','120e1905-e658-46a6-8db4-d8de5a61709b','74.999','180.000')]
+U=[('El Asistente Personal de Marta','Para cuando no sepas qué contestarle','aaaba17a-f1ec-40f9-9703-007d4854947d','23.990','440.000'),
+('El Ritual de Año Nuevo para el Amor','La noche del 31 es una puerta','add2b757-82a3-416a-94cd-3f99d9561f42','32.990','240.000'),
+('Las 7 Señales de tu Llama Gemela','Para saber si es él','cebc1ac7-1f90-47b1-b0d9-33f851a663c9','15.990','160.000'),
+('El Corte de Linaje','Para que la historia termine en vos','120e1905-e658-46a6-8db4-d8de5a61709b','16.990','180.000')]
 D['ups']=[]
 for n,(t,s,i,p,c) in enumerate(U):
     x=M[6]['items'][n]; h=body(x['h'])

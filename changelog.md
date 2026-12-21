@@ -1,3 +1,7 @@
+## 2026-12-21 — AR: app como entregable y pospagos a los precios de antes
+- Link de la landing del área en «Link de descarga externa» del principal de Retrato AR.
+- Pospagos de Vidas Pasadas AR y Retrato AR vuelven a sus precios de antes del 20/12; el Corte de Linaje de Retrato a $ 16.990. App y cabeceras del checkout actualizadas. Detalle en `WIKI/tsl-pospago.md`.
+
 ## 2026-12-21 — Retrato AR: checkout propio para cada pospago
 - Bloque «HTML personalizado» en el checkout de `retrato-del-amor`: cada uno de los 4 pospagos muestra su cabecera (tapa, puntos, precio) en lugar del banner del front. Probado en vivo. WIKI `app-de-entrega-area-impul.md`; `checkout_ups.py` en scripts.
 

@@ -1182,6 +1182,7 @@ Santiago, sobre la primera versión del quiz de [[sumaai]]: *"Muy malo el quiz, 
 - [ ] Espaciado amplio en la oferta
 - [ ] Precio, tachado, cuotas, % OFF y FAQ consistentes
 - [ ] Todos los CTAs con el link de checkout correcto
+- [ ] Retrato / Vidas Pasadas en otro idioma: checkout igual al argentino (banner y botón traducidos, sellos, 30 días, sin resumen ni teléfono)
 - [ ] Notificaciones discretas con cupos que solo bajan
 - [ ] .txt + carpeta de imágenes + PRUEBA.html + copia en OUTPUTS
 
@@ -1242,6 +1243,22 @@ Santiago: *"El emoji de las baterías se ve muy mal."* Eran las opciones de nive
 ## ⛔ 2026-12-18 · Nombre de la tienda y tienda sin esperar (REGLA FIJA)
 - *"cuando crees la tienda, la nomenclatura es bandera del país y al lado entre paréntesis las siglas de la oferta, y después el nombre de la tienda"* → **`🇺🇦 (RA) Портрет кохання`** (RA = Retrato del Amor, VP = Vidas Pasadas…). Checkout y pestaña sin bandera ni siglas.
 - *"Cuando termines todo ya podés crear la tienda… no esperes que te lo diga, porque tenemos ilimitadas"* → la tienda (quiz + ebooks + pospagos) se crea sola al final de cada oferta nueva.
+
+## ⛔ 2026-12-21 · El checkout de Retrato y Vidas Pasadas es igual al argentino (REGLA FIJA)
+Santiago: *"Quiero que todas tengan el mismo diseño de checkout que el de las tiendas de Argentina"*. Vale para toda tienda nueva de estas dos ofertas en otro idioma, además de los mismos ebooks y pospagos. Referencias: `retrato-del-amor` y `tu-vida-pasada`.
+
+En *Personalización → Diseño de checkout*:
+- **Arriba del checkout:** bloque Imagen con el banner rehecho en el idioma. Ancho 94 % (Retrato) o 96 % (Vidas Pasadas), espacios en 0.
+- **Botón de pago:** texto traducido de «RECIBÍ LO QUE YA ES TUYO» (Retrato) o «recibí tu mapa» (Vidas Pasadas). Color `#1fbd00` o `#28b800`.
+- **Resumen de compra:** Oculto. **Anuncio de bonos:** Cantidad. **Apariencia:** Sellos, garantía visible de 30 días. **Order bumps:** Clásica.
+- **Datos del comprador:** Nombre y Apellido prendidos, **Teléfono apagado**, sin dirección.
+- Barra superior con candado prendida; barra de compradores y oferta de salida apagadas.
+
+**Banner:** `OUTPUTS/scripts-quiz/checkout-banners/`. Se agrega la tienda en `textos.py` y se corre `python3 armar.py <slug>`; sale en `out/banner-<slug>.webp`.
+
+**Control:** recargar el editor y releer todo después de guardar. En la checa de Retrato el panel dijo que guardó y la garantía seguía en 7 días.
+
+**Estado al 21/12:** las 32 tiendas en otros idiomas, releídas y con la misma configuración. Las polacas, la francesa de Retrato y las húngaras conservan el banner de Santiago; `elozo-eletek-terkep` conserva sus colores violetas.
 
 ## Registro de correcciones
 | Fecha | Quiz | Corrección | Regla |

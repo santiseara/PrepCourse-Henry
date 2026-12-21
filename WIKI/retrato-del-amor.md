@@ -388,6 +388,9 @@
 - ⚠️ **Mac compartida entre sesiones (21/12):** dos sesiones renderizando a la vez llevaron la carga a más de 300. Whisper va en **un solo proceso** (`transcribir.py`, carga el modelo una vez) y los montajes de a dos (`uno.sh`), con candado en `uso.json`.
 - Falta (de Santiago): cobro, pixel y dominio.
 
+## 🛒 Checkout — igual al argentino en todos los idiomas (21/12/2026)
+Regla y receta completa en [[quizzes-reglas-de-armado]]. Banners en `OUTPUTS/scripts-quiz/checkout-banners/`.
+
 ## 📝 Descripción de los anuncios — molde fijo para todos los idiomas (18/12/2026)
 - **Regla de Santiago (18/12):** cuando pida «la descripción de los anuncios» de Retrato en otro idioma, se entrega **siempre este mismo texto** traducido a ese idioma, sin cambiar la estructura. La experta va con el nombre local del país (regla Marta Ríos a la local: HU = **Márta Rácz**, UA = **Марта Потоцька**, …), nunca «Marta Ríos».
 - **Molde (húngaro, tal como lo pasó él, con el nombre corregido):**

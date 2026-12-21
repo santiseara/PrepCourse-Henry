@@ -106,6 +106,9 @@ Santiago: *"Necesito que me hagas el quiz de vidas pasadas en español neutro, e
 
 > **12/12/2026 — Pospagos pasados a TSL** (sin VSL, mismos productos) y downsells fijos en 50 %. Detalle en [[tsl-pospago]]. Tiendas: tu-vida-pasada (AR) y tu-vida-pasada-latam (tachado corregido a US$).
 
+## 🛒 Checkout — igual al argentino en todos los idiomas (21/12/2026)
+Regla y receta completa en [[quizzes-reglas-de-armado]]. Banners en `OUTPUTS/scripts-quiz/checkout-banners/`.
+
 ## 📝 Descripción de los anuncios — molde fijo para todos los idiomas (18/12/2026)
 - **Regla de Santiago (18/12):** cuando pida «la descripción de los anuncios» de Vidas Pasadas en un idioma, se entrega **siempre este mismo texto** traducido fiel, sin reescribirlo. El experto va con el nombre local del país (HU = **Varga Gábor**, UA = **Ілля Варченко**, …). El botón se nombra como lo muestra Meta en ese idioma («További információ», «Детальніше», «Más información»).
 - **Molde (húngaro, tal como lo pasó él):**

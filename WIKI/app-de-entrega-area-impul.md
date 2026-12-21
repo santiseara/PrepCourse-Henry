@@ -19,6 +19,14 @@
 | Las 7 Señales | $74.999 (160.000) | `cebc1ac7…` |
 | El Corte de Linaje | $74.999 (180.000) | `120e1905…` |
 
+## Versión web sin login (21/12/2026)
+- Santiago probó el área como miembro y le gustó. Pero quiere lo mismo que la del hígado: link en el mail y entrar **sin pedir nada**.
+- El área **siempre pide el mail** y sólo crea miembros con compras de su propio checkout; una venta en `retrato-del-amor` no da acceso. No hay modo público.
+- Solución: la misma app como **página única** (`web.py` → `app-web.html`, ~178 KB) pegada en la **Landing de venta del área**: `https://retratos-del-amor.impultienda.ar/`. La landing acepta `<style>` y `<script>`; Impul agrega solo el pixel y el tracking. No usar `{{` en el HTML (son tokens de Impul).
+- Estructura copiada de la referencia: Inicio (tu compra, retrato, día del plan, todo sobre tu retrato, regalos, complementos), Mi plan, Regalos, Tienda y Ayuda; ficha del producto en ventana con «Comprar ahora» al checkout en pesos. Avance y tamaño de letra en el `localStorage` del celular.
+- Las fotos salen del área (`sb.impultienda.ar/storage/.../members-public/...`, públicas). **Recursos no acepta PDF:** los libros se guardan con «Guardar el libro en PDF» (imprimir).
+- Pendiente de él: si la quiere como entregable, poner ese link en «Link de descarga externa» del producto principal de `retrato-del-amor` (reemplaza al PDF en el mail). **No hacerlo sin su OK.**
+
 ## Lo aprendido de la plataforma
 - El contenido **Texto** acepta HTML con `<style>`, `<details>`, botones e imágenes: así se copia el diseño. La portada de cada contenido se muestra entera adentro.
 - Los **productos de acceso** propios del área cobran sólo en **USD** y necesitan Impul Pay o Stripe conectado ahí. Por eso se usaron los checkouts de la tienda AR. Con productos de acceso, la compra se desbloquearía sola dentro de la app.

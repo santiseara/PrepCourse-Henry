@@ -1,3 +1,6 @@
+## 2026-12-21 — App de Retrato AR: versión web sin login
+- La app como página única pegada en la landing del área (`retratos-del-amor.impultienda.ar`), sin mail para entrar. WIKI `app-de-entrega-area-impul.md`; `web.py` en scripts.
+
 ## 2026-12-21 — App de entrega de Retrato del Amor AR (prueba)
 - Área `retratos-del-amor` de Impul: apariencia, 5 banners, 8 módulos, 57 contenidos, 4 PDF y los 4 pospagos con su checkout en pesos. Sin conectar a la tienda ni al embudo. WIKI nueva `app-de-entrega-area-impul.md`, index. Scripts en `OUTPUTS/scripts-quiz/retrato-amor/app-ar/`.
 

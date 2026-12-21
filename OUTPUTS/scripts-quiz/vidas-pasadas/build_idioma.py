@@ -1,5 +1,5 @@
 # Vidas Pasadas EN / HU / PL: traduce el quiz argentino SIN tocar diseño ni lógica (mismo método que fr/build_fr.py).
-# Uso: python3 build_idioma.py en|hu|pl|de|pt|cs|uk|bg|sk [iframe.txt] [segundos_oferta]
+# Uso: python3 build_idioma.py en|hu|pl|de|pt|cs|uk|bg|sk|no [iframe.txt] [segundos_oferta]
 import sys, os, re
 L = sys.argv[1]
 SRC = os.path.expanduser('~/Desktop/Vidas Pasadas/landing/quiz-vidas-pasadas.html')
@@ -11,7 +11,8 @@ OUT = os.path.expanduser({'en': '~/Desktop/Vidas Pasadas/ingles/landing/quiz-pas
                           'cs': '~/Desktop/Vidas Pasadas/checo/landing/quiz-minule-zivoty.html',
                           'uk': '~/Desktop/Vidas Pasadas/ucraniano/landing/quiz-mynuli-zhyttia.html',
                           'bg': '~/Desktop/Vidas Pasadas/bulgaro/landing/quiz-minali-zhivoti.html',
-                          'sk': '~/Desktop/Vidas Pasadas/eslovaco/landing/quiz-tvoj-minuly-zivot.html'}[L])
+                          'sk': '~/Desktop/Vidas Pasadas/eslovaco/landing/quiz-tvoj-minuly-zivot.html',
+                          'no': '~/Desktop/Vidas Pasadas/noruego/landing/quiz-ditt-tidligere-liv.html'}[L])
 s = open(SRC, encoding='utf-8').read()
 SEG = sys.argv[3] if len(sys.argv) > 3 else '0'
 K = [  # claves en castellano (orden fijo)
@@ -655,6 +656,70 @@ T['sk'] = [
  "'Tento test slúži na zábavu a osobné sprevádzanie. Nenahrádza lekárske, psychologické ani finančné poradenstvo.'",
  "E.nombre = E.nombre || 'Jana';",
 ]
+T['no'] = [
+ '<html lang="nb-NO">',
+ '<title>Test av tidligere liv — Gratis test</title>',
+ '>Kontakt</a>', '>Personvernerklæring</a>', '>Vilkår for bruk</a>', '>JEG VIL HA TYDNINGEN MIN</a>',
+ '<template id="vsl-template"></template>',
+ "MARCA          : 'Ditt tidligere liv'", "EMPRESA        : 'Ditt tidligere liv'",
+ 'PRECIO         : 179,',
+ 'PRECIO_TACHADO : 3660,          /* stack del VSL NO: 2 690 + 290 + 390 + 290 = 3 660 kr · 179 kr */',
+ 'SEGUNDOS_OFERTA: ' + SEG + ',           /* = el 7:30 del VSL argentino, misma frase en el VSL noruego */',
+ "function pesos(n){ return n.toLocaleString('nb-NO') + ' kr'; }",
+ "var ahorro = CONFIG.PRECIO_TACHADO - CONFIG.PRECIO;",
+ "var f  = E.dia + '.' + (E.mes + 1) + '.' + E.anio;",
+ "['Januar','Februar','Mars','April','Mai','Juni','Juli','August','September','Oktober','November','Desember']",
+ 'data-back>← Tilbake</button>', "'Steg ' + paso + ' av ' + TOTAL_PREG",
+ '<span class="badge">GRATIS TEST</span>',
+ 'Finn ut <b>hvem du var</b> i et <em>tidligere liv</em>',
+ 'Svar på 7 raske spørsmål. <strong>Tallene</strong> dine viser hvem du var — og hvorfor det forklarer så mye av det som skjer med deg i dag.',
+ '<p class="sosTxt">Du er:</p>', '<div class="lb">KVINNE</div>', '<div class="lb">MANN</div>',
+ '⏱ Tar under 2 minutter · 🔒 100 % anonymt',
+ "var est = { 0:'Vinter', 3:'Vår', 6:'Sommer', 9:'Høst' };",
+ "var lbl = { 0:'Januar – Mars', 3:'April – Juni', 6:'Juli – September', 9:'Oktober – Desember' };",
+ "titulo('Hvilken <em>måned</em> er du født i?')", "titulo('Og hvilken <em>dag</em>?')",
+ "titulo('Hvilket <em>tiår</em> er du født i?')", "titulo('Og hvilket <em>år</em>?')",
+ "g('Gift eller i et forhold','Gift eller i et forhold')", "g('Skilt','Skilt')", "g('Enke','Enkemann')", "g('Singel','Singel')",
+ "titulo('Akkurat nå <em>er</em> du:')",
+ "[['💰','Penger'], ['❤️','Kjærlighet'], ['🌿','Helse'], ['🧘','Ro og lykke']]",
+ "titulo('Hvilket område i livet ditt stopper alltid <em>opp</em> på det samme stedet?')",
+ "['🌀','Det ryker i siste liten']", "['⚡','Noe uventet dukker opp']", "['🤝','Det havner hos noen andre']",
+ "g('Jeg bremser meg selv','Jeg bremser meg selv')",
+ "titulo('Når noe bra er i ferd med å <em>gå i orden</em>, hva pleier å skje?')",
+ "titulo('Hva er <em>fornavnet</em> ditt?')",
+ 'Tydningen din lages ut fra navnet og fødselsdatoen din. Ikke noe mer.',
+ 'placeholder="Skriv fornavnet ditt"', '>TRYKK FOR Å FORTSETTE</button>',
+ "Analyserer svarene dine, ",
+ 'Regner ut fødselsdatoen din', 'Kobler tallet ditt til navnet ditt', 'Ser etter mønsteret som gjentar seg', 'Åpner opptegnelsen over ditt tidligere liv',
+ '<div class="resKick">Tidligere liv</div>',
+ '<i>Din vei</i>', '<i>Din dag</i>', '<i>Ditt karmiske tall</i>',
+ 'To av de tre tallene dine er allerede synlige. Det tredje — det du bærer med deg fra før — åpnes i tydningen.',
+ 'Gjelden din er allerede funnet',
+ "'<h3 class=\"ofTit\"><em>Ritualet for karmisk oppgjør</em> · ' + esc(E.nombre) + '</h3>'",
+ "<b>Ritualet for karmisk oppgjør</b>: steg for steg sammen med Elias finner du livene som etterlot seg en gjeld, og gjør opp for dem én etter én.' + val(2690)",
+ "<b>Kartet over dine tidligere liv</b>: det karmiske tallet ditt, navnet ditt fra et annet liv, hvorfor gjelden alltid kommer tilbake når det gjelder ' + esc(areaTxt()) + ', og hvordan du gjør den opp.'",
+ "<b>Gave 1 · Den første nattens lettelse</b>: et lydopptak du kan høre på allerede i kveld før du legger deg.' + val(290)",
+ "<b>Gave 2 · Kartet over karmiske bånd</b>: hvem i familien din som bærer en gammel gjeld sammen med deg.' + val(390)",
+ "<b>Gave 3 · Kalenderen over dine sterkeste dager</b>: hele året, regnet ut fra fødselsdatoen din.' + val(290)",
+ '<div class="kk">Inne i Kartet ditt</div>', '<h4>Portrettet ditt fra et tidligere liv</h4>',
+ 'Avsløres sammen med Kartet ditt og navnet ditt fra et annet liv',
+ "'<div class=\"vtot\">Samlet verdi: <s>'",
+ "'<span class=\"ahorro\">Du sparer ' + pesos(ahorro) + ' · −' + off + ' %</span>'",
+ "'<div class=\"cuotas\"><b>Engangsbetaling</b> · mindre enn en middag på restaurant</div>'",
+ '>JEG VIL HA RITUALET MITT</a>',
+ '<span>⚡ Lydopptaket med en gang</span><span>🔒 Trygg betaling</span><span>↩️ 30 dagers garanti</span>',
+ 'font-size="10.5" letter-spacing="1.2" fill="url(#sg)">DAGER</text>', 'fill="#A99CC4">GARANTI</text>',
+ '<p><b>Garanti med et håndtrykk.</b> Hvis du når som helst i løpet av <b>30 dager</b> føler at dette ikke er noe for deg, skriver du til oss, så betaler vi tilbake hver krone. Ingen spørsmål. Og de tre gavene får du beholde uansett.</p>',
+ "'Engangsbetaling · Ikke noe abonnement · Lydopptaket får du med en gang, og Kartet ditt på e-post innen 24 timer</p>'",
+ "(n ? 'Verdi: ' + pesos(n) : 'Inkludert')",
+ "['penger','kjærlighet','helse','indre ro']",
+ "'<div class=\"tag\">Tydningen din på video</div>'",
+ "'<p>Videoen kommer om et øyeblikk.</p>'",
+ "av.innerHTML = '';",
+ "'. Alle rettigheter forbeholdt.<br>'",
+ "'Denne testen er ment som underholdning og personlig følge. Den erstatter ikke medisinsk, psykologisk eller økonomisk rådgivning.'",
+ "E.nombre = E.nombre || 'Anne';",
+]
 assert len(K) == len(T[L]), (len(K), len(T[L]))
 falta = [a[:90] for a in K if a not in s]
 assert not falta, 'NO ESTÁN: ' + repr(falta)
@@ -666,7 +731,7 @@ if len(sys.argv) > 2 and sys.argv[2] != '-':
     s = s.replace('<template id="vsl-template"></template>', '<template id="vsl-template">' + ifr + '</template>')
 vis = re.sub(r'data:[^"\')]+', '', s)
 vis = re.sub(r'/\*.*?\*/', '', vis, flags=re.S)
-for w in ['Volver', 'Paso ', 'naciste' if L != 'pt' else 'zzz', 'Ritual de Saldo' if L != 'pt' else 'zzz', 'cuotas de', 'Regalo ', 'Mapa de', 'Tocá', 'Escribí', 'Mercado Pago', 'GRATIS', ' vos ', 'Elías' if L in ('hu', 'pt', 'uk', 'bg', 'sk') else 'zzz']:
+for w in ['Volver', 'Paso ', 'naciste' if L != 'pt' else 'zzz', 'Ritual de Saldo' if L != 'pt' else 'zzz', 'cuotas de', 'Regalo ', 'Mapa de', 'Tocá', 'Escribí', 'Mercado Pago', 'GRATIS' if L != 'no' else 'TEST GRATIS', ' vos ', 'Elías' if L in ('hu', 'pt', 'uk', 'bg', 'sk', 'no') else 'zzz']:
     assert w not in vis, 'QUEDÓ: ' + w
 os.makedirs(os.path.dirname(OUT), exist_ok=True)
 open(OUT, 'w', encoding='utf-8').write(s)

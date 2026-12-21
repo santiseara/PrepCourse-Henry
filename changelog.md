@@ -1,3 +1,7 @@
+## 2026-12-21 — Vidas Pasadas NO: quiz, ebooks, tienda y pospagos
+- Tienda `ditt-tidligere-liv` (179 kr / US$ 17,90) copiada de la eslovaca: quiz, 8 productos, 8 TSL, gracias y embudo activo recorrido en la demo. Guiones de ads y VSL en OUTPUTS. Videos y VSL en producción.
+- WIKI nueva `vidas-pasadas-no.md`, index.
+
 ## 2026-12-21 — Retrato del Amor NO: quiz, tienda y pospagos
 - Tienda `kjaerlighetens-portrett` publicada: quiz a 179 kr con 2 videos, 8 productos, 8 TSL, gracias y embudo activo recorrido en la demo. Guiones y descripción en OUTPUTS (noruego y español). 9 de 10 anuncios en Drive ADS NORUEGO (el 05, en moderación de HeyGen); 5 ebooks de la IA de Impul en cola.
 - WIKI: `retrato-del-amor.md` (sección 🇳🇴), index.

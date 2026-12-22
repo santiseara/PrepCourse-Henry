@@ -1,0 +1,89 @@
+{
+ "L": {
+  "back": "Takaisin",
+  "hello": "Hei, olen Elias Varjola",
+  "your_purchase": "Ostoksesi",
+  "purchase_text": "Se, mitä näet tässä, <b>on tuotteesi</b>. Edellisten elämiesi kartta, Karmisen tilinteon rituaali ja lahjasi ovat täällä sisällä. Mitään ei lähetetä sinulle sähköpostilla eikä postitse.",
+  "chip1": "100 % digitaalinen",
+  "chip2": "Luetaan puhelimella",
+  "chip3": "Ikuisesti sinun",
+  "btn_main": "Avaa karttani",
+  "btn_save": "Tallenna puhelimeeni",
+  "hero_kicker": "Karminen merkintäsi",
+  "hero_title": "Karttasi on valmis",
+  "hero_btn": "Aloita lukeminen",
+  "plan_kicker": "Karttasi · askel askeleelta",
+  "day_short": "OSA",
+  "plan_continue": "Jatka osaan {n}",
+  "plan_start": "Aloita Eliaksen kirjeestä",
+  "all_about": "",
+  "extras_kicker": "Lisät",
+  "extras_title": "Kun haluat kuitata lisää velkaa",
+  "extras_sub": "Jos haluat mennä askeleen pidemmälle.",
+  "gifts_title": "Lahjasi",
+  "gifts_sub": "Silloin, kun tarvitset niitä",
+  "nav_home": "Alku",
+  "nav_plan": "Karttani",
+  "nav_gifts": "Lahjat",
+  "nav_shop": "Kauppa",
+  "nav_help": "Apua",
+  "of_done": "/ {n} luettu",
+  "day": "Osa",
+  "read_first": "Lue tämä ensin",
+  "read_of": "{a} / {b} luettu",
+  "chapter": "Luku",
+  "save_pdf": "Tallenna PDF-tiedostona",
+  "shop_title": "Elias Varjolan kauppa",
+  "shop_sub": "Jokainen maksetaan kerran ja saapuu sähköpostiisi.",
+  "done": "Luettu",
+  "mark_done": "Merkitse luetuksi",
+  "next": "Seuraava",
+  "sheet_q": "Haluatko lisätä tämän karttaasi?",
+  "one_payment": "Yksi ainoa maksu. Saat sen sähköpostiisi.",
+  "buy": "Osta nyt",
+  "secure": "Turvallinen maksu · 30 päivän takuu",
+  "already": "Oletko jo ostanut tämän? Etsi se sähköpostista, jota käytit maksaessasi.",
+  "no_thanks": "Ei kiitos",
+  "listen": "Kuuntele se tänä iltana sängyssä, kuulokkeilla ja valot sammutettuina.",
+  "audio_title": "Kuuntele äänite"
+ },
+ "mods": {
+  "start": {
+   "t": "Aloita tästä",
+   "s": "2 minuuttia",
+   "items": [
+    {
+     "t": "Ostoksesi",
+     "s": "Mitä ostit ja mistä sen löydät",
+     "h": "<div class=\"ra\"><p class=\"lead\">Kaikki, mitä ostit, on tässä sovelluksessa. Tallenna linkki ja palaa, milloin haluat: se on sinun ikuisesti.</p><h3>Mitä täältä löytyy</h3><ul class=\"ck\"><li><b>Edellisten elämiesi kartta</b>: miten löydät kolme numeroasi, yhdeksän merkintää (kuka olit, mitä nimeä kannoit, mikä velka jäi avoimeksi ja missä se tuntuu tänään) ja mitä voit odottaa tilinteon jälkeen.</li><li><b>Karmisen tilinteon rituaali</b>: kolme vaihetta, selitettynä yksi kerrallaan.</li><li><b>Kolme lahjaasi</b> Lahjat-välilehdellä.</li></ul><div class=\"box\"><b>Tärkeää</b>Tämä on 100 % digitaalinen tuote. Mitään ei lähetetä sinulle sähköpostilla eikä postitse: se, mitä näet tässä, on se, minkä ostit.</div></div>"
+    },
+    {
+     "t": "Mistä aloitat",
+     "s": "Järjestys, jota Elias suosittelee",
+     "h": "<div class=\"ra\"><p class=\"lead\">Kaikkea ei tarvitse lukea tänään. Seuraa tätä järjestystä omaan tahtiisi.</p><ul><li><b>Tänään:</b> Lue Eliaksen kirje ja löydä kolme numeroasi (kartan vaihe 1).</li><li><b>Sen jälkeen:</b> Etsi karminen numerosi yhdeksän merkinnän joukosta ja lue rauhassa vain omasi.</li><li><b>Tänä iltana:</b> Kuuntele Ensimmäisen yön helpotus Lahjat-välilehdeltä.</li><li><b>Seuraavina päivinä:</b> Kirjoita muistiin merkit, joita ilmestyy. Merkkipäiväkirja on kartan lopussa.</li></ul><div class=\"box\"><b>Neuvo</b>Pidä kiinni siitä, mikä koskettaa sinussa jotain, kun luet sen. Jos jokin nimi tai kohtaus tuntuu tutulta, siihen on syy.</div></div>"
+    },
+    {
+     "t": "Tallenna sovellus puhelimeesi",
+     "s": "Niin se on yhden painalluksen päässä",
+     "h": "<div class=\"ra\"><p class=\"lead\">Tallenna se kuin tavallinen sovellus, niin se on aina käsillä eikä sinun tarvitse etsiä sähköpostia.</p><h3>iPhonessa (Safari)</h3><ul><li>Paina jakopainiketta (neliö, josta nuoli osoittaa ylös).</li><li>Valitse ”Lisää Koti-valikkoon”.</li><li>Paina ”Lisää”.</li></ul><h3>Androidissa (Chrome)</h3><ul><li>Paina kolmea pistettä oikeassa yläkulmassa.</li><li>Valitse ”Lisää aloitusnäytölle” tai ”Asenna sovellus”.</li><li>Vahvista.</li></ul><p>Valmista: nyt puhelimessasi on kuvake, joka avaa karttasi suoraan.</p></div>"
+    }
+   ]
+  },
+  "help": {
+   "t": "Apua",
+   "s": "Usein kysyttyä",
+   "items": [
+    {
+     "t": "Usein kysyttyä",
+     "s": "",
+     "h": "<div class=\"ra\"><h3>Lähetetäänkö minulle jotain postitse?</h3><p>Ei. Tämä on 100 % digitaalinen tuote: kaikki on tässä sovelluksessa.</p><h3>Miten löydän karmisen numeroni?</h3><p>Se selitetään kartan vaiheessa 1. Tarvitset syntymäaikasi ja nimesi, samat tiedot, jotka kirjoitit testiin.</p><h3>En tunnista itseäni merkinnästäni. Mitä teen?</h3><p>Laske rauhassa uudelleen: yksi virhe yhteenlaskussa muuttaa numeron. Jos saat saman tuloksen, lue vielä kerran kohta ”Missä se tuntuu tänään”: melkein aina se näkyy juuri siinä.</p><h3>Milloin alan huomata jotain?</h3><p>Jokainen etenee omaan tahtiinsa. Katso kartan lopusta kohta ”Tilinteon jälkeen” ja kirjoita muistiin kaikki, mikä muuttuu, vaikka se tuntuisi pieneltä.</p><h3>Ostin jotain kaupasta. Missä se on?</h3><p>Se tulee sähköpostiin, jota käytit maksaessasi. Jos et näe sitä, katso roskapostista ja tarjouksista.</p><h3>Voinko saada rahani takaisin?</h3><p>Kyllä. Sinulla on 30 päivän takuu: vastaa ostovahvistuksen sähköpostiin, niin saat takaisin joka sentin, ilman kysymyksiä.</p></div>"
+    },
+    {
+     "t": "Ennen kuin jatkat",
+     "s": "",
+     "h": "<div class=\"ra\"><p>Tämä sisältö on luonteeltaan henkistä ja viihteellistä. Se ei korvaa lääketieteellistä, psykologista, oikeudellista eikä taloudellista neuvontaa, eikä se lupaa tuloksia.</p><div class=\"box\"><b>Jos olet vaikeassa tilanteessa</b>Jos olet vaarassa tai sinulla on hyvin raskasta, soita hätänumeroon 112 tai pyydä apua ammattilaiselta.</div></div>"
+    }
+   ]
+  }
+ }
+}

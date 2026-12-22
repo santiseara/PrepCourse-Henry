@@ -1,5 +1,5 @@
 # Vidas Pasadas EN / HU / PL: traduce el quiz argentino SIN tocar diseño ni lógica (mismo método que fr/build_fr.py).
-# Uso: python3 build_idioma.py en|hu|pl|de|pt|cs|uk|bg|sk|no [iframe.txt] [segundos_oferta]
+# Uso: python3 build_idioma.py en|hu|pl|de|pt|cs|uk|bg|sk|no|fi [iframe.txt] [segundos_oferta]
 import sys, os, re
 L = sys.argv[1]
 SRC = os.path.expanduser('~/Desktop/Vidas Pasadas/landing/quiz-vidas-pasadas.html')
@@ -12,7 +12,8 @@ OUT = os.path.expanduser({'en': '~/Desktop/Vidas Pasadas/ingles/landing/quiz-pas
                           'uk': '~/Desktop/Vidas Pasadas/ucraniano/landing/quiz-mynuli-zhyttia.html',
                           'bg': '~/Desktop/Vidas Pasadas/bulgaro/landing/quiz-minali-zhivoti.html',
                           'sk': '~/Desktop/Vidas Pasadas/eslovaco/landing/quiz-tvoj-minuly-zivot.html',
-                          'no': '~/Desktop/Vidas Pasadas/noruego/landing/quiz-ditt-tidligere-liv.html'}[L])
+                          'no': '~/Desktop/Vidas Pasadas/noruego/landing/quiz-ditt-tidligere-liv.html',
+                          'fi': '~/Desktop/Vidas Pasadas/finlandes/landing/quiz-edellinen-elamasi.html'}[L])
 s = open(SRC, encoding='utf-8').read()
 SEG = sys.argv[3] if len(sys.argv) > 3 else '0'
 K = [  # claves en castellano (orden fijo)
@@ -720,6 +721,70 @@ T['no'] = [
  "'Denne testen er ment som underholdning og personlig følge. Den erstatter ikke medisinsk, psykologisk eller økonomisk rådgivning.'",
  "E.nombre = E.nombre || 'Anne';",
 ]
+T['fi'] = [
+ '<html lang="fi-FI">',
+ '<title>Edellisen elämän testi — Ilmainen testi</title>',
+ '>Yhteystiedot</a>', '>Tietosuojaseloste</a>', '>Käyttöehdot</a>', '>HALUAN TULKINTANI</a>',
+ '<template id="vsl-template"></template>',
+ "MARCA          : 'Edellinen elämäsi'", "EMPRESA        : 'Edellinen elämäsi'",
+ 'PRECIO         : 16.9,',
+ 'PRECIO_TACHADO : 338,           /* stack del VSL FI: 247 + 27 + 37 + 27 = 338 € · 16,90 € */',
+ 'SEGUNDOS_OFERTA: ' + SEG + ',           /* = el 7:30 del VSL argentino, misma frase en el VSL finlandés */',
+ "function pesos(n){ return n.toLocaleString('fi-FI', {minimumFractionDigits: n % 1 ? 2 : 0, maximumFractionDigits: 2}) + ' €'; }",
+ "var ahorro = Math.round((CONFIG.PRECIO_TACHADO - CONFIG.PRECIO) * 100) / 100;",
+ "var f  = E.dia + '.' + (E.mes + 1) + '.' + E.anio;",
+ "['Tammikuu','Helmikuu','Maaliskuu','Huhtikuu','Toukokuu','Kesäkuu','Heinäkuu','Elokuu','Syyskuu','Lokakuu','Marraskuu','Joulukuu']",
+ 'data-back>← Takaisin</button>', "'Vaihe ' + paso + ' / ' + TOTAL_PREG",
+ '<span class="badge">ILMAINEN TESTI</span>',
+ 'Selvitä, <b>kuka olit</b> <em>edellisessä elämässä</em>',
+ 'Vastaa 7 nopeaan kysymykseen. <strong>Numerosi</strong> näyttävät, kuka olit — ja miksi se selittää niin paljon siitä, mitä sinulle tapahtuu tänään.',
+ '<p class="sosTxt">Olet:</p>', '<div class="lb">NAINEN</div>', '<div class="lb">MIES</div>',
+ '⏱ Vie alle 2 minuuttia · 🔒 100 % anonyymi',
+ "var est = { 0:'Talvi', 3:'Kevät', 6:'Kesä', 9:'Syksy' };",
+ "var lbl = { 0:'Tammikuu – Maaliskuu', 3:'Huhtikuu – Kesäkuu', 6:'Heinäkuu – Syyskuu', 9:'Lokakuu – Joulukuu' };",
+ "titulo('Missä <em>kuussa</em> olet syntynyt?')", "titulo('Entä minä <em>päivänä</em>?')",
+ "titulo('Millä <em>vuosikymmenellä</em> olet syntynyt?')", "titulo('Entä minä <em>vuonna</em>?')",
+ "g('Naimisissa tai parisuhteessa','Naimisissa tai parisuhteessa')", "g('Eronnut','Eronnut')", "g('Leski','Leski')", "g('Sinkku','Sinkku')",
+ "titulo('Tällä hetkellä <em>olet</em>:')",
+ "[['💰','Raha'], ['❤️','Rakkaus'], ['🌿','Terveys'], ['🧘','Rauha ja onni']]",
+ "titulo('Mikä elämäsi osa-alue <em>pysähtyy</em> aina samaan kohtaan?')",
+ "['🌀','Se kaatuu viime hetkellä']", "['⚡','Tulee jotain odottamatonta']", "['🤝','Se päätyy jollekulle toiselle']",
+ "g('Jarrutan itse itseäni','Jarrutan itse itseäni')",
+ "titulo('Kun jokin hyvä on <em>onnistumassa</em>, mitä yleensä tapahtuu?')",
+ "titulo('Mikä on <em>etunimesi</em>?')",
+ 'Tulkintasi tehdään nimesi ja syntymäaikasi perusteella. Muuta ei tarvita.',
+ 'placeholder="Kirjoita etunimesi"', '>JATKA NAPAUTTAMALLA</button>',
+ "Analysoidaan vastauksiasi, ",
+ 'Lasketaan syntymäaikasi numeroita', 'Yhdistetään numerosi nimeesi', 'Etsitään toistuvaa kaavaa', 'Avataan edellisen elämäsi merkintää',
+ '<div class="resKick">Edellinen elämä</div>',
+ '<i>Tiesi</i>', '<i>Päiväsi</i>', '<i>Karminen numerosi</i>',
+ 'Kaksi kolmesta numerostasi on jo näkyvissä. Kolmas — se, jota kannat mukanasi menneestä — avautuu tulkinnassa.',
+ 'Velkasi on jo löytynyt',
+ "'<h3 class=\"ofTit\"><em>Karmisen tilinteon rituaali</em> · ' + esc(E.nombre) + '</h3>'",
+ "<b>Karmisen tilinteon rituaali</b>: askel askeleelta löydät yhdessä Eliaksen kanssa elämät, joista jäi velka, ja kuittaat ne yksi kerrallaan.' + val(247)",
+ "<b>Edellisten elämiesi kartta</b>: karminen numerosi, nimesi toisesta elämästä, miksi velka palaa aina samaan kohtaan (' + esc(areaTxt()) + ') ja miten kuittaat sen.'",
+ "<b>Lahja 1 · Ensimmäisen yön helpotus</b>: äänite, jonka voit kuunnella jo tänä iltana ennen nukkumaanmenoa.' + val(27)",
+ "<b>Lahja 2 · Karmisten siteiden kartta</b>: kuka perheestäsi kantaa vanhaa velkaa yhdessä sinun kanssasi.' + val(37)",
+ "<b>Lahja 3 · Vahvimpien päiviesi kalenteri</b>: koko vuosi, laskettuna syntymäaikasi mukaan.' + val(27)",
+ '<div class="kk">Karttasi sisällä</div>', '<h4>Muotokuvasi edellisestä elämästä</h4>',
+ 'Paljastuu karttasi mukana, yhdessä toisen elämäsi nimen kanssa',
+ "'<div class=\"vtot\">Arvo yhteensä: <s>'",
+ "'<span class=\"ahorro\">Säästät ' + pesos(ahorro) + ' · −' + off + ' %</span>'",
+ "'<div class=\"cuotas\"><b>Kertamaksu</b> · vähemmän kuin illallinen ravintolassa</div>'",
+ '>HALUAN RITUAALINI</a>',
+ '<span>⚡ Äänite heti</span><span>🔒 Turvallinen maksu</span><span>↩️ 30 päivän takuu</span>',
+ 'font-size="10.5" letter-spacing="1.2" fill="url(#sg)">PÄIVÄÄ</text>', 'fill="#A99CC4">TAKUU</text>',
+ '<p><b>Takuu kuin kädenpuristus.</b> Jos sinusta milloin tahansa <b>30 päivän</b> aikana tuntuu, ettei tämä ole sinua varten, kirjoita meille, niin maksamme takaisin joka sentin. Ei kysymyksiä. Ja kolme lahjaa saat pitää joka tapauksessa.</p>',
+ "'Kertamaksu · Ei tilausta · Saat äänitteen heti ja karttasi sähköpostiisi 24 tunnin kuluessa</p>'",
+ "(n ? 'Arvo: ' + pesos(n) : 'Sisältyy hintaan')",
+ "['raha','rakkaus','terveys','mielenrauha']",
+ "'<div class=\"tag\">Tulkintasi videona</div>'",
+ "'<p>Video ilmestyy hetken kuluttua.</p>'",
+ "av.innerHTML = '';",
+ "'. Kaikki oikeudet pidätetään.<br>'",
+ "'Tämä testi on tarkoitettu viihteeksi ja henkilökohtaiseen pohdintaan. Se ei korvaa lääketieteellistä, psykologista tai taloudellista neuvontaa.'",
+ "E.nombre = E.nombre || 'Anna';",
+]
 assert len(K) == len(T[L]), (len(K), len(T[L]))
 falta = [a[:90] for a in K if a not in s]
 assert not falta, 'NO ESTÁN: ' + repr(falta)
@@ -731,7 +796,7 @@ if len(sys.argv) > 2 and sys.argv[2] != '-':
     s = s.replace('<template id="vsl-template"></template>', '<template id="vsl-template">' + ifr + '</template>')
 vis = re.sub(r'data:[^"\')]+', '', s)
 vis = re.sub(r'/\*.*?\*/', '', vis, flags=re.S)
-for w in ['Volver', 'Paso ', 'naciste' if L != 'pt' else 'zzz', 'Ritual de Saldo' if L != 'pt' else 'zzz', 'cuotas de', 'Regalo ', 'Mapa de', 'Tocá', 'Escribí', 'Mercado Pago', 'GRATIS' if L != 'no' else 'TEST GRATIS', ' vos ', 'Elías' if L in ('hu', 'pt', 'uk', 'bg', 'sk', 'no') else 'zzz']:
+for w in ['Volver', 'Paso ', 'naciste' if L != 'pt' else 'zzz', 'Ritual de Saldo' if L != 'pt' else 'zzz', 'cuotas de', 'Regalo ', 'Mapa de', 'Tocá', 'Escribí', 'Mercado Pago', 'GRATIS' if L != 'no' else 'TEST GRATIS', ' vos ', 'Elías' if L in ('hu', 'pt', 'uk', 'bg', 'sk', 'no', 'fi') else 'zzz']:
     assert w not in vis, 'QUEDÓ: ' + w
 os.makedirs(os.path.dirname(OUT), exist_ok=True)
 open(OUT, 'w', encoding='utf-8').write(s)

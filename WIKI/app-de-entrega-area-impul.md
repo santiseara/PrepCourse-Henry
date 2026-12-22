@@ -49,7 +49,7 @@ Una área de Impul por cada tienda de Retrato y de Vidas Pasadas que ya existe (
 - Retrato: Empezá acá, Tu retrato, plan de 21 días, los 3 libros regalo de la tienda (sacados de sus PDF), Tienda y Ayuda. Vidas Pasadas: Empezá acá, el Mapa (sacado del PDF principal), los regalos (el audio, cuando la tienda lo tiene como archivo, se escucha en la app) , Tienda y Ayuda.
 - Pospagos arriba de «Tus regalos» en el inicio.
 
-Áreas: portrait-of-love, le-portrait-de-l-amour, a-szerelem-portreja, portret-milosci, o-retrato-do-amor, portret-lasky, portretlasky, portretat-na-lyubovta, kjaerlighetens-portrett, kaerlighedsportraettet, karleksportrattet, to-portreto-tis-agapis, liefdesportret (Retrato); tu-vida-pasada, ta-vie-anterieure, elozo-eletek-terkep, minule-zivoty, tvoj-minuly-zivot, minali-zhivoti, ditt-tidligere-liv, tidligere-liv, tidigare-liv, vieti-trecute, vite-passate1, vorige-levens (Vidas Pasadas) — todas con sufijo `-app`.
+Áreas: portrait-of-love, le-portrait-de-l-amour, a-szerelem-portreja, portret-milosci, o-retrato-do-amor, portret-lasky, portretlasky, portretat-na-lyubovta, kjaerlighetens-portrett, kaerlighedsportraettet, karleksportrattet, to-portreto-tis-agapis, liefdesportret (Retrato); tu-vida-pasada, ta-vie-anterieure, elozo-eletek-terkep, minule-zivoty, tvoj-minuly-zivot, minali-zhivoti, ditt-tidligere-liv, edellinen-elamasi, tidligere-liv, tidigare-liv, vieti-trecute, vite-passate1, vorige-levens (Vidas Pasadas) — todas con sufijo `-app`.
 
 Motor: `OUTPUTS/scripts-quiz/apps-entrega/` (desarmar.py, bonos_gen.py + libro_angosto.py para los PDF, pack_ret.py / pack_vp.py, generar.py + app.js, checkout_gen.py). Para actualizar una app: rearmar el pack y volver a pegar la landing.
 
@@ -66,6 +66,7 @@ Ojo: en Vidas Pasadas IT, RO, NL, DA y SV el PDF principal es otro libro (guía 
 - 22/12/2026: app de Retrato en finlandés, `rakkauden-muotokuva-app` (`fi`). Chrome deja una sola descarga automática por pestaña: para bajar los PDF, pestaña nueva. En idiomas largos, botones de una o dos palabras («Katso hänet», «Tallenna»), si no la foto los tapa.
 
 ## Lo aprendido de la plataforma
+- El texto sacado del PDF trae palabras cortadas con guion («si - nulle»): correr `unir_guiones.py` sobre el pack antes de `generar.py` (22/12, ver [[vidas-pasadas-fi]]).
 - El contenido **Texto** acepta HTML con `<style>`, `<details>`, botones e imágenes: así se copia el diseño. La portada de cada contenido se muestra entera adentro.
 - Los **productos de acceso** propios del área cobran sólo en **USD** y necesitan Impul Pay o Stripe conectado ahí. Por eso se usaron los checkouts de la tienda AR. Con productos de acceso, la compra se desbloquearía sola dentro de la app.
 - Los precios de las fichas están escritos a mano: si cambian en la tienda, hay que cambiarlos acá.

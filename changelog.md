@@ -1,6 +1,9 @@
 ## 2026-12-22 — Retrato del Amor en finlandés
 - Tienda `rakkauden-muotokuva` (16,90 € / US$ 17,90), Martta Jokinen: quiz con 2 videos, 8 productos, checkout con banner y cabeceras, embudo de 8 TSL activo y app `rakkauden-muotokuva-app`. 10 ads RETRATO-FI-01 a 10 en Drive ADS FINLANDES. Guiones, voces del quiz y descripción en OUTPUTS. WIKI `retrato-del-amor.md` (sección 🇫🇮, con lo del disco lleno e iCloud), `app-de-entrega-area-impul.md`, index.
 
+## 2026-12-22 — Vidas Pasadas en finlandés
+- Tienda `edellinen-elamasi` (16,90 € / US$ 17,90): quiz, 8 ebooks, audio, 4 UP + 4 DS activos, checkout con banner, app `edellinen-elamasi-app`, 10 ads en Drive ADS FINLANDIA y VSL de 15:28 (oferta en 810 s). WIKI nueva `vidas-pasadas-fi.md`, index y app-de-entrega; `unir_guiones.py` y arreglo del regalo de audio en `app.js`.
+
 ## 2026-12-21 — Emergency Medicine en danés
 - Tienda `akutmedicin-intet-gaetvaerk` (149 kr / US$ 21,33) copiada de la IT: landing e imágenes DA, 8 ebooks IA, embudo 4 UP + 4 DS al 50 % activo, app de entrega `akutmedicin-intet-gaetvaerk-app`, 10 ads EM01-EM10 en Drive ADS DANES. WIKI nueva `emergency-medicine-da.md`, index, `trad/em_da.json`, scripts `em_*_da.py`.
 

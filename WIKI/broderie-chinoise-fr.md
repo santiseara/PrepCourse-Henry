@@ -18,6 +18,7 @@
 - **Falta (de Santiago):** cobro, pixel, curso en francés (el quiz promete videos, 5 bonos y acceso de por vida). Sin pospagos.
 
 ## Archivos
+- Título y descripción de los ads: `OUTPUTS/2026-12-22-descripcion-ads-broderie-chinoise-FR.md`.
 - `~/Desktop/broderie-chinoise-fr/`: `landing/PEGAR-EN-IMPULTIENDA.html`, `imagenes/`.
 - `OUTPUTS/scripts-quiz/broderie-chinoise-fr/`: `plantilla.html` (textos y CONFIG), `imagenes_fr.py`, `armar.py`, `recorrido.py`.
 

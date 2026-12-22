@@ -1,0 +1,418 @@
+<!doctype html><html lang="es-AR"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="robots" content="noindex"><title>Tu Lectura del Alma Gemela</title>
+<link href="https://fonts.googleapis.com/css2?family=Alegreya:ital,wght@0,500;0,700;0,800;1,500&family=Alegreya+Sans:wght@400;500;700;800&family=Herr+Von+Muellerhoff&display=swap" rel="stylesheet">
+<style>
+#la{--b:#9E2F4B;--bo:#6B1230;--r:#FFF4F6;--r2:#F3D9DF;--t:#33161F;--g:#765A62;font:18px/1.55 "Alegreya Sans",system-ui,sans-serif;color:var(--t);background:#FFFBF8;min-height:100vh;padding-bottom:86px}
+#la *{box-sizing:border-box}#la button,#la input,#la select{font:inherit;color:inherit}#la button{cursor:pointer;border:0;background:none}
+#la .w{max-width:620px;margin:0 auto;padding:18px 18px 30px}
+#la h1,#la h2,#la h3{font-family:Alegreya,serif;font-weight:800;line-height:1.15;text-wrap:balance;margin:0 0 12px}#la h1{font-size:32px}#la h2{font-size:26px;margin-top:34px;color:var(--bo)}#la h3{font-size:21px}
+#la p{margin:0 0 14px}#la ul{padding-left:20px;margin:0 0 16px}#la li{margin-bottom:7px}
+#la .top{background:linear-gradient(165deg,#7a1c39,#4f0d24);color:#fff;padding:26px 18px 28px}#la .top>div{max-width:620px;margin:0 auto}#la .top p{margin:0;color:#FCE3E8}
+#la label{display:block;font-weight:700;margin:16px 0 6px}#la input,#la select{width:100%;padding:14px;border:1.5px solid #E1C3CB;border-radius:13px;background:#fff;font-size:18px;min-height:54px}
+#la .cta{display:block;width:100%;background:var(--b)!important;color:#fff!important;border-radius:15px;padding:17px;font-weight:800;font-size:19px;margin-top:22px;text-align:center;text-decoration:none}
+#la .sec{border:1.5px solid var(--b)!important;color:var(--b)!important;border-radius:15px;padding:13px 16px;font-weight:700;width:100%;margin-top:12px}
+#la .err{color:#B3261E;font-weight:700;margin-top:12px}
+#la .ini{display:flex;gap:18px;justify-content:center;margin:22px 0}#la .ini b{width:104px;height:124px;border-radius:18px;background:linear-gradient(165deg,#7a1c39,#4f0d24);display:grid;place-items:center;font:800 76px/1 Alegreya,serif;color:#F3CE87;box-shadow:0 16px 30px -16px #4f0d24}
+#la .card{background:#fff;border:1px solid var(--r2);border-radius:18px;padding:18px;margin-bottom:13px;width:100%;text-align:left;display:flex;gap:15px;align-items:center}#la .card span{font-size:32px}#la .card b{display:block;font:800 20px/1.15 Alegreya,serif}#la .card small{font-size:15.5px;color:var(--g);line-height:1.3;display:block;margin-top:3px}
+#la .cg{width:130px;aspect-ratio:104/168;margin:0 auto 18px;background:#FFF9F0;border:1.5px solid #c79a4b;border-radius:12px;padding:8px;display:flex;flex-direction:column;justify-content:space-between;align-items:center;font:800 15px/1.05 Alegreya,serif;color:#4f0d24;text-align:center}#la .cg svg{height:118px}#la .cg em{font:500 12px Alegreya;color:#a5782c}#la .dib{fill:none;stroke:#8b2743;stroke-width:2.2;stroke-linecap:round;stroke-linejoin:round}
+#la mark{background:linear-gradient(transparent 58%,#F6D9A2 58%);color:inherit}
+#la .cita{border-left:4px solid #C79A4B;padding:4px 0 4px 16px;font:500 21px/1.4 Alegreya,serif;font-style:italic;margin:24px 0}
+#la nav{position:fixed;left:0;right:0;bottom:0;background:#fff;border-top:1px solid var(--r2);display:flex;justify-content:center;z-index:9;padding-bottom:env(safe-area-inset-bottom)}#la nav button{flex:1;max-width:180px;padding:9px 4px 10px;font-size:14px;font-weight:700;color:var(--g)}#la nav button i{display:block;font-style:normal;font-size:22px;line-height:1.2}#la nav .si{color:var(--b)}
+#la .dia{display:flex;gap:13px;padding:15px 0;border-bottom:1px solid var(--r2);width:100%;text-align:left;align-items:flex-start}#la .dia u{flex:none;text-decoration:none;width:30px;height:30px;border-radius:50%;border:2px solid #D9AEB9;display:grid;place-items:center;font-weight:800;color:#fff}#la .dia.ya u{background:var(--b);border-color:var(--b)}#la .dia.ya span{color:var(--g)}
+#la .di{padding:14px 0;border-bottom:1px solid var(--r2)}#la .di b{display:block;color:var(--bo)}
+#la .fi{display:flex;align-items:center;gap:14px;margin-top:26px}#la .fi img{width:72px;height:72px;border-radius:50%;border:2px solid #d9b26f}#la .fi b{font:400 40px/1 "Herr Von Muellerhoff",cursive;color:var(--bo)}
+#la audio{width:100%;margin:12px 0}#la .leg{font-size:14px;color:#8d757c}#la .cap{border-top:1px solid var(--r2);padding:16px 0}#la .cap summary{font:800 20px/1.2 Alegreya,serif;cursor:pointer}#la .cap>div{padding-top:12px}
+#la :focus-visible{outline:3px solid #C79A4B;outline-offset:2px}
+@media print{#la nav,#la .no{display:none!important}#la{padding:0;background:#fff}#la .cap,#la .di,#la .dia{break-inside:avoid-page}}
+</style></head><body style="margin:0"><div id="la"><div class="top"><div><h1></h1><p></p></div></div><div class="w"></div><nav></nav></div>
+<script>(function(){
+/* Textos propios. [N]=signo, {o|a|e}=género de quien lee, [el]/[El]/[su]/[Su]/[lo] = la otra persona */
+const CARTAS={
+"Los Enamorados":["VI","Elegir con el corazón",`**Te salió Los Enamorados.**
+
+Todos creen que es la carta del romance. Es la carta de la **decisión**.
+
+Aparece cuando hay dos caminos sobre la mesa: uno conocido, que no te hace temblar, y otro que te mueve el piso.
+
+==Lo tibio ya no te alcanza. Y eso no es ser exigente.==
+
+La otra cara: a veces decís "soy prudente" y en realidad es miedo con buenos modales. Fijate cuál de los dos habla cuando te frenás.`],
+"La Estrella":["XVII","Volver a creer",`**Te salió La Estrella.**
+
+En el mazo viene justo después de La Torre, la carta de lo que se cae. No es casualidad: **La Estrella sale cuando lo difícil ya pasó.**
+
+Hiciste un trabajo enorme y casi no se lo contaste a nadie.
+
+==Lo tuyo no llega tarde. Llega cuando hay lugar.==
+
+La otra cara: te acostumbraste tanto a arreglártelas sin ayuda que, cuando alguien se ofrece, decís "no hace falta". Probá decir que sí una vez.`],
+"El Sol":["XIX","Alegría sin vueltas",`**Te salió El Sol.**
+
+Es la carta más clara del mazo. No tiene letra chica: habla de un amor **liviano**, de esos en los que no hay que descifrar mensajes.
+
+Alguien que se ríe con vos en la cocina. Así de simple.
+
+==Quien viene no quiere tu versión prolija. Quiere la de entrecasa.==
+
+La otra cara: El Sol no puede alumbrar a quien se esconde. ¿Cuántas veces bajaste la voz para no molestar?`],
+"La Luna":["XVIII","Tu intuición",`**Te salió La Luna.**
+
+La carta de las dos de la mañana. De lo que pensás cuando ya no hay ruido.
+
+Hay algo que **ya sabés** y al que le venís buscando una explicación más cómoda.
+
+==Tu percepción anda bien. Lo que cansa es discutirle.==
+
+La otra cara: no todo lo que da miedo es una señal. En tu lectura separamos una cosa de la otra.`],
+"La Emperatriz":["III","Dar y recibir",`**Te salió La Emperatriz.**
+
+La carta de quienes hacen crecer lo que tocan: una planta, una casa, una amistad.
+
+Te acordás de los cumpleaños. Preguntás cómo salió el estudio. Siempre alcanza un plato más.
+
+==¿Y a vos, quién te pregunta?==
+
+La otra cara: dar te sale solo; recibir te incomoda. El amor que muestra esta carta te va a pedir justamente eso: que te dejes cuidar.`],
+"La Fuerza":["VIII","Calma que sostiene",`**Te salió La Fuerza.**
+
+En el dibujo no hay una pelea. Hay una mano apoyada, tranquila, sobre un león.
+
+**Esa sos vos cuando todo se complica**: quien mantiene la calma por los demás.
+
+==Aguantar no es lo mismo que estar bien.==
+
+La otra cara: como podés con todo, nadie te pregunta si querés. Tu persona se va a dar cuenta antes de que lo digas.`],
+"La Rueda":["X","Cambio de etapa",`**Te salió La Rueda de la Fortuna.**
+
+Algo que estaba trabado empieza a moverse. No porque hayas empujado más fuerte: porque **cambió el momento**.
+
+Vas a notarlo en cosas chicas. Un plan que se cae y otro que aparece.
+
+==Lo que parecía un desvío era el camino.==
+
+La otra cara: la rueda gira igual, pero hay que estar a bordo. Este no es mes para decir "otro día vemos".`],
+"El Mago":["I","Dar el primer paso",`**Te salió El Mago.**
+
+Tiene todo lo que necesita arriba de la mesa. Lo único que falta es que **empiece**.
+
+Esta carta sale cuando alguien espera una señal y la señal es que ya puede moverse.
+
+==No te falta nada. Te falta permiso, y ese te lo das vos.==
+
+La otra cara: tenés facilidad para armar historias en la cabeza. Algunas todavía no pasaron.`],
+"La Sacerdotisa":["II","Lo que no decís",`**Te salió La Sacerdotisa.**
+
+Guarda un libro a medio cerrar. **Vos también**: hay algo que no le contaste a nadie, y no es grave, es tuyo.
+
+Leés a la gente en un minuto. Pero cuando te leen a vos, cambiás de tema.
+
+==Quien viene no te va a apurar. Va a esperar que abras vos.==
+
+La otra cara: si no lo decís nunca, el otro no lo adivina. Ni siquiera tu alma gemela.`],
+"El Ermitaño":["IX","Tiempo a solas",`**Te salió El Ermitaño.**
+
+No es la carta de la soledad. Es la de quien se apartó un rato **para no volver a equivocarse igual**.
+
+Lleva un farol, no un candado. Hay diferencia.
+
+==Ya aprendiste lo que ese tiempo te vino a enseñar.==
+
+La otra cara: la casa tranquila también puede volverse una excusa. En tu carta, alguien golpea despacito.`],
+"El Carro":["VII","Avanzar",`**Te salió El Carro.**
+
+Dos caballos que tiran para lados distintos y una sola persona que los hace ir derecho.
+
+**Una parte tuya quiere enamorarse. La otra quiere que no la molesten.** Las dos tienen razón.
+
+==No hace falta que se pongan de acuerdo. Hace falta que arranques.==
+
+La otra cara: cuando manejás vos, llegás. Pero también está bueno que alguna vez manejen por vos.`],
+"El Mundo":["XXI","Cerrar para empezar",`**Te salió El Mundo.**
+
+Es la última carta. **Marca el final de una vuelta entera**, y por eso también es un comienzo.
+
+Hay una historia que ya terminó hace rato. Lo único que falta es dejar de repasarla.
+
+==Cuando algo se cierra bien, no deja un hueco. Deja lugar.==
+
+La otra cara: te cuesta festejar lo que lograste. Hacelo antes de pasar a lo que sigue.`]};
+const PROM="**En tu Lectura Completa vas a ver:**";
+const CUERPO={
+SB:`**Sobre tu ex te voy a hablar claro.**
+
+No soy de decir "volvé". La mayoría de las veces, lo que se extraña no es la persona: es quién eras vos en ese momento.
+
+Pero en tu tirada **esa historia quedó sin punto final**. No digo que siga. Digo que nadie la cerró en voz alta.
+
+Por eso vuelve en una canción, en una esquina, en una fecha.
+
+${PROM}
+
+- ==**Las dos iniciales de tu alma gemela**== (¿son las de [el], o son otras?)
+- **Qué vino a enseñarte [el]**, y si eso ya terminó
+- **Qué estás guardando** que todavía le hace lugar
+- **En qué época del año** se abre la próxima puerta`,
+IS:`**Lo que más se nota en tu tirada es el cansancio.**
+
+No de querer. De **adivinar**.
+
+Un día está cerca y parece que sí. Al otro contesta con una palabra, y vos volvés a leer el chat de atrás para adelante.
+
+Para alguien de [N], eso gasta el doble.
+
+La respuesta no está en cuánto tarda en contestarte. Está en lo que hace cuando no hace falta que haga nada.
+
+${PROM}
+
+- ==**Las dos iniciales de tu alma gemela**== (¿son las de [el], o las de alguien que todavía no miraste?)
+- **Qué lugar te da [el]** cuando nadie lo ve
+- **La pregunta que conviene hacerle**, y cuándo
+- **Hasta qué momento** tiene sentido esperar`,
+SD:`**Hace rato que esperás, y lo hiciste sin hacer ruido.**
+
+Fuiste a los casamientos. Te alegraste de verdad. Y volviste a tu casa pensando si te habías perdido alguna fila.
+
+No te perdiste nada. En tu tirada hay una persona, y **no aparece lejos**: aparece en un lugar al que ya vas.
+
+Lo que sí hay es algo que hoy te hace mirar para otro lado justo cuando pasa. Viene de antes. Y se puede mover.
+
+${PROM}
+
+- ==**Las dos iniciales de tu alma gemela**==
+- **Cómo es**: el carácter, las manos, el gesto raro que [lo] delata
+- **En qué clase de lugar** se cruzan, y en qué época
+- **Eso que te hace mirar para otro lado**, y cómo aflojarlo`,
+IR:`**Hay amor en lo que tienen. Eso está sobre la mesa.**
+
+Y aun así, algunas noches tranquilas aparece una pregunta finita: *¿y si no es?*
+
+No es que algo ande mal. Es que querés **elegir**, no quedarte por costumbre.
+
+La carta no habla de una crisis. Habla de una conversación que vienen dejando para otro día.
+
+${PROM}
+
+- ==**Las dos iniciales de tu alma gemela**== (¿coinciden con las de [el]?)
+- **Qué los une de verdad**, debajo de la rutina
+- **La conversación pendiente**, y cómo empezarla sin pelea
+- **Hacia dónde va lo de ustedes** en los próximos meses`,
+OT:`**Lo tuyo no entra en un casillero. Está bien.**
+
+Las historias más importantes casi nunca entran.
+
+En tu tirada no veo confusión: veo **dos cosas ciertas al mismo tiempo**. Y te agotás tratando de que una le gane a la otra.
+
+No hace falta que hoy decidas nada. Hace falta que sepas dónde estás {parado|parada|en este momento}.
+
+${PROM}
+
+- ==**Las dos iniciales de tu alma gemela**==
+- **Qué papel juega cada persona** en esta historia
+- **Lo que querés de verdad**, sacando lo que esperan los demás
+- **El primer paso chico** para salir del mismo lugar`};
+const RASGO={Aries:"decís las cosas de frente y después te preguntás si fue demasiado",Tauro:"tardás en abrir la puerta, pero cuando la abrís es en serio",Géminis:"podés hablar de todo menos de lo que más te importa",Cáncer:"te acordás de lo que otros ya olvidaron que dijeron",Leo:"cuidás a todos y te cuesta pedir que te cuiden",Virgo:"ves el detalle que falla y te cargás con arreglarlo",Libra:"decís «me da lo mismo» cuando no te da lo mismo",Escorpio:"lo sentís todo y no se lo decís a nadie",Sagitario:"te reís primero para que no se note cuánto te importa",Capricornio:"hacés como que no necesitás a nadie, y funciona demasiado bien",Acuario:"necesitás aire, y te cuesta explicar que eso no es frialdad",Piscis:"sentís lo ajeno como propio y terminás {cansado|cansada|sin energía} de más"};
+const CORTE={
+SB:["¿Terminó, o quedó en pausa?","Algunas historias terminan en la agenda y siguen en la cabeza. Voy a mirar **qué quedó sin decir** entre ustedes."],
+IS:["Basta de adivinar.","Vivir pendiente de un «en línea» cansa a cualquiera. Tu lectura se va a enfocar en **lo que esa persona hace**, no en lo que promete."],
+SD:["¿Por qué tarda tanto?","No es mala suerte. En tu carta aparece **algo puntual que te hace mirar para otro lado**. Vamos a buscarlo."],
+IR:["Lo que ya tienen, y lo que sigue.","Un amor se cuida mirándolo de frente. Vamos a ver **qué parte pide atención** y cuál está más fuerte de lo que creés."],
+OT:["Te sigo.","Tu historia no tiene que ser simple para tener respuesta. Voy a mirar una sola cosa: **dónde estás hoy**."]};
+
+/* Dibujos propios, línea dorada, viewBox 0 0 100 120 */
+const DIB={
+"Los Enamorados":'<path d="M50 96C24 78 18 60 28 48c8-9 18-5 22 4 4-9 14-13 22-4 10 12 4 30-22 48z"/><circle cx="50" cy="22" r="8"/><path d="M50 6v4M50 34v4M34 22h-4M70 22h-4M39 11l-3-3M61 11l3-3"/>',
+"La Estrella":'<path d="M50 14l8 26 27 1-22 16 8 26-21-15-21 15 8-26-22-16 27-1z"/><path d="M20 100q15-8 30 0t30 0M20 109q15-8 30 0t30 0"/>',
+"El Sol":'<circle cx="50" cy="55" r="19"/><path d="M50 22v-10M50 98v-10M17 55H7M93 55H83M27 32l-7-7M80 85l-7-7M73 32l7-7M20 85l7-7M43 52v2M57 52v2M42 61q8 7 16 0"/>',
+"La Luna":'<path d="M62 20a34 34 0 100 66 28 28 0 010-66z"/><path d="M76 34l2 5 5 2-5 2-2 5-2-5-5-2 5-2zM18 104q16-10 32 0t32 0"/>',
+"La Emperatriz":'<path d="M26 50l-4-24 14 12 14-20 14 20 14-12-4 24z"/><path d="M26 57h48"/><path d="M50 104V70M50 84q-16-2-18-16 16 0 18 16zM50 92q16-2 18-16-16 0-18 16z"/>',
+"La Fuerza":'<circle cx="50" cy="62" r="17"/><path d="M50 34c8-8 16-4 18 4 9 0 13 8 9 15 7 6 5 15-2 19 0 9-8 13-15 10-5 7-15 7-20 0-7 3-15-1-15-10-7-4-9-13-2-19-4-7 0-15 9-15 2-8 10-12 18-4zM44 58v2M56 58v2M50 64l-4 5h8zM30 16q10-8 20 0t20 0-20 0-20 0z"/>',
+"La Rueda":'<circle cx="50" cy="60" r="34"/><circle cx="50" cy="60" r="22"/><circle cx="50" cy="60" r="5"/><path d="M50 26v68M16 60h68M26 36l48 48M74 36L26 84"/>',
+"El Mago":'<path d="M50 40v56M44 34q-10-10-18 0t18 0q6-8 12 0 10 10 18 0t-18 0"/><path d="M22 96h56M30 96v-8h10v8M62 96l5-12 5 12M50 40l-4 6h8z"/>',
+"La Sacerdotisa":'<path d="M50 44q-14-9-30-5v50q16-4 30 5 14-9 30-5V39q-16-4-30 5zM50 44v50"/><path d="M42 12a14 14 0 1016 16 12 12 0 01-16-16z"/>',
+"El Ermitaño":'<circle cx="50" cy="18" r="8"/><path d="M50 26v8M32 46q18-20 36 0zM34 46h32v42H34zM30 88h40v7H30zM42 46v42M58 46v42"/><path d="M50 56q8 10 0 20q-8-10 0-20z"/><path d="M22 56l-7-3M22 68h-8M78 56l7-3M78 68h8"/>',
+"El Carro":'<path d="M24 42h52l-6 30H30zM20 28h60M28 28v14M72 28v14"/><circle cx="34" cy="88" r="12"/><circle cx="66" cy="88" r="12"/><path d="M34 76v24M22 88h24M66 76v24M54 88h24M50 48l2 5 5 2-5 2-2 5-2-5-5-2 5-2z"/>',
+"El Mundo":'<ellipse cx="50" cy="60" rx="28" ry="40"/><circle cx="50" cy="60" r="17"/><path d="M33 60h34M50 43v34M39 48q11 8 22 0M39 72q11-8 22 0M36 22l-8-6M64 22l8-6M36 98l-8 6M64 98l8 6"/>'};
+
+/* Lectura completa: se arma por combinación con nombre + fecha + carta + respuestas. Textos propios. */
+const L={
+hombres:"MJLDGNFSPREAC",mujeres:"MLACSPVFJNGRD",ape:"GRLFMSPCDBVAT",
+usoIni:["La primera letra es la del **nombre con el que se presenta**, que no siempre es el del documento. La segunda es la del apellido.","Fijate en el **nombre que usa la gente que quiere a esa persona**: puede ser un apodo. La segunda letra acompaña, no manda.","Puede que las veas al revés: **apellido primero**, en una lista, en un cartel, en un mail. Cuentan igual."],
+car:["Habla poco al principio y después no para. Le cuesta contar lo suyo, pero recuerda todo lo que le contaste vos.","Se ríe en el momento menos oportuno, y esa risa te va a sacar del enojo más de una vez.","Es de las personas que llegan diez minutos antes y se quedan en la vereda para no molestar.","Parece distante hasta que alguien necesita algo. Ahí es quien primero se levanta.","Tiene mal genio cuando tiene hambre y una paciencia enorme para todo lo demás.","Pregunta y escucha la respuesta. Parece poca cosa, hasta que te das cuenta de cuánto hacía que nadie lo hacía.","Discute con argumentos, pide perdón sin vueltas y no guarda la cuenta de quién tuvo razón."],
+man:["manos que trabajan: alguna marca chica, uñas cortas, y una forma cuidadosa de agarrar las cosas","manos tibias, siempre ocupadas con algo: una lapicera, un llavero, el borde de la servilleta","manos grandes y torpes para lo fino, que igual se animan a envolver un regalo","manos tranquilas. Las apoya sobre la mesa cuando te escucha y las deja ahí","una cicatriz pequeña en una mano, con una historia que cambia según a quién se la cuente"],
+ges:["Te va a **sacar algo de la mano** sin preguntar: una bolsa, una valija, el celular. No es falta de modales. Es que no soporta verte con todo encima.","Te va a **corregir un dato** la primera vez que hablen. Vas a pensar qué persona insoportable. Tenía razón, y te va a pedir disculpas igual.","Te va a **ofrecer la mitad de lo que está comiendo** antes de decirte su nombre.","Se va a **ir y va a volver** a los dos minutos, con una excusa muy mala. Guardá esa excusa: van a reírse de eso durante años.","Te va a **preguntar por algo que llevás puesto** y que casi nadie nota.","Te va a **pedir que elijas por los dos**: la mesa, el gusto del helado, la película. Y va a festejar lo que elijas.","Va a **decir mal tu nombre** la primera vez. Después no lo va a decir mal nunca más."],
+lug:["un lugar donde **se espera**: una sala, una fila, una parada. Los dos van a estar mirando la hora","un sitio al que **ya vas**, en un horario distinto al de siempre","una reunión a la que **casi no vas**. Vas a tener la campera puesta para irte cuando pase","un lugar **con comida de por medio**: una feria, una cocina ajena, la mesa del fondo","un trámite. Sí, un trámite. Uno que venís pateando hace meses","la casa de **alguien que los conoce a los dos** y que nunca pensó en presentarlos","un lugar donde **se aprende algo**: un curso, un taller, una charla a la que vas por otra cosa"],
+sen:["Una canción vieja sonando bajito.","Alguien que se ríe fuerte dos mesas más allá.","Lluvia que empieza justo cuando pensabas salir.","Un perro ajeno que se te acerca primero a vos.","Un vaso o una taza que se cae y no se rompe.","Tu nombre dicho por otra persona, pero para llamar a alguien más.","Olor a café recién hecho en un lugar donde no debería haber café."],
+fre:["**Decís que sí antes de saber si querés.** Después te cansás, y el cansancio te hace cerrar puertas que estaban bien. Esta semana, ante un pedido, contestá: «Dejame pensarlo y te digo mañana».","**Comparás a todo el mundo con un recuerdo.** El recuerdo no ronca, no llega tarde y no se equivoca: es una pelea injusta. Escribí tres cosas malas de aquella historia. Las reales.","**Te adelantás al final.** Conocés a alguien el martes y el miércoles ya calculaste cómo termina. Probá otra cosa: no saques conclusiones antes del tercer encuentro.","**Mostrás lo que podés y escondés lo que necesitás.** Quien te quiere no sabe dónde ayudarte. Pedí algo chico esta semana: que te alcancen, que te acompañen, que te llamen.","**Le hacés lugar a todos menos a esto.** La agenda llena también es una forma de decir que no. Dejá una noche libre, sin justificarla.","**Confundís calma con aburrimiento.** Si algo no te da nervios, pensás que no es. A veces es justamente eso: paz, y te falta costumbre."],
+paso:["Volvé a un lugar al que dejaste de ir porque te traía recuerdos. Andá de día, media hora.","Contestale a esa persona a la que le debés una respuesta desde hace semanas. No es por romance: es por abrir.","Decile que sí a la próxima invitación que te dé un poco de fiaca.","Cambiá el horario de algo que hacés siempre igual: la compra, la caminata, el café.","Sacá de la mesa de luz un objeto que sea de antes. No hace falta tirarlo. Alcanza con cambiarlo de lugar.","Contale a alguien de confianza qué estás buscando, con palabras simples y sin hacer chistes."],
+fin:["Guardá estas dos letras sin perseguirlas. Las cosas que se persiguen corren.","No salgas a buscar un apellido en cada cartel. Salí a mirar a la gente a los ojos: la letra viene después.","Si dentro de un tiempo te cruzás con el gesto y no con las iniciales, hacele caso al gesto.","Esta lectura no decide por vos. Te prende una luz en el pasillo. Caminar, caminás vos."],
+sitIni:{SB:"Compará estas letras con las de tu ex. **Si coinciden**, la lectura no dice «volvé»: dice que esa historia todavía te está enseñando algo. **Si no coinciden**, ya tenés tu respuesta sobre a quién le estás guardando el lugar.",IS:"Compará estas letras con las de esa persona. **Si coinciden**, mirá los hechos de las próximas semanas, no los mensajes. **Si no coinciden**, no es una orden de irte: es un permiso para dejar de esperar con el teléfono en la mano.",SD:"Puede ser alguien que todavía no conocés, o **alguien que ya saludaste sin mirar bien**. Antes de buscar afuera, repasá la gente que viste este último año.",IR:"Compará estas letras con las de tu pareja, contando apodos y segundos nombres. **Si coinciden**, sonreí y seguí leyendo. **Si no coinciden**, no te asustes: en una pareja las letras suelen marcar a quien los acercó, o el nombre de algo que van a empezar juntos.",OT:"Anotá en un papel los nombres que se te vinieron a la cabeza al ver estas letras. **El primero que apareció** es el que vale la pena pensar."},
+tie:{SB:"Antes de esa fecha hay un trabajo: cerrar. No hace falta hablar con tu ex. Alcanza con una carta que no mandes.",IS:"Tomá esta fecha como tu límite amable. Si para entonces todo sigue igual, eso también es una respuesta.",SD:"No es una cita con hora. Es una ventana: en esas semanas tu atención va a estar más despierta, y conviene no quedarse en casa.",IR:"En esas semanas aparece la conversación que vienen dejando para después. Elegila vos, en un momento tranquilo, antes de que aparezca sola.",OT:"En esas semanas una de las dos cosas que hoy te tironean va a pesar claramente más. Esperá hasta ahí para decidir algo grande."},
+resp:[[/vuelta con|soltar/i,"**Me preguntaste si hay vuelta, o si es momento de soltar.** Las cartas no muestran una puerta cerrada con llave. Muestran una puerta que dejaste apoyada. Si vuelve, que sea para otra historia y con otras reglas. Si no hay nada distinto sobre la mesa, soltar no es perder: es dejar de cuidar un lugar vacío."],[/era mi alma gemela/i,"**Me preguntaste si era tu alma gemela.** Fue alguien importante, y eso no se borra. Pero un alma gemela no se mide por cuánto duele cuando se va. Se mide por cuánta calma deja cuando está. Preguntate cuántos días tranquilos tuviste. Contalos de verdad."],[/alguien más|otra persona/i,"**Me preguntaste si hay alguien más.** Una carta no puede ni debe acusar a nadie. Lo que sí muestra es tu parte: hace rato que tenés esa duda y todavía no hiciste la pregunta. Hacela en voz alta, sin revisar nada. La forma en que te conteste te va a decir más que la respuesta."],[/jugar por mí/i,"**Me preguntaste si se va a jugar por vos.** Se juega quien siente que puede perder. Hoy no lo siente, porque siempre estás. No te propongo un juego ni desaparecer: te propongo ocupar tus noches con lo tuyo y mirar qué hace."],[/se aleja/i,"**Me preguntaste por qué se aleja.** En la tirada, la distancia tiene más que ver con un tema suyo sin resolver que con algo que hayas hecho. No corras atrás ni castigues con silencio. Una frase alcanza: «Te noto lejos. Cuando quieras hablar, estoy»."],[/cuándo llega/i,"**Me preguntaste cuándo llega.** Más arriba tenés la ventana. Lo que quiero agregar es esto: no va a parecer un gran momento. Va a parecer un martes. Por eso te describí el gesto, para que no se te pase."],[/frenando/i,"**Me preguntaste qué lo está frenando.** Está en el capítulo de lo que hoy te frena, y no es un castigo ni una mala energía. Es una costumbre. Las costumbres se cambian de a una y con cosas chicas."],[/cómo es esa/i,"**Me preguntaste cómo es esa persona.** Ya viste el carácter, las manos y el gesto. Le sumo algo: al lado suyo no vas a tener que explicar tus silencios. Esa es la mejor pista."],[/es mi alma gemela/i,"**Me preguntaste si es tu alma gemela.** La carta no te contesta con un sí ni con un no, te devuelve otra pregunta: cuando te pasa algo bueno, ¿es la primera persona a la que querés contárselo? Si la respuesta salió sola, ya sabés."],[/casamiento/i,"**Me preguntaste si hay casamiento.** Hay un compromiso a la vista, y puede tener forma de papeles, de casa o de proyecto. Lo que pide la tirada es que lo hablen antes de darlo por hecho. Muchas parejas quieren lo mismo y ninguna de las dos partes lo dijo."],[/que dure/i,"**Me preguntaste cómo hacer para que dure.** Con una costumbre chica que no se negocie: veinte minutos por semana, sin pantallas, para preguntarse «¿cómo estás conmigo?». Suena poco. Es casi todo."],[/qué viene/i,"**Me preguntaste qué viene.** Primero un cierre, después un movimiento. El cierre es chico y depende de vos. El movimiento viene de afuera, y cae en la ventana que te marqué."],[/voy bien/i,"**Me preguntaste si vas bien por acá.** Vas bien, y con más peso del necesario. No hace falta que cambies de camino: hace falta que dejes una de las valijas."],[/no estoy viendo/i,"**Me preguntaste qué no estás viendo.** Que hay alguien que te elige en cosas chicas y vos lo anotás como «es así con todo el mundo». Fijate si de verdad es así con todo el mundo."],[/./,"**Sobre tu pregunta, la que tenés clara.** Repetila en voz baja ahora. La carta que te salió habla justamente de eso: la respuesta que esperás de afuera ya la tenés, y lo que buscás es permiso. Tomate tres noches. Si al tercer día seguís pensando lo mismo, es por ahí."]]
+};
+
+const LIBROS=[
+{id:"mapa",ico:"📖",t:"El Mapa del Alma Gemela",s:"Para reconocer a tu persona y no confundirla con una costumbre",c:[
+["Qué es (y qué no es) un alma gemela",`Nos vendieron una idea difícil de cumplir: una persona única, perfecta, que te completa. Con esa vara, cualquiera de carne y hueso pierde.
+
+Acá usamos otra definición, más útil: **tu alma gemela es alguien con quien podés ser vos sin ensayar**, y que además elige quedarse.
+
+Fijate que hay dos partes. La primera se siente rápido. La segunda se ve con el tiempo. Las dos hacen falta.
+
+**Lo que no es:**
+
+- No es quien te hace sufrir «porque el amor es así».
+- No es quien aparece cuando se aburre.
+- No es alguien a quien tengas que arreglar.
+- No siempre llega con fuegos artificiales. A veces llega con una bolsa de facturas.
+
+**Para hacer hoy:** escribí en una hoja cinco momentos en los que alguien te hizo sentir en casa. No importa si fue pareja, amiga o abuelo. Eso que se repite en los cinco es lo que buscás.`],
+["Los cuatro vínculos que se confunden",`**1. La costumbre.** Están juntos porque siempre estuvieron juntos. Señal: cuando pensás en separarte, lo que te asusta es la mudanza.
+
+**2. El espejo.** Alguien muy parecido a vos, sobre todo en lo que te duele. Señal: hablan horas, pero siempre del mismo tema.
+
+**3. El maestro.** Llega, te mueve todo y se va. Te deja algo aprendido. Señal: con el tiempo le agradecés, pero no volverías.
+
+**4. El compañero.** No te quita el sueño: te deja dormir. Señal: los días comunes son buenos.
+
+El alma gemela de la que habla tu lectura está en el cuarto grupo. Los otros tres también son amor, y ninguno fue tiempo perdido.
+
+**Para hacer hoy:** poné a tus tres historias más importantes en uno de los cuatro lugares. Si una no entra en ninguno, probablemente todavía la estás idealizando.`],
+["La prueba de los días comunes",`Cualquiera brilla en una primera cita. Lo que importa es un miércoles con dolor de cabeza.
+
+Mirá estas siete cosas durante el primer mes:
+
+- ¿Te pregunta y se acuerda de la respuesta?
+- ¿Cómo trata a quien atiende la mesa?
+- ¿Qué hace cuando le decís que no?
+- ¿Se alegra de verdad cuando a vos te va bien?
+- ¿Puede pedir perdón sin agregar «pero»?
+- ¿Te da lugar para tus amistades?
+- ¿Te sentís con más energía o con menos después de verse?
+
+Cinco o más respuestas buenas: seguí. Tres o menos: no hace falta esperar a la octava.
+
+**Importante:** si alguien te asusta, te controla o te insulta, no es un vínculo intenso. Es una señal para alejarte y pedir ayuda. En Argentina, la línea 144 atiende las 24 horas.`],
+["Cómo usar tus dos iniciales",`Las iniciales son una forma de prestar atención. Nada más, y nada menos.
+
+**Hacé esto:**
+
+- Anotá las letras en un papel y guardalo en la billetera.
+- Repasá la gente que ya conocés. Contá apodos y segundos nombres.
+- Cuando aparezca alguien con esas letras, mirá primero el gesto que describe tu lectura.
+
+**No hagas esto:**
+
+- No descartes a una buena persona porque se llama distinto.
+- No le cuentes las letras a alguien para ver cómo reacciona.
+- No busques en redes durante la madrugada. Ahí no hay señales, hay cansancio.
+
+Si coincide la letra y no coincide el trato, **gana el trato**. Siempre.`],
+["Lo que cerramos sin darnos cuenta",`A veces la puerta está cerrada y juramos que está abierta. Estas son las cerraduras más comunes:
+
+**«Estoy bien así.»** Puede ser verdad. También puede ser que ya no quieras explicar. Preguntate: ¿lo digo con alivio o con la mandíbula apretada?
+
+**«Son todos iguales.»** Si todos te parecen iguales, quizá estás eligiendo siempre en la misma vidriera.
+
+**«Cuando adelgace, cuando termine, cuando me mude.»** El amor no espera a que termines la obra. Suele llegar con el andamio puesto.
+
+**«No quiero molestar.»** Quien te quiere no se molesta. Se entera.
+
+**Para hacer hoy:** elegí la frase que más usás. Durante una semana, cada vez que te salga, cambiá una sola palabra.`],
+["Cómo abrir una conversación sin guion",`No hace falta ser interesante. Hace falta tener ganas de escuchar.
+
+**Tres comienzos que funcionan:**
+
+- Una observación del momento: «Hace veinte minutos que esa fila no se mueve».
+- Una pregunta concreta: «¿Qué pediste? Se ve mejor que lo mío».
+- Un pedido chico: «¿Me cuidás el lugar un segundo?».
+
+**Para seguir:** repetí la última palabra importante que dijo, con tono de pregunta. «¿Mudanza?» Y callate. La gente cuenta sola.
+
+**Para cerrar bien:** no esperes a que se apague. Cortá en lo mejor: «Me tengo que ir, pero esto lo quiero seguir. ¿Te escribo?».
+
+Si te dicen que no, contestá «dale, un gusto», y es verdad: fue un gusto.`],
+["Si ya estás en pareja",`Un alma gemela también se construye. Hay parejas que no lo eran a los dos años y lo son a los veinte.
+
+**La conversación de los veinte minutos**
+
+Una vez por semana, sin pantallas. Tres preguntas, por turnos, sin interrumpir:
+
+1. ¿Qué hice esta semana que te hizo bien?
+2. ¿Qué te hizo falta?
+3. ¿Qué hacemos juntos la semana que viene?
+
+Las primeras dos veces da vergüenza. A la tercera, alguien dice algo que venía guardando hace meses.
+
+**Regla de oro:** lo que se cuenta en esos veinte minutos no se usa como argumento en una pelea.`],
+["Tu carta de cierre",`Este ejercicio es para la persona que todavía ocupa lugar. **No se manda.**
+
+Escribí a mano, sin corregir:
+
+- «Te agradezco por…»
+- «Me enojó que…»
+- «Nunca te dije que…»
+- «Lo que me llevo es…»
+- «Lo que dejo acá es…»
+
+Leela en voz alta una vez. Después doblala y guardala fuera del dormitorio, o rompela y tirala.
+
+No vas a sentir un milagro. Vas a sentir, en unos días, que hay un poco más de aire. Ese aire es el lugar.`]]},
+{id:"dias",ico:"🗓️",t:"21 Días de Sincronicidad",s:"Un gesto por día, de cinco minutos o menos",dias:[
+["Soltar","Anotá tus dos iniciales en un papel y guardalo en la billetera. No lo mires hasta el día 21."],["Soltar","Cambiá de lugar un objeto que te recuerde a otra época."],["Soltar","Borrá un chat que ya no abrís. Uno solo."],["Soltar","Caminá diez minutos sin auriculares. Contá cuántas personas te miran a los ojos."],["Soltar","Escribí una cosa que ya no te enoja. Si no hay ninguna, escribí cuál te gustaría que dejara de enojarte."],["Soltar","Ordená un cajón. El que evitás."],["Soltar","Escribí la carta de cierre del Mapa. No la mandes."],
+["Abrir","Saludá por el nombre a alguien que ves siempre y nunca nombrás."],["Abrir","Hacé una compra en otro horario o en otro lugar."],["Abrir","Pedí ayuda con algo chico, aunque puedas sin ayuda."],["Abrir","Aceptá un elogio diciendo sólo «gracias»."],["Abrir","Invitá un café a alguien con quien no hablás hace un año."],["Abrir","Usá eso que guardás para una ocasión especial."],["Abrir","Contale a una persona de confianza qué estás buscando. En una frase."],
+["Reconocer","Fijate en las manos de la gente. Anotá las que te dieron confianza."],["Reconocer","Sentate en un bar sin el teléfono sobre la mesa, veinte minutos."],["Reconocer","Pensá en tres personas que te eligen en cosas chicas. Mandale un mensaje a una."],["Reconocer","Decile que no a algo que no querés. Con amabilidad y sin explicación larga."],["Reconocer","Escuchá la Meditación del Encuentro antes de dormir."],["Reconocer","Volvé a leer tu lectura completa. Subrayá la frase que hoy te pega distinto."],["Reconocer","Abrí el papel de la billetera. Escribí del otro lado qué cambió en estos veintiún días."]]},
+{id:"senales",ico:"👁️",t:"Diccionario de las Señales",s:"Qué suele querer decir, y qué hacer con eso",dic:[
+["11:11","Momento de pedir algo concreto. Decilo en una frase, no en general."],["22:22","Paciencia: lo que empezaste está tomando forma. No lo apures hoy."],["12:12","Equilibrio. Preguntate en qué relación das más de lo que recibís."],["21:21","Una conversación pendiente. Empezala vos."],["Soñar con agua","Emociones que piden salida. Agua clara, alivio. Agua revuelta, algo sin decir."],["Soñar que perdés un micro o un tren","Miedo a llegar tarde en la vida. Mirá qué fecha límite te pusiste."],["Soñar con una casa que no conocés","Una parte tuya que todavía no usaste. Los cuartos nuevos son buena noticia."],["Soñar con tu ex","Casi nunca habla de esa persona. Habla de quién eras vos entonces."],["Soñar con un desconocido amable","Disposición a confiar. Estás más cerca de abrir de lo que creés."],["Soñar que se te caen los dientes","Preocupación por cómo te ven. Aflojá la exigencia de esta semana."],["Encontrar una moneda","Un sí chico. Animate a esa cosa menor que dudabas."],["Que se te caiga una taza","Un cambio de planes. Suele salir mejor que el original."],["Ver muchas veces el mismo nombre","Atención selectiva, y sirve: tu cabeza está buscando algo. Anotá qué sentís al verlo."],["Una mariposa que se posa cerca","Transformación en marcha. No hay que hacer nada, sólo no interrumpirla."],["Una pluma en el camino","Alivio. Algo que te pesaba se está yendo."],["Un perro ajeno que te elige","Tu calma se nota. Buen día para conocer gente."],["Una canción que se repite","Escuchá la letra de la parte que siempre tarareás. Ahí está."],["Pensar en alguien y que te escriba","Sintonía. Contestá el mismo día, sin estrategia."],["Olvidarte el nombre de alguien","Esa historia ya no te pide lugar."],["Llegar tarde y que resulte mejor","No todo retraso es un error. Recordalo este mes."],["Que se corte la luz","Pausa obligada. Mirá quién está al lado."],["Encontrar una foto vieja","Una versión tuya quiere decirte algo. Mirale la cara, no la ropa."],["Un anillo que no entra","Un compromiso que te queda chico o que te aprieta. Pensá cuál."],["Una llave que no recordás de dónde es","Una opción que diste por perdida. Repasá las de este año."],["Dos desconocidos que te dicen lo mismo","Escuchalo. La tercera vez va a venir más fuerte."],["Una planta que rebrota","Lo que parecía terminado tenía raíz. Vale para una amistad también."],["Escuchar tu nombre y que no sea para vos","Buen día para decir quién sos. Presentate primero."],["Sentir un perfume del pasado","Un recuerdo pide su lugar. Dale un minuto y seguí."],["Equivocarte de calle","Mirá alrededor antes de volver. Hay algo de esa cuadra que te sirve."],["No ver ninguna señal","También es una señal: hay paz, o hay apuro. Vos sabés cuál."]]},
+{id:"medi",ico:"🎧",t:"La Meditación del Encuentro",s:"Un audio para escuchar antes de dormir",audio:1}];
+
+const MEDI="Hola. Soy Marta. Esta es la Meditación del Encuentro. Acomodate. Aflojá la mandíbula. Dejá que los hombros bajen.\n\nTomá aire por la nariz, despacio. Y soltalo por la boca, como si empañaras un vidrio. Otra vez. Aire que entra. Aire que sale. No hay nada que hacer bien. No hay nada que hacer mal.\n\nAhora imaginá una puerta. No es una puerta importante. Es de madera, un poco gastada, y tiene luz del otro lado. Mirala un momento. Fijate de qué color es.\n\nAntes de abrirla, vas a dejar algo en el piso. Una mochila que venís cargando hace mucho. Adentro hay frases viejas, promesas que no se cumplieron, explicaciones que te diste. No la vacíes. No hace falta. Sólo apoyala. Sentí la espalda sin ese peso.\n\nPoné la mano en el picaporte. Está tibio. Abrí.\n\nDel otro lado hay una cocina con la luz prendida. Huele a algo que te gusta. Hay una mesa y dos sillas. En una silla no hay nadie todavía. La otra es tuya. Sentate.\n\nAlguien está por entrar. No tenés que imaginarle la cara. Escuchá los pasos. Son tranquilos. No vienen a apurarte. No vienen a pedirte que cambies.\n\nEsa persona se sienta enfrente. Y no dice nada. Vos tampoco. Fijate cómo se siente un silencio que no incomoda. Quedate ahí.\n\nAhora fijate en tus manos, sobre la mesa. Están abiertas. Así se recibe. Con las manos abiertas.\n\nDecí por dentro, despacio: tengo lugar. Otra vez: tengo lugar. No lo pido. No lo persigo. Tengo lugar.\n\nLa luz de la cocina va bajando. Podés quedarte un rato más en esa mesa. La puerta queda abierta. Podés volver cuando quieras.\n\nAire que entra. Aire que sale. Que descanses. Mañana, cuando alguien te mire a los ojos, sostené la mirada un segundo más. Con eso alcanza. Buenas noches.\n";
+var FOTO="data:image/jpeg;base64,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",AUDIO="";
+var R=document.getElementById('la'),W=R.querySelector('.w'),H=R.querySelector('h1'),HP=R.querySelector('.top p'),NV=R.querySelector('nav');
+function lee(k,d){try{return JSON.parse(localStorage.getItem(k))||d}catch(e){return d}}function pone(k,v){try{localStorage.setItem(k,JSON.stringify(v))}catch(e){}}
+var Z='Capricornio,Acuario,Piscis,Aries,Tauro,Géminis,Cáncer,Leo,Virgo,Libra,Escorpio,Sagitario'.split(','),CO=[20,19,21,20,21,21,23,23,23,23,22,22],ME='enero,febrero,marzo,abril,mayo,junio,julio,agosto,septiembre,octubre,noviembre,diciembre'.split(',');
+var D=lee('lag_datos',null),q=lee('lag_r',{}),dias=lee('lag_dias',{});
+function esc(s){return String(s).replace(/[&<>"]/g,function(c){return{'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]})}
+function fmt(s){var g=D&&D.gen=='Hombre'?0:D&&D.gen=='Mujer'?1:2,i=D&&D.int,p=i=='mujeres'?['ella','su','la']:i=='hombres'?['él','su','lo']:['esa persona','su','la'];return s.replace(/\{([^|}]*)\|([^|}]*)\|([^}]*)\}/g,function(_,a,b,c){return[a,b,c][g]}).replace(/\[el\]/g,p[0]).replace(/\[lo\]/g,p[2])}
+function md(s){var o='',ul=0;fmt(s).split(/\n+/).forEach(function(l){l=l.trim();if(!l)return;l=l.replace(/==(.+?)==/g,'<mark>$1</mark>').replace(/\*\*(.+?)\*\*/g,'<b>$1</b>');if(/^- /.test(l)){if(!ul){o+='<ul>';ul=1}o+='<li>'+l.slice(2)+'</li>'}else{if(ul){o+='</ul>';ul=0}o+='<p>'+l+'</p>'}});return o+(ul?'</ul>':'')}
+function dib(n){return '<svg class="dib" viewBox="0 0 100 120" aria-hidden="true">'+DIB[n]+'</svg>'}
+function rng(s){var h=2166136261;for(var i=0;i<s.length;i++){h^=s.charCodeAt(i);h=Math.imul(h,16777619)}return function(){h+=0x6D2B79F5;var t=h;t=Math.imul(t^t>>>15,t|1);t^=t+Math.imul(t^t>>>7,t|61);return((t^t>>>14)>>>0)/4294967296}}
+function cab(a,b){H.textContent=a;HP.textContent=b;window.scrollTo(0,0)}
+function nav(x){NV.innerHTML=[['le','🔮','Mi lectura'],['re','🎁','Regalos'],['ay','💬','Ayuda']].map(function(n){return '<button data-v="'+n[0]+'" class="'+(n[0]==x?'si':'')+'"><i>'+n[1]+'</i>'+n[2]+'</button>'}).join('')}
+NV.onclick=function(e){var b=e.target.closest('button');if(b)V[b.dataset.v]()};
+function sel(n,l,o,v){return '<label for="f-'+n+'">'+l+'</label><select id="f-'+n+'">'+o.map(function(x){return '<option value="'+x[0]+'"'+(x[0]==v?' selected':'')+'>'+x[1]+'</option>'}).join('')+'</select>'}
+var V={
+form:function(){nav('le');cab('Tu lectura está lista para abrirse','Completá estos datos una sola vez. No salen de tu teléfono.');var d=D||q;
+ var pr=['¿Hay vuelta con mi ex?','¿Es momento de soltar?','¿Era mi alma gemela?','¿Hay alguien más?','¿Se va a jugar por mí?','¿Por qué se aleja?','¿Cuándo llega?','¿Qué lo está frenando?','¿Cómo es esa persona?','¿Es mi alma gemela?','¿Hay casamiento?','¿Cómo hacemos para que dure?','¿Qué viene para mí?','¿Voy bien por acá?','¿Qué no estoy viendo?','Otra, la tengo clara'];
+ var pv=pr.filter(function(x){return d.preg&&(x==d.preg||x.slice(0,11).toLowerCase()==d.preg.slice(0,11).toLowerCase())})[0]||(d.sit=='IR'?'¿Es mi alma gemela?':'¿Cuándo llega?');
+ W.innerHTML='<label for="f-nom">Tu nombre</label><input id="f-nom" autocomplete="given-name" maxlength="40" value="'+esc(d.nom||'')+'"><label for="f-dia">Tu fecha de nacimiento</label><div style="display:grid;grid-template-columns:1fr 1.7fr 1.3fr;gap:8px"><select id="f-dia" aria-label="Día">'+Array.from({length:31},function(_,i){return '<option'+(d.dia==i+1?' selected':'')+'>'+(i+1)+'</option>'}).join('')+'</select><select id="f-mes" aria-label="Mes">'+ME.map(function(m,i){return '<option value="'+i+'"'+(d.mes==i?' selected':'')+'>'+m+'</option>'}).join('')+'</select><input id="f-anio" aria-label="Año" inputmode="numeric" maxlength="4" placeholder="Año" value="'+esc(d.anio||'')+'"></div>'
+ +sel('gen','¿Cómo te hablo?',[['Mujer','Soy mujer'],['Hombre','Soy hombre'],['Otro','Prefiero otra forma']],d.gen)+sel('int','¿Quién te atrae?',[['hombres','Los hombres'],['mujeres','Las mujeres'],['ambos','Las dos cosas']],d.int)+sel('sit','¿Cómo está hoy tu corazón?',[['SD','Sin pareja'],['IS','Hay alguien, pero no sé qué somos'],['IR','En pareja'],['SB','Todavía pienso en mi ex'],['OT','Es más complicado que eso']],d.sit)+sel('carta','La carta que elegiste',Object.keys(CARTAS).map(function(c){return[c,c]}),d.carta)+sel('preg','Tu pregunta',pr.map(function(x){return[x,x]}),pv)
+ +'<p class="err" role="alert" hidden></p><button class="cta">Abrir mi lectura</button>';
+ W.querySelector('.cta').onclick=function(){var g=function(i){return document.getElementById('f-'+i).value.trim()},E=W.querySelector('.err'),a=+g('anio'),dd=+g('dia'),mm=+g('mes'),f=new Date(a,mm,dd);
+  if(!g('nom')){E.textContent='Falta tu nombre.';E.hidden=false;return}if(!(a>1915&&a<=new Date().getFullYear()-18)||f.getDate()!=dd){E.textContent='Revisá la fecha: escribí el año con cuatro números. La lectura es para mayores de 18.';E.hidden=false;return}
+  var h=D&&D.hoy||[new Date().getFullYear(),new Date().getMonth()];D={nom:g('nom'),dia:dd,mes:mm,anio:a,gen:g('gen'),int:g('int'),sit:g('sit'),carta:g('carta'),preg:g('preg'),hoy:h};pone('lag_datos',D);V.le()}},
+le:function(){if(!D)return V.form();nav('le');var n=D.nom.split(' ')[0];n=n[0].toUpperCase()+n.slice(1);cab(n+', esta es tu lectura','Leela en un lugar tranquilo. Podés volver cuando quieras.');
+ var r=rng((D.nom.toLowerCase()+D.dia+'-'+D.mes+'-'+D.anio+D.carta)),el=function(a){return a[Math.floor(r()*a.length)]};
+ var pool=D.int=='ambos'?L.hombres+L.mujeres:L[D.int],a=el(pool),b;do{b=el(L.ape)}while(b==a);
+ var sg=Z[(D.dia>=CO[D.mes]?D.mes+1:D.mes)%12],m0=D.hoy[1]+2+Math.floor(r()*6),y=D.hoy[0]+Math.floor(m0/12),y2=D.hoy[0]+Math.floor((m0+1)/12),mA=ME[m0%12],mB=ME[(m0+1)%12],ven=y==y2?mA+' y '+mB+' de '+y:mA+' de '+y+' y '+mB+' de '+y2;
+ var rs=L.resp.filter(function(x){return x[0].test(D.preg)})[0][1],ip=D.sit=='IR';
+ W.innerHTML='<div class="cg"><em>'+CARTAS[D.carta][0]+'</em>'+dib(D.carta)+D.carta+'</div>'+md(CARTAS[D.carta][2])+md('Sos de **'+sg+'**, y eso se nota en algo: '+RASGO[sg]+'.')
+ +'<h2>Las dos iniciales</h2><div class="ini"><b>'+a+'</b><b>'+b+'</b></div>'+md(el(L.usoIni))+md(L.sitIni[D.sit])
+ +'<h2>'+(ip?'Cómo es quien camina con vos':'Cómo es esa persona')+'</h2>'+md(el(L.car))+md('Mirale las manos: '+el(L.man)+'.')
+ +'<h2>El gesto</h2>'+md(el(L.ges))+(ip?md('Si ya te pasó con tu pareja, buscá el recuerdo. Suele estar en los primeros meses.'):'')
+ +'<h2>'+(ip?'Dónde vuelven a encontrarse':'Dónde se cruzan')+'</h2>'+md((ip?'Hay un lugar que les va a devolver algo: ':'La carta muestra ')+el(L.lug)+'.')+md('Una señal para prestar atención: **'+el(L.sen)+'**')
+ +'<h2>Cuándo</h2>'+md('La ventana se abre entre **'+ven+'**.')+md(L.tie[D.sit])
+ +'<h2>Lo que hoy te frena</h2>'+md(el(L.fre))+'<h2>La respuesta a tu pregunta</h2>'+md(rs)+'<h2>Tu primer paso</h2>'+md(el(L.paso))+'<div class="cita">'+el(L.fin)+'</div><p>'+esc(n)+', gracias por dejarme mirar tu historia. Con cariño,</p><div class="fi"><img alt="Marta Ríos" src="'+FOTO+'"><b>Marta Ríos</b></div>'
+ +'<div class="no"><button class="cta" data-a="p">Guardar en PDF</button><button class="sec" data-a="r">Ver mis regalos</button><button class="sec" data-a="c">Corregir mis datos</button></div><p class="leg" style="margin-top:24px">Lectura simbólica, armada a partir de tu carta, tu fecha y tus respuestas, con fines de entretenimiento y reflexión. No predice hechos ni reemplaza consejo profesional. Marta Ríos es un personaje de la marca.</p>';
+ W.onclick=function(e){var x=e.target.closest('[data-a]');if(!x)return;({p:function(){window.print()},r:V.re,c:V.form})[x.dataset.a]()}},
+re:function(){W.onclick=null;nav('re');cab('Tus regalos','Vienen con tu lectura. Empezá por el que quieras.');W.innerHTML=LIBROS.map(function(l,i){return '<button class="card" data-i="'+i+'"><span>'+l.ico+'</span><div><b>'+l.t+'</b><small>'+l.s+'</small></div></button>'}).join('');W.querySelectorAll('.card').forEach(function(c){c.onclick=function(){V.li(+c.dataset.i)}})},
+li:function(i){var l=LIBROS[i];nav('re');cab(l.t,l.s);var h='';
+ if(l.c)h=l.c.map(function(c,k){return '<details class="cap"'+(k?'':' open')+'><summary>'+(k+1)+'. '+c[0]+'</summary><div>'+md(c[1].replace(/^(\d)\. /gm,'**$1.** '))+'</div></details>'}).join('');
+ if(l.dias){var u='';l.dias.forEach(function(d,k){if(d[0]!=u){u=d[0];h+='<h2>'+u+'</h2>'}h+='<button class="dia'+(dias[k]?' ya':'')+'" aria-pressed="'+!!dias[k]+'" data-k="'+k+'"><u>✓</u><span><b>Día '+(k+1)+'.</b> '+d[1]+'</span></button>'})}
+ if(l.dic)h='<label for="bus" class="no">Buscar una señal</label><input class="no" id="bus" placeholder="Ejemplo: 11:11, agua, llave"><div id="dd">'+l.dic.map(function(d){return '<div class="di"><b>'+d[0]+'</b>'+d[1]+'</div>'}).join('')+'</div>';
+ if(l.audio)h='<p>Acostate, bajá la luz y usá auriculares si tenés. No la escuches mientras manejás.</p>'+(AUDIO?'<audio controls preload="none" src="'+AUDIO+'"></audio>':'')+md(MEDI);
+ W.innerHTML=h+'<div class="no">'+(l.audio?'':'<button class="cta" id="pdf">Guardar en PDF</button>')+'<button class="sec" id="vol">Volver a los regalos</button></div>';
+ var p=document.getElementById('pdf');if(p)p.onclick=function(){W.querySelectorAll('details').forEach(function(d){d.open=true});window.print()};document.getElementById('vol').onclick=V.re;
+ W.querySelectorAll('.dia').forEach(function(b){b.onclick=function(){var k=b.dataset.k;dias[k]=!dias[k];pone('lag_dias',dias);b.classList.toggle('ya',dias[k]);b.setAttribute('aria-pressed',!!dias[k])}});
+ var s=document.getElementById('bus');if(s)s.oninput=function(){var N=function(x){return x.toLowerCase().normalize('NFD').replace(/[\u0300-\u036f]/g,'')};document.querySelectorAll('#dd .di').forEach(function(d){d.hidden=N(d.textContent).indexOf(N(s.value))<0})}},
+ay:function(){W.onclick=null;nav('ay');cab('Ayuda','Lo que más nos preguntan.');W.innerHTML=[['¿Cómo vuelvo a entrar?','Guardá el mail de tu compra: el link siempre es el mismo. También podés agregar esta página a la pantalla de inicio de tu teléfono.'],['¿Mis datos quedan en algún lado?','No. Tu nombre y tu fecha quedan guardados sólo en este teléfono. Si entrás desde otro, completalos igual y te va a salir la misma lectura.'],['¿Puedo hacer la lectura de otra persona?','Tocá «Corregir mis datos» al final de tu lectura y cargá los suyos.'],['¿Las iniciales son una certeza?','No. Son parte de una lectura simbólica, para mirar con más atención.'],['Tengo un problema con la compra','Respondé el mail de tu compra y te ayudamos. Tenés 30 días de garantía.']].map(function(x){return '<details class="cap"><summary>'+x[0]+'</summary><div><p>'+x[1]+'</p></div></details>'}).join('')}};
+if(D)V.le();else V.form();
+})()</script></body></html>

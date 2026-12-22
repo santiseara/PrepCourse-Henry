@@ -62,6 +62,7 @@ Ojo: en Vidas Pasadas IT, RO, NL, DA y SV el PDF principal es otro libro (guía 
 - Pospagos en el orden del embudo, a US$ 59,90 (asistente) / 39,90 (historia clínica blindada) / 20,90 (dosis pediátricas) / 59,90 (pico invernal); HU va asistente, pediátrico, invernal, blindada.
 - Textos: `trad/fuente_em_en.json` + `em_{it,pl,nl,fr,hu}.json` (FR con «vous», como el PDF). Motor `pack_em.py`.
 - Probado en vivo: las 6 apps cargan, 24 checkouts con título, precio y tachado correctos y formulario, 54 imágenes OK.
+- 21/12/2026: 7.ª app EM, la danesa `akutmedicin-intet-gaetvaerk-app` (`da`). En `CREA` el idioma va como `da`, no `da-DK`. En tiendas copiadas, `CK` no reemplaza el bloque heredado («YA TIENE bloque»): pegar el `ck-<tienda>.html` a mano en ese bloque y guardar. Ver [[emergency-medicine-da]].
 
 ## Lo aprendido de la plataforma
 - El contenido **Texto** acepta HTML con `<style>`, `<details>`, botones e imágenes: así se copia el diseño. La portada de cada contenido se muestra entera adentro.

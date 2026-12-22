@@ -1,3 +1,6 @@
+## 2026-12-21 — Emergency Medicine en danés
+- Tienda `akutmedicin-intet-gaetvaerk` (149 kr / US$ 21,33) copiada de la IT: landing e imágenes DA, 8 ebooks IA, embudo 4 UP + 4 DS al 50 % activo, app de entrega `akutmedicin-intet-gaetvaerk-app`, 10 ads EM01-EM10 en Drive ADS DANES. WIKI nueva `emergency-medicine-da.md`, index, `trad/em_da.json`, scripts `em_*_da.py`.
+
 ## 2026-12-21 — Apps de entrega en las 6 tiendas de Emergency Medicine
 - EN, IT, PL, NL, FR y HU: área `<tienda>-app` con la app sin login, link en el principal y checkout con cabecera propia por pospago. Probado en vivo. WIKI `app-de-entrega-area-impul.md`; `pack_em.py` en `OUTPUTS/scripts-quiz/apps-entrega/`.
 

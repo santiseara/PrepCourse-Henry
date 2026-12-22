@@ -1,0 +1,103 @@
+{
+ "L": {
+  "back": "Tilbage",
+  "hello": "Dit vagtbibliotek",
+  "your_purchase": "Dit køb",
+  "purchase_text": "Det, du kigger på, <b>er dit produkt</b>: de 180 akutprotokoller og alle bonusserne ligger i denne app. Der bliver ikke sendt noget med posten, og du skal ikke have et separat login.",
+  "chip1": "100 % digitalt",
+  "chip2": "Virker på din telefon",
+  "chip3": "Livslang adgang",
+  "btn_main": "Åbn protokollerne",
+  "btn_save": "Gem på telefonen",
+  "hero_kicker": "Klar til din næste vagt",
+  "hero_title": "Dine 180 protokoller er her",
+  "hero_btn": "Begynd at læse",
+  "plan_kicker": "Guiden · kapitel for kapitel",
+  "day_short": "DEL",
+  "plan_continue": "Fortsæt med del {n}",
+  "plan_start": "Start med, hvordan protokollerne virker",
+  "all_about": "",
+  "extras_kicker": "Tilkøb",
+  "extras_title": "Dæk resten af vagten",
+  "extras_sub": "Til de tilfælde, som protokollerne for voksne ikke dækker.",
+  "gifts_title": "Dine bonusser",
+  "gifts_sub": "Hurtige opslag til akutmodtagelsen",
+  "nav_home": "Hjem",
+  "nav_plan": "Guiden",
+  "nav_gifts": "Bonusser",
+  "nav_shop": "Tilkøb",
+  "nav_help": "Hjælp",
+  "of_done": "af {n} læst",
+  "day": "Del",
+  "read_first": "Læs dette først",
+  "read_of": "{a} af {b} læst",
+  "chapter": "Kapitel",
+  "save_pdf": "Gem som PDF",
+  "shop_title": "Tilkøb",
+  "shop_sub": "Hvert tilkøb er en engangsbetaling og kommer i din e-mail.",
+  "done": "Læst",
+  "mark_done": "Markér som læst",
+  "next": "Næste",
+  "sheet_q": "Vil du føje det til din guide?",
+  "one_payment": "Engangsbetaling. Det kommer i din e-mail.",
+  "buy": "Køb nu",
+  "secure": "Sikker betaling · 7 dages garanti",
+  "already": "Har du allerede købt det? Kig i den e-mail, du betalte med.",
+  "no_thanks": "Nej tak",
+  "listen": "",
+  "audio_title": ""
+ },
+ "mods": {
+  "start": {
+   "t": "Start her",
+   "s": "2 minutter",
+   "items": [
+    {
+     "t": "Dit køb",
+     "s": "Hvad du har købt, og hvor det ligger",
+     "h": "<div class=\"ra\"><p class=\"lead\">Alt, hvad du har købt, ligger i denne app. Gem linket som bogmærke, og kom tilbage, når du har brug for det: det er dit for altid.</p><h3>Det får du</h3><ul class=\"ck\"><li><b>Hovedguiden</b>: akutprotokollerne for voksne, én side hver, med præparat, dosis, administrationsvej, fortynding og ordinationen skrevet på forhånd.</li><li><b>Dine bonusser</b>, under Bonusser: doser i lommen, scorer, ordinationsark og mere, afhængigt af din udgave.</li><li><b>Gem som PDF</b>: hver bog kan gemmes eller printes fra sin egen side.</li></ul><div class=\"box\"><b>Vigtigt</b>Det er et 100 % digitalt produkt. Der bliver ikke sendt noget med posten: det, du ser her, er det, du har købt.</div></div>"
+    },
+    {
+     "t": "Sådan bruger du den på vagten",
+     "s": "Den hurtigste vej til en protokol",
+     "h": "<div class=\"ra\"><p class=\"lead\">Guiden er lavet til at blive brugt ved patienten, ikke til at blive læst fra ende til anden.</p><ul><li><b>Før vagten:</b> læs det første kapitel én gang, så du ved, hvordan en protokol er bygget op.</li><li><b>På vagten:</b> åbn guiden, gå til kapitlet for det organsystem, du har brug for, og følg protokollen i den rækkefølge, den er skrevet.</li><li><b>Til scorer og doser:</b> brug bonusserne, hvert punkt på sin egen side.</li><li><b>Større tekst:</b> tryk på <b>Aa</b> øverst på enhver skærm.</li></ul><div class=\"box\"><b>Altid</b>Tjek hver dosis mod den lokale instruks, patienten foran dig og produktresuméet. Protokollerne støtter din kliniske vurdering; de erstatter den ikke.</div></div>"
+    },
+    {
+     "t": "Gem appen på telefonen",
+     "s": "Ét tryk væk",
+     "h": "<div class=\"ra\"><p class=\"lead\">Gem den som en app, så har du den altid ved hånden uden at lede efter e-mailen.</p><h3>iPhone (Safari)</h3><ul><li>Tryk på del-knappen (firkanten med pilen, der peger op).</li><li>Vælg “Føj til hjemmeskærm”.</li><li>Tryk på “Tilføj”.</li></ul><h3>Android (Chrome)</h3><ul><li>Tryk på de tre prikker øverst til højre.</li><li>Vælg “Føj til startskærm” eller “Installer app”.</li><li>Bekræft.</li></ul><p>Færdig: et ikon på telefonen åbner din guide direkte.</p></div>"
+    }
+   ]
+  },
+  "help": {
+   "t": "Hjælp",
+   "s": "Ofte stillede spørgsmål",
+   "items": [
+    {
+     "t": "Ofte stillede spørgsmål",
+     "s": "",
+     "h": "<div class=\"ra\"><h3>Bliver der sendt noget til mig?</h3><p>Nej. Det er et 100 % digitalt produkt: alt ligger i denne app.</p><h3>Virker den uden internet?</h3><p>Åbn hver bog én gang med forbindelse, og gem dem, du bruger mest, som PDF fra deres side.</p><h3>Dækker den børn?</h3><p>Nej. Hovedguiden er til voksne. Børnedoserne ligger i et separat tilkøb.</p><h3>Jeg har købt et tilkøb. Hvor er det?</h3><p>Det kommer til den e-mail, du betalte med. Kan du ikke se det, så kig i spam og kampagner.</p><h3>Kan jeg få pengene tilbage?</h3><p>Ja. Du har 7 dages garanti: svar på din købsmail, så refunderer vi dig uden spørgsmål.</p></div>"
+    },
+    {
+     "t": "Før du bruger den",
+     "s": "",
+     "h": "<div class=\"ra\"><p>Dette materiale er et hurtigt opslagsværk for autoriseret sundhedspersonale. Det erstatter ikke klinisk vurdering, lokale instrukser, råd fra en bagvagt eller det officielle produktresumé.</p><div class=\"box\"><b>Tjek altid</b>Doser, fortyndinger og infusionshastigheder skal kontrolleres mod hospitalets instrukser og patientens vægt, alder, nyre- og leverfunktion, allergier og interaktioner, før der gives nogen ordination.</div></div>"
+    }
+   ]
+  }
+ },
+ "ups": {
+  "assistant": {
+   "intro": "En privat AI-assistent til de vagter, du tager alene: beskriv casen, og få på få sekunder ordinationsrækkefølge, doser og røde flag – på ethvert tidspunkt af natten."
+  },
+  "chart": {
+   "intro": "Færdige journalnotater til de præsentationer, der oftest ender i klagesager, plus udskrivelsestekster: hvad du skal sige, og hvad du skal skrive, så journalen beskytter dig."
+  },
+  "pediatric": {
+   "intro": "Protokollerne for voksne dækker ikke børn. Det gør denne: vægtbaserede doser, volumener og rækkefølgen i pædiatriske akutsituationer – uden hovedregning ved sengen."
+  },
+  "winter": {
+   "intro": "De tilfælde, der eksploderer fra december til februar, klar til at følge: luftvejsinfektioner, eksacerbationer, faldpatienter og mere – til årets travleste måneder."
+  }
+ }
+}

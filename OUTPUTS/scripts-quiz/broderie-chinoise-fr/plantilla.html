@@ -1,0 +1,179 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Broderie Chinoise avec Luana Moretti</title>
+<meta name="description" content="Découvre comment créer de magnifiques pièces de broderie chinoise depuis chez toi, même sans expérience.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,600;9..144,700;9..144,800;9..144,900&family=Plus+Jakarta+Sans:wght@400;500;600;700;800;900&display=swap">
+<style>/*CSS*/</style>
+</head>
+<body>
+<div id="bc-quiz"></div>
+<script>
+(function(){
+/* ====== LO QUE SE CAMBIA ====== */
+var CONFIG={
+  CHECKOUT:'/checkout',          // botón final
+  CHECKOUT_SALIDA:'/checkout',   // botón de la ruleta: poner acá el checkout que cobra PRECIO_SALIDA
+  PRECIO:'15,90 €',
+  TACHADO:'79 €',
+  PRECIO_SALIDA:'11,90 €',       // 85 % menos que TACHADO
+  INGRESO:'530 €'                // R$ 3.240 al cambio del 22/12/2026
+};
+var IMG=/*IMG*/{};
+/* ============================== */
+var root=document.getElementById('bc-quiz');
+var ICO={
+ right:'<path d="M5 12h14"/><path d="m12 5 7 7-7 7"/>',check:'<path d="M20 6 9 17l-5-5"/>',chl:'<path d="m15 18-6-6 6-6"/>',chr:'<path d="m9 18 6-6-6-6"/>',
+ party:'<path d="M5.8 11.3 2 22l10.7-3.79"/><path d="M4 3h.01"/><path d="M22 8h.01"/><path d="M15 2h.01"/><path d="M22 20h.01"/><path d="m22 2-2.24.75a2.9 2.9 0 0 0-1.96 3.12c.1.86-.57 1.63-1.45 1.63h-.38c-.86 0-1.6.6-1.76 1.44L14 10"/><path d="m22 13-.82-.33c-.86-.34-1.82.2-1.98 1.11c-.11.7-.72 1.22-1.43 1.22H17"/><path d="m11 2 .33.82c.34.86-.2 1.82-1.11 1.98C9.52 4.9 9 5.52 9 6.23V7"/><path d="M11 13c1.93 1.93 2.83 4.17 2 5-.83.83-3.07-.07-5-2-1.93-1.93-2.83-4.17-2-5 .83-.83 3.07.07 5 2Z"/>',
+ rot:'<path d="M21 12a9 9 0 1 1-9-9c2.52 0 4.93 1 6.74 2.74L21 8"/><path d="M21 3v5h-5"/>',
+ star:'<path d="M11.525 2.295a.53.53 0 0 1 .95 0l2.31 4.679a2.123 2.123 0 0 0 1.595 1.16l5.166.756a.53.53 0 0 1 .294.904l-3.736 3.638a2.123 2.123 0 0 0-.611 1.878l.882 5.14a.53.53 0 0 1-.771.56l-4.618-2.428a2.122 2.122 0 0 0-1.973 0L6.396 21.01a.53.53 0 0 1-.77-.56l.881-5.139a2.122 2.122 0 0 0-.611-1.879L2.16 9.795a.53.53 0 0 1 .294-.906l5.165-.755a2.122 2.122 0 0 0 1.597-1.16z"/>',
+ alert:'<path d="m21.73 18-8-14a2 2 0 0 0-3.48 0l-8 14A2 2 0 0 0 4 21h16a2 2 0 0 0 1.73-3"/><path d="M12 9v4"/><path d="M12 17h.01"/>',x:'<path d="M18 6 6 18"/><path d="m6 6 12 12"/>'};
+function ico(n,sz,cls,sw,fill){return '<svg xmlns="http://www.w3.org/2000/svg" width="'+(sz||24)+'" height="'+(sz||24)+'" viewBox="0 0 24 24" fill="'+(fill||'none')+'" stroke="currentColor" stroke-width="'+(sw==null?2:sw)+'" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" class="'+(cls||'')+'">'+ICO[n]+'</svg>';}
+/* espacios duros franceses antes de ! ? : ; % € */
+function fr(h){return h.replace(/ ([!?:;%€])/g,'\u00a0$1');}
+var B='inline-flex items-center justify-center gap-2 text-sm font-medium transition-colors focus-visible:outline-none disabled:pointer-events-none [&_svg]:pointer-events-none [&_svg]:shrink-0 ';
+var CTA=B+'bg-primary text-primary-foreground hover:opacity-90 px-4 quiz-cta whitespace-normal h-auto ';
+var ICB=B+'whitespace-nowrap size-9 ';
+function Y(t){return '<span class="text-highlight">'+t+'</span>';}
+var LEGAL='Les résultats peuvent varier selon l’implication, l’expérience, la disponibilité et l’application de chacune. Le contenu ne constitue pas une garantie de gains financiers.';
+var PIE='© 2026 Luana Moretti · Des broderies qui relient et réconfortent';
+var TRAD='Témoignages traduits du portugais.';
+
+var PREG=[
+ ['Pour commencer, dis-moi une chose :<br>Quel est ton niveau d’expérience en '+Y('broderie')+' ?',[['🥰','Je réalise déjà quelques pièces, mais je veux améliorer ma technique'],['😄','Je sais faire quelques pièces simples, mais je veux en apprendre plus'],['🧵','Je n’en ai jamais fait, mais je veux commencer']]],
+ ['Est-ce que ce sera ta première formation en '+Y('broderie chinoise')+' ?',[['🤩','Je n’ai jamais suivi de formation, ce sera la première.'],['📖','J’ai déjà suivi une autre formation'],['🎓','J’ai déjà suivi plusieurs formations']]],
+ ['Combien de temps as-tu pour '+Y('apprendre')+' ?',[['🕐','30 minutes - 1 heure'],['🕒','2 - 4 heures'],['🕔','J’ai beaucoup de temps libre !']]],
+ ['Qu’est-ce que tu désires le plus obtenir grâce à la '+Y('broderie chinoise')+' ?',[['💵','Travailler de chez moi et/ou avoir un revenu d’appoint'],['📈','Avoir plus de liberté dans mon temps, travailler quand je veux'],['💰','Participer aux dépenses de la maison et améliorer notre qualité de vie'],['💖','Trouver la paix, me détendre et avoir un moment rien qu’à moi en créant']]],
+ ['Une fois que tu sauras faire des pièces de '+Y('broderie chinoise')+', quel sera ton objectif ?',[['💵','Apprendre à vendre et à gagner plus'],['🧵','En faire simplement un loisir'],['💲','Améliorer les résultats de mon activité']]]
+];
+var ESTILOS=[['🌊','Suzhou (Su Xiu) traditionnel'],['❄️','Broderie de fleurs et de pivoines'],['🧶','Broderie d’oiseaux et de paysages'],['🖼️','Tableaux décoratifs'],['🛏️','Coussins personnalisés'],['👘','Éventails et accessoires'],['🧻','Serviettes et linge de maison'],['🎁','Petits cadeaux'],['🎨','Autres'],['🤩','Tous']];
+var CARR=[
+ ['d1','p1','Patrícia Andrade','@paty.andrade','J’ai toujours voulu faire de l’artisanat, mais je trouvais tout difficile, jusqu’à ce que je découvre la broderie chinoise. En plus d’être un vrai plaisir à faire, c’est très facile, et les pièces sont tout simplement MAGNIFIQUES ! J’adore !!!'],
+ ['d2','p2','Larissa Moraes','@lari.moraes','J’ai commencé à broder sur soie pendant mon temps libre et c’est devenu mon moment de paix. En deux mois, j’ai déjà vendu mes premières pièces à des amies. Luana explique d’une façon que tout le monde peut suivre.'],
+ ['d3','p3','Débora Martins','@deboramartins.art','Je n’avais jamais tenu une aiguille de ma vie. Aujourd’hui, j’ai un revenu d’appoint en faisant des tableaux en broderie chinoise pour toute ma ville. Ça a changé ma vie !'],
+ ['d4','p4','Simone Ribeiro','@simoneribeiro','Les pièces avec des pivoines et des oiseaux brodés en soie sont celles qui partent le plus. J’ai tout appris avec Luana et maintenant je brode en regardant des séries. C’est de la méditation et un revenu, tout en un.']
+];
+var INCLUYE=['Formation complète de broderie chinoise, de zéro au niveau avancé','Cours en vidéo avec le pas à pas pour créer tes pièces','La couleur en pratique : lumière, ombre et dégradé en broderie','Un tambour bien entretenu : conserver ses broderies décoratives','Broderie en relief : des textures qui prennent vie','Accès à vie + mises à jour','Idées et inspirations pour broder tes prochaines pièces'];
+var BONOS=[['Des clientes au-delà d’Instagram','Tes prochaines clientes sont peut-être là où tu n’as pas encore cherché ! Découvre comment leur faire découvrir tes broderies.'],['Broderies des grandes occasions','Transforme les dates spéciales en occasions de vente — et tes broderies en cadeau que tout le monde voudra offrir !'],['Une marque avec ta signature','Rends ta marque aussi spéciale que tes broderies — et qu’on se souvienne d’elle pour ce que toi seule sais créer !'],['Ta broderie dans la bonne vitrine','Ton talent mérite d’être vu ! Découvre comment présenter tes pièces à celles et ceux qui apprécient ton travail et veulent l’acheter.'],['Du premier achat au prochain cadeau','Le premier achat peut n’être qu’un début ! Enchante tes clientes et sois la première personne à qui elles pensent au moment d’offrir.']];
+var RESE=[
+ ['m1','Ivanilde Fonseca','Les modèles aident énormément. On n’est pas noyée sous les informations. Je pensais que j’allais être perdue, mais avec la façon dont Luana enseigne dans les vidéos, c’est beaucoup plus facile d’apprendre, j’ai adoré ! Je le recommande à toutes mes amies !'],
+ ['m2','Camila Ribeiro','J’ai réussi à vendre ma première pièce en 9 jours, je suis aux anges !!! J’ai déjà fait 2 broderies : la première, je l’ai gardée, et la deuxième, je l’ai vendue. Et ça a été très facile à vendre, c’est comme Luana le dit, il suffit de faire la première pièce. Je l’ai postée sur Instagram et il y a eu une avalanche de gens qui voulaient l’acheter, c’est dingue !'],
+ ['m3','Renata Prado','Ce que j’ai préféré, c’est que Luana va droit au but. Pas de blabla qui traîne en longueur : dans les vidéos, elle montre comment faire chaque étape. Il y a plein de pièces qu’on apprend à faire rien qu’en regardant la vidéo, on la voit faire et on fait pareil. Franchement, c’est très simple !!'],
+ ['m4','Juliana Souza','Je n’avais jamais fait de broderie et je pensais que c’était très difficile. En suivant le pas à pas des cours, j’ai fait ma première pièce le troisième jour. J’ai adorééé']
+];
+var FAQ=[['L’accès est-il à vie ?','Oui ! Tu as un accès à vie à la formation, mises à jour comprises.'],['Les cours sont-ils en vidéo ?','Oui. Les cours en vidéo montrent le pas à pas pour créer tes pièces de broderie chinoise.'],['Comment vais-je recevoir mon accès ?','Une fois ton achat terminé, consulte les instructions d’accès envoyées à l’adresse e-mail indiquée lors du paiement.'],['Faut-il avoir de l’expérience pour commencer ?','Non. La méthode avec modèles part de zéro, avec un pas à pas simple pour tes premières pièces.'],['Combien de temps par jour dois-je y consacrer ?','Tu peux suivre les cours à ton rythme et organiser ta pratique selon tes disponibilités.'],['Y a-t-il une garantie ?','Oui. La formation est garantie 7 jours.']];
+
+var paso=-1,sel=[],timers=[];
+function limpiar(){timers.forEach(function(t){clearTimeout(t);clearInterval(t);});timers=[];}
+function tm(f,ms){timers.push(setTimeout(f,ms));} function iv(f,ms){var i=setInterval(f,ms);timers.push(i);return i;}
+function $(s,e){return (e||root).querySelector(s);} function $$(s,e){return [].slice.call((e||root).querySelectorAll(s));}
+/* el checkout recibe los parámetros del anuncio */
+function link(u){var q=location.search.slice(1);if(!q)return u;return u+(u.indexOf('?')<0?'?':'&')+q.replace(/"/g,'%22');}
+
+function tarjeta(t){return '<article class="w-[min(82vw,28rem)] shrink-0 overflow-hidden rounded-2xl border border-border bg-card shadow-soft"><img src="'+IMG[t[0]]+'" alt="Pièce de broderie chinoise réalisée par '+t[2]+'" class="block aspect-[4/3] w-full object-cover"><div class="p-4 sm:p-5"><div class="flex gap-1 text-primary">'+[1,2,3,4,5].map(function(){return ico('star',14,'',0,'currentColor');}).join('')+'</div><div class="mt-3 flex min-w-0 gap-3"><img src="'+IMG[t[1]]+'" alt="Photo de '+t[2]+'" class="h-11 w-11 shrink-0 rounded-full object-cover"><div class="min-w-0"><p class="truncate font-bold">'+t[2]+'</p><p class="truncate text-xs text-muted-foreground">'+t[3]+'</p></div></div><p class="mt-3 text-[14px] leading-relaxed text-foreground/80">'+t[4]+'</p></div></article>';}
+function portada(){
+ var c=CARR.map(tarjeta).join('');
+ return '<div class="min-h-screen overflow-x-hidden bg-background"><main class="mx-auto max-w-[640px] px-4 py-9 sm:px-5 sm:py-16"><header class="animate-fade-up text-center"><h1 class="font-display text-[1.7rem] font-black leading-[1.08] sm:text-[42px] sm:leading-[1.05]">ON DIRAIT UNE PHOTO, MAIS C’EST DEVENU LE REVENU D’APPOINT DE MILLIERS DE FEMMES EN 2026 :<br><span class="highlight-box mt-3 inline-block max-w-full text-[1.45rem] leading-tight underline decoration-primary-dark decoration-4 underline-offset-4 sm:whitespace-nowrap sm:text-[42px] sm:leading-none">BRODERIE CHINOISE</span></h1></header>'+
+ '<p class="home-copy animate-fade-up mt-6 sm:mt-8">Découvre une façon <strong>simple, relaxante</strong> et <strong>rentable</strong> de commencer à gagner jusqu’à <strong class="text-highlight">'+CONFIG.INGRESO+'</strong> <strong>par mois depuis chez toi</strong> en réalisant de magnifiques pièces de <strong>broderie chinoise</strong>, même si tu n’as jamais rien fait de semblable.</p>'+
+ '<figure class="animate-fade-up mt-8 overflow-hidden rounded-2xl shadow-elegant sm:mt-10 sm:rounded-3xl"><img src="'+IMG.hero+'" width="901" height="1600" alt="Luana Moretti présente la formation de broderie chinoise" class="block h-auto w-full"></figure>'+
+ '<p class="home-copy mt-8 sm:mt-10">Et le meilleur dans tout ça ? Je vais t’apprendre le <strong>pas à pas</strong> pour que toi aussi tu puisses en vivre. Sans avoir à investir beaucoup ni à dépendre des autres.</p>'+
+ '<p class="mt-5 text-center text-sm font-medium sm:mt-6 sm:text-base">Clique sur le bouton ci-dessous pour obtenir un plan personnalisé, rien que pour toi !</p>'+
+ '<button type="button" data-a="start" class="'+CTA+'animate-pulse-cta mt-6 min-h-14 py-3 leading-snug sm:mt-8 sm:py-5">Je veux personnaliser mon plan</button>'+
+ '<section class="mt-12 sm:mt-16"><h2 class="text-center font-display text-xl font-bold sm:text-2xl">Celles qui ont déjà commencé adorent</h2><div class="testimonial-marquee mt-5 sm:mt-6"><div class="testimonial-track">'+c+'</div><div class="testimonial-track" aria-hidden="true">'+c+'</div></div><p class="mt-3 text-center text-xs text-muted-foreground">'+TRAD+'</p>'+
+ '<button type="button" data-a="start" class="'+CTA+'animate-pulse-cta mt-7 flex min-h-14 py-3 leading-snug sm:mt-8 sm:gap-3 sm:py-5">Je veux recevoir mon plan personnalisé '+ico('right',20)+'</button><p class="mt-5 text-center text-xs leading-relaxed text-muted-foreground sm:mt-6 sm:text-[13px]">'+LEGAL+'</p></section><footer class="mt-12 text-center text-xs leading-relaxed text-muted-foreground sm:mt-16">'+PIE+'</footer></main></div>';
+}
+function opcion(o,i,multi){var r=multi&&sel.indexOf(o[1])>=0;
+ return '<button type="button" data-o="'+i+'"'+(multi?' aria-pressed="'+r+'"':'')+' class="group grid h-auto min-h-16 w-full grid-cols-[2.25rem_minmax(0,1fr)_auto] items-center gap-3 whitespace-normal rounded-xl border-2 p-3 text-left transition-all hover:-translate-y-0.5 hover:shadow-soft sm:min-h-18 sm:grid-cols-[2.5rem_minmax(0,1fr)_auto] sm:gap-4 sm:rounded-2xl sm:p-4 '+(r?'border-primary bg-primary-soft':'border-primary-soft bg-primary-soft/60')+'"><span class="grid h-9 w-9 shrink-0 place-items-center rounded-full bg-background text-lg shadow-soft sm:h-10 sm:w-10 sm:text-xl">'+o[0]+'</span><span class="min-w-0 break-words text-sm font-semibold leading-snug text-foreground sm:text-[15px]">'+o[1]+'</span>'+
+ (multi?'<span class="grid h-6 w-6 shrink-0 place-items-center rounded-md border-2 '+(r?'border-primary bg-primary text-primary-foreground':'border-primary/40 bg-background')+'">'+(r?ico('check',14,'',3):'')+'</span>':'<span class="grid h-7 w-7 shrink-0 place-items-center rounded-full border border-primary/40 text-primary transition group-hover:bg-primary group-hover:text-primary-foreground sm:h-8 sm:w-8">'+ico('chr',16)+'</span>')+'</button>';}
+var NOTA='<p class="mt-6 text-center text-[11px] leading-relaxed text-muted-foreground sm:mt-8 sm:text-xs">Nous personnalisons ta formule selon tes réponses.</p>';
+function lista(){return ESTILOS.map(function(o,i){return opcion(o,i,true);}).join('');}
+var P={
+ 5:function(){return '<div class="animate-fade-in"><h1 class="quiz-title">Quel style de '+Y('broderie chinoise')+' veux-tu faire ?</h1><p class="mt-2 text-center text-sm text-muted-foreground">Tu peux choisir plusieurs options</p><div id="bc-lista" class="mt-6 grid gap-2.5 sm:mt-8 sm:gap-3">'+lista()+'</div><button type="button" data-a="sig" id="bc-cont" '+(sel.length?'':'disabled ')+'class="'+CTA+'mt-7 min-h-12 py-3 disabled:cursor-not-allowed disabled:opacity-40 sm:mt-8 sm:py-4">Continuer</button>'+NOTA+'</div>';},
+ 6:function(){return '<div class="animate-fade-in"><h1 class="quiz-title">Mais faut-il avoir de l’expérience en '+Y('artisanat')+' ?</h1><figure class="mt-5 overflow-hidden rounded-2xl shadow-elegant sm:mt-6 sm:rounded-3xl"><img src="'+IMG.manos+'" width="800" height="800" alt="Des mains brodent une pivoine en soie" class="block h-auto w-full"></figure><div class="mt-5 text-center sm:mt-6"><span class="inline-block rounded-md bg-highlight px-3 py-1 font-display text-xl font-black text-primary-foreground">Non</span><p class="mx-auto mt-3 max-w-md text-sm leading-relaxed text-foreground/80 sm:mt-4 sm:text-[15px]">La méthode avec modèles que j’enseigne est simple et rapide. Tu vas broder tes premières pièces dès la première semaine.</p></div><button type="button" data-a="sig" class="'+CTA+'mt-7 min-h-12 py-3 sm:mt-8 sm:py-4">Continuer</button></div>';},
+ 7:function(){return '<section class="animate-fade-in text-center"><h1 class="mx-auto max-w-lg font-sans text-[1.35rem] font-extrabold leading-[1.12] sm:text-[2rem]">Regarde ce que mes élèves disent de la formation <span class="inline bg-highlight px-1.5 font-black text-primary-foreground">Broderie Chinoise</span> !</h1><img src="'+IMG.chats+'" width="742" height="800" alt="Conversations d’élèves montrant leurs broderies et partageant leurs résultats" class="mx-auto mt-5 block h-auto w-full max-w-[500px] sm:mt-7"><p class="mt-3 text-center text-xs text-muted-foreground">'+TRAD+'</p><button type="button" data-a="sig" class="'+CTA+'animate-pulse-cta mt-6 min-h-14 py-3 text-base normal-case sm:mt-8">Je veux apprendre !</button></section>';},
+ 8:function(){return '<div class="animate-fade-in text-center"><h1 class="quiz-title">Tu es à quelques pas d’un '+Y('GRAND')+' <span class="highlight-box mt-2 inline-block max-w-full">changement</span> !</h1><div class="mx-auto mt-8 w-full max-w-md sm:mt-10"><div class="flex items-center justify-between gap-3 text-sm font-semibold text-foreground sm:text-[15px]"><span>Préparation de ta formation</span><span id="bc-pct" class="tabular-nums">0 %</span></div><div class="mt-2.5 h-2.5 w-full overflow-hidden rounded-full bg-primary-soft"><div id="bc-bar" class="h-full rounded-full bg-primary transition-[width] duration-100 ease-linear" style="width:0"></div></div><p class="mt-4 text-sm text-muted-foreground sm:text-[15px]">Chargement d’une formation exclusive, rien que pour toi</p></div></div>';},
+ 9:oferta
+};
+function oferta(){
+ var nf=7;
+ return '<div class="space-y-10 pb-28 sm:space-y-14"><header class="rounded-lg border border-primary/25 bg-primary/10 px-4 py-6 text-center"><h1 class="font-display text-3xl font-black text-highlight sm:text-4xl">Félicitations !</h1><p class="mt-3 text-sm font-bold leading-relaxed sm:text-base">Tu as été sélectionnée pour participer à la formation<br><span class="font-extrabold text-highlight">BRODERIE CHINOISE</span></p></header>'+
+ '<section><h2 class="quiz-title">Regarde tout ce à quoi tu auras accès dans la formation '+Y('Broderie Chinoise')+'</h2><ul class="mt-6 space-y-3">'+INCLUYE.map(function(t){return '<li class="flex items-start gap-3 rounded-lg bg-[#EBEDEF] px-4 py-3 text-sm leading-relaxed sm:text-base">'+ico('check',24,'mt-0.5 h-5 w-5 shrink-0 text-success',3)+'<span>'+t+'</span></li>';}).join('')+'</ul></section>'+
+ '<section><h2 class="quiz-title">Découvre quelques-unes des '+Y('nombreuses pièces')+' que tu vas commencer à faire :</h2><div class="relative mt-6 overflow-hidden rounded-lg"><img id="bc-foto" src="'+IMG.f1+'" alt="Pièce de broderie chinoise 1" class="aspect-square w-full object-cover"><button type="button" data-f="-1" aria-label="Pièce précédente" class="'+ICB+'text-secondary-foreground absolute left-3 top-1/2 -translate-y-1/2 rounded-full bg-background/95">'+ico('chl')+'</button><button type="button" data-f="1" aria-label="Pièce suivante" class="'+ICB+'text-secondary-foreground absolute right-3 top-1/2 -translate-y-1/2 rounded-full bg-background/95">'+ico('chr')+'</button></div><div class="mt-3 flex justify-center gap-1">'+Array.apply(null,Array(nf)).map(function(_,i){return '<button type="button" data-p="'+i+'" aria-label="Voir la pièce '+(i+1)+'" class="'+B+'hover:bg-accent h-8 w-8"><span class="h-2 w-2 rounded-full '+(i?'bg-primary/25':'bg-primary')+'"></span></button>';}).join('')+'</div></section>'+
+ '<section><h2 class="quiz-title text-highlight">🎁 Reçois 5 BONUS avec ta formation !</h2><ol class="mt-6 space-y-5">'+BONOS.map(function(b,i){return '<li class="border-b border-border pb-4"><h3 class="text-base font-extrabold sm:text-lg"><span class="inline bg-bonus px-1.5 py-0.5 font-extrabold text-bonus-foreground">🎁 BONUS '+(i+1)+'</span> — '+b[0]+'</h3><p class="mt-1 text-sm leading-relaxed text-muted-foreground sm:text-base">'+b[1]+'</p></li>';}).join('')+'</ol></section>'+
+ '<section class="mx-auto w-full max-w-[460px] overflow-hidden rounded-2xl border-2 border-primary bg-card"><div class="bg-primary px-4 py-3 text-center"><p class="text-xs font-extrabold uppercase tracking-wide text-primary-foreground sm:text-sm">Paiement unique · sans abonnement</p></div><div class="flex items-center justify-between gap-4 px-4 py-5 sm:px-6 sm:py-6"><h2 class="font-display text-xl font-black leading-tight text-highlight sm:text-2xl">Broderie<br>Chinoise</h2><div class="rounded-xl bg-primary-soft px-4 py-3 text-center sm:px-6 sm:py-4"><p class="text-[11px] font-bold leading-tight text-muted-foreground sm:text-xs"><span class="line-through">'+CONFIG.TACHADO+'</span> aujourd’hui :</p><p class="mt-1 whitespace-nowrap font-display text-2xl font-black leading-none text-foreground sm:text-3xl">'+CONFIG.PRECIO+'</p><p class="mt-1.5 text-[11px] font-bold leading-tight text-foreground sm:text-xs">en une seule fois</p></div></div></section>'+
+ '<section class="text-center"><img src="'+IMG.garantia+'" width="500" height="150" alt="Garantie 7 jours : essaie sans engagement, on te rembourse la totalité sur ta carte" class="mx-auto h-auto w-full max-w-[420px] overflow-hidden rounded-xl border border-border"><img src="'+IMG.seguridad+'" width="700" height="100" alt="Achat 100 % sécurisé : SSL, Mastercard, Visa, American Express" class="mx-auto mt-5 h-auto w-full max-w-[520px] overflow-hidden rounded-xl border border-border"><p class="mx-auto mt-5 flex max-w-md items-center justify-center gap-2 rounded-lg border border-destructive/30 bg-destructive/10 px-4 py-3 text-sm font-bold text-destructive">'+ico('alert',24,'h-4 w-4 shrink-0')+' Vite ! Il ne reste que 8 places disponibles</p></section>'+
+ '<section class="text-center"><img src="'+IMG.luana+'" alt="Luana Moretti, professeure de la formation Broderie Chinoise" class="mx-auto aspect-square w-56 max-w-full rounded-full border-2 border-primary object-cover object-top sm:w-72"><h2 class="mt-5 font-display text-xl font-black sm:text-2xl">Luana Moretti<br>'+Y('Formation Broderie Chinoise')+'</h2><p class="mx-auto mt-4 max-w-md text-sm leading-relaxed">Je vais t’apprendre le pas à pas pour créer de magnifiques pièces de broderie chinoise, même si tu n’as jamais rien fait de semblable.</p></section>'+
+ '<section><h2 class="quiz-title">Regarde ce que les '+Y('élèves')+' disent de la formation :</h2><div id="bc-res" class="mx-auto mt-6 max-w-[520px] rounded-[20px] border border-border bg-card p-5 sm:p-6" aria-live="polite">'+resena(0)+'</div><p class="mt-3 text-center text-xs text-muted-foreground">'+TRAD+'</p></section>'+
+ '<section><h2 class="quiz-title text-highlight">Questions fréquentes</h2><div class="mt-5">'+FAQ.map(function(q,i){return '<details '+(i?'':'open ')+'class="group border-b border-border py-4"><summary class="cursor-pointer text-sm font-bold leading-relaxed sm:text-base">'+q[0]+'</summary><p class="mt-3 text-sm leading-relaxed text-muted-foreground">'+q[1]+'</p></details>';}).join('')+'</div></section>'+
+ '<footer class="text-center text-xs leading-relaxed text-muted-foreground"><p>'+LEGAL+'</p><p class="mt-5">'+PIE+'</p></footer></div>'+
+ '<div id="bc-barra" hidden class="offer-checkout-bar fixed inset-x-0 bottom-0 z-30 border-t border-border bg-background/95 px-4 pt-3 backdrop-blur"><div class="mx-auto max-w-[600px]"><a href="'+link(CONFIG.CHECKOUT)+'" class="btn-checkout '+CTA+'animate-pulse-cta min-h-14 py-3 leading-snug">VOIR MON PLAN PERSONNALISÉ</a></div></div>';
+}
+function resena(i){var r=RESE[i];return '<div class="flex items-start gap-4"><img src="'+IMG[r[0]]+'" alt="Photo de '+r[1]+'" class="h-16 w-16 shrink-0 rounded-full object-cover sm:h-20 sm:w-20"><div class="min-w-0 flex-1"><div class="flex gap-0.5 text-star" role="img" aria-label="5 étoiles sur 5">'+[1,2,3,4,5].map(function(){return ico('star',24,'h-4 w-4 fill-star sm:h-5 sm:w-5');}).join('')+'</div><p class="mt-1.5 text-sm font-extrabold text-foreground sm:text-base">'+r[1]+'</p></div></div><p class="mt-4 text-sm leading-relaxed text-muted-foreground sm:text-base">'+r[2]+'</p>';}
+
+function pintar(){
+ limpiar();
+ if(paso<0){root.innerHTML=fr(portada());$$('[data-a=start]').forEach(function(b){b.onclick=function(){paso=0;sel=[];pintar();};});return;}
+ var cuerpo=paso<5?'<div class="animate-fade-in"><h1 class="quiz-title">'+PREG[paso][0]+'</h1><div class="mt-6 grid gap-2.5 sm:mt-8 sm:gap-3">'+PREG[paso][1].map(function(o,i){return opcion(o,i);}).join('')+'</div>'+NOTA+'</div>':P[paso]();
+ var antes=paso*10;
+ root.innerHTML='<div class="min-h-screen bg-background"><div class="sticky top-0 z-10 bg-background/95 backdrop-blur"><div class="mx-auto grid max-w-[640px] grid-cols-[2rem_minmax(0,1fr)] items-center gap-3 px-4 pt-4 sm:px-5 sm:pt-5"><div class="h-8 w-8 shrink-0"></div><div class="h-2 flex-1 overflow-hidden rounded-full bg-primary-soft"><div id="bc-prog" class="h-full rounded-full bg-primary transition-[width] duration-500" style="width:'+antes+'%"></div></div></div></div><main class="mx-auto max-w-[640px] px-4 pb-12 pt-7 sm:px-5 sm:pb-16 sm:pt-10">'+fr(cuerpo)+'</main></div>';
+ var pr=$('#bc-prog');pr.offsetWidth;pr.style.width=(paso+1)*10+'%';
+ window.scrollTo(0,0);
+ $$('[data-a=sig]').forEach(function(b){b.onclick=sig;});
+ if(paso<5){var listo=false;$$('[data-o]').forEach(function(b){b.onclick=function(){if(listo)return;listo=true;setTimeout(sig,180);};});}
+ if(paso===5)multi();
+ if(paso===8){var t0=Date.now();var id=iv(function(){var p=Math.min(100,Math.round((Date.now()-t0)/3500*100));$('#bc-pct').textContent=p+'\u00a0%';$('#bc-bar').style.width=p+'%';if(p>=100){clearInterval(id);tm(sig,500);}},50);}
+ if(paso===9)vivaOferta();
+ if(paso>=6)armarSalida();
+}
+function sig(){if(paso<9){paso++;pintar();}}
+function multi(){$$('#bc-lista [data-o]').forEach(function(b){b.onclick=function(){var t=ESTILOS[+b.dataset.o][1],k=sel.indexOf(t);if(k<0)sel.push(t);else sel.splice(k,1);$('#bc-lista').innerHTML=fr(lista());$('#bc-cont').disabled=!sel.length;multi();};});}
+function vivaOferta(){
+ var n=0,r=0,quieto=window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+ for(var i=2;i<=7;i++){new Image().src=IMG['f'+i];}
+ function foto(k){n=(k+7)%7;var im=$('#bc-foto');im.src=IMG['f'+(n+1)];im.alt='Pièce de broderie chinoise '+(n+1);$$('[data-p]').forEach(function(b,j){b.firstChild.className='h-2 w-2 rounded-full '+(j===n?'bg-primary':'bg-primary/25');});}
+ $$('[data-f]').forEach(function(b){b.onclick=function(){foto(n+ +b.dataset.f);};});$$('[data-p]').forEach(function(b){b.onclick=function(){foto(+b.dataset.p);};});
+ if(!quieto){iv(function(){foto(n+1);},3000);iv(function(){r=(r+1)%RESE.length;$('#bc-res').innerHTML=fr(resena(r));},4000);}
+ tm(function(){$('#bc-barra').hidden=false;},4000);
+}
+
+/* ====== RULETA DE SALIDA (desde el paso 7, una vez por visita) ====== */
+var armada=false,vista=false,K='bc_exit_shown';
+try{vista=sessionStorage.getItem(K)==='1';}catch(e){}
+function armarSalida(){
+ if(armada||vista)return;armada=true;
+ try{history.pushState({bcSalida:true},'',location.href);}catch(e){}
+ document.addEventListener('mouseout',function(e){if(e.relatedTarget===null&&e.clientY<=8)abrir();});
+ window.addEventListener('popstate',abrir);
+}
+var GAJOS=[85,5,25,50,85,5,25,50];
+function abrir(){
+ if(vista)return;vista=true;try{sessionStorage.setItem(K,'1');}catch(e){}
+ var g=GAJOS.map(function(v,t){var n=t*45-90,r=function(a,b){return (160+Math.cos(a*Math.PI/180)*b).toFixed(2)+' '+(160+Math.sin(a*Math.PI/180)*b).toFixed(2);},o=r(n,104).split(' '),par=t%2===0;return '<g><path d="M160 160 L'+r(n-22.5,148)+' A148 148 0 0 1 '+r(n+22.5,148)+' Z" class="'+(par?'fill-wheel-light':'fill-wheel-dark')+'"/><text x="'+o[0]+'" y="'+o[1]+'" text-anchor="middle" dominant-baseline="central" transform="rotate('+t*45+', '+o[0]+', '+o[1]+')" class="font-sans text-[17px] font-extrabold '+(par?'fill-wheel-ink':'fill-wheel-foreground')+'">-'+v+' %</text></g>';}).join('');
+ var d=document.createElement('div');d.className='fixed inset-0 z-50 flex items-center justify-center bg-foreground/70 p-3 sm:p-6';
+ d.innerHTML=fr('<div id="bc-dlg" role="dialog" aria-modal="true" aria-labelledby="bc-dt" tabindex="-1" class="relative w-full max-w-[480px] max-h-[calc(100dvh-1.5rem)] overflow-y-auto rounded-lg bg-card text-card-foreground shadow-elegant outline-none sm:max-h-[calc(100dvh-3rem)]"><div class="flex min-h-12 items-center justify-center gap-2 bg-destructive px-12 py-3 text-center text-xs font-extrabold uppercase text-destructive-foreground sm:text-sm">'+ico('alert',18)+' ATTENDS ! TU ES EN TRAIN DE PARTIR</div><button type="button" id="bc-x" aria-label="Fermer l’offre" class="'+ICB+'absolute right-1 top-1 z-10 text-destructive-foreground hover:bg-destructive-foreground/20">'+ico('x',20)+'</button><div class="px-4 pb-4 pt-4 sm:px-7 sm:pb-6 sm:pt-5"><h2 id="bc-dt" class="text-center text-sm font-semibold leading-relaxed text-muted-foreground">Tu as une seule chance. Fais tourner la roue pour débloquer ton offre.</h2><div class="exit-wheel-wrap relative mx-auto mt-3 aspect-square w-full max-w-[310px]"><svg id="bc-rueda" viewBox="0 0 320 320" role="img" aria-label="Roue des réductions" class="exit-wheel block h-full w-full" style="transform:rotate(0deg);transition-duration:3000ms"><circle cx="160" cy="160" r="155" class="fill-wheel-dark"/>'+g+'<circle cx="160" cy="160" r="10" class="fill-wheel-dark"/></svg><svg viewBox="0 0 30 30" aria-hidden="true" class="absolute left-1/2 top-0 h-8 w-8 -translate-x-1/2 fill-star drop-shadow-sm"><path d="M2 2 H28 L15 28 Z"/></svg></div><div id="bc-est" class="mt-3 text-center" aria-live="polite" role="status"><button type="button" id="bc-girar" class="'+B+'bg-primary text-primary-foreground hover:opacity-90 px-4 disabled:opacity-50 h-auto min-h-12 w-full whitespace-normal rounded-full py-3 font-extrabold">'+ico('rot',18)+'<span>TOURNER LA ROUE</span></button></div><div id="bc-gano"></div></div></div>');
+ root.appendChild(d);
+ var ov=document.body.style.overflow;document.body.style.overflow='hidden';$('#bc-dlg',d).focus();
+ function cerrar(){document.body.style.overflow=ov;removeEventListener('keydown',tec);d.remove();}
+ function tec(e){if(e.key==='Escape')cerrar();}
+ addEventListener('keydown',tec);
+ d.onmousedown=function(e){if(e.target===d)cerrar();};$('#bc-x',d).onclick=cerrar;
+ $('#bc-girar',d).onclick=function(){
+  this.disabled=true;this.lastChild.textContent='ÇA TOURNE…';this.firstChild.classList.add('animate-spin');$('#bc-rueda',d).style.transform='rotate(1800deg)';
+  setTimeout(function(){
+   $('#bc-est',d).innerHTML=fr('<p class="flex items-center justify-center gap-2 text-xl font-extrabold leading-tight text-success sm:text-2xl">'+ico('party',25,'shrink-0 text-star')+'Tu as gagné 85 % DE RÉDUCTION !</p>');
+   $('#bc-gano',d).innerHTML=fr('<div class="mt-4 animate-fade-in"><div class="rounded-lg bg-wheel-dark px-4 py-3 text-center text-wheel-foreground"><p class="text-sm">Au lieu de <span class="line-through">'+CONFIG.TACHADO+'</span>, seulement</p><strong class="mt-1 block font-display text-4xl font-black text-wheel-light">'+CONFIG.PRECIO_SALIDA+'</strong></div><a href="'+link(CONFIG.CHECKOUT_SALIDA)+'" class="btn-checkout '+B+'mt-3 h-auto min-h-12 w-full whitespace-normal rounded-full bg-primary px-3 py-3 text-center font-extrabold text-primary-foreground hover:opacity-90">JE VEUX MON OFFRE</a></div>');
+   var c=document.createElement('div');c.className='exit-confetti fixed inset-0 z-[60] overflow-hidden pointer-events-none';c.setAttribute('aria-hidden','true');
+   for(var i=0,h='';i<64;i++)h+='<i class="exit-confetti-piece exit-confetti-color-'+i%4+'" style="left:'+i*37%100+'%;animation-delay:'+i%8*65+'ms;transform:rotate('+i*23+'deg)"></i>';
+   c.innerHTML=h;d.appendChild(c);setTimeout(function(){c.remove();},4000);
+  },3000);
+ };
+}
+pintar();
+})();
+</script>
+</body>
+</html>

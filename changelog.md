@@ -1,6 +1,9 @@
 ## 2026-12-22 — Retrato del Amor en finlandés
 - Tienda `rakkauden-muotokuva` (16,90 € / US$ 17,90), Martta Jokinen: quiz con 2 videos, 8 productos, checkout con banner y cabeceras, embudo de 8 TSL activo y app `rakkauden-muotokuva-app`. 10 ads RETRATO-FI-01 a 10 en Drive ADS FINLANDES. Guiones, voces del quiz y descripción en OUTPUTS. WIKI `retrato-del-amor.md` (sección 🇫🇮, con lo del disco lleno e iCloud), `app-de-entrega-area-impul.md`, index.
 
+## 2026-12-22 · Bordado chino en francés: quiz
+- Nueva `WIKI/broderie-chinoise-fr.md` e índice; scripts en `OUTPUTS/scripts-quiz/broderie-chinoise-fr/`. RAW: nada procesado.
+
 ## 2026-12-22 — Vidas Pasadas en finlandés
 - Tienda `edellinen-elamasi` (16,90 € / US$ 17,90): quiz, 8 ebooks, audio, 4 UP + 4 DS activos, checkout con banner, app `edellinen-elamasi-app`, 10 ads en Drive ADS FINLANDIA y VSL de 15:28 (oferta en 810 s). WIKI nueva `vidas-pasadas-fi.md`, index y app-de-entrega; `unir_guiones.py` y arreglo del regalo de audio en `app.js`.
 - Embed de Panda pegado en el quiz publicado y probado (oferta en 810 s).

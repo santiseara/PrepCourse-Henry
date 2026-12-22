@@ -1,0 +1,245 @@
+{
+ "L": {
+  "back": "Takaisin",
+  "hello": "Hei, olen Martta Jokinen",
+  "your_purchase": "Ostoksesi",
+  "purchase_text": "Se, mitä nyt katsot, <b>on tuotteesi</b>. Muotokuvasi, suunnitelmasi ja lahjasi ovat kaikki täällä. Mitään ei tule erikseen sähköpostiin eikä postissa.",
+  "chip1": "100 % digitaalinen",
+  "chip2": "Luetaan puhelimella",
+  "chip3": "Ikuisesti sinun",
+  "btn_main": "Katso muotokuvani",
+  "btn_save": "Tallenna",
+  "hero_kicker": "Martan piirtämä",
+  "hero_title": "Muotokuvasi on valmis",
+  "hero_btn": "Katso hänet",
+  "plan_kicker": "Suunnitelmani · 21 päivää",
+  "day_short": "PÄIVÄ",
+  "plan_continue": "Jatka päivästä {n}",
+  "plan_start": "Aloita päivästä 1",
+  "all_about": "Kaikki muotokuvastasi",
+  "extras_kicker": "Lisäosat",
+  "extras_title": "Muotokuvasi rinnalle",
+  "extras_sub": "Jos haluat mennä askeleen pidemmälle.",
+  "gifts_title": "Lahjasi",
+  "gifts_sub": "Luettavaksi silloin, kun tarvitset niitä",
+  "nav_home": "Koti",
+  "nav_plan": "Suunnitelma",
+  "nav_gifts": "Lahjat",
+  "nav_shop": "Kauppa",
+  "nav_help": "Apua",
+  "of_done": "/ {n} tehty",
+  "day": "Päivä",
+  "read_first": "Lue tämä ensin",
+  "read_of": "{a}/{b} luettu",
+  "chapter": "Luku",
+  "save_pdf": "Tallenna kirja PDF-tiedostona",
+  "shop_title": "Martta Jokisen kauppa",
+  "shop_sub": "Jokainen maksetaan vain kerran, ja saat sen sähköpostiisi.",
+  "done": "Tehty",
+  "mark_done": "Merkitse tehdyksi",
+  "next": "Seuraava",
+  "sheet_q": "Haluatko lisätä tämän muotokuvasi rinnalle?",
+  "one_payment": "Yksi ainoa maksu. Saat sen sähköpostiisi.",
+  "buy": "Osta nyt",
+  "secure": "Turvallinen maksu · 30 päivän takuu",
+  "already": "Ostitko tämän jo? Etsi se sähköpostista, jota käytit maksaessasi.",
+  "no_thanks": "Ei kiitos, minulla on se jo"
+ },
+ "weeks": [
+  "Ennen kuin aloitat",
+  "Viikko 1 · Päästä irti",
+  "Viikko 2 · Avaudu",
+  "Viikko 3 · Tunnista"
+ ],
+ "mods": {
+  "start": {
+   "t": "Aloita tästä",
+   "s": "Lue tämä ensin, siihen menee 2 minuuttia",
+   "items": [
+    {
+     "t": "Ostoksesi",
+     "s": "Mitä sait ja mistä sen löydät",
+     "h": "<div class=\"ra\"><div class=\"dk\"><p class=\"k\">Hei, olen Martta Jokinen</p><p>Se, mitä nyt katsot, <b>on ostoksesi</b>. Muotokuvasi, tulkintasi ja kolme lahjaasi ovat tässä sovelluksessa valmiina avattaviksi.</p></div><ul class=\"ck\"><li>Kaikki on 100-prosenttisesti digitaalista: luet sen täällä, puhelimellasi.</li><li>Postissa ei tule mitään.</li><li>Sinun ei tarvitse ladata mitään lukeaksesi. Jos haluat tallentaa jotain, jokaisesta kirjasta on oma PDF.</li><li>Voit palata tänne niin monta kertaa kuin haluat.</li></ul><h3>Tämän kaiken löydät täältä</h3><div class=\"card\"><b>Muotokuvasi</b><br>Hänen kasvonsa, nimensä alkukirjain, horoskooppimerkkinsä, päivä ja viisi tuntomerkkiä.</div><div class=\"card\"><b>21 päivän suunnitelmani</b><br>Yksi pieni asia päivässä, jotta saavut kohtaamiseen kevyin mielin.</div><div class=\"card\"><b>Kolme lahjaa</b><br>Kirjeet, jotka tuovat sinut takaisin itsesi luo, Aidon yhteyden tarkistuslista ja Irti päästämisen rituaalit.</div></div>"
+    },
+    {
+     "t": "Mistä aloittaa",
+     "s": "Järjestys, jota suosittelen",
+     "h": "<div class=\"ra\"><p class=\"lead\">Älä lue kaikkea kerralla. Etene tässä järjestyksessä, niin saat tästä tuplasti enemmän irti.</p><ol><li><b>Avaa Muotokuvasi.</b> Yksin, kaikessa rauhassa, ilman televisiota taustalla. Katso kasvoja ennen kuin luet mitään.</li><li><b>Lue hänen merkkinsä ja päivä.</b> Merkitse aikaikkuna puhelimesi kalenteriin.</li><li><b>Aloita suunnitelman päivästä 1.</b> Siihen menee 10 minuuttia päivässä. Kun olet valmis, paina ”Tehty”.</li><li><b>Käytä lahjoja silloin, kun tarvitset niitä.</b> Suunnitelma kertoo, minkä luvun luet minäkin päivänä.</li></ol><div class=\"box\"><b>Neuvo minulta</b>Etsi itsellesi muistikirja. Tarvitset sitä joka päivä, ja maaliskuussa sitä on ihana lukea uudelleen.</div></div>"
+    },
+    {
+     "t": "Tallenna sovellus puhelimeesi",
+     "s": "Niin se on yhden napautuksen päässä",
+     "h": "<div class=\"ra\"><h3>Jos sinulla on iPhone</h3><ol><li>Avaa sovellus Safarissa.</li><li>Napauta jakopainiketta: pientä neliötä, josta osoittaa nuoli ylöspäin.</li><li>Valitse ”Lisää Koti-valikkoon” ja napauta ”Lisää”.</li></ol><h3>Jos sinulla on Android</h3><ol><li>Avaa sovellus Chromessa.</li><li>Napauta kolmea pistettä oikeassa yläkulmassa.</li><li>Valitse ”Lisää aloitusnäytölle” tai ”Asenna sovellus”.</li></ol><div class=\"box\">Valmista: nyt kuvake on muiden sovellustesi vieressä.</div></div>"
+    }
+   ]
+  },
+  "main": {
+   "t": "Muotokuvasi",
+   "s": "Hänen kasvonsa, alkukirjaimensa, merkkinsä ja päivä",
+   "items": [
+    {
+     "t": "Hänen kasvonsa",
+     "s": "Katso kasvoja ennen kuin luet",
+     "h": "<div class=\"ra\"><p>Se, mitä pitelet käsissäsi, ei ole vain kaunis piirros. Nämä ovat kasvot, jotka olet jo nähnyt.</p><p>Siksi pyydän sinulta yhtä asiaa: <b>älä etsi ketään. Älä käy nimiä läpi.</b> Katso vain kasvoja. Anna niiden olla hetki.</p><blockquote>Se, minkä tunnistat ajattelematta, on se, minkä oikeasti tiesit.</blockquote><p>Jos tunnet jotain – nykäyksen rinnassa, ajatuksen ”minä tiedän, kuka tuo on”, joka tulee ennen nimeä – se on vastaus. Kaikki, mitä sen jälkeen tulee, antaa sille vain päivän ja paikan.</p><h3>Kolme asiaa, jotka tulivat itsestään</h3><ol><li><b>Katse ei ole aivan täällä.</b> Hän katsoo suoraan eteenpäin, mutta osa hänestä katsoo jotain, mikä on jo tapahtunut. Hän kantaa mukanaan tarinaa, joka ei koskaan saanut päätöstään, ja sinä huomaat sen ennen kaikkea muuta.</li><li><b>Suu on pidättyväinen.</b> Se ei ole kovuutta: hän oppi varhain, että liiasta puhumisesta joutuu maksamaan. Sinun seurassasi se piilossa pidetty puoli pääsee karkaamaan.</li><li><b>Parransänki.</b> Se ei ole huolimattomuutta. Se on peräisin ajalta, jolloin hän huolehti muista ennen itseään.</li></ol></div>"
+    },
+    {
+     "t": "Hänen nimensä alkukirjain",
+     "s": "Ja se, mikä ei mahtunut paperille",
+     "h": "<div class=\"ra\"><div class=\"card\"><p class=\"k\">Hänen nimensä alkaa kirjaimella</p><p class=\"big\">M</p></div><p>Kirjain tuli selvästi, koko nimi ei. Niin käy silloin, kun nimi, jolla opit hänet tuntemaan, ei ole se, joka lukee passissa: se voi olla lempinimi, toinen nimi tai se, miksi perhe häntä kutsuu.</p><div class=\"dk\"><p class=\"k\">Se, mikä ei mahtunut paperille</p><p><b>Hänen äänensä.</b> Se on matalampi kuin kasvoista arvaisi. Kun kuulet sen, tunnistat sen ennen kuin ehdit kääntyä.</p></div></div>"
+    },
+    {
+     "t": "Hänen merkkinsä ja päivä",
+     "s": "14. maaliskuuta 2027",
+     "h": "<div class=\"ra\"><div class=\"card\"><p class=\"k\">Hän on syntynyt merkissä</p><p class=\"lead\" style=\"margin:0\">Skorpioni · Vesi · Pluto</p></div><div class=\"dk\"><p class=\"k\">Tienne kohtaavat</p><p style=\"font-size:28px;font-family:Georgia,serif;margin:0\">14. maaliskuuta 2027</p><p>Aikaikkuna on auki 9.–19. maaliskuuta.</p></div><p>Skorpioni ei antaudu nopeasti, ja se on hyvä tietää heti alusta, jottet tulkitse ensimmäisiä tapaamisia väärin. Hän vaikuttaa varautuneelta. Sitä hän ei ole: hän tunnustelee tilannetta.</p><p>Kun hän näyttää itsensä, hän tekee sen kokonaan. Viivyttely, joka saa sinut levottomaksi, on hänen tapansa vaalia jotain, mitä hän pitää jo tärkeänä.</p><p>Tarkka päivä on aikaikkunan keskikohta. Jos mitään ei tapahdu 14. päivänä, hetki osui vähän aiemmaksi tai vähän myöhemmäksi: se ei tarkoita, ettei se tulisi.</p><div class=\"box\"><b>Mitä teet noina päivinä</b>Älä mullista elämääsi. Muuta vain yksi asia: sano kyllä niille menoille, joista yleensä kieltäydyt väsymyksen takia. Jotta voitte kohdata, sinun on oltava paikassa, jossa sinun ei ollut tarkoitus olla.</div></div>"
+    },
+    {
+     "t": "Missä, ja miksi ei vielä",
+     "s": "Se ei tapahdu treffeillä",
+     "h": "<div class=\"ra\"><p>Ei deittisovelluksessa eikä illallisella, joka on järjestetty teidän tutustumistanne varten. Se tapahtuu paikassa, jossa olitte kumpikin tekemässä jotain muuta: ihmisiä kulkee ohi, jotain odotetaan, ja paikalle osuu joku, joka tuntee teidät molemmat erikseen eikä tiedä tuovansa teitä yhteen.</p><p>Ensimmäinen keskustelunne koskee jotain aivan arkista. Paina se silti mieleesi: vuoden päästä kerrotte siitä kuin elokuvasta.</p><h3>Se, mikä sattuu eniten</h3><p>Jos hän on jo kulkenut polkusi poikki eikä mitään tapahtunut, ensimmäisenä mieleen tulee pahin selitys: <i>en kiinnostanut häntä</i>. Kortti kertoo muuta.</p><p>Hän tuli elämääsi vaiheessa, jossa hänestä ei tuntunut, että hänellä olisi mitään annettavaa. Halusta se ei jäänyt kiinni: hän ei olisi kestänyt menettämistä. Ja kun lähestyy ihmistä, josta todella välittää, ottaa aina riskin, että menettää.</p><div class=\"dk\"><p class=\"k\">Yksityiskohta, joka nousi esiin kolme kertaa</p><p><b>Hän kääntyi katsomaan.</b> Jossain vaiheessa sinä jatkoit matkaasi, ja hän kääntyi katsomaan perääsi. Et saanut koskaan tietää siitä. Älä kanna sitä suruna: jälki on jo teissä molemmissa. Vain oikea hetki puuttui.</p></div></div>"
+    },
+    {
+     "t": "Näin tunnistat hänet",
+     "s": "Viisi merkkiä",
+     "h": "<div class=\"ra\"><p>Muotokuva on suuntaviitta, ei valokuva: hän voi olla muutaman vuoden vanhempi tai ajanut partansa. Nämä asiat eivät muutu.</p><div class=\"dk\"><p class=\"k\">Merkki, joka ei petä koskaan</p><p>Sinusta tuntuu kuin <b>jatkaisit</b> keskustelua, et kuin aloittaisit sen.</p></div><ol><li><b>Ääni tavoittaa sinut ennen kasvoja.</b> Käännyt äänen perusteella, et näkemäsi.</li><li><b>Hän on hiljaa sekunnin liian pitkään</b> ennen kuin vastaa. Hän ei epäröi: hän valitsee sanansa.</li><li><b>Kädet ovat suuret hänen kokoisekseen,</b> ja hän käyttää niitä puhuessaan vain vähän. Kun käsi nousee esiin, hän puhuu jostain, mikä on hänelle tärkeää.</li><li><b>Hän pitää katseen sekunnin pidempään kuin sinä.</b> Se ei ole haaste: hän varmistaa jotain.</li><li><b>Hän on 34–38-vuotias tai näyttää siltä.</b> Hänen kasvoillaan näkyy vuosikymmen, jonka hän eli yhdellä kertaa.</li></ol></div>"
+    },
+    {
+     "t": "Tästä maaliskuuhun",
+     "s": "Neljä asiaa, eikä yksikään niistä ole odottaminen",
+     "h": "<div class=\"ra\"><ol><li><b>Päätä se, mikä jäi auki.</b> Sinulla on keskustelu käymättä jonkun menneisyytesi ihmisen kanssa. Uusi tarvitsee tyhjän tilan.</li><li><b>Sano kahdesti viikossa kyllä</b> jollekin, mistä muuten kieltäytyisit väsymyksen takia. Jotta voitte kohdata, sinun on oltava ihmisten parissa.</li><li><b>Katso muotokuvaa kerran viikossa,</b> älä joka päivä. Jos katsot sitä joka päivä, siitä tulee pelkkä piirros.</li><li><b>Kirjoita muistiin oudot kohtaamiset,</b> ne, jotka jäävät mieleesi pidemmäksi aikaa kuin pitäisi. Maaliskuussa siinä listassa on järkeä.</li></ol><blockquote>Ensimmäinen kerta oli sitä varten, että panit hänet merkille. Toinen on sitä varten, että tunnistat hänet.</blockquote><div class=\"box\"><b>Seuraava askeleesi</b>Avaa ”21 päivän suunnitelmani” ja tee päivä 1. Nämä neljä asiaa on jo jaettu sen päiville.</div></div>"
+    }
+   ]
+  },
+  "plan": {
+   "t": "21 päivän suunnitelmani",
+   "s": "10 minuuttia päivässä",
+   "items": [
+    {
+     "t": "Näin suunnitelma toimii",
+     "s": "Näin suunnitelma toimii",
+     "h": "<div class=\"ra\"><p class=\"lead\">Yksi pieni asia joka päivä. Muistikirja vieressä ja ilman kiirettä.</p><div class=\"card\"><b>Viikko 1 · Päästä irti</b><br>Päätät sen, mikä jäi auki, ja teet tilaa uudelle.</div><div class=\"card\"><b>Viikko 2 · Avaudu</b><br>Lähdet taas ihmisten pariin ja elät omaa elämääsi.</div><div class=\"card\"><b>Viikko 3 · Tunnista</b><br>Opit katsomaan, kuuntelemaan ja olemaan hätäilemättä.</div><h3>Jos päivä jää väliin</h3><p>Se ei haittaa, eikä sinun tarvitse aloittaa alusta. Jatka siitä päivästä, joka on vuorossa. Yksi päivä kerrallaan: jos teet kolme yhdellä kertaa, yksikään ei ehdi vaikuttaa.</p><div class=\"box\">Kun saat päivän valmiiksi, paina ”Tehty”: näin näet, kuinka pitkällä olet.</div></div>"
+    },
+    {
+     "t": "Päivä 1 · Katso häntä kerran",
+     "s": "Katso häntä kerran",
+     "h": "<div class=\"ra\"><p class=\"k\">1. päivä / 21</p><p class=\"lead\">Tänään et tee muotokuvalla mitään. Katsot vain.</p><div class=\"card\"><p class=\"k\">Tee tämä tänään</p><ol><li>Istu alas yksin, puhelin äänettömällä.</li><li>Avaa ”Hänen kasvonsa” ja katso niitä kaksi minuuttia lukematta mitään.</li><li>Kirjoita muistikirjaan ensimmäinen sana, joka tuli mieleesi.</li></ol></div><div class=\"dk\"><p class=\"k\">Martta sanoo</p><p>Älä korjaa sitä. Ensimmäinen on se, joka pätee.</p></div></div>"
+    },
+    {
+     "t": "Päivä 2 · Keskustelu, joka odottaa",
+     "s": "Keskustelu, joka odottaa",
+     "h": "<div class=\"ra\"><p class=\"k\">2. päivä / 21</p><p class=\"lead\">Menneisyydessäsi on joku, jonka kanssa jotain jäi sanomatta. Tänään annat sille vain nimen.</p><div class=\"card\"><p class=\"k\">Tee tämä tänään</p><ol><li>Kirjoita tuon ihmisen nimi paperin yläreunaan.</li><li>Jatka sen alle lausetta: ”En koskaan sanonut sinulle, että…”.</li><li>Taita paperi ja pane se talteen. Tarvitset sitä huomenna.</li></ol></div><div class=\"dk\"><p class=\"k\">Martta sanoo</p><p>Kun annat asialle nimen, olet jo alkanut päästää irti.</p></div><div class=\"box\"><b>Lue tänään</b>Irti päästämisen rituaalit · luku 1</div></div>"
+    },
+    {
+     "t": "Päivä 3 · Kirje, jota ei lähetetä",
+     "s": "Kirje, jota ei lähetetä",
+     "h": "<div class=\"ra\"><p class=\"k\">3. päivä / 21</p><p class=\"lead\">Ota eilinen paperi esiin ja kirjoita kirje loppuun. Et anna sitä kenellekään.</p><div class=\"card\"><p class=\"k\">Tee tämä tänään</p><ol><li>Kirjoita 15 minuuttia lukematta välillä tekstiäsi.</li><li>Lopeta sanoihin: ”Tästä päivästä alkaen päästän irti…”.</li><li>Pane kirje kuoreen. Älä lähetä sitä viestinä.</li></ol></div><div class=\"dk\"><p class=\"k\">Martta sanoo</p><p>Kirje ei ole sille, jolle sen kirjoitit. Se on sinulle.</p></div><div class=\"box\"><b>Lue tänään</b>Irti päästämisen rituaalit · luku 3</div></div>"
+    },
+    {
+     "t": "Päivä 4 · Mitä oli ja mitä ei ollut",
+     "s": "Mitä oli ja mitä ei ollut",
+     "h": "<div class=\"ra\"><p class=\"k\">4. päivä / 21</p><p class=\"lead\">Tänään katsot sitä tarinaa tosiasioiden kautta, et kaipauksen.</p><div class=\"card\"><p class=\"k\">Tee tämä tänään</p><ol><li>Jaa paperi kahtia: ”Mitä oli” ja ”Mitä ei ollut”.</li><li>Kirjoita vain asioita, jotka todella tapahtuivat.</li><li>Lue ne ääneen yhden ainoan kerran.</li></ol></div><div class=\"dk\"><p class=\"k\">Martta sanoo</p><p>Tosiasiat eivät satu niin paljon kuin asioiden vatvominen.</p></div><div class=\"box\"><b>Lue tänään</b>Irti päästämisen rituaalit · luku 2</div></div>"
+    },
+    {
+     "t": "Päivä 5 · Syyllisyys, joka ei ole sinun",
+     "s": "Syyllisyys, joka ei ole sinun",
+     "h": "<div class=\"ra\"><p class=\"k\">5. päivä / 21</p><p class=\"lead\">Me kaikki kannamme jotain, mikä ei koskaan kuulunut meille.</p><div class=\"card\"><p class=\"k\">Tee tämä tänään</p><ol><li>Kirjoita ylös syyllisyys, jota olet kantanut pitkään.</li><li>Kirjoita viereen, mikä osa siitä oli sinun ja mikä ei.</li><li>Vedä viiva sen osan yli, joka ei ollut sinun.</li></ol></div><div class=\"dk\"><p class=\"k\">Martta sanoo</p><p>Sinun ei kuulu maksaa siitä, mitä joku toinen teki.</p></div><div class=\"box\"><b>Lue tänään</b>Kirjeet, jotka tuovat sinut takaisin itsesi luo · luku 2</div></div>"
+    },
+    {
+     "t": "Päivä 6 · Tee tilaa kotiisi",
+     "s": "Tee tilaa kotiisi",
+     "h": "<div class=\"ra\"><p class=\"k\">6. päivä / 21</p><p class=\"lead\">Uusi tarvitsee tyhjän tilan, ja tämä pätee ihan kirjaimellisesti.</p><div class=\"card\"><p class=\"k\">Tee tämä tänään</p><ol><li>Valitse yksi laatikko tai yöpöytä.</li><li>Ota pois yksi ainoa esine, joka sitoo sinut vanhaan tarinaan.</li><li>Siivoa paikka ja jätä se tyhjäksi.</li></ol></div><div class=\"dk\"><p class=\"k\">Martta sanoo</p><p>Älä täytä sitä. Anna tyhjän olla.</p></div></div>"
+    },
+    {
+     "t": "Päivä 7 · Lepoa ja kertausta",
+     "s": "Lepoa ja kertausta",
+     "h": "<div class=\"ra\"><p class=\"k\">7. päivä / 21</p><p class=\"lead\">Ensimmäinen viikko on takana. Tänään ei ole uutta tehtävää.</p><div class=\"card\"><p class=\"k\">Tee tämä tänään</p><ol><li>Lue uudelleen, mitä kirjoitit päivinä 1–6.</li><li>Merkitse lause, joka kosketti sinua eniten.</li><li>Katso muotokuvaasi taas kaksi minuuttia.</li></ol></div><div class=\"dk\"><p class=\"k\">Martta sanoo</p><p>Huomaatko tänään jotain, mitä et ensimmäisenä päivänä nähnyt?</p></div></div>"
+    },
+    {
+     "t": "Päivä 8 · Ensimmäinen kyllä",
+     "s": "Ensimmäinen kyllä",
+     "h": "<div class=\"ra\"><p class=\"k\">8. päivä / 21</p><p class=\"lead\">Tällä viikolla lähdet ihmisten pariin. Aloitetaan pienestä.</p><div class=\"card\"><p class=\"k\">Tee tämä tänään</p><ol><li>Mieti jotain menoa, josta olet kieltäytynyt väsymyksen takia.</li><li>Sano sille tänään kyllä viestillä, liikaa miettimättä.</li><li>Kirjoita muistiin, kenen kanssa ja milloin.</li></ol></div><div class=\"dk\"><p class=\"k\">Martta sanoo</p><p>Jotta voitte kohdata, sinun on oltava jossakin.</p></div></div>"
+    },
+    {
+     "t": "Päivä 9 · Mitä sinä tarvitset",
+     "s": "Mitä sinä tarvitset",
+     "h": "<div class=\"ra\"><p class=\"k\">9. päivä / 21</p><p class=\"lead\">Ennen kuin katsot toista, katso itseäsi.</p><div class=\"card\"><p class=\"k\">Tee tämä tänään</p><ol><li>Kirjoita kolme asiaa, joita tarvitset suhteessa.</li><li>Kirjoita kolme asiaa, joita et enää hyväksy.</li><li>Kiinnitä lista paikkaan, jossa näet sen.</li></ol></div><div class=\"dk\"><p class=\"k\">Martta sanoo</p><p>Tämä ei ole liikaa vaatimista. Tämä on sitä, että tiedät.</p></div><div class=\"box\"><b>Lue tänään</b>Aidon yhteyden tarkistuslista · luku 1</div></div>"
+    },
+    {
+     "t": "Päivä 10 · Valitse toinen reitti",
+     "s": "Valitse toinen reitti",
+     "h": "<div class=\"ra\"><p class=\"k\">10. päivä / 21</p><p class=\"lead\">Tänään teet jonkin tutun asian toisin.</p><div class=\"card\"><p class=\"k\">Tee tämä tänään</p><ol><li>Kulje eri katua, lähde eri aikaan tai mene eri kauppaan.</li><li>Pidä puhelin sen ajan laukussa.</li><li>Katso ihmisten kasvoja. Älä etsi: katso vain.</li></ol></div><div class=\"dk\"><p class=\"k\">Martta sanoo</p><p>Se tapahtuu siellä, missä olitte kumpikin tekemässä jotain muuta.</p></div></div>"
+    },
+    {
+     "t": "Päivä 11 · Kohtaamistesi kartta",
+     "s": "Kohtaamistesi kartta",
+     "h": "<div class=\"ra\"><p class=\"k\">11. päivä / 21</p><p class=\"lead\">Joku tuntee teidät molemmat erikseen. Tänään mietit, kuka se voisi olla.</p><div class=\"card\"><p class=\"k\">Tee tämä tänään</p><ol><li>Kirjoita ylös viisi ihmistä, jotka tuntevat paljon väkeä.</li><li>Lähetä yhdelle heistä viesti ja kysy vain, mitä kuuluu.</li><li>Älä kerro muotokuvasta vielä mitään.</li></ol></div><div class=\"dk\"><p class=\"k\">Martta sanoo</p><p>Älä pyydä ketään esittelemään sinua kenellekään. Ole vain taas läsnä.</p></div></div>"
+    },
+    {
+     "t": "Päivä 12 · Rauhoita levottomuus",
+     "s": "Rauhoita levottomuus",
+     "h": "<div class=\"ra\"><p class=\"k\">12. päivä / 21</p><p class=\"lead\">Jos ajatus ”entä jos mitään ei tapahdu?” sai sinusta tänään otteen, tämä on sinulle.</p><div class=\"card\"><p class=\"k\">Tee tämä tänään</p><ol><li>Hengitä sisään neljään laskien, ulos kuuteen laskien. Kymmenen kertaa.</li><li>Kirjoita ylös kysymys, joka painaa sinua.</li><li>Kirjoita viereen, mitä tarvitset juuri nyt.</li></ol></div><div class=\"dk\"><p class=\"k\">Martta sanoo</p><p>Kysymys on vain kulkuväline. Tarve sen takana on totta.</p></div><div class=\"box\"><b>Lue tänään</b>Kirjeet, jotka tuovat sinut takaisin itsesi luo · luku 3</div></div>"
+    },
+    {
+     "t": "Päivä 13 · Jotain vain sinulle",
+     "s": "Jotain vain sinulle",
+     "h": "<div class=\"ra\"><p class=\"k\">13. päivä / 21</p><p class=\"lead\">Ei siksi, että miellyttäisit häntä. Vaan siksi, että palaat itsesi luo.</p><div class=\"card\"><p class=\"k\">Tee tämä tänään</p><ol><li>Valitse jotain, mikä teki sinulle hyvää mutta mikä on jäänyt.</li><li>Anna sille tänään puoli tuntia.</li><li>Kirjoita ylös, miltä sinusta tuntui sen jälkeen.</li></ol></div><div class=\"dk\"><p class=\"k\">Martta sanoo</p><p>Nainen, joka elää omaa elämäänsä, erottuu jo kaukaa.</p></div><div class=\"box\"><b>Lue tänään</b>Kirjeet, jotka tuovat sinut takaisin itsesi luo · luku 4</div></div>"
+    },
+    {
+     "t": "Päivä 14 · Toinen kyllä",
+     "s": "Toinen kyllä",
+     "h": "<div class=\"ra\"><p class=\"k\">14. päivä / 21</p><p class=\"lead\">Päätät viikon sanomalla kyllä vielä kerran.</p><div class=\"card\"><p class=\"k\">Tee tämä tänään</p><ol><li>Suostu johonkin yksinkertaiseen tai ehdota sitä itse: kahvit, kävelylenkki.</li><li>Katso muotokuvaasi kaksi minuuttia.</li><li>Kirjoita ylös, osuiko kohdallesi jokin outo kohtaaminen.</li></ol></div><div class=\"dk\"><p class=\"k\">Martta sanoo</p><p>Outoja ovat ne, jotka jäävät pyörimään mielessäsi.</p></div></div>"
+    },
+    {
+     "t": "Päivä 15 · Harjoita korvaasi",
+     "s": "Harjoita korvaasi",
+     "h": "<div class=\"ra\"><p class=\"k\">15. päivä / 21</p><p class=\"lead\">Ääni tavoittaa sinut ennen kasvoja. Tällä viikolla opit tunnistamaan.</p><div class=\"card\"><p class=\"k\">Tee tämä tänään</p><ol><li>Lue ”Näin tunnistat hänet” uudelleen.</li><li>Kuuntele tänään ääniä kadulla kääntymättä katsomaan.</li><li>Kirjoita ylös, jos jokin niistä sai sinut tuntemaan jotain.</li></ol></div><div class=\"dk\"><p class=\"k\">Martta sanoo</p><p>Matalampi kuin kasvoista arvaisi.</p></div></div>"
+    },
+    {
+     "t": "Päivä 16 · Sanat ja teot",
+     "s": "Sanat ja teot",
+     "h": "<div class=\"ra\"><p class=\"k\">16. päivä / 21</p><p class=\"lead\">Jotta et sekoita innostusta johdonmukaisuuteen.</p><div class=\"card\"><p class=\"k\">Tee tämä tänään</p><ol><li>Ajattele jotakuta miestä, johon olet tutustunut.</li><li>Kirjoita kahteen sarakkeeseen, mitä hän sanoi ja mitä hän teki.</li><li>Katso, pitävätkö ne yhtä.</li></ol></div><div class=\"dk\"><p class=\"k\">Martta sanoo</p><p>Johdonmukaisuus näkyy vasta ajan myötä.</p></div><div class=\"box\"><b>Lue tänään</b>Aidon yhteyden tarkistuslista · luku 2</div></div>"
+    },
+    {
+     "t": "Päivä 17 · Kunnioitus on perusta",
+     "s": "Kunnioitus on perusta",
+     "h": "<div class=\"ra\"><p class=\"k\">17. päivä / 21</p><p class=\"lead\">Muistuttipa hän muotokuvaa tai ei, tästä ei tingitä.</p><div class=\"card\"><p class=\"k\">Tee tämä tänään</p><ol><li>Lue kunnioitusta käsittelevä luku.</li><li>Kirjoita kolme omaa rajaasi, kukin yhdellä lyhyellä lauseella.</li><li>Harjoittele sanomaan yksi niistä ääneen.</li></ol></div><div class=\"dk\"><p class=\"k\">Martta sanoo</p><p>Jos hän ei kohtele sinua välittäen, hän ei ole sinua varten, olipa hän kuka tahansa.</p></div><div class=\"box\"><b>Lue tänään</b>Aidon yhteyden tarkistuslista · luku 3</div></div>"
+    },
+    {
+     "t": "Päivä 18 · Älä juokse perään, älä katoa",
+     "s": "Älä juokse perään, älä katoa",
+     "h": "<div class=\"ra\"><p class=\"k\">18. päivä / 21</p><p class=\"lead\">Hän vaikuttaa varautuneelta. Tänään opit olemaan hoputtamatta häntä.</p><div class=\"card\"><p class=\"k\">Tee tämä tänään</p><ol><li>Mieti, mitä teet, kun joku vastaa hitaasti.</li><li>Kirjoita ylös, mitä teet ensi kerralla sen sijaan.</li><li>Tallenna se puhelimesi muistiinpanoihin.</li></ol></div><div class=\"dk\"><p class=\"k\">Martta sanoo</p><p>Hän tunnustelee tilannetta. Anna hänen tehdä se rauhassa.</p></div><div class=\"box\"><b>Lue tänään</b>Aidon yhteyden tarkistuslista · luku 4</div></div>"
+    },
+    {
+     "t": "Päivä 19 · Kirje hänelle, joka on tulossa",
+     "s": "Kirje hänelle, joka on tulossa",
+     "h": "<div class=\"ra\"><p class=\"k\">19. päivä / 21</p><p class=\"lead\">Tänään kirjoitat tulevaan.</p><div class=\"card\"><p class=\"k\">Tee tämä tänään</p><ol><li>Aloita sanoilla: ”Kun olen kanssasi, minusta tuntuu…”.</li><li>Kirjoita preesensissä, kuin se tapahtuisi jo.</li><li>Pane kirje laatikkoon, jonka tyhjensit päivänä 6.</li></ol></div><div class=\"dk\"><p class=\"k\">Martta sanoo</p><p>Älä kuvaile, millainen hän on. Kuvaile, miltä sinusta tuntuu.</p></div><div class=\"box\"><b>Lue tänään</b>Kirjeet, jotka tuovat sinut takaisin itsesi luo · luku 5</div></div>"
+    },
+    {
+     "t": "Päivä 20 · Outojen kohtaamisten lista",
+     "s": "Outojen kohtaamisten lista",
+     "h": "<div class=\"ra\"><p class=\"k\">20. päivä / 21</p><p class=\"lead\">Kokoat yhteen kaikki kohtaamiset, jotka olet kirjoittanut muistiin.</p><div class=\"card\"><p class=\"k\">Tee tämä tänään</p><ol><li>Lue koko muistikirjasi uudelleen.</li><li>Alleviivaa nimet, paikat ja lauseet, jotka toistuvat.</li><li>Kirjoita ne puhtaaksi yhdelle paperille.</li></ol></div><div class=\"dk\"><p class=\"k\">Martta sanoo</p><p>Maaliskuussa siinä listassa on järkeä.</p></div></div>"
+    },
+    {
+     "t": "Päivä 21 · Valmiina maaliskuuhun",
+     "s": "Valmiina maaliskuuhun",
+     "h": "<div class=\"ra\"><p class=\"k\">21. päivä / 21</p><p class=\"lead\">Olet perillä. Etkä ole enää sama kuin silloin, kun aloitit.</p><div class=\"card\"><p class=\"k\">Tee tämä tänään</p><ol><li>Katso muotokuvaasi ja kirjoita sana, joka tulee mieleesi tänään.</li><li>Vertaa sitä päivän 1 sanaan.</li><li>Merkitse aikaikkuna kalenteriin: 9.–19. maaliskuuta.</li></ol></div><div class=\"dk\"><p class=\"k\">Martta sanoo</p><p>Tästä eteenpäin: yksi katse muotokuvaan ja kaksi kyllää viikossa.</p></div><div class=\"box\"><b>Lue tänään</b>Irti päästämisen rituaalit · luku 5</div></div>"
+    }
+   ]
+  },
+  "help": {
+   "t": "Apua",
+   "s": "Usein kysyttyä",
+   "items": [
+    {
+     "t": "Usein kysyttyä",
+     "s": "Mitä minulta kysytään useimmin",
+     "h": "<div class=\"ra\"><details><summary>Tuleeko minulle jotain postissa?</summary><p>Ei. Ostoksesi on digitaalinen, ja se on tämä sovellus. Kaikki luetaan täällä, ja jokaisesta kirjasta on lisäksi oma PDF, jonka voit ladata.</p></details><details><summary>Miten pääsen takaisin sovellukseen?</summary><p>Samalla sähköpostiosoitteella, jota käytit ostaessasi. Jos tallensit sovelluksen puhelimeesi, napauta vain kuvaketta.</p></details><details><summary>Entä jos en tunnista häntä kasvoista?</summary><p>Muotokuva on suuntaviitta, ei valokuva. Hän voi olla muutaman vuoden vanhempi tai ajanut partansa. Anna viiden merkin ohjata sinua.</p></details><details><summary>Entä jos maaliskuu tulee eikä mitään tapahdu?</summary><p>Päivämäärä on aikaikkunan keskikohta, ei sovittu tapaaminen. Tämä on symbolinen tulkinta: se näyttää suuntaa mutta ei takaa mitään. Pysy ihmisten parissa ja lue muistikirjaasi uudelleen.</p></details><details><summary>Suunnitelmasta jäi päivä väliin. Pitääkö minun aloittaa alusta?</summary><p>Ei. Jatka siitä päivästä, joka on vuorossa.</p></details><details><summary>Ostin jotain kaupasta. Mistä löydän sen?</summary><p>Se tulee muutamassa minuutissa sähköpostiosoitteeseen, jonka annoit maksaessasi. Jos et näe sitä, katso roskapostista tai Tarjoukset-välilehdeltä.</p></details><details><summary>Miten saan apua?</summary><p>Vastaa sähköpostiin, jonka sait ostoksesi yhteydessä, niin vastaamme sinulle siellä.</p></details></div>"
+    },
+    {
+     "t": "Ennen kuin jatkat",
+     "s": "Mitä tämä on ja mitä ei",
+     "h": "<div class=\"ra\"><p>Tämä sovellus on digitaalista tarot- ja symbolitulkinta-aineistoa, joka on tarkoitettu viihteeksi ja hyvinvoinnin tueksi. Se ei korvaa ammattiapua eikä lupaa tuloksia.</p><div class=\"box\"><b>Jos olet vaikeassa tilanteessa</b>Jos joku kohtelee sinua huonosti, kontrolloi sinua tai pelottaa sinua, se ei ole rakkautta. Jos olet vaarassa, soita hätänumeroon 112 tai maksuttomaan Nollalinjaan 080 005 005 (ympäri vuorokauden).</div></div>"
+    }
+   ]
+  }
+ }
+}

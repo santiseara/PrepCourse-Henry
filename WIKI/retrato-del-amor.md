@@ -388,6 +388,16 @@
 - ⚠️ **Mac compartida entre sesiones (21/12):** dos sesiones renderizando a la vez llevaron la carga a más de 300. Whisper va en **un solo proceso** (`transcribir.py`, carga el modelo una vez) y los montajes de a dos (`uno.sh`), con candado en `uso.json`.
 - Falta (de Santiago): cobro, pixel y dominio.
 
+## 🇫🇮 Versión finlandesa — *Rakkauden muotokuva* (22/12/2026) · palabra clave **RETRATO FI**
+- Experta **Martta Jokinen** (Ríos → *joki* = río), finés con «sinä», «kultaseni», «kaksoisliekki», «syntymäkartta». Quiz **16,90 €** (salida 11,50 €), Impul US$ 17,90; bonos, UP y DS de siempre.
+- ✅ **Tienda `rakkauden-muotokuva.impultienda.ar`** («🇫🇮 (RET) Rakkauden muotokuva»): quiz con los 2 videos, 8 productos con tapa y PDF en finés, checkout igual al argentino con cabecera propia por pospago. Embudo `985b6105…` **activo**: 8 TSL, demo recorrida rechazando todo (ruletas 40/40/28/50 %), gracias en finés.
+- ✅ **App** `rakkauden-muotokuva-app.impultienda.ar`, link puesto en el principal. Textos de botones acortados («Katso hänet», «Tallenna») porque el finés es largo y tapaba la foto.
+- **Voces (Leda, AI Studio web):** ad 1 en 3.8 Flash, 2-6 en 3.8 Flash Lite, 7-10 en 3.1 (cuota). HeyGen Avatar IV 720p, 203 créditos los 10; 3, 5 y 9 pasaron por revisión de moderación.
+- 10 ads RETRATO-FI-01 a 10 en `~/Desktop/retrato-del-amor/finlandes/anuncios/` y en Drive [ADS FINLANDES](https://drive.google.com/drive/folders/16M-lMq5UknsCqXZ9jSk77axc1tcjCYt1).
+- ⚠️ **Disco lleno = iCloud vacía los archivos del Escritorio** (`dataless`) y el montaje corta con `TimeoutError: Operation timed out`. Ver con `find . -flags +dataless`; se recupera leyéndolos (`cat`) o con `brctl download`. Tener 3 GB libres antes de una tanda; `tubo.sh` baja, monta y limpia de a un video.
+- En HeyGen `bulk_video_statuses` dice «completed» aunque el video esté retenido en moderación: vale lo que diga `get_video`.
+- Falta (de Santiago): cobro, pixel y dominio.
+
 ## 🛒 Checkout — igual al argentino en todos los idiomas (21/12/2026)
 Regla y receta completa en [[quizzes-reglas-de-armado]]. Banners en `OUTPUTS/scripts-quiz/checkout-banners/`.
 
@@ -406,4 +416,4 @@ Ami megjelenik, nem csupán egy szép rajz, amit kitehetsz a falra. Hanem annak 
 
 👉 Kattints ide, és fedezd fel annak az embernek az arcát, akit a sors neked szánt.
 ```
-- Traducciones hechas: UA → `OUTPUTS/2026-12-18-descripcion-ads-retrato-UA.md` · NO → `OUTPUTS/2026-12-21-descripcion-ads-retrato-NO.md`.
+- Traducciones hechas: UA → `OUTPUTS/2026-12-18-descripcion-ads-retrato-UA.md` · NO → `OUTPUTS/2026-12-21-descripcion-ads-retrato-NO.md` · FI → `OUTPUTS/2026-12-22-descripcion-ads-retrato-FI.md`.

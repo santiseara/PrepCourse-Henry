@@ -2,7 +2,7 @@
 import json,sys,re
 P=json.load(open(sys.argv[1]))
 css=open('app.css').read()+open('ra.css').read()+'\n#ra-app .pg{display:block;width:100%;height:auto;margin:0 0 10px;border-radius:6px;box-shadow:0 2px 10px rgba(0,0,0,.12)}\n'
-T={'ret':{},'vp':{'#9b2c4a':'#9a6417','#5a1229':'#3d2a12','#f3e1e5':'#f4e7cf','#faf4ee':'#faf6ee','#7a1f39':'#5a3a10','#4a0d20':'#2a1a08','#f9eef1':'#f7eedd','#ecdcd5':'#e9dcc4','#efe2db':'#ece0c8','#e3cfd5':'#e1cfa9','#c9a8b1':'#cdb48a','#2a1a1d':'#231a12'}}[P.get('theme','ret')]
+T={'ret':{},'em':{'#9b2c4a':'#1f6f8b','#5a1229':'#0f2f44','#f3e1e5':'#e3eff4','#faf4ee':'#f4f7f9','#7a1f39':'#1a5470','#4a0d20':'#0c2536','#f9eef1':'#eaf3f7','#ecdcd5':'#d6e3ea','#efe2db':'#dce7ed','#e3cfd5':'#c8dbe4','#c9a8b1':'#9fbccb','#2a1a1d':'#14232d','#a56a0a':'#1f6f8b','#f0c987':'#bfe3ef'},'vp':{'#9b2c4a':'#9a6417','#5a1229':'#3d2a12','#f3e1e5':'#f4e7cf','#faf4ee':'#faf6ee','#7a1f39':'#5a3a10','#4a0d20':'#2a1a08','#f9eef1':'#f7eedd','#ecdcd5':'#e9dcc4','#efe2db':'#ece0c8','#e3cfd5':'#e1cfa9','#c9a8b1':'#cdb48a','#2a1a1d':'#231a12'}}[P.get('theme','ret')]
 for a,b in T.items(): css=css.replace(a,b)
 D=json.dumps(P,ensure_ascii=False).replace('</','<\\/')
 assert '{{' not in D, 'llaves dobles: Impul las toma como tokens'

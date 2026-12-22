@@ -28,6 +28,8 @@
 - 10 ads renderizados, revisados en hoja de cuadros, nombrados con el hook («EMxx - <2 frases>.mp4») y subidos a Drive **EMERGENCY MUNDO / ADS POLACO** (id `1c0aKvaLM_tmb21vvJ_lcNl1gd62RvX4Q`, cuenta searasantiago58 = Drive /u/1/).
 - Falta solo lo de Santiago: cobro, pixel y dominio.
 
+- 21/12/2026: app de entrega sin login en el área `<tienda>-app` (link en el principal, pospagos dentro de la app). Ver [[app-de-entrega-area-impul]].
+
 ## Preguntas abiertas
 - Cobro y pixel (Santiago).
 - UP2 habla de «niveles de codificación» (en Polonia el SOR no se factura así); se puede localizar a «rozliczenie z NFZ».

@@ -27,6 +27,8 @@
 - Drive: EMERGENCY MUNDO / **ADS ITALIANO** (id `1wvL8u3ZTNTaITUsimsB9tRcP9LmNE1IP`, cuenta searasantiago58, /u/1/), los 10 recomprimidos a ~9 MB y nombrados con el hook.
 - Subida rápida: input «acumulador» propio (un `file_upload` por archivo) y después un solo `DataTransfer` con los 10 al input de Drive.
 
+- 21/12/2026: app de entrega sin login en el área `<tienda>-app` (link en el principal, pospagos dentro de la app). Ver [[app-de-entrega-area-impul]].
+
 ## Preguntas abiertas
 - Cobro, pixel y dominio (Santiago).
 - ¿Se rehacen la guía principal y el pediátrico con dosis reales?

@@ -1,0 +1,103 @@
+{
+ "L": {
+  "back": "Wstecz",
+  "hello": "Twoja dyżurowa biblioteka",
+  "your_purchase": "Twój zakup",
+  "purchase_text": "To, co widzisz, <b>to Twój produkt</b>: 180 protokołów ratunkowych i wszystkie bonusy są w tej aplikacji. Nic nie wysyłamy pocztą i nie potrzebujesz osobnego logowania.",
+  "chip1": "100% cyfrowy",
+  "chip2": "Działa na Twoim telefonie",
+  "chip3": "Dostęp na zawsze",
+  "btn_main": "Otwórz protokoły",
+  "btn_save": "Zapisz na telefonie",
+  "hero_kicker": "Na Twój następny dyżur",
+  "hero_title": "Twoje 180 protokołów jest tutaj",
+  "hero_btn": "Zacznij czytać",
+  "plan_kicker": "Przewodnik · rozdział po rozdziale",
+  "day_short": "CZĘŚĆ",
+  "plan_continue": "Kontynuuj część {n}",
+  "plan_start": "Zacznij od tego, jak działają protokoły",
+  "all_about": "",
+  "extras_kicker": "Dodatki",
+  "extras_title": "Zabezpiecz resztę dyżuru",
+  "extras_sub": "Na przypadki, których nie obejmują protokoły dla dorosłych.",
+  "gifts_title": "Twoje bonusy",
+  "gifts_sub": "Szybka ściąga na SOR",
+  "nav_home": "Start",
+  "nav_plan": "Przewodnik",
+  "nav_gifts": "Bonusy",
+  "nav_shop": "Dodatki",
+  "nav_help": "Pomoc",
+  "of_done": "z {n} przeczytanych",
+  "day": "Część",
+  "read_first": "Przeczytaj najpierw",
+  "read_of": "Przeczytano {a} z {b}",
+  "chapter": "Rozdział",
+  "save_pdf": "Zapisz jako PDF",
+  "shop_title": "Dodatki",
+  "shop_sub": "Każdy to jednorazowa płatność i trafia na Twój e-mail.",
+  "done": "Przeczytane",
+  "mark_done": "Oznacz jako przeczytane",
+  "next": "Dalej",
+  "sheet_q": "Dodać to do Twojego przewodnika?",
+  "one_payment": "Jednorazowa płatność. Trafia na Twój e-mail.",
+  "buy": "Kupuję teraz",
+  "secure": "Bezpieczna płatność · 30 dni gwarancji",
+  "already": "Już to kupiłeś? Szukaj w e-mailu, którym płaciłeś.",
+  "no_thanks": "Nie, dziękuję",
+  "listen": "",
+  "audio_title": ""
+ },
+ "mods": {
+  "start": {
+   "t": "Zacznij tutaj",
+   "s": "2 minuty",
+   "items": [
+    {
+     "t": "Twój zakup",
+     "s": "Co kupiłeś i gdzie to jest",
+     "h": "<div class=\"ra\"><p class=\"lead\">Wszystko, co kupiłeś, jest w tej aplikacji. Dodaj link do zakładek i wracaj, kiedy potrzebujesz: jest Twój na zawsze.</p><h3>Co jest w środku</h3><ul class=\"ck\"><li><b>Główny przewodnik</b>: protokoły ratunkowe dla dorosłych, każdy na jednej stronie, z lekiem, dawką, drogą podania, rozcieńczeniem i gotowym zleceniem.</li><li><b>Twoje bonusy</b>, w zakładce Bonusy: dawki w kieszeni, skale, karty zleceń i więcej, zależnie od Twojej edycji.</li><li><b>Zapisz jako PDF</b>: każdą książkę możesz zapisać lub wydrukować z jej strony.</li></ul><div class=\"box\"><b>Ważne</b>To produkt w 100% cyfrowy. Nic nie wysyłamy pocztą: to, co widzisz tutaj, to jest to, co kupiłeś.</div></div>"
+    },
+    {
+     "t": "Jak używać go na dyżurze",
+     "s": "Najszybszy sposób, żeby znaleźć protokół",
+     "h": "<div class=\"ra\"><p class=\"lead\">Przewodnik jest zrobiony do pracy przy łóżku pacjenta, a nie do czytania od deski do deski.</p><ul><li><b>Przed dyżurem:</b> przeczytaj raz pierwszy rozdział, żeby wiedzieć, jak zbudowany jest protokół.</li><li><b>Na dyżurze:</b> otwórz przewodnik, przejdź do rozdziału z układem, którego potrzebujesz, i postępuj według protokołu w kolejności, w jakiej jest zapisany.</li><li><b>Skale i dawki:</b> korzystaj z bonusów, każda pozycja na osobnej stronie.</li><li><b>Większy tekst:</b> stuknij <b>Aa</b> u góry dowolnego ekranu.</li></ul><div class=\"box\"><b>Zawsze</b>Sprawdź każdą dawkę z lokalnym protokołem, pacjentem, którego masz przed sobą, i ChPL. Protokoły wspierają Twoją ocenę kliniczną, ale jej nie zastępują.</div></div>"
+    },
+    {
+     "t": "Zapisz aplikację na telefonie",
+     "s": "Na jedno stuknięcie",
+     "h": "<div class=\"ra\"><p class=\"lead\">Zapisz ją jak aplikację i masz ją zawsze pod ręką, bez szukania e-maila.</p><h3>iPhone (Safari)</h3><ul><li>Stuknij przycisk udostępniania (kwadrat ze strzałką w górę).</li><li>Wybierz „Do ekranu początkowego”.</li><li>Stuknij „Dodaj”.</li></ul><h3>Android (Chrome)</h3><ul><li>Stuknij trzy kropki w prawym górnym rogu.</li><li>Wybierz „Dodaj do ekranu głównego” lub „Zainstaluj aplikację”.</li><li>Potwierdź.</li></ul><p>Gotowe: ikona na telefonie otwiera bezpośrednio Twój przewodnik.</p></div>"
+    }
+   ]
+  },
+  "help": {
+   "t": "Pomoc",
+   "s": "Najczęstsze pytania",
+   "items": [
+    {
+     "t": "Najczęstsze pytania",
+     "s": "",
+     "h": "<div class=\"ra\"><h3>Czy coś zostanie mi wysłane?</h3><p>Nie. To produkt w 100% cyfrowy: wszystko jest w tej aplikacji.</p><h3>Czy działa offline?</h3><p>Otwórz każdą książkę raz z zasięgiem, a te, których używasz najczęściej, zapisz jako PDF z ich strony.</p><h3>Czy obejmuje dzieci?</h3><p>Nie. Główny przewodnik dotyczy dorosłych. Dawki pediatryczne są w osobnym dodatku.</p><h3>Kupiłem dodatek. Gdzie go znajdę?</h3><p>Trafia na e-mail, którym płaciłeś. Jeśli go nie widzisz, sprawdź spam i oferty.</p><h3>Czy mogę dostać zwrot pieniędzy?</h3><p>Tak. Masz 30 dni gwarancji: odpowiedz na e-mail z zakupem, a zwrócimy Ci pieniądze bez pytań.</p></div>"
+    },
+    {
+     "t": "Zanim zaczniesz",
+     "s": "",
+     "h": "<div class=\"ra\"><p>Ten materiał jest pomocą do szybkiej konsultacji dla wykwalifikowanych pracowników ochrony zdrowia. Nie zastępuje oceny klinicznej, lokalnych protokołów, konsultacji ze starszym lekarzem ani oficjalnej ChPL.</p><div class=\"box\"><b>Zawsze sprawdzaj</b>Dawki, rozcieńczenia i szybkości wlewu musisz zweryfikować z protokołami Twojego szpitala oraz z masą ciała, wiekiem, funkcją nerek i wątroby, alergiami i interakcjami pacjenta, zanim wydasz jakiekolwiek zlecenie.</div></div>"
+    }
+   ]
+  }
+ },
+ "ups": {
+  "assistant": {
+   "intro": "Prywatny asystent AI na dyżury, które bierzesz sam: opisujesz przypadek i w kilka sekund dostajesz kolejność zleceń, dawki i czerwone flagi, o każdej porze nocy."
+  },
+  "chart": {
+   "intro": "Gotowe notatki z SOR-u dla dolegliwości, które najczęściej kończą się w sądzie, plus teksty wypisowe: co powiedzieć i co zapisać, żeby dokumentacja Cię chroniła."
+  },
+  "pediatric": {
+   "intro": "Protokoły dla dorosłych nie obejmują dzieci. Ten system tak: dawki na kilogram, objętości i kolejność postępowania w pediatrycznych stanach nagłych, bez liczenia przy łóżku."
+  },
+  "winter": {
+   "intro": "Przypadki, których przybywa od grudnia do lutego, gotowe do zastosowania: infekcje oddechowe, zaostrzenia, upadki i więcej, na najbardziej obłożone miesiące w roku."
+  }
+ }
+}

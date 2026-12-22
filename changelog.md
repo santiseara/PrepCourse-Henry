@@ -1,3 +1,6 @@
+## 2026-12-21 — Apps de entrega en las 6 tiendas de Emergency Medicine
+- EN, IT, PL, NL, FR y HU: área `<tienda>-app` con la app sin login, link en el principal y checkout con cabecera propia por pospago. Probado en vivo. WIKI `app-de-entrega-area-impul.md`; `pack_em.py` en `OUTPUTS/scripts-quiz/apps-entrega/`.
+
 ## 2026-12-21 — Apps de entrega en todos los idiomas de Retrato y Vidas Pasadas
 - 25 áreas de Impul (`<tienda>-app`), una por tienda, con la app sin login en la landing, el link como entregable del principal y checkout con cabecera propia por pospago. Precios iguales al embudo. WIKI `app-de-entrega-area-impul.md`; motor en `OUTPUTS/scripts-quiz/apps-entrega/`.
 

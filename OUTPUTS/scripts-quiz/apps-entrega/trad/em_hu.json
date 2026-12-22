@@ -1,0 +1,103 @@
+{
+ "L": {
+  "back": "Vissza",
+  "hello": "A műszakkönyvtárad",
+  "your_purchase": "A vásárlásod",
+  "purchase_text": "Amit most látsz, <b>az maga a terméked</b>: a 180 sürgősségi kártya és az összes bónusz ebben az alkalmazásban van. Semmit nem postázunk, és nincs külön bejelentkezés.",
+  "chip1": "100% digitális",
+  "chip2": "Működik a telefonodon",
+  "chip3": "Élethosszig tartó hozzáférés",
+  "btn_main": "Kártyák megnyitása",
+  "btn_save": "Mentés a telefonomra",
+  "hero_kicker": "A következő műszakodra",
+  "hero_title": "Itt a 180 kártyád",
+  "hero_btn": "Kezdd el olvasni",
+  "plan_kicker": "Az útmutató · fejezetről fejezetre",
+  "day_short": "RÉSZ",
+  "plan_continue": "Folytasd a(z) {n}. résszel",
+  "plan_start": "Kezdd azzal, hogyan működnek a kártyák",
+  "all_about": "",
+  "extras_kicker": "Kiegészítők",
+  "extras_title": "Fedd le a műszak többi részét",
+  "extras_sub": "Azokra az esetekre, amelyeket a felnőtt kártyák nem fednek le.",
+  "gifts_title": "A bónuszaid",
+  "gifts_sub": "Gyors segédletek a sürgősségire",
+  "nav_home": "Kezdőlap",
+  "nav_plan": "Az útmutató",
+  "nav_gifts": "Bónuszok",
+  "nav_shop": "Kiegészítők",
+  "nav_help": "Súgó",
+  "of_done": "/ {n} elolvasva",
+  "day": "Rész",
+  "read_first": "Ezt olvasd el először",
+  "read_of": "{a}/{b} elolvasva",
+  "chapter": "Fejezet",
+  "save_pdf": "Mentés PDF-ként",
+  "shop_title": "Kiegészítők",
+  "shop_sub": "Mindegyik egyszeri fizetés, és e-mailben érkezik.",
+  "done": "Elolvasva",
+  "mark_done": "Megjelölés olvasottként",
+  "next": "Tovább",
+  "sheet_q": "Hozzáadod az útmutatódhoz?",
+  "one_payment": "Egyszeri fizetés. E-mailben érkezik.",
+  "buy": "Megveszem most",
+  "secure": "Biztonságos fizetés · 30 napos garancia",
+  "already": "Már megvetted? Keresd abban az e-mailben, amellyel fizettél.",
+  "no_thanks": "Nem, köszönöm",
+  "listen": "",
+  "audio_title": ""
+ },
+ "mods": {
+  "start": {
+   "t": "Kezdd itt",
+   "s": "2 perc",
+   "items": [
+    {
+     "t": "A vásárlásod",
+     "s": "Mit vettél és hol találod",
+     "h": "<div class=\"ra\"><p class=\"lead\">Minden, amit megvettél, ebben az alkalmazásban van. Tedd a linket a könyvjelzők közé, és térj vissza, amikor szükséged van rá: életed végéig a tiéd.</p><h3>Mi van benne</h3><ul class=\"ck\"><li><b>A fő útmutató</b>: a felnőtt sürgősségi kártyák, mindegyik egy oldalon, a gyógyszerrel, dózissal, beadási móddal, hígítással és a már megírt rendeléssel.</li><li><b>A bónuszaid</b>, a Bónuszok fülön: zsebdózisok, score-ok, vizsgálatkérő lapok és még több, a kiadásodtól függően.</li><li><b>Mentés PDF-ként</b>: bármelyik könyvet elmentheted vagy kinyomtathatod a saját oldaláról.</li></ul><div class=\"box\"><b>Fontos</b>Ez egy 100%-ban digitális termék. Semmit nem postázunk: amit itt látsz, azt vetted meg.</div></div>"
+    },
+    {
+     "t": "Hogyan használd műszakban",
+     "s": "A leggyorsabb módja, hogy megtalálj egy kártyát",
+     "h": "<div class=\"ra\"><p class=\"lead\">Az útmutató a betegágy melletti használatra készült, nem arra, hogy elejétől a végéig elolvasd.</p><ul><li><b>Műszak előtt:</b> olvasd el egyszer az első fejezetet, hogy tudd, hogyan épül fel egy kártya.</li><li><b>Műszakban:</b> nyisd meg az útmutatót, lépj a szükséges szervrendszer fejezetére, és kövesd a kártyát abban a sorrendben, ahogy le van írva.</li><li><b>Score-okhoz és dózisokhoz:</b> használd a bónuszokat, minden tétel külön oldalon.</li><li><b>Nagyobb betű:</b> koppints az <b>Aa</b> gombra bármelyik képernyő tetején.</li></ul><div class=\"box\"><b>Mindig</b>Minden dózist egyeztess a helyi protokolloddal, az előtted lévő beteggel és az alkalmazási előírással. A kártyák a klinikai ítélőképességedet segítik, nem helyettesítik.</div></div>"
+    },
+    {
+     "t": "Mentsd az alkalmazást a telefonodra",
+     "s": "Egy koppintásnyira",
+     "h": "<div class=\"ra\"><p class=\"lead\">Mentsd el alkalmazásként, és mindig kéznél lesz, anélkül hogy az e-mailt keresnéd.</p><h3>iPhone (Safari)</h3><ul><li>Koppints a megosztás gombra (a felfelé mutató nyíllal ellátott négyzet).</li><li>Válaszd a „Főképernyőhöz adás” lehetőséget.</li><li>Koppints a „Hozzáadás” gombra.</li></ul><h3>Android (Chrome)</h3><ul><li>Koppints a jobb felső sarokban lévő három pontra.</li><li>Válaszd a „Hozzáadás a kezdőképernyőhöz” vagy az „Alkalmazás telepítése” lehetőséget.</li><li>Erősítsd meg.</li></ul><p>Kész: a telefonodon egy ikon közvetlenül megnyitja az útmutatódat.</p></div>"
+    }
+   ]
+  },
+  "help": {
+   "t": "Súgó",
+   "s": "Gyakori kérdések",
+   "items": [
+    {
+     "t": "Gyakori kérdések",
+     "s": "",
+     "h": "<div class=\"ra\"><h3>Postáztok nekem valamit?</h3><p>Nem. Ez egy 100%-ban digitális termék: minden ebben az alkalmazásban van.</p><h3>Működik offline is?</h3><p>Nyisd meg egyszer minden könyvet térerővel, a leggyakrabban használtakat pedig mentsd el PDF-ként a saját oldalukról.</p><h3>Gyerekekre is vonatkozik?</h3><p>Nem. A fő útmutató felnőtteknek szól. A gyermekgyógyászati dózisok egy külön kiegészítőben vannak.</p><h3>Vettem egy kiegészítőt. Hol találom?</h3><p>Arra az e-mail-címre érkezik, amellyel fizettél. Ha nem látod, nézd meg a spam és a promóciók mappát.</p><h3>Visszakaphatom a pénzem?</h3><p>Igen. 30 napos garanciád van: válaszolj a vásárlási e-mailre, és kérdés nélkül visszautaljuk.</p></div>"
+    },
+    {
+     "t": "Mielőtt használod",
+     "s": "",
+     "h": "<div class=\"ra\"><p>Ez az anyag gyors tájékozódást segítő eszköz képesített egészségügyi szakemberek számára. Nem helyettesíti a klinikai ítélőképességet, a helyi protokollokat, a szenior kolléga tanácsát és a hivatalos alkalmazási előírást.</p><div class=\"box\"><b>Mindig ellenőrizd</b>A dózisokat, hígításokat és infúziós sebességeket bármilyen rendelés előtt egyeztetned kell a kórházad protokolljaival, valamint a beteg testsúlyával, életkorával, vese- és májfunkciójával, allergiáival és gyógyszer-kölcsönhatásaival.</div></div>"
+    }
+   ]
+  }
+ },
+ "ups": {
+  "assistant": {
+   "intro": "Privát MI-asszisztens azokra a műszakokra, amikor egyedül vagy: írd le az esetet, és másodpercek alatt megkapod a rendelési sorrendet, a dózisokat és a vészjeleket, az éjszaka bármely órájában."
+  },
+  "chart": {
+   "intro": "Kész sürgősségi dokumentációs minták azokra a panaszokra, amelyek a leggyakrabban bíróságon végződnek, plusz elbocsátási szövegek: mit mondj és mit írj le, hogy a dokumentációd megvédjen."
+  },
+  "pediatric": {
+   "intro": "A felnőtt kártyák nem vonatkoznak a gyerekekre. Ez igen: testsúlyalapú dózisok, térfogatok és a követendő sorrend gyermeksürgősségi helyzetekben, számolgatás nélkül a betegágy mellett."
+  },
+  "winter": {
+   "intro": "A decembertől februárig megugró esetek, követhető formában: légúti fertőzések, exacerbációk, elesések és még sok más, az év legterheltebb hónapjaira."
+  }
+ }
+}

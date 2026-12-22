@@ -1,0 +1,103 @@
+{
+ "L": {
+  "back": "Indietro",
+  "hello": "La tua biblioteca di turno",
+  "your_purchase": "Il tuo acquisto",
+  "purchase_text": "Quello che stai guardando <b>è il tuo prodotto</b>: i 180 protocolli d’urgenza e tutti i bonus sono dentro questa app. Non ti spediamo nulla e non serve un accesso separato.",
+  "chip1": "100% digitale",
+  "chip2": "Funziona sul tuo telefono",
+  "chip3": "Accesso a vita",
+  "btn_main": "Apri i protocolli",
+  "btn_save": "Salva sul telefono",
+  "hero_kicker": "Per il tuo prossimo turno",
+  "hero_title": "I tuoi 180 protocolli sono qui",
+  "hero_btn": "Inizia a leggere",
+  "plan_kicker": "La guida · capitolo per capitolo",
+  "day_short": "PARTE",
+  "plan_continue": "Continua con la parte {n}",
+  "plan_start": "Inizia da come funzionano i protocolli",
+  "all_about": "",
+  "extras_kicker": "Extra",
+  "extras_title": "Copri il resto del turno",
+  "extras_sub": "Per i casi che i protocolli per adulti non coprono.",
+  "gifts_title": "I tuoi bonus",
+  "gifts_sub": "Riferimenti rapidi per il pronto soccorso",
+  "nav_home": "Home",
+  "nav_plan": "La guida",
+  "nav_gifts": "Bonus",
+  "nav_shop": "Extra",
+  "nav_help": "Aiuto",
+  "of_done": "di {n} letti",
+  "day": "Parte",
+  "read_first": "Leggi prima questo",
+  "read_of": "{a} di {b} letti",
+  "chapter": "Capitolo",
+  "save_pdf": "Salva in PDF",
+  "shop_title": "Extra",
+  "shop_sub": "Ognuno è un pagamento unico e ti arriva per email.",
+  "done": "Letto",
+  "mark_done": "Segna come letto",
+  "next": "Avanti",
+  "sheet_q": "Lo aggiungi alla tua guida?",
+  "one_payment": "Pagamento unico. Ti arriva per email.",
+  "buy": "Acquista ora",
+  "secure": "Pagamento sicuro · garanzia di 30 giorni",
+  "already": "L’hai già acquistato? Cercalo nell’email con cui hai pagato.",
+  "no_thanks": "No, grazie",
+  "listen": "",
+  "audio_title": ""
+ },
+ "mods": {
+  "start": {
+   "t": "Inizia da qui",
+   "s": "2 minuti",
+   "items": [
+    {
+     "t": "Il tuo acquisto",
+     "s": "Cosa hai acquistato e dove si trova",
+     "h": "<div class=\"ra\"><p class=\"lead\">Tutto quello che hai acquistato è in questa app. Salva il link nei preferiti e torna quando ti serve: è tuo per sempre.</p><h3>Cosa contiene</h3><ul class=\"ck\"><li><b>La guida principale</b>: i protocolli d’urgenza per l’adulto, una pagina ciascuno, con farmaco, dose, via, diluizione e prescrizione già scritta.</li><li><b>I tuoi bonus</b>, nella sezione Bonus: dosi in tasca, score, schede di prescrizione e altro, a seconda della tua edizione.</li><li><b>Salva in PDF</b>: ogni libro si può salvare o stampare dalla sua pagina.</li></ul><div class=\"box\"><b>Importante</b>È un prodotto 100% digitale. Non ti spediamo nulla: quello che vedi qui è quello che hai acquistato.</div></div>"
+    },
+    {
+     "t": "Come usarla in turno",
+     "s": "Il modo più rapido per trovare un protocollo",
+     "h": "<div class=\"ra\"><p class=\"lead\">La guida è pensata per essere usata al letto del paziente, non per essere letta da cima a fondo.</p><ul><li><b>Prima del turno:</b> leggi una volta il primo capitolo, così sai come è strutturato un protocollo.</li><li><b>In turno:</b> apri la guida, vai al capitolo dell’apparato che ti serve e segui il protocollo nell’ordine in cui è scritto.</li><li><b>Per score e dosi:</b> usa i bonus, ogni voce nella sua pagina.</li><li><b>Testo più grande:</b> tocca <b>Aa</b> in alto in qualsiasi schermata.</li></ul><div class=\"box\"><b>Sempre</b>Verifica ogni dose con il protocollo locale, il paziente che hai davanti e la scheda tecnica del farmaco. I protocolli supportano il tuo giudizio clinico, non lo sostituiscono.</div></div>"
+    },
+    {
+     "t": "Salva l’app sul telefono",
+     "s": "A portata di tocco",
+     "h": "<div class=\"ra\"><p class=\"lead\">Salvala come un’app e ce l’hai sempre a portata di mano, senza cercare l’email.</p><h3>iPhone (Safari)</h3><ul><li>Tocca il pulsante Condividi (il quadrato con la freccia verso l’alto).</li><li>Scegli «Aggiungi alla schermata Home».</li><li>Tocca «Aggiungi».</li></ul><h3>Android (Chrome)</h3><ul><li>Tocca i tre puntini in alto a destra.</li><li>Scegli «Aggiungi a schermata Home» o «Installa app».</li><li>Conferma.</li></ul><p>Fatto: un’icona sul telefono apre direttamente la tua guida.</p></div>"
+    }
+   ]
+  },
+  "help": {
+   "t": "Aiuto",
+   "s": "Domande frequenti",
+   "items": [
+    {
+     "t": "Domande frequenti",
+     "s": "",
+     "h": "<div class=\"ra\"><h3>Mi spedirete qualcosa?</h3><p>No. È un prodotto 100% digitale: è tutto in questa app.</p><h3>Funziona offline?</h3><p>Apri ogni libro una volta con la connessione e salva in PDF dalla sua pagina quelli che usi di più.</p><h3>Copre anche i bambini?</h3><p>No. La guida principale è per l’adulto. Le dosi pediatriche sono in un extra a parte.</p><h3>Ho acquistato un extra. Dov’è?</h3><p>Ti arriva all’email con cui hai pagato. Se non lo vedi, controlla spam e promozioni.</p><h3>Posso avere un rimborso?</h3><p>Sì. Hai una garanzia di 30 giorni: rispondi all’email di acquisto e ti rimborsiamo, senza domande.</p></div>"
+    },
+    {
+     "t": "Prima di usarla",
+     "s": "",
+     "h": "<div class=\"ra\"><p>Questo materiale è un supporto di consultazione rapida per professionisti sanitari qualificati. Non sostituisce il giudizio clinico, i protocolli locali, il parere di un collega senior né la scheda tecnica ufficiale del farmaco.</p><div class=\"box\"><b>Verifica sempre</b>Dosi, diluizioni e velocità di infusione vanno controllate con i protocolli del tuo ospedale e con peso, età, funzione renale ed epatica, allergie e interazioni del paziente prima di qualsiasi prescrizione.</div></div>"
+    }
+   ]
+  }
+ },
+ "ups": {
+  "assistant": {
+   "intro": "Un assistente IA privato per i turni che copri da solo: descrivi il caso e ottieni in pochi secondi sequenza di prescrizione, dosi e segnali d’allarme, a qualsiasi ora della notte."
+  },
+  "chart": {
+   "intro": "Note di pronto soccorso già pronte per i quadri che più spesso finiscono in tribunale, più i testi per la dimissione: cosa dire e cosa scrivere perché la cartella ti protegga."
+  },
+  "pediatric": {
+   "intro": "I protocolli per adulti non coprono i bambini. Questo sì: dosi per peso, volumi e l’ordine da seguire nelle urgenze pediatriche, senza fare calcoli al letto del paziente."
+  },
+  "winter": {
+   "intro": "I casi che esplodono da dicembre a febbraio, pronti da seguire: infezioni respiratorie, riacutizzazioni, cadute e altro, per i mesi più carichi dell’anno."
+  }
+ }
+}

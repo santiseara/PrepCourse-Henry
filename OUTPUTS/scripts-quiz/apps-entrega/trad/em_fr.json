@@ -1,0 +1,103 @@
+{
+ "L": {
+  "back": "Retour",
+  "hello": "Votre bibliothèque de garde",
+  "your_purchase": "Votre achat",
+  "purchase_text": "Ce que vous voyez <b>est votre produit</b> : les 180 fiches d’urgence et tous les bonus sont dans cette application. Rien n’est envoyé par la poste et il n’y a pas d’identifiant séparé.",
+  "chip1": "100 % numérique",
+  "chip2": "Fonctionne sur votre téléphone",
+  "chip3": "Accès à vie",
+  "btn_main": "Ouvrir les fiches",
+  "btn_save": "Enregistrer sur mon téléphone",
+  "hero_kicker": "Pour votre prochaine garde",
+  "hero_title": "Vos 180 fiches sont ici",
+  "hero_btn": "Commencer la lecture",
+  "plan_kicker": "Le guide · chapitre par chapitre",
+  "day_short": "PARTIE",
+  "plan_continue": "Continuer avec la partie {n}",
+  "plan_start": "Commencer par le fonctionnement des fiches",
+  "all_about": "",
+  "extras_kicker": "Compléments",
+  "extras_title": "Couvrez le reste de la garde",
+  "extras_sub": "Pour les cas que les fiches adultes ne couvrent pas.",
+  "gifts_title": "Vos bonus",
+  "gifts_sub": "Références rapides pour les urgences",
+  "nav_home": "Accueil",
+  "nav_plan": "Le guide",
+  "nav_gifts": "Bonus",
+  "nav_shop": "Compléments",
+  "nav_help": "Aide",
+  "of_done": "sur {n} lus",
+  "day": "Partie",
+  "read_first": "À lire en premier",
+  "read_of": "{a} sur {b} lus",
+  "chapter": "Chapitre",
+  "save_pdf": "Enregistrer en PDF",
+  "shop_title": "Compléments",
+  "shop_sub": "Chacun est un paiement unique et arrive dans votre boîte mail.",
+  "done": "Lu",
+  "mark_done": "Marquer comme lu",
+  "next": "Suivant",
+  "sheet_q": "L’ajouter à votre guide ?",
+  "one_payment": "Paiement unique. Il arrive dans votre boîte mail.",
+  "buy": "Acheter maintenant",
+  "secure": "Paiement sécurisé · garantie 30 jours",
+  "already": "Déjà acheté ? Cherchez-le dans l’e-mail avec lequel vous avez payé.",
+  "no_thanks": "Non merci",
+  "listen": "",
+  "audio_title": ""
+ },
+ "mods": {
+  "start": {
+   "t": "Commencez ici",
+   "s": "2 minutes",
+   "items": [
+    {
+     "t": "Votre achat",
+     "s": "Ce que vous avez acheté et où le trouver",
+     "h": "<div class=\"ra\"><p class=\"lead\">Tout ce que vous avez acheté est dans cette application. Ajoutez le lien à vos favoris et revenez dès que vous en avez besoin : il est à vous à vie.</p><h3>Ce qu’il contient</h3><ul class=\"ck\"><li><b>Le guide principal</b> : les fiches d’urgence adulte, une page chacune, avec la molécule, la dose, la voie, la dilution et la prescription déjà rédigée.</li><li><b>Vos bonus</b>, dans l’onglet Bonus : doses de poche, scores, feuilles de prescription et plus, selon votre édition.</li><li><b>Enregistrer en PDF</b> : chaque livre peut être enregistré ou imprimé depuis sa page.</li></ul><div class=\"box\"><b>Important</b>C’est un produit 100 % numérique. Rien ne vous est envoyé par la poste : ce que vous voyez ici, c’est ce que vous avez acheté.</div></div>"
+    },
+    {
+     "t": "L’utiliser en garde",
+     "s": "Le moyen le plus rapide de trouver une fiche",
+     "h": "<div class=\"ra\"><p class=\"lead\">Le guide est conçu pour être utilisé au lit du patient, pas pour être lu de la première à la dernière page.</p><ul><li><b>Avant votre garde :</b> lisez une fois le premier chapitre, pour savoir comment une fiche est construite.</li><li><b>En garde :</b> ouvrez le guide, allez au chapitre de l’appareil concerné et suivez la fiche dans l’ordre où elle est écrite.</li><li><b>Pour les scores et les doses :</b> utilisez les bonus, chaque élément sur sa propre page.</li><li><b>Texte plus grand :</b> touchez <b>Aa</b> en haut de n’importe quel écran.</li></ul><div class=\"box\"><b>Toujours</b>Vérifiez chaque dose avec votre protocole local, le patient en face de vous et le RCP. Les fiches soutiennent votre jugement clinique ; elles ne le remplacent pas.</div></div>"
+    },
+    {
+     "t": "Enregistrer l’application sur votre téléphone",
+     "s": "À portée de doigt",
+     "h": "<div class=\"ra\"><p class=\"lead\">Enregistrez-la comme une application et elle est toujours sous la main, sans chercher l’e-mail.</p><h3>iPhone (Safari)</h3><ul><li>Touchez le bouton de partage (le carré avec la flèche vers le haut).</li><li>Choisissez « Sur l’écran d’accueil ».</li><li>Touchez « Ajouter ».</li></ul><h3>Android (Chrome)</h3><ul><li>Touchez les trois points en haut à droite.</li><li>Choisissez « Ajouter à l’écran d’accueil » ou « Installer l’application ».</li><li>Confirmez.</li></ul><p>C’est fait : une icône sur votre téléphone ouvre directement votre guide.</p></div>"
+    }
+   ]
+  },
+  "help": {
+   "t": "Aide",
+   "s": "Questions fréquentes",
+   "items": [
+    {
+     "t": "Questions fréquentes",
+     "s": "",
+     "h": "<div class=\"ra\"><h3>Vais-je recevoir quelque chose par la poste ?</h3><p>Non. C’est un produit 100 % numérique : tout est dans cette application.</p><h3>Est-ce que ça marche hors ligne ?</h3><p>Ouvrez chaque livre une fois avec du réseau et enregistrez en PDF, depuis leur page, ceux que vous utilisez le plus.</p><h3>Est-ce que ça couvre les enfants ?</h3><p>Non. Le guide principal concerne l’adulte. Les doses pédiatriques sont dans un complément à part.</p><h3>J’ai acheté un complément. Où est-il ?</h3><p>Il arrive à l’adresse e-mail avec laquelle vous avez payé. Si vous ne le voyez pas, vérifiez les spams et l’onglet Promotions.</p><h3>Puis-je être remboursé ?</h3><p>Oui. Vous avez une garantie de 30 jours : répondez à votre e-mail d’achat et nous vous remboursons, sans poser de questions.</p></div>"
+    },
+    {
+     "t": "Avant de l’utiliser",
+     "s": "",
+     "h": "<div class=\"ra\"><p>Ce support est une aide à la consultation rapide destinée aux professionnels de santé qualifiés. Il ne remplace ni le jugement clinique, ni les protocoles locaux, ni l’avis d’un senior, ni le RCP officiel.</p><div class=\"box\"><b>Vérifiez toujours</b>Doses, dilutions et débits doivent être contrôlés selon les protocoles de votre hôpital et selon le poids, l’âge, la fonction rénale et hépatique, les allergies et les interactions du patient avant toute prescription.</div></div>"
+    }
+   ]
+  }
+ },
+ "ups": {
+  "assistant": {
+   "intro": "Un assistant IA privé pour les gardes que vous assurez seul : décrivez le cas et obtenez en quelques secondes l’ordre de prescription, les doses et les signaux d’alerte, à n’importe quelle heure de la nuit."
+  },
+  "chart": {
+   "intro": "Des observations d’urgence prêtes à l’emploi pour les motifs qui finissent le plus souvent devant le juge, plus des textes de sortie : quoi dire et quoi écrire pour que votre dossier vous protège."
+  },
+  "pediatric": {
+   "intro": "Les fiches adultes ne couvrent pas les enfants. Celui-ci, oui : doses au poids, volumes et conduite à tenir pour les urgences pédiatriques, sans calcul au lit du patient."
+  },
+  "winter": {
+   "intro": "Les cas qui explosent de décembre à février, prêts à suivre : infections respiratoires, exacerbations, chutes et plus encore, pour les mois les plus chargés de l’année."
+  }
+ }
+}

@@ -1,0 +1,103 @@
+{
+ "L": {
+  "back": "Terug",
+  "hello": "Je dienstbibliotheek",
+  "your_purchase": "Je aankoop",
+  "purchase_text": "Wat je hier ziet <b>is je product</b>: de 180 spoedkaarten en alle bonussen staan in deze app. Er wordt niets opgestuurd en je hebt geen aparte login nodig.",
+  "chip1": "100% digitaal",
+  "chip2": "Werkt op je telefoon",
+  "chip3": "Levenslang toegang",
+  "btn_main": "Open de kaarten",
+  "btn_save": "Bewaar op mijn telefoon",
+  "hero_kicker": "Klaar voor je volgende dienst",
+  "hero_title": "Je 180 spoedkaarten staan klaar",
+  "hero_btn": "Begin met lezen",
+  "plan_kicker": "De gids · hoofdstuk voor hoofdstuk",
+  "day_short": "DEEL",
+  "plan_continue": "Ga verder met deel {n}",
+  "plan_start": "Begin met hoe de kaarten werken",
+  "all_about": "",
+  "extras_kicker": "Extra’s",
+  "extras_title": "Dek de rest van je dienst af",
+  "extras_sub": "Voor de gevallen die de kaarten voor volwassenen niet dekken.",
+  "gifts_title": "Je bonussen",
+  "gifts_sub": "Snelle naslag voor de SEH",
+  "nav_home": "Home",
+  "nav_plan": "De gids",
+  "nav_gifts": "Bonussen",
+  "nav_shop": "Extra’s",
+  "nav_help": "Hulp",
+  "of_done": "van {n} gelezen",
+  "day": "Deel",
+  "read_first": "Lees dit eerst",
+  "read_of": "{a} van {b} gelezen",
+  "chapter": "Hoofdstuk",
+  "save_pdf": "Opslaan als pdf",
+  "shop_title": "Extra’s",
+  "shop_sub": "Elk is een eenmalige betaling en komt in je mail.",
+  "done": "Gelezen",
+  "mark_done": "Markeer als gelezen",
+  "next": "Volgende",
+  "sheet_q": "Toevoegen aan je gids?",
+  "one_payment": "Eenmalige betaling. Je krijgt het per mail.",
+  "buy": "Nu kopen",
+  "secure": "Veilig betalen · 30 dagen garantie",
+  "already": "Al gekocht? Zoek het in de mail waarmee je hebt betaald.",
+  "no_thanks": "Nee, bedankt",
+  "listen": "",
+  "audio_title": ""
+ },
+ "mods": {
+  "start": {
+   "t": "Begin hier",
+   "s": "2 minuten",
+   "items": [
+    {
+     "t": "Je aankoop",
+     "s": "Wat je hebt gekocht en waar het staat",
+     "h": "<div class=\"ra\"><p class=\"lead\">Alles wat je hebt gekocht staat in deze app. Zet de link bij je favorieten en kom terug wanneer je het nodig hebt: het is levenslang van jou.</p><h3>Wat erin zit</h3><ul class=\"ck\"><li><b>De hoofdgids</b>: de spoedkaarten voor volwassenen, één pagina per kaart, met middel, dosis, toedieningsweg, verdunning en de order al uitgeschreven.</li><li><b>Je bonussen</b>, in het tabblad Bonussen: doseringen op zak, scores, orderformulieren en meer, afhankelijk van je editie.</li><li><b>Opslaan als pdf</b>: elk boek kun je vanaf de eigen pagina opslaan of afdrukken.</li></ul><div class=\"box\"><b>Belangrijk</b>Dit is een 100% digitaal product. Er wordt niets naar je opgestuurd: wat je hier ziet, is wat je hebt gekocht.</div></div>"
+    },
+    {
+     "t": "Zo gebruik je het tijdens je dienst",
+     "s": "De snelste manier om een kaart te vinden",
+     "h": "<div class=\"ra\"><p class=\"lead\">De gids is gemaakt om aan het bed te gebruiken, niet om van voor naar achter te lezen.</p><ul><li><b>Voor je dienst:</b> lees het eerste hoofdstuk één keer, zodat je weet hoe een kaart is opgebouwd.</li><li><b>Tijdens je dienst:</b> open de gids, ga naar het hoofdstuk van het orgaansysteem dat je nodig hebt en volg de kaart in de volgorde waarin hij is geschreven.</li><li><b>Voor scores en doseringen:</b> gebruik de bonussen, elk onderdeel op een eigen pagina.</li><li><b>Grotere tekst:</b> tik bovenaan op elk scherm op <b>Aa</b>.</li></ul><div class=\"box\"><b>Altijd</b>Controleer elke dosis aan de hand van je lokale protocol, de patiënt voor je en de productinformatie (SmPC). De kaarten ondersteunen je klinische oordeel; ze vervangen het niet.</div></div>"
+    },
+    {
+     "t": "Zet de app op je telefoon",
+     "s": "Altijd één tik verwijderd",
+     "h": "<div class=\"ra\"><p class=\"lead\">Bewaar hem als app en je hebt hem altijd bij de hand, zonder de mail te zoeken.</p><h3>iPhone (Safari)</h3><ul><li>Tik op de deelknop (het vierkantje met de pijl omhoog).</li><li>Kies “Zet op beginscherm”.</li><li>Tik op “Voeg toe”.</li></ul><h3>Android (Chrome)</h3><ul><li>Tik op de drie puntjes rechtsboven.</li><li>Kies “Toevoegen aan startscherm” of “App installeren”.</li><li>Bevestig.</li></ul><p>Klaar: een icoon op je telefoon opent direct je gids.</p></div>"
+    }
+   ]
+  },
+  "help": {
+   "t": "Hulp",
+   "s": "Veelgestelde vragen",
+   "items": [
+    {
+     "t": "Veelgestelde vragen",
+     "s": "",
+     "h": "<div class=\"ra\"><h3>Wordt er iets naar me opgestuurd?</h3><p>Nee. Het is een 100% digitaal product: alles staat in deze app.</p><h3>Werkt het offline?</h3><p>Open elk boek één keer met bereik en sla de boeken die je het meest gebruikt vanaf hun pagina op als pdf.</p><h3>Gaat het ook over kinderen?</h3><p>Nee. De hoofdgids is voor volwassenen. Pediatrische doseringen zitten in een aparte extra.</p><h3>Ik heb een extra gekocht. Waar vind ik die?</h3><p>Die komt binnen op het mailadres waarmee je hebt betaald. Zie je hem niet, kijk dan in je spam en reclame.</p><h3>Kan ik mijn geld terugkrijgen?</h3><p>Ja. Je hebt 30 dagen garantie: beantwoord je aankoopmail en we betalen je terug, zonder vragen.</p></div>"
+    },
+    {
+     "t": "Voordat je het gebruikt",
+     "s": "",
+     "h": "<div class=\"ra\"><p>Dit materiaal is een snelle naslaghulp voor bevoegde zorgprofessionals. Het vervangt geen klinisch oordeel, lokale protocollen, overleg met een supervisor of de officiële productinformatie.</p><div class=\"box\"><b>Controleer altijd</b>Doseringen, verdunningen en inloopsnelheden moet je toetsen aan de protocollen van je ziekenhuis en aan gewicht, leeftijd, nier- en leverfunctie, allergieën en interacties van de patiënt, voordat je een order geeft.</div></div>"
+    }
+   ]
+  }
+ },
+ "ups": {
+  "assistant": {
+   "intro": "Een privé-AI-assistent voor de diensten die je alleen draait: beschrijf de casus en krijg binnen seconden de ordervolgorde, doseringen en alarmsignalen, op elk uur van de nacht."
+  },
+  "chart": {
+   "intro": "Kant-en-klare SEH-verslagen voor de klachten die het vaakst bij de rechter eindigen, plus ontslagteksten: wat je zegt en wat je opschrijft zodat je dossier jou beschermt."
+  },
+  "pediatric": {
+   "intro": "De kaarten voor volwassenen dekken geen kinderen. Dit wel: doseringen op gewicht, volumes en de volgorde voor spoedsituaties bij kinderen, zonder rekenwerk aan het bed."
+  },
+  "winter": {
+   "intro": "De gevallen die van december tot februari pieken, klaar om te volgen: luchtweginfecties, exacerbaties, valpartijen en meer, voor de drukste maanden van het jaar."
+  }
+ }
+}

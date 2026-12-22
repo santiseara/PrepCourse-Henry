@@ -1,0 +1,103 @@
+{
+ "L": {
+  "back": "Back",
+  "hello": "Your shift library",
+  "your_purchase": "Your purchase",
+  "purchase_text": "What you are looking at <b>is your product</b>: the 180 emergency cards and every bonus are inside this app. Nothing is shipped and there is no separate login.",
+  "chip1": "100% digital",
+  "chip2": "Works on your phone",
+  "chip3": "Lifetime access",
+  "btn_main": "Open the cards",
+  "btn_save": "Save to my phone",
+  "hero_kicker": "Ready for your next shift",
+  "hero_title": "Your 180 cards are here",
+  "hero_btn": "Start reading",
+  "plan_kicker": "The guide · chapter by chapter",
+  "day_short": "PART",
+  "plan_continue": "Continue with part {n}",
+  "plan_start": "Start with how the cards work",
+  "all_about": "",
+  "extras_kicker": "Add-ons",
+  "extras_title": "Cover the rest of the shift",
+  "extras_sub": "For the cases the adult cards don't cover.",
+  "gifts_title": "Your bonuses",
+  "gifts_sub": "Quick references for the department",
+  "nav_home": "Home",
+  "nav_plan": "The guide",
+  "nav_gifts": "Bonuses",
+  "nav_shop": "Add-ons",
+  "nav_help": "Help",
+  "of_done": "of {n} read",
+  "day": "Part",
+  "read_first": "Read this first",
+  "read_of": "{a} of {b} read",
+  "chapter": "Chapter",
+  "save_pdf": "Save as PDF",
+  "shop_title": "Add-ons",
+  "shop_sub": "Each one is a single payment and arrives in your email.",
+  "done": "Read",
+  "mark_done": "Mark as read",
+  "next": "Next",
+  "sheet_q": "Add it to your guide?",
+  "one_payment": "One payment. It arrives in your email.",
+  "buy": "Buy now",
+  "secure": "Secure payment · 30-day guarantee",
+  "already": "Already bought it? Look for it in the email you paid with.",
+  "no_thanks": "No thanks",
+  "listen": "",
+  "audio_title": ""
+ },
+ "mods": {
+  "start": {
+   "t": "Start here",
+   "s": "2 minutes",
+   "items": [
+    {
+     "t": "Your purchase",
+     "s": "What you bought and where it is",
+     "h": "<div class=\"ra\"><p class=\"lead\">Everything you bought is in this app. Bookmark the link and come back whenever you need it: it is yours for life.</p><h3>What's inside</h3><ul class=\"ck\"><li><b>The main guide</b>: the adult emergency cards, one page each, with the drug, dose, route, dilution and the order already written.</li><li><b>Your bonuses</b>, in the Bonuses tab: pocket doses, scores, order sheets and more, depending on your edition.</li><li><b>Save as PDF</b>: any book can be saved or printed from its page.</li></ul><div class=\"box\"><b>Important</b>This is a 100% digital product. Nothing is mailed to you: what you see here is what you bought.</div></div>"
+    },
+    {
+     "t": "How to use it on shift",
+     "s": "The fastest way to find a card",
+     "h": "<div class=\"ra\"><p class=\"lead\">The guide is built to be used at the bedside, not read cover to cover.</p><ul><li><b>Before your shift:</b> read the first chapter once, so you know how a card is laid out.</li><li><b>On shift:</b> open the guide, go to the chapter of the system you need and follow the card in the order it is written.</li><li><b>For scores and doses:</b> use the bonuses, each item on its own page.</li><li><b>Bigger text:</b> tap <b>Aa</b> at the top of any screen.</li></ul><div class=\"box\"><b>Always</b>Check every dose against your local protocol, the patient in front of you and the product information. The cards support your judgement; they do not replace it.</div></div>"
+    },
+    {
+     "t": "Save the app to your phone",
+     "s": "One tap away",
+     "h": "<div class=\"ra\"><p class=\"lead\">Save it like an app and it is always at hand, without looking for the email.</p><h3>iPhone (Safari)</h3><ul><li>Tap the share button (the square with the arrow pointing up).</li><li>Choose “Add to Home Screen”.</li><li>Tap “Add”.</li></ul><h3>Android (Chrome)</h3><ul><li>Tap the three dots at the top right.</li><li>Choose “Add to Home screen” or “Install app”.</li><li>Confirm.</li></ul><p>Done: an icon on your phone opens your guide directly.</p></div>"
+    }
+   ]
+  },
+  "help": {
+   "t": "Help",
+   "s": "Frequently asked questions",
+   "items": [
+    {
+     "t": "Frequently asked questions",
+     "s": "",
+     "h": "<div class=\"ra\"><h3>Will anything be shipped to me?</h3><p>No. It is a 100% digital product: everything is in this app.</p><h3>Does it work offline?</h3><p>Open each book once with signal and save the ones you use most as PDF from their page.</p><h3>Does it cover children?</h3><p>No. The main guide is for adults. Pediatric doses are in a separate add-on.</p><h3>I bought an add-on. Where is it?</h3><p>It arrives at the email you paid with. If you can't see it, check spam and promotions.</p><h3>Can I get a refund?</h3><p>Yes. You have a 30-day guarantee: reply to your purchase email and we refund you, no questions asked.</p></div>"
+    },
+    {
+     "t": "Before you use it",
+     "s": "",
+     "h": "<div class=\"ra\"><p>This material is a quick-reference aid for qualified healthcare professionals. It does not replace clinical judgement, local protocols, senior advice or the official product information.</p><div class=\"box\"><b>Always verify</b>Doses, dilutions and rates must be checked against your hospital's protocols and the patient's weight, age, kidney and liver function, allergies and interactions before any order is given.</div></div>"
+    }
+   ]
+  }
+ },
+ "ups": {
+  "assistant": {
+   "intro": "A private AI assistant for the shifts you cover alone: describe the case and get the order sequence, doses and red flags in seconds, any time of night."
+  },
+  "chart": {
+   "intro": "Ready-made ED notes for the complaints that most often end up in court, plus discharge scripts: what to say and what to write so your chart protects you."
+  },
+  "pediatric": {
+   "intro": "The adult cards do not cover children. This does: weight-based doses, volumes and the order to follow for pediatric emergencies, with no maths at the bedside."
+  },
+  "winter": {
+   "intro": "The cases that surge from December to February, ready to follow: respiratory infections, exacerbations, falls and more, for the busiest months of the year."
+  }
+ }
+}

@@ -12,6 +12,8 @@ U={}
 for u in P['ups']:
     pid=u['url'].split('p=')[1]; U[pid]=dict(t=u['t'],i=corto(u['intro']),img=u['img'],p=u['p'],c=u['c'])
 css=open(os.path.dirname(os.path.abspath(__file__))+'/checkout_css.txt').read().replace('\\\\2713','\\2713')
+if P.get('theme')=='em':
+    for a,b in {'#9b2c4a':'#1f6f8b','#5a1229':'#0f2f44','#f9eef1':'#eaf3f7','#ecdcd5':'#d6e3ea','rgba(90,18,41':'rgba(15,47,68'}.items(): css=css.replace(a,b)
 if P.get('theme')=='vp':
     for a,b in {'#9b2c4a':'#9a6417','#5a1229':'#3d2a12','#f9eef1':'#f7eedd','#ecdcd5':'#e9dcc4','rgba(90,18,41':'rgba(61,42,18'}.items(): css=css.replace(a,b)
 html=('<div id="ra-up" style="display:none"></div>\n'+css+'''

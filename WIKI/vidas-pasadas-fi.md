@@ -20,7 +20,8 @@
 - ✅ Lahja 1 en audio (9:48), enlazada en la tienda y en la app.
 - ✅ 10 ads (6 videos + 4 fotos) en Drive *Test de vida pasada / ADS FINLANDIA* y en `anuncios/`.
 - ✅ **VSL `vsl/VSL-EDELLINEN-ELAMASI.mp4`** (15:28, 166 MB, Avatar IV 720p). Control: labios 0 cuadros en 17 puntos, voz 0 ms, subtítulos 11/14 (los otros 3 son cifras o cortes del transcriptor). La oferta («Tämän videon alla on painike») arranca a los **810,0 s**.
-- Falta (de Santiago): subir el VSL a Panda y pasar el embed; cobro, pixel y dominio.
+- ✅ Embed de Panda (`4c6b9e43…`) pegado el 22/12: la oferta sigue tapada a los 809 s y se abre a los 810. El audio de Panda coincide con el VSL local.
+- Falta (de Santiago): cobro, pixel y dominio.
 
 ## Lo aprendido
 - **App: palabras cortadas.** El PDF parte palabras al final del renglón («si - nulle») y la app las copiaba así. `unir_guiones.py <tienda> <fuentes.py>` las recompone contra el texto fuente, antes de `generar.py`. La app noruega publicada tiene el mismo defecto («skyl - des»).
@@ -28,6 +29,7 @@
 - **Drive web:** un input propio acumula los archivos (un `file_upload` por archivo) y un solo `DataTransfer` sube los 6 juntos.
 - **HeyGen** abre con el último avatar usado, aunque sea de otra sesión: verificar que diga Elias Varela.
 - **Pestaña dormida** («zero size 0x0»): abrir otra y cerrar la vieja.
+- **Pegar el embed:** el quiz publicado usa las imágenes alojadas en la tienda (47 KB; el archivo local pesa 108 KB). Cambiar sólo el `<template id="vsl-template">` y `SEGUNDOS_OFERTA` en el editor, sin repegar todo. `build_idioma.py` quiere el `<iframe>` sin el `<div>` de afuera.
 - `localStorage` del panel puede estar lleno: usar `sessionStorage`.
 
 ## Preguntas abiertas

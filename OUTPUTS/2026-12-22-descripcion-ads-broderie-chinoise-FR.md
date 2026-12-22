@@ -37,3 +37,42 @@ Con Luana Moretti aprendés paso a paso, en video y a tu ritmo:
 
 👉 Tocá «Más información», respondé unas preguntas y recibí tu plan personalizado.
 ```
+
+# Opción 2 (más corta, ángulo «momento para mí»)
+
+Título 2:
+```
+Ta première broderie chinoise
+```
+
+Descripción 2:
+```
+🌸 Une aiguille, du fil de soie et un moment rien qu'à toi.
+
+La broderie chinoise a l'air compliquée… jusqu'à ce qu'on te montre comment faire, point par point.
+
+✅ Tu pars de zéro, sans aucune expérience
+✅ Des cours en vidéo et des modèles à suivre, à ton rythme
+✅ Des tableaux, des coussins et des éventails à garder, à offrir ou à vendre
+
+🎁 5 bonus inclus + accès à vie, avec une garantie de 7 jours.
+
+👉 Clique sur « En savoir plus » et découvre le plan fait pour toi.
+```
+
+Traducción 2:
+```
+Tu primer bordado chino
+
+🌸 Una aguja, hilo de seda y un momento sólo para vos.
+
+El bordado chino parece complicado… hasta que te muestran cómo se hace, punto por punto.
+
+✅ Empezás de cero, sin ninguna experiencia
+✅ Clases en video y modelos para seguir, a tu ritmo
+✅ Cuadros, almohadones y abanicos para quedarte, regalar o vender
+
+🎁 5 bonos incluidos + acceso de por vida, con garantía de 7 días.
+
+👉 Tocá «Más información» y descubrí el plan hecho para vos.
+```

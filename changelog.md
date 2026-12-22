@@ -1,7 +1,8 @@
 ## 2026-12-22 — Retrato del Amor en finlandés
 - Tienda `rakkauden-muotokuva` (16,90 € / US$ 17,90), Martta Jokinen: quiz con 2 videos, 8 productos, checkout con banner y cabeceras, embudo de 8 TSL activo y app `rakkauden-muotokuva-app`. 10 ads RETRATO-FI-01 a 10 en Drive ADS FINLANDES. Guiones, voces del quiz y descripción en OUTPUTS. WIKI `retrato-del-amor.md` (sección 🇫🇮, con lo del disco lleno e iCloud), `app-de-entrega-area-impul.md`, index.
 
-## 2026-12-22 · Bordado chino en francés: quiz
+## 2026-12-22 · Bordado chino en francés: quiz y tienda
+- Tienda `la-broderie-chinoise` publicada a 16,90 € / US$ 17,90.
 - Nueva `WIKI/broderie-chinoise-fr.md` e índice; scripts en `OUTPUTS/scripts-quiz/broderie-chinoise-fr/`. RAW: nada procesado.
 
 ## 2026-12-22 — Vidas Pasadas en finlandés

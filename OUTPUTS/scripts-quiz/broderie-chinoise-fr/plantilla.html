@@ -16,9 +16,10 @@
 (function(){
 /* ====== LO QUE SE CAMBIA ====== */
 var CONFIG={
+  RULETA:false,                  // true recién cuando exista un checkout que cobre PRECIO_SALIDA
   CHECKOUT:'/checkout',          // botón final
   CHECKOUT_SALIDA:'/checkout',   // botón de la ruleta: poner acá el checkout que cobra PRECIO_SALIDA
-  PRECIO:'15,90 €',
+  PRECIO:'16,90 €',
   TACHADO:'79 €',
   PRECIO_SALIDA:'11,90 €',       // 85 % menos que TACHADO
   INGRESO:'530 €'                // R$ 3.240 al cambio del 22/12/2026
@@ -144,7 +145,7 @@ function vivaOferta(){
 var armada=false,vista=false,K='bc_exit_shown';
 try{vista=sessionStorage.getItem(K)==='1';}catch(e){}
 function armarSalida(){
- if(armada||vista)return;armada=true;
+ if(!CONFIG.RULETA||armada||vista)return;armada=true;
  try{history.pushState({bcSalida:true},'',location.href);}catch(e){}
  document.addEventListener('mouseout',function(e){if(e.relatedTarget===null&&e.clientY<=8)abrir();});
  window.addEventListener('popstate',abrir);

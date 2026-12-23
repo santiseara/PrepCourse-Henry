@@ -10,13 +10,14 @@ Pedido: landing y quiz, filtros de siempre. La Biblioteca frenó durante el cont
 - **Mentsd Meg A Házasságod** (HU, 1417746858099240): 34, 9 días, 5 990 Ft, 13 de 30 en video.
 - **Aprende en Casa** (HU, 173050994351767): 46, 4 días, dos VSL (recuperar al ex 23 + instintos masculinos 23).
 
-## Falta contar
-- Biblia Etíope 88 libros (HU/IL, 1262073180329975), US$ 19,99.
-- Fichas de enfermería (HU/IL, Anna Marin 239719255900204), US$ 27.
-- Agencia de detectives (HU 1457605547443749, IL 1427814373757605).
-- Resto de la lista: `caza-hu-fr-il-2026-12-23/pag2.tsv`.
+## Contadas a las 17:50, cuando aflojó el freno
+- **Fichas de enfermería** (239719255900204): 87, todas en video, 11 días, 12 idiomas (11 HU, 7 IL). Creativos buenos y variados: enfermeras a cámara y POV con las fichas. US$ 27.
+- **Biblia Etíope** (1262073180329975): 111 de los 186 anuncios bajados de la página, 6 días, 4 HU y 4 IL. Creativos: un solo molde (tapa del libro + fondo), no pasa la regla de creativos.
+- **Detectives** (1457605547443749): 51 en HU, 7 días; IL 5. Creativos: sobre todo láminas del producto.
 
 ## Afuera
 - Ya hechas o mostradas: Quadro Studio / luach-studio, elozoeletedterkepe y vp-hu (Vidas Pasadas), Nombre Maître (31), Fiches Photo Pro (molde Photzy), Elevify, Önellátó (Habilidades Perdidas), medivex.co.il.
 - Marca personal: Plan Cœur (130). Físicos: Âme Cristal, Velvionna.
 - Menos de 30: Petit Nuage (27), Huile Japonaise (26, 6 días), Le Kit Vagal, Esprit en Paix (6).
+- Botanica Natural (597899313417212, 230, 58 HU): 550 recetas de cosmética, mismo producto que The Beauty Crafts (9/12).
+- kriah-47 (1442943268906596, 79 en la página): test del ángel de la guarda, ya mandado.

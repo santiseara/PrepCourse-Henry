@@ -1,3 +1,6 @@
+## 2026-12-23 — Vidas Pasadas en japonés
+- Tienda `anata-no-zensei` (2.880 ¥ / US$ 17,90), 瀬川宗一: quiz, 8 productos, checkout con banner y cabeceras, embudo de 8 TSL activo y app `anata-no-zensei-app`. 10 ads VP-JP-01 a 10 en Drive ADS JAPON y VSL de 18:46. Guiones y descripción en OUTPUTS. WIKI `vidas-pasadas-jp.md` (nueva), `app-de-entrega-area-impul.md`, index. Scripts en `vidas-pasadas/ads-jp-1223/` y `ebooks-jp/`. RAW: nada procesado.
+
 ## 2026-12-23 — Retrato del Amor en japonés
 - Tienda `ai-no-shozoga` (2.900 ¥ / US$ 17,90), 川瀬まり: quiz con 2 voces, 8 productos, checkout con banner y cabeceras, embudo de 8 TSL activo y app `ai-no-shozoga-app`. 10 ads RETRATO-JA-01 a 10 en Drive ADS JAPONES. Guiones y descripción en OUTPUTS. WIKI `retrato-del-amor.md` (sección 🇯🇵, con lo de la cara bloqueada en HeyGen), `app-de-entrega-area-impul.md`, index. Scripts en `retrato-amor/ja/`, `libro_ja.py`. RAW: nada procesado.
 

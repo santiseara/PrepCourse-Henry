@@ -1,5 +1,5 @@
 # Vidas Pasadas EN / HU / PL: traduce el quiz argentino SIN tocar diseño ni lógica (mismo método que fr/build_fr.py).
-# Uso: python3 build_idioma.py en|hu|pl|de|pt|cs|uk|bg|sk|no|fi [iframe.txt] [segundos_oferta]
+# Uso: python3 build_idioma.py en|hu|pl|de|pt|cs|uk|bg|sk|no|fi|ja [iframe.txt] [segundos_oferta]
 import sys, os, re
 L = sys.argv[1]
 SRC = os.path.expanduser('~/Desktop/Vidas Pasadas/landing/quiz-vidas-pasadas.html')
@@ -13,7 +13,8 @@ OUT = os.path.expanduser({'en': '~/Desktop/Vidas Pasadas/ingles/landing/quiz-pas
                           'bg': '~/Desktop/Vidas Pasadas/bulgaro/landing/quiz-minali-zhivoti.html',
                           'sk': '~/Desktop/Vidas Pasadas/eslovaco/landing/quiz-tvoj-minuly-zivot.html',
                           'no': '~/Desktop/Vidas Pasadas/noruego/landing/quiz-ditt-tidligere-liv.html',
-                          'fi': '~/Desktop/Vidas Pasadas/finlandes/landing/quiz-edellinen-elamasi.html'}[L])
+                          'fi': '~/Desktop/Vidas Pasadas/finlandes/landing/quiz-edellinen-elamasi.html',
+                          'ja': '~/Desktop/Vidas Pasadas/japones/landing/quiz-anata-no-zensei.html'}[L])
 s = open(SRC, encoding='utf-8').read()
 SEG = sys.argv[3] if len(sys.argv) > 3 else '0'
 K = [  # claves en castellano (orden fijo)
@@ -785,18 +786,113 @@ T['fi'] = [
  "'Tämä testi on tarkoitettu viihteeksi ja henkilökohtaiseen pohdintaan. Se ei korvaa lääketieteellistä, psykologista tai taloudellista neuvontaa.'",
  "E.nombre = E.nombre || 'Anna';",
 ]
+T['ja'] = [
+ '<html lang="ja">',
+ '<title>前世診断 — 無料テスト</title>',
+ '>お問い合わせ</a>', '>プライバシーポリシー</a>', '>利用規約</a>', '>リーディングを受け取る</a>',
+ '<template id="vsl-template"></template>',
+ "MARCA          : 'あなたの前世'", "EMPRESA        : 'あなたの前世'",
+ 'PRECIO         : 2880,',
+ 'PRECIO_TACHADO : 54300,         /* stack del VSL JP: 39.800 + 4.300 + 5.900 + 4.300 = 54.300 · ¥2.880 */',
+ 'SEGUNDOS_OFERTA: ' + SEG + ',           /* = el 7:30 del VSL argentino, misma frase en el VSL japonés */',
+ "function pesos(n){ return '¥' + n.toLocaleString('ja-JP'); }",
+ "var ahorro = CONFIG.PRECIO_TACHADO - CONFIG.PRECIO;",
+ "var f  = E.anio + '年' + (E.mes + 1) + '月' + E.dia + '日';",
+ "['1月','2月','3月','4月','5月','6月','7月','8月','9月','10月','11月','12月']",
+ 'data-back>← 戻る</button>', "'ステップ ' + paso + ' / ' + TOTAL_PREG",
+ '<span class="badge">無料テスト</span>',
+ '<b>前世</b>のあなたは、<br><em>誰だった</em>のでしょうか',
+ '7つの簡単な質問に答えるだけ。あなたの<strong>数字</strong>が、前世のあなたと、いま起きていることの理由を映し出します。',
+ '<p class="sosTxt">あなたは：</p>', '<div class="lb">女性</div>', '<div class="lb">男性</div>',
+ '⏱ 2分以内で完了 · 🔒 完全匿名',
+ "var est = { 0:'冬', 3:'春', 6:'夏', 9:'秋' };",
+ "var lbl = { 0:'1月〜3月', 3:'4月〜6月', 6:'7月〜9月', 9:'10月〜12月' };",
+ "titulo('生まれたのは<em>何月</em>ですか？')", "titulo('では、<em>何日</em>ですか？')",
+ "titulo('生まれたのは<em>何年代</em>ですか？')", "titulo('では、<em>何年</em>ですか？')",
+ "g('既婚・パートナーがいる','既婚・パートナーがいる')", "g('離婚・別居','離婚・別居')", "g('死別','死別')", "g('独身','独身')",
+ "titulo('<em>現在</em>の状況は？')",
+ "[['💰','お金'], ['❤️','恋愛・愛情'], ['🌿','健康'], ['🧘','心の平穏と幸せ']]",
+ "titulo('いつも同じところで<em>止まってしまう</em>と感じるのは？')",
+ "['🌀','最後の最後でだめになる']", "['⚡','思わぬことが起きる']", "['🤝','ほかの人のものになってしまう']",
+ "g('自分でブレーキをかけてしまう','自分でブレーキをかけてしまう')",
+ "titulo('何かが<em>うまくいきそう</em>なとき、どうなることが多いですか？')",
+ "titulo('あなたの<em>下のお名前</em>は？')",
+ 'リーディングは、お名前と生年月日だけで作られます。<br>ひらがなで入力してください。',
+ 'placeholder="例：はなこ"', '>タップして進む</button>',
+ "回答を分析しています：",
+ '生年月日の数字を計算しています', '数字とお名前を照らし合わせています', '繰り返されるパターンを探しています', '前世の記録を開いています',
+ '<div class="resKick">前世リーディング</div>',
+ '<i>運命数</i>', '<i>誕生日数</i>', '<i>カルマ数</i>',
+ '3つの数字のうち、2つはもう見えています。3つめ、前世から持ち越した数字は、リーディングの中で明かされます。',
+ 'あなたの借りは、もう見つかっています',
+ "'<h3 class=\"ofTit\">' + esc(E.nombre) + 'さんの<br><em>カルマ清算の儀式</em></h3>'",
+ "<b>カルマ清算の儀式</b>：瀬川宗一と一緒に、借りが残された前世を一歩ずつ見つけ、ひとつずつ清算していきます。' + val(39800)",
+ "<b>前世の地図</b>：あなたのカルマ数、前世での名前、借りがいつも同じところ（' + esc(areaTxt()) + '）に戻ってくる理由、そしてその清算のしかた。'",
+ "<b>特典1 · はじめの夜のやすらぎ</b>：今夜、眠る前にすぐ聴ける音声。' + val(4300)",
+ "<b>特典2 · カルマの縁の地図</b>：家族の中で、あなたと一緒に古い借りを背負っているのは誰か。' + val(5900)",
+ "<b>特典3 · 力が高まる日のカレンダー</b>：あなたの生年月日から計算した、一年分のカレンダー。' + val(4300)",
+ '<div class="kk">地図の中には</div>', '<h4>前世のあなたの肖像</h4>',
+ '前世での名前とともに、地図の中で明かされます',
+ "'<div class=\"vtot\">合計：<s>'",
+ "'<span class=\"ahorro\">' + pesos(ahorro) + ' お得 · ' + off + '% OFF</span>'",
+ "'<div class=\"cuotas\"><b>お支払いは一回だけ</b> · 外での夕食より手頃です</div>'",
+ '>カルマ清算の儀式を受け取る</a>',
+ '<span>⚡ 音声はすぐに</span><span>🔒 安全なお支払い</span><span>↩️ 30日間返金保証</span>',
+ 'font-size="12" letter-spacing="1" fill="url(#sg)">日間</text>', 'fill="#A99CC4">返金保証</text>',
+ '<p><b>握手のようなお約束。</b><b>30日</b>のあいだに、いつでも「自分には合わない」と感じたら、ご連絡ください。全額お返しします。理由はお聞きしません。3つの特典は、そのままお持ちください。</p>',
+ "'お支払いは一回のみ · 定期購入ではありません · 音声はすぐに、地図は24時間以内にメールで届きます</p>'",
+ "(n ? pesos(n) + ' 相当' : '含まれています')",
+ "['お金','愛情','健康','心の平穏']",
+ "'<div class=\"tag\">あなたのリーディング動画</div>'",
+ "'<p>動画はまもなく表示されます。</p>'",
+ "av.innerHTML = '';",
+ "'. All rights reserved.<br>'",
+ "'このテストは、娯楽と自己理解を目的としたものです。医療、心理、金融に関する専門的な助言に代わるものではありません。'",
+ "E.nombre = E.nombre || 'はなこ';",
+]
 assert len(K) == len(T[L]), (len(K), len(T[L]))
 falta = [a[:90] for a in K if a not in s]
 assert not falta, 'NO ESTÁN: ' + repr(falta)
 for a, b in zip(K, T[L]):
     s = s.replace(a, b)
+if L == 'ja':   # ajustes propios del japonés: fuente, imágenes con gente japonesa, nombre en hiragana, IME y año con era
+    import base64
+    IMGJ = os.path.expanduser('~/Desktop/Vidas Pasadas/japones/.taller/img/')
+    for k, f in (('hero', 'hero'), ('retratoF', 'retF'), ('retratoM', 'retM')):
+        b = base64.b64encode(open(IMGJ + f + '.webp', 'rb').read()).decode()
+        s, n = re.subn(r"(" + k + r"\s*: 'data:image/webp;base64,)[^']+", lambda m: m.group(1) + b, s); assert n == 1, k
+    def uno(a, b):
+        global s
+        assert a in s, a
+        s = s.replace(a, b)
+    uno("nom.value.trim().length < 2", "nom.value.trim().length < 1")
+    uno("if (e.key === 'Enter' && !go.disabled) go.click();", "if (e.key === 'Enter' && !e.isComposing && e.keyCode !== 229 && !go.disabled) go.click();")
+    uno("esc(E.nombre.toUpperCase())", "esc(E.nombre) + 'さん'")
+    uno("' + esc(E.nombre) + '…</p>'", "' + esc(E.nombre) + 'さん</p>'")
+    uno("data-dec=\"' + y + '\">' + y + '</button>'", "data-dec=\"' + y + '\">' + y + '年代</button>'")
+    uno("data-dia=\"' + k + '\">' + k + '</button>'", "data-dia=\"' + k + '\">' + k + '</button>'")
+    uno("data-anio=\"' + yy + '\">' + yy + '</button>'", "data-anio=\"' + yy + '\">' + yy + '<small>' + era(yy) + '</small></button>'")
+    uno("function titulo(t){", "function era(y){ return y < 1989 ? '昭和' + (y - 1925) : y < 2019 ? '平成' + (y - 1988) : '令和' + (y - 2018); }\nfunction titulo(t){")
+    css = """<style>
+:root{--jpS:'Hiragino Mincho ProN','Yu Mincho','Noto Serif JP',serif;--jpG:'Hiragino Sans','Hiragino Kaku Gothic ProN','Yu Gothic','Noto Sans JP',sans-serif}
+body,button,input{font-family:var(--jpG)!important;line-break:strict;overflow-wrap:anywhere}
+h1,h2,h3,h4,.h1,.q,.ofTit,.resName{font-family:var(--jpS)!important;word-break:auto-phrase;text-wrap:balance;letter-spacing:.01em}
+em,i{font-style:normal!important}
+p,li span{word-break:auto-phrase}
+.tile{flex-direction:column;white-space:nowrap}
+.tile[data-dec]{font-size:.88rem;padding-left:2px;padding-right:2px}
+.gar p{word-break:normal}
+.tile small{display:block;font-size:.62em;opacity:.62;font-weight:500;margin-top:2px}
+</style>
+</head>"""
+    assert s.count('</head>') == 1; s = s.replace('</head>', css)
 if len(sys.argv) > 2 and sys.argv[2] != '-':
     ifr = open(sys.argv[2], encoding='utf-8').read().strip()
     assert ifr.startswith('<iframe') and ifr.endswith('</iframe>')
     s = s.replace('<template id="vsl-template"></template>', '<template id="vsl-template">' + ifr + '</template>')
 vis = re.sub(r'data:[^"\')]+', '', s)
 vis = re.sub(r'/\*.*?\*/', '', vis, flags=re.S)
-for w in ['Volver', 'Paso ', 'naciste' if L != 'pt' else 'zzz', 'Ritual de Saldo' if L != 'pt' else 'zzz', 'cuotas de', 'Regalo ', 'Mapa de', 'Tocá', 'Escribí', 'Mercado Pago', 'GRATIS' if L != 'no' else 'TEST GRATIS', ' vos ', 'Elías' if L in ('hu', 'pt', 'uk', 'bg', 'sk', 'no', 'fi') else 'zzz']:
+for w in ['Volver', 'Paso ', 'naciste' if L != 'pt' else 'zzz', 'Ritual de Saldo' if L != 'pt' else 'zzz', 'cuotas de', 'Regalo ', 'Mapa de', 'Tocá', 'Escribí', 'Mercado Pago', 'GRATIS' if L != 'no' else 'TEST GRATIS', ' vos ', 'Elías' if L in ('hu', 'pt', 'uk', 'bg', 'sk', 'no', 'fi', 'ja') else 'zzz']:
     assert w not in vis, 'QUEDÓ: ' + w
 os.makedirs(os.path.dirname(OUT), exist_ok=True)
 open(OUT, 'w', encoding='utf-8').write(s)

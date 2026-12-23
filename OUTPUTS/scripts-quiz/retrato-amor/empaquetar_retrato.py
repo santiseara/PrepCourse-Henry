@@ -60,6 +60,6 @@ k = d.count('<script>\n/* ===== CONFIG'); assert k == 1, k
 d = d.replace('<script>\n/* ===== CONFIG', pre + '<script>\n/* ===== CONFIG', 1)
 open(OUT, 'w', encoding='utf-8').write(d)
 mb = len(d.encode()) / 1024 / 1024
-faltan = [k for k, v in list(IMG_D.items()) + list(VID.items()) if not v.startswith('http')]
+faltan = [k for k, v in list(IMG_D.items()) + list(VID.items()) if not v.startswith(('http','data:'))]
 print(f'OK {OUT} {mb:.2f} MB (tope 1,5) · URLs de Recursos faltantes: {len(faltan)} de {len(IMG_D) + len(VID)}')
 assert mb < float(os.environ.get('TOPE', '1.5'))

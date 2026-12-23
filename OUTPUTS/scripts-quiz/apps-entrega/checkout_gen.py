@@ -4,7 +4,7 @@ B=os.path.expanduser('~/Desktop/apps-entrega/')
 P=json.load(open(B+'packs/'+sys.argv[1]+'.json')); L=P['L']
 def corto(t):
     t=re.sub(r'\s+',' ',t).strip(); out=''
-    for s in re.split(r'(?<=[.!?])\s+',t):
+    for s in re.split(r'(?<=[.!?])\s+|(?<=。)',t):
         if len(out)+len(s)>230 and out: break
         out+=(' ' if out else '')+s
     return out[:260]

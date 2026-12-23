@@ -3,11 +3,13 @@ import sys, json, difflib, unicodedata, re
 from faster_whisper import WhisperModel
 LG=sys.argv[1]; V=f'{LG}/voz'
 def norm(s):
+    if LG=='ja': return re.sub(r'[^\w]|_','',s)   # japonés: el guion viene partido en 文節 con espacios
     if LG in ('uk','bg'): return re.sub(r'[^\w]|_','',s.lower().replace('ʼ','').replace("'",'').replace('’',''))   # cirílico: no pasar a ascii
     return re.sub(r'[^a-z0-9]','',unicodedata.normalize('NFD',s.lower()).encode('ascii','ignore').decode())
-m=WhisperModel('medium' if LG in ('pl','pt','cs','uk','bg','no','fi') else 'small',device='cpu',compute_type='int8')
-PRECIO={'fi':(['kuusitoista','euroa','ja','yhdeksänkymmentä','senttiä.'],'16,90 €.'),'en':(['seventeen','dollars','and','ninety','cents.'],'$17.90.'),'hu':(['ötezer-kilencszázkilencven','forintot.'],'5990 Ft-ot.'),'de':(['siebzehn','Euro','neunzig.'],'17,90 €.'),'it':(['diciassette','euro','e','novanta.'],'17,90 €.'),'pt':(['quinze','euros','e','noventa','cêntimos.'],'15,90 €.'),'cs':(['čtyři','sta','devět','korun.'],'409 Kč.'),'uk':(['сімсот','девʼяносто','девʼять','гривень.'],'799 грн.'),'bg':(['шестнайсет','евро','и','деветдесет','цента.'],'16,90 €.'),'no':(['hundre','og','syttini','kroner.'],'179 kr.'),'pl':(['pięćdziesiąt','dziewięć','złotych','dziewięćdziesiąt','dziewięć','groszy.'],'59,99 zł.')}[LG]
-ANC={'fi':{'desenho':{'VOZ_PRONTO':'No niin, nyt','LAPIS_INI':'Alan piirtää.','LAPIS_FIM':'ansaitsee.','VOLTA':'Ja...'},'recado':{'PRECO_T':'kuusitoista'}},
+m=WhisperModel('medium' if LG in ('pl','pt','cs','uk','bg','no','fi','ja') else 'small',device='cpu',compute_type='int8')
+PRECIO={'ja':(['二千','九百円。'],'2,900円。'),'fi':(['kuusitoista','euroa','ja','yhdeksänkymmentä','senttiä.'],'16,90 €.'),'en':(['seventeen','dollars','and','ninety','cents.'],'$17.90.'),'hu':(['ötezer-kilencszázkilencven','forintot.'],'5990 Ft-ot.'),'de':(['siebzehn','Euro','neunzig.'],'17,90 €.'),'it':(['diciassette','euro','e','novanta.'],'17,90 €.'),'pt':(['quinze','euros','e','noventa','cêntimos.'],'15,90 €.'),'cs':(['čtyři','sta','devět','korun.'],'409 Kč.'),'uk':(['сімсот','девʼяносто','девʼять','гривень.'],'799 грн.'),'bg':(['шестнайсет','евро','и','деветдесет','цента.'],'16,90 €.'),'no':(['hundre','og','syttini','kroner.'],'179 kr.'),'pl':(['pięćdziesiąt','dziewięć','złotych','dziewięćdziesiąt','dziewięć','groszy.'],'59,99 zł.')}[LG]
+ANC={'ja':{'desenho':{'VOZ_PRONTO':'はい、 ここからは','LAPIS_INI':'描きはじめますね。','LAPIS_FIM':'輪郭を 描いて います。','VOLTA':'はい…'},'recado':{'PRECO_T':'二千'}},
+     'fi':{'desenho':{'VOZ_PRONTO':'No niin, nyt','LAPIS_INI':'Alan piirtää.','LAPIS_FIM':'ansaitsee.','VOLTA':'Ja...'},'recado':{'PRECO_T':'kuusitoista'}},
      'en':{'desenho':{'VOZ_PRONTO':'There,','LAPIS_INI':'Let me start','LAPIS_FIM':'deserves.','VOLTA':'There...'},'recado':{'PRECO_T':'seventeen'}},
      'hu':{'desenho':{'VOZ_PRONTO':'Így, most','LAPIS_INI':'Hadd kezdjem','LAPIS_FIM':'gondossággal.','VOLTA':'Így...'},'recado':{'PRECO_T':'ötezer-kilencszázkilencven'}},
      'de':{'desenho':{'VOZ_PRONTO':'So, jetzt','LAPIS_INI':'Ich fange','LAPIS_FIM':'verdient.','VOLTA':'So...'},'recado':{'PRECO_T':'siebzehn'}},
@@ -37,6 +39,9 @@ for n in ['desenho','recado']:
         if T[k] is None:
             p=next((T[j] for j in range(k-1,-1,-1) if T[j]),(0,0)); q=next((T[j] for j in range(k+1,len(G)) if T[j]),(p[1]+.3,p[1]+.3))
             T[k]=(p[1],q[0] if q[0]>p[1] else p[1]+.2)
+    if LG=='ja':   # sin espacios y con otros kanji: se alinea por carácter en kana (ja/alinear.py)
+        sys.path.insert(0,'ja'); from alinear import alinear
+        o,cob=alinear([(w.start,w.end,w.word) for w in W],G,W[-1].end); T=[(x[0],x[1]) for x in o]; diffs=[f'cobertura {cob:.3f}']
     R=[{'w':g,'s':round(t[0],2),'e':round(t[1],2)} for g,t in zip(G,T)]
     # anclas
     for key,frase in ANC[n].items():

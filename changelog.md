@@ -1,3 +1,6 @@
+## 2026-12-23 — Retrato del Amor en japonés
+- Tienda `ai-no-shozoga` (2.900 ¥ / US$ 17,90), 川瀬まり: quiz con 2 voces, 8 productos, checkout con banner y cabeceras, embudo de 8 TSL activo y app `ai-no-shozoga-app`. 10 ads RETRATO-JA-01 a 10 en Drive ADS JAPONES. Guiones y descripción en OUTPUTS. WIKI `retrato-del-amor.md` (sección 🇯🇵, con lo de la cara bloqueada en HeyGen), `app-de-entrega-area-impul.md`, index. Scripts en `retrato-amor/ja/`, `libro_ja.py`. RAW: nada procesado.
+
 ## 2026-12-22 — Lectura del Alma Gemela (Argentina)
 - Oferta nueva a $17.990: tienda `lectura-alma-gemela` con quiz de 17 pasos, 4 regalos, checkout propio, 4 UP + 4 DS activos, app `lectura-alma-gemela-app` y 10 ads LA01-LA10 en Drive. Nueva `WIKI/lectura-alma-gemela.md`, index, guiones en OUTPUTS y scripts. RAW: nada procesado.
 

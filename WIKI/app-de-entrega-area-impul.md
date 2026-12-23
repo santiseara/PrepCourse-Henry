@@ -64,6 +64,7 @@ Ojo: en Vidas Pasadas IT, RO, NL, DA y SV el PDF principal es otro libro (guía 
 - Probado en vivo: las 6 apps cargan, 24 checkouts con título, precio y tachado correctos y formulario, 54 imágenes OK.
 - 21/12/2026: 7.ª app EM, la danesa `akutmedicin-intet-gaetvaerk-app` (`da`). En `CREA` el idioma va como `da`, no `da-DK`. En tiendas copiadas, `CK` no reemplaza el bloque heredado («YA TIENE bloque»): pegar el `ck-<tienda>.html` a mano en ese bloque y guardar. Ver [[emergency-medicine-da]].
 - 22/12/2026: app de Retrato en finlandés, `rakkauden-muotokuva-app` (`fi`). Chrome deja una sola descarga automática por pestaña: para bajar los PDF, pestaña nueva. En idiomas largos, botones de una o dos palabras («Katso hänet», «Tallenna»), si no la foto los tapa.
+- 23/12/2026: app de Retrato en japonés, `ai-no-shozoga-app` (`ja`). `pack_ret.py` usa `libro_ja.py` y las fotos de Mari cuando el idioma es `ja`, y limpia las indicaciones para la IA. Correr el motor **desde el repo** o una copia: iCloud vacía los archivos de `~/Desktop/apps-entrega/motor` y todo se cuelga al leerlos.
 
 ## Lo aprendido de la plataforma
 - El texto sacado del PDF trae palabras cortadas con guion («si - nulle»): correr `unir_guiones.py` sobre el pack antes de `generar.py` (22/12, ver [[vidas-pasadas-fi]]).

@@ -6,15 +6,18 @@ def pag(slug):
     t=T[slug]; mol,l,ti,su,pu,pie=t[:6]; rtl=l=='he'; e=html.escape
     per=''
     if mol=='vp':
-        f="'Snell Roundhand'" if l not in('bg','uk','el','he') else ('Georgia' if l!='he' else "'New Peninim MT'")
+        f="'Hiragino Mincho ProN'" if l=='ja' else "'Snell Roundhand'" if l not in('bg','uk','el','he') else ('Georgia' if l!='he' else "'New Peninim MT'")
         per=f'<div class="per" style="font-family:{f};{"" if l not in("bg","uk","el") else "font-style:italic;"}font-weight:{700 if "Snell" in f else 400}">'+''.join(f'<div class="fit" data-w="318" data-s="{66 if "Snell" in f else 50}">{e(x)}</div>' for x in t[7])+'</div>'
     y=(20,235,352,574) if mol=='vp' else (22,250,362,574)
+    if l=='ja': tfj='"Hiragino Mincho ProN"'
     tf='Georgia' if not rtl else '"New Peninim MT","Times New Roman"'
+    if l=='ja': tf=tfj
     marco='border:2px solid #d9a648;border-radius:44px' if mol=='vp' else 'border-top:2px solid #d9a648;border-bottom:2px solid #d9a648'
-    return f'''<!doctype html><meta charset=utf-8><html lang={l}><style>*{{margin:0;box-sizing:border-box}}body{{width:2172px;height:724px;background:url(file://{H}/base/{mol}_base.png);position:relative;overflow:hidden}}
+    base=f'{mol}_base_{l}' if os.path.exists(f'{H}/base/{mol}_base_{l}.png') else f'{mol}_base'
+    return f'''<!doctype html><meta charset=utf-8><html lang={l}><style>*{{margin:0;box-sizing:border-box}}body{{width:2172px;height:724px;background:url(file://{H}/base/{base}.png);position:relative;overflow:hidden}}
 .c{{position:absolute;left:1322px;width:818px;text-align:center;white-space:nowrap}}.c>div,.per>div,.p>div{{width:max-content}}.c>.fit,.per>.fit{{margin-inline:auto}}
-.t{{font-family:{tf};font-style:{"normal" if rtl else "italic"};font-weight:700;line-height:1.14;filter:drop-shadow(0 3px 4px rgba(0,0,0,.6))}}.t div{{background:linear-gradient(100deg,#f8dc8c,#e0a03a 45%,#ffeeb0 70%,#d8952e);-webkit-background-clip:text;color:transparent;padding:0 8px 4px}}
-.s,.p,.g{{font-family:"Lucida Grande",Arial}}.s{{font-weight:700;color:#fff;line-height:1.26;text-shadow:0 2px 5px rgba(0,0,0,.6)}}
+.t{{font-family:{tf};font-style:{"normal" if rtl or l=="ja" else "italic"};font-weight:700;line-height:1.14;filter:drop-shadow(0 3px 4px rgba(0,0,0,.6))}}.t div{{background:linear-gradient(100deg,#f8dc8c,#e0a03a 45%,#ffeeb0 70%,#d8952e);-webkit-background-clip:text;color:transparent;padding:0 8px 4px}}
+.s,.p,.g{{font-family:"Lucida Grande","Hiragino Sans",Arial}}.s{{font-weight:700;color:#fff;line-height:1.26;text-shadow:0 2px 5px rgba(0,0,0,.6)}}
 .p{{text-align:start;color:#fff;left:1372px;width:768px}}.p>div{{display:flex;align-items:center;gap:26px;height:62px}}.p svg{{width:44px;height:44px;flex:none}}
 .g{{height:80px;display:flex;align-items:center;justify-content:center;color:#f3cd70;{marco};box-shadow:0 0 18px rgba(230,165,60,.25)}}
 .per{{position:absolute;left:830px;top:152px;width:340px;transform:rotate(-6deg);text-align:center;color:#2c1608;line-height:1.02;white-space:nowrap}}</style>

@@ -398,6 +398,18 @@
 - En HeyGen `bulk_video_statuses` dice «completed» aunque el video esté retenido en moderación: vale lo que diga `get_video`.
 - Falta (de Santiago): cobro, pixel y dominio.
 
+## 🇯🇵 Versión japonesa — *愛の肖像画* (Ai no shōzōga, 23/12/2026) · palabra clave **RETRATO JA**
+- Pedido de Santiago: «el avatar igual pero asiático, después todo igual». Experta **川瀬まり** (Mari Kawase, まり先生; 瀬 = rabión de río), misma ropa, turbante, mesa y fondos que Marta. Tono «です・ます», ツインレイ, ソウルメイト, ホロスコープ. Quiz **2.900 ¥** (salida 1.980 ¥), Impul US$ 17,90; bonos, UP y DS de siempre.
+- ✅ **Tienda `ai-no-shozoga.impultienda.ar`** («🇯🇵 (RET) 愛の肖像画»), copiada de la finlandesa: quiz con las 2 voces, 8 productos con tapa y PDF en japonés, checkout con banner propio (base con la cara de Mari) y cabecera por pospago. El checkout sale en japonés para quien entra desde Japón (probado con «Ver como otro país»). Embudo `1a347608…` **activo**, demo recorrida rechazando todo (40/40/28/50 %) hasta la página de gracias.
+- ✅ **App** `ai-no-shozoga-app.impultienda.ar`, link puesto en el principal, fotos de Mari.
+- **Voces (Leda, AI Studio web):** 1-6 en 3.8 Flash, 7-10 en 3.8 Flash Lite (cuota). **HeyGen en la cuenta de ebooks**, Avatar 6 Estándar 720p (Avatar IV no aparece ahí): 247 créditos los 10. El 5 pasó por moderación y se aprobó solo.
+- ⚠️ **HeyGen bloqueó la primera cara** («Protected identity: this face belongs to a real person who protected it»). No se verifica ni se esquiva: se descarta y se genera **otra persona inventada, bien distinta**. Subir la cara a HeyGen **antes** de hacer los looks, el banner y la foto del quiz, así no se rehacen.
+- **Japonés, lo técnico:** no hay espacios, así que los guiones van partidos por frase (文節), la alineación es por carácter en kana (`pykakasi`), los renglones se cortan con BudouX y la fuente Noto JP va embebida. Los PDF de Impul se leen con `libro_ja.py` (PyMuPDF): el lector de siempre corta renglones.
+- Las indicaciones para la IA que van en la descripción de cada producto hay que **sacarlas después de generar el ebook**: la app y el checkout muestran esa descripción.
+- Siguen occidentales (se dejó «todo igual»): la pareja del testimonio, el retrato, las manos y el b-roll. Textos revisados con juez automático, no por un nativo.
+- ⏳ Anuncios: 01, 02 y 04 ya en Drive [ADS JAPONES](https://drive.google.com/drive/folders/1acNYEMP53PC8upZXoD4AZ0R_qtgHPQN8); el resto montándose (taller `~/Desktop/retrato-del-amor/.taller-ja/`, `tubo.sh` y `subir_ja.sh`).
+- Falta (de Santiago): cobro, pixel y dominio.
+
 ## 🛒 Checkout — igual al argentino en todos los idiomas (21/12/2026)
 Regla y receta completa en [[quizzes-reglas-de-armado]]. Banners en `OUTPUTS/scripts-quiz/checkout-banners/`.
 
@@ -416,4 +428,4 @@ Ami megjelenik, nem csupán egy szép rajz, amit kitehetsz a falra. Hanem annak 
 
 👉 Kattints ide, és fedezd fel annak az embernek az arcát, akit a sors neked szánt.
 ```
-- Traducciones hechas: UA → `OUTPUTS/2026-12-18-descripcion-ads-retrato-UA.md` · NO → `OUTPUTS/2026-12-21-descripcion-ads-retrato-NO.md` · FI → `OUTPUTS/2026-12-22-descripcion-ads-retrato-FI.md`.
+- Traducciones hechas: UA → `OUTPUTS/2026-12-18-descripcion-ads-retrato-UA.md` · NO → `OUTPUTS/2026-12-21-descripcion-ads-retrato-NO.md` · FI → `OUTPUTS/2026-12-22-descripcion-ads-retrato-FI.md` · JA → `OUTPUTS/2026-12-23-descripcion-ads-retrato-JA.md`.

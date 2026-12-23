@@ -1,3 +1,6 @@
+## 2026-12-23 — Caza Hungría, Francia e Israel (parcial)
+- 7 ofertas con links en OUTPUTS, 3 sin contar por el freno de la Biblioteca. Regla nueva en `caza-de-ofertas.md`: el VSL también vale. RAW: nada procesado.
+
 ## 2026-12-23 — Carta Canalizada (Argentina): embed y VSL v2
 - Embed de Panda puesto en la landing. El VSL v1 tenía restos en portugués en 3 cortes: v2 corregida, falta que Santiago la suba. Regla nueva en `vsl-reglas-de-armado.md` (controlar los bordes de cada toma).
 

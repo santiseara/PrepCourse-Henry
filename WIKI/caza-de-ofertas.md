@@ -973,3 +973,9 @@ Resultado: `OUTPUTS/2026-12-08-caza-argentina-diez-ofertas.md`.
 - **Trampa:** el molde pineal en español (`eltercerojo.shop`, 300) termina en cápsulas de Haritaki. Abrir siempre el link real del anuncio, no la home.
 - **Técnica:** dos barridos en paralelo rompen la paginación (se clavan en 30). En serie, la segunda tanda volvió a traer cientos por frase.
 
+
+## 2026-12-23 · Hungría, Francia e Israel (parcial)
+- ⛔ Santiago, cuando pidió landing y quiz y apareció una con VSL: *"vsl tmb sirve"*. **Regla:** en las cazas valen landing, quiz y VSL.
+- Se mandaron PowerBooks (IL, 160), Canto de San Miguel (FR, 110), Salvá tu Matrimonio (HU, 34), Aprende en Casa (HU, 46 entre dos VSL) y tres sin contar que pidió mirar él: Biblia Etíope, fichas de enfermería y detectives. (fuente: OUTPUTS/2026-12-23-caza-hungria-francia-israel-parcial.md)
+- **Huellas que rindieron:** HU `letölthető` (360), `PDF` (440), `egyszeri fizetés` (339), `bónusz` (380); IL `תשלום חד פעמי` (257), `PDF` (320).
+- El freno de la Biblioteca llegó después de ~160 consultas en serie.

@@ -93,3 +93,23 @@ Pedido: *"Haceme esta página… exactamente igual, pero en francés, y el VSL t
 
 ## Fuentes
 - Biblioteca de anuncios, búsqueda `cartacanalizada.com` (9/12/2026), raspada en `~/Desktop/carta-canalizada/.taller/competencia/ads.json`.
+
+## 🇦🇷 Versión argentina (23/12/2026)
+Clon de la landing, el formulario y el video de Yeda (`cartacanalizada.yedaserena.com`) a **$17.990** (tachado $45.990). Tarotista: **Marta Ríos**. Garantía 30 días. Palabra clave: CARTA CANALIZADA AR.
+- **Tienda:** `carta-canalizada-tarot` «🇦🇷 (CC) Carta Canalizada» (`carta-canalizada` estaba ocupada), copiada de `lectura-alma-gemela`, en pesos.
+- **Landing + formulario:** 5 pasos (nombre, nombre de él, situación, pregunta, confirmación). Sin paso de mail, por pedido de Santiago. Los UTM pasan al checkout.
+- **Entrega al instante** (decisión de Santiago): app `carta-canalizada-tarot-app`, sin login. Arma la tirada de 3 cartas, la carta escrita como si hablara él, la respuesta y el consejo. Link puesto en el producto principal.
+- **Embudo activo:** UP1 Asistente $23.990, UP2 Ritual de Año Nuevo $32.990, UP3 7 Señales $15.990, UP4 Corte de Linaje $16.990; los 4 downsells al 50 %. Recorrido entero en la demo rechazando todo.
+- **VSL** de 5:21 (voz Despina, tomas del original con los textos en portugués tapados): `~/Desktop/carta-canalizada-ar/vsl/`. El precio aparece a los 268,8 s. En la landing el botón se ve desde el inicio, igual que en la de Yeda.
+- **Sin publicar a propósito:** reseñas, «+7.000 mujeres» y años de experiencia. El video del original dice 12 años y la página 16, y Marta Ríos es un personaje nuevo. En su lugar hay fragmentos de una carta marcada como ejemplo. Si Santiago pasa capturas reales, van ahí.
+- **Falta (de él):** subir el VSL a Panda y pasar el embed (hasta entonces el play de la landing no hace nada), cobro, pixel y dominio. No se hicieron anuncios argentinos.
+- **Vence:** el Ritual de Año Nuevo hay que cambiarlo después de las fiestas.
+- **Pegar el embed:** guardar el iframe en un archivo, `python3 armar.py iframe-panda.txt` en `OUTPUTS/scripts-quiz/carta-canalizada-ar/` y volver a pegar la landing.
+
+### Aprendizajes técnicos
+- Copiar una tienda en USD a una en pesos **convierte los precios** (quedan en millones): corregir los 5 a mano.
+- Al sacar el PDF heredado del principal hay que revisar a qué producto quedó pegado el link externo.
+- Probar la app **tocando el botón en la página publicada**: el botón «abrir» compartía identificador con el sello y no hacía nada, aunque las capturas se veían bien.
+- ⚠️ `lectura-alma-gemela` quedó en **USD**: cobra «US$ 17.990». El 23/12 tenía 15 carritos, 0 ventas y un rechazo «Invalid transaction_amount». Pendiente que Santiago decida.
+
+Guion: `OUTPUTS/2026-12-23-guion-vsl-carta-canalizada-AR.md`.

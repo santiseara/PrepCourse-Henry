@@ -1,3 +1,6 @@
+## 2026-12-23 — Carta Canalizada (Argentina)
+- Clon de Yeda a $17.990: tienda `carta-canalizada-tarot` con landing + formulario, app `carta-canalizada-tarot-app`, 4 UP + 4 DS activos y VSL de 5:21. WIKI `carta-canalizada.md` (sección 🇦🇷), index, guion en OUTPUTS y scripts en `scripts-quiz/carta-canalizada-ar/`. RAW: nada procesado.
+
 ## 2026-12-23 — Vidas Pasadas en japonés: VSL en vivo
 - Embed de Panda pegado en `anata-no-zensei`, oferta a los 980 s, probado en la página pública. WIKI `vidas-pasadas-jp.md` e index. RAW: nada procesado.
 

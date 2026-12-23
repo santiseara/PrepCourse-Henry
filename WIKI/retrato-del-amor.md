@@ -407,7 +407,7 @@
 - **Japonés, lo técnico:** no hay espacios, así que los guiones van partidos por frase (文節), la alineación es por carácter en kana (`pykakasi`), los renglones se cortan con BudouX y la fuente Noto JP va embebida. Los PDF de Impul se leen con `libro_ja.py` (PyMuPDF): el lector de siempre corta renglones.
 - Las indicaciones para la IA que van en la descripción de cada producto hay que **sacarlas después de generar el ebook**: la app y el checkout muestran esa descripción.
 - Siguen occidentales (se dejó «todo igual»): la pareja del testimonio, el retrato, las manos y el b-roll. Textos revisados con juez automático, no por un nativo.
-- ⏳ Anuncios: 01, 02 y 04 ya en Drive [ADS JAPONES](https://drive.google.com/drive/folders/1acNYEMP53PC8upZXoD4AZ0R_qtgHPQN8); el resto montándose (taller `~/Desktop/retrato-del-amor/.taller-ja/`, `tubo.sh` y `subir_ja.sh`).
+- ✅ 10 ads RETRATO-JA-01 a 10 (54 a 95 s, 720×1280, sincronizados) en `~/Desktop/retrato-del-amor/japones/anuncios/` y en Drive [ADS JAPONES](https://drive.google.com/drive/folders/1acNYEMP53PC8upZXoD4AZ0R_qtgHPQN8).
 - Falta (de Santiago): cobro, pixel y dominio.
 
 ## 🛒 Checkout — igual al argentino en todos los idiomas (21/12/2026)

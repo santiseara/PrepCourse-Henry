@@ -102,7 +102,7 @@ Clon de la landing, el formulario y el video de Yeda (`cartacanalizada.yedaseren
 - **Embudo activo:** UP1 Asistente $23.990, UP2 Ritual de Año Nuevo $32.990, UP3 7 Señales $15.990, UP4 Corte de Linaje $16.990; los 4 downsells al 50 %. Recorrido entero en la demo rechazando todo.
 - **VSL** de 5:21 (voz Despina, tomas del original con los textos en portugués tapados): `~/Desktop/carta-canalizada-ar/vsl/`. El precio aparece a los 268,8 s. En la landing el botón se ve desde el inicio, igual que en la de Yeda.
 - **Sin publicar a propósito:** reseñas, «+7.000 mujeres» y años de experiencia. El video del original dice 12 años y la página 16, y Marta Ríos es un personaje nuevo. En su lugar hay fragmentos de una carta marcada como ejemplo. Si Santiago pasa capturas reales, van ahí.
-- **Falta (de él):** subir el VSL a Panda y pasar el embed (hasta entonces el play de la landing no hace nada), cobro, pixel y dominio. No se hicieron anuncios argentinos.
+- **Falta (de él):** reemplazar en Panda el VSL por la versión v2 (la v1, `d6625300…`, está puesta en la landing pero muestra restos en portugués al arrancar), cobro, pixel y dominio. No se hicieron anuncios argentinos.
 - **Vence:** el Ritual de Año Nuevo hay que cambiarlo después de las fiestas.
 - **Pegar el embed:** guardar el iframe en un archivo, `python3 armar.py iframe-panda.txt` en `OUTPUTS/scripts-quiz/carta-canalizada-ar/` y volver a pegar la landing.
 

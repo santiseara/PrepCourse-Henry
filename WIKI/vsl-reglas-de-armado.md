@@ -1122,3 +1122,9 @@ el v2 reusó las placas del v1 pasadas por el mapa de silencios y salieron hasta
 precio, las cuotas o el nombre del testimonio. Santiago lo notó enseguida. Regla: cada placa con texto (precio, cuotas,
 nombres, cifras, regalos) arranca en el `start` de la palabra que la nombra, medido sobre la transcripción del audio
 final; los subtítulos y el b-roll no se tocan. Control antes de entregar: imprimir placa → minuto → frase que se dice ahí.
+
+🆕 **2026-12-23 · Al reusar tomas de un video ajeno, controlar los BORDES de cada toma, no sólo un cuadro cada 1 o 2 segundos.**
+En [[carta-canalizada]] (AR) la revisión cada 2 s dio «limpio» y el VSL se subió a Panda con tres placas en portugués que duraban
+décimas (el título del arranque, «ESTADOS UNIDOS» y «HOJE.»). El arranque es la miniatura de Panda, así que se veía quieto.
+Control antes de entregar: hoja con el primer cuadro, +0,15 s y el último de cada tramo usado (`vsl/bordes.py`), y mirar el
+cuadro 0 del MP4 final a tamaño real.

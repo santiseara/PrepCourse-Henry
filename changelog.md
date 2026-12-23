@@ -1,3 +1,6 @@
+## 2026-12-23 — Carta Canalizada (Argentina): embed y VSL v2
+- Embed de Panda puesto en la landing. El VSL v1 tenía restos en portugués en 3 cortes: v2 corregida, falta que Santiago la suba. Regla nueva en `vsl-reglas-de-armado.md` (controlar los bordes de cada toma).
+
 ## 2026-12-23 — Carta Canalizada (Argentina)
 - Clon de Yeda a $17.990: tienda `carta-canalizada-tarot` con landing + formulario, app `carta-canalizada-tarot-app`, 4 UP + 4 DS activos y VSL de 5:21. WIKI `carta-canalizada.md` (sección 🇦🇷), index, guion en OUTPUTS y scripts en `scripts-quiz/carta-canalizada-ar/`. RAW: nada procesado.
 

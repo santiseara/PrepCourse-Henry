@@ -19,8 +19,9 @@
 - ✅ App `anata-no-zensei-app` (`ja`), puesta como link del producto principal.
 - ✅ 10 ads VP-JP-01 a 10 (6 videos + 4 fotos) en Drive [ADS JAPON](https://drive.google.com/drive/folders/1fBfp1UemwS4E1VLJprGh4arz6OphIlcb) y en `anuncios/`.
 - ✅ VSL `vsl/VSL-ANATA-NO-ZENSEI.mp4` (18:46, 205 MB, Avatar 6 Estándar 720p porque el IV no aparecía). Control: labios 0 cuadros en 18 puntos, voz 0 ms, subtítulos 13/16 (los otros 3 son cifras o nombres mal oídos). La oferta («この動画の下に、ボタンがあります») arranca a los **980 s**.
-- ⏳ **De Santiago:** subir el VSL a Panda y pasar el embed; cobro, pixel, dominio; datos del vendedor para la 特定商取引法.
-- ⏳ Al llegar el embed: `build_idioma.py ja <iframe.txt> 980`, o cambiar sólo `vsl-template` y `SEGUNDOS_OFERTA` en el editor.
+- ✅ Embed de Panda (`ebca041b…`, copia en `vsl/iframe-panda.txt`) pegado y probado en vivo el 23/12: la oferta sigue tapada a los 979 s y se abre a los 980. El audio de Panda coincide con el VSL local.
+- ⏳ **De Santiago:** cobro, pixel, dominio; datos del vendedor para la 特定商取引法.
+- Para cambiar el video: tocar sólo `vsl-template` y `SEGUNDOS_OFERTA` en Contenido y apretar «Guardar cambios»; la página pública puede tardar un rato en actualizarse. Se comprueba en Chrome: a `curl` lo bloquea Cloudflare.
 
 ## Palabras fijas
 瀬川宗一 (数秘術師) · サリム老師 · 前世診断 · カルマ清算の儀式 · 前世の地図 · la deuda «借り», saldarla «清算» · botón de Meta «詳しくはこちら». Glosario completo: `OUTPUTS/scripts-quiz/vidas-pasadas/ads-jp-1223/GLOSARIO.txt`.

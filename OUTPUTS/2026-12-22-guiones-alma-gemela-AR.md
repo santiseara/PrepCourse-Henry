@@ -180,7 +180,7 @@ Descripción:
 
 Soy Marta Ríos y hace años que tiro las cartas. Elegís una, me contás un par de cosas y yo te leo lo que salió.
 
-En tu lectura vas a encontrar:
+En la lectura completa vas a encontrar:
 
 ✨ Las dos iniciales de tu alma gemela
 ✨ Cómo es y qué gesto la delata

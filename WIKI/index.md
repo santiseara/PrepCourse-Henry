@@ -257,6 +257,7 @@
 - [2026-12-13 · Guiones Emergency Medicine FR (EM01-EM10 en francés)](../OUTPUTS/2026-12-13-guiones-emergency-medicine-FR.md)
 - [2026-12-12 · VSL pospagos Retrato EN/HU](../OUTPUTS/2026-12-12-vsl-pospagos-retrato-en-hu.md) — 4 guiones molde Vidas Pasadas, inglés, húngaro y castellano
 - [2026-12-11 — Retrato del Amor: 5 renovaciones "una frase" (31-35)](../OUTPUTS/2026-12-11-renovaciones-una-frase-retrato-del-amor.md) — el formato del 27 (CPA $1,81, el mejor de la tanda) con 5 frases nuevas de ~10 s · ver [[retrato-del-amor]]
+- [Caza de quiz y VSL AR/BR, 5 ofertas](../OUTPUTS/2026-12-24-caza-quiz-vsl-ar-br.md) (24/12) — Glándula pineal (131), Virgen Desatanudos (58 + 61), Causas Difíceis (68), Padre Nuestro completo (61), Mapa de los Santos (38)
 - [Caza Argentina y Brasil, 7 ofertas](../OUTPUTS/2026-12-24-caza-ar-br.md) (24/12) — Estudio Piel (~170), Puesta a Punto (140), Letra Linda (98), Lovepanda (97), Línea Pesada (50), Dodô Extinta (210 en la página), Tábua Cheia (45)
 - [Caza quiz AR/BR, 5 ofertas](../OUTPUTS/2026-12-19-caza-quiz-ar-br-cinco-ofertas.md) (19/12) — Abuela Gitana (180), Hipnozia (68), Nutrilia perros BR (67), Pombagira (48), Vuelve tu Ex (40)
 - [Caza TSL EN/FR/HU + quiz AR/BR, PARCIAL](../OUTPUTS/2026-12-16-caza-tsl-y-quiz-parcial.md) (16/12) — 2 firmes (Número Maestro, Jewellery From Home) y 6 por verificar

@@ -1,3 +1,6 @@
+## 2026-12-24 — Caza de quiz y VSL, Argentina y Brasil
+- 5 ofertas firmes y 2 en duda, con links en OUTPUTS. WIKI `caza-de-ofertas.md` e index. RAW: nada procesado.
+
 ## 2026-12-24 — Caza Argentina y Brasil
 - 7 ofertas nuevas y 1 en duda, con links en OUTPUTS. Santiago las rechazó: priorizar quiz y VSL (regla en la WIKI). WIKI `caza-de-ofertas.md` e index. RAW: nada procesado.
 

@@ -410,6 +410,17 @@
 - ✅ 10 ads RETRATO-JA-01 a 10 (54 a 95 s, 720×1280, sincronizados) en `~/Desktop/retrato-del-amor/japones/anuncios/` y en Drive [ADS JAPONES](https://drive.google.com/drive/folders/1acNYEMP53PC8upZXoD4AZ0R_qtgHPQN8).
 - Falta (de Santiago): cobro, pixel y dominio.
 
+## 🇸🇮 Versión eslovena — *Portret ljubezni* (24/12/2026) · palabra clave **RETRATO SL**
+- Experta **Marta Potočnik** (Ríos → *potok* = arroyo), esloveno con «ti», «draga moja», «duša dvojčica», «natalna karta». Quiz **16,90 €** (salida 11,50 €), Impul US$ 17,90; bonos, UP y DS de siempre.
+- ✅ **Tienda `portret-ljubezni.impultienda.ar`** («🇸🇮 (RET) Portret ljubezni»), copiada de la finlandesa: quiz con las 2 voces, 8 productos con tapa y PDF en esloveno, checkout con banner y cabecera por pospago (sale en esloveno desde Eslovenia, probado con «Ver como otro país»). Embudo `75b1e016…` **activo**, demo recorrida rechazando todo (ruletas 40/40/28/50 %) hasta la página de gracias.
+- ✅ **App** `portret-ljubezni-app.impultienda.ar`, link puesto en el principal.
+- **Voces (Leda, AI Studio web):** quiz y ads 1-4 en 3.8 Flash, 5-10 en 3.8 Flash Lite. HeyGen en la cuenta de ebooks: Avatar 6 Estándar 720p con los looks «RETRATO FR Martine» (L1 rosa, L6 azul, L8 bordó, L5 verde).
+- «Kar kurjo polt dobim» parece comido y no lo está: «polt» se dice [pout] y se pega a «dobim». Whisper, Gemini y HeyGen lo escriben mal los tres.
+- ⚠️ La IA de ebooks de Impul mezcla «ti» y «vi» (usted) en los 5 libros largos aunque se le pida tuteo: se probó dos veces y pasó en las dos. Los 3 PDF propios sí van todos de «ti».
+- La letra ComingSoon no trae «č»: la hoja del quiz va en PatrickHand.
+- ⏳ 10 ads RETRATO-SL-01 a 10 montándose (`~/Desktop/retrato-del-amor/.taller-sl/tubo.sh`, después `subir_sl.sh`) → `~/Desktop/retrato-del-amor/esloveno/anuncios/` y Drive [ADS ESLOVENO](https://drive.google.com/drive/folders/16_H3aJP4W8-WhcuPQH3MKLr2whYSRe56).
+- Falta (de Santiago): cobro, pixel y dominio.
+
 ## 🛒 Checkout — igual al argentino en todos los idiomas (21/12/2026)
 Regla y receta completa en [[quizzes-reglas-de-armado]]. Banners en `OUTPUTS/scripts-quiz/checkout-banners/`.
 

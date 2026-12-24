@@ -65,6 +65,7 @@ Ojo: en Vidas Pasadas IT, RO, NL, DA y SV el PDF principal es otro libro (guía 
 - 21/12/2026: 7.ª app EM, la danesa `akutmedicin-intet-gaetvaerk-app` (`da`). En `CREA` el idioma va como `da`, no `da-DK`. En tiendas copiadas, `CK` no reemplaza el bloque heredado («YA TIENE bloque»): pegar el `ck-<tienda>.html` a mano en ese bloque y guardar. Ver [[emergency-medicine-da]].
 - 22/12/2026: app de Retrato en finlandés, `rakkauden-muotokuva-app` (`fi`). Chrome deja una sola descarga automática por pestaña: para bajar los PDF, pestaña nueva. En idiomas largos, botones de una o dos palabras («Katso hänet», «Tallenna»), si no la foto los tapa.
 - 23/12/2026: app de Retrato en japonés, `ai-no-shozoga-app` (`ja`). `pack_ret.py` usa `libro_ja.py` y las fotos de Mari cuando el idioma es `ja`, y limpia las indicaciones para la IA. Correr el motor **desde el repo** o una copia: iCloud vacía los archivos de `~/Desktop/apps-entrega/motor` y todo se cuelga al leerlos.
+- 24/12/2026: app de Retrato en esloveno, `portret-ljubezni-app` (`sl`). La fuente de los PDF no trae č š ž y el lector común las separa («ž enska»): `pack_ret.py` usa `libro_sl.py` (PyMuPDF) cuando el idioma es `sl`. Si se regenera un ebook después de armar la app, hay que volver a cosechar y pegarla, y quitar el link del principal para poder cambiarle el PDF.
 - 23/12/2026: app de Vidas Pasadas en japonés, `anata-no-zensei-app` (`ja`). `pack_vp.py` limpia el texto del PDF japonés (ver [[vidas-pasadas-jp]]).
 
 ## Lo aprendido de la plataforma

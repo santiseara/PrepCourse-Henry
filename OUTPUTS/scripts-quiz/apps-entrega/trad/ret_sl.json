@@ -1,0 +1,245 @@
+{
+ "L": {
+  "back": "Nazaj",
+  "hello": "Živjo, tukaj Marta Potočnik",
+  "your_purchase": "Tvoj nakup",
+  "purchase_text": "To, kar zdaj gledaš, <b>je tvoj izdelek</b>. Tvoj portret, tvoj načrt in tvoja darila so že tukaj. Nič ne bo prišlo posebej, ne po e-pošti ne v nabiralnik.",
+  "chip1": "100 % digitalno",
+  "chip2": "Bereš na telefonu",
+  "chip3": "Za vedno tvoje",
+  "btn_main": "Poglej moj portret",
+  "btn_save": "Shrani na telefon",
+  "hero_kicker": "Narisala Marta",
+  "hero_title": "Tvoj portret je pripravljen",
+  "hero_btn": "Poglej njegov obraz",
+  "plan_kicker": "Moj načrt · 21 dni",
+  "day_short": "DAN",
+  "plan_continue": "Nadaljuj: {n}. dan",
+  "plan_start": "Začni s 1. dnem",
+  "all_about": "Vse o tvojem portretu",
+  "extras_kicker": "Dodatki",
+  "extras_title": "Ob tvojem portretu",
+  "extras_sub": "Če želiš narediti še korak naprej.",
+  "gifts_title": "Tvoja darila",
+  "gifts_sub": "Beri jih, kadar jih potrebuješ",
+  "nav_home": "Domov",
+  "nav_plan": "Moj načrt",
+  "nav_gifts": "Darila",
+  "nav_shop": "Trgovina",
+  "nav_help": "Pomoč",
+  "of_done": "od {n} opravljeno",
+  "day": "Dan",
+  "read_first": "Najprej preberi to",
+  "read_of": "Prebrano: {a} od {b}",
+  "chapter": "Poglavje",
+  "save_pdf": "Shrani knjigo kot PDF",
+  "shop_title": "Trgovina Marte Potočnik",
+  "shop_sub": "Vsako stvar plačaš samo enkrat in prejmeš jo po e-pošti.",
+  "done": "Opravljeno",
+  "mark_done": "Označi kot opravljeno",
+  "next": "Naprej",
+  "sheet_q": "Dodava to k tvojemu portretu?",
+  "one_payment": "Eno samo plačilo. Prejmeš po e-pošti.",
+  "buy": "Kupi zdaj",
+  "secure": "Varno plačilo · 30-dnevna garancija",
+  "already": "Si to že kupila? Poišči v e-poštnem predalu, ki si ga navedla ob plačilu.",
+  "no_thanks": "Ne, hvala, to že imam"
+ },
+ "weeks": [
+  "Preden začneš",
+  "1. teden · Izpusti",
+  "2. teden · Odpri se",
+  "3. teden · Prepoznaj"
+ ],
+ "mods": {
+  "start": {
+   "t": "Začni tukaj",
+   "s": "Najprej preberi to, vzelo ti bo 2 minuti",
+   "items": [
+    {
+     "t": "Tvoj nakup",
+     "s": "Kaj si prejela in kje to najdeš",
+     "h": "<div class=\"ra\"><div class=\"dk\"><p class=\"k\">Živjo, tukaj Marta Potočnik</p><p>To, kar zdaj gledaš, <b>je tvoj nakup</b>. Tvoj portret, tvoje branje in tri darila so v tej aplikaciji in te že čakajo.</p></div><ul class=\"ck\"><li>Vse je 100 % digitalno: bereš tukaj, na svojem telefonu.</li><li>Domov ne bo prišel noben paket.</li><li>Za branje ti ni treba ničesar prenašati. Če želiš kaj shraniti, ima vsaka knjiga svoj PDF.</li><li>Vrneš se lahko, kolikokrat želiš.</li></ul><h3>Kaj te čaka v aplikaciji</h3><div class=\"card\"><b>Tvoj portret</b><br>Njegov obraz, začetnica njegovega imena, njegovo znamenje, dan srečanja in znaki, po katerih ga boš prepoznala.</div><div class=\"card\"><b>Moj 21-dnevni načrt</b><br>Ena drobna stvar na dan, da boš srečanje dočakala z lahkim srcem.</div><div class=\"card\"><b>Tri darila</b><br>»Pisma za vrnitev k sebi«, »Kontrolni seznam prave povezave« in »Obredi slovesa«.</div></div>"
+    },
+    {
+     "t": "Kje začeti",
+     "s": "Vrstni red, ki ti ga priporočam",
+     "h": "<div class=\"ra\"><p class=\"lead\">Ne preberi vsega naenkrat. Drži se tega vrstnega reda in dobila boš dvakrat več.</p><ol><li><b>Odpri »Tvoj portret«.</b> Sama, v miru, brez televizije v ozadju. Poglej obraz, preden karkoli prebereš.</li><li><b>Preberi, katero je njegovo znamenje in kateri je vajin dan.</b> Datume si vpiši v koledar na telefonu.</li><li><b>Začni s 1. dnem načrta.</b> Vzelo ti bo 10 minut na dan. Ko končaš, tapni »Opravljeno«.</li><li><b>Po darilih sezi, kadar jih potrebuješ.</b> Načrt ti pove, katero poglavje je na vrsti.</li></ol><div class=\"box\"><b>Moj nasvet</b>Priskrbi si zvezek, draga moja. Potrebovala ga boš vsak dan, marca pa ga boš z veseljem znova prebrala.</div></div>"
+    },
+    {
+     "t": "Shrani aplikacijo na telefon",
+     "s": "Da jo boš imela vedno pri roki",
+     "h": "<div class=\"ra\"><h3>Če imaš iPhone</h3><ol><li>Odpri aplikacijo v brskalniku Safari.</li><li>Tapni gumb za deljenje: kvadratek s puščico navzgor.</li><li>Izberi »Dodaj na začetni zaslon« in tapni »Dodaj«.</li></ol><h3>Če imaš Android</h3><ol><li>Odpri aplikacijo v brskalniku Chrome.</li><li>Tapni tri pikice zgoraj desno.</li><li>Izberi »Dodaj na začetni zaslon« ali »Namesti aplikacijo«.</li></ol><div class=\"box\">To je vse: ikona te bo čakala med drugimi aplikacijami.</div></div>"
+    }
+   ]
+  },
+  "main": {
+   "t": "Tvoj portret",
+   "s": "Njegov obraz, začetnica, znamenje in vajin dan",
+   "items": [
+    {
+     "t": "Njegov obraz",
+     "s": "Preden bereš, poglej obraz",
+     "h": "<div class=\"ra\"><p>To, kar imaš pred sabo, ni le lepa risba. To je obraz, ki si ga že videla.</p><p>Zato te prosim samo nekaj: <b>nikogar ne išči. Ne premlevaj imen.</b> Samo glej ta obraz. Naj bo nekaj časa s tabo.</p><blockquote>Kar prepoznaš brez razmišljanja, si v resnici že vedela.</blockquote><p>Če kaj začutiš, stisk v prsih ali tisti »saj vem, kdo je to«, ki pride še pred imenom, je to tvoj odgovor. Vse, kar sledi, mu bo dalo samo še datum in kraj.</p><h3>Tri stvari, ki so se narisale kar same</h3><ol><li><b>Njegov pogled ni povsem tukaj.</b> Gleda naravnost vate, a del njega gleda nekaj, kar se je zgodilo. S sabo nosi zgodbo, ki je ni zaključil, in to boš opazila pred vsem drugim.</li><li><b>Njegova usta nekaj zadržujejo.</b> To ni trdota: že zgodaj se je naučil, da ga vsaka beseda preveč drago stane. Ob tebi mu bo ta zamolčana polovica ušla z jezika.</li><li><b>Neobrita brada.</b> To ni zanemarjenost. Ostala mu je iz časov, ko je najprej poskrbel za druge in šele nato zase.</li></ol></div>"
+    },
+    {
+     "t": "Začetnica njegovega imena",
+     "s": "In kaj ni našlo prostora na papirju",
+     "h": "<div class=\"ra\"><div class=\"card\"><p class=\"k\">Njegovo ime se začne na</p><p class=\"big\">M</p></div><p>Črka se je pokazala jasno, celo ime pa ne. To se zgodi, kadar ime, po katerem ga boš spoznala, ni tisto iz osebne izkaznice: morda je vzdevek, drugo ime ali pa ga tako kličejo domači.</p><div class=\"dk\"><p class=\"k\">Česar na papir ni bilo mogoče narisati</p><p><b>Njegov glas.</b> Globlji je, kot bi pričakovala po obrazu. Ko ga boš slišala, ga boš prepoznala, še preden se obrneš.</p></div></div>"
+    },
+    {
+     "t": "Njegovo znamenje in vajin dan",
+     "s": "14. marec 2027",
+     "h": "<div class=\"ra\"><div class=\"card\"><p class=\"k\">Rojen v znamenju</p><p class=\"lead\" style=\"margin:0\">Škorpijon · voda · Pluton</p></div><div class=\"dk\"><p class=\"k\">Dan vajinega srečanja</p><p style=\"font-size:28px;font-family:Georgia,serif;margin:0\">14. marec 2027</p><p>Časovno okno je odprto od 9. do 19. marca.</p></div><p>Škorpijon se ne odpre hitro in dobro je, da to veš že na začetku, da si prvih srečanj ne boš narobe razlagala. Zdel se ti bo zadržan. Pa ni: samo tipa, kje je.</p><p>Ko se pokaže, se pokaže v celoti. In to odlašanje, ob katerem boš ti nestrpna, je njegov način, da varuje nekaj, kar mu že zdaj veliko pomeni.</p><p>Točen datum je sredina tega okna. Če se ne zgodi 14., se bo malo prej ali malo pozneje: to ne pomeni, da se ne bo zgodilo.</p><div class=\"box\"><b>Kaj narediti v teh dneh</b>Ne spreminjaj svojega življenja. Spremeni eno samo stvar: sprejmi povabila, ki bi jih sicer zavrnila, ker si utrujena. Za to srečanje moraš biti nekje, kjer nisi nameravala biti.</div></div>"
+    },
+    {
+     "t": "Kje, in zakaj še ne",
+     "s": "To ne bo zmenek",
+     "h": "<div class=\"ra\"><p>Ne v aplikaciji za zmenke ne na večerji, ki bi jo kdo pripravil, da bi se spoznala. Zgodilo se bo tam, kjer bosta oba po čisto drugih opravkih: ljudje hodijo mimo, na nekaj se čaka in pojavi se nekdo, ki pozna vsakega od vaju posebej in niti ne sluti, da vaju pravkar povezuje.</p><p>Vajin prvi pogovor bo o čisti malenkosti. Vseeno si ga zapomni: čez leto dni ga bosta pripovedovala kot prizor iz filma.</p><h3>Kar najbolj boli</h3><p>Če je že prekrižal tvojo pot in se ni zgodilo nič, ti najprej pride na misel najhujša razlaga: <i>nisem mu bila všeč</i>. Karta pravi drugače.</p><p>V tvoje življenje je prišel v času, ko se mu je zdelo, da nima česa ponuditi. Želje mu ni manjkalo: ni pa bil v stanju, da bi še kaj izgubil. In kadar se približaš človeku, ki ti res nekaj pomeni, vedno tvegaš, da ga izgubiš.</p><div class=\"dk\"><p class=\"k\">Podrobnost, ki se je pokazala trikrat</p><p><b>Ozrl se je.</b> V nekem trenutku si ti šla naprej, on pa se je ozrl za tabo. Tega nisi nikoli izvedela. Naj te to ne žalosti: sled je že v obeh. Manjkal je samo pravi trenutek.</p></div></div>"
+    },
+    {
+     "t": "Kako ga boš prepoznala",
+     "s": "Pet znakov",
+     "h": "<div class=\"ra\"><p>Portret ti kaže smer, ni pa fotografija: morda je kakšno leto starejši ali gladko obrit. Tole pa se ne spremeni.</p><div class=\"dk\"><p class=\"k\">Znak, ki nikoli ne vara</p><p>Imela boš občutek, da pogovor <b>nadaljujeta</b>, ne da ga šele začenjata.</p></div><ol><li><b>Njegov glas te doseže pred obrazom.</b> Obrnila se boš zaradi zvoka, ne zaradi podobe.</li><li><b>Preden odgovori, pomolči sekundo predolgo.</b> Ne okleva: izbira pravo besedo.</li><li><b>Njegove dlani so velike za njegovo postavo</b> in med govorjenjem jih malo uporablja. Ko z roko vendarle zamahne, mu to, kar govori, res nekaj pomeni.</li><li><b>Tvoj pogled zadrži sekundo dlje kot ti.</b> To ni izzivanje: nekaj si potrjuje.</li><li><b>Star je od 34 do 38 let ali pa je videti toliko.</b> Na njegovem obrazu je desetletje, ki ga je preživel na mah.</li></ol></div>"
+    },
+    {
+     "t": "Od danes do marca",
+     "s": "Štiri stvari in nobena ni čakanje",
+     "h": "<div class=\"ra\"><ol><li><b>Zaključi, kar je ostalo odprto.</b> Z nekom iz preteklosti te še čaka neizrečen pogovor. Novo potrebuje prazen prostor.</li><li><b>Dvakrat na teden več reci da</b> tistemu, kar sicer zavrneš zaradi utrujenosti. Za srečanje moraš biti med ljudmi.</li><li><b>Portret poglej enkrat na teden,</b> ne vsak dan. Če ga gledaš vsak dan, postane samo še risba.</li><li><b>Zapisuj si nenavadna srečanja,</b> tista, o katerih razmišljaš dlje, kot bi si zaslužila. Marca bo ta seznam dobil smisel.</li></ol><blockquote>Prvič je bilo zato, da pusti sled. Drugič bo zato, da ga prepoznaš.</blockquote><div class=\"box\"><b>Tvoj naslednji korak</b>Odpri »Moj 21-dnevni načrt« in opravi 1. dan. Vse te štiri stvari so že razporejene po dnevih.</div></div>"
+    }
+   ]
+  },
+  "plan": {
+   "t": "Moj 21-dnevni načrt",
+   "s": "10 minut na dan",
+   "items": [
+    {
+     "t": "Kako poteka načrt",
+     "s": "Kako poteka načrt",
+     "h": "<div class=\"ra\"><p class=\"lead\">Ena drobna stvar na dan. Z zvezkom ob sebi in brez naglice.</p><div class=\"card\"><b>1. teden · Izpusti</b><br>Zaključiš, kar je ostalo odprto, in narediš prostor.</div><div class=\"card\"><b>2. teden · Odpri se</b><br>Spet greš med ljudi in se vrneš v svoje življenje.</div><div class=\"card\"><b>3. teden · Prepoznaj</b><br>Učiš se gledati, poslušati in ne prehitevati.</div><h3>Če kakšen dan izpustiš</h3><p>Nič hudega, ni ti treba začeti znova. Nadaljuj z dnem, ki je na vrsti. Po en dan naenkrat: če narediš tri skupaj, se te ne bo zares dotaknil nobeden.</p><div class=\"box\">Ob koncu vsakega dne tapni »Opravljeno«: tako boš videla, kako daleč si že prišla.</div></div>"
+    },
+    {
+     "t": "1. dan · Poglej ga enkrat",
+     "s": "Poglej ga enkrat",
+     "h": "<div class=\"ra\"><p class=\"k\">1. dan / 21</p><p class=\"lead\">Danes s portretom ne počneš ničesar. Samo gledaš ga.</p><div class=\"card\"><p class=\"k\">Danes naredi tole</p><ol><li>Usedi se sama, telefon naj bo utišan.</li><li>Odpri »Njegov obraz« in ga dve minuti glej, ne da bi brala.</li><li>V zvezek zapiši prvo besedo, ki ti je prišla na misel.</li></ol></div><div class=\"dk\"><p class=\"k\">Marta pravi</p><p>Ne popravljaj je. Prva je tista, ki šteje.</p></div></div>"
+    },
+    {
+     "t": "2. dan · Nedokončani pogovor",
+     "s": "Nedokončani pogovor",
+     "h": "<div class=\"ra\"><p class=\"k\">2. dan / 21</p><p class=\"lead\">V tvoji preteklosti je nekdo, s komer je nekaj ostalo neizrečeno. Danes to samo poimenuj.</p><div class=\"card\"><p class=\"k\">Danes naredi tole</p><ol><li>Na vrh lista napiši njegovo ime.</li><li>Pod njim dokončaj stavek: »Nikoli ti nisem povedala, da …«.</li><li>List prepogni in ga spravi. Jutri ga boš potrebovala.</li></ol></div><div class=\"dk\"><p class=\"k\">Marta pravi</p><p>Ko stvar poimenuješ, jo že začneš izpuščati.</p></div><div class=\"box\"><b>Branje za danes</b>Obredi slovesa · 1. poglavje</div></div>"
+    },
+    {
+     "t": "3. dan · Pismo, ki ga ne pošlješ",
+     "s": "Pismo, ki ga ne pošlješ",
+     "h": "<div class=\"ra\"><p class=\"k\">3. dan / 21</p><p class=\"lead\">Vzemi včerajšnji list in napiši vse do konca. Nikomur ga ne boš dala.</p><div class=\"card\"><p class=\"k\">Danes naredi tole</p><ol><li>Piši 15 minut, ne da bi vmes brala za nazaj.</li><li>Končaj z besedami: »Od danes naprej izpuščam …«.</li><li>Pismo daj v ovojnico. Ne pošiljaj ga kot sporočilo.</li></ol></div><div class=\"dk\"><p class=\"k\">Marta pravi</p><p>To pismo ni zanj. Je zate.</p></div><div class=\"box\"><b>Branje za danes</b>Obredi slovesa · 3. poglavje</div></div>"
+    },
+    {
+     "t": "4. dan · Kaj je bilo in česa ni bilo",
+     "s": "Kaj je bilo in česa ni bilo",
+     "h": "<div class=\"ra\"><p class=\"k\">4. dan / 21</p><p class=\"lead\">Danes na tisto zgodbo poglej z dejstvi, ne s hrepenenjem.</p><div class=\"card\"><p class=\"k\">Danes naredi tole</p><ol><li>List razdeli na dva dela: »Kaj je bilo« in »Česa ni bilo«.</li><li>Zapiši samo stvari, ki so se res zgodile.</li><li>Enkrat samkrat jih preberi na glas.</li></ol></div><div class=\"dk\"><p class=\"k\">Marta pravi</p><p>Dejstva bolijo manj kot večno premlevanje.</p></div><div class=\"box\"><b>Branje za danes</b>Obredi slovesa · 2. poglavje</div></div>"
+    },
+    {
+     "t": "5. dan · Krivda, ki ni tvoja",
+     "s": "Krivda, ki ni tvoja",
+     "h": "<div class=\"ra\"><p class=\"k\">5. dan / 21</p><p class=\"lead\">Vsaka od nas nosi nekaj, kar nikoli ni bilo njeno breme.</p><div class=\"card\"><p class=\"k\">Danes naredi tole</p><ol><li>Zapiši krivdo, ki jo že dolgo vlačiš s sabo.</li><li>Zraven označi, kateri del je bil tvoj in kateri ne.</li><li>Prečrtaj del, ki ni bil tvoj.</li></ol></div><div class=\"dk\"><p class=\"k\">Marta pravi</p><p>Ni tvoja naloga, da plačuješ za to, kar je naredil nekdo drug.</p></div><div class=\"box\"><b>Branje za danes</b>Pisma za vrnitev k sebi · 2. poglavje</div></div>"
+    },
+    {
+     "t": "6. dan · Naredi prostor doma",
+     "s": "Naredi prostor doma",
+     "h": "<div class=\"ra\"><p class=\"k\">6. dan / 21</p><p class=\"lead\">Novo potrebuje prazen prostor in to velja tudi čisto dobesedno.</p><div class=\"card\"><p class=\"k\">Danes naredi tole</p><ol><li>Izberi predal ali nočno omarico.</li><li>Vzemi ven eno samo stvar, ki te veže na staro zgodbo.</li><li>To mesto očisti in ga pusti prazno.</li></ol></div><div class=\"dk\"><p class=\"k\">Marta pravi</p><p>Ne napolni ga. Naj praznina ostane.</p></div></div>"
+    },
+    {
+     "t": "7. dan · Počitek in pogled nazaj",
+     "s": "Počitek in pogled nazaj",
+     "h": "<div class=\"ra\"><p class=\"k\">7. dan / 21</p><p class=\"lead\">Prvi teden je za tabo. Danes ni nove naloge.</p><div class=\"card\"><p class=\"k\">Danes naredi tole</p><ol><li>Znova preberi, kar si zapisala od 1. do 6. dne.</li><li>Označi stavek, ki se te je najbolj dotaknil.</li><li>Dve minuti spet glej svoj portret.</li></ol></div><div class=\"dk\"><p class=\"k\">Marta pravi</p><p>Bodi pozorna, ali danes vidiš kaj, česar prvi dan nisi.</p></div></div>"
+    },
+    {
+     "t": "8. dan · Prvi da",
+     "s": "Prvi da",
+     "h": "<div class=\"ra\"><p class=\"k\">8. dan / 21</p><p class=\"lead\">Ta teden greš spet med ljudi. Začneva z majhnim korakom.</p><div class=\"card\"><p class=\"k\">Danes naredi tole</p><ol><li>Spomni se povabila, ki ga zaradi utrujenosti kar naprej zavračaš.</li><li>Še danes odgovori z da, s sporočilom in brez dolgega premišljevanja.</li><li>Zapiši si, s kom se dobiš in kdaj.</li></ol></div><div class=\"dk\"><p class=\"k\">Marta pravi</p><p>Da se srečata, moraš nekje biti.</p></div></div>"
+    },
+    {
+     "t": "9. dan · Kaj potrebuješ",
+     "s": "Kaj potrebuješ",
+     "h": "<div class=\"ra\"><p class=\"k\">9. dan / 21</p><p class=\"lead\">Preden pogledaš koga drugega, poglej sebe.</p><div class=\"card\"><p class=\"k\">Danes naredi tole</p><ol><li>Zapiši tri stvari, ki jih v zvezi potrebuješ.</li><li>Zapiši tri, na katere ne pristajaš več.</li><li>Seznam prilepi tja, kjer ga boš videla.</li></ol></div><div class=\"dk\"><p class=\"k\">Marta pravi</p><p>To ne pomeni, da hočeš preveč. Pomeni, da veš, kaj hočeš.</p></div><div class=\"box\"><b>Branje za danes</b>Kontrolni seznam prave povezave · 1. poglavje</div></div>"
+    },
+    {
+     "t": "10. dan · Spremeni pot",
+     "s": "Spremeni pot",
+     "h": "<div class=\"ra\"><p class=\"k\">10. dan / 21</p><p class=\"lead\">Danes nekaj, kar počneš vedno, naredi drugače.</p><div class=\"card\"><p class=\"k\">Danes naredi tole</p><ol><li>Pojdi po drugi ulici, ob drugi uri ali v drugo trgovino.</li><li>Za ta čas pospravi telefon.</li><li>Glej obraze. Ne išči: samo glej.</li></ol></div><div class=\"dk\"><p class=\"k\">Marta pravi</p><p>Zgodilo se bo tam, kjer bosta oba po drugih opravkih.</p></div></div>"
+    },
+    {
+     "t": "11. dan · Tvoj zemljevid srečanj",
+     "s": "Tvoj zemljevid srečanj",
+     "h": "<div class=\"ra\"><p class=\"k\">11. dan / 21</p><p class=\"lead\">Nekdo pozna vsakega od vaju posebej. Danes pomisli, kdo bi to lahko bil.</p><div class=\"card\"><p class=\"k\">Danes naredi tole</p><ol><li>Zapiši pet ljudi, ki poznajo veliko drugih.</li><li>Enemu od njih piši, samo da ga vprašaš, kako je.</li><li>O portretu mu še ničesar ne povej.</li></ol></div><div class=\"dk\"><p class=\"k\">Marta pravi</p><p>Nikogar ne prosi, naj ti koga predstavi. Samo spet bodi zraven.</p></div></div>"
+    },
+    {
+     "t": "12. dan · Pomiri nemir",
+     "s": "Pomiri nemir",
+     "h": "<div class=\"ra\"><p class=\"k\">12. dan / 21</p><p class=\"lead\">Če te je danes zagrabil tisti »kaj pa, če se ne zgodi?«, je ta dan zate.</p><div class=\"card\"><p class=\"k\">Danes naredi tole</p><ol><li>Vdihni, ko šteješ do 4, in izdihni, ko šteješ do 6. Desetkrat.</li><li>Zapiši vprašanje, ki te teži.</li><li>Zraven zapiši, kaj ta trenutek potrebuješ.</li></ol></div><div class=\"dk\"><p class=\"k\">Marta pravi</p><p>Vprašanje je samo ovoj. Resnična je potreba v njem.</p></div><div class=\"box\"><b>Branje za danes</b>Pisma za vrnitev k sebi · 3. poglavje</div></div>"
+    },
+    {
+     "t": "13. dan · Nekaj samo zate",
+     "s": "Nekaj samo zate",
+     "h": "<div class=\"ra\"><p class=\"k\">13. dan / 21</p><p class=\"lead\">Ne zato, da bi bila všeč njemu. Zato, da se vrneš k sebi.</p><div class=\"card\"><p class=\"k\">Danes naredi tole</p><ol><li>Izberi nekaj, kar ti je dobro delo, pa si to opustila.</li><li>Danes temu nameni pol ure.</li><li>Zapiši, kako si se počutila potem.</li></ol></div><div class=\"dk\"><p class=\"k\">Marta pravi</p><p>Ženska, ki živi svoje življenje, se opazi že od daleč.</p></div><div class=\"box\"><b>Branje za danes</b>Pisma za vrnitev k sebi · 4. poglavje</div></div>"
+    },
+    {
+     "t": "14. dan · Drugi da",
+     "s": "Drugi da",
+     "h": "<div class=\"ra\"><p class=\"k\">14. dan / 21</p><p class=\"lead\">Teden skleni tako, da še enkrat rečeš da.</p><div class=\"card\"><p class=\"k\">Danes naredi tole</p><ol><li>Sprejmi ali predlagaj nekaj preprostega: kavo, sprehod.</li><li>Dve minuti glej svoj portret.</li><li>Zapiši, ali je bilo vmes kakšno nenavadno srečanje.</li></ol></div><div class=\"dk\"><p class=\"k\">Marta pravi</p><p>Nenavadna so tista, o katerih razmišljaš dlje, kot bi bilo treba.</p></div></div>"
+    },
+    {
+     "t": "15. dan · Uri svoj posluh",
+     "s": "Uri svoj posluh",
+     "h": "<div class=\"ra\"><p class=\"k\">15. dan / 21</p><p class=\"lead\">Njegov glas te doseže pred obrazom. Ta teden se učiš prepoznavati.</p><div class=\"card\"><p class=\"k\">Danes naredi tole</p><ol><li>Znova preberi »Kako ga boš prepoznala«.</li><li>Danes na ulici poslušaj glasove, ne da bi se obrnila.</li><li>Zapiši, ali si ob katerem kaj začutila.</li></ol></div><div class=\"dk\"><p class=\"k\">Marta pravi</p><p>Globlji je, kot bi pričakovala po obrazu.</p></div></div>"
+    },
+    {
+     "t": "16. dan · Besede in dejanja",
+     "s": "Besede in dejanja",
+     "h": "<div class=\"ra\"><p class=\"k\">16. dan / 21</p><p class=\"lead\">Da navdušenja ne zamenjaš za zanesljivost.</p><div class=\"card\"><p class=\"k\">Danes naredi tole</p><ol><li>Pomisli na nekoga, ki si ga spoznala.</li><li>V dva stolpca zapiši, kaj je rekel in kaj je naredil.</li><li>Poglej, ali se ujema.</li></ol></div><div class=\"dk\"><p class=\"k\">Marta pravi</p><p>Zanesljivost pokaže šele čas.</p></div><div class=\"box\"><b>Branje za danes</b>Kontrolni seznam prave povezave · 2. poglavje</div></div>"
+    },
+    {
+     "t": "17. dan · Spoštovanje je temelj",
+     "s": "Spoštovanje je temelj",
+     "h": "<div class=\"ra\"><p class=\"k\">17. dan / 21</p><p class=\"lead\">Naj bo podoben portretu ali ne, o tem se ne pogajaš.</p><div class=\"card\"><p class=\"k\">Danes naredi tole</p><ol><li>Preberi poglavje o spoštovanju.</li><li>Zapiši tri svoje meje, vsako v enem kratkem stavku.</li><li>Eno od njih vadi na glas.</li></ol></div><div class=\"dk\"><p class=\"k\">Marta pravi</p><p>Če s tabo ne ravna lepo, ni zate, pa naj bo kdorkoli.</p></div><div class=\"box\"><b>Branje za danes</b>Kontrolni seznam prave povezave · 3. poglavje</div></div>"
+    },
+    {
+     "t": "18. dan · Ne lovi ga in ne izgini",
+     "s": "Ne lovi ga in ne izgini",
+     "h": "<div class=\"ra\"><p class=\"k\">18. dan / 21</p><p class=\"lead\">Zdel se ti bo zadržan. Danes se učiš, da ga ne priganjaš.</p><div class=\"card\"><p class=\"k\">Danes naredi tole</p><ol><li>Pomisli, kaj narediš, kadar kdo dolgo ne odgovori.</li><li>Zapiši, kaj boš naslednjič naredila namesto tega.</li><li>Shrani si to med zapiske v telefonu.</li></ol></div><div class=\"dk\"><p class=\"k\">Marta pravi</p><p>Tipa, kje je. Pusti mu čas.</p></div><div class=\"box\"><b>Branje za danes</b>Kontrolni seznam prave povezave · 4. poglavje</div></div>"
+    },
+    {
+     "t": "19. dan · Pismo njemu, ki prihaja",
+     "s": "Pismo njemu, ki prihaja",
+     "h": "<div class=\"ra\"><p class=\"k\">19. dan / 21</p><p class=\"lead\">Danes pišeš s pogledom naprej.</p><div class=\"card\"><p class=\"k\">Danes naredi tole</p><ol><li>Začni z besedami: »Ko sem s tabo, se počutim …«.</li><li>Piši v sedanjiku, kot da se že dogaja.</li><li>Pismo spravi tja, kjer si 6. dan naredila prostor.</li></ol></div><div class=\"dk\"><p class=\"k\">Marta pravi</p><p>Ne opisuj, kakšen je on. Opiši, kako se počutiš ti.</p></div><div class=\"box\"><b>Branje za danes</b>Pisma za vrnitev k sebi · 5. poglavje</div></div>"
+    },
+    {
+     "t": "20. dan · Seznam nenavadnih srečanj",
+     "s": "Seznam nenavadnih srečanj",
+     "h": "<div class=\"ra\"><p class=\"k\">20. dan / 21</p><p class=\"lead\">Danes zbereš vsa srečanja, ki si si jih zapisovala.</p><div class=\"card\"><p class=\"k\">Danes naredi tole</p><ol><li>Znova preberi ves zvezek.</li><li>Podčrtaj imena, kraje ali stavke, ki se ponavljajo.</li><li>Lepo jih prepiši na en sam list.</li></ol></div><div class=\"dk\"><p class=\"k\">Marta pravi</p><p>Marca bo ta seznam dobil smisel.</p></div></div>"
+    },
+    {
+     "t": "21. dan · Pripravljena na marec",
+     "s": "Pripravljena na marec",
+     "h": "<div class=\"ra\"><p class=\"k\">21. dan / 21</p><p class=\"lead\">Uspelo ti je, draga moja. In nisi več ista kot na začetku.</p><div class=\"card\"><p class=\"k\">Danes naredi tole</p><ol><li>Poglej svoj portret in zapiši besedo, ki ti pride na misel danes.</li><li>Primerjaj jo s tisto s 1. dne.</li><li>V koledar si vpiši okno: 9.–19. marec.</li></ol></div><div class=\"dk\"><p class=\"k\">Marta pravi</p><p>Od zdaj naprej: enkrat na teden poglej portret in dvakrat na teden reci da.</p></div><div class=\"box\"><b>Branje za danes</b>Obredi slovesa · 5. poglavje</div></div>"
+    }
+   ]
+  },
+  "help": {
+   "t": "Pomoč",
+   "s": "Pogosta vprašanja",
+   "items": [
+    {
+     "t": "Pogosta vprašanja",
+     "s": "Kar me najpogosteje sprašujete",
+     "h": "<div class=\"ra\"><details><summary>Ali bom kaj prejela domov?</summary><p>Ne. Tvoj nakup je digitalen in to je ta aplikacija. Vse prebereš tukaj, vsaka knjiga pa ima tudi svoj PDF za prenos.</p></details><details><summary>Kako spet vstopim?</summary><p>Z istim e-poštnim naslovom, ki si ga navedla ob nakupu. Če si aplikacijo shranila na telefon, samo tapni ikono.</p></details><details><summary>Kaj pa, če ga po obrazu ne prepoznam?</summary><p>Portret ti kaže smer, ni pa fotografija. Morda je kakšno leto starejši ali gladko obrit. Ravnaj se po petih znakih.</p></details><details><summary>Kaj pa, če pride marec in se ne zgodi nič?</summary><p>Datum je sredina časovnega okna, ne dogovorjen zmenek. To je simbolno branje: usmerja te, ne daje pa zagotovil. Še naprej hodi med ljudi in znova preberi svoj zvezek.</p></details><details><summary>Izpustila sem en dan načrta. Moram začeti znova?</summary><p>Ne. Nadaljuj z dnem, ki je na vrsti.</p></details><details><summary>V Trgovini sem nekaj kupila. Kje je to?</summary><p>V nekaj minutah pride na e-poštni naslov, ki si ga vpisala ob plačilu. Če sporočila ne najdeš, preveri vsiljeno pošto ali mapo Promocije.</p></details><details><summary>Kako prosim za pomoč?</summary><p>Odgovori na e-poštno sporočilo, ki si ga prejela ob nakupu, in tam ti bomo odpisali.</p></details></div>"
+    },
+    {
+     "t": "Preden nadaljuješ",
+     "s": "Čemu je to namenjeno in čemu ne",
+     "h": "<div class=\"ra\"><p>Ta aplikacija je digitalno gradivo za tarot in simbolno branje, namenjeno razvedrilu in dobremu počutju. Ne nadomešča strokovne pomoči in ne obljublja rezultatov.</p><div class=\"box\"><b>Če si v težkem položaju</b>Če kdo s tabo grdo ravna, te nadzoruje ali ti vzbuja strah, to ni ljubezen. Če si v nevarnosti, pokliči 113 ali 112. Pokličeš lahko tudi SOS telefon za ženske in otroke, žrtve nasilja: 080 11 55.</div></div>"
+    }
+   ]
+  }
+ }
+}

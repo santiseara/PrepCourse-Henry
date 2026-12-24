@@ -1,3 +1,6 @@
+## 2026-12-24 — Retrato del Amor en esloveno
+- Tienda `portret-ljubezni` (16,90 € / US$ 17,90), Marta Potočnik: quiz con 2 voces, 8 productos, checkout con banner y cabeceras, embudo de 8 TSL activo y app `portret-ljubezni-app`. 10 ads RETRATO-SL-01 a 10 en montaje. Guiones y descripción en OUTPUTS. WIKI `retrato-del-amor.md` (sección 🇸🇮), `app-de-entrega-area-impul.md`, index. Scripts en `retrato-amor/sl/`, `libro_sl.py`. RAW: nada procesado.
+
 ## 2026-12-23 — Ton Code de Naissance (Francia)
 - Oferta nueva de numerología: tienda `ton-code-de-naissance` con quiz, 8 productos, checkout y 4 UP + 4 DS activos; 10 anuncios CN01 a CN10 en Drive. WIKI `ton-code-de-naissance-fr.md` (nueva), index, guiones en OUTPUTS y scripts. RAW: nada procesado.
 

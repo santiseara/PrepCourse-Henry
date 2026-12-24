@@ -1,5 +1,5 @@
 # Vidas Pasadas EN / HU / PL: traduce el quiz argentino SIN tocar diseño ni lógica (mismo método que fr/build_fr.py).
-# Uso: python3 build_idioma.py en|hu|pl|de|pt|cs|uk|bg|sk|no|fi|ja [iframe.txt] [segundos_oferta]
+# Uso: python3 build_idioma.py en|hu|pl|de|pt|cs|uk|bg|sk|no|fi|ja|sl [iframe.txt] [segundos_oferta]
 import sys, os, re
 L = sys.argv[1]
 SRC = os.path.expanduser('~/Desktop/Vidas Pasadas/landing/quiz-vidas-pasadas.html')
@@ -14,6 +14,7 @@ OUT = os.path.expanduser({'en': '~/Desktop/Vidas Pasadas/ingles/landing/quiz-pas
                           'sk': '~/Desktop/Vidas Pasadas/eslovaco/landing/quiz-tvoj-minuly-zivot.html',
                           'no': '~/Desktop/Vidas Pasadas/noruego/landing/quiz-ditt-tidligere-liv.html',
                           'fi': '~/Desktop/Vidas Pasadas/finlandes/landing/quiz-edellinen-elamasi.html',
+                          'sl': '~/Desktop/Vidas Pasadas/esloveno/landing/quiz-tvoje-preteklo-zivljenje.html',
                           'ja': '~/Desktop/Vidas Pasadas/japones/landing/quiz-anata-no-zensei.html'}[L])
 s = open(SRC, encoding='utf-8').read()
 SEG = sys.argv[3] if len(sys.argv) > 3 else '0'
@@ -850,6 +851,70 @@ T['ja'] = [
  "'このテストは、娯楽と自己理解を目的としたものです。医療、心理、金融に関する専門的な助言に代わるものではありません。'",
  "E.nombre = E.nombre || 'はなこ';",
 ]
+T['sl'] = [
+ '<html lang="sl-SI">',
+ '<title>Test preteklega življenja — Brezplačen test</title>',
+ '>Kontakt</a>', '>Pravilnik o zasebnosti</a>', '>Pogoji uporabe</a>', '>ŽELIM SVOJE BRANJE</a>',
+ '<template id="vsl-template"></template>',
+ "MARCA          : 'Tvoje preteklo življenje'", "EMPRESA        : 'Tvoje preteklo življenje'",
+ 'PRECIO         : 16.9,',
+ 'PRECIO_TACHADO : 338,           /* stack del VSL SL: 247 + 27 + 37 + 27 = 338 € · 16,90 € */',
+ 'SEGUNDOS_OFERTA: ' + SEG + ',           /* = el 7:30 del VSL argentino, misma frase en el VSL esloveno */',
+ "function pesos(n){ return n.toLocaleString('sl-SI', {minimumFractionDigits: n % 1 ? 2 : 0, maximumFractionDigits: 2}) + ' €'; }",
+ "var ahorro = Math.round((CONFIG.PRECIO_TACHADO - CONFIG.PRECIO) * 100) / 100;",
+ "var f  = E.dia + '. ' + (E.mes + 1) + '. ' + E.anio;",
+ "['Januar','Februar','Marec','April','Maj','Junij','Julij','Avgust','September','Oktober','November','December']",
+ 'data-back>← Nazaj</button>', "'Korak ' + paso + ' od ' + TOTAL_PREG",
+ '<span class="badge">BREZPLAČEN TEST</span>',
+ 'Odkrij, <b>kdo si bil/a</b> v&nbsp;<em>preteklem življenju</em>',
+ 'Odgovori na 7 hitrih vprašanj. Tvoje <strong>številke</strong> pokažejo, kdo si bil/a — in zakaj to pojasni toliko tega, kar se ti dogaja danes.',
+ '<p class="sosTxt">Si:</p>', '<div class="lb">ŽENSKA</div>', '<div class="lb">MOŠKI</div>',
+ '⏱ Traja manj kot 2 minuti · 🔒 100 % anonimno',
+ "var est = { 0:'Zima', 3:'Pomlad', 6:'Poletje', 9:'Jesen' };",
+ "var lbl = { 0:'Januar – Marec', 3:'April – Junij', 6:'Julij – September', 9:'Oktober – December' };",
+ "titulo('V katerem <em>mesecu</em> imaš rojstni dan?')", "titulo('In kateri <em>dan</em>?')",
+ "titulo('V katerem <em>desetletju</em> je tvoje leto rojstva?')", "titulo('In katero <em>leto</em>?')",
+ "g('Poročena ali v zvezi','Poročen ali v zvezi')", "g('Ločena','Ločen')", "g('Vdova','Vdovec')", "g('Samska','Samski')",
+ "titulo('Trenutno <em>si</em>:')",
+ "[['💰','Denar'], ['❤️','Ljubezen'], ['🌿','Zdravje'], ['🧘','Mir in sreča']]",
+ "titulo('Katero področje tvojega življenja se vedno <em>zatakne</em> na istem mestu?')",
+ "['🌀','Zadnji hip pade v vodo']", "['⚡','Pojavi se nekaj nepričakovanega']", "['🤝','Konča se v rokah nekoga drugega']",
+ "g('Sama se zaviram','Sam se zaviram')",
+ "titulo('Ko se nekaj dobrega <em>skoraj uresniči</em>, kaj se običajno zgodi?')",
+ "titulo('Kako ti je <em>ime</em>?')",
+ 'Tvoje branje nastane iz tvojega imena in datuma rojstva. Nič več.',
+ 'placeholder="Vpiši svoje ime"', '>TAPNI ZA NADALJEVANJE</button>',
+ "Analiziram tvoje odgovore, ",
+ 'Seštevam številke tvojega datuma rojstva', 'Povezujem tvojo številko s tvojim imenom', 'Iščem vzorec, ki se ponavlja', 'Odpiram zapis tvojega preteklega življenja',
+ '<div class="resKick">Preteklo življenje</div>',
+ '<i>Tvoja pot</i>', '<i>Tvoj dan</i>', '<i>Tvoje karmično število</i>',
+ 'Dve od tvojih treh števil sta že vidni. Tretje — tisto, ki ga nosiš iz preteklosti — se odpre v branju.',
+ 'Tvoj dolg je že najden',
+ "'<h3 class=\"ofTit\"><em>Obred karmične poravnave</em> · ' + esc(E.nombre) + '</h3>'",
+ "<b>Obred karmične poravnave</b>: korak za korakom z Elijasom najdeš življenja, ki so pustila dolg, in jih zapreš, eno za drugim.' + val(247)",
+ "<b>Tvoj Zemljevid preteklih življenj</b>: tvoje karmično število, tvoje ime iz drugega življenja, zakaj se dolg vedno vrača na področju ' + esc(areaTxt()) + ' in kako ga zapreti.'",
+ "<b>Darilo 1 · Olajšanje prve noči</b>: posnetek, ki ga poslušaš še danes pred spanjem.' + val(27)",
+ "<b>Darilo 2 · Zemljevid karmičnih vezi</b>: kdo iz tvoje družine s tabo nosi star dolg.' + val(37)",
+ "<b>Darilo 3 · Koledar tvojih najmočnejših dni</b>: vse leto, izračunano iz tvojega datuma rojstva.' + val(27)",
+ '<div class="kk">V tvojem Zemljevidu</div>', '<h4>Tvoj portret iz preteklega življenja</h4>',
+ 'Razkrije se s tvojim Zemljevidom, skupaj s tvojim imenom iz drugega življenja',
+ "'<div class=\"vtot\">Skupna vrednost: <s>'",
+ "'<span class=\"ahorro\">Prihraniš ' + pesos(ahorro) + ' · −' + off + ' %</span>'",
+ "'<div class=\"cuotas\"><b>Enkratno plačilo</b> · manj kot večerja v restavraciji</div>'",
+ '>ŽELIM SVOJ OBRED PORAVNAVE</a>',
+ '<span>⚡ Posnetek takoj</span><span>🔒 Varno plačilo</span><span>↩️ Garancija 30 dni</span>',
+ 'font-size="10.5" letter-spacing="1.2" fill="url(#sg)">DNI</text>', 'fill="#A99CC4">GARANCIJA</text>',
+ '<p><b>Garancija kot stisk roke.</b> Če kadar koli v <b>30 dneh</b> začutiš, da to ni zate, nam piši in vrnemo ti vsak cent. Brez vprašanj. In tri darila ti vseeno ostanejo.</p>',
+ "'Enkratno plačilo · Brez naročnine · Posnetek dobiš takoj, svoj Zemljevid pa po e-pošti v 24 urah</p>'",
+ "(n ? 'Vrednost: ' + pesos(n) : 'Vključeno')",
+ "['denarja','ljubezni','zdravja','notranjega miru']",
+ "'<div class=\"tag\">Tvoje branje na videu</div>'",
+ "'<p>Video se bo prikazal čez trenutek.</p>'",
+ "av.innerHTML = '';",
+ "'. Vse pravice pridržane.<br>'",
+ "'Ta test je namenjen zabavi in osebnemu spremljanju. Ne nadomešča zdravstvenega, psihološkega ali finančnega svetovanja.'",
+ "E.nombre = E.nombre || 'Ana';",
+]
 assert len(K) == len(T[L]), (len(K), len(T[L]))
 falta = [a[:90] for a in K if a not in s]
 assert not falta, 'NO ESTÁN: ' + repr(falta)
@@ -892,7 +957,7 @@ if len(sys.argv) > 2 and sys.argv[2] != '-':
     s = s.replace('<template id="vsl-template"></template>', '<template id="vsl-template">' + ifr + '</template>')
 vis = re.sub(r'data:[^"\')]+', '', s)
 vis = re.sub(r'/\*.*?\*/', '', vis, flags=re.S)
-for w in ['Volver', 'Paso ', 'naciste' if L != 'pt' else 'zzz', 'Ritual de Saldo' if L != 'pt' else 'zzz', 'cuotas de', 'Regalo ', 'Mapa de', 'Tocá', 'Escribí', 'Mercado Pago', 'GRATIS' if L != 'no' else 'TEST GRATIS', ' vos ', 'Elías' if L in ('hu', 'pt', 'uk', 'bg', 'sk', 'no', 'fi', 'ja') else 'zzz']:
+for w in ['Volver', 'Paso ', 'naciste' if L != 'pt' else 'zzz', 'Ritual de Saldo' if L != 'pt' else 'zzz', 'cuotas de', 'Regalo ', 'Mapa de', 'Tocá', 'Escribí', 'Mercado Pago', 'GRATIS' if L != 'no' else 'TEST GRATIS', ' vos ', 'Elías' if L in ('hu', 'pt', 'uk', 'bg', 'sk', 'no', 'fi', 'ja', 'sl') else 'zzz']:
     assert w not in vis, 'QUEDÓ: ' + w
 os.makedirs(os.path.dirname(OUT), exist_ok=True)
 open(OUT, 'w', encoding='utf-8').write(s)

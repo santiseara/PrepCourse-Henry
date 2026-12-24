@@ -1,0 +1,89 @@
+{
+ "L": {
+  "back": "Nazaj",
+  "hello": "Živijo, jaz sem Elijas",
+  "your_purchase": "Tvoj nakup",
+  "purchase_text": "To, kar imaš pred sabo, <b>je tvoj izdelek</b>. Tvoj Zemljevid preteklih življenj, Obred karmične poravnave in tvoja darila so tukaj notri. Po pošti ali na dom ne dobiš ničesar.",
+  "chip1": "100 % digitalno",
+  "chip2": "Bereš na telefonu",
+  "chip3": "Za vedno",
+  "btn_main": "Odpri moj Zemljevid",
+  "btn_save": "Shrani na telefon",
+  "hero_kicker": "Tvoj karmični zapis",
+  "hero_title": "Tvoj Zemljevid je pripravljen",
+  "hero_btn": "Začni brati",
+  "plan_kicker": "Tvoj Zemljevid · korak za korakom",
+  "day_short": "DEL",
+  "plan_continue": "Nadaljuj z delom {n}",
+  "plan_start": "Začni z Elijasovim pismom",
+  "all_about": "",
+  "extras_kicker": "Dodatki",
+  "extras_title": "Za zapiranje drugih dolgov",
+  "extras_sub": "Če želiš narediti še korak naprej.",
+  "gifts_title": "Tvoja darila",
+  "gifts_sub": "Za trenutke, ko jih boš potrebovala",
+  "nav_home": "Domov",
+  "nav_plan": "Zemljevid",
+  "nav_gifts": "Darila",
+  "nav_shop": "Trgovina",
+  "nav_help": "Pomoč",
+  "of_done": "od {n} prebranih",
+  "day": "Del",
+  "read_first": "Najprej preberi to",
+  "read_of": "{a} od {b} prebranih",
+  "chapter": "Poglavje",
+  "save_pdf": "Shrani kot PDF",
+  "shop_title": "Elijasova trgovina",
+  "shop_sub": "Vsak se plača samo enkrat in ga dobiš po e-pošti.",
+  "done": "Prebrano",
+  "mark_done": "Označi kot prebrano",
+  "next": "Naprej",
+  "sheet_q": "Ga dodaš svojemu Zemljevidu?",
+  "one_payment": "Enkratno plačilo. Dobiš ga po e-pošti.",
+  "buy": "Kupi zdaj",
+  "secure": "Varno plačilo · 30-dnevna garancija",
+  "already": "Ga že imaš? Najdeš ga v e-pošti, ki si jo vpisala ob plačilu.",
+  "no_thanks": "Ne, hvala",
+  "listen": "Poslušaj ga nocoj leže, s slušalkami in ob ugasnjeni luči.",
+  "audio_title": "Poslušaj posnetek"
+ },
+ "mods": {
+  "start": {
+   "t": "Začni tukaj",
+   "s": "2 minuti",
+   "items": [
+    {
+     "t": "Tvoj nakup",
+     "s": "Kaj imaš in kje to najdeš",
+     "h": "<div class=\"ra\"><p class=\"lead\">Vse iz tvojega nakupa je v tej aplikaciji. Shrani si povezavo in se vračaj, kadar koli želiš: tvoja je za vedno.</p><h3>Kaj je znotraj</h3><ul class=\"ck\"><li><b>Tvoj Zemljevid preteklih življenj</b>: kako najdeš svoja tri števila, devet zapisov (kdo si v tistem življenju, katero ime nosiš, kateri dolg je ostal odprt in kje se oglaša danes) in kaj lahko pričakuješ po poravnavi.</li><li><b>Obred karmične poravnave</b>: trije koraki, razloženi drug za drugim.</li><li><b>Tvoja tri darila</b>, v zavihku Darila.</li></ul><div class=\"box\"><b>Pomembno</b>To je 100 % digitalni izdelek. Po pošti ali na dom ne dobiš ničesar: to, kar vidiš tukaj, je ves tvoj nakup.</div></div>"
+    },
+    {
+     "t": "Kje začeti",
+     "s": "Vrstni red, ki ga priporoča Elijas",
+     "h": "<div class=\"ra\"><p class=\"lead\">Ni ti treba vsega prebrati danes. Drži se tega vrstnega reda in napreduj s svojim tempom.</p><ul><li><b>Danes:</b> preberi Elijasovo pismo in poišči svoja tri števila (1. korak v Zemljevidu).</li><li><b>Potem:</b> med devetimi zapisi poišči svoje karmično število in v miru preberi samo svojega.</li><li><b>Nocoj:</b> v zavihku Darila poslušaj Olajšanje prve noči.</li><li><b>V naslednjih dneh:</b> zapisuj si znamenja, ki se pojavijo. Na koncu Zemljevida imaš prostor za to.</li></ul><div class=\"box\"><b>En nasvet</b>Obdrži to, kar se te ob branju dotakne v notranjosti. Če v tebi kakšno ime ali prizor odzvanja, ima to svoj razlog.</div></div>"
+    },
+    {
+     "t": "Shrani si aplikacijo na telefon",
+     "s": "Da bo oddaljena en sam dotik",
+     "h": "<div class=\"ra\"><p class=\"lead\">Shrani si jo kot aplikacijo in vedno jo boš imela pri roki, brez iskanja po e-pošti.</p><h3>Na iPhonu (Safari)</h3><ul><li>Tapni gumb za skupno rabo (kvadratek s puščico navzgor).</li><li>Izberi „Dodaj na začetni zaslon“.</li><li>Tapni „Dodaj“.</li></ul><h3>Na Androidu (Chrome)</h3><ul><li>Tapni tri pike zgoraj desno.</li><li>Izberi „Dodaj na začetni zaslon“ ali „Namesti aplikacijo“.</li><li>Potrdi.</li></ul><p>To je to: na telefonu ostane ikona, ki odpre naravnost tvoj Zemljevid.</p></div>"
+    }
+   ]
+  },
+  "help": {
+   "t": "Pomoč",
+   "s": "Pogosta vprašanja",
+   "items": [
+    {
+     "t": "Pogosta vprašanja",
+     "s": "",
+     "h": "<div class=\"ra\"><h3>Ali dobim kaj na dom?</h3><p>Ne. To je 100 % digitalni izdelek: vse je v tej aplikaciji.</p><h3>Kako najdem svoje karmično število?</h3><p>Razloženo je v 1. koraku v Zemljevidu. Potrebuješ svoj datum rojstva in svoje ime, iste podatke kot v testu.</p><h3>V svojem zapisu se ne prepoznam, kaj naj naredim?</h3><p>V miru preračunaj še enkrat: napaka v enem seštevku spremeni število. Če dobiš enako, znova preberi del „Kje se oglaša danes“: skoraj vedno se pokaže tam.</p><h3>Kdaj bom kaj opazila?</h3><p>Vsak ima svoj tempo. Oglej si del „Po poravnavi“ na koncu Zemljevida in si zapisuj vse, kar se spremeni, tudi če se zdi majhno.</p><h3>Kje najdem nakup iz trgovine?</h3><p>Dobiš ga na e-pošto, ki si jo vpisala ob plačilu. Če ga ne vidiš, preveri vsiljeno pošto in mapo s promocijskimi sporočili.</p><h3>Ali lahko zahtevam vračilo denarja?</h3><p>Da. Imaš 30-dnevno garancijo: odgovori na e-sporočilo s potrdilom nakupa in vrnemo ti denar, brez vprašanj.</p></div>"
+    },
+    {
+     "t": "Preden nadaljuješ",
+     "s": "",
+     "h": "<div class=\"ra\"><p>To gradivo je duhovne in razvedrilne narave. Ne nadomešča zdravstvenega, psihološkega, pravnega ali finančnega svetovanja in ne obljublja nobenih rezultatov.</p><div class=\"box\"><b>Če preživljaš težko obdobje</b>Če si v nevarnosti ali ti je zelo hudo, pokliči številko za klic v sili v svoji državi ali prosi za pomoč strokovnjaka.</div></div>"
+    }
+   ]
+  }
+ }
+}

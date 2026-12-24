@@ -1,3 +1,6 @@
+## 2026-12-24 — Caza Argentina y Brasil
+- 7 ofertas nuevas y 1 en duda, con links en OUTPUTS. WIKI `caza-de-ofertas.md` e index. RAW: nada procesado.
+
 ## 2026-12-24 — Vidas Pasadas en esloveno
 - Tienda `tvoje-preteklo-zivljenje` (16,90 € / US$ 17,90), Elijas Vrhovec: quiz, 8 productos, checkout con banner y cabeceras, embudo de 8 TSL activo y app `tvoje-preteklo-zivljenje-app`. 10 ads VP-SI-01 a 10 en Drive y VSL de Panda en vivo (oferta en 716 s). WIKI `vidas-pasadas-si.md` (nueva), index, `app-de-entrega-area-impul.md`. Scripts en `vidas-pasadas/{ebooks-sl,ads-si-1224}` y `unir_sc.py`. RAW: nada procesado.
 

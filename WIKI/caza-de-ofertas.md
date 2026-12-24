@@ -540,6 +540,11 @@ Pedido: *"más ofertas de quiz, pero de otros nichos, bajar de peso, generar ing
 - En la caza de quiz del 05/12 el corte dejó sin cosechar tres huellas limpias: `hacé el test` (279), `descubrí tu` (171) y `selecciona tu edad` (163). Quedan anotadas como el punto de arranque de la próxima.
 - (fuente: conversación del 05/12/2026)
 
+## Caza Argentina y Brasil (24/12/2026)
+- 7 ofertas nuevas: `OUTPUTS/2026-12-24-caza-ar-br.md`. Rindieron los nichos de oficio y profesión (mecánicos, camiones, cosmetología, moda) y el regalo digital personalizado.
+- El total de la página engaña cuando vende varias ofertas: contar por dominio antes de dar el número.
+- Tras unas 16 búsquedas seguidas Facebook recorta a 30 resultados; el total por página se sigue leyendo bien.
+
 ## Relacionado
 [[funnel-hacking]] · [[seleccion-y-modelado-de-oferta]] · [[validacion-de-oferta]] · [[investigacion-de-mercado]] · [[claude-con-meta-ads]] · [[internacionalizacion]] · [[modelo-low-ticket]] · [[angulos-publicitarios]] · [[como-trabajar-con-santiago]]
 

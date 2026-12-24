@@ -1,0 +1,11 @@
+
+/* RTL (hebreo) */
+#ra-app,.sh,#ra-pr{direction:rtl;font-family:Heebo,system-ui,-apple-system,Arial,sans-serif}
+.hd b,.h2,.hero b,.plan .n,.tt,.ra h3,.ra .lead,.ra blockquote,.ra .big,.ra .px strong{font-family:Heebo,system-ui,sans-serif!important}
+.kick,.hero small,.ph,.ra .k,.ra .box>b:first-child,.plan .n small{letter-spacing:0!important}
+.aa{margin-left:0;margin-right:auto}.hd .bk{padding:0 0 0 6px}.go{margin-left:0;margin-right:auto}
+.hero img{right:auto;left:16px;transform:rotate(-3deg)}
+.pr{text-align:right}.pr em s{margin-right:0;margin-left:6px}
+.tl .ok{right:auto;left:8px}
+.ra blockquote{padding:4px 16px 4px 0;border-left:0;border-right:3px solid var(--a)}
+.ra li{padding:0 32px 12px 0}.ra ul>li:before{left:auto;right:6px}.ra ol>li{padding-left:0;padding-right:42px}.ra ol>li:before{left:auto;right:0}.ra .ck li:before{left:auto;right:4px}

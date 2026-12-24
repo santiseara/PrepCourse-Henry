@@ -1,3 +1,6 @@
+## 2026-12-24 — Emergency Medicine en hebreo
+- Tienda `refua-dhufa-efes-sfekot` (69.90 ₪ / US$ 21,15) copiada de la DA: landing e imágenes HE, 8 ebooks IA, embudo 4 UP + 4 DS al 50 % activo, app `refua-dhufa-efes-sfekot-app` y 10 ads EM01-EM10 en Drive ADS HEBREO. WIKI nueva `emergency-medicine-he.md`, index, `app-de-entrega-area-impul.md`, `internacionalizacion.md`. Scripts `em_*_he.py`, `libro_he.py`, `rtl.css`. RAW: nada procesado.
+
 ## 2026-12-24 — Caza de quiz y VSL, Argentina y Brasil
 - 5 ofertas firmes y 2 en duda, con links en OUTPUTS. WIKI `caza-de-ofertas.md` e index. RAW: nada procesado.
 

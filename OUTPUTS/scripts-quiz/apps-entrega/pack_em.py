@@ -2,7 +2,9 @@
 import sys,json,os,re
 sys.path.insert(0,os.path.dirname(os.path.abspath(__file__)))
 from comun import *
-st,lg=sys.argv[1],sys.argv[2]; F=json.load(open(sys.argv[3] if len(sys.argv)>3 else B+'trad/em_'+lg+'.json'))
+st,lg=sys.argv[1],sys.argv[2]
+if lg=='he': from libro_he import libro_he as libro   # PDF hebreos: orden bidi propio
+F=json.load(open(sys.argv[3] if len(sys.argv)>3 else B+'trad/em_'+lg+'.json'))
 H=tienda(st); E=H['ebooks']; T=B+'tiendas/'+st+'/'
 main=[e for e in E if e['type']=='main'][0]
 def txt(key):

@@ -16,6 +16,7 @@ if P.get('theme')=='em':
     for a,b in {'#9b2c4a':'#1f6f8b','#5a1229':'#0f2f44','#f9eef1':'#eaf3f7','#ecdcd5':'#d6e3ea','rgba(90,18,41':'rgba(15,47,68'}.items(): css=css.replace(a,b)
 if P.get('theme')=='vp':
     for a,b in {'#9b2c4a':'#9a6417','#5a1229':'#3d2a12','#f9eef1':'#f7eedd','#ecdcd5':'#e9dcc4','rgba(90,18,41':'rgba(61,42,18'}.items(): css=css.replace(a,b)
+if P['lang']=='he': css=css.replace('</style>','#ra-up{direction:rtl;font-family:Heebo,system-ui,Arial,sans-serif}#ra-up .k{letter-spacing:0}#ra-up h2{font-family:Heebo,system-ui,Arial,sans-serif}</style>')
 html=('<div id="ra-up" style="display:none"></div>\n'+css+'''
 <script>
 (function(){

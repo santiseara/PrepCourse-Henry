@@ -1,57 +1,61 @@
-# Registro del día — todas las tiendas — 23/12/2026 (PARCIAL, 14:45)
+# Registro del día — todas las tiendas — 23/12/2026 (PARCIAL, 23:44)
 
-Facturación: Impultienda (USD aproximado), desde las 00:00. Gasto: Ads Manager, cuentas Inglés (1.360,07), Inglés 2 (1.669,74) y Reset FIT (126,87); Cuenta English en 0. Cuadros sin descontar comisiones.
+Facturación: Impultienda (USD aproximado), desde las 00:00. Gasto: Ads Manager, cuentas Inglés (2.188,44), Inglés 2 (2.646,66) y Reset FIT (243,14); Cuenta English en 0. Cuadros sin descontar comisiones.
 
 ## 🟢 En ganancia
 | Oferta | Ventas | Facturación | Gasto | Ganancia | ROAS |
 |---|---:|---:|---:|---:|---:|
-| 🇫🇷 Emergency | 9 | 784,80 | 97,40 | 687,40 | 8,06 |
-| 🇳🇱 Retrato | 15 | 694,40 | 418,65 | 275,75 | 1,66 |
-| 🇫🇷 Vidas Pasadas | 12 | 601,84 | 353,00 | 248,84 | 1,70 |
-| 🇦🇷 Vidas Pasadas | 37 | 474,83 | 234,37 | 240,46 | 2,03 |
-| 🇩🇰 Retrato | 5 | 304,60 | 68,54 | 236,06 | 4,44 |
-| 🇮🇱 Retrato | 8 | 347,95 | 122,83 | 225,12 | 2,83 |
-| 🇧🇬 Retrato | 6 | 191,20 | 64,61 | 126,59 | 2,96 |
-| 🇩🇰 Vidas Pasadas | 3 | 184,25 | 72,08 | 112,17 | 2,56 |
-| 🇦🇷 Retrato (2 campañas) | 20 | 238,24 | 126,87 | 111,37 | 1,88 |
-| 🇫🇮 Vidas Pasadas | 1 | 138,60 | 40,19 | 98,41 | 3,45 |
-| 🇬🇷 Retrato | 2 | 153,80 | 69,68 | 84,12 | 2,21 |
-| 🇳🇱 Emergency | 1 | 140,80 | 61,21 | 79,59 | 2,30 |
-| 🇵🇹 Retrato | 2 | 114,80 | 52,59 | 62,21 | 2,18 |
-| 🇭🇷 Retrato | 6 | 102,00 | 47,70 | 54,30 | 2,14 |
-| 🇧🇬 Vidas Pasadas | 2 | 95,70 | 47,49 | 48,21 | 2,02 |
-| 🇷🇴 Vidas Pasadas | 3 | 134,80 | 104,11 | 30,69 | 1,29 |
-| 🇫🇷 Constelaciones (sin campaña) | 1 | 17,00 | 0,00 | 17,00 | — |
-| 🇭🇺 Emergency | 3 | 73,45 | 59,10 | 14,35 | 1,24 |
-| 🇫🇷 Retrato | 4 | 146,00 | 139,13 | 6,87 | 1,05 |
-| 🇫🇮 Retrato | 3 | 53,70 | 48,53 | 5,17 | 1,11 |
-| **Subtotal** | **143** | **4.992,76** | **2.228,08** | **2.764,68** | **2,24** |
+| 🇫🇷 Emergency | 11 | 838,80 | 157,09 | 681,71 | 5,34 |
+| 🇬🇷 Retrato | 4 | 509,00 | 104,77 | 404,23 | 4,86 |
+| 🇫🇷 Vidas Pasadas | 23 | 934,10 | 580,68 | 353,42 | 1,61 |
+| 🇳🇱 Retrato | 21 | 1.017,90 | 669,74 | 348,16 | 1,52 |
+| 🇦🇷 Vidas Pasadas | 63 | 808,23 | 465,21 | 343,02 | 1,74 |
+| 🇮🇱 Retrato | 12 | 475,85 | 176,21 | 299,64 | 2,70 |
+| 🇮🇱 Vidas Pasadas | 5 | 391,30 | 141,19 | 250,11 | 2,77 |
+| 🇫🇷 Retrato | 9 | 468,90 | 241,90 | 227,00 | 1,94 |
+| 🇩🇰 Retrato | 7 | 338,60 | 113,41 | 225,19 | 2,99 |
+| 🇭🇷 Retrato | 10 | 289,80 | 68,23 | 221,57 | 4,25 |
+| 🇵🇹 Retrato | 5 | 285,60 | 99,73 | 185,87 | 2,86 |
+| 🇭🇺 Emergency | 8 | 259,25 | 89,78 | 169,47 | 2,89 |
+| 🇦🇷 Retrato (2 campañas) | 36 | 412,23 | 243,14 | 169,09 | 1,70 |
+| 🇫🇮 Vidas Pasadas | 2 | 156,50 | 52,10 | 104,40 | 3,00 |
+| 🇩🇰 Vidas Pasadas | 4 | 202,25 | 98,24 | 104,01 | 2,06 |
+| 🇧🇬 Retrato | 6 | 191,20 | 96,03 | 95,17 | 1,99 |
+| 🇺🇸 Emergency | 4 | 167,90 | 95,40 | 72,50 | 1,76 |
+| 🇸🇰 Retrato | 6 | 141,90 | 82,53 | 59,37 | 1,72 |
+| 🇳🇱 Emergency | 1 | 140,80 | 88,64 | 52,16 | 1,59 |
+| 🇫🇷 Constelaciones (sin campaña) | 3 | 51,00 | 0,00 | 51,00 | — |
+| 🇭🇺 Vidas Pasadas | 5 | 149,40 | 113,88 | 35,52 | 1,31 |
+| 🇯🇵 Retrato (nueva) | 3 | 53,70 | 20,93 | 32,77 | 2,57 |
+| 🇫🇮 Retrato | 5 | 89,50 | 64,94 | 24,56 | 1,38 |
+| 🇭🇺 Retrato | 3 | 93,00 | 77,83 | 15,17 | 1,19 |
+| 🇧🇬 Vidas Pasadas | 2 | 95,70 | 82,67 | 13,03 | 1,16 |
+| 🇵🇱 Emergency | 2 | 58,55 | 46,38 | 12,17 | 1,26 |
+| **Subtotal** | **260** | **8.620,96** | **4.070,65** | **4.550,31** | **2,12** |
 
 ## 🔴 En pérdida
 | Oferta | Ventas | Facturación | Gasto | Ganancia | ROAS |
 |---|---:|---:|---:|---:|---:|
-| 🇸🇰 Retrato | 3 | 51,00 | 52,38 | -1,38 | 0,97 |
-| 🇵🇱 Emergency | 1 | 19,30 | 38,09 | -18,79 | 0,51 |
-| 🇭🇺 Retrato | 2 | 35,40 | 54,36 | -18,96 | 0,65 |
-| 🇺🇸 Emergency | 1 | 27,00 | 47,40 | -20,40 | 0,57 |
-| 🇳🇴 Retrato | 1 | 17,90 | 39,49 | -21,59 | 0,45 |
-| 🇵🇱 Retrato | 1 | 14,44 | 38,65 | -24,21 | 0,37 |
-| 🇸🇪 Vidas Pasadas | 2 | 36,00 | 61,11 | -25,11 | 0,59 |
-| 🇩🇰 Emergency | 0 | 0,00 | 30,65 | -30,65 | 0,00 |
-| 🇮🇹 Vidas Pasadas | 2 | 34,00 | 65,18 | -31,18 | 0,52 |
-| 🇳🇴 Vidas Pasadas | 0 | 0,00 | 31,63 | -31,63 | 0,00 |
-| 🇮🇱 Vidas Pasadas | 2 | 56,90 | 92,28 | -35,38 | 0,62 |
-| 🇸🇰 Vidas Pasadas | 0 | 0,00 | 39,30 | -39,30 | 0,00 |
-| 🇭🇷 Vidas Pasadas | 0 | 0,00 | 43,24 | -43,24 | 0,00 |
-| 🇸🇪 Retrato | 1 | 17,00 | 63,31 | -46,31 | 0,27 |
-| 🇨🇿 Vidas Pasadas | 0 | 0,00 | 51,86 | -51,86 | 0,00 |
-| 🇭🇺 Vidas Pasadas | 1 | 17,90 | 80,61 | -62,71 | 0,22 |
-| 🇳🇱 Vidas Pasadas | 1 | 18,00 | 99,06 | -81,06 | 0,18 |
-| **Subtotal** | **18** | **344,84** | **928,60** | **-583,76** | **0,37** |
+| 🇷🇴 Vidas Pasadas | 3 | 134,80 | 139,48 | -4,68 | 0,97 |
+| 🇨🇳 Retrato (nueva) | 0 | 0,00 | 14,05 | -14,05 | 0,00 |
+| 🇨🇳 Vidas Pasadas (nueva) | 0 | 0,00 | 14,92 | -14,92 | 0,00 |
+| 🇮🇹 Vidas Pasadas | 5 | 85,00 | 102,11 | -17,11 | 0,83 |
+| 🇯🇵 Vidas Pasadas (nueva) | 0 | 0,00 | 18,99 | -18,99 | 0,00 |
+| 🇳🇴 Retrato | 2 | 35,80 | 58,37 | -22,57 | 0,61 |
+| 🇩🇰 Emergency | 1 | 21,33 | 50,99 | -29,66 | 0,42 |
+| 🇵🇱 Retrato | 1 | 14,44 | 59,73 | -45,29 | 0,24 |
+| 🇸🇪 Vidas Pasadas | 2 | 36,00 | 81,89 | -45,89 | 0,44 |
+| 🇳🇴 Vidas Pasadas | 0 | 0,00 | 48,50 | -48,50 | 0,00 |
+| 🇭🇷 Vidas Pasadas | 0 | 0,00 | 59,08 | -59,08 | 0,00 |
+| 🇸🇰 Vidas Pasadas | 0 | 0,00 | 64,37 | -64,37 | 0,00 |
+| 🇨🇿 Vidas Pasadas | 0 | 0,00 | 66,37 | -66,37 | 0,00 |
+| 🇸🇪 Retrato | 1 | 17,00 | 88,45 | -71,45 | 0,19 |
+| 🇳🇱 Vidas Pasadas | 2 | 36,00 | 140,29 | -104,29 | 0,26 |
+| **Subtotal** | **17** | **380,37** | **1.007,59** | **-627,22** | **0,38** |
 
 ## Total
-- Ventas 161 · facturación 5.337,60 · gasto 3.156,68 · ganancia 2.180,92 · ROAS 1,69
-- Comisiones: internacional 3 % de 4.624,53 = 138,74; Argentina 1,5 % de 713,07 = 10,70
-- **True profit 2.031,49 · true ROAS 1,64**
+- Ventas 277 · facturación 9.001,33 · gasto 5.078,24 · ganancia 3.923,09 · ROAS 1,77
+- Comisiones: internacional 3 % de 7.780,87 = 233,43; Argentina 1,5 % de 1.220,46 = 18,31
+- **True profit 3.671,36 · true ROAS 1,72**
 
-Nota de horario: Inglés e Inglés 2 (UTC-5) cuentan su día desde las 02:00 de Argentina; la facturación, desde las 00:00.
+Nota de horario: Inglés e Inglés 2 (UTC-5) cuentan su día desde las 02:00 de Argentina; siguen gastando hasta esa hora. La lectura de las 14:45 (true profit 2.031,49, true ROAS 1,64) quedó reemplazada por esta.

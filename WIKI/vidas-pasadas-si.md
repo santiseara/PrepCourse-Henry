@@ -19,14 +19,15 @@
 - ✅ App `tvoje-preteklo-zivljenje-app.impultienda.ar`, puesta como link del producto principal; audio del Darilo 1 (9:32) probado ahí.
 - ✅ 10 ads (6 videos + 4 fotos) en Drive *Test de vida pasada / ADS ESLOVENIA* y en `anuncios/`: 720x1280, decodifican completos.
 - ✅ **VSL `vsl/VSL-TVOJE-PRETEKLO-ZIVLJENJE.mp4`** (13:43, 155 MB, Avatar 6 Estándar 720p). Control: labios 0 cuadros en 15 puntos, voz 0 ms, subtítulos 12/15 (los otros 3 son errores del transcriptor). La oferta («Pod tem videom je gumb») arranca a los **716,5 s**.
-- Falta (de Santiago): subir el VSL a Panda y pasar el embed, cobro, pixel y dominio.
+- ✅ Embed de Panda (`20cb8516…`) pegado el 24/12: la oferta sigue tapada a los 715 s y se abre a los 716. El audio de Panda coincide con el VSL local.
+- Falta (de Santiago): cobro, pixel y dominio.
 
 ## Lo aprendido
 - **`file_upload`: el tope de 10 MB es por lote entero.** Si se pasa, no sube nada del lote y los productos quedan con el PDF del idioma viejo. Medir el tamaño de cada PDF publicado contra el local.
 - **Controlar cada voz contra su propio texto** (`voz_ctl.py`): una salió con el guion de otra y sólo lo detectó la comparación.
 - **PDF a app en esloveno:** el PDF separa š č ž («ž enska»); `unir_sc.py` las junta comparando con la fuente.
 - **HeyGen, cuenta de ebooks:** avatares «VP FR v1..v6» y «VA FR Elias Varela VSL». El conector es de otra cuenta: se baja con el botón Descargar en `/avatar-video/<id>/magic-edit` (el video arranca solo: mutear). Avatar IV no aparecía: Avatar 6 Estándar 720p.
-- **Quiz sin VSL:** `SEGUNDOS_OFERTA` ya publicado en 716; sin video no se aplica. Al llegar el embed se toca sólo el template.
+- **Quiz sin VSL:** `SEGUNDOS_OFERTA` se puede publicar antes del embed; sin video no se aplica. Al llegar el embed se toca sólo el template.
 
 ## Preguntas abiertas
 - Ningún nativo revisó el esloveno. El acento se puntuó sólo en la voz del ad 1 (9/10); el resto se controló contra el guion.

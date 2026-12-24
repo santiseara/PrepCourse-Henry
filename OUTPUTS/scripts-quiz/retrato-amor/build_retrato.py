@@ -33,7 +33,7 @@ const CONFIG={
   CHECKOUT_SALIDA:'https://retrato-del-amor.impultienda.ar/checkout',  /* la salida usa el mismo checkout hasta que haya uno propio */
   PRECIO:16990,                    /* precio del retrato */
   PRECIO_SALIDA:11490,             /* oferta de salida: el mismo 67 % del original (24,90 / 37) */
-  CARTAS_PCT:50,                   /* % que arranca por el abanico de 10 cartas; el resto, por "¿Cómo está tu corazón?" (igual que ellos) */
+  CARTAS_PCT:100,                  /* % que arranca por el abanico de 10 cartas; el resto, por "¿Cómo está tu corazón?" (igual que ellos) */
   PIXEL_ID:''                      /* pixel de Meta (opcional) */
 };
 '''
@@ -56,9 +56,11 @@ P = [
   "const LOC={mesa:'i/w/marta-mesa.webp',prova:'i/w/prova.webp',edna:'i/w/marta-apres.webp',borrado:'i/w/borrado.webp',", 1),
  ("if(P.legenda){ const wPreco=LEG.recado.find(w=>w.s===64.84); if(wPreco) wPreco.w=String(P.legenda); }\n", "", 1),
  ("$('avTop').src=I('mesa');", "$('avTop').src=I('mesa');\nif(CONFIG.PIXEL_ID){ !function(f,b,e,v,n,t,s){if(f.fbq)return;n=f.fbq=function(){n.callMethod?n.callMethod.apply(n,arguments):n.queue.push(arguments)};if(!f._fbq)f._fbq=n;n.push=n;n.loaded=!0;n.version='2.0';n.queue=[];t=b.createElement(e);t.async=!0;t.src=v;s=b.getElementsByTagName(e)[0];s.parentNode.insertBefore(t,s)}(window,document,'script','https://connect.facebook.net/en_US/fbevents.js'); fbq('init',CONFIG.PIXEL_ID); fbq('track','PageView'); }", 1),
- # A/B de portada: sin servidor, mismo 50 %
+ # portada (el original hacía A/B desde su servidor)
  ("      const resposta=await fetch(API+'/config',{cache:'no-store'});\n      if(!resposta.ok) throw new Error(`config quiz ${resposta.status}`);\n      const config=await resposta.json(), percentual=Number(config.cartas_pct);",
   "      const percentual=Number(CONFIG.CARTAS_PCT);", 1),
+ # 24/12: siempre arranca por las cartas, también quien ya tenía guardada la otra portada
+ ("let variante=ORIGEM.variante_cartas;", "let variante='cartas'; ORIGEM.variante_cartas=variante;", 1),
  ("h(b,'Preparando a tua <em>leitura</em>');\n    sub(b,'Só um instante, meu amor.');", "h(b,'Preparando tu <em>lectura</em>');\n    sub(b,'Un segundito, mi amor.');", 1),
  # ---- textos
  ("<p>Meu amor, se agora tá apertado, não tem problema. Eu faço o teu retrato por <b>${R$(P.down)}</b>, e o resto eu completo do meu bolso. 🤍</p>",

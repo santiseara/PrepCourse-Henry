@@ -1,8 +1,11 @@
 ## 2026-12-24 — Vidas Pasadas en esloveno
 - Tienda `tvoje-preteklo-zivljenje` (16,90 € / US$ 17,90), Elijas Vrhovec: quiz, 8 productos, checkout con banner y cabeceras, embudo de 8 TSL activo y app `tvoje-preteklo-zivljenje-app`. 10 ads VP-SI-01 a 10 en Drive y VSL de Panda en vivo (oferta en 716 s). WIKI `vidas-pasadas-si.md` (nueva), index, `app-de-entrega-area-impul.md`. Scripts en `vidas-pasadas/{ebooks-sl,ads-si-1224}` y `unir_sc.py`. RAW: nada procesado.
 
+## 2026-12-24 — Retrato: el quiz arranca siempre por las cartas
+- Pedido de Santiago. Eliminado el A/B 50/50 de portada en las 20 tiendas activas de Retrato con quiz, en los archivos para pegar y en `build_retrato.py`. WIKI `retrato-del-amor.md` y `quizzes-reglas-de-armado.md`. RAW: nada procesado.
+
 ## 2026-12-24 — Retrato del Amor en esloveno
-- Tienda `portret-ljubezni` (16,90 € / US$ 17,90), Marta Potočnik: quiz con 2 voces, 8 productos, checkout con banner y cabeceras, embudo de 8 TSL activo y app `portret-ljubezni-app`. 10 ads RETRATO-SL-01 a 10 en montaje. Guiones y descripción en OUTPUTS. WIKI `retrato-del-amor.md` (sección 🇸🇮), `app-de-entrega-area-impul.md`, index. Scripts en `retrato-amor/sl/`, `libro_sl.py`. RAW: nada procesado.
+- Tienda `portret-ljubezni` (16,90 € / US$ 17,90), Marta Potočnik: quiz con 2 voces, 8 productos, checkout con banner y cabeceras, embudo de 8 TSL activo y app `portret-ljubezni-app`. 10 ads RETRATO-SL-01 a 10 en Drive ADS ESLOVENO. Guiones y descripción en OUTPUTS. WIKI `retrato-del-amor.md` (sección 🇸🇮), `app-de-entrega-area-impul.md`, index. Scripts en `retrato-amor/sl/`, `libro_sl.py`. RAW: nada procesado.
 
 ## 2026-12-23 — Ton Code de Naissance (Francia)
 - Oferta nueva de numerología: tienda `ton-code-de-naissance` con quiz, 8 productos, checkout y 4 UP + 4 DS activos; 10 anuncios CN01 a CN10 en Drive. WIKI `ton-code-de-naissance-fr.md` (nueva), index, guiones en OUTPUTS y scripts. RAW: nada procesado.

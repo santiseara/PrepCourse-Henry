@@ -1510,3 +1510,5 @@ contexto) y **"Descripción corta"**. En una tienda clonada quedan vacíos: si n
 WhatsApp sale pelado.
 
 - **20/12/2026 — Rótulos de meses por estación (Vidas Pasadas):** el rango escrito tiene que coincidir con los tres botones de la fila (enero a marzo, abril a junio…). Al traducir, no poner los meses «reales» de la estación.
+
+- **24/12/2026 — Retrato del Amor: siempre arranca por las cartas.** Sin A/B de portada en ningún idioma. Al clonar un quiz ajeno, buscar pruebas A/B heredadas (`Math.random`, `variante`) y avisarle a Santiago antes de publicar. Detalle en [[retrato-del-amor]].

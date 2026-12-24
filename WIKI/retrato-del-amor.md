@@ -418,8 +418,14 @@
 - «Kar kurjo polt dobim» parece comido y no lo está: «polt» se dice [pout] y se pega a «dobim». Whisper, Gemini y HeyGen lo escriben mal los tres.
 - ⚠️ La IA de ebooks de Impul mezcla «ti» y «vi» (usted) en los 5 libros largos aunque se le pida tuteo: se probó dos veces y pasó en las dos. Los 3 PDF propios sí van todos de «ti».
 - La letra ComingSoon no trae «č»: la hoja del quiz va en PatrickHand.
-- ⏳ 10 ads RETRATO-SL-01 a 10 montándose (`~/Desktop/retrato-del-amor/.taller-sl/tubo.sh`, después `subir_sl.sh`) → `~/Desktop/retrato-del-amor/esloveno/anuncios/` y Drive [ADS ESLOVENO](https://drive.google.com/drive/folders/16_H3aJP4W8-WhcuPQH3MKLr2whYSRe56).
+- ✅ 10 ads RETRATO-SL-01 a 10 (53 a 81 s, 720×1280, −14 LUFS, sincronizados) en `~/Desktop/retrato-del-amor/esloveno/anuncios/` y en Drive [ADS ESLOVENO](https://drive.google.com/drive/folders/16_H3aJP4W8-WhcuPQH3MKLr2whYSRe56).
 - Falta (de Santiago): cobro, pixel y dominio.
+
+## 🃏 El quiz arranca SIEMPRE por las cartas (24/12/2026)
+- **Regla de Santiago:** *"Tiene que empezar siempre con las cartas"*. El A/B 50/50 heredado del original (cartas / «¿Cómo está tu corazón?») queda **eliminado**, en todos los idiomas. Donde esta página diga «A/B 50/50», ya no corre.
+- Dos cambios: `CARTAS_PCT:100` y `let variante='cartas'; ORIGEM.variante_cartas=variante;`. El segundo hace falta porque el navegador recuerda la portada que le tocó (`sq-origem`): sólo con el 100 % los que ya habían entrado seguían viendo la otra.
+- Corregido en el repo (`build_retrato.py` y todos los `sitio_*`), en los archivos para pegar y en las 20 tiendas activas con quiz: AR, EN, FR, HU, PL, PT, CZ, SK, BG, NO, DK, SE, GR, NL, FI, JP, SI, IL, HR y CN (probadas en vivo). La lituana (`meilesportretas`) todavía tenía la plantilla: verificar que su quiz arranque por las cartas al pegarlo. **Archivadas, sin tocar:** DE, IT, UA, RO y ESP; si se reactivan, hay que pegar el archivo nuevo (RO: hacer el cambio a mano).
+- Única excepción, a propósito: quien vuelve del checkout sin comprar (hasta 30 min) cae en la oferta de salida.
 
 ## 🛒 Checkout — igual al argentino en todos los idiomas (21/12/2026)
 Regla y receta completa en [[quizzes-reglas-de-armado]]. Banners en `OUTPUTS/scripts-quiz/checkout-banners/`.

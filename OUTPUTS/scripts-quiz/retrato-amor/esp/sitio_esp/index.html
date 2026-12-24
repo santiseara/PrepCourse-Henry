@@ -565,7 +565,7 @@ const CONFIG={
   CHECKOUT_SALIDA:'/checkout',    /* la salida usa el mismo checkout hasta que haya uno propio */
   PRECIO:12.90,                   /* precio del retrato en dólares (Santiago, 8/12) */
   PRECIO_SALIDA:8.90,             /* oferta de salida: ~el mismo 67 % del original (24,90 / 37) */
-  CARTAS_PCT:50,                   /* % que arranca por el abanico de 10 cartas; el resto, por "¿Cómo está tu corazón?" (igual que ellos) */
+  CARTAS_PCT:100,                   /* % que arranca por el abanico de 10 cartas; el resto, por "¿Cómo está tu corazón?" (igual que ellos) */
   PIXEL_ID:''                      /* pixel de Meta (opcional) */
 };
 const API='';
@@ -1076,7 +1076,7 @@ $('avTop').src=I('mesa');
 if(CONFIG.PIXEL_ID){ !function(f,b,e,v,n,t,s){if(f.fbq)return;n=f.fbq=function(){n.callMethod?n.callMethod.apply(n,arguments):n.queue.push(arguments)};if(!f._fbq)f._fbq=n;n.push=n;n.loaded=!0;n.version='2.0';n.queue=[];t=b.createElement(e);t.async=!0;t.src=v;s=b.getElementsByTagName(e)[0];s.parentNode.insertBefore(t,s)}(window,document,'script','https://connect.facebook.net/en_US/fbevents.js'); fbq('init',CONFIG.PIXEL_ID); fbq('track','PageView'); }
 async function iniciarQuiz(){
   if(retoma()) return;
-  let variante=ORIGEM.variante_cartas;
+  let variante='cartas'; ORIGEM.variante_cartas=variante;
   if(variante!=='cartas'&&variante!=='controle'){
     $('top').hidden=true;
     const b=screen(0); b.style.justifyContent='center';

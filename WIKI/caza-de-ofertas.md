@@ -541,6 +541,7 @@ Pedido: *"más ofertas de quiz, pero de otros nichos, bajar de peso, generar ing
 - (fuente: conversación del 05/12/2026)
 
 ## Caza Argentina y Brasil (24/12/2026)
+- ⛔ **Corrección de Santiago (24/12):** «No me gustaron, busca más quiz y vsl». Las 7 eran casi todas landings de guías en PDF. En las cazas, priorizar embudos de quiz y VSL.
 - 7 ofertas nuevas: `OUTPUTS/2026-12-24-caza-ar-br.md`. Rindieron los nichos de oficio y profesión (mecánicos, camiones, cosmetología, moda) y el regalo digital personalizado.
 - El total de la página engaña cuando vende varias ofertas: contar por dominio antes de dar el número.
 - Tras unas 16 búsquedas seguidas Facebook recorta a 30 resultados; el total por página se sigue leyendo bien.

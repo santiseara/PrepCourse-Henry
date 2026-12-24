@@ -1,3 +1,6 @@
+## 2026-12-23 — Ton Code de Naissance (Francia)
+- Oferta nueva de numerología: tienda `ton-code-de-naissance` con quiz, 8 productos, checkout y 4 UP + 4 DS activos; 10 anuncios CN01 a CN10 en Drive. WIKI `ton-code-de-naissance-fr.md` (nueva), index, guiones en OUTPUTS y scripts. RAW: nada procesado.
+
 ## 2026-12-23 — Caza Hungría, Francia e Israel (parcial)
 - 7 ofertas con links en OUTPUTS, todas contadas. Regla nueva en `caza-de-ofertas.md`: el VSL también vale. RAW: nada procesado.
 

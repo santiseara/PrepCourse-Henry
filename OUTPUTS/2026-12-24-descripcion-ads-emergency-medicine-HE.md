@@ -13,8 +13,7 @@ Molde: `2026-12-21-descripcion-ads-emergency-medicine-DA.md`. Botón: **מידע
 **Texto**
 
 ```
-🚨 180 פרוטוקולים דחופים למבוגרים. עמוד אחד לכל פרוטוקול: איך זה מתבטא, מה מזמינים
-ובאיזה סדר. כתוב לשעה שבה באמת תצטרכו אותם.
+🚨 180 פרוטוקולים דחופים למבוגרים. עמוד אחד לכל פרוטוקול: איך זה מתבטא, מה מזמינים ובאיזה סדר. כתוב לשעה שבה באמת תצטרכו אותם.
 
 ✅ 180 פרוטוקולים, תמיד באותו מבנה
 ✅ מה אסור לעשות, באדום, בכל עמוד
@@ -37,8 +36,7 @@ Mirá una página gratis
 **Texto**
 
 ```
-🚨 180 protocolos de urgencia para adultos. Una página cada uno: cómo se presenta, qué pedís
-y en qué orden. Escritos para la hora en que de verdad los vas a necesitar.
+🚨 180 protocolos de urgencia para adultos. Una página cada uno: cómo se presenta, qué pedís y en qué orden. Escritos para la hora en que de verdad los vas a necesitar.
 
 ✅ 180 protocolos, siempre con el mismo esquema
 ✅ Lo que NO hay que hacer, en rojo, en cada página

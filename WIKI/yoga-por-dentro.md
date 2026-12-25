@@ -1,6 +1,6 @@
 # Yoga por Dentro (Argentina)
 
-> Atlas visual de anatomía para profes de yoga, a $16.999. Ángulos validados de KINEA · Anatomia dello Yoga (Italia, US$ 19,99). Nombre provisorio. Palabra clave: **YOGA AR**.
+> Atlas visual de anatomía para profes de yoga, a $16.990. Ángulos validados de KINEA · Anatomia dello Yoga (Italia, US$ 19,99). Nombre provisorio. Palabra clave: **YOGA AR**.
 
 ## Ideas clave
 - Pedido de Santiago (25/12/2026): 10 anuncios de testeo, landing y tienda en Impultienda, lo más pegado posible al original.
@@ -26,9 +26,20 @@ Oferta con cuenta regresiva → fichas de muestra → 3 dolores → qué trae ca
 - B-roll: pidió TikTok, con visuales similares a los de KINEA. TikTok queda como referencia de tomas; los clips salen de bancos con licencia comercial gratuita.
 - Antes de prender anuncios tiene que existir el producto que prometen.
 
+- **«Hacela desde 0»** (25/12): Santiago dijo que la oferta es suya pero perdió los archivos. Se hizo todo propio: no hay textos, imágenes ni videos de KINEA, ni blur, ni clips de TikTok. Precio final **$16.990**.
+- Sin contador, sin tachado y sin «N personas comprando» (apagado en el checkout): no hay precio anterior ni compradores reales que mostrar.
+
 ## Estado
-- ✅ Análisis y 10 guiones YD01 a YD10 con descripción.
-- ⏳ Producto, landing, videos, tienda.
+- ✅ Análisis, 10 guiones y **10 videos** YD01 a YD10 (voz Despina, AI Studio; clips de Mixkit con licencia gratuita; páginas y dibujos propios).
+- ✅ Landing: https://yoga-por-dentro.impultienda.ar/ (`~/Desktop/yoga-por-dentro-ar/landing/`).
+- ✅ Tienda «🇦🇷 (YD) Yoga por Dentro»: principal $16.990 + 4 bonos con tapa, garantía de 30 días en el checkout.
+- ⏳ **Producto: no existe.** Los 5 productos figuran «Sin contenido». Hay 10 fichas, 2 músculos y 1 clase diseñados como muestra; faltan 30 posturas, 26 músculos, 5 clases, 4 guías y la app.
+- ⏳ De Santiago: cobro, pixel y dominio. No prender anuncios antes de tener el producto cargado.
+
+## Producción (aprendizajes)
+- Scripts en `OUTPUTS/scripts-quiz/yoga-por-dentro-ar/`: `plan.py` ata cada plano a una frase del guion; `montar.py` arma el video; `paginas/gen.py` hace las fichas.
+- AI Studio: controlar con whisper que cada audio diga **su** guion. La voz 3 se había guardado con el texto de la 9 y por duración parecía bien.
+- Página del libro en pantalla: zoom máximo 1,2, si no se cortan los textos de los costados.
 
 ## Preguntas abiertas
 - Que un profe de yoga o kinesiólogo revise las fichas antes de vender.

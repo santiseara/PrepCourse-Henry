@@ -1,3 +1,6 @@
+## 2026-12-25 — Yoga por Dentro (Argentina): anuncios, landing y tienda
+- Hecha desde cero a $16.990: 10 videos YD01-YD10, landing propia y tienda `yoga-por-dentro` con 4 bonos (sin contenido todavía). WIKI `yoga-por-dentro.md`, index y scripts. RAW: nada procesado.
+
 ## 2026-12-25 — Yoga por Dentro (Argentina): análisis y guiones
 - Análisis de 78 ads de KINEA (IT) y 10 guiones propios en voseo. WIKI `yoga-por-dentro.md` (nueva), index, guiones en OUTPUTS. RAW: nada procesado.
 

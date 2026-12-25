@@ -1,4 +1,4 @@
-YOGA POR DENTRO (AR) · 10 GUIONES DE TESTEO · $16.999
+YOGA POR DENTRO (AR) · 10 GUIONES DE TESTEO · $16.990
 Nombre provisorio. Textos propios sobre los ángulos validados del competidor.
 Los números (40 posturas, 28 músculos, 6 clases, 4 bonos, app) valen solo si el producto los cumple.
 
@@ -57,7 +57,7 @@ Tocá el botón y buscá la que das hoy.
 
 === YD06 · Rojo y verde · ~45 s · figura 3D propia ===
 Rojo, trabaja. Verde, sostiene. Con esos dos colores vas a mirar tus clases de otra manera.
-Mirá la silla. Los muslos y los glúteos en rojo, haciendo fuerza. Alrededor de la columna, en verde, los que evitan que te caigas para adelante.
+Mirá la silla. Los muslos, los glúteos y la espalda en rojo, haciendo fuerza. Y en la panza, en verde, los que sostienen el tronco para que no se te arquee la cintura.
 Ahora el árbol. Parece que trabaja la pierna de apoyo y nada más. Pero mirá el costado de la cadera: si ese músculo afloja, la cadera se va para afuera y chau equilibrio.
 Cuando lo ves pintado, no te lo olvidás más.
 Yoga por Dentro tiene 40 posturas así, con el error más frecuente y la frase para corregirlo. Y un atlas de 28 músculos para cuando querés ir más a fondo.

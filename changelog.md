@@ -1,3 +1,6 @@
+## 2026-12-25 — Yoga por Dentro (Argentina): análisis y guiones
+- Análisis de 78 ads de KINEA (IT) y 10 guiones propios en voseo. WIKI `yoga-por-dentro.md` (nueva), index, guiones en OUTPUTS. RAW: nada procesado.
+
 ## 2026-12-24 — Emergency Medicine en hebreo
 - Tienda `refua-dhufa-efes-sfekot` (69.90 ₪ / US$ 21,15) copiada de la DA: landing e imágenes HE, 8 ebooks IA, embudo 4 UP + 4 DS al 50 % activo, app `refua-dhufa-efes-sfekot-app` y 10 ads EM01-EM10 en Drive ADS HEBREO. WIKI nueva `emergency-medicine-he.md`, index, `app-de-entrega-area-impul.md`, `internacionalizacion.md`. Scripts `em_*_he.py`, `libro_he.py`, `rtl.css`. RAW: nada procesado.
 

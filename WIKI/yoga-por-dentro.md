@@ -37,6 +37,8 @@ Oferta con cuenta regresiva → fichas de muestra → 3 dolores → qué trae ca
 - ⏳ De Santiago: cobro, pixel y dominio. No prender anuncios antes de tener el producto cargado.
 
 ## Producción (aprendizajes)
+- Videos en Drive: https://drive.google.com/drive/folders/1Fb5O0whg6RLMmqqsx8tCSJTBC-rgUmTa
+- Drive web, varios a la vez: un input propio junta los archivos (uno por llamada, tope 10,4 MB) en un `DataTransfer` y se los pasa juntos al input de Drive.
 - Scripts en `OUTPUTS/scripts-quiz/yoga-por-dentro-ar/`: `plan.py` ata cada plano a una frase del guion; `montar.py` arma el video; `paginas/gen.py` hace las fichas.
 - AI Studio: controlar con whisper que cada audio diga **su** guion. La voz 3 se había guardado con el texto de la 9 y por duración parecía bien.
 - Página del libro en pantalla: zoom máximo 1,2, si no se cortan los textos de los costados.

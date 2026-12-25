@@ -49,14 +49,16 @@ try:
                 time.sleep(1); t=ev("document.body?document.body.innerText:''") or ''
                 m=re.search(r"~?\s*([\d.,]+)\s+(resultados?|results?)\b",t)
                 if m: tot=m[1];break
+                if re.search(r"(No hay anuncios|No ads match|ningún anuncio|No se encontraron|No results)",t): tot='0';break
             last,still=-1,0
-            for v in range(MAXV):
+            nt=int(re.sub(r'\D','',tot) or 999)
+            for v in range(0 if nt==0 else MAXV):
                 for _ in range(3):
                     call("Input.dispatchMouseEvent",type="mouseWheel",x=600,y=1200,deltaX=0,deltaY=2600);time.sleep(.25)
                 ev("window.scrollTo(0,document.body.scrollHeight)");time.sleep(1)
                 c=ev("window.__gql.join('').split('ad_archive_id').length")
                 still=still+1 if c==last else 0; last=c
-                if still>=4:break
+                if still>=(2 if nt<=30 else 4):break
             tx=[ev("Array.from(document.scripts).map(s=>s.textContent).join('\\n')")]+json.loads(ev("JSON.stringify(window.__gql)") or '[]')
             ads=parse(tx)
             for a in ads: a['q']=q;a['pais']=pais

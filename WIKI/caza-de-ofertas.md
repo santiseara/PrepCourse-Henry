@@ -547,6 +547,13 @@ Pedido: *"más ofertas de quiz, pero de otros nichos, bajar de peso, generar ing
 - El total de la página engaña cuando vende varias ofertas: contar por dominio antes de dar el número.
 - Tras unas 16 búsquedas seguidas Facebook recorta a 30 resultados; el total por página se sigue leyendo bien.
 
+## Caza de raras, Argentina y Brasil (25/12/2026)
+- Piso pedido para esta caza: **25 anuncios**. 7 ofertas y 1 en duda: `OUTPUTS/2026-12-25-caza-raras-ar-br.md`.
+- **Frases que rindieron:** AR `gesto de 7 segundos`, `bloqueo invisible`, `monja`, `hipnosis`, `ritual de`; BR `pai de santo`, `teste de 1 minuto`, `vida passada`, `rezando o terço`. Las técnicas (Grabovoi, técnica soviética, 369) dan 0.
+- **Seguir al operador:** buscar el dominio madre sin TLD (`digitalheartpro` = 290) destapó Jericó, Qi, Neblina Cero, Próstata y la silla.
+- **Conteo rápido:** `fetch` por página desde el Chrome logueado, de a 3, da el total en 1 segundo. Aguantó unas 130 consultas; después devuelve vacío y 25 minutos de pausa no alcanzan.
+- `biblioteca_barrer_ventanas.py` ahora corta temprano cuando no hay resultados.
+
 ## Relacionado
 [[funnel-hacking]] · [[seleccion-y-modelado-de-oferta]] · [[validacion-de-oferta]] · [[investigacion-de-mercado]] · [[claude-con-meta-ads]] · [[internacionalizacion]] · [[modelo-low-ticket]] · [[angulos-publicitarios]] · [[como-trabajar-con-santiago]]
 

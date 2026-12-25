@@ -20,12 +20,17 @@
 ## Landing de KINEA (orden)
 Oferta con cuenta regresiva → fichas de muestra → 3 dolores → qué trae cada ficha → 8 capítulos → atlas → 6 clases → 4 bonos → app → para quién es → suma de valor → garantía de 30 días → preguntas.
 
+## Decisiones (25/12/2026)
+- Santiago: versión chica, **40 posturas** (28 músculos, 6 clases, 4 bonos y app). **El producto no se hace por ahora.**
+- ⛔ **Cero créditos en esta oferta:** «No generes clips vos, no tenés que usar nada con créditos». Voz en Google AI Studio, b-roll real, edición local. Se gastaron 3 créditos de Higgsfield en 4 dibujos antes del aviso.
+- B-roll: pidió TikTok, con visuales similares a los de KINEA. TikTok queda como referencia de tomas; los clips salen de bancos con licencia comercial gratuita.
+- Antes de prender anuncios tiene que existir el producto que prometen.
+
 ## Estado
 - ✅ Análisis y 10 guiones YD01 a YD10 con descripción.
 - ⏳ Producto, landing, videos, tienda.
 
 ## Preguntas abiertas
-- ¿El producto lo hacemos nosotros o Santiago ya lo tiene? Los guiones prometen 120 posturas, 28 músculos, 6 clases, 4 bonos y app.
 - Que un profe de yoga o kinesiólogo revise las fichas antes de vender.
 
 ## Relacionado

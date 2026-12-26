@@ -22,7 +22,7 @@
 - El conteo y el control fueron de unidades groseras: **no hubo revisión médica** ni de un nativo.
 - La landing promete 5 bonos y se entregan 3 libros (no hay lista de 25 pacientes ni calculadora de infusión), igual que en RO y DA.
 ### Ads (10, `~/Desktop/emergency-medicine/anuncios-hr/`)
-- Guiones: `OUTPUTS/2026-12-26-guiones-emergency-medicine-HR.md` (HR + ES). Descripción: `OUTPUTS/2026-12-26-descripcion-ads-emergency-medicine-HR.md` (título «Pogledaj jednu stranicu besplatno», botón «Saznaj više»).
+- Guiones: `OUTPUTS/2026-12-26-guiones-emergency-medicine-HR.md` (HR + ES). Descripción: `OUTPUTS/2026-12-26-descripcion-ads-emergency-medicine-HR.md` (título «Dodirni „Saznaj više”», botón «Saznaj više»).
 - Voz **Orus · AI Studio web · speed 1,00**. V01–V05 gemini-3.8-flash-tts, V06–V10 3.8-flash-lite.
 - Scripts `_hr` en `OUTPUTS/scripts-vsl/`. Drive: EMERGENCY MUNDO / **ADS CROATA** (id `1PNKK3S7PBMTRtpa_uH9mP0FZFZ9QbCfh`), copias a ≤ 9 MB nombradas con el hook (EM10 recortado por largo).
 ### Aprendizajes

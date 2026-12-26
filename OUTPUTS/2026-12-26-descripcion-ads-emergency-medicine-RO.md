@@ -7,7 +7,7 @@ Molde: `2026-12-21-descripcion-ads-emergency-medicine-DA.md`. Botón: **Află ma
 **Titlu**
 
 ```
-Vezi o pagină gratis
+Apasă pe „Află mai multe”
 ```
 
 **Text**
@@ -31,7 +31,7 @@ Vezi o pagină gratis
 **Título**
 
 ```
-Mirá una página gratis
+Tocá en «Más información»
 ```
 
 **Texto**

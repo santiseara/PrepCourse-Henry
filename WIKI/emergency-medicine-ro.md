@@ -21,7 +21,7 @@
 - La landing promete **5 bonos** (igual que la DA) y se entregan 3 libros. «Cei 25 pe care nu-i trimiți acasă» y la calculadora de perfusión son sólo una sección de la guía: no hay lista de 25 ni calculadora.
 - Sin revisión médica ni de un nativo.
 ### Ads (10, `~/Desktop/emergency-medicine/anuncios-ro/`)
-- Guiones: `OUTPUTS/2026-12-26-guiones-emergency-medicine-RO.md` (RO + ES). Descripción: `OUTPUTS/2026-12-26-descripcion-ads-emergency-medicine-RO.md` (título «Vezi o pagină gratis», botón «Află mai multe»).
+- Guiones: `OUTPUTS/2026-12-26-guiones-emergency-medicine-RO.md` (RO + ES). Descripción: `OUTPUTS/2026-12-26-descripcion-ads-emergency-medicine-RO.md` (título «Apasă pe „Află mai multe”», botón «Află mai multe»).
 - Voz **Orus · AI Studio web · speed 1,00**. V01–V06 gemini-3.8-flash-tts, V07–V10 3.8-flash-lite. Verificadas con whisper contra el guion (cobertura 93–98 %).
 - Scripts `_ro` en `OUTPUTS/scripts-vsl/`. Drive: EMERGENCY MUNDO / **ADS RUMANO** (id `1rXN4iUgpK3OxwiZlsy-HSjOTZk-E75T9`), copias a ≤ 9 MB nombradas con el hook (EM10 recortado por largo).
 ### Aprendizajes

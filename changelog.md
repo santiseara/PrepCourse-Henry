@@ -1,3 +1,6 @@
+## 2026-12-26 — Título fijo de los ads de Emergency Medicine
+- «Tocá en “Más información”» traducido, por corrección de Santiago. Regla en `guiones-y-anuncios.md`; descripciones y WIKI de RO y HR actualizadas. RAW: nada procesado.
+
 ## 2026-12-26 — Emergency Medicine en croata: oferta completa
 - Tienda `hitna-medicina-bez-nagadanja`, landing, 8 ebooks (3 errores de unidad corregidos), embudo activo, app y 10 ads en Drive ADS CROATA. WIKI `emergency-medicine-hr.md` (nueva), index, app de entrega e internacionalización. RAW: nada procesado.
 

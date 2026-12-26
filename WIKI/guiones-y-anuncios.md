@@ -1482,3 +1482,6 @@ corrección sin aplicar. Siempre mirar la primera línea del log, no sólo los `
 
 ### 🆕 2026-12-21 · La descripción va siempre con título
 - Santiago: «siempre dame las dos cosas, en el idioma en el que hagamos». Toda descripción de anuncios se entrega con **título + descripción**, en el idioma de la oferta. En [[vidas-pasadas]] el título es fijo: «¡Conseguí tu mapa!» traducido.
+
+### 🆕 2026-12-26 · Emergency Medicine: el título de los ads es fijo
+- Santiago: «El titulo es "Toca en "Mas informacion", guardalo asi no te lo tengo que repetir». En **todos los idiomas** de Emergency Medicine el título es **«Tocá en “Más información”»** traducido, con el nombre exacto del botón de Meta en ese idioma. RO = «Apasă pe „Află mai multe”» · HR = «Dodirni „Saznaj više”». No usar más «Mirá una página gratis».

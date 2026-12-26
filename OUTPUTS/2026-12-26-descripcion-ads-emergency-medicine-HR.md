@@ -7,7 +7,7 @@ Molde: `2026-12-26-descripcion-ads-emergency-medicine-RO.md`. Botón: **Saznaj v
 **Naslov**
 
 ```
-Pogledaj jednu stranicu besplatno
+Dodirni „Saznaj više”
 ```
 
 **Tekst**
@@ -31,7 +31,7 @@ Uz to: džepne doze, 40 ljestvica i kalkulator brzine infuzije.
 **Título**
 
 ```
-Mirá una página gratis
+Tocá en «Más información»
 ```
 
 **Texto**

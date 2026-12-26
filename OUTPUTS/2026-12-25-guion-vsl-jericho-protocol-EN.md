@@ -130,7 +130,7 @@ Think of your body as a kingdom, and your feet as one of its lands. An invader g
 
 And this isn't just ugly. It takes away your wish to be seen. It wears down your confidence. And over time, it can hurt to walk. The nail changes shape. It gets as hard as a horn. It presses against the shoe, and every step is a nuisance.
 
-People who stop going to the park with the grandkids. Who stop taking that walk with their husband or their wife when the sun goes down.
+People stop going to the park with the grandkids. They stop taking that walk with their husband or their wife when the sun goes down.
 
 And don't forget the open door. Cracked skin. Bacteria. Cellulitis. I'm not saying it to scare you. I'm saying it so you don't leave it for later.
 

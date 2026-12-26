@@ -5,6 +5,7 @@ from comun import *
 st,lg=sys.argv[1],sys.argv[2]
 if lg=='he': from libro_he import libro_he as libro   # PDF hebreos: orden bidi propio
 if lg=='ro': from libro_ro import cap_html as libro   # ă î ș ț: pypdf las separa
+if lg=='hr': from libro_hr import cap_html as libro   # č ć đ š ž
 F=json.load(open(sys.argv[3] if len(sys.argv)>3 else B+'trad/em_'+lg+'.json'))
 H=tienda(st); E=H['ebooks']; T=B+'tiendas/'+st+'/'
 main=[e for e in E if e['type']=='main'][0]

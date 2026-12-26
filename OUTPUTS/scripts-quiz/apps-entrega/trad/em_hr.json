@@ -1,0 +1,103 @@
+{
+ "L": {
+  "back": "Natrag",
+  "hello": "Tvoja dežurna knjižnica",
+  "your_purchase": "Tvoja narudžba",
+  "purchase_text": "Ovo što vidiš <b>jest tvoj proizvod</b>: 180 hitnih protokola i svi bonusi nalaze se u ovoj aplikaciji. Ništa se ne šalje poštom i ne treba ti poseban račun.",
+  "chip1": "100 % digitalno",
+  "chip2": "Radi na mobitelu",
+  "chip3": "Doživotni pristup",
+  "btn_main": "Otvori protokole",
+  "btn_save": "Spremi na mobitel",
+  "hero_kicker": "Spremno za tvoje sljedeće dežurstvo",
+  "hero_title": "Svih 180 protokola je ovdje",
+  "hero_btn": "Počni čitati",
+  "plan_kicker": "Priručnik · poglavlje po poglavlje",
+  "day_short": "DIO",
+  "plan_continue": "Nastavi s dijelom {n}",
+  "plan_start": "Počni s time kako protokoli funkcioniraju",
+  "all_about": "",
+  "extras_kicker": "Dodaci",
+  "extras_title": "Pokrij ostatak dežurstva",
+  "extras_sub": "Za slučajeve koje protokoli za odrasle ne pokrivaju.",
+  "gifts_title": "Tvoji bonusi",
+  "gifts_sub": "Brza konzultacija na hitnoj",
+  "nav_home": "Početna",
+  "nav_plan": "Priručnik",
+  "nav_gifts": "Bonusi",
+  "nav_shop": "Dodaci",
+  "nav_help": "Pomoć",
+  "of_done": "od {n} pročitano",
+  "day": "Dio",
+  "read_first": "Prvo pročitaj ovo",
+  "read_of": "{a} od {b} pročitano",
+  "chapter": "Poglavlje",
+  "save_pdf": "Spremi kao PDF",
+  "shop_title": "Dodaci",
+  "shop_sub": "Svaki dodatak plaća se jednom i stiže na tvoj e-mail.",
+  "done": "Pročitano",
+  "mark_done": "Označi kao pročitano",
+  "next": "Sljedeće",
+  "sheet_q": "Želiš li ga dodati svojem priručniku?",
+  "one_payment": "Jednokratno plaćanje. Stiže na tvoj e-mail.",
+  "buy": "Kupi sada",
+  "secure": "Sigurno plaćanje · 7 dana jamstva",
+  "already": "Već imaš ovo? Potraži u e-mailu kojim je plaćeno.",
+  "no_thanks": "Ne, hvala",
+  "listen": "",
+  "audio_title": ""
+ },
+ "mods": {
+  "start": {
+   "t": "Počni ovdje",
+   "s": "2 minute",
+   "items": [
+    {
+     "t": "Tvoja narudžba",
+     "s": "Što imaš i gdje se nalazi",
+     "h": "<div class=\"ra\"><p class=\"lead\">Sve iz tvoje narudžbe nalazi se u ovoj aplikaciji. Spremi poveznicu među favorite i vrati se kad ti zatreba: tvoja je zauvijek.</p><h3>Što dobivaš</h3><ul class=\"ck\"><li><b>Glavni priručnik</b>: hitni protokoli za odrasle, svaki na jednoj stranici, s lijekom, dozom, putem primjene, razrjeđenjem i već napisanim nalogom.</li><li><b>Tvoji bonusi</b>, u odjeljku Bonusi: džepne doze, ljestvice, predlošci naloga i drugo, ovisno o tvojem izdanju.</li><li><b>Spremi kao PDF</b>: svaku knjigu možeš spremiti ili ispisati s njezine stranice.</li></ul><div class=\"box\"><b>Važno</b>Ovo je 100 % digitalan proizvod. Ništa se ne šalje poštom: to što vidiš ovdje jest tvoja narudžba.</div></div>"
+    },
+    {
+     "t": "Kako ga koristiš u dežurstvu",
+     "s": "Najbrži put do protokola",
+     "h": "<div class=\"ra\"><p class=\"lead\">Priručnik je napravljen za korištenje uz pacijenta, a ne za čitanje od korica do korica.</p><ul><li><b>Prije dežurstva:</b> pročitaj jednom prvo poglavlje, da znaš kako je složen protokol.</li><li><b>U dežurstvu:</b> otvori priručnik, prijeđi na poglavlje sustava koji ti treba i slijedi protokol redoslijedom kojim je napisan.</li><li><b>Za ljestvice i doze:</b> koristi bonuse, svaka tema ima svoju stranicu.</li><li><b>Veći tekst:</b> dodirni <b>Aa</b>, gore, na bilo kojem zaslonu.</li></ul><div class=\"box\"><b>Uvijek</b>Svaku dozu provjeri u lokalnom protokolu, kod pacijenta pred sobom i u sažetku opisa svojstava lijeka. Protokoli podupiru tvoju kliničku prosudbu; ne zamjenjuju je.</div></div>"
+    },
+    {
+     "t": "Spremi aplikaciju na mobitel",
+     "s": "Jednim dodirom",
+     "h": "<div class=\"ra\"><p class=\"lead\">Spremi je kao aplikaciju i uvijek ti je pri ruci, bez traženja e-maila.</p><h3>iPhone (Safari)</h3><ul><li>Dodirni gumb za dijeljenje (kvadrat sa strelicom prema gore).</li><li>Odaberi „Dodaj na početni zaslon”.</li><li>Dodirni „Dodaj”.</li></ul><h3>Android (Chrome)</h3><ul><li>Dodirni tri točkice gore desno.</li><li>Odaberi „Dodaj na početni zaslon” ili „Instaliraj aplikaciju”.</li><li>Potvrdi.</li></ul><p>Gotovo: ikona na mobitelu izravno otvara tvoj priručnik.</p></div>"
+    }
+   ]
+  },
+  "help": {
+   "t": "Pomoć",
+   "s": "Česta pitanja",
+   "items": [
+    {
+     "t": "Česta pitanja",
+     "s": "",
+     "h": "<div class=\"ra\"><h3>Šaljete li mi nešto poštom?</h3><p>Ne. Ovo je 100 % digitalan proizvod: sve je u ovoj aplikaciji.</p><h3>Radi li bez interneta?</h3><p>Otvori svaku knjigu jednom dok imaš vezu i s njezine stranice spremi kao PDF one koje najčešće koristiš.</p><h3>Pokriva li i djecu?</h3><p>Ne. Glavni priručnik je za odrasle. Pedijatrijske doze su u zasebnom dodatku.</p><h3>Naručen je dodatak. Gdje je?</h3><p>Stiže na e-mail kojim je plaćeno. Ako ga ne vidiš, pogledaj u neželjenu poštu i promocije.</p><h3>Mogu li dobiti novac natrag?</h3><p>Da. Imaš 7 dana jamstva: odgovori na e-mail s potvrdom narudžbe i vraćamo ti novac, bez pitanja.</p></div>"
+    },
+    {
+     "t": "Prije korištenja",
+     "s": "",
+     "h": "<div class=\"ra\"><p>Ovaj je materijal djelo za brzu konzultaciju namijenjeno ovlaštenom zdravstvenom osoblju. Ne zamjenjuje kliničku prosudbu, lokalne protokole, savjet nadređenog specijalista ni službeni sažetak opisa svojstava lijeka.</p><div class=\"box\"><b>Uvijek provjeri</b>Doze, razrjeđenja i brzine infuzije moraju se provjeriti u bolničkim protokolima te prema masi, dobi, bubrežnoj i jetrenoj funkciji, alergijama i interakcijama pacijenta, prije svakog naloga.</div></div>"
+    }
+   ]
+  }
+ },
+ "ups": {
+  "assistant": {
+   "intro": "Privatni AI asistent za dežurstva u kojima si prepušten sebi: opišeš slučaj i za nekoliko sekundi dobiješ redoslijed naloga, doze i znakove upozorenja, u bilo koje doba noći."
+  },
+  "chart": {
+   "intro": "Gotove medicinske bilješke za dolaske koji najčešće završe pritužbom, plus tekstovi za otpust: što kažeš i što napišeš, da nalaz pokaže što si zaista napravio."
+  },
+  "pediatric": {
+   "intro": "Protokoli za odrasle ne pokrivaju djecu. Ovaj pokriva: doze po masi, volumeni i redoslijed kod pedijatrijskih hitnih stanja, bez računanja napamet uz krevet."
+  },
+  "winter": {
+   "intro": "Slučajevi koji eksplodiraju od prosinca do veljače, spremni za slijediti: respiratorne infekcije, egzacerbacije, padovi i drugo, za najprometnije mjesece u godini."
+  }
+ }
+}

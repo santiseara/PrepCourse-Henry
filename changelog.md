@@ -1,3 +1,6 @@
+## 2026-12-26 — Emergency Medicine en croata: oferta completa
+- Tienda `hitna-medicina-bez-nagadanja`, landing, 8 ebooks (3 errores de unidad corregidos), embudo activo, app y 10 ads en Drive ADS CROATA. WIKI `emergency-medicine-hr.md` (nueva), index, app de entrega e internacionalización. RAW: nada procesado.
+
 ## 2026-12-26 — Jericho EN: checkout igual al argentino
 - Checkout rediseñado y cartel del 10 % a los 2 minutos (cupón JERICHO10); sin mail de soporte, por corrección de Santiago. WIKI `jericho-protocol-en.md` y `quizzes-reglas-de-armado.md`. RAW: nada procesado.
 

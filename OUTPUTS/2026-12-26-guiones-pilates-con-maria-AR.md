@@ -108,7 +108,7 @@ LUCIA: Pilates con María.
 LUCIA: Lo guardé en el celular.
 LUCIA: Es pilates rezando el Rosario.
 AMIGA2: ¿Viste? El test de Pilates con María hoy es gratis.
-AMIGA2: Se puede hacer sentada en la silla, Cida.
+AMIGA2: Se puede hacer sentada en la silla.
 AMIGA2: Sin saltar nada.
 AMIGA2: Hacé el test de un minuto. Yo lo hice ayer.
 MADRE: Hija, el casamiento es en cinco semanas.

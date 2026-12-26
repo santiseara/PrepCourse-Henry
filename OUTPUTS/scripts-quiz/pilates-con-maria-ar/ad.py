@@ -79,6 +79,8 @@ for b,col in BO:
 TV=t;TOT=t+FIN;aud=np.concatenate([aud]+au+[np.zeros(int(FIN*48000),np.float32)])
 os.makedirs('out',exist_ok=True);(aud*.9).astype(np.float32).tofile(f'out/{K}.f32')
 subprocess.run(['ffmpeg','-y','-v','error','-f','f32le','-ar','48000','-ac','1','-i',f'out/{K}.f32','-af','loudnorm=I=-15:TP=-1.5:LRA=9','-ar','48000',f'out/{K}_f.wav'],check=True);os.remove(f'out/{K}.f32')
+if K=='PM10':   # sin el apodo brasileño «Cida» (14,8-15,58 s)
+    os.rename(f'out/{K}_f.wav',f'out/{K}_g.wav');subprocess.run(['ffmpeg','-y','-v','error','-i',f'out/{K}_g.wav','-af',"volume=0:enable='between(t,14.8,15.58)'",f'out/{K}_f.wav'],check=True);os.remove(f'out/{K}_g.wav');SUB=[tuple(x.replace(', Cida.','.') if isinstance(x,str) else x for x in z) for z in SUB]
 # ---------- tomas
 SEG=[]
 if HI:

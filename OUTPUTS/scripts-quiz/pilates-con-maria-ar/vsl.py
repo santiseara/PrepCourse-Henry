@@ -15,7 +15,7 @@ for i,l in enumerate(L):
     LT.append([t,t+(len(y)+len(g))/48000,k,s0]);SUB+=[(t+(a-s0)/VR,t+(z-s0)/VR,w,i) for w,a,z in pal];t+=(len(y)+len(g))/48000
 TOT=t+1.2;aud=np.concatenate(au+[np.zeros(int(1.2*48000),np.float32)])
 # plan por frase: X = Maestra Caro; numero = toma del original; nombre = pantalla propia
-PLAN={2:['X','X',3],3:['X',5,6],4:['X',8,'X'],6:['X',12,13],7:['X',15],8:['X',20,'X'],11:['X',26],12:[28,'X'],14:['X',32],15:[32,'X',34],19:[39,40,41,42],23:['X',48],24:[50],25:['X',52,'X'],28:[57,'X'],29:[5,60],30:['X',3],33:['X','acc'],36:['home','X',8],37:['play','orac'],38:['orac','comi','graf','X'],39:[12,'X','X',13],40:[91,'X'],41:['X','X',95],42:[94,146],45:['X','home'],46:['X',8,109],47:['play'],48:['listo','X'],49:['lista'],50:['comi','graf','X'],51:['X','reg0','reg1','reg2'],53:['X',140,142],54:['X',146,147],55:['X',152,'X'],57:[156],67:[174],73:['cal','X']}
+PLAN={2:['X','X',3],3:['X',5,6],4:['X',8,'X'],6:['X',12,13],7:['X',15],8:['X',20,'X'],11:['X',26],12:[28,'X'],14:['X',32],15:[32,'X',34],19:[39,40,41,42],23:['X',48],24:[50],25:['X',52,'X'],28:[57,'X'],29:[5,60],30:['X',3],33:['X','acc'],36:['home','X',8],37:['play','orac'],38:['orac','comi','graf','X'],39:[12,'X','X',13],40:[91,'X'],41:['X','X',95],42:[94,146],45:['X','home'],46:['X',8,3],47:['play'],48:['listo','X'],49:['lista'],50:['comi','graf','X'],51:['X','reg0','reg1','reg2'],53:['X',140,142],54:['X',146,147],55:['X',152,'X'],57:[156],67:[174],73:['cal','X']}
 SEG=[]
 for i,(a,b,k,s) in enumerate(LT):
     p=PLAN.get(i,['X']);d=(b-a)/len(p)
@@ -28,7 +28,7 @@ OF=next(s[0] for s in SUB if s[3]==65 and N(s[2])[:1]==['diecisiete'])
 if os.environ.get('LISTA'):
     print('dura',round(TOT,1),'precio en',round(OF,1),'tomas',len(SEG));print([(i,round(inicio(i),1)) for i in(33,45,53,56,65,74)]);sys.exit()
 os.makedirs('out/v',exist_ok=True);NOM=f'out/v/VSL_{int(DE)}' if HA<1e8 else 'out/v/VSL'
-if DE==0:
+if DE==0 and not os.environ.get("MITAD"):
     (aud*.9).astype(np.float32).tofile('out/v/a.f32');subprocess.run(['ffmpeg','-y','-v','error','-f','f32le','-ar','48000','-ac','1','-i','out/v/a.f32','-af','loudnorm=I=-15:TP=-1.5:LRA=9','-ar','48000','out/v/voz.wav'],check=True);os.remove('out/v/a.f32')
 def leerv(i,n,D):
     a,b=PV[i][0]+.07,PV[i][1]-.07
@@ -74,9 +74,10 @@ GR=[];c=[]
 for i,s in enumerate(SUB):
     c.append(s);nx=SUB[i+1] if i+1<len(SUB) else None
     if not nx or nx[3]!=s[3] or re.search(r'[.?!:;,]»?$',s[2]) or len(c)>=4 or sum(len(z[2])+1 for z in c)+len(nx[2])>22: GR.append((c[0][0],c[-1][1],[z[2] for z in c],[z[0] for z in c]));c=[]
-def subt(im,g,t):
+def subt(im,g,t,Y=922,cj=False):
     d=ImageDraw.Draw(im);tx=' '.join(g[2]);f=fit('A',tx,660,46);w=f.getlength(tx);x=360-w/2;ac=max(j for j,s in enumerate(g[3]) if s<=t+.06) if g[3][0]<=t+.06 else 0
-    for j,p in enumerate(g[2]): contorno(d,x,922,p,f,YE if j==ac else WH,6);x+=f.getlength(p+' ')
+    if cj: w=f.getlength(' '.join(g[2]));q=Image.new('RGBA',(int(w)+56,84),(0,0,0,0));ImageDraw.Draw(q).rounded_rectangle((0,0,int(w)+55,83),20,fill=(12,28,72,236));im.paste(q,(int(360-w/2)-28,Y-42),q);d=ImageDraw.Draw(im)
+    for j,p in enumerate(g[2]): contorno(d,x,Y,p,f,YE if j==ac else WH,6);x+=f.getlength(p+' ')
 ITEM=[(57,'33 clases de pilates','$235.000'),(58,'Rosario guiado + 33 oraciones','$93.000'),(59,'Plan de alimentación','$69.000'),(60,'Ayuda por chat','$46.000'),(61,'3 regalos','$28.000'),(62,'TOTAL','$471.000')]
 TI=[inicio(k) for k,_,_ in ITEM]
 def pal(i,w): return next((s[0] for s in SUB if s[3]==i and N(s[2]) and N(s[2])[0].startswith(w)),inicio(i))
@@ -104,6 +105,8 @@ def rot(im,t,z,i):
         d.rounded_rectangle((110,945,610,1065),24,fill=AZ,outline=(217,169,62),width=5);d.text((360,985),'GARANTÍA DE 30 DÍAS',font=fit('A','GARANTÍA DE 30 DÍAS',450,36),fill=YE,anchor='mm');d.text((360,1032),'Te devuelvo hasta el último peso' if i==70 else 'Probalo tranquila',font=ft('B',26),fill=WH,anchor='mm')
     if i>=74:
         o=int(10*np.sin(t*7));d.rounded_rectangle((60,960,660,1050),45,fill=YE,outline=BK,width=5);d.text((360,1005),'TOCÁ EL BOTÓN DE ABAJO',font=fit('A','TOCÁ EL BOTÓN DE ABAJO',540,40),fill=BK,anchor='mm');d.polygon([(320,1090+o),(400,1090+o),(360,1160+o)],fill=WH,outline=BK)
+if os.environ.get('MITAD'):
+    q_=SEG[len(SEG)*int(os.environ['MITAD'])//3][0] if os.environ['MITAD']!='0' else 0;j_=int(os.environ['MITAD'])+1;DE=q_;HA=SEG[len(SEG)*j_//3][0] if j_<3 else 1e9;NOM=f'out/v/P{j_}';print(DE,HA,flush=True)
 wr=subprocess.Popen(['ffmpeg','-y','-v','error','-f','rawvideo','-pix_fmt','rgb24','-s',f'{W}x{H}','-r',str(F),'-i','-','-c:v','h264_videotoolbox','-allow_sw','1','-b:v','3500k','-pix_fmt','yuv420p',NOM+'.mp4'],stdin=subprocess.PIPE)
 na=0;TR=[]
 for a,b,z,i in SEG:
@@ -118,7 +121,7 @@ for a,b,z,i in SEG:
         if isinstance(z,int) and p==0 and n>240: V2=leerv(z,n,n/F)
         for k in range(m):
             t=(f0+p+k)/F;im=Image.fromarray(V[k].copy());ii=max([j for j,l in enumerate(LT) if l[0]<=t+1e-6] or [0]);rot(im,t,z,ii);g=next((g for g in reversed(GR) if g[0]-.04<=t),None)
-            if g and t<=g[1]+.35: subt(im,g,t)
+            if g and t<=g[1]+.35: subt(im,g,t,725 if 57<=ii<=62 and z=='X' else 858 if ii in(63,64) else 922,isinstance(z,str) and z!='X')
             wr.stdin.write(im.tobytes())
         p+=m
 wr.stdin.close();wr.wait();print('listo',NOM,flush=True)

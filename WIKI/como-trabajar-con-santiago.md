@@ -484,3 +484,5 @@ que iban bien, mirando sólo que el proceso **existiera** (`pgrep` daba vivo) y 
 - 🧰 **Dos cosas de esta Mac que hicieron perder el primer relanzamiento:** `timeout` **no existe** (es `gtimeout`,
   de coreutils), y en **zsh un glob sin coincidencias aborta el comando entero** — un `rm -f a* b* c*` donde
   `c*` no matchea no borra **nada**. Para borrar por patrón: `find ... | xargs -r rm -f`.
+
+- **25/12/2026 — Elegir idioma para escalar:** guiarse por el problema que resuelve la oferta y dónde hay más demanda (búsquedas, prevalencia, gasto), no únicamente por los resultados de otras ofertas.

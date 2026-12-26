@@ -1,6 +1,9 @@
 ## 2026-12-25 — Caza de ofertas raras, Argentina y Brasil
 - 7 ofertas y 1 en duda, con links en OUTPUTS. WIKI `caza-de-ofertas.md` e index. RAW: nada procesado.
 
+## 2026-12-25 — Jericó: idioma para escalar
+- Análisis por demanda del problema (Google Trends + prevalencia): alemán. Regla de Santiago: el idioma se elige por el problema y su demanda, no sólo por resultados de otras ofertas.
+
 ## 2026-12-25 — Yoga por Dentro (Argentina): anuncios, landing y tienda
 - Hecha desde cero a $16.990: 10 videos YD01-YD10, landing propia y tienda `yoga-por-dentro` con 4 bonos (sin contenido todavía). WIKI `yoga-por-dentro.md`, index y scripts. RAW: nada procesado.
 

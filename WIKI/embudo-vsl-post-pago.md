@@ -256,3 +256,7 @@ Primer árbol armado de punta a punta sin intervención (fuente: [registro](../O
 ### 🆕 2026-12-18 · «Copiar una tienda» rompe los precios con decimales (Emergency PL)
 - Al copiar la tienda PT, los upsells pasaron de 59,90/39,90/20,90/59,90 a **60/40/21/60** y el «valor percibido» de los bonos de 14,90/9,90/7,90 a **1500/990/790**. Después de toda copia: abrir «Precio, título y más» de los 8 y corregir. El valor percibido de los bonos se tipea (el setter de JS no lo guarda).
 - En la landing de Emergency hay 4 imágenes «full» (`data-full`, visor al tocar una página de muestra, archivos 19-22): también hay que localizarlas, no solo las 15 visibles.
+
+### 🆕 2026-12-26 · Al sacar un PDF, Impul también borra la tapa (Pilates con María)
+- *Remover PDF* deja la tarjeta sin imagen y *Generar con IA* le pone una tapa propia. Después de generar hay que volver a subir las tapas (input de imagen de cada tarjeta); si no, se rompen también las del checkout y los pospagos, que usan esa misma dirección.
+- El **Contexto para la IA** (Configuración → General) tiene su propio botón *Guardar contexto*; en una tienda copiada sigue con la oferta vieja.

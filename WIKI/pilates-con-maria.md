@@ -17,8 +17,8 @@
 - ✅ 10 anuncios en `~/Desktop/maestra-caro-ar/anuncios/` y en Drive (Ebook Dami / Ebook Pilates con María (ARGENTINA) / Videos terminados).
 - ✅ VSL de 4:35 en `~/Desktop/maestra-caro-ar/vsl/` y en Panda (`a4367a2b-88f1-4f62-b479-3702dd65917a`), puesto en el quiz.
 - ✅ **Tienda** `pilates-con-maria` («🇦🇷 (PM) Pilates con María»): https://pilates-con-maria.impultienda.ar/ · copiada de Retrato del Amor AR (`lectura-alma-gemela` no aparece en la cuenta). Quiz, principal + 3 regalos + 4 pospagos con tapa, checkout con banner, cabecera propia por pospago, garantía de 30 días y cupón MARIA10. Embudo activo y recorrido en la demo rechazando todo.
-- ⚠️ Los PDF de Retrato heredados siguen cargados en los 8 productos: Impul los borra de forma permanente, así que se espera el sí de Santiago.
-- ⏳ Producto, 3 regalos y 4 pospagos sin contenido: **no prender anuncios** hasta cargarlos. Cobro, pixel y dominio los pone Santiago.
+- ✅ **26/12: PDF de Retrato borrados y 8 ebooks generados con la IA de Impul** (estilo Editorial, provisorios, pedido de Santiago): principal 57 págs. con los 33 días, menú 35, sueño 30, express 31, Asistente 52, Rostro 37, Reír 61, Piernas 42. Copias en `~/Desktop/maestra-caro-ar/producto/`; descripciones usadas en `OUTPUTS/scripts-quiz/pilates-con-maria-ar/descripciones-ebooks.json`.
+- ⚠️ El quiz y el VSL prometen **aplicación, Rosario guiado en audio con la voz de Caro y chat**: el PDF no los trae. Resolver antes de prender anuncios. Mercado Pago ya está conectado; pixel y dominio los pone Santiago.
 
 ## Embudo
 - **Quiz** de 29 pantallas y oferta al final. El precio del VSL se dice en el segundo **244**: ahí aparece la oferta (`segundosParaLiberarOferta`). Para verla sin esperar: `?previa=oferta`.

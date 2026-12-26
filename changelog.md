@@ -1,3 +1,6 @@
+## 2026-12-26 — Pilates con María AR: ebooks provisorios con la IA de Impul
+- Borrados los 8 PDF heredados de Retrato, contexto de IA y descripciones corregidos, 8 ebooks generados y tapas repuestas. Notas en `pilates-con-maria.md` y `embudo-vsl-post-pago.md`. RAW: nada procesado.
+
 ## 2026-12-26 — Pilates con María AR: hueco del VSL y checkout
 - Corregido el espacio vacío arriba del VSL y checkout rediseñado con tarjeta de precio, sellos y pasos. Reglas en `quizzes-reglas-de-armado.md`. RAW: nada procesado.
 

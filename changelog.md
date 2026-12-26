@@ -1,3 +1,6 @@
+## 2026-12-26 — The Jericho Protocol (EN): oferta armada
+- VSL, 10 anuncios, landing, tienda, embudo, app y producto. Guiones y descripción en OUTPUTS; WIKI `jericho-protocol-en.md` con estado y aprendizajes. RAW: nada procesado.
+
 ## 2026-12-25 — Caza de ofertas raras, Argentina y Brasil
 - 7 ofertas y 1 en duda, con links en OUTPUTS. WIKI `caza-de-ofertas.md` e index. RAW: nada procesado.
 

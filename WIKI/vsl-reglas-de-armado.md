@@ -1128,3 +1128,5 @@ En [[carta-canalizada]] (AR) la revisión cada 2 s dio «limpio» y el VSL se su
 décimas (el título del arranque, «ESTADOS UNIDOS» y «HOJE.»). El arranque es la miniatura de Panda, así que se veía quieto.
 Control antes de entregar: hoja con el primer cuadro, +0,15 s y el último de cada tramo usado (`vsl/bordes.py`), y mirar el
 cuadro 0 del MP4 final a tamaño real.
+
+- **25/12/2026 — VSL a otro idioma:** mismo largo y mismos párrafos que el original. No resumir; si algo se saca, se reemplaza con contenido de duración parecida.

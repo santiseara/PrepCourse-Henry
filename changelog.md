@@ -2,7 +2,7 @@
 - 7 ofertas y 1 en duda, con links en OUTPUTS. WIKI `caza-de-ofertas.md` e index. RAW: nada procesado.
 
 ## 2026-12-25 — The Jericho Protocol (EN): guion del VSL
-- Guion EN en OUTPUTS y WIKI `jericho-protocol-en.md` (nueva). RAW: nada procesado.
+- Guion EN reescrito al largo del AR; regla nueva en `vsl-reglas-de-armado.md`. OUTPUTS y WIKI `jericho-protocol-en.md` (nueva). RAW: nada procesado.
 
 ## 2026-12-25 — Jericó: idioma para escalar
 - Análisis por demanda del problema (Google Trends + prevalencia): alemán. Regla de Santiago: el idioma se elige por el problema y su demanda, no sólo por resultados de otras ofertas.

@@ -1,7 +1,7 @@
 var CONFIG = {
   /* EDITABLE: link del checkout y segundo del VSL en que se dice el precio */
   checkoutUrl: "/checkout",
-  segundosParaLiberarOferta: 305,
+  segundosParaLiberarOferta: 244,
   precioTotal: "$471.000",
   precioFinal: "$17.990"
 };

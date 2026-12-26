@@ -1,0 +1,28 @@
+<div id="ra-up" style="display:none"></div>
+<style>
+#ra-up{max-width:640px;margin:0 auto;font-family:system-ui,-apple-system,Roboto,sans-serif;color:#2a1a1d}
+#ra-up .c{background:#fff;border-radius:18px;overflow:hidden;box-shadow:0 6px 24px rgba(20,41,90,.12);border:1px solid #d9e2f1}
+#ra-up img{display:block;width:100%;aspect-ratio:16/9;object-fit:cover;margin:0}
+#ra-up .in{padding:16px 18px 18px}
+#ra-up .k{font:800 11px/1 system-ui;letter-spacing:.14em;text-transform:uppercase;color:#a8791c;margin:0 0 8px}
+#ra-up h2{font:700 23px/1.15 Georgia,"Times New Roman",serif;color:#14295a;margin:0 0 8px}
+#ra-up .i{font-size:15px;line-height:1.5;color:#4a3539;margin:0 0 12px}
+#ra-up ul{list-style:none;padding:0;margin:0 0 14px}
+#ra-up li{position:relative;padding:0 0 0 26px;margin:0 0 8px;font-size:14.5px;line-height:1.45}
+#ra-up li:before{content:"\2713";position:absolute;left:0;top:1px;width:18px;height:18px;border-radius:50%;background:#2c8a57;color:#fff;font-size:11px;font-weight:800;display:flex;align-items:center;justify-content:center}
+#ra-up .p{display:flex;align-items:baseline;gap:10px;flex-wrap:wrap;background:#eef3fb;border-radius:12px;padding:11px 14px}
+#ra-up .p s{color:#a89195;font-size:15px}#ra-up .p b{font-size:24px;color:#14295a}#ra-up .p small{color:#7b6569;font-size:13px;flex-basis:100%}
+@media(max-width:560px){#ra-up .c{border-radius:14px}#ra-up img{aspect-ratio:2/1}#ra-up .in{padding:12px 14px 14px}#ra-up h2{font-size:20px;margin:0 0 10px}#ra-up .i,#ra-up li:nth-child(4){display:none}#ra-up li{font-size:13.5px;margin:0 0 6px}#ra-up ul{margin:0 0 10px}#ra-up .p{padding:8px 12px}#ra-up .p b{font-size:21px}}
+#ra-up img{aspect-ratio:4/3!important;object-position:50% 0}</style>
+<script>
+(function(){
+var P={"b0ce7e28-6162-4a9c-ada3-7f79e2df8d97": {"t": "El Asistente de la Maestra Caro", "i": "Tu consulta de cada día, en el celular y a cualquier hora, para no hacer los 33 días sola.", "img": "https://cdn.impultienda.ar/ebook-images/818d5128-fb2b-45fe-93f6-9b4d84d9267e/b0ce7e28-6162-4a9c-ada3-7f79e2df8d97-mockup.jpg?v=1", "p": 32990, "c": 260000}, "dd40aa9e-d6bc-446d-ab93-9fac072530b6": {"t": "Rostro Sereno", "i": "Gimnasia facial y automasaje frente al espejo, 7 minutos por noche durante 21 días.", "img": "https://cdn.impultienda.ar/ebook-images/818d5128-fb2b-45fe-93f6-9b4d84d9267e/dd40aa9e-d6bc-446d-ab93-9fac072530b6-mockup.jpg?v=1", "p": 23990, "c": 180000}, "c30cb088-041e-43d9-a787-ea790896f40d": {"t": "Reír sin Miedo", "i": "Ejercicios suaves de piso pélvico, 5 minutos por día durante 28 días.", "img": "https://cdn.impultienda.ar/ebook-images/818d5128-fb2b-45fe-93f6-9b4d84d9267e/c30cb088-041e-43d9-a787-ea790896f40d-mockup.jpg?v=1", "p": 15990, "c": 150000}, "0e0b702f-52cd-42b8-9611-104968c3a31a": {"t": "Piernas Livianas", "i": "Descanso para tus piernas en la cama, 8 minutos por noche durante 14 noches.", "img": "https://cdn.impultienda.ar/ebook-images/818d5128-fb2b-45fe-93f6-9b4d84d9267e/0e0b702f-52cd-42b8-9611-104968c3a31a-mockup.jpg?v=1", "p": 16990, "c": 130000}},K="Sumalo a tu compra",O="Un solo pago. Acceso para siempre.",LOC="es-AR",CUR="ARS";
+var id=new URLSearchParams(location.search).get('p'),u=P[id];if(!u)return;
+function m(n){try{return new Intl.NumberFormat(LOC,{style:'currency',currency:CUR,minimumFractionDigits:n%1?2:0,maximumFractionDigits:n%1?2:0}).format(n)}catch(e){return n+' '+CUR}}
+var s=document.createElement('style');s.textContent='img.block-image{display:none!important}';document.head.appendChild(s);
+function put(){var e=document.getElementById('ra-up');if(!e)return false;
+ e.innerHTML='<div class="c"><img src="'+u.img+'" alt=""><div class="in"><p class="k">'+K+'</p><h2>'+u.t+'</h2><p class="i">'+u.i+'</p><div class="p">'+(u.c?'<s>'+m(u.c)+'</s>':'')+'<b>'+m(u.p)+'</b><small>'+O+'</small></div></div></div>';
+ e.style.display='block';return true}
+if(!put()){var n=0,t=setInterval(function(){if(put()||++n>50)clearInterval(t)},100)}
+})();
+</script>

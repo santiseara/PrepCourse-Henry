@@ -15,20 +15,22 @@
 
 ## Estado (26/12/2026)
 - ✅ 10 anuncios en `~/Desktop/maestra-caro-ar/anuncios/` y en Drive (Ebook Dami / Ebook Pilates con María (ARGENTINA) / Videos terminados).
-- ✅ VSL final en `~/Desktop/maestra-caro-ar/vsl/`. Falta que Santiago lo suba a Panda y pase el embed (va en `quiz/panda.txt` y se corre `armar.py`).
-- ✅ Quiz, 8 páginas de pospago, tapas, banner y bloque del checkout.
-- ⏳ **Tienda en Impul sin crear:** la sesión estaba cerrada y tiene que entrar Santiago. Plan: copiar `lectura-alma-gemela`, sacar PDF y links heredados, cargar todo lo de `.trabajo/tienda/`, garantía de 30 días y cupón MARIA10.
-- ⏳ Producto, los 3 regalos y los 4 pospagos sin contenido: **no prender anuncios** hasta cargarlos. Cobro, pixel y dominio los pone Santiago.
+- ✅ VSL de 4:35 en `~/Desktop/maestra-caro-ar/vsl/` y en Panda (`a4367a2b-88f1-4f62-b479-3702dd65917a`), puesto en el quiz.
+- ✅ **Tienda** `pilates-con-maria` («🇦🇷 (PM) Pilates con María»): https://pilates-con-maria.impultienda.ar/ · copiada de Retrato del Amor AR (`lectura-alma-gemela` no aparece en la cuenta). Quiz, principal + 3 regalos + 4 pospagos con tapa, checkout con banner, cabecera propia por pospago, garantía de 30 días y cupón MARIA10. Embudo activo y recorrido en la demo rechazando todo.
+- ⚠️ Los PDF de Retrato heredados siguen cargados en los 8 productos: Impul los borra de forma permanente, así que se espera el sí de Santiago.
+- ⏳ Producto, 3 regalos y 4 pospagos sin contenido: **no prender anuncios** hasta cargarlos. Cobro, pixel y dominio los pone Santiago.
 
 ## Embudo
-- **Quiz** de 29 pantallas y oferta al final. El precio del VSL se dice en el segundo **305**: ahí aparece la oferta (`segundosParaLiberarOferta`). Para verla sin esperar: `?previa=oferta`.
-- **VSL** de 5:44, vertical.
+- **Quiz** de 29 pantallas y oferta al final. El precio del VSL se dice en el segundo **244**: ahí aparece la oferta (`segundosParaLiberarOferta`). Para verla sin esperar: `?previa=oferta`.
+- **VSL** de 4:35, vertical. Santiago pidió acelerarlo a ×1,25 (26/12/2026).
 - Cuentas iguales en VSL y quiz: 33 clases $235.000 · Rosario guiado y 33 oraciones $93.000 · alimentación $69.000 · chat $46.000 · regalos $28.000 = $471.000 → **$17.990**.
 - 3 regalos: Menú Liviano de los Viernes, Guía del Sueño con Oración de la Noche, Entrenamiento Express de 6 Minutos.
-- **Pospagos** (molde argentino, DS al 50 %): Asistente de Caro → Rostro Sereno (gimnasia facial) → Reír sin Miedo (piso pélvico) → Piernas Livianas. Son dolores que el front no toca.
+- **Pospagos** (molde argentino, DS al 50 %): El Asistente de la Maestra Caro $32.990 → Rostro Sereno (gimnasia facial) $23.990 → Reír sin Miedo (piso pélvico) $15.990 → Piernas Livianas $16.990. Son dolores que el front no toca. En las estadísticas de Impul las etiquetas «UpSell 1/2» y «DownSell 1/2» quedaron cruzadas por la copia; el orden real es éste.
 - **Checkout:** banner, bloque de abajo con preguntas y garantía, y cartel del 10 % a los 2 minutos (cupón `MARIA10`, $16.191).
 
 ## Aprendizajes de producción
+- **Música:** 9 de los 10 originales copiados son voz sola; sólo el de PM04 tiene música muy baja. Medido por el silencio entre frases.
+- `file_upload` no lee el Escritorio: copiar antes a `.subida/`.
 - **Texto viejo sobre video:** borrar sólo las letras (componentes con contorno negro), no la franja entera; dilatar bastante y unir la máscara de varios cuadros vecinos. Las palabras del karaoke que se desvanecen quedan fantasma si la máscara mira un solo cuadro (`ad.py`, función `limpia`).
 - **Cajas negras translúcidas:** se aclaran dividiendo por la opacidad medida, en vez de taparlas (`sincaja`).
 - Buscar banderas de Brasil en objetos chicos: apareció una en un esmalte.

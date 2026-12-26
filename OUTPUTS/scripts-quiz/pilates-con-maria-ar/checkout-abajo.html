@@ -69,7 +69,7 @@
   function get(k){try{return sessionStorage.getItem(k)}catch(e){return null}}
   function set(k,v){try{sessionStorage.setItem(k,v)}catch(e){}}
   // en los pospagos el bloque del principal no va
-  if(up()){var s=document.createElement('style');s.textContent='#uix,#ra-up{display:none!important}';document.head.appendChild(s);return}
+  if(up()){var s=document.createElement('style');s.textContent='#uix{display:none!important}';document.head.appendChild(s);return}
   var c=document.createElement('style');c.textContent='#ra-up{display:none!important}.cot-product-name::after{content:" \\00B7  33 días + 3 regalos"}';document.head.appendChild(c);
   if(q.get('cupon')||get('pm_no')||window.__pm) return; window.__pm=1;
   var n=+get('pm_n')||0;                      // segundos con la pagina a la vista

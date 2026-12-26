@@ -2,8 +2,10 @@ import time,json,os,subprocess,sys,html
 from textos import T
 H=os.path.dirname(os.path.abspath(__file__)); CH='/Applications/Google Chrome.app/Contents/MacOS/Google Chrome'
 STAR='<svg viewBox="0 0 48 48"><defs><radialGradient id="g"><stop offset="0" stop-color="#fff"/><stop offset=".35" stop-color="#ffe08a"/><stop offset="1" stop-color="#e09a2c"/></radialGradient></defs><path fill="url(#g)" d="M24 0 27 21 48 24 27 27 24 48 21 27 0 24 21 21Z"/></svg>'
+# árabe: El Messiri (título) y Tajawal (textos), embebidas; el alto de línea va más holgado por las marcas
+AR='''@font-face{font-family:"El Messiri";font-weight:700;src:url(file://%s/ElMessiri-700.ttf)}@font-face{font-family:Tajawal;font-weight:400 800;src:url(file://%s/Tajawal-Bold.ttf)}.s,.p,.g{font-family:Tajawal!important}.t{line-height:1.3!important}'''%((os.path.expanduser('~/Desktop/retrato-del-amor/.taller-ar/fonts'),)*2)
 def pag(slug):
-    t=T[slug]; mol,l,ti,su,pu,pie=t[:6]; rtl=l=='he'; e=html.escape
+    t=T[slug]; mol,l,ti,su,pu,pie=t[:6]; rtl=l in('he','ar'); e=html.escape
     per=''
     if mol=='vp':
         f="'Hiragino Mincho ProN'" if l=='ja' else "'Snell Roundhand'" if l not in('bg','uk','el','he') else ('Georgia' if l!='he' else "'New Peninim MT'")
@@ -12,9 +14,10 @@ def pag(slug):
     if l=='ja': tfj='"Hiragino Mincho ProN"'
     tf='Georgia' if not rtl else '"New Peninim MT","Times New Roman"'
     if l=='ja': tf=tfj
+    if l=='ar': tf='"El Messiri","Geeza Pro"'
     marco='border:2px solid #d9a648;border-radius:44px' if mol=='vp' else 'border-top:2px solid #d9a648;border-bottom:2px solid #d9a648'
     base=f'{mol}_base_{l}' if os.path.exists(f'{H}/base/{mol}_base_{l}.png') else f'{mol}_base'
-    return f'''<!doctype html><meta charset=utf-8><html lang={l}><style>*{{margin:0;box-sizing:border-box}}body{{width:2172px;height:724px;background:url(file://{H}/base/{base}.png);position:relative;overflow:hidden}}
+    return f'''<!doctype html><meta charset=utf-8><html lang={l}><style>{AR if l=='ar' else ''}*{{margin:0;box-sizing:border-box}}body{{width:2172px;height:724px;background:url(file://{H}/base/{base}.png);position:relative;overflow:hidden}}
 .c{{position:absolute;left:1322px;width:818px;text-align:center;white-space:nowrap}}.c>div,.per>div,.p>div{{width:max-content}}.c>.fit,.per>.fit{{margin-inline:auto}}
 .t{{font-family:{tf};font-style:{"normal" if rtl or l=="ja" else "italic"};font-weight:700;line-height:1.14;filter:drop-shadow(0 3px 4px rgba(0,0,0,.6))}}.t div{{background:linear-gradient(100deg,#f8dc8c,#e0a03a 45%,#ffeeb0 70%,#d8952e);-webkit-background-clip:text;color:transparent;padding:0 8px 4px}}
 .s,.p,.g{{font-family:"Lucida Grande","Hiragino Sans",Arial}}.s{{font-weight:700;color:#fff;line-height:1.26;text-shadow:0 2px 5px rgba(0,0,0,.6)}}

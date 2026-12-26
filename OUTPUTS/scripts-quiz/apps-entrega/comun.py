@@ -25,4 +25,4 @@ def libro(f):
     from bonos_gen import cap_html
     return [(t,'',h) for t,intro,h in cap_html(f)]
 
-LOC={'hr':'hr-HR','he':'he-IL','sl':'sl-SI','es':'es-AR','en':'en-US','fr':'fr-FR','hu':'hu-HU','pl':'pl-PL','pt':'pt-PT','cs':'cs-CZ','sk':'sk-SK','bg':'bg-BG','no':'nb-NO','da':'da-DK','sv':'sv-SE','el':'el-GR','nl':'nl-NL','ro':'ro-RO','it':'it-IT','fi':'fi-FI','ja':'ja-JP'}
+LOC={'ar':'ar-SA-u-nu-latn','hr':'hr-HR','he':'he-IL','sl':'sl-SI','es':'es-AR','en':'en-US','fr':'fr-FR','hu':'hu-HU','pl':'pl-PL','pt':'pt-PT','cs':'cs-CZ','sk':'sk-SK','bg':'bg-BG','no':'nb-NO','da':'da-DK','sv':'sv-SE','el':'el-GR','nl':'nl-NL','ro':'ro-RO','it':'it-IT','fi':'fi-FI','ja':'ja-JP'}

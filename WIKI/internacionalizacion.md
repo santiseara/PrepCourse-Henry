@@ -323,6 +323,12 @@ Moraleja operativa, que extiende la del 12/11: **los stems y las bandas limpias 
 son el máster**. Mientras estén en `_assets`, cualquier idioma ya hecho se puede volver a armar — el original
 incluido— aunque no quede ni un MP4. Script: `OUTPUTS/scripts-vsl/render_en2.py`.
 
+## 🇸🇦 Árabe: lo técnico (26/12/2026, Retrato)
+- Se escribe de derecha a izquierda: `dir="rtl"` en quiz, app y pospagos, flechas invertidas y sin espaciado entre letras (corta las uniones). Fuentes que anduvieron: Tajawal y similares.
+- Los subtítulos con libass salen bien solos; Pillow en esta Mac no une las letras árabes, así que los carteles y banners van por Chrome.
+- Whisper escribe distinto أ/ا, ة/ه, ى/ي y las vocales breves: normalizar antes de comparar con el guion.
+- La oferta de tarot en el Golfo tiene riesgo legal: ver [[retrato-del-amor]].
+
 ## Fuentes
 - OUTPUTS/2026-11-20-piedras-v2-ingles-6-anuncios.md
 - OUTPUTS/2026-11-07-guiones-piedras-portugues-BR1-BR4.md

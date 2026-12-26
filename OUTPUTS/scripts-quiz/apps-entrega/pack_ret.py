@@ -10,8 +10,9 @@ if lg=='ja':   # libro japonés y fotos de la experta japonesa (data URI)
     for k,f in (('marta','marta-apres.webp'),('mesa','marta-mesa.webp')):
         i=Image.open(J+f).convert('RGB'); i.thumbnail((720,720)); o=io.BytesIO(); i.save(o,'webp',quality=72); IMG[k]='data:image/webp;base64,'+base64.b64encode(o.getvalue()).decode()
 elif lg=='sl': from libro_sl import cap_html   # č š ž: el lector común las separa
+elif lg=='ar': from libro_ar import cap_html   # derecha a izquierda
 else: from bonos_gen import cap_html
-EXP={'ja':'川瀬まり','sl':'Marta'}
+EXP={'ar':'مارتا نهرا','ja':'川瀬まり','sl':'Marta'}
 def limpia(d): return re.sub(r'\s*(自然な日本語の「です|医療的な助言は入れない|Brez zdravniških nasvetov|Naravna slovenščina, tikanje).*$','',d,flags=re.S)  # indicaciones para la IA
 F=json.load(open(sys.argv[3] if len(sys.argv)>3 else B+'trad/ret_'+lg+'.json'))
 H=tienda(st); E=H['ebooks']; T=B+'tiendas/'+st+'/'

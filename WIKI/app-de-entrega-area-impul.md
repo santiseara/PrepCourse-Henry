@@ -84,6 +84,9 @@ Ojo: en Vidas Pasadas IT, RO, NL, DA y SV el PDF principal es otro libro (guía 
 - El retrato, la letra M y la fecha del 14/3/2027 son iguales para todas las clientas; la fecha vence.
 - ¿Los pospagos comprados se abren dentro de la app o siguen llegando por mail?
 - Falta probarla con una clienta real (alta de miembro).
+- 26/12/2026: app de Retrato en árabe, `bortreh-alhob-app` (`ar`). El texto de los PDF árabes sale roto (ligaduras partidas), así que `leer_ar.py` lee la imagen de cada página con dos modelos de Gemini y `libro_ar.py` arma los capítulos (une la letra capital y corrige erratas). Comparar las dos lecturas antes de publicar: la buena fue `gemini-3.1-flash-lite` a 180 dpi.
+- 🔑 **Impul te devuelve siempre al login:** es el localStorage de impultienda.ar lleno (tope 5,2 M letras) por restos de sesiones nuestras; no se guarda la sesión. Respaldar y borrar las claves temporales viejas (`post_*`, `bkpp_*`, `*_quiz`), nunca los ayudantes `HARV`, `PACK`, `CREA`, `GUARDA`, `LINK`, `LEE`, `PEGA`.
+- Impul rechaza sin avisar un PDF de 7 MB (queda «Sin contenido»); con 2,8 MB entra (el límite exacto no se sabe). «Remover PDF» también borra la tapa: hay que volver a subirla.
 
 ## Relacionado
 [[retrato-del-amor]] [[tsl-pospago]]

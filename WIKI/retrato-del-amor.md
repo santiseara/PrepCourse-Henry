@@ -421,6 +421,18 @@
 - ✅ 10 ads RETRATO-SL-01 a 10 (53 a 81 s, 720×1280, −14 LUFS, sincronizados) en `~/Desktop/retrato-del-amor/esloveno/anuncios/` y en Drive [ADS ESLOVENO](https://drive.google.com/drive/folders/16_H3aJP4W8-WhcuPQH3MKLr2whYSRe56).
 - Falta (de Santiago): cobro, pixel y dominio.
 
+## 🇸🇦 Versión árabe — *بورتريه الحب* (26/12/2026) · palabra clave **RETRATO ÁRABE**
+- **Público elegido por Santiago: Golfo (Arabia Saudita, Emiratos).** Experta **مارتا نهرا** (Marta Nahra; Ríos → *nahr* = río), la cara de siempre. Árabe estándar simple, «أنتِ», «حبيبتي», «توأم الروح». Quiz **67 ر.س** (salida 45 ر.س), Impul US$ 17,90; bonos, UP y DS de siempre.
+- ⚠️ **Riesgo:** en Arabia Saudita y Emiratos la adivinación se persigue por ley como brujería. Se le avisó antes de empezar y al entregar. En los looks rosa (01, 06, 10) y bordó (03, 07) se ve una imagen de la Virgen en el fondo: conviene arrancar por el azul (02, 05, 09) y el verde (04, 08).
+- ✅ **Tienda `bortreh-alhob.impultienda.ar`** («🇸🇦 (RET) بورتريه الحب»), copiada de la eslovena: quiz de derecha a izquierda con las 2 voces, 8 productos con tapa y PDF en árabe, checkout con banner y cabecera por pospago. Embudo `6f45b98c…` **activo**, demo recorrida rechazando todo (ruletas 40/40/28/50 %) hasta la página de gracias.
+- ✅ **App** `bortreh-alhob-app.impultienda.ar`, link puesto en el principal.
+- **Voces (Leda, AI Studio web):** 3.8 Flash y Lite estaban sin cuota, así que los ads y casi todo el quiz van en **3.1 Flash TTS** (acento del Golfo, 10/10 en el control); el último pedazo del quiz salió en 3.8 Flash Lite. HeyGen en la cuenta de ebooks, Avatar 6 Estándar 720p.
+- ✅ 10 ads RETRATO-AR-01 a 10 (55 a 83 s, 720×1280, sincronizados) en `~/Desktop/retrato-del-amor/arabe/anuncios/` y en Drive [ADS ARABE](https://drive.google.com/drive/folders/1lZa38aQkPHkJoCeUJZVafgLjZc-DWNDZ).
+- Guiones y descripción: `OUTPUTS/2026-12-26-guiones-retrato-del-amor-arabe.md` y `OUTPUTS/2026-12-26-descripcion-ads-retrato-arabe.md`. Quiz para pegar: `~/Desktop/retrato-del-amor/arabe/quiz-bortreh-alhob.txt`.
+- La IA de Impul puso la sombra de una cruz en una foto del bono 1: se cambió la imagen dentro del PDF. En el PDF principal, un libro con título en español: la versión corregida está en `~/Desktop/retrato-del-amor/arabe/pdf-principal-corregido.pdf` (sin subir: con el link de la app puesto, ese PDF no se entrega). **Mirar siempre las fotos de los ebooks**, sobre todo en países musulmanes.
+- `build_gen.py` seguía sacando el quiz con el A/B viejo: corregido el 26/12, ahora arranca por las cartas en cualquier idioma nuevo.
+- Falta (de Santiago): cobro, pixel y dominio.
+
 ## 🃏 El quiz arranca SIEMPRE por las cartas (24/12/2026)
 - **Regla de Santiago:** *"Tiene que empezar siempre con las cartas"*. El A/B 50/50 heredado del original (cartas / «¿Cómo está tu corazón?») queda **eliminado**, en todos los idiomas. Donde esta página diga «A/B 50/50», ya no corre.
 - Dos cambios: `CARTAS_PCT:100` y `let variante='cartas'; ORIGEM.variante_cartas=variante;`. El segundo hace falta porque el navegador recuerda la portada que le tocó (`sq-origem`): sólo con el 100 % los que ya habían entrado seguían viendo la otra.

@@ -1,5 +1,6 @@
 # slug: (molde, lang, titulo[2], sub[2], [3 puntos], pie, boton, titulo del pergamino)
 T={
+'bortreh-alhob':('ret','ar',['بورتريه الحب الخاص بكِ','جاهز'],['مارتا ترسم وجه الرجل','القادم إلى حياتكِ'],['وجهه بقلم الرصاص، واضحًا تمامًا','الحرف الأول من اسمه وبرجه','اليوم الذي ستلتقيان فيه'],'دفع آمن 100% • وصول فوري','استلمي ما هو لكِ'),
 'portret-ljubezni':('ret','sl',['Tvoj portret ljubezni','je pripravljen'],['Marta nariše obraz moškega,','ki prihaja v tvoje življenje'],['Njegov obraz, jasno narisan s svinčnikom','Začetnici imena in znamenje','Dan, ko se bosta srečala'],'100 % varno plačilo • Prejmeš takoj','PREJMI, KAR JE ŽE TVOJE'),
 'ai-no-shozoga':('ret','ja',['あなたの愛の肖像画が','完成しました'],['まりが描くのは、これからあなたの','人生に現れる男性の顔です'],['鉛筆でくっきり描いた彼の顔','お名前のイニシャルと星座','ふたりが出会う日'],'100％安全な決済 • すぐに届きます','あなたの肖像画を受け取る'),
 'rakkauden-muotokuva':('ret','fi',['Rakkauden muotokuvasi','on valmis'],['Martta piirtää sen miehen kasvot,','joka on tulossa elämääsi'],['Hänen kasvonsa lyijykynällä, terävinä','Nimen alkukirjain ja horoskooppimerkki','Päivä, jona te kohtaatte'],'100 % turvallinen maksu • Saat sen heti','OTA VASTAAN SE, MIKÄ ON JO SINUN'),

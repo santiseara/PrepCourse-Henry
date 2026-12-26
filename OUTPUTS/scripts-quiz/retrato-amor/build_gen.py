@@ -40,5 +40,8 @@ if hasattr(tr, 'POST'): d = tr.POST(d)
 os.makedirs(f'{OUT}/a')
 for src, dst in (('desenho', 'dibujo-64'), ('recado', 'recado-64')):
     subprocess.run(['ffmpeg', '-v', 'error', '-y', '-i', f'{H}/{LG}/voz/{src}_f.wav', '-ac', '1', '-b:a', '64k', f'{OUT}/a/{dst}.mp3'], check=True)
+# regla del 24/12: el quiz arranca SIEMPRE por las cartas (sin A/B)
+assert d.count('let variante=ORIGEM.variante_cartas;') == 1 and d.count('CARTAS_PCT:50') == 1
+d = d.replace('let variante=ORIGEM.variante_cartas;', "let variante='cartas'; ORIGEM.variante_cartas=variante;").replace('CARTAS_PCT:50', 'CARTAS_PCT:100')
 open(f'{OUT}/index.html', 'w', encoding='utf-8').write(d)
 print('OK', OUT, len(d.encode()) // 1024, 'KB')

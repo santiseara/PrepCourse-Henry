@@ -9,16 +9,23 @@
 
 ## Estado (26/12/2026): armado, falta lo de Santiago
 - Carpeta: `~/Desktop/jericho-protocol-en/` (vsl, anuncios, landing, producto; `.taller/` = scripts).
-- **VSL** EN, 28:10, 720p: `vsl/jericho-protocol-vsl-EN.mp4`. La oferta (botón) aparece en el segundo **1357** (22:37).
-- **10 anuncios** JP01-JP10, 10 formatos distintos, en Drive «Ebook The Jericho Protocol (INGLES) / Videos terminados». ⛔ RECHAZADOS por Santiago el 26/12: no son sus anuncios. Hay que rehacerlos sobre los originales.
+- **VSL** EN, 28:10, 720p: `vsl/jericho-protocol-vsl-EN.mp4`. Desde el 26/12 Walter **habla a cámara** en los mismos 6 momentos en que habla el doctor en el original (`.taller/final2.py`). La oferta (botón) aparece en el segundo **1357** (22:37).
+- **7 anuncios** JP01-JP07, copiados de los originales de Santiago (esmalte, Listerine, bíblico, pasta dental, bicarbonato, mientras dormís, vinagre + Julia), todos de menos de 4:30. Mismos hooks, cuerpos y CTA recortados; mismas tomas con subtítulos y carteles en inglés; avatares nuevos en HeyGen. Guiones EN + ES: `OUTPUTS/2026-12-26-guiones-anuncios-jericho-7-EN.md`. Los 10 anteriores fueron rechazados.
+- **JP08-JP10** completan la tanda (pedido de Santiago, 26/12): voz en off ya hecha, elegidos por parecido con los originales: 3 errores, la muralla, la abuela que esconde los pies. Los otros 7 quedaron en `anuncios-viejos/`.
+- Los 10 están en Drive «Ebook The Jericho Protocol (INGLES) / Videos terminados» y en `anuncios/` a calidad completa.
+- **Avatares** (HeyGen, cuenta de ebooks): JER Walter (vertical), JER Walter VSL (horizontal), JER Whiteboard, JER Scarf, JER Patio, JER Car. Voces de AI Studio: Orus, Charon, Gacrux, Vindemiatrix y Despina.
 - **Originales** (26 activos, página Dr Fausto) bajados en `.taller/fausto/` con transcripción en `txt/`. De 3:41 a 7:50, con avatares que hablan a cámara e imágenes intercaladas. Se ven con `OUTPUTS/scripts-vsl/biblioteca_cdp.py` (sin sesión); con la sesión de Facebook de su Chrome sale «No hay ningún anuncio».
 - **Tienda** `the-jericho-protocol` (US$ 19,90 + 3 regalos) con landing y checkout propio: https://the-jericho-protocol.impultienda.ar
 - **Embudo** activo: UP 59,90 / 39,90 / 20,90 / 59,90 y DS 35,90 / 23,90 / 14,90 / 29,90. Recorrido en demo por la rama de rechazo: 8 pantallas y precios bien. Rebaja directa, sin ruleta ni precio inflado tachado.
 - **App** de entrega: área `the-jericho-protocol-app`.
-- Falta (de él): subir el VSL a Panda y pasar el embed (la landing hoy dice «The video is on its way»), cobro, pixel, dominio.
-- Al llegar el embed: `.taller/embed.txt` → `landing.py` → pegar `landing/index.html` en la tienda.
+- Landing con el embed de Panda puesto (26/12). Falta (de él): reemplazar en Panda el VSL por la versión nueva con Walter hablando, cobro, pixel y dominio. Dura lo mismo: el botón sigue en 1357.
 
 ## Aprendizajes
+- **26/12, corrección de Santiago:** si en el original el presentador habla a cámara, en la copia también tiene que hablar (avatar de HeyGen), en el VSL y en los anuncios. Si es hombre, va hombre. No alcanza con planos mudos y voz en off.
+- **Copiar un anuncio propio a otro idioma:** detectar las tomas del original, marcar cuáles son del presentador (se reemplazan por el avatar nuevo) y cuáles son imagen (se conservan). El subtítulo viejo se tapa rellenando la franja con lo de arriba y abajo, sin manchas de color. Script: `.taller/ads2/ad.py`.
+- **Control de anuncios copiados:** además de la hoja general, mirar el **primer cuadro de cada toma** (`.taller/ads2/ini.py`): ahí asoman restos de la toma anterior (el doctor original) y carteles viejos que en una hoja cada 2,6 s no se ven.
+- **Drive web:** `file_upload` corta con archivos de más de ~9,2 MB; comprimir a 9 MB. Cada «Subir archivo» acepta una sola carga: abrir un selector por video.
+- **HeyGen:** juntar varios bloques de voz en un solo audio de 2 a 3 minutos y medio = menos renders. El desfase es siempre 0,80 s, sin deriva. El motor vuelve a Pro en cada video: verificar «Avatar 6 · Estándar» antes de generar.
 - **26/12, corrección de Santiago:** si pide copiar sus anuncios y la Biblioteca no los muestra, frenar y decirlo en el momento; probar enseguida el raspador sin sesión. Nunca inventar otros y avisar al final.
 - Reusar un VSL argentino en otro país: revisar **cada plano al inicio, medio y final** buscando banderas, mate, Obelisco y carteles. En hojas chicas se escapan: el 26/12 aparecieron 31 planos con eso después de dar el VSL por revisado. Se resuelven recortando o cambiando el plano.
 - Los carteles verdes duran menos de 1 s al empezar el plano: correr el inicio.

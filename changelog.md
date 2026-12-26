@@ -1,3 +1,6 @@
+## 2026-12-26 — Jericho EN: checkout igual al argentino
+- Checkout rediseñado y cartel del 10 % a los 2 minutos (cupón JERICHO10). WIKI `jericho-protocol-en.md` y `quizzes-reglas-de-armado.md`. RAW: nada procesado.
+
 ## 2026-12-26 — Emergency Medicine en rumano: oferta completa
 - Tienda `medicina-de-urgenta-zero-dubii`, landing, 8 ebooks, embudo activo, app y 10 ads en Drive ADS RUMANO. WIKI `emergency-medicine-ro.md` (nueva), index, app de entrega e internacionalización. RAW: nada procesado.
 

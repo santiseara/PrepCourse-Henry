@@ -1512,3 +1512,8 @@ WhatsApp sale pelado.
 - **20/12/2026 — Rótulos de meses por estación (Vidas Pasadas):** el rango escrito tiene que coincidir con los tres botones de la fila (enero a marzo, abril a junio…). Al traducir, no poner los meses «reales» de la estación.
 
 - **24/12/2026 — Retrato del Amor: siempre arranca por las cartas.** Sin A/B de portada en ningún idioma. Al clonar un quiz ajeno, buscar pruebas A/B heredadas (`Math.random`, `variante`) y avisarle a Santiago antes de publicar. Detalle en [[retrato-del-amor]].
+
+## 2026-12-26 · Checkout: copiar el diseño argentino de la misma oferta, y descuento a los 2 minutos
+Santiago pidió para Jericho EN *"el mismo diseño de checkout que tengo en argentino"* y que el 10 % *"aparezca luego de que una persona esta 2 minutos en el checkout"*.
+- Si la oferta ya tiene checkout argentino, se copia ese diseño traducido, no el banner genérico.
+- El descuento por tiempo se hace con cupón + bloque HTML (la oferta de salida nativa no deja elegir el momento). Modelo y detalles: [[jericho-protocol-en]].

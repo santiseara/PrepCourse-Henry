@@ -1,0 +1,5 @@
+<meta charset=utf8><body style="margin:0;background:#334;display:grid;grid-template-columns:repeat(8,270px);gap:8px;padding:8px"><script>
+var N=29,R=[],A={faixa_idade:"55 a 64 años",experiencia:"No",objetivo:"Bajar de peso y deshincharme",terco:"De vez en cuando",motivo:"Volver a usar la ropa que me gusta.",intencao:"Por mi salud",zonas:["Papada"]};
+for(let i=0;i<N;i++){let d=document.createElement('div');d.style.cssText='width:270px;height:585px;overflow:hidden;position:relative;background:#fff';d.innerHTML='<iframe style="border:0;width:390px;height:844px;transform:scale(.6923);transform-origin:0 0" src="prueba.html"></iframe>';document.body.append(d);let f=d.firstChild;f.onload=()=>{let w=f.contentWindow;w.setInterval=function(){return 0};Object.assign(w.__s.answers,A);w.__s.pesoAlvo=67;w.__s.index=i;w.__r();
+setTimeout(()=>{let D=w.document;R[i]=[i,D.documentElement.scrollWidth-390,D.documentElement.scrollHeight,[...D.images].filter(m=>m.complete&&!m.naturalWidth).length,[...D.querySelectorAll('body *')].filter(e=>e.getBoundingClientRect().right>392&&getComputedStyle(e).position!='absolute').length].join(',');document.title=R.join(' | ')},2500)}}
+</script>

@@ -1,0 +1,11 @@
+<meta charset=utf8><title>x</title><iframe id=f style="width:390px;height:844px" src="quiz.html?utm_source=meta&utm_campaign=t1"></iframe><pre id=o></pre><script>
+f.onload=async()=>{let w=f.contentWindow,d=w.document,L=[],E=[];w.onerror=(m)=>{E.push(m)};let sl=ms=>new Promise(r=>setTimeout(r,ms));let last='';
+for(let n=0;n<60;n++){await sl(700);let h=(d.querySelector('h1')||{}).textContent||'';let of=d.querySelector('.offer');if(of){L.push('OFERTA');break}
+ let id=h.slice(0,46);if(id!=last){L.push(id);last=id}
+ let o=d.querySelector('.ak-option,.choice:not(.active)');let multi=d.querySelector('.check');
+ if(o&&!(multi&&d.querySelector('.choice.active')))o.click();await sl(300);
+ let b=[...d.querySelectorAll('button')].find(x=>/Continuar|Siguiente|Ver mi plan/i.test(x.textContent)&&x.offsetHeight);if(b)b.click();}
+ let r=()=>[...d.querySelectorAll('.price-card')].some(x=>x.offsetHeight>0);let a0=r();w.postMessage({message:'panda_timeupdate',currentTime:300},'*');await sl(300);let a1=r();w.postMessage({message:'panda_timeupdate',currentTime:305.4},'*');await sl(300);let a2=r();
+ let btn=[...d.querySelectorAll('.offer button,.offer a')].filter(x=>/Quiero/.test(x.textContent));
+ L.push('antes '+a0+' 300s '+a1+' 305s '+a2,'botones '+btn.length+' '+btn.map(x=>x.href||x.getAttribute('onclick')||'js').join(' '),'errores '+E.join(';'));o.textContent=L.join('\n');document.title='LISTO'}
+</script>

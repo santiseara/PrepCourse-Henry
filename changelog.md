@@ -1,3 +1,6 @@
+## 2026-12-26 — Pilates con María AR: quiz, anuncios, VSL y pospagos
+- Copia argentina de la oferta brasileña de Santiago, con la Maestra Caro ($17.990). Guiones y quiz en OUTPUTS, 8 páginas de pospago, bloque de checkout y scripts. WIKI `pilates-con-maria.md` (nueva) e index. RAW: nada procesado.
+
 ## 2026-12-26 — Título fijo de los ads de Emergency Medicine
 - «Tocá en “Más información”» traducido, por corrección de Santiago. Regla en `guiones-y-anuncios.md`; descripciones y WIKI de RO y HR actualizadas. RAW: nada procesado.
 

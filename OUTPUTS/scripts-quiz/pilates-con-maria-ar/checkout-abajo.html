@@ -1,0 +1,97 @@
+<style>
+.uix{font-family:inherit;color:#374151;line-height:1.5;text-align:left}
+.uix *{box-sizing:border-box}
+.uix .bar{display:flex;align-items:center;justify-content:center;gap:9px;background:#2b2b2b;color:#fff;border-radius:8px;padding:7px 12px;font-size:12.5px;margin:0 0 22px;text-align:center}
+.uix .bar i{width:6px;height:6px;border-radius:50%;background:#22c55e;box-shadow:0 0 0 3px rgba(34,197,94,.25);flex:0 0 6px}
+.uix ul.tic{list-style:none;margin:0 0 28px;padding:0}
+.uix ul.tic li{display:flex;gap:10px;font-size:14px;color:#4b5563;margin:0 0 9px}
+.uix ul.tic svg{flex:0 0 18px;margin-top:2px}
+.uix b{color:#111827}
+.uix h3{font-size:17px;font-weight:700;color:#111827;margin:0 0 16px;line-height:1.3}
+.uix .pasos{margin:0 0 30px}
+.uix .paso{display:flex;gap:14px;position:relative;padding:0 0 20px}
+.uix .paso:not(:last-child):before{content:"";position:absolute;left:14px;top:30px;bottom:0;width:1px;background:#d1d5db}
+.uix .num{flex:0 0 30px;height:30px;border-radius:50%;background:#1b3a6b;border:2px solid #d9a93b;color:#fff;font-weight:700;font-size:14px;display:flex;align-items:center;justify-content:center}
+.uix .paso b{display:block;font-size:15px;margin:3px 0}
+.uix .paso p{margin:0;font-size:14px;color:#4b5563}
+.uix .sub{font-size:14px;color:#4b5563;margin:-8px 0 14px}
+.uix .coms{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:12px;margin:0 0 30px}
+.uix .com{background:#fff;border:1px solid #e5e7eb;border-radius:14px;padding:12px;font-size:12px;box-shadow:0 1px 3px rgba(0,0,0,.05);display:flex;gap:8px}
+.uix .av{flex:0 0 30px;height:30px;border-radius:50%;color:#fff;font-weight:700;font-size:11px;display:flex;align-items:center;justify-content:center}
+.uix .txt{background:#f0f2f5;border-radius:12px;padding:7px 9px;color:#111827;flex:1}
+.uix .txt b{display:block;font-size:12px;margin-bottom:2px}
+.uix .faq{border:1px solid #e5e7eb;border-radius:14px;background:#fff;overflow:hidden;margin:0 0 18px}
+.uix details{border-bottom:1px solid #e5e7eb}
+.uix details:last-child{border-bottom:0}
+.uix summary{list-style:none;cursor:pointer;padding:15px 16px;font-size:15px;font-weight:600;color:#111827;display:flex;justify-content:space-between;gap:12px}
+.uix summary::-webkit-details-marker{display:none}
+.uix summary:after{content:"+";color:#16a34a;font-size:20px;line-height:1;font-weight:500}
+.uix details[open] summary:after{content:"–"}
+.uix details p{margin:0;padding:0 16px 15px;font-size:14px;color:#4b5563}
+.uix .gar{display:flex;align-items:center;gap:14px;background:radial-gradient(120% 140% at 0% 0%,#2458b3 0%,#0b1f4d 60%);border:2px solid #d9a93b;border-radius:16px;padding:20px 18px;color:#fff;overflow:hidden}
+.uix .gar>div:first-child{flex:1;min-width:0}
+.uix .gar .k{font-size:10px;letter-spacing:2.5px;color:#e9c46a;font-weight:700;margin-bottom:6px}
+.uix .gar h4{margin:0 0 8px;font-size:21px;line-height:1.15;font-weight:800;color:#fff}
+.uix .gar h4 em{font-style:normal;color:#f5c542}
+.uix .gar p{margin:0 0 10px;font-size:12px;color:#d1d5db}
+.uix .gar .rc{display:inline-block;background:#16a34a;color:#fff;font-size:10px;font-weight:800;letter-spacing:1px;padding:4px 9px;border-radius:6px}
+.uix .sello{flex:0 0 112px;height:112px;border-radius:50%;background:radial-gradient(circle,#2a2a2a 0 55%,transparent 56%),conic-gradient(#f7d774,#b8862b,#f7d774,#b8862b,#f7d774);display:flex;flex-direction:column;align-items:center;justify-content:center;box-shadow:0 0 0 3px #0b1f4d,0 0 0 5px #d9a93b}
+.uix .sello small{font-size:8px;letter-spacing:2px;color:#e9c46a;font-weight:700}
+.uix .sello strong{font-size:27px;line-height:1.05;color:#fff;font-weight:800}
+.uix .sello span{background:#f5c542;color:#1f2937;font-size:8.5px;font-weight:800;border-radius:4px;padding:2px 6px;margin-top:2px}
+.uix .seg{display:grid;grid-template-columns:repeat(4,1fr);gap:8px;margin:24px 0 4px;text-align:center;font-size:11.5px;color:#6b7280;line-height:1.4}
+.uix .seg div{min-width:0}
+.uix .seg span{width:40px;height:40px;border-radius:50%;background:#ecfdf8;display:flex;align-items:center;justify-content:center;margin:0 auto 7px}
+.uix .seg b{display:block;color:#1f2937}
+@media(max-width:420px){.uix .gar{padding:16px 13px;gap:10px}.uix .gar h4{font-size:18px}.uix .sello{flex-basis:92px;height:92px}.uix .sello strong{font-size:22px}.uix .com{padding:9px;gap:6px}.uix .av{flex-basis:26px;height:26px;font-size:10px}}
+#jx{position:fixed;inset:0;z-index:2147483000;background:rgba(17,24,39,.62);display:none;align-items:center;justify-content:center;padding:18px;font-family:inherit}
+#jx .m{position:relative;background:#fff;border-radius:18px;max-width:380px;width:100%;overflow:hidden;text-align:center;box-shadow:0 24px 60px rgba(0,0,0,.35)}
+#jx .h{background:radial-gradient(120% 140% at 0% 0%,#2458b3 0%,#0b1f4d 60%);border-bottom:3px solid #d9a93b;color:#fff;padding:24px 20px 20px}
+#jx .h small{display:block;font-size:11px;letter-spacing:2.5px;color:#e9c46a;font-weight:700}
+#jx .h strong{display:block;font-size:46px;line-height:1.1;font-weight:800;color:#f5c542}
+#jx .b{padding:18px 22px 20px;color:#4b5563;font-size:15px;line-height:1.5}
+#jx .b h2{font-size:20px;line-height:1.25;color:#111827;font-weight:800;margin:0 0 6px}
+#jx .b p{margin:0 0 14px}
+#jx .pr{font-size:15px;margin:0 0 14px}
+#jx .pr s{color:#9ca3af}
+#jx .pr b{color:#16a34a;font-size:25px;margin-left:6px}
+#jx .go{display:block;width:100%;border:0;border-radius:8px;background:#16a34a;color:#fff;font-weight:700;font-size:16px;padding:15px 12px;cursor:pointer}
+#jx .no{border:0;background:none;color:#6b7280;font-size:13.5px;text-decoration:underline;padding:12px 8px 0;cursor:pointer}
+#jx .x{position:absolute;right:8px;top:6px;border:0;background:none;color:#fff;font-size:26px;line-height:1;width:40px;height:40px;cursor:pointer}
+</style>
+<div class="uix" id="uix"><ul class="tic"><li><svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="#16a34a" stroke-width="2.2"><path d="M5 12.5l4.5 4.5L19 7.5"></path></svg><span><b>Un solo pago.</b> Sin cuota mensual ni cobros automáticos después.</span></li><li><svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="#16a34a" stroke-width="2.2"><path d="M12 3l7.5 3v5.5c0 4.7-3.2 8-7.5 9.5-4.3-1.5-7.5-4.8-7.5-9.5V6z"></path></svg><span><b>30 días de garantía:</b> si no es para vos, te devolvemos el 100 %.</span></li><li><svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="#16a34a" stroke-width="2.2"><rect x="3" y="5.5" width="18" height="13" rx="2"></rect><path d="M3 10h18"></path></svg><span><b>Acceso para siempre</b>, desde tu celular.</span></li></ul><h3>Qué pasa después de pagar</h3><div class="pasos"><div class="paso"><div class="num">1</div><div><b>Te llega un mail con tu acceso</b><p>Lo abrís desde el celular. No hace falta saber de tecnología.</p></div></div><div class="paso"><div class="num">2</div><div><b>Hoy mismo hacés tu Día 1</b><p>Veinte minutos, de pie o sentada en la silla, con el Rosario guiado por la Maestra Caro.</p></div></div><div class="paso"><div class="num">3</div><div><b>Un día a la vez, hasta el 33</b><p>Cada misterio es un movimiento. Cuando terminás, el día siguiente se abre mañana.</p></div></div></div><h3>Preguntas antes de pagar</h3><div class="faq"><details><summary>¿Después tengo que pagar algo más?</summary><p>No. Es un solo pago de $17.990. No hay suscripción ni renovación.</p></details><details><summary>¿Cómo recibo el acceso?</summary><p>Apenas se acredita el pago te llega al mail. Si no lo ves en unos minutos, fijate en correo no deseado.</p></details><details><summary>¿Y si nunca hice pilates?</summary><p>Empieza desde cero. Todos los movimientos tienen una versión sentada, más liviana.</p></details><details><summary>¿Tengo que saber rezar el Rosario?</summary><p>No. Va guiado en audio de principio a fin.</p></details><details><summary>¿Puedo hacerlo si tengo dolores?</summary><p>Los movimientos son lentos y sin impacto. Si tenés una condición de salud, una operación reciente o un dolor que no se va, consultá antes con tu médico.</p></details><details><summary>¿Cómo funciona la garantía?</summary><p>Tenés 30 días para probarlo. Si no estás conforme, respondés el mail de tu compra dentro de ese plazo y te devolvemos todo.</p></details></div><div class="gar"><div><div class="k">— PILATES CON MARÍA</div><h4>Te devolvemos <em>el 100 %</em></h4><p>Tenés 30 días para probarlo. Si no es para vos, te devolvemos todo.</p><span class="rc">CERO RIESGO</span></div><div class="sello"><small>GARANTÍA</small><strong>100%</strong><span>30 DÍAS</span></div></div></div>
+<div id="jx" role="dialog" aria-modal="true" aria-labelledby="jxt"><div class="m"><button class="x" type="button" data-no aria-label="Cerrar">×</button><div class="h"><small>PARA TU COMPRA DE HOY</small><strong>10 % OFF</strong></div><div class="b"><h2 id="jxt">¿Lo seguís pensando?</h2><p>Llevate un 10 % de descuento en Pilates con María. El mismo programa, los mismos 3 regalos, la misma garantía de 30 días.</p><div class="pr"><s>$17.990</s><b>$16.191</b></div><button class="go" type="button" data-go>APLICAR MI 10 % OFF</button><br><button class="no" type="button" data-no>No, gracias. Prefiero pagar el total</button></div></div></div>
+<script>
+(function(){
+  var ESPERA=120,CUPON='MARIA10';           // segundos en el checkout antes del cartel
+  var q=new URLSearchParams(location.search);
+  function up(){return !!q.get('p')}
+  function get(k){try{return sessionStorage.getItem(k)}catch(e){return null}}
+  function set(k,v){try{sessionStorage.setItem(k,v)}catch(e){}}
+  // en los pospagos el bloque del principal no va
+  if(up()){var s=document.createElement('style');s.textContent='#uix,#ra-up{display:none!important}';document.head.appendChild(s);return}
+  var c=document.createElement('style');c.textContent='#ra-up{display:none!important}.cot-product-name::after{content:" \\00B7  33 días + 3 regalos"}';document.head.appendChild(c);
+  if(q.get('cupon')||get('pm_no')||window.__pm) return; window.__pm=1;
+  var n=+get('pm_n')||0;                      // segundos con la pagina a la vista
+  var pagando=false;
+  document.addEventListener('click',function(e){
+    var b=e.target.closest&&e.target.closest('button,a'); if(!b) return;
+    var d=document.getElementById('jx');
+    if(d&&d.contains(b)){
+      if(b.hasAttribute('data-go')){set('pm_no','1');q.set('cupon',CUPON);location.href=location.pathname+'?'+q.toString()}
+      else{set('pm_no','1');d.style.display='none'}
+      return;
+    }
+    if(/pagar|comprar|finalizar|quiero|empezar/i.test(b.textContent)) pagando=true;
+  },true);
+  var iv=setInterval(function(){
+    if(document.hidden) return;
+    n++;set('pm_n',n);if(n<ESPERA) return;
+    if(pagando){clearInterval(iv);return}
+    var a=document.activeElement; if(a&&a.tagName==='IFRAME') return;   // esta cargando la tarjeta
+    var d=document.getElementById('jx'); if(!d) return;
+    if(d.parentNode!==document.body) document.body.appendChild(d);
+    d.style.display='flex';set('pm_no','1');clearInterval(iv);
+  },1000);
+})();
+</script>

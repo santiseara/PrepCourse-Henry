@@ -1,0 +1,103 @@
+{
+ "L": {
+  "back": "Înapoi",
+  "hello": "Biblioteca ta de gardă",
+  "your_purchase": "Comanda ta",
+  "purchase_text": "Ce vezi acum <b>este produsul tău</b>: cele 180 de protocoale de urgență și toate bonusurile sunt în această aplicație. Nu se trimite nimic prin poștă și nu ai nevoie de un cont separat.",
+  "chip1": "100 % digital",
+  "chip2": "Merge pe telefon",
+  "chip3": "Acces pe viață",
+  "btn_main": "Deschide protocoalele",
+  "btn_save": "Salvează pe telefon",
+  "hero_kicker": "Gata pentru următoarea ta gardă",
+  "hero_title": "Cele 180 de protocoale sunt aici",
+  "hero_btn": "Începe să citești",
+  "plan_kicker": "Ghidul · capitol cu capitol",
+  "day_short": "PARTEA",
+  "plan_continue": "Continuă cu partea {n}",
+  "plan_start": "Începe cu modul în care funcționează protocoalele",
+  "all_about": "",
+  "extras_kicker": "Suplimente",
+  "extras_title": "Acoperă restul gărzii",
+  "extras_sub": "Pentru cazurile pe care protocoalele de adulți nu le acoperă.",
+  "gifts_title": "Bonusurile tale",
+  "gifts_sub": "Consultare rapidă în urgență",
+  "nav_home": "Acasă",
+  "nav_plan": "Ghidul",
+  "nav_gifts": "Bonusuri",
+  "nav_shop": "Suplimente",
+  "nav_help": "Ajutor",
+  "of_done": "din {n} citite",
+  "day": "Partea",
+  "read_first": "Citește asta mai întâi",
+  "read_of": "{a} din {b} citite",
+  "chapter": "Capitol",
+  "save_pdf": "Salvează ca PDF",
+  "shop_title": "Suplimente",
+  "shop_sub": "Fiecare supliment se plătește o singură dată și ajunge în e-mailul tău.",
+  "done": "Citit",
+  "mark_done": "Marchează ca citit",
+  "next": "Următorul",
+  "sheet_q": "Vrei să îl adaugi la ghidul tău?",
+  "one_payment": "Plată unică. Ajunge în e-mailul tău.",
+  "buy": "Cumpără acum",
+  "secure": "Plată securizată · garanție 7 zile",
+  "already": "L-ai cumpărat deja? Caută în e-mailul cu care ai plătit.",
+  "no_thanks": "Nu, mulțumesc",
+  "listen": "",
+  "audio_title": ""
+ },
+ "mods": {
+  "start": {
+   "t": "Începe aici",
+   "s": "2 minute",
+   "items": [
+    {
+     "t": "Comanda ta",
+     "s": "Ce ai cumpărat și unde se află",
+     "h": "<div class=\"ra\"><p class=\"lead\">Tot ce ai cumpărat se află în această aplicație. Salvează linkul la favorite și revino când ai nevoie: este al tău pentru totdeauna.</p><h3>Ce primești</h3><ul class=\"ck\"><li><b>Ghidul principal</b>: protocoalele de urgență pentru adulți, câte o pagină fiecare, cu medicament, doză, cale de administrare, diluție și indicația gata scrisă.</li><li><b>Bonusurile tale</b>, în secțiunea Bonusuri: doze de buzunar, scoruri, fișe de indicații și altele, în funcție de ediția ta.</li><li><b>Salvează ca PDF</b>: fiecare carte poate fi salvată sau tipărită de pe propria pagină.</li></ul><div class=\"box\"><b>Important</b>Este un produs 100 % digital. Nu se trimite nimic prin poștă: ce vezi aici este ceea ce ai cumpărat.</div></div>"
+    },
+    {
+     "t": "Cum îl folosești în gardă",
+     "s": "Cel mai rapid drum către un protocol",
+     "h": "<div class=\"ra\"><p class=\"lead\">Ghidul este făcut pentru a fi folosit lângă pacient, nu pentru a fi citit din scoarță în scoarță.</p><ul><li><b>Înainte de gardă:</b> citește o dată primul capitol, ca să știi cum este construit un protocol.</li><li><b>În gardă:</b> deschide ghidul, mergi la capitolul sistemului de care ai nevoie și urmează protocolul în ordinea în care este scris.</li><li><b>Pentru scoruri și doze:</b> folosește bonusurile, fiecare subiect pe pagina lui.</li><li><b>Text mai mare:</b> apasă pe <b>Aa</b>, sus, pe orice ecran.</li></ul><div class=\"box\"><b>Întotdeauna</b>Verifică fiecare doză în protocolul local, la pacientul din fața ta și în rezumatul caracteristicilor produsului. Protocoalele îți sprijină judecata clinică; nu o înlocuiesc.</div></div>"
+    },
+    {
+     "t": "Salvează aplicația pe telefon",
+     "s": "La o singură apăsare",
+     "h": "<div class=\"ra\"><p class=\"lead\">Salveaz-o ca aplicație și o ai mereu la îndemână, fără să mai cauți e-mailul.</p><h3>iPhone (Safari)</h3><ul><li>Apasă butonul de partajare (pătratul cu săgeata în sus).</li><li>Alege „Adaugă la ecranul principal”.</li><li>Apasă „Adaugă”.</li></ul><h3>Android (Chrome)</h3><ul><li>Apasă cele trei puncte din dreapta sus.</li><li>Alege „Adaugă pe ecranul de pornire” sau „Instalează aplicația”.</li><li>Confirmă.</li></ul><p>Gata: o pictogramă de pe telefon îți deschide direct ghidul.</p></div>"
+    }
+   ]
+  },
+  "help": {
+   "t": "Ajutor",
+   "s": "Întrebări frecvente",
+   "items": [
+    {
+     "t": "Întrebări frecvente",
+     "s": "",
+     "h": "<div class=\"ra\"><h3>Îmi trimiteți ceva prin poștă?</h3><p>Nu. Este un produs 100 % digital: totul se află în această aplicație.</p><h3>Funcționează fără internet?</h3><p>Deschide fiecare carte o dată cu conexiune și salvează ca PDF, de pe pagina lor, cele pe care le folosești cel mai des.</p><h3>Acoperă și copiii?</h3><p>Nu. Ghidul principal este pentru adulți. Dozele pediatrice sunt într-un supliment separat.</p><h3>Am cumpărat un supliment. Unde este?</h3><p>Ajunge în e-mailul cu care ai plătit. Dacă nu îl vezi, caută în spam și în promoții.</p><h3>Îmi pot primi banii înapoi?</h3><p>Da. Ai 7 zile garanție: răspunde la e-mailul de confirmare a comenzii și îți returnăm banii, fără întrebări.</p></div>"
+    },
+    {
+     "t": "Înainte să îl folosești",
+     "s": "",
+     "h": "<div class=\"ra\"><p>Acest material este o lucrare de consultare rapidă pentru personal medical autorizat. Nu înlocuiește judecata clinică, protocoalele locale, sfatul unui medic primar sau rezumatul oficial al caracteristicilor produsului.</p><div class=\"box\"><b>Verifică întotdeauna</b>Dozele, diluțiile și ritmurile de perfuzie trebuie verificate în protocoalele spitalului și în funcție de greutatea, vârsta, funcția renală și hepatică, alergiile și interacțiunile pacientului, înainte de orice indicație.</div></div>"
+    }
+   ]
+  }
+ },
+ "ups": {
+  "assistant": {
+   "intro": "Un asistent AI privat pentru gărzile pe care le faci pe cont propriu: descrii cazul și primești în câteva secunde ordinea indicațiilor, dozele și semnele de alarmă, la orice oră din noapte."
+  },
+  "chart": {
+   "intro": "Note medicale gata scrise pentru prezentările care ajung cel mai des la plângere, plus texte de externare: ce spui și ce scrii, pentru ca fișa să arate ce ai făcut cu adevărat."
+  },
+  "pediatric": {
+   "intro": "Protocoalele de adulți nu acoperă copiii. Acesta da: doze pe greutate, volume și ordinea în urgențele pediatrice, fără calcule în minte lângă pat."
+  },
+  "winter": {
+   "intro": "Cazurile care explodează din decembrie până în februarie, gata de urmat: infecții respiratorii, exacerbări, căderi și altele, pentru cele mai aglomerate luni ale anului."
+  }
+ }
+}

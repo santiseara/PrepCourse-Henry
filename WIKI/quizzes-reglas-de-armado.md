@@ -1517,3 +1517,7 @@ WhatsApp sale pelado.
 Santiago pidió para Jericho EN *"el mismo diseño de checkout que tengo en argentino"* y que el 10 % *"aparezca luego de que una persona esta 2 minutos en el checkout"*.
 - Si la oferta ya tiene checkout argentino, se copia ese diseño traducido, no el banner genérico.
 - El descuento por tiempo se hace con cupón + bloque HTML (la oferta de salida nativa no deja elegir el momento). Modelo y detalles: [[jericho-protocol-en]].
+
+## 2026-12-26 · Hueco vacío arriba del VSL, y checkout con diseño de confianza
+- Santiago vio un bloque azul vacío del tamaño de una pantalla arriba del video (Pilates con María AR). El embed de Panda ya trae su propio alto (`padding-top:177.77%`): el marco del quiz **no** tiene que reservarlo otra vez. **Al pegar un embed real, mirar esa pantalla a tamaño celular con el embed puesto**, no con el cartel provisorio.
+- Pidió *«un mini diseño en el checkout, así queda más confiable»*: cabecera de color de la marca, tarjeta con tapa y precio, tres sellos (pago seguro, garantía, acceso por mail) y pasos numerados 1 y 2. Modelo: `OUTPUTS/scripts-quiz/pilates-con-maria-ar/checkout-arriba.html`. El precio de la tarjeta está escrito a mano: si cambia, se cambia ahí también.

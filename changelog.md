@@ -1,3 +1,6 @@
+## 2026-12-26 — Pilates con María AR: hueco del VSL y checkout
+- Corregido el espacio vacío arriba del VSL y checkout rediseñado con tarjeta de precio, sellos y pasos. Reglas en `quizzes-reglas-de-armado.md`. RAW: nada procesado.
+
 ## 2026-12-26 — Retrato del Amor en árabe: oferta completa
 - Tienda `bortreh-alhob`, quiz, 8 productos, embudo activo, app y 10 ads en Drive ADS ARABE. WIKI `retrato-del-amor.md` (sección 🇸🇦), app de entrega (lectura de PDF en árabe, sesión de Impul que se cierra) e internacionalización. `build_gen.py` ya no genera el A/B de portada. RAW: nada procesado.
 

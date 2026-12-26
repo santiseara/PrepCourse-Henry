@@ -25,4 +25,52 @@ function put(){var e=document.getElementById('ra-up');if(!e)return false;
  e.style.display='block';return true}
 if(!put()){var n=0,t=setInterval(function(){if(put()||++n>50)clearInterval(t)},100)}
 })();
+</script><!--PMD-->
+<style>
+#checkout-shell{background:#eef2f9!important}
+#checkout-topbar{background:#0f2a66!important;border-bottom:3px solid #e2b84f!important}
+#checkout-topbar>div{justify-content:center;margin:0 auto}
+#checkout-topbar span{color:#fff!important}#checkout-topbar svg{color:#f5c542!important;stroke:#f5c542}
+#checkout-top-media img.block-image{border-radius:14px}
+#pmd{max-width:576px;margin:14px auto 0;padding:0 16px;box-sizing:border-box;font-family:inherit;color:#1f2937;text-align:left;line-height:1.4}
+#pmd *{box-sizing:border-box}
+#pmd .t{display:flex;gap:14px;align-items:center;background:#fff;border:1px solid #d9e2f1;border-radius:16px;padding:14px;box-shadow:0 4px 16px rgba(20,41,90,.07)}
+#pmd .t img{flex:0 0 84px;width:84px;height:84px;object-fit:cover;border-radius:12px;margin:0}
+#pmd .d{flex:1;min-width:0}
+#pmd .n{font-size:17px;font-weight:800;color:#14295a;margin:0 0 2px;line-height:1.2}
+#pmd .q{font-size:13px;color:#4b5563;margin:0 0 6px}
+#pmd .p{display:flex;align-items:baseline;gap:8px;flex-wrap:wrap}
+#pmd .p b{font-size:24px;line-height:1.1;color:#15803d;font-weight:800}
+#pmd .p s{font-size:13px;color:#6b7280}
+#pmd .p i{font-style:normal;font-size:12px;font-weight:700;color:#14295a;background:#fdf3d3;border-radius:20px;padding:3px 9px}
+#pmd .s{display:grid;grid-template-columns:repeat(3,1fr);gap:8px;margin:10px 0 0}
+#pmd .s div{background:#fff;border:1px solid #d9e2f1;border-radius:12px;padding:10px 6px;text-align:center;font-size:12px;color:#4b5563;line-height:1.25}
+#pmd .s svg{display:block;margin:0 auto 5px}
+#pmd .s b{display:block;color:#14295a;font-size:12.5px}
+#info-section,#payment-method-section{background:#fff;border:1px solid #d9e2f1;border-radius:16px;padding:18px 16px!important;box-shadow:0 4px 16px rgba(20,41,90,.07);margin:0 0 14px!important}
+#info-section h3,#payment-method-section h3{font-size:18px!important;font-weight:800!important;color:#14295a!important}
+#info-section h3>svg,#payment-method-section h3>svg{display:none}
+#info-section h3:before,#payment-method-section h3:before{content:"1";flex:0 0 28px;height:28px;border-radius:50%;background:#14295a;color:#f5c542;font-size:15px;font-weight:800;display:flex;align-items:center;justify-content:center;margin-right:10px}
+#payment-method-section h3:before{content:"2"}
+#checkout-info-form input:focus{border-color:#1b4596!important;box-shadow:0 0 0 3px rgba(27,69,150,.15)!important;outline:none}
+#pay-unified-btn{border-radius:14px!important;font-weight:800!important;box-shadow:0 6px 18px rgba(21,128,61,.28)}
+#pay-action:after{content:"\1F512  Conexi\F3n segura. Un solo pago, sin cuotas mensuales.";display:block;text-align:center;font-size:12.5px;color:#4b5563;margin:10px 0 4px}
+#checkout-bottom-media{margin-top:18px}
+#checkout-main-content .max-w-5xl:has(#info-section){display:block!important}
+#checkout-main-content .max-w-xl:has(#info-section){margin-left:auto!important;margin-right:auto!important}
+@media(min-width:640px){#pmd{padding:0}}
+</style>
+<div id="pmd" style="display:none"><div class="t"><img src="https://cdn.impultienda.ar/ebook-images/818d5128-fb2b-45fe-93f6-9b4d84d9267e/dac93e1b-8224-4c5c-bcb9-384bf2741f41-mockup.jpg?v=1" alt="Pilates con María"><div class="d"><p class="n">Pilates con María</p><p class="q">33 días guiados por la Maestra Caro + 3 regalos</p><div class="p"><b id="pmdp">$17.990</b><s id="pmds">$471.000</s><i id="pmdi">Un solo pago</i></div></div></div>
+<div class="s"><div><svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="#1b4596" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="5" y="11" width="14" height="10" rx="2"/><path d="M8 11V7a4 4 0 0 1 8 0v4"/></svg><b>Pago seguro</b>Conexión cifrada</div><div><svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="#1b4596" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3l8 3v6c0 5-3.5 8-8 9-4.5-1-8-4-8-9V6z"/><path d="M9 12l2 2 4-4"/></svg><b>30 días</b>de garantía</div><div><svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="#1b4596" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="7" y="2" width="10" height="20" rx="2"/><path d="M11 18h2"/></svg><b>Acceso por mail</b>para siempre</div></div></div>
+<script>
+(function(){
+ var q=new URLSearchParams(location.search);
+ function desc(){
+  if((q.get('cupon')||'').toUpperCase()==='MARIA10'){var c=document.getElementById('coupon-box');return !c||!/no es v|inv[aá]lid|venci/i.test(c.textContent)}
+  var b=document.getElementById('coupon-box');return !!b&&/MARIA10/.test(b.textContent)&&!/inv[aá]lid/i.test(b.textContent)}
+ function put(){var e=document.getElementById('pmd');if(!e)return;if(q.get('p')){e.style.display='none';return}
+  e.style.display='block';var o=desc();
+  document.getElementById('pmdp').textContent=o?'$16.191':'$17.990';document.getElementById('pmds').textContent=o?'$17.990':'$471.000';document.getElementById('pmdi').textContent=o?'10 % OFF aplicado':'Un solo pago'}
+ put();setInterval(put,800);
+})();
 </script>

@@ -2,7 +2,7 @@
 - Tienda `medicina-de-urgenta-zero-dubii`, landing, 8 ebooks, embudo activo, app y 10 ads en Drive ADS RUMANO. WIKI `emergency-medicine-ro.md` (nueva), index, app de entrega e internacionalización. RAW: nada procesado.
 
 ## 2026-12-26 — Jericho EN: 7 anuncios copiados de los originales y VSL con avatar
-- 7 anuncios nuevos sobre los originales de Santiago + 3 en voz en off de la tanda anterior = 10 en Drive; VSL rehecho con Walter hablando a cámara, embed en la landing. Guiones EN + ES en OUTPUTS; WIKI `jericho-protocol-en.md` con las correcciones. RAW: nada procesado.
+- 7 anuncios nuevos sobre los originales de Santiago + 3 en voz en off de la tanda anterior = 10 en Drive; VSL rehecho con Walter hablando a cámara, embed del VSL nuevo en la landing y botón probado. Guiones EN + ES en OUTPUTS; WIKI `jericho-protocol-en.md` con las correcciones. RAW: nada procesado.
 
 ## 2026-12-26 · Jericho EN: anuncios rechazados
 - Santiago rechazó los 10 anuncios: tenían que salir de los suyos. Originales bajados y regla sumada en `WIKI/jericho-protocol-en.md`.

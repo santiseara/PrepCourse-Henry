@@ -18,7 +18,7 @@
 - **Tienda** `the-jericho-protocol` (US$ 19,90 + 3 regalos) con landing y checkout propio: https://the-jericho-protocol.impultienda.ar
 - **Embudo** activo: UP 59,90 / 39,90 / 20,90 / 59,90 y DS 35,90 / 23,90 / 14,90 / 29,90. Recorrido en demo por la rama de rechazo: 8 pantallas y precios bien. Rebaja directa, sin ruleta ni precio inflado tachado.
 - **App** de entrega: área `the-jericho-protocol-app`.
-- Landing con el embed de Panda puesto (26/12). Falta (de él): reemplazar en Panda el VSL por la versión nueva con Walter hablando, cobro, pixel y dominio. Dura lo mismo: el botón sigue en 1357.
+- Landing con el embed del VSL nuevo (Panda `566b8aba-c12c-424d-8444-94b1db5a137d`, 26/12). Botón en el segundo 1357 probado con mensajes simulados del player: oculto en 1356, visible en 1357. Falta (de él): cobro, pixel y dominio; sin probar una compra real.
 
 ## Aprendizajes
 - **26/12, corrección de Santiago:** si en el original el presentador habla a cámara, en la copia también tiene que hablar (avatar de HeyGen), en el VSL y en los anuncios. Si es hombre, va hombre. No alcanza con planos mudos y voz en off.
@@ -31,6 +31,8 @@
 - Los carteles verdes duran menos de 1 s al empezar el plano: correr el inicio.
 - Al copiar una tienda: el precio pasa a pesos y se redondea, y «Nombre en el checkout» (Configuración → General) queda con el de la tienda vieja.
 - `~/.local/bin/ffprobe` sólo imprime la duración: para ver pistas, `ffmpeg -i`.
+
+- **Saber qué versión de un VSL está en Panda sin reproducirlo:** comparar el peso de cada tramo (`EXT-X-BYTERANGE` de `360p/video.m3u8`) contra la versión anterior; sólo difieren los tramos editados.
 
 ## Relacionado
 [[vsl-reglas-de-armado]] · [[embudo-vsl-post-pago]] · [[vidas-pasadas-en-hu]]

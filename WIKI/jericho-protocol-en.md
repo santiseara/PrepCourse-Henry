@@ -18,6 +18,7 @@
 - **Tienda** `the-jericho-protocol` (US$ 19,90 + 3 regalos) con landing y checkout propio: https://the-jericho-protocol.impultienda.ar
 - **Embudo** activo: UP 59,90 / 39,90 / 20,90 / 59,90 y DS 35,90 / 23,90 / 14,90 / 29,90. Recorrido en demo por la rama de rechazo: 8 pantallas y precios bien. Rebaja directa, sin ruleta ni precio inflado tachado.
 - **Checkout** (26/12) con el mismo diseño que el argentino (`protocolojerico…/checkout/opcion-1`): plantilla Kiwi, fondo `#f4f7f5`, botón y precio `#16a34a`, sólo email, sellos y garantía de 30 días. Abajo del checkout va un bloque HTML propio: `~/Desktop/jericho-protocol-en/.taller/checkout/abajo.html` (viñetas, 3 pasos, preguntas, garantía, sello redondo y cartel del 10 %).
+- **26/12, corrección de Santiago:** el checkout no lleva mail de soporte («A question before you pay?»), aunque el argentino lo tenga.
 - **Cartel del 10 %:** aparece a los 120 s con el checkout a la vista, una vez por sesión, y aplica el cupón `JERICHO10` (US$ 17,91). No sale en los pospagos (`?p=`), ni si ya hay cupón, ni mientras se escribe la tarjeta. El tiempo es `ESPERA` en el bloque.
 - **App** de entrega: área `the-jericho-protocol-app`.
 - Landing con el embed del VSL nuevo (Panda `566b8aba-c12c-424d-8444-94b1db5a137d`, 26/12). Botón en el segundo 1357 probado con mensajes simulados del player: oculto en 1356, visible en 1357. Falta (de él): cobro, pixel y dominio; sin probar una compra real.

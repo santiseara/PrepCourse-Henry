@@ -18,6 +18,7 @@
 - ✅ VSL de 4:35 en `~/Desktop/maestra-caro-ar/vsl/` y en Panda (`a4367a2b-88f1-4f62-b479-3702dd65917a`), puesto en el quiz.
 - ✅ **Tienda** `pilates-con-maria` («🇦🇷 (PM) Pilates con María»): https://pilates-con-maria.impultienda.ar/ · copiada de Retrato del Amor AR (`lectura-alma-gemela` no aparece en la cuenta). Quiz, principal + 3 regalos + 4 pospagos con tapa, checkout con banner, cabecera propia por pospago, garantía de 30 días y cupón MARIA10. Embudo activo y recorrido en la demo rechazando todo.
 - ✅ **26/12: PDF de Retrato borrados y 8 ebooks generados con la IA de Impul** (estilo Editorial, provisorios, pedido de Santiago): principal 57 págs. con los 33 días, menú 35, sueño 30, express 31, Asistente 52, Rostro 37, Reír 61, Piernas 42. Copias en `~/Desktop/maestra-caro-ar/producto/`; descripciones usadas en `OUTPUTS/scripts-quiz/pilates-con-maria-ar/descripciones-ebooks.json`.
+- ⏸️ **26/12: Santiago lo deja así por ahora.** Próximo paso cuando lo retome: app de entrega con los 33 días completos (varios del final, como 25, 31 y 32, casi no traen ejercicios) y Rosario en audio.
 - ⚠️ El quiz y el VSL prometen **aplicación, Rosario guiado en audio con la voz de Caro y chat**: el PDF no los trae. Resolver antes de prender anuncios. Mercado Pago ya está conectado; pixel y dominio los pone Santiago.
 
 ## Embudo

@@ -1,3 +1,6 @@
+## 2026-12-26 · Jericho EN: anuncios rechazados
+- Santiago rechazó los 10 anuncios: tenían que salir de los suyos. Originales bajados y regla sumada en `WIKI/jericho-protocol-en.md`.
+
 ## 2026-12-26 — The Jericho Protocol (EN): oferta armada
 - VSL, 10 anuncios, landing, tienda, embudo, app y producto. Guiones y descripción en OUTPUTS; WIKI `jericho-protocol-en.md` con estado y aprendizajes. RAW: nada procesado.
 

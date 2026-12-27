@@ -33,7 +33,7 @@ Oferta con cuenta regresiva → fichas de muestra → 3 dolores → qué trae ca
 - ✅ Análisis, 10 guiones y **10 videos** YD01 a YD10 (voz Despina, AI Studio; clips de Mixkit con licencia gratuita; páginas y dibujos propios).
 - ✅ Landing: https://yoga-por-dentro.impultienda.ar/ (`~/Desktop/yoga-por-dentro-ar/landing/`).
 - ✅ Tienda «🇦🇷 (YD) Yoga por Dentro»: principal $16.990 + 4 bonos con tapa, garantía de 30 días en el checkout.
-- ⏳ **Producto: no existe.** Los 5 productos figuran «Sin contenido». Hay 10 fichas, 2 músculos y 1 clase diseñados como muestra; faltan 30 posturas, 26 músculos, 5 clases, 4 guías y la app.
+- ✅ Producto y bonos cargados el 26/12 por Santiago; contenido sin revisar contra lo que promete la landing.
 - ⏳ De Santiago: cobro, pixel y dominio. No prender anuncios antes de tener el producto cargado.
 
 ## Pospagos (26/12/2026) — embudo ACTIVO
@@ -48,7 +48,7 @@ Oferta con cuenta regresiva → fichas de muestra → 3 dolores → qué trae ca
 - PDF propios con contenido completo: `OUTPUTS/scripts-quiz/yoga-por-dentro-ar/upsells/` (`pdf.py`, `fotos.py`). Páginas: `OUTPUTS/scripts-vsl/tsl_yoga_ar.py`. Sin créditos.
 - El checkout redirige a Mercado Pago: en los UP dice «Pago seguro», **no** «Sin cargar la tarjeta de nuevo».
 - Impul: en el gráfico, cada «Conectar a una existente» guarda sola y recarga; esperar entre una y otra.
-- ⚠️ La tienda ya vende (13 ventas el 26/12) y el principal y los 4 bonos siguen **«Sin contenido»**.
+- ✅ 26/12, 22:55: principal y 4 bonos en **«Listo»**, con tapas nuevas (los cargó Santiago). Falta controlar el contenido.
 
 ## Producción (aprendizajes)
 - Videos en Drive: https://drive.google.com/drive/folders/1Fb5O0whg6RLMmqqsx8tCSJTBC-rgUmTa

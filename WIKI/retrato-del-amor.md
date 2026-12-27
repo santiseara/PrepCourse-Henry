@@ -433,6 +433,20 @@
 - `build_gen.py` seguía sacando el quiz con el A/B viejo: corregido el 26/12, ahora arranca por las cartas en cualquier idioma nuevo.
 - Falta (de Santiago): cobro, pixel y dominio.
 
+## 🇰🇷 Versión coreana — *사랑의 초상화* (Sarang-ui chosanghwa, 27/12/2026) · palabra clave **RETRATO KO**
+- Pedido de Santiago: *"retrato coreano, con los avatares que hicimos para japonés"*. Experta **강마리** (Kang Mari; Ríos → *kang* = río), con las fotos y los looks de la Mari japonesa. 해요체, «트윈플레임», «출생 차트». Quiz **23.900 ₩** (salida 15.900 ₩), Impul US$ 17,90; bonos, UP y DS de siempre.
+- ✅ **Tienda `sarang-ui-chosanghwa.impultienda.ar`** («🇰🇷 (RET) 사랑의 초상화»), copiada de la japonesa: quiz con las 2 voces, 8 productos con tapa y PDF en coreano, checkout con banner y cabecera por pospago (visto desde Corea sale todo en coreano). Embudo `0bc3ffe9…` **activo**, demo recorrida rechazando todo (ruletas 40/40/28/50 %) hasta la página de gracias. Quiz en vivo recorrido completo: 0 errores y llega al checkout con los UTM.
+- ✅ **App** `sarang-ui-chosanghwa-app.impultienda.ar`, link puesto en el principal.
+- ✅ 10 ads RETRATO-KO-01 a 10 (48 a 83 s, 720×1280, −14 LUFS, sincronizados) en `~/Desktop/retrato-del-amor/coreano/anuncios/` y en Drive [ADS COREANO](https://drive.google.com/drive/folders/1rs-0NWpuU_3anW8u3b4N-l27itp8yyZz).
+- **Voces (Leda, AI Studio web):** ads 1 a 4 en 3.8 Flash; 5 a 10 y el quiz en 3.8 Flash Lite (se agotó la cuota). HeyGen en la cuenta de ebooks.
+- **Coreano, lo técnico:** la alineación es por jamo (`ko/alinear.py`). Al comparar palabras hay que pasar **las dos** por la misma normalización (NFD): si no, «아래» no se encuentra y la flecha del CTA falla. Los PDF de Impul cortan renglones a mitad de palabra: `uniones_ko.py` (Kiwi) decide si va espacio y `libro_ko.py` lo usa.
+- **Impul, lo aprendido:** el guardado del quiz con 1,46 MB rebotó («Failed to fetch»); con el audio a 32k (`ABR=32k`, 1,28 MB) entró. Subir un PDF encima de otro **no lo reemplaza**: primero «Remover PDF» (borra también la tapa: hay que reponerla).
+- **B-roll en Asia:** la lista común (`.taller/broll/pool.json`) trae una pareja con sari (`veo_C2`) y un hombre occidental de frente (`veo_N1`). Para Corea se usa `pool_ko.json`, sin esos dos. Mirar el b-roll en cada país nuevo; **la tanda japonesa salió con la lista común**.
+- Fotos de los ebooks corregidas dentro del PDF y subidas: la del capítulo 9 del principal estaba rota, y en el Corte de Linaje había un libro con título en español.
+- ⚠️ El UP1 (Ritual de Año Nuevo) dice «12월 31일이 코앞이에요» (el 31 está a la vuelta): cambiarlo después del 31/12. Fechas de luna tomadas de la versión japonesa. Ninguna persona nativa revisó los textos.
+- Guiones y descripción: `OUTPUTS/2026-12-27-guiones-retrato-del-amor-KO.md` y `OUTPUTS/2026-12-27-descripcion-ads-retrato-KO.md`. Quiz para pegar: `~/Desktop/retrato-del-amor/coreano/quiz-sarang-ui-chosanghwa.txt`.
+- Falta (de Santiago): cobro, pixel y dominio.
+
 ## 🃏 El quiz arranca SIEMPRE por las cartas (24/12/2026)
 - **Regla de Santiago:** *"Tiene que empezar siempre con las cartas"*. El A/B 50/50 heredado del original (cartas / «¿Cómo está tu corazón?») queda **eliminado**, en todos los idiomas. Donde esta página diga «A/B 50/50», ya no corre.
 - Dos cambios: `CARTAS_PCT:100` y `let variante='cartas'; ORIGEM.variante_cartas=variante;`. El segundo hace falta porque el navegador recuerda la portada que le tocó (`sq-origem`): sólo con el 100 % los que ya habían entrado seguían viendo la otra.

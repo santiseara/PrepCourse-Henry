@@ -258,6 +258,8 @@
 - 2026-12-14 · [Análisis ads Lunar Spell](../OUTPUTS/2026-12-14-analisis-ads-lunar-spell.md) · [10 ads EN](../OUTPUTS/2026-12-14-ads-lunar-spell-EN.md)
 - [Quiz CertiObra LATAM](../OUTPUTS/2026-12-14-quiz-certiobra-latam.html) — clon en español neutro, US$ 16,90 · ver [[certiobra]]
 - [2026-12-12 — Retrato del Amor: voces del quiz en inglés y húngaro](../OUTPUTS/2026-12-12-voces-retrato-del-amor-en-hu.md) — guiones del dibujo y del mensaje + estilo de voz · ver [[retrato-del-amor]]
+- [2026-12-27 · Guiones Retrato del Amor en coreano (10 ads + voces del quiz, KO + ES)](../OUTPUTS/2026-12-27-guiones-retrato-del-amor-KO.md)
+- [2026-12-27 · Título y descripción de los ads Retrato en coreano](../OUTPUTS/2026-12-27-descripcion-ads-retrato-KO.md)
 - [2026-12-26 · Guiones Retrato del Amor en árabe (10 ads + voces del quiz, AR + ES)](../OUTPUTS/2026-12-26-guiones-retrato-del-amor-arabe.md)
 - [2026-12-26 · Título y descripción de los ads Retrato en árabe](../OUTPUTS/2026-12-26-descripcion-ads-retrato-arabe.md)
 - [2026-12-27 · Guiones Emergency Medicine EL (EM01-EM10 en griego + ES)](../OUTPUTS/2026-12-27-guiones-emergency-medicine-EL.md)

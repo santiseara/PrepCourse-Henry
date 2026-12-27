@@ -3,15 +3,16 @@ import sys, json, difflib, unicodedata, re
 from faster_whisper import WhisperModel
 LG=sys.argv[1]; V=f'{LG}/voz'
 def norm(s):
-    if LG=='ja': return re.sub(r'[^\w]|_','',s)   # japonés: el guion viene partido en 文節 con espacios
+    if LG in ('ja','ko'): return re.sub(r'[^\w]|_','',s)   # japonés: el guion viene partido en 文節 con espacios
     if LG=='ar':   # árabe: sin vocales breves ni tatweel, y letras que Whisper escribe distinto
         s=''.join(c for c in unicodedata.normalize('NFKC',s) if unicodedata.category(c)!='Mn' and c!='ـ')
         return re.sub(r'[^\w]|_','',s.translate(str.maketrans('أإآٱىةؤئ','اااايهوي')))
     if LG in ('uk','bg'): return re.sub(r'[^\w]|_','',s.lower().replace('ʼ','').replace("'",'').replace('’',''))   # cirílico: no pasar a ascii
     return re.sub(r'[^a-z0-9]','',unicodedata.normalize('NFD',s.lower()).encode('ascii','ignore').decode())
-m=WhisperModel('medium' if LG in ('pl','pt','cs','uk','bg','no','fi','ja','sl','ar') else 'small',device='cpu',compute_type='int8')
-PRECIO={'ar':(['سبعة','وستون','ريالًا.'],'67 ر.س.'),'sl':(['šestnajst','evrov','in','devetdeset','centov.'],'16,90 €.'),'ja':(['二千','九百円。'],'2,900円。'),'fi':(['kuusitoista','euroa','ja','yhdeksänkymmentä','senttiä.'],'16,90 €.'),'en':(['seventeen','dollars','and','ninety','cents.'],'$17.90.'),'hu':(['ötezer-kilencszázkilencven','forintot.'],'5990 Ft-ot.'),'de':(['siebzehn','Euro','neunzig.'],'17,90 €.'),'it':(['diciassette','euro','e','novanta.'],'17,90 €.'),'pt':(['quinze','euros','e','noventa','cêntimos.'],'15,90 €.'),'cs':(['čtyři','sta','devět','korun.'],'409 Kč.'),'uk':(['сімсот','девʼяносто','девʼять','гривень.'],'799 грн.'),'bg':(['шестнайсет','евро','и','деветдесет','цента.'],'16,90 €.'),'no':(['hundre','og','syttini','kroner.'],'179 kr.'),'pl':(['pięćdziesiąt','dziewięć','złotych','dziewięćdziesiąt','dziewięć','groszy.'],'59,99 zł.')}[LG]
-ANC={'ar':{'desenho':{'VOZ_PRONTO':'حسنًا، الآن','LAPIS_INI':'أبدأ الرسم.','LAPIS_FIM':'يستحقه.','VOLTA':'و...'},'recado':{'PRECO_T':'سبعة'}},
+m=WhisperModel('medium' if LG in ('pl','pt','cs','uk','bg','no','fi','ja','sl','ar','ko') else 'small',device='cpu',compute_type='int8')
+PRECIO={'ko':(['이만','삼천구백','원.'],'23,900원.'),'ar':(['سبعة','وستون','ريالًا.'],'67 ر.س.'),'sl':(['šestnajst','evrov','in','devetdeset','centov.'],'16,90 €.'),'ja':(['二千','九百円。'],'2,900円。'),'fi':(['kuusitoista','euroa','ja','yhdeksänkymmentä','senttiä.'],'16,90 €.'),'en':(['seventeen','dollars','and','ninety','cents.'],'$17.90.'),'hu':(['ötezer-kilencszázkilencven','forintot.'],'5990 Ft-ot.'),'de':(['siebzehn','Euro','neunzig.'],'17,90 €.'),'it':(['diciassette','euro','e','novanta.'],'17,90 €.'),'pt':(['quinze','euros','e','noventa','cêntimos.'],'15,90 €.'),'cs':(['čtyři','sta','devět','korun.'],'409 Kč.'),'uk':(['сімсот','девʼяносто','девʼять','гривень.'],'799 грн.'),'bg':(['шестнайсет','евро','и','деветдесет','цента.'],'16,90 €.'),'no':(['hundre','og','syttini','kroner.'],'179 kr.'),'pl':(['pięćdziesiąt','dziewięć','złotych','dziewięćdziesiąt','dziewięć','groszy.'],'59,99 zł.')}[LG]
+ANC={'ko':{'desenho':{'VOZ_PRONTO':'네, 이제부터는','LAPIS_INI':'그리기 시작할게요.','LAPIS_FIM':'얼굴선을 그리고 있어요.','VOLTA':'자...'},'recado':{'PRECO_T':'이만'}},
+     'ar':{'desenho':{'VOZ_PRONTO':'حسنًا، الآن','LAPIS_INI':'أبدأ الرسم.','LAPIS_FIM':'يستحقه.','VOLTA':'و...'},'recado':{'PRECO_T':'سبعة'}},
      'sl':{'desenho':{'VOZ_PRONTO':'No, zdaj','LAPIS_INI':'Začenjam risati.','LAPIS_FIM':'zasluži.','VOLTA':'In...'},'recado':{'PRECO_T':'šestnajst'}},
      'ja':{'desenho':{'VOZ_PRONTO':'はい、 ここからは','LAPIS_INI':'描きはじめますね。','LAPIS_FIM':'輪郭を 描いて います。','VOLTA':'はい…'},'recado':{'PRECO_T':'二千'}},
      'fi':{'desenho':{'VOZ_PRONTO':'No niin, nyt','LAPIS_INI':'Alan piirtää.','LAPIS_FIM':'ansaitsee.','VOLTA':'Ja...'},'recado':{'PRECO_T':'kuusitoista'}},
@@ -44,8 +45,8 @@ for n in ['desenho','recado']:
         if T[k] is None:
             p=next((T[j] for j in range(k-1,-1,-1) if T[j]),(0,0)); q=next((T[j] for j in range(k+1,len(G)) if T[j]),(p[1]+.3,p[1]+.3))
             T[k]=(p[1],q[0] if q[0]>p[1] else p[1]+.2)
-    if LG=='ja':   # sin espacios y con otros kanji: se alinea por carácter en kana (ja/alinear.py)
-        sys.path.insert(0,'ja'); from alinear import alinear
+    if LG in ('ja','ko'):   # sin espacios y con otros kanji: se alinea por carácter en kana (ja/alinear.py)
+        sys.path.insert(0,LG); from alinear import alinear
         o,cob=alinear([(w.start,w.end,w.word) for w in W],G,W[-1].end); T=[(x[0],x[1]) for x in o]; diffs=[f'cobertura {cob:.3f}']
     R=[{'w':g,'s':round(t[0],2),'e':round(t[1],2)} for g,t in zip(G,T)]
     # anclas

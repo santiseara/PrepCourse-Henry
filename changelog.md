@@ -1,3 +1,6 @@
+## 2026-12-27 — Retrato del Amor en coreano: oferta completa
+- Tienda `sarang-ui-chosanghwa`, quiz con voces, 8 productos, checkout, embudo activo, app de entrega y 10 ads en Drive, con los avatares de la Mari japonesa. WIKI `retrato-del-amor.md` (sección coreana), app-de-entrega e index. Nuevos `libro_ko.py` y `uniones_ko.py`. RAW: nada procesado.
+
 ## 2026-12-27 — Musicoterapia infantil en francés: oferta completa
 - Tienda `activites-musicotherapie`, landing con plan único, 8 ebooks IA, checkout, embudo activo y 10 ads en Drive. WIKI `musicotherapie-fr.md` (nueva) e index. RAW: nada procesado.
 

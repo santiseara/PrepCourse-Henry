@@ -3,8 +3,9 @@ import sys,json,os,re
 sys.path.insert(0,os.path.dirname(os.path.abspath(__file__)))
 from comun import *
 st,lg=sys.argv[1],sys.argv[2]
-if lg=='ja':   # libro japonés y fotos de la experta japonesa (data URI)
-    from libro_ja import cap_html
+if lg in('ja','ko'):   # libro propio y fotos de la experta asiática (data URI)
+    if lg=='ja': from libro_ja import cap_html
+    else: from libro_ko import cap_html
     import base64,io; from PIL import Image
     J=os.path.expanduser('~/PrepCourse-Henry/OUTPUTS/scripts-quiz/retrato-amor/ja/img/')
     for k,f in (('marta','marta-apres.webp'),('mesa','marta-mesa.webp')):
@@ -12,8 +13,8 @@ if lg=='ja':   # libro japonés y fotos de la experta japonesa (data URI)
 elif lg=='sl': from libro_sl import cap_html   # č š ž: el lector común las separa
 elif lg=='ar': from libro_ar import cap_html   # derecha a izquierda
 else: from bonos_gen import cap_html
-EXP={'ar':'مارتا نهرا','ja':'川瀬まり','sl':'Marta'}
-def limpia(d): return re.sub(r'\s*(自然な日本語の「です|医療的な助言は入れない|Brez zdravniških nasvetov|Naravna slovenščina, tikanje).*$','',d,flags=re.S)  # indicaciones para la IA
+EXP={'ar':'مارتا نهرا','ja':'川瀬まり','ko':'강마리','sl':'Marta'}
+def limpia(d): return re.sub(r'\s*(自然な日本語の「です|医療的な助言は入れない|Brez zdravniških nasvetov|자연스러운 한국어|Naravna slovenščina, tikanje).*$','',d,flags=re.S)  # indicaciones para la IA
 F=json.load(open(sys.argv[3] if len(sys.argv)>3 else B+'trad/ret_'+lg+'.json'))
 H=tienda(st); E=H['ebooks']; T=B+'tiendas/'+st+'/'
 main=[e for e in E if e['type']=='main'][0]

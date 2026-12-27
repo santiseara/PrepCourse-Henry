@@ -1,11 +1,11 @@
 import json,subprocess,time,urllib.request,tempfile,base64,websocket,shutil
 class C:
     def __init__(s,port,w=390,h=844):
-        s.d=tempfile.mkdtemp();s.p=subprocess.Popen(['/Applications/Google Chrome.app/Contents/MacOS/Google Chrome','--headless=new','--mute-audio','--no-first-run','--hide-scrollbars','--allow-file-access-from-files',f'--remote-debugging-port={port}','--remote-allow-origins=*',f'--user-data-dir={s.d}','about:blank'],stdout=subprocess.DEVNULL,stderr=subprocess.DEVNULL)
+        s.d=tempfile.mkdtemp();s.p=subprocess.Popen(['/Applications/Google Chrome.app/Contents/MacOS/Google Chrome','--headless=new','--mute-audio','--disable-ipc-flooding-protection','--no-first-run','--hide-scrollbars','--allow-file-access-from-files',f'--remote-debugging-port={port}','--remote-allow-origins=*',f'--user-data-dir={s.d}','about:blank'],stdout=subprocess.DEVNULL,stderr=subprocess.DEVNULL)
         for _ in range(60):
             try: t=[x for x in json.load(urllib.request.urlopen(f'http://127.0.0.1:{port}/json')) if x['type']=='page'];break
             except Exception: time.sleep(.2)
-        s.w=websocket.create_connection(t[0]['webSocketDebuggerUrl'],timeout=40);s.i=0;s.err=[]
+        s.w=websocket.create_connection(t[0]['webSocketDebuggerUrl'],timeout=60);s.i=0;s.err=[]
         for m in('Page.enable','Runtime.enable','Network.enable'): s.c(m)
         s.c('Emulation.setDeviceMetricsOverride',width=w,height=h,deviceScaleFactor=1.5,mobile=True)
     def c(s,m,**k):

@@ -6,6 +6,8 @@
 
 ## 🧠 Tu operación (empezar acá)
 - 🆕 [[pilates-con-maria]] — **Oferta nueva 🇦🇷: Pilates con María** ($17.990, Maestra Caro), pilates rezando el Rosario. 10 anuncios, quiz, VSL y pospagos ([guiones](../OUTPUTS/2026-12-26-guiones-pilates-con-maria-AR.md)). ⚠️ Falta el producto.
+- [2026-12-27 · Musicothérapie FR: título y descripción de los ads](../OUTPUTS/2026-12-27-descripcion-ads-musicotherapie-FR.md)
+- [2026-12-27 · Musicothérapie: análisis de ads](../OUTPUTS/2026-12-27-analisis-ads-musicotherapie.md)
 - 🆕 [[jericho-protocol-en]] — **The Jericho Protocol 🇺🇸** (US$ 19,90), hongo de uñas con VSL. Guion EN escrito ([OUTPUTS](../OUTPUTS/2026-12-25-guion-vsl-jericho-protocol-EN.md)); VSL con avatar, 10 anuncios (7 copiados de los originales + 3 en voz en off), tienda, embudo y app hechos ([descripción](../OUTPUTS/2026-12-26-descripcion-ads-jericho-protocol-EN.md), [guiones](../OUTPUTS/2026-12-26-guiones-anuncios-jericho-7-EN.md)); faltan cobro, pixel y dominio. Palabra clave: **JERICHO**.
 - 🆕 [[yoga-por-dentro]] — **Oferta nueva 🇦🇷: Yoga por Dentro** ($16.990), atlas de anatomía para profes de yoga. Hechos: 10 anuncios, landing y tienda `yoga-por-dentro`. Pospagos activos desde el 26/12 (4 UP + 4 DS); producto y bonos cargados.
 - 🆕 [[santa-biblia]] — **Oferta nueva 🌎 español neutro: Mapa de la Biblia Católica** (clon de `mapasantabiblia.com`, 396 ads activos): los 73 libros explicados uno por uno. Análisis hecho y **tanda de 10 videos entregada el 16/12**. Faltan producto, landing, tienda, cobro y pixel.
@@ -220,6 +222,7 @@
 - 🆕 [[vidas-pasadas-en-hu]] — **Vidas Pasadas en inglés (US$ 17,90) y húngaro (5 990 Ft).** Quiz + VSL, mismo molde que el francés; en húngaro Elías = Varga Gábor. Palabra clave: **PAST LIVES**.
 - 🆕 [[vidas-pasadas-pl]] — **Vidas Pasadas en polaco (66,90 zł).** Tienda publicada con quiz, VSL, 3 ebooks y 4 pospagos activos; 10 ads listos. Faltan cobro, pixel y el audio del Prezent 1. Palabra clave: **POPRZEDNIE**.
 - [[broderie-chinoise-fr]] — Bordado chino en francés (16,90 € / US$ 17,90): tienda `la-broderie-chinoise` publicada con quiz y checkout; faltan cobro, pixel y el curso.
+- 🆕 [[musicotherapie-fr]] — **Musicoterapia infantil en francés (16,90 € en la landing, US$ 17,90 en Impul):** tienda `activites-musicotherapie`, landing, 8 ebooks IA, embudo activo y 10 ads. ⚠️ El ebook principal es más simple que lo que promete la landing. Faltan cobro, pixel y dominio. Palabra clave **MUSICOTHERAPIE FR**.
 - 🆕 [[constelaciones-familiares-fr]] — **Cartes de Constellation Familiale en francés (15,90 € en la landing, US$ 17 en Impul).** Landing clonada y tienda publicada; checkout con banner; ebooks provisorios de Impul. Faltan pixel y producto definitivo. Palabra clave: **CONSTELLATION FR**.
 - 🆕 [[ton-code-de-naissance-fr]] — **Numerología por fecha de nacimiento en francés (15,90 €, US$ 17 en Impul).** Tienda, quiz, pospagos y 10 anuncios listos; faltan cobro, pixel y dominio. Palabra clave: **CODE NAISSANCE FR**.
 - 🆕 [[vidas-pasadas-jp]] — **Vidas Pasadas en japonés (2.880 ¥ en el quiz, US$ 17,90 en Impul).** Tienda anata-no-zensei con quiz, ebooks, audio, app y pospagos activos; 10 ads en Drive (ADS JAPON); VSL de Panda en vivo (oferta en 980 s); faltan cobro y pixel. Palabra clave: **VIDAS PASADAS JP**.

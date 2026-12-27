@@ -11,7 +11,7 @@
 - El número kármico suma la **cantidad de sílabas del nombre sin apellido** (영숙 = 2).
 
 ## Archivos (raíz `~/Desktop/Vidas Pasadas/coreano/`)
-- `landing/PEGAR-EN-IMPULTIENDA.txt`: `python3 OUTPUTS/scripts-quiz/vidas-pasadas/build_idioma.py ko <iframe.txt|-> 874`.
+- `landing/PEGAR-EN-IMPULTIENDA.txt`: `python3 OUTPUTS/scripts-quiz/vidas-pasadas/build_idioma.py ko <iframe.txt|-> 874` (el txt lleva sólo la etiqueta `<iframe>`, sin el `<div>` que la envuelve).
 - Guiones: `OUTPUTS/2026-12-27-ads-vidas-pasadas-KR.md`, `OUTPUTS/2026-12-27-guion-vsl-vidas-pasadas-KR.md`, `OUTPUTS/2026-12-27-descripcion-ads-vidas-pasadas-KR.md`.
 - Ebooks y TSL: `OUTPUTS/scripts-quiz/vidas-pasadas/ebooks-ko/`. Videos, voces y glosario: `ads-ko-1227/`. Taller: `.taller/`.
 
@@ -21,7 +21,8 @@
 - ✅ App `dangsinui-jeonsaeng-app.impultienda.ar`, puesta como link del producto principal; audio del regalo 1 (11:56) probado ahí.
 - ✅ 10 ads (6 videos + 4 fotos) en Drive [ADS COREA](https://drive.google.com/drive/folders/1XcBbvm0gbH4c0OcjIYrB0FgK0pcAyYOq), dentro de *Test de vida pasada*, y en `anuncios/`.
 - ✅ **VSL `vsl/VSL-DANGSINUI-JEONSAENG.mp4`** (16:41, 187 MB, Avatar 6 Estándar 720p). Control: labios 0 cuadros en 17 puntos, voz 0 ms, subtítulos 14/14. La oferta («이 영상 아래에 버튼이 있습니다») arranca a los **874 s**, ya cargados en el quiz.
-- Falta (de Santiago): subir el VSL a Panda y pasar el embed, cobro, pixel y dominio.
+- ✅ Embed de Panda (`58d27dfe…`) pegado el 27/12: la oferta sigue tapada a los 873 s y se abre a los 874. El audio de Panda coincide con el VSL local.
+- Falta (de Santiago): cobro, pixel y dominio.
 
 ## Lo aprendido
 - **AI Studio, 27/12:** 3.8 Flash y Lite agotados. **3.1 Flash corta los textos de más de ~270 caracteres**: partir en bloques. **2.5 Flash** con «hablá muy lento, con pausas largas» gastó los 655 s del tope en silencios y dejó el final sin leer; con «pausas cortas» salió bien, y las pausas las pone después `regalo1.py`.

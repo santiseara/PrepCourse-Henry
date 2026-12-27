@@ -1,3 +1,6 @@
+## 2026-12-27 — Vidas Pasadas en coreano: VSL de Panda en vivo
+- Embed pegado en el quiz de `dangsinui-jeonsaeng`; oferta a los 874 s. Actualizados `vidas-pasadas-kr.md` e index.
+
 ## 2026-12-27 — Vidas Pasadas en coreano: oferta completa
 - Tienda `dangsinui-jeonsaeng`, quiz, 8 productos, checkout, embudo activo, app de entrega, VSL y 10 ads en Drive, con los avatares de la versión japonesa. WIKI `vidas-pasadas-kr.md` (nueva), index y app-de-entrega. RAW: nada procesado.
 

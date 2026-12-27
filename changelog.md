@@ -1,3 +1,6 @@
+## 2026-12-27 — Ads coreanos de Retrato: nombre sólo con el número
+- Renombrados en Drive y copia en `subir-a-meta/` por un error de subida en Meta. Anotada la norma coreana de personas virtuales. RAW: nada procesado.
+
 ## 2026-12-27 — Vidas Pasadas en coreano: VSL de Panda en vivo
 - Embed pegado en el quiz de `dangsinui-jeonsaeng`; oferta a los 874 s. Actualizados `vidas-pasadas-kr.md` e index.
 

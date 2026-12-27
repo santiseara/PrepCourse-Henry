@@ -72,6 +72,8 @@ Ojo: en Vidas Pasadas IT, RO, NL, DA y SV el PDF principal es otro libro (guía 
 - 24/12/2026: app de Vidas Pasadas en esloveno, `tvoje-preteklo-zivljenje-app` (`sl`). Después de `pack_vp.py` corre `unir_sc.py`, que junta las š č ž separadas por el PDF (ver [[vidas-pasadas-si]]).
 - 23/12/2026: app de Vidas Pasadas en japonés, `anata-no-zensei-app` (`ja`). `pack_vp.py` limpia el texto del PDF japonés (ver [[vidas-pasadas-jp]]).
 
+- 27/12/2026: app de Jericho rehecha con motor propio e interactivo (temporizadores, diario de fotos en IndexedDB, copia de seguridad, recordatorio .ics). Molde para productos de rutina diaria. Ver [[jericho-protocol-en]].
+
 ## Lo aprendido de la plataforma
 - El texto sacado del PDF trae palabras cortadas con guion («si - nulle»): correr `unir_guiones.py` sobre el pack antes de `generar.py` (22/12, ver [[vidas-pasadas-fi]]).
 - El contenido **Texto** acepta HTML con `<style>`, `<details>`, botones e imágenes: así se copia el diseño. La portada de cada contenido se muestra entera adentro.

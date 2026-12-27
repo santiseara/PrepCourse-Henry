@@ -1,6 +1,10 @@
 ## 2026-12-27 — Musicoterapia infantil en francés: oferta completa
 - Tienda `activites-musicotherapie`, landing con plan único, 8 ebooks IA, checkout, embudo activo y 10 ads en Drive. WIKI `musicotherapie-fr.md` (nueva) e index. RAW: nada procesado.
 
+## 2026-12-27 · App de The Jericho Protocol rehecha
+- App completa publicada en `the-jericho-protocol-app`: 49 días, 12 guías, 9 videos, temporizadores, diario de fotos, copia de seguridad. Sin medicamentos.
+- Actualizado: `WIKI/jericho-protocol-en.md`, `WIKI/app-de-entrega-area-impul.md`. Nuevo: `OUTPUTS/scripts-quiz/jericho-app/`.
+
 ## 2026-12-26 — Yoga por Dentro AR: pospagos activos
 - 4 upsells y 4 downsells al 50 % con PDF, tapas, 24 fotos y páginas propias; embudo probado en la demo y activo. Scripts en `yoga-por-dentro-ar/upsells/` y `tsl_yoga_ar.py`. RAW: nada procesado.
 

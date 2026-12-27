@@ -1,5 +1,5 @@
 # Vidas Pasadas EN / HU / PL: traduce el quiz argentino SIN tocar diseño ni lógica (mismo método que fr/build_fr.py).
-# Uso: python3 build_idioma.py en|hu|pl|de|pt|cs|uk|bg|sk|no|fi|ja|sl [iframe.txt] [segundos_oferta]
+# Uso: python3 build_idioma.py en|hu|pl|de|pt|cs|uk|bg|sk|no|fi|ja|sl|ko [iframe.txt] [segundos_oferta]
 import sys, os, re
 L = sys.argv[1]
 SRC = os.path.expanduser('~/Desktop/Vidas Pasadas/landing/quiz-vidas-pasadas.html')
@@ -15,6 +15,7 @@ OUT = os.path.expanduser({'en': '~/Desktop/Vidas Pasadas/ingles/landing/quiz-pas
                           'no': '~/Desktop/Vidas Pasadas/noruego/landing/quiz-ditt-tidligere-liv.html',
                           'fi': '~/Desktop/Vidas Pasadas/finlandes/landing/quiz-edellinen-elamasi.html',
                           'sl': '~/Desktop/Vidas Pasadas/esloveno/landing/quiz-tvoje-preteklo-zivljenje.html',
+                          'ko': '~/Desktop/Vidas Pasadas/coreano/landing/quiz-dangsinui-jeonsaeng.html',
                           'ja': '~/Desktop/Vidas Pasadas/japones/landing/quiz-anata-no-zensei.html'}[L])
 s = open(SRC, encoding='utf-8').read()
 SEG = sys.argv[3] if len(sys.argv) > 3 else '0'
@@ -915,6 +916,70 @@ T['sl'] = [
  "'Ta test je namenjen zabavi in osebnemu spremljanju. Ne nadomešča zdravstvenega, psihološkega ali finančnega svetovanja.'",
  "E.nombre = E.nombre || 'Ana';",
 ]
+T['ko'] = [
+ '<html lang="ko">',
+ '<title>전생 테스트 — 무료 테스트</title>',
+ '>문의하기</a>', '>개인정보 처리방침</a>', '>이용약관</a>', '>내 리딩 받기</a>',
+ '<template id="vsl-template"></template>',
+ "MARCA          : '당신의 전생'", "EMPRESA        : '당신의 전생'",
+ 'PRECIO         : 23900,',
+ 'PRECIO_TACHADO : 451000,        /* stack del VSL KR: 330.000 + 36.000 + 49.000 + 36.000 = 451.000 · 23.900원 */',
+ 'SEGUNDOS_OFERTA: ' + SEG + ',           /* = el 7:30 del VSL argentino, misma frase en el VSL coreano */',
+ "function pesos(n){ return n.toLocaleString('ko-KR') + '원'; }",
+ "var ahorro = CONFIG.PRECIO_TACHADO - CONFIG.PRECIO;",
+ "var f  = E.anio + '년 ' + (E.mes + 1) + '월 ' + E.dia + '일';",
+ "['1월','2월','3월','4월','5월','6월','7월','8월','9월','10월','11월','12월']",
+ 'data-back>← 이전</button>', "'단계 ' + paso + ' / ' + TOTAL_PREG",
+ '<span class="badge">무료 테스트</span>',
+ '<b>전생</b>의 당신은<br><em>누구였을까요</em>?',
+ '간단한 질문 7개에 답해 보세요. 당신의 <strong>숫자</strong>가 전생에 누구였는지, 그리고 왜 지금 같은 일이 되풀이되는지 보여 줍니다.',
+ '<p class="sosTxt">당신은:</p>', '<div class="lb">여성</div>', '<div class="lb">남성</div>',
+ '⏱ 2분이면 끝나요 · 🔒 100% 익명',
+ "var est = { 0:'겨울', 3:'봄', 6:'여름', 9:'가을' };",
+ "var lbl = { 0:'1월 – 3월', 3:'4월 – 6월', 6:'7월 – 9월', 9:'10월 – 12월' };",
+ "titulo('<em>몇 월</em>에 태어나셨나요?')", "titulo('그럼 <em>며칠</em>인가요?')",
+ "titulo('<em>몇 년대</em>에 태어나셨나요?')", "titulo('그럼 <em>몇 년</em>인가요?')",
+ "g('기혼 또는 연인 있음','기혼 또는 연인 있음')", "g('이혼 또는 별거','이혼 또는 별거')", "g('사별','사별')", "g('미혼','미혼')",
+ "titulo('<em>지금</em> 상황은 어떠신가요?')",
+ "[['💰','돈'], ['❤️','사랑'], ['🌿','건강'], ['🧘','평온과 행복']]",
+ "titulo('늘 같은 자리에서 <em>막힌다</em>고 느끼는 것은 무엇인가요?')",
+ "['🌀','마지막 순간에 틀어진다']", "['⚡','예상치 못한 일이 생긴다']", "['🤝','결국 다른 사람에게 간다']",
+ "g('나도 모르게 멈춰 버린다','나도 모르게 멈춰 버린다')",
+ "titulo('좋은 일이 <em>잘 풀리려는</em> 순간, 보통 어떻게 되나요?')",
+ "titulo('당신의 <em>이름</em>은 무엇인가요?')",
+ '리딩은 이름과 생년월일만으로 만들어집니다.<br>성을 빼고 이름만 입력해 주세요.',
+ 'placeholder="예: 영숙"', '>눌러서 계속하기</button>',
+ "답변을 분석하고 있습니다: ",
+ '생년월일의 숫자를 계산하고 있습니다', '숫자와 이름을 맞춰 보고 있습니다', '되풀이되는 패턴을 찾고 있습니다', '전생의 기록을 열고 있습니다',
+ '<div class="resKick">전생 리딩</div>',
+ '<i>운명수</i>', '<i>생일수</i>', '<i>카르마 수</i>',
+ '세 숫자 중 두 개는 이미 보입니다. 전생에서부터 이어져 온 세 번째 숫자는 리딩 안에서 밝혀집니다.',
+ '당신의 빚은 이미 찾았습니다',
+ "'<h3 class=\"ofTit\">' + esc(E.nombre) + ' 님의<br><em>카르마 청산 의식</em></h3>'",
+ "<b>카르마 청산 의식</b>: 서정훈이 빚이 남아 있는 전생을 모두 찾아, 하나씩 직접 청산합니다. 24시간 이내.' + val(330000)",
+ "<b>전생 지도</b>: 당신의 카르마 수, 전생에서의 이름, 빚이 늘 같은 자리(' + esc(areaTxt()) + ')로 되돌아오는 이유, 그리고 그 청산 방법.'",
+ "<b>선물 1 · 오늘 밤의 평온</b>: 오늘 밤 잠들기 전에 바로 들을 수 있는 음성.' + val(36000)",
+ "<b>선물 2 · 카르마 인연 지도</b>: 가족 중 누가 당신과 함께 오래된 빚을 짊어지고 있는지.' + val(49000)",
+ "<b>선물 3 · 힘이 모이는 날 달력</b>: 당신의 생년월일로 계산한 일 년 치 달력.' + val(36000)",
+ '<div class="kk">지도 안에는</div>', '<h4>전생의 당신 초상</h4>',
+ '전생에서의 이름과 함께 지도 안에서 밝혀집니다',
+ "'<div class=\"vtot\">모두 합치면: <s>'",
+ "'<span class=\"ahorro\">' + pesos(ahorro) + ' 절약 · ' + off + '% OFF</span>'",
+ "'<div class=\"cuotas\"><b>한 번만 결제</b> · 밖에서 먹는 저녁 한 끼보다 부담 없는 금액</div>'",
+ '>카르마 청산 의식 받기</a>',
+ '<span>⚡ 음성은 바로</span><span>🔒 안전한 결제</span><span>↩️ 30일 환불 보장</span>',
+ 'font-size="12" letter-spacing="1" fill="url(#sg)">일</text>', 'fill="#A99CC4">환불 보장</text>',
+ '<p><b>악수를 나누는 마음으로 드리는 약속.</b> <b>30일</b> 안에 언제든 나와 맞지 않는다고 느끼시면 연락 주세요. 전액 돌려드립니다. 이유는 묻지 않습니다. 세 가지 선물은 그대로 가지셔도 됩니다.</p>',
+ "'한 번만 결제 · 정기 구독 아님 · 음성은 바로, 지도는 24시간 이내에 이메일로 도착합니다</p>'",
+ "(n ? pesos(n) + ' 상당' : '포함')",
+ "['돈','사랑','건강','마음의 평온']",
+ "'<div class=\"tag\">당신의 리딩 영상</div>'",
+ "'<p>영상이 곧 표시됩니다.</p>'",
+ "av.innerHTML = '';",
+ "'. All rights reserved.<br>'",
+ "'이 테스트는 오락과 자기 이해를 위한 것입니다. 의료, 심리, 금융에 관한 전문적인 조언을 대신하지 않습니다.'",
+ "E.nombre = E.nombre || '영숙';",
+]
 assert len(K) == len(T[L]), (len(K), len(T[L]))
 falta = [a[:90] for a in K if a not in s]
 assert not falta, 'NO ESTÁN: ' + repr(falta)
@@ -951,13 +1016,40 @@ p,li span{word-break:auto-phrase}
 </style>
 </head>"""
     assert s.count('</head>') == 1; s = s.replace('</head>', css)
+if L == 'ko':   # ajustes propios del coreano: fuente, imágenes con gente coreana, nombre de 1 sílaba, IME y «님»
+    import base64
+    IMGK = os.path.expanduser('~/Desktop/Vidas Pasadas/coreano/.taller/img/')
+    for k, f in (('hero', 'hero'), ('retratoF', 'retF'), ('retratoM', 'retM')):
+        b = base64.b64encode(open(IMGK + f + '.webp', 'rb').read()).decode()
+        s, n = re.subn(r"(" + k + r"\s*: 'data:image/webp;base64,)[^']+", lambda m: m.group(1) + b, s); assert n == 1, k
+    def uno(a, b):
+        global s
+        assert a in s, a
+        s = s.replace(a, b)
+    uno("nom.value.trim().length < 2", "nom.value.trim().length < 1")
+    uno("if (e.key === 'Enter' && !go.disabled) go.click();", "if (e.key === 'Enter' && !e.isComposing && e.keyCode !== 229 && !go.disabled) go.click();")
+    uno("esc(E.nombre.toUpperCase())", "esc(E.nombre) + ' 님'")
+    uno("' + esc(E.nombre) + '…</p>'", "' + esc(E.nombre) + ' 님</p>'")
+    uno("data-dec=\"' + y + '\">' + y + '</button>'", "data-dec=\"' + y + '\">' + y + '년대</button>'")
+    css = """<style>
+:root{--koS:'Noto Serif KR','Nanum Myeongjo','AppleMyungjo',serif;--koG:'Apple SD Gothic Neo','Noto Sans KR','Malgun Gothic',sans-serif}
+body,button,input{font-family:var(--koG)!important;word-break:keep-all;overflow-wrap:anywhere}
+h1,h2,h3,h4,.h1,.q,.ofTit,.resName{font-family:var(--koS)!important;word-break:keep-all;text-wrap:balance;letter-spacing:-.01em}
+em,i{font-style:normal!important}
+.tile{white-space:nowrap}
+.tile[data-dec]{font-size:.88rem;padding-left:2px;padding-right:2px}
+</style>
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif+KR:wght@600;700&display=swap">
+</head>"""
+    assert s.count('</head>') == 1; s = s.replace('</head>', css)
 if len(sys.argv) > 2 and sys.argv[2] != '-':
     ifr = open(sys.argv[2], encoding='utf-8').read().strip()
     assert ifr.startswith('<iframe') and ifr.endswith('</iframe>')
     s = s.replace('<template id="vsl-template"></template>', '<template id="vsl-template">' + ifr + '</template>')
 vis = re.sub(r'data:[^"\')]+', '', s)
 vis = re.sub(r'/\*.*?\*/', '', vis, flags=re.S)
-for w in ['Volver', 'Paso ', 'naciste' if L != 'pt' else 'zzz', 'Ritual de Saldo' if L != 'pt' else 'zzz', 'cuotas de', 'Regalo ', 'Mapa de', 'Tocá', 'Escribí', 'Mercado Pago', 'GRATIS' if L != 'no' else 'TEST GRATIS', ' vos ', 'Elías' if L in ('hu', 'pt', 'uk', 'bg', 'sk', 'no', 'fi', 'ja', 'sl') else 'zzz']:
+for w in ['Volver', 'Paso ', 'naciste' if L != 'pt' else 'zzz', 'Ritual de Saldo' if L != 'pt' else 'zzz', 'cuotas de', 'Regalo ', 'Mapa de', 'Tocá', 'Escribí', 'Mercado Pago', 'GRATIS' if L != 'no' else 'TEST GRATIS', ' vos ', 'Elías' if L in ('hu', 'pt', 'uk', 'bg', 'sk', 'no', 'fi', 'ja', 'sl', 'ko') else 'zzz']:
     assert w not in vis, 'QUEDÓ: ' + w
 os.makedirs(os.path.dirname(OUT), exist_ok=True)
 open(OUT, 'w', encoding='utf-8').write(s)

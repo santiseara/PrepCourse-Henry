@@ -42,8 +42,43 @@ if lg=='ja':
                 a,b=[q.replace(' · ','・') for q in REGISTROS[int(r.group(1))]['nombres']]
                 x['h'],k=re.subn(r'<p class="k">女性なら男性なら</p><p[^>]*>.*?</p>','<p>女性なら：'+a+'<br>男性なら：'+b+'</p>',x['h']); assert k==1,x['t']
             x['h']=x['h'].replace('生まれ運命数：','生まれ<br>運命数：').replace(' 6誕生日数：','6<br>誕生日数：').replace(' 5カルマ数：','5<br>カルマ数：').replace('運命数誕生日数カルマ数','運命数 ＿＿　誕生日数 ＿＿　カルマ数 ＿＿')
+if lg=='ko':
+    KO=os.path.expanduser('~/PrepCourse-Henry/OUTPUTS/scripts-quiz/vidas-pasadas/ebooks-ko'); sys.path.insert(0,KO); from contenido_mapa_ko import REGISTROS
+    FU=re.sub(r'<[^>]+>','\n',re.sub(r'</?(?:b|i|span|em|strong)\b[^>]*>','',''.join(open(KO+'/'+f,encoding='utf-8').read() for f in ('contenido_mapa_ko.py','build_ko.py'))))
+    def junta_ko(t):   # los tramos en negrita del PDF agregan un espacio antes de la partícula («숫자 를»)
+        def r(m):
+            a,b=m.group(1),m.group(2); return a if a+b in FU and a+' '+b not in FU else a+' '
+        t=re.sub(r'([가-힣’”\d]+) (?=([가-힣]+))',r,t)
+        return re.sub(r'· (재정)',r'·\1',t)
+    VIN=['거울','동행','스승','돌봄','채움']
+    def limpia_ko(t):
+        t=junta_ko(t)
+        F9=re.findall(r'<p[^>]*>([1-9])((?: (?:'+'|'.join(VIN)+r')){9})</p>',t)
+        if len(F9)==9:
+            c=lambda x,h=0:'<td style="padding:6px 0;text-align:center;font-size:.8em;border:1px solid rgba(255,255,255,.14)'+(';font-weight:700' if h else '')+'">'+x+'</td>'
+            tb='<table style="width:100%;border-collapse:collapse;table-layout:fixed"><tr>'+c('')+''.join(c(str(q),1) for q in range(1,10))+'</tr>'+''.join('<tr>'+c(a,1)+''.join(c(z) for z in b.split())+'</tr>' for a,b in F9)+'</table>'
+            t=re.sub(r'(<p[^>]*>1 2 3 4 5 6 7 8 9</p>)?(<p[^>]*>[1-9](?: (?:'+'|'.join(VIN)+r')){9}</p>)+',tb,t,count=1)
+        return t.replace('채움 서로를 채우는 인연 · 동행 함께 걷는 동행 · 돌봄 돌봄의 인연 · 스승 스승과 제자','거울 = 거울 / 채움 = 서로를 채우는 인연 / 동행 = 함께 걷는 동행 / 돌봄 = 돌봄의 인연 / 스승 = 스승과 제자')
+    import build_ko as BK
+    CP='<p style="font-size:.88em;opacity:.85">'
+    def rep(h,pat,new,t):
+        h,k=re.subn(pat,lambda _:new,h,flags=re.S); assert k==1,(t,pat,k); return h
+    for m in mods[1:-1]:
+        for x in m['items']:
+            for k in ('t','s','h'): x[k]=limpia_ko(x[k])
+            r=re.match(r'([1-9]) · ',x['t']); n=int(r.group(1)) if r else 0
+            if m['key']=='main' and n:   # los nombres van en dos columnas en el PDF y salen mezclados
+                a,b=REGISTROS[n]['nombres']; x['h']=rep(x['h'],r'<p[^>]*>여성이라면 남성이라면.*?</p>','<p>여성이라면: '+a+'<br>남성이라면: '+b+'</p>',x['t'])
+            if '힘이 모이는 날' in x['t'] and n:   # calendario recalculado con la misma cuenta del PDF, una línea por mes
+                f,c=BK.B.dias_fuerza(n),BK.B.dias_cierre(n); g=lambda d:' · '.join(map(str,d)) or '—'
+                cal='<p><b>✦</b> 힘이 모이는 날<br>○ 매듭짓는 날</p>'+''.join('<p><b>%d월</b>　✦ %s<br>○ %s</p>'%(q,g(f[q]),g(c[q])) for q in range(1,13))
+                x['h']=rep(x['h'],r'<p>월 ✦ 힘이.*$',cal,x['t'])
+            h=x['h']
+            h=h.replace(CP+'운명수 생일수 카르마 수</p>','<p>운명수 ＿＿　생일수 ＿＿　카르마 수 ＿＿</p>').replace(CP+'이름 카르마 수 인연</p>','<p>이름 ＿＿＿＿　카르마 수 ＿＿　인연 ＿＿＿＿</p>').replace(CP+'적어 두기</p>','')
+            h=re.sub(r'(?<=[^>]) (생일수: |카르마 수: |운명수: )',r'<br>\1',h)
+            h=re.sub(r'<div class="ra">'+re.escape(CP),'<div class="ra"><p style="font-size:.88em;opacity:.85">',h); x['h']=h
 U=[{'t':re.sub(r'\s*[\U0001F000-\U0001FFFF\u2600-\u27BF\uFE0F]+','',e['title']).strip(),'s':'','url':'https://'+st+'.impultienda.ar/checkout?p='+e['id'],'p':e['price'],'c':e['orig'],'intro':e['desc'] or '','ben':[],'img':e['mk'],'q':''} for e in ups(st)]
 cur='ARS' if st=='tu-vida-pasada' else 'USD'
-P={'id':st,'lang':lg,'loc':LOC[lg],'cur':cur,'theme':'vp','title':main['title'],'expert':'瀬川宗一' if lg=='ja' else F['L']['hello'].split()[-1].rstrip('.!'),'L':F['L'],'img':{'expert':main['mk'],'hero':main['mk']},'mods':mods,'ups':U}
+P={'id':st,'lang':lg,'loc':LOC[lg],'cur':cur,'theme':'vp','title':main['title'],'expert':'瀬川宗一' if lg=='ja' else '서정훈' if lg=='ko' else F['L']['hello'].split()[-1].rstrip('.!'),'L':F['L'],'img':{'expert':main['mk'],'hero':main['mk']},'mods':mods,'ups':U}
 os.makedirs(B+'packs',exist_ok=True); json.dump(P,open(B+'packs/'+st+'.json','w'),ensure_ascii=False)
 print(st,lg,cur,[(m['key'],m['t'][:22],len(m['items']),'A' if m.get('audio') else '') for m in mods],[(u['t'][:16],u['p']) for u in U])

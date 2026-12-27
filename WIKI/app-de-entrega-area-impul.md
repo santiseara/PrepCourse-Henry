@@ -72,6 +72,7 @@ Ojo: en Vidas Pasadas IT, RO, NL, DA y SV el PDF principal es otro libro (guía 
 - 23/12/2026: app de Retrato en japonés, `ai-no-shozoga-app` (`ja`). `pack_ret.py` usa `libro_ja.py` y las fotos de Mari cuando el idioma es `ja`, y limpia las indicaciones para la IA. Correr el motor **desde el repo** o una copia: iCloud vacía los archivos de `~/Desktop/apps-entrega/motor` y todo se cuelga al leerlos.
 - 24/12/2026: app de Retrato en esloveno, `portret-ljubezni-app` (`sl`). La fuente de los PDF no trae č š ž y el lector común las separa («ž enska»): `pack_ret.py` usa `libro_sl.py` (PyMuPDF) cuando el idioma es `sl`. Si se regenera un ebook después de armar la app, hay que volver a cosechar y pegarla, y quitar el link del principal para poder cambiarle el PDF.
 - 24/12/2026: app de Vidas Pasadas en esloveno, `tvoje-preteklo-zivljenje-app` (`sl`). Después de `pack_vp.py` corre `unir_sc.py`, que junta las š č ž separadas por el PDF (ver [[vidas-pasadas-si]]).
+- 27/12/2026: app de Vidas Pasadas en coreano, `dangsinui-jeonsaeng-app` (`ko`). `pack_vp.py` une partículas, rearma tablas y recalcula el calendario (ver [[vidas-pasadas-kr]]).
 - 23/12/2026: app de Vidas Pasadas en japonés, `anata-no-zensei-app` (`ja`). `pack_vp.py` limpia el texto del PDF japonés (ver [[vidas-pasadas-jp]]).
 
 - 27/12/2026: app de Jericho rehecha con motor propio e interactivo (temporizadores, diario de fotos en IndexedDB, copia de seguridad, recordatorio .ics). Molde para productos de rutina diaria. Ver [[jericho-protocol-en]].

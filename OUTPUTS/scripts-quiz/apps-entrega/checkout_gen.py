@@ -31,5 +31,6 @@ function put(){var e=document.getElementById('ra-up');if(!e)return false;
 if(!put()){var n=0,t=setInterval(function(){if(put()||++n>50)clearInterval(t)},100)}
 })();
 </script>''').replace('@@P@@',json.dumps(U,ensure_ascii=False)).replace('@@K@@',json.dumps(L['extras_title'],ensure_ascii=False)).replace('@@O@@',json.dumps(L['one_payment'],ensure_ascii=False)).replace('@@LOC@@',json.dumps(P['loc'])).replace('@@CUR@@',json.dumps(P['cur']))
+if P['lang']=='el': html=html.replace('<div id="ra-up"','<div id="ra-up" lang="el"',1)   # mayúsculas griegas sin tilde
 assert '{{' not in html
 os.makedirs(B+'checkouts',exist_ok=True); open(B+'checkouts/'+sys.argv[1]+'.html','w').write(html); print(sys.argv[1],len(html),len(U))

@@ -29,7 +29,7 @@ Facturación: Impultienda (USD aproximado), desde las 00:00. Gasto: Ads Manager,
 | 🇸🇪 Retrato | 7 | 119,00 | 88,61 | 30,39 | 1,34 |
 | 🇫🇷 Constelaciones (sin gasto) | 1 | 17,00 | 0,00 | 17,00 | — |
 | 🇸🇦 Retrato (nueva) | 1 | 17,90 | 11,03 | 6,87 | 1,62 |
-| **Subtotal** | **338** | **9.344,79** | **3.942,99** | **5.401,80** | **2,37** |
+| **🟢 GANANCIA TOTAL** | **338** | **9.344,79** | **3.942,99** | **+5.401,80** | **2,37** |
 
 ## 🔴 En pérdida
 | Oferta | Ventas | Facturación | Gasto | Ganancia | ROAS |
@@ -49,7 +49,7 @@ Facturación: Impultienda (USD aproximado), desde las 00:00. Gasto: Ads Manager,
 | 🇱🇹 Vidas Pasadas | 0 | 0,00 | 49,34 | -49,34 | 0,00 |
 | 🇧🇬 Retrato | 2 | 35,80 | 86,15 | -50,35 | 0,42 |
 | 🇭🇺 Emergency | 3 | 60,90 | 140,33 | -79,43 | 0,43 |
-| **Subtotal** | **28** | **672,95** | **1.212,54** | **-539,59** | **0,55** |
+| **🔴 PÉRDIDA TOTAL** | **28** | **672,95** | **1.212,54** | **-539,59** | **0,55** |
 
 ## Total
 - Ventas 366 · facturación 10.017,74 · gasto 5.155,53 · ganancia 4.862,21 · ROAS 1,94

@@ -1,3 +1,6 @@
+## 2026-12-26 — Yoga por Dentro AR: pospagos activos
+- 4 upsells y 4 downsells al 50 % con PDF, tapas, 24 fotos y páginas propias; embudo probado en la demo y activo. Scripts en `yoga-por-dentro-ar/upsells/` y `tsl_yoga_ar.py`. RAW: nada procesado.
+
 ## 2026-12-26 — Pilates con María AR: ebooks provisorios con la IA de Impul
 - Borrados los 8 PDF heredados de Retrato, contexto de IA y descripciones corregidos, 8 ebooks generados y tapas repuestas. Notas en `pilates-con-maria.md` y `embudo-vsl-post-pago.md`. RAW: nada procesado.
 

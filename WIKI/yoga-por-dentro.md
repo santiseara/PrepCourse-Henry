@@ -36,6 +36,20 @@ Oferta con cuenta regresiva → fichas de muestra → 3 dolores → qué trae ca
 - ⏳ **Producto: no existe.** Los 5 productos figuran «Sin contenido». Hay 10 fichas, 2 músculos y 1 clase diseñados como muestra; faltan 30 posturas, 26 músculos, 5 clases, 4 guías y la app.
 - ⏳ De Santiago: cobro, pixel y dominio. No prender anuncios antes de tener el producto cargado.
 
+## Pospagos (26/12/2026) — embudo ACTIVO
+| | Producto | Precio | Downsell (50 %) | Juego |
+|---|---|---|---|---|
+| UP1 | El Colega de Anatomía (asistente para ChatGPT/Gemini) | $32.990 | $16.495 | tragamonedas |
+| UP2 | Grupo Lleno (30 días para sumar alumnos) | $23.990 | $11.995 | ruleta |
+| UP3 | Savasana (21 relajaciones guiadas) | $15.990 | $7.995 | nueve cajas |
+| UP4 | Taller de Dos Horas (4 talleres) | $16.990 | $8.495 | raspadita |
+
+- Funnel `a4df410e-8336-4713-b4c2-ff914e8ef798`. DS1→UP2, DS2→UP3, DS3→UP4 en las dos ramas. Demo recorrida rechazando todo hasta «¡Compra completa!» y aceptando DS1 y UP2.
+- PDF propios con contenido completo: `OUTPUTS/scripts-quiz/yoga-por-dentro-ar/upsells/` (`pdf.py`, `fotos.py`). Páginas: `OUTPUTS/scripts-vsl/tsl_yoga_ar.py`. Sin créditos.
+- El checkout redirige a Mercado Pago: en los UP dice «Pago seguro», **no** «Sin cargar la tarjeta de nuevo».
+- Impul: en el gráfico, cada «Conectar a una existente» guarda sola y recarga; esperar entre una y otra.
+- ⚠️ La tienda ya vende (13 ventas el 26/12) y el principal y los 4 bonos siguen **«Sin contenido»**.
+
 ## Producción (aprendizajes)
 - Videos en Drive: https://drive.google.com/drive/folders/1Fb5O0whg6RLMmqqsx8tCSJTBC-rgUmTa
 - Drive web, varios a la vez: un input propio junta los archivos (uno por llamada, tope 10,4 MB) en un `DataTransfer` y se los pasa juntos al input de Drive.

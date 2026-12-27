@@ -6,8 +6,6 @@
 
 ## 🧠 Tu operación (empezar acá)
 - 🆕 [[pilates-con-maria]] — **Oferta nueva 🇦🇷: Pilates con María** ($17.990, Maestra Caro), pilates rezando el Rosario. 10 anuncios, quiz, VSL y pospagos ([guiones](../OUTPUTS/2026-12-26-guiones-pilates-con-maria-AR.md)). ⚠️ Falta el producto.
-- [2026-12-27 · Musicothérapie FR: título y descripción de los ads](../OUTPUTS/2026-12-27-descripcion-ads-musicotherapie-FR.md)
-- [2026-12-27 · Musicothérapie: análisis de ads](../OUTPUTS/2026-12-27-analisis-ads-musicotherapie.md)
 - 🆕 [[jericho-protocol-en]] — **The Jericho Protocol 🇺🇸** (US$ 19,90), hongo de uñas con VSL. Guion EN escrito ([OUTPUTS](../OUTPUTS/2026-12-25-guion-vsl-jericho-protocol-EN.md)); VSL con avatar, 10 anuncios (7 copiados de los originales + 3 en voz en off), tienda, embudo y app hechos ([descripción](../OUTPUTS/2026-12-26-descripcion-ads-jericho-protocol-EN.md), [guiones](../OUTPUTS/2026-12-26-guiones-anuncios-jericho-7-EN.md)); faltan cobro, pixel y dominio. Palabra clave: **JERICHO**.
 - 🆕 [[yoga-por-dentro]] — **Oferta nueva 🇦🇷: Yoga por Dentro** ($16.990), atlas de anatomía para profes de yoga. Hechos: 10 anuncios, landing y tienda `yoga-por-dentro`. Pospagos activos desde el 26/12 (4 UP + 4 DS); producto y bonos cargados.
 - 🆕 [[santa-biblia]] — **Oferta nueva 🌎 español neutro: Mapa de la Biblia Católica** (clon de `mapasantabiblia.com`, 396 ads activos): los 73 libros explicados uno por uno. Análisis hecho y **tanda de 10 videos entregada el 16/12**. Faltan producto, landing, tienda, cobro y pixel.
@@ -248,6 +246,8 @@
 - [[lunar-spell]] — ritual de amor del hilo rojo en inglés: análisis de 640 ads y 10 ads de testeo (LUNAR)
 
 ## Outputs
+- [2026-12-27 · Musicothérapie FR: título y descripción de los ads](../OUTPUTS/2026-12-27-descripcion-ads-musicotherapie-FR.md)
+- [2026-12-27 · Musicothérapie: análisis de ads](../OUTPUTS/2026-12-27-analisis-ads-musicotherapie.md)
 - [2026-12-21 · Guiones Ondas Cerebrales EN (OC01-OC10 en inglés + ES)](../OUTPUTS/2026-12-21-guiones-ondas-cerebrales-EN.md) · ver [[ondas-cerebrales]]
 - [Título y descripción de los ads Ondas Cerebrales EN — 21/12](../OUTPUTS/2026-12-21-descripcion-ads-ondas-cerebrales-EN.md) — inglés y español · ver [[ondas-cerebrales]]
 - [2026-12-18 · Registro del día, todas las tiendas](../OUTPUTS/2026-12-18-registro-todas-las-tiendas.md) — facturación, gasto, ganancia y ROAS por tienda; true ROAS 1,84

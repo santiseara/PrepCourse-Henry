@@ -1,3 +1,6 @@
+## 2026-12-27 — Ads coreanos de Vidas Pasadas: nombre sólo con el número
+- Renombrados en Drive y en la Mac, igual que los de Retrato. RAW: nada procesado.
+
 ## 2026-12-27 — Ads coreanos de Retrato: nombre sólo con el número
 - Renombrados en Drive y copia en `subir-a-meta/` por un error de subida en Meta. Anotada la norma coreana de personas virtuales. RAW: nada procesado.
 

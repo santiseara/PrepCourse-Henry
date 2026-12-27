@@ -25,6 +25,7 @@
 - Falta (de Santiago): cobro, pixel y dominio.
 
 ## Lo aprendido
+- **Nombre de los ads = sólo el número (`01.mp4`), pedido de Santiago el 27/12/2026**, igual que en Retrato coreano: con el hook en coreano el nombre es demasiado largo y Meta falla al subirlo (causa probable). Renombrados en Drive y en `anuncios/`; el número es el de los guiones.
 - **AI Studio, 27/12:** 3.8 Flash y Lite agotados. **3.1 Flash corta los textos de más de ~270 caracteres**: partir en bloques. **2.5 Flash** con «hablá muy lento, con pausas largas» gastó los 655 s del tope en silencios y dejó el final sin leer; con «pausas cortas» salió bien, y las pausas las pone después `regalo1.py`.
 - **La comparación contra el texto se hace por carácter:** el transcriptor separa las palabras coreanas distinto que el guion.
 - **PDF a app en coreano:** los tramos en negrita dejan un espacio antes de la partícula («숫자 를»); `pack_vp.py` los junta contra la fuente, rearma tabla y nombres, y recalcula el calendario.

@@ -1130,3 +1130,7 @@ Control antes de entregar: hoja con el primer cuadro, +0,15 s y el último de ca
 cuadro 0 del MP4 final a tamaño real.
 
 - **25/12/2026 — VSL a otro idioma:** mismo largo y mismos párrafos que el original. No resumir; si algo se saca, se reemplaza con contenido de duración parecida.
+
+- **28/12/2026 — VSL largo rápido ([[aceite-japones]]):** línea de tiempo en cuadros absolutos, 30 tramos cortados en límites de plano y 5 en paralelo: 20 minutos se arman en ~3 min, y un arreglo rehace sólo los tramos tocados.
+  HeyGen agrega 0,8 s fijos al inicio de cada render. El avatar se graba sólo en los tramos a cámara (~7 min de 24). Foto recuadrada: correr el avatar moviendo el recorte, nunca con reflejo (salen manos de más).
+  Antes/después: debajo del mentón, sin tapar la boca. Imágenes IA de calendarios: pedir cuadrícula vacía, sin números.

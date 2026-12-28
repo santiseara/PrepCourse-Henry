@@ -5,7 +5,7 @@
 > ✅ = ya está en la WIKI · ⏳ = existe en tu wiki previa y todavía no lo subiste (la descripción viene de su índice).
 
 ## 🧠 Tu operación (empezar acá)
-- 🆕 [[aceite-japones]] — **Aceite Japonés 🌎 español neutro** (US$ 17,99), caída del pelo con VSL; muestra para el mentor. Guion escrito el 28/12.
+- 🆕 [[aceite-japones]] — **Aceite Japonés 🌎 español neutro** (US$ 17,99), caída del pelo con VSL; muestra para el mentor. VSL terminado el 28/12 (20:18), con testimonios de muestra a reemplazar.
 - 🆕 [[pilates-con-maria]] — **Oferta nueva 🇦🇷: Pilates con María** ($17.990, Maestra Caro), pilates rezando el Rosario. 10 anuncios, quiz, VSL y pospagos ([guiones](../OUTPUTS/2026-12-26-guiones-pilates-con-maria-AR.md)). ⚠️ Falta el producto.
 - 🆕 [[jericho-protocol-en]] — **The Jericho Protocol 🇺🇸** (US$ 19,90), hongo de uñas con VSL. Guion EN escrito ([OUTPUTS](../OUTPUTS/2026-12-25-guion-vsl-jericho-protocol-EN.md)); VSL con avatar, 10 anuncios (7 copiados de los originales + 3 en voz en off), tienda, embudo y app hechos ([descripción](../OUTPUTS/2026-12-26-descripcion-ads-jericho-protocol-EN.md), [guiones](../OUTPUTS/2026-12-26-guiones-anuncios-jericho-7-EN.md)); faltan cobro, pixel y dominio. Palabra clave: **JERICHO**.
 - 🆕 [[yoga-por-dentro]] — **Oferta nueva 🇦🇷: Yoga por Dentro** ($16.990), atlas de anatomía para profes de yoga. Hechos: 10 anuncios, landing y tienda `yoga-por-dentro`. Pospagos activos desde el 26/12 (4 UP + 4 DS); producto y bonos cargados.

@@ -1,3 +1,6 @@
+## 2026-12-28 — Aceite Japonés: VSL de muestra terminado
+- VSL de 20:18 en `~/Desktop/aceite-japones/vsl/`. Actualizados `aceite-japones.md` (duración del original corregida), index y `vsl-reglas-de-armado.md` (montaje por tramos). RAW: nada procesado.
+
 ## 2026-12-27 — Ads coreanos de Vidas Pasadas: nombre sólo con el número
 - Renombrados en Drive y en la Mac, igual que los de Retrato. RAW: nada procesado.
 

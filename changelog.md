@@ -1,6 +1,9 @@
 ## 2026-12-27 — Ads coreanos de Vidas Pasadas: nombre sólo con el número
 - Renombrados en Drive y en la Mac, igual que los de Retrato. RAW: nada procesado.
 
+## 2026-12-28 — Aceite Japonés: guion del VSL en neutro
+- Guion, página `aceite-japones.md` e index. Caza de raras del 28/12: 4 ofertas con links en OUTPUTS, resto en curso. RAW: nada procesado.
+
 ## 2026-12-27 — Ads coreanos de Retrato: nombre sólo con el número
 - Renombrados en Drive y copia en `subir-a-meta/` por un error de subida en Meta. Anotada la norma coreana de personas virtuales. RAW: nada procesado.
 

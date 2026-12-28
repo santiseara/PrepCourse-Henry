@@ -1,3 +1,6 @@
+## 2026-12-28 — Aceite Japonés: tienda completa
+- Tienda `aceite-japones-casero`: landing con el VSL de Panda, 10 productos, checkout con cupón, embudo activo y app de entrega. Actualizados `aceite-japones.md` e index; scripts en `OUTPUTS/scripts-quiz/aceite-japones/`. RAW: nada procesado.
+
 ## 2026-12-28 — Aceite Japonés: VSL de muestra terminado
 - VSL de 20:18 en `~/Desktop/aceite-japones/vsl/`. Actualizados `aceite-japones.md` (duración del original corregida), index y `vsl-reglas-de-armado.md` (montaje por tramos). RAW: nada procesado.
 

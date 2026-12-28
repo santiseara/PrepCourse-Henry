@@ -1,3 +1,6 @@
+## 2026-12-28 — Nutrilia perros en inglés: 10 ads
+- Réplica en inglés de 10 ads de Nutrilia.oficial: análisis, guiones EN + ES, descripción y videos NP01-NP10 en Drive. WIKI `nutrilia-perros-en.md` (nueva) e index. RAW: nada procesado.
+
 ## 2026-12-28 — Aceite Japonés: tienda completa
 - Tienda `aceite-japones-casero`: landing con el VSL de Panda, 10 productos, checkout con cupón, embudo activo y app de entrega. Actualizados `aceite-japones.md` e index; scripts en `OUTPUTS/scripts-quiz/aceite-japones/`. RAW: nada procesado.
 

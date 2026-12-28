@@ -5,6 +5,7 @@
 > ✅ = ya está en la WIKI · ⏳ = existe en tu wiki previa y todavía no lo subiste (la descripción viene de su índice).
 
 ## 🧠 Tu operación (empezar acá)
+- 🆕 [[nutrilia-perros-en]] — **Nutrilia perros 🇺🇸 inglés**, réplica de 10 ads brasileños (perfil alimentario canino + quiz) para mostrarle al mentor. 10 videos en Drive; sin lipsync. Palabra clave NUTRILIA.
 - 🆕 [[aceite-japones]] — **Aceite Japonés 🌎 español neutro** (US$ 17,99), caída del pelo con VSL; muestra para el mentor. Tienda `aceite-japones-casero` publicada el 28/12 con VSL, embudo activo y app; faltan testimonios reales, cobro, pixel, dominio y anuncios.
 - 🆕 [[pilates-con-maria]] — **Oferta nueva 🇦🇷: Pilates con María** ($17.990, Maestra Caro), pilates rezando el Rosario. 10 anuncios, quiz, VSL y pospagos ([guiones](../OUTPUTS/2026-12-26-guiones-pilates-con-maria-AR.md)). ⚠️ Falta el producto.
 - 🆕 [[jericho-protocol-en]] — **The Jericho Protocol 🇺🇸** (US$ 19,90), hongo de uñas con VSL. Guion EN escrito ([OUTPUTS](../OUTPUTS/2026-12-25-guion-vsl-jericho-protocol-EN.md)); VSL con avatar, 10 anuncios (7 copiados de los originales + 3 en voz en off), tienda, embudo y app hechos ([descripción](../OUTPUTS/2026-12-26-descripcion-ads-jericho-protocol-EN.md), [guiones](../OUTPUTS/2026-12-26-guiones-anuncios-jericho-7-EN.md)); faltan cobro, pixel y dominio. Palabra clave: **JERICHO**.
@@ -249,6 +250,8 @@
 - [[lunar-spell]] — ritual de amor del hilo rojo en inglés: análisis de 640 ads y 10 ads de testeo (LUNAR)
 
 ## Outputs
+- [2026-12-28 · Nutrilia perros EN: análisis y guiones (EN + ES)](../OUTPUTS/2026-12-28-analisis-y-guiones-nutrilia-perros-EN.md) · ver [[nutrilia-perros-en]]
+- [2026-12-28 · Nutrilia perros EN: título y descripción](../OUTPUTS/2026-12-28-descripcion-ads-nutrilia-perros-EN.md)
 - [2026-12-27 · Musicothérapie FR: título y descripción de los ads](../OUTPUTS/2026-12-27-descripcion-ads-musicotherapie-FR.md)
 - [2026-12-27 · Musicothérapie: análisis de ads](../OUTPUTS/2026-12-27-analisis-ads-musicotherapie.md)
 - [2026-12-21 · Guiones Ondas Cerebrales EN (OC01-OC10 en inglés + ES)](../OUTPUTS/2026-12-21-guiones-ondas-cerebrales-EN.md) · ver [[ondas-cerebrales]]

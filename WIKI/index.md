@@ -218,7 +218,7 @@
 - 🆕 [[barras-premium]] — **Oferta nueva 🇦🇷 Argentina: Barras Premium** (clon de **Gemas Digitales**, `barraspremium.gemasdigitales.com`, $24.900 CLP de $252.920): recetario de 159 páginas con 48 sabores de barras de chocolate "de chocolatería" sin templar, un solo molde y microondas, más 7 bonos para ponerles precio y venderlas. **212 ads activos desde el 1/10 → 2 meses, ~200 en CL, ~200 en MX, ~190 en CO y CERO en Argentina.** Los **162 videos descargados y transcriptos uno por uno**: 83 familias de guion, 6 ángulos escalados (precio ancla 16 ads, calendario 15, insumos 14, pedido de empresa 10, templado 7, la caja 6), **un solo CTA en el 83 % de los videos** y copy modular de diez frases recombinadas. 21 s, 65 palabras, 183 WPM, voz de mujer, sin una sola cara. **Tanda 1 de 6 guiones en voseo entregada el 1/12, esperando corrección.**
 - ✅ [[prep-course-henry]] — Origen del repo: práctica del Prep Course de Henry.
 - [[vidas-pasadas]] — clon argentino del quiz de vida pasada de Astranumerica: 9 pasos, tercer número con candado, AR$ 16.999, cierra con VSL.
-- 🆕 **Vidas Pasadas Francia, renovaciones FR3 (29/12):** 5 guiones de formatos nuevos, sin producir; ver [[vidas-pasadas]] y `OUTPUTS/2026-12-29-renovaciones-vidas-pasadas-FR3.md`. Palabra clave: **FR3**.
+- 🆕 **Vidas Pasadas Francia, renovaciones FR3 (29/12):** primeros 5 de 10 anuncios producidos y en Drive, esperando su visto bueno para los otros 5; ver [[vidas-pasadas]] y `OUTPUTS/2026-12-29-renovaciones-vidas-pasadas-FR3.md`. Palabra clave: **FR3**.
 - 🆕 **Vidas Pasadas en danés, italiano y rumano: 30 ads (29/12).** Réplica de los 10 franceses del 13/12; ver [[vidas-pasadas]]. Guiones: `OUTPUTS/2026-12-29-guiones-vidas-pasadas-FR2-DA-IT-RO.md`; título y descripción: `OUTPUTS/2026-12-29-descripcion-ads-vidas-pasadas-DA-IT-RO.md`. Palabra clave: **FR2 DA IT RO**.
 - 🆕 [[vidas-pasadas-vsl]] — **el VSL de esa oferta, MONTADO.** `VSL-VIDAS-PASADAS.mp4`, **14:28**, 720x1280: guion argentino de 2.963 palabras, voz Orus, avatar **Elías Varela** en **Avatar IV**, 115 imágenes de b-roll, 44 placas y 169 cortes. Faltan los subtítulos, el embed en el quiz y alinear la oferta. Todo en `~/Desktop/Vidas Pasadas/vsl/` — palabra clave: **VIDAS PASADAS**.
 - 🆕 [[vidas-pasadas-en-hu]] — **Vidas Pasadas en inglés (US$ 17,90) y húngaro (5 990 Ft).** Quiz + VSL, mismo molde que el francés; en húngaro Elías = Varga Gábor. Palabra clave: **PAST LIVES**.
@@ -253,7 +253,7 @@
 
 ## Outputs
 
-- [2026-12-29 — Bot de soporte: política (BORRADOR)](../OUTPUTS/2026-12-29-politica-bot-soporte-BORRADOR.md) — casos, devoluciones y topes; falta que Santiago la apruebe.
+- [2026-12-29 — Bot de soporte: política e instalación](../OUTPUTS/2026-12-29-bot-soporte-politica-e-instalacion.md) — probado en seco; falta instalarlo.
 - [2026-12-28 · Nutrilia perros EN: análisis y guiones (EN + ES)](../OUTPUTS/2026-12-28-analisis-y-guiones-nutrilia-perros-EN.md) · ver [[nutrilia-perros-en]]
 - [2026-12-28 · Nutrilia perros EN: título y descripción](../OUTPUTS/2026-12-28-descripcion-ads-nutrilia-perros-EN.md)
 - [2026-12-27 · Musicothérapie FR: título y descripción de los ads](../OUTPUTS/2026-12-27-descripcion-ads-musicotherapie-FR.md)

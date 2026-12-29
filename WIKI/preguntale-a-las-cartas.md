@@ -18,7 +18,7 @@
 ## Tienda en ImpulTienda (29/12/2026)
 - **Tienda:** «🇦🇷 (PC) Preguntale a las Cartas», `preguntale-a-las-cartas.impultienda.ar`, copiada de Retrato del Amor AR. Chat como HTML propio.
 - **App de entrega:** `preguntale-a-las-cartas-app.impultienda.ar`, sin login. La clienta pone nombre, signos y sus 2 preguntas; recibe 10 cartas por pregunta (la primera es la misma que se abrió en el chat), respuesta, lo que puede esperar el año que viene, consejo de la semana y compatibilidad de signos. Con `?p=tercera` abre sólo la tercera pregunta. Código: `app.html` + `lectura.js`; prueba: `prueba_app.py`.
-- **Productos:** principal $17.990 (35.990) y 3 bonos con link a la app; upsells: tercera pregunta $8.990 (17.980), Asistente $23.990, 7 Señales $15.990, Corte de Linaje $16.990.
+- **Productos:** principal $17.990 (35.990) y 3 bonos con link a la app; upsells: tercera pregunta $17.990 (35.990), Asistente $23.990, 7 Señales $15.990, Corte de Linaje $16.990.
 - **Checkout:** banner propio (`tapas.py`), sellos, garantía de 30 días y cabecera propia para cada pospago.
 - **Embudo activo:** tercera pregunta → Asistente → 7 Señales → Corte de Linaje, cada uno con su downsell al 50 %. Demo recorrida rechazando todo.
 - 🔑 En Impul, esperar a que «Guardar» o «Crear área» termine antes de cambiar de página: si no, no se guarda.
@@ -28,7 +28,7 @@
 - **29/12/2026 — Ejemplo de respuesta (idea del socio).** El texto del ejemplo tiene que ser **más sencillo** y el blur tiene que tapar **algo llamativo**, por ejemplo «el año que viene te puede esperar ▒▒▒», con filas tapadas como en los pospagos. Regla: título corto a la vista + dato tapado, y lo tapado tiene que existir en la app. Ahora el ejemplo usa la pregunta que eligió la clienta (`EJ` en `datos.js`).
 
 ## Preguntas abiertas
-- Precio de la tercera pregunta: **$8.990**, propuesto; falta que Santiago lo confirme.
+- (Resuelto 29/12) Precio de la tercera pregunta: **$17.990**, igual que el principal; lo confirmó Santiago. Downsell al 50 %: $8.995.
 - De Santiago: cobro, pixel y dominio.
 - Faltan los anuncios.
 

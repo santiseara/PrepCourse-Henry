@@ -10,6 +10,6 @@ Le numérologue Élias Varela a créé un test de moins de 2 minutes qui, à par
 ✅ La dette restée ouverte, qui revient encore aujourd'hui dans ton argent ou dans ta vie amoureuse
 ✅ Ton nombre karmique, et comment régler cette dette
 
-🎁 Comprend la Carte de tes Vies Antérieures + 3 cadeaux, avec une garantie de 30 jours.
+🎁 Comprend la Carte des Vies Antérieures + 3 cadeaux, avec une garantie de 30 jours.
 
 👉 Fais le test gratuitement en cliquant sur « En savoir plus ».

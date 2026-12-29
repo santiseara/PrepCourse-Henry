@@ -1,3 +1,6 @@
+## 2026-12-29 — Vidas Pasadas Francia: renovaciones FR3
+- Análisis de la campaña francesa por anuncio y de 4 competidores; 5 guiones nuevos (FR + ES). Actualizados `vidas-pasadas.md` e `index.md`. RAW: nada procesado.
+
 ## 2026-12-29 — Vidas Pasadas: tanda FR2 en danés, italiano y rumano
 - 30 ads (10 por idioma) iguales a los franceses del 13/12, con los avatares originales. Actualizado `vidas-pasadas.md` (sección nueva y regla «un solo cuerpo»), guiones, descripción y scripts en OUTPUTS. RAW: nada procesado.
 

@@ -110,6 +110,13 @@ Santiago: *"Necesito que me hagas el quiz de vidas pasadas en español neutro, e
 - Expertos en la descripción: DA Elias Varming, IT Elia Varelli, RO Ilie Vărzaru. Guiones: `OUTPUTS/2026-12-29-guiones-vidas-pasadas-FR2-DA-IT-RO.md`; descripción: `OUTPUTS/2026-12-29-descripcion-ads-vidas-pasadas-DA-IT-RO.md`.
 - Taller: `~/Desktop/Vidas Pasadas/renovaciones/fr2-da-it-ro/.taller/` (scripts copiados en `OUTPUTS/scripts-quiz/vidas-pasadas/ads-fr2-da-it-ro-1229/`).
 
+## 🇫🇷 Renovaciones FR3 (29/12/2026) — guiones escritos, falta producir
+- **Números FR del 13 al 29/12 (312 compras, ROAS 1,76):** V3 podcast 156 compras a 2,03 · Foto 3 «Qui étais-tu» 46 a 2,33 · V1 Élias 11 a 2,16 · ANNEE en off 16 a 1,87. Los ganchos nuevos sobre el mismo cuerpo rindieron menos: QUEST 1,20, PLUPART 1,18, DATE 1,12.
+- **Conclusión:** en francés, el próximo paso es formato nuevo, no más ganchos sobre el podcast.
+- **Competidores directos:** Hint / Selene Arden (`hint.app/past-life`), Lazo del Alma (`ochtendlicht.com`, y en francés `lelekkoteleke.com`), Alma Antigua, Astranumerica (`animal-do-poder`).
+- **Los 5:** calculadora · Élias para escépticos · el familiar con el que chocás · elegí un animal · 2027 año de la Cabra. Guiones: `OUTPUTS/2026-12-29-renovaciones-vidas-pasadas-FR3.md`. Taller: `~/Desktop/Vidas Pasadas/renovaciones/fr3-1229/`.
+- Ya hay otra tanda FR activa en Meta (QUELQUU, DATE NAISSAN, MOITIE, INFORMAT, EAU, JE CROYAIS, VIEILLE, QUI TU): no se pudieron leer sus guiones.
+
 ## Relacionado
 [[circulo-astral]] · [[quizzes-reglas-de-armado]] · [[caza-de-ofertas]] · [[quiz-funnel]]
 

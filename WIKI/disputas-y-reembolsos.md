@@ -68,6 +68,25 @@ Desde el 3/11 está instalada la skill **`disputas`** de Launch Expert ([[skills
 
 **Falta para usarla:** cargar `~/.claude/skills/disputas/.env` con las claves de Whop y de Mercado Pago, y completar su **sección 8** con las carpetas de entrega reales y la política de reembolsos de cada oferta.
 
+## Panel de disputas de Impul Pay (29/12/2026)
+
+Material del mentor: skills `panel-disputas-impulpay` y `bot-soporte-impulpay`, instaladas en `~/.claude/skills/`. (fuente: ~/Downloads/panel-disputas-impulpay.zip y bot-soporte-impulpay.zip)
+
+- **Panel:** `~/Panel-Disputas/panel.html` (los datos quedan fuera del repo). Scripts en `OUTPUTS/scripts-panel-disputas/`.
+- **Actualizarlo** («actualizá el panel de disputas»): `1-whop.js` en la pestaña de Whop → `2-impul.js` y `3-sacar.js` en la de Impul Pay → guardar el resumen en `datos/impul.txt` → `python3 armar.py`. No hay Node en la Mac: por eso no se usan los scripts originales.
+- La página de Impultienda no deja descargar archivos ni hablar con 127.0.0.1: el resumen sale por el portapapeles (guardar y devolver el que tenía Santiago).
+- `payment_refund` viene a veces sin número de pago: los reembolsos se leen sólo de Whop.
+
+**Qué cuenta y qué no:**
+- Contracargo: cuenta en la tasa de disputas y en el VAMP. Reporte de fraude TC40: cuenta sólo en el VAMP. Alerta previa: no entra en ninguna tasa, pero **cobra US$ 29 cada una**.
+- Una disputa cuenta aunque se gane o ya se haya devuelto. Devolver sólo sirve si evita que la persona vaya al banco.
+- Límite de Visa: 1,5 %. Mastercard ECM pide además 100 contracargos en el mes.
+- **El % se dispara cuando se cortan las ventas**: los casos de ventas viejas siguen llegando y el denominador se achica.
+
+**Foto del 29/12:** VAMP 0,57 % · disputas 0,09 % · 77 alertas en 30 días (54 en los últimos 7) · US$ 1.350 en cargos en 30 días. El VAMP llegó a 18,33 % el 6/12, con 13 pagos en la semana y casos viejos de Scented Stones. Scented Stones junta 67 alertas, 26 de los 34 contracargos y 23 de los 50 reclamos.
+
+**Bot de soporte: sin armar.** Falta que Santiago apruebe la política: `OUTPUTS/2026-12-29-politica-bot-soporte-BORRADOR.md`.
+
 ## Fuentes
 - RAW/2026-10-10-wiki-previa/disputas-y-reembolsos.md (página de la wiki previa, actualizada el 2026-09-24)
 - Fuentes originales citadas (todavía no están en este cerebro): clases de la formación y experiencias de la comunidad, agosto–septiembre 2026

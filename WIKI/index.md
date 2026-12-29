@@ -199,7 +199,7 @@
 - ✅ [[tracking-y-atribucion]] — UTMify o Utmiflow, un dashboard por oferta con costos cargados, diagnóstico del pixel, ventas duplicadas.
 - ✅ [[email-y-automatizaciones]] — Recupero de carritos, flujos post-compra, WhatsApp contra email según el mercado.
 - ✅ [[procesadores-de-pago]] — Stripe, Whop, MercadoPago y PayPal: rechazos, disputas, velocidad de cobro y trucos de cada uno.
-- ✅ [[disputas-y-reembolsos]] — Contracargos por debajo de ~1%, términos y condiciones, pelear disputas con Claude Code, revisión de Stripe.
+- ✅ [[disputas-y-reembolsos]] — Contracargos por debajo de ~1%, términos y condiciones, pelear disputas con Claude Code, revisión de Stripe y el **panel de disputas de Impul Pay** (29/12).
 
 ## Herramientas y método
 - ⏳ [[stack-de-herramientas]] — inventario completo, marcado entre lo que está en uso y lo evaluado
@@ -252,6 +252,8 @@
 - [[lunar-spell]] — ritual de amor del hilo rojo en inglés: análisis de 640 ads y 10 ads de testeo (LUNAR)
 
 ## Outputs
+
+- [2026-12-29 — Bot de soporte: política (BORRADOR)](../OUTPUTS/2026-12-29-politica-bot-soporte-BORRADOR.md) — casos, devoluciones y topes; falta que Santiago la apruebe.
 - [2026-12-28 · Nutrilia perros EN: análisis y guiones (EN + ES)](../OUTPUTS/2026-12-28-analisis-y-guiones-nutrilia-perros-EN.md) · ver [[nutrilia-perros-en]]
 - [2026-12-28 · Nutrilia perros EN: título y descripción](../OUTPUTS/2026-12-28-descripcion-ads-nutrilia-perros-EN.md)
 - [2026-12-27 · Musicothérapie FR: título y descripción de los ads](../OUTPUTS/2026-12-27-descripcion-ads-musicotherapie-FR.md)

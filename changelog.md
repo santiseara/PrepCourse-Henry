@@ -1,3 +1,6 @@
+## 2026-12-29 — Panel de disputas de Impul Pay
+- Skills del mentor instaladas (panel y bot de soporte). Panel armado con datos reales de Whop e Impul Pay; bot en borrador de política. Actualizados `disputas-y-reembolsos.md`, `skills-launch-expert.md` e index. RAW: nada procesado.
+
 ## 2026-12-29 — Vidas Pasadas Francia: renovaciones FR3
 - Análisis de la campaña francesa por anuncio y de 4 competidores; 5 guiones nuevos (FR + ES). Actualizados `vidas-pasadas.md` e `index.md`. RAW: nada procesado.
 

@@ -16,6 +16,8 @@ Cada una es el método de Bilbao escrito para que una IA lo siga sin dudar. **Do
 | 06 | `surfing-scale` | **Bot**: surfea el presupuesto de las CBO ±30 % y pide el OK por WhatsApp | "instalá Surfing Scale para mis CBO de X" | [[metodo-v3]] |
 | 07 | `disputas` | Contesta reclamos y contracargos de Whop/Impul Pay y Mercado Pago con la evidencia del panel | "resolvé mis reclamos de Whop y Mercado Pago" | [[disputas-y-reembolsos]] |
 
+**29/12/2026, del mentor:** `panel-disputas-impulpay` (✅ en uso) y `bot-soporte-impulpay` (⏳ falta la política). Detalle en [[disputas-y-reembolsos]].
+
 Las 05 y 06 vienen con el código completo de los bots (Python + instalador de servidor). **Instaladas no significa corriendo:** los bots son un paso aparte que pide token de Meta, servidor y OK explícito (ver abajo).
 
 ## Lo que estas skills agregan a la wiki

@@ -1,6 +1,6 @@
 import subprocess,re,os
 from concurrent.futures import ThreadPoolExecutor as P
-N={'01':'Tape ton prénom et ta date de naissance, et regarde qui tu étais avant cette vie','02':'Tu ne crois pas aux vies antérieures. Très bien','03':'Dans chaque famille, il y a une personne avec qui ça coince. Tu arrives décidée à rester calme','04':'Loup, hibou, aigle. Lequel as-tu regardé en premier','05':"2027 est l'année de la Chèvre de feu. La dernière fois, c'était en 1967"}
+N={'06':"Tu entres quelque part pour la première fois. Et pourtant, tu sais déjà où est l'escalier",'07':"Trois signes que tu n'en es pas à ta première vie. Un, enfant, tu parlais d'un endroit où tu n'étais jamais allée",'08':'Regarde ton jour de naissance. Juste le jour','09':"Regarde bien cette image. Qu'est-ce que tu as vu en premier",'10':"Cette lettre a mis deux cents ans à t'arriver. Si tu lis ces mots, c'est que tu es revenue"}
 FF='/Users/santiagoseara/bin/ffmpeg'
 def I(p,af=''):
     r=subprocess.run([FF,'-hide_banner','-nostats','-i',p,'-vn','-af',af+'ebur128=peak=true','-f','null','-'],capture_output=True,text=True).stderr; return float(re.findall(r'I:\s+(-?[\d.]+) LUFS',r)[-1]),re.findall(r'Peak:\s+(-?[\d.]+)',r)[-1]

@@ -110,14 +110,15 @@ Santiago: *"Necesito que me hagas el quiz de vidas pasadas en español neutro, e
 - Expertos en la descripción: DA Elias Varming, IT Elia Varelli, RO Ilie Vărzaru. Guiones: `OUTPUTS/2026-12-29-guiones-vidas-pasadas-FR2-DA-IT-RO.md`; descripción: `OUTPUTS/2026-12-29-descripcion-ads-vidas-pasadas-DA-IT-RO.md`.
 - Taller: `~/Desktop/Vidas Pasadas/renovaciones/fr2-da-it-ro/.taller/` (scripts copiados en `OUTPUTS/scripts-quiz/vidas-pasadas/ads-fr2-da-it-ro-1229/`).
 
-## 🇫🇷 Renovaciones FR3 (29/12/2026) — primeros 5 producidos y subidos
+## 🇫🇷 Renovaciones FR3 (29/12/2026) — los 10 producidos y subidos
 - **Números FR del 13 al 29/12 (312 compras, ROAS 1,76):** V3 podcast 156 compras a 2,03 · Foto 3 «Qui étais-tu» 46 a 2,33 · V1 Élias 11 a 2,16 · ANNEE en off 16 a 1,87. Los ganchos nuevos sobre el mismo cuerpo rindieron menos: QUEST 1,20, PLUPART 1,18, DATE 1,12.
 - **Conclusión:** en francés, el próximo paso es formato nuevo, no más ganchos sobre el podcast.
 - **Competidores directos:** Hint / Selene Arden (`hint.app/past-life`), Lazo del Alma (`ochtendlicht.com`, y en francés `lelekkoteleke.com`), Alma Antigua, Astranumerica (`animal-do-poder`).
 - **Los 5:** calculadora · Élias para escépticos · el familiar con el que chocás · elegí un animal · 2027 año de la Cabra. Guiones: `OUTPUTS/2026-12-29-renovaciones-vidas-pasadas-FR3.md`. Taller: `~/Desktop/Vidas Pasadas/renovaciones/fr3-1229/`.
-- **Estado:** VP-FR3-01 a 05 en Drive ADS FRANCES y en la carpeta local `anuncios/`. Santiago (29/12): la tanda es de **10**, se hacen **5 primero** y los otros 5 cuando él vea cómo salieron. «Que queden bien, no muy falopas ni simples».
+- **Estado:** VP-FR3-01 a 10 en Drive ADS FRANCES y en la carpeta local `anuncios/`. Tanda completa. De los primeros 5 Santiago dijo «quedaron muy bien»: este estilo queda como referencia.
+- **Los otros 5:** déjà-vu · Élias con tres señales · tu día de nacimiento (sumar las cifras) · imagen doble (rostro grande o mujer del pañuelo) · carta de 200 años escrita a mano. Voces Despina (06, 10), Orus (07) y Leda (08, 09); Élias costó 9 créditos más de HeyGen.
 - **Producción:** voces Orus y Despina (Gemini 3.8 Flash TTS); Élias en HeyGen, cuenta de Damián («VIDAS Elias Varela», misma foto de siempre), 10 créditos en Avatar 6 Estándar 720p. Ilustraciones propias del VSL con movimiento de profundidad (`par.py`), clips de TikTok y gráficas propias sobre el pergamino de la Foto 3. Scripts: `OUTPUTS/scripts-quiz/vidas-pasadas/ads-fr3-1229/`. Descripción: `OUTPUTS/2026-12-29-descripcion-ads-vidas-pasadas-FR.md`.
-- **Aprendido:** clips con marca de agua del autor se descartan y se elige otro; en un fuego superpuesto el borde se difumina con máscara; un efecto de sonido nunca pisa la primera palabra del gancho.
+- **Aprendido:** clips con marca de agua del autor se descartan y se elige otro; en un fuego superpuesto el borde se difumina con máscara; un efecto de sonido nunca pisa la primera palabra del gancho; los números y carteles superpuestos nunca tapan caras (van a la esquina o debajo del subtítulo).
 - Ya hay otra tanda FR activa en Meta (QUELQUU, DATE NAISSAN, MOITIE, INFORMAT, EAU, JE CROYAIS, VIEILLE, QUI TU): no se pudieron leer sus guiones.
 
 ## Relacionado

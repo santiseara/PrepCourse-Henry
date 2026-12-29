@@ -69,3 +69,58 @@ Visual: números 1967 y 2027 grandes, cabra de montaña, fuego y noche. Dato rea
 ```
 2027 es el año de la Cabra de fuego. La última vez fue en 1967. Sesenta años. Y si sumás los dígitos de 2027 te da once: en numerología, el número de la revelación. Así que antes de entrar, hacete una pregunta: ¿qué es lo que no querés volver a vivir? Porque lo que se repite cada año quizás empezó mucho antes que vos. Tocá en «Más información», poné tu fecha de nacimiento y mirá qué traés con vos a 2027. El test es gratis.
 ```
+
+## VP-FR3-06 · Déjà-vu
+Visual: Voz en off; puerta de castillo que se abre, pasillo, lavanda, el desconocido bajo la lluvia.
+
+```
+Tu entres quelque part pour la première fois. Et pourtant, tu sais déjà où est l'escalier. Il y a une odeur que tu reconnais, sans savoir d'où. Une époque qui t'attire, alors que tu ne l'as jamais vécue. Et parfois, un inconnu te regarde, et tu as l'impression de le retrouver. On appelle ça du déjà-vu. Et si c'était un souvenir ? Ta date de naissance donne la première piste. Clique sur « En savoir plus », fais le test gratuit, et découvre d'où ça te vient.
+```
+
+```
+Entrás a un lugar por primera vez. Y sin embargo, ya sabés dónde está la escalera. Hay un olor que reconocés, sin saber de dónde. Una época que te atrae, aunque nunca la viviste. Y a veces un desconocido te mira y sentís que lo estás reencontrando. A eso le dicen déjà-vu. ¿Y si fuera un recuerdo? Tu fecha de nacimiento da la primera pista. Tocá en «Más información», hacé el test gratis y descubrí de dónde te viene.
+```
+
+## VP-FR3-07 · Élias, tres señales
+Visual: El mismo avatar de Élias, con los números 1, 2 y 3 y escenas.
+
+```
+Trois signes que tu n'en es pas à ta première vie. Un : enfant, tu parlais d'un endroit où tu n'étais jamais allée. Deux : tu as une peur que rien n'explique. Ni accident, ni souvenir. Trois : tu rencontres quelqu'un, et en cinq minutes, c'est comme si tu le connaissais depuis toujours. Si tu en as reconnu un, garde-le en tête. Si tu en as reconnu deux, calcule ton nombre karmique. Il suffit de ta date de naissance. Clique sur « En savoir plus ». Le test est gratuit, et il prend moins de deux minutes.
+```
+
+```
+Tres señales de que esta no es tu primera vida. Uno: de chica, hablabas de un lugar donde nunca habías estado. Dos: tenés un miedo que nada explica. Ni accidente, ni recuerdo. Tres: conocés a alguien y en cinco minutos es como si lo conocieras de toda la vida. Si reconociste una, tenela en cuenta. Si reconociste dos, calculá tu número kármico. Alcanza con tu fecha de nacimiento. Tocá en «Más información». El test es gratis y lleva menos de dos minutos.
+```
+
+## VP-FR3-08 · Tu día de nacimiento
+Visual: Pergamino: 23 = 2 + 3 = 5; después los tres grupos de números.
+
+```
+Regarde ton jour de naissance. Juste le jour. Additionne les chiffres, jusqu'à n'en garder qu'un. Un, quatre ou huit : tu es venue bâtir. Et tu finis toujours par porter le travail des autres. Deux, six ou neuf : tu es venue prendre soin. Tout le monde t'appelle, et toi, tu n'appelles personne. Trois, cinq ou sept : tu es venue chercher. Dès que tout est en place, quelque chose te pousse à partir. Et ça, c'est seulement le jour. Avec la date entière, on trouve ton nombre karmique : ce que tu as laissé ouvert avant cette vie. Clique sur « En savoir plus » et fais le test. C'est gratuit.
+```
+
+```
+Mirá tu día de nacimiento. Solo el día. Sumá las cifras hasta que quede una sola. Uno, cuatro u ocho: viniste a construir. Y siempre terminás cargando el trabajo de los demás. Dos, seis o nueve: viniste a cuidar. Todos te llaman, y vos no llamás a nadie. Tres, cinco o siete: viniste a buscar. Apenas todo está en su lugar, algo te empuja a irte. Y eso es solo el día. Con la fecha entera se encuentra tu número kármico: lo que dejaste abierto antes de esta vida. Tocá en «Más información» y hacé el test. Es gratis.
+```
+
+## VP-FR3-09 · Imagen doble
+Visual: La ilustración del rostro grande con la mujer del pañuelo; la cámara va a cada una.
+
+```
+Regarde bien cette image. Qu'est-ce que tu as vu en premier ? Le grand visage ? Tu avances, et tu évites de parler de ce qui fait mal. La femme au foulard ? Tu portes une histoire plus ancienne que toi, et tu le sens depuis longtemps. Les deux en même temps ? Alors, quelque chose en toi fait déjà le lien. Et toi, qui était là avant toi ? Pour le savoir, il faut ta date de naissance. Clique sur « En savoir plus » et fais le test. C'est gratuit, et ça prend moins de deux minutes.
+```
+
+```
+Mirá bien esta imagen. ¿Qué viste primero? ¿El rostro grande? Seguís adelante y evitás hablar de lo que duele. ¿La mujer del pañuelo? Cargás una historia más vieja que vos, y lo sentís hace mucho. ¿Las dos al mismo tiempo? Entonces algo en vos ya está haciendo el vínculo. ¿Y vos, quién estaba antes que vos? Para saberlo hace falta tu fecha de nacimiento. Tocá en «Más información» y hacé el test. Es gratis y lleva menos de dos minutos.
+```
+
+## VP-FR3-10 · La carta
+Visual: Sello de lacre y carta que se escribe a mano al ritmo de la voz.
+
+```
+Cette lettre a mis deux cents ans à t'arriver. Si tu lis ces mots, c'est que tu es revenue. Tu as un autre visage, et un autre nom. Mais tu as gardé la même peur de demander, et la même habitude de tout donner. J'ai laissé une chose sans la finir. Ne la porte pas à ma place. Cherche mon nom. Et si celle que tu étais avant pouvait t'écrire, qu'est-ce qu'elle te dirait ? Commence par savoir qui elle était. Clique sur « En savoir plus », entre ta date de naissance, et fais le test. C'est gratuit.
+```
+
+```
+Esta carta tardó doscientos años en llegarte. Si leés estas palabras, es que volviste. Tenés otra cara y otro nombre. Pero conservaste el mismo miedo a pedir y la misma costumbre de darlo todo. Dejé una cosa sin terminar. No la cargues en mi lugar. Buscá mi nombre. Y si la que eras antes pudiera escribirte, ¿qué te diría? Empezá por saber quién era. Tocá en «Más información», poné tu fecha de nacimiento y hacé el test. Es gratis.
+```

@@ -2,7 +2,7 @@
 import sys,json,re,subprocess,numpy as np,difflib,unicodedata,os
 from scipy.io import wavfile
 SR=48000; FF='/Users/santiagoseara/bin/ffmpeg'
-KV={'01':1.0,'02':1.06,'03':1.08,'04':1.06,'05':1.06}
+KV={'06':1.06,'07':1.06,'08':1.06,'09':1.06,'10':1.03,'01':1.0,'02':1.06,'03':1.08,'04':1.06,'05':1.06}
 def load(p,k=1):
     r=subprocess.run([FF,'-v','error','-i',p,'-af',f'atempo={k},highpass=f=60','-ac','1','-ar',str(SR),'-f','f32le','-'],capture_output=True); return np.frombuffer(r.stdout,np.float32).copy()
 q={x[0]:x[2] for x in json.load(open('voz/cola.json'))}

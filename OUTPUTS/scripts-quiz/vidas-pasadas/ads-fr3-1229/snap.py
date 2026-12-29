@@ -1,7 +1,8 @@
 import json,re,numpy as np
 from scipy.io import wavfile
 cola={x[0][-2:]:x[2] for x in json.load(open('voz/cola.json'))}
-for v in('01','02','03','04','05'):
+import sys
+for v in sys.argv[1:]:
     J=json.load(open(f'gfx/{v}.json')); sr,y=wavfile.read(f'wav/{v}.wav'); h=sr//100; e=np.array([np.sqrt((y[i:i+h]**2).mean()) for i in range(0,len(y)-h,h)]); q=e<.012; S=[];i=0
     while i<len(q):
         j=i

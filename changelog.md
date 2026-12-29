@@ -1,6 +1,9 @@
 ## 2026-12-29 — Vidas Pasadas Francia: tanda FR3 completa (10 de 10)
 - VP-FR3-06 a 10 terminados y en Drive ADS FRANCES. Guiones FR + ES, scripts, `vidas-pasadas.md` e index actualizados. RAW: nada procesado.
 
+## 2026-12-29 — Preguntale a las Cartas AR: embudo tipo chat
+- Creada `WIKI/preguntale-a-las-cartas.md`: análisis de astrolog.live, chat y pospago de la tercera pregunta. Código en `OUTPUTS/scripts-quiz/preguntale-cartas-ar/`. RAW: nada procesado.
+
 ## 2026-12-29 — Vidas Pasadas Francia: 5 anuncios FR3 producidos
 - VP-FR3-01 a 05 terminados y en Drive ADS FRANCES; faltan los otros 5 de la tanda (a pedido). Descripción FR, scripts y `vidas-pasadas.md` actualizados. RAW: nada procesado.
 

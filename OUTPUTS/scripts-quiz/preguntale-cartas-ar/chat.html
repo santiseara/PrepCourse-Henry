@@ -1,0 +1,172 @@
+<!DOCTYPE html>
+<html lang="es-AR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>Preguntale a las Cartas | Marta Ríos</title>
+<meta name="description" content="Contale a Marta qué te está pasando y mirá qué dicen las cartas sobre tu relación.">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap">
+<style>
+*{box-sizing:border-box;margin:0}[hidden]{display:none!important}
+:root{--v:#6d2fd6;--v2:#9a5cff;--tx:#241a38;--su:#6b6280;--bu:#f1edfc;--li:#ddd2f6;--oro:#c9993f}
+html{background:#0d0a24}
+body{font:500 16px/1.5 'Plus Jakarta Sans',system-ui,sans-serif;color:var(--tx);-webkit-font-smoothing:antialiased;min-height:100dvh;background:radial-gradient(900px 600px at 85% -10%,#3b2a9a66,#0000 60%),radial-gradient(800px 600px at -10% 50%,#5b1e8a44,#0000 60%),#0d0a24}
+button,input,select{font:inherit;color:inherit}button{cursor:pointer;-webkit-tap-highlight-color:transparent}
+:focus-visible{outline:3px solid #b99bff;outline-offset:2px}
+#app{max-width:470px;margin:0 auto;min-height:100dvh;background:linear-gradient(200deg,#f7f0ff,#fdfcff 32%);display:flex;flex-direction:column}
+header{position:sticky;top:0;z-index:9;background:#fffffff5;backdrop-filter:blur(8px)}
+.who{display:flex;align-items:center;gap:12px;padding:11px 16px}
+.av{position:relative;flex:none;width:48px;height:48px;border-radius:50%;padding:2px;background:linear-gradient(135deg,var(--v),#e6b55b)}
+.av img{width:100%;height:100%;border-radius:50%;display:block;object-fit:cover;border:2px solid #fff}
+.av i{position:absolute;right:0;bottom:1px;width:12px;height:12px;border-radius:50%;background:#1fb85a;border:2px solid #fff}
+.who b{display:block;font-weight:800;font-size:17px;line-height:1.25}.who small{color:#128a41;font-size:13px;font-weight:600}
+.who em{margin-left:auto;font-style:normal;font-size:12.5px;color:var(--su);font-weight:600;text-align:right;line-height:1.3}
+.bar{height:4px;background:#ece6f8}.bar i{display:block;height:100%;width:4%;background:linear-gradient(90deg,var(--v),var(--v2));border-radius:0 4px 4px 0;transition:width .5s}
+#chat{flex:1;padding:18px 16px 28px;display:flex;flex-direction:column;gap:10px}
+.m{max-width:86%;background:var(--bu);border-radius:20px 20px 20px 5px;padding:12px 16px;align-self:flex-start;animation:in .32s both;overflow-wrap:anywhere}
+.m b{font-weight:800}.y{align-self:flex-end;max-width:86%;color:#fff;background:linear-gradient(135deg,var(--v),#8646ee);border-radius:20px 20px 5px 20px;padding:11px 16px;font-weight:600;animation:in .25s both;overflow-wrap:anywhere}
+@keyframes in{from{opacity:0;transform:translateY(8px)}to{opacity:1;transform:none}}
+.ty{display:flex;gap:6px;padding:16px 18px}.ty i{width:8px;height:8px;border-radius:50%;background:#b3a2dd;animation:pt 1.1s infinite}.ty i:nth-child(2){animation-delay:.15s}.ty i:nth-child(3){animation-delay:.3s}
+@keyframes pt{0%,60%,100%{transform:none;opacity:.5}30%{transform:translateY(-5px);opacity:1}}
+.ops{display:flex;flex-direction:column;align-items:flex-end;gap:9px;margin-top:4px;animation:in .35s both}
+.ops button{background:#fff;border:1.6px solid var(--v);color:#5a21bd;border-radius:24px;padding:11px 18px;min-height:46px;font-weight:700;text-align:right;line-height:1.35;transition:.15s}
+.ops button:hover,.ops button:active{background:var(--v);color:#fff}.ops .sec{border-style:dashed;border-color:#b9aed0;color:var(--su)}
+.box{background:#fff;border:1.5px solid var(--li);border-radius:20px;padding:16px;display:grid;gap:12px;animation:in .35s both;box-shadow:0 10px 30px #4a208a12}
+.box label{font-size:14px;font-weight:700;display:grid;gap:6px}
+.box input,.box select{width:100%;min-width:0;min-height:52px;border:1.5px solid #cfc3ea;border-radius:14px;background:#fdfcff;padding:10px 14px;font-size:16px;font-weight:600}
+.box select{appearance:none;-webkit-appearance:none;padding:10px 24px 10px 11px;background:#fdfcff url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 12 8'%3E%3Cpath d='M1 1l5 5 5-5' fill='none' stroke='%236d2fd6' stroke-width='2'/%3E%3C/svg%3E") no-repeat right 9px center/10px}
+.fe{display:grid;grid-template-columns:3.4fr 5.4fr 4.2fr;gap:8px}
+.go{border:0;color:#fff;background:linear-gradient(135deg,var(--v),#8f50f5);border-radius:16px;min-height:54px;padding:12px 16px;font-weight:800;font-size:17px;width:100%;box-shadow:0 8px 20px #6d2fd640}.go:active{transform:translateY(1px)}
+.er{color:#b42318;font-size:14px;font-weight:600}.er:empty{display:none}
+/* tirada */
+.mesa{border-radius:24px;padding:20px 14px 18px;background:radial-gradient(120% 90% at 50% 0,#4b2580,#1d1038 75%);color:#fff;text-align:center;animation:in .4s both;box-shadow:0 14px 34px #1d103855}
+.mesa h2{font-size:13px;letter-spacing:.14em;text-transform:uppercase;color:#f0cd86;font-weight:800}.mesa .qq{font-size:18px;font-weight:700;margin:6px 6px 16px;line-height:1.35;text-wrap:balance}
+.fila{display:grid;grid-template-columns:repeat(3,1fr);gap:10px}
+.ca{perspective:900px;aspect-ratio:500/862}.ca>div{position:relative;width:100%;height:100%;transform-style:preserve-3d;transition:transform .9s cubic-bezier(.4,0,.2,1)}.ca.ab>div{transform:rotateY(180deg)}
+.ca span{position:absolute;inset:0;border-radius:10px;overflow:hidden;backface-visibility:hidden;-webkit-backface-visibility:hidden;box-shadow:0 6px 18px #0008}
+.ca .fr{transform:rotateY(180deg);border:2px solid #f0cd86;background:#f5ecd8}.ca img{width:100%;height:100%;object-fit:cover;display:block}
+.ca .do{border:2px solid #c9993f;background:repeating-linear-gradient(45deg,#f0cd8622 0 1px,#0000 1px 9px),repeating-linear-gradient(-45deg,#f0cd8622 0 1px,#0000 1px 9px),radial-gradient(circle at 50% 50%,#6b3aa8,#2a1450)}
+.ca .do:before{content:"";position:absolute;inset:6px;border:1px solid #f0cd8699;border-radius:6px}
+.ca .do svg{position:absolute;left:50%;top:50%;width:46%;transform:translate(-50%,-50%)}
+.mez .ca{animation:mz .55s ease-in-out infinite alternate}.mez .ca:nth-child(1){--x:112%}.mez .ca:nth-child(2){--x:0%;animation-delay:.1s}.mez .ca:nth-child(3){--x:-112%}
+@keyframes mz{to{transform:translateX(var(--x)) rotate(4deg)}}
+.pie{display:grid;grid-template-columns:repeat(3,1fr);gap:10px;margin-top:9px;font-size:13px;font-weight:700;line-height:1.25;min-height:33px}.pie span:nth-child(n+2){color:#c9b6ea}
+/* oferta */
+.gs{display:grid;gap:12px;animation:in .4s both;margin-top:4px}
+.g{position:relative;text-align:left;background:#fff;border:2px solid var(--li);border-radius:20px;padding:15px 48px 15px 15px;display:grid;grid-template-columns:44px 1fr;gap:4px 12px;width:100%;transition:.18s}
+.g .em{grid-row:span 2;width:44px;height:44px;border-radius:13px;background:var(--bu);display:grid;place-items:center;font-size:22px}
+.g strong{font-weight:800;font-size:16.5px;line-height:1.3}.g ul{list-style:none;padding:0;font-size:14px;line-height:1.45;color:var(--su)}.g li:before{content:"✓ ";color:var(--v);font-weight:800}
+.g:after{content:"";position:absolute;right:15px;top:17px;width:24px;height:24px;border-radius:50%;border:2px solid #bfb0e2}
+.g.on{border-color:var(--v);background:#faf6ff;box-shadow:0 10px 26px #6d2fd626}.g.on:after{content:"✓";background:var(--v);border-color:var(--v);color:#fff;font-weight:800;font-size:14px;display:grid;place-items:center}
+.of{background:#fff;border:2px solid var(--v);border-radius:24px;overflow:hidden;box-shadow:0 18px 44px #4a208a26;margin-top:6px;animation:in .4s both}
+.of .ta{background:linear-gradient(135deg,#5a21bd,#8f50f5);color:#fff;text-align:center;font-weight:800;padding:12px;font-size:16px}
+.of .in{padding:18px}.of ol{list-style:none;padding:0;display:grid;gap:9px}
+.of ol li{background:var(--bu);border-radius:14px;padding:11px 13px;font-weight:700;line-height:1.35}.of ol small{display:block;font-size:12px;font-weight:800;color:var(--v);letter-spacing:.05em;text-transform:uppercase}.of ol li.re{background:#fff5dd}.of ol li.re small{color:#8a5c00}
+.of ul{list-style:none;padding:0;margin:15px 0;display:grid;gap:8px;font-size:15px}.of ul li{padding-left:25px;position:relative}.of ul li:before{content:"✓";position:absolute;left:2px;color:var(--v);font-weight:800}
+.pr{text-align:center;border-top:1.5px dashed var(--li);padding-top:15px;margin-bottom:14px}.pr s{color:var(--su);font-size:16px}.pr u{text-decoration:none;background:#dcf7e5;color:#0d6b33;font-size:13px;font-weight:800;border-radius:20px;padding:4px 10px;margin-left:8px}
+.pr b{display:block;font-size:42px;font-weight:800;line-height:1.15;letter-spacing:-.02em;font-variant-numeric:lining-nums}.pr small{color:var(--su);font-size:14px;font-weight:600}
+.cta{display:flex;align-items:center;justify-content:center;text-decoration:none;font-size:18px;min-height:60px}
+.tr{display:flex;flex-wrap:wrap;justify-content:center;gap:4px 14px;margin-top:13px;font-size:13px;color:var(--su);font-weight:600}
+.ej{background:#fffaf0;border:1.5px solid #ecd9ad;border-radius:20px;padding:17px;animation:in .4s both}.ej small{font-size:12px;font-weight:800;color:#8a5c00;letter-spacing:.05em;text-transform:uppercase}.ej h3{font-size:17px;font-weight:800;margin:4px 0 8px}.ej p{font-size:15px;margin-top:8px}.ej .bl{filter:blur(4.5px);user-select:none}
+footer{padding:18px 22px 30px;font-size:12px;line-height:1.55;color:#746b88;text-align:center}
+@media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}}
+</style>
+</head>
+<body>
+<div id="app">
+<header><div class="who"><span class="av"><img src="{{IMG:marta}}" alt="Marta Ríos"><i></i></span><div><b>Marta Ríos</b><small id="est">En línea</small></div><em>Tarotista<br>100 % confidencial</em></div><div class="bar"><i id="bar"></i></div></header>
+<main id="chat" aria-live="polite"></main>
+<footer>Conversación guiada con respuestas automáticas. La lectura de tarot es contenido de entretenimiento y reflexión personal: no reemplaza la consulta con un profesional. Producto digital.</footer>
+</div>
+<script>
+(function(){
+/* CONFIG: lo único que se toca */
+var CFG={PRECIO:17990,TACHADO:35990,OFF:'50% OFF',GARANTIA:'30 días',CHECKOUT:'/checkout',PRUEBA:false};
+/*DATOS*/
+var IMG=/*IMGS*/{};
+var RAP=/[?&]rapido/.test(location.search)?.04:1;
+var C=document.getElementById('chat'),D={},hoy=new Date();
+function el(t,c,h){var e=document.createElement(t);if(c)e.className=c;if(h!=null)e.innerHTML=h;return e}
+function w(ms){return new Promise(function(r){setTimeout(r,ms*RAP)})}
+function pesos(n){return '$'+String(n).replace(/\B(?=(\d{3})+(?!\d))/g,'.')}
+function pone(e,arriba){C.appendChild(e);var H=document.querySelector('header').offsetHeight,r=e.getBoundingClientRect(),alto=innerHeight-H;
+ var y=(arriba||r.height>alto-30)?scrollY+r.top-H-14:scrollY+r.bottom-innerHeight+24;if(y>scrollY)scrollTo({top:y,behavior:RAP<1?'auto':'smooth'});return e}
+function prog(p){document.getElementById('bar').style.width=p+'%'}
+function est(s){document.getElementById('est').textContent=s}
+async function di(s){est('escribiendo…');var t=pone(el('div','m ty','<i></i><i></i><i></i>'));await w(Math.min(2100,650+s.length*9));t.remove();est('En línea');pone(el('div','m',rico(s)));await w(260)}
+function yo(s){var e=el('div','y');e.textContent=s;pone(e)}
+function elige(l){return new Promise(function(ok){var b=el('div','ops');l.forEach(function(o){var x=el('button',o.sec?'sec':'');x.type='button';x.textContent=o.t;x.onclick=function(){b.remove();yo(o.t);ok(o)};b.appendChild(x)});pone(b)})}
+function mayus(s){s=s.trim().replace(/\s+/g,' ');return s.charAt(0).toUpperCase()+s.slice(1)}
+function escribe(lbl,ph,err,btn){return new Promise(function(ok){var f=el('form','box');f.noValidate=true;f.innerHTML='<label><span></span><input type="text" maxlength="40" autocomplete="off" enterkeyhint="send"></label><p class="er" role="alert"></p><button class="go"></button>';
+ f.querySelector('span').textContent=lbl;var i=f.querySelector('input');i.placeholder=ph;f.querySelector('button').textContent=btn||'Enviar';
+ f.onsubmit=function(e){e.preventDefault();if(i.value.trim().length<2){f.querySelector('.er').textContent=err;i.focus();return}f.remove();var v=mayus(i.value);yo(v);ok(v)};pone(f);if(matchMedia('(hover:hover)').matches)i.focus({preventScroll:true})})}
+var MES='Enero Febrero Marzo Abril Mayo Junio Julio Agosto Septiembre Octubre Noviembre Diciembre'.split(' ');
+function campos(){var y=hoy.getFullYear(),a='<option value="">Año</option>',d='<option value="">Día</option>',m='<option value="">Mes</option>',i;for(i=1;i<32;i++)d+='<option>'+i+'</option>';for(i=0;i<12;i++)m+='<option value="'+(i+1)+'">'+MES[i]+'</option>';for(i=y-18;i>y-95;i--)a+='<option>'+i+'</option>';
+ return '<div class="fe"><select aria-label="Día">'+d+'</select><select aria-label="Mes">'+m+'</select><select aria-label="Año">'+a+'</select></div>'}
+function lee(f){var s=f.querySelectorAll('select'),d=+s[0].value,m=+s[1].value,a=+s[2].value;if(!d||!m||!a)return null;var x=new Date(a,m-1,d);return x.getDate()==d?{d:d,m:m,a:a}:null}
+function fecha(x){return x.d+' de '+MES[x.m-1].toLowerCase()+' de '+x.a}
+var SG=[['Capricornio','♑',19],['Acuario','♒',18],['Piscis','♓',20],['Aries','♈',19],['Tauro','♉',20],['Géminis','♊',20],['Cáncer','♋',22],['Leo','♌',22],['Virgo','♍',22],['Libra','♎',22],['Escorpio','♏',21],['Sagitario','♐',21]];
+function signo(x){var s=SG[x.m-1];return x.d<=s[2]?s:SG[x.m%12]}
+var EL={Aries:'fuego',Leo:'fuego',Sagitario:'fuego',Tauro:'tierra',Virgo:'tierra',Capricornio:'tierra','Géminis':'aire',Libra:'aire',Acuario:'aire','Cáncer':'agua',Escorpio:'agua',Piscis:'agua'};
+var PAR={'fuego-fuego':'Se encienden rápido, para lo lindo y para la pelea.','fuego-tierra':'Uno arranca y el otro lo piensa. Ahí está la chispa, y también el roce.','aire-fuego':'El aire aviva el fuego: entre ustedes no hay indiferencia.','agua-fuego':'Mucha intensidad: uno estalla y el otro se guarda.','tierra-tierra':'Construyen lento y firme, pero a los dos les cuesta decir lo que duele.','aire-tierra':'Uno necesita certezas y el otro necesita aire.','agua-tierra':'Se cuidan bien, aunque a veces se callan de más.','aire-aire':'Hablan de todo, menos de lo que sienten.','agua-aire':'Uno lo piensa y el otro lo siente. Se malentienden fácil.','agua-agua':'Se entienden sin hablar. Y se lastiman igual de hondo.'};
+function par(a,b){var k=[EL[a],EL[b]];return PAR[k.join('-')]||PAR[k.reverse().join('-')]}
+function pideFecha(){return new Promise(function(ok){var f=el('form','box','<label>Tu fecha de nacimiento</label>'+campos()+'<p class="er" role="alert"></p><button class="go">Confirmar</button>');f.onsubmit=function(e){e.preventDefault();var x=lee(f);if(!x){f.querySelector('.er').textContent='Elegí un día, un mes y un año válidos.';return}f.remove();yo(fecha(x));ok(x)};pone(f)})}
+function pideOtro(){return new Promise(function(ok){var f=el('form','box','<label>¿Cómo se llama?<input type="text" maxlength="40" autocomplete="off" placeholder="Ej.: Martín"></label><label>Su fecha de nacimiento</label>'+campos()+'<p class="er" role="alert"></p><button class="go">Confirmar</button>');f.noValidate=true;f.onsubmit=function(e){e.preventDefault();var n=f.querySelector('input').value,x=lee(f),r=f.querySelector('.er');if(n.trim().length<2){r.textContent='Escribí su nombre.';return}if(!x){r.textContent='Elegí un día, un mes y un año válidos.';return}f.remove();n=mayus(n);yo(n+', '+fecha(x));ok({n:n,f:x})};pone(f)})}
+var DORSO='<svg viewBox="0 0 60 60" fill="none" stroke="#f0cd86" stroke-width="1.6"><circle cx="30" cy="30" r="11"/><circle cx="30" cy="30" r="17" stroke-dasharray="2 4"/><path d="M30 4v7M30 49v7M4 30h7M49 30h7M12 12l5 5M43 43l5 5M48 12l-5 5M17 43l-5 5"/><path d="M34 23a8 8 0 1 0 0 14 9 9 0 0 1 0-14Z" fill="#f0cd86" stroke="none"/></svg>';
+function carta(src,n){return '<div class="ca"><div><span class="do">'+DORSO+'</span><span class="fr">'+(src?'<img src="'+src+'" alt="Carta de tarot: '+n+'">':'')+'</span></div></div>'}
+var ST=[{t:'Estoy en pareja',k:'p',r:'Gracias por contarme. Eso cambia cómo leo las cartas. ✨'},{t:'Estoy casada',k:'p',r:'Gracias por contarme. Eso cambia cómo leo las cartas. ✨'},{t:'Me estoy separando',k:'s',r:'Te entiendo… una separación da vuelta todo. 🤍 En esos momentos la tirada suele hablar claro, porque está todo a flor de piel.'},{t:'Estoy sola',k:'o',r:'Bien. Entonces miramos lo que quedó atrás y también lo que viene. ✨'},{t:'Es complicado…',k:'s',r:'«Complicado»… esa palabra ya dice bastante. 🔮 Vamos a ver qué está pasando de verdad.'}];
+var POOL={p:['siente','otra','durar','seguir'],s:['siente','ex','otra','seguir'],o:['nuevo','siente','ex','seguir']};
+function fb(a,b,c){try{if(window.fbq)fbq(a,b,c)}catch(e){}}
+
+async function charla(){
+ prog(5);await w(400);
+ await di('¡Hola! 👋 Soy **Marta Ríos**. Tiro las cartas y te ayudo a ver **qué está pasando de verdad en tu relación**.');
+ await di('Contame, ¿cuál de estas preguntas te anda dando vueltas?');prog(12);
+ D.q=(await elige(['ex','siente','durar','otra','nuevo','seguir'].map(function(k){return {t:Q[k].t,k:k}}))).k;prog(24);
+ await di('Buena pregunta para las cartas 💜 ¿Cómo te llamás?');
+ D.n=await escribe('Tu nombre','Escribí tu nombre','Escribí tu nombre para seguir.');prog(36);
+ await di('Un gusto, **'+D.n+'**. ¿Y cómo estás hoy?');
+ var s=await elige(ST);D.s=s.k;D.st=s.t;prog(48);await di(s.r);
+ await di('Para que la tirada sea tuya, necesito tu **fecha de nacimiento**. Con eso saco tu signo. 🌙');
+ D.f=await pideFecha();var g=signo(D.f);D.g=g[0];prog(60);
+ await di('**'+g[0]+'** '+g[1]+', signo de '+EL[g[0]]+'. Ya lo anoté. ¿Y en qué **ciudad** naciste?');
+ D.c=await escribe('Tu ciudad','Ej.: Rosario','Escribí tu ciudad para seguir.');prog(72);
+ if(D.q!='nuevo'){
+  await di('En una relación se mezclan dos energías. Si me das **los datos de esa persona**, miro también cómo se llevan sus signos.');
+  var o=await elige([{t:'Sí, agrego sus datos',k:1},{t:'Prefiero saltearlo',k:0,sec:1}]);
+  if(o.k){D.o=await pideOtro();var g2=signo(D.o.f);D.o.g=g2[0];await di('**'+g[0]+' con '+g2[0]+'**: '+EL[g[0]]+' y '+EL[g2[0]]+'. '+par(g[0],g2[0])+' Lo tengo en cuenta en tu tirada.')}
+  else await di('Está perfecto. Las cartas igual tienen mucho para decir. ✨');
+ }
+ prog(84);
+ await di('Gracias, '+D.n+'. Ahora mezclo las cartas pensando en vos… 🔮');
+ await tirada();oferta();
+}
+async function tirada(){
+ var q=Q[D.q],m=el('section','mesa','<h2>Tu tirada</h2><p class="qq"></p><div class="fila mez">'+carta(IMG[q.i],q.c)+carta()+carta()+'</div><div class="pie"><span></span><span></span><span></span></div>');
+ m.querySelector('.qq').textContent='«'+q.t+'»';est('mezclando las cartas…');pone(m,1);await w(3000);
+ m.querySelector('.fila').classList.remove('mez');await w(700);m.querySelector('.ca').classList.add('ab');await w(1000);
+ var p=m.querySelectorAll('.pie span');p[0].textContent=q.c;p[1].textContent=p[2].textContent='🔒 Tapada';est('En línea');prog(92);await w(900);
+ await di(q.h);
+ fb('track','Lead',{content_name:'Preguntale a las Cartas'});
+}
+async function oferta(){
+ await di(D.n+', te abro la respuesta completa. Y como la mesa ya está servida, **te regalo una segunda pregunta**. 🎁 Tocá la que más te sirva:');
+ var ops=POOL[D.s].filter(function(k){return k!=D.q}).slice(0,3),b=el('div','gs');b.setAttribute('role','radiogroup');b.setAttribute('aria-label','Tu pregunta de regalo');
+ var of=el('section','of','<div class="ta">Tu lectura completa: 2 preguntas</div><div class="in"><ol><li><small>Tu pregunta</small><span></span></li><li class="re"><small>🎁 De regalo</small><span></span></li></ol><ul><li>Tirada de 10 cartas para cada pregunta</li><li>Respuesta escrita, clara y con tu nombre</li><li>Un consejo concreto para esta semana</li><li><b>Bonus:</b> '+(D.q=='nuevo'?'tu signo en el amor':'compatibilidad de tu signo con el suyo')+'</li></ul><div class="pr"><s>'+pesos(CFG.TACHADO)+'</s><u>'+CFG.OFF+'</u><b>'+pesos(CFG.PRECIO)+'</b><small>Un solo pago por las 2 preguntas</small></div><a class="go cta">Quiero mis respuestas</a><div class="tr"><span>🔒 Pago seguro</span><span>📩 Te llega al mail, al instante</span><span>↩️ Garantía de '+CFG.GARANTIA+'</span></div></div>');
+ function marca(k){D.r=k;b.querySelectorAll('.g').forEach(function(x){var s=x.dataset.k==k;x.classList.toggle('on',s);x.setAttribute('aria-checked',s)});of.querySelector('.re span').textContent=Q[k].t;D.x=ops.filter(function(j){return j!=k});guarda()}
+ ops.forEach(function(k){var x=el('button','g','<span class="em">'+Q[k].e+'</span><strong>'+Q[k].t+'</strong><ul><li>'+Q[k].f.join('</li><li>')+'</li></ul>');x.type='button';x.dataset.k=k;x.setAttribute('role','radio');x.onclick=function(){var p=!of.isConnected;marca(k);if(p){sigue()}};b.appendChild(x)});
+ of.querySelector('ol span').textContent=Q[D.q].t;pone(b);
+ var ya=0;async function sigue(){if(ya)return;ya=1;prog(100);await w(250);pone(of,1);
+  await w(500);C.appendChild(el('div','m','Mirá un pedacito de cómo respondo 👇'));
+  C.appendChild(el('section','ej','<small>Ejemplo de respuesta</small><h3>«¿Qué siente de verdad por mí?»</h3><p>La carta del centro es el Ermitaño: se mete para adentro y no avisa. Lo que ves es silencio, pero callarse no es lo mismo que no sentir.</p><p>Al lado cae el Seis de Copas, la carta de los recuerdos. Vuelve seguido a un momento de ustedes dos.</p><p class="bl" aria-hidden="true">Y la que cierra la tirada muestra qué necesita para animarse a hablar con vos esta vez.</p>'))}
+ of.querySelector('.cta').href=destino();
+ of.querySelector('.cta').onclick=function(e){guarda();if(CFG.PRUEBA){e.preventDefault();location.href=CFG.CHECKOUT+'#'+encodeURIComponent(JSON.stringify({n:D.n,x:D.x}))}};
+}
+function guarda(){try{localStorage.setItem('plc',JSON.stringify({n:D.n,q:D.q,r:D.r,x:D.x}))}catch(e){}}
+function destino(){var u=location.search.replace(/^\?/,'').split('&').filter(function(p){return /^(utm_|fbclid|gclid|ttclid)/i.test(p)}).join('&');return CFG.CHECKOUT+(u?'?'+u:'')}
+charla();
+})();
+</script>
+</body>
+</html>

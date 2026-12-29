@@ -68,8 +68,8 @@ header{position:sticky;top:0;z-index:9;background:#fffffff5;backdrop-filter:blur
 .pr b{display:block;font-size:42px;font-weight:800;line-height:1.15;letter-spacing:-.02em;font-variant-numeric:lining-nums}.pr small{color:var(--su);font-size:14px;font-weight:600}
 .cta{display:flex;align-items:center;justify-content:center;text-decoration:none;font-size:18px;min-height:60px}
 .tr{display:flex;flex-wrap:wrap;justify-content:center;gap:4px 14px;margin-top:13px;font-size:13px;color:var(--su);font-weight:600}
-.ej{background:#fffaf0;border:1.5px solid #ecd9ad;border-radius:20px;padding:17px;animation:in .4s both}.ej small{font-size:12px;font-weight:800;color:#8a5c00;letter-spacing:.05em;text-transform:uppercase}.ej h3{font-size:17px;font-weight:800;margin:4px 0 8px}.ej p{font-size:15px;margin-top:8px}.ej .bl{filter:blur(4.5px);user-select:none}
-footer{padding:18px 22px 30px;font-size:12px;line-height:1.55;color:#746b88;text-align:center}
+.ej{background:radial-gradient(120% 90% at 50% 0,#4b2580,#1d1038 75%);color:#fff;border-radius:22px;padding:20px 17px;animation:in .4s both;box-shadow:0 14px 34px #1d103855}.ej small{font-size:12px;font-weight:800;color:#f0cd86;letter-spacing:.06em;text-transform:uppercase}.ej h3{font-size:19px;font-weight:800;line-height:1.3;margin:4px 0 8px}.ej p{font-size:16.5px;line-height:1.45}
+.ta2{display:grid;gap:9px;margin:15px 0 14px}.ta2 div{background:#ffffff14;border:1px solid #f0cd8655;border-radius:14px;padding:12px 14px}.ta2 b{display:block;font-size:16px;font-weight:800;color:#f0cd86;margin-bottom:3px}.ta2 .bl{display:block;font-size:16.5px;font-weight:700;line-height:1.4;filter:blur(5px);user-select:none;-webkit-user-select:none}.ej .ca2{text-align:center;font-size:15px;font-weight:700;color:#e3d6fa}.sr{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%)}
 @media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}}
 </style>
 </head>
@@ -77,7 +77,6 @@ footer{padding:18px 22px 30px;font-size:12px;line-height:1.55;color:#746b88;text
 <div id="app">
 <header><div class="who"><span class="av"><img src="{{IMG:marta}}" alt="Marta Ríos"><i></i></span><div><b>Marta Ríos</b><small id="est">En línea</small></div><em>Tarotista<br>100 % confidencial</em></div><div class="bar"><i id="bar"></i></div></header>
 <main id="chat" aria-live="polite"></main>
-<footer>Conversación guiada con respuestas automáticas. La lectura de tarot es contenido de entretenimiento y reflexión personal: no reemplaza la consulta con un profesional. Producto digital.</footer>
 </div>
 <script>
 (function(){
@@ -159,7 +158,8 @@ async function oferta(){
  of.querySelector('ol span').textContent=Q[D.q].t;pone(b);
  var ya=0;async function sigue(){if(ya)return;ya=1;prog(100);await w(250);pone(of,1);
   await w(500);C.appendChild(el('div','m','Mirá un pedacito de cómo respondo 👇'));
-  C.appendChild(el('section','ej','<small>Ejemplo de respuesta</small><h3>«¿Qué siente de verdad por mí?»</h3><p>La carta del centro es el Ermitaño: se mete para adentro y no avisa. Lo que ves es silencio, pero callarse no es lo mismo que no sentir.</p><p>Al lado cae el Seis de Copas, la carta de los recuerdos. Vuelve seguido a un momento de ustedes dos.</p><p class="bl" aria-hidden="true">Y la que cierra la tirada muestra qué necesita para animarse a hablar con vos esta vez.</p>'))}
+  var j=EJ[D.q],bl=function(t){return '<span class="bl" aria-hidden="true">'+t+'</span><span class="sr">(tapado)</span>'};
+  C.appendChild(el('section','ej','<small>Ejemplo de respuesta</small><h3>«'+Q[D.q].t+'»</h3><p>'+j[0]+'</p><div class="ta2"><div><b>En '+ANIO+' te puede esperar</b>'+bl(j[1])+'</div><div><b>'+j[2]+'</b>'+bl(j[3])+'</div><div><b>Esta semana te conviene</b>'+bl(j[4])+'</div></div><p class="ca2">🔒 En tu lectura lo ves completo.</p>'))}
  of.querySelector('.cta').href=destino();
  of.querySelector('.cta').onclick=function(e){guarda();if(CFG.PRUEBA){e.preventDefault();location.href=CFG.CHECKOUT+'#'+encodeURIComponent(JSON.stringify({n:D.n,x:D.x}))}};
 }

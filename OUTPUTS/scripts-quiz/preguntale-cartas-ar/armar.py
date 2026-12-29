@@ -18,3 +18,7 @@ def w(n,t): open(O+n,'w',encoding='utf-8').write(t); print(n,len(t.encode())//10
 w('para-la-tienda/chat-preguntale-a-las-cartas-AR.html',q); w('para-la-tienda/pospago-1-tercera-pregunta-AR.html',p)
 w('1-VER-embudo.html',rep(q,("CHECKOUT:'/checkout',PRUEBA:false","CHECKOUT:'2-VER-pospago.html',PRUEBA:true")))
 w('2-VER-pospago.html','<!DOCTYPE html><html lang="es-AR"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Pospago: tercera pregunta</title><style>body{margin:0;background:#0d0a24}</style></head><body>'+rep(p,('{price}','$8.990'),('/*PRUEBA*/false','true'))+'</body></html>')
+import glob
+IA=json.dumps({os.path.basename(f)[10:-4]:uri(Image.open(f),190,70) for f in sorted(glob.glob(D+'cartas/*.jpg'))})
+app=rep(R('app.html'),('{{IMG:marta}}',uri(Image.open(D+'../retrato-amor/sitio/i/w/marta-mesa.webp').crop((85,15,415,345)),180,84)),('/*DATOS*/',R('datos.js')),('/*LECTURA*/',R('lectura.js')),('/*IMGS*/{}',IA)); assert '{{' not in app
+w('para-la-tienda/app-de-entrega-AR.html',app)

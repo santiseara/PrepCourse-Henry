@@ -20,3 +20,13 @@ seguir:{t:'¿Lo sigo esperando o suelto?',e:'⏳',c:'El Colgado',i:'colgado',
  f:['Qué ganás y qué perdés si esperás','La señal para saber cuándo soltar']}
 };
 function rico(s){return s.replace(/&/g,'&amp;').replace(/</g,'&lt;').replace(/\*\*(.+?)\*\*/g,'<b>$1</b>')}
+/* año del que habla la lectura: desde julio, el que viene */
+var ANIO=(function(){var h=new Date();return h.getFullYear()+(h.getMonth()>5?1:0)})();
+/* ejemplo de respuesta del chat: [frase a la vista, tapado del año, título 2, tapado 2, tapado de la semana] */
+var EJ={
+ex:['Esa historia todavía no se cerró. Algo quedó sin decir.','un acercamiento, si antes hablan de lo que pasó','Lo que no te está diciendo','que todavía piensa en la última charla','no escribirle de noche y esperar tres días'],
+siente:['Le pasan cosas con vos. Lo que le falta es animarse.','una charla donde por fin lo dice de frente','Lo que no te está diciendo','que tiene miedo de que le digas que no','hacerle una sola pregunta, cara a cara'],
+durar:['Hay cariño de los dos lados. Y hay algo que se repite.','una decisión importante que toman juntos','Lo que no te está diciendo','que hay algo que le molesta y se lo guarda','una noche sin teléfonos y una charla corta'],
+otra:['Tu intuición no apareció de la nada. Hay algo sin hablar.','una verdad que aparece sin que la busques','Lo que no te está diciendo','que hace semanas esquiva una conversación','decirle lo que sentís antes de revisar nada'],
+nuevo:['Se está moviendo algo nuevo. Pero primero hay que hacerle lugar.','un encuentro con alguien que ya te cruzaste','Lo que todavía te ata','una comparación que hacés sin darte cuenta','decir que sí a esa salida que venís pateando'],
+seguir:['Esta espera ya te está mostrando algo.','dejar de esperar, y no como te imaginás','Lo que no te está diciendo','que sabe que lo estás esperando','ponerte una fecha y no contársela a nadie']};

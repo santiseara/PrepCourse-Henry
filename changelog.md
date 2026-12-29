@@ -1,3 +1,6 @@
+## 2026-12-29 — Preguntale a las Cartas AR: tienda, app de entrega y embudo
+- Tienda publicada con checkout, 8 páginas de pospago y app de entrega; ejemplo de respuesta rehecho con el blur que pidió el socio. `WIKI/preguntale-a-las-cartas.md` e index actualizados. RAW: nada procesado.
+
 ## 2026-12-29 — Vidas Pasadas Francia: tanda FR3 completa (10 de 10)
 - VP-FR3-06 a 10 terminados y en Drive ADS FRANCES. Guiones FR + ES, scripts, `vidas-pasadas.md` e index actualizados. RAW: nada procesado.
 

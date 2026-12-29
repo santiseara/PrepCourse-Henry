@@ -1,3 +1,6 @@
+## 2026-12-29 — Vidas Pasadas: tanda FR2 en danés, italiano y rumano
+- 30 ads (10 por idioma) iguales a los franceses del 13/12, con los avatares originales. Actualizado `vidas-pasadas.md` (sección nueva y regla «un solo cuerpo»), guiones, descripción y scripts en OUTPUTS. RAW: nada procesado.
+
 ## 2026-12-28 — Nutrilia perros en inglés: 10 ads
 - Réplica en inglés de 10 ads de Nutrilia.oficial: análisis, guiones EN + ES, descripción y videos NP01-NP10 en Drive. WIKI `nutrilia-perros-en.md` (nueva) e index. RAW: nada procesado.
 

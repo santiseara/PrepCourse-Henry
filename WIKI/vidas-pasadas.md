@@ -97,6 +97,19 @@ Santiago: *"Necesito que me hagas el quiz de vidas pasadas en español neutro, e
 - **B-roll de TikTok:** la búsqueda de tikwm está bloqueada por Cloudflare; los ids se sacan de las páginas `tiktok.com/tag/<tag>` en su Chrome (muteadas). Tags que sirvieron: `wolfaesthetic`, `owlaesthetic`, `sandtimer`, `foggyforest`, `rainywindow`, `candlesaesthetic`. **No sirven:** `hourglass` (fitness), `vintagephotos` y `journalingaesthetic` (tutoriales con texto), `starrynight` (perfumes), `eagles` (fútbol americano). Descartar planos con luma media < 38 (velas casi negras).
 - HeyGen agrega 0,80 s de aire al principio del audio subido (medido por correlación en los 3).
 
+## 🇩🇰🇮🇹🇷🇴 Tanda FR2 en danés, italiano y rumano (29/12/2026)
+- **Pedido:** los 10 videos franceses del 13/12 (VP-FR2-A1…A5 y B1…B5) **exactamente iguales**, para testear otros países. Sólo cambia el idioma. Palabra clave: **FR2 DA IT RO**.
+- **Avatares:** los tres personajes del original argentino (señora del podcast, entrevistador y noticiera) recreados con un cuadro limpio del video, en la cuenta de HeyGen de Damián: «VIDAS Senora podcast», «VIDAS Entrevistador podcast», «VIDAS Noticiera». ⛔ Regla de Santiago: nunca avatares nuevos ni distintos.
+- **Costo:** 134 créditos los 30 videos (Avatar 6 Estándar 720p). El truco: **un solo render por personaje e idioma** con todos los ganchos y el cuerpo separados por 0,7 s, y después se corta. Entrevistador y noticiera van con los tres idiomas en un mismo audio.
+- ⛔ **Regla de Santiago (29/12): si varios videos sólo cambian el gancho, el cuerpo se hace UNA vez** (en HeyGen y también en el armado) y se le pega a cada gancho: `rapido.py`. 6 videos en ~1 min contra ~30 s cada uno.
+- **Estructura:** A1, A3, A5 y B1–B5 = 8 ganchos + un mismo cuerpo; A2 y A4 = voz en off con guion propio. Nombres: DA 08–17, RO 08–17, IT 01–10.
+- **HeyGen agrega 0,8 s fijos adelante** (medido igual al principio y al final en los 5 renders).
+- **Voces** (AI Studio web, 3.8 Flash TTS): señora Vindemiatrix, entrevistador Orus, noticiera Leda. El audio completo queda en `<audio src="data:…">` recién cuando termina de sonar.
+- **B-roll:** el de los videos franceses, con el subtítulo viejo borrado (`limpiar.py`). Subtítulo original = **Arial Black**, amarillo la palabra que suena, 60 % de la altura.
+- **Whisper:** no pasarle el guion como `initial_prompt` al alinear: en frases que se repiten bajó la cobertura a 14 %.
+- Expertos en la descripción: DA Elias Varming, IT Elia Varelli, RO Ilie Vărzaru. Guiones: `OUTPUTS/2026-12-29-guiones-vidas-pasadas-FR2-DA-IT-RO.md`; descripción: `OUTPUTS/2026-12-29-descripcion-ads-vidas-pasadas-DA-IT-RO.md`.
+- Taller: `~/Desktop/Vidas Pasadas/renovaciones/fr2-da-it-ro/.taller/` (scripts copiados en `OUTPUTS/scripts-quiz/vidas-pasadas/ads-fr2-da-it-ro-1229/`).
+
 ## Relacionado
 [[circulo-astral]] · [[quizzes-reglas-de-armado]] · [[caza-de-ofertas]] · [[quiz-funnel]]
 

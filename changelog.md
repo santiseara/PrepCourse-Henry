@@ -1,3 +1,6 @@
+## 2026-12-30 — Caza francés, húngaro e inglés: 6 ofertas
+- Creado `OUTPUTS/2026-12-30-caza-fr-hu-en.md` con sus links y scripts; `WIKI/caza-de-ofertas.md` e index actualizados. RAW: nada procesado.
+
 ## 2026-12-29 — Preguntale a las Cartas AR: tienda, app de entrega y embudo
 - Tienda publicada con checkout, 8 páginas de pospago y app de entrega; ejemplo de respuesta rehecho con el blur que pidió el socio. `WIKI/preguntale-a-las-cartas.md` e index actualizados. RAW: nada procesado.
 

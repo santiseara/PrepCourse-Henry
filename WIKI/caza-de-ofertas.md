@@ -993,3 +993,9 @@ Resultado: `OUTPUTS/2026-12-08-caza-argentina-diez-ofertas.md`.
 - Se mandaron PowerBooks (IL, 160), Canto de San Miguel (FR, 110), Salvá tu Matrimonio (HU, 34), Aprende en Casa (HU, 46 entre dos VSL) y tres sin contar que pidió mirar él: Biblia Etíope, fichas de enfermería y detectives. (fuente: OUTPUTS/2026-12-23-caza-hungria-francia-israel-parcial.md)
 - **Huellas que rindieron:** HU `letölthető` (360), `PDF` (440), `egyszeri fizetés` (339), `bónusz` (380); IL `תשלום חד פעמי` (257), `PDF` (320).
 - El freno de la Biblioteca llegó después de ~160 consultas en serie.
+
+## 2026-12-30 · Francés, húngaro e inglés: 6 ofertas
+- Pasaron The Silent Reconnection Map, The Lost Prayer, The Guardian y Japanese Blueprint (EN), The Tesla Tone (FR) y Az Inzulin-Csend (HU). (fuente: OUTPUTS/2026-12-30-caza-fr-hu-en.md)
+- **Huellas que rindieron:** EN `ancient prayer` (Lost Prayer y The Guardian), `attachment style` (Silent Reconnection), `japanese method`; FR `glande pinéale` (Tesla Tone); HU `azonnali hozzáférés` y `bónusz` (Inzulin-Csend).
+- **Contar siempre la página antes de descartar:** The Silent Reconnection Map mostraba 4 anuncios en la búsqueda y tenía 98.
+- **Freno:** llegó a las ~117 búsquedas y aflojó en cerca de una hora. Scripts en `OUTPUTS/caza-fr-hu-en-2026-12-30/` (`vigilar.sh` prueba y retoma solo).

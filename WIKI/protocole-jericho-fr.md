@@ -13,10 +13,12 @@
 
 ## Estado (30/12/2026)
 - Hecho: guion, voz, landing, 8 productos en PDF, checkout, app con 9 videos en francés, embudo **Activo**. Demo recorrida por la rama «sí» y por la rama «no».
-- **VSL terminado:** `vsl/protocole-jericho-vsl-FR.mp4`, 27:00, 720p, sin avatar hablando. **30/12, Santiago: «no necesitás HeyGen, era todo blurreo».** En los 6 momentos del avatar van tomas de Henri callado e imágenes, así no hay labios en otro idioma.
+- **VSL terminado:** `vsl/protocole-jericho-vsl-FR.mp4`, 27:00, 720p, sin avatar hablando. **30/12, Santiago: «no necesitás HeyGen, era todo blurreo».** Henri no aparece en el video: en los momentos del avatar van brolls con movimiento.
 - De Santiago: subir el VSL a Panda y pasar el embed (la landing muestra «La vidéo arrive»), cobro, pixel y dominio.
 
 ## Aprendizajes
+- ⛔ **30/12, Santiago: el experto no aparece sentado sin hablar.** Si no habla a cámara, no aparece. En su lugar, **brolls copados con movimiento**, nunca una placa ni una imagen quieta.
+- Los brolls de TikTok ya bajados sirven para otras ofertas: `~/Desktop/Vidas Pasadas/renovaciones/fr3-1229/.taller/tk/v/` (recortar a 16:9). El 30/12 tikwm pedía verificación anti-bots.
 - ⛔ **Pasar un VSL propio a otro idioma = misma base con los subtítulos borrados + voz y subtítulos nuevos.** No renderizar avatar en HeyGen salvo que lo pida.
 - **30/12, pedido de Santiago: fijarse que los subtítulos viejos estén borrados, como en el inglés.** Se mide toma por toma con `restos.py`. Quedaba una rayita en 2 tomas (planos 337 y 340), ya borrada.
 - ⛔ **Al pasar un VSL a otro idioma, partir del `clips.json` FINAL del original, no de `plan.py`.** En el inglés, 31 tomas se habían recortado o cambiado a mano después (bandera argentina, mate, cúpula) y el plan no lo sabía: en el francés volvieron a aparecer. El mapa sale de comparar `clips_antes.json` con `clips.json`.

@@ -12,7 +12,10 @@
 
 ## Criterio aplicado
 - «Pagué y no me llegó» sin insulto: se responde, no se borra; puede ser un comprador real.
-- Pedidos de reembolso: no se borran ni se contestan; se le avisan a Santiago.
+- (30/12, Santiago) «Pagué y no me llegó»: pedir el mail de la compra por privado, buscarlo en Impultienda, reenviar el producto y avisarle «ahí te lo reenvié». No hacer nada más.
+- (30/12, Santiago) Quejas por compras extra: son los pospagos; el comentario se elimina.
+- Medios de pago: fuera de Argentina, sólo tarjeta. Si la persona es argentina, transferencia o Mercado Pago (no aclararlo a los de afuera).
+- Precio del Retrato en Argentina: $16.999.
 - Una respuesta por persona, con texto variado y 7 a 12 s entre una y otra.
 
 ## Detalles / notas

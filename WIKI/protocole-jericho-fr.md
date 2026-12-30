@@ -9,6 +9,7 @@
 - **App de entrega:** `le-protocole-jericho-app` · https://le-protocole-jericho-app.impultienda.ar
 - **Archivos:** `~/Desktop/protocole-jericho-fr/` (producto, landing, vsl, `.taller`). Guion: [OUTPUTS](../OUTPUTS/2026-12-30-guion-vsl-protocole-jericho-FR.md).
 - **VSL:** 27:00. El botón aparece en el segundo **1302** («Voici le Protocole Jéricho»).
+- **Descripción de ads:** [OUTPUTS](../OUTPUTS/2026-12-30-descripcion-ads-protocole-jericho-FR.md) (30/12, traducida de la inglesa).
 - Sin anuncios: Santiago pidió sólo VSL y página.
 
 ## Estado (30/12/2026)

@@ -1,3 +1,6 @@
+## 2026-12-30 — Le Protocole Jéricho FR: descripción de ads
+- Título y descripción en francés en OUTPUTS; WIKI e index actualizados. RAW: nada procesado.
+
 ## 2026-12-30 — Le Secret de l’Insuline FR: pospagos activos
 - 8 ebooks controlados, embudo activo y 4 páginas corregidas según lo que trae cada libro. RAW: nada procesado.
 

@@ -1,0 +1,1928 @@
+[
+{
+"id": "001",
+"sp": "cardio",
+"t": "De første 10 minutter med brystsmerter",
+"s": "Før du kender årsagen: udeluk det, der slår ihjel",
+"sev": "max",
+"k": [
+[
+"10 min",
+"til at tolke første EKG"
+],
+[
+"5 dræbere",
+"AMI, aorta, LE, PTX, øsofagus"
+],
+[
+"HEART ≤ 3",
+"lav risiko ved negativ troponin"
+]
+],
+"ask": [
+"12-aflednings-EKG på < 10 min; tillæg V7-V9 og V3R-V4R hvis inferiort eller uklart",
+"Højsensitiv troponin til tiden 0 og 1-3 timer",
+"Røntgen af thorax, BT på begge arme",
+"Hæmatologi, kreatinin, elektrolytter, glukose",
+"Bedside ekko hvis ustabil"
+],
+"pearl": "Ét normalt EKG udelukker intet: gentag hvert 15.-30. min, så længe smerterne varer.",
+"steps": [
+{
+"h": "Monitor og i.v.-adgang",
+"d": [
+"Ilt kun ved SpO₂ < 90 %"
+],
+"n": "Defibrillator ved sengen."
+},
+{
+"h": "AKS sandsynligt, dissektion usandsynlig",
+"d": [
+"ASA · 162-325 mg tygget"
+],
+"n": "Undlad kun ved ægte allergi eller større blødning."
+},
+{
+"h": "Iskæmiske smerter, SBT ≥ 100",
+"d": [
+"Nitroglycerin · 0,4 mg sublingualt"
+],
+"n": "Hver 5. min, op til 3 doser."
+},
+{
+"h": "Vedvarende smerter",
+"d": [
+"Morfin · 2-4 mg langsomt i.v."
+],
+"n": "Gentag hver 5.-15. min. Kan forsinke optagelsen af P2Y12-hæmmere p.o."
+},
+{
+"h": "ST-elevation?",
+"d": [],
+"n": "Gå til STEMI-kortet; vent ikke på troponin."
+}
+],
+"warn": [
+"Nitrat ved højresidigt infarkt, eller med sildenafil eller vardenafil < 24 timer, tadalafil < 48 timer: svær hypotension",
+"At antikoagulere flængende smerter med udstråling til ryggen, før dissektion er udelukket",
+"Lindring af nitroglycerin eller antacida udelukker ikke AKS",
+"At udskrive på én tidlig troponin"
+],
+"call": [
+"ST-elevation, shock eller refraktære smerter → kardiolog og KAG nu",
+"Mistanke om dissektion → CT-angiografi og kirurg"
+],
+"out": [
+"Andet EKG sammenlignet med det første",
+"Seriel troponin taget",
+"HEART-score noteret",
+"Værdier og smerter revurderet"
+],
+"kw": [
+"brystsmerter",
+"angina",
+"trykken for brystet",
+"troponin",
+"HEART-score",
+"AKS"
+],
+"ref": "AHA/ACC 2021 Chest Pain, ESC 2023 ACS",
+"ecg": [
+[
+"ST-elevation",
+"stemi"
+],
+[
+"ST-depression",
+"stdep"
+],
+[
+"Normalt: gentag det",
+"normal"
+]
+]
+},
+{
+"id": "002",
+"sp": "cardio",
+"t": "STEMI",
+"s": "Vedvarende ST-elevation med iskæmiske symptomer",
+"sev": "max",
+"k": [
+[
+"≤ 90 min",
+"første kontakt til PCI"
+],
+[
+"≤ 120 min",
+"ved overflytning til PCI"
+],
+[
+"< 30 min",
+"til trombolyse, hvis PCI er forsinket"
+]
+],
+"ask": [
+"12-aflednings-EKG; V4R, V7-V9 hvis inferiort",
+"Troponin: vent ikke på den",
+"Hæmatologi, kreatinin, koagulation",
+"Kontraindikationer mod trombolyse, debuttidspunkt"
+],
+"pearl": "Posteriort infarkt: kun ST-depression i V1-V3. Optag V7-V9.",
+"steps": [
+{
+"h": "Trombocythæmmer nu",
+"d": [
+"ASA · 162-325 mg tygget"
+],
+"n": "Derefter 75-100 mg dagligt."
+},
+{
+"h": "PCI mulig i tide",
+"d": [
+"Ticagrelor · 180 mg p.o., eller prasugrel · 60 mg p.o.",
+"Heparin · 70-100 IE/kg i.v. bolus"
+],
+"n": "Eller clopidogrel 600 mg p.o. Ingen prasugrel efter apopleksi eller TCI."
+},
+{
+"h": "PCI > 120 min og debut < 12 timer: trombolyse",
+"d": [
+"Tenecteplase · i.v. bolus over 5 s"
+],
+"n": "< 60 kg 30 mg · 60-69 kg 35 mg · 70-79 kg 40 mg · 80-89 kg 45 mg · ≥ 90 kg 50 mg. Halv dosis fra 75 år. Eller streptokinase 1,5 mio. IE i.v. over 30-60 min."
+},
+{
+"h": "Sammen med trombolyse",
+"d": [
+"Clopidogrel · 300 mg p.o.",
+"Enoxaparin · 30 mg i.v., derefter 1 mg/kg s.c. hver 12. time"
+],
+"n": "Første 2 s.c.-doser maks. 100 mg. Alder ≥ 75: clopidogrel 75 mg, ingen enoxaparin i.v., 0,75 mg/kg s.c. (første 2 maks. 75 mg). CrCl < 30: s.c.-dosis hver 24. time."
+},
+{
+"h": "Statin",
+"d": [
+"Atorvastatin · 80 mg p.o."
+]
+}
+],
+"warn": [
+"At udsætte reperfusion for troponin",
+"Nitrat ved højresidigt infarkt eller SBT < 90",
+"Trombolyse ved aktiv blødning, mulig dissektion, enhver tidligere intrakraniel blødning eller iskæmisk apopleksi < 3 måneder (ESC: 6)",
+"Betablokker i.v. ved hjertesvigt eller shock"
+],
+"call": [
+"Alle STEMI → KAG",
+"Efter trombolyse → overflyt; ST-fald < 50 % efter 60-90 min → rescue-PCI"
+],
+"out": [
+"EKG 60-90 min efter trombolyse",
+"Tidspunkter noteret",
+"Pads påsat",
+"Tjek for blødning"
+],
+"kw": [
+"blodprop i hjertet",
+"myokardieinfarkt",
+"ST-elevation",
+"trombolyse",
+"PCI"
+],
+"ref": "ACC/AHA 2025 ACS, ESC 2023 ACS",
+"ecg": [
+[
+"ST-elevation",
+"stemi"
+],
+[
+"Posteriort: V1-V3",
+"stdep"
+]
+]
+},
+{
+"id": "003",
+"sp": "cardio",
+"t": "NSTEMI og ustabil angina",
+"s": "Iskæmiske smerter uden vedvarende ST-elevation",
+"sev": "high",
+"k": [
+[
+"< 2 timer",
+"KAG ved meget høj risiko"
+],
+[
+"< 24 timer",
+"KAG ved høj risiko"
+],
+[
+"0 og 1-3 timer",
+"seriel hs-troponin"
+]
+],
+"ask": [
+"12-aflednings-EKG, gentag ved smerter",
+"Højsensitiv troponin til tiden 0 og 1-3 timer",
+"Kreatinin, hæmatologi, K⁺, glukose",
+"Ekko: vægbevægelse og LV-funktion"
+],
+"pearl": "ST-depression i ≥ 6 afledninger plus ST-elevation i aVR tyder på hovedstamme- eller flerkarssygdom.",
+"steps": [
+{
+"h": "Acetylsalicylsyre",
+"d": [
+"ASA · 162-325 mg tygget"
+],
+"n": "Derefter 75-100 mg dagligt."
+},
+{
+"h": "Antikoagulér: vælg ét",
+"d": [
+"Enoxaparin · 1 mg/kg s.c. hver 12. time",
+"Fondaparinux · 2,5 mg s.c. dagligt",
+"Heparin · 60 IE/kg i.v. (maks. 4000), derefter 12 IE/kg/h (maks. 1000/h)"
+],
+"n": "CrCl < 30: enoxaparin hver 24. time; ingen fondaparinux under 20 (ESC) eller 30 (amerikansk produktresumé)."
+},
+{
+"h": "Anden trombocythæmmer",
+"d": [
+"Ticagrelor · 180 mg p.o., eller clopidogrel · 300-600 mg p.o."
+],
+"n": "Aftal tidspunkt med kardiolog ved tidlig KAG. Prasugrel først, når anatomien er kendt."
+},
+{
+"h": "Fortsatte smerter",
+"d": [
+"Nitroglycerin · 10 mcg/min i.v."
+],
+"n": "50 mg i 250 ml glukose 5 % (200 mcg/ml): 3 ml/h. Øg 5-10 mcg/min hver 5. min, maks. 200 mcg/min; hold SBT ≥ 100."
+},
+{
+"h": "Ingen hjertesvigt, shock eller blok",
+"d": [
+"Metoprololtartrat · 25 mg p.o.",
+"Atorvastatin · 80 mg p.o."
+]
+}
+],
+"warn": [
+"To antikoagulantia, eller skift mellem heparin og enoxaparin",
+"Trombolyse uden ST-elevation: kontraindiceret",
+"At overse sepsis, LE, anæmi eller takyarytmi bag troponinen"
+],
+"call": [
+"Refraktære smerter, shock, akut hjertesvigt, VT/VF → KAG < 2 timer",
+"Dynamiske ST-ændringer eller bekræftet NSTEMI → kardiolog, < 24 timer"
+],
+"out": [
+"Smertefri",
+"EKG gentaget uden smerter",
+"Nyredosis tjekket",
+"Blødningsrisiko noteret"
+],
+"kw": [
+"NSTEMI",
+"ustabil angina",
+"ST-depression",
+"troponin",
+"AKS"
+],
+"ref": "ACC/AHA 2025 ACS, ESC 2023 ACS",
+"ecg": [
+[
+"ST-depression",
+"stdep"
+]
+]
+},
+{
+"id": "004",
+"sp": "cardio",
+"t": "Højresidigt infarkt",
+"s": "Inferiort STEMI med hypotension og rene lunger",
+"sev": "max",
+"k": [
+[
+"V4R",
+"ST-elevation ≥ 1 mm"
+],
+[
+"Rene lunger",
+"med halsvenestase"
+],
+[
+"Ingen nitrat",
+"preload-afhængig"
+]
+],
+"ask": [
+"Højresidigt EKG (V3R-V4R) ved ethvert inferiort STEMI",
+"Bedside ekko: dilateret, hypokinetisk RV; udeluk tamponade",
+"Troponin, K⁺, Mg²⁺, kreatinin, laktat"
+],
+"pearl": "Større ST-elevation i III end i II peger på højre koronararterie og RV-involvering.",
+"steps": [
+{
+"h": "Reperfundér: det er behandlingen",
+"d": [
+"ASA · 162-325 mg tygget"
+],
+"n": "Primær PCI, eller trombolyse hvis PCI > 120 min. Samme lægemidler som ved STEMI."
+},
+{
+"h": "Hypotensiv, uden stase",
+"d": [
+"NaCl 0,9 % · 250 ml i.v. over 10 min"
+],
+"n": "Gentag kun en eller to gange, hvis BT bedres. Stop ved tiltagende halsvenestase eller RV-dilatation."
+},
+{
+"h": "Fortsat hypotensiv",
+"d": [
+"Noradrenalin · 0,05-0,1 mcg/kg/min i.v."
+],
+"n": "8 mg i 250 ml glukose 5 % (32 mcg/ml). Titrér til MAP ≥ 65."
+},
+{
+"h": "Vedvarende lavt output",
+"d": [
+"Dobutamin · 2,5 mcg/kg/min i.v."
+],
+"n": "250 mg i 250 ml glukose 5 % (1 mg/ml). Op til 10-20 mcg/kg/min."
+},
+{
+"h": "Bradykardi",
+"d": [
+"Atropin · 1 mg i.v."
+],
+"n": "Hver 3.-5. min, maks. 3 mg. Ingen respons → pacing, helst med AV-synkroni."
+}
+],
+"warn": [
+"Nitroglycerin, morfin eller diuretika kan udløse kollaps",
+"Litervis af NaCl: overfyldt RV komprimerer LV",
+"Betablokker ved hypotension eller AV-blok",
+"Høj PEEP: øger RV-afterload"
+],
+"call": [
+"Alle → KAG nu",
+"Shock trods ét vasoaktivt middel → intensiv og center med mekanisk støtte"
+],
+"out": [
+"V4R optaget",
+"BT efter hver bolus",
+"Rytme: AV-blok eller AFLI?",
+"Diurese og laktat"
+],
+"kw": [
+"inferiort infarkt",
+"RV-infarkt",
+"hypotension",
+"V4R",
+"halsvenestase"
+],
+"ref": "ACC/AHA 2025 ACS, ESC 2023 ACS",
+"ecg": [
+[
+"Inferior ST-elevation",
+"stemi"
+],
+[
+"Ofte med AV-blok",
+"avb3"
+]
+]
+},
+{
+"id": "005",
+"sp": "cardio",
+"t": "Akut aortadissektion",
+"s": "Pludselige stærke bryst- eller rygsmerter, puls- eller BT-forskel",
+"sev": "max",
+"k": [
+[
+"Puls < 60",
+"første mål"
+],
+[
+"SBT 100-120",
+"andet mål"
+],
+[
+"Type A",
+"operation nu"
+]
+],
+"ask": [
+"CT-angiografi af hele aorta, helst EKG-gated",
+"BT på begge arme, pulse, neurologisk undersøgelse",
+"Bedside ekko: ekssudat, aortainsufficiens, flap",
+"EKG, troponin, kreatinin, laktat, forlig"
+],
+"pearl": "Betablokker først, vasodilatator derefter. Omvendt rækkefølge øger shear stress i aorta.",
+"steps": [
+{
+"h": "Behandl smerterne",
+"d": [
+"Fentanyl · 50-100 mcg langsomt i.v."
+],
+"n": "Gentag hver 5.-10. min. Eller morfin 2-4 mg i.v."
+},
+{
+"h": "Sænk pulsen først",
+"d": [
+"Esmolol · 500 mcg/kg i.v. over 1 min, derefter 50 mcg/kg/min",
+"eller Labetalol · 20 mg i.v. over 2 min"
+],
+"n": "Esmolol 10 mg/ml, op til 200-300 mcg/kg/min. Labetalol: 40-80 mg hver 10. min, maks. 300 mg. Haves ingen af dem: metoprolol 5 mg i.v. over 2 min, op til 3 doser."
+},
+{
+"h": "Puls < 60, men SBT > 120",
+"d": [
+"Nicardipin · 5 mg/h i.v."
+],
+"n": "25 mg i 250 ml (0,1 mg/ml). Øg 2,5 mg/h hver 5.-15. min, maks. 15 mg/h. Alternativ: nitroprussid 0,25-0,5 mcg/kg/min."
+},
+{
+"h": "Hypotensiv?",
+"d": [
+"Balanceret krystalloid · 250-500 ml i.v.",
+"Blod ved ruptur"
+],
+"n": "Tamponade, ruptur, insufficiens: operationen kan ikke vente."
+}
+],
+"warn": [
+"Trombocythæmmer, heparin eller trombolyse for et formodet infarkt",
+"Vasodilatator uden frekvenskontrol",
+"Normalt røntgen af thorax udelukker det ikke",
+"At måle BT kun på armen med det laveste tryk"
+],
+"call": [
+"Type A → hjertekirurg straks, overflyt uden forsinkelse",
+"Type B med iskæmi, ruptur eller refraktære smerter → karkirurg"
+],
+"out": [
+"Puls og SBT i mål på armen med højest tryk",
+"Smerter kontrolleret",
+"Pulse og neurologi revurderet",
+"Blod forligt"
+],
+"kw": [
+"flængende smerter",
+"rygsmerter",
+"pulsforskel",
+"aorta",
+"type A",
+"bredt mediastinum"
+],
+"ref": "ACC/AHA 2022 Aortic Disease, ESC 2024 Aortic Diseases"
+},
+{
+"id": "006",
+"sp": "cardio",
+"t": "Atrieflimren med hurtigt ventrikelrespons",
+"s": "Uregelmæssige smalle QRS, ventrikelfrekvens > 110",
+"sev": "high",
+"k": [
+[
+"< 110/min",
+"første frekvensmål"
+],
+[
+"≥ 200 J",
+"synkroniseret hvis ustabil"
+],
+[
+"24-48 timer",
+"tromberisiko før konvertering"
+]
+],
+"ask": [
+"12-aflednings-EKG: QRS-bredde, præexcitation",
+"K⁺, Mg²⁺, kreatinin, hæmatologi, TSH",
+"Troponin ved mistanke om iskæmi",
+"Ekko: LVEF før diltiazem"
+],
+"pearl": "Hvorfor er den hurtig? Behandl sepsis, blødning, LE eller hypoksi først.",
+"steps": [
+{
+"h": "Ustabil?",
+"d": [
+"Synkroniseret DC-konvertering · ≥ 200 J bifasisk"
+],
+"n": "Shock, iskæmi, lungeødem. Sedér."
+},
+{
+"h": "Stabil, ingen hjerteinsufficiens",
+"d": [
+"Diltiazem · 0,25 mg/kg i.v. over 2 min",
+"eller Metoprolol · 5 mg i.v. over 2 min"
+],
+"n": "Diltiazem: 0,35 mg/kg efter 15 min. Metoprolol: hver 5. min, op til 3 doser."
+},
+{
+"h": "Hjerteinsufficiens eller lav LVEF",
+"d": [
+"Digoxin · 0,25-0,5 mg i.v. over 5 min",
+"eller Amiodaron · 150 mg i.v. over 10 min"
+],
+"n": "Amiodaron i 100 ml glukose 5 %; kan konvertere. Digoxin: derefter 0,25 mg hver 6. time, maks. 1,5 mg/24 timer; mindre til ældre eller ved nyresvigt."
+},
+{
+"h": "Korrigér elektrolytter",
+"d": [
+"K⁺ til ≥ 4 mEq/l",
+"Magnesiumsulfat · 2 g i.v. over 15-20 min"
+],
+"n": "I 100 ml NaCl 0,9 %. Mål Mg²⁺ ≥ 2 mg/dl (0,8 mmol/l)."
+},
+{
+"h": "Antikoagulér efter score",
+"d": [
+"Apixaban · 5 mg p.o. hver 12. time",
+"eller Enoxaparin · 1 mg/kg s.c. hver 12. time"
+],
+"n": "Efter CHA₂DS₂-VASc. Apixaban 2,5 mg ved 2 af: alder ≥ 80, ≤ 60 kg, kreatinin ≥ 1,5 mg/dl (133 mikromol/l). Enoxaparin én gang dagligt ved CrCl < 30."
+}
+],
+"warn": [
+"Brede uregelmæssige QRS = WPW: ingen AV-knudehæmmere, ingen amiodaron",
+"Diltiazem eller verapamil ved lav LVEF",
+"Betablokker i.v. plus calciumantagonist i.v.: asystoli",
+"Sen konvertering (> 24-48 timer) uden antikoagulation eller TEE"
+],
+"call": [
+"Ustabil, præexciteret eller ukontrolleret → kardiolog"
+],
+"out": [
+"Hvilefrekvens < 110",
+"BT stabilt",
+"Antikoagulation besluttet",
+"Udløsende årsag behandlet"
+],
+"kw": [
+"AFLI",
+"hjertebanken",
+"uregelmæssig puls",
+"hurtig atrieflimren",
+"hurtig puls"
+],
+"ref": "ACC/AHA/ACCP/HRS 2023 AF, ESC 2024 AF, AHA 2025",
+"ecg": [
+[
+"AFLI",
+"af"
+],
+[
+"Brede uregelmæssige: WPW",
+"wpw"
+]
+]
+},
+{
+"id": "007",
+"sp": "cardio",
+"t": "Præexciteret atrieflimren (WPW)",
+"s": "Hurtig, uregelmæssig, brede QRS med skiftende form",
+"sev": "max",
+"k": [
+[
+"> 200/min",
+"typisk frekvens"
+],
+[
+"≥ 200 J",
+"synkroniseret hvis ustabil"
+],
+[
+"Ingen AV-blokerende midler",
+"de kan udløse VF"
+]
+],
+"ask": [
+"12-aflednings-EKG: uregelmæssig RR, QRS skifter fra slag til slag",
+"Gammelt EKG: kort PR og deltatak",
+"K⁺, Mg²⁺, kreatinin",
+"EKG efter konvertering"
+],
+"pearl": "Hurtig + bred + uregelmæssig = præexciteret AFLI, indtil andet er bevist. Ved tvivl: DC-konvertér.",
+"steps": [
+{
+"h": "Defibrillatorpads påsat",
+"d": [],
+"n": "Kan blive VF på sekunder."
+},
+{
+"h": "Ustabil eller den mindste tvivl",
+"d": [
+"Synkroniseret DC-konvertering · ≥ 200 J bifasisk"
+],
+"n": "Ved VF, eller hvis apparatet ikke kan synkronisere: usynkroniseret stød."
+},
+{
+"h": "Sedér hvis ved bevidsthed",
+"d": [
+"Etomidat · 0,1-0,15 mg/kg i.v.",
+"eller Midazolam · 1-2 mg i.v."
+],
+"n": "Udsæt ikke stødet ved shock."
+},
+{
+"h": "Stabil: vælg ét",
+"d": [
+"Procainamid · 20-50 mg/min i.v., maks. 17 mg/kg",
+"eller Ibutilid · 1 mg i.v. over 10 min"
+],
+"n": "Procainamid 1 g i 100 ml NaCl 0,9 % (10 mg/ml): 2-5 ml/min. Stop ved hypotension eller QRS-forlængelse > 50 %. Ibutilid < 60 kg: 0,01 mg/kg. Haves ingen af dem → DC-konvertering."
+}
+],
+"warn": [
+"Adenosin, verapamil, diltiazem, betablokkere og digoxin kan udløse VF",
+"Amiodaron i.v. er også kontraindiceret her",
+"At tolke det som VT og behandle med verapamil",
+"Ibutilid eller procainamid ved langt QT eller lavt K⁺/Mg²⁺"
+],
+"call": [
+"Alle → kardiolog eller elektrofysiolog: ablation af accessorisk bane",
+"VF eller mislykket konvertering → hjertestophold og intensiv"
+],
+"out": [
+"EKG i sinusrytme: deltatak?",
+"QTc og QRS efter lægemidler",
+"Monitorér ≥ 4 timer efter ibutilid",
+"Informeret om at undgå AV-knudehæmmere"
+],
+"kw": [
+"Wolff-Parkinson-White",
+"deltatak",
+"accessorisk bane",
+"brede uregelmæssige",
+"hjertebanken"
+],
+"ref": "ACC/AHA/ACCP/HRS 2023 AF, AHA 2025",
+"ecg": [
+[
+"Præexciteret AFLI",
+"wpw"
+]
+]
+},
+{
+"id": "008",
+"sp": "cardio",
+"t": "Atrieflagren",
+"s": "Regelmæssig takykardi omkring 150 med savtakker",
+"sev": "high",
+"k": [
+[
+"150/min",
+"tænk flagren med 2:1-blok"
+],
+[
+"200 J",
+"synkroniseret DC-konvertering"
+],
+[
+"Som ved AFLI",
+"forebyggelse af apopleksi"
+]
+],
+"ask": [
+"12-aflednings-EKG: afledning II, III, aVF og V1",
+"K⁺, Mg²⁺, kreatinin, TSH",
+"Ekko: LVEF",
+"LE, sepsis, KOL, iskæmi?"
+],
+"pearl": "En fast frekvens på 150 er flagren, indtil andet er bevist. Adenosin afslører den, men stopper den ikke.",
+"steps": [
+{
+"h": "Ustabil?",
+"d": [
+"Synkroniseret DC-konvertering · 200 J bifasisk"
+],
+"n": "Øg energien ved manglende effekt."
+},
+{
+"h": "Stabil, ingen hjerteinsufficiens: sænk frekvensen",
+"d": [
+"Diltiazem · 0,25 mg/kg i.v. over 2 min",
+"eller Metoprolol · 5 mg i.v. over 2 min"
+],
+"n": "Diltiazem: 0,35 mg/kg efter 15 min. Metoprolol: hver 5. min, op til 3 doser."
+},
+{
+"h": "Hjerteinsufficiens eller lav LVEF",
+"d": [
+"Amiodaron · 150 mg i.v. over 10 min"
+],
+"n": "I 100 ml glukose 5 %. Kan konvertere: tjek tromberisiko."
+},
+{
+"h": "Rytmekontrol, tromberisiko udelukket",
+"d": [
+"Synkroniseret DC-konvertering",
+"eller Ibutilid · 1 mg i.v. over 10 min"
+],
+"n": "< 60 kg: 0,01 mg/kg. Gentag én gang efter 10 min. Korrigér K⁺ og Mg²⁺ først; ikke ved langt QTc eller lav LVEF."
+},
+{
+"h": "Antikoagulér som ved AFLI",
+"d": [
+"Apixaban · 5 mg p.o. hver 12. time",
+"eller Enoxaparin · 1 mg/kg s.c. hver 12. time"
+],
+"n": "Efter CHA₂DS₂-VASc; fortsæt ≥ 4 uger efter konvertering."
+}
+],
+"warn": [
+"At kalde flagren med 2:1-blok for sinustakykardi",
+"Flecainid eller propafenon alene: 1:1-overledning med frekvens > 200",
+"At konvertere efter 24-48 timer uden antikoagulation eller TEE",
+"Diltiazem ved lav LVEF"
+],
+"call": [
+"Ustabilitet eller 1:1-overledning → DC-konvertér, kardiolog",
+"Første episode → elektrofysiolog"
+],
+"out": [
+"Gentag EKG",
+"Frekvens < 110 i hvile",
+"Antikoagulation besluttet",
+"QTc monitoreret ≥ 4 timer efter ibutilid"
+],
+"kw": [
+"flagren",
+"savtakker",
+"frekvens 150",
+"hjertebanken",
+"2:1-blok"
+],
+"ref": "ACC/AHA/ACCP/HRS 2023 AF, AHA 2025",
+"ecg": [
+[
+"Flagren",
+"flutter"
+]
+]
+},
+{
+"id": "009",
+"sp": "cardio",
+"t": "Supraventrikulær takykardi (smal, regelmæssig)",
+"s": "Regelmæssige smalle QRS, normalt 150-220/min",
+"sev": "high",
+"k": [
+[
+"15 s",
+"pres, derefter benene op"
+],
+[
+"6 → 12 → 12 mg",
+"adenosinsekvens"
+],
+[
+"100 J",
+"synkroniseret hvis ustabil"
+]
+],
+"ask": [
+"12-aflednings-EKG før og efter konvertering",
+"Lang rytmestrimmel under adenosin",
+"K⁺ og Mg²⁺ ved recidiv",
+"Troponin kun ved iskæmiske smerter eller risikofaktorer"
+],
+"pearl": "ST-depression er almindelig ved SVT: vurdér iskæmi efter konvertering.",
+"steps": [
+{
+"h": "Ustabil?",
+"d": [
+"Synkroniseret DC-konvertering · 100 J bifasisk"
+],
+"n": "Adenosin er acceptabelt, mens der gøres klar."
+},
+{
+"h": "Modificeret Valsalva",
+"d": [],
+"n": "Halvt siddende, pust 15 s ved 40 mmHg, derefter fladt med benene løftet 45° i 15 s. Gentag én gang."
+},
+{
+"h": "Adenosin",
+"d": [
+"Adenosin · 6 mg hurtigt i.v.",
+"derefter 12 mg, derefter 12 mg"
+],
+"n": "Stor proksimal vene, skyl med 20 ml NaCl. Vent 1-2 min mellem doserne. Start med 3 mg ved CVK, hjertetransplantation, dipyridamol eller carbamazepin."
+},
+{
+"h": "Svigter eller recidiverer",
+"d": [
+"Verapamil · 5 mg i.v. over 2 min",
+"eller Diltiazem · 0,25 mg/kg i.v. over 2 min",
+"eller Metoprolol · 5 mg i.v. over 2 min"
+],
+"n": "Verapamil: over 3 min til ældre; 5-10 mg efter 15-30 min, maks. 20 mg."
+},
+{
+"h": "Fortsat SVT",
+"d": [
+"Synkroniseret DC-konvertering · 100 J bifasisk"
+],
+"n": "Under procedural sedation."
+}
+],
+"warn": [
+"Verapamil eller diltiazem ved brede QRS, hypotension eller lav LVEF",
+"Adenosin ved aktiv astma eller uregelmæssige brede QRS",
+"Langsom adenosininjektion i hånden",
+"At kalde sinustakykardi SVT: led efter sepsis, blødning, LE"
+],
+"call": [
+"Præexcitation, synkope eller refraktær SVT → kardiolog"
+],
+"out": [
+"EKG i sinusrytme: deltatak?",
+"Symptomfri, BT normalt",
+"Patienten har lært modificeret Valsalva",
+"Henvist til elektrofysiolog ved recidiv"
+],
+"kw": [
+"SVT",
+"AVNRT",
+"hjertebanken",
+"adenosin",
+"Valsalva",
+"PSVT"
+],
+"ref": "ACC/AHA/HRS 2015 SVT, ESC 2019 SVT, AHA 2025",
+"ecg": [
+[
+"SVT",
+"svt"
+],
+[
+"Efter konvertering",
+"normal"
+]
+]
+},
+{
+"id": "010",
+"sp": "cardio",
+"t": "Stabil monomorf ventrikulær takykardi",
+"s": "Regelmæssige QRS ≥ 120 ms, med puls og BT",
+"sev": "max",
+"k": [
+[
+"≥ 120 ms",
+"regelmæssige brede QRS"
+],
+[
+"100 J",
+"synkroniseret DC-konvertering"
+],
+[
+"Antag VT",
+"indtil andet er bevist"
+]
+],
+"ask": [
+"12-aflednings-EKG, sammenlign med gammelt",
+"K⁺, Mg²⁺, kreatinin, troponin",
+"Digoxin, antiarytmika, tricykliske?",
+"Ekko: LVEF og ar"
+],
+"pearl": "Tidligere infarkt plus bred regelmæssig takykardi er VT, også selv om patienten taler.",
+"steps": [
+{
+"h": "Pads på. Ustabil?",
+"d": [
+"Synkroniseret DC-konvertering · 100 J bifasisk"
+],
+"n": "Derefter øges energien. Ingen puls → defibrillér."
+},
+{
+"h": "Stabil: vælg ét lægemiddel",
+"d": [
+"Procainamid · 20-50 mg/min i.v., maks. 17 mg/kg",
+"eller Amiodaron · 150 mg i.v. over 10 min"
+],
+"n": "Procainamid 1 g i 100 ml NaCl 0,9 %; stop ved hypotension eller QRS-forlængelse > 50 %; ikke ved hjerteinsufficiens eller langt QT. Amiodaron i 100 ml glukose 5 %; kan gentages."
+},
+{
+"h": "Efter amiodaron",
+"d": [
+"Amiodaron · 1 mg/min i.v. i 6 timer, derefter 0,5 mg/min i 18 timer"
+],
+"n": "900 mg i 500 ml glukose 5 % (1,8 mg/ml): 33 ml/h, derefter 17 ml/h. Maks. 2,2 g/24 timer."
+},
+{
+"h": "Alternativ",
+"d": [
+"Lidocain · 1-1,5 mg/kg i.v."
+],
+"n": "Gentag 0,5-0,75 mg/kg hver 5.-10. min, maks. 3 mg/kg."
+},
+{
+"h": "Ét lægemiddel svigter",
+"d": [
+"Sedation + synkroniseret DC-konvertering · 100 J"
+],
+"n": "Intet andet antiarytmikum oveni."
+},
+{
+"h": "Korrigér",
+"d": [
+"K⁺ til 4,5-5 mEq/l",
+"Magnesiumsulfat · 2 g i.v. over 15 min"
+]
+}
+],
+"warn": [
+"Verapamil eller diltiazem ved brede QRS: kollaps",
+"At antage SVT, fordi patienten er stabil",
+"Flere antiarytmika samtidig",
+"At overse hyperkaliæmi eller tricyklisk forgiftning"
+],
+"call": [
+"Alle VT → kardiolog og monitoreret seng",
+"≥ 3 på 24 timer → intensiv, elektrisk storm"
+],
+"out": [
+"EKG i sinusrytme",
+"K⁺ og Mg²⁺ gentaget",
+"Iskæmi vurderet",
+"ICD aflæst"
+],
+"kw": [
+"VT",
+"brede QRS",
+"hjertebanken",
+"bredkomplekset takykardi"
+],
+"ref": "AHA 2025, ESC 2022 Ventricular Arrhythmias",
+"ecg": [
+[
+"Monomorf VT",
+"vt"
+]
+]
+},
+{
+"id": "011",
+"sp": "cardio",
+"t": "Torsades de pointes",
+"s": "Polymorf VT med langt QT",
+"sev": "max",
+"k": [
+[
+"QTc > 500 ms",
+"høj risiko"
+],
+[
+"2 g i.v.",
+"magnesium, også ved normal værdi"
+],
+[
+"K⁺ 4,5-5",
+"mEq/l, mål"
+]
+],
+"ask": [
+"12-aflednings-EKG i sinusrytme: QTc",
+"K⁺, Mg²⁺, Ca²⁺, kreatinin",
+"Medicinliste: antipsykotika, makrolider, quinoloner, metadon, antiarytmika, ondansetron",
+"Troponin"
+],
+"pearl": "Polymorf VT med normalt QT er oftest iskæmi: den patient skal til KAG, ikke kun have magnesium.",
+"steps": [
+{
+"h": "Pulsløs eller vedvarende ustabil",
+"d": [
+"Usynkroniseret stød · 120-200 J bifasisk"
+],
+"n": "Apparatets dosis eller maksimum. Ingen puls → HLR."
+},
+{
+"h": "Magnesium til alle",
+"d": [
+"Magnesiumsulfat · 2 g i.v. over 10-15 min"
+],
+"n": "I 100 ml glukose 5 %; ved hjertestop som bolus. Kan gentages én gang. Derefter 0,5-1 g/h; reducér ved nyresvigt."
+},
+{
+"h": "Kalium",
+"d": [
+"Kaliumchlorid · 10-20 mEq/h i.v."
+],
+"n": "Fortynd til ≤ 40 mEq/l i perifer vene. Over 10 mEq/h kun med kontinuerligt EKG. Mål 4,5-5 mEq/l."
+},
+{
+"h": "Recidiverer ved bradykardi eller pauser",
+"d": [
+"Overdrive-pacing · 90-110/min",
+"eller Isoprenalin · 2-10 mcg/min i.v."
+],
+"n": "Isoprenalin 1 mg i 250 ml glukose 5 % (4 mcg/ml): 30-150 ml/h. Ikke ved medfødt langt QT eller iskæmi."
+},
+{
+"h": "Stop alle QT-forlængende lægemidler",
+"d": [],
+"n": "Også ondansetron og haloperidol."
+}
+],
+"warn": [
+"Amiodaron, procainamid eller sotalol: forlænger QT yderligere",
+"At vente på magnesiumsvaret",
+"Synkroniseret tilstand: apparatet støder måske ikke",
+"At give ondansetron mod kvalmen"
+],
+"call": [
+"Alle → intensiv eller hjerteafsnit",
+"Recidiverende, eller medfødt langt QT → kardiolog, pacing"
+],
+"out": [
+"QTc med få timers mellemrum til < 500 ms",
+"K⁺ og Mg²⁺ efter 2-4 timer",
+"Reflekser og respiration på magnesium",
+"Udløsende lægemiddel noteret"
+],
+"kw": [
+"langt QT",
+"polymorf VT",
+"synkope",
+"magnesium",
+"snoede QRS"
+],
+"ref": "AHA 2025, ESC 2022 Ventricular Arrhythmias",
+"ecg": [
+[
+"Torsades",
+"torsades"
+]
+]
+},
+{
+"id": "012",
+"sp": "cardio",
+"t": "Symptomatisk bradykardi",
+"s": "Frekvens < 50 med hypotension, shock, synkope eller iskæmi",
+"sev": "max",
+"k": [
+[
+"< 50/min",
+"plus dårlig perfusion"
+],
+[
+"1 mg",
+"atropin i.v."
+],
+[
+"3 mg",
+"atropin, maks. samlet dosis"
+]
+],
+"ask": [
+"12-aflednings-EKG: hvilken rytme, hvilken blok?",
+"K⁺ og blodgas nu",
+"Kreatinin, glukose, troponin, digoxinkoncentration",
+"Lægemidler: betablokker, calciumantagonist, digoxin, clonidin"
+],
+"pearl": "Bradykardi plus brede QRS plus nyresvigt er hyperkaliæmi: giv calcium, før laboratoriet svarer.",
+"steps": [
+{
+"h": "Luftvej, ilt ved SpO₂ < 90 %, pads på",
+"d": []
+},
+{
+"h": "Første lægemiddel",
+"d": [
+"Atropin · 1 mg i.v. bolus"
+],
+"n": "Hver 3.-5. min, maks. 3 mg."
+},
+{
+"h": "Ingen respons: pace",
+"d": [
+"Transkutan pacing · 60-80/min"
+],
+"n": "Øg mA til capture, derefter 5-10 mA mere. Bekræft med femoralispuls eller pletysmografi."
+},
+{
+"h": "Analgesi under pacing",
+"d": [
+"Fentanyl · 25-50 mcg i.v.",
+"Midazolam · 1-2 mg i.v."
+],
+"n": "Kun hvis BT tillader det."
+},
+{
+"h": "Eller infusion imens",
+"d": [
+"Adrenalin · 2-10 mcg/min i.v.",
+"eller Dopamin · 5-20 mcg/kg/min i.v."
+],
+"n": "Adrenalin 4 mg i 250 ml glukose 5 % (16 mcg/ml): 7,5-37,5 ml/h. Dopamin 400 mg i 250 ml (1,6 mg/ml): 70 kg = 13-53 ml/h."
+},
+{
+"h": "Behandl årsagen",
+"d": [
+"Hyperkaliæmi: calciumgluconat 10 % · 30 ml i.v. over 5-10 min",
+"Betablokkerforgiftning: glucagon · 5-10 mg i.v. over 5 min"
+]
+}
+],
+"warn": [
+"Atropin < 0,5 mg kan sænke pulsen yderligere",
+"Elektriske spikes uden puls er ikke capture",
+"Atropin ved hjertetransplantation: virkningsløst, kan give blok",
+"At udsætte pacing ved shock og blive ved med atropin"
+],
+"call": [
+"Ingen respons på atropin, eller Mobitz II / komplet blok → kardiolog, transvenøs pacing"
+],
+"out": [
+"Puls svarer til monitoren",
+"BT og bevidsthed bedret",
+"K⁺-svar set",
+"Udløsende lægemiddel stoppet"
+],
+"kw": [
+"langsom puls",
+"bradykardi",
+"synkope",
+"pacing",
+"atropin"
+],
+"ref": "AHA 2025, ACC/AHA/HRS 2018 Bradycardia",
+"ecg": [
+[
+"Sinusbradykardi",
+"brady"
+],
+[
+"Komplet blok",
+"avb3"
+]
+]
+},
+{
+"id": "013",
+"sp": "cardio",
+"t": "Komplet AV-blok",
+"s": "P-takker og QRS uafhængige af hinanden",
+"sev": "max",
+"k": [
+[
+"20-40/min",
+"bred erstatningsrytme"
+],
+[
+"40-60/min",
+"smal erstatningsrytme"
+],
+[
+"Pads påsat",
+"også hvis stabil"
+]
+],
+"ask": [
+"12-aflednings-EKG: erstatningsrytmens QRS-bredde, iskæmi",
+"K⁺, Mg²⁺, kreatinin, digoxinkoncentration",
+"Troponin",
+"Ekko; borreliaserologi ved eksposition",
+"AV-blokerende lægemidler"
+],
+"pearl": "En bred erstatningsrytme er upålidelig og reagerer sjældent på atropin: gør pacing klar først.",
+"steps": [
+{
+"h": "Pads på, test capture",
+"d": [],
+"n": "Notér tærsklen, derefter standby hvis stabil."
+},
+{
+"h": "Ustabil, smalle QRS",
+"d": [
+"Atropin · 1 mg i.v. bolus"
+],
+"n": "Hver 3.-5. min, maks. 3 mg. Vent ikke på effekten ved brede QRS."
+},
+{
+"h": "Ustabil, brede QRS eller ingen respons",
+"d": [
+"Transkutan pacing · 60-80/min"
+],
+"n": "Capture-tærskel + 5-10 mA. Analgesi: fentanyl 25-50 mcg i.v."
+},
+{
+"h": "Bro",
+"d": [
+"Adrenalin · 2-10 mcg/min i.v.",
+"eller Isoprenalin · 2-10 mcg/min i.v."
+],
+"n": "Adrenalin 4 mg i 250 ml glukose 5 % (16 mcg/ml): 7,5-37,5 ml/h. Isoprenalin 1 mg i 250 ml (4 mcg/ml): 30-150 ml/h; ikke ved iskæmi."
+},
+{
+"h": "Reversibel årsag",
+"d": [
+"Hyperkaliæmi: calciumgluconat 10 % · 30 ml i.v. over 5-10 min",
+"Inferiort AMI: reperfusion"
+]
+},
+{
+"h": "Definitivt",
+"d": [
+"Transvenøs pacing, derefter permanent hvis irreversibel"
+]
+}
+],
+"warn": [
+"Lidocain eller amiodaron på en ventrikulær erstatningsrytme: asystoli",
+"At stole på et stabilt BT ved bred erstatningsrytme",
+"Overflytning eller billeddiagnostik uden monitor",
+"Anteriort AMI med blok: udbredt nekrose, høj mortalitet"
+],
+"call": [
+"Alle komplette blok → kardiolog, monitoreret seng",
+"Ustabilitet eller brede QRS → transvenøs pacing nu"
+],
+"out": [
+"Mekanisk capture bekræftet",
+"BT og bevidsthed",
+"AV-blokerende lægemidler stoppet",
+"Pads og pacer følger med patienten"
+],
+"kw": [
+"tredjegrads AV-blok",
+"hjerteblok",
+"Stokes-Adams",
+"synkope",
+"bradykardi"
+],
+"ref": "ACC/AHA/HRS 2018 Bradycardia, ESC 2021 Pacing, AHA 2025",
+"ecg": [
+[
+"Komplet AV-blok",
+"avb3"
+]
+]
+},
+{
+"id": "014",
+"sp": "cardio",
+"t": "Akut lungeødem",
+"s": "Pludselig dyspnø, krepitationer, SBT normalt højt",
+"sev": "max",
+"k": [
+[
+"NIV tidligt",
+"mindsker intubation"
+],
+[
+"SBT > 110",
+"nitrat er nøglemidlet"
+],
+[
+"100-150 ml/h",
+"diurese de første 6 timer"
+]
+],
+"ask": [
+"12-aflednings-EKG: iskæmi, arytmi",
+"Ultralyd af lunger (B-linjer) og ekko",
+"BNP eller NT-proBNP, troponin, K⁺, kreatinin",
+"Blodgas ved udmattelse eller døsighed",
+"Røntgen af thorax"
+],
+"pearl": "SBT > 160: problemet er afterload, ikke volumen. Vasodilatator før store diuretikadoser.",
+"steps": [
+{
+"h": "Sæt op, ilt ved SpO₂ < 90 %",
+"d": [
+"CPAP · 5-10 cmH₂O",
+"eller BiPAP · IPAP 10-15 / EPAP 5"
+],
+"n": "Ved respirationsfrekvens > 25 eller SpO₂ < 90 %."
+},
+{
+"h": "SBT > 110: vasodilatér",
+"d": [
+"Nitroglycerin · 0,4 mg sublingualt hver 5. min",
+"derefter 10-20 mcg/min i.v."
+],
+"n": "50 mg i 250 ml glukose 5 % (200 mcg/ml): 3-6 ml/h. Fordobl hver 5. min, maks. 200 mcg/min."
+},
+{
+"h": "Diuretikum",
+"d": [
+"Furosemid · 40 mg i.v."
+],
+"n": "Får det i forvejen: 1-2 gange den daglige p.o.-dosis i.v. Fordobl efter 2-6 timer, hvis urin-Na⁺ < 50-70 mEq/l eller diurese < 100-150 ml/h."
+},
+{
+"h": "SBT < 90",
+"d": [
+"Noradrenalin · 0,05-0,1 mcg/kg/min i.v."
+],
+"n": "8 mg i 250 ml glukose 5 % (32 mcg/ml). Gå til kardiogent shock."
+},
+{
+"h": "Årsag",
+"d": [],
+"n": "AKS, AFLI, klapsvigt, hypertension, udebleven dialyse."
+}
+],
+"warn": [
+"Rutinemæssig morfin: flere intubationer og højere mortalitet",
+"NIV ved opkastning, koma eller shock",
+"Nitrat ved svær aortastenose eller nylig sildenafil",
+"Nyopstartet betablokker i den akutte fase"
+],
+"call": [
+"Udmattelse, pH < 7,25 eller NIV-svigt efter 1 time → intensiv, intubation",
+"AKS eller akut klapsvigt → kardiolog nu"
+],
+"out": [
+"Respirationsfrekvens og SpO₂ efter 30-60 min",
+"Timediurese",
+"K⁺ og kreatinin efter 6 timer",
+"BT under nitrat"
+],
+"kw": [
+"hjertesvigt",
+"dyspnø",
+"krepitationer",
+"ortopnø",
+"flash-lungeødem"
+],
+"ref": "ESC 2021 Heart Failure, AHA/ACC/HFSA 2022"
+},
+{
+"id": "015",
+"sp": "cardio",
+"t": "Hypertensiv krise med organskade",
+"s": "BT > 180/120 med akut organskade",
+"sev": "max",
+"k": [
+[
+"20-25%",
+"maks. MAP-fald den første time"
+],
+[
+"160/100",
+"mål efter 2-6 timer"
+],
+[
+"Organskaden",
+"definerer det, ikke tallet"
+]
+],
+"ask": [
+"Oftalmoskopi, neurologisk undersøgelse, BT på begge arme",
+"EKG, troponin, røntgen af thorax",
+"Kreatinin, K⁺, urinstix, hæmatologi med udstrygning",
+"CT af cerebrum ved neurologiske tegn",
+"Graviditetstest"
+],
+"pearl": "Organet afgør målet.",
+"steps": [
+{
+"h": "Monitoreret seng, arteriekanyle",
+"d": []
+},
+{
+"h": "Førstevalgsinfusion",
+"d": [
+"Nicardipin · 5 mg/h i.v."
+],
+"n": "25 mg i 250 ml (0,1 mg/ml): 50 ml/h. Øg 2,5 mg/h hver 5.-15. min, maks. 15 mg/h."
+},
+{
+"h": "Eller boli",
+"d": [
+"Labetalol · 20 mg i.v. over 2 min",
+"eller Urapidil · 12,5-25 mg langsomt i.v."
+],
+"n": "Labetalol 40-80 mg hver 10. min, maks. 300 mg. Urapidil: derefter 5-40 mg/h."
+},
+{
+"h": "Lungeødem eller AKS",
+"d": [
+"Nitroglycerin · 10-20 mcg/min i.v."
+],
+"n": "50 mg i 250 ml glukose 5 %. Maks. 200 mcg/min."
+},
+{
+"h": "Haves ingen af dem",
+"d": [
+"Nitroprussid · 0,25-0,5 mcg/kg/min i.v."
+],
+"n": "50 mg i 250 ml glukose 5 % (200 mcg/ml), lysbeskyttet. Sædvanligt maks. 2; 10 mcg/kg/min i ≤ 10 min."
+},
+{
+"h": "Andre mål",
+"d": [
+"Dissektion: betablokker først, derefter SBT < 120 inden for 20 min",
+"Svær præeklampsi: < 160/110"
+],
+"n": "Hjerneblødning: SBT 130-150. Iskæmisk apopleksi: behandl kun > 220/120, eller > 185/110 før trombolyse."
+}
+],
+"warn": [
+"At normalisere BT den første time: apopleksi, AMI, nyresvigt",
+"Nifedipin sublingualt: uforudsigeligt kollaps",
+"Labetalol ved astma, blok eller akut hjertesvigt",
+"Betablokker alene ved kokain eller fæokromocytom"
+],
+"call": [
+"Alle → intensiv eller intermediærafsnit",
+"Dissektion, blødning eller eklampsi → relevant specialist nu"
+],
+"out": [
+"BT hver 5.-15. min",
+"Neurologisk undersøgelse gentaget",
+"Diurese",
+"P.o.-behandling startet før aftrapning"
+],
+"kw": [
+"hypertensiv krise",
+"encefalopati",
+"forhøjet blodtryk",
+"papilødem",
+"malign hypertension"
+],
+"ref": "AHA/ACC 2025 High Blood Pressure, ESC 2024 Hypertension"
+},
+{
+"id": "016",
+"sp": "cardio",
+"t": "Svært forhøjet blodtryk uden organpåvirkning",
+"s": "> 180/120, ingen akutte symptomer på organskade",
+"sev": "mod",
+"k": [
+[
+"Ingen i.v.-midler",
+"de skader her"
+],
+[
+"30 min",
+"hvile, mål så igen"
+],
+[
+"1-7 dage",
+"ambulant kontrol"
+]
+],
+"ask": [
+"Gentag BT siddende, rette manchet, begge arme",
+"Målrettet undersøgelse: neurologi, hjerte, lunger, øjenbaggrund",
+"EKG, kreatinin, K⁺, urinstix ved usikker opfølgning",
+"Glemte doser, NSAID, næsedråber, stimulantia, smerter, fuld blære"
+],
+"pearl": "Behandl patienten, ikke tallet. Hyppigste årsag er glemt medicin.",
+"steps": [
+{
+"h": "Udeluk organskade",
+"d": [],
+"n": "Brystsmerter, dyspnø, neurologiske udfald, synstab, akut nyresvigt. Er der ét af dem → hypertensiv krise med organskade."
+},
+{
+"h": "Roligt rum, behandl smerter og angst",
+"d": [],
+"n": "Mål igen efter 30 min."
+},
+{
+"h": "Stoppet med medicinen?",
+"d": [
+"Genoptag vanlig p.o.-behandling"
+],
+"n": "Seponering af clonidin eller betablokker: genoptag samme præparat."
+},
+{
+"h": "Ubehandlet eller ukontrolleret",
+"d": [
+"Amlodipin · 5-10 mg p.o. dagligt",
+"eller Losartan · 50 mg p.o. dagligt"
+],
+"n": "Normalt ét langtidsvirkende middel p.o. eller en kombination. Losartan: ikke ved graviditet eller hyperkaliæmi; tjek K⁺ og kreatinin efter 1-2 uger."
+},
+{
+"h": "Udskrivelse",
+"d": [],
+"n": "Normalt BT er ikke et krav for at komme hjem. Hjemmemåling to gange dagligt."
+}
+],
+"warn": [
+"Nifedipin sublingualt eller captopril for hurtigt at sænke tallet",
+"Labetalol eller hydralazin i.v. uden organskade",
+"At beholde patienten, til BT er normalt",
+"At overse graviditet eller postpartum: ≥ 160/110 er akut"
+],
+"call": [
+"Enhver organskade → hypertensiv krise, monitoreret seng",
+"Gravid eller < 6 uger postpartum med ≥ 160/110 → obstetriker nu"
+],
+"out": [
+"Ingen røde flag",
+"Recept udleveret",
+"Tid om 1-7 dage",
+"Faresignaler forklaret"
+],
+"kw": [
+"hypertensiv urgency",
+"forhøjet blodtryk",
+"asymptomatisk hypertension",
+"hovedpine"
+],
+"ref": "AHA/ACC 2025 High Blood Pressure, ESC 2024 Hypertension"
+},
+{
+"id": "017",
+"sp": "cardio",
+"t": "Akut perikarditis",
+"s": "Pleuritiske smerter, der lindres ved foroverbøjning",
+"sev": "mod",
+"k": [
+[
+"2 af 4",
+"smerter, gnidningslyd, EKG, ekssudat"
+],
+[
+"3 måneder",
+"colchicin"
+],
+[
+"> 38 °C",
+"højrisikotegn: indlæg"
+]
+],
+"ask": [
+"EKG: diffus ST-elevation, PR-depression",
+"Troponin: myokarditis hvis forhøjet",
+"Ekko: ekssudat",
+"CRP, hæmatologi, kreatinin",
+"Røntgen af thorax"
+],
+"pearl": "ST-elevation med reciprok depression uden for aVR og V1 er infarkt, ikke perikarditis.",
+"steps": [
+{
+"h": "Udeluk AMI, dissektion og tamponade",
+"d": []
+},
+{
+"h": "Antiinflammatorisk: vælg ét",
+"d": [
+"Ibuprofen · 600 mg p.o. hver 8. time",
+"eller ASA · 750-1000 mg p.o. hver 8. time"
+],
+"n": "I 1-2 uger til smertefri og normal CRP, derefter aftrapning over 2-4 uger. Efter AMI: ASA."
+},
+{
+"h": "Tillæg colchicin",
+"d": [
+"Colchicin · 0,5 mg p.o. hver 12. time"
+],
+"n": "< 70 kg: 0,5 mg dagligt. I 3 måneder. Reducér eller undgå ved nyresvigt; ikke sammen med clarithromycin."
+},
+{
+"h": "Beskyt ventriklen",
+"d": [
+"Omeprazol · 20 mg p.o. dagligt"
+]
+},
+{
+"h": "NSAID kontraindiceret eller uden effekt",
+"d": [
+"Prednison · 0,2-0,5 mg/kg p.o. dagligt"
+],
+"n": "Kun når infektion er udelukket; langsom aftrapning."
+},
+{
+"h": "Hvile",
+"d": [],
+"n": "Ingen sport, før symptomer, CRP og EKG er normale."
+}
+],
+"warn": [
+"Steroid først: flere recidiver",
+"Trombolyse for diffus ST-elevation",
+"At stoppe på første smertefri dag",
+"NSAID ved nyresvigt, AK-behandling eller ulcus"
+],
+"call": [
+"Feber > 38 °C, ekssudat > 20 mm, subakut debut, immunsuppression, traume eller antikoagulantia → indlæg",
+"Hypotension eller halsvenestase → tamponade, drænage"
+],
+"out": [
+"Ekko udført",
+"Negativ troponin",
+"Ny CRP om 1 uge",
+"Genhenvendelse ved dyspnø eller synkope"
+],
+"kw": [
+"pleuritiske brystsmerter",
+"perikardiel gnidningslyd",
+"diffus ST-elevation",
+"PR-depression"
+],
+"ref": "ESC 2015 and 2025 Pericardial Diseases",
+"ecg": [
+[
+"Diffus ST-elevation",
+"stemi"
+]
+]
+},
+{
+"id": "018",
+"sp": "cardio",
+"t": "Hjertetamponade",
+"s": "Shock, halsvenestase, perikardieekssudat",
+"sev": "max",
+"k": [
+[
+"> 10 mmHg",
+"pulsus paradoxus"
+],
+[
+"20-50 ml",
+"drænet kan genoprette BT"
+],
+[
+"Drænér",
+"den eneste behandling"
+]
+],
+"ask": [
+"Bedside ekko: ekssudat, diastolisk RV-kollaps, dilateret VCI",
+"EKG: low voltage, alternans",
+"Røntgen af thorax",
+"Hæmatologi, koagulation, forlig, kreatinin",
+"Årsag: cancer, dissektion, traume, uræmi, antikoagulantia"
+],
+"pearl": "Hastigheden tæller, ikke størrelsen: 150 ml, der samles hurtigt, kan slå ihjel.",
+"steps": [
+{
+"h": "Bevar preload og puls",
+"d": [
+"NaCl 0,9 % · 250-500 ml i.v. over 10-15 min"
+],
+"n": "Kun ved hypotension. Ilt, behagelig stilling."
+},
+{
+"h": "Drænér nu",
+"d": [
+"Lidocain 1 % · 5-10 ml s.c.",
+"Ultralydsvejledt perikardiocentese"
+],
+"n": "Største lomme: apikalt eller subxiphoidalt, nål 30-45° mod venstre skulder. Efterlad pigtailkateter."
+},
+{
+"h": "Bro, mens der gøres klar",
+"d": [
+"Noradrenalin · 0,05-0,1 mcg/kg/min i.v."
+],
+"n": "8 mg i 250 ml glukose 5 % (32 mcg/ml). Begrænset effekt."
+},
+{
+"h": "Traume eller dissektion",
+"d": [
+"Operation"
+],
+"n": "Nål kun som redning ved truende hjertestop: fjern lige nok til at få puls igen."
+},
+{
+"h": "Væsken",
+"d": [],
+"n": "Celletælling, dyrkning, cytologi, protein, LDH, ADA/TB."
+}
+],
+"warn": [
+"Intubation og positivt tryk før drænage: hjertestop",
+"Diuretika eller nitrat for halsvenestasen",
+"At vente på hele triaden: hypotension, halsvenestase og fjerne hjertelyde",
+"At tømme > 1 l på én gang: dekompressionssyndrom"
+],
+"call": [
+"Alle → kardiolog og intensiv",
+"Traume, dissektion eller purulent væske → thoraxkirurg nu"
+],
+"out": [
+"BT og halsvenestase bedret",
+"Ekko efter drænage",
+"Røntgen af thorax: pneumothorax?",
+"Drænmængde hver time"
+],
+"kw": [
+"perikardieekssudat",
+"Becks triade",
+"pulsus paradoxus",
+"shock",
+"elektrisk alternans"
+],
+"ref": "ESC 2015 and 2025 Pericardial Diseases"
+},
+{
+"id": "019",
+"sp": "cardio",
+"t": "Synkope",
+"s": "Kortvarigt bevidsthedstab med fuld restitution",
+"sev": "mod",
+"k": [
+[
+"EKG",
+"obligatorisk til alle"
+],
+[
+"Under anstrengelse",
+"eller liggende = kardial"
+],
+[
+"3 min",
+"stående BT-test"
+]
+],
+"ask": [
+"12-aflednings-EKG: blok, langt QT, Brugada, deltatak, LVH, iskæmi",
+"BT liggende, derefter stående efter 1 og 3 min",
+"Glukose, hæmoglobin; graviditetstest",
+"Troponin eller D-dimer kun ved mistanke",
+"Ekko ved mislyd eller kendt hjertesygdom"
+],
+"pearl": "Anamnese og EKG stiller diagnosen. Rutine-CT af cerebrum uden traume eller udfald tilføjer intet.",
+"steps": [
+{
+"h": "Var det virkelig synkope?",
+"d": [],
+"n": "Langvarig konfusion eller lateralt tungebid → kramper."
+},
+{
+"h": "Led efter det, der slår ihjel",
+"d": [],
+"n": "Arytmi, AKS, LE, dissektion, aortastenose, GI-blødning, ekstrauterin graviditet, subaraknoidalblødning."
+},
+{
+"h": "Høj risiko: indlæg og monitorér",
+"d": [],
+"n": "Under anstrengelse eller liggende, forudgående palpitationer, ingen prodromer, hjerteinsufficiens, abnormt EKG, SBT < 90, pludselig død i familien < 40 år."
+},
+{
+"h": "Ortostatisk, dehydreret",
+"d": [
+"Balanceret krystalloid · 500-1000 ml i.v. over 30-60 min"
+],
+"n": "Gennemgå diuretika, alfablokkere, nitrat."
+},
+{
+"h": "Refleksudløst og lav risiko",
+"d": [],
+"n": "Forklar; væske, undgå triggere, kryds benene og spænd musklerne ved optakt. Udskriv."
+}
+],
+"warn": [
+"At udskrive uden EKG",
+"At kalde det vasovagalt hos en ældre med skade og uden prodromer",
+"At overse GI-blødning: spørg til melæna, udfør rektal eksploration",
+"Korte ryk er almindelige ved synkope og er ikke epilepsi"
+],
+"call": [
+"Synkope under anstrengelse, højrisiko-EKG eller strukturel sygdom → kardiolog, monitoreret seng",
+"Pacemaker eller ICD → kontrol af enheden"
+],
+"out": [
+"EKG tolket og signeret",
+"Ortostatisk BT noteret",
+"Canadian Syncope Risk Score noteret",
+"Rådgivning om bilkørsel givet"
+],
+"kw": [
+"besvimelse",
+"blackout",
+"kollaps",
+"ortostatisk hypotension",
+"vasovagal"
+],
+"ref": "ESC 2018 Syncope, ACC/AHA/HRS 2017 Syncope",
+"ecg": [
+[
+"AV-blok",
+"avb3"
+],
+[
+"Præexcitation",
+"wpw"
+],
+[
+"Bradykardi",
+"brady"
+]
+]
+},
+{
+"id": "020",
+"sp": "cardio",
+"t": "Problem med pacemaker eller ICD",
+"s": "Synkope, bradykardi eller stød hos patient med enhed",
+"sev": "high",
+"k": [
+[
+"≥ 3 på 24 timer",
+"elektrisk storm"
+],
+[
+"Magnet på ICD",
+"stopper stød, ikke pacing"
+],
+[
+"≥ 8 cm",
+"pads væk fra generatoren"
+]
+],
+"ask": [
+"12-aflednings-EKG: spikes, capture, sensing",
+"Aflæsning af enheden og patientkort",
+"K⁺, Mg²⁺, troponin, lægemiddelkoncentrationer",
+"Røntgen af thorax: elektroder",
+"Inspicér lommen"
+],
+"pearl": "Magnet på pacemaker = pacing med fast frekvens. Magnet på ICD = ingen stød, uændret pacing.",
+"steps": [
+{
+"h": "Manglende pacing eller capture, ustabil",
+"d": [
+"Atropin · 1 mg i.v.",
+"Transkutan pacing · 60-80/min"
+],
+"n": "Korrigér K⁺ og acidose. Eller adrenalin 2-10 mcg/min i.v.: 4 mg i 250 ml (16 mcg/ml), 7,5-37,5 ml/h."
+},
+{
+"h": "Pauser pga. oversensing",
+"d": [
+"Magnet på pacemakeren"
+],
+"n": "Tvinger pacing med fast frekvens."
+},
+{
+"h": "ICD-stød uden VT/VF",
+"d": [
+"Magnet på ICD'en",
+"Midazolam · 1-2 mg i.v."
+],
+"n": "AFLI, SVT eller elektrodebrud. Defibrillatorpads først."
+},
+{
+"h": "ICD-stød for reel VT/VF",
+"d": [
+"Amiodaron · 150 mg i.v. over 10 min",
+"Propranolol · 40 mg p.o. hver 6. time",
+"Magnesiumsulfat · 2 g i.v. over 15 min"
+],
+"n": "Amiodaron i 100 ml glukose 5 %, derefter 1 mg/min i 6 timer. Ingen betablokker ved shock. Sedér; korrigér K⁺."
+},
+{
+"h": "Pacemakertakykardi",
+"d": [
+"Magnet"
+],
+"n": "Bryder et endeløst loop."
+}
+],
+"warn": [
+"At undlade ekstern defibrillering",
+"Magnet ved ægte VT uden ekstern defibrillator",
+"At stikke i en hævet lomme",
+"Amiodaron, hvis stormen er torsades: brug magnesium og pacing"
+],
+"call": [
+"≥ 2 stød, synkope eller pacingsvigt → kardiolog nu",
+"Lommeinfektion eller feber → bloddyrkning, deviceteam"
+],
+"out": [
+"Enheden aflæst",
+"Magnet fjernet, behandlinger slået til igen",
+"Elektrolytter korrigeret",
+"Ét stød og velbefindende: kontrol inden for 24-48 timer"
+],
+"kw": [
+"ICD-stød",
+"fejl på enheden",
+"elektrisk storm",
+"magnet",
+"manglende capture"
+],
+"ref": "ESC 2021 Pacing, ESC 2022 Ventricular Arrhythmias, AHA 2025",
+"ecg": [
+[
+"Manglende pacing",
+"brady"
+],
+[
+"VT",
+"vt"
+]
+]
+}
+]

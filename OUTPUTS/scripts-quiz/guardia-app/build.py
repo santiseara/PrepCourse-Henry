@@ -26,10 +26,18 @@ def data(lang,store,loc,title,ups,d=None,pdf=None):
     C=sorted(load(d,'cards'),key=lambda c:c['id'])
     for c in C: c['vol']=idx[c['id']]; c['dr']=cd[c['id']]; c['inf']=ci[c['id']]
     D=load(d,'drugs')
-    for x in D: x['cards']=dc.get(x['id'],[])[:6]; x['inf']=di.get(x['id'],'')
+    ex=json.load(open(B+'trad/extra.json')).get(lang,{})   # avisos propios de cada pais
+    for x in D: x['warn']+=ex.get(x['id'],''); x['cards']=dc.get(x['id'],[])[:6]; x['inf']=di.get(x['id'],'')
     UI=J(d+'/ui.json'); ups=[dict(u,intro=UI.get(u['intro'][1:],'') if u['intro'][:1]=='@' else u['intro']) for u in ups]
+    for n,b in enumerate(json.load(open(B+'trad/bonos_tienda.json')).get(lang,[]),1): UI['b%d'%n]=UI['pdf%d'%(n+1)]=b   # nombres que muestra la tienda
     return {'id':store,'lang':lang,'loc':loc,'dir':'rtl' if lang in RTL else 'ltr','title':title,'cur':'USD','L':UI,'cards':C,'drugs':D,'inf':load(d,'inf'),'scores':load(d,'scores'),'sheets':load(d,'sheets'),'nosend':load(d,'nosend'),'ups':ups,'pdf':pdf}
+def pega(x):
+    "derecha a izquierda: que un rango (20-30) no se parta en dos renglones"
+    if isinstance(x,str): return re.sub(r'(\d)-(?=\d)','\\1-\u2060',x)
+    if isinstance(x,list): return [pega(v) for v in x]
+    return {k:pega(v) for k,v in x.items()} if isinstance(x,dict) else x
 def html(D):
+    if D['dir']=='rtl': D=dict(D,**{k:pega(D[k]) for k in ('cards','drugs','inf','scores','sheets','nosend')})
     js=json.dumps(D,ensure_ascii=False,separators=(',',':')).replace('</','<\\/')
     assert '{{' not in js
     css=open(B+'app.css').read(); app=open(B+'app.js').read()

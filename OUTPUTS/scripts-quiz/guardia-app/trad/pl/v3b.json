@@ -1,0 +1,1443 @@
+[
+{
+"id": "125",
+"sp": "toxi",
+"t": "Pacjent zatruty: pierwsze kroki",
+"s": "Nieznane lub mieszane przedawkowanie",
+"sev": "high",
+"k": [
+[
+"QRS > 100 ms",
+"kanał sodowy: wodorowęglan"
+],
+[
+"QTc > 500 ms",
+"ryzyko torsades: magnez"
+],
+[
+"1 h",
+"okno na węgiel"
+]
+],
+"ask": [
+"Co, ile, kiedy",
+"EKG od razu, powtórzyć po 2-4 h: QRS, QTc i R w aVR powyżej 3 mm",
+"Glikemia, temperatura, źrenice, skóra, klonus",
+"Stężenie paracetamolu, gazometria, osmolalność, elektrolity"
+],
+"pearl": "EKG znajduje niebezpieczny lek psychotropowy przed laboratorium.",
+"steps": [
+{
+"h": "ABC i to, co odwracalne",
+"d": [
+"Nalokson · 0,04-0,4 mg i.v.",
+"Glukoza · 25 g i.v."
+],
+"n": "Nalokson przy wolnym oddechu. Glukoza poniżej 60 mg/dl (3,3 mmol/l)."
+},
+{
+"h": "QRS powyżej 100 ms lub R w aVR powyżej 3 mm",
+"d": [
+"Wodorowęglan sodu 8,4% · 1-2 mEq/kg i.v."
+],
+"n": "W bolusie w 1-5 min. Powtarzać do zwężenia. Cel pH 7,45-7,55."
+},
+{
+"h": "QTc powyżej 500 ms",
+"d": [
+"Siarczan magnezu · 2 g i.v."
+],
+"n": "W 100 ml w 10-15 min, szybciej w torsades. Potas 4,5-5 mEq/l. Odstawić leki wydłużające QT."
+},
+{
+"h": "Drgawki lub pobudzenie",
+"d": [
+"Diazepam · 5-10 mg i.v."
+],
+"n": "W 2-5 min, powtórzyć po 5-10 min."
+},
+{
+"h": "Do 1 h, przytomny, drogi oddechowe bezpieczne",
+"d": [
+"Węgiel aktywowany · 50 g p.o."
+],
+"n": "Nie przy alkoholach, metalach, licie, substancjach żrących i węglowodorach."
+}
+],
+"warn": [
+"Węgiel lub płukanie żołądka u sennego pacjenta",
+"Fenytoina w drgawkach toksycznych",
+"Wypis bez stężenia paracetamolu",
+"Flumazenil w mieszanym przedawkowaniu"
+],
+"call": [
+"Szerokie QRS, QTc powyżej 500 ms, drgawki, śpiączka lub hipotensja → OIT",
+"Jakakolwiek wątpliwość → ośrodek informacji toksykologicznej"
+],
+"out": [
+"Wykonano drugie EKG",
+"Obserwacja ≥ 6 h, 24 h przy lekach o przedłużonym uwalnianiu",
+"Odczytano wynik paracetamolu",
+"Oceniono ryzyko samobójstwa"
+],
+"kw": [
+"zatrucie",
+"przedawkowanie",
+"tabletki",
+"połknięcie",
+"leki psychotropowe",
+"toksydrom"
+],
+"ref": "AHA toxicology focused update 2023, AACT/EAPCCT charcoal 2005"
+},
+{
+"id": "126",
+"sp": "toxi",
+"t": "Przedawkowanie paracetamolu",
+"s": "≥ 10 g lub ≥ 200 mg/kg jednorazowo albo powtarzane duże dawki",
+"sev": "high",
+"k": [
+[
+"150 mcg/ml",
+"po 4 h: leczyć"
+],
+[
+"8 h",
+"odtrutka skuteczna prawie w 100%"
+],
+[
+"300 mg/kg",
+"acetylocysteina i.v. łącznie"
+]
+],
+"ask": [
+"Godzina, dawka, przedłużone uwalnianie?",
+"Stężenie po ≥ 4 h, nie wcześniej",
+"ALT, INR, kreatynina, gazometria, mleczany",
+"Dawki powtarzane lub nieznana godzina: bez nomogramu"
+],
+"pearl": "W 1. dobie czuje się dobrze. Wątroba zawodzi w 3. dobie.",
+"steps": [
+{
+"h": "Do 4 h, przytomny",
+"d": [
+"Węgiel aktywowany · 50 g p.o."
+],
+"n": "Później przy masywnym lub o przedłużonym uwalnianiu."
+},
+{
+"h": "Acetylocysteina: worek 1",
+"d": [
+"Acetylocysteina · 150 mg/kg i.v."
+],
+"n": "W 200 ml 5% glukozy w 60 min. Wszystkie worki: masa maks. 100 kg (UK 110 kg)."
+},
+{
+"h": "Worek 2",
+"d": [
+"Acetylocysteina · 50 mg/kg i.v."
+],
+"n": "W 500 ml 5% glukozy w 4 h."
+},
+{
+"h": "Worek 3",
+"d": [
+"Acetylocysteina · 100 mg/kg i.v."
+],
+"n": "W 1000 ml 5% glukozy w 16 h. Powtarzać do spełnienia kryteriów zakończenia."
+},
+{
+"h": "Kiedy zacząć bez czekania",
+"d": [],
+"n": "Ponad 8 h, nieprawidłowe ALT, nieznana godzina ze stężeniem powyżej 20 mcg/ml lub brak wyniku do 8 h."
+}
+],
+"warn": [
+"Zakończenie po 21 h bez stężenia, ALT i INR",
+"Całkowite przerwanie z powodu zaczerwienienia: przerwa, lek przeciwhistaminowy, wznowić wolniej",
+"Mylenie mg i ml: sprawdzić fiolkę"
+],
+"call": [
+"pH poniżej 7,30, INR powyżej 6,5, kreatynina powyżej 3,4 mg/dl (300 mcmol/l) lub encefalopatia → ośrodek przeszczepiania wątroby",
+"≥ 30 g lub powyżej 300 mcg/ml po 4 h → toksykolog: większa dawka",
+"Powyżej 900 mcg/ml ze śpiączką lub kwasicą → dializa"
+],
+"out": [
+"Zakończyć tylko przy stężeniu < 10 mcg/ml, INR < 2, ALT w normie lub spadającym, dobrym stanie",
+"Worki obliczone przez dwie osoby",
+"Ocena psychiatryczna"
+],
+"kw": [
+"paracetamol",
+"niewydolność wątroby",
+"hepatotoksyczność",
+"przedawkowanie",
+"acetylocysteina"
+],
+"ref": "US and Canada consensus 2023 (Dart), EXTRIP 2014, King's College criteria"
+},
+{
+"id": "127",
+"sp": "toxi",
+"t": "Przedawkowanie opioidów",
+"s": "Wolny oddech, szpilkowate źrenice, zaburzona świadomość",
+"sev": "max",
+"k": [
+[
+"< 12/min",
+"częstość oddechów: działać"
+],
+[
+"Oddech",
+"jest celem, nie przebudzenie"
+],
+[
+"2-3 min",
+"między dawkami"
+]
+],
+"ask": [
+"Częstość oddechów, SpO2, kapnografia",
+"Glikemia",
+"Plastry na skórze, metadon, przedłużone uwalnianie",
+"EKG: QT przy metadonie",
+"Stężenie paracetamolu przy tabletkach złożonych"
+],
+"pearl": "Nalokson działa 30-90 min: wiele opioidów działa dłużej.",
+"steps": [
+{
+"h": "Najpierw wentylować",
+"d": [],
+"n": "Udrożnić drogi oddechowe, worek z maską i tlenem."
+},
+{
+"h": "Oddycha, ale wolno",
+"d": [
+"Nalokson · 0,04-0,1 mg i.v."
+],
+"n": "0,4 mg w 10 ml soli fizj. = 0,04 mg/ml. Co 2-3 min do ≥ 12 oddechów/min."
+},
+{
+"h": "Bezdech lub zbliżające się NZK",
+"d": [
+"Nalokson · 0,4-2 mg i.v."
+],
+"n": "Co 2-3 min. Brak odpowiedzi po 10 mg: szukać innej przyczyny."
+},
+{
+"h": "Brak dostępu i.v.",
+"d": [
+"Nalokson · 4 mg donosowo",
+"Nalokson · 0,4 mg i.m."
+],
+"n": "Powtórzyć po 2-3 min do drugiego nozdrza lub mięśnia."
+},
+{
+"h": "Znowu zasypia",
+"d": [
+"Nalokson · 2/3 skutecznej dawki na godzinę i.v."
+],
+"n": "4 mg w soli fizj., obj. końcowa 250 ml = 16 mcg/ml. Dostosować do oddechu."
+}
+],
+"warn": [
+"2 mg naraz u osoby uzależnionej: wymioty, pobudzenie, obrzęk płuc",
+"Wypis zaraz po przebudzeniu",
+"Czekanie na szpilkowate źrenice: brak ich przy tramadolu, petydynie lub hipoksji",
+"Niesprawdzenie, czy są plastry"
+],
+"call": [
+"Potrzebna druga dawka lub wlew, metadon lub przedłużone uwalnianie → OIT lub łóżko monitorowane",
+"Niskie SpO2 po odwróceniu → obrzęk płuc lub zachłyśnięcie, RTG"
+],
+"out": [
+"Obserwacja ≥ 2 h po ostatnim naloksonie, ≥ 24 h przy metadonie lub przedłużonym uwalnianiu",
+"Częstość oddechów ≥ 12 bez stymulacji",
+"Nalokson do domu",
+"Zapytano o zamiar"
+],
+"kw": [
+"heroina",
+"fentanyl",
+"morfina",
+"metadon",
+"depresja oddechowa",
+"mioza"
+],
+"ref": "AHA toxicology focused update 2023, AHA 2025 special circumstances"
+},
+{
+"id": "128",
+"sp": "toxi",
+"t": "Przedawkowanie benzodiazepin",
+"s": "Senny, prawidłowe parametry, bełkotliwa mowa",
+"sev": "mod",
+"k": [
+[
+"Wspomagające",
+"jest leczeniem"
+],
+[
+"0,2 mg",
+"flumazenil, pierwsza dawka"
+],
+[
+"1 mg",
+"flumazenil, łącznie"
+]
+],
+"ask": [
+"GCS, SpO2, kapnografia",
+"Glikemia i EKG: szerokie QRS oznacza, że to nie tylko to",
+"Stężenie paracetamolu",
+"Także opioidy, alkohol lub TLPD?",
+"Przewlekłe stosowanie lub padaczka"
+],
+"pearl": "Przyjęte same rzadko zabijają. W głębokiej śpiączce szukać czegoś innego.",
+"steps": [
+{
+"h": "Drogi oddechowe i pozycja",
+"d": [],
+"n": "Na boku, tlen w razie potrzeby. Intubować, jeśli nie chroni dróg oddechowych."
+},
+{
+"h": "Wolny oddech",
+"d": [
+"Nalokson · 0,04-0,4 mg i.v."
+],
+"n": "Najpierw, na wypadek udziału opioidu. Co 2-3 min."
+},
+{
+"h": "Hipotensja",
+"d": [
+"NaCl 0,9% · 500 ml i.v."
+],
+"n": "W 15-30 min. Jeśli się utrzymuje, szukać innego leku."
+},
+{
+"h": "Flumazenil: rzadko, tylko gdy spełnione wszystkie warunki",
+"d": [
+"Flumazenil · 0,2 mg i.v."
+],
+"n": "W 30 s, powtarzać 0,1-0,2 mg co 1 min, maks. 1 mg. Czyste przedawkowanie lub jatrogenne, bez przewlekłego stosowania, bez padaczki, prawidłowe EKG."
+},
+{
+"h": "Do 1 h i przytomny",
+"d": [],
+"n": "Węgiel tylko, jeśli przyjęto też coś groźniejszego."
+}
+],
+"warn": [
+"Flumazenil u przewlekle przyjmujących lub z TLPD: oporne drgawki",
+"Flumazenil w NZK: bez zastosowania",
+"Wypis, gdy przestaje działać: działa 1 h, benzodiazepina dłużej",
+"Rozpoznanie na podstawie testu moczu: wiele pomija"
+],
+"call": [
+"GCS ≤ 8 lub rosnące CO2 → OIT",
+"Starszy, zespół kruchości lub lek długo działający → przyjęcie na 24 h"
+],
+"out": [
+"Chodzi i mówi prawidłowo",
+"EKG prawidłowe i powtórzone",
+"Wykluczono paracetamol",
+"Oceniono ryzyko samobójstwa"
+],
+"kw": [
+"diazepam",
+"klonazepam",
+"alprazolam",
+"leki uspokajające",
+"senność",
+"tabletki"
+],
+"ref": "AHA toxicology focused update 2023"
+},
+{
+"id": "129",
+"sp": "toxi",
+"t": "Przedawkowanie trójpierścieniowych leków przeciwdepresyjnych",
+"s": "Przyjęto TLPD, senność, tachykardia lub szerokie QRS",
+"sev": "max",
+"k": [
+[
+"QRS > 100 ms",
+"drgawki: wodorowęglan"
+],
+[
+"QRS > 160 ms",
+"arytmia komorowa"
+],
+[
+"6 h",
+"do tego czasu się pogarszają"
+]
+],
+"ask": [
+"EKG od razu, potem co 30-60 min do stabilizacji",
+"QRS w II, R w aVR powyżej 3 mm, R/S w aVR powyżej 0,7",
+"Gazometria, sód, potas",
+"Stężenie paracetamolu"
+],
+"pearl": "Teraz przytomny, za 30 min śpiączka: monitorować od drzwi.",
+"steps": [
+{
+"h": "QRS powyżej 100 ms, arytmia lub hipotensja",
+"d": [
+"Wodorowęglan sodu 8,4% · 1-2 mEq/kg i.v."
+],
+"n": "W 1-5 min (1 ml = 1 mEq). Powtarzać co 5 min do QRS poniżej 100 ms."
+},
+{
+"h": "Podtrzymać",
+"d": [
+"Wodorowęglan sodu · 150 mEq/l i.v."
+],
+"n": "150 ml 8,4% w 850 ml 5% glukozy, 1-3 ml/kg/h. pH 7,45-7,55, sód poniżej 155, kontrolować potas."
+},
+{
+"h": "Drgawki",
+"d": [
+"Diazepam · 10 mg i.v.",
+"Lorazepam · 4 mg i.v."
+],
+"n": "Wybrać jeden, w 2-5 min."
+},
+{
+"h": "Hipotensja się utrzymuje",
+"d": [
+"Noradrenalina · 0,1 mcg/kg/min i.v."
+],
+"n": "8 mg w 250 ml 5% glukozy (32 mcg/ml). Po soli fizj. 500-1000 ml i wodorowęglanie."
+},
+{
+"h": "Arytmia mimo pH 7,55",
+"d": [
+"Lidokaina · 1-1,5 mg/kg i.v.",
+"Emulsja lipidowa 20% · 1,5 ml/kg i.v."
+],
+"n": "Lidokaina w 2-3 min. Emulsja maks. 100 ml w 2-3 min, ostateczność."
+}
+],
+"warn": [
+"Fenytoina, amiodaron lub prokainamid",
+"Flumazenil lub fizostygmina",
+"Wzrost CO2 podczas intubacji: NZK",
+"Zbyt wczesne zakończenie RKO"
+],
+"call": [
+"QRS powyżej 100 ms, drgawki lub GCS poniżej 15 → OIT",
+"Oporny wstrząs → ośrodek ECMO"
+],
+"out": [
+"QRS prawidłowe bez wodorowęglanu",
+"6 h bez objawów i prawidłowe EKG: bezpieczny somatycznie",
+"Oceniono ryzyko samobójstwa"
+],
+"kw": [
+"amitryptylina",
+"TLPD",
+"szerokie QRS",
+"antycholinergiczne",
+"przedawkowanie leków psychotropowych",
+"śpiączka"
+],
+"ref": "AHA toxicology focused update 2023"
+},
+{
+"id": "130",
+"sp": "toxi",
+"t": "Przedawkowanie beta-blokera",
+"s": "Bradykardia i hipotensja po beta-blokerze",
+"sev": "max",
+"k": [
+[
+"2-10 mg i.v.",
+"glukagon"
+],
+[
+"1 j./kg",
+"bolus insuliny"
+],
+[
+"Propranolol",
+"szerokie QRS i drgawki"
+]
+],
+"ask": [
+"Jaki, ile, przedłużone uwalnianie?",
+"EKG: PR, QRS (propranolol), QT (sotalol)",
+"Glikemia, potas, gazometria, mleczany",
+"Echo przyłóżkowe: czy się kurczy?"
+],
+"pearl": "Glikemia niska lub prawidłowa: beta-bloker. Wysoka: antagonista wapnia.",
+"steps": [
+{
+"h": "Pierwsze działania",
+"d": [
+"Atropina · 1 mg i.v.",
+"NaCl 0,9% · 500 ml i.v."
+],
+"n": "Atropina co 3-5 min, maks. 3 mg. Do 1 h i przytomny: węgiel 50 g p.o."
+},
+{
+"h": "Glukagon",
+"d": [
+"Glukagon · 5 mg i.v."
+],
+"n": "W 5-10 min (zakres 2-10 mg), powtórzyć raz. Jeśli działa: 1-15 mg/h. Wymioty: ondansetron 4 mg i.v."
+},
+{
+"h": "Jednocześnie lek wazopresyjny",
+"d": [
+"Adrenalina · 0,05-0,5 mcg/kg/min i.v."
+],
+"n": "4 mg w 250 ml 5% glukozy (16 mcg/ml). Noradrenalina przy rozszerzonych naczyniach."
+},
+{
+"h": "Duże dawki insuliny, wcześnie",
+"d": [
+"Insulina krótkodziałająca · 1 j./kg i.v.",
+"Glukoza · 25 g i.v."
+],
+"n": "Glukoza poniżej 200 mg/dl (11 mmol/l). Potem insulina 1 j./kg/h (1 j./ml; zagęścić przy większych dawkach), do 10, z 10% glukozą 5 ml/kg/h."
+},
+{
+"h": "Swoiste",
+"d": [
+"Propranolol: wodorowęglan sodu · 1-2 mEq/kg i.v.",
+"Sotalol: siarczan magnezu · 2 g i.v."
+],
+"n": "Wodorowęglan w 1-5 min przy QRS powyżej 100 ms. Magnez w 10-15 min przy długim QT."
+}
+],
+"warn": [
+"Późne włączenie insuliny: działa po 15-45 min",
+"Insulina przy potasie poniżej 2,8-3 mEq/l: najpierw uzupełnić",
+"Zaufanie do prawidłowej pierwszej godziny"
+],
+"call": [
+"Hipotensja lub bradykardia → OIT",
+"Brak odpowiedzi → stymulacja i ośrodek ECMO"
+],
+"out": [
+"Glikemia co 15-30 min, potas co 1 h",
+"EKG co 1-2 h",
+"Obserwacja ≥ 6 h, sotalol ≥ 12 h, przedłużone uwalnianie 24 h"
+],
+"kw": [
+"propranolol",
+"atenolol",
+"bradykardia",
+"hipotensja",
+"wstrząs kardiogenny"
+],
+"ref": "AHA toxicology focused update 2023"
+},
+{
+"id": "131",
+"sp": "toxi",
+"t": "Przedawkowanie antagonisty wapnia",
+"s": "Hipotensja z wysoką glikemią po antagoniście wapnia",
+"sev": "max",
+"k": [
+[
+"30-60 ml",
+"glukonian wapnia 10%"
+],
+[
+"1 j./kg",
+"bolus insuliny"
+],
+[
+"24 h",
+"obserwacja przy przedłużonym uwalnianiu"
+]
+],
+"ask": [
+"Werapamil, diltiazem (serce) czy amlodypina (naczynia)?",
+"EKG: bradykardia, blok AV",
+"Glikemia, wapń zjonizowany, potas, mleczany",
+"Echo przyłóżkowe: pompa czy naczynia?"
+],
+"pearl": "Przytomny nawet we wstrząsie: to nie znaczy, że lekko.",
+"steps": [
+{
+"h": "Dekontaminacja",
+"d": [
+"Węgiel aktywowany · 50 g p.o."
+],
+"n": "Przytomny, do 1 h (4 h przy przedłużonym uwalnianiu). Płukanie całego jelita, jeśli stabilny."
+},
+{
+"h": "Wapń",
+"d": [
+"Glukonian wapnia 10% · 30-60 ml i.v.",
+"Chlorek wapnia 10% · 10-20 ml i.v."
+],
+"n": "Wybrać jeden, w 10 min. Chlorek przez linię centralną. Powtarzać co 10-20 min, do 3-4 dawek."
+},
+{
+"h": "Od razu lek wazopresyjny",
+"d": [
+"Noradrenalina · 0,1 mcg/kg/min i.v.",
+"Adrenalina · 0,1 mcg/kg/min i.v."
+],
+"n": "Noradrenalina przy rozszerzonych naczyniach: 8 mg w 250 ml 5% glukozy (32 mcg/ml). Adrenalina przy słabym sercu: 4 mg w 250 ml (16 mcg/ml)."
+},
+{
+"h": "Duże dawki insuliny",
+"d": [
+"Insulina krótkodziałająca · 1 j./kg i.v.",
+"Glukoza · 25 g i.v."
+],
+"n": "Glukoza poniżej 200 mg/dl (11 mmol/l). Potem insulina 1 j./kg/h (1 j./ml; zagęścić przy większych dawkach), do 10, z 10% glukozą 5 ml/kg/h."
+},
+{
+"h": "Bradykardia",
+"d": [
+"Atropina · 1 mg i.v."
+],
+"n": "Co 3-5 min, maks. 3 mg. Potem stymulacja."
+}
+],
+"warn": [
+"Wczesny wypis: późny wstrząs po 12-24 h",
+"Litry płynów: obrzęk płuc",
+"Insulina przy potasie poniżej 2,8-3 mEq/l: najpierw uzupełnić"
+],
+"call": [
+"Jakikolwiek objaw lub przedłużone uwalnianie → OIT",
+"Oporny wstrząs → ośrodek ECMO",
+"Oporna wazoplegia → toksykolog: błękit metylenowy 1-2 mg/kg i.v. w 5 min (nie przy niedoborze G6PD ani SSRI)"
+],
+"out": [
+"Glikemia co 15-30 min",
+"Potas co 1 h",
+"Wapń zjonizowany poniżej dwukrotności normy"
+],
+"kw": [
+"werapamil",
+"diltiazem",
+"amlodypina",
+"wstrząs",
+"blok serca",
+"hiperglikemia"
+],
+"ref": "AHA toxicology focused update 2023, expert consensus 2017 (St-Onge)"
+},
+{
+"id": "132",
+"sp": "toxi",
+"t": "Zatrucie digoksyną",
+"s": "Jakakolwiek arytmia, nudności lub żółte widzenie na digoksynie",
+"sev": "high",
+"k": [
+[
+"K⁺ > 5 mEq/l",
+"ostre: podać przeciwciała"
+],
+[
+"0,5 mg",
+"digoksyny wiąże jedna fiolka"
+],
+[
+"6 h",
+"stężenie wiarygodne dopiero po tym czasie"
+]
+],
+"ask": [
+"EKG: pobudzenia dodatkowe z blokiem, wolne AF, dwukierunkowy VT",
+"Potas, magnez, kreatynina",
+"Stężenie ≥ 6 h po ostatniej dawce",
+"Ostre czy przewlekłe? Amiodaron, werapamil, makrolidy?"
+],
+"pearl": "Przewlekłe: stężenie może być ledwo podwyższone.",
+"steps": [
+{
+"h": "Wskazania do przeciwciał",
+"d": [],
+"n": "Groźna arytmia, wstrząs, potas powyżej 5 mEq/l w ostrym, ≥ 10 mg przyjęte lub stężenie ≥ 10 ng/ml po 6 h."
+},
+{
+"h": "Przeciwciała przeciw digoksynie (Fab)",
+"d": [
+"Ostre, dawka nieznana · 10-20 fiolek i.v.",
+"Przewlekłe · stężenie (ng/ml) x kg / 100 = liczba fiolek i.v."
+],
+"n": "Ostre, dawka znana: przyjęte mg x 0,8 / 0,5. Przewlekłe, stężenie nieznane: 3-6 fiolek. W 100 ml soli fizj. w 30 min, w NZK w bolusie."
+},
+{
+"h": "Bradykardia w oczekiwaniu na przeciwciała",
+"d": [
+"Atropina · 0,5-1 mg i.v."
+],
+"n": "Co 3-5 min, maks. 3 mg. Stymulacja zewnętrzna."
+},
+{
+"h": "Arytmia komorowa w oczekiwaniu na przeciwciała",
+"d": [
+"Lidokaina · 1-1,5 mg/kg i.v.",
+"Siarczan magnezu · 2 g i.v."
+],
+"n": "Lidokaina w 2-3 min. Magnez w 10-15 min, nie w niewydolności nerek ani bloku."
+},
+{
+"h": "Potas",
+"d": [
+"Chlorek potasu · 10 mEq/h i.v."
+],
+"n": "10 mEq w 100 ml soli fizj. w 1 h. Tylko przewlekłe, poniżej 4 mEq/l. Wysoki potas: korygują go przeciwciała."
+}
+],
+"warn": [
+"Wapń na wysoki potas z opóźnieniem przeciwciał",
+"Niepotrzebna kardiowersja: VF. Jeśli nieunikniona, najmniejsza energia",
+"Stężenie digoksyny po przeciwciałach: fałszywie wysokie",
+"Potas przy bloku lub niewydolności nerek"
+],
+"call": [
+"Wskazane przeciwciała → podać przed przekazaniem, OIT",
+"Niedostępne → stymulacja, pilne przekazanie"
+],
+"out": [
+"Ciągłe EKG ≥ 6 h",
+"Potas co 1-2 h: spada",
+"Kreatynina, przyczyna kumulacji"
+],
+"kw": [
+"naparstnica",
+"bradykardia",
+"żółte widzenie",
+"nudności",
+"AF",
+"hiperkaliemia"
+],
+"ref": "AHA toxicology focused update 2023, DigiFab label"
+},
+{
+"id": "133",
+"sp": "toxi",
+"t": "Zatrucie salicylanami",
+"s": "Szumy uszne, szybki oddech, mieszane zaburzenia kwasowo-zasadowe",
+"sev": "high",
+"k": [
+[
+"150 mg/kg",
+"dawka toksyczna"
+],
+[
+"Szumy uszne",
+"wczesny objaw"
+],
+[
+"100 mg/dl",
+"dializa (7,2 mmol/l)"
+]
+],
+"ask": [
+"Stężenie od razu, co 2 h do dwóch spadków",
+"Gazometria: zasadowica oddechowa + kwasica metaboliczna",
+"Potas, glikemia, kreatynina, INR",
+"Salicylan metylu, przedłużone uwalnianie, przewlekłe stosowanie?"
+],
+"pearl": "Prawidłowe pH przy CO2 20 to już ciężkie zatrucie. Gdy oddech słabnie, umierają.",
+"steps": [
+{
+"h": "Węgiel, przytomny",
+"d": [
+"Węgiel aktywowany · 50 g p.o."
+],
+"n": "Do 4 h lub później. Powtarzać 25-50 g co 4 h, jeśli stężenie rośnie."
+},
+{
+"h": "Uzupełnić objętość",
+"d": [
+"NaCl 0,9% · 1-2 l i.v."
+],
+"n": "W 1-2 h. Bardzo odwodniony, ale uważać na obrzęk płuc."
+},
+{
+"h": "Alkalizować",
+"d": [
+"Wodorowęglan sodu 8,4% · 1-2 mEq/kg i.v.",
+"Wodorowęglan · 150 mEq w 1 l 5% glukozy i.v."
+],
+"n": "Bolus w 5 min, potem 150-250 ml/h. pH moczu 7,5-8, pH krwi do 7,55."
+},
+{
+"h": "Potas",
+"d": [
+"Chlorek potasu · 40 mEq dodane do każdego 1 l wlewu"
+],
+"n": "Jeśli oddaje mocz i potas niewysoki: bez niego mocz się nie zalkalizuje. Cel 4-5 mEq/l."
+},
+{
+"h": "Splątany",
+"d": [
+"Glukoza · 25 g i.v."
+],
+"n": "Nawet przy prawidłowej glikemii."
+}
+],
+"warn": [
+"Intubacja bez intensywnej wentylacji: kwasica i NZK",
+"Sedacja: zwalnia oddech ratujący życie",
+"Jedno prawidłowe stężenie: wchłanianie jest wolne",
+"Mylenie mg/dl z mg/l"
+],
+"call": [
+"Stężenie powyżej 100 mg/dl (90 w niewydolności nerek), splątanie, hipoksemia lub pH ≤ 7,20 → dializa od razu",
+"Jakiekolwiek zaburzenia świadomości → OIT"
+],
+"out": [
+"Stężenia spadają w dwóch próbkach",
+"pH moczu co godzinę",
+"Potas co 2 h",
+"Wypis tylko przy stężeniu < 30 mg/dl i dobrym stanie"
+],
+"kw": [
+"aspiryna",
+"dzwonienie w uszach",
+"hiperwentylacja",
+"kwasica",
+"gorączka"
+],
+"ref": "EXTRIP 2015, ACMT salicylate guidance 2015"
+},
+{
+"id": "134",
+"sp": "toxi",
+"t": "Zatrucie związkami fosforoorganicznymi",
+"s": "Wąskie źrenice, wydzielina, wolne tętno, osłabienie",
+"sev": "max",
+"k": [
+[
+"Suche płuca",
+"to cel atropiny"
+],
+[
+"Podwajać",
+"atropinę co 5 min"
+],
+[
+"ŚOI",
+"przed dotknięciem pacjenta"
+]
+],
+"ask": [
+"Wydzielina, świsty, źrenice, poty, drżenia mięśni",
+"Tętno, ciśnienie, SpO2",
+"Cholinesteraza, jeśli dostępna, nie czekać na nią",
+"EKG: QT",
+"Nazwa pestycydu i godzina"
+],
+"pearl": "Toną we własnej wydzielinie: to właśnie musi wysuszyć atropina.",
+"steps": [
+{
+"h": "Chronić się i odkazić",
+"d": [],
+"n": "Rękawice, maska, fartuch. Zdjąć całe ubranie, umyć wodą z mydłem."
+},
+{
+"h": "Drogi oddechowe",
+"d": [
+"Rokuronium · 1,2 mg/kg i.v."
+],
+"n": "Ssak, tlen, wczesna intubacja. Nigdy suksametonium."
+},
+{
+"h": "Atropina, aż płuca będą suche",
+"d": [
+"Atropina · 1-2 mg i.v."
+],
+"n": "Podwajać co 5 min: 2, 4, 8, 16 mg. Cel: czyste płuca, tętno powyżej 80, skurczowe powyżej 80 mmHg."
+},
+{
+"h": "Utrzymać wlew atropiny",
+"d": [
+"Wlew atropiny · 10-20% dawki łącznej na godzinę i.v."
+],
+"n": "Wznowić bolusy, gdy świsty wrócą."
+},
+{
+"h": "Oksym i benzodiazepina",
+"d": [
+"Pralidoksym · 30 mg/kg i.v., maks. 2 g",
+"Diazepam · 10 mg i.v."
+],
+"n": "Pralidoksym w 100 ml w 30 min, potem 8 mg/kg/h (maks. 650 mg/h). Alternatywa: obidoksym 250 mg i.v., potem 750 mg/24 h. Diazepam na drgawki lub pobudzenie."
+}
+],
+"warn": [
+"Odstawienie atropiny z powodu szybkiego tętna",
+"Ocena na podstawie źrenic",
+"Oksym bez wcześniejszej atropiny",
+"Zapomnienie o późnym osłabieniu po 24-96 h: zginanie szyi"
+],
+"call": [
+"Każdy przypadek objawowy → OIT",
+"Osłabienie szyi lub oddychania → intubować"
+],
+"out": [
+"Płuca czyste, kontrola co 15 min",
+"Zginanie szyi i pojemność życiowa",
+"Nadmiar atropiny: gorączka, majaczenie, brak perystaltyki",
+"Obserwacja ≥ 24 h"
+],
+"kw": [
+"pestycyd",
+"środek owadobójczy",
+"karbaminiany",
+"mioza",
+"ślinotok",
+"bradykardia",
+"środek paralityczno-drgawkowy"
+],
+"ref": "AHA toxicology focused update 2023, Eddleston Lancet 2008"
+},
+{
+"id": "135",
+"sp": "toxi",
+"t": "Zatrucie tlenkiem węgla",
+"s": "Ból głowy u kilku osób lub ofiara pożaru",
+"sev": "high",
+"k": [
+[
+"SpO2",
+"prawidłowe: kłamie"
+],
+[
+"≥ 25%",
+"COHb: hiperbaria"
+],
+[
+"60-90 min",
+"okres półtrwania na 100% tlenie"
+]
+],
+"ask": [
+"COHb w CO-oksymetrii, wystarczy krew żylna",
+"EKG i troponina",
+"Mleczany, gazometria",
+"Test ciążowy, badanie neurologiczne",
+"Kto jeszcze tam był? Gdzie? Jak długo?"
+],
+"pearl": "Pulsoksymetr odczytuje CO jako tlen: 100% u kogoś, kto się dusi.",
+"steps": [
+{
+"h": "Tlen od razu",
+"d": [
+"Tlen 100% · 15 l/min przez maskę z rezerwuarem"
+],
+"n": "Przed wynikiem, aż COHb spadnie poniżej 5% i ustąpią objawy, zwykle ≥ 6 h."
+},
+{
+"h": "Śpiączka lub oparzenie dróg oddechowych",
+"d": [],
+"n": "Intubować, FiO2 100%."
+},
+{
+"h": "Pożar ze śpiączką, wstrząsem lub mleczanami ≥ 8 mmol/l: dodać leczenie cyjanków",
+"d": [
+"Hydroksokobalamina · 5 g i.v."
+],
+"n": "W 200 ml soli fizj. w 15 min. Można powtórzyć 5 g. Najpierw pobrać krew: zaburza CO-oksymetrię."
+},
+{
+"h": "Rozważyć tlen hiperbaryczny",
+"d": [],
+"n": "Utrata przytomności, deficyt, niedokrwienie, COHb ≥ 25% lub ciąża z COHb ≥ 15%. Najlepiej w ciągu 6 h."
+},
+{
+"h": "Drgawki",
+"d": [
+"Diazepam · 5-10 mg i.v."
+],
+"n": "W 2-5 min."
+}
+],
+"warn": [
+"Wypis, bo SpO2 wynosi 99%",
+"Rozpoznanie grypy, migreny lub zatrucia pokarmowego u całej rodziny",
+"Wykluczenie, bo COHb jest niskie po godzinach tlenoterapii",
+"Wypis do domu z tym samym źródłem"
+],
+"call": [
+"Kryteria hiperbarii → ośrodek hiperbaryczny",
+"Podwyższona troponina lub zmiany w EKG → kardiolog"
+],
+"out": [
+"COHb poniżej 5% i prawidłowe badanie",
+"Wezwano inne narażone osoby",
+"Źródło usunięte przed powrotem do domu",
+"Uprzedzono o zmianach pamięci lub nastroju po 2-40 dniach"
+],
+"kw": [
+"CO",
+"piecyk",
+"czad",
+"dym",
+"ból głowy",
+"karboksyhemoglobina"
+],
+"ref": "UHMS 2020, ACEP carbon monoxide 2017, AHA toxicology focused update 2023"
+},
+{
+"id": "136",
+"sp": "toxi",
+"t": "Zatrucie kokainą i amfetaminą",
+"s": "Pobudzenie, tachykardia, wysokie ciśnienie, szerokie źrenice",
+"sev": "high",
+"k": [
+[
+"Benzodiazepiny",
+"pierwszy rzut na wszystko"
+],
+[
+"≥ 40 °C",
+"chłodzić od razu, to zabija"
+],
+[
+"QRS > 120 ms",
+"wodorowęglan"
+]
+],
+"ask": [
+"Temperatura głęboka",
+"EKG i troponina: niedokrwienie, QRS",
+"Sód, CK, potas, kreatynina, glikemia",
+"MDMA: niski sód",
+"Narkotyki przemycane w ciele?"
+],
+"pearl": "Gorączka zabija częściej niż ciśnienie.",
+"steps": [
+{
+"h": "Uspokoić: poprawia serce, ciśnienie i temperaturę",
+"d": [
+"Diazepam · 5-10 mg i.v.",
+"Midazolam · 5 mg i.m."
+],
+"n": "Wybrać jeden. Diazepam w 2 min, co 5-10 min do uspokojenia. I.m. przy braku dostępu."
+},
+{
+"h": "Powyżej 40 °C",
+"d": [
+"Rokuronium · 1,2 mg/kg i.v."
+],
+"n": "Woda z lodem lub mokre prześcieradła z wentylatorami, do poniżej 39 °C w 30 min. Nie spada: intubować i zwiotczyć."
+},
+{
+"h": "Ból w klatce lub nadal wysokie ciśnienie",
+"d": [
+"Nitrogliceryna · 0,4 mg podjęzykowo",
+"Aspiryna · 300 mg p.o.",
+"Fentolamina · 1-2,5 mg i.v."
+],
+"n": "Nitrogliceryna co 5 min, maks. 3. Fentolamina w 2 min, powtórzyć po 5-10 min."
+},
+{
+"h": "Szerokie QRS lub arytmia komorowa",
+"d": [
+"Wodorowęglan sodu 8,4% · 1-2 mEq/kg i.v.",
+"Lidokaina · 1-1,5 mg/kg i.v."
+],
+"n": "Wodorowęglan w 1-5 min. Lidokaina w 2-3 min, jeśli się utrzymuje."
+},
+{
+"h": "MDMA z drgawkami i niskim sodem",
+"d": [
+"NaCl 3% · 150 ml i.v."
+],
+"n": "W 10-20 min."
+}
+],
+"warn": [
+"Sam beta-bloker w ostrym zatruciu kokainą: skurcz naczyń",
+"Unieruchomienie pasami bez sedacji",
+"Najpierw haloperydol: drgawki i przegrzanie",
+"Suksametonium przy wysokiej CK lub potasie"
+],
+"call": [
+"Temperatura ≥ 40 °C, drgawki lub arytmia → OIT",
+"Uniesienie ST → hemodynamika",
+"Narkotyki w ciele i objawy → chirurg"
+],
+"out": [
+"Temperatura poniżej 38,5 °C",
+"Powtórzyć EKG i troponinę",
+"CK i kreatynina spadają",
+"Obserwacja 6-9 h po bólu w klatce"
+],
+"kw": [
+"stymulanty",
+"MDMA",
+"metamfetamina",
+"ból w klatce piersiowej",
+"hipertermia",
+"sympatykomimetyczne"
+],
+"ref": "AHA toxicology focused update 2023, AHA cocaine chest pain 2008"
+},
+{
+"id": "137",
+"sp": "toxi",
+"t": "Metanol i glikol etylenowy",
+"s": "Kwasica z dużą luką anionową, „pijany” bez alkoholu",
+"sev": "max",
+"k": [
+[
+"15 mg/kg",
+"fomepizol, pierwsza dawka"
+],
+[
+"pH ≤ 7,15",
+"dializa"
+],
+[
+"Niewyraźne widzenie",
+"metanol"
+]
+],
+"ask": [
+"Gazometria, mleczany, sód, mocznik, glikemia, chlorki",
+"Osmolalność zmierzona: luka powyżej 10",
+"Stężenia metanolu, glikolu etylenowego, etanolu: nie czekać",
+"Wapń i kreatynina (glikol etylenowy)",
+"Dno oka i widzenie"
+],
+"pearl": "Wcześnie: luka osmolalna, bez kwasicy. Późno: odwrotnie.",
+"steps": [
+{
+"h": "Zablokować metabolizm, wybrać jeden",
+"d": [
+"Fomepizol · 15 mg/kg i.v.",
+"Etanol 10% v/v · 8 ml/kg i.v."
+],
+"n": "Fomepizol w 100 ml w 30 min, potem 10 mg/kg co 12 h (4 dawki), następnie 15 mg/kg co 12 h. Etanol: w 30-60 min, potem 1-2 ml/kg/h, stężenie we krwi 100-150 mg/dl."
+},
+{
+"h": "pH poniżej 7,30",
+"d": [
+"Wodorowęglan sodu 8,4% · 1-2 mEq/kg i.v."
+],
+"n": "W 5-10 min, powtarzać do pH powyżej 7,35."
+},
+{
+"h": "Metanol: kofaktor",
+"d": [
+"Kwas folinowy · 50 mg i.v. co 6 h"
+],
+"n": "W 100 ml w 30 min. Lub kwas foliowy, ta sama dawka."
+},
+{
+"h": "Glikol etylenowy: kofaktory",
+"d": [
+"Tiamina · 100 mg i.v. raz na dobę",
+"Pirydoksyna · 50 mg i.v. co 6 h"
+],
+"n": "Tiamina w 30 min. Wapń tylko przy objawach: wytrąca się."
+},
+{
+"h": "Dializa",
+"d": [],
+"n": "W jej trakcie: fomepizol co 4 h lub etanol 2-3,5 ml/kg/h."
+}
+],
+"warn": [
+"Czekanie na stężenia lub objawy: ślepota jest trwała",
+"Uspokojenie się prawidłową luką osmolalną",
+"Podawanie etanolu razem z fomepizolem",
+"Etanol bez kontroli glikemii co 1-2 h"
+],
+"call": [
+"pH ≤ 7,15, utrata wzroku, śpiączka, drgawki, niewydolność nerek, luka anionowa powyżej 24 (metanol) lub 27 (glikol etylenowy) → dializa od razu"
+],
+"out": [
+"Gazometria co 2 h",
+"Udokumentowano widzenie",
+"Wezwać inne osoby, które to piły"
+],
+"kw": [
+"płyn do chłodnic",
+"bimber",
+"ślepota",
+"luka anionowa",
+"luka osmolalna",
+"toksyczne alkohole"
+],
+"ref": "EXTRIP 2015 (methanol) and 2023 (ethylene glycol)"
+},
+{
+"id": "138",
+"sp": "toxi",
+"t": "Ostre zatrucie alkoholem",
+"s": "Pijany: czy można pozwolić mu to odespać?",
+"sev": "mod",
+"k": [
+[
+"Glikemia",
+"zawsze, w pierwszej minucie"
+],
+[
+"Lepiej z godziny na godzinę",
+"albo to coś innego"
+],
+[
+"Tiamina",
+"przed wyjściem"
+]
+],
+"ask": [
+"Glikemia, temperatura, SpO2",
+"GCS, źrenice, uraz głowy",
+"TK przy urazie, leku przeciwkrzepliwym, deficycie lub braku poprawy",
+"Inne substancje. Stężenie paracetamolu przy samouszkodzeniu",
+"Gazometria przy szybkim oddechu lub ciężkim stanie"
+],
+"pearl": "Alkohol tłumaczy to tylko, jeśli stan poprawia się z godziny na godzinę.",
+"steps": [
+{
+"h": "Drogi oddechowe",
+"d": [],
+"n": "Na boku, monitorowany, głowa uniesiona. Intubować przy braku odruchu gardłowego i wymiotach."
+},
+{
+"h": "Glikemia poniżej 60 mg/dl (3,3 mmol/l)",
+"d": [
+"Glukoza · 25 g i.v."
+],
+"n": "50 ml 50%. Nie opóźniać z powodu tiaminy."
+},
+{
+"h": "Pije przewlekle lub niedożywiony: tiamina",
+"d": [
+"Tiamina · 100-200 mg i.v."
+],
+"n": "W 100 ml w 30 min. Splątanie, objawy oczne lub niepewny chód: 500 mg co 8 h, leczyć jak Wernickego."
+},
+{
+"h": "Wymioty",
+"d": [
+"Ondansetron · 4 mg i.v."
+],
+"n": "W 2-5 min. Sól fizj. 500-1000 ml tylko przy odwodnieniu: nie trzeźwi."
+},
+{
+"h": "Niebezpieczne pobudzenie",
+"d": [
+"Haloperydol · 5 mg i.m."
+],
+"n": "Lub droperydol 5 mg i.m. Benzodiazepina tylko w odstawieniu: depresja oddechowa."
+}
+],
+"warn": [
+"Benzodiazepina, bo czuć alkohol",
+"Niezdjęcie koca: hipotermia, obrażenia",
+"Uraz głowy przypisany alkoholowi",
+"Wypis w pojedynkę lub gdy nie może chodzić"
+],
+"call": [
+"GCS ≤ 8 lub brak poprawy w 3-4 h → TK i OIT",
+"Kwasica → toksyczne alkohole lub kwasica ketonowa"
+],
+"out": [
+"Chodzi, mówi i je",
+"Powtórzyć badanie neurologiczne",
+"Zapytano o ryzyko odstawienia: ostatni alkohol, wcześniejsze drgawki",
+"Wraca do domu z kimś"
+],
+"kw": [
+"pijany",
+"etanol",
+"nietrzeźwy",
+"hipoglikemia",
+"upojenie"
+],
+"ref": "Standard ED practice; EFNS Wernicke 2010"
+},
+{
+"id": "139",
+"sp": "toxi",
+"t": "Zespół odstawienia alkoholu i majaczenie drżenne",
+"s": "Drżenie, poty, lęk 6-72 h po ostatnim alkoholu",
+"sev": "high",
+"k": [
+[
+"CIWA-Ar ≥ 10",
+"włączyć benzodiazepinę"
+],
+[
+"6-48 h",
+"drgawki"
+],
+[
+"48-96 h",
+"majaczenie drżenne"
+]
+],
+"ask": [
+"Ostatni alkohol, wcześniejsze majaczenie lub drgawki",
+"CIWA-Ar co 1-2 h",
+"Glikemia, potas, magnez, fosforany",
+"Zakażenie, uraz głowy, zapalenie trzustki, krwawienie"
+],
+"pearl": "Benzodiazepina na drżenie, tiamina dla mózgu: obie w pierwszej godzinie.",
+"steps": [
+{
+"h": "Tiamina u wszystkich, przed glukozą lub razem",
+"d": [
+"Profilaktyka: tiamina · 100-200 mg i.v. raz na dobę",
+"Podejrzenie Wernickego: tiamina · 500 mg i.v. co 8 h"
+],
+"n": "W 100 ml w 30 min. Wernicke: 3-5 dni. Nigdy nie opóźniać glukozy w hipoglikemii."
+},
+{
+"h": "CIWA-Ar 10-18",
+"d": [
+"Diazepam · 10-20 mg p.o.",
+"Lorazepam · 2-4 mg p.o."
+],
+"n": "Wybrać jeden, co 1-2 h do poniżej 10. Lorazepam w chorobie wątroby lub u starszych."
+},
+{
+"h": "CIWA-Ar ≥ 19, drgawki lub majaczenie",
+"d": [
+"Diazepam · 10 mg i.v.",
+"Lorazepam · 2-4 mg i.v."
+],
+"n": "Wybrać jeden. Diazepam w 2 min, co 5-10 min. Lorazepam w 2 min, co 15-20 min. Cel: spokojny, ale wybudzalny."
+},
+{
+"h": "Oporne, monitorowany",
+"d": [
+"Fenobarbital · 10 mg/kg i.v."
+],
+"n": "Idealna masa ciała, w 100 ml w 30 min. OIT, gotowość do zabezpieczenia dróg oddechowych."
+},
+{
+"h": "Elektrolity",
+"d": [
+"Siarczan magnezu · 2 g i.v."
+],
+"n": "W 1 h przy niskim. Potas i fosforany w razie potrzeby."
+}
+],
+"warn": [
+"Sam haloperydol: drgawki i długi QT",
+"Fenytoina: bez korzyści",
+"Małe stałe dawki mimo pogorszenia",
+"Benzodiazepina u nietrzeźwego bez objawów odstawienia"
+],
+"call": [
+"Majaczenie, powtarzające się drgawki lub ponad 50 mg diazepamu w 1 h → OIT",
+"Pierwsze drgawki lub objawy ogniskowe → TK"
+],
+"out": [
+"CIWA-Ar poniżej 10 w dwóch pomiarach",
+"Tiamina kontynuowana p.o.",
+"Wyrównano glikemię i magnez",
+"Wykluczono inne przyczyny"
+],
+"kw": [
+"delirium tremens",
+"drżenie",
+"omamy",
+"drgawki alkoholowe",
+"Wernicke",
+"majaczenie"
+],
+"ref": "ASAM 2020, EFNS Wernicke 2010, RCP 2002"
+},
+{
+"id": "140",
+"sp": "toxi",
+"t": "Ogólnoustrojowa toksyczność leków miejscowo znieczulających",
+"s": "Metaliczny smak, drgawki lub arytmia po leku miejscowo znieczulającym",
+"sev": "max",
+"k": [
+[
+"100 ml",
+"bolus emulsji lipidowej 20% przy > 70 kg"
+],
+[
+"≤ 1 mcg/kg",
+"adrenalina, małe dawki"
+],
+[
+"12 ml/kg",
+"maksimum emulsji lipidowej"
+]
+],
+"ask": [
+"Przerwać wstrzykiwanie",
+"EKG: QRS, bradykardia, asystolia",
+"Godzina, lek i łączna podana dawka",
+"Gazometria: kwasica pogarsza stan"
+],
+"pearl": "Poprosić o emulsję lipidową przy pierwszym objawie, nie po NZK.",
+"steps": [
+{
+"h": "Pomoc, tlen, drogi oddechowe",
+"d": [],
+"n": "100% tlen, unikać wysokiego CO2 i kwasicy."
+},
+{
+"h": "Emulsja lipidowa 20%: bolus",
+"d": [
+"Powyżej 70 kg: emulsja lipidowa · 100 ml i.v.",
+"Poniżej 70 kg: emulsja lipidowa · 1,5 ml/kg i.v."
+],
+"n": "W 2-3 min. Powtórzyć 1-2 razy przy niestabilności."
+},
+{
+"h": "Emulsja lipidowa 20%: wlew",
+"d": [
+"Powyżej 70 kg: emulsja lipidowa · 200-250 ml i.v.",
+"Poniżej 70 kg: emulsja lipidowa · 0,25 ml/kg/min i.v."
+],
+"n": "200-250 ml w 15-20 min. Kontynuować ≥ 15 min po stabilizacji. Łącznie maks. 12 ml/kg."
+},
+{
+"h": "Drgawki",
+"d": [
+"Midazolam · 2-5 mg i.v."
+],
+"n": "W 1-2 min. Unikać propofolu przy niestabilności."
+},
+{
+"h": "NZK",
+"d": [
+"Adrenalina · ≤ 1 mcg/kg i.v.",
+"Amiodaron · 300 mg i.v."
+],
+"n": "RKO tak długo, jak trzeba: może trwać ponad 1 h."
+}
+],
+"warn": [
+"Adrenalina 1 mg: nasila arytmię i osłabia działanie emulsji",
+"Lidokaina lub prokainamid jako antyarytmik",
+"Propofol zamiast emulsji lipidowej",
+"Wazopresyna, beta-blokery lub antagoniści wapnia"
+],
+"call": [
+"NZK lub oporna arytmia → zespół ECMO lub krążenia pozaustrojowego od razu",
+"Jakikolwiek objaw sercowo-naczyniowy → OIT"
+],
+"out": [
+"Obserwacja 2 h po drgawkach, 4-6 h po objawach sercowych",
+"Lipaza i triglicerydy",
+"Zapisano łączną dawkę",
+"Uzupełniono zestaw z emulsją lipidową"
+],
+"kw": [
+"LAST",
+"bupiwakaina",
+"lidokaina",
+"blokada nerwu",
+"szumy uszne",
+"metaliczny smak"
+],
+"ref": "ASRA checklist 2020, AHA toxicology focused update 2023"
+}
+]

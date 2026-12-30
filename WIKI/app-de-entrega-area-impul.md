@@ -56,6 +56,7 @@ Motor: `OUTPUTS/scripts-quiz/apps-entrega/` (desarmar.py, bonos_gen.py + libro_a
 Ojo: en Vidas Pasadas IT, RO, NL, DA y SV el PDF principal es otro libro (guía de 10-11 capítulos, sin los nueve registros); los textos de ayuda de esas apps remiten a sus capítulos reales.
 
 ## Emergency Medicine: 6 apps (21/12/2026)
+> ⚠️ Reemplazadas el 30/12/2026 por la app de las 180 tarjetas: ver [[emergency-app-tarjetas]].
 - Mismo esquema en las 6 tiendas activas de Emergency Medicine (la PT y la ucraniana están archivadas): `emergency-medicine-no-guesswork` (en-US), `medicina-d-urgenza-zero-dubbi` (it), `medycyna-ratunkowa-zero-watpliwosci` (pl), `spoedeisende-geneeskunde-geen-giswerk` (nl), `medecine-d-urgence-zero-approximation` (fr), `surgossegi-orvoslas-semmi-talalgatas` (hu).
 - Cada una: área `<tienda>-app` con la app en la landing, link en el principal, bloque «HTML personalizado» en el checkout con cabecera por pospago. Tema azul clínico (`theme: em`).
 - App: «Empezá acá» (qué compraste, cómo usarla en la guardia, guardarla en el celular), la guía principal por capítulos, cada bono como libro, los 4 pospagos arriba de los bonos y Ayuda con aviso médico («verificá cada dosis con tu protocolo»).

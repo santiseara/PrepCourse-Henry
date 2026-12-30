@@ -1,0 +1,795 @@
+[
+{
+"id": "h01",
+"t": "Thoraxschmerz, niedriges Risiko",
+"sp": "cardio",
+"orders": [
+"Kost: nüchtern bis zum zweiten Troponin, dann leichte Kost",
+"Monitoring: kontinuierliches EKG, RR und SpO2. 12-Kanal-EKG nach 1 h, 3 h und bei jedem neuen Schmerz wiederholen",
+"Zugang: Verweilkanüle, abgestöpselt",
+"ASS · 300 mg gekaut · p.o. · Einzeldosis, außer bei Allergie oder aktiver Blutung",
+"Paracetamol · 1 g · p.o. · alle 8 h bei Thoraxwandschmerz",
+"Labor: hochsensitives Troponin bei 0 und 1-3 h, Blutbild, Kreatinin, Elektrolyte, Glukose",
+"Bildgebung: Röntgen-Thorax",
+"HEART-Score am Ende der Überwachung: ___ Punkte",
+"Arzt rufen bei: neuem Schmerz, ST-Veränderung, positivem Troponin, RR syst. < 100 oder > 180 mmHg, Puls < 50 oder > 110/min"
+],
+"discharge": [
+"Diagnose: Thoraxschmerz, niedriges Risiko für akutes Koronarsyndrom. HEART-Score ___",
+"Durchgeführt: ___ EKGs und ___ Troponine, kein Hinweis auf einen Herzinfarkt. Röntgen-Thorax: ___",
+"Behandlung zu Hause: Paracetamol 1 g alle 8 h bei Schmerzen, für ___ Tage. Nehmen Sie Ihre gewohnten Medikamente weiter ein",
+"Rauchen Sie nicht. Vermeiden Sie starke körperliche Belastung bis zum Kontrolltermin",
+"Kommen Sie sofort wieder, wenn: der Schmerz zurückkehrt und länger als 10 Minuten anhält, in Arm, Kiefer oder Rücken ausstrahlt oder mit Schweißausbruch, Atemnot oder Ohnmacht einhergeht",
+"Kontrolle: Hausarzt oder Kardiologie in ___ Tagen (möglichst innerhalb von 14). Bringen Sie diesen Brief und Ihre EKGs mit"
+],
+"card": "001"
+},
+{
+"id": "h02",
+"t": "Tachykardes Vorhofflimmern, stabil",
+"sp": "cardio",
+"orders": [
+"Kost: leichte Kost, wenn keine Kardioversion geplant ist, sonst nüchtern",
+"Monitoring: kontinuierliches EKG, RR alle 15 min für 1 h, dann stündlich. Ziel-Ruhefrequenz < 110/min",
+"Zugang: ein peripherer Zugang",
+"Metoprolol · 5 mg · langsam i.v. über 2 min · Wiederholung alle 5 min möglich, maximal 15 mg. Nicht bei akuter Herzinsuffizienz, aktivem Asthma oder Präexzitation",
+"Bei Kontraindikation für Betablocker und EF > 40 %: Diltiazem · 0,25 mg/kg · i.v. über 2 min · einmalig, zweite Dosis 0,35 mg/kg nach 15 min. Niemals bei Präexzitation oder zusammen mit Betablocker i.v.",
+"Dann, wenn Betablocker nicht kontraindiziert: Metoprololtartrat · 25-50 mg · p.o. · alle 12 h",
+"Apixaban · 5 mg · p.o. · alle 12 h, wenn nach Schlaganfallrisiko indiziert. 2,5 mg bei zwei von: Alter ≥ 80, Gewicht ≤ 60 kg, Kreatinin ≥ 1,5 mg/dL [133 µmol/L]. Nicht bei mechanischer Klappe oder moderater bis schwerer Mitralstenose: Warfarin",
+"Labor: Kalium, Magnesium, Kreatinin, Blutbild, Schilddrüsenwerte, INR. Troponin bei Thoraxschmerz oder Ischämie im EKG",
+"Arzt rufen bei: RR syst. < 100 mmHg, Thoraxschmerz, Dyspnoe, Frequenz > 130 oder < 50/min, breitem QRS"
+],
+"discharge": [
+"Diagnose: Vorhofflimmern mit schnellem Herzschlag. Beginn: ___. CHA2DS2-VASc ___",
+"Durchgeführt: EKG, Blutuntersuchung und Medikamente zur Verlangsamung des Herzschlags. Frequenz bei Entlassung: ___ pro Minute",
+"Behandlung zu Hause: Metoprolol ___ mg alle 12 h",
+"Gerinnungshemmer: ___, Dosis ___, alle ___ h. Lassen Sie keine Dosis aus und setzen Sie ihn nicht selbst ab. Vermeiden Sie Ibuprofen und ähnliche Mittel",
+"Kommen Sie sofort wieder bei: Schwäche in Gesicht, Arm oder Bein, Sprachstörung, Brustschmerz, Ohnmacht, Atemnot, schwarzem Stuhl oder Blutung, die nicht aufhört",
+"Kontrolle: Kardiologie in ___ Tagen (möglichst 7-10) mit Echokardiographie"
+],
+"card": "006"
+},
+{
+"id": "h03",
+"t": "Stark erhöhter Blutdruck ohne Organschaden",
+"sp": "cardio",
+"orders": [
+"Kost: salzarm",
+"Aktivität: ruhiger Raum, sitzend, für 30 min. Dann RR an beiden Armen mit passender Manschette wiederholen",
+"Monitoring: RR alle 30 min, 3-mal. Kein kontinuierliches Monitoring nötig",
+"Zugang: nicht nötig",
+"Zuerst: Schmerz, Angst, Harnverhalt oder Entzug behandeln",
+"Bei vergessener Dauermedikation: übliche Dosis jetzt geben, p.o.",
+"Ohne Vortherapie und bei unsicherer Nachsorge: Amlodipin · 5 mg · p.o. · einmal täglich. Keine schnell wirksamen i.v. Medikamente und kein Nifedipin sublingual",
+"Diagnostik: EKG, Kreatinin, Kalium, Urinstatus, falls nicht kürzlich erfolgt. Schwangerschaftstest, falls möglich",
+"Arzt rufen bei: Kopfschmerz mit Verwirrtheit, Sehverlust, Thoraxschmerz, Dyspnoe, neurologischem Defizit"
+],
+"discharge": [
+"Diagnose: Bluthochdruck ohne Organschaden. Erster RR ___ / ___, bei Entlassung ___ / ___",
+"Durchgeführt: Untersuchung, EKG und ___. Es wurde kein Schaden an Gehirn, Herz oder Nieren gefunden",
+"Behandlung zu Hause: ___ mg ___ einmal täglich, jeden Tag zur gleichen Zeit. Setzen Sie es nicht ab, wenn Sie sich gut fühlen",
+"Messen Sie Ihren Blutdruck einmal täglich in Ruhe und notieren Sie ihn. Ein hoher Wert ohne Beschwerden ist kein Notfall",
+"Kommen Sie sofort wieder bei: Brustschmerz, Atemnot, plötzlichem starkem Kopfschmerz, Sehverlust, Verwirrtheit oder Schwäche in Gesicht, Arm oder Bein",
+"Kontrolle: Hausarzt in ___ Tagen (möglichst innerhalb von 7) zur Anpassung der Behandlung"
+],
+"card": "016"
+},
+{
+"id": "h04",
+"t": "Vasovagale Synkope, niedriges Risiko",
+"sp": "cardio",
+"orders": [
+"Kost: normal, jetzt 500 ml trinken lassen",
+"Monitoring: EKG-Monitor für 2 h, Vitalzeichen alle 30 min",
+"RR und Puls im Liegen sowie nach 1 und 3 min Stehen: ___",
+"Zugang: nur, wenn Trinken nicht möglich",
+"Bei Dehydratation und wenn Trinken nicht möglich: NaCl 0,9 % · 500 ml · i.v. · über 30-60 min, einmalig",
+"Diagnostik: 12-Kanal-EKG, kapillärer BZ, Schwangerschaftstest, falls möglich, Hb bei Blutungsverdacht",
+"EKG prüfen auf: Long-QT, Block, Präexzitation, Brugada-Muster, Hypertrophie, Ischämie",
+"Auf Sturzverletzungen untersuchen. Bei SHT CT-Regel anwenden",
+"Arzt rufen bei: erneuter Synkope, Puls < 45 oder > 120/min, RR syst. < 90 mmHg, Thoraxschmerz, Dyspnoe, Bauch- oder Rückenschmerz"
+],
+"discharge": [
+"Diagnose: vasovagale Synkope (einfache Ohnmacht)",
+"Durchgeführt: Untersuchung, EKG und Blutzucker. Es wurden keine Zeichen einer Herzerkrankung gefunden",
+"Behandlung zu Hause: keine Medikamente. Trinken Sie etwa 2 Liter Flüssigkeit am Tag, außer Sie haben eine Herz- oder Nierenerkrankung. Stehen Sie langsam auf",
+"Bei Schwindel, Hitzegefühl oder Schwitzen: Legen Sie sich sofort hin und die Beine hoch, oder setzen Sie sich, überkreuzen Sie die Beine und spannen Sie sie an",
+"Kommen Sie sofort wieder, wenn: Sie beim Sport oder im Liegen, ohne Vorwarnung, mit Brustschmerz oder Herzrasen ohnmächtig werden oder sich verletzen",
+"Fahren Sie nicht Auto, bis man Ihnen sagt, dass es sicher ist. Beachten Sie die geltenden Vorschriften",
+"Kontrolle: Hausarzt in ___ Tagen"
+],
+"card": "019"
+},
+{
+"id": "h05",
+"t": "Akute Herzinsuffizienz, stabilisiert, stationär",
+"sp": "cardio",
+"orders": [
+"Kost: salzarm. Trinkmenge: ___ L pro Tag",
+"Lagerung: sitzend, 45°. Täglich wiegen und strenge Flüssigkeitsbilanz",
+"Monitoring: kontinuierliches EKG und SpO2, RR stündlich für 6 h, dann alle 4 h. Ziel-SpO2 92-96 % (88-92 % bei Hyperkapnierisiko)",
+"Zugang: Verweilkanüle, abgestöpselt, keine Erhaltungsinfusion",
+"Furosemid · 40 mg ohne Diuretika-Vortherapie, sonst 1-2-Faches der üblichen oralen Tagesdosis · i.v. · alle 12 h. Bei Urin < 100 ml/h in den ersten 6 h Dosis verdoppeln",
+"Enoxaparin · 40 mg · s.c. · alle 24 h (20-30 mg nach Hausstandard bei KrCl < 30 ml/min)",
+"Gewohnten Betablocker weitergeben, außer bei Schock oder Bradykardie. Keine NSAR",
+"Labor: BNP/NT-proBNP, Troponin, Kreatinin, Natrium, Kalium jetzt. Kreatinin und Elektrolyte alle 24 h wiederholen",
+"Diagnostik: EKG, Röntgen-Thorax oder Lungensonographie, Echokardiographie innerhalb von 48 h",
+"Arzt rufen bei: RR syst. < 90 mmHg, SpO2 < 90 %, AF > 25/min, Urin < 50 ml/h, Kalium < 3,5 oder > 5,5 mEq/L"
+],
+"discharge": [
+"Diagnose: akute Herzschwäche. Ursache: ___. Auswurffraktion ___ %",
+"Durchgeführt: entwässernde Medikamente, Sauerstoff und ___. Gewicht bei Entlassung: ___ kg",
+"Behandlung zu Hause: Furosemid ___ mg alle ___ h. Weitere Medikamente: ___",
+"Wiegen Sie sich jeden Morgen. Essen Sie ohne zusätzliches Salz. Nehmen Sie kein Ibuprofen, Diclofenac oder Naproxen",
+"Kommen Sie sofort wieder, wenn: Sie im Liegen keine Luft bekommen, mit Atemnot aufwachen, Brustschmerzen haben oder ohnmächtig werden",
+"Rufen Sie Ihren Arzt an, wenn: Sie in 3 Tagen mehr als 2 kg zunehmen oder Ihre Beine anschwellen",
+"Kontrolle: Kardiologie in ___ Tagen (möglichst innerhalb von 7) mit Kreatinin und Kalium"
+],
+"card": "014"
+},
+{
+"id": "h06",
+"t": "Asthmaanfall mit gutem Ansprechen",
+"sp": "pneumo",
+"orders": [
+"Kost: normal, trinken lassen",
+"Lagerung: sitzend. Sauerstoff mit Ziel-SpO2 93-95 %",
+"Monitoring: SpO2 kontinuierlich, Puls und AF alle 20 min in der ersten Stunde, Peak-Flow vor Therapie und nach 1 h",
+"Zugang: nur, wenn schwer oder ohne Besserung",
+"Salbutamol · 4-10 Hübe mit Spacer oder 2,5-5 mg vernebelt · inhalativ · alle 20 min für 1 h, dann alle 1-4 h",
+"Ipratropium · 0,5 mg vernebelt · inhalativ · alle 20 min, 3 Dosen, wenn schwer",
+"Prednison · 50 mg · p.o. · einmal täglich für 5-7 Tage, erste Dosis innerhalb von 1 h",
+"Wenn schwer und nach 1 h kein Ansprechen: Magnesiumsulfat · 2 g in 100 ml NaCl 0,9 % · i.v. · über 20 min, einmalig",
+"Röntgen-Thorax nur bei Fieber, einseitigem Befund oder schlechtem Ansprechen. Keine Sedativa. Keine routinemäßige Antibiose",
+"Arzt rufen bei: Schläfrigkeit, stiller Lunge, SpO2 < 92 % unter Sauerstoff, AF > 30/min, normalem oder hohem PaCO2"
+],
+"discharge": [
+"Diagnose: Asthmaanfall. Peak-Flow bei Entlassung ___ % des Sollwerts. SpO2 ___ % unter Raumluft",
+"Durchgeführt: bronchienerweiternde Inhalationen und Kortison, mit Besserung nach ___ h Beobachtung",
+"Behandlung zu Hause: Prednison 50 mg jeden Morgen für weitere ___ Tage (5-7 insgesamt). Ausschleichen ist nicht nötig",
+"Tägliches Spray: ___ (muss ein inhalatives Kortison enthalten), ___ Hübe alle ___ h, auch wenn es Ihnen gut geht. Inhalationstechnik geprüft: ___",
+"Notfallspray: ___, nur bei Beschwerden",
+"Kommen Sie sofort wieder, wenn: Sie das Notfallspray öfter als alle 4 Stunden brauchen, nicht in ganzen Sätzen sprechen können oder Ihre Lippen blau werden",
+"Kontrolle: Hausarzt in 2-7 Tagen. Rauchen Sie nicht und meiden Sie ___"
+],
+"card": "021"
+},
+{
+"id": "h07",
+"t": "COPD-Exazerbation, mittelschwer",
+"sp": "pneumo",
+"orders": [
+"Kost: normal, kleine Mahlzeiten",
+"Sauerstoff über Venturi-Maske 24-28 % oder Nasenbrille 1-2 L/min. Ziel-SpO2 88-92 %",
+"Monitoring: SpO2 kontinuierlich, AF und Bewusstsein alle 30 min für 2 h, dann alle 4 h",
+"Zugang: Verweilkanüle, abgestöpselt",
+"Salbutamol · 2,5-5 mg mit Druckluft vernebelt · inhalativ · alle 4 h, anfangs bei Bedarf alle 20-30 min",
+"Ipratropium · 0,5 mg vernebelt · inhalativ · alle 6 h",
+"Prednison · 40 mg · p.o. · einmal täglich für 5 Tage",
+"Bei eitrigerem Sputum: Amoxicillin/Clavulansäure · 875/125 mg · p.o. · alle 12 h für 5 Tage. Penicillinallergie: Doxycyclin · 100 mg · p.o. · alle 12 h für 5 Tage",
+"Diagnostik: arterielle oder venöse BGA, Röntgen-Thorax, EKG, Blutbild, Kreatinin, Elektrolyte. BGA 30-60 min nach Änderung der Sauerstoffgabe wiederholen",
+"Arzt rufen bei: Schläfrigkeit, pH < 7,35 mit PaCO2 > 45 mmHg, AF > 25/min nach Therapie, SpO2 < 88 %"
+],
+"discharge": [
+"Diagnose: COPD-Exazerbation. SpO2 bei Entlassung ___ % unter ___",
+"Durchgeführt: bronchienerweiternde Inhalationen, Kortison und ___. Röntgen-Thorax: ___",
+"Behandlung zu Hause: Prednison 40 mg jeden Morgen bis ___ (5 Tage insgesamt). Antibiotikum: ___ bis ___",
+"Inhalatoren: ___, ___ Hübe alle ___ h. Notfallspray: ___ Hübe alle 4-6 h bei Atemnot. Technik geprüft: ___",
+"Kommen Sie sofort wieder, wenn: die Atemnot zunimmt, Sie schläfrig oder verwirrt sind, blaue Lippen oder Brustschmerzen haben",
+"Mit dem Rauchen aufzuhören hilft am meisten. Bitten Sie uns um Unterstützung. Ausstehende Impfungen: ___",
+"Kontrolle: Hausarzt oder Pneumologie in ___ Tagen (möglichst innerhalb von 7-14)"
+],
+"card": "023"
+},
+{
+"id": "h08",
+"t": "Ambulant erworbene Pneumonie, Normalstation",
+"sp": "pneumo",
+"orders": [
+"Kost: normal nach Verträglichkeit, ausreichend trinken",
+"Sauerstoff bei SpO2 < 92 %. Ziel 92-96 % (88-92 % bei Hyperkapnierisiko)",
+"Monitoring: Vitalzeichen und SpO2 alle 4 h",
+"Zugang: Verweilkanüle, abgestöpselt. i.v. Flüssigkeit nur bei Dehydratation",
+"Ceftriaxon · 1-2 g in 100 ml NaCl 0,9 % · i.v. über 30 min · alle 24 h",
+"Azithromycin · 500 mg · p.o. · alle 24 h für 3 Tage. Zuerst QT prüfen. Alternative: Doxycyclin · 100 mg · p.o. · alle 12 h",
+"Paracetamol · 1 g · p.o. · alle 8 h bei Fieber oder Schmerzen",
+"Enoxaparin · 40 mg · s.c. · alle 24 h bei eingeschränkter Mobilität und ohne Blutungsrisiko (anpassen bei KrCl < 30 ml/min)",
+"Diagnostik: Röntgen-Thorax, Blutbild, Kreatinin, Elektrolyte, Glukose, Influenza- und COVID-19-Test. Blutkulturen, wenn schwer oder Risiko für resistente Erreger",
+"Arzt rufen bei: SpO2 < 90 %, AF ≥ 30/min, RR syst. < 90 mmHg, Verwirrtheit"
+],
+"discharge": [
+"Diagnose: ambulant erworbene Lungenentzündung. CURB-65 ___. SpO2 bei Entlassung ___ % unter Raumluft",
+"Durchgeführt: Röntgen-Thorax, Blutuntersuchung und Antibiotika für ___ Tage",
+"Behandlung zu Hause: ___ mg ___ alle ___ h bis ___. Nehmen Sie es zu Ende, auch wenn es Ihnen besser geht. Insgesamt: mindestens 5 Tage",
+"Paracetamol 1 g alle 8 h bei Fieber oder Schmerzen. Ruhen Sie sich aus und trinken Sie viel. Husten und Müdigkeit können mehrere Wochen anhalten",
+"Kommen Sie sofort wieder bei: Atemnot, Verwirrtheit, Brustschmerz, wenn Sie nicht trinken können oder das Fieber nach 3 Tagen Antibiotikum anhält",
+"Kontrolle: Hausarzt in ___ Tagen (möglichst 2-3 bei Behandlung zu Hause). Röntgen-Thorax in 6-8 Wochen, wenn Sie rauchen oder über 50 sind"
+],
+"card": "026"
+},
+{
+"id": "h09",
+"t": "Lungenembolie, niedriges Risiko, frühe Entlassung",
+"sp": "pneumo",
+"orders": [
+"Kost: normal",
+"Monitoring: kontinuierliches EKG und SpO2, RR stündlich. Ziel-SpO2 ≥ 92 %",
+"Zugang: Verweilkanüle, abgestöpselt",
+"Apixaban · 10 mg · p.o. · alle 12 h für 7 Tage, dann 5 mg alle 12 h",
+"Alternative: Rivaroxaban · 15 mg zum Essen · p.o. · alle 12 h für 21 Tage, dann 20 mg einmal täglich",
+"Nicht bei Schwangerschaft, schwerer Niereninsuffizienz oder Antiphospholipid-Syndrom: Enoxaparin · 1 mg/kg · s.c. · alle 12 h (alle 24 h bei KrCl < 30 ml/min) und Rücksprache",
+"Paracetamol · 1 g · p.o. · alle 8 h bei pleuritischem Schmerz. Keine NSAR",
+"Labor: Blutbild, Kreatinin, Leberwerte, INR, Troponin. Schwangerschaftstest, falls möglich",
+"Vor Entlassung: sPESI ___ (muss 0 sein), keine Rechtsherzdysfunktion, kein Blutungsrisiko, Tabletten mitgegeben",
+"Arzt rufen bei: Puls > 110/min, RR syst. < 100 mmHg, SpO2 < 90 %, Synkope, jeder Blutung"
+],
+"discharge": [
+"Diagnose: Lungenembolie (Blutgerinnsel in der Lunge), niedriges Risiko. sPESI ___",
+"Durchgeführt: CT und Blutuntersuchung. Gerinnungshemmer begonnen am ___ um ___",
+"Behandlung zu Hause: Apixaban 10 mg alle 12 h bis ___ (7 Tage), dann 5 mg alle 12 h für mindestens 3 Monate",
+"Lassen Sie nie eine Dosis aus. Nehmen Sie kein Aspirin, Ibuprofen oder ähnliche Mittel, außer Ihr Arzt ordnet es an",
+"Kommen Sie sofort wieder bei: zunehmender Atemnot, Ohnmacht, Brustschmerz, Bluterbrechen oder Bluthusten, schwarzem Stuhl oder einem Schlag auf den Kopf",
+"Sagen Sie jedem Arzt und Zahnarzt, dass Sie einen Gerinnungshemmer nehmen. Melden Sie sich sofort, wenn Sie schwanger sein könnten",
+"Kontrolle: Anruf oder Termin in ___ Tagen (möglichst innerhalb von 7) und Facharzt nach 3 Monaten"
+],
+"card": "024"
+},
+{
+"id": "h10",
+"t": "Drohende Fehlgeburt, stabil",
+"sp": "gine",
+"orders": [
+"Kost: nüchtern, bis die Sonographie eine intrauterine Schwangerschaft bestätigt, dann normal",
+"Monitoring: RR und Puls alle 30 min. Vorlagen zählen",
+"Zugang: ein Zugang, wenn die Blutung stärker als eine Periode ist",
+"Paracetamol · 1 g · p.o. · alle 8 h bei Schmerzen. Keine NSAR",
+"Bei bestätigter intrauteriner Schwangerschaft, Blutung und früherer Fehlgeburt: mikronisiertes Progesteron · 400 mg · vaginal · alle 12 h, bis 16 vollendete Wochen, wenn Herzaktivität bestätigt",
+"Diagnostik: transvaginale Sonographie, quantitatives hCG, Blutbild, Blutgruppe und Rh",
+"Bei Rh-negativ: Anti-D-Immunglobulin nach Gestationsalter und Hausstandard. Leitlinien vor 12 Wochen uneinheitlich",
+"Spekulumuntersuchung: Quelle und Stärke der Blutung, Zervix offen oder geschlossen: ___",
+"Arzt rufen bei: mehr als 2 durchtränkten Vorlagen pro Stunde über 2 Stunden, RR syst. < 100 mmHg, Puls > 100/min, starkem oder einseitigem Schmerz, Synkope, keiner sichtbaren intrauterinen Schwangerschaft"
+],
+"discharge": [
+"Diagnose: drohende Fehlgeburt in Woche ___. Blutgruppe ___ Rh ___",
+"Durchgeführt: Ultraschall zeigt eine Schwangerschaft in der Gebärmutter, Herzschlag: ___. hCG: ___. Anti-D gegeben: ___",
+"Behandlung zu Hause: Paracetamol 1 g alle 8 h bei Schmerzen. Progesteron: ___. Folsäure 0,4 mg einmal täglich",
+"Strenge Bettruhe verhindert keine Fehlgeburt. Sie haben nichts falsch gemacht, und normale Aktivität ist unbedenklich",
+"Kommen Sie sofort wieder, wenn: Sie 2 Stunden lang mehr als 2 Vorlagen pro Stunde durchtränken, ohnmächtig werden, starke Bauch- oder Schulterschmerzen oder Fieber haben",
+"Kontrolle: Gynäkologie und erneuter Ultraschall in ___ Tagen (7-14)"
+],
+"card": "169"
+},
+{
+"id": "h11",
+"t": "Anaphylaxie, abgeklungen, in Überwachung",
+"sp": "shock",
+"orders": [
+"Kost: nüchtern für 2 h, dann leicht. Auslöser meiden: ___",
+"Lagerung: liegend, Beine hoch. Nicht aufstehen oder gehen, bis stabil",
+"Monitoring: kontinuierliches EKG, SpO2 und RR alle 15 min für 1 h, dann alle 30 min. Überwachung ≥ 6 h (≥ 12 h, wenn schwer, 2 oder mehr Dosen Adrenalin, Asthma oder frühere biphasische Reaktion)",
+"Zugang: ein großlumiger Zugang",
+"Bei erneuten Symptomen: Adrenalin 1 mg/ml · 0,5 mg (0,5 ml) · i.m. in den seitlichen Oberschenkel · sofort, alle 5 min wiederholen. Am Bett bereithalten",
+"Bei Hypotonie: NaCl 0,9 % oder balancierte Vollelektrolytlösung · 500-1000 ml · i.v. · schnell, einmalig und reevaluieren",
+"Bei Juckreiz oder Urtikaria: Cetirizin · 10 mg · p.o. · einmal täglich. Niemals anstelle von Adrenalin",
+"Bei Asthma: Salbutamol · 2,5-5 mg vernebelt · inhalativ, und Prednison · 50 mg · p.o. · einmalig",
+"Labor: Tryptase so früh wie möglich, am besten innerhalb von 2 h und spätestens nach 4 h, falls verfügbar",
+"Arzt rufen bei: Heiserkeit, Stridor, Giemen, Erbrechen, Schwindel, RR syst. < 90 mmHg"
+],
+"discharge": [
+"Diagnose: Anaphylaxie (schwere allergische Reaktion). Vermuteter Auslöser: ___",
+"Durchgeführt: ___ Dosen Adrenalin und ___ Stunden Beobachtung ohne erneute Beschwerden",
+"Behandlung zu Hause: Cetirizin 10 mg einmal täglich für ___ Tage bei Juckreiz",
+"Adrenalin-Autoinjektor 0,3 mg: Tragen Sie immer 2 bei sich. Bei Atemnot, Schwellung im Hals, Schwindel oder wiederholtem Erbrechen: seitlich in den Oberschenkel spritzen, hinlegen und den Rettungsdienst rufen",
+"Mit Übungspen trainiert: ___. ___ nie wieder essen, einnehmen oder berühren, bis Sie beim Facharzt waren",
+"Kommen Sie sofort wieder, wenn: irgendein Symptom zurückkehrt, auch ein leichtes. Das kann innerhalb von 72 Stunden passieren",
+"Kontrolle: Allergologie in ___ Wochen"
+],
+"card": "037"
+},
+{
+"id": "h12",
+"t": "Akute Perikarditis, niedriges Risiko",
+"sp": "cardio",
+"orders": [
+"Kost: normal",
+"Aktivität: Ruhe. Kein Sport",
+"Monitoring: kontinuierliches EKG für 4-6 h, RR stündlich",
+"Zugang: Verweilkanüle, abgestöpselt",
+"Ibuprofen · 600 mg zum Essen · p.o. · alle 8 h. Alternative: ASS · 750-1000 mg · p.o. · alle 8 h (nach Myokardinfarkt bevorzugt)",
+"Colchicin · 0,5 mg alle 12 h bei ≥ 70 kg, 0,5 mg alle 24 h bei < 70 kg · p.o. · ohne Aufsättigung. Nicht bei schwerer Niereninsuffizienz und mit Clarithromycin",
+"Omeprazol · 20 mg · p.o. · alle 24 h",
+"Diagnostik: EKG, Troponin, CRP, Blutbild, Kreatinin, Röntgen-Thorax, Echokardiographie",
+"Arzt rufen bei: Temperatur > 38 °C, RR syst. < 100 mmHg, gestauten Halsvenen, Dyspnoe, erhöhtem Troponin, Erguss > 20 mm"
+],
+"discharge": [
+"Diagnose: akute Perikarditis (Herzbeutelentzündung), niedriges Risiko",
+"Durchgeführt: EKG, Blutuntersuchung und Herzultraschall. Erguss: ___",
+"Behandlung zu Hause: Ibuprofen 600 mg alle 8 h zum Essen für 1-2 Wochen, dann die Dosis nach Anweisung Ihres Arztes verringern. Omeprazol 20 mg einmal täglich",
+"Colchicin 0,5 mg alle ___ h für 3 Monate. Es beugt Rückfällen vor. Bei starkem Durchfall absetzen und anrufen",
+"Kein Sport und keine starke Anstrengung, bis Ihr Arzt es erlaubt, meist mindestens 4 Wochen und bei normalen Befunden",
+"Kommen Sie sofort wieder bei: Atemnot, Ohnmacht, Fieber über 38 °C oder Schmerzen, die nach 7 Tagen nicht besser werden",
+"Kontrolle: Kardiologie in ___ Tagen (möglichst 7) mit CRP"
+],
+"card": "017"
+},
+{
+"id": "h13",
+"t": "Schwere Hypoglykämie, erholt",
+"sp": "endo",
+"orders": [
+"Kost: sobald wach und schluckfähig, 15-20 g schnelle Kohlenhydrate, dann vollständige stärkehaltige Mahlzeit",
+"Monitoring: kapillärer BZ alle 15 min, bis zweimal > 100 mg/dL [5,6 mmol/L], dann stündlich für 4 h. Länger bei Langzeitinsulin",
+"Zugang: ein sicherer Zugang. Vor Entlassung nicht entfernen",
+"Bei BZ < 70 mg/dL [3,9 mmol/L] und nicht schluckfähig: Glukose · 25 g (250 ml mit 10 % oder 50 ml mit 50 %) · i.v. · über 10-15 min, bei Bedarf wiederholen",
+"Ohne i.v. Zugang: Glukagon · 1 mg · i.m. · einmalig",
+"Mangelernährung oder Alkohol: Thiamin · 200-300 mg · i.v. in 100 ml über 30 min · einmalig, Glukose nicht verzögern",
+"Bei Sulfonylharnstoff als Ursache: Octreotid · 50 mcg · s.c. · alle 6-8 h, Glukose 10 % als Infusion und Aufnahme ≥ 24 h",
+"Jetzt absetzen: ___ (verantwortliches Insulin oder Tablette). Vor Wiederbeginn neu dosieren",
+"Labor: Kreatinin, Elektrolyte, Leberwerte, Blutbild. Suchen nach Infektion, Überdosis, ausgelassener Mahlzeit",
+"Arzt rufen bei: BZ erneut < 70 mg/dL [3,9 mmol/L], Schläfrigkeit, Krampfanfall, neurologischem Defizit"
+],
+"discharge": [
+"Diagnose: schwere Hypoglykämie (Unterzuckerung). Niedrigster Wert ___ , bei Entlassung ___",
+"Durchgeführt: Glukose über die Vene und ___ Stunden Beobachtung. Wahrscheinliche Ursache: ___",
+"Behandlung zu Hause, neue Dosis: Insulin oder Tablette ___, Dosis ___. Abgesetzt: ___",
+"Messen Sie Ihren Blutzucker in den nächsten ___ Tagen vor jeder Mahlzeit, vor dem Schlafen und vor dem Autofahren. Lassen Sie keine Mahlzeit aus und trinken Sie keinen Alkohol",
+"Unter 70 mg/dL [3,9 mmol/L]: 3-4 Traubenzuckertabletten oder ein halbes Glas Saft, nach 15 Minuten erneut messen und wiederholen, falls noch zu niedrig. Danach essen",
+"Kommen Sie sofort wieder, wenn: der Wert nach 3 Versuchen nicht steigt oder Verwirrtheit, Ohnmacht oder ein Krampfanfall auftreten. Ihre Angehörigen dürfen Ihnen nichts zu essen oder zu trinken geben, wenn Sie nicht wach sind",
+"Kontrolle: Ihr Diabetologe in ___ Tagen (möglichst innerhalb von 7). Glukagon zu Hause: ___"
+],
+"card": "061"
+},
+{
+"id": "h14",
+"t": "Alkoholentzug, leicht bis mittelschwer",
+"sp": "toxi",
+"orders": [
+"Kost: normal, trinken lassen. Nüchtern bei Schläfrigkeit",
+"Umgebung: ruhiger, gut beleuchteter Raum. Sturzprophylaxe",
+"Monitoring: Vitalzeichen, SpO2 und CIWA-Ar stündlich, bis zweimal < 10, dann alle 4 h",
+"Zugang: ein Zugang",
+"Diazepam · 10 mg · p.o. · stündlich, solange CIWA-Ar ≥ 10. Vor jeder Dosis reevaluieren, pausieren bei Schläfrigkeit",
+"Höheres Alter, Zirrhose oder Atemwegserkrankung: Lorazepam · 1-2 mg · p.o. oder i.v. · statt Diazepam",
+"Thiamin · 200-300 mg in 100 ml NaCl 0,9 % · i.v. über 30 min · einmal täglich. Bei Verwirrtheit, Ataxie oder Augenzeichen: 500 mg alle 8 h",
+"Magnesiumsulfat · 2 g in 100 ml · i.v. über 1 h · wenn niedrig. Kalium ersetzen bei < 3,5 mEq/L",
+"Labor: Glukose, Elektrolyte, Magnesium, Phosphat, Kreatinin, Leberwerte, Blutbild, INR. Schädel-CT bei Trauma, fokalen Zeichen oder erstem Krampfanfall",
+"Arzt rufen bei: CIWA-Ar ≥ 19, Krampfanfall, Halluzinationen mit Verwirrtheit, Temperatur > 38 °C, Puls > 120/min, mehr als 40 mg Diazepam in 4 h"
+],
+"discharge": [
+"Diagnose: Alkoholentzug, leicht bis mittelschwer. Letzter CIWA-Ar: ___. Letzter Alkoholkonsum: ___",
+"Durchgeführt: Diazepam ___ mg insgesamt, Thiamin und Beobachtung für ___ h",
+"Behandlung zu Hause: Thiamin 100 mg einmal täglich. Beruhigungsmittel nur, wenn verordnet, täglich von einem Angehörigen gegeben: ___",
+"Trinken Sie keinen Alkohol, solange Sie das Beruhigungsmittel nehmen, und fahren Sie nicht. Beides zusammen kann zum Atemstillstand führen",
+"Kommen Sie sofort wieder bei: Krampfanfall, Verwirrtheit, Sehen oder Hören von Dingen, die nicht da sind, Fieber, wiederholtem Erbrechen oder Gedanken, sich etwas anzutun",
+"Person, die bei Ihnen bleibt: ___",
+"Kontrolle: Suchtambulanz oder Hausarzt in ___ Tagen (täglicher Kontakt in den ersten 3-5 Tagen)"
+],
+"card": "139"
+},
+{
+"id": "h15",
+"t": "Nierenkolik, unkompliziert",
+"sp": "renal",
+"orders": [
+"Kost: normal, nach Durst trinken. Forciertes Trinken hilft nicht",
+"Monitoring: Schmerz 0-10 nach 30 min und 1 h, Temperatur, RR und Urinausscheidung",
+"Zugang: Verweilkanüle, abgestöpselt",
+"Ketorolac · 30 mg (15 mg bei ≥ 65 Jahren oder < 50 kg) · i.v. über mindestens 15 s · einmalig, Wiederholung alle 6 h möglich, maximal 90 mg pro Tag (60 mg bei ≥ 65 Jahren oder < 50 kg). Nicht bei Niereninsuffizienz, aktivem Ulkus, Antikoagulation oder Schwangerschaft",
+"Paracetamol · 1 g · i.v. über 15 min · alle 8 h",
+"Bei Schmerz > 6 nach 30 min: Morphin · 0,05-0,1 mg/kg · i.v. über 5 min · Wiederholung nach 15 min möglich",
+"Ondansetron · 4 mg · i.v. über 2-5 min · alle 8 h bei Erbrechen",
+"Diagnostik: Urinstatus, Kreatinin, Blutbild, Schwangerschaftstest. Urinkultur bei Infektzeichen",
+"Bildgebung: Sonographie oder Low-Dose-CT. Über 50 Jahre: Aorta ansehen",
+"Arzt rufen bei: Temperatur ≥ 38 °C, Anurie, Einzelniere, nach 2 h nicht beherrschtem Schmerz, Hypotonie"
+],
+"discharge": [
+"Diagnose: Nierenkolik. Stein von ___ mm in ___. Kreatinin ___",
+"Durchgeführt: Schmerztherapie, Urin- und Blutuntersuchung, Bildgebung: ___",
+"Behandlung zu Hause: Ibuprofen 400-600 mg alle 8 h zum Essen für ___ Tage (maximal 5-7). Bei Bedarf zusätzlich Paracetamol 1 g alle 8 h",
+"Tamsulosin 0,4 mg einmal täglich für bis zu 4 Wochen, nur wenn verordnet (Stein im unteren Harnleiter größer als 5 mm): ___. Beim Aufstehen kann Ihnen schwindelig werden",
+"Sieben Sie Ihren Urin und bewahren Sie den Stein zur Analyse auf",
+"Kommen Sie sofort wieder bei: Fieber oder Schüttelfrost, wenn Sie nicht Wasser lassen können, Erbrechen, das die Einnahme von Medikamenten verhindert, oder Schmerzen, die nicht weggehen",
+"Kontrolle: Urologie in ___ Tagen (möglichst 7-14) mit Bildgebung zum Nachweis des Steinabgangs"
+],
+"card": "069"
+},
+{
+"id": "h16",
+"t": "Unkomplizierte Zystitis bei der Frau",
+"sp": "infecto",
+"orders": [
+"Kost: normal, trinken lassen",
+"Monitoring: einmal Vitalzeichen. Temperatur muss < 38 °C sein",
+"Zugang: nicht nötig",
+"Untersuchung: kein Flankenklopfschmerz, kein vaginaler Ausfluss. Schwangerschaftstest, falls möglich",
+"Nitrofurantoin (Makrokristalle/Monohydrat) · 100 mg · p.o. · alle 12 h für 5 Tage. Nicht bei KrCl < 30-45 ml/min oder V. a. Pyelonephritis",
+"Alternative: Fosfomycin-Trometamol · 3 g · p.o. · Einzeldosis, nüchtern",
+"Ibuprofen · 400 mg · p.o. · alle 8 h bei Schmerzen, für 2-3 Tage",
+"Diagnostik: Urinstreifentest im Zweifel. Urinkultur nur bei Schwangerschaft, Rezidiv, Therapieversagen oder Resistenzrisiko",
+"Arzt rufen bei: Fieber, Erbrechen, Flankenschmerz, Schwangerschaft, Harnverhalt"
+],
+"discharge": [
+"Diagnose: unkomplizierte Zystitis (Blasenentzündung)",
+"Durchgeführt: Untersuchung und ___. Kultur eingesandt: ___",
+"Behandlung zu Hause: ___, Dosis ___, alle ___ h für ___ Tage. Nehmen Sie es zu Ende, auch wenn es Ihnen besser geht",
+"Trinken Sie normal. Nitrofurantoin wird zum Essen eingenommen und kann den Urin braun färben, das ist harmlos",
+"Kommen Sie sofort wieder bei: Fieber oder Schüttelfrost, Rückenschmerzen, Erbrechen oder wenn Sie schwanger sind oder es vermuten",
+"Kontrolle: Hausarzt, wenn nach 2-3 Tagen keine Besserung eintritt oder die Beschwerden innerhalb von 2 Wochen zurückkehren. Bei Beschwerdefreiheit ist kein Urintest nötig"
+],
+"card": "077"
+},
+{
+"id": "h17",
+"t": "Pyelonephritis, Beobachtung und frühe Entlassung",
+"sp": "infecto",
+"orders": [
+"Kost: normal nach Verträglichkeit",
+"Monitoring: Temperatur, RR, Puls und AF stündlich. NEWS2 bei Ankunft und vor Entlassung",
+"Zugang: ein Zugang",
+"Ceftriaxon · 1-2 g in 100 ml NaCl 0,9 % · i.v. über 30 min · Einzeldosis jetzt, bei Aufnahme dann alle 24 h",
+"Balancierte Vollelektrolytlösung · 1000 ml · i.v. · über 2 h bei Erbrechen oder Dehydratation",
+"Paracetamol · 1 g · p.o. oder i.v. · alle 8 h",
+"Ondansetron · 4 mg · i.v. über 2-5 min · alle 8 h bei Erbrechen",
+"Diagnostik: Urinstatus, Urinkultur vor dem Antibiotikum, Blutbild, Kreatinin, Elektrolyte, Schwangerschaftstest. Laktat und Blutkulturen bei Sepsisverdacht",
+"Sonographie heute bei: Kolik, Steinen, Niereninsuffizienz, Einzelniere, Mann oder ohne Besserung nach 48-72 h",
+"Arzt rufen bei: RR syst. < 100 mmHg, Laktat > 2 mmol/L, Schwangerschaft, Obstruktion, orale Therapie nicht möglich"
+],
+"discharge": [
+"Diagnose: Pyelonephritis (Nierenbeckenentzündung), ohne Harnstau",
+"Durchgeführt: Urinkultur eingesandt am ___, Ceftriaxon ___ g i.v. Das Kulturergebnis wird geprüft von: ___",
+"Behandlung zu Hause (nach lokaler Resistenzlage wählen): Ciprofloxacin 500 mg alle 12 h für 7 Tage, oder ___ alle ___ h für ___ Tage",
+"Paracetamol 1 g alle 8 h bei Fieber oder Schmerzen. Das Fieber kann 48-72 Stunden anhalten",
+"Kommen Sie sofort wieder bei: Fieber nach 3 Tagen Antibiotikum, Erbrechen, das die Einnahme verhindert, Ohnmacht, Verwirrtheit oder wenig Urin",
+"Wenn Sie Ciprofloxacin nehmen und Sehnenschmerzen spüren, setzen Sie es ab und rufen Sie uns an",
+"Kontrolle: Hausarzt in ___ Tagen (möglichst 2-3) mit dem Kulturergebnis"
+],
+"card": "078"
+},
+{
+"id": "h18",
+"t": "Phlegmone/Erysipel, nicht eitrig",
+"sp": "infecto",
+"orders": [
+"Kost: normal",
+"Lagerung: betroffene Extremität hoch. Rand der Rötung mit Stift markieren, mit Datum und Uhrzeit",
+"Monitoring: Temperatur, Puls und RR alle 4 h. Schmerz im Verhältnis zum Hautbefund",
+"Zugang: nur bei systemischen Zeichen oder wenn orale Therapie nicht möglich",
+"Leicht: Cefalexin · 500 mg · p.o. · alle 6 h für 5 Tage",
+"Mit systemischen Zeichen: Cefazolin · 1-2 g · i.v. über 5 min oder in 50 ml über 30 min · alle 8 h",
+"Schwere Penicillinallergie: Clindamycin · 300-450 mg p.o. alle 6-8 h, oder 600 mg i.v. alle 8 h",
+"Eiter, Abszess oder MRSA-Risiko: drainieren und zusätzlich Cotrimoxazol · 160/800 mg · p.o. · alle 12 h",
+"Paracetamol · 1 g · p.o. · alle 8 h. Labor nur bei systemischen Zeichen: Blutbild, Kreatinin, Natrium, CRP, Glukose",
+"Arzt rufen bei: unverhältnismäßig starkem Schmerz, Blasen, livider Haut, Krepitation, Hypotonie, Verwirrtheit, Ausbreitung über die Markierung binnen Stunden"
+],
+"discharge": [
+"Diagnose: Phlegmone (Hautinfektion) an ___",
+"Durchgeführt: Untersuchung, Rand markiert am ___ um ___, erste Antibiotikadosis gegeben",
+"Behandlung zu Hause: Cefalexin 500 mg alle 6 h für 5 Tage, oder ___. Kann ohne Besserung verlängert werden",
+"Lagern Sie die Extremität hoch. Die Rötung kann in den ersten 24-48 Stunden noch etwas zunehmen",
+"Kommen Sie sofort wieder bei: sehr starken Schmerzen, Blasen, schwarzer oder violetter Haut, Fieber mit Schüttelfrost oder wenn die Rötung nach 48 Stunden deutlich über die Markierung hinausgeht",
+"Kontrolle: in ___ Tagen (möglichst 48-72 h). Behandeln Sie Risse zwischen den Zehen und trockene Haut, um einen Rückfall zu vermeiden"
+],
+"card": "079"
+},
+{
+"id": "h19",
+"t": "Akute Gastroenteritis mit leichter Dehydratation",
+"sp": "gastro",
+"orders": [
+"Kost: orale Rehydratationslösung in kleinen Schlucken, 200-400 ml nach jedem flüssigen Stuhl. Leichte Kost, sobald verträglich",
+"Monitoring: RR im Liegen und Stehen, Puls, Urinausscheidung. Stuhlgänge zählen",
+"Zugang: nur, wenn orale Zufuhr scheitert oder bei mittelschwerer bis schwerer Dehydratation",
+"Bei Bedarf: balancierte Lösung (Ringer-Laktat) · 1000 ml · i.v. · über 1-2 h, dann reevaluieren. Langsamer bei Herz- oder Niereninsuffizienz",
+"Ondansetron · 4-8 mg · p.o. oder i.v. über 2-5 min · alle 8 h bei Erbrechen. Nicht bei Long-QT",
+"Loperamid · 4 mg, dann 2 mg nach jedem flüssigen Stuhl, maximal 16 mg pro Tag · p.o. · nur ohne Fieber oder Blut",
+"Antibiotikum nur bei Dysenterie mit Fieber, Sepsis oder schwerer Reisediarrhö: Azithromycin · 1 g als Einzeldosis oder 500 mg alle 24 h für 3 Tage · p.o.",
+"Labor nur, wenn schwer, älter oder immunsupprimiert: Kreatinin, Elektrolyte, Glukose, Blutbild. Stuhldiagnostik bei Blut, Fieber, kürzlicher Antibiose oder > 7 Tagen",
+"Pausieren, solange dehydriert: ACE-Hemmer, Diuretikum, Metformin, SGLT2-Hemmer, NSAR",
+"Arzt rufen bei: anhaltendem Bauchschmerz, Blut im Stuhl, RR syst. < 100 mmHg, Verwirrtheit, kein Urin in 6 h"
+],
+"discharge": [
+"Diagnose: akute Gastroenteritis (Magen-Darm-Infekt), leichter Flüssigkeitsmangel",
+"Durchgeführt: Flüssigkeitsersatz mit ___ und Behandlung des Erbrechens. Sie konnten vor der Entlassung trinken",
+"Behandlung zu Hause: orale Rehydratationslösung nach jedem flüssigen Stuhl. Essen Sie, was Sie vertragen, meiden Sie Alkohol. ___ alle ___ h bei Erbrechen",
+"Medikamente, die Sie pausieren, bis Sie wieder normal essen und trinken: ___",
+"Waschen Sie die Hände mit Seife. Bereiten Sie bis 48 Stunden nach der letzten Episode kein Essen für andere zu",
+"Kommen Sie sofort wieder bei: Blut im Stuhl oder Erbrochenen, anhaltenden Bauchschmerzen, Fieber über 38,5 °C länger als 2 Tage, Ohnmacht oder kein Urin in 8 Stunden",
+"Kontrolle: Hausarzt in ___ Tagen, wenn der Durchfall länger als 7 Tage dauert"
+],
+"card": "092"
+},
+{
+"id": "h20",
+"t": "Obere GI-Blutung, nicht varikös, stationär",
+"sp": "gastro",
+"orders": [
+"Kost: nüchtern bis zur Endoskopie",
+"Monitoring: kontinuierliches EKG und SpO2, RR und Puls alle 15 min bis stabil, dann stündlich. Urinausscheidung",
+"Zugang: zwei großlumige Zugänge (16-18 G). Balancierte Vollelektrolytlösung in Boli von 250-500 ml bei Hypotonie",
+"Pantoprazol · 80 mg · i.v. über 5 min · einmalig, dann 40 mg alle 12 h",
+"Erythromycin · 250 mg in 100 ml NaCl 0,9 % · i.v. über 30 min · einmalig, 30-90 min vor der Endoskopie. QT prüfen",
+"EK bei Hb < 7 g/dL (< 8 g/dL bei kardiovaskulärer Erkrankung). Bei massiver Blutung nicht warten",
+"Pausieren: NSAR, Antikoagulans. ASS zur Sekundärprävention: nicht absetzen oder nach Endoskopie früh wieder beginnen. Duale Plättchenhemmung bei frischem Stent nicht ohne Kardiologie absetzen",
+"Labor: Blutbild, Blutgruppe und Kreuzprobe, INR, Harnstoff, Kreatinin, Elektrolyte, Leberwerte. Hb alle 6 h. Glasgow-Blatchford: ___",
+"Endoskopie innerhalb von 24 h nach Ankunft, nach Kreislaufstabilisierung. Uhrzeit der Anforderung: ___",
+"Arzt rufen bei: frischer Hämatemesis, RR syst. < 100 mmHg, Puls > 110/min, Hb-Abfall ≥ 2 g/dL, Schläfrigkeit"
+],
+"discharge": [
+"Diagnose: obere gastrointestinale Blutung. Endoskopie: ___. Hb bei Entlassung ___ g/dL",
+"Durchgeführt: Endoskopie am ___, Behandlung ___, Transfusion von ___ Konserven. Helicobacter pylori: ___",
+"Behandlung zu Hause: ___ (Magenschutz) ___ mg alle ___ h für ___ Wochen",
+"Aspirin oder Gerinnungshemmer: ___ wieder beginnen am ___. Nehmen Sie niemals Ibuprofen, Diclofenac oder Naproxen",
+"Kommen Sie sofort wieder, wenn: Sie Blut oder etwas wie Kaffeesatz erbrechen, schwarzen oder blutigen Stuhl haben, ohnmächtig werden oder Brustschmerzen haben",
+"Meiden Sie Alkohol und Tabak",
+"Kontrolle: Gastroenterologie in ___ Tagen mit Blutbild und zur Besprechung des Biopsieergebnisses"
+],
+"card": "088"
+},
+{
+"id": "h21",
+"t": "Leichte akute Pankreatitis",
+"sp": "gastro",
+"orders": [
+"Kost: orale fettarme Kost, sobald verträglich, innerhalb von 24 h. Nüchtern nur bei Erbrechen",
+"Monitoring: RR, Puls, SpO2 und Urinausscheidung alle 4 h. Zielurin > 0,5 ml/kg/h. SIRS alle 12 h",
+"Zugang: ein großlumiger Zugang",
+"Ringer-Laktat · 10 ml/kg als Bolus über 2 h nur bei Hypovolämie, dann 1,5 ml/kg/h · i.v. · nach 12, 24 und 48 h reevaluieren und stoppen, sobald der Patient trinkt",
+"Paracetamol · 1 g · i.v. über 15 min · alle 8 h",
+"Morphin · 0,05-0,1 mg/kg · i.v. über 5 min · alle 4 h bei Schmerz > 4",
+"Ondansetron · 4 mg · i.v. über 2-5 min · alle 8 h bei Übelkeit",
+"Keine prophylaktischen Antibiotika. Enoxaparin · 40 mg · s.c. · alle 24 h bei eingeschränkter Mobilität",
+"Diagnostik: Lipase, Leberwerte, Kalzium, Triglyzeride, Kreatinin, Harnstoff, Hämatokrit, Glukose, Abdomensonographie. Harnstoff und Hämatokrit alle 12-24 h. CT nur im Zweifel oder bei Verschlechterung nach 48-72 h",
+"Arzt rufen bei: SpO2 < 92 %, Urin < 0,5 ml/kg/h, RR syst. < 100 mmHg, Fieber mit Ikterus, Verwirrtheit"
+],
+"discharge": [
+"Diagnose: leichte akute Bauchspeicheldrüsenentzündung. Ursache: ___",
+"Durchgeführt: Infusionen, Schmerztherapie und Ultraschall: ___. Sie essen ohne Schmerzen",
+"Behandlung zu Hause: Paracetamol 1 g alle 8 h bei Schmerzen. Fettarme Mahlzeiten. Keinerlei Alkohol",
+"Bei Gallensteinen als Ursache: Gallenblasenoperation während dieses Aufenthalts oder am ___. Schieben Sie sie nicht auf",
+"Kommen Sie sofort wieder bei: starken Bauchschmerzen, wiederholtem Erbrechen, Fieber, gelber Haut oder Atemnot",
+"Kontrolle: Chirurgie oder Gastroenterologie in ___ Tagen (möglichst 7-14)"
+],
+"card": "091"
+},
+{
+"id": "h22",
+"t": "Akute Divertikulitis, unkompliziert",
+"sp": "cirugia",
+"orders": [
+"Kost: klare Flüssigkeiten, Aufbau mit Besserung der Schmerzen",
+"Monitoring: Temperatur, Puls, RR und Abdomenbefund alle 4 h",
+"Zugang: Verweilkanüle, abgestöpselt",
+"Paracetamol · 1 g · p.o. oder i.v. · alle 8 h. NSAR und möglichst auch Opioide vermeiden",
+"Balancierte Vollelektrolytlösung · 1000 ml · i.v. · über 4 h, wenn der Patient nicht trinkt",
+"Kein routinemäßiges Antibiotikum, wenn gesund und CT ohne Komplikation",
+"Antibiotikum bei Immunsuppression, Gebrechlichkeit, systemischen Zeichen, CRP > 140 mg/L, Leukozyten > 15.000/mm³ oder langem entzündetem Segment: Amoxicillin/Clavulansäure · 875/125 mg · p.o. · alle 8-12 h für 4-7 Tage",
+"Penicillinallergie: Ciprofloxacin · 500 mg alle 12 h, mit Metronidazol · 500 mg alle 8 h · p.o.",
+"Diagnostik: KM-CT, Blutbild, CRP, Kreatinin, Urinstatus, Schwangerschaftstest, falls möglich",
+"Arzt rufen bei: bretthartem Abdomen, Temperatur > 38,5 °C, Erbrechen, RR syst. < 100 mmHg, Abszess oder freier Luft im CT"
+],
+"discharge": [
+"Diagnose: akute unkomplizierte Divertikulitis, im CT bestätigt",
+"Durchgeführt: CT, Blutuntersuchung und Schmerztherapie. CRP: ___",
+"Behandlung zu Hause: Paracetamol 1 g alle 8 h. Antibiotikum: ___ bis ___, oder nicht nötig: ___",
+"2-3 Tage Flüssiges oder leichte Kost, dann normal. Später mehr Ballaststoffe. Vermeiden Sie Ibuprofen und ähnliche Mittel",
+"Kommen Sie sofort wieder bei: Schmerzen, die zunehmen oder sich auf den ganzen Bauch ausbreiten, Fieber über 38 °C, Erbrechen, fehlendem Wind- oder Stuhlabgang oder Blutung",
+"Kontrolle: in ___ Tagen (möglichst 2-3). Darmspiegelung in 6-8 Wochen, falls keine aktuelle vorliegt"
+],
+"card": "166"
+},
+{
+"id": "h23",
+"t": "Transitorische ischämische Attacke, hohes Risiko",
+"sp": "neuro",
+"orders": [
+"Kost: nüchtern bis zur Schluckprüfung, dann normal",
+"Monitoring: kontinuierliches EKG ≥ 24 h, RR und Neurostatus stündlich für 4 h, dann alle 4 h",
+"Zugang: Verweilkanüle, abgestöpselt",
+"Zuerst: Schädel-CT oder MRT ohne Blutung. Vorher keine Plättchenhemmung",
+"ASS · 300 mg · p.o. · einmalig, dann 75-100 mg alle 24 h",
+"Clopidogrel · 300 mg · p.o. · einmalig, dann 75 mg alle 24 h für 21 Tage. Bei ABCD2 ≥ 4, innerhalb von 24 h und ohne kardioembolische Ursache",
+"Bei Vorhofflimmern: Antikoagulation statt dualer Plättchenhemmung. Zeitpunkt mit Neurologie festlegen",
+"Atorvastatin · 80 mg · p.o. · alle 24 h",
+"Diagnostik: CT- oder MR-Angiographie von Hals und Hirn heute, EKG, Glukose, Blutbild, Kreatinin, INR, Lipide, HbA1c, Echokardiographie",
+"Arzt rufen bei: jedem neuen Defizit, auch kurz (Stroke-Alarm auslösen), RR > 220/120 mmHg, BZ < 70 mg/dL [3,9 mmol/L]"
+],
+"discharge": [
+"Diagnose: transitorische ischämische Attacke (Vorbote eines Schlaganfalls). ABCD2 ___",
+"Durchgeführt: Bildgebung des Gehirns ___, Halsschlagadern ___, EKG ___",
+"Behandlung zu Hause: ASS ___ mg einmal täglich, dazu Clopidogrel 75 mg einmal täglich bis ___ (21 Tage), danach nur ___",
+"Atorvastatin ___ mg einmal täglich. Blutdruckmittel: ___. Setzen Sie keines davon selbst ab. Rauchen Sie nicht",
+"Kommen Sie sofort wieder und rufen Sie den Rettungsdienst bei: schiefem Gesicht, Schwäche in Arm oder Bein, Sprachstörung, Sehverlust oder Gleichgewichtsverlust, auch wenn es wieder verschwindet",
+"Fahren Sie nicht Auto, bis der Facharzt es erlaubt. Beachten Sie die geltenden Vorschriften",
+"Kontrolle: Neurologie oder Schlaganfall-Ambulanz in ___ Tagen (möglichst innerhalb von 7)"
+],
+"card": "103"
+},
+{
+"id": "h24",
+"t": "Migräneattacke",
+"sp": "neuro",
+"orders": [
+"Kost: normal nach Verträglichkeit",
+"Umgebung: ruhiger, dunkler Raum",
+"Monitoring: Schmerz 0-10 nach 30 min, 1 h und 2 h. RR einmal",
+"Zugang: ein Zugang. NaCl 0,9 % · 500 ml · i.v. über 1 h bei Erbrechen",
+"Metoclopramid · 10 mg in 50-100 ml NaCl 0,9 % · i.v. über 15 min · einmalig, Wiederholung nach 6 h möglich, maximal 30 mg pro Tag",
+"Ketorolac · 30 mg (15 mg bei ≥ 65 Jahren oder < 50 kg) · i.v. über mindestens 15 s · einmalig. Nicht bei Schwangerschaft, Ulkus oder Niereninsuffizienz",
+"Wenn in 24 h kein Triptan oder Ergotamin und keine Gefäßerkrankung oder unkontrollierte Hypertonie: Sumatriptan · 6 mg · s.c. · einmalig",
+"Zur Rezidivprophylaxe: Dexamethason · 10 mg · i.v. über 5 min · einmalig. Keine Opioide",
+"Bei Unruhe oder Dystonie: Metoclopramid stoppen und Diphenhydramin · 25-50 mg · i.v. über 2-5 min",
+"Arzt rufen bei: plötzlichem Beginn, Fieber, Nackensteife, Defizit, Schwangerschaft oder Wochenbett, Alter > 50 mit neuem Kopfschmerz, keiner Besserung nach 2 h"
+],
+"discharge": [
+"Diagnose: Migräneattacke, ohne Warnzeichen. Schmerz bei Ankunft ___ /10, bei Entlassung ___ /10",
+"Durchgeführt: Untersuchung und Behandlung über die Vene mit ___",
+"Behandlung der nächsten Attacke, beim ersten Anzeichen: Ibuprofen 400-600 mg oder Naproxen 500 mg. Falls verordnet: ___ mg ___, Wiederholung nach 2 h möglich, maximal ___ pro Tag",
+"Nehmen Sie Schmerzmittel nicht an mehr als 10 Tagen im Monat: Sie verursachen sonst mehr Kopfschmerzen",
+"Fahren Sie heute nicht Auto, wenn Sie müde machende Medikamente bekommen haben",
+"Kommen Sie sofort wieder bei: dem stärksten Kopfschmerz Ihres Lebens oder plötzlichem Beginn, Fieber, Verwirrtheit, Schwäche, Doppelbildern, Ohnmacht oder Krampfanfall",
+"Kontrolle: Hausarzt oder Neurologie in ___ Tagen. Bringen Sie ein Kopfschmerztagebuch mit"
+],
+"card": "108"
+},
+{
+"id": "h25",
+"t": "Erster Krampfanfall, erholt",
+"sp": "neuro",
+"orders": [
+"Kost: nüchtern bis ganz wach, dann normal",
+"Sicherheit: Bettgitter hoch, stabile Seitenlage bei Schläfrigkeit, Absaugung und Sauerstoff bereit",
+"Monitoring: SpO2, GCS und Vitalzeichen alle 15 min für 1 h, dann stündlich. Beobachtung ≥ 4-6 h",
+"Zugang: ein Zugang",
+"Wenn ein neuer Anfall > 5 min dauert: Lorazepam · 4 mg · i.v. über 2 min · nach 5 min einmalige Wiederholung möglich. Ohne i.v. Zugang: Midazolam · 10 mg · i.m. · einmalig (5 mg bei ≤ 40 kg)",
+"Keine Dauertherapie mit Anfallssuppressiva nach erstem Anfall, wenn erholt und Bildgebung unauffällig. Bei Hirnläsion mit Neurologie entscheiden",
+"Labor: kapillärer BZ jetzt, Natrium, Kalzium, Magnesium, Kreatinin, Blutbild, Schwangerschaftstest. Toxikologie bei Verdacht",
+"Diagnostik: EKG (Long-QT, Block), Schädel-CT in der Notaufnahme, EEG innerhalb von ___ Tagen",
+"Lumbalpunktion bei Fieber, Meningismus oder Immunsuppression, nach CT",
+"Arzt rufen bei: neuem Anfall, GCS nach 60 min nicht auf Ausgangsniveau, Defizit, Fieber, starkem Kopfschmerz"
+],
+"discharge": [
+"Diagnose: erster epileptischer Anfall, erholt. Wahrscheinlicher Auslöser: ___",
+"Durchgeführt: Blutuntersuchung, EKG und Bildgebung des Gehirns: ___",
+"Behandlung zu Hause: vorerst kein Medikament gegen Anfälle, oder ___ mg ___ alle ___ h",
+"Nicht Auto fahren, nicht allein schwimmen oder baden, nicht in die Höhe steigen und keine Maschinen bedienen, bis der Neurologe es erlaubt. Schlafen Sie ausreichend und meiden Sie Alkohol",
+"Falls es wieder passiert, sollen Ihre Angehörigen: Sie auf die Seite legen, nichts in den Mund stecken, die Zeit messen und den Rettungsdienst rufen, wenn es länger als 5 Minuten dauert",
+"Kommen Sie sofort wieder bei: erneutem Anfall, starken Kopfschmerzen, Fieber, Verwirrtheit oder Schwäche",
+"Kontrolle: Neurologie in ___ Tagen (möglichst innerhalb von 14) mit EEG und MRT"
+],
+"card": "107"
+},
+{
+"id": "h26",
+"t": "Akuter peripherer Schwindel",
+"sp": "neuro",
+"orders": [
+"Kost: leicht nach Verträglichkeit",
+"Sturzprophylaxe. Einen Punkt mit den Augen fixieren",
+"Monitoring: Vitalzeichen stündlich. Neurostatus, Gang und Nystagmus bei Ankunft und vor Entlassung",
+"Zugang: nur bei Erbrechen",
+"Lagerungsschwindel mit positivem Dix-Hallpike-Test: jetzt Epley-Manöver, bei Bedarf wiederholen. Keine sedierenden Medikamente",
+"Dauerschwindel mit Erbrechen: Dimenhydrinat · 50 mg · p.o. oder i.m. · alle 6-8 h, maximal 3 Tage",
+"Ondansetron · 4 mg · p.o. oder i.v. über 2-5 min · alle 8 h bei Erbrechen",
+"Neuritis vestibularis innerhalb von 72 h: Prednison erwägen · 50 mg · p.o. · alle 24 h für 5 Tage, dann ausschleichen. Nutzen unsicher",
+"Diagnostik: kapillärer BZ, EKG. MRT bei jedem zentralen Zeichen. Ein unauffälliges CT schließt einen Kleinhirninfarkt nicht aus",
+"Arzt rufen bei: Stehen ohne Hilfe nicht möglich, vertikalem oder richtungswechselndem Nystagmus, normalem Kopfimpulstest bei Dauerschwindel, Kopfschmerz, Diplopie, Dysarthrie, neuer Hörminderung"
+],
+"discharge": [
+"Diagnose: peripherer Schwindel: Lagerungsschwindel, Neuritis oder ___",
+"Durchgeführt: neurologische Untersuchung ohne Zeichen eines Schlaganfalls, Manöver: ___. Sie können vor der Entlassung gehen",
+"Behandlung zu Hause: ___ mg ___ alle ___ h, nicht länger als 3 Tage. Längere Einnahme verzögert die Erholung",
+"Bewegen Sie den Kopf und gehen Sie, sobald Sie können: Das beschleunigt die Erholung. Stehen Sie langsam auf. Nicht Auto fahren oder klettern, solange Ihnen schwindelig ist",
+"Kommen Sie sofort wieder bei: starkem Kopfschmerz, Doppelbildern, Sprach- oder Schluckstörung, Schwäche, Taubheitsgefühl, wenn Sie nicht gehen können oder plötzlich nicht mehr hören",
+"Kontrolle: Hausarzt oder HNO-Arzt in ___ Tagen (möglichst innerhalb von 7)"
+],
+"card": "110"
+},
+{
+"id": "h27",
+"t": "Leichtes SHT, niedriges Risiko",
+"sp": "trauma",
+"orders": [
+"Kost: nüchtern, bis über Bildgebung entschieden ist, dann leicht",
+"Monitoring: GCS, Pupillen und Vitalzeichen alle 30 min für 2 h, dann stündlich für 4 h",
+"Zugang: nur bei Erbrechen oder CT mit weiteren Verletzungen",
+"Canadian CT Head Rule: ___ Kriterien. Unter Antikoagulation oder Plättchenhemmung: ___",
+"Paracetamol · 1 g · p.o. · alle 8 h. Keine NSAR oder Sedativa in den ersten 24-48 h",
+"Ondansetron · 4 mg · p.o. oder i.v. · einmalig bei Übelkeit. Wiederholtes Erbrechen → CT",
+"Wunde: reinigen, verschließen, Tetanusimpfung · 0,5 ml · i.m. · falls fällig",
+"HWS beurteilen: Canadian C-Spine Rule vor Abnahme der Orthese",
+"Diagnostik: kapillärer BZ. INR unter Warfarin",
+"Arzt rufen bei: GCS-Abfall ≥ 1 Punkt, Erbrechen ≥ 2-mal, starkem Kopfschmerz, Krampfanfall, Anisokorie, Defizit"
+],
+"discharge": [
+"Diagnose: leichtes Schädel-Hirn-Trauma. GCS 15 bei Entlassung. CT: ___",
+"Durchgeführt: Beobachtung für ___ h und neurologische Untersuchung: unauffällig",
+"Behandlung zu Hause: Paracetamol 1 g alle 8 h bei Kopfschmerzen. 48 Stunden lang kein Ibuprofen, kein Aspirin gegen Schmerzen, kein Alkohol und keine Schlafmittel. Wenn Sie täglich Aspirin oder einen Gerinnungshemmer nehmen, fragen Sie uns, bevor Sie gehen",
+"Ein Erwachsener muss 24 Stunden bei Ihnen bleiben: ___. Sie dürfen schlafen",
+"Ruhen Sie 24-48 Stunden, dann steigern Sie die Aktivität schrittweise. Kein Kontaktsport, bis ein Arzt es erlaubt. Leichte Kopfschmerzen oder Müdigkeit können Tage anhalten",
+"Kommen Sie sofort wieder bei: zunehmenden Kopfschmerzen, Erbrechen, ungewöhnlicher Schläfrigkeit, Verwirrtheit, Krampfanfall, Schwäche, ungleichen Pupillen oder klarer Flüssigkeit aus Nase oder Ohr",
+"Kontrolle: Hausarzt in ___ Tagen"
+],
+"card": "143"
+},
+{
+"id": "h28",
+"t": "Hunde-, Katzen- oder Menschenbiss, keine tiefe Verletzung",
+"sp": "trauma",
+"orders": [
+"Kost: normal",
+"Monitoring: einmal Vitalzeichen. Pulse, Sensibilität und Sehnen distal der Wunde",
+"Zugang: bei oraler Therapie nicht nötig",
+"15 min mit Wasser und Seife waschen, dann in Lokalanästhesie mit ≥ 250-500 ml NaCl 0,9 % spülen",
+"Wunden an der Hand, Stichwunden, Katzen- und Menschenbisse oder > 12 h alte Wunden nicht nähen. Gesicht: lockerer Verschluss nach Spülung",
+"Amoxicillin/Clavulansäure · 875/125 mg · p.o. · alle 12 h für 3-5 Tage. Bei Hand, Gesicht, Katze, Mensch, Stichwunde oder Immunsuppression",
+"Penicillinallergie: Doxycyclin · 100 mg alle 12 h, mit Metronidazol · 500 mg alle 8 h · p.o. Nicht in der Schwangerschaft",
+"Tetanusimpfung · 0,5 ml · i.m. · wenn letzte Dosis vor > 5 Jahren. Unbekannt oder < 3 Dosen: zusätzlich Tetanus-Immunglobulin · 250 I.E. · i.m. an anderer Stelle",
+"Tollwut: Tier und Region beurteilen. Bei Indikation heute Impfung und Immunglobulin 20 I.E./kg (human) oder 40 I.E./kg (equin) in und um die Wunde. Menschenbiss: Hepatitis B und HIV abklären",
+"Röntgen bei Hand, Gelenk, Quetschung oder möglichem Zahnrest. Arzt rufen bei: Beteiligung von Gelenk, Sehne oder Knochen, Faustschlagverletzung, Infektzeichen"
+],
+"discharge": [
+"Diagnose: Biss durch ___ an ___. Datum und Uhrzeit: ___",
+"Durchgeführt: Reinigung, Verschluss: ___, Tetanusimpfung: ___, Tollwutimpfung: ___",
+"Behandlung zu Hause: Amoxicillin/Clavulansäure 875/125 mg alle 12 h zum Essen für ___ Tage, oder ___",
+"Halten Sie die Wunde sauber, trocken und hoch. Wechseln Sie den Verband täglich. Paracetamol 1 g alle 8 h bei Schmerzen",
+"Tier 10 Tage beobachtet (Hund oder Katze): ___. Wenn es krank wird, stirbt oder verschwindet, kommen Sie am selben Tag wieder. Nächste Tollwutimpfungen: ___",
+"Kommen Sie sofort wieder bei: zunehmender Rötung, Schwellung, Eiter, Fieber, roten Streifen oder wenn Sie die Finger nicht bewegen können",
+"Kontrolle: Wundkontrolle in ___ Tagen (24-48 h)"
+],
+"card": "155"
+},
+{
+"id": "h29",
+"t": "Adnexitis/PID, ambulant",
+"sp": "gine",
+"orders": [
+"Kost: normal",
+"Monitoring: Temperatur, RR und Puls stündlich, solange in der Notaufnahme",
+"Zugang: nur bei Erbrechen oder Fieber",
+"Schwangerschaftstest vor der Therapie: ___",
+"Ceftriaxon · 500 mg (1 g bei ≥ 150 kg) · i.m. · Einzeldosis",
+"Doxycyclin · 100 mg · p.o. · alle 12 h für 14 Tage",
+"Metronidazol · 500 mg · p.o. · alle 12 h für 14 Tage",
+"Ibuprofen · 600 mg zum Essen · p.o. · alle 8 h. Ondansetron · 4 mg · p.o. · alle 8 h bei Übelkeit",
+"Diagnostik: PCR auf Chlamydien und Gonokokken, HIV, Syphilis, Hepatitis B, Blutbild, CRP, Urinstatus, Sonographie des Beckens bei Raumforderung, starkem Schmerz oder Zweifel",
+"Arzt rufen bei: positivem Schwangerschaftstest, Temperatur > 38,5 °C, Erbrechen, bretthartem Abdomen, Adnextumor. Diese Patientinnen werden aufgenommen"
+],
+"discharge": [
+"Diagnose: Eileiter- und Eierstockentzündung (PID), leicht bis mittelschwer",
+"Durchgeführt: Untersuchung, Proben eingesandt am ___, Ceftriaxon ___ mg i.m.",
+"Behandlung zu Hause: Doxycyclin 100 mg alle 12 h und Metronidazol 500 mg alle 12 h, beide für 14 Tage, zum Essen und mit einem vollen Glas Wasser. Meiden Sie starke Sonne",
+"Kein Sex, bis Sie und Ihr Partner die Behandlung beendet haben. Auch Partner der letzten 60 Tage müssen behandelt werden",
+"Eine Spirale kann bleiben, wenn es Ihnen in 48-72 Stunden besser geht",
+"Kommen Sie sofort wieder bei: zunehmenden Schmerzen, Fieber, Erbrechen, das die Einnahme der Tabletten verhindert, Ohnmacht oder ausbleibender Periode",
+"Kontrolle: in ___ Tagen (muss innerhalb von 72 h sein). Test auf Chlamydien und Gonorrhö in 3 Monaten wiederholen"
+],
+"card": "178"
+},
+{
+"id": "h30",
+"t": "Schulterluxation, reponiert",
+"sp": "trauma",
+"orders": [
+"Kost: nüchtern bis zur Reposition, dann normal",
+"Lagerung: Arm in der angenehmsten Position gestützt",
+"Vor und nach Reposition: Radialispuls, Handmotorik, Sensibilität über dem Deltoideus (N. axillaris): ___",
+"Monitoring: kontinuierliches EKG, SpO2, Kapnographie, falls verfügbar, und RR alle 5 min während der Sedierung, dann alle 15 min, bis ganz wach",
+"Zugang: ein Zugang. Sauerstoff und Atemwegsausrüstung am Bett",
+"Lidocain 1 % · 20 ml (200 mg, maximal 4,5 mg/kg) · intraartikulär · einmalig, 15 min warten. Erste Wahl ohne Sedierung",
+"Wenn Sedierung nötig: Propofol · 0,5-1 mg/kg · i.v. über 1-3 min · dann 0,25-0,5 mg/kg alle 3-5 min. Bei Älteren halbieren. Zweite ärztliche Person für den Atemweg",
+"Paracetamol · 1 g · p.o. oder i.v. · alle 8 h",
+"Röntgen in 2 Ebenen vor (außer typisches Rezidiv ohne Trauma) und immer nach der Reposition",
+"Arzt rufen bei: fehlendem Puls, neuer Taubheit oder Parese, Fraktur des Humerushalses, erfolgloser Reposition nach 2 Versuchen, SpO2 < 92 %"
+],
+"discharge": [
+"Diagnose: ___ Schulterluxation, Seite ___, Episode Nummer ___",
+"Durchgeführt: Einrenkung am ___ um ___, Röntgen danach: ___. Puls und Gefühl: ___",
+"Behandlung zu Hause: Armschlinge für ___ Wochen (meist 1-3). Paracetamol 1 g alle 8 h, dazu Ibuprofen 400 mg alle 8 h zum Essen für bis zu 5 Tage, wenn Sie es vertragen",
+"Bewegen Sie Finger, Handgelenk und Ellenbogen ab heute mehrmals täglich. Heben Sie den Arm bis zur Kontrolle nicht seitlich an und drehen Sie ihn nicht nach außen",
+"Fahren Sie nicht Auto mit der Schlinge und nicht in den ersten 24 Stunden nach der Sedierung",
+"Kommen Sie sofort wieder, wenn: die Schulter erneut herausspringt, die Hand kalt, blass oder taub ist, Sie die Finger nicht bewegen können oder die Schmerzen stark zunehmen",
+"Kontrolle: Orthopädie in ___ Tagen (möglichst innerhalb von 7), um die Rehabilitation zu beginnen"
+],
+"card": "153"
+}
+]

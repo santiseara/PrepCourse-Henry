@@ -1,0 +1,1928 @@
+[
+{
+"id": "001",
+"sp": "cardio",
+"t": "Göğüs ağrısında ilk 10 dakika",
+"s": "Nedeni bilmeden önce: öldüreni dışla",
+"sev": "max",
+"k": [
+[
+"10 dk",
+"ilk EKG'yi okumak için"
+],
+[
+"5 ölümcül neden",
+"MI, aort, PE, pnömotoraks, özofagus"
+],
+[
+"HEART ≤ 3",
+"troponin negatifse düşük risk"
+]
+],
+"ask": [
+"< 10 dk'da 12 derivasyonlu EKG; inferior veya belirsizse V7-V9 ve V3R-V4R ekle",
+"0. ve 1-3. saatte yüksek duyarlıklı troponin",
+"Akciğer grafisi, her iki koldan TA",
+"Hemogram, kreatinin, elektrolitler, kan şekeri",
+"Anstabilse yatak başı EKO"
+],
+"pearl": "Tek normal EKG hiçbir şeyi dışlamaz: ağrı sürdükçe 15-30 dk'da bir tekrarla.",
+"steps": [
+{
+"h": "Monitör ve damar yolu",
+"d": [
+"Oksijen yalnızca SpO₂ < %90 ise"
+],
+"n": "Defibrilatör yatak başında."
+},
+{
+"h": "AKS olası, diseksiyon olası değil",
+"d": [
+"Aspirin · 162-325 mg çiğnetilerek"
+],
+"n": "Yalnızca gerçek alerji veya majör kanamada verme."
+},
+{
+"h": "İskemik ağrı, sistolik ≥ 100",
+"d": [
+"Nitrogliserin · 0,4 mg dilaltı"
+],
+"n": "5 dk'da bir, en fazla 3 doz."
+},
+{
+"h": "Ağrı sürüyor",
+"d": [
+"Morfin · 2-4 mg yavaş IV"
+],
+"n": "5-15 dk'da bir tekrarla. Oral P2Y12 inhibitörlerinin emilimini geciktirebilir."
+},
+{
+"h": "ST elevasyonu?",
+"d": [],
+"n": "STEMI protokolüne geç; troponini bekleme."
+}
+],
+"warn": [
+"RV infarktüsünde veya sildenafil ya da vardenafil < 24 saat, tadalafil < 48 saat ise nitrat: ağır hipotansiyon",
+"Sırta yayılan yırtıcı ağrıda diseksiyonu dışlamadan antikoagüle etmek",
+"Nitrogliserin veya antiasitle rahatlama AKS'yi dışlamaz",
+"Tek erken troponinle taburcu etmek"
+],
+"call": [
+"ST elevasyonu, şok veya dirençli ağrı → hemen kardiyoloji ve anjiyo laboratuvarı",
+"Diseksiyon şüphesi → BT anjiyografi ve cerrahi"
+],
+"out": [
+"İkinci EKG ilkiyle karşılaştırıldı",
+"Seri troponin yapıldı",
+"HEART skoru kaydedildi",
+"Vital bulgular ve ağrı yeniden kontrol edildi"
+],
+"kw": [
+"göğüs ağrısı",
+"anjina",
+"göğüste sıkışma",
+"troponin",
+"HEART skoru",
+"AKS"
+],
+"ref": "AHA/ACC 2021 Chest Pain, ESC 2023 ACS",
+"ecg": [
+[
+"ST elevasyonu",
+"stemi"
+],
+[
+"ST depresyonu",
+"stdep"
+],
+[
+"Normal: tekrarla",
+"normal"
+]
+]
+},
+{
+"id": "002",
+"sp": "cardio",
+"t": "STEMI",
+"s": "İskemik semptomla kalıcı ST elevasyonu",
+"sev": "max",
+"k": [
+[
+"≤ 90 dk",
+"ilk temastan PKG'ye"
+],
+[
+"≤ 120 dk",
+"PKG için sevk edilirse"
+],
+[
+"< 30 dk",
+"PKG gecikecekse lizise"
+]
+],
+"ask": [
+"12 derivasyonlu EKG; inferiorsa V4R, V7-V9",
+"Troponin: bekleme",
+"Hemogram, kreatinin, koagülasyon",
+"Lizis kontrendikasyonları, başlangıç saati"
+],
+"pearl": "Posterior infarktüs: yalnızca V1-V3'te ST depresyonu. V7-V9 çek.",
+"steps": [
+{
+"h": "Hemen antiagregan",
+"d": [
+"Aspirin · 162-325 mg çiğnetilerek"
+],
+"n": "Sonra günde 75-100 mg."
+},
+{
+"h": "PKG zamanında mümkün",
+"d": [
+"Tikagrelor · 180 mg PO veya prasugrel · 60 mg PO",
+"Heparin · 70-100 ünite/kg IV bolus"
+],
+"n": "Veya klopidogrel 600 mg PO. İnme veya TİA sonrası prasugrel yok."
+},
+{
+"h": "PKG > 120 dk ve başlangıç < 12 saat: lizis",
+"d": [
+"Tenekteplaz · 5 sn'de IV bolus"
+],
+"n": "< 60 kg 30 mg · 60-69 kg 35 mg · 70-79 kg 40 mg · 80-89 kg 45 mg · ≥ 90 kg 50 mg. 75 yaştan itibaren yarı doz. Veya streptokinaz 1,5 milyon ünite IV, 30-60 dk'da."
+},
+{
+"h": "Lizisle birlikte",
+"d": [
+"Klopidogrel · 300 mg PO",
+"Enoksaparin · 30 mg IV, sonra 12 saatte bir 1 mg/kg SC"
+],
+"n": "İlk 2 SC doz maks 100 mg. Yaş ≥ 75: klopidogrel 75 mg, IV enoksaparin yok, 0,75 mg/kg SC (ilk 2 doz maks 75 mg). KrKl < 30: SC doz 24 saatte bir."
+},
+{
+"h": "Statin",
+"d": [
+"Atorvastatin · 80 mg PO"
+]
+}
+],
+"warn": [
+"Troponin için reperfüzyonu geciktirmek",
+"Sağ ventrikül infarktüsünde veya sistolik < 90 iken nitrat",
+"Aktif kanama, olası diseksiyon, geçirilmiş herhangi bir intrakraniyal kanama veya < 3 ay iskemik inmede (ESC: 6) lizis",
+"Kalp yetmezliği veya şokta IV beta bloker"
+],
+"call": [
+"Her STEMI → anjiyo laboratuvarı",
+"Lizisten sonra → sevk; 60-90 dk'da ST düşüşü < %50 → kurtarıcı PKG"
+],
+"out": [
+"Lizisten 60-90 dk sonra EKG",
+"Saatler kaydedildi",
+"Pedler takılı",
+"Kanama kontrolü"
+],
+"kw": [
+"kalp krizi",
+"miyokard infarktüsü",
+"ST elevasyonu",
+"tromboliz",
+"PKG"
+],
+"ref": "ACC/AHA 2025 ACS, ESC 2023 ACS",
+"ecg": [
+[
+"ST elevasyonu",
+"stemi"
+],
+[
+"Posterior: V1-V3",
+"stdep"
+]
+]
+},
+{
+"id": "003",
+"sp": "cardio",
+"t": "NSTEMI ve kararsız anjina",
+"s": "Kalıcı ST elevasyonu olmayan iskemik ağrı",
+"sev": "high",
+"k": [
+[
+"< 2 saat",
+"çok yüksek riskte anjiyografi"
+],
+[
+"< 24 saat",
+"yüksek riskte anjiyografi"
+],
+[
+"0 ve 1-3 saat",
+"seri hs-troponin"
+]
+],
+"ask": [
+"12 derivasyonlu EKG, ağrıda tekrarla",
+"0. ve 1-3. saatte yüksek duyarlıklı troponin",
+"Kreatinin, hemogram, K⁺, kan şekeri",
+"EKO: duvar hareketi ve LV fonksiyonu"
+],
+"pearl": "≥ 6 derivasyonda ST depresyonu ve aVR'de ST elevasyonu sol ana koroner veya çok damar hastalığını düşündürür.",
+"steps": [
+{
+"h": "Aspirin",
+"d": [
+"Aspirin · 162-325 mg çiğnetilerek"
+],
+"n": "Sonra günde 75-100 mg."
+},
+{
+"h": "Antikoagüle et: birini seç",
+"d": [
+"Enoksaparin · 12 saatte bir 1 mg/kg SC",
+"Fondaparinuks · günde 2,5 mg SC",
+"Heparin · 60 ünite/kg IV (maks 4000), sonra 12 ünite/kg/sa (maks 1000/sa)"
+],
+"n": "KrKl < 30: enoksaparin 24 saatte bir; 20 (ESC) veya 30 (ABD prospektüsü) altında fondaparinuks yok."
+},
+{
+"h": "İkinci antiagregan",
+"d": [
+"Tikagrelor · 180 mg PO veya klopidogrel · 300-600 mg PO"
+],
+"n": "Erken anjiyografi planlanıyorsa zamanlama kardiyolojiyle. Prasugrel yalnızca anatomi bilinince."
+},
+{
+"h": "Süren ağrı",
+"d": [
+"Nitrogliserin · 10 mcg/dk IV"
+],
+"n": "250 ml %5 dekstroz içinde 50 mg (200 mcg/ml): 3 ml/sa. 5 dk'da bir 5-10 mcg/dk artır, maks 200 mcg/dk; sistolik ≥ 100 kalsın."
+},
+{
+"h": "Yetmezlik, şok veya blok yok",
+"d": [
+"Metoprolol tartarat · 25 mg PO",
+"Atorvastatin · 80 mg PO"
+]
+}
+],
+"warn": [
+"İki antikoagülan birden veya heparin ile enoksaparin arasında geçiş",
+"ST elevasyonu yokken fibrinoliz: kontrendike",
+"Troponinin ardındaki sepsis, PE, anemi veya taşiaritmiyi atlamak"
+],
+"call": [
+"Dirençli ağrı, şok, akut kalp yetmezliği, VT/VF → anjiyografi < 2 saat",
+"Dinamik ST değişikliği veya doğrulanmış NSTEMI → kardiyoloji, < 24 saat"
+],
+"out": [
+"Ağrısız",
+"Ağrı yokken EKG tekrarlandı",
+"Böbreğe göre doz kontrol edildi",
+"Kanama riski kaydedildi"
+],
+"kw": [
+"NSTEMI",
+"kararsız anjina, unstabil anjina",
+"ST depresyonu",
+"troponin",
+"AKS"
+],
+"ref": "ACC/AHA 2025 ACS, ESC 2023 ACS",
+"ecg": [
+[
+"ST depresyonu",
+"stdep"
+]
+]
+},
+{
+"id": "004",
+"sp": "cardio",
+"t": "Sağ ventrikül infarktüsü",
+"s": "Hipotansiyon ve temiz akciğerle inferior STEMI",
+"sev": "max",
+"k": [
+[
+"V4R",
+"ST elevasyonu ≥ 1 mm"
+],
+[
+"Akciğerler temiz",
+"boyun venleri dolgun"
+],
+[
+"Nitrat yok",
+"önyüke bağımlı"
+]
+],
+"ask": [
+"Her inferior STEMI'de sağ EKG (V3R-V4R)",
+"Yatak başı EKO: dilate, hipokinetik RV; tamponadı dışla",
+"Troponin, K⁺, Mg²⁺, kreatinin, laktat"
+],
+"pearl": "ST elevasyonunun III'te II'den fazla olması sağ koroner ve RV tutulumunu gösterir.",
+"steps": [
+{
+"h": "Reperfüze et: tedavi budur",
+"d": [
+"Aspirin · 162-325 mg çiğnetilerek"
+],
+"n": "Primer PKG veya PKG > 120 dk ise lizis. İlaçlar STEMI ile aynı."
+},
+{
+"h": "Hipotansif, konjesyon yok",
+"d": [
+"%0,9 NaCl · 250 ml IV, 10 dk'da"
+],
+"n": "Yalnızca TA düzelirse bir veya iki kez tekrarla. Boyun venleri dolar veya RV genişlerse kes."
+},
+{
+"h": "Hâlâ hipotansif",
+"d": [
+"Noradrenalin · 0,05-0,1 mcg/kg/dk IV"
+],
+"n": "250 ml %5 dekstroz içinde 8 mg (32 mcg/ml). OAB ≥ 65 olacak şekilde titre et."
+},
+{
+"h": "Düşük debi sürüyor",
+"d": [
+"Dobutamin · 2,5 mcg/kg/dk IV"
+],
+"n": "250 ml %5 dekstroz içinde 250 mg (1 mg/ml). En fazla 10-20 mcg/kg/dk."
+},
+{
+"h": "Bradikardi",
+"d": [
+"Atropin · 1 mg IV"
+],
+"n": "3-5 dk'da bir, maks 3 mg. Yanıt yok → pacing, tercihen AV senkronla."
+}
+],
+"warn": [
+"Nitrogliserin, morfin veya diüretik kollapsa yol açabilir",
+"Litrelerce SF: aşırı gerilen RV, LV'yi sıkıştırır",
+"Hipotansiyon veya AV blokta beta bloker",
+"Yüksek PEEP: RV ardyükünü artırır"
+],
+"call": [
+"Her vaka → hemen anjiyo laboratuvarı",
+"Bir vazoaktif ilaca rağmen şok → YBÜ ve mekanik destek merkezi"
+],
+"out": [
+"V4R kaydedildi",
+"Her bolustan sonra TA",
+"Ritim: AV blok mu AF mi?",
+"İdrar çıkışı ve laktat"
+],
+"kw": [
+"inferior infarktüs",
+"RV infarktüsü",
+"hipotansiyon",
+"V4R",
+"juguler dolgunluk"
+],
+"ref": "ACC/AHA 2025 ACS, ESC 2023 ACS",
+"ecg": [
+[
+"İnferior ST elevasyonu",
+"stemi"
+],
+[
+"Sıklıkla AV blokla",
+"avb3"
+]
+]
+},
+{
+"id": "005",
+"sp": "cardio",
+"t": "Akut aort diseksiyonu",
+"s": "Ani şiddetli göğüs veya sırt ağrısı, nabız veya TA farkı",
+"sev": "max",
+"k": [
+[
+"Kalp hızı < 60",
+"ilk hedef"
+],
+[
+"Sistolik 100-120",
+"ikinci hedef"
+],
+[
+"Tip A",
+"hemen cerrahi"
+]
+],
+"ask": [
+"Tüm aort BT anjiyografi, mümkünse EKG tetiklemeli",
+"Her iki koldan TA, nabızlar, nörolojik muayene",
+"Yatak başı EKO: efüzyon, aort yetmezliği, flep",
+"EKG, troponin, kreatinin, laktat, cross-match"
+],
+"pearl": "Önce beta bloker, sonra vazodilatör. Ters sıra aortta gerilme kuvvetini artırır.",
+"steps": [
+{
+"h": "Ağrıyı tedavi et",
+"d": [
+"Fentanil · 50-100 mcg yavaş IV"
+],
+"n": "5-10 dk'da bir tekrarla. Veya morfin 2-4 mg IV."
+},
+{
+"h": "Önce kalp hızını düşür",
+"d": [
+"Esmolol · 500 mcg/kg IV, 1 dk'da, sonra 50 mcg/kg/dk",
+"veya labetalol · 20 mg IV, 2 dk'da"
+],
+"n": "Esmolol 10 mg/ml, en fazla 200-300 mcg/kg/dk. Labetalol: 10 dk'da bir 40-80 mg, maks 300 mg. İkisi de yok: metoprolol 5 mg IV, 2 dk'da, en fazla 3 doz."
+},
+{
+"h": "Kalp hızı < 60 ama sistolik > 120",
+"d": [
+"Nikardipin · 5 mg/sa IV"
+],
+"n": "250 ml'de 25 mg (0,1 mg/ml). 5-15 dk'da bir 2,5 mg/sa artır, maks 15 mg/sa. Alternatif: nitroprussid 0,25-0,5 mcg/kg/dk."
+},
+{
+"h": "Hipotansif mi?",
+"d": [
+"Dengeli kristaloid · 250-500 ml IV",
+"Rüptürse kan"
+],
+"n": "Tamponad, rüptür, yetmezlik: cerrahi bekleyemez."
+}
+],
+"warn": [
+"İnfarktüs sanıp antiagregan, heparin veya lizis vermek",
+"Hız kontrolü olmadan vazodilatör",
+"Normal akciğer grafisi dışlamaz",
+"Yalnızca tansiyonu düşük koldan ölçmek"
+],
+"call": [
+"Tip A → hemen kalp cerrahisi, gecikmeden sevk",
+"İskemi, rüptür veya dirençli ağrılı tip B → damar cerrahisi"
+],
+"out": [
+"Yüksek ölçülen kolda kalp hızı ve sistolik hedefte",
+"Ağrı kontrol altında",
+"Nabızlar ve nöroloji yeniden kontrol edildi",
+"Kan cross-match yapıldı"
+],
+"kw": [
+"yırtılır tarzda ağrı",
+"sırt ağrısı",
+"nabız farkı",
+"aort",
+"tip A",
+"geniş mediasten"
+],
+"ref": "ACC/AHA 2022 Aortic Disease, ESC 2024 Aortic Diseases"
+},
+{
+"id": "006",
+"sp": "cardio",
+"t": "Hızlı ventrikül yanıtlı atriyal fibrilasyon",
+"s": "Düzensiz dar QRS, ventrikül hızı > 110",
+"sev": "high",
+"k": [
+[
+"< 110/dk",
+"ilk hız hedefi"
+],
+[
+"≥ 200 J",
+"anstabilse senkronize"
+],
+[
+"24-48 saat",
+"kardiyoversiyondan önce pıhtı riski"
+]
+],
+"ask": [
+"12 derivasyonlu EKG: QRS genişliği, preeksitasyon",
+"K⁺, Mg²⁺, kreatinin, hemogram, TSH",
+"İskemi şüphesinde troponin",
+"EKO: diltiazemden önce LVEF"
+],
+"pearl": "Neden hızlı? Önce sepsis, kanama, PE veya hipoksiyi tedavi et.",
+"steps": [
+{
+"h": "Anstabil mi?",
+"d": [
+"Senkronize kardiyoversiyon · ≥ 200 J bifazik"
+],
+"n": "Şok, iskemi, akciğer ödemi. Sedatize et."
+},
+{
+"h": "Stabil, kalp yetmezliği yok",
+"d": [
+"Diltiazem · 0,25 mg/kg IV, 2 dk'da",
+"veya metoprolol · 5 mg IV, 2 dk'da"
+],
+"n": "Diltiazem: 15 dk sonra 0,35 mg/kg. Metoprolol: 5 dk'da bir, en fazla 3 doz."
+},
+{
+"h": "Kalp yetmezliği veya düşük LVEF",
+"d": [
+"Digoksin · 0,25-0,5 mg IV, 5 dk'da",
+"veya amiodaron · 150 mg IV, 10 dk'da"
+],
+"n": "Amiodaron 100 ml %5 dekstroz içinde; ritmi döndürebilir. Digoksin: sonra 6 saatte bir 0,25 mg, maks 1,5 mg/24 saat; yaşlıda veya böbrek yetmezliğinde daha az."
+},
+{
+"h": "Elektrolitleri düzelt",
+"d": [
+"K⁺ hedefi ≥ 4 mEq/L",
+"Magnezyum sülfat · 2 g IV, 15-20 dk'da"
+],
+"n": "100 ml %0,9 NaCl içinde. Hedef Mg²⁺ ≥ 2 mg/dL (0,8 mmol/L)."
+},
+{
+"h": "Skora göre antikoagüle et",
+"d": [
+"Apiksaban · 12 saatte bir 5 mg PO",
+"veya enoksaparin · 12 saatte bir 1 mg/kg SC"
+],
+"n": "CHA₂DS₂-VASc'a göre. Şunlardan 2'si varsa apiksaban 2,5 mg: yaş ≥ 80, ≤ 60 kg, kreatinin ≥ 1,5 mg/dL (133 mcmol/L). KrKl < 30 ise enoksaparin günde bir kez."
+}
+],
+"warn": [
+"Geniş düzensiz QRS = WPW: AV nod blokeri yok, amiodaron yok",
+"Düşük LVEF'de diltiazem veya verapamil",
+"IV beta bloker ile IV kalsiyum kanal blokeri: asistoli",
+"Antikoagülasyon veya TEE olmadan geç kardiyoversiyon (> 24-48 saat)"
+],
+"call": [
+"Anstabil, preeksite veya kontrolsüz → kardiyoloji"
+],
+"out": [
+"İstirahat hızı < 110",
+"TA stabil",
+"Antikoagülasyon kararı verildi",
+"Tetikleyici tedavi edildi"
+],
+"kw": [
+"AF",
+"çarpıntı",
+"düzensiz nabız",
+"hızlı ventrikül yanıtı",
+"hızlı kalp atımı"
+],
+"ref": "ACC/AHA/ACCP/HRS 2023 AF, ESC 2024 AF, AHA 2025",
+"ecg": [
+[
+"AF",
+"af"
+],
+[
+"Geniş düzensiz: WPW",
+"wpw"
+]
+]
+},
+{
+"id": "007",
+"sp": "cardio",
+"t": "Preeksite atriyal fibrilasyon (WPW)",
+"s": "Hızlı, düzensiz, şekil değiştiren geniş QRS",
+"sev": "max",
+"k": [
+[
+"> 200/dk",
+"tipik hız"
+],
+[
+"≥ 200 J",
+"anstabilse senkronize"
+],
+[
+"AV bloker yok",
+"VF'yi tetikleyebilir"
+]
+],
+"ask": [
+"12 derivasyonlu EKG: düzensiz RR, atımdan atıma değişen QRS",
+"Eski EKG: kısa PR ve delta dalgası",
+"K⁺, Mg²⁺, kreatinin",
+"Dönüşten sonra EKG"
+],
+"pearl": "Hızlı + geniş + düzensiz = aksi kanıtlanana kadar preeksite AF. Şüphede kardiyoversiyon yap.",
+"steps": [
+{
+"h": "Defibrilatör pedleri takılı",
+"d": [],
+"n": "Saniyeler içinde VF'ye dönebilir."
+},
+{
+"h": "Anstabil veya herhangi bir şüphe",
+"d": [
+"Senkronize kardiyoversiyon · ≥ 200 J bifazik"
+],
+"n": "VF gelişirse veya cihaz senkronize edemezse: senkronize olmayan şok."
+},
+{
+"h": "Bilinci açıksa sedatize et",
+"d": [
+"Etomidat · 0,1-0,15 mg/kg IV",
+"veya midazolam · 1-2 mg IV"
+],
+"n": "Şok tablosunda elektriksel şoku geciktirme."
+},
+{
+"h": "Stabil: birini seç",
+"d": [
+"Prokainamid · 20-50 mg/dk IV, maks 17 mg/kg",
+"veya ibutilid · 1 mg IV, 10 dk'da"
+],
+"n": "Prokainamid 100 ml %0,9 NaCl içinde 1 g (10 mg/ml): 2-5 ml/dk. Hipotansiyon olursa veya QRS > %50 genişlerse kes. İbutilid < 60 kg: 0,01 mg/kg. İkisi de yok → elektriksel kardiyoversiyon."
+}
+],
+"warn": [
+"Adenozin, verapamil, diltiazem, beta bloker ve digoksin VF'ye yol açabilir",
+"IV amiodaron da burada kontrendike",
+"VT sanıp verapamille tedavi etmek",
+"Uzun QT veya düşük K⁺/Mg²⁺ ile ibutilid veya prokainamid"
+],
+"call": [
+"Her vaka → kardiyoloji veya elektrofizyoloji: aksesuar yol ablasyonu",
+"VF veya başarısız kardiyoversiyon → resüsitasyon ekibi ve YBÜ"
+],
+"out": [
+"Sinüs ritminde EKG: delta dalgası var mı?",
+"İlaçlardan sonra QTc ve QRS",
+"İbutilidden sonra ≥ 4 saat monitörizasyon",
+"AV nod blokerlerinden kaçınması söylendi"
+],
+"kw": [
+"Wolff-Parkinson-White",
+"delta dalgası",
+"aksesuar yol",
+"geniş düzensiz",
+"çarpıntı"
+],
+"ref": "ACC/AHA/ACCP/HRS 2023 AF, AHA 2025",
+"ecg": [
+[
+"Preeksite AF",
+"wpw"
+]
+]
+},
+{
+"id": "008",
+"sp": "cardio",
+"t": "Atriyal flutter",
+"s": "Testere dişi dalgalarla 150 civarında düzenli taşikardi",
+"sev": "high",
+"k": [
+[
+"150/dk",
+"2:1 flutter düşün"
+],
+[
+"200 J",
+"senkronize kardiyoversiyon"
+],
+[
+"AF ile aynı",
+"inmeden korunma"
+]
+],
+"ask": [
+"12 derivasyonlu EKG: II, III, aVF ve V1",
+"K⁺, Mg²⁺, kreatinin, TSH",
+"EKO: LVEF",
+"PE, sepsis, KOAH, iskemi?"
+],
+"pearl": "Sabit 150 hız aksi kanıtlanana kadar flutterdır. Adenozin gösterir ama sonlandırmaz.",
+"steps": [
+{
+"h": "Anstabil mi?",
+"d": [
+"Senkronize kardiyoversiyon · 200 J bifazik"
+],
+"n": "Başarısızsa enerjiyi artır."
+},
+{
+"h": "Stabil, kalp yetmezliği yok: yavaşlat",
+"d": [
+"Diltiazem · 0,25 mg/kg IV, 2 dk'da",
+"veya metoprolol · 5 mg IV, 2 dk'da"
+],
+"n": "Diltiazem: 15 dk sonra 0,35 mg/kg. Metoprolol: 5 dk'da bir, en fazla 3 doz."
+},
+{
+"h": "Kalp yetmezliği veya düşük LVEF",
+"d": [
+"Amiodaron · 150 mg IV, 10 dk'da"
+],
+"n": "100 ml %5 dekstroz içinde. Ritmi döndürebilir: pıhtı riskini kontrol et."
+},
+{
+"h": "Ritim kontrolü, pıhtı riski dışlandı",
+"d": [
+"Senkronize kardiyoversiyon",
+"veya ibutilid · 1 mg IV, 10 dk'da"
+],
+"n": "< 60 kg: 0,01 mg/kg. 10 dk sonra bir kez tekrarla. Önce K⁺ ve Mg²⁺'u düzelt; QTc uzunsa veya LVEF düşükse verme."
+},
+{
+"h": "AF gibi antikoagüle et",
+"d": [
+"Apiksaban · 12 saatte bir 5 mg PO",
+"veya enoksaparin · 12 saatte bir 1 mg/kg SC"
+],
+"n": "CHA₂DS₂-VASc'a göre; kardiyoversiyondan sonra ≥ 4 hafta sürdür."
+}
+],
+"warn": [
+"2:1 fluttera sinüs taşikardisi demek",
+"Tek başına flekainid veya propafenon: > 200 hızla 1:1 iletim",
+"24-48 saatten sonra antikoagülasyon veya TEE olmadan kardiyoversiyon",
+"Düşük LVEF'de diltiazem"
+],
+"call": [
+"İnstabilite veya 1:1 iletim → kardiyoversiyon, kardiyoloji",
+"İlk atak → elektrofizyoloji"
+],
+"out": [
+"EKG'yi tekrarla",
+"İstirahatte hız < 110",
+"Antikoagülasyon kararı verildi",
+"İbutilidden sonra ≥ 4 saat QTc izlendi"
+],
+"kw": [
+"flutter",
+"testere dişi",
+"hız 150",
+"çarpıntı",
+"2:1 blok"
+],
+"ref": "ACC/AHA/ACCP/HRS 2023 AF, AHA 2025",
+"ecg": [
+[
+"Flutter",
+"flutter"
+]
+]
+},
+{
+"id": "009",
+"sp": "cardio",
+"t": "Supraventriküler taşikardi (dar, düzenli)",
+"s": "Düzenli dar QRS, genelde 150-220/dk",
+"sev": "high",
+"k": [
+[
+"15 sn",
+"ıkın, sonra bacakları kaldır"
+],
+[
+"6 → 12 → 12 mg",
+"adenozin sırası"
+],
+[
+"100 J",
+"anstabilse senkronize"
+]
+],
+"ask": [
+"Dönüşten önce ve sonra 12 derivasyonlu EKG",
+"Adenozin sırasında uzun ritim şeridi",
+"Tekrarlıyorsa K⁺ ve Mg²⁺",
+"Troponin yalnızca iskemik ağrı veya risk faktörü varsa"
+],
+"pearl": "SVT'de ST depresyonu sıktır: iskemiyi dönüşten sonra değerlendir.",
+"steps": [
+{
+"h": "Anstabil mi?",
+"d": [
+"Senkronize kardiyoversiyon · 100 J bifazik"
+],
+"n": "Hazırlanırken adenozin verilebilir."
+},
+{
+"h": "Modifiye Valsalva",
+"d": [],
+"n": "Yarı oturur, 40 mmHg'ye karşı 15 sn üfle, sonra düz yatır, bacaklar 15 sn 45° yukarıda. Bir kez tekrarla."
+},
+{
+"h": "Adenozin",
+"d": [
+"Adenozin · 6 mg hızlı IV",
+"sonra 12 mg, sonra 12 mg"
+],
+"n": "Geniş proksimal ven, 20 ml SF ile yıka. Dozlar arasında 1-2 dk bekle. Santral yol, kalp nakli, dipiridamol veya karbamazepin varsa 3 mg ile başla."
+},
+{
+"h": "Başarısız veya tekrarlıyor",
+"d": [
+"Verapamil · 5 mg IV, 2 dk'da",
+"veya diltiazem · 0,25 mg/kg IV, 2 dk'da",
+"veya metoprolol · 5 mg IV, 2 dk'da"
+],
+"n": "Verapamil: yaşlıda 3 dk'da; 15-30 dk sonra 5-10 mg, maks 20 mg."
+},
+{
+"h": "SVT sürüyor",
+"d": [
+"Senkronize kardiyoversiyon · 100 J bifazik"
+],
+"n": "İşlemsel sedasyonla."
+}
+],
+"warn": [
+"Geniş QRS, hipotansiyon veya düşük LVEF'de verapamil veya diltiazem",
+"Aktif astımda veya düzensiz geniş QRS'de adenozin",
+"Elden yavaş adenozin enjeksiyonu",
+"Sinüs taşikardisine SVT demek: sepsis, kanama, PE ara"
+],
+"call": [
+"Preeksitasyon, senkop veya dirençli SVT → kardiyoloji"
+],
+"out": [
+"Sinüs ritminde EKG: delta dalgası?",
+"Semptomsuz, TA normal",
+"Hastaya modifiye Valsalva öğretildi",
+"Tekrarlıyorsa elektrofizyolojiye yönlendir"
+],
+"kw": [
+"SVT",
+"AVNRT",
+"çarpıntı",
+"adenozin",
+"Valsalva",
+"PSVT"
+],
+"ref": "ACC/AHA/HRS 2015 SVT, ESC 2019 SVT, AHA 2025",
+"ecg": [
+[
+"SVT",
+"svt"
+],
+[
+"Dönüşten sonra",
+"normal"
+]
+]
+},
+{
+"id": "010",
+"sp": "cardio",
+"t": "Stabil monomorfik ventriküler taşikardi",
+"s": "Nabız ve TA varken düzenli QRS ≥ 120 ms",
+"sev": "max",
+"k": [
+[
+"≥ 120 ms",
+"düzenli geniş QRS"
+],
+[
+"100 J",
+"senkronize kardiyoversiyon"
+],
+[
+"VT kabul et",
+"aksi kanıtlanana kadar"
+]
+],
+"ask": [
+"12 derivasyonlu EKG, eskisiyle karşılaştır",
+"K⁺, Mg²⁺, kreatinin, troponin",
+"Digoksin, antiaritmik, trisiklik?",
+"EKO: LVEF ve skar"
+],
+"pearl": "Geçirilmiş infarktüs + düzenli geniş taşikardi, hasta konuşuyor olsa bile VT'dir.",
+"steps": [
+{
+"h": "Pedler takılı. Anstabil mi?",
+"d": [
+"Senkronize kardiyoversiyon · 100 J bifazik"
+],
+"n": "Sonra artır. Nabız yok → defibrile et."
+},
+{
+"h": "Stabil: tek ilaç seç",
+"d": [
+"Prokainamid · 20-50 mg/dk IV, maks 17 mg/kg",
+"veya amiodaron · 150 mg IV, 10 dk'da"
+],
+"n": "Prokainamid 100 ml %0,9 NaCl içinde 1 g; hipotansiyon olursa veya QRS > %50 genişlerse kes; kalp yetmezliği veya uzun QT'de verme. Amiodaron 100 ml %5 dekstroz içinde; tekrarlanabilir."
+},
+{
+"h": "Amiodarondan sonra",
+"d": [
+"Amiodaron · 6 saat 1 mg/dk IV, sonra 18 saat 0,5 mg/dk"
+],
+"n": "500 ml %5 dekstroz içinde 900 mg (1,8 mg/ml): 33 ml/sa, sonra 17 ml/sa. Maks 2,2 g/24 saat."
+},
+{
+"h": "Alternatif",
+"d": [
+"Lidokain · 1-1,5 mg/kg IV"
+],
+"n": "5-10 dk'da bir 0,5-0,75 mg/kg tekrarla, maks 3 mg/kg."
+},
+{
+"h": "Bir ilaç başarısızsa",
+"d": [
+"Sedasyon + senkronize kardiyoversiyon · 100 J"
+],
+"n": "İkinci antiaritmik yok."
+},
+{
+"h": "Düzelt",
+"d": [
+"K⁺ hedefi 4,5-5 mEq/L",
+"Magnezyum sülfat · 2 g IV, 15 dk'da"
+]
+}
+],
+"warn": [
+"Geniş QRS'de verapamil veya diltiazem: kollaps",
+"Hasta stabil diye SVT varsaymak",
+"Birden fazla antiaritmiği birlikte vermek",
+"Hiperkalemi veya trisiklik toksisitesini atlamak"
+],
+"call": [
+"Her VT → kardiyoloji ve monitörlü yatak",
+"24 saatte ≥ 3 → YBÜ, elektriksel fırtına"
+],
+"out": [
+"Sinüs ritminde EKG",
+"K⁺ ve Mg²⁺ yeniden kontrol edildi",
+"İskemi değerlendirildi",
+"ICD sorgulandı"
+],
+"kw": [
+"VT",
+"geniş QRS",
+"çarpıntı",
+"geniş kompleksli taşikardi"
+],
+"ref": "AHA 2025, ESC 2022 Ventricular Arrhythmias",
+"ecg": [
+[
+"Monomorfik VT",
+"vt"
+]
+]
+},
+{
+"id": "011",
+"sp": "cardio",
+"t": "Torsades de pointes",
+"s": "Uzun QT'yle polimorfik VT",
+"sev": "max",
+"k": [
+[
+"QTc > 500 ms",
+"yüksek risk"
+],
+[
+"2 g IV",
+"magnezyum, normal olsa bile"
+],
+[
+"K⁺ 4,5-5",
+"mEq/L hedef"
+]
+],
+"ask": [
+"Sinüs ritminde 12 derivasyonlu EKG: QTc",
+"K⁺, Mg²⁺, Ca²⁺, kreatinin",
+"İlaç listesi: antipsikotikler, makrolidler, kinolonlar, metadon, antiaritmikler, ondansetron",
+"Troponin"
+],
+"pearl": "QT'si normal polimorfik VT genelde iskemidir: bu hastaya yalnızca magnezyum değil, anjiyo gerekir.",
+"steps": [
+{
+"h": "Nabızsız veya sürekli anstabil",
+"d": [
+"Senkronize olmayan şok · 120-200 J bifazik"
+],
+"n": "Cihaz dozu veya maksimum. Nabız yok → KPR."
+},
+{
+"h": "Herkese magnezyum",
+"d": [
+"Magnezyum sülfat · 2 g IV, 10-15 dk'da"
+],
+"n": "100 ml %5 dekstroz içinde; kardiyak arrestte bolus. Bir kez tekrarlanabilir. Sonra 0,5-1 g/sa; böbrek yetmezliğinde azalt."
+},
+{
+"h": "Potasyum",
+"d": [
+"Potasyum klorür · 10-20 mEq/sa IV"
+],
+"n": "Periferik venden ≤ 40 mEq/L'ye dilüe et. 10 mEq/sa üstü yalnızca sürekli EKG ile. Hedef 4,5-5 mEq/L."
+},
+{
+"h": "Bradikardi veya pause ile tekrarlıyor",
+"d": [
+"Overdrive pacing · 90-110/dk",
+"veya izoproterenol · 2-10 mcg/dk IV"
+],
+"n": "İzoproterenol 250 ml %5 dekstroz içinde 1 mg (4 mcg/ml): 30-150 ml/sa. Konjenital uzun QT veya iskemide verme."
+},
+{
+"h": "QT uzatan tüm ilaçları kes",
+"d": [],
+"n": "Ondansetron ve haloperidol dahil."
+}
+],
+"warn": [
+"Amiodaron, prokainamid veya sotalol: QT'yi daha da uzatır",
+"Magnezyum sonucunu beklemek",
+"Senkronize mod: cihaz şok vermeyebilir",
+"Bulantıya ondansetron vermek"
+],
+"call": [
+"Her vaka → YBÜ veya koroner yoğun bakım",
+"Tekrarlayan veya konjenital uzun QT → kardiyoloji, pacing"
+],
+"out": [
+"< 500 ms olana kadar birkaç saatte bir QTc",
+"2-4. saatte K⁺ ve Mg²⁺",
+"Magnezyumda refleks ve solunum",
+"Sorumlu ilaç kaydedildi"
+],
+"kw": [
+"uzun QT",
+"polimorfik VT",
+"senkop",
+"magnezyum",
+"dönen QRS"
+],
+"ref": "AHA 2025, ESC 2022 Ventricular Arrhythmias",
+"ecg": [
+[
+"Torsades",
+"torsades"
+]
+]
+},
+{
+"id": "012",
+"sp": "cardio",
+"t": "Semptomatik bradikardi",
+"s": "Hipotansiyon, şok, senkop veya iskemiyle hız < 50",
+"sev": "max",
+"k": [
+[
+"< 50/dk",
+"ve kötü perfüzyon"
+],
+[
+"1 mg",
+"atropin IV"
+],
+[
+"3 mg",
+"atropin toplam maksimum"
+]
+],
+"ask": [
+"12 derivasyonlu EKG: hangi ritim, hangi blok?",
+"Hemen K⁺ ve kan gazı",
+"Kreatinin, kan şekeri, troponin, digoksin düzeyi",
+"İlaçlar: beta bloker, kalsiyum kanal blokeri, digoksin, klonidin"
+],
+"pearl": "Bradikardi + geniş QRS + böbrek yetmezliği hiperkalemidir: laboratuvarı beklemeden kalsiyum ver.",
+"steps": [
+{
+"h": "Hava yolu, SpO₂ < %90 ise oksijen, pedler takılı",
+"d": []
+},
+{
+"h": "İlk ilaç",
+"d": [
+"Atropin · 1 mg IV bolus"
+],
+"n": "3-5 dk'da bir, maks 3 mg."
+},
+{
+"h": "Yanıt yok: pacing",
+"d": [
+"Transkutan pacing · 60-80/dk"
+],
+"n": "Capture olana kadar mA'yı artır, sonra 5-10 mA ekle. Femoral nabız veya pletismografla doğrula."
+},
+{
+"h": "Pacing sırasında analjezi",
+"d": [
+"Fentanil · 25-50 mcg IV",
+"Midazolam · 1-2 mg IV"
+],
+"n": "Yalnızca TA izin verirse."
+},
+{
+"h": "Veya bu arada infüzyon",
+"d": [
+"Adrenalin · 2-10 mcg/dk IV",
+"veya dopamin · 5-20 mcg/kg/dk IV"
+],
+"n": "Adrenalin 250 ml %5 dekstroz içinde 4 mg (16 mcg/ml): 7,5-37,5 ml/sa. Dopamin 250 ml'de 400 mg (1,6 mg/ml): 70 kg = 13-53 ml/sa."
+},
+{
+"h": "Nedeni tedavi et",
+"d": [
+"Hiperkalemi: %10 kalsiyum glukonat · 30 ml IV, 5-10 dk'da",
+"Beta bloker zehirlenmesi: glukagon · 5-10 mg IV, 5 dk'da"
+]
+}
+],
+"warn": [
+"Atropin < 0,5 mg kalbi daha da yavaşlatabilir",
+"Nabızsız elektriksel spike, capture değildir",
+"Kalp naklinde atropin: yararsız, blok yapabilir",
+"Şokta atropini tekrarlarken pacing'i geciktirmek"
+],
+"call": [
+"Atropine yanıt yok veya Mobitz II / tam blok → kardiyoloji, transvenöz pacing"
+],
+"out": [
+"Nabız monitörle uyumlu",
+"TA ve bilinç düzeldi",
+"K⁺ sonucu görüldü",
+"Sorumlu ilaç kesildi"
+],
+"kw": [
+"yavaş kalp atımı",
+"bradikardi",
+"senkop",
+"pacing, kalp pili",
+"atropin"
+],
+"ref": "AHA 2025, ACC/AHA/HRS 2018 Bradycardia",
+"ecg": [
+[
+"Sinüs bradikardisi",
+"brady"
+],
+[
+"Tam blok",
+"avb3"
+]
+]
+},
+{
+"id": "013",
+"sp": "cardio",
+"t": "Tam AV blok",
+"s": "P dalgaları ve QRS birbirinden bağımsız",
+"sev": "max",
+"k": [
+[
+"20-40/dk",
+"geniş kaçış ritmi"
+],
+[
+"40-60/dk",
+"dar kaçış ritmi"
+],
+[
+"Pedler takılı",
+"stabil olsa bile"
+]
+],
+"ask": [
+"12 derivasyonlu EKG: kaçış QRS genişliği, iskemi",
+"K⁺, Mg²⁺, kreatinin, digoksin düzeyi",
+"Troponin",
+"EKO; maruziyet varsa Lyme serolojisi",
+"AV nodu bloke eden ilaçlar"
+],
+"pearl": "Geniş kaçış ritmi güvenilmezdir ve atropine nadiren yanıt verir: önce pacing'i hazırla.",
+"steps": [
+{
+"h": "Pedler takılı, capture'ı test et",
+"d": [],
+"n": "Eşiği not et, stabilse beklemede tut."
+},
+{
+"h": "Anstabil, dar QRS",
+"d": [
+"Atropin · 1 mg IV bolus"
+],
+"n": "3-5 dk'da bir, maks 3 mg. QRS genişse bunu bekleme."
+},
+{
+"h": "Anstabil, geniş QRS veya yanıtsız",
+"d": [
+"Transkutan pacing · 60-80/dk"
+],
+"n": "Capture eşiği + 5-10 mA. Analjezi: fentanil 25-50 mcg IV."
+},
+{
+"h": "Köprü",
+"d": [
+"Adrenalin · 2-10 mcg/dk IV",
+"veya izoproterenol · 2-10 mcg/dk IV"
+],
+"n": "Adrenalin 250 ml %5 dekstroz içinde 4 mg (16 mcg/ml): 7,5-37,5 ml/sa. İzoproterenol 250 ml'de 1 mg (4 mcg/ml): 30-150 ml/sa; iskemide verme."
+},
+{
+"h": "Geri döndürülebilir neden",
+"d": [
+"Hiperkalemi: %10 kalsiyum glukonat · 30 ml IV, 5-10 dk'da",
+"İnferior MI: reperfüzyon"
+]
+},
+{
+"h": "Kesin tedavi",
+"d": [
+"Transvenöz pacing, geri dönüşsüzse sonra kalıcı pil"
+]
+}
+],
+"warn": [
+"Ventriküler kaçış ritminde lidokain veya amiodaron: asistoli",
+"Geniş kaçış ritminde stabil TA'ya güvenmek",
+"Monitörsüz sevk veya görüntülemeye gönderme",
+"Bloklu anterior MI: yaygın nekroz, yüksek mortalite"
+],
+"call": [
+"Her tam blok → kardiyoloji, monitörlü yatak",
+"İnstabilite veya geniş QRS → hemen transvenöz pacing"
+],
+"out": [
+"Mekanik capture doğrulandı",
+"TA ve bilinç durumu",
+"AV nod blokerleri kesildi",
+"Pedler ve pil cihazı hastayla gider"
+],
+"kw": [
+"üçüncü derece blok",
+"kalp bloğu",
+"Stokes-Adams",
+"senkop",
+"bradikardi"
+],
+"ref": "ACC/AHA/HRS 2018 Bradycardia, ESC 2021 Pacing, AHA 2025",
+"ecg": [
+[
+"Tam AV blok",
+"avb3"
+]
+]
+},
+{
+"id": "014",
+"sp": "cardio",
+"t": "Akut akciğer ödemi",
+"s": "Ani dispne, raller, sistolik genelde yüksek",
+"sev": "max",
+"k": [
+[
+"Erken NIMV",
+"entübasyonu azaltır"
+],
+[
+"Sistolik > 110",
+"anahtar ilaç nitrattır"
+],
+[
+"100-150 ml/sa",
+"ilk 6 saatte idrar"
+]
+],
+"ask": [
+"12 derivasyonlu EKG: iskemi, aritmi",
+"Akciğer USG (B çizgileri) ve EKO",
+"BNP veya NT-proBNP, troponin, K⁺, kreatinin",
+"Tükenmiş veya uykuya eğilimliyse kan gazı",
+"Akciğer grafisi"
+],
+"pearl": "Sistolik > 160: sorun volüm değil ardyüktür. Yüksek doz diüretikten önce vazodilatör.",
+"steps": [
+{
+"h": "Oturt, SpO₂ < %90 ise oksijen",
+"d": [
+"CPAP · 5-10 cmH₂O",
+"veya BiPAP · IPAP 10-15 / EPAP 5"
+],
+"n": "Solunum sayısı > 25 veya SpO₂ < %90 ise."
+},
+{
+"h": "Sistolik > 110: vazodilatasyon",
+"d": [
+"Nitrogliserin · 5 dk'da bir 0,4 mg dilaltı",
+"sonra 10-20 mcg/dk IV"
+],
+"n": "250 ml %5 dekstroz içinde 50 mg (200 mcg/ml): 3-6 ml/sa. 5 dk'da bir ikiye katla, maks 200 mcg/dk."
+},
+{
+"h": "Diüretik",
+"d": [
+"Furosemid · 40 mg IV"
+],
+"n": "Zaten kullanıyorsa: günlük oral dozun 1-2 katı IV. İdrar Na⁺ < 50-70 mEq/L veya idrar < 100-150 ml/sa ise 2-6. saatte ikiye katla."
+},
+{
+"h": "Sistolik < 90",
+"d": [
+"Noradrenalin · 0,05-0,1 mcg/kg/dk IV"
+],
+"n": "250 ml %5 dekstroz içinde 8 mg (32 mcg/ml). Kardiyojenik şoka geç."
+},
+{
+"h": "Neden",
+"d": [],
+"n": "AKS, AF, kapak yetmezliği, hipertansiyon, atlanan diyaliz."
+}
+],
+"warn": [
+"Rutin morfin: daha çok entübasyon ve mortalite",
+"Kusma, koma veya şokta NIMV",
+"Ağır aort darlığı veya yakında sildenafil kullanımında nitrat",
+"Akut dönemde yeni beta bloker"
+],
+"call": [
+"Tükenme, pH < 7,25 veya 1. saatte NIMV başarısızlığı → YBÜ, entübasyon",
+"AKS veya akut kapak yetmezliği → hemen kardiyoloji"
+],
+"out": [
+"30-60. dk'da solunum sayısı ve SpO₂",
+"Saatlik idrar",
+"6. saatte K⁺ ve kreatinin",
+"Nitrat altında TA"
+],
+"kw": [
+"kalp yetmezliği",
+"dispne, nefes darlığı",
+"raller",
+"ortopne",
+"flash ödem"
+],
+"ref": "ESC 2021 Heart Failure, AHA/ACC/HFSA 2022"
+},
+{
+"id": "015",
+"sp": "cardio",
+"t": "Hipertansif acil",
+"s": "Akut organ hasarıyla TA > 180/120",
+"sev": "max",
+"k": [
+[
+"20-25%",
+"ilk saatte maks OAB düşüşü"
+],
+[
+"160/100",
+"2-6. saatte hedef"
+],
+[
+"Organ hasarı",
+"tanımlayan budur, rakam değil"
+]
+],
+"ask": [
+"Fundoskopi, nörolojik muayene, her iki koldan TA",
+"EKG, troponin, akciğer grafisi",
+"Kreatinin, K⁺, tam idrar tahlili, yaymalı hemogram",
+"Nörolojik bulgu varsa beyin BT",
+"Gebelik testi"
+],
+"pearl": "Hedefi organ belirler.",
+"steps": [
+{
+"h": "Monitörlü yatak, arter kanülü",
+"d": []
+},
+{
+"h": "İlk seçenek infüzyon",
+"d": [
+"Nikardipin · 5 mg/sa IV"
+],
+"n": "250 ml'de 25 mg (0,1 mg/ml): 50 ml/sa. 5-15 dk'da bir 2,5 mg/sa artır, maks 15 mg/sa."
+},
+{
+"h": "Veya boluslar",
+"d": [
+"Labetalol · 20 mg IV, 2 dk'da",
+"veya urapidil · 12,5-25 mg yavaş IV"
+],
+"n": "Labetalol 10 dk'da bir 40-80 mg, maks 300 mg. Urapidil: sonra 5-40 mg/sa."
+},
+{
+"h": "Akciğer ödemi veya AKS",
+"d": [
+"Nitrogliserin · 10-20 mcg/dk IV"
+],
+"n": "250 ml %5 dekstroz içinde 50 mg. Maks 200 mcg/dk."
+},
+{
+"h": "Hiçbiri yok",
+"d": [
+"Nitroprussid · 0,25-0,5 mcg/kg/dk IV"
+],
+"n": "250 ml %5 dekstroz içinde 50 mg (200 mcg/ml), ışıktan korunmuş. Olağan maks 2; ≤ 10 dk için 10 mcg/kg/dk."
+},
+{
+"h": "Farklı hedefler",
+"d": [
+"Diseksiyon: önce beta bloker, sonra 20 dk içinde sistolik < 120",
+"Ağır preeklampsi: < 160/110"
+],
+"n": "Beyin kanaması: sistolik 130-150. İskemik inme: yalnızca > 220/120 veya lizisten önce > 185/110 ise tedavi et."
+}
+],
+"warn": [
+"İlk saatte TA'yı normalleştirmek: inme, MI, böbrek yetmezliği",
+"Dilaltı nifedipin: öngörülemeyen kollaps",
+"Astım, blok veya akut kalp yetmezliğinde labetalol",
+"Kokain veya feokromositomada tek başına beta bloker"
+],
+"call": [
+"Her vaka → YBÜ veya ara yoğun bakım",
+"Diseksiyon, kanama veya eklampsi → hemen ilgili uzman"
+],
+"out": [
+"5-15 dk'da bir TA",
+"Nörolojik muayene tekrarlandı",
+"İdrar çıkışı",
+"İnfüzyon azaltılmadan oral ilaçlar başlandı"
+],
+"kw": [
+"hipertansif kriz",
+"ensefalopati",
+"yüksek tansiyon",
+"papilödem",
+"malign hipertansiyon"
+],
+"ref": "AHA/ACC 2025 High Blood Pressure, ESC 2024 Hypertension"
+},
+{
+"id": "016",
+"sp": "cardio",
+"t": "Organ hasarı olmayan ciddi kan basıncı yüksekliği",
+"s": "> 180/120, akut organ hasarı semptomu yok",
+"sev": "mod",
+"k": [
+[
+"IV ilaç yok",
+"burada zarar verir"
+],
+[
+"30 dk",
+"dinlendir, sonra yeniden ölç"
+],
+[
+"1-7 gün",
+"ayaktan kontrol"
+]
+],
+"ask": [
+"Oturarak, uygun manşonla, her iki koldan TA tekrarı",
+"Hedefe yönelik muayene: nöroloji, kalp, akciğer, fundus",
+"Takip belirsizse EKG, kreatinin, K⁺, tam idrar tahlili",
+"Atlanan doz, NSAİİ, dekonjestan, uyarıcı, ağrı, dolu mesane"
+],
+"pearl": "Rakamı değil hastayı tedavi et. En sık neden atlanan ilaçtır.",
+"steps": [
+{
+"h": "Organ hasarını dışla",
+"d": [],
+"n": "Göğüs ağrısı, dispne, nörolojik defisit, görme kaybı, akut böbrek hasarı. Biri varsa → hipertansif acil."
+},
+{
+"h": "Sessiz oda, ağrı ve anksiyeteyi tedavi et",
+"d": [],
+"n": "30 dk sonra yeniden ölç."
+},
+{
+"h": "İlacını mı bıraktı?",
+"d": [
+"Her zamanki oral ilaçlarına yeniden başla"
+],
+"n": "Klonidin veya beta bloker kesilmesi: aynı ilaca yeniden başla."
+},
+{
+"h": "Tedavisiz veya kontrolsüz",
+"d": [
+"Amlodipin · günde 5-10 mg PO",
+"veya losartan · günde 50 mg PO"
+],
+"n": "Genelde tek uzun etkili oral ilaç veya kombinasyon. Losartan: gebelik veya hiperkalemide verme; 1-2 haftada K⁺ ve kreatinin bak."
+},
+{
+"h": "Taburculuk",
+"d": [],
+"n": "Eve gitmek için normal TA şart değildir. Evde günde iki kez ölçüm."
+}
+],
+"warn": [
+"Rakamı hızla düşürmek için dilaltı nifedipin veya kaptopril",
+"Organ hasarı yokken IV labetalol veya hidralazin",
+"TA normalleşene kadar hastayı tutmak",
+"Gebelik veya postpartumu atlamak: ≥ 160/110 acildir"
+],
+"call": [
+"Herhangi bir organ hasarı → hipertansif acil, monitörlü yatak",
+"Gebe veya postpartum < 6 hafta ve ≥ 160/110 → hemen kadın doğum"
+],
+"out": [
+"Alarm semptomu yok",
+"Reçete elinde",
+"1-7 günde randevu",
+"Geri gelme bulguları anlatıldı"
+],
+"kw": [
+"hipertansif ivedi durum",
+"yüksek tansiyon",
+"asemptomatik hipertansiyon",
+"baş ağrısı"
+],
+"ref": "AHA/ACC 2025 High Blood Pressure, ESC 2024 Hypertension"
+},
+{
+"id": "017",
+"sp": "cardio",
+"t": "Akut perikardit",
+"s": "Öne eğilip oturunca azalan plöritik ağrı",
+"sev": "mod",
+"k": [
+[
+"4'ten 2'si",
+"ağrı, frotman, EKG, efüzyon"
+],
+[
+"3 ay",
+"kolşisin"
+],
+[
+"> 38 °C",
+"yüksek risk bulgusu: yatır"
+]
+],
+"ask": [
+"EKG: yaygın ST elevasyonu, PR depresyonu",
+"Troponin: yüksekse miyokardit",
+"EKO: efüzyon",
+"CRP, hemogram, kreatinin",
+"Akciğer grafisi"
+],
+"pearl": "aVR ve V1 dışında resiprokal depresyonla ST elevasyonu perikardit değil infarktüstür.",
+"steps": [
+{
+"h": "MI, diseksiyon ve tamponadı dışla",
+"d": []
+},
+{
+"h": "Antiinflamatuvar: birini seç",
+"d": [
+"İbuprofen · 8 saatte bir 600 mg PO",
+"veya aspirin · 8 saatte bir 750-1000 mg PO"
+],
+"n": "Ağrı geçip CRP normale dönene kadar 1-2 hafta, sonra 2-4 haftada azalt. MI sonrası: aspirin."
+},
+{
+"h": "Kolşisin ekle",
+"d": [
+"Kolşisin · 12 saatte bir 0,5 mg PO"
+],
+"n": "< 70 kg: günde 0,5 mg. 3 ay süreyle. Böbrek yetmezliğinde azalt veya kaçın; klaritromisinle verme."
+},
+{
+"h": "Mideyi koru",
+"d": [
+"Omeprazol · günde 20 mg PO"
+]
+},
+{
+"h": "NSAİİ kontrendike veya başarısız",
+"d": [
+"Prednizolon · günde 0,2-0,5 mg/kg PO"
+],
+"n": "Yalnızca enfeksiyon dışlandıktan sonra; yavaş azalt."
+},
+{
+"h": "İstirahat",
+"d": [],
+"n": "Semptomlar, CRP ve EKG normale dönene kadar spor yok."
+}
+],
+"warn": [
+"İlk seçenek steroid: daha çok nüks",
+"Yaygın ST elevasyonunda fibrinoliz",
+"Ağrının geçtiği ilk gün ilacı kesmek",
+"Böbrek yetmezliği, antikoagülan veya peptik ülserde NSAİİ"
+],
+"call": [
+"Ateş > 38 °C, efüzyon > 20 mm, subakut başlangıç, immünsüpresyon, travma veya antikoagülan → yatır",
+"Hipotansiyon veya dolgun boyun venleri → tamponad, drenaj"
+],
+"out": [
+"EKO yapıldı",
+"Troponin negatif",
+"1 hafta sonra CRP kontrolü",
+"Dispne veya senkopta geri gelsin"
+],
+"kw": [
+"plöritik göğüs ağrısı",
+"perikardiyal frotman",
+"yaygın ST elevasyonu",
+"PR depresyonu"
+],
+"ref": "ESC 2015 and 2025 Pericardial Diseases",
+"ecg": [
+[
+"Yaygın ST elevasyonu",
+"stemi"
+]
+]
+},
+{
+"id": "018",
+"sp": "cardio",
+"t": "Kardiyak tamponad",
+"s": "Şok, dolgun boyun venleri, perikardiyal efüzyon",
+"sev": "max",
+"k": [
+[
+"> 10 mmHg",
+"pulsus paradoksus"
+],
+[
+"20-50 ml",
+"boşaltmak TA'yı düzeltebilir"
+],
+[
+"Drene et",
+"tek tedavi"
+]
+],
+"ask": [
+"Yatak başı EKO: efüzyon, RV diyastolik kollapsı, dilate VKİ (vena kava inferior)",
+"EKG: düşük voltaj, alternans",
+"Akciğer grafisi",
+"Hemogram, koagülasyon, cross-match, kreatinin",
+"Neden: kanser, diseksiyon, travma, üremi, antikoagülan"
+],
+"pearl": "Önemli olan miktar değil hız: hızla biriken 150 ml öldürebilir.",
+"steps": [
+{
+"h": "Önyükü ve kalp hızını koru",
+"d": [
+"%0,9 NaCl · 250-500 ml IV, 10-15 dk'da"
+],
+"n": "Yalnızca hipotansifse. Oksijen, rahat ettiği pozisyon."
+},
+{
+"h": "Hemen drene et",
+"d": [
+"%1 lidokain · 5-10 ml SC",
+"USG eşliğinde perikardiyosentez"
+],
+"n": "En geniş cep: apikal veya subksifoid, iğne 30-45° sol omuza doğru. Pigtail kateter bırak."
+},
+{
+"h": "Hazırlık sırasında köprü",
+"d": [
+"Noradrenalin · 0,05-0,1 mcg/kg/dk IV"
+],
+"n": "250 ml %5 dekstroz içinde 8 mg (32 mcg/ml). Etkisi sınırlı."
+},
+{
+"h": "Travma veya diseksiyon",
+"d": [
+"Cerrahi"
+],
+"n": "İğne yalnızca arreste gidiyorsa kurtarıcı: nabzı geri getirecek kadarını boşalt."
+},
+{
+"h": "Sıvı",
+"d": [],
+"n": "Hücre sayımı, kültür, sitoloji, protein, LDH, ADA/TB."
+}
+],
+"warn": [
+"Drenajdan önce entübasyon ve pozitif basınç: arrest",
+"Dolgun boyun venleri için diüretik veya nitrat",
+"Hipotansiyon, boyun venleri ve derinden gelen kalp seslerinden oluşan tam triadı beklemek",
+"Bir seferde > 1 L boşaltmak: dekompresyon sendromu"
+],
+"call": [
+"Her vaka → kardiyoloji ve YBÜ",
+"Travma, diseksiyon veya pürülan sıvı → hemen kalp-damar/göğüs cerrahisi"
+],
+"out": [
+"TA ve boyun venleri düzeldi",
+"Drenajdan sonra EKO",
+"Akciğer grafisi: pnömotoraks var mı?",
+"Saatlik drenaj takibi"
+],
+"kw": [
+"perikardiyal efüzyon",
+"Beck triadı",
+"pulsus paradoksus",
+"şok",
+"elektriksel alternans"
+],
+"ref": "ESC 2015 and 2025 Pericardial Diseases"
+},
+{
+"id": "019",
+"sp": "cardio",
+"t": "Senkop",
+"s": "Tam düzelen kısa bilinç kaybı",
+"sev": "mod",
+"k": [
+[
+"EKG",
+"her hastada zorunlu"
+],
+[
+"Eforla",
+"veya yatarken = kardiyak"
+],
+[
+"3 dk",
+"ayakta TA testi"
+]
+],
+"ask": [
+"12 derivasyonlu EKG: blok, uzun QT, Brugada, delta dalgası, LVH, iskemi",
+"Yatarken, sonra ayakta 1. ve 3. dk'da TA",
+"Kan şekeri, hemoglobin; gebelik testi",
+"Troponin veya D-dimer yalnızca şüphe varsa",
+"Üfürüm veya bilinen kalp hastalığı varsa EKO"
+],
+"pearl": "Tanıyı öykü ve EKG koyar. Travma veya defisit yokken rutin beyin BT bir şey katmaz.",
+"steps": [
+{
+"h": "Gerçekten senkop muydu?",
+"d": [],
+"n": "Uzun konfüzyon veya dil kenarı ısırığı → nöbet."
+},
+{
+"h": "Öldüreni ara",
+"d": [],
+"n": "Aritmi, AKS, PE, diseksiyon, aort darlığı, GİS kanaması, ektopik gebelik, subaraknoid kanama."
+},
+{
+"h": "Yüksek risk: yatır ve monitörize et",
+"d": [],
+"n": "Eforla veya yatarken, öncesinde çarpıntı, prodrom yok, kalp yetmezliği, anormal EKG, sistolik < 90, ailede < 40 yaş ani ölüm."
+},
+{
+"h": "Ortostatik, dehidrate",
+"d": [
+"Dengeli kristaloid · 500-1000 ml IV, 30-60 dk'da"
+],
+"n": "Diüretik, alfa bloker, nitratları gözden geçir."
+},
+{
+"h": "Refleks ve düşük risk",
+"d": [],
+"n": "Açıkla; bol sıvı, tetikleyiciden kaçınma, başlarken bacak çaprazlama ve kas sıkma. Taburcu."
+}
+],
+"warn": [
+"EKG çekmeden taburcu etmek",
+"Prodromsuz ve yaralanmalı yaşlı hastaya vazovagal demek",
+"GİS kanamasını atlamak: melenayı sor, rektal tuşe yap",
+"Kısa sıçramalar senkopta sıktır, epilepsi değildir"
+],
+"call": [
+"Eforla senkop, yüksek riskli EKG veya yapısal hastalık → kardiyoloji, monitörlü yatak",
+"Kalp pili veya ICD → cihaz kontrolü"
+],
+"out": [
+"EKG okundu ve imzalandı",
+"Ortostatik TA kaydedildi",
+"Kanada Senkop Risk Skoru yazıldı",
+"Araç kullanma önerisi verildi"
+],
+"kw": [
+"bayılma",
+"göz kararması",
+"yığılma, kollaps",
+"ortostatik hipotansiyon",
+"vazovagal"
+],
+"ref": "ESC 2018 Syncope, ACC/AHA/HRS 2017 Syncope",
+"ecg": [
+[
+"AV blok",
+"avb3"
+],
+[
+"Preeksitasyon",
+"wpw"
+],
+[
+"Bradikardi",
+"brady"
+]
+]
+},
+{
+"id": "020",
+"sp": "cardio",
+"t": "Kalp pili veya ICD sorunu",
+"s": "Cihazı olan hastada senkop, bradikardi veya şok",
+"sev": "high",
+"k": [
+[
+"24 saatte ≥ 3",
+"elektriksel fırtına"
+],
+[
+"ICD üzerine mıknatıs",
+"şokları durdurur, pacing'i değil"
+],
+[
+"≥ 8 cm",
+"pedler jeneratörden uzakta"
+]
+],
+"ask": [
+"12 derivasyonlu EKG: spike, capture, sensing",
+"Cihaz sorgulaması ve hasta kartı",
+"K⁺, Mg²⁺, troponin, ilaç düzeyleri",
+"Akciğer grafisi: elektrotlar",
+"Pil cebine bak"
+],
+"pearl": "Kalp pilinde mıknatıs = sabit hızda pacing. ICD'de mıknatıs = şok yok, pacing değişmez.",
+"steps": [
+{
+"h": "Pacing veya capture yok, anstabil",
+"d": [
+"Atropin · 1 mg IV",
+"Transkutan pacing · 60-80/dk"
+],
+"n": "K⁺ ve asidozu düzelt. Veya adrenalin 2-10 mcg/dk IV: 250 ml'de 4 mg (16 mcg/ml), 7,5-37,5 ml/sa."
+},
+{
+"h": "Oversensing'e bağlı pause",
+"d": [
+"Kalp pili üzerine mıknatıs"
+],
+"n": "Sabit hızda pacing'e zorlar."
+},
+{
+"h": "VT/VF olmadan ICD şokları",
+"d": [
+"ICD üzerine mıknatıs koy",
+"Midazolam · 1-2 mg IV"
+],
+"n": "AF, SVT veya elektrot kırığı. Önce defibrilatör pedleri."
+},
+{
+"h": "Gerçek VT/VF için ICD şokları",
+"d": [
+"Amiodaron · 150 mg IV, 10 dk'da",
+"Propranolol · 6 saatte bir 40 mg PO",
+"Magnezyum sülfat · 2 g IV, 15 dk'da"
+],
+"n": "Amiodaron 100 ml %5 dekstroz içinde, sonra 6 saat 1 mg/dk. Şokta beta bloker yok. Sedatize et; K⁺'u düzelt."
+},
+{
+"h": "Pile bağlı taşikardi",
+"d": [
+"Mıknatıs"
+],
+"n": "Sonsuz döngüyü sonlandırır."
+}
+],
+"warn": [
+"Eksternal defibrilasyonu yapmamak",
+"Eksternal defibrilatör olmadan gerçek VT'de mıknatıs",
+"Şişmiş pil cebine iğne batırmak",
+"Fırtına torsades ise amiodaron: magnezyum ve pacing kullan"
+],
+"call": [
+"≥ 2 şok, senkop veya pacing başarısızlığı → hemen kardiyoloji",
+"Cep enfeksiyonu veya ateş → kan kültürü, cihaz ekibi"
+],
+"out": [
+"Cihaz sorgulandı",
+"Mıknatıs çıkarıldı, tedaviler yeniden açık",
+"Elektrolitler düzeltildi",
+"Tek şok ve iyi: 24-48 saatte kontrol"
+],
+"kw": [
+"ICD şoku",
+"cihaz arızası",
+"elektriksel fırtına",
+"mıknatıs",
+"capture kaybı"
+],
+"ref": "ESC 2021 Pacing, ESC 2022 Ventricular Arrhythmias, AHA 2025",
+"ecg": [
+[
+"Pacing yok",
+"brady"
+],
+[
+"VT",
+"vt"
+]
+]
+}
+]

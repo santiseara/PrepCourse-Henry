@@ -1,0 +1,795 @@
+[
+{
+"id": "h01",
+"t": "Douleur thoracique, faible risque",
+"sp": "cardio",
+"orders": [
+"Alimentation : à jeun jusqu'à la deuxième troponine, puis repas léger",
+"Surveillance : scope, PA et SpO2. Refaire l'ECG 12 dérivations à 1 h, 3 h et à toute nouvelle douleur",
+"Abord IV : VVP obturée",
+"Aspirine · 300 mg à croquer · PO · dose unique, sauf allergie ou hémorragie active",
+"Paracétamol · 1 g · PO · toutes les 8 h si douleur pariétale",
+"Biologie : troponine ultrasensible à 0 et 1-3 h, NFS, créatinine, ionogramme, glycémie",
+"Imagerie : radio de thorax",
+"Score HEART en fin d'observation : ___ points",
+"M'appeler si : nouvelle douleur, modification du ST, troponine positive, PAS < 100 ou > 180 mmHg, pouls < 50 ou > 110/min"
+],
+"discharge": [
+"Diagnostic : douleur thoracique, faible risque de syndrome coronarien aigu. Score HEART ___",
+"Ce qui a été fait : ___ ECG et ___ troponines, pas de signe d'infarctus. Radio de thorax : ___",
+"Traitement à domicile : paracétamol 1 g toutes les 8 h si douleur, pendant ___ jours. Continuez vos médicaments habituels",
+"Ne fumez pas. Évitez les efforts intenses jusqu'à votre consultation de suivi",
+"Revenez immédiatement si : la douleur revient et dure plus de 10 minutes, irradie vers le bras, la mâchoire ou le dos, ou s'accompagne de sueurs, d'essoufflement ou d'un malaise",
+"Suivi : médecin traitant ou cardiologue dans ___ jours (idéalement dans les 14). Apportez ce compte rendu et vos ECG"
+],
+"card": "001"
+},
+{
+"id": "h02",
+"t": "FA rapide, stable",
+"sp": "cardio",
+"orders": [
+"Alimentation : repas léger si pas de cardioversion prévue, sinon à jeun",
+"Surveillance : scope, PA toutes les 15 min pendant 1 h, puis toutes les heures. Objectif de FC au repos < 110/min",
+"Abord IV : une VVP",
+"Métoprolol · 5 mg · IV lent en 2 min · à répéter toutes les 5 min si besoin, maximum 15 mg. Pas si insuffisance cardiaque aiguë, asthme actif ou préexcitation",
+"Si bêtabloquant contre-indiqué et FEVG > 40 % : diltiazem · 0,25 mg/kg · IV en 2 min · une fois, deuxième dose 0,35 mg/kg après 15 min. Jamais si préexcitation ni avec un bêtabloquant IV",
+"Ensuite, si bêtabloquant non contre-indiqué : métoprolol tartrate · 25-50 mg · PO · toutes les 12 h",
+"Apixaban · 5 mg · PO · toutes les 12 h si indiqué par le risque d'AVC. 2,5 mg si deux critères parmi : âge ≥ 80, poids ≤ 60 kg, créatinine ≥ 1,5 mg/dL [133 µmol/L]. Pas si valve mécanique ou rétrécissement mitral modéré à sévère : warfarine",
+"Biologie : potassium, magnésium, créatinine, NFS, TSH, INR. Troponine si douleur thoracique ou ischémie à l'ECG",
+"M'appeler si : PAS < 100 mmHg, douleur thoracique, dyspnée, FC > 130 ou < 50/min, QRS larges"
+],
+"discharge": [
+"Diagnostic : fibrillation atriale avec cœur rapide. Début : ___. CHA2DS2-VASc ___",
+"Ce qui a été fait : ECG, prises de sang et médicaments pour ralentir le cœur. Fréquence à la sortie : ___ par minute",
+"Traitement à domicile : métoprolol ___ mg toutes les 12 h",
+"Anticoagulant : ___, dose ___, toutes les ___ h. Ne sautez aucune prise et ne l'arrêtez pas de vous-même. Évitez l'ibuprofène et les médicaments similaires",
+"Revenez immédiatement si : faiblesse du visage, d'un bras ou d'une jambe, difficulté à parler, douleur dans la poitrine, malaise, essoufflement, selles noires ou saignement qui ne s'arrête pas",
+"Suivi : cardiologue dans ___ jours (idéalement 7-10) avec échocardiographie"
+],
+"card": "006"
+},
+{
+"id": "h03",
+"t": "HTA sévère sans atteinte d'organe",
+"sp": "cardio",
+"orders": [
+"Alimentation : pauvre en sel",
+"Activité : pièce calme, assis, pendant 30 min. Reprendre ensuite la PA aux deux bras avec un brassard adapté",
+"Surveillance : PA toutes les 30 min, 3 fois. Pas de scope nécessaire",
+"Abord IV : inutile",
+"D'abord : traiter douleur, anxiété, rétention d'urine ou sevrage",
+"Si traitement habituel oublié : donner la dose habituelle maintenant, PO",
+"Si pas de traitement et suivi incertain : amlodipine · 5 mg · PO · une fois par jour. Pas de médicament IV rapide ni de nifédipine sublinguale",
+"Examens : ECG, créatinine, potassium, BU si non faits récemment. Test de grossesse si possible",
+"M'appeler si : céphalées avec confusion, perte de vision, douleur thoracique, dyspnée, déficit neurologique"
+],
+"discharge": [
+"Diagnostic : hypertension artérielle sans atteinte d'organe. Première PA ___ / ___, à la sortie ___ / ___",
+"Ce qui a été fait : examen, ECG et ___. Aucune atteinte du cerveau, du cœur ou des reins",
+"Traitement à domicile : ___ mg de ___ une fois par jour, à heure fixe. Ne l'arrêtez pas quand vous vous sentez bien",
+"Mesurez votre tension au repos une fois par jour et notez-la. Un chiffre élevé sans symptôme n'est pas une urgence",
+"Revenez immédiatement si : douleur dans la poitrine, essoufflement, mal de tête brutal et intense, perte de la vue, confusion, ou faiblesse du visage, d'un bras ou d'une jambe",
+"Suivi : médecin traitant dans ___ jours (idéalement dans les 7) pour adapter le traitement"
+],
+"card": "016"
+},
+{
+"id": "h04",
+"t": "Syncope vasovagale, faible risque",
+"sp": "cardio",
+"orders": [
+"Alimentation : normale, 500 ml de boisson maintenant",
+"Surveillance : scope pendant 2 h, constantes toutes les 30 min",
+"PA et pouls couché puis après 1 et 3 min debout : ___",
+"Abord IV : seulement si le patient ne peut pas boire",
+"Si déshydraté et ne peut pas boire : NaCl 0,9 % · 500 ml · IV · en 30-60 min, une fois",
+"Examens : ECG 12 dérivations, glycémie capillaire, test de grossesse si possible, hémoglobine si suspicion de saignement",
+"Sur l'ECG, chercher : QT long, bloc, préexcitation, aspect de Brugada, hypertrophie, ischémie",
+"Chercher les lésions dues à la chute. Si traumatisme crânien, appliquer la règle du scanner",
+"M'appeler si : nouvelle syncope, pouls < 45 ou > 120/min, PAS < 90 mmHg, douleur thoracique, dyspnée, douleur abdominale ou dorsale"
+],
+"discharge": [
+"Diagnostic : syncope vasovagale (malaise vagal simple)",
+"Ce qui a été fait : examen, ECG et glycémie. Aucun signe de problème cardiaque",
+"Traitement à domicile : aucun médicament. Buvez environ 2 litres par jour sauf maladie du cœur ou des reins. Levez-vous lentement",
+"En cas de vertige, de chaleur ou de sueurs : allongez-vous aussitôt et surélevez les jambes, ou asseyez-vous, croisez les jambes et contractez-les",
+"Revenez immédiatement si : vous perdez connaissance à l'effort ou allongé, sans prévenir, avec douleur dans la poitrine ou palpitations, ou si vous vous blessez",
+"Ne conduisez pas tant qu'on ne vous a pas dit que c'est sans danger. Respectez la réglementation locale",
+"Suivi : médecin traitant dans ___ jours"
+],
+"card": "019"
+},
+{
+"id": "h05",
+"t": "Insuffisance cardiaque aiguë, stabilisée, hospitalisée",
+"sp": "cardio",
+"orders": [
+"Alimentation : pauvre en sel. Boissons : ___ L par jour",
+"Position : assis à 45°. Poids quotidien et bilan entrées-sorties strict",
+"Surveillance : scope et SpO2 en continu, PA toutes les heures pendant 6 h, puis toutes les 4 h. Objectif SpO2 92-96 % (88-92 % si risque d'hypercapnie)",
+"Abord IV : VVP obturée, pas de perfusion d'entretien",
+"Furosémide · 40 mg si pas de diurétique au long cours, ou 1-2 fois la dose orale quotidienne habituelle · IV · toutes les 12 h. Si diurèse < 100 ml/h les 6 premières heures, doubler la dose",
+"Énoxaparine · 40 mg · SC · toutes les 24 h (20-30 mg selon le protocole local si ClCr < 30 ml/min)",
+"Poursuivre le bêtabloquant habituel sauf choc ou bradycardie. Pas d'AINS",
+"Biologie : peptide natriurétique (BNP), troponine, créatinine, sodium, potassium maintenant. Refaire créatinine et ionogramme toutes les 24 h",
+"Examens : ECG, radio de thorax ou échographie pulmonaire, échocardiographie dans les 48 h",
+"M'appeler si : PAS < 90 mmHg, SpO2 < 90 %, FR > 25/min, diurèse < 50 ml/h, potassium < 3,5 ou > 5,5 mEq/L"
+],
+"discharge": [
+"Diagnostic : insuffisance cardiaque aiguë. Cause : ___. Fraction d'éjection ___ %",
+"Ce qui a été fait : diurétiques, oxygène et ___. Poids de sortie : ___ kg",
+"Traitement à domicile : furosémide ___ mg toutes les ___ h. Autres médicaments : ___",
+"Pesez-vous chaque matin. Mangez sans ajouter de sel. Ne prenez ni ibuprofène, ni diclofénac, ni naproxène",
+"Revenez immédiatement si : vous ne pouvez pas respirer allongé, vous vous réveillez essoufflé, douleur dans la poitrine ou malaise",
+"Appelez votre médecin si : vous prenez plus de 2 kg en 3 jours ou vos jambes gonflent",
+"Suivi : cardiologue dans ___ jours (idéalement dans les 7) avec créatinine et potassium"
+],
+"card": "014"
+},
+{
+"id": "h06",
+"t": "Crise d'asthme avec bonne réponse",
+"sp": "pneumo",
+"orders": [
+"Alimentation : normale, boissons",
+"Position : assis. Oxygène pour SpO2 93-95 %",
+"Surveillance : SpO2 en continu, pouls et FR toutes les 20 min la première heure, DEP avant traitement et à 1 h",
+"Abord IV : seulement si sévère ou sans amélioration",
+"Salbutamol · 4-10 bouffées avec chambre, ou 2,5-5 mg en nébulisation · inhalé · toutes les 20 min pendant 1 h, puis toutes les 1-4 h",
+"Ipratropium · 0,5 mg en nébulisation · inhalé · toutes les 20 min, 3 doses, si sévère",
+"Prednisone · 50 mg · PO · une fois par jour pendant 5-7 jours, première dose en moins de 1 h",
+"Si sévère et sans réponse à 1 h : sulfate de magnésium · 2 g dans 100 ml de NaCl 0,9 % · IV · en 20 min, une fois",
+"Radio de thorax seulement si fièvre, signes unilatéraux ou mauvaise réponse. Pas de sédatifs. Pas d'antibiotique systématique",
+"M'appeler si : somnolence, silence auscultatoire, SpO2 < 92 % sous oxygène, FR > 30/min, PaCO2 normale ou élevée"
+],
+"discharge": [
+"Diagnostic : crise d'asthme. DEP à la sortie ___ % de la théorique. SpO2 ___ % en air ambiant",
+"Ce qui a été fait : bronchodilatateurs inhalés et corticoïdes, avec amélioration après ___ h d'observation",
+"Traitement à domicile : prednisone 50 mg chaque matin pendant encore ___ jours (5-7 au total). Arrêt sans décroissance",
+"Inhalateur quotidien : ___ (doit contenir un corticoïde inhalé), ___ bouffées toutes les ___ h, même quand vous allez bien. Technique d'inhalation vérifiée : ___",
+"Inhalateur de secours : ___, seulement en cas de symptômes",
+"Revenez immédiatement si : vous avez besoin de l'inhalateur de secours plus souvent que toutes les 4 heures, vous ne pouvez pas dire une phrase entière, ou vos lèvres deviennent bleues",
+"Suivi : médecin traitant dans 2-7 jours. Ne fumez pas et évitez ___"
+],
+"card": "021"
+},
+{
+"id": "h07",
+"t": "Exacerbation de BPCO, modérée",
+"sp": "pneumo",
+"orders": [
+"Alimentation : normale, petits repas",
+"Oxygène au masque Venturi 24-28 % ou aux lunettes 1-2 L/min. Objectif SpO2 88-92 %",
+"Surveillance : SpO2 en continu, FR et conscience toutes les 30 min pendant 2 h, puis toutes les 4 h",
+"Abord IV : VVP obturée",
+"Salbutamol · 2,5-5 mg en nébulisation à l'air · inhalé · toutes les 4 h, et toutes les 20-30 min au début si besoin",
+"Ipratropium · 0,5 mg en nébulisation · inhalé · toutes les 6 h",
+"Prednisone · 40 mg · PO · une fois par jour pendant 5 jours",
+"Si crachats plus purulents : amoxicilline-acide clavulanique · 875/125 mg · PO · toutes les 12 h pendant 5 jours. Allergie à la pénicilline : doxycycline · 100 mg · PO · toutes les 12 h pendant 5 jours",
+"Examens : gaz du sang artériels ou veineux, radio de thorax, ECG, NFS, créatinine, ionogramme. Refaire les gaz 30-60 min après tout changement d'oxygène",
+"M'appeler si : somnolence, pH < 7,35 avec PaCO2 > 45 mmHg, FR > 25/min après traitement, SpO2 < 88 %"
+],
+"discharge": [
+"Diagnostic : exacerbation de BPCO. SpO2 à la sortie ___ % sous ___",
+"Ce qui a été fait : bronchodilatateurs inhalés, corticoïdes et ___. Radio de thorax : ___",
+"Traitement à domicile : prednisone 40 mg chaque matin jusqu'au ___ (5 jours au total). Antibiotique : ___ jusqu'au ___",
+"Inhalateurs : ___, ___ bouffées toutes les ___ h. Inhalateur de secours : ___ bouffées toutes les 4-6 h si essoufflement. Technique vérifiée : ___",
+"Revenez immédiatement si : vous êtes plus essoufflé, somnolent ou confus, vos lèvres sont bleues ou vous avez une douleur dans la poitrine",
+"Arrêter de fumer est le traitement le plus utile. Demandez-nous de l'aide. Vaccins à faire : ___",
+"Suivi : médecin traitant ou pneumologue dans ___ jours (idéalement dans les 7-14)"
+],
+"card": "023"
+},
+{
+"id": "h08",
+"t": "Pneumonie communautaire, service",
+"sp": "pneumo",
+"orders": [
+"Alimentation : normale selon tolérance, bien boire",
+"Oxygène si SpO2 < 92 %. Objectif 92-96 % (88-92 % si risque d'hypercapnie)",
+"Surveillance : constantes et SpO2 toutes les 4 h",
+"Abord IV : VVP obturée. Perfusion seulement si déshydratation",
+"Ceftriaxone · 1-2 g dans 100 ml de NaCl 0,9 % · IV en 30 min · toutes les 24 h",
+"Azithromycine · 500 mg · PO · toutes les 24 h pendant 3 jours. Vérifier d'abord le QT. Alternative : doxycycline · 100 mg · PO · toutes les 12 h",
+"Paracétamol · 1 g · PO · toutes les 8 h si fièvre ou douleur",
+"Énoxaparine · 40 mg · SC · toutes les 24 h si mobilité réduite et pas de risque hémorragique (adapter si ClCr < 30 ml/min)",
+"Examens : radio de thorax, NFS, créatinine, ionogramme, glycémie, test grippe et COVID-19. Hémocultures si sévère ou risque de bactérie résistante",
+"M'appeler si : SpO2 < 90 %, FR ≥ 30/min, PAS < 90 mmHg, confusion"
+],
+"discharge": [
+"Diagnostic : pneumonie communautaire. CURB-65 ___. SpO2 à la sortie ___ % en air ambiant",
+"Ce qui a été fait : radio de thorax, prises de sang et antibiotiques pendant ___ jours",
+"Traitement à domicile : ___ mg de ___ toutes les ___ h jusqu'au ___. Allez au bout même si vous vous sentez mieux. Total : au moins 5 jours",
+"Paracétamol 1 g toutes les 8 h si fièvre ou douleur. Reposez-vous et buvez. La toux et la fatigue peuvent durer plusieurs semaines",
+"Revenez immédiatement si : essoufflement, confusion, douleur dans la poitrine, impossibilité de boire, ou fièvre persistante après 3 jours d'antibiotique",
+"Suivi : médecin traitant dans ___ jours (idéalement 2-3 si traité à domicile). Radio de thorax à 6-8 semaines si vous fumez ou avez plus de 50 ans"
+],
+"card": "026"
+},
+{
+"id": "h09",
+"t": "Embolie pulmonaire, faible risque, sortie précoce",
+"sp": "pneumo",
+"orders": [
+"Alimentation : normale",
+"Surveillance : scope et SpO2 en continu, PA toutes les heures. Objectif SpO2 ≥ 92 %",
+"Abord IV : VVP obturée",
+"Apixaban · 10 mg · PO · toutes les 12 h pendant 7 jours, puis 5 mg toutes les 12 h",
+"Alternative : rivaroxaban · 15 mg en mangeant · PO · toutes les 12 h pendant 21 jours, puis 20 mg une fois par jour",
+"Pas si grossesse, insuffisance rénale sévère ou syndrome des antiphospholipides : énoxaparine · 1 mg/kg · SC · toutes les 12 h (toutes les 24 h si ClCr < 30 ml/min) et demander avis",
+"Paracétamol · 1 g · PO · toutes les 8 h si douleur pleurale. Pas d'AINS",
+"Biologie : NFS, créatinine, bilan hépatique, INR, troponine. Test de grossesse si possible",
+"Avant la sortie : sPESI ___ (doit être 0), pas de dysfonction VD, pas de risque hémorragique, comprimés en main",
+"M'appeler si : pouls > 110/min, PAS < 100 mmHg, SpO2 < 90 %, syncope, tout saignement"
+],
+"discharge": [
+"Diagnostic : embolie pulmonaire (caillot de sang dans le poumon), faible risque. sPESI ___",
+"Ce qui a été fait : scanner et prises de sang. Anticoagulant débuté le ___ à ___",
+"Traitement à domicile : apixaban 10 mg toutes les 12 h jusqu'au ___ (7 jours), puis 5 mg toutes les 12 h pendant au moins 3 mois",
+"Ne sautez jamais une prise. Ne prenez ni aspirine, ni ibuprofène, ni médicament similaire sauf avis de votre médecin",
+"Revenez immédiatement si : essoufflement plus marqué, malaise, douleur dans la poitrine, vomissement ou crachat de sang, selles noires, ou coup sur la tête",
+"Prévenez tout médecin et dentiste que vous prenez un anticoagulant. Prévenez-nous aussitôt si vous pensez être enceinte",
+"Suivi : appel ou consultation dans ___ jours (idéalement dans les 7) et spécialiste à 3 mois"
+],
+"card": "024"
+},
+{
+"id": "h10",
+"t": "Menace de fausse couche, stable",
+"sp": "gine",
+"orders": [
+"Alimentation : à jeun jusqu'à la confirmation échographique d'une grossesse intra-utérine, puis normale",
+"Surveillance : PA et pouls toutes les 30 min. Compter les protections",
+"Abord IV : une VVP si saignement plus abondant que des règles",
+"Paracétamol · 1 g · PO · toutes les 8 h si douleur. Pas d'AINS",
+"Si grossesse intra-utérine confirmée, saignement et antécédent de fausse couche : progestérone micronisée · 400 mg · vaginal · toutes les 12 h, jusqu'à 16 SA révolues si activité cardiaque confirmée",
+"Examens : échographie endovaginale, hCG quantitatif, NFS, groupe sanguin et Rh",
+"Si Rh négatif : immunoglobulines anti-D selon le terme et le protocole local. Les recommandations divergent avant 12 SA",
+"Examen au spéculum : origine et abondance du saignement, col ouvert ou fermé : ___",
+"M'appeler si : plus de 2 protections trempées par heure pendant 2 heures, PAS < 100 mmHg, pouls > 100/min, douleur intense ou latéralisée, syncope, pas de grossesse visible dans l'utérus"
+],
+"discharge": [
+"Diagnostic : menace de fausse couche à ___ SA. Groupe sanguin ___ Rh ___",
+"Ce qui a été fait : l'échographie a montré une grossesse dans l'utérus, battements cardiaques : ___. hCG : ___. Anti-D administré : ___",
+"Traitement à domicile : paracétamol 1 g toutes les 8 h si douleur. Progestérone : ___. Acide folique 0,4 mg une fois par jour",
+"Le repos strict au lit n'évite pas une fausse couche. Vous n'avez rien fait de mal et une activité normale est sans danger",
+"Revenez immédiatement si : vous trempez plus de 2 protections par heure pendant 2 heures, malaise, forte douleur au ventre ou à l'épaule, ou fièvre",
+"Suivi : gynécologue et échographie de contrôle dans ___ jours (7-14)"
+],
+"card": "169"
+},
+{
+"id": "h11",
+"t": "Anaphylaxie, résolue, en observation",
+"sp": "shock",
+"orders": [
+"Alimentation : à jeun pendant 2 h, puis léger. Éviter le déclencheur : ___",
+"Position : allongé, jambes surélevées. Ne pas se lever ni marcher avant stabilisation",
+"Surveillance : scope, SpO2 et PA toutes les 15 min pendant 1 h, puis toutes les 30 min. Observer ≥ 6 h (≥ 12 h si sévère, 2 doses d'adrénaline ou plus, asthme ou antécédent de réaction biphasique)",
+"Abord IV : une VVP de gros calibre",
+"Si les symptômes reviennent : adrénaline 1 mg/ml · 0,5 mg (0,5 ml) · IM face externe de la cuisse · immédiatement, à répéter toutes les 5 min. La garder au lit du patient",
+"Si hypotension : NaCl 0,9 % ou cristalloïde balancé · 500-1000 ml · IV · rapide, une fois puis réévaluer",
+"Si prurit ou urticaire : cétirizine · 10 mg · PO · une fois par jour. Jamais à la place de l'adrénaline",
+"Si asthme : salbutamol · 2,5-5 mg en nébulisation · inhalé, et prednisone · 50 mg · PO · une fois",
+"Biologie : tryptase dès que possible, idéalement dans les 2 h et au plus tard à 4 h, si disponible",
+"M'appeler si : voix rauque, stridor, sibilants, vomissements, vertiges, PAS < 90 mmHg"
+],
+"discharge": [
+"Diagnostic : anaphylaxie. Déclencheur suspecté : ___",
+"Ce qui a été fait : adrénaline ___ doses et observation pendant ___ heures sans retour des symptômes",
+"Traitement à domicile : cétirizine 10 mg une fois par jour pendant ___ jours si démangeaisons",
+"Stylo auto-injecteur d'adrénaline 0,3 mg : ayez-en toujours 2 sur vous. En cas de gêne respiratoire, gonflement de la gorge, vertige ou vomissements répétés : injectez dans la face externe de la cuisse, allongez-vous et appelez une ambulance",
+"Entraînement avec un stylo factice : ___. Ne mangez, ne prenez et ne touchez plus ___ avant d'avoir vu le spécialiste",
+"Revenez immédiatement si : un symptôme revient, même léger. Cela peut arriver dans les 72 heures",
+"Suivi : allergologue dans ___ semaines"
+],
+"card": "037"
+},
+{
+"id": "h12",
+"t": "Péricardite aiguë, faible risque",
+"sp": "cardio",
+"orders": [
+"Alimentation : normale",
+"Activité : repos. Pas d'exercice",
+"Surveillance : scope pendant 4-6 h, PA toutes les heures",
+"Abord IV : VVP obturée",
+"Ibuprofène · 600 mg en mangeant · PO · toutes les 8 h. Alternative : aspirine · 750-1000 mg · PO · toutes les 8 h (préférée après un infarctus du myocarde)",
+"Colchicine · 0,5 mg toutes les 12 h si ≥ 70 kg, 0,5 mg toutes les 24 h si < 70 kg · PO · sans dose de charge. Éviter si insuffisance rénale sévère ou clarithromycine",
+"Oméprazole · 20 mg · PO · toutes les 24 h",
+"Examens : ECG, troponine, CRP, NFS, créatinine, radio de thorax, échocardiographie",
+"M'appeler si : température > 38 °C, PAS < 100 mmHg, turgescence jugulaire, dyspnée, troponine élevée, épanchement > 20 mm"
+],
+"discharge": [
+"Diagnostic : péricardite aiguë (inflammation de l'enveloppe du cœur), faible risque",
+"Ce qui a été fait : ECG, prises de sang et échocardiographie. Épanchement : ___",
+"Traitement à domicile : ibuprofène 600 mg toutes les 8 h en mangeant pendant 1-2 semaines, puis baissez la dose selon votre médecin. Oméprazole 20 mg une fois par jour",
+"Colchicine 0,5 mg toutes les ___ h pendant 3 mois. Elle évite les rechutes. Arrêtez et appelez en cas de diarrhée importante",
+"Pas de sport ni d'effort intense avant l'accord de votre médecin, en général au moins 4 semaines et avec des examens normaux",
+"Revenez immédiatement si : essoufflement, malaise, fièvre au-dessus de 38 °C ou douleur qui ne s'améliore pas en 7 jours",
+"Suivi : cardiologue dans ___ jours (idéalement 7) avec CRP"
+],
+"card": "017"
+},
+{
+"id": "h13",
+"t": "Hypoglycémie sévère, récupérée",
+"sp": "endo",
+"orders": [
+"Alimentation : dès que réveillé et capable d'avaler, 15-20 g de sucre rapide, puis repas complet avec féculents",
+"Surveillance : glycémie capillaire toutes les 15 min jusqu'à > 100 mg/dL [5,6 mmol/L] deux fois, puis toutes les heures pendant 4 h. Plus longtemps si insuline lente",
+"Abord IV : une bonne VVP. Ne pas la retirer avant la sortie",
+"Si glycémie < 70 mg/dL [3,9 mmol/L] et déglutition impossible : glucose · 25 g (250 ml à 10 % ou 50 ml à 50 %) · IV · en 10-15 min, à répéter si besoin",
+"Sans abord IV : glucagon · 1 mg · IM · une fois",
+"Dénutrition ou alcool : thiamine · 200-300 mg · IV dans 100 ml en 30 min · une fois, sans retarder le glucosé",
+"Si due à un sulfamide hypoglycémiant : octréotide · 50 mcg · SC · toutes les 6-8 h, perfusion de glucosé 10 % et hospitaliser ≥ 24 h",
+"Arrêter maintenant : ___ (insuline ou comprimé responsable). Revoir la dose avant la reprise",
+"Biologie : créatinine, ionogramme, bilan hépatique, NFS. Chercher infection, surdosage, repas sauté",
+"M'appeler si : glycémie < 70 mg/dL [3,9 mmol/L] de nouveau, somnolence, convulsions, déficit neurologique"
+],
+"discharge": [
+"Diagnostic : hypoglycémie sévère (manque de sucre dans le sang). Valeur la plus basse ___ , à la sortie ___",
+"Ce qui a été fait : glucose IV et observation pendant ___ heures. Cause probable : ___",
+"Traitement à domicile, nouvelle dose : insuline ou comprimé ___, dose ___. Arrêté : ___",
+"Mesurez votre glycémie avant chaque repas, au coucher et avant de conduire pendant les ___ prochains jours. Ne sautez pas de repas et ne buvez pas d'alcool",
+"En dessous de 70 mg/dL [3,9 mmol/L] : 3-4 comprimés de glucose ou un demi-verre de jus, mesurez de nouveau après 15 minutes et recommencez si c'est encore bas. Puis mangez",
+"Revenez immédiatement si : elle ne remonte pas après 3 essais, ou en cas de confusion, malaise ou convulsions. Vos proches ne doivent rien vous donner à manger ou à boire si vous n'êtes pas réveillé",
+"Suivi : votre diabétologue dans ___ jours (idéalement dans les 7). Glucagon à la maison : ___"
+],
+"card": "061"
+},
+{
+"id": "h14",
+"t": "Sevrage alcoolique, léger à modéré",
+"sp": "toxi",
+"orders": [
+"Alimentation : normale, boissons. À jeun si somnolent",
+"Environnement : pièce calme et bien éclairée. Prévention des chutes",
+"Surveillance : constantes, SpO2 et CIWA-Ar toutes les heures jusqu'à < 10 deux fois, puis toutes les 4 h",
+"Abord IV : une voie",
+"Diazépam · 10 mg · PO · toutes les heures tant que CIWA-Ar ≥ 10. Réévaluer avant chaque dose, suspendre si somnolent",
+"Sujet âgé, cirrhose ou maladie respiratoire : lorazépam · 1-2 mg · PO ou IV · à la place du diazépam",
+"Thiamine · 200-300 mg dans 100 ml de NaCl 0,9 % · IV en 30 min · une fois par jour. Si confusion, ataxie ou signes oculaires : 500 mg toutes les 8 h",
+"Sulfate de magnésium · 2 g dans 100 ml · IV en 1 h · si bas. Supplémenter le potassium si < 3,5 mEq/L",
+"Biologie : glycémie, ionogramme, magnésium, phosphate, créatinine, bilan hépatique, NFS, INR. Scanner cérébral si traumatisme, signes focaux ou première crise",
+"M'appeler si : CIWA-Ar ≥ 19, convulsions, hallucinations avec confusion, température > 38 °C, pouls > 120/min, plus de 40 mg de diazépam en 4 h"
+],
+"discharge": [
+"Diagnostic : sevrage alcoolique, léger à modéré. Dernier CIWA-Ar : ___. Dernier verre : ___",
+"Ce qui a été fait : diazépam ___ mg au total, thiamine et observation pendant ___ h",
+"Traitement à domicile : thiamine 100 mg une fois par jour. Sédatif, seulement si prescrit, remis chaque jour par un proche : ___",
+"Ne buvez pas d'alcool pendant le traitement sédatif et ne conduisez pas. Ensemble, ils peuvent arrêter votre respiration",
+"Revenez immédiatement si : convulsions, confusion, vous voyez ou entendez des choses qui n'existent pas, fièvre, vomissements répétés ou idées de vous faire du mal",
+"Personne qui restera avec vous : ___",
+"Suivi : addictologie ou médecin traitant dans ___ jours (contact quotidien les 3-5 premiers jours)"
+],
+"card": "139"
+},
+{
+"id": "h15",
+"t": "Colique néphrétique, simple",
+"sp": "renal",
+"orders": [
+"Alimentation : normale, boire selon la soif. Forcer les boissons n'aide pas",
+"Surveillance : douleur 0-10 à 30 min et 1 h, température, PA et diurèse",
+"Abord IV : VVP obturée",
+"Kétorolac · 30 mg (15 mg si ≥ 65 ans ou < 50 kg) · IV en 15 s au moins · une fois, à répéter toutes les 6 h si besoin, maximum 90 mg par jour (60 mg si ≥ 65 ans ou < 50 kg). Pas si insuffisance rénale, ulcère évolutif, anticoagulation ou grossesse",
+"Paracétamol · 1 g · IV en 15 min · toutes les 8 h",
+"Si douleur > 6 à 30 min : morphine · 0,05-0,1 mg/kg · IV en 5 min · à répéter à 15 min si besoin",
+"Ondansétron · 4 mg · IV en 2-5 min · toutes les 8 h si vomissements",
+"Examens : BU, créatinine, NFS, test de grossesse. ECBU si signes d'infection",
+"Imagerie : échographie ou scanner faible dose. Après 50 ans : regarder l'aorte",
+"M'appeler si : température ≥ 38 °C, anurie, rein unique, douleur non contrôlée à 2 h, hypotension"
+],
+"discharge": [
+"Diagnostic : colique néphrétique. Calcul de ___ mm dans ___. Créatinine ___",
+"Ce qui a été fait : traitement de la douleur, analyses d'urine et de sang, imagerie : ___",
+"Traitement à domicile : ibuprofène 400-600 mg toutes les 8 h en mangeant pendant ___ jours (maximum 5-7). Ajoutez paracétamol 1 g toutes les 8 h si besoin",
+"Tamsulosine 0,4 mg une fois par jour pendant 4 semaines au plus, seulement si prescrite (calcul du bas uretère de plus de 5 mm) : ___. Elle peut donner des vertiges au lever",
+"Filtrez vos urines et gardez le calcul pour l'analyse",
+"Revenez immédiatement si : fièvre ou frissons, vous n'urinez plus, vomissements empêchant de prendre les médicaments, ou douleur qui ne passe pas",
+"Suivi : urologue dans ___ jours (idéalement 7-14) avec imagerie pour confirmer l'élimination du calcul"
+],
+"card": "069"
+},
+{
+"id": "h16",
+"t": "Cystite simple de la femme",
+"sp": "infecto",
+"orders": [
+"Alimentation : normale, boissons",
+"Surveillance : constantes une fois. La température doit être < 38 °C",
+"Abord IV : inutile",
+"Examiner : pas de douleur lombaire, pas de pertes vaginales. Test de grossesse si possible",
+"Nitrofurantoïne (macrocristaux/monohydrate) · 100 mg · PO · toutes les 12 h pendant 5 jours. Pas si ClCr < 30-45 ml/min ou suspicion de pyélonéphrite",
+"Alternative : fosfomycine-trométamol · 3 g · PO · dose unique, à jeun",
+"Ibuprofène · 400 mg · PO · toutes les 8 h si douleur, pendant 2-3 jours",
+"Examens : BU en cas de doute. ECBU seulement si grossesse, récidive, échec du traitement ou risque de résistance",
+"M'appeler si : fièvre, vomissements, douleur lombaire, grossesse, rétention d'urine"
+],
+"discharge": [
+"Diagnostic : cystite simple (infection de la vessie)",
+"Ce qui a été fait : examen et ___. ECBU envoyé : ___",
+"Traitement à domicile : ___, dose ___, toutes les ___ h pendant ___ jours. Allez au bout même si vous vous sentez mieux",
+"Buvez normalement. La nitrofurantoïne se prend en mangeant et peut colorer les urines en brun, sans danger",
+"Revenez immédiatement si : fièvre ou frissons, douleur dans le dos, vomissements, ou si vous êtes ou pensez être enceinte",
+"Suivi : médecin traitant sans amélioration en 2-3 jours ou si elle revient dans les 2 semaines. Pas d'analyse d'urine si vous allez bien"
+],
+"card": "077"
+},
+{
+"id": "h17",
+"t": "Pyélonéphrite, observation et sortie précoce",
+"sp": "infecto",
+"orders": [
+"Alimentation : normale selon tolérance",
+"Surveillance : température, PA, pouls et FR toutes les heures. NEWS2 à l'arrivée et avant la sortie",
+"Abord IV : une voie",
+"Ceftriaxone · 1-2 g dans 100 ml de NaCl 0,9 % · IV en 30 min · dose unique maintenant, puis toutes les 24 h si hospitalisation",
+"Cristalloïde balancé · 1000 ml · IV · en 2 h si vomissements ou déshydratation",
+"Paracétamol · 1 g · PO ou IV · toutes les 8 h",
+"Ondansétron · 4 mg · IV en 2-5 min · toutes les 8 h si vomissements",
+"Examens : BU, ECBU avant l'antibiotique, NFS, créatinine, ionogramme, test de grossesse. Lactate et hémocultures si suspicion de sepsis",
+"Échographie aujourd'hui si : colique, calculs, insuffisance rénale, rein unique, homme, ou pas d'amélioration en 48-72 h",
+"M'appeler si : PAS < 100 mmHg, lactate > 2 mmol/L, grossesse, obstruction, traitement PO impossible"
+],
+"discharge": [
+"Diagnostic : pyélonéphrite (infection du rein), sans obstruction",
+"Ce qui a été fait : ECBU envoyé le ___, ceftriaxone ___ g IV. Résultat de la culture vérifié par : ___",
+"Traitement à domicile (selon les résistances locales) : ciprofloxacine 500 mg toutes les 12 h pendant 7 jours, ou ___ toutes les ___ h pendant ___ jours",
+"Paracétamol 1 g toutes les 8 h si fièvre ou douleur. La fièvre peut durer 48-72 heures",
+"Revenez immédiatement si : fièvre après 3 jours d'antibiotique, vomissements empêchant de le prendre, malaise, confusion ou très peu d'urines",
+"Si vous prenez de la ciprofloxacine et avez mal à un tendon, arrêtez-la et appelez-nous",
+"Suivi : médecin traitant dans ___ jours (idéalement 2-3) avec le résultat de la culture"
+],
+"card": "078"
+},
+{
+"id": "h18",
+"t": "Dermohypodermite, non purulente",
+"sp": "infecto",
+"orders": [
+"Alimentation : normale",
+"Position : membre atteint surélevé. Tracer le bord de la rougeur au stylo, avec date et heure",
+"Surveillance : température, pouls et PA toutes les 4 h. Comparer la douleur à l'aspect de la peau",
+"Abord IV : seulement si signes généraux ou traitement PO impossible",
+"Légère : céfalexine · 500 mg · PO · toutes les 6 h pendant 5 jours",
+"Avec signes généraux : céfazoline · 1-2 g · IV en 5 min ou dans 50 ml en 30 min · toutes les 8 h",
+"Allergie sévère à la pénicilline : clindamycine · 300-450 mg PO toutes les 6-8 h, ou 600 mg IV toutes les 8 h",
+"Pus, abcès ou risque de SARM : drainer et ajouter triméthoprime-sulfaméthoxazole · 160/800 mg · PO · toutes les 12 h",
+"Paracétamol · 1 g · PO · toutes les 8 h. Biologie seulement si signes généraux : NFS, créatinine, sodium, CRP, glycémie",
+"M'appeler si : douleur disproportionnée, bulles, peau violacée, crépitation, hypotension, confusion, extension au-delà du tracé en quelques heures"
+],
+"discharge": [
+"Diagnostic : dermohypodermite (infection de la peau) de ___",
+"Ce qui a été fait : examen, bord tracé le ___ à ___, première dose d'antibiotique donnée",
+"Traitement à domicile : céfalexine 500 mg toutes les 6 h pendant 5 jours, ou ___. Peut être prolongé sans amélioration",
+"Gardez le membre surélevé. La rougeur peut s'étendre un peu les premières 24-48 heures",
+"Revenez immédiatement si : douleur très forte, cloques, peau noire ou violette, fièvre avec frissons, ou rougeur dépassant nettement le tracé après 48 heures",
+"Suivi : contrôle dans ___ jours (idéalement 48-72 h). Soignez les fissures entre les orteils et la peau sèche pour éviter une récidive"
+],
+"card": "079"
+},
+{
+"id": "h19",
+"t": "Gastro-entérite aiguë avec déshydratation légère",
+"sp": "gastro",
+"orders": [
+"Alimentation : SRO par petites gorgées, 200-400 ml après chaque selle liquide. Repas légers dès que tolérés",
+"Surveillance : PA couché et debout, pouls, diurèse. Compter les selles",
+"Abord IV : seulement si échec de la voie orale ou déshydratation modérée à sévère",
+"Si besoin : cristalloïde balancé (Ringer lactate) · 1000 ml · IV · en 1-2 h, puis réévaluer. Plus lent si insuffisance cardiaque ou rénale",
+"Ondansétron · 4-8 mg · PO ou IV en 2-5 min · toutes les 8 h si vomissements. Pas si QT long",
+"Lopéramide · 4 mg, puis 2 mg après chaque selle liquide, maximum 16 mg par jour · PO · seulement sans fièvre ni sang",
+"Antibiotique seulement si dysenterie fébrile, sepsis ou diarrhée du voyageur sévère : azithromycine · 1 g dose unique ou 500 mg toutes les 24 h pendant 3 jours · PO",
+"Biologie seulement si sévère, sujet âgé ou immunodéprimé : créatinine, ionogramme, glycémie, NFS. Coproculture si sang, fièvre, antibiotiques récents ou > 7 jours",
+"Suspendre tant que déshydraté : IEC, diurétique, metformine, inhibiteur de SGLT2, AINS",
+"M'appeler si : douleur abdominale constante, sang dans les selles, PAS < 100 mmHg, confusion, pas d'urines en 6 h"
+],
+"discharge": [
+"Diagnostic : gastro-entérite aiguë, déshydratation légère",
+"Ce qui a été fait : réhydratation par ___ et traitement des vomissements. Vous avez toléré les boissons avant la sortie",
+"Traitement à domicile : soluté de réhydratation orale après chaque selle liquide. Mangez ce que vous tolérez, évitez l'alcool. ___ toutes les ___ h si vomissements",
+"Médicaments à suspendre jusqu'à ce que vous mangiez et buviez normalement : ___",
+"Lavez-vous les mains au savon. Ne préparez pas à manger pour les autres jusqu'à 48 heures après le dernier épisode",
+"Revenez immédiatement si : sang dans les selles ou les vomissements, douleur abdominale constante, fièvre au-dessus de 38,5 °C pendant plus de 2 jours, malaise, ou pas d'urines en 8 heures",
+"Suivi : médecin traitant dans ___ jours si la diarrhée dure plus de 7 jours"
+],
+"card": "092"
+},
+{
+"id": "h20",
+"t": "Hémorragie digestive haute, non variqueuse, hospitalisée",
+"sp": "gastro",
+"orders": [
+"Alimentation : à jeun jusqu'à l'endoscopie",
+"Surveillance : scope et SpO2 en continu, PA et pouls toutes les 15 min jusqu'à stabilité, puis toutes les heures. Diurèse",
+"Abord IV : deux VVP de gros calibre (16-18 G). Cristalloïde balancé en bolus de 250-500 ml si hypotension",
+"Pantoprazole · 80 mg · IV en 5 min · une fois, puis 40 mg toutes les 12 h",
+"Érythromycine · 250 mg dans 100 ml de NaCl 0,9 % · IV en 30 min · une fois, 30-90 min avant l'endoscopie. Vérifier le QT",
+"CGR si hémoglobine < 7 g/dL (< 8 g/dL si maladie cardiovasculaire). Ne pas attendre si hémorragie massive",
+"Suspendre : AINS, anticoagulant. Aspirine en prévention secondaire : ne pas arrêter, ou reprendre tôt après l'endoscopie. Ne pas arrêter une double antiagrégation avec stent récent sans avis cardiologique",
+"Biologie : NFS, groupe et RAI, INR, urée, créatinine, ionogramme, bilan hépatique. Hémoglobine toutes les 6 h. Glasgow-Blatchford : ___",
+"Endoscopie dans les 24 h de l'arrivée, après réanimation. Heure de la demande : ___",
+"M'appeler si : hématémèse de sang rouge, PAS < 100 mmHg, pouls > 110/min, baisse de l'hémoglobine ≥ 2 g/dL, somnolence"
+],
+"discharge": [
+"Diagnostic : hémorragie digestive haute. Endoscopie : ___. Hémoglobine à la sortie ___ g/dL",
+"Ce qui a été fait : endoscopie le ___, traitement ___, transfusion de ___ culots. Helicobacter pylori : ___",
+"Traitement à domicile : ___ (protecteur gastrique) ___ mg toutes les ___ h pendant ___ semaines",
+"Aspirine ou anticoagulant : reprendre ___ le ___. Ne prenez plus jamais ibuprofène, diclofénac ou naproxène",
+"Revenez immédiatement si : vous vomissez du sang ou un liquide comme du marc de café, selles noires ou sanglantes, malaise ou douleur dans la poitrine",
+"Évitez l'alcool et le tabac",
+"Suivi : gastro-entérologue dans ___ jours avec NFS, et pour récupérer le résultat des biopsies"
+],
+"card": "088"
+},
+{
+"id": "h21",
+"t": "Pancréatite aiguë légère",
+"sp": "gastro",
+"orders": [
+"Alimentation : orale pauvre en graisses dès que tolérée, dans les 24 h. À jeun seulement si vomissements",
+"Surveillance : PA, pouls, SpO2 et diurèse toutes les 4 h. Objectif diurèse > 0,5 ml/kg/h. SIRS toutes les 12 h",
+"Abord IV : une VVP de gros calibre",
+"Ringer lactate · bolus 10 ml/kg en 2 h seulement si hypovolémie, puis 1,5 ml/kg/h · IV · réévaluer à 12, 24 et 48 h et arrêter dès que le patient boit",
+"Paracétamol · 1 g · IV en 15 min · toutes les 8 h",
+"Morphine · 0,05-0,1 mg/kg · IV en 5 min · toutes les 4 h si douleur > 4",
+"Ondansétron · 4 mg · IV en 2-5 min · toutes les 8 h si nausées",
+"Pas d'antibioprophylaxie. Énoxaparine · 40 mg · SC · toutes les 24 h si mobilité réduite",
+"Examens : lipase, bilan hépatique, calcium, triglycérides, créatinine, urée, hématocrite, glycémie, échographie abdominale. Urée et hématocrite toutes les 12-24 h. Scanner seulement si doute ou aggravation après 48-72 h",
+"M'appeler si : SpO2 < 92 %, diurèse < 0,5 ml/kg/h, PAS < 100 mmHg, fièvre avec ictère, confusion"
+],
+"discharge": [
+"Diagnostic : pancréatite aiguë légère. Cause : ___",
+"Ce qui a été fait : perfusion, traitement de la douleur et échographie : ___. Vous mangez sans douleur",
+"Traitement à domicile : paracétamol 1 g toutes les 8 h si douleur. Repas pauvres en graisses. Pas d'alcool du tout",
+"Si due à des calculs : opération de la vésicule pendant cette hospitalisation ou le ___. Ne la repoussez pas",
+"Revenez immédiatement si : forte douleur au ventre, vomissements répétés, fièvre, peau jaune ou essoufflement",
+"Suivi : chirurgien ou gastro-entérologue dans ___ jours (idéalement 7-14)"
+],
+"card": "091"
+},
+{
+"id": "h22",
+"t": "Diverticulite aiguë, non compliquée",
+"sp": "cirugia",
+"orders": [
+"Alimentation : liquides clairs, élargir quand la douleur diminue",
+"Surveillance : température, pouls, PA et examen abdominal toutes les 4 h",
+"Abord IV : VVP obturée",
+"Paracétamol · 1 g · PO ou IV · toutes les 8 h. Éviter les AINS et, si possible, les opioïdes",
+"Cristalloïde balancé · 1000 ml · IV · en 4 h si le patient ne boit pas",
+"Pas d'antibiotique systématique si sujet sain et scanner sans complication",
+"Antibiotique si immunodépression, fragilité, signes généraux, CRP > 140 mg/L, leucocytes > 15 000/mm³ ou long segment inflammatoire : amoxicilline-acide clavulanique · 875/125 mg · PO · toutes les 8-12 h pendant 4-7 jours",
+"Allergie à la pénicilline : ciprofloxacine · 500 mg toutes les 12 h, avec métronidazole · 500 mg toutes les 8 h · PO",
+"Examens : scanner injecté, NFS, CRP, créatinine, BU, test de grossesse si possible",
+"M'appeler si : contracture abdominale, température > 38,5 °C, vomissements, PAS < 100 mmHg, abcès ou air libre au scanner"
+],
+"discharge": [
+"Diagnostic : diverticulite aiguë non compliquée, confirmée au scanner",
+"Ce qui a été fait : scanner, prises de sang et traitement de la douleur. CRP : ___",
+"Traitement à domicile : paracétamol 1 g toutes les 8 h. Antibiotique : ___ jusqu'au ___, ou inutile : ___",
+"Liquides ou repas légers pendant 2-3 jours, puis normal. Ensuite, plus de fibres. Évitez l'ibuprofène et les médicaments similaires",
+"Revenez immédiatement si : la douleur augmente ou gagne tout le ventre, fièvre au-dessus de 38 °C, vomissements, ni gaz ni selles, ou saignement",
+"Suivi : contrôle dans ___ jours (idéalement 2-3). Coloscopie à 6-8 semaines si vous n'en avez pas eu récemment"
+],
+"card": "166"
+},
+{
+"id": "h23",
+"t": "Accident ischémique transitoire, haut risque",
+"sp": "neuro",
+"orders": [
+"Alimentation : à jeun jusqu'au test de déglutition, puis normale",
+"Surveillance : scope ≥ 24 h, PA et examen neurologique toutes les heures pendant 4 h, puis toutes les 4 h",
+"Abord IV : VVP obturée",
+"D'abord : scanner cérébral ou IRM sans hémorragie. Pas d'antiagrégant avant",
+"Aspirine · 300 mg · PO · une fois, puis 75-100 mg toutes les 24 h",
+"Clopidogrel · 300 mg · PO · une fois, puis 75 mg toutes les 24 h pendant 21 jours. Si ABCD2 ≥ 4, dans les 24 h et sans cause cardioembolique",
+"Si FA : anticoagulant à la place de la double antiagrégation. Décider du moment avec le neurologue",
+"Atorvastatine · 80 mg · PO · toutes les 24 h",
+"Examens : angioscanner ou angio-IRM du cou et du cerveau aujourd'hui, ECG, glycémie, NFS, créatinine, INR, bilan lipidique, HbA1c, échocardiographie",
+"M'appeler si : tout nouveau déficit même bref (alerte AVC), PA > 220/120 mmHg, glycémie < 70 mg/dL [3,9 mmol/L]"
+],
+"discharge": [
+"Diagnostic : accident ischémique transitoire (signal d'alarme d'un AVC). ABCD2 ___",
+"Ce qui a été fait : imagerie cérébrale ___, artères du cou ___, ECG ___",
+"Traitement à domicile : aspirine ___ mg une fois par jour, plus clopidogrel 75 mg une fois par jour jusqu'au ___ (21 jours), puis seulement ___",
+"Atorvastatine ___ mg une fois par jour. Médicament pour la tension : ___. N'en arrêtez aucun de vous-même. Ne fumez pas",
+"Revenez immédiatement et appelez une ambulance si : visage de travers, bras ou jambe faible, difficulté à parler, perte de la vue ou de l'équilibre, même si cela passe",
+"Ne conduisez pas avant l'accord du spécialiste. Respectez la réglementation locale",
+"Suivi : neurologue ou consultation AVC dans ___ jours (idéalement dans les 7)"
+],
+"card": "103"
+},
+{
+"id": "h24",
+"t": "Crise de migraine",
+"sp": "neuro",
+"orders": [
+"Alimentation : normale selon tolérance",
+"Environnement : pièce calme et sombre",
+"Surveillance : douleur 0-10 à 30 min, 1 h et 2 h. PA une fois",
+"Abord IV : une VVP. NaCl 0,9 % · 500 ml · IV en 1 h si vomissements",
+"Métoclopramide · 10 mg dans 50-100 ml de NaCl 0,9 % · IV en 15 min · une fois, à répéter après 6 h si besoin, maximum 30 mg par jour",
+"Kétorolac · 30 mg (15 mg si ≥ 65 ans ou < 50 kg) · IV en 15 s au moins · une fois. Pas si grossesse, ulcère ou insuffisance rénale",
+"Si ni triptan ni ergot de seigle en 24 h et ni maladie vasculaire ni HTA non contrôlée : sumatriptan · 6 mg · SC · une fois",
+"Prévenir la récidive : dexaméthasone · 10 mg · IV en 5 min · une fois. Pas d'opioïdes",
+"Si akathisie ou dystonie : arrêter le métoclopramide et donner diphénhydramine · 25-50 mg · IV en 2-5 min",
+"M'appeler si : début brutal, fièvre, raideur de nuque, déficit, grossesse ou post-partum, âge > 50 avec céphalée inhabituelle, pas de soulagement à 2 h"
+],
+"discharge": [
+"Diagnostic : crise de migraine, sans signe d'alarme. Douleur à l'arrivée ___ /10, à la sortie ___ /10",
+"Ce qui a été fait : examen et traitement IV par ___",
+"Traitement de la prochaine crise, dès le premier signe : ibuprofène 400-600 mg ou naproxène 500 mg. Si prescrit : ___ mg de ___, à répéter après 2 h si besoin, maximum ___ par jour",
+"Ne prenez pas d'antalgiques plus de 10 jours par mois : ils provoquent davantage de maux de tête",
+"Ne conduisez pas aujourd'hui si vous avez reçu des médicaments qui endorment",
+"Revenez immédiatement si : le pire mal de tête de votre vie ou début brutal, fièvre, confusion, faiblesse, vision double, malaise ou convulsions",
+"Suivi : médecin traitant ou neurologue dans ___ jours. Apportez un agenda des maux de tête"
+],
+"card": "108"
+},
+{
+"id": "h25",
+"t": "Première crise convulsive, récupérée",
+"sp": "neuro",
+"orders": [
+"Alimentation : à jeun jusqu'au réveil complet, puis normale",
+"Sécurité : barrières relevées, PLS si somnolent, aspiration et oxygène prêts",
+"Surveillance : SpO2, Glasgow et constantes toutes les 15 min pendant 1 h, puis toutes les heures. Observer ≥ 4-6 h",
+"Abord IV : une voie",
+"Si nouvelle crise > 5 min : lorazépam · 4 mg · IV en 2 min · à répéter une fois après 5 min si besoin. Sans VVP : midazolam · 10 mg · IM · une fois (5 mg si ≤ 40 kg)",
+"Pas d'antiépileptique au long cours après une première crise si récupération et imagerie normale. Décider avec le neurologue si lésion cérébrale",
+"Biologie : glycémie capillaire maintenant, sodium, calcium, magnésium, créatinine, NFS, test de grossesse. Toxiques si suspicion",
+"Examens : ECG (QT long, bloc), scanner cérébral aux urgences, EEG sous ___ jours",
+"Ponction lombaire si fièvre, syndrome méningé ou immunodépression, après le scanner",
+"M'appeler si : nouvelle crise, Glasgow non revenu à l'état de base en 60 min, déficit, fièvre, céphalées intenses"
+],
+"discharge": [
+"Diagnostic : première crise d'épilepsie, récupérée. Déclencheur probable : ___",
+"Ce qui a été fait : prises de sang, ECG et imagerie cérébrale : ___",
+"Traitement à domicile : pas d'antiépileptique pour l'instant, ou ___ mg de ___ toutes les ___ h",
+"Ne conduisez pas, ne nagez pas et ne prenez pas de bain seul, ne montez pas en hauteur et n'utilisez pas de machines avant l'accord du neurologue. Dormez bien et évitez l'alcool",
+"Si cela se reproduit, vos proches doivent : vous coucher sur le côté, ne rien mettre dans la bouche, chronométrer et appeler une ambulance si cela dure plus de 5 minutes",
+"Revenez immédiatement si : nouvelle crise, mal de tête intense, fièvre, confusion ou faiblesse",
+"Suivi : neurologue dans ___ jours (idéalement dans les 14) avec EEG et IRM"
+],
+"card": "107"
+},
+{
+"id": "h26",
+"t": "Vertige périphérique aigu",
+"sp": "neuro",
+"orders": [
+"Alimentation : légère selon tolérance",
+"Prévention des chutes. Regard fixé sur un point",
+"Surveillance : constantes toutes les heures. Examen neurologique, marche et nystagmus à l'arrivée et avant la sortie",
+"Abord IV : seulement si vomissements",
+"Vertige positionnel avec Dix-Hallpike positif : manœuvre d'Epley maintenant, à répéter si besoin. Pas de sédatif vestibulaire",
+"Vertige continu avec vomissements : diménhydrinate · 50 mg · PO ou IM · toutes les 6-8 h, maximum 3 jours",
+"Ondansétron · 4 mg · PO ou IV en 2-5 min · toutes les 8 h si vomissements",
+"Névrite vestibulaire de moins de 72 h : discuter prednisone · 50 mg · PO · toutes les 24 h pendant 5 jours, puis décroissance. Bénéfice incertain",
+"Examens : glycémie capillaire, ECG. IRM si signe central. Un scanner normal n'exclut pas un AVC cérébelleux",
+"M'appeler si : station debout impossible sans aide, nystagmus vertical ou changeant de direction, head impulse test normal dans un vertige continu, céphalées, diplopie, dysarthrie, surdité récente"
+],
+"discharge": [
+"Diagnostic : vertige périphérique : positionnel, névrite ou ___",
+"Ce qui a été fait : examen neurologique sans signe d'AVC, manœuvre réalisée : ___. Vous marchez avant la sortie",
+"Traitement à domicile : ___ mg de ___ toutes les ___ h, pas plus de 3 jours. Plus longtemps, cela retarde la récupération",
+"Bougez la tête et marchez dès que possible : la récupération est plus rapide. Levez-vous lentement. Ne conduisez pas et ne grimpez pas tant que vous avez des vertiges",
+"Revenez immédiatement si : fort mal de tête, vision double, difficulté à parler ou à avaler, faiblesse, engourdissement, marche impossible ou perte brutale de l'audition",
+"Suivi : médecin traitant ou ORL dans ___ jours (idéalement dans les 7)"
+],
+"card": "110"
+},
+{
+"id": "h27",
+"t": "Traumatisme crânien léger, faible risque",
+"sp": "trauma",
+"orders": [
+"Alimentation : à jeun jusqu'à la décision d'imagerie, puis légère",
+"Surveillance : Glasgow, pupilles et constantes toutes les 30 min pendant 2 h, puis toutes les heures pendant 4 h",
+"Abord IV : seulement si vomissements ou scanner avec autres lésions",
+"Règle canadienne du scanner cérébral : ___ critères. Sous anticoagulant ou antiagrégant : ___",
+"Paracétamol · 1 g · PO · toutes les 8 h. Ni AINS ni sédatifs les premières 24-48 h",
+"Ondansétron · 4 mg · PO ou IV · une fois si nausées. Vomissements répétés → scanner",
+"Plaie : laver, fermer, vaccin antitétanique · 0,5 ml · IM · si nécessaire",
+"Évaluer le cou : règle canadienne du rachis cervical avant de retirer le collier",
+"Examens : glycémie capillaire. INR si warfarine",
+"M'appeler si : Glasgow en baisse ≥ 1 point, vomissements ≥ 2 fois, céphalées intenses, convulsions, anisocorie, déficit"
+],
+"discharge": [
+"Diagnostic : traumatisme crânien léger. Glasgow 15 à la sortie. Scanner : ___",
+"Ce qui a été fait : observation pendant ___ h et examen neurologique : normal",
+"Traitement à domicile : paracétamol 1 g toutes les 8 h si mal de tête. Pas d'ibuprofène, d'aspirine contre la douleur, d'alcool ni de somnifère pendant 48 heures. Si vous prenez chaque jour de l'aspirine ou un anticoagulant, demandez-nous avant de partir",
+"Un adulte doit rester avec vous pendant 24 heures : ___. Vous pouvez dormir",
+"Reposez-vous 24-48 heures, puis reprenez par étapes. Pas de sport de contact avant l'accord d'un médecin. Un léger mal de tête ou une fatigue peuvent durer des jours",
+"Revenez immédiatement si : le mal de tête s'aggrave, vomissements, somnolence inhabituelle, confusion, convulsions, faiblesse, pupilles inégales, ou liquide clair par le nez ou l'oreille",
+"Suivi : médecin traitant dans ___ jours"
+],
+"card": "143"
+},
+{
+"id": "h28",
+"t": "Morsure de chien, de chat ou humaine, sans lésion profonde",
+"sp": "trauma",
+"orders": [
+"Alimentation : normale",
+"Surveillance : constantes une fois. Pouls, sensibilité et tendons en aval de la plaie",
+"Abord IV : inutile si traitement PO",
+"Laver à l'eau et au savon pendant 15 min, puis irriguer avec ≥ 250-500 ml de NaCl 0,9 % sous anesthésie locale",
+"Ne pas suturer : main, plaie punctiforme, chat, humain ou > 12 h. Visage : fermeture lâche après lavage",
+"Amoxicilline-acide clavulanique · 875/125 mg · PO · toutes les 12 h pendant 3-5 jours. Si main, visage, chat, humain, plaie punctiforme ou immunodépression",
+"Allergie à la pénicilline : doxycycline · 100 mg toutes les 12 h, avec métronidazole · 500 mg toutes les 8 h · PO. Pas pendant la grossesse",
+"Vaccin antitétanique · 0,5 ml · IM · si dernière dose > 5 ans. Inconnu ou < 3 doses : ajouter immunoglobulines antitétaniques · 250 UI · IM dans un autre site",
+"Rage : évaluer l'animal et la zone. Si indiqué, vaccin aujourd'hui et immunoglobulines 20 UI/kg (humaines) ou 40 UI/kg (équines) dans et autour de la plaie. Morsure humaine : évaluer hépatite B et VIH",
+"Radio si main, articulation, écrasement ou dent possible. M'appeler si : atteinte articulaire, tendineuse ou osseuse, plaie par coup de poing, signes d'infection"
+],
+"discharge": [
+"Diagnostic : morsure par ___ de ___. Date et heure : ___",
+"Ce qui a été fait : lavage, fermeture : ___, vaccin antitétanique : ___, vaccin antirabique : ___",
+"Traitement à domicile : amoxicilline-acide clavulanique 875/125 mg toutes les 12 h en mangeant pendant ___ jours, ou ___",
+"Gardez la plaie propre, sèche et surélevée. Changez le pansement chaque jour. Paracétamol 1 g toutes les 8 h si douleur",
+"Animal observé pendant 10 jours (chien ou chat) : ___. S'il tombe malade, meurt ou disparaît, revenez le jour même. Prochaines doses antirabiques : ___",
+"Revenez immédiatement si : rougeur ou gonflement en hausse, pus, fièvre, traînées rouges, ou doigts impossibles à bouger",
+"Suivi : contrôle de la plaie dans ___ jours (24-48 h)"
+],
+"card": "155"
+},
+{
+"id": "h29",
+"t": "Infection génitale haute, ambulatoire",
+"sp": "gine",
+"orders": [
+"Alimentation : normale",
+"Surveillance : température, PA et pouls toutes les heures aux urgences",
+"Abord IV : seulement si vomissements ou fièvre",
+"Test de grossesse avant traitement : ___",
+"Ceftriaxone · 500 mg (1 g si ≥ 150 kg) · IM · dose unique",
+"Doxycycline · 100 mg · PO · toutes les 12 h pendant 14 jours",
+"Métronidazole · 500 mg · PO · toutes les 12 h pendant 14 jours",
+"Ibuprofène · 600 mg en mangeant · PO · toutes les 8 h. Ondansétron · 4 mg · PO · toutes les 8 h si nausées",
+"Examens : PCR chlamydia et gonocoque, VIH, syphilis, hépatite B, NFS, CRP, BU, échographie pelvienne si masse, douleur intense ou doute",
+"M'appeler si : test de grossesse positif, température > 38,5 °C, vomissements, contracture abdominale, masse annexielle. Ces patientes sont hospitalisées"
+],
+"discharge": [
+"Diagnostic : infection génitale haute, légère à modérée",
+"Ce qui a été fait : examen, prélèvements envoyés le ___, ceftriaxone ___ mg IM",
+"Traitement à domicile : doxycycline 100 mg toutes les 12 h et métronidazole 500 mg toutes les 12 h, les deux pendant 14 jours, en mangeant et avec un grand verre d'eau. Évitez le soleil fort",
+"Pas de rapports sexuels avant la fin de votre traitement et de celui de votre partenaire. Les partenaires des 60 derniers jours doivent aussi être traités",
+"Si vous avez un stérilet, il peut rester en place si vous allez mieux en 48-72 heures",
+"Revenez immédiatement si : douleur en hausse, fièvre, vomissements empêchant de prendre les comprimés, malaise ou retard de règles",
+"Suivi : contrôle dans ___ jours (impérativement dans les 72 h). Refaire le test chlamydia et gonocoque à 3 mois"
+],
+"card": "178"
+},
+{
+"id": "h30",
+"t": "Luxation d'épaule, réduite",
+"sp": "trauma",
+"orders": [
+"Alimentation : à jeun jusqu'à la réduction, puis normale",
+"Position : bras soutenu dans la position la plus confortable",
+"Avant et après réduction : pouls radial, mobilité de la main, sensibilité du deltoïde (nerf axillaire) : ___",
+"Surveillance : scope, SpO2, capnographie si disponible et PA toutes les 5 min pendant la sédation, puis toutes les 15 min jusqu'au réveil complet",
+"Abord IV : une VVP. Oxygène et matériel de ventilation au lit du patient",
+"Lidocaïne 1 % · 20 ml (200 mg, maximum 4,5 mg/kg) · intra-articulaire · une fois, attendre 15 min. Première option sans sédation",
+"Si sédation nécessaire : propofol · 0,5-1 mg/kg · IV en 1-3 min · puis 0,25-0,5 mg/kg toutes les 3-5 min. Réduire de moitié chez le sujet âgé. Deuxième médecin pour les voies aériennes",
+"Paracétamol · 1 g · PO ou IV · toutes les 8 h",
+"Radio de 2 incidences avant (sauf récidive typique sans traumatisme) et toujours après réduction",
+"M'appeler si : pouls absent, nouveau déficit sensitif ou moteur, fracture du col huméral, échec de réduction après 2 tentatives, SpO2 < 92 %"
+],
+"discharge": [
+"Diagnostic : luxation d'épaule ___, côté ___, épisode numéro ___",
+"Ce qui a été fait : réduction le ___ à ___, radio après réduction : ___. Pouls et sensibilité : ___",
+"Traitement à domicile : écharpe pendant ___ semaines (en général 1-3). Paracétamol 1 g toutes les 8 h, plus ibuprofène 400 mg toutes les 8 h en mangeant pendant 5 jours au plus si vous pouvez en prendre",
+"Bougez doigts, poignet et coude plusieurs fois par jour dès aujourd'hui. N'écartez pas le bras et ne le tournez pas vers l'extérieur avant le contrôle",
+"Ne conduisez pas avec l'écharpe, ni pendant 24 heures après la sédation",
+"Revenez immédiatement si : l'épaule se déboîte de nouveau, main froide, pâle ou engourdie, doigts impossibles à bouger, ou douleur bien plus forte",
+"Suivi : orthopédiste dans ___ jours (idéalement dans les 7) pour débuter la rééducation"
+],
+"card": "153"
+}
+]

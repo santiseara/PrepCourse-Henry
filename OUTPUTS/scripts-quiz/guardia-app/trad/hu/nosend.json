@@ -1,0 +1,594 @@
+[
+{
+"id": "n01",
+"t": "Epigastrialis fájdalom diabetesesnél",
+"looks": "Gastritis",
+"is": "Inferior szívinfarctus",
+"ask": [
+"Nyugalomban vagy terhelésre kezdődött?",
+"Verejtékezés, hányinger vagy légszomj?",
+"Diabetes, dohányzás, magas vérnyomás, coronariabetegség?",
+"A has puha, nyomásra fájdalmatlan?"
+],
+"req": [
+"12 elvezetéses EKG 10 percen belül, inferior eltérésnél jobb oldali V3R-V4R is",
+"Hátsó elvezetések V7-V9, ha V1-V3-ban ST-depressio van",
+"Nagy érzékenységű troponin 0 és 1-3 órakor"
+],
+"rule": [
+"Ne add haza, amíg: két EKG és a sorozat-troponin nem normális",
+"Az antacidumra enyhülő fájdalom semmit sem bizonyít",
+"ST-elevatio → indítsd a reperfúziót, ne várj a troponinra"
+],
+"card": "002"
+},
+{
+"id": "n02",
+"t": "Első vesekólika 60 éves kor után",
+"looks": "Vesekő",
+"is": "Szivárgó hasi aortaaneurysma",
+"ask": [
+"Volt már vesekő?",
+"Elájult vagy ájulásközeli állapot volt?",
+"Dohányzik, magas vérnyomás, ismert aneurysma vagy családi előfordulás?",
+"Testhelyzettől független hát- vagy lágyékfájdalom?"
+],
+"req": [
+"Ágy melletti aorta-ultrahang most",
+"CT-angiográfia, ha az aorta ≥ 3 cm és stabil",
+"Vérkép, keresztpróba, kreatinin"
+],
+"rule": [
+"Ne add haza, amíg: nem láttad az aortát, és nem < 3 cm",
+"A haematuria nem zárja ki az aneurysmát",
+"Hypotonia ismert aneurysmával → műtő, nem CT-várólista"
+],
+"card": "165"
+},
+{
+"id": "n03",
+"t": "Hirtelen mellkas- vagy hátfájás normális EKG-val",
+"looks": "Izomhúzódás",
+"is": "Akut aortadissectio",
+"ask": [
+"Az első perctől maximális volt?",
+"Vándorol a hátba, nyakba vagy hasba?",
+"Ismert aneurysma, Marfan-szindróma, bicuspidalis billentyű vagy aortaműtét?",
+"Ájulás, végtaggyengeség vagy látásvesztés, akár rövid ideig?"
+],
+"req": [
+"Vérnyomás mindkét karon, pulzus mind a négy végtagon",
+"A teljes aorta CT-angiográfiája magas kockázatnál",
+"D-dimer csak alacsony kockázatnál (ADD-RS 0-1)",
+"Ágy melletti echo: folyadék, aortainsufficientia"
+],
+"rule": [
+"Ne add haza, amíg: a dissectiós kockázati pontszám nincs dokumentálva, és a hozzá tartozó vizsgálat nem negatív",
+"A normális mellkasröntgen nem zárja ki",
+"Amíg fennáll a gyanú, ne adj antikoagulánst vagy trombolitikumot"
+],
+"card": "005"
+},
+{
+"id": "n04",
+"t": "Hirtelen fejfájás, ami fájdalomcsillapítóra elmúlt",
+"looks": "Migrén",
+"is": "Subarachnoidealis vérzés",
+"ask": [
+"1 percen belül elérte a maximumát?",
+"Más, mint az összes korábbi fejfájása?",
+"Ájulás, hányás, görcsroham vagy nyakfájás a kezdetekor?",
+"Terhelés vagy szexuális együttlét közben kezdődött?",
+"Aneurysma a családban?"
+],
+"req": [
+"Natív koponya-CT, lehetőleg a kezdettől 6 órán belül",
+"Ha > 6 óra és a CT normális: lumbálpunkció vagy CT-angiográfia",
+"Tarkókötöttség, nervus oculomotorius és szemfenék vizsgálata"
+],
+"rule": [
+"Ne add haza, amíg: a kezdettől 6 órán belüli, szakértő által leletezett CT nem normális, vagy a lumbálpunkció, illetve CT-angiográfia nem normális",
+"A kezelésre javuló fájdalom nem zárja ki a vérzést",
+"A normális neurológiai vizsgálat nem zárja ki"
+],
+"card": "105"
+},
+{
+"id": "n05",
+"t": "Ájulás terhelés közben vagy előjel nélkül",
+"looks": "Egyszerű ájulás",
+"is": "Arrhythmia vagy strukturális szívbetegség",
+"ask": [
+"Terhelés közben vagy fekve történt?",
+"Előtte palpitatio vagy mellkasi fájdalom?",
+"Volt előjel: melegségérzet, hányinger, verejtékezés?",
+"Hirtelen halál a családban 50 éves kor előtt?",
+"Ismert szívbetegség vagy QT-nyújtó gyógyszer?"
+],
+"req": [
+"12 elvezetéses EKG: QT, delta-hullám, Brugada-mintázat, blokk, hypertrophia",
+"Folyamatos EKG-monitorozás",
+"Echokardiográfia zörej, kóros EKG vagy terheléses ájulás esetén",
+"Troponin mellkasi fájdalom vagy kóros EKG esetén"
+],
+"rule": [
+"Ne add haza, amíg: az EKG nem normális, és nem zártál ki minden cardialis vészjelet",
+"Terheléses syncope → felvétel vagy aznapi kardiológia",
+"Kivizsgálásig sport tilos"
+],
+"card": "019"
+},
+{
+"id": "n06",
+"t": "Szorongás légszomjjal és szapora pulzussal",
+"looks": "Pánikroham",
+"is": "Tüdőembólia",
+"ask": [
+"Friss műtét, immobilitás vagy hosszú utazás?",
+"Ösztrogén, terhesség vagy gyermekágy?",
+"Daganat vagy korábbi thrombosis?",
+"Féloldali lábduzzanat vagy -fájdalom?",
+"Belégzésre fokozódó fájdalom, vérköpés vagy ájulás?"
+],
+"req": [
+"SpO2 nyugalomban és járás közben, légzésszám, EKG",
+"Wells vagy PERC dokumentálva",
+"D-dimer vagy CT-angiográfia a valószínűség szerint"
+],
+"rule": [
+"Ne add haza, amíg: a pulzus és az SpO2 nem normalizálódott, és a PE-t szabállyal vagy vizsgálattal ki nem zártad",
+"A pánik kizárásos diagnózis, első epizódnál különösen",
+"Tiszta tüdő hypoxaemiával = embólia, amíg az ellenkezője be nem bizonyosodik"
+],
+"card": "024"
+},
+{
+"id": "n07",
+"t": "Alhasi fájdalom fogamzóképes korú nőnél",
+"looks": "Menstruációs fájdalom vagy cystitis",
+"is": "Méhen kívüli terhesség",
+"ask": [
+"Utolsó normális menstruáció ideje?",
+"Bármilyen, akár enyhe vérzés?",
+"Vállfájdalom vagy ájulás?",
+"Korábbi méhen kívüli terhesség, petevezeték-műtét, infekció vagy méhen belüli eszköz?"
+],
+"req": [
+"Terhességi teszt minden betegnél, az anamnézistől függetlenül",
+"Pozitív teszt esetén transvaginalis ultrahang, bármilyen hCG-szintnél",
+"Ágy melletti ultrahang szabad folyadékra",
+"Vércsoport, Rh és vérkép"
+],
+"rule": [
+"Ne add haza, amíg: a terhességi teszt nem negatív, vagy a terhességet nem láttad a méhen belül",
+"Fogamzásgátlás, sterilizáció vagy friss menstruáció nem zárja ki a terhességet",
+"Pozitív teszt üres méhvel → nőgyógyászat még ma"
+],
+"card": "168"
+},
+{
+"id": "n08",
+"t": "Derékfájás vizelési nehézséggel",
+"looks": "Mechanikus derékfájás",
+"is": "Cauda equina szindróma",
+"ask": [
+"Nehezen induló vizelés, retenció vagy incontinentia?",
+"Zsibbadás a combok között vagy törléskor?",
+"Gyengeség vagy fájdalom mindkét lábban?",
+"Változás a szexuális funkcióban vagy a székletkontrollban?",
+"Daganat?"
+],
+"req": [
+"Perinealis érzés és analis tónus",
+"Residualis vizelet hólyag-ultrahanggal",
+"Sürgősségi lumbosacralis MR"
+],
+"rule": [
+"Ne add haza, amíg: a perinealis érzés, az alsó végtagi izomerő és a vizelés nem normális és nincs dokumentálva",
+"A > 200 ml residualis vizelet erősíti a gyanút, a kis mennyiség nem zárja ki",
+"Klinikai gyanú → MR és gerincsebészet még ma, nem ambulánsan"
+],
+"card": "113"
+},
+{
+"id": "n09",
+"t": "Vörös láb, a látványnál jóval erősebb fájdalommal",
+"looks": "Cellulitis",
+"is": "Necrotizáló fasciitis",
+"ask": [
+"Hány órája terjed?",
+"Fájdalom a vörös területen túl, vagy érzéketlen bőr?",
+"Diabetes, immunszuppresszió, cirrhosis vagy intravénás droghasználat?",
+"Friss seb, műtét, varicella vagy szülés?"
+],
+"req": [
+"Jelöld meg a szélét, és vizsgáld újra 1-2 óra múlva",
+"Laktát, kreatinin, nátrium, CK, vérkép, C-reaktív protein",
+"Sebészeti konzílium az ágynál",
+"CT csak ha nem késlelteti a műtétet"
+],
+"rule": [
+"Ne add haza, amíg: a fájdalom nem arányos, és nem igazoltad újravizsgálattal, hogy a széle nem mozdult",
+"Bullák, lila bőr, crepitatio vagy sokk → műtő",
+"Alacsony LRINEC vagy normális röntgen nem zárja ki"
+],
+"card": "080"
+},
+{
+"id": "n10",
+"t": "Szörnyű hasi fájdalom puha hassal",
+"looks": "Gastroenteritis vagy obstipatio",
+"is": "Akut mesenterialis ischaemia",
+"ask": [
+"Pitvarfibrilláció vagy friss infarctus?",
+"Hirtelen kezdet, majd hányás vagy hasmenés?",
+"Étkezés utáni fájdalom és fogyás az előző hónapokban?",
+"Korábbi thrombosis vagy kihagyott antikoaguláns?"
+],
+"req": [
+"Háromfázisú CT-angiográfia most, ne várj a kreatininra",
+"Laktát és vérgáz",
+"EKG",
+"Sürgős sebészeti konzílium"
+],
+"rule": [
+"Ne add haza, amíg: aránytalan fájdalomnál a CT-angiográfia nem normális",
+"A normális laktát nem zárja ki",
+"Idős betegnél hasmenés nélkül ne diagnosztizálj gastroenteritist"
+],
+"card": "164"
+},
+{
+"id": "n11",
+"t": "Vertigo és hányás vascularis kockázattal",
+"looks": "Labyrinthitis",
+"is": "Cerebellaris vagy agytörzsi stroke",
+"ask": [
+"Folyamatos, vagy csak fejmozgatásra jelentkezik?",
+"Meg tud állni és járni segítség nélkül?",
+"Fej- vagy nyakfájás, kettős látás, beszéd- vagy nyelészavar?",
+"Új hallásvesztés?",
+"Magas vérnyomás, diabetes, pitvarfibrilláció, nyaki trauma?"
+],
+"req": [
+"Járás: járasd meg a beteget",
+"HINTS képzett vizsgálóval, ha a vertigo folyamatos és van nystagmus",
+"Diffúziós MR és CT-angiográfia bármely centrális jelnél",
+"Vércukor és EKG"
+],
+"rule": [
+"Ne add haza, amíg: a beteg nem jár segítség nélkül, és nem zártad ki a centrális jeleket",
+"A normális CT nem zárja ki a hátsó scala stroke-ját",
+"Ha az első 48 órában az MR normális, de a gyanú fennáll, ismételd meg"
+],
+"card": "110"
+},
+{
+"id": "n12",
+"t": "Influenzaszerű betegség petechiával vagy erős végtagfájdalommal",
+"looks": "Influenza",
+"is": "Meningococcus-sepsis vagy -meningitis",
+"ask": [
+"Hány óra telt el a kezdet óta?",
+"Vannak új foltok a bőrén?",
+"Fejfájás, nyakfájás vagy fényérzékenység?",
+"Kontakt beteggel, kollégium, hiányzó lép?"
+],
+"req": [
+"Vetkőztesd le teljesen, és nyomd meg a foltokat pohárral",
+"Laktát, hemokultúra, vérkép, véralvadás",
+"Lumbálpunkció, ha nincs ellenjavallat, az antibiotikum késleltetése nélkül"
+],
+"rule": [
+"Ne add haza, amíg: a teljes bőrfelületet meg nem vizsgáltad, és a vitális paraméterek nem normálisak",
+"Nyomásra nem halványuló foltok lázzal → ceftriaxon 2 g iv. azonnal",
+"A tarkókötöttség hiánya nem zárja ki"
+],
+"card": "075"
+},
+{
+"id": "n13",
+"t": "Fejfájás és hányinger egy háztartásban többeknél",
+"looks": "Vírusfertőzés vagy ételmérgezés",
+"is": "Szén-monoxid-mérgezés",
+"ask": [
+"Más személy vagy háziállat is rosszul van ugyanott?",
+"Fűtőtest, kályha, kazán, generátor vagy tűz?",
+"Javul, ha kimegy a szabadba?",
+"Elájult, akár rövid időre is?",
+"Terhes?"
+],
+"req": [
+"Karboxihemoglobin CO-oximetriával, vénás vagy artériás",
+"EKG és troponin",
+"Laktát és terhességi teszt"
+],
+"rule": [
+"Ne add haza, amíg: a karboxihemoglobin nem ismert, az expozíció óta eltelt idővel és a kapott oxigénnel együtt értékelve",
+"A pulzoximéteres normális SpO2 semmit sem zár ki",
+"Senki sem mehet haza, amíg a forrást nem ellenőrizték"
+],
+"card": "135"
+},
+{
+"id": "n14",
+"t": "Hányás és hasi fájdalom fiatalnál",
+"looks": "Gastroenteritis",
+"is": "Diabeteses ketoacidosis",
+"ask": [
+"Fokozott szomjúság és vizelés az elmúlt hetekben?",
+"Fogyás?",
+"Diabetes, kihagyott inzulin vagy pumpahiba?",
+"SGLT2-gátló?"
+],
+"req": [
+"Kapilláris vércukor mindenkinél, aki hány",
+"Vérketon, ha nincs, vizeletketon",
+"Vénás vérgáz és elektrolitok"
+],
+"rule": [
+"Ne add haza, amíg: a vércukor nem ismert, és ha magas vagy SGLT2-gátlót szed, a keton és a pH nem normális",
+"Mély légzés tiszta tüdővel: acidosis, nem szorongás",
+"A normális vércukor nem zárja ki SGLT2-gátló, terhesség vagy éhezés esetén"
+],
+"card": "058"
+},
+{
+"id": "n15",
+"t": "Alhasi fájdalom és hányás fiatal férfinál",
+"looks": "Appendicitis vagy kólika",
+"is": "Heretorsio",
+"ask": [
+"A kezdet pontos ideje?",
+"Herefájdalom, akár rövid vagy korábbi?",
+"Hirtelen vagy alvás közben kezdődött?",
+"Láz vagy égő vizelés?"
+],
+"req": [
+"Vizsgáld meg a heréket minden hasi fájdalmas férfinál",
+"Cremasterreflex, magasan vagy vízszintesen álló here",
+"Azonnal urológia. Doppler csak ha nem késlelteti a műtétet"
+],
+"rule": [
+"Ne add haza, amíg: mindkét herét meg nem vizsgáltad, és nem normálisak",
+"Erős gyanú → feltárás a kezdettől 6 órán belül, ne várj ultrahangra",
+"Típusos fájdalomnál a normális Doppler nem zárja ki"
+],
+"card": "167"
+},
+{
+"id": "n16",
+"t": "Antikoagulált idős beteg kis esés után",
+"looks": "Egyszerű zúzódás",
+"is": "Intracranialis vérzés",
+"ask": [
+"Melyik antikoaguláns vagy thrombocytagátló, mikor volt az utolsó adag?",
+"Beütötte a fejét?",
+"Fejfájás, hányás vagy viselkedésváltozás?",
+"Miért esett el: syncope, stroke, infekció?"
+],
+"req": [
+"Koponya-CT GCS 15 és tünetmentesség esetén is",
+"INR, ha warfarint szed, vérkép, kreatinin",
+"Nyaki gerinc megítélése és csípővizsgálat"
+],
+"rule": [
+"Ne add haza, amíg: a CT nem normális, és nincs, aki 24 órán át figyelje",
+"Új tünet normális CT után → ismételd meg",
+"Vérzés a CT-n → azonnal függeszd fel az antikoaguláns hatását"
+],
+"card": "144"
+},
+{
+"id": "n17",
+"t": "Idős beteg, aki csak gyenge vagy nem önmaga",
+"looks": "Öregség vagy demencia",
+"is": "Sepsis",
+"ask": [
+"Milyen volt a beteg 3 napja?",
+"Eszik, iszik, vizel?",
+"Új zavartság vagy elesés?",
+"Katéter, decubitus, friss kórházi kezelés vagy antibiotikum?"
+],
+"req": [
+"Teljes vitális paraméterek légzésszámmal, és NEWS2",
+"Laktát, vérkép, kreatinin, vércukor, elektrolitok",
+"Vizelet, mellkasröntgen, bőr és has",
+"EKG és troponin"
+],
+"rule": [
+"Ne add haza, amíg: nincs igazolt ok, és a vitális paraméterek nem tértek vissza a kiindulásra",
+"A láz hiánya idősnél nem zárja ki az infekciót",
+"Vizeleti panasz nélkül ne a bacteriuriát okold, és ne hagyd abba a keresést"
+],
+"card": "074"
+},
+{
+"id": "n18",
+"t": "Láz kemoterápia után, jól néz ki",
+"looks": "Vírusfertőzés",
+"is": "Lázas neutropenia",
+"ask": [
+"Utolsó kemoterápia ideje?",
+"Legmagasabb otthoni testhőmérséklet?",
+"Centrális véna, vagy hidegrázás a használatakor?",
+"Korábbi rezisztens kórokozó?"
+],
+"req": [
+"Sürgős kvalitatív vérkép",
+"Hemokultúra: perifériáról és a kanülből",
+"Laktát, kreatinin, májfunkció, légúti tünetnél mellkasröntgen"
+],
+"rule": [
+"Ne add haza, amíg: a neutrophilszám nem ismert",
+"Első antibiotikumadag 60 percen belül, az eredmények előtt",
+"Csak MASCC ≥ 21, stabil, segítséggel rendelkező beteg mehet haza, onkológiai egyetértéssel"
+],
+"card": "081"
+},
+{
+"id": "n19",
+"t": "Hátfájás lázzal",
+"looks": "Izomfájdalom vagy vesegyulladás",
+"is": "Spinalis epiduralis tályog",
+"ask": [
+"Intravénás droghasználat, diabetes, immunszuppresszió vagy dialízis?",
+"Friss bacteriaemia, gerincinjekció vagy műtét?",
+"Éjszakai vagy egyetlen pontra lokalizált fájdalom?",
+"Gyengeség, zsibbadás vagy vizelési nehézség?"
+],
+"req": [
+"C-reaktív protein és süllyedés, vérkép, 2 pár hemokultúra",
+"A teljes gerinc kontrasztos MR-je",
+"Neurológiai vizsgálat és residualis vizelet"
+],
+"rule": [
+"Ne add haza, amíg: az MR nem normális, vagy rizikófaktor és deficit nélkül mindkét gyulladásos marker nem normális",
+"Ne várd meg a deficitet: a kialakult bénulás végleges lehet",
+"Láz, hátfájás és deficit → MR, antibiotikum és sebész most"
+],
+"card": "113"
+},
+{
+"id": "n20",
+"t": "Zsibbadás és nehéz lábak friss infekció után",
+"looks": "Szorongás vagy fáradtság",
+"is": "Guillain-Barré-szindróma",
+"ask": [
+"A lábfejtől felfelé terjed?",
+"Hasmenés vagy légúti infekció az elmúlt 6 hétben?",
+"Nehezen lépcsőzik vagy áll fel?",
+"Nyelési, légzési vagy arcmozgási nehézség?"
+],
+"req": [
+"Reflexek: csökkentek vagy hiányoznak",
+"Forszírozott vitálkapacitás, 2-4 óránként ismételve",
+"Kálium, CK, EKG",
+"Lumbálpunkció és neurológia"
+],
+"rule": [
+"Ne add haza, amíg: az izomerő, a reflexek és a járás nem normális",
+"A normális SpO2 nem megnyugtató: későn esik",
+"Vitálkapacitás < 20 ml/kg vagy gyors csökkenés → ITO"
+],
+"card": "111"
+},
+{
+"id": "n21",
+"t": "Felhasi fájdalom vagy fejfájás a terhesség 20. hete után",
+"looks": "Gyomorégés vagy tenziós fejfájás",
+"is": "Súlyos praeeclampsia vagy HELLP-szindróma",
+"ask": [
+"Hányadik terhességi hét, vagy hány nap telt el a szülés óta?",
+"Fényfelvillanás vagy homályos látás?",
+"Hirtelen vizenyő, hányinger vagy rossz közérzet?",
+"Magas vérnyomás most vagy korábbi terhességben?"
+],
+"req": [
+"Szabályosan mért vérnyomás, ismétlés 15 percen belül, ha ≥ 160/110 Hgmm",
+"Thrombocyta, transzaminázok, kreatinin, LDH",
+"Vizelet fehérje/kreatinin hányados",
+"Magzati állapot és szülészet"
+],
+"rule": [
+"Ne add haza, amíg: a vérnyomás nem < 140/90 Hgmm, és a thrombocyta és a transzaminázok nem normálisak",
+"A szülés után 6 hétig előfordulhat",
+"HELLP normális vérnyomással és fehérjeürítés nélkül is előfordulhat"
+],
+"card": "173"
+},
+{
+"id": "n22",
+"t": "Hányás és alacsony vérnyomás szteroidot szedő betegnél",
+"looks": "Gastroenteritis",
+"is": "Mellékvesekrízis",
+"ask": [
+"Bármilyen úton adott szteroid, és mikor hagyta abba vagy hagyta ki?",
+"Addison-kór, hypophysis- vagy mellékveseműtét?",
+"Friss infekció, műtét vagy trauma?",
+"Checkpoint-gátló immunterápia?"
+],
+"req": [
+"Nátrium, kálium, vércukor, kreatinin",
+"Kortizol és ACTH, ha lehet, a kezelés késleltetése nélkül",
+"Keresd a kiváltót: infekció, infarctus"
+],
+"rule": [
+"Ne add haza, amíg: a vérnyomás folyadék nélkül nem normális, és a po. szteroidot nem tolerálja",
+"Gyanú esetén: hidrokortizon 100 mg iv. vagy im. azonnal",
+"Hányás szteroidfüggő betegnél = injekció, nem tabletta"
+],
+"card": "065"
+},
+{
+"id": "n23",
+"t": "Láz trópusi utazás után",
+"looks": "Influenza",
+"is": "Malária",
+"ask": [
+"Mely országok, és mikor tért haza?",
+"Profilaxis: melyik szer, és végigszedte?",
+"Láz az elmúlt napokban, akkor is, ha most nincs?",
+"Terhes, hiányzó lép vagy immunszupprimált?",
+"Sötét vizelet, icterus vagy zavartság?"
+],
+"req": [
+"Gyorsteszt, vastagcsepp és vérkenet még ma",
+"Ha negatív, 12-24 óránként ismételd, legfeljebb 3-szor",
+"Vérkép, vércukor, kreatinin, bilirubin, laktát"
+],
+"rule": [
+"Ne add haza, amíg: az első teszt nem negatív, és az ismétlések nincsenek megszervezve",
+"A profilaxis nem zárja ki a maláriát",
+"Falciparum vagy bármely súlyossági jel → felvétel, súlyos esetben iv. artezunát"
+],
+"card": "085"
+},
+{
+"id": "n24",
+"t": "Sok paracetamolt vett be, és jól van",
+"looks": "Nincs mérgezés",
+"is": "Paracetamol-túladagolás a májelégtelenség előtt",
+"ask": [
+"Pontos mennyiség, készítmény és időpont?",
+"Egyszeri adag, vagy órákon, napokon át ismételve?",
+"Más gyógyszer vagy alkohol?",
+"Volt önártó szándék?"
+],
+"req": [
+"Paracetamolszint a bevétel után ≥ 4 órával",
+"ALT, INR, kreatinin, vénás vérgáz",
+"EKG és szükség szerint más gyógyszerszintek"
+],
+"rule": [
+"Ne add haza, amíg: a szint nincs a kezelési vonal alatt, és az ALT nem normális",
+"Ismeretlen időpont, elhúzódó bevétel vagy > 8 óra toxikus adaggal → indíts acetilciszteint, ne várj a szintre",
+"A tünetmentesség az első 24 órában semmit sem jelent. Pszichiátriai vizsgálat mindig"
+],
+"card": "126"
+},
+{
+"id": "n25",
+"t": "Fokozódó lábfájdalom gipszben vagy ütés után",
+"looks": "A töréssel járó várható fájdalom",
+"is": "Compartment szindróma",
+"ask": [
+"Fájdalomcsillapító ellenére erősödik?",
+"Fáj az ujjak mozgatásakor?",
+"Bizsergés vagy zsibbadás?",
+"Zúzódás, szoros kötés vagy antikoaguláns?"
+],
+"req": [
+"Nyisd fel a gipszet és minden kötést a bőrig",
+"Passzív nyújtásra fájdalom, feszülés, érzés. Ismétlés 30-60 percenként",
+"Rekesznyomás-mérés kétség esetén vagy eszméletlen betegnél",
+"CK, kálium, kreatinin"
+],
+"rule": [
+"Ne add haza, amíg: a fájdalom nem uralt, és a passzív nyújtás nem fájdalmatlan",
+"A tapintható pulzus nem zárja ki",
+"Klinikai diagnózis → fasciotomia 6 órán belül, ne várj vizsgálatokra"
+],
+"card": "152"
+}
+]

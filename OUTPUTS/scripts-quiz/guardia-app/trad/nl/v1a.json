@@ -1,0 +1,1928 @@
+[
+{
+"id": "001",
+"sp": "cardio",
+"t": "Eerste 10 minuten van pijn op de borst",
+"s": "Vóór je de oorzaak kent: sluit uit wat dodelijk is",
+"sev": "max",
+"k": [
+[
+"10 min",
+"om het eerste ECG te lezen"
+],
+[
+"5 killers",
+"infarct, aorta, LE, pneumothorax, slokdarm"
+],
+[
+"HEART ≤ 3",
+"laag risico bij negatief troponine"
+]
+],
+"ask": [
+"12-afleidingen-ECG in < 10 min; V7-V9 en V3R-V4R toevoegen bij onderwandinfarct of twijfel",
+"Hoogsensitieve troponine op 0 en 1-3 uur",
+"X-thorax, RR aan beide armen",
+"Bloedbeeld, creatinine, elektrolyten, glucose",
+"Echo aan bed bij instabiliteit"
+],
+"pearl": "Eén normaal ECG sluit niets uit: herhaal elke 15-30 min zolang de pijn aanhoudt.",
+"steps": [
+{
+"h": "Monitor en infuus",
+"d": [
+"Zuurstof alleen bij SpO₂ < 90%"
+],
+"n": "Defibrillator naast het bed."
+},
+{
+"h": "ACS waarschijnlijk, dissectie onwaarschijnlijk",
+"d": [
+"Acetylsalicylzuur · 162-325 mg kauwen"
+],
+"n": "Alleen overslaan bij echte allergie of ernstige bloeding."
+},
+{
+"h": "Ischemische pijn, RR syst. ≥ 100",
+"d": [
+"Nitroglycerine · 0,4 mg sublinguaal"
+],
+"n": "Elke 5 min, max 3 doses."
+},
+{
+"h": "Pijn houdt aan",
+"d": [
+"Morfine · 2-4 mg langzaam i.v."
+],
+"n": "Herhalen elke 5-15 min. Kan de opname van orale P2Y12-remmers vertragen."
+},
+{
+"h": "ST-elevatie?",
+"d": [],
+"n": "Naar STEMI-protocol; niet wachten op troponine."
+}
+],
+"warn": [
+"Nitraten bij rechterventrikelinfarct, of na sildenafil of vardenafil < 24 uur, tadalafil < 48 uur: ernstige hypotensie",
+"Antistolling bij scheurende pijn naar de rug voordat dissectie is uitgesloten",
+"Verlichting door nitroglycerine of antacida sluit ACS niet uit",
+"Ontslag na één vroeg troponine"
+],
+"call": [
+"ST-elevatie, shock of refractaire pijn → nu cardioloog en hartkatheterisatie",
+"Verdenking dissectie → CT-angiografie en chirurg"
+],
+"out": [
+"Tweede ECG vergeleken met het eerste",
+"Serieel troponine bepaald",
+"HEART-score vastgelegd",
+"Vitale functies en pijn opnieuw beoordeeld"
+],
+"kw": [
+"pijn op de borst",
+"angina pectoris",
+"druk op de borst",
+"troponine",
+"HEART-score",
+"ACS"
+],
+"ref": "AHA/ACC 2021 Chest Pain, ESC 2023 ACS",
+"ecg": [
+[
+"ST-elevatie",
+"stemi"
+],
+[
+"ST-depressie",
+"stdep"
+],
+[
+"Normaal: herhalen",
+"normal"
+]
+]
+},
+{
+"id": "002",
+"sp": "cardio",
+"t": "STEMI",
+"s": "Persisterende ST-elevatie met ischemische klachten",
+"sev": "max",
+"k": [
+[
+"≤ 90 min",
+"eerste contact tot PCI"
+],
+[
+"≤ 120 min",
+"bij overplaatsing voor PCI"
+],
+[
+"< 30 min",
+"tot trombolyse als PCI te laat komt"
+]
+],
+"ask": [
+"12-afleidingen-ECG; V4R, V7-V9 bij onderwandinfarct",
+"Troponine: wacht er niet op",
+"Bloedbeeld, creatinine, stolling",
+"Contra-indicaties trombolyse, tijdstip van begin"
+],
+"pearl": "Posterior infarct: alleen ST-depressie in V1-V3. Maak V7-V9.",
+"steps": [
+{
+"h": "Nu plaatjesremmer",
+"d": [
+"Acetylsalicylzuur · 162-325 mg kauwen"
+],
+"n": "Daarna 75-100 mg per dag."
+},
+{
+"h": "PCI tijdig beschikbaar",
+"d": [
+"Ticagrelor · 180 mg oraal, of prasugrel · 60 mg oraal",
+"Heparine · 70-100 IE/kg i.v. bolus"
+],
+"n": "Of clopidogrel 600 mg oraal. Geen prasugrel na CVA of TIA."
+},
+{
+"h": "PCI > 120 min en begin < 12 uur: trombolyse",
+"d": [
+"Tenecteplase · i.v. bolus in 5 s"
+],
+"n": "< 60 kg 30 mg · 60-69 kg 35 mg · 70-79 kg 40 mg · 80-89 kg 45 mg · ≥ 90 kg 50 mg. Halve dosis vanaf 75 jaar. Of streptokinase 1,5 miljoen IE i.v. in 30-60 min."
+},
+{
+"h": "Bij trombolyse",
+"d": [
+"Clopidogrel · 300 mg oraal",
+"Enoxaparine · 30 mg i.v., dan 1 mg/kg s.c. elke 12 uur"
+],
+"n": "Eerste 2 s.c. doses max 100 mg. Leeftijd ≥ 75: clopidogrel 75 mg, geen enoxaparine i.v., 0,75 mg/kg s.c. (eerste 2 max 75 mg). Klaring < 30: s.c. dosis elke 24 uur."
+},
+{
+"h": "Statine",
+"d": [
+"Atorvastatine · 80 mg oraal"
+]
+}
+],
+"warn": [
+"Reperfusie uitstellen voor troponine",
+"Nitraten bij rechterventrikelinfarct of RR syst. < 90",
+"Trombolyse bij actieve bloeding, mogelijke dissectie, elke eerdere intracraniële bloeding, of herseninfarct < 3 maanden (ESC: 6)",
+"Bètablokker i.v. bij hartfalen of shock"
+],
+"call": [
+"Elk STEMI → hartkatheterisatie",
+"Na trombolyse → overplaatsen; ST-daling < 50% na 60-90 min → rescue-PCI"
+],
+"out": [
+"ECG 60-90 min na trombolyse",
+"Tijden vastgelegd",
+"Defibrillatiepads geplakt",
+"Controle op bloeding"
+],
+"kw": [
+"hartaanval",
+"myocardinfarct",
+"ST-elevatie",
+"trombolyse",
+"PCI"
+],
+"ref": "ACC/AHA 2025 ACS, ESC 2023 ACS",
+"ecg": [
+[
+"ST-elevatie",
+"stemi"
+],
+[
+"Posterior: V1-V3",
+"stdep"
+]
+]
+},
+{
+"id": "003",
+"sp": "cardio",
+"t": "NSTEMI en instabiele angina pectoris",
+"s": "Ischemische pijn zonder persisterende ST-elevatie",
+"sev": "high",
+"k": [
+[
+"< 2 uur",
+"angiografie bij zeer hoog risico"
+],
+[
+"< 24 uur",
+"angiografie bij hoog risico"
+],
+[
+"0 en 1-3 uur",
+"serieel hs-troponine"
+]
+],
+"ask": [
+"12-afleidingen-ECG, herhalen bij pijn",
+"Hoogsensitieve troponine op 0 en 1-3 uur",
+"Creatinine, bloedbeeld, K⁺, glucose",
+"Echo: wandbeweging en LV-functie"
+],
+"pearl": "ST-depressie in ≥ 6 afleidingen plus ST-elevatie in aVR wijst op hoofdstam- of meertakslijden.",
+"steps": [
+{
+"h": "Acetylsalicylzuur",
+"d": [
+"Acetylsalicylzuur · 162-325 mg kauwen"
+],
+"n": "Daarna 75-100 mg per dag."
+},
+{
+"h": "Antistolling: kies er één",
+"d": [
+"Enoxaparine · 1 mg/kg s.c. elke 12 uur",
+"Fondaparinux · 2,5 mg s.c. per dag",
+"Heparine · 60 IE/kg i.v. (max 4000), dan 12 IE/kg/h (max 1000/h)"
+],
+"n": "Klaring < 30: enoxaparine elke 24 uur; geen fondaparinux onder 20 (ESC) of 30 (bijsluiter VS)."
+},
+{
+"h": "Tweede plaatjesremmer",
+"d": [
+"Ticagrelor · 180 mg oraal, of clopidogrel · 300-600 mg oraal"
+],
+"n": "Tijdstip met cardioloog afstemmen bij vroege angiografie. Prasugrel pas als de anatomie bekend is."
+},
+{
+"h": "Aanhoudende pijn",
+"d": [
+"Nitroglycerine · 10 mcg/min i.v."
+],
+"n": "50 mg in 250 ml glucose 5% (200 mcg/ml): 3 ml/h. Ophogen met 5-10 mcg/min elke 5 min, max 200 mcg/min; RR syst. ≥ 100 houden."
+},
+{
+"h": "Geen hartfalen, shock of blok",
+"d": [
+"Metoprololtartraat · 25 mg oraal",
+"Atorvastatine · 80 mg oraal"
+]
+}
+],
+"warn": [
+"Twee antistollingsmiddelen, of wisselen tussen heparine en enoxaparine",
+"Trombolyse zonder ST-elevatie: gecontra-indiceerd",
+"Sepsis, LE, anemie of tachyaritmie achter het troponine missen"
+],
+"call": [
+"Refractaire pijn, shock, acuut hartfalen, VT/VF → angiografie < 2 uur",
+"Dynamische ST-verandering of bevestigd NSTEMI → cardioloog, < 24 uur"
+],
+"out": [
+"Pijnvrij",
+"ECG herhaald zonder pijn",
+"Dosis aan nierfunctie getoetst",
+"Bloedingsrisico vastgelegd"
+],
+"kw": [
+"NSTEMI",
+"instabiele angina pectoris",
+"ST-depressie",
+"troponine",
+"ACS"
+],
+"ref": "ACC/AHA 2025 ACS, ESC 2023 ACS",
+"ecg": [
+[
+"ST-depressie",
+"stdep"
+]
+]
+},
+{
+"id": "004",
+"sp": "cardio",
+"t": "Rechterventrikelinfarct",
+"s": "Onderwand-STEMI met hypotensie en schone longen",
+"sev": "max",
+"k": [
+[
+"V4R",
+"ST-elevatie ≥ 1 mm"
+],
+[
+"Schone longen",
+"met gestuwde halsvenen"
+],
+[
+"Geen nitraten",
+"preload-afhankelijk"
+]
+],
+"ask": [
+"Rechtszijdig ECG (V3R-V4R) bij elk onderwand-STEMI",
+"Echo aan bed: gedilateerd, hypokinetisch RV; sluit tamponade uit",
+"Troponine, K⁺, Mg²⁺, creatinine, lactaat"
+],
+"pearl": "ST-elevatie in III groter dan in II wijst op de rechter coronairarterie en RV-betrokkenheid.",
+"steps": [
+{
+"h": "Reperfusie: dit is de behandeling",
+"d": [
+"Acetylsalicylzuur · 162-325 mg kauwen"
+],
+"n": "Primaire PCI, of trombolyse als PCI > 120 min duurt. Zelfde middelen als bij STEMI."
+},
+{
+"h": "Hypotensief, niet gestuwd",
+"d": [
+"NaCl 0,9% · 250 ml i.v. in 10 min"
+],
+"n": "Een- of tweemaal herhalen, alleen als de RR verbetert. Stop bij stijgende CVD of dilatatie van het RV."
+},
+{
+"h": "Nog steeds hypotensief",
+"d": [
+"Noradrenaline · 0,05-0,1 mcg/kg/min i.v."
+],
+"n": "8 mg in 250 ml glucose 5% (32 mcg/ml). Titreren tot MAP ≥ 65."
+},
+{
+"h": "Lage output houdt aan",
+"d": [
+"Dobutamine · 2,5 mcg/kg/min i.v."
+],
+"n": "250 mg in 250 ml glucose 5% (1 mg/ml). Tot 10-20 mcg/kg/min."
+},
+{
+"h": "Bradycardie",
+"d": [
+"Atropine · 1 mg i.v."
+],
+"n": "Elke 3-5 min, max 3 mg. Geen respons → pacen, liefst met AV-synchronie."
+}
+],
+"warn": [
+"Nitroglycerine, morfine of diuretica kunnen collaps geven",
+"Liters zout: een overrekt RV drukt het LV dicht",
+"Bètablokker bij hypotensie of AV-blok",
+"Hoge PEEP: verhoogt RV-afterload"
+],
+"call": [
+"Allen → nu hartkatheterisatie",
+"Shock ondanks één vasoactief middel → IC en centrum met mechanische ondersteuning"
+],
+"out": [
+"V4R gemaakt",
+"RR na elke bolus",
+"Ritme: AV-blok of AF?",
+"Urineproductie en lactaat"
+],
+"kw": [
+"onderwandinfarct",
+"RV-infarct",
+"hypotensie",
+"V4R",
+"gestuwde halsvenen"
+],
+"ref": "ACC/AHA 2025 ACS, ESC 2023 ACS",
+"ecg": [
+[
+"Inferieure ST-elevatie",
+"stemi"
+],
+[
+"Vaak met AV-blok",
+"avb3"
+]
+]
+},
+{
+"id": "005",
+"sp": "cardio",
+"t": "Acute aortadissectie",
+"s": "Acute hevige borst- of rugpijn, pols- of bloeddrukverschil",
+"sev": "max",
+"k": [
+[
+"HF < 60",
+"eerste doel"
+],
+[
+"RR syst. 100-120",
+"tweede doel"
+],
+[
+"Type A",
+"nu opereren"
+]
+],
+"ask": [
+"CT-angiografie van de hele aorta, zo mogelijk ECG-gated",
+"RR aan beide armen, pulsaties, neurologisch onderzoek",
+"Echo aan bed: pericardvocht, aorta-insufficiëntie, flap",
+"ECG, troponine, creatinine, lactaat, kruisproef"
+],
+"pearl": "Eerst bètablokker, dan vaatverwijder. Andersom verhoogt de schuifspanning op de aorta.",
+"steps": [
+{
+"h": "Behandel de pijn",
+"d": [
+"Fentanyl · 50-100 mcg langzaam i.v."
+],
+"n": "Herhalen elke 5-10 min. Of morfine 2-4 mg i.v."
+},
+{
+"h": "Eerst de hartfrequentie omlaag",
+"d": [
+"Esmolol · 500 mcg/kg i.v. in 1 min, dan 50 mcg/kg/min",
+"of Labetalol · 20 mg i.v. in 2 min"
+],
+"n": "Esmolol 10 mg/ml, tot 200-300 mcg/kg/min. Labetalol: 40-80 mg elke 10 min, max 300 mg. Geen van beide: metoprolol 5 mg i.v. in 2 min, max 3 doses."
+},
+{
+"h": "HF < 60 maar RR syst. > 120",
+"d": [
+"Nicardipine · 5 mg/h i.v."
+],
+"n": "25 mg in 250 ml (0,1 mg/ml). Ophogen met 2,5 mg/h elke 5-15 min, max 15 mg/h. Alternatief: nitroprusside 0,25-0,5 mcg/kg/min."
+},
+{
+"h": "Hypotensief?",
+"d": [
+"Gebalanceerd kristalloïd · 250-500 ml i.v.",
+"Bloed bij ruptuur"
+],
+"n": "Tamponade, ruptuur, insufficiëntie: operatie kan niet wachten."
+}
+],
+"warn": [
+"Plaatjesremmers, heparine of trombolyse bij een vermeend infarct",
+"Vaatverwijder zonder frequentiecontrole",
+"Een normale X-thorax sluit het niet uit",
+"Alleen de arm met de laagste druk meten"
+],
+"call": [
+"Type A → direct cardiothoracaal chirurg, zonder uitstel overplaatsen",
+"Type B met ischemie, ruptuur of refractaire pijn → vaatchirurg"
+],
+"out": [
+"HF en RR syst. op streefwaarde aan de arm met de hoogste druk",
+"Pijn onder controle",
+"Pulsaties en neurologie opnieuw beoordeeld",
+"Bloed gekruist"
+],
+"kw": [
+"scheurende pijn",
+"rugpijn",
+"polsverschil",
+"aorta",
+"type A",
+"verbreed mediastinum"
+],
+"ref": "ACC/AHA 2022 Aortic Disease, ESC 2024 Aortic Diseases"
+},
+{
+"id": "006",
+"sp": "cardio",
+"t": "Atriumfibrilleren met snelle ventrikelrespons",
+"s": "Onregelmatig smal QRS, ventrikelfrequentie > 110",
+"sev": "high",
+"k": [
+[
+"< 110/min",
+"eerste streeffrequentie"
+],
+[
+"≥ 200 J",
+"gesynchroniseerd bij instabiliteit"
+],
+[
+"24-48 uur",
+"stolselrisico vóór cardioversie"
+]
+],
+"ask": [
+"12-afleidingen-ECG: QRS-breedte, pre-excitatie",
+"K⁺, Mg²⁺, creatinine, bloedbeeld, TSH",
+"Troponine bij verdenking ischemie",
+"Echo: LVEF vóór diltiazem"
+],
+"pearl": "Waarom is het snel? Behandel eerst sepsis, bloeding, LE of hypoxie.",
+"steps": [
+{
+"h": "Instabiel?",
+"d": [
+"Gesynchroniseerde cardioversie · ≥ 200 J bifasisch"
+],
+"n": "Shock, ischemie, longoedeem. Sedeer."
+},
+{
+"h": "Stabiel, geen hartfalen",
+"d": [
+"Diltiazem · 0,25 mg/kg i.v. in 2 min",
+"of Metoprolol · 5 mg i.v. in 2 min"
+],
+"n": "Diltiazem: 0,35 mg/kg na 15 min. Metoprolol: elke 5 min, max 3 doses."
+},
+{
+"h": "Hartfalen of lage LVEF",
+"d": [
+"Digoxine · 0,25-0,5 mg i.v. in 5 min",
+"of Amiodaron · 150 mg i.v. in 10 min"
+],
+"n": "Amiodaron in 100 ml glucose 5%; kan converteren. Digoxine: dan 0,25 mg elke 6 uur, max 1,5 mg/24 uur; minder bij ouderen of nierfalen."
+},
+{
+"h": "Corrigeer elektrolyten",
+"d": [
+"K⁺ naar ≥ 4 mEq/L",
+"Magnesiumsulfaat · 2 g i.v. in 15-20 min"
+],
+"n": "In 100 ml NaCl 0,9%. Streef Mg²⁺ ≥ 2 mg/dL (0,8 mmol/L)."
+},
+{
+"h": "Antistolling op geleide van score",
+"d": [
+"Apixaban · 5 mg oraal elke 12 uur",
+"of Enoxaparine · 1 mg/kg s.c. elke 12 uur"
+],
+"n": "Volgens CHA₂DS₂-VASc. Apixaban 2,5 mg bij 2 van: leeftijd ≥ 80, ≤ 60 kg, creatinine ≥ 1,5 mg/dL (133 micromol/L). Enoxaparine eenmaal daags bij klaring < 30."
+}
+],
+"warn": [
+"Breed onregelmatig QRS = WPW: geen AV-knoopblokkers, geen amiodaron",
+"Diltiazem of verapamil bij lage LVEF",
+"Bètablokker i.v. plus calciumantagonist i.v.: asystolie",
+"Late cardioversie (> 24-48 uur) zonder antistolling of TEE"
+],
+"call": [
+"Instabiel, pre-excitatie of niet onder controle → cardioloog"
+],
+"out": [
+"Rustfrequentie < 110",
+"RR stabiel",
+"Besluit antistolling genomen",
+"Uitlokkende factor behandeld"
+],
+"kw": [
+"AF",
+"hartkloppingen",
+"onregelmatige pols",
+"snelle ventrikelrespons",
+"snelle hartslag"
+],
+"ref": "ACC/AHA/ACCP/HRS 2023 AF, ESC 2024 AF, AHA 2025",
+"ecg": [
+[
+"AF",
+"af"
+],
+[
+"Breed onregelmatig: WPW",
+"wpw"
+]
+]
+},
+{
+"id": "007",
+"sp": "cardio",
+"t": "Atriumfibrilleren met pre-excitatie (WPW)",
+"s": "Snel, onregelmatig, breed QRS met wisselende vorm",
+"sev": "max",
+"k": [
+[
+"> 200/min",
+"typische frequentie"
+],
+[
+"≥ 200 J",
+"gesynchroniseerd bij instabiliteit"
+],
+[
+"Geen AV-blokkers",
+"ze kunnen VF uitlokken"
+]
+],
+"ask": [
+"12-afleidingen-ECG: onregelmatige RR, QRS wisselt per slag",
+"Oud ECG: korte PR en deltagolf",
+"K⁺, Mg²⁺, creatinine",
+"ECG na conversie"
+],
+"pearl": "Snel + breed + onregelmatig = AF met pre-excitatie tot het tegendeel bewezen is. Bij twijfel cardioverteren.",
+"steps": [
+{
+"h": "Defibrillatiepads plakken",
+"d": [],
+"n": "Kan binnen seconden VF worden."
+},
+{
+"h": "Instabiel, of enige twijfel",
+"d": [
+"Gesynchroniseerde cardioversie · ≥ 200 J bifasisch"
+],
+"n": "Bij VF of als het apparaat niet kan synchroniseren: ongesynchroniseerde schok."
+},
+{
+"h": "Sedeer indien bij bewustzijn",
+"d": [
+"Etomidaat · 0,1-0,15 mg/kg i.v.",
+"of Midazolam · 1-2 mg i.v."
+],
+"n": "Stel de elektrische schok niet uit bij shock."
+},
+{
+"h": "Stabiel: kies er één",
+"d": [
+"Procaïnamide · 20-50 mg/min i.v., max 17 mg/kg",
+"of Ibutilide · 1 mg i.v. in 10 min"
+],
+"n": "Procaïnamide 1 g in 100 ml NaCl 0,9% (10 mg/ml): 2-5 ml/min. Stop bij hypotensie of QRS-verbreding > 50%. Ibutilide < 60 kg: 0,01 mg/kg. Geen van beide beschikbaar → elektrische cardioversie."
+}
+],
+"warn": [
+"Adenosine, verapamil, diltiazem, bètablokkers en digoxine kunnen VF geven",
+"Ook amiodaron i.v. is hier gecontra-indiceerd",
+"Voor VT aanzien en verapamil geven",
+"Ibutilide of procaïnamide bij lang QT of lage K⁺/Mg²⁺"
+],
+"call": [
+"Allen → cardioloog of elektrofysioloog: ablatie van de accessoire bundel",
+"VF of mislukte cardioversie → reanimatieteam en IC"
+],
+"out": [
+"ECG in sinusritme: deltagolf?",
+"QTc en QRS na medicatie",
+"≥ 4 uur bewaken na ibutilide",
+"Uitgelegd: AV-knoopblokkers vermijden"
+],
+"kw": [
+"Wolff-Parkinson-White",
+"deltagolf",
+"accessoire bundel",
+"breed onregelmatig",
+"hartkloppingen"
+],
+"ref": "ACC/AHA/ACCP/HRS 2023 AF, AHA 2025",
+"ecg": [
+[
+"AF met pre-excitatie",
+"wpw"
+]
+]
+},
+{
+"id": "008",
+"sp": "cardio",
+"t": "Atriumflutter",
+"s": "Regelmatige tachycardie rond 150 met zaagtandgolven",
+"sev": "high",
+"k": [
+[
+"150/min",
+"denk aan 2:1-flutter"
+],
+[
+"200 J",
+"gesynchroniseerde cardioversie"
+],
+[
+"Zelfde als AF",
+"CVA-preventie"
+]
+],
+"ask": [
+"12-afleidingen-ECG: II, III, aVF en V1",
+"K⁺, Mg²⁺, creatinine, TSH",
+"Echo: LVEF",
+"LE, sepsis, COPD, ischemie?"
+],
+"pearl": "Een vaste frequentie van 150 is flutter tot het tegendeel bewezen is. Adenosine maakt die zichtbaar maar beëindigt hem niet.",
+"steps": [
+{
+"h": "Instabiel?",
+"d": [
+"Gesynchroniseerde cardioversie · 200 J bifasisch"
+],
+"n": "Verhogen als het mislukt."
+},
+{
+"h": "Stabiel, geen hartfalen: vertragen",
+"d": [
+"Diltiazem · 0,25 mg/kg i.v. in 2 min",
+"of Metoprolol · 5 mg i.v. in 2 min"
+],
+"n": "Diltiazem: 0,35 mg/kg na 15 min. Metoprolol: elke 5 min, max 3 doses."
+},
+{
+"h": "Hartfalen of lage LVEF",
+"d": [
+"Amiodaron · 150 mg i.v. in 10 min"
+],
+"n": "In 100 ml glucose 5%. Kan converteren: check stolselrisico."
+},
+{
+"h": "Ritmecontrole, stolselrisico uitgesloten",
+"d": [
+"Gesynchroniseerde cardioversie",
+"of Ibutilide · 1 mg i.v. in 10 min"
+],
+"n": "< 60 kg: 0,01 mg/kg. Eenmaal herhalen na 10 min. Eerst K⁺ en Mg²⁺ corrigeren; niet bij lang QTc of lage LVEF."
+},
+{
+"h": "Antistolling als bij AF",
+"d": [
+"Apixaban · 5 mg oraal elke 12 uur",
+"of Enoxaparine · 1 mg/kg s.c. elke 12 uur"
+],
+"n": "Volgens CHA₂DS₂-VASc; ≥ 4 weken doorgaan na cardioversie."
+}
+],
+"warn": [
+"2:1-flutter sinustachycardie noemen",
+"Alleen flecaïnide of propafenon: 1:1-geleiding met frequenties > 200",
+"Cardioverteren na 24-48 uur zonder antistolling of TEE",
+"Diltiazem bij lage LVEF"
+],
+"call": [
+"Instabiliteit of 1:1-geleiding → cardioverteren, cardioloog",
+"Eerste episode → elektrofysioloog"
+],
+"out": [
+"ECG herhaald",
+"Frequentie < 110 in rust",
+"Besluit antistolling genomen",
+"QTc ≥ 4 uur bewaakt na ibutilide"
+],
+"kw": [
+"flutter",
+"zaagtand",
+"frequentie 150",
+"hartkloppingen",
+"2:1-blok"
+],
+"ref": "ACC/AHA/ACCP/HRS 2023 AF, AHA 2025",
+"ecg": [
+[
+"Flutter",
+"flutter"
+]
+]
+},
+{
+"id": "009",
+"sp": "cardio",
+"t": "Supraventriculaire tachycardie (smal, regelmatig)",
+"s": "Regelmatig smal QRS, meestal 150-220/min",
+"sev": "high",
+"k": [
+[
+"15 s",
+"persen, dan benen omhoog"
+],
+[
+"6 → 12 → 12 mg",
+"adenosinereeks"
+],
+[
+"100 J",
+"gesynchroniseerd bij instabiliteit"
+]
+],
+"ask": [
+"12-afleidingen-ECG voor en na conversie",
+"Lange ritmestrook tijdens adenosine",
+"K⁺ en Mg²⁺ bij recidief",
+"Troponine alleen bij ischemische pijn of risicofactoren"
+],
+"pearl": "ST-depressie is gewoon bij SVT: beoordeel ischemie na conversie.",
+"steps": [
+{
+"h": "Instabiel?",
+"d": [
+"Gesynchroniseerde cardioversie · 100 J bifasisch"
+],
+"n": "Adenosine mag tijdens de voorbereiding."
+},
+{
+"h": "Gemodificeerde valsalva",
+"d": [],
+"n": "Halfzittend 15 s blazen op 40 mmHg, dan plat met benen 45° omhoog gedurende 15 s. Eenmaal herhalen."
+},
+{
+"h": "Adenosine",
+"d": [
+"Adenosine · 6 mg snel i.v.",
+"dan 12 mg, dan 12 mg"
+],
+"n": "Grote proximale vene, naspoelen met 20 ml fys. zout. 1-2 min tussen doses. Begin met 3 mg bij centrale lijn, harttransplantatie, dipyridamol of carbamazepine."
+},
+{
+"h": "Mislukt of recidief",
+"d": [
+"Verapamil · 5 mg i.v. in 2 min",
+"of Diltiazem · 0,25 mg/kg i.v. in 2 min",
+"of Metoprolol · 5 mg i.v. in 2 min"
+],
+"n": "Verapamil: in 3 min bij ouderen; 5-10 mg na 15-30 min, max 20 mg."
+},
+{
+"h": "Nog steeds SVT",
+"d": [
+"Gesynchroniseerde cardioversie · 100 J bifasisch"
+],
+"n": "Met procedurele sedatie."
+}
+],
+"warn": [
+"Verapamil of diltiazem bij breed QRS, hypotensie of lage LVEF",
+"Adenosine bij actief astma of onregelmatig breed QRS",
+"Adenosine langzaam in de hand spuiten",
+"Sinustachycardie SVT noemen: zoek sepsis, bloeding, LE"
+],
+"call": [
+"Pre-excitatie, syncope of refractaire SVT → cardioloog"
+],
+"out": [
+"ECG in sinusritme: deltagolf?",
+"Klachtenvrij, RR normaal",
+"Gemodificeerde valsalva aangeleerd",
+"Verwijzing elektrofysioloog bij recidief"
+],
+"kw": [
+"SVT",
+"AVNRT",
+"hartkloppingen",
+"adenosine",
+"valsalva",
+"PSVT"
+],
+"ref": "ACC/AHA/HRS 2015 SVT, ESC 2019 SVT, AHA 2025",
+"ecg": [
+[
+"SVT",
+"svt"
+],
+[
+"Na conversie",
+"normal"
+]
+]
+},
+{
+"id": "010",
+"sp": "cardio",
+"t": "Stabiele monomorfe ventrikeltachycardie",
+"s": "Regelmatig QRS ≥ 120 ms, met pols en bloeddruk",
+"sev": "max",
+"k": [
+[
+"≥ 120 ms",
+"regelmatig breed QRS"
+],
+[
+"100 J",
+"gesynchroniseerde cardioversie"
+],
+[
+"Ga uit van VT",
+"tot het tegendeel bewezen is"
+]
+],
+"ask": [
+"12-afleidingen-ECG, vergelijken met oud",
+"K⁺, Mg²⁺, creatinine, troponine",
+"Digoxine, antiaritmica, tricyclische middelen?",
+"Echo: LVEF en litteken"
+],
+"pearl": "Oud infarct plus brede regelmatige tachycardie is VT, ook als de patiënt praat.",
+"steps": [
+{
+"h": "Pads geplakt. Instabiel?",
+"d": [
+"Gesynchroniseerde cardioversie · 100 J bifasisch"
+],
+"n": "Dan verhogen. Geen pols → defibrilleren."
+},
+{
+"h": "Stabiel: kies één middel",
+"d": [
+"Procaïnamide · 20-50 mg/min i.v., max 17 mg/kg",
+"of Amiodaron · 150 mg i.v. in 10 min"
+],
+"n": "Procaïnamide 1 g in 100 ml NaCl 0,9%; stop bij hypotensie of QRS-verbreding > 50%; niet bij hartfalen of lang QT. Amiodaron in 100 ml glucose 5%; eventueel herhalen."
+},
+{
+"h": "Na amiodaron",
+"d": [
+"Amiodaron · 1 mg/min i.v. gedurende 6 uur, dan 0,5 mg/min gedurende 18 uur"
+],
+"n": "900 mg in 500 ml glucose 5% (1,8 mg/ml): 33 ml/h, dan 17 ml/h. Max 2,2 g/24 uur."
+},
+{
+"h": "Alternatief",
+"d": [
+"Lidocaïne · 1-1,5 mg/kg i.v."
+],
+"n": "0,5-0,75 mg/kg herhalen elke 5-10 min, max 3 mg/kg."
+},
+{
+"h": "Eén middel faalt",
+"d": [
+"Sedatie + gesynchroniseerde cardioversie · 100 J"
+],
+"n": "Geen tweede antiaritmicum."
+},
+{
+"h": "Corrigeren",
+"d": [
+"K⁺ naar 4,5-5 mEq/L",
+"Magnesiumsulfaat · 2 g i.v. in 15 min"
+]
+}
+],
+"warn": [
+"Verapamil of diltiazem bij breed QRS: collaps",
+"SVT aannemen omdat de patiënt stabiel is",
+"Meerdere antiaritmica samen",
+"Hyperkaliëmie of tricyclische intoxicatie missen"
+],
+"call": [
+"Elke VT → cardioloog en bewaakt bed",
+"≥ 3 in 24 uur → IC, elektrische storm"
+],
+"out": [
+"ECG in sinusritme",
+"K⁺ en Mg²⁺ opnieuw bepaald",
+"Ischemie beoordeeld",
+"ICD uitgelezen"
+],
+"kw": [
+"VT",
+"breed QRS",
+"hartkloppingen",
+"breedcomplextachycardie"
+],
+"ref": "AHA 2025, ESC 2022 Ventricular Arrhythmias",
+"ecg": [
+[
+"Monomorfe VT",
+"vt"
+]
+]
+},
+{
+"id": "011",
+"sp": "cardio",
+"t": "Torsade de pointes",
+"s": "Polymorfe VT met lang QT",
+"sev": "max",
+"k": [
+[
+"QTc > 500 ms",
+"hoog risico"
+],
+[
+"2 g i.v.",
+"magnesium, ook bij normale waarde"
+],
+[
+"K⁺ 4,5-5",
+"mEq/L streefwaarde"
+]
+],
+"ask": [
+"12-afleidingen-ECG in sinusritme: QTc",
+"K⁺, Mg²⁺, Ca²⁺, creatinine",
+"Medicatielijst: antipsychotica, macroliden, chinolonen, methadon, antiaritmica, ondansetron",
+"Troponine"
+],
+"pearl": "Polymorfe VT met normaal QT is meestal ischemie: die patiënt heeft hartkatheterisatie nodig, niet alleen magnesium.",
+"steps": [
+{
+"h": "Geen pols of aanhoudend instabiel",
+"d": [
+"Ongesynchroniseerde schok · 120-200 J bifasisch"
+],
+"n": "Dosis van het apparaat of maximum. Geen pols → reanimatie."
+},
+{
+"h": "Magnesium voor iedereen",
+"d": [
+"Magnesiumsulfaat · 2 g i.v. in 10-15 min"
+],
+"n": "In 100 ml glucose 5%; bij circulatiestilstand als bolus. Eventueel eenmaal herhalen. Dan 0,5-1 g/h; minder bij nierfalen."
+},
+{
+"h": "Kalium",
+"d": [
+"Kaliumchloride · 10-20 mEq/h i.v."
+],
+"n": "Verdunnen tot ≤ 40 mEq/L via perifere vene. Boven 10 mEq/h alleen met continu ECG. Streef 4,5-5 mEq/L."
+},
+{
+"h": "Recidief met bradycardie of pauzes",
+"d": [
+"Overdrive pacing · 90-110/min",
+"of Isoprenaline · 2-10 mcg/min i.v."
+],
+"n": "Isoprenaline 1 mg in 250 ml glucose 5% (4 mcg/ml): 30-150 ml/h. Niet bij congenitaal lang QT of ischemie."
+},
+{
+"h": "Stop elk QT-verlengend middel",
+"d": [],
+"n": "Ook ondansetron en haloperidol."
+}
+],
+"warn": [
+"Amiodaron, procaïnamide of sotalol: verlengen QT verder",
+"Wachten op de magnesiumuitslag",
+"Synchronisatiestand: het apparaat ontlaadt mogelijk niet",
+"Ondansetron geven tegen misselijkheid"
+],
+"call": [
+"Allen → IC of CCU",
+"Recidief, of congenitaal lang QT → cardioloog, pacen"
+],
+"out": [
+"QTc om de paar uur tot < 500 ms",
+"K⁺ en Mg²⁺ na 2-4 uur",
+"Reflexen en ademhaling onder magnesium",
+"Veroorzakend middel vastgelegd"
+],
+"kw": [
+"lang QT",
+"polymorfe VT",
+"syncope",
+"magnesium",
+"draaiend QRS"
+],
+"ref": "AHA 2025, ESC 2022 Ventricular Arrhythmias",
+"ecg": [
+[
+"Torsade",
+"torsades"
+]
+]
+},
+{
+"id": "012",
+"sp": "cardio",
+"t": "Symptomatische bradycardie",
+"s": "Frequentie < 50 met hypotensie, shock, syncope of ischemie",
+"sev": "max",
+"k": [
+[
+"< 50/min",
+"plus slechte perfusie"
+],
+[
+"1 mg",
+"atropine i.v."
+],
+[
+"3 mg",
+"maximale totaaldosis atropine"
+]
+],
+"ask": [
+"12-afleidingen-ECG: welk ritme, welk blok?",
+"Nu K⁺ en bloedgas",
+"Creatinine, glucose, troponine, digoxinespiegel",
+"Middelen: bètablokker, calciumantagonist, digoxine, clonidine"
+],
+"pearl": "Bradycardie plus breed QRS plus nierfalen is hyperkaliëmie: geef calcium vóór de labuitslag.",
+"steps": [
+{
+"h": "Luchtweg, zuurstof bij SpO₂ < 90%, pads geplakt",
+"d": []
+},
+{
+"h": "Eerste middel",
+"d": [
+"Atropine · 1 mg i.v. bolus"
+],
+"n": "Elke 3-5 min, max 3 mg."
+},
+{
+"h": "Geen respons: pacen",
+"d": [
+"Transcutaan pacen · 60-80/min"
+],
+"n": "mA ophogen tot capture, dan 5-10 mA extra. Bevestig met femoralispols of plethcurve."
+},
+{
+"h": "Analgesie tijdens pacen",
+"d": [
+"Fentanyl · 25-50 mcg i.v.",
+"Midazolam · 1-2 mg i.v."
+],
+"n": "Alleen als de RR het toelaat."
+},
+{
+"h": "Of intussen continu infuus",
+"d": [
+"Adrenaline · 2-10 mcg/min i.v.",
+"of Dopamine · 5-20 mcg/kg/min i.v."
+],
+"n": "Adrenaline 4 mg in 250 ml glucose 5% (16 mcg/ml): 7,5-37,5 ml/h. Dopamine 400 mg in 250 ml (1,6 mg/ml): 70 kg = 13-53 ml/h."
+},
+{
+"h": "Behandel de oorzaak",
+"d": [
+"Hyperkaliëmie: calciumgluconaat 10% · 30 ml i.v. in 5-10 min",
+"Bètablokkerintoxicatie: glucagon · 5-10 mg i.v. in 5 min"
+]
+}
+],
+"warn": [
+"Atropine < 0,5 mg kan het hart verder vertragen",
+"Elektrische spikes zonder pols zijn geen capture",
+"Atropine bij harttransplantatie: zinloos, kan blok geven",
+"Pacen uitstellen bij shock en atropine blijven herhalen"
+],
+"call": [
+"Geen respons op atropine, of Mobitz II / totaal blok → cardioloog, transveneus pacen"
+],
+"out": [
+"Pols klopt met monitor",
+"RR en bewustzijn verbeterd",
+"K⁺-uitslag gezien",
+"Veroorzakend middel gestopt"
+],
+"kw": [
+"trage hartslag",
+"bradycardie",
+"syncope",
+"pacen",
+"atropine"
+],
+"ref": "AHA 2025, ACC/AHA/HRS 2018 Bradycardia",
+"ecg": [
+[
+"Sinusbradycardie",
+"brady"
+],
+[
+"Totaal blok",
+"avb3"
+]
+]
+},
+{
+"id": "013",
+"sp": "cardio",
+"t": "Totaal AV-blok",
+"s": "P-toppen en QRS onafhankelijk van elkaar",
+"sev": "max",
+"k": [
+[
+"20-40/min",
+"breed escaperitme"
+],
+[
+"40-60/min",
+"smal escaperitme"
+],
+[
+"Defibrillatiepads geplakt",
+"ook indien stabiel"
+]
+],
+"ask": [
+"12-afleidingen-ECG: breedte escape-QRS, ischemie",
+"K⁺, Mg²⁺, creatinine, digoxinespiegel",
+"Troponine",
+"Echo; Lyme-serologie bij blootstelling",
+"AV-knoopblokkerende middelen"
+],
+"pearl": "Een breed escaperitme is onbetrouwbaar en reageert zelden op atropine: bereid eerst pacen voor.",
+"steps": [
+{
+"h": "Pads geplakt, capture testen",
+"d": [],
+"n": "Noteer de drempel, dan stand-by indien stabiel."
+},
+{
+"h": "Instabiel, smal QRS",
+"d": [
+"Atropine · 1 mg i.v. bolus"
+],
+"n": "Elke 3-5 min, max 3 mg. Wacht er niet op bij breed QRS."
+},
+{
+"h": "Instabiel, breed QRS of geen respons",
+"d": [
+"Transcutaan pacen · 60-80/min"
+],
+"n": "Capturedrempel + 5-10 mA. Analgesie: fentanyl 25-50 mcg i.v."
+},
+{
+"h": "Overbrugging",
+"d": [
+"Adrenaline · 2-10 mcg/min i.v.",
+"of Isoprenaline · 2-10 mcg/min i.v."
+],
+"n": "Adrenaline 4 mg in 250 ml glucose 5% (16 mcg/ml): 7,5-37,5 ml/h. Isoprenaline 1 mg in 250 ml (4 mcg/ml): 30-150 ml/h; niet bij ischemie."
+},
+{
+"h": "Reversibele oorzaak",
+"d": [
+"Hyperkaliëmie: calciumgluconaat 10% · 30 ml i.v. in 5-10 min",
+"Onderwandinfarct: reperfusie"
+]
+},
+{
+"h": "Definitief",
+"d": [
+"Transveneus pacen, dan permanent indien irreversibel"
+]
+}
+],
+"warn": [
+"Lidocaïne of amiodaron bij een ventriculair escaperitme: asystolie",
+"Vertrouwen op een stabiele RR bij een breed escaperitme",
+"Vervoer of beeldvorming zonder bewaking",
+"Voorwandinfarct met blok: uitgebreide necrose, hoge sterfte"
+],
+"call": [
+"Elk totaal blok → cardioloog, bewaakt bed",
+"Instabiliteit of breed QRS → nu transveneus pacen"
+],
+"out": [
+"Mechanische capture bevestigd",
+"RR en bewustzijn",
+"AV-knoopblokkers gestopt",
+"Pads en pacer gaan mee met de patiënt"
+],
+"kw": [
+"derdegraads blok",
+"hartblok",
+"Adams-Stokes",
+"syncope",
+"bradycardie"
+],
+"ref": "ACC/AHA/HRS 2018 Bradycardia, ESC 2021 Pacing, AHA 2025",
+"ecg": [
+[
+"Totaal AV-blok",
+"avb3"
+]
+]
+},
+{
+"id": "014",
+"sp": "cardio",
+"t": "Acuut longoedeem",
+"s": "Plotse dyspneu, crepitaties, RR syst. meestal hoog",
+"sev": "max",
+"k": [
+[
+"Vroeg NIV",
+"minder intubaties"
+],
+[
+"RR syst. > 110",
+"nitraten zijn het belangrijkste middel"
+],
+[
+"100-150 ml/h",
+"urine in de eerste 6 uur"
+]
+],
+"ask": [
+"12-afleidingen-ECG: ischemie, aritmie",
+"Longecho (B-lijnen) en echo hart",
+"BNP of NT-proBNP, troponine, K⁺, creatinine",
+"Bloedgas bij uitputting of sufheid",
+"X-thorax"
+],
+"pearl": "RR syst. > 160: het probleem is afterload, niet volume. Vaatverwijder vóór hoge doses diureticum.",
+"steps": [
+{
+"h": "Rechtop, zuurstof bij SpO₂ < 90%",
+"d": [
+"CPAP · 5-10 cmH₂O",
+"of BiPAP · IPAP 10-15 / EPAP 5"
+],
+"n": "Bij ademfrequentie > 25 of SpO₂ < 90%."
+},
+{
+"h": "RR syst. > 110: vaatverwijding",
+"d": [
+"Nitroglycerine · 0,4 mg sublinguaal elke 5 min",
+"dan 10-20 mcg/min i.v."
+],
+"n": "50 mg in 250 ml glucose 5% (200 mcg/ml): 3-6 ml/h. Verdubbelen elke 5 min, max 200 mcg/min."
+},
+{
+"h": "Diureticum",
+"d": [
+"Furosemide · 40 mg i.v."
+],
+"n": "Gebruikt het al: 1-2 maal de orale dagdosis i.v. Verdubbelen na 2-6 uur bij urine-Na⁺ < 50-70 mEq/L of urine < 100-150 ml/h."
+},
+{
+"h": "RR syst. < 90",
+"d": [
+"Noradrenaline · 0,05-0,1 mcg/kg/min i.v."
+],
+"n": "8 mg in 250 ml glucose 5% (32 mcg/ml). Ga naar cardiogene shock."
+},
+{
+"h": "Oorzaak",
+"d": [],
+"n": "ACS, AF, klepfalen, hypertensie, gemiste dialyse."
+}
+],
+"warn": [
+"Routinematig morfine: meer intubaties en sterfte",
+"NIV bij braken, coma of shock",
+"Nitraten bij ernstige aortastenose of recent sildenafil",
+"Nieuwe bètablokker in de acute fase"
+],
+"call": [
+"Uitputting, pH < 7,25 of falen van NIV na 1 uur → IC, intubatie",
+"ACS of acuut klepfalen → nu cardioloog"
+],
+"out": [
+"Ademfrequentie en SpO₂ na 30-60 min",
+"Urine elk uur",
+"K⁺ en creatinine na 6 uur",
+"RR onder nitraten"
+],
+"kw": [
+"hartfalen",
+"kortademigheid",
+"crepitaties",
+"orthopneu",
+"flash-longoedeem"
+],
+"ref": "ESC 2021 Heart Failure, AHA/ACC/HFSA 2022"
+},
+{
+"id": "015",
+"sp": "cardio",
+"t": "Hypertensief spoedgeval",
+"s": "RR > 180/120 met acute orgaanschade",
+"sev": "max",
+"k": [
+[
+"20-25%",
+"max MAP-daling in het eerste uur"
+],
+[
+"160/100",
+"streefwaarde na 2-6 uur"
+],
+[
+"Orgaanschade",
+"bepaalt het, niet het getal"
+]
+],
+"ask": [
+"Fundoscopie, neurologisch onderzoek, RR aan beide armen",
+"ECG, troponine, X-thorax",
+"Creatinine, K⁺, urineonderzoek, bloedbeeld met uitstrijk",
+"CT hersenen bij neurologische verschijnselen",
+"Zwangerschapstest"
+],
+"pearl": "Het orgaan bepaalt de streefwaarde.",
+"steps": [
+{
+"h": "Bewaakt bed, arterielijn",
+"d": []
+},
+{
+"h": "Eerstekeus continu infuus",
+"d": [
+"Nicardipine · 5 mg/h i.v."
+],
+"n": "25 mg in 250 ml (0,1 mg/ml): 50 ml/h. Ophogen met 2,5 mg/h elke 5-15 min, max 15 mg/h."
+},
+{
+"h": "Of bolussen",
+"d": [
+"Labetalol · 20 mg i.v. in 2 min",
+"of Urapidil · 12,5-25 mg langzaam i.v."
+],
+"n": "Labetalol 40-80 mg elke 10 min, max 300 mg. Urapidil: dan 5-40 mg/h."
+},
+{
+"h": "Longoedeem of ACS",
+"d": [
+"Nitroglycerine · 10-20 mcg/min i.v."
+],
+"n": "50 mg in 250 ml glucose 5%. Max 200 mcg/min."
+},
+{
+"h": "Niets beschikbaar",
+"d": [
+"Nitroprusside · 0,25-0,5 mcg/kg/min i.v."
+],
+"n": "50 mg in 250 ml glucose 5% (200 mcg/ml), tegen licht beschermd. Gebruikelijk max 2; 10 mcg/kg/min gedurende ≤ 10 min."
+},
+{
+"h": "Andere streefwaarden",
+"d": [
+"Dissectie: eerst bètablokker, dan RR syst. < 120 binnen 20 min",
+"Ernstige pre-eclampsie: < 160/110"
+],
+"n": "Hersenbloeding: RR syst. 130-150. Herseninfarct: alleen behandelen bij > 220/120, of > 185/110 vóór trombolyse."
+}
+],
+"warn": [
+"RR in het eerste uur normaliseren: CVA, infarct, nierfalen",
+"Nifedipine sublinguaal: onvoorspelbare collaps",
+"Labetalol bij astma, blok of acuut hartfalen",
+"Alleen bètablokker bij cocaïne of feochromocytoom"
+],
+"call": [
+"Allen → IC of MCU",
+"Dissectie, bloeding of eclampsie → nu bijbehorende specialist"
+],
+"out": [
+"RR elke 5-15 min",
+"Neurologisch onderzoek herhaald",
+"Urineproductie",
+"Orale medicatie gestart vóór afbouwen"
+],
+"kw": [
+"hypertensieve crisis",
+"encefalopathie",
+"hoge bloeddruk",
+"papiloedeem",
+"maligne hypertensie"
+],
+"ref": "AHA/ACC 2025 High Blood Pressure, ESC 2024 Hypertension"
+},
+{
+"id": "016",
+"sp": "cardio",
+"t": "Ernstig verhoogde bloeddruk zonder orgaanschade",
+"s": "> 180/120, geen acute klachten van orgaanschade",
+"sev": "mod",
+"k": [
+[
+"Geen i.v. middelen",
+"die schaden hier"
+],
+[
+"30 min",
+"rust, dan opnieuw meten"
+],
+[
+"1-7 dagen",
+"poliklinische controle"
+]
+],
+"ask": [
+"RR zittend herhalen, juiste manchet, beide armen",
+"Gericht onderzoek: neurologie, hart, longen, fundi",
+"ECG, creatinine, K⁺, urineonderzoek als controle onzeker is",
+"Gemiste doses, NSAID's, decongestiva, stimulantia, pijn, volle blaas"
+],
+"pearl": "Behandel de patiënt, niet het getal. De meest voorkomende oorzaak is gemiste medicatie.",
+"steps": [
+{
+"h": "Sluit orgaanschade uit",
+"d": [],
+"n": "Pijn op de borst, dyspneu, neurologische uitval, visusverlies, acute nierschade. Eén aanwezig → hypertensief spoedgeval."
+},
+{
+"h": "Rustige kamer, behandel pijn en angst",
+"d": [],
+"n": "Opnieuw meten na 30 min."
+},
+{
+"h": "Medicatie gestopt?",
+"d": [
+"Herstart de gebruikelijke orale medicatie"
+],
+"n": "Onttrekking van clonidine of bètablokker: hetzelfde middel herstarten."
+},
+{
+"h": "Onbehandeld of niet onder controle",
+"d": [
+"Amlodipine · 5-10 mg oraal per dag",
+"of Losartan · 50 mg oraal per dag"
+],
+"n": "Meestal één langwerkend oraal middel of een combinatie. Losartan: niet bij zwangerschap of hyperkaliëmie; K⁺ en creatinine na 1-2 weken."
+},
+{
+"h": "Ontslag",
+"d": [],
+"n": "Een normale RR is niet nodig om naar huis te gaan. Thuis tweemaal daags meten."
+}
+],
+"warn": [
+"Nifedipine of captopril sublinguaal om het getal snel te verlagen",
+"Labetalol of hydralazine i.v. zonder orgaanschade",
+"De patiënt vasthouden tot de RR normaal is",
+"Zwangerschap of postpartum missen: ≥ 160/110 is spoed"
+],
+"call": [
+"Elke orgaanschade → hypertensief spoedgeval, bewaakt bed",
+"Zwanger of < 6 weken postpartum met ≥ 160/110 → nu gynaecoloog"
+],
+"out": [
+"Geen alarmsymptomen",
+"Recept meegegeven",
+"Afspraak binnen 1-7 dagen",
+"Alarmsignalen uitgelegd"
+],
+"kw": [
+"hypertensieve urgentie",
+"hoge bloeddruk",
+"asymptomatische hypertensie",
+"hoofdpijn"
+],
+"ref": "AHA/ACC 2025 High Blood Pressure, ESC 2024 Hypertension"
+},
+{
+"id": "017",
+"sp": "cardio",
+"t": "Acute pericarditis",
+"s": "Pleuritische pijn, minder bij voorover zitten",
+"sev": "mod",
+"k": [
+[
+"2 van 4",
+"pijn, wrijven, ECG, vocht"
+],
+[
+"3 maanden",
+"colchicine"
+],
+[
+"> 38 °C",
+"hoogrisicoteken: opnemen"
+]
+],
+"ask": [
+"ECG: diffuse ST-elevatie, PR-depressie",
+"Troponine: myocarditis indien verhoogd",
+"Echo: pericardvocht",
+"CRP, bloedbeeld, creatinine",
+"X-thorax"
+],
+"pearl": "ST-elevatie met reciproke depressie buiten aVR en V1 is een infarct, geen pericarditis.",
+"steps": [
+{
+"h": "Sluit infarct, dissectie en tamponade uit",
+"d": []
+},
+{
+"h": "Ontstekingsremmer: kies er één",
+"d": [
+"Ibuprofen · 600 mg oraal elke 8 uur",
+"of Acetylsalicylzuur · 750-1000 mg oraal elke 8 uur"
+],
+"n": "1-2 weken tot pijnvrij en CRP normaal, dan afbouwen in 2-4 weken. Na infarct: acetylsalicylzuur."
+},
+{
+"h": "Voeg colchicine toe",
+"d": [
+"Colchicine · 0,5 mg oraal elke 12 uur"
+],
+"n": "< 70 kg: 0,5 mg per dag. Gedurende 3 maanden. Verlagen of vermijden bij nierfalen; niet met claritromycine."
+},
+{
+"h": "Bescherm de maag",
+"d": [
+"Omeprazol · 20 mg oraal per dag"
+]
+},
+{
+"h": "NSAID gecontra-indiceerd of zonder effect",
+"d": [
+"Prednison · 0,2-0,5 mg/kg oraal per dag"
+],
+"n": "Alleen na uitsluiten van infectie; langzaam afbouwen."
+},
+{
+"h": "Rust",
+"d": [],
+"n": "Niet sporten tot klachten, CRP en ECG normaal zijn."
+}
+],
+"warn": [
+"Steroïden als eerste: meer recidieven",
+"Trombolyse bij diffuse ST-elevatie",
+"Stoppen op de eerste pijnvrije dag",
+"NSAID bij nierfalen, antistolling of ulcus pepticum"
+],
+"call": [
+"Koorts > 38 °C, pericardvocht > 20 mm, subacuut begin, immuunsuppressie, trauma of antistolling → opnemen",
+"Hypotensie of gestuwde halsvenen → tamponade, drainage"
+],
+"out": [
+"Echo gemaakt",
+"Troponine negatief",
+"CRP-controle over 1 week",
+"Terug bij kortademigheid of flauwvallen"
+],
+"kw": [
+"pleuritische pijn op de borst",
+"pericardwrijven",
+"diffuse ST-elevatie",
+"PR-depressie"
+],
+"ref": "ESC 2015 and 2025 Pericardial Diseases",
+"ecg": [
+[
+"Diffuse ST-elevatie",
+"stemi"
+]
+]
+},
+{
+"id": "018",
+"sp": "cardio",
+"t": "Harttamponade",
+"s": "Shock, gestuwde halsvenen, pericardvocht",
+"sev": "max",
+"k": [
+[
+"> 10 mmHg",
+"pulsus paradoxus"
+],
+[
+"20-50 ml",
+"draineren kan de RR herstellen"
+],
+[
+"Draineren",
+"de enige behandeling"
+]
+],
+"ask": [
+"Echo aan bed: pericardvocht, diastolische RV-collaps, gedilateerde VCI",
+"ECG: lage voltages, alternans",
+"X-thorax",
+"Bloedbeeld, stolling, kruisproef, creatinine",
+"Oorzaak: maligniteit, dissectie, trauma, uremie, antistolling"
+],
+"pearl": "De snelheid telt, niet de grootte: snel ontstane 150 ml kan dodelijk zijn.",
+"steps": [
+{
+"h": "Houd preload en hartfrequentie op peil",
+"d": [
+"NaCl 0,9% · 250-500 ml i.v. in 10-15 min"
+],
+"n": "Alleen bij hypotensie. Zuurstof, comfortabele houding."
+},
+{
+"h": "Nu draineren",
+"d": [
+"Lidocaïne 1% · 5-10 ml s.c.",
+"Echogeleide pericardiocentese"
+],
+"n": "Grootste vochtlaag: apicaal of subxifoïdaal, naald 30-45° richting linkerschouder. Pigtailkatheter achterlaten."
+},
+{
+"h": "Overbrugging tijdens voorbereiding",
+"d": [
+"Noradrenaline · 0,05-0,1 mcg/kg/min i.v."
+],
+"n": "8 mg in 250 ml glucose 5% (32 mcg/ml). Beperkt effect."
+},
+{
+"h": "Trauma of dissectie",
+"d": [
+"Operatie"
+],
+"n": "Naald alleen als redmiddel bij dreigende stilstand: net genoeg verwijderen tot er weer pols is."
+},
+{
+"h": "Vocht",
+"d": [],
+"n": "Celtelling, kweek, cytologie, eiwit, LDH, ADA/tbc."
+}
+],
+"warn": [
+"Intubatie en positieve druk vóór drainage: circulatiestilstand",
+"Diuretica of nitraten voor de gestuwde halsvenen",
+"Wachten op de volledige trias van hypotensie, gestuwde halsvenen en zachte harttonen",
+"> 1 L ineens draineren: decompressiesyndroom"
+],
+"call": [
+"Allen → cardioloog en IC",
+"Trauma, dissectie of purulent vocht → nu cardiothoracaal chirurg"
+],
+"out": [
+"RR en halsvenen verbeterd",
+"Echo na drainage",
+"X-thorax: pneumothorax?",
+"Drainproductie elk uur"
+],
+"kw": [
+"pericardvocht",
+"trias van Beck",
+"pulsus paradoxus",
+"shock",
+"elektrische alternans"
+],
+"ref": "ESC 2015 and 2025 Pericardial Diseases"
+},
+{
+"id": "019",
+"sp": "cardio",
+"t": "Syncope",
+"s": "Kort bewustzijnsverlies met volledig herstel",
+"sev": "mod",
+"k": [
+[
+"ECG",
+"verplicht bij elke patiënt"
+],
+[
+"Bij inspanning",
+"of liggend = cardiaal"
+],
+[
+"3 min",
+"RR-meting staand"
+]
+],
+"ask": [
+"12-afleidingen-ECG: blok, lang QT, Brugada, deltagolf, LVH, ischemie",
+"RR liggend, dan staand na 1 en 3 min",
+"Glucose, hemoglobine; zwangerschapstest",
+"Troponine of D-dimeer alleen bij verdenking",
+"Echo bij souffle of bekende hartziekte"
+],
+"pearl": "Anamnese en ECG stellen de diagnose. Routinematig CT hersenen zonder trauma of uitval voegt niets toe.",
+"steps": [
+{
+"h": "Was het echt syncope?",
+"d": [],
+"n": "Langdurige verwardheid of laterale tongbeet → insult."
+},
+{
+"h": "Zoek wat dodelijk is",
+"d": [],
+"n": "Aritmie, ACS, LE, dissectie, aortastenose, GI-bloeding, EUG, subarachnoïdale bloeding."
+},
+{
+"h": "Hoog risico: opnemen en bewaken",
+"d": [],
+"n": "Bij inspanning of liggend, vooraf palpitaties, geen prodromen, hartfalen, afwijkend ECG, RR syst. < 90, plotse dood in de familie < 40 jaar."
+},
+{
+"h": "Orthostatisch, gedehydreerd",
+"d": [
+"Gebalanceerd kristalloïd · 500-1000 ml i.v. in 30-60 min"
+],
+"n": "Herzie diuretica, alfablokkers, nitraten."
+},
+{
+"h": "Reflexsyncope en laag risico",
+"d": [],
+"n": "Uitleg; hydratie, uitlokkers vermijden, bij begin benen kruisen en spieren aanspannen. Ontslag."
+}
+],
+"warn": [
+"Ontslag zonder ECG",
+"Vasovagaal noemen bij een oudere met letsel en zonder prodromen",
+"GI-bloeding missen: vraag naar melaena, doe rectaal toucher",
+"Korte schokken zijn gewoon bij syncope en geen epilepsie"
+],
+"call": [
+"Inspanningssyncope, hoogrisico-ECG of structurele hartziekte → cardioloog, bewaakt bed",
+"Pacemaker of ICD → device uitlezen"
+],
+"out": [
+"ECG beoordeeld en afgetekend",
+"Orthostatische RR vastgelegd",
+"Canadian Syncope Risk Score genoteerd",
+"Rijadvies gegeven"
+],
+"kw": [
+"flauwvallen",
+"wegraking",
+"collaps",
+"orthostatische hypotensie",
+"vasovagaal"
+],
+"ref": "ESC 2018 Syncope, ACC/AHA/HRS 2017 Syncope",
+"ecg": [
+[
+"AV-blok",
+"avb3"
+],
+[
+"Pre-excitatie",
+"wpw"
+],
+[
+"Bradycardie",
+"brady"
+]
+]
+},
+{
+"id": "020",
+"sp": "cardio",
+"t": "Probleem met pacemaker of ICD",
+"s": "Syncope, bradycardie of schokken met een device",
+"sev": "high",
+"k": [
+[
+"≥ 3 in 24 uur",
+"elektrische storm"
+],
+[
+"Magneet op ICD",
+"stopt schokken, niet pacing"
+],
+[
+"≥ 8 cm",
+"pads uit de buurt van de generator"
+]
+],
+"ask": [
+"12-afleidingen-ECG: spikes, capture, sensing",
+"Device uitlezen en patiëntenpasje",
+"K⁺, Mg²⁺, troponine, medicijnspiegels",
+"X-thorax: leads",
+"Inspecteer de pocket"
+],
+"pearl": "Magneet op pacemaker = pacing met vaste frequentie. Magneet op ICD = geen schokken, pacing onveranderd.",
+"steps": [
+{
+"h": "Geen pacing of capture, instabiel",
+"d": [
+"Atropine · 1 mg i.v.",
+"Transcutaan pacen · 60-80/min"
+],
+"n": "Corrigeer K⁺ en acidose. Of adrenaline 2-10 mcg/min i.v.: 4 mg in 250 ml (16 mcg/ml), 7,5-37,5 ml/h."
+},
+{
+"h": "Pauzes door oversensing",
+"d": [
+"Magneet op de pacemaker"
+],
+"n": "Dwingt pacing met vaste frequentie af."
+},
+{
+"h": "ICD-schokken zonder VT/VF",
+"d": [
+"Magneet op de ICD",
+"Midazolam · 1-2 mg i.v."
+],
+"n": "AF, SVT of leadbreuk. Eerst defibrillatiepads."
+},
+{
+"h": "ICD-schokken bij echte VT/VF",
+"d": [
+"Amiodaron · 150 mg i.v. in 10 min",
+"Propranolol · 40 mg oraal elke 6 uur",
+"Magnesiumsulfaat · 2 g i.v. in 15 min"
+],
+"n": "Amiodaron in 100 ml glucose 5%, dan 1 mg/min gedurende 6 uur. Geen bètablokker bij shock. Sedeer; corrigeer K⁺."
+},
+{
+"h": "Pacemakertachycardie",
+"d": [
+"Magneet"
+],
+"n": "Beëindigt een endless loop."
+}
+],
+"warn": [
+"Externe defibrillatie onthouden",
+"Magneet bij echte VT zonder externe defibrillator",
+"Een gezwollen pocket aanprikken",
+"Amiodaron als de storm torsade is: gebruik magnesium en pacing"
+],
+"call": [
+"≥ 2 schokken, syncope of falende pacing → nu cardioloog",
+"Pocketinfectie of koorts → bloedkweken, deviceteam"
+],
+"out": [
+"Device uitgelezen",
+"Magneet verwijderd, therapieën weer aan",
+"Elektrolyten gecorrigeerd",
+"Eén schok en verder goed: controle binnen 24-48 uur"
+],
+"kw": [
+"ICD-schok",
+"devicestoring",
+"elektrische storm",
+"magneet",
+"geen capture"
+],
+"ref": "ESC 2021 Pacing, ESC 2022 Ventricular Arrhythmias, AHA 2025",
+"ecg": [
+[
+"Geen pacing",
+"brady"
+],
+[
+"VT",
+"vt"
+]
+]
+}
+]

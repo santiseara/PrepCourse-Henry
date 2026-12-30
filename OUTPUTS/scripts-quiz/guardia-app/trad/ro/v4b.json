@@ -1,0 +1,2110 @@
+[
+{
+"id": "158",
+"sp": "cirugia",
+"t": "Abdomen acut: e chirurgical?",
+"s": "Durere abdominală severă < 7 zile: decizi operație sau nu",
+"sev": "high",
+"k": [
+[
+"Întâi durerea",
+"apoi vărsăturile: chirurgical"
+],
+[
+"EKG",
+"la orice durere epigastrică ≥ 40"
+],
+[
+"hCG",
+"la orice femeie fertilă"
+]
+],
+"ask": [
+"EKG, hCG, glicemie, lactat",
+"Hemogramă, creatinină, probe hepatice, lipază, urină",
+"Ecografie la pat: aortă, lichid liber, colecist",
+"CT cu contrast i.v. dacă > 65 sau ai dubii"
+],
+"pearl": "Vârstnic: abdomenul suplu și leucocitele normale nu exclud catastrofa. Fă CT.",
+"steps": [
+{
+"h": "Chirurgical acum",
+"d": [],
+"n": "Rigiditate, șoc cu durere, aer liber, masă pulsatilă, durere disproporționată, hernie ireductibilă, torsiune."
+},
+{
+"h": "Resuscitează",
+"d": [
+"Ringer lactat · 500 ml i.v. în 15 min, repetă după răspuns"
+],
+"n": "Nimic per os. Sondă nazogastrică dacă varsă sau e balonat."
+},
+{
+"h": "Tratează durerea acum",
+"d": [
+"Morfină · 0,05-0,1 mg/kg i.v. lent",
+"Ondansetron · 4 mg i.v. în 2-5 min"
+],
+"n": "Nu ascunde diagnosticul."
+},
+{
+"h": "Peritonită sau sepsis",
+"d": [
+"Piperacilină-tazobactam · 4,5 g i.v. în 100 ml ser fiziologic în 30 min la 6 h"
+],
+"n": "Sau ceftriaxonă 2 g i.v. la 24 h plus metronidazol 500 mg i.v. la 8 h. În 1 h dacă e în șoc."
+},
+{
+"h": "Nu e chirurgical, dar e periculos",
+"d": [],
+"n": "Infarct inferior, cetoacidoză, pneumonie bazală, pancreatită, criză suprarenaliană, zoster."
+},
+{
+"h": "Neclar și stabil",
+"d": [],
+"n": "Supraveghează, reexaminare la 6-12 h de același medic."
+}
+],
+"warn": [
+"Diagnostic de gastroenterită fără diaree",
+"Constipația ca diagnostic la vârstnic",
+"Să nu examinezi zonele inghinale, testiculele și cicatricile",
+"Să aștepți creatinina pentru CT la suspiciune de ischemie sau anevrism"
+],
+"call": [
+"Rigiditate, aer liber, șoc sau lactat ≥ 4 mmol/l → chirurg acum",
+"Fără chirurg sau CT și cu semne de alarmă → transferă azi"
+],
+"out": [
+"Durere reexaminată după analgezie",
+"Orificiile herniare verificate",
+"Revine în 12-24 h dacă pleacă fără diagnostic"
+],
+"kw": [
+"durere de burtă",
+"peritonită",
+"apărare musculară",
+"Blumberg",
+"abdomen chirurgical"
+],
+"ref": "WSES, ACEP, SSC 2021"
+},
+{
+"id": "159",
+"sp": "cirugia",
+"t": "Apendicită",
+"s": "Durere periombilicală care se mută în fosa iliacă dreaptă",
+"sev": "high",
+"k": [
+[
+"Alvarado ≥ 7",
+"probabilă"
+],
+[
+"< 24 h",
+"operație dacă e necomplicată"
+],
+[
+"Apendicolit",
+"doar cu antibiotic eșuează mai des"
+]
+],
+"ask": [
+"Scor Alvarado sau AIR",
+"Hemogramă, CRP, urină, hCG",
+"Întâi ecografie la tineri sau gravide",
+"CT dacă ai dubii, > 40 de ani sau suspiciune de abces"
+],
+"pearl": "În sarcină și la vârstnici durerea poate fi în altă parte, iar leucocitele pot înșela.",
+"steps": [
+{
+"h": "Pregătește",
+"d": [
+"Ringer lactat · 500-1000 ml i.v. în 1 h",
+"Morfină · 0,05-0,1 mg/kg i.v. lent",
+"Ondansetron · 4 mg i.v. în 2-5 min"
+],
+"n": "Nimic per os."
+},
+{
+"h": "Antibiotic la diagnostic",
+"d": [
+"Ceftriaxonă · 2 g i.v. în 100 ml ser fiziologic în 30 min la 24 h",
+"Metronidazol · 500 mg i.v. în 30 min la 8 h"
+],
+"n": "Alergie severă la betalactamine: ciprofloxacină 400 mg i.v. în 60 min la 12 h plus metronidazol."
+},
+{
+"h": "Necomplicată",
+"d": [],
+"n": "Apendicectomie laparoscopică în 24 h. Fără antibiotic după."
+},
+{
+"h": "Perforată sau septică",
+"d": [
+"Piperacilină-tazobactam · 4,5 g i.v. în 100 ml ser fiziologic în 30 min la 6 h"
+],
+"n": "Operație acum. 3-5 zile după controlul sursei."
+},
+{
+"h": "Abces, stabil",
+"d": [],
+"n": "Drenaj percutanat plus antibiotic; momentul îl decide chirurgul."
+},
+{
+"h": "Selectat: fără apendicolit, preferă fără operație",
+"d": [
+"Apoi Amoxicilină-acid clavulanic · 875/125 mg p.o. la 12 h"
+],
+"n": "După 1-3 zile i.v., în total 7-10 zile. Circa 30-40% ajung la operație în anii următori."
+}
+],
+"warn": [
+"Să o excluzi pe leucocite normale",
+"Să pui piuria pe infecție urinară: ureter iritat",
+"Durerea cedează brusc: perforație",
+"Externarea durerii precoce fără control în 12-24 h"
+],
+"call": [
+"Confirmată sau Alvarado ≥ 7 → chirurg",
+"Peritonită difuză sau sepsis → sala de operație acum"
+],
+"out": [
+"hCG notat",
+"Ora antibioticului notată",
+"Ultima masă notată"
+],
+"kw": [
+"durere în dreapta jos",
+"McBurney",
+"Rovsing",
+"apendice"
+],
+"ref": "WSES Jerusalem 2020, CODA 2020"
+},
+{
+"id": "160",
+"sp": "cirugia",
+"t": "Colică biliară și colecistită acută",
+"s": "Durere în hipocondrul drept după masă",
+"sev": "high",
+"k": [
+[
+"< 6 h",
+"colică; mai mult: colecistită"
+],
+[
+"Murphy",
+"cel mai bine cu sonda ecografului"
+],
+[
+"< 72 h",
+"colecistectomie, ideal"
+]
+],
+"ask": [
+"Ecografie: calculi, perete > 4 mm, lichid, coledoc",
+"Hemogramă, CRP, bilirubină, probe hepatice, lipază",
+"EKG dacă are vârsta ≥ 40",
+"hCG"
+],
+"pearl": "Icterul nu ține de colecistita simplă: caută calcul coledocian sau angiocolită.",
+"steps": [
+{
+"h": "Durere: întâi AINS",
+"d": [
+"Ketorolac · 15-30 mg i.v. în 1 min",
+"sau Diclofenac · 75 mg i.m.",
+"La nevoie: Morfină · 0,05-0,1 mg/kg i.v. lent"
+],
+"n": "Evită AINS în insuficiență renală, ulcer sau anticoagulare."
+},
+{
+"h": "Vărsături",
+"d": [
+"Ondansetron · 4 mg i.v. în 2-5 min"
+]
+},
+{
+"h": "Colică: fără durere, analize normale, fără febră",
+"d": [],
+"n": "Externare, regim fără grăsimi, operație programată în câteva săptămâni."
+},
+{
+"h": "Colecistită: febră, Murphy sau CRP",
+"d": [
+"Ceftriaxonă · 2 g i.v. în 100 ml ser fiziologic în 30 min la 24 h",
+"Metronidazol · 500 mg i.v. în 30 min la 8 h"
+],
+"n": "Nimic per os, lichide. Metronidazol mai ales dacă e severă sau are anastomoză bilio-digestivă."
+},
+{
+"h": "Sepsis sau nosocomială",
+"d": [
+"Piperacilină-tazobactam · 4,5 g i.v. în 100 ml ser fiziologic în 30 min la 6 h"
+]
+},
+{
+"h": "Controlul sursei",
+"d": [],
+"n": "Colecistectomie laparoscopică precoce, ≤ 72 h și până la 7-10 zile. Prea grav: drenaj percutanat. Oprește antibioticul ≤ 24 h după operație."
+}
+],
+"warn": [
+"Durere epigastrică etichetată biliară fără EKG",
+"Diabetic sau vârstnic: gangrenă cu durere puțină",
+"Externare cu febră sau durere > 6 h",
+"Pancreatită ratată: cere mereu lipaza"
+],
+"call": [
+"Colecistită → chirurg azi",
+"Insuficiență de organ, gaz în perete sau perforație → operație acum și ATI"
+],
+"out": [
+"Fără durere și tolerează lichide",
+"Bilirubină normală",
+"Dată de operație dacă e colică"
+],
+"kw": [
+"pietre la fiere",
+"semnul Murphy",
+"mâncare grasă",
+"colecist"
+],
+"ref": "Tokyo Guidelines 2018, WSES 2020"
+},
+{
+"id": "161",
+"sp": "cirugia",
+"t": "Angiocolită acută",
+"s": "Febră, icter și durere în hipocondrul drept",
+"sev": "max",
+"k": [
+[
+"Charcot",
+"completă la circa 1 din 4"
+],
+[
+"< 24 h",
+"drenează la insuficiență de organ"
+],
+[
+"< 48 h",
+"drenează dacă e moderată"
+]
+],
+"ask": [
+"Hemoculturi ×2 înainte de antibiotic",
+"Bilirubină, FA, GGT, AST, ALT, lipază",
+"INR, trombocite, creatinină, lactat",
+"Ecografie; CT sau colangio-RMN dacă nu explică obstrucția"
+],
+"pearl": "Antibioticul câștigă ore. Tratamentul e drenajul căii biliare.",
+"steps": [
+{
+"h": "Antibiotic în 1 h",
+"d": [
+"Piperacilină-tazobactam · 4,5 g i.v. în 100 ml ser fiziologic în 30 min la 6 h"
+],
+"n": "Ușoară-moderată: ceftriaxonă 2 g i.v. la 24 h plus metronidazol 500 mg i.v. la 8 h."
+},
+{
+"h": "Nosocomială, stent sau germeni rezistenți",
+"d": [
+"Meropenem · 1 g i.v. în 100 ml ser fiziologic în 30 min la 8 h"
+],
+"n": "Adaugă vancomicină după protocolul local dacă e severă."
+},
+{
+"h": "Hipotensiune sau lactat ≥ 4 mmol/l",
+"d": [
+"Ringer lactat · 30 ml/kg i.v. în 3 h",
+"Noradrenalină · 0,05-0,5 mcg/kg/min i.v."
+],
+"n": "TAM ≥ 65 mmHg. Noradrenalină: 8 mg în 250 ml glucoză 5% (32 mcg/ml)."
+},
+{
+"h": "INR prelungit",
+"d": [
+"Vitamina K · 10 mg i.v. în 100 ml ser fiziologic în 30 min"
+],
+"n": "Corectează deficitul prin obstrucție înainte de ERCP."
+},
+{
+"h": "Drenează",
+"d": [],
+"n": "ERCP. Insuficiență de organ: imediat după stabilizare, < 24 h. Moderată: 24-48 h. Fără ERCP: percutanat."
+},
+{
+"h": "După drenaj",
+"d": [],
+"n": "Antibiotic încă 4-7 zile. Colecistectomie în aceeași internare dacă are calculi."
+}
+],
+"warn": [
+"Să aștepți icterul: poate lipsi",
+"Ecografie normală luată drept excludere",
+"Amânarea drenajului pentru că a scăzut febra",
+"Gentamicină la un icteric hipotensiv: insuficiență renală"
+],
+"call": [
+"Șoc, confuzie, creatinină > 2 mg/dl (177 mcmol/l), trombocite < 100.000 → ATI și ERCP acum",
+"Fără ERCP în spital → transferă azi"
+],
+"out": [
+"Culturi recoltate înainte de antibiotic",
+"Lactat repetat la 2 h",
+"Diureză ≥ 0,5 ml/kg/h"
+],
+"kw": [
+"triada Charcot",
+"Reynolds",
+"calcul coledocian",
+"icter",
+"sepsis biliar"
+],
+"ref": "Tokyo Guidelines 2018, ESGE 2019, SSC 2021"
+},
+{
+"id": "162",
+"sp": "cirugia",
+"t": "Ocluzie intestinală",
+"s": "Vărsături, distensie, durere colicativă, fără gaze sau scaun",
+"sev": "high",
+"k": [
+[
+"> 3 cm",
+"diametrul intestinului subțire"
+],
+[
+"≥ 12 cm",
+"cec: risc de perforație"
+],
+[
+"100 ml",
+"contrast hidrosolubil pe sondă"
+]
+],
+"ask": [
+"CT cu contrast i.v.: nivel, cauză, ischemie",
+"Lactat, hemogramă, creatinină, K⁺",
+"Zone inghinale, cicatrici, tușeu rectal",
+"EKG dacă K⁺ e anormal"
+],
+"pearl": "Fără operații în antecedente și fără hernie: nu sunt aderențe. Caută o tumoră.",
+"steps": [
+{
+"h": "Decomprimă",
+"d": [],
+"n": "Nimic per os, sondă nazogastrică în aspirație sau drenaj liber, sondă urinară."
+},
+{
+"h": "Înlocuiește pierderile",
+"d": [
+"Ringer lactat · 1000 ml i.v. în 1 h, apoi după diureză"
+],
+"n": "Mai lent în insuficiența cardiacă. Înlocuiește pierderile de pe sondă."
+},
+{
+"h": "K⁺ < 3,5 mEq/l și urinează",
+"d": [
+"Clorură de potasiu · 20-40 mEq în 1 l ser fiziologic i.v., max. 10 mEq/h"
+],
+"n": "Linie periferică."
+},
+{
+"h": "Durere și greață",
+"d": [
+"Morfină · 0,05-0,1 mg/kg i.v. lent",
+"Ondansetron · 4 mg i.v. în 2-5 min"
+]
+},
+{
+"h": "Aderențe fără ischemie",
+"d": [
+"Contrast hidrosolubil · 100 ml pe sondă nazogastrică"
+],
+"n": "După 2 h de drenaj; clampează 2-4 h. Radiografie la 8-24 h: contrastul în colon prezice rezolvarea. Limită 72 h."
+},
+{
+"h": "Ischemie, perforație sau febră",
+"d": [
+"Piperacilină-tazobactam · 4,5 g i.v. în 100 ml ser fiziologic în 30 min la 6 h"
+],
+"n": "Operație acum. Volvulus sigmoidian fără peritonită: decompresie endoscopică."
+}
+],
+"warn": [
+"Metoclopramid în ocluzia completă: perforație",
+"Bariu p.o.",
+"Opioid și acasă pentru „constipație” la vârstnic",
+"Hernie femurală neexaminată"
+],
+"call": [
+"Durere continuă, iritație peritoneală, lactat în creștere sau ansă închisă → chirurg acum",
+"Ocluzie de colon sau cec ≥ 12 cm → chirurg acum"
+],
+"out": [
+"Poziția și debitul sondei",
+"Diureză ≥ 0,5 ml/kg/h",
+"Lactat și examen la 4-6 h",
+"K⁺ corectat"
+],
+"kw": [
+"ileus",
+"aderențe",
+"hernie",
+"volvulus",
+"burtă umflată"
+],
+"ref": "WSES Bologna 2017"
+},
+{
+"id": "163",
+"sp": "cirugia",
+"t": "Perforație de organ cavitar",
+"s": "Durere violentă bruscă cu abdomen rigid",
+"sev": "max",
+"k": [
+[
+"Brusc",
+"pacientul își amintește minutul"
+],
+[
+"Aer liber",
+"absent la până la 1 din 3 radiografii"
+],
+[
+"Fiecare oră",
+"de întârziere crește mortalitatea"
+]
+],
+"ask": [
+"Radiografie toracică în picioare; CT dacă e negativă sau ai dubii",
+"Lactat, gazometrie, creatinină, probă de compatibilitate",
+"EKG și lipază",
+"AINS, corticoizi, endoscopie recentă?"
+],
+"pearl": "Vârstnicii și cei cu corticoizi perforează în tăcere: durere puțină, fără rigiditate, doar confuzie sau tahicardie.",
+"steps": [
+{
+"h": "Resuscitează",
+"d": [
+"Ringer lactat · 500-1000 ml i.v. în 30 min, până la 30 ml/kg"
+],
+"n": "Nimic per os, sondă nazogastrică, sondă urinară."
+},
+{
+"h": "Antibiotic în 1 h",
+"d": [
+"Piperacilină-tazobactam · 4,5 g i.v. în 100 ml ser fiziologic în 30 min la 6 h"
+],
+"n": "Alternativă: ceftriaxonă 2 g i.v. la 24 h plus metronidazol 500 mg i.v. la 8 h."
+},
+{
+"h": "Suspiciune de ulcer",
+"d": [
+"Pantoprazol · 80 mg i.v. în 100 ml ser fiziologic în 15-30 min",
+"Apoi pantoprazol · 40 mg i.v. la 12 h"
+],
+"n": "Testează ulterior pentru Helicobacter pylori."
+},
+{
+"h": "Durere",
+"d": [
+"Morfină · 0,05-0,1 mg/kg i.v. lent",
+"sau Fentanil · 0,5-1 mcg/kg i.v. dacă e hipotensiv"
+]
+},
+{
+"h": "TAM < 65 mmHg după lichide",
+"d": [
+"Noradrenalină · 0,05-0,5 mcg/kg/min i.v."
+],
+"n": "Noradrenalină: 8 mg în 250 ml glucoză 5% (32 mcg/ml). Nu amâna operația ca să normalizezi cifrele."
+},
+{
+"h": "Închide-l",
+"d": [],
+"n": "Sala de operație imediat ce resuscitarea e pornită, în 6 h; imediat dacă e în șoc."
+}
+],
+"warn": [
+"Radiografie normală folosită ca să o excluzi",
+"Bariu sau endoscopie când o suspectezi",
+"Ketorolac pentru durere: AINS într-un ulcer",
+"Antifungic empiric la toți: doar dacă e critic sau imunosupresat"
+],
+"call": [
+"Orice aer liber sau rigiditate → chirurg acum",
+"Șoc → chirurg, anestezist și ATI împreună"
+],
+"out": [
+"Ora antibioticului notată",
+"Lactat la 2 h",
+"Sânge compatibil disponibil"
+],
+"kw": [
+"ulcer perforat",
+"pneumoperitoneu",
+"abdomen de lemn",
+"aer liber"
+],
+"ref": "WSES 2020 perforated peptic ulcer, SSC 2021"
+},
+{
+"id": "164",
+"sp": "cirugia",
+"t": "Ischemie mezenterică acută",
+"s": "Durere severă cu abdomen suplu, fibrilație atrială sau boală vasculară",
+"sev": "max",
+"k": [
+[
+"Durere >> examen",
+"disproporționată"
+],
+[
+"Angio-CT",
+"acum, chiar și cu insuficiență renală"
+],
+[
+"< 6 h",
+"înainte de necroza intestinală"
+]
+],
+"ask": [
+"Angio-CT, fază arterială și venoasă, fără contrast p.o.",
+"Lactat: normal nu o exclude",
+"Gazometrie, creatinină, INR, probă de compatibilitate",
+"EKG: fibrilație atrială, infarct"
+],
+"pearl": "O durere atât de severă încât morfina nu o controlează, la un aritmic, e embolie până la CT.",
+"steps": [
+{
+"h": "Resuscitează",
+"d": [
+"Ringer lactat · 500-1000 ml i.v. în 30 min, repetă după răspuns"
+],
+"n": "Oxigen, nimic per os, sondă nazogastrică."
+},
+{
+"h": "Anticoagulează la diagnostic",
+"d": [
+"Heparină · 80 UI/kg i.v. bolus, max. 5000 UI",
+"Apoi heparină · 18 UI/kg/h i.v."
+],
+"n": "25.000 UI în 250 ml ser fiziologic (100 UI/ml). aPTT de 1,5-2,5 ori martorul la 6 h. Nu în hemoragia activă."
+},
+{
+"h": "Antibiotic",
+"d": [
+"Piperacilină-tazobactam · 4,5 g i.v. în 100 ml ser fiziologic în 30 min la 6 h"
+],
+"n": "Translocație bacteriană."
+},
+{
+"h": "Durere",
+"d": [
+"Fentanil · 0,5-1 mcg/kg i.v. la 10-15 min"
+]
+},
+{
+"h": "Reperfuzează",
+"d": [],
+"n": "Embolie sau tromboză: endovascular dacă nu are peritonită. Peritonită: laparotomie. Venoasă: întâi heparină."
+},
+{
+"h": "Șocul persistă",
+"d": [
+"Noradrenalină · doza minimă eficientă, de la 0,05 mcg/kg/min i.v."
+],
+"n": "Noradrenalină: 8 mg în 250 ml glucoză 5% (32 mcg/ml). Întâi lichide; evită vasopresina dacă se poate."
+}
+],
+"warn": [
+"Să aștepți creșterea lactatului: atunci e deja necroză",
+"Să aștepți creatinina înainte de CT",
+"Digoxină sau vasoconstrictoare în doze mari: agravează ischemia",
+"Eticheta de gastroenterită din cauza diareii precoce"
+],
+"call": [
+"Orice suspiciune → chirurg vascular și general odată cu cererea de CT",
+"Fără chirurgie vasculară → transferă cu heparină"
+],
+"out": [
+"Timp până la CT < 1 h",
+"Lactat la 2-4 h",
+"aPTT la 6 h"
+],
+"kw": [
+"infarct intestinal",
+"embolie mezenterică",
+"fibrilație atrială",
+"durere după masă"
+],
+"ref": "WSES 2022, ESVS 2017"
+},
+{
+"id": "165",
+"sp": "cirugia",
+"t": "Anevrism de aortă abdominală rupt",
+"s": "Durere abdominală sau de spate, hipotensiune, masă pulsatilă",
+"sev": "max",
+"k": [
+[
+"TAs 70-90",
+"dacă e conștient și vorbește"
+],
+[
+"Ecografie",
+"aorta > 3 cm, la pat"
+],
+[
+"> 50 de ani",
+"prima colică renală: ecografie de aortă"
+]
+],
+"ask": [
+"Ecografie la pat: 1 minut",
+"Angio-CT doar dacă nu întârzie operația",
+"Probă de compatibilitate 6-10 unități, INR, gazometrie",
+"EKG"
+],
+"pearl": "Ecografia vede anevrismul, nu fisura. Anevrism plus șoc înseamnă ruptură.",
+"steps": [
+{
+"h": "Întâi suni",
+"d": [],
+"n": "Chirurg vascular, anestezist, sala de operație și transfuzii, în același timp."
+},
+{
+"h": "Hipotensiune permisivă",
+"d": [],
+"n": "Două linii 14-16G. Fără lichide dacă e conștient cu TAs ≥ 70 mmHg."
+},
+{
+"h": "Inconștient sau TAs < 70 mmHg",
+"d": [
+"Masă eritrocitară și plasmă · 1:1, încălzite, i.v."
+],
+"n": "Transfuzie masivă. Fără sânge: cristaloid în bolusuri de 250 ml."
+},
+{
+"h": "Durere",
+"d": [
+"Fentanil · 25-50 mcg i.v. la 5-10 min"
+],
+"n": "Evită variațiile de tensiune în orice sens."
+},
+{
+"h": "Sub anticoagulant",
+"d": [
+"Warfarină: 4F-PCC · 25-50 UI/kg i.v. plus vitamina K 10 mg i.v. în 30 min"
+],
+"n": "DOAC: vezi fișa de antagonizare."
+},
+{
+"h": "Repară",
+"d": [],
+"n": "De preferat endovascular dacă anatomia permite; dacă nu, deschis. Intubează doar pe masa de operație, cu câmpul pregătit."
+}
+],
+"warn": [
+"Să aduci TAs la normal: rupe tamponada",
+"Intubație în UPU: colaps la inducție",
+"Diagnostic de colică renală la un fumător în vârstă, fără ecografie",
+"Să trimiți un instabil la CT"
+],
+"call": [
+"Toate → chirurgie vasculară acum",
+"Fără chirurgie vasculară → transferă imediat, nu aștepta CT-ul sau rezultatele"
+],
+"out": [
+"Ora apelului la chirurg notată",
+"Sângele pleacă odată cu pacientul",
+"Starea de conștiență la 5 min",
+"Dorințele și prognosticul discutate cu familia"
+],
+"kw": [
+"AAA",
+"anevrism rupt",
+"durere de spate și șoc",
+"sincopă"
+],
+"ref": "ESVS 2024, SVS 2018, NICE NG156"
+},
+{
+"id": "166",
+"sp": "cirugia",
+"t": "Diverticulită acută",
+"s": "Durere în fosa iliacă stângă, febră, CRP crescută",
+"sev": "mod",
+"k": [
+[
+"Fără antibiotic",
+"ușoară, sănătos, pe CT"
+],
+[
+"≥ 3-4 cm",
+"abces: drenează"
+],
+[
+"6-8 săptămâni",
+"colonoscopie dacă nu are una recentă"
+]
+],
+"ask": [
+"CT cu contrast i.v.: confirmă și stadializează",
+"Hemogramă, CRP, creatinină",
+"Urină, hCG",
+"Imunosupresie, corticoizi, transplant?"
+],
+"pearl": "CRP > 140 mg/l sau imunosupresie: tratează ca formă complicată până la CT.",
+"steps": [
+{
+"h": "Necomplicată, sănătos, tolerează lichide",
+"d": [
+"Paracetamol · 1 g p.o. la 6-8 h, max. 4 g/zi"
+],
+"n": "Acasă, regim lichid și apoi progresiv. Fără antibiotic. Control în 48-72 h."
+},
+{
+"h": "Necomplicată, cu risc",
+"d": [
+"Amoxicilină-acid clavulanic · 875/125 mg p.o. la 12 h timp de 4-7 zile"
+],
+"n": "Fragil, imunosupresat (10-14 zile), vărsături, CRP > 140 mg/l sau simptome > 5 zile. Alergie: ciprofloxacină 500 mg la 12 h plus metronidazol 500 mg la 8 h."
+},
+{
+"h": "Internat sau abces mic",
+"d": [
+"Ceftriaxonă · 2 g i.v. în 100 ml ser fiziologic în 30 min la 24 h",
+"Metronidazol · 500 mg i.v. în 30 min la 8 h"
+],
+"n": "Lichide, repaus digestiv."
+},
+{
+"h": "Abces ≥ 3-4 cm",
+"d": [],
+"n": "Drenaj percutanat plus antibiotic i.v., 4 zile după drenaj."
+},
+{
+"h": "Peritonită, aer liber sau sepsis",
+"d": [
+"Piperacilină-tazobactam · 4,5 g i.v. în 100 ml ser fiziologic în 30 min la 6 h"
+],
+"n": "Operație acum. Lichide 30 ml/kg dacă e în șoc."
+}
+],
+"warn": [
+"AINS sau opioide acasă: mai multe perforații",
+"Colonoscopie în faza acută",
+"Diagnostic fără CT la primul episod",
+"Să o excluzi pentru că doare în dreapta: cecală sau sigmoid lung"
+],
+"call": [
+"Peritonită sau aer liber la distanță → chirurg acum",
+"Abces, ocluzie sau fistulă → chirurg azi"
+],
+"out": [
+"Tolerează lichide",
+"Durere controlată fără opioide",
+"Revine dacă are febră, durere mai mare sau vărsături",
+"Colonoscopie solicitată"
+],
+"kw": [
+"durere în stânga jos",
+"sigmoid",
+"colon",
+"abces",
+"Hinchey"
+],
+"ref": "AGA 2021, WSES 2020, ASCRS 2020"
+},
+{
+"id": "167",
+"sp": "cirugia",
+"t": "Torsiune testiculară",
+"s": "Durere testiculară bruscă, orice vârstă, maximum la 12-18 ani",
+"sev": "max",
+"k": [
+[
+"< 6 h",
+"peste 90% salvate"
+],
+[
+"TWIST ≥ 5",
+"direct la operație"
+],
+[
+"Deschide cartea",
+"sensul detorsiunii manuale"
+]
+],
+"ask": [
+"TWIST: umflat 2, dur 2, fără reflex cremasterian 1, greață 1, ridicat 1",
+"Doppler doar la TWIST 3-4 și fără întârziere",
+"Sumar de urină",
+"Ora exactă a debutului"
+],
+"pearl": "Durere în abdomenul inferior la un băiat: dezbracă-l și examinează testiculele, mereu.",
+"steps": [
+{
+"h": "Sună întâi urologul",
+"d": [],
+"n": "Suspiciune mare: sala de operație fără ecografie. Nimic per os."
+},
+{
+"h": "Durere și vărsături",
+"d": [
+"Morfină · 0,05-0,1 mg/kg i.v. lent",
+"Ondansetron · 4 mg i.v. în 2-5 min"
+]
+},
+{
+"h": "Operație indisponibilă în câteva minute: fă detorsiunea",
+"d": [],
+"n": "Rotește spre exterior, ca și cum ai deschide o carte, 1-3 jumătăți de tură. Reușită: durerea cedează brusc, testiculul coboară. Dacă durerea crește, rotește invers."
+},
+{
+"h": "După detorsiune",
+"d": [],
+"n": "Operație oricum în aceeași zi: torsiune reziduală și fixarea ambelor părți."
+},
+{
+"h": "TWIST 0-2 și Doppler normal",
+"d": [
+"Ibuprofen · 400 mg p.o. la 8 h"
+],
+"n": "Gândește-te la torsiune de hidatidă sau epididimită: vezi fișele de urologie. Control în 24 h."
+}
+],
+"warn": [
+"Să aștepți Doppler cu tablou clar",
+"Doppler normal luat drept excludere în torsiunea intermitentă sau parțială",
+"Să îi spui epididimită la un adolescent fără simptome urinare",
+"Să renunți după 6 h: explorează până la 24 h sau mai mult"
+],
+"call": [
+"Orice suspiciune → urolog sau chirurg acum",
+"Fără chirurg în 1-2 h → detorsiune și transfer"
+],
+"out": [
+"Ora debutului și a apelului notate",
+"Reflex cremasterian notat",
+"Consimțământ: posibilă orhiectomie",
+"Dacă pleacă acasă: revine imediat dacă reapare durerea"
+],
+"kw": [
+"durere scrotală",
+"scrot acut",
+"testicul",
+"scor TWIST"
+],
+"ref": "EAU 2024, AUA"
+},
+{
+"id": "168",
+"sp": "gine",
+"t": "Sarcină ectopică",
+"s": "hCG pozitiv cu durere, sângerare sau sincopă",
+"sev": "max",
+"k": [
+[
+"hCG + lichid liber",
+"sala de operație"
+],
+[
+"50 mg/m² i.m.",
+"metotrexat dacă e stabilă"
+],
+[
+"Fără sac",
+"ectopică până o localizezi"
+]
+],
+"ask": [
+"Ecografie transvaginală, indiferent de valoarea hCG",
+"hCG cantitativ, repetă la 48 h",
+"Grup sanguin și Rh, probă de compatibilitate, hemogramă",
+"Creatinină, probe hepatice înainte de metotrexat"
+],
+"pearl": "Un hCG mic nu exclude ruptura. Durerea de umăr sau sincopa înseamnă hemoperitoneu.",
+"steps": [
+{
+"h": "Instabilă",
+"d": [
+"Masă eritrocitară O negativ · i.v., rapid",
+"Acid tranexamic · 1 g i.v. în 100 ml ser fiziologic în 10 min"
+],
+"n": "Două linii groase, FAST, ginecolog la pat, operație. Între timp TAs 80-90 mmHg."
+},
+{
+"h": "Stabilă, confirmată, neruptă",
+"d": [
+"Metotrexat · 50 mg/m² i.m., doză unică"
+],
+"n": "Doar fără activitate cardiacă, masă < 3,5-4 cm, hCG < 5000 UI/l, analize normale și urmărire garantată."
+},
+{
+"h": "După metotrexat",
+"d": [],
+"n": "hCG în zilele 4 și 7: trebuie să scadă ≥ 15%. Dacă nu, a doua doză sau operație. Apoi săptămânal până la negativ."
+},
+{
+"h": "Nu e candidată sau refuză",
+"d": [],
+"n": "Laparoscopie."
+},
+{
+"h": "Localizare necunoscută, stabilă",
+"d": [],
+"n": "hCG și ecografie în 48 h. Niciodată metotrexat pe o singură valoare."
+},
+{
+"h": "RhD negativ",
+"d": [
+"Imunoglobulină anti-D · 50 mcg (250 UI) i.m. în 72 h"
+],
+"n": "300 mcg dacă e singurul flacon. Urmează protocolul local < 12 săptămâni."
+}
+],
+"warn": [
+"Externare cu durere și hCG, fără ecografie",
+"Metotrexat cu posibilă sarcină intrauterină viabilă",
+"AINS, alcool sau acid folic cu metotrexat",
+"Să ignori o sarcină heterotopică după FIV"
+],
+"call": [
+"Lichid liber, iritație peritoneală, TAs < 100 sau sincopă → ginecolog și sala de operație",
+"Fără chirurgie în spital → transferă cu sânge"
+],
+"out": [
+"Rh notat",
+"Programare la 48 h, cu dată",
+"Revine dacă are durere, leșin sau durere de umăr",
+"Contracepție 3 luni după metotrexat"
+],
+"kw": [
+"sarcină tubară",
+"durere de umăr",
+"sângerare vaginală",
+"sarcină cu localizare necunoscută"
+],
+"ref": "ACOG PB 193 2018, NICE NG126, RCOG GTG 21"
+},
+{
+"id": "169",
+"sp": "gine",
+"t": "Sângerare în prima jumătate a sarcinii",
+"s": "Sângerare vaginală înainte de 20 de săptămâni",
+"sev": "high",
+"k": [
+[
+"Ectopică",
+"primul lucru de exclus"
+],
+[
+"LCC ≥ 7 mm",
+"fără activitate cardiacă: neviabilă"
+],
+[
+"Sac ≥ 25 mm",
+"fără embrion: neviabilă"
+]
+],
+"ask": [
+"Ecografie transvaginală",
+"hCG dacă nu se vede sarcină intrauterină",
+"Hemogramă, grup sanguin și Rh",
+"Valve: col deschis, țesut, cantitate"
+],
+"pearl": "Hipotensiune cu bradicardie: țesut în col. Extrage-l.",
+"steps": [
+{
+"h": "Șoc sau sângerare abundentă",
+"d": [
+"Ringer lactat · 500 ml i.v. rapid, apoi sânge",
+"Acid tranexamic · 1 g i.v. în 100 ml ser fiziologic în 10 min"
+],
+"n": "Extrage țesutul din orificiu. Aspirație de urgență."
+},
+{
+"h": "Amenințare: col închis, activitate cardiacă",
+"d": [
+"Dacă are avort în antecedente: Progesteron · 400 mg vaginal la 12 h"
+],
+"n": "Până la 16 săptămâni. Fără repaus la pat. Ecografie în 1-2 săptămâni."
+},
+{
+"h": "Incomplet, stabilă, < 13 săptămâni",
+"d": [
+"Misoprostol · 600 mcg p.o., doză unică"
+],
+"n": "Sau expectativă, sau aspirație."
+},
+{
+"h": "Sarcină oprită în evoluție, < 13 săptămâni",
+"d": [
+"Mifepristonă · 200 mg p.o.",
+"După 24-48 h: Misoprostol · 800 mcg vaginal"
+],
+"n": "Doar misoprostol dacă nu ai mifepristonă. Ibuprofen 400 mg p.o. pentru durere."
+},
+{
+"h": "Septic: febră, scurgere urât mirositoare",
+"d": [
+"Clindamicină · 900 mg i.v. în 30 min la 8 h",
+"Gentamicină · 5 mg/kg i.v. în 30-60 min la 24 h",
+"Ampicilină · 2 g i.v. în 15 min la 6 h"
+],
+"n": "Evacuează în câteva ore."
+},
+{
+"h": "RhD negativ",
+"d": [
+"Imunoglobulină anti-D · 50 mcg (250 UI) i.m. < 12 săptămâni"
+],
+"n": "De la 12 săptămâni 300 mcg, în 72 h. < 12 săptămâni adesea se omite: protocol local."
+}
+],
+"warn": [
+"Să presupui avort fără să fi văzut sarcina intrauterină",
+"Să o declari neviabilă sub praguri: repetă ecografia în 7-14 zile",
+"Aceste doze de misoprostol în sarcina avansată: ruptură uterină",
+"Aspect de furtună de zăpadă, hCG foarte mare: sarcină molară"
+],
+"call": [
+"Șoc, > 2 tampoane/h timp de 2 h sau sepsis → ginecolog acum",
+"Fără sarcină intrauterină și hCG pozitiv → protocolul de ectopică"
+],
+"out": [
+"Rh notat",
+"Data ecografiei de control",
+"Revine dacă > 2 tampoane/h, febră sau leșin"
+],
+"kw": [
+"avort spontan",
+"amenințare de avort",
+"avort incomplet",
+"avort septic"
+],
+"ref": "NICE NG126 2023, ACOG PB 200 2018, ACOG 2024 RhD"
+},
+{
+"id": "170",
+"sp": "gine",
+"t": "Sângerare în a doua jumătate a sarcinii",
+"s": "Sângerare vaginală de la 20 de săptămâni până la naștere",
+"sev": "max",
+"k": [
+[
+"Fără tușeu",
+"înainte de localizarea placentei"
+],
+[
+"Uter rigid",
+"dezlipire, chiar și fără sânge"
+],
+[
+"Nedureroasă",
+"gândește-te la placenta praevia"
+]
+],
+"ask": [
+"Ecografie: poziția placentei, activitate cardiacă",
+"Monitorizare fetală continuă dacă ≥ 23-24 de săptămâni",
+"Hemogramă, fibrinogen, INR, probă de compatibilitate 4 unități",
+"Grup sanguin, Rh, Kleihauer dacă e RhD negativ"
+],
+"pearl": "Ecografia ratează majoritatea dezlipirilor: ajung durerea, contracțiile și sângerarea.",
+"steps": [
+{
+"h": "Resuscitează mama",
+"d": [
+"Ringer lactat · 500-1000 ml i.v. rapid, apoi sânge",
+"Acid tranexamic · 1 g i.v. în 100 ml ser fiziologic în 10 min"
+],
+"n": "Înclinare laterală stângă, oxigen dacă SpO₂ < 94%, două linii groase."
+},
+{
+"h": "Fibrinogen < 200 mg/dl (2 g/l)",
+"d": [
+"Concentrat de fibrinogen · 2-4 g i.v. în 10-20 min",
+"sau Crioprecipitat · 10 unități i.v."
+],
+"n": "Dă devreme: sub 200 prezice hemoragie severă."
+},
+{
+"h": "Extrage fătul",
+"d": [],
+"n": "Instabilă, suferință fetală sau hemoragie masivă: cezariană acum. Praevia: mereu cezariană."
+},
+{
+"h": "Plămâni, 24-34 de săptămâni",
+"d": [
+"Betametazonă · 12 mg i.m., repetă la 24 h"
+],
+"n": "Ia în calcul până la 36+6. Alternativă: dexametazonă 6 mg i.m. la 12 h, 4 doze."
+},
+{
+"h": "Naștere așteptată < 32 de săptămâni",
+"d": [
+"Sulfat de magneziu · 4 g i.v. în 100 ml ser fiziologic în 20 min, apoi 1 g/h"
+],
+"n": "Neuroprotecție. Nu întârzia niciodată o naștere de urgență pentru asta."
+},
+{
+"h": "RhD negativ",
+"d": [
+"Imunoglobulină anti-D · 300 mcg (1500 UI) i.m. în 72 h"
+],
+"n": "Mai mult după Kleihauer."
+}
+],
+"warn": [
+"Tușeu cu praevia nediagnosticată: hemoragie catastrofală",
+"Tocolitice în dezlipire sau sângerare abundentă",
+"Puțin sânge vizibil luat drept formă ușoară: poate fi ascuns",
+"Sângerare la ruperea membranelor cu bradicardie fetală: vasa praevia"
+],
+"call": [
+"Orice sângerare ≥ 20 de săptămâni → obstetrician acum",
+"Șoc, uter rigid sau bradicardie fetală → sala de operație; neonatolog prezent"
+],
+"out": [
+"Tonusul uterin la 15 min",
+"Fibrinogen repetat în 1-2 h",
+"Rh și anti-D notate"
+],
+"kw": [
+"dezlipire de placentă",
+"placenta praevia",
+"hemoragie antepartum",
+"vasa praevia"
+],
+"ref": "RCOG GTG 63, ACOG, NICE NG25"
+},
+{
+"id": "171",
+"sp": "gine",
+"t": "Preeclampsie severă",
+"s": "≥ 20 de săptămâni sau postpartum: TA ≥ 160/110 sau afectare de organ",
+"sev": "max",
+"k": [
+[
+"≥ 160 / 110",
+"tratează în 30-60 min"
+],
+[
+"4 g + 1 g/h",
+"sulfat de magneziu i.v."
+],
+[
+"130-150 / 80-100",
+"ținta TA, nu mai jos"
+]
+],
+"ask": [
+"Trombocite, AST, ALT, creatinină, LDH",
+"Raport proteine/creatinină urinară",
+"Cefalee, tulburări de vedere, durere epigastrică, reflexe",
+"Monitorizare fetală și ecografie"
+],
+"pearl": "Magneziul previne convulsiile, nu tratează tensiunea. Are nevoie acum de ambele medicamente.",
+"steps": [
+{
+"h": "Scade TA: alege unul",
+"d": [
+"Labetalol · 20 mg i.v. în 2 min, apoi 40, apoi 80 mg la 10 min",
+"Hidralazină · 5 mg i.v. în 2 min, apoi 5-10 mg la 20 min",
+"Nifedipină cu eliberare imediată · 10 mg p.o., apoi 20 mg la 20 min"
+],
+"n": "Max. labetalol 300 mg, hidralazină 20 mg, nifedipină 50 mg în prima oră. Fără linie i.v.: nifedipină."
+},
+{
+"h": "Magneziu, încărcare",
+"d": [
+"Sulfat de magneziu · 4 g i.v. în 20 min"
+],
+"n": "4 g = 8 ml din 50% = 20 ml din 20% = 40 ml din 10%: verifică fiola. Până la 100 ml cu ser fiziologic: 300 ml/h. 6 g dacă IMC > 35."
+},
+{
+"h": "Magneziu, întreținere",
+"d": [
+"Sulfat de magneziu · 1 g/h i.v. (până la 2 g/h)"
+],
+"n": "20 g (40 ml din 50%) până la 500 ml cu ser fiziologic = 40 mg/ml: 25 ml/h = 1 g/h. Până la 24 h după naștere."
+},
+{
+"h": "Fără acces i.v.",
+"d": [
+"Sulfat de magneziu 50% · 5 g i.m. în fiecare fesă (10 g)"
+],
+"n": "Apoi 5 g i.m. la 4 h dacă are reflexe și diureză."
+},
+{
+"h": "Restricție de lichide",
+"d": [],
+"n": "Total 80 ml/h. Sondă urinară."
+},
+{
+"h": "Naștere",
+"d": [
+"< 34 de săptămâni: Betametazonă · 12 mg i.m., repetă la 24 h"
+],
+"n": "≥ 34 de săptămâni sau orice instabilitate: naștere după stabilizare."
+}
+],
+"warn": [
+"Labetalol în astm, insuficiență cardiacă, bradicardie",
+"Magneziu în miastenia gravis: contraindicat",
+"Creatinină > 1,1 mg/dl (97 mcmol/l) sau oligurie: încărcare 4 g, apoi 0,5-1 g/h și magneziemie",
+"Bolusuri sau furosemid doar pentru oligurie"
+],
+"call": [
+"Toate → obstetrician acum",
+"Edem pulmonar, TA necontrolată după 2 medicamente sau trombocite < 100.000 → ATI"
+],
+"out": [
+"TA la 10 min",
+"Reflexe, respirații > 12/min, diureză > 25-30 ml/h, din oră în oră",
+"Dispar reflexele: oprește magneziul, calciu gluconic 10% 10 ml i.v. în 3-5 min"
+],
+"kw": [
+"tensiune mare în sarcină",
+"durere de cap",
+"tulburări de vedere",
+"toxemie gravidică",
+"hipertensiune postpartum"
+],
+"ref": "ACOG PB 222 2020, NICE NG133, WHO"
+},
+{
+"id": "172",
+"sp": "gine",
+"t": "Eclampsie",
+"s": "Convulsii de la 20 de săptămâni până la 6 săptămâni postpartum",
+"sev": "max",
+"k": [
+[
+"4-6 g i.v.",
+"magneziu în 20 min"
+],
+[
+"2 g i.v.",
+"dacă face din nou convulsii"
+],
+[
+"10 ml din 10%",
+"calciu gluconic: antidot"
+]
+],
+"ask": [
+"Glicemie imediat",
+"Trombocite, probe hepatice, creatinină, INR",
+"Activitatea cardiacă fetală după criză",
+"CT dacă e focală, prelungită sau nu se trezește"
+],
+"pearl": "O convulsie după 20 de săptămâni e eclampsie până la proba contrarie, chiar și cu tensiune normală.",
+"steps": [
+{
+"h": "În timpul crizei",
+"d": [
+"Oxigen · 10-15 l/min pe mască"
+],
+"n": "Pe partea stângă, aspirație. De obicei cedează în 1-2 min."
+},
+{
+"h": "Magneziu, încărcare",
+"d": [
+"Sulfat de magneziu · 4 g i.v. în 5-20 min (până la 6 g în 20 min)"
+],
+"n": "4 g = 8 ml din 50% = 20 ml din 20% = 40 ml din 10%: verifică fiola. Până la 100 ml cu ser fiziologic. Fără venă: 10 g i.m., 5 g în fiecare fesă."
+},
+{
+"h": "Întreținere",
+"d": [
+"Sulfat de magneziu · 1 g/h i.v. (până la 2 g/h)"
+],
+"n": "20 g până la 500 ml cu ser fiziologic (40 mg/ml): 25 ml/h = 1 g/h. Până la 24 h după ultima criză sau naștere."
+},
+{
+"h": "Convulsii din nou",
+"d": [
+"Sulfat de magneziu · 2 g i.v. în 5 min (până la 4 g dacă > 70 kg)"
+],
+"n": "2 g = 4 ml din 50%, până la 20 ml cu ser fiziologic. Continuă convulsiile: lorazepam 2-4 mg i.v. în 2 min, intubează, CT."
+},
+{
+"h": "TA ≥ 160/110",
+"d": [
+"Labetalol · 20 mg i.v. în 2 min, apoi 40, apoi 80 mg la 10 min",
+"sau Hidralazină · 5 mg i.v. în 2 min, apoi 5-10 mg la 20 min",
+"sau Nifedipină · 10 mg p.o. doar dacă e complet trează"
+],
+"n": "Max. labetalol 300 mg, hidralazină 20 mg. Țintă 130-150 / 80-100 mmHg."
+},
+{
+"h": "Naștere",
+"d": [],
+"n": "După stabilizare. Bradicardia fetală își revine de obicei în 3-10 min."
+}
+],
+"warn": [
+"Diazepam sau fenitoină în loc de magneziu",
+"Dispar reflexele sau < 12 respirații/min: oprește, calciu gluconic 10% 10 ml i.v. în 3-5 min",
+"Magneziu 50% nediluat i.v.: diluează la ≤ 20%, risc de stop",
+"Cezariană înainte de stabilizarea mamei"
+],
+"call": [
+"Toate → obstetrician, anestezist și ATI",
+"Deficit focal sau a doua criză sub magneziu → CT și neurolog"
+],
+"out": [
+"Reflexe, respirație și diureză din oră în oră",
+"Creatinină: dacă e crescută, înjumătățește perfuzia",
+"TA la 10 min"
+],
+"kw": [
+"convulsii în sarcină",
+"crize convulsive",
+"magneziu",
+"convulsii postpartum"
+],
+"ref": "ACOG PB 222 2020, NICE NG133, Collaborative Eclampsia Trial"
+},
+{
+"id": "173",
+"sp": "gine",
+"t": "Sindrom HELLP",
+"s": "Hemoliză, transaminaze mari și trombocite mici",
+"sev": "max",
+"k": [
+[
+"LDH ≥ 600",
+"U/l sau schistocite"
+],
+[
+"AST/ALT ≥ 2×",
+"limita superioară a normalului"
+],
+[
+"< 100,000",
+"trombocite pe mm³"
+]
+],
+"ask": [
+"Hemogramă, frotiu, LDH, bilirubină, haptoglobină",
+"AST, ALT, creatinină, glicemie",
+"INR, fibrinogen, probă de compatibilitate",
+"Ecografie hepatică dacă are durere severă"
+],
+"pearl": "Durerea epigastrică la sfârșitul sarcinii nu e gastrită: cere trombocitele. TA e normală la până la 1 din 5.",
+"steps": [
+{
+"h": "Previne convulsiile",
+"d": [
+"Sulfat de magneziu · 4 g i.v. în 100 ml ser fiziologic în 20 min",
+"Apoi sulfat de magneziu · 1 g/h i.v."
+],
+"n": "20 g până la 500 ml cu ser fiziologic (40 mg/ml): 25 ml/h. Jumătate dacă e crescută creatinina."
+},
+{
+"h": "TA ≥ 160/110",
+"d": [
+"Labetalol · 20 mg i.v. în 2 min, apoi 40, apoi 80 mg la 10 min",
+"sau Nifedipină · 10 mg p.o., apoi 20 mg la 20 min"
+],
+"n": "Max. labetalol 300 mg, nifedipină 50 mg în prima oră. Țintă 130-150 / 80-100 mmHg."
+},
+{
+"h": "Trombocite",
+"d": [
+"Trombocite · 1 doză de adult i.v."
+],
+"n": "Dacă sângerează, < 50.000 înainte de cezariană sau < 20.000 înainte de naștere vaginală."
+},
+{
+"h": "Coagulopatie sau sângerare",
+"d": [
+"Concentrat de fibrinogen · 2-4 g i.v. în 10-20 min",
+"Plasmă · 15 ml/kg i.v."
+],
+"n": "Țintă fibrinogen > 200 mg/dl (2 g/l)."
+},
+{
+"h": "Naștere",
+"d": [
+"< 34 de săptămâni: Betametazonă · 12 mg i.m., repetă la 24 h"
+],
+"n": "Singurul tratament curativ. ≥ 34 de săptămâni sau complicații: acum. < 34 de săptămâni și stabilă: 24-48 h pentru corticoizi, într-un centru de referință."
+}
+],
+"warn": [
+"Externarea unei dureri epigastrice cu antiacid",
+"Injecții i.m. sau rahianestezie cu trombocite mici: verifică întâi",
+"Dexametazonă în doze mari pentru trombocite: nedovedit",
+"Palpare hepatică brutală: hematom subcapsular"
+],
+"call": [
+"Toate → obstetrician și ATI",
+"Durere de umăr, șoc sau hemoglobină în scădere → hematom hepatic: ecografie și chirurg",
+"ADAMTS13 dacă are semne neurologice severe sau nu își revine în 72 h → hematolog"
+],
+"out": [
+"Trombocite, probe hepatice la 6 h",
+"Diureză > 30 ml/h",
+"Glicemie: hipoglicemia sugerează ficat gras de sarcină"
+],
+"kw": [
+"durere epigastrică în sarcină",
+"trombocite mici",
+"hemoliză",
+"steatoză acută de sarcină"
+],
+"ref": "ACOG PB 222 2020, Tennessee criteria"
+},
+{
+"id": "174",
+"sp": "gine",
+"t": "Hemoragie postpartum",
+"s": "Pierdere ≥ 500 ml după naștere sau ≥ 300 ml cu funcții vitale anormale",
+"sev": "max",
+"k": [
+[
+"1 g i.v.",
+"acid tranexamic, < 3 h"
+],
+[
+"Tonus 70%",
+"atonie uterină, prima cauză"
+],
+[
+"> 200 mg/dl",
+"ținta de fibrinogen"
+]
+],
+"ask": [
+"Cântărește sângele: 1 g = 1 ml",
+"Hemogramă, fibrinogen, INR, probă de compatibilitate",
+"Tonus, Traumă, Țesut, Trombină",
+"Indice de șoc: ≥ 0,9 e alarmă"
+],
+"pearl": "Fă totul deodată: masaj, oxitocină, acid tranexamic, lichide, examen.",
+"steps": [
+{
+"h": "Mâinile",
+"d": [],
+"n": "Masează fundul uterin, golește vezica, verifică placenta și rupturile. Două linii groase, oxigen, căldură."
+},
+{
+"h": "Oxitocină",
+"d": [
+"Oxitocină · 5 UI i.v. în 3-5 min sau 10 UI i.m.",
+"Apoi oxitocină · 40 UI în 500 ml ser fiziologic i.v. cu 125 ml/h (10 UI/h)"
+]
+},
+{
+"h": "În același timp",
+"d": [
+"Acid tranexamic · 1 g i.v. în 100 ml ser fiziologic în 10 min"
+],
+"n": "Repetă 1 g dacă sângerarea continuă după 30 min. Doar în primele 3 h de la naștere."
+},
+{
+"h": "Încă sângerează: adaugă pe rând",
+"d": [
+"Metilergometrină sau ergometrină · 0,2 mg i.m., repetă în 15 min o dată, apoi la 4 h, max. 1 mg/24 h",
+"Carboprost · 250 mcg i.m. la 15 min, max. 8 doze",
+"Misoprostol · 800 mcg sublingual, o dată"
+]
+},
+{
+"h": "Înlocuiește",
+"d": [
+"Masă eritrocitară, plasmă și trombocite · 1:1:1 i.v.",
+"Concentrat de fibrinogen · 2-4 g i.v. în 10-20 min",
+"Calciu gluconic 10% · 10-20 ml i.v. în 10 min"
+],
+"n": "Cristaloid ≤ 2 l până vine sângele."
+},
+{
+"h": "Nu se oprește",
+"d": [],
+"n": "Compresie bimanuală, tamponament cu balon, apoi operație sau embolizare."
+}
+],
+"warn": [
+"Oxitocină 10 UI în bolus i.v. rapid: hipotensiune, stop",
+"Ergometrină în hipertensiune sau preeclampsie",
+"Carboprost în astm",
+"Să te bazezi pe TA normală: scade târziu"
+],
+"call": [
+"> 1000 ml sau șoc → obstetrician, anestezist, transfuzii",
+"Balonul eșuează → sala de operație, histerectomie înainte de stop"
+],
+"out": [
+"Fundul uterin și tampoanele la 15 min timp de 2 h",
+"Temperatură ≥ 36 °C",
+"Calciu ionic, lactat, fibrinogen repetate"
+],
+"kw": [
+"sângerare după naștere",
+"atonie uterină",
+"retenție de placentă",
+"E-MOTIVE"
+],
+"ref": "WHO/FIGO/ICM 2025, ACOG PB 183 2017, WOMAN 2017"
+},
+{
+"id": "175",
+"sp": "gine",
+"t": "Naștere iminentă în UPU",
+"s": "Cap vizibil sau senzație de împingere: nu mai e timp de transfer",
+"sev": "max",
+"k": [
+[
+"Nu o muta",
+"dacă se încoronează capul"
+],
+[
+"10 UI i.m.",
+"oxitocină după copil"
+],
+[
+"≥ 1 min",
+"înainte să clampezi cordonul"
+]
+],
+"ask": [
+"Săptămâni, număr de nașteri, număr de feți",
+"Membrane: culoarea lichidului, cordon vizibil?",
+"Pelvian sau cranian? Cezariană anterioară, sângerare?",
+"Frecvență cardiacă fetală; două locuri de resuscitare pregătite"
+],
+"pearl": "Mâinile tale încetinesc capul, nu îl trag niciodată.",
+"steps": [
+{
+"h": "Pregătește",
+"d": [],
+"n": "Sună obstetrica și neonatologia. Mănuși, 2 pense, foarfece, prosoape calde, balon și mască, încălzitor pornit."
+},
+{
+"h": "Capul",
+"d": [],
+"n": "Susține perineul, ieșire controlată între contracții. Circulară de cordon: treci-o peste cap; dacă e strânsă, naște prin ansă."
+},
+{
+"h": "Umerii și corpul",
+"d": [],
+"n": "Tracțiune blândă în jos, apoi în sus. Notează ora."
+},
+{
+"h": "Umeri blocați > 60 s",
+"d": [],
+"n": "McRoberts (genunchii la piept), presiune suprapubiană, brațul posterior. Niciodată presiune pe fundul uterin."
+},
+{
+"h": "Copilul",
+"d": [
+"Vitamina K · 1 mg i.m. la nou-născut"
+],
+"n": "Usucă, piele pe piele. Nu respiră sau FC < 100: ventilează cu aer 30-60/min în primele 60 s."
+},
+{
+"h": "Mama după naștere",
+"d": [
+"Oxitocină · 10 UI i.m. în 1 min"
+],
+"n": "Exclude întâi un al doilea făt. Tracțiune controlată cu contrapresiune; placenta în 30 min. Masaj."
+}
+],
+"warn": [
+"Să tragi de cap sau să apeși pe fundul uterin",
+"Să tragi de cordon fără contrapresiune: inversiune",
+"Epiziotomie de rutină",
+"Nou-născut neacoperit: hipotermie"
+],
+"call": [
+"Prolaps de cordon → genupectoral, ridică capul cu mâna, cezariană acum",
+"Pelvian → nu atinge până la ombilic, obstetrician acum",
+"Pierdere ≥ 500 ml → protocolul de hemoragie"
+],
+"out": [
+"Ora nașterii și Apgar la 1 și 5 min",
+"Placentă completă",
+"Rupturi, sângerare și tonus uterin la 15 min"
+],
+"kw": [
+"naștere precipitată",
+"expulzie",
+"distocie de umeri",
+"prolaps de cordon",
+"nou-născut"
+],
+"ref": "WHO 2018, ACOG, ILCOR/ERC 2025"
+},
+{
+"id": "176",
+"sp": "gine",
+"t": "Amenințare de naștere prematură",
+"s": "Contracții regulate de la 24 la 36+6 săptămâni",
+"sev": "high",
+"k": [
+[
+"48 h",
+"cât câștigi cu tocoliza"
+],
+[
+"≤ 15 mm",
+"col: risc real"
+],
+[
+"2 × 12 mg",
+"betametazonă, la 24 h distanță"
+]
+],
+"ask": [
+"Valve: membrane, dilatație, sângerare",
+"Fibronectină înainte de tușeu; lungimea colului",
+"Urocultură, exsudat pentru streptococ B, CRP",
+"Monitorizare fetală, prezentație, greutate"
+],
+"pearl": "Scopul nu e să oprești travaliul: e să ai corticoizi, magneziu și un centru cu neonatologie.",
+"steps": [
+{
+"h": "Plămâni, 24-34 de săptămâni",
+"d": [
+"Betametazonă · 12 mg i.m., repetă la 24 h"
+],
+"n": "Sau dexametazonă 6 mg i.m. la 12 h, 4 doze. Ia în calcul până la 36+6."
+},
+{
+"h": "Tocoliză, < 34 de săptămâni, max. 48 h",
+"d": [
+"Nifedipină cu eliberare imediată · 20 mg p.o., apoi 10-20 mg la 4-6 h"
+],
+"n": "Nu dacă TAs < 100. Alternative: atosiban 6,75 mg i.v. în 1 min, 18 mg/h timp de 3 h, apoi 6 mg/h până la 45 h."
+},
+{
+"h": "< 32 de săptămâni, nu se poate nifedipină",
+"d": [
+"Indometacin · 50-100 mg p.o. sau rectal, apoi 25 mg p.o. la 6 h"
+],
+"n": "Maximum 48 h."
+},
+{
+"h": "Naștere așteptată în 24 h, < 32 de săptămâni",
+"d": [
+"Sulfat de magneziu · 4 g i.v. în 100 ml ser fiziologic în 20 min, apoi 1 g/h"
+],
+"n": "Neuroprotecție până la naștere, max. 24 h."
+},
+{
+"h": "Travaliu prematur activ",
+"d": [
+"Penicilină G · 5 milioane UI i.v. în 30-60 min, apoi 2,5-3 milioane la 4 h",
+"sau Ampicilină · 2 g i.v. în 15 min, apoi 1 g la 4 h"
+],
+"n": "Până la naștere. Alergie non-severă: cefazolină 2 g i.v., apoi 1 g la 8 h. Severă: clindamicină 900 mg i.v. la 8 h dacă e sensibil, altfel vancomicină 20 mg/kg (max. 2 g) i.v. la 8 h cu ≤ 1 g/h."
+}
+],
+"warn": [
+"Tocoliză cu infecție, dezlipire, suferință fetală sau eclampsie",
+"Nifedipină cu magneziu: hipotensiune, slăbiciune",
+"Antibiotic cu membrane intacte și fără travaliu",
+"Bolusuri mari de lichide: edem pulmonar"
+],
+"call": [
+"Dilatație ≥ 3 cm, membrane rupte sau sângerare → obstetrician acum",
+"Fără ATI neonatală → transferă înainte de naștere, cu prima doză de corticoid dată"
+],
+"out": [
+"Ora corticoidului notată",
+"Reflexe și respirație din oră în oră sub magneziu",
+"TA la 15 min în prima oră"
+],
+"kw": [
+"travaliu prematur",
+"contracții",
+"tocoliză",
+"maturare pulmonară fetală"
+],
+"ref": "NICE NG25, ACOG PB 171 2016, ACOG CO 797"
+},
+{
+"id": "177",
+"sp": "gine",
+"t": "Hiperemeză gravidică",
+"s": "Vărsături persistente, scădere în greutate ≥ 5%, deshidratare",
+"sev": "high",
+"k": [
+[
+"Întâi tiamina",
+"înaintea oricărei glucoze"
+],
+[
+"≥ 5%",
+"scădere în greutate"
+],
+[
+"PUQE ≥ 13",
+"severă"
+]
+],
+"ask": [
+"Na⁺, K⁺, Mg²⁺, creatinină, glicemie",
+"Urină: infecție; cetonele nu arată severitatea",
+"Ecografie: gemeni, sarcină molară",
+"TSH, probe hepatice, lipază dacă e severă"
+],
+"pearl": "Debut după 10-12 săptămâni, febră, cefalee, durere abdominală: alt diagnostic.",
+"steps": [
+{
+"h": "Rehidratează",
+"d": [
+"NaCl 0,9% · 1 l i.v. în 1-2 h, apoi 1 l la 4-8 h"
+],
+"n": "După ce urinează, adaugă clorură de potasiu 20-40 mEq la litrii mai lenți, după K⁺, max. 10 mEq/h. La început fără glucoză."
+},
+{
+"h": "Protejează creierul",
+"d": [
+"Tiamină · 100 mg i.v. în 100 ml ser fiziologic în 30 min zilnic"
+],
+"n": "200-500 mg i.v. la 8 h la confuzie, ataxie sau semne oculare."
+},
+{
+"h": "Prima linie",
+"d": [
+"Doxilamină-piridoxină · 20/20 mg p.o. seara",
+"sau Prometazină · 12,5-25 mg p.o. sau i.m. la 6-8 h",
+"sau Proclorperazină · 5-10 mg p.o. la 6-8 h sau 12,5 mg i.m. la 8 h"
+]
+},
+{
+"h": "Linia a doua: adaugă",
+"d": [
+"Metoclopramid · 10 mg i.v. în 3 min la 8 h",
+"Ondansetron · 8 mg i.v. în 50 ml ser fiziologic în 15 min la 12 h"
+],
+"n": "Metoclopramid max. 5 zile. Ondansetron înainte de 10 săptămâni: explică riscul mic de despicătură orală; EKG dacă K⁺ e mic."
+},
+{
+"h": "Refractară",
+"d": [
+"Hidrocortizon · 100 mg i.v. la 12 h"
+],
+"n": "Cu obstetricianul. Apoi prednisolon 40-50 mg p.o., cu scădere treptată."
+},
+{
+"h": "Internată",
+"d": [
+"Enoxaparină · 40 mg s.c. la 24 h"
+],
+"n": "Dacă nu e contraindicată."
+}
+],
+"warn": [
+"Glucoză fără tiamină: Wernicke",
+"Corectarea Na⁺ > 8-10 mEq/l în 24 h",
+"Prometazină i.v.: necroză tisulară",
+"Metoclopramid plus proclorperazină: distonie"
+],
+"call": [
+"K⁺ < 3, confuzie, fără aport oral după 2 l sau scădere în greutate > 10% → internare",
+"Semne oculare sau ataxie → ATI sau neurolog, tiamină acum"
+],
+"out": [
+"Tolerează lichide și comprimate",
+"K⁺ repetat",
+"Antiemetic p.o. la ore fixe, nu la nevoie"
+],
+"kw": [
+"grețuri matinale",
+"vărsături în sarcină",
+"cetone",
+"Wernicke"
+],
+"ref": "RCOG GTG 69 2024, ACOG PB 189 2018"
+},
+{
+"id": "178",
+"sp": "gine",
+"t": "Boală inflamatorie pelvină",
+"s": "Durere pelvină la o femeie activă sexual, cu sensibilitate la mobilizarea colului",
+"sev": "high",
+"k": [
+[
+"1 semn",
+"ajunge ca să tratezi"
+],
+[
+"14 zile",
+"mereu complete"
+],
+[
+"72 h",
+"control obligatoriu"
+]
+],
+"ask": [
+"Întâi hCG",
+"PCR Chlamydia și gonococ, HIV, sifilis",
+"Ecografie: abces tubo-ovarian",
+"Hemogramă, CRP, urină"
+],
+"pearl": "Ajunge durerea la mobilizarea colului, uterină sau anexială. Dacă aștepți certitudinea, plătește fertilitatea.",
+"steps": [
+{
+"h": "Ambulatoriu",
+"d": [
+"Ceftriaxonă · 500 mg i.m., doză unică",
+"Doxiciclină · 100 mg p.o. la 12 h timp de 14 zile",
+"Metronidazol · 500 mg p.o. la 12 h timp de 14 zile"
+],
+"n": "Ceftriaxonă 1 g dacă ≥ 150 kg și în regiunile unde se folosește această doză."
+},
+{
+"h": "Internată",
+"d": [
+"Ceftriaxonă · 1 g i.v. în 30 min la 24 h",
+"Doxiciclină · 100 mg p.o. sau i.v. în 1-2 h la 12 h",
+"Metronidazol · 500 mg p.o. sau i.v. în 30 min la 12 h"
+],
+"n": "Treci pe p.o. la 24-48 h după ameliorare, 14 zile în total."
+},
+{
+"h": "Alergie severă la cefalosporine",
+"d": [
+"Clindamicină · 900 mg i.v. în 30 min la 8 h",
+"Gentamicină · 5 mg/kg i.v. în 30-60 min la 24 h"
+],
+"n": "Apoi doxiciclină plus metronidazol p.o."
+},
+{
+"h": "Abces tubo-ovarian",
+"d": [],
+"n": "Internează. Drenează dacă ≥ 7-8 cm sau fără răspuns în 48-72 h."
+},
+{
+"h": "Durere",
+"d": [
+"Ibuprofen · 400-600 mg p.o. la 8 h"
+],
+"n": "Cu mâncare. Doar cu hCG negativ."
+}
+],
+"warn": [
+"Doxiciclină în sarcină: internează, folosește altă schemă",
+"Să scoți imediat steriletul: doar dacă nu răspunde în 48-72 h",
+"Să nu tratezi partenerii din ultimele 60 de zile",
+"Apendicită, torsiune sau ectopică ratată"
+],
+"call": [
+"Sarcină, abces, vărsături, febră > 38,5 °C sau fără răspuns → internare",
+"Abces rupt sau sepsis → operație acum"
+],
+"out": [
+"hCG notat",
+"Tratamentul partenerului organizat",
+"Fără contact sexual până termină amândoi tratamentul"
+],
+"kw": [
+"BIP",
+"anexită",
+"durere la mobilizarea colului",
+"infecție pelvină",
+"sterilet"
+],
+"ref": "CDC STI Guidelines 2021, IUSTI 2017"
+},
+{
+"id": "179",
+"sp": "gine",
+"t": "Torsiune de ovar și chist rupt",
+"s": "Durere pelvină bruscă unilaterală, adesea cu vărsături",
+"sev": "high",
+"k": [
+[
+"Flux Doppler",
+"nu exclude torsiunea"
+],
+[
+"≥ 5 cm",
+"ovar sau chist: risc mai mare"
+],
+[
+"< 6-8 h",
+"cea mai bună șansă de a salva ovarul"
+]
+],
+"ask": [
+"hCG înainte de orice",
+"Ecografie pelvină: dimensiune, chist, lichid liber",
+"Hemogramă la 0 și 4-6 h, probă de compatibilitate",
+"Anticoagulant sau tulburare de coagulare?"
+],
+"pearl": "Durerea care vine și pleacă, cu vărsături, e torsiune intermitentă. O pauză nu te liniștește.",
+"steps": [
+{
+"h": "Durere și vărsături",
+"d": [
+"Ketorolac · 15-30 mg i.v. în 1 min",
+"Morfină · 0,05-0,1 mg/kg i.v. lent",
+"Ondansetron · 4 mg i.v. în 2-5 min"
+],
+"n": "Fără ketorolac dacă e gravidă, sângerează sau e hipotensivă."
+},
+{
+"h": "Suspiciune de torsiune",
+"d": [],
+"n": "Nimic per os, detorsiune laparoscopică acum. Păstrează ovarul chiar dacă e închis la culoare."
+},
+{
+"h": "Chist rupt, stabilă, puțin lichid",
+"d": [
+"Ibuprofen · 400-600 mg p.o. la 8 h",
+"Paracetamol · 1 g p.o. la 6-8 h, max. 4 g/zi"
+],
+"n": "Repetă hemoglobina la 4-6 h. Externare dacă e stabilă."
+},
+{
+"h": "Chist rupt, cu sângerare",
+"d": [
+"Ringer lactat · 500 ml i.v. rapid, apoi sânge",
+"Acid tranexamic · 1 g i.v. în 100 ml ser fiziologic în 10 min"
+],
+"n": "Laparoscopie dacă e instabilă, scade hemoglobina sau are hemoperitoneu mare."
+},
+{
+"h": "Sub warfarină",
+"d": [
+"4F-PCC · 25-50 UI/kg i.v. după INR",
+"Vitamina K · 10 mg i.v. în 100 ml ser fiziologic în 30 min"
+],
+"n": "DOAC: vezi fișa de antagonizare."
+}
+],
+"warn": [
+"Externare pentru că Doppler arată flux",
+"Să îi spui colică sau apendicită fără ecografie pelvină",
+"Lichid liber și hCG pozitiv: e ectopică",
+"Să uiți de torsiune în sarcină și după stimulare ovariană"
+],
+"call": [
+"Suspiciune de torsiune → ginecolog acum, chiar cu ecografie normală",
+"Șoc sau scăderea hemoglobinei ≥ 2 g/dl → sala de operație"
+],
+"out": [
+"hCG notat",
+"Al doilea examen și hemoglobină",
+"Ecografie de control în 6-12 săptămâni dacă are chist"
+],
+"kw": [
+"torsiune anexială",
+"chist ovarian",
+"chist hemoragic",
+"durere pelvină"
+],
+"ref": "ACOG CO 783 2019"
+},
+{
+"id": "180",
+"sp": "gine",
+"t": "Sângerare uterină abundentă, fără sarcină",
+"s": "Îmbibă ≥ 1 tampon pe oră, cheaguri sau anemie, hCG negativ",
+"sev": "high",
+"k": [
+[
+"Întâi hCG",
+"mereu"
+],
+[
+"≥ 1 tampon/h",
+"timp de 2 h: abundentă"
+],
+[
+"≥ 45 de ani",
+"biopsie endometrială"
+]
+],
+"ask": [
+"hCG, hemogramă, feritină",
+"INR, aPTT, TSH; von Willebrand dacă e de la menarhă",
+"Valve: ruptură, leziune cervicală, corp străin",
+"Ecografie; grup sanguin dacă e abundentă"
+],
+"pearl": "Sângerarea după menopauză e cancer endometrial până la biopsie.",
+"steps": [
+{
+"h": "Șoc",
+"d": [
+"Ringer lactat · 500 ml i.v. rapid, apoi masă eritrocitară"
+],
+"n": "Tamponament uterin: sondă Foley cu 30 ml. Ginecolog acum."
+},
+{
+"h": "Oprești sângerarea, fără hormoni",
+"d": [
+"Acid tranexamic · 1-1,3 g p.o. la 8 h, max. 5 zile",
+"sau 10 mg/kg i.v. (max. 600 mg) în 100 ml ser fiziologic în 10 min la 8 h"
+],
+"n": "Nu în tromboză activă sau în antecedente."
+},
+{
+"h": "Severă, fără contraindicație la estrogeni",
+"d": [
+"Estrogeni conjugați · 25 mg i.v. în 5 min la 4-6 h, max. 24 h"
+],
+"n": "Apoi progestativ sau pilulă combinată. Dă un antiemetic."
+},
+{
+"h": "Stabilă, poate lua estrogeni",
+"d": [
+"Pilulă cu etinilestradiol 30-35 mcg · 1 comprimat p.o. la 8 h timp de 7 zile"
+],
+"n": "Apoi 1 pe zi."
+},
+{
+"h": "Stabilă, nu poate lua estrogeni",
+"d": [
+"Medroxiprogesteron · 20 mg p.o. la 8 h timp de 7 zile"
+],
+"n": "Sau noretisteron 5 mg p.o. la 8 h timp de 10 zile."
+},
+{
+"h": "Anemie",
+"d": [
+"Fier elementar · 60-100 mg p.o. zilnic sau la două zile"
+],
+"n": "Transfuzează dacă hemoglobina < 7 g/dl sau e simptomatică."
+}
+],
+"warn": [
+"Estrogeni cu tromboză, migrenă cu aură, cancer de sân sau fumătoare ≥ 35",
+"Acid tranexamic plus estrogeni: risc de tromboză, decide specialistul",
+"Hormoni fără hCG",
+"Aspirină pentru durere: sângerează mai mult"
+],
+"call": [
+"Instabilă, hemoglobină < 7 g/dl sau sângerare după 24 h de tratament → ginecolog, internare",
+"Postmenopauză → biopsie în 2 săptămâni"
+],
+"out": [
+"Sângerare redusă înainte de externare",
+"Hemoglobină repetată",
+"Schema de doze în scris"
+],
+"kw": [
+"menoragie",
+"menstruație abundentă",
+"fibrom uterin",
+"sângerare uterină anormală",
+"anemie"
+],
+"ref": "ACOG CO 557 2013, NICE NG88, FIGO"
+}
+]

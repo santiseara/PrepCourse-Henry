@@ -1,0 +1,2123 @@
+[
+{
+"id": "101",
+"sp": "neuro",
+"t": "Ishemijski moždani udar: tromboliza",
+"s": "Onesposobljavajući deficit, zadnji put viđen zdrav prije manje od 4,5 h",
+"sev": "max",
+"k": [
+[
+"4,5 h",
+"od zadnjeg urednog stanja"
+],
+[
+"≤ 25 min",
+"od vrata do CT-a mozga"
+],
+[
+"≤ 60 min",
+"od vrata do igle, najbolje ≤ 30"
+]
+],
+"ask": [
+"Točno vrijeme zadnjeg urednog stanja, NIHSS",
+"Prvo glukoza: ispod 60 mg/dL (3,3 mmol/L) korigiraj i ponovno pregledaj",
+"CT, zatim CT angiografija bez odgode",
+"INR, trombociti samo ako je antikoaguliran ili sumnjaš na poremećaj"
+],
+"pearl": "Računaj od zadnjeg urednog stanja, ne od trenutka kad je nađen.",
+"steps": [
+{
+"h": "Tlak iznad 185/110? Prvo ga snizi",
+"d": [
+"Labetalol · 10-20 mg i.v.",
+"Nikardipin · 5 mg/h i.v.",
+"Urapidil · 12,5-25 mg i.v."
+],
+"n": "Odaberi jedan. Labetalol kroz 1-2 min. Nikardipin: povećavaj za 2,5 mg/h svakih 5-15 min, maks. 15 mg/h."
+},
+{
+"h": "CT bez krvi: tromboliza (odaberi jedan)",
+"d": [
+"Tenekteplaza · 0,25 mg/kg i.v., maks. 25 mg",
+"Alteplaza · 0,9 mg/kg i.v., maks. 90 mg"
+],
+"n": "Tenekteplaza: jedan bolus kroz 5 s. Alteplaza: 10 % kroz 1 min, ostatak kroz 60 min."
+},
+{
+"h": "Okluzija velike žile?",
+"d": [],
+"n": "I trombektomija, bez čekanja učinka trombolitika."
+},
+{
+"h": "Prva 24 h",
+"d": [],
+"n": "Tlak ispod 180/105. Mjeri svakih 15 min tijekom 2 h, svakih 30 min tijekom 6 h, zatim svakih sat vremena."
+},
+{
+"h": "Glavobolja, povraćanje ili pogoršanje nakon trombolitika?",
+"d": [
+"Krioprecipitat · 10 doza i.v.",
+"Traneksamična kiselina · 1 g i.v."
+],
+"n": "Prekini alteplazu, hitni CT. Ako ima krvi: krioprecipitat kroz 10-30 min, traneksamična kiselina kroz 10 min."
+}
+],
+"warn": [
+"Kardiološka doza tenekteplaze (0,5 mg/kg)",
+"Antitrombotici unutar 24 h nakon trombolitika",
+"INR iznad 1,7, trombociti ispod 100.000/mm³, DOAK unutar 48 h: bez trombolitika dok ne odluči specijalist",
+"Bez trombolitika: opsežna hipodenznost, endokarditis, disekcija aorte, tumor mozga, trauma glave ili neurokirurški zahvat unutar 14 dana"
+],
+"call": [
+"Okluzija velike žile → odmah centar za trombektomiju",
+"Nepoznat početak ili 4,5-24 h uz tkivo koje se može spasiti → tim za moždani udar"
+],
+"out": [
+"Doza i masa dvaput provjerene",
+"Test gutanja prije unosa na usta",
+"CT nakon 24 h, prije antitrombotika"
+],
+"kw": [
+"moždani udar",
+"spušten kut usana",
+"afazija",
+"hemipareza",
+"tromboliza",
+"tenekteplaza",
+"alteplaza"
+],
+"ref": "AHA/ASA acute ischemic stroke 2026"
+},
+{
+"id": "102",
+"sp": "neuro",
+"t": "Ishemijski moždani udar izvan prozora",
+"s": "Tromboliza nije moguća, ili deficit koji ne onesposobljava",
+"sev": "high",
+"k": [
+[
+"≤ 24 h",
+"trombektomija još moguća"
+],
+[
+"220/120",
+"liječi tlak samo iznad ovoga"
+],
+[
+"24-48 h",
+"prozor za početak ASK-a"
+]
+],
+"ask": [
+"CT i CT angiografija: okluzija?",
+"Glukoza uz krevet",
+"EKG i troponin: fibrilacija atrija"
+],
+"pearl": "Izvan prozora za trombolizu ne znači izvan prozora za trombektomiju.",
+"steps": [
+{
+"h": "Okluzija unutar 24 h?",
+"d": [],
+"n": "Prvo zovi centar za trombektomiju, i za okluziju bazilarne arterije."
+},
+{
+"h": "Test gutanja, zatim antiagregacijski lijek",
+"d": [
+"ASK · 300 mg p.o."
+],
+"n": "Ako ne prođe test gutanja: 300 mg rektalno. Zatim 75-100 mg dnevno."
+},
+{
+"h": "Mali moždani udar (NIHSS ≤ 3), nije kardioembolijski, bez trombolitika",
+"d": [
+"ASK · 300 mg p.o.",
+"Klopidogrel · 300 mg p.o."
+],
+"n": "Umjesto koraka 2, unutar 24 h. Zatim ASK 75-100 mg + klopidogrel 75 mg dnevno tijekom 21 dan, zatim jedan lijek."
+},
+{
+"h": "Tlak iznad 220/120?",
+"d": [
+"Labetalol · 10 mg i.v.",
+"Nikardipin · 5 mg/h i.v."
+],
+"n": "Odaberi jedan. Labetalol kroz 1-2 min. Snizi samo za oko 15 % u 24 h."
+},
+{
+"h": "Zaštiti mozak",
+"d": [
+"Paracetamol · 1 g p.o. ili i.v."
+],
+"n": "Ako je iznad 38 °C: svakih 6 h, maks. 4 g/dan. Glukoza 140-180 mg/dL (7,8-10 mmol/L). SpO2 ≥ 94 %."
+}
+],
+"warn": [
+"Snižavati tlak od 180 ili 200: povećava infarkt",
+"Oralni lijekovi ili hrana prije testa gutanja",
+"Puna doza heparina kao rutina",
+"Dvojna antiagregacijska terapija kod velikog infarkta"
+],
+"call": [
+"Okluzija na CT angiografiji → centar za trombektomiju",
+"Pospanost kod velikog ili cerebelarnog infarkta → neurokirurg i JIL"
+],
+"out": [
+"Upisan test gutanja",
+"Pneumatska kompresija ako je nepokretan",
+"Atorvastatin 80 mg p.o. dnevno ako je aterosklerotski"
+],
+"kw": [
+"kasni moždani udar",
+"moždani udar pri buđenju",
+"mali moždani udar",
+"trombektomija",
+"hemipareza"
+],
+"ref": "AHA/ASA acute ischemic stroke 2026, AHA/ASA secondary prevention 2021"
+},
+{
+"id": "103",
+"sp": "neuro",
+"t": "Tranzitorna ishemijska ataka",
+"s": "Deficit potpuno prošao, snimka mozga bez infarkta",
+"sev": "high",
+"k": [
+[
+"48 h",
+"najveći rizik od moždanog udara"
+],
+[
+"ABCD2 ≥ 4",
+"visok rizik"
+],
+[
+"21 dan",
+"dvojne antiagregacijske terapije"
+]
+],
+"ask": [
+"Glukoza uz krevet",
+"EKG: fibrilacija atrija",
+"CT ili, bolje, difuzijski MR",
+"CT angiografija ili dopler vratnih žila"
+],
+"pearl": "Rizik naglo pada ako liječenje počne isti dan.",
+"steps": [
+{
+"h": "Potvrdi da nema preostalog deficita",
+"d": [],
+"n": "Deficit traje: aktiviraj protokol za moždani udar."
+},
+{
+"h": "Isključi krvarenje, zatim ABCD2 ≥ 4",
+"d": [
+"ASK · 300 mg p.o.",
+"Klopidogrel · 300 mg p.o."
+],
+"n": "Unutar 24 h. Zatim ASK 75-100 mg + klopidogrel 75 mg dnevno tijekom 21 dan, zatim jedan lijek."
+},
+{
+"h": "ABCD2 ispod 4",
+"d": [
+"ASK · 300 mg p.o."
+],
+"n": "Zatim 75-100 mg dnevno."
+},
+{
+"h": "Fibrilacija atrija?",
+"d": [
+"Apiksaban · 5 mg p.o. svakih 12 h"
+],
+"n": "Umjesto antiagregacijskih lijekova, kad je krvarenje isključeno. 2,5 mg ako su prisutna 2 od: dob ≥ 80, masa ≤ 60 kg, kreatinin ≥ 1,5 mg/dL (133 µmol/L)."
+},
+{
+"h": "Smanji dugoročni rizik",
+"d": [
+"Atorvastatin · 80 mg p.o. dnevno"
+],
+"n": "Uvedi liječenje tlaka prije otpusta ili ubrzo nakon njega."
+}
+],
+"warn": [
+"Otpustiti bez snimanja karotida",
+"Izoliranu sinkopu, smetenost ili omaglicu nazvati TIA-om",
+"Dvojna antiagregacijska terapija mjesecima: krvarenje bez koristi",
+"Osloniti se samo na nizak ABCD2: karotidna stenoza ili FA svejedno su visok rizik"
+],
+"call": [
+"Ponavljane ili sve češće epizode → prijem, tim za moždani udar",
+"Simptomatska karotidna stenoza ≥ 50 % → vaskularni kirurg, najbolje unutar 2 tjedna"
+],
+"out": [
+"Neurološki pregled uredan",
+"Pregledani EKG i snimke žila",
+"Neurološka ambulanta unutar 24-48 h ili prijem"
+],
+"kw": [
+"TIA",
+"mali moždani udar",
+"prolazna slabost",
+"amaurosis fugax",
+"prolazna afazija"
+],
+"ref": "AHA/ASA secondary prevention 2021, AHA TIA in the ED 2023"
+},
+{
+"id": "104",
+"sp": "neuro",
+"t": "Intracerebralno krvarenje",
+"s": "Krv na CT-u, bez traume",
+"sev": "max",
+"k": [
+[
+"130-140 mmHg",
+"ciljni sistolički"
+],
+[
+"≤ 60 min",
+"do prvog lijeka za tlak i reverzije"
+],
+[
+"≥ 15 ml",
+"cerebelarno: operacija"
+]
+],
+"ask": [
+"Odmah CT, CT angiografija ako je dostupna",
+"GCS, zjenice, NIHSS",
+"INR, trombociti, kreatinin",
+"Koji antikoagulans, vrijeme zadnje doze"
+],
+"pearl": "Hematom raste rano: tlak i reverzija zajedno.",
+"steps": [
+{
+"h": "Dišni put",
+"d": [],
+"n": "Intubiraj ako je GCS ≤ 8 ili dišni put nije zaštićen. Uzglavlje 30°."
+},
+{
+"h": "Sistolički 140-220: spusti ga na 130-140",
+"d": [
+"Labetalol · 10-20 mg i.v.",
+"Nikardipin · 5 mg/h i.v.",
+"Urapidil · 12,5-25 mg i.v."
+],
+"n": "Odaberi jedan. Labetalol kroz 1-2 min. Nikardipin: povećavaj za 2,5 mg/h svakih 5-15 min, maks. 15 mg/h. Cilj unutar 30-60 min. Iznad 220: sporije."
+},
+{
+"h": "Varfarin, INR ≥ 2",
+"d": [
+"4-faktorski PCC · 25-50 IJ/kg i.v.",
+"Vitamin K · 10 mg i.v."
+],
+"n": "INR 1,3-1,9: 10-20 IJ/kg. Vitamin K u 50 ml fiziološke kroz 20-30 min. Nema PCC-a: plazma 10-15 ml/kg i.v."
+},
+{
+"h": "Direktni antikoagulans",
+"d": [
+"Dabigatran: idarucizumab · 5 g i.v.",
+"Apiksaban ili rivaroksaban: 4-faktorski PCC · 50 IJ/kg i.v."
+],
+"n": "Idarucizumab: dvije bočice od 2,5 g, svaka 5-10 min. Ako ga nema: PCC 50 IJ/kg."
+},
+{
+"h": "Heparin",
+"d": [
+"Protamin · 1 mg na 100 IJ i.v., maks. 50 mg"
+],
+"n": "Računaj zadnja 2-3 h. Kroz 10 min."
+}
+],
+"warn": [
+"Spustiti sistolički ispod 130 mmHg",
+"Čekati INR prije reverzije",
+"Trombociti zbog ASK-a bez operacije: štetni",
+"Kortikosteroidi ili preventivni antiepileptici"
+],
+"call": [
+"Cerebelarno ≥ 15 ml, hidrocefalus ili pogoršanje → odmah neurokirurg",
+"Svi ostali → jedinica za moždani udar ili JIL"
+],
+"out": [
+"Sistolički 130-140 i stabilan",
+"Ponovi INR nakon PCC-a",
+"Ponovi CT za 6-24 h"
+],
+"kw": [
+"hemoragijski moždani udar",
+"krvarenje u mozak",
+"glavobolja",
+"povraćanje",
+"hemipareza",
+"koma"
+],
+"ref": "AHA/ASA intracerebral hemorrhage 2026 and 2022"
+},
+{
+"id": "105",
+"sp": "neuro",
+"t": "Subarahnoidalno krvarenje",
+"s": "Najgora glavobolja u životu, nagli početak",
+"sev": "max",
+"k": [
+[
+"< 6 h",
+"CT ga gotovo isključuje"
+],
+[
+"< 160 mmHg",
+"sistolički prije zbrinjavanja aneurizme"
+],
+[
+"60 mg / 4 h",
+"nimodipin tijekom 21 dan"
+]
+],
+"ask": [
+"Odmah CT bez kontrasta",
+"CT negativan i više od 6 h: lumbalna punkcija ili CT angiografija",
+"CT angiografija ako je krv potvrđena",
+"EKG, troponin, natrij, koagulacija"
+],
+"pearl": "Ubija ponovno krvarenje u prva 24 h: rano zbrini aneurizmu.",
+"steps": [
+{
+"h": "Dišni put i stupanj",
+"d": [],
+"n": "GCS, zjenice, Hunt-Hess. Uzglavlje 30°, mirna soba."
+},
+{
+"h": "Bol i povraćanje",
+"d": [
+"Paracetamol · 1 g i.v.",
+"Fentanil · 25-50 mcg i.v.",
+"Ondansetron · 4 mg i.v."
+],
+"n": "Paracetamol kroz 15 min. Fentanil i ondansetron polako, kroz 2 min ili dulje."
+},
+{
+"h": "Sistolički iznad 160?",
+"d": [
+"Labetalol · 10-20 mg i.v.",
+"Nikardipin · 5 mg/h i.v."
+],
+"n": "Odaberi jedan. Labetalol kroz 1-2 min. Izbjegavaj kolebanja i hipotenziju: MAP iznad 65 mmHg."
+},
+{
+"h": "Spriječi odgođenu ishemiju",
+"d": [
+"Nimodipin · 60 mg p.o. svaka 4 h"
+],
+"n": "Tijekom 21 dan. Ako tlak pada: 30 mg svaka 2 h. Na sondu ako ne guta."
+},
+{
+"h": "Antikoaguliran?",
+"d": [],
+"n": "Odmah reverzija, kao kod intracerebralnog krvarenja."
+}
+],
+"warn": [
+"Nimodipin kapsule dane i.v.: smrtonosno, samo na usta ili sondu",
+"Stati na negativnom CT-u napravljenom nakon 6 h",
+"Proglasiti migrenom jer je bol popustila",
+"Ograničiti tekućinu zbog niskog natrija: izaziva ishemiju"
+],
+"call": [
+"Bilo kakva subarahnoidalna krv → neurokirurg i endovaskularni centar",
+"Pospanost ili hidrocefalus → odmah vanjska ventrikularna drenaža"
+],
+"out": [
+"Liječenje aneurizme planirano unutar 24 h",
+"Neurološke provjere svakih sat vremena",
+"Natrij dvaput dnevno",
+"Tlak ispod 160 i bez hipotenzije"
+],
+"kw": [
+"SAH, SAK",
+"munjevita glavobolja",
+"ukočen vrat, meningizam",
+"aneurizma",
+"najgora glavobolja",
+"sinkopa"
+],
+"ref": "AHA/ASA aneurysmal SAH 2023"
+},
+{
+"id": "106",
+"sp": "neuro",
+"t": "Epileptički status",
+"s": "Napadaj ≥ 5 min, ili bez oporavka između napadaja",
+"sev": "max",
+"k": [
+[
+"5 min",
+"počni liječenje"
+],
+[
+"20 min",
+"druga linija teče"
+],
+[
+"40 min",
+"anestezija i intubacija"
+]
+],
+"ask": [
+"Glukoza u prvoj minuti",
+"Natrij, kalcij, magnezij, ABS",
+"Koncentracije lijekova, test na trudnoću",
+"CT kad je napadaj pod kontrolom"
+],
+"pearl": "Uobičajena pogreška: premala prva doza.",
+"steps": [
+{
+"h": "0-5 min: ABC i glukoza",
+"d": [
+"Glukoza · 25 g i.v."
+],
+"n": "Samo ako je ispod 60 mg/dL (3,3 mmol/L): 50 ml otopine 50 %. Alkohol ili pothranjenost: tiamin 100 mg i.v."
+},
+{
+"h": "Trudna preko 20 tjedana ili nakon poroda: prvo magnezij",
+"d": [
+"Magnezijev sulfat · 4 g i.v."
+],
+"n": "U 100 ml kroz 15-20 min, zatim 1 g/h."
+},
+{
+"h": "5-20 min: prva linija, odaberi jedan",
+"d": [
+"Midazolam · 10 mg i.m.",
+"Lorazepam · 0,1 mg/kg i.v., maks. 4 mg",
+"Diazepam · 0,15-0,2 mg/kg i.v., maks. 10 mg"
+],
+"n": "Midazolam ako nema venskog puta (iznad 40 kg, jednom). I.v. kroz 2-5 min, ponovi jednom nakon 5 min."
+},
+{
+"h": "20-40 min: druga linija, odaberi jedan",
+"d": [
+"Levetiracetam · 60 mg/kg i.v., maks. 4500 mg",
+"Valproat · 40 mg/kg i.v., maks. 3000 mg",
+"Fenitoin · 20 mg/kg i.v., maks. 2000 mg"
+],
+"n": "Prva dva: 100 ml fiziološke, 10-15 min. Fenitoin: samo fiziološka, maks. 50 mg/min (25 kod starijih ili srčanih bolesnika), uz nadzor EKG-a i tlaka."
+},
+{
+"h": "Više od 40 min: treća linija, intubiraj",
+"d": [
+"Midazolam · 0,2 mg/kg i.v.",
+"Propofol · 1-2 mg/kg i.v."
+],
+"n": "Zatim midazolam 0,05-2 mg/kg/h ili propofol 1-4 mg/kg/h, uz EEG."
+}
+],
+"warn": [
+"Dijeliti benzodiazepin na 1-2 mg",
+"Valproat u trudnoći ili kod bolesti jetre",
+"Fenitoin kod toksičnih konvulzija",
+"Previdjeti nekonvulzivni status"
+],
+"call": [
+"Bez odgovora na drugu liniju → JIL",
+"Ne budi se za 30-60 min → hitni EEG"
+],
+"out": [
+"Utvrđen uzrok",
+"Lijek druge linije dan i ako je napadaj prestao",
+"Dišni put siguran"
+],
+"kw": [
+"konvulzije",
+"konvulzije",
+"epilepsija",
+"grčevi, padavica",
+"postiktalno",
+"status"
+],
+"ref": "AES 2016, ESETT 2019, Neurocritical Care Society 2012"
+},
+{
+"id": "107",
+"sp": "neuro",
+"t": "Prvi napadaj, već oporavljen",
+"s": "Prvi napadaj, uredan pregled, vraćen na početno stanje",
+"sev": "mod",
+"k": [
+[
+"Glukoza",
+"i natrij prvo"
+],
+[
+"CT",
+"prije otpusta kod odraslih"
+],
+[
+"Bez lijeka",
+"ako su pregled i nalazi uredni"
+]
+],
+"ask": [
+"Iskaz svjedoka: što su vidjeli, koliko je trajalo, kakav je bio oporavak",
+"Glukoza uz krevet, natrij, kalcij",
+"Test na trudnoću i EKG",
+"CT bez kontrasta",
+"Alkohol, tramadol, bupropion, apstinencija"
+],
+"pearl": "Jedan neprovocirani napadaj nije epilepsija i obično ne treba liječenje na hitnoj.",
+"steps": [
+{
+"h": "Je li to stvarno bio napadaj?",
+"d": [],
+"n": "Ugriz lateralnog dijela jezika i smetenost nakon toga: napadaj. Bljedilo, brz oporavak: sinkopa. Provjeri QT."
+},
+{
+"h": "Korigiraj okidač",
+"d": [
+"Glukoza · 25 g i.v."
+],
+"n": "Ako je ispod 60 mg/dL (3,3 mmol/L). Natrij ispod 120 uz napadaj: vidi protokol za hiponatrijemiju."
+},
+{
+"h": "Povezano s alkoholom",
+"d": [
+"Lorazepam · 2 mg i.v."
+],
+"n": "Polako kroz 2 min. Smanjuje ponavljanje. Dodaj tiamin 100 mg i.v."
+},
+{
+"h": "Lezija na CT-u ili raniji napadaji?",
+"d": [
+"Levetiracetam · 500 mg p.o. svakih 12 h"
+],
+"n": "Uvedi u dogovoru s neurologom. Prepolovi ako je klirens kreatinina ispod 30 ml/min."
+},
+{
+"h": "Ponovne konvulzije",
+"d": [
+"Lorazepam · 4 mg i.v."
+],
+"n": "Kroz 2 min. Slijedi protokol za status ako traje ≥ 5 min."
+}
+],
+"warn": [
+"Sinkopu s trzajima proglasiti epilepsijom",
+"Otpustiti bez EKG-a ili testa na trudnoću",
+"Otpustiti s vrućicom, glavoboljom, HIV-om ili antikoagulansima bez snimanja ili lumbalne punkcije prema indikaciji",
+"Zaboraviti stražnju luksaciju ramena"
+],
+"call": [
+"Žarišni deficit, vrućica, drugi napadaj ili nepotpun oporavak → prijem",
+"Lezija na CT-u → neurolog ili neurokirurg"
+],
+"out": [
+"Uredan pregled i uobičajeno stanje svijesti",
+"Bez vožnje, visina i plivanja nasamo do kontrole",
+"Ambulantni EEG i MR",
+"Otpust uz pratnju"
+],
+"kw": [
+"prvi epileptički napadaj",
+"konvulzije",
+"ugriz jezika",
+"epilepsija",
+"gubitak svijesti"
+],
+"ref": "ACEP seizure policy 2024, AAN/AES first seizure 2015"
+},
+{
+"id": "108",
+"sp": "neuro",
+"t": "Napadaj migrene",
+"s": "Poznat obrazac, uredan neurološki pregled",
+"sev": "mod",
+"k": [
+[
+"10 mg i.v.",
+"proklorperazin"
+],
+[
+"15 min",
+"trajanje infuzije: manje akatizije"
+],
+[
+"0 opioida",
+"pogoršavaju je"
+]
+],
+"ask": [
+"Je li to uobičajena migrena? Ako nije, protokol za znakove za uzbunu",
+"Potpun neurološki pregled, vrat i temperatura",
+"Test na trudnoću",
+"Triptani ili ergotamini u zadnja 24 h"
+],
+"pearl": "Antiemetik liječi bol, ne samo povraćanje.",
+"steps": [
+{
+"h": "Prva linija, odaberi jedan",
+"d": [
+"Proklorperazin · 10 mg i.v.",
+"Metoklopramid · 10 mg i.v."
+],
+"n": "U 50-100 ml fiziološke kroz 15 min. Nemir: difenhidramin 25 mg i.v. kroz 2 min."
+},
+{
+"h": "Dodaj protuupalni lijek",
+"d": [
+"Ketorolak · 15-30 mg i.v."
+],
+"n": "Kroz 1-2 min. Ne kod bolesti bubrega, ulkusa, antikoagulacije ili trudnoće."
+},
+{
+"h": "Bez vaskularne bolesti i bez triptana u 24 h",
+"d": [
+"Sumatriptan · 6 mg s.c."
+],
+"n": "Može se ponoviti jednom nakon 1 h, maks. 12 mg u 24 h."
+},
+{
+"h": "Nije bolje, ili prva linija ako si obučen",
+"d": [
+"Blok okcipitalnog živca: bupivakain 0,5 % · 2-3 ml po strani"
+],
+"n": "Veliki okcipitalni živac, prvo aspiriraj."
+},
+{
+"h": "Smanji rizik od povratka",
+"d": [
+"Deksametazon · 10 mg i.v."
+],
+"n": "Jednokratno, kroz 2-5 min."
+}
+],
+"warn": [
+"Morfin, hidromorfon ili tramadol: slabije olakšanje i više povrataka",
+"Triptani kod koronarne bolesti, moždanog udara ili nekontrolirane hipertenzije",
+"Triptan unutar 24 h od ergotamina",
+"Svaku glavobolju koja popusti nazvati migrenom"
+],
+"call": [
+"Nov deficit, vrućica ili drukčija nego inače → protokol za glavobolju sa znakovima za uzbunu",
+"Dulje od 72 h ili bez odgovora → neurolog"
+],
+"out": [
+"Bol manja i podnosi tekućinu",
+"Ponovljen uredan pregled",
+"Lijekovi za napadaj ≤ 2 dana tjedno",
+"Zna kada se vratiti"
+],
+"kw": [
+"glavobolja",
+"fotofobija",
+"aura",
+"povraćanje",
+"hemikranija"
+],
+"ref": "American Headache Society ED guideline 2025"
+},
+{
+"id": "109",
+"sp": "neuro",
+"t": "Munjevita glavobolja i znakovi za uzbunu",
+"s": "Vrhunac boli unutar 1 min, ili bilo koji znak za uzbunu",
+"sev": "high",
+"k": [
+[
+"< 1 min",
+"do najjače boli"
+],
+[
+"> 50 godina",
+"nova glavobolja: pomisli na GCA"
+],
+[
+"Uredan CT",
+"ne zatvara slučaj"
+]
+],
+"ask": [
+"Odmah CT bez kontrasta",
+"CT angiografija glave i vrata, venska faza",
+"Lumbalna punkcija ako je CT negativan i više od 6 h",
+"SE i CRP ako je stariji od 50",
+"Karboksihemoglobin ako je oboljelo više osoba"
+],
+"pearl": "I disekcija, venska tromboza i vazokonstrikcija imaju uredan CT.",
+"steps": [
+{
+"h": "Prođi znakove za uzbunu",
+"d": [],
+"n": "Vrućica, deficit, edem papile, karcinom, HIV, trudnoća ili babinje, antikoagulansi, napor."
+},
+{
+"h": "Vrućica ili ukočen vrat: ne čekaj",
+"d": [
+"Deksametazon · 10 mg i.v.",
+"Ceftriakson · 2 g i.v.",
+"Vankomicin · 25-30 mg/kg i.v."
+],
+"n": "Deksametazon prije ili istodobno. Ceftriakson kroz 30 min, vankomicin 15 mg/min ili sporije. Stariji od 50 ili imunosuprimiran: ampicilin 2 g i.v."
+},
+{
+"h": "Stariji od 50 s boli u čeljusti ili gubitkom vida",
+"d": [
+"Metilprednizolon · 1 g i.v.",
+"Prednizon · 60 mg p.o."
+],
+"n": "Gubitak vida: i.v. u 250 ml kroz ≥ 1 h, dnevno tijekom 3 dana. Inače p.o."
+},
+{
+"h": "Potvrđena venska tromboza",
+"d": [
+"Enoksaparin · 1 mg/kg s.c. svakih 12 h"
+],
+"n": "I kod hemoragijskog infarkta. Svakih 24 h ako je klirens ispod 30 ml/min."
+},
+{
+"h": "Bol",
+"d": [
+"Paracetamol · 1 g i.v."
+],
+"n": "Kroz 15 min. Bez triptana dok se ne isključi vazokonstrikcija."
+}
+],
+"warn": [
+"Otpustiti jer je analgezija djelovala",
+"Čekati biopsiju za kortikosteroide",
+"Previdjeti akutni glaukom: pogledaj oko",
+"Glavobolju nakon poroda nazvati tenzijskom"
+],
+"call": [
+"Krv, disekcija ili tromboza → neurokirurg ili tim za moždani udar",
+"Gubitak vida → odmah oftalmolog"
+],
+"out": [
+"Uzrok imenovan ili isključen",
+"Očna pozadina i vidno polje",
+"Jasne upute za povratak"
+],
+"kw": [
+"nagla glavobolja",
+"najgora glavobolja",
+"temporalni arteritis",
+"disekcija",
+"venska tromboza",
+"RCVS"
+],
+"ref": "ACEP headache policy 2019, ACR/VF GCA 2021, IDSA meningitis 2004"
+},
+{
+"id": "110",
+"sp": "neuro",
+"t": "Akutni vertigo",
+"s": "Je li uho ili mali mozak?",
+"sev": "mod",
+"k": [
+[
+"HINTS",
+"samo uz nistagmus sada"
+],
+[
+"< 1 min",
+"položajni: Dix-Hallpike"
+],
+[
+"Ne može hodati",
+"pomisli na moždani udar"
+]
+],
+"ask": [
+"Trajan ili u napadajima? Što ga izaziva?",
+"Hod: može li sam sjediti i hodati?",
+"Trajan uz nistagmus: HINTS",
+"Napadaji pri promjeni položaja: Dix-Hallpike",
+"Glukoza i EKG"
+],
+"pearl": "Kod trajnog vertiga loš je znak normalan head impulse test.",
+"steps": [
+{
+"h": "Bilo koji centralni znak?",
+"d": [],
+"n": "Normalan head impulse, nistagmus koji mijenja smjer, vertikalna devijacija, nova gluhoća, deficit ili ne može hodati: liječi kao moždani udar."
+},
+{
+"h": "Položajni, stražnji kanal",
+"d": [],
+"n": "Epleyev manevar na zahvaćenoj strani. Ponovi ako traje. Lijekovi nisu potrebni."
+},
+{
+"h": "Povraćanje i mučnina",
+"d": [
+"Ondansetron · 4 mg i.v.",
+"Metoklopramid · 10 mg i.v."
+],
+"n": "Odaberi jedan. Ondansetron kroz 2-5 min. Metoklopramid kroz 15 min."
+},
+{
+"h": "Trajan vertigo, kratkotrajno olakšanje",
+"d": [
+"Dimenhidrinat · 50 mg i.v. ili i.m.",
+"Diazepam · 5 mg p.o."
+],
+"n": "I.v. u 10 ml fiziološke kroz 2 min. Najdulje 2-3 dana: usporava kompenzaciju."
+},
+{
+"h": "Vestibularni neuronitis unutar 72 h",
+"d": [
+"Prednizon · 60 mg p.o. dnevno"
+],
+"n": "5 dana, zatim smanjuj tijekom 5. Slabi dokazi: odluči s pacijentom."
+}
+],
+"warn": [
+"CT bez kontrasta za isključenje moždanog udara stražnje cirkulacije: većinu previdi",
+"HINTS kod pacijenta bez vertiga ili nistagmusa u tom trenutku",
+"Sedativi tjednima",
+"Otpustiti nekoga tko ne može hodati"
+],
+"call": [
+"Bilo koji centralni znak → MR s difuzijom i angiografijom, neurolog",
+"Nagla gluhoća → prvo moždani udar, zatim ORL"
+],
+"out": [
+"Hoda bez pomoći",
+"Podnosi tekućinu",
+"Upisan HINTS ili Dix-Hallpike",
+"Bez vožnje dok traju simptomi"
+],
+"kw": [
+"vrtoglavica, omaglica",
+"BPPV",
+"vestibularni neuronitis",
+"nistagmus",
+"cerebelarni moždani udar",
+"povraćanje"
+],
+"ref": "SAEM GRACE-3 2023"
+},
+{
+"id": "111",
+"sp": "neuro",
+"t": "Guillain-Barréov sindrom",
+"s": "Uzlazna slabost uz oslabljene ili odsutne reflekse",
+"sev": "high",
+"k": [
+[
+"< 20 ml/kg",
+"vitalni kapacitet: intubiraj"
+],
+[
+"0,4 g/kg",
+"IVIG dnevno tijekom 5 dana"
+],
+[
+"4 tjedna",
+"vrhunac slabosti"
+]
+],
+"ask": [
+"Vitalni kapacitet i inspiratorni tlak odmah, zatim svakih 4-6 h",
+"Refleksi, fleksija vrata, gutanje, hod",
+"Kalij, magnezij, fosfat, CK",
+"Lumbalna punkcija: visoki proteini, malo stanica",
+"EKG i kontinuirani monitoring"
+],
+"pearl": "Normalna saturacija kisikom lažno umiruje: pada zadnja.",
+"steps": [
+{
+"h": "Može li disati?",
+"d": [],
+"n": "Vitalni kapacitet ispod 20 ml/kg, inspiratorni tlak slabiji od -30 cmH2O, ekspiratorni ispod 40, ili pad od 30 %: elektivna intubacija."
+},
+{
+"h": "Intubacija",
+"d": [
+"Rokuronij · 1,2 mg/kg i.v.",
+"Ketamin · 1 mg/kg i.v."
+],
+"n": "Budi spreman na velika kolebanja tlaka: manja doza ketamina ako je nestabilan."
+},
+{
+"h": "Ne može sam hodati, prva 2 tjedna",
+"d": [
+"Imunoglobulin · 0,4 g/kg/dan i.v."
+],
+"n": "Tijekom 5 dana, polagan početak. Izmjena plazme (4-5 postupaka, do 4 tjedna) jednakovrijedna je."
+},
+{
+"h": "Spriječi i olakšaj",
+"d": [
+"Enoksaparin · 40 mg s.c. dnevno",
+"Gabapentin · 300 mg p.o. svakih 8 h"
+],
+"n": "Neuropatska bol je česta. Prilagodi oba kod bubrežnog zatajenja."
+},
+{
+"h": "Nestabilan tlak ili ritam",
+"d": [],
+"n": "Male doze kratkodjelujućih lijekova. Bradikardija pri aspiraciji: atropin 0,5-1 mg i.v."
+}
+],
+"warn": [
+"Suksametonij: smrtonosna hiperkalijemija",
+"Kortikosteroidi: ne pomažu",
+"Čekati lumbalnu punkciju: proteini mogu biti normalni u prvom tjednu",
+"Kombinirati izmjenu plazme pa IVIG"
+],
+"call": [
+"Pad vitalnog kapaciteta, slabost lica ili gutanja, disautonomija → JIL",
+"Svaka sumnja → neurolog i prijem"
+],
+"out": [
+"Vitalni kapacitet upisan svakih 4-6 h",
+"Procijenjeno gutanje",
+"Kontinuirani EKG i tlak",
+"Senzorna razina ili sfinkteri → MR kralježnice"
+],
+"kw": [
+"uzlazna paraliza",
+"arefleksija",
+"slabost",
+"trnci",
+"postinfekcijski"
+],
+"ref": "EAN/PNS 2023"
+},
+{
+"id": "112",
+"sp": "neuro",
+"t": "Mijastenična kriza",
+"s": "Mijastenija sa zatajenjem disanja ili gutanja",
+"sev": "max",
+"k": [
+[
+"< 20 ml/kg",
+"vitalni kapacitet: JIL"
+],
+[
+"< 15 ml/kg",
+"intubiraj"
+],
+[
+"2 g/kg",
+"ukupno IVIG, tijekom 2-5 dana"
+]
+],
+"ask": [
+"Vitalni kapacitet i inspiratorni tlak svakih 2-4 h",
+"Fleksija vrata, brojanje do 20 u jednom dahu, gutanje",
+"ABS: porast CO2 je kasni znak",
+"Okidač: infekcija, novi lijek, operacija",
+"RTG srca i pluća"
+],
+"pearl": "Pacijent izgleda mirno jer mišići lica ne pokazuju muku.",
+"steps": [
+{
+"h": "Rano podupri disanje",
+"d": [],
+"n": "Posjedni, aspiracija, NIV prije nego CO2 prijeđe 45 mmHg ako su sekreti pod kontrolom. Intubiraj elektivno."
+},
+{
+"h": "Intubacija",
+"d": [
+"Rokuronij · 0,6 mg/kg i.v.",
+"Ketamin · 1-2 mg/kg i.v."
+],
+"n": "Rokuronij u pola uobičajene doze: vrlo osjetljivi, učinak produljen. Reverzija: sugamadeks 2-4 mg/kg i.v."
+},
+{
+"h": "Obustavi piridostigmin",
+"d": [],
+"n": "Dok je intubiran ili pun sekreta. Vrati kad je bolje."
+},
+{
+"h": "Brza imunoterapija, odaberi jedno",
+"d": [
+"Izmjena plazme · 5 postupaka",
+"Imunoglobulin · 0,4 g/kg/dan i.v., 5 dana"
+],
+"n": "Izmjena plazme djeluje brže. IVIG u početku sporo."
+},
+{
+"h": "Liječi infekciju",
+"d": [
+"Ceftriakson · 2 g i.v. dnevno"
+],
+"n": "U 100 ml kroz 30 min. Biraj lijekove koji ne blokiraju neuromuskularnu spojnicu."
+}
+],
+"warn": [
+"Fluorokinoloni, makrolidi, aminoglikozidi, i.v. magnezij, beta-blokatori: respiratorno zatajenje",
+"Visoke doze kortikosteroida bez osiguranog dišnog puta",
+"Osloniti se na SpO2 ili ABS",
+"Suksametonij u normalnoj dozi: nepredvidiv odgovor"
+],
+"call": [
+"Vitalni kapacitet ispod 20 ml/kg ili loše gutanje → JIL",
+"Svaka kriza → neurolog za izmjenu plazme ili IVIG"
+],
+"out": [
+"Kretanje vitalnog kapaciteta",
+"Novi lijekovi pregledani jedan po jedan",
+"Liječen okidač",
+"Ništa na usta ako loše guta"
+],
+"kw": [
+"ptoza",
+"diplopija, dvoslike",
+"disfagija",
+"miastenija gravis",
+"respiratorno zatajenje"
+],
+"ref": "MGFA international consensus 2016 and 2020"
+},
+{
+"id": "113",
+"sp": "neuro",
+"t": "Akutna kompresija leđne moždine",
+"s": "Slabe noge, senzorna razina, retencija ili utrnulost sedla",
+"sev": "max",
+"k": [
+[
+"16 mg",
+"deksametazon kod metastaze"
+],
+[
+"> 200 ml",
+"rezidualni urin: sumnja na kaudu ekvinu"
+],
+[
+"Cijela kralježnica",
+"MR, ne samo bolna razina"
+]
+],
+"ask": [
+"Hitni MR cijele kralježnice",
+"Rezidualni urin, perinealni osjet, tonus sfinktera",
+"Točno vrijeme gubitka snage u nogama",
+"CRP, hemokulture ako ima vrućicu, INR",
+"Karcinom, intravenska uporaba droga, antikoagulansi"
+],
+"pearl": "Tko na operaciju dođe hodajući, odlazi hodajući. Tko dođe paraliziran, rijetko se oporavi.",
+"steps": [
+{
+"h": "Zaštiti kralježnicu",
+"d": [],
+"n": "Ležeći ravno, u osovini, ako je nestabilna ili trauma. Urinarni kateter kod retencije."
+},
+{
+"h": "Metastaza s deficitom",
+"d": [
+"Deksametazon · 16 mg p.o. ili i.v."
+],
+"n": "I.v. kroz 5 min. Zatim 16 mg dnevno u 1-2 doze do operacije ili radioterapije."
+},
+{
+"h": "Epiduralni apsces: kulture, zatim antibiotici",
+"d": [
+"Vankomicin · 25-30 mg/kg i.v.",
+"Ceftriakson · 2 g i.v. svakih 12 h"
+],
+"n": "Vankomicin 15 mg/min ili sporije. Ceftriakson kroz 30 min. Bez odgode kod deficita ili sepse."
+},
+{
+"h": "Epiduralni hematom",
+"d": [],
+"n": "Odmah reverzija antikoagulansa i operacija."
+},
+{
+"h": "Bol",
+"d": [
+"Morfin · 2-5 mg i.v.",
+"Paracetamol · 1 g i.v."
+],
+"n": "Morfin svakih 5-10 min do učinka. Paracetamol kroz 15 min."
+}
+],
+"warn": [
+"Čekati inkontinenciju: kasni je znak",
+"MR ograničen na slabinsku kralježnicu kod slabosti nogu",
+"Rutinske visoke doze metilprednizolona kod traume",
+"Kortikosteroidi prije biopsije ako je vjerojatan limfom, a nema deficita"
+],
+"call": [
+"Potvrđena kompresija → odmah spinalni kirurg",
+"Metastatska → onkolog i radioterapija isti dan"
+],
+"out": [
+"Snaga, razina i sfinkteri upisani s vremenom",
+"Mjehur ispražnjen",
+"Napravljen MR ili prihvaćen premještaj"
+],
+"kw": [
+"cauda equina",
+"parapareza",
+"retencija urina",
+"bol u leđima",
+"epiduralni apsces",
+"metastaza"
+],
+"ref": "NICE NG234 2023, IDSA vertebral osteomyelitis 2015"
+},
+{
+"id": "114",
+"sp": "neuro",
+"t": "Povišen intrakranijski tlak i hernijacija",
+"s": "Pad svijesti, široka zjenica, decerebracija ili dekortikacija",
+"sev": "max",
+"k": [
+[
+"Uzglavlje 30°",
+"vrat ravno, prvi korak"
+],
+[
+"0,5-1 g/kg",
+"manitol"
+],
+[
+"PaCO2 30-35",
+"samo kao most"
+]
+],
+"ask": [
+"GCS i zjenice svakih 15 min",
+"CT čim je dišni put siguran",
+"Natrij, osmolalnost, glukoza, ABS",
+"Koagulacija i antikoagulansi"
+],
+"pearl": "Bradikardija uz hipertenziju i nepravilno disanje: već hernira.",
+"steps": [
+{
+"h": "Jednostavne mjere",
+"d": [],
+"n": "Uzglavlje 30°, vrat u sredini, olabavi ovratnik i traku tubusa. SpO2 ≥ 94 %, sistolički ≥ 110 mmHg."
+},
+{
+"h": "Dišni put, GCS ≤ 8",
+"d": [
+"Propofol · 1-2 mg/kg i.v.",
+"Rokuronij · 1,2 mg/kg i.v."
+],
+"n": "Ako je tlak nizak: ketamin 1-2 mg/kg i.v. umjesto propofola. Izbjegavaj hipotenziju."
+},
+{
+"h": "Osmotska terapija, odaberi jedno",
+"d": [
+"Manitol 20 % · 0,5-1 g/kg i.v.",
+"NaCl 3 % · 250 ml i.v.",
+"NaCl 23,4 % · 30 ml i.v."
+],
+"n": "Kroz 10-20 min. 23,4 % samo na CVK. Kod hipotenzije daj hipertonični NaCl."
+},
+{
+"h": "Zjenica i dalje široka",
+"d": [],
+"n": "Hiperventiliraj do PaCO2 30-35 mmHg samo na putu do operacije."
+},
+{
+"h": "Edem oko tumora",
+"d": [
+"Deksametazon · 10 mg i.v."
+],
+"n": "Zatim 4 mg svakih 6 h. Ne kod moždanog udara, krvarenja ili traume."
+}
+],
+"warn": [
+"Lumbalna punkcija prije CT-a",
+"Hipotonične otopine ili glukoza",
+"Dugotrajna hiperventilacija: izaziva ishemiju",
+"Nitroprusid, ili snižavanje tlaka kod Cushingova refleksa"
+],
+"call": [
+"Bilo koji znak hernijacije → odmah neurokirurg, i prije nalaza CT-a",
+"Hidrocefalus → ventrikularna drenaža"
+],
+"out": [
+"Zjenice provjerene nakon svake doze",
+"Natrij ispod 155-160 mEq/L",
+"MAP ≥ 80 mmHg",
+"Diureza na kateter nakon manitola"
+],
+"kw": [
+"hernijacija",
+"anizokorija",
+"Cushingov refleks",
+"intrakranijska hipertenzija",
+"koma"
+],
+"ref": "Neurocritical Care Society ENLS, Brain Trauma Foundation 2016"
+},
+{
+"id": "115",
+"sp": "neuro",
+"t": "Koma nepoznatog uzroka",
+"s": "GCS ≤ 8 bez jasnog uzroka",
+"sev": "max",
+"k": [
+[
+"Glukoza",
+"u prvoj minuti"
+],
+[
+"Zjenice",
+"strukturno ili toksično?"
+],
+[
+"Bazilarna",
+"moždani udar koji se previdi"
+]
+],
+"ask": [
+"Glukoza uz krevet",
+"Zjenice, položaj očiju, odgovor na obje strane",
+"ABS s CO i laktatom, natrij, kalcij, amonijak",
+"EKG: QRS i QT",
+"CT uz CT angiografiju"
+],
+"pearl": "Uredan CT: bazilarna arterija, nekonvulzivni napadaj, otrov, infekcija.",
+"steps": [
+{
+"h": "ABC i vrat",
+"d": [],
+"n": "Kisik, temperatura, ovratnik ako je moguća trauma."
+},
+{
+"h": "Što se može odmah poništiti",
+"d": [
+"Glukoza · 25 g i.v.",
+"Nalokson · 0,04-0,4 mg i.v.",
+"Tiamin · 200 mg i.v."
+],
+"n": "Glukoza ako je ispod 60 mg/dL (3,3 mmol/L). Nalokson svakih 2-3 min kod sporog disanja. Tiamin u 100 ml kroz 30 min."
+},
+{
+"h": "Ne štiti dišni put",
+"d": [
+"Ketamin · 1-2 mg/kg i.v.",
+"Rokuronij · 1,2 mg/kg i.v."
+],
+"n": "Upiši neurološki nalaz prije relaksacije."
+},
+{
+"h": "Vrućica ili bez objašnjenja",
+"d": [
+"Ceftriakson · 2 g i.v.",
+"Vankomicin · 25-30 mg/kg i.v.",
+"Aciklovir · 10 mg/kg i.v."
+],
+"n": "Prvo deksametazon 10 mg i.v. Ceftriakson kroz 30 min, aciklovir kroz 1 h, vankomicin 15 mg/min ili sporije. Stariji od 50: dodaj ampicilin 2 g i.v."
+},
+{
+"h": "Devijacija očiju ili diskretni trzaji",
+"d": [
+"Lorazepam · 4 mg i.v."
+],
+"n": "Kroz 2 min. Liječi kao status i zatraži EEG."
+}
+],
+"warn": [
+"Flumazenil kao test: konvulzije",
+"Okriviti alkohol bez CT-a ili glukoze",
+"CT s nezaštićenim dišnim putom",
+"Bez CT angiografije uz znakove moždanog debla"
+],
+"call": [
+"Bazilarna okluzija → centar za trombektomiju",
+"Masa ili hernijacija → neurokirurg",
+"Uzrok nije nađen → JIL, punkcija, EEG"
+],
+"out": [
+"GCS i zjenice svakih 15 min",
+"Anamneza: lijekovi, zadnji put viđen zdrav",
+"Upisan uzrok ili plan"
+],
+"kw": [
+"bez svijesti",
+"ne reagira",
+"nizak GCS",
+"stupor",
+"predoziranje"
+],
+"ref": "Neurocritical Care Society ENLS coma, IDSA meningitis 2004"
+},
+{
+"id": "116",
+"sp": "neuro",
+"t": "Bellova pareza",
+"s": "Cijela polovica lica, uključujući čelo",
+"sev": "mod",
+"k": [
+[
+"Čelo",
+"zahvaćeno: periferna"
+],
+[
+"72 h",
+"za početak kortikosteroida"
+],
+[
+"Oko",
+"to se izgubi"
+]
+],
+"ask": [
+"Može li naborati čelo i zatvoriti oko?",
+"Ostatak neurološkog pregleda, uključujući hod",
+"Pogledaj uho i nepce: ima li vezikula",
+"Glukoza kod dijabetičara",
+"Početak: tijekom sati, ne mjeseci"
+],
+"pearl": "Ako je čelo pošteđeno, to je moždani udar dok se ne dokaže suprotno.",
+"steps": [
+{
+"h": "Potvrdi da je periferna i izolirana",
+"d": [],
+"n": "Slabost uda, diplopija, vertigo ili dizartrija: protokol za moždani udar."
+},
+{
+"h": "Kortikosteroid unutar 72 h",
+"d": [
+"Prednizon · 60 mg p.o. dnevno"
+],
+"n": "5 dana, zatim smanjuj 10 mg na dan (ukupno 10 dana). Alternativa: prednizolon 50 mg p.o. dnevno tijekom 10 dana."
+},
+{
+"h": "Teška ili potpuna paraliza: dodaj antivirotik",
+"d": [
+"Valaciklovir · 1 g p.o. svakih 8 h"
+],
+"n": "7 dana. Nikad sam. Prilagodi kod bubrežnog zatajenja."
+},
+{
+"h": "Vezikule ili jaka bol u uhu (Ramsay Hunt)",
+"d": [
+"Valaciklovir · 1 g p.o. svakih 8 h",
+"Prednizon · 60 mg p.o. dnevno"
+],
+"n": "7-10 dana, pregled ORL-a."
+},
+{
+"h": "Zaštiti oko",
+"d": [],
+"n": "Umjetne suze svakih 1-2 h danju, mast i flaster noću, naočale vani."
+}
+],
+"warn": [
+"Izostaviti zaštitu oka: ulkus rožnice",
+"Antivirotik bez kortikosteroida",
+"Ne kontrolirati glukozu uz kortikosteroide kod dijabetičara",
+"Polagano progresivnu ili obostranu paralizu nazvati Bellovom parezom"
+],
+"call": [
+"Crveno ili bolno oko → oftalmolog za 24 h",
+"Obostrana, ponavljana ili uz druge živce → neurolog"
+],
+"out": [
+"Ostatak pregleda uredan",
+"Upute za oko dane i razumio ih je",
+"Kontrola za 1-2 tjedna",
+"Bez oporavka nakon 3 mjeseca → specijalist"
+],
+"kw": [
+"pareza facijalisa",
+"spušten kut usana",
+"ne može zatvoriti oko",
+"Ramsay Hunt",
+"iskrivljena usta"
+],
+"ref": "AAO-HNS Bell's palsy 2013, AAN 2012"
+},
+{
+"id": "117",
+"sp": "psiq",
+"t": "Agitirani pacijent",
+"s": "Opasan za sebe ili druge, ne smiruje se riječima",
+"sev": "high",
+"k": [
+[
+"5 min",
+"prvo pokušaj razgovorom"
+],
+[
+"Glukoza",
+"i SpO2: uvijek"
+],
+[
+"15 min",
+"ponovno procijeni svaku dozu"
+]
+],
+"ask": [
+"Glukoza, SpO2, temperatura, puls što prije",
+"Somatski uzrok? Vrućica, dezorijentacija, abnormalni vitalni znakovi, stariji od 45 bez anamneze",
+"Alkohol, stimulansi, apstinencija",
+"EKG kad se smiri: QTc"
+],
+"pearl": "Bez psihijatrijske anamneze: somatski uzrok dok se ne dokaže suprotno.",
+"steps": [
+{
+"h": "Deeskaliraj",
+"d": [],
+"n": "Govori jedna osoba, dvije duljine ruke udaljena, slobodan izlaz, ponudi izbor. Zaštitari izvan vidokruga."
+},
+{
+"h": "Prihvaća lijek na usta",
+"d": [
+"Lorazepam · 1-2 mg p.o.",
+"Olanzapin · 10 mg p.o."
+],
+"n": "Odaberi jedan. Lorazepam: apstinencija ili stimulansi. Olanzapin: psihoza."
+},
+{
+"h": "Odbija: intramuskularno, odaberi jedno",
+"d": [
+"Droperidol · 5 mg i.m. + midazolam · 5 mg i.m.",
+"Haloperidol · 5 mg i.m. + midazolam · 5 mg i.m.",
+"Olanzapin · 10 mg i.m. sam"
+],
+"n": "Ponovi jednom nakon 15-20 min po potrebi (olanzapin: nakon 2 h). Stariji od 65 ili krhak: pola doze ili manje."
+},
+{
+"h": "Neposredna opasnost po život",
+"d": [
+"Ketamin · 4 mg/kg i.m.",
+"Ketamin · 1 mg/kg i.v."
+],
+"n": "I.v. kroz 1-2 min. Samo ako si spreman intubirati."
+},
+{
+"h": "Nakon svake sedacije",
+"d": [],
+"n": "Na bok, SpO2 i kapnografija, tlak svakih 5-15 min, rano prekini sputavanje."
+}
+],
+"warn": [
+"Sputavanje licem prema dolje ili pritisak na prsa: ubija",
+"I.m. olanzapin uz parenteralni benzodiazepin ili alkohol: kardiorespiratorni zastoj",
+"Benzodiazepin alkoholiziranom pacijentu bez monitora",
+"Nikad ne potražiti uzrok"
+],
+"call": [
+"Temperatura iznad 39 °C, rigor ili duboka sedacija → JIL",
+"Isključen somatski uzrok → psihijatar"
+],
+"out": [
+"Napravljeni glukoza, temperatura i EKG",
+"Upisani vrijeme i razlog sputavanja",
+"Kontinuirani monitoring dok je sediran"
+],
+"kw": [
+"agresivan",
+"nasilan",
+"agitacija",
+"uznemiren",
+"sputavanje, sapinjanje",
+"sedacija"
+],
+"ref": "ACEP severe agitation 2023, Project BETA 2012"
+},
+{
+"id": "118",
+"sp": "psiq",
+"t": "Delirij kod starijih",
+"s": "Akutna, promjenjiva smetenost s poremećajem pažnje",
+"sev": "high",
+"k": [
+[
+"4AT ≥ 4",
+"vjerojatan delirij"
+],
+[
+"Sati-dani",
+"početak, i koleba"
+],
+[
+"Uzrok",
+"njega treba liječiti"
+]
+],
+"ask": [
+"Glukoza, SpO2, temperatura, mjehur i rektum",
+"Popis lijekova: antikolinergici, benzodiazepini, opioidi",
+"Natrij, kalcij, kreatinin, KKS, urin ako ima simptome",
+"EKG, RTG srca i pluća. CT kod pada, antikoagulansa ili deficita"
+],
+"pearl": "I tihi, pospani pacijent ima delirij, i to s najgorom prognozom.",
+"steps": [
+{
+"h": "Traži i liječi uzrok",
+"d": [],
+"n": "Infekcija, retencija, opstipacija, bol, hipoksija, infarkt, lijekovi, apstinencija."
+},
+{
+"h": "Prvo liječi bol",
+"d": [
+"Paracetamol · 1 g p.o."
+],
+"n": "Svakih 8 h, maks. 3 g/dan. Ispod 50 kg: 15 mg/kg po dozi."
+},
+{
+"h": "Bez lijekova",
+"d": [],
+"n": "Naočale, slušni aparat, obitelj, svjetlo danju, hodanje, voda, ukloni kanile i katetere."
+},
+{
+"h": "Samo ako je opasan ili pati",
+"d": [
+"Haloperidol · 0,5 mg p.o. ili i.m.",
+"Olanzapin · 2,5 mg p.o."
+],
+"n": "Odaberi jedan. Može se ponoviti nakon 30-60 min. Prvo EKG."
+},
+{
+"h": "Parkinson ili demencija s Lewyjevim tjelešcima",
+"d": [
+"Kvetiapin · 12,5-25 mg p.o."
+],
+"n": "Nikad haloperidol."
+}
+],
+"warn": [
+"Haloperidol 5 mg kod starije osobe",
+"Benzodiazepini, osim kod apstinencije od alkohola ili sedativa",
+"Liječiti asimptomatsku bakteriuriju kao uzrok",
+"Fizičko sputavanje ili kateter radi praktičnosti"
+],
+"call": [
+"Sepsa, deficit ili pad GCS-a → reanimacija, CT",
+"Nepoznat uzrok → prijem, gerijatar ili internist"
+],
+"out": [
+"Upisan uzrok",
+"Provjeren mjehur i liječena bol",
+"QTc ispod 500 ms",
+"Obitelj obaviještena: nije demencija"
+],
+"kw": [
+"smetenost",
+"dezorijentacija",
+"starija osoba",
+"večernja smetenost",
+"hipoaktivan",
+"agitacija"
+],
+"ref": "NICE CG103, SIGN 157"
+},
+{
+"id": "119",
+"sp": "psiq",
+"t": "Akutna psihoza",
+"s": "Sumanutosti ili halucinacije uz bistru svijest",
+"sev": "high",
+"k": [
+[
+"Prvo organski",
+"ako je prva epizoda ili stariji od 40"
+],
+[
+"Glasovi",
+"pitaj: naređuju li?"
+],
+[
+"QTc",
+"prije antipsihotika"
+]
+],
+"ask": [
+"Vitalni znakovi, temperatura, glukoza",
+"Orijentacija i pažnja: ako su poremećene, to je delirij",
+"Droge, kortikosteroidi, dopaminergici, apstinencija",
+"Neurološki pregled. CT ako je prva epizoda s atipičnim obilježjima",
+"Test na trudnoću, EKG, elektroliti, TSH"
+],
+"pearl": "Vidne halucinacije uz promjenjivu pažnju upućuju na somatski uzrok.",
+"steps": [
+{
+"h": "Sigurna soba",
+"d": [],
+"n": "Ukloni predmete, dvoje djelatnika, kratke rečenice, ne raspravljaj o sumanutosti."
+},
+{
+"h": "Prihvaća lijek na usta, odaberi jedan",
+"d": [
+"Olanzapin · 10 mg p.o.",
+"Risperidon · 2 mg p.o."
+],
+"n": "Prva epizoda: počni s pola doze. Lorazepam 1-2 mg p.o. ako je vrlo tjeskoban."
+},
+{
+"h": "Odbija i postoji rizik",
+"d": [
+"Haloperidol · 5 mg i.m.",
+"Lorazepam · 2 mg i.m."
+],
+"n": "Oba zajedno. Alternativa: sam olanzapin 10 mg i.m. Ponovno procijeni za 15-30 min."
+},
+{
+"h": "Nijem, ukočen, zadržava položaje: katatonija",
+"d": [
+"Lorazepam · 1-2 mg i.v."
+],
+"n": "Polako kroz 2 min. Poboljšanje za 10-30 min govori u prilog. Prekini antipsihotike."
+}
+],
+"warn": [
+"Proglasiti psihijatrijskim bez temperature, glukoze i ispitane pažnje",
+"Previdjeti autoimuni encefalitis: mlad, konvulzije, abnormalni pokreti",
+"Otpustiti bez pitanja o suicidu i naredbama da ozlijedi",
+"Antipsihotik kod katatonije: može izazvati maligni sindrom"
+],
+"call": [
+"Rizik za sebe ili druge, ili prva epizoda → psihijatar prije otpusta",
+"Vrućica, konvulzije ili promjenjiva svijest → prijem na internu, lumbalna punkcija"
+],
+"out": [
+"Upisan rizik od suicida i nasilja",
+"Pregledani EKG i glukoza",
+"Prisutna odgovorna odrasla osoba",
+"Provjerena distonija nakon haloperidola"
+],
+"kw": [
+"halucinacije",
+"sumanutosti",
+"glasovi",
+"paranoja",
+"shizofrenija",
+"manija"
+],
+"ref": "NICE CG178, ACEP adult psychiatric patient 2017"
+},
+{
+"id": "120",
+"sp": "psiq",
+"t": "Suicidalni rizik",
+"s": "Pokušaj, plan ili misli o smrti",
+"sev": "high",
+"k": [
+[
+"Pitaj izravno",
+"time ne potičeš ideju"
+],
+[
+"Nikad sam",
+"do procjene"
+],
+[
+"Paracetamol",
+"koncentracija kod svakog predoziranja"
+]
+],
+"ask": [
+"Ideje, plan, sredstva, namjera, raniji pokušaji",
+"Što je uzeto, koliko, u koliko sati",
+"Koncentracija paracetamola, EKG, glukoza, test na trudnoću",
+"Alkohol, psihoza, s kim živi"
+],
+"pearl": "Smrtonosnost metode ne mjeri namjeru: pitaj što je pacijent očekivao da će se dogoditi.",
+"steps": [
+{
+"h": "Prvo tijelo",
+"d": [],
+"n": "Liječi predoziranje, ranu ili vješanje. Vidi protokol za otrovanog pacijenta."
+},
+{
+"h": "Stalni nadzor",
+"d": [],
+"n": "Određena jedna osoba. Ukloni lijekove, remene, oštrice i uzice."
+},
+{
+"h": "Razgovaraj nasamo, kad je trijezan",
+"d": [],
+"n": "Koristi strukturirani alat (C-SSRS), zatim razgovaraj s obitelji."
+},
+{
+"h": "Teška uznemirenost",
+"d": [
+"Lorazepam · 1 mg p.o."
+],
+"n": "Jednokratno. Ne ako je intoksiciran ili sediran."
+},
+{
+"h": "Ako je sigurno poći kući",
+"d": [],
+"n": "Pisani sigurnosni plan, sredstva uklonjena, netko uz njega, termin unutar 7 dana."
+}
+],
+"warn": [
+"Osloniti se na ljestvicu ili „ugovor o nesamoozljeđivanju” za otpust",
+"Procjenjivati dok je još intoksiciran",
+"Otpustiti s punom kutijom triciklika, ili bez pitanja o vatrenom oružju",
+"„Traži pažnju”: rečenica koja prethodi mnogim smrtima"
+],
+"call": [
+"Plan s namjerom, nasilna metoda, psihoza ili bez podrške → psihijatar i prijem",
+"Uzet paracetamol, triciklik, blokator kalcijevih kanala ili beta-blokator → toksikolog"
+],
+"out": [
+"Somatski zbrinut",
+"Upisani rizik i obrazloženje",
+"Riješeni pratnja i sredstva",
+"Termin s datumom i satom"
+],
+"kw": [
+"suicidalne misli",
+"samoozljeđivanje",
+"predoziranje",
+"depresija",
+"pokušaj samoubojstva"
+],
+"ref": "NICE NG225 2022, ACEP adult psychiatric patient 2017"
+},
+{
+"id": "121",
+"sp": "psiq",
+"t": "Panični napadaj",
+"s": "Vrhunac straha unutar 10 min, uz uredne nalaze",
+"sev": "mod",
+"k": [
+[
+"10 min",
+"do vrhunca"
+],
+[
+"EKG",
+"kod svakog pacijenta"
+],
+[
+"Isključivanje",
+"tako se postavlja dijagnoza"
+]
+],
+"ask": [
+"EKG, SpO2, temperatura, frekvencija disanja",
+"Glukoza",
+"Rizik od plućne embolije, koronarne bolesti, astme",
+"Droge, kofein, apstinencija od alkohola, štitnjača",
+"Troponin kod boli u prsima i čimbenika rizika"
+],
+"pearl": "SpO2 je u panici normalan: ako je nizak, traži nešto drugo.",
+"steps": [
+{
+"h": "Prvo isključi ono što ubija",
+"d": [],
+"n": "Embolija, infarkt, aritmija, astma, hipoglikemija, apstinencija."
+},
+{
+"h": "Umiri ga i uspori disanje",
+"d": [],
+"n": "Mirno mjesto. Udah na nos 4 s, izdah na usta 6 s, zajedno s liječnikom."
+},
+{
+"h": "Objasni što se događa",
+"d": [],
+"n": "Simptomi su stvarni, prolaze za 20-30 min i ne uzrokuju smrt ni ludilo."
+},
+{
+"h": "Ne smiruje se",
+"d": [
+"Lorazepam · 1 mg p.o."
+],
+"n": "Jednokratno, 0,5 mg kod starijih. Alternativa: diazepam 5 mg p.o."
+},
+{
+"h": "Pri otpustu",
+"d": [],
+"n": "Uputnica za kognitivno-bihevioralnu terapiju i, ako se ponavlja, SSRI kod obiteljskog liječnika."
+}
+],
+"warn": [
+"Disanje u papirnatu vrećicu: hipoksija",
+"Dijagnosticirati paniku uz tahikardiju koja se ne smiruje",
+"Otpustiti s kutijom benzodiazepina",
+"Prva epizoda iznad 40: somatski uzrok dok se ne pokaže drukčije"
+],
+"call": [
+"Abnormalan EKG, SpO2 ispod 95 % ili sinkopa → somatska obrada",
+"Suicidalne misli → psihijatar"
+],
+"out": [
+"Vitalni znakovi ponovno normalni",
+"EKG normalan i potpisan",
+"Pitanje o suicidu i alkoholu postavljeno",
+"Dogovorena kontrola"
+],
+"kw": [
+"anksioznost, tjeskoba",
+"palpitacije",
+"hiperventilacija",
+"trnci",
+"strah od smrti",
+"stezanje u prsima"
+],
+"ref": "NICE CG113"
+},
+{
+"id": "122",
+"sp": "psiq",
+"t": "Akutna distonija",
+"s": "Nagli bolni spazam nakon antipsihotika ili antiemetika",
+"sev": "mod",
+"k": [
+[
+"< 5 dana",
+"od lijeka, obično sati"
+],
+[
+"10-20 min",
+"do odgovora na i.v."
+],
+[
+"Stridor",
+"laringealna: hitno"
+]
+],
+"ask": [
+"Haloperidol, metoklopramid, droperidol, proklorperazin u zadnjim danima",
+"Pri svijesti i orijentiran? U distoniji da",
+"Stridor, glas, SpO2",
+"Temperatura i rigor: maligni sindrom?"
+],
+"pearl": "Ako prođe na antikolinergik, dijagnoza je potvrđena.",
+"steps": [
+{
+"h": "Dišni put",
+"d": [],
+"n": "Stridor ili nizak SpO2: kisik, odmah i.v. liječenje i tim za dišni put."
+},
+{
+"h": "Antikolinergik, odaberi jedan",
+"d": [
+"Difenhidramin · 25-50 mg i.v.",
+"Benzatropin · 1-2 mg i.v.",
+"Biperiden · 2,5-5 mg i.v."
+],
+"n": "I.v. kroz 2-5 min, ili i.m. Ponovi jednom nakon 15-30 min ako je nepotpuno."
+},
+{
+"h": "Ne prolazi",
+"d": [
+"Diazepam · 5 mg i.v."
+],
+"n": "Polako kroz 2 min. Ponovno razmisli: tetanus, konvulzije, nizak kalcij, strihnin."
+},
+{
+"h": "Spriječi povratak, odaberi jedan",
+"d": [
+"Biperiden · 2 mg p.o. svakih 12 h",
+"Benzatropin · 1-2 mg p.o. svakih 12 h"
+],
+"n": "Tijekom 2-3 dana: lijek uzročnik traje dulje od injekcije."
+},
+{
+"h": "Prekini lijek uzročnik",
+"d": [],
+"n": "Upiši ga u karton i reci pacijentu njegov naziv."
+}
+],
+"warn": [
+"Dijagnosticirati histeriju, konvulzije ili tetanus bez pitanja o lijekovima",
+"Otpustiti bez 2-3 dana oralne terapije",
+"Ponovno dati metoklopramid zbog mučnine",
+"Antikolinergik kod glaukoma zatvorenog kuta ili retencije urina bez opreza"
+],
+"call": [
+"Spazam larinksa → reanimacija",
+"Vrućica, rigor ili smetenost → protokol za maligni sindrom"
+],
+"out": [
+"Bez simptoma 1-2 h",
+"Dan oralni lijek",
+"Lijek uzročnik upisan kao nuspojava",
+"Bez vožnje: sedacija"
+],
+"kw": [
+"tortikolis",
+"okulogirna kriza",
+"trizmus",
+"ukočen vrat",
+"isplažen jezik",
+"metoklopramid"
+],
+"ref": "Goldfrank's Toxicologic Emergencies; StatPearls Dystonic Reactions"
+},
+{
+"id": "123",
+"sp": "psiq",
+"t": "Neuroleptički maligni sindrom",
+"s": "Vrućica, rigor poput olovne cijevi i smetenost uz antipsihotike",
+"sev": "max",
+"k": [
+[
+"Dani",
+"do početka, ne sati"
+],
+[
+"CK > 1000",
+"U/L, tipično"
+],
+[
+"Prekini",
+"antipsihotik danas"
+]
+],
+"ask": [
+"Središnja temperatura",
+"CK, kreatinin, kalij, kalcij, ABS",
+"Leukociti, kulture, lumbalna punkcija ako je moguća infekcija",
+"Promjena doze, depo injekcija, prekinuta levodopa?",
+"EKG"
+],
+"pearl": "Sporo, ukočeno, oslabljeni refleksi: maligni. Brzo, tremor, klonus: serotoninski.",
+"steps": [
+{
+"h": "Prekini okidač",
+"d": [],
+"n": "Sve blokatore dopamina, uključujući metoklopramid. Ako je levodopa prekinuta, vrati je."
+},
+{
+"h": "Hladi i hidriraj",
+"d": [
+"NaCl 0,9 % · 1-2 L i.v."
+],
+"n": "U prvim satima, zatim diureza 1-2 ml/kg/h ako je CK visok. Aktivno hlađenje do ispod 38,5 °C."
+},
+{
+"h": "Rigor i agitacija",
+"d": [
+"Lorazepam · 1-2 mg i.v."
+],
+"n": "Kroz 2 min, svakih 4-6 h."
+},
+{
+"h": "Umjeren do težak",
+"d": [
+"Bromokriptin · 2,5 mg na sondu ili p.o. svakih 8 h",
+"Dantrolen · 1-2,5 mg/kg i.v."
+],
+"n": "Dantrolen: svaka bočica od 20 mg u 60 ml sterilne vode, brzi bolus. Zatim 1 mg/kg svakih 6 h, maks. 10 mg/kg/dan."
+},
+{
+"h": "Iznad 41 °C ili ne može disati",
+"d": [
+"Rokuronij · 1,2 mg/kg i.v."
+],
+"n": "Intubiraj i relaksiraj. Izbjegavaj suksametonij: hiperkalijemija."
+}
+],
+"warn": [
+"Još haloperidola zbog agitacije",
+"Paracetamol umjesto fizičkog hlađenja",
+"Ne izmjeriti CK kod ukočenog pacijenta s vrućicom",
+"Bromokriptin ako je moguć serotoninski sindrom"
+],
+"call": [
+"Svaki slučaj → JIL",
+"Anurija, kalij ≥ 6 mEq/L ili refraktorna acidoza → dijaliza"
+],
+"out": [
+"Temperatura svakih 15-30 min",
+"CK, kreatinin i kalij svakih 6-12 h",
+"Tromboprofilaksa",
+"Bez antipsihotika najmanje 2 tjedna"
+],
+"kw": [
+"NMS",
+"rigor, ukočenost",
+"hipertermija",
+"visok CK",
+"haloperidol",
+"smetenost"
+],
+"ref": "Goldfrank's Toxicologic Emergencies, Berman 2011"
+},
+{
+"id": "124",
+"sp": "psiq",
+"t": "Serotoninski sindrom",
+"s": "Klonus, tremor i agitacija nakon serotonergičkog lijeka",
+"sev": "high",
+"k": [
+[
+"Klonus",
+"ključni znak, provjeri gležnjeve"
+],
+[
+"< 24 h",
+"od lijeka ili promjene doze"
+],
+[
+"41 °C",
+"intubiraj i relaksiraj"
+]
+],
+"ask": [
+"Inducibilni, spontani ili okularni klonus (Hunterovi kriteriji)",
+"SSRI, MAO inhibitor, tramadol, linezolid, MDMA, metilensko modrilo",
+"Središnja temperatura",
+"CK, kreatinin, kalij, ABS",
+"EKG: QRS i QT"
+],
+"pearl": "Rigor jači u nogama nego u rukama, uz klonus i proljev: serotoninski.",
+"steps": [
+{
+"h": "Prekini svaki serotonergički lijek",
+"d": [],
+"n": "Većina blagih slučajeva smiri se za 24 h samo na to."
+},
+{
+"h": "Agitacija, tremor, visok tlak",
+"d": [
+"Diazepam · 5-10 mg i.v."
+],
+"n": "Kroz 2-5 min, ponovi svakih 10 min do učinka. Alternativa: lorazepam 2 mg i.v."
+},
+{
+"h": "Umjeren ili bez odgovora",
+"d": [
+"Ciproheptadin · 12 mg p.o. ili na sondu"
+],
+"n": "Zatim 2 mg svaka 2 h do poboljšanja, zatim 8 mg svakih 6 h. Maks. 32 mg/dan."
+},
+{
+"h": "Hipotenzija",
+"d": [
+"Noradrenalin · 0,05-0,1 mcg/kg/min i.v."
+],
+"n": "8 mg u 250 ml glukoze 5 % (32 mcg/ml). Uz MAO inhibitor: nikad dopamin."
+},
+{
+"h": "Iznad 41 °C ili jak rigor",
+"d": [
+"Rokuronij · 1,2 mg/kg i.v."
+],
+"n": "Intubiraj, relaksiraj i aktivno hladi. Toplina dolazi iz mišića."
+}
+],
+"warn": [
+"Fentanil, tramadol ili petidin za bol ili sedaciju",
+"Fizičko sputavanje: povisuje temperaturu i laktat",
+"Paracetamol za vrućicu: ne djeluje",
+"Suksametonij kod hiperkalijemije ili rabdomiolize"
+],
+"call": [
+"Temperatura iznad 38,5 °C, rigor ili nestabilan → JIL",
+"Dvojba s malignim sindromom → toksikolog"
+],
+"out": [
+"Klonus nestaje",
+"Ponovljeni temperatura i CK",
+"Promatraj ≥ 6 h ako je blag, 24 h ako je umjeren",
+"Upisana interakcija"
+],
+"kw": [
+"serotoninska toksičnost",
+"klonus",
+"tremor",
+"hiperrefleksija",
+"SSRI",
+"MDMA, ecstasy",
+"proljev"
+],
+"ref": "Hunter criteria 2003, Boyer NEJM 2005"
+}
+]

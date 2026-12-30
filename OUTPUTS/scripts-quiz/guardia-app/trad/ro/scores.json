@@ -1,0 +1,5085 @@
+[
+{
+"id": "s01",
+"n": "Scala de comă Glasgow",
+"cat": "neuro",
+"use": "Starea de conștiență, orice cauză",
+"items": [
+{
+"t": "Deschiderea ochilor",
+"o": [
+[
+"Spontană",
+4
+],
+[
+"La sunet",
+3
+],
+[
+"La presiune",
+2
+],
+[
+"Absent",
+1
+]
+]
+},
+{
+"t": "Răspuns verbal",
+"o": [
+[
+"Orientat",
+5
+],
+[
+"Confuz",
+4
+],
+[
+"Cuvinte",
+3
+],
+[
+"Sunete",
+2
+],
+[
+"Absent",
+1
+]
+]
+},
+{
+"t": "Cel mai bun răspuns motor",
+"o": [
+[
+"Execută comenzi",
+6
+],
+[
+"Localizează",
+5
+],
+[
+"Flexie normală (retrage)",
+4
+],
+[
+"Flexie anormală",
+3
+],
+[
+"Extensie",
+2
+],
+[
+"Absent",
+1
+]
+]
+}
+],
+"res": [
+[
+3,
+8,
+"Sever",
+"Comă. Evaluează acum calea aeriană: intubează dacă nu e protejată sau dacă GCS scade. Glicemie și CT de urgență."
+],
+[
+9,
+12,
+"Moderat",
+"CT de urgență dacă e traumă sau nu ai o cauză clară. Repetă GCS la 15-30 min."
+],
+[
+13,
+14,
+"Alterare ușoară",
+"Caută cauza: glicemie, medicamente, sepsis, traumatism cranian. La traumă aplică o regulă pentru CT."
+],
+[
+15,
+15,
+"Normal",
+"Nu exclude leziunea intracraniană. La traumă aplică o regulă pentru CT."
+]
+],
+"note": "Notează separat cele trei componente. Punctează partea cea mai bună. Dacă e intubat, notează verbalul cu T: totalul nu e valid.",
+"ref": "Teasdale and Jennett 1974; Teasdale 2014"
+},
+{
+"id": "s02",
+"n": "CURB-65",
+"cat": "pneumo",
+"use": "Pneumonie: acasă sau internare",
+"items": [
+{
+"t": "Confuzie nou apărută",
+"o": [
+[
+"Nu",
+0
+],
+[
+"Da",
+1
+]
+]
+},
+{
+"t": "Uree > 7 mmol/l (BUN > 19 mg/dl)",
+"o": [
+[
+"Nu",
+0
+],
+[
+"Da",
+1
+]
+]
+},
+{
+"t": "Frecvență respiratorie ≥ 30/min",
+"o": [
+[
+"Nu",
+0
+],
+[
+"Da",
+1
+]
+]
+},
+{
+"t": "TAs < 90 sau TAd ≤ 60 mmHg",
+"o": [
+[
+"Nu",
+0
+],
+[
+"Da",
+1
+]
+]
+},
+{
+"t": "Vârsta ≥ 65 de ani",
+"o": [
+[
+"Nu",
+0
+],
+[
+"Da",
+1
+]
+]
+}
+],
+"res": [
+[
+0,
+1,
+"Risc mic",
+"Tratament acasă dacă SpO2 e bună, tolerează oral și are cine să-l ajute."
+],
+[
+2,
+2,
+"Risc intermediar",
+"Internare scurtă sau ambulatoriu strict supravegheat."
+],
+[
+3,
+5,
+"Risc mare",
+"Internează. La 4-5 puncte evaluează pentru ATI."
+]
+],
+"note": "Mortalitatea la 30 de zile în studiul original: 0-1 punct 1,5%, 2 puncte 9%, 3 sau mai multe 22%. Hipoxemia nu se punctează: SpO2 < 92% e motiv de internare.",
+"ref": "Lim 2003"
+},
+{
+"id": "s03",
+"n": "Scorul Wells: embolie pulmonară",
+"cat": "pneumo",
+"use": "Probabilitatea pretest de EP înainte de D-dimeri sau CT",
+"items": [
+{
+"t": "Semne clinice de TVP",
+"o": [
+[
+"Nu",
+0
+],
+[
+"Da",
+3
+]
+]
+},
+{
+"t": "EP este diagnosticul cel mai probabil",
+"o": [
+[
+"Nu",
+0
+],
+[
+"Da",
+3
+]
+]
+},
+{
+"t": "Frecvență cardiacă > 100/min",
+"o": [
+[
+"Nu",
+0
+],
+[
+"Da",
+1.5
+]
+]
+},
+{
+"t": "Imobilizare ≥ 3 zile sau operație în ultimele 4 săptămâni",
+"o": [
+[
+"Nu",
+0
+],
+[
+"Da",
+1.5
+]
+]
+},
+{
+"t": "TVP sau EP în antecedente",
+"o": [
+[
+"Nu",
+0
+],
+[
+"Da",
+1.5
+]
+]
+},
+{
+"t": "Hemoptizie",
+"o": [
+[
+"Nu",
+0
+],
+[
+"Da",
+1
+]
+]
+},
+{
+"t": "Cancer activ (tratat în ultimele 6 luni sau paliativ)",
+"o": [
+[
+"Nu",
+0
+],
+[
+"Da",
+1
+]
+]
+}
+],
+"res": [
+[
+0,
+4,
+"EP improbabilă",
+"D-dimeri (ajustați cu vârsta peste 50 de ani). Negativi → EP exclusă. Pozitivi → angio-CT."
+],
+[
+4.5,
+12.5,
+"EP probabilă",
+"Direct angio-CT, fără D-dimeri. Anticoagulează în așteptare dacă riscul de sângerare e mic."
+]
+],
+"note": "Versiunea cu două niveluri. Nu la pacientul în șoc: ecografie la pat și CT, nu pierde timp cu scorul.",
+"ref": "Wells 2000; van Belle 2006"
+},
+{
+"id": "s04",
+"n": "Scorul Wells: tromboză venoasă profundă",
+"cat": "pneumo",
+"use": "Probabilitatea pretest de TVP",
+"items": [
+{
+"t": "Cancer activ (tratament în ultimele 6 luni sau paliativ)",
+"o": [
+[
+"Nu",
+0
+],
+[
+"Da",
+1
+]
+]
+},
+{
+"t": "Paralizie, pareză sau gips recent la membrul inferior",
+"o": [
+[
+"Nu",
+0
+],
+[
+"Da",
+1
+]
+]
+},
+{
+"t": "Imobilizat la pat ≥ 3 zile sau chirurgie majoră în ultimele 12 săptămâni",
+"o": [
+[
+"Nu",
+0
+],
+[
+"Da",
+1
+]
+]
+},
+{
+"t": "Sensibilitate pe traiectul venelor profunde",
+"o": [
+[
+"Nu",
+0
+],
+[
+"Da",
+1
+]
+]
+},
+{
+"t": "Tot membrul inferior umflat",
+"o": [
+[
+"Nu",
+0
+],
+[
+"Da",
+1
+]
+]
+},
+{
+"t": "Gambă cu > 3 cm mai groasă decât cealaltă",
+"o": [
+[
+"Nu",
+0
+],
+[
+"Da",
+1
+]
+]
+},
+{
+"t": "Edem cu godeu doar la membrul simptomatic",
+"o": [
+[
+"Nu",
+0
+],
+[
+"Da",
+1
+]
+]
+},
+{
+"t": "Vene superficiale colaterale (nu varicoase)",
+"o": [
+[
+"Nu",
+0
+],
+[
+"Da",
+1
+]
+]
+},
+{
+"t": "TVP documentată în antecedente",
+"o": [
+[
+"Nu",
+0
+],
+[
+"Da",
+1
+]
+]
+},
+{
+"t": "Diagnostic alternativ cel puțin la fel de probabil ca TVP",
+"o": [
+[
+"Nu",
+0
+],
+[
+"Da",
+-2
+]
+]
+}
+],
+"res": [
+[
+-2,
+1,
+"TVP improbabilă",
+"D-dimeri. Negativi → TVP exclusă. Pozitivi → ecografie cu compresie."
+],
+[
+2,
+9,
+"TVP probabilă",
+"Ecografie cu compresie. Dacă întârzie, începe anticoagularea când riscul de sângerare e mic. Ecografie negativă cu D-dimeri pozitivi → repetă după circa 1 săptămână."
+]
+],
+"note": "Măsoară gamba la 10 cm sub tuberozitatea tibială.",
+"ref": "Wells 2003"
+},
+{
+"id": "s05",
+"n": "Regula PERC",
+"cat": "pneumo",
+"use": "Excluzi EP fără D-dimeri când suspiciunea e deja mică",
+"items": [
+{
+"t": "Vârsta ≥ 50 de ani",
+"o": [
+[
+"Nu",
+0
+],
+[
+"Da",
+1
+]
+]
+},
+{
+"t": "Frecvență cardiacă ≥ 100/min",
+"o": [
+[
+"Nu",
+0
+],
+[
+"Da",
+1
+]
+]
+},
+{
+"t": "SpO2 < 95% în aer atmosferic",
+"o": [
+[
+"Nu",
+0
+],
+[
+"Da",
+1
+]
+]
+},
+{
+"t": "Hemoptizie",
+"o": [
+[
+"Nu",
+0
+],
+[
+"Da",
+1
+]
+]
+},
+{
+"t": "Tratament cu estrogeni",
+"o": [
+[
+"Nu",
+0
+],
+[
+"Da",
+1
+]
+]
+},
+{
+"t": "TVP sau EP în antecedente",
+"o": [
+[
+"Nu",
+0
+],
+[
+"Da",
+1
+]
+]
+},
+{
+"t": "Edem unilateral de membru inferior",
+"o": [
+[
+"Nu",
+0
+],
+[
+"Da",
+1
+]
+]
+},
+{
+"t": "Operație sau traumă cu internare în ultimele 4 săptămâni",
+"o": [
+[
+"Nu",
+0
+],
+[
+"Da",
+1
+]
+]
+}
+],
+"res": [
+[
+0,
+0,
+"PERC negativ",
+"EP exclusă fără alte investigații, doar dacă suspiciunea ta clinică e mică (< 15%)."
+],
+[
+1,
+8,
+"PERC pozitiv",
+"EP nu e exclusă: cere D-dimeri sau urmează scorul Wells."
+]
+],
+"note": "Nu o folosi dacă suspiciunea e intermediară sau mare, nici în sarcină.",
+"ref": "Kline 2004, 2008"
+},
+{
+"id": "s06",
+"n": "Scorul HEART",
+"cat": "cardio",
+"use": "Durere toracică cu posibil sindrom coronarian acut",
+"items": [
+{
+"t": "Anamneză",
+"o": [
+[
+"Puțin sugestivă",
+0
+],
+[
+"Moderat sugestivă",
+1
+],
+[
+"Foarte sugestivă",
+2
+]
+]
+},
+{
+"t": "EKG",
+"o": [
+[
+"Normal",
+0
+],
+[
+"Modificări nespecifice de repolarizare, BRS sau pacing",
+1
+],
+[
+"Modificare semnificativă de ST",
+2
+]
+]
+},
+{
+"t": "Vârsta",
+"o": [
+[
+"< 45 de ani",
+0
+],
+[
+"45-64 de ani",
+1
+],
+[
+"≥ 65 de ani",
+2
+]
+]
+},
+{
+"t": "Factori de risc",
+"o": [
+[
+"Absent",
+0
+],
+[
+"1-2 factori",
+1
+],
+[
+"≥ 3 factori sau boală aterosclerotică cunoscută",
+2
+]
+]
+},
+{
+"t": "Troponina inițială",
+"o": [
+[
+"≤ limita normală",
+0
+],
+[
+"De 1-3 ori limita",
+1
+],
+[
+"> de 3 ori limita",
+2
+]
+]
+}
+],
+"res": [
+[
+0,
+3,
+"Risc mic",
+"Externarea e rezonabilă dacă troponinele seriate sunt negative și EKG-ul nu se modifică. Control precoce."
+],
+[
+4,
+6,
+"Risc intermediar",
+"Supraveghează: EKG și troponină seriate, consult cardiologic, teste noninvazive."
+],
+[
+7,
+10,
+"Risc mare",
+"Internează. Tratează ca sindrom coronarian acut și discută coronarografia precoce."
+]
+],
+"note": "Nu în STEMI, instabilitate sau o alternativă evidentă, ca disecția. Evenimente majore la 6 săptămâni: circa 1,7%, 17% și 50%. Factori de risc: hipertensiune, colesterol mare, diabet, obezitate, fumat, istoric familial.",
+"ref": "Six 2008; Backus 2013"
+},
+{
+"id": "s07",
+"n": "CHA2DS2-VASc",
+"cat": "cardio",
+"use": "Riscul de AVC în fibrilația atrială",
+"items": [
+{
+"t": "Insuficiență cardiacă sau disfuncție de VS",
+"o": [
+[
+"Nu",
+0
+],
+[
+"Da",
+1
+]
+]
+},
+{
+"t": "Hipertensiune",
+"o": [
+[
+"Nu",
+0
+],
+[
+"Da",
+1
+]
+]
+},
+{
+"t": "Vârsta",
+"o": [
+[
+"< 65 de ani",
+0
+],
+[
+"65-74 de ani",
+1
+],
+[
+"≥ 75 de ani",
+2
+]
+]
+},
+{
+"t": "Diabet",
+"o": [
+[
+"Nu",
+0
+],
+[
+"Da",
+1
+]
+]
+},
+{
+"t": "AVC, AIT sau embolie sistemică în antecedente",
+"o": [
+[
+"Nu",
+0
+],
+[
+"Da",
+2
+]
+]
+},
+{
+"t": "Boală vasculară (infarct miocardic, boală arterială periferică, placă aortică)",
+"o": [
+[
+"Nu",
+0
+],
+[
+"Da",
+1
+]
+]
+},
+{
+"t": "Sex feminin",
+"o": [
+[
+"Nu",
+0
+],
+[
+"Da",
+1
+]
+]
+}
+],
+"res": [
+[
+0,
+0,
+"Risc mic",
+"Fără anticoagulare pentru prevenția AVC."
+],
+[
+1,
+1,
+"Mic spre intermediar",
+"Dacă singurul punct e sexul feminin: fără anticoagulare. Bărbat cu 1 punct: ia în calcul."
+],
+[
+2,
+9,
+"Risc mare",
+"Bărbat ≥ 2 sau femeie ≥ 3: anticoagulează, preferabil cu anticoagulant oral direct. Femeie cu 2: ia în calcul."
+]
+],
+"note": "Stenoză mitrală moderată sau severă ori proteză mecanică: warfarină indiferent de scor. ESC 2024 folosește versiunea fără sex (CHA2DS2-VA): ia în calcul de la 1, recomandă de la 2. Cardioversia cere propriul plan de anticoagulare.",
+"ref": "Lip 2010; ACC/AHA 2023; ESC 2024"
+},
+{
+"id": "s08",
+"n": "HAS-BLED",
+"cat": "cardio",
+"use": "Riscul de sângerare sub anticoagulante",
+"items": [
+{
+"t": "Hipertensiune necontrolată (TAs > 160 mmHg)",
+"o": [
+[
+"Nu",
+0
+],
+[
+"Da",
+1
+]
+]
+},
+{
+"t": "Funcție renală alterată (dializă, transplant sau creatinină > 2,26 mg/dl [200 mcmol/l])",
+"o": [
+[
+"Nu",
+0
+],
+[
+"Da",
+1
+]
+]
+},
+{
+"t": "Funcție hepatică alterată (ciroză, bilirubină > de 2 ori sau transaminaze > de 3 ori normalul)",
+"o": [
+[
+"Nu",
+0
+],
+[
+"Da",
+1
+]
+]
+},
+{
+"t": "AVC în antecedente",
+"o": [
+[
+"Nu",
+0
+],
+[
+"Da",
+1
+]
+]
+},
+{
+"t": "Hemoragie majoră în antecedente sau predispoziție",
+"o": [
+[
+"Nu",
+0
+],
+[
+"Da",
+1
+]
+]
+},
+{
+"t": "INR labil sub warfarină",
+"o": [
+[
+"Nu",
+0
+],
+[
+"Da",
+1
+]
+]
+},
+{
+"t": "Vârsta > 65 de ani",
+"o": [
+[
+"Nu",
+0
+],
+[
+"Da",
+1
+]
+]
+},
+{
+"t": "Antiagregante sau AINS",
+"o": [
+[
+"Nu",
+0
+],
+[
+"Da",
+1
+]
+]
+},
+{
+"t": "Alcool ≥ 8 băuturi pe săptămână",
+"o": [
+[
+"Nu",
+0
+],
+[
+"Da",
+1
+]
+]
+}
+],
+"res": [
+[
+0,
+2,
+"Risc mic spre moderat",
+"Anticoagulează dacă e indicat. Urmărire obișnuită."
+],
+[
+3,
+9,
+"Risc mare",
+"Corectează factorii modificabili: TA, AINS, alcool, INR. Control precoce."
+]
+],
+"note": "Un scor mare nu e motiv să refuzi anticoagularea.",
+"ref": "Pisters 2010"
+},
+{
+"id": "s09",
+"n": "NIHSS",
+"cat": "neuro",
+"use": "Severitatea AVC",
+"items": [
+{
+"t": "1a. Starea de conștiență",
+"o": [
+[
+"Alert",
+0
+],
+[
+"Somnolent, se trezește la stimuli minori",
+1
+],
+[
+"Necesită stimuli repetați sau dureroși",
+2
+],
+[
+"Comă sau doar răspunsuri reflexe",
+3
+]
+]
+},
+{
+"t": "1b. Întrebări: luna și vârsta",
+"o": [
+[
+"Ambele corecte",
+0
+],
+[
+"Una corectă",
+1
+],
+[
+"Niciuna corectă",
+2
+]
+]
+},
+{
+"t": "1c. Comenzi: închide ochii, strânge pumnul",
+"o": [
+[
+"Le execută pe ambele",
+0
+],
+[
+"Execută una",
+1
+],
+[
+"Nu execută niciuna",
+2
+]
+]
+},
+{
+"t": "2. Privirea orizontală",
+"o": [
+[
+"Normal",
+0
+],
+[
+"Pareză parțială",
+1
+],
+[
+"Deviație forțată",
+2
+]
+]
+},
+{
+"t": "3. Câmp vizual",
+"o": [
+[
+"Normal",
+0
+],
+[
+"Hemianopsie parțială",
+1
+],
+[
+"Hemianopsie completă",
+2
+],
+[
+"Bilaterală sau orb",
+3
+]
+]
+},
+{
+"t": "4. Pareză facială",
+"o": [
+[
+"Absent",
+0
+],
+[
+"Minoră",
+1
+],
+[
+"Parțială (etajul inferior)",
+2
+],
+[
+"Completă",
+3
+]
+]
+},
+{
+"t": "5a. Brațul stâng, 10 secunde",
+"o": [
+[
+"Nu cade",
+0
+],
+[
+"Cade, dar nu atinge patul",
+1
+],
+[
+"Oarecare efort antigravitațional",
+2
+],
+[
+"Fără efort antigravitațional",
+3
+],
+[
+"Nicio mișcare",
+4
+]
+]
+},
+{
+"t": "5b. Brațul drept, 10 secunde",
+"o": [
+[
+"Nu cade",
+0
+],
+[
+"Cade, dar nu atinge patul",
+1
+],
+[
+"Oarecare efort antigravitațional",
+2
+],
+[
+"Fără efort antigravitațional",
+3
+],
+[
+"Nicio mișcare",
+4
+]
+]
+},
+{
+"t": "6a. Piciorul stâng, 5 secunde",
+"o": [
+[
+"Nu cade",
+0
+],
+[
+"Cade, dar nu atinge patul",
+1
+],
+[
+"Oarecare efort antigravitațional",
+2
+],
+[
+"Fără efort antigravitațional",
+3
+],
+[
+"Nicio mișcare",
+4
+]
+]
+},
+{
+"t": "6b. Piciorul drept, 5 secunde",
+"o": [
+[
+"Nu cade",
+0
+],
+[
+"Cade, dar nu atinge patul",
+1
+],
+[
+"Oarecare efort antigravitațional",
+2
+],
+[
+"Fără efort antigravitațional",
+3
+],
+[
+"Nicio mișcare",
+4
+]
+]
+},
+{
+"t": "7. Ataxia membrelor",
+"o": [
+[
+"Absentă",
+0
+],
+[
+"Un membru",
+1
+],
+[
+"Două membre",
+2
+]
+]
+},
+{
+"t": "8. Sensibilitate",
+"o": [
+[
+"Normal",
+0
+],
+[
+"Pierdere ușoară-moderată",
+1
+],
+[
+"Pierdere severă sau totală",
+2
+]
+]
+},
+{
+"t": "9. Limbaj",
+"o": [
+[
+"Normal",
+0
+],
+[
+"Afazie ușoară-moderată",
+1
+],
+[
+"Afazie severă",
+2
+],
+[
+"Mut sau afazie globală",
+3
+]
+]
+},
+{
+"t": "10. Dizartrie",
+"o": [
+[
+"Normal",
+0
+],
+[
+"Ușoară-moderată",
+1
+],
+[
+"Severă sau neinteligibilă",
+2
+]
+]
+},
+{
+"t": "11. Extincție și neglijență",
+"o": [
+[
+"Absent",
+0
+],
+[
+"O modalitate",
+1
+],
+[
+"Severă sau mai mult de o modalitate",
+2
+]
+]
+}
+],
+"res": [
+[
+0,
+0,
+"Fără deficit punctat",
+"Nu exclude AVC: verifică mersul, echilibrul și simptomele tranzitorii."
+],
+[
+1,
+4,
+"AVC minor",
+"Dacă deficitul e invalidant, tratează ca AVC acut: evaluează tromboliza. Dacă nu, dublă antiagregare după excluderea hemoragiei."
+],
+[
+5,
+15,
+"AVC moderat",
+"Tromboliză dacă e în fereastră și fără contraindicații. Angio-CT: de la 6 puncte evaluează trombectomia."
+],
+[
+16,
+20,
+"AVC moderat-sever",
+"Tromboliză dacă e eligibil și evaluare urgentă pentru trombectomie. Unitate de AVC."
+],
+[
+21,
+42,
+"AVC sever",
+"Aceeași evaluare pentru reperfuzie. Atenție la calea aeriană și edemul cerebral. ATI sau unitate de AVC."
+]
+],
+"note": "Punctează ce face pacientul, nu ce crezi că poate face. Subestimează AVC-ul de circulație posterioară. Amputație, artrodeză sau intubație: notează netestabil, 0 puncte.",
+"ref": "Brott 1989; NINDS"
+},
+{
+"id": "s10",
+"n": "qSOFA",
+"cat": "infecto",
+"use": "Suspiciune de infecție: risc de evoluție nefavorabilă",
+"items": [
+{
+"t": "Frecvență respiratorie ≥ 22/min",
+"o": [
+[
+"Nu",
+0
+],
+[
+"Da",
+1
+]
+]
+},
+{
+"t": "Stare mentală alterată (GCS < 15)",
+"o": [
+[
+"Nu",
+0
+],
+[
+"Da",
+1
+]
+]
+},
+{
+"t": "TAs ≤ 100 mmHg",
+"o": [
+[
+"Nu",
+0
+],
+[
+"Da",
+1
+]
+]
+}
+],
+"res": [
+[
+0,
+1,
+"Fără risc mare după qSOFA",
+"Nu exclude sepsisul. Dacă îl suspectezi: lactat, NEWS2 și SOFA."
+],
+[
+2,
+3,
+"Risc mare",
+"Tratează ca posibil sepsis: lactat, culturi, antibiotic precoce, caută disfuncții de organ, monitorizare atentă."
+]
+],
+"note": "Surviving Sepsis Campaign nu recomandă qSOFA ca unic instrument de screening, din cauza sensibilității mici.",
+"ref": "Seymour 2016; Sepsis-3 2016; SSC 2021"
+},
+{
+"id": "s11",
+"n": "SOFA",
+"cat": "infecto",
+"use": "Disfuncție de organ în suspiciunea de sepsis",
+"items": [
+{
+"t": "Respirator: PaO2/FiO2 în mmHg",
+"o": [
+[
+"≥ 400",
+0
+],
+[
+"300-399",
+1
+],
+[
+"200-299 sau < 200 fără suport ventilator",
+2
+],
+[
+"100-199 cu suport ventilator",
+3
+],
+[
+"< 100 cu suport ventilator",
+4
+]
+]
+},
+{
+"t": "Trombocite × 1000/mm³",
+"o": [
+[
+"≥ 150",
+0
+],
+[
+"100-149",
+1
+],
+[
+"50-99",
+2
+],
+[
+"20-49",
+3
+],
+[
+"< 20",
+4
+]
+]
+},
+{
+"t": "Bilirubină în mg/dl [mcmol/l]",
+"o": [
+[
+"< 1.2 [< 20]",
+0
+],
+[
+"1.2-1.9 [20-32]",
+1
+],
+[
+"2.0-5.9 [33-101]",
+2
+],
+[
+"6.0-11.9 [102-204]",
+3
+],
+[
+"≥ 12 [> 204]",
+4
+]
+]
+},
+{
+"t": "Cardiovascular (doze în mcg/kg/min timp de ≥ 1 h)",
+"o": [
+[
+"TAM ≥ 70 mmHg",
+0
+],
+[
+"TAM < 70 mmHg",
+1
+],
+[
+"Dopamină ≤ 5 sau dobutamină în orice doză",
+2
+],
+[
+"Dopamină > 5 sau adrenalină ori noradrenalină ≤ 0,1",
+3
+],
+[
+"Dopamină > 15 sau adrenalină ori noradrenalină > 0,1",
+4
+]
+]
+},
+{
+"t": "Scala de comă Glasgow",
+"o": [
+[
+"15",
+0
+],
+[
+"13-14",
+1
+],
+[
+"10-12",
+2
+],
+[
+"6-9",
+3
+],
+[
+"< 6",
+4
+]
+]
+},
+{
+"t": "Creatinină în mg/dl [mcmol/l] sau diureză",
+"o": [
+[
+"< 1.2 [< 110]",
+0
+],
+[
+"1.2-1.9 [110-170]",
+1
+],
+[
+"2.0-3.4 [171-299]",
+2
+],
+[
+"3,5-4,9 [300-440] sau diureză < 500 ml/zi",
+3
+],
+[
+"≥ 5,0 [> 440] sau diureză < 200 ml/zi",
+4
+]
+]
+}
+],
+"res": [
+[
+0,
+1,
+"Fără disfuncție semnificativă",
+"Sepsis improbabil prin definiție, dar reevaluează dacă suspectezi infecție."
+],
+[
+2,
+6,
+"Disfuncție de organ",
+"Dacă e o creștere acută de ≥ 2 puncte prin infecție: sepsis. Antibiotic, lactat, lichide, controlul sursei."
+],
+[
+7,
+9,
+"Disfuncție moderată-severă",
+"Sepsis cu mai multe organe afectate: evaluare pentru ATI."
+],
+[
+10,
+24,
+"Disfuncție multiorganică severă",
+"ATI acum. Mortalitate foarte mare."
+]
+],
+"note": "Contează schimbarea față de valoarea de bază (consideră 0 dacă nu se știe de o boală anterioară). O creștere ≥ 2 puncte înseamnă circa 10% mortalitate în spital. În 2025 s-a publicat un SOFA-2 actualizat, cu alte praguri: acesta este cel original, folosit în definiția Sepsis-3.",
+"ref": "Vincent 1996; Sepsis-3 2016"
+},
+{
+"id": "s12",
+"n": "NEWS2",
+"cat": "shock",
+"use": "Depistarea precoce a deteriorării",
+"items": [
+{
+"t": "Frecvență respiratorie pe minut",
+"o": [
+[
+"12-20",
+0
+],
+[
+"9-11",
+1
+],
+[
+"21-24",
+2
+],
+[
+"≤ 8",
+3
+],
+[
+"≥ 25",
+3
+]
+]
+},
+{
+"t": "SpO2: scala 1 la majoritatea pacienților, scala 2 doar în insuficiența hipercapnică confirmată (țintă 88-92%)",
+"o": [
+[
+"Scala 1: ≥ 96%",
+0
+],
+[
+"Scala 1: 94-95%",
+1
+],
+[
+"Scala 1: 92-93%",
+2
+],
+[
+"Scala 1: ≤ 91%",
+3
+],
+[
+"Scala 2: 88-92% sau ≥ 93% în aer",
+0
+],
+[
+"Scala 2: 86-87% sau 93-94% cu oxigen",
+1
+],
+[
+"Scala 2: 84-85% sau 95-96% cu oxigen",
+2
+],
+[
+"Scala 2: ≤ 83% sau ≥ 97% cu oxigen",
+3
+]
+]
+},
+{
+"t": "Aer sau oxigen",
+"o": [
+[
+"Aer atmosferic",
+0
+],
+[
+"Oxigen suplimentar",
+2
+]
+]
+},
+{
+"t": "TAs în mmHg",
+"o": [
+[
+"111-219",
+0
+],
+[
+"101-110",
+1
+],
+[
+"91-100",
+2
+],
+[
+"≤ 90",
+3
+],
+[
+"≥ 220",
+3
+]
+]
+},
+{
+"t": "Puls pe minut",
+"o": [
+[
+"51-90",
+0
+],
+[
+"41-50",
+1
+],
+[
+"91-110",
+1
+],
+[
+"111-130",
+2
+],
+[
+"≤ 40",
+3
+],
+[
+"≥ 131",
+3
+]
+]
+},
+{
+"t": "Stare de conștiență",
+"o": [
+[
+"Alert",
+0
+],
+[
+"Confuzie nou apărută, răspunde doar la voce sau durere ori nu răspunde",
+3
+]
+]
+},
+{
+"t": "Temperatură",
+"o": [
+[
+"36,1-38,0 °C",
+0
+],
+[
+"35,1-36,0 °C",
+1
+],
+[
+"38,1-39,0 °C",
+1
+],
+[
+"≥ 39,1 °C",
+2
+],
+[
+"≤ 35,0 °C",
+3
+]
+]
+}
+],
+"res": [
+[
+0,
+4,
+"Mic",
+"Monitorizare pe secție: la 12 h cu 0 puncte, la 4-6 h cu 1-4. Dacă un singur parametru are 3: evaluare urgentă și control din oră în oră."
+],
+[
+5,
+6,
+"Mediu",
+"Evaluare medicală urgentă. Funcții vitale cel puțin din oră în oră. Gândește-te la sepsis."
+],
+[
+7,
+20,
+"Mare",
+"Evaluare de urgență de către echipa ATI. Monitorizare continuă."
+]
+],
+"note": "Nu la pacienți sub 16 ani sau în sarcină.",
+"ref": "Royal College of Physicians 2017"
+},
+{
+"id": "s13",
+"n": "Scorul Glasgow-Blatchford",
+"cat": "gastro",
+"use": "Hemoragie digestivă superioară: cine poate pleca acasă",
+"items": [
+{
+"t": "BUN în mg/dl [uree în mmol/l]",
+"o": [
+[
+"< 18.2 [< 6.5]",
+0
+],
+[
+"18.2-22.3 [6.5-7.9]",
+2
+],
+[
+"22.4-27.9 [8.0-9.9]",
+3
+],
+[
+"28-69.9 [10.0-24.9]",
+4
+],
+[
+"≥ 70 [≥ 25]",
+6
+]
+]
+},
+{
+"t": "Hemoglobină în g/dl",
+"o": [
+[
+"Bărbat ≥ 13 sau femeie ≥ 12",
+0
+],
+[
+"Bărbat 12,0-12,9",
+1
+],
+[
+"Bărbat 10,0-11,9",
+3
+],
+[
+"Bărbat < 10",
+6
+],
+[
+"Femeie 10,0-11,9",
+1
+],
+[
+"Femeie < 10",
+6
+]
+]
+},
+{
+"t": "TAs în mmHg",
+"o": [
+[
+"≥ 110",
+0
+],
+[
+"100-109",
+1
+],
+[
+"90-99",
+2
+],
+[
+"< 90",
+3
+]
+]
+},
+{
+"t": "Puls ≥ 100/min",
+"o": [
+[
+"Nu",
+0
+],
+[
+"Da",
+1
+]
+]
+},
+{
+"t": "Melenă",
+"o": [
+[
+"Nu",
+0
+],
+[
+"Da",
+1
+]
+]
+},
+{
+"t": "Sincopă",
+"o": [
+[
+"Nu",
+0
+],
+[
+"Da",
+2
+]
+]
+},
+{
+"t": "Boală hepatică",
+"o": [
+[
+"Nu",
+0
+],
+[
+"Da",
+2
+]
+]
+},
+{
+"t": "Insuficiență cardiacă",
+"o": [
+[
+"Nu",
+0
+],
+[
+"Da",
+2
+]
+]
+}
+],
+"res": [
+[
+0,
+1,
+"Risc foarte mic",
+"Externare cu endoscopie precoce în ambulatoriu dacă nu există alt motiv de internare."
+],
+[
+2,
+6,
+"Necesită internare",
+"Inhibitor de pompă de protoni, resuscitare și endoscopie în 24 h."
+],
+[
+7,
+23,
+"Risc mare",
+"Probabilitate mare să necesite tratament endoscopic sau transfuzie. Pat monitorizat, resuscitare, endoscopie în 24 h după stabilizare."
+]
+],
+"note": "Singurul prag validat pentru externare este 0-1.",
+"ref": "Blatchford 2000; Stanley 2017; ESGE 2021; ACG 2021"
+},
+{
+"id": "s14",
+"n": "Regula canadiană pentru CT cranian",
+"cat": "trauma",
+"use": "Traumatism cranian minor: cine are nevoie de CT",
+"items": [
+{
+"t": "GCS < 15 la 2 h de la traumatism (risc mare)",
+"o": [
+[
+"Nu",
+0
+],
+[
+"Da",
+1
+]
+]
+},
+{
+"t": "Suspiciune de fractură craniană deschisă sau înfundată (risc mare)",
+"o": [
+[
+"Nu",
+0
+],
+[
+"Da",
+1
+]
+]
+},
+{
+"t": "Orice semn de fractură de bază de craniu (risc mare)",
+"o": [
+[
+"Nu",
+0
+],
+[
+"Da",
+1
+]
+]
+},
+{
+"t": "Vărsături ≥ 2 episoade (risc mare)",
+"o": [
+[
+"Nu",
+0
+],
+[
+"Da",
+1
+]
+]
+},
+{
+"t": "Vârsta ≥ 65 de ani (risc mare)",
+"o": [
+[
+"Nu",
+0
+],
+[
+"Da",
+1
+]
+]
+},
+{
+"t": "Amnezie de ≥ 30 min înainte de impact (risc mediu)",
+"o": [
+[
+"Nu",
+0
+],
+[
+"Da",
+1
+]
+]
+},
+{
+"t": "Mecanism periculos: pieton lovit, ejectat, cădere > 1 m sau 5 trepte (risc mediu)",
+"o": [
+[
+"Nu",
+0
+],
+[
+"Da",
+1
+]
+]
+}
+],
+"res": [
+[
+0,
+0,
+"Nu necesită CT",
+"Externare cu semne de alarmă în scris și însoțitor, dacă restul evaluării e normal."
+],
+[
+1,
+7,
+"CT indicat",
+"Cere CT cranian. Criteriile de risc mare prezic intervenția neurochirurgicală."
+]
+],
+"note": "Doar la GCS 13-15 cu pierdere de conștiență constatată de martori, amnezie sau dezorientare. Nu o aplica la anticoagulați, tulburări de coagulare, convulsii, deficit focal, sarcină sau vârsta < 16: decide direct CT-ul.",
+"ref": "Stiell 2001"
+},
+{
+"id": "s15",
+"n": "Regula canadiană pentru coloana cervicală",
+"cat": "trauma",
+"use": "Imagistică cervicală la traumatizatul conștient și stabil",
+"items": [
+{
+"t": "Vârsta ≥ 65 de ani",
+"o": [
+[
+"Nu",
+0
+],
+[
+"Da",
+1
+]
+]
+},
+{
+"t": "Mecanism periculos: cădere ≥ 1 m sau 5 trepte, încărcare axială, accident cu viteză mare, răsturnare, ejectare, vehicul motorizat de agrement, coliziune cu bicicleta",
+"o": [
+[
+"Nu",
+0
+],
+[
+"Da",
+1
+]
+]
+},
+{
+"t": "Parestezii la nivelul membrelor",
+"o": [
+[
+"Nu",
+0
+],
+[
+"Da",
+1
+]
+]
+},
+{
+"t": "NICIUN factor de risc mic prezent. Factori de risc mic: tamponare simplă din spate, stă în șezut în UPU, a mers oricând, durere cervicală apărută tardiv, fără sensibilitate pe linia mediană",
+"o": [
+[
+"Nu",
+0
+],
+[
+"Da",
+1
+]
+]
+},
+{
+"t": "Nu poate roti activ gâtul 45° la stânga și la dreapta",
+"o": [
+[
+"Nu",
+0
+],
+[
+"Da",
+1
+]
+]
+}
+],
+"res": [
+[
+0,
+0,
+"Nu necesită imagistică",
+"Scoate gulerul."
+],
+[
+1,
+5,
+"Fă imagistică cervicală",
+"Menține imobilizarea și cere CT."
+]
+],
+"note": "Doar GCS 15 și stabil. Nu testa rotația dacă există vreun factor de risc mare sau niciun factor de risc mic: întâi imagistica. Nu la boală vertebrală cunoscută, chirurgie cervicală anterioară, paralizie acută, sarcină sau vârsta < 16.",
+"ref": "Stiell 2001"
+},
+{
+"id": "s16",
+"n": "Criteriile NEXUS",
+"cat": "trauma",
+"use": "Imagistică cervicală în traumatismul închis",
+"items": [
+{
+"t": "Sensibilitate cervicală pe linia mediană",
+"o": [
+[
+"Nu",
+0
+],
+[
+"Da",
+1
+]
+]
+},
+{
+"t": "Deficit neurologic focal",
+"o": [
+[
+"Nu",
+0
+],
+[
+"Da",
+1
+]
+]
+},
+{
+"t": "Nivel de vigilență alterat",
+"o": [
+[
+"Nu",
+0
+],
+[
+"Da",
+1
+]
+]
+},
+{
+"t": "Intoxicație",
+"o": [
+[
+"Nu",
+0
+],
+[
+"Da",
+1
+]
+]
+},
+{
+"t": "Leziune dureroasă care distrage atenția",
+"o": [
+[
+"Nu",
+0
+],
+[
+"Da",
+1
+]
+]
+}
+],
+"res": [
+[
+0,
+0,
+"Nu necesită imagistică",
+"Coloana cervicală se eliberează clinic."
+],
+[
+1,
+5,
+"Fă imagistică cervicală",
+"Menține imobilizarea și cere CT."
+]
+],
+"note": "Mai puțin fiabile peste 65 de ani: cere CT cu prag mic.",
+"ref": "Hoffman 2000"
+},
+{
+"id": "s17",
+"n": "Regulile Ottawa pentru gleznă și picior",
+"cat": "trauma",
+"use": "Entorsă de gleznă sau picior: cine are nevoie de radiografie",
+"items": [
+{
+"t": "Durere la palparea osului pe marginea posterioară sau vârful maleolei externe (ultimii 6 cm)",
+"o": [
+[
+"Nu",
+0
+],
+[
+"Da",
+1
+]
+]
+},
+{
+"t": "Durere la palparea osului pe marginea posterioară sau vârful maleolei interne (ultimii 6 cm)",
+"o": [
+[
+"Nu",
+0
+],
+[
+"Da",
+1
+]
+]
+},
+{
+"t": "Durere la palpare la baza metatarsianului cinci",
+"o": [
+[
+"Nu",
+0
+],
+[
+"Da",
+1
+]
+]
+},
+{
+"t": "Durere la palparea navicularului",
+"o": [
+[
+"Nu",
+0
+],
+[
+"Da",
+1
+]
+]
+},
+{
+"t": "Nu poate face 4 pași, nici imediat, nici în UPU",
+"o": [
+[
+"Nu",
+0
+],
+[
+"Da",
+1
+]
+]
+}
+],
+"res": [
+[
+0,
+0,
+"Nu necesită radiografie",
+"Tratează ca entorsă: compresie, încărcare precoce, analgezie. Control dacă nu merge în 5-7 zile."
+],
+[
+1,
+5,
+"Radiografie indicată",
+"Durere maleolară → radiografie de gleznă. Durere mediotarsiană → radiografie de picior. Nu poate călca → radiografie pe zona dureroasă."
+]
+],
+"note": "Cere durere în zona maleolară sau mediotarsiană. Nu e fiabilă la intoxicați, neuropatie, altă leziune care distrage sau edem mare.",
+"ref": "Stiell 1992, 1994"
+},
+{
+"id": "s18",
+"n": "Regula Ottawa pentru genunchi",
+"cat": "trauma",
+"use": "Traumatism de genunchi: cine are nevoie de radiografie",
+"items": [
+{
+"t": "Vârsta ≥ 55 de ani",
+"o": [
+[
+"Nu",
+0
+],
+[
+"Da",
+1
+]
+]
+},
+{
+"t": "Durere izolată la palparea rotulei",
+"o": [
+[
+"Nu",
+0
+],
+[
+"Da",
+1
+]
+]
+},
+{
+"t": "Durere la palparea capului fibulei",
+"o": [
+[
+"Nu",
+0
+],
+[
+"Da",
+1
+]
+]
+},
+{
+"t": "Nu poate flecta la 90°",
+"o": [
+[
+"Nu",
+0
+],
+[
+"Da",
+1
+]
+]
+},
+{
+"t": "Nu poate face 4 pași, nici imediat, nici în UPU",
+"o": [
+[
+"Nu",
+0
+],
+[
+"Da",
+1
+]
+]
+}
+],
+"res": [
+[
+0,
+0,
+"Nu necesită radiografie",
+"Leziune de părți moi: analgezie și control în 5-7 zile. Examinează ligamentele și aparatul extensor."
+],
+[
+1,
+5,
+"Radiografie indicată",
+"Cere radiografie de genunchi."
+]
+],
+"note": "Pentru leziuni acute < 7 zile. Radiografia normală nu exclude luxația de genunchi cu leziune vasculară: verifică pulsurile.",
+"ref": "Stiell 1995"
+},
+{
+"id": "s19",
+"n": "Scorul Alvarado",
+"cat": "cirugia",
+"use": "Suspiciune de apendicită",
+"items": [
+{
+"t": "Durere migrată în fosa iliacă dreaptă",
+"o": [
+[
+"Nu",
+0
+],
+[
+"Da",
+1
+]
+]
+},
+{
+"t": "Anorexie (sau corpi cetonici în urină)",
+"o": [
+[
+"Nu",
+0
+],
+[
+"Da",
+1
+]
+]
+},
+{
+"t": "Greață sau vărsături",
+"o": [
+[
+"Nu",
+0
+],
+[
+"Da",
+1
+]
+]
+},
+{
+"t": "Sensibilitate în fosa iliacă dreaptă",
+"o": [
+[
+"Nu",
+0
+],
+[
+"Da",
+2
+]
+]
+},
+{
+"t": "Durere la decompresie",
+"o": [
+[
+"Nu",
+0
+],
+[
+"Da",
+1
+]
+]
+},
+{
+"t": "Temperatură ≥ 37,3 °C",
+"o": [
+[
+"Nu",
+0
+],
+[
+"Da",
+1
+]
+]
+},
+{
+"t": "Leucocite > 10.000/mm³",
+"o": [
+[
+"Nu",
+0
+],
+[
+"Da",
+2
+]
+]
+},
+{
+"t": "Neutrofile > 75% (deviere la stânga)",
+"o": [
+[
+"Nu",
+0
+],
+[
+"Da",
+1
+]
+]
+}
+],
+"res": [
+[
+0,
+4,
+"Probabilitate mică",
+"Caută alt diagnostic. Externare doar cu reevaluare în 12-24 h."
+],
+[
+5,
+6,
+"Intermediar",
+"Ecografie sau CT și supraveghere."
+],
+[
+7,
+10,
+"Probabilitate mare",
+"Consult chirurgical, nimic per os, analgezie, antibiotic. Imagistică la majoritatea adulților."
+]
+],
+"note": "Supraestimează la femei: mereu test de sarcină și gândește-te la cauze ginecologice. Mai puțin fiabil la vârstnici: cere CT cu prag mic.",
+"ref": "Alvarado 1986; WSES 2020"
+},
+{
+"id": "s20",
+"n": "BISAP",
+"cat": "gastro",
+"use": "Pancreatită acută: severitate precoce",
+"items": [
+{
+"t": "BUN > 25 mg/dl (uree > 8,9 mmol/l)",
+"o": [
+[
+"Nu",
+0
+],
+[
+"Da",
+1
+]
+]
+},
+{
+"t": "Stare mentală alterată (GCS < 15)",
+"o": [
+[
+"Nu",
+0
+],
+[
+"Da",
+1
+]
+]
+},
+{
+"t": "SIRS: 2 sau mai multe criterii",
+"o": [
+[
+"Nu",
+0
+],
+[
+"Da",
+1
+]
+]
+},
+{
+"t": "Vârsta > 60 de ani",
+"o": [
+[
+"Nu",
+0
+],
+[
+"Da",
+1
+]
+]
+},
+{
+"t": "Revărsat pleural imagistic",
+"o": [
+[
+"Nu",
+0
+],
+[
+"Da",
+1
+]
+]
+}
+],
+"res": [
+[
+0,
+2,
+"Risc mai mic",
+"Secție: lichide moderat, analgezie, alimentație orală precoce. Repetă la 24-48 h."
+],
+[
+3,
+5,
+"Risc mare",
+"Risc mai mare de insuficiență de organ și deces: pat monitorizat și evaluare pentru ATI."
+]
+],
+"note": "Folosește datele din primele 24 h. SIRS: temperatură < 36 sau > 38 °C, puls > 90, FR > 20 sau PaCO2 < 32 mmHg, leucocite < 4.000 sau > 12.000 sau > 10% forme tinere.",
+"ref": "Wu 2008"
+},
+{
+"id": "s21",
+"n": "CIWA-Ar",
+"cat": "toxi",
+"use": "Severitatea sevrajului alcoolic",
+"items": [
+{
+"t": "Greață și vărsături",
+"o": [
+[
+"Absent",
+0
+],
+[
+"Greață ușoară, fără vărsături",
+1
+],
+[
+"Între greață ușoară și intermitentă: 2",
+2
+],
+[
+"Între greață ușoară și intermitentă: 3",
+3
+],
+[
+"Greață intermitentă cu efort de vomă",
+4
+],
+[
+"Între intermitentă și constantă: 5",
+5
+],
+[
+"Între intermitentă și constantă: 6",
+6
+],
+[
+"Greață constantă, vărsături frecvente",
+7
+]
+]
+},
+{
+"t": "Tremor, brațele întinse",
+"o": [
+[
+"Absent",
+0
+],
+[
+"Invizibil, se simte la atingerea vârfurilor degetelor",
+1
+],
+[
+"Între palpabil și moderat: 2",
+2
+],
+[
+"Între palpabil și moderat: 3",
+3
+],
+[
+"Moderat cu brațele întinse",
+4
+],
+[
+"Între moderat și sever: 5",
+5
+],
+[
+"Între moderat și sever: 6",
+6
+],
+[
+"Sever, chiar și fără brațele întinse",
+7
+]
+]
+},
+{
+"t": "Transpirații",
+"o": [
+[
+"Invizibile",
+0
+],
+[
+"Abia perceptibile, palme umede",
+1
+],
+[
+"Între palme umede și broboane: 2",
+2
+],
+[
+"Între palme umede și broboane: 3",
+3
+],
+[
+"Broboane de sudoare pe frunte",
+4
+],
+[
+"Între broboane și profuze: 5",
+5
+],
+[
+"Între broboane și profuze: 6",
+6
+],
+[
+"Transpirații profuze",
+7
+]
+]
+},
+{
+"t": "Anxietate",
+"o": [
+[
+"Absentă, liniștit",
+0
+],
+[
+"Ușor anxios",
+1
+],
+[
+"Între ușoară și moderată: 2",
+2
+],
+[
+"Între ușoară și moderată: 3",
+3
+],
+[
+"Moderat anxios sau reticent",
+4
+],
+[
+"Între moderată și panică: 5",
+5
+],
+[
+"Între moderată și panică: 6",
+6
+],
+[
+"Panică acută",
+7
+]
+]
+},
+{
+"t": "Agitație",
+"o": [
+[
+"Activitate normală",
+0
+],
+[
+"Puțin peste normal",
+1
+],
+[
+"Între ușoară și moderată: 2",
+2
+],
+[
+"Între ușoară și moderată: 3",
+3
+],
+[
+"Moderat agitat și neliniștit",
+4
+],
+[
+"Între moderat și sever: 5",
+5
+],
+[
+"Între moderat și sever: 6",
+6
+],
+[
+"Se plimbă continuu sau se zbate",
+7
+]
+]
+},
+{
+"t": "Tulburări tactile (prurit, înțepături, arsuri)",
+"o": [
+[
+"Absent",
+0
+],
+[
+"Foarte ușoare",
+1
+],
+[
+"Ușoare",
+2
+],
+[
+"Moderat",
+3
+],
+[
+"Halucinații moderat-severe",
+4
+],
+[
+"Halucinații severe",
+5
+],
+[
+"Halucinații extrem de severe",
+6
+],
+[
+"Halucinații continue",
+7
+]
+]
+},
+{
+"t": "Tulburări auditive",
+"o": [
+[
+"Absent",
+0
+],
+[
+"Foarte ușoare",
+1
+],
+[
+"Ușoare",
+2
+],
+[
+"Moderat",
+3
+],
+[
+"Halucinații moderat-severe",
+4
+],
+[
+"Halucinații severe",
+5
+],
+[
+"Halucinații extrem de severe",
+6
+],
+[
+"Halucinații continue",
+7
+]
+]
+},
+{
+"t": "Tulburări vizuale",
+"o": [
+[
+"Absent",
+0
+],
+[
+"Foarte ușoare",
+1
+],
+[
+"Ușoare",
+2
+],
+[
+"Moderat",
+3
+],
+[
+"Halucinații moderat-severe",
+4
+],
+[
+"Halucinații severe",
+5
+],
+[
+"Halucinații extrem de severe",
+6
+],
+[
+"Halucinații continue",
+7
+]
+]
+},
+{
+"t": "Cefalee sau senzație de cap plin",
+"o": [
+[
+"Absent",
+0
+],
+[
+"Foarte ușoare",
+1
+],
+[
+"Ușoare",
+2
+],
+[
+"Moderat",
+3
+],
+[
+"Moderat-severă",
+4
+],
+[
+"Sever",
+5
+],
+[
+"Foarte severă",
+6
+],
+[
+"Extrem de severă",
+7
+]
+]
+},
+{
+"t": "Orientare",
+"o": [
+[
+"Orientat, poate face adunări în serie",
+0
+],
+[
+"Nu poate face adunări în serie sau nu e sigur de dată",
+1
+],
+[
+"Greșește data cu până la 2 zile",
+2
+],
+[
+"Greșește data cu mai mult de 2 zile",
+3
+],
+[
+"Dezorientat în spațiu sau față de persoane",
+4
+]
+]
+}
+],
+"res": [
+[
+0,
+9,
+"Ușoare",
+"Tiamină, hidratare, reevaluare la 4-6 h. Multe protocoale dau benzodiazepină deja de la 8 puncte."
+],
+[
+10,
+18,
+"Moderat",
+"Benzodiazepină după simptome: diazepam 10 mg p.o. sau lorazepam 2 mg în boală hepatică ori la vârstnici. Reevaluează în 1 h."
+],
+[
+19,
+67,
+"Sever",
+"Benzodiazepină în doze de încărcare, pat monitorizat. Evaluează pentru ATI dacă apare delirium, convulsii sau nu răspunde."
+]
+],
+"note": "Cere un pacient care poate comunica. Nu pune diagnosticul de sevraj: exclude întâi infecția, traumatismul cranian și hipoglicemia. Convulsii sau delirium tremens în antecedente: tratează chiar și la scor mic.",
+"ref": "Sullivan 1989; ASAM 2020"
+},
+{
+"id": "s22",
+"n": "ABCD2",
+"cat": "neuro",
+"use": "Riscul precoce de AVC după AIT",
+"items": [
+{
+"t": "Vârsta ≥ 60 de ani",
+"o": [
+[
+"Nu",
+0
+],
+[
+"Da",
+1
+]
+]
+},
+{
+"t": "TA ≥ 140/90 mmHg la prezentare",
+"o": [
+[
+"Nu",
+0
+],
+[
+"Da",
+1
+]
+]
+},
+{
+"t": "Tablou clinic",
+"o": [
+[
+"Altele",
+0
+],
+[
+"Tulburare de vorbire fără deficit motor",
+1
+],
+[
+"Deficit motor unilateral",
+2
+]
+]
+},
+{
+"t": "Durată",
+"o": [
+[
+"< 10 min",
+0
+],
+[
+"10-59 min",
+1
+],
+[
+"≥ 60 min",
+2
+]
+]
+},
+{
+"t": "Diabet",
+"o": [
+[
+"Nu",
+0
+],
+[
+"Da",
+1
+]
+]
+}
+],
+"res": [
+[
+0,
+3,
+"Scor mai mic",
+"Tot are nevoie de imagistică cerebrală și vasculară și consult de specialitate în 24 h dacă AIT-ul e recent. Aspirină."
+],
+[
+4,
+5,
+"Risc moderat",
+"Imagistică și explorare vasculară azi. Dublă antiagregare 21 de zile dacă începe în primele 24 h și nu are risc de sângerare."
+],
+[
+6,
+7,
+"Risc mare",
+"Internează sau supraveghează. Aceeași imagistică și dublă antiagregare."
+]
+],
+"note": "AVC la 2 zile: 1,0%, 4,1% și 8,1%. Nu externa doar pe baza lui: stenoza carotidiană și fibrilația atrială nu se punctează. În fibrilația atrială, anticoagulează.",
+"ref": "Johnston 2007; AHA/ASA 2021; NICE NG128"
+},
+{
+"id": "s23",
+"n": "Scala Hunt și Hess",
+"cat": "neuro",
+"use": "Severitatea clinică a hemoragiei subarahnoidiene",
+"items": [
+{
+"t": "Cea mai gravă stare clinică",
+"o": [
+[
+"Asimptomatic sau cefalee ușoară și redoare de ceafă discretă",
+1
+],
+[
+"Cefalee moderată-severă, redoare de ceafă, fără deficit în afară de pareză de nerv cranian",
+2
+],
+[
+"Somnolent, confuz sau deficit focal ușor",
+3
+],
+[
+"Stupor, hemipareză moderată-severă",
+4
+],
+[
+"Comă profundă, decerebrare",
+5
+]
+]
+}
+],
+"res": [
+[
+1,
+2,
+"Grad bun",
+"Controlează TA și durerea, nimodipină, neurochirurgie de urgență și tratament precoce al anevrismului."
+],
+[
+3,
+3,
+"Grad intermediar",
+"ATI. Repetă CT-ul dacă se agravează: caută hidrocefalie și resângerare."
+],
+[
+4,
+5,
+"Grad nefavorabil",
+"Securizează calea aeriană, ATI, drenaj ventricular de urgență dacă are hidrocefalie. Nu limita tratamentul doar din cauza gradului."
+]
+],
+"note": "Gradează după resuscitarea inițială.",
+"ref": "Hunt and Hess 1968; AHA/ASA 2023"
+},
+{
+"id": "s24",
+"n": "Scorul canadian de risc în sincopă",
+"cat": "cardio",
+"use": "Riscul la 30 de zile după sincopă",
+"items": [
+{
+"t": "Predispoziție la sincopă vasovagală (loc cald, ortostatism prelungit, frică, durere sau emoție)",
+"o": [
+[
+"Nu",
+0
+],
+[
+"Da",
+-1
+]
+]
+},
+{
+"t": "Boală cardiacă în antecedente",
+"o": [
+[
+"Nu",
+0
+],
+[
+"Da",
+1
+]
+]
+},
+{
+"t": "Orice TAs < 90 sau > 180 mmHg",
+"o": [
+[
+"Nu",
+0
+],
+[
+"Da",
+2
+]
+]
+},
+{
+"t": "Troponină peste percentila 99",
+"o": [
+[
+"Nu",
+0
+],
+[
+"Da",
+2
+]
+]
+},
+{
+"t": "Ax QRS anormal (< -30° sau > 100°)",
+"o": [
+[
+"Nu",
+0
+],
+[
+"Da",
+1
+]
+]
+},
+{
+"t": "QRS > 130 ms",
+"o": [
+[
+"Nu",
+0
+],
+[
+"Da",
+1
+]
+]
+},
+{
+"t": "QT corectat > 480 ms",
+"o": [
+[
+"Nu",
+0
+],
+[
+"Da",
+2
+]
+]
+},
+{
+"t": "Diagnosticul la finalul evaluării în UPU",
+"o": [
+[
+"Nici vasovagală, nici cardiacă",
+0
+],
+[
+"Sincopă vasovagală",
+-2
+],
+[
+"Sincopă cardiacă",
+2
+]
+]
+}
+],
+"res": [
+[
+-3,
+-2,
+"Risc foarte mic",
+"Externare cu recomandări."
+],
+[
+-1,
+0,
+"Risc mic",
+"Externare cu urmărire obișnuită."
+],
+[
+1,
+3,
+"Risc mediu",
+"Supraveghează sau organizează rapid monitorizare ambulatorie, decizie împreună cu pacientul."
+],
+[
+4,
+5,
+"Risc mare",
+"Internează cu monitorizare EKG și cardiologie."
+],
+[
+6,
+11,
+"Risc foarte mare",
+"Internează cu monitorizare continuă. Cardiologie de urgență."
+]
+],
+"note": "Aplică doar când în UPU nu s-a găsit o cauză gravă. Troponină doar dacă e indicată clinic: dacă nu s-a cerut, 0 puncte. Boală cardiacă: coronariană, valvulară, cardiomiopatie, insuficiență cardiacă sau aritmie.",
+"ref": "Thiruganasambandamoorthy 2016, 2020"
+},
+{
+"id": "s25",
+"n": "PESI simplificat",
+"cat": "pneumo",
+"use": "EP confirmată: mortalitate precoce și tratament ambulatoriu",
+"items": [
+{
+"t": "Vârsta > 80 de ani",
+"o": [
+[
+"Nu",
+0
+],
+[
+"Da",
+1
+]
+]
+},
+{
+"t": "Cancer",
+"o": [
+[
+"Nu",
+0
+],
+[
+"Da",
+1
+]
+]
+},
+{
+"t": "Insuficiență cardiacă cronică sau boală pulmonară cronică",
+"o": [
+[
+"Nu",
+0
+],
+[
+"Da",
+1
+]
+]
+},
+{
+"t": "Frecvență cardiacă ≥ 110/min",
+"o": [
+[
+"Nu",
+0
+],
+[
+"Da",
+1
+]
+]
+},
+{
+"t": "TAs < 100 mmHg",
+"o": [
+[
+"Nu",
+0
+],
+[
+"Da",
+1
+]
+]
+},
+{
+"t": "SpO2 < 90%",
+"o": [
+[
+"Nu",
+0
+],
+[
+"Da",
+1
+]
+]
+}
+],
+"res": [
+[
+0,
+0,
+"Risc mic",
+"Mortalitate la 30 de zile circa 1%. Tratament acasă dacă nu are disfuncție de ventricul drept sau risc de sângerare și are sprijin bun."
+],
+[
+1,
+6,
+"Nu e risc mic",
+"Mortalitate la 30 de zile circa 11%. Internează. Troponină și imagistică de ventricul drept."
+]
+],
+"note": "Șocul sau hipotensiunea persistentă înseamnă EP cu risc înalt indiferent de scor: evaluează reperfuzia.",
+"ref": "Jimenez 2010; ESC 2019"
+},
+{
+"id": "s26",
+"n": "Scorul TIMI pentru AI/NSTEMI",
+"cat": "cardio",
+"use": "Riscul în sindromul coronarian acut fără supradenivelare ST",
+"items": [
+{
+"t": "Vârsta ≥ 65 de ani",
+"o": [
+[
+"Nu",
+0
+],
+[
+"Da",
+1
+]
+]
+},
+{
+"t": "≥ 3 factori de risc coronarian",
+"o": [
+[
+"Nu",
+0
+],
+[
+"Da",
+1
+]
+]
+},
+{
+"t": "Stenoză coronariană cunoscută ≥ 50%",
+"o": [
+[
+"Nu",
+0
+],
+[
+"Da",
+1
+]
+]
+},
+{
+"t": "Aspirină în ultimele 7 zile",
+"o": [
+[
+"Nu",
+0
+],
+[
+"Da",
+1
+]
+]
+},
+{
+"t": "≥ 2 episoade de angină în ultimele 24 h",
+"o": [
+[
+"Nu",
+0
+],
+[
+"Da",
+1
+]
+]
+},
+{
+"t": "Modificare ST ≥ 0,5 mm",
+"o": [
+[
+"Nu",
+0
+],
+[
+"Da",
+1
+]
+]
+},
+{
+"t": "Markeri cardiaci crescuți",
+"o": [
+[
+"Nu",
+0
+],
+[
+"Da",
+1
+]
+]
+}
+],
+"res": [
+[
+0,
+2,
+"Risc mic",
+"EKG și troponină seriate. Singur nu permite externarea."
+],
+[
+3,
+4,
+"Risc intermediar",
+"Internează, tratament antitrombotic, de obicei se preferă strategia invazivă precoce."
+],
+[
+5,
+7,
+"Risc mare",
+"Internează în USTACC. Coronarografie precoce, în 24 h."
+]
+],
+"note": "Evenimente la 14 zile: 0-1 punct 4,7%, 2 puncte 8,3%, 3 puncte 13,2%, 4 puncte 19,9%, 5 puncte 26,2%, 6-7 puncte 40,9%. Instabilitate sau durere refractară: coronarografie imediată indiferent de scor.",
+"ref": "Antman 2000"
+},
+{
+"id": "s27",
+"n": "Clasificarea Killip",
+"cat": "cardio",
+"use": "Insuficiența cardiacă în infarctul miocardic",
+"items": [
+{
+"t": "Semne clinice",
+"o": [
+[
+"I: fără semne de insuficiență cardiacă",
+1
+],
+[
+"II: raluri în jumătatea inferioară a plămânilor, zgomot trei sau jugulare turgescente",
+2
+],
+[
+"III: edem pulmonar acut",
+3
+],
+[
+"IV: șoc cardiogen",
+4
+]
+]
+}
+],
+"res": [
+[
+1,
+1,
+"Clasa I",
+"Tratament standard de infarct și reperfuzie."
+],
+[
+2,
+2,
+"Clasa II",
+"Diuretic de ansă dacă e congestionat. Evită betablocantul i.v. precoce."
+],
+[
+3,
+3,
+"Clasa III",
+"Ventilație noninvazivă, nitrați dacă TA permite, diuretic. Coronarografie de urgență."
+],
+[
+4,
+4,
+"Clasa IV",
+"Revascularizare de urgență indiferent de timpul de la debut. Noradrenalină, ecografie, ATI."
+]
+],
+"note": "Mortalitatea originală din 1967 era 6%, 17%, 38% și 81%. Azi e mult mai mică, dar ordinea se păstrează.",
+"ref": "Killip and Kimball 1967"
+},
+{
+"id": "s28",
+"n": "Child-Pugh",
+"cat": "gastro",
+"use": "Severitatea cirozei",
+"items": [
+{
+"t": "Bilirubină în mg/dl [mcmol/l]",
+"o": [
+[
+"< 2 [< 34]",
+1
+],
+[
+"2-3 [34-51]",
+2
+],
+[
+"> 3 [> 51]",
+3
+]
+]
+},
+{
+"t": "Albumină",
+"o": [
+[
+"> 3,5 g/dl",
+1
+],
+[
+"2,8-3,5 g/dl",
+2
+],
+[
+"< 2,8 g/dl",
+3
+]
+]
+},
+{
+"t": "INR",
+"o": [
+[
+"< 1.7",
+1
+],
+[
+"1.7-2.3",
+2
+],
+[
+"> 2.3",
+3
+]
+]
+},
+{
+"t": "Ascită",
+"o": [
+[
+"Absent",
+1
+],
+[
+"Ușoară sau controlată medicamentos",
+2
+],
+[
+"Moderată-severă sau refractară",
+3
+]
+]
+},
+{
+"t": "Encefalopatie",
+"o": [
+[
+"Absent",
+1
+],
+[
+"Gradul 1-2",
+2
+],
+[
+"Gradul 3-4",
+3
+]
+]
+}
+],
+"res": [
+[
+5,
+6,
+"Clasa A",
+"Compensată. Urmărire obișnuită."
+],
+[
+7,
+9,
+"Clasa B",
+"Afectare semnificativă. Ajustează medicamentele cu metabolizare hepatică."
+],
+[
+10,
+15,
+"Clasa C",
+"Decompensată. Evită AINS și sedativele. Discută cu hepatologia și centrul de transplant."
+]
+],
+"note": "În hemoragia variceală, clasa C (10-13) sau clasa B > 7 cu sângerare activă la endoscopie: ia în calcul TIPS precoce în 72 h.",
+"ref": "Pugh 1973; Baveno VII 2022"
+},
+{
+"id": "s29",
+"n": "RASS",
+"cat": "shock",
+"use": "Sedare și agitație",
+"items": [
+{
+"t": "Observă, apoi vorbește-i, apoi stimulează",
+"o": [
+[
+"0: alert și calm",
+0
+],
+[
+"+4: combativ, pericol pentru personal",
+4
+],
+[
+"+3: foarte agitat, trage de tuburi",
+3
+],
+[
+"+2: agitat, luptă cu ventilatorul",
+2
+],
+[
+"+1: neliniștit, anxios",
+1
+],
+[
+"-1: somnolent, contact vizual > 10 s la voce",
+-1
+],
+[
+"-2: sedare ușoară, contact vizual < 10 s la voce",
+-2
+],
+[
+"-3: mișcă sau deschide ochii la voce, fără contact vizual",
+-3
+],
+[
+"-4: fără răspuns la voce, mișcă la stimul fizic",
+-4
+],
+[
+"-5: niciun răspuns",
+-5
+]
+]
+}
+],
+"res": [
+[
+-5,
+-3,
+"Sedare profundă",
+"Redu sedarea, dacă nu e profundă intenționat: curarizare, ARDS sever, status epilepticus, hipertensiune intracraniană."
+],
+[
+-2,
+0,
+"Ținta uzuală",
+"Sedare ușoară sau calm. Menține."
+],
+[
+1,
+1,
+"Neliniștit",
+"Caută durere, hipoxemie, glob vezical, delirium. Întâi analgezia."
+],
+[
+2,
+4,
+"Agitat",
+"Protejează calea aeriană și personalul. Corectează hipoxemia, durerea și asincronia cu ventilatorul, apoi ajustează sedarea."
+]
+],
+"note": "Deliriumul nu se poate evalua la -4 sau -5.",
+"ref": "Sessler 2002; PADIS 2018"
+},
+{
+"id": "s30",
+"n": "4AT",
+"cat": "psiq",
+"use": "Delirium în mai puțin de 2 minute",
+"items": [
+{
+"t": "Vigilență",
+"o": [
+[
+"Normală sau somnolent < 10 s după trezire, apoi normal",
+0
+],
+[
+"Clar anormală",
+4
+]
+]
+},
+{
+"t": "AMT4: vârsta, data nașterii, locul, anul curent",
+"o": [
+[
+"Nicio greșeală",
+0
+],
+[
+"1 greșeală",
+1
+],
+[
+"2 sau mai multe greșeli ori netestabil",
+2
+]
+]
+},
+{
+"t": "Atenție: lunile anului în ordine inversă",
+"o": [
+[
+"7 luni sau mai multe corecte",
+0
+],
+[
+"Începe, dar < 7 luni, sau refuză",
+1
+],
+[
+"Netestabil: stare proastă, somnolent, neatent",
+2
+]
+]
+},
+{
+"t": "Debut acut sau evoluție fluctuantă",
+"o": [
+[
+"Nu",
+0
+],
+[
+"Da",
+4
+]
+]
+}
+],
+"res": [
+[
+0,
+0,
+"Delirium improbabil",
+"Și afectarea cognitivă severă e improbabilă. Repetă dacă anamneza e incompletă sau pacientul se schimbă."
+],
+[
+1,
+3,
+"Posibilă afectare cognitivă",
+"Delirium mai puțin probabil, dar neexclus. Întreabă familia cum era înainte."
+],
+[
+4,
+12,
+"Posibil delirium",
+"Caută acum cauza: infecție, medicamente, retenție de urină, durere, hipoxemie, glicemie, sodiu, traumatism cranian."
+]
+],
+"note": "Debut acut: schimbare semnificativă a vigilenței, cogniției sau funcției mentale în ultimele 2 săptămâni, încă prezentă în ultimele 24 h.",
+"ref": "Bellelli 2014; SIGN 157 2019"
+},
+{
+"id": "s31",
+"n": "Indicele de șoc",
+"cat": "shock",
+"use": "Hipovolemie ascunsă în traumă: pulsul împărțit la TAs",
+"items": [
+{
+"t": "Pulsul împărțit la TAs",
+"o": [
+[
+"< 0.6",
+0
+],
+[
+"0,6 până la < 1,0",
+1
+],
+[
+"1,0 până la < 1,4",
+2
+],
+[
+"≥ 1.4",
+3
+]
+]
+}
+],
+"res": [
+[
+0,
+0,
+"Fără șoc",
+"Continuă să reevaluezi: tendința contează mai mult decât o singură valoare."
+],
+[
+1,
+1,
+"Șoc ușor sau normal",
+"Valorile până la 0,7 sunt obișnuite în repaus. Peste 0,9 caută activ sângerarea."
+],
+[
+2,
+2,
+"Șoc moderat",
+"Găsește și oprește sângerarea. Produse de sânge pregătite, acid tranexamic dacă < 3 h de la traumă."
+],
+[
+3,
+3,
+"Șoc sever",
+"Activează transfuzia masivă și controlul imediat al hemoragiei."
+]
+],
+"note": "Punctele doar identifică intervalul. Exemplu: puls 110 și TAs 100 = 1,1. Fals mic cu betablocante, pacemaker, la vârstnici sau sportivi. În sângerarea postpartum ≥ 0,9 e deja o alarmă.",
+"ref": "Mutschler 2013"
+},
+{
+"id": "s32",
+"n": "LRINEC",
+"cat": "infecto",
+"use": "Fasceită necrozantă: risc după analize",
+"items": [
+{
+"t": "Proteina C reactivă ≥ 150 mg/l",
+"o": [
+[
+"Nu",
+0
+],
+[
+"Da",
+4
+]
+]
+},
+{
+"t": "Leucocite pe mm³",
+"o": [
+[
+"< 15,000",
+0
+],
+[
+"15,000-25,000",
+1
+],
+[
+"> 25,000",
+2
+]
+]
+},
+{
+"t": "Hemoglobină în g/dl",
+"o": [
+[
+"> 13.5",
+0
+],
+[
+"11.0-13.5",
+1
+],
+[
+"< 11.0",
+2
+]
+]
+},
+{
+"t": "Sodiu < 135 mEq/l",
+"o": [
+[
+"Nu",
+0
+],
+[
+"Da",
+2
+]
+]
+},
+{
+"t": "Creatinină > 1,6 mg/dl [141 mcmol/l]",
+"o": [
+[
+"Nu",
+0
+],
+[
+"Da",
+2
+]
+]
+},
+{
+"t": "Glicemie > 180 mg/dl [10 mmol/l]",
+"o": [
+[
+"Nu",
+0
+],
+[
+"Da",
+1
+]
+]
+}
+],
+"res": [
+[
+0,
+5,
+"Scor mic",
+"NU o exclude. Dacă durerea e disproporționată, sună oricum chirurgul."
+],
+[
+6,
+7,
+"Intermediar",
+"Suspiciune puternică: consult chirurgical acum, antibiotic cu spectru larg."
+],
+[
+8,
+13,
+"Mare",
+"Foarte probabil: explorare chirurgicală de urgență, antibiotice care includ clindamicină sau linezolid."
+]
+],
+"note": "Sensibilitate mică. Diagnosticul e clinic și chirurgical: nu întârzia niciodată explorarea pentru un scor sau o imagine.",
+"ref": "Wong 2004; WSES/SIS-E 2018"
+},
+{
+"id": "s33",
+"n": "LEMON",
+"cat": "shock",
+"use": "Prezice intubația dificilă",
+"items": [
+{
+"t": "Privește: traumă facială",
+"o": [
+[
+"Nu",
+0
+],
+[
+"Da",
+1
+]
+]
+},
+{
+"t": "Privește: incisivi mari",
+"o": [
+[
+"Nu",
+0
+],
+[
+"Da",
+1
+]
+]
+},
+{
+"t": "Privește: barbă sau mustață",
+"o": [
+[
+"Nu",
+0
+],
+[
+"Da",
+1
+]
+]
+},
+{
+"t": "Privește: limbă mare",
+"o": [
+[
+"Nu",
+0
+],
+[
+"Da",
+1
+]
+]
+},
+{
+"t": "Evaluează: deschiderea gurii < 3 degete",
+"o": [
+[
+"Nu",
+0
+],
+[
+"Da",
+1
+]
+]
+},
+{
+"t": "Evaluează: menton-hioid < 3 degete",
+"o": [
+[
+"Nu",
+0
+],
+[
+"Da",
+1
+]
+]
+},
+{
+"t": "Evaluează: hioid-incizura tiroidiană < 2 degete",
+"o": [
+[
+"Nu",
+0
+],
+[
+"Da",
+1
+]
+]
+},
+{
+"t": "Mallampati III sau IV",
+"o": [
+[
+"Nu",
+0
+],
+[
+"Da",
+1
+]
+]
+},
+{
+"t": "Obstrucție: epiglotită, abces, tumoră, hematom, stridor",
+"o": [
+[
+"Nu",
+0
+],
+[
+"Da",
+1
+]
+]
+},
+{
+"t": "Mobilitate cervicală redusă sau guler",
+"o": [
+[
+"Nu",
+0
+],
+[
+"Da",
+1
+]
+]
+}
+],
+"res": [
+[
+0,
+0,
+"Fără predictori",
+"Dificultatea rămâne posibilă: ai mereu pregătite un plan B și un dispozitiv supraglotic."
+],
+[
+1,
+10,
+"Posibilă cale aeriană dificilă",
+"Operatorul cel mai experimentat, videolaringoscop și bougie din prima, preoxigenare optimă, trusă de cricotirotomie deschisă. Ia în calcul intubația vigilă."
+]
+],
+"note": "Mai multe puncte înseamnă mai multă dificultate, dar nu există prag validat. Obstrucția singură ajunge ca să chemi ajutor.",
+"ref": "Reed 2005"
+},
+{
+"id": "s34",
+"n": "Scorul Centor modificat McIsaac",
+"cat": "infecto",
+"use": "Durere în gât: pe cine testezi pentru streptococ",
+"items": [
+{
+"t": "Temperatură > 38 °C",
+"o": [
+[
+"Nu",
+0
+],
+[
+"Da",
+1
+]
+]
+},
+{
+"t": "Fără tuse",
+"o": [
+[
+"Nu",
+0
+],
+[
+"Da",
+1
+]
+]
+},
+{
+"t": "Ganglioni cervicali anteriori dureroși",
+"o": [
+[
+"Nu",
+0
+],
+[
+"Da",
+1
+]
+]
+},
+{
+"t": "Amigdale mărite sau cu exsudat",
+"o": [
+[
+"Nu",
+0
+],
+[
+"Da",
+1
+]
+]
+},
+{
+"t": "Vârsta",
+"o": [
+[
+"15-44 de ani",
+0
+],
+[
+"≥ 45 de ani",
+-1
+]
+]
+}
+],
+"res": [
+[
+-1,
+1,
+"Probabilitate mică",
+"Fără test, fără antibiotic. Tratament simptomatic."
+],
+[
+2,
+3,
+"Intermediar",
+"Test rapid sau cultură. Antibiotic doar dacă e pozitiv."
+],
+[
+4,
+4,
+"Probabilitate mare",
+"Testează și tratează dacă e pozitiv. Dacă nu ai test, ia în calcul antibioticul."
+]
+],
+"note": "Exclude întâi durerea în gât periculoasă: sialoree, trismus, stridor, voce înfundată, tumefacție cervicală. Dacă tratezi: penicilină V 500 mg p.o. la 12 h timp de 10 zile.",
+"ref": "McIsaac 1998; IDSA 2012"
+},
+{
+"id": "s35",
+"n": "Scorul FOUR",
+"cat": "neuro",
+"use": "Comă, valid și la pacientul intubat",
+"items": [
+{
+"t": "Răspuns ocular",
+"o": [
+[
+"Deschiși sau deschiși de examinator, urmărește sau clipește la comandă",
+4
+],
+[
+"Deschiși, dar nu urmărește",
+3
+],
+[
+"Închiși, îi deschide la voce puternică",
+2
+],
+[
+"Închiși, îi deschide la durere",
+1
+],
+[
+"Închiși și la durere",
+0
+]
+]
+},
+{
+"t": "Răspuns motor",
+"o": [
+[
+"Degetul mare sus, pumn sau semnul păcii",
+4
+],
+[
+"Localizează durerea",
+3
+],
+[
+"Flexie la durere",
+2
+],
+[
+"Extensie la durere",
+1
+],
+[
+"Fără răspuns sau status mioclonic generalizat",
+0
+]
+]
+},
+{
+"t": "Reflexe de trunchi cerebral",
+"o": [
+[
+"Reflexe pupilar și cornean prezente",
+4
+],
+[
+"O pupilă midriatică și fixă",
+3
+],
+[
+"Reflex pupilar sau cornean absent",
+2
+],
+[
+"Reflexe pupilar și cornean absente",
+1
+],
+[
+"Reflexe pupilar, cornean și de tuse absente",
+0
+]
+]
+},
+{
+"t": "Respirație",
+"o": [
+[
+"Neintubat, respirație regulată",
+4
+],
+[
+"Neintubat, Cheyne-Stokes",
+3
+],
+[
+"Neintubat, neregulată",
+2
+],
+[
+"Respiră peste frecvența ventilatorului",
+1
+],
+[
+"Respiră la frecvența ventilatorului sau apnee",
+0
+]
+]
+}
+],
+"res": [
+[
+0,
+0,
+"Niciun răspuns",
+"Exclude sedarea, hipotermia, intoxicația și curarizarea. Apoi ia în calcul evaluarea formală pentru moarte cerebrală."
+],
+[
+1,
+8,
+"Alterare severă",
+"Securizează calea aeriană, CT de urgență, tratează hipertensiunea intracraniană dacă sunt semne de herniere."
+],
+[
+9,
+15,
+"Alterare",
+"Găsește cauza. Repetă în fiecare oră: scăderea e un semnal de alarmă."
+],
+[
+16,
+16,
+"Normal",
+"Fără alterare pe această scală."
+]
+],
+"note": "Intervalele sunt orientative: nu există prag universal. Cu cât totalul e mai mic, cu atât mortalitatea e mai mare.",
+"ref": "Wijdicks 2005"
+},
+{
+"id": "s36",
+"n": "Scorul de traumă revizuit (triaj)",
+"cat": "trauma",
+"use": "Triajul traumei la primul contact",
+"items": [
+{
+"t": "Scala de comă Glasgow",
+"o": [
+[
+"13-15",
+4
+],
+[
+"9-12",
+3
+],
+[
+"6-8",
+2
+],
+[
+"4-5",
+1
+],
+[
+"3",
+0
+]
+]
+},
+{
+"t": "TAs în mmHg",
+"o": [
+[
+"> 89",
+4
+],
+[
+"76-89",
+3
+],
+[
+"50-75",
+2
+],
+[
+"1-49",
+1
+],
+[
+"0",
+0
+]
+]
+},
+{
+"t": "Frecvență respiratorie pe minut",
+"o": [
+[
+"10-29",
+4
+],
+[
+"> 29",
+3
+],
+[
+"6-9",
+2
+],
+[
+"1-5",
+1
+],
+[
+"0",
+0
+]
+]
+}
+],
+"res": [
+[
+0,
+0,
+"Fără semne de viață",
+"Tratează ca stop cardiac traumatic: întâi cauzele reversibile, dacă nu e zadarnic."
+],
+[
+1,
+10,
+"Critic",
+"Resuscitare imediată și echipă de traumă. Transfer la un centru de traumă."
+],
+[
+11,
+11,
+"Urgent",
+"Centru de traumă sau evaluare de către echipa de traumă."
+],
+[
+12,
+12,
+"Fiziologie normală",
+"Nu exclude o leziune gravă: ia în calcul mecanismul, anatomia și vârsta."
+]
+],
+"note": "Versiunea de triaj neponderată (0-12), nu cea ponderată folosită pentru predicția supraviețuirii.",
+"ref": "Champion 1989"
+},
+{
+"id": "s37",
+"n": "Severitate Tokyo: colecistită acută",
+"cat": "cirugia",
+"use": "Gradul de severitate după diagnosticul de colecistită",
+"items": [
+{
+"t": "Hipotensiune care necesită dopamină ≥ 5 mcg/kg/min sau orice doză de noradrenalină (gradul III)",
+"o": [
+[
+"Nu",
+0
+],
+[
+"Da",
+10
+]
+]
+},
+{
+"t": "Scăderea stării de conștiență (gradul III)",
+"o": [
+[
+"Nu",
+0
+],
+[
+"Da",
+10
+]
+]
+},
+{
+"t": "PaO2/FiO2 < 300 (gradul III)",
+"o": [
+[
+"Nu",
+0
+],
+[
+"Da",
+10
+]
+]
+},
+{
+"t": "Oligurie sau creatinină > 2,0 mg/dl [177 mcmol/l] (gradul III)",
+"o": [
+[
+"Nu",
+0
+],
+[
+"Da",
+10
+]
+]
+},
+{
+"t": "INR > 1,5 (gradul III)",
+"o": [
+[
+"Nu",
+0
+],
+[
+"Da",
+10
+]
+]
+},
+{
+"t": "Trombocite < 100.000/mm³ (gradul III)",
+"o": [
+[
+"Nu",
+0
+],
+[
+"Da",
+10
+]
+]
+},
+{
+"t": "Leucocite > 18.000/mm³ (gradul II)",
+"o": [
+[
+"Nu",
+0
+],
+[
+"Da",
+1
+]
+]
+},
+{
+"t": "Masă palpabilă dureroasă în hipocondrul drept (gradul II)",
+"o": [
+[
+"Nu",
+0
+],
+[
+"Da",
+1
+]
+]
+},
+{
+"t": "Simptome de > 72 h (gradul II)",
+"o": [
+[
+"Nu",
+0
+],
+[
+"Da",
+1
+]
+]
+},
+{
+"t": "Inflamație locală marcată: gangrenă, abces, peritonită biliară, formă emfizematoasă (gradul II)",
+"o": [
+[
+"Nu",
+0
+],
+[
+"Da",
+1
+]
+]
+}
+],
+"res": [
+[
+0,
+0,
+"Gradul I: ușoară",
+"Antibiotic și colecistectomie laparoscopică precoce."
+],
+[
+1,
+9,
+"Gradul II: moderată",
+"Antibiotic și colecistectomie precoce într-un centru cu experiență. Drenaj dacă nu se poate opera."
+],
+[
+10,
+64,
+"Gradul III: severă",
+"Suport de organ, ATI, antibiotic cu spectru larg. Drenaj sau operație de urgență, după starea pacientului."
+]
+],
+"note": "Punctele sunt doar un cod: orice disfuncție de organ = gradul III, orice criteriu local fără disfuncție de organ = gradul II.",
+"ref": "Tokyo Guidelines 2018"
+},
+{
+"id": "s38",
+"n": "MASCC",
+"cat": "infecto",
+"use": "Neutropenie febrilă: risc mic sau mare",
+"items": [
+{
+"t": "Intensitatea simptomelor",
+"o": [
+[
+"Simptome severe sau muribund",
+0
+],
+[
+"Simptome moderate",
+3
+],
+[
+"Fără simptome sau ușoare",
+5
+]
+]
+},
+{
+"t": "TAs peste 90 mmHg",
+"o": [
+[
+"Nu",
+0
+],
+[
+"Da",
+5
+]
+]
+},
+{
+"t": "Fără BPOC",
+"o": [
+[
+"Nu",
+0
+],
+[
+"Da",
+4
+]
+]
+},
+{
+"t": "Tumoră solidă sau hemopatie malignă fără infecție fungică anterioară",
+"o": [
+[
+"Nu",
+0
+],
+[
+"Da",
+4
+]
+]
+},
+{
+"t": "Fără deshidratare care cere lichide i.v.",
+"o": [
+[
+"Nu",
+0
+],
+[
+"Da",
+3
+]
+]
+},
+{
+"t": "Era în ambulatoriu când a apărut febra",
+"o": [
+[
+"Nu",
+0
+],
+[
+"Da",
+3
+]
+]
+},
+{
+"t": "Vârsta < 60 de ani",
+"o": [
+[
+"Nu",
+0
+],
+[
+"Da",
+2
+]
+]
+}
+],
+"res": [
+[
+0,
+20,
+"Risc mare",
+"Internează. Betalactamină antipseudomonas i.v. în 60 min: nu aștepta rezultatele."
+],
+[
+21,
+26,
+"Risc mic",
+"Prima doză în UPU, supraveghere ≥ 4 h. Tratament oral ambulatoriu doar dacă e stabil, are sprijin, ajunge repede la spital și oncologul e de acord."
+]
+],
+"note": "Aici răspunsul bun este Da. Scorul nu înlocuiește judecata: neutropenie estimată > 7 zile, leucemie acută, pneumonie sau disfuncție de organ înseamnă risc mare indiferent de total.",
+"ref": "Klastersky 2000; ASCO/IDSA 2018"
+},
+{
+"id": "s39",
+"n": "Scorul Burch-Wartofsky",
+"cat": "endo",
+"use": "Probabilitatea de criză tireotoxică",
+"items": [
+{
+"t": "Temperatură",
+"o": [
+[
+"< 37,2 °C",
+0
+],
+[
+"37,2-37,7 °C",
+5
+],
+[
+"37,8-38,2 °C",
+10
+],
+[
+"38,3-38,8 °C",
+15
+],
+[
+"38,9-39,4 °C",
+20
+],
+[
+"39,5-39,9 °C",
+25
+],
+[
+"≥ 40 °C",
+30
+]
+]
+},
+{
+"t": "Sistem nervos central",
+"o": [
+[
+"Normal",
+0
+],
+[
+"Ușor: agitație",
+10
+],
+[
+"Moderat: delirium, psihoză, letargie extremă",
+20
+],
+[
+"Sever: convulsii sau comă",
+30
+]
+]
+},
+{
+"t": "Gastrointestinal și hepatic",
+"o": [
+[
+"Normal",
+0
+],
+[
+"Diaree, greață, vărsături sau durere abdominală",
+10
+],
+[
+"Icter neexplicat",
+20
+]
+]
+},
+{
+"t": "Frecvență cardiacă pe minut",
+"o": [
+[
+"< 90",
+0
+],
+[
+"90-109",
+5
+],
+[
+"110-119",
+10
+],
+[
+"120-129",
+15
+],
+[
+"130-139",
+20
+],
+[
+"≥ 140",
+25
+]
+]
+},
+{
+"t": "Insuficiență cardiacă",
+"o": [
+[
+"Absent",
+0
+],
+[
+"Ușoară: edeme gambiere",
+5
+],
+[
+"Moderată: raluri bibazale",
+10
+],
+[
+"Severă: edem pulmonar",
+15
+]
+]
+},
+{
+"t": "Fibrilație atrială",
+"o": [
+[
+"Nu",
+0
+],
+[
+"Da",
+10
+]
+]
+},
+{
+"t": "Factor declanșator identificat",
+"o": [
+[
+"Nu",
+0
+],
+[
+"Da",
+10
+]
+]
+}
+],
+"res": [
+[
+0,
+24,
+"Criză improbabilă",
+"Caută altă cauză. Tratează totuși tireotoxicoza simptomatică."
+],
+[
+25,
+44,
+"Criză iminentă",
+"Internează și monitorizează. Începe tratamentul dacă suspiciunea clinică e mare."
+],
+[
+45,
+140,
+"Foarte sugestiv pentru criză",
+"Tratează acum, fără să aștepți hormonii: betablocant, antitiroidian de sinteză, iod la ≥ 1 h după, hidrocortizon. ATI."
+]
+],
+"note": "E sensibil, dar nu specific: și sepsisul dă scor mare.",
+"ref": "Burch and Wartofsky 1993; ATA 2016"
+},
+{
+"id": "s40",
+"n": "Stadiul KDIGO al leziunii renale acute",
+"cat": "renal",
+"use": "Severitatea leziunii renale acute",
+"items": [
+{
+"t": "Alege varianta cea mai rea: creatinină sau diureză",
+"o": [
+[
+"Niciun criteriu îndeplinit",
+0
+],
+[
+"Creatinină de 1,5-1,9 ori valoarea de bază sau creștere ≥ 0,3 mg/dl [26,5 mcmol/l] în 48 h sau diureză < 0,5 ml/kg/h timp de 6-12 h",
+1
+],
+[
+"Creatinină de 2,0-2,9 ori valoarea de bază sau diureză < 0,5 ml/kg/h timp de ≥ 12 h",
+2
+],
+[
+"Creatinină ≥ 3 ori valoarea de bază sau ≥ 4,0 mg/dl [353,6 mcmol/l] sau dializă sau diureză < 0,3 ml/kg/h timp de ≥ 24 h sau anurie ≥ 12 h",
+3
+]
+]
+}
+],
+"res": [
+[
+0,
+0,
+"Fără leziune renală acută",
+"Repetă creatinina la 24-48 h dacă există expunere sau oligurie."
+],
+[
+1,
+1,
+"Stadiul 1",
+"Găsește cauza, corectează volumul, oprește nefrotoxicele, repetă creatinina la 24 h."
+],
+[
+2,
+2,
+"Stadiul 2",
+"La fel, plus internare, ecografie, diureză orară, ajustarea dozelor."
+],
+[
+3,
+3,
+"Stadiul 3",
+"Nefrologul acum. Verifică criteriile de dializă de urgență: potasiu, acidoză, supraîncărcare de volum, uremie."
+]
+],
+"note": "Creșterea de 1,5 ori trebuie să fie cunoscută sau presupusă în ultimele 7 zile. La creatinină ≥ 4,0 mg/dl trebuie îndeplinit și criteriul de creștere acută.",
+"ref": "KDIGO 2012"
+}
+]

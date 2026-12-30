@@ -1,0 +1,594 @@
+[
+{
+"id": "n01",
+"t": "Epigastrična bol kod dijabetičara",
+"looks": "Gastritis",
+"is": "Infarkt donje stijenke miokarda",
+"ask": [
+"Je li počelo u mirovanju ili pri naporu?",
+"Znojenje, mučnina ili zaduha?",
+"Dijabetes, pušenje, hipertenzija, koronarna bolest?",
+"Je li trbuh mekan i bezbolan na pritisak?"
+],
+"req": [
+"12-kanalni EKG unutar 10 min, uz desne odvode V3R-V4R kod promjena donje stijenke",
+"Stražnji odvodi V7-V9 kod ST depresije u V1-V3",
+"Visokoosjetljivi troponin u 0 i 1-3 h"
+],
+"rule": [
+"Otpusti tek kad: su dva EKG-a i serijski troponini uredni",
+"Olakšanje nakon antacida ništa ne dokazuje",
+"ST elevacija → aktiviraj reperfuziju, ne čekaj troponin"
+],
+"card": "002"
+},
+{
+"id": "n02",
+"t": "Prva bubrežna kolika nakon 60. godine",
+"looks": "Bubrežni kamenac",
+"is": "Prijeteća ruptura aneurizme abdominalne aorte",
+"ask": [
+"Raniji kamenci?",
+"Je li bilo gubitka svijesti ili presinkope?",
+"Pušač, hipertenzija, poznata aneurizma ili obiteljska anamneza?",
+"Bol u leđima ili preponi koja se ne mijenja s položajem?"
+],
+"req": [
+"Odmah UZV aorte uz krevet",
+"CT angiografija ako je aorta ≥ 3 cm i stabilan je",
+"KKS, križna proba, kreatinin"
+],
+"rule": [
+"Otpusti tek kad: je aorta prikazana i mjeri < 3 cm",
+"Krv u urinu ne isključuje aneurizmu",
+"Hipotenzija uz poznatu aneurizmu → operacijska dvorana, a ne čekanje na CT"
+],
+"card": "165"
+},
+{
+"id": "n03",
+"t": "Nagla bol u prsima ili leđima uz uredan EKG",
+"looks": "Istegnuće mišića",
+"is": "Akutna disekcija aorte",
+"ask": [
+"Je li bila najjača od prve minute?",
+"Seli li se u leđa, vrat ili trbuh?",
+"Poznata aneurizma, Marfanov sindrom, bikuspidna valvula ili operacija aorte?",
+"Sinkopa, slabost ekstremiteta ili gubitak vida, makar kratko?"
+],
+"req": [
+"Tlak na obje ruke i pulsevi na četiri ekstremiteta",
+"CT angiografija cijele aorte ako je rizik visok",
+"D-dimeri samo ako je rizik nizak (ADD-RS 0-1)",
+"UZV srca uz krevet: izljev, aortna regurgitacija"
+],
+"rule": [
+"Otpusti tek kad: je zbroj rizika za disekciju aorte upisan, a odgovarajuća pretraga negativna",
+"Uredan RTG srca i pluća ne isključuje je",
+"Ne daj antikoagulanse ni trombolitike dok postoji sumnja"
+],
+"card": "005"
+},
+{
+"id": "n04",
+"t": "Nagla glavobolja koja je prošla na analgetik",
+"looks": "Migrena",
+"is": "Subarahnoidalno krvarenje",
+"ask": [
+"Je li dosegla maksimum za manje od 1 min?",
+"Razlikuje li se od svih dosadašnjih glavobolja?",
+"Sinkopa, povraćanje, konvulzije ili bol u vratu na početku?",
+"Je li počela pri naporu ili spolnom odnosu?",
+"Aneurizma u obitelji?"
+],
+"req": [
+"CT glave bez kontrasta, najbolje unutar 6 h od početka",
+"Ako je > 6 h i CT uredan: lumbalna punkcija ili CT angiografija",
+"Ukočenost vrata, treći moždani živac i očna pozadina"
+],
+"rule": [
+"Otpusti tek kad: je CT uredan unutar 6 h od početka i očitao ga je stručnjak, ili je uredna lumbalna punkcija ili CT angiografija",
+"Olakšanje na terapiju ne isključuje krvarenje",
+"Uredan neurološki nalaz ne isključuje ga"
+],
+"card": "105"
+},
+{
+"id": "n05",
+"t": "Sinkopa pri naporu ili bez upozorenja",
+"looks": "Obična nesvjestica",
+"is": "Aritmija ili strukturna bolest srca",
+"ask": [
+"Je li se dogodila pri naporu ili ležeći?",
+"Palpitacije ili bol u prsima prije toga?",
+"Neko upozorenje, npr. vrućina, mučnina ili znojenje?",
+"Nagla smrt u obitelji prije 50. godine?",
+"Poznata bolest srca ili lijekovi koji produljuju QT?"
+],
+"req": [
+"12-kanalni EKG: QT, delta val, Brugada obrazac, blok, hipertrofija",
+"Kontinuirani EKG monitoring",
+"UZV srca kod šuma, abnormalnog EKG-a ili sinkope pri naporu",
+"Troponin kod boli u prsima ili abnormalnog EKG-a"
+],
+"rule": [
+"Otpusti tek kad: je EKG uredan i nema kardijalnih znakova za uzbunu",
+"Sinkopa pri naporu → prijem ili kardiolog isti dan",
+"Bez sporta dok se ne obradi"
+],
+"card": "019"
+},
+{
+"id": "n06",
+"t": "Anksioznost sa zaduhom i brzim pulsom",
+"looks": "Panični napadaj",
+"is": "Plućna embolija",
+"ask": [
+"Nedavna operacija, nepokretnost ili dugo putovanje?",
+"Estrogeni, trudnoća ili babinje?",
+"Karcinom ili raniji ugrušak?",
+"Oteklina ili bol u jednoj nozi?",
+"Bol pri udisaju, iskašljavanje krvi ili sinkopa?"
+],
+"req": [
+"SpO2 u mirovanju i pri hodu, frekvencija disanja, EKG",
+"Wells ili PERC upisan u nalaz",
+"D-dimeri ili CT angiografija prema vjerojatnosti"
+],
+"rule": [
+"Otpusti tek kad: su puls i SpO2 opet uredni, a PE isključena pravilom ili pretragom",
+"Panika je dijagnoza isključivanja, pogotovo kod prve epizode",
+"Uredan plućni nalaz s hipoksemijom = embolija dok se ne dokaže suprotno"
+],
+"card": "024"
+},
+{
+"id": "n07",
+"t": "Bol u donjem dijelu trbuha kod žene u generativnoj dobi",
+"looks": "Menstrualna bol ili cistitis",
+"is": "Ektopična trudnoća",
+"ask": [
+"Datum zadnje normalne menstruacije?",
+"Krvarenje, makar i oskudno?",
+"Bol u ramenu ili sinkopa?",
+"Ranija ektopična, operacija jajovoda, infekcija ili spirala?"
+],
+"req": [
+"Test na trudnoću kod svake pacijentice, bez obzira na anamnezu",
+"Transvaginalni UZV ako je pozitivan, bez obzira na hCG",
+"UZV uz krevet na slobodnu tekućinu",
+"Krvna grupa, Rh i KKS"
+],
+"rule": [
+"Otpusti tek kad: je test na trudnoću negativan ili je trudnoća prikazana u maternici",
+"Kontracepcija, sterilizacija ili nedavna menstruacija ne isključuju trudnoću",
+"Pozitivan test uz praznu maternicu → danas ginekolog"
+],
+"card": "168"
+},
+{
+"id": "n08",
+"t": "Križobolja s otežanim mokrenjem",
+"looks": "Mehanička križobolja",
+"is": "Sindrom caude equine",
+"ask": [
+"Otežan početak mokrenja, retencija ili inkontinencija?",
+"Utrnulost između nogu ili pri brisanju?",
+"Slabost ili bol u obje noge?",
+"Promjena spolne funkcije ili kontrole stolice?",
+"Karcinom?"
+],
+"req": [
+"Osjet perineuma i tonus sfinktera",
+"Rezidualni urin ultrazvukom mjehura",
+"Hitni MR lumbosakralne kralježnice"
+],
+"rule": [
+"Otpusti tek kad: su osjet perineuma, snaga nogu i mokrenje uredni i upisani",
+"Rezidualni urin > 200 ml pojačava sumnju, mali volumen je ne isključuje",
+"Klinička sumnja → MR i spinalni kirurg danas, ne ambulantno"
+],
+"card": "113"
+},
+{
+"id": "n09",
+"t": "Crvena noga s boli mnogo jačom nego što izgleda",
+"looks": "Celulitis",
+"is": "Nekrotizirajući fasciitis",
+"ask": [
+"Koliko se sati već širi?",
+"Bol izvan crvenila ili utrnula koža?",
+"Dijabetes, imunosupresija, ciroza ili intravenske droge?",
+"Nedavna rana, operacija, varicela ili porod?"
+],
+"req": [
+"Označi rub i ponovno pregledaj za 1-2 h",
+"Laktat, kreatinin, natrij, CK, KKS, CRP",
+"Kirurg uz krevet",
+"CT samo ako ne odgađa operaciju"
+],
+"rule": [
+"Otpusti tek kad: je bol razmjerna nalazu, a rub se na ponovnom pregledu nije pomaknuo",
+"Bule, ljubičasta koža, krepitacije ili šok → operacijska dvorana",
+"Nizak LRINEC ili uredan RTG ne isključuje ga"
+],
+"card": "080"
+},
+{
+"id": "n10",
+"t": "Strašna bol u trbuhu uz mekan trbuh",
+"looks": "Gastroenteritis ili opstipacija",
+"is": "Akutna mezenterijska ishemija",
+"ask": [
+"Fibrilacija atrija ili nedavni infarkt?",
+"Nagli početak, a zatim povraćanje ili proljev?",
+"Bol nakon jela i mršavljenje prethodnih mjeseci?",
+"Raniji ugrušci ili propušten antikoagulans?"
+],
+"req": [
+"Odmah trifazna CT angiografija, ne čekaj kreatinin",
+"Laktat i acidobazni status",
+"EKG",
+"Hitno kirurg"
+],
+"rule": [
+"Otpusti tek kad: je CT angiografija uredna, ako je bol nerazmjerna nalazu",
+"Normalan laktat ne isključuje je",
+"Ne postavljaj dijagnozu gastroenteritisa kod starijeg pacijenta bez proljeva"
+],
+"card": "164"
+},
+{
+"id": "n11",
+"t": "Vertigo i povraćanje uz vaskularni rizik",
+"looks": "Labirintitis",
+"is": "Moždani udar malog mozga ili moždanog debla",
+"ask": [
+"Je li stalan ili samo pri pomicanju glave?",
+"Možete li stajati i hodati bez pomoći?",
+"Glavobolja ili bol u vratu, dvoslike, otežan govor ili gutanje?",
+"Novi gubitak sluha?",
+"Hipertenzija, dijabetes, fibrilacija atrija, trauma vrata?"
+],
+"req": [
+"Hod: neka pacijent prohoda",
+"HINTS izvodi educirani ispitivač ako je vertigo kontinuiran s nistagmusom",
+"MR s difuzijom i CT angiografija kod bilo kojeg centralnog znaka",
+"Glukoza i EKG"
+],
+"rule": [
+"Otpusti tek kad: pacijent hoda sam i nema nijedan centralni znak",
+"Uredan CT ne isključuje moždani udar stražnje jame",
+"Ako je MR uredan u prvih 48 h, a sumnja traje, ponovi ga"
+],
+"card": "110"
+},
+{
+"id": "n12",
+"t": "Bolest nalik gripi s petehijama ili jakom boli u udovima",
+"looks": "Gripa",
+"is": "Meningokokna sepsa ili meningitis",
+"ask": [
+"Koliko je sati prošlo od početka?",
+"Ima li novih točkica na koži?",
+"Glavobolja, bol u vratu ili smeta svjetlo?",
+"Kontakt s oboljelim, studentski dom, bez slezene?"
+],
+"req": [
+"Potpuno razodjeni i pritisni točkice čašom",
+"Laktat, hemokulture, KKS, koagulacija",
+"Lumbalna punkcija ako nema kontraindikacija, bez odgađanja antibiotika"
+],
+"rule": [
+"Otpusti tek kad: je pregledana cijela koža, a vitalni znakovi su uredni",
+"Točkice koje ne blijede uz vrućicu → odmah ceftriakson 2 g i.v.",
+"Odsutnost ukočenog vrata ne isključuje ga"
+],
+"card": "075"
+},
+{
+"id": "n13",
+"t": "Glavobolja i mučnina kod više ukućana",
+"looks": "Virusna infekcija ili trovanje hranom",
+"is": "Otrovanje ugljikovim monoksidom",
+"ask": [
+"Je li još netko, ili kućni ljubimac, bolestan na istom mjestu?",
+"Grijalica, peć, bojler, agregat ili požar?",
+"Je li Vam bolje kad izađete van?",
+"Je li bilo gubitka svijesti, makar kratko?",
+"Trudnoća?"
+],
+"req": [
+"Karboksihemoglobin CO-oksimetrijom, venski ili arterijski",
+"EKG i troponin",
+"Laktat i test na trudnoću"
+],
+"rule": [
+"Otpusti tek kad: je karboksihemoglobin poznat i protumačen prema vremenu od izloženosti i danom kisiku",
+"Normalan SpO2 na pulsnom oksimetru ništa ne isključuje",
+"Nitko se ne vraća kući dok se izvor ne provjeri"
+],
+"card": "135"
+},
+{
+"id": "n14",
+"t": "Povraćanje i bol u trbuhu kod mlade osobe",
+"looks": "Gastroenteritis",
+"is": "Dijabetička ketoacidoza",
+"ask": [
+"Jača žeđ i češće mokrenje zadnjih tjedana?",
+"Mršavljenje?",
+"Dijabetes, propušten inzulin ili kvar pumpe?",
+"SGLT2 inhibitor?"
+],
+"req": [
+"Kapilarna glukoza kod svakoga tko povraća",
+"Ketoni u krvi, ili u urinu ako nisu dostupni",
+"Venski acidobazni status i elektroliti"
+],
+"rule": [
+"Otpusti tek kad: je glukoza poznata, a ako je visoka ili uzima SGLT2 inhibitor, ketoni i pH su uredni",
+"Duboko disanje uz uredan plućni nalaz je acidoza, ne anksioznost",
+"Normalna glukoza ne isključuje je uz SGLT2 inhibitore, trudnoću ili gladovanje"
+],
+"card": "058"
+},
+{
+"id": "n15",
+"t": "Bol u donjem dijelu trbuha i povraćanje kod mladića",
+"looks": "Apendicitis ili kolika",
+"is": "Torzija testisa",
+"ask": [
+"Točno vrijeme početka?",
+"Bol u testisu, makar kratka ili ranije?",
+"Je li počelo naglo ili u snu?",
+"Vrućica ili pečenje pri mokrenju?"
+],
+"req": [
+"Pregledaj testise kod svakog muškarca s boli u trbuhu",
+"Kremasterični refleks, visoko ili vodoravno položen testis",
+"Odmah urolog. Dopler samo ako ne odgađa operaciju"
+],
+"rule": [
+"Otpusti tek kad: su oba testisa pregledana i uredna",
+"Visoka sumnja → eksploracija unutar 6 h od početka, bez čekanja UZV-a",
+"Uredan dopler uz tipičnu bol ne isključuje je"
+],
+"card": "167"
+},
+{
+"id": "n16",
+"t": "Starija osoba na antikoagulansu nakon lakšeg pada",
+"looks": "Obična kontuzija",
+"is": "Intrakranijsko krvarenje",
+"ask": [
+"Koji antikoagulans ili antiagregacijski lijek i kada zadnja doza?",
+"Je li bilo udarca glavom?",
+"Glavobolja, povraćanje ili promjena ponašanja?",
+"Zašto je došlo do pada: sinkopa, moždani udar, infekcija?"
+],
+"req": [
+"CT glave i uz GCS 15 bez simptoma",
+"INR ako uzima varfarin, KKS, kreatinin",
+"Procjena vratne kralježnice i pregled kuka"
+],
+"rule": [
+"Otpusti tek kad: je CT uredan i netko će paziti na pacijenta 24 h",
+"Novi simptomi nakon urednog CT-a → ponovi ga",
+"Krvarenje na CT-u → odmah reverzija antikoagulansa"
+],
+"card": "144"
+},
+{
+"id": "n17",
+"t": "Starija osoba koja je samo slaba ili „nije svoja”",
+"looks": "Starost ili demencija",
+"is": "Sepsa",
+"ask": [
+"Kakav je pacijent bio prije 3 dana?",
+"Jede li, pije i mokri?",
+"Novonastala smetenost ili padovi?",
+"Kateter, dekubitusi, nedavna hospitalizacija ili antibiotici?"
+],
+"req": [
+"Svi vitalni znakovi s frekvencijom disanja, i NEWS2",
+"Laktat, KKS, kreatinin, glukoza, elektroliti",
+"Urin, RTG srca i pluća, koža i abdomen",
+"EKG i troponin"
+],
+"rule": [
+"Otpusti tek kad: je uzrok dokazan, a vitalni znakovi na uobičajenim vrijednostima",
+"Odsutnost vrućice ne isključuje infekciju kod starijih",
+"Ne pripisuj sve bakterijama u urinu bez urinarnih simptoma i ne prestaj tražiti"
+],
+"card": "074"
+},
+{
+"id": "n18",
+"t": "Vrućica nakon kemoterapije, izgleda dobro",
+"looks": "Virusna infekcija",
+"is": "Febrilna neutropenija",
+"ask": [
+"Datum zadnje kemoterapije?",
+"Najviša temperatura kod kuće?",
+"CVK, ili zimica pri njegovoj uporabi?",
+"Ranije rezistentne bakterije?"
+],
+"req": [
+"KKS s DKS-om, hitno",
+"Hemokulture: periferna i iz katetera",
+"Laktat, kreatinin, jetreni nalazi, RTG srca i pluća kod respiratornih simptoma"
+],
+"rule": [
+"Otpusti tek kad: je broj neutrofila poznat",
+"Prva doza antibiotika unutar 60 min, prije nalaza",
+"Kući smije samo uz MASCC ≥ 21, stabilan, s podrškom i suglasnošću onkologa"
+],
+"card": "081"
+},
+{
+"id": "n19",
+"t": "Bol u leđima s vrućicom",
+"looks": "Mišićna bol ili upala bubrega",
+"is": "Spinalni epiduralni apsces",
+"ask": [
+"Intravenske droge, dijabetes, imunosupresija ili dijaliza?",
+"Nedavna bakterijemija, spinalna injekcija ili operacija?",
+"Noćna bol ili bol u jednoj točki?",
+"Slabost, utrnulost ili otežano mokrenje?"
+],
+"req": [
+"CRP i SE, KKS, 2 seta hemokultura",
+"MR cijele kralježnice s kontrastom",
+"Neurološki pregled i rezidualni urin"
+],
+"rule": [
+"Otpusti tek kad: je MR uredan, ili su oba upalna biljega uredna bez čimbenika rizika i bez deficita",
+"Ne čekaj deficit: kad nastupi paraliza, može biti trajna",
+"Vrućica, bol u leđima i deficit → odmah MR, antibiotici i kirurg"
+],
+"card": "113"
+},
+{
+"id": "n20",
+"t": "Trnci i teške noge nakon nedavne infekcije",
+"looks": "Anksioznost ili umor",
+"is": "Guillain-Barréov sindrom",
+"ask": [
+"Penje li se od stopala prema gore?",
+"Proljev ili respiratorna infekcija u zadnjih 6 tjedana?",
+"Teškoće na stubama ili pri ustajanju?",
+"Teškoće s gutanjem, disanjem ili mimikom?"
+],
+"req": [
+"Refleksi: oslabljeni ili odsutni",
+"Forsirani vitalni kapacitet, ponavljaj svaka 2-4 h",
+"Kalij, CK, EKG",
+"Lumbalna punkcija i neurolog"
+],
+"rule": [
+"Otpusti tek kad: su snaga, refleksi i hod uredni",
+"Normalan SpO2 ne umiruje: pada kasno",
+"Vitalni kapacitet < 20 ml/kg ili brz pad → JIL"
+],
+"card": "111"
+},
+{
+"id": "n21",
+"t": "Bol u gornjem dijelu trbuha ili glavobolja nakon 20. tjedna trudnoće",
+"looks": "Žgaravica ili tenzijska glavobolja",
+"is": "Teška preeklampsija ili HELLP sindrom",
+"ask": [
+"Tjedan trudnoće ili koliko dana od poroda?",
+"Bljeskovi ili zamagljen vid?",
+"Nagle otekline, mučnina ili opće loše stanje?",
+"Hipertenzija sada ili u ranijoj trudnoći?"
+],
+"req": [
+"Pravilno izmjeren tlak, ponovljen unutar 15 min ako je ≥ 160/110 mmHg",
+"Trombociti, transaminaze, kreatinin, LDH",
+"Omjer proteina i kreatinina u urinu",
+"Procjena ploda i opstetričar"
+],
+"rule": [
+"Otpusti tek kad: je tlak < 140/90 mmHg, a trombociti i transaminaze uredni",
+"Može nastupiti do 6 tjedana nakon poroda",
+"HELLP je moguć uz normalan tlak i bez proteina u urinu"
+],
+"card": "173"
+},
+{
+"id": "n22",
+"t": "Povraćanje i nizak tlak kod pacijenta na kortikosteroidima",
+"looks": "Gastroenteritis",
+"is": "Adrenalna kriza",
+"ask": [
+"Kortikosteroidi bilo kojim putem, i kada su prekinuti ili propušteni?",
+"Addisonova bolest, operacija hipofize ili nadbubrežne žlijezde?",
+"Nedavna infekcija, operacija ili trauma?",
+"Imunoterapija inhibitorima kontrolnih točaka?"
+],
+"req": [
+"Natrij, kalij, glukoza, kreatinin",
+"Kortizol i ACTH ako je moguće, bez odgađanja liječenja",
+"Traži okidač: infekcija, infarkt"
+],
+"rule": [
+"Otpusti tek kad: je tlak normalan bez infuzije i podnosi p.o. kortikosteroid",
+"Kod sumnje: odmah hidrokortizon 100 mg i.v. ili i.m.",
+"Povraćanje kod pacijenta ovisnog o kortikosteroidima = injekcija, ne tablete"
+],
+"card": "065"
+},
+{
+"id": "n23",
+"t": "Vrućica nakon putovanja u trope",
+"looks": "Gripa",
+"is": "Malarija",
+"ask": [
+"Koje zemlje i kada je bio povratak?",
+"Profilaksa: koji lijek i je li uzeta do kraja?",
+"Vrućica zadnjih dana, iako je sada nema?",
+"Trudnoća, bez slezene ili imunosupresija?",
+"Tamna mokraća, žutica ili smetenost?"
+],
+"req": [
+"Danas brzi test te debela i tanka kap",
+"Ponavljaj svakih 12-24 h do 3 puta ako je negativan",
+"KKS, glukoza, kreatinin, bilirubin, laktat"
+],
+"rule": [
+"Otpusti tek kad: je prvi test negativan, a ponavljanja dogovorena",
+"Profilaksa ne isključuje malariju",
+"Falciparum ili bilo koji znak težine → prijem, artesunat i.v. ako je teška"
+],
+"card": "085"
+},
+{
+"id": "n24",
+"t": "Popio mnogo tableta paracetamola i osjeća se dobro",
+"looks": "Nema otrovanja",
+"is": "Predoziranje paracetamolom prije zatajenja jetre",
+"ask": [
+"Točna količina, pripravak i vrijeme?",
+"Jedna doza ili ponavljano satima ili danima?",
+"Drugi lijekovi ili alkohol?",
+"Je li postojala namjera samoozljeđivanja?"
+],
+"req": [
+"Koncentracija paracetamola ≥ 4 h nakon ingestije",
+"ALT, INR, kreatinin, venski ABS",
+"EKG i koncentracije drugih lijekova prema indikaciji"
+],
+"rule": [
+"Otpusti tek kad: je koncentracija ispod linije liječenja, a ALT normalan",
+"Nepoznato vrijeme, višekratna ingestija ili > 8 h uz toksičnu dozu → započni acetilcistein bez čekanja koncentracije",
+"Bez simptoma u prvih 24 h ne znači ništa. Uvijek psihijatrijska procjena"
+],
+"card": "126"
+},
+{
+"id": "n25",
+"t": "Bol u nozi koja raste u gipsu ili nakon udarca",
+"looks": "Očekivana bol zbog prijeloma",
+"is": "Kompartment sindrom",
+"ask": [
+"Pojačava li se unatoč analgeziji?",
+"Boli li pri pomicanju prstiju?",
+"Trnci ili utrnulost?",
+"Nagnječenje, stegnut zavoj ili antikoagulans?"
+],
+"req": [
+"Otvori gips i sve zavoje do kože",
+"Bol pri pasivnom istezanju, napetost, osjet. Ponavljaj svakih 30-60 min",
+"Tlak u odjeljku kod dvojbe ili pacijenta bez svijesti",
+"CK, kalij, kreatinin"
+],
+"rule": [
+"Otpusti tek kad: je bol pod kontrolom, a pasivno istezanje bezbolno",
+"Palpabilan puls ne isključuje ga",
+"Klinička dijagnoza → fasciotomija unutar 6 h, ne čekaj pretrage"
+],
+"card": "152"
+}
+]

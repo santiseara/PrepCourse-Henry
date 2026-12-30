@@ -1,0 +1,662 @@
+9500	Czekanie na liczbę neutrofilów
+9501	Brak ropy i czyste RTG nie wykluczają zakażenia
+9502	MASCC < 21, hipotensja, nowa potrzeba tlenu → przyjąć; wstrząs → OIT
+9503	Wszystkie przypadki → onkolog lub hematolog
+9504	Zapisano czas do antybiotyku
+9505	Zlecono następną dawkę
+9506	Małe ryzyko: telefon, 1 h od szpitala, kontrola za 24 h
+9507	chemioterapia
+9508	neutropenia
+9509	białaczka
+9510	Podejrzenie infekcyjnego zapalenia wsierdzia
+9511	Gorączka z wadą zastawki, protezą, urządzeniem, narkotykami dożylnymi lub nowym szmerem
+9512	3 posiewy
+9513	przed antybiotykiem, jeśli stabilny
+9514	Gorączka + udar
+9515	Długi PR
+9516	ropień opuszki aorty
+9517	Trzy zestawy posiewów krwi z oddzielnych żył
+9518	EKG: porównać odstęp PR
+9519	Echokardiogram: przezklatkowy, potem przezprzełykowy
+9520	Morfologia, CRP, kreatynina, badanie moczu
+9521	Data wszczepienia protezy, leczenie stomatologiczne, iniekcje
+9522	Stabilny: najpierw posiewy, antybiotyk może poczekać na zespół. Sepsa lub niewydolność: posiewy, potem leczyć od razu.
+9523	Zastawka własna lub proteza ≥ 12 miesięcy
+9524	Objąć S. aureus w ostrym przebiegu lub przy narkotykach dożylnych: zastąpić ceftriakson flukloksacyliną 2 g i.v. co 4 h + gentamycyna 3 mg/kg i.v. raz na dobę.
+9525	Proteza < 12 miesięcy lub zakażenie związane z opieką medyczną
+9526	Wankomycyna · 15 mg/kg i.v. co 12 h
+9527	Gentamycyna · 3 mg/kg i.v. raz na dobę
+9528	Ryfampicyna · 300 mg p.o. lub i.v. co 8 h
+9529	Ryfampicynę włączyć później, po konsultacji ze specjalistą.
+9530	Alergia na penicyliny, zastawka własna
+9531	To oznacza wczesną operację.
+9532	Udar
+9533	Angio-TK. Bez trombolizy; rozważyć trombektomię.
+9534	Antybiotyk doustny przy niejasnej gorączce u pacjenta z wadą zastawki: jałowe posiewy
+9535	Włączanie leczenia przeciwkrzepliwego
+9536	Ujemne echo przezklatkowe nie wyklucza
+9537	Niewydolność serca, blok AV, ropień, zatory lub proteza → kardiochirurg i OIT
+9538	Wszystkie przypadki → przyjąć, zespół ds. zapalenia wsierdzia
+9539	Posiewy opisane godziną i miejscem
+9540	EKG codziennie
+9541	Kreatynina i stężenia leków
+9542	zapalenie wsierdzia
+9543	szmer
+9544	sztuczna zastawka
+9545	zator
+9546	gorączka o nieznanej przyczynie
+9547	Septyczne zapalenie stawu
+9548	Ostro ciepły, obrzęknięty staw z utratą ruchu
+9549	Najpierw nakłuć
+9550	potem antybiotyk
+9551	> 50000/mm³
+9552	leukocyty: podejrzane
+9553	Liczą się godziny
+9554	dla chrząstki
+9555	Płyn stawowy: Gram, posiew, cytoza, kryształy
+9556	Morfologia, CRP, kreatynina, kwas moczowy
+9557	RTG; USG przy biodrze
+9558	Wywiad seksualny: badania z gardła, cewki, szyjki, odbytu
+9559	Kryształy nie wykluczają zakażenia: dna i zakażenie mogą współistnieć w jednym stawie.
+9560	Nakłuć przez czystą skórę
+9561	Lidokaina 1% · 2-5 ml tylko w skórę
+9562	Leki przeciwkrzepliwe nie są przeszkodą.
+9563	Gram-dodatnie lub nic nie widać
+9564	≤ 1 g/h. Mało MRSA w regionie: cefazolina 2 g i.v. co 8 h lub flukloksacylina 2 g i.v. co 6 h.
+9565	Starszy, immunosupresja lub Gram-ujemne
+9566	Ryzyko Pseudomonas: zamiast tego cefepim 2 g i.v. co 8 h.
+9567	Młody, ścięgna i krostki: gonokok
+9568	Ceftriakson · 1 g i.v. raz na dobę
+9569	Doksycyklina · 100 mg p.o. co 12 h, 7 dni
+9570	Doksycyklina, jeśli nie wykluczono chlamydii.
+9571	Zdrenować staw
+9572	Ortopeda: powtarzane nakłucia, artroskopia lub otwarcie. Biodro: sala operacyjna.
+9573	Morfina · 2-4 mg i.v., miareczkować
+9574	Antybiotyk przed nakłuciem u stabilnego
+9575	Mała liczba komórek nie wyklucza
+9576	Proteza stawu: nie nakłuwać na SOR, wezwać ortopedę
+9577	Wszystkie przypadki → ortopeda od razu, przyjąć
+9578	Sepsa → nie opóźniać antybiotyku, OIT
+9579	Płyn w laboratorium, zlecono kryształy
+9580	Staw unieruchomiony
+9581	gorący staw
+9582	obrzęk kolana
+9583	dna
+9584	zapalenie stawu
+9585	gonokok
+9586	Grypa i COVID-19 u dorosłych z grupy ryzyka
+9587	Wirusowe zakażenie dróg oddechowych przy ryzyku z powodu wieku, choroby lub ciąży
+9588	najlepiej dla leków na grypę
+9589	≤ 5 dni
+9590	doustny lek przeciwwirusowy na COVID
+9591	SpO₂ < 94%
+9592	przyjąć i leczyć
+9593	SpO₂ w spoczynku i podczas chodzenia
+9594	Test na grypę i SARS-CoV-2
+9595	Kreatynina/eGFR
+9596	Wszystkie aktualne leki: interakcje rytonawiru
+9597	RTG klatki przy hipoksji lub trzeszczeniach
+9598	Duże ryzyko lub hospitalizacja: oseltamiwir już przy podejrzeniu, nawet po 48 h.
+9599	Oseltamiwir · 75 mg p.o. co 12 h, 5 dni
+9600	CrCl 31-60: 30 mg co 12 h. CrCl 11-30: 30 mg raz na dobę.
+9601	Grypa, ambulatoryjnie, jedna dawka
+9602	Baloksawir · 40 mg p.o.; 80 mg przy ≥ 80 kg
+9603	Nie w ciąży. Unikać z nabiałem i lekami zobojętniającymi.
+9604	COVID-19 duże ryzyko, bez hipoksji, ≤ 5 dni
+9605	Nirmatrelwir/rytonawir · 300/100 mg p.o. co 12 h, 5 dni
+9606	eGFR 30-59: 150/100 mg co 12 h. eGFR < 30: 300/100 mg raz w dniu 1, potem 150/100 mg raz na dobę przez 4 dni.
+9607	Interakcja uniemożliwia, ≤ 7 dni
+9608	Remdesiwir · 200 mg i.v., potem 100 mg i.v. raz na dobę przez 2 dni
+9609	W 30-120 min.
+9610	COVID-19 wymagający tlenu
+9611	Deksametazon · 6 mg p.o. lub i.v. raz na dobę, do 10 dni
+9612	Docelowe SpO₂ 92-96%.
+9613	Deksametazon w COVID-19 bez hipoksji: szkodzi
+9614	Nirmatrelwir/rytonawir z symwastatyną, amiodaronem, rywaroksabanem, takrolimusem: sprawdzić każdy lek
+9615	Antybiotyk bez cech bakteryjnego zapalenia płuc
+9616	Druga gorączka po poprawie: gronkowcowe zapalenie płuc
+9617	SpO₂ < 94%, częstość oddechów > 24, splątanie → przyjąć
+9618	Rosnące zapotrzebowanie na tlen → OIT
+9619	Zapisano SpO₂ podczas chodzenia
+9620	Dawka dostosowana do nerek
+9621	Powrót przy duszności, bólu w klatce, splątaniu
+9622	grypa
+9623	COVID
+9624	oseltamiwir
+9625	Paxlovid
+9626	Malaria z niewydolnością jakiegokolwiek narządu lub parazytemią > 10% (≥ 5% u nieodpornych)
+9627	2,4 mg/kg
+9628	artesunat i.v.
+9629	0, 12, 24 h
+9630	pierwsze trzy dawki
+9631	sprawdzić od razu
+9632	Gruba kropla i cienki rozmaz z % parazytemii, szybki test
+9633	Glikemia, gazometria, mleczany
+9634	Morfologia, kreatynina, bilirubina
+9635	Test ciążowy, G6PD, masa ciała, odwiedzone kraje
+9636	Każda gorączka po podróży do tropików to malaria do czasu trzech ujemnych rozmazów w ciągu 48-72 h.
+9637	Bez zwłoki
+9638	Artesunat · 2,4 mg/kg i.v. w 0, 12 i 24 h, potem raz na dobę
+9639	Powolny bolus w 1-2 min, świeżo przygotowany. Co najmniej 24 h, maksymalnie 7 dni.
+9640	Brak artesunatu
+9641	Artemeter · 3,2 mg/kg i.m., potem 1,6 mg/kg raz na dobę
+9642	lub dichlorowodorek chininy · 20 mg soli/kg i.v. w 4 h, potem 10 mg soli/kg co 8 h
+9643	Chinina w 5% glukozie, każda dawka w 4 h, z EKG. Bez dawki nasycającej po niedawnej chininie lub meflochinie.
+9644	Potem wlew glukozy.
+9645	Wstrząs lub możliwa sepsa
+9646	Parazytemia ≤ 1% i je
+9647	Artemeter z lumefantryną · 80/480 mg p.o.
+9648	Zacząć 8-24 h po ostatnim artesunacie: 0 i 8 h, potem dwa razy na dobę. 3 dni (WHO); falciparum 5 dni, 10 dawek (CDC 2026).
+9649	Czekanie na gatunek przed pierwszą dawką
+9650	Obfite płyny: obrzęk płuc
+9651	Chinina i.v. w bolusie: śmiertelna hipotensja i hipoglikemia
+9652	Wszystkie przypadki → OIT i specjalista chorób zakaźnych
+9653	Bezmocz lub oporna kwasica → dializa
+9654	Glikemia co 1-4 h
+9655	Parazytemia co 12 h
+9656	Hb co tydzień przez 4 tygodnie: późna hemoliza
+9657	Prymachina przy vivax lub ovale, po oznaczeniu G6PD
+9658	malaria
+9659	podróż
+9660	falciparum
+9661	Afryka
+9662	Szczękościsk, sztywność i bolesne skurcze przy jasnej świadomości
+9663	Kliniczne
+9664	żadne badanie nie potwierdza
+9665	500 j.m. i.m.
+9666	ludzka immunoglobulina przeciwtężcowa
+9667	zabija skurcz krtani
+9668	Rana lub iniekcja, wywiad szczepień
+9669	Gazometria, CK, kreatynina, K⁺
+9670	Wapń: wykluczyć tężyczkę
+9671	Lek przeciwpsychotyczny lub metoklopramid? Dystonia. Strychnina?
+9672	Jasna świadomość ze skurczami wywołanymi hałasem lub dotykiem: tężec, nie padaczka.
+9673	Cichy, ciemny pokój; gotowość do zabezpieczenia dróg oddechowych
+9674	Wcześnie intubować, jeśli skurcze utrudniają oddech; planować tracheostomię.
+9675	Zneutralizować toksynę
+9676	Ludzka immunoglobulina przeciwtężcowa · 500 j.m. i.m., jednorazowo
+9677	Przed opracowaniem rany. Jeśli niedostępna: IVIG 200-400 mg/kg.
+9678	Opanować skurcze
+9679	Diazepam · 5-10 mg i.v. powoli, powtarzać do efektu
+9680	lub wlew midazolamu, miareczkowany na OIT
+9681	Zwykle potrzebne są duże dawki dobowe.
+9682	Burza autonomiczna lub utrzymujące się skurcze
+9683	Siarczan magnezu · 5 g i.v. w 20 min, potem 2-3 g/h
+9684	Zmniejszyć przy zaniku odruchu kolanowego lub w niewydolności nerek.
+9685	Usunąć źródło
+9686	Metronidazol · 500 mg i.v. co 6 h, 7-10 dni
+9687	Każda dawka w 20-30 min. Potem szerokie opracowanie rany.
+9688	Zaszczepić
+9689	Szczepionka przeciw tężcowi · 0,5 ml i.m.
+9690	W inne miejsce; choroba nie daje odporności.
+9691	Sam propranolol na nadciśnienie: nagły zgon
+9692	Magnez z lekami sedującymi bez zabezpieczenia dróg oddechowych
+9693	Opracowanie rany przed immunoglobuliną
+9694	Wypis szczękościsku jako problemu stomatologicznego
+9695	Niewydolna wentylacja → intubować, zwiotczyć lekiem niedepolaryzującym
+9696	Odruchy i częstość oddechów co godzinę
+9697	Ciągły pomiar ciśnienia
+9698	CK i K⁺ codziennie
+9699	Zaplanowano cykl szczepień
+9700	szczękościsk
+9701	skurcze
+9702	opistotonus
+9703	rana
+9704	Profilaktyka poekspozycyjna HIV
+9705	Możliwa ekspozycja na HIV mniej niż 72 godziny temu
+9706	później brak korzyści
+9707	28 dni
+9708	pełny kurs
+9709	Pierwsza dawka teraz
+9710	przed wynikami badań
+9711	Rodzaj ekspozycji i godzina
+9712	Źródło: status, wiremia, leczenie
+9713	Szybki test HIV antygen/przeciwciała
+9714	Kreatynina, enzymy wątrobowe, WZW B i C
+9715	Test ciążowy; kiła, rzeżączka, chlamydia przy ekspozycji seksualnej
+9716	Podać pierwszą dawkę w triażu, papiery później.
+9717	Woda z mydłem; oczy lub usta wodą albo solą fizjologiczną
+9718	Nie wyciskać, bez wybielacza.
+9719	Czy jest wskazana?
+9720	Tak: kontakt analny, waginalny, przez igłę lub śluzówkę z krwią lub wydzieliną narządów płciowych od źródła dodatniego lub nieznanego dużego ryzyka. Nie: mocz, ślina, nieuszkodzona skóra lub źródło seksualne z niewykrywalną wiremią.
+9721	Preferowany, 28 dni
+9722	Biktegrawir/emtrycytabina/alafenamid tenofowiru · 50/200/25 mg p.o. raz na dobę
+9723	lub dolutegrawir · 50 mg p.o. raz na dobę + dizoproksyl tenofowiru/emtrycytabina · 300/200 mg p.o. raz na dobę (300 mg fumaranu = 245 mg dizoproksylu)
+9724	CrCl < 50: unikać pełnej dawki dizoproksylu tenofowiru. CrCl < 30: specjalista.
+9725	WZW B
+9726	Szczepionka · 1 dawka dla dorosłych i.m.
+9727	Jeśli brak odporności. Dodać immunoglobulinę przeciw WZW B 0,06 ml/kg i.m., jeśli źródło dodatnie.
+9728	Napaść seksualna
+9729	Ceftriakson · 500 mg i.m.
+9730	Metronidazol · 500 mg p.o. co 12 h, 7 dni
+9731	Oraz antykoncepcja awaryjna.
+9732	Schemat dwulekowy: stosować trzy
+9733	Wapń, żelazo, leki zobojętniające jednocześnie: blokują wchłanianie
+9734	Nagłe odstawienie przy WZW B: zaostrzenie
+9735	Ciąża, choroba nerek lub źródło z opornym wirusem → specjalista HIV od razu
+9736	Pierwsza dawka połknięta
+9737	Wydano pełne 28 dni
+9738	Test HIV po 4-6 i 12 tygodniach
+9739	Potem zaproponować PrEP
+9740	zakłucie igłą
+9741	napaść seksualna
+9742	HIV
+9743	PEP
+9744	ekspozycja
+9745	pękła prezerwatywa
+9746	Krwawienie z górnego odcinka przewodu pokarmowego, nieżylakowe
+9747	Krwawe wymioty lub smoliste stolce bez podejrzenia nadciśnienia wrotnego
+9748	Hb < 7 g/dl
+9749	przetoczyć
+9750	endoskopia
+9751	Wynik 0-1
+9752	Glasgow-Blatchford: dom
+9753	Tętno, ciśnienie, wskaźnik wstrząsu
+9754	Morfologia, mocznik, kreatynina, krzepnięcie, mleczany
+9755	Grupa krwi i próba krzyżowa
+9756	EKG powyżej 50 lat lub w chorobie serca
+9757	NLPZ, aspiryna, lek przeciwkrzepliwy, choroba wątroby?
+9758	Wczesna hemoglobina może być prawidłowa w masywnym krwawieniu. Ufać tętnu i mleczanom.
+9759	Dwa grube wkłucia i.v., na czczo
+9760	Krystaloid zbilansowany · 500 ml i.v. przy hipotensji
+9761	Potem wcześnie krew, nie litry płynów.
+9762	Przetoczyć
+9763	KKCz · docelowa Hb 7-9 g/dl
+9764	Choroba serca: próg 8 g/dl. Wykrwawianie: masywne przetoczenie.
+9765	Hamowanie wydzielania kwasu
+9766	Pantoprazol · 80 mg i.v. w 5 min
+9767	Potem 8 mg/h lub 40 mg i.v. co 12 h
+9768	80 mg w 100 ml 0,9% NaCl = 0,8 mg/ml, 10 ml/h.
+9769	Oczyścić żołądek
+9770	Erytromycyna · 250 mg i.v. w 20-30 min
+9771	30-120 min przed endoskopią. Sprawdzić QT.
+9772	Wstrzymać. Odwracać tylko przy zagrożeniu życia. Płytki < 50000/mm³ i krwawienie: przetoczyć.
+9773	Endoskopia po resuscytacji
+9774	W ciągu 24 h; wcześniej, jeśli niestabilny mimo resuscytacji.
+9775	Kwas traneksamowy: bez korzyści, więcej zakrzepicy
+9776	Wypis ze smolistymi stolcami, bo Hb prawidłowa
+9777	Opóźnianie endoskopii z powodu INR < 2,5
+9778	Odstawienie aspiryny w profilaktyce wtórnej na dłużej niż 3-5 dni
+9779	Wstrząs, trwające krwawe wymioty → OIT, endoskopia od razu, intubować przy zagrożonych drogach oddechowych
+9780	Endoskopia nieskuteczna → radiolog interwencyjny lub chirurg
+9781	Przebyta proteza aorty → angio-TK, chirurg naczyniowy
+9782	Hb co 4-6 h
+9783	Dostępne jednostki po próbie krzyżowej
+9784	Zapisano plan na nawrót krwawienia
+9785	Zlecono test na H. pylori
+9786	smoliste stolce
+9787	krwawe wymioty
+9788	wrzód
+9789	czarne stolce
+9790	NLPZ
+9791	Krwawienie z żylaków przełyku
+9792	Krwawienie z górnego odcinka w znanej lub podejrzewanej marskości
+9793	Najpierw lek
+9794	przed endoskopią
+9795	≤ 12 h
+9796	Hb 7-8 g/dl
+9797	nie przekraczać
+9798	Morfologia, krzepnięcie, kreatynina, Na⁺, bilirubina
+9799	Mleczany, posiewy krwi
+9800	Wodobrzusze? Nakłucie diagnostyczne
+9801	Stan świadomości, skala Childa-Pugha
+9802	Lek wazoaktywny i antybiotyk już przy podejrzeniu: oba zmniejszają śmiertelność.
+9803	Intubować przy masywnych krwawych wymiotach lub senności.
+9804	Restrykcyjne przetaczanie
+9805	Cel 7-8. Krystaloid 250-500 ml tylko przy hipotensji.
+9806	Lek wazoaktywny, jeden z nich
+9807	Oktreotyd · 50 mcg i.v. w bolusie, potem 50 mcg/h
+9808	lub terlipresyna · 2 mg i.v. co 4 h (1 mg przy < 50 kg)
+9809	lub somatostatyna · 250 mcg i.v. w bolusie, potem 250 mcg/h
+9810	2-5 dni. Oktreotyd 500 mcg w 250 ml = 25 ml/h.
+9811	Ceftriakson · 1 g i.v. co 24 h, do 7 dni
+9812	Przed endoskopią
+9813	30-120 min przed. Sprawdzić QT.
+9814	Zapobiegać encefalopatii
+9815	Laktuloza · 30 ml p.o. lub przez sondę co 6-8 h
+9816	Cel: 2-3 miękkie stolce na dobę.
+9817	Nadmierne przetaczanie: zwiększa ciśnienie wrotne, nawrót krwawienia
+9818	Osocze dla korekty INR: nieskuteczne i zwiększa objętość
+9819	Terlipresyna przy SpO₂ < 90%, niedokrwieniu serca lub kończyn: przeciwwskazana
+9820	Beta-bloker podczas czynnego krwawienia
+9821	Wszystkie przypadki → OIT i endoskopia
+9822	Nieopanowane → balon ≤ 24 h lub stent przełykowy, potem TIPS
+9823	Child-Pugh C 10-13 lub B > 7 z czynnym krwawieniem → wyprzedzający TIPS w ciągu 72 h
+9824	SpO₂, EKG i Na⁺ przy terlipresynie
+9825	Beta-bloker zaplanowany po dniu 2-5
+9826	marskość
+9827	żylaki
+9828	nadciśnienie wrotne
+9829	Krwawienie z dolnego odcinka przewodu pokarmowego
+9830	Świeża krew lub skrzepy z odbytu
+9831	Wskaźnik wstrząsu ≥ 1
+9832	angio-TK od razu
+9833	Oakland ≤ 8
+9834	bezpieczny powrót do domu
+9835	1 na 7
+9836	źródło w górnym odcinku
+9837	Badanie per rectum i anoskopia
+9838	Morfologia, kreatynina, krzepnięcie, mleczany
+9839	NLPZ, lek przeciwpłytkowy, przeciwkrzepliwy?
+9840	Czerwona krew z hipotensją: najpierw myśleć o górnym odcinku i tam szukać.
+9841	Wcześnie KKCz
+9842	Potem angio-TK podczas krwawienia, embolizacja przy dodatnim wyniku.
+9843	Choroba serca: < 8 g/dl.
+9844	Podejrzenie górnego źródła
+9845	Najpierw gastroskopia.
+9846	Wstrzymać. Zagrożenie życia: odwrócić według protokołu odwracania antykoagulacji.
+9847	Stabilny, przyjęty: kolonoskopia
+9848	Glikol polietylenowy · 4 l p.o. w 3-4 h
+9849	Niepilna: podczas pobytu. Ryzyko wymiotów: przez sondę, głowa uniesiona.
+9850	Oakland ≤ 8, krwawienie ustało
+9851	Dom; ambulatoryjna kolonoskopia do 2 tygodni powyżej 50 lat lub przy objawach alarmowych.
+9852	Zrzucanie na hemoroidy bez badania
+9853	Kwas traneksamowy: bez korzyści
+9854	Powrót do NLPZ po krwawieniu z uchyłków
+9855	Nieproporcjonalny ból i krew: niedokrwienie, TK od razu
+9856	Wskaźnik wstrząsu ≥ 1 lub > 4 jednostki → OIT i radiolog interwencyjny
+9857	Proteza aorty → chirurg naczyniowy
+9858	Embolizacja nieskuteczna → operacja
+9859	Hb co 6 h
+9860	Stolce zapisywane
+9861	Kontynuowano aspirynę w profilaktyce wtórnej
+9862	Data powrotu do leku przeciwkrzepliwego, zwykle do dnia 7
+9863	krwawienie z odbytu
+9864	hematochezja
+9865	uchyłki
+9866	hemoroidy
+9867	zapalenie jelita grubego
+9868	Ostre zapalenie trzustki
+9869	Ból nadbrzusza z lipazą ≥ 3 razy powyżej normy
+9870	2 z 3
+9871	ból, lipaza × 3, obrazowanie
+9872	1,5 ml/kg/h
+9873	płyn, nie więcej
+9874	zacząć jeść
+9875	Lipaza (raz: nie powtarzać)
+9876	Enzymy wątrobowe, bilirubina, wapń, triglicerydy
+9877	Morfologia, mocznik, kreatynina, gazometria z mleczanami
+9878	USG dróg żółciowych
+9879	EKG; RTG klatki
+9880	Ciężkość ustala się w 48 h, nie według wartości lipazy. Obserwować mocznik, hematokryt i oddech.
+9881	Płyny, umiarkowanie
+9882	Płyn Ringera z mleczanami · 10 ml/kg i.v. w 2 h przy odwodnieniu
+9883	Potem 1,5 ml/kg/h i.v.
+9884	Ocena po 12, 24, 48 h. Przerwać przy przewodnieniu.
+9885	Paracetamol · 1 g i.v. co 6 h
+9886	Morfina · 2-4 mg i.v. co 5-10 min, miareczkować
+9887	Opioidy są tu bezpieczne.
+9888	Ondansetron · 4 mg i.v. co 8 h
+9889	Wcześnie żywić
+9890	Stała dieta niskotłuszczowa według tolerancji. Niemożliwa do dnia 3-5: zgłębnik nosowo-żołądkowy, nie pozajelitowo.
+9891	Zapalenie dróg żółciowych
+9892	ECPW w ciągu 24 h.
+9893	Triglicerydy > 1000 mg/dl (11,3 mmol/l)
+9894	Insulina krótkodziałająca · 0,1 j./kg/h i.v. + glukoza 5-10%
+9895	Przy hiperglikemii lub ciężkim przebiegu. K⁺ i glikemia co godzinę.
+9896	Agresywne nawadnianie: niewydolność oddechowa bez korzyści
+9897	Profilaktyczne antybiotyki, nawet przy martwicy
+9898	TK w 1. dobie, jeśli rozpoznanie jest jasne
+9899	Przeoczenie zawału ściany dolnej, perforacji wrzodu, tętniaka
+9900	Niewydolność narządowa > 48 h, SpO₂ < 90%, wstrząs → OIT
+9901	Kamica żółciowa → chirurg: cholecystektomia podczas tego samego pobytu
+9902	Mocznik, hematokryt, kreatynina po 12-24 h
+9903	SpO₂ co 4 h
+9904	Włączono profilaktykę przeciwzakrzepową
+9905	ból nadbrzusza
+9906	lipaza
+9907	Ostry nieżyt żołądkowo-jelitowy z odwodnieniem
+9908	Ostra biegunka i wymioty z utratą płynów
+9909	Najpierw doustnie
+9910	jeśli połyka
+9911	Krew lub gorączka
+9912	posiew, bez loperamidu
+9913	Mało moczu
+9914	umiarkowane odwodnienie
+9915	Parametry życiowe, masa ciała
+9916	K⁺, Na⁺, kreatynina w umiarkowanym lub u starszych
+9917	Posiew/PCR kału przy krwi, gorączce, > 7 dniach lub ognisku epidemicznym
+9918	Antybiotyki w ostatnich 3 miesiącach? C. difficile
+9919	Wymioty bez biegunki: niedrożność, zawał, kwasica ketonowa, ciąża?
+9920	Doustny płyn nawadniający · 2-4 l w 4 h małymi łykami
+9921	Potem 200-400 ml po każdym luźnym stolcu.
+9922	Ondansetron · 4-8 mg p.o. lub 4 mg i.v. w 2-5 min
+9923	Ponowić doustnie po 20-30 min.
+9924	Ciężkie lub wstrząs
+9925	Płyn Ringera z mleczanami · 30 ml/kg i.v. w 30 min
+9926	Potem 70 ml/kg w 2,5 h
+9927	Utrata jak w cholerze. Starsi lub chorzy na serce: bolusy 500 ml i ocena.
+9928	Chlorek potasu · 20-40 mEq p.o.
+9929	Przy < 3,0: i.v., ≤ 10 mEq/h.
+9930	Wodnista, bez gorączki i krwi
+9931	Loperamid · 4 mg p.o., potem 2 mg po każdym stolcu
+9932	Maksymalnie 16 mg/dobę, 2 dni.
+9933	Czerwonka lub ciężka biegunka podróżnych
+9934	Azytromycyna · 1 g p.o. jednorazowo lub 500 mg raz na dobę przez 3 dni
+9935	Antybiotyki lub loperamid przy podejrzeniu STEC (E. coli O157): zespół hemolityczno-mocznicowy
+9936	Nazywanie bólu u starszych nieżytem żołądkowo-jelitowym: niedokrwienie
+9937	Kontynuowanie inhibitora ACE, diuretyku, metforminy, SGLT2 w odwodnieniu
+9938	Wstrząs, podwojenie kreatyniny, Na⁺ < 125 lub nie może pić → przyjąć
+9939	Deskowaty lub bardzo bolesny brzuch → chirurg
+9940	Wypił ≥ 500 ml bez wymiotów
+9941	Oddał mocz
+9942	Powrót przy krwi, omdleniu, braku moczu 8 h
+9943	zatrucie pokarmowe
+9944	Zakażenie Clostridioides difficile
+9945	≥ 3 luźne stolce w 24 h z dodatnim testem na C. difficile
+9946	≥ 15000/mm³
+9947	leukocyty: ciężkie
+9948	> 1,5 mg/dl
+9949	kreatynina: ciężkie
+9950	Niedrożność, wstrząs
+9951	piorunujące
+9952	Toksyna/PCR w kale: tylko nieuformowany stolec, bez środków przeczyszczających
+9953	Morfologia, kreatynina, mleczany, albumina
+9954	TK brzucha przy wzdęciu lub bólu
+9955	Antybiotyki w ostatnich 3 miesiącach, IPP
+9956	Bardzo wysokie leukocyty na antybiotykach: myśleć o C. difficile, nawet bez biegunki.
+9957	W miarę możliwości odstawić sprawczy antybiotyk
+9958	Zweryfikować IPP.
+9959	Pierwszy epizod, ciężki lub nie
+9960	Fidaksomycyna · 200 mg p.o. co 12 h, 10 dni
+9961	lub wankomycyna · 125 mg p.o. co 6 h, 10 dni
+9962	Obie niedostępne, nieciężkie
+9963	Metronidazol · 500 mg p.o. co 8 h, 10-14 dni
+9964	Piorunujące: hipotensja, niedrożność, megacolon
+9965	Wankomycyna · 500 mg p.o. lub przez sondę co 6 h
+9966	Metronidazol · 500 mg i.v. co 8 h
+9967	Niedrożność: dodać wankomycynę 500 mg w 100 ml 0,9% NaCl p.r. co 6 h.
+9968	Nawrót
+9969	lub wankomycyna w malejących dawkach
+9970	Potem specjalista chorób zakaźnych: przeszczep mikrobioty.
+9971	Odwodnienie
+9972	Krystaloid zbilansowany · 500-1000 ml i.v.
+9973	Wyrównać K⁺ i Mg²⁺.
+9974	Wankomycyna i.v.: nie dociera do okrężnicy
+9975	Loperamid lub opioidy w ciężkim przebiegu: megacolon
+9976	Żel alkoholowy nie zabija zarodników: woda z mydłem
+9977	Powtarzanie testu dla potwierdzenia wyleczenia
+9978	Piorunujące, mleczany > 2,2 mmol/l lub leukocyty > 50000 → OIT i chirurg
+9979	Okrężnica > 6 cm lub zapalenie otrzewnej → chirurg od razu
+9980	Izolatka, rękawice i fartuch
+9981	Liczba stolców i brzuch codziennie
+9982	Kreatynina po 24 h
+9983	C. diff
+9984	antybiotyki
+9985	megacolon
+9986	szpital
+9987	Samoistne bakteryjne zapalenie otrzewnej
+9988	Marskość z wodobrzuszem i jakimkolwiek pogorszeniem
+9989	≥ 250/mm³
+9990	neutrofile w płynie puchlinowym
+9991	zapobiega niewydolności nerek
+9992	Nakłuć każdego
+9993	przyjętego z wodobrzuszem
+9994	Paracenteza od razu: cytoza, posiew, albumina, białko
+9995	Płyn do butelek na posiew krwi przy łóżku
+9996	Posiewy krwi, kreatynina, Na⁺, bilirubina
+9997	Morfologia, krzepnięcie
+9998	Co trzeci nie ma gorączki ani bólu. Jedynym objawem może być splątanie lub wyższa kreatynina.
+9999	Nakłucie przed antybiotykiem, w tej samej godzinie
+10000	Wysokie INR lub mało płytek nie są przeszkodą; osocze niepotrzebne.
+10001	Pozaszpitalne
+10002	Ceftriakson · 2 g i.v. co 24 h
+10003	lub cefotaksym · 2 g i.v. co 8 h
+10004	5-7 dni.
+10005	Szpitalne, niedawne antybiotyki lub wstrząs
+10006	Dodać wankomycynę 25-30 mg/kg i.v. przy ryzyku MRSA.
+10007	Albumina 20% · 1,5 g/kg i.v. w ciągu 6 h
+10008	Dzień 3: 1 g/kg i.v.
+10009	70 kg: 105 g = 525 ml, potem 70 g. Powoli; uważać na obrzęk płuc.
+10010	Diuretyki, NLPZ, inhibitor ACE; wstrzymać beta-bloker przy skurczowym < 90 mmHg.
+10011	Później: profilaktyka
+10012	Cyprofloksacyna · 500 mg p.o. raz na dobę
+10013	Długoterminowo, decyzja hepatologa.
+10014	Rezygnacja z nakłucia, bo INR wynosi 2,5
+10015	Aminoglikozyd: niewydolność nerek
+10016	Kilka bakterii, glukoza < 50 mg/dl lub białko > 1 g/dl: perforacja, TK
+10017	Wstrząs, rosnąca kreatynina, encefalopatia ≥ stopnia 3 → OIT
+10018	Podejrzenie wtórnego zapalenia otrzewnej → chirurg i TK
+10019	Pierwszy epizod → ocena pod kątem przeszczepu
+10020	Powtórzyć nakłucie po 48 h: neutrofile niższe o ≥ 25%
+10021	Zlecono albuminę w dniu 3
+10022	Laktuloza przy encefalopatii
+10023	wodobrzusze
+10024	Encefalopatia wątrobowa
+10025	Marskość ze splątaniem, asterixis lub śpiączką
+10026	Znaleźć czynnik
+10027	ma go 9 na 10
+10028	2-3 stolce/dobę
+10029	cel laktulozy
+10030	chronić drogi oddechowe
+10031	Na⁺, K⁺, kreatynina, morfologia, krzepnięcie
+10032	Paracenteza przy wodobrzuszu
+10033	Badanie per rectum: krew, zaparcie
+10034	TK głowy przy pierwszym epizodzie, upadku, objawie ogniskowym lub braku poprawy
+10035	Amoniak nie daje rozpoznania; prawidłowa wartość każe szukać innej przyczyny.
+10036	Stopień 3-4 lub wymioty: głowa uniesiona, rozważyć intubację.
+10037	Krwawienie, zakażenie, zaparcie, leki uspokajające, diuretyki, niski K⁺ lub Na⁺.
+10038	Laktuloza · 30 ml (20 g) p.o. co 1-2 h do wypróżnienia
+10039	Potem 15-30 ml co 8-12 h
+10040	Nie może połykać
+10041	Wlewka z laktulozy · 300 ml w 700 ml wody, utrzymać 30-60 min
+10042	Powtarzać co 4-6 h. Lub przez zgłębnik nosowo-żołądkowy.
+10043	Drugi epizod lub powolna odpowiedź
+10044	Dodać ryfaksyminę · 550 mg p.o. co 12 h
+10045	Lub 400 mg co 8 h, zależnie od lokalnego preparatu.
+10046	Chlorek potasu · 40 mEq p.o.
+10047	K⁺, jeśli < 3,5. Tiamina przy alkoholu lub niedożywieniu.
+10048	Benzodiazepina na pobudzenie: śpiączka; przy zagrożeniu haloperydol 0,5-1 mg z kontrolą QT
+10049	Nadmiar laktulozy: odwodnienie, hipernatremia, pogorszenie
+10050	Ograniczanie białka: szkodliwe
+10051	Zakładanie, że to wątroba: krwiak podtwardówkowy, hipoglikemia, Wernicke, odstawienie alkoholu
+10052	Stopień 3-4 → OIT
+10053	Brak poprawy w 24-48 h → TK głowy i zweryfikować rozpoznanie
+10054	Nawracająca → hepatolog, przeszczep
+10055	Policzono stolce
+10056	Orientacja i asterixis na każdym dyżurze
+10057	Na⁺ i K⁺ codziennie
+10058	Rodzina zna cel laktulozy; bez prowadzenia pojazdów
+10059	asterixis
+10060	amoniak
+10061	drżenie grubofaliste
+10062	Ostra niewydolność wątroby
+10063	Żółtaczka, INR ≥ 1,5 i encefalopatia bez wcześniejszej marskości
+10064	INR ≥ 1,5
+10065	i jakiekolwiek splątanie
+10066	Wcześnie NAC
+10067	nawet przy nieznanej przyczynie
+10068	Przeszczep
+10069	zadzwonić dzisiaj
+10070	INR, glikemia, gazometria z mleczanami, amoniak
+10071	Enzymy wątrobowe, bilirubina, kreatynina, fosforany
+10072	Stężenie paracetamolu, toksykologia, test ciążowy
+10073	WZW A, B, E, HSV; autoprzeciwciała, ceruloplazmina
+10074	USG Doppler wątroby
+10075	INR to rokowanie: bez osocza, chyba że krwawi.
+10076	150 mg/kg i.v. w 1 h
+10077	Potem 50 mg/kg w 4 h
+10078	Potem 100 mg/kg w 16 h
+10079	W 200, 500 i 1000 ml 5% glukozy. Maks. masa do obliczeń 110 kg. Ostatnią szybkość kontynuować do INR < 2.
+10080	Cel 140-180 mg/dl (7,8-10 mmol/l). Kontrola co godzinę.
+10081	Encefalopatia stopnia 3-4: intubować
+10082	NaCl 3% · utrzymać Na⁺ 145-150 mEq/l
+10083	Głowa 30°, minimum bodźców.
+10084	Szeroka źrenica, prężenia
+10085	Mannitol 20% · 0,5-1 g/kg i.v. w 15-20 min
+10086	Przy osmolalności < 320 mOsm/kg i obecnej diurezie.
+10087	Potem przy oporności hydrokortyzon 50 mg co 6 h.
+10088	Amoniak > 150 mcmol/l lub bezmocz
+10089	Wczesna ciągła terapia nerkozastępcza.
+10090	Profilaktyczne osocze: ukrywa rokowanie
+10091	Leki uspokajające przy wczesnym pobudzeniu
+10092	Przeoczenie hipoglikemii: nawraca
+10093	Wszystkie przypadki → OIT i ośrodek przeszczepowy dzisiaj
+10094	Paracetamol: pH < 7,3 po płynach lub INR > 6,5 + kreatynina > 3,4 mg/dl (300 mcmol/l) + stopień 3-4 → pilne zgłoszenie do przeszczepu
+10095	Glikemia i badanie neurologiczne co godzinę
+10096	INR, mleczany co 6 h
+10097	Uzupełniono fosforany, K⁺
+10098	Przekazać przed stopniem 3
+10099	paracetamol
+10100	grzyby
+10101	koagulopatia
+10102	Ciężkie alkoholowe zapalenie wątroby
+10103	Niedawna żółtaczka u osoby dużo pijącej, funkcja dyskryminacyjna ≥ 32
+10104	funkcja dyskryminacyjna: ciężkie
+10105	MELD > 20
+10106	rozważyć prednizolon
+10107	Dzień 7
+10108	Skala Lille: przerwać czy kontynuować
+10109	Bilirubina, AST, ALT (AST/ALT > 1,5, oba < 400)
+10110	INR/czas protrombinowy, kreatynina, morfologia
+10111	Posiewy krwi i moczu, RTG klatki, nakłucie wodobrzusza
+10112	USG; WZW B, C, HIV
+10113	Ostatni alkohol i objawy odstawienia
+10114	Gorączka i wysokie leukocyty mogą wynikać z samego zapalenia wątroby: posiewy przed steroidem.
+10115	Funkcja dyskryminacyjna
+10116	4,6 × (czas protrombinowy − kontrola, w s) + bilirubina w mg/dl.
+10117	Witaminy przed glukozą
+10118	Tiamina · 200-500 mg i.v. raz na dobę
+10119	Kwas foliowy · 1 mg p.o. raz na dobę
+10120	Objawy Wernickego: 500 mg i.v. co 8 h.
+10121	Odstawienie
+10122	Lorazepam · 1-2 mg p.o. lub i.v., według skali CIWA-Ar
+10123	Lepszy niż diazepam.
+10124	Ciężkie i bez przeciwwskazań
+10125	Prednizolon · 40 mg p.o. raz na dobę, 28 dni
+10126	lub metyloprednizolon · 32 mg i.v. raz na dobę
+10127	Odstawić w dniu 7, jeśli Lille > 0,45. Razem z hepatologiem.
+10128	Można dodać do prednizolonu
+10129	Acetylocysteina · i.v. przez 5 dni
+10130	Według lokalnego protokołu.
+10131	Żywić
+10132	30-35 kcal/kg/dobę i białko 1,2-1,5 g/kg/dobę; sonda, jeśli mało je.
+10133	Steroid przy nieopanowanym zakażeniu, czynnym krwawieniu z przewodu pokarmowego, kreatyninie > 2,5 mg/dl lub nieleczonym WZW B
+10134	ALT > 400: szukać innej przyczyny
+10135	NLPZ, aminoglikozydy, nadmiar diuretyków: niewydolność nerek
+10136	Encefalopatia, uszkodzenie nerek lub MELD > 30 → OIT lub oddział hepatologiczny
+10137	Brak odpowiedzi w dniu 7 → wczesny przeszczep lub zespół paliatywny
+10138	Kreatynina i Na⁺ codziennie
+10139	Data oceny Lille w karcie
+10140	Leczenie uzależnienia od alkoholu włączone przed wypisem
+10141	zapalenie wątroby
+10142	Maddrey
+10143	wątroba
+10144	Uporczywe wymioty
+10145	Wymioty, które nie ustają: leczyć i szukać przyczyny
+10146	Najpierw QT
+10147	przed drugim lekiem
+10148	To nie rozpoznanie
+10149	Niskie K⁺, Mg²⁺
+10150	uzupełnić oba
+10151	EKG: QT i niedokrwienie
+10152	Glikemia, ketony, K⁺, Na⁺, kreatynina, gazometria
+10153	Lipaza, enzymy wątrobowe, wapń
+10154	Brzuch, wrota przepuklin, ból głowy, leki, marihuana
+10155	Przed wpisaniem nieżytu żołądkowo-jelitowego wykluczyć zawał, kwasicę ketonową, niedrożność, ciążę, podwyższone ciśnienie śródczaszkowe i zatrucie.
+10156	Krystaloid zbilansowany lub 0,9% NaCl · 1 l i.v. w 1 h
+10157	Wolniej w niewydolności serca lub nerek.
+10158	Można powtórzyć raz po 15-30 min. P.o./ODT 4-8 mg.
+10159	Drugi rzut, inna grupa
+10160	Metoklopramid · 10 mg i.v. w 15 min
+10161	Maksymalnie 30 mg/dobę. Nie w niedrożności jelit ani w chorobie Parkinsona.

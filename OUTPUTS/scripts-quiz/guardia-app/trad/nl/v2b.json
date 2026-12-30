@@ -1,0 +1,2555 @@
+[
+{
+"id": "074",
+"sp": "infecto",
+"t": "Sepsis: het eerste uur",
+"s": "Infectie met orgaandisfunctie of hypotensie",
+"sev": "max",
+"k": [
+[
+"60 min",
+"tot antibioticum bij shock"
+],
+[
+"30 ml/kg",
+"kristalloïd in 3 uur"
+],
+[
+"≥ 65 mmHg",
+"gemiddelde arteriële druk"
+]
+],
+"ask": [
+"Lactaat",
+"Twee sets bloedkweken vóór antibioticum",
+"Bloedbeeld, creatinine, bilirubine, stolling, bloedgas",
+"Urineonderzoek en X-thorax",
+"Zoek de bron: buik, huid, katheters, perineum"
+],
+"pearl": "Normale temperatuur of bloeddruk sluit sepsis niet uit.",
+"steps": [
+{
+"h": "Zuurstof bij SpO₂ < 92%; twee infusen",
+"d": []
+},
+{
+"h": "Antibioticum voor de waarschijnlijke bron",
+"d": [
+"Onbekende bron: piperacilline-tazobactam · 4,5 g i.v. in 30 min",
+"ESBL-risico of ernstige penicillineallergie: meropenem · 1 g i.v.",
+"MRSA-risico: voeg vancomycine toe · 25-30 mg/kg i.v. (maximaal 3 g)"
+],
+"n": "Vancomycine ≤ 1 g/h. Niet uitstellen voor kweken."
+},
+{
+"h": "Hypotensie of lactaat ≥ 4 mmol/L",
+"d": [
+"Gebalanceerd kristalloïd · 30 ml/kg i.v. binnen 3 uur"
+],
+"n": "In bolussen van 500 ml, na elke herbeoordelen."
+},
+{
+"h": "Nog steeds MAP < 65: niet wachten",
+"d": [
+"Noradrenaline · 0,05-0,1 mcg/kg/min i.v."
+],
+"n": "8 mg in 250 ml glucose 5% (32 mcg/ml). Start via onderarmvene. ≥ 65 jaar: streef 60-65 mmHg."
+},
+{
+"h": "Noradrenaline ≥ 0,25 mcg/kg/min gedurende 4 uur",
+"d": [
+"Hydrocortison · 50 mg i.v. elke 6 uur"
+],
+"n": "Voeg vasopressine 0,03 IE/min toe."
+},
+{
+"h": "Draineer de bron",
+"d": [],
+"n": "Binnen 6 uur: abces, obstructie, geïnfecteerde lijn, dood weefsel."
+}
+],
+"warn": [
+"Alleen qSOFA gebruiken om uit te sluiten",
+"Op de CT wachten met antibioticum",
+"Vocht zonder herbeoordelen: longoedeem"
+],
+"call": [
+"Vasopressor, lactaat ≥ 4 mmol/L of veranderd bewustzijn → IC",
+"Draineerbare bron → nu chirurg, uroloog of radioloog"
+],
+"out": [
+"Lactaat na 2-4 uur",
+"Urine > 0,5 ml/kg/h",
+"Capillaire refill ≤ 3 s",
+"Volgende dosis antibioticum voorgeschreven"
+],
+"kw": [
+"koorts",
+"hypotensie",
+"verwardheid",
+"infectie",
+"septisch",
+"lactaat"
+],
+"ref": "SSC 2026"
+},
+{
+"id": "075",
+"sp": "infecto",
+"t": "Acute bacteriële meningitis",
+"s": "Koorts, hoofdpijn, stijve nek of veranderd bewustzijn",
+"sev": "max",
+"k": [
+[
+"< 1 uur",
+"tot antibioticum"
+],
+[
+"Dexamethason",
+"vóór of met de eerste dosis"
+],
+[
+"≥ 50 jaar",
+"voeg ampicilline toe"
+]
+],
+"ask": [
+"Twee sets bloedkweken",
+"Lumbaalpunctie indien geen contra-indicatie",
+"Bloedbeeld, glucose, stolling, lactaat",
+"Eerst CT alleen bij focale uitval, nieuw insult, EMV < 10-12, papiloedeem of immuunsuppressie"
+],
+"pearl": "Als iets de punctie vertraagt: kweken, dexamethason, antibioticum, dan CT.",
+"steps": [
+{
+"h": "Glucocorticoïd",
+"d": [
+"Dexamethason · 10 mg i.v., dan elke 6 uur gedurende 4 dagen"
+],
+"n": "Stop als het geen pneumokok of H. influenzae is."
+},
+{
+"h": "Cefalosporine",
+"d": [
+"Ceftriaxon · 2 g i.v. elke 12 uur"
+],
+"n": "In 100 ml NaCl 0,9% in 30 min."
+},
+{
+"h": "Resistente pneumokok mogelijk",
+"d": [
+"Vancomycine · 25-30 mg/kg i.v. (maximaal 3 g)",
+"Dan 15-20 mg/kg elke 8-12 uur"
+],
+"n": "≤ 1 g/h."
+},
+{
+"h": "≥ 50 jaar, zwanger, alcohol of immuungecompromitteerd",
+"d": [
+"Ampicilline · 2 g i.v. elke 4 uur"
+],
+"n": "Dekt Listeria."
+},
+{
+"h": "Verwardheid, insult of focale verschijnselen",
+"d": [
+"Aciclovir · 10 mg/kg i.v. elke 8 uur"
+],
+"n": "In 1 uur, tot HSV-PCR negatief is."
+},
+{
+"h": "Ernstige bètalactamallergie",
+"d": [
+"Meropenem · 2 g i.v. elke 8 uur, in overleg met specialist"
+],
+"n": "Vervangt ceftriaxon en ampicilline."
+}
+],
+"warn": [
+"Antibioticum uitstellen voor CT of punctie",
+"Ceftriaxon 1 g: te laag voor meningitis",
+"Klassieke trias bij minder dan de helft: eis die niet"
+],
+"call": [
+"EMV ≤ 12, shock, insult of snel uitbreidende huiduitslag → IC",
+"Allen → opnemen; meld meningokokken bij de GGD"
+],
+"out": [
+"Volgende doses voorgeschreven, ook dexamethason",
+"Druppelisolatie 24 uur",
+"Nauwe contacten bij meningokok: ciprofloxacine 500 mg oraal eenmalig",
+"EMV elk uur"
+],
+"kw": [
+"meningitis",
+"stijve nek",
+"hoofdpijn",
+"petechiën",
+"fotofobie"
+],
+"ref": "ESCMID 2016, NICE NG240"
+},
+{
+"id": "076",
+"sp": "infecto",
+"t": "Virale encefalitis",
+"s": "Koorts met verwardheid, gedragsverandering, insult of focale uitval",
+"sev": "max",
+"k": [
+[
+"Nu aciclovir",
+"vóór MRI en PCR"
+],
+[
+"Temporaalkwab",
+"typische plaats van HSV"
+],
+[
+"> 24 uur verward",
+"denk aan encefalitis"
+]
+],
+"ask": [
+"Glucose, elektrolyten, creatinine, leverwaarden",
+"CT, dan MRI",
+"Lumbaalpunctie: cellen, eiwit, glucose, PCR op HSV, VZV en enterovirus",
+"EEG bij wisselend beeld",
+"Hiv-test, reizen, dieren, blaasjes"
+],
+"pearl": "Koorts met vreemd gedrag is niet psychiatrisch tot de liquor dat zegt.",
+"steps": [
+{
+"h": "Direct antiviraal",
+"d": [
+"Aciclovir · 10 mg/kg i.v. elke 8 uur"
+],
+"n": "In 250 ml NaCl 0,9% in 1 uur (≤ 5 mg/ml). Ideaal lichaamsgewicht bij obesitas. 14-21 dagen bij HSV."
+},
+{
+"h": "Bescherm de nier",
+"d": [
+"NaCl 0,9% · 500 ml i.v."
+],
+"n": "Vóór of met de dosis. Klaring 25-50: elke 12 uur. Klaring 10-24: elke 24 uur."
+},
+{
+"h": "Tot bacteriële meningitis is uitgesloten",
+"d": [
+"Ceftriaxon · 2 g i.v. elke 12 uur",
+"Dexamethason · 10 mg i.v. elke 6 uur"
+],
+"n": "Voeg ampicilline 2 g elke 4 uur toe bij ≥ 50 jaar of immuungecompromitteerd."
+},
+{
+"h": "Insult",
+"d": [
+"Lorazepam · 4 mg i.v. in 2 min",
+"Levetiracetam · 60 mg/kg i.v. in 10-15 min (maximaal 4500 mg)"
+],
+"n": "Lorazepam eventueel eenmaal herhalen na 5 min."
+},
+{
+"h": "EMV ≤ 8: intuberen",
+"d": [],
+"n": "Hoofdeinde op 30°."
+}
+],
+"warn": [
+"Snel aciclovir bij een gedehydreerde patiënt: kristalnefropathie",
+"Stoppen na één vroege negatieve PCR: punctie herhalen na 3-7 dagen bij aanhoudende verdenking",
+"Een normale CT of liquor zonder cellen sluit HSV niet uit"
+],
+"call": [
+"Allen → opnemen; EMV < 13, insulten of oedeem → IC",
+"PCR negatief en verslechtering → neuroloog: auto-immuunencefalitis"
+],
+"out": [
+"Volgende dosis aciclovir voorgeschreven",
+"Creatinine dagelijks",
+"EMV elk uur"
+],
+"kw": [
+"encefalitis",
+"herpes",
+"verwardheid",
+"insult",
+"afasie",
+"koorts"
+],
+"ref": "IDSA 2008, ABN/BIA 2012"
+},
+{
+"id": "077",
+"sp": "infecto",
+"t": "Ongecompliceerde cystitis",
+"s": "Dysurie en frequente mictie zonder koorts, flankpijn of zwangerschap",
+"sev": "mod",
+"k": [
+[
+"Geen koorts",
+"geen flankpijn"
+],
+[
+"3-5 dagen",
+"zijn genoeg"
+],
+[
+"Geen kweek",
+"indien typisch en eerste episode"
+]
+],
+"ask": [
+"Vaginale afscheiding of jeuk? Andere diagnose",
+"Strip alleen bij twijfelachtige klachten",
+"Zwangerschapstest",
+"Kweek bij man, zwangerschap, recidief of falende behandeling",
+"Recente antibiotica en allergieën"
+],
+"pearl": "Dysurie zonder afscheiding bij een jonge vrouw is cystitis bij 9 van 10.",
+"steps": [
+{
+"h": "Eerste keus",
+"d": [
+"Nitrofurantoïne (gereguleerde afgifte) · 100 mg oraal elke 12 uur, 5 dagen",
+"of fosfomycine · 3 g oraal, eenmalig"
+],
+"n": "Nitrofurantoïne met voedsel; niet bij eGFR < 45."
+},
+{
+"h": "Bij lokale resistentie < 20%",
+"d": [
+"Cotrimoxazol · 160/800 mg oraal elke 12 uur, 3 dagen"
+],
+"n": "Of pivmecillinam 400 mg oraal elke 8 uur, 3 dagen, waar verkrijgbaar."
+},
+{
+"h": "Geen van deze mogelijk",
+"d": [
+"Cefalexine · 500 mg oraal elke 12 uur, 5-7 dagen"
+]
+},
+{
+"h": "Mannen",
+"d": [
+"Cotrimoxazol · 160/800 mg oraal elke 12 uur, 7 dagen"
+],
+"n": "Kweek insturen. Geen nitrofurantoïne als de prostaat betrokken kan zijn."
+},
+{
+"h": "Zwanger",
+"d": [
+"Cefalexine · 500 mg oraal elke 12 uur, 7 dagen"
+],
+"n": "Altijd kweek vooraf en achteraf."
+},
+{
+"h": "Pijn",
+"d": [
+"Ibuprofen · 400 mg oraal elke 8 uur, 2-3 dagen"
+],
+"n": "Niet in de zwangerschap."
+}
+],
+"warn": [
+"Fluorchinolon bij eenvoudige cystitis: schade aan pees, aorta, zenuw",
+"Bacteriën zonder klachten behandelen bij ouderen of patiënten met katheter",
+"Cotrimoxazol met ACE-remmer, spironolacton of warfarine: hoog K⁺, bloeding"
+],
+"call": [
+"Koorts, flankpijn of braken → behandel als pyelonefritis",
+"Recidiverend of aanhoudende hematurie → uroloog"
+],
+"out": [
+"Niet zwanger",
+"Interacties gecontroleerd",
+"Terug bij koorts, flankpijn of geen verbetering na 48 uur"
+],
+"kw": [
+"dysurie",
+"branderig plassen",
+"vaak plassen",
+"UWI",
+"blaasontsteking"
+],
+"ref": "IDSA 2011, EAU 2024, NICE NG109"
+},
+{
+"id": "078",
+"sp": "infecto",
+"t": "Pyelonefritis",
+"s": "Koorts en flankpijn, met of zonder mictieklachten",
+"sev": "high",
+"k": [
+[
+"Koorts + flank",
+"klinische diagnose"
+],
+[
+"7 dagen",
+"gebruikelijk totaal"
+],
+[
+"Obstructie?",
+"draineer binnen uren"
+]
+],
+"ask": [
+"Altijd urineonderzoek en urinekweek",
+"Bloedbeeld, creatinine",
+"Zwangerschapstest",
+"Bloedkweken en lactaat bij sepsis",
+"Echo bij steen, hevige pijn, nierschade of geen respons na 48-72 uur"
+],
+"pearl": "Een pyelonefritis die te ziek oogt, is een geobstrueerde nier tot de beeldvorming.",
+"steps": [
+{
+"h": "Eerste dosis hier, alle patiënten",
+"d": [
+"Ceftriaxon · 1-2 g i.v. in 30 min"
+],
+"n": "I.m. kan met lidocaïne 1%: geef dat mengsel nooit i.v."
+},
+{
+"h": "Thuis: stabiel, verdraagt orale inname",
+"d": [
+"Ciprofloxacine · 500 mg oraal elke 12 uur, 7 dagen",
+"of levofloxacine · 750 mg oraal per dag, 5 dagen",
+"of cotrimoxazol · 160/800 mg oraal elke 12 uur, 7 dagen"
+],
+"n": "De laatste alleen bij gevoeligheid. Aanpassen aan de kweek."
+},
+{
+"h": "Opnemen: braken, zwanger, geen steun",
+"d": [
+"Ceftriaxon · 1-2 g i.v. elke 24 uur"
+],
+"n": "Oraal zodra koortsvrij en etend."
+},
+{
+"h": "Sepsis",
+"d": [
+"Piperacilline-tazobactam · 4,5 g i.v. elke 6 uur",
+"ESBL-risico: meropenem · 1 g i.v. elke 8 uur"
+],
+"n": "Plus sepsisbundel."
+},
+{
+"h": "Pijn, koorts, braken",
+"d": [
+"Paracetamol · 1 g oraal of i.v. elke 6 uur",
+"Ondansetron · 4 mg i.v."
+]
+}
+],
+"warn": [
+"Geen beeldvorming bij obstructie of steen: pyonefrose is dodelijk",
+"Nitrofurantoïne of fosfomycine: bereiken het nierweefsel niet",
+"Fluorchinolon in de zwangerschap, of gebruikt in de laatste 12 maanden"
+],
+"call": [
+"Obstructie of abces → nu uroloog",
+"Septische shock → IC",
+"Zwanger → opnemen, gynaecoloog"
+],
+"out": [
+"Kweek ingestuurd",
+"Orale dosis verdragen",
+"Iemand leest de kweek na 48-72 uur",
+"Terug bij koorts > 72 uur"
+],
+"kw": [
+"flankpijn",
+"koorts",
+"nierbekkenontsteking",
+"UWI",
+"koude rillingen"
+],
+"ref": "IDSA 2025, EAU 2024"
+},
+{
+"id": "079",
+"sp": "infecto",
+"t": "Cellulitis en abces",
+"s": "Rode, warme, pijnlijke huid; wel of geen pus bepaalt de behandeling",
+"sev": "mod",
+"k": [
+[
+"Geen pus",
+"streptokok: bètalactam"
+],
+[
+"Pus",
+"draineren"
+],
+[
+"5 dagen",
+"bij verbetering"
+]
+],
+"ask": [
+"Markeer de rand met een pen",
+"Echo: is er vocht?",
+"Glucose; bloedbeeld en creatinine bij systemische verschijnselen",
+"Disproportionele pijn, crepitus, blaren?",
+"Kweek de pus"
+],
+"pearl": "Beide benen tegelijk rood is bijna nooit cellulitis: denk aan stase, oedeem, dermatitis.",
+"steps": [
+{
+"h": "Abces > 2 cm: incisie en drainage",
+"d": [
+"Lidocaïne 1% · tot 4,5 mg/kg infiltreren (maximaal 300 mg)"
+],
+"n": "Veldblok eromheen, niet erin."
+},
+{
+"h": "Na drainage, MRSA-dekking",
+"d": [
+"Cotrimoxazol · 160/800 mg oraal elke 12 uur, 5-7 dagen",
+"of doxycycline · 100 mg oraal elke 12 uur, 5-7 dagen"
+]
+},
+{
+"h": "Cellulitis, thuis",
+"d": [
+"Cefalexine · 500 mg oraal elke 6 uur, 5 dagen",
+"of flucloxacilline · 500-1000 mg oraal elke 6 uur, 5 dagen"
+],
+"n": "Penicillineallergie: clindamycine 300-450 mg oraal elke 8 uur."
+},
+{
+"h": "Cellulitis, opname",
+"d": [
+"Cefazoline · 2 g i.v. elke 8 uur"
+],
+"n": "Oraal bij verbetering."
+},
+{
+"h": "Ernstig of MRSA-risico",
+"d": [
+"Vancomycine · 25 mg/kg i.v. (maximaal 3 g), dan 15-20 mg/kg elke 8-12 uur"
+],
+"n": "≤ 1 g/h."
+},
+{
+"h": "Leg het been of de arm hoog; behandel schimmel tussen de tenen",
+"d": []
+}
+],
+"warn": [
+"Necrotiserende fasciitis missen: hevige pijn, gevoelloosheid, paarse huid",
+"Diepe veneuze trombose, jicht of septisch gewricht missen",
+"Alleen antibioticum bij een abces"
+],
+"call": [
+"Sepsis, snelle uitbreiding of falen na 48-72 uur → opnemen",
+"Abces van hand, gezicht, perianaal of diep → chirurg"
+],
+"out": [
+"Rand gemarkeerd met datum",
+"Tetanus op orde",
+"Controle na 48 uur",
+"Verteld: roodheid kan de eerste 24 uur toenemen"
+],
+"kw": [
+"rood been",
+"abces",
+"erysipelas",
+"pus",
+"MRSA",
+"huidinfectie"
+],
+"ref": "IDSA 2014, WHO AWaRe 2022, NICE NG141"
+},
+{
+"id": "080",
+"sp": "infecto",
+"t": "Necrotiserende fasciitis",
+"s": "Hevige wekedelenpijn met toxisch beeld: een chirurgisch spoedgeval",
+"sev": "max",
+"k": [
+[
+"Pijn > verschijnselen",
+"vroegste aanwijzing"
+],
+[
+"Operatie < 6 uur",
+"redt leven en ledemaat"
+],
+[
+"Clindamycine",
+"zet de toxine uit"
+]
+],
+"ask": [
+"Lactaat, bloedbeeld, creatinine, CK, natrium, glucose",
+"Bloedkweken",
+"CT alleen indien stabiel en bij twijfel",
+"Diabetes, operatie, varicella, injectie, zeewater?"
+],
+"pearl": "Een LRINEC-score < 6 of een CT zonder gas sluit het niet uit.",
+"steps": [
+{
+"h": "Bel nu de chirurg",
+"d": [],
+"n": "Vóór de uitslagen."
+},
+{
+"h": "Brede dekking",
+"d": [
+"Piperacilline-tazobactam · 4,5 g i.v. elke 6 uur",
+"of meropenem · 1 g i.v. elke 8 uur"
+],
+"n": "Eerste dosis in 30 min."
+},
+{
+"h": "MRSA-dekking",
+"d": [
+"Vancomycine · 25-30 mg/kg i.v. (maximaal 3 g), dan 15-20 mg/kg elke 8-12 uur"
+],
+"n": "≤ 1 g/h."
+},
+{
+"h": "Stop de toxineproductie",
+"d": [
+"Clindamycine · 900 mg i.v. elke 8 uur"
+],
+"n": "In 100 ml in 30 min. Linezolid 600 mg i.v. elke 12 uur kan zowel vancomycine als clindamycine vervangen."
+},
+{
+"h": "Shock",
+"d": [
+"Gebalanceerd kristalloïd · 30 ml/kg i.v.",
+"Noradrenaline · 0,05-0,1 mcg/kg/min i.v."
+],
+"n": "Titreren tot MAP ≥ 65 mmHg."
+},
+{
+"h": "Zeewater of leverziekte: Vibrio",
+"d": [
+"Voeg doxycycline toe · 100 mg i.v. of oraal elke 12 uur",
+"Voeg ceftriaxon toe · 2 g i.v. per dag"
+]
+}
+],
+"warn": [
+"Antibiotica en afwachten: de sterfte stijgt per uur",
+"Gerustgesteld door milde huidafwijkingen of afwezige koorts",
+"Fournier missen: onderzoek het perineum"
+],
+"call": [
+"Alleen al verdenking → chirurg en OK, IC-bed",
+"Geen chirurg in huis → antibiotica en direct overplaatsen"
+],
+"out": [
+"Tijdstip van bellen chirurg opgeschreven",
+"Huidrand gemarkeerd, controle elke 30 min",
+"Bloed klaar",
+"Re-exploratie binnen 24 uur gepland"
+],
+"kw": [
+"necrotiserend",
+"Fournier",
+"crepitus",
+"gasgangreen",
+"blaren",
+"hevige pijn"
+],
+"ref": "IDSA 2014, WSES 2022"
+},
+{
+"id": "081",
+"sp": "infecto",
+"t": "Febriele neutropenie",
+"s": "Koorts met neutrofielen < 500, meestal na chemotherapie",
+"sev": "max",
+"k": [
+[
+"≥ 38,3 °C",
+"eenmaal, of ≥ 38,0 gedurende 1 uur"
+],
+[
+"< 500/mm³",
+"neutrofielen"
+],
+[
+"60 min",
+"tot antibioticum"
+]
+],
+"ask": [
+"Bloedbeeld met differentiatie",
+"Twee bloedkweken: elk katheterlumen en een vene",
+"Lactaat, creatinine, leverwaarden",
+"Urineonderzoek, X-thorax, virale PCR",
+"Mond, huid, katheter, perianale regio"
+],
+"pearl": "Chemotherapie in de laatste 6 weken plus koorts: eerst antibioticum, dan pas tellen.",
+"steps": [
+{
+"h": "Eén middel tegen Pseudomonas",
+"d": [
+"Cefepim · 2 g i.v. elke 8 uur",
+"of piperacilline-tazobactam · 4,5 g i.v. elke 6 uur"
+],
+"n": "Eerste dosis in 30 min."
+},
+{
+"h": "Shock, eerder ESBL of abdominale focus",
+"d": [
+"Meropenem · 1 g i.v. elke 8 uur"
+],
+"n": "Shock: overweeg één dosis amikacine 15-20 mg/kg i.v. in 30-60 min."
+},
+{
+"h": "Katheter, huid of pneumonie, MRSA, shock",
+"d": [
+"Voeg vancomycine toe · 25-30 mg/kg i.v. (maximaal 3 g)"
+],
+"n": "≤ 1 g/h. Niet routinematig."
+},
+{
+"h": "Ernstige penicillineallergie",
+"d": [
+"Aztreonam · 2 g i.v. elke 8 uur + vancomycine"
+]
+},
+{
+"h": "Laag risico: MASCC ≥ 21, stabiel, geen focus",
+"d": [
+"Ciprofloxacine · 750 mg oraal elke 12 uur",
+"Amoxicilline-clavulaanzuur · 875/125 mg oraal elke 12 uur"
+],
+"n": "Eerste dosis hier, ≥ 4 uur observeren, afstemmen met oncoloog. Niet bij chinolonprofylaxe."
+}
+],
+"warn": [
+"Rectale thermometer, zetpil of klysma: bacteriëmie",
+"Wachten op het aantal neutrofielen",
+"Geen pus en een schone foto sluiten infectie niet uit"
+],
+"call": [
+"MASCC < 21, hypotensie, nieuwe zuurstofbehoefte → opnemen; shock → IC",
+"Allen → oncoloog of hematoloog"
+],
+"out": [
+"Tijd tot antibioticum opgeschreven",
+"Volgende dosis voorgeschreven",
+"Laag risico: telefoon, 1 uur van het ziekenhuis, controle binnen 24 uur"
+],
+"kw": [
+"chemotherapie",
+"koorts",
+"neutropenie",
+"kanker",
+"leukemie"
+],
+"ref": "IDSA 2010, ASCO/IDSA 2018, NICE CG151"
+},
+{
+"id": "082",
+"sp": "infecto",
+"t": "Verdenking infectieuze endocarditis",
+"s": "Koorts met kleplijden, prothese, device, intraveneus drugsgebruik of nieuwe souffle",
+"sev": "high",
+"k": [
+[
+"3 kweken",
+"vóór antibioticum indien stabiel"
+],
+[
+"Koorts + CVA",
+"denk eraan"
+],
+[
+"Lange PR",
+"aortawortelabces"
+]
+],
+"ask": [
+"Drie sets bloedkweken uit verschillende venen",
+"ECG: vergelijk PR-interval",
+"Echo hart: transthoracaal, dan transoesofageaal",
+"Bloedbeeld, CRP, creatinine, urineonderzoek",
+"Datum prothese, tandheelkundige ingreep, injectie"
+],
+"pearl": "Stabiel: eerst kweken, antibioticum kan op het team wachten. Septisch of hartfalen: kweken, dan direct behandelen.",
+"steps": [
+{
+"h": "Natieve klep, of prothese ≥ 12 maanden",
+"d": [
+"Ampicilline · 2 g i.v. elke 4 uur",
+"Ceftriaxon · 2 g i.v. elke 12 uur"
+],
+"n": "Dek S. aureus indien acuut of intraveneus drugsgebruik: vervang ceftriaxon door flucloxacilline 2 g i.v. elke 4 uur + gentamicine 3 mg/kg i.v. per dag."
+},
+{
+"h": "Prothese < 12 maanden of zorggerelateerd",
+"d": [
+"Vancomycine · 15 mg/kg i.v. elke 12 uur",
+"Gentamicine · 3 mg/kg i.v. per dag",
+"Rifampicine · 300 mg oraal of i.v. elke 8 uur"
+],
+"n": "Rifampicine later starten, op advies van specialist."
+},
+{
+"h": "Penicillineallergie, natieve klep",
+"d": [
+"Vancomycine · 15 mg/kg i.v. elke 12 uur",
+"Gentamicine · 3 mg/kg i.v. per dag"
+],
+"n": "Vancomycine ≤ 1 g/h."
+},
+{
+"h": "Hartfalen",
+"d": [
+"Furosemide · 40 mg i.v."
+],
+"n": "Dit betekent vroeg opereren."
+},
+{
+"h": "CVA",
+"d": [],
+"n": "CT-angiografie. Geen trombolyse; overweeg trombectomie."
+}
+],
+"warn": [
+"Oraal antibioticum bij onverklaarde koorts bij een kleppatiënt: steriele kweken",
+"Antistolling starten",
+"Een negatieve transthoracale echo sluit het niet uit"
+],
+"call": [
+"Hartfalen, AV-blok, abces, embolieën of prothese → cardiothoracaal chirurg en IC",
+"Allen → opnemen, endocarditisteam"
+],
+"out": [
+"Kweken gelabeld met tijd en plaats",
+"ECG dagelijks",
+"Creatinine en medicijnspiegels"
+],
+"kw": [
+"endocarditis",
+"souffle",
+"kunstklep",
+"embolie",
+"koorts e.c.i."
+],
+"ref": "ESC 2023",
+"ecg": [
+[
+"AV-blok",
+"avb3"
+]
+]
+},
+{
+"id": "083",
+"sp": "infecto",
+"t": "Septische artritis",
+"s": "Acuut warm, gezwollen gewricht met bewegingsbeperking",
+"sev": "high",
+"k": [
+[
+"Eerst puncteren",
+"dan antibioticum"
+],
+[
+"> 50.000/mm³",
+"leukocyten: verdacht"
+],
+[
+"Uren tellen",
+"voor het kraakbeen"
+]
+],
+"ask": [
+"Gewrichtsvocht: Gram, kweek, celtelling, kristallen",
+"Twee sets bloedkweken",
+"Bloedbeeld, CRP, creatinine, urinezuur",
+"Röntgenfoto; echo bij heup",
+"Seksuele anamnese: testen van keel, urethra, cervix, rectum"
+],
+"pearl": "Kristallen sluiten infectie niet uit: jicht en sepsis kunnen in één gewricht zitten.",
+"steps": [
+{
+"h": "Punctie door schone huid",
+"d": [
+"Lidocaïne 1% · 2-5 ml alleen in de huid"
+],
+"n": "Antistolling is geen beletsel."
+},
+{
+"h": "Grampositief, of niets gezien",
+"d": [
+"Vancomycine · 25-30 mg/kg i.v. (maximaal 3 g), dan 15-20 mg/kg elke 8-12 uur"
+],
+"n": "≤ 1 g/h. Gebied met weinig MRSA: cefazoline 2 g i.v. elke 8 uur of flucloxacilline 2 g i.v. elke 6 uur."
+},
+{
+"h": "Oudere, immuungecompromitteerd of gramnegatief",
+"d": [
+"Voeg ceftriaxon toe · 2 g i.v. per dag"
+],
+"n": "Pseudomonasrisico: in plaats daarvan cefepim 2 g i.v. elke 8 uur."
+},
+{
+"h": "Jong, pezen en pustels: gonokok",
+"d": [
+"Ceftriaxon · 1 g i.v. per dag",
+"Doxycycline · 100 mg oraal elke 12 uur, 7 dagen"
+],
+"n": "Doxycycline als chlamydia niet is uitgesloten."
+},
+{
+"h": "Draineer het gewricht",
+"d": [],
+"n": "Orthopeed: herhaalde punctie, artroscopie of open. Heup: OK."
+},
+{
+"h": "Pijn",
+"d": [
+"Paracetamol · 1 g oraal of i.v. elke 6 uur",
+"Morfine · 2-4 mg i.v., titreren"
+]
+}
+],
+"warn": [
+"Antibioticum vóór punctie bij een stabiele patiënt",
+"Een laag celgetal sluit het niet uit",
+"Gewrichtsprothese: niet puncteren op de SEH, bel de orthopeed"
+],
+"call": [
+"Allen → nu orthopeed, opnemen",
+"Sepsis → antibioticum niet uitstellen, IC"
+],
+"out": [
+"Vocht in het lab met kristalonderzoek aangevraagd",
+"Gewricht gespalkt",
+"Volgende dosis voorgeschreven"
+],
+"kw": [
+"warm gewricht",
+"gezwollen knie",
+"jicht",
+"artritis",
+"gonokok"
+],
+"ref": "SANJO 2023 (EBJIS), BSR 2006"
+},
+{
+"id": "084",
+"sp": "infecto",
+"t": "Influenza en COVID-19 bij risicovolwassenen",
+"s": "Virale luchtweginfectie met risico door leeftijd, ziekte of zwangerschap",
+"sev": "mod",
+"k": [
+[
+"< 48 uur",
+"beste moment voor influenzamiddelen"
+],
+[
+"≤ 5 dagen",
+"oraal COVID-middel"
+],
+[
+"SpO₂ < 94%",
+"opnemen en behandelen"
+]
+],
+"ask": [
+"SpO₂ in rust en bij lopen",
+"Test op influenza en SARS-CoV-2",
+"Creatinine/eGFR",
+"Alle huidige medicatie: interacties met ritonavir",
+"X-thorax bij hypoxie of crepitaties"
+],
+"pearl": "Hoog risico of opgenomen: oseltamivir bij verdenking, ook na 48 uur.",
+"steps": [
+{
+"h": "Influenza",
+"d": [
+"Oseltamivir · 75 mg oraal elke 12 uur, 5 dagen"
+],
+"n": "Klaring 31-60: 30 mg elke 12 uur. Klaring 11-30: 30 mg per dag."
+},
+{
+"h": "Influenza, poliklinisch, eenmalig",
+"d": [
+"Baloxavir · 40 mg oraal; 80 mg bij ≥ 80 kg"
+],
+"n": "Niet in de zwangerschap. Niet met zuivel of antacida."
+},
+{
+"h": "COVID-19 hoog risico, niet hypoxisch, ≤ 5 dagen",
+"d": [
+"Nirmatrelvir/ritonavir · 300/100 mg oraal elke 12 uur, 5 dagen"
+],
+"n": "eGFR 30-59: 150/100 mg elke 12 uur. eGFR < 30: 300/100 mg eenmaal op dag 1, dan 150/100 mg per dag gedurende 4 dagen."
+},
+{
+"h": "Interactie verhindert het, ≤ 7 dagen",
+"d": [
+"Remdesivir · 200 mg i.v., dan 100 mg i.v. per dag gedurende 2 dagen"
+],
+"n": "In 30-120 min."
+},
+{
+"h": "COVID-19 met zuurstofbehoefte",
+"d": [
+"Dexamethason · 6 mg oraal of i.v. per dag, tot 10 dagen",
+"Enoxaparine · 40 mg s.c. per dag"
+],
+"n": "Streef-SpO₂ 92-96%."
+}
+],
+"warn": [
+"Dexamethason bij COVID-19 zonder hypoxie: schadelijk",
+"Nirmatrelvir/ritonavir met simvastatine, amiodaron, rivaroxaban, tacrolimus: controleer elk middel",
+"Antibioticum zonder tekenen van bacteriële pneumonie",
+"Tweede koortspiek na verbetering: stafylokokkenpneumonie"
+],
+"call": [
+"SpO₂ < 94%, ademfrequentie > 24, verwardheid → opnemen",
+"Stijgende zuurstofbehoefte → IC"
+],
+"out": [
+"SpO₂ bij lopen vastgelegd",
+"Dosis aan de nierfunctie aangepast",
+"Terug bij kortademigheid, pijn op de borst, verwardheid"
+],
+"kw": [
+"griep",
+"COVID",
+"hoesten",
+"koorts",
+"oseltamivir",
+"Paxlovid"
+],
+"ref": "WHO 2024, IDSA 2018, IDSA COVID-19 2024"
+},
+{
+"id": "085",
+"sp": "infecto",
+"t": "Ernstige malaria",
+"s": "Malaria met orgaanfalen of parasitemie > 10% (≥ 5% bij niet-immunen)",
+"sev": "max",
+"k": [
+[
+"2,4 mg/kg",
+"artesunaat i.v."
+],
+[
+"0, 12, 24 uur",
+"eerste drie doses"
+],
+[
+"Glucose",
+"nu controleren"
+]
+],
+"ask": [
+"Dikke druppel en uitstrijk met % parasitemie, sneltest",
+"Glucose, bloedgas, lactaat",
+"Bloedbeeld, creatinine, bilirubine",
+"Bloedkweken",
+"Zwangerschapstest, G6PD, gewicht, bezochte landen"
+],
+"pearl": "Elke koorts na een tropenreis is malaria tot drie negatieve uitstrijken in 48-72 uur.",
+"steps": [
+{
+"h": "Zonder uitstel",
+"d": [
+"Artesunaat · 2,4 mg/kg i.v. op 0, 12 en 24 uur, dan dagelijks"
+],
+"n": "Langzame bolus in 1-2 min, vers opgelost. Minstens 24 uur, maximaal 7 dagen."
+},
+{
+"h": "Geen artesunaat",
+"d": [
+"Artemether · 3,2 mg/kg i.m., dan 1,6 mg/kg per dag",
+"of kininedihydrochloride · 20 mg zout/kg i.v. in 4 uur, dan 10 mg zout/kg elke 8 uur"
+],
+"n": "Kinine in glucose 5%, elke dosis in 4 uur, met ECG. Geen oplaaddosis bij recent kinine of mefloquine."
+},
+{
+"h": "Hypoglykemie",
+"d": [
+"Glucose 10% · 150-200 ml i.v."
+],
+"n": "Dan glucose-infuus."
+},
+{
+"h": "Insult",
+"d": [
+"Lorazepam · 4 mg i.v. in 2 min"
+]
+},
+{
+"h": "Shock of mogelijke sepsis",
+"d": [
+"Ceftriaxon · 2 g i.v. per dag",
+"Gebalanceerd kristalloïd · 250-500 ml i.v."
+]
+},
+{
+"h": "Parasitemie ≤ 1% en eet",
+"d": [
+"Artemether-lumefantrine · 80/480 mg oraal"
+],
+"n": "Start 8-24 uur na de laatste artesunaat: 0 en 8 uur, dan tweemaal daags. 3 dagen (WHO); falciparum 5 dagen, 10 doses (CDC 2026)."
+}
+],
+"warn": [
+"Op de soort wachten vóór de eerste dosis",
+"Ruim vocht: longoedeem",
+"Kinine i.v. inspuiten: fatale hypotensie en hypoglykemie"
+],
+"call": [
+"Allen → IC en infectioloog",
+"Anurie of refractaire acidose → dialyse"
+],
+"out": [
+"Glucose elke 1-4 uur",
+"Parasitemie elke 12 uur",
+"Hb wekelijks gedurende 4 weken: late hemolyse",
+"Primaquine bij vivax of ovale, na G6PD"
+],
+"kw": [
+"malaria",
+"reis",
+"koorts",
+"falciparum",
+"Afrika",
+"geelzucht"
+],
+"ref": "WHO 2025, CDC 2026"
+},
+{
+"id": "086",
+"sp": "infecto",
+"t": "Tetanus",
+"s": "Trismus, rigiditeit en pijnlijke spasmen bij helder bewustzijn",
+"sev": "max",
+"k": [
+[
+"Klinisch",
+"geen test bevestigt het"
+],
+[
+"500 IE i.m.",
+"humaan immunoglobuline"
+],
+[
+"Luchtweg",
+"laryngospasme is dodelijk"
+]
+],
+"ask": [
+"Wond of injectie, vaccinatiestatus",
+"Bloedgas, CK, creatinine, K⁺",
+"Calcium: sluit tetanie uit",
+"ECG",
+"Antipsychoticum of metoclopramide? Dystonie. Strychnine?"
+],
+"pearl": "Helder bewustzijn met spasmen door geluid of aanraking: tetanus, geen epilepsie.",
+"steps": [
+{
+"h": "Stille donkere kamer; luchtweg paraat",
+"d": [],
+"n": "Vroeg intuberen als spasmen de ademhaling raken; plan tracheostomie."
+},
+{
+"h": "Neutraliseer de toxine",
+"d": [
+"Humaan tetanusimmunoglobuline · 500 IE i.m., eenmalig"
+],
+"n": "Vóór wondbehandeling. Niet beschikbaar: IVIG 200-400 mg/kg."
+},
+{
+"h": "Spasmen onder controle",
+"d": [
+"Diazepam · 5-10 mg langzaam i.v., herhalen op geleide van effect",
+"of midazolam continu, getitreerd op de IC"
+],
+"n": "Hoge dagdoses zijn gebruikelijk."
+},
+{
+"h": "Autonome storm of aanhoudende spasmen",
+"d": [
+"Magnesiumsulfaat · 5 g i.v. in 20 min, dan 2-3 g/h"
+],
+"n": "Verlagen bij verdwenen kniepeesreflex of nierfalen."
+},
+{
+"h": "Pak de bron aan",
+"d": [
+"Metronidazol · 500 mg i.v. elke 6 uur, 7-10 dagen"
+],
+"n": "Elk in 20-30 min. Dan ruim debrideren."
+},
+{
+"h": "Vaccineren",
+"d": [
+"Tetanustoxoïdvaccin · 0,5 ml i.m."
+],
+"n": "Op een andere plaats; de ziekte geeft geen immuniteit."
+}
+],
+"warn": [
+"Alleen propranolol bij hypertensie: plotse dood",
+"Magnesium met sedativa zonder luchtwegback-up",
+"Debrideren vóór immunoglobuline",
+"Trismus als tandprobleem ontslaan"
+],
+"call": [
+"Allen → IC",
+"Ineffectieve ventilatie → intuberen, verslappen met een niet-depolariserend middel"
+],
+"out": [
+"Reflexen en ademfrequentie elk uur",
+"Bloeddruk continu",
+"CK en K⁺ dagelijks",
+"Vaccinatiereeks gepland"
+],
+"kw": [
+"trismus",
+"kaakklem",
+"spasmen",
+"opisthotonus",
+"wond"
+],
+"ref": "WHO 2010, CDC 2025"
+},
+{
+"id": "087",
+"sp": "infecto",
+"t": "Hiv-postexpositieprofylaxe",
+"s": "Mogelijke hiv-blootstelling minder dan 72 uur geleden",
+"sev": "high",
+"k": [
+[
+"< 72 uur",
+"daarna geen effect"
+],
+[
+"28 dagen",
+"volledige kuur"
+],
+[
+"Nu eerste dosis",
+"vóór de labuitslagen"
+]
+],
+"ask": [
+"Soort blootstelling en tijdstip",
+"Bron: status, virale load, behandeling",
+"Hiv-antigeen/antistof-sneltest",
+"Creatinine, leverenzymen, hepatitis B en C",
+"Zwangerschapstest; syfilis, gonorroe, chlamydia bij seksueel contact"
+],
+"pearl": "Geef de eerste dosis bij triage, papierwerk later.",
+"steps": [
+{
+"h": "Wassen",
+"d": [
+"Water en zeep; ogen of mond met water of fys. zout"
+],
+"n": "Niet knijpen, geen chloor."
+},
+{
+"h": "Is er een indicatie?",
+"d": [],
+"n": "Ja: anaal, vaginaal, naald- of slijmvliescontact met bloed of genitaal vocht van een positieve of onbekende hoogrisicobron. Nee: urine, speeksel, intacte huid, of seksuele bron met niet-detecteerbare virale load."
+},
+{
+"h": "Voorkeur, 28 dagen",
+"d": [
+"Bictegravir/emtricitabine/tenofoviralafenamide · 50/200/25 mg oraal per dag",
+"of dolutegravir · 50 mg oraal per dag + tenofovirdisoproxil/emtricitabine · 300/200 mg oraal per dag (300 mg fumaraat = 245 mg disoproxil)"
+],
+"n": "Klaring < 50: vermijd volle dosis tenofovirdisoproxil. Klaring < 30: specialist."
+},
+{
+"h": "Hepatitis B",
+"d": [
+"Vaccin · 1 volwassen dosis i.m."
+],
+"n": "Indien niet immuun. Voeg hepatitis B-immunoglobuline 0,06 ml/kg i.m. toe bij positieve bron."
+},
+{
+"h": "Seksueel geweld",
+"d": [
+"Ceftriaxon · 500 mg i.m.",
+"Doxycycline · 100 mg oraal elke 12 uur, 7 dagen",
+"Metronidazol · 500 mg oraal elke 12 uur, 7 dagen"
+],
+"n": "Plus noodanticonceptie."
+}
+],
+"warn": [
+"Schema met twee middelen: gebruik er drie",
+"Calcium, ijzer, antacida tegelijk: blokkeren de opname",
+"Plots stoppen bij hepatitis B: opvlamming"
+],
+"call": [
+"Zwangerschap, nierziekte of bron met resistent virus → nu hiv-specialist"
+],
+"out": [
+"Eerste dosis ingenomen",
+"Volledige 28 dagen meegegeven",
+"Hiv-test na 4-6 en 12 weken",
+"Bied daarna PrEP aan"
+],
+"kw": [
+"prikaccident",
+"seksueel geweld",
+"hiv",
+"PEP",
+"blootstelling",
+"condoom gescheurd"
+],
+"ref": "CDC 2025, WHO 2024"
+},
+{
+"id": "088",
+"sp": "gastro",
+"t": "Hoge GI-bloeding, niet-variceus",
+"s": "Hematemesis of melaena zonder verdenking portale hypertensie",
+"sev": "high",
+"k": [
+[
+"Hb < 7 g/dL",
+"transfusie"
+],
+[
+"≤ 24 uur",
+"endoscopie"
+],
+[
+"Score 0-1",
+"Glasgow-Blatchford: naar huis"
+]
+],
+"ask": [
+"Pols, bloeddruk, shockindex",
+"Bloedbeeld, ureum, creatinine, stolling, lactaat",
+"Bloedgroep en kruisproef",
+"ECG boven 50 jaar of bij hartziekte",
+"NSAID, aspirine, antistolling, leverziekte?"
+],
+"pearl": "Een vroeg hemoglobine kan normaal zijn bij massale bloeding. Vertrouw op pols en lactaat.",
+"steps": [
+{
+"h": "Twee grote infusen, nuchter",
+"d": [
+"Gebalanceerd kristalloïd · 500 ml i.v. bij hypotensie"
+],
+"n": "Dan vroeg bloed, geen liters vocht."
+},
+{
+"h": "Transfunderen",
+"d": [
+"Erytrocyten · streef-Hb 7-9 g/dL"
+],
+"n": "Hartziekte: grens 8 g/dL. Verbloeding: massale transfusie."
+},
+{
+"h": "Zuurremming",
+"d": [
+"Pantoprazol · 80 mg i.v. in 5 min",
+"Dan 8 mg/h, of 40 mg i.v. elke 12 uur"
+],
+"n": "80 mg in 100 ml NaCl 0,9% = 0,8 mg/ml, 10 ml/h."
+},
+{
+"h": "Maak de maag leeg",
+"d": [
+"Erytromycine · 250 mg i.v. in 20-30 min"
+],
+"n": "30-120 min vóór endoscopie. Controleer QT."
+},
+{
+"h": "Bij antistolling",
+"d": [],
+"n": "Pauzeren. Alleen antagoneren bij levensgevaar. Trombocyten < 50.000/mm³ en bloeding: transfusie."
+},
+{
+"h": "Endoscopie na resuscitatie",
+"d": [],
+"n": "Binnen 24 uur; eerder als instabiel ondanks resuscitatie."
+}
+],
+"warn": [
+"Tranexaminezuur: geen effect, meer trombose",
+"Ontslag bij melaena omdat Hb normaal is",
+"Endoscopie uitstellen voor een INR < 2,5",
+"Aspirine voor secundaire preventie langer dan 3-5 dagen stoppen"
+],
+"call": [
+"Shock, aanhoudende hematemesis → IC, nu endoscopie, intuberen bij bedreigde luchtweg",
+"Endoscopie faalt → interventieradioloog of chirurg",
+"Eerdere aortaprothese → CT-angiografie, vaatchirurg"
+],
+"out": [
+"Hb elke 4-6 uur",
+"Gekruiste eenheden beschikbaar",
+"Plan bij recidiefbloeding opgeschreven",
+"H. pylori-test aangevraagd"
+],
+"kw": [
+"melaena",
+"hematemesis",
+"ulcus",
+"zwarte ontlasting",
+"NSAID"
+],
+"ref": "ESGE 2021, ACG 2021"
+},
+{
+"id": "089",
+"sp": "gastro",
+"t": "Varicesbloeding",
+"s": "Hoge GI-bloeding bij bekende of vermoede cirrose",
+"sev": "max",
+"k": [
+[
+"Eerst medicatie",
+"vóór endoscopie"
+],
+[
+"≤ 12 uur",
+"endoscopie"
+],
+[
+"Hb 7-8 g/dL",
+"niet overschrijden"
+]
+],
+"ask": [
+"Bloedbeeld, stolling, creatinine, Na⁺, bilirubine",
+"Bloedgroep en kruisproef",
+"Lactaat, bloedkweken",
+"Ascites? Diagnostische punctie",
+"Bewustzijn, Child-Pugh-score"
+],
+"pearl": "Vasoactief middel en antibioticum al bij verdenking: beide verlagen de sterfte.",
+"steps": [
+{
+"h": "Luchtweg",
+"d": [],
+"n": "Intuberen bij massale hematemesis of sufheid."
+},
+{
+"h": "Restrictieve transfusie",
+"d": [
+"Erytrocyten bij Hb < 7 g/dL"
+],
+"n": "Streef 7-8. Kristalloïd 250-500 ml alleen bij hypotensie."
+},
+{
+"h": "Vasoactief middel, één hiervan",
+"d": [
+"Octreotide · 50 mcg i.v. bolus, dan 50 mcg/h",
+"of terlipressine · 2 mg i.v. elke 4 uur (1 mg bij < 50 kg)",
+"of somatostatine · 250 mcg i.v. bolus, dan 250 mcg/h"
+],
+"n": "2-5 dagen. Octreotide 500 mcg in 250 ml = 25 ml/h."
+},
+{
+"h": "Antibioticum",
+"d": [
+"Ceftriaxon · 1 g i.v. elke 24 uur, tot 7 dagen"
+]
+},
+{
+"h": "Vóór endoscopie",
+"d": [
+"Erytromycine · 250 mg i.v. in 20-30 min"
+],
+"n": "30-120 min vooraf. Controleer QT."
+},
+{
+"h": "Voorkom encefalopathie",
+"d": [
+"Lactulose · 30 ml oraal of via sonde elke 6-8 uur"
+],
+"n": "Streef 2-3 maal zachte ontlasting per dag."
+}
+],
+"warn": [
+"Te veel transfunderen: verhoogt de portale druk, nieuwe bloeding",
+"Plasma om de INR te corrigeren: zinloos en geeft volume",
+"Terlipressine bij SpO₂ < 90%, coronaire of perifere ischemie: gecontra-indiceerd",
+"Bètablokker tijdens actieve bloeding"
+],
+"call": [
+"Allen → IC en endoscopie",
+"Onbeheersbaar → ballon ≤ 24 uur of oesofagusstent, dan TIPS",
+"Child-Pugh C 10-13, of B > 7 met actieve bloeding → preventieve TIPS binnen 72 uur"
+],
+"out": [
+"Hb elke 4-6 uur",
+"SpO₂, ECG en Na⁺ bij terlipressine",
+"Bètablokker gepland na dag 2-5"
+],
+"kw": [
+"cirrose",
+"hematemesis",
+"varices",
+"portale hypertensie",
+"alcohol"
+],
+"ref": "Baveno VII 2022, AASLD 2024"
+},
+{
+"id": "090",
+"sp": "gastro",
+"t": "Lage GI-bloeding",
+"s": "Vers bloed of stolsels per anum",
+"sev": "high",
+"k": [
+[
+"Shockindex ≥ 1",
+"nu CT-angiografie"
+],
+[
+"Oakland ≤ 8",
+"veilig naar huis"
+],
+[
+"1 op 7",
+"bron is hoge GI"
+]
+],
+"ask": [
+"Pols, bloeddruk, shockindex",
+"Rectaal toucher en proctoscopie",
+"Bloedbeeld, creatinine, stolling, lactaat",
+"Bloedgroep en kruisproef",
+"NSAID, plaatjesremmer, antistolling?"
+],
+"pearl": "Rood bloed met hypotensie: denk eerst aan een hoge bron en zoek die.",
+"steps": [
+{
+"h": "Instabiel",
+"d": [
+"Gebalanceerd kristalloïd · 500 ml i.v.",
+"Vroeg erytrocyten"
+],
+"n": "Dan CT-angiografie tijdens de bloeding, embolisatie indien positief."
+},
+{
+"h": "Transfunderen",
+"d": [
+"Erytrocyten bij Hb < 7 g/dL"
+],
+"n": "Hartziekte: < 8 g/dL."
+},
+{
+"h": "Verdenking hoge bron",
+"d": [
+"Pantoprazol · 80 mg i.v. in 5 min"
+],
+"n": "Eerst gastroscopie."
+},
+{
+"h": "Bij antistolling",
+"d": [],
+"n": "Pauzeren. Levensbedreigend: antagoneren volgens het protocol antistolling antagoneren."
+},
+{
+"h": "Stabiel, opgenomen: coloscopie",
+"d": [
+"Macrogol · 4 L oraal in 3-4 uur"
+],
+"n": "Niet met spoed: tijdens opname. Braakrisico: via sonde, hoofdeinde omhoog."
+},
+{
+"h": "Oakland ≤ 8, bloeding gestopt",
+"d": [],
+"n": "Naar huis; poliklinische coloscopie binnen 2 weken bij ouder dan 50 of alarmsignalen."
+}
+],
+"warn": [
+"Hemorroïden de schuld geven zonder onderzoek",
+"Tranexaminezuur: geen effect",
+"NSAID's herstarten na divertikelbloeding",
+"Disproportionele pijn plus bloed: ischemie, nu CT"
+],
+"call": [
+"Shockindex ≥ 1 of > 4 eenheden → IC en interventieradioloog",
+"Aortaprothese → vaatchirurg",
+"Embolisatie faalt → chirurg"
+],
+"out": [
+"Hb elke 6 uur",
+"Ontlasting genoteerd",
+"Aspirine voor secundaire preventie voortgezet",
+"Datum herstart antistolling, meestal uiterlijk dag 7"
+],
+"kw": [
+"rectaal bloedverlies",
+"hematochezie",
+"divertikels",
+"aambeien",
+"colitis"
+],
+"ref": "ACG 2023, BSG 2019, ESGE 2021"
+},
+{
+"id": "091",
+"sp": "gastro",
+"t": "Acute pancreatitis",
+"s": "Epigastrische pijn met lipase ≥ 3 maal normaal",
+"sev": "high",
+"k": [
+[
+"2 van 3",
+"pijn, lipase × 3, beeldvorming"
+],
+[
+"1,5 ml/kg/h",
+"vocht, niet meer"
+],
+[
+"24-48 uur",
+"beginnen met eten"
+]
+],
+"ask": [
+"Lipase (eenmaal: niet herhalen)",
+"Leverenzymen, bilirubine, calcium, triglyceriden",
+"Bloedbeeld, ureum, creatinine, bloedgas met lactaat",
+"Echo galwegen",
+"ECG; X-thorax"
+],
+"pearl": "De ernst blijkt in 48 uur, niet uit de lipasewaarde. Let op ureum, hematocriet en ademhaling.",
+"steps": [
+{
+"h": "Vocht, matig",
+"d": [
+"Ringerlactaat · 10 ml/kg i.v. in 2 uur bij dehydratie",
+"Dan 1,5 ml/kg/h i.v."
+],
+"n": "Herbeoordelen na 12, 24, 48 uur. Stop bij overvulling."
+},
+{
+"h": "Pijn",
+"d": [
+"Paracetamol · 1 g i.v. elke 6 uur",
+"Morfine · 2-4 mg i.v. elke 5-10 min, titreren"
+],
+"n": "Opioïden zijn hier veilig."
+},
+{
+"h": "Braken",
+"d": [
+"Ondansetron · 4 mg i.v. elke 8 uur"
+]
+},
+{
+"h": "Vroeg voeden",
+"d": [],
+"n": "Vetarm vast dieet op geleide van tolerantie. Lukt het niet op dag 3-5: maagsonde, niet parenteraal."
+},
+{
+"h": "Cholangitis",
+"d": [
+"Piperacilline-tazobactam · 4,5 g i.v. elke 6 uur"
+],
+"n": "ERCP binnen 24 uur."
+},
+{
+"h": "Triglyceriden > 1000 mg/dL (11,3 mmol/L)",
+"d": [
+"Kortwerkende insuline · 0,1 IE/kg/h i.v. + glucose 5-10%"
+],
+"n": "Bij hyperglykemie of ernstig beeld. K⁺ en glucose elk uur."
+}
+],
+"warn": [
+"Agressief hydreren: respiratoir falen zonder winst",
+"Profylactische antibiotica, ook bij necrose",
+"CT op dag 1 als de diagnose duidelijk is",
+"Onderwandinfarct, ulcusperforatie, aneurysma missen"
+],
+"call": [
+"Orgaanfalen > 48 uur, SpO₂ < 90%, shock → IC",
+"Galstenen → chirurg: cholecystectomie in dezelfde opname"
+],
+"out": [
+"Urine > 0,5 ml/kg/h",
+"Ureum, hematocriet, creatinine na 12-24 uur",
+"SpO₂ elke 4 uur",
+"Tromboseprofylaxe gestart"
+],
+"kw": [
+"pijn in de maagstreek",
+"lipase",
+"galstenen",
+"alcohol",
+"braken"
+],
+"ref": "ACG 2024, WSES 2019, AGA 2018"
+},
+{
+"id": "092",
+"sp": "gastro",
+"t": "Acute gastro-enteritis met dehydratie",
+"s": "Acute diarree en braken met vochtverlies",
+"sev": "mod",
+"k": [
+[
+"Eerst oraal",
+"als slikken lukt"
+],
+[
+"Bloed of koorts",
+"kweek, geen loperamide"
+],
+[
+"Weinig urine",
+"matige dehydratie"
+]
+],
+"ask": [
+"Vitale functies, gewicht",
+"K⁺, Na⁺, creatinine bij matig beeld of ouderen",
+"Glucose",
+"Feceskweek/PCR bij bloed, koorts, > 7 dagen of uitbraak",
+"Antibiotica in de laatste 3 maanden? C. difficile"
+],
+"pearl": "Braken zonder diarree: obstructie, infarct, ketoacidose, zwangerschap?",
+"steps": [
+{
+"h": "Licht tot matig",
+"d": [
+"ORS · 2-4 L in 4 uur in kleine slokjes"
+],
+"n": "Dan 200-400 ml na elke dunne ontlasting."
+},
+{
+"h": "Braken",
+"d": [
+"Ondansetron · 4-8 mg oraal of 4 mg i.v. in 2-5 min"
+],
+"n": "Oraal opnieuw proberen na 20-30 min."
+},
+{
+"h": "Ernstig of shock",
+"d": [
+"Ringerlactaat · 30 ml/kg i.v. in 30 min",
+"Dan 70 ml/kg in 2,5 uur"
+],
+"n": "Verlies als bij cholera. Ouderen of hartpatiënten: bolussen van 500 ml en herbeoordelen."
+},
+{
+"h": "Laag K⁺",
+"d": [
+"Kaliumchloride · 20-40 mEq oraal"
+],
+"n": "Bij < 3,0: i.v., ≤ 10 mEq/h."
+},
+{
+"h": "Waterig, geen koorts of bloed",
+"d": [
+"Loperamide · 4 mg oraal, dan 2 mg na elke ontlasting"
+],
+"n": "Maximaal 16 mg/dag, 2 dagen."
+},
+{
+"h": "Dysenterie, of ernstige reizigersdiarree",
+"d": [
+"Azitromycine · 1 g oraal eenmalig, of 500 mg per dag gedurende 3 dagen"
+]
+}
+],
+"warn": [
+"Antibiotica of loperamide bij verdenking STEC (E. coli O157): hemolytisch-uremisch syndroom",
+"Pijn bij ouderen gastro-enteritis noemen: ischemie",
+"ACE-remmer, diureticum, metformine, SGLT2-remmer doorgeven tijdens dehydratie"
+],
+"call": [
+"Shock, verdubbeld creatinine, Na⁺ < 125 of kan niet drinken → opnemen",
+"Plankharde of zeer pijnlijke buik → chirurg"
+],
+"out": [
+"Dronk ≥ 500 ml zonder braken",
+"Heeft geplast",
+"Terug bij bloed, flauwvallen, 8 uur geen urine"
+],
+"kw": [
+"diarree",
+"braken",
+"dehydratie",
+"voedselvergiftiging",
+"cholera"
+],
+"ref": "IDSA 2017, ACG 2016, WHO 2005"
+},
+{
+"id": "093",
+"sp": "gastro",
+"t": "Clostridioides difficile-infectie",
+"s": "≥ 3 maal dunne ontlasting in 24 uur met positieve C. difficile-test",
+"sev": "high",
+"k": [
+[
+"≥ 15.000/mm³",
+"leukocyten: ernstig"
+],
+[
+"> 1,5 mg/dL",
+"creatinine: ernstig"
+],
+[
+"Ileus, shock",
+"fulminant"
+]
+],
+"ask": [
+"Toxine/PCR in feces: alleen ongevormde ontlasting, geen laxantia",
+"Bloedbeeld, creatinine, lactaat, albumine",
+"CT abdomen bij opgezette of pijnlijke buik",
+"Antibiotica in de laatste 3 maanden, PPI"
+],
+"pearl": "Zeer hoge leukocyten onder antibiotica: denk aan C. difficile, ook zonder diarree.",
+"steps": [
+{
+"h": "Stop zo mogelijk het veroorzakende antibioticum",
+"d": [],
+"n": "Heroverweeg de PPI."
+},
+{
+"h": "Eerste episode, ernstig of niet",
+"d": [
+"Fidaxomicine · 200 mg oraal elke 12 uur, 10 dagen",
+"of vancomycine · 125 mg oraal elke 6 uur, 10 dagen"
+]
+},
+{
+"h": "Geen van beide beschikbaar, niet ernstig",
+"d": [
+"Metronidazol · 500 mg oraal elke 8 uur, 10-14 dagen"
+]
+},
+{
+"h": "Fulminant: hypotensie, ileus, megacolon",
+"d": [
+"Vancomycine · 500 mg oraal of via sonde elke 6 uur",
+"Metronidazol · 500 mg i.v. elke 8 uur"
+],
+"n": "Ileus: voeg vancomycine 500 mg in 100 ml NaCl 0,9% rectaal elke 6 uur toe."
+},
+{
+"h": "Recidief",
+"d": [
+"Fidaxomicine · 200 mg oraal elke 12 uur, 10 dagen",
+"of vancomycine in afbouwschema"
+],
+"n": "Dan infectioloog: microbiotatherapie."
+},
+{
+"h": "Dehydratie",
+"d": [
+"Gebalanceerd kristalloïd · 500-1000 ml i.v."
+],
+"n": "Corrigeer K⁺ en Mg²⁺."
+}
+],
+"warn": [
+"Vancomycine i.v.: bereikt het colon niet",
+"Loperamide of opioïden bij ernstige ziekte: megacolon",
+"Handalcohol doodt geen sporen: water en zeep",
+"Hertesten op genezing"
+],
+"call": [
+"Fulminant, lactaat > 2,2 mmol/L of leukocyten > 50.000 → IC en chirurg",
+"Colon > 6 cm of peritonitis → nu chirurg"
+],
+"out": [
+"Eenpersoonskamer, handschoenen en schort",
+"Ontlasting tellen en buik onderzoeken, dagelijks",
+"Creatinine na 24 uur"
+],
+"kw": [
+"C. diff",
+"diarree",
+"antibiotica",
+"megacolon",
+"ziekenhuis"
+],
+"ref": "IDSA/SHEA 2021, ACG 2021, ESCMID 2021"
+},
+{
+"id": "094",
+"sp": "gastro",
+"t": "Spontane bacteriële peritonitis",
+"s": "Cirrose met ascites en enige verslechtering",
+"sev": "high",
+"k": [
+[
+"≥ 250/mm³",
+"neutrofielen in ascites"
+],
+[
+"Albumine",
+"voorkomt nierfalen"
+],
+[
+"Puncteer iedereen",
+"die met ascites wordt opgenomen"
+]
+],
+"ask": [
+"Nu ascitespunctie: celtelling, kweek, albumine, eiwit",
+"Vocht aan bed in bloedkweekflessen",
+"Bloedkweken, creatinine, Na⁺, bilirubine",
+"Bloedbeeld, stolling"
+],
+"pearl": "Eén op drie heeft geen koorts of pijn. Verwardheid of een hoger creatinine kan het enige teken zijn.",
+"steps": [
+{
+"h": "Punctie vóór antibioticum, zelfde uur",
+"d": [],
+"n": "Hoge INR of lage trombocyten zijn geen beletsel; plasma niet nodig."
+},
+{
+"h": "Buiten het ziekenhuis opgelopen",
+"d": [
+"Ceftriaxon · 2 g i.v. elke 24 uur",
+"of cefotaxim · 2 g i.v. elke 8 uur"
+],
+"n": "5-7 dagen."
+},
+{
+"h": "Nosocomiaal, recent antibiotica of shock",
+"d": [
+"Piperacilline-tazobactam · 4,5 g i.v. elke 6 uur",
+"of meropenem · 1 g i.v. elke 8 uur"
+],
+"n": "Voeg vancomycine 25-30 mg/kg i.v. toe bij MRSA-risico."
+},
+{
+"h": "Albumine",
+"d": [
+"Albumine 20% · 1,5 g/kg i.v. binnen 6 uur",
+"Dag 3: 1 g/kg i.v."
+],
+"n": "70 kg: 105 g = 525 ml, dan 70 g. Langzaam; let op longoedeem."
+},
+{
+"h": "Stop",
+"d": [],
+"n": "Diuretica, NSAID's, ACE-remmer; bètablokker pauzeren bij systolisch < 90 mmHg."
+},
+{
+"h": "Daarna: preventie",
+"d": [
+"Ciprofloxacine · 500 mg oraal per dag"
+],
+"n": "Langdurig, via hepatoloog."
+}
+],
+"warn": [
+"Niet puncteren omdat de INR 2,5 is",
+"Aminoglycoside: nierfalen",
+"Meerdere bacteriën, glucose < 50 mg/dL of eiwit > 1 g/dL: perforatie, CT"
+],
+"call": [
+"Shock, stijgend creatinine, encefalopathie ≥ graad 3 → IC",
+"Verdenking secundaire peritonitis → chirurg en CT",
+"Eerste episode → evaluatie voor transplantatie"
+],
+"out": [
+"Punctie herhalen na 48 uur: neutrofielen ≥ 25% gedaald",
+"Creatinine dagelijks",
+"Albumine dag 3 voorgeschreven",
+"Lactulose bij encefalopathie"
+],
+"kw": [
+"ascites",
+"cirrose",
+"peritonitis",
+"verwardheid",
+"koorts"
+],
+"ref": "AASLD 2021, EASL 2018"
+},
+{
+"id": "095",
+"sp": "gastro",
+"t": "Hepatische encefalopathie",
+"s": "Cirrose met verwardheid, asterixis of coma",
+"sev": "high",
+"k": [
+[
+"Zoek de uitlokker",
+"9 van 10 hebben er een"
+],
+[
+"2-3 maal ontlasting/dag",
+"doel van lactulose"
+],
+[
+"Graad 3-4",
+"bescherm de luchtweg"
+]
+],
+"ask": [
+"Nu glucose",
+"Na⁺, K⁺, creatinine, bloedbeeld, stolling",
+"Ascitespunctie bij ascites",
+"Rectaal toucher: bloed, obstipatie",
+"CT hersenen bij eerste episode, val, focaal teken of geen verbetering"
+],
+"pearl": "Ammoniak stelt de diagnose niet; bij een normale waarde: zoek een andere oorzaak.",
+"steps": [
+{
+"h": "Luchtweg",
+"d": [],
+"n": "Graad 3-4 of braken: hoofd omhoog, overweeg intubatie."
+},
+{
+"h": "Behandel de uitlokker",
+"d": [],
+"n": "Bloeding, infectie, obstipatie, sedativa, diuretica, laag K⁺ of Na⁺."
+},
+{
+"h": "Lactulose",
+"d": [
+"Lactulose · 30 ml (20 g) oraal elke 1-2 uur tot er ontlasting is",
+"Dan 15-30 ml elke 8-12 uur"
+],
+"n": "Streef 2-3 maal zachte ontlasting per dag."
+},
+{
+"h": "Kan niet slikken",
+"d": [
+"Lactuloseklysma · 300 ml in 700 ml water, 30-60 min ophouden"
+],
+"n": "Herhalen elke 4-6 uur. Of via maagsonde."
+},
+{
+"h": "Tweede episode of trage respons",
+"d": [
+"Voeg rifaximine toe · 550 mg oraal elke 12 uur"
+],
+"n": "Of 400 mg elke 8 uur, volgens lokaal product."
+},
+{
+"h": "Corrigeren",
+"d": [
+"Kaliumchloride · 40 mEq oraal",
+"Thiamine · 200 mg i.v."
+],
+"n": "K⁺ bij < 3,5. Thiamine bij alcohol of ondervoeding."
+}
+],
+"warn": [
+"Benzodiazepine tegen agitatie: coma; bij gevaar haloperidol 0,5-1 mg met QT-controle",
+"Te veel lactulose: dehydratie, hypernatriëmie, verslechtering",
+"Eiwitbeperking: schadelijk",
+"De lever aannemen: subduraal hematoom, hypoglykemie, Wernicke, alcoholonttrekking"
+],
+"call": [
+"Graad 3-4 → IC",
+"Geen verbetering in 24-48 uur → CT hersenen en heroverwegen",
+"Recidiverend → hepatoloog, transplantatie"
+],
+"out": [
+"Ontlasting geteld",
+"Oriëntatie en asterixis elke dienst",
+"Na⁺ en K⁺ dagelijks",
+"Familie kent het lactulosedoel; niet autorijden"
+],
+"kw": [
+"cirrose",
+"verwardheid",
+"asterixis",
+"ammoniak",
+"flapping tremor"
+],
+"ref": "AASLD/EASL 2014, EASL 2022"
+},
+{
+"id": "096",
+"sp": "gastro",
+"t": "Acuut leverfalen",
+"s": "Icterus, INR ≥ 1,5 en encefalopathie zonder eerdere cirrose",
+"sev": "max",
+"k": [
+[
+"INR ≥ 1,5",
+"plus enige verwardheid"
+],
+[
+"Vroeg NAC",
+"ook bij onbekende oorzaak"
+],
+[
+"Transplantatie",
+"bel vandaag"
+]
+],
+"ask": [
+"INR, glucose, bloedgas met lactaat, ammoniak",
+"Leverenzymen, bilirubine, creatinine, fosfaat",
+"Paracetamolspiegel, toxicologie, zwangerschapstest",
+"Hepatitis A, B, E, HSV; auto-antistoffen, ceruloplasmine",
+"Doppler-echo van de lever"
+],
+"pearl": "De INR is je prognose: geen plasma tenzij bloeding.",
+"steps": [
+{
+"h": "Acetylcysteïne",
+"d": [
+"150 mg/kg i.v. in 1 uur",
+"Dan 50 mg/kg in 4 uur",
+"Dan 100 mg/kg in 16 uur"
+],
+"n": "In 200, 500 en 1000 ml glucose 5%. Maximumgewicht 110 kg. Laatste snelheid voortzetten tot INR < 2."
+},
+{
+"h": "Glucose",
+"d": [
+"Glucose 10% · 100 ml/h i.v."
+],
+"n": "Streef 140-180 mg/dL (7,8-10 mmol/L). Elk uur controleren."
+},
+{
+"h": "Encefalopathie graad 3-4: intuberen",
+"d": [
+"NaCl 3% · om Na⁺ op 145-150 mEq/L te houden"
+],
+"n": "Hoofdeinde op 30°, minimale prikkels."
+},
+{
+"h": "Wijde pupil, strekkrampen",
+"d": [
+"Mannitol 20% · 0,5-1 g/kg i.v. in 15-20 min"
+],
+"n": "Bij osmolaliteit < 320 mOsm/kg en urineproductie."
+},
+{
+"h": "Hypotensie",
+"d": [
+"Gebalanceerd kristalloïd · 500 ml i.v.",
+"Noradrenaline · 0,05-0,1 mcg/kg/min i.v."
+],
+"n": "Dan hydrocortison 50 mg elke 6 uur indien refractair."
+},
+{
+"h": "Ammoniak > 150 micromol/L of anurie",
+"d": [],
+"n": "Vroeg continue nierfunctievervangende therapie."
+}
+],
+"warn": [
+"Profylactisch plasma: verhult de prognose",
+"Sedativa bij vroege agitatie",
+"Hypoglykemie missen: die keert terug"
+],
+"call": [
+"Allen → vandaag IC en transplantatiecentrum",
+"Paracetamol: pH < 7,3 na vocht, of INR > 6,5 + creatinine > 3,4 mg/dL (300 micromol/L) + graad 3-4 → met spoed op de wachtlijst"
+],
+"out": [
+"Glucose en neurologisch onderzoek elk uur",
+"INR, lactaat elke 6 uur",
+"Fosfaat, K⁺ aangevuld",
+"Overplaatsen vóór graad 3"
+],
+"kw": [
+"leverfalen",
+"geelzucht",
+"paracetamol",
+"paddenstoel",
+"coagulopathie",
+"coma"
+],
+"ref": "ACG 2023, EASL 2017"
+},
+{
+"id": "097",
+"sp": "gastro",
+"t": "Ernstige alcoholische hepatitis",
+"s": "Recente icterus bij zware drinker, discriminantfunctie ≥ 32",
+"sev": "high",
+"k": [
+[
+"≥ 32",
+"discriminantfunctie: ernstig"
+],
+[
+"MELD > 20",
+"overweeg prednisolon"
+],
+[
+"Dag 7",
+"Lille-score: stoppen of doorgaan"
+]
+],
+"ask": [
+"Bilirubine, ASAT, ALAT (ASAT/ALAT > 1,5, beide < 400)",
+"INR/protrombinetijd, creatinine, bloedbeeld",
+"Bloed- en urinekweken, X-thorax, ascitespunctie",
+"Echo; hepatitis B, C, hiv",
+"Laatste drank en onttrekkingsverschijnselen"
+],
+"pearl": "Koorts en hoge leukocyten kunnen de hepatitis zelf zijn: kweek vóór steroïden.",
+"steps": [
+{
+"h": "Discriminantfunctie",
+"d": [],
+"n": "4,6 × (protrombinetijd − controle, in s) + bilirubine in mg/dL."
+},
+{
+"h": "Vitamines vóór glucose",
+"d": [
+"Thiamine · 200-500 mg i.v. per dag",
+"Foliumzuur · 1 mg oraal per dag"
+],
+"n": "Tekenen van Wernicke: 500 mg i.v. elke 8 uur."
+},
+{
+"h": "Onttrekking",
+"d": [
+"Lorazepam · 1-2 mg oraal of i.v., op geleide van CIWA-Ar-score"
+],
+"n": "Voorkeur boven diazepam."
+},
+{
+"h": "Ernstig en geen contra-indicatie",
+"d": [
+"Prednisolon · 40 mg oraal per dag, 28 dagen",
+"of methylprednisolon · 32 mg i.v. per dag"
+],
+"n": "Stop op dag 7 bij Lille > 0,45. Met hepatoloog."
+},
+{
+"h": "Kan aan prednisolon worden toegevoegd",
+"d": [
+"Acetylcysteïne · i.v. gedurende 5 dagen"
+],
+"n": "Volgens lokaal protocol."
+},
+{
+"h": "Voeden",
+"d": [],
+"n": "30-35 kcal/kg/dag en eiwit 1,2-1,5 g/kg/dag; sonde bij slechte inname."
+}
+],
+"warn": [
+"Steroïden bij ongecontroleerde infectie, actieve GI-bloeding, creatinine > 2,5 mg/dL of onbehandelde hepatitis B",
+"ALAT > 400: zoek een andere oorzaak",
+"NSAID's, aminoglycosiden, te veel diuretica: nierfalen"
+],
+"call": [
+"Encefalopathie, nierschade of MELD > 30 → IC of leverafdeling",
+"Geen respons op dag 7 → vroeg transplantatie- of palliatief team"
+],
+"out": [
+"Creatinine en Na⁺ dagelijks",
+"Lille-datum in de status",
+"Alcoholbehandeling gestart vóór ontslag"
+],
+"kw": [
+"alcohol",
+"geelzucht",
+"hepatitis",
+"Maddrey",
+"lever"
+],
+"ref": "ACG 2024, AASLD 2019, EASL 2018"
+},
+{
+"id": "098",
+"sp": "gastro",
+"t": "Aanhoudend braken",
+"s": "Braken dat niet stopt: behandel het en vind de oorzaak",
+"sev": "mod",
+"k": [
+[
+"Eerst QT",
+"vóór het tweede middel"
+],
+[
+"Geen diagnose",
+"zoek de oorzaak"
+],
+[
+"Laag K⁺, Mg²⁺",
+"vul beide aan"
+]
+],
+"ask": [
+"ECG: QT en ischemie",
+"Glucose, ketonen, K⁺, Na⁺, creatinine, bloedgas",
+"Zwangerschapstest",
+"Lipase, leverenzymen, calcium",
+"Buik, breukpoorten, hoofdpijn, medicatie, cannabis"
+],
+"pearl": "Vóór je gastro-enteritis opschrijft: sluit infarct, ketoacidose, obstructie, zwangerschap, verhoogde intracraniële druk en vergiftiging uit.",
+"steps": [
+{
+"h": "Rehydreren",
+"d": [
+"Gebalanceerd kristalloïd of NaCl 0,9% · 1 L i.v. in 1 uur"
+],
+"n": "Langzamer bij hart- of nierfalen."
+},
+{
+"h": "Eerste lijn",
+"d": [
+"Ondansetron · 4 mg i.v. in 2-5 min"
+],
+"n": "Eventueel eenmaal herhalen na 15-30 min. Oraal/smelttablet 4-8 mg."
+},
+{
+"h": "Tweede lijn, andere klasse",
+"d": [
+"Metoclopramide · 10 mg i.v. in 15 min"
+],
+"n": "Maximaal 30 mg/dag. Niet bij ileus of Parkinson."
+},
+{
+"h": "Refractair",
+"d": [
+"Droperidol · 1,25 mg i.v.",
+"of haloperidol · 1-2,5 mg i.v. of i.m."
+],
+"n": "QTc < 500 ms en K⁺ gecorrigeerd."
+},
+{
+"h": "Cannabis, verlichting door hete douches",
+"d": [
+"Haloperidol · 2,5-5 mg i.v. of i.m.",
+"Capsaïcinecrème 0,025-0,1% op de buik"
+],
+"n": "Eén dosis."
+},
+{
+"h": "Wekenlang braken, alcohol",
+"d": [
+"Thiamine · 200-500 mg i.v."
+],
+"n": "Vóór glucose."
+}
+],
+"warn": [
+"Snel metoclopramide: acathisie; dystonie: difenhydramine 25-50 mg i.v.",
+"QT-middelen stapelen bij laag K⁺: torsade",
+"Hersenbloeding, glaucoom, digoxine missen",
+"Pijn op de borst na braken: oesofagusruptuur"
+],
+"call": [
+"Gallig of fecaal braken met opgezette buik → chirurg, sonde, CT",
+"QTc > 500 ms, K⁺ < 2,5 of geen orale inname → opnemen"
+],
+"out": [
+"Dronk 1 uur zonder braken",
+"ECG en K⁺ gezien",
+"Oorzaak opgeschreven",
+"Terug bij bloed, hoofdpijn, buikpijn"
+],
+"kw": [
+"misselijkheid",
+"braken",
+"cannabis",
+"hyperemesis",
+"anti-emeticum"
+],
+"ref": "AGA 2024 (cannabinoid hyperemesis), standard ED practice"
+},
+{
+"id": "099",
+"sp": "gastro",
+"t": "Voedselimpactie en corpus alienum in de oesofagus",
+"s": "Kan niet slikken na vlees, bot, batterij of voorwerp",
+"sev": "high",
+"k": [
+[
+"≤ 2 uur",
+"kan speeksel niet slikken"
+],
+[
+"≤ 2 uur",
+"batterij of scherp voorwerp in oesofagus"
+],
+[
+"≤ 24 uur",
+"alle andere in de oesofagus"
+]
+],
+"ask": [
+"Wat, wanneer, en kan de patiënt speeksel slikken?",
+"Crepitus in de hals, koorts, pijn op de borst",
+"Röntgenfoto hals, thorax, buik in twee richtingen",
+"CT bij bot, scherp voorwerp of verdenking perforatie",
+"Eerdere episodes, astma, allergie"
+],
+"pearl": "Kwijlen = volledige obstructie = endoscopie binnen 2 uur, uiterlijk 6.",
+"steps": [
+{
+"h": "Rechtop, nuchter, zuiger bij de hand",
+"d": []
+},
+{
+"h": "Bel de endoscopist",
+"d": [],
+"n": "Verlies geen tijd met medicatie."
+},
+{
+"h": "In afwachting, alleen als het geen uitstel geeft",
+"d": [
+"Glucagon · 1 mg i.v. in 1-2 min"
+],
+"n": "Weinig succes; geeft braken. Niet bij scherpe voorwerpen."
+},
+{
+"h": "Misselijkheid",
+"d": [
+"Ondansetron · 4 mg i.v. in 2-5 min"
+]
+},
+{
+"h": "Pijn",
+"d": [
+"Paracetamol · 1 g i.v. in 15 min"
+]
+},
+{
+"h": "Koorts, crepitus of lucht in het mediastinum",
+"d": [
+"Piperacilline-tazobactam · 4,5 g i.v."
+],
+"n": "Nuchter, CT, chirurg."
+}
+],
+"warn": [
+"Slikfoto met barium: aspiratie en ontneemt de endoscopist het zicht",
+"Vleesmalser (papaïne) of blind doorduwen: perforatie",
+"Een normale foto sluit visgraat, plastic, hout of aluminium niet uit",
+"Dubbele ring op de foto is een batterij, geen munt: brandt in 2 uur"
+],
+"call": [
+"Volledige obstructie, batterij, scherp voorwerp → nu endoscopie",
+"Twee of meer magneten → endoscopie, ook zonder klachten",
+"Stridor of kwijlen met ademnood → anesthesist"
+],
+"out": [
+"Slikt water vóór ontslag",
+"Geen koorts, pijn of crepitus",
+"MDL-arts met biopten: eosinofiele oesofagitis",
+"Voedsel klein snijden, gebit gecontroleerd"
+],
+"kw": [
+"voedsel vast",
+"vlees",
+"visgraat",
+"batterij",
+"kwijlen",
+"dysfagie"
+],
+"ref": "ESGE 2016, ASGE 2011"
+},
+{
+"id": "100",
+"sp": "gastro",
+"t": "Ernstige opvlamming van colitis ulcerosa",
+"s": "≥ 6 maal bloederige ontlasting per dag plus systemische verschijnselen",
+"sev": "high",
+"k": [
+[
+"≥ 6 maal ontlasting",
+"bloederig, per dag"
+],
+[
+"> 90 slagen/min",
+"of > 37,8 °C, of Hb < 10,5"
+],
+[
+"≥ 6 cm",
+"colon: megacolon"
+]
+],
+"ask": [
+"Bloedbeeld, CRP, albumine, K⁺, Mg²⁺, creatinine",
+"Feces: C. difficile en kweek",
+"Buikoverzichtsfoto, of CT bij drukpijn",
+"Flexibele sigmoïdoscopie binnen 24-48 uur, biopten op CMV",
+"Vandaag screening op hepatitis B en tuberculose"
+],
+"pearl": "Tromboseprofylaxe is verplicht, ook tijdens bloeden.",
+"steps": [
+{
+"h": "Steroïden i.v.",
+"d": [
+"Methylprednisolon · 60 mg i.v. per dag",
+"of hydrocortison · 100 mg i.v. elke 6-8 uur"
+],
+"n": "Wacht niet op de fecesuitslag. Hogere doses voegen niets toe."
+},
+{
+"h": "Voorkom trombose",
+"d": [
+"Enoxaparine · 40 mg s.c. per dag"
+],
+"n": "Klaring < 30: 20-30 mg."
+},
+{
+"h": "Vocht en kalium",
+"d": [
+"Gebalanceerd kristalloïd · 500-1000 ml i.v.",
+"Kaliumchloride · 20-40 mEq oraal, of i.v. ≤ 10 mEq/h"
+],
+"n": "Laag K⁺ en Mg²⁺ bevorderen megacolon."
+},
+{
+"h": "C. difficile positief",
+"d": [
+"Vancomycine · 125 mg oraal elke 6 uur, 10 dagen"
+],
+"n": "Steroïden voortzetten, met MDL-arts."
+},
+{
+"h": "Dag 3 zonder respons: rescuebehandeling",
+"d": [
+"Infliximab · 5 mg/kg i.v. in 2 uur",
+"of ciclosporine · 2 mg/kg/dag i.v."
+],
+"n": "Beslissing specialist, chirurg op de hoogte."
+},
+{
+"h": "Transfunderen",
+"d": [
+"Erytrocyten bij Hb < 7 g/dL"
+]
+}
+],
+"warn": [
+"Opioïden, loperamide, anticholinergica: megacolon",
+"NSAID's verergeren de opvlamming",
+"Volledige coloscopie: perforatie",
+"Steroïden maskeren peritonitis: opnieuw onderzoeken, foto herhalen"
+],
+"call": [
+"Megacolon, perforatie, massale bloeding of shock → chirurg en IC",
+"Allen → opnemen, MDL-arts; chirurg ziet de patiënt op dag 1"
+],
+"out": [
+"Ontlastingslijst",
+"CRP, K⁺ en Hb dagelijks",
+"Beslisdatum dag 3 opgeschreven"
+],
+"kw": [
+"colitis",
+"bloederige diarree",
+"megacolon",
+"IBD",
+"opvlamming"
+],
+"ref": "ACG 2025, ECCO 2022, BSG 2019"
+}
+]

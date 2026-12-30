@@ -1,0 +1,2444 @@
+[
+{
+"id": "021",
+"sp": "pneumo",
+"t": "Közepes-súlyos asthmás roham",
+"s": "Sípolás és dyspnoe, még beszél és éber",
+"sev": "high",
+"k": [
+[
+"PEF ≤ 50%",
+"súlyos roham"
+],
+[
+"93-95%",
+"SpO₂-cél"
+],
+[
+"1 órán belül",
+"szisztémás szteroid"
+]
+],
+"ask": [
+"Kilégzési csúcsáramlás kezelés előtt és után",
+"SpO₂, légzésszám, szívfrekvencia, segédizmok",
+"Vérgáz, ha PEF < 50% vagy nincs válasz",
+"Mellkasröntgen csak láz, aszimmetria vagy rossz válasz esetén",
+"K⁺ ismételt szalbutamol mellett"
+],
+"pearl": "Fulladó asthmásnál a normális PaCO₂ nem megnyugtató: kimerülést jelent.",
+"steps": [
+{
+"h": "Oxigén",
+"d": [
+"Titráld SpO₂ 93-95%-ra"
+]
+},
+{
+"h": "Hörgőtágító 20 percenként, 3 kör",
+"d": [
+"Szalbutamol · 4-10 puff toldalékkal",
+"vagy Szalbutamol porlasztva · 2,5-5 mg"
+],
+"n": "Majd 1-4 óránként a válasz szerint."
+},
+{
+"h": "Súlyos: minden körhöz add",
+"d": [
+"Ipratrópium porlasztva · 0,5 mg"
+],
+"n": "Vagy 4-8 puff, 20 mcg/puff. Az első 3 körben."
+},
+{
+"h": "Szteroid az első órában",
+"d": [
+"Prednizon · 40-50 mg po."
+],
+"n": "Nem tud nyelni: hidrokortizon 100 mg iv. 6 óránként vagy metilprednizolon 40 mg iv."
+},
+{
+"h": "1 óra után is súlyos",
+"d": [
+"Magnézium-szulfát · 2 g iv. 20 perc alatt"
+],
+"n": "100 ml 0,9%-os NaCl-ban. Figyeld a vérnyomást."
+},
+{
+"h": "Haza, ha PEF > 60-80%, SpO₂ > 94% levegőn",
+"d": [
+"Prednizon · 40-50 mg po. naponta 5-7 napig",
+"Inhalációs kortikoszteroid-formoterol"
+]
+}
+],
+"warn": [
+"Hazaadás csak szalbutamollal, inhalációs kortikoszteroid nélkül",
+"Agitált asthmás szedálása: az agitatio hypoxia",
+"Rutin antibiotikum vagy iv. aminofillin",
+"Bízni a néma mellkasban"
+],
+"call": [
+"Aluszékonyság, néma mellkas, SpO₂ < 92% oxigénnel vagy emelkedő PaCO₂ → életveszélyes asthma, ITO"
+],
+"out": [
+"Csúcsáramlás 1 órával az utolsó adag után",
+"Inhalációs technika ellenőrizve",
+"Írásos cselekvési terv",
+"Kontroll 2-7 napon belül"
+],
+"kw": [
+"sípoló légzés",
+"bronchospasmus",
+"légszomj",
+"csúcsáramlás"
+],
+"ref": "GINA 2025, BTS/SIGN 2019"
+},
+{
+"id": "022",
+"sp": "pneumo",
+"t": "Életveszélyes asthma",
+"s": "Néma mellkas, kimerülés, aluszékonyság, SpO₂ < 92%",
+"sev": "max",
+"k": [
+[
+"PEF < 33%",
+"vagy nem tud fújni"
+],
+[
+"PaCO₂ ≥ 45",
+"Hgmm: közel a légzésmegállás"
+],
+[
+"6-10/perc",
+"gépi légzésszám"
+]
+],
+"ask": [
+"Artériás vérgáz",
+"Hordozható mellkasröntgen vagy ultrahang: pneumothorax",
+"K⁺, vércukor, laktát",
+"EKG és folyamatos monitorozás"
+],
+"pearl": "Intubálás után a hypotonia légcsapda, amíg az ellenkezője be nem bizonyosodik: kapcsold le a gépről, és hagyd kiürülni a mellkast.",
+"steps": [
+{
+"h": "Nagy áramlású oxigén + folyamatos porlasztás",
+"d": [
+"Szalbutamol porlasztva · 10-15 mg 1 óra alatt",
+"Ipratrópium porlasztva · 0,5 mg 20 percenként x 3"
+],
+"n": "Majd ipratrópium 4-6 óránként."
+},
+{
+"h": "Szteroid és magnézium",
+"d": [
+"Hidrokortizon · 100 mg iv. 6 óránként",
+"Magnézium-szulfát · 2 g iv. 20 perc alatt"
+],
+"n": "Magnézium 100 ml 0,9%-os NaCl-ban, egyszeri adag."
+},
+{
+"h": "Nincs légbeáramlás, vagy lehet anafilaxia",
+"d": [
+"Adrenalin · 0,5 mg im. combba"
+],
+"n": "0,5 ml az 1 mg/ml-esből. Szükség esetén 5-15 perc múlva ismételd."
+},
+{
+"h": "Folyadék",
+"d": [
+"Balanszírozott krisztalloid · 500 ml iv."
+],
+"n": "Intubálás előtt: a PEEP és a szedatívum ejti a vérnyomást."
+},
+{
+"h": "Kimerült vagy romló tudat: intubálj",
+"d": [
+"Ketamin · 1-2 mg/kg iv.",
+"Rokurónium · 1,2 mg/kg iv."
+],
+"n": "Legnagyobb tubus, legtapasztaltabb kéz."
+},
+{
+"h": "Lélegeztesd lassan",
+"d": [],
+"n": "VT 6-8 ml/kg ideális testsúlyra, légzésszám 6-10, I:E 1:4 vagy hosszabb, PEEP 0-5, plató < 30 H₂Ocm. Fogadd el a magas PaCO₂-t, ha pH > 7,15-7,2."
+}
+],
+"warn": [
+"Gyors ballonozás intubálás után: pneumothorax és keringésmegállás",
+"Szedálás védett légút nélkül",
+"A NIV késlelteti a szükséges intubálást",
+"Hirtelen összeomlásnál megfeledkezni a feszülő pneumothoraxról"
+],
+"call": [
+"Minden eset → azonnal ITO és aneszteziológia",
+"Refrakter hypercapnia vagy hypoxaemia → ECMO-centrum"
+],
+"out": [
+"Platónyomás és auto-PEEP",
+"Vérgáz 30 perckor",
+"K⁺ ellenőrizve",
+"Mellkasröntgen a tubus után"
+],
+"kw": [
+"status asthmaticus",
+"néma mellkas",
+"majdnem halálos asthma",
+"kimerülés"
+],
+"ref": "GINA 2025, BTS/SIGN 2019"
+},
+{
+"id": "023",
+"sp": "pneumo",
+"t": "COPD exacerbatio",
+"s": "< 14 napja romló dyspnoe, köhögés vagy köpet",
+"sev": "high",
+"k": [
+[
+"88-92%",
+"SpO₂-cél"
+],
+[
+"pH ≤ 7,35",
+"magas PaCO₂-vel: NIV"
+],
+[
+"5 nap",
+"prednizon 40 mg"
+]
+],
+"ask": [
+"Vérgáz (szűrni vénás is jó)",
+"Mellkasröntgen: pneumonia, pneumothorax, ödéma",
+"EKG, vérkép, K⁺, kreatinin",
+"Atípusos képnél gondolj PE-re és szívelégtelenségre"
+],
+"pearl": "CO₂-retenciónál levegővel porlassz, ne oxigénnel; az oxigént orrszondán add.",
+"steps": [
+{
+"h": "Kontrollált oxigén",
+"d": [
+"Venturi 24-28%",
+"vagy Orrszonda · 1-2 l/perc"
+],
+"n": "Vérgáz ismétlése 30-60 perc múlva."
+},
+{
+"h": "Hörgőtágítók",
+"d": [
+"Szalbutamol porlasztva · 2,5-5 mg",
+"Ipratrópium porlasztva · 0,5 mg"
+],
+"n": "20 percenként legfeljebb 3-szor, majd 4-6 óránként."
+},
+{
+"h": "Szteroid",
+"d": [
+"Prednizon · 40 mg po. naponta 5 napig"
+],
+"n": "Nem tud nyelni: metilprednizolon 40 mg iv. naponta."
+},
+{
+"h": "Gennyes köpet vagy NIV: antibiotikum",
+"d": [
+"Amoxicillin-klavulánsav · 875/125 mg po. 12 óránként",
+"vagy Doxiciklin · 100 mg po. 12 óránként"
+],
+"n": "≤ 5 nap. Alternatíva: azitromicin 500 mg po. naponta 3 napig."
+},
+{
+"h": "pH ≤ 7,35 és PaCO₂ > 45 Hgmm: NIV",
+"d": [
+"BiPAP · IPAP 10-12 / EPAP 4-5 H₂Ocm"
+],
+"n": "Az IPAP-ot gyorsan emeld 15-20-ra, ahogy tolerálja. Vérgáz 1 óra múlva."
+}
+],
+"warn": [
+"Nagy áramlású oxigén 98%-ot célozva: CO₂-narkózis",
+"Az oxigén hirtelen elvétele hypercapniában: súlyos hypoxaemia",
+"Benzodiazepin nyugtalanságra",
+"5-7 napnál hosszabb szteroidkúra"
+],
+"call": [
+"pH < 7,25, coma vagy 1-2 óra NIV után sincs javulás → ITO, intubálás"
+],
+"out": [
+"SpO₂-cél a lázlapon",
+"Vérgáz megismételve",
+"Inhalátorok és technika átnézve",
+"Kontroll 1-4 héten belül"
+],
+"kw": [
+"krónikus bronchitis",
+"emphysema",
+"hypercapnia",
+"fulladás",
+"dohányos"
+],
+"ref": "GOLD 2025, ERS/ATS 2017 NIV, BTS 2017 Oxygen"
+},
+{
+"id": "024",
+"sp": "pneumo",
+"t": "Tüdőembólia, stabil beteg",
+"s": "Igazolt vagy valószínű PE, szisztolés ≥ 90",
+"sev": "high",
+"k": [
+[
+"sPESI 0",
+"mérlegelj otthoni kezelést"
+],
+[
+"Életkor × 10",
+"ng/ml FEU D-dimer határ > 50 évesnél"
+],
+[
+"< 90 Hgmm",
+"szisztolés: magas kockázatú protokoll"
+]
+],
+"ask": [
+"Wells-pontszám; PERC, ha nagyon csekély a gyanú",
+"D-dimer, ha a PE nem valószínű; CT-angiográfia, ha valószínű",
+"Troponin, BNP, kreatinin, vérkép",
+"Echo vagy CT: JK/BK arány",
+"Alsó végtagi ultrahang, ha a CT nem lehetséges"
+],
+"pearl": "Erős gyanú, alacsony vérzésveszély: antikoagulálj CT előtt.",
+"steps": [
+{
+"h": "Oxigén, ha SpO₂ < 90%",
+"d": []
+},
+{
+"h": "Antikoagulálj most: egyet válassz",
+"d": [
+"Enoxaparin · 1 mg/kg sc. 12 óránként",
+"vagy Apixabán · 10 mg po. 12 óránként 7 napig",
+"vagy Rivaroxabán · 15 mg po. 12 óránként 21 napig"
+],
+"n": "Majd apixabán 5 mg 12 óránként vagy rivaroxabán 20 mg naponta. Rivaroxabán étkezés közben. Enoxaparin naponta egyszer, ha CrCl < 30."
+},
+{
+"h": "Veseelégtelenség vagy lízis válhat szükségessé",
+"d": [
+"Heparin · 80 NE/kg iv., majd 18 NE/kg/óra"
+],
+"n": "25.000 NE 250 ml-ben (100 NE/ml). aPTI vagy anti-Xa 6 óra múlva."
+},
+{
+"h": "Osztályozd",
+"d": [],
+"n": "sPESI 0, normális JK és troponin → haza, ha van segítsége. JK-diszfunkció + troponin → monitorozott ágy; lízis csak romlás esetén."
+},
+{
+"h": "Időtartam",
+"d": [],
+"n": "Legalább 3 hónapig."
+}
+],
+"warn": [
+"Rutinlízis stabil betegnél: súlyos vérzés",
+"D-dimer nagy valószínűségnél",
+"DOAC terhességben (LMWH kell) vagy antifoszfolipid szindrómában (warfarin kell)",
+"Nagy folyadékbolusok tágult JK mellett"
+],
+"call": [
+"JK-diszfunkció és troponin → PE-munkacsoport",
+"Szisztolés < 90 vagy emelkedő laktát → magas kockázatú PE"
+],
+"out": [
+"Első adag beadva, idővel",
+"sPESI dokumentálva",
+"Vesefunkció és thrombocyta",
+"Kontroll 1 hét és 3 hónap múlva"
+],
+"kw": [
+"PE",
+"pleuralis fájdalom",
+"fulladás",
+"D-dimer",
+"MVT"
+],
+"ref": "AHA/ACC 2026 PE, ESC 2019 PE"
+},
+{
+"id": "025",
+"sp": "pneumo",
+"t": "Magas kockázatú tüdőembólia (sokk)",
+"s": "PE szisztolés < 90-nel, vazopresszorral vagy keringésmegállással",
+"sev": "max",
+"k": [
+[
+"100 mg / 2 óra",
+"altepláz iv."
+],
+[
+"50 mg bolus",
+"altepláz keringésmegállásban"
+],
+[
+"≤ 500 ml",
+"folyadék, nem több"
+]
+],
+"ask": [
+"Ágy melletti echo: tágult JK, thrombus a lábvénában",
+"CT-angiográfia csak ha elég stabil",
+"Laktát, vérgáz, troponin, vérkép, véralvadás, keresztpróba",
+"Lízis ellenjavallatai"
+],
+"pearl": "Sokk + tágult JK + CT nem lehetséges: kezeld PE-ként.",
+"steps": [
+{
+"h": "Oxigén, szükség esetén nagy áramlású",
+"d": [],
+"n": "Kerüld az intubálást: keringésmegállást okozhat."
+},
+{
+"h": "Antikoagulálás",
+"d": [
+"Heparin · 80 NE/kg iv. bolus"
+],
+"n": "Majd 18 NE/kg/óra."
+},
+{
+"h": "Támogasd a JK-t",
+"d": [
+"Noradrenalin · 0,05-0,1 mcg/kg/perc iv.",
+"0,9%-os NaCl · 250 ml iv., ha szűk a VCI"
+],
+"n": "Noradrenalin 8 mg 250 ml 5%-os glükózban (32 mcg/ml). Ha alacsony marad a perctérfogat: dobutamin 2,5-10 mcg/kg/perc."
+},
+{
+"h": "Thrombolysis",
+"d": [
+"Altepláz · 10 mg iv. bolus, majd 90 mg 2 óra alatt"
+],
+"n": "< 65 kg: max. összesen 1,5 mg/kg. Alternatíva: sztreptokináz 1,5 millió NE iv. 2 óra alatt (heparin leállítva). Heparin szüneteltetése altepláz alatt: helyi protokoll szerint."
+},
+{
+"h": "Keringésmegállás",
+"d": [
+"Altepláz · 50 mg iv. bolus"
+],
+"n": "15 perc múlva ismételhető. CPR még 60-90 percig."
+},
+{
+"h": "Lízis ellenjavallt vagy sikertelen",
+"d": [
+"Katéteres vagy sebészi embolectomia"
+],
+"n": "ECMO áthidalásként."
+}
+],
+"warn": [
+"Liternyi folyadék: rontja a JK-elégtelenséget",
+"Instabil beteg CT-re küldése kíséret nélkül",
+"Intubálás futó vazopresszor nélkül",
+"A lízis visszatartása keringésmegállásban"
+],
+"call": [
+"Minden eset → ITO, PE-munkacsoport, intervenciós szakember vagy szívsebészet"
+],
+"out": [
+"Vérnyomás, laktát és echo lízis után",
+"Neurológiai ellenőrzés 15-30 percenként",
+"Artériás és im. szúrás tilos",
+"Heparin újraindítva, ha az aPTI < 2 × normálérték"
+],
+"kw": [
+"masszív PE",
+"sokk",
+"obstruktív sokk",
+"thrombolysis",
+"JK-elégtelenség"
+],
+"ref": "AHA/ACC 2026 PE, ESC 2019 PE, ERC 2025"
+},
+{
+"id": "026",
+"sp": "pneumo",
+"t": "Otthon szerzett pneumonia, osztály vagy otthon",
+"s": "Láz, köhögés, új infiltratum, nincs súlyossági kritérium",
+"sev": "mod",
+"k": [
+[
+"CURB-65 0-1",
+"haza, ha SpO₂ ≥ 92%"
+],
+[
+"CURB-65 ≥ 2",
+"felvétel"
+],
+[
+"3-5 nap",
+"ha klinikailag stabil"
+]
+],
+"ask": [
+"Mellkasröntgen vagy tüdőultrahang",
+"SpO₂, légzésszám, tudatállapot",
+"Vérkép, karbamid, kreatinin, elektrolitok, vércukor",
+"Influenza, COVID-19 szezonban",
+"Hemokultúra és köpettenyésztés MRSA- vagy Pseudomonas-kockázatnál"
+],
+"pearl": "Időseknél a zavartság vagy egy elesés lehet az egyetlen jel.",
+"steps": [
+{
+"h": "Otthon, egészséges",
+"d": [
+"Amoxicillin · 1 g po. 8 óránként",
+"vagy Doxiciklin · 100 mg po. 12 óránként"
+]
+},
+{
+"h": "Otthon, társbetegséggel",
+"d": [
+"Amoxicillin-klavulánsav · 875/125 mg po. 12 óránként",
+"+ Azitromicin · 500 mg po. az 1. napon, majd 250 mg naponta"
+],
+"n": "Azitromicin összesen 5 nap. Mindkettő helyett: levofloxacin 750 mg po. naponta."
+},
+{
+"h": "Osztály",
+"d": [
+"Ceftriaxon · 1-2 g iv. naponta 30 perc alatt",
+"+ Azitromicin · 500 mg iv. vagy po. naponta"
+],
+"n": "Iv. azitromicin 250 ml-ben 1 óra alatt. Súlyos béta-laktám-allergia: levofloxacin 750 mg iv. naponta 90 perc alatt."
+},
+{
+"h": "Pozitív influenza",
+"d": [
+"Oszeltamivir · 75 mg po. 12 óránként 5 napig"
+],
+"n": "Vesefunkcióhoz igazítva."
+},
+{
+"h": "Támogatás",
+"d": [
+"Oxigén SpO₂ 92-96%-ig",
+"Paracetamol · 1 g po. 6-8 óránként"
+],
+"n": "COPD: 88-92%. Paracetamol max. 4 g/nap."
+}
+],
+"warn": [
+"Szteroid nem súlyos pneumoniában",
+"Makrolid vagy kinolon hosszú QT mellett",
+"Kinolon, ha TBC lehetséges",
+"Hazaadás csak a CURB-65 alapján, SpO₂ < 92% mellett"
+],
+"call": [
+"Sokk, lélegeztetés vagy ≥ 3 minor kritérium → súlyos pneumonia, ITO",
+"Folyadékgyülem → ultrahang és punctio"
+],
+"out": [
+"Első antibiotikumadag beadva",
+"CURB-65 és SpO₂ dokumentálva",
+"A po. gyógyszert tolerálja",
+"Kontroll 48-72 óra múlva"
+],
+"kw": [
+"CAP",
+"köhögés",
+"láz",
+"infiltratum",
+"köpet"
+],
+"ref": "ATS 2025 CAP, ATS/IDSA 2019 CAP, BTS 2009"
+},
+{
+"id": "027",
+"sp": "pneumo",
+"t": "Súlyos pneumonia",
+"s": "Sokk, lélegeztetés vagy ≥ 3 minor kritérium",
+"sev": "max",
+"k": [
+[
+"1 major",
+"vagy ≥ 3 minor kritérium: ITO"
+],
+[
+"< 1 óra",
+"antibiotikum sokk esetén"
+],
+[
+"200 mg/nap",
+"hidrokortizon"
+]
+],
+"ask": [
+"Vérgáz, laktát, vérkép, kreatinin, bilirubin",
+"Hemokultúra x 2, köpet vagy tracheaváladék",
+"Legionella- és pneumococcus-antigén vizeletből",
+"Influenza, COVID-19; MRSA orrváladék-PCR",
+"Tüdőultrahang: folyadék"
+],
+"pearl": "Minor kritériumok: légzésszám ≥ 30, PaO₂/FiO₂ ≤ 250, multilobaris, zavartság, magas karbamid, alacsony fvs., alacsony thrombocyta, < 36 °C, hypotonia.",
+"steps": [
+{
+"h": "Oxigenizálj",
+"d": [
+"High-flow orrkanülös oxigén · 40-60 l/perc"
+],
+"n": "SpO₂ 92-96%. Kimerült: intubálj."
+},
+{
+"h": "Antibiotikum most",
+"d": [
+"Ceftriaxon · 2 g iv. naponta 30 perc alatt",
+"+ Azitromicin · 500 mg iv. naponta 1 óra alatt"
+],
+"n": "Azitromicin 250 ml-ben; vagy levofloxacin 750 mg iv. 90 perc alatt."
+},
+{
+"h": "MRSA-kockázat",
+"d": [
+"Vankomicin · 25-30 mg/kg iv. egyszer, max. 3 g",
+"vagy Linezolid · 600 mg iv. 12 óránként"
+],
+"n": "Vankomicin ≤ 1 g/óra, majd 15-20 mg/kg 8-12 óránként szint szerint."
+},
+{
+"h": "Pseudomonas-kockázat: cseréld le a ceftriaxont",
+"d": [
+"Piperacillin-tazobaktám · 4,5 g iv. 6 óránként",
+"vagy Cefepim · 2 g iv. 8 óránként"
+]
+},
+{
+"h": "Szteroid, kivéve influenzában",
+"d": [
+"Hidrokortizon · 50 mg iv. 6 óránként"
+],
+"n": "4-7 napig, ha javul, majd leépítés."
+},
+{
+"h": "Sokk",
+"d": [
+"Balanszírozott krisztalloid · 30 ml/kg iv. 3 órán belül",
+"Noradrenalin · 0,05-0,1 mcg/kg/perc iv."
+],
+"n": "500 ml-enként értékeld újra. 8 mg 250 ml 5%-os glükózban (32 mcg/ml)."
+}
+],
+"warn": [
+"Órák hatástalan high-flow oxigénen",
+"Béta-laktám atípusos lefedés nélkül",
+"Szteroid influenza-pneumoniában",
+"Elnézett empyema"
+],
+"call": [
+"Bármely major vagy ≥ 3 minor kritérium → ITO",
+"PaO₂/FiO₂ < 150 intubáltan → hasra fordítás"
+],
+"out": [
+"Tenyésztések, antibiotikum ideje",
+"Laktát megismételve 2 óra múlva",
+"ROX-index 2, 6 és 12 óra múlva",
+"Vesefunkció szerinti adag ellenőrizve"
+],
+"kw": [
+"ITO-s pneumonia",
+"légzési elégtelenség",
+"szeptikus sokk",
+"Legionella"
+],
+"ref": "ATS/IDSA 2019, ERS/ESICM/ESCMID/ALAT 2023, ATS 2025"
+},
+{
+"id": "028",
+"sp": "pneumo",
+"t": "Akut légzési elégtelenség: oxigén, high-flow vagy NIV",
+"s": "SpO₂ < 90% vagy emelkedő CO₂: válassz eszközt",
+"sev": "max",
+"k": [
+[
+"92-96%",
+"szokásos SpO₂-cél"
+],
+[
+"88-92%",
+"CO₂-retenció veszélye esetén"
+],
+[
+"ROX ≥ 4,88",
+"a high-flow várhatóan sikeres"
+]
+],
+"ask": [
+"Vérgáz: hypoxaemiás vagy hypercapniás?",
+"Tüdőultrahang vagy mellkasröntgen",
+"EKG, BNP, vérkép, kreatinin",
+"Alapállapot és kezelési korlátok"
+],
+"pearl": "ROX = (SpO₂/FiO₂) ÷ légzésszám. 2 óránál 2,85, 6 óránál 3,47 vagy 12 óránál 3,85 alatt: sikertelen.",
+"steps": [
+{
+"h": "Kezdés",
+"d": [
+"Orrszonda · 1-6 l/perc",
+"Rezervoáros maszk · 15 l/perc, ha SpO₂ < 85%"
+],
+"n": "Majd titráld le a célig."
+},
+{
+"h": "Hypercapniás, pH ≤ 7,35: NIV",
+"d": [
+"BiPAP · IPAP 10-12 / EPAP 4-5 H₂Ocm"
+],
+"n": "COPD, obesitas-hypoventilatio. IPAP 15-20-ig (obesitasban magasabb)."
+},
+{
+"h": "Tüdőödéma",
+"d": [
+"CPAP · 5-10 H₂Ocm",
+"vagy BiPAP · 10-15 / 5 H₂Ocm"
+]
+},
+{
+"h": "Hypoxaemiás: pneumonia, ARDS",
+"d": [
+"High-flow orrkanülös oxigén · 40-60 l/perc, 37 °C"
+],
+"n": "Kezdő FiO₂ 0,6-1,0, csökkentsd a célig."
+},
+{
+"h": "Újraértékelés 1 óra múlva",
+"d": [],
+"n": "Légzésszám, légzési munka, pH, komfort. Javul → folytasd."
+},
+{
+"h": "Nem javul: intubálj",
+"d": [],
+"n": "VT 6 ml/kg ideális testsúlyra, plató ≤ 30 H₂Ocm."
+}
+],
+"warn": [
+"NIV comában (kivéve CO₂-narkózis), hányásnál, arctraumában vagy drenálatlan pneumothoraxban",
+"Az emelkedő FiO₂ elfedi a romlást",
+"SpO₂ 100% COPD-ben",
+"A maszkkal küzdő beteg szedálása az ok keresése nélkül"
+],
+"call": [
+"Kimerülés, GCS < 10, sokk, pH < 7,25 vagy FiO₂ > 0,6 → ITO"
+],
+"out": [
+"SpO₂-cél előírva",
+"Vérgáz 1 órával minden változtatás után",
+"B terv és időkorlát felírva",
+"Ok kezelése folyamatban"
+],
+"kw": [
+"hypoxaemia",
+"hypercapnia",
+"CPAP",
+"BiPAP",
+"HFNC",
+"nehézlégzés"
+],
+"ref": "BTS 2017 Oxygen, ERS/ATS 2017 NIV, ERS 2022 HFNC"
+},
+{
+"id": "029",
+"sp": "pneumo",
+"t": "Spontán pneumothorax",
+"s": "Hirtelen pleuralis fájdalom és dyspnoe, stabil",
+"sev": "high",
+"k": [
+[
+"Tünetek",
+"fontosabb a méretnél"
+],
+[
+"2,5 l",
+"ennél hagyd abba a leszívást"
+],
+[
+"7 nap",
+"repülni tilos a gyógyulás után"
+]
+],
+"ask": [
+"Álló mellkasröntgen; ultrahang: hiányzó pleuracsúszás",
+"CT bulla vagy kétség esetén",
+"SpO₂ és vérgáz tüdőbetegségben",
+"Primer vagy szekunder? > 50 éves dohányos = kezeld szekunderként"
+],
+"pearl": "A nagy, de fájdalmatlan, stabil, primer ptx megfigyelhető: sok esetben drén nélkül is kitágul.",
+"steps": [
+{
+"h": "Instabil?",
+"d": [
+"Tűs vagy ujjas dekompresszió"
+],
+"n": "Menj a feszülő pneumothoraxra, röntgen nélkül."
+},
+{
+"h": "Oxigén és fájdalomcsillapítás",
+"d": [
+"Oxigén SpO₂ 92-96%-ig",
+"Paracetamol · 1 g po. vagy iv."
+],
+"n": "COPD: 88-92%."
+},
+{
+"h": "Primer, minimális tünet",
+"d": [
+"Megfigyelés"
+],
+"n": "Röntgen ismétlése 4-6 óra múlva; ha stabil, haza, kontroll 2-4 nap múlva."
+},
+{
+"h": "Primer, tünetes",
+"d": [
+"1%-os lidokain · legfeljebb 3 mg/kg helyileg",
+"Tűs leszívás · 16-18 G"
+],
+"n": "Vagy ambuláns eszköz. Biztonsági háromszög vagy 2. bordaköz, medioclavicularis vonal."
+},
+{
+"h": "Sikertelen leszívás, szekunder, kétoldali vagy haemopneumothorax",
+"d": [
+"Mellkascső · 8-14 Fr"
+],
+"n": "Vízzár, kezdetben szívás nélkül. Felvétel."
+}
+],
+"warn": [
+"Bullát pneumothoraxnak nézni: előbb CT",
+"Buborékoló drén lefogása",
+"NIV mellkascső nélkül",
+"Azonnali szívás: reexpansiós ödéma"
+],
+"call": [
+"Légáteresztés > 3-5 nap, kiújulás, kétoldali vagy haemothorax → mellkassebészet",
+"Szekunder → felvétel, pulmonológia"
+],
+"out": [
+"Röntgen a beavatkozás után",
+"Tájékoztatva: dyspnoe esetén jöjjön vissza",
+"Búvárkodni tilos, kivéve sebészi megoldás után",
+"Dohányzásról leszokás javasolva"
+],
+"kw": [
+"összeesett tüdő",
+"pleuralis fájdalom",
+"hirtelen légszomj",
+"magas dohányos"
+],
+"ref": "BTS 2023 Pleural Disease, ERS/EACTS/ESTS 2024"
+},
+{
+"id": "030",
+"sp": "pneumo",
+"t": "Feszülő pneumothorax",
+"s": "Sokk, hiányzó légzési hang, telt nyaki vénák",
+"sev": "max",
+"k": [
+[
+"Röntgen nélkül",
+"klinikai diagnózis"
+],
+[
+"≥ 8 cm",
+"tűhossz, 14-16 G"
+],
+[
+"4-5. bordaköz",
+"közvetlenül a középső hónaljvonal előtt"
+]
+],
+"ask": [
+"Klinikum: hypotonia, hypoxia, féloldali hiányzó légzési hang",
+"Ultrahang csak ha másodpercekig tart",
+"Lélegeztetett: hirtelen magas légúti nyomás",
+"Mellkasröntgen csak dekompresszió után"
+],
+"pearl": "A tracheadeviatio késői és gyakran hiányzik. Ne várj rá.",
+"steps": [
+{
+"h": "Nagy áramlású oxigén",
+"d": [
+"Oxigén · 15 l/perc rezervoáros maszkon"
+]
+},
+{
+"h": "Azonnal dekomprimálj",
+"d": [
+"Tű · 14-16 G, ≥ 8 cm"
+],
+"n": "4-5. bordaköz közvetlenül a középső hónaljvonal előtt, vagy 2. bordaköz a medioclavicularis vonalban. A borda felső széle felett."
+},
+{
+"h": "Lélegeztetett, keringésmegállás, vagy a tű sikertelen",
+"d": [
+"Ujjas thoracostomia"
+],
+"n": "4-5. bordaköz: metszés, tompa preparálás, ujjal kitapintás."
+},
+{
+"h": "Mindig kövesse drén",
+"d": [
+"Mellkascső · 28-32 Fr traumában",
+"vagy 14 Fr vagy nagyobb, ha spontán"
+],
+"n": "1%-os lidokain legfeljebb 3 mg/kg, ha eszméleténél van. Vízzár."
+},
+{
+"h": "Fájdalom",
+"d": [
+"Fentanil · 25-50 mcg lassan iv."
+],
+"n": "Ha a vérnyomás rendeződött."
+}
+],
+"warn": [
+"Várni a röntgenre",
+"Rövid, szokásos kanül: nem éri el a pleurát",
+"Végleges kezelésnek hinni a tűt: percek alatt megtörik",
+"Pozitív nyomású lélegeztetés dekompresszió előtt"
+],
+"call": [
+"Minden eset → sebészet vagy ITO a dekompresszió után",
+"Folyamatos masszív légáteresztés → hörgősérülés, mellkassebészet"
+],
+"out": [
+"Vérnyomás és SpO₂ percek alatt rendeződik",
+"A drén leng vagy buborékol",
+"Mellkasröntgen: helyzet",
+"Ha romlik, ellenőrizd: megtört a drén?"
+],
+"kw": [
+"sokk",
+"hiányzó légzési hang",
+"tűs dekompresszió",
+"trauma",
+"lélegeztetett beteg"
+],
+"ref": "ATLS 10th edition, BTS 2023 Pleural Disease, ERC 2025"
+},
+{
+"id": "031",
+"sp": "pneumo",
+"t": "Haemoptysis",
+"s": "Felköhögött vér: a légút öl, nem a mennyiség",
+"sev": "high",
+"k": [
+[
+"> 200 ml/24 óra",
+"vagy bármilyen nehézlégzés = masszív"
+],
+[
+"Vérző oldal",
+"alul"
+],
+[
+"≥ 8.0",
+"tubusméret intubáláskor"
+]
+],
+"ask": [
+"Vérkép, véralvadás, kreatinin, keresztpróba, vizelet",
+"Mellkasröntgen, majd CT-angiográfia",
+"SpO₂, vérgáz",
+"Köpet TBC-re és tenyésztésre",
+"Antikoaguláns? Orrból vagy gyomorból jön?"
+],
+"pearl": "A halál oka fulladás: 150 ml alvadék kitöltheti a légutakat.",
+"steps": [
+{
+"h": "Védd a jó tüdőt",
+"d": [
+"Feküdjön a vérző oldalra"
+],
+"n": "Oxigén, szívás, két vastag véna. Izolálás, ha TBC lehetséges."
+},
+{
+"h": "Tranexámsav",
+"d": [
+"Tranexámsav porlasztva · 500 mg 8 óránként"
+],
+"n": "5 ml a 100 mg/ml-esből, hígítatlanul. A legjobb evidencia nem masszív vérzésre van. Alternatíva: 1 g iv. 10 perc alatt."
+},
+{
+"h": "Antikoaguláns felfüggesztése",
+"d": [
+"Warfarin: K-vitamin · 10 mg iv. 20-30 perc alatt + 4F-PCC · 25-50 NE/kg iv."
+],
+"n": "Nincs PCC: plazma 15 ml/kg. DOAC és életveszély: specifikus antidotum vagy 4F-PCC 50 NE/kg."
+},
+{
+"h": "Masszív: intubálj",
+"d": [
+"Ketamin · 1 mg/kg iv.",
+"Rokurónium · 1,2 mg/kg iv."
+],
+"n": "Tubus ≥ 8,0 a bronchoscopiához. Bal oldali vérzés: jobb főhörgő; jobb oldali vérzés: bal."
+},
+{
+"h": "Állítsd el a vérzést",
+"d": [
+"Arteria bronchialis embolisatio",
+"Bronchoscopia"
+]
+}
+],
+"warn": [
+"Laposan fekve, a vérző tüdővel felül",
+"Mély szedálás vagy köhögéscsillapítás biztosított légút nélkül",
+"Kis tubus, amit eltöm az alvadék",
+"Véres csíkos köpettel dohányos hazaadása képalkotás és kontroll nélkül"
+],
+"call": [
+"Masszív vagy nehézlégzés → ITO, intervenciós radiológia, mellkassebészet"
+],
+"out": [
+"Vérzés mennyisége lemérve",
+"Hemoglobin megismételve 4-6 óra múlva",
+"Vérzés oldala dokumentálva",
+"Kis vérzés: CT és pulmonológia előjegyezve"
+],
+"kw": [
+"vérköpés",
+"TBC",
+"bronchiectasia",
+"tüdőrák"
+],
+"ref": "Wand 2018 (CHEST, nebulized tranexamic acid); local protocol"
+},
+{
+"id": "032",
+"sp": "pneumo",
+"t": "Pleuralis folyadék és empyema",
+"s": "Új folyadék: pungáld; fertőzött: drenáld",
+"sev": "high",
+"k": [
+[
+"pH ≤ 7,2",
+"drenáld"
+],
+[
+"Genny",
+"drenálj, pH nem kell"
+],
+[
+"≤ 1,5 l",
+"lebocsátásonként"
+]
+],
+"ask": [
+"Mellkasi ultrahang a hely jelöléséhez",
+"Folyadék: pH (vérgázfecskendő), fehérje, LDH, glükóz, sejtek, Gram, tenyésztés, citológia",
+"Szérumfehérje és LDH a Light-kritériumokhoz",
+"Hemokultúra láz esetén",
+"Kontrasztos CT, ha rekeszes"
+],
+"pearl": "Kétoldali folyadék, szívelégtelenség, nincs láz: előbb diuretikum.",
+"steps": [
+{
+"h": "Diagnosztikus punctio",
+"d": [
+"1%-os lidokain · legfeljebb 3 mg/kg helyileg",
+"21 G tű, 50 ml"
+],
+"n": "Ultrahanggal, a borda felső szélén."
+},
+{
+"h": "Exsudatum + infekció: antibiotikum",
+"d": [
+"Ceftriaxon · 2 g iv. naponta",
+"+ Metronidazol · 500 mg iv. 8 óránként"
+],
+"n": "Alternatíva: ampicillin-szulbaktám 3 g iv. 6 óránként. Aminoglikozidot ne."
+},
+{
+"h": "Nosocomialis",
+"d": [
+"Piperacillin-tazobaktám · 4,5 g iv. 6 óránként",
+"+ Vankomicin · 25-30 mg/kg iv. egyszer, max. 3 g"
+],
+"n": "Vankomicin ≤ 1 g/óra."
+},
+{
+"h": "Genny, pH ≤ 7,2 vagy glükóz < 60 mg/dl (3,3 mmol/l)",
+"d": [
+"Mellkascső · 12-14 Fr"
+],
+"n": "Átmosás 20-30 ml fiz. sóval 6 óránként."
+},
+{
+"h": "Nem ürül, szeptikus",
+"d": [
+"Altepláz · 10 mg + dornáz alfa · 5 mg intrapleuralisan"
+],
+"n": "Mindkettő 30 ml fiz. sóban, lefogás 1 óra, naponta kétszer 3 napig. Csak szakorvos."
+}
+],
+"warn": [
+"Empyema kezelése csak antibiotikummal",
+"> 1,5 l gyors lebocsátása: reexpansiós ödéma",
+"Levegő vagy lidokain a pH-fecskendőben: hamis eredmény",
+"Vak punctio ultrahang nélkül"
+],
+"call": [
+"Empyema vagy szövődményes folyadék → pulmonológia",
+"Tartós sepsis vagy gyülem 5-7 nap után → mellkassebészet",
+"Hirtelen véres folyadék → haemothorax, sebészet"
+],
+"out": [
+"Utána röntgen vagy ultrahang",
+"Drénhozam dokumentálva",
+"Folyadékleletek utánajárva",
+"Thrombosisprofilaxis"
+],
+"kw": [
+"mellkasi folyadék",
+"parapneumoniás",
+"thoracocentesis",
+"tompulat",
+"genny"
+],
+"ref": "BTS 2023 Pleural Disease"
+},
+{
+"id": "033",
+"sp": "pneumo",
+"t": "Felső légúti elzáródás és félrenyelés",
+"s": "Nem tud beszélni, stridor, hangtalan köhögés",
+"sev": "max",
+"k": [
+[
+"5 + 5",
+"hátba ütés, hasi lökés"
+],
+[
+"Hangtalan köhögés",
+"teljes elzáródás"
+],
+[
+"6,0-s tubus",
+"szike-bougie behatolás"
+]
+],
+"ask": [
+"Félrenyelés, allergia, infekció, égés, tumor vagy trauma?",
+"Beszél? Köhög? Nyáladzik?",
+"SpO₂ (késői jel)",
+"Nyaki röntgen vagy CT csak stabilan és kísérettel"
+],
+"pearl": "Nyáladzó, előredőlve ülő beteg tompa hanggal: epiglottitis. Ne fektesd le, és ne vizsgáld erővel a torkát.",
+"steps": [
+{
+"h": "Félrenyelés, hatékony köhögés",
+"d": [],
+"n": "Biztasd köhögésre. Ne avatkozz be."
+},
+{
+"h": "Hatástalan köhögés, eszméleténél van",
+"d": [
+"5 hátba ütés, majd 5 hasi lökés"
+],
+"n": "Ismételd. Terhes vagy nagyon elhízott: mellkasi lökés."
+},
+{
+"h": "Eszméletlen",
+"d": [
+"CPR"
+],
+"n": "Nézz be minden befújás előtt, csak a látható tárgyat vedd ki. Laryngoscop + Magill-fogó."
+},
+{
+"h": "Duzzanat: allergiás, fertőzéses, égés",
+"d": [
+"Adrenalin porlasztva · 5 mg",
+"Dexametazon · 10 mg iv."
+],
+"n": "Adrenalin: 5 ml az 1 mg/ml-esből, hígítatlanul. Anafilaxia: előbb 0,5 mg im."
+},
+{
+"h": "Epiglottitis",
+"d": [
+"Ceftriaxon · 2 g iv. 30 perc alatt"
+],
+"n": "Éber intubálás, előkészített nyakkal."
+},
+{
+"h": "Nem intubálható, nem oxigenizálható",
+"d": [
+"Szikés cricothyrotomia"
+],
+"n": "10-es penge, bougie, mandzsettás 6,0-s tubus."
+}
+],
+"warn": [
+"Vak ujjas kitörlés: mélyebbre tolja a tárgyat",
+"Szedálás vagy relaxálás előkészített nyak nélkül",
+"Ismételt intubálási kísérletek cricothyrotomia helyett",
+"Hazaadás hasi lökések után vizsgálat nélkül"
+],
+"call": [
+"Stridor → aneszteziológus és fül-orr-gégész az ágyhoz, műtő",
+"Félrenyelés után tartós köhögés vagy sípolás → bronchoscopia"
+],
+"out": [
+"SpO₂ és hang normális",
+"Tüdő szimmetrikus",
+"Has megvizsgálva a lökések után",
+"Cricothyrotomiás készlet az ágynál"
+],
+"kw": [
+"idegentest",
+"stridor",
+"Heimlich",
+"epiglottitis",
+"cricothyrotomia"
+],
+"ref": "AHA 2025, ERC 2025, DAS 2015"
+},
+{
+"id": "034",
+"sp": "shock",
+"t": "Keringésmegállás: VF vagy pulzus nélküli VT",
+"s": "Sokkolandó ritmus: a defibrillálás ment életet",
+"sev": "max",
+"k": [
+[
+"120-200 J",
+"bifázisos (monofázisos 360)"
+],
+[
+"1 mg",
+"adrenalin 3-5 percenként"
+],
+[
+"300 mg",
+"amiodaron, majd 150 mg"
+]
+],
+"ask": [
+"Ritmusellenőrzés 2 percenként, szünet < 10 mp",
+"Kapnográfia",
+"K⁺ és vércukor az első mintából",
+"Echo csak a szünetekben",
+"Szemtanú? Mióta áll a keringés?"
+],
+"pearl": "Kompresszió közben tölts. A sokk előtti minden szünet rontja a túlélést.",
+"steps": [
+{
+"h": "CPR és sokk",
+"d": [
+"Defibrillálás · 120-200 J bifázisos"
+],
+"n": "A készülék szerinti energia; ha nem ismert, maximum. Azonnal folytasd a CPR-t: 100-120/perc, 5-6 cm mély, 30:2 az intubálásig."
+},
+{
+"h": "2 perc CPR, 2. sokk, iv./io. behatolás",
+"d": [
+"Adrenalin · 1 mg iv."
+],
+"n": "A 2. (AHA) vagy 3. (ERC) sokk után. 3-5 percenként. 20 ml átmosás."
+},
+{
+"h": "A 3. sokk után",
+"d": [
+"Amiodaron · 300 mg iv. bolus",
+"vagy Lidokain · 1-1,5 mg/kg iv."
+],
+"n": "Második adag az 5. sokk után: amiodaron 150 mg vagy lidokain 0,5-0,75 mg/kg."
+},
+{
+"h": "Torsades",
+"d": [
+"Magnézium-szulfát · 2 g iv. bolus"
+]
+},
+{
+"h": "3 sokk után is refrakter",
+"d": [],
+"n": "Helyezd át az elektródákat anteroposterior helyzetbe. Mérlegelj kettős szekvenciális sokkot, ECPR-t."
+},
+{
+"h": "Reverzibilis okok",
+"d": [],
+"n": "Elsőként coronariathrombosis; majd hypoxia, K⁺, hypothermia, PE, toxinok."
+}
+],
+"warn": [
+"Pulzustapintás közvetlenül a sokk után",
+"Adrenalin az első sokk előtt VF-ben",
+"A kompresszió leállítása intubálás miatt",
+"Hiperventilálás: tubussal 10 légzés/perc"
+],
+"call": [
+"Refrakter VF → korán ECMO vagy katéteres labor",
+"ROSC ST-elevatióval → katéteres labor"
+],
+"out": [
+"Sokkok és gyógyszerek ideje dokumentálva",
+"ETCO₂ ≥ 10 Hgmm, ideálisan > 20",
+"Kompressziót végző váltása 2 percenként",
+"ROSC-protokoll készen"
+],
+"kw": [
+"kamrafibrilláció",
+"defibrillálás",
+"CPR",
+"reanimáció",
+"ACLS"
+],
+"ref": "AHA 2025, ERC 2025",
+"ecg": [
+[
+"VF",
+"vf"
+],
+[
+"Pulzus nélküli VT",
+"vt"
+]
+]
+},
+{
+"id": "035",
+"sp": "shock",
+"t": "Keringésmegállás: asystolia vagy PEA",
+"s": "Nem sokkolandó ritmus: keresd az okot",
+"sev": "max",
+"k": [
+[
+"1 mg",
+"adrenalin a lehető leghamarabb"
+],
+[
+"4 H, 4 T",
+"keresd az okot"
+],
+[
+"< 10 Hgmm",
+"ETCO₂ 20 percnél: rossz prognózis"
+]
+],
+"ask": [
+"Igazold két elvezetésben, erősítés fel, kábelek csatlakoztatva",
+"Vérgáz: K⁺, vércukor, hemoglobin, pH",
+"Echo a szünetekben: tamponád, JK, mozgás",
+"ETCO₂",
+"Anamnézis: dialízis, trauma, gyógyszer, thrombus"
+],
+"pearl": "Keskeny QRS-ű PEA mechanikus okra utal (vérvesztés, tamponád, ptx, PE); a széles QRS K⁺-ra vagy toxinra.",
+"steps": [
+{
+"h": "CPR",
+"d": [],
+"n": "100-120/perc, 5-6 cm, 30:2, vagy intubálás után 10 légzés/perc. Ritmus 2 percenként."
+},
+{
+"h": "Adrenalin azonnal",
+"d": [
+"Adrenalin · 1 mg iv. vagy io."
+],
+"n": "3-5 percenként. 20 ml átmosás."
+},
+{
+"h": "Hypovolaemia, hypoxia",
+"d": [
+"Balanszírozott krisztalloid · 1000 ml gyorsan iv., vagy vér",
+"Oxigén 100%"
+]
+},
+{
+"h": "Hyperkalaemia",
+"d": [
+"10%-os kalcium-klorid · 10 ml iv. bolus",
+"vagy 10%-os kalcium-glükonát · 30 ml iv. bolus",
+"Nátrium-bikarbonát · 50 mEq iv."
+],
+"n": "A kalcium és a bikarbonát között moss át. Majd gyors hatású inzulin 10 NE + glükóz 25 g iv."
+},
+{
+"h": "Feszülő ptx, tamponád",
+"d": [
+"Ujjas thoracostomia",
+"Pericardiocentesis"
+]
+},
+{
+"h": "Thrombosis, toxinok",
+"d": [
+"PE: altepláz · 50 mg iv. bolus"
+],
+"n": "15 perc múlva ismételhető; CPR 60-90 percig. Toxin: antidotum."
+}
+],
+"warn": [
+"Asystolia sokkolása",
+"Atropin: már nem ajánlott",
+"Rutinszerű bikarbonát vagy kalcium ok nélkül",
+"Korai leállás hypothermiában, túladagolásban vagy PE-ben"
+],
+"call": [
+"Nem kezelhető reverzibilis ok → azonnal szakorvos vagy ECMO",
+"Terhes ≥ 20 hét → uterus balra tolása, császármetszés 5 percen belül"
+],
+"out": [
+"Minden H és T hangosan ellenőrizve",
+"A leállásról a csapat közösen döntött",
+"Család tájékoztatva",
+"Időpontok dokumentálva"
+],
+"kw": [
+"asystolia",
+"PEA",
+"CPR",
+"reverzibilis okok",
+"reanimáció"
+],
+"ref": "AHA 2025, ERC 2025"
+},
+{
+"id": "036",
+"sp": "shock",
+"t": "A keringés visszatérése (ROSC) után",
+"s": "Van pulzus: az első óra védi az agyat",
+"sev": "max",
+"k": [
+[
+"MAP ≥ 65",
+"Hgmm, szisztolés > 90"
+],
+[
+"32-37,5 °C",
+"és nincs láz"
+],
+[
+"PaCO₂ 35-45",
+"Hgmm"
+]
+],
+"ask": [
+"12 elvezetéses EKG, ideálisan ≥ 8 perccel a ROSC után",
+"Vérgáz, K⁺, vércukor, laktát, troponin",
+"Echo és mellkasröntgen",
+"Koponya-CT, tisztázatlan oknál mellkastól a medencéig is",
+"EEG, ha comás"
+],
+"pearl": "Az első órákból nincs prognózis: várj legalább 72 órát a normothermia után, szedálás nélkül.",
+"steps": [
+{
+"h": "Légút és lélegeztetés",
+"d": [
+"Oxigén 100%, majd SpO₂ 94-98%"
+],
+"n": "Az AHA 2025 a 90-98%-ot is elfogadja. Légzésszám 10/perc, PaCO₂ szerint."
+},
+{
+"h": "Vérnyomás",
+"d": [
+"Noradrenalin · 0,05-0,1 mcg/kg/perc iv.",
+"Balanszírozott krisztalloid · 250-500 ml iv."
+],
+"n": "Noradrenalin 8 mg 250 ml 5%-os glükózban (32 mcg/ml)."
+},
+{
+"h": "Coronariaok",
+"d": [],
+"n": "ST-elevatio → azonnal angiográfia. Ha nincs és stabil: várhat."
+},
+{
+"h": "Comás: hőmérséklet-kontroll",
+"d": [
+"Cél 32-37,5 °C"
+],
+"n": "Állandó célérték ≥ 36 órán át. Kerüld a hideg sóoldat gyors infúzióját."
+},
+{
+"h": "Szedálj, figyeld a görcsrohamot",
+"d": [
+"Propofol · 5-50 mcg/kg/perc iv.",
+"Görcsroham: levetiracetám · 60 mg/kg iv. 15 perc alatt"
+],
+"n": "Levetiracetám max. 4500 mg, 100 ml-ben. Profilaxis nem kell."
+},
+{
+"h": "Arrhythmiás keringésmegállás",
+"d": [
+"Amiodaron · 1 mg/perc iv. 6 órán át"
+],
+"n": "Csak ha a VT/VF kiújul; majd 0,5 mg/perc."
+}
+],
+"warn": [
+"Hiperventiláció: agyi ischaemia",
+"FiO₂ 100%-on tartása órákig",
+"Kezeletlen láz",
+"A kezelés megvonása az első órákban"
+],
+"call": [
+"Minden eset → ITO",
+"ST-elevatio, sokk vagy visszatérő VT/VF → katéteres labor"
+],
+"out": [
+"Vércukor 70-180 mg/dl (4-10 mmol/l)",
+"Tubushelyzet és ETCO₂",
+"Folyamatos hőmérsékletmérés",
+"Fejvég 30°"
+],
+"kw": [
+"keringésmegállás után",
+"célzott hőmérséklet",
+"coma",
+"pulzus visszatérése"
+],
+"ref": "AHA 2025, ERC/ESICM 2025"
+},
+{
+"id": "037",
+"sp": "shock",
+"t": "Anafilaxia",
+"s": "Bőrtünet és légút, légzés vagy keringés érintettsége, vagy hypotonia",
+"sev": "max",
+"k": [
+[
+"0,5 mg im.",
+"adrenalin, comb külső oldala"
+],
+[
+"5-15 perc",
+"ismételd, ha nincs válasz"
+],
+[
+"Nincs bőrtünet",
+"akár 20%-ban"
+]
+],
+"ask": [
+"Klinikai diagnózis: vizsgálat nem kell",
+"SpO₂, vérnyomás, EKG-monitorozás",
+"Kiváltó: étel, gyógyszer, csípés, latex",
+"Triptáz 1-2 óra múlva (legfeljebb 4 óráig), ha elérhető"
+],
+"pearl": "A késői adrenalinba halnak bele, nem az adrenalinba.",
+"steps": [
+{
+"h": "Először adrenalin",
+"d": [
+"Adrenalin · 0,5 mg im., comb külső oldala"
+],
+"n": "0,5 ml az 1 mg/ml-esből. 5-15 percenként ismételd."
+},
+{
+"h": "Fektetés, kiváltó eltávolítása",
+"d": [
+"Oxigén · 10-15 l/perc"
+],
+"n": "Háton, emelt lábakkal; ülve, ha fullad; terhes a bal oldalán."
+},
+{
+"h": "Hypotoniás",
+"d": [
+"0,9%-os NaCl · 1000 ml gyorsan iv."
+],
+"n": "Ismétlés a válasz szerint."
+},
+{
+"h": "Bronchospasmus vagy stridor",
+"d": [
+"Szalbutamol porlasztva · 2,5-5 mg",
+"Stridor: adrenalin porlasztva · 5 mg"
+],
+"n": "Az im. adrenalin mellett."
+},
+{
+"h": "2 im. adag után nincs válasz",
+"d": [
+"Adrenalin · 0,05-0,1 mcg/kg/perc iv."
+],
+"n": "4 mg 250 ml 5%-os glükózban (16 mcg/ml): 70 kg = 13-26 ml/óra. Titráld. Béta-blokkoló mellett: glukagon 1-2 mg iv. 5 perc alatt, majd 5-15 mcg/perc."
+},
+{
+"h": "Csak utána",
+"d": [
+"Cetirizin · 10 mg po.",
+"Hidrokortizon · 200 mg iv."
+],
+"n": "Opcionális. A sokkot nem kezelik."
+}
+],
+"warn": [
+"Antihisztamin vagy szteroid adrenalin helyett",
+"1 mg adrenalin iv. bolusban, pulzus mellett",
+"A beteg hirtelen felállítása vagy felültetése: keringésmegállás",
+"Sc. vagy deltoideusba adott injekció: lassú felszívódás"
+],
+"call": [
+"> 2 adag adrenalin, stridor vagy tartós hypotonia → ITO, infúzió, légút"
+],
+"out": [
+"Megfigyelés ≥ 6 óra, ≥ 12 óra, ha súlyos vagy > 2 adag",
+"Adrenalin-autoinjektor felírva",
+"Kiváltó dokumentálva",
+"Allergológiai beutaló"
+],
+"kw": [
+"allergiás reakció",
+"urticaria",
+"angiooedema",
+"méhcsípés",
+"hypotonia"
+],
+"ref": "WAO 2020, Resuscitation Council UK 2021, ERC 2025"
+},
+{
+"id": "038",
+"sp": "shock",
+"t": "Tisztázatlan sokk",
+"s": "Hypotonia vagy hypoperfusio, ismeretlen ok",
+"sev": "max",
+"k": [
+[
+"MAP ≥ 65",
+"Hgmm, első cél"
+],
+[
+"Laktát > 2",
+"mmol/l, vagy hideg bőr"
+],
+[
+"4 típus",
+"üres, pumpa, elzáródás, szivárgás"
+]
+],
+"ask": [
+"Ultrahang: szív, VCI, tüdő, has, aorta",
+"12 elvezetéses EKG",
+"Vérgáz, laktát, K⁺, vércukor, vérkép, kreatinin, troponin, véralvadás",
+"Terhességi teszt, keresztpróba, tenyésztések"
+],
+"pearl": "A sokkindex (frekvencia ÷ szisztolés) ≥ 0,9 már normálisnak tűnő vérnyomásnál is jelzi a sokkot.",
+"steps": [
+{
+"h": "Oxigén, 2 vastag véna, monitor",
+"d": [
+"Balanszírozott krisztalloid · 250-500 ml iv. 10-15 perc alatt"
+],
+"n": "Minden bolus után értékeld újra. Nedves tüdőnél ne."
+},
+{
+"h": "MAP < 65: ne várj",
+"d": [
+"Noradrenalin · 0,05-0,1 mcg/kg/perc iv."
+],
+"n": "8 mg 250 ml 5%-os glükózban (32 mcg/ml). Kezdésnek jó perifériás véna is megfelel."
+},
+{
+"h": "Üres szív, összeesett VCI",
+"d": [],
+"n": "Vérvesztés vagy exsiccosis: vér vagy folyadék; keress méhen kívüli terhességet, aneurysmát, GI-vérzést."
+},
+{
+"h": "Rossz kontraktilitás, B-vonalak",
+"d": [
+"Dobutamin · 2,5-5 mcg/kg/perc iv."
+],
+"n": "Kardiogén: EKG, katéteres labor."
+},
+{
+"h": "Telt VCI, tiszta tüdő",
+"d": [],
+"n": "Obstruktív: feszülő ptx → dekomprimálj; tamponád → drenálj; PE → lizálj."
+},
+{
+"h": "Meleg, hyperdynam",
+"d": [
+"Adrenalin · 0,5 mg im. anafilaxiában",
+"Piperacillin-tazobaktám · 4,5 g iv. sepsisben"
+],
+"n": "Mellékvesekrízis is lehet: hidrokortizon 100 mg iv."
+}
+],
+"warn": [
+"Liternyi folyadék, mielőtt ránéznél a szívre",
+"Instabil beteg CT-re küldése terv nélkül",
+"Megfeledkezni a terhességről, GI-vérzésről és mellékvesekrízisről",
+"Normális vérnyomás hypertoniás vagy béta-blokkolót szedő betegnél"
+],
+"call": [
+"Vazopresszor kell vagy laktát ≥ 4 → ITO",
+"Vérzés, tamponád vagy STEMI → sebészet vagy katéteres labor"
+],
+"out": [
+"Sokk típusa leírva",
+"Laktát 2 óra múlva",
+"Vizelet ≥ 0,5 ml/kg/óra",
+"Kapilláris újratelődés ≤ 3 mp"
+],
+"kw": [
+"hypotonia",
+"RUSH",
+"laktát",
+"hypoperfusio",
+"hideg végtagok"
+],
+"ref": "ESICM 2025 Shock and Hemodynamic Monitoring, SSC 2026"
+},
+{
+"id": "039",
+"sp": "shock",
+"t": "Szeptikus sokk: vazopresszorok",
+"s": "Sepsis, MAP < 65 a kezdeti folyadék ellenére",
+"sev": "max",
+"k": [
+[
+"MAP 65",
+"60-65, ha ≥ 65 éves"
+],
+[
+"30 ml/kg",
+"krisztalloid az első 3 órában"
+],
+[
+"0,03 NE/perc",
+"vazopresszin, fix adag"
+]
+],
+"ask": [
+"Laktát most és 2 óra múlva",
+"Hemokultúra antibiotikum előtt, ha nem késleltet",
+"Kreatinin, bilirubin, thrombocyta, véralvadás",
+"Echo: BK-funkció, VCI",
+"A góc képalkotása"
+],
+"pearl": "Indíts most noradrenalint perifériás vénán: a centrális vénára várás szerveket veszít.",
+"steps": [
+{
+"h": "Antibiotikum 1 órán belül, folyadék fut",
+"d": [
+"Balanszírozott krisztalloid · 30 ml/kg iv."
+],
+"n": "500 ml-es bolusokban, minden alkalommal újraértékelve."
+},
+{
+"h": "Elsőként",
+"d": [
+"Noradrenalin · 0,05-0,1 mcg/kg/perc iv."
+],
+"n": "8 mg 250 ml 5%-os glükózban (32 mcg/ml): 70 kg = 7-13 ml/óra. 2-5 percenként emeld."
+},
+{
+"h": "Noradrenalin ≥ 0,25 mcg/kg/perc: add mellé",
+"d": [
+"Vazopresszin · 0,03 NE/perc iv."
+],
+"n": "20 NE 100 ml 0,9%-os NaCl-ban (0,2 NE/ml): 9 ml/óra. Ne titráld."
+},
+{
+"h": "Ugyanez a küszöb ≥ 4 órán át: szteroid",
+"d": [
+"Hidrokortizon · 50 mg iv. 6 óránként"
+]
+},
+{
+"h": "MAP még mindig < 65",
+"d": [
+"Adrenalin · 0,05-0,5 mcg/kg/perc iv."
+],
+"n": "4 mg 250 ml 5%-os glükózban (16 mcg/ml): 70 kg 13 ml/órától. Emeli a laktátot."
+},
+{
+"h": "Rossz BK-funkció, hideg bőr",
+"d": [
+"Dobutamin · 2,5-10 mcg/kg/perc iv."
+],
+"n": "250 mg 250 ml 5%-os glükózban (1 mg/ml). Vagy csak adrenalin."
+}
+],
+"warn": [
+"Dopamin: több arrhythmia",
+"Folyadék folytatása a válasz ellenőrzése nélkül",
+"Vazopresszor a góc drenálása nélkül",
+"Perifériás véna a kézfejen: extravasatio"
+],
+"call": [
+"Minden eset → ITO",
+"Tályog, elzáródás vagy necrosis → gócszanálás mielőbb"
+],
+"out": [
+"Kanül helye óránként ellenőrizve",
+"Kapilláris újratelődés ≤ 3 mp",
+"Vizelet ≥ 0,5 ml/kg/óra",
+"Artériás és centrális kanül, amint lehet"
+],
+"kw": [
+"sepsis",
+"noradrenalin",
+"vazopresszin",
+"hypotonia",
+"laktát"
+],
+"ref": "SSC 2026, SSC 2021"
+},
+{
+"id": "040",
+"sp": "shock",
+"t": "Kardiogén sokk",
+"s": "Szisztolés < 90 pumpaelégtelenséggel és hypoperfusióval",
+"sev": "max",
+"k": [
+[
+"Szisztolés < 90",
+"30 percig, vagy vazopresszor"
+],
+[
+"Katéteres labor",
+"infarctusban azonnal"
+],
+[
+"MAP ≥ 65",
+"Hgmm a cél"
+]
+],
+"ask": [
+"12 elvezetéses EKG: STEMI?",
+"Echo: BK, JK, billentyűk, tamponád, septumruptura",
+"Laktát, vérgáz, troponin, kreatinin, K⁺",
+"Mellkasröntgen vagy tüdőultrahang"
+],
+"pearl": "Tipikusan hideg és nedves, de háromból egynek tiszta a tüdeje: nézd a bőrt és a laktátot.",
+"steps": [
+{
+"h": "Infarctus: reperfúzió",
+"d": [
+"Aszpirin · 162-325 mg szétrágva",
+"Heparin · 70-100 NE/kg iv."
+],
+"n": "A culprit artéria sürgős PCI-je, bármekkora a késés."
+},
+{
+"h": "Nincs pangás",
+"d": [
+"0,9%-os NaCl · 250 ml iv. 10-15 perc alatt"
+],
+"n": "Csak egyszer, majd értékeld újra."
+},
+{
+"h": "MAP < 65",
+"d": [
+"Noradrenalin · 0,05-0,1 mcg/kg/perc iv."
+],
+"n": "8 mg 250 ml 5%-os glükózban (32 mcg/ml)."
+},
+{
+"h": "Alacsony perctérfogat marad",
+"d": [
+"Dobutamin · 2,5 mcg/kg/perc iv.",
+"vagy Milrinon · 0,125-0,5 mcg/kg/perc iv."
+],
+"n": "Dobutamin 250 mg 250 ml-ben (1 mg/ml), 20-ig. Milrinon 20 mg 100 ml-ben (0,2 mg/ml), bolus nélkül; veseelégtelenségben csökkentsd."
+},
+{
+"h": "Pangásos, ha már perfundált",
+"d": [
+"Furoszemid · 40-80 mg iv."
+],
+"n": "NIV, ha éber; intubálj, ha kimerült."
+},
+{
+"h": "Ritmus",
+"d": [
+"Szinkronizált cardioversio vagy ingerlés"
+],
+"n": "Ha gyors PF, VT vagy blokk okozza a sokkot."
+}
+],
+"warn": [
+"Béta-blokkoló vagy kalciumcsatorna-blokkoló sokkban",
+"Dobutamin önmagában szisztolés < 80 mellett",
+"Elnézett tamponád, akut billentyűelégtelenség vagy septumruptura",
+"Indukció teljes adag propofollal"
+],
+"call": [
+"Minden eset → ITO, katéteres labor, sokkcsapat",
+"Emelkedő laktát vagy második szer kell → korán mechanikus keringéstámogató centrum"
+],
+"out": [
+"Laktát 2 óránként",
+"Óradiuresis",
+"Echo megismételve",
+"Végtagperfúzió"
+],
+"kw": [
+"pumpaelégtelenség",
+"infarctus",
+"alacsony perctérfogat",
+"hideg és nedves",
+"inotropok"
+],
+"ref": "ACC/AHA 2025 ACS, ESC 2021 Heart Failure"
+},
+{
+"id": "041",
+"sp": "shock",
+"t": "Vérzéses sokk és masszív transzfúzió",
+"s": "Vérzés hypotoniával vagy sokkindex ≥ 1",
+"sev": "max",
+"k": [
+[
+"1:1:1",
+"plazma, thrombocyta, vörösvérsejt"
+],
+[
+"< 3 óra",
+"tranexámsav a sérüléstől"
+],
+[
+"Sziszt. 80-90",
+"vérzéscsillapításig, ha nincs koponyasérülés"
+]
+],
+"ask": [
+"Keresztpróba, vérkép, INR, fibrinogén, TEG vagy ROTEM",
+"Vérgáz, laktát, ionizált kalcium, K⁺",
+"FAST, mellkas- és medenceröntgen",
+"Terhességi teszt",
+"Antikoaguláns vagy thrombocytagátló?"
+],
+"pearl": "Az első hemoglobin normális lehet: a laktátnak és a sokkindexnek higgy.",
+"steps": [
+{
+"h": "Állítsd el a vérzést",
+"d": [
+"Direkt nyomás, tourniquet, medenceöv"
+],
+"n": "Majd műtét, endoszkópia vagy embolisatio."
+},
+{
+"h": "Aktiváld a masszív transzfúziót",
+"d": [
+"O-s vörösvérsejt · 2-4 egység iv.",
+"Plazma és thrombocyta · 1:1:1"
+],
+"n": "O-negatív fogamzóképes nőnek. Használj melegítőt. Minimális krisztalloid."
+},
+{
+"h": "Trauma vagy postpartum < 3 óra",
+"d": [
+"Tranexámsav · 1 g iv. 10 perc alatt"
+],
+"n": "100 ml fiz. sóban. Trauma: majd 1 g 8 óra alatt. GI-vérzésben ne."
+},
+{
+"h": "Kalcium minden 4 egységhez",
+"d": [
+"10%-os kalcium-glükonát · 30 ml iv.",
+"vagy 10%-os kalcium-klorid · 10 ml iv."
+],
+"n": "5-10 perc alatt. Ionizált Ca²⁺ ≥ 1,1 mmol/l."
+},
+{
+"h": "Fibrinogén < 150 mg/dl (1,5 g/l)",
+"d": [
+"Fibrinogén-koncentrátum · 3-4 g iv.",
+"vagy Krioprecipitátum · 10 egység iv."
+],
+"n": "Postpartum: < 200 mg/dl."
+},
+{
+"h": "Antikoaguláns mellett",
+"d": [
+"Warfarin: 4F-PCC · 25-50 NE/kg + K-vitamin · 10 mg iv."
+],
+"n": "Nincs PCC: plazma 15 ml/kg. DOAC: antidotum vagy PCC 50 NE/kg."
+}
+],
+"warn": [
+"Liternyi sóoldat: dilúció, acidosis, hypothermia",
+"Permisszív hypotonia koponyasérülésnél: tartsd a szisztolést ≥ 110-en",
+"CT instabil beteggel",
+"Megfeledkezni a kalciumról"
+],
+"call": [
+"Aktiváláskor → sebész, vérbank, ITO, intervenciós radiológia"
+],
+"out": [
+"Testhőmérséklet > 36 °C",
+"Hemoglobin 7-9 g/dl, thrombocyta > 50.000",
+"Ca²⁺ és K⁺ 30-60 percenként",
+"Laktát csökken"
+],
+"kw": [
+"vérzés",
+"trauma",
+"transzfúzió",
+"tranexámsav",
+"sokkindex"
+],
+"ref": "European Trauma Bleeding Guideline 2023, ATLS 10th edition, WHO 2017 PPH"
+},
+{
+"id": "042",
+"sp": "shock",
+"t": "Hypovolaemiás sokk, nem vérzéses",
+"s": "Hányás, hasmenés, égés, polyuria, harmadik tér",
+"sev": "high",
+"k": [
+[
+"500-1000 ml",
+"első bolus"
+],
+[
+"≥ 0,5 ml/kg/óra",
+"vizeletcél"
+],
+[
+"100 ml/kg",
+"súlyos exsiccosis, első 3 óra"
+]
+],
+"ask": [
+"Elektrolitok, kreatinin, karbamid, vércukor, keton",
+"Vérgáz, laktát",
+"Vérkép: magas hematokrit",
+"EKG: K⁺-eltérések",
+"Ultrahang: összeesett VCI, nincs szabad folyadék"
+],
+"pearl": "Exsiccosisnak látszó kép hasi fájdalommal lehet pancreatitis, elzáródás vagy ketoacidosis: keresd az okot.",
+"steps": [
+{
+"h": "Két vastag véna",
+"d": [
+"Balanszírozott krisztalloid · 500-1000 ml iv. 15-30 perc alatt"
+],
+"n": "Ismételd, míg a pulzus, a vérnyomás és a kapilláris újratelődés rendeződik. Idős, szív- vagy veseelégtelen: 250 ml-enként."
+},
+{
+"h": "Koleraszerű hasmenés sokkal",
+"d": [
+"Ringer-laktát · 30 ml/kg iv. 30 perc alatt",
+"majd 70 ml/kg 2,5 óra alatt"
+],
+"n": "Kezdj orális rehidrálást, amint a beteg iszik."
+},
+{
+"h": "Kálium, ha van vizelet",
+"d": [
+"Kálium-klorid · 10 mEq/óra iv."
+],
+"n": "20 mEq 500 ml-ben. Bolusban soha."
+},
+{
+"h": "Állítsd meg a veszteséget",
+"d": [
+"Ondanszetron · 4 mg iv. 2-5 perc alatt"
+],
+"n": "Nézd meg a QTc-t. Ketoacidosisban inzulin."
+},
+{
+"h": "MAP < 65 30 ml/kg ellenére",
+"d": [
+"Noradrenalin · 0,05-0,1 mcg/kg/perc iv."
+],
+"n": "8 mg 250 ml 5%-os glükózban. Gondold újra: sepsis, vérzés, mellékvesekrízis (hidrokortizon 100 mg iv.)."
+}
+],
+"warn": [
+"5%-os glükóz reszuszcitációra: nem marad az érpályában",
+"Na⁺-korrekció gyorsabban, mint 8-10 mEq/l 24 óra alatt",
+"Kálium vizelet vagy K⁺-eredmény előtt",
+"Gastroenteritist feltételezni hasi fájdalmas idős betegnél"
+],
+"call": [
+"Sokk 30 ml/kg után, K⁺ < 2,5 vagy > 6 mEq/l, vagy anuria → ITO"
+],
+"out": [
+"Orthostaticus vérnyomás normális",
+"Van vizelet",
+"Elektrolitok megismételve 4-6 óra múlva",
+"A po. folyadékot tolerálja"
+],
+"kw": [
+"kiszáradás",
+"hasmenés",
+"hányás",
+"száraz nyálkahártya",
+"kolera"
+],
+"ref": "WHO Treatment of Diarrhoea 2005, ESICM 2025 Shock"
+},
+{
+"id": "043",
+"sp": "shock",
+"t": "Gyors szekvenciájú intubálás",
+"s": "Sürgősségi légút telt gyomorral",
+"sev": "max",
+"k": [
+[
+"3-5 perc",
+"preoxigenizáció"
+],
+[
+"1,2 mg/kg",
+"rokurónium"
+],
+[
+"2 kísérlet",
+"majd supraglotticus vagy nyak"
+]
+],
+"ask": [
+"Nehéz légút? LEMON, nyak megjelölve",
+"Vérnyomás: indukció előtt reszuszcitálj",
+"K⁺, dialízis, égés, bénulás: szukcinilkolin tilos",
+"Szívó, bougie, két laryngoscop, kapnográf"
+],
+"pearl": "Vazopresszor készen az altató előtt. Sokk: fél adag altató, teljes adag relaxáns.",
+"steps": [
+{
+"h": "Preoxigenizálj, fejvég 20-30°",
+"d": [
+"Rezervoáros maszk maximális áramláson + orrszonda 15 l/perc"
+],
+"n": "SpO₂ < 93%: NIV vagy ballonmaszk PEEP-pel."
+},
+{
+"h": "Alacsony vagy határérték vérnyomás",
+"d": [
+"Noradrenalin · 0,05-0,1 mcg/kg/perc iv.",
+"vagy Fenilefrin · 100 mcg iv."
+],
+"n": "Fenilefrin 100 mcg/ml, 2-5 percenként."
+},
+{
+"h": "Altató: egyet válassz",
+"d": [
+"Ketamin · 1-2 mg/kg iv.",
+"vagy Etomidát · 0,3 mg/kg iv.",
+"vagy Propofol · 1,5-2 mg/kg iv."
+],
+"n": "Sokk: ketamin 0,5-1 vagy etomidát 0,15 mg/kg; propofol tilos."
+},
+{
+"h": "Közvetlenül utána: relaxáns",
+"d": [
+"Rokurónium · 1,2 mg/kg iv.",
+"vagy Szukcinilkolin · 1-1,5 mg/kg iv."
+],
+"n": "Várj 60 mp-et. Sokk: rokurónium 1,2-1,6 mg/kg."
+},
+{
+"h": "Intubálj, igazold",
+"d": [],
+"n": "Hullámformás kapnográfia. Mélység nőknél 21 cm, férfiaknál 23 cm."
+},
+{
+"h": "Sikertelen",
+"d": [
+"Supraglotticus eszköz, majd szikés cricothyrotomia"
+],
+"n": "Ha az oxigenizáció nem tartható fenn."
+}
+],
+"warn": [
+"Szukcinilkolin hyperkalaemiában, myopathiában, malignus hyperthermiában, vagy > 24-72 órás égés, crush, denerváció esetén",
+"Nincs hullám = nincs a tracheában",
+"Harmadik és negyedik kísérlet ugyanattól az orvostól",
+"Éber, de relaxált: a rokurónium tovább hat, mint a ketamin"
+],
+"call": [
+"Várhatóan nehéz légút → aneszteziológus az első gyógyszer előtt",
+"Nem oxigenizálható → cricothyrotomia, ne várj"
+],
+"out": [
+"Kapnográfiás hullám",
+"Vérnyomás 2 percenként",
+"Szedálás elkezdve 10 percen belül",
+"Röntgen: tubus és tüdő"
+],
+"kw": [
+"RSI",
+"légút",
+"intubálás",
+"ketamin",
+"rokurónium"
+],
+"ref": "SCCM 2023 RSI, DAS 2015"
+},
+{
+"id": "044",
+"sp": "shock",
+"t": "Szedálás és gépbeállítás intubálás után",
+"s": "A tubus bent van: a következő 30 perc",
+"sev": "high",
+"k": [
+[
+"6-8 ml/kg",
+"ideális testsúly"
+],
+[
+"≤ 30 H₂Ocm",
+"platónyomás"
+],
+[
+"Előbb fájdalom",
+"aztán szedálás"
+]
+],
+"ask": [
+"Folyamatos hullámformás kapnográfia",
+"Vérgáz 20-30 perc múlva",
+"Mellkasröntgen: tubusvég 3-5 cm-rel a carina felett",
+"Platónyomás, auto-PEEP",
+"Mandzsetta 20-30 H₂Ocm"
+],
+"pearl": "Ideális testsúly (kg) = 50 (férfi) vagy 45,5 (nő) + 0,91 × (magasság cm-ben - 152,4).",
+"steps": [
+{
+"h": "Előbb fájdalomcsillapítás",
+"d": [
+"Fentanil · 50-100 mcg iv., majd 25-200 mcg/óra"
+],
+"n": "1000 mcg 100 ml 0,9%-os NaCl-ban (10 mcg/ml): 2,5-20 ml/óra."
+},
+{
+"h": "Szedálás, stabil vérnyomás",
+"d": [
+"Propofol · 5-50 mcg/kg/perc iv."
+],
+"n": "10 mg/ml, felhasználásra kész. 0,3-3 mg/kg/óra."
+},
+{
+"h": "Hypotonia",
+"d": [
+"Ketamin · 0,5-1 mg/kg/óra iv.",
+"vagy Midazolám · 1-2 mg iv., majd 0,02-0,1 mg/kg/óra"
+],
+"n": "Ketamin 500 mg 250 ml-ben (2 mg/ml). Midazolám 50 mg 50 ml-ben (1 mg/ml)."
+},
+{
+"h": "Alapbeállítás",
+"d": [],
+"n": "VT 6-8 ml/kg, légzésszám 14-18, PEEP 5, FiO₂ 1,0, majd csökkentsd SpO₂ 92-96%-ig."
+},
+{
+"h": "Asthma vagy COPD",
+"d": [],
+"n": "Légzésszám 6-10, hosszú kilégzés, PEEP 0-5."
+},
+{
+"h": "Metabolikus acidosis",
+"d": [],
+"n": "Légzésszám 24-30: igazítsd a korábbi ventilációhoz. ARDS: VT 6 ml/kg, magasabb PEEP."
+}
+],
+"warn": [
+"Relaxált szedálás nélkül",
+"Légzési térfogat az aktuális testsúlyra obesitasban",
+"Normális légzésszám súlyos acidosisban: keringésmegállás",
+"Hirtelen deszaturáció: DOPE = elmozdult, elzáródott, pneumothorax, készülék"
+],
+"call": [
+"Minden eset → ITO",
+"Plató > 30 vagy PaO₂/FiO₂ < 150 → intenzíves, hasra fordítás"
+],
+"out": [
+"RASS-cél felírva",
+"Fejvég 30°, gyomorszonda",
+"Tubusmélység dokumentálva",
+"Vérgáz megismételve"
+],
+"kw": [
+"gépi lélegeztetés",
+"lélegeztetőgép",
+"szedálás",
+"propofol",
+"fentanil"
+],
+"ref": "SCCM PADIS 2018, ATS/ESICM/SCCM 2017 ARDS"
+},
+{
+"id": "045",
+"sp": "shock",
+"t": "Procedurális szedálás",
+"s": "Fájdalmas beavatkozás az SBO-n, saját légzéssel",
+"sev": "mod",
+"k": [
+[
+"2 ember",
+"beavatkozó + szedálást figyelő"
+],
+[
+"Kapnográfia",
+"elsőként jelzi az apnoét"
+],
+[
+"Fél adag",
+"idős vagy esendő betegnek"
+]
+],
+"ask": [
+"Légút, allergia, utolsó étkezés, korábbi altatás",
+"ASA-osztály, szív- és tüdőbetegség, alvási apnoe",
+"Beleegyezés",
+"Ballonmaszk, szívó, antidotumok kéznél"
+],
+"pearl": "Sürgős beavatkozást ne halassz az éhgyomor miatt: mérlegeld az aspiratio veszélyét.",
+"steps": [
+{
+"h": "Előkészítés",
+"d": [
+"Oxigén · 2-4 l/perc orrszondán"
+],
+"n": "EKG, SpO₂, ETCO₂, vérnyomás 5 percenként."
+},
+{
+"h": "Fájdalmas: törés, ficam",
+"d": [
+"Ketamin · 1 mg/kg iv. 1-2 perc alatt"
+],
+"n": "0,5 mg/kg ismétlés 5-10 perc múlva. Im.: 4 mg/kg. Hányás: ondanszetron 4 mg iv."
+},
+{
+"h": "Rövid, izomlazítással",
+"d": [
+"Fentanil · 0,5-1 mcg/kg lassan iv.",
+"majd Propofol · 0,5-1 mg/kg iv."
+],
+"n": "Propofol 0,5 mg/kg 3 percenként szükség szerint."
+},
+{
+"h": "Cardioversio",
+"d": [
+"Etomidát · 0,1-0,15 mg/kg iv.",
+"vagy Midazolám · 1-2 mg iv."
+],
+"n": "Midazolám: 2-3 percenként, szokásos max. 5 mg; teljes hatás 3-5 perc múlva."
+},
+{
+"h": "Apnoe",
+"d": [
+"Naloxon · 0,1 mg iv. 2-3 percenként",
+"Flumazenil · 0,2 mg iv. 15 mp alatt"
+],
+"n": "Előbb állkapocs-kiemelés, ingerlés, ballonmaszk. Flumazenil 1 percenként, max. 1 mg; tartós benzodiazepin-szedőnek ne."
+}
+],
+"warn": [
+"A beavatkozó figyeli a szedálást is",
+"Adagok halmozása az első csúcshatása előtt",
+"Propofol hypotoniában",
+"Otthagyni, amikor megszűnt a fájdalom: az apnoe a beavatkozás után jön"
+],
+"call": [
+"ASA ≥ III, nehéz légút vagy súlyos alvási apnoe → aneszteziológia",
+"CPAP-ra és állkapocs-kiemelésre nem oldódó laryngospasmus → azonnal légúti segítség"
+],
+"out": [
+"Éber, beszéd és vitális paraméterek a kiindulási szinten",
+"SpO₂ levegőn a korábbi szinten",
+"Biztonságosan jár, kísérővel",
+"24 óráig nem vezethet"
+],
+"kw": [
+"éber szedálás",
+"repozíció",
+"cardioversio",
+"ketamin",
+"propofol"
+],
+"ref": "ACEP 2018 Unscheduled Procedural Sedation, ASA 2018"
+},
+{
+"id": "046",
+"sp": "shock",
+"t": "Angiooedema urticaria nélkül",
+"s": "Ajak-, nyelv- vagy gégeduzzanat, viszketés és csalánkiütés nélkül",
+"sev": "max",
+"k": [
+[
+"Nincs csalánkiütés",
+"gondolj bradikininre"
+],
+[
+"ACE-gátló",
+"leggyakoribb gyógyszeres ok"
+],
+[
+"30 mg sc.",
+"ikatibant herediter rohamban"
+]
+],
+"ask": [
+"ACE-gátló, szakubitril, gliptin, altepláz?",
+"Családi anamnézis, korábbi rohamok, hasi fájdalom",
+"Hang, nyáladzás, stridor, nyelv: flexibilis laryngoscopia",
+"C4 (herediterben alacsony); kétség esetén triptáz"
+],
+"pearl": "Ha nem reagál adrenalinra, antihisztaminra és szteroidra, az önmagában bradikininre utal.",
+"steps": [
+{
+"h": "Előbb a légút",
+"d": [],
+"n": "Hangváltozás, nyáladzás vagy stridor: éber fiberoszkópos intubálás, cricothyrotomiára előkészített nyakkal."
+},
+{
+"h": "Anafilaxia nem zárható ki",
+"d": [
+"Adrenalin · 0,5 mg im. combba"
+],
+"n": "0,5 ml az 1 mg/ml-esből. Kétség esetén soha ne tartsd vissza."
+},
+{
+"h": "Herediter: egyet válassz",
+"d": [
+"C1-inhibitor-koncentrátum · 20 NE/kg lassan iv.",
+"vagy Ikatibant · 30 mg sc. hasba"
+],
+"n": "Ikatibant: 6 óránként ismételhető, max. 3 adag/24 óra. Terhesség: C1-inhibitor."
+},
+{
+"h": "Egyik sem elérhető",
+"d": [
+"Friss fagyasztott plazma · 2 egység iv."
+],
+"n": "Kb. 10-15 ml/kg. Ritkán ronthatja a duzzanatot: légút előkészítve."
+},
+{
+"h": "ACE-gátló",
+"d": [
+"Hagyd el egy életre"
+],
+"n": "Szupportív. Az ikatibant haszna nem egyértelmű. Gyenge evidencia: tranexámsav 1 g iv. 10 perc alatt."
+}
+],
+"warn": [
+"Bízni az antihisztaminban és a szteroidban: itt nem hatnak",
+"Hazaadás nyelv- vagy gégeduzzanattal",
+"Váltás másik ACE-gátlóra vagy szakubitril-valzartánra",
+"Ismételt vak intubálási kísérletek"
+],
+"call": [
+"Nyelv, szájfenék vagy gége → aneszteziológia, fül-orr-gégészet, ITO",
+"Herediter → allergológia vagy immunológia"
+],
+"out": [
+"Megfigyelés egyértelmű visszafejlődésig, ≥ 6-12 óra",
+"ACE-gátló allergiaként dokumentálva",
+"C4 elküldve",
+"Laryngoscopia megismételve, ha változik a hang"
+],
+"kw": [
+"nyelvduzzanat",
+"ajakduzzanat",
+"bradikinin",
+"herediter angiooedema",
+"enalapril"
+],
+"ref": "WAO/EAACI 2021 Hereditary Angioedema"
+}
+]

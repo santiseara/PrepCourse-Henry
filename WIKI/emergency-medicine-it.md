@@ -2,6 +2,8 @@
 
 > Clon italiano de la oferta de guardia (copia de la tienda PL): tienda `medicina-d-urgenza-zero-dubbi` con landing IT, 8 ebooks regenerados por la IA de Impul, embudo 4 UP + 4 DS al 50 % y 10 ads EM01-EM10 con voz Orus en italiano. Palabra clave: **MEDICINA IT**.
 
+> **Entregable desde el 30/12/2026:** app de las 180 tarjetas y bonos en PDF nuevos, ver [[emergency-app-tarjetas]].
+
 ## Ideas clave
 - **Pedido (19/12/2026):** «el mismo procedimiento que utilizamos para polaco… en italiano»: ads, página, pospagos y tienda en Impultienda.
 - **Precio:** 97 € → **19,90 €** en ads y landing. En Impul, en dólares convertidos: principal **US$ 21,28** (tachado 103,71), con EUR/USD 1,0692 del 19/12. Bonos tachados 15,93 / 10,59 / 8,45. UP 59,90 / 39,90 / 20,90 / 59,90 (tachados ×2), DS al 50 %.

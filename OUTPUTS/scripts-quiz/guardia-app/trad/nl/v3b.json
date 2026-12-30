@@ -1,0 +1,1443 @@
+[
+{
+"id": "125",
+"sp": "toxi",
+"t": "De patiënt met een intoxicatie: eerste stappen",
+"s": "Onbekende of gemengde overdosis",
+"sev": "high",
+"k": [
+[
+"QRS > 100 ms",
+"natriumkanaal: bicarbonaat"
+],
+[
+"QTc > 500 ms",
+"risico op torsade: magnesium"
+],
+[
+"1 uur",
+"venster voor kool"
+]
+],
+"ask": [
+"Wat, hoeveel, wanneer",
+"Nu ECG, herhalen na 2-4 uur: QRS, QTc, en R in aVR boven 3 mm",
+"Glucose, temperatuur, pupillen, huid, clonus",
+"Paracetamolspiegel, bloedgas, osmolaliteit, elektrolyten"
+],
+"pearl": "Het ECG vindt het gevaarlijke psychofarmacon eerder dan het lab.",
+"steps": [
+{
+"h": "ABC en wat omkeerbaar is",
+"d": [
+"Naloxon · 0,04-0,4 mg i.v.",
+"Glucose · 25 g i.v."
+],
+"n": "Naloxon bij trage ademhaling. Glucose indien onder 60 mg/dL (3,3 mmol/L)."
+},
+{
+"h": "QRS boven 100 ms of R in aVR boven 3 mm",
+"d": [
+"Natriumbicarbonaat 8,4% · 1-2 mEq/kg i.v."
+],
+"n": "Inspuiten in 1-5 min. Herhalen tot het versmalt. Streef-pH 7,45-7,55."
+},
+{
+"h": "QTc boven 500 ms",
+"d": [
+"Magnesiumsulfaat · 2 g i.v."
+],
+"n": "In 100 ml in 10-15 min, sneller bij torsade. Kalium 4,5-5 mEq/L. Stop QT-verlengende middelen."
+},
+{
+"h": "Insult of agitatie",
+"d": [
+"Diazepam · 5-10 mg i.v."
+],
+"n": "In 2-5 min, herhalen na 5-10 min."
+},
+{
+"h": "Binnen 1 uur, wakker en luchtweg veilig",
+"d": [
+"Geactiveerde kool · 50 g oraal"
+],
+"n": "Niet bij alcoholen, metalen, lithium, bijtende stoffen of koolwaterstoffen."
+}
+],
+"warn": [
+"Kool of maagspoeling bij een slaperige patiënt",
+"Fenytoïne bij insulten door intoxicatie",
+"Ontslag zonder paracetamolspiegel",
+"Flumazenil bij een gemengde overdosis"
+],
+"call": [
+"Breed QRS, QTc boven 500 ms, insult, coma of hypotensie → IC",
+"Bij twijfel → NVIC"
+],
+"out": [
+"Tweede ECG gemaakt",
+"≥ 6 uur observeren, 24 uur bij middelen met verlengde afgifte",
+"Paracetamoluitslag gezien",
+"Suïciderisico beoordeeld"
+],
+"kw": [
+"intoxicatie",
+"overdosis",
+"pillen",
+"inname",
+"psychofarmaca",
+"toxidroom"
+],
+"ref": "AHA toxicology focused update 2023, AACT/EAPCCT charcoal 2005"
+},
+{
+"id": "126",
+"sp": "toxi",
+"t": "Paracetamoloverdosis",
+"s": "≥ 10 g of ≥ 200 mg/kg ineens, of herhaalde hoge doses",
+"sev": "high",
+"k": [
+[
+"150 mcg/ml",
+"op 4 uur: behandelen"
+],
+[
+"8 uur",
+"antidotum bijna 100% effectief"
+],
+[
+"300 mg/kg",
+"totaal acetylcysteïne i.v."
+]
+],
+"ask": [
+"Tijd, dosis, verlengde afgifte?",
+"Spiegel na ≥ 4 uur, niet eerder",
+"ALAT, INR, creatinine, bloedgas, lactaat",
+"Herhaalde inname of onbekende tijd: geen nomogram"
+],
+"pearl": "Goed op dag 1. De lever faalt op dag 3.",
+"steps": [
+{
+"h": "Binnen 4 uur, wakker",
+"d": [
+"Geactiveerde kool · 50 g oraal"
+],
+"n": "Later bij massale inname of verlengde afgifte."
+},
+{
+"h": "Acetylcysteïne: zak 1",
+"d": [
+"Acetylcysteïne · 150 mg/kg i.v."
+],
+"n": "In 200 ml glucose 5% in 60 min. Alle zakken: maximumgewicht 100 kg (VK 110 kg)."
+},
+{
+"h": "Zak 2",
+"d": [
+"Acetylcysteïne · 50 mg/kg i.v."
+],
+"n": "In 500 ml glucose 5% in 4 uur."
+},
+{
+"h": "Zak 3",
+"d": [
+"Acetylcysteïne · 100 mg/kg i.v."
+],
+"n": "In 1000 ml glucose 5% in 16 uur. Herhalen tot aan de stopcriteria is voldaan."
+},
+{
+"h": "Wanneer starten zonder te wachten",
+"d": [],
+"n": "Na 8 uur, afwijkend ALAT, onbekende tijd met spiegel boven 20 mcg/ml, of geen spiegel binnen 8 uur."
+}
+],
+"warn": [
+"Stoppen na 21 uur zonder spiegel, ALAT en INR",
+"Definitief stoppen na flushing: pauzeren, antihistaminicum, langzamer herstarten",
+"mg en ml verwarren: controleer de flacon"
+],
+"call": [
+"pH onder 7,30, INR boven 6,5, creatinine boven 3,4 mg/dL (300 micromol/L) of encefalopathie → levertransplantatiecentrum",
+"≥ 30 g of boven 300 mcg/ml op 4 uur → toxicoloog: hogere dosis",
+"Boven 900 mcg/ml met coma of acidose → dialyse"
+],
+"out": [
+"Stop alleen bij spiegel < 10 mcg/ml, INR < 2, ALAT normaal of dalend, klinisch goed",
+"Zakken door twee personen berekend",
+"Psychiatrische beoordeling"
+],
+"kw": [
+"paracetamol",
+"leverfalen",
+"levertoxiciteit",
+"overdosis",
+"acetylcysteïne"
+],
+"ref": "US and Canada consensus 2023 (Dart), EXTRIP 2014, King's College criteria"
+},
+{
+"id": "127",
+"sp": "toxi",
+"t": "Opioïdintoxicatie",
+"s": "Trage ademhaling, speldenknoppupillen, verlaagd bewustzijn",
+"sev": "max",
+"k": [
+[
+"< 12/min",
+"ademfrequentie: handelen"
+],
+[
+"Ademen",
+"is het doel, niet wakker worden"
+],
+[
+"2-3 min",
+"tussen doses"
+]
+],
+"ask": [
+"Ademfrequentie, SpO2, capnografie",
+"Glucose",
+"Pleisters op de huid, methadon, verlengde afgifte",
+"ECG: QT bij methadon",
+"Paracetamolspiegel bij combinatietabletten"
+],
+"pearl": "Naloxon werkt 30-90 min: veel opioïden werken langer.",
+"steps": [
+{
+"h": "Eerst beademen",
+"d": [],
+"n": "Open de luchtweg, masker-ballon met zuurstof."
+},
+{
+"h": "Ademt, maar traag",
+"d": [
+"Naloxon · 0,04-0,1 mg i.v."
+],
+"n": "0,4 mg in 10 ml fys. zout = 0,04 mg/ml. Elke 2-3 min tot ≥ 12 ademhalingen/min."
+},
+{
+"h": "Apneu of dreigende circulatiestilstand",
+"d": [
+"Naloxon · 0,4-2 mg i.v."
+],
+"n": "Elke 2-3 min. Geen respons na 10 mg: zoek een andere oorzaak."
+},
+{
+"h": "Geen infuus",
+"d": [
+"Naloxon · 4 mg intranasaal",
+"Naloxon · 0,4 mg i.m."
+],
+"n": "Herhalen na 2-3 min in het andere neusgat of de andere spier."
+},
+{
+"h": "Zakt weer weg",
+"d": [
+"Naloxon · 2/3 van de effectieve dosis per uur i.v."
+],
+"n": "4 mg in fys. zout, eindvolume 250 ml = 16 mcg/ml. Aanpassen aan de ademhaling."
+}
+],
+"warn": [
+"2 mg ineens bij een afhankelijke patiënt: braken, agitatie, longoedeem",
+"Ontslag zodra de patiënt wakker wordt",
+"Wachten op speldenknoppupillen: afwezig bij tramadol, pethidine of hypoxie",
+"Niet naar pleisters zoeken"
+],
+"call": [
+"Tweede dosis of continu infuus nodig, methadon of verlengde afgifte → IC of bewaakt bed",
+"SpO2 laag na antagoneren → longoedeem of aspiratie, X-thorax"
+],
+"out": [
+"≥ 2 uur observeren na de laatste naloxon, ≥ 24 uur bij methadon of verlengde afgifte",
+"Ademfrequentie ≥ 12 zonder prikkel",
+"Naloxon mee naar huis",
+"Gevraagd naar intentie"
+],
+"kw": [
+"heroïne",
+"fentanyl",
+"morfine",
+"methadon",
+"ademdepressie",
+"miosis"
+],
+"ref": "AHA toxicology focused update 2023, AHA 2025 special circumstances"
+},
+{
+"id": "128",
+"sp": "toxi",
+"t": "Benzodiazepineoverdosis",
+"s": "Slaperig, normale vitale functies, lallende spraak",
+"sev": "mod",
+"k": [
+[
+"Ondersteunend",
+"is de behandeling"
+],
+[
+"0,2 mg",
+"flumazenil, eerste dosis"
+],
+[
+"1 mg",
+"flumazenil, totaal"
+]
+],
+"ask": [
+"EMV, SpO2, capnografie",
+"Glucose en ECG: bij breed QRS is het niet alleen dit",
+"Paracetamolspiegel",
+"Ook opioïden, alcohol of TCA?",
+"Chronisch gebruik of epilepsie"
+],
+"pearl": "Alleen ingenomen zijn ze zelden dodelijk. Bij diep coma: zoek iets anders.",
+"steps": [
+{
+"h": "Luchtweg en houding",
+"d": [],
+"n": "Op de zij, zo nodig zuurstof. Intuberen bij onbeschermde luchtweg."
+},
+{
+"h": "Trage ademhaling",
+"d": [
+"Naloxon · 0,04-0,4 mg i.v."
+],
+"n": "Eerst, voor het geval er een opioïd in het spel is. Elke 2-3 min."
+},
+{
+"h": "Hypotensie",
+"d": [
+"NaCl 0,9% · 500 ml i.v."
+],
+"n": "In 15-30 min. Houdt het aan, zoek een ander middel."
+},
+{
+"h": "Flumazenil: zelden, alleen als aan alles is voldaan",
+"d": [
+"Flumazenil · 0,2 mg i.v."
+],
+"n": "In 30 s, 0,1-0,2 mg herhalen elke 1 min, max 1 mg. Zuivere overdosis of iatrogeen, geen chronisch gebruik, geen epilepsie, normaal ECG."
+},
+{
+"h": "Binnen 1 uur en wakker",
+"d": [],
+"n": "Kool alleen als ook iets gevaarlijkers is ingenomen."
+}
+],
+"warn": [
+"Flumazenil bij chronische gebruikers of met TCA: insulten die niet reageren",
+"Flumazenil bij circulatiestilstand: geen plaats",
+"Ontslag zodra het is uitgewerkt: het werkt 1 uur, het middel langer",
+"Diagnose op een urinetest: die mist er veel"
+],
+"call": [
+"EMV ≤ 8 of stijgend CO2 → IC",
+"Ouder of kwetsbaar, of langwerkend middel → opname 24 uur"
+],
+"out": [
+"Loopt en praat normaal",
+"ECG normaal en herhaald",
+"Paracetamol uitgesloten",
+"Suïciderisico beoordeeld"
+],
+"kw": [
+"diazepam",
+"clonazepam",
+"alprazolam",
+"sedativa",
+"sufheid",
+"pillen"
+],
+"ref": "AHA toxicology focused update 2023"
+},
+{
+"id": "129",
+"sp": "toxi",
+"t": "Overdosis tricyclisch antidepressivum",
+"s": "TCA ingenomen, suf, tachycardie of breed QRS",
+"sev": "max",
+"k": [
+[
+"QRS > 100 ms",
+"insulten: bicarbonaat"
+],
+[
+"QRS > 160 ms",
+"ventriculaire aritmie"
+],
+[
+"6 uur",
+"verslechtering treedt daarvóór op"
+]
+],
+"ask": [
+"Nu ECG, dan elke 30-60 min tot stabiel",
+"QRS in II, R in aVR boven 3 mm, R/S in aVR boven 0,7",
+"Bloedgas, natrium, kalium",
+"Paracetamolspiegel"
+],
+"pearl": "Nu wakker, over 30 min in coma: bewaak vanaf de deur.",
+"steps": [
+{
+"h": "QRS boven 100 ms, aritmie of hypotensie",
+"d": [
+"Natriumbicarbonaat 8,4% · 1-2 mEq/kg i.v."
+],
+"n": "In 1-5 min (1 ml = 1 mEq). Herhalen elke 5 min tot QRS onder 100 ms."
+},
+{
+"h": "Onderhoud",
+"d": [
+"Natriumbicarbonaat · 150 mEq/L i.v."
+],
+"n": "150 ml van 8,4% in 850 ml glucose 5%, met 1-3 ml/kg/h. pH 7,45-7,55, natrium onder 155, let op kalium."
+},
+{
+"h": "Insult",
+"d": [
+"Diazepam · 10 mg i.v.",
+"Lorazepam · 4 mg i.v."
+],
+"n": "Kies er één, in 2-5 min."
+},
+{
+"h": "Hypotensie houdt aan",
+"d": [
+"Noradrenaline · 0,1 mcg/kg/min i.v."
+],
+"n": "8 mg in 250 ml glucose 5% (32 mcg/ml). Na fys. zout 500-1000 ml en bicarbonaat."
+},
+{
+"h": "Aritmie ondanks pH 7,55",
+"d": [
+"Lidocaïne · 1-1,5 mg/kg i.v.",
+"Lipidenemulsie 20% · 1,5 ml/kg i.v."
+],
+"n": "Lidocaïne in 2-3 min. Lipiden max 100 ml in 2-3 min, laatste redmiddel."
+}
+],
+"warn": [
+"Fenytoïne, amiodaron of procaïnamide",
+"Flumazenil of fysostigmine",
+"CO2 laten stijgen tijdens intubatie: circulatiestilstand",
+"Reanimatie te vroeg stoppen"
+],
+"call": [
+"QRS boven 100 ms, insult of EMV onder 15 → IC",
+"Refractaire shock → ECMO-centrum"
+],
+"out": [
+"QRS normaal zonder bicarbonaat",
+"6 uur geen klachten en normaal ECG: somatisch veilig",
+"Suïciderisico beoordeeld"
+],
+"kw": [
+"amitriptyline",
+"TCA",
+"breed QRS",
+"anticholinerg",
+"overdosis psychofarmaca",
+"coma"
+],
+"ref": "AHA toxicology focused update 2023"
+},
+{
+"id": "130",
+"sp": "toxi",
+"t": "Bètablokkeroverdosis",
+"s": "Bradycardie en hypotensie na een bètablokker",
+"sev": "max",
+"k": [
+[
+"2-10 mg i.v.",
+"glucagon"
+],
+[
+"1 IE/kg",
+"insulinebolus"
+],
+[
+"Propranolol",
+"breed QRS en insulten"
+]
+],
+"ask": [
+"Welke, hoeveel, verlengde afgifte?",
+"ECG: PR, QRS (propranolol), QT (sotalol)",
+"Glucose, kalium, bloedgas, lactaat",
+"Echo aan bed: contraheert het hart?"
+],
+"pearl": "Lage of normale glucose: bètablokker. Hoog: calciumantagonist.",
+"steps": [
+{
+"h": "Eerste maatregelen",
+"d": [
+"Atropine · 1 mg i.v.",
+"NaCl 0,9% · 500 ml i.v."
+],
+"n": "Atropine elke 3-5 min, max 3 mg. Binnen 1 uur en wakker: kool 50 g oraal."
+},
+{
+"h": "Glucagon",
+"d": [
+"Glucagon · 5 mg i.v."
+],
+"n": "In 5-10 min (bereik 2-10 mg), eenmaal herhalen. Bij effect: 1-15 mg/h. Braken: ondansetron 4 mg i.v."
+},
+{
+"h": "Tegelijk vasopressor",
+"d": [
+"Adrenaline · 0,05-0,5 mcg/kg/min i.v."
+],
+"n": "4 mg in 250 ml glucose 5% (16 mcg/ml). Noradrenaline bij vasodilatatie."
+},
+{
+"h": "Hooggedoseerd insuline, vroeg",
+"d": [
+"Kortwerkende insuline · 1 IE/kg i.v.",
+"Glucose · 25 g i.v."
+],
+"n": "Glucose indien onder 200 mg/dL (11 mmol/L). Dan insuline 1 IE/kg/h (1 IE/ml; concentreren bij hoger), tot 10, met glucose 10% 5 ml/kg/h."
+},
+{
+"h": "Specifiek",
+"d": [
+"Propranolol: natriumbicarbonaat · 1-2 mEq/kg i.v.",
+"Sotalol: magnesiumsulfaat · 2 g i.v."
+],
+"n": "Bicarbonaat in 1-5 min bij QRS boven 100 ms. Magnesium in 10-15 min bij lang QT."
+}
+],
+"warn": [
+"Insuline laat starten: het werkt pas na 15-45 min",
+"Insuline bij kalium onder 2,8-3 mEq/L: eerst aanvullen",
+"Vertrouwen op een normaal eerste uur"
+],
+"call": [
+"Hypotensie of bradycardie → IC",
+"Geen respons → pacen en ECMO-centrum"
+],
+"out": [
+"Glucose elke 15-30 min, kalium elke 1 uur",
+"ECG elke 1-2 uur",
+"≥ 6 uur observeren, sotalol ≥ 12 uur, verlengde afgifte 24 uur"
+],
+"kw": [
+"propranolol",
+"atenolol",
+"bradycardie",
+"hypotensie",
+"cardiogene shock"
+],
+"ref": "AHA toxicology focused update 2023"
+},
+{
+"id": "131",
+"sp": "toxi",
+"t": "Calciumantagonistoverdosis",
+"s": "Hypotensie met hoge glucose na een calciumantagonist",
+"sev": "max",
+"k": [
+[
+"30-60 ml",
+"calciumgluconaat 10%"
+],
+[
+"1 IE/kg",
+"insulinebolus"
+],
+[
+"24 uur",
+"observeren bij verlengde afgifte"
+]
+],
+"ask": [
+"Verapamil, diltiazem (hart) of amlodipine (vaten)?",
+"ECG: bradycardie, AV-blok",
+"Glucose, geïoniseerd calcium, kalium, lactaat",
+"Echo aan bed: pomp of vaten?"
+],
+"pearl": "Wakker ook in shock: dat is niet licht.",
+"steps": [
+{
+"h": "Decontamineren",
+"d": [
+"Geactiveerde kool · 50 g oraal"
+],
+"n": "Wakker, binnen 1 uur (4 uur bij verlengde afgifte). Darmspoeling indien stabiel."
+},
+{
+"h": "Calcium",
+"d": [
+"Calciumgluconaat 10% · 30-60 ml i.v.",
+"Calciumchloride 10% · 10-20 ml i.v."
+],
+"n": "Kies er één, in 10 min. Chloride via centrale lijn. Herhalen elke 10-20 min, tot 3-4 doses."
+},
+{
+"h": "Direct vasopressor",
+"d": [
+"Noradrenaline · 0,1 mcg/kg/min i.v.",
+"Adrenaline · 0,1 mcg/kg/min i.v."
+],
+"n": "Noradrenaline bij vasodilatatie: 8 mg in 250 ml glucose 5% (32 mcg/ml). Adrenaline bij zwak hart: 4 mg in 250 ml (16 mcg/ml)."
+},
+{
+"h": "Hooggedoseerd insuline",
+"d": [
+"Kortwerkende insuline · 1 IE/kg i.v.",
+"Glucose · 25 g i.v."
+],
+"n": "Glucose indien onder 200 mg/dL (11 mmol/L). Dan insuline 1 IE/kg/h (1 IE/ml; concentreren bij hoger), tot 10, met glucose 10% 5 ml/kg/h."
+},
+{
+"h": "Bradycardie",
+"d": [
+"Atropine · 1 mg i.v."
+],
+"n": "Elke 3-5 min, max 3 mg. Dan pacen."
+}
+],
+"warn": [
+"Vroeg ontslag: late shock na 12-24 uur",
+"Liters vocht: longoedeem",
+"Insuline bij kalium onder 2,8-3 mEq/L: eerst aanvullen"
+],
+"call": [
+"Elk symptoom of verlengde afgifte → IC",
+"Refractaire shock → ECMO-centrum",
+"Refractaire vasoplegie → toxicoloog: methyleenblauw 1-2 mg/kg i.v. in 5 min (niet bij G6PD-deficiëntie of SSRI)"
+],
+"out": [
+"Glucose elke 15-30 min",
+"Kalium elke 1 uur",
+"Geïoniseerd calcium onder tweemaal normaal"
+],
+"kw": [
+"verapamil",
+"diltiazem",
+"amlodipine",
+"shock",
+"hartblok",
+"hyperglykemie"
+],
+"ref": "AHA toxicology focused update 2023, expert consensus 2017 (St-Onge)"
+},
+{
+"id": "132",
+"sp": "toxi",
+"t": "Digoxine-intoxicatie",
+"s": "Elke aritmie, misselijkheid of geelzien bij digoxine",
+"sev": "high",
+"k": [
+[
+"K⁺ > 5 mEq/L",
+"acuut: geef antistoffen"
+],
+[
+"0,5 mg",
+"digoxine gebonden per flacon"
+],
+[
+"6 uur",
+"spiegel pas hierna betrouwbaar"
+]
+],
+"ask": [
+"ECG: extrasystolen met blok, traag AF, bidirectionele VT",
+"Kalium, magnesium, creatinine",
+"Spiegel ≥ 6 uur na de laatste dosis",
+"Acuut of chronisch? Amiodaron, verapamil, macroliden?"
+],
+"pearl": "Chronisch: de spiegel kan nauwelijks verhoogd zijn.",
+"steps": [
+{
+"h": "Indicaties voor antistoffen",
+"d": [],
+"n": "Gevaarlijke aritmie, shock, kalium boven 5 mEq/L bij acuut, ≥ 10 mg ingenomen, of spiegel ≥ 10 ng/ml op 6 uur."
+},
+{
+"h": "Digoxine-antistoffen (Fab)",
+"d": [
+"Acuut, dosis onbekend · 10-20 flacons i.v.",
+"Chronisch · spiegel (ng/ml) x kg / 100 = flacons i.v."
+],
+"n": "Acuut, dosis bekend: ingenomen mg x 0,8 / 0,5. Chronisch, spiegel onbekend: 3-6 flacons. In 100 ml fys. zout in 30 min, bij circulatiestilstand inspuiten."
+},
+{
+"h": "Bradycardie in afwachting",
+"d": [
+"Atropine · 0,5-1 mg i.v."
+],
+"n": "Elke 3-5 min, max 3 mg. Uitwendig pacen."
+},
+{
+"h": "Ventriculaire aritmie in afwachting",
+"d": [
+"Lidocaïne · 1-1,5 mg/kg i.v.",
+"Magnesiumsulfaat · 2 g i.v."
+],
+"n": "Lidocaïne in 2-3 min. Magnesium in 10-15 min, niet bij nierfalen of blok."
+},
+{
+"h": "Kalium",
+"d": [
+"Kaliumchloride · 10 mEq/h i.v."
+],
+"n": "10 mEq in 100 ml fys. zout in 1 uur. Alleen chronisch, onder 4 mEq/L. Hoog kalium: de antistoffen corrigeren het."
+}
+],
+"warn": [
+"Calcium voor hoog kalium, waardoor antistoffen later komen",
+"Onnodige cardioversie: VF. Indien onvermijdelijk, laagste energie",
+"Digoxinespiegel na antistoffen: vals hoog",
+"Kalium bij blok of nierfalen"
+],
+"call": [
+"Antistoffen geïndiceerd → vóór overplaatsing, IC",
+"Niet beschikbaar → pacen, spoedoverplaatsing"
+],
+"out": [
+"Continu ECG ≥ 6 uur",
+"Kalium elke 1-2 uur: het daalt",
+"Creatinine, oorzaak van stapeling"
+],
+"kw": [
+"digitalis",
+"bradycardie",
+"geelzien",
+"misselijkheid",
+"AF",
+"hyperkaliëmie"
+],
+"ref": "AHA toxicology focused update 2023, DigiFab label"
+},
+{
+"id": "133",
+"sp": "toxi",
+"t": "Salicylaatintoxicatie",
+"s": "Tinnitus, snelle ademhaling, gemengde zuur-basestoornis",
+"sev": "high",
+"k": [
+[
+"150 mg/kg",
+"toxische dosis"
+],
+[
+"Tinnitus",
+"vroeg teken"
+],
+[
+"100 mg/dL",
+"dialyse (7,2 mmol/L)"
+]
+],
+"ask": [
+"Nu spiegel, elke 2 uur tot tweemaal dalend",
+"Bloedgas: respiratoire alkalose + metabole acidose",
+"Kalium, glucose, creatinine, INR",
+"Methylsalicylaat, verlengde afgifte, chronisch gebruik?"
+],
+"pearl": "Een normale pH met CO2 van 20 is al ernstig. Raakt de ademhaling uitgeput, dan overlijdt de patiënt.",
+"steps": [
+{
+"h": "Kool, wakker",
+"d": [
+"Geactiveerde kool · 50 g oraal"
+],
+"n": "Tot 4 uur of later. 25-50 g herhalen elke 4 uur als de spiegel stijgt."
+},
+{
+"h": "Volume herstellen",
+"d": [
+"NaCl 0,9% · 1-2 L i.v."
+],
+"n": "In 1-2 uur. Sterk gedehydreerd, maar let op longoedeem."
+},
+{
+"h": "Alkaliniseren",
+"d": [
+"Natriumbicarbonaat 8,4% · 1-2 mEq/kg i.v.",
+"Bicarbonaat · 150 mEq in 1 L glucose 5% i.v."
+],
+"n": "Bolus in 5 min, dan 150-250 ml/h. Urine-pH 7,5-8, bloed-pH tot 7,55."
+},
+{
+"h": "Kalium",
+"d": [
+"Kaliumchloride · 40 mEq toevoegen aan elke 1 L infuus"
+],
+"n": "Bij urineproductie en geen hoog kalium: zonder kalium alkaliniseert de urine niet. Streef 4-5 mEq/L."
+},
+{
+"h": "Verward",
+"d": [
+"Glucose · 25 g i.v."
+],
+"n": "Ook bij normale bloedglucose."
+}
+],
+"warn": [
+"Intuberen zonder krachtig te beademen: acidose en circulatiestilstand",
+"Sedatie: remt de levensreddende ademhaling",
+"Eén normale spiegel: de opname is traag",
+"mg/dL met mg/L verwarren"
+],
+"call": [
+"Spiegel boven 100 mg/dL (90 bij nierfalen), verwardheid, hypoxemie of pH ≤ 7,20 → nu dialyse",
+"Elk veranderd bewustzijn → IC"
+],
+"out": [
+"Spiegels dalend in twee monsters",
+"Urine-pH elk uur",
+"Kalium elke 2 uur",
+"Ontslag alleen bij spiegel < 30 mg/dL en klinisch goed"
+],
+"kw": [
+"aspirine",
+"oorsuizen",
+"hyperventilatie",
+"acidose",
+"koorts"
+],
+"ref": "EXTRIP 2015, ACMT salicylate guidance 2015"
+},
+{
+"id": "134",
+"sp": "toxi",
+"t": "Organofosfaatintoxicatie",
+"s": "Kleine pupillen, secreties, trage pols, zwakte",
+"sev": "max",
+"k": [
+[
+"Droge longen",
+"is het doel van atropine"
+],
+[
+"Verdubbel",
+"atropine elke 5 min"
+],
+[
+"PBM",
+"vóór je de patiënt aanraakt"
+]
+],
+"ask": [
+"Secreties, piepen, pupillen, zweten, spiertrekkingen",
+"Hartfrequentie, RR, SpO2",
+"Cholinesterase indien beschikbaar, niet op wachten",
+"ECG: QT",
+"Naam van het bestrijdingsmiddel en tijdstip"
+],
+"pearl": "Ze verdrinken in hun eigen secreet: dat moet atropine drogen.",
+"steps": [
+{
+"h": "Bescherm en decontamineer",
+"d": [],
+"n": "Handschoenen, masker, schort. Alle kleding uit, wassen met water en zeep."
+},
+{
+"h": "Luchtweg",
+"d": [
+"Rocuronium · 1,2 mg/kg i.v."
+],
+"n": "Uitzuigen, zuurstof, vroeg intuberen. Nooit suxamethonium."
+},
+{
+"h": "Atropine tot de longen droog zijn",
+"d": [
+"Atropine · 1-2 mg i.v."
+],
+"n": "Verdubbelen elke 5 min: 2, 4, 8, 16 mg. Doel: schone longen, pols boven 80, systolisch boven 80 mmHg."
+},
+{
+"h": "Laat atropine doorlopen",
+"d": [
+"Atropine continu · 10-20% van de totale dosis per uur i.v."
+],
+"n": "Bolussen herstarten als het piepen terugkeert."
+},
+{
+"h": "Oxim en benzodiazepine",
+"d": [
+"Pralidoxim · 30 mg/kg i.v., max 2 g",
+"Diazepam · 10 mg i.v."
+],
+"n": "Pralidoxim in 100 ml in 30 min, dan 8 mg/kg/h (max 650 mg/h). Alternatief: obidoxim 250 mg i.v., dan 750 mg/24 uur. Diazepam bij insulten of agitatie."
+}
+],
+"warn": [
+"Atropine stoppen vanwege de snelle pols",
+"Op de pupillen varen",
+"Oxim zonder eerst atropine",
+"Late zwakte na 24-96 uur vergeten: nekflexie"
+],
+"call": [
+"Elke patiënt met symptomen → IC",
+"Zwakte van nek of ademhaling → intuberen"
+],
+"out": [
+"Longen schoon, elke 15 min",
+"Nekflexie en vitale capaciteit",
+"Te veel atropine: koorts, delier, geen peristaltiek",
+"≥ 24 uur observeren"
+],
+"kw": [
+"bestrijdingsmiddel",
+"insecticide",
+"carbamaat",
+"miosis",
+"speekselvloed",
+"bradycardie",
+"zenuwgas"
+],
+"ref": "AHA toxicology focused update 2023, Eddleston Lancet 2008"
+},
+{
+"id": "135",
+"sp": "toxi",
+"t": "Koolmonoxide-intoxicatie",
+"s": "Hoofdpijn bij meerdere mensen, of brandslachtoffer",
+"sev": "high",
+"k": [
+[
+"SpO2",
+"normaal: die liegt"
+],
+[
+"≥ 25%",
+"COHb: hyperbaar"
+],
+[
+"60-90 min",
+"halfwaardetijd op 100% zuurstof"
+]
+],
+"ask": [
+"COHb met co-oximetrie, veneus volstaat",
+"ECG en troponine",
+"Lactaat, bloedgas",
+"Zwangerschapstest, neurologisch onderzoek",
+"Wie was er nog meer? Waar? Hoelang?"
+],
+"pearl": "De saturatiemeter leest CO als zuurstof: 100% bij iemand die stikt.",
+"steps": [
+{
+"h": "Nu zuurstof",
+"d": [
+"Zuurstof 100% · 15 L/min via non-rebreathing masker"
+],
+"n": "Vóór de uitslag, tot COHb onder 5% en klachtenvrij, meestal ≥ 6 uur."
+},
+{
+"h": "Coma of luchtwegverbranding",
+"d": [],
+"n": "Intuberen, FiO2 100%."
+},
+{
+"h": "Brand met coma, shock of lactaat ≥ 8 mmol/L: denk ook aan cyanide",
+"d": [
+"Hydroxocobalamine · 5 g i.v."
+],
+"n": "In 200 ml fys. zout in 15 min. Eventueel 5 g herhalen. Eerst bloed afnemen: het verstoort co-oximetrie."
+},
+{
+"h": "Overweeg hyperbare zuurstof",
+"d": [],
+"n": "Bewustzijnsverlies, uitval, ischemie, COHb ≥ 25%, of zwanger met COHb ≥ 15%. Ideaal binnen 6 uur."
+},
+{
+"h": "Insult",
+"d": [
+"Diazepam · 5-10 mg i.v."
+],
+"n": "In 2-5 min."
+}
+],
+"warn": [
+"Ontslag omdat SpO2 99% is",
+"Griep, migraine of voedselvergiftiging diagnosticeren bij een heel gezin",
+"Wegwuiven omdat COHb laag is na uren zuurstof",
+"Terug naar huis sturen naar dezelfde bron"
+],
+"call": [
+"Hyperbare criteria → hyperbaar centrum",
+"Troponine verhoogd of ECG-afwijkingen → cardioloog"
+],
+"out": [
+"COHb onder 5% en normaal onderzoek",
+"Andere blootgestelden opgeroepen",
+"Bron afgesloten vóór terugkeer naar huis",
+"Gewaarschuwd voor geheugen- of stemmingsveranderingen na 2-40 dagen"
+],
+"kw": [
+"CO",
+"kachel",
+"geiser",
+"rook",
+"hoofdpijn",
+"carboxyhemoglobine"
+],
+"ref": "UHMS 2020, ACEP carbon monoxide 2017, AHA toxicology focused update 2023"
+},
+{
+"id": "136",
+"sp": "toxi",
+"t": "Cocaïne- en amfetamine-intoxicatie",
+"s": "Agitatie, tachycardie, hoge RR, wijde pupillen",
+"sev": "high",
+"k": [
+[
+"Benzo's",
+"eerste lijn voor alles"
+],
+[
+"≥ 40 °C",
+"nu koelen, het is dodelijk"
+],
+[
+"QRS > 120 ms",
+"bicarbonaat"
+]
+],
+"ask": [
+"Kerntemperatuur",
+"ECG en troponine: ischemie, QRS",
+"Natrium, CK, kalium, creatinine, glucose",
+"MDMA: laag natrium",
+"Bolletjesslikker?"
+],
+"pearl": "De koorts is dodelijker dan de bloeddruk.",
+"steps": [
+{
+"h": "Kalmeren: verbetert hart, RR en temperatuur",
+"d": [
+"Diazepam · 5-10 mg i.v.",
+"Midazolam · 5 mg i.m."
+],
+"n": "Kies er één. Diazepam in 2 min, elke 5-10 min tot rustig. I.m. zonder infuus."
+},
+{
+"h": "Boven 40 °C",
+"d": [
+"Rocuronium · 1,2 mg/kg i.v."
+],
+"n": "IJswater, of natte lakens met ventilatoren, tot onder 39 °C in 30 min. Daalt niet: intuberen en verslappen."
+},
+{
+"h": "Pijn op de borst of RR nog steeds hoog",
+"d": [
+"Nitroglycerine · 0,4 mg sublinguaal",
+"Acetylsalicylzuur · 300 mg oraal",
+"Fentolamine · 1-2,5 mg i.v."
+],
+"n": "Nitroglycerine elke 5 min, max 3. Fentolamine in 2 min, herhalen na 5-10 min."
+},
+{
+"h": "Breed QRS of ventriculaire aritmie",
+"d": [
+"Natriumbicarbonaat 8,4% · 1-2 mEq/kg i.v.",
+"Lidocaïne · 1-1,5 mg/kg i.v."
+],
+"n": "Bicarbonaat in 1-5 min. Lidocaïne in 2-3 min als het aanhoudt."
+},
+{
+"h": "MDMA met insult en laag natrium",
+"d": [
+"NaCl 3% · 150 ml i.v."
+],
+"n": "In 10-20 min."
+}
+],
+"warn": [
+"Alleen bètablokker bij acuut cocaïnegebruik: vaatspasme",
+"Fixatie zonder sedatie",
+"Haloperidol als eerste: insulten en hitte",
+"Suxamethonium bij hoog CK of kalium"
+],
+"call": [
+"Temperatuur ≥ 40 °C, insult of aritmie → IC",
+"ST-elevatie → hartkatheterisatie",
+"Bolletjesslikker met klachten → chirurg"
+],
+"out": [
+"Temperatuur onder 38,5 °C",
+"ECG en troponine herhalen",
+"CK en creatinine dalen",
+"6-9 uur observeren na pijn op de borst"
+],
+"kw": [
+"stimulantia",
+"MDMA",
+"methamfetamine",
+"pijn op de borst",
+"hyperthermie",
+"sympathicomimetisch"
+],
+"ref": "AHA toxicology focused update 2023, AHA cocaine chest pain 2008"
+},
+{
+"id": "137",
+"sp": "toxi",
+"t": "Methanol en ethyleenglycol",
+"s": "Acidose met hoge anion gap, dronken zonder alcohol",
+"sev": "max",
+"k": [
+[
+"15 mg/kg",
+"fomepizol, eerste dosis"
+],
+[
+"pH ≤ 7,15",
+"dialyse"
+],
+[
+"Wazig zien",
+"methanol"
+]
+],
+"ask": [
+"Bloedgas, lactaat, natrium, ureum, glucose, chloride",
+"Gemeten osmolaliteit: gap boven 10",
+"Spiegels methanol, ethyleenglycol, ethanol: niet wachten",
+"Calcium en creatinine (ethyleenglycol)",
+"Fundus en visus"
+],
+"pearl": "Vroeg: osmolgap, geen acidose. Laat: andersom.",
+"steps": [
+{
+"h": "Blokkeer het metabolisme, kies er één",
+"d": [
+"Fomepizol · 15 mg/kg i.v.",
+"Ethanol 10% v/v · 8 ml/kg i.v."
+],
+"n": "Fomepizol in 100 ml in 30 min, dan 10 mg/kg elke 12 uur (4 doses), dan 15 mg/kg elke 12 uur. Ethanol: in 30-60 min, dan 1-2 ml/kg/h, bloedspiegel 100-150 mg/dL."
+},
+{
+"h": "pH onder 7,30",
+"d": [
+"Natriumbicarbonaat 8,4% · 1-2 mEq/kg i.v."
+],
+"n": "In 5-10 min, herhalen tot pH boven 7,35."
+},
+{
+"h": "Methanol: cofactor",
+"d": [
+"Folinezuur · 50 mg i.v. elke 6 uur"
+],
+"n": "In 100 ml in 30 min. Of foliumzuur, zelfde dosis."
+},
+{
+"h": "Ethyleenglycol: cofactoren",
+"d": [
+"Thiamine · 100 mg i.v. per dag",
+"Pyridoxine · 50 mg i.v. elke 6 uur"
+],
+"n": "Thiamine in 30 min. Calcium alleen bij symptomen: het slaat neer."
+},
+{
+"h": "Dialyse",
+"d": [],
+"n": "Tijdens dialyse: fomepizol elke 4 uur, of ethanol 2-3,5 ml/kg/h."
+}
+],
+"warn": [
+"Wachten op spiegels of klachten: blindheid is blijvend",
+"Gerustgesteld zijn door een normale osmolgap",
+"Ethanol en fomepizol samen geven",
+"Ethanol zonder glucosecontrole elke 1-2 uur"
+],
+"call": [
+"pH ≤ 7,15, visusverlies, coma, insult, nierfalen, anion gap boven 24 (methanol) of 27 (ethyleenglycol) → nu dialyse"
+],
+"out": [
+"Bloedgas elke 2 uur",
+"Visus vastgelegd",
+"Roep anderen op die het dronken"
+],
+"kw": [
+"antivries",
+"illegaal gestookte drank",
+"blindheid",
+"anion gap",
+"osmolgap",
+"toxische alcoholen"
+],
+"ref": "EXTRIP 2015 (methanol) and 2023 (ethylene glycol)"
+},
+{
+"id": "138",
+"sp": "toxi",
+"t": "Acute alcoholintoxicatie",
+"s": "Dronken: veilig om uit te slapen?",
+"sev": "mod",
+"k": [
+[
+"Glucose",
+"altijd, in de eerste minuut"
+],
+[
+"Elk uur beter",
+"of het is iets anders"
+],
+[
+"Thiamine",
+"vóór vertrek"
+]
+],
+"ask": [
+"Glucose, temperatuur, SpO2",
+"EMV, pupillen, hoofdtrauma",
+"CT bij trauma, antistolling, uitval of geen verbetering",
+"Andere middelen. Paracetamolspiegel bij zelfbeschadiging",
+"Bloedgas bij snelle ademhaling of ernstig ziek"
+],
+"pearl": "Alcohol verklaart het alleen als het elk uur beter gaat.",
+"steps": [
+{
+"h": "Luchtweg",
+"d": [],
+"n": "Op de zij, bewaakt, hoofd omhoog. Intuberen bij afwezige wurgreflex en braken."
+},
+{
+"h": "Glucose onder 60 mg/dL (3,3 mmol/L)",
+"d": [
+"Glucose · 25 g i.v."
+],
+"n": "50 ml van 50%. Stel het niet uit voor thiamine."
+},
+{
+"h": "Chronische drinker of ondervoed: thiamine",
+"d": [
+"Thiamine · 100-200 mg i.v."
+],
+"n": "In 100 ml in 30 min. Verwardheid, oogverschijnselen of onzekere gang: 500 mg elke 8 uur, behandel als Wernicke."
+},
+{
+"h": "Braken",
+"d": [
+"Ondansetron · 4 mg i.v."
+],
+"n": "In 2-5 min. Fys. zout 500-1000 ml alleen bij dehydratie: je wordt er niet nuchter van."
+},
+{
+"h": "Gevaarlijke agitatie",
+"d": [
+"Haloperidol · 5 mg i.m."
+],
+"n": "Of droperidol 5 mg i.m. Benzodiazepine alleen bij onttrekking: ademdepressie."
+}
+],
+"warn": [
+"Benzodiazepine omdat de patiënt naar alcohol ruikt",
+"De deken niet weghalen: hypothermie, letsels",
+"Hoofdtrauma aan de drank toeschrijven",
+"Ontslag alleen, of terwijl lopen niet lukt"
+],
+"call": [
+"EMV ≤ 8 of na 3-4 uur niet beter → CT en IC",
+"Acidose → toxische alcoholen of ketoacidose"
+],
+"out": [
+"Loopt, praat en eet",
+"Neurologisch onderzoek herhaald",
+"Gevraagd naar onttrekkingsrisico: laatste drank, eerdere insulten",
+"Gaat met iemand naar huis"
+],
+"kw": [
+"dronken",
+"ethanol",
+"beschonken",
+"hypoglykemie",
+"bingedrinken"
+],
+"ref": "Standard ED practice; EFNS Wernicke 2010"
+},
+{
+"id": "139",
+"sp": "toxi",
+"t": "Alcoholonttrekking en delirium tremens",
+"s": "Tremor, zweten, angst 6-72 uur na de laatste drank",
+"sev": "high",
+"k": [
+[
+"CIWA-Ar ≥ 10",
+"start benzodiazepine"
+],
+[
+"6-48 uur",
+"insulten"
+],
+[
+"48-96 uur",
+"delirium tremens"
+]
+],
+"ask": [
+"Laatste drank, eerder delier of insulten",
+"CIWA-Ar elke 1-2 uur",
+"Glucose, kalium, magnesium, fosfaat",
+"Infectie, hoofdtrauma, pancreatitis, bloeding"
+],
+"pearl": "Benzodiazepine voor de tremor, thiamine voor de hersenen: beide in het eerste uur.",
+"steps": [
+{
+"h": "Thiamine voor iedereen, vóór of met glucose",
+"d": [
+"Preventie: thiamine · 100-200 mg i.v. per dag",
+"Verdenking Wernicke: thiamine · 500 mg i.v. elke 8 uur"
+],
+"n": "In 100 ml in 30 min. Wernicke: 3-5 dagen. Stel glucose bij hypoglykemie nooit uit."
+},
+{
+"h": "CIWA-Ar 10-18",
+"d": [
+"Diazepam · 10-20 mg oraal",
+"Lorazepam · 2-4 mg oraal"
+],
+"n": "Kies er één, elke 1-2 uur tot onder 10. Lorazepam bij leverziekte of ouderen."
+},
+{
+"h": "CIWA-Ar ≥ 19, insult of delier",
+"d": [
+"Diazepam · 10 mg i.v.",
+"Lorazepam · 2-4 mg i.v."
+],
+"n": "Kies er één. Diazepam in 2 min, elke 5-10 min. Lorazepam in 2 min, elke 15-20 min. Doel: rustig maar wekbaar."
+},
+{
+"h": "Resistent, bewaakt",
+"d": [
+"Fenobarbital · 10 mg/kg i.v."
+],
+"n": "Ideaal gewicht, in 100 ml in 30 min. IC, luchtweg paraat."
+},
+{
+"h": "Elektrolyten",
+"d": [
+"Magnesiumsulfaat · 2 g i.v."
+],
+"n": "In 1 uur indien laag. Kalium en fosfaat zo nodig."
+}
+],
+"warn": [
+"Alleen haloperidol: insulten en lang QT",
+"Fenytoïne: geen effect",
+"Kleine vaste doses terwijl het verslechtert",
+"Benzodiazepine bij dronkenschap zonder onttrekking"
+],
+"call": [
+"Delier, herhaalde insulten of meer dan 50 mg diazepam in 1 uur → IC",
+"Eerste insult of focale verschijnselen → CT"
+],
+"out": [
+"CIWA-Ar tweemaal onder 10",
+"Thiamine oraal voortgezet",
+"Glucose en magnesium gecorrigeerd",
+"Andere oorzaken uitgesloten"
+],
+"kw": [
+"DT",
+"tremor",
+"hallucinaties",
+"alcoholinsulten",
+"Wernicke",
+"delier"
+],
+"ref": "ASAM 2020, EFNS Wernicke 2010, RCP 2002"
+},
+{
+"id": "140",
+"sp": "toxi",
+"t": "Systemische toxiciteit van lokaal anestheticum",
+"s": "Metaalsmaak, insult of aritmie na een lokaal anestheticum",
+"sev": "max",
+"k": [
+[
+"100 ml",
+"lipiden 20% bolus bij > 70 kg"
+],
+[
+"≤ 1 mcg/kg",
+"adrenaline, kleine doses"
+],
+[
+"12 ml/kg",
+"maximum lipiden"
+]
+],
+"ask": [
+"Stop de injectie",
+"ECG: QRS, bradycardie, asystolie",
+"Tijdstip, middel en totale dosis",
+"Bloedgas: acidose verergert het"
+],
+"pearl": "Vraag om de lipiden bij het eerste teken, niet na de circulatiestilstand.",
+"steps": [
+{
+"h": "Hulp, zuurstof, luchtweg",
+"d": [],
+"n": "100% zuurstof, vermijd hoog CO2 en acidose."
+},
+{
+"h": "Lipidenemulsie 20%: bolus",
+"d": [
+"Boven 70 kg: lipiden · 100 ml i.v.",
+"Onder 70 kg: lipiden · 1,5 ml/kg i.v."
+],
+"n": "In 2-3 min. 1-2 maal herhalen bij instabiliteit."
+},
+{
+"h": "Lipidenemulsie 20%: continu infuus",
+"d": [
+"Boven 70 kg: lipiden · 200-250 ml i.v.",
+"Onder 70 kg: lipiden · 0,25 ml/kg/min i.v."
+],
+"n": "200-250 ml in 15-20 min. ≥ 15 min doorgaan na stabilisatie. Totaal max 12 ml/kg."
+},
+{
+"h": "Insult",
+"d": [
+"Midazolam · 2-5 mg i.v."
+],
+"n": "In 1-2 min. Vermijd propofol bij instabiliteit."
+},
+{
+"h": "Circulatiestilstand",
+"d": [
+"Adrenaline · ≤ 1 mcg/kg i.v.",
+"Amiodaron · 300 mg i.v."
+],
+"n": "Reanimeer zolang nodig: het kan meer dan 1 uur duren."
+}
+],
+"warn": [
+"Adrenaline 1 mg: verergert aritmie en verzwakt het lipideneffect",
+"Lidocaïne of procaïnamide als antiaritmicum",
+"Propofol in plaats van lipiden",
+"Vasopressine, bètablokkers of calciumantagonisten"
+],
+"call": [
+"Circulatiestilstand of refractaire aritmie → nu ECMO- of bypassteam",
+"Elk cardiovasculair teken → IC"
+],
+"out": [
+"2 uur observeren na een insult, 4-6 uur na cardiale tekenen",
+"Lipase en triglyceriden",
+"Totale dosis vastgelegd",
+"Lipidenset aangevuld"
+],
+"kw": [
+"LAST",
+"bupivacaïne",
+"lidocaïne",
+"zenuwblokkade",
+"tinnitus",
+"metaalsmaak"
+],
+"ref": "ASRA checklist 2020, AHA toxicology focused update 2023"
+}
+]

@@ -1,0 +1,594 @@
+[
+{
+"id": "n01",
+"t": "Diyabetikte epigastrik ağrı",
+"looks": "Gastrit",
+"is": "İnferior miyokard infarktüsü",
+"ask": [
+"İstirahatte mi eforla mı başladı?",
+"Terleme, bulantı veya nefes darlığı var mı?",
+"Diyabet, sigara, hipertansiyon, koroner hastalık?",
+"Karın yumuşak ve basmakla ağrısız mı?"
+],
+"req": [
+"10 dk içinde 12 derivasyonlu EKG, inferior değişiklik varsa sağ derivasyonlar V3R-V4R",
+"V1-V3'te ST depresyonu varsa posterior derivasyonlar V7-V9",
+"0. ve 1-3. saatte yüksek duyarlıklı troponin"
+],
+"rule": [
+"Şunlar olmadan taburcu etme: iki EKG ve seri troponinler normal",
+"Antiasitle rahatlama hiçbir şey kanıtlamaz",
+"ST elevasyonu → reperfüzyonu başlat, troponini bekleme"
+],
+"card": "002"
+},
+{
+"id": "n02",
+"t": "60 yaşından sonra ilk renal kolik",
+"looks": "Böbrek taşı",
+"is": "Sızdıran abdominal aort anevrizması",
+"ask": [
+"Daha önce taş düşürdü mü?",
+"Bayıldı mı veya bayılacak gibi oldu mu?",
+"Sigara, hipertansiyon, bilinen anevrizma veya aile öyküsü?",
+"Pozisyonla değişmeyen sırt veya kasık ağrısı var mı?"
+],
+"req": [
+"Hemen yatak başı aort USG",
+"Aort ≥ 3 cm ve stabilse BT anjiyografi",
+"Hemogram, cross-match, kreatinin"
+],
+"rule": [
+"Şunlar olmadan taburcu etme: aort görüldü ve < 3 cm ölçüldü",
+"İdrarda kan anevrizmayı dışlamaz",
+"Bilinen anevrizma ve hipotansiyon → ameliyathane, BT sırası değil"
+],
+"card": "165"
+},
+{
+"id": "n03",
+"t": "EKG normal, ani göğüs veya sırt ağrısı",
+"looks": "Kas zorlanması",
+"is": "Akut aort diseksiyonu",
+"ask": [
+"İlk dakikadan itibaren en şiddetli hâlinde miydi?",
+"Sırta, boyna veya karna ilerliyor mu?",
+"Bilinen anevrizma, Marfan sendromu, biküspit kapak veya aort cerrahisi?",
+"Kısa bile olsa bayılma, bir ekstremitede güçsüzlük veya görme kaybı?"
+],
+"req": [
+"Her iki koldan TA ve dört ekstremitede nabız",
+"Risk yüksekse tüm aort BT anjiyografi",
+"D-dimer yalnızca risk düşükse (ADD-RS 0-1)",
+"Yatak başı EKO: efüzyon, aort yetmezliği"
+],
+"rule": [
+"Şunlar olmadan taburcu etme: aort diseksiyonu risk skoru kaydedildi ve ilgili test negatif",
+"Normal akciğer grafisi dışlamaz",
+"Şüphe sürerken antikoagülan veya trombolitik verme"
+],
+"card": "005"
+},
+{
+"id": "n04",
+"t": "Ağrı kesiciyle geçen ani baş ağrısı",
+"looks": "Migren",
+"is": "Subaraknoid kanama",
+"ask": [
+"1 dk'dan kısa sürede en şiddetli hâline ulaştı mı?",
+"Önceki tüm baş ağrılarından farklı mı?",
+"Başlangıçta bayılma, kusma, nöbet veya boyun ağrısı?",
+"Efor veya cinsel ilişki sırasında mı başladı?",
+"Ailede anevrizma öyküsü?"
+],
+"req": [
+"Kontrastsız beyin BT, ideali başlangıçtan sonraki 6 saat içinde",
+"> 6 saat ve BT normalse: lomber ponksiyon veya BT anjiyografi",
+"Ense sertliği, üçüncü sinir ve fundus muayenesi"
+],
+"rule": [
+"Şunlar olmadan taburcu etme: ilk 6 saatte çekilen ve uzmanın okuduğu BT normal veya lomber ponksiyon ya da BT anjiyografi normal",
+"Tedaviyle rahatlama kanamayı dışlamaz",
+"Normal nörolojik muayene dışlamaz"
+],
+"card": "105"
+},
+{
+"id": "n05",
+"t": "Egzersizde veya habersiz bayılma",
+"looks": "Basit bayılma",
+"is": "Aritmi veya yapısal kalp hastalığı",
+"ask": [
+"Eforda mı yoksa yatarken mi oldu?",
+"Öncesinde çarpıntı veya göğüs ağrısı var mıydı?",
+"Sıcaklık basması, bulantı veya terleme gibi bir haberci var mıydı?",
+"Ailede 50 yaşından önce ani ölüm?",
+"Bilinen kalp hastalığı veya QT uzatan ilaç?"
+],
+"req": [
+"12 derivasyonlu EKG: QT, delta dalgası, Brugada paterni, blok, hipertrofi",
+"Sürekli EKG monitörizasyonu",
+"Üfürüm, anormal EKG veya eforla ilişkiliyse ekokardiyografi",
+"Göğüs ağrısı veya anormal EKG varsa troponin"
+],
+"rule": [
+"Şunlar olmadan taburcu etme: EKG normal ve kardiyak alarm bulgusu yok",
+"Efor senkopu → yatır veya aynı gün kardiyoloji",
+"Araştırılana kadar spor yok"
+],
+"card": "019"
+},
+{
+"id": "n06",
+"t": "Nefes darlığı ve hızlı nabızla anksiyete",
+"looks": "Panik atak",
+"is": "Pulmoner emboli",
+"ask": [
+"Yakında cerrahi, hareketsizlik veya uzun yolculuk?",
+"Östrojen, gebelik veya postpartum?",
+"Kanser veya geçirilmiş pıhtı?",
+"Tek bacakta şişlik veya ağrı?",
+"Nefes alırken ağrı, kanlı balgam veya bayılma?"
+],
+"req": [
+"İstirahatte ve yürürken SpO2, solunum sayısı, EKG",
+"Wells veya PERC dosyaya yazılmış",
+"Olasılığa göre D-dimer veya BT anjiyografi"
+],
+"rule": [
+"Şunlar olmadan taburcu etme: nabız ve SpO2 normale döndü ve PE bir kural veya testle dışlandı",
+"Panik bir dışlama tanısıdır, ilk atakta daha da fazla",
+"Akciğerler temiz + hipoksemi = aksi kanıtlanana kadar emboli"
+],
+"card": "024"
+},
+{
+"id": "n07",
+"t": "Doğurganlık çağındaki kadında alt karın ağrısı",
+"looks": "Adet sancısı veya sistit",
+"is": "Ektopik gebelik",
+"ask": [
+"Son normal adet tarihi?",
+"Hafif bile olsa kanama?",
+"Omuz ağrısı veya bayılma?",
+"Ektopik gebelik, tüp cerrahisi, enfeksiyon veya rahim içi araç öyküsü?"
+],
+"req": [
+"Öykü ne olursa olsun her hastaya gebelik testi",
+"Pozitifse hCG düzeyi ne olursa olsun transvajinal USG",
+"Serbest sıvı için yatak başı USG",
+"Kan grubu, Rh ve hemogram"
+],
+"rule": [
+"Şunlar olmadan taburcu etme: gebelik testi negatif veya gebelik rahim içinde görüldü",
+"Kontrasepsiyon, sterilizasyon veya yakında adet görme gebeliği dışlamaz",
+"Test pozitif, uterus boş → bugün kadın doğum"
+],
+"card": "168"
+},
+{
+"id": "n08",
+"t": "İdrar yapma güçlüğüyle bel ağrısı",
+"looks": "Mekanik bel ağrısı",
+"is": "Kauda ekina sendromu",
+"ask": [
+"İdrara başlama güçlüğü, retansiyon veya inkontinans?",
+"Bacak arasında veya silerken uyuşma?",
+"Her iki bacakta güçsüzlük veya ağrı?",
+"Cinsel işlevde veya barsak kontrolünde değişiklik?",
+"Kanser?"
+],
+"req": [
+"Perineal duyu ve anal tonus",
+"Mesane USG ile rezidü idrar",
+"Acil lumbosakral MR"
+],
+"rule": [
+"Şunlar olmadan taburcu etme: perineal duyu, bacak gücü ve idrar yapma normal ve kayıtlı",
+"Rezidü idrar > 200 ml şüpheyi artırır, düşük hacim dışlamaz",
+"Klinik şüphe → bugün MR ve omurga cerrahisi, ayaktan değil"
+],
+"card": "113"
+},
+{
+"id": "n09",
+"t": "Göründüğünden çok daha ağrılı kırmızı bacak",
+"looks": "Selülit",
+"is": "Nekrotizan fasiit",
+"ask": [
+"Kaç saattir yayılıyor?",
+"Kızarık alanın ötesinde ağrı veya uyuşuk cilt?",
+"Diyabet, immünsüpresyon, siroz veya damar içi madde?",
+"Yakında yara, cerrahi, suçiçeği veya doğum?"
+],
+"req": [
+"Sınırı çiz, 1-2 saat sonra yeniden muayene et",
+"Laktat, kreatinin, sodyum, CK, hemogram, CRP",
+"Hasta başında cerrahi konsültasyon",
+"BT yalnızca cerrahiyi geciktirmiyorsa"
+],
+"rule": [
+"Şunlar olmadan taburcu etme: ağrı orantılı ve yeniden muayenede sınır ilerlememiş",
+"Bül, mor cilt, krepitasyon veya şok → ameliyathane",
+"Düşük LRINEC veya normal grafi dışlamaz"
+],
+"card": "080"
+},
+{
+"id": "n10",
+"t": "Yumuşak batınla dayanılmaz karın ağrısı",
+"looks": "Gastroenterit veya kabızlık",
+"is": "Akut mezenter iskemi",
+"ask": [
+"Atriyal fibrilasyon veya yakında infarktüs?",
+"Ani başlangıç, ardından kusma veya ishal?",
+"Önceki aylarda yemek sonrası ağrı ve kilo kaybı?",
+"Geçirilmiş pıhtı veya atlanmış antikoagülan?"
+],
+"req": [
+"Hemen trifazik BT anjiyografi, kreatinini bekleme",
+"Laktat ve kan gazı",
+"EKG",
+"Acil cerrahi konsültasyon"
+],
+"rule": [
+"Şunlar olmadan taburcu etme: ağrı orantısızsa BT anjiyografi normal",
+"Normal laktat dışlamaz",
+"İshali olmayan yaşlıya gastroenterit tanısı koyma"
+],
+"card": "164"
+},
+{
+"id": "n11",
+"t": "Vasküler riskli hastada vertigo ve kusma",
+"looks": "Labirentit",
+"is": "Serebellar veya beyin sapı inmesi",
+"ask": [
+"Sürekli mi, yalnızca baş hareketiyle mi?",
+"Desteksiz ayakta durup yürüyebiliyor mu?",
+"Baş veya boyun ağrısı, çift görme, konuşma veya yutma güçlüğü?",
+"Yeni işitme kaybı?",
+"Hipertansiyon, diyabet, atriyal fibrilasyon, boyun travması?"
+],
+"req": [
+"Yürüyüş: hastayı yürüt",
+"Nistagmuslu sürekli vertigoda eğitimli hekimce HINTS",
+"Santral bulgu varsa difüzyon MR ve BT anjiyografi",
+"Kan şekeri ve EKG"
+],
+"rule": [
+"Şunlar olmadan taburcu etme: hasta desteksiz yürüyor ve santral bulgusu yok",
+"Normal BT posterior fossa inmesini dışlamaz",
+"İlk 48 saatte MR normalse ve şüphe sürüyorsa tekrarla"
+],
+"card": "110"
+},
+{
+"id": "n12",
+"t": "Peteşi veya şiddetli ekstremite ağrısıyla grip benzeri tablo",
+"looks": "İnfluenza",
+"is": "Meningokok sepsisi veya menenjiti",
+"ask": [
+"Başlangıçtan bu yana kaç saat geçti?",
+"Ciltte yeni leke var mı?",
+"Baş ağrısı, boyun ağrısı veya ışıktan rahatsızlık?",
+"Vakayla temas, yurtta kalma, dalak yokluğu?"
+],
+"req": [
+"Tamamen soy ve lekelere bardakla bas",
+"Laktat, kan kültürü, hemogram, koagülasyon",
+"Kontrendikasyon yoksa lomber ponksiyon, antibiyotiği geciktirmeden"
+],
+"rule": [
+"Şunlar olmadan taburcu etme: tüm cilt muayene edildi ve vital bulgular normal",
+"Ateş + basmakla solmayan leke → hemen seftriakson 2 g IV",
+"Ense sertliği olmaması dışlamaz"
+],
+"card": "075"
+},
+{
+"id": "n13",
+"t": "Aynı evde birkaç kişide baş ağrısı ve bulantı",
+"looks": "Viral enfeksiyon veya gıda zehirlenmesi",
+"is": "Karbonmonoksit zehirlenmesi",
+"ask": [
+"Aynı yerde başka biri veya evcil hayvan hasta mı?",
+"Soba, ocak, kombi, jeneratör veya yangın?",
+"Dışarı çıkınca düzeliyor mu?",
+"Kısa bile olsa bayıldı mı?",
+"Gebe mi?"
+],
+"req": [
+"CO-oksimetreyle karboksihemoglobin, venöz veya arteriyel",
+"EKG ve troponin",
+"Laktat ve gebelik testi"
+],
+"rule": [
+"Şunlar olmadan taburcu etme: karboksihemoglobin biliniyor, maruziyetten geçen süre ve verilen oksijenle yorumlandı",
+"Pulse oksimetrede normal SpO2 hiçbir şeyi dışlamaz",
+"Kaynak kontrol edilmeden kimse eve dönmez"
+],
+"card": "135"
+},
+{
+"id": "n14",
+"t": "Genç hastada kusma ve karın ağrısı",
+"looks": "Gastroenterit",
+"is": "Diyabetik ketoasidoz",
+"ask": [
+"Son haftalarda daha çok susama ve idrara çıkma?",
+"Kilo kaybı?",
+"Diyabet, atlanmış insülin veya pompa arızası?",
+"SGLT2 inhibitörü?"
+],
+"req": [
+"Kusan herkese parmak ucu kan şekeri",
+"Kan ketonu, yoksa idrar ketonu",
+"Venöz gaz ve elektrolitler"
+],
+"rule": [
+"Şunlar olmadan taburcu etme: kan şekeri biliniyor; yüksekse veya SGLT2 inhibitörü alıyorsa keton ve pH normal",
+"Temiz akciğerle derin solunum asidozdur, anksiyete değil",
+"SGLT2 inhibitörü, gebelik veya açlıkta normal kan şekeri dışlamaz"
+],
+"card": "058"
+},
+{
+"id": "n15",
+"t": "Genç erkekte alt karın ağrısı ve kusma",
+"looks": "Apandisit veya kolik",
+"is": "Testis torsiyonu",
+"ask": [
+"Tam başlangıç saati?",
+"Kısa süreli veya geçmişte bile olsa testis ağrısı?",
+"Aniden mi, uykuda mı başladı?",
+"Ateş veya idrarda yanma?"
+],
+"req": [
+"Karın ağrısı olan her erkekte testisleri muayene et",
+"Kremaster refleksi, yukarıda veya yatay testis",
+"Hemen üroloji. Doppler yalnızca cerrahiyi geciktirmiyorsa"
+],
+"rule": [
+"Şunlar olmadan taburcu etme: her iki testis muayene edildi ve normal",
+"Yüksek şüphe → başlangıçtan sonra 6 saat içinde eksplorasyon, USG bekleme",
+"Tipik ağrıda normal Doppler dışlamaz"
+],
+"card": "167"
+},
+{
+"id": "n16",
+"t": "Antikoagülan alan yaşlıda basit düşme",
+"looks": "Basit ezik",
+"is": "İntrakraniyal kanama",
+"ask": [
+"Hangi antikoagülan veya antiagregan, son doz saati?",
+"Başını bir yere çarptı mı?",
+"Baş ağrısı, kusma veya davranış değişikliği?",
+"Neden düştü: senkop, inme, enfeksiyon?"
+],
+"req": [
+"GKS 15 ve semptomsuz bile olsa beyin BT",
+"Varfarin alıyorsa INR, hemogram, kreatinin",
+"Servikal omurga değerlendirmesi ve kalça muayenesi"
+],
+"rule": [
+"Şunlar olmadan taburcu etme: BT normal ve 24 saat hastayı izleyecek biri var",
+"Normal BT'den sonra yeni semptom → tekrarla",
+"BT'de kanama → antikoagülanı hemen geri çevir"
+],
+"card": "144"
+},
+{
+"id": "n17",
+"t": "Sadece halsiz veya her zamanki gibi olmayan yaşlı",
+"looks": "Yaşlılık veya demans",
+"is": "Sepsis",
+"ask": [
+"3 gün önce nasıldı?",
+"Yiyor, içiyor, idrar yapıyor mu?",
+"Yeni konfüzyon veya düşme?",
+"Sonda, bası yarası, yakında yatış veya antibiyotik?"
+],
+"req": [
+"Solunum sayısı dahil tam vital bulgular ve NEWS2",
+"Laktat, hemogram, kreatinin, kan şekeri, elektrolitler",
+"İdrar, akciğer grafisi, cilt ve batın",
+"EKG ve troponin"
+],
+"rule": [
+"Şunlar olmadan taburcu etme: kanıtlanmış neden var ve vital bulgular bazalde",
+"Yaşlıda ateş olmaması enfeksiyonu dışlamaz",
+"Üriner semptom yokken idrardaki bakteriyi suçlayıp aramayı bırakma"
+],
+"card": "074"
+},
+{
+"id": "n18",
+"t": "Kemoterapi sonrası ateş, görünümü iyi",
+"looks": "Viral enfeksiyon",
+"is": "Febril nötropeni",
+"ask": [
+"Son kemoterapi tarihi?",
+"Evde en yüksek ateş?",
+"Santral kateter var mı, kullanılınca titreme oluyor mu?",
+"Önceden dirençli bakteri?"
+],
+"req": [
+"Acil formüllü hemogram",
+"Kan kültürü: periferik ve kateterden",
+"Laktat, kreatinin, karaciğer testleri, solunum semptomu varsa akciğer grafisi"
+],
+"rule": [
+"Şunlar olmadan taburcu etme: nötrofil sayısı biliniyor",
+"İlk antibiyotik dozu 60 dk içinde, sonuçlardan önce",
+"Yalnızca MASCC ≥ 21, stabil, desteği olan ve onkolojinin onayladığı hasta eve gidebilir"
+],
+"card": "081"
+},
+{
+"id": "n19",
+"t": "Ateşle sırt ağrısı",
+"looks": "Kas ağrısı veya böbrek enfeksiyonu",
+"is": "Spinal epidural apse",
+"ask": [
+"Damar içi madde, diyabet, immünsüpresyon veya diyaliz?",
+"Yakında bakteriyemi, spinal enjeksiyon veya cerrahi?",
+"Gece ağrısı veya tek noktada ağrı?",
+"Güçsüzlük, uyuşma veya idrar yapma güçlüğü?"
+],
+"req": [
+"CRP ve sedimantasyon, hemogram, 2 set kan kültürü",
+"Kontrastlı tüm spinal MR",
+"Nörolojik muayene ve rezidü idrar"
+],
+"rule": [
+"Şunlar olmadan taburcu etme: MR normal veya risk faktörü ve defisit yokken her iki inflamatuvar belirteç normal",
+"Defisiti bekleme: paralizi ortaya çıkınca kalıcı olabilir",
+"Ateş, sırt ağrısı ve defisit → hemen MR, antibiyotik ve cerrah"
+],
+"card": "113"
+},
+{
+"id": "n20",
+"t": "Yakın zamanda enfeksiyon sonrası karıncalanma ve bacaklarda ağırlık",
+"looks": "Anksiyete veya yorgunluk",
+"is": "Guillain-Barré sendromu",
+"ask": [
+"Ayaklardan yukarı çıkıyor mu?",
+"Son 6 haftada ishal veya solunum yolu enfeksiyonu?",
+"Merdiven çıkma veya ayağa kalkma güçlüğü?",
+"Yutma, solunum veya yüz hareketlerinde güçlük?"
+],
+"req": [
+"Refleksler: azalmış veya yok",
+"Zorlu vital kapasite, 2-4 saatte bir tekrarla",
+"Potasyum, CK, EKG",
+"Lomber ponksiyon ve nöroloji"
+],
+"rule": [
+"Şunlar olmadan taburcu etme: kas gücü, refleksler ve yürüyüş normal",
+"Normal SpO2 güven vermez: geç düşer",
+"Vital kapasite < 20 ml/kg veya hızlı düşüş → YBÜ"
+],
+"card": "111"
+},
+{
+"id": "n21",
+"t": "20. gebelik haftasından sonra üst karın ağrısı veya baş ağrısı",
+"looks": "Mide yanması veya gerilim baş ağrısı",
+"is": "Ağır preeklampsi veya HELLP sendromu",
+"ask": [
+"Kaç haftalık gebe veya doğumdan sonra kaç gün geçti?",
+"Işık çakması veya bulanık görme?",
+"Ani şişlik, bulantı veya kırgınlık?",
+"Bu veya önceki gebelikte yüksek tansiyon?"
+],
+"req": [
+"Doğru ölçülmüş TA, ≥ 160/110 mmHg ise 15 dk içinde tekrar",
+"Trombosit, transaminazlar, kreatinin, LDH",
+"İdrarda protein/kreatinin oranı",
+"Fetal değerlendirme ve kadın doğum"
+],
+"rule": [
+"Şunlar olmadan taburcu etme: TA < 140/90 mmHg, trombosit ve transaminazlar normal",
+"Doğumdan sonra 6 haftaya kadar görülebilir",
+"HELLP, TA normalken ve idrarda protein yokken olabilir"
+],
+"card": "173"
+},
+{
+"id": "n22",
+"t": "Steroid kullanan hastada kusma ve düşük TA",
+"looks": "Gastroenterit",
+"is": "Adrenal kriz",
+"ask": [
+"Herhangi bir yoldan steroid; ne zaman kesildi veya atlandı?",
+"Addison hastalığı, hipofiz veya adrenal cerrahisi?",
+"Yakında enfeksiyon, cerrahi veya travma?",
+"Kontrol noktası inhibitörü immünoterapisi?"
+],
+"req": [
+"Sodyum, potasyum, kan şekeri, kreatinin",
+"Mümkünse kortizol ve ACTH, tedaviyi geciktirmeden",
+"Tetikleyici ara: enfeksiyon, infarktüs"
+],
+"rule": [
+"Şunlar olmadan taburcu etme: TA sıvısız normal ve oral steroidi tolere ediyor",
+"Şüphelenirsen: hemen hidrokortizon 100 mg IV veya IM",
+"Steroid bağımlı hastada kusma = enjeksiyon, tablet değil"
+],
+"card": "065"
+},
+{
+"id": "n23",
+"t": "Tropikal bölge seyahati sonrası ateş",
+"looks": "İnfluenza",
+"is": "Sıtma",
+"ask": [
+"Hangi ülkeler, ne zaman döndü?",
+"Profilaksi: hangi ilaç, tamamlandı mı?",
+"Şimdi olmasa bile son günlerde ateş?",
+"Gebe, dalaksız veya immünsüprese mi?",
+"Koyu idrar, sarılık veya konfüzyon?"
+],
+"req": [
+"Bugün hızlı test, kalın damla ve ince yayma",
+"Negatifse 12-24 saatte bir, en fazla 3 kez tekrarla",
+"Hemogram, kan şekeri, kreatinin, bilirubin, laktat"
+],
+"rule": [
+"Şunlar olmadan taburcu etme: ilk test negatif ve tekrarları planlandı",
+"Profilaksi sıtmayı dışlamaz",
+"Falciparum veya herhangi bir ağırlık bulgusu → yatır, ağırsa IV artesunat"
+],
+"card": "085"
+},
+{
+"id": "n24",
+"t": "Çok sayıda parasetamol almış, kendini iyi hissediyor",
+"looks": "Zehirlenme yok",
+"is": "Karaciğer yetmezliği öncesi parasetamol zehirlenmesi",
+"ask": [
+"Kesin miktar, ürün ve saat?",
+"Tek doz mu, saatler veya günler içinde tekrarlı mı?",
+"Başka ilaç veya alkol?",
+"Kendine zarar verme niyeti var mıydı?"
+],
+"req": [
+"Alımdan ≥ 4 saat sonra parasetamol düzeyi",
+"ALT, INR, kreatinin, venöz gaz",
+"EKG ve endikasyona göre diğer ilaç düzeyleri"
+],
+"rule": [
+"Şunlar olmadan taburcu etme: düzey tedavi çizgisinin altında ve ALT normal",
+"Saati bilinmeyen, aralıklı alım veya toksik dozla > 8 saat → düzeyi beklemeden asetilsisteine başla",
+"İlk 24 saatte semptom olmaması bir şey ifade etmez. Her zaman psikiyatrik değerlendirme"
+],
+"card": "126"
+},
+{
+"id": "n25",
+"t": "Alçı içinde veya darbe sonrası artan bacak ağrısı",
+"looks": "Beklenen kırık ağrısı",
+"is": "Kompartman sendromu",
+"ask": [
+"Analjeziye rağmen artıyor mu?",
+"Parmaklar hareket ettirilince ağrıyor mu?",
+"Karıncalanma veya uyuşma?",
+"Ezilme, sıkı bandaj veya antikoagülan?"
+],
+"req": [
+"Alçıyı ve tüm sargıları cilde kadar aç",
+"Pasif germe ağrısı, gerginlik, duyu. 30-60 dk'da bir tekrarla",
+"Şüphede veya bilinçsiz hastada kompartman basıncı",
+"CK, potasyum, kreatinin"
+],
+"rule": [
+"Şunlar olmadan taburcu etme: ağrı kontrol altında ve pasif germe ağrısız",
+"Nabzın palpe edilmesi dışlamaz",
+"Klinik tanı → 6 saat içinde fasyotomi, tetkik bekleme"
+],
+"card": "152"
+}
+]

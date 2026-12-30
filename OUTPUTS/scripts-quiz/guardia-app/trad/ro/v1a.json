@@ -1,0 +1,1928 @@
+[
+{
+"id": "001",
+"sp": "cardio",
+"t": "Primele 10 minute de durere toracică",
+"s": "Înainte să știi cauza: exclude ce ucide",
+"sev": "max",
+"k": [
+[
+"10 min",
+"până citești primul EKG"
+],
+[
+"5 cauze letale",
+"IMA, aortă, EP, pneumotorax, esofag"
+],
+[
+"HEART ≤ 3",
+"risc mic dacă troponina e negativă"
+]
+],
+"ask": [
+"EKG cu 12 derivații în < 10 min; adaugă V7-V9 și V3R-V4R dacă e inferior sau neclar",
+"Troponină înalt sensibilă la 0 și 1-3 h",
+"Radiografie toracică, TA la ambele brațe",
+"Hemogramă, creatinină, ionogramă, glicemie",
+"Ecografie la pat dacă e instabil"
+],
+"pearl": "Un singur EKG normal nu exclude nimic: repetă-l la 15-30 min cât timp are durere.",
+"steps": [
+{
+"h": "Monitor și acces i.v.",
+"d": [
+"Oxigen doar dacă SpO₂ < 90%"
+],
+"n": "Defibrilatorul lângă pat."
+},
+{
+"h": "SCA probabil, disecție puțin probabilă",
+"d": [
+"Aspirină · 162-325 mg mestecată"
+],
+"n": "Omite doar la alergie reală sau hemoragie majoră."
+},
+{
+"h": "Durere ischemică, TAs ≥ 100",
+"d": [
+"Nitroglicerină · 0,4 mg sublingual"
+],
+"n": "La 5 min, până la 3 doze."
+},
+{
+"h": "Durerea persistă",
+"d": [
+"Morfină · 2-4 mg i.v. lent"
+],
+"n": "Repetă la 5-15 min. Poate întârzia absorbția inhibitorilor P2Y12 orali."
+},
+{
+"h": "Supradenivelare ST?",
+"d": [],
+"n": "Treci la protocolul STEMI; nu aștepta troponina."
+}
+],
+"warn": [
+"Nitrați în infarctul de VD sau cu sildenafil ori vardenafil < 24 h, tadalafil < 48 h: hipotensiune severă",
+"Anticoagularea unei dureri sfâșietoare iradiate în spate înainte să excluzi disecția",
+"Ameliorarea la nitroglicerină sau antiacide nu exclude SCA",
+"Externare cu o singură troponină precoce"
+],
+"call": [
+"Supradenivelare ST, șoc sau durere refractară → cardiolog și sala de cateterism acum",
+"Suspiciune de disecție → angio-CT și chirurg"
+],
+"out": [
+"Al doilea EKG comparat cu primul",
+"Troponină seriată făcută",
+"Scor HEART notat",
+"Funcții vitale și durere reverificate"
+],
+"kw": [
+"durere în piept",
+"angină",
+"apăsare în piept",
+"troponină",
+"Scorul HEART",
+"SCA"
+],
+"ref": "AHA/ACC 2021 Chest Pain, ESC 2023 ACS",
+"ecg": [
+[
+"Supradenivelare ST",
+"stemi"
+],
+[
+"Subdenivelare ST",
+"stdep"
+],
+[
+"Normal: repetă-l",
+"normal"
+]
+]
+},
+{
+"id": "002",
+"sp": "cardio",
+"t": "STEMI",
+"s": "Supradenivelare ST persistentă cu simptome ischemice",
+"sev": "max",
+"k": [
+[
+"≤ 90 min",
+"de la primul contact la PCI"
+],
+[
+"≤ 120 min",
+"dacă e transferat pentru PCI"
+],
+[
+"< 30 min",
+"până la tromboliză dacă PCI întârzie"
+]
+],
+"ask": [
+"EKG cu 12 derivații; V4R, V7-V9 dacă e inferior",
+"Troponina: nu o aștepta",
+"Hemogramă, creatinină, coagulare",
+"Contraindicații de tromboliză, ora debutului"
+],
+"pearl": "Infarct posterior: doar subdenivelare ST în V1-V3. Înregistrează V7-V9.",
+"steps": [
+{
+"h": "Antiagregant acum",
+"d": [
+"Aspirină · 162-325 mg mestecată"
+],
+"n": "Apoi 75-100 mg zilnic."
+},
+{
+"h": "PCI disponibil la timp",
+"d": [
+"Ticagrelor · 180 mg p.o. sau prasugrel · 60 mg p.o.",
+"Heparină · 70-100 UI/kg i.v. bolus"
+],
+"n": "Sau clopidogrel 600 mg p.o. Fără prasugrel după AVC sau AIT."
+},
+{
+"h": "PCI > 120 min și debut < 12 h: tromboliză",
+"d": [
+"Tenecteplază · i.v. bolus în 5 s"
+],
+"n": "< 60 kg 30 mg · 60-69 kg 35 mg · 70-79 kg 40 mg · 80-89 kg 45 mg · ≥ 90 kg 50 mg. Jumătate de doză de la 75 de ani. Sau streptokinază 1,5 milioane UI i.v. în 30-60 min."
+},
+{
+"h": "Cu tromboliza",
+"d": [
+"Clopidogrel · 300 mg p.o.",
+"Enoxaparină · 30 mg i.v., apoi 1 mg/kg s.c. la 12 h"
+],
+"n": "Primele 2 doze s.c. max. 100 mg. Vârsta ≥ 75: clopidogrel 75 mg, fără enoxaparină i.v., 0,75 mg/kg s.c. (primele 2 max. 75 mg). ClCr < 30: doza s.c. la 24 h."
+},
+{
+"h": "Statină",
+"d": [
+"Atorvastatină · 80 mg p.o."
+]
+}
+],
+"warn": [
+"Să amâni reperfuzia pentru troponină",
+"Nitrați în infarctul de ventricul drept sau cu TAs < 90",
+"Tromboliză cu hemoragie activă, posibilă disecție, orice hemoragie intracraniană în antecedente sau AVC ischemic < 3 luni (ESC: 6)",
+"Betablocant i.v. în insuficiență cardiacă sau șoc"
+],
+"call": [
+"Orice STEMI → sala de cateterism",
+"După tromboliză → transfer; scădere ST < 50% la 60-90 min → PCI de salvare"
+],
+"out": [
+"EKG la 60-90 min după tromboliză",
+"Orele notate",
+"Padelele lipite",
+"Verificarea sângerării"
+],
+"kw": [
+"atac de cord",
+"infarct miocardic",
+"Supradenivelare ST",
+"tromboliză",
+"PCI"
+],
+"ref": "ACC/AHA 2025 ACS, ESC 2023 ACS",
+"ecg": [
+[
+"Supradenivelare ST",
+"stemi"
+],
+[
+"Posterior: V1-V3",
+"stdep"
+]
+]
+},
+{
+"id": "003",
+"sp": "cardio",
+"t": "NSTEMI și angină instabilă",
+"s": "Durere ischemică fără supradenivelare ST persistentă",
+"sev": "high",
+"k": [
+[
+"< 2 h",
+"coronarografie dacă riscul e foarte mare"
+],
+[
+"< 24 h",
+"coronarografie dacă riscul e mare"
+],
+[
+"0 și 1-3 h",
+"hs-troponină seriată"
+]
+],
+"ask": [
+"EKG cu 12 derivații, repetă la durere",
+"Troponină înalt sensibilă la 0 și 1-3 h",
+"Creatinină, hemogramă, K⁺, glicemie",
+"Ecografie: cinetică parietală și funcția VS"
+],
+"pearl": "Subdenivelarea ST în ≥ 6 derivații plus supradenivelare în aVR sugerează boală de trunchi comun sau multivasculară.",
+"steps": [
+{
+"h": "Aspirină",
+"d": [
+"Aspirină · 162-325 mg mestecată"
+],
+"n": "Apoi 75-100 mg zilnic."
+},
+{
+"h": "Anticoagulează: alege unul",
+"d": [
+"Enoxaparină · 1 mg/kg s.c. la 12 h",
+"Fondaparinux · 2,5 mg s.c. zilnic",
+"Heparină · 60 UI/kg i.v. (max. 4000), apoi 12 UI/kg/h (max. 1000/h)"
+],
+"n": "ClCr < 30: enoxaparină la 24 h; fără fondaparinux sub 20 (ESC) sau 30 (prospect SUA)."
+},
+{
+"h": "Al doilea antiagregant",
+"d": [
+"Ticagrelor · 180 mg p.o. sau clopidogrel · 300-600 mg p.o."
+],
+"n": "Momentul, cu cardiologul, dacă face coronarografie precoce. Prasugrel doar după ce se cunoaște anatomia."
+},
+{
+"h": "Durere persistentă",
+"d": [
+"Nitroglicerină · 10 mcg/min i.v."
+],
+"n": "50 mg în 250 ml glucoză 5% (200 mcg/ml): 3 ml/h. Crește cu 5-10 mcg/min la 5 min, max. 200 mcg/min; menține TAs ≥ 100."
+},
+{
+"h": "Fără insuficiență cardiacă, șoc sau bloc",
+"d": [
+"Metoprolol tartrat · 25 mg p.o.",
+"Atorvastatină · 80 mg p.o."
+]
+}
+],
+"warn": [
+"Două anticoagulante sau trecerea de la heparină la enoxaparină și invers",
+"Fibrinoliză fără supradenivelare ST: contraindicată",
+"Să ratezi sepsisul, EP, anemia sau tahiaritmia din spatele troponinei"
+],
+"call": [
+"Durere refractară, șoc, insuficiență cardiacă acută, TV/FV → coronarografie < 2 h",
+"Modificări ST dinamice sau NSTEMI confirmat → cardiolog, < 24 h"
+],
+"out": [
+"Fără durere",
+"EKG repetat fără durere",
+"Doza renală verificată",
+"Riscul de sângerare notat"
+],
+"kw": [
+"NSTEMI",
+"angină instabilă",
+"Subdenivelare ST",
+"troponină",
+"SCA"
+],
+"ref": "ACC/AHA 2025 ACS, ESC 2023 ACS",
+"ecg": [
+[
+"Subdenivelare ST",
+"stdep"
+]
+]
+},
+{
+"id": "004",
+"sp": "cardio",
+"t": "Infarct de ventricul drept",
+"s": "STEMI inferior cu hipotensiune și plămâni curați",
+"sev": "max",
+"k": [
+[
+"V4R",
+"supradenivelare ST ≥ 1 mm"
+],
+[
+"Plămâni curați",
+"cu jugulare turgescente"
+],
+[
+"Fără nitrați",
+"dependent de presarcină"
+]
+],
+"ask": [
+"EKG cu derivații drepte (V3R-V4R) la orice STEMI inferior",
+"Ecografie la pat: VD dilatat, hipokinetic; exclude tamponada",
+"Troponină, K⁺, Mg²⁺, creatinină, lactat"
+],
+"pearl": "Supradenivelarea ST mai mare în III decât în II arată spre coronara dreaptă și afectarea VD.",
+"steps": [
+{
+"h": "Reperfuzează: acesta e tratamentul",
+"d": [
+"Aspirină · 162-325 mg mestecată"
+],
+"n": "PCI primar sau tromboliză dacă PCI > 120 min. Aceleași medicamente ca în STEMI."
+},
+{
+"h": "Hipotensiv, fără congestie",
+"d": [
+"NaCl 0,9% · 250 ml i.v. în 10 min"
+],
+"n": "Repetă o dată sau de două ori doar dacă TA crește. Oprește dacă jugularele se umplu sau VD se dilată."
+},
+{
+"h": "Încă hipotensiv",
+"d": [
+"Noradrenalină · 0,05-0,1 mcg/kg/min i.v."
+],
+"n": "8 mg în 250 ml glucoză 5% (32 mcg/ml). Titrează la TAM ≥ 65."
+},
+{
+"h": "Debitul rămâne mic",
+"d": [
+"Dobutamină · 2,5 mcg/kg/min i.v."
+],
+"n": "250 mg în 250 ml glucoză 5% (1 mg/ml). Până la 10-20 mcg/kg/min."
+},
+{
+"h": "Bradicardie",
+"d": [
+"Atropină · 1 mg i.v."
+],
+"n": "La 3-5 min, max. 3 mg. Fără răspuns → stimulare, ideal cu sincronism AV."
+}
+],
+"warn": [
+"Nitroglicerina, morfina sau diureticele pot provoca colaps",
+"Litri de ser fiziologic: un VD supradestins comprimă VS",
+"Betablocant cu hipotensiune sau bloc AV",
+"PEEP mare: crește postsarcina VD"
+],
+"call": [
+"Toate → sala de cateterism acum",
+"Șoc în ciuda unui medicament vasoactiv → ATI și centru cu suport mecanic"
+],
+"out": [
+"V4R înregistrat",
+"TA după fiecare bolus",
+"Ritm: bloc AV sau FA?",
+"Diureză și lactat"
+],
+"kw": [
+"infarct inferior",
+"infarct de VD",
+"hipotensiune",
+"V4R",
+"turgescență jugulară"
+],
+"ref": "ACC/AHA 2025 ACS, ESC 2023 ACS",
+"ecg": [
+[
+"Supradenivelare ST inferioară",
+"stemi"
+],
+[
+"Adesea cu bloc AV",
+"avb3"
+]
+]
+},
+{
+"id": "005",
+"sp": "cardio",
+"t": "Disecție acută de aortă",
+"s": "Durere bruscă severă toracică sau de spate, deficit de puls sau diferență de TA",
+"sev": "max",
+"k": [
+[
+"FC < 60",
+"prima țintă"
+],
+[
+"TAs 100-120",
+"a doua țintă"
+],
+[
+"Tip A",
+"operație acum"
+]
+],
+"ask": [
+"Angio-CT de aortă completă, sincronizat EKG dacă se poate",
+"TA la ambele brațe, pulsuri, examen neurologic",
+"Ecografie la pat: revărsat, insuficiență aortică, fald",
+"EKG, troponină, creatinină, lactat, probă de compatibilitate"
+],
+"pearl": "Întâi betablocant, apoi vasodilatator. Ordinea inversă crește stresul pe peretele aortei.",
+"steps": [
+{
+"h": "Tratează durerea",
+"d": [
+"Fentanil · 50-100 mcg i.v. lent"
+],
+"n": "Repetă la 5-10 min. Sau morfină 2-4 mg i.v."
+},
+{
+"h": "Întâi scade frecvența cardiacă",
+"d": [
+"Esmolol · 500 mcg/kg i.v. în 1 min, apoi 50 mcg/kg/min",
+"sau Labetalol · 20 mg i.v. în 2 min"
+],
+"n": "Esmolol 10 mg/ml, până la 200-300 mcg/kg/min. Labetalol: 40-80 mg la 10 min, max. 300 mg. Niciunul: metoprolol 5 mg i.v. în 2 min, până la 3 doze."
+},
+{
+"h": "FC < 60, dar TAs > 120",
+"d": [
+"Nicardipină · 5 mg/h i.v."
+],
+"n": "25 mg în 250 ml (0,1 mg/ml). Crește cu 2,5 mg/h la 5-15 min, max. 15 mg/h. Alternativă: nitroprusiat 0,25-0,5 mcg/kg/min."
+},
+{
+"h": "Hipotensiv?",
+"d": [
+"Cristaloid balansat · 250-500 ml i.v.",
+"Sânge dacă e ruptă"
+],
+"n": "Tamponadă, ruptură, insuficiență aortică: operația nu așteaptă."
+}
+],
+"warn": [
+"Antiagregante, heparină sau tromboliză pentru un presupus infarct",
+"Vasodilatator fără controlul frecvenței",
+"O radiografie toracică normală nu o exclude",
+"Să măsori doar brațul cu presiunea mai mică"
+],
+"call": [
+"Tip A → chirurgie cardiacă imediat, transferă fără întârziere",
+"Tip B cu ischemie, ruptură sau durere refractară → chirurgie vasculară"
+],
+"out": [
+"FC și TAs la țintă, la brațul cu valoarea mai mare",
+"Durere controlată",
+"Pulsuri și examen neurologic reverificate",
+"Sânge compatibil pregătit"
+],
+"kw": [
+"durere sfâșietoare",
+"durere de spate",
+"deficit de puls",
+"aortă",
+"tip A",
+"mediastin lărgit"
+],
+"ref": "ACC/AHA 2022 Aortic Disease, ESC 2024 Aortic Diseases"
+},
+{
+"id": "006",
+"sp": "cardio",
+"t": "Fibrilație atrială cu alură ventriculară rapidă",
+"s": "QRS îngust neregulat, alură ventriculară > 110",
+"sev": "high",
+"k": [
+[
+"< 110/min",
+"ținta inițială de alură"
+],
+[
+"≥ 200 J",
+"sincron dacă e instabil"
+],
+[
+"24-48 h",
+"risc de tromb înainte de cardioversie"
+]
+],
+"ask": [
+"EKG cu 12 derivații: lățime QRS, preexcitație",
+"K⁺, Mg²⁺, creatinină, hemogramă, TSH",
+"Troponină dacă suspectezi ischemie",
+"Ecografie: FEVS înainte de diltiazem"
+],
+"pearl": "De ce e rapidă? Tratează întâi sepsisul, hemoragia, EP sau hipoxia.",
+"steps": [
+{
+"h": "Instabil?",
+"d": [
+"Cardioversie sincronă · ≥ 200 J bifazic"
+],
+"n": "Șoc, ischemie, edem pulmonar. Sedează."
+},
+{
+"h": "Stabil, fără insuficiență cardiacă",
+"d": [
+"Diltiazem · 0,25 mg/kg i.v. în 2 min",
+"sau Metoprolol · 5 mg i.v. în 2 min"
+],
+"n": "Diltiazem: 0,35 mg/kg după 15 min. Metoprolol: la 5 min, până la 3 doze."
+},
+{
+"h": "Insuficiență cardiacă sau FEVS mică",
+"d": [
+"Digoxină · 0,25-0,5 mg i.v. în 5 min",
+"sau Amiodaronă · 150 mg i.v. în 10 min"
+],
+"n": "Amiodaronă în 100 ml glucoză 5%; poate converti. Digoxină: apoi 0,25 mg la 6 h, max. 1,5 mg/24 h; mai puțin la vârstnici sau în insuficiență renală."
+},
+{
+"h": "Corectează electroliții",
+"d": [
+"K⁺ la ≥ 4 mEq/l",
+"Sulfat de magneziu · 2 g i.v. în 15-20 min"
+],
+"n": "În 100 ml NaCl 0,9%. Țintă Mg²⁺ ≥ 2 mg/dl (0,8 mmol/l)."
+},
+{
+"h": "Anticoagulează după scor",
+"d": [
+"Apixaban · 5 mg p.o. la 12 h",
+"sau Enoxaparină · 1 mg/kg s.c. la 12 h"
+],
+"n": "După CHA₂DS₂-VASc. Apixaban 2,5 mg dacă are 2 din: vârsta ≥ 80, ≤ 60 kg, creatinină ≥ 1,5 mg/dl (133 mcmol/l). Enoxaparină o dată pe zi dacă ClCr < 30."
+}
+],
+"warn": [
+"QRS larg neregulat = WPW: fără blocante ale nodului AV, fără amiodaronă",
+"Diltiazem sau verapamil cu FEVS mică",
+"Betablocant i.v. plus blocant de calciu i.v.: asistolă",
+"Cardioversie tardivă (> 24-48 h) fără anticoagulare sau ETE"
+],
+"call": [
+"Instabil, preexcitat sau necontrolat → cardiolog"
+],
+"out": [
+"Alură în repaus < 110",
+"TA stabilă",
+"Anticoagulare decisă",
+"Factor declanșator tratat"
+],
+"kw": [
+"FA",
+"palpitații",
+"puls neregulat",
+"alură rapidă",
+"inimă rapidă"
+],
+"ref": "ACC/AHA/ACCP/HRS 2023 AF, ESC 2024 AF, AHA 2025",
+"ecg": [
+[
+"FA",
+"af"
+],
+[
+"Larg neregulat: WPW",
+"wpw"
+]
+]
+},
+{
+"id": "007",
+"sp": "cardio",
+"t": "Fibrilație atrială preexcitată (WPW)",
+"s": "QRS rapid, neregulat, larg, cu formă variabilă",
+"sev": "max",
+"k": [
+[
+"> 200/min",
+"alură tipică"
+],
+[
+"≥ 200 J",
+"sincron dacă e instabil"
+],
+[
+"Fără blocante AV",
+"pot declanșa FV"
+]
+],
+"ask": [
+"EKG cu 12 derivații: RR neregulat, QRS care se schimbă de la o bătaie la alta",
+"EKG vechi: PR scurt și undă delta",
+"K⁺, Mg²⁺, creatinină",
+"EKG după conversie"
+],
+"pearl": "Rapid + larg + neregulat = FA preexcitată până la proba contrarie. Dacă ai dubii, cardioversie.",
+"steps": [
+{
+"h": "Padelele defibrilatorului lipite",
+"d": [],
+"n": "Poate deveni FV în câteva secunde."
+},
+{
+"h": "Instabil sau orice dubiu",
+"d": [
+"Cardioversie sincronă · ≥ 200 J bifazic"
+],
+"n": "Dacă apare FV sau aparatul nu poate sincroniza: șoc nesincronizat."
+},
+{
+"h": "Sedează dacă e conștient",
+"d": [
+"Etomidat · 0,1-0,15 mg/kg i.v.",
+"sau Midazolam · 1-2 mg i.v."
+],
+"n": "Nu amâna șocul electric dacă e în stare de șoc."
+},
+{
+"h": "Stabil: alege unul",
+"d": [
+"Procainamidă · 20-50 mg/min i.v., max. 17 mg/kg",
+"sau Ibutilidă · 1 mg i.v. în 10 min"
+],
+"n": "Procainamidă 1 g în 100 ml NaCl 0,9% (10 mg/ml): 2-5 ml/min. Oprește la hipotensiune sau dacă QRS se lărgește > 50%. Ibutilidă < 60 kg: 0,01 mg/kg. Dacă nu ai niciuna → cardioversie electrică."
+}
+],
+"warn": [
+"Adenozina, verapamilul, diltiazemul, betablocantele și digoxina pot provoca FV",
+"Și amiodarona i.v. e contraindicată aici",
+"Să o citești ca TV și să dai verapamil",
+"Ibutilidă sau procainamidă cu QT lung sau K⁺/Mg²⁺ mic"
+],
+"call": [
+"Toate → cardiolog sau electrofiziolog: ablația căii accesorii",
+"FV sau cardioversie eșuată → echipa de resuscitare și ATI"
+],
+"out": [
+"EKG în ritm sinusal: undă delta?",
+"QTc și QRS după medicamente",
+"Monitorizare ≥ 4 h după ibutilidă",
+"Știe că trebuie să evite blocantele nodului AV"
+],
+"kw": [
+"Wolff-Parkinson-White",
+"undă delta",
+"cale accesorie",
+"larg neregulat",
+"palpitații"
+],
+"ref": "ACC/AHA/ACCP/HRS 2023 AF, AHA 2025",
+"ecg": [
+[
+"FA preexcitată",
+"wpw"
+]
+]
+},
+{
+"id": "008",
+"sp": "cardio",
+"t": "Flutter atrial",
+"s": "Tahicardie regulată în jur de 150 cu unde în dinți de fierăstrău",
+"sev": "high",
+"k": [
+[
+"150/min",
+"gândește-te la flutter 2:1"
+],
+[
+"200 J",
+"cardioversie sincronă"
+],
+[
+"Ca la FA",
+"prevenirea AVC"
+]
+],
+"ask": [
+"EKG cu 12 derivații: DII, DIII, aVF și V1",
+"K⁺, Mg²⁺, creatinină, TSH",
+"Ecografie: FEVS",
+"EP, sepsis, BPOC, ischemie?"
+],
+"pearl": "O alură fixă de 150 e flutter până la proba contrarie. Adenozina îl demască, dar nu îl oprește.",
+"steps": [
+{
+"h": "Instabil?",
+"d": [
+"Cardioversie sincronă · 200 J bifazic"
+],
+"n": "Crește energia dacă eșuează."
+},
+{
+"h": "Stabil, fără insuficiență cardiacă: scade alura",
+"d": [
+"Diltiazem · 0,25 mg/kg i.v. în 2 min",
+"sau Metoprolol · 5 mg i.v. în 2 min"
+],
+"n": "Diltiazem: 0,35 mg/kg după 15 min. Metoprolol: la 5 min, până la 3 doze."
+},
+{
+"h": "Insuficiență cardiacă sau FEVS mică",
+"d": [
+"Amiodaronă · 150 mg i.v. în 10 min"
+],
+"n": "În 100 ml glucoză 5%. Poate converti: verifică riscul de tromb."
+},
+{
+"h": "Controlul ritmului, risc de tromb exclus",
+"d": [
+"Cardioversie sincronă",
+"sau Ibutilidă · 1 mg i.v. în 10 min"
+],
+"n": "< 60 kg: 0,01 mg/kg. Repetă o dată după 10 min. Corectează întâi K⁺ și Mg²⁺; nu dacă are QTc lung sau FEVS mică."
+},
+{
+"h": "Anticoagulează ca în FA",
+"d": [
+"Apixaban · 5 mg p.o. la 12 h",
+"sau Enoxaparină · 1 mg/kg s.c. la 12 h"
+],
+"n": "După CHA₂DS₂-VASc; continuă ≥ 4 săptămâni după cardioversie."
+}
+],
+"warn": [
+"Să iei flutterul 2:1 drept tahicardie sinusală",
+"Flecainidă sau propafenonă singure: conducere 1:1 cu alure > 200",
+"Cardioversie după 24-48 h fără anticoagulare sau ETE",
+"Diltiazem cu FEVS mică"
+],
+"call": [
+"Instabilitate sau conducere 1:1 → cardioversie, cardiolog",
+"Primul episod → electrofiziolog"
+],
+"out": [
+"Repetă EKG",
+"Alură < 110 în repaus",
+"Anticoagulare decisă",
+"QTc monitorizat ≥ 4 h după ibutilidă"
+],
+"kw": [
+"flutter",
+"dinți de fierăstrău",
+"alură 150",
+"palpitații",
+"bloc 2:1"
+],
+"ref": "ACC/AHA/ACCP/HRS 2023 AF, AHA 2025",
+"ecg": [
+[
+"Flutter",
+"flutter"
+]
+]
+},
+{
+"id": "009",
+"sp": "cardio",
+"t": "Tahicardie supraventriculară (QRS îngust, regulată)",
+"s": "QRS îngust regulat, de obicei 150-220/min",
+"sev": "high",
+"k": [
+[
+"15 s",
+"suflă cu efort, apoi ridică picioarele"
+],
+[
+"6 → 12 → 12 mg",
+"secvența de adenozină"
+],
+[
+"100 J",
+"sincron dacă e instabil"
+]
+],
+"ask": [
+"EKG cu 12 derivații înainte și după conversie",
+"Traseu lung de ritm în timpul adenozinei",
+"K⁺ și Mg²⁺ dacă e recurentă",
+"Troponină doar la durere ischemică sau factori de risc"
+],
+"pearl": "Subdenivelarea ST e frecventă în TSV: judecă ischemia după conversie.",
+"steps": [
+{
+"h": "Instabil?",
+"d": [
+"Cardioversie sincronă · 100 J bifazic"
+],
+"n": "Adenozina e acceptabilă cât te pregătești."
+},
+{
+"h": "Valsalva modificată",
+"d": [],
+"n": "Semișezând, suflă 15 s la 40 mmHg, apoi întins cu picioarele ridicate la 45° timp de 15 s. Repetă o dată."
+},
+{
+"h": "Adenozină",
+"d": [
+"Adenozină · 6 mg i.v. rapid",
+"apoi 12 mg, apoi 12 mg"
+],
+"n": "Venă mare proximală, spălare cu 20 ml ser fiziologic. Așteaptă 1-2 min între doze. Începe cu 3 mg la cateter central, transplant cardiac, dipiridamol sau carbamazepină."
+},
+{
+"h": "Eșuează sau recidivează",
+"d": [
+"Verapamil · 5 mg i.v. în 2 min",
+"sau Diltiazem · 0,25 mg/kg i.v. în 2 min",
+"sau Metoprolol · 5 mg i.v. în 2 min"
+],
+"n": "Verapamil: în 3 min la vârstnici; 5-10 mg după 15-30 min, max. 20 mg."
+},
+{
+"h": "Tot în TSV",
+"d": [
+"Cardioversie sincronă · 100 J bifazic"
+],
+"n": "Cu sedare procedurală."
+}
+],
+"warn": [
+"Verapamil sau diltiazem cu QRS larg, hipotensiune sau FEVS mică",
+"Adenozină în astm activ sau QRS larg neregulat",
+"Adenozină injectată lent, în mână",
+"Să iei tahicardia sinusală drept TSV: caută sepsis, hemoragie, EP"
+],
+"call": [
+"Preexcitație, sincopă sau TSV refractară → cardiolog"
+],
+"out": [
+"EKG în ritm sinusal: undă delta?",
+"Fără simptome, TA normală",
+"Pacientul știe să facă Valsalva modificată",
+"Trimitere la electrofiziolog dacă recidivează"
+],
+"kw": [
+"TSV",
+"TRNAV",
+"palpitații",
+"adenozină",
+"Valsalva",
+"TPSV"
+],
+"ref": "ACC/AHA/HRS 2015 SVT, ESC 2019 SVT, AHA 2025",
+"ecg": [
+[
+"TSV",
+"svt"
+],
+[
+"După conversie",
+"normal"
+]
+]
+},
+{
+"id": "010",
+"sp": "cardio",
+"t": "Tahicardie ventriculară monomorfă stabilă",
+"s": "QRS regulat ≥ 120 ms, cu puls și TA",
+"sev": "max",
+"k": [
+[
+"≥ 120 ms",
+"QRS larg regulat"
+],
+[
+"100 J",
+"cardioversie sincronă"
+],
+[
+"Presupune TV",
+"până la proba contrarie"
+]
+],
+"ask": [
+"EKG cu 12 derivații, compară cu cel vechi",
+"K⁺, Mg²⁺, creatinină, troponină",
+"Digoxină, antiaritmice, triciclice?",
+"Ecografie: FEVS și cicatrice"
+],
+"pearl": "Infarct în antecedente plus tahicardie regulată cu QRS larg e TV, chiar dacă pacientul vorbește.",
+"steps": [
+{
+"h": "Padelele lipite. Instabil?",
+"d": [
+"Cardioversie sincronă · 100 J bifazic"
+],
+"n": "Apoi crește energia. Fără puls → defibrilează."
+},
+{
+"h": "Stabil: alege un medicament",
+"d": [
+"Procainamidă · 20-50 mg/min i.v., max. 17 mg/kg",
+"sau Amiodaronă · 150 mg i.v. în 10 min"
+],
+"n": "Procainamidă 1 g în 100 ml NaCl 0,9%; oprește la hipotensiune sau dacă QRS se lărgește > 50%; nu în insuficiență cardiacă sau QT lung. Amiodaronă în 100 ml glucoză 5%; se poate repeta."
+},
+{
+"h": "După amiodaronă",
+"d": [
+"Amiodaronă · 1 mg/min i.v. timp de 6 h, apoi 0,5 mg/min timp de 18 h"
+],
+"n": "900 mg în 500 ml glucoză 5% (1,8 mg/ml): 33 ml/h, apoi 17 ml/h. Max. 2,2 g/24 h."
+},
+{
+"h": "Alternativă",
+"d": [
+"Lidocaină · 1-1,5 mg/kg i.v."
+],
+"n": "Repetă 0,5-0,75 mg/kg la 5-10 min, max. 3 mg/kg."
+},
+{
+"h": "Un medicament eșuează",
+"d": [
+"Sedare + cardioversie sincronă · 100 J"
+],
+"n": "Fără al doilea antiaritmic."
+},
+{
+"h": "Corectează",
+"d": [
+"K⁺ la 4,5-5 mEq/l",
+"Sulfat de magneziu · 2 g i.v. în 15 min"
+]
+}
+],
+"warn": [
+"Verapamil sau diltiazem cu QRS larg: colaps",
+"Să presupui TSV pentru că e stabil",
+"Mai multe antiaritmice împreună",
+"Să ratezi hiperpotasemia sau intoxicația cu triciclice"
+],
+"call": [
+"Orice TV → cardiolog și pat monitorizat",
+"≥ 3 în 24 h → ATI, furtună electrică"
+],
+"out": [
+"EKG în ritm sinusal",
+"K⁺ și Mg²⁺ reverificate",
+"Ischemie evaluată",
+"ICD interogat"
+],
+"kw": [
+"TV",
+"QRS larg",
+"palpitații",
+"tahicardie cu complexe largi"
+],
+"ref": "AHA 2025, ESC 2022 Ventricular Arrhythmias",
+"ecg": [
+[
+"TV monomorfă",
+"vt"
+]
+]
+},
+{
+"id": "011",
+"sp": "cardio",
+"t": "Torsada vârfurilor",
+"s": "TV polimorfă cu QT lung",
+"sev": "max",
+"k": [
+[
+"QTc > 500 ms",
+"risc mare"
+],
+[
+"2 g i.v.",
+"magneziu, chiar dacă e normal"
+],
+[
+"K⁺ 4,5-5",
+"mEq/l, ținta"
+]
+],
+"ask": [
+"EKG cu 12 derivații în ritm sinusal: QTc",
+"K⁺, Mg²⁺, Ca²⁺, creatinină",
+"Lista de medicamente: antipsihotice, macrolide, chinolone, metadonă, antiaritmice, ondansetron",
+"Troponină"
+],
+"pearl": "TV polimorfă cu QT normal e de obicei ischemie: pacientul are nevoie de sala de cateterism, nu doar de magneziu.",
+"steps": [
+{
+"h": "Fără puls sau instabilă susținută",
+"d": [
+"Șoc nesincronizat · 120-200 J bifazic"
+],
+"n": "Energia aparatului sau maximum. Fără puls → RCP."
+},
+{
+"h": "Magneziu la toți",
+"d": [
+"Sulfat de magneziu · 2 g i.v. în 10-15 min"
+],
+"n": "În 100 ml glucoză 5%; în stop cardiac, în bolus. Se poate repeta o dată. Apoi 0,5-1 g/h; redu în insuficiență renală."
+},
+{
+"h": "Potasiu",
+"d": [
+"Clorură de potasiu · 10-20 mEq/h i.v."
+],
+"n": "Diluează la ≤ 40 mEq/l pe venă periferică. Peste 10 mEq/h doar cu EKG continuu. Țintă 4,5-5 mEq/l."
+},
+{
+"h": "Recidivează cu bradicardie sau pauze",
+"d": [
+"Stimulare overdrive · 90-110/min",
+"sau Izoprenalină · 2-10 mcg/min i.v."
+],
+"n": "Izoprenalină 1 mg în 250 ml glucoză 5% (4 mcg/ml): 30-150 ml/h. Nu în QT lung congenital sau ischemie."
+},
+{
+"h": "Oprește orice medicament care prelungește QT",
+"d": [],
+"n": "Inclusiv ondansetron și haloperidol."
+}
+],
+"warn": [
+"Amiodaronă, procainamidă sau sotalol: prelungesc și mai mult QT",
+"Să aștepți rezultatul magneziemiei",
+"Mod sincron: aparatul poate să nu descarce",
+"Ondansetron pentru greață"
+],
+"call": [
+"Toate → ATI sau USTACC",
+"Recurentă sau QT lung congenital → cardiolog, stimulare"
+],
+"out": [
+"QTc la câteva ore până la < 500 ms",
+"K⁺ și Mg²⁺ la 2-4 h",
+"Reflexe și respirație sub magneziu",
+"Medicamentul vinovat notat"
+],
+"kw": [
+"QT lung",
+"TV polimorfă",
+"sincopă",
+"magneziu",
+"QRS răsucit"
+],
+"ref": "AHA 2025, ESC 2022 Ventricular Arrhythmias",
+"ecg": [
+[
+"Torsade",
+"torsades"
+]
+]
+},
+{
+"id": "012",
+"sp": "cardio",
+"t": "Bradicardie simptomatică",
+"s": "Frecvență < 50 cu hipotensiune, șoc, sincopă sau ischemie",
+"sev": "max",
+"k": [
+[
+"< 50/min",
+"plus hipoperfuzie"
+],
+[
+"1 mg",
+"atropină i.v."
+],
+[
+"3 mg",
+"atropină, doza totală maximă"
+]
+],
+"ask": [
+"EKG cu 12 derivații: ce ritm, ce bloc?",
+"K⁺ și gazometrie acum",
+"Creatinină, glicemie, troponină, digoxinemie",
+"Medicamente: betablocant, blocant de calciu, digoxină, clonidină"
+],
+"pearl": "Bradicardie plus QRS larg plus insuficiență renală e hiperpotasemie: dă calciu înainte să răspundă laboratorul.",
+"steps": [
+{
+"h": "Cale aeriană, oxigen dacă SpO₂ < 90%, padelele lipite",
+"d": []
+},
+{
+"h": "Primul medicament",
+"d": [
+"Atropină · 1 mg i.v. bolus"
+],
+"n": "La 3-5 min, max. 3 mg."
+},
+{
+"h": "Fără răspuns: stimulează",
+"d": [
+"Stimulare transcutanată · 60-80/min"
+],
+"n": "Crește mA până la captură, apoi încă 5-10 mA. Confirmă cu pulsul femural sau pletismografia."
+},
+{
+"h": "Analgezie în timpul stimulării",
+"d": [
+"Fentanil · 25-50 mcg i.v.",
+"Midazolam · 1-2 mg i.v."
+],
+"n": "Doar dacă permite TA."
+},
+{
+"h": "Sau perfuzie între timp",
+"d": [
+"Adrenalină · 2-10 mcg/min i.v.",
+"sau Dopamină · 5-20 mcg/kg/min i.v."
+],
+"n": "Adrenalină 4 mg în 250 ml glucoză 5% (16 mcg/ml): 7,5-37,5 ml/h. Dopamină 400 mg în 250 ml (1,6 mg/ml): 70 kg = 13-53 ml/h."
+},
+{
+"h": "Tratează cauza",
+"d": [
+"Hiperpotasemie: calciu gluconic 10% · 30 ml i.v. în 5-10 min",
+"Supradozaj de betablocant: glucagon · 5-10 mg i.v. în 5 min"
+]
+}
+],
+"warn": [
+"Atropina < 0,5 mg poate rări și mai mult inima",
+"Spike-uri electrice fără puls nu înseamnă captură",
+"Atropina la transplant cardiac: inutilă, poate da bloc",
+"Să amâni stimularea în șoc repetând atropina"
+],
+"call": [
+"Fără răspuns la atropină sau Mobitz II / bloc complet → cardiolog, stimulare transvenoasă"
+],
+"out": [
+"Pulsul corespunde cu monitorul",
+"TA și conștiența ameliorate",
+"Rezultatul K⁺ văzut",
+"Medicamentul vinovat oprit"
+],
+"kw": [
+"puls rar",
+"bradicardie",
+"sincopă",
+"stimulare cardiacă",
+"atropină"
+],
+"ref": "AHA 2025, ACC/AHA/HRS 2018 Bradycardia",
+"ecg": [
+[
+"Bradicardie sinusală",
+"brady"
+],
+[
+"Bloc complet",
+"avb3"
+]
+]
+},
+{
+"id": "013",
+"sp": "cardio",
+"t": "Bloc AV complet",
+"s": "Unde P și QRS independente",
+"sev": "max",
+"k": [
+[
+"20-40/min",
+"ritm de scăpare larg"
+],
+[
+"40-60/min",
+"ritm de scăpare îngust"
+],
+[
+"Padelele lipite",
+"chiar dacă e stabil"
+]
+],
+"ask": [
+"EKG cu 12 derivații: lățimea QRS de scăpare, ischemie",
+"K⁺, Mg²⁺, creatinină, digoxinemie",
+"Troponină",
+"Ecografie; serologie Lyme dacă a fost expus",
+"Medicamente care blochează nodul AV"
+],
+"pearl": "Un ritm de scăpare larg nu e sigur și rar răspunde la atropină: pregătește întâi stimularea.",
+"steps": [
+{
+"h": "Padelele lipite, testează captura",
+"d": [],
+"n": "Notează pragul, apoi ține în așteptare dacă e stabil."
+},
+{
+"h": "Instabil, QRS îngust",
+"d": [
+"Atropină · 1 mg i.v. bolus"
+],
+"n": "La 3-5 min, max. 3 mg. Nu o aștepta dacă QRS e larg."
+},
+{
+"h": "Instabil, QRS larg sau fără răspuns",
+"d": [
+"Stimulare transcutanată · 60-80/min"
+],
+"n": "Prag de captură + 5-10 mA. Analgezie: fentanil 25-50 mcg i.v."
+},
+{
+"h": "Punte",
+"d": [
+"Adrenalină · 2-10 mcg/min i.v.",
+"sau Izoprenalină · 2-10 mcg/min i.v."
+],
+"n": "Adrenalină 4 mg în 250 ml glucoză 5% (16 mcg/ml): 7,5-37,5 ml/h. Izoprenalină 1 mg în 250 ml (4 mcg/ml): 30-150 ml/h; nu în ischemie."
+},
+{
+"h": "Cauză reversibilă",
+"d": [
+"Hiperpotasemie: calciu gluconic 10% · 30 ml i.v. în 5-10 min",
+"Infarct inferior: reperfuzie"
+]
+},
+{
+"h": "Definitiv",
+"d": [
+"Stimulare transvenoasă, apoi permanentă dacă e ireversibil"
+]
+}
+],
+"warn": [
+"Lidocaină sau amiodaronă pe un ritm de scăpare ventricular: asistolă",
+"Să te bazezi pe TA stabilă cu ritm de scăpare larg",
+"Transfer sau drum la imagistică fără monitor",
+"Infarct anterior cu bloc: necroză extinsă, mortalitate mare"
+],
+"call": [
+"Orice bloc complet → cardiolog, pat monitorizat",
+"Instabilitate sau QRS larg → stimulare transvenoasă acum"
+],
+"out": [
+"Captură mecanică confirmată",
+"TA și starea de conștiență",
+"Blocantele nodului AV oprite",
+"Padelele și stimulatorul merg cu pacientul"
+],
+"kw": [
+"bloc de gradul trei",
+"bloc cardiac",
+"Stokes-Adams",
+"sincopă",
+"bradicardie"
+],
+"ref": "ACC/AHA/HRS 2018 Bradycardia, ESC 2021 Pacing, AHA 2025",
+"ecg": [
+[
+"Bloc AV complet",
+"avb3"
+]
+]
+},
+{
+"id": "014",
+"sp": "cardio",
+"t": "Edem pulmonar acut",
+"s": "Dispnee bruscă, raluri, TAs de obicei mare",
+"sev": "max",
+"k": [
+[
+"VNI devreme",
+"scade intubațiile"
+],
+[
+"TAs > 110",
+"nitrații sunt medicamentul-cheie"
+],
+[
+"100-150 ml/h",
+"diureză în primele 6 h"
+]
+],
+"ask": [
+"EKG cu 12 derivații: ischemie, aritmie",
+"Ecografie pulmonară (linii B) și cardiacă",
+"BNP sau NT-proBNP, troponină, K⁺, creatinină",
+"Gazometrie dacă e epuizat sau somnolent",
+"Radiografie toracică"
+],
+"pearl": "TAs > 160: problema e postsarcina, nu volumul. Vasodilatator înaintea dozelor mari de diuretic.",
+"steps": [
+{
+"h": "Ridică-l în șezut, oxigen dacă SpO₂ < 90%",
+"d": [
+"CPAP · 5-10 cmH₂O",
+"sau BiPAP · IPAP 10-15 / EPAP 5"
+],
+"n": "Dacă FR > 25 sau SpO₂ < 90%."
+},
+{
+"h": "TAs > 110: vasodilatație",
+"d": [
+"Nitroglicerină · 0,4 mg sublingual la 5 min",
+"apoi 10-20 mcg/min i.v."
+],
+"n": "50 mg în 250 ml glucoză 5% (200 mcg/ml): 3-6 ml/h. Dublează la 5 min, max. 200 mcg/min."
+},
+{
+"h": "Diuretic",
+"d": [
+"Furosemid · 40 mg i.v."
+],
+"n": "Dacă îl ia deja: de 1-2 ori doza orală zilnică, i.v. Dublează la 2-6 h dacă Na⁺ urinar < 50-70 mEq/l sau diureza < 100-150 ml/h."
+},
+{
+"h": "TAs < 90",
+"d": [
+"Noradrenalină · 0,05-0,1 mcg/kg/min i.v."
+],
+"n": "8 mg în 250 ml glucoză 5% (32 mcg/ml). Vezi șocul cardiogen."
+},
+{
+"h": "Cauza",
+"d": [],
+"n": "SCA, FA, insuficiență valvulară, hipertensiune, dializă ratată."
+}
+],
+"warn": [
+"Morfină de rutină: mai multe intubații și decese",
+"VNI cu vărsături, comă sau șoc",
+"Nitrați în stenoza aortică severă sau după sildenafil recent",
+"Betablocant nou în faza acută"
+],
+"call": [
+"Epuizare, pH < 7,25 sau eșec VNI la 1 h → ATI, intubație",
+"SCA sau insuficiență valvulară acută → cardiolog acum"
+],
+"out": [
+"Frecvență respiratorie și SpO₂ la 30-60 min",
+"Diureză orară",
+"K⁺ și creatinină la 6 h",
+"TA sub nitrați"
+],
+"kw": [
+"insuficiență cardiacă",
+"dispnee",
+"raluri",
+"ortopnee",
+"edem pulmonar flash"
+],
+"ref": "ESC 2021 Heart Failure, AHA/ACC/HFSA 2022"
+},
+{
+"id": "015",
+"sp": "cardio",
+"t": "Urgență hipertensivă cu afectare de organ",
+"s": "TA > 180/120 cu afectare acută de organ",
+"sev": "max",
+"k": [
+[
+"20-25%",
+"scăderea maximă a TAM în prima oră"
+],
+[
+"160/100",
+"ținta la 2-6 h"
+],
+[
+"Afectarea de organ",
+"o definește, nu cifra"
+]
+],
+"ask": [
+"Fund de ochi, examen neurologic, TA la ambele brațe",
+"EKG, troponină, radiografie toracică",
+"Creatinină, K⁺, sumar de urină, hemogramă cu frotiu",
+"CT cranian dacă are semne neurologice",
+"Test de sarcină"
+],
+"pearl": "Organul decide ținta.",
+"steps": [
+{
+"h": "Pat monitorizat, linie arterială",
+"d": []
+},
+{
+"h": "Perfuzie de primă linie",
+"d": [
+"Nicardipină · 5 mg/h i.v."
+],
+"n": "25 mg în 250 ml (0,1 mg/ml): 50 ml/h. Crește cu 2,5 mg/h la 5-15 min, max. 15 mg/h."
+},
+{
+"h": "Sau bolusuri",
+"d": [
+"Labetalol · 20 mg i.v. în 2 min",
+"sau Urapidil · 12,5-25 mg i.v. lent"
+],
+"n": "Labetalol 40-80 mg la 10 min, max. 300 mg. Urapidil: apoi 5-40 mg/h."
+},
+{
+"h": "Edem pulmonar sau SCA",
+"d": [
+"Nitroglicerină · 10-20 mcg/min i.v."
+],
+"n": "50 mg în 250 ml glucoză 5%. Max. 200 mcg/min."
+},
+{
+"h": "Nu ai niciunul",
+"d": [
+"Nitroprusiat · 0,25-0,5 mcg/kg/min i.v."
+],
+"n": "50 mg în 250 ml glucoză 5% (200 mcg/ml), ferit de lumină. Max. uzual 2; 10 mcg/kg/min timp de ≤ 10 min."
+},
+{
+"h": "Ținte diferite",
+"d": [
+"Disecție: întâi betablocant, apoi TAs < 120 în 20 min",
+"Preeclampsie severă: < 160/110"
+],
+"n": "Hemoragie cerebrală: TAs 130-150. AVC ischemic: tratează doar > 220/120 sau > 185/110 înainte de tromboliză."
+}
+],
+"warn": [
+"Să normalizezi TA în prima oră: AVC, infarct, insuficiență renală",
+"Nifedipină sublingual: colaps imprevizibil",
+"Labetalol în astm, bloc sau insuficiență cardiacă acută",
+"Betablocant singur la cocaină sau feocromocitom"
+],
+"call": [
+"Toate → ATI sau terapie intermediară",
+"Disecție, hemoragie sau eclampsie → specialistul potrivit acum"
+],
+"out": [
+"TA la 5-15 min",
+"Examen neurologic repetat",
+"Diureză",
+"Medicație orală începută înainte de reducerea perfuziei"
+],
+"kw": [
+"criză hipertensivă",
+"encefalopatie",
+"tensiune mare",
+"edem papilar",
+"hipertensiune malignă"
+],
+"ref": "AHA/ACC 2025 High Blood Pressure, ESC 2024 Hypertension"
+},
+{
+"id": "016",
+"sp": "cardio",
+"t": "Tensiune foarte mare fără afectare de organ",
+"s": "> 180/120, fără simptome acute de afectare de organ",
+"sev": "mod",
+"k": [
+[
+"Fără medicație i.v.",
+"aici face rău"
+],
+[
+"30 min",
+"repaus, apoi măsoară din nou"
+],
+[
+"1-7 zile",
+"control în ambulatoriu"
+]
+],
+"ask": [
+"Repetă TA în șezut, manșetă potrivită, ambele brațe",
+"Examen țintit: neurologic, inimă, plămâni, fund de ochi",
+"EKG, creatinină, K⁺, sumar de urină dacă nu e sigur controlul",
+"Doze uitate, AINS, decongestionante, stimulante, durere, vezică plină"
+],
+"pearl": "Tratează pacientul, nu cifra. Cea mai frecventă cauză e medicația uitată.",
+"steps": [
+{
+"h": "Exclude afectarea de organ",
+"d": [],
+"n": "Durere toracică, dispnee, deficit neurologic, pierdere de vedere, injurie renală acută. Oricare prezentă → urgență cu afectare de organ."
+},
+{
+"h": "Cameră liniștită, tratează durerea și anxietatea",
+"d": [],
+"n": "Reverifică după 30 min."
+},
+{
+"h": "A oprit medicația?",
+"d": [
+"Reia medicația orală obișnuită"
+],
+"n": "Sevraj de clonidină sau betablocant: reia același medicament."
+},
+{
+"h": "Netratat sau necontrolat",
+"d": [
+"Amlodipină · 5-10 mg p.o. zilnic",
+"sau Losartan · 50 mg p.o. zilnic"
+],
+"n": "De obicei un medicament oral cu acțiune lungă sau o combinație. Losartan: nu în sarcină sau hiperpotasemie; verifică K⁺ și creatinina la 1-2 săptămâni."
+},
+{
+"h": "Externare",
+"d": [],
+"n": "Nu e nevoie de TA normală ca să plece. Măsurători acasă de două ori pe zi."
+}
+],
+"warn": [
+"Nifedipină sublingual sau captopril ca să scazi repede cifra",
+"Labetalol sau hidralazină i.v. fără afectare de organ",
+"Să ții pacientul până are TA normală",
+"Să ratezi sarcina sau lăuzia: ≥ 160/110 e urgență"
+],
+"call": [
+"Orice afectare de organ → urgență hipertensivă, pat monitorizat",
+"Gravidă sau < 6 săptămâni postpartum cu ≥ 160/110 → obstetrician acum"
+],
+"out": [
+"Fără simptome de alarmă",
+"Rețeta în mână",
+"Programare în 1-7 zile",
+"Semne de revenire explicate"
+],
+"kw": [
+"puseu hipertensiv",
+"tensiune mare",
+"hipertensiune asimptomatică",
+"durere de cap"
+],
+"ref": "AHA/ACC 2025 High Blood Pressure, ESC 2024 Hypertension"
+},
+{
+"id": "017",
+"sp": "cardio",
+"t": "Pericardită acută",
+"s": "Durere pleuritică ce cedează aplecat în față",
+"sev": "mod",
+"k": [
+[
+"2 din 4",
+"durere, frecătură, EKG, revărsat"
+],
+[
+"3 luni",
+"colchicină"
+],
+[
+"> 38 °C",
+"semn de risc mare: internează"
+]
+],
+"ask": [
+"EKG: supradenivelare ST difuză, subdenivelare PR",
+"Troponină: miocardită dacă e crescută",
+"Ecografie: revărsat",
+"CRP, hemogramă, creatinină",
+"Radiografie toracică"
+],
+"pearl": "Supradenivelarea ST cu subdenivelare în oglindă în afara aVR și V1 e infarct, nu pericardită.",
+"steps": [
+{
+"h": "Exclude infarctul, disecția și tamponada",
+"d": []
+},
+{
+"h": "Antiinflamator: alege unul",
+"d": [
+"Ibuprofen · 600 mg p.o. la 8 h",
+"sau Aspirină · 750-1000 mg p.o. la 8 h"
+],
+"n": "Timp de 1-2 săptămâni, până dispare durerea și CRP e normală, apoi scade în 2-4 săptămâni. După infarct: aspirină."
+},
+{
+"h": "Adaugă colchicină",
+"d": [
+"Colchicină · 0,5 mg p.o. la 12 h"
+],
+"n": "< 70 kg: 0,5 mg zilnic. Timp de 3 luni. Redu sau evită în insuficiență renală; nu cu claritromicină."
+},
+{
+"h": "Protejează stomacul",
+"d": [
+"Omeprazol · 20 mg p.o. zilnic"
+]
+},
+{
+"h": "AINS contraindicat sau ineficient",
+"d": [
+"Prednison · 0,2-0,5 mg/kg p.o. zilnic"
+],
+"n": "Doar după ce excluzi infecția; scădere lentă."
+},
+{
+"h": "Repaus",
+"d": [],
+"n": "Fără sport până se normalizează simptomele, CRP și EKG."
+}
+],
+"warn": [
+"Corticoizi de la început: mai multe recidive",
+"Fibrinoliză pentru supradenivelare ST difuză",
+"Oprire în prima zi fără durere",
+"AINS în insuficiență renală, anticoagulare sau ulcer peptic"
+],
+"call": [
+"Febră > 38 °C, revărsat > 20 mm, debut subacut, imunosupresie, traumă sau anticoagulante → internare",
+"Hipotensiune sau jugulare turgescente → tamponadă, drenaj"
+],
+"out": [
+"Ecografie făcută",
+"Troponină negativă",
+"Control CRP în 1 săptămână",
+"Revine dacă are dispnee sau sincopă"
+],
+"kw": [
+"durere toracică pleuritică",
+"frecătură pericardică",
+"supradenivelare ST difuză",
+"subdenivelare PR"
+],
+"ref": "ESC 2015 and 2025 Pericardial Diseases",
+"ecg": [
+[
+"Supradenivelare ST difuză",
+"stemi"
+]
+]
+},
+{
+"id": "018",
+"sp": "cardio",
+"t": "Tamponadă cardiacă",
+"s": "Șoc, jugulare turgescente, revărsat pericardic",
+"sev": "max",
+"k": [
+[
+"> 10 mmHg",
+"puls paradoxal"
+],
+[
+"20-50 ml",
+"evacuați pot readuce TA"
+],
+[
+"Drenează",
+"singurul tratament"
+]
+],
+"ask": [
+"Ecografie la pat: revărsat, colaps diastolic de VD, VCI dilatată",
+"EKG: microvoltaj, alternanță",
+"Radiografie toracică",
+"Hemogramă, coagulare, probă de compatibilitate, creatinină",
+"Cauza: cancer, disecție, traumă, uremie, anticoagulante"
+],
+"pearl": "Contează viteza, nu mărimea: 150 ml acumulați repede pot ucide.",
+"steps": [
+{
+"h": "Menține presarcina și frecvența cardiacă",
+"d": [
+"NaCl 0,9% · 250-500 ml i.v. în 10-15 min"
+],
+"n": "Doar dacă e hipotensiv. Oxigen, poziție confortabilă."
+},
+{
+"h": "Drenează acum",
+"d": [
+"Lidocaină 1% · 5-10 ml s.c.",
+"Pericardiocenteză ecoghidată"
+],
+"n": "Cea mai mare colecție: apical sau subxifoidian, acul la 30-45° spre umărul stâng. Lasă un cateter pigtail."
+},
+{
+"h": "Punte cât te pregătești",
+"d": [
+"Noradrenalină · 0,05-0,1 mcg/kg/min i.v."
+],
+"n": "8 mg în 250 ml glucoză 5% (32 mcg/ml). Efect limitat."
+},
+{
+"h": "Traumă sau disecție",
+"d": [
+"Operație"
+],
+"n": "Acul doar ca salvare dacă intră în stop: scoate cât să reapară pulsul."
+},
+{
+"h": "Lichid",
+"d": [],
+"n": "Celularitate, cultură, citologie, proteine, LDH, ADA/TBC."
+}
+],
+"warn": [
+"Intubație și presiune pozitivă înainte de drenaj: stop",
+"Diuretice sau nitrați pentru jugularele turgescente",
+"Să aștepți triada completă: hipotensiune, jugulare, zgomote asurzite",
+"Drenaj > 1 l o dată: sindrom de decompresie"
+],
+"call": [
+"Toate → cardiolog și ATI",
+"Traumă, disecție sau lichid purulent → chirurgie cardiotoracică acum"
+],
+"out": [
+"TA și jugularele ameliorate",
+"Ecografie după drenaj",
+"Radiografie toracică: pneumotorax?",
+"Drenaj măsurat din oră în oră"
+],
+"kw": [
+"revărsat pericardic",
+"triada Beck",
+"puls paradoxal",
+"șoc",
+"alternanță electrică"
+],
+"ref": "ESC 2015 and 2025 Pericardial Diseases"
+},
+{
+"id": "019",
+"sp": "cardio",
+"t": "Sincopă",
+"s": "Pierdere scurtă de conștiență cu revenire completă",
+"sev": "mod",
+"k": [
+[
+"EKG",
+"obligatoriu la fiecare pacient"
+],
+[
+"La efort",
+"sau culcat = cardiacă"
+],
+[
+"3 min",
+"test de TA în ortostatism"
+]
+],
+"ask": [
+"EKG cu 12 derivații: bloc, QT lung, Brugada, undă delta, HVS, ischemie",
+"TA culcat, apoi în picioare la 1 și 3 min",
+"Glicemie, hemoglobină; test de sarcină",
+"Troponină sau D-dimeri doar la suspiciune",
+"Ecografie dacă are suflu sau boală cardiacă cunoscută"
+],
+"pearl": "Anamneza și EKG-ul pun diagnosticul. CT-ul cranian de rutină, fără traumatism sau deficit, nu aduce nimic.",
+"steps": [
+{
+"h": "A fost chiar sincopă?",
+"d": [],
+"n": "Confuzie prelungită sau mușcătură laterală de limbă → convulsii."
+},
+{
+"h": "Caută ce ucide",
+"d": [],
+"n": "Aritmie, SCA, EP, disecție, stenoză aortică, hemoragie digestivă, sarcină ectopică, hemoragie subarahnoidiană."
+},
+{
+"h": "Risc mare: internează și monitorizează",
+"d": [],
+"n": "La efort sau culcat, palpitații înainte, fără prodrom, insuficiență cardiacă, EKG anormal, TAs < 90, moarte subită în familie < 40 de ani."
+},
+{
+"h": "Ortostatică, deshidratat",
+"d": [
+"Cristaloid balansat · 500-1000 ml i.v. în 30-60 min"
+],
+"n": "Revizuiește diuretice, alfablocante, nitrați."
+},
+{
+"h": "Reflexă și risc mic",
+"d": [],
+"n": "Explică; hidratare, evită factorii declanșatori, încrucișează picioarele și încordează mușchii la debut. Externare."
+}
+],
+"warn": [
+"Externare fără EKG",
+"Să îi spui vasovagală la un vârstnic lezat și fără prodrom",
+"Să ratezi hemoragia digestivă: întreabă de melenă, fă tușeu rectal",
+"Mișcările scurte sunt frecvente în sincopă și nu înseamnă epilepsie"
+],
+"call": [
+"Sincopă la efort, EKG cu risc mare sau boală structurală → cardiolog, pat monitorizat",
+"Pacemaker sau ICD → interogarea dispozitivului"
+],
+"out": [
+"EKG citit și semnat",
+"TA ortostatică notată",
+"Scorul canadian de risc al sincopei notat",
+"Sfat despre condus dat"
+],
+"kw": [
+"leșin",
+"pierderea cunoștinței",
+"colaps",
+"hipotensiune ortostatică",
+"vasovagal"
+],
+"ref": "ESC 2018 Syncope, ACC/AHA/HRS 2017 Syncope",
+"ecg": [
+[
+"Bloc AV",
+"avb3"
+],
+[
+"Preexcitație",
+"wpw"
+],
+[
+"Bradicardie",
+"brady"
+]
+]
+},
+{
+"id": "020",
+"sp": "cardio",
+"t": "Problemă de pacemaker sau ICD",
+"s": "Sincopă, bradicardie sau șocuri la purtător de dispozitiv",
+"sev": "high",
+"k": [
+[
+"≥ 3 în 24 h",
+"furtună electrică"
+],
+[
+"Magnet pe ICD",
+"oprește șocurile, nu stimularea"
+],
+[
+"≥ 8 cm",
+"padelele departe de generator"
+]
+],
+"ask": [
+"EKG cu 12 derivații: spike-uri, captură, detecție",
+"Interogarea dispozitivului și cardul pacientului",
+"K⁺, Mg²⁺, troponină, concentrații de medicamente",
+"Radiografie toracică: sonde",
+"Inspectează buzunarul"
+],
+"pearl": "Magnet pe pacemaker = stimulare la frecvență fixă. Magnet pe ICD = fără șocuri, stimularea neschimbată.",
+"steps": [
+{
+"h": "Nu stimulează sau nu captează, instabil",
+"d": [
+"Atropină · 1 mg i.v.",
+"Stimulare transcutanată · 60-80/min"
+],
+"n": "Corectează K⁺ și acidoza. Sau adrenalină 2-10 mcg/min i.v.: 4 mg în 250 ml (16 mcg/ml), 7,5-37,5 ml/h."
+},
+{
+"h": "Pauze prin supradetecție",
+"d": [
+"Magnet pe pacemaker"
+],
+"n": "Impune stimulare la frecvență fixă."
+},
+{
+"h": "Șocuri ICD fără TV/FV",
+"d": [
+"Magnetul pe ICD",
+"Midazolam · 1-2 mg i.v."
+],
+"n": "FA, TSV sau fractură de sondă. Întâi padelele defibrilatorului."
+},
+{
+"h": "Șocuri ICD pentru TV/FV reală",
+"d": [
+"Amiodaronă · 150 mg i.v. în 10 min",
+"Propranolol · 40 mg p.o. la 6 h",
+"Sulfat de magneziu · 2 g i.v. în 15 min"
+],
+"n": "Amiodaronă în 100 ml glucoză 5%, apoi 1 mg/min timp de 6 h. Fără betablocant în șoc. Sedează; corectează K⁺."
+},
+{
+"h": "Tahicardie de pacemaker",
+"d": [
+"Magnet"
+],
+"n": "Oprește bucla fără sfârșit."
+}
+],
+"warn": [
+"Să nu defibrilezi extern",
+"Magnet în TV reală fără defibrilator extern",
+"Puncția unui buzunar umflat",
+"Amiodaronă dacă furtuna e torsadă: folosește magneziu și stimulare"
+],
+"call": [
+"≥ 2 șocuri, sincopă sau eșec de stimulare → cardiolog acum",
+"Infecție de buzunar sau febră → hemoculturi, echipa de dispozitive"
+],
+"out": [
+"Dispozitiv interogat",
+"Magnet scos, terapiile reactivate",
+"Electroliți corectați",
+"Un singur șoc și stare bună: control în 24-48 h"
+],
+"kw": [
+"șoc ICD",
+"defecțiune de dispozitiv",
+"furtună electrică",
+"magnet",
+"eșec de captură"
+],
+"ref": "ESC 2021 Pacing, ESC 2022 Ventricular Arrhythmias, AHA 2025",
+"ecg": [
+[
+"Eșec de stimulare",
+"brady"
+],
+[
+"TV",
+"vt"
+]
+]
+}
+]

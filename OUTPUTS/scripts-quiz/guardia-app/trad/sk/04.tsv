@@ -1,0 +1,596 @@
+1578	Pozorovať: sériové EKG a troponín, kardiologické vyšetrenie, neinvazívne testovanie.
+1579	Hospitalizovať. Liečiť ako akútny koronárny syndróm a konzultovať skorú koronarografiu.
+1580	Nie pri STEMI, nestabilite alebo zjavnej alternatíve, napr. disekcii. Závažné príhody do 6 týždňov: asi 1,7 %, 17 % a 50 %. Rizikové faktory: hypertenzia, hypercholesterolémia, diabetes, obezita, fajčenie, rodinná anamnéza.
+1581	CHA2DS2-VASc
+1582	Riziko NCMP pri fibrilácii predsiení
+1583	Srdcové zlyhávanie alebo dysfunkcia ĽK
+1584	Hypertenzia
+1585	< 65 rokov
+1586	65-74 rokov
+1587	≥ 75 rokov
+1588	Diabetes
+1589	NCMP, TIA alebo systémová embólia v anamnéze
+1590	Cievne ochorenie (infarkt myokardu, periférna artériová choroba, plaky v aorte)
+1591	Ženské pohlavie
+1592	Bez antikoagulácie na prevenciu NCMP.
+1593	Nízke až stredné
+1594	Ak je jediným bodom ženské pohlavie: bez antikoagulácie. Muž s 1 bodom: zvážiť.
+1595	Muž ≥ 2 alebo žena ≥ 3: antikoagulovať, prednostne priame perorálne antikoagulancium. Žena s 2: zvážiť.
+1596	Stredná alebo ťažká mitrálna stenóza či mechanická chlopňa: warfarín bez ohľadu na skóre. ESC 2024 používa verziu bez pohlavia (CHA2DS2-VA): zvážiť od 1, odporúčať od 2. Kardioverzia vyžaduje vlastný plán antikoagulácie.
+1597	HAS-BLED
+1598	Riziko krvácania pri antikoagulanciách
+1599	Nekontrolovaná hypertenzia (systolický TK > 160 mmHg)
+1600	Porucha funkcie obličiek (dialýza, transplantácia alebo kreatinín > 2,26 mg/dl [200 µmol/l])
+1601	Porucha funkcie pečene (cirhóza, bilirubín > 2-násobok alebo transaminázy > 3-násobok normy)
+1602	NCMP v anamnéze
+1603	Veľké krvácanie alebo predispozícia v anamnéze
+1604	Labilné INR na warfaríne
+1605	Vek > 65 rokov
+1606	Antiagreganciá alebo NSA
+1607	Alkohol ≥ 8 nápojov týždenne
+1608	Nízke až stredné riziko
+1609	Pri indikácii antikoagulovať. Bežné sledovanie.
+1610	Upraviť ovplyvniteľné faktory: TK, NSA, alkohol, INR. Skorá kontrola.
+1611	Vysoké skóre nie je dôvodom antikoaguláciu odoprieť.
+1612	NIHSS
+1613	Závažnosť NCMP
+1614	1a. Úroveň vedomia
+1615	Bdelý
+1616	Ospalý, zobudí sa na slabý podnet
+1617	Vyžaduje opakovaný alebo bolestivý podnet
+1618	Kóma alebo len reflexné odpovede
+1619	1b. Otázky: mesiac a vek
+1620	Obe správne
+1621	Jedna správna
+1622	Žiadna správna
+1623	1c. Príkazy: zavrieť oči, zovrieť päsť
+1624	Vykoná oba
+1625	Vykoná jeden
+1626	Nevykoná žiadny
+1627	2. Horizontálny pohľad
+1628	Čiastočná obrna
+1629	Nútená deviácia
+1630	3. Zorné polia
+1631	Čiastočná hemianopsia
+1632	Úplná hemianopsia
+1633	Obojstranná alebo slepota
+1634	4. Obrna tváre
+1635	Ľahká
+1636	Čiastočná (dolná časť tváre)
+1637	Úplná
+1638	5a. Ľavá horná končatina, 10 sekúnd
+1639	Bez poklesu
+1640	Klesá, nedotkne sa lôžka
+1641	Čiastočne prekoná gravitáciu
+1642	Neprekoná gravitáciu
+1643	Bez pohybu
+1644	5b. Pravá horná končatina, 10 sekúnd
+1645	6a. Ľavá dolná končatina, 5 sekúnd
+1646	6b. Pravá dolná končatina, 5 sekúnd
+1647	7. Ataxia končatín
+1648	Neprítomná
+1649	Jedna končatina
+1650	Dve končatiny
+1651	8. Citlivosť
+1652	Ľahká až stredná porucha
+1653	Ťažká alebo úplná strata
+1654	9. Reč
+1655	Ľahká až stredná afázia
+1656	Ťažká afázia
+1657	Mutizmus alebo globálna afázia
+1658	10. Dyzartria
+1659	Ľahká až stredná
+1660	Ťažká alebo nezrozumiteľná
+1661	11. Extinkcia a neglekt
+1662	Jedna modalita
+1663	Ťažký alebo viac než jedna modalita
+1664	Bez bodovaného deficitu
+1665	Nevylučuje NCMP: overiť chôdzu, rovnováhu a prechodné príznaky.
+1666	Malá NCMP
+1667	Ak deficit invalidizuje, liečiť ako akútnu NCMP: posúdiť trombolýzu. Ak neinvalidizuje, duálna antiagregácia po vylúčení krvácania.
+1668	Stredne ťažká NCMP
+1669	Trombolýza v časovom okne bez KI. CT angiografia: od 6 bodov posúdiť trombektómiu.
+1670	Stredne ťažká až ťažká NCMP
+1671	Trombolýza, ak spĺňa kritériá, a urgentné posúdenie trombektómie. Iktová jednotka.
+1672	Ťažká NCMP
+1673	Rovnaké posúdenie reperfúzie. Sledovať dýchacie cesty a edém mozgu. JIS alebo iktová jednotka.
+1674	Hodnotiť, čo pacient urobí, nie čo by podľa vás mohol. Podhodnocuje NCMP v zadnom povodí. Amputácia, artrodéza alebo intubácia: označiť ako netestovateľné, 0 bodov.
+1675	qSOFA
+1676	Podozrenie na infekciu: riziko zlého priebehu
+1677	Dychová frekvencia ≥ 22/min
+1678	Porucha vedomia (GCS < 15)
+1679	Systolický TK ≤ 100 mmHg
+1680	Podľa qSOFA nie je vysoké riziko
+1681	Sepsu nevylučuje. Pri podozrení: laktát, NEWS2 a SOFA.
+1682	Liečiť ako možnú sepsu: laktát, kultivácie, včasné antibiotiká, hľadať orgánovú dysfunkciu, prísne monitorovať.
+1683	Surviving Sepsis Campaign neodporúča qSOFA ako jediný skríningový nástroj pre nízku senzitivitu.
+1684	SOFA
+1685	Orgánová dysfunkcia pri podozrení na sepsu
+1686	Dýchanie: PaO2/FiO2 v mmHg
+1687	200-299 alebo < 200 bez ventilačnej podpory
+1688	100-199 s ventilačnou podporou
+1689	< 100 s ventilačnou podporou
+1690	Trombocyty × 1000/mm³
+1691	Bilirubín v mg/dl [µmol/l]
+1692	Kardiovaskulárne (dávky v mcg/kg/min počas ≥ 1 h)
+1693	MAP ≥ 70 mmHg
+1694	MAP < 70 mmHg
+1695	Dopamín ≤ 5 alebo akákoľvek dávka dobutamínu
+1696	Dopamín > 5 alebo adrenalín či noradrenalín ≤ 0,1
+1697	Dopamín > 15 alebo adrenalín či noradrenalín > 0,1
+1698	Kreatinín v mg/dl [µmol/l] alebo diuréza
+1699	3,5-4,9 [300-440] alebo diuréza < 500 ml/deň
+1700	≥ 5,0 [> 440] alebo diuréza < 200 ml/deň
+1701	Bez významnej dysfunkcie
+1702	Sepsa podľa definície nepravdepodobná, ale pri podozrení na infekciu prehodnotiť.
+1703	Orgánová dysfunkcia
+1704	Ak ide o akútny vzostup o ≥ 2 body v dôsledku infekcie: sepsa. Antibiotiká, laktát, tekutiny, sanácia zdroja.
+1705	Stredne ťažká až ťažká dysfunkcia
+1706	Sepsa s postihnutím viacerých orgánov: posúdiť na JIS.
+1707	Ťažká multiorgánová dysfunkcia
+1708	Ihneď JIS. Veľmi vysoká mortalita.
+1709	Rozhoduje zmena oproti východiskovému stavu (bez známeho ochorenia počítať 0). Vzostup o ≥ 2 body znamená asi 10 % nemocničnú mortalitu. Aktualizované SOFA-2 s inými hranicami vyšlo v 2025: toto je pôvodná verzia z definície Sepsis-3.
+1710	NEWS2
+1711	Včasné zachytenie zhoršenia stavu
+1712	Dychová frekvencia za min
+1713	SpO2: stupnica 1 pre väčšinu pacientov, stupnica 2 len pri potvrdenom hyperkapnickom zlyhaní (cieľ 88-92 %)
+1714	Stupnica 1: ≥ 96 %
+1715	Stupnica 1: 94-95 %
+1716	Stupnica 1: 92-93 %
+1717	Stupnica 1: ≤ 91 %
+1718	Stupnica 2: 88-92 % alebo ≥ 93 % na vzduchu
+1719	Stupnica 2: 86-87 % alebo 93-94 % na kyslíku
+1720	Stupnica 2: 84-85 % alebo 95-96 % na kyslíku
+1721	Stupnica 2: ≤ 83 % alebo ≥ 97 % na kyslíku
+1722	Vzduch alebo kyslík
+1723	Vzduch
+1724	Podávaný kyslík
+1725	Systolický TK v mmHg
+1726	Pulz za min
+1727	Vedomie
+1728	Novovzniknutá zmätenosť, reaguje len na hlas alebo bolesť, alebo nereaguje
+1729	Teplota
+1730	36,1-38,0 °C
+1731	35,1-36,0 °C
+1732	38,1-39,0 °C
+1733	≥ 39,1 °C
+1734	≤ 35,0 °C
+1735	Nízke
+1736	Sledovanie na oddelení: každých 12 h pri 0 bodoch, každých 4-6 h pri 1-4. Ak má niektorý parameter 3 body: urgentné vyšetrenie lekárom a kontroly každú hodinu.
+1737	Stredné
+1738	Urgentné vyšetrenie lekárom. Kontroly aspoň každú hodinu. Myslieť na sepsu.
+1739	Vysoké
+1740	Neodkladné posúdenie tímom intenzívnej medicíny. Kontinuálne monitorovanie.
+1741	Nie pre pacientov do 16 rokov ani v gravidite.
+1742	Glasgow-Blatchford skóre
+1743	Krvácanie z horného GIT: kto môže ísť domov
+1744	BUN v mg/dl [urea v mmol/l]
+1745	Hemoglobín v g/dl
+1746	Muž ≥ 13 alebo žena ≥ 12
+1747	Muž 12,0-12,9
+1748	Muž 10,0-11,9
+1749	Muž < 10
+1750	Žena 10,0-11,9
+1751	Žena < 10
+1752	Pulz ≥ 100/min
+1753	Meléna
+1754	Synkopa
+1755	Ochorenie pečene
+1756	Srdcové zlyhávanie
+1757	Veľmi nízke riziko
+1758	Prepustiť so skorou ambulantnou endoskopiou, ak nie je iný dôvod na hospitalizáciu.
+1759	Vyžaduje hospitalizáciu
+1760	Inhibítor protónovej pumpy, resuscitácia a endoskopia do 24 h.
+1761	Vysoká pravdepodobnosť endoskopickej liečby alebo transfúzie. Monitorované lôžko, resuscitovať, po stabilizácii endoskopia do 24 h.
+1762	Jediná validovaná hranica na prepustenie je 0-1.
+1763	Kanadské pravidlo pre CT hlavy
+1764	Ľahký úraz hlavy: kto potrebuje CT
+1765	GCS < 15 o 2 h po úraze (vysoké riziko)
+1766	Podozrenie na otvorenú alebo impresívnu zlomeninu lebky (vysoké riziko)
+1767	Akákoľvek známka zlomeniny bázy lebky (vysoké riziko)
+1768	Vracanie ≥ 2 epizódy (vysoké riziko)
+1769	Vek ≥ 65 rokov (vysoké riziko)
+1770	Amnézia ≥ 30 min pred nárazom (stredné riziko)
+1771	Nebezpečný mechanizmus: zrazený chodec, vymrštenie z vozidla, pád z > 1 m alebo 5 schodov (stredné riziko)
+1772	CT netreba
+1773	Prepustiť s písomným poučením o varovných príznakoch a so sprievodom, ak je zvyšok vyšetrenia v norme.
+1774	CT indikované
+1775	Vyžiadať CT hlavy. Kritériá vysokého rizika predpovedajú neurochirurgický zákrok.
+1776	Len pre GCS 13-15 s dosvedčenou stratou vedomia, amnéziou alebo dezorientáciou. Neuplatňovať pri antikoagulanciách, poruche zrážania, kŕčoch, ložiskovom deficite, gravidite alebo veku < 16: rozhodnúť priamo o CT.
+1777	Kanadské pravidlo pre krčnú chrbticu
+1778	Zobrazenie krčnej chrbtice pri traume, pacient bdelý a stabilný
+1779	Nebezpečný mechanizmus: pád z ≥ 1 m alebo 5 schodov, axiálna záťaž, náraz vo vysokej rýchlosti, prevrátenie, vymrštenie, motorové rekreačné vozidlo, zrážka na bicykli
+1780	Parestézie končatín
+1781	Žiadny faktor nízkeho rizika. Faktory nízkeho rizika: jednoduchý náraz zozadu, sedí na urgente, kedykoľvek chodil, oneskorená bolesť krku, bez citlivosti v strednej čiare
+1782	Aktívne neotočí krk o 45° doľava aj doprava
+1783	Zobrazenie netreba
+1784	Zložiť golier.
+1785	Zobraziť krčnú chrbticu
+1786	Ponechať imobilizáciu a vyžiadať CT.
+1787	Len GCS 15 a stabilný. Netestovať rotáciu, ak je prítomný faktor vysokého rizika alebo chýba faktor nízkeho rizika: najprv zobraziť. Nie pri známom ochorení stavcov, po operácii krčnej chrbtice, pri akútnej paralýze, gravidite alebo veku < 16.
+1788	Kritériá NEXUS
+1789	Zobrazenie krčnej chrbtice pri tupej traume
+1790	Citlivosť krčnej chrbtice v strednej čiare
+1791	Ložiskový neurologický deficit
+1792	Porucha bdelosti
+1793	Intoxikácia
+1794	Bolestivé poranenie odvádzajúce pozornosť
+1795	Krčná chrbtica vylúčená klinicky.
+1796	Nad 65 rokov menej spoľahlivé: CT indikovať voľnejšie.
+1797	Ottawské pravidlá pre členok a nohu
+1798	Vyvrtnutie členka alebo nohy: kto potrebuje RTG
+1799	Kostná citlivosť na zadnom okraji alebo hrote laterálneho maleolu (distálnych 6 cm)
+1800	Kostná citlivosť na zadnom okraji alebo hrote mediálneho maleolu (distálnych 6 cm)
+1801	Kostná citlivosť na báze piateho metatarzu
+1802	Kostná citlivosť na os naviculare
+1803	Neprejde 4 kroky, hneď po úraze ani na urgente
+1804	RTG netreba
+1805	Liečiť ako distorziu: kompresia, skoré zaťažovanie, analgézia. Kontrola, ak do 5-7 dní nechodí.
+1806	RTG indikovaný
+1807	Citlivosť maleolov → snímky členka. Citlivosť stredonožia → snímky nohy. Neudrží váhu → snímky bolestivej oblasti.
+1808	Vyžaduje bolesť v oblasti maleolov alebo stredonožia. Nespoľahlivé pri intoxikácii, neuropatii, inom bolestivom poranení alebo výraznom opuchu.
+1809	Ottawské pravidlo pre koleno
+1810	Úraz kolena: kto potrebuje RTG
+1811	Vek ≥ 55 rokov
+1812	Izolovaná citlivosť pately
+1813	Citlivosť hlavičky fibuly
+1814	Neohne koleno do 90°
+1815	Poranenie mäkkých tkanív: analgézia a kontrola o 5-7 dní. Vyšetriť väzy a extenzorový aparát.
+1816	Vyžiadať snímky kolena.
+1817	Pre akútne úrazy < 7 dní. Normálny RTG nevylučuje luxáciu kolena s poranením cievy: overiť pulzácie.
+1818	Alvaradovo skóre
+1819	Podozrenie na apendicitídu
+1820	Bolesť sa presunula do pravého dolného kvadrantu
+1821	Anorexia (alebo ketóny v moči)
+1822	Nauzea alebo vracanie
+1823	Citlivosť v pravom dolnom kvadrante
+1824	Rebound (Blumbergov príznak)
+1825	Teplota ≥ 37,3 °C
+1826	Leukocyty > 10000/mm³
+1827	Neutrofily > 75 % (posun doľava)
+1828	Nízka pravdepodobnosť
+1829	Hľadať inú diagnózu. Prepustiť len s kontrolou o 12-24 h.
+1830	Stredná
+1831	USG alebo CT a pozorovanie.
+1832	Vysoká pravdepodobnosť
+1833	Chirurgické konzílium, nič per os, analgézia, antibiotiká. U väčšiny dospelých zobrazenie.
+1834	U žien nadhodnocuje: vždy tehotenský test a myslieť na gynekologické príčiny. U starších menej spoľahlivé: CT indikovať voľnejšie.
+1835	BISAP
+1836	Akútna pankreatitída: včasná závažnosť
+1837	BUN > 25 mg/dl (urea > 8,9 mmol/l)
+1838	Porucha mentálneho stavu (GCS < 15)
+1839	SIRS: 2 alebo viac kritérií
+1840	Vek > 60 rokov
+1841	Pleurálny výpotok na zobrazení
+1842	Nižšie riziko
+1843	Oddelenie: primerané tekutiny, analgézia, skorý perorálny príjem. Opakovať o 24-48 h.
+1844	Vyššie riziko orgánového zlyhania a smrti: monitorované lôžko a posúdenie na JIS.
+1845	Používa údaje z prvých 24 h. SIRS: teplota < 36 alebo > 38 °C, pulz > 90, dychová frekvencia > 20 alebo PaCO2 < 32 mmHg, leukocyty < 4000 alebo > 12000 alebo > 10 % tyčiek.
+1846	CIWA-Ar
+1847	Závažnosť abstinenčného syndrómu od alkoholu
+1848	Mierna nauzea, bez vracania
+1849	Medzi miernou a občasnou nauzeou: 2
+1850	Medzi miernou a občasnou nauzeou: 3
+1851	Občasná nauzea s napínaním na vracanie
+1852	Medzi občasnou a stálou: 5
+1853	Medzi občasnou a stálou: 6
+1854	Stála nauzea, časté vracanie
+1855	Tremor, predpažené ruky
+1856	Neviditeľný, cítiť ho končekmi prstov
+1857	Medzi hmatateľným a stredným: 2
+1858	Medzi hmatateľným a stredným: 3
+1859	Stredný pri predpažených rukách
+1860	Medzi stredným a ťažkým: 5
+1861	Medzi stredným a ťažkým: 6
+1862	Ťažký aj bez predpaženia
+1863	Potenie
+1864	Neviditeľné
+1865	Sotva badateľné, vlhké dlane
+1866	Medzi vlhkými dlaňami a kvapkami: 2
+1867	Medzi vlhkými dlaňami a kvapkami: 3
+1868	Kvapky potu na čele
+1869	Medzi kvapkami a profúznym potením: 5
+1870	Medzi kvapkami a profúznym potením: 6
+1871	Profúzne potenie
+1872	Úzkosť
+1873	Žiadna, pokojný
+1874	Mierne úzkostný
+1875	Medzi miernou a strednou: 2
+1876	Medzi miernou a strednou: 3
+1877	Stredne úzkostný alebo ostražitý
+1878	Medzi strednou a panikou: 5
+1879	Medzi strednou a panikou: 6
+1880	Akútna panika
+1881	Agitovanosť
+1882	Normálna aktivita
+1883	O niečo viac než normálna
+1884	Medzi ľahkou a strednou: 2
+1885	Medzi ľahkou a strednou: 3
+1886	Stredne nepokojný, vrtí sa
+1887	Stále prechádza alebo sa hádže
+1888	Hmatové poruchy (svrbenie, mravčenie, pálenie)
+1889	Veľmi mierne
+1890	Mierne
+1891	Stredne ťažké halucinácie
+1892	Ťažké halucinácie
+1893	Mimoriadne ťažké halucinácie
+1894	Nepretržité halucinácie
+1895	Sluchové poruchy
+1896	Zrakové poruchy
+1897	Bolesť hlavy alebo pocit plnej hlavy
+1898	Stredne ťažké
+1899	Veľmi ťažké
+1900	Mimoriadne ťažké
+1901	Orientácia
+1902	Orientovaný, zvládne postupné sčítanie
+1903	Nezvládne postupné sčítanie alebo si nie je istý dátumom
+1904	Dátum nesprávny najviac o 2 dni
+1905	Dátum nesprávny o viac než 2 dni
+1906	Dezorientovaný miestom alebo osobou
+1907	Tiamín, hydratácia, prehodnotiť každých 4-6 h. Mnohé protokoly podávajú benzodiazepín už od 8 bodov.
+1908	Benzodiazepín podľa príznakov: diazepam 10 mg p.o. alebo lorazepam 2 mg pri ochorení pečene alebo vyššom veku. Prehodnotiť o 1 h.
+1909	Rýchle nasýtenie benzodiazepínom, monitorované lôžko. Pri delíriu, kŕčoch alebo bez odpovede zvážiť JIS.
+1910	Vyžaduje komunikujúceho pacienta. Abstinenčný syndróm nediagnostikuje: najprv vylúčiť infekciu, úraz hlavy a hypoglykémiu. Kŕče alebo delirium tremens v anamnéze: liečiť aj pri nízkom skóre.
+1911	ABCD2
+1912	Včasné riziko NCMP po TIA
+1913	Vek ≥ 60 rokov
+1914	TK ≥ 140/90 mmHg pri príchode
+1915	Klinický obraz
+1916	Iné
+1917	Porucha reči bez slabosti
+1918	Jednostranná slabosť
+1919	Trvanie
+1920	< 10 min
+1921	10-59 min
+1922	≥ 60 min
+1923	Nižšie skóre
+1924	Aj tak treba zobrazenie mozgu a ciev a špecialistu do 24 h, ak je TIA nedávna. Aspirín.
+1925	Stredné riziko
+1926	Zobrazenie a cievne vyšetrenie ešte dnes. Duálna antiagregácia 21 dní, ak sa začne do 24 h a nie je riziko krvácania.
+1927	Hospitalizovať alebo pozorovať. Rovnaké zobrazenie a duálna antiagregácia.
+1928	NCMP do 2 dní: 1,0 %, 4,1 % a 8,1 %. Neprepúšťať len podľa neho: neboduje stenózu karotíd ani fibriláciu predsiení. Pri fibrilácii predsiení namiesto toho antikoagulovať.
+1929	Stupnica Hunt a Hess
+1930	Klinická závažnosť subarachnoidálneho krvácania
+1931	Najhorší klinický stav
+1932	Bez príznakov alebo mierna bolesť hlavy a ľahké stuhnutie šije
+1933	Stredná až silná bolesť hlavy, stuhnutá šija, bez deficitu okrem obrny hlavového nervu
+1934	Ospalý, zmätený alebo ľahký ložiskový deficit
+1935	Stupor, stredná až ťažká hemiparéza
+1936	Hlboká kóma, decerebračné postavenie
+1937	Dobrý stupeň
+1938	Kontrolovať TK a bolesť, nimodipín, urgentne neurochirurg a včasné ošetrenie aneuryzmy.
+1939	Stredný stupeň
+1940	JIS. Pri zhoršení zopakovať CT: hľadať hydrocefalus a opätovné krvácanie.
+1941	Zlý stupeň
+1942	Zabezpečiť dýchacie cesty, JIS, pri hydrocefale urgentná komorová drenáž. Liečbu neodopierať len pre stupeň.
+1943	Hodnotiť po úvodnej resuscitácii.
+1944	Kanadské skóre rizika synkopy
+1945	30-dňové riziko po synkope
+1946	Predispozícia k vazovagálnej synkope (teplo, dlhé státie, strach, bolesť alebo emócie)
+1947	Ochorenie srdca v anamnéze
+1948	Akýkoľvek systolický TK < 90 alebo > 180 mmHg
+1949	Troponín nad 99. percentilom
+1950	Abnormálna os QRS (< -30° alebo > 100°)
+1951	QRS > 130 ms
+1952	Korigovaný QT > 480 ms
+1953	Diagnóza pri odchode z urgentu
+1954	Ani vazovagálna, ani kardiálna
+1955	Vazovagálna synkopa
+1956	Kardiálna synkopa
+1957	Prepustiť s poučením.
+1958	Prepustiť s bežnou kontrolou.
+1959	Stredné riziko
+1960	Pozorovať alebo zabezpečiť skoré ambulantné monitorovanie, spoločné rozhodnutie.
+1961	Hospitalizovať s monitorovaním EKG a kardiológom.
+1962	Veľmi vysoké riziko
+1963	Hospitalizovať s kontinuálnym monitorovaním. Urgentne kardiológ.
+1964	Použiť, len ak sa na urgente nenašla závažná príčina. Troponín len pri klinickej indikácii: ak nebol žiadaný, 0 bodov. Ochorenie srdca: koronárne, chlopňové, kardiomyopatia, srdcové zlyhávanie alebo arytmia.
+1965	Zjednodušené PESI
+1966	Potvrdená PE: včasná mortalita a ambulantná liečba
+1967	Vek > 80 rokov
+1968	Malignita
+1969	Chronické srdcové zlyhávanie alebo chronické ochorenie pľúc
+1970	Srdcová frekvencia ≥ 110/min
+1971	Systolický TK < 100 mmHg
+1972	SpO2 < 90 %
+1973	30-dňová mortalita asi 1 %. Domáca liečba bez dysfunkcie pravej komory, bez rizika krvácania a s dobrým zázemím.
+1974	Nie je nízke riziko
+1975	30-dňová mortalita asi 11 %. Hospitalizovať. Troponín a zobrazenie pravej komory.
+1976	Šok alebo pretrvávajúca hypotenzia je vysokoriziková PE bez ohľadu na skóre: posúdiť reperfúziu.
+1977	Skóre TIMI pre NAP/NSTEMI
+1978	Riziko pri akútnom koronárnom syndróme bez elevácie ST
+1979	≥ 3 koronárne rizikové faktory
+1980	Známa koronárna stenóza ≥ 50 %
+1981	Aspirín za posledných 7 dní
+1982	≥ 2 epizódy angíny za posledných 24 h
+1983	Odchýlka ST ≥ 0,5 mm
+1984	Zvýšené kardiálne markery
+1985	Sériové EKG a troponín. Samo osebe neumožňuje prepustenie.
+1986	Hospitalizovať, antitrombotická liečba, zvyčajne skorá invazívna stratégia.
+1987	Hospitalizovať na koronárnej jednotke. Skorá koronarografia, do 24 h.
+1988	Príhody do 14 dní: 0-1 bod 4,7 %, 2 body 8,3 %, 3 body 13,2 %, 4 body 19,9 %, 5 bodov 26,2 %, 6-7 bodov 40,9 %. Nestabilita alebo refraktérna bolesť: okamžitá koronarografia bez ohľadu na skóre.
+1989	Killipova klasifikácia
+1990	Srdcové zlyhávanie pri infarkte myokardu
+1991	Klinický nález
+1992	I: bez známok srdcového zlyhávania
+1993	II: krepitácie v dolnej polovici pľúc, tretia ozva alebo zvýšená náplň krčných žíl
+1994	III: akútny pľúcny edém
+1995	IV: kardiogénny šok
+1996	Trieda I
+1997	Štandardná liečba infarktu a reperfúzia.
+1998	Trieda II
+1999	Pri kongescii kľučkové diuretikum. Vyhnúť sa skorému i.v. betablokátoru.
+2000	Trieda III
+2001	Neinvazívna ventilácia, nitráty, ak to TK dovolí, diuretikum. Neodkladná koronarografia.
+2002	Trieda IV
+2003	Neodkladná revaskularizácia bez ohľadu na čas od začiatku. Noradrenalín, echo, JIS.
+2004	Pôvodná mortalita z 1967 bola 6 %, 17 %, 38 % a 81 %. Dnes je oveľa nižšia, ale poradie stále platí.
+2005	Child-Pugh
+2006	Závažnosť cirhózy
+2007	Albumín
+2008	> 3,5 g/dl
+2009	2,8-3,5 g/dl
+2010	< 2,8 g/dl
+2011	INR
+2012	Ascites
+2013	Mierny alebo zvládnutý liekmi
+2014	Stredný až ťažký alebo refraktérny
+2015	Encefalopatia
+2016	Stupeň 1-2
+2017	Stupeň 3-4
+2018	Trieda A
+2019	Kompenzovaná. Bežné sledovanie.
+2020	Trieda B
+2021	Významná porucha. Upraviť lieky metabolizované v pečeni.
+2022	Trieda C
+2023	Dekompenzovaná. Vyhnúť sa NSA a sedatívam. Konzultovať hepatológa a transplantačné centrum.
+2024	Pri krvácaní z varixov trieda C (10-13) alebo trieda B > 7 s aktívnym krvácaním pri endoskopii: zvážiť skorý TIPS do 72 h.
+2025	RASS
+2026	Sedácia a agitovanosť
+2027	Pozorovať, potom osloviť, potom stimulovať
+2028	0: bdelý a pokojný
+2029	+4: bojovný, nebezpečný pre personál
+2030	+3: veľmi agitovaný, ťahá hadičky
+2031	+2: agitovaný, bojuje s ventilátorom
+2032	+1: nepokojný, úzkostný
+2033	-1: ospalý, očný kontakt > 10 s na hlas
+2034	-2: ľahká sedácia, očný kontakt < 10 s na hlas
+2035	-3: na hlas pohyb alebo otvorenie očí, bez očného kontaktu
+2036	-4: nereaguje na hlas, pohyb na fyzický podnet
+2037	-5: žiadna odpoveď
+2038	Hlboká sedácia
+2039	Znížiť sedáciu, ak hlboká nie je zámerom: nervovosvalová blokáda, ťažké ARDS, status epilepticus, intrakraniálna hypertenzia.
+2040	Obvyklý cieľ
+2041	Ľahká sedácia alebo pokoj. Udržiavať.
+2042	Nepokojný
+2043	Hľadať bolesť, hypoxémiu, plný mechúr, delírium. Najprv analgézia.
+2044	Agitovaný
+2045	Chrániť dýchacie cesty a personál. Upraviť hypoxémiu, bolesť a asynchróniu s ventilátorom, potom sedáciu.
+2046	Pri -4 alebo -5 sa delírium nedá hodnotiť.
+2047	4AT
+2048	Delírium do 2 minút
+2049	Bdelosť
+2050	Normálna alebo ospalý < 10 s po zobudení a potom normálny
+2051	Jasne abnormálna
+2052	AMT4: vek, dátum narodenia, miesto, aktuálny rok
+2053	Bez chyby
+2054	1 chyba
+2055	2 alebo viac chýb alebo netestovateľný
+2056	Pozornosť: mesiace roka odzadu
+2057	7 mesiacov alebo viac správne
+2058	Začne, ale < 7 mesiacov, alebo odmieta
+2059	Netestovateľný: chorý, ospalý, nepozorný
+2060	Akútna zmena alebo kolísavý priebeh
+2061	Delírium nepravdepodobné
+2062	Nepravdepodobná je aj ťažká kognitívna porucha. Opakovať pri neúplnej anamnéze alebo zmene stavu.
+2063	Možná kognitívna porucha
+2064	Delírium menej pravdepodobné, nie vylúčené. Opýtať sa rodiny na východiskový stav.
+2065	Možné delírium
+2066	Hneď hľadať príčinu: infekcia, lieky, retencia moču, bolesť, hypoxémia, glykémia, sodík, úraz hlavy.
+2067	Akútna zmena: preukázaná významná zmena bdelosti, kognície alebo mentálnych funkcií za posledné 2 týždne, pretrvávajúca v posledných 24 h.
+2068	Šokový index
+2069	Skrytá hypovolémia pri traume: pulz delený systolickým TK
+2070	Pulz delený systolickým TK
+2071	0,6 až < 1,0
+2072	1,0 až < 1,4
+2073	Bez šoku
+2074	Ďalej prehodnocovať: trend je dôležitejší než jedna hodnota.
+2075	Ľahký šok alebo norma
+2076	Hodnoty do 0,7 sú v pokoji bežné. Nad 0,9 aktívne hľadať krvácanie.
+2077	Stredne ťažký šok
+2078	Nájsť a zastaviť krvácanie. Pripraviť krvné prípravky, kyselina tranexámová, ak < 3 h od úrazu.
+2079	Ťažký šok
+2080	Aktivovať masívnu transfúziu a okamžite kontrolovať krvácanie.
+2081	Body len určujú pásmo. Príklad: pulz 110 a systolický TK 100 = 1,1. Falošne nízky pri betablokátoroch, kardiostimulátore, vyššom veku alebo u športovcov. Pri popôrodnom krvácaní je ≥ 0,9 už alarm.
+2082	LRINEC
+2083	Nekrotizujúca fasciitída: laboratórne riziko
+2084	C-reaktívny proteín ≥ 150 mg/l
+2085	Leukocyty na mm³
+2086	Sodík < 135 mEq/l
+2087	Kreatinín > 1,6 mg/dl [141 µmol/l]
+2088	Glykémia > 180 mg/dl [10 mmol/l]
+2089	Nízke skóre
+2090	NEVYLUČUJE ju. Pri neprimeranej bolesti aj tak volať chirurga.
+2091	Silné podozrenie: ihneď chirurgické konzílium, širokospektrálne antibiotiká.
+2092	Veľmi pravdepodobná: urgentná chirurgická explorácia, antibiotiká vrátane klindamycínu alebo linezolidu.
+2093	Nízka senzitivita. Diagnóza je klinická a chirurgická: exploráciu nikdy neodkladať pre skóre alebo zobrazenie.
+2094	LEMON
+2095	Predpoveď ťažkej intubácie
+2096	Pohľad: poranenie tváre
+2097	Pohľad: veľké rezáky
+2098	Pohľad: brada alebo fúzy
+2099	Pohľad: veľký jazyk
+2100	Zmerať: otvorenie úst < 3 prsty
+2101	Zmerať: brada - jazylka < 3 prsty
+2102	Zmerať: jazylka - zárez štítnej chrupky < 2 prsty
+2103	Mallampati III alebo IV
+2104	Obštrukcia: epiglotitída, absces, nádor, hematóm, stridor
+2105	Obmedzená pohyblivosť krku alebo golier
+2106	Bez prediktorov
+2107	Ťažkosti sú stále možné: vždy mať plán B a pripravenú supraglotickú pomôcku.
+2108	Možné ťažké dýchacie cesty
+2109	Najskúsenejší lekár, videolaryngoskop a bužia ako prvé, optimálna preoxygenácia, otvorený set na koniotómiu. Zvážiť intubáciu pri vedomí.
+2110	Viac bodov znamená väčšiu náročnosť, no validovaná hranica neexistuje. Samotná obštrukcia stačí na privolanie pomoci.
+2111	Centorovo skóre upravené podľa McIsaaca
+2112	Bolesť hrdla: koho testovať na streptokoka
+2113	Teplota > 38 °C
+2114	Bez kašľa
+2115	Citlivé predné krčné uzliny
+2116	Zväčšené tonzily alebo exsudát
+2117	15-44 rokov
+2118	≥ 45 rokov
+2119	Bez testu, bez antibiotika. Symptomatická liečba.
+2120	Rýchly test alebo kultivácia. Antibiotikum len pri pozitivite.
+2121	Testovať a liečiť pri pozitivite. Ak test nie je dostupný, zvážiť antibiotikum.
+2122	Najprv vylúčiť nebezpečnú bolesť hrdla: slinenie, trizmus, stridor, zastretý hlas, opuch krku. Pri liečbe: penicilín V 500 mg p.o. každých 12 h počas 10 dní.
+2123	Skóre FOUR
+2124	Kóma, použiteľné aj u intubovaného
+2125	Očná odpoveď
+2126	Oči otvorené alebo otvorí, sleduje alebo žmurkne na príkaz
+2127	Otvorené, ale nesleduje
+2128	Zatvorené, otvorí na hlasné oslovenie
+2129	Zatvorené, otvorí na bolesť
+2130	Zatvorené aj pri bolesti
+2131	Motorická odpoveď
+2132	Palec hore, päsť alebo znak víťazstva
+2133	Lokalizuje bolesť
+2134	Flexia na bolesť
+2135	Extenzia na bolesť
+2136	Bez odpovede alebo generalizovaný myoklonický status
+2137	Kmeňové reflexy
+2138	Zrenicové aj korneálne reflexy prítomné
+2139	Jedna zrenica široká a fixovaná
+2140	Zrenicové alebo korneálne reflexy chýbajú
+2141	Zrenicové aj korneálne reflexy chýbajú
+2142	Zrenicové, korneálne aj kašľový reflex chýbajú
+2143	Dýchanie
+2144	Neintubovaný, pravidelné dýchanie
+2145	Neintubovaný, Cheyne-Stokes
+2146	Neintubovaný, nepravidelné
+2147	Dýcha nad frekvenciu ventilátora
+2148	Dýcha s frekvenciou ventilátora alebo apnoe
+2149	Žiadne odpovede
+2150	Vylúčiť sedáciu, hypotermiu, intoxikáciu a nervovosvalovú blokádu. Potom zvážiť formálne vyšetrenie smrti mozgu.
+2151	Ťažká porucha vedomia
+2152	Zabezpečiť dýchacie cesty, urgentné CT, pri známkach herniácie liečiť intrakraniálnu hypertenziu.
+2153	Porucha vedomia
+2154	Nájsť príčinu. Opakovať každú hodinu: pokles je alarm.
+2155	Podľa tejto stupnice bez poruchy.
+2156	Pásma sú len opisné: všeobecná hranica neexistuje. Čím nižší súčet, tým vyššia mortalita.
+2157	Revised Trauma Score (triáž)
+2158	Triáž traumy pri prvom kontakte
+2159	Bez známok života
+2160	Liečiť ako traumatické zastavenie obehu: najprv reverzibilné príčiny, ak nie je beznádejné.
+2161	Kritický
+2162	Okamžitá resuscitácia a trauma tím. Preklad do traumacentra.
+2163	Urgentný
+2164	Posúdenie v traumacentre alebo trauma tímom.
+2165	Normálne vitálne funkcie
+2166	Nevylučuje závažné poranenie: zohľadniť mechanizmus, anatómiu a vek.
+2167	Nevážená triážna verzia (0-12), nie vážená na predpoveď prežitia.
+2168	Tokijská závažnosť: akútna cholecystitída
+2169	Stupeň závažnosti po diagnostikovaní cholecystitídy
+2170	Hypotenzia vyžadujúca dopamín ≥ 5 mcg/kg/min alebo akýkoľvek noradrenalín (stupeň III)
+2171	Znížená úroveň vedomia (stupeň III)
+2172	PaO2/FiO2 < 300 (stupeň III)
+2173	Oligúria alebo kreatinín > 2,0 mg/dl [177 µmol/l] (stupeň III)

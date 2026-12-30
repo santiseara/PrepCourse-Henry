@@ -1,0 +1,795 @@
+[
+{
+"id": "h01",
+"t": "Ból w klatce piersiowej, małe ryzyko",
+"sp": "cardio",
+"orders": [
+"Dieta: na czczo do drugiej troponiny, potem lekka",
+"Monitorowanie: ciągłe EKG, ciśnienie i SpO2. EKG 12-odprowadzeniowe powtórzyć po 1 h, 3 h i przy każdym nowym bólu",
+"Dostęp i.v.: wkłucie przepłukane i zamknięte",
+"Aspiryna · 300 mg do rozgryzienia · p.o. · jednorazowo, o ile brak alergii i czynnego krwawienia",
+"Paracetamol · 1 g · p.o. · co 8 h przy bólu ściany klatki piersiowej",
+"Laboratorium: troponina wysokiej czułości w 0 i po 1-3 h, morfologia, kreatynina, elektrolity, glukoza",
+"Obrazowanie: RTG klatki piersiowej",
+"Skala HEART na koniec obserwacji: ___ pkt",
+"Wezwać mnie, jeśli: nowy ból, zmiana ST, dodatnia troponina, ciśnienie skurczowe < 100 lub > 180 mmHg, tętno < 50 lub > 110/min"
+],
+"discharge": [
+"Rozpoznanie: ból w klatce piersiowej, małe ryzyko ostrego zespołu wieńcowego. Skala HEART ___",
+"Co wykonano: ___ EKG i ___ oznaczenia troponiny, bez cech zawału serca. RTG klatki piersiowej: ___",
+"Leczenie w domu: paracetamol 1 g co 8 h w razie bólu, przez ___ dni. Dotychczasowe leki przyjmować bez zmian",
+"Nie palić. Do wizyty kontrolnej unikać intensywnego wysiłku",
+"Proszę natychmiast wrócić, jeśli: ból wróci i utrzyma się dłużej niż 10 minut, promieniuje do ręki, żuchwy lub pleców albo towarzyszą mu poty, duszność lub omdlenie",
+"Kontrola: lekarz rodzinny lub kardiolog za ___ dni (najlepiej w ciągu 14). Proszę zabrać tę kartę i wyniki EKG"
+],
+"card": "001"
+},
+{
+"id": "h02",
+"t": "Migotanie przedsionków z szybką czynnością komór, stabilny",
+"sp": "cardio",
+"orders": [
+"Dieta: lekka, jeśli nie planuje się kardiowersji, w przeciwnym razie na czczo",
+"Monitorowanie: ciągłe EKG, ciśnienie co 15 min przez 1 h, potem co godzinę. Docelowa częstość spoczynkowa < 110/min",
+"Dostęp i.v.: jedno wkłucie obwodowe",
+"Metoprolol · 5 mg · powoli i.v. w 2 min · można powtarzać co 5 min, maksymalnie 15 mg. Nie w ostrej niewydolności serca, czynnej astmie ani preekscytacji",
+"Jeśli beta-bloker przeciwwskazany, a frakcja wyrzutowa > 40%: diltiazem · 0,25 mg/kg · i.v. w 2 min · jednorazowo, druga dawka 0,35 mg/kg po 15 min. Nigdy w preekscytacji ani razem z beta-blokerem i.v.",
+"Potem, jeśli beta-bloker nie jest przeciwwskazany: winian metoprololu · 25-50 mg · p.o. · co 12 h",
+"Apiksaban · 5 mg · p.o. · co 12 h, jeśli wskazany ze względu na ryzyko udaru. 2,5 mg przy dwóch z: wiek ≥ 80, masa ciała ≤ 60 kg, kreatynina ≥ 1,5 mg/dl [133 mcmol/l]. Nie przy zastawce mechanicznej ani umiarkowanej lub ciężkiej stenozie mitralnej: warfaryna",
+"Laboratorium: potas, magnez, kreatynina, morfologia, TSH i hormony tarczycy, INR. Troponina przy bólu w klatce piersiowej lub niedokrwieniu w EKG",
+"Wezwać mnie, jeśli: ciśnienie skurczowe < 100 mmHg, ból w klatce piersiowej, duszność, częstość rytmu > 130 lub < 50/min, szeroki QRS"
+],
+"discharge": [
+"Rozpoznanie: migotanie przedsionków z szybką czynnością serca. Początek: ___. CHA2DS2-VASc ___",
+"Co wykonano: EKG, badania krwi i leki zwalniające pracę serca. Tętno przy wypisie: ___ na minutę",
+"Leczenie w domu: metoprolol ___ mg co 12 h",
+"Lek przeciwkrzepliwy: ___, dawka ___, co ___ h. Nie pomijać dawek i nie odstawiać samodzielnie. Unikać ibuprofenu i podobnych leków",
+"Proszę natychmiast wrócić, jeśli wystąpią: osłabienie twarzy, ręki lub nogi, trudności z mówieniem, ból w klatce piersiowej, omdlenie, duszność, czarne stolce lub krwawienie, które nie ustaje",
+"Kontrola: kardiolog za ___ dni (najlepiej 7-10) z echokardiografią"
+],
+"card": "006"
+},
+{
+"id": "h03",
+"t": "Ciężkie nadciśnienie bez uszkodzenia narządów",
+"sp": "cardio",
+"orders": [
+"Dieta: z ograniczeniem soli",
+"Aktywność: ciche pomieszczenie, pozycja siedząca, przez 30 min. Potem ponowny pomiar ciśnienia na obu ramionach odpowiednim mankietem",
+"Monitorowanie: ciśnienie co 30 min, 3 razy. Ciągłe monitorowanie niepotrzebne",
+"Dostęp i.v.: niepotrzebny",
+"Najpierw: leczyć ból, lęk, zatrzymanie moczu lub zespół abstynencyjny",
+"Jeśli pominięto stały lek: podać teraz zwykłą dawkę, p.o.",
+"Jeśli nieleczony, a kontrola niepewna: amlodypina · 5 mg · p.o. · raz na dobę. Nie stosować szybko działających leków i.v. ani nifedypiny podjęzykowo",
+"Badania: EKG, kreatynina, potas, badanie ogólne moczu, jeśli nie były niedawno wykonane. Test ciążowy, jeśli ciąża możliwa",
+"Wezwać mnie, jeśli: ból głowy ze splątaniem, utrata widzenia, ból w klatce piersiowej, duszność, deficyt neurologiczny"
+],
+"discharge": [
+"Rozpoznanie: wysokie ciśnienie tętnicze bez uszkodzenia narządów. Pierwszy pomiar ___ / ___, przy wypisie ___ / ___",
+"Co wykonano: badanie lekarskie, EKG i ___. Nie stwierdzono uszkodzenia mózgu, serca ani nerek",
+"Leczenie w domu: ___ mg leku ___ raz na dobę, codziennie o tej samej porze. Nie odstawiać, gdy samopoczucie jest dobre",
+"Proszę mierzyć ciśnienie w spoczynku raz na dobę i zapisywać wynik. Wysoki wynik bez objawów nie jest stanem nagłym",
+"Proszę natychmiast wrócić, jeśli wystąpią: ból w klatce piersiowej, duszność, nagły silny ból głowy, utrata widzenia, splątanie albo osłabienie twarzy, ręki lub nogi",
+"Kontrola: lekarz rodzinny za ___ dni (najlepiej w ciągu 7) w celu dostosowania leczenia"
+],
+"card": "016"
+},
+{
+"id": "h04",
+"t": "Omdlenie wazowagalne, małe ryzyko",
+"sp": "cardio",
+"orders": [
+"Dieta: normalna, teraz 500 ml płynów p.o.",
+"Monitorowanie: EKG na monitorze przez 2 h, parametry życiowe co 30 min",
+"Ciśnienie i tętno na leżąco oraz po 1 i 3 min stania: ___",
+"Dostęp i.v.: tylko jeśli nie może pić",
+"Jeśli odwodniony i nie może pić: 0,9% NaCl · 500 ml · i.v. · w 30-60 min, jednorazowo",
+"Badania: EKG 12-odprowadzeniowe, glikemia z palca, test ciążowy, jeśli ciąża możliwa, hemoglobina przy podejrzeniu krwawienia",
+"Sprawdzić w EKG: długi QT, blok, preekscytacja, zespół Brugadów, przerost, niedokrwienie",
+"Zbadać pod kątem obrażeń po upadku. Po urazie głowy zastosować regułę kwalifikacji do TK",
+"Wezwać mnie, jeśli: kolejne omdlenie, tętno < 45 lub > 120/min, ciśnienie skurczowe < 90 mmHg, ból w klatce piersiowej, duszność, ból brzucha lub pleców"
+],
+"discharge": [
+"Rozpoznanie: omdlenie wazowagalne (zwykłe omdlenie)",
+"Co wykonano: badanie lekarskie, EKG i pomiar glukozy. Nie stwierdzono cech choroby serca",
+"Leczenie w domu: bez leków. Pić ok. 2 litrów płynów na dobę, o ile nie ma choroby serca lub nerek. Wstawać powoli",
+"W razie zawrotów głowy, uczucia gorąca lub potów: natychmiast się położyć i unieść nogi albo usiąść, skrzyżować nogi i napiąć mięśnie",
+"Proszę natychmiast wrócić, jeśli: omdlenie wystąpi podczas wysiłku lub na leżąco, bez zapowiedzi, z bólem w klatce piersiowej lub kołataniem serca albo dojdzie do urazu",
+"Nie prowadzić pojazdów, dopóki lekarz nie potwierdzi, że to bezpieczne. Stosować się do miejscowych przepisów",
+"Kontrola: lekarz rodzinny za ___ dni"
+],
+"card": "019"
+},
+{
+"id": "h05",
+"t": "Ostra niewydolność serca, ustabilizowany, przyjęty",
+"sp": "cardio",
+"orders": [
+"Dieta: z ograniczeniem soli. Płyny p.o.: ___ l na dobę",
+"Pozycja: siedząca pod kątem 45°. Codzienna masa ciała i ścisły bilans płynów",
+"Monitorowanie: ciągłe EKG i SpO2, ciśnienie co godzinę przez 6 h, potem co 4 h. Docelowe SpO2 92-96% (88-92% przy ryzyku hiperkapnii)",
+"Dostęp i.v.: wkłucie zamknięte, bez płynów podtrzymujących",
+"Furosemid · 40 mg, jeśli bez wcześniejszego diuretyku, lub 1-2 razy zwykła dobowa dawka p.o. · i.v. · co 12 h. Jeśli diureza < 100 ml/h w pierwszych 6 h, podwoić dawkę",
+"Enoksaparyna · 40 mg · s.c. · co 24 h (20-30 mg według lokalnego protokołu przy klirensie kreatyniny < 30 ml/min)",
+"Kontynuować stały beta-bloker, o ile nie ma wstrząsu ani bradykardii. Bez NLPZ",
+"Laboratorium: peptyd natriuretyczny, troponina, kreatynina, sód, potas teraz. Kreatynina i elektrolity co 24 h",
+"Badania: EKG, RTG klatki piersiowej lub USG płuc, echokardiografia w ciągu 48 h",
+"Wezwać mnie, jeśli: ciśnienie skurczowe < 90 mmHg, SpO2 < 90%, częstość oddechów > 25/min, diureza < 50 ml/h, potas < 3,5 lub > 5,5 mEq/l"
+],
+"discharge": [
+"Rozpoznanie: ostra niewydolność serca. Przyczyna: ___. Frakcja wyrzutowa ___ %",
+"Co wykonano: leki moczopędne, tlen i ___. Masa ciała przy wypisie: ___ kg",
+"Leczenie w domu: furosemid ___ mg co ___ h. Inne leki: ___",
+"Ważyć się codziennie rano. Nie dosalać jedzenia. Nie przyjmować ibuprofenu, diklofenaku ani naproksenu",
+"Proszę natychmiast wrócić, jeśli wystąpią: trudności z oddychaniem na leżąco, budzenie się z powodu duszności, ból w klatce piersiowej lub omdlenie",
+"Proszę zadzwonić do lekarza, jeśli: masa ciała wzrośnie o ponad 2 kg w 3 dni lub obrzękną nogi",
+"Kontrola: kardiolog za ___ dni (najlepiej w ciągu 7) z wynikiem kreatyniny i potasu"
+],
+"card": "014"
+},
+{
+"id": "h06",
+"t": "Napad astmy z dobrą odpowiedzią",
+"sp": "pneumo",
+"orders": [
+"Dieta: normalna, płyny p.o.",
+"Pozycja: siedząca. Tlen do SpO2 93-95%",
+"Monitorowanie: ciągłe SpO2, tętno i częstość oddechów co 20 min w pierwszej godzinie, PEF przed leczeniem i po 1 h",
+"Dostęp i.v.: tylko w ciężkim napadzie lub bez poprawy",
+"Salbutamol · 4-10 wdechów przez komorę lub 2,5-5 mg w nebulizacji · wziewnie · co 20 min przez 1 h, potem co 1-4 h",
+"Ipratropium · 0,5 mg w nebulizacji · wziewnie · co 20 min, 3 dawki, w ciężkim napadzie",
+"Prednizon · 50 mg · p.o. · raz na dobę przez 5-7 dni, pierwsza dawka w ciągu 1 h",
+"Ciężki napad bez odpowiedzi po 1 h: siarczan magnezu · 2 g w 100 ml 0,9% NaCl · i.v. · w 20 min, jednorazowo",
+"RTG klatki piersiowej tylko przy gorączce, objawach jednostronnych lub słabej odpowiedzi. Bez leków sedujących. Bez rutynowych antybiotyków",
+"Wezwać mnie, jeśli: senność, „cicha klatka”, SpO2 < 92% na tlenie, częstość oddechów > 30/min, prawidłowe lub wysokie PaCO2"
+],
+"discharge": [
+"Rozpoznanie: napad astmy. PEF przy wypisie ___ % wartości należnej. SpO2 ___ % bez tlenu",
+"Co wykonano: wziewne leki rozszerzające oskrzela i kortykosteroidy, z poprawą po ___ h obserwacji",
+"Leczenie w domu: prednizon 50 mg codziennie rano jeszcze przez ___ dni (łącznie 5-7). Nie trzeba stopniowo zmniejszać dawki",
+"Inhalator codzienny: ___ (musi zawierać kortykosteroid wziewny), ___ wdechów co ___ h, także przy dobrym samopoczuciu. Technika inhalacji sprawdzona: ___",
+"Inhalator doraźny: ___, tylko w razie objawów",
+"Proszę natychmiast wrócić, jeśli: inhalator doraźny jest potrzebny częściej niż co 4 godziny, nie można mówić pełnymi zdaniami lub sinieją usta",
+"Kontrola: lekarz rodzinny za 2-7 dni. Nie palić i unikać ___"
+],
+"card": "021"
+},
+{
+"id": "h07",
+"t": "Zaostrzenie POChP, umiarkowane",
+"sp": "pneumo",
+"orders": [
+"Dieta: normalna, małe posiłki",
+"Tlen przez maskę Venturiego 24-28% lub wąsy tlenowe 1-2 l/min. Docelowe SpO2 88-92%",
+"Monitorowanie: ciągłe SpO2, częstość oddechów i świadomość co 30 min przez 2 h, potem co 4 h",
+"Dostęp i.v.: wkłucie przepłukane i zamknięte",
+"Salbutamol · 2,5-5 mg w nebulizacji napędzanej powietrzem · wziewnie · co 4 h, na początku w razie potrzeby co 20-30 min",
+"Ipratropium · 0,5 mg w nebulizacji · wziewnie · co 6 h",
+"Prednizon · 40 mg · p.o. · raz na dobę przez 5 dni",
+"Jeśli plwocina bardziej ropna: amoksycylina z klawulanianem · 875/125 mg · p.o. · co 12 h przez 5 dni. Alergia na penicylinę: doksycyklina · 100 mg · p.o. · co 12 h przez 5 dni",
+"Badania: gazometria tętnicza lub żylna, RTG klatki piersiowej, EKG, morfologia, kreatynina, elektrolity. Gazometrię powtórzyć 30-60 min po zmianie tlenoterapii",
+"Wezwać mnie, jeśli: senność, pH < 7,35 z PaCO2 > 45 mmHg, częstość oddechów > 25/min po leczeniu, SpO2 < 88%"
+],
+"discharge": [
+"Rozpoznanie: zaostrzenie POChP. SpO2 przy wypisie ___ % na ___",
+"Co wykonano: wziewne leki rozszerzające oskrzela, kortykosteroidy i ___. RTG klatki piersiowej: ___",
+"Leczenie w domu: prednizon 40 mg codziennie rano do ___ (łącznie 5 dni). Antybiotyk: ___ do ___",
+"Inhalatory: ___, ___ wdechów co ___ h. Inhalator doraźny: ___ wdechów co 4-6 h w razie duszności. Technika sprawdzona: ___",
+"Proszę natychmiast wrócić, jeśli wystąpią: nasilona duszność, senność lub splątanie, sine usta albo ból w klatce piersiowej",
+"Najbardziej pomaga rzucenie palenia. Prosimy pytać nas o pomoc. Brakujące szczepienia: ___",
+"Kontrola: lekarz rodzinny lub pulmonolog za ___ dni (najlepiej w ciągu 7-14)"
+],
+"card": "023"
+},
+{
+"id": "h08",
+"t": "Pozaszpitalne zapalenie płuc, oddział",
+"sp": "pneumo",
+"orders": [
+"Dieta: normalna według tolerancji, dużo płynów p.o.",
+"Tlen przy SpO2 < 92%. Cel 92-96% (88-92% przy ryzyku hiperkapnii)",
+"Monitorowanie: parametry życiowe i SpO2 co 4 h",
+"Dostęp i.v.: wkłucie zamknięte. Płyny i.v. tylko przy odwodnieniu",
+"Ceftriakson · 1-2 g w 100 ml 0,9% NaCl · i.v. w 30 min · co 24 h",
+"Azytromycyna · 500 mg · p.o. · co 24 h przez 3 dni. Najpierw sprawdzić QT. Alternatywa: doksycyklina · 100 mg · p.o. · co 12 h",
+"Paracetamol · 1 g · p.o. · co 8 h przy gorączce lub bólu",
+"Enoksaparyna · 40 mg · s.c. · co 24 h przy ograniczonej mobilności i bez ryzyka krwawienia (dostosować przy klirensie kreatyniny < 30 ml/min)",
+"Badania: RTG klatki piersiowej, morfologia, kreatynina, elektrolity, glukoza, test na grypę i COVID-19. Posiewy krwi w ciężkim przebiegu lub przy ryzyku bakterii opornych",
+"Wezwać mnie, jeśli: SpO2 < 90%, częstość oddechów ≥ 30/min, ciśnienie skurczowe < 90 mmHg, splątanie"
+],
+"discharge": [
+"Rozpoznanie: pozaszpitalne zapalenie płuc. CURB-65 ___. SpO2 przy wypisie ___ % bez tlenu",
+"Co wykonano: RTG klatki piersiowej, badania krwi i antybiotyki przez ___ dni",
+"Leczenie w domu: ___ mg leku ___ co ___ h do ___. Dokończyć kurację mimo poprawy. Łącznie: co najmniej 5 dni",
+"Paracetamol 1 g co 8 h przy gorączce lub bólu. Odpoczywać i pić płyny. Kaszel i zmęczenie mogą trwać kilka tygodni",
+"Proszę natychmiast wrócić, jeśli wystąpią: duszność, splątanie, ból w klatce piersiowej, niemożność picia albo gorączka po 3 dniach antybiotyku",
+"Kontrola: lekarz rodzinny za ___ dni (najlepiej 2-3 przy leczeniu w domu). RTG klatki piersiowej za 6-8 tygodni u osób palących lub powyżej 50 lat"
+],
+"card": "026"
+},
+{
+"id": "h09",
+"t": "Zatorowość płucna, małe ryzyko, wczesny wypis",
+"sp": "pneumo",
+"orders": [
+"Dieta: normalna",
+"Monitorowanie: ciągłe EKG i SpO2, ciśnienie co godzinę. Docelowe SpO2 ≥ 92%",
+"Dostęp i.v.: wkłucie przepłukane i zamknięte",
+"Apiksaban · 10 mg · p.o. · co 12 h przez 7 dni, potem 5 mg co 12 h",
+"Alternatywa: rywaroksaban · 15 mg z posiłkiem · p.o. · co 12 h przez 21 dni, potem 20 mg raz na dobę",
+"Nie w ciąży, ciężkiej niewydolności nerek ani zespole antyfosfolipidowym: enoksaparyna · 1 mg/kg · s.c. · co 12 h (co 24 h przy klirensie kreatyniny < 30 ml/min) i konsultacja",
+"Paracetamol · 1 g · p.o. · co 8 h przy bólu opłucnowym. Bez NLPZ",
+"Laboratorium: morfologia, kreatynina, próby wątrobowe, INR, troponina. Test ciążowy, jeśli ciąża możliwa",
+"Przed wypisem: sPESI ___ (musi być 0), bez dysfunkcji prawej komory, bez ryzyka krwawienia, tabletki wydane",
+"Wezwać mnie, jeśli: tętno > 110/min, ciśnienie skurczowe < 100 mmHg, SpO2 < 90%, omdlenie, jakiekolwiek krwawienie"
+],
+"discharge": [
+"Rozpoznanie: zatorowość płucna (zakrzep w płucach), małe ryzyko. sPESI ___",
+"Co wykonano: tomografia komputerowa i badania krwi. Lek przeciwkrzepliwy włączono dnia ___ o godz. ___",
+"Leczenie w domu: apiksaban 10 mg co 12 h do ___ (7 dni), potem 5 mg co 12 h przez co najmniej 3 miesiące",
+"Nigdy nie pomijać dawki. Nie przyjmować aspiryny, ibuprofenu ani podobnych leków bez zalecenia lekarza",
+"Proszę natychmiast wrócić, jeśli wystąpią: nasilona duszność, omdlenie, ból w klatce piersiowej, wymioty krwią lub krwioplucie, czarne stolce albo uderzenie w głowę",
+"Proszę informować każdego lekarza i dentystę o przyjmowaniu leku przeciwkrzepliwego. Przy podejrzeniu ciąży proszę od razu nas zawiadomić",
+"Kontrola: telefon lub wizyta za ___ dni (najlepiej w ciągu 7) i specjalista po 3 miesiącach"
+],
+"card": "024"
+},
+{
+"id": "h10",
+"t": "Poronienie zagrażające, stabilna",
+"sp": "gine",
+"orders": [
+"Dieta: na czczo do potwierdzenia ciąży wewnątrzmacicznej w USG, potem normalna",
+"Monitorowanie: ciśnienie i tętno co 30 min. Liczyć podpaski",
+"Dostęp i.v.: jedno wkłucie, jeśli krwawienie obfitsze niż miesiączka",
+"Paracetamol · 1 g · p.o. · co 8 h przy bólu. Bez NLPZ",
+"Przy potwierdzonej ciąży wewnątrzmacicznej, krwawieniu i przebytym poronieniu: progesteron mikronizowany · 400 mg · dopochwowo · co 12 h, do ukończenia 16 tygodni, jeśli potwierdzono czynność serca",
+"Badania: USG przezpochwowe, beta-hCG ilościowo, morfologia, grupa krwi i Rh",
+"Jeśli Rh ujemna: immunoglobulina anty-D zależnie od wieku ciążowego i lokalnego protokołu. Przed 12 tygodniem wytyczne się różnią",
+"Badanie we wzierniku: źródło i nasilenie krwawienia, szyjka otwarta lub zamknięta: ___",
+"Wezwać mnie, jeśli: ponad 2 przemoczone podpaski na godzinę przez 2 godziny, ciśnienie skurczowe < 100 mmHg, tętno > 100/min, silny lub jednostronny ból, omdlenie, brak ciąży w macicy"
+],
+"discharge": [
+"Rozpoznanie: poronienie zagrażające w ___ tygodniu. Grupa krwi ___ Rh ___",
+"Co wykonano: USG wykazało ciążę wewnątrzmaciczną, czynność serca: ___. hCG: ___. Podano anty-D: ___",
+"Leczenie w domu: paracetamol 1 g co 8 h w razie bólu. Progesteron: ___. Kwas foliowy 0,4 mg raz na dobę",
+"Ścisłe leżenie nie zapobiega poronieniu. To nie jest Pani wina, a zwykła aktywność jest bezpieczna",
+"Proszę natychmiast wrócić, jeśli wystąpią: ponad 2 przemoczone podpaski na godzinę przez 2 godziny, omdlenie, silny ból brzucha lub barku albo gorączka",
+"Kontrola: ginekolog i ponowne USG za ___ dni (7-14)"
+],
+"card": "169"
+},
+{
+"id": "h11",
+"t": "Anafilaksja, ustąpiła, w obserwacji",
+"sp": "shock",
+"orders": [
+"Dieta: na czczo przez 2 h, potem lekka. Unikać czynnika wyzwalającego: ___",
+"Pozycja: leżąca z uniesionymi nogami. Nie wstawać ani nie chodzić do ustabilizowania",
+"Monitorowanie: ciągłe EKG, SpO2 i ciśnienie co 15 min przez 1 h, potem co 30 min. Obserwacja ≥ 6 h (≥ 12 h przy ciężkiej reakcji, 2 lub więcej dawkach adrenaliny, astmie lub przebytej reakcji dwufazowej)",
+"Dostęp i.v.: jedno grube wkłucie",
+"Przy nawrocie objawów: adrenalina 1 mg/ml · 0,5 mg (0,5 ml) · i.m. w boczną część uda · natychmiast, powtarzać co 5 min. Trzymać przy łóżku",
+"Przy hipotensji: 0,9% NaCl lub krystaloid zbilansowany · 500-1000 ml · i.v. · szybko, jednorazowo i ocenić ponownie",
+"Przy świądzie lub pokrzywce: cetyryzyna · 10 mg · p.o. · raz na dobę. Nigdy zamiast adrenaliny",
+"Przy astmie: salbutamol · 2,5-5 mg w nebulizacji · wziewnie oraz prednizon · 50 mg · p.o. · jednorazowo",
+"Laboratorium: tryptaza jak najszybciej, najlepiej w ciągu 2 h i nie później niż po 4 h, jeśli dostępna",
+"Wezwać mnie, jeśli: chrypka, stridor, świsty, wymioty, zawroty głowy, ciśnienie skurczowe < 90 mmHg"
+],
+"discharge": [
+"Rozpoznanie: anafilaksja. Podejrzewany czynnik: ___",
+"Co wykonano: adrenalina, liczba dawek: ___, i obserwacja przez ___ godzin bez nawrotu objawów",
+"Leczenie w domu: cetyryzyna 10 mg raz na dobę przez ___ dni w razie świądu",
+"Autostrzykawka z adrenaliną 0,3 mg: zawsze nosić przy sobie 2. W razie duszności, obrzęku gardła, zawrotów głowy lub powtarzających się wymiotów: wstrzyknąć w boczną część uda, położyć się i wezwać karetkę",
+"Przećwiczono na urządzeniu treningowym: ___. Do wizyty u specjalisty nigdy nie jeść, nie przyjmować ani nie dotykać ___",
+"Proszę natychmiast wrócić, jeśli: wróci jakikolwiek objaw, nawet łagodny. Może się to zdarzyć w ciągu 72 godzin",
+"Kontrola: alergolog za ___ tygodni"
+],
+"card": "037"
+},
+{
+"id": "h12",
+"t": "Ostre zapalenie osierdzia, małe ryzyko",
+"sp": "cardio",
+"orders": [
+"Dieta: normalna",
+"Aktywność: odpoczynek. Bez wysiłku",
+"Monitorowanie: ciągłe EKG przez 4-6 h, ciśnienie co godzinę",
+"Dostęp i.v.: wkłucie przepłukane i zamknięte",
+"Ibuprofen · 600 mg z posiłkiem · p.o. · co 8 h. Alternatywa: aspiryna · 750-1000 mg · p.o. · co 8 h (preferowana po zawale serca)",
+"Kolchicyna · 0,5 mg co 12 h przy ≥ 70 kg, 0,5 mg co 24 h przy < 70 kg · p.o. · bez dawki nasycającej. Unikać w ciężkiej niewydolności nerek i z klarytromycyną",
+"Omeprazol · 20 mg · p.o. · co 24 h",
+"Badania: EKG, troponina, CRP, morfologia, kreatynina, RTG klatki piersiowej, echokardiografia",
+"Wezwać mnie, jeśli: temperatura > 38 °C, ciśnienie skurczowe < 100 mmHg, poszerzone żyły szyjne, duszność, podwyższona troponina, płyn w osierdziu > 20 mm"
+],
+"discharge": [
+"Rozpoznanie: ostre zapalenie osierdzia (zapalenie błony otaczającej serce), małe ryzyko",
+"Co wykonano: EKG, badania krwi i echokardiografia. Płyn w osierdziu: ___",
+"Leczenie w domu: ibuprofen 600 mg co 8 h z posiłkiem przez 1-2 tygodnie, potem zmniejszać dawkę według zaleceń lekarza. Omeprazol 20 mg raz na dobę",
+"Kolchicyna 0,5 mg co ___ h przez 3 miesiące. Zapobiega nawrotom. W razie silnej biegunki odstawić i zadzwonić",
+"Bez sportu i dużego wysiłku do zgody lekarza, zwykle co najmniej 4 tygodnie i po uzyskaniu prawidłowych wyników",
+"Proszę natychmiast wrócić, jeśli wystąpią: duszność, omdlenie, gorączka powyżej 38 °C lub ból bez poprawy po 7 dniach",
+"Kontrola: kardiolog za ___ dni (najlepiej 7) z wynikiem CRP"
+],
+"card": "017"
+},
+{
+"id": "h13",
+"t": "Ciężka hipoglikemia, opanowana",
+"sp": "endo",
+"orders": [
+"Dieta: gdy tylko przytomny i połyka, 15-20 g szybko wchłanianego cukru, potem pełny posiłek ze skrobią",
+"Monitorowanie: glikemia z palca co 15 min do dwukrotnego wyniku > 100 mg/dl [5,6 mmol/l], potem co godzinę przez 4 h. Dłużej przy insulinie długodziałającej",
+"Dostęp i.v.: jedno dobre wkłucie. Nie usuwać przed wypisem",
+"Jeśli glikemia < 70 mg/dl [3,9 mmol/l] i nie połyka: glukoza · 25 g (250 ml roztworu 10% lub 50 ml 50%) · i.v. · w 10-15 min, w razie potrzeby powtórzyć",
+"Bez dostępu i.v.: glukagon · 1 mg · i.m. · jednorazowo",
+"Niedożywienie lub alkohol: tiamina · 200-300 mg · i.v. w 100 ml w 30 min · jednorazowo, nie opóźniać glukozy",
+"Po pochodnej sulfonylomocznika: oktreotyd · 50 mcg · s.c. · co 6-8 h, wlew glukozy 10% i przyjęcie na ≥ 24 h",
+"Odstawić teraz: ___ (insulina lub tabletka, która to spowodowała). Przed wznowieniem ustalić nową dawkę",
+"Laboratorium: kreatynina, elektrolity, próby wątrobowe, morfologia. Szukać zakażenia, przedawkowania, pominiętego posiłku",
+"Wezwać mnie, jeśli: glikemia ponownie < 70 mg/dl [3,9 mmol/l], senność, drgawki, deficyt neurologiczny"
+],
+"discharge": [
+"Rozpoznanie: ciężka hipoglikemia (niski poziom cukru). Najniższy wynik ___ , przy wypisie ___",
+"Co wykonano: glukoza dożylnie i obserwacja przez ___ godzin. Prawdopodobna przyczyna: ___",
+"Leczenie w domu, nowa dawka: insulina lub tabletka ___, dawka ___. Odstawiono: ___",
+"Przez następne ___ dni mierzyć cukier przed każdym posiłkiem, przed snem i przed prowadzeniem pojazdu. Nie pomijać posiłków i nie pić alkoholu",
+"Poniżej 70 mg/dl [3,9 mmol/l]: 3-4 tabletki glukozy lub pół szklanki soku, zmierzyć ponownie po 15 minutach i powtórzyć, jeśli nadal nisko. Potem zjeść posiłek",
+"Proszę natychmiast wrócić, jeśli: cukier nie wzrośnie po 3 próbach albo wystąpi splątanie, omdlenie lub drgawki. Rodzina nie może podawać jedzenia ani picia osobie nieprzytomnej",
+"Kontrola: diabetolog za ___ dni (najlepiej w ciągu 7). Glukagon w domu: ___"
+],
+"card": "061"
+},
+{
+"id": "h14",
+"t": "Alkoholowy zespół abstynencyjny, łagodny do umiarkowanego",
+"sp": "toxi",
+"orders": [
+"Dieta: normalna, płyny p.o. Na czczo, jeśli senny",
+"Otoczenie: ciche, dobrze oświetlone pomieszczenie. Zapobiegać upadkom",
+"Monitorowanie: parametry życiowe, SpO2 i CIWA-Ar co godzinę do dwukrotnego wyniku < 10, potem co 4 h",
+"Dostęp i.v.: jedno wkłucie",
+"Diazepam · 10 mg · p.o. · co godzinę, dopóki CIWA-Ar ≥ 10. Ocenić przed każdą dawką, wstrzymać, jeśli senny",
+"Starszy wiek, marskość lub choroba płuc: lorazepam · 1-2 mg · p.o. lub i.v. · zamiast diazepamu",
+"Tiamina · 200-300 mg w 100 ml 0,9% NaCl · i.v. w 30 min · raz na dobę. Przy splątaniu, ataksji lub objawach ocznych: 500 mg co 8 h",
+"Siarczan magnezu · 2 g w 100 ml · i.v. w 1 h · przy niedoborze. Uzupełniać potas, jeśli < 3,5 mEq/l",
+"Laboratorium: glukoza, elektrolity, magnez, fosforany, kreatynina, próby wątrobowe, morfologia, INR. TK głowy przy urazie, objawach ogniskowych lub pierwszym napadzie drgawek",
+"Wezwać mnie, jeśli: CIWA-Ar ≥ 19, drgawki, omamy ze splątaniem, temperatura > 38 °C, tętno > 120/min, ponad 40 mg diazepamu w 4 h"
+],
+"discharge": [
+"Rozpoznanie: alkoholowy zespół abstynencyjny, łagodny do umiarkowanego. Ostatni CIWA-Ar: ___. Ostatni alkohol: ___",
+"Co wykonano: diazepam łącznie ___ mg, tiamina i obserwacja przez ___ h",
+"Leczenie w domu: tiamina 100 mg raz na dobę. Lek uspokajający, tylko jeśli przepisany, wydawany codziennie przez osobę bliską: ___",
+"W trakcie przyjmowania leku uspokajającego nie pić alkoholu i nie prowadzić pojazdów. Takie połączenie może zatrzymać oddech",
+"Proszę natychmiast wrócić, jeśli wystąpią: drgawki, splątanie, widzenie lub słyszenie rzeczy, których nie ma, gorączka, powtarzające się wymioty albo myśli o zrobieniu sobie krzywdy",
+"Osoba, która zostanie z pacjentem: ___",
+"Kontrola: poradnia leczenia uzależnień lub lekarz rodzinny za ___ dni (codzienny kontakt przez pierwsze 3-5 dni)"
+],
+"card": "139"
+},
+{
+"id": "h15",
+"t": "Kolka nerkowa, niepowikłana",
+"sp": "renal",
+"orders": [
+"Dieta: normalna, pić według pragnienia. Forsowne nawadnianie nie pomaga",
+"Monitorowanie: ból 0-10 po 30 min i 1 h, temperatura, ciśnienie i diureza",
+"Dostęp i.v.: wkłucie przepłukane i zamknięte",
+"Ketorolak · 30 mg (15 mg w wieku ≥ 65 lat lub przy < 50 kg) · i.v. w co najmniej 15 s · jednorazowo, można powtarzać co 6 h, maksymalnie 90 mg na dobę (60 mg w wieku ≥ 65 lat lub przy < 50 kg). Nie w niewydolności nerek, czynnym wrzodzie, przy antykoagulacji ani w ciąży",
+"Paracetamol · 1 g · i.v. w 15 min · co 8 h",
+"Jeśli ból > 6 po 30 min: morfina · 0,05-0,1 mg/kg · i.v. w 5 min · można powtórzyć po 15 min",
+"Ondansetron · 4 mg · i.v. w 2-5 min · co 8 h przy wymiotach",
+"Badania: badanie ogólne moczu, kreatynina, morfologia, test ciążowy. Posiew moczu przy cechach zakażenia",
+"Obrazowanie: USG lub niskodawkowe TK. Powyżej 50 lat: obejrzeć aortę",
+"Wezwać mnie, jeśli: temperatura ≥ 38 °C, bezmocz, jedyna nerka, ból nieopanowany po 2 h, hipotensja"
+],
+"discharge": [
+"Rozpoznanie: kolka nerkowa. Kamień ___ mm, lokalizacja: ___. Kreatynina ___",
+"Co wykonano: leczenie bólu, badania moczu i krwi, obrazowanie: ___",
+"Leczenie w domu: ibuprofen 400-600 mg co 8 h z posiłkiem przez ___ dni (maksymalnie 5-7). W razie potrzeby dołączyć paracetamol 1 g co 8 h",
+"Tamsulosyna 0,4 mg raz na dobę do 4 tygodni, tylko jeśli przepisana (kamień w dolnym odcinku moczowodu większy niż 5 mm): ___. Może powodować zawroty głowy przy wstawaniu",
+"Przecedzać mocz i zachować kamień do analizy",
+"Proszę natychmiast wrócić, jeśli wystąpią: gorączka lub dreszcze, brak możliwości oddania moczu, wymioty uniemożliwiające przyjęcie leków albo ból, który nie ustępuje",
+"Kontrola: urolog za ___ dni (najlepiej 7-14) z obrazowaniem potwierdzającym wydalenie kamienia"
+],
+"card": "069"
+},
+{
+"id": "h16",
+"t": "Niepowikłane zapalenie pęcherza u kobiety",
+"sp": "infecto",
+"orders": [
+"Dieta: normalna, płyny p.o.",
+"Monitorowanie: jednorazowo parametry życiowe. Temperatura musi być < 38 °C",
+"Dostęp i.v.: niepotrzebny",
+"Zbadać: bez bólu przy wstrząsaniu okolic lędźwiowych, bez upławów. Test ciążowy, jeśli ciąża możliwa",
+"Nitrofurantoina (makrokryształy/jednowodna) · 100 mg · p.o. · co 12 h przez 5 dni. Nie przy klirensie kreatyniny < 30-45 ml/min ani podejrzeniu odmiedniczkowego zapalenia nerek",
+"Alternatywa: fosfomycyna z trometamolem · 3 g · p.o. · jednorazowo, na czczo",
+"Ibuprofen · 400 mg · p.o. · co 8 h przy bólu, przez 2-3 dni",
+"Badania: test paskowy moczu w razie wątpliwości. Posiew moczu tylko w ciąży, przy nawrocie, niepowodzeniu leczenia lub ryzyku oporności",
+"Wezwać mnie, jeśli: gorączka, wymioty, ból w okolicy lędźwiowej, ciąża, zatrzymanie moczu"
+],
+"discharge": [
+"Rozpoznanie: niepowikłane zapalenie pęcherza moczowego (zakażenie pęcherza)",
+"Co wykonano: badanie lekarskie i ___. Wysłano posiew: ___",
+"Leczenie w domu: ___, dawka ___, co ___ h przez ___ dni. Dokończyć kurację mimo poprawy",
+"Pić normalnie. Nitrofurantoinę przyjmuje się z posiłkiem; może zabarwić mocz na brązowo, co jest nieszkodliwe",
+"Proszę natychmiast wrócić, jeśli wystąpią: gorączka lub dreszcze, ból pleców, wymioty albo stwierdzona lub podejrzewana ciąża",
+"Kontrola: lekarz rodzinny, jeśli nie ma poprawy po 2-3 dniach lub objawy wrócą w ciągu 2 tygodni. Przy dobrym samopoczuciu badanie moczu nie jest potrzebne"
+],
+"card": "077"
+},
+{
+"id": "h17",
+"t": "Odmiedniczkowe zapalenie nerek, obserwacja i wczesny wypis",
+"sp": "infecto",
+"orders": [
+"Dieta: normalna według tolerancji",
+"Monitorowanie: temperatura, ciśnienie, tętno i częstość oddechów co godzinę. NEWS2 przy przyjęciu i przed wypisem",
+"Dostęp i.v.: jedno wkłucie",
+"Ceftriakson · 1-2 g w 100 ml 0,9% NaCl · i.v. w 30 min · jednorazowo teraz, potem co 24 h, jeśli przyjęty",
+"Krystaloid zbilansowany · 1000 ml · i.v. · w 2 h przy wymiotach lub odwodnieniu",
+"Paracetamol · 1 g · p.o. lub i.v. · co 8 h",
+"Ondansetron · 4 mg · i.v. w 2-5 min · co 8 h przy wymiotach",
+"Badania: badanie ogólne moczu, posiew moczu przed antybiotykiem, morfologia, kreatynina, elektrolity, test ciążowy. Mleczany i posiewy krwi przy podejrzeniu sepsy",
+"USG dzisiaj, jeśli: kolka, kamica, niewydolność nerek, jedyna nerka, mężczyzna lub brak poprawy po 48-72 h",
+"Wezwać mnie, jeśli: ciśnienie skurczowe < 100 mmHg, mleczany > 2 mmol/l, ciąża, niedrożność dróg moczowych, niemożność leczenia p.o."
+],
+"discharge": [
+"Rozpoznanie: odmiedniczkowe zapalenie nerek (zakażenie nerki), bez niedrożności",
+"Co wykonano: posiew moczu wysłano dnia ___, ceftriakson ___ g dożylnie. Wynik posiewu sprawdzi: ___",
+"Leczenie w domu (wybór według lokalnej oporności): cyprofloksacyna 500 mg co 12 h przez 7 dni lub ___ co ___ h przez ___ dni",
+"Paracetamol 1 g co 8 h przy gorączce lub bólu. Gorączka może trwać 48-72 godziny",
+"Proszę natychmiast wrócić, jeśli wystąpią: gorączka po 3 dniach antybiotyku, wymioty uniemożliwiające jego przyjęcie, omdlenie, splątanie lub mała ilość moczu",
+"W razie bólu ścięgna podczas przyjmowania cyprofloksacyny odstawić ją i zadzwonić do nas",
+"Kontrola: lekarz rodzinny za ___ dni (najlepiej 2-3) z wynikiem posiewu"
+],
+"card": "078"
+},
+{
+"id": "h18",
+"t": "Zapalenie tkanki podskórnej, nieropne",
+"sp": "infecto",
+"orders": [
+"Dieta: normalna",
+"Pozycja: chora kończyna uniesiona. Zaznaczyć pisakiem granicę zaczerwienienia, z datą i godziną",
+"Monitorowanie: temperatura, tętno i ciśnienie co 4 h. Ból w porównaniu z wyglądem skóry",
+"Dostęp i.v.: tylko przy objawach ogólnych lub niemożności leczenia p.o.",
+"Łagodne: cefaleksyna · 500 mg · p.o. · co 6 h przez 5 dni",
+"Z objawami ogólnymi: cefazolina · 1-2 g · i.v. w 5 min lub w 50 ml w 30 min · co 8 h",
+"Ciężka alergia na penicylinę: klindamycyna · 300-450 mg p.o. co 6-8 h lub 600 mg i.v. co 8 h",
+"Ropa, ropień lub ryzyko MRSA: zdrenować i dołączyć kotrimoksazol · 160/800 mg · p.o. · co 12 h",
+"Paracetamol · 1 g · p.o. · co 8 h. Badania tylko przy objawach ogólnych: morfologia, kreatynina, sód, CRP, glukoza",
+"Wezwać mnie, jeśli: ból nieproporcjonalnie silny, pęcherze, fioletowa skóra, trzeszczenie podskórne, hipotensja, splątanie, szerzenie się poza zaznaczoną linię w ciągu godzin"
+],
+"discharge": [
+"Rozpoznanie: zapalenie tkanki podskórnej (zakażenie skóry), okolica: ___",
+"Co wykonano: badanie lekarskie, granicę zaznaczono dnia ___ o godz. ___, podano pierwszą dawkę antybiotyku",
+"Leczenie w domu: cefaleksyna 500 mg co 6 h przez 5 dni lub ___. Przy braku poprawy kuracja może zostać przedłużona",
+"Trzymać kończynę uniesioną. W ciągu pierwszych 24-48 godzin zaczerwienienie może się nieco powiększyć",
+"Proszę natychmiast wrócić, jeśli wystąpią: bardzo silny ból, pęcherze, czarna lub fioletowa skóra, gorączka z dreszczami albo zaczerwienienie wyraźnie przekraczające linię po 48 godzinach",
+"Kontrola: wizyta za ___ dni (najlepiej 48-72 h). Leczyć pęknięcia między palcami stóp i suchą skórę, żeby uniknąć nawrotu"
+],
+"card": "079"
+},
+{
+"id": "h19",
+"t": "Ostry nieżyt żołądkowo-jelitowy z łagodnym odwodnieniem",
+"sp": "gastro",
+"orders": [
+"Dieta: doustny płyn nawadniający małymi łykami, 200-400 ml po każdym luźnym stolcu. Lekkie jedzenie, gdy tylko toleruje",
+"Monitorowanie: ciśnienie na leżąco i stojąco, tętno, diureza. Liczba stolców",
+"Dostęp i.v.: tylko przy nieskuteczności drogi p.o. lub odwodnieniu umiarkowanym do ciężkiego",
+"W razie potrzeby: krystaloid zbilansowany (płyn Ringera z mleczanami) · 1000 ml · i.v. · w 1-2 h, potem ocenić ponownie. Wolniej w niewydolności serca lub nerek",
+"Ondansetron · 4-8 mg · p.o. lub i.v. w 2-5 min · co 8 h przy wymiotach. Nie przy długim QT",
+"Loperamid · 4 mg, potem 2 mg po każdym luźnym stolcu, maksymalnie 16 mg na dobę · p.o. · tylko bez gorączki i krwi",
+"Antybiotyk tylko w czerwonce z gorączką, sepsie lub ciężkiej biegunce podróżnych: azytromycyna · 1 g jednorazowo lub 500 mg co 24 h przez 3 dni · p.o.",
+"Laboratorium tylko w ciężkim przebiegu, u starszych lub z immunosupresją: kreatynina, elektrolity, glukoza, morfologia. Badanie kału przy krwi, gorączce, niedawnej antybiotykoterapii lub > 7 dniach",
+"Wstrzymać do nawodnienia: inhibitor ACE, diuretyk, metformina, inhibitor SGLT2, NLPZ",
+"Wezwać mnie, jeśli: stały ból brzucha, krew w stolcu, ciśnienie skurczowe < 100 mmHg, splątanie, brak moczu przez 6 h"
+],
+"discharge": [
+"Rozpoznanie: ostry nieżyt żołądkowo-jelitowy, łagodne odwodnienie",
+"Co wykonano: nawodnienie: ___ i leczenie wymiotów. Przed wypisem dobra tolerancja płynów doustnych",
+"Leczenie w domu: doustny płyn nawadniający po każdym luźnym stolcu. Jeść to, co tolerowane, unikać alkoholu. ___ co ___ h przy wymiotach",
+"Leki do wstrzymania, dopóki nie wróci normalne jedzenie i picie: ___",
+"Myć ręce mydłem. Nie przygotowywać jedzenia dla innych do 48 godzin po ostatnim epizodzie",
+"Proszę natychmiast wrócić, jeśli wystąpią: krew w stolcu lub wymiocinach, stały ból brzucha, gorączka powyżej 38,5 °C przez ponad 2 dni, omdlenie lub brak moczu przez 8 godzin",
+"Kontrola: lekarz rodzinny za ___ dni, jeśli biegunka trwa dłużej niż 7 dni"
+],
+"card": "092"
+},
+{
+"id": "h20",
+"t": "Krwawienie z górnego odcinka przewodu pokarmowego, nieżylakowe, przyjęty",
+"sp": "gastro",
+"orders": [
+"Dieta: na czczo do endoskopii",
+"Monitorowanie: ciągłe EKG i SpO2, ciśnienie i tętno co 15 min do stabilizacji, potem co godzinę. Diureza",
+"Dostęp i.v.: dwa grube wkłucia (16-18 G). Przy hipotensji krystaloid zbilansowany w bolusach 250-500 ml",
+"Pantoprazol · 80 mg · i.v. w 5 min · jednorazowo, potem 40 mg co 12 h",
+"Erytromycyna · 250 mg w 100 ml 0,9% NaCl · i.v. w 30 min · jednorazowo, 30-90 min przed endoskopią. Sprawdzić QT",
+"KKCz przy hemoglobinie < 7 g/dl (< 8 g/dl przy chorobie sercowo-naczyniowej). W masywnym krwawieniu nie czekać",
+"Wstrzymać: NLPZ, lek przeciwkrzepliwy. Aspiryna w prewencji wtórnej: nie odstawiać lub wcześnie wznowić po endoskopii. Podwójnego leczenia przeciwpłytkowego po niedawnym stencie nie przerywać bez kardiologa",
+"Laboratorium: morfologia, grupa krwi i próba krzyżowa, INR, mocznik, kreatynina, elektrolity, próby wątrobowe. Hemoglobina co 6 h. Glasgow-Blatchford: ___",
+"Endoskopia w ciągu 24 h od przyjęcia, po resuscytacji płynowej. Godzina zlecenia: ___",
+"Wezwać mnie, jeśli: świeże krwawe wymioty, ciśnienie skurczowe < 100 mmHg, tętno > 110/min, spadek hemoglobiny ≥ 2 g/dl, senność"
+],
+"discharge": [
+"Rozpoznanie: krwawienie z górnego odcinka przewodu pokarmowego. Endoskopia: ___. Hemoglobina przy wypisie ___ g/dl",
+"Co wykonano: endoskopia dnia ___, leczenie ___, przetoczono jednostek krwi: ___. Helicobacter pylori: ___",
+"Leczenie w domu: ___ (lek osłaniający żołądek) ___ mg co ___ h przez ___ tygodni",
+"Aspiryna lub lek przeciwkrzepliwy: wznowić ___ dnia ___. Nigdy nie przyjmować ibuprofenu, diklofenaku ani naproksenu",
+"Proszę natychmiast wrócić, jeśli wystąpią: wymioty krwią lub treścią jak fusy od kawy, czarne lub krwiste stolce, omdlenie albo ból w klatce piersiowej",
+"Unikać alkoholu i tytoniu",
+"Kontrola: gastroenterolog za ___ dni z morfologią i po odbiór wyniku biopsji"
+],
+"card": "088"
+},
+{
+"id": "h21",
+"t": "Łagodne ostre zapalenie trzustki",
+"sp": "gastro",
+"orders": [
+"Dieta: p.o. niskotłuszczowa, gdy tylko toleruje, w ciągu 24 h. Na czczo tylko przy wymiotach",
+"Monitorowanie: ciśnienie, tętno, SpO2 i diureza co 4 h. Docelowa diureza > 0,5 ml/kg/h. SIRS co 12 h",
+"Dostęp i.v.: jedno grube wkłucie",
+"Płyn Ringera z mleczanami · bolus 10 ml/kg w 2 h tylko przy hipowolemii, potem 1,5 ml/kg/h · i.v. · ocena po 12, 24 i 48 h, zakończyć, gdy pije",
+"Paracetamol · 1 g · i.v. w 15 min · co 8 h",
+"Morfina · 0,05-0,1 mg/kg · i.v. w 5 min · co 4 h przy bólu > 4",
+"Ondansetron · 4 mg · i.v. w 2-5 min · co 8 h przy nudnościach",
+"Bez profilaktycznych antybiotyków. Enoksaparyna · 40 mg · s.c. · co 24 h przy ograniczonej mobilności",
+"Badania: lipaza, próby wątrobowe, wapń, triglicerydy, kreatynina, mocznik, hematokryt, glukoza, USG jamy brzusznej. Mocznik i hematokryt co 12-24 h. TK tylko w razie wątpliwości lub pogorszenia po 48-72 h",
+"Wezwać mnie, jeśli: SpO2 < 92%, diureza < 0,5 ml/kg/h, ciśnienie skurczowe < 100 mmHg, gorączka z żółtaczką, splątanie"
+],
+"discharge": [
+"Rozpoznanie: łagodne ostre zapalenie trzustki. Przyczyna: ___",
+"Co wykonano: płyny, leczenie bólu i USG: ___. Jedzenie nie wywołuje bólu",
+"Leczenie w domu: paracetamol 1 g co 8 h w razie bólu. Posiłki niskotłuszczowe. Całkowity zakaz alkoholu",
+"Jeśli przyczyną są kamienie żółciowe: operacja pęcherzyka podczas tego pobytu lub dnia ___. Nie odkładać jej",
+"Proszę natychmiast wrócić, jeśli wystąpią: silny ból brzucha, powtarzające się wymioty, gorączka, zażółcenie skóry lub duszność",
+"Kontrola: chirurg lub gastroenterolog za ___ dni (najlepiej 7-14)"
+],
+"card": "091"
+},
+{
+"id": "h22",
+"t": "Ostre zapalenie uchyłków, niepowikłane",
+"sp": "cirugia",
+"orders": [
+"Dieta: klarowne płyny, rozszerzać w miarę ustępowania bólu",
+"Monitorowanie: temperatura, tętno, ciśnienie i badanie brzucha co 4 h",
+"Dostęp i.v.: wkłucie przepłukane i zamknięte",
+"Paracetamol · 1 g · p.o. lub i.v. · co 8 h. Unikać NLPZ i w miarę możliwości opioidów",
+"Krystaloid zbilansowany · 1000 ml · i.v. · w 4 h, jeśli nie pije",
+"Bez rutynowego antybiotyku u osób zdrowych bez powikłań w TK",
+"Antybiotyk przy immunosupresji, zespole kruchości, objawach ogólnych, CRP > 140 mg/l, leukocytach > 15 000/mm³ lub długim odcinku zapalnym: amoksycylina z klawulanianem · 875/125 mg · p.o. · co 8-12 h przez 4-7 dni",
+"Alergia na penicylinę: cyprofloksacyna · 500 mg co 12 h, z metronidazolem · 500 mg co 8 h · p.o.",
+"Badania: TK z kontrastem, morfologia, CRP, kreatynina, badanie ogólne moczu, test ciążowy, jeśli ciąża możliwa",
+"Wezwać mnie, jeśli: deskowaty brzuch, temperatura > 38,5 °C, wymioty, ciśnienie skurczowe < 100 mmHg, ropień lub wolny gaz w TK"
+],
+"discharge": [
+"Rozpoznanie: ostre niepowikłane zapalenie uchyłków, potwierdzone w TK",
+"Co wykonano: TK, badania krwi i leczenie bólu. CRP: ___",
+"Leczenie w domu: paracetamol 1 g co 8 h. Antybiotyk: ___ do ___ lub niepotrzebny: ___",
+"Płyny lub lekkie jedzenie przez 2-3 dni, potem normalnie. Później więcej błonnika. Unikać ibuprofenu i podobnych leków",
+"Proszę natychmiast wrócić, jeśli wystąpią: nasilenie bólu lub ból całego brzucha, gorączka powyżej 38 °C, wymioty, zatrzymanie gazów lub stolca albo krwawienie",
+"Kontrola: wizyta za ___ dni (najlepiej 2-3). Kolonoskopia za 6-8 tygodni, jeśli nie była niedawno wykonana"
+],
+"card": "166"
+},
+{
+"id": "h23",
+"t": "Przemijający napad niedokrwienny (TIA), duże ryzyko",
+"sp": "neuro",
+"orders": [
+"Dieta: na czczo do oceny połykania, potem normalna",
+"Monitorowanie: ciągłe EKG ≥ 24 h, ciśnienie i ocena neurologiczna co godzinę przez 4 h, potem co 4 h",
+"Dostęp i.v.: wkłucie przepłukane i zamknięte",
+"Najpierw: TK lub MR głowy bez krwawienia. Wcześniej bez leków przeciwpłytkowych",
+"Aspiryna · 300 mg · p.o. · jednorazowo, potem 75-100 mg co 24 h",
+"Klopidogrel · 300 mg · p.o. · jednorazowo, potem 75 mg co 24 h przez 21 dni. Jeśli ABCD2 ≥ 4, w ciągu 24 h i bez przyczyny sercowo-zatorowej",
+"Przy migotaniu przedsionków: lek przeciwkrzepliwy zamiast podwójnego leczenia przeciwpłytkowego. Termin ustalić z neurologiem",
+"Atorwastatyna · 80 mg · p.o. · co 24 h",
+"Badania: angio-TK lub angio-MR szyi i mózgu dzisiaj, EKG, glukoza, morfologia, kreatynina, INR, lipidogram, HbA1c, echokardiografia",
+"Wezwać mnie, jeśli: jakikolwiek nowy deficyt, nawet krótkotrwały (uruchomić alarm udarowy), ciśnienie > 220/120 mmHg, glikemia < 70 mg/dl [3,9 mmol/l]"
+],
+"discharge": [
+"Rozpoznanie: przemijający napad niedokrwienny (zapowiedź udaru). ABCD2 ___",
+"Co wykonano: obrazowanie mózgu ___, tętnice szyjne ___, EKG ___",
+"Leczenie w domu: aspiryna ___ mg raz na dobę oraz klopidogrel 75 mg raz na dobę do ___ (21 dni), potem tylko ___",
+"Atorwastatyna ___ mg raz na dobę. Lek na ciśnienie: ___. Niczego nie odstawiać samodzielnie. Nie palić",
+"Proszę natychmiast wrócić i wezwać karetkę, jeśli wystąpią: wykrzywiona twarz, słaba ręka lub noga, trudności z mówieniem, utrata widzenia lub równowagi, nawet jeśli objawy miną",
+"Nie prowadzić pojazdów do zgody specjalisty. Stosować się do miejscowych przepisów",
+"Kontrola: neurolog lub poradnia udarowa za ___ dni (najlepiej w ciągu 7)"
+],
+"card": "103"
+},
+{
+"id": "h24",
+"t": "Napad migreny",
+"sp": "neuro",
+"orders": [
+"Dieta: normalna według tolerancji",
+"Otoczenie: ciche, zaciemnione pomieszczenie",
+"Monitorowanie: ból 0-10 po 30 min, 1 h i 2 h. Ciśnienie jeden raz",
+"Dostęp i.v.: jedno wkłucie. 0,9% NaCl · 500 ml · i.v. w 1 h przy wymiotach",
+"Metoklopramid · 10 mg w 50-100 ml 0,9% NaCl · i.v. w 15 min · jednorazowo, można powtórzyć po 6 h, maksymalnie 30 mg na dobę",
+"Ketorolak · 30 mg (15 mg w wieku ≥ 65 lat lub przy < 50 kg) · i.v. w co najmniej 15 s · jednorazowo. Nie w ciąży, chorobie wrzodowej ani niewydolności nerek",
+"Jeśli bez tryptanu lub ergotaminy przez 24 h i bez choroby naczyń ani niekontrolowanego nadciśnienia: sumatryptan · 6 mg · s.c. · jednorazowo",
+"Zapobieganie nawrotowi: deksametazon · 10 mg · i.v. w 5 min · jednorazowo. Bez opioidów",
+"Przy niepokoju ruchowym lub dystonii: odstawić metoklopramid i podać difenhydraminę · 25-50 mg · i.v. w 2-5 min",
+"Wezwać mnie, jeśli: nagły początek, gorączka, sztywność karku, deficyt, ciąża lub połóg, wiek > 50 z nowym bólem głowy, brak ulgi po 2 h"
+],
+"discharge": [
+"Rozpoznanie: napad migreny, bez objawów alarmowych. Ból przy przyjęciu ___ /10, przy wypisie ___ /10",
+"Co wykonano: badanie lekarskie i leczenie dożylne: ___",
+"Leczenie następnego napadu, przy pierwszych objawach: ibuprofen 400-600 mg lub naproksen 500 mg. Jeśli przepisano: ___ mg leku ___, można powtórzyć po 2 h, maksymalnie ___ na dobę",
+"Nie stosować leków przeciwbólowych częściej niż 10 dni w miesiącu: nasilają bóle głowy",
+"Dzisiaj nie prowadzić pojazdów, jeśli podano leki powodujące senność",
+"Proszę natychmiast wrócić, jeśli wystąpią: najsilniejszy ból głowy w życiu lub nagły początek, gorączka, splątanie, osłabienie, podwójne widzenie, omdlenie lub drgawki",
+"Kontrola: lekarz rodzinny lub neurolog za ___ dni. Proszę przynieść dzienniczek bólów głowy"
+],
+"card": "108"
+},
+{
+"id": "h25",
+"t": "Pierwszy napad drgawek, pacjent odzyskał przytomność",
+"sp": "neuro",
+"orders": [
+"Dieta: na czczo do pełnego wybudzenia, potem normalna",
+"Bezpieczeństwo: barierki uniesione, pozycja bezpieczna, jeśli senny, ssak i tlen w gotowości",
+"Monitorowanie: SpO2, GCS i parametry życiowe co 15 min przez 1 h, potem co godzinę. Obserwacja ≥ 4-6 h",
+"Dostęp i.v.: jedno wkłucie",
+"Jeśli nowy napad trwa > 5 min: lorazepam · 4 mg · i.v. w 2 min · można powtórzyć jeden raz po 5 min. Bez dostępu i.v.: midazolam · 10 mg · i.m. · jednorazowo (5 mg przy ≤ 40 kg)",
+"Po pierwszym napadzie bez przewlekłego leku przeciwpadaczkowego, jeśli stan wrócił do normy, a obrazowanie jest prawidłowe. Przy zmianie w mózgu decyzja z neurologiem",
+"Laboratorium: glikemia z palca teraz, sód, wapń, magnez, kreatynina, morfologia, test ciążowy. Toksykologia przy podejrzeniu",
+"Badania: EKG (długi QT, blok), TK głowy na SOR, EEG w ciągu ___ dni",
+"Nakłucie lędźwiowe przy gorączce, objawach oponowych lub immunosupresji, po TK",
+"Wezwać mnie, jeśli: nowy napad, GCS nie wraca do stanu wyjściowego w 60 min, deficyt, gorączka, silny ból głowy"
+],
+"discharge": [
+"Rozpoznanie: pierwszy napad padaczkowy, stan wrócił do normy. Prawdopodobny czynnik wyzwalający: ___",
+"Co wykonano: badania krwi, EKG i obrazowanie mózgu: ___",
+"Leczenie w domu: na razie bez leku przeciwpadaczkowego lub ___ mg leku ___ co ___ h",
+"Do zgody neurologa nie prowadzić pojazdów, nie pływać ani nie kąpać się bez opieki, nie wchodzić na wysokość i nie obsługiwać maszyn. Dobrze się wysypiać i unikać alkoholu",
+"Jeśli napad się powtórzy, rodzina powinna: ułożyć chorego na boku, nic nie wkładać do ust, mierzyć czas i wezwać karetkę, jeśli trwa dłużej niż 5 minut",
+"Proszę natychmiast wrócić, jeśli wystąpią: kolejny napad, silny ból głowy, gorączka, splątanie lub osłabienie",
+"Kontrola: neurolog za ___ dni (najlepiej w ciągu 14) z EEG i MR"
+],
+"card": "107"
+},
+{
+"id": "h26",
+"t": "Ostre obwodowe zawroty głowy",
+"sp": "neuro",
+"orders": [
+"Dieta: lekka według tolerancji",
+"Zapobiegać upadkom. Wzrok utkwiony w jednym punkcie",
+"Monitorowanie: parametry życiowe co godzinę. Badanie neurologiczne, chód i oczopląs przy przyjęciu i przed wypisem",
+"Dostęp i.v.: tylko przy wymiotach",
+"Położeniowe zawroty głowy z dodatnią próbą Dix-Hallpike’a: manewr Epleya od razu, w razie potrzeby powtórzyć. Bez leków sedujących",
+"Ciągłe zawroty głowy z wymiotami: dimenhydrynat · 50 mg · p.o. lub i.m. · co 6-8 h, maksymalnie 3 dni",
+"Ondansetron · 4 mg · p.o. lub i.v. w 2-5 min · co 8 h przy wymiotach",
+"Zapalenie nerwu przedsionkowego do 72 h: rozważyć prednizon · 50 mg · p.o. · co 24 h przez 5 dni, potem stopniowo odstawić. Korzyść niepewna",
+"Badania: glikemia z palca, EKG. MR przy jakimkolwiek objawie ośrodkowym. Prawidłowe TK nie wyklucza udaru móżdżku",
+"Wezwać mnie, jeśli: nie stoi bez pomocy, oczopląs pionowy lub zmieniający kierunek, prawidłowy head impulse test przy ciągłych zawrotach, ból głowy, podwójne widzenie, dyzartria, nowa głuchota"
+],
+"discharge": [
+"Rozpoznanie: obwodowe zawroty głowy: położeniowe, zapalenie nerwu lub ___",
+"Co wykonano: badanie neurologiczne bez cech udaru, wykonany manewr: ___. Przed wypisem chód samodzielny",
+"Leczenie w domu: ___ mg leku ___ co ___ h, nie dłużej niż 3 dni. Dłuższe stosowanie opóźnia powrót do zdrowia",
+"Jak najszybciej poruszać głową i chodzić: to przyspiesza powrót do zdrowia. Wstawać powoli. W trakcie zawrotów głowy nie prowadzić pojazdów i nie wchodzić na wysokość",
+"Proszę natychmiast wrócić, jeśli wystąpią: silny ból głowy, podwójne widzenie, trudności z mówieniem lub połykaniem, osłabienie, drętwienie, niemożność chodzenia lub nagła utrata słuchu",
+"Kontrola: lekarz rodzinny lub laryngolog za ___ dni (najlepiej w ciągu 7)"
+],
+"card": "110"
+},
+{
+"id": "h27",
+"t": "Lekki uraz głowy, małe ryzyko",
+"sp": "trauma",
+"orders": [
+"Dieta: na czczo do decyzji o obrazowaniu, potem lekka",
+"Monitorowanie: GCS, źrenice i parametry życiowe co 30 min przez 2 h, potem co godzinę przez 4 h",
+"Dostęp i.v.: tylko przy wymiotach lub TK z innymi obrażeniami",
+"Kanadyjska reguła TK głowy: ___ kryteriów. Lek przeciwkrzepliwy lub przeciwpłytkowy: ___",
+"Paracetamol · 1 g · p.o. · co 8 h. Bez NLPZ i leków sedujących w pierwszych 24-48 h",
+"Ondansetron · 4 mg · p.o. lub i.v. · jednorazowo przy nudnościach. Powtarzające się wymioty → TK",
+"Rana: przemyć, zamknąć, szczepionka przeciw tężcowi · 0,5 ml · i.m. · jeśli wymagana",
+"Ocenić szyję: kanadyjska reguła kręgosłupa szyjnego przed zdjęciem kołnierza",
+"Badania: glikemia z palca. INR przy warfarynie",
+"Wezwać mnie, jeśli: spadek GCS ≥ 1 pkt, wymioty ≥ 2 razy, silny ból głowy, drgawki, nierówne źrenice, deficyt"
+],
+"discharge": [
+"Rozpoznanie: lekki uraz głowy. GCS 15 przy wypisie. TK: ___",
+"Co wykonano: obserwacja przez ___ h i badanie neurologiczne: prawidłowe",
+"Leczenie w domu: paracetamol 1 g co 8 h przy bólu głowy. Przez 48 godzin bez ibuprofenu, aspiryny na ból, alkoholu i leków nasennych. W razie codziennego przyjmowania aspiryny lub leku przeciwkrzepliwego proszę zapytać nas przed wyjściem",
+"Przez 24 godziny musi być obecna osoba dorosła: ___. Sen jest dozwolony",
+"Odpoczynek przez 24-48 godzin, potem stopniowy powrót do aktywności. Bez sportów kontaktowych do zgody lekarza. Łagodny ból głowy lub zmęczenie mogą trwać kilka dni",
+"Proszę natychmiast wrócić, jeśli wystąpią: nasilający się ból głowy, wymioty, nietypowa senność, splątanie, drgawki, osłabienie, nierówne źrenice albo przejrzysty płyn z nosa lub ucha",
+"Kontrola: lekarz rodzinny za ___ dni"
+],
+"card": "143"
+},
+{
+"id": "h28",
+"t": "Pogryzienie przez psa, kota lub człowieka, bez głębokich obrażeń",
+"sp": "trauma",
+"orders": [
+"Dieta: normalna",
+"Monitorowanie: jednorazowo parametry życiowe. Tętno, czucie i ścięgna obwodowo od rany",
+"Dostęp i.v.: niepotrzebny przy leczeniu p.o.",
+"Myć wodą z mydłem przez 15 min, potem płukać ≥ 250-500 ml 0,9% NaCl w znieczuleniu miejscowym",
+"Nie szyć ran ręki, kłutych, po kocie, po człowieku ani > 12 h. Twarz: luźne zamknięcie po przemyciu",
+"Amoksycylina z klawulanianem · 875/125 mg · p.o. · co 12 h przez 3-5 dni. Przy ranie ręki, twarzy, po kocie, człowieku, kłutej lub immunosupresji",
+"Alergia na penicylinę: doksycyklina · 100 mg co 12 h, z metronidazolem · 500 mg co 8 h · p.o. Nie w ciąży",
+"Szczepionka przeciw tężcowi · 0,5 ml · i.m. · jeśli ostatnia dawka > 5 lat temu. Nieznane lub < 3 dawki: dodać immunoglobulinę przeciwtężcową · 250 j.m. · i.m. w inne miejsce",
+"Wścieklizna: ocenić zwierzę i teren. Jeśli wskazane, szczepionka dzisiaj i immunoglobulina 20 j.m./kg (ludzka) lub 40 j.m./kg (końska) do rany i wokół niej. Pogryzienie przez człowieka: ocenić WZW B i HIV",
+"RTG przy ranie ręki, stawu, zmiażdżeniu lub możliwym zębie w ranie. Wezwać mnie, jeśli: zajęty staw, ścięgno lub kość, uraz od uderzenia pięścią w zęby, cechy zakażenia"
+],
+"discharge": [
+"Rozpoznanie: pogryzienie przez: ___, okolica: ___. Data i godzina: ___",
+"Co wykonano: przemycie, zamknięcie rany: ___, szczepionka przeciw tężcowi: ___, szczepionka przeciw wściekliźnie: ___",
+"Leczenie w domu: amoksycylina z klawulanianem 875/125 mg co 12 h z posiłkiem przez ___ dni lub ___",
+"Utrzymywać ranę czystą, suchą i uniesioną. Opatrunek zmieniać codziennie. Paracetamol 1 g co 8 h w razie bólu",
+"Zwierzę obserwowane przez 10 dni (pies lub kot): ___. Jeśli zachoruje, padnie lub zniknie, proszę wrócić tego samego dnia. Następne dawki przeciw wściekliźnie: ___",
+"Proszę natychmiast wrócić, jeśli wystąpią: większe zaczerwienienie, obrzęk, ropa, gorączka, czerwone smugi albo niemożność poruszania palcami",
+"Kontrola: ocena rany za ___ dni (24-48 h)"
+],
+"card": "155"
+},
+{
+"id": "h29",
+"t": "Zapalenie narządów miednicy mniejszej, leczenie ambulatoryjne",
+"sp": "gine",
+"orders": [
+"Dieta: normalna",
+"Monitorowanie: temperatura, ciśnienie i tętno co godzinę podczas pobytu na SOR",
+"Dostęp i.v.: tylko przy wymiotach lub gorączce",
+"Test ciążowy przed leczeniem: ___",
+"Ceftriakson · 500 mg (1 g przy ≥ 150 kg) · i.m. · jednorazowo",
+"Doksycyklina · 100 mg · p.o. · co 12 h przez 14 dni",
+"Metronidazol · 500 mg · p.o. · co 12 h przez 14 dni",
+"Ibuprofen · 600 mg z posiłkiem · p.o. · co 8 h. Ondansetron · 4 mg · p.o. · co 8 h przy nudnościach",
+"Badania: NAAT w kierunku chlamydii i rzeżączki, HIV, kiła, WZW B, morfologia, CRP, badanie ogólne moczu, USG miednicy przy guzie, silnym bólu lub wątpliwościach",
+"Wezwać mnie, jeśli: dodatni test ciążowy, temperatura > 38,5 °C, wymioty, deskowaty brzuch, guz przydatków. Te pacjentki przyjmuje się na oddział"
+],
+"discharge": [
+"Rozpoznanie: zapalenie narządów miednicy mniejszej, łagodne do umiarkowanego",
+"Co wykonano: badanie lekarskie, badania wysłano dnia ___, ceftriakson ___ mg domięśniowo",
+"Leczenie w domu: doksycyklina 100 mg co 12 h i metronidazol 500 mg co 12 h, oba przez 14 dni, z posiłkiem i pełną szklanką wody. Unikać silnego słońca",
+"Bez współżycia do zakończenia leczenia przez Panią i partnera. Partnerzy z ostatnich 60 dni też wymagają leczenia",
+"Wkładka wewnątrzmaciczna może pozostać, jeśli w ciągu 48-72 godzin nastąpi poprawa",
+"Proszę natychmiast wrócić, jeśli wystąpią: silniejszy ból, gorączka, wymioty uniemożliwiające przyjęcie tabletek, omdlenie lub spóźniająca się miesiączka",
+"Kontrola: wizyta za ___ dni (musi być w ciągu 72 h). Badanie w kierunku chlamydii i rzeżączki powtórzyć za 3 miesiące"
+],
+"card": "178"
+},
+{
+"id": "h30",
+"t": "Zwichnięcie barku, nastawione",
+"sp": "trauma",
+"orders": [
+"Dieta: na czczo do nastawienia, potem normalna",
+"Pozycja: ręka podparta w najwygodniejszym ułożeniu",
+"Przed nastawieniem i po nim: tętno na tętnicy promieniowej, ruchy ręki, czucie nad mięśniem naramiennym (nerw pachowy): ___",
+"Monitorowanie: ciągłe EKG, SpO2, kapnografia, jeśli dostępna, i ciśnienie co 5 min w trakcie sedacji, potem co 15 min do pełnego wybudzenia",
+"Dostęp i.v.: jedno wkłucie. Tlen i sprzęt do udrażniania dróg oddechowych przy łóżku",
+"Lidokaina 1% · 20 ml (200 mg, maksymalnie 4,5 mg/kg) · dostawowo · jednorazowo, odczekać 15 min. Pierwszy wybór bez sedacji",
+"Jeśli potrzebna sedacja: propofol · 0,5-1 mg/kg · i.v. w 1-3 min · potem 0,25-0,5 mg/kg co 3-5 min. U osób starszych połowa dawki. Drugi lekarz do dróg oddechowych",
+"Paracetamol · 1 g · p.o. lub i.v. · co 8 h",
+"RTG w 2 projekcjach przed nastawieniem (z wyjątkiem typowego nawrotu bez urazu) i zawsze po nim",
+"Wezwać mnie, jeśli: brak tętna, nowe drętwienie lub osłabienie, złamanie szyjki kości ramiennej, nieudane nastawienie po 2 próbach, SpO2 < 92%"
+],
+"discharge": [
+"Rozpoznanie: zwichnięcie barku ___, strona ___, epizod numer ___",
+"Co wykonano: nastawienie dnia ___ o godz. ___, RTG po nastawieniu: ___. Tętno i czucie: ___",
+"Leczenie w domu: temblak przez ___ tygodni (zwykle 1-3). Paracetamol 1 g co 8 h oraz, jeśli nie ma przeciwwskazań, ibuprofen 400 mg co 8 h z posiłkiem do 5 dni",
+"Od dziś kilka razy dziennie poruszać palcami, nadgarstkiem i łokciem. Do kontroli nie unosić ręki w bok i nie skręcać jej na zewnątrz",
+"Nie prowadzić pojazdów z temblakiem ani przez 24 godziny po sedacji",
+"Proszę natychmiast wrócić, jeśli: bark znowu wypadnie, ręka jest zimna, blada lub zdrętwiała, nie można poruszać palcami albo ból znacznie się nasili",
+"Kontrola: ortopeda za ___ dni (najlepiej w ciągu 7) w celu rozpoczęcia rehabilitacji"
+],
+"card": "153"
+}
+]

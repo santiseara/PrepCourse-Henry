@@ -2,6 +2,8 @@
 
 > Clon polaco de la oferta de guardia (copia de la tienda PT): tienda `medycyna-ratunkowa-zero-watpliwosci` con landing PL, 8 ebooks regenerados por la IA de Impul, embudo 4 UP + 4 DS al 50 % y 10 ads EM01-EM10 con voz Orus en polaco. Palabra clave: **MEDYCYNA PL**.
 
+> **Entregable desde el 30/12/2026:** app de las 180 tarjetas y bonos en PDF nuevos, ver [[emergency-app-tarjetas]].
+
 ## Ideas clave
 - **Pedido (18/12/2026):** «la oferta de emergency para el idioma polaco… los ads, la página, los postpago, todo».
 - **Precio:** 399 zł → **79,99 zł** en ads y landing (decisión mía, ≈ 19,90 €; avisado a Santiago). En Impul, US$ como la PT: principal 27/72 (19,30/72 desde el 19/12), bonos tachados 14,90/9,90/7,90, UP 59,90/39,90/20,90/59,90 (tachados ×2), DS al 50 %.

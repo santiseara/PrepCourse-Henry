@@ -1,0 +1,594 @@
+[
+{
+"id": "n01",
+"t": "Epigastrischer Schmerz bei Diabetiker",
+"looks": "Gastritis",
+"is": "Inferiorer Myokardinfarkt",
+"ask": [
+"Begann es in Ruhe oder unter Belastung?",
+"Schwitzen, Übelkeit oder Atemnot?",
+"Diabetes, Rauchen, Bluthochdruck, KHK?",
+"Ist der Bauch weich und nicht druckschmerzhaft?"
+],
+"req": [
+"12-Kanal-EKG innerhalb von 10 min, dazu rechte Ableitungen V3R-V4R bei inferioren Veränderungen",
+"Posteriore Ableitungen V7-V9 bei ST-Senkung in V1-V3",
+"Hochsensitives Troponin bei 0 und 1-3 h"
+],
+"rule": [
+"Keine Entlassung, bis: zwei EKGs und serielle Troponine unauffällig sind",
+"Besserung auf ein Antazidum beweist nichts",
+"ST-Hebung → Reperfusion auslösen, nicht auf Troponin warten"
+],
+"card": "002"
+},
+{
+"id": "n02",
+"t": "Erste Nierenkolik nach dem 60. Lebensjahr",
+"looks": "Nierenstein",
+"is": "Gedeckt rupturiertes Bauchaortenaneurysma",
+"ask": [
+"Frühere Steine?",
+"Ohnmacht oder Gefühl, ohnmächtig zu werden?",
+"Raucher, Bluthochdruck, bekanntes Aneurysma oder Familienanamnese?",
+"Lageunabhängiger Schmerz in Rücken oder Leiste?"
+],
+"req": [
+"Jetzt Aortensonographie am Bett",
+"CT-Angiographie bei Aorta ≥ 3 cm und stabil",
+"Blutbild, Kreuzprobe, Kreatinin"
+],
+"rule": [
+"Keine Entlassung, bis: die Aorta dargestellt ist und < 3 cm misst",
+"Blut im Urin schließt ein Aneurysma nicht aus",
+"Hypotonie bei bekanntem Aneurysma → OP, nicht in die CT-Warteschlange"
+],
+"card": "165"
+},
+{
+"id": "n03",
+"t": "Plötzlicher Thorax- oder Rückenschmerz bei unauffälligem EKG",
+"looks": "Muskelzerrung",
+"is": "Akute Aortendissektion",
+"ask": [
+"War er ab der ersten Minute maximal?",
+"Wandert er in Rücken, Hals oder Bauch?",
+"Bekanntes Aneurysma, Marfan-Syndrom, bikuspide Klappe oder Aorten-OP?",
+"Ohnmacht, Schwäche einer Extremität oder Sehverlust, auch kurz?"
+],
+"req": [
+"RR an beiden Armen und Pulse an vier Extremitäten",
+"CT-Angiographie der gesamten Aorta bei hohem Risiko",
+"D-Dimer nur bei niedrigem Risiko (ADD-RS 0-1)",
+"Echo am Bett: Erguss, Aorteninsuffizienz"
+],
+"rule": [
+"Keine Entlassung, bis: der Aortendissektions-Risikoscore dokumentiert und der passende Test negativ ist",
+"Ein unauffälliger Röntgen-Thorax schließt sie nicht aus",
+"Solange der Verdacht besteht: keine Antikoagulation, keine Lyse"
+],
+"card": "005"
+},
+{
+"id": "n04",
+"t": "Plötzlicher Kopfschmerz, der auf ein Schmerzmittel wegging",
+"looks": "Migräne",
+"is": "Subarachnoidalblutung",
+"ask": [
+"War das Maximum in weniger als 1 min erreicht?",
+"Ist er anders als alle früheren Kopfschmerzen?",
+"Ohnmacht, Erbrechen, Krampfanfall oder Nackenschmerz zu Beginn?",
+"Begann er bei Anstrengung oder Sex?",
+"Aneurysma in der Familie?"
+],
+"req": [
+"Schädel-CT nativ, möglichst innerhalb von 6 h nach Beginn",
+"Wenn > 6 h und CT unauffällig: Lumbalpunktion oder CT-Angiographie",
+"Nackensteife, N. oculomotorius und Augenhintergrund prüfen"
+],
+"rule": [
+"Keine Entlassung, bis: das CT innerhalb von 6 h nach Beginn unauffällig und von einem Experten befundet ist, oder Lumbalpunktion oder CT-Angiographie unauffällig ist",
+"Besserung unter Therapie schließt eine Blutung nicht aus",
+"Ein unauffälliger Neurostatus schließt sie nicht aus"
+],
+"card": "105"
+},
+{
+"id": "n05",
+"t": "Synkope bei Belastung oder ohne Vorwarnung",
+"looks": "Einfache Ohnmacht",
+"is": "Arrhythmie oder strukturelle Herzerkrankung",
+"ask": [
+"War es unter Belastung oder im Liegen?",
+"Herzrasen oder Brustschmerz davor?",
+"Vorzeichen wie Hitzegefühl, Übelkeit oder Schwitzen?",
+"Plötzlicher Tod in der Familie vor 50?",
+"Bekannte Herzerkrankung oder QT-verlängernde Medikamente?"
+],
+"req": [
+"12-Kanal-EKG: QT, Delta-Welle, Brugada-Muster, Block, Hypertrophie",
+"Kontinuierliches EKG-Monitoring",
+"Echokardiographie bei Herzgeräusch, abnormem EKG oder Belastungssynkope",
+"Troponin bei Thoraxschmerz oder abnormem EKG"
+],
+"rule": [
+"Keine Entlassung, bis: das EKG unauffällig ist und kein kardiales Warnzeichen besteht",
+"Belastungssynkope → Aufnahme oder Kardiologie am selben Tag",
+"Kein Sport bis zur Abklärung"
+],
+"card": "019"
+},
+{
+"id": "n06",
+"t": "Angst mit Atemnot und schnellem Puls",
+"looks": "Panikattacke",
+"is": "Lungenembolie",
+"ask": [
+"Kürzliche OP, Immobilität oder lange Reise?",
+"Östrogene, Schwangerschaft oder Wochenbett?",
+"Krebs oder frühere Thrombose?",
+"Schwellung oder Schmerz in einem Bein?",
+"Schmerz beim Einatmen, Bluthusten oder Ohnmacht?"
+],
+"req": [
+"SpO2 in Ruhe und beim Gehen, Atemfrequenz, EKG",
+"Wells oder PERC in der Akte dokumentiert",
+"D-Dimer oder CT-Angiographie je nach Wahrscheinlichkeit"
+],
+"rule": [
+"Keine Entlassung, bis: Puls und SpO2 wieder normal sind und eine LAE per Regel oder Test ausgeschlossen ist",
+"Panik ist eine Ausschlussdiagnose, erst recht beim ersten Mal",
+"Freie Lunge mit Hypoxämie = Embolie bis zum Beweis des Gegenteils"
+],
+"card": "024"
+},
+{
+"id": "n07",
+"t": "Unterbauchschmerz bei Frau im gebärfähigen Alter",
+"looks": "Regelschmerz oder Zystitis",
+"is": "Extrauteringravidität",
+"ask": [
+"Datum der letzten normalen Periode?",
+"Irgendeine Blutung, auch leicht?",
+"Schulterschmerz oder Ohnmacht?",
+"Frühere EUG, Tubenoperation, Infektion oder Spirale?"
+],
+"req": [
+"Schwangerschaftstest bei jeder Patientin, unabhängig von der Anamnese",
+"Transvaginale Sonographie, wenn positiv, unabhängig vom hCG-Wert",
+"Sonographie am Bett auf freie Flüssigkeit",
+"Blutgruppe, Rh und Blutbild"
+],
+"rule": [
+"Keine Entlassung, bis: der Schwangerschaftstest negativ ist oder die Schwangerschaft intrauterin gesehen wurde",
+"Verhütung, Sterilisation oder kürzliche Periode schließen eine Schwangerschaft nicht aus",
+"Positiver Test bei leerem Uterus → heute Gynäkologie"
+],
+"card": "168"
+},
+{
+"id": "n08",
+"t": "Kreuzschmerz mit Problemen beim Wasserlassen",
+"looks": "Mechanischer Rückenschmerz",
+"is": "Cauda-equina-Syndrom",
+"ask": [
+"Startschwierigkeiten, Harnverhalt oder Inkontinenz?",
+"Taubheit zwischen den Beinen oder beim Abwischen?",
+"Schwäche oder Schmerz in beiden Beinen?",
+"Veränderte Sexualfunktion oder Stuhlkontrolle?",
+"Krebs?"
+],
+"req": [
+"Perineale Sensibilität und Analtonus",
+"Restharn per Blasenscan",
+"Notfall-MRT der LWS und des Sakrums"
+],
+"rule": [
+"Keine Entlassung, bis: perineale Sensibilität, Beinkraft und Miktion normal und dokumentiert sind",
+"Restharn > 200 ml erhärtet den Verdacht, ein geringes Volumen schließt es nicht aus",
+"Klinischer Verdacht → heute MRT und Wirbelsäulenchirurgie, nicht ambulant"
+],
+"card": "113"
+},
+{
+"id": "n09",
+"t": "Rotes Bein mit viel stärkerem Schmerz, als es aussieht",
+"looks": "Phlegmone",
+"is": "Nekrotisierende Fasziitis",
+"ask": [
+"Seit wie vielen Stunden breitet es sich aus?",
+"Schmerz über die Rötung hinaus oder taube Haut?",
+"Diabetes, Immunsuppression, Zirrhose oder injizierte Drogen?",
+"Kürzliche Wunde, OP, Varizellen oder Geburt?"
+],
+"req": [
+"Rand markieren und nach 1-2 h erneut untersuchen",
+"Laktat, Kreatinin, Natrium, CK, Blutbild, CRP",
+"Chirurgisches Konsil am Bett",
+"CT nur, wenn es die OP nicht verzögert"
+],
+"rule": [
+"Keine Entlassung, bis: der Schmerz zum Befund passt und der Rand bei der Kontrolle nicht gewandert ist",
+"Blasen, livide Haut, Krepitation oder Schock → OP",
+"Niedriger LRINEC oder unauffälliges Röntgen schließt sie nicht aus"
+],
+"card": "080"
+},
+{
+"id": "n10",
+"t": "Heftigster Bauchschmerz bei weichem Abdomen",
+"looks": "Gastroenteritis oder Obstipation",
+"is": "Akute Mesenterialischämie",
+"ask": [
+"Vorhofflimmern oder kürzlicher Infarkt?",
+"Plötzlicher Beginn, dann Erbrechen oder Durchfall?",
+"Schmerz nach dem Essen und Gewichtsverlust in den letzten Monaten?",
+"Frühere Thrombosen oder ausgelassener Gerinnungshemmer?"
+],
+"req": [
+"Jetzt triphasische CT-Angiographie, nicht auf Kreatinin warten",
+"Laktat und BGA",
+"EKG",
+"Dringendes chirurgisches Konsil"
+],
+"rule": [
+"Keine Entlassung, bis: die CT-Angiographie unauffällig ist, wenn der Schmerz unverhältnismäßig stark ist",
+"Ein normales Laktat schließt sie nicht aus",
+"Bei Älteren ohne Durchfall keine Gastroenteritis diagnostizieren"
+],
+"card": "164"
+},
+{
+"id": "n11",
+"t": "Schwindel und Erbrechen bei vaskulärem Risiko",
+"looks": "Labyrinthitis",
+"is": "Kleinhirn- oder Hirnstamminfarkt",
+"ask": [
+"Dauerhaft oder nur bei Kopfbewegung?",
+"Können Sie ohne Hilfe stehen und gehen?",
+"Kopf- oder Nackenschmerz, Doppelbilder, Sprach- oder Schluckstörung?",
+"Neuer Hörverlust?",
+"Bluthochdruck, Diabetes, Vorhofflimmern, Halstrauma?"
+],
+"req": [
+"Gang: Patienten gehen lassen",
+"HINTS durch geschulten Untersucher bei Dauerschwindel mit Nystagmus",
+"MRT mit Diffusion und CT-Angiographie bei jedem zentralen Zeichen",
+"BZ und EKG"
+],
+"rule": [
+"Keine Entlassung, bis: der Patient ohne Hilfe geht und kein zentrales Zeichen hat",
+"Ein unauffälliges CT schließt einen Infarkt der hinteren Schädelgrube nicht aus",
+"Wenn das MRT in den ersten 48 h unauffällig ist und der Verdacht bleibt: wiederholen"
+],
+"card": "110"
+},
+{
+"id": "n12",
+"t": "Grippeähnliches Bild mit Petechien oder starkem Extremitätenschmerz",
+"looks": "Influenza",
+"is": "Meningokokkensepsis oder -meningitis",
+"ask": [
+"Wie viele Stunden seit Beginn?",
+"Neue Flecken auf der Haut?",
+"Kopfschmerz, Nackenschmerz oder Lichtempfindlichkeit?",
+"Kontakt zu einem Fall, Wohnheim, keine Milz?"
+],
+"req": [
+"Komplett entkleiden und Flecken mit einem Glas drücken",
+"Laktat, Blutkulturen, Blutbild, Gerinnung",
+"Lumbalpunktion ohne Kontraindikation, ohne das Antibiotikum zu verzögern"
+],
+"rule": [
+"Keine Entlassung, bis: die gesamte Haut untersucht ist und die Vitalzeichen normal sind",
+"Nicht wegdrückbare Flecken mit Fieber → sofort Ceftriaxon 2 g i.v.",
+"Fehlende Nackensteife schließt sie nicht aus"
+],
+"card": "075"
+},
+{
+"id": "n13",
+"t": "Kopfschmerz und Übelkeit bei mehreren Personen im Haushalt",
+"looks": "Virusinfekt oder Lebensmittelvergiftung",
+"is": "Kohlenmonoxidvergiftung",
+"ask": [
+"Ist noch jemand oder ein Haustier am selben Ort krank?",
+"Heizung, Ofen, Therme, Generator oder Brand?",
+"Wird es draußen besser?",
+"Ohnmacht, auch nur kurz?",
+"Schwanger?"
+],
+"req": [
+"Carboxyhämoglobin per CO-Oxymetrie, venös oder arteriell",
+"EKG und Troponin",
+"Laktat und Schwangerschaftstest"
+],
+"rule": [
+"Keine Entlassung, bis: das Carboxyhämoglobin bekannt ist, bewertet nach Zeit seit Exposition und gegebenem Sauerstoff",
+"Normale SpO2 im Pulsoxymeter schließt nichts aus",
+"Niemand geht nach Hause, bevor die Quelle geprüft ist"
+],
+"card": "135"
+},
+{
+"id": "n14",
+"t": "Erbrechen und Bauchschmerz bei junger Person",
+"looks": "Gastroenteritis",
+"is": "Diabetische Ketoazidose",
+"ask": [
+"Mehr Durst und Urin in den letzten Wochen?",
+"Gewichtsverlust?",
+"Diabetes, ausgelassenes Insulin oder Pumpenausfall?",
+"SGLT2-Hemmer?"
+],
+"req": [
+"Kapillärer BZ bei jedem, der erbricht",
+"Ketone im Blut, falls nicht verfügbar im Urin",
+"Venöse BGA und Elektrolyte"
+],
+"rule": [
+"Keine Entlassung, bis: der BZ bekannt ist und bei hohem Wert oder unter SGLT2-Hemmer Ketone und pH normal sind",
+"Tiefe Atmung bei freier Lunge ist Azidose, nicht Angst",
+"Normaler BZ schließt sie unter SGLT2-Hemmern, in der Schwangerschaft oder beim Fasten nicht aus"
+],
+"card": "058"
+},
+{
+"id": "n15",
+"t": "Unterbauchschmerz und Erbrechen beim jungen Mann",
+"looks": "Appendizitis oder Kolik",
+"is": "Hodentorsion",
+"ask": [
+"Genaue Uhrzeit des Beginns?",
+"Hodenschmerz, auch kurz oder früher?",
+"Begann es plötzlich oder im Schlaf?",
+"Fieber oder Brennen beim Wasserlassen?"
+],
+"req": [
+"Bei jedem Mann mit Bauchschmerz die Hoden untersuchen",
+"Kremasterreflex, hochstehender oder querliegender Hoden",
+"Sofort Urologie. Doppler nur, wenn er die OP nicht verzögert"
+],
+"rule": [
+"Keine Entlassung, bis: beide Hoden untersucht und unauffällig sind",
+"Hoher Verdacht → Freilegung innerhalb von 6 h nach Beginn, nicht auf Sonographie warten",
+"Unauffälliger Doppler bei typischem Schmerz schließt sie nicht aus"
+],
+"card": "167"
+},
+{
+"id": "n16",
+"t": "Älterer Patient unter Antikoagulation nach leichtem Sturz",
+"looks": "Einfache Prellung",
+"is": "Intrakranielle Blutung",
+"ask": [
+"Welcher Gerinnungs- oder Plättchenhemmer, und wann war die letzte Dosis?",
+"Ist der Kopf irgendwo angeschlagen?",
+"Kopfschmerz, Erbrechen oder verändertes Verhalten?",
+"Warum der Sturz: Synkope, Schlaganfall, Infektion?"
+],
+"req": [
+"Schädel-CT auch bei GCS 15 und ohne Symptome",
+"INR unter Warfarin, Blutbild, Kreatinin",
+"HWS beurteilen und Hüfte untersuchen"
+],
+"rule": [
+"Keine Entlassung, bis: das CT unauffällig ist und jemand den Patienten 24 h beobachtet",
+"Neue Symptome nach unauffälligem CT → wiederholen",
+"Blutung im CT → sofort antagonisieren"
+],
+"card": "144"
+},
+{
+"id": "n17",
+"t": "Älterer Patient, der nur schwach oder „nicht er selbst“ ist",
+"looks": "Alter oder Demenz",
+"is": "Sepsis",
+"ask": [
+"Wie war der Patient vor 3 Tagen?",
+"Isst, trinkt und uriniert er?",
+"Neue Verwirrtheit oder Stürze?",
+"Katheter, Ulzera, kürzlicher Aufenthalt oder Antibiotika?"
+],
+"req": [
+"Vollständige Vitalzeichen mit Atemfrequenz und NEWS2",
+"Laktat, Blutbild, Kreatinin, Glukose, Elektrolyte",
+"Urin, Röntgen-Thorax, Haut und Abdomen",
+"EKG und Troponin"
+],
+"rule": [
+"Keine Entlassung, bis: eine Ursache gesichert ist und die Vitalzeichen auf Ausgangsniveau sind",
+"Fehlendes Fieber schließt bei Älteren keine Infektion aus",
+"Nicht Bakterien im Urin ohne Harnwegssymptome verantwortlich machen und die Suche beenden"
+],
+"card": "074"
+},
+{
+"id": "n18",
+"t": "Fieber nach Chemotherapie, wirkt fit",
+"looks": "Virusinfekt",
+"is": "Febrile Neutropenie",
+"ask": [
+"Datum der letzten Chemotherapie?",
+"Höchste Temperatur zu Hause?",
+"ZVK/Port, oder Schüttelfrost bei dessen Nutzung?",
+"Frühere resistente Keime?"
+],
+"req": [
+"Differenzialblutbild, dringend",
+"Blutkulturen: peripher und aus dem Katheter",
+"Laktat, Kreatinin, Leberwerte, Röntgen-Thorax bei respiratorischen Symptomen"
+],
+"rule": [
+"Keine Entlassung, bis: die Neutrophilenzahl bekannt ist",
+"Erste Antibiotikadosis innerhalb von 60 min, vor den Befunden",
+"Nur MASCC ≥ 21, stabil, versorgt und mit Zustimmung der Onkologie darf nach Hause"
+],
+"card": "081"
+},
+{
+"id": "n19",
+"t": "Rückenschmerz mit Fieber",
+"looks": "Muskelschmerz oder Niereninfektion",
+"is": "Spinaler Epiduralabszess",
+"ask": [
+"Injizierte Drogen, Diabetes, Immunsuppression oder Dialyse?",
+"Kürzliche Bakteriämie, spinale Injektion oder OP?",
+"Nachtschmerz oder Schmerz an einem genauen Punkt?",
+"Schwäche, Taubheit oder Probleme beim Wasserlassen?"
+],
+"req": [
+"CRP und BSG, Blutbild, 2 Paar Blutkulturen",
+"MRT der gesamten Wirbelsäule mit KM",
+"Neurostatus und Restharn"
+],
+"rule": [
+"Keine Entlassung, bis: das MRT unauffällig ist, oder beide Entzündungswerte normal sind ohne Risikofaktor und ohne Defizit",
+"Nicht auf das Defizit warten: ist die Lähmung da, kann sie bleiben",
+"Fieber, Rückenschmerz und Defizit → jetzt MRT, Antibiotika und Chirurgie"
+],
+"card": "113"
+},
+{
+"id": "n20",
+"t": "Kribbeln und schwere Beine nach kürzlicher Infektion",
+"looks": "Angst oder Müdigkeit",
+"is": "Guillain-Barré-Syndrom",
+"ask": [
+"Steigt es von den Füßen nach oben auf?",
+"Durchfall oder Atemwegsinfekt in den letzten 6 Wochen?",
+"Mühe beim Treppensteigen oder Aufstehen?",
+"Probleme beim Schlucken, Atmen oder mit der Gesichtsmimik?"
+],
+"req": [
+"Reflexe: abgeschwächt oder fehlend",
+"Forcierte Vitalkapazität, alle 2-4 h wiederholen",
+"Kalium, CK, EKG",
+"Lumbalpunktion und Neurologie"
+],
+"rule": [
+"Keine Entlassung, bis: Kraft, Reflexe und Gang normal sind",
+"Normale SpO2 beruhigt nicht: sie fällt spät",
+"Vitalkapazität < 20 ml/kg oder rascher Abfall → Intensivstation"
+],
+"card": "111"
+},
+{
+"id": "n21",
+"t": "Oberbauch- oder Kopfschmerz nach 20 Schwangerschaftswochen",
+"looks": "Sodbrennen oder Spannungskopfschmerz",
+"is": "Schwere Präeklampsie oder HELLP-Syndrom",
+"ask": [
+"Schwangerschaftswoche, oder Tage seit der Geburt?",
+"Lichtblitze oder verschwommenes Sehen?",
+"Plötzliche Schwellung, Übelkeit oder Unwohlsein?",
+"Bluthochdruck jetzt oder in einer anderen Schwangerschaft?"
+],
+"req": [
+"RR korrekt gemessen, innerhalb von 15 min wiederholt bei ≥ 160/110 mmHg",
+"Thrombozyten, Transaminasen, Kreatinin, LDH",
+"Protein-Kreatinin-Quotient im Urin",
+"Fetale Beurteilung und Geburtshilfe"
+],
+"rule": [
+"Keine Entlassung, bis: RR < 140/90 mmHg ist und Thrombozyten und Transaminasen normal sind",
+"Kann bis 6 Wochen nach der Geburt auftreten",
+"HELLP ist auch bei normalem RR und ohne Protein im Urin möglich"
+],
+"card": "173"
+},
+{
+"id": "n22",
+"t": "Erbrechen und niedriger RR unter Steroidtherapie",
+"looks": "Gastroenteritis",
+"is": "Addison-Krise",
+"ask": [
+"Steroide auf irgendeinem Weg, und wann abgesetzt oder ausgelassen?",
+"Morbus Addison, Hypophysen- oder Nebennieren-OP?",
+"Kürzliche Infektion, OP oder Trauma?",
+"Immuntherapie mit Checkpoint-Inhibitoren?"
+],
+"req": [
+"Natrium, Kalium, Glukose, Kreatinin",
+"Cortisol und ACTH, falls möglich, ohne die Therapie zu verzögern",
+"Auslöser suchen: Infektion, Infarkt"
+],
+"rule": [
+"Keine Entlassung, bis: RR ohne Volumen normal ist und das orale Steroid vertragen wird",
+"Bei Verdacht: sofort Hydrocortison 100 mg i.v. oder i.m.",
+"Erbrechen bei steroidabhängigem Patienten = Spritze, nicht Tabletten"
+],
+"card": "065"
+},
+{
+"id": "n23",
+"t": "Fieber nach Tropenreise",
+"looks": "Influenza",
+"is": "Malaria",
+"ask": [
+"Welche Länder, und wann war die Rückkehr?",
+"Prophylaxe: welches Mittel, und vollständig genommen?",
+"Fieber in den letzten Tagen, auch wenn jetzt keins?",
+"Schwanger, ohne Milz oder immunsupprimiert?",
+"Dunkler Urin, Ikterus oder Verwirrtheit?"
+],
+"req": [
+"Schnelltest, dicker Tropfen und Blutausstrich heute",
+"Bei negativem Befund alle 12-24 h bis zu 3-mal wiederholen",
+"Blutbild, Glukose, Kreatinin, Bilirubin, Laktat"
+],
+"rule": [
+"Keine Entlassung, bis: der erste Test negativ ist und die Wiederholungen organisiert sind",
+"Prophylaxe schließt eine Malaria nicht aus",
+"Falciparum oder jedes Schwerezeichen → Aufnahme, Artesunat i.v., wenn schwer"
+],
+"card": "085"
+},
+{
+"id": "n24",
+"t": "Hat viele Paracetamol-Tabletten genommen und fühlt sich gut",
+"looks": "Keine Vergiftung",
+"is": "Paracetamolintoxikation vor dem Leberversagen",
+"ask": [
+"Genaue Menge, Präparat und Uhrzeit?",
+"Einzeldosis oder über Stunden oder Tage wiederholt?",
+"Andere Medikamente, Drogen oder Alkohol?",
+"Bestand eine Selbstschädigungsabsicht?"
+],
+"req": [
+"Paracetamolspiegel ≥ 4 h nach Einnahme",
+"ALT, INR, Kreatinin, venöse BGA",
+"EKG und weitere Spiegel nach Indikation"
+],
+"rule": [
+"Keine Entlassung, bis: der Spiegel unter der Behandlungslinie liegt und ALT normal ist",
+"Zeitpunkt unbekannt, gestaffelte Einnahme oder > 8 h bei toxischer Dosis → Acetylcystein starten, ohne auf den Spiegel zu warten",
+"Keine Symptome in den ersten 24 h bedeutet nichts. Immer psychiatrische Beurteilung"
+],
+"card": "126"
+},
+{
+"id": "n25",
+"t": "Zunehmender Beinschmerz im Gips oder nach einem Schlag",
+"looks": "Erwartbarer Frakturschmerz",
+"is": "Kompartmentsyndrom",
+"ask": [
+"Wird es trotz Analgesie schlimmer?",
+"Schmerzt es, wenn Zehen oder Finger bewegt werden?",
+"Kribbeln oder Taubheit?",
+"Quetschung, enger Verband oder Gerinnungshemmer?"
+],
+"req": [
+"Gips und alle Verbände bis auf die Haut öffnen",
+"Passiver Dehnungsschmerz, Spannung, Sensibilität. Alle 30-60 min wiederholen",
+"Kompartmentdruck im Zweifel oder beim bewusstlosen Patienten",
+"CK, Kalium, Kreatinin"
+],
+"rule": [
+"Keine Entlassung, bis: der Schmerz beherrscht und passive Dehnung schmerzfrei ist",
+"Ein tastbarer Puls schließt es nicht aus",
+"Klinische Diagnose → Fasziotomie innerhalb von 6 h, nicht auf Befunde warten"
+],
+"card": "152"
+}
+]

@@ -1,0 +1,1443 @@
+[
+{
+"id": "125",
+"sp": "toxi",
+"t": "Otrovani pacijent: prvi koraci",
+"s": "Nepoznato ili miješano predoziranje",
+"sev": "high",
+"k": [
+[
+"QRS > 100 ms",
+"natrijski kanal: hidrogenkarbonat"
+],
+[
+"QTc > 500 ms",
+"rizik od torsades: magnezij"
+],
+[
+"1 h",
+"prozor za ugljen"
+]
+],
+"ask": [
+"Što, koliko, kada",
+"Odmah EKG, ponovi za 2-4 h: QRS, QTc i R u aVR iznad 3 mm",
+"Glukoza, temperatura, zjenice, koža, klonus",
+"Koncentracija paracetamola, ABS, osmolalnost, elektroliti"
+],
+"pearl": "EKG nađe opasan psihotropni lijek prije laboratorija.",
+"steps": [
+{
+"h": "ABC i ono što je reverzibilno",
+"d": [
+"Nalokson · 0,04-0,4 mg i.v.",
+"Glukoza · 25 g i.v."
+],
+"n": "Nalokson kod sporog disanja. Glukoza ako je ispod 60 mg/dL (3,3 mmol/L)."
+},
+{
+"h": "QRS iznad 100 ms ili R u aVR iznad 3 mm",
+"d": [
+"Natrijev hidrogenkarbonat 8,4 % · 1-2 mEq/kg i.v."
+],
+"n": "Bolus kroz 1-5 min. Ponavljaj dok se ne suzi. Ciljni pH 7,45-7,55."
+},
+{
+"h": "QTc iznad 500 ms",
+"d": [
+"Magnezijev sulfat · 2 g i.v."
+],
+"n": "U 100 ml kroz 10-15 min, brže kod torsades. Kalij 4,5-5 mEq/L. Prekini lijekove koji produljuju QT."
+},
+{
+"h": "Konvulzije ili agitacija",
+"d": [
+"Diazepam · 5-10 mg i.v."
+],
+"n": "Kroz 2-5 min, ponovi nakon 5-10 min."
+},
+{
+"h": "Unutar 1 h, budan i siguran dišni put",
+"d": [
+"Aktivni ugljen · 50 g p.o."
+],
+"n": "Ne kod alkohola, metala, litija, korozivnih tvari ili ugljikovodika."
+}
+],
+"warn": [
+"Ugljen ili ispiranje želuca kod pospanog pacijenta",
+"Fenitoin kod toksičnih konvulzija",
+"Otpustiti bez koncentracije paracetamola",
+"Flumazenil kod miješanog predoziranja"
+],
+"call": [
+"Širok QRS, QTc iznad 500 ms, konvulzije, koma ili hipotenzija → JIL",
+"Bilo kakva dvojba → Centar za kontrolu otrovanja"
+],
+"out": [
+"Napravljen drugi EKG",
+"Promatraj ≥ 6 h, 24 h kod lijekova s produljenim oslobađanjem",
+"Viđen nalaz paracetamola",
+"Procijenjen suicidalni rizik"
+],
+"kw": [
+"intoksikacija, trovanje",
+"predoziranje",
+"tablete",
+"ingestija",
+"psihotropni lijekovi",
+"toksidrom"
+],
+"ref": "AHA toxicology focused update 2023, AACT/EAPCCT charcoal 2005"
+},
+{
+"id": "126",
+"sp": "toxi",
+"t": "Predoziranje paracetamolom",
+"s": "≥ 10 g ili ≥ 200 mg/kg odjednom, ili ponavljane visoke doze",
+"sev": "high",
+"k": [
+[
+"150 mcg/ml",
+"u 4 h: liječi"
+],
+[
+"8 h",
+"antidot gotovo 100 % učinkovit"
+],
+[
+"300 mg/kg",
+"ukupno acetilcisteina i.v."
+]
+],
+"ask": [
+"Vrijeme, doza, produljeno oslobađanje?",
+"Koncentracija nakon ≥ 4 h, ne prije",
+"ALT, INR, kreatinin, ABS, laktat",
+"Ponavljano ili nepoznato vrijeme: bez nomograma"
+],
+"pearl": "1. dan dobro. Jetra zataji 3. dan.",
+"steps": [
+{
+"h": "Unutar 4 h, budan",
+"d": [
+"Aktivni ugljen · 50 g p.o."
+],
+"n": "Kasnije ako je masivno ili produljeno oslobađanje."
+},
+{
+"h": "Acetilcistein: vrećica 1",
+"d": [
+"Acetilcistein · 150 mg/kg i.v."
+],
+"n": "U 200 ml glukoze 5 % kroz 60 min. Sve vrećice: računaj najviše 100 kg (UK 110 kg)."
+},
+{
+"h": "Vrećica 2",
+"d": [
+"Acetilcistein · 50 mg/kg i.v."
+],
+"n": "U 500 ml glukoze 5 % kroz 4 h."
+},
+{
+"h": "Vrećica 3",
+"d": [
+"Acetilcistein · 100 mg/kg i.v."
+],
+"n": "U 1000 ml glukoze 5 % kroz 16 h. Ponavljaj dok se ne ispune kriteriji za prekid."
+},
+{
+"h": "Kad početi bez čekanja",
+"d": [],
+"n": "Više od 8 h, abnormalan ALT, nepoznato vrijeme uz koncentraciju iznad 20 mcg/ml, ili nema nalaza do 8 h."
+}
+],
+"warn": [
+"Prekinuti u 21 h bez koncentracije, ALT-a i INR-a",
+"Trajno prekinuti nakon crvenila: pauza, antihistaminik, nastavi sporije",
+"Zamijeniti mg i ml: provjeri bočicu"
+],
+"call": [
+"pH ispod 7,30, INR iznad 6,5, kreatinin iznad 3,4 mg/dL (300 µmol/L) ili encefalopatija → centar za transplantaciju jetre",
+"≥ 30 g ili iznad 300 mcg/ml u 4 h → toksikolog: viša doza",
+"Iznad 900 mcg/ml uz komu ili acidozu → dijaliza"
+],
+"out": [
+"Prekini samo ako je koncentracija < 10 mcg/ml, INR < 2, ALT normalan ili pada, dobro se osjeća",
+"Vrećice izračunale dvije osobe",
+"Psihijatrijska procjena"
+],
+"kw": [
+"paracetamol, Lekadol, Plicet",
+"zatajenje jetre",
+"hepatotoksičnost",
+"predoziranje",
+"acetilcistein"
+],
+"ref": "US and Canada consensus 2023 (Dart), EXTRIP 2014, King's College criteria"
+},
+{
+"id": "127",
+"sp": "toxi",
+"t": "Predoziranje opioidima",
+"s": "Sporo disanje, uske zjenice, snižena svijest",
+"sev": "max",
+"k": [
+[
+"< 12/min",
+"frekvencija disanja: djeluj"
+],
+[
+"Disanje",
+"je cilj, ne buđenje"
+],
+[
+"2-3 min",
+"između doza"
+]
+],
+"ask": [
+"Frekvencija disanja, SpO2, kapnografija",
+"Glukoza",
+"Flasteri na koži, metadon, produljeno oslobađanje",
+"EKG: QT kod metadona",
+"Koncentracija paracetamola kod kombiniranih tableta"
+],
+"pearl": "Nalokson traje 30-90 min: mnogi opioidi traju dulje.",
+"steps": [
+{
+"h": "Prvo ventiliraj",
+"d": [],
+"n": "Otvori dišni put, balon s maskom uz kisik."
+},
+{
+"h": "Diše, ali sporo",
+"d": [
+"Nalokson · 0,04-0,1 mg i.v."
+],
+"n": "0,4 mg u 10 ml fiziološke = 0,04 mg/ml. Svakih 2-3 min do ≥ 12 udisaja/min."
+},
+{
+"h": "Apneja ili prijeti srčani zastoj",
+"d": [
+"Nalokson · 0,4-2 mg i.v."
+],
+"n": "Svakih 2-3 min. Bez odgovora nakon 10 mg: traži drugi uzrok."
+},
+{
+"h": "Nema venskog puta",
+"d": [
+"Nalokson · 4 mg intranazalno",
+"Nalokson · 0,4 mg i.m."
+],
+"n": "Ponovi nakon 2-3 min u drugu nosnicu ili mišić."
+},
+{
+"h": "Ponovno tone u san",
+"d": [
+"Nalokson · 2/3 učinkovite doze na sat i.v."
+],
+"n": "4 mg u fiziološkoj, ukupno 250 ml = 16 mcg/ml. Prilagodi disanju."
+}
+],
+"warn": [
+"2 mg odjednom kod ovisnika: povraćanje, agitacija, plućni edem",
+"Otpustiti čim se probudi",
+"Čekati uske zjenice: nema ih kod tramadola, petidina ili hipoksije",
+"Ne potražiti flastere"
+],
+"call": [
+"Potrebna druga doza ili infuzija, metadon ili produljeno oslobađanje → JIL ili monitorirani krevet",
+"SpO2 nizak nakon reverzije → plućni edem ili aspiracija, RTG"
+],
+"out": [
+"Promatraj ≥ 2 h nakon zadnjeg naloksona, ≥ 24 h kod metadona ili produljenog oslobađanja",
+"Frekvencija disanja ≥ 12 bez podražaja",
+"Nalokson za kući",
+"Pitanje o namjeri postavljeno"
+],
+"kw": [
+"heroin",
+"fentanil",
+"morfin",
+"metadon, Heptanon",
+"respiratorna depresija",
+"mioza"
+],
+"ref": "AHA toxicology focused update 2023, AHA 2025 special circumstances"
+},
+{
+"id": "128",
+"sp": "toxi",
+"t": "Predoziranje benzodiazepinima",
+"s": "Pospan, normalni vitalni znakovi, nerazgovijetan govor",
+"sev": "mod",
+"k": [
+[
+"Potporno",
+"njega treba liječiti"
+],
+[
+"0,2 mg",
+"flumazenil, prva doza"
+],
+[
+"1 mg",
+"flumazenil, ukupno"
+]
+],
+"ask": [
+"GCS, SpO2, kapnografija",
+"Glukoza i EKG: ako je QRS širok, nije samo to",
+"Koncentracija paracetamola",
+"I opioidi, alkohol ili triciklici?",
+"Kronična uporaba ili epilepsija"
+],
+"pearl": "Uzeti sami rijetko ubijaju. Kod duboke kome traži nešto drugo.",
+"steps": [
+{
+"h": "Dišni put i položaj",
+"d": [],
+"n": "Na bok, kisik po potrebi. Intubiraj ako ne štiti dišni put."
+},
+{
+"h": "Sporo disanje",
+"d": [
+"Nalokson · 0,04-0,4 mg i.v."
+],
+"n": "Prvo, za slučaj da je uzet i opioid. Svakih 2-3 min."
+},
+{
+"h": "Hipotenzija",
+"d": [
+"NaCl 0,9 % · 500 ml i.v."
+],
+"n": "Kroz 15-30 min. Ako traje, traži drugi lijek."
+},
+{
+"h": "Flumazenil: rijetko, samo ako je sve ispunjeno",
+"d": [
+"Flumazenil · 0,2 mg i.v."
+],
+"n": "Kroz 30 s, ponovi 0,1-0,2 mg svaku 1 min, maks. 1 mg. Čisto predoziranje ili jatrogeno, bez kronične uporabe, bez epilepsije, normalan EKG."
+},
+{
+"h": "Unutar 1 h i budan",
+"d": [],
+"n": "Ugljen samo ako je uzeto i nešto opasnije."
+}
+],
+"warn": [
+"Flumazenil kod kroničnih korisnika ili uz triciklike: konvulzije koje ne reagiraju",
+"Flumazenil kod srčanog zastoja: nema ulogu",
+"Otpustiti kad popusti: antidot traje 1 h, lijek dulje",
+"Dijagnoza testom urina: mnoge previdi"
+],
+"call": [
+"GCS ≤ 8 ili porast CO2 → JIL",
+"Stariji ili krhak, ili dugodjelujući lijek → prijem na 24 h"
+],
+"out": [
+"Normalno hoda i govori",
+"EKG normalan i ponovljen",
+"Isključen paracetamol",
+"Procijenjen suicidalni rizik"
+],
+"kw": [
+"diazepam, Normabel, Apaurin",
+"klonazepam, Rivotril",
+"alprazolam, Xanax, Helex",
+"sedativi, tablete za smirenje",
+"pospanost",
+"tablete"
+],
+"ref": "AHA toxicology focused update 2023"
+},
+{
+"id": "129",
+"sp": "toxi",
+"t": "Predoziranje tricikličkim antidepresivima",
+"s": "Uzet triciklik, pospan, tahikardija ili širok QRS",
+"sev": "max",
+"k": [
+[
+"QRS > 100 ms",
+"konvulzije: hidrogenkarbonat"
+],
+[
+"QRS > 160 ms",
+"ventrikularna aritmija"
+],
+[
+"6 h",
+"pogoršaju se prije toga"
+]
+],
+"ask": [
+"Odmah EKG, zatim svakih 30-60 min do stabilnosti",
+"QRS u II, R u aVR iznad 3 mm, R/S u aVR iznad 0,7",
+"ABS, natrij, kalij",
+"Koncentracija paracetamola"
+],
+"pearl": "Sada budan, za 30 min koma: monitor od ulaznih vrata.",
+"steps": [
+{
+"h": "QRS iznad 100 ms, aritmija ili hipotenzija",
+"d": [
+"Natrijev hidrogenkarbonat 8,4 % · 1-2 mEq/kg i.v."
+],
+"n": "Kroz 1-5 min (1 ml = 1 mEq). Ponavljaj svakih 5 min dok QRS ne bude ispod 100 ms."
+},
+{
+"h": "Održavaj",
+"d": [
+"Natrijev hidrogenkarbonat · 150 mEq/L i.v."
+],
+"n": "150 ml otopine 8,4 % u 850 ml glukoze 5 %, 1-3 ml/kg/h. pH 7,45-7,55, natrij ispod 155, prati kalij."
+},
+{
+"h": "Konvulzije",
+"d": [
+"Diazepam · 10 mg i.v.",
+"Lorazepam · 4 mg i.v."
+],
+"n": "Odaberi jedan, kroz 2-5 min."
+},
+{
+"h": "Hipotenzija traje",
+"d": [
+"Noradrenalin · 0,1 mcg/kg/min i.v."
+],
+"n": "8 mg u 250 ml glukoze 5 % (32 mcg/ml). Nakon fiziološke 500-1000 ml i hidrogenkarbonata."
+},
+{
+"h": "Aritmija unatoč pH 7,55",
+"d": [
+"Lidokain · 1-1,5 mg/kg i.v.",
+"Lipidna emulzija 20 % · 1,5 ml/kg i.v."
+],
+"n": "Lidokain kroz 2-3 min. Lipidi maks. 100 ml kroz 2-3 min, krajnja mjera."
+}
+],
+"warn": [
+"Fenitoin, amiodaron ili prokainamid",
+"Flumazenil ili fizostigmin",
+"Dopustiti porast CO2 tijekom intubacije: zastoj",
+"Rano prekinuti KPR"
+],
+"call": [
+"QRS iznad 100 ms, konvulzije ili GCS ispod 15 → JIL",
+"Refraktorni šok → ECMO centar"
+],
+"out": [
+"QRS normalan bez hidrogenkarbonata",
+"6 h bez simptoma i uz normalan EKG: somatski siguran",
+"Procijenjen suicidalni rizik"
+],
+"kw": [
+"amitriptilin",
+"TCA, triciklici",
+"široki QRS",
+"antikolinergik",
+"predoziranje psihotropnim lijekovima",
+"koma"
+],
+"ref": "AHA toxicology focused update 2023"
+},
+{
+"id": "130",
+"sp": "toxi",
+"t": "Predoziranje beta-blokatorima",
+"s": "Bradikardija i hipotenzija nakon beta-blokatora",
+"sev": "max",
+"k": [
+[
+"2-10 mg i.v.",
+"glukagon"
+],
+[
+"1 IJ/kg",
+"bolus inzulina"
+],
+[
+"Propranolol",
+"širok QRS i konvulzije"
+]
+],
+"ask": [
+"Koji, koliko, produljeno oslobađanje?",
+"EKG: PR, QRS (propranolol), QT (sotalol)",
+"Glukoza, kalij, ABS, laktat",
+"UZV srca uz krevet: kontrahira li se?"
+],
+"pearl": "Niska ili normalna glukoza: beta-blokator. Visoka: blokator kalcijevih kanala.",
+"steps": [
+{
+"h": "Prve mjere",
+"d": [
+"Atropin · 1 mg i.v.",
+"NaCl 0,9 % · 500 ml i.v."
+],
+"n": "Atropin svakih 3-5 min, maks. 3 mg. Unutar 1 h i budan: ugljen 50 g p.o."
+},
+{
+"h": "Glukagon",
+"d": [
+"Glukagon · 5 mg i.v."
+],
+"n": "Kroz 5-10 min (raspon 2-10 mg), ponovi jednom. Ako djeluje: 1-15 mg/h. Povraćanje: ondansetron 4 mg i.v."
+},
+{
+"h": "Istodobno vazopresor",
+"d": [
+"Adrenalin · 0,05-0,5 mcg/kg/min i.v."
+],
+"n": "4 mg u 250 ml glukoze 5 % (16 mcg/ml). Noradrenalin kod vazodilatacije."
+},
+{
+"h": "Visoke doze inzulina, rano",
+"d": [
+"Brzodjelujući inzulin · 1 IJ/kg i.v.",
+"Glukoza · 25 g i.v."
+],
+"n": "Glukoza ako je ispod 200 mg/dL (11 mmol/L). Zatim inzulin 1 IJ/kg/h (1 IJ/ml; koncentriranije ako je više), do 10, uz glukozu 10 % 5 ml/kg/h."
+},
+{
+"h": "Specifično",
+"d": [
+"Propranolol: natrijev hidrogenkarbonat · 1-2 mEq/kg i.v.",
+"Sotalol: magnezijev sulfat · 2 g i.v."
+],
+"n": "Hidrogenkarbonat kroz 1-5 min ako je QRS iznad 100 ms. Magnezij kroz 10-15 min ako je QT dug."
+}
+],
+"warn": [
+"Kasno uvesti inzulin: djeluje tek za 15-45 min",
+"Inzulin uz kalij ispod 2,8-3 mEq/L: prvo nadoknadi",
+"Vjerovati normalnom prvom satu"
+],
+"call": [
+"Hipotenzija ili bradikardija → JIL",
+"Bez odgovora → elektrostimulacija i ECMO centar"
+],
+"out": [
+"Glukoza svakih 15-30 min, kalij svakih 1 h",
+"EKG svakih 1-2 h",
+"Promatraj ≥ 6 h, sotalol ≥ 12 h, produljeno oslobađanje 24 h"
+],
+"kw": [
+"propranolol",
+"atenolol",
+"bradikardija",
+"hipotenzija",
+"kardiogeni šok"
+],
+"ref": "AHA toxicology focused update 2023"
+},
+{
+"id": "131",
+"sp": "toxi",
+"t": "Predoziranje blokatorima kalcijevih kanala",
+"s": "Hipotenzija uz visoku glukozu nakon blokatora kalcijevih kanala",
+"sev": "max",
+"k": [
+[
+"30-60 ml",
+"kalcijev glukonat 10 %"
+],
+[
+"1 IJ/kg",
+"bolus inzulina"
+],
+[
+"24 h",
+"promatraj kod produljenog oslobađanja"
+]
+],
+"ask": [
+"Verapamil, diltiazem (srce) ili amlodipin (žile)?",
+"EKG: bradikardija, AV blok",
+"Glukoza, ionizirani kalcij, kalij, laktat",
+"UZV srca uz krevet: pumpa ili žile?"
+],
+"pearl": "Budan i u šoku: to ne znači da je blago.",
+"steps": [
+{
+"h": "Dekontaminiraj",
+"d": [
+"Aktivni ugljen · 50 g p.o."
+],
+"n": "Budan, unutar 1 h (4 h kod produljenog oslobađanja). Ispiranje cijelog crijeva ako je stabilan."
+},
+{
+"h": "Kalcij",
+"d": [
+"Kalcijev glukonat 10 % · 30-60 ml i.v.",
+"Kalcijev klorid 10 % · 10-20 ml i.v."
+],
+"n": "Odaberi jedan, kroz 10 min. Klorid na CVK. Ponavljaj svakih 10-20 min, do 3-4 doze."
+},
+{
+"h": "Odmah vazopresor",
+"d": [
+"Noradrenalin · 0,1 mcg/kg/min i.v.",
+"Adrenalin · 0,1 mcg/kg/min i.v."
+],
+"n": "Noradrenalin kod vazodilatacije: 8 mg u 250 ml glukoze 5 % (32 mcg/ml). Adrenalin kod slabog srca: 4 mg u 250 ml (16 mcg/ml)."
+},
+{
+"h": "Visoke doze inzulina",
+"d": [
+"Brzodjelujući inzulin · 1 IJ/kg i.v.",
+"Glukoza · 25 g i.v."
+],
+"n": "Glukoza ako je ispod 200 mg/dL (11 mmol/L). Zatim inzulin 1 IJ/kg/h (1 IJ/ml; koncentriranije ako je više), do 10, uz glukozu 10 % 5 ml/kg/h."
+},
+{
+"h": "Bradikardija",
+"d": [
+"Atropin · 1 mg i.v."
+],
+"n": "Svakih 3-5 min, maks. 3 mg. Zatim elektrostimulacija."
+}
+],
+"warn": [
+"Rano otpustiti: kasni šok u 12-24 h",
+"Litre tekućine: plućni edem",
+"Inzulin uz kalij ispod 2,8-3 mEq/L: prvo nadoknadi"
+],
+"call": [
+"Bilo koji simptom ili produljeno oslobađanje → JIL",
+"Refraktorni šok → ECMO centar",
+"Refraktorna vazoplegija → toksikolog: metilensko modrilo 1-2 mg/kg i.v. kroz 5 min (ne kod manjka G6PD ili uz SSRI)"
+],
+"out": [
+"Glukoza svakih 15-30 min",
+"Kalij svakih 1 h",
+"Ionizirani kalcij ispod dvostruke normale"
+],
+"kw": [
+"verapamil",
+"diltiazem",
+"amlodipin",
+"šok",
+"srčani blok",
+"hiperglikemija"
+],
+"ref": "AHA toxicology focused update 2023, expert consensus 2017 (St-Onge)"
+},
+{
+"id": "132",
+"sp": "toxi",
+"t": "Trovanje digoksinom",
+"s": "Bilo kakva aritmija, mučnina ili žuti vid uz digoksin",
+"sev": "high",
+"k": [
+[
+"K⁺ > 5 mEq/L",
+"akutno: daj antitijela"
+],
+[
+"0,5 mg",
+"digoksina veže jedna bočica"
+],
+[
+"6 h",
+"koncentracija vrijedi tek nakon toga"
+]
+],
+"ask": [
+"EKG: ekstrasistole s blokom, spora FA, dvosmjerni VT",
+"Kalij, magnezij, kreatinin",
+"Koncentracija ≥ 6 h nakon zadnje doze",
+"Akutno ili kronično? Amiodaron, verapamil, makrolidi?"
+],
+"pearl": "Kronično: koncentracija može biti jedva povišena.",
+"steps": [
+{
+"h": "Indikacije za antitijela",
+"d": [],
+"n": "Opasna aritmija, šok, kalij iznad 5 mEq/L kod akutnog, uneseno ≥ 10 mg, ili koncentracija ≥ 10 ng/ml u 6 h."
+},
+{
+"h": "Antitijela na digoksin (Fab)",
+"d": [
+"Akutno, doza nepoznata · 10-20 bočica i.v.",
+"Kronično · koncentracija (ng/ml) x kg / 100 = bočica i.v."
+],
+"n": "Akutno, doza poznata: uneseni mg x 0,8 / 0,5. Kronično, koncentracija nepoznata: 3-6 bočica. U 100 ml fiziološke kroz 30 min, bolus u zastoju."
+},
+{
+"h": "Bradikardija dok ne stignu",
+"d": [
+"Atropin · 0,5-1 mg i.v."
+],
+"n": "Svakih 3-5 min, maks. 3 mg. Vanjska elektrostimulacija."
+},
+{
+"h": "Ventrikularna aritmija dok ne stignu",
+"d": [
+"Lidokain · 1-1,5 mg/kg i.v.",
+"Magnezijev sulfat · 2 g i.v."
+],
+"n": "Lidokain kroz 2-3 min. Magnezij kroz 10-15 min, ne kod bubrežnog zatajenja ili bloka."
+},
+{
+"h": "Kalij",
+"d": [
+"Kalijev klorid · 10 mEq/h i.v."
+],
+"n": "10 mEq u 100 ml fiziološke kroz 1 h. Samo kronično, ispod 4 mEq/L. Visok kalij: korigiraju ga antitijela."
+}
+],
+"warn": [
+"Kalcij zbog visokog kalija, uz odgađanje antitijela",
+"Nepotrebna kardioverzija: VF. Ako je neizbježna, najniža energija",
+"Koncentracija digoksina nakon antitijela: lažno visoka",
+"Kalij kod bloka ili bubrežnog zatajenja"
+],
+"call": [
+"Indicirana antitijela → prije premještaja, JIL",
+"Nema ih → elektrostimulacija, hitan premještaj"
+],
+"out": [
+"Kontinuirani EKG ≥ 6 h",
+"Kalij svakih 1-2 h: pada",
+"Kreatinin, uzrok nakupljanja"
+],
+"kw": [
+"digitalis",
+"bradikardija",
+"žuti vid, ksantopsija",
+"mučnina",
+"FA",
+"hiperkalijemija"
+],
+"ref": "AHA toxicology focused update 2023, DigiFab label"
+},
+{
+"id": "133",
+"sp": "toxi",
+"t": "Trovanje salicilatima",
+"s": "Tinitus, brzo disanje, miješani acidobazni poremećaj",
+"sev": "high",
+"k": [
+[
+"150 mg/kg",
+"toksična doza"
+],
+[
+"Tinitus",
+"rani znak"
+],
+[
+"100 mg/dL",
+"dijaliza (7,2 mmol/L)"
+]
+],
+"ask": [
+"Koncentracija odmah, svaka 2 h dok dvaput ne padne",
+"ABS: respiratorna alkaloza + metabolička acidoza",
+"Kalij, glukoza, kreatinin, INR",
+"Metil-salicilat, produljeno oslobađanje, kronična uporaba?"
+],
+"pearl": "Normalan pH uz CO2 od 20 već je teško. Kad se disanje umori, umiru.",
+"steps": [
+{
+"h": "Ugljen, budan",
+"d": [
+"Aktivni ugljen · 50 g p.o."
+],
+"n": "Do 4 h ili kasnije. Ponovi 25-50 g svaka 4 h ako koncentracija raste."
+},
+{
+"h": "Nadoknadi volumen",
+"d": [
+"NaCl 0,9 % · 1-2 L i.v."
+],
+"n": "Kroz 1-2 h. Vrlo su suhi, ali pazi na plućni edem."
+},
+{
+"h": "Alkaliniziraj",
+"d": [
+"Natrijev hidrogenkarbonat 8,4 % · 1-2 mEq/kg i.v.",
+"Hidrogenkarbonat · 150 mEq u 1 L glukoze 5 % i.v."
+],
+"n": "Bolus kroz 5 min, zatim 150-250 ml/h. pH urina 7,5-8, pH krvi do 7,55."
+},
+{
+"h": "Kalij",
+"d": [
+"Kalijev klorid · 40 mEq dodano na svaki 1 L infuzije"
+],
+"n": "Ako mokri i nije visok: bez njega se urin ne alkalinizira. Cilj 4-5 mEq/L."
+},
+{
+"h": "Smeten",
+"d": [
+"Glukoza · 25 g i.v."
+],
+"n": "I uz normalnu glukozu u krvi."
+}
+],
+"warn": [
+"Intubirati bez snažne ventilacije: acidoza i zastoj",
+"Sedacija: usporava disanje koje spašava život",
+"Jedna normalna koncentracija: apsorpcija je spora",
+"Zamijeniti mg/dL i mg/L"
+],
+"call": [
+"Koncentracija iznad 100 mg/dL (90 kod bubrežnog zatajenja), smetenost, hipoksemija ili pH ≤ 7,20 → odmah dijaliza",
+"Bilo kakva promjena svijesti → JIL"
+],
+"out": [
+"Koncentracija pada u dva uzorka",
+"pH urina svakih sat vremena",
+"Kalij svaka 2 h",
+"Otpust samo ako je koncentracija < 30 mg/dL i dobro se osjeća"
+],
+"kw": [
+"aspirin, acetilsalicilna kiselina",
+"zujanje u ušima",
+"hiperventilacija",
+"acidoza",
+"vrućica"
+],
+"ref": "EXTRIP 2015, ACMT salicylate guidance 2015"
+},
+{
+"id": "134",
+"sp": "toxi",
+"t": "Trovanje organofosfatima",
+"s": "Uske zjenice, sekrecija, spor puls, slabost",
+"sev": "max",
+"k": [
+[
+"Suha pluća",
+"to je cilj atropina"
+],
+[
+"Udvostruči",
+"atropin svakih 5 min"
+],
+[
+"OZO",
+"prije nego dotakneš pacijenta"
+]
+],
+"ask": [
+"Sekrecija, zviždanje, zjenice, znojenje, trzaji",
+"Puls, tlak, SpO2",
+"Kolinesteraza ako je dostupna, ne čekaj je",
+"EKG: QT",
+"Naziv pesticida i vrijeme"
+],
+"pearl": "Utapaju se u vlastitim sekretima: to atropin mora osušiti.",
+"steps": [
+{
+"h": "Zaštiti se i dekontaminiraj",
+"d": [],
+"n": "Rukavice, maska, ogrtač. Skini svu odjeću, operi vodom i sapunom."
+},
+{
+"h": "Dišni put",
+"d": [
+"Rokuronij · 1,2 mg/kg i.v."
+],
+"n": "Aspiracija, kisik, rana intubacija. Nikad suksametonij."
+},
+{
+"h": "Atropin dok pluća ne budu suha",
+"d": [
+"Atropin · 1-2 mg i.v."
+],
+"n": "Udvostruči svakih 5 min: 2, 4, 8, 16 mg. Cilj: čista pluća, puls iznad 80, sistolički iznad 80 mmHg."
+},
+{
+"h": "Nastavi atropin u infuziji",
+"d": [
+"Atropin infuzija · 10-20 % ukupne doze na sat i.v."
+],
+"n": "Ponovno daj boluse ako se zviždanje vrati."
+},
+{
+"h": "Oksim i benzodiazepin",
+"d": [
+"Pralidoksim · 30 mg/kg i.v., maks. 2 g",
+"Diazepam · 10 mg i.v."
+],
+"n": "Pralidoksim u 100 ml kroz 30 min, zatim 8 mg/kg/h (maks. 650 mg/h). Alternativa: obidoksim 250 mg i.v., zatim 750 mg/24 h. Diazepam kod konvulzija ili agitacije."
+}
+],
+"warn": [
+"Prekinuti atropin zbog brzog pulsa",
+"Procjenjivati prema zjenicama",
+"Oksim bez prethodnog atropina",
+"Zaboraviti kasnu slabost u 24-96 h: fleksija vrata"
+],
+"call": [
+"Svaki simptomatski slučaj → JIL",
+"Slabost vrata ili disanja → intubiraj"
+],
+"out": [
+"Čista pluća, provjera svakih 15 min",
+"Fleksija vrata i vitalni kapacitet",
+"Previše atropina: vrućica, delirij, bez peristaltike",
+"Promatraj ≥ 24 h"
+],
+"kw": [
+"pesticid",
+"insekticid",
+"karbamat",
+"mioza",
+"pojačana salivacija",
+"bradikardija",
+"živčani bojni otrov"
+],
+"ref": "AHA toxicology focused update 2023, Eddleston Lancet 2008"
+},
+{
+"id": "135",
+"sp": "toxi",
+"t": "Otrovanje ugljikovim monoksidom",
+"s": "Glavobolja kod više osoba, ili žrtva požara",
+"sev": "high",
+"k": [
+[
+"SpO2",
+"normalan: laže"
+],
+[
+"≥ 25%",
+"COHb: hiperbarična"
+],
+[
+"60-90 min",
+"poluvijek na 100 % kisiku"
+]
+],
+"ask": [
+"COHb kooksimetrijom, dovoljna je venska krv",
+"EKG i troponin",
+"Laktat, ABS",
+"Test na trudnoću, neurološki pregled",
+"Tko je još bio ondje? Gdje? Koliko dugo?"
+],
+"pearl": "Pulsni oksimetar CO čita kao kisik: 100 % kod nekoga tko se guši.",
+"steps": [
+{
+"h": "Odmah kisik",
+"d": [
+"Kisik 100 % · 15 L/min maskom s rezervoarom"
+],
+"n": "Prije nalaza, dok COHb ne bude ispod 5 % i bez simptoma, obično ≥ 6 h."
+},
+{
+"h": "Koma ili opeklina dišnog puta",
+"d": [],
+"n": "Intubiraj, FiO2 100 %."
+},
+{
+"h": "Požar uz komu, šok ili laktat ≥ 8 mmol/L: dodaj cijanid",
+"d": [
+"Hidroksokobalamin · 5 g i.v."
+],
+"n": "U 200 ml fiziološke kroz 15 min. Može se ponoviti 5 g. Prvo uzmi krv: mijenja kooksimetriju."
+},
+{
+"h": "Razmotri hiperbarični kisik",
+"d": [],
+"n": "Gubitak svijesti, deficit, ishemija, COHb ≥ 25 %, ili trudnica s COHb ≥ 15 %. Najbolje unutar 6 h."
+},
+{
+"h": "Konvulzije",
+"d": [
+"Diazepam · 5-10 mg i.v."
+],
+"n": "Kroz 2-5 min."
+}
+],
+"warn": [
+"Otpustiti jer je SpO2 99 %",
+"Dijagnosticirati gripu, migrenu ili trovanje hranom cijeloj obitelji",
+"Odbaciti ga jer je COHb nizak nakon sati na kisiku",
+"Poslati ih kući istom izvoru"
+],
+"call": [
+"Kriteriji za hiperbaričnu → hiperbarični centar",
+"Povišen troponin ili promjene na EKG-u → kardiolog"
+],
+"out": [
+"COHb ispod 5 % i uredan pregled",
+"Pozvani ostali izloženi",
+"Izvor zatvoren prije odlaska kući",
+"Upozoren na promjene pamćenja ili raspoloženja za 2-40 dana"
+],
+"kw": [
+"CO, ugljikov monoksid",
+"peć, štednjak",
+"plinski bojler, grijalica",
+"dim",
+"glavobolja",
+"karboksihemoglobin"
+],
+"ref": "UHMS 2020, ACEP carbon monoxide 2017, AHA toxicology focused update 2023"
+},
+{
+"id": "136",
+"sp": "toxi",
+"t": "Trovanje kokainom i amfetaminima",
+"s": "Agitacija, tahikardija, visok tlak, široke zjenice",
+"sev": "high",
+"k": [
+[
+"Benzodiazepini",
+"prva linija za sve"
+],
+[
+"≥ 40 °C",
+"odmah hladi, ubija"
+],
+[
+"QRS > 120 ms",
+"hidrogenkarbonat"
+]
+],
+"ask": [
+"Središnja temperatura",
+"EKG i troponin: ishemija, QRS",
+"Natrij, CK, kalij, kreatinin, glukoza",
+"MDMA: nizak natrij",
+"Paketići droge u tijelu?"
+],
+"pearl": "Vrućica ubija više nego tlak.",
+"steps": [
+{
+"h": "Smiri: popravlja srce, tlak i temperaturu",
+"d": [
+"Diazepam · 5-10 mg i.v.",
+"Midazolam · 5 mg i.m."
+],
+"n": "Odaberi jedan. Diazepam kroz 2 min, svakih 5-10 min dok se ne smiri. I.m. ako nema venskog puta."
+},
+{
+"h": "Iznad 40 °C",
+"d": [
+"Rokuronij · 1,2 mg/kg i.v."
+],
+"n": "Ledena voda, ili mokre plahte i ventilatori, do ispod 39 °C za 30 min. Ne pada: intubiraj i relaksiraj."
+},
+{
+"h": "Bol u prsima ili tlak i dalje visok",
+"d": [
+"Nitroglicerin · 0,4 mg sublingvalno",
+"ASK · 300 mg p.o.",
+"Fentolamin · 1-2,5 mg i.v."
+],
+"n": "Nitroglicerin svakih 5 min, maks. 3. Fentolamin kroz 2 min, ponovi nakon 5-10 min."
+},
+{
+"h": "Širok QRS ili ventrikularna aritmija",
+"d": [
+"Natrijev hidrogenkarbonat 8,4 % · 1-2 mEq/kg i.v.",
+"Lidokain · 1-1,5 mg/kg i.v."
+],
+"n": "Hidrogenkarbonat kroz 1-5 min. Lidokain kroz 2-3 min ako traje."
+},
+{
+"h": "MDMA uz konvulzije i nizak natrij",
+"d": [
+"NaCl 3 % · 150 ml i.v."
+],
+"n": "Kroz 10-20 min."
+}
+],
+"warn": [
+"Sam beta-blokator kod akutnog kokaina: vazospazam",
+"Fizičko sputavanje bez sedacije",
+"Prvo haloperidol: konvulzije i pregrijavanje",
+"Suksametonij uz visok CK ili kalij"
+],
+"call": [
+"Temperatura ≥ 40 °C, konvulzije ili aritmija → JIL",
+"ST elevacija → kateterizacijski laboratorij",
+"Paketići u tijelu uz simptome → kirurg"
+],
+"out": [
+"Temperatura ispod 38,5 °C",
+"Ponovi EKG i troponin",
+"CK i kreatinin padaju",
+"Promatraj 6-9 h nakon boli u prsima"
+],
+"kw": [
+"stimulansi, speed",
+"MDMA, ecstasy",
+"metamfetamin",
+"bol u prsima",
+"hipertermija",
+"simpatomimetik"
+],
+"ref": "AHA toxicology focused update 2023, AHA cocaine chest pain 2008"
+},
+{
+"id": "137",
+"sp": "toxi",
+"t": "Metanol i etilen glikol",
+"s": "Acidoza s visokim anionskim zjapom, pijan bez alkohola",
+"sev": "max",
+"k": [
+[
+"15 mg/kg",
+"fomepizol, prva doza"
+],
+[
+"pH ≤ 7,15",
+"dijaliza"
+],
+[
+"Zamagljen vid",
+"metanol"
+]
+],
+"ask": [
+"ABS, laktat, natrij, ureja, glukoza, kloridi",
+"Izmjerena osmolalnost: zjap iznad 10",
+"Koncentracije metanola, etilen glikola, etanola: ne čekaj",
+"Kalcij i kreatinin (etilen glikol)",
+"Očna pozadina i vid"
+],
+"pearl": "Rano: osmolalni zjap, bez acidoze. Kasno: obrnuto.",
+"steps": [
+{
+"h": "Blokiraj metabolizam, odaberi jedan",
+"d": [
+"Fomepizol · 15 mg/kg i.v.",
+"Etanol 10 % v/v · 8 ml/kg i.v."
+],
+"n": "Fomepizol u 100 ml kroz 30 min, zatim 10 mg/kg svakih 12 h (4 doze), zatim 15 mg/kg svakih 12 h. Etanol: kroz 30-60 min, zatim 1-2 ml/kg/h, koncentracija u krvi 100-150 mg/dL."
+},
+{
+"h": "pH ispod 7,30",
+"d": [
+"Natrijev hidrogenkarbonat 8,4 % · 1-2 mEq/kg i.v."
+],
+"n": "Kroz 5-10 min, ponavljaj do pH iznad 7,35."
+},
+{
+"h": "Metanol: kofaktor",
+"d": [
+"Folinska kiselina · 50 mg i.v. svakih 6 h"
+],
+"n": "U 100 ml kroz 30 min. Ili folna kiselina, ista doza."
+},
+{
+"h": "Etilen glikol: kofaktori",
+"d": [
+"Tiamin · 100 mg i.v. dnevno",
+"Piridoksin · 50 mg i.v. svakih 6 h"
+],
+"n": "Tiamin kroz 30 min. Kalcij samo kod simptoma: taloži se."
+},
+{
+"h": "Dijaliza",
+"d": [],
+"n": "Tijekom nje: fomepizol svaka 4 h, ili etanol 2-3,5 ml/kg/h."
+}
+],
+"warn": [
+"Čekati koncentracije ili simptome: sljepoća je trajna",
+"Umiriti se normalnim osmolalnim zjapom",
+"Dati etanol i fomepizol zajedno",
+"Etanol bez kontrole glukoze svakih 1-2 h"
+],
+"call": [
+"pH ≤ 7,15, gubitak vida, koma, konvulzije, bubrežno zatajenje, anionski zjap iznad 24 (metanol) ili 27 (etilen glikol) → odmah dijaliza"
+],
+"out": [
+"ABS svaka 2 h",
+"Upisan vid",
+"Pozovi ostale koji su to pili"
+],
+"kw": [
+"antifriz",
+"domaća rakija, metilni alkohol",
+"sljepoća",
+"anionski zjap",
+"osmolalni zjap",
+"toksični alkoholi"
+],
+"ref": "EXTRIP 2015 (methanol) and 2023 (ethylene glycol)"
+},
+{
+"id": "138",
+"sp": "toxi",
+"t": "Akutna intoksikacija alkoholom",
+"s": "Pijan: je li sigurno da se samo naspava?",
+"sev": "mod",
+"k": [
+[
+"Glukoza",
+"uvijek, u prvoj minuti"
+],
+[
+"Svaki sat bolje",
+"ili je nešto drugo"
+],
+[
+"Tiamin",
+"prije odlaska"
+]
+],
+"ask": [
+"Glukoza, temperatura, SpO2",
+"GCS, zjenice, ozljeda glave",
+"CT kod traume, antikoagulansa, deficita ili ako nije bolje",
+"Druge tvari. Koncentracija paracetamola kod samoozljeđivanja",
+"ABS kod brzog disanja ili vrlo teškog stanja"
+],
+"pearl": "Alkohol to objašnjava samo ako mu je iz sata u sat bolje.",
+"steps": [
+{
+"h": "Dišni put",
+"d": [],
+"n": "Na bok, uz monitor, povišeno uzglavlje. Intubiraj ako nema faringealnog refleksa i povraća."
+},
+{
+"h": "Glukoza ispod 60 mg/dL (3,3 mmol/L)",
+"d": [
+"Glukoza · 25 g i.v."
+],
+"n": "50 ml otopine 50 %. Ne odgađaj je zbog tiamina."
+},
+{
+"h": "Kronični alkoholičar ili pothranjen: tiamin",
+"d": [
+"Tiamin · 100-200 mg i.v."
+],
+"n": "U 100 ml kroz 30 min. Smetenost, očni znakovi ili nesiguran hod: 500 mg svakih 8 h, liječi kao Wernickeovu encefalopatiju."
+},
+{
+"h": "Povraćanje",
+"d": [
+"Ondansetron · 4 mg i.v."
+],
+"n": "Kroz 2-5 min. Fiziološka 500-1000 ml samo ako je dehidriran: ne trijezni."
+},
+{
+"h": "Opasna agitacija",
+"d": [
+"Haloperidol · 5 mg i.m."
+],
+"n": "Ili droperidol 5 mg i.m. Benzodiazepin samo kod apstinencije: respiratorna depresija."
+}
+],
+"warn": [
+"Benzodiazepin zato što miriše na alkohol",
+"Ne maknuti pokrivač: hipotermija, ozljede",
+"Ozljedu glave pripisati piću",
+"Otpustiti samog, ili dok ne može hodati"
+],
+"call": [
+"GCS ≤ 8 ili nije bolje za 3-4 h → CT i JIL",
+"Acidoza → toksični alkoholi ili ketoacidoza"
+],
+"out": [
+"Hoda, govori i jede",
+"Ponovi neurološki pregled",
+"Ispitan rizik od apstinencije: zadnje piće, raniji napadaji",
+"Odlazi kući s nekim"
+],
+"kw": [
+"pijan",
+"etanol",
+"alkoholiziran",
+"hipoglikemija",
+"opijanje"
+],
+"ref": "Standard ED practice; EFNS Wernicke 2010"
+},
+{
+"id": "139",
+"sp": "toxi",
+"t": "Apstinencija od alkohola i delirium tremens",
+"s": "Tremor, znojenje, tjeskoba 6-72 h nakon zadnjeg pića",
+"sev": "high",
+"k": [
+[
+"CIWA-Ar ≥ 10",
+"uvedi benzodiazepin"
+],
+[
+"6-48 h",
+"konvulzije"
+],
+[
+"48-96 h",
+"delirium tremens"
+]
+],
+"ask": [
+"Zadnje piće, raniji delirij ili konvulzije",
+"CIWA-Ar svakih 1-2 h",
+"Glukoza, kalij, magnezij, fosfat",
+"Infekcija, ozljeda glave, pankreatitis, krvarenje"
+],
+"pearl": "Benzodiazepin za tremor, tiamin za mozak: oba u prvom satu.",
+"steps": [
+{
+"h": "Tiamin svima, prije glukoze ili uz nju",
+"d": [
+"Prevencija: tiamin · 100-200 mg i.v. dnevno",
+"Sumnja na Wernicke: tiamin · 500 mg i.v. svakih 8 h"
+],
+"n": "U 100 ml kroz 30 min. Wernicke: 3-5 dana. Kod hipoglikemije nikad ne odgađaj glukozu."
+},
+{
+"h": "CIWA-Ar 10-18",
+"d": [
+"Diazepam · 10-20 mg p.o.",
+"Lorazepam · 2-4 mg p.o."
+],
+"n": "Odaberi jedan, svakih 1-2 h do ispod 10. Lorazepam kod bolesti jetre ili starijih."
+},
+{
+"h": "CIWA-Ar ≥ 19, konvulzije ili delirij",
+"d": [
+"Diazepam · 10 mg i.v.",
+"Lorazepam · 2-4 mg i.v."
+],
+"n": "Odaberi jedan. Diazepam kroz 2 min, svakih 5-10 min. Lorazepam kroz 2 min, svakih 15-20 min. Cilj: miran, ali se može probuditi."
+},
+{
+"h": "Rezistentno, uz monitor",
+"d": [
+"Fenobarbital · 10 mg/kg i.v."
+],
+"n": "Idealna masa, u 100 ml kroz 30 min. JIL, spreman dišni put."
+},
+{
+"h": "Elektroliti",
+"d": [
+"Magnezijev sulfat · 2 g i.v."
+],
+"n": "Kroz 1 h ako je nizak. Kalij i fosfat po potrebi."
+}
+],
+"warn": [
+"Sam haloperidol: konvulzije i dug QT",
+"Fenitoin: bez koristi",
+"Male fiksne doze dok se pogoršava",
+"Benzodiazepin dok je pijan bez apstinencije"
+],
+"call": [
+"Delirij, ponavljane konvulzije ili više od 50 mg diazepama u 1 h → JIL",
+"Prve konvulzije ili žarišni znakovi → CT"
+],
+"out": [
+"CIWA-Ar ispod 10 u dva navrata",
+"Tiamin nastavljen p.o.",
+"Korigirani glukoza i magnezij",
+"Isključeni drugi uzroci"
+],
+"kw": [
+"DT, alkoholni delirij",
+"tremor",
+"halucinacije",
+"alkoholne konvulzije",
+"Wernicke",
+"delirij"
+],
+"ref": "ASAM 2020, EFNS Wernicke 2010, RCP 2002"
+},
+{
+"id": "140",
+"sp": "toxi",
+"t": "Sistemska toksičnost lokalnih anestetika",
+"s": "Metalni okus, konvulzije ili aritmija nakon lokalnog anestetika",
+"sev": "max",
+"k": [
+[
+"100 ml",
+"lipidi 20 % bolus ako > 70 kg"
+],
+[
+"≤ 1 mcg/kg",
+"adrenalin, male doze"
+],
+[
+"12 ml/kg",
+"maksimum lipida"
+]
+],
+"ask": [
+"Prekini injiciranje",
+"EKG: QRS, bradikardija, asistolija",
+"Vrijeme, lijek i ukupna dana doza",
+"ABS: acidoza ga pogoršava"
+],
+"pearl": "Traži lipide na prvi znak, ne nakon zastoja.",
+"steps": [
+{
+"h": "Pomoć, kisik, dišni put",
+"d": [],
+"n": "100 % kisik, izbjegavaj visok CO2 i acidozu."
+},
+{
+"h": "Lipidna emulzija 20 %: bolus",
+"d": [
+"Iznad 70 kg: lipidi · 100 ml i.v.",
+"Ispod 70 kg: lipidi · 1,5 ml/kg i.v."
+],
+"n": "Kroz 2-3 min. Ponovi 1-2 puta ako je nestabilan."
+},
+{
+"h": "Lipidna emulzija 20 %: infuzija",
+"d": [
+"Iznad 70 kg: lipidi · 200-250 ml i.v.",
+"Ispod 70 kg: lipidi · 0,25 ml/kg/min i.v."
+],
+"n": "200-250 ml kroz 15-20 min. Nastavi ≥ 15 min nakon stabilizacije. Ukupno maks. 12 ml/kg."
+},
+{
+"h": "Konvulzije",
+"d": [
+"Midazolam · 2-5 mg i.v."
+],
+"n": "Kroz 1-2 min. Izbjegavaj propofol ako je nestabilan."
+},
+{
+"h": "Srčani zastoj",
+"d": [
+"Adrenalin · ≤ 1 mcg/kg i.v.",
+"Amiodaron · 300 mg i.v."
+],
+"n": "KPR koliko god treba: može trajati više od 1 h."
+}
+],
+"warn": [
+"Adrenalin 1 mg: pogoršava aritmiju i učinak lipida",
+"Lidokain ili prokainamid kao antiaritmik",
+"Propofol umjesto lipida",
+"Vazopresin, beta-blokatori ili blokatori kalcijevih kanala"
+],
+"call": [
+"Zastoj ili refraktorna aritmija → odmah tim za ECMO ili izvantjelesni krvotok",
+"Bilo koji kardiovaskularni znak → JIL"
+],
+"out": [
+"Promatraj 2 h nakon konvulzija, 4-6 h nakon srčanih znakova",
+"Lipaza i trigliceridi",
+"Upisana ukupna doza",
+"Nadopunjen set s lipidima"
+],
+"kw": [
+"LAST",
+"bupivakain",
+"lidokain",
+"živčani blok",
+"tinitus",
+"metalni okus"
+],
+"ref": "ASRA checklist 2020, AHA toxicology focused update 2023"
+}
+]

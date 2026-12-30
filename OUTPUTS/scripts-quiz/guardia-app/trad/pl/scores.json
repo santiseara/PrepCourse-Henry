@@ -1,0 +1,5085 @@
+[
+{
+"id": "s01",
+"n": "Skala Glasgow (GCS)",
+"cat": "neuro",
+"use": "Poziom świadomości, każda przyczyna",
+"items": [
+{
+"t": "Otwieranie oczu",
+"o": [
+[
+"Spontanicznie",
+4
+],
+[
+"Na dźwięk",
+3
+],
+[
+"Na ucisk",
+2
+],
+[
+"Brak",
+1
+]
+]
+},
+{
+"t": "Odpowiedź słowna",
+"o": [
+[
+"Zorientowany",
+5
+],
+[
+"Splątany",
+4
+],
+[
+"Pojedyncze słowa",
+3
+],
+[
+"Dźwięki",
+2
+],
+[
+"Brak",
+1
+]
+]
+},
+{
+"t": "Najlepsza odpowiedź ruchowa",
+"o": [
+[
+"Spełnia polecenia",
+6
+],
+[
+"Lokalizuje bodziec",
+5
+],
+[
+"Zgięcie prawidłowe (ucieczka)",
+4
+],
+[
+"Zgięcie nieprawidłowe",
+3
+],
+[
+"Wyprost",
+2
+],
+[
+"Brak",
+1
+]
+]
+}
+],
+"res": [
+[
+3,
+8,
+"Ciężkie",
+"Śpiączka. Od razu ocenić drogi oddechowe: intubować, jeśli niezabezpieczone lub GCS spada. Glikemia i pilne TK."
+],
+[
+9,
+12,
+"Umiarkowane",
+"Pilne TK po urazie lub bez jasnej przyczyny. GCS powtarzać co 15-30 min."
+],
+[
+13,
+14,
+"Łagodne zaburzenia",
+"Szukać przyczyny: glikemia, leki, sepsa, uraz głowy. Po urazie zastosować regułę kwalifikacji do TK."
+],
+[
+15,
+15,
+"Norma",
+"Nie wyklucza obrażeń śródczaszkowych. Po urazie zastosować regułę kwalifikacji do TK."
+]
+],
+"note": "Podawać trzy składowe osobno. Oceniać lepszą stronę. U zaintubowanego odpowiedź słowną zapisać jako T: suma nie jest miarodajna.",
+"ref": "Teasdale and Jennett 1974; Teasdale 2014"
+},
+{
+"id": "s02",
+"n": "CURB-65",
+"cat": "pneumo",
+"use": "Zapalenie płuc: dom czy szpital",
+"items": [
+{
+"t": "Nowe splątanie",
+"o": [
+[
+"Nie",
+0
+],
+[
+"Tak",
+1
+]
+]
+},
+{
+"t": "Mocznik > 7 mmol/l (BUN > 19 mg/dl)",
+"o": [
+[
+"Nie",
+0
+],
+[
+"Tak",
+1
+]
+]
+},
+{
+"t": "Częstość oddechów ≥ 30/min",
+"o": [
+[
+"Nie",
+0
+],
+[
+"Tak",
+1
+]
+]
+},
+{
+"t": "Ciśnienie skurczowe < 90 lub rozkurczowe ≤ 60 mmHg",
+"o": [
+[
+"Nie",
+0
+],
+[
+"Tak",
+1
+]
+]
+},
+{
+"t": "Wiek ≥ 65 lat",
+"o": [
+[
+"Nie",
+0
+],
+[
+"Tak",
+1
+]
+]
+}
+],
+"res": [
+[
+0,
+1,
+"Małe ryzyko",
+"Leczyć w domu, jeśli SpO2 jest wystarczające, pacjent przyjmuje leki p.o. i ma opiekę."
+],
+[
+2,
+2,
+"Pośrednie ryzyko",
+"Krótka hospitalizacja lub leczenie ambulatoryjne pod ścisłą kontrolą."
+],
+[
+3,
+5,
+"Duże ryzyko",
+"Przyjąć. Przy 4-5 pkt ocenić wskazania do OIT."
+]
+],
+"note": "Śmiertelność 30-dniowa w badaniu źródłowym: 0-1 pkt 1,5%, 2 pkt 9%, 3 lub więcej 22%. Skala nie uwzględnia hipoksemii: SpO2 < 92% to powód do przyjęcia.",
+"ref": "Lim 2003"
+},
+{
+"id": "s03",
+"n": "Skala Wellsa: zatorowość płucna",
+"cat": "pneumo",
+"use": "Prawdopodobieństwo kliniczne ZP przed D-dimerem lub TK",
+"items": [
+{
+"t": "Kliniczne objawy ZŻG",
+"o": [
+[
+"Nie",
+0
+],
+[
+"Tak",
+3
+]
+]
+},
+{
+"t": "ZP jest najbardziej prawdopodobnym rozpoznaniem",
+"o": [
+[
+"Nie",
+0
+],
+[
+"Tak",
+3
+]
+]
+},
+{
+"t": "Częstość rytmu > 100/min",
+"o": [
+[
+"Nie",
+0
+],
+[
+"Tak",
+1.5
+]
+]
+},
+{
+"t": "Unieruchomienie ≥ 3 dni lub operacja w ostatnich 4 tygodniach",
+"o": [
+[
+"Nie",
+0
+],
+[
+"Tak",
+1.5
+]
+]
+},
+{
+"t": "Przebyta ZŻG lub ZP",
+"o": [
+[
+"Nie",
+0
+],
+[
+"Tak",
+1.5
+]
+]
+},
+{
+"t": "Krwioplucie",
+"o": [
+[
+"Nie",
+0
+],
+[
+"Tak",
+1
+]
+]
+},
+{
+"t": "Czynny nowotwór (leczony w ostatnich 6 miesiącach lub paliatywnie)",
+"o": [
+[
+"Nie",
+0
+],
+[
+"Tak",
+1
+]
+]
+}
+],
+"res": [
+[
+0,
+4,
+"ZP mało prawdopodobna",
+"D-dimer (po 50. roku życia skorygowany do wieku). Ujemny → ZP wykluczona. Dodatni → angio-TK."
+],
+[
+4.5,
+12.5,
+"ZP prawdopodobna",
+"Od razu angio-TK, bez D-dimeru. W oczekiwaniu leczyć przeciwkrzepliwie, jeśli ryzyko krwawienia jest małe."
+]
+],
+"note": "Wersja dwustopniowa. Nie dla pacjenta we wstrząsie: echo przyłóżkowe i TK, nie tracić czasu na punktację.",
+"ref": "Wells 2000; van Belle 2006"
+},
+{
+"id": "s04",
+"n": "Skala Wellsa: zakrzepica żył głębokich",
+"cat": "pneumo",
+"use": "Prawdopodobieństwo kliniczne ZŻG",
+"items": [
+{
+"t": "Czynny nowotwór (leczenie w ostatnich 6 miesiącach lub paliatywne)",
+"o": [
+[
+"Nie",
+0
+],
+[
+"Tak",
+1
+]
+]
+},
+{
+"t": "Porażenie, niedowład lub niedawny gips kończyny dolnej",
+"o": [
+[
+"Nie",
+0
+],
+[
+"Tak",
+1
+]
+]
+},
+{
+"t": "Leżenie ≥ 3 dni lub duża operacja w ostatnich 12 tygodniach",
+"o": [
+[
+"Nie",
+0
+],
+[
+"Tak",
+1
+]
+]
+},
+{
+"t": "Tkliwość w przebiegu żył głębokich",
+"o": [
+[
+"Nie",
+0
+],
+[
+"Tak",
+1
+]
+]
+},
+{
+"t": "Obrzęk całej kończyny",
+"o": [
+[
+"Nie",
+0
+],
+[
+"Tak",
+1
+]
+]
+},
+{
+"t": "Obwód łydki > 3 cm większy niż po drugiej stronie",
+"o": [
+[
+"Nie",
+0
+],
+[
+"Tak",
+1
+]
+]
+},
+{
+"t": "Obrzęk ciastowaty tylko po stronie objawowej",
+"o": [
+[
+"Nie",
+0
+],
+[
+"Tak",
+1
+]
+]
+},
+{
+"t": "Żyły powierzchowne krążenia obocznego (nieżylakowate)",
+"o": [
+[
+"Nie",
+0
+],
+[
+"Tak",
+1
+]
+]
+},
+{
+"t": "Udokumentowana ZŻG w wywiadzie",
+"o": [
+[
+"Nie",
+0
+],
+[
+"Tak",
+1
+]
+]
+},
+{
+"t": "Inne rozpoznanie co najmniej tak samo prawdopodobne jak ZŻG",
+"o": [
+[
+"Nie",
+0
+],
+[
+"Tak",
+-2
+]
+]
+}
+],
+"res": [
+[
+-2,
+1,
+"ZŻG mało prawdopodobna",
+"D-dimer. Ujemny → ZŻG wykluczona. Dodatni → USG uciskowe."
+],
+[
+2,
+9,
+"ZŻG prawdopodobna",
+"USG uciskowe. Jeśli się opóźni, a ryzyko krwawienia jest małe, włączyć leczenie przeciwkrzepliwe. USG ujemne przy dodatnim D-dimerze → powtórzyć za ok. 1 tydzień."
+]
+],
+"note": "Obwód łydki mierzyć 10 cm poniżej guzowatości piszczeli.",
+"ref": "Wells 2003"
+},
+{
+"id": "s05",
+"n": "Reguła PERC",
+"cat": "pneumo",
+"use": "Wykluczenie ZP bez D-dimeru, gdy podejrzenie jest już małe",
+"items": [
+{
+"t": "Wiek ≥ 50 lat",
+"o": [
+[
+"Nie",
+0
+],
+[
+"Tak",
+1
+]
+]
+},
+{
+"t": "Częstość rytmu ≥ 100/min",
+"o": [
+[
+"Nie",
+0
+],
+[
+"Tak",
+1
+]
+]
+},
+{
+"t": "SpO2 < 95% bez tlenu",
+"o": [
+[
+"Nie",
+0
+],
+[
+"Tak",
+1
+]
+]
+},
+{
+"t": "Krwioplucie",
+"o": [
+[
+"Nie",
+0
+],
+[
+"Tak",
+1
+]
+]
+},
+{
+"t": "Przyjmowanie estrogenów",
+"o": [
+[
+"Nie",
+0
+],
+[
+"Tak",
+1
+]
+]
+},
+{
+"t": "Przebyta ZŻG lub ZP",
+"o": [
+[
+"Nie",
+0
+],
+[
+"Tak",
+1
+]
+]
+},
+{
+"t": "Jednostronny obrzęk kończyny dolnej",
+"o": [
+[
+"Nie",
+0
+],
+[
+"Tak",
+1
+]
+]
+},
+{
+"t": "Operacja lub uraz wymagający hospitalizacji w ostatnich 4 tygodniach",
+"o": [
+[
+"Nie",
+0
+],
+[
+"Tak",
+1
+]
+]
+}
+],
+"res": [
+[
+0,
+0,
+"PERC ujemna",
+"ZP wykluczona bez dalszych badań, tylko jeśli twoje podejrzenie kliniczne jest małe (< 15%)."
+],
+[
+1,
+8,
+"PERC dodatnia",
+"ZP niewykluczona: zlecić D-dimer lub postępować według skali Wellsa."
+]
+],
+"note": "Nie stosować przy pośrednim lub dużym podejrzeniu ani w ciąży.",
+"ref": "Kline 2004, 2008"
+},
+{
+"id": "s06",
+"n": "Skala HEART",
+"cat": "cardio",
+"use": "Ból w klatce piersiowej z możliwym ostrym zespołem wieńcowym",
+"items": [
+{
+"t": "Wywiad",
+"o": [
+[
+"Mało podejrzany",
+0
+],
+[
+"Umiarkowanie podejrzany",
+1
+],
+[
+"Bardzo podejrzany",
+2
+]
+]
+},
+{
+"t": "EKG",
+"o": [
+[
+"Norma",
+0
+],
+[
+"Nieswoiste zaburzenia repolaryzacji, LBBB lub stymulacja",
+1
+],
+[
+"Istotne przemieszczenie ST",
+2
+]
+]
+},
+{
+"t": "Wiek",
+"o": [
+[
+"< 45 lat",
+0
+],
+[
+"45-64 lata",
+1
+],
+[
+"≥ 65 lat",
+2
+]
+]
+},
+{
+"t": "Czynniki ryzyka",
+"o": [
+[
+"Brak",
+0
+],
+[
+"1-2 czynniki",
+1
+],
+[
+"≥ 3 czynniki lub znana choroba miażdżycowa",
+2
+]
+]
+},
+{
+"t": "Pierwsza troponina",
+"o": [
+[
+"≤ górna granica normy",
+0
+],
+[
+"1-3 razy powyżej granicy",
+1
+],
+[
+"> 3 razy powyżej granicy",
+2
+]
+]
+}
+],
+"res": [
+[
+0,
+3,
+"Małe ryzyko",
+"Wypis jest uzasadniony, jeśli kolejne troponiny są ujemne, a EKG się nie zmienia. Wczesna kontrola."
+],
+[
+4,
+6,
+"Pośrednie ryzyko",
+"Obserwacja: seryjne EKG i troponina, ocena kardiologiczna, badania nieinwazyjne."
+],
+[
+7,
+10,
+"Duże ryzyko",
+"Przyjąć. Leczyć jak ostry zespół wieńcowy i omówić wczesną koronarografię."
+]
+],
+"note": "Nie w STEMI, przy niestabilności ani oczywistej innej przyczynie, np. rozwarstwieniu. Poważne zdarzenia w ciągu 6 tygodni: ok. 1,7%, 17% i 50%. Czynniki ryzyka: nadciśnienie, wysoki cholesterol, cukrzyca, otyłość, palenie, wywiad rodzinny.",
+"ref": "Six 2008; Backus 2013"
+},
+{
+"id": "s07",
+"n": "CHA2DS2-VASc",
+"cat": "cardio",
+"use": "Ryzyko udaru w migotaniu przedsionków",
+"items": [
+{
+"t": "Niewydolność serca lub dysfunkcja LV",
+"o": [
+[
+"Nie",
+0
+],
+[
+"Tak",
+1
+]
+]
+},
+{
+"t": "Nadciśnienie tętnicze",
+"o": [
+[
+"Nie",
+0
+],
+[
+"Tak",
+1
+]
+]
+},
+{
+"t": "Wiek",
+"o": [
+[
+"< 65 lat",
+0
+],
+[
+"65-74 lata",
+1
+],
+[
+"≥ 75 lat",
+2
+]
+]
+},
+{
+"t": "Cukrzyca",
+"o": [
+[
+"Nie",
+0
+],
+[
+"Tak",
+1
+]
+]
+},
+{
+"t": "Przebyty udar, TIA lub zatorowość systemowa",
+"o": [
+[
+"Nie",
+0
+],
+[
+"Tak",
+2
+]
+]
+},
+{
+"t": "Choroba naczyniowa (zawał serca, choroba tętnic obwodowych, blaszka w aorcie)",
+"o": [
+[
+"Nie",
+0
+],
+[
+"Tak",
+1
+]
+]
+},
+{
+"t": "Płeć żeńska",
+"o": [
+[
+"Nie",
+0
+],
+[
+"Tak",
+1
+]
+]
+}
+],
+"res": [
+[
+0,
+0,
+"Małe ryzyko",
+"Bez leczenia przeciwkrzepliwego w prewencji udaru."
+],
+[
+1,
+1,
+"Małe do pośredniego",
+"Jeśli jedyny punkt to płeć żeńska: bez leczenia przeciwkrzepliwego. Mężczyzna z 1 pkt: rozważyć."
+],
+[
+2,
+9,
+"Duże ryzyko",
+"Mężczyzna ≥ 2 lub kobieta ≥ 3: leczyć przeciwkrzepliwie, najlepiej DOAC. Kobieta z 2: rozważyć."
+]
+],
+"note": "Umiarkowana lub ciężka stenoza mitralna albo zastawka mechaniczna: warfaryna niezależnie od punktacji. ESC 2024 stosuje wersję bez płci (CHA2DS2-VA): rozważyć od 1, zalecić od 2. Kardiowersja wymaga osobnego planu leczenia przeciwkrzepliwego.",
+"ref": "Lip 2010; ACC/AHA 2023; ESC 2024"
+},
+{
+"id": "s08",
+"n": "HAS-BLED",
+"cat": "cardio",
+"use": "Ryzyko krwawienia przy leczeniu przeciwkrzepliwym",
+"items": [
+{
+"t": "Niekontrolowane nadciśnienie (skurczowe > 160 mmHg)",
+"o": [
+[
+"Nie",
+0
+],
+[
+"Tak",
+1
+]
+]
+},
+{
+"t": "Nieprawidłowa czynność nerek (dializa, przeszczep lub kreatynina > 2,26 mg/dl [200 mcmol/l])",
+"o": [
+[
+"Nie",
+0
+],
+[
+"Tak",
+1
+]
+]
+},
+{
+"t": "Nieprawidłowa czynność wątroby (marskość, bilirubina > 2 razy lub aminotransferazy > 3 razy powyżej normy)",
+"o": [
+[
+"Nie",
+0
+],
+[
+"Tak",
+1
+]
+]
+},
+{
+"t": "Przebyty udar",
+"o": [
+[
+"Nie",
+0
+],
+[
+"Tak",
+1
+]
+]
+},
+{
+"t": "Przebyte duże krwawienie lub skłonność do krwawień",
+"o": [
+[
+"Nie",
+0
+],
+[
+"Tak",
+1
+]
+]
+},
+{
+"t": "Niestabilne INR przy warfarynie",
+"o": [
+[
+"Nie",
+0
+],
+[
+"Tak",
+1
+]
+]
+},
+{
+"t": "Wiek > 65 lat",
+"o": [
+[
+"Nie",
+0
+],
+[
+"Tak",
+1
+]
+]
+},
+{
+"t": "Leki przeciwpłytkowe lub NLPZ",
+"o": [
+[
+"Nie",
+0
+],
+[
+"Tak",
+1
+]
+]
+},
+{
+"t": "Alkohol ≥ 8 porcji na tydzień",
+"o": [
+[
+"Nie",
+0
+],
+[
+"Tak",
+1
+]
+]
+}
+],
+"res": [
+[
+0,
+2,
+"Małe do umiarkowanego ryzyko",
+"Leczyć przeciwkrzepliwie, jeśli są wskazania. Zwykła kontrola."
+],
+[
+3,
+9,
+"Duże ryzyko",
+"Skorygować czynniki modyfikowalne: ciśnienie, NLPZ, alkohol, INR. Wczesna kontrola."
+]
+],
+"note": "Wysoki wynik nie jest powodem do rezygnacji z leczenia przeciwkrzepliwego.",
+"ref": "Pisters 2010"
+},
+{
+"id": "s09",
+"n": "NIHSS",
+"cat": "neuro",
+"use": "Ciężkość udaru",
+"items": [
+{
+"t": "1a. Poziom świadomości",
+"o": [
+[
+"Przytomny",
+0
+],
+[
+"Senny, budzi się po słabym bodźcu",
+1
+],
+[
+"Wymaga powtarzanych lub bólowych bodźców",
+2
+],
+[
+"Śpiączka lub tylko odpowiedzi odruchowe",
+3
+]
+]
+},
+{
+"t": "1b. Pytania: miesiąc i wiek",
+"o": [
+[
+"Obie poprawne",
+0
+],
+[
+"Jedna poprawna",
+1
+],
+[
+"Żadna poprawna",
+2
+]
+]
+},
+{
+"t": "1c. Polecenia: zamknij oczy, zaciśnij pięść",
+"o": [
+[
+"Wykonuje oba",
+0
+],
+[
+"Wykonuje jedno",
+1
+],
+[
+"Nie wykonuje żadnego",
+2
+]
+]
+},
+{
+"t": "2. Spojrzenie w poziomie",
+"o": [
+[
+"Norma",
+0
+],
+[
+"Częściowe porażenie spojrzenia",
+1
+],
+[
+"Przymusowe zbaczanie gałek ocznych",
+2
+]
+]
+},
+{
+"t": "3. Pole widzenia",
+"o": [
+[
+"Norma",
+0
+],
+[
+"Częściowa hemianopsja",
+1
+],
+[
+"Całkowita hemianopsja",
+2
+],
+[
+"Obustronna hemianopsja lub ślepota",
+3
+]
+]
+},
+{
+"t": "4. Porażenie mięśni twarzy",
+"o": [
+[
+"Brak",
+0
+],
+[
+"Niewielkie",
+1
+],
+[
+"Częściowe (dolna część twarzy)",
+2
+],
+[
+"Całkowite",
+3
+]
+]
+},
+{
+"t": "5a. Lewa kończyna górna, 10 sekund",
+"o": [
+[
+"Nie opada",
+0
+],
+[
+"Opada, nie dotyka łóżka",
+1
+],
+[
+"Pewien opór wobec grawitacji",
+2
+],
+[
+"Brak oporu wobec grawitacji",
+3
+],
+[
+"Brak ruchu",
+4
+]
+]
+},
+{
+"t": "5b. Prawa kończyna górna, 10 sekund",
+"o": [
+[
+"Nie opada",
+0
+],
+[
+"Opada, nie dotyka łóżka",
+1
+],
+[
+"Pewien opór wobec grawitacji",
+2
+],
+[
+"Brak oporu wobec grawitacji",
+3
+],
+[
+"Brak ruchu",
+4
+]
+]
+},
+{
+"t": "6a. Lewa kończyna dolna, 5 sekund",
+"o": [
+[
+"Nie opada",
+0
+],
+[
+"Opada, nie dotyka łóżka",
+1
+],
+[
+"Pewien opór wobec grawitacji",
+2
+],
+[
+"Brak oporu wobec grawitacji",
+3
+],
+[
+"Brak ruchu",
+4
+]
+]
+},
+{
+"t": "6b. Prawa kończyna dolna, 5 sekund",
+"o": [
+[
+"Nie opada",
+0
+],
+[
+"Opada, nie dotyka łóżka",
+1
+],
+[
+"Pewien opór wobec grawitacji",
+2
+],
+[
+"Brak oporu wobec grawitacji",
+3
+],
+[
+"Brak ruchu",
+4
+]
+]
+},
+{
+"t": "7. Ataksja kończyn",
+"o": [
+[
+"Nieobecna",
+0
+],
+[
+"Jedna kończyna",
+1
+],
+[
+"Dwie kończyny",
+2
+]
+]
+},
+{
+"t": "8. Czucie",
+"o": [
+[
+"Norma",
+0
+],
+[
+"Osłabienie łagodne do umiarkowanego",
+1
+],
+[
+"Ciężkie zaburzenie lub zniesienie",
+2
+]
+]
+},
+{
+"t": "9. Mowa",
+"o": [
+[
+"Norma",
+0
+],
+[
+"Afazja łagodna do umiarkowanej",
+1
+],
+[
+"Ciężka afazja",
+2
+],
+[
+"Mutyzm lub afazja całkowita",
+3
+]
+]
+},
+{
+"t": "10. Dyzartria",
+"o": [
+[
+"Norma",
+0
+],
+[
+"Łagodna do umiarkowanej",
+1
+],
+[
+"Ciężka lub mowa niezrozumiała",
+2
+]
+]
+},
+{
+"t": "11. Wygaszanie i zaniedbywanie",
+"o": [
+[
+"Brak",
+0
+],
+[
+"Jedna modalność",
+1
+],
+[
+"Ciężkie lub więcej niż jedna modalność",
+2
+]
+]
+}
+],
+"res": [
+[
+0,
+0,
+"Bez punktowanego deficytu",
+"Nie wyklucza udaru: sprawdzić chód, równowagę i objawy przemijające."
+],
+[
+1,
+4,
+"Mały udar",
+"Jeśli deficyt upośledza funkcjonowanie, leczyć jak ostry udar: ocenić wskazania do trombolizy. Jeśli nie, podwójne leczenie przeciwpłytkowe po wykluczeniu krwawienia."
+],
+[
+5,
+15,
+"Umiarkowany udar",
+"Tromboliza, jeśli mieści się w oknie i nie ma przeciwwskazań. Angio-TK: od 6 pkt ocenić wskazania do trombektomii."
+],
+[
+16,
+20,
+"Udar umiarkowany do ciężkiego",
+"Tromboliza, jeśli się kwalifikuje, i pilna ocena do trombektomii. Oddział udarowy."
+],
+[
+21,
+42,
+"Ciężki udar",
+"Ta sama ocena do reperfuzji. Pilnować dróg oddechowych i obrzęku mózgu. OIT lub oddział udarowy."
+]
+],
+"note": "Punktować to, co pacjent robi, a nie to, co twoim zdaniem potrafi. Zaniża ciężkość udaru tylnego krążenia. Amputacja, zesztywnienie stawu lub intubacja: zaznaczyć jako niemożliwe do zbadania, 0 pkt.",
+"ref": "Brott 1989; NINDS"
+},
+{
+"id": "s10",
+"n": "qSOFA",
+"cat": "infecto",
+"use": "Podejrzenie zakażenia: ryzyko złego rokowania",
+"items": [
+{
+"t": "Częstość oddechów ≥ 22/min",
+"o": [
+[
+"Nie",
+0
+],
+[
+"Tak",
+1
+]
+]
+},
+{
+"t": "Zaburzenia świadomości (GCS < 15)",
+"o": [
+[
+"Nie",
+0
+],
+[
+"Tak",
+1
+]
+]
+},
+{
+"t": "Ciśnienie skurczowe ≤ 100 mmHg",
+"o": [
+[
+"Nie",
+0
+],
+[
+"Tak",
+1
+]
+]
+}
+],
+"res": [
+[
+0,
+1,
+"Bez dużego ryzyka według qSOFA",
+"Nie wyklucza sepsy. Przy podejrzeniu: mleczany, NEWS2 i SOFA."
+],
+[
+2,
+3,
+"Duże ryzyko",
+"Leczyć jak możliwą sepsę: mleczany, posiewy, wczesne antybiotyki, szukać dysfunkcji narządów, ścisłe monitorowanie."
+]
+],
+"note": "Surviving Sepsis Campaign odradza qSOFA jako jedyne narzędzie przesiewowe z powodu małej czułości.",
+"ref": "Seymour 2016; Sepsis-3 2016; SSC 2021"
+},
+{
+"id": "s11",
+"n": "SOFA",
+"cat": "infecto",
+"use": "Dysfunkcja narządów przy podejrzeniu sepsy",
+"items": [
+{
+"t": "Oddychanie: PaO2/FiO2 w mmHg",
+"o": [
+[
+"≥ 400",
+0
+],
+[
+"300-399",
+1
+],
+[
+"200-299 lub < 200 bez wspomagania wentylacji",
+2
+],
+[
+"100-199 ze wspomaganiem wentylacji",
+3
+],
+[
+"< 100 ze wspomaganiem wentylacji",
+4
+]
+]
+},
+{
+"t": "Płytki × 1000/mm³",
+"o": [
+[
+"≥ 150",
+0
+],
+[
+"100-149",
+1
+],
+[
+"50-99",
+2
+],
+[
+"20-49",
+3
+],
+[
+"< 20",
+4
+]
+]
+},
+{
+"t": "Bilirubina w mg/dl [mcmol/l]",
+"o": [
+[
+"< 1.2 [< 20]",
+0
+],
+[
+"1.2-1.9 [20-32]",
+1
+],
+[
+"2.0-5.9 [33-101]",
+2
+],
+[
+"6.0-11.9 [102-204]",
+3
+],
+[
+"≥ 12 [> 204]",
+4
+]
+]
+},
+{
+"t": "Układ krążenia (dawki w mcg/kg/min przez ≥ 1 h)",
+"o": [
+[
+"MAP ≥ 70 mmHg",
+0
+],
+[
+"MAP < 70 mmHg",
+1
+],
+[
+"Dopamina ≤ 5 lub dowolna dawka dobutaminy",
+2
+],
+[
+"Dopamina > 5 lub adrenalina albo noradrenalina ≤ 0,1",
+3
+],
+[
+"Dopamina > 15 lub adrenalina albo noradrenalina > 0,1",
+4
+]
+]
+},
+{
+"t": "Skala Glasgow (GCS)",
+"o": [
+[
+"15",
+0
+],
+[
+"13-14",
+1
+],
+[
+"10-12",
+2
+],
+[
+"6-9",
+3
+],
+[
+"< 6",
+4
+]
+]
+},
+{
+"t": "Kreatynina w mg/dl [mcmol/l] lub diureza",
+"o": [
+[
+"< 1.2 [< 110]",
+0
+],
+[
+"1.2-1.9 [110-170]",
+1
+],
+[
+"2.0-3.4 [171-299]",
+2
+],
+[
+"3,5-4,9 [300-440] lub diureza < 500 ml/dobę",
+3
+],
+[
+"≥ 5,0 [> 440] lub diureza < 200 ml/dobę",
+4
+]
+]
+}
+],
+"res": [
+[
+0,
+1,
+"Bez istotnej dysfunkcji",
+"Sepsa mało prawdopodobna z definicji, ale przy podejrzeniu zakażenia ocenić ponownie."
+],
+[
+2,
+6,
+"Dysfunkcja narządów",
+"Jeśli to ostry wzrost o ≥ 2 pkt z powodu zakażenia: sepsa. Antybiotyki, mleczany, płyny, opanowanie źródła."
+],
+[
+7,
+9,
+"Dysfunkcja umiarkowana do ciężkiej",
+"Sepsa z zajęciem kilku narządów: ocena do OIT."
+],
+[
+10,
+24,
+"Ciężka dysfunkcja wielonarządowa",
+"OIT od razu. Bardzo duża śmiertelność."
+]
+],
+"note": "Liczy się zmiana względem stanu wyjściowego (przyjąć 0, jeśli brak znanej wcześniejszej choroby). Wzrost o ≥ 2 pkt oznacza ok. 10% śmiertelności szpitalnej. Zaktualizowaną skalę SOFA-2 z innymi progami opublikowano w 2025: to wersja oryginalna, użyta w definicji Sepsis-3.",
+"ref": "Vincent 1996; Sepsis-3 2016"
+},
+{
+"id": "s12",
+"n": "NEWS2",
+"cat": "shock",
+"use": "Wczesne wykrywanie pogorszenia",
+"items": [
+{
+"t": "Częstość oddechów na min",
+"o": [
+[
+"12-20",
+0
+],
+[
+"9-11",
+1
+],
+[
+"21-24",
+2
+],
+[
+"≤ 8",
+3
+],
+[
+"≥ 25",
+3
+]
+]
+},
+{
+"t": "SpO2: skala 1 dla większości pacjentów, skala 2 tylko w potwierdzonej niewydolności hiperkapnicznej (cel 88-92%)",
+"o": [
+[
+"Skala 1: ≥ 96%",
+0
+],
+[
+"Skala 1: 94-95%",
+1
+],
+[
+"Skala 1: 92-93%",
+2
+],
+[
+"Skala 1: ≤ 91%",
+3
+],
+[
+"Skala 2: 88-92% lub ≥ 93% bez tlenu",
+0
+],
+[
+"Skala 2: 86-87% lub 93-94% na tlenie",
+1
+],
+[
+"Skala 2: 84-85% lub 95-96% na tlenie",
+2
+],
+[
+"Skala 2: ≤ 83% lub ≥ 97% na tlenie",
+3
+]
+]
+},
+{
+"t": "Powietrze czy tlen",
+"o": [
+[
+"Powietrze",
+0
+],
+[
+"Tlenoterapia",
+2
+]
+]
+},
+{
+"t": "Ciśnienie skurczowe w mmHg",
+"o": [
+[
+"111-219",
+0
+],
+[
+"101-110",
+1
+],
+[
+"91-100",
+2
+],
+[
+"≤ 90",
+3
+],
+[
+"≥ 220",
+3
+]
+]
+},
+{
+"t": "Tętno na min",
+"o": [
+[
+"51-90",
+0
+],
+[
+"41-50",
+1
+],
+[
+"91-110",
+1
+],
+[
+"111-130",
+2
+],
+[
+"≤ 40",
+3
+],
+[
+"≥ 131",
+3
+]
+]
+},
+{
+"t": "Świadomość",
+"o": [
+[
+"Przytomny",
+0
+],
+[
+"Nowe splątanie, reaguje tylko na głos lub ból albo nie reaguje",
+3
+]
+]
+},
+{
+"t": "Temperatura",
+"o": [
+[
+"36,1-38,0 °C",
+0
+],
+[
+"35,1-36,0 °C",
+1
+],
+[
+"38,1-39,0 °C",
+1
+],
+[
+"≥ 39,1 °C",
+2
+],
+[
+"≤ 35,0 °C",
+3
+]
+]
+}
+],
+"res": [
+[
+0,
+4,
+"Niskie",
+"Monitorowanie na oddziale: co 12 h przy 0 pkt, co 4-6 h przy 1-4. Jeśli którykolwiek parametr ma 3 pkt: pilna ocena i kontrola co godzinę."
+],
+[
+5,
+6,
+"Średnie",
+"Pilna ocena lekarska. Kontrola parametrów co najmniej co godzinę. Myśleć o sepsie."
+],
+[
+7,
+20,
+"Wysokie",
+"Natychmiastowa ocena przez zespół intensywnej terapii. Ciągłe monitorowanie."
+]
+],
+"note": "Nie dla pacjentów poniżej 16 lat ani w ciąży.",
+"ref": "Royal College of Physicians 2017"
+},
+{
+"id": "s13",
+"n": "Skala Glasgow-Blatchford",
+"cat": "gastro",
+"use": "Krwawienie z górnego odcinka przewodu pokarmowego: kto może iść do domu",
+"items": [
+{
+"t": "BUN w mg/dl [mocznik w mmol/l]",
+"o": [
+[
+"< 18.2 [< 6.5]",
+0
+],
+[
+"18.2-22.3 [6.5-7.9]",
+2
+],
+[
+"22.4-27.9 [8.0-9.9]",
+3
+],
+[
+"28-69.9 [10.0-24.9]",
+4
+],
+[
+"≥ 70 [≥ 25]",
+6
+]
+]
+},
+{
+"t": "Hemoglobina w g/dl",
+"o": [
+[
+"Mężczyzna ≥ 13 lub kobieta ≥ 12",
+0
+],
+[
+"Mężczyzna 12,0-12,9",
+1
+],
+[
+"Mężczyzna 10,0-11,9",
+3
+],
+[
+"Mężczyzna < 10",
+6
+],
+[
+"Kobieta 10,0-11,9",
+1
+],
+[
+"Kobieta < 10",
+6
+]
+]
+},
+{
+"t": "Ciśnienie skurczowe w mmHg",
+"o": [
+[
+"≥ 110",
+0
+],
+[
+"100-109",
+1
+],
+[
+"90-99",
+2
+],
+[
+"< 90",
+3
+]
+]
+},
+{
+"t": "Tętno ≥ 100/min",
+"o": [
+[
+"Nie",
+0
+],
+[
+"Tak",
+1
+]
+]
+},
+{
+"t": "Smoliste stolce",
+"o": [
+[
+"Nie",
+0
+],
+[
+"Tak",
+1
+]
+]
+},
+{
+"t": "Omdlenie",
+"o": [
+[
+"Nie",
+0
+],
+[
+"Tak",
+2
+]
+]
+},
+{
+"t": "Choroba wątroby",
+"o": [
+[
+"Nie",
+0
+],
+[
+"Tak",
+2
+]
+]
+},
+{
+"t": "Niewydolność serca",
+"o": [
+[
+"Nie",
+0
+],
+[
+"Tak",
+2
+]
+]
+}
+],
+"res": [
+[
+0,
+1,
+"Bardzo małe ryzyko",
+"Wypis z wczesną endoskopią ambulatoryjną, jeśli nie ma innego powodu do przyjęcia."
+],
+[
+2,
+6,
+"Wymaga przyjęcia",
+"Inhibitor pompy protonowej, resuscytacja płynowa i endoskopia w ciągu 24 h."
+],
+[
+7,
+23,
+"Duże ryzyko",
+"Duże prawdopodobieństwo leczenia endoskopowego lub przetoczenia. Łóżko monitorowane, resuscytacja płynowa, endoskopia w ciągu 24 h po stabilizacji."
+]
+],
+"note": "Jedyny zwalidowany próg wypisu to 0-1.",
+"ref": "Blatchford 2000; Stanley 2017; ESGE 2021; ACG 2021"
+},
+{
+"id": "s14",
+"n": "Kanadyjska reguła TK głowy",
+"cat": "trauma",
+"use": "Lekki uraz głowy: kto wymaga TK",
+"items": [
+{
+"t": "GCS < 15 po 2 h od urazu (duże ryzyko)",
+"o": [
+[
+"Nie",
+0
+],
+[
+"Tak",
+1
+]
+]
+},
+{
+"t": "Podejrzenie otwartego złamania czaszki lub złamania z wgłobieniem (duże ryzyko)",
+"o": [
+[
+"Nie",
+0
+],
+[
+"Tak",
+1
+]
+]
+},
+{
+"t": "Jakikolwiek objaw złamania podstawy czaszki (duże ryzyko)",
+"o": [
+[
+"Nie",
+0
+],
+[
+"Tak",
+1
+]
+]
+},
+{
+"t": "Wymioty ≥ 2 razy (duże ryzyko)",
+"o": [
+[
+"Nie",
+0
+],
+[
+"Tak",
+1
+]
+]
+},
+{
+"t": "Wiek ≥ 65 lat (duże ryzyko)",
+"o": [
+[
+"Nie",
+0
+],
+[
+"Tak",
+1
+]
+]
+},
+{
+"t": "Niepamięć ≥ 30 min przed urazem (średnie ryzyko)",
+"o": [
+[
+"Nie",
+0
+],
+[
+"Tak",
+1
+]
+]
+},
+{
+"t": "Niebezpieczny mechanizm: potrącony pieszy, wyrzucenie z pojazdu, upadek z > 1 m lub 5 stopni (średnie ryzyko)",
+"o": [
+[
+"Nie",
+0
+],
+[
+"Tak",
+1
+]
+]
+}
+],
+"res": [
+[
+0,
+0,
+"TK niepotrzebne",
+"Wypis z pisemną listą objawów alarmowych i pod opieką osoby towarzyszącej, jeśli reszta oceny jest prawidłowa."
+],
+[
+1,
+7,
+"TK wskazane",
+"Zlecić TK głowy. Kryteria dużego ryzyka przewidują interwencję neurochirurgiczną."
+]
+],
+"note": "Tylko przy GCS 13-15 z potwierdzoną przez świadka utratą przytomności, niepamięcią lub dezorientacją. Nie stosować przy lekach przeciwkrzepliwych, skazie krwotocznej, drgawkach, deficycie ogniskowym, w ciąży i w wieku < 16: od razu decydować o TK.",
+"ref": "Stiell 2001"
+},
+{
+"id": "s15",
+"n": "Kanadyjska reguła kręgosłupa szyjnego",
+"cat": "trauma",
+"use": "Obrazowanie szyi po urazie u przytomnego, stabilnego pacjenta",
+"items": [
+{
+"t": "Wiek ≥ 65 lat",
+"o": [
+[
+"Nie",
+0
+],
+[
+"Tak",
+1
+]
+]
+},
+{
+"t": "Niebezpieczny mechanizm: upadek z ≥ 1 m lub 5 stopni, obciążenie osiowe, zderzenie przy dużej prędkości, dachowanie, wyrzucenie z pojazdu, pojazd rekreacyjny z silnikiem, wypadek rowerowy",
+"o": [
+[
+"Nie",
+0
+],
+[
+"Tak",
+1
+]
+]
+},
+{
+"t": "Parestezje kończyn",
+"o": [
+[
+"Nie",
+0
+],
+[
+"Tak",
+1
+]
+]
+},
+{
+"t": "BRAK jakiegokolwiek czynnika małego ryzyka. Czynniki małego ryzyka: proste najechanie z tyłu, siedzi na SOR, chodził w dowolnym momencie, opóźniony ból szyi, bez tkliwości w linii środkowej",
+"o": [
+[
+"Nie",
+0
+],
+[
+"Tak",
+1
+]
+]
+},
+{
+"t": "Nie może czynnie obrócić szyi o 45° w lewo i w prawo",
+"o": [
+[
+"Nie",
+0
+],
+[
+"Tak",
+1
+]
+]
+}
+],
+"res": [
+[
+0,
+0,
+"Obrazowanie niepotrzebne",
+"Zdjąć kołnierz."
+],
+[
+1,
+5,
+"Zobrazować kręgosłup szyjny",
+"Utrzymać unieruchomienie i zlecić TK."
+]
+],
+"note": "Tylko GCS 15 i stabilny. Nie sprawdzać rotacji przy jakimkolwiek czynniku dużego ryzyka lub braku czynnika małego ryzyka: najpierw obrazowanie. Nie przy znanej chorobie kręgosłupa, po operacji szyi, w ostrym porażeniu, ciąży ani w wieku < 16.",
+"ref": "Stiell 2001"
+},
+{
+"id": "s16",
+"n": "Kryteria NEXUS",
+"cat": "trauma",
+"use": "Obrazowanie szyi w tępym urazie",
+"items": [
+{
+"t": "Tkliwość szyi w linii środkowej",
+"o": [
+[
+"Nie",
+0
+],
+[
+"Tak",
+1
+]
+]
+},
+{
+"t": "Ogniskowy deficyt neurologiczny",
+"o": [
+[
+"Nie",
+0
+],
+[
+"Tak",
+1
+]
+]
+},
+{
+"t": "Obniżony poziom czujności",
+"o": [
+[
+"Nie",
+0
+],
+[
+"Tak",
+1
+]
+]
+},
+{
+"t": "Zatrucie lub upojenie",
+"o": [
+[
+"Nie",
+0
+],
+[
+"Tak",
+1
+]
+]
+},
+{
+"t": "Bolesny uraz odwracający uwagę",
+"o": [
+[
+"Nie",
+0
+],
+[
+"Tak",
+1
+]
+]
+}
+],
+"res": [
+[
+0,
+0,
+"Obrazowanie niepotrzebne",
+"Uraz kręgosłupa szyjnego można wykluczyć klinicznie."
+],
+[
+1,
+5,
+"Zobrazować kręgosłup szyjny",
+"Utrzymać unieruchomienie i zlecić TK."
+]
+],
+"note": "Mniej wiarygodne powyżej 65 lat: niski próg do TK.",
+"ref": "Hoffman 2000"
+},
+{
+"id": "s17",
+"n": "Reguły ottawskie: staw skokowy i stopa",
+"cat": "trauma",
+"use": "Skręcenie stawu skokowego lub stopy: kto wymaga RTG",
+"items": [
+{
+"t": "Tkliwość kostna tylnej krawędzi lub szczytu kostki bocznej (dystalne 6 cm)",
+"o": [
+[
+"Nie",
+0
+],
+[
+"Tak",
+1
+]
+]
+},
+{
+"t": "Tkliwość kostna tylnej krawędzi lub szczytu kostki przyśrodkowej (dystalne 6 cm)",
+"o": [
+[
+"Nie",
+0
+],
+[
+"Tak",
+1
+]
+]
+},
+{
+"t": "Tkliwość kostna podstawy piątej kości śródstopia",
+"o": [
+[
+"Nie",
+0
+],
+[
+"Tak",
+1
+]
+]
+},
+{
+"t": "Tkliwość kostna kości łódkowatej",
+"o": [
+[
+"Nie",
+0
+],
+[
+"Tak",
+1
+]
+]
+},
+{
+"t": "Nie może zrobić 4 kroków ani zaraz po urazie, ani na SOR",
+"o": [
+[
+"Nie",
+0
+],
+[
+"Tak",
+1
+]
+]
+}
+],
+"res": [
+[
+0,
+0,
+"RTG niepotrzebne",
+"Leczyć jak skręcenie: ucisk, wczesne obciążanie, analgezja. Kontrola, jeśli nie chodzi po 5-7 dniach."
+],
+[
+1,
+5,
+"RTG wskazane",
+"Tkliwość kostek → RTG stawu skokowego. Tkliwość śródstopia → RTG stopy. Nie obciąża kończyny → RTG bolesnej okolicy."
+]
+],
+"note": "Wymaga bólu w okolicy kostek lub śródstopia. Niewiarygodne przy upojeniu, neuropatii, innym urazie odwracającym uwagę lub dużym obrzęku.",
+"ref": "Stiell 1992, 1994"
+},
+{
+"id": "s18",
+"n": "Reguła ottawska: kolano",
+"cat": "trauma",
+"use": "Uraz kolana: kto wymaga RTG",
+"items": [
+{
+"t": "Wiek ≥ 55 lat",
+"o": [
+[
+"Nie",
+0
+],
+[
+"Tak",
+1
+]
+]
+},
+{
+"t": "Izolowana tkliwość rzepki",
+"o": [
+[
+"Nie",
+0
+],
+[
+"Tak",
+1
+]
+]
+},
+{
+"t": "Tkliwość głowy strzałki",
+"o": [
+[
+"Nie",
+0
+],
+[
+"Tak",
+1
+]
+]
+},
+{
+"t": "Nie zgina do 90°",
+"o": [
+[
+"Nie",
+0
+],
+[
+"Tak",
+1
+]
+]
+},
+{
+"t": "Nie może zrobić 4 kroków ani zaraz po urazie, ani na SOR",
+"o": [
+[
+"Nie",
+0
+],
+[
+"Tak",
+1
+]
+]
+}
+],
+"res": [
+[
+0,
+0,
+"RTG niepotrzebne",
+"Uraz tkanek miękkich: analgezja i kontrola po 5-7 dniach. Zbadać więzadła i aparat wyprostny."
+],
+[
+1,
+5,
+"RTG wskazane",
+"Zlecić RTG kolana."
+]
+],
+"note": "Dla świeżych urazów < 7 dni. Prawidłowe RTG nie wyklucza zwichnięcia kolana z uszkodzeniem naczyń: sprawdzić tętno.",
+"ref": "Stiell 1995"
+},
+{
+"id": "s19",
+"n": "Skala Alvarado",
+"cat": "cirugia",
+"use": "Podejrzenie zapalenia wyrostka",
+"items": [
+{
+"t": "Ból przemieścił się do prawego dołu biodrowego",
+"o": [
+[
+"Nie",
+0
+],
+[
+"Tak",
+1
+]
+]
+},
+{
+"t": "Brak apetytu (lub ketony w moczu)",
+"o": [
+[
+"Nie",
+0
+],
+[
+"Tak",
+1
+]
+]
+},
+{
+"t": "Nudności lub wymioty",
+"o": [
+[
+"Nie",
+0
+],
+[
+"Tak",
+1
+]
+]
+},
+{
+"t": "Tkliwość w prawym dole biodrowym",
+"o": [
+[
+"Nie",
+0
+],
+[
+"Tak",
+2
+]
+]
+},
+{
+"t": "Objaw Blumberga",
+"o": [
+[
+"Nie",
+0
+],
+[
+"Tak",
+1
+]
+]
+},
+{
+"t": "Temperatura ≥ 37,3 °C",
+"o": [
+[
+"Nie",
+0
+],
+[
+"Tak",
+1
+]
+]
+},
+{
+"t": "Leukocyty > 10 000/mm³",
+"o": [
+[
+"Nie",
+0
+],
+[
+"Tak",
+2
+]
+]
+},
+{
+"t": "Neutrofile > 75% (przesunięcie w lewo)",
+"o": [
+[
+"Nie",
+0
+],
+[
+"Tak",
+1
+]
+]
+}
+],
+"res": [
+[
+0,
+4,
+"Małe prawdopodobieństwo",
+"Szukać innego rozpoznania. Wypis tylko z ponowną oceną po 12-24 h."
+],
+[
+5,
+6,
+"Pośrednie",
+"USG lub TK i obserwacja."
+],
+[
+7,
+10,
+"Duże prawdopodobieństwo",
+"Konsultacja chirurgiczna, na czczo, analgezja, antybiotyki. Obrazowanie u większości dorosłych."
+]
+],
+"note": "Zawyża u kobiet: zawsze test ciążowy i myśleć o przyczynach ginekologicznych. Mniej wiarygodna u osób starszych: niski próg do TK.",
+"ref": "Alvarado 1986; WSES 2020"
+},
+{
+"id": "s20",
+"n": "BISAP",
+"cat": "gastro",
+"use": "Ostre zapalenie trzustki: wczesna ocena ciężkości",
+"items": [
+{
+"t": "BUN > 25 mg/dl (mocznik > 8,9 mmol/l)",
+"o": [
+[
+"Nie",
+0
+],
+[
+"Tak",
+1
+]
+]
+},
+{
+"t": "Zaburzenia świadomości (GCS < 15)",
+"o": [
+[
+"Nie",
+0
+],
+[
+"Tak",
+1
+]
+]
+},
+{
+"t": "SIRS: 2 lub więcej kryteriów",
+"o": [
+[
+"Nie",
+0
+],
+[
+"Tak",
+1
+]
+]
+},
+{
+"t": "Wiek > 60 lat",
+"o": [
+[
+"Nie",
+0
+],
+[
+"Tak",
+1
+]
+]
+},
+{
+"t": "Wysięk opłucnowy w obrazowaniu",
+"o": [
+[
+"Nie",
+0
+],
+[
+"Tak",
+1
+]
+]
+}
+],
+"res": [
+[
+0,
+2,
+"Mniejsze ryzyko",
+"Oddział: umiarkowana podaż płynów, analgezja, wczesne żywienie doustne. Powtórzyć po 24-48 h."
+],
+[
+3,
+5,
+"Duże ryzyko",
+"Większe ryzyko niewydolności narządów i zgonu: łóżko monitorowane i ocena do OIT."
+]
+],
+"note": "Na podstawie danych z pierwszych 24 h. SIRS: temperatura < 36 lub > 38 °C, tętno > 90, częstość oddechów > 20 lub PaCO2 < 32 mmHg, leukocyty < 4 000 lub > 12 000 lub > 10% form pałeczkowatych.",
+"ref": "Wu 2008"
+},
+{
+"id": "s21",
+"n": "CIWA-Ar",
+"cat": "toxi",
+"use": "Nasilenie alkoholowego zespołu abstynencyjnego",
+"items": [
+{
+"t": "Nudności i wymioty",
+"o": [
+[
+"Brak",
+0
+],
+[
+"Łagodne nudności, bez wymiotów",
+1
+],
+[
+"Między łagodnymi a okresowymi nudnościami: 2",
+2
+],
+[
+"Między łagodnymi a okresowymi nudnościami: 3",
+3
+],
+[
+"Okresowe nudności z odruchami wymiotnymi",
+4
+],
+[
+"Między okresowymi a stałymi: 5",
+5
+],
+[
+"Między okresowymi a stałymi: 6",
+6
+],
+[
+"Stałe nudności, częste wymioty",
+7
+]
+]
+},
+{
+"t": "Drżenie, ręce wyciągnięte",
+"o": [
+[
+"Brak",
+0
+],
+[
+"Niewidoczne, wyczuwalne opuszkami palców",
+1
+],
+[
+"Między wyczuwalnym a umiarkowanym: 2",
+2
+],
+[
+"Między wyczuwalnym a umiarkowanym: 3",
+3
+],
+[
+"Umiarkowane przy wyciągniętych rękach",
+4
+],
+[
+"Między umiarkowanym a ciężkim: 5",
+5
+],
+[
+"Między umiarkowanym a ciężkim: 6",
+6
+],
+[
+"Ciężkie, nawet bez wyciągania rąk",
+7
+]
+]
+},
+{
+"t": "Poty",
+"o": [
+[
+"Niewidoczne",
+0
+],
+[
+"Ledwo zauważalne, wilgotne dłonie",
+1
+],
+[
+"Między wilgotnymi dłońmi a kroplami potu: 2",
+2
+],
+[
+"Między wilgotnymi dłońmi a kroplami potu: 3",
+3
+],
+[
+"Krople potu na czole",
+4
+],
+[
+"Między kroplami a zlewnymi potami: 5",
+5
+],
+[
+"Między kroplami a zlewnymi potami: 6",
+6
+],
+[
+"Zlewne poty",
+7
+]
+]
+},
+{
+"t": "Lęk",
+"o": [
+[
+"Brak, spokojny",
+0
+],
+[
+"Lekko zalękniony",
+1
+],
+[
+"Między łagodnym a umiarkowanym: 2",
+2
+],
+[
+"Między łagodnym a umiarkowanym: 3",
+3
+],
+[
+"Umiarkowanie zalękniony lub nieufny",
+4
+],
+[
+"Między umiarkowanym a paniką: 5",
+5
+],
+[
+"Między umiarkowanym a paniką: 6",
+6
+],
+[
+"Ostra panika",
+7
+]
+]
+},
+{
+"t": "Pobudzenie",
+"o": [
+[
+"Normalna aktywność",
+0
+],
+[
+"Nieco większa niż normalna",
+1
+],
+[
+"Między niewielkim a umiarkowanym: 2",
+2
+],
+[
+"Między niewielkim a umiarkowanym: 3",
+3
+],
+[
+"Umiarkowanie niespokojny, wierci się",
+4
+],
+[
+"Między umiarkowanym a ciężkim: 5",
+5
+],
+[
+"Między umiarkowanym a ciężkim: 6",
+6
+],
+[
+"Stale chodzi lub się rzuca",
+7
+]
+]
+},
+{
+"t": "Zaburzenia dotykowe (świąd, mrowienie, pieczenie)",
+"o": [
+[
+"Brak",
+0
+],
+[
+"Bardzo łagodne",
+1
+],
+[
+"Łagodne",
+2
+],
+[
+"Umiarkowane",
+3
+],
+[
+"Umiarkowanie ciężkie omamy",
+4
+],
+[
+"Ciężkie omamy",
+5
+],
+[
+"Skrajnie ciężkie omamy",
+6
+],
+[
+"Ciągłe omamy",
+7
+]
+]
+},
+{
+"t": "Zaburzenia słuchowe",
+"o": [
+[
+"Brak",
+0
+],
+[
+"Bardzo łagodne",
+1
+],
+[
+"Łagodne",
+2
+],
+[
+"Umiarkowane",
+3
+],
+[
+"Umiarkowanie ciężkie omamy",
+4
+],
+[
+"Ciężkie omamy",
+5
+],
+[
+"Skrajnie ciężkie omamy",
+6
+],
+[
+"Ciągłe omamy",
+7
+]
+]
+},
+{
+"t": "Zaburzenia wzrokowe",
+"o": [
+[
+"Brak",
+0
+],
+[
+"Bardzo łagodne",
+1
+],
+[
+"Łagodne",
+2
+],
+[
+"Umiarkowane",
+3
+],
+[
+"Umiarkowanie ciężkie omamy",
+4
+],
+[
+"Ciężkie omamy",
+5
+],
+[
+"Skrajnie ciężkie omamy",
+6
+],
+[
+"Ciągłe omamy",
+7
+]
+]
+},
+{
+"t": "Ból lub uczucie pełności w głowie",
+"o": [
+[
+"Brak",
+0
+],
+[
+"Bardzo łagodne",
+1
+],
+[
+"Łagodne",
+2
+],
+[
+"Umiarkowane",
+3
+],
+[
+"Umiarkowanie ciężkie",
+4
+],
+[
+"Ciężkie",
+5
+],
+[
+"Bardzo ciężkie",
+6
+],
+[
+"Skrajnie ciężkie",
+7
+]
+]
+},
+{
+"t": "Orientacja",
+"o": [
+[
+"Zorientowany, potrafi dodawać seriami",
+0
+],
+[
+"Nie potrafi dodawać seriami lub niepewny daty",
+1
+],
+[
+"Myli datę o nie więcej niż 2 dni",
+2
+],
+[
+"Myli datę o więcej niż 2 dni",
+3
+],
+[
+"Zdezorientowany co do miejsca lub osoby",
+4
+]
+]
+}
+],
+"res": [
+[
+0,
+9,
+"Łagodne",
+"Tiamina, nawodnienie, ponowna ocena co 4-6 h. Wiele protokołów podaje benzodiazepinę już od 8 pkt."
+],
+[
+10,
+18,
+"Umiarkowane",
+"Benzodiazepina według objawów: diazepam 10 mg p.o. lub lorazepam 2 mg przy chorobie wątroby albo w starszym wieku. Ponowna ocena po 1 h."
+],
+[
+19,
+67,
+"Ciężkie",
+"Benzodiazepina w dawkach nasycających, łóżko monitorowane. Ocena do OIT przy majaczeniu, drgawkach lub braku odpowiedzi."
+]
+],
+"note": "Wymaga pacjenta zdolnego do rozmowy. Nie rozpoznaje zespołu abstynencyjnego: najpierw wykluczyć zakażenie, uraz głowy i hipoglikemię. Drgawki lub majaczenie drżenne w wywiadzie: leczyć nawet przy niskim wyniku.",
+"ref": "Sullivan 1989; ASAM 2020"
+},
+{
+"id": "s22",
+"n": "ABCD2",
+"cat": "neuro",
+"use": "Wczesne ryzyko udaru po TIA",
+"items": [
+{
+"t": "Wiek ≥ 60 lat",
+"o": [
+[
+"Nie",
+0
+],
+[
+"Tak",
+1
+]
+]
+},
+{
+"t": "Ciśnienie ≥ 140/90 mmHg przy przyjęciu",
+"o": [
+[
+"Nie",
+0
+],
+[
+"Tak",
+1
+]
+]
+},
+{
+"t": "Objawy kliniczne",
+"o": [
+[
+"Inne",
+0
+],
+[
+"Zaburzenia mowy bez niedowładu",
+1
+],
+[
+"Jednostronny niedowład",
+2
+]
+]
+},
+{
+"t": "Czas trwania",
+"o": [
+[
+"< 10 min",
+0
+],
+[
+"10-59 min",
+1
+],
+[
+"≥ 60 min",
+2
+]
+]
+},
+{
+"t": "Cukrzyca",
+"o": [
+[
+"Nie",
+0
+],
+[
+"Tak",
+1
+]
+]
+}
+],
+"res": [
+[
+0,
+3,
+"Niższy wynik",
+"Nadal wymaga obrazowania mózgu i naczyń oraz oceny specjalisty w ciągu 24 h, jeśli TIA jest świeży. Aspiryna."
+],
+[
+4,
+5,
+"Umiarkowane ryzyko",
+"Obrazowanie mózgu i badanie naczyń dzisiaj. Podwójne leczenie przeciwpłytkowe przez 21 dni, jeśli włączone w ciągu 24 h i bez ryzyka krwawienia."
+],
+[
+6,
+7,
+"Duże ryzyko",
+"Przyjąć lub obserwować. To samo obrazowanie i podwójne leczenie przeciwpłytkowe."
+]
+],
+"note": "Udar w ciągu 2 dni: 1,0%, 4,1% i 8,1%. Nie wypisywać na podstawie samej skali: nie uwzględnia zwężenia tętnicy szyjnej ani migotania przedsionków. Przy migotaniu przedsionków zamiast tego leczenie przeciwkrzepliwe.",
+"ref": "Johnston 2007; AHA/ASA 2021; NICE NG128"
+},
+{
+"id": "s23",
+"n": "Skala Hunta i Hessa",
+"cat": "neuro",
+"use": "Ciężkość kliniczna krwotoku podpajęczynówkowego",
+"items": [
+{
+"t": "Najgorszy stan kliniczny",
+"o": [
+[
+"Bez objawów lub łagodny ból głowy i niewielka sztywność karku",
+1
+],
+[
+"Ból głowy umiarkowany do silnego, sztywność karku, bez deficytu poza porażeniem nerwu czaszkowego",
+2
+],
+[
+"Senny, splątany lub łagodny deficyt ogniskowy",
+3
+],
+[
+"Stupor, niedowład połowiczy umiarkowany do ciężkiego",
+4
+],
+[
+"Głęboka śpiączka, odmóżdżeniowe ułożenie ciała",
+5
+]
+]
+}
+],
+"res": [
+[
+1,
+2,
+"Dobry stopień",
+"Kontrola ciśnienia i bólu, nimodypina, pilnie neurochirurg i wczesne zaopatrzenie tętniaka."
+],
+[
+3,
+3,
+"Pośredni stopień",
+"OIT. Przy pogorszeniu powtórzyć TK: szukać wodogłowia i ponownego krwawienia."
+],
+[
+4,
+5,
+"Zły stopień",
+"Zabezpieczyć drogi oddechowe, OIT, pilny drenaż komorowy przy wodogłowiu. Nie odstępować od leczenia na podstawie samego stopnia."
+]
+],
+"note": "Oceniać po wstępnej resuscytacji.",
+"ref": "Hunt and Hess 1968; AHA/ASA 2023"
+},
+{
+"id": "s24",
+"n": "Kanadyjska skala ryzyka omdleń",
+"cat": "cardio",
+"use": "Ryzyko 30-dniowe po omdleniu",
+"items": [
+{
+"t": "Predyspozycja do omdlenia wazowagalnego (ciepłe miejsce, długie stanie, strach, ból lub emocje)",
+"o": [
+[
+"Nie",
+0
+],
+[
+"Tak",
+-1
+]
+]
+},
+{
+"t": "Choroba serca w wywiadzie",
+"o": [
+[
+"Nie",
+0
+],
+[
+"Tak",
+1
+]
+]
+},
+{
+"t": "Jakiekolwiek ciśnienie skurczowe < 90 lub > 180 mmHg",
+"o": [
+[
+"Nie",
+0
+],
+[
+"Tak",
+2
+]
+]
+},
+{
+"t": "Troponina powyżej 99. percentyla",
+"o": [
+[
+"Nie",
+0
+],
+[
+"Tak",
+2
+]
+]
+},
+{
+"t": "Nieprawidłowa oś QRS (< -30° lub > 100°)",
+"o": [
+[
+"Nie",
+0
+],
+[
+"Tak",
+1
+]
+]
+},
+{
+"t": "QRS > 130 ms",
+"o": [
+[
+"Nie",
+0
+],
+[
+"Tak",
+1
+]
+]
+},
+{
+"t": "Skorygowany QT > 480 ms",
+"o": [
+[
+"Nie",
+0
+],
+[
+"Tak",
+2
+]
+]
+},
+{
+"t": "Rozpoznanie na koniec pobytu na SOR",
+"o": [
+[
+"Ani wazowagalne, ani kardiogenne",
+0
+],
+[
+"Omdlenie wazowagalne",
+-2
+],
+[
+"Omdlenie kardiogenne",
+2
+]
+]
+}
+],
+"res": [
+[
+-3,
+-2,
+"Bardzo małe ryzyko",
+"Wypis z zaleceniami."
+],
+[
+-1,
+0,
+"Małe ryzyko",
+"Wypis z rutynową kontrolą."
+],
+[
+1,
+3,
+"Średnie ryzyko",
+"Obserwacja lub szybkie monitorowanie ambulatoryjne, wspólna decyzja."
+],
+[
+4,
+5,
+"Duże ryzyko",
+"Przyjąć z monitorowaniem EKG i konsultacją kardiologa."
+],
+[
+6,
+11,
+"Bardzo duże ryzyko",
+"Przyjąć z ciągłym monitorowaniem. Pilnie kardiolog."
+]
+],
+"note": "Stosować tylko, gdy na SOR nie znaleziono poważnej przyczyny. Troponina tylko przy wskazaniach klinicznych: jeśli niezlecona, 0 pkt. Choroba serca: wieńcowa, zastawkowa, kardiomiopatia, niewydolność serca lub arytmia.",
+"ref": "Thiruganasambandamoorthy 2016, 2020"
+},
+{
+"id": "s25",
+"n": "Uproszczona skala PESI",
+"cat": "pneumo",
+"use": "Potwierdzona ZP: wczesna śmiertelność i leczenie ambulatoryjne",
+"items": [
+{
+"t": "Wiek > 80 lat",
+"o": [
+[
+"Nie",
+0
+],
+[
+"Tak",
+1
+]
+]
+},
+{
+"t": "Nowotwór",
+"o": [
+[
+"Nie",
+0
+],
+[
+"Tak",
+1
+]
+]
+},
+{
+"t": "Przewlekła niewydolność serca lub przewlekła choroba płuc",
+"o": [
+[
+"Nie",
+0
+],
+[
+"Tak",
+1
+]
+]
+},
+{
+"t": "Częstość rytmu ≥ 110/min",
+"o": [
+[
+"Nie",
+0
+],
+[
+"Tak",
+1
+]
+]
+},
+{
+"t": "Ciśnienie skurczowe < 100 mmHg",
+"o": [
+[
+"Nie",
+0
+],
+[
+"Tak",
+1
+]
+]
+},
+{
+"t": "SpO2 < 90%",
+"o": [
+[
+"Nie",
+0
+],
+[
+"Tak",
+1
+]
+]
+}
+],
+"res": [
+[
+0,
+0,
+"Małe ryzyko",
+"Śmiertelność 30-dniowa ok. 1%. Leczenie w domu, jeśli brak dysfunkcji prawej komory, brak ryzyka krwawienia i dobra opieka."
+],
+[
+1,
+6,
+"Nie małe ryzyko",
+"Śmiertelność 30-dniowa ok. 11%. Przyjąć. Troponina i obrazowanie prawej komory."
+]
+],
+"note": "Wstrząs lub utrzymująca się hipotensja to ZP wysokiego ryzyka niezależnie od wyniku: ocenić wskazania do reperfuzji.",
+"ref": "Jimenez 2010; ESC 2019"
+},
+{
+"id": "s26",
+"n": "Skala TIMI dla UA/NSTEMI",
+"cat": "cardio",
+"use": "Ryzyko w ostrym zespole wieńcowym bez uniesienia ST",
+"items": [
+{
+"t": "Wiek ≥ 65 lat",
+"o": [
+[
+"Nie",
+0
+],
+[
+"Tak",
+1
+]
+]
+},
+{
+"t": "≥ 3 czynniki ryzyka wieńcowego",
+"o": [
+[
+"Nie",
+0
+],
+[
+"Tak",
+1
+]
+]
+},
+{
+"t": "Znane zwężenie tętnicy wieńcowej ≥ 50%",
+"o": [
+[
+"Nie",
+0
+],
+[
+"Tak",
+1
+]
+]
+},
+{
+"t": "Aspiryna w ostatnich 7 dniach",
+"o": [
+[
+"Nie",
+0
+],
+[
+"Tak",
+1
+]
+]
+},
+{
+"t": "≥ 2 epizody dławicy w ostatnich 24 h",
+"o": [
+[
+"Nie",
+0
+],
+[
+"Tak",
+1
+]
+]
+},
+{
+"t": "Przemieszczenie ST ≥ 0,5 mm",
+"o": [
+[
+"Nie",
+0
+],
+[
+"Tak",
+1
+]
+]
+},
+{
+"t": "Podwyższone markery sercowe",
+"o": [
+[
+"Nie",
+0
+],
+[
+"Tak",
+1
+]
+]
+}
+],
+"res": [
+[
+0,
+2,
+"Małe ryzyko",
+"Seryjne EKG i troponina. Sama skala nie pozwala na wypis."
+],
+[
+3,
+4,
+"Pośrednie ryzyko",
+"Przyjąć, leczenie przeciwzakrzepowe, zwykle wczesna strategia inwazyjna."
+],
+[
+5,
+7,
+"Duże ryzyko",
+"Przyjąć na OIOK. Wczesna koronarografia, w ciągu 24 h."
+]
+],
+"note": "Zdarzenia w ciągu 14 dni: 0-1 pkt 4,7%, 2 pkt 8,3%, 3 pkt 13,2%, 4 pkt 19,9%, 5 pkt 26,2%, 6-7 pkt 40,9%. Niestabilność lub oporny ból: natychmiastowa koronarografia niezależnie od wyniku.",
+"ref": "Antman 2000"
+},
+{
+"id": "s27",
+"n": "Klasyfikacja Killipa",
+"cat": "cardio",
+"use": "Niewydolność serca w zawale",
+"items": [
+{
+"t": "Objawy kliniczne",
+"o": [
+[
+"I: bez objawów niewydolności serca",
+1
+],
+[
+"II: trzeszczenia w dolnej połowie płuc, trzeci ton serca lub poszerzone żyły szyjne",
+2
+],
+[
+"III: ostry obrzęk płuc",
+3
+],
+[
+"IV: wstrząs kardiogenny",
+4
+]
+]
+}
+],
+"res": [
+[
+1,
+1,
+"Klasa I",
+"Standardowe leczenie zawału i reperfuzja."
+],
+[
+2,
+2,
+"Klasa II",
+"Diuretyk pętlowy przy zastoju. Unikać wczesnego beta-blokera i.v."
+],
+[
+3,
+3,
+"Klasa III",
+"Wentylacja nieinwazyjna, azotany, jeśli pozwala ciśnienie, diuretyk. Koronarografia w trybie nagłym."
+],
+[
+4,
+4,
+"Klasa IV",
+"Rewaskularyzacja w trybie nagłym niezależnie od czasu od początku objawów. Noradrenalina, echo, OIT."
+]
+],
+"note": "Pierwotna śmiertelność z 1967 roku: 6%, 17%, 38% i 81%. Dziś jest znacznie mniejsza, ale kolejność nadal obowiązuje.",
+"ref": "Killip and Kimball 1967"
+},
+{
+"id": "s28",
+"n": "Skala Childa-Pugha",
+"cat": "gastro",
+"use": "Ciężkość marskości wątroby",
+"items": [
+{
+"t": "Bilirubina w mg/dl [mcmol/l]",
+"o": [
+[
+"< 2 [< 34]",
+1
+],
+[
+"2-3 [34-51]",
+2
+],
+[
+"> 3 [> 51]",
+3
+]
+]
+},
+{
+"t": "Albumina",
+"o": [
+[
+"> 3,5 g/dl",
+1
+],
+[
+"2,8-3,5 g/dl",
+2
+],
+[
+"< 2,8 g/dl",
+3
+]
+]
+},
+{
+"t": "INR",
+"o": [
+[
+"< 1.7",
+1
+],
+[
+"1.7-2.3",
+2
+],
+[
+"> 2.3",
+3
+]
+]
+},
+{
+"t": "Wodobrzusze",
+"o": [
+[
+"Brak",
+1
+],
+[
+"Łagodne lub opanowane lekami",
+2
+],
+[
+"Umiarkowane do ciężkiego lub oporne",
+3
+]
+]
+},
+{
+"t": "Encefalopatia",
+"o": [
+[
+"Brak",
+1
+],
+[
+"Stopień 1-2",
+2
+],
+[
+"Stopień 3-4",
+3
+]
+]
+}
+],
+"res": [
+[
+5,
+6,
+"Klasa A",
+"Wyrównana. Zwykła kontrola."
+],
+[
+7,
+9,
+"Klasa B",
+"Istotne upośledzenie. Dostosować leki metabolizowane w wątrobie."
+],
+[
+10,
+15,
+"Klasa C",
+"Niewyrównana. Unikać NLPZ i leków sedujących. Omówić z hepatologiem i ośrodkiem transplantacyjnym."
+]
+],
+"note": "W krwawieniu z żylaków klasa C (10-13) lub klasa B > 7 z czynnym krwawieniem w endoskopii: rozważyć wczesny TIPS w ciągu 72 h.",
+"ref": "Pugh 1973; Baveno VII 2022"
+},
+{
+"id": "s29",
+"n": "RASS",
+"cat": "shock",
+"use": "Sedacja i pobudzenie",
+"items": [
+{
+"t": "Obserwować, potem odezwać się, potem pobudzić",
+"o": [
+[
+"0: przytomny i spokojny",
+0
+],
+[
+"+4: agresywny, zagraża personelowi",
+4
+],
+[
+"+3: bardzo pobudzony, wyrywa dreny i cewniki",
+3
+],
+[
+"+2: pobudzony, walczy z respiratorem",
+2
+],
+[
+"+1: niespokojny, zalękniony",
+1
+],
+[
+"-1: senny, na głos kontakt wzrokowy > 10 s",
+-1
+],
+[
+"-2: płytka sedacja, na głos kontakt wzrokowy < 10 s",
+-2
+],
+[
+"-3: na głos porusza się lub otwiera oczy, bez kontaktu wzrokowego",
+-3
+],
+[
+"-4: brak reakcji na głos, porusza się na bodziec fizyczny",
+-4
+],
+[
+"-5: brak jakiejkolwiek reakcji",
+-5
+]
+]
+}
+],
+"res": [
+[
+-5,
+-3,
+"Głęboka sedacja",
+"Zmniejszyć sedację, chyba że głęboka jest zamierzona: blok nerwowo-mięśniowy, ciężki ARDS, stan padaczkowy, podwyższone ciśnienie śródczaszkowe."
+],
+[
+-2,
+0,
+"Typowy cel",
+"Płytka sedacja lub spokój. Utrzymać."
+],
+[
+1,
+1,
+"Niespokojny",
+"Szukać bólu, hipoksemii, pełnego pęcherza, majaczenia. Najpierw analgezja."
+],
+[
+2,
+4,
+"Pobudzony",
+"Chronić drogi oddechowe i personel. Skorygować hipoksemię, ból i asynchronię z respiratorem, potem dostosować sedację."
+]
+],
+"note": "Przy -4 lub -5 nie można ocenić majaczenia.",
+"ref": "Sessler 2002; PADIS 2018"
+},
+{
+"id": "s30",
+"n": "4AT",
+"cat": "psiq",
+"use": "Majaczenie w mniej niż 2 minuty",
+"items": [
+{
+"t": "Czujność",
+"o": [
+[
+"Prawidłowa lub senny < 10 s po obudzeniu, potem prawidłowa",
+0
+],
+[
+"Wyraźnie nieprawidłowa",
+4
+]
+]
+},
+{
+"t": "AMT4: wiek, data urodzenia, miejsce, bieżący rok",
+"o": [
+[
+"Bez błędów",
+0
+],
+[
+"1 błąd",
+1
+],
+[
+"2 lub więcej błędów albo niemożliwe do zbadania",
+2
+]
+]
+},
+{
+"t": "Uwaga: miesiące roku wspak",
+"o": [
+[
+"7 lub więcej miesięcy poprawnie",
+0
+],
+[
+"Zaczyna, ale < 7 miesięcy, lub odmawia",
+1
+],
+[
+"Niemożliwe do zbadania: w złym stanie, senny, nieuważny",
+2
+]
+]
+},
+{
+"t": "Ostra zmiana lub zmienny przebieg",
+"o": [
+[
+"Nie",
+0
+],
+[
+"Tak",
+4
+]
+]
+}
+],
+"res": [
+[
+0,
+0,
+"Majaczenie mało prawdopodobne",
+"Ciężkie zaburzenia poznawcze też mało prawdopodobne. Powtórzyć, jeśli wywiad jest niepełny lub stan pacjenta się zmienia."
+],
+[
+1,
+3,
+"Możliwe zaburzenia poznawcze",
+"Majaczenie mniej prawdopodobne, ale niewykluczone. Zapytać rodzinę o stan wyjściowy."
+],
+[
+4,
+12,
+"Możliwe majaczenie",
+"Szukać przyczyny od razu: zakażenie, leki, zatrzymanie moczu, ból, hipoksemia, glikemia, sód, uraz głowy."
+]
+],
+"note": "Ostra zmiana: dowody istotnej zmiany czujności, funkcji poznawczych lub psychicznych w ostatnich 2 tygodniach, nadal obecnej w ostatnich 24 h.",
+"ref": "Bellelli 2014; SIGN 157 2019"
+},
+{
+"id": "s31",
+"n": "Wskaźnik wstrząsowy",
+"cat": "shock",
+"use": "Ukryta hipowolemia w urazie: tętno podzielone przez ciśnienie skurczowe",
+"items": [
+{
+"t": "Tętno podzielone przez ciśnienie skurczowe",
+"o": [
+[
+"< 0.6",
+0
+],
+[
+"0,6 do < 1,0",
+1
+],
+[
+"1,0 do < 1,4",
+2
+],
+[
+"≥ 1.4",
+3
+]
+]
+}
+],
+"res": [
+[
+0,
+0,
+"Bez wstrząsu",
+"Oceniać dalej: trend znaczy więcej niż jeden pomiar."
+],
+[
+1,
+1,
+"Łagodny wstrząs lub norma",
+"Wartości do 0,7 są typowe w spoczynku. Powyżej 0,9 aktywnie szukać krwawienia."
+],
+[
+2,
+2,
+"Umiarkowany wstrząs",
+"Znaleźć i zatrzymać krwawienie. Preparaty krwi w gotowości, kwas traneksamowy, jeśli < 3 h od urazu."
+],
+[
+3,
+3,
+"Ciężki wstrząs",
+"Uruchomić protokół masywnego przetoczenia i natychmiast opanować krwotok."
+]
+],
+"note": "Punkty tylko wskazują przedział. Przykład: tętno 110 i ciśnienie skurczowe 100 = 1,1. Fałszywie niski przy beta-blokerach, stymulatorze, w starszym wieku lub u sportowców. W krwawieniu poporodowym już ≥ 0,9 to alarm.",
+"ref": "Mutschler 2013"
+},
+{
+"id": "s32",
+"n": "LRINEC",
+"cat": "infecto",
+"use": "Martwicze zapalenie powięzi: ryzyko laboratoryjne",
+"items": [
+{
+"t": "CRP ≥ 150 mg/l",
+"o": [
+[
+"Nie",
+0
+],
+[
+"Tak",
+4
+]
+]
+},
+{
+"t": "Leukocyty na mm³",
+"o": [
+[
+"< 15,000",
+0
+],
+[
+"15,000-25,000",
+1
+],
+[
+"> 25,000",
+2
+]
+]
+},
+{
+"t": "Hemoglobina w g/dl",
+"o": [
+[
+"> 13.5",
+0
+],
+[
+"11.0-13.5",
+1
+],
+[
+"< 11.0",
+2
+]
+]
+},
+{
+"t": "Sód < 135 mEq/l",
+"o": [
+[
+"Nie",
+0
+],
+[
+"Tak",
+2
+]
+]
+},
+{
+"t": "Kreatynina > 1,6 mg/dl [141 mcmol/l]",
+"o": [
+[
+"Nie",
+0
+],
+[
+"Tak",
+2
+]
+]
+},
+{
+"t": "Glukoza > 180 mg/dl [10 mmol/l]",
+"o": [
+[
+"Nie",
+0
+],
+[
+"Tak",
+1
+]
+]
+}
+],
+"res": [
+[
+0,
+5,
+"Niski wynik",
+"NIE wyklucza. Jeśli ból jest nieproporcjonalny, i tak wezwać chirurga."
+],
+[
+6,
+7,
+"Pośrednie",
+"Silne podejrzenie: konsultacja chirurgiczna od razu, antybiotyki o szerokim spektrum."
+],
+[
+8,
+13,
+"Wysokie",
+"Bardzo prawdopodobne: pilna eksploracja chirurgiczna, antybiotyki, w tym klindamycyna lub linezolid."
+]
+],
+"note": "Mała czułość. Rozpoznanie jest kliniczne i chirurgiczne: nigdy nie opóźniać eksploracji dla skali lub obrazowania.",
+"ref": "Wong 2004; WSES/SIS-E 2018"
+},
+{
+"id": "s33",
+"n": "LEMON",
+"cat": "shock",
+"use": "Przewidywanie trudnej intubacji",
+"items": [
+{
+"t": "Wygląd: uraz twarzy",
+"o": [
+[
+"Nie",
+0
+],
+[
+"Tak",
+1
+]
+]
+},
+{
+"t": "Wygląd: duże siekacze",
+"o": [
+[
+"Nie",
+0
+],
+[
+"Tak",
+1
+]
+]
+},
+{
+"t": "Wygląd: broda lub wąsy",
+"o": [
+[
+"Nie",
+0
+],
+[
+"Tak",
+1
+]
+]
+},
+{
+"t": "Wygląd: duży język",
+"o": [
+[
+"Nie",
+0
+],
+[
+"Tak",
+1
+]
+]
+},
+{
+"t": "Ocena: rozwarcie ust < 3 palce",
+"o": [
+[
+"Nie",
+0
+],
+[
+"Tak",
+1
+]
+]
+},
+{
+"t": "Ocena: bródka do kości gnykowej < 3 palce",
+"o": [
+[
+"Nie",
+0
+],
+[
+"Tak",
+1
+]
+]
+},
+{
+"t": "Ocena: kość gnykowa do wcięcia tarczowego < 2 palce",
+"o": [
+[
+"Nie",
+0
+],
+[
+"Tak",
+1
+]
+]
+},
+{
+"t": "Mallampati III lub IV",
+"o": [
+[
+"Nie",
+0
+],
+[
+"Tak",
+1
+]
+]
+},
+{
+"t": "Niedrożność: zapalenie nagłośni, ropień, guz, krwiak, stridor",
+"o": [
+[
+"Nie",
+0
+],
+[
+"Tak",
+1
+]
+]
+},
+{
+"t": "Ograniczona ruchomość szyi lub kołnierz",
+"o": [
+[
+"Nie",
+0
+],
+[
+"Tak",
+1
+]
+]
+}
+],
+"res": [
+[
+0,
+0,
+"Brak czynników",
+"Trudności nadal możliwe: zawsze mieć plan B i gotowe urządzenie nadgłośniowe."
+],
+[
+1,
+10,
+"Możliwe trudne drogi oddechowe",
+"Najbardziej doświadczony operator, od razu wideolaryngoskop i prowadnica bougie, optymalna preoksygenacja, otwarty zestaw do konikotomii. Rozważyć intubację u przytomnego."
+]
+],
+"note": "Więcej punktów to większa trudność, ale nie ma zwalidowanego progu. Sama niedrożność wystarcza, żeby wezwać pomoc.",
+"ref": "Reed 2005"
+},
+{
+"id": "s34",
+"n": "Skala Centora w modyfikacji McIsaaca",
+"cat": "infecto",
+"use": "Ból gardła: kogo badać w kierunku paciorkowca",
+"items": [
+{
+"t": "Temperatura > 38 °C",
+"o": [
+[
+"Nie",
+0
+],
+[
+"Tak",
+1
+]
+]
+},
+{
+"t": "Bez kaszlu",
+"o": [
+[
+"Nie",
+0
+],
+[
+"Tak",
+1
+]
+]
+},
+{
+"t": "Tkliwe węzły chłonne szyjne przednie",
+"o": [
+[
+"Nie",
+0
+],
+[
+"Tak",
+1
+]
+]
+},
+{
+"t": "Obrzęk lub nalot na migdałkach",
+"o": [
+[
+"Nie",
+0
+],
+[
+"Tak",
+1
+]
+]
+},
+{
+"t": "Wiek",
+"o": [
+[
+"15-44 lata",
+0
+],
+[
+"≥ 45 lat",
+-1
+]
+]
+}
+],
+"res": [
+[
+-1,
+1,
+"Małe prawdopodobieństwo",
+"Bez testu, bez antybiotyku. Leczenie objawowe."
+],
+[
+2,
+3,
+"Pośrednie",
+"Szybki test lub posiew. Antybiotyk tylko przy wyniku dodatnim."
+],
+[
+4,
+4,
+"Duże prawdopodobieństwo",
+"Zbadać i leczyć przy wyniku dodatnim. Jeśli brak testu, rozważyć antybiotyk."
+]
+],
+"note": "Najpierw wykluczyć groźny ból gardła: ślinotok, szczękościsk, stridor, stłumiony głos, obrzęk szyi. Jeśli leczyć: penicylina V 500 mg p.o. co 12 h przez 10 dni.",
+"ref": "McIsaac 1998; IDSA 2012"
+},
+{
+"id": "s35",
+"n": "Skala FOUR",
+"cat": "neuro",
+"use": "Śpiączka, miarodajna u zaintubowanego",
+"items": [
+{
+"t": "Reakcja oczna",
+"o": [
+[
+"Oczy otwarte lub otwierane, wodzi wzrokiem lub mruga na polecenie",
+4
+],
+[
+"Otwarte, ale nie wodzi wzrokiem",
+3
+],
+[
+"Zamknięte, otwiera na głośny głos",
+2
+],
+[
+"Zamknięte, otwiera na ból",
+1
+],
+[
+"Zamknięte mimo bólu",
+0
+]
+]
+},
+{
+"t": "Reakcja ruchowa",
+"o": [
+[
+"Kciuk w górę, pięść lub znak V",
+4
+],
+[
+"Lokalizuje ból",
+3
+],
+[
+"Zgięcie na ból",
+2
+],
+[
+"Wyprost na ból",
+1
+],
+[
+"Brak reakcji lub uogólniony stan miokloniczny",
+0
+]
+]
+},
+{
+"t": "Odruchy pniowe",
+"o": [
+[
+"Obecne odruchy źreniczne i rogówkowe",
+4
+],
+[
+"Jedna źrenica szeroka i sztywna",
+3
+],
+[
+"Brak odruchów źrenicznych lub rogówkowych",
+2
+],
+[
+"Brak odruchów źrenicznych i rogówkowych",
+1
+],
+[
+"Brak odruchów źrenicznych, rogówkowych i kaszlowego",
+0
+]
+]
+},
+{
+"t": "Oddychanie",
+"o": [
+[
+"Niezaintubowany, oddech regularny",
+4
+],
+[
+"Niezaintubowany, oddech Cheyne’a-Stokesa",
+3
+],
+[
+"Niezaintubowany, oddech nieregularny",
+2
+],
+[
+"Oddycha częściej niż respirator",
+1
+],
+[
+"Oddycha z częstością respiratora lub bezdech",
+0
+]
+]
+}
+],
+"res": [
+[
+0,
+0,
+"Brak reakcji",
+"Wykluczyć sedację, hipotermię, zatrucie i blok nerwowo-mięśniowy. Potem rozważyć formalną ocenę śmierci mózgu."
+],
+[
+1,
+8,
+"Ciężkie zaburzenia świadomości",
+"Zabezpieczyć drogi oddechowe, pilne TK, przy objawach wgłobienia leczyć podwyższone ciśnienie śródczaszkowe."
+],
+[
+9,
+15,
+"Zaburzenia świadomości",
+"Znaleźć przyczynę. Powtarzać co godzinę: spadek to alarm."
+],
+[
+16,
+16,
+"Norma",
+"Bez zaburzeń w tej skali."
+]
+],
+"note": "Przedziały są opisowe: nie ma uniwersalnego progu. Im niższa suma, tym większa śmiertelność.",
+"ref": "Wijdicks 2005"
+},
+{
+"id": "s36",
+"n": "Zrewidowana skala urazu (triage)",
+"cat": "trauma",
+"use": "Triage urazowy przy pierwszym kontakcie",
+"items": [
+{
+"t": "Skala Glasgow (GCS)",
+"o": [
+[
+"13-15",
+4
+],
+[
+"9-12",
+3
+],
+[
+"6-8",
+2
+],
+[
+"4-5",
+1
+],
+[
+"3",
+0
+]
+]
+},
+{
+"t": "Ciśnienie skurczowe w mmHg",
+"o": [
+[
+"> 89",
+4
+],
+[
+"76-89",
+3
+],
+[
+"50-75",
+2
+],
+[
+"1-49",
+1
+],
+[
+"0",
+0
+]
+]
+},
+{
+"t": "Częstość oddechów na min",
+"o": [
+[
+"10-29",
+4
+],
+[
+"> 29",
+3
+],
+[
+"6-9",
+2
+],
+[
+"1-5",
+1
+],
+[
+"0",
+0
+]
+]
+}
+],
+"res": [
+[
+0,
+0,
+"Brak oznak życia",
+"Postępować jak w urazowym zatrzymaniu krążenia: najpierw odwracalne przyczyny, chyba że działanie jest daremne."
+],
+[
+1,
+10,
+"Krytyczny",
+"Natychmiastowa resuscytacja i zespół urazowy. Przekazać do centrum urazowego."
+],
+[
+11,
+11,
+"Pilny",
+"Centrum urazowe lub ocena zespołu urazowego."
+],
+[
+12,
+12,
+"Prawidłowe parametry fizjologiczne",
+"Nie wyklucza ciężkich obrażeń: uwzględnić mechanizm, anatomię i wiek."
+]
+],
+"note": "Nieważona wersja do triage’u (0-12), nie ważona, używana do prognozowania przeżycia.",
+"ref": "Champion 1989"
+},
+{
+"id": "s37",
+"n": "Skala tokijska: ostre zapalenie pęcherzyka żółciowego",
+"cat": "cirugia",
+"use": "Stopień ciężkości po rozpoznaniu zapalenia pęcherzyka",
+"items": [
+{
+"t": "Hipotensja wymagająca dopaminy ≥ 5 mcg/kg/min lub noradrenaliny w dowolnej dawce (stopień III)",
+"o": [
+[
+"Nie",
+0
+],
+[
+"Tak",
+10
+]
+]
+},
+{
+"t": "Obniżony poziom świadomości (stopień III)",
+"o": [
+[
+"Nie",
+0
+],
+[
+"Tak",
+10
+]
+]
+},
+{
+"t": "PaO2/FiO2 < 300 (stopień III)",
+"o": [
+[
+"Nie",
+0
+],
+[
+"Tak",
+10
+]
+]
+},
+{
+"t": "Skąpomocz lub kreatynina > 2,0 mg/dl [177 mcmol/l] (stopień III)",
+"o": [
+[
+"Nie",
+0
+],
+[
+"Tak",
+10
+]
+]
+},
+{
+"t": "INR > 1,5 (stopień III)",
+"o": [
+[
+"Nie",
+0
+],
+[
+"Tak",
+10
+]
+]
+},
+{
+"t": "Płytki < 100 000/mm³ (stopień III)",
+"o": [
+[
+"Nie",
+0
+],
+[
+"Tak",
+10
+]
+]
+},
+{
+"t": "Leukocyty > 18 000/mm³ (stopień II)",
+"o": [
+[
+"Nie",
+0
+],
+[
+"Tak",
+1
+]
+]
+},
+{
+"t": "Wyczuwalny tkliwy opór w prawym podżebrzu (stopień II)",
+"o": [
+[
+"Nie",
+0
+],
+[
+"Tak",
+1
+]
+]
+},
+{
+"t": "Objawy od > 72 h (stopień II)",
+"o": [
+[
+"Nie",
+0
+],
+[
+"Tak",
+1
+]
+]
+},
+{
+"t": "Nasilone zapalenie miejscowe: zgorzel, ropień, żółciowe zapalenie otrzewnej, zapalenie zgorzelinowe z gazem (stopień II)",
+"o": [
+[
+"Nie",
+0
+],
+[
+"Tak",
+1
+]
+]
+}
+],
+"res": [
+[
+0,
+0,
+"Stopień I: łagodne",
+"Antybiotyki i wczesna cholecystektomia laparoskopowa."
+],
+[
+1,
+9,
+"Stopień II: umiarkowane",
+"Antybiotyki i wczesna cholecystektomia w doświadczonym ośrodku. Drenaż, jeśli operacja niemożliwa."
+],
+[
+10,
+64,
+"Stopień III: ciężkie",
+"Wspomaganie narządów, OIT, antybiotyki o szerokim spektrum. Pilny drenaż lub operacja zależnie od stanu ogólnego."
+]
+],
+"note": "Punkty to tylko kod: jakakolwiek dysfunkcja narządu = stopień III, jakiekolwiek kryterium miejscowe bez dysfunkcji narządu = stopień II.",
+"ref": "Tokyo Guidelines 2018"
+},
+{
+"id": "s38",
+"n": "MASCC",
+"cat": "infecto",
+"use": "Gorączka neutropeniczna: małe czy duże ryzyko",
+"items": [
+{
+"t": "Nasilenie objawów",
+"o": [
+[
+"Ciężkie objawy lub stan agonalny",
+0
+],
+[
+"Umiarkowane objawy",
+3
+],
+[
+"Brak lub łagodne objawy",
+5
+]
+]
+},
+{
+"t": "Ciśnienie skurczowe powyżej 90 mmHg",
+"o": [
+[
+"Nie",
+0
+],
+[
+"Tak",
+5
+]
+]
+},
+{
+"t": "Bez POChP",
+"o": [
+[
+"Nie",
+0
+],
+[
+"Tak",
+4
+]
+]
+},
+{
+"t": "Guz lity lub nowotwór krwi bez przebytego zakażenia grzybiczego",
+"o": [
+[
+"Nie",
+0
+],
+[
+"Tak",
+4
+]
+]
+},
+{
+"t": "Bez odwodnienia wymagającego płynów i.v.",
+"o": [
+[
+"Nie",
+0
+],
+[
+"Tak",
+3
+]
+]
+},
+{
+"t": "Leczenie ambulatoryjne w chwili wystąpienia gorączki",
+"o": [
+[
+"Nie",
+0
+],
+[
+"Tak",
+3
+]
+]
+},
+{
+"t": "Wiek < 60 lat",
+"o": [
+[
+"Nie",
+0
+],
+[
+"Tak",
+2
+]
+]
+}
+],
+"res": [
+[
+0,
+20,
+"Duże ryzyko",
+"Przyjąć. Beta-laktam i.v. działający na Pseudomonas w ciągu 60 min: nie czekać na wyniki."
+],
+[
+21,
+26,
+"Małe ryzyko",
+"Pierwsza dawka na SOR, obserwacja ≥ 4 h. Leczenie ambulatoryjne p.o. tylko u stabilnych, z opieką, szybkim dostępem do szpitala i zgodą onkologa."
+]
+],
+"note": "Tutaj Tak to dobra odpowiedź. Skala nie zastępuje oceny klinicznej: spodziewana neutropenia > 7 dni, ostra białaczka, zapalenie płuc lub dysfunkcja narządów oznaczają duże ryzyko niezależnie od sumy.",
+"ref": "Klastersky 2000; ASCO/IDSA 2018"
+},
+{
+"id": "s39",
+"n": "Skala Burcha-Wartofsky’ego",
+"cat": "endo",
+"use": "Prawdopodobieństwo przełomu tarczycowego",
+"items": [
+{
+"t": "Temperatura",
+"o": [
+[
+"< 37,2 °C",
+0
+],
+[
+"37,2-37,7 °C",
+5
+],
+[
+"37,8-38,2 °C",
+10
+],
+[
+"38,3-38,8 °C",
+15
+],
+[
+"38,9-39,4 °C",
+20
+],
+[
+"39,5-39,9 °C",
+25
+],
+[
+"≥ 40 °C",
+30
+]
+]
+},
+{
+"t": "Ośrodkowy układ nerwowy",
+"o": [
+[
+"Norma",
+0
+],
+[
+"Łagodne: pobudzenie",
+10
+],
+[
+"Umiarkowane: majaczenie, psychoza, skrajna ospałość",
+20
+],
+[
+"Ciężkie: drgawki lub śpiączka",
+30
+]
+]
+},
+{
+"t": "Przewód pokarmowy i wątroba",
+"o": [
+[
+"Norma",
+0
+],
+[
+"Biegunka, nudności, wymioty lub ból brzucha",
+10
+],
+[
+"Żółtaczka o niewyjaśnionej przyczynie",
+20
+]
+]
+},
+{
+"t": "Częstość rytmu na min",
+"o": [
+[
+"< 90",
+0
+],
+[
+"90-109",
+5
+],
+[
+"110-119",
+10
+],
+[
+"120-129",
+15
+],
+[
+"130-139",
+20
+],
+[
+"≥ 140",
+25
+]
+]
+},
+{
+"t": "Niewydolność serca",
+"o": [
+[
+"Brak",
+0
+],
+[
+"Łagodna: obrzęki stóp",
+5
+],
+[
+"Umiarkowana: trzeszczenia u podstawy obu płuc",
+10
+],
+[
+"Ciężka: obrzęk płuc",
+15
+]
+]
+},
+{
+"t": "Migotanie przedsionków",
+"o": [
+[
+"Nie",
+0
+],
+[
+"Tak",
+10
+]
+]
+},
+{
+"t": "Uchwytny czynnik wyzwalający",
+"o": [
+[
+"Nie",
+0
+],
+[
+"Tak",
+10
+]
+]
+}
+],
+"res": [
+[
+0,
+24,
+"Przełom mało prawdopodobny",
+"Szukać innej przyczyny. Objawową tyreotoksykozę i tak leczyć."
+],
+[
+25,
+44,
+"Zagrażający przełom",
+"Przyjąć i monitorować. Włączyć leczenie przy silnym podejrzeniu klinicznym."
+],
+[
+45,
+140,
+"Wysoce sugeruje przełom",
+"Leczyć od razu, nie czekając na hormony: beta-bloker, tionamid, jod ≥ 1 h później, hydrokortyzon. OIT."
+]
+],
+"note": "Skala jest czuła, ale nieswoista: sepsa też daje wysoki wynik.",
+"ref": "Burch and Wartofsky 1993; ATA 2016"
+},
+{
+"id": "s40",
+"n": "Stadium ostrego uszkodzenia nerek wg KDIGO",
+"cat": "renal",
+"use": "Ciężkość ostrego uszkodzenia nerek",
+"items": [
+{
+"t": "Wybrać gorszy parametr: kreatynina lub diureza",
+"o": [
+[
+"Żadne kryterium niespełnione",
+0
+],
+[
+"Kreatynina 1,5-1,9 razy wartość wyjściowa lub wzrost ≥ 0,3 mg/dl [26,5 mcmol/l] w 48 h lub diureza < 0,5 ml/kg/h przez 6-12 h",
+1
+],
+[
+"Kreatynina 2,0-2,9 razy wartość wyjściowa lub diureza < 0,5 ml/kg/h przez ≥ 12 h",
+2
+],
+[
+"Kreatynina ≥ 3 razy wartość wyjściowa lub ≥ 4,0 mg/dl [353,6 mcmol/l] lub dializa lub diureza < 0,3 ml/kg/h przez ≥ 24 h lub bezmocz ≥ 12 h",
+3
+]
+]
+}
+],
+"res": [
+[
+0,
+0,
+"Bez ostrego uszkodzenia nerek",
+"Przy narażeniu lub skąpomoczu powtórzyć kreatyninę po 24-48 h."
+],
+[
+1,
+1,
+"Stadium 1",
+"Znaleźć przyczynę, wyrównać wolemię, odstawić leki nefrotoksyczne, kreatynina ponownie po 24 h."
+],
+[
+2,
+2,
+"Stadium 2",
+"To samo oraz przyjęcie, USG, diureza godzinowa, dostosować dawki leków."
+],
+[
+3,
+3,
+"Stadium 3",
+"Nefrolog od razu. Sprawdzić wskazania do pilnej dializy: potas, kwasica, przewodnienie, mocznica."
+]
+],
+"note": "Wzrost 1,5 raza musi być znany lub przyjęty za powstały w ostatnich 7 dniach. Przy kreatyninie ≥ 4,0 mg/dl musi być też spełnione kryterium ostrego wzrostu.",
+"ref": "KDIGO 2012"
+}
+]

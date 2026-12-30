@@ -1,0 +1,2123 @@
+[
+{
+"id": "101",
+"sp": "neuro",
+"t": "AVC ischemic: tromboliză",
+"s": "Deficit invalidant, văzut bine ultima oară sub 4,5 h",
+"sev": "max",
+"k": [
+[
+"4,5 h",
+"de când a fost văzut bine ultima oară"
+],
+[
+"≤ 25 min",
+"de la ușă la CT cerebral"
+],
+[
+"≤ 60 min",
+"de la ușă la ac, ideal ≤ 30"
+]
+],
+"ask": [
+"Ora exactă când a fost văzut bine ultima oară, NIHSS",
+"Întâi glicemia: sub 60 mg/dl (3,3 mmol/l), corectează și reexaminează",
+"CT, apoi angio-CT fără întârziere",
+"INR, trombocite doar dacă e anticoagulat sau suspectezi o tulburare"
+],
+"pearl": "Numără de când a fost văzut bine, nu de când a fost găsit.",
+"steps": [
+{
+"h": "TA peste 185/110? Scade-o întâi",
+"d": [
+"Labetalol · 10-20 mg i.v.",
+"Nicardipină · 5 mg/h i.v.",
+"Urapidil · 12,5-25 mg i.v."
+],
+"n": "Alege unul. Labetalol în 1-2 min. Nicardipină: crește cu 2,5 mg/h la 5-15 min, max. 15 mg/h."
+},
+{
+"h": "CT fără sânge: trombolizează (alege unul)",
+"d": [
+"Tenecteplază · 0,25 mg/kg i.v., max. 25 mg",
+"Alteplază · 0,9 mg/kg i.v., max. 90 mg"
+],
+"n": "Tenecteplază: bolus unic în 5 s. Alteplază: 10% în 1 min, restul în 60 min."
+},
+{
+"h": "Ocluzie de vas mare?",
+"d": [],
+"n": "Și trombectomie, fără să aștepți efectul trombolizei."
+},
+{
+"h": "Primele 24 h",
+"d": [],
+"n": "TA sub 180/105. Verifică la 15 min timp de 2 h, la 30 min timp de 6 h, apoi din oră în oră."
+},
+{
+"h": "Cefalee, vărsături sau agravare după tromboliză?",
+"d": [
+"Crioprecipitat · 10 unități i.v.",
+"Acid tranexamic · 1 g i.v."
+],
+"n": "Oprește alteplaza, CT de urgență. Dacă e sânge: crioprecipitat în 10-30 min, acid tranexamic în 10 min."
+}
+],
+"warn": [
+"Doza cardiacă de tenecteplază (0,5 mg/kg)",
+"Antitrombotice în primele 24 h după tromboliză",
+"INR peste 1,7, trombocite sub 100.000/mm³, DOAC în ultimele 48 h: fără tromboliză fără specialist",
+"Fără tromboliză: hipodensitate extinsă, endocardită, disecție de aortă, tumoră cerebrală, traumatism cranian sau neurochirurgie în ultimele 14 zile"
+],
+"call": [
+"Ocluzie de vas mare → centru de trombectomie acum",
+"Debut necunoscut sau 4,5-24 h cu țesut salvabil → echipa de AVC"
+],
+"out": [
+"Doza și greutatea verificate de două ori",
+"Test de deglutiție înainte de aport oral",
+"CT la 24 h înainte de antitrombotice"
+],
+"kw": [
+"AVC",
+"gură strâmbă",
+"afazie",
+"hemipareză",
+"tromboliză",
+"tenecteplază",
+"alteplază"
+],
+"ref": "AHA/ASA acute ischemic stroke 2026"
+},
+{
+"id": "102",
+"sp": "neuro",
+"t": "AVC ischemic în afara ferestrei",
+"s": "Tromboliză imposibilă sau deficit neinvalidant",
+"sev": "high",
+"k": [
+[
+"≤ 24 h",
+"trombectomia încă posibilă"
+],
+[
+"220/120",
+"tratează TA doar peste această valoare"
+],
+[
+"24-48 h",
+"fereastra pentru începerea aspirinei"
+]
+],
+"ask": [
+"CT și angio-CT: ocluzie?",
+"Glicemie la pat",
+"EKG și troponină: fibrilație atrială"
+],
+"pearl": "În afara ferestrei de tromboliză nu înseamnă în afara ferestrei de trombectomie.",
+"steps": [
+{
+"h": "Ocluzie în primele 24 h?",
+"d": [],
+"n": "Sună întâi centrul de trombectomie, inclusiv pentru ocluzia bazilară."
+},
+{
+"h": "Test de deglutiție, apoi antiagregant",
+"d": [
+"Aspirină · 300 mg p.o."
+],
+"n": "Dacă nu trece testul: 300 mg rectal. Apoi 75-100 mg zilnic."
+},
+{
+"h": "AVC minor (NIHSS ≤ 3), necardioembolic, fără tromboliză",
+"d": [
+"Aspirină · 300 mg p.o.",
+"Clopidogrel · 300 mg p.o."
+],
+"n": "În locul pasului 2, în 24 h. Apoi aspirină 75-100 mg + clopidogrel 75 mg zilnic timp de 21 de zile, apoi un singur medicament."
+},
+{
+"h": "TA peste 220/120?",
+"d": [
+"Labetalol · 10 mg i.v.",
+"Nicardipină · 5 mg/h i.v."
+],
+"n": "Alege unul. Labetalol în 1-2 min. Scade doar cu circa 15% în 24 h."
+},
+{
+"h": "Protejează creierul",
+"d": [
+"Paracetamol · 1 g p.o. sau i.v."
+],
+"n": "Dacă are peste 38 °C: la 6 h, max. 4 g/zi. Glicemie 140-180 mg/dl (7,8-10 mmol/l). SpO2 ≥ 94%."
+}
+],
+"warn": [
+"Să scazi o TA de 180 sau 200: mărește infarctul",
+"Medicamente orale sau mâncare înainte de testul de deglutiție",
+"Heparină în doză terapeutică de rutină",
+"Dublă antiagregare într-un infarct mare"
+],
+"call": [
+"Ocluzie pe angio-CT → centru de trombectomie",
+"Somnolență într-un infarct mare sau cerebelos → neurochirurg și ATI"
+],
+"out": [
+"Test de deglutiție notat",
+"Compresie pneumatică dacă e imobilizat",
+"Atorvastatină 80 mg p.o. zilnic dacă e aterosclerotic"
+],
+"kw": [
+"AVC tardiv",
+"AVC la trezire",
+"AVC minor",
+"trombectomie",
+"hemipareză"
+],
+"ref": "AHA/ASA acute ischemic stroke 2026, AHA/ASA secondary prevention 2021"
+},
+{
+"id": "103",
+"sp": "neuro",
+"t": "Atac ischemic tranzitor",
+"s": "Deficit dispărut complet, imagistică cerebrală fără infarct",
+"sev": "high",
+"k": [
+[
+"48 h",
+"riscul cel mai mare de AVC"
+],
+[
+"ABCD2 ≥ 4",
+"risc mare"
+],
+[
+"21 de zile",
+"de dublă antiagregare"
+]
+],
+"ask": [
+"Glicemie la pat",
+"EKG: fibrilație atrială",
+"CT sau, mai bine, RMN de difuzie",
+"Angio-CT sau Doppler de vase cervicale"
+],
+"pearl": "Riscul scade mult dacă tratamentul începe în aceeași zi.",
+"steps": [
+{
+"h": "Confirmă că nu a rămas niciun deficit",
+"d": [],
+"n": "Deficit persistent: activează codul AVC."
+},
+{
+"h": "Exclude hemoragia, apoi ABCD2 ≥ 4",
+"d": [
+"Aspirină · 300 mg p.o.",
+"Clopidogrel · 300 mg p.o."
+],
+"n": "În 24 h. Apoi aspirină 75-100 mg + clopidogrel 75 mg zilnic timp de 21 de zile, apoi un singur medicament."
+},
+{
+"h": "ABCD2 sub 4",
+"d": [
+"Aspirină · 300 mg p.o."
+],
+"n": "Apoi 75-100 mg zilnic."
+},
+{
+"h": "Fibrilație atrială?",
+"d": [
+"Apixaban · 5 mg p.o. la 12 h"
+],
+"n": "În loc de antiagregante, după ce excluzi hemoragia. 2,5 mg dacă are 2 din: vârsta ≥ 80, greutate ≤ 60 kg, creatinină ≥ 1,5 mg/dl (133 micromol/l)."
+},
+{
+"h": "Scade riscul pe termen lung",
+"d": [
+"Atorvastatină · 80 mg p.o. zilnic"
+],
+"n": "Începe tratamentul tensiunii înainte de externare sau curând după."
+}
+],
+"warn": [
+"Externare fără imagistica arterelor carotide",
+"Să numești AIT o sincopă, confuzie sau amețeală izolată",
+"Dublă antiagregare luni întregi: sângerare fără beneficiu",
+"Să te bazezi doar pe un ABCD2 mic: stenoza carotidiană sau FA înseamnă oricum risc mare"
+],
+"call": [
+"Episoade repetate sau tot mai dese → internare, echipa de AVC",
+"Stenoză carotidiană simptomatică ≥ 50% → chirurgie vasculară, ideal în 2 săptămâni"
+],
+"out": [
+"Examen neurologic normal",
+"EKG și imagistica vaselor revizuite",
+"Consult AVC în 24-48 h sau internare"
+],
+"kw": [
+"AIT",
+"preinfarct cerebral",
+"slăbiciune trecătoare",
+"amauroză fugace",
+"afazie tranzitorie"
+],
+"ref": "AHA/ASA secondary prevention 2021, AHA TIA in the ED 2023"
+},
+{
+"id": "104",
+"sp": "neuro",
+"t": "Hemoragie intracerebrală",
+"s": "Sânge pe CT, fără traumatism",
+"sev": "max",
+"k": [
+[
+"130-140 mmHg",
+"ținta TAs"
+],
+[
+"≤ 60 min",
+"până la primul antihipertensiv și antagonizare"
+],
+[
+"≥ 15 ml",
+"cerebeloasă: operație"
+]
+],
+"ask": [
+"CT acum, angio-CT dacă ai",
+"Glasgow, pupile, NIHSS",
+"INR, trombocite, creatinină",
+"Ce anticoagulant, ora ultimei doze"
+],
+"pearl": "Hematomul crește precoce: TA și antagonizarea împreună.",
+"steps": [
+{
+"h": "Cale aeriană",
+"d": [],
+"n": "Intubează dacă Glasgow ≤ 8 sau calea aeriană e neprotejată. Capul la 30°."
+},
+{
+"h": "TAs 140-220: adu-o la 130-140",
+"d": [
+"Labetalol · 10-20 mg i.v.",
+"Nicardipină · 5 mg/h i.v.",
+"Urapidil · 12,5-25 mg i.v."
+],
+"n": "Alege unul. Labetalol în 1-2 min. Nicardipină: crește cu 2,5 mg/h la 5-15 min, max. 15 mg/h. Ținta în 30-60 min. Peste 220: mai lent."
+},
+{
+"h": "Warfarină, INR ≥ 2",
+"d": [
+"4F-PCC · 25-50 UI/kg i.v.",
+"Vitamina K · 10 mg i.v."
+],
+"n": "INR 1,3-1,9: 10-20 UI/kg. Vitamina K în 50 ml ser fiziologic în 20-30 min. Fără PCC: plasmă 10-15 ml/kg i.v."
+},
+{
+"h": "Anticoagulant direct",
+"d": [
+"Dabigatran: idarucizumab · 5 g i.v.",
+"Apixaban sau rivaroxaban: 4F-PCC · 50 UI/kg i.v."
+],
+"n": "Idarucizumab: două flacoane de 2,5 g, câte 5-10 min. Dacă nu ai: PCC 50 UI/kg."
+},
+{
+"h": "Heparină",
+"d": [
+"Protamină · 1 mg la 100 UI i.v., max. 50 mg"
+],
+"n": "Socotește ultimele 2-3 h. În 10 min."
+}
+],
+"warn": [
+"TAs sub 130 mmHg",
+"Să aștepți INR-ul înainte de antagonizare",
+"Trombocite pentru aspirină, fără operație: dăunează",
+"Corticoizi sau antiepileptice preventiv"
+],
+"call": [
+"Cerebeloasă ≥ 15 ml, hidrocefalie sau agravare → neurochirurg acum",
+"Toate celelalte → unitate de AVC sau ATI"
+],
+"out": [
+"TAs 130-140 și stabilă",
+"Repetă INR după PCC",
+"Repetă CT la 6-24 h"
+],
+"kw": [
+"AVC hemoragic",
+"sângerare la creier",
+"durere de cap",
+"vărsături",
+"hemipareză",
+"comă"
+],
+"ref": "AHA/ASA intracerebral hemorrhage 2026 and 2022"
+},
+{
+"id": "105",
+"sp": "neuro",
+"t": "Hemoragie subarahnoidiană",
+"s": "Cea mai cumplită cefalee din viață, debut brusc",
+"sev": "max",
+"k": [
+[
+"< 6 h",
+"CT aproape o exclude"
+],
+[
+"< 160 mmHg",
+"TAs înainte de securizare"
+],
+[
+"60 mg / 4 h",
+"nimodipină timp de 21 de zile"
+]
+],
+"ask": [
+"CT nativ acum",
+"CT negativ și peste 6 h: puncție lombară sau angio-CT",
+"Angio-CT dacă se confirmă sângele",
+"EKG, troponină, sodiu, coagulare"
+],
+"pearl": "Resângerarea din primele 24 h ucide: securizează devreme anevrismul.",
+"steps": [
+{
+"h": "Cale aeriană și grad",
+"d": [],
+"n": "Glasgow, pupile, Hunt-Hess. Capul la 30°, cameră liniștită."
+},
+{
+"h": "Durere și vărsături",
+"d": [
+"Paracetamol · 1 g i.v.",
+"Fentanil · 25-50 mcg i.v.",
+"Ondansetron · 4 mg i.v."
+],
+"n": "Paracetamol în 15 min. Fentanil și ondansetron lent, în 2 min sau mai mult."
+},
+{
+"h": "TAs peste 160?",
+"d": [
+"Labetalol · 10-20 mg i.v.",
+"Nicardipină · 5 mg/h i.v."
+],
+"n": "Alege unul. Labetalol în 1-2 min. Evită variațiile și hipotensiunea: TAM peste 65 mmHg."
+},
+{
+"h": "Previne ischemia tardivă",
+"d": [
+"Nimodipină · 60 mg p.o. la 4 h"
+],
+"n": "Timp de 21 de zile. Dacă scade TA: 30 mg la 2 h. Pe sondă dacă nu înghite."
+},
+{
+"h": "Anticoagulat?",
+"d": [],
+"n": "Antagonizează imediat, ca în hemoragia intracerebrală."
+}
+],
+"warn": [
+"Capsule de nimodipină date i.v.: fatal, doar oral sau pe sondă",
+"Să te oprești la un CT negativ făcut după 6 h",
+"Să îi spui migrenă pentru că a cedat durerea",
+"Restricție de lichide pentru sodiu mic: provoacă ischemie"
+],
+"call": [
+"Orice sânge subarahnoidian → neurochirurg și centru endovascular",
+"Somnolență sau hidrocefalie → drenaj ventricular extern acum"
+],
+"out": [
+"Tratamentul anevrismului planificat în 24 h",
+"Examen neurologic din oră în oră",
+"Sodiu de două ori pe zi",
+"TA sub 160 și fără hipotensiune"
+],
+"kw": [
+"HSA",
+"cefalee în lovitură de trăsnet",
+"redoare de ceafă",
+"anevrism",
+"cea mai rea durere de cap",
+"sincopă"
+],
+"ref": "AHA/ASA aneurysmal SAH 2023"
+},
+{
+"id": "106",
+"sp": "neuro",
+"t": "Status epilepticus",
+"s": "Convulsii ≥ 5 min sau fără revenire între crize",
+"sev": "max",
+"k": [
+[
+"5 min",
+"începe tratamentul"
+],
+[
+"20 min",
+"linia a doua în curs"
+],
+[
+"40 min",
+"anestezie și intubație"
+]
+],
+"ask": [
+"Glicemie în primul minut",
+"Sodiu, calciu, magneziu, gazometrie",
+"Concentrații de medicamente, test de sarcină",
+"CT după controlul crizei"
+],
+"pearl": "Greșeala obișnuită: prima doză prea mică.",
+"steps": [
+{
+"h": "0-5 min: ABC și glicemie",
+"d": [
+"Glucoză · 25 g i.v."
+],
+"n": "Doar sub 60 mg/dl (3,3 mmol/l): 50 ml din 50%. Alcool sau malnutriție: tiamină 100 mg i.v."
+},
+{
+"h": "Peste 20 de săptămâni de sarcină sau postpartum: întâi magneziu",
+"d": [
+"Sulfat de magneziu · 4 g i.v."
+],
+"n": "În 100 ml în 15-20 min, apoi 1 g/h."
+},
+{
+"h": "5-20 min: prima linie, alege unul",
+"d": [
+"Midazolam · 10 mg i.m.",
+"Lorazepam · 0,1 mg/kg i.v., max. 4 mg",
+"Diazepam · 0,15-0,2 mg/kg i.v., max. 10 mg"
+],
+"n": "Midazolam dacă nu are linie i.v. (peste 40 kg, o dată). I.v. în 2-5 min, repetă o dată după 5 min."
+},
+{
+"h": "20-40 min: linia a doua, alege unul",
+"d": [
+"Levetiracetam · 60 mg/kg i.v., max. 4500 mg",
+"Valproat · 40 mg/kg i.v., max. 3000 mg",
+"Fenitoină · 20 mg/kg i.v., max. 2000 mg"
+],
+"n": "Primele două: 100 ml ser fiziologic, 10-15 min. Fenitoină: doar în ser fiziologic, max. 50 mg/min (25 la vârstnici sau cardiaci), monitorizare EKG și TA."
+},
+{
+"h": "Peste 40 min: linia a treia, intubează",
+"d": [
+"Midazolam · 0,2 mg/kg i.v.",
+"Propofol · 1-2 mg/kg i.v."
+],
+"n": "Apoi midazolam 0,05-2 mg/kg/h sau propofol 1-4 mg/kg/h, cu EEG."
+}
+],
+"warn": [
+"Benzodiazepina împărțită în câte 1-2 mg",
+"Valproat în sarcină sau boală hepatică",
+"Fenitoină în convulsiile toxice",
+"Să ratezi statusul nonconvulsiv"
+],
+"call": [
+"Fără răspuns la linia a doua → ATI",
+"Nu se trezește în 30-60 min → EEG de urgență"
+],
+"out": [
+"Cauza identificată",
+"Linia a doua dată chiar dacă s-a oprit",
+"Cale aeriană sigură"
+],
+"kw": [
+"convulsii",
+"convulsie",
+"epilepsie",
+"criză",
+"postcritic",
+"status"
+],
+"ref": "AES 2016, ESETT 2019, Neurocritical Care Society 2012"
+},
+{
+"id": "107",
+"sp": "neuro",
+"t": "Prima criză convulsivă, deja recuperat",
+"s": "Prima criză, examen normal, revenit la starea de bază",
+"sev": "mod",
+"k": [
+[
+"Glicemie",
+"și sodiu, întâi"
+],
+[
+"CT",
+"înainte de externare la adulți"
+],
+[
+"Fără medicament",
+"dacă examenul și analizele sunt normale"
+]
+],
+"ask": [
+"Relatarea martorului: ce a văzut, cât a durat, cum și-a revenit",
+"Glicemie la pat, sodiu, calciu",
+"Test de sarcină și EKG",
+"CT nativ",
+"Alcool, tramadol, bupropionă, sevraj"
+],
+"pearl": "O singură criză neprovocată nu e epilepsie și de obicei nu cere tratament în UPU.",
+"steps": [
+{
+"h": "A fost chiar o criză convulsivă?",
+"d": [],
+"n": "Mușcătură laterală de limbă și confuzie după: criză. Paloare, revenire rapidă: sincopă. Verifică QT."
+},
+{
+"h": "Corectează factorul declanșator",
+"d": [
+"Glucoză · 25 g i.v."
+],
+"n": "Dacă e sub 60 mg/dl (3,3 mmol/l). Sodiu sub 120 cu criză: vezi protocolul de hiponatremie."
+},
+{
+"h": "Legată de alcool",
+"d": [
+"Lorazepam · 2 mg i.v."
+],
+"n": "Lent, în 2 min. Reduce recidiva. Adaugă tiamină 100 mg i.v."
+},
+{
+"h": "Leziune pe CT sau crize anterioare?",
+"d": [
+"Levetiracetam · 500 mg p.o. la 12 h"
+],
+"n": "Începe cu acordul neurologului. Înjumătățește dacă ClCr e sub 30 ml/min."
+},
+{
+"h": "Convulsii din nou",
+"d": [
+"Lorazepam · 4 mg i.v."
+],
+"n": "În 2 min. Urmează protocolul de status dacă durează ≥ 5 min."
+}
+],
+"warn": [
+"Să etichetezi epilepsie o sincopă cu mioclonii",
+"Externare fără EKG sau test de sarcină",
+"Externare cu febră, cefalee, HIV sau anticoagulante fără imagistica ori puncția lombară indicată",
+"Să uiți luxația posterioară de umăr"
+],
+"call": [
+"Deficit focal, febră, a doua criză sau revenire incompletă → internare",
+"Leziune pe CT → neurolog sau neurochirurg"
+],
+"out": [
+"Examen normal și stare de conștiență de bază",
+"Fără condus, înălțimi, înot singur până la consult",
+"EEG și RMN în ambulatoriu",
+"Externare însoțit"
+],
+"kw": [
+"prima criză",
+"convulsie",
+"limbă mușcată",
+"epilepsie",
+"pierdere de conștiență"
+],
+"ref": "ACEP seizure policy 2024, AAN/AES first seizure 2015"
+},
+{
+"id": "108",
+"sp": "neuro",
+"t": "Criză de migrenă",
+"s": "Tipar cunoscut, examen neurologic normal",
+"sev": "mod",
+"k": [
+[
+"10 mg i.v.",
+"proclorperazină"
+],
+[
+"15 min",
+"durata perfuziei: mai puțină acatizie"
+],
+[
+"0 opioide",
+"agravează"
+]
+],
+"ask": [
+"E migrena obișnuită? Dacă nu, protocolul de semne de alarmă",
+"Examen neurologic complet, ceafă și temperatură",
+"Test de sarcină",
+"Triptani sau ergotamine în ultimele 24 h"
+],
+"pearl": "Antiemeticul tratează durerea, nu doar vărsăturile.",
+"steps": [
+{
+"h": "Prima linie, alege unul",
+"d": [
+"Proclorperazină · 10 mg i.v.",
+"Metoclopramid · 10 mg i.v."
+],
+"n": "În 50-100 ml ser fiziologic în 15 min. Neliniște motorie: difenhidramină 25 mg i.v. în 2 min."
+},
+{
+"h": "Adaugă un antiinflamator",
+"d": [
+"Ketorolac · 15-30 mg i.v."
+],
+"n": "În 1-2 min. Nu în boală renală, ulcer, anticoagulare sau sarcină."
+},
+{
+"h": "Fără boală vasculară și fără triptan în 24 h",
+"d": [
+"Sumatriptan · 6 mg s.c."
+],
+"n": "Se poate repeta o dată după 1 h, max. 12 mg în 24 h."
+},
+{
+"h": "Fără ameliorare sau prima linie, dacă știi tehnica",
+"d": [
+"Bloc de nerv occipital: bupivacaină 0,5% · 2-3 ml pe fiecare parte"
+],
+"n": "Nervul occipital mare, aspiră întâi."
+},
+{
+"h": "Scade riscul de recidivă",
+"d": [
+"Dexametazonă · 10 mg i.v."
+],
+"n": "Doză unică, în 2-5 min."
+}
+],
+"warn": [
+"Morfină, hidromorfonă sau tramadol: ameliorare mai slabă și mai multe reveniri",
+"Triptani în boala coronariană, AVC sau hipertensiune necontrolată",
+"Triptan în primele 24 h după ergotamină",
+"Să numești migrenă orice cefalee care se ameliorează"
+],
+"call": [
+"Deficit nou, febră sau altfel decât de obicei → protocolul de cefalee cu semne de alarmă",
+"Peste 72 h sau fără răspuns → neurolog"
+],
+"out": [
+"Durere redusă și tolerează lichide",
+"Examen normal repetat",
+"Medicația de criză ≤ 2 zile pe săptămână",
+"Știe când să revină"
+],
+"kw": [
+"durere de cap",
+"fotofobie",
+"aură",
+"vărsături",
+"hemicranie"
+],
+"ref": "American Headache Society ED guideline 2025"
+},
+{
+"id": "109",
+"sp": "neuro",
+"t": "Cefalee în lovitură de trăsnet și semne de alarmă",
+"s": "Durere maximă în 1 min sau orice semn de alarmă",
+"sev": "high",
+"k": [
+[
+"< 1 min",
+"până la durerea maximă"
+],
+[
+"> 50 de ani",
+"cefalee nouă: gândește-te la arterita temporală"
+],
+[
+"CT normal",
+"nu închide cazul"
+]
+],
+"ask": [
+"CT nativ acum",
+"Angio-CT de cap și gât, fază venoasă",
+"Puncție lombară dacă CT e negativ și au trecut peste 6 h",
+"VSH și CRP dacă are peste 50",
+"Carboxihemoglobină dacă sunt mai mulți bolnavi"
+],
+"pearl": "Și disecția, tromboza venoasă și vasoconstricția au CT normal.",
+"steps": [
+{
+"h": "Treci prin semnele de alarmă",
+"d": [],
+"n": "Febră, deficit, edem papilar, cancer, HIV, sarcină sau lăuzie, anticoagulante, efort."
+},
+{
+"h": "Febră sau redoare de ceafă: nu aștepta",
+"d": [
+"Dexametazonă · 10 mg i.v.",
+"Ceftriaxonă · 2 g i.v.",
+"Vancomicină · 25-30 mg/kg i.v."
+],
+"n": "Dexametazona înainte sau odată cu antibioticul. Ceftriaxonă în 30 min, vancomicină cu 15 mg/min sau mai lent. Peste 50 sau imunosupresat: ampicilină 2 g i.v."
+},
+{
+"h": "Peste 50 cu durere la mestecat sau pierdere de vedere",
+"d": [
+"Metilprednisolon · 1 g i.v.",
+"Prednison · 60 mg p.o."
+],
+"n": "Pierdere de vedere: i.v. în 250 ml în ≥ 1 h, zilnic timp de 3 zile. Altfel oral."
+},
+{
+"h": "Tromboză venoasă confirmată",
+"d": [
+"Enoxaparină · 1 mg/kg s.c. la 12 h"
+],
+"n": "Și dacă infarctul e hemoragic. La 24 h dacă clearance-ul e sub 30 ml/min."
+},
+{
+"h": "Durere",
+"d": [
+"Paracetamol · 1 g i.v."
+],
+"n": "În 15 min. Fără triptani până excluzi vasoconstricția."
+}
+],
+"warn": [
+"Externare pentru că a mers analgezia",
+"Să aștepți biopsia ca să dai corticoizi",
+"Să ratezi glaucomul acut: uită-te la ochi",
+"Cefalee postpartum numită cefalee de tensiune"
+],
+"call": [
+"Sânge, disecție sau tromboză → neurochirurg sau echipa de AVC",
+"Pierdere de vedere → oftalmolog acum"
+],
+"out": [
+"Cauza numită sau exclusă",
+"Fund de ochi și câmp vizual",
+"Instrucțiuni clare de revenire"
+],
+"kw": [
+"cefalee bruscă",
+"cea mai rea durere de cap",
+"arterită temporală",
+"disecție",
+"tromboză venoasă",
+"SVCR"
+],
+"ref": "ACEP headache policy 2019, ACR/VF GCA 2021, IDSA meningitis 2004"
+},
+{
+"id": "110",
+"sp": "neuro",
+"t": "Vertij acut",
+"s": "E urechea sau cerebelul?",
+"sev": "mod",
+"k": [
+[
+"HINTS",
+"doar cu nistagmus prezent acum"
+],
+[
+"< 1 min",
+"pozițional: Dix-Hallpike"
+],
+[
+"Nu poate merge",
+"gândește-te la AVC"
+]
+],
+"ask": [
+"Continuu sau în crize? Ce îl declanșează?",
+"Mers: poate sta în șezut și merge singur?",
+"Continuu cu nistagmus: HINTS",
+"Crize la schimbarea poziției: Dix-Hallpike",
+"Glicemie și EKG"
+],
+"pearl": "În vertijul continuu, un test de impuls cefalic normal e semnul rău.",
+"steps": [
+{
+"h": "Vreun semn central?",
+"d": [],
+"n": "Impuls cefalic normal, nistagmus care își schimbă direcția, deviație verticală, surditate nouă, deficit sau nu poate merge: tratează ca AVC."
+},
+{
+"h": "Pozițional, canal posterior",
+"d": [],
+"n": "Manevra Epley pe partea afectată. Repetă dacă persistă. Fără medicamente."
+},
+{
+"h": "Vărsături și greață",
+"d": [
+"Ondansetron · 4 mg i.v.",
+"Metoclopramid · 10 mg i.v."
+],
+"n": "Alege unul. Ondansetron în 2-5 min. Metoclopramid în 15 min."
+},
+{
+"h": "Vertij continuu, ameliorare scurtă",
+"d": [
+"Dimenhidrinat · 50 mg i.v. sau i.m.",
+"Diazepam · 5 mg p.o."
+],
+"n": "I.v. în 10 ml ser fiziologic în 2 min. Maximum 2-3 zile: întârzie compensarea."
+},
+{
+"h": "Nevrită vestibulară în primele 72 h",
+"d": [
+"Prednison · 60 mg p.o. zilnic"
+],
+"n": "5 zile, apoi scade în 5. Dovezi slabe: decide cu pacientul."
+}
+],
+"warn": [
+"CT nativ ca să excluzi AVC posterior: le ratează pe cele mai multe",
+"HINTS la un pacient fără vertij sau nistagmus în acel moment",
+"Săptămâni de sedative",
+"Externarea cuiva care nu poate merge"
+],
+"call": [
+"Orice semn central → RMN cu difuzie și angiografie, neurolog",
+"Surditate bruscă → întâi AVC, apoi ORL"
+],
+"out": [
+"Merge fără ajutor",
+"Tolerează lichide",
+"HINTS sau Dix-Hallpike notat",
+"Fără condus cât are simptome"
+],
+"kw": [
+"amețeală",
+"VPPB",
+"nevrită vestibulară",
+"nistagmus",
+"AVC cerebelos",
+"vărsături"
+],
+"ref": "SAEM GRACE-3 2023"
+},
+{
+"id": "111",
+"sp": "neuro",
+"t": "Sindrom Guillain-Barré",
+"s": "Slăbiciune ascendentă cu reflexe slabe sau absente",
+"sev": "high",
+"k": [
+[
+"< 20 ml/kg",
+"capacitate vitală: intubează"
+],
+[
+"0,4 g/kg",
+"IVIG zilnic timp de 5 zile"
+],
+[
+"4 săptămâni",
+"vârful slăbiciunii"
+]
+],
+"ask": [
+"Capacitate vitală și presiune inspiratorie acum, apoi la 4-6 h",
+"Reflexe, flexia gâtului, deglutiție, mers",
+"Potasiu, magneziu, fosfat, CK",
+"Puncție lombară: proteine mari, celule puține",
+"EKG și monitorizare continuă"
+],
+"pearl": "Saturația normală liniștește fals: scade ultima.",
+"steps": [
+{
+"h": "Poate respira?",
+"d": [],
+"n": "Capacitate vitală sub 20 ml/kg, presiune inspiratorie mai slabă de -30 cmH2O, expiratorie sub 40 sau scădere de 30%: intubație electivă."
+},
+{
+"h": "Intubație",
+"d": [
+"Rocuroniu · 1,2 mg/kg i.v.",
+"Ketamină · 1 mg/kg i.v."
+],
+"n": "Pregătit pentru variații mari de TA: scade doza de ketamină dacă e instabil."
+},
+{
+"h": "Nu poate merge singur, primele 2 săptămâni",
+"d": [
+"Imunoglobulină · 0,4 g/kg/zi i.v."
+],
+"n": "Timp de 5 zile, start lent. Plasmafereza (4-5 ședințe, până la 4 săptămâni) e echivalentă."
+},
+{
+"h": "Previne și alină",
+"d": [
+"Enoxaparină · 40 mg s.c. zilnic",
+"Gabapentin · 300 mg p.o. la 8 h"
+],
+"n": "Durerea neuropată e frecventă. Ajustează-le pe ambele în insuficiență renală."
+},
+{
+"h": "TA sau ritm instabil",
+"d": [],
+"n": "Doze mici de medicamente cu acțiune scurtă. Bradicardie la aspirație: atropină 0,5-1 mg i.v."
+}
+],
+"warn": [
+"Succinilcolină: hiperpotasemie fatală",
+"Corticoizi: nu ajută",
+"Să aștepți puncția lombară: proteinele pot fi normale în prima săptămână",
+"Plasmafereză urmată de IVIG"
+],
+"call": [
+"Capacitate vitală în scădere, slăbiciune facială sau de deglutiție, disautonomie → ATI",
+"Orice suspiciune → neurolog și internare"
+],
+"out": [
+"Capacitate vitală notată la 4-6 h",
+"Deglutiție evaluată",
+"EKG și TA continuu",
+"Nivel senzitiv sau sfincterian → RMN medular"
+],
+"kw": [
+"paralizie ascendentă",
+"areflexie",
+"slăbiciune",
+"furnicături",
+"postinfecțios"
+],
+"ref": "EAN/PNS 2023"
+},
+{
+"id": "112",
+"sp": "neuro",
+"t": "Criză miastenică",
+"s": "Miastenie cu insuficiență respiratorie sau de deglutiție",
+"sev": "max",
+"k": [
+[
+"< 20 ml/kg",
+"capacitate vitală: ATI"
+],
+[
+"< 15 ml/kg",
+"intubează"
+],
+[
+"2 g/kg",
+"IVIG total, în 2-5 zile"
+]
+],
+"ask": [
+"Capacitate vitală și presiune inspiratorie la 2-4 h",
+"Flexia gâtului, numără până la 20 într-o respirație, deglutiție",
+"Gazometrie: creșterea CO2 e tardivă",
+"Declanșator: infecție, medicament nou, operație",
+"Radiografie toracică"
+],
+"pearl": "Pacientul pare calm pentru că mușchii feței nu exprimă suferința.",
+"steps": [
+{
+"h": "Susține devreme respirația",
+"d": [],
+"n": "Ridică-l în șezut, aspirație, VNI înainte ca CO2 să depășească 45 mmHg dacă secrețiile sunt controlate. Intubează electiv."
+},
+{
+"h": "Intubație",
+"d": [
+"Rocuroniu · 0,6 mg/kg i.v.",
+"Ketamină · 1-2 mg/kg i.v."
+],
+"n": "Rocuroniu la jumătate din doza obișnuită: foarte sensibil și prelungit. Antagonizare: sugammadex 2-4 mg/kg i.v."
+},
+{
+"h": "Oprește piridostigmina",
+"d": [],
+"n": "Cât e intubat sau plin de secreții. Reia când se ameliorează."
+},
+{
+"h": "Imunoterapie rapidă, alege una",
+"d": [
+"Plasmafereză · 5 ședințe",
+"Imunoglobulină · 0,4 g/kg/zi i.v., 5 zile"
+],
+"n": "Plasmafereza acționează mai repede. Ritm inițial lent la IVIG."
+},
+{
+"h": "Tratează infecția",
+"d": [
+"Ceftriaxonă · 2 g i.v. zilnic"
+],
+"n": "În 100 ml în 30 min. Alege medicamente care nu blochează joncțiunea neuromusculară."
+}
+],
+"warn": [
+"Fluorochinolone, macrolide, aminoglicozide, magneziu i.v., betablocante: insuficiență respiratorie",
+"Corticoizi în doze mari fără cale aeriană securizată",
+"Să te bazezi pe SpO2 sau gazometrie",
+"Succinilcolină în doză normală: răspuns imprevizibil"
+],
+"call": [
+"Capacitate vitală sub 20 ml/kg sau deglutiție slabă → ATI",
+"Orice criză → neurolog pentru plasmafereză sau IVIG"
+],
+"out": [
+"Evoluția capacității vitale",
+"Medicamentele noi revizuite unul câte unul",
+"Factor declanșator tratat",
+"Nimic per os dacă înghite prost"
+],
+"kw": [
+"ptoză",
+"diplopie",
+"disfagie",
+"miastenia gravis",
+"insuficiență respiratorie"
+],
+"ref": "MGFA international consensus 2016 and 2020"
+},
+{
+"id": "113",
+"sp": "neuro",
+"t": "Compresie medulară acută",
+"s": "Picioare slăbite, nivel senzitiv, retenție sau anestezie în șa",
+"sev": "max",
+"k": [
+[
+"16 mg",
+"dexametazonă dacă e metastatică"
+],
+[
+"> 200 ml",
+"reziduu: suspectează coada de cal"
+],
+[
+"Toată coloana",
+"RMN, nu doar nivelul dureros"
+]
+],
+"ask": [
+"RMN de coloană completă, de urgență",
+"Reziduu vezical, sensibilitate perineală, tonus anal",
+"Ora exactă când au slăbit picioarele",
+"CRP, hemoculturi dacă are febră, INR",
+"Cancer, droguri injectabile, anticoagulante"
+],
+"pearl": "Cine intră în operație mergând iese mergând. Cine ajunge paralizat rar își revine.",
+"steps": [
+{
+"h": "Protejează coloana",
+"d": [],
+"n": "Culcat, aliniat, dacă e instabilă sau traumatică. Sondă urinară dacă are retenție."
+},
+{
+"h": "Metastază cu deficit",
+"d": [
+"Dexametazonă · 16 mg p.o. sau i.v."
+],
+"n": "I.v. în 5 min. Apoi 16 mg zilnic în 1-2 prize până la operație sau radioterapie."
+},
+{
+"h": "Abces epidural: culturi, apoi antibiotic",
+"d": [
+"Vancomicină · 25-30 mg/kg i.v.",
+"Ceftriaxonă · 2 g i.v. la 12 h"
+],
+"n": "Vancomicină cu 15 mg/min sau mai lent. Ceftriaxonă în 30 min. Fără întârziere dacă are deficit sau sepsis."
+},
+{
+"h": "Hematom epidural",
+"d": [],
+"n": "Antagonizează imediat anticoagulantul și operează."
+},
+{
+"h": "Durere",
+"d": [
+"Morfină · 2-5 mg i.v.",
+"Paracetamol · 1 g i.v."
+],
+"n": "Morfină la 5-10 min până la efect. Paracetamol în 15 min."
+}
+],
+"warn": [
+"Să aștepți incontinența: e semn tardiv",
+"RMN doar lombar la slăbiciune de picioare",
+"Metilprednisolon în doze mari de rutină în traumă",
+"Corticoizi înainte de biopsie dacă limfomul e probabil și nu are deficit"
+],
+"call": [
+"Compresie confirmată → chirurgie spinală acum",
+"Metastatică → oncologie și radioterapie în aceeași zi"
+],
+"out": [
+"Forță, nivel și sfinctere notate cu ora",
+"Vezică golită",
+"RMN făcut sau transfer acceptat"
+],
+"kw": [
+"coadă de cal",
+"parapareză",
+"retenție de urină",
+"durere de spate",
+"abces epidural",
+"metastază"
+],
+"ref": "NICE NG234 2023, IDSA vertebral osteomyelitis 2015"
+},
+{
+"id": "114",
+"sp": "neuro",
+"t": "Hipertensiune intracraniană și herniere",
+"s": "Scade conștiența, pupilă dilatată, posturi patologice",
+"sev": "max",
+"k": [
+[
+"Capul la 30°",
+"gâtul drept, primul pas"
+],
+[
+"0,5-1 g/kg",
+"manitol"
+],
+[
+"PaCO2 30-35",
+"doar ca punte"
+]
+],
+"ask": [
+"Glasgow și pupile la 15 min",
+"CT imediat ce calea aeriană e sigură",
+"Sodiu, osmolalitate, glicemie, gazometrie",
+"Coagulare și anticoagulante"
+],
+"pearl": "Bradicardie cu hipertensiune și respirație neregulată: deja herniază.",
+"steps": [
+{
+"h": "Măsuri simple",
+"d": [],
+"n": "Capul la 30°, gâtul pe linia mediană, slăbește gulerul și fixarea sondei. SpO2 ≥ 94%, TAs ≥ 110 mmHg."
+},
+{
+"h": "Cale aeriană, Glasgow ≤ 8",
+"d": [
+"Propofol · 1-2 mg/kg i.v.",
+"Rocuroniu · 1,2 mg/kg i.v."
+],
+"n": "Dacă TA e mică: ketamină 1-2 mg/kg i.v. în loc de propofol. Evită hipotensiunea."
+},
+{
+"h": "Terapie osmotică, alege una",
+"d": [
+"Manitol 20% · 0,5-1 g/kg i.v.",
+"NaCl 3% · 250 ml i.v.",
+"NaCl 23,4% · 30 ml i.v."
+],
+"n": "În 10-20 min. 23,4% doar pe cateter central. Dacă e hipotensiv, folosește ser hipertonic."
+},
+{
+"h": "Pupila tot dilatată",
+"d": [],
+"n": "Hiperventilează la PaCO2 30-35 mmHg doar în drum spre operație."
+},
+{
+"h": "Edem tumoral",
+"d": [
+"Dexametazonă · 10 mg i.v."
+],
+"n": "Apoi 4 mg la 6 h. Nu în AVC, hemoragie sau traumatism."
+}
+],
+"warn": [
+"Puncție lombară înainte de CT",
+"Soluții hipotone sau cu glucoză",
+"Hiperventilație prelungită: provoacă ischemie",
+"Nitroprusiat sau scăderea TA dintr-un reflex Cushing"
+],
+"call": [
+"Orice semn de herniere → neurochirurg acum, chiar înainte de rezultatul CT",
+"Hidrocefalie → drenaj ventricular"
+],
+"out": [
+"Pupile reverificate după fiecare doză",
+"Sodiu sub 155-160 mEq/l",
+"TAM ≥ 80 mmHg",
+"Diureză pe sondă după manitol"
+],
+"kw": [
+"herniere",
+"anizocorie",
+"reflex Cushing",
+"hipertensiune intracraniană",
+"comă"
+],
+"ref": "Neurocritical Care Society ENLS, Brain Trauma Foundation 2016"
+},
+{
+"id": "115",
+"sp": "neuro",
+"t": "Comă de cauză necunoscută",
+"s": "Glasgow ≤ 8 fără o cauză clară",
+"sev": "max",
+"k": [
+[
+"Glicemie",
+"în primul minut"
+],
+[
+"Pupile",
+"structurală sau toxică?"
+],
+[
+"Bazilara",
+"AVC-ul care se ratează"
+]
+],
+"ask": [
+"Glicemie la pat",
+"Pupile, poziția ochilor, răspuns pe fiecare parte",
+"Gazometrie cu CO și lactat, sodiu, calciu, amoniac",
+"EKG: QRS și QT",
+"CT plus angio-CT"
+],
+"pearl": "CT normal: artera bazilară, status nonconvulsiv, toxic, infecție.",
+"steps": [
+{
+"h": "ABC și gât",
+"d": [],
+"n": "Oxigen, temperatură, guler dacă e posibil traumatism."
+},
+{
+"h": "Ce poate fi reversat acum",
+"d": [
+"Glucoză · 25 g i.v.",
+"Naloxonă · 0,04-0,4 mg i.v.",
+"Tiamină · 200 mg i.v."
+],
+"n": "Glucoză dacă glicemia e sub 60 mg/dl (3,3 mmol/l). Naloxonă la 2-3 min dacă respiră rar. Tiamină în 100 ml în 30 min."
+},
+{
+"h": "Nu își protejează calea aeriană",
+"d": [
+"Ketamină · 1-2 mg/kg i.v.",
+"Rocuroniu · 1,2 mg/kg i.v."
+],
+"n": "Notează examenul neurologic înainte de curarizare."
+},
+{
+"h": "Febră sau fără explicație",
+"d": [
+"Ceftriaxonă · 2 g i.v.",
+"Vancomicină · 25-30 mg/kg i.v.",
+"Aciclovir · 10 mg/kg i.v."
+],
+"n": "Întâi dexametazonă 10 mg i.v. Ceftriaxonă în 30 min, aciclovir în 1 h, vancomicină cu 15 mg/min sau mai lent. Peste 50: adaugă ampicilină 2 g i.v."
+},
+{
+"h": "Deviația ochilor sau fasciculații subtile",
+"d": [
+"Lorazepam · 4 mg i.v."
+],
+"n": "În 2 min. Tratează ca status și cere EEG."
+}
+],
+"warn": [
+"Flumazenil ca test: convulsii",
+"Să dai vina pe alcool fără CT sau glicemie",
+"CT cu cale aeriană neprotejată",
+"Fără angio-CT la semne de trunchi cerebral"
+],
+"call": [
+"Ocluzie bazilară → centru de trombectomie",
+"Masă sau herniere → neurochirurg",
+"Fără cauză → ATI, puncție, EEG"
+],
+"out": [
+"Glasgow și pupile la 15 min",
+"Anamneză: medicamente, droguri, când a fost văzut bine",
+"Cauza sau planul scris"
+],
+"kw": [
+"inconștient",
+"nu răspunde",
+"Glasgow mic",
+"stupor",
+"supradozaj"
+],
+"ref": "Neurocritical Care Society ENLS coma, IDSA meningitis 2004"
+},
+{
+"id": "116",
+"sp": "neuro",
+"t": "Paralizie Bell",
+"s": "Toată jumătatea feței, inclusiv fruntea",
+"sev": "mod",
+"k": [
+[
+"Fruntea",
+"afectată: periferică"
+],
+[
+"72 h",
+"ca să începi corticoizii"
+],
+[
+"Ochiul",
+"e ce se pierde"
+]
+],
+"ask": [
+"Poate încreți fruntea și închide ochiul?",
+"Restul examenului neurologic, inclusiv mersul",
+"Caută vezicule în ureche și pe palat",
+"Glicemie dacă e diabetic",
+"Debut: în ore, nu în luni"
+],
+"pearl": "Dacă fruntea e cruțată, e AVC până la proba contrarie.",
+"steps": [
+{
+"h": "Confirmă că e periferică și izolată",
+"d": [],
+"n": "Orice slăbiciune de membre, diplopie, vertij sau dizartrie: protocol AVC."
+},
+{
+"h": "Corticoid în primele 72 h",
+"d": [
+"Prednison · 60 mg p.o. zilnic"
+],
+"n": "5 zile, apoi scade cu 10 mg pe zi (10 zile în total). Alternativă: prednisolon 50 mg p.o. zilnic timp de 10 zile."
+},
+{
+"h": "Paralizie severă sau completă: adaugă antiviral",
+"d": [
+"Valaciclovir · 1 g p.o. la 8 h"
+],
+"n": "7 zile. Niciodată singur. Ajustează în insuficiență renală."
+},
+{
+"h": "Vezicule sau otalgie severă (Ramsay Hunt)",
+"d": [
+"Valaciclovir · 1 g p.o. la 8 h",
+"Prednison · 60 mg p.o. zilnic"
+],
+"n": "7-10 zile, control ORL."
+},
+{
+"h": "Protejează ochiul",
+"d": [],
+"n": "Lacrimi artificiale la 1-2 h ziua, unguent și bandă adezivă noaptea, ochelari afară."
+}
+],
+"warn": [
+"Să uiți protecția ochiului: ulcer cornean",
+"Antiviral fără corticoid",
+"Să nu verifici glicemia la diabetici sub corticoizi",
+"Să numești Bell o paralizie lent progresivă sau bilaterală"
+],
+"call": [
+"Ochi roșu sau dureros → oftalmolog în 24 h",
+"Bilaterală, recurentă sau cu alți nervi → neurolog"
+],
+"out": [
+"Restul examenului normal",
+"Instrucțiuni pentru ochi date și înțelese",
+"Control în 1-2 săptămâni",
+"Fără recuperare la 3 luni → specialist"
+],
+"kw": [
+"paralizie facială",
+"gură strâmbă",
+"nu poate închide ochiul",
+"Ramsay Hunt",
+"față căzută"
+],
+"ref": "AAO-HNS Bell's palsy 2013, AAN 2012"
+},
+{
+"id": "117",
+"sp": "psiq",
+"t": "Pacientul agitat",
+"s": "Pericol pentru sine sau alții, nu se calmează cu vorba",
+"sev": "high",
+"k": [
+[
+"5 min",
+"încearcă întâi să vorbești"
+],
+[
+"Glicemie",
+"și SpO2: mereu"
+],
+[
+"15 min",
+"reevaluează după fiecare doză"
+]
+],
+"ask": [
+"Glicemie, SpO2, temperatură, puls cât mai repede",
+"Medical? Febră, dezorientare, funcții vitale anormale, peste 45 fără antecedente",
+"Alcool, stimulante, sevraj",
+"EKG după ce se calmează: QTc"
+],
+"pearl": "Fără antecedente psihiatrice: cauză medicală până la proba contrarie.",
+"steps": [
+{
+"h": "Dezescaladează",
+"d": [],
+"n": "Vorbește o singură persoană, la două lungimi de braț, ieșire liberă, oferă opțiuni. Paza să nu se vadă."
+},
+{
+"h": "Acceptă medicație orală",
+"d": [
+"Lorazepam · 1-2 mg p.o.",
+"Olanzapină · 10 mg p.o."
+],
+"n": "Alege unul. Lorazepam: sevraj sau stimulante. Olanzapină: psihoză."
+},
+{
+"h": "Refuză: intramuscular, alege unul",
+"d": [
+"Droperidol · 5 mg i.m. + midazolam · 5 mg i.m.",
+"Haloperidol · 5 mg i.m. + midazolam · 5 mg i.m.",
+"Olanzapină · 10 mg i.m. singură"
+],
+"n": "Repetă o dată după 15-20 min la nevoie (olanzapină: după 2 h). Peste 65 sau fragil: jumătate de doză sau mai puțin."
+},
+{
+"h": "Pericol imediat de viață",
+"d": [
+"Ketamină · 4 mg/kg i.m.",
+"Ketamină · 1 mg/kg i.v."
+],
+"n": "I.v. în 1-2 min. Doar dacă ești gata să intubezi."
+},
+{
+"h": "După orice sedare",
+"d": [],
+"n": "Pe o parte, SpO2 și capnografie, TA la 5-15 min, contenția scoasă devreme."
+}
+],
+"warn": [
+"Contenție cu fața în jos sau presiune pe torace: ucide",
+"Olanzapină i.m. cu benzodiazepină parenterală sau alcool: stop cardiorespirator",
+"Benzodiazepină la un pacient beat, fără monitorizare",
+"Să nu cauți niciodată cauza"
+],
+"call": [
+"Temperatură peste 39 °C, rigiditate sau sedare profundă → ATI",
+"Cauză medicală exclusă → psihiatru"
+],
+"out": [
+"Glicemie, temperatură și EKG făcute",
+"Ora și motivul contenției notate",
+"Monitorizare continuă cât e sedat"
+],
+"kw": [
+"agresiv",
+"violent",
+"agitație",
+"agitat",
+"contenție",
+"sedare"
+],
+"ref": "ACEP severe agitation 2023, Project BETA 2012"
+},
+{
+"id": "118",
+"sp": "psiq",
+"t": "Delirium la vârstnic",
+"s": "Confuzie acută, fluctuantă, cu inatenție",
+"sev": "high",
+"k": [
+[
+"4AT ≥ 4",
+"delirium probabil"
+],
+[
+"Ore-zile",
+"debut, și fluctuează"
+],
+[
+"Cauza",
+"e tratamentul"
+]
+],
+"ask": [
+"Glicemie, SpO2, temperatură, vezică și rect",
+"Lista de medicamente: anticolinergice, benzodiazepine, opioide",
+"Sodiu, calciu, creatinină, hemogramă, urină dacă are simptome",
+"EKG, radiografie toracică. CT la cădere, anticoagulant sau deficit"
+],
+"pearl": "Și pacientul liniștit, somnolent, are delirium și are cel mai prost prognostic.",
+"steps": [
+{
+"h": "Caută și tratează cauza",
+"d": [],
+"n": "Infecție, retenție, constipație, durere, hipoxie, infarct, medicamente, sevraj."
+},
+{
+"h": "Tratează întâi durerea",
+"d": [
+"Paracetamol · 1 g p.o."
+],
+"n": "La 8 h, max. 3 g/zi. Sub 50 kg: 15 mg/kg pe doză."
+},
+{
+"h": "Fără medicamente",
+"d": [],
+"n": "Ochelari, aparat auditiv, familie, lumină ziua, mers, apă, scoate liniile și sondele."
+},
+{
+"h": "Doar dacă e periculos sau suferă",
+"d": [
+"Haloperidol · 0,5 mg p.o. sau i.m.",
+"Olanzapină · 2,5 mg p.o."
+],
+"n": "Alege unul. Se poate repeta după 30-60 min. Întâi EKG."
+},
+{
+"h": "Parkinson sau demență cu corpi Lewy",
+"d": [
+"Quetiapină · 12,5-25 mg p.o."
+],
+"n": "Niciodată haloperidol."
+}
+],
+"warn": [
+"Haloperidol 5 mg la un vârstnic",
+"Benzodiazepine, cu excepția sevrajului de alcool sau sedative",
+"Să tratezi bacteriuria asimptomatică drept cauză",
+"Contenție fizică sau sondă pentru comoditate"
+],
+"call": [
+"Sepsis, deficit sau Glasgow în scădere → camera de resuscitare, CT",
+"Cauză necunoscută → internare, geriatrie sau medicină internă"
+],
+"out": [
+"Cauza notată",
+"Vezică verificată și durere tratată",
+"QTc sub 500 ms",
+"Familia informată: nu e demență"
+],
+"kw": [
+"confuzie",
+"dezorientare",
+"vârstnic",
+"agitație seara",
+"hipoactiv",
+"agitație"
+],
+"ref": "NICE CG103, SIGN 157"
+},
+{
+"id": "119",
+"sp": "psiq",
+"t": "Psihoză acută",
+"s": "Delir sau halucinații cu conștiența clară",
+"sev": "high",
+"k": [
+[
+"Întâi organic",
+"dacă e primul episod sau peste 40"
+],
+[
+"Voci",
+"întreabă: îi dau ordine?"
+],
+[
+"QTc",
+"înainte de antipsihotic"
+]
+],
+"ask": [
+"Funcții vitale, temperatură, glicemie",
+"Orientare și atenție: dacă sunt afectate, e delirium",
+"Droguri, corticoizi, dopaminergice, sevraj",
+"Examen neurologic. CT la prim episod cu elemente atipice",
+"Test de sarcină, EKG, ionogramă, TSH"
+],
+"pearl": "Halucinațiile vizuale cu atenție fluctuantă arată spre o cauză medicală.",
+"steps": [
+{
+"h": "Cameră sigură",
+"d": [],
+"n": "Scoate obiectele, doi membri ai echipei, fraze scurte, nu contrazice delirul."
+},
+{
+"h": "Acceptă tratament oral, alege unul",
+"d": [
+"Olanzapină · 10 mg p.o.",
+"Risperidonă · 2 mg p.o."
+],
+"n": "Primul episod: începe cu jumătate de doză. Lorazepam 1-2 mg p.o. dacă e foarte anxios."
+},
+{
+"h": "Refuză și există risc",
+"d": [
+"Haloperidol · 5 mg i.m.",
+"Lorazepam · 2 mg i.m."
+],
+"n": "Ambele împreună. Alternativă: olanzapină 10 mg i.m. singură. Reevaluează la 15-30 min."
+},
+{
+"h": "Mut, rigid, menține posturi: catatonie",
+"d": [
+"Lorazepam · 1-2 mg i.v."
+],
+"n": "Lent, în 2 min. Ameliorarea în 10-30 min o susține. Oprește antipsihoticele."
+}
+],
+"warn": [
+"Să îl declari psihiatric fără temperatură, glicemie și testarea atenției",
+"Să ratezi encefalita autoimună: tânăr, convulsii, mișcări anormale",
+"Externare fără să întrebi de suicid și de ordine de a face rău",
+"Antipsihotic în catatonie: poate declanșa sindrom malign"
+],
+"call": [
+"Risc pentru sine sau alții ori prim episod → psihiatru înainte de externare",
+"Febră, convulsii sau conștiență fluctuantă → internare medicală, puncție lombară"
+],
+"out": [
+"Riscul de suicid și de violență notat",
+"EKG și glicemie revizuite",
+"Adult responsabil prezent",
+"Distonie căutată după haloperidol"
+],
+"kw": [
+"halucinații",
+"delir",
+"voci",
+"paranoia",
+"schizofrenie",
+"manie"
+],
+"ref": "NICE CG178, ACEP adult psychiatric patient 2017"
+},
+{
+"id": "120",
+"sp": "psiq",
+"t": "Risc de suicid",
+"s": "Tentativă, plan sau gânduri de moarte",
+"sev": "high",
+"k": [
+[
+"Întreabă direct",
+"nu îi sădești ideea"
+],
+[
+"Niciodată singur",
+"până e evaluat"
+],
+[
+"Paracetamol",
+"concentrație la orice supradozaj"
+]
+],
+"ask": [
+"Idei, plan, mijloace, intenție, tentative anterioare",
+"Ce a luat, cât, la ce oră",
+"Paracetamolemie, EKG, glicemie, test de sarcină",
+"Alcool, psihoză, cu cine locuiește"
+],
+"pearl": "Letalitatea metodei nu măsoară intenția: întreabă ce se aștepta să se întâmple.",
+"steps": [
+{
+"h": "Întâi corpul",
+"d": [],
+"n": "Tratează supradozajul, plaga sau spânzurarea. Vezi protocolul pacientului intoxicat."
+},
+{
+"h": "Supraveghere continuă",
+"d": [],
+"n": "O persoană desemnată. Îndepărtează medicamente, curele, lame și șnururi."
+},
+{
+"h": "Vorbiți între patru ochi, când e treaz",
+"d": [],
+"n": "Folosește un instrument structurat (C-SSRS), apoi vorbește cu familia."
+},
+{
+"h": "Suferință severă",
+"d": [
+"Lorazepam · 1 mg p.o."
+],
+"n": "Doză unică. Nu dacă e intoxicat sau sedat."
+},
+{
+"h": "Dacă e sigur să plece acasă",
+"d": [],
+"n": "Plan de siguranță scris, mijloace îndepărtate, cineva alături, programare în 7 zile."
+}
+],
+"warn": [
+"Să te bazezi pe o scală sau pe o promisiune ca să externezi",
+"Evaluare cât e încă intoxicat",
+"Externare cu o cutie plină de triciclice sau fără să întrebi de arme de foc",
+"„Vrea atenție”: fraza dinaintea multor decese"
+],
+"call": [
+"Plan cu intenție, metodă violentă, psihoză sau fără sprijin → psihiatru și internare",
+"A luat paracetamol, triciclice, blocant de calciu sau betablocant → toxicolog"
+],
+"out": [
+"Apt din punct de vedere medical",
+"Riscul și raționamentul notate",
+"Însoțitorul și mijloacele rezolvate",
+"Programare cu dată și oră"
+],
+"kw": [
+"ideație suicidară",
+"automutilare",
+"supradozaj",
+"depresie",
+"tentativă"
+],
+"ref": "NICE NG225 2022, ACEP adult psychiatric patient 2017"
+},
+{
+"id": "121",
+"sp": "psiq",
+"t": "Atac de panică",
+"s": "Frică maximă în 10 min, cu investigații normale",
+"sev": "mod",
+"k": [
+[
+"10 min",
+"până la vârf"
+],
+[
+"EKG",
+"la fiecare pacient"
+],
+[
+"Excludere",
+"așa se pune diagnosticul"
+]
+],
+"ask": [
+"EKG, SpO2, temperatură, frecvență respiratorie",
+"Glicemie",
+"Risc de embolie pulmonară, boală coronariană, astm",
+"Droguri, cofeină, sevraj alcoolic, tiroidă",
+"Troponină dacă are durere toracică și factori de risc"
+],
+"pearl": "SpO2 e normală în panică: dacă e mică, caută altceva.",
+"steps": [
+{
+"h": "Întâi exclude ce ucide",
+"d": [],
+"n": "Embolie, infarct, aritmie, astm, hipoglicemie, sevraj."
+},
+{
+"h": "Calmează și rărește respirația",
+"d": [],
+"n": "Loc liniștit. Inspiră pe nas 4 s, expiră pe gură 6 s, împreună cu medicul."
+},
+{
+"h": "Explică ce se întâmplă",
+"d": [],
+"n": "Simptomele sunt reale, trec în 20-30 min și nu duc la moarte sau nebunie."
+},
+{
+"h": "Nu se liniștește",
+"d": [
+"Lorazepam · 1 mg p.o."
+],
+"n": "Doză unică, 0,5 mg la vârstnici. Alternativă: diazepam 5 mg p.o."
+},
+{
+"h": "La externare",
+"d": [],
+"n": "Trimitere la terapie cognitiv-comportamentală și, dacă e recurent, un ISRS prin medicul de familie."
+}
+],
+"warn": [
+"Respirație într-o pungă de hârtie: hipoxie",
+"Diagnostic de panică cu o tahicardie care nu cedează",
+"Externare cu o cutie de benzodiazepine",
+"Prim episod peste 40: medical până la proba contrarie"
+],
+"call": [
+"EKG anormal, SpO2 sub 95% sau sincopă → investigații medicale",
+"Idei de suicid → psihiatru"
+],
+"out": [
+"Funcții vitale revenite la normal",
+"EKG normal și semnat",
+"Întrebat despre suicid și alcool",
+"Control stabilit"
+],
+"kw": [
+"anxietate",
+"palpitații",
+"hiperventilație",
+"furnicături",
+"frică de moarte",
+"apăsare în piept"
+],
+"ref": "NICE CG113"
+},
+{
+"id": "122",
+"sp": "psiq",
+"t": "Distonie acută",
+"s": "Spasm brusc dureros după un antipsihotic sau antiemetic",
+"sev": "mod",
+"k": [
+[
+"< 5 zile",
+"de la medicament, de obicei ore"
+],
+[
+"10-20 min",
+"până la răspuns i.v."
+],
+[
+"Stridor",
+"laringiană: urgență"
+]
+],
+"ask": [
+"Haloperidol, metoclopramid, droperidol, proclorperazină în ultimele zile",
+"Conștient și orientat? Da, în distonie",
+"Stridor, voce, SpO2",
+"Temperatură și rigiditate: sindrom malign?"
+],
+"pearl": "Dacă cedează la un anticolinergic, diagnosticul e confirmat.",
+"steps": [
+{
+"h": "Cale aeriană",
+"d": [],
+"n": "Stridor sau SpO2 mică: oxigen, tratament i.v. acum și echipa de cale aeriană."
+},
+{
+"h": "Anticolinergic, alege unul",
+"d": [
+"Difenhidramină · 25-50 mg i.v.",
+"Benztropină · 1-2 mg i.v.",
+"Biperiden · 2,5-5 mg i.v."
+],
+"n": "I.v. în 2-5 min sau i.m. Repetă o dată după 15-30 min dacă e incomplet."
+},
+{
+"h": "Nu cedează",
+"d": [
+"Diazepam · 5 mg i.v."
+],
+"n": "Lent, în 2 min. Regândește: tetanos, convulsii, calciu mic, stricnină."
+},
+{
+"h": "Previne recidiva, alege unul",
+"d": [
+"Biperiden · 2 mg p.o. la 12 h",
+"Benztropină · 1-2 mg p.o. la 12 h"
+],
+"n": "Timp de 2-3 zile: medicamentul vinovat durează mai mult decât injecția."
+},
+{
+"h": "Oprește vinovatul",
+"d": [],
+"n": "Scrie-l în foaie și spune-i pacientului cum se numește."
+}
+],
+"warn": [
+"Diagnostic de isterie, convulsii sau tetanos fără să întrebi de medicamente",
+"Externare fără 2-3 zile de tratament oral",
+"Metoclopramid din nou, pentru greață",
+"Anticolinergic în glaucom cu unghi închis sau retenție urinară, fără prudență"
+],
+"call": [
+"Spasm laringian → camera de resuscitare",
+"Febră, rigiditate sau confuzie → protocolul de sindrom malign"
+],
+"out": [
+"Fără simptome 1-2 h",
+"Medicament oral dat",
+"Vinovatul notat ca reacție adversă",
+"Nu conduce: sedare"
+],
+"kw": [
+"torticolis",
+"criză oculogiră",
+"trismus",
+"gât înțepenit",
+"limbă scoasă",
+"metoclopramid"
+],
+"ref": "Goldfrank's Toxicologic Emergencies; StatPearls Dystonic Reactions"
+},
+{
+"id": "123",
+"sp": "psiq",
+"t": "Sindrom neuroleptic malign",
+"s": "Febră, rigiditate „în țeavă de plumb” și confuzie sub antipsihotice",
+"sev": "max",
+"k": [
+[
+"Zile",
+"până la debut, nu ore"
+],
+[
+"CK > 1000",
+"U/l, tipic"
+],
+[
+"Oprește",
+"antipsihoticul azi"
+]
+],
+"ask": [
+"Temperatură centrală",
+"CK, creatinină, potasiu, calciu, gazometrie",
+"Leucocite, culturi, puncție lombară dacă e posibilă infecția",
+"Schimbare de doză, injecție depot, levodopa oprită?",
+"EKG"
+],
+"pearl": "Lent, rigid, reflexe diminuate: malign. Rapid, tremor, clonus: serotoninergic.",
+"steps": [
+{
+"h": "Oprește declanșatorul",
+"d": [],
+"n": "Toate blocantele dopaminei, inclusiv metoclopramidul. Dacă s-a oprit levodopa, reia-o."
+},
+{
+"h": "Răcește și hidratează",
+"d": [
+"NaCl 0,9% · 1-2 l i.v."
+],
+"n": "În primele ore, apoi diureză 1-2 ml/kg/h dacă CK e mare. Răcire activă până sub 38,5 °C."
+},
+{
+"h": "Rigiditate și agitație",
+"d": [
+"Lorazepam · 1-2 mg i.v."
+],
+"n": "În 2 min, la 4-6 h."
+},
+{
+"h": "Moderat până la sever",
+"d": [
+"Bromocriptină · 2,5 mg pe sondă sau p.o. la 8 h",
+"Dantrolen · 1-2,5 mg/kg i.v."
+],
+"n": "Dantrolen: fiecare flacon de 20 mg în 60 ml apă sterilă, bolus rapid. Apoi 1 mg/kg la 6 h, max. 10 mg/kg/zi."
+},
+{
+"h": "Peste 41 °C sau nu poate respira",
+"d": [
+"Rocuroniu · 1,2 mg/kg i.v."
+],
+"n": "Intubează și curarizează. Evită succinilcolina: hiperpotasemie."
+}
+],
+"warn": [
+"Mai mult haloperidol pentru agitație",
+"Paracetamol în loc de răcire fizică",
+"Să nu măsori CK la un rigid cu febră",
+"Bromocriptină dacă e posibil sindrom serotoninergic"
+],
+"call": [
+"Toate → ATI",
+"Anurie, potasiu ≥ 6 mEq/l sau acidoză refractară → dializă"
+],
+"out": [
+"Temperatură la 15-30 min",
+"CK, creatinină și potasiu la 6-12 h",
+"Tromboprofilaxie",
+"Fără antipsihotic minimum 2 săptămâni"
+],
+"kw": [
+"SNM",
+"rigiditate",
+"hipertermie",
+"CK mare",
+"haloperidol",
+"confuzie"
+],
+"ref": "Goldfrank's Toxicologic Emergencies, Berman 2011"
+},
+{
+"id": "124",
+"sp": "psiq",
+"t": "Sindrom serotoninergic",
+"s": "Clonus, tremor și agitație după un medicament serotoninergic",
+"sev": "high",
+"k": [
+[
+"Clonus",
+"semnul-cheie, verifică gleznele"
+],
+[
+"< 24 h",
+"de la medicament sau schimbarea dozei"
+],
+[
+"41 °C",
+"intubează și curarizează"
+]
+],
+"ask": [
+"Clonus inductibil, spontan sau ocular (criteriile Hunter)",
+"ISRS, IMAO, tramadol, linezolid, MDMA, albastru de metilen",
+"Temperatură centrală",
+"CK, creatinină, potasiu, gazometrie",
+"EKG: QRS și QT"
+],
+"pearl": "Rigiditate mai mare la picioare decât la brațe, cu clonus și diaree: serotoninergic.",
+"steps": [
+{
+"h": "Oprește orice medicament serotoninergic",
+"d": [],
+"n": "Majoritatea formelor ușoare cedează în 24 h doar cu asta."
+},
+{
+"h": "Agitație, tremor, TA mare",
+"d": [
+"Diazepam · 5-10 mg i.v."
+],
+"n": "În 2-5 min, repetă la 10 min până la efect. Alternativă: lorazepam 2 mg i.v."
+},
+{
+"h": "Moderat sau fără răspuns",
+"d": [
+"Ciproheptadină · 12 mg p.o. sau pe sondă"
+],
+"n": "Apoi 2 mg la 2 h până la ameliorare, apoi 8 mg la 6 h. Max. 32 mg/zi."
+},
+{
+"h": "Hipotensiune",
+"d": [
+"Noradrenalină · 0,05-0,1 mcg/kg/min i.v."
+],
+"n": "8 mg în 250 ml glucoză 5% (32 mcg/ml). Sub IMAO: niciodată dopamină."
+},
+{
+"h": "Peste 41 °C sau rigiditate severă",
+"d": [
+"Rocuroniu · 1,2 mg/kg i.v."
+],
+"n": "Intubează, curarizează și răcește activ. Căldura vine din mușchi."
+}
+],
+"warn": [
+"Fentanil, tramadol sau petidină pentru durere sau sedare",
+"Contenție fizică: crește temperatura și lactatul",
+"Paracetamol pentru febră: nu funcționează",
+"Succinilcolină în hiperpotasemie sau rabdomioliză"
+],
+"call": [
+"Temperatură peste 38,5 °C, rigiditate sau instabil → ATI",
+"Dubiu cu sindromul malign → toxicolog"
+],
+"out": [
+"Clonusul dispare",
+"Temperatură și CK repetate",
+"Observă ≥ 6 h dacă e ușor, 24 h dacă e moderat",
+"Interacțiunea notată"
+],
+"kw": [
+"toxicitate serotoninergică",
+"clonus",
+"tremor",
+"hiperreflexie",
+"ISRS",
+"MDMA",
+"diaree"
+],
+"ref": "Hunter criteria 2003, Boyer NEJM 2005"
+}
+]

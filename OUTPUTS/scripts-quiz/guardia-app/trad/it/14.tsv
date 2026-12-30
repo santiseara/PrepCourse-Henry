@@ -1,0 +1,636 @@
+6610	Ictus ischemico: trombolisi
+6611	Deficit invalidante, visto bene l'ultima volta da meno di 4,5 h
+6612	4,5 h
+6613	da quando visto bene l'ultima volta
+6614	≤ 25 min
+6615	dall'arrivo alla TC cranio
+6616	≤ 60 min
+6617	dall'arrivo al farmaco, idealmente ≤ 30
+6618	Ora esatta in cui è stato visto bene l'ultima volta, NIHSS
+6619	Prima la glicemia: sotto 60 mg/dL (3,3 mmol/L), correggere e rivisitare
+6620	TC, poi angio-TC senza ritardi
+6621	INR e piastrine solo se in anticoagulante o sospetto disturbo
+6622	Contare da quando visto bene l'ultima volta, non da quando trovato.
+6623	PA sopra 185/110? Prima abbassarla
+6624	Labetalolo · 10-20 mg EV
+6625	Urapidil · 12,5-25 mg EV
+6626	Sceglierne uno. Labetalolo in 1-2 min. Nicardipina: aumentare di 2,5 mg/h ogni 5-15 min, max 15 mg/h.
+6627	TC senza sangue: trombolisi (sceglierne uno)
+6628	Tenecteplase · 0,25 mg/kg EV, max 25 mg
+6629	Alteplase · 0,9 mg/kg EV, max 90 mg
+6630	Tenecteplase: bolo unico in 5 s. Alteplase: 10% in 1 min, il resto in 60 min.
+6631	Occlusione di grosso vaso?
+6632	Anche trombectomia, senza aspettare il trombolitico.
+6633	Prime 24 h
+6634	PA sotto 180/105. Controllare ogni 15 min per 2 h, ogni 30 min per 6 h, poi ogni ora.
+6635	Cefalea, vomito o peggioramento dopo il trombolitico?
+6636	Crioprecipitato · 10 unità EV
+6637	Acido tranexamico · 1 g EV
+6638	Fermare l'alteplase, TC urgente. Se sangue: crioprecipitato in 10-30 min, acido tranexamico in 10 min.
+6639	Dose cardiaca di tenecteplase (0,5 mg/kg)
+6640	Antitrombotici nelle 24 h dopo il trombolitico
+6641	INR sopra 1,7, piastrine sotto 100.000/mm³, DOAC nelle ultime 48 h: niente trombolitico senza specialista
+6642	Niente trombolitico: ipodensità estesa, endocardite, dissezione aortica, tumore cerebrale, trauma cranico o neurochirurgia negli ultimi 14 giorni
+6643	Occlusione di grosso vaso → centro per trombectomia subito
+6644	Esordio ignoto o 4,5-24 h con tessuto salvabile → stroke team
+6645	Dose e peso con doppio controllo
+6646	Test di deglutizione prima di assumere per bocca
+6647	TC a 24 h prima degli antitrombotici
+6648	ictus
+6649	bocca storta
+6650	afasia
+6651	emiparesi
+6652	tenecteplase
+6653	alteplase
+6654	Ictus ischemico fuori finestra
+6655	Trombolisi non possibile, o deficit non invalidante
+6656	≤ 24 h
+6657	trombectomia ancora possibile
+6658	trattare la PA solo sopra questo valore
+6659	finestra per iniziare l'aspirina
+6660	TC e angio-TC: occlusione?
+6661	Glicemia al letto
+6662	ECG e troponina: fibrillazione atriale
+6663	Fuori dalla finestra della trombolisi non vuol dire fuori da quella della trombectomia.
+6664	Occlusione entro 24 h?
+6665	Prima chiamare il centro per trombectomia, anche per l'occlusione basilare.
+6666	Test di deglutizione, poi antiaggregante
+6667	Aspirina · 300 mg per os
+6668	Se il test fallisce: 300 mg rettale. Poi 75-100 mg al giorno.
+6669	Ictus minore (NIHSS ≤ 3), non cardioembolico, senza trombolisi
+6670	Al posto del passo 2, entro 24 h. Poi aspirina 75-100 mg + clopidogrel 75 mg al giorno per 21 giorni, poi un solo farmaco.
+6671	PA sopra 220/120?
+6672	Labetalolo · 10 mg EV
+6673	Sceglierne uno. Labetalolo in 1-2 min. Abbassare solo di circa il 15% in 24 h.
+6674	Se sopra 38 °C: ogni 6 h, max 4 g/die. Glicemia 140-180 mg/dL (7,8-10 mmol/L). SpO2 ≥ 94%.
+6675	Abbassare una PA di 180 o 200: estende l'infarto
+6676	Farmaci orali o cibo prima del test di deglutizione
+6677	Eparina a dose piena come terapia di routine
+6678	Doppia antiaggregazione in un infarto esteso
+6679	Occlusione all'angio-TC → centro per trombectomia
+6680	Sonnolenza in un infarto esteso o cerebellare → neurochirurgo e rianimazione
+6681	Test di deglutizione documentato
+6682	Compressione pneumatica se immobile
+6683	Atorvastatina 80 mg per os al giorno se aterosclerotico
+6684	ictus tardivo
+6685	ictus al risveglio
+6686	ictus minore
+6687	trombectomia
+6688	Attacco ischemico transitorio
+6689	Deficit del tutto scomparso, imaging cerebrale senza infarto
+6690	rischio più alto di ictus
+6691	ABCD2 ≥ 4
+6692	21 giorni
+6693	di doppia antiaggregazione
+6694	ECG: fibrillazione atriale
+6695	TC o, meglio, RM in diffusione
+6696	Angio-TC o Doppler dei vasi del collo
+6697	Il rischio crolla se la terapia inizia lo stesso giorno.
+6698	Confermare che non resti alcun deficit
+6699	Deficit persistente: attivare il codice ictus.
+6700	Escludere l'emorragia, poi ABCD2 ≥ 4
+6701	Entro 24 h. Poi aspirina 75-100 mg + clopidogrel 75 mg al giorno per 21 giorni, poi un solo farmaco.
+6702	ABCD2 sotto 4
+6703	Fibrillazione atriale?
+6704	Al posto degli antiaggreganti, una volta esclusa l'emorragia. 2,5 mg se 2 tra: età ≥ 80, peso ≤ 60 kg, creatinina ≥ 1,5 mg/dL (133 micromol/L).
+6705	Ridurre il rischio a lungo termine
+6706	Atorvastatina · 80 mg per os al giorno
+6707	Iniziare la terapia della PA prima della dimissione o subito dopo.
+6708	Dimettere senza imaging delle carotidi
+6709	Chiamare TIA una sincope, confusione o vertigine isolata
+6710	Doppia antiaggregazione per mesi: emorragie senza beneficio
+6711	Affidarsi solo a un ABCD2 basso: stenosi carotidea o FA sono comunque ad alto rischio
+6712	Episodi ripetuti o in aumento → ricovero, stroke team
+6713	Stenosi carotidea sintomatica ≥ 50% → chirurgo vascolare, idealmente entro 2 settimane
+6714	Esame neurologico normale
+6715	ECG e imaging dei vasi rivisti
+6716	Ambulatorio ictus entro 24-48 h o ricovero
+6717	TIA
+6718	mini-ictus
+6719	debolezza transitoria
+6720	amaurosi fugace
+6721	afasia transitoria
+6722	Emorragia intracerebrale
+6723	Sangue alla TC, senza trauma
+6724	130-140 mmHg
+6725	obiettivo di sistolica
+6726	al primo farmaco per la PA e all'antagonista
+6727	≥ 15 ml
+6728	cerebellare: chirurgia
+6729	TC subito, angio-TC se disponibile
+6730	Glasgow, pupille, NIHSS
+6731	Quale anticoagulante, ora dell'ultima dose
+6732	L'ematoma cresce presto: PA e antagonizzazione insieme.
+6733	Intubare se Glasgow ≤ 8 o vie aeree non protette. Testa a 30°.
+6734	Sistolica 140-220: portarla a 130-140
+6735	Sceglierne uno. Labetalolo in 1-2 min. Nicardipina: aumentare di 2,5 mg/h ogni 5-15 min, max 15 mg/h. Obiettivo entro 30-60 min. Sopra 220: più lentamente.
+6736	Warfarin, INR ≥ 2
+6737	CCP a 4 fattori · 25-50 UI/kg EV
+6738	Vitamina K · 10 mg EV
+6739	INR 1,3-1,9: 10-20 UI/kg. Vitamina K in 50 ml di fisiologica in 20-30 min. Senza CCP: plasma 10-15 ml/kg EV.
+6740	Anticoagulante diretto
+6741	Apixaban o rivaroxaban: CCP a 4 fattori · 50 UI/kg EV
+6742	Idarucizumab: due flaconcini da 2,5 g, 5-10 min ciascuno. Non disponibile: CCP 50 UI/kg.
+6743	Eparina
+6744	Protamina · 1 mg ogni 100 UI EV, max 50 mg
+6745	Contare le ultime 2-3 h. In 10 min.
+6746	Scendere sotto 130 mmHg di sistolica
+6747	Aspettare l'INR prima di antagonizzare
+6748	Piastrine per l'aspirina senza chirurgia: dannose
+6749	Steroidi o antiepilettici preventivi
+6750	Cerebellare ≥ 15 ml, idrocefalo o peggioramento → neurochirurgo subito
+6751	Tutti gli altri → stroke unit o rianimazione
+6752	Sistolica 130-140 e stabile
+6753	Ripetere l'INR dopo il CCP
+6754	Ripetere la TC a 6-24 h
+6755	ictus emorragico
+6756	emorragia cerebrale
+6757	La peggiore cefalea della vita, a esordio improvviso
+6758	la TC quasi la esclude
+6759	< 160 mmHg
+6760	sistolica prima del trattamento dell'aneurisma
+6761	60 mg / 4 h
+6762	nimodipina per 21 giorni
+6763	TC senza mdc subito
+6764	TC negativa e oltre 6 h: puntura lombare o angio-TC
+6765	Angio-TC se il sangue è confermato
+6766	ECG, troponina, sodio, coagulazione
+6767	A uccidere è il risanguinamento nelle prime 24 h: chiudere presto l'aneurisma.
+6768	Vie aeree e grado
+6769	Glasgow, pupille, Hunt-Hess. Testa a 30°, stanza tranquilla.
+6770	Paracetamolo · 1 g EV
+6771	Ondansetron · 4 mg EV
+6772	Paracetamolo in 15 min. Fentanil e ondansetron lentamente, in 2 min o più.
+6773	Sistolica sopra 160?
+6774	Sceglierne uno. Labetalolo in 1-2 min. Evitare oscillazioni e ipotensione: PAM sopra 65 mmHg.
+6775	Prevenire l'ischemia tardiva
+6776	Nimodipina · 60 mg per os ogni 4 h
+6777	Per 21 giorni. Se la PA scende: 30 mg ogni 2 h. Da sondino se non deglutisce.
+6778	In anticoagulante?
+6779	Antagonizzare immediatamente, come nell'emorragia intracerebrale.
+6780	Capsule di nimodipina date EV: fatali, solo per os o sondino
+6781	Fermarsi a una TC negativa fatta dopo 6 h
+6782	Chiamarla emicrania perché il dolore è migliorato
+6783	Restrizione idrica per il sodio basso: causa ischemia
+6784	Qualsiasi sangue subaracnoideo → neurochirurgo e centro endovascolare
+6785	Sonnolenza o idrocefalo → derivazione ventricolare esterna subito
+6786	Trattamento dell'aneurisma previsto entro 24 h
+6787	Controlli neurologici ogni ora
+6788	Sodio due volte al giorno
+6789	PA sotto 160 e senza ipotensione
+6790	ESA
+6791	cefalea a rombo di tuono
+6792	rigidità nucale
+6793	aneurisma
+6794	peggiore mal di testa
+6795	Stato epilettico
+6796	Crisi convulsiva ≥ 5 min, o nessun recupero tra le crisi
+6797	5 min
+6798	iniziare la terapia
+6799	20 min
+6800	seconda linea in corso
+6801	40 min
+6802	anestesia e intubazione
+6803	Glicemia nel primo minuto
+6804	Sodio, calcio, magnesio, EGA
+6805	Livelli dei farmaci, test di gravidanza
+6806	TC una volta controllato
+6807	L'errore abituale: prima dose troppo bassa.
+6808	0-5 min: ABC e glicemia
+6809	Glucosio · 25 g EV
+6810	Solo se sotto 60 mg/dL (3,3 mmol/L): 50 ml al 50%. Alcol o malnutrizione: tiamina 100 mg EV.
+6811	Oltre 20 settimane di gravidanza o post-partum: prima il magnesio
+6812	Magnesio solfato · 4 g EV
+6813	In 100 ml in 15-20 min, poi 1 g/h.
+6814	5-20 min: prima linea, sceglierne uno
+6815	Midazolam · 10 mg IM
+6816	Lorazepam · 0,1 mg/kg EV, max 4 mg
+6817	Diazepam · 0,15-0,2 mg/kg EV, max 10 mg
+6818	Midazolam se manca la via EV (sopra 40 kg, una volta). EV in 2-5 min, ripetere una volta dopo 5 min.
+6819	20-40 min: seconda linea, sceglierne uno
+6820	Levetiracetam · 60 mg/kg EV, max 4500 mg
+6821	Valproato · 40 mg/kg EV, max 3000 mg
+6822	Fenitoina · 20 mg/kg EV, max 2000 mg
+6823	Primi due: 100 ml di fisiologica, 10-15 min. Fenitoina: solo fisiologica, max 50 mg/min (25 se anziano o cardiopatico), monitoraggio di ECG e PA.
+6824	Oltre 40 min: terza linea, intubare
+6825	Midazolam · 0,2 mg/kg EV
+6826	Propofol · 1-2 mg/kg EV
+6827	Poi midazolam 0,05-2 mg/kg/h o propofol 1-4 mg/kg/h, con EEG.
+6828	Frazionare la benzodiazepina in 1-2 mg
+6829	Valproato in gravidanza o epatopatia
+6830	Fenitoina per convulsioni da tossici
+6831	Non vedere uno stato non convulsivo
+6832	Nessuna risposta alla seconda linea → rianimazione
+6833	Non si sveglia in 30-60 min → EEG urgente
+6834	Causa identificata
+6835	Farmaco di seconda linea dato anche se la crisi è cessata
+6836	Vie aeree sicure
+6837	convulsione
+6838	epilessia
+6839	attacco epilettico
+6840	post-critico
+6841	stato di male
+6842	Prima crisi convulsiva, già recuperata
+6843	Prima crisi, esame normale, tornato alla condizione di base
+6844	Glicemia
+6845	e sodio per primi
+6846	prima della dimissione nell'adulto
+6847	Nessun farmaco
+6848	se esame obiettivo ed esami sono normali
+6849	Racconto dei testimoni: cosa hanno visto, quanto è durata, come si è ripreso
+6850	Glicemia al letto, sodio, calcio
+6851	Test di gravidanza ed ECG
+6852	TC senza mdc
+6853	Alcol, tramadolo, bupropione, astinenza
+6854	Una singola crisi non provocata non è epilessia e di solito non richiede terapia in PS.
+6855	Era davvero una crisi convulsiva?
+6856	Morso laterale della lingua e confusione dopo: crisi. Pallore, recupero rapido: sincope. Controllare il QT.
+6857	Correggere il fattore scatenante
+6858	Se sotto 60 mg/dL (3,3 mmol/L). Sodio sotto 120 con crisi: vedi protocollo iponatriemia.
+6859	Correlata all'alcol
+6860	Lorazepam · 2 mg EV
+6861	Lentamente in 2 min. Riduce le recidive. Aggiungere tiamina 100 mg EV.
+6862	Lesione alla TC o crisi precedenti?
+6863	Levetiracetam · 500 mg per os ogni 12 h
+6864	Iniziare con il parere del neurologo. Dimezzare se clearance della creatinina sotto 30 ml/min.
+6865	Lorazepam · 4 mg EV
+6866	In 2 min. Seguire il protocollo dello stato epilettico se dura ≥ 5 min.
+6867	Etichettare come epilessia una sincope con scosse
+6868	Dimettere senza ECG o test di gravidanza
+6869	Dimettere con febbre, cefalea, HIV o anticoagulanti senza imaging o puntura lombare se indicati
+6870	Dimenticare una lussazione posteriore di spalla
+6871	Deficit focale, febbre, seconda crisi o recupero incompleto → ricovero
+6872	Lesione alla TC → neurologo o neurochirurgo
+6873	Esame normale e stato mentale di base
+6874	Non guidare, salire in altezza o nuotare da solo fino al controllo
+6875	EEG e RM ambulatoriali
+6876	Dimissione accompagnata
+6877	prima crisi
+6878	morso della lingua
+6879	Quadro noto, esame neurologico normale
+6880	proclorperazina
+6881	tempo di infusione: meno acatisia
+6882	0 oppioidi
+6883	la peggiorano
+6884	È la solita emicrania? Se no, protocollo red flag
+6885	Esame neurologico completo, nuca e temperatura
+6886	Triptani o ergotaminici nelle ultime 24 h
+6887	L'antiemetico tratta il dolore, non solo il vomito.
+6888	Prima linea, sceglierne uno
+6889	Proclorperazina · 10 mg EV
+6890	Metoclopramide · 10 mg EV
+6891	In 50-100 ml di fisiologica in 15 min. Irrequietezza: difenidramina 25 mg EV in 2 min.
+6892	Aggiungere un antinfiammatorio
+6893	Ketorolac · 15-30 mg EV
+6894	In 1-2 min. Non se malattia renale, ulcera, anticoagulazione o gravidanza.
+6895	Nessuna malattia vascolare e nessun triptano da 24 h
+6896	Sumatriptan · 6 mg SC
+6897	Ripetibile una volta dopo 1 h, max 12 mg in 24 h.
+6898	Non migliora, o prima linea se formati
+6899	Blocco del nervo occipitale: bupivacaina 0,5% · 2-3 ml per lato
+6900	Nervo grande occipitale, prima aspirare.
+6901	Ridurre il rischio di recidiva
+6902	Dose singola, in 2-5 min.
+6903	Morfina, idromorfone o tramadolo: meno sollievo e più ritorni
+6904	Triptani in coronaropatia, ictus o ipertensione non controllata
+6905	Triptano entro 24 h da un ergotaminico
+6906	Chiamare emicrania ogni cefalea che migliora
+6907	Deficit nuovo, febbre o diversa dal solito → protocollo cefalea con red flag
+6908	Oltre 72 h o nessuna risposta → neurologo
+6909	Dolore ridotto e tollera i liquidi
+6910	Esame normale ripetuto
+6911	Farmaci per l'attacco ≤ 2 giorni a settimana
+6912	Sa quando tornare
+6913	fotofobia
+6914	aura
+6915	emicrania
+6916	Cefalea a rombo di tuono e con red flag
+6917	Dolore al picco entro 1 min, o qualsiasi red flag
+6918	< 1 min
+6919	al dolore massimo
+6920	cefalea nuova: pensare ad arterite di Horton
+6921	TC normale
+6922	non chiude il caso
+6923	Angio-TC di testa e collo, fase venosa
+6924	Puntura lombare se TC negativa e oltre 6 h
+6925	VES e PCR se oltre 50
+6926	Carbossiemoglobina se più persone stanno male
+6927	Anche dissezione, trombosi venosa e vasocostrizione hanno TC normale.
+6928	Ripassare le red flag
+6929	Febbre, deficit, papilledema, tumore, HIV, gravidanza o post-partum, anticoagulanti, sforzo.
+6930	Febbre o rigidità nucale: non aspettare
+6931	Ceftriaxone · 2 g EV
+6932	Vancomicina · 25-30 mg/kg EV
+6933	Desametasone prima o insieme. Ceftriaxone in 30 min, vancomicina a 15 mg/min o più lenta. Oltre 50 o immunodepresso: ampicillina 2 g EV.
+6934	Oltre 50 con dolore mandibolare o perdita della vista
+6935	Metilprednisolone · 1 g EV
+6936	Prednisone · 60 mg per os
+6937	Perdita della vista: EV in 250 ml in ≥ 1 h, al giorno per 3 giorni. Altrimenti per os.
+6938	Trombosi venosa confermata
+6939	Anche se infarto emorragico. Ogni 24 h se clearance sotto 30 ml/min.
+6940	In 15 min. Niente triptani finché la vasocostrizione non è esclusa.
+6941	Dimettere perché l'analgesia ha funzionato
+6942	Aspettare la biopsia per dare steroidi
+6943	Non vedere un glaucoma acuto: guardare l'occhio
+6944	Cefalea post-partum chiamata cefalea tensiva
+6945	Sangue, dissezione o trombosi → neurochirurgo o stroke team
+6946	Perdita della vista → oculista subito
+6947	Causa definita o esclusa
+6948	Fondo oculare e campo visivo
+6949	Istruzioni chiare per tornare
+6950	cefalea improvvisa
+6951	arterite temporale
+6952	dissezione
+6953	trombosi venosa
+6954	RCVS
+6955	Vertigine acuta
+6956	È l'orecchio o il cervelletto?
+6957	HINTS
+6958	solo se il nistagmo c'è ora
+6959	posizionale: Dix-Hallpike
+6960	Non cammina
+6961	pensare all'ictus
+6962	Continua o ad attacchi? Cosa la scatena?
+6963	Andatura: riesce a sedersi e camminare da solo?
+6964	Continua con nistagmo: HINTS
+6965	Attacchi posizionali: Dix-Hallpike
+6966	Nella vertigine continua il segno cattivo è un head impulse test normale.
+6967	Qualche segno centrale?
+6968	Head impulse normale, nistagmo che cambia direzione, skew verticale, sordità nuova, deficit o non cammina: trattare come ictus.
+6969	Posizionale, canale posteriore
+6970	Manovra di Epley dal lato colpito. Ripetere se persiste. Nessun farmaco necessario.
+6971	Vomito e nausea
+6972	Sceglierne uno. Ondansetron in 2-5 min. Metoclopramide in 15 min.
+6973	Vertigine continua, sollievo breve
+6974	Dimenidrinato · 50 mg EV o IM
+6975	Diazepam · 5 mg per os
+6976	EV in 10 ml di fisiologica in 2 min. Massimo 2-3 giorni: ritarda il compenso.
+6977	Neurite vestibolare entro 72 h
+6978	Prednisone · 60 mg per os al giorno
+6979	5 giorni, poi scalare in 5. Prove deboli: decidere con il paziente.
+6980	TC senza mdc per escludere un ictus posteriore: ne perde la maggior parte
+6981	HINTS in un paziente senza vertigine né nistagmo in quel momento
+6982	Settimane di sedativi
+6983	Dimettere chi non riesce a camminare
+6984	Qualsiasi segno centrale → RM con diffusione e angiografia, neurologo
+6985	Sordità improvvisa → prima l'ictus, poi l'ORL
+6986	Cammina senza aiuto
+6987	HINTS o Dix-Hallpike scritti
+6988	Non guidare finché sintomatico
+6989	capogiro
+6990	VPPB
+6991	neurite vestibolare
+6992	nistagmo
+6993	ictus cerebellare
+6994	Debolezza ascendente con riflessi deboli o assenti
+6995	< 20 ml/kg
+6996	capacità vitale: intubare
+6997	0,4 g/kg
+6998	IVIG al giorno per 5 giorni
+6999	4 settimane
+7000	picco della debolezza
+7001	Capacità vitale e pressione inspiratoria subito, poi ogni 4-6 h
+7002	Riflessi, flessione del collo, deglutizione, andatura
+7003	Potassio, magnesio, fosfato, CK
+7004	Puntura lombare: proteine alte, poche cellule
+7005	Una saturazione normale è una falsa rassicurazione: scende per ultima.
+7006	Riesce a respirare?
+7007	Capacità vitale sotto 20 ml/kg, pressione inspiratoria più debole di -30 cmH2O, espiratoria sotto 40, o calo del 30%: intubazione elettiva.
+7008	Intubazione
+7009	Pronti a forti oscillazioni della PA: ridurre la ketamina se instabile.
+7010	Non cammina da solo, prime 2 settimane
+7011	Immunoglobuline · 0,4 g/kg/die EV
+7012	Per 5 giorni, inizio lento. La plasmaferesi (4-5 sedute, fino a 4 settimane) è equivalente.
+7013	Prevenire e alleviare
+7014	Enoxaparina · 40 mg SC al giorno
+7015	Gabapentin · 300 mg per os ogni 8 h
+7016	Il dolore neuropatico è comune. Adeguare entrambi se insufficienza renale.
+7017	PA o ritmo instabili
+7018	Piccole dosi di farmaci a breve durata. Bradicardia con l'aspirazione: atropina 0,5-1 mg EV.
+7019	Succinilcolina: iperkaliemia fatale
+7020	Corticosteroidi: non aiutano
+7021	Aspettare la puntura lombare: le proteine possono essere normali nella prima settimana
+7022	Combinare plasmaferesi e poi IVIG
+7023	Capacità vitale in calo, debolezza facciale o della deglutizione, disautonomia → rianimazione
+7024	Ogni caso sospetto → neurologo e ricovero
+7025	Capacità vitale registrata ogni 4-6 h
+7026	Deglutizione valutata
+7027	ECG e PA in continuo
+7028	Livello sensitivo o sfinteri → RM spinale
+7029	paralisi ascendente
+7030	areflessia
+7031	debolezza
+7032	formicolio
+7033	post-infettivo
+7034	Crisi miastenica
+7035	Miastenia con insufficienza respiratoria o della deglutizione
+7036	capacità vitale: rianimazione
+7037	< 15 ml/kg
+7038	2 g/kg
+7039	IVIG totali, in 2-5 giorni
+7040	Capacità vitale e pressione inspiratoria ogni 2-4 h
+7041	Flessione del collo, contare fino a 20 in un respiro, deglutizione
+7042	EGA: l'aumento della CO2 è tardivo
+7043	Fattore scatenante: infezione, farmaco nuovo, chirurgia
+7044	Il paziente sembra calmo perché i muscoli facciali non esprimono la sofferenza.
+7045	Sostenere presto il respiro
+7046	Seduto, aspirazione, NIV prima che la CO2 superi 45 mmHg se le secrezioni sono controllate. Intubare in elezione.
+7047	Rocuronio · 0,6 mg/kg EV
+7048	Rocuronio a metà della dose abituale: molto sensibile e prolungato. Antagonista: sugammadex 2-4 mg/kg EV.
+7049	Sospendere la piridostigmina
+7050	Finché intubato o pieno di secrezioni. Riprendere quando migliora.
+7051	Immunoterapia rapida, sceglierne una
+7052	Plasmaferesi · 5 sedute
+7053	Immunoglobuline · 0,4 g/kg/die EV, 5 giorni
+7054	La plasmaferesi agisce più in fretta. IVIG: velocità iniziale lenta.
+7055	Trattare l'infezione
+7056	In 100 ml in 30 min. Scegliere farmaci che non bloccano la giunzione neuromuscolare.
+7057	Fluorochinoloni, macrolidi, aminoglicosidi, magnesio EV, betabloccanti: insufficienza respiratoria
+7058	Steroidi ad alte dosi senza vie aeree sicure
+7059	Affidarsi a SpO2 o EGA
+7060	Succinilcolina a dose normale: risposta imprevedibile
+7061	Capacità vitale sotto 20 ml/kg o deglutizione scarsa → rianimazione
+7062	Ogni crisi → neurologo per plasmaferesi o IVIG
+7063	Andamento della capacità vitale
+7064	Farmaci nuovi rivisti uno per uno
+7065	Niente per bocca se deglutisce male
+7066	ptosi
+7067	diplopia
+7068	disfagia
+7069	miastenia gravis
+7070	Compressione midollare acuta
+7071	Gambe deboli, livello sensitivo, ritenzione o anestesia a sella
+7072	16 mg
+7073	desametasone se metastasi
+7074	> 200 ml
+7075	residuo: sospettare cauda equina
+7076	Rachide in toto
+7077	RM, non solo il livello dolente
+7078	RM di tutto il rachide in emergenza
+7079	Residuo vescicale, sensibilità perineale, tono anale
+7080	Ora esatta in cui le gambe hanno perso forza
+7081	PCR, emocolture se febbre, INR
+7082	Tumore, droghe per via iniettiva, anticoagulanti
+7083	Chi entra in sala camminando ne esce camminando. Chi arriva paralizzato raramente recupera.
+7084	Proteggere il rachide
+7085	Supino e allineato se instabile o trauma. Catetere vescicale se ritenzione.
+7086	Metastasi con deficit
+7087	Desametasone · 16 mg per os o EV
+7088	EV in 5 min. Poi 16 mg al giorno in 1-2 dosi fino a chirurgia o radioterapia.
+7089	Ascesso epidurale: colture, poi antibiotici
+7090	Ceftriaxone · 2 g EV ogni 12 h
+7091	Vancomicina a 15 mg/min o più lenta. Ceftriaxone in 30 min. Nessun ritardo se deficit o sepsi.
+7092	Ematoma epidurale
+7093	Antagonizzare immediatamente l'anticoagulante e operare.
+7094	Morfina · 2-5 mg EV
+7095	Morfina ogni 5-10 min fino all'effetto. Paracetamolo in 15 min.
+7096	Aspettare l'incontinenza: è un segno tardivo
+7097	RM limitata al rachide lombare con debolezza delle gambe
+7098	Metilprednisolone ad alte dosi di routine nel trauma
+7099	Steroidi prima della biopsia se linfoma probabile e nessun deficit
+7100	Compressione confermata → chirurgia spinale subito
+7101	Metastatica → oncologo e radioterapia lo stesso giorno
+7102	Forza, livello e sfinteri scritti con l'ora
+7103	Vescica drenata
+7104	RM eseguita o trasferimento accettato
+7105	cauda equina
+7106	paraparesi
+7107	ritenzione urinaria
+7108	ascesso epidurale
+7109	metastasi
+7110	Ipertensione endocranica ed erniazione
+7111	Coscienza in calo, pupilla dilatata, postura patologica
+7112	Testa a 30°
+7113	collo dritto, primo passo
+7114	0,5-1 g/kg
+7115	mannitolo
+7116	PaCO2 30-35
+7117	solo come ponte
+7118	Glasgow e pupille ogni 15 min
+7119	TC appena le vie aeree sono sicure
+7120	Sodio, osmolalità, glicemia, EGA
+7121	Coagulazione e anticoagulanti
+7122	Bradicardia con ipertensione e respiro irregolare: sta già erniando.
+7123	Misure semplici
+7124	Testa a 30°, collo in asse, allentare collare e fissaggio del tubo. SpO2 ≥ 94%, sistolica ≥ 110 mmHg.
+7125	Vie aeree, Glasgow ≤ 8
+7126	Se PA bassa: ketamina 1-2 mg/kg EV al posto del propofol. Evitare l'ipotensione.
+7127	Terapia osmotica, sceglierne uno
+7128	Mannitolo 20% · 0,5-1 g/kg EV
+7129	Salina 3% · 250 ml EV
+7130	Salina 23,4% · 30 ml EV
+7131	In 10-20 min. 23,4% solo da catetere centrale. Se ipoteso, usare salina ipertonica.
+7132	Pupilla ancora dilatata
+7133	Iperventilare a PaCO2 30-35 mmHg solo mentre si va in sala operatoria.
+7134	Edema tumorale
+7135	Poi 4 mg ogni 6 h. Non in ictus, emorragia o trauma.
+7136	Puntura lombare prima della TC
+7137	Fluidi ipotonici o glucosati
+7138	Iperventilazione prolungata: causa ischemia
+7139	Nitroprussiato, o abbassare la PA di un riflesso di Cushing
+7140	Qualsiasi segno di erniazione → neurochirurgo subito, anche prima del referto TC
+7141	Idrocefalo → derivazione ventricolare
+7142	Pupille ricontrollate dopo ogni dose
+7143	Sodio sotto 155-160 mEq/L
+7144	PAM ≥ 80 mmHg
+7145	Diuresi con catetere dopo mannitolo
+7146	erniazione
+7147	riflesso di Cushing
+7148	Coma di causa ignota
+7149	Glasgow ≤ 8 senza causa chiara
+7150	nel primo minuto
+7151	Pupille
+7152	strutturale o tossico?
+7153	Basilare
+7154	l'ictus che sfugge
+7155	Pupille, posizione degli occhi, risposta per lato
+7156	EGA con CO e lattati, sodio, calcio, ammoniemia
+7157	ECG: QRS e QT
+7158	TC più angio-TC
+7159	TC normale: arteria basilare, crisi non convulsiva, tossico, infezione.
+7160	ABC e collo
+7161	Ossigeno, temperatura, collare se possibile trauma.
+7162	Ciò che si può risolvere subito
+7163	Naloxone · 0,04-0,4 mg EV
+7164	Tiamina · 200 mg EV
+7165	Glucosio se glicemia sotto 60 mg/dL (3,3 mmol/L). Naloxone ogni 2-3 min se respiro lento. Tiamina in 100 ml in 30 min.
+7166	Non protegge le vie aeree
+7167	Registrare l'esame neurologico prima di curarizzare.
+7168	Febbre o nessuna spiegazione
+7169	Aciclovir · 10 mg/kg EV
+7170	Prima desametasone 10 mg EV. Ceftriaxone in 30 min, aciclovir in 1 h, vancomicina a 15 mg/min o più lenta. Oltre 50: aggiungere ampicillina 2 g EV.
+7171	Deviazione degli occhi o piccole scosse
+7172	In 2 min. Trattare come stato epilettico e richiedere EEG.
+7173	Flumazenil come test: convulsioni
+7174	Dare la colpa all'alcol senza TC né glicemia
+7175	TC con vie aeree non protette
+7176	Niente angio-TC con segni di tronco encefalico
+7177	Occlusione basilare → centro per trombectomia
+7178	Massa o erniazione → neurochirurgo
+7179	Nessuna causa trovata → rianimazione, puntura lombare, EEG
+7180	Anamnesi: farmaci, visto bene l'ultima volta
+7181	Causa o piano scritti
+7182	incosciente
+7183	non risponde
+7184	Glasgow basso
+7185	stupor
+7186	overdose
+7187	Paralisi di Bell
+7188	Tutta la metà del viso, fronte compresa
+7189	Fronte
+7190	colpita: periferica
+7191	per iniziare gli steroidi
+7192	L'occhio
+7193	è ciò che si perde
+7194	Riesce a corrugare la fronte e chiudere l'occhio?
+7195	Resto dell'esame neurologico, compresa l'andatura
+7196	Cercare vescicole in orecchio e palato
+7197	Glicemia se diabetico
+7198	Esordio: in ore, non in mesi
+7199	Se la fronte è risparmiata, è un ictus fino a prova contraria.
+7200	Confermare che è periferica e isolata
+7201	Debolezza di un arto, diplopia, vertigine o disartria: protocollo ictus.
+7202	Steroide entro 72 h
+7203	5 giorni, poi ridurre di 10 mg al giorno (10 giorni in totale). Alternativa: prednisolone 50 mg per os al giorno per 10 giorni.
+7204	Paralisi grave o completa: aggiungere antivirale
+7205	Valaciclovir · 1 g per os ogni 8 h
+7206	7 giorni. Mai da solo. Adeguare se insufficienza renale.
+7207	Vescicole o otalgia intensa (Ramsay Hunt)
+7208	7-10 giorni, visita ORL.
+7209	Proteggere l'occhio
+7210	Lacrime artificiali ogni 1-2 h di giorno, pomata e cerotto di notte, occhiali all'aperto.
+7211	Non proteggere l'occhio: ulcera corneale
+7212	Antivirale senza steroide
+7213	Non controllare la glicemia nel diabetico in steroide
+7214	Chiamare paralisi di Bell una paralisi lentamente progressiva o bilaterale
+7215	Occhio rosso o dolente → oculista entro 24 h
+7216	Bilaterale, recidivante o con altri nervi → neurologo
+7217	Resto dell'esame normale
+7218	Istruzioni per l'occhio date e comprese
+7219	Controllo a 1-2 settimane
+7220	Nessun recupero a 3 mesi → specialista
+7221	paralisi facciale
+7222	non chiude l'occhio
+7223	Ramsay Hunt
+7224	bocca storta
+7225	Il paziente agitato
+7226	Pericolo per sé o per gli altri, non si calma con le parole
+7227	prima provare a parlare
+7228	e SpO2: sempre
+7229	rivalutare a ogni dose
+7230	Glicemia, SpO2, temperatura, polso appena possibile
+7231	Organico? Febbre, disorientamento, parametri anormali, oltre 45 senza precedenti
+7232	Alcol, stimolanti, astinenza
+7233	ECG una volta calmo: QTc
+7234	Nessuna storia psichiatrica: organico fino a prova contraria.
+7235	De-escalation
+7236	Parla una sola persona, a due braccia di distanza, uscita libera, offrire scelte. Sicurezza fuori vista.
+7237	Accetta la terapia orale
+7238	Lorazepam · 1-2 mg per os
+7239	Olanzapina · 10 mg per os
+7240	Sceglierne uno. Lorazepam: astinenza o stimolanti. Olanzapina: psicosi.
+7241	Rifiuta: intramuscolo, sceglierne uno
+7242	Droperidolo · 5 mg IM + midazolam · 5 mg IM
+7243	Aloperidolo · 5 mg IM + midazolam · 5 mg IM
+7244	Olanzapina · 10 mg IM da sola
+7245	Ripetere una volta dopo 15-20 min se serve (olanzapina: dopo 2 h). Oltre 65 o fragile: metà dose o meno.

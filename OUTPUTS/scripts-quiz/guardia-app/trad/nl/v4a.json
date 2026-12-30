@@ -1,0 +1,1520 @@
+[
+{
+"id": "141",
+"sp": "trauma",
+"t": "Multitrauma: ABCDE",
+"s": "Hoogenergetisch mechanisme, shock, of letsel in twee of meer regio's",
+"sev": "max",
+"k": [
+[
+"x-A-B-C-D-E",
+"behandel voor je verdergaat"
+],
+[
+"< 3 uur",
+"venster voor tranexaminezuur"
+],
+[
+"1:1:1",
+"plasma, trombocyten, erytrocyten"
+]
+],
+"ask": [
+"eFAST, X-thorax en bekkenfoto op de traumakamer",
+"Kruisproef, bloedbeeld, INR, fibrinogeen",
+"Bloedgas: lactaat, base excess, geïoniseerd calcium",
+"hCG bij vrouwen in de vruchtbare leeftijd"
+],
+"pearl": "Shock bij trauma is bloeding tot het tegendeel bewezen is: thorax, buik, bekken, pijpbeenderen, vloer.",
+"steps": [
+{
+"h": "x · Uitwendige bloeding",
+"d": [],
+"n": "Directe druk, packing, tourniquet met tijd erop geschreven."
+},
+{
+"h": "A · Luchtweg met CWK-bescherming",
+"d": [
+"Ketamine · 1 mg/kg i.v. (0,5 mg/kg bij shock)",
+"Rocuronium · 1,2 mg/kg i.v."
+],
+"n": "Intuberen bij EMV ≤ 8 of bedreigde luchtweg. Bij shock eerst resusciteren."
+},
+{
+"h": "B · Ademhaling",
+"d": [],
+"n": "SpO₂ ≥ 94%. Spanningspneumothorax: nu ontlasten, 4e-5e intercostaalruimte vóór de midaxillaire lijn, dan thoraxdrain."
+},
+{
+"h": "C · Circulatie",
+"d": [
+"Tranexaminezuur · 1 g i.v. in 100 ml fys. zout in 10 min",
+"Dan tranexaminezuur · 1 g i.v. in 500 ml fys. zout in 8 uur",
+"Calciumgluconaat 10% · 30 ml i.v. in 10 min"
+],
+"n": "Twee grote infusen, vroeg bloed, kristalloïden ≤ 1 L. RR syst. 80-90 mmHg tot de bloeding onder controle is."
+},
+{
+"h": "D · Neurologie",
+"d": [],
+"n": "EMV, pupillen, glucose. Bij hoofdtrauma: RR syst. ≥ 110 mmHg."
+},
+{
+"h": "E · Exposure",
+"d": [],
+"n": "Uitkleden, log roll, opwarmen tot ≥ 36 °C."
+}
+],
+"warn": [
+"CT bij een instabiele patiënt",
+"Permissieve hypotensie bij hoofd- of ruggenmergletsel",
+"Liters zout: verdunning, hypothermie",
+"Tranexaminezuur na 3 uur: mogelijk meer sterfte door bloeding"
+],
+"call": [
+"Shock met positieve FAST → nu OK",
+"Geen chirurg, neurochirurg of bloed → vroeg overplaatsen, zonder CT af te ronden"
+],
+"out": [
+"Opnieuw beoordeeld van x tot E",
+"Tetanusstatus nagegaan",
+"Lactaat en geïoniseerd calcium herhaald"
+],
+"kw": [
+"polytrauma",
+"auto-ongeluk",
+"val van hoogte",
+"hemorragische shock",
+"massale transfusie"
+],
+"ref": "ATLS 11th ed. 2025, European major bleeding guideline 2023, CRASH-2"
+},
+{
+"id": "142",
+"sp": "trauma",
+"t": "Ernstig schedelhersenletsel",
+"s": "Hoofdtrauma met EMV ≤ 8 na resuscitatie",
+"sev": "max",
+"k": [
+[
+"EMV ≤ 8",
+"intuberen"
+],
+[
+"RR syst. ≥ 110",
+"één lage meting verslechtert de uitkomst"
+],
+[
+"PaCO₂ 35-40",
+"mmHg, standaard streefwaarde"
+]
+],
+"ask": [
+"Direct CT hersenen en CWK",
+"Glucose, natrium, bloedgas",
+"INR, trombocyten, fibrinogeen, kruisproef",
+"EMV en pupillen vóór sedatie"
+],
+"pearl": "Hypoxie en hypotensie kosten meer hersenweefsel dan de eerste klap. Corrigeer beide vóór de CT.",
+"steps": [
+{
+"h": "Luchtweg en zuurstof",
+"d": [
+"Ketamine · 1-2 mg/kg i.v.",
+"Rocuronium · 1,2 mg/kg i.v."
+],
+"n": "SpO₂ ≥ 94%. CWK-bescherming. Halveer de ketamine bij shock."
+},
+{
+"h": "Bewaak de perfusie",
+"d": [
+"Noradrenaline · 0,05-0,5 mcg/kg/min i.v."
+],
+"n": "Eerst isotoon zout. Noradrenaline: 8 mg in 250 ml glucose 5% (32 mcg/ml)."
+},
+{
+"h": "Binnen 2-3 uur na het letsel",
+"d": [
+"Tranexaminezuur · 1 g i.v. in 100 ml fys. zout in 10 min",
+"Dan tranexaminezuur · 1 g i.v. in 500 ml fys. zout in 8 uur"
+],
+"n": "Meeste winst bij EMV 9-12 of reagerende pupillen. NICE-optie: eenmalig 2 g binnen 2 uur."
+},
+{
+"h": "Wijde lichtstijve pupil of Cushing: inklemming",
+"d": [
+"Hypertoon zout 3% · 250 ml i.v. in 15-20 min",
+"of Mannitol 20% · 0,5-1 g/kg i.v. in 15-20 min"
+],
+"n": "Hoofdeinde 30° omhoog, halskraag los. Kort PaCO₂ 30-35 mmHg, alleen als overbrugging."
+},
+{
+"h": "Voorkom vroege insulten",
+"d": [
+"Levetiracetam · 1 g i.v. in 100 ml fys. zout in 15 min",
+"Dan levetiracetam · 500-1000 mg elke 12 uur"
+],
+"n": "Maximaal 7 dagen zonder insulten."
+}
+],
+"warn": [
+"Corticosteroïden: verhogen de sterfte",
+"Mannitol bij hypotensie: gebruik hypertoon zout",
+"Langdurige hyperventilatie: cerebrale ischemie",
+"Glucose 5% of hypotone vloeistoffen: meer oedeem"
+],
+"call": [
+"Elke EMV ≤ 8, CT-afwijking of ongelijke pupillen → nu neurochirurgie",
+"Geen neurochirurgie in huis → geïntubeerd overplaatsen"
+],
+"out": [
+"EMV en pupillen elke 15 min",
+"Temperatuur < 38 °C",
+"Glucose 100-180 mg/dL (5,6-10 mmol/L)"
+],
+"kw": [
+"traumatisch hersenletsel",
+"coma",
+"anisocorie",
+"inklemming",
+"verhoogde hersendruk"
+],
+"ref": "Brain Trauma Foundation 4th ed. 2016, NICE NG232 2023, CRASH-3"
+},
+{
+"id": "143",
+"sp": "trauma",
+"t": "Licht hoofdtrauma: wie heeft een CT nodig",
+"s": "EMV 13-15 na een klap op het hoofd",
+"sev": "mod",
+"k": [
+[
+"≥ 65 jaar",
+"CT bij bewustzijnsverlies of amnesie"
+],
+[
+"≥ 2 maal braken",
+"hoogrisicocriterium"
+],
+[
+"EMV < 15",
+"op 2 uur: CT"
+]
+],
+"ask": [
+"Exact tijdstip, mechanisme, bewustzijnsverlies, amnesie",
+"Antistolling, plaatjesremmer, stollingsstoornis, alcohol",
+"EMV nu en op 2 uur, neurologisch onderzoek",
+"Nek: ook CT nodig?"
+],
+"pearl": "De Canadese regel geldt alleen bij EMV 13-15 met bewustzijnsverlies, amnesie of desoriëntatie, leeftijd ≥ 16, zonder antistolling en zonder insult.",
+"steps": [
+{
+"h": "CT binnen 1 uur",
+"d": [],
+"n": "EMV < 15 op 2 uur, verdenking open, impressie- of schedelbasisfractuur, ≥ 2 maal braken, insult of focale uitval."
+},
+{
+"h": "CT binnen 8 uur",
+"d": [],
+"n": "Bewustzijnsverlies of amnesie plus: leeftijd ≥ 65, amnesie ≥ 30 min voor het trauma, of gevaarlijk mechanisme (aangereden voetganger, uit voertuig geslingerd, val > 1 m of 5 treden)."
+},
+{
+"h": "Geen criteria",
+"d": [],
+"n": "Geen CT. EMV 15, normaal onderzoek en een verantwoordelijke volwassene thuis → ontslag."
+},
+{
+"h": "Klachten",
+"d": [
+"Paracetamol · 1 g oraal elke 6-8 uur, max 4 g/dag",
+"Ondansetron · 4 mg oraal of i.v. in 2-5 min"
+],
+"n": "Braken blijft een CT-criterium, ook na ondansetron."
+}
+],
+"warn": [
+"Lage EMV aan alcohol wijten: CT als hij niet verbetert",
+"De regel toepassen bij patiënten met antistolling",
+"Schedelfoto om een bloeding uit te sluiten",
+"Ontslag naar huis zonder begeleiding"
+],
+"call": [
+"Elke bloeding of fractuur op CT → neurochirurgie",
+"EMV daalt, opnieuw braken of insult → nu CT herhalen"
+],
+"out": [
+"EMV 15 vastgelegd",
+"Schriftelijke alarmsignalen meegegeven aan begeleider",
+"Relatieve rust 24-48 uur, geen contactsport tot akkoord",
+"CWK vrijgegeven"
+],
+"kw": [
+"hersenschudding",
+"licht traumatisch hoofdletsel",
+"klap op het hoofd",
+"bewustzijnsverlies",
+"Canadian CT Head Rule"
+],
+"ref": "Canadian CT Head Rule 2001, NICE NG232 2023, ACEP 2023"
+},
+{
+"id": "144",
+"sp": "trauma",
+"t": "Hoofdtrauma bij antistolling",
+"s": "Elke klap op het hoofd bij warfarine, DOAC, heparine of dubbele plaatjesremming",
+"sev": "high",
+"k": [
+[
+"CT voor iedereen",
+"ook bij EMV 15"
+],
+[
+"< 1 uur",
+"CT bij elk symptoom of teken"
+],
+[
+"Circa 1%",
+"late bloeding na normale CT"
+]
+],
+"ask": [
+"Middel, dosis en tijdstip van laatste inname",
+"CT hersenen; ook CT CWK bij leeftijd ≥ 65",
+"INR, trombocyten, creatinine",
+"Anti-Xa of trombinetijd indien beschikbaar"
+],
+"pearl": "Een val vanuit stand is genoeg. Een normaal onderzoek sluit een bloeding niet uit.",
+"steps": [
+{
+"h": "CT hersenen",
+"d": [],
+"n": "Binnen 1 uur bij elk alarmteken. Anders binnen 8 uur na het letsel."
+},
+{
+"h": "Focale uitval of lage EMV onder warfarine",
+"d": [],
+"n": "Antagoneer zonder op CT of INR te wachten."
+},
+{
+"h": "Bloeding onder warfarine",
+"d": [
+"4F-PCC · 25-50 IE/kg i.v. op geleide van INR",
+"Vitamine K · 10 mg i.v. in 100 ml fys. zout in 30 min"
+],
+"n": "INR 2-3,9: 25; 4-6: 35; > 6: 50 IE/kg; max 2500 / 3500 / 5000 IE. Snelheid volgens bijsluiter, nooit > 8 ml/min. INR opnieuw na 15-30 min."
+},
+{
+"h": "Bloeding onder DOAC",
+"d": [
+"Dabigatran: idarucizumab · 5 g i.v.",
+"Apixaban, rivaroxaban, edoxaban: 4F-PCC · 2000 IE i.v."
+],
+"n": "Idarucizumab: twee flacons van 2,5 g, elk in 5-10 min."
+},
+{
+"h": "Normale CT en EMV 15",
+"d": [],
+"n": "Ontslag met begeleiding als de INR niet te hoog is. Tot 24 uur observeren bij INR > 3, kwetsbaar of alleen."
+}
+],
+"warn": [
+"Op de INR wachten bij een zichtbare bloeding",
+"Vertrouwen op een normale INR bij DOAC-gebruik",
+"Alleen vitamine K: werkt pas na 6-12 uur",
+"Trombocytentransfusie bij aspirine zonder operatie: kan schaden"
+],
+"call": [
+"Elke intracraniële bloeding → neurochirurgie en IC",
+"Neurologische verandering na normale CT → direct CT herhalen"
+],
+"out": [
+"RR syst. < 160 mmHg bij bloeding, altijd ≥ 110",
+"Schriftelijk plan: antistolling doorgaan of pauzeren",
+"Alarmsignalen uitgelegd"
+],
+"kw": [
+"bloedverdunner",
+"warfarine",
+"DOAC",
+"val bij ouderen",
+"subduraal hematoom"
+],
+"ref": "NICE NG232 2023, ACEP 2023, ACC 2020"
+},
+{
+"id": "145",
+"sp": "trauma",
+"t": "Antistolling antagoneren bij bloeding",
+"s": "Levensbedreigende bloeding of bloeding op kritieke plaats bij antistolling",
+"sev": "max",
+"k": [
+[
+"10 mg i.v.",
+"vitamine K, altijd met PCC"
+],
+[
+"5 g i.v.",
+"idarucizumab bij dabigatran"
+],
+[
+"50 mg",
+"protamine, max per dosis"
+]
+],
+"ask": [
+"Welk middel, dosis, laatste inname",
+"INR, aPTT, trombocyten, fibrinogeen",
+"Creatinine: stapeling van DOAC",
+"Kruisproef, geïoniseerd calcium"
+],
+"pearl": "Een kleine bloeding druk je af, die antagoneer je niet. Wel bij intracranieel, instabiel of niet te stelpen.",
+"steps": [
+{
+"h": "Warfarine",
+"d": [
+"4F-PCC · 25 / 35 / 50 IE/kg i.v.",
+"Vitamine K · 10 mg i.v. in 100 ml fys. zout in 30 min"
+],
+"n": "INR 2-3,9 / 4-6 / > 6. Max 2500 / 3500 / 5000 IE. Snelheid volgens bijsluiter, nooit > 8 ml/min. Intracranieel met INR 1,3-1,9: overweeg 10-20 IE/kg. Geen PCC: plasma 10-15 ml/kg."
+},
+{
+"h": "Dabigatran",
+"d": [
+"Idarucizumab · 5 g i.v. (2 × 2,5 g, elk in 5-10 min)"
+],
+"n": "Niet beschikbaar: 4F-PCC 50 IE/kg of hemodialyse."
+},
+{
+"h": "Apixaban, rivaroxaban, edoxaban",
+"d": [
+"4F-PCC · 2000 IE i.v. of 25-50 IE/kg"
+],
+"n": "Andexanet: alleen waar nog op de markt, volgens bijsluiter."
+},
+{
+"h": "Ongefractioneerde heparine",
+"d": [
+"Protamine · 1 mg per 100 IE gegeven in de laatste 2-3 uur, i.v. in 10 min"
+],
+"n": "Max 50 mg, nooit sneller dan 5 mg/min."
+},
+{
+"h": "Enoxaparine",
+"d": [
+"Protamine · 1 mg per mg bij < 8 uur; 0,5 mg per mg bij 8-12 uur, i.v. in 10 min"
+],
+"n": "Max 50 mg. Heft slechts circa 60% op."
+},
+{
+"h": "DOAC < 2-4 uur geleden ingenomen",
+"d": [
+"Geactiveerde kool · 50 g oraal"
+],
+"n": "Alleen indien wakker met beschermde luchtweg."
+}
+],
+"warn": [
+"PCC zonder vitamine K: INR stijgt weer na 12-24 uur",
+"Vitamine K intramusculair: hematoom",
+"Snelle protamine: hypotensie, anafylaxie",
+"PCC met heparine bij eerdere HIT"
+],
+"call": [
+"Intracraniële, retroperitoneale of luchtwegbloeding → IC en chirurg",
+"Geen PCC of antidotum in huis → vroeg overplaatsen"
+],
+"out": [
+"INR na 15-30 min en 6 uur",
+"Bloedingsbron onder controle",
+"Alert op trombose na PCC"
+],
+"kw": [
+"warfarine",
+"DOAC",
+"PCC",
+"antidotum",
+"hoge INR",
+"protamine"
+],
+"ref": "ACC Expert Consensus 2020, AHA/ASA ICH 2022"
+},
+{
+"id": "146",
+"sp": "trauma",
+"t": "Thoraxtrauma: hematothorax en fladderthorax",
+"s": "Stomp of penetrerend thoraxletsel met hypoxie, pijn of shock",
+"sev": "max",
+"k": [
+[
+"≥ 1500 ml",
+"eerste drainproductie: thoracotomie"
+],
+[
+"≥ 200 ml/h",
+"gedurende 2-4 uur: chirurgie"
+],
+[
+"≥ 3 ribben",
+"op ≥ 2 plaatsen: fladderthorax"
+]
+],
+"ask": [
+"eFAST vóór röntgenfoto",
+"X-thorax, dan CT met contrast indien stabiel",
+"ECG en troponine: contusio cordis",
+"Bloedgas, kruisproef, INR"
+],
+"pearl": "Bij fladderthorax geeft de contusie de hypoxie, niet de beweging. Piek na 24-48 uur.",
+"steps": [
+{
+"h": "Spanning: hypotensie, afwezig ademgeruis",
+"d": [],
+"n": "Ontlasten met vinger of naald (14G, 8 cm) in 4e-5e intercostaalruimte, net vóór de midaxillaire lijn. Geen foto vooraf."
+},
+{
+"h": "Hematothorax: drain",
+"d": [
+"Lidocaïne 1% · tot 20 ml lokaal, max 4,5 mg/kg",
+"Cefazoline · 2 g i.v. in 3-5 min, eenmalig"
+],
+"n": "Drain 28-32 Fr, 4e-5e intercostaalruimte. Bloed klaar voor je opent."
+},
+{
+"h": "Shock door bloeding < 3 uur",
+"d": [
+"Tranexaminezuur · 1 g i.v. in 100 ml fys. zout in 10 min",
+"Dan tranexaminezuur · 1 g i.v. in 500 ml fys. zout in 8 uur"
+],
+"n": "Bloedproducten, geen liters kristalloïd."
+},
+{
+"h": "Pijnbestrijding, fladderthorax of ribfracturen",
+"d": [
+"Paracetamol · 1 g i.v. in 15 min elke 6 uur",
+"Morfine · 0,05-0,1 mg/kg langzaam i.v.",
+"Ketamine · 0,1-0,3 mg/kg i.v. in 15 min"
+],
+"n": "Vraag vroeg om epiduraal, paravertebraal of serratusblok."
+},
+{
+"h": "Hypoxie ondanks analgesie",
+"d": [],
+"n": "High-flow of CPAP met gedraineerde pneumothorax. Intuberen bij uitputting of PaO₂ < 60 mmHg."
+}
+],
+"warn": [
+"Positieve druk bij niet-gedraineerde pneumothorax: spanning",
+"De drain afklemmen bij massale hematothorax",
+"Overvulling bij gecontusioneerde long",
+"Ontslag bij leeftijd ≥ 65 met ≥ 3 ribfracturen"
+],
+"call": [
+"Massale hematothorax, tamponade of verbreed mediastinum → nu thoraxchirurg",
+"Fladderthorax of ≥ 3 ribben bij leeftijd ≥ 65 → IC"
+],
+"out": [
+"Foto na drain",
+"Drainproductie elk uur",
+"Hoesten en ademhalingsoefeningen"
+],
+"kw": [
+"ribfracturen",
+"thoraxdrain",
+"spanningspneumothorax",
+"longcontusie",
+"thoracotomie"
+],
+"ref": "ATLS 11th ed. 2025, EAST, WTA"
+},
+{
+"id": "147",
+"sp": "trauma",
+"t": "Buiktrauma",
+"s": "Stomp of penetrerend buikletsel",
+"sev": "max",
+"k": [
+[
+"FAST +",
+"plus shock: laparotomie"
+],
+[
+"CT",
+"alleen indien hemodynamisch stabiel"
+],
+[
+"Gordelafdruk",
+"denk aan darmletsel"
+]
+],
+"ask": [
+"FAST, herhalen als de patiënt verandert",
+"CT met i.v. contrast indien stabiel",
+"Bloedbeeld, lactaat, lipase, leverwaarden, kruisproef",
+"Urineonderzoek en hCG"
+],
+"pearl": "Een negatieve FAST sluit darm-, retroperitoneaal of vroeg orgaanletsel niet uit.",
+"steps": [
+{
+"h": "Instabiel: shock",
+"d": [
+"Tranexaminezuur · 1 g i.v. in 100 ml fys. zout in 10 min",
+"Dan tranexaminezuur · 1 g i.v. in 500 ml fys. zout in 8 uur"
+],
+"n": "Massale transfusie 1:1:1. RR syst. 80-90 mmHg zonder hoofdtrauma."
+},
+{
+"h": "Instabiel en FAST positief",
+"d": [],
+"n": "OK. Geen CT, geen verder onderzoek."
+},
+{
+"h": "Instabiel en FAST negatief",
+"d": [],
+"n": "Zoek in thorax, bekken, pijpbeenderen. FAST binnen minuten herhalen."
+},
+{
+"h": "Penetrerend of verdenking perforatie",
+"d": [
+"Ceftriaxon · 2 g i.v. in 30 min",
+"Metronidazol · 500 mg i.v. in 30 min"
+],
+"n": "Vóór incisie. Stop 24 uur na de operatie."
+},
+{
+"h": "Orgaanletsel, stabiel",
+"d": [
+"Morfine · 0,05-0,1 mg/kg langzaam i.v."
+],
+"n": "Opnemen, herhaald onderzoek, hemoglobine elke 6 uur. Contrastblush: angio-embolisatie."
+}
+],
+"warn": [
+"Een penetrerend voorwerp buiten de OK verwijderen",
+"Normaal eerste hemoglobine opvatten als geen bloeding",
+"Analgesie onthouden om het onderzoek niet te maskeren",
+"Ontslag bij gordelafdruk na één normale CT zonder observatie"
+],
+"call": [
+"Peritonitis, evisceratie of schotwond door het peritoneum → laparotomie",
+"Shock zonder chirurg → nu overplaatsen met lopend bloed"
+],
+"out": [
+"Herhaald buikonderzoek",
+"Hemoglobine en lactaat herhaald",
+"Tetanus op orde",
+"Kleur van de urine bekeken"
+],
+"kw": [
+"miltruptuur",
+"leverlaceratie",
+"steekwond",
+"schotwond",
+"hemoperitoneum"
+],
+"ref": "ATLS 11th ed. 2025, WSES, EAST"
+},
+{
+"id": "148",
+"sp": "trauma",
+"t": "Instabiele bekkenfractuur",
+"s": "Hoogenergetisch trauma, bekkenpijn en shock",
+"sev": "max",
+"k": [
+[
+"Trochanters",
+"niveau van de bekkenband, niet de cristae"
+],
+[
+"Meerdere liters",
+"kunnen zich retroperitoneaal verbergen"
+],
+[
+"1 onderzoek",
+"nooit het bekken op stabiliteit testen"
+]
+],
+"ask": [
+"Bekkenfoto op de traumakamer",
+"FAST: ook bloeding in de buik?",
+"Bloedgas, INR, fibrinogeen, kruisproef",
+"Perineum, rectum, vagina, meatus: bloed?"
+],
+"pearl": "Sluit het bekken bij verdenking, vóór de foto. De bekkenband is het eerste hemostaticum.",
+"steps": [
+{
+"h": "Sluit het",
+"d": [],
+"n": "Bekkenband of laken ter hoogte van de trochanter major, knieën bij elkaar, voeten in endorotatie."
+},
+{
+"h": "Bloeding < 3 uur",
+"d": [
+"Tranexaminezuur · 1 g i.v. in 100 ml fys. zout in 10 min",
+"Dan tranexaminezuur · 1 g i.v. in 500 ml fys. zout in 8 uur",
+"Calciumgluconaat 10% · 30 ml i.v. in 10 min"
+],
+"n": "Massale transfusie 1:1:1. RR syst. 80-90 mmHg zonder hoofdtrauma."
+},
+{
+"h": "FAST positief en instabiel",
+"d": [],
+"n": "Laparotomie met preperitoneale packing en externe fixatie."
+},
+{
+"h": "FAST negatief en instabiel",
+"d": [],
+"n": "Preperitoneale packing of angio-embolisatie, wat het snelst kan."
+},
+{
+"h": "Open fractuur: perineale, rectale of vaginale wond",
+"d": [
+"Ceftriaxon · 2 g i.v. in 30 min",
+"Metronidazol · 500 mg i.v. in 30 min"
+],
+"n": "Tetanus. Vroeg consult chirurgie."
+},
+{
+"h": "Pijn",
+"d": [
+"Ketamine · 0,1-0,3 mg/kg i.v. in 15 min",
+"Fentanyl · 0,5-1 mcg/kg langzaam i.v."
+]
+}
+],
+"warn": [
+"Band over de cristae iliacae: sluit niet",
+"Herhaald drukken op het bekken: maakt het stolsel los",
+"Blaaskatheter bij bloed aan de meatus: eerst urethrogram",
+"Log roll voordat de bekkenband zit"
+],
+"call": [
+"Elk instabiel bekken → orthopeed, chirurg en interventieradioloog samen",
+"Geen angiografie of packing → overplaatsen met bekkenband om"
+],
+"out": [
+"Distale pulsaties en sensibiliteit",
+"Huid onder de band; verwijderen binnen 24 uur",
+"Lactaat en hemoglobine herhaald",
+"Vaginaal en rectaal onderzoek vastgelegd"
+],
+"kw": [
+"bekkenring",
+"open-bookfractuur",
+"bekkenband",
+"retroperitoneaal hematoom"
+],
+"ref": "ATLS 11th ed. 2025, WSES 2017"
+},
+{
+"id": "149",
+"sp": "trauma",
+"t": "Letsel van de cervicale wervelkolom",
+"s": "Nektrauma met pijn, uitval of veranderd bewustzijn",
+"sev": "high",
+"k": [
+[
+"NEXUS 0/5",
+"geen beeldvorming bij < 65 jaar"
+],
+[
+"CT",
+"eerste onderzoek, geen röntgenfoto"
+],
+[
+"C3-C5",
+"diafragma bedreigd"
+]
+],
+"ask": [
+"CT CWK bij elk NEXUS-criterium of leeftijd ≥ 65",
+"Motorisch niveau, sensibel niveau, perianale sensibiliteit",
+"Vitale capaciteit en CO₂ bij uitval",
+"MRI bij uitval of als CT die niet verklaart"
+],
+"pearl": "Hypotensie met bradycardie en warme huid past bij neurogene shock, maar sluit eerst een bloeding uit.",
+"steps": [
+{
+"h": "NEXUS, alle vijf afwezig",
+"d": [],
+"n": "Drukpijn middenlijn, focale uitval, verminderde alertheid, intoxicatie, pijnlijk afleidend letsel. Alles afwezig en < 65 jaar: klinisch vrijgeven."
+},
+{
+"h": "Beweging beperken",
+"d": [],
+"n": "Halskraag, blokken, manuele in-line stabilisatie. Zo snel mogelijk van de harde plank."
+},
+{
+"h": "Luchtweg",
+"d": [
+"Ketamine · 1-2 mg/kg i.v.",
+"Rocuronium · 1,2 mg/kg i.v."
+],
+"n": "Intuberen bij complete laesie boven C5, vitale capaciteit < 15 ml/kg of stijgend CO₂. Videolaryngoscoop."
+},
+{
+"h": "Neurogene shock",
+"d": [
+"Noradrenaline · 0,05-0,5 mcg/kg/min i.v.",
+"Atropine · 1 mg i.v. elke 3-5 min, max 3 mg"
+],
+"n": "Eerst vocht 500-1000 ml. MAP ≥ 75-80 mmHg gedurende 3-7 dagen, max 90-95. Noradrenaline: 8 mg in 250 ml glucose 5% (32 mcg/ml)."
+},
+{
+"h": "Pijn",
+"d": [
+"Paracetamol · 1 g i.v. in 15 min elke 6 uur",
+"Morfine · 0,05-0,1 mg/kg langzaam i.v."
+]
+}
+],
+"warn": [
+"Shock aan het ruggenmerg toeschrijven zonder bloeding uit te sluiten",
+"Halskraag forceren bij M. Bechterew: behoud de eigen stand",
+"Hooggedoseerd methylprednisolon: niet standaard",
+"Alleen een röntgenfoto om een volwassene vrij te geven"
+],
+"call": [
+"Fractuur, luxatie of uitval → nu wervelkolomchirurg; decompressie liefst < 24 uur",
+"Niveau C5 of hoger → IC"
+],
+"out": [
+"Neurologisch onderzoek herhaald met tijdstip",
+"Blaaskatheter bij uitval",
+"Drukpunten beschermd",
+"Rest van de wervelkolom afgebeeld"
+],
+"kw": [
+"nekfractuur",
+"tetraplegie",
+"halskraag",
+"neurogene shock",
+"NEXUS"
+],
+"ref": "NEXUS, Canadian C-Spine Rule, AO Spine 2024"
+},
+{
+"id": "150",
+"sp": "trauma",
+"t": "Open fractuur",
+"s": "Fractuur in verbinding met een wond",
+"sev": "high",
+"k": [
+[
+"< 1 uur",
+"eerste dosis antibioticum"
+],
+[
+"< 24 uur",
+"chirurgisch debridement"
+],
+[
+"2 g i.v.",
+"cefazoline; 3 g bij ≥ 120 kg"
+]
+],
+"ask": [
+"Pulsaties, sensibiliteit en motoriek voor en na repositie",
+"Röntgenfoto in twee richtingen met beide gewrichten",
+"Fotografeer de wond, dek dan af",
+"CT-angiografie bij afwijkende pulsaties na repositie"
+],
+"pearl": "Een wondje boven een fractuur is een open fractuur tot de chirurg het tegendeel bewijst.",
+"steps": [
+{
+"h": "Nu antibioticum",
+"d": [
+"Cefazoline · 2 g i.v. in 3-5 min elke 8 uur"
+],
+"n": "Ernstige penicilline- of cefalosporineallergie: clindamycine 900 mg i.v. in 30 min elke 8 uur."
+},
+{
+"h": "Groot, crush of sterk vervuild: Gustilo III",
+"d": [
+"Ceftriaxon · 2 g i.v. in 30 min elke 24 uur in plaats van cefazoline",
+"of voeg Gentamicine toe · 5 mg/kg i.v. in 100 ml fys. zout in 30-60 min elke 24 uur"
+],
+"n": "Vermijd gentamicine bij shock of nierfalen."
+},
+{
+"h": "Aarde, boerderij of feces",
+"d": [
+"Voeg Metronidazol toe · 500 mg i.v. in 30 min elke 8 uur"
+],
+"n": "Dekt anaeroben, inclusief Clostridium."
+},
+{
+"h": "Tetanus",
+"d": [
+"Tetanusvaccin · 0,5 ml i.m. bij ≥ 5 jaar, < 3 doses of onbekend",
+"Tetanusimmunoglobuline · 250 IE i.m. bij < 3 doses of onbekend"
+],
+"n": "Verschillende plaatsen."
+},
+{
+"h": "Pijn, reponeren en afdekken",
+"d": [
+"Ketamine · 0,1-0,3 mg/kg i.v. in 15 min"
+],
+"n": "Grof vuil verwijderen, verband met fys. zout, uitlijnen en spalken."
+}
+],
+"warn": [
+"Antibioticum uitstellen voor de foto",
+"Sonderen of spoelen onder hoge druk op de SEH",
+"De wond herhaaldelijk openen",
+"De wond sluiten op de SEH"
+],
+"call": [
+"Allen → nu orthopeed",
+"Geen pulsaties na uitlijnen of compartimentsyndroom → direct OK"
+],
+"out": [
+"Pulsaties vastgelegd na spalken",
+"Tijdstip antibioticum genoteerd",
+"Stop 24 uur na sluiten; type III max 72 uur"
+],
+"kw": [
+"gecompliceerde fractuur",
+"Gustilo",
+"bot zichtbaar",
+"tibia"
+],
+"ref": "ACS TQIP Orthopaedic Trauma, AAOS 2022, BOAST 4"
+},
+{
+"id": "151",
+"sp": "trauma",
+"t": "Heupfractuur bij ouderen",
+"s": "Val, liespijn, been verkort en in exorotatie",
+"sev": "high",
+"k": [
+[
+"< 24-48 uur",
+"operatie"
+],
+[
+"Zenuwblokkade",
+"beste analgeticum, spaart opioïden"
+],
+[
+"2-10%",
+"niet zichtbaar op de eerste foto"
+]
+],
+"ask": [
+"Bekken AP en heup lateraal; MRI of CT indien negatief en niet kunnen lopen",
+"ECG, bloedbeeld, elektrolyten, creatinine, INR",
+"CK bij lang liggen",
+"Waarom viel de patiënt? Syncope, sepsis, CVA"
+],
+"pearl": "Elk uur in bed geeft meer delier, pneumonie en decubitus. Corrigeer wat snel kan; wacht niet op perfect.",
+"steps": [
+{
+"h": "Pijn bij binnenkomst",
+"d": [
+"Paracetamol · 1 g i.v. in 15 min elke 6-8 uur"
+],
+"n": "15 mg/kg bij < 50 kg. Maximaal 3 g/dag bij kwetsbaarheid."
+},
+{
+"h": "Fascia-iliaca- of femoralisblok",
+"d": [
+"Bupivacaïne 0,25% · 30 ml (75 mg), max 2 mg/kg"
+],
+"n": "Echogeleid, elke 5 ml aspireren. Onder 40 kg minder volume. Lipidenemulsie 20% bij de hand."
+},
+{
+"h": "Nog steeds pijn",
+"d": [
+"Morfine · 1-2 mg i.v. elke 5-10 min, titreren"
+],
+"n": "Nierinsufficiëntie: fentanyl 12,5-25 mcg i.v."
+},
+{
+"h": "Vocht",
+"d": [
+"Ringerlactaat · 250-500 ml i.v. in 1-2 uur"
+],
+"n": "Longen herbeoordelen. Daarna op geleide van inname."
+},
+{
+"h": "Voor de operatie",
+"d": [
+"Cefazoline · 2 g i.v. binnen 60 min vóór incisie",
+"Enoxaparine · 40 mg s.c. elke 24 uur"
+],
+"n": "Enoxaparine ≥ 12 uur vóór spinaal. 30 mg bij klaring < 30 ml/min."
+}
+],
+"warn": [
+"Een patiënt die niet kan lopen met een normale foto naar huis sturen",
+"NSAID's bij kwetsbare of nierpatiënten",
+"Operatie uitstellen voor een echo die niets verandert",
+"Benzodiazepines tegen onrust: meer delier"
+],
+"call": [
+"Allen → orthopeed en geriater bij opname",
+"Antistolling → vandaag plan voor antagoneren of timing met anesthesist"
+],
+"out": [
+"Antidecubitusmatras, hielen vrij van het bed",
+"Delierscreening (4AT)",
+"Laatste orale inname vastgelegd"
+],
+"kw": [
+"gebroken heup",
+"collum femoris",
+"val bij ouderen",
+"fascia iliaca"
+],
+"ref": "AAOS 2021, NICE CG124"
+},
+{
+"id": "152",
+"sp": "trauma",
+"t": "Compartimentsyndroom",
+"s": "Hevige pijn in een ledemaat na fractuur, crush, gips of reperfusie",
+"sev": "max",
+"k": [
+[
+"≤ 30 mmHg",
+"diastolisch min compartiment"
+],
+[
+"Passief rekken",
+"pijn: vroegste teken"
+],
+[
+"< 6 uur",
+"tot fasciotomie"
+]
+],
+"ask": [
+"Klinische diagnose: disproportionele pijn",
+"Compartimentdruk bij sedatie of twijfel",
+"CK, kalium, creatinine, urine",
+"Tijdstip van letsel en begin"
+],
+"pearl": "Pulsaties blijven tot heel laat aanwezig. Wachten op de vijf P's is wachten op necrose.",
+"steps": [
+{
+"h": "Maak alles los",
+"d": [],
+"n": "Gips en watten splijten tot op de huid, verband verwijderen. Ledemaat op harthoogte, niet omhoog."
+},
+{
+"h": "Herstel de perfusie",
+"d": [
+"NaCl 0,9% · 500 ml i.v. in 15-30 min"
+],
+"n": "Corrigeer hypotensie: die verlaagt de perfusiedruk. Zuurstof."
+},
+{
+"h": "Pijn",
+"d": [
+"Morfine · 0,05-0,1 mg/kg langzaam i.v."
+],
+"n": "Stijgende opioïdbehoefte is een teken, geen last."
+},
+{
+"h": "Niet beter na 30 min of delta ≤ 30 mmHg",
+"d": [],
+"n": "Fasciotomie van alle compartimenten. Delta = diastolische druk min compartimentdruk."
+},
+{
+"h": "CK > 5000 U/L of donkere urine",
+"d": [
+"NaCl 0,9% · 500-1000 ml/h i.v. initieel"
+],
+"n": "Streef urine 200-300 ml/h. Verlagen als urineproductie uitblijft."
+},
+{
+"h": "K⁺ ≥ 6,5 mEq/L of ECG-afwijkingen",
+"d": [
+"Calciumgluconaat 10% · 30 ml i.v. in 5-10 min"
+],
+"n": "Daarna behandelen als hyperkaliëmie."
+}
+],
+"warn": [
+"Uitsluiten omdat er pulsaties zijn",
+"Zenuwblokkade zonder de chirurg te waarschuwen: maskeert pijn",
+"IJs of hoogleggen: minder perfusie",
+"Eén normale druk bij aanhoudende klachten"
+],
+"call": [
+"Alleen al verdenking → nu orthopeed of vaatchirurg aan bed",
+"Presentatie > 24-48 uur → chirurg beslist: fasciotomie kan schaden"
+],
+"out": [
+"Pijn bij passief rekken elk uur vastgelegd",
+"Sensibiliteit in de eerste webruimte",
+"CK en K⁺ elke 6 uur",
+"Nuchter"
+],
+"kw": [
+"strak gips",
+"tibiafractuur",
+"crushletsel",
+"fasciotomie",
+"rabdomyolyse"
+],
+"ref": "BOAST 2016, AAOS 2018"
+},
+{
+"id": "153",
+"sp": "trauma",
+"t": "Schouderluxatie",
+"s": "Misvormde, pijnlijke schouder na val of insult",
+"sev": "mod",
+"k": [
+[
+"95%",
+"zijn anterieur"
+],
+[
+"N. axillaris",
+"testen voor en na"
+],
+[
+"Lightbulb sign",
+"posterieur: insult, elektriciteit"
+]
+],
+"ask": [
+"Röntgen AP plus axillair of scapula-Y",
+"Sensibiliteit over de deltoideus, a. radialis",
+"Eerste keer? Tijd sinds het letsel",
+"Collum-humerifractuur?"
+],
+"pearl": "De beste techniek is de langzame: ontspannen patiënt, constante tractie, geen kracht.",
+"steps": [
+{
+"h": "Analgesie",
+"d": [
+"Lidocaïne 1% · 20 ml (200 mg) intra-articulair, max 4,5 mg/kg"
+],
+"n": "Lateraal, 2 cm onder het acromion. Aspireren, inspuiten in 30 s, 15 min wachten."
+},
+{
+"h": "Lukt het niet: sedatie",
+"d": [
+"Propofol · 0,5-1 mg/kg i.v. in 1-2 min, dan 0,25-0,5 mg/kg",
+"of Ketamine · 1 mg/kg i.v. in 1-2 min"
+],
+"n": "Lagere dosis bij ouderen. Monitor, zuurstof, capnografie, tweede arts."
+},
+{
+"h": "Anterieur reponeren",
+"d": [],
+"n": "Exorotatie, Cunningham, scapulamanipulatie of tractie-tegentractie."
+},
+{
+"h": "Posterieur reponeren",
+"d": [],
+"n": "Samen met orthopeed: axiale tractie en voorzichtige exorotatie."
+},
+{
+"h": "Daarna",
+"d": [
+"Ibuprofen · 400 mg oraal elke 8 uur",
+"Paracetamol · 1 g oraal elke 6-8 uur, max 4 g/dag"
+],
+"n": "Sling 1-3 weken, dan fysiotherapie."
+}
+],
+"warn": [
+"Reponeren bij een collum-humerifractuur: disloceert die",
+"Hippocrates of Kocher met kracht: fractuur, zenuwletsel",
+"Posterieure luxatie missen op alleen een AP-foto",
+"Zenuwonderzoek vóór repositie niet vastleggen"
+],
+"call": [
+"Luxatiefractuur, > 3 weken of 2 mislukte pogingen → orthopeed",
+"Geen pols of koude hand → nu vaatchirurg"
+],
+"out": [
+"Foto na repositie",
+"Sensibiliteit deltoideus en pols herhaald",
+"Volledig wakker na sedatie",
+"Leeftijd > 40: rotatorcuff controleren over 1-2 weken"
+],
+"kw": [
+"schouder uit de kom",
+"luxatie",
+"insult",
+"Hill-Sachs",
+"Bankart"
+],
+"ref": "ACEP procedural sedation 2014, BESS/BOA"
+},
+{
+"id": "154",
+"sp": "trauma",
+"t": "Wonden: sluiten, antibioticum en tetanus",
+"s": "Snij-, scheur- en prikwonden",
+"sev": "mod",
+"k": [
+[
+"Geen antibioticum",
+"bij eenvoudige schone wonden"
+],
+[
+"≥ 5 jaar",
+"vuile wond: vaccineren"
+],
+[
+"250 IE i.m.",
+"tetanusimmunoglobuline"
+]
+],
+"ask": [
+"Mechanisme, tijd, corpus alienum, beroep, dominante hand",
+"Sensibiliteit, pezen en perfusie vóór verdoving",
+"Foto bij glas, metaal of boven een gewricht",
+"Tetanusdoses: hoeveel, wanneer"
+],
+"pearl": "Spoelen voorkomt meer infecties dan elk antibioticum: 50-100 ml per cm. Kraanwater volstaat.",
+"steps": [
+{
+"h": "Verdoven",
+"d": [
+"Lidocaïne 1% · max 4,5 mg/kg (300 mg)",
+"Met adrenaline · max 7 mg/kg (500 mg)"
+],
+"n": "1% = 10 mg/ml. Langzaam infiltreren, via de wondranden."
+},
+{
+"h": "Sluiten of open laten",
+"d": [],
+"n": "Sluiten indien schoon en < 12-18 uur; gezicht tot 24 uur. Open laten bij infectie, avitaal weefsel of diepe prikwond."
+},
+{
+"h": "Antibioticum WEL",
+"d": [
+"Cefalexine · 500 mg oraal elke 6 uur gedurende 3-5 dagen"
+],
+"n": "Forse vervuiling, crush, blootliggende pees, gewricht of kraakbeen, immuunsuppressie. Beten: zie kaart beten. Anders NIET."
+},
+{
+"h": "Tetanus, schone kleine wond",
+"d": [
+"Tetanusvaccin · 0,5 ml i.m. bij ≥ 10 jaar, < 3 doses of onbekend"
+],
+"n": "Geen immunoglobuline."
+},
+{
+"h": "Tetanus, vuile of diepe wond",
+"d": [
+"Tetanusvaccin · 0,5 ml i.m. bij ≥ 5 jaar, < 3 doses of onbekend",
+"Tetanusimmunoglobuline · 250 IE i.m. bij < 3 doses of onbekend"
+],
+"n": "Op een andere plaats dan het vaccin."
+}
+],
+"warn": [
+"Sensibiliteit testen na verdoving",
+"Glas missen: altijd een foto",
+"Hechten boven een gewricht zonder gewrichtspenetratie uit te sluiten",
+"Antibioticum in plaats van spoelen"
+],
+"call": [
+"Pees, zenuw, gewricht, vat, ooglidrand → chirurg",
+"Hogedrukinjectieletsel, hoe klein ook → nu handchirurg"
+],
+"out": [
+"Functie vastgelegd",
+"Hechtingen eruit: gezicht 5, hoofdhuid 7-10, romp 10, ledematen 10-14 dagen",
+"Tekenen van infectie uitgelegd",
+"Vaccinatiebewijs bijgewerkt"
+],
+"kw": [
+"snijwond",
+"hechtingen",
+"laceratie",
+"tetanusprik",
+"in spijker getrapt"
+],
+"ref": "CDC tetanus guidance, ACEP, WHO"
+},
+{
+"id": "155",
+"sp": "trauma",
+"t": "Beten van dieren en mensen",
+"s": "Elk huiddefect door tanden",
+"sev": "mod",
+"k": [
+[
+"875/125 mg",
+"amoxicilline-clavulaanzuur"
+],
+[
+"20 IE/kg",
+"rabiësimmunoglobuline"
+],
+[
+"15 min",
+"wassen met water en zeep"
+]
+],
+"ask": [
+"Dier, eigenaar, vaccinatie, uitgelokt of niet",
+"Hand, gewricht of pees betrokken?",
+"Foto: handbeten, kattenbeten, tandfragmenten",
+"Tetanus, milt, immuunsuppressie, leverziekte"
+],
+"pearl": "Een kapotte knokkel na een vechtpartij is een mensenbeet tot in het gewricht tot het tegendeel bewezen is.",
+"steps": [
+{
+"h": "Wassen",
+"d": [
+"Povidonjodium · lokaal na wassen"
+],
+"n": "15 min, dan spoelen. Dood weefsel verwijderen."
+},
+{
+"h": "Sluiten?",
+"d": [],
+"n": "Gezicht: ja, na spoelen. Hand, prikwond, kat, mens of > 12 uur: open laten."
+},
+{
+"h": "Antibioticum WEL: kat, mens, hand, gezicht, prikwond, gehecht, immuungecompromitteerd",
+"d": [
+"Amoxicilline-clavulaanzuur · 875/125 mg oraal elke 12 uur gedurende 3-5 dagen"
+],
+"n": "Allergie: doxycycline 100 mg elke 12 uur plus metronidazol 500 mg elke 8 uur oraal. Oppervlakkige hondenbeet: NIET."
+},
+{
+"h": "Al geïnfecteerd of diep in de hand",
+"d": [
+"Ampicilline-sulbactam · 3 g i.v. in 100 ml fys. zout in 30 min elke 6 uur"
+],
+"n": "Kweek en chirurgische reiniging."
+},
+{
+"h": "Risico op rabiës",
+"d": [
+"Rabiësvaccin · 1 dosis i.m. deltoideus dag 0, 3, 7, 14",
+"Rabiësimmunoglobuline · 20 IE/kg in en rond de wond"
+],
+"n": "Paardenserum: 40 IE/kg. Niet na dag 7 van het vaccin. Immuungecompromitteerd: ook dag 28. Al gevaccineerd: dag 0 en 3, geen immunoglobuline."
+},
+{
+"h": "Tetanus",
+"d": [
+"Tetanusvaccin · 0,5 ml i.m. bij ≥ 5 jaar, < 3 doses of onbekend"
+],
+"n": "< 3 doses of onbekend: voeg immunoglobuline 250 IE i.m. toe."
+}
+],
+"warn": [
+"Alleen cefalexine: dekt Pasteurella of Eikenella niet",
+"Rabiësvaccin in de bil",
+"Vleermuizen: vaccineren ook zonder zichtbare wond",
+"Mensenbeet: hepatitis B en hiv niet beoordelen"
+],
+"call": [
+"Gewricht, pees of uitbreidende handinfectie → nu handchirurg",
+"Koorts of shock na hondenbeet, geen milt → IC"
+],
+"out": [
+"Controle na 24-48 uur",
+"Dier 10 dagen observeren bij hond of kat",
+"Vaccinatiedata genoteerd"
+],
+"kw": [
+"hondenbeet",
+"kattenbeet",
+"vuistslagletsel",
+"hondsdolheid",
+"gebalde vuist"
+],
+"ref": "IDSA 2014, CDC rabies PEP, WHO 2018"
+},
+{
+"id": "156",
+"sp": "trauma",
+"t": "Ernstige brandwonden",
+"s": "Tweede- of derdegraads brandwonden ≥ 20% van het lichaamsoppervlak, of luchtweg",
+"sev": "max",
+"k": [
+[
+"2 ml/kg/%",
+"Ringerlactaat in 24 uur"
+],
+[
+"8 uur",
+"helft, gerekend vanaf de verbranding"
+],
+[
+"0,5 ml/kg/h",
+"streefwaarde urine"
+]
+],
+"ask": [
+"% verbrand: regel van negen, eerstegraads niet meetellen",
+"Tijdstip verbranding, gewicht, afgesloten ruimte",
+"Bloedgas met carboxyhemoglobine, lactaat",
+"CK, K⁺ en ECG bij elektriciteit"
+],
+"pearl": "De formule bepaalt alleen de startsnelheid. Vanaf het eerste uur is de urineproductie leidend.",
+"steps": [
+{
+"h": "Luchtweg en zuurstof",
+"d": [
+"Zuurstof · 100% via non-rebreathing masker"
+],
+"n": "Heesheid, stridor, verbrande mond of diepe gelaatsverbranding: vroeg intuberen, tube ≥ 8 mm."
+},
+{
+"h": "Vocht",
+"d": [
+"Ringerlactaat · 2 ml × kg × % verbrand i.v. in 24 uur"
+],
+"n": "80 kg, 30%: 4800 ml; 300 ml/h in de eerste 8 uur. Hoogspanning: 4 ml."
+},
+{
+"h": "Elk uur bijstellen",
+"d": [],
+"n": "Urine 0,5 ml/kg/h (75-100 ml/h bij elektriciteit met donkere urine). Snelheid met 20-25% aanpassen."
+},
+{
+"h": "Rook plus coma, shock of lactaat ≥ 8-10 mmol/L",
+"d": [
+"Hydroxocobalamine · 5 g i.v. in 200 ml fys. zout in 15 min"
+],
+"n": "Cyanide. Eventueel 5 g herhalen."
+},
+{
+"h": "Pijn",
+"d": [
+"Morfine · 0,05-0,1 mg/kg langzaam i.v., titreren",
+"Ketamine · 0,1-0,3 mg/kg i.v. in 15 min"
+],
+"n": "Alleen i.v., nooit i.m."
+},
+{
+"h": "Wond",
+"d": [
+"Tetanusvaccin · 0,5 ml i.m. bij ≥ 5 jaar, < 3 doses of onbekend"
+],
+"n": "20 min koelen met stromend water binnen 3 uur, dan schoon en droog afdekken, warm houden. < 3 doses of onbekend: voeg immunoglobuline 250 IE i.m. toe."
+}
+],
+"warn": [
+"Profylactische systemische antibiotica: nee",
+"IJs: verdiept de brandwond, hypothermie",
+"Erytheem meetellen: overvulling",
+"Normale SpO₂ opvatten als geen koolmonoxide"
+],
+"call": [
+"≥ 10% tweedegraads, elke derdegraads, gezicht, handen, genitaliën, gewrichten, inhalatie, elektrisch, chemisch → brandwondencentrum",
+"Circulair zonder pulsaties of met slechte ventilatie → nu escharotomie"
+],
+"out": [
+"Urine elk uur via katheter",
+"Ringen en kleding verwijderd",
+"Distale pulsaties elk uur"
+],
+"kw": [
+"brand",
+"verbranding door hete vloeistof",
+"Parkland",
+"rookinhalatie",
+"elektrische verbranding"
+],
+"ref": "American Burn Association 2023, ABLS, ATLS 11th ed. 2025"
+},
+{
+"id": "157",
+"sp": "trauma",
+"t": "Hitteberoerte",
+"s": "Kerntemperatuur > 40 °C met veranderd bewustzijn",
+"sev": "max",
+"k": [
+[
+"> 40 °C",
+"rectaal, plus verwardheid"
+],
+[
+"< 30 min",
+"tot onder 39 °C"
+],
+[
+"39 °C",
+"stop actief koelen"
+]
+],
+"ask": [
+"Rectale of oesofageale temperatuur",
+"Glucose, Na⁺, K⁺, bloedgas, lactaat",
+"CK, creatinine, leverwaarden, INR",
+"ECG; CT of lumbaalpunctie als herstel uitblijft"
+],
+"pearl": "Eerst koelen, dan pas vervoeren en onderzoeken. Zweten sluit het niet uit.",
+"steps": [
+{
+"h": "Luchtweg, glucose, uitkleden",
+"d": [
+"Indien laag: Glucose 50% · 50 ml (25 g) i.v. in 3-5 min"
+],
+"n": "Intuberen bij onbeschermde luchtweg: rocuronium, geen suxamethonium, als K⁺ of CK hoog kan zijn."
+},
+{
+"h": "Koelen: jong, bij inspanning",
+"d": [],
+"n": "Onderdompelen tot de nek in ijs- of koud water, water in beweging houden."
+},
+{
+"h": "Koelen: oudere of geen bad",
+"d": [],
+"n": "Lauw water vernevelen plus ventilatoren, ijspakkingen in nek, oksels en liezen, natte lakens vaak wisselen."
+},
+{
+"h": "Vocht",
+"d": [
+"Ringerlactaat of fys. zout · 500 ml i.v. in 15 min"
+],
+"n": "Herhalen op geleide van effect, meestal 1-2 L in het eerste uur. Minder bij ouderen."
+},
+{
+"h": "Rillen, agitatie of insult",
+"d": [
+"Midazolam · 2-2,5 mg i.v. in 2 min, elke 5 min herhalen",
+"Insult: Lorazepam · 4 mg i.v. in 2 min"
+],
+"n": "Bewaak de ademhaling."
+},
+{
+"h": "Bij 39 °C",
+"d": [],
+"n": "Stoppen, afdrogen, bewaken: doorschieten en rebound komen beide voor."
+}
+],
+"warn": [
+"Paracetamol, aspirine of NSAID's: hier zinloos en toxisch",
+"Dantroleen: niet aanbevolen",
+"Oksel- of oorthermometer: onderschat",
+"Hitte aannemen bij koorts: denk aan sepsis, serotoninesyndroom"
+],
+"call": [
+"Allen → IC of bewaakt bed",
+"Stijgende INR, transaminasen, CK of anurie → IC en vroeg overplaatsen"
+],
+"out": [
+"Kerntemperatuur elke 5 min, daarna elk uur",
+"CK, leverwaarden en INR na 12-24 uur",
+"Urine > 0,5 ml/kg/h",
+"Medicatielijst: anticholinergica, diuretica"
+],
+"kw": [
+"hyperthermie",
+"onwel in de hitte",
+"hittegolf",
+"marathon",
+"inspanningsgebonden"
+],
+"ref": "SCCM 2025, Wilderness Medical Society 2024"
+}
+]

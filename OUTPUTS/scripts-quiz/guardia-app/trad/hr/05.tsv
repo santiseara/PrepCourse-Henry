@@ -1,0 +1,301 @@
+2174	INR > 1,5 (stupanj III)
+2175	Trombociti < 100.000/mm³ (stupanj III)
+2176	Leukociti > 18.000/mm³ (stupanj II)
+2177	Palpabilna bolna masa u gornjem desnom kvadrantu (stupanj II)
+2178	Simptomi > 72 h (stupanj II)
+2179	Izražena lokalna upala: gangrena, apsces, bilijarni peritonitis, emfizematozni (stupanj II)
+2180	Stupanj I: blagi
+2181	Antibiotici i rana laparoskopska kolecistektomija.
+2182	Stupanj II: umjereni
+2183	Antibiotici i rana kolecistektomija u iskusnom centru. Drenaža ako operacija nije moguća.
+2184	Stupanj III: teški
+2185	Potpora organima, JIL, antibiotici širokog spektra. Hitna drenaža ili operacija prema općem stanju.
+2186	Bodovi su samo šifra: bilo koja disfunkcija organa = stupanj III, bilo koji lokalni kriterij bez disfunkcije organa = stupanj II.
+2187	MASCC
+2188	Febrilna neutropenija: nizak ili visok rizik
+2189	Opterećenje simptomima
+2190	Teški simptomi ili moribundan
+2191	Umjereni simptomi
+2192	Bez simptoma ili blagi
+2193	Sistolički tlak iznad 90 mmHg
+2194	Nema KOPB
+2195	Solidni tumor, ili hematološki bez ranije gljivične infekcije
+2196	Bez dehidracije koja traži i.v. tekućinu
+2197	Vrućica počela izvan bolnice
+2198	Dob < 60 godina
+2199	Hospitaliziraj. I.v. antipseudomonasni beta-laktam unutar 60 min: ne čekaj nalaze.
+2200	Prva doza na hitnoj, promatraj ≥ 4 h. Ambulantno p.o. liječenje samo ako je stabilan, ima podršku i brz pristup bolnici te uz suglasnost onkologa.
+2201	Ovdje je Da dobar odgovor. Zbroj ne zamjenjuje prosudbu: očekivana neutropenija > 7 dana, akutna leukemija, pneumonija ili disfunkcija organa visok su rizik bez obzira na zbroj.
+2202	Burch-Wartofsky zbroj
+2203	Vjerojatnost tireotoksične krize
+2204	< 37,2 °C
+2205	37,2-37,7 °C
+2206	37,8-38,2 °C
+2207	38,3-38,8 °C
+2208	38,9-39,4 °C
+2209	39,5-39,9 °C
+2210	≥ 40 °C
+2211	Središnji živčani sustav
+2212	Blago: agitacija
+2213	Umjereno: delirij, psihoza, izrazita letargija
+2214	Teško: konvulzije ili koma
+2215	Probavni sustav i jetra
+2216	Proljev, mučnina, povraćanje ili bol u trbuhu
+2217	Neobjašnjena žutica
+2218	Srčana frekvencija u min
+2219	Blago: edemi stopala
+2220	Umjereno: krepitacije obostrano bazalno
+2221	Teško: plućni edem
+2222	Fibrilacija atrija
+2223	Prepoznat precipitirajući čimbenik
+2224	Kriza malo vjerojatna
+2225	Traži drugi uzrok. Simptomatsku tireotoksikozu svejedno liječi.
+2226	Prijeteća kriza
+2227	Hospitaliziraj i monitoriraj. Započni liječenje ako je klinička sumnja visoka.
+2228	Vrlo sugestivno za krizu
+2229	Liječi odmah, ne čekaj hormone: beta-blokator, tionamid, jod ≥ 1 h kasnije, hidrokortizon. JIL.
+2230	Osjetljiv je, ali nije specifičan: i sepsa daje visok zbroj.
+2231	KDIGO stadij akutnog oštećenja bubrega
+2232	Težina akutnog oštećenja bubrega
+2233	Odaberi lošije: kreatinin ili diurezu
+2234	Nijedan kriterij nije ispunjen
+2235	Kreatinin 1,5-1,9 puta početna vrijednost, ili porast ≥ 0,3 mg/dL [26,5 µmol/L] u 48 h, ili diureza < 0,5 ml/kg/h tijekom 6-12 h
+2236	Kreatinin 2,0-2,9 puta početna vrijednost, ili diureza < 0,5 ml/kg/h tijekom ≥ 12 h
+2237	Kreatinin ≥ 3 puta početna vrijednost ili ≥ 4,0 mg/dL [353,6 µmol/L], ili dijaliza, ili diureza < 0,3 ml/kg/h tijekom ≥ 24 h, ili anurija ≥ 12 h
+2238	Nema akutnog oštećenja bubrega
+2239	Ponovi kreatinin za 24-48 h kod izloženosti ili oligurije.
+2240	Stadij 1
+2241	Pronađi uzrok, korigiraj volumen, ukini nefrotoksične lijekove, ponovi kreatinin za 24 h.
+2242	Stadij 2
+2243	Isto, uz prijem, UZV, satnu diurezu i prilagodbu doza lijekova.
+2244	Stadij 3
+2245	Odmah nefrolog. Provjeri kriterije za hitnu dijalizu: kalij, acidoza, volumno opterećenje, uremija.
+2246	Porast od 1,5 puta mora biti poznat ili se pretpostavlja da je nastao u zadnjih 7 dana. Za kreatinin ≥ 4,0 mg/dL mora biti ispunjen i kriterij akutnog porasta.
+2247	Bol u prsima, nizak rizik
+2248	Prehrana: ništa na usta do drugog troponina, zatim lagana
+2249	Nadzor: kontinuirani EKG, tlak i SpO2. Ponovi 12-kanalni EKG za 1 h, 3 h i kod svake nove boli
+2250	Venski put: zatvorena kanila
+2251	Acetilsalicilna kiselina · 300 mg sažvakati · p.o. · jednokratno, osim kod alergije ili aktivnog krvarenja
+2252	Paracetamol · 1 g · p.o. · svakih 8 h kod boli prsnog koša
+2253	Laboratorij: visokoosjetljivi troponin u 0 i 1-3 h, KKS, kreatinin, elektroliti, glukoza
+2254	Slikovno: RTG srca i pluća
+2255	HEART zbroj na kraju promatranja: ___ bodova
+2256	Zovi me ako: nova bol, promjena ST-a, pozitivan troponin, sistolički tlak < 100 ili > 180 mmHg, puls < 50 ili > 110/min
+2257	Dijagnoza: bol u prsima, nizak rizik od akutnog koronarnog sindroma. HEART zbroj ___
+2258	Učinjeno: ___ EKG-a i ___ troponina, bez znakova srčanog infarkta. RTG srca i pluća: ___
+2259	Terapija kod kuće: paracetamol 1 g svakih 8 h kod boli, ___ dana. Nastavite uzimati svoje redovite lijekove
+2260	Nemojte pušiti. Do kontrole izbjegavajte intenzivno vježbanje
+2261	Odmah se vratite ako: bol se vrati i traje dulje od 10 minuta, širi se u ruku, čeljust ili leđa, ili je prate znojenje, otežano disanje ili nesvjestica
+2262	Kontrola: obiteljski liječnik ili kardiolog za ___ dana (najbolje unutar 14). Ponesite ovo pismo i svoje EKG-ove
+2263	Fibrilacija atrija s brzim odgovorom, stabilna
+2264	Prehrana: lagana ako se ne planira kardioverzija, inače ništa na usta
+2265	Nadzor: kontinuirani EKG, tlak svakih 15 min tijekom 1 h, zatim svakih sat vremena. Cilj frekvencija u mirovanju < 110/min
+2266	Venski put: jedan periferni
+2267	Metoprolol · 5 mg · sporo i.v. kroz 2 min · može se ponoviti svakih 5 min, maksimalno 15 mg. Ne kod akutnog srčanog zatajenja, aktivne astme ili preekscitacije
+2268	Ako je beta-blokator kontraindiciran i ejekcijska frakcija > 40 %: diltiazem · 0,25 mg/kg · i.v. kroz 2 min · jednom, druga doza 0,35 mg/kg nakon 15 min. Nikad kod preekscitacije ni zajedno s i.v. beta-blokatorom
+2269	Zatim, ako beta-blokator nije kontraindiciran: metoprololtartarat · 25-50 mg · p.o. · svakih 12 h
+2270	Apiksaban · 5 mg · p.o. · svakih 12 h ako je indiciran prema riziku od moždanog udara. 2,5 mg ako vrijedi dvoje od: dob ≥ 80, masa ≤ 60 kg, kreatinin ≥ 1,5 mg/dL [133 µmol/L]. Ne kod mehaničke valvule ni umjerene do teške mitralne stenoze: varfarin
+2271	Laboratorij: kalij, magnezij, kreatinin, KKS, hormoni štitnjače, INR. Troponin kod boli u prsima ili ishemije na EKG-u
+2272	Zovi me ako: sistolički tlak < 100 mmHg, bol u prsima, dispneja, frekvencija > 130 ili < 50/min, širok QRS
+2273	Dijagnoza: fibrilacija atrija s brzim radom srca. Početak: ___. CHA2DS2-VASc ___
+2274	Učinjeno: EKG, krvne pretrage i lijekovi za usporavanje srca. Frekvencija pri otpustu: ___ u minuti
+2275	Terapija kod kuće: metoprolol ___ mg svakih 12 h
+2276	Antikoagulans: ___, doza ___, svakih ___ h. Ne preskačite doze i ne prekidajte ga na svoju ruku. Izbjegavajte ibuprofen i slične lijekove
+2277	Odmah se vratite ako: slabost lica, ruke ili noge, otežan govor, bol u prsima, nesvjestica, otežano disanje, crna stolica ili krvarenje koje ne prestaje
+2278	Kontrola: kardiolog za ___ dana (najbolje 7-10) s ultrazvukom srca
+2279	Prehrana: s malo soli
+2280	Aktivnost: tiha soba, sjedeći, 30 min. Zatim ponovi tlak na obje ruke manžetom odgovarajuće veličine
+2281	Nadzor: tlak svakih 30 min, 3 puta. Kontinuirani monitoring nije potreban
+2282	Venski put: nije potreban
+2283	Prvo: liječi bol, anksioznost, retenciju urina ili apstinenciju
+2284	Ako je propuštena redovita terapija: daj sada uobičajenu dozu, p.o.
+2285	Ako nema terapije, a kontrola je neizvjesna: amlodipin · 5 mg · p.o. · jednom dnevno. Ne koristi brze i.v. lijekove ni sublingvalni nifedipin
+2286	Pretrage: EKG, kreatinin, kalij, urin ako nisu nedavno rađeni. Test na trudnoću ako je moguća
+2287	Zovi me ako: glavobolja sa smetenošću, gubitak vida, bol u prsima, dispneja, neurološki deficit
+2288	Dijagnoza: povišen krvni tlak bez oštećenja organa. Prvi tlak ___ / ___, pri otpustu ___ / ___
+2289	Učinjeno: pregled, EKG i ___. Nije nađeno oštećenje mozga, srca ni bubrega
+2290	Terapija kod kuće: ___ mg lijeka ___ jednom dnevno, svaki dan u isto vrijeme. Ne prekidajte ga kad se osjećate dobro
+2291	Mjerite tlak u mirovanju jednom dnevno i zapisujte ga. Visoka vrijednost bez simptoma nije hitno stanje
+2292	Odmah se vratite ako: bol u prsima, otežano disanje, nagla jaka glavobolja, gubitak vida, smetenost ili slabost lica, ruke ili noge
+2293	Kontrola: obiteljski liječnik za ___ dana (najbolje unutar 7) radi prilagodbe terapije
+2294	Vazovagalna sinkopa, nizak rizik
+2295	Prehrana: normalna, sada 500 ml tekućine na usta
+2296	Nadzor: EKG monitor 2 h, vitalni znakovi svakih 30 min
+2297	Tlak i puls ležeći te nakon 1 i 3 min stajanja: ___
+2298	Venski put: samo ako ne može piti
+2299	Ako je dehidriran i ne može piti: NaCl 0,9 % · 500 ml · i.v. · kroz 30-60 min, jednom
+2300	Pretrage: 12-kanalni EKG, kapilarna glukoza, test na trudnoću ako je moguća, hemoglobin kod sumnje na krvarenje
+2301	Na EKG-u traži: dugi QT, blok, preekscitaciju, Brugada obrazac, hipertrofiju, ishemiju
+2302	Pregledaj ozljede od pada. Kod ozljede glave primijeni pravilo za CT
+2303	Zovi me ako: nova sinkopa, puls < 45 ili > 120/min, sistolički tlak < 90 mmHg, bol u prsima, dispneja, bol u trbuhu ili leđima
+2304	Dijagnoza: vazovagalna sinkopa (obična nesvjestica)
+2305	Učinjeno: pregled, EKG i glukoza. Nisu nađeni znakovi srčane bolesti
+2306	Terapija kod kuće: bez lijekova. Pijte oko 2 litre tekućine na dan, osim ako imate bolest srca ili bubrega. Ustajte polako
+2307	Ako osjetite vrtoglavicu, vrućinu ili znojenje: odmah legnite i podignite noge, ili sjednite, prekrižite noge i stisnite mišiće
+2308	Odmah se vratite ako: izgubite svijest pri naporu ili ležeći, bez upozorenja, uz bol u prsima ili lupanje srca, ili ako se ozlijedite
+2309	Ne vozite dok Vam se ne kaže da je sigurno. Pridržavajte se lokalnih propisa
+2310	Kontrola: obiteljski liječnik za ___ dana
+2311	Akutno srčano zatajenje, stabilizirano, hospitalizirano
+2312	Prehrana: s malo soli. Tekućina na usta: ___ L na dan
+2313	Položaj: sjedeći na 45°. Svakodnevno vaganje i stroga bilanca tekućine
+2314	Nadzor: kontinuirani EKG i SpO2, tlak svakih sat vremena tijekom 6 h, zatim svaka 4 h. Cilj SpO2 92-96 % (88-92 % kod rizika od hiperkapnije)
+2315	Venski put: zatvorena kanila, bez tekućine za održavanje
+2316	Furosemid · 40 mg ako ne uzima diuretik, ili 1-2 puta uobičajena dnevna p.o. doza · i.v. · svakih 12 h. Ako je diureza < 100 ml/h u prvih 6 h, udvostruči dozu
+2317	Enoksaparin · 40 mg · s.c. · svakih 24 h (20-30 mg prema lokalnom protokolu ako je klirens kreatinina < 30 ml/min)
+2318	Nastavi redoviti beta-blokator osim kod šoka ili bradikardije. Bez NSAR-a
+2319	Laboratorij: natriuretski peptid, troponin, kreatinin, natrij, kalij sada. Ponavljaj kreatinin i elektrolite svakih 24 h
+2320	Pretrage: EKG, RTG srca i pluća ili UZV pluća, UZV srca unutar 48 h
+2321	Zovi me ako: sistolički tlak < 90 mmHg, SpO2 < 90 %, frekvencija disanja > 25/min, diureza < 50 ml/h, kalij < 3,5 ili > 5,5 mEq/L
+2322	Dijagnoza: akutno srčano zatajenje. Uzrok: ___. Ejekcijska frakcija ___ %
+2323	Učinjeno: diuretici, kisik i ___. Masa pri otpustu: ___ kg
+2324	Terapija kod kuće: furosemid ___ mg svakih ___ h. Ostali lijekovi: ___
+2325	Važite se svako jutro. Jedite bez dodane soli. Ne uzimajte ibuprofen, diklofenak ni naproksen
+2326	Odmah se vratite ako: ne možete disati ležeći, budite se bez zraka, imate bol u prsima ili nesvjesticu
+2327	Nazovite svog liječnika ako: dobijete više od 2 kg u 3 dana ili Vam noge oteknu
+2328	Kontrola: kardiolog za ___ dana (najbolje unutar 7) s kreatininom i kalijem
+2329	Napadaj astme s dobrim odgovorom
+2330	Prehrana: normalna, tekućina na usta
+2331	Položaj: sjedeći. Kisik za SpO2 93-95 %
+2332	Nadzor: SpO2 kontinuirano, puls i frekvencija disanja svakih 20 min u prvom satu, PEF prije liječenja i nakon 1 h
+2333	Venski put: samo ako je teško ili se ne poboljšava
+2334	Salbutamol · 4-10 potisaka s komoricom, ili 2,5-5 mg raspršivačem · inhalacijski · svakih 20 min tijekom 1 h, zatim svakih 1-4 h
+2335	Ipratropij · 0,5 mg raspršivačem · inhalacijski · svakih 20 min, 3 doze, ako je teško
+2336	Prednizon · 50 mg · p.o. · jednom dnevno tijekom 5-7 dana, prva doza unutar 1 h
+2337	Ako je teško i nema odgovora nakon 1 h: magnezijev sulfat · 2 g u 100 ml NaCl 0,9 % · i.v. · kroz 20 min, jednom
+2338	RTG srca i pluća samo kod vrućice, jednostranih znakova ili slabog odgovora. Bez sedativa. Bez rutinskih antibiotika
+2339	Zovi me ako: pospanost, tihi toraks, SpO2 < 92 % na kisiku, frekvencija disanja > 30/min, normalan ili visok PaCO2
+2340	Dijagnoza: napadaj astme. PEF pri otpustu ___ % od očekivanog. SpO2 ___ % na sobnom zraku
+2341	Učinjeno: inhalacijski bronhodilatatori i kortikosteroidi, s poboljšanjem nakon ___ h promatranja
+2342	Terapija kod kuće: prednizon 50 mg svako jutro još ___ dana (ukupno 5-7). Nije potrebno postupno snižavanje
+2343	Svakodnevni inhaler: ___ (mora sadržavati inhalacijski kortikosteroid), ___ potisaka svakih ___ h, i kad se osjećate dobro. Tehnika inhaliranja provjerena: ___
+2344	Inhaler za brzo olakšanje: ___, samo kad imate simptome
+2345	Odmah se vratite ako: inhaler za brzo olakšanje trebate češće nego svaka 4 sata, ne možete govoriti punim rečenicama ili Vam usne poplave
+2346	Kontrola: obiteljski liječnik za 2-7 dana. Ne pušite i izbjegavajte ___
+2347	Egzacerbacija KOPB-a, umjerena
+2348	Prehrana: normalna, mali obroci
+2349	Kisik Venturijevom maskom 24-28 % ili nosnim kateterom 1-2 L/min. Cilj SpO2 88-92 %
+2350	Nadzor: SpO2 kontinuirano, frekvencija disanja i svijest svakih 30 min tijekom 2 h, zatim svaka 4 h
+2351	Salbutamol · 2,5-5 mg raspršivačem na zrak · inhalacijski · svaka 4 h, a na početku po potrebi svakih 20-30 min
+2352	Ipratropij · 0,5 mg raspršivačem · inhalacijski · svakih 6 h
+2353	Prednizon · 40 mg · p.o. · jednom dnevno tijekom 5 dana
+2354	Ako je iskašljaj gnojniji: amoksicilin-klavulanat · 875/125 mg · p.o. · svakih 12 h tijekom 5 dana. Alergija na penicilin: doksiciklin · 100 mg · p.o. · svakih 12 h tijekom 5 dana
+2355	Pretrage: arterijski ili venski acidobazni status, RTG srca i pluća, EKG, KKS, kreatinin, elektroliti. Ponovi ABS 30-60 min nakon promjene kisika
+2356	Zovi me ako: pospanost, pH < 7,35 s PaCO2 > 45 mmHg, frekvencija disanja > 25/min nakon liječenja, SpO2 < 88 %
+2357	Dijagnoza: egzacerbacija KOPB-a. SpO2 pri otpustu ___ % na ___
+2358	Učinjeno: inhalacijski bronhodilatatori, kortikosteroidi i ___. RTG srca i pluća: ___
+2359	Terapija kod kuće: prednizon 40 mg svako jutro do ___ (ukupno 5 dana). Antibiotik: ___ do ___
+2360	Inhaleri: ___, ___ potisaka svakih ___ h. Inhaler za brzo olakšanje: ___ potisaka svakih 4-6 h kod otežanog disanja. Tehnika provjerena: ___
+2361	Odmah se vratite ako: teže dišete, pospani ste ili smeteni, imate plave usne ili bol u prsima
+2362	Prestanak pušenja najviše pomaže. Zatražite našu pomoć. Cjepiva koja nedostaju: ___
+2363	Kontrola: obiteljski liječnik ili pulmolog za ___ dana (najbolje unutar 7-14)
+2364	Izvanbolnička pneumonija, odjel
+2365	Prehrana: normalna prema podnošljivosti, dovoljno tekućine na usta
+2366	Kisik ako je SpO2 < 92 %. Cilj 92-96 % (88-92 % kod rizika od hiperkapnije)
+2367	Nadzor: vitalni znakovi i SpO2 svaka 4 h
+2368	Venski put: zatvorena kanila. I.v. tekućina samo kod dehidracije
+2369	Ceftriakson · 1-2 g u 100 ml NaCl 0,9 % · i.v. kroz 30 min · svakih 24 h
+2370	Azitromicin · 500 mg · p.o. · svakih 24 h tijekom 3 dana. Prvo provjeri QT. Alternativa: doksiciklin · 100 mg · p.o. · svakih 12 h
+2371	Paracetamol · 1 g · p.o. · svakih 8 h kod vrućice ili boli
+2372	Enoksaparin · 40 mg · s.c. · svakih 24 h kod smanjene pokretljivosti i bez rizika od krvarenja (prilagodi ako je klirens kreatinina < 30 ml/min)
+2373	Pretrage: RTG srca i pluća, KKS, kreatinin, elektroliti, glukoza, test na gripu i COVID-19. Hemokulture kod teške bolesti ili rizika od rezistentnih bakterija
+2374	Zovi me ako: SpO2 < 90 %, frekvencija disanja ≥ 30/min, sistolički tlak < 90 mmHg, smetenost
+2375	Dijagnoza: izvanbolnička pneumonija. CURB-65 ___. SpO2 pri otpustu ___ % na sobnom zraku
+2376	Učinjeno: RTG srca i pluća, krvne pretrage i antibiotik tijekom ___ dana
+2377	Terapija kod kuće: ___ mg lijeka ___ svakih ___ h do ___. Popijte ga do kraja i ako se osjećate bolje. Ukupno: najmanje 5 dana
+2378	Paracetamol 1 g svakih 8 h kod vrućice ili boli. Odmarajte i pijte tekućinu. Kašalj i umor mogu trajati nekoliko tjedana
+2379	Odmah se vratite ako: otežano disanje, smetenost, bol u prsima, ne možete piti ili vrućica traje i nakon 3 dana antibiotika
+2380	Kontrola: obiteljski liječnik za ___ dana (najbolje 2-3 ako se liječite kod kuće). RTG srca i pluća za 6-8 tjedana ako pušite ili imate više od 50 godina
+2381	Plućna embolija, nizak rizik, rani otpust
+2382	Prehrana: normalna
+2383	Nadzor: kontinuirani EKG i SpO2, tlak svakih sat vremena. Cilj SpO2 ≥ 92 %
+2384	Apiksaban · 10 mg · p.o. · svakih 12 h tijekom 7 dana, zatim 5 mg svakih 12 h
+2385	Alternativa: rivaroksaban · 15 mg s hranom · p.o. · svakih 12 h tijekom 21 dana, zatim 20 mg jednom dnevno
+2386	Ne u trudnoći, kod teškog bubrežnog zatajenja ili antifosfolipidnog sindroma: enoksaparin · 1 mg/kg · s.c. · svakih 12 h (svakih 24 h ako je klirens kreatinina < 30 ml/min) i konzultiraj
+2387	Paracetamol · 1 g · p.o. · svakih 8 h kod pleuralne boli. Bez NSAR-a
+2388	Laboratorij: KKS, kreatinin, jetreni nalazi, INR, troponin. Test na trudnoću ako je moguća
+2389	Prije otpusta: sPESI ___ (mora biti 0), bez disfunkcije desnog ventrikula, bez rizika od krvarenja, tablete u ruci
+2390	Zovi me ako: puls > 110/min, sistolički tlak < 100 mmHg, SpO2 < 90 %, sinkopa, bilo kakvo krvarenje
+2391	Dijagnoza: plućna embolija (krvni ugrušak u plućima), nizak rizik. sPESI ___
+2392	Učinjeno: CT i krvne pretrage. Antikoagulans započet ___ u ___
+2393	Terapija kod kuće: apiksaban 10 mg svakih 12 h do ___ (7 dana), zatim 5 mg svakih 12 h najmanje 3 mjeseca
+2394	Nikad ne preskačite dozu. Ne uzimajte acetilsalicilnu kiselinu, ibuprofen ni slične lijekove osim ako Vam liječnik tako kaže
+2395	Odmah se vratite ako: teže dišete, nesvjestica, bol u prsima, povraćate ili iskašljavate krv, crna stolica ili udarac u glavu
+2396	Svakom liječniku i stomatologu recite da uzimate antikoagulans. Odmah nam javite ako biste mogli biti trudni
+2397	Kontrola: telefonski ili pregled za ___ dana (najbolje unutar 7) i specijalist za 3 mjeseca
+2398	Prijeteći pobačaj, stabilna
+2399	Prehrana: ništa na usta dok UZV ne potvrdi da je trudnoća u maternici, zatim normalna
+2400	Nadzor: tlak i puls svakih 30 min. Broji uloške
+2401	Venski put: jedan ako je krvarenje jače od menstruacije
+2402	Paracetamol · 1 g · p.o. · svakih 8 h kod boli. Bez NSAR-a
+2403	Ako je potvrđena intrauterina trudnoća, uz krvarenje i raniji pobačaj: mikronizirani progesteron · 400 mg · vaginalno · svakih 12 h, do navršenih 16 tjedana ako je potvrđena srčana akcija
+2404	Pretrage: transvaginalni UZV, kvantitativni hCG, KKS, krvna grupa i Rh
+2405	Ako je Rh negativna: anti-D imunoglobulin prema gestacijskoj dobi i lokalnom protokolu. Smjernice se razlikuju prije 12 tjedana
+2406	Pregled u spekulima: izvor i količina krvarenja, cerviks otvoren ili zatvoren: ___
+2407	Zovi me ako: više od 2 natopljena uloška na sat tijekom 2 sata, sistolički tlak < 100 mmHg, puls > 100/min, jaka ili jednostrana bol, sinkopa, trudnoća se ne vidi u maternici
+2408	Dijagnoza: prijeteći pobačaj u ___ tjednu. Krvna grupa ___ Rh ___
+2409	Učinjeno: ultrazvuk je pokazao trudnoću u maternici, otkucaji srca: ___. hCG: ___. Anti-D primijenjen: ___
+2410	Terapija kod kuće: paracetamol 1 g svakih 8 h kod boli. Progesteron: ___. Folna kiselina 0,4 mg jednom dnevno
+2411	Strogo ležanje ne sprječava pobačaj. Niste učinili ništa pogrešno i uobičajena je aktivnost sigurna
+2412	Odmah se vratite ako: natopite više od 2 uloška na sat tijekom 2 sata, izgubite svijest, imate jaku bol u trbuhu ili ramenu ili vrućicu
+2413	Kontrola: ginekolog i ponovni ultrazvuk za ___ dana (7-14)
+2414	Anafilaksija, povučena, na promatranju
+2415	Prehrana: ništa na usta 2 h, zatim lagana. Izbjegavati okidač: ___
+2416	Položaj: ležeći s podignutim nogama. Ne ustaje i ne hoda dok nije stabilan
+2417	Nadzor: kontinuirani EKG, SpO2 i tlak svakih 15 min tijekom 1 h, zatim svakih 30 min. Promatraj ≥ 6 h (≥ 12 h ako je teška, 2 ili više doza adrenalina, astma ili ranija bifazična reakcija)
+2418	Venski put: jedan širokog promjera
+2419	Ako se simptomi vrate: adrenalin 1 mg/ml · 0,5 mg (0,5 ml) · i.m. u vanjski dio bedra · odmah, ponovi svakih 5 min. Drži ga uz krevet
+2420	Ako je hipotenzija: NaCl 0,9 % ili balansirani kristaloid · 500-1000 ml · i.v. · brzo, jednom i ponovno procijeni
+2421	Kod svrbeža ili urtikarije: cetirizin · 10 mg · p.o. · jednom dnevno. Nikad umjesto adrenalina
+2422	Kod astme: salbutamol · 2,5-5 mg raspršivačem · inhalacijski, i prednizon · 50 mg · p.o. · jednom
+2423	Laboratorij: triptaza što prije, najbolje unutar 2 h i najkasnije do 4 h, ako je dostupna
+2424	Zovi me ako: promuklost, stridor, piskanje, povraćanje, vrtoglavica, sistolički tlak < 90 mmHg
+2425	Dijagnoza: anafilaksija. Mogući okidač: ___
+2426	Učinjeno: adrenalin ___ doza i promatranje ___ sati bez povratka simptoma
+2427	Terapija kod kuće: cetirizin 10 mg jednom dnevno ___ dana kod svrbeža
+2428	Autoinjektor adrenalina 0,3 mg: uvijek nosite 2. Ako otežano dišete, grlo Vam otiče, imate vrtoglavicu ili ponavljano povraćate: ubrizgajte u vanjski dio bedra, legnite i zovite hitnu pomoć
+2429	Uvježbano na demonstracijskom uređaju: ___. Nikad više nemojte jesti, uzimati ni dirati ___ dok ne obavite pregled specijalista
+2430	Odmah se vratite ako: vrati se bilo koji simptom, čak i blag. Može se dogoditi unutar 72 sata
+2431	Kontrola: alergolog za ___ tjedana
+2432	Akutni perikarditis, nizak rizik
+2433	Aktivnost: mirovanje. Bez vježbanja
+2434	Nadzor: kontinuirani EKG 4-6 h, tlak svakih sat vremena
+2435	Ibuprofen · 600 mg s hranom · p.o. · svakih 8 h. Alternativa: acetilsalicilna kiselina · 750-1000 mg · p.o. · svakih 8 h (prednost nakon infarkta miokarda)
+2436	Kolhicin · 0,5 mg svakih 12 h ako ≥ 70 kg, 0,5 mg svakih 24 h ako < 70 kg · p.o. · bez udarne doze. Izbjegavaj kod teškog bubrežnog zatajenja i uz klaritromicin
+2437	Omeprazol · 20 mg · p.o. · svakih 24 h
+2438	Pretrage: EKG, troponin, CRP, KKS, kreatinin, RTG srca i pluća, UZV srca
+2439	Zovi me ako: temperatura > 38 °C, sistolički tlak < 100 mmHg, povišen jugularni tlak, dispneja, povišen troponin, izljev > 20 mm
+2440	Dijagnoza: akutni perikarditis (upala srčane ovojnice), nizak rizik
+2441	Učinjeno: EKG, krvne pretrage i ultrazvuk srca. Izljev: ___
+2442	Terapija kod kuće: ibuprofen 600 mg svakih 8 h s hranom 1-2 tjedna, zatim snižavajte dozu prema uputi liječnika. Omeprazol 20 mg jednom dnevno
+2443	Kolhicin 0,5 mg svakih ___ h tijekom 3 mjeseca. Sprječava ponovnu pojavu bolesti. Prekinite i nazovite ako imate jak proljev
+2444	Bez sporta i većih napora dok Vam liječnik ne dopusti, obično najmanje 4 tjedna i uz uredne nalaze
+2445	Odmah se vratite ako: otežano disanje, nesvjestica, vrućica iznad 38 °C ili bol koja se ne smanji za 7 dana
+2446	Kontrola: kardiolog za ___ dana (najbolje 7) s CRP-om
+2447	Teška hipoglikemija, oporavljena
+2448	Prehrana: čim je budan i može gutati, 15-20 g brzog šećera, zatim cijeli obrok sa škrobom
+2449	Nadzor: kapilarna glukoza svakih 15 min dok ne bude > 100 mg/dL [5,6 mmol/L] dvaput, zatim svakih sat vremena tijekom 4 h. Dulje kod dugodjelujućeg inzulina
+2450	Venski put: jedan pouzdan. Ne vadi ga prije otpusta
+2451	Ako je glukoza < 70 mg/dL [3,9 mmol/L] i ne može gutati: glukoza · 25 g (250 ml otopine 10 % ili 50 ml otopine 50 %) · i.v. · kroz 10-15 min, po potrebi ponovi
+2452	Bez venskog puta: glukagon · 1 mg · i.m. · jednom
+2453	Pothranjenost ili alkohol: tiamin · 200-300 mg · i.v. u 100 ml kroz 30 min · jednom, ne odgađaj glukozu
+2454	Ako je uzrok sulfonilureja: oktreotid · 50 mcg · s.c. · svakih 6-8 h, infuzija glukoze 10 % i prijem ≥ 24 h
+2455	Odmah ukini: ___ (odgovorni inzulin ili tableta). Odredi novu dozu prije ponovnog uvođenja
+2456	Laboratorij: kreatinin, elektroliti, jetreni nalazi, KKS. Traži infekciju, predoziranje, preskočen obrok
+2457	Zovi me ako: glukoza ponovno < 70 mg/dL [3,9 mmol/L], pospanost, konvulzije, neurološki deficit
+2458	Dijagnoza: teška hipoglikemija (nizak šećer u krvi). Najniža vrijednost ___ , pri otpustu ___
+2459	Učinjeno: i.v. glukoza i promatranje ___ sati. Vjerojatni uzrok: ___
+2460	Terapija kod kuće, nova doza: inzulin ili tableta ___, doza ___. Ukinuto: ___
+2461	Mjerite šećer prije svakog obroka, prije spavanja i prije vožnje sljedećih ___ dana. Ne preskačite obroke i ne pijte alkohol
+2462	Ako je ispod 70 mg/dL [3,9 mmol/L]: 3-4 tablete glukoze ili pola čaše soka, izmjerite ponovno za 15 minuta i ponovite ako je i dalje nizak. Zatim jedite
+2463	Odmah se vratite ako: šećer ne poraste nakon 3 pokušaja, ili se jave smetenost, nesvjestica ili konvulzije. Obitelj Vam ne smije davati hranu ni piće ako niste budni
+2464	Kontrola: Vaš dijabetolog za ___ dana (najbolje unutar 7). Glukagon kod kuće: ___
+2465	Apstinencija od alkohola, blaga do umjerena
+2466	Prehrana: normalna, tekućina na usta. Ništa na usta ako je pospan
+2467	Okolina: tiha, dobro osvijetljena soba. Mjere protiv pada
+2468	Nadzor: vitalni znakovi, SpO2 i CIWA-Ar svakih sat vremena dok ne bude < 10 dvaput, zatim svaka 4 h
+2469	Venski put: jedan
+2470	Diazepam · 10 mg · p.o. · svakih sat vremena dok je CIWA-Ar ≥ 10. Prije svake doze ponovno procijeni, ne daj ako je pospan
+2471	Starija dob, ciroza ili plućna bolest: lorazepam · 1-2 mg · p.o. ili i.v. · umjesto diazepama
+2472	Tiamin · 200-300 mg u 100 ml NaCl 0,9 % · i.v. kroz 30 min · jednom dnevno. Kod smetenosti, ataksije ili očnih znakova: 500 mg svakih 8 h
+2473	Magnezijev sulfat · 2 g u 100 ml · i.v. kroz 1 h · ako je nizak. Nadoknadi kalij ako je < 3,5 mEq/L
+2474	Laboratorij: glukoza, elektroliti, magnezij, fosfat, kreatinin, jetreni nalazi, KKS, INR. CT glave kod traume, žarišnih znakova ili prvih konvulzija

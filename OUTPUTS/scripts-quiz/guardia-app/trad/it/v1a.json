@@ -1,0 +1,1928 @@
+[
+{
+"id": "001",
+"sp": "cardio",
+"t": "Dolore toracico: primi 10 minuti",
+"s": "Prima di conoscere la causa: escludere ciò che uccide",
+"sev": "max",
+"k": [
+[
+"10 min",
+"per leggere il primo ECG"
+],
+[
+"5 killer",
+"infarto, aorta, EP, PNX, esofago"
+],
+[
+"HEART ≤ 3",
+"rischio basso se troponina negativa"
+]
+],
+"ask": [
+"ECG 12 derivazioni in < 10 min; aggiungere V7-V9 e V3R-V4R se inferiore o dubbio",
+"Troponina ad alta sensibilità a 0 e 1-3 h",
+"RX torace, PA in entrambe le braccia",
+"Emocromo, creatinina, elettroliti, glicemia",
+"Ecocardiogramma al letto se instabile"
+],
+"pearl": "Un ECG normale non esclude nulla: ripeterlo ogni 15-30 min finché dura il dolore.",
+"steps": [
+{
+"h": "Monitor e accesso EV",
+"d": [
+"Ossigeno solo se SpO₂ < 90%"
+],
+"n": "Defibrillatore accanto al letto."
+},
+{
+"h": "SCA probabile, dissezione improbabile",
+"d": [
+"Aspirina · 162-325 mg masticati"
+],
+"n": "Ometterla solo se vera allergia o emorragia maggiore."
+},
+{
+"h": "Dolore ischemico, PAS ≥ 100",
+"d": [
+"Nitroglicerina · 0,4 mg sublinguali"
+],
+"n": "Ogni 5 min, fino a 3 dosi."
+},
+{
+"h": "Il dolore persiste",
+"d": [
+"Morfina · 2-4 mg EV lento"
+],
+"n": "Ripetere ogni 5-15 min. Può ritardare l'assorbimento degli inibitori P2Y12 orali."
+},
+{
+"h": "ST sopraslivellato?",
+"d": [],
+"n": "Passare al protocollo STEMI; non aspettare la troponina."
+}
+],
+"warn": [
+"Nitrati nell'infarto del ventricolo destro, o con sildenafil o vardenafil < 24 h, tadalafil < 48 h: ipotensione grave",
+"Anticoagulare un dolore lacerante irradiato al dorso prima di escludere la dissezione",
+"Il sollievo con nitroglicerina o antiacidi non esclude la SCA",
+"Dimettere con una sola troponina precoce"
+],
+"call": [
+"ST sopraslivellato, shock o dolore refrattario → cardiologo ed emodinamica subito",
+"Sospetta dissezione → angio-TC e chirurgia"
+],
+"out": [
+"Secondo ECG confrontato con il primo",
+"Troponina seriata eseguita",
+"Score HEART registrato",
+"Parametri vitali e dolore rivalutati"
+],
+"kw": [
+"dolore toracico",
+"angina",
+"oppressione al petto",
+"troponina",
+"HEART score",
+"SCA"
+],
+"ref": "AHA/ACC 2021 Chest Pain, ESC 2023 ACS",
+"ecg": [
+[
+"ST sopraslivellato",
+"stemi"
+],
+[
+"ST sottoslivellato",
+"stdep"
+],
+[
+"Normale: ripeterlo",
+"normal"
+]
+]
+},
+{
+"id": "002",
+"sp": "cardio",
+"t": "STEMI",
+"s": "Sopraslivellamento persistente di ST con sintomi ischemici",
+"sev": "max",
+"k": [
+[
+"≤ 90 min",
+"dal primo contatto alla PCI"
+],
+[
+"≤ 120 min",
+"se trasferito per PCI"
+],
+[
+"< 30 min",
+"alla trombolisi se la PCI è tardiva"
+]
+],
+"ask": [
+"ECG 12 derivazioni; V4R, V7-V9 se inferiore",
+"Troponina: non aspettarla",
+"Emocromo, creatinina, coagulazione",
+"Controindicazioni alla trombolisi, ora di esordio"
+],
+"pearl": "Infarto posteriore: solo ST sottoslivellato in V1-V3. Registrare V7-V9.",
+"steps": [
+{
+"h": "Antiaggregante subito",
+"d": [
+"Aspirina · 162-325 mg masticati"
+],
+"n": "Poi 75-100 mg al giorno."
+},
+{
+"h": "PCI disponibile in tempo",
+"d": [
+"Ticagrelor · 180 mg per os, o prasugrel · 60 mg per os",
+"Eparina · 70-100 UI/kg EV in bolo"
+],
+"n": "O clopidogrel 600 mg per os. Niente prasugrel dopo ictus o TIA."
+},
+{
+"h": "PCI > 120 min ed esordio < 12 h: trombolisi",
+"d": [
+"Tenecteplase · bolo EV in 5 s"
+],
+"n": "< 60 kg 30 mg · 60-69 kg 35 mg · 70-79 kg 40 mg · 80-89 kg 45 mg · ≥ 90 kg 50 mg. Metà dose da 75 anni. O streptochinasi 1,5 milioni di UI EV in 30-60 min."
+},
+{
+"h": "Con la trombolisi",
+"d": [
+"Clopidogrel · 300 mg per os",
+"Enoxaparina · 30 mg EV, poi 1 mg/kg SC ogni 12 h"
+],
+"n": "Prime 2 dosi SC max 100 mg. Età ≥ 75: clopidogrel 75 mg, niente enoxaparina EV, 0,75 mg/kg SC (prime 2 max 75 mg). ClCr < 30: dose SC ogni 24 h."
+},
+{
+"h": "Statina",
+"d": [
+"Atorvastatina · 80 mg per os"
+]
+}
+],
+"warn": [
+"Ritardare la riperfusione per la troponina",
+"Nitrati nell'infarto del ventricolo destro o con PAS < 90",
+"Trombolisi con emorragia attiva, possibile dissezione, qualsiasi emorragia intracranica pregressa o ictus ischemico < 3 mesi (ESC: 6)",
+"Betabloccante EV in scompenso o shock"
+],
+"call": [
+"Ogni STEMI → emodinamica",
+"Dopo la trombolisi → trasferire; riduzione di ST < 50% a 60-90 min → PCI di salvataggio"
+],
+"out": [
+"ECG a 60-90 min dalla trombolisi",
+"Orari registrati",
+"Piastre applicate",
+"Controllo emorragie"
+],
+"kw": [
+"attacco di cuore",
+"infarto miocardico",
+"ST sopraslivellato",
+"trombolisi",
+"angioplastica"
+],
+"ref": "ACC/AHA 2025 ACS, ESC 2023 ACS",
+"ecg": [
+[
+"ST sopraslivellato",
+"stemi"
+],
+[
+"Posteriore: V1-V3",
+"stdep"
+]
+]
+},
+{
+"id": "003",
+"sp": "cardio",
+"t": "NSTEMI e angina instabile",
+"s": "Dolore ischemico senza sopraslivellamento persistente di ST",
+"sev": "high",
+"k": [
+[
+"< 2 h",
+"coronarografia se rischio molto alto"
+],
+[
+"< 24 h",
+"coronarografia se rischio alto"
+],
+[
+"0 e 1-3 h",
+"troponina hs seriata"
+]
+],
+"ask": [
+"ECG 12 derivazioni, ripetere durante il dolore",
+"Troponina ad alta sensibilità a 0 e 1-3 h",
+"Creatinina, emocromo, K⁺, glicemia",
+"Ecocardiogramma: cinesi e funzione del ventricolo sinistro"
+],
+"pearl": "ST sottoslivellato in ≥ 6 derivazioni più ST sopraslivellato in aVR suggerisce tronco comune o malattia multivasale.",
+"steps": [
+{
+"h": "Aspirina",
+"d": [
+"Aspirina · 162-325 mg masticati"
+],
+"n": "Poi 75-100 mg al giorno."
+},
+{
+"h": "Anticoagulare: sceglierne uno",
+"d": [
+"Enoxaparina · 1 mg/kg SC ogni 12 h",
+"Fondaparinux · 2,5 mg SC al giorno",
+"Eparina · 60 UI/kg EV (max 4000), poi 12 UI/kg/h (max 1000/h)"
+],
+"n": "ClCr < 30: enoxaparina ogni 24 h; niente fondaparinux sotto 20 (ESC) o 30 (scheda USA)."
+},
+{
+"h": "Secondo antiaggregante",
+"d": [
+"Ticagrelor · 180 mg per os, o clopidogrel · 300-600 mg per os"
+],
+"n": "Se coronarografia precoce, tempi da concordare con il cardiologo. Prasugrel solo ad anatomia nota."
+},
+{
+"h": "Dolore in corso",
+"d": [
+"Nitroglicerina · 10 mcg/min EV"
+],
+"n": "50 mg in 250 ml di glucosata 5% (200 mcg/ml): 3 ml/h. Aumentare di 5-10 mcg/min ogni 5 min, max 200 mcg/min; mantenere PAS ≥ 100."
+},
+{
+"h": "Nessuno scompenso, shock o blocco",
+"d": [
+"Metoprololo tartrato · 25 mg per os",
+"Atorvastatina · 80 mg per os"
+]
+}
+],
+"warn": [
+"Due anticoagulanti, o passare da eparina a enoxaparina e viceversa",
+"Trombolisi senza ST sopraslivellato: controindicata",
+"Non vedere sepsi, EP, anemia o tachiaritmia dietro la troponina"
+],
+"call": [
+"Dolore refrattario, shock, scompenso acuto, TV/FV → coronarografia < 2 h",
+"ST dinamico o NSTEMI confermato → cardiologo, < 24 h"
+],
+"out": [
+"Senza dolore",
+"ECG ripetuto senza dolore",
+"Dose renale controllata",
+"Rischio emorragico registrato"
+],
+"kw": [
+"NSTEMI",
+"angina instabile",
+"ST sottoslivellato",
+"troponina",
+"SCA"
+],
+"ref": "ACC/AHA 2025 ACS, ESC 2023 ACS",
+"ecg": [
+[
+"ST sottoslivellato",
+"stdep"
+]
+]
+},
+{
+"id": "004",
+"sp": "cardio",
+"t": "Infarto del ventricolo destro",
+"s": "STEMI inferiore con ipotensione e polmoni liberi",
+"sev": "max",
+"k": [
+[
+"V4R",
+"ST sopraslivellato ≥ 1 mm"
+],
+[
+"Polmoni liberi",
+"con giugulari turgide"
+],
+[
+"Niente nitrati",
+"dipende dal precarico"
+]
+],
+"ask": [
+"ECG destro (V3R-V4R) in ogni STEMI inferiore",
+"Ecocardiogramma al letto: ventricolo destro dilatato, ipocinetico; escludere il tamponamento",
+"Troponina, K⁺, Mg²⁺, creatinina, lattati"
+],
+"pearl": "ST più sopraslivellato in III che in II indica coronaria destra e coinvolgimento del ventricolo destro.",
+"steps": [
+{
+"h": "Riperfondere: è questa la terapia",
+"d": [
+"Aspirina · 162-325 mg masticati"
+],
+"n": "PCI primaria, o trombolisi se PCI > 120 min. Stessi farmaci dello STEMI."
+},
+{
+"h": "Ipoteso, non congesto",
+"d": [
+"Fisiologica 0,9% · 250 ml EV in 10 min"
+],
+"n": "Ripetere una o due volte solo se la PA migliora. Fermarsi se le giugulari si distendono o il ventricolo destro si dilata."
+},
+{
+"h": "Ancora ipoteso",
+"d": [
+"Noradrenalina · 0,05-0,1 mcg/kg/min EV"
+],
+"n": "8 mg in 250 ml di glucosata 5% (32 mcg/ml). Titolare per PAM ≥ 65."
+},
+{
+"h": "La bassa portata persiste",
+"d": [
+"Dobutamina · 2,5 mcg/kg/min EV"
+],
+"n": "250 mg in 250 ml di glucosata 5% (1 mg/ml). Fino a 10-20 mcg/kg/min."
+},
+{
+"h": "Bradicardia",
+"d": [
+"Atropina · 1 mg EV"
+],
+"n": "Ogni 3-5 min, max 3 mg. Nessuna risposta → stimolazione, idealmente con sincronia AV."
+}
+],
+"warn": [
+"Nitroglicerina, morfina o diuretici possono causare collasso",
+"Litri di fisiologica: un ventricolo destro sovradisteso comprime il sinistro",
+"Betabloccante con ipotensione o blocco AV",
+"PEEP alta: aumenta il postcarico del ventricolo destro"
+],
+"call": [
+"Tutti → emodinamica subito",
+"Shock nonostante un farmaco vasoattivo → rianimazione e centro con supporto meccanico"
+],
+"out": [
+"V4R registrata",
+"PA dopo ogni bolo",
+"Ritmo: blocco AV o FA?",
+"Diuresi e lattati"
+],
+"kw": [
+"infarto inferiore",
+"infarto destro",
+"ipotensione",
+"V4R",
+"turgore giugulare"
+],
+"ref": "ACC/AHA 2025 ACS, ESC 2023 ACS",
+"ecg": [
+[
+"ST sopraslivellato inferiore",
+"stemi"
+],
+[
+"Spesso con blocco AV",
+"avb3"
+]
+]
+},
+{
+"id": "005",
+"sp": "cardio",
+"t": "Dissezione aortica acuta",
+"s": "Dolore toracico o dorsale improvviso e intenso, asimmetria di polsi o PA",
+"sev": "max",
+"k": [
+[
+"FC < 60",
+"primo obiettivo"
+],
+[
+"PAS 100-120",
+"secondo obiettivo"
+],
+[
+"Tipo A",
+"chirurgia subito"
+]
+],
+"ask": [
+"Angio-TC di tutta l'aorta, con sincronizzazione ECG se possibile",
+"PA in entrambe le braccia, polsi, esame neurologico",
+"Ecocardiogramma al letto: versamento, insufficienza aortica, flap",
+"ECG, troponina, creatinina, lattati, prove crociate"
+],
+"pearl": "Prima il betabloccante, poi il vasodilatatore. L'ordine inverso aumenta lo stress di parete aortico.",
+"steps": [
+{
+"h": "Trattare il dolore",
+"d": [
+"Fentanil · 50-100 mcg EV lento"
+],
+"n": "Ripetere ogni 5-10 min. O morfina 2-4 mg EV."
+},
+{
+"h": "Prima abbassare la frequenza",
+"d": [
+"Esmololo · 500 mcg/kg EV in 1 min, poi 50 mcg/kg/min",
+"o Labetalolo · 20 mg EV in 2 min"
+],
+"n": "Esmololo 10 mg/ml, fino a 200-300 mcg/kg/min. Labetalolo: 40-80 mg ogni 10 min, max 300 mg. Nessuno dei due: metoprololo 5 mg EV in 2 min, fino a 3 dosi."
+},
+{
+"h": "FC < 60 ma PAS > 120",
+"d": [
+"Nicardipina · 5 mg/h EV"
+],
+"n": "25 mg in 250 ml (0,1 mg/ml). Aumentare di 2,5 mg/h ogni 5-15 min, max 15 mg/h. Alternativa: nitroprussiato 0,25-0,5 mcg/kg/min."
+},
+{
+"h": "Ipoteso?",
+"d": [
+"Cristalloide bilanciato · 250-500 ml EV",
+"Sangue se rottura"
+],
+"n": "Tamponamento, rottura, insufficienza aortica: la chirurgia non può aspettare."
+}
+],
+"warn": [
+"Antiaggreganti, eparina o trombolisi per un presunto infarto",
+"Vasodilatatore senza controllo della frequenza",
+"Una radiografia del torace normale non la esclude",
+"Misurare solo il braccio con la pressione più bassa"
+],
+"call": [
+"Tipo A → cardiochirurgia immediata, trasferire senza ritardi",
+"Tipo B con ischemia, rottura o dolore refrattario → chirurgo vascolare"
+],
+"out": [
+"FC e PAS a obiettivo nel braccio con PA più alta",
+"Dolore controllato",
+"Polsi e neurologico rivalutati",
+"Sangue crociato"
+],
+"kw": [
+"dolore lacerante",
+"mal di schiena",
+"asimmetria dei polsi",
+"aorta",
+"tipo A",
+"mediastino allargato"
+],
+"ref": "ACC/AHA 2022 Aortic Disease, ESC 2024 Aortic Diseases"
+},
+{
+"id": "006",
+"sp": "cardio",
+"t": "Fibrillazione atriale ad alta risposta ventricolare",
+"s": "QRS stretto irregolare, frequenza ventricolare > 110",
+"sev": "high",
+"k": [
+[
+"< 110/min",
+"obiettivo iniziale di frequenza"
+],
+[
+"≥ 200 J",
+"sincronizzati se instabile"
+],
+[
+"24-48 h",
+"rischio di trombi prima della cardioversione"
+]
+],
+"ask": [
+"ECG 12 derivazioni: durata del QRS, preeccitazione",
+"K⁺, Mg²⁺, creatinina, emocromo, TSH",
+"Troponina se si sospetta ischemia",
+"Ecocardiogramma: FEVS prima del diltiazem"
+],
+"pearl": "Perché è veloce? Prima trattare sepsi, emorragia, EP o ipossia.",
+"steps": [
+{
+"h": "Instabile?",
+"d": [
+"Cardioversione sincronizzata · ≥ 200 J bifasico"
+],
+"n": "Shock, ischemia, edema polmonare. Sedare."
+},
+{
+"h": "Stabile, senza scompenso",
+"d": [
+"Diltiazem · 0,25 mg/kg EV in 2 min",
+"o Metoprololo · 5 mg EV in 2 min"
+],
+"n": "Diltiazem: 0,35 mg/kg dopo 15 min. Metoprololo: ogni 5 min, fino a 3 dosi."
+},
+{
+"h": "Scompenso cardiaco o FEVS bassa",
+"d": [
+"Digossina · 0,25-0,5 mg EV in 5 min",
+"o Amiodarone · 150 mg EV in 10 min"
+],
+"n": "Amiodarone in 100 ml di glucosata 5%; può cardiovertire. Digossina: poi 0,25 mg ogni 6 h, max 1,5 mg/24 h; meno se anziano o insufficienza renale."
+},
+{
+"h": "Correggere gli elettroliti",
+"d": [
+"K⁺ a ≥ 4 mEq/L",
+"Magnesio solfato · 2 g EV in 15-20 min"
+],
+"n": "In 100 ml di fisiologica 0,9%. Obiettivo Mg²⁺ ≥ 2 mg/dL (0,8 mmol/L)."
+},
+{
+"h": "Anticoagulare secondo lo score",
+"d": [
+"Apixaban · 5 mg per os ogni 12 h",
+"o Enoxaparina · 1 mg/kg SC ogni 12 h"
+],
+"n": "Secondo CHA₂DS₂-VASc. Apixaban 2,5 mg se 2 tra: età ≥ 80, ≤ 60 kg, creatinina ≥ 1,5 mg/dL (133 mcmol/L). Enoxaparina una volta al giorno se ClCr < 30."
+}
+],
+"warn": [
+"QRS largo irregolare = WPW: niente bloccanti del nodo AV, niente amiodarone",
+"Diltiazem o verapamil con FEVS bassa",
+"Betabloccante EV più calcioantagonista EV: asistolia",
+"Cardioversione tardiva (> 24-48 h) senza anticoagulazione o ETE"
+],
+"call": [
+"Instabile, preeccitata o non controllata → cardiologo"
+],
+"out": [
+"Frequenza a riposo < 110",
+"PA stabile",
+"Anticoagulazione decisa",
+"Fattore scatenante trattato"
+],
+"kw": [
+"FA",
+"palpitazioni",
+"polso irregolare",
+"FA rapida",
+"battito accelerato"
+],
+"ref": "ACC/AHA/ACCP/HRS 2023 AF, ESC 2024 AF, AHA 2025",
+"ecg": [
+[
+"FA",
+"af"
+],
+[
+"Largo irregolare: WPW",
+"wpw"
+]
+]
+},
+{
+"id": "007",
+"sp": "cardio",
+"t": "Fibrillazione atriale preeccitata (WPW)",
+"s": "Veloce, irregolare, QRS largo di forma variabile",
+"sev": "max",
+"k": [
+[
+"> 200/min",
+"frequenza tipica"
+],
+[
+"≥ 200 J",
+"sincronizzati se instabile"
+],
+[
+"Niente bloccanti AV",
+"possono scatenare la FV"
+]
+],
+"ask": [
+"ECG 12 derivazioni: RR irregolare, QRS che cambia battito per battito",
+"ECG precedente: PR corto e onda delta",
+"K⁺, Mg²⁺, creatinina",
+"ECG dopo la conversione"
+],
+"pearl": "Veloce + largo + irregolare = FA preeccitata fino a prova contraria. Nel dubbio, cardiovertire.",
+"steps": [
+{
+"h": "Piastre del defibrillatore applicate",
+"d": [],
+"n": "Può diventare FV in pochi secondi."
+},
+{
+"h": "Instabile, o qualsiasi dubbio",
+"d": [
+"Cardioversione sincronizzata · ≥ 200 J bifasico"
+],
+"n": "Se compare FV o l'apparecchio non sincronizza: shock non sincronizzato."
+},
+{
+"h": "Sedare se cosciente",
+"d": [
+"Etomidato · 0,1-0,15 mg/kg EV",
+"o Midazolam · 1-2 mg EV"
+],
+"n": "Se in stato di shock, non ritardare la scarica."
+},
+{
+"h": "Stabile: sceglierne uno",
+"d": [
+"Procainamide · 20-50 mg/min EV, max 17 mg/kg",
+"o Ibutilide · 1 mg EV in 10 min"
+],
+"n": "Procainamide 1 g in 100 ml di fisiologica 0,9% (10 mg/ml): 2-5 ml/min. Fermarsi se ipotensione o QRS allargato > 50%. Ibutilide < 60 kg: 0,01 mg/kg. Nessuno dei due disponibile → cardioversione elettrica."
+}
+],
+"warn": [
+"Adenosina, verapamil, diltiazem, betabloccanti e digossina possono causare FV",
+"Anche l'amiodarone EV qui è controindicato",
+"Leggerla come TV e trattare con verapamil",
+"Ibutilide o procainamide con QT lungo o K⁺/Mg²⁺ bassi"
+],
+"call": [
+"Tutti → cardiologo o elettrofisiologo: ablazione della via accessoria",
+"FV o cardioversione fallita → team di emergenza e rianimazione"
+],
+"out": [
+"ECG in ritmo sinusale: onda delta?",
+"QTc e QRS dopo i farmaci",
+"Monitorare ≥ 4 h dopo ibutilide",
+"Avvisato di evitare i bloccanti del nodo AV"
+],
+"kw": [
+"Wolff-Parkinson-White",
+"onda delta",
+"via accessoria",
+"largo irregolare",
+"palpitazioni"
+],
+"ref": "ACC/AHA/ACCP/HRS 2023 AF, AHA 2025",
+"ecg": [
+[
+"FA preeccitata",
+"wpw"
+]
+]
+},
+{
+"id": "008",
+"sp": "cardio",
+"t": "Flutter atriale",
+"s": "Tachicardia regolare intorno a 150 con onde a dente di sega",
+"sev": "high",
+"k": [
+[
+"150/min",
+"pensare a flutter 2:1"
+],
+[
+"200 J",
+"cardioversione sincronizzata"
+],
+[
+"Come la FA",
+"prevenzione dell'ictus"
+]
+],
+"ask": [
+"ECG 12 derivazioni: II, III, aVF e V1",
+"K⁺, Mg²⁺, creatinina, TSH",
+"Ecocardiogramma: FEVS",
+"EP, sepsi, BPCO, ischemia?"
+],
+"pearl": "Una frequenza fissa di 150 è flutter fino a prova contraria. L'adenosina lo smaschera ma non lo interrompe.",
+"steps": [
+{
+"h": "Instabile?",
+"d": [
+"Cardioversione sincronizzata · 200 J bifasico"
+],
+"n": "Aumentare se fallisce."
+},
+{
+"h": "Stabile, senza scompenso: rallentarlo",
+"d": [
+"Diltiazem · 0,25 mg/kg EV in 2 min",
+"o Metoprololo · 5 mg EV in 2 min"
+],
+"n": "Diltiazem: 0,35 mg/kg dopo 15 min. Metoprololo: ogni 5 min, fino a 3 dosi."
+},
+{
+"h": "Scompenso cardiaco o FEVS bassa",
+"d": [
+"Amiodarone · 150 mg EV in 10 min"
+],
+"n": "In 100 ml di glucosata 5%. Può convertire: valutare il rischio di trombi."
+},
+{
+"h": "Controllo del ritmo, trombi esclusi",
+"d": [
+"Cardioversione sincronizzata",
+"o Ibutilide · 1 mg EV in 10 min"
+],
+"n": "< 60 kg: 0,01 mg/kg. Ripetere una volta dopo 10 min. Prima correggere K⁺ e Mg²⁺; non se QTc lungo o FEVS bassa."
+},
+{
+"h": "Anticoagulare come nella FA",
+"d": [
+"Apixaban · 5 mg per os ogni 12 h",
+"o Enoxaparina · 1 mg/kg SC ogni 12 h"
+],
+"n": "Secondo CHA₂DS₂-VASc; continuare ≥ 4 settimane dopo la cardioversione."
+}
+],
+"warn": [
+"Chiamare tachicardia sinusale un flutter 2:1",
+"Flecainide o propafenone da soli: conduzione 1:1 con frequenze > 200",
+"Cardiovertire dopo 24-48 h senza anticoagulazione o ETE",
+"Diltiazem con FEVS bassa"
+],
+"call": [
+"Instabilità o conduzione 1:1 → cardiovertire, cardiologo",
+"Primo episodio → elettrofisiologo"
+],
+"out": [
+"Ripetere l'ECG",
+"Frequenza < 110 a riposo",
+"Anticoagulazione decisa",
+"QTc monitorato ≥ 4 h dopo ibutilide"
+],
+"kw": [
+"flutter",
+"dente di sega",
+"frequenza 150",
+"palpitazioni",
+"blocco 2:1"
+],
+"ref": "ACC/AHA/ACCP/HRS 2023 AF, AHA 2025",
+"ecg": [
+[
+"Flutter",
+"flutter"
+]
+]
+},
+{
+"id": "009",
+"sp": "cardio",
+"t": "Tachicardia sopraventricolare (stretta, regolare)",
+"s": "QRS stretto regolare, di solito 150-220/min",
+"sev": "high",
+"k": [
+[
+"15 s",
+"spingere, poi sollevare le gambe"
+],
+[
+"6 → 12 → 12 mg",
+"sequenza di adenosina"
+],
+[
+"100 J",
+"sincronizzati se instabile"
+]
+],
+"ask": [
+"ECG 12 derivazioni prima e dopo la conversione",
+"Striscia lunga durante l'adenosina",
+"K⁺ e Mg²⁺ se recidivante",
+"Troponina solo con dolore ischemico o fattori di rischio"
+],
+"pearl": "Il sottoslivellamento di ST è comune nella TPSV: giudicare l'ischemia dopo la conversione.",
+"steps": [
+{
+"h": "Instabile?",
+"d": [
+"Cardioversione sincronizzata · 100 J bifasico"
+],
+"n": "Adenosina accettabile mentre si prepara."
+},
+{
+"h": "Valsalva modificata",
+"d": [],
+"n": "Semiseduto, soffiare 15 s a 40 mmHg, poi supino con gambe a 45° per 15 s. Ripetere una volta."
+},
+{
+"h": "Adenosina",
+"d": [
+"Adenosina · 6 mg EV rapida",
+"poi 12 mg, poi 12 mg"
+],
+"n": "Vena prossimale grossa, lavaggio con 20 ml di fisiologica. Attendere 1-2 min tra le dosi. Iniziare con 3 mg se catetere centrale, trapianto cardiaco, dipiridamolo o carbamazepina."
+},
+{
+"h": "Fallisce o recidiva",
+"d": [
+"Verapamil · 5 mg EV in 2 min",
+"o Diltiazem · 0,25 mg/kg EV in 2 min",
+"o Metoprololo · 5 mg EV in 2 min"
+],
+"n": "Verapamil: in 3 min nell'anziano; 5-10 mg dopo 15-30 min, max 20 mg."
+},
+{
+"h": "Ancora in TPSV",
+"d": [
+"Cardioversione sincronizzata · 100 J bifasico"
+],
+"n": "Con sedazione procedurale."
+}
+],
+"warn": [
+"Verapamil o diltiazem con QRS largo, ipotensione o FEVS bassa",
+"Adenosina nell'asma attivo o nel QRS largo irregolare",
+"Iniezione lenta di adenosina nella mano",
+"Chiamare TPSV una tachicardia sinusale: cercare sepsi, emorragia, EP"
+],
+"call": [
+"Preeccitazione, sincope o TPSV refrattaria → cardiologo"
+],
+"out": [
+"ECG in ritmo sinusale: onda delta?",
+"Asintomatico, PA normale",
+"Valsalva modificata insegnata al paziente",
+"Invio all'elettrofisiologo se recidivante"
+],
+"kw": [
+"TPSV",
+"TRNAV",
+"palpitazioni",
+"adenosina",
+"Valsalva",
+"tachicardia parossistica"
+],
+"ref": "ACC/AHA/HRS 2015 SVT, ESC 2019 SVT, AHA 2025",
+"ecg": [
+[
+"TPSV",
+"svt"
+],
+[
+"Dopo la conversione",
+"normal"
+]
+]
+},
+{
+"id": "010",
+"sp": "cardio",
+"t": "Tachicardia ventricolare monomorfa stabile",
+"s": "QRS regolare ≥ 120 ms, con polso e PA",
+"sev": "max",
+"k": [
+[
+"≥ 120 ms",
+"QRS largo regolare"
+],
+[
+"100 J",
+"cardioversione sincronizzata"
+],
+[
+"Presumere TV",
+"fino a prova contraria"
+]
+],
+"ask": [
+"ECG 12 derivazioni, confrontare con i precedenti",
+"K⁺, Mg²⁺, creatinina, troponina",
+"Digossina, antiaritmici, triciclici?",
+"Ecocardiogramma: FEVS e cicatrice"
+],
+"pearl": "Infarto pregresso più tachicardia larga regolare è TV, anche se il paziente parla.",
+"steps": [
+{
+"h": "Piastre applicate. Instabile?",
+"d": [
+"Cardioversione sincronizzata · 100 J bifasico"
+],
+"n": "Poi aumentare. Senza polso → defibrillare."
+},
+{
+"h": "Stabile: scegliere un solo farmaco",
+"d": [
+"Procainamide · 20-50 mg/min EV, max 17 mg/kg",
+"o Amiodarone · 150 mg EV in 10 min"
+],
+"n": "Procainamide 1 g in 100 ml di fisiologica 0,9%; fermarsi se ipotensione o QRS allargato > 50%; non in scompenso o QT lungo. Amiodarone in 100 ml di glucosata 5%; ripetibile."
+},
+{
+"h": "Dopo l'amiodarone",
+"d": [
+"Amiodarone · 1 mg/min EV per 6 h, poi 0,5 mg/min per 18 h"
+],
+"n": "900 mg in 500 ml di glucosata 5% (1,8 mg/ml): 33 ml/h, poi 17 ml/h. Max 2,2 g/24 h."
+},
+{
+"h": "Alternativa",
+"d": [
+"Lidocaina · 1-1,5 mg/kg EV"
+],
+"n": "Ripetere 0,5-0,75 mg/kg ogni 5-10 min, max 3 mg/kg."
+},
+{
+"h": "Un farmaco fallisce",
+"d": [
+"Sedazione + cardioversione sincronizzata · 100 J"
+],
+"n": "Nessun secondo antiaritmico."
+},
+{
+"h": "Correggere",
+"d": [
+"K⁺ a 4,5-5 mEq/L",
+"Magnesio solfato · 2 g EV in 15 min"
+]
+}
+],
+"warn": [
+"Verapamil o diltiazem con QRS largo: collasso",
+"Presumere TPSV perché il paziente è stabile",
+"Più antiaritmici insieme",
+"Non vedere iperkaliemia o tossicità da triciclici"
+],
+"call": [
+"Ogni TV → cardiologo e letto monitorato",
+"≥ 3 in 24 h → rianimazione, tempesta elettrica"
+],
+"out": [
+"ECG in ritmo sinusale",
+"K⁺ e Mg²⁺ ricontrollati",
+"Ischemia valutata",
+"ICD interrogato"
+],
+"kw": [
+"TV",
+"QRS largo",
+"palpitazioni",
+"tachicardia a complessi larghi"
+],
+"ref": "AHA 2025, ESC 2022 Ventricular Arrhythmias",
+"ecg": [
+[
+"TV monomorfa",
+"vt"
+]
+]
+},
+{
+"id": "011",
+"sp": "cardio",
+"t": "Torsione di punta",
+"s": "TV polimorfa con QT lungo",
+"sev": "max",
+"k": [
+[
+"QTc > 500 ms",
+"rischio alto"
+],
+[
+"2 g EV",
+"magnesio, anche se normale"
+],
+[
+"K⁺ 4,5-5",
+"mEq/L, obiettivo"
+]
+],
+"ask": [
+"ECG 12 derivazioni in ritmo sinusale: QTc",
+"K⁺, Mg²⁺, Ca²⁺, creatinina",
+"Elenco farmaci: antipsicotici, macrolidi, chinolonici, metadone, antiaritmici, ondansetron",
+"Troponina"
+],
+"pearl": "La TV polimorfa con QT normale è di solito ischemia: serve l'emodinamica, non solo magnesio.",
+"steps": [
+{
+"h": "Senza polso o sostenuta instabile",
+"d": [
+"Shock non sincronizzato · 120-200 J bifasico"
+],
+"n": "Dose dell'apparecchio o massima. Senza polso → RCP."
+},
+{
+"h": "Magnesio a tutti",
+"d": [
+"Magnesio solfato · 2 g EV in 10-15 min"
+],
+"n": "In 100 ml di glucosata 5%; in arresto cardiaco, in bolo. Ripetibile una volta. Poi 0,5-1 g/h; ridurre se insufficienza renale."
+},
+{
+"h": "Potassio",
+"d": [
+"Potassio cloruro · 10-20 mEq/h EV"
+],
+"n": "Diluire a ≤ 40 mEq/L in vena periferica. Oltre 10 mEq/h solo con ECG continuo. Obiettivo 4,5-5 mEq/L."
+},
+{
+"h": "Recidiva con bradicardia o pause",
+"d": [
+"Stimolazione in overdrive · 90-110/min",
+"o Isoprenalina · 2-10 mcg/min EV"
+],
+"n": "Isoprenalina 1 mg in 250 ml di glucosata 5% (4 mcg/ml): 30-150 ml/h. Non nel QT lungo congenito o nell'ischemia."
+},
+{
+"h": "Sospendere ogni farmaco che allunga il QT",
+"d": [],
+"n": "Compresi ondansetron e aloperidolo."
+}
+],
+"warn": [
+"Amiodarone, procainamide o sotalolo: allungano ancora il QT",
+"Aspettare il risultato del magnesio",
+"Modalità sincronizzata: l'apparecchio può non scaricare",
+"Dare ondansetron per la nausea"
+],
+"call": [
+"Tutti → rianimazione o UTIC",
+"Recidivante, o QT lungo congenito → cardiologo, stimolazione"
+],
+"out": [
+"QTc ogni poche ore fino a < 500 ms",
+"K⁺ e Mg²⁺ a 2-4 h",
+"Riflessi e respiro in magnesio",
+"Farmaco responsabile registrato"
+],
+"kw": [
+"QT lungo",
+"TV polimorfa",
+"sincope",
+"magnesio",
+"QRS che ruota"
+],
+"ref": "AHA 2025, ESC 2022 Ventricular Arrhythmias",
+"ecg": [
+[
+"Torsione",
+"torsades"
+]
+]
+},
+{
+"id": "012",
+"sp": "cardio",
+"t": "Bradicardia sintomatica",
+"s": "Frequenza < 50 con ipotensione, shock, sincope o ischemia",
+"sev": "max",
+"k": [
+[
+"< 50/min",
+"più ipoperfusione"
+],
+[
+"1 mg",
+"atropina EV"
+],
+[
+"3 mg",
+"atropina, massimo totale"
+]
+],
+"ask": [
+"ECG 12 derivazioni: che ritmo, che blocco?",
+"K⁺ ed EGA subito",
+"Creatinina, glicemia, troponina, digossinemia",
+"Farmaci: betabloccante, calcioantagonista, digossina, clonidina"
+],
+"pearl": "Bradicardia più QRS largo più insufficienza renale è iperkaliemia: dare calcio prima che risponda il laboratorio.",
+"steps": [
+{
+"h": "Vie aeree, ossigeno se SpO₂ < 90%, piastre applicate",
+"d": []
+},
+{
+"h": "Primo farmaco",
+"d": [
+"Atropina · 1 mg EV in bolo"
+],
+"n": "Ogni 3-5 min, max 3 mg."
+},
+{
+"h": "Nessuna risposta: stimolare",
+"d": [
+"Stimolazione transcutanea · 60-80/min"
+],
+"n": "Aumentare i mA fino alla cattura, poi 5-10 mA in più. Confermare con polso femorale o pletismografia."
+},
+{
+"h": "Analgesia durante la stimolazione",
+"d": [
+"Fentanil · 25-50 mcg EV",
+"Midazolam · 1-2 mg EV"
+],
+"n": "Solo se la PA lo consente."
+},
+{
+"h": "O infusione nel frattempo",
+"d": [
+"Adrenalina · 2-10 mcg/min EV",
+"o Dopamina · 5-20 mcg/kg/min EV"
+],
+"n": "Adrenalina 4 mg in 250 ml di glucosata 5% (16 mcg/ml): 7,5-37,5 ml/h. Dopamina 400 mg in 250 ml (1,6 mg/ml): 70 kg = 13-53 ml/h."
+},
+{
+"h": "Trattare la causa",
+"d": [
+"Iperkaliemia: calcio gluconato 10% · 30 ml EV in 5-10 min",
+"Overdose di betabloccante: glucagone · 5-10 mg EV in 5 min"
+]
+}
+],
+"warn": [
+"Atropina < 0,5 mg può rallentare ancora il cuore",
+"Gli spike elettrici senza polso non sono cattura",
+"Atropina nel trapianto cardiaco: inutile, può causare blocco",
+"Ritardare la stimolazione nello shock ripetendo l'atropina"
+],
+"call": [
+"Nessuna risposta all'atropina, o Mobitz II / blocco completo → cardiologo, stimolazione transvenosa"
+],
+"out": [
+"Il polso coincide con il monitor",
+"PA e coscienza migliorate",
+"Risultato del K⁺ visto",
+"Farmaco responsabile sospeso"
+],
+"kw": [
+"battito lento",
+"bradicardia",
+"sincope",
+"pacing",
+"atropina"
+],
+"ref": "AHA 2025, ACC/AHA/HRS 2018 Bradycardia",
+"ecg": [
+[
+"Bradicardia sinusale",
+"brady"
+],
+[
+"Blocco completo",
+"avb3"
+]
+]
+},
+{
+"id": "013",
+"sp": "cardio",
+"t": "Blocco AV completo",
+"s": "Onde P e QRS indipendenti tra loro",
+"sev": "max",
+"k": [
+[
+"20-40/min",
+"ritmo di scappamento largo"
+],
+[
+"40-60/min",
+"ritmo di scappamento stretto"
+],
+[
+"Piastre applicate",
+"anche se stabile"
+]
+],
+"ask": [
+"ECG 12 derivazioni: durata del QRS di scappamento, ischemia",
+"K⁺, Mg²⁺, creatinina, digossinemia",
+"Troponina",
+"Ecocardiogramma; sierologia di Lyme se esposto",
+"Farmaci che bloccano il nodo AV"
+],
+"pearl": "Uno scappamento largo è inaffidabile e risponde raramente all'atropina: prima preparare la stimolazione.",
+"steps": [
+{
+"h": "Piastre applicate, provare la cattura",
+"d": [],
+"n": "Annotare la soglia, poi lasciare in standby se stabile."
+},
+{
+"h": "Instabile, QRS stretto",
+"d": [
+"Atropina · 1 mg EV in bolo"
+],
+"n": "Ogni 3-5 min, max 3 mg. Non aspettarne l'effetto se il QRS è largo."
+},
+{
+"h": "Instabile, QRS largo o nessuna risposta",
+"d": [
+"Stimolazione transcutanea · 60-80/min"
+],
+"n": "Soglia di cattura + 5-10 mA. Analgesia: fentanil 25-50 mcg EV."
+},
+{
+"h": "Ponte",
+"d": [
+"Adrenalina · 2-10 mcg/min EV",
+"o Isoprenalina · 2-10 mcg/min EV"
+],
+"n": "Adrenalina 4 mg in 250 ml di glucosata 5% (16 mcg/ml): 7,5-37,5 ml/h. Isoprenalina 1 mg in 250 ml (4 mcg/ml): 30-150 ml/h; non nell'ischemia."
+},
+{
+"h": "Causa reversibile",
+"d": [
+"Iperkaliemia: calcio gluconato 10% · 30 ml EV in 5-10 min",
+"Infarto inferiore: riperfusione"
+]
+},
+{
+"h": "Definitivo",
+"d": [
+"Stimolazione transvenosa, poi permanente se irreversibile"
+]
+}
+],
+"warn": [
+"Lidocaina o amiodarone su uno scappamento ventricolare: asistolia",
+"Fidarsi di una PA stabile con scappamento largo",
+"Trasferimento o trasporto in radiologia senza monitor",
+"Infarto anteriore con blocco: necrosi estesa, mortalità alta"
+],
+"call": [
+"Ogni blocco completo → cardiologo, letto monitorato",
+"Instabilità o QRS largo → stimolazione transvenosa subito"
+],
+"out": [
+"Cattura meccanica confermata",
+"PA e stato mentale",
+"Bloccanti del nodo AV sospesi",
+"Piastre e stimolatore viaggiano con il paziente"
+],
+"kw": [
+"blocco di terzo grado",
+"blocco cardiaco",
+"Stokes-Adams",
+"sincope",
+"bradicardia"
+],
+"ref": "ACC/AHA/HRS 2018 Bradycardia, ESC 2021 Pacing, AHA 2025",
+"ecg": [
+[
+"Blocco AV completo",
+"avb3"
+]
+]
+},
+{
+"id": "014",
+"sp": "cardio",
+"t": "Edema polmonare acuto",
+"s": "Dispnea improvvisa, crepitii, PAS di solito alta",
+"sev": "max",
+"k": [
+[
+"NIV precoce",
+"riduce le intubazioni"
+],
+[
+"PAS > 110",
+"i nitrati sono il farmaco chiave"
+],
+[
+"100-150 ml/h",
+"diuresi nelle prime 6 h"
+]
+],
+"ask": [
+"ECG 12 derivazioni: ischemia, aritmia",
+"Ecografia polmonare (linee B) ed ecocardiogramma",
+"BNP o NT-proBNP, troponina, K⁺, creatinina",
+"EGA se esausto o soporoso",
+"RX torace"
+],
+"pearl": "PAS > 160: il problema è il postcarico, non il volume. Vasodilatatore prima di grandi dosi di diuretico.",
+"steps": [
+{
+"h": "Seduto, ossigeno se SpO₂ < 90%",
+"d": [
+"CPAP · 5-10 cmH₂O",
+"o BiPAP · IPAP 10-15 / EPAP 5"
+],
+"n": "Se frequenza respiratoria > 25 o SpO₂ < 90%."
+},
+{
+"h": "PAS > 110: vasodilatare",
+"d": [
+"Nitroglicerina · 0,4 mg sublinguali ogni 5 min",
+"poi 10-20 mcg/min EV"
+],
+"n": "50 mg in 250 ml di glucosata 5% (200 mcg/ml): 3-6 ml/h. Raddoppiare ogni 5 min, max 200 mcg/min."
+},
+{
+"h": "Diuretico",
+"d": [
+"Furosemide · 40 mg EV"
+],
+"n": "Già in terapia: 1-2 volte la dose orale giornaliera, EV. Raddoppiare a 2-6 h se Na⁺ urinario < 50-70 mEq/L o diuresi < 100-150 ml/h."
+},
+{
+"h": "PAS < 90",
+"d": [
+"Noradrenalina · 0,05-0,1 mcg/kg/min EV"
+],
+"n": "8 mg in 250 ml di glucosata 5% (32 mcg/ml). Passare a shock cardiogeno."
+},
+{
+"h": "Causa",
+"d": [],
+"n": "SCA, FA, valvulopatia acuta, ipertensione, dialisi saltata."
+}
+],
+"warn": [
+"Morfina di routine: più intubazioni e mortalità",
+"NIV con vomito, coma o shock",
+"Nitrati nella stenosi aortica grave o dopo sildenafil recente",
+"Nuovo betabloccante in fase acuta"
+],
+"call": [
+"Esaurimento, pH < 7,25 o NIV fallita a 1 h → rianimazione, intubazione",
+"SCA o insufficienza valvolare acuta → cardiologo subito"
+],
+"out": [
+"Frequenza respiratoria e SpO₂ a 30-60 min",
+"Diuresi oraria",
+"K⁺ e creatinina a 6 h",
+"PA in nitrati"
+],
+"kw": [
+"scompenso cardiaco",
+"dispnea",
+"crepitii",
+"ortopnea",
+"edema polmonare flash"
+],
+"ref": "ESC 2021 Heart Failure, AHA/ACC/HFSA 2022"
+},
+{
+"id": "015",
+"sp": "cardio",
+"t": "Emergenza ipertensiva",
+"s": "PA > 180/120 con danno d'organo acuto",
+"sev": "max",
+"k": [
+[
+"20-25%",
+"calo massimo della PAM nella prima ora"
+],
+[
+"160/100",
+"obiettivo a 2-6 h"
+],
+[
+"Danno d'organo",
+"è questo a definirla, non il numero"
+]
+],
+"ask": [
+"Fondo oculare, esame neurologico, PA in entrambe le braccia",
+"ECG, troponina, RX torace",
+"Creatinina, K⁺, esame urine, emocromo con striscio",
+"TC cranio se segni neurologici",
+"Test di gravidanza"
+],
+"pearl": "È l'organo a decidere l'obiettivo.",
+"steps": [
+{
+"h": "Letto monitorato, linea arteriosa",
+"d": []
+},
+{
+"h": "Infusione di prima linea",
+"d": [
+"Nicardipina · 5 mg/h EV"
+],
+"n": "25 mg in 250 ml (0,1 mg/ml): 50 ml/h. Aumentare di 2,5 mg/h ogni 5-15 min, max 15 mg/h."
+},
+{
+"h": "O boli",
+"d": [
+"Labetalolo · 20 mg EV in 2 min",
+"o Urapidil · 12,5-25 mg EV lento"
+],
+"n": "Labetalolo 40-80 mg ogni 10 min, max 300 mg. Urapidil: poi 5-40 mg/h."
+},
+{
+"h": "Edema polmonare o SCA",
+"d": [
+"Nitroglicerina · 10-20 mcg/min EV"
+],
+"n": "50 mg in 250 ml di glucosata 5%. Max 200 mcg/min."
+},
+{
+"h": "Nessuno disponibile",
+"d": [
+"Nitroprussiato · 0,25-0,5 mcg/kg/min EV"
+],
+"n": "50 mg in 250 ml di glucosata 5% (200 mcg/ml), protetto dalla luce. Max abituale 2; 10 mcg/kg/min per ≤ 10 min."
+},
+{
+"h": "Obiettivi diversi",
+"d": [
+"Dissezione: prima il betabloccante, poi PAS < 120 entro 20 min",
+"Preeclampsia grave: < 160/110"
+],
+"n": "Emorragia cerebrale: PAS 130-150. Ictus ischemico: trattare solo > 220/120, o > 185/110 prima della trombolisi."
+}
+],
+"warn": [
+"Normalizzare la PA nella prima ora: ictus, infarto, insufficienza renale",
+"Nifedipina sublinguale: collasso imprevedibile",
+"Labetalolo in asma, blocco o scompenso acuto",
+"Betabloccante da solo in cocaina o feocromocitoma"
+],
+"call": [
+"Tutti → rianimazione o terapia subintensiva",
+"Dissezione, emorragia o eclampsia → specialista competente subito"
+],
+"out": [
+"PA ogni 5-15 min",
+"Esame neurologico ripetuto",
+"Diuresi",
+"Farmaci orali iniziati prima dello svezzamento"
+],
+"kw": [
+"crisi ipertensiva",
+"encefalopatia",
+"pressione alta",
+"papilledema",
+"ipertensione maligna"
+],
+"ref": "AHA/ACC 2025 High Blood Pressure, ESC 2024 Hypertension"
+},
+{
+"id": "016",
+"sp": "cardio",
+"t": "Ipertensione grave senza danno d'organo",
+"s": "> 180/120, senza sintomi acuti di danno d'organo",
+"sev": "mod",
+"k": [
+[
+"Niente farmaci EV",
+"qui fanno danno"
+],
+[
+"30 min",
+"riposo, poi rimisurare"
+],
+[
+"1-7 giorni",
+"controllo ambulatoriale"
+]
+],
+"ask": [
+"Ripetere la PA da seduto, bracciale giusto, entrambe le braccia",
+"Esame mirato: neurologico, cuore, polmoni, fondo oculare",
+"ECG, creatinina, K⁺, esame urine se il follow-up è incerto",
+"Dosi saltate, FANS, decongestionanti, stimolanti, dolore, vescica piena"
+],
+"pearl": "Trattare il paziente, non il numero. La causa più comune è la terapia saltata.",
+"steps": [
+{
+"h": "Escludere il danno d'organo",
+"d": [],
+"n": "Dolore toracico, dispnea, deficit neurologico, perdita della vista, danno renale acuto. Se presente uno → emergenza ipertensiva."
+},
+{
+"h": "Stanza tranquilla, trattare dolore e ansia",
+"d": [],
+"n": "Ricontrollare dopo 30 min."
+},
+{
+"h": "Ha sospeso la terapia?",
+"d": [
+"Riprendere i farmaci orali abituali"
+],
+"n": "Sospensione di clonidina o betabloccante: riprendere lo stesso farmaco."
+},
+{
+"h": "Non trattata o non controllata",
+"d": [
+"Amlodipina · 5-10 mg per os al giorno",
+"o Losartan · 50 mg per os al giorno"
+],
+"n": "Di solito un farmaco orale a lunga durata o una combinazione. Losartan: non in gravidanza o iperkaliemia; K⁺ e creatinina a 1-2 settimane."
+},
+{
+"h": "Dimissione",
+"d": [],
+"n": "Per andare a casa non serve una PA normale. Misurazioni a domicilio due volte al giorno."
+}
+],
+"warn": [
+"Nifedipina o captopril sublinguale per abbassare in fretta il numero",
+"Labetalolo o idralazina EV senza danno d'organo",
+"Trattenere il paziente finché la PA è normale",
+"Non vedere gravidanza o post-partum: ≥ 160/110 è un'emergenza"
+],
+"call": [
+"Qualsiasi danno d'organo → emergenza ipertensiva, letto monitorato",
+"Gravida o < 6 settimane post-partum con ≥ 160/110 → ostetrico subito"
+],
+"out": [
+"Nessun sintomo di allarme",
+"Ricetta in mano",
+"Appuntamento entro 1-7 giorni",
+"Segnali per tornare spiegati"
+],
+"kw": [
+"urgenza ipertensiva",
+"pressione alta",
+"ipertensione asintomatica",
+"cefalea"
+],
+"ref": "AHA/ACC 2025 High Blood Pressure, ESC 2024 Hypertension"
+},
+{
+"id": "017",
+"sp": "cardio",
+"t": "Pericardite acuta",
+"s": "Dolore pleuritico che migliora seduto in avanti",
+"sev": "mod",
+"k": [
+[
+"2 su 4",
+"dolore, sfregamento, ECG, versamento"
+],
+[
+"3 mesi",
+"colchicina"
+],
+[
+"> 38 °C",
+"segno di alto rischio: ricoverare"
+]
+],
+"ask": [
+"ECG: ST sopraslivellato diffuso, PR sottoslivellato",
+"Troponina: miocardite se aumentata",
+"Ecocardiogramma: versamento",
+"PCR, emocromo, creatinina",
+"RX torace"
+],
+"pearl": "ST sopraslivellato con sottoslivellamento reciproco fuori da aVR e V1 è infarto, non pericardite.",
+"steps": [
+{
+"h": "Escludere infarto, dissezione e tamponamento",
+"d": []
+},
+{
+"h": "Antinfiammatorio: sceglierne uno",
+"d": [
+"Ibuprofene · 600 mg per os ogni 8 h",
+"o Aspirina · 750-1000 mg per os ogni 8 h"
+],
+"n": "Per 1-2 settimane fino a dolore assente e PCR normale, poi scalare in 2-4 settimane. Dopo infarto: aspirina."
+},
+{
+"h": "Aggiungere colchicina",
+"d": [
+"Colchicina · 0,5 mg per os ogni 12 h"
+],
+"n": "< 70 kg: 0,5 mg al giorno. Per 3 mesi. Ridurre o evitare se insufficienza renale; non con claritromicina."
+},
+{
+"h": "Proteggere lo stomaco",
+"d": [
+"Omeprazolo · 20 mg per os al giorno"
+]
+},
+{
+"h": "FANS controindicato o inefficace",
+"d": [
+"Prednisone · 0,2-0,5 mg/kg per os al giorno"
+],
+"n": "Solo dopo aver escluso un'infezione; scalare lentamente."
+},
+{
+"h": "Riposo",
+"d": [],
+"n": "Niente sport finché sintomi, PCR ed ECG non sono normali."
+}
+],
+"warn": [
+"Steroidi per primi: più recidive",
+"Trombolisi per ST sopraslivellato diffuso",
+"Sospendere al primo giorno senza dolore",
+"FANS con insufficienza renale, anticoagulazione o ulcera peptica"
+],
+"call": [
+"Febbre > 38 °C, versamento > 20 mm, esordio subacuto, immunodepressione, trauma o anticoagulanti → ricovero",
+"Ipotensione o giugulari turgide → tamponamento, drenaggio"
+],
+"out": [
+"Ecocardiogramma eseguito",
+"Troponina negativa",
+"PCR di controllo a 1 settimana",
+"Tornare se dispnea o sincope"
+],
+"kw": [
+"dolore pleuritico",
+"sfregamento pericardico",
+"ST sopraslivellato diffuso",
+"PR sottoslivellato"
+],
+"ref": "ESC 2015 and 2025 Pericardial Diseases",
+"ecg": [
+[
+"ST sopraslivellato diffuso",
+"stemi"
+]
+]
+},
+{
+"id": "018",
+"sp": "cardio",
+"t": "Tamponamento cardiaco",
+"s": "Shock, giugulari turgide, versamento pericardico",
+"sev": "max",
+"k": [
+[
+"> 10 mmHg",
+"polso paradosso"
+],
+[
+"20-50 ml",
+"drenati possono ripristinare la PA"
+],
+[
+"Drenare",
+"l'unica terapia"
+]
+],
+"ask": [
+"Ecocardiogramma al letto: versamento, collasso diastolico del ventricolo destro, VCI dilatata",
+"ECG: bassi voltaggi, alternanza",
+"RX torace",
+"Emocromo, coagulazione, prove crociate, creatinina",
+"Causa: tumore, dissezione, trauma, uremia, anticoagulanti"
+],
+"pearl": "Conta la velocità, non la quantità: 150 ml accumulati in fretta possono uccidere.",
+"steps": [
+{
+"h": "Mantenere precarico e frequenza cardiaca",
+"d": [
+"Fisiologica 0,9% · 250-500 ml EV in 10-15 min"
+],
+"n": "Solo se ipoteso. Ossigeno, posizione comoda."
+},
+{
+"h": "Drenare subito",
+"d": [
+"Lidocaina 1% · 5-10 ml SC",
+"Pericardiocentesi ecoguidata"
+],
+"n": "Tasca più ampia: apicale o sottoxifoidea, ago a 30-45° verso la spalla sinistra. Lasciare un catetere pigtail."
+},
+{
+"h": "Ponte durante la preparazione",
+"d": [
+"Noradrenalina · 0,05-0,1 mcg/kg/min EV"
+],
+"n": "8 mg in 250 ml di glucosata 5% (32 mcg/ml). Effetto limitato."
+},
+{
+"h": "Trauma o dissezione",
+"d": [
+"Chirurgia"
+],
+"n": "Ago solo come salvataggio se in arresto: togliere quanto basta per riavere il polso."
+},
+{
+"h": "Liquido",
+"d": [],
+"n": "Conta cellulare, coltura, citologia, proteine, LDH, ADA/TBC."
+}
+],
+"warn": [
+"Intubazione e pressione positiva prima di drenare: arresto",
+"Diuretici o nitrati per le giugulari turgide",
+"Aspettare la triade completa: ipotensione, giugulari, toni ovattati",
+"Drenare > 1 L in una volta: sindrome da decompressione"
+],
+"call": [
+"Tutti → cardiologo e rianimazione",
+"Trauma, dissezione o liquido purulento → cardiochirurgo subito"
+],
+"out": [
+"PA e giugulari migliorate",
+"Ecocardiogramma dopo il drenaggio",
+"RX torace: pneumotorace?",
+"Output del drenaggio ogni ora"
+],
+"kw": [
+"versamento pericardico",
+"triade di Beck",
+"polso paradosso",
+"shock",
+"alternanza elettrica"
+],
+"ref": "ESC 2015 and 2025 Pericardial Diseases"
+},
+{
+"id": "019",
+"sp": "cardio",
+"t": "Sincope",
+"s": "Breve perdita di coscienza con recupero completo",
+"sev": "mod",
+"k": [
+[
+"ECG",
+"obbligatorio in ogni paziente"
+],
+[
+"Da sforzo",
+"o da supino = cardiaca"
+],
+[
+"3 min",
+"test della PA in piedi"
+]
+],
+"ask": [
+"ECG 12 derivazioni: blocco, QT lungo, Brugada, onda delta, ipertrofia ventricolare sinistra, ischemia",
+"PA da sdraiato, poi in piedi a 1 e 3 min",
+"Glicemia, emoglobina; test di gravidanza",
+"Troponina o D-dimero solo se sospetto",
+"Ecocardiogramma se soffio o cardiopatia nota"
+],
+"pearl": "Anamnesi ed ECG fanno la diagnosi. La TC cranio di routine senza trauma né deficit non aggiunge nulla.",
+"steps": [
+{
+"h": "Era davvero una sincope?",
+"d": [],
+"n": "Confusione prolungata o morso laterale della lingua → crisi convulsiva."
+},
+{
+"h": "Cercare ciò che uccide",
+"d": [],
+"n": "Aritmia, SCA, EP, dissezione, stenosi aortica, emorragia digestiva, gravidanza ectopica, emorragia subaracnoidea."
+},
+{
+"h": "Rischio alto: ricoverare e monitorare",
+"d": [],
+"n": "Da sforzo o da supino, palpitazioni prima, senza prodromi, scompenso cardiaco, ECG anormale, PAS < 90, morte improvvisa familiare < 40 anni."
+},
+{
+"h": "Ortostatica, disidratato",
+"d": [
+"Cristalloide bilanciato · 500-1000 ml EV in 30-60 min"
+],
+"n": "Rivedere diuretici, alfabloccanti, nitrati."
+},
+{
+"h": "Riflessa e a basso rischio",
+"d": [],
+"n": "Spiegare; idratazione, evitare i fattori scatenanti, incrociare le gambe e contrarre i muscoli all'esordio. Dimettere."
+}
+],
+"warn": [
+"Dimettere senza ECG",
+"Chiamarla vasovagale in un anziano con trauma e senza prodromi",
+"Non vedere un'emorragia digestiva: chiedere della melena, fare l'esplorazione rettale",
+"Brevi scosse sono comuni nella sincope e non sono epilessia"
+],
+"call": [
+"Sincope da sforzo, ECG ad alto rischio o cardiopatia strutturale → cardiologo, letto monitorato",
+"Pacemaker o ICD → controllo del dispositivo"
+],
+"out": [
+"ECG letto e firmato",
+"PA ortostatica registrata",
+"Canadian Syncope Risk Score annotato",
+"Consigli sulla guida dati"
+],
+"kw": [
+"svenimento",
+"perdita di coscienza",
+"collasso",
+"ipotensione ortostatica",
+"vasovagale"
+],
+"ref": "ESC 2018 Syncope, ACC/AHA/HRS 2017 Syncope",
+"ecg": [
+[
+"Blocco AV",
+"avb3"
+],
+[
+"Preeccitazione",
+"wpw"
+],
+[
+"Bradicardia",
+"brady"
+]
+]
+},
+{
+"id": "020",
+"sp": "cardio",
+"t": "Problemi di pacemaker o ICD",
+"s": "Sincope, bradicardia o scariche con un dispositivo",
+"sev": "high",
+"k": [
+[
+"≥ 3 in 24 h",
+"tempesta elettrica"
+],
+[
+"Magnete su ICD",
+"ferma le scariche, non la stimolazione"
+],
+[
+"≥ 8 cm",
+"piastre lontane dal generatore"
+]
+],
+"ask": [
+"ECG 12 derivazioni: spike, cattura, sensing",
+"Interrogazione del dispositivo e tesserino del paziente",
+"K⁺, Mg²⁺, troponina, livelli dei farmaci",
+"RX torace: elettrocateteri",
+"Ispezionare la tasca"
+],
+"pearl": "Magnete su pacemaker = stimolazione a frequenza fissa. Magnete su ICD = niente scariche, stimolazione invariata.",
+"steps": [
+{
+"h": "Mancata stimolazione o cattura, instabile",
+"d": [
+"Atropina · 1 mg EV",
+"Stimolazione transcutanea · 60-80/min"
+],
+"n": "Correggere K⁺ e acidosi. O adrenalina 2-10 mcg/min EV: 4 mg in 250 ml (16 mcg/ml), 7,5-37,5 ml/h."
+},
+{
+"h": "Pause da oversensing",
+"d": [
+"Magnete sul pacemaker"
+],
+"n": "Impone la stimolazione a frequenza fissa."
+},
+{
+"h": "Scariche dell'ICD senza TV/FV",
+"d": [
+"Magnete sull'ICD",
+"Midazolam · 1-2 mg EV"
+],
+"n": "FA, TPSV o frattura dell'elettrocatetere. Prima le piastre del defibrillatore."
+},
+{
+"h": "Scariche dell'ICD per vera TV/FV",
+"d": [
+"Amiodarone · 150 mg EV in 10 min",
+"Propranololo · 40 mg per os ogni 6 h",
+"Magnesio solfato · 2 g EV in 15 min"
+],
+"n": "Amiodarone in 100 ml di glucosata 5%, poi 1 mg/min per 6 h. Niente betabloccante nello shock. Sedare; correggere il K⁺."
+},
+{
+"h": "Tachicardia da pacemaker",
+"d": [
+"Magnete"
+],
+"n": "Interrompe un circuito infinito."
+}
+],
+"warn": [
+"Non usare la defibrillazione esterna",
+"Magnete in una vera TV senza defibrillatore esterno",
+"Pungere una tasca gonfia",
+"Amiodarone se la tempesta è torsione di punta: usare magnesio e stimolazione"
+],
+"call": [
+"≥ 2 scariche, sincope o mancata stimolazione → cardiologo subito",
+"Infezione della tasca o febbre → emocolture, team dispositivi"
+],
+"out": [
+"Dispositivo interrogato",
+"Magnete rimosso, terapie riattivate",
+"Elettroliti corretti",
+"Una scarica e sta bene: controllo entro 24-48 h"
+],
+"kw": [
+"scarica dell'ICD",
+"malfunzionamento del dispositivo",
+"tempesta elettrica",
+"magnete",
+"perdita di cattura"
+],
+"ref": "ESC 2021 Pacing, ESC 2022 Ventricular Arrhythmias, AHA 2025",
+"ecg": [
+[
+"Mancata stimolazione",
+"brady"
+],
+[
+"TV",
+"vt"
+]
+]
+}
+]

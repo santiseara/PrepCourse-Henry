@@ -1,0 +1,1520 @@
+[
+{
+"id": "141",
+"sp": "trauma",
+"t": "Ciężki uraz: ABCDE",
+"s": "Uraz wysokoenergetyczny, wstrząs lub co najmniej dwie okolice ciała z obrażeniami",
+"sev": "max",
+"k": [
+[
+"x-A-B-C-D-E",
+"lecz, zanim przejdziesz dalej"
+],
+[
+"< 3 h",
+"okno na kwas traneksamowy"
+],
+[
+"1:1:1",
+"osocze, płytki, KKCz"
+]
+],
+"ask": [
+"eFAST, RTG klatki i miednicy na sali resuscytacyjnej",
+"Próba krzyżowa, morfologia, INR, fibrynogen",
+"Gazometria: mleczany, niedobór zasad, wapń zjonizowany",
+"hCG u kobiet w wieku rozrodczym"
+],
+"pearl": "Wstrząs po urazie to krwotok, dopóki nie udowodniono inaczej: klatka, brzuch, miednica, kości długie, podłoga.",
+"steps": [
+{
+"h": "x · Krwotok zewnętrzny",
+"d": [],
+"n": "Ucisk bezpośredni, tamponada rany, staza z zapisaną godziną."
+},
+{
+"h": "A · Drogi oddechowe ze stabilizacją szyi",
+"d": [
+"Ketamina · 1 mg/kg i.v. (0,5 mg/kg we wstrząsie)",
+"Rokuronium · 1,2 mg/kg i.v."
+],
+"n": "Intubować przy GCS ≤ 8 lub zagrożonych drogach oddechowych. We wstrząsie najpierw resuscytacja."
+},
+{
+"h": "B · Oddychanie",
+"d": [],
+"n": "SpO₂ ≥ 94%. Odma prężna: odbarczyć od razu, 4.-5. przestrzeń międzyżebrowa do przodu od linii pachowej środkowej, potem drenaż opłucnej."
+},
+{
+"h": "C · Krążenie",
+"d": [
+"Kwas traneksamowy · 1 g i.v. w 100 ml soli fizj. w 10 min",
+"Potem kwas traneksamowy · 1 g i.v. w 500 ml soli fizj. w 8 h",
+"Glukonian wapnia 10% · 30 ml i.v. w 10 min"
+],
+"n": "Dwa grube wkłucia, wcześnie krew, krystaloid ≤ 1 l. SBP 80-90 mmHg do opanowania krwawienia."
+},
+{
+"h": "D · Stan neurologiczny",
+"d": [],
+"n": "GCS, źrenice, glikemia. Przy urazie głowy: SBP ≥ 110 mmHg."
+},
+{
+"h": "E · Ekspozycja",
+"d": [],
+"n": "Rozebrać, obrócić sposobem „na kłodę”, ogrzać do ≥ 36 °C."
+}
+],
+"warn": [
+"TK u niestabilnego pacjenta",
+"Permisywna hipotensja przy urazie głowy lub rdzenia kręgowego",
+"Litry soli fizjologicznej: rozcieńczenie, hipotermia",
+"Kwas traneksamowy po 3 h: może zwiększać śmiertelność z powodu krwotoku"
+],
+"call": [
+"Wstrząs z dodatnim FAST → od razu sala operacyjna",
+"Brak chirurga, neurochirurga lub krwi → wczesne przekazanie, bez kończenia TK"
+],
+"out": [
+"Ponowna ocena od x do E",
+"Sprawdzono szczepienie przeciw tężcowi",
+"Powtórzono mleczany i wapń zjonizowany"
+],
+"kw": [
+"uraz wielonarządowy",
+"wypadek samochodowy",
+"upadek z wysokości",
+"wstrząs krwotoczny",
+"masywne przetoczenie"
+],
+"ref": "ATLS 11th ed. 2025, European major bleeding guideline 2023, CRASH-2"
+},
+{
+"id": "142",
+"sp": "trauma",
+"t": "Ciężki uraz głowy",
+"s": "Uraz głowy z GCS ≤ 8 po resuscytacji",
+"sev": "max",
+"k": [
+[
+"GCS ≤ 8",
+"intubować"
+],
+[
+"SBP ≥ 110",
+"jeden niski pomiar pogarsza rokowanie"
+],
+[
+"PaCO₂ 35-40",
+"mmHg, rutynowy cel"
+]
+],
+"ask": [
+"TK głowy i kręgosłupa szyjnego natychmiast",
+"Glikemia, sód, gazometria",
+"INR, płytki, fibrynogen, próba krzyżowa",
+"GCS i źrenice przed sedacją"
+],
+"pearl": "Hipoksja i hipotensja niszczą więcej mózgu niż sam uraz. Skorygować obie przed TK.",
+"steps": [
+{
+"h": "Drogi oddechowe i tlen",
+"d": [
+"Ketamina · 1-2 mg/kg i.v.",
+"Rokuronium · 1,2 mg/kg i.v."
+],
+"n": "SpO₂ ≥ 94%. Stabilizacja szyi. We wstrząsie połowa dawki ketaminy."
+},
+{
+"h": "Chronić perfuzję",
+"d": [
+"Noradrenalina · 0,05-0,5 mcg/kg/min i.v."
+],
+"n": "Najpierw izotoniczny NaCl. Noradrenalina: 8 mg w 250 ml 5% glukozy (32 mcg/ml)."
+},
+{
+"h": "Do 2-3 h od urazu",
+"d": [
+"Kwas traneksamowy · 1 g i.v. w 100 ml soli fizj. w 10 min",
+"Potem kwas traneksamowy · 1 g i.v. w 500 ml soli fizj. w 8 h"
+],
+"n": "Największa korzyść przy GCS 9-12 lub reagujących źrenicach. Opcja NICE: jednorazowo 2 g do 2 h."
+},
+{
+"h": "Szeroka źrenica lub triada Cushinga: wgłobienie",
+"d": [
+"NaCl 3% · 250 ml i.v. w 15-20 min",
+"lub Mannitol 20% · 0,5-1 g/kg i.v. w 15-20 min"
+],
+"n": "Głowa uniesiona 30°, luźny kołnierz. PaCO₂ 30-35 mmHg krótko, tylko jako pomost."
+},
+{
+"h": "Profilaktyka wczesnych drgawek",
+"d": [
+"Lewetyracetam · 1 g i.v. w 100 ml soli fizj. w 15 min",
+"Potem lewetyracetam · 500-1000 mg co 12 h"
+],
+"n": "Maksymalnie 7 dni, jeśli bez drgawek."
+}
+],
+"warn": [
+"Kortykosteroidy: zwiększają śmiertelność",
+"Mannitol u pacjenta z hipotensją: podać hipertoniczny NaCl",
+"Długotrwała hiperwentylacja: niedokrwienie mózgu",
+"Glukoza 5% lub płyny hipotoniczne: większy obrzęk"
+],
+"call": [
+"Każdy GCS ≤ 8, zmiana w TK lub nierówne źrenice → neurochirurg od razu",
+"Brak neurochirurgii na miejscu → przekazać zaintubowanego"
+],
+"out": [
+"GCS i źrenice co 15 min",
+"Temperatura < 38 °C",
+"Glikemia 100-180 mg/dl (5,6-10 mmol/l)"
+],
+"kw": [
+"uraz czaszkowo-mózgowy",
+"śpiączka",
+"anizokoria",
+"wgłobienie mózgu",
+"nadciśnienie śródczaszkowe"
+],
+"ref": "Brain Trauma Foundation 4th ed. 2016, NICE NG232 2023, CRASH-3"
+},
+{
+"id": "143",
+"sp": "trauma",
+"t": "Lekki uraz głowy: kto wymaga TK",
+"s": "GCS 13-15 po uderzeniu w głowę",
+"sev": "mod",
+"k": [
+[
+"≥ 65 lat",
+"TK przy utracie przytomności lub niepamięci"
+],
+[
+"≥ 2 epizody wymiotów",
+"kryterium dużego ryzyka"
+],
+[
+"GCS < 15",
+"po 2 h: TK"
+]
+],
+"ask": [
+"Dokładna godzina, mechanizm, utrata przytomności, niepamięć",
+"Lek przeciwkrzepliwy, przeciwpłytkowy, skaza krwotoczna, alkohol",
+"GCS teraz i po 2 h, badanie neurologiczne",
+"Szyja: czy też wymaga TK?"
+],
+"pearl": "Reguła kanadyjska tylko przy GCS 13-15 z utratą przytomności, niepamięcią lub dezorientacją, wieku ≥ 16, bez leku przeciwkrzepliwego i bez drgawek.",
+"steps": [
+{
+"h": "TK do 1 h",
+"d": [],
+"n": "GCS < 15 po 2 h, podejrzenie złamania otwartego, z wgłobieniem lub podstawy czaszki, ≥ 2 epizody wymiotów, drgawki lub deficyt ogniskowy."
+},
+{
+"h": "TK do 8 h",
+"d": [],
+"n": "Utrata przytomności lub niepamięć oraz: wiek ≥ 65, niepamięć ≥ 30 min przed urazem lub niebezpieczny mechanizm (potrącony pieszy, wyrzucenie z pojazdu, upadek z > 1 m lub 5 stopni)."
+},
+{
+"h": "Bez kryteriów",
+"d": [],
+"n": "Bez TK. GCS 15, prawidłowe badanie i odpowiedzialny dorosły w domu → wypis."
+},
+{
+"h": "Objawy",
+"d": [
+"Paracetamol · 1 g p.o. co 6-8 h, maks. 4 g/dobę",
+"Ondansetron · 4 mg p.o. lub i.v. w 2-5 min"
+],
+"n": "Wymioty po ondansetronie nadal są kryterium do TK."
+}
+],
+"warn": [
+"Tłumaczenie niskiego GCS alkoholem: TK, jeśli bez poprawy",
+"Stosowanie reguły u leczonych przeciwkrzepliwie",
+"RTG czaszki do wykluczenia krwawienia",
+"Wypis do domu bez opieki"
+],
+"call": [
+"Każde krwawienie lub złamanie w TK → neurochirurg",
+"Spadek GCS, nowe wymioty lub drgawki → od razu powtórzyć TK"
+],
+"out": [
+"GCS 15 zapisane",
+"Pisemna lista objawów alarmowych dla opiekuna",
+"Względny odpoczynek 24-48 h, bez sportów kontaktowych do zgody lekarza",
+"Wykluczono uraz kręgosłupa szyjnego"
+],
+"kw": [
+"wstrząśnienie mózgu",
+"łagodny uraz głowy",
+"uderzenie w głowę",
+"utrata przytomności",
+"Kanadyjska reguła TK głowy"
+],
+"ref": "Canadian CT Head Rule 2001, NICE NG232 2023, ACEP 2023"
+},
+{
+"id": "144",
+"sp": "trauma",
+"t": "Uraz głowy u leczonych przeciwkrzepliwie",
+"s": "Każde uderzenie w głowę przy warfarynie, DOAC, heparynie lub podwójnym leczeniu przeciwpłytkowym",
+"sev": "high",
+"k": [
+[
+"TK u wszystkich",
+"nawet przy GCS 15"
+],
+[
+"< 1 h",
+"TK przy jakimkolwiek objawie"
+],
+[
+"Ok. 1%",
+"późnych krwawień po prawidłowym TK"
+]
+],
+"ask": [
+"Lek, dawka i godzina ostatniego przyjęcia",
+"TK głowy; w wieku ≥ 65 także TK szyi",
+"INR, płytki, kreatynina",
+"Anty-Xa lub czas trombinowy, jeśli dostępne"
+],
+"pearl": "Wystarczy upadek z pozycji stojącej. Prawidłowe badanie nie wyklucza krwawienia.",
+"steps": [
+{
+"h": "TK głowy",
+"d": [],
+"n": "Do 1 h przy jakimkolwiek objawie ryzyka. W pozostałych przypadkach do 8 h od urazu."
+},
+{
+"h": "Deficyt ogniskowy lub niski GCS przy warfarynie",
+"d": [],
+"n": "Odwrócić bez czekania na TK i INR."
+},
+{
+"h": "Krwawienie przy warfarynie",
+"d": [
+"4F-PCC · 25-50 j./kg i.v. według INR",
+"Witamina K · 10 mg i.v. w 100 ml soli fizj. w 30 min"
+],
+"n": "INR 2-3,9: 25; 4-6: 35; > 6: 50 j./kg; maks. 2500 / 3500 / 5000 j. Szybkość według ChPL, nigdy > 8 ml/min. INR ponownie po 15-30 min."
+},
+{
+"h": "Krwawienie przy DOAC",
+"d": [
+"Dabigatran: idarucyzumab · 5 g i.v.",
+"Apiksaban, rywaroksaban, edoksaban: 4F-PCC · 2000 j. i.v."
+],
+"n": "Idarucyzumab: dwie fiolki po 2,5 g, każda w 5-10 min."
+},
+{
+"h": "Prawidłowe TK i GCS 15",
+"d": [],
+"n": "Wypis z opiekunem, jeśli INR nie przekracza zakresu terapeutycznego. Obserwacja do 24 h przy INR > 3, zespole kruchości lub braku opieki."
+}
+],
+"warn": [
+"Czekanie na INR przy widocznym krwawieniu",
+"Zaufanie do prawidłowego INR u pacjenta na DOAC",
+"Sama witamina K: działa po 6-12 h",
+"Przetoczenie płytek przy aspirynie bez operacji: może szkodzić"
+],
+"call": [
+"Każde krwawienie śródczaszkowe → neurochirurg i OIT",
+"Zmiana neurologiczna po prawidłowym TK → natychmiast powtórzyć TK"
+],
+"out": [
+"SBP < 160 mmHg przy krwawieniu, zawsze ≥ 110",
+"Pisemny plan: kontynuować lub wstrzymać lek przeciwkrzepliwy",
+"Omówiono objawy wymagające powrotu"
+],
+"kw": [
+"leki na rozrzedzenie krwi",
+"warfaryna",
+"DOAC",
+"upadek u osoby starszej",
+"krwiak podtwardówkowy"
+],
+"ref": "NICE NG232 2023, ACEP 2023, ACC 2020"
+},
+{
+"id": "145",
+"sp": "trauma",
+"t": "Odwrócenie antykoagulacji w krwawieniu",
+"s": "Krwawienie zagrażające życiu lub w krytycznej lokalizacji przy leku przeciwkrzepliwym",
+"sev": "max",
+"k": [
+[
+"10 mg i.v.",
+"witamina K, zawsze z PCC"
+],
+[
+"5 g i.v.",
+"idarucyzumab na dabigatran"
+],
+[
+"50 mg",
+"protamina, maks. dawka jednorazowa"
+]
+],
+"ask": [
+"Jaki lek, dawka, ostatnie przyjęcie",
+"INR, APTT, płytki, fibrynogen",
+"Kreatynina: kumulacja DOAC",
+"Próba krzyżowa, wapń zjonizowany"
+],
+"pearl": "Małe krwawienie się uciska, nie odwraca. Odwracać, gdy śródczaszkowe, niestabilny lub nie do opanowania.",
+"steps": [
+{
+"h": "Warfaryna",
+"d": [
+"4F-PCC · 25 / 35 / 50 j./kg i.v.",
+"Witamina K · 10 mg i.v. w 100 ml soli fizj. w 30 min"
+],
+"n": "INR 2-3,9 / 4-6 / > 6. Maks. 2500 / 3500 / 5000 j. Szybkość według ChPL, nigdy > 8 ml/min. Śródczaszkowe z INR 1,3-1,9: rozważyć 10-20 j./kg. Bez PCC: osocze 10-15 ml/kg."
+},
+{
+"h": "Dabigatran",
+"d": [
+"Idarucyzumab · 5 g i.v. (2 × 2,5 g, każda w 5-10 min)"
+],
+"n": "Niedostępny: 4F-PCC 50 j./kg lub hemodializa."
+},
+{
+"h": "Apiksaban, rywaroksaban, edoksaban",
+"d": [
+"4F-PCC · 2000 j. i.v. lub 25-50 j./kg"
+],
+"n": "Andeksanet: tylko tam, gdzie nadal dostępny, według ChPL."
+},
+{
+"h": "Heparyna niefrakcjonowana",
+"d": [
+"Protamina · 1 mg na 100 j. podane w ostatnich 2-3 h, i.v. w 10 min"
+],
+"n": "Maks. 50 mg, nigdy szybciej niż 5 mg/min."
+},
+{
+"h": "Enoksaparyna",
+"d": [
+"Protamina · 1 mg na mg, jeśli < 8 h; 0,5 mg na mg, jeśli 8-12 h, i.v. w 10 min"
+],
+"n": "Maks. 50 mg. Odwraca tylko ok. 60%."
+},
+{
+"h": "DOAC przyjęty < 2-4 h temu",
+"d": [
+"Węgiel aktywowany · 50 g p.o."
+],
+"n": "Tylko u przytomnego z zachowaną ochroną dróg oddechowych."
+}
+],
+"warn": [
+"PCC bez witaminy K: INR znów rośnie po 12-24 h",
+"Witamina K domięśniowo: krwiak",
+"Szybko podana protamina: hipotensja, anafilaksja",
+"PCC zawierający heparynę po przebytej małopłytkowości poheparynowej"
+],
+"call": [
+"Krwawienie śródczaszkowe, zaotrzewnowe lub do dróg oddechowych → OIT i chirurg",
+"Brak PCC lub odtrutki na miejscu → wczesne przekazanie"
+],
+"out": [
+"INR po 15-30 min i 6 h",
+"Źródło opanowane",
+"Po PCC obserwacja w kierunku zakrzepicy"
+],
+"kw": [
+"warfaryna",
+"DOAC",
+"PCC",
+"odtrutka",
+"wysokie INR",
+"protamina"
+],
+"ref": "ACC Expert Consensus 2020, AHA/ASA ICH 2022"
+},
+{
+"id": "146",
+"sp": "trauma",
+"t": "Uraz klatki: krwiak opłucnej i wiotka klatka",
+"s": "Tępy lub penetrujący uraz klatki piersiowej z hipoksją, bólem lub wstrząsem",
+"sev": "max",
+"k": [
+[
+"≥ 1500 ml",
+"drenaż początkowy: torakotomia"
+],
+[
+"≥ 200 ml/h",
+"przez 2-4 h: operacja"
+],
+[
+"≥ 3 żebra",
+"w ≥ 2 miejscach: wiotka klatka"
+]
+],
+"ask": [
+"eFAST przed RTG",
+"RTG klatki, potem TK z kontrastem, jeśli stabilny",
+"EKG i troponina: stłuczenie serca",
+"Gazometria, próba krzyżowa, INR"
+],
+"pearl": "W wiotkiej klatce hipoksję powoduje stłuczenie płuca, nie ruch paradoksalny. Szczyt po 24-48 h.",
+"steps": [
+{
+"h": "Odma prężna: hipotensja, brak szmeru oddechowego",
+"d": [],
+"n": "Odbarczenie palcem lub igłą (14G, 8 cm) w 4.-5. przestrzeni, tuż do przodu od linii pachowej środkowej. Bez wcześniejszego RTG."
+},
+{
+"h": "Krwiak opłucnej: drenaż",
+"d": [
+"Lidokaina 1% · do 20 ml miejscowo, maks. 4,5 mg/kg",
+"Cefazolina · 2 g i.v. w 3-5 min, jednorazowo"
+],
+"n": "Dren 28-32 Fr, 4.-5. przestrzeń. Krew gotowa przed otwarciem."
+},
+{
+"h": "Wstrząs krwotoczny < 3 h",
+"d": [
+"Kwas traneksamowy · 1 g i.v. w 100 ml soli fizj. w 10 min",
+"Potem kwas traneksamowy · 1 g i.v. w 500 ml soli fizj. w 8 h"
+],
+"n": "Preparaty krwi, nie litry krystaloidu."
+},
+{
+"h": "Leczenie bólu, wiotka klatka lub złamania żeber",
+"d": [
+"Paracetamol · 1 g i.v. w 15 min co 6 h",
+"Morfina · 0,05-0,1 mg/kg i.v. powoli",
+"Ketamina · 0,1-0,3 mg/kg i.v. w 15 min"
+],
+"n": "Wcześnie poprosić o blokadę zewnątrzoponową, przykręgową lub mięśnia zębatego."
+},
+{
+"h": "Hipoksja mimo analgezji",
+"d": [],
+"n": "Wysokoprzepływowa tlenoterapia lub CPAP po zdrenowaniu odmy. Intubować przy wyczerpaniu lub PaO₂ < 60 mmHg."
+}
+],
+"warn": [
+"Dodatnie ciśnienie przy niezdrenowanej odmie: odma prężna",
+"Zaciskanie drenu w masywnym krwiaku opłucnej",
+"Przewodnienie przy stłuczonym płucu",
+"Wypis w wieku ≥ 65 ze złamaniem ≥ 3 żeber"
+],
+"call": [
+"Masywny krwiak opłucnej, tamponada lub szerokie śródpiersie → torakochirurg od razu",
+"Wiotka klatka lub ≥ 3 żebra w wieku ≥ 65 → OIT"
+],
+"out": [
+"RTG po drenażu",
+"Drenaż mierzony co godzinę",
+"Kaszel i spirometria zachęcająca"
+],
+"kw": [
+"złamanie żeber",
+"drenaż opłucnej",
+"odma prężna",
+"stłuczenie płuca",
+"torakotomia"
+],
+"ref": "ATLS 11th ed. 2025, EAST, WTA"
+},
+{
+"id": "147",
+"sp": "trauma",
+"t": "Uraz brzucha",
+"s": "Tępy lub penetrujący uraz brzucha",
+"sev": "max",
+"k": [
+[
+"FAST +",
+"i wstrząs: laparotomia"
+],
+[
+"TK",
+"tylko u stabilnych hemodynamicznie"
+],
+[
+"Ślad pasa",
+"podejrzewać uraz jelita"
+]
+],
+"ask": [
+"FAST, powtórzyć przy zmianie stanu",
+"TK z kontrastem i.v., jeśli stabilny",
+"Morfologia, mleczany, lipaza, próby wątrobowe, próba krzyżowa",
+"Badanie ogólne moczu i hCG"
+],
+"pearl": "Ujemny FAST nie wyklucza urazu jelita, przestrzeni zaotrzewnowej ani wczesnego urazu narządu miąższowego.",
+"steps": [
+{
+"h": "Niestabilny: wstrząs",
+"d": [
+"Kwas traneksamowy · 1 g i.v. w 100 ml soli fizj. w 10 min",
+"Potem kwas traneksamowy · 1 g i.v. w 500 ml soli fizj. w 8 h"
+],
+"n": "Masywne przetoczenie 1:1:1. SBP 80-90 mmHg, jeśli bez urazu głowy."
+},
+{
+"h": "Niestabilny i FAST dodatni",
+"d": [],
+"n": "Sala operacyjna. Bez TK, bez dalszych badań."
+},
+{
+"h": "Niestabilny i FAST ujemny",
+"d": [],
+"n": "Szukać w klatce, miednicy, kościach długich. Po kilku minutach powtórzyć FAST."
+},
+{
+"h": "Uraz penetrujący lub podejrzenie perforacji",
+"d": [
+"Ceftriakson · 2 g i.v. w 30 min",
+"Metronidazol · 500 mg i.v. w 30 min"
+],
+"n": "Przed nacięciem. Zakończyć po 24 h od operacji."
+},
+{
+"h": "Stabilny uraz narządu miąższowego",
+"d": [
+"Morfina · 0,05-0,1 mg/kg i.v. powoli"
+],
+"n": "Przyjęcie, seryjne badanie, hemoglobina co 6 h. Wynaczynienie kontrastu: angioembolizacja."
+}
+],
+"warn": [
+"Usuwanie wbitego przedmiotu poza salą operacyjną",
+"Pierwsza prawidłowa hemoglobina uznana za brak krwawienia",
+"Wstrzymywanie analgezji, żeby nie zatrzeć obrazu",
+"Wypis ze śladem pasa po jednym prawidłowym TK, bez obserwacji"
+],
+"call": [
+"Zapalenie otrzewnej, wytrzewienie lub postrzał przez otrzewną → laparotomia",
+"Wstrząs bez chirurga → przekazać od razu z przetaczaną krwią"
+],
+"out": [
+"Seryjne badanie brzucha",
+"Powtórzono hemoglobinę i mleczany",
+"Tężec: szczepienie aktualne",
+"Sprawdzono kolor moczu"
+],
+"kw": [
+"pęknięcie śledziony",
+"pęknięcie wątroby",
+"rana kłuta",
+"postrzał",
+"krew w jamie otrzewnej"
+],
+"ref": "ATLS 11th ed. 2025, WSES, EAST"
+},
+{
+"id": "148",
+"sp": "trauma",
+"t": "Niestabilne złamanie miednicy",
+"s": "Uraz wysokoenergetyczny, ból miednicy i wstrząs",
+"sev": "max",
+"k": [
+[
+"Krętarze",
+"poziom pasa miednicznego, nie grzebienie biodrowe"
+],
+[
+"Kilka litrów",
+"może się ukryć zaotrzewnowo"
+],
+[
+"1 badanie",
+"nigdy nie rozchwiewać miednicy"
+]
+],
+"ask": [
+"RTG miednicy na sali resuscytacyjnej",
+"FAST: czy krwawi też brzuch?",
+"Gazometria, INR, fibrynogen, próba krzyżowa",
+"Krocze, odbytnica, pochwa, ujście cewki: krew?"
+],
+"pearl": "Zamknąć miednicę już przy podejrzeniu, przed RTG. Pas miedniczny to pierwszy lek hemostatyczny.",
+"steps": [
+{
+"h": "Zamknąć",
+"d": [],
+"n": "Pas lub prześcieradło na wysokości krętarzy większych, kolana razem, stopy zrotowane do wewnątrz."
+},
+{
+"h": "Krwawienie < 3 h",
+"d": [
+"Kwas traneksamowy · 1 g i.v. w 100 ml soli fizj. w 10 min",
+"Potem kwas traneksamowy · 1 g i.v. w 500 ml soli fizj. w 8 h",
+"Glukonian wapnia 10% · 30 ml i.v. w 10 min"
+],
+"n": "Masywne przetoczenie 1:1:1. SBP 80-90 mmHg, jeśli bez urazu głowy."
+},
+{
+"h": "FAST dodatni i niestabilny",
+"d": [],
+"n": "Laparotomia z tamponadą przedotrzewnową i stabilizacją zewnętrzną."
+},
+{
+"h": "FAST ujemny i niestabilny",
+"d": [],
+"n": "Tamponada przedotrzewnowa lub angioembolizacja, co szybciej dostępne."
+},
+{
+"h": "Złamanie otwarte: rana krocza, odbytnicy lub pochwy",
+"d": [
+"Ceftriakson · 2 g i.v. w 30 min",
+"Metronidazol · 500 mg i.v. w 30 min"
+],
+"n": "Tężec. Wczesna ocena chirurga."
+},
+{
+"h": "Ból",
+"d": [
+"Ketamina · 0,1-0,3 mg/kg i.v. w 15 min",
+"Fentanyl · 0,5-1 mcg/kg i.v. powoli"
+]
+}
+],
+"warn": [
+"Pas na grzebieniach biodrowych: nie zamyka miednicy",
+"Wielokrotne uciskanie miednicy: odrywa skrzep",
+"Cewnik moczowy przy krwi w ujściu cewki: najpierw uretrografia",
+"Obracanie „na kłodę” przed założeniem pasa"
+],
+"call": [
+"Każda niestabilna miednica → razem ortopeda, chirurg i radiolog interwencyjny",
+"Brak angiografii lub tamponady → przekazać z założonym pasem"
+],
+"out": [
+"Tętno obwodowe i czucie",
+"Skóra pod pasem; zdjąć do 24 h",
+"Powtórzono mleczany i hemoglobinę",
+"Zapisano badanie per vaginam i per rectum"
+],
+"kw": [
+"obręcz miednicza",
+"miednica typu otwarta książka",
+"pas miedniczny",
+"krwiak zaotrzewnowy"
+],
+"ref": "ATLS 11th ed. 2025, WSES 2017"
+},
+{
+"id": "149",
+"sp": "trauma",
+"t": "Uraz kręgosłupa szyjnego",
+"s": "Uraz szyi z bólem, deficytem lub zaburzeniami świadomości",
+"sev": "high",
+"k": [
+[
+"NEXUS 0/5",
+"bez obrazowania w wieku < 65 lat"
+],
+[
+"TK",
+"pierwsze badanie, nie RTG"
+],
+[
+"C3-C5",
+"zagrożona przepona"
+]
+],
+"ask": [
+"TK szyi przy jakimkolwiek kryterium NEXUS lub wieku ≥ 65",
+"Poziom ruchowy, poziom czucia, czucie okołoodbytnicze",
+"Pojemność życiowa i CO₂ przy deficycie",
+"MR przy deficycie lub gdy TK go nie wyjaśnia"
+],
+"pearl": "Hipotensja z bradykardią i ciepłą skórą sugeruje wstrząs neurogenny, ale najpierw wykluczyć krwotok.",
+"steps": [
+{
+"h": "NEXUS, brak wszystkich pięciu",
+"d": [],
+"n": "Tkliwość w linii środkowej, deficyt ogniskowy, zaburzona czujność, upojenie, bolesny uraz odwracający uwagę. Brak wszystkich i < 65 lat: wykluczyć klinicznie."
+},
+{
+"h": "Ograniczyć ruch",
+"d": [],
+"n": "Kołnierz, klocki, ręczna stabilizacja w osi. Jak najszybciej zdjąć z deski."
+},
+{
+"h": "Drogi oddechowe",
+"d": [
+"Ketamina · 1-2 mg/kg i.v.",
+"Rokuronium · 1,2 mg/kg i.v."
+],
+"n": "Intubować przy całkowitym uszkodzeniu powyżej C5, pojemności życiowej < 15 ml/kg lub rosnącym CO₂. Wideolaryngoskop."
+},
+{
+"h": "Wstrząs neurogenny",
+"d": [
+"Noradrenalina · 0,05-0,5 mcg/kg/min i.v.",
+"Atropina · 1 mg i.v. co 3-5 min, maks. 3 mg"
+],
+"n": "Najpierw płyny 500-1000 ml. MAP ≥ 75-80 mmHg przez 3-7 dni, maks. 90-95. Noradrenalina: 8 mg w 250 ml 5% glukozy (32 mcg/ml)."
+},
+{
+"h": "Ból",
+"d": [
+"Paracetamol · 1 g i.v. w 15 min co 6 h",
+"Morfina · 0,05-0,1 mg/kg i.v. powoli"
+]
+}
+],
+"warn": [
+"Przypisanie wstrząsu rdzeniowi bez wykluczenia krwotoku",
+"Zakładanie kołnierza na siłę w ZZSK: zachować pozycję pacjenta",
+"Metyloprednizolon w dużych dawkach: nie rutynowo",
+"Samo RTG do wykluczenia urazu u dorosłego"
+],
+"call": [
+"Złamanie, zwichnięcie lub deficyt → chirurg kręgosłupa od razu; odbarczenie najlepiej < 24 h",
+"Poziom C5 lub wyżej → OIT"
+],
+"out": [
+"Badanie neurologiczne powtórzone, z godziną",
+"Cewnik moczowy przy deficycie",
+"Zabezpieczono miejsca ucisku",
+"Zobrazowano resztę kręgosłupa"
+],
+"kw": [
+"złamanie karku",
+"tetraplegia",
+"kołnierz",
+"wstrząs neurogenny",
+"NEXUS"
+],
+"ref": "NEXUS, Canadian C-Spine Rule, AO Spine 2024"
+},
+{
+"id": "150",
+"sp": "trauma",
+"t": "Złamanie otwarte",
+"s": "Złamanie łączące się z raną",
+"sev": "high",
+"k": [
+[
+"< 1 h",
+"pierwsza dawka antybiotyku"
+],
+[
+"< 24 h",
+"chirurgiczne opracowanie rany"
+],
+[
+"2 g i.v.",
+"cefazolina; 3 g przy ≥ 120 kg"
+]
+],
+"ask": [
+"Tętno, czucie i ruch przed nastawieniem i po nim",
+"RTG w dwóch projekcjach z obydwoma stawami",
+"Sfotografować ranę, potem ją zakryć",
+"Angio-TK, jeśli tętno nieprawidłowe po nastawieniu"
+],
+"pearl": "Mała rana nad złamaniem to złamanie otwarte, dopóki chirurg nie udowodni inaczej.",
+"steps": [
+{
+"h": "Antybiotyk od razu",
+"d": [
+"Cefazolina · 2 g i.v. w 3-5 min co 8 h"
+],
+"n": "Ciężka alergia na penicyliny lub cefalosporyny: klindamycyna 900 mg i.v. w 30 min co 8 h."
+},
+{
+"h": "Rozległa, zmiażdżona lub bardzo brudna: Gustilo III",
+"d": [
+"Ceftriakson · 2 g i.v. w 30 min co 24 h zamiast cefazoliny",
+"lub dodać Gentamycyna · 5 mg/kg i.v. w 100 ml soli fizj. w 30-60 min co 24 h"
+],
+"n": "Unikać gentamycyny we wstrząsie i niewydolności nerek."
+},
+{
+"h": "Ziemia, gospodarstwo rolne lub kał",
+"d": [
+"Dodać Metronidazol · 500 mg i.v. w 30 min co 8 h"
+],
+"n": "Działa na beztlenowce, w tym Clostridium."
+},
+{
+"h": "Tężec",
+"d": [
+"Szczepionka przeciw tężcowi · 0,5 ml i.m., jeśli ≥ 5 lat, < 3 dawki lub nieznane",
+"Immunoglobulina przeciwtężcowa · 250 j.m. i.m., jeśli < 3 dawki lub nieznane"
+],
+"n": "W różne miejsca."
+},
+{
+"h": "Ból, nastawienie i opatrunek",
+"d": [
+"Ketamina · 0,1-0,3 mg/kg i.v. w 15 min"
+],
+"n": "Usunąć duże zanieczyszczenia, opatrunek nasączony solą fizjologiczną, ustawić w osi i unieruchomić."
+}
+],
+"warn": [
+"Opóźnianie antybiotyku z powodu RTG",
+"Zgłębnikowanie lub płukanie pod wysokim ciśnieniem na SOR",
+"Wielokrotne odkrywanie rany",
+"Zamykanie rany na SOR"
+],
+"call": [
+"Wszystkie → ortopeda od razu",
+"Brak tętna po ustawieniu w osi lub zespół ciasnoty → natychmiast sala operacyjna"
+],
+"out": [
+"Zapisano tętno po unieruchomieniu",
+"Zapisano godzinę antybiotyku",
+"Zakończyć po 24 h od zamknięcia; typ III maks. 72 h"
+],
+"kw": [
+"złamanie z raną",
+"Gustilo",
+"odsłonięta kość",
+"piszczel"
+],
+"ref": "ACS TQIP Orthopaedic Trauma, AAOS 2022, BOAST 4"
+},
+{
+"id": "151",
+"sp": "trauma",
+"t": "Złamanie biodra u osoby starszej",
+"s": "Upadek, ból pachwiny, kończyna skrócona i zrotowana na zewnątrz",
+"sev": "high",
+"k": [
+[
+"< 24-48 h",
+"operacja"
+],
+[
+"Blokada nerwu",
+"najlepsza analgezja, oszczędza opioidy"
+],
+[
+"2-10%",
+"niewidoczne na pierwszym RTG"
+]
+],
+"ask": [
+"RTG miednicy AP i biodra boczne; MR lub TK, jeśli ujemne, a nie chodzi",
+"EKG, morfologia, elektrolity, kreatynina, INR",
+"CK po długim leżeniu",
+"Dlaczego pacjent upadł? Omdlenie, sepsa, udar"
+],
+"pearl": "Każda godzina w łóżku to więcej majaczenia, zapaleń płuc i odleżyn. Wyrównać to, co szybkie; nie czekać na ideał.",
+"steps": [
+{
+"h": "Ból przy przyjęciu",
+"d": [
+"Paracetamol · 1 g i.v. w 15 min co 6-8 h"
+],
+"n": "15 mg/kg przy < 50 kg. Maksymalnie 3 g/dobę w zespole kruchości."
+},
+{
+"h": "Blokada powięzi biodrowej lub nerwu udowego",
+"d": [
+"Bupiwakaina 0,25% · 30 ml (75 mg), maks. 2 mg/kg"
+],
+"n": "USG, aspiracja co 5 ml. Poniżej 40 kg zmniejszyć objętość. Emulsja lipidowa 20% pod ręką."
+},
+{
+"h": "Nadal boli",
+"d": [
+"Morfina · 1-2 mg i.v. co 5-10 min, miareczkować"
+],
+"n": "Niewydolność nerek: fentanyl 12,5-25 mcg i.v."
+},
+{
+"h": "Płyny",
+"d": [
+"Płyn Ringera z mleczanami · 250-500 ml i.v. w 1-2 h"
+],
+"n": "Ponownie osłuchać płuca. Potem według podaży doustnej."
+},
+{
+"h": "Przed operacją",
+"d": [
+"Cefazolina · 2 g i.v. do 60 min przed nacięciem",
+"Enoksaparyna · 40 mg s.c. co 24 h"
+],
+"n": "Enoksaparyna ≥ 12 h przed znieczuleniem podpajęczynówkowym. 30 mg przy klirensie < 30 ml/min."
+}
+],
+"warn": [
+"Wypis pacjenta, który nie chodzi, z prawidłowym RTG",
+"NLPZ w zespole kruchości lub chorobie nerek",
+"Opóźnianie operacji z powodu echa, które niczego nie zmieni",
+"Benzodiazepiny na pobudzenie: więcej majaczenia"
+],
+"call": [
+"Wszyscy → ortopeda i geriatra przy przyjęciu",
+"Na leku przeciwkrzepliwym → dziś ustalić z anestezjologiem odwrócenie lub termin"
+],
+"out": [
+"Materac przeciwodleżynowy, pięty uniesione nad łóżko",
+"Przesiew w kierunku majaczenia (4AT)",
+"Zapisano ostatni posiłek"
+],
+"kw": [
+"złamane biodro",
+"szyjka kości udowej",
+"upadek u osoby starszej",
+"powięź biodrowa"
+],
+"ref": "AAOS 2021, NICE CG124"
+},
+{
+"id": "152",
+"sp": "trauma",
+"t": "Zespół ciasnoty przedziałów powięziowych",
+"s": "Silny ból kończyny po złamaniu, zmiażdżeniu, w gipsie lub po reperfuzji",
+"sev": "max",
+"k": [
+[
+"≤ 30 mmHg",
+"rozkurczowe minus ciśnienie w przedziale"
+],
+[
+"Bierne rozciąganie",
+"ból: najwcześniejszy objaw"
+],
+[
+"< 6 h",
+"do fasciotomii"
+]
+],
+"ask": [
+"Rozpoznanie kliniczne: ból nieproporcjonalny",
+"Ciśnienie w przedziale przy sedacji lub wątpliwościach",
+"CK, potas, kreatynina, mocz",
+"Godzina urazu i początku bólu"
+],
+"pearl": "Tętno jest obecne do bardzo późna. Czekanie na pięć „P” to czekanie na martwicę.",
+"steps": [
+{
+"h": "Uwolnić wszystko",
+"d": [],
+"n": "Rozciąć gips i podkład do skóry, zdjąć opatrunki. Kończyna na poziomie serca, nie uniesiona."
+},
+{
+"h": "Przywrócić perfuzję",
+"d": [
+"NaCl 0,9% · 500 ml i.v. w 15-30 min"
+],
+"n": "Skorygować hipotensję: obniża ciśnienie perfuzji. Tlen."
+},
+{
+"h": "Ból",
+"d": [
+"Morfina · 0,05-0,1 mg/kg i.v. powoli"
+],
+"n": "Rosnące zapotrzebowanie na opioid to objaw, nie kłopot."
+},
+{
+"h": "Brak poprawy w 30 min lub delta ≤ 30 mmHg",
+"d": [],
+"n": "Fasciotomia wszystkich przedziałów. Delta = ciśnienie rozkurczowe minus ciśnienie w przedziale."
+},
+{
+"h": "CK > 5000 j./l lub ciemny mocz",
+"d": [
+"NaCl 0,9% · początkowo 500-1000 ml/h i.v."
+],
+"n": "Cel: diureza 200-300 ml/h. Zmniejszyć przy braku diurezy."
+},
+{
+"h": "K⁺ ≥ 6,5 mEq/l lub zmiany w EKG",
+"d": [
+"Glukonian wapnia 10% · 30 ml i.v. w 5-10 min"
+],
+"n": "Potem leczyć jak hiperkaliemię."
+}
+],
+"warn": [
+"Wykluczenie, bo tętno jest obecne",
+"Blokada nerwu bez uprzedzenia chirurga: maskuje ból",
+"Lód lub uniesienie: gorsza perfuzja",
+"Jeden prawidłowy pomiar ciśnienia przy utrzymujących się objawach"
+],
+"call": [
+"Samo podejrzenie → ortopeda lub chirurg naczyniowy od razu przy łóżku",
+"Zgłoszenie po > 24-48 h → decyduje chirurg: fasciotomia może zaszkodzić"
+],
+"out": [
+"Ból przy biernym rozciąganiu zapisywany co godzinę",
+"Czucie w pierwszej przestrzeni międzypalcowej",
+"CK i K⁺ co 6 h",
+"Na czczo"
+],
+"kw": [
+"ciasny gips",
+"złamanie piszczeli",
+"zmiażdżenie",
+"fasciotomia",
+"rabdomioliza"
+],
+"ref": "BOAST 2016, AAOS 2018"
+},
+{
+"id": "153",
+"sp": "trauma",
+"t": "Zwichnięcie barku",
+"s": "Zniekształcony, bolesny bark po upadku lub drgawkach",
+"sev": "mod",
+"k": [
+[
+"95%",
+"to zwichnięcia przednie"
+],
+[
+"Nerw pachowy",
+"zbadać przed i po"
+],
+[
+"Objaw żarówki",
+"tylne: drgawki, porażenie prądem"
+]
+],
+"ask": [
+"RTG AP oraz osiowe lub Y łopatki",
+"Czucie nad mięśniem naramiennym, tętno na tętnicy promieniowej",
+"Pierwszy epizod? Czas od urazu",
+"Złamanie szyjki kości ramiennej?"
+],
+"pearl": "Najlepsza technika to ta powolna: rozluźniony pacjent, stały wyciąg, bez siły.",
+"steps": [
+{
+"h": "Analgezja",
+"d": [
+"Lidokaina 1% · 20 ml (200 mg) dostawowo, maks. 4,5 mg/kg"
+],
+"n": "Od boku, 2 cm poniżej wyrostka barkowego. Aspirować, podać w 30 s, odczekać 15 min."
+},
+{
+"h": "Jeśli nie zadziała: sedacja",
+"d": [
+"Propofol · 0,5-1 mg/kg i.v. w 1-2 min, potem 0,25-0,5 mg/kg",
+"lub Ketamina · 1 mg/kg i.v. w 1-2 min"
+],
+"n": "U osób starszych mniejsza dawka. Monitor, tlen, kapnografia, drugi lekarz."
+},
+{
+"h": "Nastawienie przedniego",
+"d": [],
+"n": "Rotacja zewnętrzna, Cunningham, manipulacja łopatką lub wyciąg i przeciwwyciąg."
+},
+{
+"h": "Nastawienie tylnego",
+"d": [],
+"n": "Z ortopedą: wyciąg osiowy i delikatna rotacja zewnętrzna."
+},
+{
+"h": "Po nastawieniu",
+"d": [
+"Ibuprofen · 400 mg p.o. co 8 h",
+"Paracetamol · 1 g p.o. co 6-8 h, maks. 4 g/dobę"
+],
+"n": "Temblak 1-3 tygodnie, potem fizjoterapia."
+}
+],
+"warn": [
+"Nastawianie przy złamaniu szyjki kości ramiennej: przemieszcza je",
+"Metoda Hipokratesa lub Kochera na siłę: złamanie, uszkodzenie nerwu",
+"Przeoczenie tylnego zwichnięcia na samym AP",
+"Brak zapisu badania nerwów przed nastawieniem"
+],
+"call": [
+"Złamanie ze zwichnięciem, > 3 tygodnie lub 2 nieudane próby → ortopeda",
+"Brak tętna lub zimna ręka → chirurg naczyniowy od razu"
+],
+"out": [
+"RTG po nastawieniu",
+"Powtórzono czucie nad mięśniem naramiennym i tętno",
+"W pełni wybudzony po sedacji",
+"Wiek > 40: ocenić stożek rotatorów za 1-2 tygodnie"
+],
+"kw": [
+"wybity bark",
+"wypadnięty bark",
+"drgawki",
+"Hill-Sachs",
+"Bankart"
+],
+"ref": "ACEP procedural sedation 2014, BESS/BOA"
+},
+{
+"id": "154",
+"sp": "trauma",
+"t": "Rany: szycie, antybiotyk i tężec",
+"s": "Rany cięte, szarpane i kłute",
+"sev": "mod",
+"k": [
+[
+"Bez antybiotyku",
+"w prostych, czystych ranach"
+],
+[
+"≥ 5 lat",
+"brudna rana: szczepić"
+],
+[
+"250 j.m. i.m.",
+"immunoglobulina przeciwtężcowa"
+]
+],
+"ask": [
+"Mechanizm, czas, ciało obce, zawód, ręka dominująca",
+"Czucie, ścięgna i perfuzja przed znieczuleniem",
+"RTG przy szkle, metalu lub ranie nad stawem",
+"Dawki przeciw tężcowi: ile i kiedy"
+],
+"pearl": "Płukanie zapobiega większej liczbie zakażeń niż jakikolwiek antybiotyk: 50-100 ml na cm. Woda z kranu wystarcza.",
+"steps": [
+{
+"h": "Znieczulić",
+"d": [
+"Lidokaina 1% · maks. 4,5 mg/kg (300 mg)",
+"Z adrenaliną · maks. 7 mg/kg (500 mg)"
+],
+"n": "1% = 10 mg/ml. Ostrzykiwać powoli, przez brzegi rany."
+},
+{
+"h": "Zamknąć czy zostawić otwartą",
+"d": [],
+"n": "Zamknąć, jeśli czysta i < 12-18 h; twarz do 24 h. Zostawić otwartą, jeśli zakażona, z martwą tkanką lub głęboka kłuta."
+},
+{
+"h": "Antybiotyk TAK",
+"d": [
+"Cefaleksyna · 500 mg p.o. co 6 h przez 3-5 dni"
+],
+"n": "Silne zanieczyszczenie, zmiażdżenie, odsłonięte ścięgno, staw lub chrząstka, immunosupresja. Pogryzienia: patrz karta pogryzień. W pozostałych NIE."
+},
+{
+"h": "Tężec, czysta mała rana",
+"d": [
+"Szczepionka przeciw tężcowi · 0,5 ml i.m., jeśli ≥ 10 lat, < 3 dawki lub nieznane"
+],
+"n": "Bez immunoglobuliny."
+},
+{
+"h": "Tężec, rana brudna lub głęboka",
+"d": [
+"Szczepionka przeciw tężcowi · 0,5 ml i.m., jeśli ≥ 5 lat, < 3 dawki lub nieznane",
+"Immunoglobulina przeciwtężcowa · 250 j.m. i.m., jeśli < 3 dawki lub nieznane"
+],
+"n": "W inne miejsce niż szczepionka."
+}
+],
+"warn": [
+"Badanie czucia po znieczuleniu",
+"Przeoczone szkło: zawsze RTG",
+"Szycie nad stawem bez wykluczenia jego otwarcia",
+"Antybiotyk zamiast płukania"
+],
+"call": [
+"Ścięgno, nerw, staw, naczynie, brzeg powieki → chirurg",
+"Uraz wstrzyknięcia pod wysokim ciśnieniem, nawet drobny → chirurg ręki od razu"
+],
+"out": [
+"Zapisano funkcję",
+"Zdjęcie szwów: twarz 5, skóra głowy 7-10, tułów 10, kończyny 10-14 dni",
+"Omówiono objawy zakażenia",
+"Zaktualizowano kartę szczepień"
+],
+"kw": [
+"skaleczenie",
+"szwy",
+"rana cięta",
+"zastrzyk na tężec",
+"nadepnięcie na gwóźdź"
+],
+"ref": "CDC tetanus guidance, ACEP, WHO"
+},
+{
+"id": "155",
+"sp": "trauma",
+"t": "Pogryzienia przez zwierzęta i ludzi",
+"s": "Każde przerwanie skóry zębami",
+"sev": "mod",
+"k": [
+[
+"875/125 mg",
+"amoksycylina z klawulanianem"
+],
+[
+"20 j.m./kg",
+"immunoglobulina przeciw wściekliźnie"
+],
+[
+"15 min",
+"mycie wodą z mydłem"
+]
+],
+"ask": [
+"Zwierzę, właściciel, szczepienie, sprowokowane czy nie",
+"Zajęta ręka, staw lub ścięgno?",
+"RTG: rany ręki, pogryzienia przez kota, fragmenty zębów",
+"Tężec, śledziona, immunosupresja, choroba wątroby"
+],
+"pearl": "Rana kostki dłoni po bójce to pogryzienie przez człowieka penetrujące do stawu, dopóki nie udowodniono inaczej.",
+"steps": [
+{
+"h": "Myć",
+"d": [
+"Jodopowidon · miejscowo po umyciu"
+],
+"n": "15 min, potem płukać. Usunąć martwe tkanki."
+},
+{
+"h": "Zamykać?",
+"d": [],
+"n": "Twarz: tak, po płukaniu. Ręka, kłuta, kot, człowiek lub > 12 h: zostawić otwartą."
+},
+{
+"h": "Antybiotyk TAK: kot, człowiek, ręka, twarz, kłuta, szyta, immunosupresja",
+"d": [
+"Amoksycylina z klawulanianem · 875/125 mg p.o. co 12 h przez 3-5 dni"
+],
+"n": "Alergia: doksycyklina 100 mg co 12 h z metronidazolem 500 mg co 8 h p.o. Powierzchowne pogryzienie przez psa: NIE."
+},
+{
+"h": "Już zakażona lub głęboka rana ręki",
+"d": [
+"Ampicylina z sulbaktamem · 3 g i.v. w 100 ml soli fizj. w 30 min co 6 h"
+],
+"n": "Posiew i chirurgiczne płukanie."
+},
+{
+"h": "Ryzyko wścieklizny",
+"d": [
+"Szczepionka przeciw wściekliźnie · 1 dawka i.m. w mięsień naramienny w dniach 0, 3, 7, 14",
+"Immunoglobulina przeciw wściekliźnie · 20 j.m./kg do rany i wokół niej"
+],
+"n": "Preparat koński: 40 j.m./kg. Nie po dniu 7 od szczepionki. Immunosupresja: także dzień 28. Wcześniej szczepieni: dni 0 i 3, bez immunoglobuliny."
+},
+{
+"h": "Tężec",
+"d": [
+"Szczepionka przeciw tężcowi · 0,5 ml i.m., jeśli ≥ 5 lat, < 3 dawki lub nieznane"
+],
+"n": "< 3 dawki lub nieznane: dodać immunoglobulinę 250 j.m. i.m."
+}
+],
+"warn": [
+"Sama cefaleksyna: nie działa na Pasteurella ani Eikenella",
+"Szczepionka przeciw wściekliźnie w pośladek",
+"Nietoperze: szczepić nawet bez widocznej rany",
+"Pogryzienie przez człowieka: brak oceny WZW B i HIV"
+],
+"call": [
+"Zajęty staw, ścięgno lub szerzące się zakażenie ręki → chirurg ręki od razu",
+"Gorączka lub wstrząs po pogryzieniu przez psa, brak śledziony → OIT"
+],
+"out": [
+"Kontrola po 24-48 h",
+"Obserwacja zwierzęcia 10 dni, jeśli pies lub kot",
+"Zapisano daty szczepień"
+],
+"kw": [
+"ugryzienie psa",
+"ugryzienie kota",
+"uderzenie w zęby",
+"wścieklizna",
+"uderzenie pięścią"
+],
+"ref": "IDSA 2014, CDC rabies PEP, WHO 2018"
+},
+{
+"id": "156",
+"sp": "trauma",
+"t": "Ciężkie oparzenia",
+"s": "Oparzenia drugiego lub trzeciego stopnia ≥ 20% powierzchni ciała lub dróg oddechowych",
+"sev": "max",
+"k": [
+[
+"2 ml/kg/%",
+"płyn Ringera w 24 h"
+],
+[
+"8 h",
+"połowa, licząc od oparzenia"
+],
+[
+"0,5 ml/kg/h",
+"docelowa diureza"
+]
+],
+"ask": [
+"% oparzenia: reguła dziewiątek, bez pierwszego stopnia",
+"Godzina oparzenia, masa ciała, zamknięte pomieszczenie",
+"Gazometria z karboksyhemoglobiną, mleczany",
+"CK, K⁺ i EKG przy oparzeniu elektrycznym"
+],
+"pearl": "Wzór ustala tylko szybkość początkową. Od pierwszej godziny rządzi diureza.",
+"steps": [
+{
+"h": "Drogi oddechowe i tlen",
+"d": [
+"Tlen · 100% przez maskę bezzwrotną"
+],
+"n": "Chrypka, stridor, oparzone usta lub głębokie oparzenie twarzy: wcześnie intubować, rurka ≥ 8 mm."
+},
+{
+"h": "Płyny",
+"d": [
+"Płyn Ringera z mleczanami · 2 ml × kg × % oparzenia i.v. w 24 h"
+],
+"n": "80 kg, 30%: 4800 ml; 300 ml/h przez pierwsze 8 h. Prąd wysokiego napięcia: 4 ml."
+},
+{
+"h": "Korygować co godzinę",
+"d": [],
+"n": "Diureza 0,5 ml/kg/h (75-100 ml/h przy oparzeniu elektrycznym z ciemnym moczem). Zmieniać szybkość o 20-25%."
+},
+{
+"h": "Dym oraz śpiączka, wstrząs lub mleczany ≥ 8-10 mmol/l",
+"d": [
+"Hydroksokobalamina · 5 g i.v. w 200 ml soli fizj. w 15 min"
+],
+"n": "Cyjanki. Można powtórzyć 5 g."
+},
+{
+"h": "Ból",
+"d": [
+"Morfina · 0,05-0,1 mg/kg i.v. powoli, miareczkować",
+"Ketamina · 0,1-0,3 mg/kg i.v. w 15 min"
+],
+"n": "Tylko i.v., nigdy i.m."
+},
+{
+"h": "Rana",
+"d": [
+"Szczepionka przeciw tężcowi · 0,5 ml i.m., jeśli ≥ 5 lat, < 3 dawki lub nieznane"
+],
+"n": "Chłodzić 20 min bieżącą wodą do 3 h od oparzenia, potem opatrunek czysty i suchy, ogrzewać pacjenta. < 3 dawki lub nieznane: dodać immunoglobulinę 250 j.m. i.m."
+}
+],
+"warn": [
+"Profilaktyczne antybiotyki ogólne: nie",
+"Lód: pogłębia oparzenie, hipotermia",
+"Liczenie rumienia: przewodnienie",
+"Prawidłowe SpO₂ uznane za brak tlenku węgla"
+],
+"call": [
+"≥ 10% niepełnej grubości, każde pełnej grubości, twarz, ręce, genitalia, stawy, inhalacyjne, elektryczne, chemiczne → centrum oparzeń",
+"Okrężne bez tętna lub ze złą wentylacją → escharotomia od razu"
+],
+"out": [
+"Diureza co godzinę z cewnika",
+"Zdjęto pierścionki i ubranie",
+"Tętno obwodowe co godzinę"
+],
+"kw": [
+"pożar",
+"wrzątek",
+"Parkland",
+"zatrucie dymem",
+"oparzenie prądem"
+],
+"ref": "American Burn Association 2023, ABLS, ATLS 11th ed. 2025"
+},
+{
+"id": "157",
+"sp": "trauma",
+"t": "Udar cieplny",
+"s": "Temperatura głęboka > 40 °C z zaburzeniami świadomości",
+"sev": "max",
+"k": [
+[
+"> 40 °C",
+"w odbytnicy, ze splątaniem"
+],
+[
+"< 30 min",
+"do poniżej 39 °C"
+],
+[
+"39 °C",
+"zakończyć aktywne chłodzenie"
+]
+],
+"ask": [
+"Temperatura w odbytnicy lub przełyku",
+"Glikemia, Na⁺, K⁺, gazometria, mleczany",
+"CK, kreatynina, próby wątrobowe, INR",
+"EKG; TK lub nakłucie lędźwiowe, jeśli bez poprawy"
+],
+"pearl": "Najpierw chłodzić, potem transport i diagnostyka. Pocenie się nie wyklucza.",
+"steps": [
+{
+"h": "Drogi oddechowe, glikemia, rozebrać",
+"d": [
+"Jeśli niska: Glukoza 50% · 50 ml (25 g) i.v. w 3-5 min"
+],
+"n": "Intubować, jeśli nie chroni dróg oddechowych: rokuronium, nie suksametonium, gdy K⁺ lub CK mogą być wysokie."
+},
+{
+"h": "Chłodzenie: młody, wysiłkowy",
+"d": [],
+"n": "Zanurzenie po szyję w wodzie z lodem lub zimnej, wodę mieszać."
+},
+{
+"h": "Chłodzenie: starszy lub brak wanny",
+"d": [],
+"n": "Spryskiwanie letnią wodą i wentylatory, lód na szyję, pachy i pachwiny, często zmieniane mokre prześcieradła."
+},
+{
+"h": "Płyny",
+"d": [
+"Płyn Ringera z mleczanami lub sól fizjologiczna · 500 ml i.v. w 15 min"
+],
+"n": "Powtarzać według odpowiedzi, zwykle 1-2 l w pierwszej godzinie. U starszych mniej."
+},
+{
+"h": "Dreszcze, pobudzenie lub drgawki",
+"d": [
+"Midazolam · 2-2,5 mg i.v. w 2 min, powtarzać co 5 min",
+"Drgawki: Lorazepam · 4 mg i.v. w 2 min"
+],
+"n": "Obserwować oddech."
+},
+{
+"h": "Przy 39 °C",
+"d": [],
+"n": "Przerwać, osuszyć, monitorować: możliwe i przechłodzenie, i nawrót."
+}
+],
+"warn": [
+"Paracetamol, aspiryna lub NLPZ: tu nieskuteczne i toksyczne",
+"Dantrolen: niezalecany",
+"Termometr pachowy lub uszny: zaniża",
+"Zrzucanie gorączki na upał: myśleć o sepsie, zespole serotoninowym"
+],
+"call": [
+"Wszyscy → OIT lub łóżko monitorowane",
+"Rosnące INR, aminotransferazy, CK lub bezmocz → OIT i wczesne przekazanie"
+],
+"out": [
+"Temperatura głęboka co 5 min, potem co godzinę",
+"CK, próby wątrobowe i INR po 12-24 h",
+"Diureza > 0,5 ml/kg/h",
+"Lista leków: antycholinergiki, diuretyki"
+],
+"kw": [
+"hipertermia",
+"zasłabnięcie w upale",
+"fala upałów",
+"maraton",
+"wysiłkowy"
+],
+"ref": "SCCM 2025, Wilderness Medical Society 2024"
+}
+]

@@ -1,0 +1,1520 @@
+[
+{
+"id": "141",
+"sp": "trauma",
+"t": "Polytrauma: ABCDE",
+"s": "Hochenergetischer Mechanismus, Schock oder zwei oder mehr verletzte Regionen",
+"sev": "max",
+"k": [
+[
+"x-A-B-C-D-E",
+"erst behandeln, dann weiter"
+],
+[
+"< 3 h",
+"Zeitfenster für Tranexamsäure"
+],
+[
+"1:1:1",
+"Plasma, Thrombozyten, EK"
+]
+],
+"ask": [
+"eFAST, Röntgen Thorax und Becken im Schockraum",
+"Kreuzprobe, Blutbild, INR, Fibrinogen",
+"BGA: Laktat, Basendefizit, ionisiertes Kalzium",
+"hCG bei gebärfähigen Frauen"
+],
+"pearl": "Schock beim Trauma ist Blutung bis zum Beweis des Gegenteils: Thorax, Abdomen, Becken, lange Röhrenknochen, Boden.",
+"steps": [
+{
+"h": "x · Externe Blutung",
+"d": [],
+"n": "Direkter Druck, Tamponade, Tourniquet mit notierter Uhrzeit."
+},
+{
+"h": "A · Atemweg mit HWS-Schutz",
+"d": [
+"Ketamin · 1 mg/kg i.v. (0,5 mg/kg im Schock)",
+"Rocuronium · 1,2 mg/kg i.v."
+],
+"n": "Intubieren bei GCS ≤ 8 oder gefährdetem Atemweg. Im Schock zuerst Kreislauf stabilisieren."
+},
+{
+"h": "B · Atmung",
+"d": [],
+"n": "SpO₂ ≥ 94 %. Spannungspneumothorax: sofort entlasten, 4.-5. ICR vor der mittleren Axillarlinie, dann Thoraxdrainage."
+},
+{
+"h": "C · Kreislauf",
+"d": [
+"Tranexamsäure · 1 g i.v. in 100 ml NaCl über 10 min",
+"Dann Tranexamsäure · 1 g i.v. in 500 ml NaCl über 8 h",
+"Kalziumglukonat 10 % · 30 ml i.v. über 10 min"
+],
+"n": "Zwei großlumige Zugänge, früh Blut, Kristalloide ≤ 1 L. RR syst. 80-90 mmHg, bis die Blutung steht."
+},
+{
+"h": "D · Neurologie",
+"d": [],
+"n": "GCS, Pupillen, BZ. Bei SHT: RR syst. ≥ 110 mmHg."
+},
+{
+"h": "E · Exposition",
+"d": [],
+"n": "Entkleiden, Log-Roll, wärmen auf ≥ 36 °C."
+}
+],
+"warn": [
+"CT beim instabilen Patienten",
+"Permissive Hypotonie bei SHT oder Rückenmarkverletzung",
+"Literweise NaCl: Verdünnung, Hypothermie",
+"Tranexamsäure nach 3 h: kann die Blutungsletalität erhöhen"
+],
+"call": [
+"Schock mit positivem FAST → sofort OP",
+"Keine Chirurgie, Neurochirurgie oder kein Blut → früh verlegen, ohne CT abzuschließen"
+],
+"out": [
+"Von x bis E reevaluiert",
+"Tetanusstatus geprüft",
+"Laktat und ionisiertes Kalzium wiederholt"
+],
+"kw": [
+"Schwerverletzter",
+"Verkehrsunfall",
+"Sturz aus der Höhe",
+"hämorrhagischer Schock",
+"Massivtransfusion"
+],
+"ref": "ATLS 11th ed. 2025, European major bleeding guideline 2023, CRASH-2"
+},
+{
+"id": "142",
+"sp": "trauma",
+"t": "Schweres SHT",
+"s": "Kopftrauma mit GCS ≤ 8 nach Stabilisierung",
+"sev": "max",
+"k": [
+[
+"GCS ≤ 8",
+"intubieren"
+],
+[
+"RR syst. ≥ 110",
+"ein einziger niedriger Wert verschlechtert das Outcome"
+],
+[
+"PaCO₂ 35-40",
+"mmHg, Routineziel"
+]
+],
+"ask": [
+"Sofort CT Schädel und HWS",
+"BZ, Natrium, BGA",
+"INR, Thrombozyten, Fibrinogen, Kreuzprobe",
+"GCS und Pupillen vor Sedierung"
+],
+"pearl": "Hypoxie und Hypotonie zerstören mehr Hirn als der erste Aufprall. Beides vor dem CT korrigieren.",
+"steps": [
+{
+"h": "Atemweg und Sauerstoff",
+"d": [
+"Ketamin · 1-2 mg/kg i.v.",
+"Rocuronium · 1,2 mg/kg i.v."
+],
+"n": "SpO₂ ≥ 94 %. HWS-Schutz. Ketamin im Schock halbieren."
+},
+{
+"h": "Perfusion sichern",
+"d": [
+"Noradrenalin · 0,05-0,5 mcg/kg/min i.v."
+],
+"n": "Zuerst isotones NaCl. Noradrenalin: 8 mg in 250 ml Glukose 5 % (32 mcg/ml)."
+},
+{
+"h": "Innerhalb von 2-3 h nach Trauma",
+"d": [
+"Tranexamsäure · 1 g i.v. in 100 ml NaCl über 10 min",
+"Dann Tranexamsäure · 1 g i.v. in 500 ml NaCl über 8 h"
+],
+"n": "Größter Nutzen bei GCS 9-12 oder reagiblen Pupillen. NICE-Option: Einzeldosis 2 g innerhalb von 2 h."
+},
+{
+"h": "Weite Pupille oder Cushing: Einklemmung",
+"d": [
+"NaCl 3 % · 250 ml i.v. über 15-20 min",
+"oder Mannitol 20 % · 0,5-1 g/kg i.v. über 15-20 min"
+],
+"n": "Oberkörper 30° hoch, Orthese lockern. Kurzfristig PaCO₂ 30-35 mmHg nur zur Überbrückung."
+},
+{
+"h": "Frühe Krampfanfälle verhindern",
+"d": [
+"Levetiracetam · 1 g i.v. in 100 ml NaCl über 15 min",
+"Dann Levetiracetam · 500-1000 mg alle 12 h"
+],
+"n": "Ohne Anfälle maximal 7 Tage."
+}
+],
+"warn": [
+"Kortikosteroide: erhöhen die Letalität",
+"Mannitol bei Hypotonie: stattdessen hypertones NaCl",
+"Längere Hyperventilation: zerebrale Ischämie",
+"Glukose 5 % oder hypotone Lösungen: mehr Ödem"
+],
+"call": [
+"Jeder GCS ≤ 8, jede CT-Läsion oder Anisokorie → sofort Neurochirurgie",
+"Keine Neurochirurgie vor Ort → intubiert verlegen"
+],
+"out": [
+"GCS und Pupillen alle 15 min",
+"Temperatur < 38 °C",
+"BZ 100-180 mg/dL (5,6-10 mmol/L)"
+],
+"kw": [
+"SHT",
+"Koma",
+"Anisokorie",
+"Einklemmung",
+"Hirndruck"
+],
+"ref": "Brain Trauma Foundation 4th ed. 2016, NICE NG232 2023, CRASH-3"
+},
+{
+"id": "143",
+"sp": "trauma",
+"t": "Leichtes SHT: wer ein CT braucht",
+"s": "GCS 13-15 nach Schlag auf den Kopf",
+"sev": "mod",
+"k": [
+[
+"≥ 65 Jahre",
+"CT bei Bewusstlosigkeit oder Amnesie"
+],
+[
+"≥ 2-mal Erbrechen",
+"Hochrisikokriterium"
+],
+[
+"GCS < 15",
+"nach 2 h: CT"
+]
+],
+"ask": [
+"Genaue Uhrzeit, Mechanismus, Bewusstlosigkeit, Amnesie",
+"Antikoagulation, Plättchenhemmer, Gerinnungsstörung, Alkohol",
+"GCS jetzt und nach 2 h, Neurostatus",
+"HWS: braucht sie auch ein CT?"
+],
+"pearl": "Die Canadian Rule gilt nur bei GCS 13-15 mit Bewusstlosigkeit, Amnesie oder Desorientiertheit, Alter ≥ 16, ohne Antikoagulation und ohne Krampfanfall.",
+"steps": [
+{
+"h": "CT innerhalb von 1 h",
+"d": [],
+"n": "GCS < 15 nach 2 h, V. a. offene, Impressions- oder Schädelbasisfraktur, ≥ 2-mal Erbrechen, Krampfanfall oder fokales Defizit."
+},
+{
+"h": "CT innerhalb von 8 h",
+"d": [],
+"n": "Bewusstlosigkeit oder Amnesie plus: Alter ≥ 65, Amnesie ≥ 30 min vor dem Aufprall oder gefährlicher Mechanismus (angefahrener Fußgänger, herausgeschleudert, Sturz > 1 m oder 5 Stufen)."
+},
+{
+"h": "Keine Kriterien",
+"d": [],
+"n": "Kein CT. GCS 15, unauffälliger Befund und verantwortlicher Erwachsener zu Hause → Entlassung."
+},
+{
+"h": "Symptome",
+"d": [
+"Paracetamol · 1 g p.o. alle 6-8 h, max. 4 g/Tag",
+"Ondansetron · 4 mg p.o. oder i.v. über 2-5 min"
+],
+"n": "Erbrechen zählt auch nach Ondansetron als CT-Kriterium."
+}
+],
+"warn": [
+"Niedrigen GCS dem Alkohol zuschreiben: CT, wenn keine Besserung",
+"Die Regel bei antikoagulierten Patienten anwenden",
+"Röntgen-Schädel zum Blutungsausschluss",
+"Allein nach Hause entlassen"
+],
+"call": [
+"Jede Blutung oder Fraktur im CT → Neurochirurgie",
+"GCS fällt, neues Erbrechen oder Krampfanfall → sofort CT wiederholen"
+],
+"out": [
+"GCS 15 dokumentiert",
+"Schriftliche Warnzeichen an Begleitperson gegeben",
+"Relative Ruhe 24-48 h, kein Kontaktsport bis zur Freigabe",
+"HWS freigegeben"
+],
+"kw": [
+"Gehirnerschütterung",
+"leichtes SHT",
+"Schlag auf den Kopf",
+"Bewusstlosigkeit",
+"Canadian CT Head Rule"
+],
+"ref": "Canadian CT Head Rule 2001, NICE NG232 2023, ACEP 2023"
+},
+{
+"id": "144",
+"sp": "trauma",
+"t": "SHT unter Antikoagulation",
+"s": "Jeder Kopfanprall unter Warfarin, DOAK, Heparin oder dualer Plättchenhemmung",
+"sev": "high",
+"k": [
+[
+"CT für alle",
+"auch bei GCS 15"
+],
+[
+"< 1 h",
+"CT bei jedem Symptom oder Zeichen"
+],
+[
+"Etwa 1 %",
+"verzögerte Blutung nach unauffälligem CT"
+]
+],
+"ask": [
+"Medikament, Dosis und Uhrzeit der letzten Einnahme",
+"Schädel-CT; bei Alter ≥ 65 zusätzlich CT HWS",
+"INR, Thrombozyten, Kreatinin",
+"Anti-Xa oder Thrombinzeit, falls verfügbar"
+],
+"pearl": "Ein Sturz aus dem Stand reicht. Ein unauffälliger Befund schließt keine Blutung aus.",
+"steps": [
+{
+"h": "CT Schädel",
+"d": [],
+"n": "Innerhalb von 1 h bei jedem Risikozeichen. Sonst innerhalb von 8 h nach Trauma."
+},
+{
+"h": "Fokales Defizit oder niedriger GCS unter Warfarin",
+"d": [],
+"n": "Antagonisieren, ohne auf CT oder INR zu warten."
+},
+{
+"h": "Blutung unter Warfarin",
+"d": [
+"PPSB (4F) · 25-50 I.E./kg i.v. nach INR",
+"Vitamin K · 10 mg i.v. in 100 ml NaCl über 30 min"
+],
+"n": "INR 2-3,9: 25; 4-6: 35; > 6: 50 I.E./kg; max. 2500 / 3500 / 5000 I.E. Laufrate nach Fachinformation, nie > 8 ml/min. INR erneut nach 15-30 min."
+},
+{
+"h": "Blutung unter DOAK",
+"d": [
+"Dabigatran: Idarucizumab · 5 g i.v.",
+"Apixaban, Rivaroxaban, Edoxaban: PPSB (4F) · 2000 I.E. i.v."
+],
+"n": "Idarucizumab: zwei Flaschen zu 2,5 g, jede über 5-10 min."
+},
+{
+"h": "Unauffälliges CT und GCS 15",
+"d": [],
+"n": "Entlassung mit Begleitperson, wenn INR nicht supratherapeutisch. Bis 24 h beobachten bei INR > 3, Gebrechlichkeit oder Alleinlebenden."
+}
+],
+"warn": [
+"Bei sichtbarer Blutung auf die INR warten",
+"Einer normalen INR unter DOAK vertrauen",
+"Vitamin K allein: wirkt erst nach 6-12 h",
+"Thrombozytentransfusion bei ASS ohne OP: kann schaden"
+],
+"call": [
+"Jede intrakranielle Blutung → Neurochirurgie und Intensivstation",
+"Neurologische Änderung nach unauffälligem CT → sofort CT wiederholen"
+],
+"out": [
+"RR syst. < 160 mmHg bei Blutung, immer ≥ 110",
+"Schriftlicher Plan: Antikoagulans fortführen oder pausieren",
+"Wiedervorstellungsgründe erklärt"
+],
+"kw": [
+"Blutverdünner",
+"Warfarin",
+"DOAK",
+"Sturz im Alter",
+"Subduralhämatom"
+],
+"ref": "NICE NG232 2023, ACEP 2023, ACC 2020"
+},
+{
+"id": "145",
+"sp": "trauma",
+"t": "Antagonisierung der Antikoagulation bei Blutung",
+"s": "Lebensbedrohliche Blutung oder kritische Lokalisation unter Antikoagulation",
+"sev": "max",
+"k": [
+[
+"10 mg i.v.",
+"Vitamin K, immer mit PPSB"
+],
+[
+"5 g i.v.",
+"Idarucizumab bei Dabigatran"
+],
+[
+"50 mg",
+"Protamin, max. Einzeldosis"
+]
+],
+"ask": [
+"Welches Medikament, Dosis, letzte Einnahme",
+"INR, aPTT, Thrombozyten, Fibrinogen",
+"Kreatinin: DOAK-Kumulation",
+"Kreuzprobe, ionisiertes Kalzium"
+],
+"pearl": "Leichte Blutungen komprimieren, nicht antagonisieren. Antagonisieren bei intrakranieller, instabiler oder unstillbarer Blutung.",
+"steps": [
+{
+"h": "Warfarin",
+"d": [
+"PPSB (4F) · 25 / 35 / 50 I.E./kg i.v.",
+"Vitamin K · 10 mg i.v. in 100 ml NaCl über 30 min"
+],
+"n": "INR 2-3,9 / 4-6 / > 6. Max. 2500 / 3500 / 5000 I.E. Laufrate nach Fachinformation, nie > 8 ml/min. Intrakraniell mit INR 1,3-1,9: 10-20 I.E./kg erwägen. Kein PPSB: Plasma 10-15 ml/kg."
+},
+{
+"h": "Dabigatran",
+"d": [
+"Idarucizumab · 5 g i.v. (2 × 2,5 g, je über 5-10 min)"
+],
+"n": "Nicht verfügbar: PPSB (4F) 50 I.E./kg oder Hämodialyse."
+},
+{
+"h": "Apixaban, Rivaroxaban, Edoxaban",
+"d": [
+"PPSB (4F) · 2000 I.E. i.v. oder 25-50 I.E./kg"
+],
+"n": "Andexanet: nur wo noch im Handel, nach Fachinformation."
+},
+{
+"h": "Unfraktioniertes Heparin",
+"d": [
+"Protamin · 1 mg pro 100 I.E. der letzten 2-3 h, i.v. über 10 min"
+],
+"n": "Max. 50 mg, nie schneller als 5 mg/min."
+},
+{
+"h": "Enoxaparin",
+"d": [
+"Protamin · 1 mg pro mg bei < 8 h; 0,5 mg pro mg bei 8-12 h, i.v. über 10 min"
+],
+"n": "Max. 50 mg. Antagonisiert nur etwa 60 %."
+},
+{
+"h": "DOAK-Einnahme vor < 2-4 h",
+"d": [
+"Aktivkohle · 50 g p.o."
+],
+"n": "Nur wach mit geschütztem Atemweg."
+}
+],
+"warn": [
+"PPSB ohne Vitamin K: INR steigt nach 12-24 h wieder",
+"Vitamin K i.m.: Hämatom",
+"Protamin zu schnell: Hypotonie, Anaphylaxie",
+"Heparinhaltiges PPSB bei früherer HIT"
+],
+"call": [
+"Intrakranielle, retroperitoneale oder Atemwegsblutung → Intensivstation und Chirurgie",
+"Kein PPSB oder Antidot vor Ort → früh verlegen"
+],
+"out": [
+"INR nach 15-30 min und 6 h",
+"Blutungsquelle kontrolliert",
+"Nach PPSB auf Thrombose geachtet"
+],
+"kw": [
+"Warfarin",
+"DOAK",
+"PPSB",
+"Antidot",
+"hohe INR",
+"Protamin"
+],
+"ref": "ACC Expert Consensus 2020, AHA/ASA ICH 2022"
+},
+{
+"id": "146",
+"sp": "trauma",
+"t": "Thoraxtrauma: Hämatothorax und instabiler Thorax",
+"s": "Stumpfe oder penetrierende Thoraxverletzung mit Hypoxie, Schmerz oder Schock",
+"sev": "max",
+"k": [
+[
+"≥ 1500 ml",
+"initiale Drainagemenge: Thorakotomie"
+],
+[
+"≥ 200 ml/h",
+"über 2-4 h: OP"
+],
+[
+"≥ 3 Rippen",
+"an ≥ 2 Stellen: instabil"
+]
+],
+"ask": [
+"eFAST vor Röntgen",
+"Röntgen-Thorax, dann CT mit KM, wenn stabil",
+"EKG und Troponin: Herzkontusion",
+"BGA, Kreuzprobe, INR"
+],
+"pearl": "Beim instabilen Thorax macht die Kontusion die Hypoxie, nicht die Bewegung. Maximum nach 24-48 h.",
+"steps": [
+{
+"h": "Spannung: Hypotonie, fehlendes Atemgeräusch",
+"d": [],
+"n": "Finger- oder Nadeldekompression (14G, 8 cm) im 4.-5. ICR, knapp vor der mittleren Axillarlinie. Kein Röntgen vorher."
+},
+{
+"h": "Hämatothorax: drainieren",
+"d": [
+"Lidocain 1 % · bis 20 ml lokal, max. 4,5 mg/kg",
+"Cefazolin · 2 g i.v. über 3-5 min, Einzeldosis"
+],
+"n": "Drainage 28-32 Fr, 4.-5. ICR. Blut bereitstellen, bevor du eröffnest."
+},
+{
+"h": "Blutungsschock < 3 h",
+"d": [
+"Tranexamsäure · 1 g i.v. in 100 ml NaCl über 10 min",
+"Dann Tranexamsäure · 1 g i.v. in 500 ml NaCl über 8 h"
+],
+"n": "Blutprodukte, keine Liter an Kristalloiden."
+},
+{
+"h": "Analgesie bei instabilem Thorax oder Rippenfrakturen",
+"d": [
+"Paracetamol · 1 g i.v. über 15 min alle 6 h",
+"Morphin · 0,05-0,1 mg/kg langsam i.v.",
+"Ketamin · 0,1-0,3 mg/kg i.v. über 15 min"
+],
+"n": "Früh PDK, Paravertebral- oder Serratusblock anfordern."
+},
+{
+"h": "Hypoxie trotz Analgesie",
+"d": [],
+"n": "High-Flow oder CPAP bei drainiertem Pneumothorax. Intubieren bei Erschöpfung oder PaO₂ < 60 mmHg."
+}
+],
+"warn": [
+"Überdruckbeatmung bei nicht drainiertem Pneumothorax: Spannung",
+"Drainage bei massivem Hämatothorax abklemmen",
+"Überinfusion bei kontusionierter Lunge",
+"Alter ≥ 65 mit ≥ 3 Rippenfrakturen entlassen"
+],
+"call": [
+"Massiver Hämatothorax, Tamponade oder breites Mediastinum → sofort Thoraxchirurgie",
+"Instabiler Thorax oder ≥ 3 Rippen bei Alter ≥ 65 → Intensivstation"
+],
+"out": [
+"Röntgen nach Drainage",
+"Drainagemenge stündlich",
+"Abhusten und Atemtrainer"
+],
+"kw": [
+"Rippenfrakturen",
+"Thoraxdrainage",
+"Spannungspneumothorax",
+"Lungenkontusion",
+"Thorakotomie"
+],
+"ref": "ATLS 11th ed. 2025, EAST, WTA"
+},
+{
+"id": "147",
+"sp": "trauma",
+"t": "Abdominaltrauma",
+"s": "Stumpfe oder penetrierende Bauchverletzung",
+"sev": "max",
+"k": [
+[
+"FAST +",
+"plus Schock: Laparotomie"
+],
+[
+"CT",
+"nur wenn hämodynamisch stabil"
+],
+[
+"Gurtmarke",
+"Darmverletzung vermuten"
+]
+],
+"ask": [
+"FAST, bei Veränderung wiederholen",
+"CT mit i.v. KM, wenn stabil",
+"Blutbild, Laktat, Lipase, Leberwerte, Kreuzprobe",
+"Urinstatus und hCG"
+],
+"pearl": "Ein negativer FAST schließt Darm-, retroperitoneale oder frühe Organverletzungen nicht aus.",
+"steps": [
+{
+"h": "Instabil: Schock",
+"d": [
+"Tranexamsäure · 1 g i.v. in 100 ml NaCl über 10 min",
+"Dann Tranexamsäure · 1 g i.v. in 500 ml NaCl über 8 h"
+],
+"n": "Massivtransfusion 1:1:1. RR syst. 80-90 mmHg, wenn kein SHT."
+},
+{
+"h": "Instabil und FAST positiv",
+"d": [],
+"n": "OP. Kein CT, keine weitere Diagnostik."
+},
+{
+"h": "Instabil und FAST negativ",
+"d": [],
+"n": "In Thorax, Becken, langen Röhrenknochen suchen. FAST nach Minuten wiederholen."
+},
+{
+"h": "Penetrierend oder V. a. Perforation",
+"d": [
+"Ceftriaxon · 2 g i.v. über 30 min",
+"Metronidazol · 500 mg i.v. über 30 min"
+],
+"n": "Vor dem Schnitt. 24 h postoperativ absetzen."
+},
+{
+"h": "Stabile Organverletzung",
+"d": [
+"Morphin · 0,05-0,1 mg/kg langsam i.v."
+],
+"n": "Aufnahme, wiederholte Untersuchung, Hb alle 6 h. KM-Austritt: Angioembolisation."
+}
+],
+"warn": [
+"Pfählenden Gegenstand außerhalb des OPs entfernen",
+"Normales erstes Hb als „keine Blutung“ werten",
+"Analgesie vorenthalten, um den Befund nicht zu verschleiern",
+"Gurtmarke nach einem unauffälligen CT ohne Beobachtung entlassen"
+],
+"call": [
+"Peritonitis, Eviszeration oder Schuss durchs Peritoneum → Laparotomie",
+"Schock ohne Chirurgie → sofort verlegen, Blut läuft"
+],
+"out": [
+"Abdomen wiederholt untersucht",
+"Hb und Laktat wiederholt",
+"Tetanusschutz aktuell",
+"Urinfarbe kontrolliert"
+],
+"kw": [
+"Milzruptur",
+"Leberruptur",
+"Stichverletzung",
+"Schussverletzung",
+"Hämoperitoneum"
+],
+"ref": "ATLS 11th ed. 2025, WSES, EAST"
+},
+{
+"id": "148",
+"sp": "trauma",
+"t": "Instabile Beckenfraktur",
+"s": "Hochenergietrauma, Beckenschmerz und Schock",
+"sev": "max",
+"k": [
+[
+"Trochanteren",
+"Höhe des Beckengurts, nicht Beckenkamm"
+],
+[
+"Mehrere Liter",
+"passen ins Retroperitoneum"
+],
+[
+"1 Untersuchung",
+"Becken nie federn"
+]
+],
+"ask": [
+"Beckenröntgen im Schockraum",
+"FAST: auch Blutung im Abdomen?",
+"BGA, INR, Fibrinogen, Kreuzprobe",
+"Damm, Rektum, Vagina, Meatus: Blut?"
+],
+"pearl": "Becken bei Verdacht schließen, vor dem Röntgen. Der Gurt ist das erste Hämostyptikum.",
+"steps": [
+{
+"h": "Schließen",
+"d": [],
+"n": "Beckengurt oder Tuch auf Höhe der Trochanteren, Knie zusammen, Füße innenrotiert."
+},
+{
+"h": "Blutung < 3 h",
+"d": [
+"Tranexamsäure · 1 g i.v. in 100 ml NaCl über 10 min",
+"Dann Tranexamsäure · 1 g i.v. in 500 ml NaCl über 8 h",
+"Kalziumglukonat 10 % · 30 ml i.v. über 10 min"
+],
+"n": "Massivtransfusion 1:1:1. RR syst. 80-90 mmHg, wenn kein SHT."
+},
+{
+"h": "FAST positiv und instabil",
+"d": [],
+"n": "Laparotomie mit präperitonealem Packing und Fixateur externe."
+},
+{
+"h": "FAST negativ und instabil",
+"d": [],
+"n": "Präperitoneales Packing oder Angioembolisation, je nachdem, was schneller geht."
+},
+{
+"h": "Offene Fraktur: Wunde an Damm, Rektum oder Vagina",
+"d": [
+"Ceftriaxon · 2 g i.v. über 30 min",
+"Metronidazol · 500 mg i.v. über 30 min"
+],
+"n": "Tetanus. Früh Chirurgie."
+},
+{
+"h": "Schmerz",
+"d": [
+"Ketamin · 0,1-0,3 mg/kg i.v. über 15 min",
+"Fentanyl · 0,5-1 mcg/kg langsam i.v."
+]
+}
+],
+"warn": [
+"Gurt über dem Beckenkamm: schließt nicht",
+"Wiederholte Beckenkompression: löst das Gerinnsel",
+"Harnröhrenkatheter bei Blut am Meatus: zuerst Urethrographie",
+"Log-Roll, bevor der Gurt sitzt"
+],
+"call": [
+"Jedes instabile Becken → Orthopädie/Unfallchirurgie, Chirurgie und interventionelle Radiologie gemeinsam",
+"Keine Angiographie oder kein Packing → mit Gurt verlegen"
+],
+"out": [
+"Periphere Pulse und Sensibilität",
+"Haut unter dem Gurt; innerhalb von 24 h entfernen",
+"Laktat und Hb wiederholt",
+"Vaginale und rektale Untersuchung dokumentiert"
+],
+"kw": [
+"Beckenring",
+"Open Book",
+"Beckenschlinge",
+"retroperitoneales Hämatom"
+],
+"ref": "ATLS 11th ed. 2025, WSES 2017"
+},
+{
+"id": "149",
+"sp": "trauma",
+"t": "HWS-Verletzung",
+"s": "Halstrauma mit Schmerz, Defizit oder Bewusstseinsstörung",
+"sev": "high",
+"k": [
+[
+"NEXUS 0/5",
+"keine Bildgebung bei < 65 Jahren"
+],
+[
+"CT",
+"erste Untersuchung, nicht Röntgen"
+],
+[
+"C3-C5",
+"Zwerchfell gefährdet"
+]
+],
+"ask": [
+"CT HWS bei jedem NEXUS-Kriterium oder Alter ≥ 65",
+"Motorisches Niveau, sensibles Niveau, perianale Sensibilität",
+"Vitalkapazität und CO₂ bei Defizit",
+"MRT bei Defizit oder wenn das CT es nicht erklärt"
+],
+"pearl": "Hypotonie mit Bradykardie und warmer Haut spricht für neurogenen Schock, aber zuerst Blutung ausschließen.",
+"steps": [
+{
+"h": "NEXUS, alle fünf fehlen",
+"d": [],
+"n": "Druckschmerz Mittellinie, fokales Defizit, veränderte Wachheit, Intoxikation, schmerzhafte ablenkende Verletzung. Alle fehlen und < 65 Jahre: klinisch freigeben."
+},
+{
+"h": "Bewegung einschränken",
+"d": [],
+"n": "Orthese, Blöcke, manuelle Inline-Stabilisierung. So früh wie möglich runter vom Spineboard."
+},
+{
+"h": "Atemweg",
+"d": [
+"Ketamin · 1-2 mg/kg i.v.",
+"Rocuronium · 1,2 mg/kg i.v."
+],
+"n": "Intubieren bei kompletter Verletzung oberhalb C5, Vitalkapazität < 15 ml/kg oder steigendem CO₂. Videolaryngoskop."
+},
+{
+"h": "Neurogener Schock",
+"d": [
+"Noradrenalin · 0,05-0,5 mcg/kg/min i.v.",
+"Atropin · 1 mg i.v. alle 3-5 min, max. 3 mg"
+],
+"n": "Zuerst Volumen 500-1000 ml. MAP ≥ 75-80 mmHg für 3-7 Tage, max. 90-95. Noradrenalin: 8 mg in 250 ml Glukose 5 % (32 mcg/ml)."
+},
+{
+"h": "Schmerz",
+"d": [
+"Paracetamol · 1 g i.v. über 15 min alle 6 h",
+"Morphin · 0,05-0,1 mg/kg langsam i.v."
+]
+}
+],
+"warn": [
+"Schock dem Rückenmark zuschreiben, ohne Blutung auszuschließen",
+"Orthese bei Morbus Bechterew erzwingen: ihre Position belassen",
+"Hochdosiertes Methylprednisolon: keine Routine",
+"Nur Nativröntgen zur Freigabe beim Erwachsenen"
+],
+"call": [
+"Fraktur, Luxation oder Defizit → sofort Wirbelsäulenchirurgie; Dekompression möglichst < 24 h",
+"Niveau C5 oder höher → Intensivstation"
+],
+"out": [
+"Neurostatus wiederholt, mit Uhrzeit",
+"Blasenkatheter bei Defizit",
+"Druckstellen geschützt",
+"Restliche Wirbelsäule bildgebend abgeklärt"
+],
+"kw": [
+"Halswirbelfraktur",
+"Tetraplegie",
+"Halskrause",
+"neurogener Schock",
+"NEXUS"
+],
+"ref": "NEXUS, Canadian C-Spine Rule, AO Spine 2024"
+},
+{
+"id": "150",
+"sp": "trauma",
+"t": "Offene Fraktur",
+"s": "Fraktur mit Verbindung zur Wunde",
+"sev": "high",
+"k": [
+[
+"< 1 h",
+"erste Antibiotikadosis"
+],
+[
+"< 24 h",
+"chirurgisches Débridement"
+],
+[
+"2 g i.v.",
+"Cefazolin; 3 g bei ≥ 120 kg"
+]
+],
+"ask": [
+"Pulse, Sensibilität und Motorik vor und nach Reposition",
+"Röntgen in zwei Ebenen mit beiden Gelenken",
+"Wunde fotografieren, dann abdecken",
+"CT-Angiographie, wenn Puls nach Reposition auffällig"
+],
+"pearl": "Eine kleine Wunde über einer Fraktur ist eine offene Fraktur, bis der Chirurg das Gegenteil beweist.",
+"steps": [
+{
+"h": "Jetzt Antibiotikum",
+"d": [
+"Cefazolin · 2 g i.v. über 3-5 min alle 8 h"
+],
+"n": "Schwere Penicillin- oder Cephalosporinallergie: Clindamycin 900 mg i.v. über 30 min alle 8 h."
+},
+{
+"h": "Groß, gequetscht oder stark verschmutzt: Gustilo III",
+"d": [
+"Ceftriaxon · 2 g i.v. über 30 min alle 24 h statt Cefazolin",
+"oder zusätzlich Gentamicin · 5 mg/kg i.v. in 100 ml NaCl über 30-60 min alle 24 h"
+],
+"n": "Kein Gentamicin bei Schock oder Niereninsuffizienz."
+},
+{
+"h": "Erde, Landwirtschaft oder Fäkalien",
+"d": [
+"Zusätzlich Metronidazol · 500 mg i.v. über 30 min alle 8 h"
+],
+"n": "Deckt Anaerobier inklusive Clostridien ab."
+},
+{
+"h": "Tetanus",
+"d": [
+"Tetanusimpfung · 0,5 ml i.m. bei ≥ 5 Jahren, < 3 Dosen oder unbekannt",
+"Tetanus-Immunglobulin · 250 I.E. i.m. bei < 3 Dosen oder unbekannt"
+],
+"n": "Verschiedene Stellen."
+},
+{
+"h": "Schmerz, reponieren und abdecken",
+"d": [
+"Ketamin · 0,1-0,3 mg/kg i.v. über 15 min"
+],
+"n": "Groben Schmutz entfernen, NaCl-feuchter Verband, achsgerecht stellen und schienen."
+}
+],
+"warn": [
+"Antibiotikum wegen Röntgen verzögern",
+"Sondieren oder Hochdruckspülung in der Notaufnahme",
+"Wunde wiederholt aufdecken",
+"Wunde in der Notaufnahme verschließen"
+],
+"call": [
+"Alle → sofort Orthopädie/Unfallchirurgie",
+"Kein Puls nach Achsenkorrektur oder Kompartmentsyndrom → sofort OP"
+],
+"out": [
+"Puls nach Schienung dokumentiert",
+"Uhrzeit des Antibiotikums notiert",
+"24 h nach Verschluss absetzen; Typ III max. 72 h"
+],
+"kw": [
+"offener Bruch",
+"Gustilo",
+"freiliegender Knochen",
+"Tibia"
+],
+"ref": "ACS TQIP Orthopaedic Trauma, AAOS 2022, BOAST 4"
+},
+{
+"id": "151",
+"sp": "trauma",
+"t": "Hüftfraktur beim älteren Patienten",
+"s": "Sturz, Leistenschmerz, Bein verkürzt und außenrotiert",
+"sev": "high",
+"k": [
+[
+"< 24-48 h",
+"OP"
+],
+[
+"Nervenblockade",
+"beste Analgesie, spart Opioide"
+],
+[
+"2-10%",
+"im ersten Röntgen unsichtbar"
+]
+],
+"ask": [
+"Beckenübersicht und Hüfte seitlich; MRT oder CT, wenn unauffällig und nicht gehfähig",
+"EKG, Blutbild, Elektrolyte, Kreatinin, INR",
+"CK bei langem Liegen",
+"Warum der Sturz? Synkope, Sepsis, Schlaganfall"
+],
+"pearl": "Jede Stunde im Bett bringt Delir, Pneumonie und Dekubitus. Korrigiere, was schnell geht; warte nicht auf perfekt.",
+"steps": [
+{
+"h": "Schmerz bei Ankunft",
+"d": [
+"Paracetamol · 1 g i.v. über 15 min alle 6-8 h"
+],
+"n": "15 mg/kg bei < 50 kg. Bei Gebrechlichen maximal 3 g/Tag."
+},
+{
+"h": "Fascia-iliaca- oder Femoralisblock",
+"d": [
+"Bupivacain 0,25 % · 30 ml (75 mg), max. 2 mg/kg"
+],
+"n": "Sonographisch, alle 5 ml aspirieren. Unter 40 kg Volumen reduzieren. Lipidemulsion 20 % bereithalten."
+},
+{
+"h": "Weiter Schmerzen",
+"d": [
+"Morphin · 1-2 mg i.v. alle 5-10 min, titriert"
+],
+"n": "Niereninsuffizienz: Fentanyl 12,5-25 mcg i.v."
+},
+{
+"h": "Flüssigkeit",
+"d": [
+"Ringer-Laktat · 250-500 ml i.v. über 1-2 h"
+],
+"n": "Lunge reevaluieren. Dann nach Trinkmenge."
+},
+{
+"h": "Vor der OP",
+"d": [
+"Cefazolin · 2 g i.v. innerhalb von 60 min vor Schnitt",
+"Enoxaparin · 40 mg s.c. alle 24 h"
+],
+"n": "Enoxaparin ≥ 12 h vor Spinalanästhesie. 30 mg bei Clearance < 30 ml/min."
+}
+],
+"warn": [
+"Nicht gehfähigen Patienten mit unauffälligem Röntgen heimschicken",
+"NSAR bei Gebrechlichen oder Nierenkranken",
+"OP wegen eines Echos verzögern, das nichts ändert",
+"Benzodiazepine bei Agitation: mehr Delir"
+],
+"call": [
+"Alle → Orthopädie/Unfallchirurgie und Geriatrie bei Aufnahme",
+"Unter Antikoagulation → heute mit Anästhesie Antagonisierung oder Zeitpunkt planen"
+],
+"out": [
+"Antidekubitusmatratze, Fersen frei gelagert",
+"Delir-Screening (4AT)",
+"Letzte orale Aufnahme dokumentiert"
+],
+"kw": [
+"Oberschenkelhalsbruch",
+"Schenkelhals",
+"Sturz im Alter",
+"Fascia iliaca"
+],
+"ref": "AAOS 2021, NICE CG124"
+},
+{
+"id": "152",
+"sp": "trauma",
+"t": "Kompartmentsyndrom",
+"s": "Starker Extremitätenschmerz nach Fraktur, Quetschung, Gips oder Reperfusion",
+"sev": "max",
+"k": [
+[
+"≤ 30 mmHg",
+"Diastole minus Kompartment"
+],
+[
+"Passive Dehnung",
+"Schmerz: frühestes Zeichen"
+],
+[
+"< 6 h",
+"bis Fasziotomie"
+]
+],
+"ask": [
+"Klinische Diagnose: Schmerz unverhältnismäßig stark",
+"Kompartmentdruck bei Sedierung oder im Zweifel",
+"CK, Kalium, Kreatinin, Urin",
+"Uhrzeit von Trauma und Beginn"
+],
+"pearl": "Pulse sind bis sehr spät da. Auf die fünf P zu warten heißt, auf die Nekrose zu warten.",
+"steps": [
+{
+"h": "Alles lösen",
+"d": [],
+"n": "Gips und Polster bis auf die Haut spalten, Verbände entfernen. Extremität auf Herzhöhe, nicht hoch."
+},
+{
+"h": "Perfusion wiederherstellen",
+"d": [
+"NaCl 0,9 % · 500 ml i.v. über 15-30 min"
+],
+"n": "Hypotonie korrigieren: sie senkt den Perfusionsdruck. Sauerstoff."
+},
+{
+"h": "Schmerz",
+"d": [
+"Morphin · 0,05-0,1 mg/kg langsam i.v."
+],
+"n": "Steigender Opioidbedarf ist ein Zeichen, keine Störung."
+},
+{
+"h": "Nach 30 min nicht besser oder Delta ≤ 30 mmHg",
+"d": [],
+"n": "Fasziotomie aller Kompartimente. Delta = diastolischer Druck minus Kompartmentdruck."
+},
+{
+"h": "CK > 5000 U/L oder dunkler Urin",
+"d": [
+"NaCl 0,9 % · initial 500-1000 ml/h i.v."
+],
+"n": "Urinziel 200-300 ml/h. Bei fehlender Ausscheidung reduzieren."
+},
+{
+"h": "K⁺ ≥ 6,5 mEq/L oder EKG-Veränderungen",
+"d": [
+"Kalziumglukonat 10 % · 30 ml i.v. über 5-10 min"
+],
+"n": "Dann wie Hyperkaliämie behandeln."
+}
+],
+"warn": [
+"Ausschließen, weil der Puls da ist",
+"Nervenblockade ohne Absprache mit der Chirurgie: verschleiert Schmerz",
+"Eis oder Hochlagerung: weniger Perfusion",
+"Ein einzelner normaler Druck bei anhaltenden Symptomen"
+],
+"call": [
+"Schon der Verdacht → sofort Unfall- oder Gefäßchirurgie ans Bett",
+"Vorstellung nach > 24-48 h → Chirurgie entscheidet: Fasziotomie kann schaden"
+],
+"out": [
+"Passiver Dehnungsschmerz stündlich dokumentiert",
+"Sensibilität im ersten Interdigitalraum",
+"CK und K⁺ alle 6 h",
+"Nüchtern"
+],
+"kw": [
+"enger Gips",
+"Tibiafraktur",
+"Quetschverletzung",
+"Fasziotomie",
+"Rhabdomyolyse"
+],
+"ref": "BOAST 2016, AAOS 2018"
+},
+{
+"id": "153",
+"sp": "trauma",
+"t": "Schulterluxation",
+"s": "Deformierte, schmerzhafte Schulter nach Sturz oder Krampfanfall",
+"sev": "mod",
+"k": [
+[
+"95%",
+"sind anterior"
+],
+[
+"N. axillaris",
+"vorher und nachher prüfen"
+],
+[
+"Glühbirnenzeichen",
+"posterior: Krampfanfall, Strom"
+]
+],
+"ask": [
+"Röntgen a.p. plus axial oder Skapula-Y",
+"Sensibilität über dem Deltoideus, Radialispuls",
+"Erste Episode? Zeit seit dem Trauma",
+"Fraktur des Humerushalses?"
+],
+"pearl": "Die beste Technik ist die langsame: entspannter Patient, stetiger Zug, keine Gewalt.",
+"steps": [
+{
+"h": "Analgesie",
+"d": [
+"Lidocain 1 % · 20 ml (200 mg) intraartikulär, max. 4,5 mg/kg"
+],
+"n": "Lateral, 2 cm unterhalb des Akromions. Aspirieren, über 30 s injizieren, 15 min warten."
+},
+{
+"h": "Wenn erfolglos: Sedierung",
+"d": [
+"Propofol · 0,5-1 mg/kg i.v. über 1-2 min, dann 0,25-0,5 mg/kg",
+"oder Ketamin · 1 mg/kg i.v. über 1-2 min"
+],
+"n": "Bei Älteren weniger. Monitor, Sauerstoff, Kapnographie, zweite ärztliche Person."
+},
+{
+"h": "Anteriore reponieren",
+"d": [],
+"n": "Außenrotation, Cunningham, Skapulamanipulation oder Zug und Gegenzug."
+},
+{
+"h": "Posteriore reponieren",
+"d": [],
+"n": "Mit Orthopädie: axialer Zug und sanfte Außenrotation."
+},
+{
+"h": "Danach",
+"d": [
+"Ibuprofen · 400 mg p.o. alle 8 h",
+"Paracetamol · 1 g p.o. alle 6-8 h, max. 4 g/Tag"
+],
+"n": "Schlinge 1-3 Wochen, dann Physiotherapie."
+}
+],
+"warn": [
+"Reposition bei Humerushalsfraktur: disloziert sie",
+"Hippokrates oder Kocher mit Gewalt: Fraktur, Nervenschaden",
+"Posteriore Luxation im reinen a.p.-Bild übersehen",
+"Nervenstatus vor der Reposition nicht dokumentieren"
+],
+"call": [
+"Luxationsfraktur, > 3 Wochen oder 2 erfolglose Versuche → Orthopädie",
+"Kein Puls oder kalte Hand → sofort Gefäßchirurgie"
+],
+"out": [
+"Röntgen nach Reposition",
+"Deltoideus-Sensibilität und Puls wiederholt",
+"Nach Sedierung ganz wach",
+"Alter > 40: Rotatorenmanschette in 1-2 Wochen prüfen"
+],
+"kw": [
+"ausgekugelte Schulter",
+"Luxation",
+"Krampfanfall",
+"Hill-Sachs",
+"Bankart"
+],
+"ref": "ACEP procedural sedation 2014, BESS/BOA"
+},
+{
+"id": "154",
+"sp": "trauma",
+"t": "Wunden: Verschluss, Antibiotikum und Tetanus",
+"s": "Platz-, Schnitt- und Stichwunden",
+"sev": "mod",
+"k": [
+[
+"Kein Antibiotikum",
+"bei einfachen sauberen Wunden"
+],
+[
+"≥ 5 Jahre",
+"verschmutzte Wunde: impfen"
+],
+[
+"250 I.E. i.m.",
+"Tetanus-Immunglobulin"
+]
+],
+"ask": [
+"Mechanismus, Uhrzeit, Fremdkörper, Beruf, dominante Hand",
+"Sensibilität, Sehnen und Durchblutung vor der Anästhesie",
+"Röntgen bei Glas, Metall oder über einem Gelenk",
+"Tetanusimpfungen: wie viele, wann"
+],
+"pearl": "Spülen verhindert mehr Infektionen als jedes Antibiotikum: 50-100 ml pro cm. Leitungswasser reicht.",
+"steps": [
+{
+"h": "Betäuben",
+"d": [
+"Lidocain 1 % · max. 4,5 mg/kg (300 mg)",
+"Mit Adrenalin · max. 7 mg/kg (500 mg)"
+],
+"n": "1 % = 10 mg/ml. Langsam durch die Wundränder infiltrieren."
+},
+{
+"h": "Verschließen oder offen lassen",
+"d": [],
+"n": "Verschließen, wenn sauber und < 12-18 h; Gesicht bis 24 h. Offen lassen, wenn infiziert, devitalisiert oder tiefe Stichwunde."
+},
+{
+"h": "Antibiotikum JA",
+"d": [
+"Cefalexin · 500 mg p.o. alle 6 h für 3-5 Tage"
+],
+"n": "Starke Verschmutzung, Quetschung, freiliegende Sehne, Gelenk oder Knorpel, Immunsuppression. Bisse: siehe Karte Bisse. Sonst NEIN."
+},
+{
+"h": "Tetanus, saubere kleine Wunde",
+"d": [
+"Tetanusimpfung · 0,5 ml i.m. bei ≥ 10 Jahren, < 3 Dosen oder unbekannt"
+],
+"n": "Kein Immunglobulin."
+},
+{
+"h": "Tetanus, verschmutzte oder tiefe Wunde",
+"d": [
+"Tetanusimpfung · 0,5 ml i.m. bei ≥ 5 Jahren, < 3 Dosen oder unbekannt",
+"Tetanus-Immunglobulin · 250 I.E. i.m. bei < 3 Dosen oder unbekannt"
+],
+"n": "An anderer Stelle als die Impfung."
+}
+],
+"warn": [
+"Sensibilität erst nach der Anästhesie prüfen",
+"Glas übersehen: immer Röntgen",
+"Über einem Gelenk nähen, ohne Gelenkeröffnung auszuschließen",
+"Antibiotikum statt Spülung"
+],
+"call": [
+"Sehne, Nerv, Gelenk, Gefäß, Lidrand → Chirurgie",
+"Hochdruckinjektionsverletzung, auch winzig → sofort Handchirurgie"
+],
+"out": [
+"Funktion dokumentiert",
+"Fadenzug: Gesicht 5, Kopfhaut 7-10, Rumpf 10, Extremitäten 10-14 Tage",
+"Infektionszeichen erklärt",
+"Impfpass aktualisiert"
+],
+"kw": [
+"Schnittwunde",
+"nähen",
+"Platzwunde",
+"Tetanusspritze",
+"Nagelstich"
+],
+"ref": "CDC tetanus guidance, ACEP, WHO"
+},
+{
+"id": "155",
+"sp": "trauma",
+"t": "Tier- und Menschenbisse",
+"s": "Jede Hautverletzung durch Zähne",
+"sev": "mod",
+"k": [
+[
+"875/125 mg",
+"Amoxicillin/Clavulansäure"
+],
+[
+"20 I.E./kg",
+"Tollwut-Immunglobulin"
+],
+[
+"15 min",
+"mit Wasser und Seife waschen"
+]
+],
+"ask": [
+"Tier, Halter, Impfung, provoziert oder nicht",
+"Hand, Gelenk oder Sehne betroffen?",
+"Röntgen: Handbisse, Katzenbisse, Zahnreste",
+"Tetanus, Milz, Immunsuppression, Lebererkrankung"
+],
+"pearl": "Ein aufgeplatzter Knöchel nach einer Schlägerei ist ein Menschenbiss ins Gelenk bis zum Beweis des Gegenteils.",
+"steps": [
+{
+"h": "Waschen",
+"d": [
+"Povidon-Iod · lokal nach dem Waschen"
+],
+"n": "15 min, dann spülen. Totes Gewebe débridieren."
+},
+{
+"h": "Verschließen?",
+"d": [],
+"n": "Gesicht: ja, nach Spülung. Hand, Stichwunde, Katze, Mensch oder > 12 h: offen lassen."
+},
+{
+"h": "Antibiotikum JA: Katze, Mensch, Hand, Gesicht, Stichwunde, genäht, immunsupprimiert",
+"d": [
+"Amoxicillin/Clavulansäure · 875/125 mg p.o. alle 12 h für 3-5 Tage"
+],
+"n": "Allergie: Doxycyclin 100 mg alle 12 h plus Metronidazol 500 mg alle 8 h p.o. Oberflächlicher Hundebiss: NEIN."
+},
+{
+"h": "Bereits infiziert oder tief an der Hand",
+"d": [
+"Ampicillin/Sulbactam · 3 g i.v. in 100 ml NaCl über 30 min alle 6 h"
+],
+"n": "Kultur und chirurgische Spülung."
+},
+{
+"h": "Tollwutrisiko",
+"d": [
+"Tollwutimpfung · 1 Dosis i.m. Deltoideus Tag 0, 3, 7, 14",
+"Tollwut-Immunglobulin · 20 I.E./kg in und um die Wunde"
+],
+"n": "Equines Präparat: 40 I.E./kg. Nicht nach Tag 7 der Impfung. Immunsupprimierte: auch Tag 28. Bereits geimpft: Tag 0 und 3, kein Immunglobulin."
+},
+{
+"h": "Tetanus",
+"d": [
+"Tetanusimpfung · 0,5 ml i.m. bei ≥ 5 Jahren, < 3 Dosen oder unbekannt"
+],
+"n": "< 3 Dosen oder unbekannt: zusätzlich Immunglobulin 250 I.E. i.m."
+}
+],
+"warn": [
+"Cefalexin allein: nicht wirksam gegen Pasteurella oder Eikenella",
+"Tollwutimpfung in den Gesäßmuskel",
+"Fledermäuse: auch ohne sichtbare Wunde impfen",
+"Menschenbiss: Hepatitis B und HIV nicht abklären"
+],
+"call": [
+"Gelenk, Sehne oder fortschreitende Handinfektion → sofort Handchirurgie",
+"Fieber oder Schock nach Hundebiss, keine Milz → Intensivstation"
+],
+"out": [
+"Kontrolle nach 24-48 h",
+"Tier 10 Tage beobachtet, wenn Hund oder Katze",
+"Impftermine notiert"
+],
+"kw": [
+"Hundebiss",
+"Katzenbiss",
+"Schlägerei",
+"Tollwut",
+"Faustschlag"
+],
+"ref": "IDSA 2014, CDC rabies PEP, WHO 2018"
+},
+{
+"id": "156",
+"sp": "trauma",
+"t": "Schwere Verbrennungen",
+"s": "Zweit- oder drittgradige Verbrennung ≥ 20 % der Körperoberfläche, oder Atemweg",
+"sev": "max",
+"k": [
+[
+"2 ml/kg/%",
+"Ringer in 24 h"
+],
+[
+"8 h",
+"Hälfte, gerechnet ab Verbrennung"
+],
+[
+"0,5 ml/kg/h",
+"Urinziel"
+]
+],
+"ask": [
+"% KOF: Neunerregel, ohne erstgradige",
+"Uhrzeit der Verbrennung, Gewicht, geschlossener Raum",
+"BGA mit Carboxyhämoglobin, Laktat",
+"CK, K⁺ und EKG bei Stromunfall"
+],
+"pearl": "Die Formel gibt nur die Startrate vor. Ab der ersten Stunde entscheidet die Urinausscheidung.",
+"steps": [
+{
+"h": "Atemweg und Sauerstoff",
+"d": [
+"Sauerstoff · 100 % über Reservoirmaske"
+],
+"n": "Heiserkeit, Stridor, Verbrennung im Mund oder tief im Gesicht: früh intubieren, Tubus ≥ 8 mm."
+},
+{
+"h": "Flüssigkeit",
+"d": [
+"Ringer-Laktat · 2 ml × kg × % KOF i.v. in 24 h"
+],
+"n": "80 kg, 30 %: 4800 ml; 300 ml/h in den ersten 8 h. Hochspannungsunfall: 4 ml."
+},
+{
+"h": "Stündlich anpassen",
+"d": [],
+"n": "Urin 0,5 ml/kg/h (75-100 ml/h bei Stromunfall mit dunklem Urin). Laufrate um 20-25 % ändern."
+},
+{
+"h": "Rauch plus Koma, Schock oder Laktat ≥ 8-10 mmol/L",
+"d": [
+"Hydroxocobalamin · 5 g i.v. in 200 ml NaCl über 15 min"
+],
+"n": "Zyanid. 5 g können wiederholt werden."
+},
+{
+"h": "Schmerz",
+"d": [
+"Morphin · 0,05-0,1 mg/kg langsam i.v., titriert",
+"Ketamin · 0,1-0,3 mg/kg i.v. über 15 min"
+],
+"n": "Nur i.v., nie i.m."
+},
+{
+"h": "Wunde",
+"d": [
+"Tetanusimpfung · 0,5 ml i.m. bei ≥ 5 Jahren, < 3 Dosen oder unbekannt"
+],
+"n": "20 min mit fließendem Wasser kühlen, innerhalb von 3 h, dann sauber und trocken abdecken, warm halten. < 3 Dosen oder unbekannt: zusätzlich Immunglobulin 250 I.E. i.m."
+}
+],
+"warn": [
+"Prophylaktische systemische Antibiotika: nein",
+"Eis: vertieft die Verbrennung, Hypothermie",
+"Erythem mitrechnen: Überinfusion",
+"Normale SpO₂ als „kein Kohlenmonoxid“ werten"
+],
+"call": [
+"≥ 10 % zweitgradig, jede drittgradige, Gesicht, Hände, Genitalien, Gelenke, Inhalation, Strom, Chemikalien → Verbrennungszentrum",
+"Zirkulär ohne Puls oder mit schlechter Ventilation → sofort Escharotomie"
+],
+"out": [
+"Urin stündlich über Katheter",
+"Ringe und Kleidung entfernt",
+"Periphere Pulse stündlich"
+],
+"kw": [
+"Feuer",
+"Verbrühung",
+"Parkland",
+"Rauchgasinhalation",
+"Stromverbrennung"
+],
+"ref": "American Burn Association 2023, ABLS, ATLS 11th ed. 2025"
+},
+{
+"id": "157",
+"sp": "trauma",
+"t": "Hitzschlag",
+"s": "Kerntemperatur > 40 °C mit Bewusstseinsstörung",
+"sev": "max",
+"k": [
+[
+"> 40 °C",
+"rektal, plus Verwirrtheit"
+],
+[
+"< 30 min",
+"bis unter 39 °C"
+],
+[
+"39 °C",
+"aktive Kühlung stoppen"
+]
+],
+"ask": [
+"Rektale oder ösophageale Temperatur",
+"BZ, Na⁺, K⁺, BGA, Laktat",
+"CK, Kreatinin, Leberwerte, INR",
+"EKG; CT oder LP ohne Erholung"
+],
+"pearl": "Erst kühlen, dann transportieren und abklären. Schwitzen schließt ihn nicht aus.",
+"steps": [
+{
+"h": "Atemweg, BZ, entkleiden",
+"d": [
+"Wenn niedrig: Glukose 50 % · 50 ml (25 g) i.v. über 3-5 min"
+],
+"n": "Ohne Schutzreflexe intubieren: Rocuronium, nicht Succinylcholin, wenn K⁺ oder CK hoch sein können."
+},
+{
+"h": "Kühlen: jung, belastungsbedingt",
+"d": [],
+"n": "Immersion in Eis- oder Kaltwasser bis zum Hals, Wasser bewegen."
+},
+{
+"h": "Kühlen: alt oder keine Wanne",
+"d": [],
+"n": "Lauwarmes Wasser sprühen plus Ventilatoren, Eispackungen an Hals, Achseln und Leisten, nasse Tücher oft wechseln."
+},
+{
+"h": "Flüssigkeit",
+"d": [
+"Ringer-Laktat oder NaCl · 500 ml i.v. über 15 min"
+],
+"n": "Nach Ansprechen wiederholen, meist 1-2 L in der ersten Stunde. Bei Älteren weniger."
+},
+{
+"h": "Zittern, Agitation oder Krampfanfall",
+"d": [
+"Midazolam · 2-2,5 mg i.v. über 2 min, alle 5 min wiederholen",
+"Krampfanfall: Lorazepam · 4 mg i.v. über 2 min"
+],
+"n": "Atmung überwachen."
+},
+{
+"h": "Bei 39 °C",
+"d": [],
+"n": "Stoppen, abtrocknen, überwachen: Überschießen und Rebound kommen beide vor."
+}
+],
+"warn": [
+"Paracetamol, ASS oder NSAR: hier nutzlos und toxisch",
+"Dantrolen: nicht empfohlen",
+"Axilläres oder Ohrthermometer: unterschätzt",
+"Bei Fieber automatisch Hitze annehmen: an Sepsis, Serotoninsyndrom denken"
+],
+"call": [
+"Alle → Intensivstation oder Monitorplatz",
+"Steigende INR, Transaminasen, CK oder Anurie → Intensivstation und früh verlegen"
+],
+"out": [
+"Kerntemperatur alle 5 min, dann stündlich",
+"CK, Leberwerte und INR nach 12-24 h",
+"Urin > 0,5 ml/kg/h",
+"Medikamentenliste: Anticholinergika, Diuretika"
+],
+"kw": [
+"Hyperthermie",
+"Kollaps bei Hitze",
+"Hitzewelle",
+"Marathon",
+"belastungsbedingt"
+],
+"ref": "SCCM 2025, Wilderness Medical Society 2024"
+}
+]

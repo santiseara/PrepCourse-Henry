@@ -2,6 +2,8 @@
 
 > Clon danés de la oferta de guardia (copia de la tienda IT): tienda `akutmedicin-intet-gaetvaerk` con landing DA, 8 ebooks regenerados por la IA de Impul, embudo 4 UP + 4 DS al 50 %, app de entrega sin login y 10 ads EM01-EM10 con voz Orus en danés. Palabra clave: **AKUTMEDICIN DA**.
 
+> **Entregable desde el 30/12/2026:** app de las 180 tarjetas y bonos en PDF nuevos, ver [[emergency-app-tarjetas]].
+
 ## Ideas clave
 - **Pedido (21/12/2026):** «la oferta de emergency para el idioma de danés. El mismo proceso de siempre… exactamente igual».
 - **Precio:** **149 kr** en ads y landing (tachado 729 kr). En Impul, en dólares convertidos con USD/DKK 0,143158 del 22/12 00:02 UTC: principal **US$ 21,33** (tachado 104,36). Bonos tachados 17,04 / 11,31 / 8,45. UP 59,90 / 39,90 / 20,90 / 59,90 (tachados ×2), DS al 50 %.

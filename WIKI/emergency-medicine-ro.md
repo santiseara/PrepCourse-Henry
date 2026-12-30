@@ -2,6 +2,8 @@
 
 > Clon rumano de la oferta de guardia (copia de la tienda DA): tienda `medicina-de-urgenta-zero-dubii` con landing RO, 8 ebooks de la IA de Impul, embudo 4 UP + 4 DS al 50 %, app de entrega sin login y 10 ads EM01-EM10 con voz Orus en rumano. Palabra clave: **EMERGENCY RO**.
 
+> **Entregable desde el 30/12/2026:** app de las 180 tarjetas y bonos en PDF nuevos, ver [[emergency-app-tarjetas]].
+
 ## Ideas clave
 - **Pedido (26/12/2026):** «Haceme la oferta de emergency, exactamente igual, pero para el idioma rumano, todo igual, creame la tienda en impul y alojame todo ahi».
 - **Precio:** **99 lei** en ads y landing (tachado 485 lei). En Impul: principal **US$ 19,80** (tachado 97,02). Bonos tachados 15,80 / 10,40 / 7,80. UP 59,90 / 39,90 / 20,90 / 59,90 (tachados ×2), DS al 50 %.

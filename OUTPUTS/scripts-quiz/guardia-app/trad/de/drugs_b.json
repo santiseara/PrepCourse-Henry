@@ -1,0 +1,1202 @@
+[
+{
+"id": "d076",
+"n": "Cetirizin",
+"alt": "",
+"c": "resp",
+"amp": "Tablette 10 mg",
+"use": "Urtikaria, allergische Rhinitis, Hautsymptome nach Anaphylaxie",
+"dose": [
+"10 mg p.o. einmal täglich; 5 mg bei Niereninsuffizienz"
+],
+"dil": "Oral",
+"rate": "",
+"max": "10 mg/Tag (Spezialisten geben bei Urtikaria höhere Dosen)",
+"warn": "Behandelt weder Atemweg noch Atmung noch Schock: dafür ist Adrenalin da. Kann müde machen."
+},
+{
+"id": "d077",
+"n": "Ceftriaxon",
+"alt": "",
+"c": "infect",
+"amp": "Durchstechflasche 1 g Pulver",
+"use": "Pneumonie, Pyelonephritis, Meningitis, Sepsis, abdominelle Infektion",
+"dose": [
+"Üblich: 1-2 g i.v. alle 24 h",
+"Meningitis: 2 g i.v. alle 12 h",
+"Gonorrhö: 500 mg-1 g i.m. als Einzeldosis"
+],
+"dil": "1-2 g in 100 ml NaCl 0,9 %",
+"rate": "Über 30 min",
+"max": "4 g/Tag",
+"warn": "Nicht mit kalziumhaltigen Lösungen wie Ringer-Laktat mischen. Nicht wirksam gegen Pseudomonas, Enterokokken oder Listerien."
+},
+{
+"id": "d078",
+"n": "Cefazolin",
+"alt": "",
+"c": "infect",
+"amp": "Durchstechflasche 1 g Pulver",
+"use": "Phlegmone, offene Fraktur, perioperative Prophylaxe",
+"dose": [
+"Phlegmone: 1-2 g i.v. alle 8 h",
+"Offene Fraktur oder Prophylaxe: 2 g i.v.; 3 g bei ≥ 120 kg"
+],
+"dil": "1-2 g in 50-100 ml NaCl 0,9 %",
+"rate": "Bolus über 3-5 min oder Infusion über 30 min",
+"max": "6 g/Tag; 12 g/Tag bei schwerer Infektion",
+"warn": "Nicht wirksam gegen MRSA. Bei Niereninsuffizienz anpassen. Nicht liquorgängig."
+},
+{
+"id": "d079",
+"n": "Cefepim",
+"alt": "",
+"c": "infect",
+"amp": "Durchstechflasche 1 g und 2 g Pulver",
+"use": "Febrile Neutropenie, Pseudomonas-Risiko, nosokomiale Infektion",
+"dose": [
+"2 g i.v. alle 8 h",
+"Weniger schwere Infektion: 1-2 g i.v. alle 12 h"
+],
+"dil": "2 g in 100 ml NaCl 0,9 %",
+"rate": "Über 30 min",
+"max": "6 g/Tag",
+"warn": "Enzephalopathie und nonkonvulsiver Status, wenn bei Niereninsuffizienz nicht angepasst. Nicht wirksam gegen Anaerobier oder ESBL."
+},
+{
+"id": "d080",
+"n": "Piperacillin/Tazobactam",
+"alt": "",
+"c": "infect",
+"amp": "Durchstechflasche 4,5 g (4 g + 0,5 g) Pulver",
+"use": "Schwere abdominelle Infektion, febrile Neutropenie, nosokomiale Sepsis",
+"dose": [
+"4,5 g i.v. alle 6-8 h; erste Dosis ohne Verzögerung"
+],
+"dil": "4,5 g in 100 ml NaCl 0,9 %",
+"rate": "Über 30 min; Folgedosen auch über 4 h",
+"max": "18 g/Tag",
+"warn": "Kontraindiziert bei Penicillinallergie. Nicht zuverlässig gegen MRSA oder ESBL. Bei Niereninsuffizienz anpassen."
+},
+{
+"id": "d081",
+"n": "Amoxicillin/Clavulansäure",
+"alt": "",
+"c": "infect",
+"amp": "Tablette 875/125 mg; Durchstechflasche 1 g/200 mg Pulver",
+"use": "Bissverletzungen, Sinusitis, Pneumonie mit Komorbidität, Divertikulitis",
+"dose": [
+"Oral: 875/125 mg alle 12 h",
+"i.v.: 1,2 g (1 g/200 mg) alle 8 h"
+],
+"dil": "i.v.: 1,2 g in 100 ml NaCl 0,9 %",
+"rate": "i.v. über 30 min",
+"max": "i.v. 1,2 g alle 6 h",
+"warn": "Kontraindiziert bei Penicillinallergie oder früherem medikamentösem Ikterus. Diarrhö. i.v. Form nicht in jedem Land im Handel."
+},
+{
+"id": "d082",
+"n": "Amoxicillin",
+"alt": "",
+"c": "infect",
+"amp": "Kapsel 500 mg; Tablette 1 g",
+"use": "Pneumonie mit niedrigem Risiko, Streptokokken-Pharyngitis, Zahninfektion",
+"dose": [
+"Pneumonie: 1 g p.o. alle 8 h für 5 Tage",
+"Streptokokken-Pharyngitis: 500 mg p.o. alle 12 h für 10 Tage"
+],
+"dil": "Oral",
+"rate": "",
+"max": "3 g/Tag bei diesen Indikationen",
+"warn": "Kontraindiziert bei Penicillinallergie. Exanthem bei infektiöser Mononukleose. Nicht wirksam gegen atypische Erreger."
+},
+{
+"id": "d083",
+"n": "Ampicillin",
+"alt": "",
+"c": "infect",
+"amp": "Durchstechflasche 1 g Pulver",
+"use": "Listerienmeningitis (> 50 Jahre, Schwangerschaft, Immunsuppression), Enterokokken",
+"dose": [
+"Meningitis: 2 g i.v. alle 4 h, zusätzlich zu Ceftriaxon",
+"Andere Infektionen: 1-2 g i.v. alle 6 h"
+],
+"dil": "2 g in 100 ml NaCl 0,9 %",
+"rate": "Über 15-30 min",
+"max": "12 g/Tag",
+"warn": "Wird es bei Älteren vergessen, sind Listerien nicht abgedeckt. Kontraindiziert bei Penicillinallergie."
+},
+{
+"id": "d084",
+"n": "Meropenem",
+"alt": "",
+"c": "infect",
+"amp": "Durchstechflasche 1 g Pulver",
+"use": "Schwere Sepsis mit ESBL-Risiko, Meningitis, nekrotisierende Infektion",
+"dose": [
+"1 g i.v. alle 8 h",
+"Meningitis: 2 g i.v. alle 8 h"
+],
+"dil": "1-2 g in 100 ml NaCl 0,9 %",
+"rate": "Über 15-30 min; nach der ersten Dosis prolongierte Infusion über 3 h",
+"max": "6 g/Tag",
+"warn": "Senkt Valproat auf unwirksame Spiegel → Krampfanfälle. Bei Niereninsuffizienz anpassen. Nicht wirksam gegen MRSA."
+},
+{
+"id": "d085",
+"n": "Vancomycin",
+"alt": "",
+"c": "infect",
+"amp": "Durchstechflasche 500 mg und 1 g Pulver",
+"use": "MRSA, schwere Sepsis, Meningitis",
+"dose": [
+"Aufsättigung: 25-30 mg/kg i.v.",
+"Dann 15-20 mg/kg i.v. alle 8-12 h nach Spiegel"
+],
+"dil": "5 mg/ml oder weniger: 1 g in 250 ml, 2 g in 500 ml NaCl 0,9 %",
+"rate": "Nicht schneller als 1 g/h",
+"max": "3 g Aufsättigung",
+"warn": "Schnelle Infusion → Flush und Hypotonie: langsamer stellen. Nephrotoxisch, verstärkt mit Piperacillin/Tazobactam. Aufsättigung bei Niereninsuffizienz nicht reduzieren."
+},
+{
+"id": "d086",
+"n": "Linezolid",
+"alt": "",
+"c": "infect",
+"amp": "Beutel 600 mg/300 ml; Tablette 600 mg",
+"use": "MRSA-Pneumonie oder -Hautinfektion, Vancomycin nicht möglich",
+"dose": [
+"600 mg i.v. oder p.o. alle 12 h"
+],
+"dil": "Gebrauchsfertig",
+"rate": "i.v. über 30-120 min",
+"max": "1200 mg/Tag",
+"warn": "Serotoninsyndrom mit SSRI, Tramadol oder MAO-Hemmern. Thrombopenie nach 10-14 Tagen."
+},
+{
+"id": "d087",
+"n": "Clindamycin",
+"alt": "",
+"c": "infect",
+"amp": "Ampulle 600 mg/4 ml (150 mg/ml); Kapsel 300 mg",
+"use": "Nekrotisierende Fasziitis (Toxinhemmung), Penicillinallergie",
+"dose": [
+"Schwer: 600-900 mg i.v. alle 8 h",
+"Oral: 300-450 mg alle 6-8 h"
+],
+"dil": "600-900 mg in 100 ml NaCl 0,9 %",
+"rate": "Über 30 min, nicht schneller als 30 mg/min",
+"max": "2700 mg/Tag",
+"warn": "Niemals als i.v. Bolus: Kreislaufstillstand. Clostridioides difficile. Bei nekrotisierender Infektion immer als Zusatz, nie allein."
+},
+{
+"id": "d088",
+"n": "Metronidazol",
+"alt": "",
+"c": "infect",
+"amp": "Beutel 500 mg/100 ml; Tablette 500 mg",
+"use": "Anaerobier, abdominelle Infektion, Adnexitis/PID",
+"dose": [
+"500 mg i.v. alle 8 h",
+"Oral: 500 mg alle 8-12 h"
+],
+"dil": "Gebrauchsfertig",
+"rate": "Über 30-60 min",
+"max": "4 g/Tag",
+"warn": "Kein Alkohol während der Therapie und 48-72 h danach. Erhöht die INR unter Warfarin. Krampfanfälle und Neuropathie bei längerer Gabe."
+},
+{
+"id": "d089",
+"n": "Azithromycin",
+"alt": "",
+"c": "infect",
+"amp": "Durchstechflasche 500 mg Pulver; Tablette 500 mg",
+"use": "Pneumonie (atypische Erreger), Chlamydien, wenn Doxycyclin nicht möglich ist",
+"dose": [
+"Pneumonie: 500 mg i.v. oder p.o. täglich für 3-5 Tage",
+"Chlamydien: 1 g p.o. als Einzeldosis"
+],
+"dil": "500 mg in 250 ml NaCl 0,9 % (2 mg/ml)",
+"rate": "Über 60 min oder länger",
+"max": "500 mg/Tag i.v.",
+"warn": "Niemals als Bolus. QT-Verlängerung: EKG bei weiteren QT-Medikamenten oder niedrigem K⁺."
+},
+{
+"id": "d090",
+"n": "Doxycyclin",
+"alt": "",
+"c": "infect",
+"amp": "Tablette 100 mg; Durchstechflasche 100 mg",
+"use": "Pneumonie, Adnexitis/PID, MRSA-Hautinfektion, durch Zecken übertragene Erkrankungen",
+"dose": [
+"100 mg p.o. alle 12 h",
+"i.v.: 100 mg alle 12 h"
+],
+"dil": "Oral. i.v.: 100 mg in 250 ml NaCl 0,9 %",
+"rate": "i.v. über 1-2 h",
+"max": "200 mg/Tag",
+"warn": "Nicht in der Schwangerschaft. Mit Wasser im Sitzen einnehmen: Ösophagusulkus. Photosensibilisierung."
+},
+{
+"id": "d091",
+"n": "Levofloxacin",
+"alt": "",
+"c": "infect",
+"amp": "Beutel 500 mg/100 ml; Beutel 750 mg/150 ml; Tablette 500 mg",
+"use": "Pneumonie bei Betalaktamallergie, Pyelonephritis",
+"dose": [
+"750 mg i.v. oder p.o. alle 24 h",
+"Oder 500 mg alle 12-24 h, wo 750 mg nicht verfügbar ist"
+],
+"dil": "Gebrauchsfertig",
+"rate": "500 mg über 60 min; 750 mg über 90 min",
+"max": "1000 mg/Tag",
+"warn": "QT-Verlängerung, Sehnenruptur, Aortenaneurysma, Hypoglykämie, Krampfanfälle. Kann eine Tuberkulose maskieren. Bei Niereninsuffizienz anpassen."
+},
+{
+"id": "d092",
+"n": "Ciprofloxacin",
+"alt": "",
+"c": "infect",
+"amp": "Beutel 200 mg/100 ml oder 400 mg/200 ml; Tablette 500 mg",
+"use": "Pyelonephritis, abdominelle Infektion mit Metronidazol, schwere Reisediarrhö",
+"dose": [
+"i.v.: 400 mg alle 12 h; bei Pseudomonas alle 8 h",
+"Oral: 500 mg alle 12 h"
+],
+"dil": "Gebrauchsfertig",
+"rate": "Über 60 min",
+"max": "1200 mg/Tag i.v.",
+"warn": "Schwach gegen Pneumokokken: nicht bei Pneumonie. Kontraindiziert mit Tizanidin. Sehnen, Aorta, QT."
+},
+{
+"id": "d093",
+"n": "Gentamicin",
+"alt": "",
+"c": "infect",
+"amp": "Ampulle 80 mg/2 ml (40 mg/ml)",
+"use": "Pyelonephritis, gramnegative Sepsis, kontaminierte offene Fraktur",
+"dose": [
+"5-7 mg/kg i.v. einmal täglich"
+],
+"dil": "Dosis in 100 ml NaCl 0,9 %",
+"rate": "Über 30-60 min",
+"max": "7 mg/kg/Tag",
+"warn": "Nephro- und ototoxisch: keine Folgedosen bei steigendem Kreatinin. Kontraindiziert bei Myasthenia gravis. Bei Adipositas adjustiertes Gewicht verwenden."
+},
+{
+"id": "d094",
+"n": "Cotrimoxazol",
+"alt": "Trimethoprim/Sulfamethoxazol",
+"c": "infect",
+"amp": "Tablette 160/800 mg; Ampulle 80/400 mg pro 5 ml",
+"use": "Zystitis, MRSA-Hautinfektion, Pneumocystis-Pneumonie",
+"dose": [
+"Zystitis: 160/800 mg p.o. alle 12 h für 3 Tage",
+"Pneumocystis: 15-20 mg/kg/Tag Trimethoprim i.v., verteilt auf alle 6-8 h"
+],
+"dil": "Oral. i.v.: je Ampulle zu 5 ml in 125 ml Glukose 5 %",
+"rate": "i.v. über 60-90 min",
+"max": "20 mg/kg/Tag Trimethoprim",
+"warn": "Hyperkaliämie mit ACE-Hemmern oder Spironolacton. Erhöht die INR. Kontraindiziert bei Sulfonamidallergie. Nicht in der Spätschwangerschaft."
+},
+{
+"id": "d095",
+"n": "Nitrofurantoin",
+"alt": "",
+"c": "infect",
+"amp": "Retardkapsel 100 mg",
+"use": "Unkomplizierte Zystitis",
+"dose": [
+"100 mg p.o. alle 12 h für 5 Tage",
+"Unretardierte Form: 50-100 mg alle 6 h"
+],
+"dil": "Oral",
+"rate": "",
+"max": "400 mg/Tag",
+"warn": "Wirkungslos bei Pyelonephritis oder Prostatitis. Nicht bei KrCl < 30-45 ml/min, G6PD-Mangel oder am Ende der Schwangerschaft."
+},
+{
+"id": "d096",
+"n": "Fosfomycin",
+"alt": "Fosfomycin-Trometamol",
+"c": "infect",
+"amp": "Beutel 3 g Granulat",
+"use": "Unkomplizierte Zystitis, auch in der Schwangerschaft",
+"dose": [
+"3 g p.o. als Einzeldosis, abends bei leerer Blase"
+],
+"dil": "In einem Glas Wasser auflösen. Oral",
+"rate": "",
+"max": "3 g",
+"warn": "Nicht bei Pyelonephritis. Metoclopramid verringert die Resorption. Leichte Diarrhö."
+},
+{
+"id": "d097",
+"n": "Aciclovir",
+"alt": "Acyclovir",
+"c": "infect",
+"amp": "Durchstechflasche 250 mg Pulver; Tablette 800 mg",
+"use": "Herpesenzephalitis, Herpes zoster",
+"dose": [
+"Enzephalitis: 10 mg/kg i.v. alle 8 h, 14-21 Tage",
+"Zoster: 800 mg p.o. 5x täglich für 7 Tage"
+],
+"dil": "5 mg/ml oder weniger: Dosis in 250 ml NaCl 0,9 %",
+"rate": "Über 60 min",
+"max": "",
+"warn": "Schnelle Infusion oder Dehydratation → Nierenversagen durch Kristalle: hydrieren. Bei Niereninsuffizienz anpassen: Neurotoxizität. Nicht auf die PCR warten."
+},
+{
+"id": "d098",
+"n": "Oseltamivir",
+"alt": "",
+"c": "infect",
+"amp": "Kapsel 75 mg",
+"use": "Influenza bei Risikopatienten oder stationären Erwachsenen",
+"dose": [
+"Therapie: 75 mg p.o. alle 12 h für 5 Tage",
+"KrCl 30-60 ml/min: 30 mg alle 12 h"
+],
+"dil": "Oral",
+"rate": "",
+"max": "150 mg/Tag",
+"warn": "Am wirksamsten in den ersten 48 h, bei stationären oder schweren Fällen auch später geben. Erbrechen: zum Essen einnehmen."
+},
+{
+"id": "d099",
+"n": "Artesunat",
+"alt": "",
+"c": "infect",
+"amp": "Durchstechflasche 60 mg Pulver (auch 30, 110 und 120 mg)",
+"use": "Schwere Malaria",
+"dose": [
+"2,4 mg/kg i.v. oder i.m. bei 0, 12 und 24 h, dann alle 24 h",
+"Mindestens 3 Dosen, danach vollständige orale Kombinationstherapie"
+],
+"dil": "Flasche 60 mg: 1 ml Natriumbikarbonat 5 % + 5 ml NaCl 0,9 % (10 mg/ml). Andere Stärken: nach Packungsbeilage",
+"rate": "Langsamer i.v. Bolus über 1-2 min",
+"max": "",
+"warn": "Innerhalb von 1 h nach Zubereitung verwenden. Nicht als Infusion. Verzögerte Hämolyse: Blutbild wöchentlich für 4 Wochen."
+},
+{
+"id": "d100",
+"n": "Normalinsulin",
+"alt": "Humaninsulin, Altinsulin",
+"c": "endo",
+"amp": "Durchstechflasche 100 I.E./ml, 10 ml",
+"use": "Diabetische Ketoazidose, hyperosmolares Syndrom, Hyperkaliämie",
+"dose": [
+"Ketoazidose: 0,1 I.E./kg/h i.v.",
+"Hyperosmolares Syndrom ohne Ketose: 0,05 I.E./kg/h i.v.",
+"Hyperkaliämie: 10 I.E. i.v. mit 25 g Glukose"
+],
+"dil": "Infusion: 50 I.E. in NaCl 0,9 %, Endvolumen 50 ml (1 I.E./ml)",
+"rate": "0,02-0,14 I.E./kg/h",
+"max": "",
+"warn": "Nicht starten bei K⁺ < 3,5 mEq/L. Insulinspritze verwenden: 10-fache Fehler töten. Vorher 20 ml durch die Leitung laufen lassen. BZ stündlich."
+},
+{
+"id": "d101",
+"n": "Glukose 50 %",
+"alt": "Dextrose 50 %",
+"c": "endo",
+"amp": "Ampulle 50 % (0,5 g/ml): 25 g = 50 ml",
+"use": "Schwere Hypoglykämie, Hyperkaliämie mit Insulin",
+"dose": [
+"Hypoglykämie: 25 g i.v. (50 ml mit 50 % oder 250 ml mit 10 %)",
+"Nach 10-15 min wiederholen, wenn BZ < 70 mg/dL (3,9 mmol/L)"
+],
+"dil": "Peripher besser 10 % oder 20 %; 50 % nur über große Vene",
+"rate": "50 ml mit 50 % über 3-5 min; 250 ml mit 10 % über 10-15 min",
+"max": "",
+"warn": "Paravasat → Nekrose. Nach Sulfonylharnstoffen oder Langzeitinsulin kommt die Hypoglykämie wieder: Infusion und Aufnahme."
+},
+{
+"id": "d102",
+"n": "Kaliumchlorid",
+"alt": "",
+"c": "endo",
+"amp": "Ampullen zu 10 ml mit 10-20 mEq: Etikett lesen",
+"use": "Hypokaliämie, Ketoazidose",
+"dose": [
+"Leicht: 40 mEq p.o. alle 6-8 h",
+"Schwer oder EKG-Veränderungen: 10-20 mEq/h i.v.",
+"Ketoazidose mit K⁺ 3,5-5: 10-20 mEq pro Liter Infusion"
+],
+"dil": "Peripher: 20-40 mEq in 1 Liter NaCl 0,9 %, gut gemischt",
+"rate": "10 mEq/h peripher; 20 mEq/h unter EKG-Monitoring",
+"max": "20 mEq/h (bis 40 mEq/h nur auf der Intensivstation über ZVK)",
+"warn": "Niemals unverdünnt, niemals als Bolus: Kreislaufstillstand. Bei Niereninsuffizienz oder Anurie potenziell tödlich: Dosis reduzieren, K⁺ früh kontrollieren. Auch Mg²⁺ ausgleichen. Anfangs nicht in Glukose verdünnen."
+},
+{
+"id": "d103",
+"n": "Kalziumglukonat",
+"alt": "",
+"c": "endo",
+"amp": "Ampulle 10 % 10 ml (1 g, 2,2 mmol Ca²⁺)",
+"use": "Hyperkaliämie mit EKG-Veränderungen, Hypokalzämie, Kalziumantagonisten-Intoxikation",
+"dose": [
+"Hyperkaliämie: 30 ml mit 10 % i.v., nach 5-10 min wiederholen, wenn EKG-Veränderungen bleiben",
+"Hypokalzämie: 10-20 ml mit 10 % i.v., dann Infusion"
+],
+"dil": "Unverdünnt oder in 50-100 ml Glukose 5 %. Infusion bei Hypokalzämie: 100 ml mit 10 % + 900 ml Glukose 5 %, Endvolumen 1 Liter",
+"rate": "Über 5-10 min; Infusion 50 ml/h",
+"max": "",
+"warn": "Senkt K⁺ nicht: schützt das Herz nur für 30-60 min. Niemals mit Bikarbonat oder Ceftriaxon. Unter Digoxin über 20-30 min geben."
+},
+{
+"id": "d104",
+"n": "Kalziumchlorid",
+"alt": "",
+"c": "endo",
+"amp": "Ampulle 10 % 10 ml (1 g, 6,8 mmol Ca²⁺)",
+"use": "Hyperkaliämie bei Kreislaufstillstand, Massivtransfusion, Kalziumantagonisten-Intoxikation",
+"dose": [
+"Hyperkaliämie oder Kreislaufstillstand: 10 ml mit 10 % i.v.",
+"Massivtransfusion: 10 ml mit 10 % i.v. nach den ersten Konserven, dann nach ionisiertem Kalzium"
+],
+"dil": "Unverdünnt über ZVK; peripher in 100 ml NaCl 0,9 % nur ohne Alternative",
+"rate": "Über 5-10 min; bei Kreislaufstillstand Bolus über 2-5 min",
+"max": "",
+"warn": "Dreimal so viel Kalzium wie Glukonat: nicht ml gegen ml tauschen. Paravasat → Nekrose."
+},
+{
+"id": "d105",
+"n": "NaCl 0,9 %",
+"alt": "Isotone Kochsalzlösung",
+"c": "endo",
+"amp": "Beutel 500 ml und 1 Liter (154 mEq/L Natrium)",
+"use": "Hypovolämie, Ketoazidose, Hyperkalzämie, Trägerlösung für Medikamente",
+"dose": [
+"Hypovolämie: 500 ml i.v., reevaluieren und wiederholen",
+"Sepsis mit Hypotonie: 30 ml/kg in den ersten 3 h",
+"Ketoazidose: 500-1000 ml/h in den ersten 2-4 h"
+],
+"dil": "Gebrauchsfertig",
+"rate": "500 ml über 10-15 min im Schock",
+"max": "",
+"warn": "Große Volumina → hyperchlorämische Azidose. Bei Herz- oder Niereninsuffizienz Boli zu 250 ml und reevaluieren."
+},
+{
+"id": "d106",
+"n": "Ringer-Laktat",
+"alt": "Hartmann-Lösung",
+"c": "endo",
+"amp": "Beutel 500 ml und 1 Liter (K⁺ 4-5 mEq/L)",
+"use": "Sepsis, Pankreatitis, Verbrennungen, Hypovolämie",
+"dose": [
+"Sepsis mit Hypotonie: 30 ml/kg in den ersten 3 h",
+"Pankreatitis: 1,5 ml/kg/h, bei Hypovolämie nach 10 ml/kg",
+"Verbrennungen: 2-4 ml/kg pro % KOF in 24 h, die Hälfte in den ersten 8 h"
+],
+"dil": "Gebrauchsfertig",
+"rate": "Je nach Indikation",
+"max": "",
+"warn": "Nicht bei schwerem SHT: hypoton. Nicht über denselben Zugang wie Blut oder Ceftriaxon. Das enthaltene Kalium ist bei Hyperkaliämie keine Kontraindikation."
+},
+{
+"id": "d107",
+"n": "Hypertones NaCl 3 %",
+"alt": "Natriumchlorid 3 %",
+"c": "endo",
+"amp": "Beutel 3 % (513 mEq/L); oder aus Ampullen 20 % herstellen",
+"use": "Schwere symptomatische Hyponatriämie, Einklemmung",
+"dose": [
+"Hyponatriämie mit Krampfanfall oder Koma: 150 ml i.v., bis zu 3-mal wiederholen",
+"Erhöhter Hirndruck: 250 ml i.v."
+],
+"dil": "Ohne 3-%-Beutel: 55 ml NaCl 20 % + 445 ml mit 0,9 %, Endvolumen 500 ml",
+"rate": "150 ml über 10-20 min; 250 ml über 10-20 min",
+"max": "Na⁺-Anstieg: 10 mEq/L in 24 h, 8 bei hohem Risiko",
+"warn": "Überkorrektur → osmotische Demyelinisierung. Stopp, wenn Symptome nachlassen oder Na⁺ um 5 mEq/L steigt. 20 % niemals unverdünnt."
+},
+{
+"id": "d108",
+"n": "Kaliumphosphat",
+"alt": "",
+"c": "endo",
+"amp": "Stärke variiert: 1 mmol/ml oder 3 mmol/ml Phosphat",
+"use": "Schwere Hypophosphatämie",
+"dose": [
+"1-1,3 mg/dL (0,32-0,42 mmol/L): 0,08-0,24 mmol/kg i.v. über 6 h",
+"< 1 mg/dL (0,32 mmol/L): 0,25-0,5 mmol/kg i.v. über 8-12 h"
+],
+"dil": "NaCl 0,9 % oder Glukose 5 %. Peripher: höchstens 6,8 mmol Phosphat pro 100 ml (30 mmol in 500 ml). ZVK: bis 18 mmol pro 100 ml",
+"rate": "Über 6-12 h, nicht schneller als 7 mmol/h Phosphat",
+"max": "30 mmol bei moderater Dosis, 80 mmol bei schwerem Mangel",
+"warn": "In mmol Phosphat verordnen und das Kalium mitrechnen. Hypokalzämie. Bei K⁺ > 4 mEq/L Natriumphosphat. Nicht bei GFR < 30 ml/min. Niemals unverdünnt, niemals als Bolus."
+},
+{
+"id": "d109",
+"n": "Zoledronsäure",
+"alt": "",
+"c": "endo",
+"amp": "Durchstechflasche 4 mg/5 ml",
+"use": "Tumorhyperkalzämie",
+"dose": [
+"4 mg i.v. als Einzeldosis, nach Rehydrierung"
+],
+"dil": "4 mg in 100 ml NaCl 0,9 %",
+"rate": "Über mindestens 15 min",
+"max": "4 mg",
+"warn": "Wirkt erst nach 2-4 Tagen: Volumen und Calcitonin sofort starten. Nicht bei KrCl < 30 ml/min. Nicht mit kalziumhaltigen Lösungen."
+},
+{
+"id": "d110",
+"n": "Levothyroxin",
+"alt": "",
+"c": "endo",
+"amp": "Durchstechflasche 200 mcg oder 500 mcg Pulver; Tablette 100 mcg",
+"use": "Myxödemkoma",
+"dose": [
+"Aufsättigung: 200-400 mcg i.v.; unterer Bereich bei Älteren oder Herzerkrankung",
+"Dann 1,6 mcg/kg/Tag, bei i.v. Gabe 75 % davon"
+],
+"dil": "Mit NaCl 0,9 % auf 100 mcg/ml lösen",
+"rate": "Langsamer i.v. Bolus über 2-3 min",
+"max": "400 mcg Aufsättigung",
+"warn": "Zuerst Hydrocortison 100 mg i.v. geben. Risiko für Arrhythmie und Infarkt. Ohne i.v. Form: per Magensonde, Dosis nach Endokrinologie."
+},
+{
+"id": "d111",
+"n": "Propylthiouracil",
+"alt": "PTU",
+"c": "endo",
+"amp": "Tablette 50 mg (100 mg in manchen Ländern)",
+"use": "Thyreotoxische Krise",
+"dose": [
+"500-1000 mg p.o. oder per Sonde, dann 250 mg alle 4 h"
+],
+"dil": "Oral",
+"rate": "",
+"max": "1500 mg/Tag nach der Aufsättigung",
+"warn": "Jod frühestens 1 h danach, niemals vorher. Schwere Hepatotoxizität, Agranulozytose. Falls nicht verfügbar: Thiamazol 60-80 mg/Tag."
+},
+{
+"id": "d112",
+"n": "Ondansetron",
+"alt": "",
+"c": "gi",
+"amp": "Ampulle 4 mg/2 ml (2 mg/ml); Ampulle 8 mg/4 ml",
+"use": "Übelkeit und Erbrechen",
+"dose": [
+"4-8 mg i.v., i.m. oder p.o. alle 8 h"
+],
+"dil": "Unverdünnt oder in 50 ml NaCl 0,9 %",
+"rate": "Über 2-5 min; 15 min bei Älteren",
+"max": "16 mg pro i.v. Dosis; 8 mg bei > 75 Jahren",
+"warn": "QT-Verlängerung: K⁺ und Mg²⁺ ausgleichen. Obstipation, Kopfschmerzen. Serotoninsyndrom in Kombination."
+},
+{
+"id": "d113",
+"n": "Metoclopramid",
+"alt": "",
+"c": "gi",
+"amp": "Ampulle 10 mg/2 ml (5 mg/ml)",
+"use": "Erbrechen, Migräne",
+"dose": [
+"10 mg i.v. oder i.m. alle 8 h; 5 mg bei KrCl < 60 ml/min oder Gebrechlichkeit"
+],
+"dil": "Unverdünnt oder in 50 ml NaCl 0,9 %",
+"rate": "Langsam i.v., über 3 min oder länger; 15 min vermeiden Akathisie",
+"max": "30 mg/Tag oder 0,5 mg/kg/Tag, bis zu 5 Tage",
+"warn": "Dystonie und Akathisie, häufiger bei Jüngeren. Kontraindiziert bei Darmverschluss, Morbus Parkinson und Phäochromozytom."
+},
+{
+"id": "d114",
+"n": "Pantoprazol",
+"alt": "",
+"c": "gi",
+"amp": "Durchstechflasche 40 mg Pulver",
+"use": "Obere GI-Blutung, peptisches Ulkus",
+"dose": [
+"Blutung: 80 mg i.v., dann 40 mg i.v. alle 12 h",
+"Nach Endoskopie mit hohem Risiko: 8 mg/h über 72 h ist gleichwertig"
+],
+"dil": "Bolus: 80 mg in 100 ml NaCl 0,9 %. Infusion: 80 mg in NaCl 0,9 %, Endvolumen 100 ml (0,8 mg/ml)",
+"rate": "Bolus über 15 min; Infusion 8 mg/h (10 ml/h)",
+"max": "",
+"warn": "Ersetzt weder Kreislaufstabilisierung noch Endoskopie. Falls nicht verfügbar: Omeprazol oder Esomeprazol i.v. in gleicher Dosis."
+},
+{
+"id": "d115",
+"n": "Octreotid",
+"alt": "",
+"c": "gi",
+"amp": "Ampulle 0,1 mg/1 ml (100 mcg/ml)",
+"use": "Varizenblutung, Hypoglykämie durch Sulfonylharnstoffe",
+"dose": [
+"Varizen: 50 mcg i.v. als Bolus, dann 50 mcg/h für 2-5 Tage",
+"Sulfonylharnstoff: 50 mcg s.c. alle 6-8 h"
+],
+"dil": "Bolus: unverdünnt oder in 10 ml NaCl 0,9 %. Infusion: 500 mcg in NaCl 0,9 %, Endvolumen 250 ml (2 mcg/ml)",
+"rate": "25-50 mcg/h (0,025-0,05 mg/h)",
+"max": "50 mcg/h",
+"warn": "Bei Verdacht starten, vor der Endoskopie. Bradykardie und BZ-Schwankungen. Bei Varizen gehört Ceftriaxon 1 g/Tag dazu."
+},
+{
+"id": "d116",
+"n": "Terlipressin",
+"alt": "",
+"c": "gi",
+"amp": "Durchstechflasche 1 mg Pulver mit 5 ml Lösungsmittel",
+"use": "Varizenblutung, hepatorenales Syndrom",
+"dose": [
+"Varizen: 2 mg i.v. alle 4 h bis zur Blutstillung, dann 1 mg alle 4 h, 2-5 Tage",
+"< 50 kg: 1 mg alle 4 h",
+"Hepatorenal: 1 mg i.v. alle 4-6 h mit Albumin"
+],
+"dil": "1 mg in 5 ml NaCl 0,9 % lösen",
+"rate": "Langsamer i.v. Bolus über 2 min",
+"max": "12 mg/Tag in den ersten 48 h; manche Fachinformationen begrenzen auf 120 mcg/kg/Tag",
+"warn": "Ischämie: kontraindiziert bei KHK oder pAVK und bei SpO2 < 90 %. Hyponatriämie. Bei Kontraindikation Octreotid."
+},
+{
+"id": "d117",
+"n": "Lactulose",
+"alt": "",
+"c": "gi",
+"amp": "Lösung zum Einnehmen 10 g/15 ml",
+"use": "Hepatische Enzephalopathie, Obstipation",
+"dose": [
+"Enzephalopathie: 30 ml p.o. alle 1-2 h bis zum Stuhlgang, dann 15-30 ml alle 8-12 h",
+"Koma: 300 ml + 700 ml Wasser als Verweileinlauf"
+],
+"dil": "Oral, per Sonde oder als Einlauf",
+"rate": "",
+"max": "Ziel: 2-3 weiche Stühle pro Tag",
+"warn": "Zu viel → Dehydratation und Hypernatriämie, die die Enzephalopathie verschlechtern. Ohne gesicherten Atemweg nicht oral geben."
+},
+{
+"id": "d118",
+"n": "Naloxon",
+"alt": "",
+"c": "antidote",
+"amp": "Ampulle 0,4 mg/1 ml",
+"use": "Opioidintoxikation",
+"dose": [
+"Mit Eigenatmung: 0,04-0,1 mg i.v. alle 2-3 min bis AF > 10/min",
+"Apnoe: 0,4-2 mg i.v., i.m. oder intranasal, wiederholen",
+"Infusion: zwei Drittel der wirksamen Dosis pro Stunde"
+],
+"dil": "Bolus: 0,4 mg in NaCl 0,9 %, Endvolumen 10 ml (0,04 mg/ml). Infusion: 4 mg in NaCl 0,9 %, Endvolumen 250 ml (16 mcg/ml)",
+"rate": "Alle 2-3 min titrieren; Infusion nach Ansprechen",
+"max": "10 mg: ohne Ansprechen andere Ursache suchen",
+"warn": "Ziel ist Atmung, nicht Aufwachen. Wirkt kürzer als die meisten Opioide: mindestens 2 h überwachen, bei Methadon länger. Entzug, Lungenödem."
+},
+{
+"id": "d119",
+"n": "Flumazenil",
+"alt": "",
+"c": "antidote",
+"amp": "Ampulle 0,5 mg/5 ml (0,1 mg/ml)",
+"use": "Reine Benzodiazepinintoxikation, Antagonisierung einer prozeduralen Sedierung",
+"dose": [
+"0,2 mg i.v. über 15-30 s, dann 0,1-0,2 mg alle 1 min"
+],
+"dil": "Unverdünnt",
+"rate": "15-30 s pro Dosis",
+"max": "1 mg (3 mg in Ausnahmefällen)",
+"warn": "Krampfanfälle bei Dauergebrauch, Epilepsie oder Mischintoxikation mit Trizyklika: nicht bei unklarer Intoxikation. Resedierung nach 45-60 min."
+},
+{
+"id": "d120",
+"n": "Acetylcystein",
+"alt": "N-Acetylcystein, NAC",
+"c": "antidote",
+"amp": "Durchstechflasche 2 g/10 ml oder 6 g/30 ml (200 mg/ml)",
+"use": "Paracetamolintoxikation, akutes Leberversagen",
+"dose": [
+"1. Beutel: 150 mg/kg i.v. über 60 min",
+"2. Beutel: 50 mg/kg i.v. über 4 h",
+"3. Beutel: 100 mg/kg i.v. über 16 h"
+],
+"dil": "Glukose 5 %: 1. in 200 ml, 2. in 500 ml, 3. in 1000 ml",
+"rate": "Insgesamt 300 mg/kg über 21 h",
+"max": "Mit höchstens 110 kg rechnen",
+"warn": "Anaphylaktoide Reaktion beim 1. Beutel: stoppen, Antihistaminikum, langsamer neu starten. Vor dem Absetzen ALT und INR kontrollieren."
+},
+{
+"id": "d121",
+"n": "Glukagon",
+"alt": "",
+"c": "antidote",
+"amp": "Durchstechflasche 1 mg Pulver",
+"use": "Hypoglykämie ohne i.v. Zugang, Betablockerintoxikation",
+"dose": [
+"Hypoglykämie: 1 mg i.m. oder s.c.",
+"Betablocker: 5-10 mg i.v., dann 2-5 mg/h nach Ansprechen"
+],
+"dil": "Je 1 mg in 1 ml des beiliegenden Lösungsmittels lösen. Infusion in Glukose 5 %",
+"rate": "Bolus über 3-5 min",
+"max": "10 mg/h",
+"warn": "Erbrechen: Atemweg schützen. Wirkt nicht bei Alkohol, Fasten oder Lebererkrankung. Die Betablocker-Dosis leert den Hausbestand: Nachschub anfordern."
+},
+{
+"id": "d122",
+"n": "Digoxin-Antikörper",
+"alt": "Digitalis-Antidot (Fab)",
+"c": "antidote",
+"amp": "Durchstechflasche 40 mg Pulver (bindet 0,5 mg Digoxin)",
+"use": "Digoxinintoxikation mit Arrhythmie, K⁺ > 5 mEq/L bei akuter Überdosis oder Kreislaufstillstand",
+"dose": [
+"Spiegel bekannt: Flaschen = Spiegel (ng/ml) x Gewicht (kg) / 100",
+"Akut, Menge unbekannt: 10 Flaschen i.v., bei Bedarf wiederholen",
+"Chronisch, Spiegel unbekannt: 3-6 Flaschen i.v."
+],
+"dil": "Jede Flasche in 4 ml Aqua lösen (10 mg/ml), dann in 100 ml NaCl 0,9 %",
+"rate": "Über 30 min; bei Kreislaufstillstand als Bolus",
+"max": "20 Flaschen",
+"warn": "Digoxinspiegel danach nicht mehr verwertbar. K⁺ fällt schnell. Herzinsuffizienz oder tachykardes VHF können zurückkehren."
+},
+{
+"id": "d123",
+"n": "Pralidoxim",
+"alt": "2-PAM",
+"c": "antidote",
+"amp": "Durchstechflasche 1 g Pulver (Stärke je nach Land unterschiedlich)",
+"use": "Organophosphatvergiftung mit Muskelschwäche, immer mit Atropin",
+"dose": [
+"Aufsättigung: 30 mg/kg i.v.",
+"Dann 8 mg/kg/h i.v."
+],
+"dil": "Aufsättigung in 100 ml NaCl 0,9 %. Infusion: 5 g in NaCl 0,9 %, Endvolumen 250 ml (20 mg/ml)",
+"rate": "Aufsättigung über 20-30 min; dann 8 mg/kg/h",
+"max": "2 g Aufsättigung; Infusion 650 mg/h",
+"warn": "Zuerst Atropin. Schnelle Injektion → Kreislaufstillstand, Laryngospasmus. Dosis bei Niereninsuffizienz reduzieren. Evidenz unsicher: mit der Giftnotrufzentrale besprechen."
+},
+{
+"id": "d124",
+"n": "Hydroxocobalamin",
+"alt": "",
+"c": "antidote",
+"amp": "Durchstechflasche 5 g Pulver",
+"use": "Zyanidvergiftung, Rauchgasinhalation mit Koma, Schock oder hohem Laktat",
+"dose": [
+"5 g i.v.; 5 g wiederholen, wenn schwer oder im Kreislaufstillstand"
+],
+"dil": "5 g in 200 ml NaCl 0,9 % lösen (25 mg/ml)",
+"rate": "Über 15 min; bei Kreislaufstillstand als Bolus",
+"max": "10 g",
+"warn": "Haut und Urin tagelang rot; stört Laborwerte und SpO2. Eigener Zugang. Die Vitamin-B12-Ampulle mit 1 mg ist hier nutzlos."
+},
+{
+"id": "d125",
+"n": "Fomepizol",
+"alt": "",
+"c": "antidote",
+"amp": "Durchstechflasche 1,5 g/1,5 ml (1 g/ml) oder Ampulle 100 mg/20 ml (5 mg/ml)",
+"use": "Methanol- oder Ethylenglykolvergiftung",
+"dose": [
+"Aufsättigung: 15 mg/kg i.v.",
+"Dann 10 mg/kg alle 12 h, 4 Dosen, dann 15 mg/kg alle 12 h",
+"Unter Hämodialyse: alle 4 h"
+],
+"dil": "Dosis in mindestens 100 ml NaCl 0,9 % oder Glukose 5 %",
+"rate": "Über 30 min",
+"max": "",
+"warn": "Entfernt die bereits gebildeten toxischen Säuren nicht: Nephrologie anrufen. Falls nicht verfügbar: Ethanol nach Hausstandard."
+},
+{
+"id": "d126",
+"n": "Aktivkohle",
+"alt": "",
+"c": "antidote",
+"amp": "50 g Pulver oder Suspension",
+"use": "Kürzliche Vergiftung mit einer adsorbierbaren Substanz",
+"dose": [
+"50 g p.o. (1 g/kg), möglichst in der ersten Stunde"
+],
+"dil": "50 g in 250-400 ml Wasser. Oral",
+"rate": "",
+"max": "100 g",
+"warn": "Niemals bei Somnolenz ohne gesicherten Atemweg: Aspiration. Nutzlos bei Alkoholen, Lithium, Eisen, Säuren und Laugen."
+},
+{
+"id": "d127",
+"n": "Lipidemulsion 20 %",
+"alt": "Intralipid 20 %",
+"c": "antidote",
+"amp": "Beutel 20 %, 250 ml oder 500 ml",
+"use": "Systemische Lokalanästhetika-Toxizität, Kreislaufstillstand durch lipophile Medikamente",
+"dose": [
+"Bolus: 1,5 ml/kg i.v. (100 ml bei > 70 kg)",
+"Dann 0,25 ml/kg/min; falls instabil, Bolus zweimal wiederholen und Laufrate verdoppeln"
+],
+"dil": "Gebrauchsfertig",
+"rate": "Bolus über 2-3 min; Infusion 0,25 ml/kg/min bis mindestens 10 min nach Stabilisierung",
+"max": "12 ml/kg",
+"warn": "Propofol ist kein Ersatz. Beim Kreislaufstillstand durch Lokalanästhetika Adrenalin ≤ 1 mcg/kg pro Dosis. Pankreatitis, gestörte Laborwerte."
+},
+{
+"id": "d128",
+"n": "Dantrolen",
+"alt": "",
+"c": "antidote",
+"amp": "Durchstechflasche 20 mg Pulver",
+"use": "Maligne Hyperthermie, schweres malignes neuroleptisches Syndrom",
+"dose": [
+"Maligne Hyperthermie: 2,5 mg/kg i.v., alle 5-10 min wiederholen",
+"Malignes neuroleptisches Syndrom: 1-2,5 mg/kg i.v., dann 1 mg/kg alle 6 h"
+],
+"dil": "Je 20 mg in 60 ml Aqua ad injectabilia lösen, niemals in NaCl oder Glukose",
+"rate": "Schneller i.v. Bolus",
+"max": "10 mg/kg (bei maligner Hyperthermie bei Bedarf mehr)",
+"warn": "70 kg brauchen 9 Flaschen für die erste Dosis: Hilfe zum Auflösen holen. Niemals mit Verapamil oder Diltiazem. Muskelschwäche, Phlebitis."
+},
+{
+"id": "d129",
+"n": "Acetylsalicylsäure",
+"alt": "ASS, Aspirin",
+"c": "blood",
+"amp": "Tablette 100 mg; Tablette 300 mg oder 325 mg",
+"use": "Akutes Koronarsyndrom, ischämischer Schlaganfall",
+"dose": [
+"Koronarsyndrom: 150-300 mg gekaut, dann 75-100 mg/Tag",
+"Schlaganfall: 160-300 mg nach Ausschluss einer Blutung"
+],
+"dil": "Oral, gekaut",
+"rate": "",
+"max": "325 mg als erste Dosis",
+"warn": "Nach Lyse beim Schlaganfall 24 h warten und CT wiederholen. Kontraindiziert bei echter Allergie und aktiver Blutung. Zuerst an Dissektion denken."
+},
+{
+"id": "d130",
+"n": "Clopidogrel",
+"alt": "",
+"c": "blood",
+"amp": "Tablette 75 mg; Tablette 300 mg",
+"use": "Akutes Koronarsyndrom, leichter Schlaganfall oder Hochrisiko-TIA",
+"dose": [
+"PCI: 600 mg p.o.",
+"Lyse: 300 mg; ohne Aufsättigung (75 mg) bei > 75 Jahren",
+"Leichter Schlaganfall oder TIA: 300-600 mg, dann 75 mg/Tag mit ASS für 21 Tage"
+],
+"dil": "Oral",
+"rate": "",
+"max": "600 mg Aufsättigung",
+"warn": "Nicht mit Omeprazol und Esomeprazol. Blutung. Verzögert eine OP um 5 Tage."
+},
+{
+"id": "d131",
+"n": "Ticagrelor",
+"alt": "",
+"c": "blood",
+"amp": "Tablette 90 mg",
+"use": "Akutes Koronarsyndrom",
+"dose": [
+"180 mg p.o. zur Aufsättigung, dann 90 mg alle 12 h"
+],
+"dil": "Oral; darf gemörsert werden",
+"rate": "",
+"max": "180 mg Aufsättigung",
+"warn": "Kontraindiziert nach intrakranieller Blutung. Dyspnoe und Bradykardie. Nicht mit Lyse in den ersten 24 h."
+},
+{
+"id": "d132",
+"n": "Unfraktioniertes Heparin",
+"alt": "Heparin-Natrium",
+"c": "blood",
+"amp": "Durchstechflasche 25.000 I.E./5 ml (5000 I.E./ml)",
+"use": "Lungenembolie, akutes Koronarsyndrom, Extremitätenischämie, schwere Niereninsuffizienz",
+"dose": [
+"Embolie: 80 I.E./kg i.v., dann 18 I.E./kg/h",
+"Koronarsyndrom: 60 I.E./kg i.v. (max. 4000), dann 12 I.E./kg/h (max. 1000 I.E./h)"
+],
+"dil": "Bolus: unverdünnt. Infusion: 25.000 I.E. in NaCl 0,9 %, Endvolumen 250 ml (100 I.E./ml)",
+"rate": "10-25 I.E./kg/h",
+"max": "Koronarsyndrom: Bolus 4000 I.E., 1000 I.E./h",
+"warn": "Mehrere Flaschenstärken: zweimal lesen. aPTT oder Anti-Xa nach 6 h. Thrombozyten wegen HIT kontrollieren. Antidot: Protamin."
+},
+{
+"id": "d133",
+"n": "Enoxaparin",
+"alt": "",
+"c": "blood",
+"amp": "Fertigspritze 40 mg/0,4 ml, 60 mg/0,6 ml und 80 mg/0,8 ml (100 mg/ml)",
+"use": "Venöse Thromboembolie, akutes Koronarsyndrom, Prophylaxe",
+"dose": [
+"Therapie: 1 mg/kg s.c. alle 12 h",
+"KrCl < 30 ml/min: 1 mg/kg alle 24 h",
+"STEMI mit Lyse: zuerst 30 mg i.v.; bei ≥ 75 Jahren kein Bolus und 0,75 mg/kg alle 12 h",
+"Prophylaxe: 40 mg s.c. täglich; 20-30 mg bei KrCl < 30 ml/min"
+],
+"dil": "Unverdünnt, s.c.",
+"rate": "",
+"max": "STEMI: die ersten zwei Dosen je 100 mg (75 mg bei ≥ 75 Jahren)",
+"warn": "Nicht zwischen Enoxaparin und Heparin hin und her wechseln. Spinales Hämatom bei LP: nach therapeutischer Dosis 24 h warten."
+},
+{
+"id": "d134",
+"n": "Apixaban",
+"alt": "",
+"c": "blood",
+"amp": "Tablette 5 mg; Tablette 2,5 mg",
+"use": "Venöse Thromboembolie, Vorhofflimmern",
+"dose": [
+"Embolie oder TVT: 10 mg p.o. alle 12 h für 7 Tage, dann 5 mg alle 12 h",
+"Vorhofflimmern: 5 mg alle 12 h; 2,5 mg bei Kriterien zur Dosisreduktion"
+],
+"dil": "Oral",
+"rate": "",
+"max": "20 mg/Tag",
+"warn": "Nicht bei mechanischen Klappen, Antiphospholipid-Syndrom oder Schwangerschaft. Carbamazepin, Phenytoin, Azole prüfen."
+},
+{
+"id": "d135",
+"n": "Rivaroxaban",
+"alt": "",
+"c": "blood",
+"amp": "Tablette 15 mg; Tablette 20 mg",
+"use": "Venöse Thromboembolie, Vorhofflimmern",
+"dose": [
+"Embolie oder TVT: 15 mg p.o. alle 12 h für 21 Tage, dann 20 mg täglich",
+"Vorhofflimmern: 20 mg täglich; 15 mg bei KrCl 15-49 ml/min"
+],
+"dil": "Oral, zum Essen",
+"rate": "",
+"max": "30 mg/Tag",
+"warn": "Ohne Nahrung sinkt die Resorption. Nicht bei mechanischen Klappen, Antiphospholipid-Syndrom oder Schwangerschaft."
+},
+{
+"id": "d136",
+"n": "Alteplase",
+"alt": "rt-PA",
+"c": "blood",
+"amp": "Durchstechflasche 50 mg Pulver mit 50 ml Lösungsmittel",
+"use": "Ischämischer Schlaganfall, Hochrisiko-Lungenembolie, STEMI ohne PCI",
+"dose": [
+"Schlaganfall: 0,9 mg/kg i.v., 10 % als Bolus, Rest über 60 min",
+"Embolie mit Schock: 100 mg i.v. über 2 h; bei Kreislaufstillstand 50 mg als Bolus",
+"STEMI: 15 mg als Bolus, 0,75 mg/kg über 30 min (max. 50 mg), 0,5 mg/kg über 60 min (max. 35 mg)"
+],
+"dil": "50 mg in 50 ml des beiliegenden Wassers lösen (1 mg/ml)",
+"rate": "Schlaganfall: Bolus über 1 min, Rest über 60 min",
+"max": "Schlaganfall 90 mg; Embolie 100 mg (1,5 mg/kg bei < 65 kg); STEMI 100 mg",
+"warn": "Schlaganfalldosis ist nicht Embolie-Dosis. Vorher RR < 185/110 mmHg. Beim Schlaganfall 24 h keine Antikoagulation oder Thrombozytenhemmung."
+},
+{
+"id": "d137",
+"n": "Tenecteplase",
+"alt": "TNK",
+"c": "blood",
+"amp": "Durchstechflasche 40 mg oder 50 mg Pulver (5 mg/ml); Flasche 25 mg für Schlaganfall",
+"use": "STEMI ohne PCI innerhalb von 120 min, ischämischer Schlaganfall",
+"dose": [
+"STEMI nach Gewicht: < 60 kg 30 mg, 60-69 kg 35 mg, 70-79 kg 40 mg, 80-89 kg 45 mg, ≥ 90 kg 50 mg",
+"STEMI bei Patienten > 75 Jahre: halbe Dosis",
+"Schlaganfall: 0,25 mg/kg i.v."
+],
+"dil": "Mit dem beiliegenden Wasser auf 5 mg/ml lösen",
+"rate": "Einmaliger i.v. Bolus über 5-10 s",
+"max": "STEMI 50 mg; Schlaganfall 25 mg",
+"warn": "Niemals die STEMI-Dosis beim Schlaganfall. Fällt in Glukose aus: mit NaCl 0,9 % spülen. Falls nicht verfügbar: Alteplase."
+},
+{
+"id": "d138",
+"n": "Tranexamsäure",
+"alt": "",
+"c": "blood",
+"amp": "Ampulle 500 mg/5 ml (100 mg/ml)",
+"use": "Traumatische Blutung < 3 h, postpartale Blutung < 3 h, starke uterine Blutung",
+"dose": [
+"Trauma: 1 g i.v. über 10 min, dann 1 g über 8 h",
+"Postpartal: 1 g i.v. über 10 min, bei anhaltender Blutung nach 30 min wiederholen",
+"Starke Regelblutung: 1 g p.o. alle 8 h, bis zu 5 Tage"
+],
+"dil": "1 g in 100 ml NaCl 0,9 %; das zweite Gramm in 500 ml",
+"rate": "1 g über 10 min",
+"max": "2 g bei Trauma",
+"warn": "Nach 3 h kann sie die Letalität erhöhen. Schneller Bolus → Hypotonie; hohe Dosen → Krampfanfälle. Kein Nutzen bei GI-Blutung."
+},
+{
+"id": "d139",
+"n": "Vitamin K",
+"alt": "Phytomenadion, Konakion",
+"c": "blood",
+"amp": "Ampulle 10 mg/1 ml",
+"use": "Schwere Blutung unter Warfarin, sehr hohe INR",
+"dose": [
+"Schwere Blutung: 10 mg i.v. mit Prothrombinkomplex",
+"INR > 10 ohne Blutung: 2,5-5 mg p.o."
+],
+"dil": "10 mg in 50-100 ml NaCl 0,9 % oder Glukose 5 %",
+"rate": "Über 20-30 min, nicht schneller als 1 mg/min",
+"max": "10 mg pro Dosis",
+"warn": "Wirkt erst nach 6-12 h: allein stoppt es keine Blutung. Anaphylaktoide Reaktion bei schneller Gabe. Nicht i.m."
+},
+{
+"id": "d140",
+"n": "Protamin",
+"alt": "Protaminsulfat",
+"c": "blood",
+"amp": "Ampulle 50 mg/5 ml (10 mg/ml)",
+"use": "Antagonisierung von Heparin",
+"dose": [
+"Heparin: 1 mg i.v. pro 100 I.E., die in den letzten 2-3 h gegeben wurden",
+"Enoxaparin < 8 h: 1 mg pro 1 mg; 8-12 h: 0,5 mg pro 1 mg"
+],
+"dil": "Unverdünnt oder in 50 ml NaCl 0,9 %",
+"rate": "Über 10 min, nicht schneller als 5 mg/min",
+"max": "50 mg pro Dosis",
+"warn": "Hypotonie, Bradykardie, Anaphylaxie (Fischallergie, frühere Exposition). Hebt Enoxaparin nur teilweise auf. Überdosis wirkt antikoagulatorisch."
+},
+{
+"id": "d141",
+"n": "Prothrombinkomplex-Konzentrat",
+"alt": "PPSB, 4F-PCC",
+"c": "blood",
+"amp": "Durchstechflasche 500 I.E. und 1000 I.E. Pulver",
+"use": "Schwere Blutung unter Warfarin oder Faktor-Xa-Hemmern",
+"dose": [
+"Warfarin, INR 2-3,9: 25 I.E./kg i.v.",
+"INR 4-6: 35 I.E./kg; INR > 6: 50 I.E./kg",
+"Faktor-Xa-Hemmer: 2000 I.E. oder 25-50 I.E./kg"
+],
+"dil": "Mit dem beiliegenden Lösungsmittel lösen, 25 I.E./ml",
+"rate": "Bis 8 ml/min (etwa 200 I.E./min)",
+"max": "2500, 3500 bzw. 5000 I.E.",
+"warn": "Unter Warfarin immer mit Vitamin K. Thrombose. Manche Präparate enthalten Heparin. Falls nicht verfügbar: FFP 15 ml/kg."
+},
+{
+"id": "d142",
+"n": "Idarucizumab",
+"alt": "",
+"c": "blood",
+"amp": "Durchstechflasche 2,5 g/50 ml",
+"use": "Antagonisierung von Dabigatran bei schwerer Blutung oder dringlicher OP",
+"dose": [
+"5 g i.v. (zwei Flaschen zu 2,5 g)"
+],
+"dil": "Unverdünnt",
+"rate": "Jede Flasche über 5-10 min, eine nach der anderen",
+"max": "5 g",
+"warn": "Nur bei Dabigatran, nicht bei Apixaban oder Rivaroxaban. Falls nicht verfügbar: Prothrombinkomplex 50 I.E./kg und Dialyse erwägen."
+},
+{
+"id": "d143",
+"n": "Fibrinogenkonzentrat",
+"alt": "",
+"c": "blood",
+"amp": "Durchstechflasche 1 g Pulver",
+"use": "Schwere Blutung mit Fibrinogen < 1,5 g/L (< 2 g/L in der Geburtshilfe)",
+"dose": [
+"3-4 g i.v., nach Spiegel wiederholen"
+],
+"dil": "1 g in 50 ml Aqua ad injectabilia lösen, nicht schütteln",
+"rate": "Nicht schneller als 5 ml/min; schneller nur bei massiver Blutung",
+"max": "",
+"warn": "Thrombose. Falls nicht verfügbar: Kryopräzipitat 10 Einheiten (zwei Pools). Bei postpartaler Blutung Fibrinogen früh anfordern."
+},
+{
+"id": "d144",
+"n": "Oxytocin",
+"alt": "",
+"c": "ob",
+"amp": "Ampulle 10 I.E./1 ml (auch 5 I.E./ml)",
+"use": "Prophylaxe und Therapie der postpartalen Blutung",
+"dose": [
+"Prophylaxe: 10 I.E. i.m. nach der Geburt des Kindes",
+"Blutung: 5 I.E. langsam i.v., einmalige Wiederholung möglich, dann 10 I.E./h über 4 h"
+],
+"dil": "Bolus: unverdünnt oder in 10 ml NaCl 0,9 %. Infusion: 40 I.E. in NaCl 0,9 %, Endvolumen 500 ml (0,08 I.E./ml)",
+"rate": "5 I.E. über 1-2 min oder länger; Infusion 10 I.E./h",
+"max": "40 I.E. in der Infusion",
+"warn": "Schneller i.v. Bolus → Hypotonie und Kreislaufstillstand. Große Volumina → Hyponatriämie. Gekühlt lagern."
+},
+{
+"id": "d145",
+"n": "Misoprostol",
+"alt": "",
+"c": "ob",
+"amp": "Tablette 200 mcg",
+"use": "Postpartale Blutung, wenn Oxytocin versagt oder fehlt, Frühabort",
+"dose": [
+"Blutung: 800 mcg sublingual als Einzeldosis",
+"Inkompletter Abort < 13 Wochen: 600 mcg p.o. oder 400 mcg sublingual"
+],
+"dil": "Sublingual, oral oder vaginal",
+"rate": "",
+"max": "800 mcg pro Dosis",
+"warn": "Fieber und Schüttelfrost sind zu erwarten. Kontraindiziert bei intakter, gewünschter Schwangerschaft. Uterusruptur bei Narbenuterus in der Spätschwangerschaft."
+},
+{
+"id": "d146",
+"n": "Methylergometrin",
+"alt": "Methergin",
+"c": "ob",
+"amp": "Ampulle 0,2 mg/1 ml",
+"use": "Postpartale Blutung bei Uterusatonie",
+"dose": [
+"0,2 mg i.m., alle 2-4 h wiederholen"
+],
+"dil": "Unverdünnt, i.m.",
+"rate": "",
+"max": "5 Dosen (1 mg)",
+"warn": "Kontraindiziert bei Hypertonie, Präeklampsie und KHK. i.v. Gabe vermeiden. Falls nur Ergometrin verfügbar: 0,2-0,5 mg i.m."
+},
+{
+"id": "d147",
+"n": "Carboprost",
+"alt": "",
+"c": "ob",
+"amp": "Ampulle 0,25 mg/1 ml",
+"use": "Oxytocinrefraktäre postpartale Blutung",
+"dose": [
+"0,25 mg tief i.m., alle 15-90 min wiederholen"
+],
+"dil": "Unverdünnt, i.m.",
+"rate": "",
+"max": "2 mg (8 Dosen)",
+"warn": "Kontraindiziert bei Asthma. Niemals i.v. Diarrhö, Erbrechen, Fieber. Gekühlt lagern."
+},
+{
+"id": "d148",
+"n": "Magnesiumsulfat",
+"alt": "",
+"c": "ob",
+"amp": "Ampulle 50 % 10 ml (5 g); Stärke je nach Land unterschiedlich",
+"use": "Eklampsie, schwere Präeklampsie, Torsade de pointes, schweres Asthma",
+"dose": [
+"Eklampsie: 4 g i.v., dann 1 g/h über 24 h; bei erneutem Krampfanfall weitere 2 g i.v.",
+"Torsade: 2 g i.v.",
+"Asthma: 2 g i.v. als Einzeldosis"
+],
+"dil": "Aufsättigung: 4 g (8 ml mit 50 %) in 100 ml NaCl 0,9 %. Infusion: 20 g (40 ml mit 50 %) + 460 ml NaCl 0,9 %, Endvolumen 500 ml (40 mg/ml)",
+"rate": "Aufsättigung bei Eklampsie über 5-15 min; Torsade über 10 min, pulslos als Bolus; Asthma über 20 min; Infusion 1-2 g/h",
+"max": "2 g/h",
+"warn": "Verlust der Reflexe → Stopp. Antidot: Kalziumglukonat 10 % 10 ml i.v. Bei Niereninsuffizienz Infusion halbieren oder stoppen. 50 % niemals unverdünnt i.v."
+},
+{
+"id": "d149",
+"n": "Nifedipin",
+"alt": "",
+"c": "ob",
+"amp": "Kapsel 10 mg, unretardiert; Tablette 20 mg",
+"use": "Schwere Hypertonie in der Schwangerschaft, vorzeitige Wehen",
+"dose": [
+"Hypertonie: 10 mg p.o., dann 20 mg alle 20 min, 2 weitere Dosen",
+"Vorzeitige Wehen: 20 mg p.o., dann 10-20 mg alle 6-8 h"
+],
+"dil": "Oral, geschluckt",
+"rate": "",
+"max": "50 mg in der ersten Stunde bei Hypertonie",
+"warn": "Niemals sublingual oder zerbissen: plötzliche Hypotonie. Nicht bei hypertensiver Entgleisung außerhalb der Schwangerschaft. Nicht bei Herzerkrankung."
+},
+{
+"id": "d150",
+"n": "Betamethason",
+"alt": "",
+"c": "ob",
+"amp": "Suspension 6 mg/ml oder Ampulle 4 mg/ml: Etikett lesen",
+"use": "Fetale Lungenreifung bei drohender Frühgeburt",
+"dose": [
+"12 mg i.m., 2 Dosen im Abstand von 24 h, von 24 bis 34 Wochen"
+],
+"dil": "Unverdünnt, i.m.",
+"rate": "",
+"max": "24 mg pro Zyklus",
+"warn": "Verlegung nicht wegen der zweiten Dosis verzögern. Erhöht den mütterlichen BZ über Tage. Falls nicht verfügbar: Dexamethason 6 mg i.m. alle 12 h, 4 Dosen."
+}
+]

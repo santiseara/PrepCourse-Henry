@@ -1,0 +1,2529 @@
+[
+{
+"id": "047",
+"sp": "electro",
+"t": "Hyperkaliëmie",
+"s": "Kalium ≥ 6 mEq/L of ECG-afwijkingen",
+"sev": "high",
+"k": [
+[
+"≥ 6 mEq/L",
+"serumkalium"
+],
+[
+"Spitse T-toppen",
+"eerste ECG-teken"
+],
+[
+"Breed QRS",
+"al spoed"
+]
+],
+"ask": [
+"Nu 12-afleidingen-ECG, vóór het lab",
+"Elektrolyten en bloedgas",
+"Ureum, creatinine, glucose",
+"Digoxine?"
+],
+"pearl": "Calcium verlaagt het kalium niet: het beschermt het hart 30-60 min.",
+"steps": [
+{
+"h": "ECG-afwijkingen: bescherm het hart",
+"d": [
+"Calciumgluconaat 10% · 10-30 ml i.v."
+],
+"n": "10 ml in 5-10 min, herhalen als de ECG-afwijkingen aanhouden, of 30 ml in 10 min (UKKA). Bij digoxine: in 20-30 min."
+},
+{
+"h": "Verschuif K⁺ naar de cellen",
+"d": [
+"Kortwerkende insuline · 10 IE i.v.",
+"Glucose · 25 g i.v. (50 ml van 50% of 250 ml van 10%)",
+"Salbutamol verneveld · 10-20 mg"
+],
+"n": "Insuline met glucose in 15-30 min. Salbutamol 10 mg bij coronairlijden."
+},
+{
+"h": "Startglucose < 126 mg/dL (7 mmol/L)?",
+"d": [
+"Glucose 10% · 50 ml/h i.v. gedurende 5 uur"
+],
+"n": "Na insuline-glucose."
+},
+{
+"h": "Metabole acidose met pH < 7,2?",
+"d": [
+"Natriumbicarbonaat · 50 mEq i.v."
+],
+"n": "50 ml van 8,4% in 5-10 min. Niet routinematig."
+},
+{
+"h": "Verwijder K⁺",
+"d": [
+"Furosemide · 40-80 mg langzaam i.v.",
+"Natriumzirkoniumcyclosilicaat · 10 g oraal elke 8 uur"
+],
+"n": "Furosemide alleen bij behouden urineproductie. Kaliumbinder: tot 72 uur."
+}
+],
+"warn": [
+"Calcium en bicarbonaat via dezelfde lijn: slaan neer",
+"Insuline zonder glucosecontrole elk uur: late hypoglykemie, erger bij nierfalen",
+"Vertrouwen op een normaal ECG"
+],
+"call": [
+"ECG normaliseert niet, anurie, K⁺ ≥ 6,5 ondanks behandeling of dialysepatiënt → IC en nefroloog"
+],
+"out": [
+"ECG herhaald",
+"K⁺ na 1, 2, 4 en 6 uur",
+"Glucose elk uur gedurende 6 uur",
+"ACE-remmer, spironolacton, K⁺-supplementen gestopt"
+],
+"kw": [
+"hoog kalium",
+"zwakte",
+"spitse T",
+"dialyse",
+"nierfalen"
+],
+"ref": "UKKA 2023, ERC 2021",
+"ecg": [
+[
+"Spitse T",
+"peakedT"
+],
+[
+"Breed QRS",
+"wideQRS"
+]
+]
+},
+{
+"id": "048",
+"sp": "electro",
+"t": "Hypokaliëmie",
+"s": "K⁺ < 3,5 mEq/L; ernstig bij < 2,5 of ECG-afwijkingen",
+"sev": "high",
+"k": [
+[
+"< 2,5 mEq/L",
+"ernstig"
+],
+[
+"U-golven, lang QT",
+"ECG-tekenen"
+],
+[
+"Laag Mg²⁺",
+"gaat er meestal mee samen"
+]
+],
+"ask": [
+"12-afleidingen-ECG",
+"Elektrolyten met magnesium",
+"Creatinine en bloedgas",
+"Diuretica, braken, diarree, insuline, bèta-agonisten?"
+],
+"pearl": "Stijgt het kalium niet, dan is het magnesium laag: vul beide aan.",
+"steps": [
+{
+"h": "Licht, geen ECG-afwijkingen (3,0-3,4)",
+"d": [
+"Kaliumchloride · 20-40 mEq oraal, 2-3 maal daags"
+],
+"n": "Met voedsel."
+},
+{
+"h": "< 3,0, ECG-afwijkingen of kan niet slikken",
+"d": [
+"Kaliumchloride · 40 mEq in 1 L NaCl 0,9% i.v."
+],
+"n": "Met 250 ml/h = 10 mEq/h. Veilig via perifere lijn."
+},
+{
+"h": "< 2,5 met aritmie of verlamming",
+"d": [
+"Kaliumchloride · tot 20 mEq/h i.v."
+],
+"n": "Via infuuspomp, liefst centrale lijn, continu ECG."
+},
+{
+"h": "Laag magnesium, lang QT of refractair",
+"d": [
+"Magnesiumsulfaat · 2 g i.v."
+],
+"n": "In 100 ml NaCl 0,9% in 30-60 min. Torsade: in 10 min."
+},
+{
+"h": "Circulatiestilstand of dreigende stilstand",
+"d": [
+"Kaliumchloride · 20 mEq i.v. in 10 min",
+"Dan 10 mEq i.v. in 5-10 min"
+],
+"n": "Verdund, centrale lijn, reanimatieteam aanwezig."
+}
+],
+"warn": [
+"Onverdund kalium inspuiten: dodelijk",
+"Verdunnen in glucose: de insulineafgifte verlaagt K⁺ verder",
+"Volle doses bij nierfalen: halveren en vroeg controleren"
+],
+"call": [
+"K⁺ < 2,5, aritmie, ademhalingszwakte of > 10 mEq/h nodig → bewaakt bed of IC"
+],
+"out": [
+"K⁺ elke 2-4 uur tijdens i.v. suppletie",
+"ECG herhaald",
+"Mg²⁺ gecorrigeerd",
+"Oorzaak gevonden en middel gestopt"
+],
+"kw": [
+"laag kalium",
+"zwakte",
+"krampen",
+"U-golf",
+"diuretica",
+"verlamming"
+],
+"ref": "ERC 2021, AHA 2020",
+"ecg": [
+[
+"Risico op torsade",
+"torsades"
+]
+]
+},
+{
+"id": "049",
+"sp": "electro",
+"t": "Ernstige symptomatische hyponatriëmie",
+"s": "Laag natrium met insult, coma, braken of ademnood",
+"sev": "max",
+"k": [
+[
+"Insult of coma",
+"behandel vóór de oorzaak"
+],
+[
+"+5 mEq/L",
+"stijging die het oedeem keert"
+],
+[
+"≤ 10 mEq/L",
+"maximum in de eerste 24 uur"
+]
+],
+"ask": [
+"Natrium, kalium, glucose",
+"Serumosmolaliteit, urineosmolaliteit en urinenatrium",
+"Creatinine, bloedgas",
+"CT hersenen bij focale verschijnselen, trauma of geen verbetering"
+],
+"pearl": "De symptomen, niet het getal, bepalen of je hypertoon zout geeft.",
+"steps": [
+{
+"h": "Luchtweg veilig, zuurstof, monitor",
+"d": []
+},
+{
+"h": "Nu hypertoon zout",
+"d": [
+"NaCl 3% · 150 ml i.v. in 20 min"
+],
+"n": "Perifere lijn mag. Geen zak 3%: haal 55 ml uit 500 ml NaCl 0,9% en voeg 55 ml NaCl 20% toe."
+},
+{
+"h": "Na⁺ op 20 min; nog symptomen?",
+"d": [
+"NaCl 3% · 150 ml herhalen in 20 min"
+],
+"n": "Tot de symptomen verdwijnen of Na⁺ 5 mEq/L stijgt; meestal maximaal 3 bolussen."
+},
+{
+"h": "Verbeterd: stop hypertoon zout",
+"d": [
+"NaCl 0,9% · minimaal volume om de lijn open te houden"
+],
+"n": "Start dan behandeling gericht op de oorzaak."
+},
+{
+"h": "Stijgt te snel (> 10 in 24 uur)",
+"d": [
+"Glucose 5% · 10 ml/kg i.v. in 1 uur",
+"Desmopressine · 2 mcg i.v."
+],
+"n": "In overleg met specialist. Desmopressine hooguit elke 8 uur."
+}
+],
+"warn": [
+"Corrigeren tot normaal: osmotische demyelinisatie, irreversibel",
+"Alcoholisme, ondervoeding, leverziekte, laag K⁺ of Na⁺ ≤ 105: limiet 8 mEq/L in 24 uur",
+"NaCl 0,9% bij SIADH: natrium kan verder dalen",
+"Ook kaliumsuppletie verhoogt het natrium"
+],
+"call": [
+"Allen → IC",
+"Coma houdt aan na +5 mEq/L → CT hersenen, andere oorzaak"
+],
+"out": [
+"Na⁺ na 1, 6, 12 en 24 uur",
+"Urineproductie elk uur: > 100 ml/h waarschuwt voor overcorrectie",
+"24-uurslimiet in de status genoteerd"
+],
+"kw": [
+"laag natrium",
+"insult",
+"verwardheid",
+"marathon",
+"ecstasy",
+"SIADH"
+],
+"ref": "ESE/ESICM/ERA-EDTA 2014"
+},
+{
+"id": "050",
+"sp": "electro",
+"t": "Hyponatriëmie zonder ernstige symptomen",
+"s": "Na⁺ < 135 mEq/L zonder insult, coma of braken",
+"sev": "mod",
+"k": [
+[
+"< 135 mEq/L",
+"definitie"
+],
+[
+"Volumestatus",
+"bepaalt de behandeling"
+],
+[
+"≤ 10 mEq/L",
+"maximum in de eerste 24 uur"
+]
+],
+"ask": [
+"Glucose: tel 2,4 mEq/L op per 100 mg/dL (5,5 mmol/L) boven normaal",
+"Serumosmolaliteit",
+"Urineosmolaliteit en urinenatrium",
+"Kalium, creatinine, TSH, ochtendcortisol",
+"Thiazide, SSRI, carbamazepine?"
+],
+"pearl": "Urine-Na⁺ ≤ 30 mEq/L wijst op laag effectief volume; > 30 bij euvolemie en zonder diureticum op SIADH.",
+"steps": [
+{
+"h": "Stop het veroorzakende middel en hypotone vloeistoffen",
+"d": []
+},
+{
+"h": "Gedehydreerde patiënt",
+"d": [
+"NaCl 0,9% · 0,5-1 ml/kg/h i.v."
+],
+"n": "Hypotensie: bolussen van 500 ml gaan voor."
+},
+{
+"h": "Euvolemisch (SIADH)",
+"d": [
+"Vochtbeperking · < 1 L/dag",
+"Ureum · 0,25-0,5 g/kg/dag oraal"
+],
+"n": "Ureum is tweede lijn, indien beschikbaar."
+},
+{
+"h": "Oedeem: hartfalen, cirrose",
+"d": [
+"Vochtbeperking · < 1 L/dag",
+"Furosemide · 40 mg i.v."
+],
+"n": "Furosemide bij overvulling."
+},
+{
+"h": "Verdenking bijnierinsufficiëntie",
+"d": [
+"Hydrocortison · 100 mg i.v."
+],
+"n": "Eerst cortisol afnemen als dat geen uitstel geeft."
+},
+{
+"h": "Nieuwe verwardheid of uitgesproken misselijkheid",
+"d": [
+"NaCl 3% · 150 ml i.v. in 20 min, eenmalig"
+],
+"n": "Dan Na⁺ herhalen."
+}
+],
+"warn": [
+"Zout bij een gedehydreerde patiënt: zodra het volume hersteld is, geeft waterdiurese overcorrectie",
+"Limiet is 8 mEq/L per 24 uur bij alcoholisme, ondervoeding, leverziekte of laag K⁺",
+"Het thiazide bij ontslag herstarten",
+"SIADH noemen zonder cortisol en schildklier te controleren"
+],
+"call": [
+"Na⁺ < 125, nieuwe symptomen of onduidelijke oorzaak → opnemen",
+"Insult, coma, braken → ernstig protocol en IC"
+],
+"out": [
+"Na⁺ elke 6 uur op dag 1 indien behandeld",
+"Urineproductie",
+"Veroorzakend middel gestopt",
+"Datum voor herhaling Na⁺ afgesproken bij ontslag"
+],
+"kw": [
+"laag natrium",
+"SIADH",
+"thiazide",
+"vallen bij ouderen",
+"verwardheid"
+],
+"ref": "ESE/ESICM/ERA-EDTA 2014"
+},
+{
+"id": "051",
+"sp": "electro",
+"t": "Hypernatriëmie",
+"s": "Na⁺ > 145 mEq/L; ernstig bij > 160 of veranderd bewustzijn",
+"sev": "high",
+"k": [
+[
+"> 145 mEq/L",
+"definitie"
+],
+[
+"Watertekort",
+"bijna altijd de oorzaak"
+],
+[
+"≤ 10 mEq/L",
+"daling per 24 uur indien chronisch"
+]
+],
+"ask": [
+"Natrium, kalium, glucose, calcium",
+"Creatinine en ureum",
+"Urineosmolaliteit en urineproductie",
+"Begin: korter of langer dan 48 uur?"
+],
+"pearl": "Watertekort in liters = 0,6 × kg × (Na⁺/140 − 1). Gebruik 0,5 bij vrouwen en oudere mannen.",
+"steps": [
+{
+"h": "Eerst de shock",
+"d": [
+"NaCl 0,9% of gebalanceerd kristalloïd · 500 ml i.v. in 15 min"
+],
+"n": "Herhalen tot de perfusie hersteld is."
+},
+{
+"h": "Bereken het watertekort",
+"d": [],
+"n": "Man van 70 kg, Na⁺ 160: 0,6 × 70 × 0,14 = 6 L."
+},
+{
+"h": "Vul water aan, liefst enteraal",
+"d": [
+"Water oraal of via sonde · 200-300 ml elke 4 uur",
+"Glucose 5% · 100-150 ml/h i.v."
+],
+"n": "Streef naar Na⁺-daling van 0,4 mEq/L/h. Tel lopende verliezen erbij en stel bij op elk Na⁺."
+},
+{
+"h": "Acuut (< 48 uur, zoutbelasting)",
+"d": [
+"Glucose 5% i.v. · sneller"
+],
+"n": "Tot 1-2 mEq/L/h, op de IC."
+},
+{
+"h": "Polyurie met verdunde urine: diabetes insipidus",
+"d": [
+"Desmopressine · 1-2 mcg i.v. of s.c. elke 12 uur"
+],
+"n": "Vul urineverlies aan met water. Controleer Na⁺ nauwgezet."
+}
+],
+"warn": [
+"Snelle correctie van chronische hypernatriëmie: hersenoedeem en insulten",
+"Snel glucose 5%: hyperglykemie en meer waterverlies",
+"NaCl 0,9% als enige vloeistof nadat de shock voorbij is"
+],
+"call": [
+"Na⁺ > 160, coma, insult of diabetes insipidus → IC"
+],
+"out": [
+"Na⁺ elke 4-6 uur",
+"Glucose elke 4-6 uur",
+"Vochtbalans",
+"Toegang tot water gegarandeerd bij ontslag"
+],
+"kw": [
+"hoog natrium",
+"dehydratie",
+"oudere",
+"dorst",
+"diabetes insipidus",
+"verpleeghuis"
+],
+"ref": "NICE CG174, Adrogué-Madias 2000"
+},
+{
+"id": "052",
+"sp": "electro",
+"t": "Hypocalciëmie",
+"s": "Laag geïoniseerd calcium met tetanie, insult of lang QT",
+"sev": "high",
+"k": [
+[
+"< 7,6 mg/dL",
+"ernstig (1,9 mmol/L)"
+],
+[
+"Lang QT",
+"ECG-teken"
+],
+[
+"Tetanie, stridor",
+"nu behandelen"
+]
+],
+"ask": [
+"12-afleidingen-ECG",
+"Geïoniseerd calcium, of totaal calcium met albumine",
+"Magnesium, fosfaat, kalium",
+"Creatinine, PTH, vitamine D",
+"Recente schildklier- of bijschildklieroperatie?"
+],
+"pearl": "Gecorrigeerd Ca (mg/dL) = totaal + 0,8 × (4 − albumine in g/dL). Geïoniseerd calcium is beter.",
+"steps": [
+{
+"h": "Symptomen, lang QT of ernstig",
+"d": [
+"Calciumgluconaat 10% · 10-20 ml i.v."
+],
+"n": "In 50-100 ml glucose 5% in 10 min met ECG-bewaking. Herhalen tot de symptomen stoppen."
+},
+{
+"h": "Dan continu infuus",
+"d": [
+"Calciumgluconaat 10% · 100 ml in 1 L NaCl 0,9% of glucose 5%"
+],
+"n": "Met 50-100 ml/h, op geleide van calcium."
+},
+{
+"h": "Laag magnesium",
+"d": [
+"Magnesiumsulfaat · 2 g i.v."
+],
+"n": "In 100 ml NaCl 0,9% in 15-30 min. Langzamer en minder bij nierfalen."
+},
+{
+"h": "Licht, geen symptomen",
+"d": [
+"Calciumcarbonaat · 1-2 g elementair calcium/dag oraal, verdeeld",
+"Calcitriol · 0,25-0,5 mcg oraal elke 12 uur"
+],
+"n": "Calcitriol bij hypoparathyreoïdie of nierfalen."
+}
+],
+"warn": [
+"Calcium mengen met bicarbonaat of fosfaat: slaat neer",
+"Snel inspuiten: bradycardie en circulatiestilstand, vooral bij digoxine",
+"Magnesium negeren: het calcium stijgt niet",
+"Calciumchloride via een kleine vene: necrose; bevat 3 maal meer calcium per ml"
+],
+"call": [
+"Insult, laryngospasme, aritmie of continu infuus nodig → bewaakt bed of IC",
+"Na halsoperatie → chirurg en endocrinoloog",
+"Dialysepatiënt → nefroloog vóór een groot infuus"
+],
+"out": [
+"Ca²⁺ na 1 uur, dan elke 4-6 uur",
+"QT genormaliseerd",
+"Mg²⁺ gecorrigeerd",
+"Oraal calcium gestart vóór stoppen van het infuus"
+],
+"kw": [
+"laag calcium",
+"tetanie",
+"krampen",
+"tintelingen",
+"Trousseau",
+"thyreoïdectomie"
+],
+"ref": "Society for Endocrinology 2016"
+},
+{
+"id": "053",
+"sp": "electro",
+"t": "Hypercalciëmie",
+"s": "Calcium ≥ 14 mg/dL of symptomatisch bij elke waarde",
+"sev": "high",
+"k": [
+[
+"≥ 14 mg/dL",
+"ernstig (3,5 mmol/L)"
+],
+[
+"Kort QT",
+"ECG-teken"
+],
+[
+"Kanker of PTH",
+"9 van 10 gevallen"
+]
+],
+"ask": [
+"12-afleidingen-ECG",
+"Calcium met albumine, of geïoniseerd calcium",
+"Creatinine, kalium, magnesium, fosfaat",
+"PTH vóór behandeling",
+"Vitamine D, lithium, thiaziden?"
+],
+"pearl": "Iedereen komt gedehydreerd binnen: vocht is het eerste middel. Een bisfosfonaat werkt pas na 2-4 dagen, start dus vroeg.",
+"steps": [
+{
+"h": "Rehydreren",
+"d": [
+"NaCl 0,9% · 1 L i.v. in 1-2 uur",
+"Dan 200 ml/h"
+],
+"n": "4-6 L in de eerste 24 uur; minder bij hart- of nierfalen."
+},
+{
+"h": "Ernstig of symptomatisch: snelle overbrugging",
+"d": [
+"Calcitonine · 4 IE/kg s.c. of i.m. elke 12 uur"
+],
+"n": "Werkt na 4-6 uur, uitgewerkt na 48 uur."
+},
+{
+"h": "Na rehydratie",
+"d": [
+"Zoledroninezuur · 4 mg i.v."
+],
+"n": "In 100 ml NaCl 0,9% in minstens 15 min. Alternatief: pamidroninezuur 60-90 mg in 500 ml in 4 uur."
+},
+{
+"h": "Klaring < 35 ml/min of refractaire maligniteit",
+"d": [
+"Denosumab · 120 mg s.c."
+],
+"n": "Beslissing specialist. Risico op langdurige hypocalciëmie: controleer vitamine D."
+},
+{
+"h": "Lymfoom, sarcoïdose, vitamine D-overmaat",
+"d": [
+"Prednison · 40 mg oraal per dag"
+],
+"n": "Eerst overleggen bij nog niet gebiopteerd lymfoom."
+}
+],
+"warn": [
+"Routinematig furosemide: verergert dehydratie; alleen bij overvulling",
+"Zoledroninezuur vóór vocht: nierfalen",
+"Digoxine: hypercalciëmie verhoogt de toxiciteit"
+],
+"call": [
+"Ca ≥ 14 mg/dL, coma, aritmie → IC",
+"Ca > 18 mg/dL, anurie of hartfalen → nefroloog voor dialyse"
+],
+"out": [
+"Ca²⁺ en creatinine elke 6-12 uur",
+"Urineproductie > 100 ml/h",
+"K⁺ en Mg²⁺ aangevuld",
+"Onderzoek naar maligniteit en PTH aangevraagd"
+],
+"kw": [
+"hoog calcium",
+"verwardheid",
+"obstipatie",
+"polyurie",
+"kanker",
+"myeloom"
+],
+"ref": "Society for Endocrinology 2016, Endocrine Society 2023"
+},
+{
+"id": "054",
+"sp": "electro",
+"t": "Hypomagnesiëmie",
+"s": "Mg²⁺ < 1,7 mg/dL; ernstig bij < 1,2 of symptomatisch",
+"sev": "high",
+"k": [
+[
+"< 1,2 mg/dL",
+"ernstig (0,5 mmol/L)"
+],
+[
+"Torsade",
+"meest gevreesde risico"
+],
+[
+"Laag K⁺ en Ca²⁺",
+"denk aan magnesium"
+]
+],
+"ask": [
+"12-afleidingen-ECG",
+"Magnesium, kalium, calcium, fosfaat",
+"Creatinine vóór herhalen van doses",
+"Alcohol, PPI, diuretica, diarree, cisplatine?"
+],
+"pearl": "Serummagnesium kan normaal zijn bij lege voorraden: behandel als K⁺ of Ca²⁺ refractair is.",
+"steps": [
+{
+"h": "Torsade",
+"d": [
+"Magnesiumsulfaat · 2 g i.v. in 10 min"
+],
+"n": "4 ml van 50% in 100 ml NaCl 0,9%. Geen pols: defibrilleren en 2 g als bolus geven."
+},
+{
+"h": "Insult of ernstige symptomen",
+"d": [
+"Magnesiumsulfaat · 2 g i.v. in 15 min"
+],
+"n": "Verdund in 100 ml."
+},
+{
+"h": "Dan voorraden aanvullen",
+"d": [
+"Magnesiumsulfaat · 4-6 g i.v. in 24 uur"
+],
+"n": "In 500-1000 ml NaCl 0,9% of glucose 5%. Halveren bij klaring < 30."
+},
+{
+"h": "Licht, geen symptomen",
+"d": [
+"Magnesiumoxide · 400 mg oraal, 1-2 maal daags"
+],
+"n": "Diarree beperkt de dosis."
+},
+{
+"h": "Corrigeer K⁺ en Ca²⁺",
+"d": [],
+"n": "Gelijktijdig; zonder magnesium stijgen ze niet."
+}
+],
+"warn": [
+"Snel inspuiten bij een patiënt met pols: hypotensie en bradycardie",
+"Volle doses bij nierfalen: ademstilstand",
+"Gram, ml en mEq verwarren: 1 g = 8 mEq = 2 ml van 50%",
+"Geen antidotum klaar: calciumgluconaat 10% 10-20 ml i.v. in 5-10 min"
+],
+"call": [
+"Aritmie, insult of Mg²⁺ < 1,2 mg/dL → bewaakt bed",
+"Klaring < 30 → nefroloog"
+],
+"out": [
+"Kniepeesreflexen aanwezig",
+"Ademfrequentie > 12",
+"Mg²⁺ 6-12 uur na de dosis",
+"PPI of diureticum herzien"
+],
+"kw": [
+"laag magnesium",
+"torsade",
+"alcohol",
+"tremor",
+"lang QT",
+"PPI"
+],
+"ref": "AHA 2020, ERC 2021",
+"ecg": [
+[
+"Torsade",
+"torsades"
+]
+]
+},
+{
+"id": "055",
+"sp": "electro",
+"t": "Hypofosfatemie",
+"s": "Fosfaat < 2,5 mg/dL; ernstig bij < 1 mg/dL",
+"sev": "mod",
+"k": [
+[
+"< 1 mg/dL",
+"ernstig (0,32 mmol/L)"
+],
+[
+"Zwakke ademhaling",
+"niet te ontwennen, vermoeidheid"
+],
+[
+"Refeeding, DKA",
+"klassieke situaties"
+]
+],
+"ask": [
+"Fosfaat, calcium, magnesium",
+"Kalium: bepaalt welk zout",
+"Creatinine en CK",
+"Alcohol, ondervoeding, refeeding, insuline?"
+],
+"pearl": "Refeeding: fosfaat daalt in de eerste 72 uur van voeden. Geef thiamine vóór calorieën.",
+"steps": [
+{
+"h": "Risico op refeeding",
+"d": [
+"Thiamine · 200-300 mg i.v. per dag"
+],
+"n": "Eerste dosis vóór glucose of voeding. Start voeding met ≤ 10 kcal/kg/dag."
+},
+{
+"h": "Licht of matig, kan slikken",
+"d": [
+"Oraal fosfaat · 500 mg elementair fosfor, 2-3 maal daags"
+],
+"n": "500 mg = 16 mmol. Kan diarree geven."
+},
+{
+"h": "< 1 mg/dL of symptomatisch",
+"d": [
+"Kalium- of natriumfosfaat · 0,25-0,5 mmol/kg i.v. (maximaal 45 mmol)"
+],
+"n": "In 8-12 uur, ≤ 7 mmol/h. In NaCl 0,9% of glucose 5%, ≤ 30 mmol per 500 ml. Corrigeer eerst laag Ca²⁺. Natriumzout bij K⁺ ≥ 4."
+},
+{
+"h": "Controleren en herhalen",
+"d": [],
+"n": "Fosfaat 2-4 uur na het einde. Over op oraal bij > 2 mg/dL (0,65 mmol/L)."
+}
+],
+"warn": [
+"I.v. inspuiten: fatale hypocalciëmie en aritmie",
+"Zelfde lijn als calcium: slaat neer",
+"Voorschrijven in ml: schrijf voor in mmol; kaliumfosfaat 3 mmol/ml bevat 4,4 mEq K⁺/ml",
+"Nierfalen: halveer de dosis of geef niet i.v."
+],
+"call": [
+"Ademhalingszwakte, aritmie, rabdomyolyse of hemolyse → IC",
+"Klaring < 30 → nefroloog vóór i.v."
+],
+"out": [
+"Fosfaat, Ca²⁺, K⁺, Mg²⁺ elke 6-12 uur",
+"ECG-bewaking bij kaliumzout",
+"Voedingsplan"
+],
+"kw": [
+"laag fosfaat",
+"refeeding",
+"zwakte",
+"anorexia",
+"alcohol"
+],
+"ref": "NICE CG32 (refeeding), product labeling"
+},
+{
+"id": "056",
+"sp": "electro",
+"t": "Metabole acidose: de oorzaak vinden",
+"s": "pH < 7,35 met HCO₃⁻ < 22 mEq/L",
+"sev": "high",
+"k": [
+[
+"> 12 mEq/L",
+"hoge anion gap"
+],
+[
+"Lactaat, ketonen",
+"eerste twee antwoorden"
+],
+[
+"pH < 7,1",
+"levensgevaar"
+]
+],
+"ask": [
+"Bloedgas met lactaat",
+"Elektrolyten: gap = Na⁺ − (Cl⁻ + HCO₃⁻)",
+"Glucose en ketonen",
+"Creatinine, albumine, osmolaliteit",
+"Salicylaat en toxische alcoholen indien onverklaard"
+],
+"pearl": "Tel 2,5 bij de gap op voor elke 1 g/dL albumine onder 4.",
+"steps": [
+{
+"h": "Compenseert de ademhaling?",
+"d": [],
+"n": "Verwachte pCO₂ = 1,5 × HCO₃⁻ + 8 (± 2). Is die hoger, dan raakt de patiënt uitgeput."
+},
+{
+"h": "Hoge gap: behandel de oorzaak",
+"d": [],
+"n": "Lactaat: shock, ischemie, metformine. Ketonen: diabetes, alcohol, SGLT2. Ook uremie, salicylaat, methanol, ethyleenglycol."
+},
+{
+"h": "Shock met hoog lactaat",
+"d": [
+"Gebalanceerd kristalloïd · 30 ml/kg i.v. in 3 uur"
+],
+"n": "Plus bronbestrijding en vasopressoren."
+},
+{
+"h": "Alcoholische ketoacidose",
+"d": [
+"Thiamine · 200 mg i.v.",
+"Glucose 5% in NaCl 0,9% · 150-250 ml/h i.v."
+]
+},
+{
+"h": "Verdenking toxische alcohol",
+"d": [
+"Fomepizol · 15 mg/kg i.v. in 30 min"
+],
+"n": "In 100 ml NaCl 0,9%. Alternatief: ethanol volgens lokaal protocol."
+},
+{
+"h": "pH ≤ 7,2 met ernstige acute nierschade, of verlies met normale gap",
+"d": [
+"Natriumbicarbonaat · 1-2 mEq/kg i.v. in 1-2 uur"
+],
+"n": "Corrigeer eerst K⁺; controleer of de ventilatie voldoende is."
+}
+],
+"warn": [
+"Een normale gap is niet onschuldig: check K⁺",
+"Intuberen zonder het hoge ademminuutvolume te evenaren: circulatiestilstand",
+"De pH behandelen en niet de oorzaak"
+],
+"call": [
+"pH < 7,1, stijgend lactaat of toxische alcohol → IC en nefroloog",
+"Verdenking lactaatacidose door metformine met lactaat > 15 → dialyse"
+],
+"out": [
+"Bloedgas en lactaat elke 2 uur",
+"K⁺ elke 2-4 uur",
+"Oorzaak opgeschreven",
+"Metformine of SGLT2-remmer gestopt"
+],
+"kw": [
+"acidose",
+"anion gap",
+"lactaat",
+"Kussmaul",
+"metformine"
+],
+"ref": "BICAR-ICU 2018, EXTRIP, SSC 2026"
+},
+{
+"id": "057",
+"sp": "electro",
+"t": "Metabole alkalose",
+"s": "pH > 7,45 met HCO₃⁻ > 28 mEq/L",
+"sev": "mod",
+"k": [
+[
+"< 20 mEq/L",
+"urine-Cl⁻: reageert op zout"
+],
+[
+"Laag K⁺",
+"houdt het in stand"
+],
+[
+"pH > 7,55",
+"ernstig"
+]
+],
+"ask": [
+"Bloedgas",
+"Kalium, magnesium, chloride, creatinine",
+"Urinechloride",
+"ECG",
+"Braken, maagdrainage, diuretica, alkali?"
+],
+"pearl": "Alkalose corrigeert pas als chloride, kalium en volume zijn aangevuld.",
+"steps": [
+{
+"h": "Stop het verlies",
+"d": [
+"Ondansetron · 4 mg langzaam i.v.",
+"Pantoprazol · 40 mg i.v."
+],
+"n": "Bij braken of maagdrainage. Stop diuretica en alkali."
+},
+{
+"h": "Gedehydreerd, urinechloride laag",
+"d": [
+"NaCl 0,9% · 1 L i.v. in 2 uur",
+"Dan 150-250 ml/h"
+],
+"n": "Volume elk uur herbeoordelen."
+},
+{
+"h": "Laag kalium",
+"d": [
+"Kaliumchloride · 40 mEq in 1 L NaCl 0,9% i.v."
+],
+"n": "Met 250 ml/h = 10 mEq/h. Altijd het chloridezout."
+},
+{
+"h": "Oedeem, fys. zout niet mogelijk",
+"d": [
+"Acetazolamide · 500 mg i.v. of oraal, eenmalig"
+],
+"n": "Alleen na correctie van K⁺."
+},
+{
+"h": "Hypertensie met urinechloride > 20",
+"d": [
+"Spironolacton · 25-50 mg oraal per dag"
+],
+"n": "Denk aan mineralocorticoïdovermaat; eerst renine en aldosteron afnemen."
+}
+],
+"warn": [
+"Acetazolamide bij laag K⁺: ernstige hypokaliëmie",
+"K⁺ corrigeren zonder magnesium",
+"Kaliumcitraat of -bicarbonaat: verergert de alkalose",
+"Een beademde COPD-patiënt hyperventileren: posthypercapnische alkalose"
+],
+"call": [
+"pH > 7,55, aritmie, insult of nierfalen → IC en nefroloog",
+"Projectielbraken zonder gal → chirurg, maaguitgangsobstructie"
+],
+"out": [
+"Bloedgas en K⁺ elke 4-6 uur",
+"ECG",
+"Urineproductie",
+"Dosis diureticum herzien"
+],
+"kw": [
+"alkalose",
+"braken",
+"diuretica",
+"laag chloride",
+"krampen"
+],
+"ref": "Standard nephrology practice (AJKD Core Curriculum 2022)"
+},
+{
+"id": "058",
+"sp": "endo",
+"t": "Diabetische ketoacidose",
+"s": "Hoge glucose, ketonen en acidose",
+"sev": "max",
+"k": [
+[
+"≥ 3 mmol/L",
+"bloedketonen"
+],
+[
+"pH < 7,3",
+"of HCO₃⁻ < 18 mEq/L"
+],
+[
+"Eerst K⁺",
+"vóór insuline"
+]
+],
+"ask": [
+"Glucose, bloedketonen, veneuze bloedgas",
+"Kalium: start geen insuline zonder uitslag",
+"Creatinine, natrium, bloedbeeld, ECG",
+"Uitlokker: infectie, infarct, gemiste insuline"
+],
+"pearl": "Insuline stopt als de ketonen weg zijn, niet als de glucose normaal is.",
+"steps": [
+{
+"h": "Vocht",
+"d": [
+"NaCl 0,9% of gebalanceerd kristalloïd · 500-1000 ml/h i.v. gedurende de eerste 2-4 uur"
+],
+"n": "Daarna op volumestatus en Na⁺. Hart- of nierfalen: bolussen van 250 ml."
+},
+{
+"h": "Kalium vóór insuline",
+"d": [
+"K⁺ < 3,5: kaliumchloride · 10-20 mEq/h i.v., geen insuline",
+"K⁺ 3,5-5,0: 10-20 mEq aan elke liter toevoegen",
+"K⁺ > 5,0: niets, controle na 2 uur"
+],
+"n": "Meer dan 10 mEq/h vraagt ECG-bewaking. Controleer de urineproductie."
+},
+{
+"h": "Insuline",
+"d": [
+"Kortwerkende insuline · 0,1 IE/kg/h i.v."
+],
+"n": "50 IE in 50 ml NaCl 0,9% (1 IE/ml)."
+},
+{
+"h": "Glucose < 250 mg/dL (13,9 mmol/L)",
+"d": [
+"Glucose 5-10% toevoegen · 125 ml/h i.v.",
+"Verlaag insuline naar 0,05 IE/kg/h"
+],
+"n": "Houd glucose rond 200 mg/dL tot de ketose weg is."
+},
+{
+"h": "Alleen bij pH < 7,0",
+"d": [
+"Natriumbicarbonaat · 100 mEq in 400 ml steriel water i.v."
+],
+"n": "In 2 uur, met K⁺-controle."
+},
+{
+"h": "Hersteld: ketonen < 0,6, pH ≥ 7,3 of HCO₃⁻ ≥ 18",
+"d": [
+"Basale insuline s.c."
+],
+"n": "Stop het infuus 1-2 uur later."
+}
+],
+"warn": [
+"Insuline bij K⁺ < 3,5: fatale aritmie",
+"Het infuus stoppen zonder werkzame basale insuline",
+"Hoofdpijn of sufheid tijdens behandeling: hersenoedeem"
+],
+"call": [
+"pH < 7,0, K⁺ < 3,5, coma, zwangerschap of shock → IC"
+],
+"out": [
+"Glucose elk uur",
+"K⁺ en veneuze bloedgas na 2 uur, dan elke 4 uur",
+"Urineproductie elk uur",
+"Uitlokkende factor behandeld"
+],
+"kw": [
+"DKA",
+"ketonen",
+"braken",
+"diabetes type 1",
+"Kussmaul",
+"polyurie"
+],
+"ref": "ADA/EASD consensus 2024"
+},
+{
+"id": "059",
+"sp": "endo",
+"t": "Hyperosmolair hyperglykemisch syndroom",
+"s": "Zeer hoge glucose, ernstige dehydratie, weinig of geen ketose",
+"sev": "max",
+"k": [
+[
+"≥ 600 mg/dL",
+"glucose (33,3 mmol/L)"
+],
+[
+"> 300 mOsm/kg",
+"effectieve osmolaliteit"
+],
+[
+"pH ≥ 7,3",
+"en HCO₃⁻ ≥ 15 mEq/L"
+]
+],
+"ask": [
+"Glucose, ketonen, veneuze bloedgas",
+"Natrium, kalium, creatinine",
+"Effectieve osmolaliteit = 2 × Na⁺ + glucose/18",
+"ECG en troponine",
+"Infectie, CVA, medicatie?"
+],
+"pearl": "Deze patiënten missen 8-10 L water. Vocht verlaagt de glucose; insuline komt op de tweede plaats en in halve dosis.",
+"steps": [
+{
+"h": "Vocht",
+"d": [
+"NaCl 0,9% of gebalanceerd kristalloïd · 500-1000 ml/h i.v. gedurende de eerste 2-4 uur"
+],
+"n": "Daarna op volumestatus en Na⁺. Ouderen, hart of nier: bolussen van 250 ml."
+},
+{
+"h": "Kalium vóór insuline",
+"d": [
+"K⁺ < 3,5: kaliumchloride · 10-20 mEq/h i.v., geen insuline",
+"K⁺ 3,5-5,0: 10-20 mEq aan elke liter toevoegen"
+],
+"n": "ECG-bewaking bij > 10 mEq/h."
+},
+{
+"h": "Insuline",
+"d": [
+"Kortwerkende insuline · 0,05 IE/kg/h i.v."
+],
+"n": "Gebruik 0,1 IE/kg/h bij duidelijke ketose of acidose."
+},
+{
+"h": "Glucose < 250 mg/dL (13,9 mmol/L)",
+"d": [
+"Glucose 5-10% toevoegen · 125 ml/h i.v."
+],
+"n": "Houd glucose 200-250 mg/dL tot de patiënt alert is en osmolaliteit < 300."
+},
+{
+"h": "Voorkom trombose",
+"d": [
+"Enoxaparine · 40 mg s.c. per dag"
+],
+"n": "Zonder bloeding. Klaring < 30: 20-30 mg."
+}
+],
+"warn": [
+"Osmolaliteit > 8 mOsm/kg/h of Na⁺ > 10 mEq/L in 24 uur laten dalen: hersenoedeem",
+"Volle dosis insuline vóór vocht: vasculaire collaps",
+"Het infarct, de sepsis of het CVA erachter missen"
+],
+"call": [
+"Allen → IC of MCU"
+],
+"out": [
+"Glucose elk uur, daling van 90-120 mg/dL/h",
+"Na⁺, K⁺, osmolaliteit elke 2-4 uur",
+"Urineproductie elk uur",
+"Drukplekken en voeten"
+],
+"kw": [
+"HHS",
+"hyperosmolair",
+"coma",
+"diabetes type 2",
+"oudere",
+"dehydratie"
+],
+"ref": "ADA/EASD consensus 2024, JBDS 2022"
+},
+{
+"id": "060",
+"sp": "endo",
+"t": "Euglykemische ketoacidose (SGLT2)",
+"s": "Gebruikt SGLT2-remmer, ziek, glucose kan normaal lijken",
+"sev": "max",
+"k": [
+[
+"< 200 mg/dL",
+"glucose (11,1 mmol/L)"
+],
+[
+"≥ 3 mmol/L",
+"bloedketonen"
+],
+[
+"Elke gliflozine",
+"de aanwijzing"
+]
+],
+"ask": [
+"Bloedketonen, ook bij normale glucose",
+"Veneuze bloedgas en anion gap",
+"Kalium, creatinine, glucose",
+"ECG",
+"Operatie, vasten, braken, koolhydraatarm dieet, insuline verlaagd?"
+],
+"pearl": "Misselijkheid plus gliflozine = bloedketonen. Urineketonen kunnen vals laag zijn.",
+"steps": [
+{
+"h": "Stop de SGLT2-remmer",
+"d": []
+},
+{
+"h": "Vocht",
+"d": [
+"Gebalanceerd kristalloïd of NaCl 0,9% · 500-1000 ml/h i.v. gedurende de eerste 2-4 uur"
+],
+"n": "Daarna op volumestatus. Hart- of nierfalen: bolussen van 250 ml."
+},
+{
+"h": "Kalium vóór insuline",
+"d": [
+"K⁺ < 3,5: kaliumchloride · 10-20 mEq/h i.v., geen insuline",
+"K⁺ 3,5-5,0: 10-20 mEq aan elke liter toevoegen"
+],
+"n": "ECG-bewaking bij > 10 mEq/h."
+},
+{
+"h": "Glucose vanaf het begin",
+"d": [
+"Glucose 10% · 125 ml/h i.v."
+],
+"n": "Tegelijk met insuline starten."
+},
+{
+"h": "Insuline",
+"d": [
+"Kortwerkende insuline · 0,1 IE/kg/h i.v."
+],
+"n": "50 IE in 50 ml NaCl 0,9%. Daalt de glucose: eerst meer glucose, dan 0,05 IE/kg/h."
+},
+{
+"h": "Hersteld: ketonen < 0,6, pH ≥ 7,3",
+"d": [
+"Basale insuline s.c."
+],
+"n": "Stop het infuus 1-2 uur later."
+}
+],
+"warn": [
+"Ontslag als gastro-enteritis omdat de glucose 160 is",
+"Insuline onthouden omdat de glucose normaal is: de ketose gaat door",
+"Te vroeg stoppen: het middel werkt dagen en de ketose keert terug",
+"De gliflozine bij ontslag herstarten"
+],
+"call": [
+"pH < 7,0, K⁺ < 3,5, zwangerschap of na operatie → IC"
+],
+"out": [
+"Glucose elk uur",
+"Ketonen, K⁺, veneuze bloedgas elke 2-4 uur",
+"Gliflozine als gecontra-indiceerd vastgelegd",
+"Uitgelegd: zulke middelen stoppen bij ziekte; 3-4 dagen vóór een operatie"
+],
+"kw": [
+"empagliflozine",
+"dapagliflozine",
+"euglykemische DKA",
+"braken",
+"ketonen"
+],
+"ref": "ADA/EASD consensus 2024, FDA 2020"
+},
+{
+"id": "061",
+"sp": "endo",
+"t": "Ernstige hypoglykemie",
+"s": "Glucose < 54 mg/dL, of hulp nodig om te herstellen",
+"sev": "max",
+"k": [
+[
+"< 54 mg/dL",
+"glucose (3,0 mmol/L)"
+],
+[
+"15 min",
+"opnieuw meten na elke dosis"
+],
+[
+"24 uur",
+"observeren bij sulfonylureumderivaat"
+]
+],
+"ask": [
+"Nu capillaire glucose, vóór CT",
+"Welk middel, dosis en tijd",
+"Creatinine en leverwaarden",
+"Geen diabetes: insuline, C-peptide, cortisol vóór glucose indien zonder uitstel"
+],
+"pearl": "Bij elk coma, insult of focale uitval eerst een glucose.",
+"steps": [
+{
+"h": "Wakker en kan slikken",
+"d": [
+"Snelle suiker · 15-20 g oraal"
+],
+"n": "150-200 ml vruchtensap of 4 druivensuikertabletten. Herhalen elke 15 min tot > 70 mg/dL (3,9 mmol/L)."
+},
+{
+"h": "Suf, met infuus",
+"d": [
+"Glucose 10% · 150-200 ml i.v. in 10-15 min",
+"of glucose 50% · 50 ml i.v. in een grote vene"
+],
+"n": "Herhalen als de glucose na 10 min nog laag is."
+},
+{
+"h": "Geen infuus",
+"d": [
+"Glucagon · 1 mg i.m. of s.c."
+],
+"n": "Werkt na 10-15 min; zwak bij alcohol, leverziekte, vasten en sulfonylureumderivaten."
+},
+{
+"h": "Alcohol of ondervoeding",
+"d": [
+"Thiamine · 200 mg i.v."
+],
+"n": "Samen met de glucose; stel glucose er nooit voor uit."
+},
+{
+"h": "Houd het op peil",
+"d": [
+"Glucose 10% · 100 ml/h i.v.",
+"Dan een maaltijd met trage koolhydraten"
+]
+},
+{
+"h": "Sulfonylureumderivaat en recidief",
+"d": [
+"Octreotide · 50 mcg s.c. elke 6 uur"
+],
+"n": "Met glucose. Meestal 24 uur."
+}
+],
+"warn": [
+"Ontslag van een patiënt met sulfonylureumderivaat na één normale waarde",
+"Extravasatie van glucose 50%: weefselnecrose",
+"Orale suiker bij een suffe patiënt: aspiratie"
+],
+"call": [
+"Sulfonylureumderivaat, overdosis langwerkende insuline, nierfalen of recidief → opnemen",
+"Niet wakker 30 min na normale glucose → CT hersenen, IC"
+],
+"out": [
+"Glucose elke 15 min tot stabiel, dan elk uur",
+"Volledige maaltijd gegeten",
+"Dosis verlaagd en oorzaak gevonden",
+"Vannacht niet alleen"
+],
+"kw": [
+"lage suiker",
+"zweten",
+"coma",
+"insuline",
+"glibenclamide",
+"verwardheid"
+],
+"ref": "ADA Standards 2025, JBDS 2023"
+},
+{
+"id": "062",
+"sp": "endo",
+"t": "Hoge glucose zonder crisis",
+"s": "Glucose > 250 mg/dL, voelt zich goed, geen ketose",
+"sev": "mod",
+"k": [
+[
+"< 0,6 mmol/L",
+"normale bloedketonen"
+],
+[
+"Geen braken",
+"en alert"
+],
+[
+"Geen crisis",
+"snelle daling niet nodig"
+]
+],
+"ask": [
+"Bloedketonen bij > 250 mg/dL (13,9 mmol/L) en ziek",
+"Veneuze bloedgas bij ketonen ≥ 1,5 mmol/L",
+"Creatinine, natrium, kalium",
+"HbA1c",
+"Infectie, steroïden, gemiste doses, gewichtsverlies?"
+],
+"pearl": "Er is geen veilige ontslagwaarde: sluit een crisis uit, vind de uitlokker, herstel de behandeling.",
+"steps": [
+{
+"h": "Sluit ketoacidose en hyperosmolair syndroom uit",
+"d": []
+},
+{
+"h": "Gedehydreerd",
+"d": [
+"Water drinken, of NaCl 0,9% · 1000 ml i.v. in 1-2 uur"
+],
+"n": "Alleen vocht verlaagt de glucose al."
+},
+{
+"h": "Correctie, indien nog > 300 mg/dL (16,7 mmol/L)",
+"d": [
+"Snelwerkende insuline · 0,05-0,1 IE/kg s.c."
+],
+"n": "Controle na 2 uur. Niet herhalen binnen 4 uur."
+},
+{
+"h": "Nieuwe type 2, stabiel",
+"d": [
+"Metformine · 500 mg oraal bij het avondeten"
+],
+"n": "Wekelijks ophogen naar 1000 mg tweemaal daags. Starten vereist eGFR ≥ 45."
+},
+{
+"h": "HbA1c > 10%, gewichtsverlies of > 300 mg/dL",
+"d": [
+"Basale insuline · 0,1-0,2 IE/kg s.c. per dag"
+],
+"n": "Gebruikelijke start 10 IE."
+},
+{
+"h": "Bekende diabetes, gemiste doses",
+"d": [],
+"n": "Herstart vandaag de gebruikelijke behandeling."
+}
+],
+"warn": [
+"Insuline i.v. om het getal mooi te maken: hypoglykemie thuis",
+"S.c. doses stapelen",
+"Slank of jong met gewichtsverlies: kan type 1 zijn, niet naar huis met alleen metformine",
+"Metformine bij eGFR < 30 of acute ziekte: lactaatacidose"
+],
+"call": [
+"Ketonen ≥ 1,5, braken, verdenking type 1 of zwangerschap → opnemen of dezelfde dag endocrinoloog"
+],
+"out": [
+"Glucose daalt",
+"Meter en recept meegegeven",
+"Terug bij braken, sufheid of > 400 mg/dL (22,2 mmol/L)",
+"Afspraak binnen 7 dagen"
+],
+"kw": [
+"hoge suiker",
+"hyperglykemie",
+"polyurie",
+"nieuwe diabetes",
+"steroïden"
+],
+"ref": "ADA Standards 2025"
+},
+{
+"id": "063",
+"sp": "endo",
+"t": "Thyreotoxische storm",
+"s": "Bekende of vermoede hyperthyreoïdie met koorts en orgaanfalen",
+"sev": "max",
+"k": [
+[
+"≥ 45 punten",
+"Burch-Wartofsky: waarschijnlijk"
+],
+[
+"Koorts, agitatie",
+"snel AF, hartfalen"
+],
+[
+"Jodium als laatste",
+"≥ 1 uur na thyreostaticum"
+]
+],
+"ask": [
+"TSH, vrij T4, T3: wacht niet met behandelen",
+"ECG, elektrolyten, glucose, calcium",
+"Leverwaarden, bloedbeeld",
+"Kweken, X-thorax",
+"Zwangerschapstest"
+],
+"pearl": "De volgorde telt: bètablokker, thyreostaticum, dan een uur later jodium.",
+"steps": [
+{
+"h": "Controleer de hartfrequentie",
+"d": [
+"Propranolol · 60-80 mg oraal elke 4 uur"
+],
+"n": "Hartfalen of instabiel: esmolol 250-500 mcg/kg i.v. in 1 min, dan 50-100 mcg/kg/min, op de IC."
+},
+{
+"h": "Blokkeer de synthese",
+"d": [
+"Propylthiouracil · 500-1000 mg oraal, dan 250 mg elke 4 uur",
+"of thiamazol · 20 mg oraal elke 6-8 uur"
+],
+"n": "Zo nodig fijngemalen via maagsonde."
+},
+{
+"h": "Glucocorticoïd",
+"d": [
+"Hydrocortison · 300 mg i.v., dan 100 mg elke 8 uur"
+]
+},
+{
+"h": "Minstens 1 uur na thyreostaticum",
+"d": [
+"Verzadigde kaliumjodideoplossing · 5 druppels oraal elke 6 uur",
+"of Lugol · 4-8 druppels oraal elke 6-8 uur"
+]
+},
+{
+"h": "Koelen en ondersteunen",
+"d": [
+"Paracetamol · 1 g oraal of i.v. elke 6 uur",
+"Gebalanceerd kristalloïd · 500 ml i.v., herbeoordelen"
+],
+"n": "IJspakkingen en ventilatoren. Behandel de uitlokker, vaak infectie."
+}
+],
+"warn": [
+"Jodium vóór thyreostaticum: voedt de storm",
+"Aspirine of NSAID's tegen koorts: maken vrij hormoon los",
+"Bètablokker bij low-output hartfalen of astma: collaps",
+"Thyreostaticum bij leverfalen of agranulocytose: bel eerst de endocrinoloog"
+],
+"call": [
+"Allen → IC en endocrinoloog",
+"Geen respons in 24-48 uur → plasmaferese of operatie"
+],
+"out": [
+"Hartfrequentie < 110",
+"Temperatuur",
+"Glucose en K⁺",
+"Uitgangswaarden lever en bloedbeeld vastgelegd"
+],
+"kw": [
+"hyperthyreoïdie",
+"koorts",
+"tachycardie",
+"Graves",
+"agitatie",
+"atriumfibrilleren"
+],
+"ref": "ATA 2016",
+"ecg": [
+[
+"Snel AF",
+"af"
+]
+]
+},
+{
+"id": "064",
+"sp": "endo",
+"t": "Myxoedeemcoma",
+"s": "Hypothyreoïdie met hypothermie, bradycardie en sufheid",
+"sev": "max",
+"k": [
+[
+"< 35 °C",
+"hypothermie"
+],
+[
+"Suf, traag",
+"gezwollen gezicht, laag Na⁺"
+],
+[
+"Eerst steroïden",
+"dan levothyroxine"
+]
+],
+"ask": [
+"TSH, vrij T4, cortisol: afnemen en behandelen",
+"Glucose, natrium, CK, creatinine",
+"Bloedgas: let op hoog CO₂",
+"ECG, X-thorax, kweken",
+"Litteken thyreoïdectomie, amiodaron, lithium?"
+],
+"pearl": "Geen koorts betekent niet geen infectie: deze patiënten kunnen geen koorts maken.",
+"steps": [
+{
+"h": "Luchtweg en beademing",
+"d": [],
+"n": "Hoog CO₂ of coma: vroeg intuberen; luchtwegoedeem maakt het moeilijk."
+},
+{
+"h": "Eerst glucocorticoïd",
+"d": [
+"Hydrocortison · 100 mg i.v., dan 100 mg elke 8 uur"
+],
+"n": "Tot bijnierinsufficiëntie is uitgesloten."
+},
+{
+"h": "Schildklierhormoon",
+"d": [
+"Levothyroxine · 200-400 mcg i.v."
+],
+"n": "Lage kant bij ouderen, kleine of hartpatiënten. Geen i.v. vorm: via maagsonde, dosis met endocrinoloog."
+},
+{
+"h": "Vanaf dag 2",
+"d": [
+"Levothyroxine · 1,6 mcg/kg/dag oraal"
+],
+"n": "Indien i.v.: 75% van die dosis."
+},
+{
+"h": "Ondersteuning",
+"d": [
+"Glucose 10% · 150-200 ml i.v. bij hypoglykemie",
+"NaCl 0,9% · 500 ml i.v. bij hypotensie"
+],
+"n": "Daarna noradrenaline. Alleen dekens."
+},
+{
+"h": "Dek infectie",
+"d": [
+"Ceftriaxon · 2 g i.v. per dag"
+],
+"n": "Aanpassen aan de bron."
+}
+],
+"warn": [
+"Actief uitwendig opwarmen: vasodilatatie en shock",
+"Levothyroxine zonder hydrocortison: bijniercrisis",
+"Hoge doses bij coronairlijden: infarct, aritmie",
+"Sedativa of opioïden: ademstilstand"
+],
+"call": [
+"Allen → IC en endocrinoloog"
+],
+"out": [
+"Kerntemperatuur elk uur",
+"Continu ECG",
+"Na⁺ en glucose elke 4-6 uur",
+"CO₂ herhaald"
+],
+"kw": [
+"hypothyreoïdie",
+"coma",
+"hypothermie",
+"bradycardie",
+"zwelling",
+"winter"
+],
+"ref": "ATA 2014",
+"ecg": [
+[
+"Bradycardie",
+"brady"
+]
+]
+},
+{
+"id": "065",
+"sp": "endo",
+"t": "Bijniercrisis",
+"s": "Shock of braken bij bijnierinsufficiëntie of langdurig steroïdgebruik",
+"sev": "max",
+"k": [
+[
+"100 mg",
+"hydrocortison, nu meteen"
+],
+[
+"Laag Na⁺, hoog K⁺",
+"typisch bij primaire vorm"
+],
+[
+"Refractaire shock",
+"denk eraan"
+]
+],
+"ask": [
+"Nu glucose",
+"Natrium, kalium, creatinine",
+"Cortisol en ACTH alleen indien zonder uitstel",
+"Kweken, ECG",
+"Steroïden gestopt, vergeten of uitgebraakt?"
+],
+"pearl": "Eén onnodige dosis hydrocortison schaadt niemand. Eén gemiste dosis is dodelijk.",
+"steps": [
+{
+"h": "Direct, vóór elke uitslag",
+"d": [
+"Hydrocortison · 100 mg i.v. of i.m."
+],
+"n": "I.v. inspuiten in 2-3 min."
+},
+{
+"h": "Vocht",
+"d": [
+"NaCl 0,9% · 1000 ml i.v. in het eerste uur"
+],
+"n": "Daarna op geleide van respons; meestal 4-6 L in 24 uur. Bij hartpatiënten of ouderen elke 500 ml herbeoordelen."
+},
+{
+"h": "Hypoglykemie",
+"d": [
+"Glucose 10% · 150-200 ml i.v."
+],
+"n": "In 10-15 min, dan opnieuw meten."
+},
+{
+"h": "Voortzetten",
+"d": [
+"Hydrocortison · 200 mg/24 uur continu i.v.",
+"of 50 mg i.v. of i.m. elke 6 uur"
+],
+"n": "Infuus in glucose 5% of NaCl 0,9%."
+},
+{
+"h": "Geen hydrocortison beschikbaar",
+"d": [
+"Methylprednisolon · 40 mg i.v."
+],
+"n": "Zo snel mogelijk over op hydrocortison."
+},
+{
+"h": "Behandel de uitlokker",
+"d": [],
+"n": "Infectie, operatie, braken, infarct."
+}
+],
+"warn": [
+"Op cortisol wachten vóór behandeling",
+"K⁺ behandelen met alleen insuline: hypoglykemie; steroïden en vocht corrigeren het",
+"Hypotone vloeistoffen: verergeren hyponatriëmie",
+"Na⁺ > 10 mEq/L in 24 uur corrigeren: demyelinisatie"
+],
+"call": [
+"Shock na 1 uur, coma of aritmie → IC",
+"Allen → endocrinoloog"
+],
+"out": [
+"Bloeddruk en glucose elk uur",
+"Na⁺ en K⁺ elke 4-6 uur",
+"Orale dosis verdubbeld of verdrievoudigd bij ontslag indien nog ziek",
+"Steroïdenpas, injectieset en stressinstructies"
+],
+"kw": [
+"Addison",
+"hypotensie",
+"steroïden",
+"braken",
+"hyperpigmentatie",
+"hyponatriëmie"
+],
+"ref": "Endocrine Society 2016, ESE/ES 2024"
+},
+{
+"id": "066",
+"sp": "endo",
+"t": "Feochromocytoomcrisis",
+"s": "Ernstige paroxismale hypertensie met hoofdpijn, zweten, palpitaties",
+"sev": "max",
+"k": [
+[
+"3 symptomen",
+"hoofdpijn, zweten, palpitaties"
+],
+[
+"Eerst alfa",
+"bètablokker pas daarna"
+],
+[
+"Laag volume",
+"ondanks hoge druk"
+]
+],
+"ask": [
+"ECG, troponine, echo hart",
+"Glucose, creatinine, lactaat",
+"Metanefrines in plasma of urine",
+"CT abdomen zodra stabiel",
+"Uitlokker: anesthesie, steroïden, metoclopramide, bètablokker?"
+],
+"pearl": "Een bloeddruk die tussen uitersten schommelt, of paradoxaal stijgt na een bètablokker, is een feochromocytoom tot het tegendeel bewezen is.",
+"steps": [
+{
+"h": "Alfablokkade",
+"d": [
+"Fentolamine · 2-5 mg i.v. bolus"
+],
+"n": "Arterielijn. Herhalen elke 5-10 min tot streefwaarde."
+},
+{
+"h": "Geen fentolamine, of continu infuus nodig",
+"d": [
+"Nicardipine · 5 mg/h i.v.",
+"of nitroprusside · 0,25-0,5 mcg/kg/min i.v."
+],
+"n": "Nicardipine: ophogen met 2,5 mg/h elke 5-15 min, maximaal 15 mg/h."
+},
+{
+"h": "Toevoegen indien refractair of aritmie",
+"d": [
+"Magnesiumsulfaat · 4 g i.v. in 15-20 min"
+],
+"n": "Dan 1-2 g/h; reflexen controleren. Vermijd bij nierfalen."
+},
+{
+"h": "Volume herstellen",
+"d": [
+"Gebalanceerd kristalloïd · 500 ml i.v."
+],
+"n": "Herbeoordelen; voorzichtig bij longoedeem."
+},
+{
+"h": "Tachyaritmie, alleen na alfablokkade",
+"d": [
+"Esmolol · 500 mcg/kg i.v. in 1 min, dan 50 mcg/kg/min"
+]
+},
+{
+"h": "Stabiel: orale alfablokkade",
+"d": [
+"Doxazosine · 1-2 mg oraal per dag"
+],
+"n": "Titreren met endocrinoloog."
+}
+],
+"warn": [
+"Eerst een bètablokker, ook labetalol: ongeremde alfastimulatie, crisis verergert",
+"Metoclopramide, glucocorticoïden, glucagon: lokken afgifte uit",
+"Biopsie van een bijniermassa zonder metanefrines",
+"Spoedoperatie vóór alfablokkade"
+],
+"call": [
+"Allen → IC, endocrinoloog, ervaren anesthesist",
+"Cardiogene shock → centrum met mechanische ondersteuning"
+],
+"out": [
+"Arteriële druk elke 5 min",
+"ECG en troponine herhaald",
+"Glucose: hypoglykemie na blokkade",
+"Metanefrines ingestuurd; orale alfablokker gepland"
+],
+"kw": [
+"feochromocytoom",
+"paroxismale hypertensie",
+"zweten",
+"hoofdpijn",
+"bijniermassa"
+],
+"ref": "Endocrine Society 2014, ESC 2024"
+},
+{
+"id": "067",
+"sp": "renal",
+"t": "Acute nierschade",
+"s": "Stijging van creatinine of daling van urineproductie in uren tot dagen",
+"sev": "high",
+"k": [
+[
+"+0,3 mg/dL",
+"in 48 uur (26 micromol/L)"
+],
+[
+"≥ 1.5 ×",
+"uitgangswaarde in 7 dagen"
+],
+[
+"< 0,5 ml/kg/h",
+"urine gedurende 6 uur"
+]
+],
+"ask": [
+"Eerst K⁺ en ECG",
+"Creatinine, ureum, bloedgas",
+"Urineonderzoek met sediment",
+"Blaasscan, dan echo nieren",
+"NSAID, ACE-remmer, contrast, diuretica?"
+],
+"pearl": "Drie vragen: gedehydreerd, geblokkeerd, of de nier zelf? De blokkade los je vannacht op.",
+"steps": [
+{
+"h": "Behandel hyperkaliëmie indien aanwezig",
+"d": [],
+"n": "Zie protocol hyperkaliëmie."
+},
+{
+"h": "Geblokkeerd? Katheteriseer",
+"d": [],
+"n": "Blaas > 300 ml. Hydronefrose: echo binnen 24 uur; binnen 6 uur bij infectie."
+},
+{
+"h": "Gedehydreerd",
+"d": [
+"Gebalanceerd kristalloïd · 500 ml i.v. in 15-30 min"
+],
+"n": "Herhalen zolang de patiënt reageert; stop bij elk teken van overvulling."
+},
+{
+"h": "Overvuld",
+"d": [
+"Furosemide · 40-80 mg i.v."
+],
+"n": "Tot 1-1,5 mg/kg bij chronische nierziekte. Alleen tegen overvulling, niet om acute nierschade te behandelen."
+},
+{
+"h": "Stoppen en aanpassen",
+"d": [],
+"n": "Stop NSAID's, ACE-remmer/ARB, metformine, SGLT2-remmer, aminoglycosiden. Herbereken elke dosis."
+},
+{
+"h": "Bloed en eiwit in de urine",
+"d": [],
+"n": "Denk aan glomerulonefritis: dezelfde dag nefroloog."
+}
+],
+"warn": [
+"Routinematig vocht bij een oligurische, gestuwde patiënt: longoedeem",
+"Furosemide om urine te forceren bij een gedehydreerde patiënt",
+"Enoxaparine, digoxine of gabapentine in volle dosis: stapeling",
+"Een noodzakelijke CT met contrast uit angst uitstellen"
+],
+"call": [
+"K⁺ ≥ 6,5 of pH < 7,15 ondanks behandeling, refractaire overvulling, uremie → spoeddialyse",
+"Creatinine ≥ 3 × uitgangswaarde of hematurie met proteïnurie → nefroloog",
+"Geïnfecteerde obstructie → nu uroloog"
+],
+"out": [
+"Urineproductie elk uur",
+"K⁺ en creatinine na 6-12 uur",
+"Vochtbalans",
+"Nefrotoxische middelen van de lijst"
+],
+"kw": [
+"nierfalen",
+"oligurie",
+"creatinine",
+"anurie",
+"nier"
+],
+"ref": "KDIGO 2012, NICE NG148"
+},
+{
+"id": "068",
+"sp": "renal",
+"t": "Wanneer met spoed dialyseren",
+"s": "Levensbedreigende niercomplicatie die niet op medicatie reageert",
+"sev": "max",
+"k": [
+[
+"K⁺ ≥ 6,5",
+"ondanks behandeling"
+],
+[
+"pH < 7,15",
+"ondanks behandeling"
+],
+[
+"Longoedeem",
+"geen respons op diureticum"
+]
+],
+"ask": [
+"ECG en K⁺",
+"Bloedgas, ureum, creatinine",
+"X-thorax of longecho",
+"Spiegels: lithium, salicylaat, methanol",
+"Stolling en trombocyten vóór de katheter"
+],
+"pearl": "De indicatie is de complicatie, niet de creatininewaarde.",
+"steps": [
+{
+"h": "Loop de lijst na: A E I O U",
+"d": [],
+"n": "Acidose, elektrolyten, intoxicatie, overvulling, uremie (pericarditis, encefalopathie, bloeding)."
+},
+{
+"h": "Bel de nefroloog vóór de overbrugging",
+"d": [],
+"n": "Dialyse start pas na 1-2 uur."
+},
+{
+"h": "Overbrugging: hyperkaliëmie",
+"d": [
+"Calciumgluconaat 10% · 30 ml i.v. in 10 min",
+"Kortwerkende insuline · 10 IE i.v. + glucose 25 g",
+"Salbutamol verneveld · 10-20 mg"
+],
+"n": "Calcium herhalen als de ECG-afwijkingen aanhouden."
+},
+{
+"h": "Overbrugging: longoedeem",
+"d": [
+"CPAP of BiPAP",
+"Nitroglycerine · 10-20 mcg/min i.v., titreren tot 200 mcg/min"
+],
+"n": "Bij systolisch > 100 mmHg. Furosemide 80 mg i.v. bij enige urineproductie."
+},
+{
+"h": "Overbrugging: acidose pH < 7,15",
+"d": [
+"Natriumbicarbonaat · 50-100 mEq i.v. in 30-60 min"
+],
+"n": "Alleen zonder overvulling en bij goede ventilatie."
+},
+{
+"h": "Uremische bloeding",
+"d": [
+"Desmopressine · 0,3 mcg/kg i.v."
+],
+"n": "In 50 ml NaCl 0,9% in 30 min."
+}
+],
+"warn": [
+"Wachten tot het ureum een getal bereikt terwijl K⁺ 7 is",
+"Suxamethonium bij hoog K⁺: gebruik rocuronium",
+"Pericarditis met vocht: sluit tamponade uit, vermijd heparine"
+],
+"call": [
+"Elk criterium hierboven → nu nefroloog en IC",
+"Geen dialyse in huis → overplaatsen met lopende overbrugging, monitor en calcium bij de hand"
+],
+"out": [
+"ECG elke 30-60 min",
+"K⁺ elke 1-2 uur",
+"Tijd en contact voor overplaatsing opgeschreven"
+],
+"kw": [
+"dialyse",
+"anurie",
+"uremie",
+"lithium",
+"overvulling",
+"pericarditis"
+],
+"ref": "KDIGO 2012, UKKA 2023, EXTRIP"
+},
+{
+"id": "069",
+"sp": "renal",
+"t": "Niersteenkoliek",
+"s": "Plotse pijn van flank naar lies, bewegingsdrang",
+"sev": "mod",
+"k": [
+[
+"Onrustig",
+"peritonitis ligt stil"
+],
+[
+"Koorts",
+"spoed: geïnfecteerde steen"
+],
+[
+"> 60 jaar",
+"sluit aneurysma van de aorta uit"
+]
+],
+"ask": [
+"Urineonderzoek",
+"Creatinine, bloedbeeld",
+"Zwangerschapstest",
+"Echo aan bed: hydronefrose, aorta",
+"Low-dose CT zonder contrast bij eerste episode, koorts of twijfel"
+],
+"pearl": "Een eerste koliek na het 60e is een aneurysma tot je de aorta hebt gezien.",
+"steps": [
+{
+"h": "Eerste lijn",
+"d": [
+"Ketorolac · 15 mg i.v.",
+"of diclofenac · 75 mg i.m."
+],
+"n": "Vermijd bij nierfalen, zwangerschap, actief ulcus."
+},
+{
+"h": "Toevoegen of vervangen",
+"d": [
+"Paracetamol · 1 g i.v. in 15 min"
+],
+"n": "Eerste keus in de zwangerschap."
+},
+{
+"h": "Na 30 min nog pijn",
+"d": [
+"Morfine · 0,05-0,1 mg/kg langzaam i.v."
+],
+"n": "Titreren met 2-3 mg elke 5 min."
+},
+{
+"h": "Braken",
+"d": [
+"Ondansetron · 4 mg i.v. in 2-5 min"
+],
+"n": "Alleen vocht bij dehydratie: geforceerd hydreren helpt niet."
+},
+{
+"h": "Koorts of sepsis met obstructie",
+"d": [
+"Ceftriaxon · 2 g i.v."
+],
+"n": "Plus spoeddrainage met stent of nefrostomie."
+},
+{
+"h": "Thuis, distale steen 5-10 mm",
+"d": [
+"Tamsulosine · 0,4 mg oraal per dag, tot 4 weken",
+"Ibuprofen · 400-600 mg oraal elke 8 uur, 3-5 dagen"
+]
+}
+],
+"warn": [
+"Geen bloed in de urine sluit een steen niet uit",
+"Alleen antibiotica bij een geïnfecteerde geobstrueerde nier: septische shock",
+"NSAID bij mononier of falende nier",
+"Torsie, EUG of aneurysma missen"
+],
+"call": [
+"Koorts, één nier, anurie, stijgend creatinine → nu uroloog",
+"Onbeheersbare pijn of steen > 10 mm → uroloog, opnemen"
+],
+"out": [
+"Pijn onder controle met orale medicatie",
+"Creatinine bekend",
+"Terug bij koorts, geen urine, braken",
+"Uroloog over 1-2 weken"
+],
+"kw": [
+"niersteen",
+"flankpijn",
+"hematurie",
+"koliek",
+"lies"
+],
+"ref": "EAU 2024, NICE NG118"
+},
+{
+"id": "070",
+"sp": "renal",
+"t": "Acute urineretentie",
+"s": "Pijnlijk niet kunnen plassen bij volle blaas",
+"sev": "mod",
+"k": [
+[
+"> 300 ml",
+"op de blaasscan"
+],
+[
+"Nu katheter",
+"de behandeling"
+],
+[
+"Zwakke benen",
+"denk aan het ruggenmerg"
+]
+],
+"ask": [
+"Echo blaas",
+"Urineonderzoek en kweek",
+"Creatinine, K⁺",
+"Perineale sensibiliteit, anale tonus, kracht benen",
+"Anticholinergicum, opioïd, decongestivum?"
+],
+"pearl": "Onrustige verwarde oudere: scan de blaas vóór je sedeert.",
+"steps": [
+{
+"h": "Verdovende gel",
+"d": [
+"Lidocaïnegel 2% · 10-20 ml intra-urethraal"
+],
+"n": "Wacht 5 min."
+},
+{
+"h": "Katheteriseren",
+"d": [
+"Foley 14-16 Fr"
+],
+"n": "Grote prostaat: 16-18 Fr met tiemanntip. Stolsels: 3-weg 22-24 Fr. Ballon pas vullen als er urine loopt."
+},
+{
+"h": "Volledig leeg laten lopen",
+"d": [],
+"n": "Afklemmen is niet nodig. Noteer het volume van de eerste 15 min."
+},
+{
+"h": "Man met vergrote prostaat",
+"d": [
+"Tamsulosine · 0,4 mg oraal per dag"
+],
+"n": "Nu starten; katheter eruit proberen na 2-3 dagen."
+},
+{
+"h": "Urine > 200 ml/h gedurende 2 uur of langer",
+"d": [
+"NaCl 0,9% · vul de helft van de urineproductie per uur i.v. aan"
+],
+"n": "Postobstructieve diurese: opnemen, K⁺ en Na⁺ elke 6 uur."
+},
+{
+"h": "Katheter gaat er niet in",
+"d": [],
+"n": "Maximaal 2 voorzichtige pogingen. Dan uroloog of suprapubisch onder echo."
+}
+],
+"warn": [
+"De katheter forceren of bloed aan de meatus na trauma: urethraletsel, niet katheteriseren",
+"Caudasyndroom missen: vandaag MRI",
+"Antibiotica zonder infectie",
+"Acute prostatitis: suprapubisch is soms veiliger, bel de uroloog"
+],
+"call": [
+"Mislukte katheter, stolsels, prostatitis of urethratrauma → uroloog",
+"Neurologische uitval → nu MRI en wervelkolomchirurg"
+],
+"out": [
+"Gedraineerd volume vastgelegd",
+"Creatinine bekend",
+"Veroorzakend middel gestopt",
+"Uitleg beenzak; datum katheterverwijdering afgesproken"
+],
+"kw": [
+"kan niet plassen",
+"prostaat",
+"blaas",
+"katheter",
+"suprapubische pijn"
+],
+"ref": "EAU 2024, AUA 2023, NICE CG97"
+},
+{
+"id": "071",
+"sp": "renal",
+"t": "Rabdomyolyse",
+"s": "Spierafbraak met CK > 5 maal normaal",
+"sev": "high",
+"k": [
+[
+"> 1000 U/L",
+"CK: diagnose"
+],
+[
+"> 5000 U/L",
+"nier in gevaar"
+],
+[
+"Colakleurige urine",
+"bloed op de strip, geen erytrocyten"
+]
+],
+"ask": [
+"Eerst K⁺ en ECG",
+"CK, creatinine, bloedgas",
+"Calcium, fosfaat, urinezuur",
+"Urineonderzoek",
+"Crush, lang liggen, statine, drugs, inspanning, hitte?"
+],
+"pearl": "Strip positief voor bloed zonder erytrocyten bij microscopie = myoglobine.",
+"steps": [
+{
+"h": "Hyperkaliëmie",
+"d": [],
+"n": "Eerst behandelen: dit is dodelijk in de eerste uren."
+},
+{
+"h": "Vroeg vocht",
+"d": [
+"Gebalanceerd kristalloïd of NaCl 0,9% · 1 L/h i.v. gedurende de eerste 2 uur"
+],
+"n": "Verlagen en elk uur herbeoordelen bij ouderen, hartpatiënten of anurie."
+},
+{
+"h": "Dan titreren op urineproductie",
+"d": [
+"Gebalanceerd kristalloïd of NaCl 0,9% · 200-500 ml/h i.v."
+],
+"n": "Streef urine 200-300 ml/h tot CK onder 5000 U/L daalt. Blaaskatheter."
+},
+{
+"h": "Gespannen, pijnlijk ledemaat",
+"d": [],
+"n": "Compartimentsyndroom: nu chirurg voor fasciotomie."
+},
+{
+"h": "Laag calcium",
+"d": [],
+"n": "Alleen behandelen bij tetanie, lang QT of hyperkaliëmie: later volgt een rebound."
+},
+{
+"h": "Stop de oorzaak",
+"d": [],
+"n": "Statine, NSAID, stimulantium; koelen bij hyperthermie."
+}
+],
+"warn": [
+"Vocht gieten in een anurische patiënt: longoedeem",
+"Routinematig bicarbonaat, mannitol of furosemide: geen bewezen voordeel",
+"Eén vroege CK: de piek komt na 24-72 uur",
+"Compartimentsyndroom vergeten na lang liggen"
+],
+"call": [
+"Anurie, refractair K⁺ of acidose, overvulling → nefroloog voor dialyse",
+"CK > 5000, stijgend creatinine of crush → opnemen, IC bij instabiliteit"
+],
+"out": [
+"Urineproductie elk uur",
+"K⁺ elke 4-6 uur",
+"CK en creatinine elke 12-24 uur",
+"Ledematen opnieuw onderzocht"
+],
+"kw": [
+"CK",
+"donkere urine",
+"spierpijn",
+"crush",
+"lang liggen",
+"statine"
+],
+"ref": "AAST 2022"
+},
+{
+"id": "072",
+"sp": "renal",
+"t": "Dialysepatiënt op de SEH",
+"s": "Elk acuut probleem bij een dialysepatiënt",
+"sev": "high",
+"k": [
+[
+"Eerst K⁺",
+"wat de klacht ook is"
+],
+[
+"Laatste sessie",
+"hoelang, hoeveel vocht onttrokken"
+],
+[
+"Shuntarm",
+"geen manchet, geen naalden"
+]
+],
+"ask": [
+"ECG bij binnenkomst",
+"K⁺, bloedgas, glucose, bloedbeeld",
+"Laatste sessie, streefgewicht, gemiste sessies",
+"Thrill van de shunt of insteekopening van de katheter"
+],
+"pearl": "Dyspneu bij dialyse is volume tot het tegendeel bewezen is. Zwakte is kalium.",
+"steps": [
+{
+"h": "ECG-afwijkingen of K⁺ ≥ 6",
+"d": [
+"Calciumgluconaat 10% · 30 ml i.v. in 10 min",
+"Kortwerkende insuline · 5-10 IE i.v. + glucose 25 g",
+"Salbutamol verneveld · 10-20 mg"
+],
+"n": "Regel nu dialyse."
+},
+{
+"h": "Longoedeem",
+"d": [
+"CPAP of BiPAP",
+"Nitroglycerine · 0,4 mg sublinguaal elke 5 min, of 10-20 mcg/min i.v."
+],
+"n": "Bij systolisch > 100 mmHg. Dan spoeddialyse."
+},
+{
+"h": "Koorts met katheter",
+"d": [
+"Vancomycine · 25 mg/kg i.v. (maximaal 3 g)",
+"Cefepim · 2 g i.v."
+],
+"n": "Na kweken uit katheter en vene. Vancomycine ≤ 1 g/h."
+},
+{
+"h": "Shuntbloeding",
+"d": [
+"Protamine · 1 mg per 100 IE recente heparine langzaam i.v. (maximaal 50 mg)"
+],
+"n": "Druk met de vingertop 15-20 min. Protamine bij heparine in de laatste 2-3 uur."
+},
+{
+"h": "Hypotensie",
+"d": [
+"NaCl 0,9% · 250 ml i.v."
+],
+"n": "Herbeoordelen. Denk aan sepsis, tamponade, bloeding, infarct."
+},
+{
+"h": "Peritoneale dialyse, troebel dialysaat",
+"d": [],
+"n": "Celtelling en kweek. > 100 cellen/mm³ met > 50% neutrofielen: intraperitoneale antibiotica."
+}
+],
+"warn": [
+"Liters vocht uit reflex",
+"Enoxaparine, morfine, gabapentine, magnesium in gewone dosis: stapelen",
+"Troponine wegwuiven: kijk naar de verandering"
+],
+"call": [
+"K⁺ ≥ 6,5, longoedeem, gemiste sessies → nu dialyse",
+"Shuntbloeding > 20 min, ulcus of afwezige thrill → vaatchirurg"
+],
+"out": [
+"K⁺ en glucose na behandeling",
+"Thrill aanwezig",
+"Volgende sessie bevestigd"
+],
+"kw": [
+"hemodialyse",
+"shunt",
+"katheter",
+"gemiste sessie",
+"peritoneale dialyse"
+],
+"ref": "UKKA 2023, KDOQI 2019, ISPD 2022",
+"ecg": [
+[
+"Spitse T",
+"peakedT"
+]
+]
+},
+{
+"id": "073",
+"sp": "renal",
+"t": "Macroscopische hematurie met stolsels",
+"s": "Zichtbaar bloed in de urine met stolsels, risico op retentie",
+"sev": "high",
+"k": [
+[
+"Stolsels",
+"uit de blaas, kunnen blokkeren"
+],
+[
+"3-weg 22-24 Fr",
+"de juiste katheter"
+],
+[
+"Pijnloos",
+"kanker tot uitgesloten"
+]
+],
+"ask": [
+"Hemodynamiek, bloedbeeld, bloedgroep",
+"Creatinine, stolling",
+"Urineonderzoek en kweek",
+"Echo blaas en nieren",
+"Antistolling, trauma, recente urologische operatie?"
+],
+"pearl": "Continu spoelen verwijdert geen stolsels: spoel ze eerst met de hand uit.",
+"steps": [
+{
+"h": "Instabiel",
+"d": [
+"Gebalanceerd kristalloïd · 500 ml i.v.",
+"Erytrocyten bij Hb < 7 g/dL"
+],
+"n": "Grens 8 g/dL bij hartziekte; wacht er niet op bij hevige bloeding."
+},
+{
+"h": "3-wegkatheter",
+"d": [
+"Lidocaïnegel 2% · 10-20 ml",
+"Foley 3-weg 22-24 Fr"
+]
+},
+{
+"h": "Handmatig uitspoelen",
+"d": [
+"NaCl 0,9% · spuiten van 50-60 ml"
+],
+"n": "Inspuiten en opzuigen tot er geen stolsels meer komen."
+},
+{
+"h": "Dan continu spoelen",
+"d": [
+"NaCl 0,9% · zakken van 3 L, snelheid zodat de urine lichtroze blijft"
+],
+"n": "Elk uur in en uit meten."
+},
+{
+"h": "Bij antistolling",
+"d": [],
+"n": "Dosis overslaan. Antagoneren bij instabiliteit: zie protocol antistolling antagoneren."
+},
+{
+"h": "Infectie",
+"d": [
+"Ceftriaxon · 1-2 g i.v. per dag"
+],
+"n": "Koorts of positief urineonderzoek."
+}
+],
+"warn": [
+"Dunne katheter: verstopt binnen minuten",
+"Spoelen bij geblokkeerde afloop: blaasruptuur",
+"De antistolling de schuld geven: tumoren bloeden eronder, onderzoek toch",
+"Routinematig tranexaminezuur: stolsels kunnen de ureters afsluiten"
+],
+"call": [
+"Stolsels niet weg, shock of opnieuw retentie → nu uroloog",
+"Trauma of recente partiële nefrectomie → CT-angiografie"
+],
+"out": [
+"Uitloop ≥ inloop",
+"Urine lichtroze",
+"Hb na 6 uur",
+"Cystoscopie en CT-urografie gepland"
+],
+"kw": [
+"bloed in de urine",
+"stolsels",
+"blaaskanker",
+"retentie",
+"antistolling"
+],
+"ref": "EAU 2024, AABB 2023"
+}
+]

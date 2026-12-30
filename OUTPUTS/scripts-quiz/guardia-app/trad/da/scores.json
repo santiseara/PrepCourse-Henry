@@ -1,0 +1,5085 @@
+[
+{
+"id": "s01",
+"n": "Glasgow Coma Scale",
+"cat": "neuro",
+"use": "Bevidsthedsniveau, uanset årsag",
+"items": [
+{
+"t": "Øjenåbning",
+"o": [
+[
+"Spontan",
+4
+],
+[
+"På tiltale",
+3
+],
+[
+"På tryk",
+2
+],
+[
+"Ingen",
+1
+]
+]
+},
+{
+"t": "Verbalt respons",
+"o": [
+[
+"Orienteret",
+5
+],
+[
+"Konfus",
+4
+],
+[
+"Enkelte ord",
+3
+],
+[
+"Lyde",
+2
+],
+[
+"Ingen",
+1
+]
+]
+},
+{
+"t": "Bedste motoriske respons",
+"o": [
+[
+"Følger opfordringer",
+6
+],
+[
+"Lokaliserer",
+5
+],
+[
+"Normal fleksion (afværger)",
+4
+],
+[
+"Abnorm fleksion",
+3
+],
+[
+"Ekstension",
+2
+],
+[
+"Ingen",
+1
+]
+]
+}
+],
+"res": [
+[
+3,
+8,
+"Svær",
+"Koma. Vurdér luftvejen nu: intubér, hvis den ikke er sikret, eller GCS falder. Blodsukker og akut CT."
+],
+[
+9,
+12,
+"Moderat",
+"Akut CT ved traume eller uden klar årsag. Gentag GCS hver 15.-30. min."
+],
+[
+13,
+14,
+"Let påvirkning",
+"Find årsagen: blodsukker, lægemidler/stoffer, sepsis, hovedtraume. Brug en CT-regel ved traume."
+],
+[
+15,
+15,
+"Normal",
+"Udelukker ikke intrakraniel skade. Brug en CT-regel ved traume."
+]
+],
+"note": "Angiv de tre komponenter hver for sig. Scor den bedste side. Ved intubation noteres verbalt som T: totalen er ikke gyldig.",
+"ref": "Teasdale and Jennett 1974; Teasdale 2014"
+},
+{
+"id": "s02",
+"n": "CURB-65",
+"cat": "pneumo",
+"use": "Pneumoni: hjem eller indlæggelse",
+"items": [
+{
+"t": "Nyopstået konfusion",
+"o": [
+[
+"Nej",
+0
+],
+[
+"Ja",
+1
+]
+]
+},
+{
+"t": "Karbamid > 7 mmol/l (BUN > 19 mg/dl)",
+"o": [
+[
+"Nej",
+0
+],
+[
+"Ja",
+1
+]
+]
+},
+{
+"t": "Respirationsfrekvens ≥ 30/min",
+"o": [
+[
+"Nej",
+0
+],
+[
+"Ja",
+1
+]
+]
+},
+{
+"t": "Systolisk BT < 90 eller diastolisk ≤ 60 mmHg",
+"o": [
+[
+"Nej",
+0
+],
+[
+"Ja",
+1
+]
+]
+},
+{
+"t": "Alder ≥ 65 år",
+"o": [
+[
+"Nej",
+0
+],
+[
+"Ja",
+1
+]
+]
+}
+],
+"res": [
+[
+0,
+1,
+"Lav risiko",
+"Behandl hjemme, hvis SpO2 er tilfredsstillende, patienten kan indtage p.o., og der er støtte i hjemmet."
+],
+[
+2,
+2,
+"Intermediær risiko",
+"Kort indlæggelse eller tæt fulgt ambulant behandling."
+],
+[
+3,
+5,
+"Høj risiko",
+"Indlæg. Ved 4-5 point vurderes til intensiv."
+]
+],
+"note": "30-dages mortalitet i originalstudiet: 0-1 point 1,5 %, 2 point 9 %, 3 eller flere 22 %. Hypoksæmi indgår ikke i scoren: SpO2 < 92 % er grund til indlæggelse.",
+"ref": "Lim 2003"
+},
+{
+"id": "s03",
+"n": "Wells-score: lungeemboli",
+"cat": "pneumo",
+"use": "Prætest-sandsynlighed for LE før D-dimer eller CT",
+"items": [
+{
+"t": "Kliniske tegn på DVT",
+"o": [
+[
+"Nej",
+0
+],
+[
+"Ja",
+3
+]
+]
+},
+{
+"t": "LE er den mest sandsynlige diagnose",
+"o": [
+[
+"Nej",
+0
+],
+[
+"Ja",
+3
+]
+]
+},
+{
+"t": "Hjertefrekvens > 100/min",
+"o": [
+[
+"Nej",
+0
+],
+[
+"Ja",
+1.5
+]
+]
+},
+{
+"t": "Immobilisering ≥ 3 dage eller kirurgi inden for de seneste 4 uger",
+"o": [
+[
+"Nej",
+0
+],
+[
+"Ja",
+1.5
+]
+]
+},
+{
+"t": "Tidligere DVT eller LE",
+"o": [
+[
+"Nej",
+0
+],
+[
+"Ja",
+1.5
+]
+]
+},
+{
+"t": "Hæmoptyse",
+"o": [
+[
+"Nej",
+0
+],
+[
+"Ja",
+1
+]
+]
+},
+{
+"t": "Aktiv cancer (behandlet inden for de seneste 6 måneder eller palliativ)",
+"o": [
+[
+"Nej",
+0
+],
+[
+"Ja",
+1
+]
+]
+}
+],
+"res": [
+[
+0,
+4,
+"LE usandsynlig",
+"D-dimer (aldersjusteret over 50 år). Negativ → LE udelukket. Positiv → CT-angiografi."
+],
+[
+4.5,
+12.5,
+"LE sandsynlig",
+"Direkte til CT-angiografi, ingen D-dimer. Antikoagulér i ventetiden, hvis blødningsrisikoen er lav."
+]
+],
+"note": "To-niveau-version. Ikke til patienten i shock: bedside ekko og CT, spild ikke tid på at score.",
+"ref": "Wells 2000; van Belle 2006"
+},
+{
+"id": "s04",
+"n": "Wells-score: dyb venetrombose",
+"cat": "pneumo",
+"use": "Prætest-sandsynlighed for DVT",
+"items": [
+{
+"t": "Aktiv cancer (behandling inden for de seneste 6 måneder eller palliativ)",
+"o": [
+[
+"Nej",
+0
+],
+[
+"Ja",
+1
+]
+]
+},
+{
+"t": "Paralyse, parese eller nylig gips på benet",
+"o": [
+[
+"Nej",
+0
+],
+[
+"Ja",
+1
+]
+]
+},
+{
+"t": "Sengeliggende ≥ 3 dage eller større kirurgi inden for de seneste 12 uger",
+"o": [
+[
+"Nej",
+0
+],
+[
+"Ja",
+1
+]
+]
+},
+{
+"t": "Ømhed langs de dybe vener",
+"o": [
+[
+"Nej",
+0
+],
+[
+"Ja",
+1
+]
+]
+},
+{
+"t": "Hævelse af hele benet",
+"o": [
+[
+"Nej",
+0
+],
+[
+"Ja",
+1
+]
+]
+},
+{
+"t": "Læg > 3 cm tykkere end modsatte side",
+"o": [
+[
+"Nej",
+0
+],
+[
+"Ja",
+1
+]
+]
+},
+{
+"t": "Pittingødem kun på det symptomatiske ben",
+"o": [
+[
+"Nej",
+0
+],
+[
+"Ja",
+1
+]
+]
+},
+{
+"t": "Kollaterale overfladiske vener (ikke varicer)",
+"o": [
+[
+"Nej",
+0
+],
+[
+"Ja",
+1
+]
+]
+},
+{
+"t": "Tidligere dokumenteret DVT",
+"o": [
+[
+"Nej",
+0
+],
+[
+"Ja",
+1
+]
+]
+},
+{
+"t": "Alternativ diagnose mindst lige så sandsynlig som DVT",
+"o": [
+[
+"Nej",
+0
+],
+[
+"Ja",
+-2
+]
+]
+}
+],
+"res": [
+[
+-2,
+1,
+"DVT usandsynlig",
+"D-dimer. Negativ → DVT udelukket. Positiv → kompressionsultralyd."
+],
+[
+2,
+9,
+"DVT sandsynlig",
+"Kompressionsultralyd. Hvis den forsinkes, startes antikoagulation ved lav blødningsrisiko. Negativ ultralyd med positiv D-dimer → gentag efter ca. 1 uge."
+]
+],
+"note": "Mål læggen 10 cm under tuberositas tibiae.",
+"ref": "Wells 2003"
+},
+{
+"id": "s05",
+"n": "PERC-reglen",
+"cat": "pneumo",
+"use": "Udeluk LE uden D-dimer, når mistanken i forvejen er lav",
+"items": [
+{
+"t": "Alder ≥ 50 år",
+"o": [
+[
+"Nej",
+0
+],
+[
+"Ja",
+1
+]
+]
+},
+{
+"t": "Hjertefrekvens ≥ 100/min",
+"o": [
+[
+"Nej",
+0
+],
+[
+"Ja",
+1
+]
+]
+},
+{
+"t": "SpO2 < 95 % på atmosfærisk luft",
+"o": [
+[
+"Nej",
+0
+],
+[
+"Ja",
+1
+]
+]
+},
+{
+"t": "Hæmoptyse",
+"o": [
+[
+"Nej",
+0
+],
+[
+"Ja",
+1
+]
+]
+},
+{
+"t": "Østrogenbehandling",
+"o": [
+[
+"Nej",
+0
+],
+[
+"Ja",
+1
+]
+]
+},
+{
+"t": "Tidligere DVT eller LE",
+"o": [
+[
+"Nej",
+0
+],
+[
+"Ja",
+1
+]
+]
+},
+{
+"t": "Ensidig benhævelse",
+"o": [
+[
+"Nej",
+0
+],
+[
+"Ja",
+1
+]
+]
+},
+{
+"t": "Kirurgi eller traume med indlæggelse inden for de seneste 4 uger",
+"o": [
+[
+"Nej",
+0
+],
+[
+"Ja",
+1
+]
+]
+}
+],
+"res": [
+[
+0,
+0,
+"PERC negativ",
+"LE udelukket uden flere undersøgelser, kun hvis din kliniske mistanke er lav (< 15 %)."
+],
+[
+1,
+8,
+"PERC positiv",
+"LE er ikke udelukket: bestil D-dimer, eller følg Wells-scoren."
+]
+],
+"note": "Brug den ikke ved intermediær eller høj mistanke eller i graviditeten.",
+"ref": "Kline 2004, 2008"
+},
+{
+"id": "s06",
+"n": "HEART-score",
+"cat": "cardio",
+"use": "Brystsmerter med muligt akut koronart syndrom",
+"items": [
+{
+"t": "Anamnese",
+"o": [
+[
+"Let suspekt",
+0
+],
+[
+"Moderat suspekt",
+1
+],
+[
+"Stærkt suspekt",
+2
+]
+]
+},
+{
+"t": "EKG",
+"o": [
+[
+"Normal",
+0
+],
+[
+"Uspecifikke repolarisationsforandringer, venstresidigt grenblok eller pacing",
+1
+],
+[
+"Signifikant ST-deviation",
+2
+]
+]
+},
+{
+"t": "Alder",
+"o": [
+[
+"< 45 år",
+0
+],
+[
+"45-64 år",
+1
+],
+[
+"≥ 65 år",
+2
+]
+]
+},
+{
+"t": "Risikofaktorer",
+"o": [
+[
+"Ingen",
+0
+],
+[
+"1-2 faktorer",
+1
+],
+[
+"≥ 3 faktorer eller kendt aterosklerotisk sygdom",
+2
+]
+]
+},
+{
+"t": "Første troponin",
+"o": [
+[
+"≤ normalgrænsen",
+0
+],
+[
+"1-3 gange grænsen",
+1
+],
+[
+"> 3 gange grænsen",
+2
+]
+]
+}
+],
+"res": [
+[
+0,
+3,
+"Lav risiko",
+"Udskrivelse er rimelig, hvis serielle troponiner er negative, og EKG er uændret. Tidlig opfølgning."
+],
+[
+4,
+6,
+"Intermediær risiko",
+"Observér: serielt EKG og troponin, kardiologisk vurdering, noninvasiv udredning."
+],
+[
+7,
+10,
+"Høj risiko",
+"Indlæg. Behandl som akut koronart syndrom, og drøft tidlig KAG."
+]
+],
+"note": "Ikke til STEMI, ustabilitet eller oplagt alternativ som dissektion. Alvorlige hændelser efter 6 uger: ca. 1,7 %, 17 % og 50 %. Risikofaktorer: hypertension, hyperkolesterolæmi, diabetes, fedme, rygning, familiær disposition.",
+"ref": "Six 2008; Backus 2013"
+},
+{
+"id": "s07",
+"n": "CHA2DS2-VASc",
+"cat": "cardio",
+"use": "Risiko for apopleksi ved AFLI",
+"items": [
+{
+"t": "Hjerteinsufficiens eller LV-dysfunktion",
+"o": [
+[
+"Nej",
+0
+],
+[
+"Ja",
+1
+]
+]
+},
+{
+"t": "Hypertension",
+"o": [
+[
+"Nej",
+0
+],
+[
+"Ja",
+1
+]
+]
+},
+{
+"t": "Alder",
+"o": [
+[
+"< 65 år",
+0
+],
+[
+"65-74 år",
+1
+],
+[
+"≥ 75 år",
+2
+]
+]
+},
+{
+"t": "Diabetes",
+"o": [
+[
+"Nej",
+0
+],
+[
+"Ja",
+1
+]
+]
+},
+{
+"t": "Tidligere apopleksi, TCI eller systemisk emboli",
+"o": [
+[
+"Nej",
+0
+],
+[
+"Ja",
+2
+]
+]
+},
+{
+"t": "Karsygdom (myokardieinfarkt, perifer arteriesygdom, aortaplak)",
+"o": [
+[
+"Nej",
+0
+],
+[
+"Ja",
+1
+]
+]
+},
+{
+"t": "Kvindekøn",
+"o": [
+[
+"Nej",
+0
+],
+[
+"Ja",
+1
+]
+]
+}
+],
+"res": [
+[
+0,
+0,
+"Lav risiko",
+"Ingen antikoagulation som apopleksiprofylakse."
+],
+[
+1,
+1,
+"Lav til intermediær",
+"Hvis eneste point er kvindekøn: ingen antikoagulation. Mand med 1 point: overvej det."
+],
+[
+2,
+9,
+"Høj risiko",
+"Mand ≥ 2 eller kvinde ≥ 3: antikoagulér, helst DOAK. Kvinde med 2: overvej det."
+]
+],
+"note": "Moderat eller svær mitralstenose eller mekanisk klap: warfarin uanset score. ESC 2024 bruger versionen uden køn (CHA2DS2-VA): overvej fra 1, anbefal fra 2. DC-konvertering kræver sin egen antikoagulationsplan.",
+"ref": "Lip 2010; ACC/AHA 2023; ESC 2024"
+},
+{
+"id": "s08",
+"n": "HAS-BLED",
+"cat": "cardio",
+"use": "Blødningsrisiko ved antikoagulation",
+"items": [
+{
+"t": "Ukontrolleret hypertension (systolisk > 160 mmHg)",
+"o": [
+[
+"Nej",
+0
+],
+[
+"Ja",
+1
+]
+]
+},
+{
+"t": "Nedsat nyrefunktion (dialyse, transplantation eller kreatinin > 2,26 mg/dl [200 mikromol/l])",
+"o": [
+[
+"Nej",
+0
+],
+[
+"Ja",
+1
+]
+]
+},
+{
+"t": "Nedsat leverfunktion (cirrose, bilirubin > 2 gange eller transaminaser > 3 gange normalen)",
+"o": [
+[
+"Nej",
+0
+],
+[
+"Ja",
+1
+]
+]
+},
+{
+"t": "Tidligere apopleksi",
+"o": [
+[
+"Nej",
+0
+],
+[
+"Ja",
+1
+]
+]
+},
+{
+"t": "Tidligere alvorlig blødning eller blødningstendens",
+"o": [
+[
+"Nej",
+0
+],
+[
+"Ja",
+1
+]
+]
+},
+{
+"t": "Svingende INR på warfarin",
+"o": [
+[
+"Nej",
+0
+],
+[
+"Ja",
+1
+]
+]
+},
+{
+"t": "Alder > 65 år",
+"o": [
+[
+"Nej",
+0
+],
+[
+"Ja",
+1
+]
+]
+},
+{
+"t": "Trombocythæmmere eller NSAID",
+"o": [
+[
+"Nej",
+0
+],
+[
+"Ja",
+1
+]
+]
+},
+{
+"t": "Alkohol ≥ 8 genstande pr. uge",
+"o": [
+[
+"Nej",
+0
+],
+[
+"Ja",
+1
+]
+]
+}
+],
+"res": [
+[
+0,
+2,
+"Lav til moderat risiko",
+"Antikoagulér, hvis der er indikation. Vanlig opfølgning."
+],
+[
+3,
+9,
+"Høj risiko",
+"Korrigér det, der kan påvirkes: BT, NSAID, alkohol, INR. Tidlig kontrol."
+]
+],
+"note": "En høj score er ikke grund til at undlade antikoagulation.",
+"ref": "Pisters 2010"
+},
+{
+"id": "s09",
+"n": "NIHSS",
+"cat": "neuro",
+"use": "Sværhedsgrad af apopleksi",
+"items": [
+{
+"t": "1a. Bevidsthedsniveau",
+"o": [
+[
+"Vågen",
+0
+],
+[
+"Døsig, vækkes ved let stimulation",
+1
+],
+[
+"Kræver gentagen eller smertefuld stimulation",
+2
+],
+[
+"Koma eller kun refleksrespons",
+3
+]
+]
+},
+{
+"t": "1b. Spørgsmål: måned og alder",
+"o": [
+[
+"Begge korrekte",
+0
+],
+[
+"Et korrekt",
+1
+],
+[
+"Ingen korrekte",
+2
+]
+]
+},
+{
+"t": "1c. Opfordringer: luk øjnene, knyt hånden",
+"o": [
+[
+"Begge udføres",
+0
+],
+[
+"En udføres",
+1
+],
+[
+"Ingen udføres",
+2
+]
+]
+},
+{
+"t": "2. Horisontale øjenbevægelser",
+"o": [
+[
+"Normal",
+0
+],
+[
+"Partiel parese",
+1
+],
+[
+"Tvungen deviation",
+2
+]
+]
+},
+{
+"t": "3. Synsfelt",
+"o": [
+[
+"Normal",
+0
+],
+[
+"Partiel hemianopsi",
+1
+],
+[
+"Komplet hemianopsi",
+2
+],
+[
+"Bilateral eller blind",
+3
+]
+]
+},
+{
+"t": "4. Facialisparese",
+"o": [
+[
+"Ingen",
+0
+],
+[
+"Let",
+1
+],
+[
+"Partiel (nedre ansigtshalvdel)",
+2
+],
+[
+"Komplet",
+3
+]
+]
+},
+{
+"t": "5a. Venstre arm, 10 sekunder",
+"o": [
+[
+"Intet fald",
+0
+],
+[
+"Synker, rammer ikke sengen",
+1
+],
+[
+"Nogen kraft mod tyngden",
+2
+],
+[
+"Ingen kraft mod tyngden",
+3
+],
+[
+"Ingen bevægelse",
+4
+]
+]
+},
+{
+"t": "5b. Højre arm, 10 sekunder",
+"o": [
+[
+"Intet fald",
+0
+],
+[
+"Synker, rammer ikke sengen",
+1
+],
+[
+"Nogen kraft mod tyngden",
+2
+],
+[
+"Ingen kraft mod tyngden",
+3
+],
+[
+"Ingen bevægelse",
+4
+]
+]
+},
+{
+"t": "6a. Venstre ben, 5 sekunder",
+"o": [
+[
+"Intet fald",
+0
+],
+[
+"Synker, rammer ikke sengen",
+1
+],
+[
+"Nogen kraft mod tyngden",
+2
+],
+[
+"Ingen kraft mod tyngden",
+3
+],
+[
+"Ingen bevægelse",
+4
+]
+]
+},
+{
+"t": "6b. Højre ben, 5 sekunder",
+"o": [
+[
+"Intet fald",
+0
+],
+[
+"Synker, rammer ikke sengen",
+1
+],
+[
+"Nogen kraft mod tyngden",
+2
+],
+[
+"Ingen kraft mod tyngden",
+3
+],
+[
+"Ingen bevægelse",
+4
+]
+]
+},
+{
+"t": "7. Ekstremitetsataksi",
+"o": [
+[
+"Ingen ataksi",
+0
+],
+[
+"En ekstremitet",
+1
+],
+[
+"To ekstremiteter",
+2
+]
+]
+},
+{
+"t": "8. Sensibilitet",
+"o": [
+[
+"Normal",
+0
+],
+[
+"Let til moderat nedsat",
+1
+],
+[
+"Svært nedsat eller ophævet",
+2
+]
+]
+},
+{
+"t": "9. Sprog",
+"o": [
+[
+"Normal",
+0
+],
+[
+"Let til moderat afasi",
+1
+],
+[
+"Svær afasi",
+2
+],
+[
+"Mutistisk eller global afasi",
+3
+]
+]
+},
+{
+"t": "10. Dysartri",
+"o": [
+[
+"Normal",
+0
+],
+[
+"Let til moderat",
+1
+],
+[
+"Svær eller uforståelig",
+2
+]
+]
+},
+{
+"t": "11. Ekstinktion og neglekt",
+"o": [
+[
+"Ingen",
+0
+],
+[
+"En modalitet",
+1
+],
+[
+"Svær eller mere end en modalitet",
+2
+]
+]
+}
+],
+"res": [
+[
+0,
+0,
+"Intet scoret udfald",
+"Udelukker ikke apopleksi: undersøg gang og balance, og spørg til forbigående symptomer."
+],
+[
+1,
+4,
+"Mindre apopleksi",
+"Er udfaldet invaliderende, behandles som akut apopleksi: vurdér trombolyse. Hvis ikke: dobbelt trombocythæmning, når blødning er udelukket."
+],
+[
+5,
+15,
+"Moderat apopleksi",
+"Trombolyse inden for tidsvinduet uden kontraindikationer. CT-angiografi: fra 6 point vurderes trombektomi."
+],
+[
+16,
+20,
+"Moderat til svær apopleksi",
+"Trombolyse, hvis egnet, og akut vurdering til trombektomi. Apopleksiafsnit."
+],
+[
+21,
+42,
+"Svær apopleksi",
+"Samme vurdering til reperfusion. Hold øje med luftvej og hjerneødem. Intensiv eller apopleksiafsnit."
+]
+],
+"note": "Scor det, patienten gør, ikke det, du tror, patienten kan. Undervurderer apopleksi i bageste kredsløb. Amputation, ledstivgørelse eller intubation: notér som ikke testbar, 0 point.",
+"ref": "Brott 1989; NINDS"
+},
+{
+"id": "s10",
+"n": "qSOFA",
+"cat": "infecto",
+"use": "Mistanke om infektion: risiko for dårligt udfald",
+"items": [
+{
+"t": "Respirationsfrekvens ≥ 22/min",
+"o": [
+[
+"Nej",
+0
+],
+[
+"Ja",
+1
+]
+]
+},
+{
+"t": "Påvirket bevidsthed (GCS < 15)",
+"o": [
+[
+"Nej",
+0
+],
+[
+"Ja",
+1
+]
+]
+},
+{
+"t": "Systolisk BT ≤ 100 mmHg",
+"o": [
+[
+"Nej",
+0
+],
+[
+"Ja",
+1
+]
+]
+}
+],
+"res": [
+[
+0,
+1,
+"Ikke høj risiko ifølge qSOFA",
+"Udelukker ikke sepsis. Ved mistanke: laktat, NEWS2 og SOFA."
+],
+[
+2,
+3,
+"Høj risiko",
+"Behandl som mulig sepsis: laktat, bloddyrkning, tidlig antibiotika, led efter organsvigt, tæt monitorering."
+]
+],
+"note": "Surviving Sepsis Campaign fraråder qSOFA som eneste screeningsværktøj pga. lav sensitivitet.",
+"ref": "Seymour 2016; Sepsis-3 2016; SSC 2021"
+},
+{
+"id": "s11",
+"n": "SOFA",
+"cat": "infecto",
+"use": "Organdysfunktion ved mistanke om sepsis",
+"items": [
+{
+"t": "Respiration: PaO2/FiO2 i mmHg",
+"o": [
+[
+"≥ 400",
+0
+],
+[
+"300-399",
+1
+],
+[
+"200-299, eller < 200 uden ventilationsstøtte",
+2
+],
+[
+"100-199 med ventilationsstøtte",
+3
+],
+[
+"< 100 med ventilationsstøtte",
+4
+]
+]
+},
+{
+"t": "Trombocytter × 1000/mm³",
+"o": [
+[
+"≥ 150",
+0
+],
+[
+"100-149",
+1
+],
+[
+"50-99",
+2
+],
+[
+"20-49",
+3
+],
+[
+"< 20",
+4
+]
+]
+},
+{
+"t": "Bilirubin i mg/dl [mikromol/l]",
+"o": [
+[
+"< 1.2 [< 20]",
+0
+],
+[
+"1.2-1.9 [20-32]",
+1
+],
+[
+"2.0-5.9 [33-101]",
+2
+],
+[
+"6.0-11.9 [102-204]",
+3
+],
+[
+"≥ 12 [> 204]",
+4
+]
+]
+},
+{
+"t": "Kredsløb (doser i mcg/kg/min i ≥ 1 time)",
+"o": [
+[
+"MAP ≥ 70 mmHg",
+0
+],
+[
+"MAP < 70 mmHg",
+1
+],
+[
+"Dopamin ≤ 5 eller dobutamin uanset dosis",
+2
+],
+[
+"Dopamin > 5, eller adrenalin eller noradrenalin ≤ 0,1",
+3
+],
+[
+"Dopamin > 15, eller adrenalin eller noradrenalin > 0,1",
+4
+]
+]
+},
+{
+"t": "Glasgow Coma Scale",
+"o": [
+[
+"15",
+0
+],
+[
+"13-14",
+1
+],
+[
+"10-12",
+2
+],
+[
+"6-9",
+3
+],
+[
+"< 6",
+4
+]
+]
+},
+{
+"t": "Kreatinin i mg/dl [mikromol/l] eller diurese",
+"o": [
+[
+"< 1.2 [< 110]",
+0
+],
+[
+"1.2-1.9 [110-170]",
+1
+],
+[
+"2.0-3.4 [171-299]",
+2
+],
+[
+"3,5-4,9 [300-440] eller diurese < 500 ml/døgn",
+3
+],
+[
+"≥ 5,0 [> 440] eller diurese < 200 ml/døgn",
+4
+]
+]
+}
+],
+"res": [
+[
+0,
+1,
+"Ingen betydende dysfunktion",
+"Sepsis er per definition usandsynlig, men revurdér ved mistanke om infektion."
+],
+[
+2,
+6,
+"Organdysfunktion",
+"Ved akut stigning på ≥ 2 point pga. infektion: sepsis. Antibiotika, laktat, væske, fokussanering."
+],
+[
+7,
+9,
+"Moderat til svær dysfunktion",
+"Sepsis med flere påvirkede organer: vurdering til intensiv."
+],
+[
+10,
+24,
+"Svært multiorgansvigt",
+"Intensiv nu. Meget høj mortalitet."
+]
+],
+"note": "Det afgørende er ændringen fra habitualniveau (antag 0 uden kendt sygdom). En stigning ≥ 2 point giver ca. 10 % hospitalsmortalitet. En opdateret SOFA-2 med andre grænser blev publiceret i 2025: dette er den originale, som bruges i Sepsis-3-definitionen.",
+"ref": "Vincent 1996; Sepsis-3 2016"
+},
+{
+"id": "s12",
+"n": "NEWS2",
+"cat": "shock",
+"use": "Tidlig opsporing af forværring",
+"items": [
+{
+"t": "Respirationsfrekvens pr. min",
+"o": [
+[
+"12-20",
+0
+],
+[
+"9-11",
+1
+],
+[
+"21-24",
+2
+],
+[
+"≤ 8",
+3
+],
+[
+"≥ 25",
+3
+]
+]
+},
+{
+"t": "SpO2: skala 1 til de fleste patienter, skala 2 kun ved bekræftet hyperkapnisk respirationssvigt (mål 88-92 %)",
+"o": [
+[
+"Skala 1: ≥ 96 %",
+0
+],
+[
+"Skala 1: 94-95 %",
+1
+],
+[
+"Skala 1: 92-93 %",
+2
+],
+[
+"Skala 1: ≤ 91 %",
+3
+],
+[
+"Skala 2: 88-92 %, eller ≥ 93 % uden ilt",
+0
+],
+[
+"Skala 2: 86-87 %, eller 93-94 % med ilt",
+1
+],
+[
+"Skala 2: 84-85 %, eller 95-96 % med ilt",
+2
+],
+[
+"Skala 2: ≤ 83 %, eller ≥ 97 % med ilt",
+3
+]
+]
+},
+{
+"t": "Luft eller ilt",
+"o": [
+[
+"Atmosfærisk luft",
+0
+],
+[
+"Ilttilskud",
+2
+]
+]
+},
+{
+"t": "Systolisk BT i mmHg",
+"o": [
+[
+"111-219",
+0
+],
+[
+"101-110",
+1
+],
+[
+"91-100",
+2
+],
+[
+"≤ 90",
+3
+],
+[
+"≥ 220",
+3
+]
+]
+},
+{
+"t": "Puls pr. min",
+"o": [
+[
+"51-90",
+0
+],
+[
+"41-50",
+1
+],
+[
+"91-110",
+1
+],
+[
+"111-130",
+2
+],
+[
+"≤ 40",
+3
+],
+[
+"≥ 131",
+3
+]
+]
+},
+{
+"t": "Bevidsthed",
+"o": [
+[
+"Vågen",
+0
+],
+[
+"Nyopstået konfusion, reagerer kun på tiltale eller smerte, eller reagerer ikke",
+3
+]
+]
+},
+{
+"t": "Temperatur",
+"o": [
+[
+"36,1-38,0 °C",
+0
+],
+[
+"35,1-36,0 °C",
+1
+],
+[
+"38,1-39,0 °C",
+1
+],
+[
+"≥ 39,1 °C",
+2
+],
+[
+"≤ 35,0 °C",
+3
+]
+]
+}
+],
+"res": [
+[
+0,
+4,
+"Lav",
+"Monitorering på sengeafsnit: hver 12. time ved 0 point, hver 4.-6. time ved 1-4. Scorer en enkelt parameter 3: hurtigt lægetilsyn og kontrol hver time."
+],
+[
+5,
+6,
+"Mellem",
+"Hurtigt lægetilsyn. Værdier mindst hver time. Tænk på sepsis."
+],
+[
+7,
+20,
+"Høj",
+"Akut vurdering ved intensivt team (MAT). Kontinuerlig monitorering."
+]
+],
+"note": "Ikke til patienter under 16 år eller gravide.",
+"ref": "Royal College of Physicians 2017"
+},
+{
+"id": "s13",
+"n": "Glasgow-Blatchford-score",
+"cat": "gastro",
+"use": "Øvre GI-blødning: hvem kan tage hjem",
+"items": [
+{
+"t": "BUN i mg/dl [karbamid i mmol/l]",
+"o": [
+[
+"< 18.2 [< 6.5]",
+0
+],
+[
+"18.2-22.3 [6.5-7.9]",
+2
+],
+[
+"22.4-27.9 [8.0-9.9]",
+3
+],
+[
+"28-69.9 [10.0-24.9]",
+4
+],
+[
+"≥ 70 [≥ 25]",
+6
+]
+]
+},
+{
+"t": "Hæmoglobin i g/dl",
+"o": [
+[
+"Mand ≥ 13 eller kvinde ≥ 12",
+0
+],
+[
+"Mand 12,0-12,9",
+1
+],
+[
+"Mand 10,0-11,9",
+3
+],
+[
+"Mand < 10",
+6
+],
+[
+"Kvinde 10,0-11,9",
+1
+],
+[
+"Kvinde < 10",
+6
+]
+]
+},
+{
+"t": "Systolisk BT i mmHg",
+"o": [
+[
+"≥ 110",
+0
+],
+[
+"100-109",
+1
+],
+[
+"90-99",
+2
+],
+[
+"< 90",
+3
+]
+]
+},
+{
+"t": "Puls ≥ 100/min",
+"o": [
+[
+"Nej",
+0
+],
+[
+"Ja",
+1
+]
+]
+},
+{
+"t": "Melæna",
+"o": [
+[
+"Nej",
+0
+],
+[
+"Ja",
+1
+]
+]
+},
+{
+"t": "Synkope",
+"o": [
+[
+"Nej",
+0
+],
+[
+"Ja",
+2
+]
+]
+},
+{
+"t": "Leversygdom",
+"o": [
+[
+"Nej",
+0
+],
+[
+"Ja",
+2
+]
+]
+},
+{
+"t": "Hjerteinsufficiens",
+"o": [
+[
+"Nej",
+0
+],
+[
+"Ja",
+2
+]
+]
+}
+],
+"res": [
+[
+0,
+1,
+"Meget lav risiko",
+"Udskriv med tidlig ambulant endoskopi, hvis der ikke er anden indlæggelsesgrund."
+],
+[
+2,
+6,
+"Skal indlægges",
+"PPI, resuscitering og endoskopi inden for 24 timer."
+],
+[
+7,
+23,
+"Høj risiko",
+"Høj sandsynlighed for behov for endoskopisk behandling eller transfusion. Monitoreret seng, resuscitér, endoskopi inden for 24 timer, når patienten er stabil."
+]
+],
+"note": "Den eneste validerede grænse for udskrivelse er 0-1.",
+"ref": "Blatchford 2000; Stanley 2017; ESGE 2021; ACG 2021"
+},
+{
+"id": "s14",
+"n": "Canadian CT Head Rule",
+"cat": "trauma",
+"use": "Let hovedtraume: hvem skal have CT",
+"items": [
+{
+"t": "GCS < 15 ved 2 timer efter traumet (høj risiko)",
+"o": [
+[
+"Nej",
+0
+],
+[
+"Ja",
+1
+]
+]
+},
+{
+"t": "Mistanke om åben fraktur eller impressionsfraktur (høj risiko)",
+"o": [
+[
+"Nej",
+0
+],
+[
+"Ja",
+1
+]
+]
+},
+{
+"t": "Tegn på basis cranii-fraktur (høj risiko)",
+"o": [
+[
+"Nej",
+0
+],
+[
+"Ja",
+1
+]
+]
+},
+{
+"t": "Opkastning ≥ 2 gange (høj risiko)",
+"o": [
+[
+"Nej",
+0
+],
+[
+"Ja",
+1
+]
+]
+},
+{
+"t": "Alder ≥ 65 år (høj risiko)",
+"o": [
+[
+"Nej",
+0
+],
+[
+"Ja",
+1
+]
+]
+},
+{
+"t": "Amnesi ≥ 30 min før traumet (mellem risiko)",
+"o": [
+[
+"Nej",
+0
+],
+[
+"Ja",
+1
+]
+]
+},
+{
+"t": "Farlig mekanisme: påkørt fodgænger, slynget ud, fald > 1 m eller 5 trin (mellem risiko)",
+"o": [
+[
+"Nej",
+0
+],
+[
+"Ja",
+1
+]
+]
+}
+],
+"res": [
+[
+0,
+0,
+"CT ikke nødvendig",
+"Udskriv med skriftlige faresignaler og ledsager, hvis vurderingen i øvrigt er normal."
+],
+[
+1,
+7,
+"CT indiceret",
+"Bestil CT af cerebrum. Højrisikokriterier forudsiger neurokirurgisk intervention."
+]
+],
+"note": "Kun ved GCS 13-15 med bevidnet bevidsthedstab, amnesi eller desorientering. Gælder ikke ved AK-behandling, blødningsforstyrrelse, kramper, fokale udfald, graviditet eller alder < 16: tag direkte stilling til CT.",
+"ref": "Stiell 2001"
+},
+{
+"id": "s15",
+"n": "Canadian C-Spine Rule",
+"cat": "trauma",
+"use": "Billeddiagnostik af columna cervicalis hos vågen, stabil traumepatient",
+"items": [
+{
+"t": "Alder ≥ 65 år",
+"o": [
+[
+"Nej",
+0
+],
+[
+"Ja",
+1
+]
+]
+},
+{
+"t": "Farlig mekanisme: fald ≥ 1 m eller 5 trin, aksialt tryk, højhastighedsulykke, rulning, slynget ud, motoriseret fritidskøretøj, cykelkollision",
+"o": [
+[
+"Nej",
+0
+],
+[
+"Ja",
+1
+]
+]
+},
+{
+"t": "Paræstesier i ekstremiteterne",
+"o": [
+[
+"Nej",
+0
+],
+[
+"Ja",
+1
+]
+]
+},
+{
+"t": "INGEN lavrisikofaktor til stede. Lavrisikofaktorer: simpel påkørsel bagfra, sidder op i akutmodtagelsen, har gået på et tidspunkt, sent indsættende nakkesmerter, ingen midtlinjeømhed",
+"o": [
+[
+"Nej",
+0
+],
+[
+"Ja",
+1
+]
+]
+},
+{
+"t": "Kan ikke aktivt rotere nakken 45° til venstre og højre",
+"o": [
+[
+"Nej",
+0
+],
+[
+"Ja",
+1
+]
+]
+}
+],
+"res": [
+[
+0,
+0,
+"Billeddiagnostik ikke nødvendig",
+"Fjern halskraven."
+],
+[
+1,
+5,
+"Billeddiagnostik af columna cervicalis",
+"Bevar immobiliseringen, og bestil CT."
+]
+],
+"note": "Kun ved GCS 15 og stabil patient. Test ikke rotation ved en højrisikofaktor eller uden lavrisikofaktor: billeder først. Ikke ved kendt rygsygdom, tidligere halskirurgi, akut paralyse, graviditet eller alder < 16.",
+"ref": "Stiell 2001"
+},
+{
+"id": "s16",
+"n": "NEXUS-kriterierne",
+"cat": "trauma",
+"use": "Billeddiagnostik af columna cervicalis ved stumpt traume",
+"items": [
+{
+"t": "Midtlinjeømhed over columna cervicalis",
+"o": [
+[
+"Nej",
+0
+],
+[
+"Ja",
+1
+]
+]
+},
+{
+"t": "Fokalt neurologisk udfald",
+"o": [
+[
+"Nej",
+0
+],
+[
+"Ja",
+1
+]
+]
+},
+{
+"t": "Påvirket vågenhed",
+"o": [
+[
+"Nej",
+0
+],
+[
+"Ja",
+1
+]
+]
+},
+{
+"t": "Intoksikation",
+"o": [
+[
+"Nej",
+0
+],
+[
+"Ja",
+1
+]
+]
+},
+{
+"t": "Smertefuld distraherende skade",
+"o": [
+[
+"Nej",
+0
+],
+[
+"Ja",
+1
+]
+]
+}
+],
+"res": [
+[
+0,
+0,
+"Billeddiagnostik ikke nødvendig",
+"Columna cervicalis kan frikendes klinisk."
+],
+[
+1,
+5,
+"Billeddiagnostik af columna cervicalis",
+"Bevar immobiliseringen, og bestil CT."
+]
+],
+"note": "Mindre pålidelig over 65 år: vær liberal med CT.",
+"ref": "Hoffman 2000"
+},
+{
+"id": "s17",
+"n": "Ottawa-reglerne for ankel og fod",
+"cat": "trauma",
+"use": "Forstuvet ankel eller fod: hvem skal have røntgen",
+"items": [
+{
+"t": "Knogleømhed ved bagkanten eller spidsen af laterale malleol (distale 6 cm)",
+"o": [
+[
+"Nej",
+0
+],
+[
+"Ja",
+1
+]
+]
+},
+{
+"t": "Knogleømhed ved bagkanten eller spidsen af mediale malleol (distale 6 cm)",
+"o": [
+[
+"Nej",
+0
+],
+[
+"Ja",
+1
+]
+]
+},
+{
+"t": "Knogleømhed ved basis af femte metatars",
+"o": [
+[
+"Nej",
+0
+],
+[
+"Ja",
+1
+]
+]
+},
+{
+"t": "Knogleømhed over os naviculare",
+"o": [
+[
+"Nej",
+0
+],
+[
+"Ja",
+1
+]
+]
+},
+{
+"t": "Kan ikke tage 4 skridt, hverken umiddelbart efter skaden eller i akutmodtagelsen",
+"o": [
+[
+"Nej",
+0
+],
+[
+"Ja",
+1
+]
+]
+}
+],
+"res": [
+[
+0,
+0,
+"Røntgen ikke nødvendig",
+"Behandl som distorsion: kompression, tidlig belastning, analgetika. Kontrol ved manglende gang efter 5-7 dage."
+],
+[
+1,
+5,
+"Røntgen indiceret",
+"Malleolømhed → røntgen af ankel. Ømhed i mellemfoden → røntgen af fod. Kan ikke støtte → røntgen af det smertende område."
+]
+],
+"note": "Forudsætter smerter i malleolområdet eller mellemfoden. Upålidelig ved intoksikation, neuropati, anden distraherende skade eller udtalt hævelse.",
+"ref": "Stiell 1992, 1994"
+},
+{
+"id": "s18",
+"n": "Ottawa-reglen for knæ",
+"cat": "trauma",
+"use": "Knæskade: hvem skal have røntgen",
+"items": [
+{
+"t": "Alder ≥ 55 år",
+"o": [
+[
+"Nej",
+0
+],
+[
+"Ja",
+1
+]
+]
+},
+{
+"t": "Isoleret ømhed over patella",
+"o": [
+[
+"Nej",
+0
+],
+[
+"Ja",
+1
+]
+]
+},
+{
+"t": "Ømhed over caput fibulae",
+"o": [
+[
+"Nej",
+0
+],
+[
+"Ja",
+1
+]
+]
+},
+{
+"t": "Kan ikke flektere til 90°",
+"o": [
+[
+"Nej",
+0
+],
+[
+"Ja",
+1
+]
+]
+},
+{
+"t": "Kan ikke tage 4 skridt, hverken umiddelbart efter skaden eller i akutmodtagelsen",
+"o": [
+[
+"Nej",
+0
+],
+[
+"Ja",
+1
+]
+]
+}
+],
+"res": [
+[
+0,
+0,
+"Røntgen ikke nødvendig",
+"Bløddelsskade: analgetika og kontrol om 5-7 dage. Undersøg ligamenter og ekstensorapparat."
+],
+[
+1,
+5,
+"Røntgen indiceret",
+"Bestil røntgen af knæ."
+]
+],
+"note": "Til akutte skader < 7 dage gamle. Normalt røntgen udelukker ikke knæluksation med karskade: tjek pulsene.",
+"ref": "Stiell 1995"
+},
+{
+"id": "s19",
+"n": "Alvarado-score",
+"cat": "cirugia",
+"use": "Mistanke om appendicitis",
+"items": [
+{
+"t": "Smerter vandret til højre fossa iliaca",
+"o": [
+[
+"Nej",
+0
+],
+[
+"Ja",
+1
+]
+]
+},
+{
+"t": "Anoreksi (eller ketonstoffer i urinen)",
+"o": [
+[
+"Nej",
+0
+],
+[
+"Ja",
+1
+]
+]
+},
+{
+"t": "Kvalme eller opkastning",
+"o": [
+[
+"Nej",
+0
+],
+[
+"Ja",
+1
+]
+]
+},
+{
+"t": "Ømhed i højre fossa iliaca",
+"o": [
+[
+"Nej",
+0
+],
+[
+"Ja",
+2
+]
+]
+},
+{
+"t": "Slipømhed",
+"o": [
+[
+"Nej",
+0
+],
+[
+"Ja",
+1
+]
+]
+},
+{
+"t": "Temperatur ≥ 37,3 °C",
+"o": [
+[
+"Nej",
+0
+],
+[
+"Ja",
+1
+]
+]
+},
+{
+"t": "Leukocytter > 10.000/mm³",
+"o": [
+[
+"Nej",
+0
+],
+[
+"Ja",
+2
+]
+]
+},
+{
+"t": "Neutrofile > 75 % (venstreforskydning)",
+"o": [
+[
+"Nej",
+0
+],
+[
+"Ja",
+1
+]
+]
+}
+],
+"res": [
+[
+0,
+4,
+"Lav sandsynlighed",
+"Led efter en anden diagnose. Udskriv kun med revurdering inden for 12-24 timer."
+],
+[
+5,
+6,
+"Intermediær",
+"Ultralyd eller CT og observation."
+],
+[
+7,
+10,
+"Høj sandsynlighed",
+"Kirurgisk tilsyn, faste, analgetika, antibiotika. Billeddiagnostik hos de fleste voksne."
+]
+],
+"note": "Overvurderer hos kvinder: altid graviditetstest, og tænk på gynækologiske årsager. Mindre pålidelig hos ældre: vær liberal med CT.",
+"ref": "Alvarado 1986; WSES 2020"
+},
+{
+"id": "s20",
+"n": "BISAP",
+"cat": "gastro",
+"use": "Akut pankreatitis: tidlig sværhedsgrad",
+"items": [
+{
+"t": "BUN > 25 mg/dl (karbamid > 8,9 mmol/l)",
+"o": [
+[
+"Nej",
+0
+],
+[
+"Ja",
+1
+]
+]
+},
+{
+"t": "Påvirket mental status (GCS < 15)",
+"o": [
+[
+"Nej",
+0
+],
+[
+"Ja",
+1
+]
+]
+},
+{
+"t": "SIRS: 2 eller flere kriterier",
+"o": [
+[
+"Nej",
+0
+],
+[
+"Ja",
+1
+]
+]
+},
+{
+"t": "Alder > 60 år",
+"o": [
+[
+"Nej",
+0
+],
+[
+"Ja",
+1
+]
+]
+},
+{
+"t": "Pleuraeffusion på billeddiagnostik",
+"o": [
+[
+"Nej",
+0
+],
+[
+"Ja",
+1
+]
+]
+}
+],
+"res": [
+[
+0,
+2,
+"Lavere risiko",
+"Sengeafsnit: moderat væske, analgetika, tidlig oral ernæring. Gentag efter 24-48 timer."
+],
+[
+3,
+5,
+"Høj risiko",
+"Højere risiko for organsvigt og død: monitoreret seng og vurdering til intensiv."
+]
+],
+"note": "Bruger data fra de første 24 timer. SIRS: temperatur < 36 eller > 38 °C, puls > 90, respirationsfrekvens > 20 eller PaCO2 < 32 mmHg, leukocytter < 4.000 eller > 12.000 eller > 10 % stavkernede.",
+"ref": "Wu 2008"
+},
+{
+"id": "s21",
+"n": "CIWA-Ar",
+"cat": "toxi",
+"use": "Sværhedsgrad af alkoholabstinenser",
+"items": [
+{
+"t": "Kvalme og opkastning",
+"o": [
+[
+"Ingen",
+0
+],
+[
+"Let kvalme, ingen opkastning",
+1
+],
+[
+"Mellem let og intermitterende kvalme: 2",
+2
+],
+[
+"Mellem let og intermitterende kvalme: 3",
+3
+],
+[
+"Intermitterende kvalme med tørre opkastninger",
+4
+],
+[
+"Mellem intermitterende og konstant: 5",
+5
+],
+[
+"Mellem intermitterende og konstant: 6",
+6
+],
+[
+"Konstant kvalme, hyppig opkastning",
+7
+]
+]
+},
+{
+"t": "Tremor, strakte arme",
+"o": [
+[
+"Ingen",
+0
+],
+[
+"Ikke synlig, kan føles mod fingerspidserne",
+1
+],
+[
+"Mellem følelig og moderat: 2",
+2
+],
+[
+"Mellem følelig og moderat: 3",
+3
+],
+[
+"Moderat med strakte arme",
+4
+],
+[
+"Mellem moderat og svær: 5",
+5
+],
+[
+"Mellem moderat og svær: 6",
+6
+],
+[
+"Svær, også uden strakte arme",
+7
+]
+]
+},
+{
+"t": "Svedtendens",
+"o": [
+[
+"Ingen synlig sved",
+0
+],
+[
+"Knap mærkbar, fugtige håndflader",
+1
+],
+[
+"Mellem fugtige håndflader og svedperler: 2",
+2
+],
+[
+"Mellem fugtige håndflader og svedperler: 3",
+3
+],
+[
+"Svedperler på panden",
+4
+],
+[
+"Mellem svedperler og drivvåd: 5",
+5
+],
+[
+"Mellem svedperler og drivvåd: 6",
+6
+],
+[
+"Drivvåd af sved",
+7
+]
+]
+},
+{
+"t": "Angst",
+"o": [
+[
+"Ingen, rolig",
+0
+],
+[
+"Let ængstelig",
+1
+],
+[
+"Mellem let og moderat: 2",
+2
+],
+[
+"Mellem let og moderat: 3",
+3
+],
+[
+"Moderat ængstelig eller på vagt",
+4
+],
+[
+"Mellem moderat og panik: 5",
+5
+],
+[
+"Mellem moderat og panik: 6",
+6
+],
+[
+"Akut panik",
+7
+]
+]
+},
+{
+"t": "Uro",
+"o": [
+[
+"Normal aktivitet",
+0
+],
+[
+"Lidt mere end normalt",
+1
+],
+[
+"Mellem let og moderat: 2",
+2
+],
+[
+"Mellem let og moderat: 3",
+3
+],
+[
+"Moderat urolig og rastløs",
+4
+],
+[
+"Mellem moderat og svær: 5",
+5
+],
+[
+"Mellem moderat og svær: 6",
+6
+],
+[
+"Går konstant frem og tilbage eller kaster sig rundt",
+7
+]
+]
+},
+{
+"t": "Taktile forstyrrelser (kløe, prikken og stikken, brænden)",
+"o": [
+[
+"Ingen",
+0
+],
+[
+"Meget let",
+1
+],
+[
+"Let",
+2
+],
+[
+"Moderat",
+3
+],
+[
+"Moderat svære hallucinationer",
+4
+],
+[
+"Svære hallucinationer",
+5
+],
+[
+"Ekstremt svære hallucinationer",
+6
+],
+[
+"Konstante hallucinationer",
+7
+]
+]
+},
+{
+"t": "Auditive forstyrrelser",
+"o": [
+[
+"Ingen",
+0
+],
+[
+"Meget let",
+1
+],
+[
+"Let",
+2
+],
+[
+"Moderat",
+3
+],
+[
+"Moderat svære hallucinationer",
+4
+],
+[
+"Svære hallucinationer",
+5
+],
+[
+"Ekstremt svære hallucinationer",
+6
+],
+[
+"Konstante hallucinationer",
+7
+]
+]
+},
+{
+"t": "Visuelle forstyrrelser",
+"o": [
+[
+"Ingen",
+0
+],
+[
+"Meget let",
+1
+],
+[
+"Let",
+2
+],
+[
+"Moderat",
+3
+],
+[
+"Moderat svære hallucinationer",
+4
+],
+[
+"Svære hallucinationer",
+5
+],
+[
+"Ekstremt svære hallucinationer",
+6
+],
+[
+"Konstante hallucinationer",
+7
+]
+]
+},
+{
+"t": "Hovedpine eller trykken i hovedet",
+"o": [
+[
+"Ingen",
+0
+],
+[
+"Meget let",
+1
+],
+[
+"Let",
+2
+],
+[
+"Moderat",
+3
+],
+[
+"Moderat svær",
+4
+],
+[
+"Svær",
+5
+],
+[
+"Meget svær",
+6
+],
+[
+"Ekstremt svær",
+7
+]
+]
+},
+{
+"t": "Orientering",
+"o": [
+[
+"Orienteret, kan lægge tal sammen i serie",
+0
+],
+[
+"Kan ikke lægge sammen i serie eller er usikker på datoen",
+1
+],
+[
+"Tager højst 2 dage fejl af datoen",
+2
+],
+[
+"Tager mere end 2 dage fejl af datoen",
+3
+],
+[
+"Desorienteret i sted eller egne data",
+4
+]
+]
+}
+],
+"res": [
+[
+0,
+9,
+"Let",
+"Thiamin, væske, revurdér hver 4.-6. time. Mange instrukser giver benzodiazepin allerede fra 8 point."
+],
+[
+10,
+18,
+"Moderat",
+"Symptomstyret benzodiazepin: diazepam 10 mg p.o. eller lorazepam 2 mg ved leversygdom eller høj alder. Revurdér om 1 time."
+],
+[
+19,
+67,
+"Svær",
+"Hurtig opmætning med benzodiazepin, monitoreret seng. Vurdér intensiv ved delirium, kramper eller manglende respons."
+]
+],
+"note": "Kræver en patient, der kan kommunikere. Stiller ikke diagnosen: udeluk først infektion, hovedtraume og hypoglykæmi. Tidligere kramper eller delirium tremens: behandl også ved lav score.",
+"ref": "Sullivan 1989; ASAM 2020"
+},
+{
+"id": "s22",
+"n": "ABCD2",
+"cat": "neuro",
+"use": "Tidlig risiko for apopleksi efter TCI",
+"items": [
+{
+"t": "Alder ≥ 60 år",
+"o": [
+[
+"Nej",
+0
+],
+[
+"Ja",
+1
+]
+]
+},
+{
+"t": "BT ≥ 140/90 mmHg ved ankomst",
+"o": [
+[
+"Nej",
+0
+],
+[
+"Ja",
+1
+]
+]
+},
+{
+"t": "Kliniske fund",
+"o": [
+[
+"Andet",
+0
+],
+[
+"Taleforstyrrelse uden parese",
+1
+],
+[
+"Ensidig parese",
+2
+]
+]
+},
+{
+"t": "Varighed",
+"o": [
+[
+"< 10 min",
+0
+],
+[
+"10-59 min",
+1
+],
+[
+"≥ 60 min",
+2
+]
+]
+},
+{
+"t": "Diabetes",
+"o": [
+[
+"Nej",
+0
+],
+[
+"Ja",
+1
+]
+]
+}
+],
+"res": [
+[
+0,
+3,
+"Lavere score",
+"Kræver stadig billeder af hjerne og kar og specialistvurdering inden for 24 timer ved nylig TCI. ASA."
+],
+[
+4,
+5,
+"Moderat risiko",
+"Billeddiagnostik og karundersøgelse i dag. Dobbelt trombocythæmning i 21 dage ved start inden for 24 timer og uden blødningsrisiko."
+],
+[
+6,
+7,
+"Høj risiko",
+"Indlæg eller observér. Samme billeddiagnostik og dobbelt trombocythæmning."
+]
+],
+"note": "Apopleksi efter 2 dage: 1,0 %, 4,1 % og 8,1 %. Udskriv ikke på scoren alene: carotisstenose og AFLI indgår ikke. Ved AFLI gives i stedet antikoagulation.",
+"ref": "Johnston 2007; AHA/ASA 2021; NICE NG128"
+},
+{
+"id": "s23",
+"n": "Hunt og Hess-skalaen",
+"cat": "neuro",
+"use": "Klinisk sværhedsgrad af subaraknoidalblødning",
+"items": [
+{
+"t": "Værste kliniske tilstand",
+"o": [
+[
+"Asymptomatisk eller let hovedpine og let nakkestivhed",
+1
+],
+[
+"Moderat til svær hovedpine, nakkestivhed, ingen udfald bortset fra kranienerveparese",
+2
+],
+[
+"Døsig, konfus eller let fokalt udfald",
+3
+],
+[
+"Stupor, moderat til svær hemiparese",
+4
+],
+[
+"Dybt koma, decerebreringsstilling",
+5
+]
+]
+}
+],
+"res": [
+[
+1,
+2,
+"God grad",
+"Kontrollér BT og smerter, nimodipin, akut neurokirurgi og tidlig aneurismebehandling."
+],
+[
+3,
+3,
+"Intermediær grad",
+"Intensiv. Gentag CT ved forværring: led efter hydrocephalus og reblødning."
+],
+[
+4,
+5,
+"Dårlig grad",
+"Sikr luftvejen, intensiv, akut ventrikeldræn ved hydrocephalus. Undlad ikke behandling alene ud fra graden."
+]
+],
+"note": "Gradér efter den initiale resuscitering.",
+"ref": "Hunt and Hess 1968; AHA/ASA 2023"
+},
+{
+"id": "s24",
+"n": "Canadian Syncope Risk Score",
+"cat": "cardio",
+"use": "30-dages risiko efter synkope",
+"items": [
+{
+"t": "Disposition for vasovagal synkope (varmt rum, langvarig ståen, frygt, smerter eller følelser)",
+"o": [
+[
+"Nej",
+0
+],
+[
+"Ja",
+-1
+]
+]
+},
+{
+"t": "Tidligere hjertesygdom",
+"o": [
+[
+"Nej",
+0
+],
+[
+"Ja",
+1
+]
+]
+},
+{
+"t": "Et systolisk BT < 90 eller > 180 mmHg",
+"o": [
+[
+"Nej",
+0
+],
+[
+"Ja",
+2
+]
+]
+},
+{
+"t": "Troponin over 99. percentil",
+"o": [
+[
+"Nej",
+0
+],
+[
+"Ja",
+2
+]
+]
+},
+{
+"t": "Abnorm QRS-akse (< -30° eller > 100°)",
+"o": [
+[
+"Nej",
+0
+],
+[
+"Ja",
+1
+]
+]
+},
+{
+"t": "QRS > 130 ms",
+"o": [
+[
+"Nej",
+0
+],
+[
+"Ja",
+1
+]
+]
+},
+{
+"t": "Korrigeret QT > 480 ms",
+"o": [
+[
+"Nej",
+0
+],
+[
+"Ja",
+2
+]
+]
+},
+{
+"t": "Diagnose ved afslutning i akutmodtagelsen",
+"o": [
+[
+"Hverken vasovagal eller kardiel",
+0
+],
+[
+"Vasovagal synkope",
+-2
+],
+[
+"Kardiel synkope",
+2
+]
+]
+}
+],
+"res": [
+[
+-3,
+-2,
+"Meget lav risiko",
+"Udskriv med rådgivning."
+],
+[
+-1,
+0,
+"Lav risiko",
+"Udskriv med vanlig opfølgning."
+],
+[
+1,
+3,
+"Mellem risiko",
+"Observér, eller arrangér hurtig ambulant monitorering, fælles beslutning."
+],
+[
+4,
+5,
+"Høj risiko",
+"Indlæg med telemetri og kardiologisk vurdering."
+],
+[
+6,
+11,
+"Meget høj risiko",
+"Indlæg med kontinuerlig monitorering. Akut kardiologisk tilsyn."
+]
+],
+"note": "Brug kun, når ingen alvorlig årsag er fundet i akutmodtagelsen. Troponin kun ved klinisk indikation: er det ikke bestilt, 0 point. Hjertesygdom: koronar, klap, kardiomyopati, hjerteinsufficiens eller arytmi.",
+"ref": "Thiruganasambandamoorthy 2016, 2020"
+},
+{
+"id": "s25",
+"n": "Forenklet PESI",
+"cat": "pneumo",
+"use": "Bekræftet LE: tidlig mortalitet og ambulant behandling",
+"items": [
+{
+"t": "Alder > 80 år",
+"o": [
+[
+"Nej",
+0
+],
+[
+"Ja",
+1
+]
+]
+},
+{
+"t": "Cancer",
+"o": [
+[
+"Nej",
+0
+],
+[
+"Ja",
+1
+]
+]
+},
+{
+"t": "Kronisk hjerteinsufficiens eller kronisk lungesygdom",
+"o": [
+[
+"Nej",
+0
+],
+[
+"Ja",
+1
+]
+]
+},
+{
+"t": "Hjertefrekvens ≥ 110/min",
+"o": [
+[
+"Nej",
+0
+],
+[
+"Ja",
+1
+]
+]
+},
+{
+"t": "Systolisk BT < 100 mmHg",
+"o": [
+[
+"Nej",
+0
+],
+[
+"Ja",
+1
+]
+]
+},
+{
+"t": "SpO2 < 90 %",
+"o": [
+[
+"Nej",
+0
+],
+[
+"Ja",
+1
+]
+]
+}
+],
+"res": [
+[
+0,
+0,
+"Lav risiko",
+"30-dages mortalitet ca. 1 %. Hjemmebehandling, hvis ingen højresidig dysfunktion, ingen blødningsrisiko og god støtte."
+],
+[
+1,
+6,
+"Ikke lav risiko",
+"30-dages mortalitet ca. 11 %. Indlæg. Troponin og billeddiagnostik af højre ventrikel."
+]
+],
+"note": "Shock eller vedvarende hypotension er højrisiko-LE uanset score: vurdér reperfusion.",
+"ref": "Jimenez 2010; ESC 2019"
+},
+{
+"id": "s26",
+"n": "TIMI-score for UAP/NSTEMI",
+"cat": "cardio",
+"use": "Risiko ved akut koronart syndrom uden ST-elevation",
+"items": [
+{
+"t": "Alder ≥ 65 år",
+"o": [
+[
+"Nej",
+0
+],
+[
+"Ja",
+1
+]
+]
+},
+{
+"t": "≥ 3 koronare risikofaktorer",
+"o": [
+[
+"Nej",
+0
+],
+[
+"Ja",
+1
+]
+]
+},
+{
+"t": "Kendt koronarstenose ≥ 50 %",
+"o": [
+[
+"Nej",
+0
+],
+[
+"Ja",
+1
+]
+]
+},
+{
+"t": "ASA inden for de seneste 7 dage",
+"o": [
+[
+"Nej",
+0
+],
+[
+"Ja",
+1
+]
+]
+},
+{
+"t": "≥ 2 anginaanfald inden for de seneste 24 timer",
+"o": [
+[
+"Nej",
+0
+],
+[
+"Ja",
+1
+]
+]
+},
+{
+"t": "ST-deviation ≥ 0,5 mm",
+"o": [
+[
+"Nej",
+0
+],
+[
+"Ja",
+1
+]
+]
+},
+{
+"t": "Forhøjede hjertemarkører",
+"o": [
+[
+"Nej",
+0
+],
+[
+"Ja",
+1
+]
+]
+}
+],
+"res": [
+[
+0,
+2,
+"Lav risiko",
+"Serielt EKG og troponin. Tillader ikke i sig selv udskrivelse."
+],
+[
+3,
+4,
+"Intermediær risiko",
+"Indlæg, antitrombotisk behandling, oftest tidlig invasiv strategi."
+],
+[
+5,
+7,
+"Høj risiko",
+"Indlæg på hjerteafsnit. Tidlig KAG, inden for 24 timer."
+]
+],
+"note": "Hændelser inden for 14 dage: 0-1 point 4,7 %, 2 point 8,3 %, 3 point 13,2 %, 4 point 19,9 %, 5 point 26,2 %, 6-7 point 40,9 %. Ustabilitet eller refraktære smerter: straks KAG uanset score.",
+"ref": "Antman 2000"
+},
+{
+"id": "s27",
+"n": "Killip-klassifikation",
+"cat": "cardio",
+"use": "Hjerteinsufficiens ved myokardieinfarkt",
+"items": [
+{
+"t": "Kliniske fund",
+"o": [
+[
+"I: ingen tegn på hjerteinsufficiens",
+1
+],
+[
+"II: krepitation i nedre halvdel af lungerne, tredje hjertelyd eller halsvenestase",
+2
+],
+[
+"III: akut lungeødem",
+3
+],
+[
+"IV: kardiogent shock",
+4
+]
+]
+}
+],
+"res": [
+[
+1,
+1,
+"Klasse I",
+"Vanlig infarktbehandling og reperfusion."
+],
+[
+2,
+2,
+"Klasse II",
+"Loop-diuretikum ved stase. Undgå tidlig i.v. betablokker."
+],
+[
+3,
+3,
+"Klasse III",
+"NIV, nitrater hvis BT tillader det, diuretikum. Akut KAG."
+],
+[
+4,
+4,
+"Klasse IV",
+"Akut revaskularisering uanset tid fra debut. Noradrenalin, ekko, intensiv."
+]
+],
+"note": "Den oprindelige mortalitet fra 1967 var 6 %, 17 %, 38 % og 81 %. Den er langt lavere i dag, men rangordenen gælder stadig.",
+"ref": "Killip and Kimball 1967"
+},
+{
+"id": "s28",
+"n": "Child-Pugh",
+"cat": "gastro",
+"use": "Sværhedsgrad af cirrose",
+"items": [
+{
+"t": "Bilirubin i mg/dl [mikromol/l]",
+"o": [
+[
+"< 2 [< 34]",
+1
+],
+[
+"2-3 [34-51]",
+2
+],
+[
+"> 3 [> 51]",
+3
+]
+]
+},
+{
+"t": "Albumin",
+"o": [
+[
+"> 3,5 g/dl",
+1
+],
+[
+"2,8-3,5 g/dl",
+2
+],
+[
+"< 2,8 g/dl",
+3
+]
+]
+},
+{
+"t": "INR",
+"o": [
+[
+"< 1.7",
+1
+],
+[
+"1.7-2.3",
+2
+],
+[
+"> 2.3",
+3
+]
+]
+},
+{
+"t": "Ascites",
+"o": [
+[
+"Ingen",
+1
+],
+[
+"Let eller medicinsk kontrolleret",
+2
+],
+[
+"Moderat til svær eller refraktær",
+3
+]
+]
+},
+{
+"t": "Encefalopati",
+"o": [
+[
+"Ingen",
+1
+],
+[
+"Grad 1-2",
+2
+],
+[
+"Grad 3-4",
+3
+]
+]
+}
+],
+"res": [
+[
+5,
+6,
+"Klasse A",
+"Kompenseret. Vanlig opfølgning."
+],
+[
+7,
+9,
+"Klasse B",
+"Betydelig påvirkning. Justér lægemidler med hepatisk metabolisme."
+],
+[
+10,
+15,
+"Klasse C",
+"Dekompenseret. Undgå NSAID og sedativa. Konferér med hepatolog og transplantationscenter."
+]
+],
+"note": "Ved varicelblødning, klasse C (10-13) eller klasse B > 7 med aktiv blødning ved endoskopi: overvej tidlig TIPS inden for 72 timer.",
+"ref": "Pugh 1973; Baveno VII 2022"
+},
+{
+"id": "s29",
+"n": "RASS",
+"cat": "shock",
+"use": "Sedation og agitation",
+"items": [
+{
+"t": "Observér, tal så til patienten, stimulér derefter",
+"o": [
+[
+"0: vågen og rolig",
+0
+],
+[
+"+4: voldsom, til fare for personalet",
+4
+],
+[
+"+3: meget agiteret, trækker i slanger",
+3
+],
+[
+"+2: agiteret, kæmper mod respiratoren",
+2
+],
+[
+"+1: rastløs, ængstelig",
+1
+],
+[
+"-1: døsig, øjenkontakt > 10 s på tiltale",
+-1
+],
+[
+"-2: let sederet, øjenkontakt < 10 s på tiltale",
+-2
+],
+[
+"-3: bevæger sig eller åbner øjnene på tiltale, ingen øjenkontakt",
+-3
+],
+[
+"-4: intet respons på tiltale, bevæger sig ved fysisk stimulation",
+-4
+],
+[
+"-5: intet respons overhovedet",
+-5
+]
+]
+}
+],
+"res": [
+[
+-5,
+-3,
+"Dyb sedation",
+"Reducér sedation, medmindre dyb sedation er tilsigtet: neuromuskulær blokade, svær ARDS, status epilepticus, forhøjet intrakranielt tryk."
+],
+[
+-2,
+0,
+"Sædvanligt mål",
+"Let sedation eller rolig. Fasthold."
+],
+[
+1,
+1,
+"Rastløs",
+"Led efter smerter, hypoksæmi, fyldt blære, delirium. Analgesi først."
+],
+[
+2,
+4,
+"Agiteret",
+"Beskyt luftvejen og personalet. Korrigér hypoksæmi, smerter og respiratorasynkroni, justér derefter sedationen."
+]
+],
+"note": "Delirium kan ikke vurderes ved -4 eller -5.",
+"ref": "Sessler 2002; PADIS 2018"
+},
+{
+"id": "s30",
+"n": "4AT",
+"cat": "psiq",
+"use": "Delirium på under 2 minutter",
+"items": [
+{
+"t": "Vågenhed",
+"o": [
+[
+"Normal, eller søvnig < 10 s efter vækning og derefter normal",
+0
+],
+[
+"Tydeligt abnorm",
+4
+]
+]
+},
+{
+"t": "AMT4: alder, fødselsdato, sted, årstal",
+"o": [
+[
+"Ingen fejl",
+0
+],
+[
+"1 fejl",
+1
+],
+[
+"2 eller flere fejl eller ikke testbar",
+2
+]
+]
+},
+{
+"t": "Opmærksomhed: årets måneder baglæns",
+"o": [
+[
+"7 måneder eller mere korrekt",
+0
+],
+[
+"Begynder, men < 7 måneder, eller nægter",
+1
+],
+[
+"Ikke testbar: dårlig, døsig, uopmærksom",
+2
+]
+]
+},
+{
+"t": "Akut ændring eller fluktuerende forløb",
+"o": [
+[
+"Nej",
+0
+],
+[
+"Ja",
+4
+]
+]
+}
+],
+"res": [
+[
+0,
+0,
+"Delirium usandsynligt",
+"Svær kognitiv svækkelse også usandsynlig. Gentag ved mangelfuld anamnese, eller hvis patienten ændrer sig."
+],
+[
+1,
+3,
+"Mulig kognitiv svækkelse",
+"Delirium mindre sandsynligt, men ikke udelukket. Spørg de pårørende om habitualtilstanden."
+],
+[
+4,
+12,
+"Muligt delirium",
+"Find årsagen nu: infektion, lægemidler, urinretention, smerter, hypoksæmi, blodsukker, natrium, hovedtraume."
+]
+],
+"note": "Akut ændring: tegn på betydelig ændring i vågenhed, kognition eller mental funktion de seneste 2 uger, fortsat til stede de seneste 24 timer.",
+"ref": "Bellelli 2014; SIGN 157 2019"
+},
+{
+"id": "s31",
+"n": "Shock-indeks",
+"cat": "shock",
+"use": "Skjult hypovolæmi ved traume: puls divideret med systolisk BT",
+"items": [
+{
+"t": "Puls divideret med systolisk BT",
+"o": [
+[
+"< 0.6",
+0
+],
+[
+"0,6 til < 1,0",
+1
+],
+[
+"1,0 til < 1,4",
+2
+],
+[
+"≥ 1.4",
+3
+]
+]
+}
+],
+"res": [
+[
+0,
+0,
+"Intet shock",
+"Bliv ved med at revurdere: udviklingen betyder mere end en enkelt værdi."
+],
+[
+1,
+1,
+"Let shock eller normal",
+"Værdier op til 0,7 er normale i hvile. Over 0,9 leder du aktivt efter blødning."
+],
+[
+2,
+2,
+"Moderat shock",
+"Find og stop blødningen. Blodprodukter klar, tranexamsyre hvis < 3 timer fra traumet."
+],
+[
+3,
+3,
+"Svært shock",
+"Aktivér massiv transfusion og øjeblikkelig blødningskontrol."
+]
+],
+"note": "Pointene angiver kun intervallet. Eksempel: puls 110 og systolisk 100 = 1,1. Falsk lavt ved betablokker, pacemaker, høj alder eller hos atleter. Ved postpartum-blødning er ≥ 0,9 allerede en alarm.",
+"ref": "Mutschler 2013"
+},
+{
+"id": "s32",
+"n": "LRINEC",
+"cat": "infecto",
+"use": "Nekrotiserende fasciitis: laboratorierisiko",
+"items": [
+{
+"t": "CRP ≥ 150 mg/l",
+"o": [
+[
+"Nej",
+0
+],
+[
+"Ja",
+4
+]
+]
+},
+{
+"t": "Leukocytter pr. mm³",
+"o": [
+[
+"< 15,000",
+0
+],
+[
+"15,000-25,000",
+1
+],
+[
+"> 25,000",
+2
+]
+]
+},
+{
+"t": "Hæmoglobin i g/dl",
+"o": [
+[
+"> 13.5",
+0
+],
+[
+"11.0-13.5",
+1
+],
+[
+"< 11.0",
+2
+]
+]
+},
+{
+"t": "Natrium < 135 mEq/l",
+"o": [
+[
+"Nej",
+0
+],
+[
+"Ja",
+2
+]
+]
+},
+{
+"t": "Kreatinin > 1,6 mg/dl [141 mikromol/l]",
+"o": [
+[
+"Nej",
+0
+],
+[
+"Ja",
+2
+]
+]
+},
+{
+"t": "Glukose > 180 mg/dl [10 mmol/l]",
+"o": [
+[
+"Nej",
+0
+],
+[
+"Ja",
+1
+]
+]
+}
+],
+"res": [
+[
+0,
+5,
+"Lav score",
+"Udelukker det IKKE. Ring alligevel til kirurgen, hvis smerterne er uforholdsmæssige."
+],
+[
+6,
+7,
+"Intermediær",
+"Stærk mistanke: kirurgisk tilsyn nu, bredspektret antibiotika."
+],
+[
+8,
+13,
+"Høj",
+"Meget sandsynligt: akut kirurgisk eksploration, antibiotika inkl. clindamycin eller linezolid."
+]
+],
+"note": "Lav sensitivitet. Diagnosen er klinisk og kirurgisk: udsæt aldrig eksploration for en score eller et billede.",
+"ref": "Wong 2004; WSES/SIS-E 2018"
+},
+{
+"id": "s33",
+"n": "LEMON",
+"cat": "shock",
+"use": "Forudsig en vanskelig intubation",
+"items": [
+{
+"t": "Look: ansigtstraume",
+"o": [
+[
+"Nej",
+0
+],
+[
+"Ja",
+1
+]
+]
+},
+{
+"t": "Look: store fortænder",
+"o": [
+[
+"Nej",
+0
+],
+[
+"Ja",
+1
+]
+]
+},
+{
+"t": "Look: skæg eller overskæg",
+"o": [
+[
+"Nej",
+0
+],
+[
+"Ja",
+1
+]
+]
+},
+{
+"t": "Look: stor tunge",
+"o": [
+[
+"Nej",
+0
+],
+[
+"Ja",
+1
+]
+]
+},
+{
+"t": "Evaluate: gabeevne < 3 fingre",
+"o": [
+[
+"Nej",
+0
+],
+[
+"Ja",
+1
+]
+]
+},
+{
+"t": "Evaluate: hage til hyoid < 3 fingre",
+"o": [
+[
+"Nej",
+0
+],
+[
+"Ja",
+1
+]
+]
+},
+{
+"t": "Evaluate: hyoid til incisura thyroidea < 2 fingre",
+"o": [
+[
+"Nej",
+0
+],
+[
+"Ja",
+1
+]
+]
+},
+{
+"t": "Mallampati III eller IV",
+"o": [
+[
+"Nej",
+0
+],
+[
+"Ja",
+1
+]
+]
+},
+{
+"t": "Obstruktion: epiglottitis, absces, tumor, hæmatom, stridor",
+"o": [
+[
+"Nej",
+0
+],
+[
+"Ja",
+1
+]
+]
+},
+{
+"t": "Nedsat nakkebevægelighed eller halskrave",
+"o": [
+[
+"Nej",
+0
+],
+[
+"Ja",
+1
+]
+]
+}
+],
+"res": [
+[
+0,
+0,
+"Ingen prædiktorer",
+"Kan stadig være vanskelig: hav altid en plan B og en supraglottisk luftvej klar."
+],
+[
+1,
+10,
+"Mulig vanskelig luftvej",
+"Mest erfarne operatør, videolaryngoskop og bougie først, optimal præoxygenering, sæt til kirurgisk luftvej åbnet. Overvej vågen teknik."
+]
+],
+"note": "Flere point betyder større vanskelighed, men der er ingen valideret grænse. Obstruktion alene er nok til at tilkalde hjælp.",
+"ref": "Reed 2005"
+},
+{
+"id": "s34",
+"n": "Centor-score modificeret af McIsaac",
+"cat": "infecto",
+"use": "Ondt i halsen: hvem skal testes for streptokokker",
+"items": [
+{
+"t": "Temperatur > 38 °C",
+"o": [
+[
+"Nej",
+0
+],
+[
+"Ja",
+1
+]
+]
+},
+{
+"t": "Ingen hoste",
+"o": [
+[
+"Nej",
+0
+],
+[
+"Ja",
+1
+]
+]
+},
+{
+"t": "Ømme forreste halsglandler",
+"o": [
+[
+"Nej",
+0
+],
+[
+"Ja",
+1
+]
+]
+},
+{
+"t": "Hævede tonsiller eller belægninger",
+"o": [
+[
+"Nej",
+0
+],
+[
+"Ja",
+1
+]
+]
+},
+{
+"t": "Alder",
+"o": [
+[
+"15-44 år",
+0
+],
+[
+"≥ 45 år",
+-1
+]
+]
+}
+],
+"res": [
+[
+-1,
+1,
+"Lav sandsynlighed",
+"Ingen test, ingen antibiotika. Symptomatisk behandling."
+],
+[
+2,
+3,
+"Intermediær",
+"Hurtigtest eller dyrkning. Kun antibiotika ved positivt svar."
+],
+[
+4,
+4,
+"Høj sandsynlighed",
+"Test, og behandl ved positivt svar. Haves ingen test, overvejes antibiotika."
+]
+],
+"note": "Udeluk først den farlige halsbetændelse: savlen, trismus, stridor, grødet stemme, hævet hals. Ved behandling: phenoxymethylpenicillin 500 mg p.o. hver 12. time i 10 dage.",
+"ref": "McIsaac 1998; IDSA 2012"
+},
+{
+"id": "s35",
+"n": "FOUR-score",
+"cat": "neuro",
+"use": "Koma, også valid hos den intuberede patient",
+"items": [
+{
+"t": "Øjenrespons",
+"o": [
+[
+"Åbne eller åbnes, følger eller blinker på opfordring",
+4
+],
+[
+"Åbne, men følger ikke",
+3
+],
+[
+"Lukkede, åbnes ved høj stemme",
+2
+],
+[
+"Lukkede, åbnes ved smerte",
+1
+],
+[
+"Lukkede ved smerte",
+0
+]
+]
+},
+{
+"t": "Motorisk respons",
+"o": [
+[
+"Tommelfinger op, knytnæve eller V-tegn",
+4
+],
+[
+"Lokaliserer smerte",
+3
+],
+[
+"Fleksion ved smerte",
+2
+],
+[
+"Ekstension ved smerte",
+1
+],
+[
+"Intet respons eller generaliseret myoklon status",
+0
+]
+]
+},
+{
+"t": "Hjernestammereflekser",
+"o": [
+[
+"Pupil- og corneareflekser til stede",
+4
+],
+[
+"Én pupil dilateret og lysstiv",
+3
+],
+[
+"Pupil- eller corneareflekser ophævet",
+2
+],
+[
+"Pupil- og corneareflekser ophævet",
+1
+],
+[
+"Pupil-, cornea- og hostereflekser ophævet",
+0
+]
+]
+},
+{
+"t": "Respiration",
+"o": [
+[
+"Ikke intuberet, regelmæssig respiration",
+4
+],
+[
+"Ikke intuberet, Cheyne-Stokes",
+3
+],
+[
+"Ikke intuberet, uregelmæssig",
+2
+],
+[
+"Trækker vejret over respiratorfrekvensen",
+1
+],
+[
+"Trækker vejret på respiratorfrekvensen eller apnø",
+0
+]
+]
+}
+],
+"res": [
+[
+0,
+0,
+"Intet respons",
+"Udeluk sedation, hypotermi, forgiftning og neuromuskulær blokade. Overvej derefter formel hjernedødsundersøgelse."
+],
+[
+1,
+8,
+"Svært påvirket",
+"Sikr luftvejen, akut CT, behandl forhøjet intrakranielt tryk ved tegn på inkarceration."
+],
+[
+9,
+15,
+"Påvirket",
+"Find årsagen. Gentag hver time: et fald er en alarm."
+],
+[
+16,
+16,
+"Normal",
+"Ingen påvirkning på denne skala."
+]
+],
+"note": "Intervallerne er beskrivende: der findes ingen universel grænse. Jo lavere total, desto højere mortalitet.",
+"ref": "Wijdicks 2005"
+},
+{
+"id": "s36",
+"n": "Revised Trauma Score (triage)",
+"cat": "trauma",
+"use": "Traumetriage ved første kontakt",
+"items": [
+{
+"t": "Glasgow Coma Scale",
+"o": [
+[
+"13-15",
+4
+],
+[
+"9-12",
+3
+],
+[
+"6-8",
+2
+],
+[
+"4-5",
+1
+],
+[
+"3",
+0
+]
+]
+},
+{
+"t": "Systolisk BT i mmHg",
+"o": [
+[
+"> 89",
+4
+],
+[
+"76-89",
+3
+],
+[
+"50-75",
+2
+],
+[
+"1-49",
+1
+],
+[
+"0",
+0
+]
+]
+},
+{
+"t": "Respirationsfrekvens pr. min",
+"o": [
+[
+"10-29",
+4
+],
+[
+"> 29",
+3
+],
+[
+"6-9",
+2
+],
+[
+"1-5",
+1
+],
+[
+"0",
+0
+]
+]
+}
+],
+"res": [
+[
+0,
+0,
+"Ingen livstegn",
+"Behandl som traumatisk hjertestop: reversible årsager først, medmindre det er udsigtsløst."
+],
+[
+1,
+10,
+"Kritisk",
+"Øjeblikkelig resuscitering og traumeteam. Overflyt til traumecenter."
+],
+[
+11,
+11,
+"Haster",
+"Vurdering på traumecenter eller ved traumeteam."
+],
+[
+12,
+12,
+"Normal fysiologi",
+"Udelukker ikke alvorlig skade: overvej mekanisme, anatomi og alder."
+]
+],
+"note": "Uvægtet triageversion (0-12), ikke den vægtede til prædiktion af overlevelse.",
+"ref": "Champion 1989"
+},
+{
+"id": "s37",
+"n": "Tokyo-sværhedsgrad: akut kolecystitis",
+"cat": "cirugia",
+"use": "Sværhedsgrad, når kolecystitis er diagnosticeret",
+"items": [
+{
+"t": "Hypotension med behov for dopamin ≥ 5 mcg/kg/min eller noradrenalin uanset dosis (grad III)",
+"o": [
+[
+"Nej",
+0
+],
+[
+"Ja",
+10
+]
+]
+},
+{
+"t": "Nedsat bevidsthedsniveau (grad III)",
+"o": [
+[
+"Nej",
+0
+],
+[
+"Ja",
+10
+]
+]
+},
+{
+"t": "PaO2/FiO2 < 300 (grad III)",
+"o": [
+[
+"Nej",
+0
+],
+[
+"Ja",
+10
+]
+]
+},
+{
+"t": "Oliguri eller kreatinin > 2,0 mg/dl [177 mikromol/l] (grad III)",
+"o": [
+[
+"Nej",
+0
+],
+[
+"Ja",
+10
+]
+]
+},
+{
+"t": "INR > 1,5 (grad III)",
+"o": [
+[
+"Nej",
+0
+],
+[
+"Ja",
+10
+]
+]
+},
+{
+"t": "Trombocytter < 100.000/mm³ (grad III)",
+"o": [
+[
+"Nej",
+0
+],
+[
+"Ja",
+10
+]
+]
+},
+{
+"t": "Leukocytter > 18.000/mm³ (grad II)",
+"o": [
+[
+"Nej",
+0
+],
+[
+"Ja",
+1
+]
+]
+},
+{
+"t": "Palpabel, øm udfyldning i øvre højre kvadrant (grad II)",
+"o": [
+[
+"Nej",
+0
+],
+[
+"Ja",
+1
+]
+]
+},
+{
+"t": "Symptomer i > 72 timer (grad II)",
+"o": [
+[
+"Nej",
+0
+],
+[
+"Ja",
+1
+]
+]
+},
+{
+"t": "Udtalt lokal inflammation: gangræn, absces, galdeperitonitis, emfysematøs (grad II)",
+"o": [
+[
+"Nej",
+0
+],
+[
+"Ja",
+1
+]
+]
+}
+],
+"res": [
+[
+0,
+0,
+"Grad I: let",
+"Antibiotika og tidlig laparoskopisk kolecystektomi."
+],
+[
+1,
+9,
+"Grad II: moderat",
+"Antibiotika og tidlig kolecystektomi på erfarent center. Drænage, hvis kirurgi ikke er mulig."
+],
+[
+10,
+64,
+"Grad III: svær",
+"Organstøtte, intensiv, bredspektret antibiotika. Akut drænage eller kirurgi afhængigt af patientens tilstand."
+]
+],
+"note": "Pointene er kun en kode: enhver organdysfunktion = grad III, ethvert lokalt kriterium uden organdysfunktion = grad II.",
+"ref": "Tokyo Guidelines 2018"
+},
+{
+"id": "s38",
+"n": "MASCC",
+"cat": "infecto",
+"use": "Febril neutropeni: lav eller høj risiko",
+"items": [
+{
+"t": "Symptombyrde",
+"o": [
+[
+"Svære symptomer eller moribund",
+0
+],
+[
+"Moderate symptomer",
+3
+],
+[
+"Ingen eller lette symptomer",
+5
+]
+]
+},
+{
+"t": "Systolisk BT over 90 mmHg",
+"o": [
+[
+"Nej",
+0
+],
+[
+"Ja",
+5
+]
+]
+},
+{
+"t": "Ingen KOL",
+"o": [
+[
+"Nej",
+0
+],
+[
+"Ja",
+4
+]
+]
+},
+{
+"t": "Solid tumor, eller hæmatologisk cancer uden tidligere svampeinfektion",
+"o": [
+[
+"Nej",
+0
+],
+[
+"Ja",
+4
+]
+]
+},
+{
+"t": "Ingen dehydrering med behov for i.v. væske",
+"o": [
+[
+"Nej",
+0
+],
+[
+"Ja",
+3
+]
+]
+},
+{
+"t": "Var ambulant, da feberen begyndte",
+"o": [
+[
+"Nej",
+0
+],
+[
+"Ja",
+3
+]
+]
+},
+{
+"t": "Alder < 60 år",
+"o": [
+[
+"Nej",
+0
+],
+[
+"Ja",
+2
+]
+]
+}
+],
+"res": [
+[
+0,
+20,
+"Høj risiko",
+"Indlæg. I.v. betalaktam med Pseudomonas-dækning inden for 60 min: vent ikke på svar."
+],
+[
+21,
+26,
+"Lav risiko",
+"Første dosis i akutmodtagelsen, observér ≥ 4 timer. Kun ambulant p.o. behandling, hvis patienten er stabil, har støtte, hurtig adgang til hospital og aftale med onkologerne."
+]
+],
+"note": "Her er Ja det gode svar. Scoren erstatter ikke skøn: forventet neutropeni > 7 dage, akut leukæmi, pneumoni eller organdysfunktion er høj risiko uanset total.",
+"ref": "Klastersky 2000; ASCO/IDSA 2018"
+},
+{
+"id": "s39",
+"n": "Burch-Wartofsky-score",
+"cat": "endo",
+"use": "Sandsynlighed for tyreotoksisk krise",
+"items": [
+{
+"t": "Temperatur",
+"o": [
+[
+"< 37,2 °C",
+0
+],
+[
+"37,2-37,7 °C",
+5
+],
+[
+"37,8-38,2 °C",
+10
+],
+[
+"38,3-38,8 °C",
+15
+],
+[
+"38,9-39,4 °C",
+20
+],
+[
+"39,5-39,9 °C",
+25
+],
+[
+"≥ 40 °C",
+30
+]
+]
+},
+{
+"t": "Centralnervesystemet",
+"o": [
+[
+"Normal",
+0
+],
+[
+"Let: agitation",
+10
+],
+[
+"Moderat: delirium, psykose, ekstrem sløvhed",
+20
+],
+[
+"Svær: kramper eller koma",
+30
+]
+]
+},
+{
+"t": "Mave-tarm og lever",
+"o": [
+[
+"Normal",
+0
+],
+[
+"Diarré, kvalme, opkastning eller mavesmerter",
+10
+],
+[
+"Uforklaret ikterus",
+20
+]
+]
+},
+{
+"t": "Hjertefrekvens pr. min",
+"o": [
+[
+"< 90",
+0
+],
+[
+"90-109",
+5
+],
+[
+"110-119",
+10
+],
+[
+"120-129",
+15
+],
+[
+"130-139",
+20
+],
+[
+"≥ 140",
+25
+]
+]
+},
+{
+"t": "Hjerteinsufficiens",
+"o": [
+[
+"Ingen",
+0
+],
+[
+"Let: ankelødemer",
+5
+],
+[
+"Moderat: bibasal krepitation",
+10
+],
+[
+"Svær: lungeødem",
+15
+]
+]
+},
+{
+"t": "Atrieflimren",
+"o": [
+[
+"Nej",
+0
+],
+[
+"Ja",
+10
+]
+]
+},
+{
+"t": "Udløsende årsag fundet",
+"o": [
+[
+"Nej",
+0
+],
+[
+"Ja",
+10
+]
+]
+}
+],
+"res": [
+[
+0,
+24,
+"Krise usandsynlig",
+"Led efter anden årsag. Behandl stadig symptomatisk tyreotoksikose."
+],
+[
+25,
+44,
+"Truende krise",
+"Indlæg og monitorér. Start behandling ved høj klinisk mistanke."
+],
+[
+45,
+140,
+"Stærkt tydende på krise",
+"Behandl nu uden at vente på hormonsvar: betablokker, thionamid, jod ≥ 1 time senere, hydrocortison. Intensiv."
+]
+],
+"note": "Sensitiv, men ikke specifik: sepsis scorer også højt.",
+"ref": "Burch and Wartofsky 1993; ATA 2016"
+},
+{
+"id": "s40",
+"n": "KDIGO-stadie af akut nyreskade",
+"cat": "renal",
+"use": "Sværhedsgrad af akut nyreskade",
+"items": [
+{
+"t": "Vælg det værste: kreatinin eller diurese",
+"o": [
+[
+"Intet kriterium opfyldt",
+0
+],
+[
+"Kreatinin 1,5-1,9 gange habituel værdi, eller stigning ≥ 0,3 mg/dl [26,5 mikromol/l] på 48 timer, eller diurese < 0,5 ml/kg/h i 6-12 timer",
+1
+],
+[
+"Kreatinin 2,0-2,9 gange habituel værdi, eller diurese < 0,5 ml/kg/h i ≥ 12 timer",
+2
+],
+[
+"Kreatinin ≥ 3 gange habituel værdi eller ≥ 4,0 mg/dl [353,6 mikromol/l], eller dialyse, eller diurese < 0,3 ml/kg/h i ≥ 24 timer, eller anuri ≥ 12 timer",
+3
+]
+]
+}
+],
+"res": [
+[
+0,
+0,
+"Ingen akut nyreskade",
+"Gentag kreatinin efter 24-48 timer ved eksposition eller oliguri."
+],
+[
+1,
+1,
+"Stadie 1",
+"Find årsagen, korrigér volumen, seponér nefrotoksiske lægemidler, gentag kreatinin efter 24 timer."
+],
+[
+2,
+2,
+"Stadie 2",
+"Samme plus indlæggelse, ultralyd, timediurese, justér lægemiddeldoser."
+],
+[
+3,
+3,
+"Stadie 3",
+"Nefrolog nu. Tjek kriterier for akut dialyse: kalium, acidose, overhydrering, uræmi."
+]
+],
+"note": "Stigningen på 1,5 gange skal være kendt eller formodet opstået inden for de seneste 7 dage. Ved kreatinin ≥ 4,0 mg/dl skal kriteriet for akut stigning også være opfyldt.",
+"ref": "KDIGO 2012"
+}
+]

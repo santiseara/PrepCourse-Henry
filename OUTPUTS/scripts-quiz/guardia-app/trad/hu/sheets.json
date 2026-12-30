@@ -1,0 +1,795 @@
+[
+{
+"id": "h01",
+"t": "Mellkasi fájdalom, alacsony kockázat",
+"sp": "cardio",
+"orders": [
+"Étrend: a második troponinig semmi szájon át, utána könnyű étrend",
+"Monitorozás: folyamatos EKG, vérnyomás és SpO2. 12 elvezetéses EKG-ismétlés 1 óra, 3 óra múlva és minden új fájdalomnál",
+"Véna: kanül, lezárva",
+"Aszpirin · 300 mg szétrágva · po. · egyszeri adag, kivéve allergia vagy aktív vérzés",
+"Paracetamol · 1 g · po. · 8 óránként, mellkasfali fájdalomra",
+"Labor: nagy érzékenységű troponin 0 és 1-3 órakor, vérkép, kreatinin, elektrolitok, vércukor",
+"Képalkotás: mellkasröntgen",
+"HEART-pontszám a megfigyelés végén: ___ pont",
+"Hívj, ha: új fájdalom, ST-változás, pozitív troponin, szisztolés < 100 vagy > 180 Hgmm, pulzus < 50 vagy > 110/perc"
+],
+"discharge": [
+"Diagnózis: mellkasi fájdalom, akut coronariaszindróma szempontjából alacsony kockázat. HEART-pontszám ___",
+"Elvégzett vizsgálatok: ___ EKG és ___ troponin, szívinfarktusra utaló jel nincs. Mellkasröntgen: ___",
+"Otthoni kezelés: fájdalom esetén paracetamol 1 g 8 óránként, ___ napig. Szokásos gyógyszereit szedje tovább",
+"Ne dohányozzon. A kontrollig kerülje a megerőltető testmozgást",
+"Azonnal jöjjön vissza, ha: a fájdalom visszatér és 10 percnél tovább tart, a karba, állkapocsba vagy hátba sugárzik, vagy verejtékezés, légszomj, ájulás kíséri",
+"Kontroll: háziorvos vagy kardiológia ___ nap múlva (lehetőleg 14 napon belül). Hozza magával ezt a levelet és az EKG-kat"
+],
+"card": "001"
+},
+{
+"id": "h02",
+"t": "Gyors kamrai válaszú pitvarfibrilláció, stabil",
+"sp": "cardio",
+"orders": [
+"Étrend: könnyű, ha nem tervezünk cardioversiót, egyébként semmi szájon át",
+"Monitorozás: folyamatos EKG, vérnyomás 15 percenként 1 órán át, majd óránként. Nyugalmi célfrekvencia < 110/perc",
+"Véna: egy perifériás kanül",
+"Metoprolol · 5 mg · lassan iv. 2 perc alatt · 5 percenként ismételhető, maximum 15 mg. Ne akut szívelégtelenségben, aktív asthmában vagy preexcitatióban",
+"Ha a béta-blokkoló ellenjavallt és az ejekciós frakció > 40%: diltiazem · 0,25 mg/kg · iv. 2 perc alatt · egyszer, második adag 0,35 mg/kg 15 perc múlva. Soha preexcitatióban vagy iv. béta-blokkolóval együtt",
+"Utána, ha a béta-blokkoló nem ellenjavallt: metoprolol-tartarát · 25-50 mg · po. · 12 óránként",
+"Apixabán · 5 mg · po. · 12 óránként, ha a stroke-kockázat indokolja. 2,5 mg, ha kettő teljesül: életkor ≥ 80, testsúly ≤ 60 kg, kreatinin ≥ 1,5 mg/dl [133 mcmol/l]. Mechanikus műbillentyűnél és közepes-súlyos mitralis stenosisban ne: warfarin",
+"Labor: kálium, magnézium, kreatinin, vérkép, pajzsmirigyfunkció, INR. Troponin, ha mellkasi fájdalom vagy ischaemia az EKG-n",
+"Hívj, ha: szisztolés < 100 Hgmm, mellkasi fájdalom, dyspnoe, frekvencia > 130 vagy < 50/perc, széles QRS"
+],
+"discharge": [
+"Diagnózis: pitvarfibrilláció gyors szívveréssel. Kezdete: ___. CHA2DS2-VASc ___",
+"Elvégzett ellátás: EKG, vérvétel és szívverést lassító gyógyszerek. Pulzus távozáskor: ___ percenként",
+"Otthoni kezelés: metoprolol ___ mg 12 óránként",
+"Véralvadásgátló: ___, adag ___, ___ óránként. Ne hagyjon ki adagot, és önállóan ne hagyja abba. Kerülje az ibuprofént és a hasonló szereket",
+"Azonnal jöjjön vissza, ha: arc-, kar- vagy lábgyengeség, beszédzavar, mellkasi fájdalom, ájulás, légszomj, fekete széklet vagy nem szűnő vérzés jelentkezik",
+"Kontroll: kardiológia ___ nap múlva (lehetőleg 7-10) szívultrahanggal"
+],
+"card": "006"
+},
+{
+"id": "h03",
+"t": "Súlyosan magas vérnyomás szervkárosodás nélkül",
+"sp": "cardio",
+"orders": [
+"Étrend: sószegény",
+"Aktivitás: csendes szobában, ülve 30 percig. Utána vérnyomás mindkét karon, megfelelő méretű mandzsettával",
+"Monitorozás: vérnyomás 30 percenként, 3-szor. Folyamatos monitorozás nem kell",
+"Véna: nem szükséges",
+"Először: kezeld a fájdalmat, szorongást, vizeletretenciót vagy megvonást",
+"Ha kimaradt a szokásos gyógyszere: add be most a szokásos adagot, po.",
+"Ha nem kezelt és bizonytalan a kontroll: amlodipin · 5 mg · po. · naponta egyszer. Ne adj gyors iv. szert vagy sublingualis nifedipint",
+"Vizsgálatok: EKG, kreatinin, kálium, vizelet, ha nincs friss. Terhességi teszt, ha szóba jön",
+"Hívj, ha: fejfájás zavartsággal, látásvesztés, mellkasi fájdalom, dyspnoe, neurológiai deficit"
+],
+"discharge": [
+"Diagnózis: magas vérnyomás szervkárosodás nélkül. Első vérnyomás ___ / ___, távozáskor ___ / ___",
+"Elvégzett vizsgálatok: fizikális vizsgálat, EKG és ___. Az agy, a szív és a vese károsodását nem találtuk",
+"Otthoni kezelés: ___ mg ___ naponta egyszer, mindig ugyanabban az időben. Akkor se hagyja abba, ha jól érzi magát",
+"Naponta egyszer, nyugalomban mérje meg a vérnyomását, és írja fel. A tünet nélküli magas érték nem sürgősségi állapot",
+"Azonnal jöjjön vissza, ha: mellkasi fájdalom, légszomj, hirtelen erős fejfájás, látásvesztés, zavartság, vagy arc-, kar- vagy lábgyengeség jelentkezik",
+"Kontroll: háziorvos ___ nap múlva (lehetőleg 7 napon belül) a kezelés beállítására"
+],
+"card": "016"
+},
+{
+"id": "h04",
+"t": "Vasovagalis syncope, alacsony kockázat",
+"sp": "cardio",
+"orders": [
+"Étrend: normál, most 500 ml folyadék po.",
+"Monitorozás: EKG-monitor 2 órán át, vitális paraméterek 30 percenként",
+"Vérnyomás és pulzus fekve, majd felállás után 1 és 3 perccel: ___",
+"Véna: csak ha nem tud inni",
+"Ha exsiccált és nem tud inni: 0,9%-os NaCl · 500 ml · iv. · 30-60 perc alatt, egyszer",
+"Vizsgálatok: 12 elvezetéses EKG, kapilláris vércukor, terhességi teszt, ha szóba jön, hemoglobin vérzés gyanújánál",
+"EKG-n keresd: hosszú QT, blokk, preexcitatio, Brugada-mintázat, hypertrophia, ischaemia",
+"Keresd az esés okozta sérüléseket. Koponyasérülésnél alkalmazd a CT-szabályt",
+"Hívj, ha: újabb syncope, pulzus < 45 vagy > 120/perc, szisztolés < 90 Hgmm, mellkasi fájdalom, dyspnoe, has- vagy hátfájás"
+],
+"discharge": [
+"Diagnózis: vasovagalis syncope (egyszerű ájulás)",
+"Elvégzett vizsgálatok: fizikális vizsgálat, EKG és vércukor. Szívprobléma jelét nem találtuk",
+"Otthoni kezelés: gyógyszer nem kell. Igyon naponta kb. 2 liter folyadékot, kivéve, ha szív- vagy vesebeteg. Lassan álljon fel",
+"Ha szédül, melege van vagy verejtékezik: azonnal feküdjön le és emelje fel a lábát, vagy üljön le, tegye keresztbe és feszítse meg a lábát",
+"Azonnal jöjjön vissza, ha: terhelés közben vagy fekve ájul el, előjel nélkül, mellkasi fájdalommal vagy szívdobogással, vagy ha megsérül",
+"Ne vezessen, amíg nem mondják, hogy biztonságos. Tartsa be a helyi szabályokat",
+"Kontroll: háziorvos ___ nap múlva"
+],
+"card": "019"
+},
+{
+"id": "h05",
+"t": "Akut szívelégtelenség, stabilizált, felvéve",
+"sp": "cardio",
+"orders": [
+"Étrend: sószegény. Folyadék po.: ___ l naponta",
+"Testhelyzet: 45°-ban ülve. Napi testsúlymérés és pontos folyadékegyenleg",
+"Monitorozás: folyamatos EKG és SpO2, vérnyomás óránként 6 órán át, majd 4 óránként. Cél SpO2 92-96% (hypercapnia veszélyénél 88-92%)",
+"Véna: kanül, lezárva, fenntartó folyadék nélkül",
+"Furoszemid · 40 mg, ha nem szed diuretikumot, vagy a szokásos napi po. adag 1-2-szerese · iv. · 12 óránként. Ha az első 6 órában a vizelet < 100 ml/óra, duplázd az adagot",
+"Enoxaparin · 40 mg · sc. · 24 óránként (20-30 mg a helyi protokoll szerint, ha a kreatinin-clearance < 30 ml/perc)",
+"A szokásos béta-blokkolót folytasd, kivéve sokk vagy bradycardia. NSAID tilos",
+"Labor: natriureticus peptid, troponin, kreatinin, nátrium, kálium most. Kreatinin és elektrolitok 24 óránként",
+"Vizsgálatok: EKG, mellkasröntgen vagy tüdőultrahang, echokardiográfia 48 órán belül",
+"Hívj, ha: szisztolés < 90 Hgmm, SpO2 < 90%, légzésszám > 25/perc, vizelet < 50 ml/óra, kálium < 3,5 vagy > 5,5 mEq/l"
+],
+"discharge": [
+"Diagnózis: akut szívelégtelenség. Ok: ___. Ejekciós frakció ___ %",
+"Elvégzett ellátás: vízhajtók, oxigén és ___. Testsúly távozáskor: ___ kg",
+"Otthoni kezelés: furoszemid ___ mg ___ óránként. Egyéb gyógyszerek: ___",
+"Minden reggel mérje meg a testsúlyát. Ne sózza az ételt. Ne szedjen ibuprofént, diklofenákot vagy naproxént",
+"Azonnal jöjjön vissza, ha: fekve nem kap levegőt, légszomjra ébred, mellkasi fájdalma van vagy elájul",
+"Hívja orvosát, ha: 3 nap alatt több mint 2 kg-ot hízik, vagy megdagad a lába",
+"Kontroll: kardiológia ___ nap múlva (lehetőleg 7 napon belül) kreatinin- és káliumértékkel"
+],
+"card": "014"
+},
+{
+"id": "h06",
+"t": "Asthmás roham jó válasszal",
+"sp": "pneumo",
+"orders": [
+"Étrend: normál, folyadék po.",
+"Testhelyzet: ülő. Oxigén, cél SpO2 93-95%",
+"Monitorozás: folyamatos SpO2, pulzus és légzésszám 20 percenként az első órában, csúcsáramlás kezelés előtt és 1 óra múlva",
+"Véna: csak ha súlyos vagy nem javul",
+"Szalbutamol · 4-10 puff toldalékkal, vagy 2,5-5 mg porlasztva · inhalálva · 20 percenként 1 órán át, majd 1-4 óránként",
+"Ipratrópium · 0,5 mg porlasztva · inhalálva · 20 percenként, 3 adag, ha súlyos",
+"Prednizon · 50 mg · po. · naponta egyszer 5-7 napig, első adag 1 órán belül",
+"Ha súlyos és 1 óra múlva sincs válasz: magnézium-szulfát · 2 g 100 ml 0,9%-os NaCl-ban · iv. · 20 perc alatt, egyszer",
+"Mellkasröntgen csak láz, féloldali eltérés vagy gyenge válasz esetén. Szedatívum tilos. Rutinszerű antibiotikum nem kell",
+"Hívj, ha: aluszékonyság, néma mellkas, SpO2 < 92% oxigén mellett, légzésszám > 30/perc, normális vagy magas PaCO2"
+],
+"discharge": [
+"Diagnózis: asthmás roham. Csúcsáramlás távozáskor a kívánt érték ___ %-a. SpO2 ___ % szobalevegőn",
+"Elvégzett ellátás: belélegzett hörgőtágítók és kortikoszteroid, javulás ___ óra megfigyelés után",
+"Otthoni kezelés: prednizon 50 mg minden reggel még ___ napig (összesen 5-7). Fokozatos csökkentés nem kell",
+"Napi inhalátor: ___ (tartalmaznia kell belélegzett kortikoszteroidot), ___ belégzés ___ óránként, akkor is, ha jól van. Inhalációs technika ellenőrizve: ___",
+"Rohamoldó inhalátor: ___, csak tünetek esetén",
+"Azonnal jöjjön vissza, ha: a rohamoldó 4 óránál gyakrabban kell, nem tud egész mondatokban beszélni, vagy elkékül az ajka",
+"Kontroll: háziorvos 2-7 nap múlva. Ne dohányozzon, és kerülje: ___"
+],
+"card": "021"
+},
+{
+"id": "h07",
+"t": "COPD exacerbatio, közepes",
+"sp": "pneumo",
+"orders": [
+"Étrend: normál, kis étkezések",
+"Oxigén Venturi-maszkon 24-28% vagy orrszondán 1-2 l/perc. Cél SpO2 88-92%",
+"Monitorozás: folyamatos SpO2, légzésszám és tudat 30 percenként 2 órán át, majd 4 óránként",
+"Véna: kanül, lezárva",
+"Szalbutamol · 2,5-5 mg levegővel porlasztva · inhalálva · 4 óránként, kezdetben szükség esetén 20-30 percenként",
+"Ipratrópium · 0,5 mg porlasztva · inhalálva · 6 óránként",
+"Prednizon · 40 mg · po. · naponta egyszer 5 napig",
+"Ha a köpet gennyesebb: amoxicillin-klavulánsav · 875/125 mg · po. · 12 óránként 5 napig. Penicillinallergia: doxiciklin · 100 mg · po. · 12 óránként 5 napig",
+"Vizsgálatok: artériás vagy vénás vérgáz, mellkasröntgen, EKG, vérkép, kreatinin, elektrolitok. Vérgáz-ismétlés 30-60 perccel az oxigén módosítása után",
+"Hívj, ha: aluszékonyság, pH < 7,35 PaCO2 > 45 Hgmm mellett, légzésszám > 25/perc kezelés után, SpO2 < 88%"
+],
+"discharge": [
+"Diagnózis: COPD exacerbatio. SpO2 távozáskor ___ % (___)",
+"Elvégzett ellátás: belélegzett hörgőtágítók, kortikoszteroid és ___. Mellkasröntgen: ___",
+"Otthoni kezelés: prednizon 40 mg minden reggel eddig: ___ (összesen 5 nap). Antibiotikum: ___ eddig: ___",
+"Inhalátorok: ___, ___ belégzés ___ óránként. Rohamoldó: ___ belégzés 4-6 óránként légszomj esetén. Technika ellenőrizve: ___",
+"Azonnal jöjjön vissza, ha: jobban fullad, aluszékony vagy zavart, elkékül az ajka vagy mellkasi fájdalma van",
+"A dohányzás elhagyása segít a legtöbbet. Kérjen tőlünk segítséget. Hiányzó védőoltások: ___",
+"Kontroll: háziorvos vagy tüdőgyógyász ___ nap múlva (lehetőleg 7-14 napon belül)"
+],
+"card": "023"
+},
+{
+"id": "h08",
+"t": "Otthon szerzett pneumonia, osztályos",
+"sp": "pneumo",
+"orders": [
+"Étrend: normál, ahogy tolerálja, bőséges folyadék po.",
+"Oxigén, ha SpO2 < 92%. Cél 92-96% (hypercapnia veszélyénél 88-92%)",
+"Monitorozás: vitális paraméterek és SpO2 4 óránként",
+"Véna: kanül, lezárva. Iv. folyadék csak exsiccosisban",
+"Ceftriaxon · 1-2 g 100 ml 0,9%-os NaCl-ban · iv. 30 perc alatt · 24 óránként",
+"Azitromicin · 500 mg · po. · 24 óránként 3 napig. Előbb QT-ellenőrzés. Alternatíva: doxiciklin · 100 mg · po. · 12 óránként",
+"Paracetamol · 1 g · po. · 8 óránként láz vagy fájdalom esetén",
+"Enoxaparin · 40 mg · sc. · 24 óránként, ha csökkent mobilitású és nincs vérzésveszély (módosítsd, ha a kreatinin-clearance < 30 ml/perc)",
+"Vizsgálatok: mellkasröntgen, vérkép, kreatinin, elektrolitok, vércukor, influenza- és COVID-19-teszt. Hemokultúra, ha súlyos vagy rezisztens kórokozó gyanítható",
+"Hívj, ha: SpO2 < 90%, légzésszám ≥ 30/perc, szisztolés < 90 Hgmm, zavartság"
+],
+"discharge": [
+"Diagnózis: otthon szerzett tüdőgyulladás. CURB-65 ___. SpO2 távozáskor ___ % szobalevegőn",
+"Elvégzett ellátás: mellkasröntgen, vérvizsgálat és antibiotikum ___ napig",
+"Otthoni kezelés: ___ mg ___ ___ óránként eddig: ___. Szedje végig akkor is, ha jobban van. Összesen legalább 5 nap",
+"Láz vagy fájdalom esetén paracetamol 1 g 8 óránként. Pihenjen és igyon eleget. A köhögés és a fáradtság több hétig tarthat",
+"Azonnal jöjjön vissza, ha: légszomja, zavartsága, mellkasi fájdalma van, nem tud inni, vagy 3 nap antibiotikum után is lázas",
+"Kontroll: háziorvos ___ nap múlva (otthoni kezelésnél lehetőleg 2-3). Mellkasröntgen 6-8 hét múlva, ha dohányzik vagy 50 év feletti"
+],
+"card": "026"
+},
+{
+"id": "h09",
+"t": "Tüdőembólia, alacsony kockázat, korai hazaadás",
+"sp": "pneumo",
+"orders": [
+"Étrend: normál",
+"Monitorozás: folyamatos EKG és SpO2, vérnyomás óránként. Cél SpO2 ≥ 92%",
+"Véna: kanül, lezárva",
+"Apixabán · 10 mg · po. · 12 óránként 7 napig, majd 5 mg 12 óránként",
+"Alternatíva: rivaroxabán · 15 mg étkezés közben · po. · 12 óránként 21 napig, majd 20 mg naponta egyszer",
+"Terhességben, súlyos veseelégtelenségben vagy antifoszfolipid szindrómában ne: enoxaparin · 1 mg/kg · sc. · 12 óránként (24 óránként, ha a kreatinin-clearance < 30 ml/perc), és konzultálj",
+"Paracetamol · 1 g · po. · 8 óránként pleuralis fájdalomra. NSAID tilos",
+"Labor: vérkép, kreatinin, májfunkció, INR, troponin. Terhességi teszt, ha szóba jön",
+"Hazaadás előtt: sPESI ___ (0 kell legyen), nincs jobb kamrai diszfunkció, nincs vérzésveszély, a tabletta a kezében van",
+"Hívj, ha: pulzus > 110/perc, szisztolés < 100 Hgmm, SpO2 < 90%, syncope, bármilyen vérzés"
+],
+"discharge": [
+"Diagnózis: tüdőembólia (vérrög a tüdőben), alacsony kockázat. sPESI ___",
+"Elvégzett ellátás: CT és vérvizsgálat. Véralvadásgátló kezdete: ___, ___ órakor",
+"Otthoni kezelés: apixabán 10 mg 12 óránként eddig: ___ (7 nap), majd 5 mg 12 óránként legalább 3 hónapig",
+"Soha ne hagyjon ki adagot. Ne szedjen aszpirint, ibuprofént vagy hasonlót, hacsak orvosa nem mondja",
+"Azonnal jöjjön vissza, ha: erősödő légszomj, ájulás, mellkasi fájdalom, vér hányása vagy felköhögése, fekete széklet, vagy fejét ért ütés",
+"Minden orvosnak és fogorvosnak mondja el, hogy véralvadásgátlót szed. Azonnal szóljon, ha terhes lehet",
+"Kontroll: telefon vagy vizit ___ nap múlva (lehetőleg 7 napon belül), szakorvos 3 hónap múlva"
+],
+"card": "024"
+},
+{
+"id": "h10",
+"t": "Fenyegető vetélés, stabil",
+"sp": "gine",
+"orders": [
+"Étrend: semmi szájon át, amíg az ultrahang nem igazolja a méhen belüli terhességet, utána normál",
+"Monitorozás: vérnyomás és pulzus 30 percenként. Betétszámolás",
+"Véna: egy kanül, ha a vérzés erősebb a menstruációnál",
+"Paracetamol · 1 g · po. · 8 óránként fájdalomra. NSAID tilos",
+"Igazolt méhen belüli terhesség, vérzés és korábbi vetélés esetén: mikronizált progeszteron · 400 mg · vaginalisan · 12 óránként, a betöltött 16. hétig, ha a szívműködés igazolt",
+"Vizsgálatok: transvaginalis ultrahang, kvantitatív hCG, vérkép, vércsoport és Rh",
+"Ha Rh-negatív: anti-D immunglobulin a terhességi kor és a helyi protokoll szerint. 12 hét előtt az ajánlások eltérnek",
+"Tükrözéses vizsgálat: a vérzés forrása és mennyisége, méhszáj nyitott vagy zárt: ___",
+"Hívj, ha: 2 órán át óránként több mint 2 átázott betét, szisztolés < 100 Hgmm, pulzus > 100/perc, erős vagy féloldali fájdalom, syncope, a méhben nem látható terhesség"
+],
+"discharge": [
+"Diagnózis: fenyegető vetélés, ___ hét. Vércsoport ___ Rh ___",
+"Elvégzett vizsgálatok: ultrahangon méhen belüli terhesség, szívműködés: ___. hCG: ___. Anti-D beadva: ___",
+"Otthoni kezelés: fájdalomra paracetamol 1 g 8 óránként. Progeszteron: ___. Folsav 0,4 mg naponta egyszer",
+"A szigorú ágynyugalom nem előzi meg a vetélést. Ön nem hibázott, a szokásos tevékenység biztonságos",
+"Azonnal jöjjön vissza, ha: 2 órán át óránként több mint 2 betétet átáztat, elájul, erős has- vagy vállfájdalma vagy láza van",
+"Kontroll: nőgyógyászat és ismételt ultrahang ___ nap múlva (7-14)"
+],
+"card": "169"
+},
+{
+"id": "h11",
+"t": "Anafilaxia, megszűnt, megfigyelés alatt",
+"sp": "shock",
+"orders": [
+"Étrend: 2 órán át semmi szájon át, utána könnyű. Kerülendő kiváltó: ___",
+"Testhelyzet: fekve, felemelt lábakkal. Amíg nem stabil, ne álljon fel és ne járjon",
+"Monitorozás: folyamatos EKG, SpO2 és vérnyomás 15 percenként 1 órán át, majd 30 percenként. Megfigyelés ≥ 6 óra (≥ 12 óra, ha súlyos, 2 vagy több adag adrenalin, asthma vagy korábbi bifázisos reakció)",
+"Véna: egy vastag kanül",
+"Ha a tünetek visszatérnek: adrenalin 1 mg/ml · 0,5 mg (0,5 ml) · im. a comb külső részébe · azonnal, 5 percenként ismételhető. Legyen az ágynál",
+"Hypotonia esetén: 0,9%-os NaCl vagy balanszírozott krisztalloid · 500-1000 ml · iv. · gyorsan, egyszer, majd újraértékelés",
+"Viszketés vagy urticaria esetén: cetirizin · 10 mg · po. · naponta egyszer. Soha ne adrenalin helyett",
+"Asthma esetén: szalbutamol · 2,5-5 mg porlasztva · inhalálva, és prednizon · 50 mg · po. · egyszer",
+"Labor: triptáz mielőbb, lehetőleg 2 órán belül, legkésőbb 4 órán belül, ha elérhető",
+"Hívj, ha: rekedtség, stridor, sípoló légzés, hányás, szédülés, szisztolés < 90 Hgmm"
+],
+"discharge": [
+"Diagnózis: anafilaxia. Feltételezett kiváltó: ___",
+"Elvégzett ellátás: adrenalin ___ adag és ___ óra megfigyelés, a tünetek nem tértek vissza",
+"Otthoni kezelés: viszketés esetén cetirizin 10 mg naponta egyszer, ___ napig",
+"Adrenalin autoinjektor 0,3 mg: mindig legyen Önnél 2 darab. Nehézlégzés, torokduzzanat, szédülés vagy ismételt hányás esetén: szúrja a comb külső részébe, feküdjön le és hívjon mentőt",
+"Gyakorlóeszközzel begyakorolva: ___. Soha többé ne egye, szedje vagy érintse: ___, amíg szakorvos nem látta",
+"Azonnal jöjjön vissza, ha: bármelyik tünet visszatér, akár enyhén is. Ez 72 órán belül előfordulhat",
+"Kontroll: allergológus ___ hét múlva"
+],
+"card": "037"
+},
+{
+"id": "h12",
+"t": "Akut pericarditis, alacsony kockázat",
+"sp": "cardio",
+"orders": [
+"Étrend: normál",
+"Aktivitás: pihenés. Testmozgás tilos",
+"Monitorozás: folyamatos EKG 4-6 órán át, vérnyomás óránként",
+"Véna: kanül, lezárva",
+"Ibuprofén · 600 mg étkezés közben · po. · 8 óránként. Alternatíva: aszpirin · 750-1000 mg · po. · 8 óránként (szívinfarctus után ez javasolt)",
+"Kolchicin · 0,5 mg 12 óránként, ha ≥ 70 kg, 0,5 mg 24 óránként, ha < 70 kg · po. · telítő adag nélkül. Kerüld súlyos veseelégtelenségben és klaritromicin mellett",
+"Omeprazol · 20 mg · po. · 24 óránként",
+"Vizsgálatok: EKG, troponin, C-reaktív protein, vérkép, kreatinin, mellkasröntgen, echokardiográfia",
+"Hívj, ha: testhőmérséklet > 38 °C, szisztolés < 100 Hgmm, emelkedett jugularis nyomás, dyspnoe, emelkedett troponin, folyadék > 20 mm"
+],
+"discharge": [
+"Diagnózis: akut pericarditis (szívburokgyulladás), alacsony kockázat",
+"Elvégzett vizsgálatok: EKG, vérvizsgálat és szívultrahang. Folyadék: ___",
+"Otthoni kezelés: ibuprofén 600 mg 8 óránként étkezés közben 1-2 hétig, majd orvosa utasítása szerint csökkentve. Omeprazol 20 mg naponta egyszer",
+"Kolchicin 0,5 mg ___ óránként 3 hónapig. Megelőzi a kiújulást. Erős hasmenés esetén hagyja abba és hívjon minket",
+"Ne sportoljon és ne erőltesse meg magát, amíg orvosa nem engedi, általában legalább 4 hétig és normális leletekig",
+"Azonnal jöjjön vissza, ha: légszomj, ájulás, 38 °C feletti láz, vagy 7 nap alatt sem javuló fájdalom jelentkezik",
+"Kontroll: kardiológia ___ nap múlva (lehetőleg 7) C-reaktív proteinnel"
+],
+"card": "017"
+},
+{
+"id": "h13",
+"t": "Súlyos hypoglykaemia, rendeződött",
+"sp": "endo",
+"orders": [
+"Étrend: amint éber és nyelni tud, 15-20 g gyors cukor, majd teljes, keményítőtartalmú étkezés",
+"Monitorozás: kapilláris vércukor 15 percenként, amíg kétszer > 100 mg/dl [5,6 mmol/l], majd óránként 4 órán át. Tartós hatású inzulinnál tovább",
+"Véna: egy jó kanül. Hazaadás előtt ne vedd ki",
+"Ha a vércukor < 70 mg/dl [3,9 mmol/l] és nem tud nyelni: glükóz · 25 g (250 ml 10%-os vagy 50 ml 50%-os) · iv. · 10-15 perc alatt, szükség esetén ismételve",
+"Nincs véna: glukagon · 1 mg · im. · egyszer",
+"Alultápláltság vagy alkohol: tiamin · 200-300 mg · iv. 100 ml-ben 30 perc alatt · egyszer, a glükózt ne késleltesd",
+"Ha szulfonilurea okozta: oktreotid · 50 mcg · sc. · 6-8 óránként, 10%-os glükózinfúzió és felvétel ≥ 24 órára",
+"Most állítsd le: ___ (a felelős inzulin vagy tabletta). Újraindítás előtt új adag",
+"Labor: kreatinin, elektrolitok, májfunkció, vérkép. Keress infekciót, túladagolást, kihagyott étkezést",
+"Hívj, ha: a vércukor ismét < 70 mg/dl [3,9 mmol/l], aluszékonyság, görcsroham, neurológiai deficit"
+],
+"discharge": [
+"Diagnózis: súlyos hypoglykaemia (alacsony vércukor). Legalacsonyabb érték ___ , távozáskor ___",
+"Elvégzett ellátás: iv. glükóz és ___ óra megfigyelés. Valószínű ok: ___",
+"Otthoni kezelés, új adag: inzulin vagy tabletta ___, adag ___. Leállítva: ___",
+"A következő ___ napban mérje meg a vércukrát minden étkezés előtt, lefekvéskor és vezetés előtt. Ne hagyjon ki étkezést, és ne igyon alkoholt",
+"Ha 70 mg/dl [3,9 mmol/l] alatt van: 3-4 szőlőcukor-tabletta vagy fél pohár gyümölcslé, 15 perc múlva mérje újra, és ismételje, ha még alacsony. Utána egyen",
+"Azonnal jöjjön vissza, ha: 3 próbálkozás után sem emelkedik, vagy zavartság, ájulás, görcsroham lép fel. Ha nincs ébren, családja ne adjon Önnek ételt vagy italt",
+"Kontroll: diabetológus ___ nap múlva (lehetőleg 7 napon belül). Glukagon otthon: ___"
+],
+"card": "061"
+},
+{
+"id": "h14",
+"t": "Alkoholmegvonás, enyhe-közepes",
+"sp": "toxi",
+"orders": [
+"Étrend: normál, folyadék po. Aluszékonyság esetén semmi szájon át",
+"Környezet: csendes, jól megvilágított szoba. Elesésveszély elleni óvintézkedések",
+"Monitorozás: vitális paraméterek, SpO2 és CIWA-Ar óránként, amíg kétszer < 10, majd 4 óránként",
+"Véna: egy kanül",
+"Diazepám · 10 mg · po. · óránként, amíg CIWA-Ar ≥ 10. Minden adag előtt újraértékelés, aluszékonyság esetén hagyd ki",
+"Idős kor, cirrhosis vagy légzőszervi betegség: lorazepám · 1-2 mg · po. vagy iv. · diazepám helyett",
+"Tiamin · 200-300 mg 100 ml 0,9%-os NaCl-ban · iv. 30 perc alatt · naponta egyszer. Zavartság, ataxia vagy szemtünet esetén: 500 mg 8 óránként",
+"Magnézium-szulfát · 2 g 100 ml-ben · iv. 1 óra alatt · ha alacsony. Pótold a káliumot, ha < 3,5 mEq/l",
+"Labor: vércukor, elektrolitok, magnézium, foszfát, kreatinin, májfunkció, vérkép, INR. Koponya-CT trauma, gócjel vagy első görcsroham esetén",
+"Hívj, ha: CIWA-Ar ≥ 19, görcsroham, hallucináció zavartsággal, testhőmérséklet > 38 °C, pulzus > 120/perc, 4 óra alatt több mint 40 mg diazepám"
+],
+"discharge": [
+"Diagnózis: alkoholmegvonás, enyhe-közepes. Utolsó CIWA-Ar: ___. Utolsó ital: ___",
+"Elvégzett ellátás: diazepám összesen ___ mg, tiamin és ___ óra megfigyelés",
+"Otthoni kezelés: tiamin 100 mg naponta egyszer. Nyugtató, csak ha felírták, naponta egy hozzátartozó adja: ___",
+"Ne igyon alkoholt a nyugtató szedése alatt, és ne vezessen. A kettő együtt leállíthatja a légzését",
+"Azonnal jöjjön vissza, ha: görcsroham, zavartság, nem létező dolgok látása vagy hallása, láz, ismételt hányás, vagy önsértő gondolatok jelentkeznek",
+"Aki Önnel marad: ___",
+"Kontroll: addiktológia vagy háziorvos ___ nap múlva (az első 3-5 napban napi kapcsolat)"
+],
+"card": "139"
+},
+{
+"id": "h15",
+"t": "Vesekólika, szövődménymentes",
+"sp": "renal",
+"orders": [
+"Étrend: normál, szomjúság szerint igyon. Az erőltetett folyadék nem segít",
+"Monitorozás: fájdalom 0-10 30 perc és 1 óra múlva, testhőmérséklet, vérnyomás és vizeletmennyiség",
+"Véna: kanül, lezárva",
+"Ketorolak · 30 mg (15 mg, ha ≥ 65 éves vagy < 50 kg) · iv. legalább 15 mp alatt · egyszer, 6 óránként ismételhető, maximum 90 mg naponta (60 mg, ha ≥ 65 éves vagy < 50 kg). Ne veseelégtelenségben, aktív fekélyben, antikoaguláns mellett vagy terhességben",
+"Paracetamol · 1 g · iv. 15 perc alatt · 8 óránként",
+"Ha 30 perc múlva a fájdalom > 6: morfin · 0,05-0,1 mg/kg · iv. 5 perc alatt · 15 perc múlva ismételhető",
+"Ondanszetron · 4 mg · iv. 2-5 perc alatt · 8 óránként hányás esetén",
+"Vizsgálatok: vizelet, kreatinin, vérkép, terhességi teszt. Vizelettenyésztés infekció jelei esetén",
+"Képalkotás: ultrahang vagy alacsony dózisú CT. 50 év felett: nézd meg az aortát",
+"Hívj, ha: testhőmérséklet ≥ 38 °C, nincs vizelet, egyetlen vese, 2 óra múlva sem uralt fájdalom, hypotonia"
+],
+"discharge": [
+"Diagnózis: vesekólika. ___ mm-es kő, helye: ___. Kreatinin ___",
+"Elvégzett ellátás: fájdalomcsillapítás, vizelet- és vérvizsgálat, képalkotás: ___",
+"Otthoni kezelés: ibuprofén 400-600 mg 8 óránként étkezés közben, ___ napig (maximum 5-7). Szükség esetén mellé paracetamol 1 g 8 óránként",
+"Tamszulozin 0,4 mg naponta egyszer legfeljebb 4 hétig, csak ha felírták (5 mm-nél nagyobb kő az alsó húgyvezetékben): ___. Felálláskor szédülést okozhat",
+"Szűrje át a vizeletét, és őrizze meg a követ vizsgálatra",
+"Azonnal jöjjön vissza, ha: láza van vagy a hideg rázza, nem tud vizelni, a hányás miatt nem tudja bevenni a gyógyszert, vagy a fájdalom nem múlik",
+"Kontroll: urológia ___ nap múlva (lehetőleg 7-14) képalkotással, hogy a kő távozott-e"
+],
+"card": "069"
+},
+{
+"id": "h16",
+"t": "Szövődménymentes cystitis nőknél",
+"sp": "infecto",
+"orders": [
+"Étrend: normál, folyadék po.",
+"Monitorozás: vitális paraméterek egyszer. A testhőmérséklet < 38 °C kell legyen",
+"Véna: nem szükséges",
+"Vizsgáld: nincs vesetáji érzékenység, nincs hüvelyi folyás. Terhességi teszt, ha szóba jön",
+"Nitrofurantoin (makrokristály/monohidrát) · 100 mg · po. · 12 óránként 5 napig. Ne, ha a kreatinin-clearance < 30-45 ml/perc vagy pyelonephritis gyanúja",
+"Alternatíva: foszfomicin-trometamol · 3 g · po. · egyszeri adag, éhgyomorra",
+"Ibuprofén · 400 mg · po. · 8 óránként fájdalomra, 2-3 napig",
+"Vizsgálatok: vizelet-tesztcsík kétség esetén. Tenyésztés csak terhesség, kiújulás, sikertelen kezelés vagy rezisztenciaveszély esetén",
+"Hívj, ha: láz, hányás, vesetáji fájdalom, terhesség, vizeletretenció"
+],
+"discharge": [
+"Diagnózis: szövődménymentes cystitis (hólyaghurut)",
+"Elvégzett vizsgálatok: fizikális vizsgálat és ___. Tenyésztés elküldve: ___",
+"Otthoni kezelés: ___, adag ___, ___ óránként ___ napig. Szedje végig akkor is, ha jobban van",
+"Igyon a szokásos módon. A nitrofurantoint étkezés közben vegye be, a vizeletet barnára festheti, ami ártalmatlan",
+"Azonnal jöjjön vissza, ha: láza van vagy a hideg rázza, hátfájása van, hány, vagy terhes, illetve terhes lehet",
+"Kontroll: háziorvos, ha 2-3 nap alatt nem javul, vagy 2 héten belül visszatér. Ha jól van, vizeletvizsgálat nem kell"
+],
+"card": "077"
+},
+{
+"id": "h17",
+"t": "Pyelonephritis, megfigyelés és korai hazaadás",
+"sp": "infecto",
+"orders": [
+"Étrend: normál, ahogy tolerálja",
+"Monitorozás: testhőmérséklet, vérnyomás, pulzus és légzésszám óránként. NEWS2 érkezéskor és hazaadás előtt",
+"Véna: egy kanül",
+"Ceftriaxon · 1-2 g 100 ml 0,9%-os NaCl-ban · iv. 30 perc alatt · most egyszeri adag, felvétel esetén 24 óránként",
+"Balanszírozott krisztalloid · 1000 ml · iv. · 2 óra alatt, ha hány vagy exsiccált",
+"Paracetamol · 1 g · po. vagy iv. · 8 óránként",
+"Ondanszetron · 4 mg · iv. 2-5 perc alatt · 8 óránként hányás esetén",
+"Vizsgálatok: vizelet, vizelettenyésztés az antibiotikum előtt, vérkép, kreatinin, elektrolitok, terhességi teszt. Laktát és hemokultúra sepsis gyanújánál",
+"Ultrahang még ma, ha: kólika, kő, veseelégtelenség, egyetlen vese, férfi, vagy 48-72 óra alatt nem javul",
+"Hívj, ha: szisztolés < 100 Hgmm, laktát > 2 mmol/l, terhesség, obstrukció, po. kezelés nem lehetséges"
+],
+"discharge": [
+"Diagnózis: pyelonephritis (vesemedence-gyulladás), elzáródás nélkül",
+"Elvégzett ellátás: vizelettenyésztés elküldve: ___, ceftriaxon ___ g iv. A tenyésztés eredményét ellenőrzi: ___",
+"Otthoni kezelés (a helyi rezisztencia szerint válassz): ciprofloxacin 500 mg 12 óránként 7 napig, vagy ___ ___ óránként ___ napig",
+"Láz vagy fájdalom esetén paracetamol 1 g 8 óránként. A láz 48-72 óráig tarthat",
+"Azonnal jöjjön vissza, ha: 3 nap antibiotikum után is lázas, a hányás miatt nem tudja bevenni, elájul, zavart vagy kevés a vizelete",
+"Ha ciprofloxacint szed és ínfájdalmat érez, hagyja abba és hívjon minket",
+"Kontroll: háziorvos ___ nap múlva (lehetőleg 2-3) a tenyésztés eredményével"
+],
+"card": "078"
+},
+{
+"id": "h18",
+"t": "Cellulitis, nem gennyes",
+"sp": "infecto",
+"orders": [
+"Étrend: normál",
+"Testhelyzet: az érintett végtag felpolcolva. Jelöld tollal a pír szélét, dátummal és idővel",
+"Monitorozás: testhőmérséklet, pulzus és vérnyomás 4 óránként. A fájdalmat vesd össze a bőr képével",
+"Véna: csak szisztémás jeleknél vagy ha po. kezelés nem lehetséges",
+"Enyhe: cefalexin · 500 mg · po. · 6 óránként 5 napig",
+"Szisztémás jelekkel: cefazolin · 1-2 g · iv. 5 perc alatt vagy 50 ml-ben 30 perc alatt · 8 óránként",
+"Súlyos penicillinallergia: klindamicin · 300-450 mg po. 6-8 óránként, vagy 600 mg iv. 8 óránként",
+"Genny, tályog vagy MRSA-kockázat: drenálás, és mellé trimetoprim-szulfametoxazol · 160/800 mg · po. · 12 óránként",
+"Paracetamol · 1 g · po. · 8 óránként. Labor csak szisztémás jeleknél: vérkép, kreatinin, nátrium, C-reaktív protein, vércukor",
+"Hívj, ha: aránytalan fájdalom, bullák, lila bőr, crepitatio, hypotonia, zavartság, órák alatt a jelölésen túl terjed"
+],
+"discharge": [
+"Diagnózis: cellulitis (bőrfertőzés), helye: ___",
+"Elvégzett ellátás: vizsgálat, a pír széle megjelölve: ___, ___ órakor, első antibiotikumadag beadva",
+"Otthoni kezelés: cefalexin 500 mg 6 óránként 5 napig, vagy ___. Ha nem javul, meghosszabbítható",
+"Tartsa felpolcolva a végtagot. A pír az első 24-48 órában kissé nőhet",
+"Azonnal jöjjön vissza, ha: nagyon erős fájdalom, hólyagok, fekete vagy lila bőr, hidegrázásos láz, vagy a pír 48 óra után egyértelműen túllépi a jelölést",
+"Kontroll: ___ nap múlva (lehetőleg 48-72 óra). Kezelje a lábujjak közti repedéseket és a száraz bőrt, hogy ne ismétlődjön"
+],
+"card": "079"
+},
+{
+"id": "h19",
+"t": "Akut gastroenteritis enyhe exsiccosissal",
+"sp": "gastro",
+"orders": [
+"Étrend: orális rehidráló oldat kis kortyokban, 200-400 ml minden laza széklet után. Könnyű étel, amint tolerálja",
+"Monitorozás: vérnyomás fekve és állva, pulzus, vizeletmennyiség. Székletszámolás",
+"Véna: csak ha a po. út sikertelen vagy közepes-súlyos exsiccosis",
+"Szükség esetén: balanszírozott krisztalloid (Ringer-laktát) · 1000 ml · iv. · 1-2 óra alatt, majd újraértékelés. Szív- vagy veseelégtelenségben lassabban",
+"Ondanszetron · 4-8 mg · po. vagy iv. 2-5 perc alatt · 8 óránként hányás esetén. Hosszú QT-ben ne",
+"Loperamid · 4 mg, majd 2 mg minden laza széklet után, maximum 16 mg naponta · po. · csak láz és vér nélkül",
+"Antibiotikum csak lázas dysenteriában, sepsisben vagy súlyos utazók hasmenésében: azitromicin · 1 g egyszeri adag vagy 500 mg 24 óránként 3 napig · po.",
+"Labor csak súlyos, idős vagy immunszupprimált betegnél: kreatinin, elektrolitok, vércukor, vérkép. Székletvizsgálat vér, láz, friss antibiotikum vagy > 7 nap esetén",
+"Exsiccosis alatt szüneteltesd: ACE-gátló, diuretikum, metformin, SGLT2-gátló, NSAID",
+"Hívj, ha: állandó hasi fájdalom, véres széklet, szisztolés < 100 Hgmm, zavartság, 6 órája nincs vizelet"
+],
+"discharge": [
+"Diagnózis: akut gastroenteritis, enyhe kiszáradás",
+"Elvégzett ellátás: folyadékpótlás (___) és hányáscsillapítás. Távozás előtt meg tudta inni a folyadékot",
+"Otthoni kezelés: orális rehidráló oldat minden laza széklet után. Egye, amit tolerál, kerülje az alkoholt. Hányás esetén ___ ___ óránként",
+"Szüneteltetendő gyógyszerek, amíg nem eszik és iszik rendesen: ___",
+"Mosson kezet szappannal. Az utolsó panasz után 48 óráig ne készítsen ételt másoknak",
+"Azonnal jöjjön vissza, ha: vér van a székletben vagy a hányadékban, állandó a hasi fájdalom, 38,5 °C feletti láz több mint 2 napig, ájulás, vagy 8 órája nincs vizelet",
+"Kontroll: háziorvos ___ nap múlva, ha a hasmenés 7 napnál tovább tart"
+],
+"card": "092"
+},
+{
+"id": "h20",
+"t": "Felső GI vérzés, nem varix eredetű, felvéve",
+"sp": "gastro",
+"orders": [
+"Étrend: endoszkópiáig semmi szájon át",
+"Monitorozás: folyamatos EKG és SpO2, vérnyomás és pulzus 15 percenként a stabilizálódásig, majd óránként. Vizeletmennyiség",
+"Véna: két vastag kanül (16-18 G). Hypotoniában balanszírozott krisztalloid 250-500 ml-es bolusokban",
+"Pantoprazol · 80 mg · iv. 5 perc alatt · egyszer, majd 40 mg 12 óránként",
+"Eritromicin · 250 mg 100 ml 0,9%-os NaCl-ban · iv. 30 perc alatt · egyszer, 30-90 perccel az endoszkópia előtt. QT-ellenőrzés",
+"Vörösvérsejt, ha a hemoglobin < 7 g/dl (szív-érrendszeri betegségben < 8 g/dl). Masszív vérzésben ne várj",
+"Szüneteltesd: NSAID, antikoaguláns. Szekunder prevenciós aszpirin: ne állítsd le, vagy endoszkópia után korán indítsd újra. Friss stentnél a kettős thrombocytagátlást kardiológia nélkül ne állítsd le",
+"Labor: vérkép, vércsoport és keresztpróba, INR, karbamid, kreatinin, elektrolitok, májfunkció. Hemoglobin 6 óránként. Glasgow-Blatchford: ___",
+"Endoszkópia az érkezéstől 24 órán belül, reszuszcitáció után. Kért időpont: ___",
+"Hívj, ha: friss haematemesis, szisztolés < 100 Hgmm, pulzus > 110/perc, hemoglobinesés ≥ 2 g/dl, aluszékonyság"
+],
+"discharge": [
+"Diagnózis: felső tápcsatornai vérzés. Endoszkópia: ___. Hemoglobin távozáskor ___ g/dl",
+"Elvégzett ellátás: endoszkópia: ___, kezelés: ___, transzfúzió ___ egység. Helicobacter pylori: ___",
+"Otthoni kezelés: ___ (gyomorvédő) ___ mg ___ óránként ___ hétig",
+"Aszpirin vagy véralvadásgátló: ___ újraindítása ekkor: ___. Soha ne szedjen ibuprofént, diklofenákot vagy naproxént",
+"Azonnal jöjjön vissza, ha: vért vagy kávézaccszerű anyagot hány, fekete vagy véres a széklete, elájul, vagy mellkasi fájdalma van",
+"Kerülje az alkoholt és a dohányzást",
+"Kontroll: gasztroenterológia ___ nap múlva vérképpel, és a szövettani eredmény átvételére"
+],
+"card": "088"
+},
+{
+"id": "h21",
+"t": "Enyhe akut pancreatitis",
+"sp": "gastro",
+"orders": [
+"Étrend: po. zsírszegény, amint tolerálja, 24 órán belül. Semmi szájon át csak hányás esetén",
+"Monitorozás: vérnyomás, pulzus, SpO2 és vizeletmennyiség 4 óránként. Cél vizelet > 0,5 ml/kg/óra. SIRS 12 óránként",
+"Véna: egy vastag kanül",
+"Ringer-laktát · 10 ml/kg bolus 2 óra alatt csak hypovolaemiában, majd 1,5 ml/kg/óra · iv. · újraértékelés 12, 24 és 48 óra múlva, ha iszik, állítsd le",
+"Paracetamol · 1 g · iv. 15 perc alatt · 8 óránként",
+"Morfin · 0,05-0,1 mg/kg · iv. 5 perc alatt · 4 óránként, ha a fájdalom > 4",
+"Ondanszetron · 4 mg · iv. 2-5 perc alatt · 8 óránként hányinger esetén",
+"Profilaktikus antibiotikum nem kell. Enoxaparin · 40 mg · sc. · 24 óránként, ha csökkent mobilitású",
+"Vizsgálatok: lipáz, májfunkció, kalcium, triglicerid, kreatinin, karbamid, hematokrit, vércukor, hasi ultrahang. Karbamid és hematokrit 12-24 óránként. CT csak kétség esetén vagy ha 48-72 óra után rosszabb",
+"Hívj, ha: SpO2 < 92%, vizelet < 0,5 ml/kg/óra, szisztolés < 100 Hgmm, láz icterussal, zavartság"
+],
+"discharge": [
+"Diagnózis: enyhe akut hasnyálmirigy-gyulladás. Ok: ___",
+"Elvégzett ellátás: folyadék, fájdalomcsillapítás és ultrahang: ___. Fájdalom nélkül eszik",
+"Otthoni kezelés: fájdalom esetén paracetamol 1 g 8 óránként. Zsírszegény étkezés. Alkohol egyáltalán nem",
+"Ha epekő okozta: epehólyagműtét még a mostani kórházi kezelés alatt vagy ekkor: ___. Ne halogassa",
+"Azonnal jöjjön vissza, ha: erős hasi fájdalom, ismételt hányás, láz, sárga bőr vagy légszomj jelentkezik",
+"Kontroll: sebészet vagy gasztroenterológia ___ nap múlva (lehetőleg 7-14)"
+],
+"card": "091"
+},
+{
+"id": "h22",
+"t": "Akut diverticulitis, szövődménymentes",
+"sp": "cirugia",
+"orders": [
+"Étrend: tiszta folyadék, a fájdalom csökkenésével bővítve",
+"Monitorozás: testhőmérséklet, pulzus, vérnyomás és hasi vizsgálat 4 óránként",
+"Véna: kanül, lezárva",
+"Paracetamol · 1 g · po. vagy iv. · 8 óránként. Kerüld az NSAID-ot és lehetőleg az opioidot",
+"Balanszírozott krisztalloid · 1000 ml · iv. · 4 óra alatt, ha nem iszik",
+"Rutinszerű antibiotikum nem kell, ha egyébként egészséges és a CT nem mutat szövődményt",
+"Antibiotikum immunszuppresszió, esendőség, szisztémás jelek, C-reaktív protein > 140 mg/l, fehérvérsejt > 15.000/mm³ vagy hosszú gyulladt szakasz esetén: amoxicillin-klavulánsav · 875/125 mg · po. · 8-12 óránként 4-7 napig",
+"Penicillinallergia: ciprofloxacin · 500 mg 12 óránként, metronidazollal · 500 mg 8 óránként · po.",
+"Vizsgálatok: kontrasztos CT, vérkép, C-reaktív protein, kreatinin, vizelet, terhességi teszt, ha szóba jön",
+"Hívj, ha: deszkakemény has, testhőmérséklet > 38,5 °C, hányás, szisztolés < 100 Hgmm, tályog vagy szabad levegő a CT-n"
+],
+"discharge": [
+"Diagnózis: akut szövődménymentes diverticulitis, CT-vel igazolva",
+"Elvégzett ellátás: CT, vérvizsgálat és fájdalomcsillapítás. C-reaktív protein: ___",
+"Otthoni kezelés: paracetamol 1 g 8 óránként. Antibiotikum: ___ eddig: ___, vagy nem szükséges: ___",
+"2-3 napig folyadék vagy könnyű étel, utána normál. Később több rost. Kerülje az ibuprofént és a hasonló szereket",
+"Azonnal jöjjön vissza, ha: a fájdalom erősödik vagy az egész hasra kiterjed, 38 °C feletti láza van, hány, nincs szél vagy széklet, vagy vérzik",
+"Kontroll: ___ nap múlva (lehetőleg 2-3). Vastagbéltükrözés 6-8 hét múlva, ha nem volt mostanában"
+],
+"card": "166"
+},
+{
+"id": "h23",
+"t": "Transiens ischaemiás attack, magas kockázat",
+"sp": "neuro",
+"orders": [
+"Étrend: a nyelés ellenőrzéséig semmi szájon át, utána normál",
+"Monitorozás: folyamatos EKG ≥ 24 óra, vérnyomás és neurológiai ellenőrzés óránként 4 órán át, majd 4 óránként",
+"Véna: kanül, lezárva",
+"Először: koponya-CT vagy MR vérzés nélkül. Előtte thrombocytagátló tilos",
+"Aszpirin · 300 mg · po. · egyszer, majd 75-100 mg 24 óránként",
+"Klopidogrel · 300 mg · po. · egyszer, majd 75 mg 24 óránként 21 napig. Ha ABCD2 ≥ 4, 24 órán belül van és nincs cardioemboliás ok",
+"Pitvarfibrillációban: antikoaguláns a kettős thrombocytagátlás helyett. Az időzítésről neurológussal dönts",
+"Atorvasztatin · 80 mg · po. · 24 óránként",
+"Vizsgálatok: nyaki és agyi CT- vagy MR-angiográfia még ma, EKG, vércukor, vérkép, kreatinin, INR, lipidek, HbA1c, echokardiográfia",
+"Hívj, ha: bármilyen új, akár rövid deficit (indítsd a stroke-riasztást), vérnyomás > 220/120 Hgmm, vércukor < 70 mg/dl [3,9 mmol/l]"
+],
+"discharge": [
+"Diagnózis: átmeneti agyi vérellátási zavar (a stroke figyelmeztető jele). ABCD2 ___",
+"Elvégzett vizsgálatok: agyi képalkotás ___, nyaki erek ___, EKG ___",
+"Otthoni kezelés: aszpirin ___ mg naponta egyszer, plusz klopidogrel 75 mg naponta egyszer eddig: ___ (21 nap), utána csak ___",
+"Atorvasztatin ___ mg naponta egyszer. Vérnyomáscsökkentő: ___. Egyiket se hagyja abba önállóan. Ne dohányozzon",
+"Azonnal jöjjön vissza és hívjon mentőt, ha: félrehúzódó arc, gyenge kar vagy láb, beszédzavar, látásvesztés vagy egyensúlyvesztés jelentkezik, akkor is, ha elmúlik",
+"Ne vezessen, amíg a szakorvos nem engedi. Tartsa be a helyi szabályokat",
+"Kontroll: neurológia vagy stroke-ambulancia ___ nap múlva (lehetőleg 7 napon belül)"
+],
+"card": "103"
+},
+{
+"id": "h24",
+"t": "Migrénes roham",
+"sp": "neuro",
+"orders": [
+"Étrend: normál, ahogy tolerálja",
+"Környezet: csendes, sötét szoba",
+"Monitorozás: fájdalom 0-10 30 perc, 1 óra és 2 óra múlva. Vérnyomás egyszer",
+"Véna: egy kanül. 0,9%-os NaCl · 500 ml · iv. 1 óra alatt hányás esetén",
+"Metoklopramid · 10 mg 50-100 ml 0,9%-os NaCl-ban · iv. 15 perc alatt · egyszer, 6 óra múlva ismételhető, maximum 30 mg naponta",
+"Ketorolak · 30 mg (15 mg, ha ≥ 65 éves vagy < 50 kg) · iv. legalább 15 mp alatt · egyszer. Ne terhességben, fekélyben vagy veseelégtelenségben",
+"Ha 24 órán belül nem kapott triptánt vagy ergotot, és nincs érbetegsége vagy nem kontrollált hypertoniája: szumatriptán · 6 mg · sc. · egyszer",
+"Kiújulás megelőzésére: dexametazon · 10 mg · iv. 5 perc alatt · egyszer. Opioid tilos",
+"Nyugtalanság vagy dystonia esetén: állítsd le a metoklopramidot, és adj difenhidramint · 25-50 mg · iv. 2-5 perc alatt",
+"Hívj, ha: hirtelen kezdet, láz, tarkókötöttség, deficit, terhesség vagy gyermekágy, életkor > 50 új fejfájással, 2 óra múlva sincs javulás"
+],
+"discharge": [
+"Diagnózis: migrénes roham, figyelmeztető jelek nélkül. Fájdalom érkezéskor ___ /10, távozáskor ___ /10",
+"Elvégzett ellátás: vizsgálat és iv. kezelés: ___",
+"A következő roham kezelése, az első jelre: ibuprofén 400-600 mg vagy naproxén 500 mg. Ha felírták: ___ mg ___, 2 óra múlva ismételhető, maximum ___ naponta",
+"Havonta 10 napnál többször ne szedjen fájdalomcsillapítót: több fejfájást okoz",
+"Ma ne vezessen, ha álmosító gyógyszert kapott",
+"Azonnal jöjjön vissza, ha: élete legerősebb vagy hirtelen kezdődő fejfájása, láz, zavartság, gyengeség, kettős látás, ájulás vagy görcsroham jelentkezik",
+"Kontroll: háziorvos vagy neurológia ___ nap múlva. Hozzon fejfájásnaplót"
+],
+"card": "108"
+},
+{
+"id": "h25",
+"t": "Első görcsroham, rendeződött",
+"sp": "neuro",
+"orders": [
+"Étrend: a teljes éberségig semmi szájon át, utána normál",
+"Biztonság: ágyrács fel, aluszékonyság esetén stabil oldalfekvés, szívó és oxigén készenlétben",
+"Monitorozás: SpO2, GCS és vitális paraméterek 15 percenként 1 órán át, majd óránként. Megfigyelés ≥ 4-6 óra",
+"Véna: egy kanül",
+"Ha új roham > 5 percig tart: lorazepám · 4 mg · iv. 2 perc alatt · 5 perc múlva egyszer ismételhető. Véna nélkül: midazolám · 10 mg · im. · egyszer (5 mg, ha ≤ 40 kg)",
+"Első roham után, ha rendeződött és a képalkotás normális, nem kell tartós antiepileptikum. Agyi lézió esetén neurológussal dönts",
+"Labor: kapilláris vércukor most, nátrium, kalcium, magnézium, kreatinin, vérkép, terhességi teszt. Toxikológia gyanú esetén",
+"Vizsgálatok: EKG (hosszú QT, blokk), koponya-CT az SBO-n, EEG ___ napon belül",
+"Lumbálpunkció láz, meningismus vagy immunszuppresszió esetén, CT után",
+"Hívj, ha: új görcsroham, a GCS 60 perc alatt nem tér vissza a kiindulásira, deficit, láz, erős fejfájás"
+],
+"discharge": [
+"Diagnózis: első epilepsziás roham, rendeződött. Valószínű kiváltó: ___",
+"Elvégzett vizsgálatok: vérvizsgálat, EKG és agyi képalkotás: ___",
+"Otthoni kezelés: egyelőre epilepszia elleni gyógyszer nem kell, vagy ___ mg ___ ___ óránként",
+"Amíg a neurológus nem engedi, ne vezessen, ne ússzon és ne fürödjön egyedül, ne másszon magasba és ne kezeljen gépet. Aludjon eleget, kerülje az alkoholt",
+"Ha megismétlődik, családja: fordítsa oldalra, semmit ne tegyen a szájába, mérje az időt, és hívjon mentőt, ha 5 percnél tovább tart",
+"Azonnal jöjjön vissza, ha: újabb görcsroham, erős fejfájás, láz, zavartság vagy gyengeség jelentkezik",
+"Kontroll: neurológia ___ nap múlva (lehetőleg 14 napon belül) EEG-vel és MR-rel"
+],
+"card": "107"
+},
+{
+"id": "h26",
+"t": "Akut perifériás vertigo",
+"sp": "neuro",
+"orders": [
+"Étrend: könnyű, ahogy tolerálja",
+"Elesésveszély elleni óvintézkedések. Tekintet egy pontra rögzítve",
+"Monitorozás: vitális paraméterek óránként. Neurológiai vizsgálat, járás és nystagmus érkezéskor és hazaadás előtt",
+"Véna: csak hányás esetén",
+"Helyzeti vertigo pozitív Dix-Hallpike-próbával: Epley-manőver most, szükség esetén ismételve. Szedáló gyógyszer nem kell",
+"Folyamatos vertigo hányással: dimenhidrinát · 50 mg · po. vagy im. · 6-8 óránként, maximum 3 napig",
+"Ondanszetron · 4 mg · po. vagy iv. 2-5 perc alatt · 8 óránként hányás esetén",
+"Neuritis vestibularis 72 órán belül: mérlegelendő prednizon · 50 mg · po. · 24 óránként 5 napig, majd leépítés. Haszna bizonytalan",
+"Vizsgálatok: kapilláris vércukor, EKG. MR bármely centrális jelnél. A normális CT nem zárja ki a cerebellaris stroke-ot",
+"Hívj, ha: segítség nélkül nem áll meg, vertikális vagy irányváltó nystagmus, normális fejimpulzus-teszt folyamatos vertigóban, fejfájás, diplopia, dysarthria, új hallásvesztés"
+],
+"discharge": [
+"Diagnózis: perifériás vertigo: helyzeti, neuritis vagy ___",
+"Elvégzett ellátás: neurológiai vizsgálat, stroke jele nélkül, elvégzett manőver: ___. Távozás előtt tud járni",
+"Otthoni kezelés: ___ mg ___ ___ óránként, legfeljebb 3 napig. Hosszabb szedése lassítja a gyógyulást",
+"Mozgassa a fejét és járjon, amint tud: gyorsítja a gyógyulást. Lassan keljen fel. Amíg szédül, ne vezessen és ne másszon magasba",
+"Azonnal jöjjön vissza, ha: erős fejfájás, kettős látás, beszéd- vagy nyelészavar, gyengeség, zsibbadás, járásképtelenség vagy hirtelen hallásvesztés jelentkezik",
+"Kontroll: háziorvos vagy fül-orr-gégész ___ nap múlva (lehetőleg 7 napon belül)"
+],
+"card": "110"
+},
+{
+"id": "h27",
+"t": "Enyhe koponyasérülés, alacsony kockázat",
+"sp": "trauma",
+"orders": [
+"Étrend: a képalkotásról szóló döntésig semmi szájon át, utána könnyű",
+"Monitorozás: GCS, pupillák és vitális paraméterek 30 percenként 2 órán át, majd óránként 4 órán át",
+"Véna: csak hányás, vagy CT egyéb sérüléssel",
+"Kanadai koponya-CT-szabály: ___ kritérium. Antikoaguláns vagy thrombocytagátló: ___",
+"Paracetamol · 1 g · po. · 8 óránként. Az első 24-48 órában se NSAID, se szedatívum",
+"Ondanszetron · 4 mg · po. vagy iv. · egyszer hányinger esetén. Ismételt hányás → CT",
+"Seb: lemosás, zárás, tetanuszoltás · 0,5 ml · im. · ha esedékes",
+"Vizsgáld a nyakat: kanadai nyakigerinc-szabály a nyakrögzítő levétele előtt",
+"Vizsgálatok: kapilláris vércukor. INR, ha warfarint szed",
+"Hívj, ha: a GCS ≥ 1 ponttal csökken, hányás ≥ 2-szer, erős fejfájás, görcsroham, anisocoria, deficit"
+],
+"discharge": [
+"Diagnózis: enyhe koponyasérülés. GCS 15 távozáskor. CT: ___",
+"Elvégzett ellátás: ___ óra megfigyelés és neurológiai vizsgálat: normális",
+"Otthoni kezelés: fejfájásra paracetamol 1 g 8 óránként. 48 órán át ne szedjen ibuprofént, fájdalomra aszpirint, altatót, és ne igyon alkoholt. Ha naponta aszpirint vagy véralvadásgátlót szed, távozás előtt kérdezzen meg minket",
+"24 órán át egy felnőttnek Önnel kell maradnia: ___. Aludhat",
+"Pihenjen 24-48 órát, majd fokozatosan térjen vissza a tevékenységeihez. Kontaktsport csak orvosi engedéllyel. Az enyhe fejfájás vagy fáradtság napokig tarthat",
+"Azonnal jöjjön vissza, ha: erősödő fejfájás, hányás, szokatlan aluszékonyság, zavartság, görcsroham, gyengeség, eltérő méretű pupillák, vagy tiszta folyadék az orrból vagy fülből",
+"Kontroll: háziorvos ___ nap múlva"
+],
+"card": "143"
+},
+{
+"id": "h28",
+"t": "Kutya-, macska- vagy emberharapás, mély sérülés nélkül",
+"sp": "trauma",
+"orders": [
+"Étrend: normál",
+"Monitorozás: vitális paraméterek egyszer. Pulzus, érzés és inak a sebtől distalisan",
+"Véna: po. kezelésnél nem kell",
+"Mosás szappannal és vízzel 15 percig, majd öblítés ≥ 250-500 ml 0,9%-os NaCl-dal helyi érzéstelenítésben",
+"Ne varrd: kéz, szúrt, macska-, ember- vagy > 12 órás seb. Arc: laza zárás lemosás után",
+"Amoxicillin-klavulánsav · 875/125 mg · po. · 12 óránként 3-5 napig. Kéz, arc, macska, ember, szúrt seb vagy immunszuppresszió esetén",
+"Penicillinallergia: doxiciklin · 100 mg 12 óránként, metronidazollal · 500 mg 8 óránként · po. Terhességben ne",
+"Tetanuszoltás · 0,5 ml · im. · ha az utolsó adag > 5 éve volt. Ismeretlen vagy < 3 adag: mellé tetanusz-immunglobulin · 250 NE · im. másik helyre",
+"Veszettség: mérlegeld az állatot és a területet. Ha indokolt, oltás ma és immunglobulin 20 NE/kg (humán) vagy 40 NE/kg (ló) a sebbe és köré. Emberharapás: mérlegelj hepatitis B-t és HIV-et",
+"Röntgen, ha kéz, ízület, zúzódás vagy lehetséges fog. Hívj, ha: ízület, ín vagy csont érintett, ököl-fog sérülés, infekció jelei"
+],
+"discharge": [
+"Diagnózis: harapás (___), helye: ___. Dátum és idő: ___",
+"Elvégzett ellátás: lemosás, zárás: ___, tetanuszoltás: ___, veszettség elleni oltás: ___",
+"Otthoni kezelés: amoxicillin-klavulánsav 875/125 mg 12 óránként étkezés közben ___ napig, vagy ___",
+"Tartsa tisztán, szárazon és felpolcolva. Naponta cseréljen kötést. Fájdalom esetén paracetamol 1 g 8 óránként",
+"Az állat megfigyelése 10 napig (kutya vagy macska): ___. Ha megbetegszik, elpusztul vagy eltűnik, még aznap jöjjön vissza. Következő veszettségoltások: ___",
+"Azonnal jöjjön vissza, ha: nő a pír vagy a duzzanat, genny, láz, piros csíkok jelentkeznek, vagy nem tudja mozgatni az ujjait",
+"Kontroll: sebellenőrzés ___ nap múlva (24-48 óra)"
+],
+"card": "155"
+},
+{
+"id": "h29",
+"t": "Kismedencei gyulladás, ambuláns",
+"sp": "gine",
+"orders": [
+"Étrend: normál",
+"Monitorozás: testhőmérséklet, vérnyomás és pulzus óránként az SBO-n",
+"Véna: csak hányás vagy láz esetén",
+"Terhességi teszt a kezelés előtt: ___",
+"Ceftriaxon · 500 mg (1 g, ha ≥ 150 kg) · im. · egyszeri adag",
+"Doxiciklin · 100 mg · po. · 12 óránként 14 napig",
+"Metronidazol · 500 mg · po. · 12 óránként 14 napig",
+"Ibuprofén · 600 mg étkezés közben · po. · 8 óránként. Ondanszetron · 4 mg · po. · 8 óránként hányinger esetén",
+"Vizsgálatok: chlamydia- és gonorrhoea-NAAT, HIV, syphilis, hepatitis B, vérkép, C-reaktív protein, vizelet, kismedencei ultrahang terime, erős fájdalom vagy kétség esetén",
+"Hívj, ha: pozitív terhességi teszt, testhőmérséklet > 38,5 °C, hányás, deszkakemény has, adnexterime. Ezeket a betegeket felvesszük"
+],
+"discharge": [
+"Diagnózis: kismedencei gyulladás, enyhe-közepes",
+"Elvégzett ellátás: vizsgálat, minták elküldve: ___, ceftriaxon ___ mg im.",
+"Otthoni kezelés: doxiciklin 100 mg 12 óránként és metronidazol 500 mg 12 óránként, mindkettő 14 napig, étkezés közben, egy teli pohár vízzel. Kerülje az erős napot",
+"Ne éljen nemi életet, amíg Ön és partnere be nem fejezte a kezelést. Az elmúlt 60 nap partnereit is kezelni kell",
+"Ha méhen belüli eszköze van, bent maradhat, ha 48-72 óra alatt javul",
+"Azonnal jöjjön vissza, ha: erősödik a fájdalom, lázas, a hányás miatt nem tudja bevenni a tablettát, elájul vagy késik a menstruációja",
+"Kontroll: ___ nap múlva (72 órán belül kötelező). Ismételt chlamydia- és gonorrhoea-teszt 3 hónap múlva"
+],
+"card": "178"
+},
+{
+"id": "h30",
+"t": "Vállficam, reponálva",
+"sp": "trauma",
+"orders": [
+"Étrend: repozícióig semmi szájon át, utána normál",
+"Testhelyzet: a kar a legkényelmesebb helyzetben alátámasztva",
+"Repozíció előtt és után: radialis pulzus, kézmozgás, érzés a deltoideus felett (nervus axillaris): ___",
+"Monitorozás: folyamatos EKG, SpO2, kapnográfia, ha van, és vérnyomás 5 percenként a szedálás alatt, majd 15 percenként a teljes éberségig",
+"Véna: egy kanül. Oxigén és légútbiztosító eszközök az ágynál",
+"1%-os lidokain · 20 ml (200 mg, maximum 4,5 mg/kg) · intraarticularisan · egyszer, várj 15 percet. Szedálás nélkül ez az első választás",
+"Ha szedálás kell: propofol · 0,5-1 mg/kg · iv. 1-3 perc alatt · majd 0,25-0,5 mg/kg 3-5 percenként. Időseknél felezd. A légúthoz második orvos kell",
+"Paracetamol · 1 g · po. vagy iv. · 8 óránként",
+"Röntgen 2 irányból előtte (kivéve típusos, trauma nélküli kiújulás) és utána mindig",
+"Hívj, ha: hiányzó pulzus, új zsibbadás vagy gyengeség, humerusnyak-törés, 2 kísérlet után sikertelen repozíció, SpO2 < 92%"
+],
+"discharge": [
+"Diagnózis: ___ vállficam, ___ oldal, ___. alkalom",
+"Elvégzett ellátás: helyretétel: ___, ___ órakor, röntgen utána: ___. Pulzus és érzés: ___",
+"Otthoni kezelés: karfelkötő ___ hétig (általában 1-3). Paracetamol 1 g 8 óránként, plusz ibuprofén 400 mg 8 óránként étkezés közben legfeljebb 5 napig, ha szedheti",
+"Mától naponta többször mozgassa az ujjait, csuklóját és könyökét. A kontrollig ne emelje oldalra és ne forgassa kifelé a karját",
+"Karfelkötővel ne vezessen, és a szedálás után 24 óráig se",
+"Azonnal jöjjön vissza, ha: újra kiugrik, a kéz hideg, sápadt vagy zsibbad, nem tudja mozgatni az ujjait, vagy jelentősen erősödik a fájdalom",
+"Kontroll: ortopédia-traumatológia ___ nap múlva (lehetőleg 7 napon belül) a rehabilitáció megkezdésére"
+],
+"card": "153"
+}
+]

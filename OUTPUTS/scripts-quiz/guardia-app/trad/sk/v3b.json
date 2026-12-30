@@ -1,0 +1,1443 @@
+[
+{
+"id": "125",
+"sp": "toxi",
+"t": "Otrávený pacient: prvé kroky",
+"s": "Neznáme alebo zmiešané predávkovanie",
+"sev": "high",
+"k": [
+[
+"QRS > 100 ms",
+"sodíkový kanál: hydrogénuhličitan"
+],
+[
+"QTc > 500 ms",
+"riziko torsades: magnézium"
+],
+[
+"1 h",
+"okno pre aktívne uhlie"
+]
+],
+"ask": [
+"Čo, koľko, kedy",
+"EKG hneď, znova o 2-4 h: QRS, QTc a R v aVR nad 3 mm",
+"Glykémia, teplota, zrenice, koža, klonus",
+"Hladina paracetamolu, ABR, osmolalita, elektrolyty"
+],
+"pearl": "EKG nájde nebezpečné psychofarmakum skôr než laboratórium.",
+"steps": [
+{
+"h": "ABC a čo je reverzibilné",
+"d": [
+"Naloxón · 0,04-0,4 mg i.v.",
+"Glukóza · 25 g i.v."
+],
+"n": "Naloxón pri pomalom dýchaní. Glukóza pod 60 mg/dl (3,3 mmol/l)."
+},
+{
+"h": "QRS nad 100 ms alebo R v aVR nad 3 mm",
+"d": [
+"Hydrogénuhličitan sodný 8,4 % · 1-2 mEq/kg i.v."
+],
+"n": "Bolus počas 1-5 min. Opakovať, kým sa nezúži. Cieľové pH 7,45-7,55."
+},
+{
+"h": "QTc nad 500 ms",
+"d": [
+"Síran horečnatý · 2 g i.v."
+],
+"n": "V 100 ml počas 10-15 min, pri torsades rýchlejšie. Draslík 4,5-5 mEq/l. Vysadiť lieky predlžujúce QT."
+},
+{
+"h": "Kŕče alebo agitovanosť",
+"d": [
+"Diazepam · 5-10 mg i.v."
+],
+"n": "Počas 2-5 min, opakovať po 5-10 min."
+},
+{
+"h": "Do 1 h, pri vedomí a s bezpečnými dýchacími cestami",
+"d": [
+"Aktívne uhlie · 50 g p.o."
+],
+"n": "Nie pri alkoholoch, kovoch, lítiu, žieravinách alebo uhľovodíkoch."
+}
+],
+"warn": [
+"Aktívne uhlie alebo výplach žalúdka u ospalého pacienta",
+"Fenytoín pri toxických kŕčoch",
+"Prepustiť bez hladiny paracetamolu",
+"Flumazenil pri zmiešanom predávkovaní"
+],
+"call": [
+"Široký QRS, QTc nad 500 ms, kŕče, kóma alebo hypotenzia → JIS",
+"Akákoľvek pochybnosť → toxikologické centrum"
+],
+"out": [
+"Druhé EKG hotové",
+"Pozorovať ≥ 6 h, 24 h pri liekoch s predĺženým uvoľňovaním",
+"Videný výsledok paracetamolu",
+"Posúdené riziko samovraždy"
+],
+"kw": [
+"intoxikácia",
+"predávkovanie",
+"tabletky",
+"požitie",
+"psychofarmaká",
+"toxidróm"
+],
+"ref": "AHA toxicology focused update 2023, AACT/EAPCCT charcoal 2005"
+},
+{
+"id": "126",
+"sp": "toxi",
+"t": "Predávkovanie paracetamolom",
+"s": "≥ 10 g alebo ≥ 200 mg/kg naraz, alebo opakované vysoké dávky",
+"sev": "high",
+"k": [
+[
+"150 mcg/ml",
+"o 4 h: liečiť"
+],
+[
+"8 h",
+"antidotum účinné takmer na 100 %"
+],
+[
+"300 mg/kg",
+"acetylcysteín i.v. spolu"
+]
+],
+"ask": [
+"Čas, dávka, predĺžené uvoľňovanie?",
+"Hladina o ≥ 4 h, nie skôr",
+"ALT, INR, kreatinín, ABR, laktát",
+"Opakované alebo neznámy čas: bez nomogramu"
+],
+"pearl": "V 1. deň sa cíti dobre. Pečeň zlyhá na 3. deň.",
+"steps": [
+{
+"h": "Do 4 h, pri vedomí",
+"d": [
+"Aktívne uhlie · 50 g p.o."
+],
+"n": "Neskôr pri masívnom alebo s predĺženým uvoľňovaním."
+},
+{
+"h": "Acetylcysteín: vak 1",
+"d": [
+"Acetylcysteín · 150 mg/kg i.v."
+],
+"n": "V 200 ml glukózy 5 % počas 60 min. Všetky vaky: hmotnosť najviac 100 kg (Spojené kráľovstvo 110 kg)."
+},
+{
+"h": "Vak 2",
+"d": [
+"Acetylcysteín · 50 mg/kg i.v."
+],
+"n": "V 500 ml glukózy 5 % počas 4 h."
+},
+{
+"h": "Vak 3",
+"d": [
+"Acetylcysteín · 100 mg/kg i.v."
+],
+"n": "V 1000 ml glukózy 5 % počas 16 h. Opakovať, kým nie sú splnené kritériá na ukončenie."
+},
+{
+"h": "Kedy začať bez čakania",
+"d": [],
+"n": "Nad 8 h, abnormálna ALT, neznámy čas s hladinou nad 20 mcg/ml alebo bez hladiny do 8 h."
+}
+],
+"warn": [
+"Ukončiť po 21 h bez hladiny, ALT a INR",
+"Natrvalo ukončiť pre začervenanie: pauza, antihistaminikum, pokračovať pomalšie",
+"Zameniť mg a ml: skontrolovať liekovku"
+],
+"call": [
+"pH pod 7,30, INR nad 6,5, kreatinín nad 3,4 mg/dl (300 µmol/l) alebo encefalopatia → transplantačné centrum pečene",
+"≥ 30 g alebo nad 300 mcg/ml o 4 h → toxikológ: vyššia dávka",
+"Nad 900 mcg/ml s kómou alebo acidózou → dialýza"
+],
+"out": [
+"Ukončiť, len ak hladina < 10 mcg/ml, INR < 2, ALT normálna alebo klesá, dobrý stav",
+"Vaky prepočítané dvomi osobami",
+"Psychiatrické vyšetrenie"
+],
+"kw": [
+"paracetamol",
+"zlyhanie pečene",
+"hepatotoxicita",
+"predávkovanie",
+"acetylcysteín"
+],
+"ref": "US and Canada consensus 2023 (Dart), EXTRIP 2014, King's College criteria"
+},
+{
+"id": "127",
+"sp": "toxi",
+"t": "Predávkovanie opioidmi",
+"s": "Pomalé dýchanie, špendlíkové zrenice, znížené vedomie",
+"sev": "max",
+"k": [
+[
+"< 12/min",
+"dychová frekvencia: konať"
+],
+[
+"Dýchanie",
+"je cieľ, nie prebudenie"
+],
+[
+"2-3 min",
+"medzi dávkami"
+]
+],
+"ask": [
+"Dychová frekvencia, SpO2, kapnografia",
+"Glykémia",
+"Náplasti na koži, metadón, predĺžené uvoľňovanie",
+"EKG: QT pri metadóne",
+"Hladina paracetamolu pri kombinovaných tabletách"
+],
+"pearl": "Naloxón účinkuje 30-90 min: mnohé opioidy dlhšie.",
+"steps": [
+{
+"h": "Najprv ventilovať",
+"d": [],
+"n": "Uvoľniť dýchacie cesty, vak s maskou a kyslíkom."
+},
+{
+"h": "Dýcha, ale pomaly",
+"d": [
+"Naloxón · 0,04-0,1 mg i.v."
+],
+"n": "0,4 mg v 10 ml fyziologického roztoku = 0,04 mg/ml. Každé 2-3 min do ≥ 12 dychov/min."
+},
+{
+"h": "Apnoe alebo hroziace zastavenie obehu",
+"d": [
+"Naloxón · 0,4-2 mg i.v."
+],
+"n": "Každé 2-3 min. Bez odpovede po 10 mg: hľadať inú príčinu."
+},
+{
+"h": "Bez i.v. prístupu",
+"d": [
+"Naloxón · 4 mg intranazálne",
+"Naloxón · 0,4 mg i.m."
+],
+"n": "Opakovať po 2-3 min do druhej nosovej dierky alebo svalu."
+},
+{
+"h": "Znova zaspáva",
+"d": [
+"Naloxón · 2/3 účinnej dávky za hodinu i.v."
+],
+"n": "4 mg vo fyziologickom roztoku, konečný objem 250 ml = 16 mcg/ml. Upraviť podľa dýchania."
+}
+],
+"warn": [
+"2 mg naraz u závislého pacienta: vracanie, agitovanosť, pľúcny edém",
+"Prepustiť hneď po prebudení",
+"Čakať na špendlíkové zrenice: chýbajú pri tramadole, petidíne alebo hypoxii",
+"Nehľadať náplasti"
+],
+"call": [
+"Potrebná druhá dávka alebo infúzia, metadón alebo predĺžené uvoľňovanie → JIS alebo monitorované lôžko",
+"Nízka SpO2 po zrušení účinku → pľúcny edém alebo aspirácia, RTG"
+],
+"out": [
+"Pozorovať ≥ 2 h po poslednom naloxóne, ≥ 24 h pri metadóne alebo predĺženom uvoľňovaní",
+"Dychová frekvencia ≥ 12 bez stimulácie",
+"Naloxón domov",
+"Opýtané na úmysel"
+],
+"kw": [
+"heroín",
+"fentanyl",
+"morfín",
+"metadón",
+"útlm dýchania",
+"mióza"
+],
+"ref": "AHA toxicology focused update 2023, AHA 2025 special circumstances"
+},
+{
+"id": "128",
+"sp": "toxi",
+"t": "Predávkovanie benzodiazepínmi",
+"s": "Ospalý, normálne vitálne funkcie, zastretá reč",
+"sev": "mod",
+"k": [
+[
+"Podporná",
+"je liečba"
+],
+[
+"0,2 mg",
+"flumazenil, prvá dávka"
+],
+[
+"1 mg",
+"flumazenil, spolu"
+]
+],
+"ask": [
+"GCS, SpO2, kapnografia",
+"Glykémia a EKG: ak je QRS široký, nie je to len toto",
+"Hladina paracetamolu",
+"Aj opioidy, alkohol alebo tricyklické antidepresíva?",
+"Chronické užívanie alebo epilepsia"
+],
+"pearl": "Samotné zriedka zabijú. Pri hlbokej kóme hľadať niečo iné.",
+"steps": [
+{
+"h": "Dýchacie cesty a poloha",
+"d": [],
+"n": "Na bok, podľa potreby kyslík. Intubovať, ak si nechráni dýchacie cesty."
+},
+{
+"h": "Pomalé dýchanie",
+"d": [
+"Naloxón · 0,04-0,4 mg i.v."
+],
+"n": "Najprv, ak by bol prítomný opioid. Každé 2-3 min."
+},
+{
+"h": "Hypotenzia",
+"d": [
+"NaCl 0,9 % · 500 ml i.v."
+],
+"n": "Počas 15-30 min. Ak pretrváva, hľadať iný liek."
+},
+{
+"h": "Flumazenil: zriedka, len ak je splnené všetko",
+"d": [
+"Flumazenil · 0,2 mg i.v."
+],
+"n": "Počas 30 s, opakovať 0,1-0,2 mg každú 1 min, max. 1 mg. Čisté alebo iatrogénne predávkovanie, bez chronického užívania, bez epilepsie, normálne EKG."
+},
+{
+"h": "Do 1 h a pri vedomí",
+"d": [],
+"n": "Aktívne uhlie, len ak užil aj niečo nebezpečnejšie."
+}
+],
+"warn": [
+"Flumazenil u chronických užívateľov alebo s tricyklickými antidepresívami: kŕče nereagujúce na liečbu",
+"Flumazenil pri zastavení obehu: nemá miesto",
+"Prepustiť, keď jeho účinok vyprchá: trvá 1 h, liek dlhšie",
+"Diagnostikovať testom moču: mnohé nezachytí"
+],
+"call": [
+"GCS ≤ 8 alebo stúpajúce CO2 → JIS",
+"Starší, krehký alebo dlhodobo pôsobiaci liek → prijatie na 24 h"
+],
+"out": [
+"Normálne chodí a hovorí",
+"EKG normálne a zopakované",
+"Paracetamol vylúčený",
+"Posúdené riziko samovraždy"
+],
+"kw": [
+"diazepam",
+"klonazepam",
+"alprazolam",
+"sedatíva",
+"ospalosť",
+"tabletky"
+],
+"ref": "AHA toxicology focused update 2023"
+},
+{
+"id": "129",
+"sp": "toxi",
+"t": "Predávkovanie tricyklickými antidepresívami",
+"s": "Užité tricyklické antidepresívum, ospalosť, tachykardia alebo široký QRS",
+"sev": "max",
+"k": [
+[
+"QRS > 100 ms",
+"kŕče: hydrogénuhličitan"
+],
+[
+"QRS > 160 ms",
+"komorová arytmia"
+],
+[
+"6 h",
+"zhoršia sa skôr"
+]
+],
+"ask": [
+"EKG hneď, potom každých 30-60 min do stabilizácie",
+"QRS v II, R v aVR nad 3 mm, R/S v aVR nad 0,7",
+"ABR, sodík, draslík",
+"Hladina paracetamolu"
+],
+"pearl": "Teraz bdelý, o 30 min v kóme: monitorovať od dverí.",
+"steps": [
+{
+"h": "QRS nad 100 ms, arytmia alebo hypotenzia",
+"d": [
+"Hydrogénuhličitan sodný 8,4 % · 1-2 mEq/kg i.v."
+],
+"n": "Počas 1-5 min (1 ml = 1 mEq). Opakovať každých 5 min, kým nie je QRS pod 100 ms."
+},
+{
+"h": "Udržiavanie",
+"d": [
+"Hydrogénuhličitan sodný · 150 mEq/l i.v."
+],
+"n": "150 ml 8,4 % v 850 ml glukózy 5 %, rýchlosť 1-3 ml/kg/h. pH 7,45-7,55, sodík pod 155, sledovať draslík."
+},
+{
+"h": "Kŕče",
+"d": [
+"Diazepam · 10 mg i.v.",
+"Lorazepam · 4 mg i.v."
+],
+"n": "Vybrať jeden, počas 2-5 min."
+},
+{
+"h": "Hypotenzia pretrváva",
+"d": [
+"Noradrenalín · 0,1 mcg/kg/min i.v."
+],
+"n": "8 mg v 250 ml glukózy 5 % (32 mcg/ml). Po fyziologickom roztoku 500-1000 ml a hydrogénuhličitane."
+},
+{
+"h": "Arytmia napriek pH 7,55",
+"d": [
+"Lidokaín · 1-1,5 mg/kg i.v.",
+"Lipidová emulzia 20 % · 1,5 ml/kg i.v."
+],
+"n": "Lidokaín počas 2-3 min. Lipid max. 100 ml počas 2-3 min, posledná možnosť."
+}
+],
+"warn": [
+"Fenytoín, amiodarón alebo prokaínamid",
+"Flumazenil alebo fyzostigmín",
+"Nechať stúpnuť CO2 pri intubácii: zastavenie obehu",
+"Predčasne ukončiť KPR"
+],
+"call": [
+"QRS nad 100 ms, kŕče alebo GCS pod 15 → JIS",
+"Refraktérny šok → ECMO centrum"
+],
+"out": [
+"QRS normálny bez hydrogénuhličitanu",
+"6 h bez príznakov a s normálnym EKG: somaticky bezpečný",
+"Posúdené riziko samovraždy"
+],
+"kw": [
+"amitriptylín",
+"TCA",
+"široký QRS",
+"anticholinergikum",
+"predávkovanie psychofarmakami",
+"kóma"
+],
+"ref": "AHA toxicology focused update 2023"
+},
+{
+"id": "130",
+"sp": "toxi",
+"t": "Predávkovanie betablokátormi",
+"s": "Bradykardia a hypotenzia po betablokátore",
+"sev": "max",
+"k": [
+[
+"2-10 mg i.v.",
+"glukagón"
+],
+[
+"1 IU/kg",
+"bolus inzulínu"
+],
+[
+"Propranolol",
+"široký QRS a kŕče"
+]
+],
+"ask": [
+"Ktorý, koľko, predĺžené uvoľňovanie?",
+"EKG: PR, QRS (propranolol), QT (sotalol)",
+"Glykémia, draslík, ABR, laktát",
+"Echo pri lôžku: kontrahuje sa?"
+],
+"pearl": "Nízka alebo normálna glykémia: betablokátor. Vysoká: blokátor kalciových kanálov.",
+"steps": [
+{
+"h": "Prvé opatrenia",
+"d": [
+"Atropín · 1 mg i.v.",
+"NaCl 0,9 % · 500 ml i.v."
+],
+"n": "Atropín každých 3-5 min, max. 3 mg. Do 1 h a pri vedomí: aktívne uhlie 50 g p.o."
+},
+{
+"h": "Glukagón",
+"d": [
+"Glukagón · 5 mg i.v."
+],
+"n": "Počas 5-10 min (rozsah 2-10 mg), raz opakovať. Ak účinkuje: 1-15 mg/h. Vracanie: ondansetrón 4 mg i.v."
+},
+{
+"h": "Súčasne vazopresor",
+"d": [
+"Adrenalín · 0,05-0,5 mcg/kg/min i.v."
+],
+"n": "4 mg v 250 ml glukózy 5 % (16 mcg/ml). Pri vazodilatácii noradrenalín."
+},
+{
+"h": "Vysoké dávky inzulínu, včas",
+"d": [
+"Humánny inzulín · 1 IU/kg i.v.",
+"Glukóza · 25 g i.v."
+],
+"n": "Glukóza pri glykémii pod 200 mg/dl (11 mmol/l). Potom inzulín 1 IU/kg/h (1 IU/ml; pri vyššej dávke koncentrovať), do 10, s glukózou 10 % 5 ml/kg/h."
+},
+{
+"h": "Špecificky",
+"d": [
+"Propranolol: hydrogénuhličitan sodný · 1-2 mEq/kg i.v.",
+"Sotalol: síran horečnatý · 2 g i.v."
+],
+"n": "Hydrogénuhličitan počas 1-5 min pri QRS nad 100 ms. Magnézium počas 10-15 min pri dlhom QT."
+}
+],
+"warn": [
+"Začať inzulín neskoro: účinkuje až za 15-45 min",
+"Inzulín pri draslíku pod 2,8-3 mEq/l: najprv doplniť",
+"Veriť normálnej prvej hodine"
+],
+"call": [
+"Hypotenzia alebo bradykardia → JIS",
+"Bez odpovede → stimulácia a ECMO centrum"
+],
+"out": [
+"Glykémia každých 15-30 min, draslík každú 1 h",
+"EKG každé 1-2 h",
+"Pozorovať ≥ 6 h, sotalol ≥ 12 h, predĺžené uvoľňovanie 24 h"
+],
+"kw": [
+"propranolol",
+"atenolol",
+"bradykardia",
+"hypotenzia",
+"kardiogénny šok"
+],
+"ref": "AHA toxicology focused update 2023"
+},
+{
+"id": "131",
+"sp": "toxi",
+"t": "Predávkovanie blokátormi kalciových kanálov",
+"s": "Hypotenzia s vysokou glykémiou po blokátore kalciových kanálov",
+"sev": "max",
+"k": [
+[
+"30-60 ml",
+"kalciumglukonát 10 %"
+],
+[
+"1 IU/kg",
+"bolus inzulínu"
+],
+[
+"24 h",
+"pozorovať pri predĺženom uvoľňovaní"
+]
+],
+"ask": [
+"Verapamil, diltiazem (srdce) alebo amlodipín (cievy)?",
+"EKG: bradykardia, AV blokáda",
+"Glykémia, ionizovaný vápnik, draslík, laktát",
+"Echo pri lôžku: pumpa alebo cievy?"
+],
+"pearl": "Bdelý aj v šoku: neznamená to ľahký stav.",
+"steps": [
+{
+"h": "Dekontaminácia",
+"d": [
+"Aktívne uhlie · 50 g p.o."
+],
+"n": "Pri vedomí, do 1 h (4 h pri predĺženom uvoľňovaní). Pri stabilite výplach celého čreva."
+},
+{
+"h": "Kalcium",
+"d": [
+"Kalciumglukonát 10 % · 30-60 ml i.v.",
+"Chlorid vápenatý 10 % · 10-20 ml i.v."
+],
+"n": "Vybrať jeden, počas 10 min. Chlorid centrálnym katétrom. Opakovať každých 10-20 min, najviac 3-4 dávky."
+},
+{
+"h": "Vazopresor hneď",
+"d": [
+"Noradrenalín · 0,1 mcg/kg/min i.v.",
+"Adrenalín · 0,1 mcg/kg/min i.v."
+],
+"n": "Pri vazodilatácii noradrenalín: 8 mg v 250 ml glukózy 5 % (32 mcg/ml). Pri slabom srdci adrenalín: 4 mg v 250 ml (16 mcg/ml)."
+},
+{
+"h": "Vysoké dávky inzulínu",
+"d": [
+"Humánny inzulín · 1 IU/kg i.v.",
+"Glukóza · 25 g i.v."
+],
+"n": "Glukóza pri glykémii pod 200 mg/dl (11 mmol/l). Potom inzulín 1 IU/kg/h (1 IU/ml; pri vyššej dávke koncentrovať), do 10, s glukózou 10 % 5 ml/kg/h."
+},
+{
+"h": "Bradykardia",
+"d": [
+"Atropín · 1 mg i.v."
+],
+"n": "Každých 3-5 min, max. 3 mg. Potom stimulácia."
+}
+],
+"warn": [
+"Prepustiť skoro: neskorý šok o 12-24 h",
+"Litre tekutín: pľúcny edém",
+"Inzulín pri draslíku pod 2,8-3 mEq/l: najprv doplniť"
+],
+"call": [
+"Akýkoľvek príznak alebo predĺžené uvoľňovanie → JIS",
+"Refraktérny šok → ECMO centrum",
+"Refraktérna vazoplégia → toxikológ: metylénová modrá 1-2 mg/kg i.v. počas 5 min (nie pri deficite G6PD alebo SSRI)"
+],
+"out": [
+"Glykémia každých 15-30 min",
+"Draslík každú 1 h",
+"Ionizovaný vápnik pod dvojnásobkom normy"
+],
+"kw": [
+"verapamil",
+"diltiazem",
+"amlodipín",
+"šok",
+"srdcová blokáda",
+"hyperglykémia"
+],
+"ref": "AHA toxicology focused update 2023, expert consensus 2017 (St-Onge)"
+},
+{
+"id": "132",
+"sp": "toxi",
+"t": "Intoxikácia digoxínom",
+"s": "Akákoľvek arytmia, nauzea alebo žlté videnie na digoxíne",
+"sev": "high",
+"k": [
+[
+"K⁺ > 5 mEq/l",
+"akútna: podať protilátky"
+],
+[
+"0,5 mg",
+"digoxínu viaže jedna liekovka"
+],
+[
+"6 h",
+"hladina platí až po tomto čase"
+]
+],
+"ask": [
+"EKG: extrasystoly s blokádou, pomalá FP, bidirekčná KT",
+"Draslík, horčík, kreatinín",
+"Hladina ≥ 6 h po poslednej dávke",
+"Akútna alebo chronická? Amiodarón, verapamil, makrolidy?"
+],
+"pearl": "Chronická: hladina môže byť len mierne zvýšená.",
+"steps": [
+{
+"h": "Indikácie protilátok",
+"d": [],
+"n": "Nebezpečná arytmia, šok, pri akútnej draslík nad 5 mEq/l, požitých ≥ 10 mg alebo hladina ≥ 10 ng/ml o 6 h."
+},
+{
+"h": "Protilátky proti digoxínu (Fab)",
+"d": [
+"Akútna, dávka neznáma · 10-20 liekoviek i.v.",
+"Chronická · hladina (ng/ml) x kg / 100 = liekovky i.v."
+],
+"n": "Akútna, dávka známa: požité mg x 0,8 / 0,5. Chronická, hladina neznáma: 3-6 liekoviek. V 100 ml fyziologického roztoku počas 30 min, pri zastavení obehu bolus."
+},
+{
+"h": "Bradykardia, kým prídu",
+"d": [
+"Atropín · 0,5-1 mg i.v."
+],
+"n": "Každých 3-5 min, max. 3 mg. Vonkajšia stimulácia."
+},
+{
+"h": "Komorová arytmia, kým prídu",
+"d": [
+"Lidokaín · 1-1,5 mg/kg i.v.",
+"Síran horečnatý · 2 g i.v."
+],
+"n": "Lidokaín počas 2-3 min. Magnézium počas 10-15 min, nie pri zlyhaní obličiek alebo blokáde."
+},
+{
+"h": "Draslík",
+"d": [
+"Chlorid draselný · 10 mEq/h i.v."
+],
+"n": "10 mEq v 100 ml fyziologického roztoku počas 1 h. Len pri chronickej, pod 4 mEq/l. Vysoký draslík: upravia ho protilátky."
+}
+],
+"warn": [
+"Kalcium na vysoký draslík, odkladajúce protilátky",
+"Zbytočná kardioverzia: KF. Ak je nevyhnutná, najnižšia energia",
+"Hladina digoxínu po protilátkach: falošne vysoká",
+"Draslík pri blokáde alebo zlyhaní obličiek"
+],
+"call": [
+"Indikované protilátky → pred prekladom, JIS",
+"Nie sú dostupné → stimulácia, urgentný preklad"
+],
+"out": [
+"Kontinuálne EKG ≥ 6 h",
+"Draslík každé 1-2 h: klesá",
+"Kreatinín, príčina kumulácie"
+],
+"kw": [
+"digitalis",
+"bradykardia",
+"žlté videnie",
+"nauzea",
+"FP",
+"hyperkaliémia"
+],
+"ref": "AHA toxicology focused update 2023, DigiFab label"
+},
+{
+"id": "133",
+"sp": "toxi",
+"t": "Otrava salicylátmi",
+"s": "Tinitus, rýchle dýchanie, zmiešaná acidobázická porucha",
+"sev": "high",
+"k": [
+[
+"150 mg/kg",
+"toxická dávka"
+],
+[
+"Tinitus",
+"včasný príznak"
+],
+[
+"100 mg/dl",
+"dialýza (7,2 mmol/l)"
+]
+],
+"ask": [
+"Hladina hneď, potom každé 2 h, kým dvakrát neklesne",
+"ABR: respiračná alkalóza + metabolická acidóza",
+"Draslík, glykémia, kreatinín, INR",
+"Metylsalicylát, predĺžené uvoľňovanie, chronické užívanie?"
+],
+"pearl": "Normálne pH s CO2 20 je už ťažký stav. Keď sa dýchanie unaví, zomrú.",
+"steps": [
+{
+"h": "Aktívne uhlie, pri vedomí",
+"d": [
+"Aktívne uhlie · 50 g p.o."
+],
+"n": "Do 4 h alebo neskôr. Opakovať 25-50 g každé 4 h, ak hladina stúpa."
+},
+{
+"h": "Obnoviť objem",
+"d": [
+"NaCl 0,9 % · 1-2 l i.v."
+],
+"n": "Počas 1-2 h. Veľmi dehydratovaný, ale sledovať pľúcny edém."
+},
+{
+"h": "Alkalizovať",
+"d": [
+"Hydrogénuhličitan sodný 8,4 % · 1-2 mEq/kg i.v.",
+"Hydrogénuhličitan · 150 mEq v 1 l glukózy 5 % i.v."
+],
+"n": "Bolus počas 5 min, potom 150-250 ml/h. pH moču 7,5-8, pH krvi do 7,55."
+},
+{
+"h": "Draslík",
+"d": [
+"Chlorid draselný · 40 mEq pridať do každého 1 l infúzie"
+],
+"n": "Ak močí a nie je vysoký: bez neho sa moč nealkalizuje. Cieľ 4-5 mEq/l."
+},
+{
+"h": "Zmätený",
+"d": [
+"Glukóza · 25 g i.v."
+],
+"n": "Aj pri normálnej glykémii."
+}
+],
+"warn": [
+"Intubovať bez intenzívnej ventilácie: acidóza a zastavenie obehu",
+"Sedácia: spomalí život zachraňujúce dýchanie",
+"Jediná normálna hladina: vstrebávanie je pomalé",
+"Zameniť mg/dl a mg/l"
+],
+"call": [
+"Hladina nad 100 mg/dl (90 pri zlyhaní obličiek), zmätenosť, hypoxémia alebo pH ≤ 7,20 → ihneď dialýza",
+"Akákoľvek porucha vedomia → JIS"
+],
+"out": [
+"Hladiny klesajú v dvoch vzorkách",
+"pH moču každú hodinu",
+"Draslík každé 2 h",
+"Prepustiť len pri hladine < 30 mg/dl a dobrom stave"
+],
+"kw": [
+"aspirín",
+"pískanie v ušiach",
+"hyperventilácia",
+"acidóza",
+"horúčka"
+],
+"ref": "EXTRIP 2015, ACMT salicylate guidance 2015"
+},
+{
+"id": "134",
+"sp": "toxi",
+"t": "Otrava organofosfátmi",
+"s": "Úzke zrenice, sekréty, pomalý pulz, slabosť",
+"sev": "max",
+"k": [
+[
+"Suché pľúca",
+"sú cieľom atropínu"
+],
+[
+"Zdvojnásobiť",
+"atropín každých 5 min"
+],
+[
+"OOPP",
+"skôr, než sa dotknete pacienta"
+]
+],
+"ask": [
+"Sekréty, piskoty, zrenice, potenie, zášklby",
+"Frekvencia srdca, TK, SpO2",
+"Cholínesteráza, ak je dostupná, nečakať na ňu",
+"EKG: QT",
+"Názov pesticídu a čas"
+],
+"pearl": "Topia sa vo vlastných sekrétoch: práve tie musí atropín vysušiť.",
+"steps": [
+{
+"h": "Chrániť sa a dekontaminovať",
+"d": [],
+"n": "Rukavice, maska, plášť. Vyzliecť všetok odev, umyť mydlom a vodou."
+},
+{
+"h": "Dýchacie cesty",
+"d": [
+"Rokurónium · 1,2 mg/kg i.v."
+],
+"n": "Odsávanie, kyslík, včasná intubácia. Nikdy suxametónium."
+},
+{
+"h": "Atropín, kým nie sú pľúca suché",
+"d": [
+"Atropín · 1-2 mg i.v."
+],
+"n": "Zdvojnásobiť každých 5 min: 2, 4, 8, 16 mg. Cieľ: čisté pľúca, pulz nad 80, systolický nad 80 mmHg."
+},
+{
+"h": "Atropín nechať bežať",
+"d": [
+"Infúzia atropínu · 10-20 % celkovej dávky za hodinu i.v."
+],
+"n": "Ak sa piskoty vrátia, znova bolusy."
+},
+{
+"h": "Oxím a benzodiazepín",
+"d": [
+"Pralidoxím · 30 mg/kg i.v., max. 2 g",
+"Diazepam · 10 mg i.v."
+],
+"n": "Pralidoxím v 100 ml počas 30 min, potom 8 mg/kg/h (max. 650 mg/h). Alternatíva: obidoxím 250 mg i.v., potom 750 mg/24 h. Diazepam pri kŕčoch alebo agitovanosti."
+}
+],
+"warn": [
+"Ukončiť atropín pre rýchly pulz",
+"Riadiť sa zrenicami",
+"Oxím bez predchádzajúceho atropínu",
+"Zabudnúť na neskorú slabosť o 24-96 h: flexia krku"
+],
+"call": [
+"Každý symptomatický prípad → JIS",
+"Slabosť krku alebo dýchania → intubovať"
+],
+"out": [
+"Čisté pľúca, kontrola každých 15 min",
+"Flexia krku a vitálna kapacita",
+"Nadbytok atropínu: horúčka, delírium, bez peristaltiky",
+"Pozorovať ≥ 24 h"
+],
+"kw": [
+"pesticíd",
+"insekticíd",
+"karbamát",
+"mióza",
+"slinenie",
+"bradykardia",
+"nervovoparalytická látka"
+],
+"ref": "AHA toxicology focused update 2023, Eddleston Lancet 2008"
+},
+{
+"id": "135",
+"sp": "toxi",
+"t": "Otrava oxidom uhoľnatým",
+"s": "Bolesť hlavy u viacerých ľudí alebo obeť požiaru",
+"sev": "high",
+"k": [
+[
+"SpO2",
+"normálna: klame"
+],
+[
+"≥ 25%",
+"COHb: hyperbarická"
+],
+[
+"60-90 min",
+"polčas na 100 % kyslíku"
+]
+],
+"ask": [
+"COHb CO-oxymetriou, stačí venózna krv",
+"EKG a troponín",
+"Laktát, ABR",
+"Tehotenský test, neurologické vyšetrenie",
+"Kto tam ešte bol? Kde? Ako dlho?"
+],
+"pearl": "Pulzný oxymeter číta CO ako kyslík: 100 % u niekoho, kto sa dusí.",
+"steps": [
+{
+"h": "Kyslík hneď",
+"d": [
+"Kyslík 100 % · 15 l/min maskou s rezervoárom"
+],
+"n": "Ešte pred výsledkom, kým nie je COHb pod 5 % a bez príznakov, zvyčajne ≥ 6 h."
+},
+{
+"h": "Kóma alebo popálenie dýchacích ciest",
+"d": [],
+"n": "Intubovať, FiO2 100 %."
+},
+{
+"h": "Požiar s kómou, šokom alebo laktátom ≥ 8 mmol/l: pridať liečbu kyanidov",
+"d": [
+"Hydroxokobalamín · 5 g i.v."
+],
+"n": "V 200 ml fyziologického roztoku počas 15 min. Možno opakovať 5 g. Najprv odobrať krv: skresľuje CO-oxymetriu."
+},
+{
+"h": "Zvážiť hyperbarický kyslík",
+"d": [],
+"n": "Strata vedomia, deficit, ischémia, COHb ≥ 25 % alebo gravidita s COHb ≥ 15 %. Ideálne do 6 h."
+},
+{
+"h": "Kŕče",
+"d": [
+"Diazepam · 5-10 mg i.v."
+],
+"n": "Počas 2-5 min."
+}
+],
+"warn": [
+"Prepustiť, lebo SpO2 je 99 %",
+"Diagnostikovať u celej rodiny chrípku, migrénu alebo otravu jedlom",
+"Vylúčiť ju, lebo COHb je po hodinách na kyslíku nízky",
+"Poslať ich domov k tomu istému zdroju"
+],
+"call": [
+"Kritériá na hyperbarickú liečbu → hyperbarické centrum",
+"Zvýšený troponín alebo zmeny EKG → kardiológ"
+],
+"out": [
+"COHb pod 5 % a normálne vyšetrenie",
+"Privolaní ostatní exponovaní",
+"Zdroj uzavretý pred návratom domov",
+"Upozornený na zmeny pamäti alebo nálady o 2-40 dní"
+],
+"kw": [
+"CO",
+"piecka",
+"ohrievač",
+"dym",
+"bolesť hlavy",
+"karboxyhemoglobín"
+],
+"ref": "UHMS 2020, ACEP carbon monoxide 2017, AHA toxicology focused update 2023"
+},
+{
+"id": "136",
+"sp": "toxi",
+"t": "Intoxikácia kokaínom a amfetamínmi",
+"s": "Agitovanosť, tachykardia, vysoký TK, rozšírené zrenice",
+"sev": "high",
+"k": [
+[
+"Benzodiazepíny",
+"prvá línia na všetko"
+],
+[
+"≥ 40 °C",
+"chladiť hneď, zabíja"
+],
+[
+"QRS > 120 ms",
+"hydrogénuhličitan"
+]
+],
+"ask": [
+"Teplota jadra",
+"EKG a troponín: ischémia, QRS",
+"Sodík, CK, draslík, kreatinín, glykémia",
+"MDMA: nízky sodík",
+"Pašovanie drog v tele?"
+],
+"pearl": "Horúčka zabíja viac než krvný tlak.",
+"steps": [
+{
+"h": "Upokojiť: zlepší srdce, TK aj teplotu",
+"d": [
+"Diazepam · 5-10 mg i.v.",
+"Midazolam · 5 mg i.m."
+],
+"n": "Vybrať jeden. Diazepam počas 2 min, každých 5-10 min do upokojenia. I.m. bez prístupu."
+},
+{
+"h": "Nad 40 °C",
+"d": [
+"Rokurónium · 1,2 mg/kg i.v."
+],
+"n": "Ľadová voda alebo mokré plachty s ventilátormi, pod 39 °C za 30 min. Neklesá: intubovať a relaxovať."
+},
+{
+"h": "Bolesť na hrudníku alebo TK stále vysoký",
+"d": [
+"Nitroglycerín · 0,4 mg s.l.",
+"Aspirín · 300 mg p.o.",
+"Fentolamín · 1-2,5 mg i.v."
+],
+"n": "Nitroglycerín každých 5 min, max. 3. Fentolamín počas 2 min, opakovať po 5-10 min."
+},
+{
+"h": "Široký QRS alebo komorová arytmia",
+"d": [
+"Hydrogénuhličitan sodný 8,4 % · 1-2 mEq/kg i.v.",
+"Lidokaín · 1-1,5 mg/kg i.v."
+],
+"n": "Hydrogénuhličitan počas 1-5 min. Ak pretrváva, lidokaín počas 2-3 min."
+},
+{
+"h": "MDMA s kŕčmi a nízkym sodíkom",
+"d": [
+"NaCl 3 % · 150 ml i.v."
+],
+"n": "Počas 10-20 min."
+}
+],
+"warn": [
+"Samotný betablokátor pri akútnom kokaíne: vazospazmus",
+"Fyzické obmedzenie bez sedácie",
+"Najprv haloperidol: kŕče a prehriatie",
+"Suxametónium pri vysokej CK alebo draslíku"
+],
+"call": [
+"Teplota ≥ 40 °C, kŕče alebo arytmia → JIS",
+"Elevácia ST → katetrizačná sála",
+"Pašerák drog v tele s príznakmi → chirurg"
+],
+"out": [
+"Teplota pod 38,5 °C",
+"Zopakované EKG a troponín",
+"CK a kreatinín klesajú",
+"Pozorovať 6-9 h po bolesti na hrudníku"
+],
+"kw": [
+"stimulanciá",
+"MDMA",
+"metamfetamín",
+"bolesť na hrudníku",
+"hypertermia",
+"sympatomimetikum"
+],
+"ref": "AHA toxicology focused update 2023, AHA cocaine chest pain 2008"
+},
+{
+"id": "137",
+"sp": "toxi",
+"t": "Metanol a etylénglykol",
+"s": "Acidóza s vysokou aniónovou medzerou, opitý bez alkoholu",
+"sev": "max",
+"k": [
+[
+"15 mg/kg",
+"fomepizol, prvá dávka"
+],
+[
+"pH ≤ 7,15",
+"dialýza"
+],
+[
+"Rozmazané videnie",
+"metanol"
+]
+],
+"ask": [
+"ABR, laktát, sodík, urea, glykémia, chloridy",
+"Zmeraná osmolalita: medzera nad 10",
+"Hladiny metanolu, etylénglykolu, etanolu: nečakať",
+"Vápnik a kreatinín (etylénglykol)",
+"Očné pozadie a zrak"
+],
+"pearl": "Včas: osmolálna medzera, bez acidózy. Neskoro: naopak.",
+"steps": [
+{
+"h": "Zablokovať metabolizmus, vybrať jeden",
+"d": [
+"Fomepizol · 15 mg/kg i.v.",
+"Etanol 10 % obj. · 8 ml/kg i.v."
+],
+"n": "Fomepizol v 100 ml počas 30 min, potom 10 mg/kg každých 12 h (4 dávky), potom 15 mg/kg každých 12 h. Etanol: počas 30-60 min, potom 1-2 ml/kg/h, hladina v krvi 100-150 mg/dl."
+},
+{
+"h": "pH pod 7,30",
+"d": [
+"Hydrogénuhličitan sodný 8,4 % · 1-2 mEq/kg i.v."
+],
+"n": "Počas 5-10 min, opakovať do pH nad 7,35."
+},
+{
+"h": "Metanol: kofaktor",
+"d": [
+"Kyselina folínová · 50 mg i.v. každých 6 h"
+],
+"n": "V 100 ml počas 30 min. Alebo kyselina listová v rovnakej dávke."
+},
+{
+"h": "Etylénglykol: kofaktory",
+"d": [
+"Tiamín · 100 mg i.v. denne",
+"Pyridoxín · 50 mg i.v. každých 6 h"
+],
+"n": "Tiamín počas 30 min. Kalcium len pri príznakoch: precipituje."
+},
+{
+"h": "Dialýza",
+"d": [],
+"n": "Počas nej: fomepizol každé 4 h alebo etanol 2-3,5 ml/kg/h."
+}
+],
+"warn": [
+"Čakať na hladiny alebo príznaky: slepota je trvalá",
+"Upokojiť sa normálnou osmolálnou medzerou",
+"Podať etanol a fomepizol spolu",
+"Etanol bez kontroly glykémie každé 1-2 h"
+],
+"call": [
+"pH ≤ 7,15, strata zraku, kóma, kŕče, zlyhanie obličiek, aniónová medzera nad 24 (metanol) alebo 27 (etylénglykol) → ihneď dialýza"
+],
+"out": [
+"ABR každé 2 h",
+"Zdokumentovaný zrak",
+"Privolať ostatných, ktorí to pili"
+],
+"kw": [
+"nemrznúca zmes",
+"podomácky pálený alkohol",
+"slepota",
+"aniónová medzera",
+"osmolálna medzera",
+"toxické alkoholy"
+],
+"ref": "EXTRIP 2015 (methanol) and 2023 (ethylene glycol)"
+},
+{
+"id": "138",
+"sp": "toxi",
+"t": "Akútna intoxikácia alkoholom",
+"s": "Opitý: môže sa bezpečne vyspať?",
+"sev": "mod",
+"k": [
+[
+"Glykémia",
+"vždy, v prvej minúte"
+],
+[
+"Každú hodinu lepšie",
+"alebo je to niečo iné"
+],
+[
+"Tiamín",
+"pred odchodom"
+]
+],
+"ask": [
+"Glykémia, teplota, SpO2",
+"GCS, zrenice, úraz hlavy",
+"CT pri úraze, antikoagulanciách, deficite alebo bez zlepšenia",
+"Iné drogy. Hladina paracetamolu pri sebapoškodení",
+"ABR pri rýchlom dýchaní alebo ťažkom stave"
+],
+"pearl": "Alkohol to vysvetľuje, len ak sa hodinu po hodine zlepšuje.",
+"steps": [
+{
+"h": "Dýchacie cesty",
+"d": [],
+"n": "Na bok, na monitor, hlava zvýšene. Intubovať, ak chýba dávivý reflex a vracia."
+},
+{
+"h": "Glykémia pod 60 mg/dl (3,3 mmol/l)",
+"d": [
+"Glukóza · 25 g i.v."
+],
+"n": "50 ml 50 %. Neodkladať ju kvôli tiamínu."
+},
+{
+"h": "Chronický alkoholik alebo malnutrícia: tiamín",
+"d": [
+"Tiamín · 100-200 mg i.v."
+],
+"n": "V 100 ml počas 30 min. Zmätenosť, očné príznaky alebo neistá chôdza: 500 mg každých 8 h, liečiť ako Wernickeho encefalopatiu."
+},
+{
+"h": "Vracanie",
+"d": [
+"Ondansetrón · 4 mg i.v."
+],
+"n": "Počas 2-5 min. Fyziologický roztok 500-1000 ml len pri dehydratácii: nevytriezvie po ňom."
+},
+{
+"h": "Nebezpečná agitovanosť",
+"d": [
+"Haloperidol · 5 mg i.m."
+],
+"n": "Alebo droperidol 5 mg i.m. Benzodiazepín len pri abstinencii: útlm dýchania."
+}
+],
+"warn": [
+"Benzodiazepín, lebo je cítiť alkohol",
+"Neodkryť prikrývku: hypotermia, poranenia",
+"Úraz hlavy pripísaný alkoholu",
+"Prepustiť samého alebo kým nedokáže chodiť"
+],
+"call": [
+"GCS ≤ 8 alebo bez zlepšenia za 3-4 h → CT a JIS",
+"Acidóza → toxické alkoholy alebo ketoacidóza"
+],
+"out": [
+"Chodí, hovorí a je",
+"Zopakované neurologické vyšetrenie",
+"Opýtané na riziko abstinencie: posledný alkohol, predchádzajúce kŕče",
+"Ide domov s niekým"
+],
+"kw": [
+"opitý",
+"etanol",
+"opitosť",
+"hypoglykémia",
+"nárazové pitie"
+],
+"ref": "Standard ED practice; EFNS Wernicke 2010"
+},
+{
+"id": "139",
+"sp": "toxi",
+"t": "Abstinenčný syndróm od alkoholu a delirium tremens",
+"s": "Tremor, potenie, úzkosť 6-72 h po poslednom alkohole",
+"sev": "high",
+"k": [
+[
+"CIWA-Ar ≥ 10",
+"začať benzodiazepín"
+],
+[
+"6-48 h",
+"kŕče"
+],
+[
+"48-96 h",
+"delirium tremens"
+]
+],
+"ask": [
+"Posledný alkohol, predchádzajúce delírium alebo kŕče",
+"CIWA-Ar každé 1-2 h",
+"Glykémia, draslík, horčík, fosfát",
+"Infekcia, úraz hlavy, pankreatitída, krvácanie"
+],
+"pearl": "Benzodiazepín na tremor, tiamín pre mozog: oba v prvej hodine.",
+"steps": [
+{
+"h": "Tiamín všetkým, pred glukózou alebo s ňou",
+"d": [
+"Prevencia: tiamín · 100-200 mg i.v. denne",
+"Podozrenie na Wernickeho: tiamín · 500 mg i.v. každých 8 h"
+],
+"n": "V 100 ml počas 30 min. Wernicke: 3-5 dní. Pri hypoglykémii nikdy neodkladať glukózu."
+},
+{
+"h": "CIWA-Ar 10-18",
+"d": [
+"Diazepam · 10-20 mg p.o.",
+"Lorazepam · 2-4 mg p.o."
+],
+"n": "Vybrať jeden, každé 1-2 h, kým nie je pod 10. Lorazepam pri ochorení pečene alebo u starších."
+},
+{
+"h": "CIWA-Ar ≥ 19, kŕče alebo delírium",
+"d": [
+"Diazepam · 10 mg i.v.",
+"Lorazepam · 2-4 mg i.v."
+],
+"n": "Vybrať jeden. Diazepam počas 2 min, každých 5-10 min. Lorazepam počas 2 min, každých 15-20 min. Cieľ: pokojný, ale prebuditeľný."
+},
+{
+"h": "Rezistentný, monitorovaný",
+"d": [
+"Fenobarbital · 10 mg/kg i.v."
+],
+"n": "Ideálna hmotnosť, v 100 ml počas 30 min. JIS, pripravené zaistenie dýchacích ciest."
+},
+{
+"h": "Elektrolyty",
+"d": [
+"Síran horečnatý · 2 g i.v."
+],
+"n": "Počas 1 h pri nízkom. Draslík a fosfát podľa potreby."
+}
+],
+"warn": [
+"Samotný haloperidol: kŕče a dlhý QT",
+"Fenytoín: bez prínosu",
+"Malé fixné dávky pri zhoršovaní",
+"Benzodiazepín u opitého bez abstinencie"
+],
+"call": [
+"Delírium, opakované kŕče alebo viac než 50 mg diazepamu za 1 h → JIS",
+"Prvé kŕče alebo ložiskové príznaky → CT"
+],
+"out": [
+"CIWA-Ar pod 10 pri dvoch meraniach",
+"Tiamín pokračuje p.o.",
+"Upravená glykémia a horčík",
+"Vylúčené iné príčiny"
+],
+"kw": [
+"DT",
+"tremor",
+"halucinácie",
+"alkoholové kŕče",
+"Wernicke",
+"delírium"
+],
+"ref": "ASAM 2020, EFNS Wernicke 2010, RCP 2002"
+},
+{
+"id": "140",
+"sp": "toxi",
+"t": "Systémová toxicita lokálnych anestetík",
+"s": "Kovová chuť, kŕče alebo arytmia po lokálnom anestetiku",
+"sev": "max",
+"k": [
+[
+"100 ml",
+"lipid 20 % bolus pri > 70 kg"
+],
+[
+"≤ 1 mcg/kg",
+"adrenalín, malé dávky"
+],
+[
+"12 ml/kg",
+"maximum lipidu"
+]
+],
+"ask": [
+"Zastaviť podávanie",
+"EKG: QRS, bradykardia, asystólia",
+"Čas, liek a celková podaná dávka",
+"ABR: acidóza ju zhoršuje"
+],
+"pearl": "Lipid žiadať pri prvom príznaku, nie až po zastavení obehu.",
+"steps": [
+{
+"h": "Pomoc, kyslík, dýchacie cesty",
+"d": [],
+"n": "100 % kyslík, vyhnúť sa vysokému CO2 a acidóze."
+},
+{
+"h": "Lipidová emulzia 20 %: bolus",
+"d": [
+"Nad 70 kg: lipid · 100 ml i.v.",
+"Pod 70 kg: lipid · 1,5 ml/kg i.v."
+],
+"n": "Počas 2-3 min. Pri nestabilite 1-2-krát opakovať."
+},
+{
+"h": "Lipidová emulzia 20 %: infúzia",
+"d": [
+"Nad 70 kg: lipid · 200-250 ml i.v.",
+"Pod 70 kg: lipid · 0,25 ml/kg/min i.v."
+],
+"n": "200-250 ml počas 15-20 min. Po stabilizácii pokračovať ≥ 15 min. Celkové max. 12 ml/kg."
+},
+{
+"h": "Kŕče",
+"d": [
+"Midazolam · 2-5 mg i.v."
+],
+"n": "Počas 1-2 min. Pri nestabilite nie propofol."
+},
+{
+"h": "Zastavenie obehu",
+"d": [
+"Adrenalín · ≤ 1 mcg/kg i.v.",
+"Amiodarón · 300 mg i.v."
+],
+"n": "KPR tak dlho, ako treba: môže trvať viac než 1 h."
+}
+],
+"warn": [
+"Adrenalín 1 mg: zhoršuje arytmiu a účinok lipidu",
+"Lidokaín alebo prokaínamid ako antiarytmikum",
+"Propofol namiesto lipidu",
+"Vazopresín, betablokátory alebo blokátory kalciových kanálov"
+],
+"call": [
+"Zastavenie obehu alebo refraktérna arytmia → ihneď tím ECMO alebo mimotelového obehu",
+"Akýkoľvek kardiovaskulárny príznak → JIS"
+],
+"out": [
+"Pozorovať 2 h po kŕčoch, 4-6 h po srdcových príznakoch",
+"Lipáza a triacylglyceroly",
+"Zapísaná celková dávka",
+"Doplnená súprava s lipidom"
+],
+"kw": [
+"LAST",
+"bupivakaín",
+"lidokaín",
+"nervová blokáda",
+"tinitus",
+"kovová chuť"
+],
+"ref": "ASRA checklist 2020, AHA toxicology focused update 2023"
+}
+]

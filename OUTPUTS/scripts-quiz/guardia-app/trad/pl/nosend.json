@@ -1,0 +1,594 @@
+[
+{
+"id": "n01",
+"t": "Ból w nadbrzuszu u chorego na cukrzycę",
+"looks": "Zapalenie żołądka",
+"is": "Zawał ściany dolnej",
+"ask": [
+"Początek w spoczynku czy w wysiłku?",
+"Poty, nudności lub duszność?",
+"Cukrzyca, palenie, nadciśnienie, choroba wieńcowa?",
+"Czy brzuch jest miękki i niebolesny przy ucisku?"
+],
+"req": [
+"EKG 12-odprowadzeniowe w ciągu 10 min oraz odprowadzenia prawostronne V3R-V4R przy zmianach znad ściany dolnej",
+"Odprowadzenia tylne V7-V9 przy obniżeniu ST w V1-V3",
+"Troponina wysokiej czułości w 0 i po 1-3 h"
+],
+"rule": [
+"Wypis dopiero, gdy: dwa EKG i seryjne troponiny są prawidłowe",
+"Ulga po leku zobojętniającym niczego nie dowodzi",
+"Uniesienie ST → uruchomić reperfuzję, nie czekać na troponinę"
+],
+"card": "002"
+},
+{
+"id": "n02",
+"t": "Pierwsza kolka nerkowa po 60. roku życia",
+"looks": "Kamica nerkowa",
+"is": "Pękający tętniak aorty brzusznej",
+"ask": [
+"Kamica w wywiadzie?",
+"Omdlenie lub stan przedomdleniowy?",
+"Palenie, nadciśnienie, znany tętniak lub wywiad rodzinny?",
+"Ból pleców lub pachwiny niezależny od pozycji?"
+],
+"req": [
+"Przyłóżkowe USG aorty od razu",
+"Angio-TK, jeśli aorta ≥ 3 cm i pacjent stabilny",
+"Morfologia, próba krzyżowa, kreatynina"
+],
+"rule": [
+"Wypis dopiero, gdy: aorta jest uwidoczniona i ma < 3 cm",
+"Krew w moczu nie wyklucza tętniaka",
+"Hipotensja przy znanym tętniaku → sala operacyjna, nie kolejka do TK"
+],
+"card": "165"
+},
+{
+"id": "n03",
+"t": "Nagły ból w klatce piersiowej lub plecach z prawidłowym EKG",
+"looks": "Naciągnięcie mięśnia",
+"is": "Ostre rozwarstwienie aorty",
+"ask": [
+"Czy ból był najsilniejszy od pierwszej minuty?",
+"Czy przechodzi do pleców, szyi lub brzucha?",
+"Znany tętniak, zespół Marfana, zastawka dwupłatkowa lub operacja aorty?",
+"Omdlenie, osłabienie kończyny lub utrata widzenia, nawet krótkie?"
+],
+"req": [
+"Ciśnienie na obu ramionach i tętno na czterech kończynach",
+"Angio-TK całej aorty przy dużym ryzyku",
+"D-dimer tylko przy małym ryzyku (ADD-RS 0-1)",
+"Echo przyłóżkowe: płyn w osierdziu, niedomykalność aortalna"
+],
+"rule": [
+"Wypis dopiero, gdy: ryzyko rozwarstwienia aorty w skali punktowej jest zapisane, a odpowiednie badanie ujemne",
+"Prawidłowe RTG klatki piersiowej nie wyklucza",
+"Nie podawać leków przeciwkrzepliwych ani trombolitycznych, dopóki jest podejrzenie"
+],
+"card": "005"
+},
+{
+"id": "n04",
+"t": "Nagły ból głowy, który ustąpił po leku przeciwbólowym",
+"looks": "Migrena",
+"is": "Krwotok podpajęczynówkowy",
+"ask": [
+"Czy osiągnął maksimum w mniej niż 1 min?",
+"Czy różni się od wszystkich poprzednich bólów głowy?",
+"Omdlenie, wymioty, drgawki lub ból szyi na początku?",
+"Początek podczas wysiłku lub stosunku?",
+"Tętniak w rodzinie?"
+],
+"req": [
+"TK głowy bez kontrastu, najlepiej do 6 h od początku",
+"Jeśli > 6 h i TK prawidłowe: nakłucie lędźwiowe lub angio-TK",
+"Sztywność karku, nerw III i dno oka"
+],
+"rule": [
+"Wypis dopiero, gdy: TK wykonane do 6 h od początku i ocenione przez eksperta jest prawidłowe albo prawidłowe jest nakłucie lędźwiowe lub angio-TK",
+"Ulga po leczeniu nie wyklucza krwotoku",
+"Prawidłowe badanie neurologiczne nie wyklucza"
+],
+"card": "105"
+},
+{
+"id": "n05",
+"t": "Omdlenie w trakcie wysiłku lub bez zapowiedzi",
+"looks": "Zwykłe omdlenie",
+"is": "Arytmia lub strukturalna choroba serca",
+"ask": [
+"Podczas wysiłku czy na leżąco?",
+"Kołatanie serca lub ból w klatce piersiowej przed omdleniem?",
+"Zwiastuny: uczucie gorąca, nudności, poty?",
+"Nagły zgon w rodzinie przed 50. rokiem życia?",
+"Znana choroba serca lub leki wydłużające QT?"
+],
+"req": [
+"EKG 12-odprowadzeniowe: QT, fala delta, zespół Brugadów, blok, przerost",
+"Ciągłe monitorowanie EKG",
+"Echokardiografia przy szmerze, nieprawidłowym EKG lub omdleniu wysiłkowym",
+"Troponina przy bólu w klatce piersiowej lub nieprawidłowym EKG"
+],
+"rule": [
+"Wypis dopiero, gdy: EKG jest prawidłowe i nie ma kardiologicznej czerwonej flagi",
+"Omdlenie wysiłkowe → przyjęcie lub kardiolog tego samego dnia",
+"Bez sportu do czasu diagnostyki"
+],
+"card": "019"
+},
+{
+"id": "n06",
+"t": "Lęk z dusznością i szybkim tętnem",
+"looks": "Napad paniki",
+"is": "Zatorowość płucna",
+"ask": [
+"Niedawna operacja, unieruchomienie lub długa podróż?",
+"Estrogeny, ciąża lub połóg?",
+"Nowotwór lub przebyta zakrzepica?",
+"Obrzęk lub ból jednej nogi?",
+"Ból przy wdechu, krwioplucie lub omdlenie?"
+],
+"req": [
+"SpO2 w spoczynku i w marszu, częstość oddechów, EKG",
+"Wells lub PERC zapisane w dokumentacji",
+"D-dimer lub angio-TK zależnie od prawdopodobieństwa"
+],
+"rule": [
+"Wypis dopiero, gdy: tętno i SpO2 wróciły do normy, a ZP wykluczono regułą lub badaniem",
+"Napad paniki to rozpoznanie z wykluczenia, zwłaszcza za pierwszym razem",
+"Czyste płuca z hipoksemią = zatorowość, dopóki nie udowodniono inaczej"
+],
+"card": "024"
+},
+{
+"id": "n07",
+"t": "Ból podbrzusza u kobiety w wieku rozrodczym",
+"looks": "Ból miesiączkowy lub zapalenie pęcherza",
+"is": "Ciąża pozamaciczna",
+"ask": [
+"Data ostatniej prawidłowej miesiączki?",
+"Jakiekolwiek krwawienie, nawet skąpe?",
+"Ból barku lub omdlenie?",
+"Przebyta ciąża pozamaciczna, operacja jajowodu, zakażenie lub wkładka wewnątrzmaciczna?"
+],
+"req": [
+"Test ciążowy u każdej pacjentki, niezależnie od wywiadu",
+"USG przezpochwowe przy dodatnim teście, niezależnie od poziomu hCG",
+"Przyłóżkowe USG w kierunku wolnego płynu",
+"Grupa krwi, Rh i morfologia"
+],
+"rule": [
+"Wypis dopiero, gdy: test ciążowy jest ujemny albo ciąża uwidoczniona w macicy",
+"Antykoncepcja, sterylizacja ani niedawna miesiączka nie wykluczają ciąży",
+"Dodatni test i pusta macica → ginekolog dzisiaj"
+],
+"card": "168"
+},
+{
+"id": "n08",
+"t": "Ból krzyża z trudnością w oddawaniu moczu",
+"looks": "Mechaniczny ból kręgosłupa",
+"is": "Zespół ogona końskiego",
+"ask": [
+"Trudność z rozpoczęciem mikcji, zatrzymanie lub nietrzymanie moczu?",
+"Drętwienie krocza lub przy podcieraniu?",
+"Osłabienie lub ból obu nóg?",
+"Zmiana funkcji seksualnych lub kontroli stolca?",
+"Nowotwór?"
+],
+"req": [
+"Czucie w okolicy krocza i napięcie zwieracza odbytu",
+"Zaleganie moczu w USG pęcherza",
+"Pilny MR kręgosłupa lędźwiowo-krzyżowego"
+],
+"rule": [
+"Wypis dopiero, gdy: czucie krocza, siła nóg i mikcja są prawidłowe i zapisane",
+"Zaleganie > 200 ml zwiększa podejrzenie, mała objętość nie wyklucza",
+"Podejrzenie kliniczne → MR i chirurg kręgosłupa dzisiaj, nie ambulatoryjnie"
+],
+"card": "113"
+},
+{
+"id": "n09",
+"t": "Czerwona noga z bólem znacznie silniejszym, niż wygląda",
+"looks": "Zapalenie tkanki podskórnej",
+"is": "Martwicze zapalenie powięzi",
+"ask": [
+"Od ilu godzin się szerzy?",
+"Ból poza zaczerwienieniem lub zdrętwiała skóra?",
+"Cukrzyca, immunosupresja, marskość lub narkotyki dożylne?",
+"Niedawna rana, operacja, ospa wietrzna lub poród?"
+],
+"req": [
+"Zaznaczyć granicę i zbadać ponownie po 1-2 h",
+"Mleczany, kreatynina, sód, CK, morfologia, CRP",
+"Chirurg przy łóżku pacjenta",
+"TK tylko, jeśli nie opóźnia operacji"
+],
+"rule": [
+"Wypis dopiero, gdy: ból jest proporcjonalny, a granica nie przesunęła się w ponownym badaniu",
+"Pęcherze, fioletowa skóra, trzeszczenie podskórne lub wstrząs → sala operacyjna",
+"Niski LRINEC ani prawidłowe RTG nie wykluczają"
+],
+"card": "080"
+},
+{
+"id": "n10",
+"t": "Straszny ból brzucha przy miękkim brzuchu",
+"looks": "Nieżyt żołądkowo-jelitowy lub zaparcie",
+"is": "Ostre niedokrwienie krezki",
+"ask": [
+"Migotanie przedsionków lub niedawny zawał?",
+"Nagły początek, a potem wymioty lub biegunka?",
+"Ból po posiłkach i chudnięcie w poprzednich miesiącach?",
+"Przebyta zakrzepica lub pominięty lek przeciwkrzepliwy?"
+],
+"req": [
+"Trójfazowe angio-TK od razu, nie czekać na kreatyninę",
+"Mleczany i gazometria",
+"EKG",
+"Pilna konsultacja chirurgiczna"
+],
+"rule": [
+"Wypis dopiero, gdy: angio-TK jest prawidłowe, jeśli ból jest nieproporcjonalny",
+"Prawidłowe mleczany nie wykluczają",
+"Nie rozpoznawać nieżytu żołądkowo-jelitowego u starszego pacjenta bez biegunki"
+],
+"card": "164"
+},
+{
+"id": "n11",
+"t": "Zawroty głowy i wymioty przy ryzyku naczyniowym",
+"looks": "Zapalenie błędnika",
+"is": "Udar móżdżku lub pnia mózgu",
+"ask": [
+"Ciągłe czy tylko przy ruchach głowy?",
+"Czy stoi i chodzi bez pomocy?",
+"Ból głowy lub szyi, podwójne widzenie, trudności z mówieniem lub połykaniem?",
+"Nowy ubytek słuchu?",
+"Nadciśnienie, cukrzyca, migotanie przedsionków, uraz szyi?"
+],
+"req": [
+"Chód: poprosić pacjenta, żeby się przeszedł",
+"HINTS przez przeszkolonego badającego przy ciągłych zawrotach z oczopląsem",
+"MR z dyfuzją i angio-TK przy jakimkolwiek objawie ośrodkowym",
+"Glikemia i EKG"
+],
+"rule": [
+"Wypis dopiero, gdy: pacjent chodzi samodzielnie i nie ma objawów ośrodkowych",
+"Prawidłowe TK nie wyklucza udaru tylnego dołu czaszki",
+"Jeśli MR w pierwszych 48 h jest prawidłowy, a podejrzenie się utrzymuje, powtórzyć"
+],
+"card": "110"
+},
+{
+"id": "n12",
+"t": "Objawy grypopodobne z wybroczynami lub silnym bólem kończyn",
+"looks": "Grypa",
+"is": "Sepsa meningokokowa lub zapalenie opon",
+"ask": [
+"Ile godzin od początku objawów?",
+"Nowe plamki na skórze?",
+"Ból głowy, szyi lub światłowstręt?",
+"Kontakt z chorym, internat lub akademik, brak śledziony?"
+],
+"req": [
+"Rozebrać całkowicie i ucisnąć plamki szklanką",
+"Mleczany, posiewy krwi, morfologia, koagulologia",
+"Nakłucie lędźwiowe, jeśli brak przeciwwskazań, bez opóźniania antybiotyku"
+],
+"rule": [
+"Wypis dopiero, gdy: obejrzano całą skórę, a parametry życiowe są prawidłowe",
+"Nieblednące plamki z gorączką → ceftriakson 2 g i.v. natychmiast",
+"Brak sztywności karku nie wyklucza"
+],
+"card": "075"
+},
+{
+"id": "n13",
+"t": "Ból głowy i nudności u kilku osób w domu",
+"looks": "Zakażenie wirusowe lub zatrucie pokarmowe",
+"is": "Zatrucie tlenkiem węgla",
+"ask": [
+"Czy w tym samym miejscu choruje ktoś jeszcze lub zwierzę?",
+"Grzejnik, kuchenka, piecyk, agregat lub pożar?",
+"Czy na zewnątrz jest lepiej?",
+"Omdlenie, nawet krótkie?",
+"Ciąża?"
+],
+"req": [
+"Karboksyhemoglobina w CO-oksymetrii, żylna lub tętnicza",
+"EKG i troponina",
+"Mleczany i test ciążowy"
+],
+"rule": [
+"Wypis dopiero, gdy: znana jest karboksyhemoglobina, zinterpretowana z czasem od ekspozycji i podanym tlenem",
+"Prawidłowe SpO2 z pulsoksymetru niczego nie wyklucza",
+"Nikt nie wraca do domu, dopóki źródło nie zostanie sprawdzone"
+],
+"card": "135"
+},
+{
+"id": "n14",
+"t": "Wymioty i ból brzucha u młodej osoby",
+"looks": "Nieżyt żołądkowo-jelitowy",
+"is": "Cukrzycowa kwasica ketonowa",
+"ask": [
+"Większe pragnienie i ilość moczu w ostatnich tygodniach?",
+"Utrata masy ciała?",
+"Cukrzyca, pominięta insulina lub awaria pompy?",
+"Inhibitor SGLT2?"
+],
+"req": [
+"Glikemia z palca u każdego, kto wymiotuje",
+"Ketony we krwi lub w moczu, jeśli niedostępne",
+"Gazometria żylna i elektrolity"
+],
+"rule": [
+"Wypis dopiero, gdy: znana jest glikemia, a jeśli wysoka lub przy inhibitorze SGLT2, ketony i pH są prawidłowe",
+"Głęboki oddech przy czystych płucach to kwasica, nie lęk",
+"Prawidłowa glikemia nie wyklucza przy inhibitorach SGLT2, w ciąży i na czczo"
+],
+"card": "058"
+},
+{
+"id": "n15",
+"t": "Ból podbrzusza i wymioty u młodego mężczyzny",
+"looks": "Zapalenie wyrostka lub kolka",
+"is": "Skręt jądra",
+"ask": [
+"Dokładna godzina początku?",
+"Ból jądra, nawet krótki lub w przeszłości?",
+"Początek nagły lub we śnie?",
+"Gorączka lub pieczenie przy oddawaniu moczu?"
+],
+"req": [
+"Zbadać jądra u każdego mężczyzny z bólem brzucha",
+"Odruch nosidłowy, jądro uniesione lub ułożone poziomo",
+"Natychmiast urolog. Doppler tylko, jeśli nie opóźnia operacji"
+],
+"rule": [
+"Wypis dopiero, gdy: oba jądra zbadano i są prawidłowe",
+"Silne podejrzenie → eksploracja do 6 h od początku, bez czekania na USG",
+"Prawidłowy Doppler przy typowym bólu nie wyklucza"
+],
+"card": "167"
+},
+{
+"id": "n16",
+"t": "Starszy pacjent na leku przeciwkrzepliwym po błahym upadku",
+"looks": "Zwykłe stłuczenie",
+"is": "Krwawienie śródczaszkowe",
+"ask": [
+"Jaki lek przeciwkrzepliwy lub przeciwpłytkowy i godzina ostatniej dawki?",
+"Czy doszło do uderzenia głową?",
+"Ból głowy, wymioty lub zmiana zachowania?",
+"Dlaczego doszło do upadku: omdlenie, udar, zakażenie?"
+],
+"req": [
+"TK głowy nawet przy GCS 15 i bez objawów",
+"INR przy warfarynie, morfologia, kreatynina",
+"Ocena kręgosłupa szyjnego i badanie bioder"
+],
+"rule": [
+"Wypis dopiero, gdy: TK jest prawidłowe i ktoś będzie pilnował pacjenta przez 24 h",
+"Nowe objawy po prawidłowym TK → powtórzyć",
+"Krwawienie w TK → natychmiast odwrócić działanie leku przeciwkrzepliwego"
+],
+"card": "144"
+},
+{
+"id": "n17",
+"t": "Starszy pacjent, który jest tylko słaby lub „nie swój”",
+"looks": "Starość lub otępienie",
+"is": "Sepsa",
+"ask": [
+"W jakim stanie był pacjent 3 dni temu?",
+"Czy je, pije i oddaje mocz?",
+"Nowe splątanie lub upadki?",
+"Cewnik, odleżyny, niedawny pobyt w szpitalu lub antybiotyki?"
+],
+"req": [
+"Pełne parametry życiowe z częstością oddechów i NEWS2",
+"Mleczany, morfologia, kreatynina, glukoza, elektrolity",
+"Mocz, RTG klatki piersiowej, skóra i brzuch",
+"EKG i troponina"
+],
+"rule": [
+"Wypis dopiero, gdy: przyczyna jest potwierdzona, a parametry życiowe jak wyjściowo",
+"Brak gorączki nie wyklucza zakażenia u osób starszych",
+"Nie zrzucać winy na bakteriomocz bez objawów z dróg moczowych i nie przerywać szukania"
+],
+"card": "074"
+},
+{
+"id": "n18",
+"t": "Gorączka po chemioterapii, dobry wygląd",
+"looks": "Zakażenie wirusowe",
+"is": "Gorączka neutropeniczna",
+"ask": [
+"Data ostatniej chemioterapii?",
+"Najwyższa temperatura w domu?",
+"Linia centralna lub dreszcze przy jej używaniu?",
+"Bakterie oporne w wywiadzie?"
+],
+"req": [
+"Morfologia z rozmazem, pilnie",
+"Posiewy krwi: z obwodu i z linii centralnej",
+"Mleczany, kreatynina, próby wątrobowe, RTG klatki piersiowej przy objawach oddechowych"
+],
+"rule": [
+"Wypis dopiero, gdy: znana jest liczba neutrofili",
+"Pierwsza dawka antybiotyku w ciągu 60 min, przed wynikami",
+"Do domu tylko przy MASCC ≥ 21, stabilny, z opieką i zgodą onkologa"
+],
+"card": "081"
+},
+{
+"id": "n19",
+"t": "Ból pleców z gorączką",
+"looks": "Ból mięśni lub zakażenie nerek",
+"is": "Ropień nadtwardówkowy kręgosłupa",
+"ask": [
+"Narkotyki dożylne, cukrzyca, immunosupresja lub dializy?",
+"Niedawna bakteriemia, iniekcja lub operacja kręgosłupa?",
+"Ból nocny lub ból w jednym konkretnym punkcie?",
+"Osłabienie, drętwienie lub trudności z oddawaniem moczu?"
+],
+"req": [
+"CRP i OB, morfologia, 2 zestawy posiewów krwi",
+"MR całego kręgosłupa z kontrastem",
+"Badanie neurologiczne i zaleganie moczu"
+],
+"rule": [
+"Wypis dopiero, gdy: MR jest prawidłowy albo oba markery zapalne są prawidłowe, bez czynników ryzyka i bez deficytu",
+"Nie czekać na deficyt: gdy pojawi się porażenie, może być trwałe",
+"Gorączka, ból pleców i deficyt → MR, antybiotyki i chirurg od razu"
+],
+"card": "113"
+},
+{
+"id": "n20",
+"t": "Mrowienie i ciężkie nogi po niedawnym zakażeniu",
+"looks": "Lęk lub zmęczenie",
+"is": "Zespół Guillaina-Barrégo",
+"ask": [
+"Czy postępuje od stóp w górę?",
+"Biegunka lub zakażenie oddechowe w ostatnich 6 tygodniach?",
+"Trudności z chodzeniem po schodach lub wstawaniem?",
+"Trudności z połykaniem, oddychaniem lub mimiką?"
+],
+"req": [
+"Odruchy: osłabione lub zniesione",
+"FVC, powtarzać co 2-4 h",
+"Potas, CK, EKG",
+"Nakłucie lędźwiowe i neurolog"
+],
+"rule": [
+"Wypis dopiero, gdy: siła, odruchy i chód są prawidłowe",
+"Prawidłowe SpO2 nie uspokaja: spada późno",
+"Pojemność życiowa < 20 ml/kg lub szybki spadek → OIT"
+],
+"card": "111"
+},
+{
+"id": "n21",
+"t": "Ból nadbrzusza lub głowy po 20 tygodniach ciąży",
+"looks": "Zgaga lub napięciowy ból głowy",
+"is": "Ciężki stan przedrzucawkowy lub zespół HELLP",
+"ask": [
+"Tydzień ciąży lub liczba dni od porodu?",
+"Błyski lub nieostre widzenie?",
+"Nagłe obrzęki, nudności lub złe samopoczucie?",
+"Nadciśnienie teraz lub w innej ciąży?"
+],
+"req": [
+"Prawidłowy pomiar ciśnienia, powtórzyć w ciągu 15 min, jeśli ≥ 160/110 mmHg",
+"Płytki, aminotransferazy, kreatynina, LDH",
+"Stosunek białko/kreatynina w moczu",
+"Ocena płodu i położnik"
+],
+"rule": [
+"Wypis dopiero, gdy: ciśnienie < 140/90 mmHg, a płytki i aminotransferazy są prawidłowe",
+"Może wystąpić do 6 tygodni po porodzie",
+"HELLP może wystąpić przy prawidłowym ciśnieniu i bez białkomoczu"
+],
+"card": "173"
+},
+{
+"id": "n22",
+"t": "Wymioty i niskie ciśnienie u pacjenta na steroidach",
+"looks": "Nieżyt żołądkowo-jelitowy",
+"is": "Przełom nadnerczowy",
+"ask": [
+"Steroidy dowolną drogą i kiedy odstawione lub pominięte?",
+"Choroba Addisona, operacja przysadki lub nadnerczy?",
+"Niedawne zakażenie, operacja lub uraz?",
+"Immunoterapia inhibitorem punktów kontrolnych?"
+],
+"req": [
+"Sód, potas, glukoza, kreatynina",
+"Kortyzol i ACTH, jeśli możliwe, bez opóźniania leczenia",
+"Szukać czynnika wyzwalającego: zakażenie, zawał"
+],
+"rule": [
+"Wypis dopiero, gdy: ciśnienie jest prawidłowe bez płynów, a steroid p.o. tolerowany",
+"Przy podejrzeniu: hydrokortyzon 100 mg i.v. lub i.m. natychmiast",
+"Wymioty u pacjenta zależnego od steroidów = zastrzyk, nie tabletki"
+],
+"card": "065"
+},
+{
+"id": "n23",
+"t": "Gorączka po podróży do tropików",
+"looks": "Grypa",
+"is": "Malaria",
+"ask": [
+"Które kraje i kiedy powrót?",
+"Profilaktyka: jaki lek i czy ukończona?",
+"Gorączka w ostatnich dniach, nawet jeśli teraz jej nie ma?",
+"Ciąża, brak śledziony lub immunosupresja?",
+"Ciemny mocz, żółtaczka lub splątanie?"
+],
+"req": [
+"Szybki test oraz cienki rozmaz i gruba kropla dzisiaj",
+"Przy ujemnym wyniku powtarzać co 12-24 h do 3 razy",
+"Morfologia, glukoza, kreatynina, bilirubina, mleczany"
+],
+"rule": [
+"Wypis dopiero, gdy: pierwszy test jest ujemny, a kolejne są umówione",
+"Profilaktyka nie wyklucza malarii",
+"Falciparum lub jakakolwiek cecha ciężkości → przyjąć, w ciężkiej malarii artesunat i.v."
+],
+"card": "085"
+},
+{
+"id": "n24",
+"t": "Dużo tabletek paracetamolu, a pacjent czuje się dobrze",
+"looks": "Brak zatrucia",
+"is": "Zatrucie paracetamolem przed niewydolnością wątroby",
+"ask": [
+"Dokładna ilość, preparat i godzina?",
+"Jednorazowo czy wielokrotnie przez godziny lub dni?",
+"Inne leki lub alkohol?",
+"Czy był zamiar samouszkodzenia?"
+],
+"req": [
+"Stężenie paracetamolu ≥ 4 h po zażyciu",
+"ALT, INR, kreatynina, gazometria żylna",
+"EKG i stężenia innych leków według wskazań"
+],
+"rule": [
+"Wypis dopiero, gdy: stężenie jest poniżej linii leczenia, a ALT prawidłowe",
+"Nieznany czas, zażycie rozłożone w czasie lub > 8 h po dawce toksycznej → włączyć acetylocysteinę bez czekania na stężenie",
+"Brak objawów w pierwszych 24 h nic nie znaczy. Zawsze ocena psychiatryczna"
+],
+"card": "126"
+},
+{
+"id": "n25",
+"t": "Ból nogi narastający w gipsie lub po uderzeniu",
+"looks": "Spodziewany ból po złamaniu",
+"is": "Zespół ciasnoty przedziałów powięziowych",
+"ask": [
+"Czy nasila się mimo leków przeciwbólowych?",
+"Czy boli przy poruszaniu palcami?",
+"Mrowienie lub drętwienie?",
+"Zmiażdżenie, ciasny opatrunek lub lek przeciwkrzepliwy?"
+],
+"req": [
+"Rozciąć gips i wszystkie opatrunki do skóry",
+"Ból przy biernym rozciąganiu, napięcie, czucie. Powtarzać co 30-60 min",
+"Ciśnienie w przedziale w razie wątpliwości lub u nieprzytomnego",
+"CK, potas, kreatynina"
+],
+"rule": [
+"Wypis dopiero, gdy: ból jest opanowany, a bierne rozciąganie niebolesne",
+"Wyczuwalne tętno nie wyklucza",
+"Rozpoznanie kliniczne → fasciotomia do 6 h, nie czekać na badania"
+],
+"card": "152"
+}
+]

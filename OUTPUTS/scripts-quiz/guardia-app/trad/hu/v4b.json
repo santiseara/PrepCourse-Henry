@@ -1,0 +1,2110 @@
+[
+{
+"id": "158",
+"sp": "cirugia",
+"t": "Akut has: sebészi?",
+"s": "Erős hasi fájdalom < 7 napja: műtét vagy nem",
+"sev": "high",
+"k": [
+[
+"Előbb fájdalom",
+"aztán hányás: sebészi"
+],
+[
+"EKG",
+"minden epigastrialis fájdalomnál ≥ 40 évesen"
+],
+[
+"hCG",
+"minden fogamzóképes nőnél"
+]
+],
+"ask": [
+"EKG, hCG, vércukor, laktát",
+"Vérkép, kreatinin, májfunkció, lipáz, vizelet",
+"Ágy melletti ultrahang: aorta, szabad folyadék, epehólyag",
+"CT iv. kontraszttal, ha > 65 éves vagy kétséges"
+],
+"pearl": "Időseknél a puha has és a normális fehérvérsejt nem zárja ki a katasztrófát. CT.",
+"steps": [
+{
+"h": "Azonnal sebészi",
+"d": [],
+"n": "Deszkahas, sokk fájdalommal, szabad levegő, pulzáló terime, aránytalan fájdalom, kizárt sérv, torsio."
+},
+{
+"h": "Reszuszcitáció",
+"d": [
+"Ringer-laktát · 500 ml iv. 15 perc alatt, ismétlés a válasz szerint"
+],
+"n": "Semmi szájon át. Nasogastricus szonda hányás vagy puffadás esetén."
+},
+{
+"h": "A fájdalmat most csillapítsd",
+"d": [
+"Morfin · 0,05-0,1 mg/kg lassan iv.",
+"Ondanszetron · 4 mg iv. 2-5 perc alatt"
+],
+"n": "Nem rejti el a diagnózist."
+},
+{
+"h": "Peritonitis vagy sepsis",
+"d": [
+"Piperacillin-tazobaktám · 4,5 g iv. 100 ml fiz. sóban 30 perc alatt 6 óránként"
+],
+"n": "Vagy ceftriaxon 2 g iv. 24 óránként, plusz metronidazol 500 mg iv. 8 óránként. Sokkban 1 órán belül."
+},
+{
+"h": "Nem sebészi, de veszélyes",
+"d": [],
+"n": "Inferior infarctus, ketoacidosis, basalis pneumonia, pancreatitis, mellékvesekrízis, zoster."
+},
+{
+"h": "Tisztázatlan és stabil",
+"d": [],
+"n": "Megfigyelés, ugyanaz az orvos 6-12 óra múlva újra megvizsgálja."
+}
+],
+"warn": [
+"Gastroenteritis diagnózisa hasmenés nélkül",
+"Időseknél az obstipatio mint diagnózis",
+"A lágyék, a herék és a hegek vizsgálatának elmaradása",
+"Kreatininre várni a CT-vel ischaemia vagy aneurysma gyanújánál"
+],
+"call": [
+"Deszkahas, szabad levegő, sokk vagy laktát ≥ 4 mmol/l → azonnal sebész",
+"Nincs sebész vagy CT, és van vészjel → áthelyezés még ma"
+],
+"out": [
+"Fájdalom újravizsgálva analgézia után",
+"Sérvkapuk ellenőrizve",
+"Visszarendelés 12-24 óra múlva, ha diagnózis nélkül megy haza"
+],
+"kw": [
+"hasfájás",
+"peritonitis",
+"défense",
+"elengedési fájdalom",
+"akut has"
+],
+"ref": "WSES, ACEP, SSC 2021"
+},
+{
+"id": "159",
+"sp": "cirugia",
+"t": "Appendicitis",
+"s": "Köldök körüli fájdalom, ami a jobb alhasba vándorol",
+"sev": "high",
+"k": [
+[
+"Alvarado ≥ 7",
+"valószínű"
+],
+[
+"< 24 óra",
+"műtét, ha szövődménymentes"
+],
+[
+"Appendicolith",
+"csak antibiotikummal gyakrabban sikertelen"
+]
+],
+"ask": [
+"Alvarado- vagy AIR-pontszám",
+"Vérkép, CRP, vizelet, hCG",
+"Fiatalnál vagy terhesnél először ultrahang",
+"CT kétség esetén, > 40 évesnél vagy tályog gyanújánál"
+],
+"pearl": "Terheseknél és időseknél a fájdalom máshol lehet, a fehérvérsejtszám félrevezethet.",
+"steps": [
+{
+"h": "Előkészítés",
+"d": [
+"Ringer-laktát · 500-1000 ml iv. 1 óra alatt",
+"Morfin · 0,05-0,1 mg/kg lassan iv.",
+"Ondanszetron · 4 mg iv. 2-5 perc alatt"
+],
+"n": "Semmi szájon át."
+},
+{
+"h": "Antibiotikum a diagnóziskor",
+"d": [
+"Ceftriaxon · 2 g iv. 100 ml fiz. sóban 30 perc alatt 24 óránként",
+"Metronidazol · 500 mg iv. 30 perc alatt 8 óránként"
+],
+"n": "Súlyos béta-laktám-allergia: ciprofloxacin 400 mg iv. 60 perc alatt 12 óránként, plusz metronidazol."
+},
+{
+"h": "Szövődménymentes",
+"d": [],
+"n": "Laparoszkópos appendectomia 24 órán belül. Utána antibiotikum nem kell."
+},
+{
+"h": "Perforált vagy szeptikus",
+"d": [
+"Piperacillin-tazobaktám · 4,5 g iv. 100 ml fiz. sóban 30 perc alatt 6 óránként"
+],
+"n": "Műtét most. Gócszanálás után 3-5 nap."
+},
+{
+"h": "Tályog, stabil",
+"d": [],
+"n": "Percutan drenázs és antibiotikum; az időzítésről a sebész dönt."
+},
+{
+"h": "Válogatott: nincs appendicolith, nem kér műtétet",
+"d": [
+"Majd Amoxicillin-klavulánsav · 875/125 mg po. 12 óránként"
+],
+"n": "1-3 nap iv. után, összesen 7-10 nap. Kb. 30-40% éveken belül műtétre szorul."
+}
+],
+"warn": [
+"Kizárni normális fehérvérsejtszám alapján",
+"Pyuria miatt húgyúti infekcióra fogni: irritált ureter",
+"A fájdalom hirtelen enyhülése: perforatio",
+"Korai fájdalommal hazaadás, 12-24 órás kontroll nélkül"
+],
+"call": [
+"Igazolt vagy Alvarado ≥ 7 → sebész",
+"Diffúz peritonitis vagy sepsis → azonnal műtő"
+],
+"out": [
+"hCG dokumentálva",
+"Antibiotikum ideje felírva",
+"Utolsó étkezés dokumentálva"
+],
+"kw": [
+"jobb alhasi fájdalom",
+"McBurney",
+"Rovsing",
+"vakbél"
+],
+"ref": "WSES Jerusalem 2020, CODA 2020"
+},
+{
+"id": "160",
+"sp": "cirugia",
+"t": "Epekólika és akut cholecystitis",
+"s": "Jobb bordaív alatti fájdalom étkezés után",
+"sev": "high",
+"k": [
+[
+"< 6 óra",
+"kólika; tovább tart: cholecystitis"
+],
+[
+"Murphy",
+"legjobb az ultrahangfejjel"
+],
+[
+"< 72 óra",
+"ideális cholecystectomia"
+]
+],
+"ask": [
+"Ultrahang: kövek, fal > 4 mm, folyadék, epevezeték",
+"Vérkép, CRP, bilirubin, májfunkció, lipáz",
+"EKG, ha ≥ 40 éves",
+"hCG"
+],
+"pearl": "Az icterus nem az egyszerű cholecystitis része: keress epevezetékkövet vagy cholangitist.",
+"steps": [
+{
+"h": "Fájdalom: először NSAID",
+"d": [
+"Ketorolak · 15-30 mg iv. 1 perc alatt",
+"vagy Diklofenák · 75 mg im.",
+"Szükség esetén: Morfin · 0,05-0,1 mg/kg lassan iv."
+],
+"n": "Kerüld az NSAID-ot veseelégtelenségben, fekélyben, antikoaguláns mellett."
+},
+{
+"h": "Hányás",
+"d": [
+"Ondanszetron · 4 mg iv. 2-5 perc alatt"
+]
+},
+{
+"h": "Kólika: fájdalom elmúlt, normális labor, nincs láz",
+"d": [],
+"n": "Hazaadás, zsírszegény étrend, elektív műtét heteken belül."
+},
+{
+"h": "Cholecystitis: láz, Murphy vagy CRP",
+"d": [
+"Ceftriaxon · 2 g iv. 100 ml fiz. sóban 30 perc alatt 24 óránként",
+"Metronidazol · 500 mg iv. 30 perc alatt 8 óránként"
+],
+"n": "Semmi szájon át, folyadék. Metronidazol főleg súlyos esetben vagy biliodigestiv anastomosisnál."
+},
+{
+"h": "Sepsis vagy nosocomialis",
+"d": [
+"Piperacillin-tazobaktám · 4,5 g iv. 100 ml fiz. sóban 30 perc alatt 6 óránként"
+]
+},
+{
+"h": "Gócszanálás",
+"d": [],
+"n": "Korai laparoszkópos cholecystectomia, ≤ 72 óra, legfeljebb 7-10 nap. Túl rossz állapotban: percutan drenázs. Antibiotikum leállítása műtét után ≤ 24 órával."
+}
+],
+"warn": [
+"Epigastrialis fájdalom epésnek címkézve EKG nélkül",
+"Diabeteses vagy idős: gangraena kevés fájdalommal",
+"Hazaadás lázzal vagy > 6 órás fájdalommal",
+"Elnézett pancreatitis: mindig kérj lipázt"
+],
+"call": [
+"Cholecystitis → sebész még ma",
+"Szervelégtelenség, gáz a falban vagy perforatio → azonnal műtét és ITO"
+],
+"out": [
+"Fájdalommentes, a folyadékot tolerálja",
+"Normális bilirubin",
+"Műtéti időpont kólikánál"
+],
+"kw": [
+"epekő",
+"Murphy-jel",
+"zsíros étel",
+"epehólyag"
+],
+"ref": "Tokyo Guidelines 2018, WSES 2020"
+},
+{
+"id": "161",
+"sp": "cirugia",
+"t": "Akut cholangitis",
+"s": "Láz, icterus és jobb bordaív alatti fájdalom",
+"sev": "max",
+"k": [
+[
+"Charcot",
+"kb. 1 a 4-ből teljes"
+],
+[
+"< 24 óra",
+"drenázs szervelégtelenségnél"
+],
+[
+"< 48 óra",
+"drenázs közepes súlyosságnál"
+]
+],
+"ask": [
+"Hemokultúra ×2 antibiotikum előtt",
+"Bilirubin, ALP, GGT, AST, ALT, lipáz",
+"INR, thrombocyta, kreatinin, laktát",
+"Ultrahang; CT vagy MRCP, ha az epeút nem tisztázott"
+],
+"pearl": "Az antibiotikum órákat nyer. A kezelés az epeút drenázsa.",
+"steps": [
+{
+"h": "Antibiotikum 1 órán belül",
+"d": [
+"Piperacillin-tazobaktám · 4,5 g iv. 100 ml fiz. sóban 30 perc alatt 6 óránként"
+],
+"n": "Enyhe-közepes: ceftriaxon 2 g iv. 24 óránként, plusz metronidazol 500 mg iv. 8 óránként."
+},
+{
+"h": "Nosocomialis, stent vagy rezisztens kórokozó",
+"d": [
+"Meropenem · 1 g iv. 100 ml fiz. sóban 30 perc alatt 8 óránként"
+],
+"n": "Súlyos esetben mellé vankomicin a helyi protokoll szerint."
+},
+{
+"h": "Hypotonia vagy laktát ≥ 4 mmol/l",
+"d": [
+"Ringer-laktát · 30 ml/kg iv. 3 óra alatt",
+"Noradrenalin · 0,05-0,5 mcg/kg/perc iv."
+],
+"n": "MAP ≥ 65 Hgmm. Noradrenalin: 8 mg 250 ml 5%-os glükózban (32 mcg/ml)."
+},
+{
+"h": "Megnyúlt INR",
+"d": [
+"K-vitamin · 10 mg iv. 100 ml fiz. sóban 30 perc alatt"
+],
+"n": "ERCP előtt rendezi az elzáródás okozta hiányt."
+},
+{
+"h": "Drenálj",
+"d": [],
+"n": "ERCP. Szervelégtelenség: stabilizálás után azonnal, < 24 óra. Közepes: 24-48 óra. Nincs ERCP: percutan."
+},
+{
+"h": "Drenázs után",
+"d": [],
+"n": "Antibiotikum még 4-7 napig. Kő esetén cholecystectomia ugyanazon felvétel alatt."
+}
+],
+"warn": [
+"Icterusra várni: hiányozhat",
+"Normális ultrahangot kizárásnak venni",
+"Drenázs halasztása, mert csökkent a láz",
+"Gentamicin icterusos, hypotoniás betegnek: veseelégtelenség"
+],
+"call": [
+"Sokk, zavartság, kreatinin > 2 mg/dl (177 mcmol/l), thrombocyta < 100.000 → azonnal ITO és ERCP",
+"Nincs helyben ERCP → áthelyezés még ma"
+],
+"out": [
+"Tenyésztés levéve antibiotikum előtt",
+"Laktát megismételve 2 óra múlva",
+"Vizelet ≥ 0,5 ml/kg/óra"
+],
+"kw": [
+"Charcot-triász",
+"Reynolds",
+"epevezetékkő",
+"icterus",
+"biliaris sepsis"
+],
+"ref": "Tokyo Guidelines 2018, ESGE 2019, SSC 2021"
+},
+{
+"id": "162",
+"sp": "cirugia",
+"t": "Bélelzáródás",
+"s": "Hányás, puffadás, görcsös fájdalom, nincs szél és széklet",
+"sev": "high",
+"k": [
+[
+"> 3 cm",
+"vékonybél-átmérő"
+],
+[
+"≥ 12 cm",
+"coecum: perforatióveszély"
+],
+[
+"100 ml",
+"vízoldékony kontraszt szondán"
+]
+],
+"ask": [
+"CT iv. kontraszttal: szint, ok, ischaemia",
+"Laktát, vérkép, kreatinin, K⁺",
+"Lágyék, hegek, rectalis vizsgálat",
+"EKG, ha kóros a K⁺"
+],
+"pearl": "Nem volt műtéte és nincs sérve: nem adhaesio. Keress tumort.",
+"steps": [
+{
+"h": "Dekompresszió",
+"d": [],
+"n": "Semmi szájon át, nasogastricus szonda szívásra vagy szabad elfolyásra, hólyagkatéter."
+},
+{
+"h": "Pótold a veszteséget",
+"d": [
+"Ringer-laktát · 1000 ml iv. 1 óra alatt, majd vizelet szerint"
+],
+"n": "Szívelégtelenségben lassabban. A szondaveszteséget pótold."
+},
+{
+"h": "K⁺ < 3,5 mEq/l és van vizelet",
+"d": [
+"Kálium-klorid · 20-40 mEq 1 l fiz. sóban iv., max. 10 mEq/óra"
+],
+"n": "Perifériás vénán."
+},
+{
+"h": "Fájdalom és hányinger",
+"d": [
+"Morfin · 0,05-0,1 mg/kg lassan iv.",
+"Ondanszetron · 4 mg iv. 2-5 perc alatt"
+]
+},
+{
+"h": "Adhaesio ischaemia nélkül",
+"d": [
+"Vízoldékony kontraszt · 100 ml nasogastricus szondán"
+],
+"n": "2 óra drenálás után; lefogás 2-4 óra. Röntgen 8-24 óra múlva: ha a kontraszt a colonban van, oldódni fog. Határ 72 óra."
+},
+{
+"h": "Ischaemia, perforatio vagy láz",
+"d": [
+"Piperacillin-tazobaktám · 4,5 g iv. 100 ml fiz. sóban 30 perc alatt 6 óránként"
+],
+"n": "Műtét most. Sigmavolvulus peritonitis nélkül: endoszkópos dekompresszió."
+}
+],
+"warn": [
+"Metoklopramid teljes elzáródásban: perforatio",
+"Bárium szájon át",
+"Opioid és hazaadás „székrekedéssel” időseknél",
+"Meg nem vizsgált combsérv"
+],
+"call": [
+"Folyamatos fájdalom, peritonealis izgalom, emelkedő laktát vagy zárt kacs → azonnal sebész",
+"Vastagbél-elzáródás vagy coecum ≥ 12 cm → azonnal sebész"
+],
+"out": [
+"Szondahelyzet és hozam",
+"Vizelet ≥ 0,5 ml/kg/óra",
+"Laktát és vizsgálat 4-6 óránként",
+"K⁺ rendezve"
+],
+"kw": [
+"ileus",
+"adhaesio",
+"sérv",
+"volvulus",
+"puffadt has"
+],
+"ref": "WSES Bologna 2017"
+},
+{
+"id": "163",
+"sp": "cirugia",
+"t": "Üreges szerv perforatiója",
+"s": "Hirtelen, heves fájdalom deszkahassal",
+"sev": "max",
+"k": [
+[
+"Hirtelen",
+"a beteg a percre emlékszik"
+],
+[
+"Szabad levegő",
+"3 röntgenből akár 1-en hiányzik"
+],
+[
+"Minden óra",
+"késés növeli a halálozást"
+]
+],
+"ask": [
+"Álló mellkasröntgen; CT, ha negatív vagy kétséges",
+"Laktát, vérgáz, kreatinin, keresztpróba",
+"EKG és lipáz",
+"NSAID, szteroid, friss endoszkópia?"
+],
+"pearl": "Az idősek és a szteroidot szedők csendben perforálnak: kevés fájdalom, nincs deszkahas, csak zavartság vagy tachycardia.",
+"steps": [
+{
+"h": "Reszuszcitáció",
+"d": [
+"Ringer-laktát · 500-1000 ml iv. 30 perc alatt, legfeljebb 30 ml/kg"
+],
+"n": "Semmi szájon át, nasogastricus szonda, hólyagkatéter."
+},
+{
+"h": "Antibiotikum 1 órán belül",
+"d": [
+"Piperacillin-tazobaktám · 4,5 g iv. 100 ml fiz. sóban 30 perc alatt 6 óránként"
+],
+"n": "Alternatíva: ceftriaxon 2 g iv. 24 óránként, plusz metronidazol 500 mg iv. 8 óránként."
+},
+{
+"h": "Fekély gyanúja",
+"d": [
+"Pantoprazol · 80 mg iv. 100 ml fiz. sóban 15-30 perc alatt",
+"Majd pantoprazol · 40 mg iv. 12 óránként"
+],
+"n": "Helicobacter pylori teszt később."
+},
+{
+"h": "Fájdalom",
+"d": [
+"Morfin · 0,05-0,1 mg/kg lassan iv.",
+"vagy Fentanil · 0,5-1 mcg/kg iv., ha hypotoniás"
+]
+},
+{
+"h": "MAP < 65 Hgmm folyadék után",
+"d": [
+"Noradrenalin · 0,05-0,5 mcg/kg/perc iv."
+],
+"n": "Noradrenalin: 8 mg 250 ml 5%-os glükózban (32 mcg/ml). A műtétet ne késleltesd az értékek normalizálása miatt."
+},
+{
+"h": "Zárd össze",
+"d": [],
+"n": "Műtő, amint fut a reszuszcitáció, 6 órán belül; sokkban azonnal."
+}
+],
+"warn": [
+"Normális röntgen alapján kizárni",
+"Bárium vagy endoszkópia gyanú esetén",
+"Ketorolak a fájdalomra: NSAID fekélyben",
+"Empirikus antifungális szer mindenkinek: csak kritikus állapotban vagy immunszupprimáltnak"
+],
+"call": [
+"Bármilyen szabad levegő vagy deszkahas → azonnal sebész",
+"Sokk → sebész, aneszteziológus és ITO együtt"
+],
+"out": [
+"Antibiotikum ideje felírva",
+"Laktát 2 óra múlva",
+"Keresztpróbált vér elérhető"
+],
+"kw": [
+"fekélyperforatio",
+"pneumoperitoneum",
+"deszkahas",
+"szabad levegő"
+],
+"ref": "WSES 2020 perforated peptic ulcer, SSC 2021"
+},
+{
+"id": "164",
+"sp": "cirugia",
+"t": "Akut mesenterialis ischaemia",
+"s": "Erős fájdalom puha hassal, pitvarfibrilláció vagy érbetegség",
+"sev": "max",
+"k": [
+[
+"Fájdalom >> lelet",
+"aránytalan"
+],
+[
+"CT-angiográfia",
+"most, veseelégtelenségben is"
+],
+[
+"< 6 óra",
+"a bélnecrosis előtt"
+]
+],
+"ask": [
+"CT-angiográfia, artériás és vénás fázis, orális kontraszt nélkül",
+"Laktát: a normális nem zárja ki",
+"Vérgáz, kreatinin, INR, keresztpróba",
+"EKG: pitvarfibrilláció, infarctus"
+],
+"pearl": "A morfinnal sem uralható fájdalom arrhythmiás betegnél embolia, amíg a CT mást nem mutat.",
+"steps": [
+{
+"h": "Reszuszcitáció",
+"d": [
+"Ringer-laktát · 500-1000 ml iv. 30 perc alatt, ismétlés a válasz szerint"
+],
+"n": "Oxigén, semmi szájon át, nasogastricus szonda."
+},
+{
+"h": "Antikoagulálás a diagnóziskor",
+"d": [
+"Heparin · 80 NE/kg iv. bolus, max. 5000 NE",
+"Majd heparin · 18 NE/kg/óra iv."
+],
+"n": "25.000 NE 250 ml fiz. sóban (100 NE/ml). aPTI a kontroll 1,5-2,5-szerese 6 óra múlva. Aktív vérzésben ne."
+},
+{
+"h": "Antibiotikum",
+"d": [
+"Piperacillin-tazobaktám · 4,5 g iv. 100 ml fiz. sóban 30 perc alatt 6 óránként"
+],
+"n": "Bakteriális transzlokáció."
+},
+{
+"h": "Fájdalom",
+"d": [
+"Fentanil · 0,5-1 mcg/kg iv. 10-15 percenként"
+]
+},
+{
+"h": "Reperfúzió",
+"d": [],
+"n": "Embolia vagy thrombosis: endovascularis, ha nincs peritonitis. Peritonitis: laparotomia. Vénás: előbb heparin."
+},
+{
+"h": "A sokk fennáll",
+"d": [
+"Noradrenalin · legkisebb hatásos adag, 0,05 mcg/kg/perctől iv."
+],
+"n": "Noradrenalin: 8 mg 250 ml 5%-os glükózban (32 mcg/ml). Előbb folyadék; a vazopresszint lehetőleg kerüld."
+}
+],
+"warn": [
+"Megvárni a laktát emelkedését: az már necrosis",
+"Kreatininre várni a CT előtt",
+"Digoxin vagy nagy adagú vazokonstriktor: rontja az ischaemiát",
+"Gastroenteritisnek nevezni a korai hasmenés miatt"
+],
+"call": [
+"Bármilyen gyanú → érsebész és általános sebész a CT-kéréssel egyszerre",
+"Nincs érsebészet → áthelyezés heparin mellett"
+],
+"out": [
+"CT-idő < 1 óra",
+"Laktát 2-4 óránként",
+"aPTI 6 óra múlva"
+],
+"kw": [
+"bélischaemia",
+"mesenterialis embolia",
+"pitvarfibrilláció",
+"étkezés utáni fájdalom"
+],
+"ref": "WSES 2022, ESVS 2017"
+},
+{
+"id": "165",
+"sp": "cirugia",
+"t": "Rupturált hasi aortaaneurysma",
+"s": "Has- vagy hátfájás, hypotonia, pulzáló terime",
+"sev": "max",
+"k": [
+[
+"Sziszt. 70-90",
+"ha éber és beszél"
+],
+[
+"Ultrahang",
+"aorta > 3 cm, ágy mellett"
+],
+[
+"> 50 év",
+"első vesekólika: nézd meg az aortát"
+]
+],
+"ask": [
+"Ágy melletti ultrahang: 1 perc",
+"CT-angiográfia csak ha nem késlelteti a műtétet",
+"Keresztpróba 6-10 egység, INR, vérgáz",
+"EKG"
+],
+"pearl": "Az ultrahang az aneurysmát látja, nem a szivárgást. Aneurysma és sokk = ruptura.",
+"steps": [
+{
+"h": "Először telefonálj",
+"d": [],
+"n": "Érsebész, aneszteziológus, műtő és vérbank egyszerre."
+},
+{
+"h": "Permisszív hypotonia",
+"d": [],
+"n": "Két 14-16G véna. Ne adj folyadékot, ha eszméleténél van és a szisztolés ≥ 70 Hgmm."
+},
+{
+"h": "Eszméletlen vagy szisztolés < 70 Hgmm",
+"d": [
+"Vörösvérsejt és plazma · 1:1, melegítve, iv."
+],
+"n": "Masszív transzfúzió. Ha nincs vér: krisztalloid 250 ml-es bolusokban."
+},
+{
+"h": "Fájdalom",
+"d": [
+"Fentanil · 25-50 mcg iv. 5-10 percenként"
+],
+"n": "Ne térítsd ki a vérnyomást egyik irányba se."
+},
+{
+"h": "Antikoagulált",
+"d": [
+"Warfarin: 4F-PCC · 25-50 NE/kg iv., plusz K-vitamin 10 mg iv. 30 perc alatt"
+],
+"n": "DOAC: lásd a felfüggesztés kártyát."
+},
+{
+"h": "Ellátás",
+"d": [],
+"n": "Endovascularis, ha az anatómia engedi; ha nem, nyitott. Csak a műtőasztalon, lemosva és izolálva intubálj."
+}
+],
+"warn": [
+"A szisztolés normalizálása: megszünteti a tamponádot",
+"Intubálás az SBO-n: összeomlás az indukciókor",
+"Vesekólika diagnózisa idősebb dohányosnál ultrahang nélkül",
+"Instabil beteg CT-re küldése"
+],
+"call": [
+"Mind → azonnal érsebészet",
+"Nincs érsebészet → azonnali áthelyezés, ne várj CT-re vagy leletre"
+],
+"out": [
+"A sebész hívásának ideje felírva",
+"A vér a beteggel utazik",
+"Tudatállapot 5 percenként",
+"A beteg akarata és a prognózis megbeszélve a családdal"
+],
+"kw": [
+"AAA",
+"rupturált aneurysma",
+"hátfájás és sokk",
+"syncope"
+],
+"ref": "ESVS 2024, SVS 2018, NICE NG156"
+},
+{
+"id": "166",
+"sp": "cirugia",
+"t": "Akut diverticulitis",
+"s": "Bal alhasi fájdalom, láz, emelkedett CRP",
+"sev": "mod",
+"k": [
+[
+"Antibiotikum nem",
+"enyhe, egészséges, CT-n"
+],
+[
+"≥ 3-4 cm",
+"tályog: drenálj"
+],
+[
+"6-8 hét",
+"colonoscopia, ha nem volt friss"
+]
+],
+"ask": [
+"CT iv. kontraszttal: igazol és stádiumot ad",
+"Vérkép, CRP, kreatinin",
+"Vizelet, hCG",
+"Immunszuppresszió, szteroid, transzplantáció?"
+],
+"pearl": "CRP > 140 mg/l vagy immunszuppresszió: CT-ig kezeld szövődményesként.",
+"steps": [
+{
+"h": "Szövődménymentes, egészséges, a folyadékot tolerálja",
+"d": [
+"Paracetamol · 1 g po. 6-8 óránként, max. 4 g/nap"
+],
+"n": "Haza, folyékony étrend, fokozatosan bővítve. Antibiotikum nem kell. Kontroll 48-72 óra múlva."
+},
+{
+"h": "Szövődménymentes, kockázattal",
+"d": [
+"Amoxicillin-klavulánsav · 875/125 mg po. 12 óránként 4-7 napig"
+],
+"n": "Esendő, immunszupprimált (10-14 nap), hányás, CRP > 140 mg/l vagy tünetek > 5 napja. Allergia: ciprofloxacin 500 mg 12 óránként, plusz metronidazol 500 mg 8 óránként."
+},
+{
+"h": "Felvett vagy kis tályog",
+"d": [
+"Ceftriaxon · 2 g iv. 100 ml fiz. sóban 30 perc alatt 24 óránként",
+"Metronidazol · 500 mg iv. 30 perc alatt 8 óránként"
+],
+"n": "Folyadék, bélpihentetés."
+},
+{
+"h": "Tályog ≥ 3-4 cm",
+"d": [],
+"n": "Percutan drenázs és iv. antibiotikum, a drenázs után 4 napig."
+},
+{
+"h": "Peritonitis, szabad levegő vagy sepsis",
+"d": [
+"Piperacillin-tazobaktám · 4,5 g iv. 100 ml fiz. sóban 30 perc alatt 6 óránként"
+],
+"n": "Műtét most. Sokkban folyadék 30 ml/kg."
+}
+],
+"warn": [
+"NSAID vagy opioid otthon: több perforatio",
+"Colonoscopia az akut szakban",
+"Első epizód diagnózisa CT nélkül",
+"Jobb oldali fájdalomnál kizárni: coecalis vagy hosszú sigma"
+],
+"call": [
+"Peritonitis vagy távoli szabad levegő → azonnal sebész",
+"Tályog, elzáródás vagy fistula → sebész még ma"
+],
+"out": [
+"A folyadékot tolerálja",
+"Opioid nélkül uralt fájdalom",
+"Jöjjön vissza láz, erősödő fájdalom vagy hányás esetén",
+"Colonoscopia kérve"
+],
+"kw": [
+"bal alhasi fájdalom",
+"sigma",
+"vastagbél",
+"tályog",
+"Hinchey"
+],
+"ref": "AGA 2021, WSES 2020, ASCRS 2020"
+},
+{
+"id": "167",
+"sp": "cirugia",
+"t": "Heretorsio",
+"s": "Hirtelen herefájdalom, bármely életkor, csúcs 12-18 év",
+"sev": "max",
+"k": [
+[
+"< 6 óra",
+"90% feletti heremegtartás"
+],
+[
+"TWIST ≥ 5",
+"egyenesen műtétre"
+],
+[
+"Nyisd ki a könyvet",
+"a kézi detorsio iránya"
+]
+],
+"ask": [
+"TWIST: duzzanat 2, kemény 2, nincs cremasterreflex 1, hányinger 1, magasan álló 1",
+"Doppler csak TWIST 3-4 esetén, késlekedés nélkül",
+"Vizeletvizsgálat",
+"A kezdet pontos ideje"
+],
+"pearl": "Alhasi fájdalom fiúnál: mindig vetkőztesd le és vizsgáld meg a heréket.",
+"steps": [
+{
+"h": "Először hívd az urológust",
+"d": [],
+"n": "Erős gyanú: műtő ultrahang nélkül. Semmi szájon át."
+},
+{
+"h": "Fájdalom és hányás",
+"d": [
+"Morfin · 0,05-0,1 mg/kg lassan iv.",
+"Ondanszetron · 4 mg iv. 2-5 perc alatt"
+]
+},
+{
+"h": "Perceken belül nincs műtét: detorsio",
+"d": [],
+"n": "Kifelé forgasd, mint egy kinyíló könyvet, 1-3 fél fordulat. Siker: hirtelen enyhülés, a here lejjebb kerül. Ha a fájdalom nő, fordítsd a másik irányba."
+},
+{
+"h": "Detorsio után",
+"d": [],
+"n": "Így is műtét még aznap: maradék torsio, és mindkét oldal rögzítése."
+},
+{
+"h": "TWIST 0-2 és normális Doppler",
+"d": [
+"Ibuprofén · 400 mg po. 8 óránként"
+],
+"n": "Gondolj függelék-torsióra vagy epididymitisre: lásd az urológiai kártyákat. Kontroll 24 óra múlva."
+}
+],
+"warn": [
+"Dopplerre várni egyértelmű képnél",
+"Normális Doppler alapján kizárni intermittáló vagy részleges torsiót",
+"Epididymitisnek nevezni serdülőnél húgyúti tünet nélkül",
+"Feladni 6 óra után: tárd fel 24 óráig vagy tovább is"
+],
+"call": [
+"Bármilyen gyanú → azonnal urológia vagy sebészet",
+"1-2 órán belül nincs sebész → detorsio és áthelyezés"
+],
+"out": [
+"A kezdet és a hívás ideje felírva",
+"Cremasterreflex dokumentálva",
+"Beleegyezés: esetleges orchidectomia",
+"Hazaadáskor: azonnal jöjjön vissza, ha a fájdalom kiújul"
+],
+"kw": [
+"herefájdalom",
+"akut scrotum",
+"here",
+"TWIST-pontszám"
+],
+"ref": "EAU 2024, AUA"
+},
+{
+"id": "168",
+"sp": "gine",
+"t": "Méhen kívüli terhesség",
+"s": "Pozitív hCG fájdalommal, vérzéssel vagy syncopéval",
+"sev": "max",
+"k": [
+[
+"hCG + szabad folyadék",
+"műtő"
+],
+[
+"50 mg/m² im.",
+"metotrexát, ha stabil"
+],
+[
+"Nincs petezsák",
+"méhen kívüli, amíg meg nem találod"
+]
+],
+"ask": [
+"Transvaginalis ultrahang, bármilyen hCG-értéknél",
+"Kvantitatív hCG, ismétlés 48 óra múlva",
+"Vércsoport és Rh, keresztpróba, vérkép",
+"Kreatinin, májfunkció metotrexát előtt"
+],
+"pearl": "Az alacsony hCG nem zárja ki a rupturát. A vállfájdalom vagy syncope haemoperitoneum.",
+"steps": [
+{
+"h": "Instabil",
+"d": [
+"O-negatív vörösvérsejt · iv., gyorsan",
+"Tranexámsav · 1 g iv. 100 ml fiz. sóban 10 perc alatt"
+],
+"n": "Két vastag véna, FAST, nőgyógyász az ágynál, műtét. Addig szisztolés 80-90 Hgmm."
+},
+{
+"h": "Stabil, igazolt, nem rupturált",
+"d": [
+"Metotrexát · 50 mg/m² im., egyszeri adag"
+],
+"n": "Csak ha nincs szívműködés, terime < 3,5-4 cm, hCG < 5000 NE/l, normális labor és biztosított követés."
+},
+{
+"h": "Metotrexát után",
+"d": [],
+"n": "hCG a 4. és 7. napon: ≥ 15%-kal kell csökkennie. Ha nem, második adag vagy műtét. Majd hetente negatívig."
+},
+{
+"h": "Nem alkalmas vagy nem kéri",
+"d": [],
+"n": "Laparoszkópia."
+},
+{
+"h": "Ismeretlen helyű, stabil",
+"d": [],
+"n": "hCG és ultrahang 48 óra múlva. Egyetlen érték alapján soha ne metotrexát."
+},
+{
+"h": "RhD-negatív",
+"d": [
+"Anti-D immunglobulin · 50 mcg (250 NE) im. 72 órán belül"
+],
+"n": "300 mcg, ha csak ilyen van. < 12 hét: a helyi protokoll szerint."
+}
+],
+"warn": [
+"Fájdalom és pozitív hCG hazaadása ultrahang nélkül",
+"Metotrexát, ha lehet életképes méhen belüli terhesség",
+"NSAID, alkohol vagy folsav metotrexát mellett",
+"Heterotop terhességről megfeledkezni IVF után"
+],
+"call": [
+"Szabad folyadék, peritonealis izgalom, szisztolés < 100 vagy syncope → nőgyógyászat és műtő",
+"Nincs helyben műtét → áthelyezés vérrel"
+],
+"out": [
+"Rh dokumentálva",
+"48 órás kontroll dátummal",
+"Jöjjön vissza fájdalom, ájulás vagy vállfájdalom esetén",
+"Fogamzásgátlás metotrexát után 3 hónapig"
+],
+"kw": [
+"petevezeték-terhesség",
+"vállfájdalom",
+"hüvelyi vérzés",
+"ismeretlen helyű terhesség"
+],
+"ref": "ACOG PB 193 2018, NICE NG126, RCOG GTG 21"
+},
+{
+"id": "169",
+"sp": "gine",
+"t": "Vérzés a terhesség első felében",
+"s": "Hüvelyi vérzés a 20. hét előtt",
+"sev": "high",
+"k": [
+[
+"Méhen kívüli",
+"ezt zárd ki először"
+],
+[
+"CRL ≥ 7 mm",
+"nincs szívműködés: nem életképes"
+],
+[
+"Petezsák ≥ 25 mm",
+"nincs embrió: nem életképes"
+]
+],
+"ask": [
+"Transvaginalis ultrahang",
+"hCG, ha nem látható méhen belüli terhesség",
+"Vérkép, vércsoport és Rh",
+"Feltárás: méhszáj nyitott, szövet, mennyiség"
+],
+"pearl": "Hypotonia bradycardiával: szövet a cervixben. Távolítsd el.",
+"steps": [
+{
+"h": "Sokk vagy erős vérzés",
+"d": [
+"Ringer-laktát · 500 ml iv. gyorsan, majd vér",
+"Tranexámsav · 1 g iv. 100 ml fiz. sóban 10 perc alatt"
+],
+"n": "Távolítsd el a szövetet a méhszájból. Sürgős aspiráció."
+},
+{
+"h": "Fenyegető: zárt cervix, van szívműködés",
+"d": [
+"Ha volt vetélése: Progeszteron · 400 mg vaginalisan 12 óránként"
+],
+"n": "A 16. hétig. Ágynyugalom nem kell. Ultrahang 1-2 hét múlva."
+},
+{
+"h": "Inkomplett, stabil, < 13 hét",
+"d": [
+"Mizoprosztol · 600 mcg po., egyszeri adag"
+],
+"n": "Vagy várakozás, vagy aspiráció."
+},
+{
+"h": "Missed ab, < 13 hét",
+"d": [
+"Mifepriszton · 200 mg po.",
+"24-48 óra múlva: Mizoprosztol · 800 mcg vaginalisan"
+],
+"n": "Ha nincs mifepriszton, csak mizoprosztol. Fájdalomra ibuprofén 400 mg po."
+},
+{
+"h": "Szeptikus: láz, bűzös folyás",
+"d": [
+"Klindamicin · 900 mg iv. 30 perc alatt 8 óránként",
+"Gentamicin · 5 mg/kg iv. 30-60 perc alatt 24 óránként",
+"Ampicillin · 2 g iv. 15 perc alatt 6 óránként"
+],
+"n": "Órákon belül ürítsd a méhet."
+},
+{
+"h": "RhD-negatív",
+"d": [
+"Anti-D immunglobulin · 50 mcg (250 NE) im. < 12 hét"
+],
+"n": "A 12. héttől 300 mcg, 72 órán belül. < 12 hét gyakran elhagyják: helyi protokoll."
+}
+],
+"warn": [
+"Vetélést feltételezni, ha nem láttál méhen belüli terhességet",
+"Életképtelennek mondani a határértékek alatt: ismételt ultrahang 7-14 nap múlva",
+"Ezek a mizoprosztoladagok előrehaladott terhességben: méhruptura",
+"Hóvihar-kép, nagyon magas hCG: mola terhesség"
+],
+"call": [
+"Sokk, > 2 betét/óra 2 órán át vagy sepsis → azonnal nőgyógyászat",
+"Nincs méhen belüli terhesség és hCG pozitív → méhen kívüli útvonal"
+],
+"out": [
+"Rh dokumentálva",
+"Kontroll ultrahang dátuma",
+"Jöjjön vissza, ha > 2 betét/óra, láz vagy ájulás"
+],
+"kw": [
+"vetélés",
+"fenyegető vetélés",
+"inkomplett vetélés",
+"szeptikus vetélés"
+],
+"ref": "NICE NG126 2023, ACOG PB 200 2018, ACOG 2024 RhD"
+},
+{
+"id": "170",
+"sp": "gine",
+"t": "Vérzés a terhesség második felében",
+"s": "Hüvelyi vérzés a 20. héttől a szülésig",
+"sev": "max",
+"k": [
+[
+"Tilos az ujjas vizsgálat",
+"a placenta helyének tisztázásáig"
+],
+[
+"Kemény méh",
+"lepényleválás, vérzés nélkül is"
+],
+[
+"Fájdalmatlan",
+"gondolj placenta praeviára"
+]
+],
+"ask": [
+"Ultrahang: a placenta helye, szívműködés",
+"Folyamatos CTG, ha ≥ 23-24 hét",
+"Vérkép, fibrinogén, INR, keresztpróba 4 egység",
+"Vércsoport, Rh, RhD-negatívnál Kleihauer"
+],
+"pearl": "Az ultrahang a legtöbb leválást nem látja: elég a fájdalom, a kontrakció és a vérzés.",
+"steps": [
+{
+"h": "Az anyát reszuszcitáld",
+"d": [
+"Ringer-laktát · 500-1000 ml iv. gyorsan, majd vér",
+"Tranexámsav · 1 g iv. 100 ml fiz. sóban 10 perc alatt"
+],
+"n": "Bal oldalra döntve, oxigén, ha SpO₂ < 94%, két vastag véna."
+},
+{
+"h": "Fibrinogén < 200 mg/dl (2 g/l)",
+"d": [
+"Fibrinogén-koncentrátum · 2-4 g iv. 10-20 perc alatt",
+"vagy Krioprecipitátum · 10 egység iv."
+],
+"n": "Korán add: 200 alatt súlyos vérzés várható."
+},
+{
+"h": "Szülés",
+"d": [],
+"n": "Instabil, magzati distressz vagy masszív vérzés: azonnal császármetszés. Praevia: mindig császármetszés."
+},
+{
+"h": "Tüdőérlelés, 24-34 hét",
+"d": [
+"Betametazon · 12 mg im., ismétlés 24 óra múlva"
+],
+"n": "36+6-ig mérlegelhető. Alternatíva: dexametazon 6 mg im. 12 óránként, 4 adag."
+},
+{
+"h": "Várható szülés < 32 hét",
+"d": [
+"Magnézium-szulfát · 4 g iv. 100 ml fiz. sóban 20 perc alatt, majd 1 g/óra"
+],
+"n": "Neuroprotekció. Sürgős szülést soha ne késleltess miatta."
+},
+{
+"h": "RhD-negatív",
+"d": [
+"Anti-D immunglobulin · 300 mcg (1500 NE) im. 72 órán belül"
+],
+"n": "Kleihauer szerint több."
+}
+],
+"warn": [
+"Ujjas vizsgálat fel nem ismert praeviánál: katasztrofális vérzés",
+"Tocolysis lepényleválásban vagy erős vérzésben",
+"Kevés látható vért enyhének venni: rejtett lehet",
+"Vérzés burokrepedéskor magzati bradycardiával: vasa praevia"
+],
+"call": [
+"Bármilyen vérzés ≥ 20 hét → azonnal szülészet",
+"Sokk, kemény méh vagy magzati bradycardia → műtő; neonatológus jelen"
+],
+"out": [
+"Méhtónus 15 percenként",
+"Fibrinogén megismételve 1-2 óra múlva",
+"Rh és anti-D dokumentálva"
+],
+"kw": [
+"lepényleválás",
+"placenta praevia",
+"antepartum vérzés",
+"vasa praevia"
+],
+"ref": "RCOG GTG 63, ACOG, NICE NG25"
+},
+{
+"id": "171",
+"sp": "gine",
+"t": "Súlyos praeeclampsia",
+"s": "≥ 20 hét vagy postpartum: vérnyomás ≥ 160/110 vagy szervkárosodás",
+"sev": "max",
+"k": [
+[
+"≥ 160 / 110",
+"kezeld 30-60 percen belül"
+],
+[
+"4 g + 1 g/óra",
+"magnézium-szulfát iv."
+],
+[
+"130-150 / 80-100",
+"vérnyomáscél, ne lejjebb"
+]
+],
+"ask": [
+"Thrombocyta, AST, ALT, kreatinin, LDH",
+"Vizelet fehérje/kreatinin hányados",
+"Fejfájás, látászavar, epigastrialis fájdalom, reflexek",
+"CTG és ultrahang"
+],
+"pearl": "A magnézium a görcsöt előzi meg, nem a hypertoniát. Mindkét szer most kell.",
+"steps": [
+{
+"h": "Vérnyomáscsökkentés: egyet válassz",
+"d": [
+"Labetalol · 20 mg iv. 2 perc alatt, majd 40, majd 80 mg 10 percenként",
+"Hidralazin · 5 mg iv. 2 perc alatt, majd 5-10 mg 20 percenként",
+"Azonnali hatóanyag-leadású nifedipin · 10 mg po., majd 20 mg 20 percenként"
+],
+"n": "Max. labetalol 300 mg, hidralazin 20 mg, nifedipin 50 mg az első órában. Nincs véna: nifedipin."
+},
+{
+"h": "Magnézium telítés",
+"d": [
+"Magnézium-szulfát · 4 g iv. 20 perc alatt"
+],
+"n": "4 g = 8 ml 50%-os = 20 ml 20%-os = 40 ml 10%-os: nézd meg az ampullát. 100 ml-re fiz. sóval: 300 ml/óra. 6 g, ha BMI > 35."
+},
+{
+"h": "Magnézium fenntartás",
+"d": [
+"Magnézium-szulfát · 1 g/óra iv. (legfeljebb 2 g/óra)"
+],
+"n": "20 g (40 ml 50%-os) 500 ml-re fiz. sóval = 40 mg/ml: 25 ml/óra = 1 g/óra. Szülés után 24 óráig."
+},
+{
+"h": "Nincs véna",
+"d": [
+"50%-os magnézium-szulfát · 5 g im. mindkét farizomba (10 g)"
+],
+"n": "Majd 5 g im. 4 óránként, ha van reflex és vizelet."
+},
+{
+"h": "Folyadékmegszorítás",
+"d": [],
+"n": "Összesen 80 ml/óra. Katéter."
+},
+{
+"h": "Szülés",
+"d": [
+"< 34 hét: Betametazon · 12 mg im., ismétlés 24 óra múlva"
+],
+"n": "≥ 34 hét vagy bármilyen instabilitás: stabilizálás után szülés."
+}
+],
+"warn": [
+"Labetalol asthmában, szívelégtelenségben, bradycardiában",
+"Magnézium myasthenia gravisban: ellenjavallt",
+"Kreatinin > 1,1 mg/dl (97 mcmol/l) vagy oliguria: telítés 4 g, majd 0,5-1 g/óra és szintmérés",
+"Bolus vagy furoszemid pusztán oliguria miatt"
+],
+"call": [
+"Mind → azonnal szülészet",
+"Tüdőödéma, 2 szer után sem uralt vérnyomás vagy thrombocyta < 100.000 → ITO"
+],
+"out": [
+"Vérnyomás 10 percenként",
+"Reflexek, légzés > 12/perc, vizelet > 25-30 ml/óra, óránként",
+"Kieső reflexek: magnézium leállítása, 10%-os kalcium-glükonát 10 ml iv. 3-5 perc alatt"
+],
+"kw": [
+"magas vérnyomás terhességben",
+"fejfájás",
+"látászavar",
+"toxaemia",
+"szülés utáni magas vérnyomás"
+],
+"ref": "ACOG PB 222 2020, NICE NG133, WHO"
+},
+{
+"id": "172",
+"sp": "gine",
+"t": "Eclampsia",
+"s": "Görcsroham a 20. héttől a szülés utáni 6. hétig",
+"sev": "max",
+"k": [
+[
+"4-6 g iv.",
+"magnézium 20 perc alatt"
+],
+[
+"2 g iv.",
+"ha újra görcsöl"
+],
+[
+"10 ml 10%-os",
+"kalcium-glükonát: antidotum"
+]
+],
+"ask": [
+"Azonnal vércukor",
+"Thrombocyta, májfunkció, kreatinin, INR",
+"Magzati szívműködés a görcsroham után",
+"CT, ha gócjel van, elhúzódik vagy nem ébred"
+],
+"pearl": "A 20. hét utáni görcsroham eclampsia, amíg az ellenkezője be nem bizonyosodik, normális vérnyomásnál is.",
+"steps": [
+{
+"h": "A görcsroham alatt",
+"d": [
+"Oxigén · 10-15 l/perc maszkon"
+],
+"n": "Bal oldalra, szívás. Általában 1-2 perc alatt megszűnik."
+},
+{
+"h": "Magnézium telítés",
+"d": [
+"Magnézium-szulfát · 4 g iv. 5-20 perc alatt (legfeljebb 6 g 20 perc alatt)"
+],
+"n": "4 g = 8 ml 50%-os = 20 ml 20%-os = 40 ml 10%-os: nézd meg az ampullát. 100 ml-re fiz. sóval. Nincs véna: 10 g im., 5 g mindkét farizomba."
+},
+{
+"h": "Fenntartás",
+"d": [
+"Magnézium-szulfát · 1 g/óra iv. (legfeljebb 2 g/óra)"
+],
+"n": "20 g 500 ml-re fiz. sóval (40 mg/ml): 25 ml/óra = 1 g/óra. Az utolsó görcs vagy a szülés után 24 óráig."
+},
+{
+"h": "Újra görcsöl",
+"d": [
+"Magnézium-szulfát · 2 g iv. 5 perc alatt (legfeljebb 4 g, ha > 70 kg)"
+],
+"n": "2 g = 4 ml 50%-os, 20 ml-re fiz. sóval. Még görcsöl: lorazepám 2-4 mg iv. 2 perc alatt, intubálás, CT."
+},
+{
+"h": "Vérnyomás ≥ 160/110",
+"d": [
+"Labetalol · 20 mg iv. 2 perc alatt, majd 40, majd 80 mg 10 percenként",
+"vagy Hidralazin · 5 mg iv. 2 perc alatt, majd 5-10 mg 20 percenként",
+"vagy Nifedipin · 10 mg po., csak ha teljesen éber"
+],
+"n": "Max. labetalol 300 mg, hidralazin 20 mg. Cél 130-150 / 80-100 Hgmm."
+},
+{
+"h": "Szülés",
+"d": [],
+"n": "Stabilizálás után. A magzati bradycardia általában 3-10 perc alatt rendeződik."
+}
+],
+"warn": [
+"Diazepám vagy fenitoin magnézium helyett",
+"Kieső reflexek vagy < 12 légzés/perc: állítsd le, 10%-os kalcium-glükonát 10 ml iv. 3-5 perc alatt",
+"Hígítatlan 50%-os magnézium iv.: hígítsd ≤ 20%-ra, keringésmegállás veszélye",
+"Császármetszés az anya stabilizálása előtt"
+],
+"call": [
+"Mind → szülészet, aneszteziológia és ITO",
+"Gócjel vagy második görcsroham magnézium mellett → CT és neurológia"
+],
+"out": [
+"Reflexek, légzés és vizelet óránként",
+"Kreatinin: ha emelkedett, felezd az infúziót",
+"Vérnyomás 10 percenként"
+],
+"kw": [
+"terhességi görcsroham",
+"görcsök",
+"magnézium",
+"szülés utáni görcsroham"
+],
+"ref": "ACOG PB 222 2020, NICE NG133, Collaborative Eclampsia Trial"
+},
+{
+"id": "173",
+"sp": "gine",
+"t": "HELLP-szindróma",
+"s": "Haemolysis, magas transzaminázok és alacsony thrombocytaszám",
+"sev": "max",
+"k": [
+[
+"LDH ≥ 600",
+"U/l, vagy schistocyták"
+],
+[
+"AST/ALT ≥ 2×",
+"a normálérték felső határa"
+],
+[
+"< 100,000",
+"thrombocyta/mm³"
+]
+],
+"ask": [
+"Vérkép, kenet, LDH, bilirubin, haptoglobin",
+"AST, ALT, kreatinin, vércukor",
+"INR, fibrinogén, keresztpróba",
+"Májultrahang erős fájdalomnál"
+],
+"pearl": "Késői terhességben az epigastrialis fájdalom nem gastritis: kérj thrombocytaszámot. A vérnyomás 5-ből akár 1 esetben normális.",
+"steps": [
+{
+"h": "Görcsmegelőzés",
+"d": [
+"Magnézium-szulfát · 4 g iv. 100 ml fiz. sóban 20 perc alatt",
+"Majd magnézium-szulfát · 1 g/óra iv."
+],
+"n": "20 g 500 ml-re fiz. sóval (40 mg/ml): 25 ml/óra. Felezd, ha a kreatinin emelkedett."
+},
+{
+"h": "Vérnyomás ≥ 160/110",
+"d": [
+"Labetalol · 20 mg iv. 2 perc alatt, majd 40, majd 80 mg 10 percenként",
+"vagy Nifedipin · 10 mg po., majd 20 mg 20 percenként"
+],
+"n": "Max. labetalol 300 mg, nifedipin 50 mg az első órában. Cél 130-150 / 80-100 Hgmm."
+},
+{
+"h": "Thrombocyta",
+"d": [
+"Thrombocyta · 1 felnőtt adag iv."
+],
+"n": "Ha vérzik, < 50.000 császármetszés előtt, vagy < 20.000 hüvelyi szülés előtt."
+},
+{
+"h": "Coagulopathia vagy vérzés",
+"d": [
+"Fibrinogén-koncentrátum · 2-4 g iv. 10-20 perc alatt",
+"Plazma · 15 ml/kg iv."
+],
+"n": "Fibrinogéncél > 200 mg/dl (2 g/l)."
+},
+{
+"h": "Szülés",
+"d": [
+"< 34 hét: Betametazon · 12 mg im., ismétlés 24 óra múlva"
+],
+"n": "Az egyetlen gyógymód. ≥ 34 hét vagy szövődmény: most. < 34 hét és stabil: 24-48 óra a szteroidhoz, centrumban."
+}
+],
+"warn": [
+"Epigastrialis fájdalommal hazaadás antaciddal",
+"Im. injekció vagy spinalis alacsony thrombocytával: előbb ellenőrizd",
+"Nagy adagú dexametazon a thrombocyta emelésére: nem bizonyított",
+"A máj erős tapintása: subcapsularis haematoma"
+],
+"call": [
+"Mind → szülészet és ITO",
+"Vállfájdalom, sokk vagy csökkenő hemoglobin → májhaematoma: ultrahang és sebész",
+"ADAMTS13 súlyos neurológiai jeleknél vagy ha 72 óra alatt nem javul → hematológia"
+],
+"out": [
+"Thrombocyta, májfunkció 6 óránként",
+"Vizelet > 30 ml/óra",
+"Vércukor: hypoglykaemia zsírmájra utal"
+],
+"kw": [
+"gyomorszáji fájdalom terhességben",
+"alacsony thrombocyta",
+"haemolysis",
+"zsírmáj"
+],
+"ref": "ACOG PB 222 2020, Tennessee criteria"
+},
+{
+"id": "174",
+"sp": "gine",
+"t": "Postpartum vérzés",
+"s": "Vérvesztés ≥ 500 ml szülés után, vagy ≥ 300 ml kóros vitális paraméterekkel",
+"sev": "max",
+"k": [
+[
+"1 g iv.",
+"tranexámsav, < 3 óra"
+],
+[
+"Tónus 70%",
+"méhatonia, a leggyakoribb ok"
+],
+[
+"> 200 mg/dl",
+"fibrinogéncél"
+]
+],
+"ask": [
+"Mérd le a vért: 1 g = 1 ml",
+"Vérkép, fibrinogén, INR, keresztpróba",
+"Tónus, Trauma, Szövet, Thrombin",
+"Sokkindex: ≥ 0,9 riasztó"
+],
+"pearl": "Mindent egyszerre: masszázs, oxitocin, tranexámsav, folyadék, vizsgálat.",
+"steps": [
+{
+"h": "Kézzel",
+"d": [],
+"n": "Fundusmasszázs, hólyag kiürítése, placenta és repedések ellenőrzése. Két vastag véna, oxigén, melegítés."
+},
+{
+"h": "Oxitocin",
+"d": [
+"Oxitocin · 5 NE iv. 3-5 perc alatt, vagy 10 NE im.",
+"Majd oxitocin · 40 NE 500 ml fiz. sóban iv. 125 ml/óra (10 NE/óra)"
+]
+},
+{
+"h": "Egyidejűleg",
+"d": [
+"Tranexámsav · 1 g iv. 100 ml fiz. sóban 10 perc alatt"
+],
+"n": "1 g ismételhető, ha 30 perc múlva is vérzik. Csak a szüléstől 3 órán belül."
+},
+{
+"h": "Tovább vérzik: egymás után add",
+"d": [
+"Metilergometrin vagy ergometrin · 0,2 mg im., 15 perc múlva egyszer ismételhető, majd 4 óránként, max. 1 mg/24 óra",
+"Karboproszt · 250 mcg im. 15 percenként, max. 8 adag",
+"Mizoprosztol · 800 mcg sublingualis, egyszer"
+]
+},
+{
+"h": "Pótlás",
+"d": [
+"Vörösvérsejt, plazma és thrombocyta · 1:1:1 iv.",
+"Fibrinogén-koncentrátum · 2-4 g iv. 10-20 perc alatt",
+"10%-os kalcium-glükonát · 10-20 ml iv. 10 perc alatt"
+],
+"n": "Krisztalloid ≤ 2 l, amíg a vér megérkezik."
+},
+{
+"h": "Nem áll el",
+"d": [],
+"n": "Bimanualis kompresszió, ballontamponád, majd műtét vagy embolisatio."
+}
+],
+"warn": [
+"10 NE oxitocin gyors iv. bolusban: hypotonia, keringésmegállás",
+"Ergometrin hypertoniában vagy praeeclampsiában",
+"Karboproszt asthmában",
+"Bízni a normális vérnyomásban: későn esik"
+],
+"call": [
+"> 1000 ml vagy sokk → szülészet, aneszteziológia, vérbank",
+"A ballon sikertelen → műtő, hysterectomia a keringésmegállás előtt"
+],
+"out": [
+"Fundus és betétek 15 percenként 2 órán át",
+"Testhőmérséklet ≥ 36 °C",
+"Ionizált kalcium, laktát, fibrinogén megismételve"
+],
+"kw": [
+"szülés utáni vérzés",
+"méhatonia",
+"retineált placenta",
+"E-MOTIVE"
+],
+"ref": "WHO/FIGO/ICM 2025, ACOG PB 183 2017, WOMAN 2017"
+},
+{
+"id": "175",
+"sp": "gine",
+"t": "Azonnal bekövetkező szülés az SBO-n",
+"s": "Látható fej vagy tolófájás: nincs idő áthelyezni",
+"sev": "max",
+"k": [
+[
+"Ne mozdítsd",
+"ha a fej már koronázik"
+],
+[
+"10 NE im.",
+"oxitocin a baba után"
+],
+[
+"≥ 1 perc",
+"a köldökzsinór lefogása előtt"
+]
+],
+"ask": [
+"Terhességi hét, szülések száma, magzatok száma",
+"Burok: magzatvíz színe, látható köldökzsinór?",
+"Farfekvés vagy fejvégű? Korábbi császármetszés, vérzés?",
+"Magzati szívfrekvencia; két reszuszcitációs hely előkészítve"
+],
+"pearl": "A kezed fékezi a fejet, soha nem húzza.",
+"steps": [
+{
+"h": "Előkészítés",
+"d": [],
+"n": "Hívd a szülészetet és a neonatológiát. Kesztyű, 2 lefogó, olló, meleg törölközők, ballonmaszk, melegítő bekapcsolva."
+},
+{
+"h": "Fej",
+"d": [],
+"n": "Gátvédelem, kontrollált kitolás két fájás között. Nyakra tekeredett köldökzsinór: húzd át a fejen; ha feszes, a hurkon át vezesd le a babát."
+},
+{
+"h": "Vállak és törzs",
+"d": [],
+"n": "Finom húzás lefelé, majd felfelé. Jegyezd fel az időt."
+},
+{
+"h": "Vállelakadás > 60 mp",
+"d": [],
+"n": "McRoberts (térdek a mellkashoz), suprapubicus nyomás, hátsó kar. Fundusnyomás soha."
+},
+{
+"h": "Újszülött",
+"d": [
+"K-vitamin · 1 mg im. az újszülöttnek"
+],
+"n": "Szárítás, bőr-bőr kontaktus. Nem lélegzik vagy szívfrekvencia < 100: lélegeztesd levegővel 30-60/perc, 60 mp-en belül."
+},
+{
+"h": "Anya a szülés után",
+"d": [
+"Oxitocin · 10 NE im. 1 percen belül"
+],
+"n": "Előbb zárd ki a második magzatot. Kontrollált húzás ellennyomással; placenta 30 percen belül. Masszázs."
+}
+],
+"warn": [
+"A fej húzása vagy a fundus nyomása",
+"A köldökzsinór húzása ellennyomás nélkül: inversio",
+"Rutinszerű episiotomia",
+"Fedetlen újszülött: hypothermia"
+],
+"call": [
+"Köldökzsinór-előesés → térd-mellkas helyzet, emeld el kézzel a fejet, azonnal császármetszés",
+"Farfekvés → köldökig ne nyúlj hozzá, azonnal szülészet",
+"Vérvesztés ≥ 500 ml → vérzési protokoll"
+],
+"out": [
+"Születés ideje és Apgar 1 és 5 perckor",
+"Placenta teljes",
+"Repedések, vérzés és méhtónus 15 percenként"
+],
+"kw": [
+"rohamos szülés",
+"koronázó fej",
+"vállelakadás",
+"köldökzsinór-előesés",
+"újszülött"
+],
+"ref": "WHO 2018, ACOG, ILCOR/ERC 2025"
+},
+{
+"id": "176",
+"sp": "gine",
+"t": "Fenyegető koraszülés",
+"s": "Rendszeres fájások a 24. és a 36+6. hét között",
+"sev": "high",
+"k": [
+[
+"48 óra",
+"ennyit nyer a tocolysis"
+],
+[
+"≤ 15 mm",
+"cervix: valós kockázat"
+],
+[
+"2 × 12 mg",
+"betametazon, 24 óra különbséggel"
+]
+],
+"ask": [
+"Feltárás: burok, tágulás, vérzés",
+"Fibronektin az ujjas vizsgálat előtt; cervixhossz",
+"Vizelettenyésztés, B csoportú streptococcus leoltás, CRP",
+"CTG, fekvés, súly"
+],
+"pearl": "A cél nem a szülés leállítása: szteroid, magnézium és neonatológiai centrum.",
+"steps": [
+{
+"h": "Tüdőérlelés, 24-34 hét",
+"d": [
+"Betametazon · 12 mg im., ismétlés 24 óra múlva"
+],
+"n": "Vagy dexametazon 6 mg im. 12 óránként, 4 adag. 36+6-ig mérlegelhető."
+},
+{
+"h": "Tocolysis, < 34 hét, max. 48 óra",
+"d": [
+"Azonnali hatóanyag-leadású nifedipin · 20 mg po., majd 10-20 mg 4-6 óránként"
+],
+"n": "Ne, ha a szisztolés < 100. Alternatíva: atozibán 6,75 mg iv. 1 perc alatt, 18 mg/óra 3 órán át, majd 6 mg/óra legfeljebb 45 óráig."
+},
+{
+"h": "< 32 hét, nifedipin nem adható",
+"d": [
+"Indometacin · 50-100 mg po. vagy rectalisan, majd 25 mg po. 6 óránként"
+],
+"n": "Legfeljebb 48 óra."
+},
+{
+"h": "24 órán belül várható szülés, < 32 hét",
+"d": [
+"Magnézium-szulfát · 4 g iv. 100 ml fiz. sóban 20 perc alatt, majd 1 g/óra"
+],
+"n": "Neuroprotekció a szülésig, max. 24 óra."
+},
+{
+"h": "Aktív koraszülés",
+"d": [
+"Penicillin G · 5 millió NE iv. 30-60 perc alatt, majd 2,5-3 millió 4 óránként",
+"vagy Ampicillin · 2 g iv. 15 perc alatt, majd 1 g 4 óránként"
+],
+"n": "A szülésig. Nem súlyos allergia: cefazolin 2 g iv., majd 1 g 8 óránként. Súlyos: klindamicin 900 mg iv. 8 óránként, ha érzékeny, egyébként vankomicin 20 mg/kg (max. 2 g) iv. 8 óránként, ≤ 1 g/óra."
+}
+],
+"warn": [
+"Tocolysis infekcióban, lepényleválásban, magzati distresszben vagy eclampsiában",
+"Nifedipin magnéziummal: hypotonia, izomgyengeség",
+"Antibiotikum ép burok mellett, vajúdás nélkül",
+"Nagy folyadékbolusok: tüdőödéma"
+],
+"call": [
+"Tágulás ≥ 3 cm, megrepedt burok vagy vérzés → azonnal szülészet",
+"Nincs PIC → áthelyezés a szülés előtt, az első szteroidadag beadásával"
+],
+"out": [
+"Szteroid ideje felírva",
+"Reflexek és légzés óránként magnézium mellett",
+"Vérnyomás 15 percenként az első órában"
+],
+"kw": [
+"koraszülés",
+"fájások",
+"tocolysis",
+"magzati tüdőérettség"
+],
+"ref": "NICE NG25, ACOG PB 171 2016, ACOG CO 797"
+},
+{
+"id": "177",
+"sp": "gine",
+"t": "Hyperemesis gravidarum",
+"s": "Tartós hányás, fogyás ≥ 5%, exsiccosis",
+"sev": "high",
+"k": [
+[
+"Előbb tiamin",
+"bármilyen glükóz előtt"
+],
+[
+"≥ 5%",
+"testsúlyvesztés"
+],
+[
+"PUQE ≥ 13",
+"súlyos"
+]
+],
+"ask": [
+"Na⁺, K⁺, Mg²⁺, kreatinin, vércukor",
+"Vizelet: infekció; a keton nem jelzi a súlyosságot",
+"Ultrahang: ikrek, mola terhesség",
+"TSH, májfunkció, lipáz, ha súlyos"
+],
+"pearl": "Kezdet a 10-12. hét után, láz, fejfájás, hasi fájdalom: más diagnózis.",
+"steps": [
+{
+"h": "Rehidrálás",
+"d": [
+"0,9%-os NaCl · 1 l iv. 1-2 óra alatt, majd 1 l 4-8 óránként"
+],
+"n": "Ha van vizelet, a lassabb literekbe kálium-klorid 20-40 mEq a K⁺ szerint, max. 10 mEq/óra. Kezdetben ne adj glükózt."
+},
+{
+"h": "Védd az agyat",
+"d": [
+"Tiamin · 100 mg iv. 100 ml fiz. sóban 30 perc alatt naponta"
+],
+"n": "200-500 mg iv. 8 óránként zavartság, ataxia vagy szemtünet esetén."
+},
+{
+"h": "Első vonal",
+"d": [
+"Doxilamin-piridoxin · 20/20 mg po. este",
+"vagy Prometazin · 12,5-25 mg po. vagy im. 6-8 óránként",
+"vagy Proklorperazin · 5-10 mg po. 6-8 óránként vagy 12,5 mg im. 8 óránként"
+]
+},
+{
+"h": "Második vonal: add mellé",
+"d": [
+"Metoklopramid · 10 mg iv. 3 perc alatt 8 óránként",
+"Ondanszetron · 8 mg iv. 50 ml fiz. sóban 15 perc alatt 12 óránként"
+],
+"n": "Metoklopramid max. 5 napig. Ondanszetron a 10. hét előtt: tájékoztass az ajak- és szájpadhasadék csekély kockázatáról; EKG, ha alacsony a K⁺."
+},
+{
+"h": "Refrakter",
+"d": [
+"Hidrokortizon · 100 mg iv. 12 óránként"
+],
+"n": "Szülésszel. Majd prednizolon 40-50 mg po., csökkentve."
+},
+{
+"h": "Felvéve",
+"d": [
+"Enoxaparin · 40 mg sc. 24 óránként"
+],
+"n": "Ha nincs ellenjavallat."
+}
+],
+"warn": [
+"Glükóz tiamin nélkül: Wernicke",
+"A Na⁺ > 8-10 mEq/l korrekciója 24 óra alatt",
+"Prometazin iv.: szövetnecrosis",
+"Metoklopramid proklorperazinnal: dystonia"
+],
+"call": [
+"K⁺ < 3, zavartság, 2 l után sincs po. bevitel, vagy fogyás > 10% → felvétel",
+"Szemtünet vagy ataxia → ITO vagy neurológia, tiamin most"
+],
+"out": [
+"A folyadékot és a tablettát tolerálja",
+"K⁺ megismételve",
+"Po. antiemetikum rendszeresen, nem szükség szerint"
+],
+"kw": [
+"reggeli rosszullét",
+"terhességi hányás",
+"keton",
+"Wernicke"
+],
+"ref": "RCOG GTG 69 2024, ACOG PB 189 2018"
+},
+{
+"id": "178",
+"sp": "gine",
+"t": "Kismedencei gyulladás",
+"s": "Kismedencei fájdalom szexuálisan aktív nőnél, cervixérzékenységgel",
+"sev": "high",
+"k": [
+[
+"1 jel",
+"elég a kezeléshez"
+],
+[
+"14 nap",
+"mindig végig kell szedni"
+],
+[
+"72 óra",
+"kötelező kontroll"
+]
+],
+"ask": [
+"Előbb hCG",
+"Chlamydia- és gonorrhoea-PCR, HIV, syphilis",
+"Ultrahang: tuboovarialis tályog",
+"Vérkép, CRP, vizelet"
+],
+"pearl": "Elég a portiomozgatási, uterus- vagy adnexérzékenység. A bizonyosságra várás a termékenység rovására megy.",
+"steps": [
+{
+"h": "Ambuláns",
+"d": [
+"Ceftriaxon · 500 mg im., egyszeri adag",
+"Doxiciklin · 100 mg po. 12 óránként 14 napig",
+"Metronidazol · 500 mg po. 12 óránként 14 napig"
+],
+"n": "Ceftriaxon 1 g, ha ≥ 150 kg, és ahol ez a szokásos adag."
+},
+{
+"h": "Felvéve",
+"d": [
+"Ceftriaxon · 1 g iv. 30 perc alatt 24 óránként",
+"Doxiciklin · 100 mg po. vagy iv. 1-2 óra alatt 12 óránként",
+"Metronidazol · 500 mg po. vagy iv. 30 perc alatt 12 óránként"
+],
+"n": "Javulás után 24-48 órával váltás po.-ra, összesen 14 nap."
+},
+{
+"h": "Súlyos cefalosporinallergia",
+"d": [
+"Klindamicin · 900 mg iv. 30 perc alatt 8 óránként",
+"Gentamicin · 5 mg/kg iv. 30-60 perc alatt 24 óránként"
+],
+"n": "Majd doxiciklin, plusz metronidazol po."
+},
+{
+"h": "Tuboovarialis tályog",
+"d": [],
+"n": "Felvétel. Drenázs, ha ≥ 7-8 cm vagy 48-72 óra alatt nincs válasz."
+},
+{
+"h": "Fájdalom",
+"d": [
+"Ibuprofén · 400-600 mg po. 8 óránként"
+],
+"n": "Étkezés közben. Csak negatív hCG-nél."
+}
+],
+"warn": [
+"Doxiciklin terhességben: felvétel, más séma",
+"Az IUD azonnali eltávolítása: csak ha 48-72 óra alatt nincs válasz",
+"Az elmúlt 60 nap partnereinek kezeletlenül hagyása",
+"Elnézett appendicitis, torsio vagy méhen kívüli terhesség"
+],
+"call": [
+"Terhesség, tályog, hányás, láz > 38,5 °C vagy nincs válasz → felvétel",
+"Rupturált tályog vagy sepsis → azonnal műtét"
+],
+"out": [
+"hCG dokumentálva",
+"Partner kezelése megszervezve",
+"Nemi élet tilos, amíg mindketten be nem fejezik a kezelést"
+],
+"kw": [
+"PID",
+"petevezeték-gyulladás",
+"portiomozgatási fájdalom",
+"kismedencei fertőzés",
+"spirál"
+],
+"ref": "CDC STI Guidelines 2021, IUSTI 2017"
+},
+{
+"id": "179",
+"sp": "gine",
+"t": "Petefészek-torsio és cystaruptura",
+"s": "Hirtelen féloldali kismedencei fájdalom, gyakran hányással",
+"sev": "high",
+"k": [
+[
+"Doppler-áramlás",
+"nem zárja ki a torsiót"
+],
+[
+"≥ 5 cm",
+"petefészek vagy cysta: nagyobb kockázat"
+],
+[
+"< 6-8 óra",
+"a legjobb esély a petefészek megmentésére"
+]
+],
+"ask": [
+"hCG minden más előtt",
+"Kismedencei ultrahang: méret, cysta, szabad folyadék",
+"Vérkép 0 és 4-6 órakor, keresztpróba",
+"Antikoaguláns vagy vérzékenység?"
+],
+"pearl": "Hullámzó fájdalom hányással: intermittáló torsio. A szünet nem megnyugtató.",
+"steps": [
+{
+"h": "Fájdalom és hányás",
+"d": [
+"Ketorolak · 15-30 mg iv. 1 perc alatt",
+"Morfin · 0,05-0,1 mg/kg lassan iv.",
+"Ondanszetron · 4 mg iv. 2-5 perc alatt"
+],
+"n": "Ketorolakot ne, ha terhes, vérzik vagy hypotoniás."
+},
+{
+"h": "Torsio gyanúja",
+"d": [],
+"n": "Semmi szájon át, azonnali laparoszkópos detorsio. Sötét petefészket is őrizz meg."
+},
+{
+"h": "Cystaruptura, stabil, kevés folyadék",
+"d": [
+"Ibuprofén · 400-600 mg po. 8 óránként",
+"Paracetamol · 1 g po. 6-8 óránként, max. 4 g/nap"
+],
+"n": "Hemoglobin ismétlése 4-6 óra múlva. Ha stabil, hazaadható."
+},
+{
+"h": "Cystaruptura, vérzik",
+"d": [
+"Ringer-laktát · 500 ml iv. gyorsan, majd vér",
+"Tranexámsav · 1 g iv. 100 ml fiz. sóban 10 perc alatt"
+],
+"n": "Laparoszkópia, ha instabil, csökken a hemoglobin vagy nagy a haemoperitoneum."
+},
+{
+"h": "Warfarin mellett",
+"d": [
+"4F-PCC · 25-50 NE/kg iv. INR szerint",
+"K-vitamin · 10 mg iv. 100 ml fiz. sóban 30 perc alatt"
+],
+"n": "DOAC: lásd a felfüggesztés kártyát."
+}
+],
+"warn": [
+"Hazaadás, mert a Doppler áramlást mutat",
+"Kólikának vagy appendicitisnek nevezni kismedencei ultrahang nélkül",
+"Szabad folyadék és pozitív hCG: méhen kívüli terhesség",
+"Megfeledkezni a torsióról terhességben és petefészek-stimuláció után"
+],
+"call": [
+"Torsio gyanúja → azonnal nőgyógyászat, normális ultrahangnál is",
+"Sokk vagy hemoglobinesés ≥ 2 g/dl → műtő"
+],
+"out": [
+"hCG dokumentálva",
+"Második vizsgálat és hemoglobin",
+"Cystánál kontroll ultrahang 6-12 hét múlva"
+],
+"kw": [
+"adnextorsio",
+"petefészekcysta",
+"bevérzett cysta",
+"kismedencei fájdalom"
+],
+"ref": "ACOG CO 783 2019"
+},
+{
+"id": "180",
+"sp": "gine",
+"t": "Erős méhvérzés, nem terhes",
+"s": "Óránként ≥ 1 átázott betét, alvadék vagy anaemia, hCG negatív",
+"sev": "high",
+"k": [
+[
+"Előbb hCG",
+"mindig"
+],
+[
+"≥ 1 betét/óra",
+"2 órán át: erős"
+],
+[
+"≥ 45 év",
+"endometriumbiopszia"
+]
+],
+"ask": [
+"hCG, vérkép, ferritin",
+"INR, aPTI, TSH; von Willebrand, ha a menarche óta fennáll",
+"Feltárás: repedés, cervixlézió, idegentest",
+"Ultrahang; vércsoport, ha erős"
+],
+"pearl": "A menopauza utáni vérzés endometriumrák, amíg a biopszia mást nem mutat.",
+"steps": [
+{
+"h": "Sokk",
+"d": [
+"Ringer-laktát · 500 ml iv. gyorsan, majd vörösvérsejt"
+],
+"n": "Méhtamponád: Foley-katéter 30 ml-rel. Azonnal nőgyógyászat."
+},
+{
+"h": "Vérzéscsillapítás hormon nélkül",
+"d": [
+"Tranexámsav · 1-1,3 g po. 8 óránként, max. 5 napig",
+"vagy 10 mg/kg iv. (max. 600 mg) 100 ml fiz. sóban 10 perc alatt 8 óránként"
+],
+"n": "Aktív vagy korábbi thrombosisban ne."
+},
+{
+"h": "Súlyos, ösztrogén nem ellenjavallt",
+"d": [
+"Konjugált ösztrogének · 25 mg iv. 5 perc alatt 4-6 óránként, max. 24 óráig"
+],
+"n": "Majd progesztagén vagy kombinált tabletta. Adj antiemetikumot."
+},
+{
+"h": "Stabil, kaphat ösztrogént",
+"d": [
+"30-35 mcg etinilösztradiol-tartalmú tabletta · 1 tabletta po. 8 óránként 7 napig"
+],
+"n": "Majd naponta 1."
+},
+{
+"h": "Stabil, nem kaphat ösztrogént",
+"d": [
+"Medroxiprogeszteron · 20 mg po. 8 óránként 7 napig"
+],
+"n": "Vagy noretiszteron 5 mg po. 8 óránként 10 napig."
+},
+{
+"h": "Anaemia",
+"d": [
+"Elemi vas · 60-100 mg po. naponta vagy másnaponta"
+],
+"n": "Transzfúzió, ha a hemoglobin < 7 g/dl vagy tünetes."
+}
+],
+"warn": [
+"Ösztrogén thrombosisban, aurás migrénben, emlőrákban vagy ≥ 35 éves dohányosnál",
+"Tranexámsav ösztrogénnel: thrombosisveszély, szakorvosi döntés",
+"Hormon hCG nélkül",
+"Aszpirin a fájdalomra: több vérzés"
+],
+"call": [
+"Instabil, hemoglobin < 7 g/dl vagy 24 óra kezelés után is vérzik → nőgyógyászat, felvétel",
+"Postmenopauzális → biopszia 2 héten belül"
+],
+"out": [
+"Hazaadás előtt mérséklődött a vérzés",
+"Hemoglobin megismételve",
+"Írásos adagolási rend"
+],
+"kw": [
+"menorrhagia",
+"erős menstruáció",
+"mióma",
+"rendellenes méhvérzés",
+"vérszegénység"
+],
+"ref": "ACOG CO 557 2013, NICE NG88, FIGO"
+}
+]

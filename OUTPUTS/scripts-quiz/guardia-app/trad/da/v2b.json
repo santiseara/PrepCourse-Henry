@@ -1,0 +1,2555 @@
+[
+{
+"id": "074",
+"sp": "infecto",
+"t": "Sepsis: den første time",
+"s": "Infektion med organdysfunktion eller hypotension",
+"sev": "max",
+"k": [
+[
+"60 min",
+"til antibiotika ved shock"
+],
+[
+"30 ml/kg",
+"krystalloid på 3 timer"
+],
+[
+"≥ 65 mmHg",
+"middelarterietryk"
+]
+],
+"ask": [
+"Laktat",
+"To sæt bloddyrkninger før antibiotika",
+"Hæmatologi, kreatinin, bilirubin, koagulation, blodgas",
+"Urinstix og røntgen af thorax",
+"Find fokus: abdomen, hud, katetre, perineum"
+],
+"pearl": "Normal temperatur eller normalt blodtryk udelukker ikke sepsis.",
+"steps": [
+{
+"h": "Ilt ved SpO₂ < 92 %; to PVK",
+"d": []
+},
+{
+"h": "Antibiotika efter sandsynligt fokus",
+"d": [
+"Ukendt fokus: piperacillin-tazobactam · 4,5 g i.v. over 30 min",
+"ESBL-risiko eller svær penicillinallergi: meropenem · 1 g i.v.",
+"MRSA-risiko: tillæg vancomycin · 25-30 mg/kg i.v. (højst 3 g)"
+],
+"n": "Vancomycin ≤ 1 g/h. Må ikke forsinkes af dyrkninger."
+},
+{
+"h": "Hypotension eller laktat ≥ 4 mmol/l",
+"d": [
+"Balanceret krystalloid · 30 ml/kg i.v. inden for 3 timer"
+],
+"n": "I boli à 500 ml, revurdér efter hver."
+},
+{
+"h": "Fortsat MAP < 65: vent ikke",
+"d": [
+"Noradrenalin · 0,05-0,1 mcg/kg/min i.v."
+],
+"n": "8 mg i 250 ml glukose 5 % (32 mcg/ml). Start i underarmsvene. ≥ 65 år: mål 60-65 mmHg."
+},
+{
+"h": "Noradrenalin ≥ 0,25 mcg/kg/min i 4 timer",
+"d": [
+"Hydrocortison · 50 mg i.v. hver 6. time"
+],
+"n": "Tillæg vasopressin 0,03 IE/min."
+},
+{
+"h": "Drænér fokus",
+"d": [],
+"n": "Inden for 6 timer: absces, obstruktion, inficeret kateter, dødt væv."
+}
+],
+"warn": [
+"qSOFA alene til at udelukke",
+"At vente på CT, før der gives antibiotika",
+"Væske uden revurdering: lungeødem"
+],
+"call": [
+"Vasopressor, laktat ≥ 4 mmol/l eller påvirket bevidsthed → intensiv",
+"Drænerbart fokus → kirurg, urolog eller radiolog nu"
+],
+"out": [
+"Laktat efter 2-4 timer",
+"Diurese > 0,5 ml/kg/h",
+"Kapillærrespons ≤ 3 s",
+"Næste antibiotikadosis ordineret"
+],
+"kw": [
+"feber",
+"hypotension",
+"konfusion",
+"infektion",
+"septisk",
+"laktat"
+],
+"ref": "SSC 2026"
+},
+{
+"id": "075",
+"sp": "infecto",
+"t": "Akut bakteriel meningitis",
+"s": "Feber, hovedpine, nakkestivhed eller påvirket bevidsthed",
+"sev": "max",
+"k": [
+[
+"< 1 time",
+"til antibiotika"
+],
+[
+"Dexamethason",
+"før eller sammen med første dosis"
+],
+[
+"≥ 50 år",
+"tillæg ampicillin"
+]
+],
+"ask": [
+"To sæt bloddyrkninger",
+"Lumbalpunktur, hvis ingen kontraindikation",
+"Hæmatologi, glukose, koagulation, laktat",
+"CT først kun ved fokale udfald, nyopståede kramper, GCS < 10-12, papilødem eller immunsuppression"
+],
+"pearl": "Hvis noget forsinker punkturen: dyrkninger, dexamethason, antibiotika, derefter CT.",
+"steps": [
+{
+"h": "Glukokortikoid",
+"d": [
+"Dexamethason · 10 mg i.v., derefter hver 6. time i 4 dage"
+],
+"n": "Stop, hvis det ikke er pneumokokker eller H. influenzae."
+},
+{
+"h": "Cefalosporin",
+"d": [
+"Ceftriaxon · 2 g i.v. hver 12. time"
+],
+"n": "I 100 ml NaCl 0,9 % over 30 min."
+},
+{
+"h": "Mulige resistente pneumokokker",
+"d": [
+"Vancomycin · 25-30 mg/kg i.v. (højst 3 g)",
+"Derefter 15-20 mg/kg hver 8.-12. time"
+],
+"n": "≤ 1 g/h."
+},
+{
+"h": "≥ 50 år, gravid, alkohol eller immunsupprimeret",
+"d": [
+"Ampicillin · 2 g i.v. hver 4. time"
+],
+"n": "Dækker Listeria."
+},
+{
+"h": "Konfusion, kramper eller fokale tegn",
+"d": [
+"Aciclovir · 10 mg/kg i.v. hver 8. time"
+],
+"n": "Over 1 time, til HSV-PCR er negativ."
+},
+{
+"h": "Svær betalaktamallergi",
+"d": [
+"Meropenem · 2 g i.v. hver 8. time, efter specialistråd"
+],
+"n": "Erstatter ceftriaxon og ampicillin."
+}
+],
+"warn": [
+"At forsinke antibiotika for CT eller punktur",
+"Ceftriaxon 1 g: for lidt ved meningitis",
+"Klassisk triade hos under halvdelen: kræv den ikke"
+],
+"call": [
+"GCS ≤ 12, shock, kramper eller hurtigt spredende udslæt → intensiv",
+"Alle → indlæg; anmeld til Styrelsen for Patientsikkerhed ved meningokokker"
+],
+"out": [
+"Næste doser ordineret, inkl. dexamethason",
+"Dråbeisolation 24 timer",
+"Nære kontakter ved meningokokker: ciprofloxacin 500 mg p.o. én gang",
+"GCS hver time"
+],
+"kw": [
+"meningitis",
+"stiv nakke",
+"hovedpine",
+"petekkier",
+"lysskyhed"
+],
+"ref": "ESCMID 2016, NICE NG240"
+},
+{
+"id": "076",
+"sp": "infecto",
+"t": "Viral encefalitis",
+"s": "Feber med konfusion, adfærdsændring, kramper eller fokale udfald",
+"sev": "max",
+"k": [
+[
+"Aciclovir nu",
+"før MR og PCR"
+],
+[
+"Temporallappen",
+"typisk HSV-lokalisation"
+],
+[
+"> 24 timers konfusion",
+"tænk encefalitis"
+]
+],
+"ask": [
+"Glukose, elektrolytter, kreatinin, levertal",
+"CT, derefter MR",
+"Lumbalpunktur: celler, protein, glukose, PCR for HSV, VZV og enterovirus",
+"EEG ved fluktuation",
+"Hivtest, rejser, dyr, vesikler"
+],
+"pearl": "Feber plus mærkelig adfærd er ikke psykiatrisk, før CSV siger det.",
+"steps": [
+{
+"h": "Antiviral behandling straks",
+"d": [
+"Aciclovir · 10 mg/kg i.v. hver 8. time"
+],
+"n": "I 250 ml NaCl 0,9 % over 1 time (≤ 5 mg/ml). Idealvægt ved adipositas. 14-21 dage ved HSV."
+},
+{
+"h": "Beskyt nyrerne",
+"d": [
+"NaCl 0,9 % · 500 ml i.v."
+],
+"n": "Før eller sammen med dosis. CrCl 25-50: hver 12. time. CrCl 10-24: hver 24. time."
+},
+{
+"h": "Til bakteriel meningitis er udelukket",
+"d": [
+"Ceftriaxon · 2 g i.v. hver 12. time",
+"Dexamethason · 10 mg i.v. hver 6. time"
+],
+"n": "Tillæg ampicillin 2 g hver 4. time ved ≥ 50 år eller immunsuppression."
+},
+{
+"h": "Kramper",
+"d": [
+"Lorazepam · 4 mg i.v. over 2 min",
+"Levetiracetam · 60 mg/kg i.v. over 10-15 min (højst 4500 mg)"
+],
+"n": "Lorazepam kan gentages én gang efter 5 min."
+},
+{
+"h": "GCS ≤ 8: intubér",
+"d": [],
+"n": "Hovedgærde 30°."
+}
+],
+"warn": [
+"Hurtig aciclovir til en dehydreret patient: krystalnefropati",
+"At stoppe efter én tidlig negativ PCR: gentag punkturen efter 3-7 dage ved fortsat mistanke",
+"Normal CT eller CSV uden celler udelukker ikke HSV"
+],
+"call": [
+"Alle → indlæg; GCS < 13, kramper eller ødem → intensiv",
+"Negativ PCR og forværring → neurolog: autoimmun encefalitis"
+],
+"out": [
+"Næste aciclovirdosis ordineret",
+"Kreatinin dagligt",
+"GCS hver time"
+],
+"kw": [
+"encefalitis",
+"herpes",
+"konfusion",
+"kramper",
+"afasi",
+"feber"
+],
+"ref": "IDSA 2008, ABN/BIA 2012"
+},
+{
+"id": "077",
+"sp": "infecto",
+"t": "Ukompliceret cystitis",
+"s": "Dysuri og pollakisuri uden feber, flankesmerter eller graviditet",
+"sev": "mod",
+"k": [
+[
+"Ingen feber",
+"ingen flankesmerter"
+],
+[
+"3-5 dage",
+"er nok"
+],
+[
+"Ingen dyrkning",
+"ved typisk billede og første episode"
+]
+],
+"ask": [
+"Vaginalt udflåd eller kløe? En anden diagnose",
+"Urinstix kun ved tvivlsomme symptomer",
+"Graviditetstest",
+"Dyrkning hos mænd, gravide, ved recidiv eller behandlingssvigt",
+"Nylig antibiotika og allergier"
+],
+"pearl": "Dysuri uden udflåd hos en ung kvinde er cystitis i 9 af 10 tilfælde.",
+"steps": [
+{
+"h": "Førstevalg",
+"d": [
+"Nitrofurantoin (depot) · 100 mg p.o. hver 12. time, 5 dage",
+"eller fosfomycin · 3 g p.o., enkeltdosis"
+],
+"n": "Nitrofurantoin med mad; ikke ved eGFR < 45."
+},
+{
+"h": "Ved lokal resistens < 20 %",
+"d": [
+"Trimethoprim-sulfamethoxazol · 160/800 mg p.o. hver 12. time, 3 dage"
+],
+"n": "Eller pivmecillinam 400 mg p.o. hver 8. time, 3 dage, hvor det forhandles."
+},
+{
+"h": "Ingen af dem mulig",
+"d": [
+"Cefalexin · 500 mg p.o. hver 12. time, 5-7 dage"
+]
+},
+{
+"h": "Mænd",
+"d": [
+"Trimethoprim-sulfamethoxazol · 160/800 mg p.o. hver 12. time, 7 dage"
+],
+"n": "Send dyrkning. Ikke nitrofurantoin ved mulig prostatapåvirkning."
+},
+{
+"h": "Gravid",
+"d": [
+"Cefalexin · 500 mg p.o. hver 12. time, 7 dage"
+],
+"n": "Dyrk altid før og efter."
+},
+{
+"h": "Smerter",
+"d": [
+"Ibuprofen · 400 mg p.o. hver 8. time, 2-3 dage"
+],
+"n": "Ikke ved graviditet."
+}
+],
+"warn": [
+"Fluorquinolon ved simpel cystitis: skader sener, aorta, nerver",
+"At behandle bakteriuri uden symptomer hos ældre eller kateterbærere",
+"Trimethoprim-sulfamethoxazol med ACE-hæmmer, spironolacton eller warfarin: højt K⁺, blødning"
+],
+"call": [
+"Feber, flankesmerter eller opkastning → behandl som pyelonefritis",
+"Recidiverende eller vedvarende hæmaturi → urolog"
+],
+"out": [
+"Ikke gravid",
+"Interaktioner tjekket",
+"Kom igen ved feber, flankesmerter eller ingen bedring på 48 timer"
+],
+"kw": [
+"dysuri",
+"svie ved vandladning",
+"hyppig vandladning",
+"UVI",
+"blærebetændelse"
+],
+"ref": "IDSA 2011, EAU 2024, NICE NG109"
+},
+{
+"id": "078",
+"sp": "infecto",
+"t": "Pyelonefritis",
+"s": "Feber og flankesmerter, med eller uden urinvejssymptomer",
+"sev": "high",
+"k": [
+[
+"Feber + flanke",
+"klinisk diagnose"
+],
+[
+"7 dage",
+"normalt i alt"
+],
+[
+"Obstrueret?",
+"drænér inden for timer"
+]
+],
+"ask": [
+"Altid urinstix og urindyrkning",
+"Hæmatologi, kreatinin",
+"Graviditetstest",
+"Bloddyrkning og laktat ved sepsis",
+"Ultralyd ved sten, stærke smerter, nyrepåvirkning eller ingen respons efter 48-72 timer"
+],
+"pearl": "En pyelonefritis, der virker for syg, har en obstrueret nyre, til den er skannet.",
+"steps": [
+{
+"h": "Første dosis her, alle patienter",
+"d": [
+"Ceftriaxon · 1-2 g i.v. over 30 min"
+],
+"n": "I.m. muligt med lidocain 1 %: giv aldrig den blanding i.v."
+},
+{
+"h": "Hjem: stabil, tåler medicin p.o.",
+"d": [
+"Ciprofloxacin · 500 mg p.o. hver 12. time, 7 dage",
+"eller levofloxacin · 750 mg p.o. dagligt, 5 dage",
+"eller trimethoprim-sulfamethoxazol · 160/800 mg p.o. hver 12. time, 7 dage"
+],
+"n": "Det sidste kun ved følsomhed. Justér efter dyrkning."
+},
+{
+"h": "Indlæg: opkastning, gravid, ingen støtte",
+"d": [
+"Ceftriaxon · 1-2 g i.v. hver 24. time"
+],
+"n": "P.o., når patienten er feberfri og spiser."
+},
+{
+"h": "Sepsis",
+"d": [
+"Piperacillin-tazobactam · 4,5 g i.v. hver 6. time",
+"ESBL-risiko: meropenem · 1 g i.v. hver 8. time"
+],
+"n": "Plus sepsispakken."
+},
+{
+"h": "Smerter, feber, opkastning",
+"d": [
+"Paracetamol · 1 g p.o. eller i.v. hver 6. time",
+"Ondansetron · 4 mg i.v."
+]
+}
+],
+"warn": [
+"Ingen billeddiagnostik ved obstruktion eller sten: pyonefrose slår ihjel",
+"Nitrofurantoin eller fosfomycin: når ikke nyrevævet",
+"Fluorquinolon ved graviditet eller brugt inden for de seneste 12 måneder"
+],
+"call": [
+"Obstruktion eller absces → urolog nu",
+"Septisk shock → intensiv",
+"Gravid → indlæg, obstetriker"
+],
+"out": [
+"Dyrkning sendt",
+"Dosis p.o. tålt",
+"Aftalt, hvem der læser dyrkningssvaret efter 48-72 timer",
+"Kom igen ved feber > 72 timer"
+],
+"kw": [
+"flankesmerter",
+"feber",
+"nyrebækkenbetændelse",
+"UVI",
+"kulderystelser"
+],
+"ref": "IDSA 2025, EAU 2024"
+},
+{
+"id": "079",
+"sp": "infecto",
+"t": "Cellulitis og absces",
+"s": "Rød, varm, øm hud; pus eller ikke pus afgør behandlingen",
+"sev": "mod",
+"k": [
+[
+"Ingen pus",
+"streptokokker: betalaktam"
+],
+[
+"Pus",
+"drænér"
+],
+[
+"5 dage",
+"ved bedring"
+]
+],
+"ask": [
+"Marker randen med en pen",
+"Ultralyd: er der væske?",
+"Blodsukker; hæmatologi og kreatinin ved almen påvirkning",
+"Uforholdsmæssige smerter, krepitation, bullae?",
+"Dyrk pus"
+],
+"pearl": "To røde ben på samme tid er næsten aldrig cellulitis: tænk stase, ødem, dermatitis.",
+"steps": [
+{
+"h": "Absces > 2 cm: incidér og drænér",
+"d": [
+"Lidocain 1 % · op til 4,5 mg/kg infiltreret (højst 300 mg)"
+],
+"n": "Feltblokade rundt om, ikke indeni."
+},
+{
+"h": "Efter drænage, MRSA-dækning",
+"d": [
+"Trimethoprim-sulfamethoxazol · 160/800 mg p.o. hver 12. time, 5-7 dage",
+"eller doxycyclin · 100 mg p.o. hver 12. time, 5-7 dage"
+]
+},
+{
+"h": "Cellulitis, hjem",
+"d": [
+"Cefalexin · 500 mg p.o. hver 6. time, 5 dage",
+"eller flucloxacillin · 500-1000 mg p.o. hver 6. time, 5 dage"
+],
+"n": "Penicillinallergi: clindamycin 300-450 mg p.o. hver 8. time."
+},
+{
+"h": "Cellulitis, indlæg",
+"d": [
+"Cefazolin · 2 g i.v. hver 8. time"
+],
+"n": "P.o. ved bedring."
+},
+{
+"h": "Svær eller MRSA-risiko",
+"d": [
+"Vancomycin · 25 mg/kg i.v. (højst 3 g), derefter 15-20 mg/kg hver 8.-12. time"
+],
+"n": "≤ 1 g/h."
+},
+{
+"h": "Elevér ekstremiteten; behandl fodsvamp mellem tæerne",
+"d": []
+}
+],
+"warn": [
+"At overse nekrotiserende fasciitis: stærke smerter, anæstesi, lilla hud",
+"At overse dyb venetrombose, urinsyregigt eller septisk artrit",
+"Antibiotika alene ved absces"
+],
+"call": [
+"Sepsis, hurtig spredning eller svigt efter 48-72 timer → indlæg",
+"Absces på hånd, i ansigt, perianalt eller dybt → kirurg"
+],
+"out": [
+"Rand markeret og dateret",
+"Tetanus opdateret",
+"Kontrol om 48 timer",
+"Informeret: rødmen kan brede sig de første 24 timer"
+],
+"kw": [
+"rødt ben",
+"absces",
+"erysipelas",
+"pus",
+"MRSA",
+"hudinfektion"
+],
+"ref": "IDSA 2014, WHO AWaRe 2022, NICE NG141"
+},
+{
+"id": "080",
+"sp": "infecto",
+"t": "Nekrotiserende fasciitis",
+"s": "Stærke bløddelssmerter med toksisk påvirkning: kirurgisk akut",
+"sev": "max",
+"k": [
+[
+"Smerter > fund",
+"tidligste spor"
+],
+[
+"Operation < 6 timer",
+"redder liv og lemmer"
+],
+[
+"Clindamycin",
+"slår toksinet fra"
+]
+],
+"ask": [
+"Laktat, hæmatologi, kreatinin, CK, natrium, glukose",
+"Bloddyrkning",
+"CT kun hvis stabil og ved tvivl",
+"Diabetes, operation, skoldkopper, injektion, havvand?"
+],
+"pearl": "LRINEC-score < 6 eller CT uden luft udelukker det ikke.",
+"steps": [
+{
+"h": "Ring til kirurgen nu",
+"d": [],
+"n": "Før svarene."
+},
+{
+"h": "Bred dækning",
+"d": [
+"Piperacillin-tazobactam · 4,5 g i.v. hver 6. time",
+"eller meropenem · 1 g i.v. hver 8. time"
+],
+"n": "Første dosis over 30 min."
+},
+{
+"h": "MRSA-dækning",
+"d": [
+"Vancomycin · 25-30 mg/kg i.v. (højst 3 g), derefter 15-20 mg/kg hver 8.-12. time"
+],
+"n": "≤ 1 g/h."
+},
+{
+"h": "Stop toksinproduktionen",
+"d": [
+"Clindamycin · 900 mg i.v. hver 8. time"
+],
+"n": "I 100 ml over 30 min. Linezolid 600 mg i.v. hver 12. time kan erstatte både vancomycin og clindamycin."
+},
+{
+"h": "Shock",
+"d": [
+"Balanceret krystalloid · 30 ml/kg i.v.",
+"Noradrenalin · 0,05-0,1 mcg/kg/min i.v."
+],
+"n": "Titrér til MAP ≥ 65 mmHg."
+},
+{
+"h": "Havvand eller leversygdom: Vibrio",
+"d": [
+"Tillæg doxycyclin · 100 mg i.v. eller p.o. hver 12. time",
+"Tillæg ceftriaxon · 2 g i.v. dagligt"
+]
+}
+],
+"warn": [
+"Antibiotika og observation: mortaliteten stiger time for time",
+"At lade sig berolige af let påvirket hud eller manglende feber",
+"At overse Fournier: undersøg perineum"
+],
+"call": [
+"Mistanken alene → kirurg og operationsgang, intensivplads",
+"Ingen kirurg på stedet → antibiotika og straks overflytning"
+],
+"out": [
+"Tidspunkt for opkald til kirurg noteret",
+"Hudrand markeret, tjekkes hver 30. min",
+"Blod klar",
+"Re-eksploration inden for 24 timer planlagt"
+],
+"kw": [
+"nekrotiserende",
+"Fournier",
+"krepitation",
+"gasgangræn",
+"bullae",
+"stærke smerter"
+],
+"ref": "IDSA 2014, WSES 2022"
+},
+{
+"id": "081",
+"sp": "infecto",
+"t": "Febril neutropeni",
+"s": "Feber med neutrofile < 500, oftest efter kemoterapi",
+"sev": "max",
+"k": [
+[
+"≥ 38,3 °C",
+"én gang, eller ≥ 38,0 i 1 time"
+],
+[
+"< 500/mm³",
+"neutrofile"
+],
+[
+"60 min",
+"til antibiotika"
+]
+],
+"ask": [
+"Hæmatologi med differentialtælling",
+"To bloddyrkninger: hvert kateterlumen og en vene",
+"Laktat, kreatinin, levertal",
+"Urinstix, røntgen af thorax, viral PCR",
+"Mund, hud, kateter, perianalt"
+],
+"pearl": "Kemoterapi inden for 6 uger plus feber: antibiotika først, tælling senere.",
+"steps": [
+{
+"h": "Ét antipseudomonalt middel",
+"d": [
+"Cefepim · 2 g i.v. hver 8. time",
+"eller piperacillin-tazobactam · 4,5 g i.v. hver 6. time"
+],
+"n": "Første dosis over 30 min."
+},
+{
+"h": "Shock, tidligere ESBL eller abdominalt fokus",
+"d": [
+"Meropenem · 1 g i.v. hver 8. time"
+],
+"n": "Shock: overvej én dosis amikacin 15-20 mg/kg i.v. over 30-60 min."
+},
+{
+"h": "Kateter, hud eller pneumoni, MRSA, shock",
+"d": [
+"Tillæg vancomycin · 25-30 mg/kg i.v. (højst 3 g)"
+],
+"n": "≤ 1 g/h. Ikke rutinemæssigt."
+},
+{
+"h": "Svær penicillinallergi",
+"d": [
+"Aztreonam · 2 g i.v. hver 8. time + vancomycin"
+]
+},
+{
+"h": "Lav risiko: MASCC ≥ 21, stabil, intet fokus",
+"d": [
+"Ciprofloxacin · 750 mg p.o. hver 12. time",
+"Amoxicillin-clavulansyre · 875/125 mg p.o. hver 12. time"
+],
+"n": "Første dosis her, observér ≥ 4 timer, aftal med onkolog. Ikke ved quinolonprofylakse."
+}
+],
+"warn": [
+"Rektaltermometer, stikpille eller klyx: bakteriæmi",
+"At vente på neutrofiltallet",
+"Ingen pus og normalt røntgen udelukker ikke infektion"
+],
+"call": [
+"MASCC < 21, hypotension, nyt iltbehov → indlæg; shock → intensiv",
+"Alle → onkolog eller hæmatolog"
+],
+"out": [
+"Tid til antibiotika noteret",
+"Næste dosis ordineret",
+"Lav risiko: telefon, højst 1 time fra hospital, kontrol efter 24 timer"
+],
+"kw": [
+"kemoterapi",
+"feber",
+"neutropeni",
+"cancer",
+"leukæmi"
+],
+"ref": "IDSA 2010, ASCO/IDSA 2018, NICE CG151"
+},
+{
+"id": "082",
+"sp": "infecto",
+"t": "Mistanke om infektiøs endokarditis",
+"s": "Feber med klapsygdom, protese, device, injektionsmisbrug eller ny mislyd",
+"sev": "high",
+"k": [
+[
+"3 bloddyrkninger",
+"før antibiotika hvis stabil"
+],
+[
+"Feber + apopleksi",
+"tænk på det"
+],
+[
+"Langt PR",
+"aortarodsabsces"
+]
+],
+"ask": [
+"Tre sæt bloddyrkninger fra separate vener",
+"EKG: sammenlign PR-interval",
+"Ekkokardiografi: transtorakal, derefter transøsofageal",
+"Hæmatologi, CRP, kreatinin, urinstix",
+"Dato for protese, tandbehandling, injektion"
+],
+"pearl": "Stabil: dyrkninger først, antibiotika kan vente på teamet. Septisk eller i svigt: dyrkninger, behandl derefter straks.",
+"steps": [
+{
+"h": "Nativ klap, eller protese ≥ 12 måneder",
+"d": [
+"Ampicillin · 2 g i.v. hver 4. time",
+"Ceftriaxon · 2 g i.v. hver 12. time"
+],
+"n": "Dæk S. aureus ved akut forløb eller injektionsmisbrug: erstat ceftriaxon med flucloxacillin 2 g i.v. hver 4. time + gentamicin 3 mg/kg i.v. dagligt."
+},
+{
+"h": "Protese < 12 måneder eller nosokomiel",
+"d": [
+"Vancomycin · 15 mg/kg i.v. hver 12. time",
+"Gentamicin · 3 mg/kg i.v. dagligt",
+"Rifampicin · 300 mg p.o. eller i.v. hver 8. time"
+],
+"n": "Start rifampicin senere, efter specialistråd."
+},
+{
+"h": "Penicillinallergi, nativ klap",
+"d": [
+"Vancomycin · 15 mg/kg i.v. hver 12. time",
+"Gentamicin · 3 mg/kg i.v. dagligt"
+],
+"n": "Vancomycin ≤ 1 g/h."
+},
+{
+"h": "Hjerteinsufficiens",
+"d": [
+"Furosemid · 40 mg i.v."
+],
+"n": "Det betyder tidlig operation."
+},
+{
+"h": "Apopleksi",
+"d": [],
+"n": "CT-angiografi. Ingen trombolyse; overvej trombektomi."
+}
+],
+"warn": [
+"Antibiotika p.o. for uforklaret feber hos en klappatient: sterile dyrkninger",
+"At starte antikoagulation",
+"Negativ transtorakal ekko udelukker det ikke"
+],
+"call": [
+"Hjertesvigt, AV-blok, absces, embolier eller protese → hjertekirurg og intensiv",
+"Alle → indlæg, endokarditisteam"
+],
+"out": [
+"Dyrkninger mærket med tid og sted",
+"EKG dagligt",
+"Kreatinin og lægemiddelkoncentrationer"
+],
+"kw": [
+"endokarditis",
+"mislyd",
+"kunstig hjerteklap",
+"emboli",
+"feber af ukendt årsag"
+],
+"ref": "ESC 2023",
+"ecg": [
+[
+"AV-blok",
+"avb3"
+]
+]
+},
+{
+"id": "083",
+"sp": "infecto",
+"t": "Septisk artrit",
+"s": "Akut varmt, hævet led med nedsat bevægelighed",
+"sev": "high",
+"k": [
+[
+"Punktér først",
+"derefter antibiotika"
+],
+[
+"> 50.000/mm³",
+"leukocytter: mistænkeligt"
+],
+[
+"Timer tæller",
+"for brusken"
+]
+],
+"ask": [
+"Ledvæske: Gram, dyrkning, celletælling, krystaller",
+"To sæt bloddyrkninger",
+"Hæmatologi, CRP, kreatinin, urat",
+"Røntgen; ultralyd ved hofte",
+"Seksualanamnese: prøver fra svælg, uretra, cervix, rektum"
+],
+"pearl": "Krystaller udelukker ikke infektion: urinsyregigt og sepsis kan være i samme led.",
+"steps": [
+{
+"h": "Punktér gennem ren hud",
+"d": [
+"Lidocain 1 % · 2-5 ml kun i huden"
+],
+"n": "Antikoagulantia er ingen hindring."
+},
+{
+"h": "Grampositive, eller intet set",
+"d": [
+"Vancomycin · 25-30 mg/kg i.v. (højst 3 g), derefter 15-20 mg/kg hver 8.-12. time"
+],
+"n": "≤ 1 g/h. Område med lav MRSA: cefazolin 2 g i.v. hver 8. time eller flucloxacillin 2 g i.v. hver 6. time."
+},
+{
+"h": "Ældre, immunsupprimeret eller gramnegative",
+"d": [
+"Tillæg ceftriaxon · 2 g i.v. dagligt"
+],
+"n": "Pseudomonas-risiko: i stedet cefepim 2 g i.v. hver 8. time."
+},
+{
+"h": "Ung, seneskeder og pustler: gonokokker",
+"d": [
+"Ceftriaxon · 1 g i.v. dagligt",
+"Doxycyclin · 100 mg p.o. hver 12. time, 7 dage"
+],
+"n": "Doxycyclin, hvis klamydia ikke er udelukket."
+},
+{
+"h": "Drænér leddet",
+"d": [],
+"n": "Ortopædkirurg: gentagen punktur, artroskopi eller åbent. Hofte: operationsstuen."
+},
+{
+"h": "Smerter",
+"d": [
+"Paracetamol · 1 g p.o. eller i.v. hver 6. time",
+"Morfin · 2-4 mg i.v., titrér"
+]
+}
+],
+"warn": [
+"Antibiotika før punktur hos en stabil patient",
+"Lavt celletal udelukker det ikke",
+"Ledprotese: punktér ikke i akutmodtagelsen, ring til ortopædkirurg"
+],
+"call": [
+"Alle → ortopædkirurg nu, indlæg",
+"Sepsis → forsink ikke antibiotika, intensiv"
+],
+"out": [
+"Ledvæske i laboratoriet, krystaller bestilt",
+"Leddet i skinne",
+"Næste dosis ordineret"
+],
+"kw": [
+"varmt led",
+"hævet knæ",
+"urinsyregigt",
+"artrit",
+"gonokokker"
+],
+"ref": "SANJO 2023 (EBJIS), BSR 2006"
+},
+{
+"id": "084",
+"sp": "infecto",
+"t": "Influenza og COVID-19 hos voksne i risikogruppen",
+"s": "Viral luftvejsinfektion med risiko pga. alder, sygdom eller graviditet",
+"sev": "mod",
+"k": [
+[
+"< 48 timer",
+"bedst for influenzamidler"
+],
+[
+"≤ 5 dage",
+"antiviral mod COVID p.o."
+],
+[
+"SpO₂ < 94 %",
+"indlæg og behandl"
+]
+],
+"ask": [
+"SpO₂ i hvile og ved gang",
+"Test for influenza og SARS-CoV-2",
+"Kreatinin/eGFR",
+"Al aktuel medicin: interaktioner med ritonavir",
+"Røntgen af thorax ved hypoksi eller krepitationer"
+],
+"pearl": "Højrisiko eller indlagt: oseltamivir på mistanke, også efter 48 timer.",
+"steps": [
+{
+"h": "Influenza",
+"d": [
+"Oseltamivir · 75 mg p.o. hver 12. time, 5 dage"
+],
+"n": "CrCl 31-60: 30 mg hver 12. time. CrCl 11-30: 30 mg dagligt."
+},
+{
+"h": "Influenza, ambulant, enkeltdosis",
+"d": [
+"Baloxavir · 40 mg p.o.; 80 mg hvis ≥ 80 kg"
+],
+"n": "Ikke ved graviditet. Undgå sammen med mejeriprodukter eller antacida."
+},
+{
+"h": "COVID-19 med høj risiko, ikke hypoksisk, ≤ 5 dage",
+"d": [
+"Nirmatrelvir/ritonavir · 300/100 mg p.o. hver 12. time, 5 dage"
+],
+"n": "eGFR 30-59: 150/100 mg hver 12. time. eGFR < 30: 300/100 mg én gang på dag 1, derefter 150/100 mg dagligt i 4 dage."
+},
+{
+"h": "Interaktion forhindrer det, ≤ 7 dage",
+"d": [
+"Remdesivir · 200 mg i.v., derefter 100 mg i.v. dagligt i 2 dage"
+],
+"n": "Over 30-120 min."
+},
+{
+"h": "COVID-19 med iltbehov",
+"d": [
+"Dexamethason · 6 mg p.o. eller i.v. dagligt, op til 10 dage",
+"Enoxaparin · 40 mg s.c. dagligt"
+],
+"n": "Mål SpO₂ 92-96 %."
+}
+],
+"warn": [
+"Dexamethason ved COVID-19 uden hypoksi: skader",
+"Nirmatrelvir/ritonavir med simvastatin, amiodaron, rivaroxaban, tacrolimus: tjek hvert lægemiddel",
+"Antibiotika uden tegn på bakteriel pneumoni",
+"Ny feber efter bedring: stafylokokpneumoni"
+],
+"call": [
+"SpO₂ < 94 %, respirationsfrekvens > 24, konfusion → indlæg",
+"Stigende iltbehov → intensiv"
+],
+"out": [
+"SpO₂ ved gang noteret",
+"Dosis justeret efter nyrefunktion",
+"Kom igen ved åndenød, brystsmerter, konfusion"
+],
+"kw": [
+"influenza",
+"COVID",
+"hoste",
+"feber",
+"oseltamivir",
+"Paxlovid"
+],
+"ref": "WHO 2024, IDSA 2018, IDSA COVID-19 2024"
+},
+{
+"id": "085",
+"sp": "infecto",
+"t": "Svær malaria",
+"s": "Malaria med organsvigt eller parasitæmi > 10 % (≥ 5 % hos ikke-immune)",
+"sev": "max",
+"k": [
+[
+"2,4 mg/kg",
+"artesunat i.v."
+],
+[
+"0, 12, 24 timer",
+"de første tre doser"
+],
+[
+"Glukose",
+"tjek det nu"
+]
+],
+"ask": [
+"Tykt og tyndt blodudstryg med % parasitæmi, hurtigtest",
+"Blodsukker, blodgas, laktat",
+"Hæmatologi, kreatinin, bilirubin",
+"Bloddyrkning",
+"Graviditetstest, G6PD, vægt, besøgte lande"
+],
+"pearl": "Enhver feber efter tropeophold er malaria, til tre udstryg er negative over 48-72 timer.",
+"steps": [
+{
+"h": "Uden forsinkelse",
+"d": [
+"Artesunat · 2,4 mg/kg i.v. til tiden 0, 12 og 24 timer, derefter dagligt"
+],
+"n": "Langsom bolus over 1-2 min, frisk opløst. Mindst 24 timer, højst 7 dage."
+},
+{
+"h": "Haves artesunat ikke",
+"d": [
+"Artemether · 3,2 mg/kg i.m., derefter 1,6 mg/kg dagligt",
+"eller quinindihydrochlorid · 20 mg salt/kg i.v. over 4 timer, derefter 10 mg salt/kg hver 8. time"
+],
+"n": "Quinin i glukose 5 %, hver dosis over 4 timer, med EKG. Ingen mætningsdosis ved nylig quinin eller mefloquin."
+},
+{
+"h": "Hypoglykæmi",
+"d": [
+"Glukose 10 % · 150-200 ml i.v."
+],
+"n": "Derefter glukoseinfusion."
+},
+{
+"h": "Kramper",
+"d": [
+"Lorazepam · 4 mg i.v. over 2 min"
+]
+},
+{
+"h": "Shock eller mulig sepsis",
+"d": [
+"Ceftriaxon · 2 g i.v. dagligt",
+"Balanceret krystalloid · 250-500 ml i.v."
+]
+},
+{
+"h": "Parasitæmi ≤ 1 % og spiser",
+"d": [
+"Artemether-lumefantrin · 80/480 mg p.o."
+],
+"n": "Start 8-24 timer efter sidste artesunat: 0 og 8 timer, derefter to gange dagligt. 3 dage (WHO); falciparum 5 dage, 10 doser (CDC 2026)."
+}
+],
+"warn": [
+"At vente på arten før første dosis",
+"Rigelig væske: lungeødem",
+"Quinin som i.v. bolus: dødelig hypotension og hypoglykæmi"
+],
+"call": [
+"Alle → intensiv og infektionsmediciner",
+"Anuri eller refraktær acidose → dialyse"
+],
+"out": [
+"Blodsukker hver 1.-4. time",
+"Parasitæmi hver 12. time",
+"Hb ugentligt i 4 uger: sen hæmolyse",
+"Primaquin ved vivax eller ovale, efter G6PD"
+],
+"kw": [
+"malaria",
+"rejse",
+"feber",
+"falciparum",
+"Afrika",
+"ikterus"
+],
+"ref": "WHO 2025, CDC 2026"
+},
+{
+"id": "086",
+"sp": "infecto",
+"t": "Tetanus",
+"s": "Trismus, rigiditet og smertefulde spasmer ved klar bevidsthed",
+"sev": "max",
+"k": [
+[
+"Klinisk",
+"ingen test bekræfter det"
+],
+[
+"500 IE i.m.",
+"humant immunglobulin"
+],
+[
+"Luftvej",
+"laryngospasme slår ihjel"
+]
+],
+"ask": [
+"Sår eller injektion, vaccinationsanamnese",
+"Blodgas, CK, kreatinin, K⁺",
+"Calcium: udeluk tetani",
+"EKG",
+"Antipsykotikum eller metoclopramid? Dystoni. Stryknin?"
+],
+"pearl": "Klar bevidsthed med spasmer udløst af lyd eller berøring: tetanus, ikke epilepsi.",
+"steps": [
+{
+"h": "Roligt mørkt rum; luftvejsudstyr klar",
+"d": [],
+"n": "Intubér tidligt, hvis spasmer påvirker respirationen; planlæg trakeostomi."
+},
+{
+"h": "Neutralisér toksinet",
+"d": [
+"Humant tetanusimmunglobulin · 500 IE i.m., enkeltdosis"
+],
+"n": "Før du rører såret. Haves det ikke: IVIG 200-400 mg/kg."
+},
+{
+"h": "Kontrollér spasmer",
+"d": [
+"Diazepam · 5-10 mg langsomt i.v., gentag til effekt",
+"eller midazolaminfusion, titreret på intensiv"
+],
+"n": "Store døgndoser er almindelige."
+},
+{
+"h": "Autonom storm eller vedvarende spasmer",
+"d": [
+"Magnesiumsulfat · 5 g i.v. over 20 min, derefter 2-3 g/h"
+],
+"n": "Reducér ved ophævet patellarrefleks eller nyresvigt."
+},
+{
+"h": "Fjern kilden",
+"d": [
+"Metronidazol · 500 mg i.v. hver 6. time, 7-10 dage"
+],
+"n": "Hver over 20-30 min. Derefter bred debridering."
+},
+{
+"h": "Vaccinér",
+"d": [
+"Tetanusvaccine · 0,5 ml i.m."
+],
+"n": "Et andet sted; sygdommen giver ingen immunitet."
+}
+],
+"warn": [
+"Propranolol alene mod hypertension: pludselig død",
+"Magnesium med sedativa uden luftvejsberedskab",
+"At debridere før immunglobulin",
+"At udskrive trismus som et tandproblem"
+],
+"call": [
+"Alle → intensiv",
+"Utilstrækkelig ventilation → intubér, relaksér med et ikke-depolariserende middel"
+],
+"out": [
+"Reflekser og respirationsfrekvens hver time",
+"Kontinuerligt blodtryk",
+"CK og K⁺ dagligt",
+"Vaccinationsserie planlagt"
+],
+"kw": [
+"trismus",
+"mundklemme",
+"spasmer",
+"opisthotonus",
+"sår"
+],
+"ref": "WHO 2010, CDC 2025"
+},
+{
+"id": "087",
+"sp": "infecto",
+"t": "Hiv-posteksponeringsprofylakse",
+"s": "Mulig hiv-eksposition for under 72 timer siden",
+"sev": "high",
+"k": [
+[
+"< 72 timer",
+"derefter ingen effekt"
+],
+[
+"28 dage",
+"fuld kur"
+],
+[
+"Første dosis nu",
+"før prøvesvar"
+]
+],
+"ask": [
+"Ekspositionstype og tidspunkt",
+"Kilde: status, virusmængde, behandling",
+"Hiv-hurtigtest (antigen/antistof)",
+"Kreatinin, levertal, hepatitis B og C",
+"Graviditetstest; syfilis, gonoré, klamydia ved seksuel eksposition"
+],
+"pearl": "Giv første dosis ved triagen, papirarbejdet senere.",
+"steps": [
+{
+"h": "Vask",
+"d": [
+"Vand og sæbe; øjne eller mund med vand eller NaCl"
+],
+"n": "Klem ikke, brug ikke klorin."
+},
+{
+"h": "Er det indiceret?",
+"d": [],
+"n": "Ja: anal, vaginal, kanyle- eller slimhindekontakt med blod eller genitalsekret fra positiv eller ukendt højrisikokilde. Nej: urin, spyt, intakt hud, eller seksuel kilde med umålelig virusmængde."
+},
+{
+"h": "Førstevalg, 28 dage",
+"d": [
+"Bictegravir/emtricitabin/tenofoviralafenamid · 50/200/25 mg p.o. dagligt",
+"eller dolutegravir · 50 mg p.o. dagligt + tenofovirdisoproxil/emtricitabin · 300/200 mg p.o. dagligt (300 mg fumarat = 245 mg disoproxil)"
+],
+"n": "CrCl < 50: undgå fuld dosis tenofovirdisoproxil. CrCl < 30: specialist."
+},
+{
+"h": "Hepatitis B",
+"d": [
+"Vaccine · 1 voksendosis i.m."
+],
+"n": "Hvis ikke immun. Tillæg hepatitis B-immunglobulin 0,06 ml/kg i.m., hvis kilden er positiv."
+},
+{
+"h": "Seksuelt overgreb",
+"d": [
+"Ceftriaxon · 500 mg i.m.",
+"Doxycyclin · 100 mg p.o. hver 12. time, 7 dage",
+"Metronidazol · 500 mg p.o. hver 12. time, 7 dage"
+],
+"n": "Plus nødprævention."
+}
+],
+"warn": [
+"Regime med to midler: brug tre",
+"Calcium, jern, antacida samtidig: blokerer optagelsen",
+"Brat ophør ved hepatitis B: opblussen"
+],
+"call": [
+"Graviditet, nyresygdom eller kilde med resistent virus → hiv-specialist nu"
+],
+"out": [
+"Første dosis taget",
+"Alle 28 dage udleveret",
+"Hivtest efter 4-6 og 12 uger",
+"Tilbyd PrEP bagefter"
+],
+"kw": [
+"stikuheld",
+"seksuelt overgreb",
+"hiv",
+"PEP",
+"eksposition",
+"kondomet sprang"
+],
+"ref": "CDC 2025, WHO 2024"
+},
+{
+"id": "088",
+"sp": "gastro",
+"t": "Øvre GI-blødning, ikke-varicøs",
+"s": "Hæmatemese eller melæna uden mistanke om portal hypertension",
+"sev": "high",
+"k": [
+[
+"Hb < 7 g/dl",
+"transfundér"
+],
+[
+"≤ 24 timer",
+"endoskopi"
+],
+[
+"Score 0-1",
+"Glasgow-Blatchford: hjem"
+]
+],
+"ask": [
+"Puls, blodtryk, shock-indeks",
+"Hæmatologi, karbamid, kreatinin, koagulation, laktat",
+"Blodtype og forlig",
+"EKG ved over 50 eller hjertesyg",
+"NSAID, ASA, antikoagulantia, leversygdom?"
+],
+"pearl": "Tidlig hæmoglobin kan være normal ved massiv blødning. Stol på puls og laktat.",
+"steps": [
+{
+"h": "To store PVK, fastende",
+"d": [
+"Balanceret krystalloid · 500 ml i.v. ved hypotension"
+],
+"n": "Derefter tidligt blod, ikke litervis af væske."
+},
+{
+"h": "Transfundér",
+"d": [
+"Erytrocytter · mål Hb 7-9 g/dl"
+],
+"n": "Hjertesygdom: grænse 8 g/dl. Ekssangvinerende: massiv transfusion."
+},
+{
+"h": "Syrehæmning",
+"d": [
+"Pantoprazol · 80 mg i.v. over 5 min",
+"Derefter 8 mg/h, eller 40 mg i.v. hver 12. time"
+],
+"n": "80 mg i 100 ml NaCl 0,9 % = 0,8 mg/ml, 10 ml/h."
+},
+{
+"h": "Tøm ventriklen",
+"d": [
+"Erythromycin · 250 mg i.v. over 20-30 min"
+],
+"n": "30-120 min før endoskopi. Tjek QT."
+},
+{
+"h": "I AK-behandling",
+"d": [],
+"n": "Pausér. Revertér kun ved livstruende blødning. Trombocytter < 50.000/mm³ og blødning: transfundér."
+},
+{
+"h": "Endoskopi efter resuscitering",
+"d": [],
+"n": "Inden for 24 timer; før, hvis ustabil trods resuscitering."
+}
+],
+"warn": [
+"Tranexamsyre: ingen effekt, flere tromboser",
+"At udskrive melæna, fordi Hb er normal",
+"At udsætte endoskopi pga. INR < 2,5",
+"At pausere ASA som sekundær profylakse i mere end 3-5 dage"
+],
+"call": [
+"Shock, fortsat hæmatemese → intensiv, endoskopi nu, intubér ved truet luftvej",
+"Mislykket endoskopi → interventionsradiolog eller kirurg",
+"Tidligere aortagraft → CT-angiografi, karkirurg"
+],
+"out": [
+"Hb hver 4.-6. time",
+"Forligte portioner klar",
+"Plan ved reblødning noteret",
+"H. pylori-test bestilt"
+],
+"kw": [
+"melæna",
+"hæmatemese",
+"mavesår",
+"sort afføring",
+"NSAID"
+],
+"ref": "ESGE 2021, ACG 2021"
+},
+{
+"id": "089",
+"sp": "gastro",
+"t": "Varicøs blødning",
+"s": "Øvre GI-blødning ved kendt eller mistænkt cirrose",
+"sev": "max",
+"k": [
+[
+"Lægemiddel først",
+"før endoskopi"
+],
+[
+"≤ 12 timer",
+"endoskopi"
+],
+[
+"Hb 7-8 g/dl",
+"overskrid ikke"
+]
+],
+"ask": [
+"Hæmatologi, koagulation, kreatinin, Na⁺, bilirubin",
+"Blodtype og forlig",
+"Laktat, bloddyrkning",
+"Ascites? Diagnostisk punktur",
+"Bevidsthed, Child-Pugh-score"
+],
+"pearl": "Vasoaktivt middel og antibiotika på mistanke: begge mindsker dødeligheden.",
+"steps": [
+{
+"h": "Luftvej",
+"d": [],
+"n": "Intubér ved massiv hæmatemese eller døsighed."
+},
+{
+"h": "Restriktiv transfusion",
+"d": [
+"Erytrocytter ved Hb < 7 g/dl"
+],
+"n": "Mål 7-8. Krystalloid 250-500 ml kun ved hypotension."
+},
+{
+"h": "Vasoaktivt middel, ét af disse",
+"d": [
+"Octreotid · 50 mcg i.v. bolus, derefter 50 mcg/h",
+"eller terlipressin · 2 mg i.v. hver 4. time (1 mg hvis < 50 kg)",
+"eller somatostatin · 250 mcg i.v. bolus, derefter 250 mcg/h"
+],
+"n": "2-5 dage. Octreotid 500 mcg i 250 ml = 25 ml/h."
+},
+{
+"h": "Antibiotika",
+"d": [
+"Ceftriaxon · 1 g i.v. hver 24. time, op til 7 dage"
+]
+},
+{
+"h": "Før endoskopi",
+"d": [
+"Erythromycin · 250 mg i.v. over 20-30 min"
+],
+"n": "30-120 min før. Tjek QT."
+},
+{
+"h": "Forebyg encefalopati",
+"d": [
+"Lactulose · 30 ml p.o. eller i sonde hver 6.-8. time"
+],
+"n": "Mål 2-3 bløde afføringer om dagen."
+}
+],
+"warn": [
+"Overtransfusion: øger portaltrykket, reblødning",
+"Plasma for at korrigere INR: nytteløst og øger volumen",
+"Terlipressin ved SpO₂ < 90 %, koronar- eller ekstremitetsiskæmi: kontraindiceret",
+"Betablokker under aktiv blødning"
+],
+"call": [
+"Alle → intensiv og endoskopi",
+"Ukontrolleret → ballon ≤ 24 timer eller øsofagusstent, derefter TIPS",
+"Child-Pugh C 10-13, eller B > 7 med aktiv blødning → forebyggende TIPS inden for 72 timer"
+],
+"out": [
+"Hb hver 4.-6. time",
+"SpO₂, EKG og Na⁺ under terlipressin",
+"Betablokker planlagt efter dag 2-5"
+],
+"kw": [
+"cirrose",
+"hæmatemese",
+"varicer",
+"portal hypertension",
+"alkohol"
+],
+"ref": "Baveno VII 2022, AASLD 2024"
+},
+{
+"id": "090",
+"sp": "gastro",
+"t": "Nedre GI-blødning",
+"s": "Frisk blod eller koagler per rectum",
+"sev": "high",
+"k": [
+[
+"Shock-indeks ≥ 1",
+"CT-angiografi nu"
+],
+[
+"Oakland ≤ 8",
+"sikker at sende hjem"
+],
+[
+"1 af 7",
+"har øvre GI-kilde"
+]
+],
+"ask": [
+"Puls, blodtryk, shock-indeks",
+"Rektal eksploration og anoskopi",
+"Hæmatologi, kreatinin, koagulation, laktat",
+"Blodtype og forlig",
+"NSAID, trombocythæmmer, antikoagulantia?"
+],
+"pearl": "Rødt blod med hypotension: tænk øvre GI først, og led efter den.",
+"steps": [
+{
+"h": "Ustabil",
+"d": [
+"Balanceret krystalloid · 500 ml i.v.",
+"Erytrocytter tidligt"
+],
+"n": "Derefter CT-angiografi under blødning, embolisering hvis positiv."
+},
+{
+"h": "Transfundér",
+"d": [
+"Erytrocytter ved Hb < 7 g/dl"
+],
+"n": "Hjertesygdom: < 8 g/dl."
+},
+{
+"h": "Mistanke om øvre kilde",
+"d": [
+"Pantoprazol · 80 mg i.v. over 5 min"
+],
+"n": "Gastroskopi først."
+},
+{
+"h": "I AK-behandling",
+"d": [],
+"n": "Pausér. Livstruende: revertér efter kortet om revertering af antikoagulantia."
+},
+{
+"h": "Stabil, indlagt: koloskopi",
+"d": [
+"Macrogol · 4 l p.o. over 3-4 timer"
+],
+"n": "Ikke akut: under indlæggelsen. Risiko for opkastning: i sonde, hovedet hævet."
+},
+{
+"h": "Oakland ≤ 8, blødning stoppet",
+"d": [],
+"n": "Hjem; ambulant koloskopi inden for 2 uger ved over 50 år eller alarmsymptomer."
+}
+],
+"warn": [
+"At give hæmorider skylden uden undersøgelse",
+"Tranexamsyre: ingen effekt",
+"At genoptage NSAID efter divertikelblødning",
+"Uforholdsmæssige smerter plus blod: iskæmi, CT nu"
+],
+"call": [
+"Shock-indeks ≥ 1 eller > 4 portioner → intensiv og interventionsradiolog",
+"Aortagraft → karkirurg",
+"Mislykket embolisering → kirurg"
+],
+"out": [
+"Hb hver 6. time",
+"Afføringer registreret",
+"ASA som sekundær profylakse fortsat",
+"Dato for genoptagelse af antikoagulantia, normalt senest dag 7"
+],
+"kw": [
+"rektalblødning",
+"hæmatokezi",
+"divertikler",
+"hæmorider",
+"colitis"
+],
+"ref": "ACG 2023, BSG 2019, ESGE 2021"
+},
+{
+"id": "091",
+"sp": "gastro",
+"t": "Akut pankreatitis",
+"s": "Epigastriesmerter med lipase ≥ 3 gange normalen",
+"sev": "high",
+"k": [
+[
+"2 af 3",
+"smerter, lipase × 3, billeddiagnostik"
+],
+[
+"1,5 ml/kg/h",
+"væske, ikke mere"
+],
+[
+"24-48 timer",
+"begynd at spise"
+]
+],
+"ask": [
+"Lipase (én gang: gentag ikke)",
+"Levertal, bilirubin, calcium, triglycerider",
+"Hæmatologi, karbamid, kreatinin, blodgas med laktat",
+"Ultralyd af galdeveje",
+"EKG; røntgen af thorax"
+],
+"pearl": "Sværhedsgraden afgøres over 48 timer, ikke af lipaseværdien. Følg karbamid, hæmatokrit og respiration.",
+"steps": [
+{
+"h": "Væske, moderat",
+"d": [
+"Ringer-laktat · 10 ml/kg i.v. over 2 timer ved dehydrering",
+"Derefter 1,5 ml/kg/h i.v."
+],
+"n": "Revurdér efter 12, 24, 48 timer. Stop ved overhydrering."
+},
+{
+"h": "Smerter",
+"d": [
+"Paracetamol · 1 g i.v. hver 6. time",
+"Morfin · 2-4 mg i.v. hver 5.-10. min, titrér"
+],
+"n": "Opioider er sikre her."
+},
+{
+"h": "Opkastning",
+"d": [
+"Ondansetron · 4 mg i.v. hver 8. time"
+]
+},
+{
+"h": "Tidlig ernæring",
+"d": [],
+"n": "Fedtfattig fast kost efter tolerance. Ikke muligt dag 3-5: nasogastrisk sonde, ikke parenteralt."
+},
+{
+"h": "Kolangitis",
+"d": [
+"Piperacillin-tazobactam · 4,5 g i.v. hver 6. time"
+],
+"n": "ERCP inden for 24 timer."
+},
+{
+"h": "Triglycerider > 1000 mg/dl (11,3 mmol/l)",
+"d": [
+"Hurtigtvirkende insulin · 0,1 IE/kg/h i.v. + glukose 5-10 %"
+],
+"n": "Ved hyperglykæmi eller svær. K⁺ og blodsukker hver time."
+}
+],
+"warn": [
+"Aggressiv hydrering: respirationssvigt uden gevinst",
+"Profylaktisk antibiotika, også ved nekrose",
+"CT på dag 1, hvis diagnosen er klar",
+"At overse inferiort infarkt, perforeret ulcus, aneurisme"
+],
+"call": [
+"Organsvigt > 48 timer, SpO₂ < 90 %, shock → intensiv",
+"Galdesten → kirurg: kolecystektomi under samme indlæggelse"
+],
+"out": [
+"Diurese > 0,5 ml/kg/h",
+"Karbamid, hæmatokrit, kreatinin efter 12-24 timer",
+"SpO₂ hver 4. time",
+"Tromboseprofylakse startet"
+],
+"kw": [
+"epigastriesmerter",
+"lipase",
+"galdesten",
+"alkohol",
+"opkastning"
+],
+"ref": "ACG 2024, WSES 2019, AGA 2018"
+},
+{
+"id": "092",
+"sp": "gastro",
+"t": "Akut gastroenteritis med dehydrering",
+"s": "Akut diarré og opkastning med væsketab",
+"sev": "mod",
+"k": [
+[
+"P.o. først",
+"hvis patienten kan synke"
+],
+[
+"Blod eller feber",
+"dyrkning, ingen loperamid"
+],
+[
+"Lav diurese",
+"moderat dehydrering"
+]
+],
+"ask": [
+"Værdier, vægt",
+"K⁺, Na⁺, kreatinin ved moderat dehydrering eller ældre",
+"Glukose",
+"Fæcesdyrkning/PCR ved blod, feber, > 7 dage eller udbrud",
+"Antibiotika de seneste 3 måneder? C. difficile"
+],
+"pearl": "Opkastning uden diarré: ileus, infarkt, ketoacidose, graviditet?",
+"steps": [
+{
+"h": "Let til moderat",
+"d": [
+"Oral rehydreringsvæske · 2-4 l over 4 timer i små slurke"
+],
+"n": "Derefter 200-400 ml efter hver tynd afføring."
+},
+{
+"h": "Opkastning",
+"d": [
+"Ondansetron · 4-8 mg p.o. eller 4 mg i.v. over 2-5 min"
+],
+"n": "Prøv p.o. igen efter 20-30 min."
+},
+{
+"h": "Svær eller shock",
+"d": [
+"Ringer-laktat · 30 ml/kg i.v. på 30 min",
+"Derefter 70 ml/kg over 2,5 timer"
+],
+"n": "Koleralignende tab. Ældre eller hjertesyge: boli à 500 ml og revurdér."
+},
+{
+"h": "Lavt K⁺",
+"d": [
+"Kaliumchlorid · 20-40 mEq p.o."
+],
+"n": "Ved < 3,0: i.v., ≤ 10 mEq/h."
+},
+{
+"h": "Vandig, ingen feber eller blod",
+"d": [
+"Loperamid · 4 mg p.o., derefter 2 mg efter hver afføring"
+],
+"n": "Højst 16 mg/døgn, 2 dage."
+},
+{
+"h": "Dysenteri eller svær rejsediarré",
+"d": [
+"Azithromycin · 1 g p.o. enkeltdosis, eller 500 mg dagligt i 3 dage"
+]
+}
+],
+"warn": [
+"Antibiotika eller loperamid ved mistanke om STEC (E. coli O157): hæmolytisk uræmisk syndrom",
+"At kalde smerter hos ældre gastroenteritis: iskæmi",
+"ACE-hæmmer, diuretikum, metformin, SGLT2 fortsat under dehydrering"
+],
+"call": [
+"Shock, fordoblet kreatinin, Na⁺ < 125 eller kan ikke drikke → indlæg",
+"Bræthårdt eller meget smertefuldt abdomen → kirurg"
+],
+"out": [
+"Har drukket ≥ 500 ml uden opkastning",
+"Har haft vandladning",
+"Kom igen ved blod, besvimelse, ingen urin i 8 timer"
+],
+"kw": [
+"diarré",
+"opkastning",
+"dehydrering",
+"madforgiftning",
+"kolera"
+],
+"ref": "IDSA 2017, ACG 2016, WHO 2005"
+},
+{
+"id": "093",
+"sp": "gastro",
+"t": "Clostridioides difficile-infektion",
+"s": "≥ 3 tynde afføringer på 24 timer med positiv C. difficile-test",
+"sev": "high",
+"k": [
+[
+"≥ 15.000/mm³",
+"leukocytter: svær"
+],
+[
+"> 1,5 mg/dl",
+"kreatinin: svær"
+],
+[
+"Ileus, shock",
+"fulminant"
+]
+],
+"ask": [
+"Toksin/PCR i fæces: kun uformet afføring, ingen laksantia",
+"Hæmatologi, kreatinin, laktat, albumin",
+"CT af abdomen ved udspiling eller smerter",
+"Antibiotika de seneste 3 måneder, PPI"
+],
+"pearl": "Meget høje leukocytter på antibiotika: tænk C. difficile, også uden diarré.",
+"steps": [
+{
+"h": "Stop om muligt det udløsende antibiotikum",
+"d": [],
+"n": "Revurdér PPI."
+},
+{
+"h": "Første episode, svær eller ej",
+"d": [
+"Fidaxomicin · 200 mg p.o. hver 12. time, 10 dage",
+"eller vancomycin · 125 mg p.o. hver 6. time, 10 dage"
+]
+},
+{
+"h": "Haves ingen af dem, ikke svær",
+"d": [
+"Metronidazol · 500 mg p.o. hver 8. time, 10-14 dage"
+]
+},
+{
+"h": "Fulminant: hypotension, ileus, megacolon",
+"d": [
+"Vancomycin · 500 mg p.o. eller i sonde hver 6. time",
+"Metronidazol · 500 mg i.v. hver 8. time"
+],
+"n": "Ileus: tillæg vancomycin 500 mg i 100 ml NaCl 0,9 % rektalt hver 6. time."
+},
+{
+"h": "Recidiv",
+"d": [
+"Fidaxomicin · 200 mg p.o. hver 12. time, 10 dage",
+"eller vancomycin i aftrappende doser"
+],
+"n": "Derefter infektionsmediciner: fæcestransplantation."
+},
+{
+"h": "Dehydrering",
+"d": [
+"Balanceret krystalloid · 500-1000 ml i.v."
+],
+"n": "Korrigér K⁺ og Mg²⁺."
+}
+],
+"warn": [
+"Vancomycin i.v.: når ikke colon",
+"Loperamid eller opioider ved svær sygdom: megacolon",
+"Håndsprit dræber ikke sporer: vand og sæbe",
+"At teste igen for helbredelse"
+],
+"call": [
+"Fulminant, laktat > 2,2 mmol/l eller leukocytter > 50.000 → intensiv og kirurg",
+"Colon > 6 cm eller peritonitis → kirurg nu"
+],
+"out": [
+"Enestue, handsker og kittel",
+"Antal afføringer og abdomen dagligt",
+"Kreatinin efter 24 timer"
+],
+"kw": [
+"C. diff",
+"diarré",
+"antibiotika",
+"megacolon",
+"hospital"
+],
+"ref": "IDSA/SHEA 2021, ACG 2021, ESCMID 2021"
+},
+{
+"id": "094",
+"sp": "gastro",
+"t": "Spontan bakteriel peritonitis",
+"s": "Cirrose med ascites og enhver forværring",
+"sev": "high",
+"k": [
+[
+"≥ 250/mm³",
+"neutrofile i ascites"
+],
+[
+"Albumin",
+"forebygger nyresvigt"
+],
+[
+"Punktér alle",
+"indlagt med ascites"
+]
+],
+"ask": [
+"Ascitespunktur nu: celletælling, dyrkning, albumin, protein",
+"Ascites i bloddyrkningskolber ved sengen",
+"Bloddyrkning, kreatinin, Na⁺, bilirubin",
+"Hæmatologi, koagulation"
+],
+"pearl": "Hver tredje har hverken feber eller smerter. Konfusion eller højere kreatinin kan være eneste tegn.",
+"steps": [
+{
+"h": "Punktur før antibiotika, samme time",
+"d": [],
+"n": "Høj INR eller lave trombocytter er ingen hindring; plasma unødvendig."
+},
+{
+"h": "Samfundserhvervet",
+"d": [
+"Ceftriaxon · 2 g i.v. hver 24. time",
+"eller cefotaxim · 2 g i.v. hver 8. time"
+],
+"n": "5-7 dage."
+},
+{
+"h": "Nosokomiel, nylig antibiotika eller shock",
+"d": [
+"Piperacillin-tazobactam · 4,5 g i.v. hver 6. time",
+"eller meropenem · 1 g i.v. hver 8. time"
+],
+"n": "Tillæg vancomycin 25-30 mg/kg i.v. ved MRSA-risiko."
+},
+{
+"h": "Albumin",
+"d": [
+"Albumin 20 % · 1,5 g/kg i.v. inden for 6 timer",
+"Dag 3: 1 g/kg i.v."
+],
+"n": "70 kg: 105 g = 525 ml, derefter 70 g. Langsomt; hold øje med lungeødem."
+},
+{
+"h": "Stop",
+"d": [],
+"n": "Diuretika, NSAID, ACE-hæmmer; pausér betablokker ved systolisk < 90 mmHg."
+},
+{
+"h": "Bagefter: profylakse",
+"d": [
+"Ciprofloxacin · 500 mg p.o. dagligt"
+],
+"n": "Langvarigt, ved hepatolog."
+}
+],
+"warn": [
+"At undlade punktur, fordi INR er 2,5",
+"Aminoglykosid: nyresvigt",
+"Flere bakterier, glukose < 50 mg/dl eller protein > 1 g/dl: perforation, CT"
+],
+"call": [
+"Shock, stigende kreatinin, encefalopati ≥ grad 3 → intensiv",
+"Mistanke om sekundær peritonitis → kirurg og CT",
+"Første episode → transplantationsvurdering"
+],
+"out": [
+"Ny punktur efter 48 timer: neutrofile faldet ≥ 25 %",
+"Kreatinin dagligt",
+"Albumin dag 3 ordineret",
+"Lactulose ved encefalopati"
+],
+"kw": [
+"ascites",
+"cirrose",
+"peritonitis",
+"konfusion",
+"feber"
+],
+"ref": "AASLD 2021, EASL 2018"
+},
+{
+"id": "095",
+"sp": "gastro",
+"t": "Hepatisk encefalopati",
+"s": "Cirrose med konfusion, asterixis eller koma",
+"sev": "high",
+"k": [
+[
+"Find udløseren",
+"9 af 10 har en"
+],
+[
+"2-3 afføringer/dag",
+"mål for lactulose"
+],
+[
+"Grad 3-4",
+"beskyt luftvejen"
+]
+],
+"ask": [
+"Blodsukker nu",
+"Na⁺, K⁺, kreatinin, hæmatologi, koagulation",
+"Ascitespunktur ved ascites",
+"Rektal eksploration: blod, obstipation",
+"CT af cerebrum ved første episode, fald, fokalt tegn eller manglende bedring"
+],
+"pearl": "Ammoniak stiller ikke diagnosen; en normal værdi får dig til at lede efter en anden årsag.",
+"steps": [
+{
+"h": "Luftvej",
+"d": [],
+"n": "Grad 3-4 eller opkastning: hovedet hævet, overvej intubation."
+},
+{
+"h": "Behandl udløseren",
+"d": [],
+"n": "Blødning, infektion, obstipation, sedativa, diuretika, lavt K⁺ eller Na⁺."
+},
+{
+"h": "Lactulose",
+"d": [
+"Lactulose · 30 ml (20 g) p.o. hver 1.-2. time til afføring",
+"Derefter 15-30 ml hver 8.-12. time"
+],
+"n": "Mål 2-3 bløde afføringer om dagen."
+},
+{
+"h": "Kan ikke synke",
+"d": [
+"Lactuloseklyx · 300 ml i 700 ml vand, holdes 30-60 min"
+],
+"n": "Gentag hver 4.-6. time. Eller i ventrikelsonde."
+},
+{
+"h": "Anden episode eller langsom respons",
+"d": [
+"Tillæg rifaximin · 550 mg p.o. hver 12. time"
+],
+"n": "Eller 400 mg hver 8. time, efter lokalt præparat."
+},
+{
+"h": "Korrigér",
+"d": [
+"Kaliumchlorid · 40 mEq p.o.",
+"Thiamin · 200 mg i.v."
+],
+"n": "Ved K⁺ < 3,5. Thiamin ved alkohol eller underernæring."
+}
+],
+"warn": [
+"Benzodiazepin mod agitation: koma; ved fare haloperidol 0,5-1 mg med QT-kontrol",
+"For meget lactulose: dehydrering, hypernatriæmi, forværring",
+"Proteinrestriktion: skadelig",
+"At antage leveren: subduralt hæmatom, hypoglykæmi, Wernicke, alkoholabstinenser"
+],
+"call": [
+"Grad 3-4 → intensiv",
+"Ingen bedring på 24-48 timer → CT af cerebrum og genovervej",
+"Recidiverende → hepatolog, transplantation"
+],
+"out": [
+"Afføringer talt",
+"Orientering og asterixis hver vagt",
+"Na⁺ og K⁺ dagligt",
+"Pårørende kender målet for lactulose; ingen bilkørsel"
+],
+"kw": [
+"cirrose",
+"konfusion",
+"asterixis",
+"ammoniak",
+"flapping tremor"
+],
+"ref": "AASLD/EASL 2014, EASL 2022"
+},
+{
+"id": "096",
+"sp": "gastro",
+"t": "Akut leversvigt",
+"s": "Ikterus, INR ≥ 1,5 og encefalopati uden kendt cirrose",
+"sev": "max",
+"k": [
+[
+"INR ≥ 1,5",
+"plus enhver konfusion"
+],
+[
+"Tidlig NAC",
+"også ved ukendt årsag"
+],
+[
+"Transplantation",
+"ring i dag"
+]
+],
+"ask": [
+"INR, blodsukker, blodgas med laktat, ammoniak",
+"Levertal, bilirubin, kreatinin, fosfat",
+"Paracetamolkoncentration, toksikologi, graviditetstest",
+"Hepatitis A, B, E, HSV; autoantistoffer, ceruloplasmin",
+"Dopplerultralyd af leveren"
+],
+"pearl": "INR er din prognose: ingen plasma, medmindre der er blødning.",
+"steps": [
+{
+"h": "Acetylcystein",
+"d": [
+"150 mg/kg i.v. over 1 time",
+"Derefter 50 mg/kg over 4 timer",
+"Derefter 100 mg/kg over 16 timer"
+],
+"n": "I 200, 500 og 1000 ml glukose 5 %. Vægtloft 110 kg. Fortsæt den sidste hastighed til INR < 2."
+},
+{
+"h": "Glukose",
+"d": [
+"Glukose 10 % · 100 ml/h i.v."
+],
+"n": "Mål 140-180 mg/dl (7,8-10 mmol/l). Mål hver time."
+},
+{
+"h": "Encefalopati grad 3-4: intubér",
+"d": [
+"NaCl 3 % · for at holde Na⁺ 145-150 mEq/l"
+],
+"n": "Hovedgærde 30°, minimal stimulation."
+},
+{
+"h": "Dilateret pupil, strækkekramper",
+"d": [
+"Mannitol 20 % · 0,5-1 g/kg i.v. over 15-20 min"
+],
+"n": "Ved osmolalitet < 320 mOsm/kg og diurese til stede."
+},
+{
+"h": "Hypotension",
+"d": [
+"Balanceret krystalloid · 500 ml i.v.",
+"Noradrenalin · 0,05-0,1 mcg/kg/min i.v."
+],
+"n": "Derefter hydrocortison 50 mg hver 6. time ved refraktær hypotension."
+},
+{
+"h": "Ammoniak > 150 mikromol/l eller anuri",
+"d": [],
+"n": "Tidlig kontinuerlig dialyse (CRRT)."
+}
+],
+"warn": [
+"Profylaktisk plasma: skjuler prognosen",
+"Sedativa mod tidlig agitation",
+"At overse hypoglykæmi: den recidiverer"
+],
+"call": [
+"Alle → intensiv og transplantationscenter i dag",
+"Paracetamol: pH < 7,3 efter væske, eller INR > 6,5 + kreatinin > 3,4 mg/dl (300 mikromol/l) + grad 3-4 → akut transplantationsliste"
+],
+"out": [
+"Blodsukker og neurologisk undersøgelse hver time",
+"INR, laktat hver 6. time",
+"Fosfat, K⁺ erstattet",
+"Overflyt før grad 3"
+],
+"kw": [
+"leversvigt",
+"ikterus",
+"paracetamol",
+"svampe",
+"koagulopati",
+"koma"
+],
+"ref": "ACG 2023, EASL 2017"
+},
+{
+"id": "097",
+"sp": "gastro",
+"t": "Svær alkoholisk hepatitis",
+"s": "Nylig ikterus ved stort alkoholforbrug, diskriminantfunktion ≥ 32",
+"sev": "high",
+"k": [
+[
+"≥ 32",
+"diskriminantfunktion: svær"
+],
+[
+"MELD > 20",
+"overvej prednisolon"
+],
+[
+"Dag 7",
+"Lille-score: stop eller fortsæt"
+]
+],
+"ask": [
+"Bilirubin, ASAT, ALAT (ASAT/ALAT > 1,5, begge < 400)",
+"INR/protrombintid, kreatinin, hæmatologi",
+"Blod- og urindyrkning, røntgen af thorax, ascitespunktur",
+"Ultralyd; hepatitis B, C, hiv",
+"Sidste genstand og abstinenstegn"
+],
+"pearl": "Feber og høje leukocytter kan skyldes selve hepatitten: dyrk før steroid.",
+"steps": [
+{
+"h": "Diskriminantfunktion",
+"d": [],
+"n": "4,6 × (protrombintid − kontrol, i s) + bilirubin i mg/dl."
+},
+{
+"h": "Vitaminer før glukose",
+"d": [
+"Thiamin · 200-500 mg i.v. dagligt",
+"Folsyre · 1 mg p.o. dagligt"
+],
+"n": "Wernicke-tegn: 500 mg i.v. hver 8. time."
+},
+{
+"h": "Abstinenser",
+"d": [
+"Lorazepam · 1-2 mg p.o. eller i.v., efter CIWA-Ar-score"
+],
+"n": "Foretrækkes frem for diazepam."
+},
+{
+"h": "Svær og ingen kontraindikation",
+"d": [
+"Prednisolon · 40 mg p.o. dagligt, 28 dage",
+"eller methylprednisolon · 32 mg i.v. dagligt"
+],
+"n": "Stop på dag 7 ved Lille > 0,45. Sammen med hepatolog."
+},
+{
+"h": "Kan lægges til prednisolon",
+"d": [
+"Acetylcystein · i.v. i 5 dage"
+],
+"n": "Efter lokal instruks."
+},
+{
+"h": "Ernæring",
+"d": [],
+"n": "30-35 kcal/kg/døgn og protein 1,2-1,5 g/kg/døgn; sonde ved dårligt indtag."
+}
+],
+"warn": [
+"Steroid ved ukontrolleret infektion, aktiv GI-blødning, kreatinin > 2,5 mg/dl eller ubehandlet hepatitis B",
+"ALAT > 400: led efter en anden årsag",
+"NSAID, aminoglykosider, for meget diuretika: nyresvigt"
+],
+"call": [
+"Encefalopati, nyrepåvirkning eller MELD > 30 → intensiv eller leverafsnit",
+"Ingen respons på dag 7 → tidlig transplantation eller palliativt team"
+],
+"out": [
+"Kreatinin og Na⁺ dagligt",
+"Lille-dato i journalen",
+"Alkoholbehandling startet før udskrivelse"
+],
+"kw": [
+"alkohol",
+"ikterus",
+"hepatitis",
+"Maddrey",
+"lever"
+],
+"ref": "ACG 2024, AASLD 2019, EASL 2018"
+},
+{
+"id": "098",
+"sp": "gastro",
+"t": "Vedvarende opkastning",
+"s": "Opkastning, der ikke stopper: behandl den, og find årsagen",
+"sev": "mod",
+"k": [
+[
+"QT først",
+"før andet lægemiddel"
+],
+[
+"Ikke en diagnose",
+"find årsagen"
+],
+[
+"Lavt K⁺, Mg²⁺",
+"erstat begge"
+]
+],
+"ask": [
+"EKG: QT og iskæmi",
+"Blodsukker, ketonstoffer, K⁺, Na⁺, kreatinin, blodgas",
+"Graviditetstest",
+"Lipase, levertal, calcium",
+"Abdomen, hernieporte, hovedpine, medicin, cannabis"
+],
+"pearl": "Før du skriver gastroenteritis: udeluk infarkt, ketoacidose, ileus, graviditet, forhøjet intrakranielt tryk og forgiftning.",
+"steps": [
+{
+"h": "Rehydrér",
+"d": [
+"Balanceret krystalloid eller NaCl 0,9 % · 1 l i.v. over 1 time"
+],
+"n": "Langsommere ved hjerte- eller nyreinsufficiens."
+},
+{
+"h": "Førstevalg",
+"d": [
+"Ondansetron · 4 mg i.v. over 2-5 min"
+],
+"n": "Kan gentages én gang efter 15-30 min. P.o./smeltetablet 4-8 mg."
+},
+{
+"h": "Andetvalg, anden klasse",
+"d": [
+"Metoclopramid · 10 mg i.v. over 15 min"
+],
+"n": "Højst 30 mg/døgn. Ikke ved ileus eller Parkinson."
+},
+{
+"h": "Refraktær",
+"d": [
+"Droperidol · 1,25 mg i.v.",
+"eller haloperidol · 1-2,5 mg i.v. eller i.m."
+],
+"n": "QTc < 500 ms og K⁺ korrigeret."
+},
+{
+"h": "Cannabis, lindring af varmt brusebad",
+"d": [
+"Haloperidol · 2,5-5 mg i.v. eller i.m.",
+"Capsaicincreme 0,025-0,1 % på abdomen"
+],
+"n": "Én dosis."
+},
+{
+"h": "Opkastning i ugevis, alkohol",
+"d": [
+"Thiamin · 200-500 mg i.v."
+],
+"n": "Før glukose."
+}
+],
+"warn": [
+"Hurtig metoclopramid: akatisi; dystoni: diphenhydramin 25-50 mg i.v.",
+"At kombinere QT-forlængende midler ved lavt K⁺: torsades",
+"At overse hjerneblødning, glaukom, digoxin",
+"Brystsmerter efter opkastning: øsofagusruptur"
+],
+"call": [
+"Galde- eller fækal opkastning med udspilet abdomen → kirurg, sonde, CT",
+"QTc > 500 ms, K⁺ < 2,5 eller intet indtag p.o. → indlæg"
+],
+"out": [
+"Har drukket uden opkastning i 1 time",
+"EKG og K⁺ set",
+"Årsag noteret",
+"Kom igen ved blod, hovedpine, mavesmerter"
+],
+"kw": [
+"kvalme",
+"opkastning",
+"cannabis",
+"hyperemesis",
+"kvalmestillende"
+],
+"ref": "AGA 2024 (cannabinoid hyperemesis), standard ED practice"
+},
+{
+"id": "099",
+"sp": "gastro",
+"t": "Fødeimpaktering og fremmedlegeme i øsofagus",
+"s": "Kan ikke synke efter kød, ben, batteri eller genstand",
+"sev": "high",
+"k": [
+[
+"≤ 2 timer",
+"kan ikke synke spyt"
+],
+[
+"≤ 2 timer",
+"batteri eller skarp genstand i øsofagus"
+],
+[
+"≤ 24 timer",
+"alle andre i øsofagus"
+]
+],
+"ask": [
+"Hvad, hvornår, og kan patienten synke spyt?",
+"Krepitation på halsen, feber, brystsmerter",
+"Røntgen i to planer af hals, thorax, abdomen",
+"CT ved ben, skarp genstand eller mistanke om perforation",
+"Tidligere episoder, astma, allergi"
+],
+"pearl": "Savlen = komplet obstruktion = endoskopi inden for 2 timer, højst 6.",
+"steps": [
+{
+"h": "Siddende, fastende, sug klar",
+"d": []
+},
+{
+"h": "Ring til endoskopi",
+"d": [],
+"n": "Spild ikke tid på medicin."
+},
+{
+"h": "I ventetiden, kun hvis det ikke forsinker",
+"d": [
+"Glucagon · 1 mg i.v. over 1-2 min"
+],
+"n": "Lav succesrate; giver opkastning. Ikke ved skarpe genstande."
+},
+{
+"h": "Kvalme",
+"d": [
+"Ondansetron · 4 mg i.v. over 2-5 min"
+]
+},
+{
+"h": "Smerter",
+"d": [
+"Paracetamol · 1 g i.v. over 15 min"
+]
+},
+{
+"h": "Feber, krepitation eller luft i mediastinum",
+"d": [
+"Piperacillin-tazobactam · 4,5 g i.v."
+],
+"n": "Fastende, CT, kirurg."
+}
+],
+"warn": [
+"Bariumkontrast: aspiration og blænder endoskopisten",
+"Kødmørner (papain) eller blind fremskubning: perforation",
+"Normalt røntgen udelukker ikke fiskeben, plast, træ eller aluminium",
+"Dobbelt ring på røntgen er et batteri, ikke en mønt: ætser på 2 timer"
+],
+"call": [
+"Komplet obstruktion, batteri, skarp genstand → endoskopi nu",
+"To eller flere magneter → endoskopi også uden symptomer",
+"Luftvejslyde eller savlen med respirationsbesvær → anæstesi"
+],
+"out": [
+"Synker vand før udskrivelse",
+"Ingen feber, smerter eller krepitation",
+"Gastroenterolog med biopsier: eosinofil øsofagitis",
+"Skær maden småt, tandproteser tjekket"
+],
+"kw": [
+"mad i halsen",
+"kød",
+"fiskeben",
+"batteri",
+"savlen",
+"dysfagi"
+],
+"ref": "ESGE 2016, ASGE 2011"
+},
+{
+"id": "100",
+"sp": "gastro",
+"t": "Svært anfald af colitis ulcerosa",
+"s": "≥ 6 blodige afføringer om dagen plus systemiske tegn",
+"sev": "high",
+"k": [
+[
+"≥ 6 afføringer",
+"blodige, pr. dag"
+],
+[
+"puls > 90",
+"eller > 37,8 °C, eller Hb < 10,5"
+],
+[
+"≥ 6 cm",
+"colon: megacolon"
+]
+],
+"ask": [
+"Hæmatologi, CRP, albumin, K⁺, Mg²⁺, kreatinin",
+"Fæces: C. difficile og dyrkning",
+"Røntgen af abdomen, eller CT ved ømhed",
+"Fleksibel sigmoideoskopi inden for 24-48 timer, biopsier for CMV",
+"Screening for hepatitis B og tuberkulose i dag"
+],
+"pearl": "Tromboseprofylakse er obligatorisk, også under blødning.",
+"steps": [
+{
+"h": "Steroid i.v.",
+"d": [
+"Methylprednisolon · 60 mg i.v. dagligt",
+"eller hydrocortison · 100 mg i.v. hver 6.-8. time"
+],
+"n": "Vent ikke på fæcessvar. Højere doser gavner ikke."
+},
+{
+"h": "Forebyg trombose",
+"d": [
+"Enoxaparin · 40 mg s.c. dagligt"
+],
+"n": "CrCl < 30: 20-30 mg."
+},
+{
+"h": "Væske og kalium",
+"d": [
+"Balanceret krystalloid · 500-1000 ml i.v.",
+"Kaliumchlorid · 20-40 mEq p.o., eller i.v. ≤ 10 mEq/h"
+],
+"n": "Lavt K⁺ og Mg²⁺ fremmer megacolon."
+},
+{
+"h": "C. difficile positiv",
+"d": [
+"Vancomycin · 125 mg p.o. hver 6. time, 10 dage"
+],
+"n": "Fortsæt steroid, sammen med gastroenterolog."
+},
+{
+"h": "Dag 3 uden respons: rescue-behandling",
+"d": [
+"Infliximab · 5 mg/kg i.v. over 2 timer",
+"eller ciclosporin · 2 mg/kg/døgn i.v."
+],
+"n": "Specialistbeslutning, kirurg informeret."
+},
+{
+"h": "Transfundér",
+"d": [
+"Erytrocytter ved Hb < 7 g/dl"
+]
+}
+],
+"warn": [
+"Opioider, loperamid, antikolinergika: megacolon",
+"NSAID forværrer anfaldet",
+"Fuld koloskopi: perforation",
+"Steroid maskerer peritonitis: undersøg igen, gentag røntgen"
+],
+"call": [
+"Megacolon, perforation, massiv blødning eller shock → kirurg og intensiv",
+"Alle → indlæg, gastroenterolog; kirurg ser patienten på dag 1"
+],
+"out": [
+"Afføringsskema",
+"CRP, K⁺ og Hb dagligt",
+"Dato for beslutning på dag 3 noteret"
+],
+"kw": [
+"colitis",
+"blodig diarré",
+"megacolon",
+"IBD",
+"opblussen"
+],
+"ref": "ACG 2025, ECCO 2022, BSG 2019"
+}
+]

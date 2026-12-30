@@ -1,0 +1,1520 @@
+[
+{
+"id": "141",
+"sp": "trauma",
+"t": "Súlyos trauma: ABCDE",
+"s": "Nagy energiájú mechanizmus, sokk, vagy két vagy több sérült testtájék",
+"sev": "max",
+"k": [
+[
+"x-A-B-C-D-E",
+"kezeld, mielőtt továbblépsz"
+],
+[
+"< 3 óra",
+"a tranexámsav időablaka"
+],
+[
+"1:1:1",
+"plazma, thrombocyta, vörösvérsejt"
+]
+],
+"ask": [
+"eFAST, mellkas- és medenceröntgen a sokktalanítóban",
+"Keresztpróba, vérkép, INR, fibrinogén",
+"Vérgáz: laktát, bázishiány, ionizált kalcium",
+"hCG fogamzóképes korú nőnél"
+],
+"pearl": "A traumás sokk vérzés, amíg az ellenkezője be nem bizonyosodik: mellkas, has, medence, hosszú csontok, padló.",
+"steps": [
+{
+"h": "x · Külső vérzés",
+"d": [],
+"n": "Direkt nyomás, tamponálás, tourniquet az idő feltüntetésével."
+},
+{
+"h": "A · Légút a nyaki gerinc védelmével",
+"d": [
+"Ketamin · 1 mg/kg iv. (sokkban 0,5 mg/kg)",
+"Rokurónium · 1,2 mg/kg iv."
+],
+"n": "Intubálj, ha GCS ≤ 8 vagy veszélyeztetett a légút. Sokkban előbb reszuszcitálj."
+},
+{
+"h": "B · Légzés",
+"d": [],
+"n": "SpO₂ ≥ 94%. Feszülő ptx: azonnal dekomprimálj a 4-5. bordaközben, a középső hónaljvonal előtt, majd mellkascső."
+},
+{
+"h": "C · Keringés",
+"d": [
+"Tranexámsav · 1 g iv. 100 ml fiz. sóban 10 perc alatt",
+"Majd tranexámsav · 1 g iv. 500 ml fiz. sóban 8 óra alatt",
+"10%-os kalcium-glükonát · 30 ml iv. 10 perc alatt"
+],
+"n": "Két vastag véna, korán vér, krisztalloid ≤ 1 l. Szisztolés 80-90 Hgmm a vérzés uralásáig."
+},
+{
+"h": "D · Neurológia",
+"d": [],
+"n": "GCS, pupillák, vércukor. Koponyasérülésnél: szisztolés ≥ 110 Hgmm."
+},
+{
+"h": "E · Teljes vizsgálat",
+"d": [],
+"n": "Vetkőztetés, tengelyben fordítás, melegítés ≥ 36 °C-ra."
+}
+],
+"warn": [
+"Instabil beteg CT-re vitele",
+"Permisszív hypotonia fej- vagy gerincvelő-sérülésnél",
+"Liternyi sóoldat: dilúció, hypothermia",
+"Tranexámsav 3 óra után: növelheti a vérzéses halálozást"
+],
+"call": [
+"Sokk pozitív FAST-tal → azonnal műtő",
+"Nincs sebész, idegsebész vagy vér → korai áthelyezés, a CT befejezése nélkül"
+],
+"out": [
+"Újraértékelve x-től E-ig",
+"Tetanusz-védettség ellenőrizve",
+"Laktát és ionizált kalcium megismételve"
+],
+"kw": [
+"polytrauma",
+"autóbaleset",
+"magasból esés",
+"vérzéses sokk",
+"masszív transzfúzió"
+],
+"ref": "ATLS 11th ed. 2025, European major bleeding guideline 2023, CRASH-2"
+},
+{
+"id": "142",
+"sp": "trauma",
+"t": "Súlyos koponyasérülés",
+"s": "Koponyatrauma, GCS ≤ 8 reszuszcitáció után",
+"sev": "max",
+"k": [
+[
+"GCS ≤ 8",
+"intubálj"
+],
+[
+"Sziszt. ≥ 110",
+"egyetlen alacsony érték is rontja a kimenetelt"
+],
+[
+"PaCO₂ 35-40",
+"Hgmm, szokásos cél"
+]
+],
+"ask": [
+"Azonnal koponya- és nyaki gerinc CT",
+"Vércukor, nátrium, vérgáz",
+"INR, thrombocyta, fibrinogén, keresztpróba",
+"GCS és pupillák szedálás előtt"
+],
+"pearl": "A hypoxia és a hypotonia több agyat pusztít el, mint az első ütés. Mindkettőt rendezd CT előtt.",
+"steps": [
+{
+"h": "Légút és oxigén",
+"d": [
+"Ketamin · 1-2 mg/kg iv.",
+"Rokurónium · 1,2 mg/kg iv."
+],
+"n": "SpO₂ ≥ 94%. Nyaki gerinc védelme. Sokkban felezd a ketamint."
+},
+{
+"h": "Védd a perfúziót",
+"d": [
+"Noradrenalin · 0,05-0,5 mcg/kg/perc iv."
+],
+"n": "Előbb izotóniás sóoldat. Noradrenalin: 8 mg 250 ml 5%-os glükózban (32 mcg/ml)."
+},
+{
+"h": "A sérüléstől 2-3 órán belül",
+"d": [
+"Tranexámsav · 1 g iv. 100 ml fiz. sóban 10 perc alatt",
+"Majd tranexámsav · 1 g iv. 500 ml fiz. sóban 8 óra alatt"
+],
+"n": "Legnagyobb haszon GCS 9-12-nél vagy reagáló pupilláknál. NICE-változat: egyszeri 2 g adag 2 órán belül."
+},
+{
+"h": "Tág, merev pupilla vagy Cushing: beékelődés",
+"d": [
+"3%-os NaCl · 250 ml iv. 15-20 perc alatt",
+"vagy 20%-os mannit · 0,5-1 g/kg iv. 15-20 perc alatt"
+],
+"n": "Fejvég 30°, laza nyakrögzítő. PaCO₂ 30-35 Hgmm csak rövid ideig, áthidalásként."
+},
+{
+"h": "Korai görcsroham megelőzése",
+"d": [
+"Levetiracetám · 1 g iv. 100 ml fiz. sóban 15 perc alatt",
+"Majd levetiracetám · 500-1000 mg 12 óránként"
+],
+"n": "Legfeljebb 7 napig, ha nincs görcsroham."
+}
+],
+"warn": [
+"Kortikoszteroid: növeli a halálozást",
+"Mannit hypotoniás betegnek: hipertóniás NaCl-t adj",
+"Tartós hiperventiláció: agyi ischaemia",
+"5%-os glükóz vagy hipotóniás folyadék: több oedema"
+],
+"call": [
+"Minden GCS ≤ 8, CT-eltérés vagy anisocoria → azonnal idegsebészet",
+"Nincs helyben idegsebészet → intubálva helyezd át"
+],
+"out": [
+"GCS és pupillák 15 percenként",
+"Testhőmérséklet < 38 °C",
+"Vércukor 100-180 mg/dl (5,6-10 mmol/l)"
+],
+"kw": [
+"agysérülés",
+"coma",
+"anisocoria",
+"agyi beékelődés",
+"koponyaűri nyomásfokozódás"
+],
+"ref": "Brain Trauma Foundation 4th ed. 2016, NICE NG232 2023, CRASH-3"
+},
+{
+"id": "143",
+"sp": "trauma",
+"t": "Enyhe koponyasérülés: kinek kell CT",
+"s": "GCS 13-15 fejet ért ütés után",
+"sev": "mod",
+"k": [
+[
+"≥ 65 év",
+"CT eszméletvesztésnél vagy amnesiánál"
+],
+[
+"≥ 2 hányás",
+"magas kockázatú kritérium"
+],
+[
+"GCS < 15",
+"2 óra múlva: CT"
+]
+],
+"ask": [
+"Pontos idő, mechanizmus, eszméletvesztés, amnesia",
+"Antikoaguláns, thrombocytagátló, vérzékenység, alkohol",
+"GCS most és 2 óra múlva, neurológiai vizsgálat",
+"Nyak: az is kér CT-t?"
+],
+"pearl": "A kanadai szabály csak GCS 13-15 esetén, eszméletvesztéssel, amnesiával vagy dezorientációval, ≥ 16 éves korban, antikoaguláns és görcsroham nélkül érvényes.",
+"steps": [
+{
+"h": "CT 1 órán belül",
+"d": [],
+"n": "GCS < 15 2 óra múlva, nyílt, impressziós vagy koponyaalapi törés gyanúja, ≥ 2 hányás, görcsroham vagy gócjel."
+},
+{
+"h": "CT 8 órán belül",
+"d": [],
+"n": "Eszméletvesztés vagy amnesia, plusz: életkor ≥ 65, az ütés előtti ≥ 30 perces amnesia, vagy veszélyes mechanizmus (elütött gyalogos, kirepülés, esés > 1 m vagy 5 lépcsőfok)."
+},
+{
+"h": "Nincs kritérium",
+"d": [],
+"n": "Nem kell CT. GCS 15, normális vizsgálat és otthon felelős felnőtt → hazaadható."
+},
+{
+"h": "Tünetek",
+"d": [
+"Paracetamol · 1 g po. 6-8 óránként, max. 4 g/nap",
+"Ondanszetron · 4 mg po. vagy iv. 2-5 perc alatt"
+],
+"n": "A hányás ondanszetron után is CT-kritérium marad."
+}
+],
+"warn": [
+"Alkoholra fogni az alacsony GCS-t: CT, ha nem javul",
+"A szabály alkalmazása antikoagulált betegnél",
+"Koponyaröntgen vérzés kizárására",
+"Hazaadás, ha otthon egyedül lesz"
+],
+"call": [
+"Bármilyen vérzés vagy törés a CT-n → idegsebészet",
+"GCS-esés, új hányás vagy görcsroham → azonnal ismételt CT"
+],
+"out": [
+"GCS 15 dokumentálva",
+"Írásos figyelmeztető jelek a kísérőnek átadva",
+"Relatív pihenés 24-48 óra, kontaktsport csak engedéllyel",
+"Nyaki gerinc felszabadítva"
+],
+"kw": [
+"agyrázkódás",
+"enyhe agysérülés",
+"beütötte a fejét",
+"eszméletvesztés",
+"Kanadai koponya-CT-szabály"
+],
+"ref": "Canadian CT Head Rule 2001, NICE NG232 2023, ACEP 2023"
+},
+{
+"id": "144",
+"sp": "trauma",
+"t": "Koponyasérülés antikoaguláns mellett",
+"s": "Bármilyen fejtrauma warfarin, DOAC, heparin vagy kettős thrombocytagátlás mellett",
+"sev": "high",
+"k": [
+[
+"CT mindenkinek",
+"GCS 15 mellett is"
+],
+[
+"< 1 óra",
+"CT bármely tünet vagy jel esetén"
+],
+[
+"Kb. 1%",
+"késői vérzés normális CT után"
+]
+],
+"ask": [
+"Gyógyszer, adag és utolsó bevétel ideje",
+"Koponya-CT; ≥ 65 évesnél nyaki CT is",
+"INR, thrombocyta, kreatinin",
+"Anti-Xa vagy thrombinidő, ha elérhető"
+],
+"pearl": "Egyszerű elesés is elég. A normális vizsgálat nem zárja ki a vérzést.",
+"steps": [
+{
+"h": "Koponya-CT",
+"d": [],
+"n": "1 órán belül bármely kockázati jelnél. Egyébként a sérüléstől 8 órán belül."
+},
+{
+"h": "Gócjel vagy alacsony GCS warfarin mellett",
+"d": [],
+"n": "Függeszd fel, ne várj CT-re vagy INR-re."
+},
+{
+"h": "Vérzés warfarin mellett",
+"d": [
+"4F-PCC · 25-50 NE/kg iv. INR szerint",
+"K-vitamin · 10 mg iv. 100 ml fiz. sóban 30 perc alatt"
+],
+"n": "INR 2-3,9: 25; 4-6: 35; > 6: 50 NE/kg; max. 2500 / 3500 / 5000 NE. Sebesség az előirat szerint, soha > 8 ml/perc. INR újra 15-30 perc múlva."
+},
+{
+"h": "Vérzés DOAC mellett",
+"d": [
+"Dabigatrán: idarucizumab · 5 g iv.",
+"Apixabán, rivaroxabán, edoxabán: 4F-PCC · 2000 NE iv."
+],
+"n": "Idarucizumab: két 2,5 g-os üveg, egyenként 5-10 perc alatt."
+},
+{
+"h": "Normális CT és GCS 15",
+"d": [],
+"n": "Kísérővel hazaadható, ha az INR nem supraterápiás. Megfigyelés 24 óráig, ha INR > 3, esendő vagy egyedül él."
+}
+],
+"warn": [
+"INR-re várni látható vérzésnél",
+"Normális INR-ben bízni DOAC-ot szedő betegnél",
+"Csak K-vitamin: 6-12 óra múlva hat",
+"Thrombocyta-transzfúzió aszpirin miatt, műtét nélkül: árthat"
+],
+"call": [
+"Bármilyen intracranialis vérzés → idegsebészet és ITO",
+"Neurológiai változás normális CT után → azonnal ismételt CT"
+],
+"out": [
+"Szisztolés < 160 Hgmm vérzésnél, ≥ 110 mindig",
+"Írásos terv: antikoaguláns folytatása vagy szüneteltetése",
+"Visszatérési jelek elmagyarázva"
+],
+"kw": [
+"véralvadásgátló",
+"warfarin",
+"DOAC",
+"idős beteg elesése",
+"subduralis haematoma"
+],
+"ref": "NICE NG232 2023, ACEP 2023, ACC 2020"
+},
+{
+"id": "145",
+"sp": "trauma",
+"t": "Antikoaguláns hatásának felfüggesztése vérzésben",
+"s": "Életveszélyes vagy kritikus helyű vérzés antikoaguláns mellett",
+"sev": "max",
+"k": [
+[
+"10 mg iv.",
+"K-vitamin, mindig PCC-vel"
+],
+[
+"5 g iv.",
+"idarucizumab dabigatránra"
+],
+[
+"50 mg",
+"protamin, max. egyszeri adag"
+]
+],
+"ask": [
+"Melyik szer, adag, utolsó bevétel",
+"INR, aPTI, thrombocyta, fibrinogén",
+"Kreatinin: DOAC-kumuláció",
+"Keresztpróba, ionizált kalcium"
+],
+"pearl": "A kis vérzést nyomjuk, nem felfüggesztjük. Függeszd fel, ha intracranialis, instabil vagy csillapíthatatlan.",
+"steps": [
+{
+"h": "Warfarin",
+"d": [
+"4F-PCC · 25 / 35 / 50 NE/kg iv.",
+"K-vitamin · 10 mg iv. 100 ml fiz. sóban 30 perc alatt"
+],
+"n": "INR 2-3,9 / 4-6 / > 6. Max. 2500 / 3500 / 5000 NE. Sebesség az előirat szerint, soha > 8 ml/perc. Intracranialis, INR 1,3-1,9: mérlegelj 10-20 NE/kg-ot. Nincs PCC: plazma 10-15 ml/kg."
+},
+{
+"h": "Dabigatrán",
+"d": [
+"Idarucizumab · 5 g iv. (2 × 2,5 g, egyenként 5-10 perc alatt)"
+],
+"n": "Ha nincs: 4F-PCC 50 NE/kg vagy hemodialízis."
+},
+{
+"h": "Apixabán, rivaroxabán, edoxabán",
+"d": [
+"4F-PCC · 2000 NE iv. vagy 25-50 NE/kg"
+],
+"n": "Andexanet: csak ahol még forgalomban van, az előirat szerint."
+},
+{
+"h": "Nem frakcionált heparin",
+"d": [
+"Protamin · 1 mg az utolsó 2-3 órában adott 100 NE-nként, iv. 10 perc alatt"
+],
+"n": "Max. 50 mg, soha gyorsabban, mint 5 mg/perc."
+},
+{
+"h": "Enoxaparin",
+"d": [
+"Protamin · 1 mg/mg, ha < 8 óra; 0,5 mg/mg, ha 8-12 óra, iv. 10 perc alatt"
+],
+"n": "Max. 50 mg. Csak kb. 60%-ot függeszt fel."
+},
+{
+"h": "DOAC-bevétel < 2-4 órája",
+"d": [
+"Aktív szén · 50 g po."
+],
+"n": "Csak ha éber és védett a légútja."
+}
+],
+"warn": [
+"PCC K-vitamin nélkül: az INR 12-24 óra múlva visszaemelkedik",
+"K-vitamin im.: haematoma",
+"Gyors protamin: hypotonia, anafilaxia",
+"PCC korábbi heparin indukálta thrombocytopeniában, ha heparint tartalmaz"
+],
+"call": [
+"Intracranialis, retroperitonealis vagy légúti vérzés → ITO és sebész",
+"Nincs helyben PCC vagy antidotum → korai áthelyezés"
+],
+"out": [
+"INR 15-30 perc és 6 óra múlva",
+"Vérzésforrás ellátva",
+"PCC után thrombosis figyelése"
+],
+"kw": [
+"warfarin",
+"DOAC",
+"PCC",
+"antidotum",
+"magas INR",
+"protamin"
+],
+"ref": "ACC Expert Consensus 2020, AHA/ASA ICH 2022"
+},
+{
+"id": "146",
+"sp": "trauma",
+"t": "Mellkasi trauma: haemothorax és instabil mellkasfal",
+"s": "Tompa vagy áthatoló mellkasi sérülés hypoxiával, fájdalommal vagy sokkal",
+"sev": "max",
+"k": [
+[
+"≥ 1500 ml",
+"azonnal ürülő vér: thoracotomia"
+],
+[
+"≥ 200 ml/óra",
+"2-4 órán át: műtét"
+],
+[
+"≥ 3 borda",
+"≥ 2 helyen: instabil mellkasfal"
+]
+],
+"ask": [
+"eFAST röntgen előtt",
+"Mellkasröntgen, majd kontrasztos CT, ha stabil",
+"EKG és troponin: szívcontusio",
+"Vérgáz, keresztpróba, INR"
+],
+"pearl": "Instabil mellkasfalnál a contusio okozza a hypoxiát, nem a mozgás. 24-48 óra múlva tetőzik.",
+"steps": [
+{
+"h": "Feszülő ptx: hypotonia, hiányzó légzési hang",
+"d": [],
+"n": "Ujjas vagy tűs dekompresszió (14G, 8 cm) a 4-5. bordaközben, közvetlenül a középső hónaljvonal előtt. Röntgenre ne várj."
+},
+{
+"h": "Haemothorax: drenálj",
+"d": [
+"1%-os lidokain · legfeljebb 20 ml helyileg, max. 4,5 mg/kg",
+"Cefazolin · 2 g iv. 3-5 perc alatt, egyszeri adag"
+],
+"n": "28-32 Fr drén, 4-5. bordaköz. Megnyitás előtt legyen kész a vér."
+},
+{
+"h": "Vérzéses sokk < 3 óra",
+"d": [
+"Tranexámsav · 1 g iv. 100 ml fiz. sóban 10 perc alatt",
+"Majd tranexámsav · 1 g iv. 500 ml fiz. sóban 8 óra alatt"
+],
+"n": "Vérkészítmény, nem liternyi krisztalloid."
+},
+{
+"h": "Fájdalomcsillapítás, instabil mellkasfal vagy bordatörés",
+"d": [
+"Paracetamol · 1 g iv. 15 perc alatt 6 óránként",
+"Morfin · 0,05-0,1 mg/kg lassan iv.",
+"Ketamin · 0,1-0,3 mg/kg iv. 15 perc alatt"
+],
+"n": "Korán kérj epiduralis, paravertebralis vagy serratusblokádot."
+},
+{
+"h": "Hypoxia analgézia ellenére",
+"d": [],
+"n": "High-flow vagy CPAP drenált ptx mellett. Intubálj, ha kimerült vagy PaO₂ < 60 Hgmm."
+}
+],
+"warn": [
+"Pozitív nyomás drenálatlan ptx-nél: feszülővé válik",
+"A drén lefogása masszív haemothoraxban",
+"Folyadékterhelés contusiós tüdőn",
+"≥ 65 éves beteg hazaadása ≥ 3 bordatöréssel"
+],
+"call": [
+"Masszív haemothorax, tamponád vagy széles mediastinum → azonnal mellkassebészet",
+"Instabil mellkasfal, vagy ≥ 3 borda ≥ 65 évesen → ITO"
+],
+"out": [
+"Röntgen a drén után",
+"Drénhozam óránként",
+"Köhögtetés és légzőtorna"
+],
+"kw": [
+"bordatörés",
+"mellkascső",
+"feszülő pneumothorax",
+"tüdőcontusio",
+"thoracotomia"
+],
+"ref": "ATLS 11th ed. 2025, EAST, WTA"
+},
+{
+"id": "147",
+"sp": "trauma",
+"t": "Hasi trauma",
+"s": "Tompa vagy áthatoló hasi sérülés",
+"sev": "max",
+"k": [
+[
+"FAST +",
+"és sokk: laparotomia"
+],
+[
+"CT",
+"csak hemodinamikailag stabil betegnél"
+],
+[
+"Biztonságiöv-jel",
+"gyanakodj bélsérülésre"
+]
+],
+"ask": [
+"FAST, ismételd, ha változik a beteg",
+"CT iv. kontraszttal, ha stabil",
+"Vérkép, laktát, lipáz, májfunkció, keresztpróba",
+"Vizelet és hCG"
+],
+"pearl": "A negatív FAST nem zárja ki a bél-, retroperitonealis vagy korai parenchymás szervsérülést.",
+"steps": [
+{
+"h": "Instabil: sokk",
+"d": [
+"Tranexámsav · 1 g iv. 100 ml fiz. sóban 10 perc alatt",
+"Majd tranexámsav · 1 g iv. 500 ml fiz. sóban 8 óra alatt"
+],
+"n": "Masszív transzfúzió 1:1:1. Szisztolés 80-90 Hgmm, ha nincs koponyasérülés."
+},
+{
+"h": "Instabil és FAST pozitív",
+"d": [],
+"n": "Műtő. Se CT, se további vizsgálat."
+},
+{
+"h": "Instabil és FAST negatív",
+"d": [],
+"n": "Keresd a mellkasban, medencében, hosszú csontokban. FAST ismétlése percek múlva."
+},
+{
+"h": "Áthatoló sérülés vagy perforatio gyanúja",
+"d": [
+"Ceftriaxon · 2 g iv. 30 perc alatt",
+"Metronidazol · 500 mg iv. 30 perc alatt"
+],
+"n": "Bemetszés előtt. Műtét után 24 órával állítsd le."
+},
+{
+"h": "Stabil parenchymás szervsérülés",
+"d": [
+"Morfin · 0,05-0,1 mg/kg lassan iv."
+],
+"n": "Felvétel, ismételt vizsgálat, hemoglobin 6 óránként. Kontrasztkilépés: angioembolisatio."
+}
+],
+"warn": [
+"Beszúródott tárgy eltávolítása műtőn kívül",
+"Az első normális hemoglobint a vérzés hiányának venni",
+"Fájdalomcsillapítás megtagadása, hogy ne fedje el a képet",
+"Biztonságiöv-jeles beteg hazaadása egy normális CT után, megfigyelés nélkül"
+],
+"call": [
+"Peritonitis, evisceratio vagy hasüregbe hatoló lövés → laparotomia",
+"Sokk sebész nélkül → azonnali áthelyezés, közben folyó vérrel"
+],
+"out": [
+"Ismételt hasi vizsgálat",
+"Hemoglobin és laktát megismételve",
+"Tetanusz rendben",
+"Vizelet színe ellenőrizve"
+],
+"kw": [
+"léprepedés",
+"májsérülés",
+"szúrt sérülés",
+"lőtt sérülés",
+"haemoperitoneum"
+],
+"ref": "ATLS 11th ed. 2025, WSES, EAST"
+},
+{
+"id": "148",
+"sp": "trauma",
+"t": "Instabil medencetörés",
+"s": "Nagy energiájú trauma, medencefájdalom és sokk",
+"sev": "max",
+"k": [
+[
+"Trochanterek",
+"a medenceöv szintje, nem a csípőlapát"
+],
+[
+"Több liter",
+"rejtőzhet a retroperitoneumban"
+],
+[
+"1 vizsgálat",
+"a medencét soha ne rugóztasd"
+]
+],
+"ask": [
+"Medenceröntgen a sokktalanítóban",
+"FAST: hasi vérzés is?",
+"Vérgáz, INR, fibrinogén, keresztpróba",
+"Gát, rectum, vagina, húgycsőnyílás: vér?"
+],
+"pearl": "Már gyanúra zárd a medencét, röntgen előtt. A medenceöv az első vérzéscsillapító.",
+"steps": [
+{
+"h": "Zárd össze",
+"d": [],
+"n": "Medenceöv vagy lepedő a nagytomporoknál, térdek össze, lábfejek befelé rotálva."
+},
+{
+"h": "Vérzés < 3 óra",
+"d": [
+"Tranexámsav · 1 g iv. 100 ml fiz. sóban 10 perc alatt",
+"Majd tranexámsav · 1 g iv. 500 ml fiz. sóban 8 óra alatt",
+"10%-os kalcium-glükonát · 30 ml iv. 10 perc alatt"
+],
+"n": "Masszív transzfúzió 1:1:1. Szisztolés 80-90 Hgmm, ha nincs koponyasérülés."
+},
+{
+"h": "FAST pozitív és instabil",
+"d": [],
+"n": "Laparotomia preperitonealis tamponálással és fixateur externe-nel."
+},
+{
+"h": "FAST negatív és instabil",
+"d": [],
+"n": "Preperitonealis tamponálás vagy angioembolisatio, amelyik gyorsabb."
+},
+{
+"h": "Nyílt törés: gát-, rectum- vagy vaginasérülés",
+"d": [
+"Ceftriaxon · 2 g iv. 30 perc alatt",
+"Metronidazol · 500 mg iv. 30 perc alatt"
+],
+"n": "Tetanusz. Korai sebészi vizsgálat."
+},
+{
+"h": "Fájdalom",
+"d": [
+"Ketamin · 0,1-0,3 mg/kg iv. 15 perc alatt",
+"Fentanil · 0,5-1 mcg/kg lassan iv."
+]
+}
+],
+"warn": [
+"Medenceöv a csípőlapáton: nem zár",
+"Ismételt medencekompresszió: leválasztja az alvadékot",
+"Hólyagkatéter véres húgycsőnyílásnál: előbb urethrographia",
+"Tengelyben fordítás a medenceöv felhelyezése előtt"
+],
+"call": [
+"Minden instabil medence → traumatológia, sebészet és intervenciós radiológia együtt",
+"Nincs angiográfia vagy tamponálás → áthelyezés medenceövvel"
+],
+"out": [
+"Distalis pulzusok és érzés",
+"Bőr a medenceöv alatt; 24 órán belül vedd le",
+"Laktát és hemoglobin megismételve",
+"Hüvelyi és rectalis vizsgálat dokumentálva"
+],
+"kw": [
+"medencegyűrű",
+"open book törés",
+"medenceöv",
+"retroperitonealis haematoma"
+],
+"ref": "ATLS 11th ed. 2025, WSES 2017"
+},
+{
+"id": "149",
+"sp": "trauma",
+"t": "Nyaki gerinc sérülés",
+"s": "Nyaki trauma fájdalommal, deficittel vagy tudatzavarral",
+"sev": "high",
+"k": [
+[
+"NEXUS 0/5",
+"nem kell képalkotás, ha < 65 éves"
+],
+[
+"CT",
+"első vizsgálat, nem röntgen"
+],
+[
+"C3-C5",
+"a rekeszizom veszélyben"
+]
+],
+"ask": [
+"Nyaki CT bármely NEXUS-kritériumnál vagy ≥ 65 évesnél",
+"Motoros szint, érzésszint, perianalis érzés",
+"Vitálkapacitás és CO₂ deficit esetén",
+"MR, ha deficit van vagy a CT nem magyarázza"
+],
+"pearl": "Hypotonia bradycardiával és meleg bőrrel neurogén sokkra utal, de előbb zárd ki a vérzést.",
+"steps": [
+{
+"h": "NEXUS, mind az öt hiányzik",
+"d": [],
+"n": "Középvonali érzékenység, gócjel, csökkent éberség, intoxikáció, figyelemelterelő fájdalmas sérülés. Ha egyik sincs és < 65 éves: klinikailag felszabadítható."
+},
+{
+"h": "Korlátozd a mozgást",
+"d": [],
+"n": "Nyakrögzítő, fejblokk, kézi tengelyben tartás. Mielőbb le a kemény hordágyról."
+},
+{
+"h": "Légút",
+"d": [
+"Ketamin · 1-2 mg/kg iv.",
+"Rokurónium · 1,2 mg/kg iv."
+],
+"n": "Intubálj C5 feletti komplett sérülésnél, ha a vitálkapacitás < 15 ml/kg vagy emelkedik a CO₂. Videolaryngoscop."
+},
+{
+"h": "Neurogén sokk",
+"d": [
+"Noradrenalin · 0,05-0,5 mcg/kg/perc iv.",
+"Atropin · 1 mg iv. 3-5 percenként, max. 3 mg"
+],
+"n": "Előbb 500-1000 ml folyadék. MAP ≥ 75-80 Hgmm 3-7 napig, max. 90-95. Noradrenalin: 8 mg 250 ml 5%-os glükózban (32 mcg/ml)."
+},
+{
+"h": "Fájdalom",
+"d": [
+"Paracetamol · 1 g iv. 15 perc alatt 6 óránként",
+"Morfin · 0,05-0,1 mg/kg lassan iv."
+]
+}
+],
+"warn": [
+"A sokkot a gerincvelőre fogni a vérzés kizárása nélkül",
+"Nyakrögzítő erőltetése Bechterew-kórban: hagyd a saját tartásában",
+"Nagy adagú metilprednizolon: nem rutin",
+"Felnőtt nyakának felszabadítása csak röntgennel"
+],
+"call": [
+"Törés, ficam vagy deficit → azonnal gerincsebészet; dekompresszió lehetőleg < 24 óra",
+"C5 vagy magasabb szint → ITO"
+],
+"out": [
+"Neurológiai vizsgálat megismételve, idővel",
+"Hólyagkatéter deficit esetén",
+"Nyomáspontok védve",
+"A gerinc többi szakasza leképezve"
+],
+"kw": [
+"nyaktörés",
+"tetraplegia",
+"nyakrögzítő",
+"neurogén sokk",
+"NEXUS"
+],
+"ref": "NEXUS, Canadian C-Spine Rule, AO Spine 2024"
+},
+{
+"id": "150",
+"sp": "trauma",
+"t": "Nyílt törés",
+"s": "Sebbel közlekedő törés",
+"sev": "high",
+"k": [
+[
+"< 1 óra",
+"első antibiotikumadag"
+],
+[
+"< 24 óra",
+"sebészi debridement"
+],
+[
+"2 g iv.",
+"cefazolin; 3 g, ha ≥ 120 kg"
+]
+],
+"ask": [
+"Pulzus, érzés és mozgás repozíció előtt és után",
+"Kétirányú röntgen mindkét ízülettel",
+"Fotózd le a sebet, majd fedd be",
+"CT-angiográfia, ha repozíció után kóros a pulzus"
+],
+"pearl": "A törés feletti kis seb nyílt törés, amíg a sebész mást nem igazol.",
+"steps": [
+{
+"h": "Antibiotikum most",
+"d": [
+"Cefazolin · 2 g iv. 3-5 perc alatt 8 óránként"
+],
+"n": "Súlyos penicillin- vagy cefalosporinallergia: klindamicin 900 mg iv. 30 perc alatt 8 óránként."
+},
+{
+"h": "Nagy, roncsolt vagy erősen szennyezett: Gustilo III",
+"d": [
+"Ceftriaxon · 2 g iv. 30 perc alatt 24 óránként cefazolin helyett",
+"vagy mellé Gentamicin · 5 mg/kg iv. 100 ml fiz. sóban 30-60 perc alatt 24 óránként"
+],
+"n": "Sokkban és veseelégtelenségben kerüld a gentamicint."
+},
+{
+"h": "Föld, istálló vagy széklet",
+"d": [
+"Mellé Metronidazol · 500 mg iv. 30 perc alatt 8 óránként"
+],
+"n": "Hat az anaerobokra, köztük a Clostridiumra."
+},
+{
+"h": "Tetanusz",
+"d": [
+"Tetanuszoltás · 0,5 ml im., ha ≥ 5 éve, < 3 adag vagy ismeretlen",
+"Tetanusz-immunglobulin · 250 NE im., ha < 3 adag vagy ismeretlen"
+],
+"n": "Külön helyre."
+},
+{
+"h": "Fájdalom, repozíció és fedés",
+"d": [
+"Ketamin · 0,1-0,3 mg/kg iv. 15 perc alatt"
+],
+"n": "Durva szennyeződés eltávolítása, sóoldatos fedőkötés, tengelybe állítás és sín."
+}
+],
+"warn": [
+"Az antibiotikum késleltetése a röntgen miatt",
+"A seb szondázása vagy nagynyomású öblítése az SBO-n",
+"A seb ismételt kitakarása",
+"A seb zárása az SBO-n"
+],
+"call": [
+"Mind → azonnal traumatológia",
+"Tengelybe állítás után sincs pulzus, vagy compartment szindróma → azonnal műtő"
+],
+"out": [
+"Pulzus dokumentálva sínezés után",
+"Antibiotikum ideje felírva",
+"Zárás után 24 órával leállítás; III. típusnál max. 72 óra"
+],
+"kw": [
+"komplikált törés",
+"Gustilo",
+"kilátszó csont",
+"tibia"
+],
+"ref": "ACS TQIP Orthopaedic Trauma, AAOS 2022, BOAST 4"
+},
+{
+"id": "151",
+"sp": "trauma",
+"t": "Csípőtáji törés időskorban",
+"s": "Elesés, lágyékfájdalom, rövidült és kirotált láb",
+"sev": "high",
+"k": [
+[
+"< 24-48 óra",
+"műtét"
+],
+[
+"Idegblokád",
+"a legjobb fájdalomcsillapító, opioidkímélő"
+],
+[
+"2-10%",
+"nem látszik az első röntgenen"
+]
+],
+"ask": [
+"Medence AP és oldalirányú csípőröntgen; MR vagy CT, ha negatív és nem tud járni",
+"EKG, vérkép, elektrolitok, kreatinin, INR",
+"CK, ha sokáig feküdt a földön",
+"Miért esett el? Syncope, sepsis, stroke"
+],
+"pearl": "Minden ágyban töltött óra deliriumot, pneumoniát és decubitust hoz. A gyorsan rendezhetőt rendezd; ne várj a tökéletesre.",
+"steps": [
+{
+"h": "Fájdalom érkezéskor",
+"d": [
+"Paracetamol · 1 g iv. 15 perc alatt 6-8 óránként"
+],
+"n": "15 mg/kg, ha < 50 kg. Esendőnél maximum 3 g/nap."
+},
+{
+"h": "Fascia iliaca vagy femoralis blokád",
+"d": [
+"0,25%-os bupivakain · 30 ml (75 mg), max. 2 mg/kg"
+],
+"n": "Ultrahanggal, 5 ml-enként aspirálva. 40 kg alatt csökkentsd a térfogatot. 20%-os lipidemulzió kéznél."
+},
+{
+"h": "Továbbra is fáj",
+"d": [
+"Morfin · 1-2 mg iv. 5-10 percenként, titrálva"
+],
+"n": "Veseelégtelenség: fentanil 12,5-25 mcg iv."
+},
+{
+"h": "Folyadék",
+"d": [
+"Ringer-laktát · 250-500 ml iv. 1-2 óra alatt"
+],
+"n": "Hallgasd újra a tüdőt. Utána a po. bevitel szerint."
+},
+{
+"h": "Műtét előtt",
+"d": [
+"Cefazolin · 2 g iv. a bemetszés előtt 60 percen belül",
+"Enoxaparin · 40 mg sc. 24 óránként"
+],
+"n": "Enoxaparin ≥ 12 órával spinalis előtt. 30 mg, ha a clearance < 30 ml/perc."
+}
+],
+"warn": [
+"Járásképtelen beteg hazaadása normális röntgennel",
+"NSAID esendő vagy vesebeteg betegnél",
+"A műtét késleltetése olyan echo miatt, ami semmin sem változtat",
+"Benzodiazepin agitatióra: több delirium"
+],
+"call": [
+"Mind → traumatológia és geriátria felvételkor",
+"Antikoagulált → felfüggesztés vagy időzítés megtervezése aneszteziológussal még ma"
+],
+"out": [
+"Antidecubitus matrac, sarok az ágytól elemelve",
+"Deliriumszűrés (4AT)",
+"Utolsó étkezés/ivás ideje felírva"
+],
+"kw": [
+"csípőtörés",
+"combnyak",
+"idős beteg elesése",
+"fascia iliaca"
+],
+"ref": "AAOS 2021, NICE CG124"
+},
+{
+"id": "152",
+"sp": "trauma",
+"t": "Compartment szindróma",
+"s": "Erős végtagfájdalom törés, zúzódás, gipsz vagy reperfúzió után",
+"sev": "max",
+"k": [
+[
+"≤ 30 Hgmm",
+"diasztolés mínusz rekesznyomás"
+],
+[
+"Passzív nyújtás",
+"fájdalom: a legkorábbi jel"
+],
+[
+"< 6 óra",
+"a fasciotomiáig"
+]
+],
+"ask": [
+"Klinikai diagnózis: aránytalan fájdalom",
+"Rekesznyomás, ha szedált vagy kétséges",
+"CK, kálium, kreatinin, vizelet",
+"A sérülés és a kezdet ideje"
+],
+"pearl": "A pulzus nagyon sokáig megvan. Aki az öt P-re vár, a necrosisra vár.",
+"steps": [
+{
+"h": "Szüntess meg minden szorítást",
+"d": [],
+"n": "Gipsz és bélés felvágása a bőrig, kötések le. A végtag szívmagasságban, ne felpolcolva."
+},
+{
+"h": "Állítsd helyre a perfúziót",
+"d": [
+"0,9%-os NaCl · 500 ml iv. 15-30 perc alatt"
+],
+"n": "Rendezd a hypotoniát: csökkenti a perfúziós nyomást. Oxigén."
+},
+{
+"h": "Fájdalom",
+"d": [
+"Morfin · 0,05-0,1 mg/kg lassan iv."
+],
+"n": "A növekvő opioidigény jel, nem kellemetlenség."
+},
+{
+"h": "30 perc alatt nem javul, vagy delta ≤ 30 Hgmm",
+"d": [],
+"n": "Minden rekesz fasciotomiája. Delta = diasztolés nyomás mínusz rekesznyomás."
+},
+{
+"h": "CK > 5000 U/l vagy sötét vizelet",
+"d": [
+"0,9%-os NaCl · kezdetben 500-1000 ml/óra iv."
+],
+"n": "Cél vizelet 200-300 ml/óra. Csökkentsd, ha nincs vizelet."
+},
+{
+"h": "K⁺ ≥ 6,5 mEq/l vagy EKG-eltérés",
+"d": [
+"10%-os kalcium-glükonát · 30 ml iv. 5-10 perc alatt"
+],
+"n": "Utána kezeld hyperkalaemiaként."
+}
+],
+"warn": [
+"Kizárni, mert van pulzus",
+"Idegblokád a sebész értesítése nélkül: elfedi a fájdalmat",
+"Jég vagy felpolcolás: rosszabb perfúzió",
+"Egyetlen normális nyomás fennálló tünetekkel"
+],
+"call": [
+"Már gyanúra → traumatológus vagy érsebész azonnal az ágyhoz",
+"Jelentkezés > 24-48 óra után → a sebész dönt: a fasciotomia árthat"
+],
+"out": [
+"Passzív nyújtási fájdalom óránként dokumentálva",
+"Érzés az első lábujjközben",
+"CK és K⁺ 6 óránként",
+"Éhgyomor"
+],
+"kw": [
+"szoros gipsz",
+"tibiatörés",
+"crush sérülés",
+"fasciotomia",
+"rhabdomyolysis"
+],
+"ref": "BOAST 2016, AAOS 2018"
+},
+{
+"id": "153",
+"sp": "trauma",
+"t": "Vállficam",
+"s": "Deformált, fájdalmas váll esés vagy görcsroham után",
+"sev": "mod",
+"k": [
+[
+"95%",
+"elülső"
+],
+[
+"Nervus axillaris",
+"vizsgáld előtte és utána"
+],
+[
+"Villanykörte-jel",
+"hátsó: görcsroham, áramütés"
+]
+],
+"ask": [
+"Röntgen AP, plusz axillaris vagy scapula-Y",
+"Érzés a deltoideus felett, radialis pulzus",
+"Első alkalom? A sérülés óta eltelt idő",
+"Humerusnyak-törés?"
+],
+"pearl": "A legjobb technika a lassú: laza beteg, egyenletes húzás, erő nélkül.",
+"steps": [
+{
+"h": "Fájdalomcsillapítás",
+"d": [
+"1%-os lidokain · 20 ml (200 mg) intraarticularisan, max. 4,5 mg/kg"
+],
+"n": "Oldalról, 2 cm-rel az acromion alatt. Aspirálj, 30 mp alatt add be, várj 15 percet."
+},
+{
+"h": "Ha nem elég: szedálás",
+"d": [
+"Propofol · 0,5-1 mg/kg iv. 1-2 perc alatt, majd 0,25-0,5 mg/kg",
+"vagy Ketamin · 1 mg/kg iv. 1-2 perc alatt"
+],
+"n": "Időseknél kisebb adag. Monitor, oxigén, kapnográfia, második orvos."
+},
+{
+"h": "Elülső repozíció",
+"d": [],
+"n": "Kirotáció, Cunningham, scapulamanipuláció vagy húzás-ellenhúzás."
+},
+{
+"h": "Hátsó repozíció",
+"d": [],
+"n": "Traumatológussal: axiális húzás és óvatos kirotáció."
+},
+{
+"h": "Utána",
+"d": [
+"Ibuprofén · 400 mg po. 8 óránként",
+"Paracetamol · 1 g po. 6-8 óránként, max. 4 g/nap"
+],
+"n": "Karfelkötő 1-3 hétig, majd gyógytorna."
+}
+],
+"warn": [
+"Repozíció humerusnyak-törésnél: elmozdítja",
+"Hippokratészi vagy Kocher-módszer erővel: törés, idegsérülés",
+"Hátsó ficam elnézése csak AP felvételen",
+"Az idegvizsgálat dokumentálásának elmaradása repozíció előtt"
+],
+"call": [
+"Luxatiós törés, > 3 hét vagy 2 sikertelen kísérlet → traumatológia",
+"Nincs pulzus vagy hideg kéz → azonnal érsebészet"
+],
+"out": [
+"Röntgen repozíció után",
+"Deltoideus-érzés és pulzus újra ellenőrizve",
+"Szedálás után teljesen éber",
+"> 40 éves: rotátorköpeny-ellenőrzés 1-2 hét múlva"
+],
+"kw": [
+"kiugrott váll",
+"luxatio",
+"görcsroham",
+"Hill-Sachs",
+"Bankart"
+],
+"ref": "ACEP procedural sedation 2014, BESS/BOA"
+},
+{
+"id": "154",
+"sp": "trauma",
+"t": "Sebek: zárás, antibiotikum és tetanusz",
+"s": "Vágott, repesztett és szúrt sebek",
+"sev": "mod",
+"k": [
+[
+"Antibiotikum nem",
+"egyszerű, tiszta sebre"
+],
+[
+"≥ 5 év",
+"szennyezett seb: olts"
+],
+[
+"250 NE im.",
+"tetanusz-immunglobulin"
+]
+],
+"ask": [
+"Mechanizmus, idő, idegentest, foglalkozás, domináns kéz",
+"Érzés, inak és perfúzió érzéstelenítés előtt",
+"Röntgen üveg, fém vagy ízület feletti seb esetén",
+"Tetanuszoltások: hány, mikor"
+],
+"pearl": "Az öblítés több fertőzést előz meg, mint bármely antibiotikum: 50-100 ml cm-enként. A csapvíz megfelel.",
+"steps": [
+{
+"h": "Érzéstelenítés",
+"d": [
+"1%-os lidokain · max. 4,5 mg/kg (300 mg)",
+"Adrenalinnal · max. 7 mg/kg (500 mg)"
+],
+"n": "1% = 10 mg/ml. Lassan infiltrálj, a sebszéleken át."
+},
+{
+"h": "Zárd vagy hagyd nyitva",
+"d": [],
+"n": "Zárd, ha tiszta és < 12-18 óra; arc 24 óráig. Hagyd nyitva, ha fertőzött, devitalizált vagy mély szúrt seb."
+},
+{
+"h": "Antibiotikum IGEN",
+"d": [
+"Cefalexin · 500 mg po. 6 óránként 3-5 napig"
+],
+"n": "Erős szennyeződés, roncsolás, szabadon lévő ín, ízület vagy porc, immunszuppresszió. Harapás: lásd a harapáskártyát. Egyébként NEM."
+},
+{
+"h": "Tetanusz, tiszta kis seb",
+"d": [
+"Tetanuszoltás · 0,5 ml im., ha ≥ 10 éve, < 3 adag vagy ismeretlen"
+],
+"n": "Immunglobulin nem kell."
+},
+{
+"h": "Tetanusz, szennyezett vagy mély seb",
+"d": [
+"Tetanuszoltás · 0,5 ml im., ha ≥ 5 éve, < 3 adag vagy ismeretlen",
+"Tetanusz-immunglobulin · 250 NE im., ha < 3 adag vagy ismeretlen"
+],
+"n": "Az oltástól eltérő helyre."
+}
+],
+"warn": [
+"Érzésvizsgálat érzéstelenítés után",
+"Elnézett üveg: mindig röntgen",
+"Varrás ízület felett az ízületi nyílás kizárása nélkül",
+"Antibiotikum öblítés helyett"
+],
+"call": [
+"Ín, ideg, ízület, ér, szemhéjszél → sebész",
+"Nagynyomású befecskendezéses sérülés, ha apró is → azonnal kézsebészet"
+],
+"out": [
+"Funkció dokumentálva",
+"Varratszedés: arc 5, hajas fejbőr 7-10, törzs 10, végtag 10-14 nap",
+"Fertőzés jelei elmagyarázva",
+"Oltási kártya frissítve"
+],
+"kw": [
+"vágás",
+"varrat",
+"repesztett seb",
+"tetanuszinjekció",
+"szögbe lépett"
+],
+"ref": "CDC tetanus guidance, ACEP, WHO"
+},
+{
+"id": "155",
+"sp": "trauma",
+"t": "Állat- és emberharapás",
+"s": "Bármilyen foggal okozott bőrsérülés",
+"sev": "mod",
+"k": [
+[
+"875/125 mg",
+"amoxicillin-klavulánsav"
+],
+[
+"20 NE/kg",
+"veszettség-immunglobulin"
+],
+[
+"15 perc",
+"mosás szappannal és vízzel"
+]
+],
+"ask": [
+"Állat, gazda, oltottság, kiprovokált vagy sem",
+"Kéz, ízület vagy ín érintett?",
+"Röntgen: kézharapás, macskaharapás, fogdarab",
+"Tetanusz, lép, immunszuppresszió, májbetegség"
+],
+"pearl": "Az ökölharc utáni ujjperc-seb ízületbe hatoló emberharapás, amíg az ellenkezője be nem bizonyosodik.",
+"steps": [
+{
+"h": "Mosás",
+"d": [
+"Povidon-jód · helyileg, mosás után"
+],
+"n": "15 perc, majd öblítés. Elhalt szövet eltávolítása."
+},
+{
+"h": "Zárjam?",
+"d": [],
+"n": "Arc: igen, öblítés után. Kéz, szúrt, macska-, emberharapás vagy > 12 óra: hagyd nyitva."
+},
+{
+"h": "Antibiotikum IGEN: macska, ember, kéz, arc, szúrt, varrt, immunszupprimált",
+"d": [
+"Amoxicillin-klavulánsav · 875/125 mg po. 12 óránként 3-5 napig"
+],
+"n": "Allergia: doxiciklin 100 mg 12 óránként, plusz metronidazol 500 mg 8 óránként po. Felületes kutyaharapás: NEM."
+},
+{
+"h": "Már fertőzött vagy mély kézsérülés",
+"d": [
+"Ampicillin-szulbaktám · 3 g iv. 100 ml fiz. sóban 30 perc alatt 6 óránként"
+],
+"n": "Tenyésztés és sebészi kimosás."
+},
+{
+"h": "Veszettség veszélye",
+"d": [
+"Veszettség elleni oltás · 1 adag im. deltoideusba a 0., 3., 7., 14. napon",
+"Veszettség-immunglobulin · 20 NE/kg a sebbe és köré"
+],
+"n": "Lóeredetű készítmény: 40 NE/kg. Az oltás 7. napja után már ne. Immunszupprimált: a 28. napon is. Korábban oltott: 0. és 3. nap, immunglobulin nélkül."
+},
+{
+"h": "Tetanusz",
+"d": [
+"Tetanuszoltás · 0,5 ml im., ha ≥ 5 éve, < 3 adag vagy ismeretlen"
+],
+"n": "< 3 adag vagy ismeretlen: mellé immunglobulin 250 NE im."
+}
+],
+"warn": [
+"Csak cefalexin: nem hat Pasteurellára és Eikenellára",
+"Veszettség elleni oltás a farizomba",
+"Denevér: olts látható seb nélkül is",
+"Emberharapás: hepatitis B és HIV mérlegelésének elmaradása"
+],
+"call": [
+"Ízület, ín vagy terjedő kézfertőzés → azonnal kézsebészet",
+"Láz vagy sokk kutyaharapás után, hiányzó lép → ITO"
+],
+"out": [
+"Kontroll 24-48 óra múlva",
+"Az állat 10 napos megfigyelése, ha kutya vagy macska",
+"Oltási időpontok felírva"
+],
+"kw": [
+"kutyaharapás",
+"macskaharapás",
+"verekedésből származó harapás",
+"veszettség",
+"ököl-fog sérülés"
+],
+"ref": "IDSA 2014, CDC rabies PEP, WHO 2018"
+},
+{
+"id": "156",
+"sp": "trauma",
+"t": "Súlyos égés",
+"s": "Másod- vagy harmadfokú égés a testfelszín ≥ 20%-án, vagy légúti",
+"sev": "max",
+"k": [
+[
+"2 ml/kg/%",
+"Ringer 24 óra alatt"
+],
+[
+"8 óra",
+"a fele, az égéstől számítva"
+],
+[
+"0,5 ml/kg/óra",
+"vizeletcél"
+]
+],
+"ask": [
+"Égett %: kilences szabály, az elsőfokú nem számít",
+"Az égés ideje, testsúly, zárt tér",
+"Vérgáz karboxihemoglobinnal, laktát",
+"CK, K⁺ és EKG elektromos égésnél"
+],
+"pearl": "A képlet csak a kezdő sebességet adja meg. Az első órától a vizelet dönt.",
+"steps": [
+{
+"h": "Légút és oxigén",
+"d": [
+"Oxigén · 100% rezervoáros maszkon"
+],
+"n": "Rekedtség, stridor, égett száj vagy mély arcégés: korán intubálj, tubus ≥ 8 mm."
+},
+{
+"h": "Folyadék",
+"d": [
+"Ringer-laktát · 2 ml × kg × égett % iv. 24 óra alatt"
+],
+"n": "80 kg, 30%: 4800 ml; 300 ml/óra az első 8 órában. Magasfeszültségű áramütés: 4 ml."
+},
+{
+"h": "Óránként módosíts",
+"d": [],
+"n": "Vizelet 0,5 ml/kg/óra (75-100 ml/óra áramütésnél sötét vizelettel). A sebességet 20-25%-kal változtasd."
+},
+{
+"h": "Füst, plusz coma, sokk vagy laktát ≥ 8-10 mmol/l",
+"d": [
+"Hidroxokobalamin · 5 g iv. 200 ml fiz. sóban 15 perc alatt"
+],
+"n": "Cianid. 5 g ismételhető."
+},
+{
+"h": "Fájdalom",
+"d": [
+"Morfin · 0,05-0,1 mg/kg lassan iv., titrálva",
+"Ketamin · 0,1-0,3 mg/kg iv. 15 perc alatt"
+],
+"n": "Csak iv., soha im."
+},
+{
+"h": "Seb",
+"d": [
+"Tetanuszoltás · 0,5 ml im., ha ≥ 5 éve, < 3 adag vagy ismeretlen"
+],
+"n": "Hűtés folyó vízzel 20 percig 3 órán belül, majd tiszta, száraz fedés, tartsd melegen. < 3 adag vagy ismeretlen: mellé immunglobulin 250 NE im."
+}
+],
+"warn": [
+"Profilaktikus szisztémás antibiotikum: nem",
+"Jég: mélyíti az égést, hypothermia",
+"Az erythema beszámítása: folyadéktúlterhelés",
+"Normális SpO₂ alapján kizárni a szén-monoxidot"
+],
+"call": [
+"≥ 10% részleges vastagságú, bármely teljes vastagságú, arc, kéz, genitália, ízület, inhalációs, elektromos, kémiai → égési centrum",
+"Körkörös, pulzus nélkül vagy rossz lélegeztethetőséggel → azonnal escharotomia"
+],
+"out": [
+"Óradiuresis katéterrel",
+"Gyűrűk és ruházat eltávolítva",
+"Distalis pulzusok óránként"
+],
+"kw": [
+"tűz",
+"forrázás",
+"Parkland",
+"füstmérgezés",
+"áramütéses égés"
+],
+"ref": "American Burn Association 2023, ABLS, ATLS 11th ed. 2025"
+},
+{
+"id": "157",
+"sp": "trauma",
+"t": "Hőguta",
+"s": "Maghőmérséklet > 40 °C tudatzavarral",
+"sev": "max",
+"k": [
+[
+"> 40 °C",
+"rectalisan, és zavartság"
+],
+[
+"< 30 perc",
+"39 °C alá"
+],
+[
+"39 °C",
+"aktív hűtés leállítása"
+]
+],
+"ask": [
+"Rectalis vagy oesophagealis hőmérséklet",
+"Vércukor, Na⁺, K⁺, vérgáz, laktát",
+"CK, kreatinin, májfunkció, INR",
+"EKG; CT vagy lumbálpunkció, ha nem tér magához"
+],
+"pearl": "Előbb hűts, aztán szállíts és vizsgálj. A verejtékezés nem zárja ki.",
+"steps": [
+{
+"h": "Légút, vércukor, vetkőztetés",
+"d": [
+"Ha alacsony: 50%-os glükóz · 50 ml (25 g) iv. 3-5 perc alatt"
+],
+"n": "Intubálj, ha nem védi a légutat: rokurónium, ne szukcinilkolin, ha a K⁺ vagy a CK magas lehet."
+},
+{
+"h": "Hűtés: fiatal, terheléses",
+"d": [],
+"n": "Jeges vagy hideg vizes merítés nyakig, a vizet kavarva."
+},
+{
+"h": "Hűtés: idős vagy nincs kád",
+"d": [],
+"n": "Langyos víz permetezése ventilátorral, jégtömlő nyakra, hónaljba és lágyékra, gyakran cserélt nedves lepedő."
+},
+{
+"h": "Folyadék",
+"d": [
+"Ringer-laktát vagy fiz. só · 500 ml iv. 15 perc alatt"
+],
+"n": "Ismétlés a válasz szerint, általában 1-2 l az első órában. Időseknél kevesebb."
+},
+{
+"h": "Reszketés, agitatio vagy görcsroham",
+"d": [
+"Midazolám · 2-2,5 mg iv. 2 perc alatt, 5 percenként ismételhető",
+"Görcsroham: Lorazepám · 4 mg iv. 2 perc alatt"
+],
+"n": "Figyeld a légzést."
+},
+{
+"h": "39 °C-nál",
+"d": [],
+"n": "Állítsd le, szárítsd meg, monitorozd: túlhűlés és visszamelegedés is előfordul."
+}
+],
+"warn": [
+"Paracetamol, aszpirin vagy NSAID: itt hatástalan és toxikus",
+"Dantrolén: nem ajánlott",
+"Hónalj- vagy fülhőmérő: alábecsül",
+"Lázas betegnél hőgutát feltételezni: gondolj sepsisre, szerotonin-szindrómára"
+],
+"call": [
+"Mind → ITO vagy monitorozott ágy",
+"Emelkedő INR, transzamináz, CK vagy anuria → ITO és korai áthelyezés"
+],
+"out": [
+"Maghőmérséklet 5 percenként, majd óránként",
+"CK, májfunkció és INR 12-24 óra múlva",
+"Vizelet > 0,5 ml/kg/óra",
+"Gyógyszerlista: antikolinerg szerek, diuretikumok"
+],
+"kw": [
+"hyperthermia",
+"összeesés hőségben",
+"hőhullám",
+"maraton",
+"terheléses"
+],
+"ref": "SCCM 2025, Wilderness Medical Society 2024"
+}
+]

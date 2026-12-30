@@ -1,0 +1,636 @@
+6610	Udar niedokrwienny: tromboliza
+6611	Deficyt powodujący niesprawność, ostatnio zdrowy < 4,5 h temu
+6612	4,5 h
+6613	od kiedy ostatnio był zdrowy
+6614	≤ 25 min
+6615	od drzwi do TK głowy
+6616	≤ 60 min
+6617	od drzwi do igły, najlepiej ≤ 30
+6618	Dokładna godzina, kiedy ostatnio był zdrowy, NIHSS
+6619	Najpierw glikemia: poniżej 60 mg/dl (3,3 mmol/l) wyrównać i zbadać ponownie
+6620	TK, potem bez zwłoki angio-TK
+6621	INR, płytki tylko przy leczeniu przeciwkrzepliwym lub podejrzeniu skazy
+6622	Liczyć od momentu, gdy ostatnio był zdrowy, nie od znalezienia.
+6623	Ciśnienie powyżej 185/110? Najpierw obniżyć
+6624	Labetalol · 10-20 mg i.v.
+6625	Urapidyl · 12,5-25 mg i.v.
+6626	Wybrać jeden. Labetalol w 1-2 min. Nikardypina: zwiększać o 2,5 mg/h co 5-15 min, maks. 15 mg/h.
+6627	TK bez krwi: tromboliza (wybrać jeden)
+6628	Tenekteplaza · 0,25 mg/kg i.v., maks. 25 mg
+6629	Alteplaza · 0,9 mg/kg i.v., maks. 90 mg
+6630	Tenekteplaza: jeden bolus w 5 s. Alteplaza: 10% w 1 min, reszta w 60 min.
+6631	Niedrożność dużego naczynia?
+6632	Także trombektomia, bez czekania na efekt trombolizy.
+6633	Pierwsze 24 h
+6634	Ciśnienie poniżej 180/105. Kontrola co 15 min przez 2 h, co 30 min przez 6 h, potem co godzinę.
+6635	Ból głowy, wymioty lub pogorszenie po trombolizie?
+6636	Krioprecypitat · 10 j. i.v.
+6637	Kwas traneksamowy · 1 g i.v.
+6638	Przerwać alteplazę, pilne TK. Jeśli krew: krioprecypitat w 10-30 min, kwas traneksamowy w 10 min.
+6639	Zawałowa dawka tenekteplazy (0,5 mg/kg)
+6640	Leki przeciwzakrzepowe w ciągu 24 h po trombolizie
+6641	INR powyżej 1,7, płytki poniżej 100000/mm³, DOAC w ciągu 48 h: bez trombolizy bez specjalisty
+6642	Bez trombolizy: rozległa hipodensja, zapalenie wsierdzia, rozwarstwienie aorty, guz mózgu, uraz głowy lub neurochirurgia w ciągu 14 dni
+6643	Niedrożność dużego naczynia → ośrodek trombektomii od razu
+6644	Nieznany początek lub 4,5-24 h z tkanką do uratowania → zespół udarowy
+6645	Dawka i masa ciała sprawdzone podwójnie
+6646	Test połykania przed podażą doustną
+6647	TK po 24 h przed lekami przeciwzakrzepowymi
+6648	udar
+6649	opadnięty kącik ust
+6650	afazja
+6651	niedowład połowiczy
+6652	tenekteplaza
+6653	alteplaza
+6654	Udar niedokrwienny poza oknem
+6655	Tromboliza niemożliwa lub deficyt niepowodujący niesprawności
+6656	≤ 24 h
+6657	trombektomia nadal możliwa
+6658	ciśnienie leczyć tylko powyżej tej wartości
+6659	okno na włączenie aspiryny
+6660	TK i angio-TK: niedrożność?
+6661	Glikemia przy łóżku
+6662	EKG i troponina: migotanie przedsionków
+6663	Poza oknem trombolizy nie znaczy poza oknem trombektomii.
+6664	Niedrożność w ciągu 24 h?
+6665	Najpierw zadzwonić do ośrodka trombektomii, także przy tętnicy podstawnej.
+6666	Test połykania, potem lek przeciwpłytkowy
+6667	Aspiryna · 300 mg p.o.
+6668	Przy nieudanym teście: 300 mg p.r. Potem 75-100 mg raz na dobę.
+6669	Mały udar (NIHSS ≤ 3), niekardiogenny, bez trombolizy
+6670	Zamiast kroku 2, w ciągu 24 h. Potem aspiryna 75-100 mg + klopidogrel 75 mg raz na dobę przez 21 dni, następnie jeden lek.
+6671	Ciśnienie powyżej 220/120?
+6672	Labetalol · 10 mg i.v.
+6673	Wybrać jeden. Labetalol w 1-2 min. Obniżyć tylko o około 15% w 24 h.
+6674	Powyżej 38 °C: co 6 h, maks. 4 g/dobę. Glikemia 140-180 mg/dl (7,8-10 mmol/l). SpO2 ≥ 94%.
+6675	Obniżanie ciśnienia 180 lub 200: powiększa zawał mózgu
+6676	Leki doustne lub jedzenie przed testem połykania
+6677	Pełna dawka heparyny jako rutynowe leczenie
+6678	Podwójne leczenie przeciwpłytkowe w rozległym udarze
+6679	Niedrożność w angio-TK → ośrodek trombektomii
+6680	Senność w rozległym udarze lub udarze móżdżku → neurochirurg i OIT
+6681	Udokumentowano test połykania
+6682	Kompresja pneumatyczna, jeśli unieruchomiony
+6683	Atorwastatyna 80 mg p.o. raz na dobę, jeśli przyczyna miażdżycowa
+6684	udar po czasie
+6685	udar po przebudzeniu
+6686	mały udar
+6687	trombektomia
+6688	Przemijający napad niedokrwienny (TIA)
+6689	Deficyt całkowicie ustąpił, obrazowanie bez zawału mózgu
+6690	największe ryzyko udaru
+6691	ABCD2 ≥ 4
+6692	21 dni
+6693	podwójnego leczenia przeciwpłytkowego
+6694	EKG: migotanie przedsionków
+6695	TK lub lepiej MR z dyfuzją
+6696	Angio-TK lub Doppler tętnic szyjnych
+6697	Ryzyko gwałtownie spada, jeśli leczenie zacznie się tego samego dnia.
+6698	Potwierdzić, że nie ma już deficytu
+6699	Utrzymujący się deficyt: uruchomić ścieżkę udarową.
+6700	Wykluczyć krwawienie, potem ABCD2 ≥ 4
+6701	W ciągu 24 h. Potem aspiryna 75-100 mg + klopidogrel 75 mg raz na dobę przez 21 dni, następnie jeden lek.
+6702	ABCD2 poniżej 4
+6703	Migotanie przedsionków?
+6704	Zamiast leków przeciwpłytkowych, po wykluczeniu krwawienia. 2,5 mg przy 2 z: wiek ≥ 80, masa ≤ 60 kg, kreatynina ≥ 1,5 mg/dl (133 mcmol/l).
+6705	Zmniejszyć ryzyko odległe
+6706	Atorwastatyna · 80 mg p.o. raz na dobę
+6707	Włączyć leczenie nadciśnienia przed wypisem lub wkrótce po nim.
+6708	Wypis bez obrazowania tętnic szyjnych
+6709	Nazywanie TIA izolowanego omdlenia, splątania lub zawrotów
+6710	Podwójne leczenie przeciwpłytkowe miesiącami: krwawienia bez korzyści
+6711	Poleganie tylko na niskim ABCD2: zwężenie tętnicy szyjnej lub AF i tak oznacza duże ryzyko
+6712	Powtarzające się lub narastające epizody → przyjąć, zespół udarowy
+6713	Objawowe zwężenie tętnicy szyjnej ≥ 50% → chirurg naczyniowy, najlepiej do 2 tygodni
+6714	Prawidłowe badanie neurologiczne
+6715	Oceniono EKG i obrazowanie naczyń
+6716	Poradnia udarowa w ciągu 24-48 h lub przyjęcie
+6717	TIA
+6718	miniudar
+6719	przemijający niedowład
+6720	amaurosis fugax
+6721	przemijająca afazja
+6722	Krwawienie śródmózgowe
+6723	Krew w TK, bez urazu
+6724	130-140 mmHg
+6725	cel skurczowego
+6726	do pierwszego leku hipotensyjnego i odwrócenia
+6727	≥ 15 ml
+6728	móżdżek: operacja
+6729	TK od razu, angio-TK, jeśli dostępna
+6730	GCS, źrenice, NIHSS
+6731	Jaki lek przeciwkrzepliwy, godzina ostatniej dawki
+6732	Krwiak rośnie wcześnie: ciśnienie i odwrócenie jednocześnie.
+6733	Intubować przy GCS ≤ 8 lub niezabezpieczonych drogach oddechowych. Głowa 30°.
+6734	Skurczowe 140-220: obniżyć do 130-140
+6735	Wybrać jeden. Labetalol w 1-2 min. Nikardypina: zwiększać o 2,5 mg/h co 5-15 min, maks. 15 mg/h. Cel w ciągu 30-60 min. Powyżej 220: wolniej.
+6736	Warfaryna, INR ≥ 2
+6737	4F-PCC · 25-50 j./kg i.v.
+6738	Witamina K · 10 mg i.v.
+6739	INR 1,3-1,9: 10-20 j./kg. Witamina K w 50 ml soli fizj. w 20-30 min. Brak PCC: osocze 10-15 ml/kg i.v.
+6740	Bezpośredni doustny lek przeciwkrzepliwy
+6741	Apiksaban lub rywaroksaban: 4F-PCC · 50 j./kg i.v.
+6742	Idarucyzumab: dwie fiolki po 2,5 g, każda w 5-10 min. Niedostępny: PCC 50 j./kg.
+6743	Heparyna
+6744	Protamina · 1 mg na 100 j. i.v., maks. 50 mg
+6745	Liczyć ostatnie 2-3 h. W 10 min.
+6746	Schodzenie poniżej 130 mmHg skurczowego
+6747	Czekanie na INR przed odwróceniem
+6748	Płytki z powodu aspiryny bez operacji: szkodliwe
+6749	Steroidy lub profilaktyczne leki przeciwpadaczkowe
+6750	Móżdżek ≥ 15 ml, wodogłowie lub pogorszenie → neurochirurg od razu
+6751	Wszystkie pozostałe → oddział udarowy lub OIT
+6752	Skurczowe 130-140 i stabilne
+6753	Powtórzyć INR po PCC
+6754	Powtórzyć TK po 6-24 h
+6755	udar krwotoczny
+6756	wylew
+6757	Najsilniejszy ból głowy w życiu, nagły początek
+6758	TK prawie wyklucza
+6759	< 160 mmHg
+6760	skurczowe przed zabezpieczeniem
+6761	60 mg / 4 h
+6762	nimodypina przez 21 dni
+6763	TK bez kontrastu od razu
+6764	TK ujemne i ponad 6 h: nakłucie lędźwiowe lub angio-TK
+6765	Angio-TK po potwierdzeniu krwi
+6766	EKG, troponina, sód, krzepnięcie
+6767	Zabija ponowne krwawienie w pierwszych 24 h: wcześnie zabezpieczyć tętniaka.
+6768	Drogi oddechowe i stopień ciężkości
+6769	GCS, źrenice, Hunt-Hess. Głowa 30°, cichy pokój.
+6770	Paracetamol · 1 g i.v.
+6771	Ondansetron · 4 mg i.v.
+6772	Paracetamol w 15 min. Fentanyl i ondansetron powoli, w 2 min lub dłużej.
+6773	Skurczowe powyżej 160?
+6774	Wybrać jeden. Labetalol w 1-2 min. Unikać wahań i hipotensji: MAP powyżej 65 mmHg.
+6775	Zapobiec opóźnionemu niedokrwieniu
+6776	Nimodypina · 60 mg p.o. co 4 h
+6777	Przez 21 dni. Przy spadku ciśnienia: 30 mg co 2 h. Przez sondę, jeśli nie połyka.
+6778	Leczony przeciwkrzepliwie?
+6779	Odwrócić natychmiast, jak w krwawieniu śródmózgowym.
+6780	Kapsułki nimodypiny podane i.v.: śmiertelne, tylko p.o. lub przez sondę
+6781	Poprzestanie na ujemnym TK wykonanym po 6 h
+6782	Rozpoznanie migreny, bo ból się zmniejszył
+6783	Ograniczanie płynów przy niskim sodzie: wywołuje niedokrwienie
+6784	Jakakolwiek krew podpajęczynówkowa → ośrodek neurochirurgii i leczenia wewnątrznaczyniowego
+6785	Senność lub wodogłowie → drenaż komorowy zewnętrzny od razu
+6786	Zaplanowano leczenie tętniaka w ciągu 24 h
+6787	Kontrola neurologiczna co godzinę
+6788	Sód dwa razy na dobę
+6789	Ciśnienie poniżej 160 i bez hipotensji
+6790	SAH
+6791	piorunujący ból głowy
+6792	sztywność karku
+6793	tętniak
+6794	najsilniejszy ból głowy
+6795	Stan padaczkowy
+6796	Drgawki ≥ 5 min lub brak powrotu świadomości między napadami
+6797	5 min
+6798	zacząć leczenie
+6799	20 min
+6800	drugi rzut w trakcie podawania
+6801	40 min
+6802	znieczulenie i intubacja
+6803	Glikemia w pierwszej minucie
+6804	Sód, wapń, magnez, gazometria
+6805	Stężenia leków, test ciążowy
+6806	TK po opanowaniu
+6807	Częsty błąd: zbyt mała pierwsza dawka.
+6808	0-5 min: ABC i glikemia
+6809	Glukoza · 25 g i.v.
+6810	Tylko poniżej 60 mg/dl (3,3 mmol/l): 50 ml 50%. Alkohol lub niedożywienie: tiamina 100 mg i.v.
+6811	Ciąża powyżej 20 tygodni lub połóg: najpierw magnez
+6812	Siarczan magnezu · 4 g i.v.
+6813	W 100 ml w 15-20 min, potem 1 g/h.
+6814	5-20 min: pierwszy rzut, wybrać jeden
+6815	Midazolam · 10 mg i.m.
+6816	Lorazepam · 0,1 mg/kg i.v., maks. 4 mg
+6817	Diazepam · 0,15-0,2 mg/kg i.v., maks. 10 mg
+6818	Midazolam przy braku dostępu i.v. (powyżej 40 kg, jednorazowo). I.v. w 2-5 min, powtórzyć raz po 5 min.
+6819	20-40 min: drugi rzut, wybrać jeden
+6820	Lewetyracetam · 60 mg/kg i.v., maks. 4500 mg
+6821	Walproinian · 40 mg/kg i.v., maks. 3000 mg
+6822	Fenytoina · 20 mg/kg i.v., maks. 2000 mg
+6823	Dwa pierwsze: 100 ml soli fizj., 10-15 min. Fenytoina: tylko w soli fizj., maks. 50 mg/min (25 u starszych lub w chorobie serca), monitorować EKG i ciśnienie.
+6824	Ponad 40 min: trzeci rzut, intubować
+6825	Midazolam · 0,2 mg/kg i.v.
+6826	Propofol · 1-2 mg/kg i.v.
+6827	Potem midazolam 0,05-2 mg/kg/h lub propofol 1-4 mg/kg/h, z EEG.
+6828	Dzielenie benzodiazepiny na 1-2 mg
+6829	Walproinian w ciąży lub chorobie wątroby
+6830	Fenytoina w drgawkach toksycznych
+6831	Przeoczenie niedrgawkowego stanu padaczkowego
+6832	Brak odpowiedzi na drugi rzut → OIT
+6833	Nie budzi się w 30-60 min → pilne EEG
+6834	Ustalono przyczynę
+6835	Lek drugiego rzutu podany, nawet jeśli drgawki ustąpiły
+6836	Drogi oddechowe bezpieczne
+6837	drgawki
+6838	padaczka
+6839	napad padaczkowy
+6840	stan ponapadowy
+6841	stan padaczkowy
+6842	Pierwszy napad drgawek, już po powrocie
+6843	Pierwszy napad, prawidłowe badanie, stan wyjściowy
+6844	Glikemia
+6845	i sód w pierwszej kolejności
+6846	przed wypisem u dorosłych
+6847	Bez leku
+6848	jeśli badanie i wyniki prawidłowe
+6849	Relacja świadka: co widział, jak długo, jak wracała świadomość
+6850	Glikemia przy łóżku, sód, wapń
+6851	Test ciążowy i EKG
+6852	TK bez kontrastu
+6853	Alkohol, tramadol, bupropion, odstawienie
+6854	Pojedynczy nieprowokowany napad to nie padaczka i zwykle nie wymaga leczenia na SOR.
+6855	Czy to na pewno był napad?
+6856	Przygryzienie boku języka i splątanie po: napad. Bladość, szybki powrót: omdlenie. Sprawdzić QT.
+6857	Usunąć czynnik wyzwalający
+6858	Poniżej 60 mg/dl (3,3 mmol/l). Sód poniżej 120 z drgawkami: patrz protokół hiponatremii.
+6859	Związany z alkoholem
+6860	Lorazepam · 2 mg i.v.
+6861	Powoli w 2 min. Zmniejsza nawroty. Dodać tiaminę 100 mg i.v.
+6862	Zmiana w TK lub wcześniejsze napady?
+6863	Lewetyracetam · 500 mg p.o. co 12 h
+6864	Włączyć po konsultacji z neurologiem. Połowa dawki przy klirensie kreatyniny poniżej 30 ml/min.
+6865	Lorazepam · 4 mg i.v.
+6866	W 2 min. Gdy trwa ≥ 5 min, protokół stanu padaczkowego.
+6867	Uznanie omdlenia ze zrywaniami za padaczkę
+6868	Wypis bez EKG lub testu ciążowego
+6869	Wypis z gorączką, bólem głowy, HIV lub lekiem przeciwkrzepliwym bez wskazanego obrazowania lub nakłucia lędźwiowego
+6870	Zapomnienie o tylnym zwichnięciu barku
+6871	Deficyt ogniskowy, gorączka, drugi napad lub brak pełnego powrotu → przyjąć
+6872	Zmiana w TK → neurolog lub neurochirurg
+6873	Prawidłowe badanie i wyjściowy stan świadomości
+6874	Bez prowadzenia pojazdów, wysokości i samotnego pływania do kontroli
+6875	Ambulatoryjnie EEG i MR
+6876	Wypis z osobą towarzyszącą
+6877	pierwszy napad
+6878	przygryziony język
+6879	Znany charakter bólu, prawidłowe badanie neurologiczne
+6880	prochlorperazyna
+6881	czas wlewu: mniej akatyzji
+6882	0 opioidów
+6883	pogarszają stan
+6884	Czy to zwykła migrena? Jeśli nie, protokół czerwonych flag
+6885	Pełne badanie neurologiczne, kark i temperatura
+6886	Tryptany lub ergotamina w ostatnich 24 h
+6887	Lek przeciwwymiotny leczy ból, nie tylko wymioty.
+6888	Pierwszy rzut, wybrać jeden
+6889	Prochlorperazyna · 10 mg i.v.
+6890	Metoklopramid · 10 mg i.v.
+6891	W 50-100 ml soli fizj. w 15 min. Niepokój ruchowy: difenhydramina 25 mg i.v. w 2 min.
+6892	Dodać lek przeciwzapalny
+6893	Ketorolak · 15-30 mg i.v.
+6894	W 1-2 min. Nie w chorobie nerek, wrzodowej, przy leku przeciwkrzepliwym ani w ciąży.
+6895	Bez choroby naczyniowej i bez tryptanu w 24 h
+6896	Sumatryptan · 6 mg s.c.
+6897	Można powtórzyć raz po 1 h, maks. 12 mg w 24 h.
+6898	Bez poprawy lub pierwszy rzut, jeśli przeszkolony
+6899	Blokada nerwu potylicznego: bupiwakaina 0,5% · 2-3 ml na stronę
+6900	Nerw potyliczny większy, najpierw aspirować.
+6901	Zmniejszyć ryzyko nawrotu
+6902	Jednorazowo, w 2-5 min.
+6903	Morfina, hydromorfon lub tramadol: mniejsza ulga i więcej powrotów
+6904	Tryptany w chorobie wieńcowej, udarze lub niekontrolowanym nadciśnieniu
+6905	Tryptan w ciągu 24 h od ergotaminy
+6906	Nazywanie migreną każdego bólu głowy, który się zmniejsza
+6907	Nowy deficyt, gorączka lub inny niż zwykle → protokół bólu głowy z czerwonymi flagami
+6908	Ponad 72 h lub brak odpowiedzi → neurolog
+6909	Ból zmniejszony i toleruje płyny
+6910	Powtórzone badanie prawidłowe
+6911	Leki doraźne ≤ 2 dni w tygodniu
+6912	Wie, kiedy wrócić
+6913	światłowstręt
+6914	aura
+6915	jednostronny ból głowy
+6916	Piorunujący ból głowy i czerwone flagi
+6917	Ból osiąga szczyt w 1 min lub jakakolwiek czerwona flaga
+6918	< 1 min
+6919	do maksymalnego bólu
+6920	nowy ból głowy: myśleć o GCA
+6921	Prawidłowe TK
+6922	nie zamyka sprawy
+6923	Angio-TK głowy i szyi, faza żylna
+6924	Nakłucie lędźwiowe, jeśli TK ujemne i ponad 6 h
+6925	OB i CRP powyżej 50 lat
+6926	Karboksyhemoglobina, jeśli choruje kilka osób
+6927	Rozwarstwienie, zakrzepica żylna i skurcz naczyń też mają prawidłowe TK.
+6928	Przejść przez czerwone flagi
+6929	Gorączka, deficyt, obrzęk tarczy, nowotwór, HIV, ciąża lub połóg, leki przeciwkrzepliwe, wysiłek.
+6930	Gorączka lub sztywny kark: nie czekać
+6931	Ceftriakson · 2 g i.v.
+6932	Wankomycyna · 25-30 mg/kg i.v.
+6933	Deksametazon najpierw lub razem. Ceftriakson w 30 min, wankomycyna 15 mg/min lub wolniej. Powyżej 50 lat lub immunosupresja: ampicylina 2 g i.v.
+6934	Powyżej 50 lat z bólem żuchwy lub utratą wzroku
+6935	Metyloprednizolon · 1 g i.v.
+6936	Prednizon · 60 mg p.o.
+6937	Utrata wzroku: i.v. w 250 ml w ≥ 1 h, raz na dobę przez 3 dni. W pozostałych p.o.
+6938	Potwierdzona zakrzepica żylna
+6939	Także przy ukrwotocznionym zawale. Co 24 h przy klirensie poniżej 30 ml/min.
+6940	W 15 min. Bez tryptanów do wykluczenia skurczu naczyń.
+6941	Wypis, bo analgezja zadziałała
+6942	Czekanie na biopsję ze steroidami
+6943	Przeoczenie ostrej jaskry: obejrzeć oko
+6944	Poporodowy ból głowy uznany za napięciowy
+6945	Krew, rozwarstwienie lub zakrzepica → neurochirurg lub zespół udarowy
+6946	Utrata wzroku → okulista od razu
+6947	Przyczyna nazwana lub wykluczona
+6948	Dno oka i pole widzenia
+6949	Jasne wskazówki, kiedy wrócić
+6950	nagły ból głowy
+6951	zapalenie tętnicy skroniowej
+6952	rozwarstwienie
+6953	zakrzepica żylna
+6954	RCVS
+6955	Ostre zawroty głowy
+6956	Ucho czy móżdżek?
+6957	HINTS
+6958	tylko przy obecnym oczopląsie
+6959	położeniowe: Dix-Hallpike
+6960	Nie może chodzić
+6961	myśleć o udarze
+6962	Ciągłe czy napadowe? Co je wywołuje?
+6963	Chód: czy siedzi i chodzi sam?
+6964	Ciągłe z oczopląsem: HINTS
+6965	Napady przy zmianie pozycji: Dix-Hallpike
+6966	W ciągłych zawrotach prawidłowy test pchnięcia głowy jest złym znakiem.
+6967	Jakikolwiek objaw ośrodkowy?
+6968	Prawidłowy test pchnięcia głowy, oczopląs zmieniający kierunek, pionowe zbaczanie oczu, nowa głuchota, deficyt lub niemożność chodzenia: leczyć jak udar.
+6969	Położeniowe, kanał tylny
+6970	Manewr Epleya po stronie chorej. Powtórzyć, jeśli nie ustąpią. Leki niepotrzebne.
+6971	Wymioty i nudności
+6972	Wybrać jeden. Ondansetron w 2-5 min. Metoklopramid w 15 min.
+6973	Ciągłe zawroty, krótkotrwała ulga
+6974	Dimenhydrynat · 50 mg i.v. lub i.m.
+6975	Diazepam · 5 mg p.o.
+6976	I.v. w 10 ml soli fizj. w 2 min. Maksymalnie 2-3 dni: opóźnia kompensację.
+6977	Zapalenie nerwu przedsionkowego do 72 h
+6978	Prednizon · 60 mg p.o. raz na dobę
+6979	5 dni, potem zmniejszać przez 5. Słabe dowody: decyzja wspólna z pacjentem.
+6980	TK bez kontrastu do wykluczenia udaru tylnego: przeocza większość
+6981	HINTS u pacjenta bez zawrotów lub oczopląsu w danej chwili
+6982	Leki sedujące tygodniami
+6983	Wypis osoby, która nie może chodzić
+6984	Jakikolwiek objaw ośrodkowy → MR z dyfuzją i angiografią, neurolog
+6985	Nagła głuchota → najpierw udar, potem laryngolog
+6986	Chodzi bez pomocy
+6987	Zapisano HINTS lub Dix-Hallpike
+6988	Bez prowadzenia pojazdów, dopóki są objawy
+6989	zawroty głowy
+6990	BPPV
+6991	zapalenie nerwu przedsionkowego
+6992	oczopląs
+6993	udar móżdżku
+6994	Wstępujące osłabienie ze słabymi lub nieobecnymi odruchami
+6995	< 20 ml/kg
+6996	pojemność życiowa: intubować
+6997	0,4 g/kg
+6998	IVIG raz na dobę przez 5 dni
+6999	4 tygodnie
+7000	szczyt osłabienia
+7001	Pojemność życiowa i ciśnienie wdechowe teraz, potem co 4-6 h
+7002	Odruchy, zginanie szyi, połykanie, chód
+7003	Potas, magnez, fosforany, CK
+7004	Nakłucie lędźwiowe: wysokie białko, mało komórek
+7005	Prawidłowa saturacja fałszywie uspokaja: spada ostatnia.
+7006	Czy może oddychać?
+7007	Pojemność życiowa poniżej 20 ml/kg, ciśnienie wdechowe słabsze niż -30 cmH2O, wydechowe poniżej 40 lub spadek o 30%: planowa intubacja.
+7008	Intubacja
+7009	Gotowość na duże wahania ciśnienia: przy niestabilności mniejsza dawka ketaminy.
+7010	Nie chodzi samodzielnie, pierwsze 2 tygodnie
+7011	Immunoglobulina · 0,4 g/kg/dobę i.v.
+7012	Przez 5 dni, początek powoli. Plazmafereza (4-5 zabiegów, do 4 tygodni) jest równoważna.
+7013	Zapobiegać i łagodzić
+7014	Enoksaparyna · 40 mg s.c. raz na dobę
+7015	Gabapentyna · 300 mg p.o. co 8 h
+7016	Ból neuropatyczny jest częsty. Oba dostosować w niewydolności nerek.
+7017	Niestabilne ciśnienie lub rytm
+7018	Małe dawki krótko działających leków. Bradykardia przy odsysaniu: atropina 0,5-1 mg i.v.
+7019	Suksametonium: śmiertelna hiperkaliemia
+7020	Kortykosteroidy: nie pomagają
+7021	Czekanie na nakłucie lędźwiowe: białko w pierwszym tygodniu może być prawidłowe
+7022	Łączenie plazmaferezy, a potem IVIG
+7023	Spadająca pojemność życiowa, osłabienie twarzy lub połykania, dysautonomia → OIT
+7024	Każde podejrzenie → neurolog i przyjęcie
+7025	Pojemność życiowa zapisywana co 4-6 h
+7026	Oceniono połykanie
+7027	Ciągłe EKG i ciśnienie
+7028	Poziom czucia lub zwieracze → MR kręgosłupa
+7029	porażenie wstępujące
+7030	arefleksja
+7031	osłabienie
+7032	mrowienie
+7033	po infekcji
+7034	Przełom miasteniczny
+7035	Miastenia z niewydolnością oddechową lub zaburzeniami połykania
+7036	pojemność życiowa: OIT
+7037	< 15 ml/kg
+7038	2 g/kg
+7039	IVIG łącznie, w 2-5 dni
+7040	Pojemność życiowa i ciśnienie wdechowe co 2-4 h
+7041	Zginanie szyi, liczenie do 20 na jednym oddechu, połykanie
+7042	Gazometria: rosnące CO2 jest późne
+7043	Czynnik: zakażenie, nowy lek, operacja
+7044	Pacjent wygląda spokojnie, bo mięśnie twarzy nie wyrażają cierpienia.
+7045	Wcześnie wspomagać oddychanie
+7046	Posadzić, ssak, NIV zanim CO2 przekroczy 45 mmHg, jeśli wydzielina opanowana. Intubować planowo.
+7047	Rokuronium · 0,6 mg/kg i.v.
+7048	Rokuronium w połowie zwykłej dawki: duża wrażliwość i długie działanie. Odwrócenie: sugammadeks 2-4 mg/kg i.v.
+7049	Wstrzymać pirydostygminę
+7050	Podczas intubacji lub przy obfitej wydzielinie. Wznowić przy poprawie.
+7051	Szybka immunoterapia, wybrać jeden
+7052	Plazmafereza · 5 zabiegów
+7053	Immunoglobulina · 0,4 g/kg/dobę i.v., 5 dni
+7054	Plazmafereza działa szybciej. IVIG na początku powoli.
+7055	Leczyć zakażenie
+7056	W 100 ml w 30 min. Wybierać leki nieblokujące złącza nerwowo-mięśniowego.
+7057	Fluorochinolony, makrolidy, aminoglikozydy, magnez i.v., beta-blokery: niewydolność oddechowa
+7058	Duże dawki steroidów bez zabezpieczonych dróg oddechowych
+7059	Poleganie na SpO2 lub gazometrii
+7060	Suksametonium w zwykłej dawce: nieprzewidywalna reakcja
+7061	Pojemność życiowa poniżej 20 ml/kg lub złe połykanie → OIT
+7062	Każdy przełom → neurolog, plazmafereza lub IVIG
+7063	Trend pojemności życiowej
+7064	Nowe leki sprawdzone jeden po drugim
+7065	Na czczo, jeśli źle połyka
+7066	opadanie powiek
+7067	podwójne widzenie
+7068	dysfagia
+7069	miastenia
+7070	Ostry ucisk rdzenia kręgowego
+7071	Słabe nogi, poziom czucia, zatrzymanie moczu lub niedoczulica krocza
+7072	16 mg
+7073	deksametazon przy przerzutach
+7074	> 200 ml
+7075	zalegania: podejrzewać ogon koński
+7076	Cały kręgosłup
+7077	MR, nie tylko bolesny poziom
+7078	Pilny MR całego kręgosłupa
+7079	Zaleganie moczu, czucie krocza, napięcie zwieracza odbytu
+7080	Dokładna godzina utraty siły w nogach
+7081	CRP, posiewy krwi przy gorączce, INR
+7082	Nowotwór, narkotyki dożylne, leki przeciwkrzepliwe
+7083	Kto wchodzi na operację na nogach, na nogach wychodzi. Kto trafia porażony, rzadko wraca do sprawności.
+7084	Chronić kręgosłup
+7085	Płasko w osi przy niestabilności lub urazie. Cewnik moczowy przy zatrzymaniu.
+7086	Przerzut z deficytem
+7087	Deksametazon · 16 mg p.o. lub i.v.
+7088	I.v. w 5 min. Potem 16 mg na dobę w 1-2 dawkach do operacji lub radioterapii.
+7089	Ropień nadtwardówkowy: posiewy, potem antybiotyki
+7090	Ceftriakson · 2 g i.v. co 12 h
+7091	Wankomycyna 15 mg/min lub wolniej. Ceftriakson w 30 min. Bez zwłoki przy deficycie lub sepsie.
+7092	Krwiak nadtwardówkowy
+7093	Natychmiast odwrócić lek przeciwkrzepliwy i operować.
+7094	Morfina · 2-5 mg i.v.
+7095	Morfina co 5-10 min do efektu. Paracetamol w 15 min.
+7096	Czekanie na nietrzymanie moczu: to późny objaw
+7097	MR tylko odcinka lędźwiowego przy osłabieniu nóg
+7098	Rutynowy metyloprednizolon w dużych dawkach w urazie
+7099	Steroidy przed biopsją przy prawdopodobnym chłoniaku bez deficytu
+7100	Potwierdzony ucisk → chirurg kręgosłupa od razu
+7101	Przerzuty → onkolog i radioterapia tego samego dnia
+7102	Siła, poziom i zwieracze zapisane z godziną
+7103	Opróżniono pęcherz
+7104	Wykonano MR lub przyjęto przekazanie
+7105	ogon koński
+7106	niedowład nóg
+7107	zatrzymanie moczu
+7108	ropień nadtwardówkowy
+7109	przerzut
+7110	Podwyższone ciśnienie śródczaszkowe i wgłobienie
+7111	Pogarszająca się świadomość, szeroka źrenica, prężenia
+7112	Głowa 30°
+7113	szyja prosto, pierwszy krok
+7114	0,5-1 g/kg
+7115	mannitol
+7116	PaCO2 30-35
+7117	tylko jako pomost
+7118	GCS i źrenice co 15 min
+7119	TK, gdy tylko drogi oddechowe bezpieczne
+7120	Sód, osmolalność, glikemia, gazometria
+7121	Krzepnięcie i leki przeciwkrzepliwe
+7122	Bradykardia z nadciśnieniem i nieregularnym oddechem: wgłobienie już trwa.
+7123	Proste działania
+7124	Głowa 30°, szyja w osi, poluzować kołnierz i taśmy rurki. SpO2 ≥ 94%, skurczowe ≥ 110 mmHg.
+7125	Drogi oddechowe, GCS ≤ 8
+7126	Przy niskim ciśnieniu: ketamina 1-2 mg/kg i.v. zamiast propofolu. Unikać hipotensji.
+7127	Leczenie osmotyczne, wybrać jeden
+7128	Mannitol 20% · 0,5-1 g/kg i.v.
+7129	NaCl 3% · 250 ml i.v.
+7130	NaCl 23,4% · 30 ml i.v.
+7131	W 10-20 min. 23,4% tylko przez linię centralną. Przy hipotensji hipertoniczny NaCl.
+7132	Źrenica nadal szeroka
+7133	Hiperwentylacja do PaCO2 30-35 mmHg tylko w drodze na operację.
+7134	Obrzęk wokół guza
+7135	Potem 4 mg co 6 h. Nie w udarze, krwawieniu ani urazie.
+7136	Nakłucie lędźwiowe przed TK
+7137	Płyny hipotoniczne lub z glukozą
+7138	Długotrwała hiperwentylacja: wywołuje niedokrwienie
+7139	Nitroprusydek lub obniżanie ciśnienia w odruchu Cushinga
+7140	Jakikolwiek objaw wgłobienia → neurochirurg od razu, nawet przed opisem TK
+7141	Wodogłowie → drenaż komorowy
+7142	Źrenice sprawdzane po każdej dawce
+7143	Sód poniżej 155-160 mEq/l
+7144	MAP ≥ 80 mmHg
+7145	Diureza z cewnika po mannitolu
+7146	wgłobienie
+7147	odruch Cushinga
+7148	Śpiączka o nieznanej przyczynie
+7149	GCS ≤ 8 bez jasnej przyczyny
+7150	w pierwszej minucie
+7151	Źrenice
+7152	strukturalna czy toksyczna?
+7153	Tętnica podstawna
+7154	udar, który się przeocza
+7155	Źrenice, ustawienie oczu, reakcja po każdej stronie
+7156	Gazometria z CO i mleczanami, sód, wapń, amoniak
+7157	EKG: QRS i QT
+7158	TK i angio-TK
+7159	Prawidłowe TK: tętnica podstawna, napad niedrgawkowy, trucizna, zakażenie.
+7160	ABC i szyja
+7161	Tlen, temperatura, kołnierz przy możliwym urazie.
+7162	Co można odwrócić od razu
+7163	Nalokson · 0,04-0,4 mg i.v.
+7164	Tiamina · 200 mg i.v.
+7165	Glukoza poniżej 60 mg/dl (3,3 mmol/l). Nalokson co 2-3 min przy wolnym oddechu. Tiamina w 100 ml w 30 min.
+7166	Nie chroni dróg oddechowych
+7167	Zapisać badanie neurologiczne przed zwiotczeniem.
+7168	Gorączka lub brak wyjaśnienia
+7169	Acyklowir · 10 mg/kg i.v.
+7170	Najpierw deksametazon 10 mg i.v. Ceftriakson w 30 min, acyklowir w 1 h, wankomycyna 15 mg/min lub wolniej. Powyżej 50 lat: dodać ampicylinę 2 g i.v.
+7171	Zbaczanie oczu lub dyskretne drgania
+7172	W 2 min. Leczyć jak stan padaczkowy i zlecić EEG.
+7173	Flumazenil jako test: drgawki
+7174	Zrzucanie na alkohol bez TK i glikemii
+7175	TK z niezabezpieczonymi drogami oddechowymi
+7176	Brak angio-TK przy objawach pniowych
+7177	Niedrożność tętnicy podstawnej → ośrodek trombektomii
+7178	Guz lub wgłobienie → neurochirurg
+7179	Nie znaleziono przyczyny → OIT, nakłucie, EEG
+7180	Wywiad: leki, kiedy ostatnio był zdrowy
+7181	Zapisano przyczynę lub plan
+7182	nieprzytomny
+7183	nie reaguje
+7184	niskie GCS
+7185	stupor
+7186	przedawkowanie
+7187	Porażenie Bella
+7188	Cała połowa twarzy, łącznie z czołem
+7189	Czoło
+7190	zajęte: obwodowe
+7191	na włączenie steroidów
+7192	Oko
+7193	to je można stracić
+7194	Czy marszczy czoło i zamyka oko?
+7195	Reszta badania neurologicznego, z chodem
+7196	Obejrzeć ucho i podniebienie: pęcherzyki
+7197	Glikemia przy cukrzycy
+7198	Początek: godziny, nie miesiące
+7199	Jeśli czoło oszczędzone, to udar, dopóki nie udowodniono inaczej.
+7200	Potwierdzić, że obwodowe i izolowane
+7201	Jakikolwiek niedowład kończyny, podwójne widzenie, zawroty lub dyzartria: protokół udaru.
+7202	Steroid do 72 h
+7203	5 dni, potem zmniejszać o 10 mg dziennie (łącznie 10 dni). Alternatywa: prednizolon 50 mg p.o. raz na dobę przez 10 dni.
+7204	Ciężkie lub całkowite porażenie: dodać lek przeciwwirusowy
+7205	Walacyklowir · 1 g p.o. co 8 h
+7206	7 dni. Nigdy sam. Dostosować w niewydolności nerek.
+7207	Pęcherzyki lub silny ból ucha (Ramsay Hunt)
+7208	7-10 dni, kontrola laryngologa.
+7209	Chronić oko
+7210	Sztuczne łzy co 1-2 h w dzień, maść i plaster na noc, okulary na zewnątrz.
+7211	Brak ochrony oka: owrzodzenie rogówki
+7212	Lek przeciwwirusowy bez steroidu
+7213	Brak kontroli glikemii na steroidach u chorych na cukrzycę
+7214	Nazywanie porażeniem Bella powoli postępującego lub obustronnego porażenia
+7215	Czerwone lub bolesne oko → okulista w 24 h
+7216	Obustronne, nawracające lub z innymi nerwami → neurolog
+7217	Reszta badania prawidłowa
+7218	Przekazano i zrozumiano zalecenia dla oka
+7219	Kontrola za 1-2 tygodnie
+7220	Brak poprawy po 3 miesiącach → specjalista
+7221	porażenie nerwu twarzowego
+7222	nie domyka oka
+7223	Ramsay Hunt
+7224	krzywe usta
+7225	Pacjent pobudzony
+7226	Zagrożenie dla siebie lub innych, słowa nie uspokajają
+7227	najpierw próbować rozmowy
+7228	i SpO2: zawsze
+7229	ocena po każdej dawce
+7230	Glikemia, SpO2, temperatura, tętno jak najszybciej
+7231	Somatyczne? Gorączka, dezorientacja, nieprawidłowe parametry, powyżej 45 lat bez wywiadu
+7232	Alkohol, stymulanty, odstawienie
+7233	EKG po uspokojeniu: QTc
+7234	Bez wywiadu psychiatrycznego: somatyczne, dopóki nie udowodniono inaczej.
+7235	Deeskalacja
+7236	Mówi jedna osoba, odległość dwóch ramion, wolne wyjście, dawać wybór. Ochrona poza zasięgiem wzroku.
+7237	Zgadza się na leki doustne
+7238	Lorazepam · 1-2 mg p.o.
+7239	Olanzapina · 10 mg p.o.
+7240	Wybrać jeden. Lorazepam: odstawienie lub stymulanty. Olanzapina: psychoza.
+7241	Odmawia: domięśniowo, wybrać jeden
+7242	Droperydol · 5 mg i.m. + midazolam · 5 mg i.m.
+7243	Haloperydol · 5 mg i.m. + midazolam · 5 mg i.m.
+7244	Olanzapina · 10 mg i.m. sama
+7245	W razie potrzeby powtórzyć raz po 15-20 min (olanzapina: po 2 h). Powyżej 65 lat lub zespół kruchości: połowa dawki lub mniej.

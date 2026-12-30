@@ -1,0 +1,1928 @@
+[
+{
+"id": "001",
+"sp": "cardio",
+"t": "A mellkasi fájdalom első 10 perce",
+"s": "Amíg nem ismered az okot: zárd ki, ami öl",
+"sev": "max",
+"k": [
+[
+"10 perc",
+"az első EKG értékeléséig"
+],
+[
+"5 gyilkos",
+"infarctus, aorta, PE, ptx, oesophagus"
+],
+[
+"HEART ≤ 3",
+"alacsony kockázat, ha a troponin negatív"
+]
+],
+"ask": [
+"12 elvezetéses EKG < 10 percen belül; V7-V9 és V3R-V4R is, ha inferior vagy bizonytalan",
+"Nagy érzékenységű troponin 0 és 1-3 órakor",
+"Mellkasröntgen, vérnyomás mindkét karon",
+"Vérkép, kreatinin, elektrolitok, vércukor",
+"Ágy melletti echo, ha instabil"
+],
+"pearl": "Egy normális EKG semmit sem zár ki: ismételd 15-30 percenként, amíg fáj.",
+"steps": [
+{
+"h": "Monitor és véna",
+"d": [
+"Oxigén csak ha SpO₂ < 90%"
+],
+"n": "Defibrillátor az ágynál."
+},
+{
+"h": "ACS valószínű, dissectio nem",
+"d": [
+"Aszpirin · 162-325 mg szétrágva"
+],
+"n": "Csak valódi allergiában vagy súlyos vérzésben hagyd el."
+},
+{
+"h": "Ischaemiás fájdalom, szisztolés ≥ 100",
+"d": [
+"Nitroglicerin · 0,4 mg sl."
+],
+"n": "5 percenként, legfeljebb 3 adag."
+},
+{
+"h": "A fájdalom nem szűnik",
+"d": [
+"Morfin · 2-4 mg lassan iv."
+],
+"n": "5-15 percenként ismételhető. Késleltetheti a po. P2Y12-gátlók felszívódását."
+},
+{
+"h": "ST-elevatio?",
+"d": [],
+"n": "Menj a STEMI-protokollra; ne várj a troponinra."
+}
+],
+"warn": [
+"Nitrát jobb kamrai infarctusban, vagy szildenafil, vardenafil < 24 óra, tadalafil < 48 óra után: súlyos hypotonia",
+"Hátba sugárzó, tépő fájdalom antikoagulálása a dissectio kizárása előtt",
+"A nitroglicerinre vagy antacidumra enyhülés nem zárja ki az ACS-t",
+"Hazaadás egyetlen korai troponinnal"
+],
+"call": [
+"ST-elevatio, sokk vagy refrakter fájdalom → azonnal kardiológia és katéteres labor",
+"Dissectio gyanúja → CT-angiográfia és sebészet"
+],
+"out": [
+"Második EKG összevetve az elsővel",
+"Sorozat-troponin kész",
+"HEART-pontszám dokumentálva",
+"Vitális paraméterek és fájdalom újra ellenőrizve"
+],
+"kw": [
+"mellkasi fájdalom",
+"angina",
+"mellkasi szorítás",
+"troponin",
+"HEART-pontszám",
+"ACS"
+],
+"ref": "AHA/ACC 2021 Chest Pain, ESC 2023 ACS",
+"ecg": [
+[
+"ST-elevatio",
+"stemi"
+],
+[
+"ST-depressio",
+"stdep"
+],
+[
+"Normális: ismételd",
+"normal"
+]
+]
+},
+{
+"id": "002",
+"sp": "cardio",
+"t": "STEMI",
+"s": "Tartós ST-elevatio ischaemiás tünetekkel",
+"sev": "max",
+"k": [
+[
+"≤ 90 perc",
+"az első kontaktustól a PCI-ig"
+],
+[
+"≤ 120 perc",
+"ha PCI-re kell átszállítani"
+],
+[
+"< 30 perc",
+"a lízisig, ha a PCI késik"
+]
+],
+"ask": [
+"12 elvezetéses EKG; V4R, V7-V9, ha inferior",
+"Troponin: ne várj rá",
+"Vérkép, kreatinin, véralvadás",
+"Lízis ellenjavallatai, a kezdet ideje"
+],
+"pearl": "Posterior infarctus: csak ST-depressio V1-V3-ban. Készíts V7-V9-et.",
+"steps": [
+{
+"h": "Thrombocytagátló most",
+"d": [
+"Aszpirin · 162-325 mg szétrágva"
+],
+"n": "Majd 75-100 mg naponta."
+},
+{
+"h": "Időben elérhető PCI",
+"d": [
+"Tikagrelor · 180 mg po., vagy praszugrel · 60 mg po.",
+"Heparin · 70-100 NE/kg iv. bolus"
+],
+"n": "Vagy klopidogrel 600 mg po. Stroke vagy TIA után praszugrel tilos."
+},
+{
+"h": "PCI > 120 perc és kezdet < 12 óra: lízis",
+"d": [
+"Tenektepláz · iv. bolus 5 mp alatt"
+],
+"n": "< 60 kg 30 mg · 60-69 kg 35 mg · 70-79 kg 40 mg · 80-89 kg 45 mg · ≥ 90 kg 50 mg. 75 éves kortól fél adag. Vagy sztreptokináz 1,5 millió NE iv. 30-60 perc alatt."
+},
+{
+"h": "Lízis mellé",
+"d": [
+"Klopidogrel · 300 mg po.",
+"Enoxaparin · 30 mg iv., majd 1 mg/kg sc. 12 óránként"
+],
+"n": "Az első 2 sc. adag max. 100 mg. ≥ 75 éves: klopidogrel 75 mg, iv. enoxaparin nélkül, 0,75 mg/kg sc. (az első 2 max. 75 mg). CrCl < 30: sc. adag 24 óránként."
+},
+{
+"h": "Sztatin",
+"d": [
+"Atorvasztatin · 80 mg po."
+]
+}
+],
+"warn": [
+"A reperfúzió késleltetése a troponin miatt",
+"Nitrát jobb kamrai infarctusban vagy szisztolés < 90 esetén",
+"Lízis aktív vérzésben, lehetséges dissectióban, bármely korábbi intracranialis vérzés vagy < 3 hónapos ischaemiás stroke esetén (ESC: 6)",
+"Iv. béta-blokkoló szívelégtelenségben vagy sokkban"
+],
+"call": [
+"Minden STEMI → katéteres labor",
+"Lízis után → áthelyezés; ST-csökkenés < 50% 60-90 perckor → rescue PCI"
+],
+"out": [
+"EKG 60-90 perccel a lízis után",
+"Időpontok dokumentálva",
+"Elektródák felhelyezve",
+"Vérzés ellenőrizve"
+],
+"kw": [
+"szívroham",
+"szívinfarctus",
+"ST-elevatio",
+"thrombolysis",
+"PCI"
+],
+"ref": "ACC/AHA 2025 ACS, ESC 2023 ACS",
+"ecg": [
+[
+"ST-elevatio",
+"stemi"
+],
+[
+"Posterior: V1-V3",
+"stdep"
+]
+]
+},
+{
+"id": "003",
+"sp": "cardio",
+"t": "NSTEMI és instabil angina",
+"s": "Ischaemiás fájdalom tartós ST-elevatio nélkül",
+"sev": "high",
+"k": [
+[
+"< 2 óra",
+"angiográfia, ha nagyon magas a kockázat"
+],
+[
+"< 24 óra",
+"angiográfia, ha magas a kockázat"
+],
+[
+"0 és 1-3 óra",
+"sorozat hs-troponin"
+]
+],
+"ask": [
+"12 elvezetéses EKG, fájdalomnál ismételve",
+"Nagy érzékenységű troponin 0 és 1-3 órakor",
+"Kreatinin, vérkép, K⁺, vércukor",
+"Echo: falmozgás és BK-funkció"
+],
+"pearl": "ST-depressio ≥ 6 elvezetésben és ST-elevatio aVR-ben: főtörzs- vagy többérbetegségre utal.",
+"steps": [
+{
+"h": "Aszpirin",
+"d": [
+"Aszpirin · 162-325 mg szétrágva"
+],
+"n": "Majd 75-100 mg naponta."
+},
+{
+"h": "Antikoagulálás: egyet válassz",
+"d": [
+"Enoxaparin · 1 mg/kg sc. 12 óránként",
+"Fondaparinux · 2,5 mg sc. naponta",
+"Heparin · 60 NE/kg iv. (max. 4000), majd 12 NE/kg/óra (max. 1000/óra)"
+],
+"n": "CrCl < 30: enoxaparin 24 óránként; fondaparinux tilos 20 (ESC) vagy 30 (US előirat) alatt."
+},
+{
+"h": "Második thrombocytagátló",
+"d": [
+"Tikagrelor · 180 mg po., vagy klopidogrel · 300-600 mg po."
+],
+"n": "Korai angiográfiánál az időzítés kardiológussal. Praszugrel csak ismert anatómiánál."
+},
+{
+"h": "Fennálló fájdalom",
+"d": [
+"Nitroglicerin · 10 mcg/perc iv."
+],
+"n": "50 mg 250 ml 5%-os glükózban (200 mcg/ml): 3 ml/óra. 5 percenként 5-10 mcg/perc emelés, max. 200 mcg/perc; szisztolés maradjon ≥ 100."
+},
+{
+"h": "Nincs szívelégtelenség, sokk vagy blokk",
+"d": [
+"Metoprolol-tartarát · 25 mg po.",
+"Atorvasztatin · 80 mg po."
+]
+}
+],
+"warn": [
+"Két antikoaguláns, vagy váltogatás heparin és enoxaparin között",
+"Lízis ST-elevatio nélkül: ellenjavallt",
+"Elnézni a sepsist, PE-t, anaemiát vagy tachyarrhythmiát a troponin mögött"
+],
+"call": [
+"Refrakter fájdalom, sokk, akut szívelégtelenség, VT/VF → angiográfia < 2 óra",
+"Dinamikus ST-változás vagy igazolt NSTEMI → kardiológia, < 24 óra"
+],
+"out": [
+"Fájdalommentes",
+"EKG megismételve fájdalom nélkül",
+"Vesefunkcióhoz igazított adag ellenőrizve",
+"Vérzésveszély dokumentálva"
+],
+"kw": [
+"NSTEMI",
+"instabil angina",
+"ST-depressio",
+"troponin",
+"ACS"
+],
+"ref": "ACC/AHA 2025 ACS, ESC 2023 ACS",
+"ecg": [
+[
+"ST-depressio",
+"stdep"
+]
+]
+},
+{
+"id": "004",
+"sp": "cardio",
+"t": "Jobb kamrai infarctus",
+"s": "Inferior STEMI hypotoniával és tiszta tüdővel",
+"sev": "max",
+"k": [
+[
+"V4R",
+"ST-elevatio ≥ 1 mm"
+],
+[
+"Tiszta tüdő",
+"telt nyaki vénákkal"
+],
+[
+"Nitrát tilos",
+"preloadfüggő"
+]
+],
+"ask": [
+"Jobb oldali EKG (V3R-V4R) minden inferior STEMI-nél",
+"Ágy melletti echo: tágult, hypokineticus JK; zárd ki a tamponádot",
+"Troponin, K⁺, Mg²⁺, kreatinin, laktát"
+],
+"pearl": "A III-ban nagyobb ST-elevatio, mint a II-ben: jobb coronaria és JK-érintettség.",
+"steps": [
+{
+"h": "Reperfúzió: ez a kezelés",
+"d": [
+"Aszpirin · 162-325 mg szétrágva"
+],
+"n": "Primer PCI, vagy lízis, ha PCI > 120 perc. Ugyanazok a szerek, mint STEMI-ben."
+},
+{
+"h": "Hypotoniás, nincs pangás",
+"d": [
+"0,9%-os NaCl · 250 ml iv. 10 perc alatt"
+],
+"n": "Egyszer-kétszer ismételd, csak ha javul a vérnyomás. Állj le, ha a nyaki vénák telődnek vagy a JK tágul."
+},
+{
+"h": "Továbbra is hypotoniás",
+"d": [
+"Noradrenalin · 0,05-0,1 mcg/kg/perc iv."
+],
+"n": "8 mg 250 ml 5%-os glükózban (32 mcg/ml). Cél MAP ≥ 65."
+},
+{
+"h": "Alacsony perctérfogat marad",
+"d": [
+"Dobutamin · 2,5 mcg/kg/perc iv."
+],
+"n": "250 mg 250 ml 5%-os glükózban (1 mg/ml). Legfeljebb 10-20 mcg/kg/perc."
+},
+{
+"h": "Bradycardia",
+"d": [
+"Atropin · 1 mg iv."
+],
+"n": "3-5 percenként, max. 3 mg. Nincs válasz → pacemaker, lehetőleg AV-szinkronnal."
+}
+],
+"warn": [
+"A nitroglicerin, a morfin vagy a diuretikum összeomlást okozhat",
+"Liternyi sóoldat: a túltágult JK összenyomja a BK-t",
+"Béta-blokkoló hypotoniában vagy AV-blokkban",
+"Magas PEEP: növeli a JK afterloadját"
+],
+"call": [
+"Minden eset → azonnal katéteres labor",
+"Sokk egy vazoaktív szer ellenére → ITO és mechanikus keringéstámogató centrum"
+],
+"out": [
+"V4R dokumentálva",
+"Vérnyomás minden bolus után",
+"Ritmus: AV-blokk vagy PF?",
+"Vizelet és laktát"
+],
+"kw": [
+"inferior infarctus",
+"JK-infarctus",
+"hypotonia",
+"V4R",
+"telt nyaki vénák"
+],
+"ref": "ACC/AHA 2025 ACS, ESC 2023 ACS",
+"ecg": [
+[
+"Inferior ST-elevatio",
+"stemi"
+],
+[
+"Gyakran AV-blokkal",
+"avb3"
+]
+]
+},
+{
+"id": "005",
+"sp": "cardio",
+"t": "Akut aortadissectio",
+"s": "Hirtelen, erős mellkas- vagy hátfájás, pulzus- vagy vérnyomás-különbség",
+"sev": "max",
+"k": [
+[
+"Frekvencia < 60",
+"első cél"
+],
+[
+"Sziszt. 100-120",
+"második cél"
+],
+[
+"A típus",
+"műtét most"
+]
+],
+"ask": [
+"A teljes aorta CT-angiográfiája, lehetőleg EKG-kapuzva",
+"Vérnyomás mindkét karon, pulzusok, neurológiai vizsgálat",
+"Ágy melletti echo: folyadék, aortainsufficientia, membrán",
+"EKG, troponin, kreatinin, laktát, keresztpróba"
+],
+"pearl": "Előbb béta-blokkoló, utána vazodilatátor. Fordítva nő az aortafal nyíróereje.",
+"steps": [
+{
+"h": "Csillapítsd a fájdalmat",
+"d": [
+"Fentanil · 50-100 mcg lassan iv."
+],
+"n": "5-10 percenként ismételhető. Vagy morfin 2-4 mg iv."
+},
+{
+"h": "Előbb a frekvenciát csökkentsd",
+"d": [
+"Eszmolol · 500 mcg/kg iv. 1 perc alatt, majd 50 mcg/kg/perc",
+"vagy Labetalol · 20 mg iv. 2 perc alatt"
+],
+"n": "Eszmolol 10 mg/ml, legfeljebb 200-300 mcg/kg/perc. Labetalol: 40-80 mg 10 percenként, max. 300 mg. Ha egyik sincs: metoprolol 5 mg iv. 2 perc alatt, legfeljebb 3 adag."
+},
+{
+"h": "Frekvencia < 60, de szisztolés > 120",
+"d": [
+"Nikardipin · 5 mg/óra iv."
+],
+"n": "25 mg 250 ml-ben (0,1 mg/ml). 5-15 percenként 2,5 mg/óra emelés, max. 15 mg/óra. Alternatíva: nitroprusszid 0,25-0,5 mcg/kg/perc."
+},
+{
+"h": "Hypotoniás?",
+"d": [
+"Balanszírozott krisztalloid · 250-500 ml iv.",
+"Vér, ha rupturált"
+],
+"n": "Tamponád, ruptura, insufficientia: a műtét nem várhat."
+}
+],
+"warn": [
+"Thrombocytagátló, heparin vagy lízis feltételezett infarctusra",
+"Vazodilatátor frekvenciakontroll nélkül",
+"A normális mellkasröntgen nem zárja ki",
+"Csak az alacsonyabb nyomású kar mérése"
+],
+"call": [
+"A típus → azonnal szívsebészet, késedelem nélküli áthelyezés",
+"B típus ischaemiával, rupturával vagy refrakter fájdalommal → érsebészet"
+],
+"out": [
+"Frekvencia és szisztolés célban a magasabb nyomású karon",
+"Fájdalom uralva",
+"Pulzusok és neurológia újra ellenőrizve",
+"Vér keresztpróbálva"
+],
+"kw": [
+"tépő fájdalom",
+"hátfájás",
+"pulzuskülönbség",
+"aorta",
+"A típusú",
+"széles mediastinum"
+],
+"ref": "ACC/AHA 2022 Aortic Disease, ESC 2024 Aortic Diseases"
+},
+{
+"id": "006",
+"sp": "cardio",
+"t": "Pitvarfibrilláció gyors kamrai válasszal",
+"s": "Szabálytalan, keskeny QRS, kamrafrekvencia > 110",
+"sev": "high",
+"k": [
+[
+"< 110/perc",
+"kezdeti frekvenciacél"
+],
+[
+"≥ 200 J",
+"szinkronizált, ha instabil"
+],
+[
+"24-48 óra",
+"thrombusveszély cardioversio előtt"
+]
+],
+"ask": [
+"12 elvezetéses EKG: QRS-szélesség, preexcitatio",
+"K⁺, Mg²⁺, kreatinin, vérkép, TSH",
+"Troponin ischaemia gyanújánál",
+"Echo: BKEF diltiazem előtt"
+],
+"pearl": "Miért gyors? Előbb kezeld a sepsist, vérzést, PE-t vagy hypoxiát.",
+"steps": [
+{
+"h": "Instabil?",
+"d": [
+"Szinkronizált cardioversio · ≥ 200 J bifázisos"
+],
+"n": "Sokk, ischaemia, tüdőödéma. Szedálj."
+},
+{
+"h": "Stabil, nincs szívelégtelenség",
+"d": [
+"Diltiazem · 0,25 mg/kg iv. 2 perc alatt",
+"vagy Metoprolol · 5 mg iv. 2 perc alatt"
+],
+"n": "Diltiazem: 0,35 mg/kg 15 perc múlva. Metoprolol: 5 percenként, legfeljebb 3 adag."
+},
+{
+"h": "Szívelégtelenség vagy alacsony BKEF",
+"d": [
+"Digoxin · 0,25-0,5 mg iv. 5 perc alatt",
+"vagy Amiodaron · 150 mg iv. 10 perc alatt"
+],
+"n": "Amiodaron 100 ml 5%-os glükózban; cardioversiót okozhat. Digoxin: majd 0,25 mg 6 óránként, max. 1,5 mg/24 óra; idősnél vagy veseelégtelenségben kevesebb."
+},
+{
+"h": "Rendezd az elektrolitokat",
+"d": [
+"K⁺ ≥ 4 mEq/l-re",
+"Magnézium-szulfát · 2 g iv. 15-20 perc alatt"
+],
+"n": "100 ml 0,9%-os NaCl-ban. Cél Mg²⁺ ≥ 2 mg/dl (0,8 mmol/l)."
+},
+{
+"h": "Antikoagulálás pontszám szerint",
+"d": [
+"Apixabán · 5 mg po. 12 óránként",
+"vagy Enoxaparin · 1 mg/kg sc. 12 óránként"
+],
+"n": "CHA₂DS₂-VASc szerint. Apixabán 2,5 mg, ha 2 teljesül: ≥ 80 éves, ≤ 60 kg, kreatinin ≥ 1,5 mg/dl (133 mcmol/l). Enoxaparin naponta egyszer, ha CrCl < 30."
+}
+],
+"warn": [
+"Széles, szabálytalan QRS = WPW: AV-csomó-blokkoló és amiodaron tilos",
+"Diltiazem vagy verapamil alacsony BKEF mellett",
+"Iv. béta-blokkoló iv. kalciumcsatorna-blokkolóval: asystolia",
+"Késői cardioversio (> 24-48 óra) antikoagulálás vagy TEE nélkül"
+],
+"call": [
+"Instabil, preexcitált vagy nem uralható → kardiológia"
+],
+"out": [
+"Nyugalmi frekvencia < 110",
+"Vérnyomás stabil",
+"Antikoagulálás eldöntve",
+"Kiváltó ok kezelve"
+],
+"kw": [
+"PF",
+"szívdobogás",
+"szabálytalan pulzus",
+"gyors kamrai válasz",
+"gyors szívverés"
+],
+"ref": "ACC/AHA/ACCP/HRS 2023 AF, ESC 2024 AF, AHA 2025",
+"ecg": [
+[
+"PF",
+"af"
+],
+[
+"Széles, szabálytalan: WPW",
+"wpw"
+]
+]
+},
+{
+"id": "007",
+"sp": "cardio",
+"t": "Preexcitált pitvarfibrilláció (WPW)",
+"s": "Gyors, szabálytalan, változó alakú széles QRS",
+"sev": "max",
+"k": [
+[
+"> 200/perc",
+"jellemző frekvencia"
+],
+[
+"≥ 200 J",
+"szinkronizált, ha instabil"
+],
+[
+"AV-blokkoló tilos",
+"VF-et válthat ki"
+]
+],
+"ask": [
+"12 elvezetéses EKG: szabálytalan RR, ütésenként változó QRS",
+"Régi EKG: rövid PR és delta-hullám",
+"K⁺, Mg²⁺, kreatinin",
+"EKG a conversio után"
+],
+"pearl": "Gyors + széles + szabálytalan = preexcitált PF, amíg az ellenkezője be nem bizonyosodik. Kétség esetén cardioversio.",
+"steps": [
+{
+"h": "Defibrillátor-elektródák fel",
+"d": [],
+"n": "Másodpercek alatt VF-be mehet át."
+},
+{
+"h": "Instabil, vagy bármilyen kétség",
+"d": [
+"Szinkronizált cardioversio · ≥ 200 J bifázisos"
+],
+"n": "Ha VF lép fel vagy a készülék nem szinkronizál: szinkronizálatlan sokk."
+},
+{
+"h": "Szedálj, ha eszméleténél van",
+"d": [
+"Etomidát · 0,1-0,15 mg/kg iv.",
+"vagy Midazolám · 1-2 mg iv."
+],
+"n": "Sokkos állapotban ne késleltesd az ütést."
+},
+{
+"h": "Stabil: egyet válassz",
+"d": [
+"Prokainamid · 20-50 mg/perc iv., max. 17 mg/kg",
+"vagy Ibutilid · 1 mg iv. 10 perc alatt"
+],
+"n": "Prokainamid 1 g 100 ml 0,9%-os NaCl-ban (10 mg/ml): 2-5 ml/perc. Állítsd le hypotonia vagy > 50% QRS-szélesedés esetén. Ibutilid < 60 kg: 0,01 mg/kg. Ha egyik sincs → elektromos cardioversio."
+}
+],
+"warn": [
+"Az adenozin, verapamil, diltiazem, béta-blokkoló és digoxin VF-et okozhat",
+"Az iv. amiodaron itt szintén ellenjavallt",
+"VT-nek nézni és verapamillal kezelni",
+"Ibutilid vagy prokainamid hosszú QT vagy alacsony K⁺/Mg²⁺ mellett"
+],
+"call": [
+"Minden eset → kardiológia vagy elektrofiziológia: járulékos köteg ablatiója",
+"VF vagy sikertelen cardioversio → reanimációs csapat és ITO"
+],
+"out": [
+"Sinusritmus EKG: delta-hullám?",
+"QTc és QRS a gyógyszerek után",
+"Monitorozás ≥ 4 óra ibutilid után",
+"Tájékoztatva: kerülje az AV-csomó-blokkolókat"
+],
+"kw": [
+"Wolff-Parkinson-White",
+"delta-hullám",
+"járulékos köteg",
+"széles, szabálytalan",
+"szívdobogás"
+],
+"ref": "ACC/AHA/ACCP/HRS 2023 AF, AHA 2025",
+"ecg": [
+[
+"Preexcitált PF",
+"wpw"
+]
+]
+},
+{
+"id": "008",
+"sp": "cardio",
+"t": "Pitvari flutter",
+"s": "Szabályos tachycardia 150 körül, fűrészfog hullámokkal",
+"sev": "high",
+"k": [
+[
+"150/perc",
+"gondolj 2:1 flutterre"
+],
+[
+"200 J",
+"szinkronizált cardioversio"
+],
+[
+"Mint PF-ben",
+"stroke-megelőzés"
+]
+],
+"ask": [
+"12 elvezetéses EKG: II, III, aVF és V1",
+"K⁺, Mg²⁺, kreatinin, TSH",
+"Echo: BKEF",
+"PE, sepsis, COPD, ischaemia?"
+],
+"pearl": "A fix 150-es frekvencia flutter, amíg az ellenkezője be nem bizonyosodik. Az adenozin leleplezi, de nem szünteti meg.",
+"steps": [
+{
+"h": "Instabil?",
+"d": [
+"Szinkronizált cardioversio · 200 J bifázisos"
+],
+"n": "Ha sikertelen, emeld."
+},
+{
+"h": "Stabil, nincs szívelégtelenség: lassítsd",
+"d": [
+"Diltiazem · 0,25 mg/kg iv. 2 perc alatt",
+"vagy Metoprolol · 5 mg iv. 2 perc alatt"
+],
+"n": "Diltiazem: 0,35 mg/kg 15 perc múlva. Metoprolol: 5 percenként, legfeljebb 3 adag."
+},
+{
+"h": "Szívelégtelenség vagy alacsony BKEF",
+"d": [
+"Amiodaron · 150 mg iv. 10 perc alatt"
+],
+"n": "100 ml 5%-os glükózban. Convertálhat: mérlegeld a thrombusveszélyt."
+},
+{
+"h": "Ritmuskontroll, thrombusveszély kizárva",
+"d": [
+"Szinkronizált cardioversio",
+"vagy Ibutilid · 1 mg iv. 10 perc alatt"
+],
+"n": "< 60 kg: 0,01 mg/kg. 10 perc múlva egyszer ismételhető. Előbb rendezd a K⁺-t és a Mg²⁺-t; hosszú QTc-nél vagy alacsony BKEF-nél ne."
+},
+{
+"h": "Antikoagulálás, mint PF-ben",
+"d": [
+"Apixabán · 5 mg po. 12 óránként",
+"vagy Enoxaparin · 1 mg/kg sc. 12 óránként"
+],
+"n": "CHA₂DS₂-VASc szerint; cardioversio után ≥ 4 hétig."
+}
+],
+"warn": [
+"2:1 fluttert sinustachycardiának nevezni",
+"Flekainid vagy propafenon önmagában: 1:1 átvezetés > 200 frekvenciával",
+"Cardioversio 24-48 óra után antikoagulálás vagy TEE nélkül",
+"Diltiazem alacsony BKEF mellett"
+],
+"call": [
+"Instabilitás vagy 1:1 átvezetés → cardioversio, kardiológia",
+"Első epizód → elektrofiziológia"
+],
+"out": [
+"EKG-ismétlés",
+"Nyugalmi frekvencia < 110",
+"Antikoagulálás eldöntve",
+"QTc-monitorozás ≥ 4 óra ibutilid után"
+],
+"kw": [
+"flutter",
+"fűrészfog",
+"150-es frekvencia",
+"szívdobogás",
+"2:1 blokk"
+],
+"ref": "ACC/AHA/ACCP/HRS 2023 AF, AHA 2025",
+"ecg": [
+[
+"Flutter",
+"flutter"
+]
+]
+},
+{
+"id": "009",
+"sp": "cardio",
+"t": "Supraventricularis tachycardia (keskeny, szabályos)",
+"s": "Szabályos, keskeny QRS, általában 150-220/perc",
+"sev": "high",
+"k": [
+[
+"15 mp",
+"préselés, majd lábemelés"
+],
+[
+"6 → 12 → 12 mg",
+"adenozin sorrendje"
+],
+[
+"100 J",
+"szinkronizált, ha instabil"
+]
+],
+"ask": [
+"12 elvezetéses EKG conversio előtt és után",
+"Hosszú ritmuscsík adenozin alatt",
+"K⁺ és Mg²⁺, ha visszatérő",
+"Troponin csak ischaemiás fájdalom vagy rizikófaktor esetén"
+],
+"pearl": "SVT-ben gyakori az ST-depressio: az ischaemiát conversio után ítéld meg.",
+"steps": [
+{
+"h": "Instabil?",
+"d": [
+"Szinkronizált cardioversio · 100 J bifázisos"
+],
+"n": "Előkészület közben adható adenozin."
+},
+{
+"h": "Módosított Valsalva",
+"d": [],
+"n": "Félig ülve 15 mp fújás 40 Hgmm-en, majd laposan, 45°-ban emelt lábakkal 15 mp-ig. Egyszer ismételd."
+},
+{
+"h": "Adenozin",
+"d": [
+"Adenozin · 6 mg gyorsan iv.",
+"majd 12 mg, majd 12 mg"
+],
+"n": "Nagy proximalis véna, 20 ml fiz. só átmosás. Adagok között várj 1-2 percet. Kezdj 3 mg-mal centrális véna, szívtranszplantáció, dipiridamol vagy karbamazepin esetén."
+},
+{
+"h": "Sikertelen vagy visszatér",
+"d": [
+"Verapamil · 5 mg iv. 2 perc alatt",
+"vagy Diltiazem · 0,25 mg/kg iv. 2 perc alatt",
+"vagy Metoprolol · 5 mg iv. 2 perc alatt"
+],
+"n": "Verapamil: időseknél 3 perc alatt; 5-10 mg 15-30 perc múlva, max. 20 mg."
+},
+{
+"h": "Továbbra is SVT",
+"d": [
+"Szinkronizált cardioversio · 100 J bifázisos"
+],
+"n": "Procedurális szedálásban."
+}
+],
+"warn": [
+"Verapamil vagy diltiazem széles QRS, hypotonia vagy alacsony BKEF esetén",
+"Adenozin aktív asthmában vagy szabálytalan széles QRS-nél",
+"Lassú adenozin a kézfejvénába",
+"Sinustachycardiát SVT-nek nevezni: keress sepsist, vérzést, PE-t"
+],
+"call": [
+"Preexcitatio, syncope vagy refrakter SVT → kardiológia"
+],
+"out": [
+"EKG sinusritmusban: delta-hullám?",
+"Tünetmentes, vérnyomás normális",
+"A beteg megtanulta a módosított Valsalvát",
+"Elektrofiziológiai beutaló, ha visszatérő"
+],
+"kw": [
+"SVT",
+"AVNRT",
+"szívdobogás",
+"adenozin",
+"Valsalva",
+"PSVT"
+],
+"ref": "ACC/AHA/HRS 2015 SVT, ESC 2019 SVT, AHA 2025",
+"ecg": [
+[
+"SVT",
+"svt"
+],
+[
+"Conversio után",
+"normal"
+]
+]
+},
+{
+"id": "010",
+"sp": "cardio",
+"t": "Stabil monomorf kamrai tachycardia",
+"s": "Szabályos QRS ≥ 120 ms, pulzussal és vérnyomással",
+"sev": "max",
+"k": [
+[
+"≥ 120 ms",
+"szabályos széles QRS"
+],
+[
+"100 J",
+"szinkronizált cardioversio"
+],
+[
+"Tekintsd VT-nek",
+"amíg az ellenkezője be nem bizonyosodik"
+]
+],
+"ask": [
+"12 elvezetéses EKG, hasonlítsd a régihez",
+"K⁺, Mg²⁺, kreatinin, troponin",
+"Digoxin, antiarrhythmiás szer, triciklikus?",
+"Echo: BKEF és heg"
+],
+"pearl": "Korábbi infarctus és széles, szabályos tachycardia: VT, akkor is, ha a beteg beszélget.",
+"steps": [
+{
+"h": "Elektródák fel. Instabil?",
+"d": [
+"Szinkronizált cardioversio · 100 J bifázisos"
+],
+"n": "Majd emeld. Nincs pulzus → defibrillálj."
+},
+{
+"h": "Stabil: egy szert válassz",
+"d": [
+"Prokainamid · 20-50 mg/perc iv., max. 17 mg/kg",
+"vagy Amiodaron · 150 mg iv. 10 perc alatt"
+],
+"n": "Prokainamid 1 g 100 ml 0,9%-os NaCl-ban; állítsd le hypotonia vagy > 50% QRS-szélesedés esetén; szívelégtelenségben vagy hosszú QT-ben ne. Amiodaron 100 ml 5%-os glükózban; ismételhető."
+},
+{
+"h": "Amiodaron után",
+"d": [
+"Amiodaron · 1 mg/perc iv. 6 órán át, majd 0,5 mg/perc 18 órán át"
+],
+"n": "900 mg 500 ml 5%-os glükózban (1,8 mg/ml): 33 ml/óra, majd 17 ml/óra. Max. 2,2 g/24 óra."
+},
+{
+"h": "Alternatíva",
+"d": [
+"Lidokain · 1-1,5 mg/kg iv."
+],
+"n": "0,5-0,75 mg/kg ismétlés 5-10 percenként, max. 3 mg/kg."
+},
+{
+"h": "Egy szer sikertelen",
+"d": [
+"Szedálás + szinkronizált cardioversio · 100 J"
+],
+"n": "Második antiarrhythmiás szert ne."
+},
+{
+"h": "Rendezd",
+"d": [
+"K⁺ 4,5-5 mEq/l-re",
+"Magnézium-szulfát · 2 g iv. 15 perc alatt"
+]
+}
+],
+"warn": [
+"Verapamil vagy diltiazem széles QRS-nél: összeomlás",
+"SVT-t feltételezni, mert a beteg stabil",
+"Több antiarrhythmiás szer együtt",
+"Elnézett hyperkalaemia vagy triciklikus toxicitás"
+],
+"call": [
+"Minden VT → kardiológia és monitorozott ágy",
+"≥ 3 24 óra alatt → ITO, elektromos vihar"
+],
+"out": [
+"EKG sinusritmusban",
+"K⁺ és Mg²⁺ újra ellenőrizve",
+"Ischaemia megítélve",
+"ICD kiolvasva"
+],
+"kw": [
+"VT",
+"széles QRS",
+"szívdobogás",
+"széles komplexusú tachycardia"
+],
+"ref": "AHA 2025, ESC 2022 Ventricular Arrhythmias",
+"ecg": [
+[
+"Monomorf VT",
+"vt"
+]
+]
+},
+{
+"id": "011",
+"sp": "cardio",
+"t": "Torsades de pointes",
+"s": "Polimorf VT hosszú QT-vel",
+"sev": "max",
+"k": [
+[
+"QTc > 500 ms",
+"magas kockázat"
+],
+[
+"2 g iv.",
+"magnézium, normális szintnél is"
+],
+[
+"K⁺ 4,5-5",
+"mEq/l a cél"
+]
+],
+"ask": [
+"12 elvezetéses EKG sinusritmusban: QTc",
+"K⁺, Mg²⁺, Ca²⁺, kreatinin",
+"Gyógyszerlista: antipszichotikum, makrolid, kinolon, metadon, antiarrhythmiás szer, ondanszetron",
+"Troponin"
+],
+"pearl": "Normális QT-vel járó polimorf VT általában ischaemia: annak a betegnek katéteres labor kell, nem csak magnézium.",
+"steps": [
+{
+"h": "Pulzus nélküli vagy tartós instabil",
+"d": [
+"Szinkronizálatlan sokk · 120-200 J bifázisos"
+],
+"n": "A készülék szerinti vagy maximális energia. Nincs pulzus → CPR."
+},
+{
+"h": "Magnézium mindenkinek",
+"d": [
+"Magnézium-szulfát · 2 g iv. 10-15 perc alatt"
+],
+"n": "100 ml 5%-os glükózban; keringésmegállásban bolusban. Egyszer ismételhető. Majd 0,5-1 g/óra; veseelégtelenségben csökkentsd."
+},
+{
+"h": "Kálium",
+"d": [
+"Kálium-klorid · 10-20 mEq/óra iv."
+],
+"n": "Perifériás vénához hígítsd ≤ 40 mEq/l-re. 10 mEq/óra felett csak folyamatos EKG-val. Cél 4,5-5 mEq/l."
+},
+{
+"h": "Bradycardiával vagy pauzával visszatér",
+"d": [
+"Overdrive ingerlés · 90-110/perc",
+"vagy Izoprenalin · 2-10 mcg/perc iv."
+],
+"n": "Izoprenalin 1 mg 250 ml 5%-os glükózban (4 mcg/ml): 30-150 ml/óra. Veleszületett hosszú QT-ben vagy ischaemiában ne."
+},
+{
+"h": "Állíts le minden QT-nyújtó szert",
+"d": [],
+"n": "Az ondanszetront és a haloperidolt is."
+}
+],
+"warn": [
+"Amiodaron, prokainamid vagy szotalol: tovább nyújtja a QT-t",
+"A magnéziumeredményre várni",
+"Szinkronizált mód: a készülék lehet, hogy nem süt ki",
+"Ondanszetron hányingerre"
+],
+"call": [
+"Minden eset → ITO vagy coronariaőrző",
+"Visszatérő vagy veleszületett hosszú QT → kardiológia, pacemaker"
+],
+"out": [
+"QTc néhány óránként, amíg < 500 ms",
+"K⁺ és Mg²⁺ 2-4 óra múlva",
+"Reflexek és légzés magnézium mellett",
+"Kiváltó gyógyszer dokumentálva"
+],
+"kw": [
+"hosszú QT",
+"polimorf VT",
+"syncope",
+"magnézium",
+"csavarodó QRS"
+],
+"ref": "AHA 2025, ESC 2022 Ventricular Arrhythmias",
+"ecg": [
+[
+"Torsades",
+"torsades"
+]
+]
+},
+{
+"id": "012",
+"sp": "cardio",
+"t": "Tünetes bradycardia",
+"s": "Frekvencia < 50 hypotoniával, sokkal, syncopéval vagy ischaemiával",
+"sev": "max",
+"k": [
+[
+"< 50/perc",
+"és rossz perfúzió"
+],
+[
+"1 mg",
+"atropin iv."
+],
+[
+"3 mg",
+"atropin maximális összadag"
+]
+],
+"ask": [
+"12 elvezetéses EKG: melyik ritmus, melyik blokk?",
+"K⁺ és vérgáz most",
+"Kreatinin, vércukor, troponin, digoxinszint",
+"Gyógyszerek: béta-blokkoló, kalciumcsatorna-blokkoló, digoxin, klonidin"
+],
+"pearl": "Bradycardia, széles QRS és veseelégtelenség = hyperkalaemia: adj kalciumot a labor válasza előtt.",
+"steps": [
+{
+"h": "Légút, oxigén, ha SpO₂ < 90%, elektródák fel",
+"d": []
+},
+{
+"h": "Első szer",
+"d": [
+"Atropin · 1 mg iv. bolus"
+],
+"n": "3-5 percenként, max. 3 mg."
+},
+{
+"h": "Nincs válasz: ingerelj",
+"d": [
+"Transcutan ingerlés · 60-80/perc"
+],
+"n": "Emeld a mA-t befogásig, majd még 5-10 mA-rel. Ellenőrizd a femoralis pulzussal vagy pletizmográfiával."
+},
+{
+"h": "Analgézia ingerlés alatt",
+"d": [
+"Fentanil · 25-50 mcg iv.",
+"Midazolám · 1-2 mg iv."
+],
+"n": "Csak ha a vérnyomás engedi."
+},
+{
+"h": "Vagy addig infúzió",
+"d": [
+"Adrenalin · 2-10 mcg/perc iv.",
+"vagy Dopamin · 5-20 mcg/kg/perc iv."
+],
+"n": "Adrenalin 4 mg 250 ml 5%-os glükózban (16 mcg/ml): 7,5-37,5 ml/óra. Dopamin 400 mg 250 ml-ben (1,6 mg/ml): 70 kg = 13-53 ml/óra."
+},
+{
+"h": "Kezeld az okot",
+"d": [
+"Hyperkalaemia: 10%-os kalcium-glükonát · 30 ml iv. 5-10 perc alatt",
+"Béta-blokkoló túladagolás: glukagon · 5-10 mg iv. 5 perc alatt"
+]
+}
+],
+"warn": [
+"Az atropin < 0,5 mg tovább lassíthatja a szívet",
+"Az elektromos tüske pulzus nélkül nem befogás",
+"Atropin szívtranszplantáltnál: hatástalan, blokkot okozhat",
+"Az ingerlés késleltetése sokkban, az atropin ismételgetésével"
+],
+"call": [
+"Nincs válasz atropinra, vagy Mobitz II / teljes blokk → kardiológia, transvenás pacemaker"
+],
+"out": [
+"A pulzus egyezik a monitorral",
+"Vérnyomás és tudat javult",
+"K⁺-eredmény megnézve",
+"Kiváltó gyógyszer leállítva"
+],
+"kw": [
+"lassú szívverés",
+"bradycardia",
+"syncope",
+"pacemaker",
+"atropin"
+],
+"ref": "AHA 2025, ACC/AHA/HRS 2018 Bradycardia",
+"ecg": [
+[
+"Sinusbradycardia",
+"brady"
+],
+[
+"Teljes blokk",
+"avb3"
+]
+]
+},
+{
+"id": "013",
+"sp": "cardio",
+"t": "Teljes AV-blokk",
+"s": "Egymástól független P-hullámok és QRS",
+"sev": "max",
+"k": [
+[
+"20-40/perc",
+"széles pótritmus"
+],
+[
+"40-60/perc",
+"keskeny pótritmus"
+],
+[
+"Elektródák felhelyezve",
+"stabil betegnél is"
+]
+],
+"ask": [
+"12 elvezetéses EKG: a pótritmus QRS-szélessége, ischaemia",
+"K⁺, Mg²⁺, kreatinin, digoxinszint",
+"Troponin",
+"Echo; Lyme-szerológia expozíció esetén",
+"AV-csomót blokkoló gyógyszerek"
+],
+"pearl": "A széles pótritmus megbízhatatlan, és ritkán reagál atropinra: előbb készítsd elő az ingerlést.",
+"steps": [
+{
+"h": "Elektródák fel, teszteld a befogást",
+"d": [],
+"n": "Jegyezd fel a küszöböt, majd ha stabil, tartsd készenlétben."
+},
+{
+"h": "Instabil, keskeny QRS",
+"d": [
+"Atropin · 1 mg iv. bolus"
+],
+"n": "3-5 percenként, max. 3 mg. Széles QRS-nél ne várj rá."
+},
+{
+"h": "Instabil, széles QRS vagy nincs válasz",
+"d": [
+"Transcutan ingerlés · 60-80/perc"
+],
+"n": "Befogási küszöb + 5-10 mA. Analgézia: fentanil 25-50 mcg iv."
+},
+{
+"h": "Áthidalás",
+"d": [
+"Adrenalin · 2-10 mcg/perc iv.",
+"vagy Izoprenalin · 2-10 mcg/perc iv."
+],
+"n": "Adrenalin 4 mg 250 ml 5%-os glükózban (16 mcg/ml): 7,5-37,5 ml/óra. Izoprenalin 1 mg 250 ml-ben (4 mcg/ml): 30-150 ml/óra; ischaemiában ne."
+},
+{
+"h": "Reverzibilis ok",
+"d": [
+"Hyperkalaemia: 10%-os kalcium-glükonát · 30 ml iv. 5-10 perc alatt",
+"Inferior infarctus: reperfúzió"
+]
+},
+{
+"h": "Végleges",
+"d": [
+"Transvenás pacemaker, majd végleges, ha irreverzibilis"
+]
+}
+],
+"warn": [
+"Lidokain vagy amiodaron kamrai pótritmusra: asystolia",
+"Bízni a stabil vérnyomásban széles pótritmusnál",
+"Monitor nélküli szállítás vagy képalkotásra vitel",
+"Anterior infarctus blokkal: kiterjedt necrosis, magas halálozás"
+],
+"call": [
+"Minden teljes blokk → kardiológia, monitorozott ágy",
+"Instabilitás vagy széles QRS → azonnal transvenás pacemaker"
+],
+"out": [
+"Mechanikus befogás igazolva",
+"Vérnyomás és tudatállapot",
+"AV-csomó-blokkolók leállítva",
+"Az elektródák és a pacemaker a beteggel utaznak"
+],
+"kw": [
+"harmadfokú blokk",
+"szívblokk",
+"Stokes-Adams",
+"syncope",
+"bradycardia"
+],
+"ref": "ACC/AHA/HRS 2018 Bradycardia, ESC 2021 Pacing, AHA 2025",
+"ecg": [
+[
+"Teljes AV-blokk",
+"avb3"
+]
+]
+},
+{
+"id": "014",
+"sp": "cardio",
+"t": "Akut tüdőödéma",
+"s": "Hirtelen dyspnoe, szörcsölés, szisztolés általában magas",
+"sev": "max",
+"k": [
+[
+"Korai NIV",
+"csökkenti az intubálást"
+],
+[
+"Sziszt. > 110",
+"a nitrát a kulcsgyógyszer"
+],
+[
+"100-150 ml/óra",
+"vizelet az első 6 órában"
+]
+],
+"ask": [
+"12 elvezetéses EKG: ischaemia, arrhythmia",
+"Tüdőultrahang (B-vonalak) és echo",
+"BNP vagy NT-proBNP, troponin, K⁺, kreatinin",
+"Vérgáz, ha kimerült vagy aluszékony",
+"Mellkasröntgen"
+],
+"pearl": "Szisztolés > 160: a baj az afterload, nem a volumen. Vazodilatátor a nagy diuretikumadag előtt.",
+"steps": [
+{
+"h": "Ültesd fel, oxigén, ha SpO₂ < 90%",
+"d": [
+"CPAP · 5-10 H₂Ocm",
+"vagy BiPAP · IPAP 10-15 / EPAP 5"
+],
+"n": "Ha a légzésszám > 25 vagy SpO₂ < 90%."
+},
+{
+"h": "Szisztolés > 110: vazodilatálj",
+"d": [
+"Nitroglicerin · 0,4 mg sl. 5 percenként",
+"majd 10-20 mcg/perc iv."
+],
+"n": "50 mg 250 ml 5%-os glükózban (200 mcg/ml): 3-6 ml/óra. 5 percenként duplázd, max. 200 mcg/perc."
+},
+{
+"h": "Diuretikum",
+"d": [
+"Furoszemid · 40 mg iv."
+],
+"n": "Ha már szedi: a napi po. adag 1-2-szerese iv. 2-6 óra múlva duplázd, ha a vizelet Na⁺ < 50-70 mEq/l vagy a vizelet < 100-150 ml/óra."
+},
+{
+"h": "Szisztolés < 90",
+"d": [
+"Noradrenalin · 0,05-0,1 mcg/kg/perc iv."
+],
+"n": "8 mg 250 ml 5%-os glükózban (32 mcg/ml). Lásd: kardiogén sokk."
+},
+{
+"h": "Ok",
+"d": [],
+"n": "ACS, PF, billentyűhiba, hypertonia, kihagyott dialízis."
+}
+],
+"warn": [
+"Rutinszerű morfin: több intubálás és halálozás",
+"NIV hányás, coma vagy sokk esetén",
+"Nitrát súlyos aortastenosisban vagy friss szildenafil után",
+"Új béta-blokkoló az akut szakban"
+],
+"call": [
+"Kimerülés, pH < 7,25 vagy 1 óra után sikertelen NIV → ITO, intubálás",
+"ACS vagy akut billentyűelégtelenség → azonnal kardiológia"
+],
+"out": [
+"Légzésszám és SpO₂ 30-60 perc múlva",
+"Óradiuresis",
+"K⁺ és kreatinin 6 óra múlva",
+"Vérnyomás nitrát mellett"
+],
+"kw": [
+"szívelégtelenség",
+"fulladás",
+"szörcsölés",
+"orthopnoe",
+"hirtelen tüdőödéma"
+],
+"ref": "ESC 2021 Heart Failure, AHA/ACC/HFSA 2022"
+},
+{
+"id": "015",
+"sp": "cardio",
+"t": "Hypertensiv vészhelyzet",
+"s": "Vérnyomás > 180/120 akut szervkárosodással",
+"sev": "max",
+"k": [
+[
+"20-25%",
+"max. MAP-csökkenés az első órában"
+],
+[
+"160/100",
+"cél 2-6 óra múlva"
+],
+[
+"Szervkárosodás",
+"ez határozza meg, nem a szám"
+]
+],
+"ask": [
+"Szemfenék, neurológiai vizsgálat, vérnyomás mindkét karon",
+"EKG, troponin, mellkasröntgen",
+"Kreatinin, K⁺, vizelet, vérkép kenettel",
+"Koponya-CT neurológiai jelek esetén",
+"Terhességi teszt"
+],
+"pearl": "A célértéket a szerv dönti el.",
+"steps": [
+{
+"h": "Monitorozott ágy, artériás kanül",
+"d": []
+},
+{
+"h": "Elsővonalbeli infúzió",
+"d": [
+"Nikardipin · 5 mg/óra iv."
+],
+"n": "25 mg 250 ml-ben (0,1 mg/ml): 50 ml/óra. 5-15 percenként 2,5 mg/óra emelés, max. 15 mg/óra."
+},
+{
+"h": "Vagy bolusok",
+"d": [
+"Labetalol · 20 mg iv. 2 perc alatt",
+"vagy Urapidil · 12,5-25 mg lassan iv."
+],
+"n": "Labetalol 40-80 mg 10 percenként, max. 300 mg. Urapidil: majd 5-40 mg/óra."
+},
+{
+"h": "Tüdőödéma vagy ACS",
+"d": [
+"Nitroglicerin · 10-20 mcg/perc iv."
+],
+"n": "50 mg 250 ml 5%-os glükózban. Max. 200 mcg/perc."
+},
+{
+"h": "Egyik sem elérhető",
+"d": [
+"Nitroprusszid · 0,25-0,5 mcg/kg/perc iv."
+],
+"n": "50 mg 250 ml 5%-os glükózban (200 mcg/ml), fénytől védve. Szokásos max. 2; 10 mcg/kg/perc ≤ 10 percig."
+},
+{
+"h": "Eltérő célértékek",
+"d": [
+"Dissectio: előbb béta-blokkoló, majd szisztolés < 120 20 percen belül",
+"Súlyos praeeclampsia: < 160/110"
+],
+"n": "Agyvérzés: szisztolés 130-150. Ischaemiás stroke: csak > 220/120 felett kezeld, lízis előtt > 185/110 felett."
+}
+],
+"warn": [
+"Normalizálás az első órában: stroke, infarctus, veseelégtelenség",
+"Sublingualis nifedipin: kiszámíthatatlan összeomlás",
+"Labetalol asthmában, blokkban vagy akut szívelégtelenségben",
+"Béta-blokkoló önmagában kokain vagy phaeochromocytoma esetén"
+],
+"call": [
+"Minden eset → ITO vagy szubintenzív osztály",
+"Dissectio, vérzés vagy eclampsia → azonnal a megfelelő szakorvos"
+],
+"out": [
+"Vérnyomás 5-15 percenként",
+"Neurológiai vizsgálat megismételve",
+"Vizeletmennyiség",
+"Po. gyógyszer elkezdve a leszoktatás előtt"
+],
+"kw": [
+"hypertensiv krízis",
+"encephalopathia",
+"magas vérnyomás",
+"papillaoedema",
+"malignus hypertonia"
+],
+"ref": "AHA/ACC 2025 High Blood Pressure, ESC 2024 Hypertension"
+},
+{
+"id": "016",
+"sp": "cardio",
+"t": "Súlyosan magas vérnyomás szervkárosodás nélkül",
+"s": "> 180/120, akut szervkárosodás tünete nélkül",
+"sev": "mod",
+"k": [
+[
+"Iv. gyógyszer tilos",
+"itt ártanak"
+],
+[
+"30 perc",
+"pihenés, majd újramérés"
+],
+[
+"1-7 nap",
+"ambuláns kontroll"
+]
+],
+"ask": [
+"Vérnyomás újra ülve, megfelelő mandzsetta, mindkét kar",
+"Célzott vizsgálat: neurológia, szív, tüdő, szemfenék",
+"EKG, kreatinin, K⁺, vizelet, ha a kontroll bizonytalan",
+"Kihagyott gyógyszer, NSAID, orrcseppek, stimulánsok, fájdalom, telt hólyag"
+],
+"pearl": "A beteget kezeld, ne a számot. Leggyakoribb ok a kihagyott gyógyszer.",
+"steps": [
+{
+"h": "Zárd ki a szervkárosodást",
+"d": [],
+"n": "Mellkasi fájdalom, dyspnoe, neurológiai deficit, látásvesztés, akut vesekárosodás. Ha bármelyik fennáll → hypertensiv vészhelyzet."
+},
+{
+"h": "Csendes szoba, fájdalom és szorongás kezelése",
+"d": [],
+"n": "Mérd újra 30 perc múlva."
+},
+{
+"h": "Abbahagyta a gyógyszert?",
+"d": [
+"Indítsd újra a szokásos po. szereket"
+],
+"n": "Klonidin- vagy béta-blokkoló-megvonás: ugyanazt a szert indítsd újra."
+},
+{
+"h": "Kezeletlen vagy nem kontrollált",
+"d": [
+"Amlodipin · 5-10 mg po. naponta",
+"vagy Lozartán · 50 mg po. naponta"
+],
+"n": "Általában egy hosszú hatású po. szer vagy kombináció. Lozartán: terhességben, hyperkalaemiában ne; K⁺ és kreatinin 1-2 hét múlva."
+},
+{
+"h": "Hazaadás",
+"d": [],
+"n": "A hazaadáshoz nem kell normális vérnyomás. Otthoni mérés naponta kétszer."
+}
+],
+"warn": [
+"Sublingualis nifedipin vagy kaptopril a szám gyors csökkentésére",
+"Iv. labetalol vagy hidralazin szervkárosodás nélkül",
+"A beteg bent tartása a normális vérnyomásig",
+"Elnézett terhesség vagy gyermekágy: ≥ 160/110 vészhelyzet"
+],
+"call": [
+"Bármilyen szervkárosodás → hypertensiv vészhelyzet, monitorozott ágy",
+"Terhes vagy < 6 héttel szülés után, ≥ 160/110 → azonnal szülészet"
+],
+"out": [
+"Nincs vészjel",
+"Recept átadva",
+"Időpont 1-7 napon belül",
+"Visszatérési jelek elmagyarázva"
+],
+"kw": [
+"súlyos hypertonia szervkárosodás nélkül",
+"magas vérnyomás",
+"tünetmentes magas vérnyomás",
+"fejfájás"
+],
+"ref": "AHA/ACC 2025 High Blood Pressure, ESC 2024 Hypertension"
+},
+{
+"id": "017",
+"sp": "cardio",
+"t": "Akut pericarditis",
+"s": "Pleuralis fájdalom, ami előrehajolva enyhül",
+"sev": "mod",
+"k": [
+[
+"2 a 4-ből",
+"fájdalom, dörzszörej, EKG, folyadék"
+],
+[
+"3 hónap",
+"kolchicin"
+],
+[
+"> 38 °C",
+"magas kockázati jel: felvétel"
+]
+],
+"ask": [
+"EKG: diffúz ST-elevatio, PR-depressio",
+"Troponin: ha emelkedett, myocarditis",
+"Echo: folyadék",
+"CRP, vérkép, kreatinin",
+"Mellkasröntgen"
+],
+"pearl": "Reciprok depressióval járó ST-elevatio (aVR-en és V1-en kívül) infarctus, nem pericarditis.",
+"steps": [
+{
+"h": "Zárd ki az infarctust, dissectiót és tamponádot",
+"d": []
+},
+{
+"h": "Gyulladáscsökkentő: egyet válassz",
+"d": [
+"Ibuprofén · 600 mg po. 8 óránként",
+"vagy Aszpirin · 750-1000 mg po. 8 óránként"
+],
+"n": "1-2 hétig, amíg fájdalommentes és a CRP normális, majd 2-4 hét alatt csökkentsd. Infarctus után: aszpirin."
+},
+{
+"h": "Mellé kolchicin",
+"d": [
+"Kolchicin · 0,5 mg po. 12 óránként"
+],
+"n": "< 70 kg: 0,5 mg naponta. 3 hónapig. Veseelégtelenségben csökkentsd vagy kerüld; klaritromicinnel ne."
+},
+{
+"h": "Védd a gyomrot",
+"d": [
+"Omeprazol · 20 mg po. naponta"
+]
+},
+{
+"h": "NSAID ellenjavallt vagy hatástalan",
+"d": [
+"Prednizon · 0,2-0,5 mg/kg po. naponta"
+],
+"n": "Csak infekció kizárása után; lassú leépítés."
+},
+{
+"h": "Pihenés",
+"d": [],
+"n": "Sport tilos, amíg a tünetek, a CRP és az EKG nem normalizálódnak."
+}
+],
+"warn": [
+"Szteroid elsőként: több kiújulás",
+"Lízis diffúz ST-elevatióra",
+"Abbahagyás az első fájdalommentes napon",
+"NSAID veseelégtelenségben, antikoagulálás vagy pepticus fekély mellett"
+],
+"call": [
+"Láz > 38 °C, folyadék > 20 mm, szubakut kezdet, immunszuppresszió, trauma vagy antikoaguláns → felvétel",
+"Hypotonia vagy telt nyaki vénák → tamponád, drenázs"
+],
+"out": [
+"Echo kész",
+"Troponin negatív",
+"CRP-kontroll 1 hét múlva",
+"Jöjjön vissza dyspnoe vagy syncope esetén"
+],
+"kw": [
+"pleuralis mellkasi fájdalom",
+"pericardialis dörzszörej",
+"diffúz ST-elevatio",
+"PR-depressio"
+],
+"ref": "ESC 2015 and 2025 Pericardial Diseases",
+"ecg": [
+[
+"Diffúz ST-elevatio",
+"stemi"
+]
+]
+},
+{
+"id": "018",
+"sp": "cardio",
+"t": "Szívtamponád",
+"s": "Sokk, telt nyaki vénák, pericardialis folyadék",
+"sev": "max",
+"k": [
+[
+"> 10 Hgmm",
+"pulsus paradoxus"
+],
+[
+"20-50 ml",
+"lebocsátása helyreállíthatja a vérnyomást"
+],
+[
+"Drenálj",
+"az egyetlen kezelés"
+]
+],
+"ask": [
+"Ágy melletti echo: folyadék, JK diasztolés collapsus, tágult VCI",
+"EKG: alacsony voltage, alternans",
+"Mellkasröntgen",
+"Vérkép, véralvadás, keresztpróba, kreatinin",
+"Ok: daganat, dissectio, trauma, uraemia, antikoaguláns"
+],
+"pearl": "A sebesség számít, nem a méret: a gyorsan felgyűlt 150 ml ölhet.",
+"steps": [
+{
+"h": "Tartsd fenn a preloadot és a frekvenciát",
+"d": [
+"0,9%-os NaCl · 250-500 ml iv. 10-15 perc alatt"
+],
+"n": "Csak ha hypotoniás. Oxigén, kényelmes testhelyzet."
+},
+{
+"h": "Drenálj most",
+"d": [
+"1%-os lidokain · 5-10 ml sc.",
+"Pericardiocentesis ultrahanggal"
+],
+"n": "Legnagyobb folyadékgyülem: apicalis vagy subxiphoidealis, tű 30-45°-ban a bal váll felé. Hagyj bent pigtail katétert."
+},
+{
+"h": "Áthidalás az előkészület alatt",
+"d": [
+"Noradrenalin · 0,05-0,1 mcg/kg/perc iv."
+],
+"n": "8 mg 250 ml 5%-os glükózban (32 mcg/ml). Hatása korlátozott."
+},
+{
+"h": "Trauma vagy dissectio",
+"d": [
+"Műtét"
+],
+"n": "Tű csak mentőmegoldásként, keringésmegállás küszöbén: csak annyit szívj le, hogy visszatérjen a pulzus."
+},
+{
+"h": "Folyadék",
+"d": [],
+"n": "Sejtszám, tenyésztés, citológia, fehérje, LDH, ADA/TBC."
+}
+],
+"warn": [
+"Intubálás és pozitív nyomás drenázs előtt: keringésmegállás",
+"Diuretikum vagy nitrát a telt nyaki vénákra",
+"Megvárni a teljes triászt: hypotonia, nyaki vénák, tompa szívhangok",
+"> 1 l lebocsátása egyszerre: dekompressziós szindróma"
+],
+"call": [
+"Minden eset → kardiológia és ITO",
+"Trauma, dissectio vagy gennyes folyadék → azonnal szív- és mellkassebészet"
+],
+"out": [
+"Vérnyomás és nyaki vénák javultak",
+"Echo a drenázs után",
+"Mellkasröntgen: pneumothorax?",
+"Drénhozam óránként"
+],
+"kw": [
+"pericardialis folyadékgyülem",
+"Beck-triász",
+"pulsus paradoxus",
+"sokk",
+"elektromos alternans"
+],
+"ref": "ESC 2015 and 2025 Pericardial Diseases"
+},
+{
+"id": "019",
+"sp": "cardio",
+"t": "Syncope",
+"s": "Rövid eszméletvesztés teljes feltisztulással",
+"sev": "mod",
+"k": [
+[
+"EKG",
+"minden betegnél kötelező"
+],
+[
+"Terheléses",
+"vagy fekve = kardiális"
+],
+[
+"3 perc",
+"álló vérnyomásteszt"
+]
+],
+"ask": [
+"12 elvezetéses EKG: blokk, hosszú QT, Brugada, delta-hullám, BKH, ischaemia",
+"Vérnyomás fekve, majd állva 1 és 3 perckor",
+"Vércukor, hemoglobin; terhességi teszt",
+"Troponin vagy D-dimer csak gyanú esetén",
+"Echo zörej vagy ismert szívbetegség esetén"
+],
+"pearl": "A diagnózist az anamnézis és az EKG adja. Trauma vagy deficit nélkül a rutin koponya-CT nem ad többletet.",
+"steps": [
+{
+"h": "Tényleg syncope volt?",
+"d": [],
+"n": "Hosszú zavartság vagy oldalsó nyelvharapás → görcsroham."
+},
+{
+"h": "Keresd, ami öl",
+"d": [],
+"n": "Arrhythmia, ACS, PE, dissectio, aortastenosis, GI-vérzés, méhen kívüli terhesség, subarachnoidealis vérzés."
+},
+{
+"h": "Magas kockázat: felvétel és monitorozás",
+"d": [],
+"n": "Terhelésre vagy fekve, előtte szívdobogás, nincs prodroma, szívelégtelenség, kóros EKG, szisztolés < 90, családi hirtelen halál < 40 éves korban."
+},
+{
+"h": "Orthostaticus, exsiccált",
+"d": [
+"Balanszírozott krisztalloid · 500-1000 ml iv. 30-60 perc alatt"
+],
+"n": "Nézd át a diuretikumot, alfa-blokkolót, nitrátot."
+},
+{
+"h": "Reflexes és alacsony kockázatú",
+"d": [],
+"n": "Magyarázd el; hidrálás, kiváltó okok kerülése, kezdetkor lábkeresztezés és izomfeszítés. Hazaadás."
+}
+],
+"warn": [
+"Hazaadás EKG nélkül",
+"Vasovagalisnak nevezni idős, sérült, prodroma nélküli betegnél",
+"Elnézett GI-vérzés: kérdezz rá a melaenára, végezz rectalis vizsgálatot",
+"Syncopéban gyakoriak a rövid rángások, ez nem epilepszia"
+],
+"call": [
+"Terheléses syncope, magas kockázatú EKG vagy strukturális szívbetegség → kardiológia, monitorozott ágy",
+"Pacemaker vagy ICD → készülék-ellenőrzés"
+],
+"out": [
+"EKG értékelve és aláírva",
+"Orthostaticus vérnyomás dokumentálva",
+"Canadian Syncope Risk Score feljegyezve",
+"Vezetési tanács megadva"
+],
+"kw": [
+"ájulás",
+"elsötétülés",
+"összeesés",
+"orthostaticus hypotonia",
+"vasovagalis"
+],
+"ref": "ESC 2018 Syncope, ACC/AHA/HRS 2017 Syncope",
+"ecg": [
+[
+"AV-blokk",
+"avb3"
+],
+[
+"Preexcitatio",
+"wpw"
+],
+[
+"Bradycardia",
+"brady"
+]
+]
+},
+{
+"id": "020",
+"sp": "cardio",
+"t": "Pacemaker- vagy ICD-probléma",
+"s": "Syncope, bradycardia vagy sokkok beültetett eszközzel",
+"sev": "high",
+"k": [
+[
+"≥ 3 24 óra alatt",
+"elektromos vihar"
+],
+[
+"Mágnes ICD-re",
+"a sokkot tiltja, az ingerlést nem"
+],
+[
+"≥ 8 cm",
+"az elektróda a generátortól"
+]
+],
+"ask": [
+"12 elvezetéses EKG: tüskék, befogás, érzékelés",
+"Eszközkiolvasás és betegkártya",
+"K⁺, Mg²⁺, troponin, gyógyszerszintek",
+"Mellkasröntgen: elektródák",
+"Nézd meg a zsebet"
+],
+"pearl": "Mágnes pacemakeren = fix frekvenciájú ingerlés. Mágnes ICD-n = nincs sokk, az ingerlés változatlan.",
+"steps": [
+{
+"h": "Nincs ingerlés vagy befogás, instabil",
+"d": [
+"Atropin · 1 mg iv.",
+"Transcutan ingerlés · 60-80/perc"
+],
+"n": "Rendezd a K⁺-t és az acidosist. Vagy adrenalin 2-10 mcg/perc iv.: 4 mg 250 ml-ben (16 mcg/ml), 7,5-37,5 ml/óra."
+},
+{
+"h": "Pauzák túlérzékelés miatt",
+"d": [
+"Mágnes a pacemakerre"
+],
+"n": "Fix frekvenciájú ingerlést kényszerít ki."
+},
+{
+"h": "ICD-sokk VT/VF nélkül",
+"d": [
+"Mágnes az ICD-re",
+"Midazolám · 1-2 mg iv."
+],
+"n": "PF, SVT vagy elektródatörés. Előbb defibrillátor-elektródák."
+},
+{
+"h": "ICD-sokk valódi VT/VF-re",
+"d": [
+"Amiodaron · 150 mg iv. 10 perc alatt",
+"Propranolol · 40 mg po. 6 óránként",
+"Magnézium-szulfát · 2 g iv. 15 perc alatt"
+],
+"n": "Amiodaron 100 ml 5%-os glükózban, majd 1 mg/perc 6 órán át. Sokkban béta-blokkoló tilos. Szedálj; rendezd a K⁺-t."
+},
+{
+"h": "Pacemaker-tachycardia",
+"d": [
+"Mágnes"
+],
+"n": "Megszünteti a végtelen hurkot."
+}
+],
+"warn": [
+"A külső defibrillálás visszatartása",
+"Mágnes valódi VT-ben külső defibrillátor nélkül",
+"Duzzadt zseb megszúrása",
+"Amiodaron, ha a vihar torsades: magnézium és ingerlés kell"
+],
+"call": [
+"≥ 2 sokk, syncope vagy ingerlési zavar → azonnal kardiológia",
+"Zsebfertőzés vagy láz → hemokultúra, eszközös munkacsoport"
+],
+"out": [
+"Eszköz kiolvasva",
+"Mágnes levéve, terápiák visszakapcsolva",
+"Elektrolitok rendezve",
+"Egy sokk és jól van: ellenőrzés 24-48 órán belül"
+],
+"kw": [
+"ICD-sokk",
+"eszközhiba",
+"elektromos vihar",
+"mágnes",
+"befogási hiba"
+],
+"ref": "ESC 2021 Pacing, ESC 2022 Ventricular Arrhythmias, AHA 2025",
+"ecg": [
+[
+"Ingerlési zavar",
+"brady"
+],
+[
+"VT",
+"vt"
+]
+]
+}
+]

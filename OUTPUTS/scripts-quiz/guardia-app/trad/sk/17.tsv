@@ -1,0 +1,668 @@
+8152	Draslík ≥ 6 mEq/l alebo zmeny na EKG
+8153	≥ 6 mEq/l
+8154	draslík v sére
+8155	Hrotnaté vlny T
+8156	prvý príznak na EKG
+8157	Široký QRS
+8158	už urgentné
+8159	12-zvodové EKG hneď, pred laboratóriom
+8160	Elektrolyty a ABR
+8161	Urea, kreatinín, glykémia
+8162	Digoxín?
+8163	Kalcium neznižuje draslík: chráni srdce na 30-60 min.
+8164	Zmeny na EKG: chrániť srdce
+8165	Kalciumglukonát 10 % · 10-30 ml i.v.
+8166	10 ml počas 5-10 min, opakovať, ak zmeny na EKG trvajú, alebo 30 ml počas 10 min (UKKA). Na digoxíne: počas 20-30 min.
+8167	Presunúť K⁺ do buniek
+8168	Humánny inzulín · 10 IU i.v.
+8169	Glukóza · 25 g i.v. (50 ml 50 % alebo 250 ml 10 %)
+8170	Salbutamol nebulizáciou · 10-20 mg
+8171	Inzulín s glukózou počas 15-30 min. Salbutamol 10 mg pri koronárnej chorobe.
+8172	Východisková glykémia < 126 mg/dl (7 mmol/l)?
+8173	Glukóza 10 % · 50 ml/h i.v. počas 5 h
+8174	Po inzulíne s glukózou.
+8175	Metabolická acidóza s pH < 7,2?
+8176	50 ml 8,4 % počas 5-10 min. Nie rutinne.
+8177	Odstrániť K⁺
+8178	Furosemid · 40-80 mg i.v. pomaly
+8179	Cyklokremičitan sodno-zirkoničitý · 10 g p.o. každých 8 h
+8180	Furosemid len pri zachovanej diuréze. Viazač draslíka: do 72 h.
+8181	Kalcium a hydrogénuhličitan do tej istej linky: precipitujú
+8182	Inzulín bez hodinovej kontroly glykémie: neskorá hypoglykémia, horšia pri zlyhaní obličiek
+8183	Veriť normálnemu EKG
+8184	EKG sa neupraví, anúria, K⁺ ≥ 6,5 napriek liečbe alebo dialyzovaný pacient → JIS a nefrológ
+8185	K⁺ o 1, 2, 4 a 6 h
+8186	Glykémia každú hodinu počas 6 h
+8187	Vysadený ACE inhibítor, spironolaktón, prípravky s K⁺
+8188	vysoký draslík
+8189	hrotnaté T
+8190	zlyhanie obličiek
+8191	Hrotnaté T
+8192	Hypokaliémia
+8193	K⁺ < 3,5 mEq/l; ťažká pri < 2,5 alebo zmenách na EKG
+8194	< 2,5 mEq/l
+8195	Vlny U, dlhý QT
+8196	príznaky na EKG
+8197	Nízke Mg²⁺
+8198	obvyklý sprievodca
+8199	Elektrolyty s horčíkom
+8200	Kreatinín a ABR
+8201	Diuretiká, vracanie, hnačka, inzulín, beta-agonisty?
+8202	Ak draslík nechce stúpnuť, horčík je nízky: doplniť oba.
+8203	Ľahká, bez zmien na EKG (3,0-3,4)
+8204	Chlorid draselný · 20-40 mEq p.o., 2-3-krát denne
+8205	S jedlom.
+8206	< 3,0, zmeny na EKG alebo nemôže prehĺtať
+8207	Chlorid draselný · 40 mEq v 1 l NaCl 0,9 % i.v.
+8208	Rýchlosť 250 ml/h = 10 mEq/h. Bezpečné periférnou kanylou.
+8209	< 2,5 s arytmiou alebo paralýzou
+8210	Chlorid draselný · do 20 mEq/h i.v.
+8211	Infúznou pumpou, prednostne centrálnym katétrom, kontinuálne EKG.
+8212	Nízky horčík, dlhý QT alebo refraktérna
+8213	V 100 ml NaCl 0,9 % počas 30-60 min. Torsades: počas 10 min.
+8214	Zastavenie obehu alebo bezprostredne hrozí
+8215	Chlorid draselný · 20 mEq i.v. počas 10 min
+8216	Potom 10 mEq i.v. počas 5-10 min
+8217	Zriedený, centrálnym katétrom, prítomný resuscitačný tím.
+8218	I.v. bolus neriedeného draslíka: zabíja
+8219	Riediť v glukóze: uvoľnený inzulín ešte zníži K⁺
+8220	Plné dávky pri zlyhaní obličiek: polovica a skorá kontrola
+8221	K⁺ < 2,5, arytmia, slabosť dýchania alebo potreba > 10 mEq/h → monitorované lôžko alebo JIS
+8222	K⁺ každé 2-4 h počas i.v. dopĺňania
+8223	Mg²⁺ upravené
+8224	Príčina určená a liek vysadený
+8225	nízky draslík
+8226	kŕče vo svaloch
+8227	vlna U
+8228	diuretiká
+8229	paralýza
+8230	Riziko torsades
+8231	Ťažká symptomatická hyponatriémia
+8232	Nízky sodík s kŕčmi, kómou, vracaním alebo dychovou tiesňou
+8233	Kŕče alebo kóma
+8234	liečiť pred príčinou
+8235	+5 mEq/l
+8236	vzostup, ktorý zvráti edém
+8237	≤ 10 mEq/l
+8238	maximum za prvých 24 h
+8239	Sodík, draslík, glykémia
+8240	Osmolalita séra, osmolalita moču a sodík v moči
+8241	Kreatinín, ABR
+8242	CT hlavy pri ložiskových príznakoch, úraze alebo bez zlepšenia
+8243	O hypertonickom NaCl rozhodujú príznaky, nie číslo.
+8244	Zaistiť dýchacie cesty, kyslík, monitor
+8245	Hypertonický NaCl hneď
+8246	NaCl 3 % · 150 ml i.v. počas 20 min
+8247	Periférna kanyla stačí. Ak nie je 3 % vak: z 500 ml NaCl 0,9 % odobrať 55 ml a pridať 55 ml NaCl 20 %.
+8248	Na⁺ o 20 min; príznaky trvajú?
+8249	NaCl 3 % · opakovať 150 ml počas 20 min
+8250	Kým príznaky neustúpia alebo Na⁺ nestúpne o 5 mEq/l; zvyčajne najviac 3 bolusy.
+8251	Zlepšenie: ukončiť hypertonický
+8252	NaCl 0,9 % · minimálny objem na udržanie vstupu
+8253	Potom začať liečbu podľa príčiny.
+8254	Stúpa príliš rýchlo (> 10 za 24 h)
+8255	Glukóza 5 % · 10 ml/kg i.v. počas 1 h
+8256	Dezmopresín · 2 mcg i.v.
+8257	Po porade so špecialistom. Dezmopresín najviac každých 8 h.
+8258	Úprava na normu: osmotická demyelinizácia, ireverzibilná
+8259	Alkoholizmus, malnutrícia, ochorenie pečene, nízke K⁺ alebo Na⁺ ≤ 105: limit 8 mEq/l za 24 h
+8260	NaCl 0,9 % pri SIADH: sodík môže ďalej klesnúť
+8261	Sodík zvyšuje aj dopĺňanie draslíka
+8262	Všetky prípady → JIS
+8263	Kóma trvá po +5 mEq/l → CT hlavy, iná príčina
+8264	Na⁺ o 1, 6, 12 a 24 h
+8265	Diuréza každú hodinu: > 100 ml/h varuje pred nadmernou úpravou
+8266	Limit na 24 h zapísaný v dokumentácii
+8267	nízky sodík
+8268	extáza
+8269	SIADH
+8270	Hyponatriémia bez závažných príznakov
+8271	Na⁺ < 135 mEq/l bez kŕčov, kómy alebo vracania
+8272	< 135 mEq/l
+8273	definícia
+8274	Stav objemu
+8275	určuje liečbu
+8276	Glykémia: pripočítať 2,4 mEq/l na každých 100 mg/dl (5,5 mmol/l) nad normu
+8277	Osmolalita séra
+8278	Osmolalita moču a sodík v moči
+8279	Draslík, kreatinín, TSH, ranný kortizol
+8280	Tiazid, SSRI, karbamazepín?
+8281	Na⁺ v moči ≤ 30 mEq/l svedčí pre nízky efektívny objem; > 30 pri euvolémii a bez diuretika pre SIADH.
+8282	Vysadiť vyvolávajúci liek a hypotonické roztoky
+8283	Dehydratovaný pacient
+8284	NaCl 0,9 % · 0,5-1 ml/kg/h i.v.
+8285	Hypotenzia: prednosť majú bolusy 500 ml.
+8286	Euvolemický (SIADH)
+8287	Obmedzenie tekutín · < 1 l/deň
+8288	Urea · 0,25-0,5 g/kg/deň p.o.
+8289	Urea je druhá línia, ak je dostupná.
+8290	Edémy: srdcové zlyhávanie, cirhóza
+8291	Pri preťažení furosemid.
+8292	Podozrenie na adrenálnu insuficienciu
+8293	Hydrokortizón · 100 mg i.v.
+8294	Najprv odobrať kortizol, ak to nezdrží.
+8295	Nová zmätenosť alebo výrazná nauzea
+8296	NaCl 3 % · 150 ml i.v. počas 20 min, jednorazovo
+8297	Potom znova Na⁺.
+8298	NaCl u dehydratovaného: po obnovení objemu vodná diuréza sodík nadmerne upraví
+8299	Limit je 8 mEq/l za 24 h pri alkoholizme, malnutrícii, ochorení pečene alebo nízkom K⁺
+8300	Pri prepustení znova nasadiť tiazid
+8301	Označiť za SIADH bez vyšetrenia kortizolu a štítnej žľazy
+8302	Na⁺ < 125, nové príznaky alebo nejasná príčina → prijať
+8303	Kŕče, kóma, vracanie → protokol ťažkej formy a JIS
+8304	Pri liečbe Na⁺ každých 6 h v 1. deň
+8305	Pri prepustení určený dátum kontroly Na⁺
+8306	tiazid
+8307	pády u starších
+8308	Hypernatriémia
+8309	Na⁺ > 145 mEq/l; ťažká pri > 160 alebo poruche vedomia
+8310	> 145 mEq/l
+8311	Deficit vody
+8312	takmer vždy príčina
+8313	pokles za 24 h pri chronickej
+8314	Sodík, draslík, glykémia, vápnik
+8315	Kreatinín a urea
+8316	Osmolalita moču a diuréza
+8317	Začiatok: pod alebo nad 48 h?
+8318	Deficit vody v litroch = 0,6 × kg × (Na⁺/140 − 1). U žien a starších mužov 0,5.
+8319	Najprv šok
+8320	NaCl 0,9 % alebo balansovaný kryštaloid · 500 ml i.v. počas 15 min
+8321	Opakovať do obnovenia perfúzie.
+8322	Vypočítať deficit vody
+8323	Muž 70 kg, Na⁺ 160: 0,6 × 70 × 0,14 = 6 l.
+8324	Doplniť vodu, prednostne enterálne
+8325	Voda p.o. alebo sondou · 200-300 ml každé 4 h
+8326	Glukóza 5 % · 100-150 ml/h i.v.
+8327	Cieľ znižovať Na⁺ o 0,4 mEq/l/h. Pripočítať prebiehajúce straty a upraviť podľa každého Na⁺.
+8328	Akútna (< 48 h, nálož soli)
+8329	Glukóza 5 % i.v. · rýchlejšie
+8330	Do 1-2 mEq/l/h, na JIS.
+8331	Polyúria so zriedeným močom: diabetes insipidus
+8332	Dezmopresín · 1-2 mcg i.v. alebo s.c. každých 12 h
+8333	Straty močom nahradiť vodou. Na⁺ kontrolovať často.
+8334	Rýchla úprava chronickej hypernatriémie: edém mozgu a kŕče
+8335	Rýchla glukóza 5 %: hyperglykémia a väčšie straty vody
+8336	NaCl 0,9 % ako jediný roztok po zvládnutí šoku
+8337	Na⁺ > 160, kóma, kŕče alebo diabetes insipidus → JIS
+8338	Na⁺ každých 4-6 h
+8339	Glykémia každých 4-6 h
+8340	Bilancia tekutín
+8341	Pri prepustení zaručený prístup k vode
+8342	vysoký sodík
+8343	smäd
+8344	diabetes insipidus
+8345	domov dôchodcov
+8346	Hypokalciémia
+8347	Nízky ionizovaný vápnik s tetániou, kŕčmi alebo dlhým QT
+8348	< 7,6 mg/dl
+8349	ťažká (1,9 mmol/l)
+8350	Dlhý QT
+8351	príznak na EKG
+8352	Tetánia, stridor
+8353	liečiť hneď
+8354	Ionizovaný vápnik alebo celkový vápnik s albumínom
+8355	Horčík, fosfát, draslík
+8356	Kreatinín, PTH, vitamín D
+8357	Nedávna operácia štítnej žľazy alebo prištítnych teliesok?
+8358	Korigovaný Ca (mg/dl) = celkový + 0,8 × (4 − albumín v g/dl). Ionizovaný vápnik je lepší.
+8359	Príznaky, dlhý QT alebo ťažká
+8360	Kalciumglukonát 10 % · 10-20 ml i.v.
+8361	V 50-100 ml glukózy 5 % počas 10 min s monitorovaním EKG. Opakovať do ústupu príznakov.
+8362	Potom kontinuálna infúzia
+8363	Kalciumglukonát 10 % · 100 ml v 1 l NaCl 0,9 % alebo glukózy 5 %
+8364	Rýchlosť 50-100 ml/h, titrovať podľa vápnika.
+8365	Nízky horčík
+8366	V 100 ml NaCl 0,9 % počas 15-30 min. Pri zlyhaní obličiek pomalšie a menej.
+8367	Ľahká, bez príznakov
+8368	Uhličitan vápenatý · 1-2 g elementárneho vápnika/deň p.o., rozdelene
+8369	Kalcitriol · 0,25-0,5 mcg p.o. každých 12 h
+8370	Kalcitriol pri hypoparatyreóze alebo zlyhaní obličiek.
+8371	Miešať kalcium s hydrogénuhličitanom alebo fosfátom: precipituje
+8372	Rýchly bolus: bradykardia a zastavenie obehu, najmä s digoxínom
+8373	Ignorovať horčík: vápnik nestúpne
+8374	Chlorid vápenatý do malej žily: nekróza; na ml má 3-krát viac vápnika
+8375	Kŕče, laryngospazmus, arytmia alebo potreba infúzie → monitorované lôžko alebo JIS
+8376	Po operácii krku → chirurg a endokrinológ
+8377	Dialyzovaný pacient → nefrológ pred veľkou infúziou
+8378	Ca²⁺ o 1 h, potom každých 4-6 h
+8379	QT upravený
+8380	P.o. vápnik nasadený pred ukončením infúzie
+8381	nízky vápnik
+8382	tetánia
+8383	Trousseau
+8384	tyreoidektómia
+8385	Hyperkalciémia
+8386	Vápnik ≥ 14 mg/dl alebo príznaky pri akejkoľvek hladine
+8387	≥ 14 mg/dl
+8388	ťažká (3,5 mmol/l)
+8389	Krátky QT
+8390	Nádor alebo PTH
+8391	9 z 10 prípadov
+8392	Vápnik s albumínom alebo ionizovaný vápnik
+8393	Kreatinín, draslík, horčík, fosfát
+8394	PTH pred liečbou
+8395	Vitamín D, lítium, tiazidy?
+8396	Každý príde dehydratovaný: prvým liekom sú tekutiny. Bisfosfonát účinkuje za 2-4 dni, preto ho začať včas.
+8397	NaCl 0,9 % · 1 l i.v. počas 1-2 h
+8398	Potom 200 ml/h
+8399	4-6 l za prvých 24 h; menej pri zlyhávaní srdca alebo obličiek.
+8400	Ťažká alebo symptomatická: rýchle premostenie
+8401	Kalcitonín · 4 IU/kg s.c. alebo i.m. každých 12 h
+8402	Účinkuje za 4-6 h, po 48 h prestane.
+8403	Po rehydratácii
+8404	Kyselina zoledrónová · 4 mg i.v.
+8405	V 100 ml NaCl 0,9 % počas aspoň 15 min. Alternatíva: pamidronát 60-90 mg v 500 ml počas 4 h.
+8406	CLkr < 35 ml/min alebo refraktérna pri nádore
+8407	Denosumab · 120 mg s.c.
+8408	Rozhodne špecialista. Riziko dlhej hypokalciémie: skontrolovať vitamín D.
+8409	Lymfóm, sarkoidóza, nadbytok vitamínu D
+8410	Prednizón · 40 mg p.o. denne
+8411	Najprv konzultovať, ak lymfóm ešte nemá biopsiu.
+8412	Furosemid rutinne: zhoršuje dehydratáciu; len pri preťažení
+8413	Kyselina zoledrónová pred tekutinami: zlyhanie obličiek
+8414	Digoxín: hyperkalciémia zvyšuje toxicitu
+8415	Ca ≥ 14 mg/dl, kóma, arytmia → JIS
+8416	Ca > 18 mg/dl, anúria alebo srdcové zlyhávanie → nefrológ kvôli dialýze
+8417	Ca²⁺ a kreatinín každých 6-12 h
+8418	Diuréza > 100 ml/h
+8419	Doplnené K⁺ a Mg²⁺
+8420	Vyžiadané vyšetrenia na nádor a PTH
+8421	vysoký vápnik
+8422	zápcha
+8423	polyúria
+8424	nádor
+8425	myelóm
+8426	Hypomagneziémia
+8427	Mg²⁺ < 1,7 mg/dl; ťažká pri < 1,2 alebo príznakoch
+8428	< 1,2 mg/dl
+8429	ťažká (0,5 mmol/l)
+8430	najobávanejšie riziko
+8431	Nízke K⁺ a Ca²⁺
+8432	podozrenie na horčík
+8433	Horčík, draslík, vápnik, fosfát
+8434	Kreatinín pred opakovaním dávok
+8435	Alkohol, IPP, diuretiká, hnačka, cisplatina?
+8436	Horčík v sére môže byť normálny pri prázdnych zásobách: liečiť, ak je K⁺ alebo Ca²⁺ refraktérne.
+8437	Síran horečnatý · 2 g i.v. počas 10 min
+8438	4 ml 50 % v 100 ml NaCl 0,9 %. Bez pulzu: defibrilovať a podať 2 g ako bolus.
+8439	Kŕče alebo závažné príznaky
+8440	Zriedený v 100 ml.
+8441	Potom doplniť zásoby
+8442	Síran horečnatý · 4-6 g i.v. počas 24 h
+8443	V 500-1000 ml NaCl 0,9 % alebo glukózy 5 %. Pri CLkr < 30 polovica.
+8444	Oxid horečnatý · 400 mg p.o., 1-2-krát denne
+8445	Dávku obmedzuje hnačka.
+8446	Upraviť K⁺ a Ca²⁺
+8447	Súbežne; bez horčíka nestúpnu.
+8448	Rýchly bolus u pacienta s pulzom: hypotenzia a bradykardia
+8449	Plné dávky pri zlyhaní obličiek: zastavenie dýchania
+8450	Zameniť gramy, ml a mEq: 1 g = 8 mEq = 2 ml 50 %
+8451	Bez pripraveného antidota: kalciumglukonát 10 % 10-20 ml i.v. počas 5-10 min
+8452	Arytmia, kŕče alebo Mg²⁺ < 1,2 mg/dl → monitorované lôžko
+8453	CLkr < 30 → nefrológ
+8454	Patelárne reflexy prítomné
+8455	Dychová frekvencia > 12
+8456	Mg²⁺ 6-12 h po dávke
+8457	Prehodnotený IPP alebo diuretikum
+8458	nízky horčík
+8459	torsades
+8460	alkohol
+8461	IPP
+8462	Hypofosfatémia
+8463	Fosfát < 2,5 mg/dl; ťažká pri < 1 mg/dl
+8464	< 1 mg/dl
+8465	ťažká (0,32 mmol/l)
+8466	Slabé dýchanie
+8467	nedarí sa odpojiť, únava
+8468	Refeeding, DKA
+8469	klasické situácie
+8470	Fosfát, vápnik, horčík
+8471	Draslík: rozhodne, ktorá soľ
+8472	Kreatinín a CK
+8473	Alkohol, malnutrícia, refeeding, inzulín?
+8474	Refeeding: fosfát klesá v prvých 72 h výživy. Tiamín podať pred kalóriami.
+8475	Riziko refeedingu
+8476	Tiamín · 200-300 mg i.v. denne
+8477	Prvá dávka pred glukózou alebo výživou. Výživu začať ≤ 10 kcal/kg/deň.
+8478	Ľahká alebo stredná, môže prehĺtať
+8479	Fosfát p.o. · 500 mg elementárneho fosforu, 2-3-krát denne
+8480	500 mg = 16 mmol. Môže spôsobiť hnačku.
+8481	< 1 mg/dl alebo príznaky
+8482	Fosforečnan draselný alebo sodný · 0,25-0,5 mmol/kg i.v. (maximum 45 mmol)
+8483	Počas 8-12 h, ≤ 7 mmol/h. V NaCl 0,9 % alebo glukóze 5 %, ≤ 30 mmol na 500 ml. Najprv upraviť nízke Ca²⁺. Sodná soľ pri K⁺ ≥ 4.
+8484	Skontrolovať a opakovať
+8485	Fosfát 2-4 h po skončení. Na p.o. prejsť pri > 2 mg/dl (0,65 mmol/l).
+8486	I.v. bolus: smrteľná hypokalciémia a arytmia
+8487	Tá istá linka ako kalcium: precipituje
+8488	Ordinovať v ml: ordinovať v mmol; fosforečnan draselný 3 mmol/ml obsahuje 4,4 mEq K⁺/ml
+8489	Zlyhanie obličiek: polovičná dávka alebo nepodať i.v.
+8490	Slabosť dýchania, arytmia, rabdomyolýza alebo hemolýza → JIS
+8491	CLkr < 30 → nefrológ pred i.v. podaním
+8492	Fosfát, Ca²⁺, K⁺, Mg²⁺ každých 6-12 h
+8493	Monitorovanie EKG pri draselnej soli
+8494	Nutričný plán
+8495	nízky fosfát
+8496	refeeding
+8497	anorexia
+8498	Metabolická acidóza: hľadanie príčiny
+8499	pH < 7,35 s HCO₃⁻ < 22 mEq/l
+8500	> 12 mEq/l
+8501	vysoká aniónová medzera
+8502	Laktát, ketóny
+8503	prvé dve odpovede
+8504	pH < 7,1
+8505	ohrozenie života
+8506	ABR s laktátom
+8507	Elektrolyty: medzera = Na⁺ − (Cl⁻ + HCO₃⁻)
+8508	Glykémia a ketóny
+8509	Kreatinín, albumín, osmolalita
+8510	Salicylát a toxické alkoholy, ak je nevysvetlená
+8511	K medzere pripočítať 2,5 na každý 1 g/dl albumínu pod 4.
+8512	Kompenzuje dýchanie?
+8513	Očakávaný pCO₂ = 1,5 × HCO₃⁻ + 8 (± 2). Ak je vyšší, pacient sa unavuje.
+8514	Vysoká medzera: liečiť príčinu
+8515	Laktát: šok, ischémia, metformín. Ketóny: diabetes, alkohol, SGLT2. Aj urémia, salicylát, metanol, etylénglykol.
+8516	Šok s vysokým laktátom
+8517	Balansovaný kryštaloid · 30 ml/kg i.v. za 3 h
+8518	Plus sanácia zdroja a vazopresory.
+8519	Alkoholová ketoacidóza
+8520	Glukóza 5 % v NaCl 0,9 % · 150-250 ml/h i.v.
+8521	Podozrenie na toxický alkohol
+8522	Fomepizol · 15 mg/kg i.v. počas 30 min
+8523	V 100 ml NaCl 0,9 %. Alternatíva: etanol podľa lokálneho protokolu.
+8524	pH ≤ 7,2 s ťažkým AKI alebo straty s normálnou medzerou
+8525	Hydrogénuhličitan sodný · 1-2 mEq/kg i.v. počas 1-2 h
+8526	Najprv upraviť K⁺; overiť dostatočnú ventiláciu.
+8527	Normálna medzera nie je benígna: skontrolovať K⁺
+8528	Intubovať bez zachovania vysokej minútovej ventilácie: zastavenie obehu
+8529	Liečiť pH, a nie príčinu
+8530	pH < 7,1, stúpajúci laktát alebo toxický alkohol → JIS a nefrológ
+8531	Podozrenie na metformínovú laktátovú acidózu s laktátom > 15 → dialýza
+8532	ABR a laktát každé 2 h
+8533	K⁺ každé 2-4 h
+8534	Príčina zapísaná
+8535	Vysadený metformín alebo SGLT2
+8536	Kussmaul
+8537	metformín
+8538	Metabolická alkalóza
+8539	pH > 7,45 s HCO₃⁻ > 28 mEq/l
+8540	< 20 mEq/l
+8541	Cl⁻ v moči: reaguje na NaCl
+8542	Nízke K⁺
+8543	udržiava ju
+8544	pH > 7,55
+8545	ABR
+8546	Draslík, horčík, chloridy, kreatinín
+8547	Chloridy v moči
+8548	Vracanie, odvod žalúdočného obsahu, diuretiká, alkálie?
+8549	Alkalóza sa neupraví, kým sa nedoplnia chloridy, draslík a objem.
+8550	Zastaviť straty
+8551	Ondansetrón · 4 mg i.v. pomaly
+8552	Pantoprazol · 40 mg i.v.
+8553	Pri vracaní alebo odvode žalúdočného obsahu. Vysadiť diuretiká a alkálie.
+8554	Dehydratovaný, nízke chloridy v moči
+8555	NaCl 0,9 % · 1 l i.v. počas 2 h
+8556	Potom 150-250 ml/h
+8557	Objem prehodnotiť každú hodinu.
+8558	Nízky draslík
+8559	Rýchlosť 250 ml/h = 10 mEq/h. Vždy chloridová soľ.
+8560	Edémy, NaCl nemožno podať
+8561	Acetazolamid · 500 mg i.v. alebo p.o., jednorazovo
+8562	Až po úprave K⁺.
+8563	Hypertenzia s chloridmi v moči > 20
+8564	Spironolaktón · 25-50 mg p.o. denne
+8565	Podozrenie na nadbytok mineralokortikoidov; najprv odobrať renín a aldosterón.
+8566	Acetazolamid pri nízkom K⁺: ťažká hypokaliémia
+8567	Upravovať K⁺ bez horčíka
+8568	Citrát alebo hydrogénuhličitan draselný: zhoršuje alkalózu
+8569	Hyperventilovať ventilovaného pacienta s CHOCHP: posthyperkapnická alkalóza
+8570	pH > 7,55, arytmia, kŕče alebo zlyhanie obličiek → JIS a nefrológ
+8571	Prudké vracanie bez žlče → chirurg, obštrukcia vývodu žalúdka
+8572	ABR a K⁺ každých 4-6 h
+8573	Prehodnotená dávka diuretika
+8574	alkalóza
+8575	nízke chloridy
+8576	Vysoká glykémia, ketóny a acidóza
+8577	≥ 3 mmol/l
+8578	ketóny v krvi
+8579	pH < 7,3
+8580	alebo HCO₃⁻ < 18 mEq/l
+8581	Najprv K⁺
+8582	pred inzulínom
+8583	Glykémia, ketóny v krvi, venózna ABR
+8584	Draslík: bez neho inzulín nezačínať
+8585	Kreatinín, sodík, krvný obraz, EKG
+8586	Spúšťač: infekcia, infarkt, vynechaný inzulín
+8587	Inzulín sa ukončí po vymiznutí ketónov, nie pri normálnej glykémii.
+8588	NaCl 0,9 % alebo balansovaný kryštaloid · 500-1000 ml/h i.v. prvé 2-4 h
+8589	Potom podľa stavu objemu a Na⁺. Zlyhávanie srdca alebo obličiek: bolusy 250 ml.
+8590	Draslík pred inzulínom
+8591	K⁺ < 3,5: chlorid draselný · 10-20 mEq/h i.v., bez inzulínu
+8592	K⁺ 3,5-5,0: pridať 10-20 mEq do každého litra
+8593	K⁺ > 5,0: nepridávať, kontrola o 2 h
+8594	Viac než 10 mEq/h vyžaduje monitorovanie EKG. Overiť diurézu.
+8595	Inzulín
+8596	Humánny inzulín · 0,1 IU/kg/h i.v.
+8597	50 IU v 50 ml NaCl 0,9 % (1 IU/ml).
+8598	Glykémia < 250 mg/dl (13,9 mmol/l)
+8599	Pridať glukózu 5-10 % · 125 ml/h i.v.
+8600	Znížiť inzulín na 0,05 IU/kg/h
+8601	Držať glykémiu okolo 200 mg/dl, kým ketóza neustúpi.
+8602	Len pri pH < 7,0
+8603	Hydrogénuhličitan sodný · 100 mEq v 400 ml sterilnej vody i.v.
+8604	Počas 2 h, s kontrolou K⁺.
+8605	Vyriešené: ketóny < 0,6, pH ≥ 7,3 alebo HCO₃⁻ ≥ 18
+8606	Bazálny inzulín s.c.
+8607	Infúziu ukončiť o 1-2 h.
+8608	Inzulín pri K⁺ < 3,5: smrteľná arytmia
+8609	Ukončiť infúziu bez účinkujúceho bazálneho inzulínu
+8610	Bolesť hlavy alebo ospalosť počas liečby: edém mozgu
+8611	pH < 7,0, K⁺ < 3,5, kóma, gravidita alebo šok → JIS
+8612	Glykémia každú hodinu
+8613	K⁺ a venózna ABR o 2 h, potom každé 4 h
+8614	Diuréza každú hodinu
+8615	DKA
+8616	diabetes 1. typu
+8617	Hyperosmolárny hyperglykemický stav
+8618	Veľmi vysoká glykémia, ťažká dehydratácia, malá alebo žiadna ketóza
+8619	≥ 600 mg/dl
+8620	glykémia (33,3 mmol/l)
+8621	> 300 mOsm/kg
+8622	efektívna osmolalita
+8623	pH ≥ 7,3
+8624	a HCO₃⁻ ≥ 15 mEq/l
+8625	Glykémia, ketóny, venózna ABR
+8626	Sodík, draslík, kreatinín
+8627	Efektívna osmolalita = 2 × Na⁺ + glykémia/18
+8628	Infekcia, NCMP, lieky?
+8629	Týmto pacientom chýba 8-10 l vody. Glykémiu znižujú tekutiny; inzulín je druhý a v polovičnej dávke.
+8630	Potom podľa stavu objemu a Na⁺. Starší, ochorenie srdca alebo obličiek: bolusy 250 ml.
+8631	Pri > 10 mEq/h monitorovať EKG.
+8632	Humánny inzulín · 0,05 IU/kg/h i.v.
+8633	Pri výraznej ketóze alebo acidóze 0,1 IU/kg/h.
+8634	Držať glykémiu 200-250 mg/dl, kým nie je bdelý a osmolalita < 300.
+8635	Predísť trombóze
+8636	Ak nekrváca. CLkr < 30: 20-30 mg.
+8637	Pokles osmolality > 8 mOsm/kg/h alebo Na⁺ > 10 mEq/l za 24 h: edém mozgu
+8638	Plná dávka inzulínu pred tekutinami: obehový kolaps
+8639	Prehliadnuť v pozadí infarkt, sepsu alebo NCMP
+8640	Všetky prípady → JIS alebo intermediárne lôžko
+8641	Glykémia každú hodinu, pokles 90-120 mg/dl/h
+8642	Na⁺, K⁺, osmolalita každé 2-4 h
+8643	Tlakové miesta a nohy
+8644	HHS
+8645	hyperosmolárny
+8646	diabetes 2. typu
+8647	Euglykemická ketoacidóza (SGLT2)
+8648	Na inhibítore SGLT2, je mu zle, glykémia môže vyzerať normálne
+8649	< 200 mg/dl
+8650	glykémia (11,1 mmol/l)
+8651	Akýkoľvek gliflozín
+8652	kľúčová stopa
+8653	Ketóny v krvi aj pri normálnej glykémii
+8654	Venózna ABR a aniónová medzera
+8655	Draslík, kreatinín, glykémia
+8656	Operácia, hladovanie, vracanie, nízkosacharidová diéta, znížený inzulín?
+8657	Nauzea plus gliflozín = ketóny v krvi. Ketóny v moči môžu byť falošne nízke.
+8658	Vysadiť inhibítor SGLT2
+8659	Balansovaný kryštaloid alebo NaCl 0,9 % · 500-1000 ml/h i.v. prvé 2-4 h
+8660	Potom podľa stavu objemu. Zlyhávanie srdca alebo obličiek: bolusy 250 ml.
+8661	Glukóza od začiatku
+8662	Glukóza 10 % · 125 ml/h i.v.
+8663	Začať spolu s inzulínom.
+8664	50 IU v 50 ml NaCl 0,9 %. Ak glykémia klesá: najprv viac glukózy, potom 0,05 IU/kg/h.
+8665	Vyriešené: ketóny < 0,6, pH ≥ 7,3
+8666	Prepustiť ako gastroenteritídu, lebo glykémia je 160
+8667	Odoprieť inzulín, lebo glykémia je normálna: ketóza pokračuje
+8668	Ukončiť skoro: liek účinkuje dni a ketóza sa vráti
+8669	Pri prepustení znova nasadiť gliflozín
+8670	pH < 7,0, K⁺ < 3,5, gravidita alebo po operácii → JIS
+8671	Ketóny, K⁺, venózna ABR každé 2-4 h
+8672	Gliflozín zapísaný ako kontraindikovaný
+8673	Poučený vysadiť tieto lieky pri chorobe; 3-4 dni pred operáciou
+8674	empagliflozín
+8675	dapagliflozín
+8676	euglykemická DKA
+8677	Ťažká hypoglykémia
+8678	Glykémia < 54 mg/dl alebo potrebuje pomoc druhej osoby
+8679	< 54 mg/dl
+8680	glykémia (3,0 mmol/l)
+8681	kontrola po každej dávke
+8682	pozorovať pri sulfonylurei
+8683	Kapilárna glykémia hneď, pred CT
+8684	Ktorý liek, dávka a čas
+8685	Kreatinín a funkcia pečene
+8686	Nediabetik: inzulín, C-peptid, kortizol pred glukózou, ak to nezdrží
+8687	Každá kóma, kŕče alebo ložiskový deficit: najprv glykémia.
+8688	Pri vedomí a prehĺta
+8689	Rýchly cukor · 15-20 g p.o.
+8690	150-200 ml džúsu alebo 4 tablety glukózy. Opakovať každých 15 min do > 70 mg/dl (3,9 mmol/l).
+8691	Ospalý, s i.v. prístupom
+8692	Glukóza 10 % · 150-200 ml i.v. počas 10-15 min
+8693	alebo glukóza 50 % · 50 ml i.v. do veľkej žily
+8694	Opakovať, ak je o 10 min stále nízka.
+8695	Glukagón · 1 mg i.m. alebo s.c.
+8696	Účinkuje za 10-15 min; slabo pri alkohole, ochorení pečene, hladovaní a sulfonylurei.
+8697	Alkohol alebo malnutrícia
+8698	S glukózou; nikdy ju kvôli nemu neodkladať.
+8699	Udržať ju
+8700	Glukóza 10 % · 100 ml/h i.v.
+8701	Potom jedlo s pomalými sacharidmi
+8702	Sulfonylurea a recidíva
+8703	Oktreotid · 50 mcg s.c. každých 6 h
+8704	S glukózou. Zvyčajne 24 h.
+8705	Prepustiť pacienta na sulfonylurei po jednej normálnej hodnote
+8706	Extravazácia glukózy 50 %: nekróza tkaniva
+8707	Cukor p.o. u ospalého pacienta: aspirácia
+8708	Sulfonylurea, predávkovanie dlhodobým inzulínom, zlyhanie obličiek alebo recidíva → prijať
+8709	Nepreberie sa 30 min po normálnej glykémii → CT hlavy, JIS
+8710	Glykémia každých 15 min do stabilizácie, potom každú hodinu
+8711	Zjedol celé jedlo
+8712	Dávka znížená a príčina zistená
+8713	Dnes v noci nebude sám
+8714	nízky cukor
+8715	potenie
+8716	inzulín
+8717	glibenklamid
+8718	Vysoká glykémia bez krízy
+8719	Glykémia > 250 mg/dl, dobrý stav, bez ketózy
+8720	< 0,6 mmol/l
+8721	normálne ketóny v krvi
+8722	Bez vracania
+8723	a bdelý
+8724	Nie je to kríza
+8725	rýchly pokles netreba
+8726	Ketóny v krvi pri > 250 mg/dl (13,9 mmol/l) a zlom stave
+8727	Venózna ABR pri ketónoch ≥ 1,5 mmol/l
+8728	Kreatinín, sodík, draslík
+8729	HbA1c
+8730	Infekcia, kortikoidy, vynechané dávky, chudnutie?
+8731	Bezpečné číslo na prepustenie neexistuje: vylúčiť krízu, nájsť spúšťač, upraviť liečbu.
+8732	Vylúčiť ketoacidózu a hyperosmolárny stav
+8733	Dehydratovaný
+8734	Voda p.o. alebo NaCl 0,9 % · 1000 ml i.v. počas 1-2 h
+8735	Glykémiu znížia aj samotné tekutiny.
+8736	Korekcia, ak je stále > 300 mg/dl (16,7 mmol/l)
+8737	Rýchlo pôsobiaci inzulín · 0,05-0,1 IU/kg s.c.
+8738	Kontrola o 2 h. Neopakovať skôr než po 4 h.
+8739	Nový 2. typ, stabilný
+8740	Metformín · 500 mg p.o. k večeri
+8741	Týždenne zvyšovať do 1000 mg dvakrát denne. Na začatie treba eGFR ≥ 45.
+8742	HbA1c > 10 %, chudnutie alebo > 300 mg/dl
+8743	Bazálny inzulín · 0,1-0,2 IU/kg s.c. denne
+8744	Obvyklý začiatok 10 IU.
+8745	Známy diabetik, vynechané dávky
+8746	Obvyklú liečbu znova nasadiť ešte dnes.
+8747	I.v. inzulín kvôli peknému číslu: hypoglykémia doma
+8748	Vrstviť s.c. dávky
+8749	Chudý alebo mladý s úbytkom hmotnosti: môže byť 1. typ, neposielať domov len s metformínom
+8750	Metformín pri eGFR < 30 alebo akútnom ochorení: laktátová acidóza
+8751	Ketóny ≥ 1,5, vracanie, podozrenie na 1. typ alebo gravidita → prijať alebo endokrinológ v ten istý deň
+8752	Glykémia klesá
+8753	Glukomer a recept v ruke
+8754	Návrat pri vracaní, ospalosti alebo > 400 mg/dl (22,2 mmol/l)
+8755	Termín do 7 dní
+8756	vysoký cukor
+8757	novozistený diabetes
+8758	kortikoidy
+8759	Známa alebo suspektná hypertyreóza s horúčkou a orgánovým zlyhaním
+8760	≥ 45 bodov
+8761	Burch-Wartofsky: pravdepodobná
+8762	Horúčka, agitovanosť
+8763	rýchla FP, srdcové zlyhávanie
+8764	Jód posledný
+8765	≥ 1 h po tyreostatiku
+8766	TSH, voľný T4, T3: s liečbou nečakať
+8767	EKG, elektrolyty, glykémia, vápnik
+8768	Funkcia pečene, krvný obraz
+8769	Kultivácie, RTG hrudníka
+8770	Na poradí záleží: betablokátor, tyreostatikum, o hodinu neskôr jód.
+8771	Kontrola frekvencie srdca
+8772	Propranolol · 60-80 mg p.o. každé 4 h
+8773	Zlyhávanie alebo nestabilita: esmolol 250-500 mcg/kg i.v. počas 1 min, potom 50-100 mcg/kg/min, na JIS.
+8774	Zablokovať syntézu
+8775	Propyltiouracil · 500-1000 mg p.o., potom 250 mg každé 4 h
+8776	alebo tiamazol · 20 mg p.o. každých 6-8 h
+8777	Podľa potreby rozdrviť a podať nazogastrickou sondou.
+8778	Glukokortikoid
+8779	Hydrokortizón · 300 mg i.v., potom 100 mg každých 8 h
+8780	Najskôr 1 h po tyreostatiku
+8781	Nasýtený roztok jodidu draselného · 5 kvapiek p.o. každých 6 h
+8782	alebo Lugolov roztok · 4-8 kvapiek p.o. každých 6-8 h
+8783	Chladiť a podporovať
+8784	Paracetamol · 1 g p.o. alebo i.v. každých 6 h
+8785	Balansovaný kryštaloid · 500 ml i.v., prehodnotiť
+8786	Ľadové obklady a ventilátory. Liečiť spúšťač, často infekciu.
+8787	Jód pred tyreostatikom: krízu živí
+8788	Aspirín alebo NSA na horúčku: uvoľňujú voľný hormón
+8789	Betablokátor pri zlyhávaní s nízkym výdajom alebo astme: kolaps
+8790	Tyreostatikum pri zlyhaní pečene alebo agranulocytóze: najprv volať endokrinológa
+8791	Všetky prípady → JIS a endokrinológ
+8792	Bez odpovede do 24-48 h → plazmaferéza alebo operácia
+8793	Frekvencia srdca < 110
+8794	Glykémia a K⁺
+8795	Zapísané východiskové pečeňové testy a krvný obraz
+8796	hypertyreóza
+8797	tachykardia
+8798	Graves
+8799	Rýchla FP
+8800	Hypotyreóza s hypotermiou, bradykardiou a ospalosťou
+8801	< 35 °C
+8802	hypotermia
+8803	Ospalý, spomalený
+8804	opuchnutá tvár, nízke Na⁺
+8805	Najprv kortikoid
+8806	potom levotyroxín
+8807	TSH, voľný T4, kortizol: odobrať a liečiť
+8808	Glykémia, sodík, CK, kreatinín
+8809	ABR: hľadať vysoké CO₂
+8810	EKG, RTG hrudníka, kultivácie
+8811	Jazva po tyreoidektómii, amiodarón, lítium?
+8812	Bez horúčky neznamená bez infekcie: títo pacienti ju nedokážu vytvoriť.
+8813	Vysoké CO₂ alebo kóma: včas intubovať; edém dýchacích ciest to sťažuje.
+8814	Najprv glukokortikoid
+8815	Hydrokortizón · 100 mg i.v., potom 100 mg každých 8 h
+8816	Kým sa nevylúči adrenálna insuficiencia.
+8817	Hormón štítnej žľazy
+8818	Levotyroxín · 200-400 mcg i.v.
+8819	Dolná hranica u starších, drobných alebo kardiakov. Bez i.v. formy: nazogastrickou sondou, dávka s endokrinológom.

@@ -1,0 +1,5085 @@
+[
+{
+"id": "s01",
+"n": "Glasgowská stupnica kómy (GCS)",
+"cat": "neuro",
+"use": "Úroveň vedomia, akákoľvek príčina",
+"items": [
+{
+"t": "Otváranie očí",
+"o": [
+[
+"Spontánne",
+4
+],
+[
+"Na zvuk",
+3
+],
+[
+"Na tlak",
+2
+],
+[
+"Žiadne",
+1
+]
+]
+},
+{
+"t": "Slovná odpoveď",
+"o": [
+[
+"Orientovaný",
+5
+],
+[
+"Zmätený",
+4
+],
+[
+"Slová",
+3
+],
+[
+"Zvuky",
+2
+],
+[
+"Žiadne",
+1
+]
+]
+},
+{
+"t": "Najlepšia motorická odpoveď",
+"o": [
+[
+"Vyhovie príkazom",
+6
+],
+[
+"Lokalizuje",
+5
+],
+[
+"Normálna flexia (uhýba)",
+4
+],
+[
+"Abnormálna flexia",
+3
+],
+[
+"Extenzia",
+2
+],
+[
+"Žiadne",
+1
+]
+]
+}
+],
+"res": [
+[
+3,
+8,
+"Ťažká porucha",
+"Kóma. Hneď posúdiť dýchacie cesty: intubovať, ak nie sú chránené alebo GCS klesá. Glykémia a urgentné CT."
+],
+[
+9,
+12,
+"Stredne ťažká porucha",
+"Urgentné CT pri traume alebo nejasnej príčine. GCS opakovať každých 15-30 min."
+],
+[
+13,
+14,
+"Ľahká porucha",
+"Hľadať príčinu: glykémia, lieky, sepsa, úraz hlavy. Pri traume použiť pravidlo na CT."
+],
+[
+15,
+15,
+"Normálny nález",
+"Nevylučuje intrakraniálne poranenie. Pri traume použiť pravidlo na CT."
+]
+],
+"note": "Uvádzať tri zložky samostatne. Hodnotiť lepšiu stranu. U intubovaného zapísať slovnú zložku ako T: súčet neplatí.",
+"ref": "Teasdale and Jennett 1974; Teasdale 2014"
+},
+{
+"id": "s02",
+"n": "CURB-65",
+"cat": "pneumo",
+"use": "Pneumónia: domov alebo do nemocnice",
+"items": [
+{
+"t": "Novovzniknutá zmätenosť",
+"o": [
+[
+"Nie",
+0
+],
+[
+"Áno",
+1
+]
+]
+},
+{
+"t": "Urea > 7 mmol/l (BUN > 19 mg/dl)",
+"o": [
+[
+"Nie",
+0
+],
+[
+"Áno",
+1
+]
+]
+},
+{
+"t": "Dychová frekvencia ≥ 30/min",
+"o": [
+[
+"Nie",
+0
+],
+[
+"Áno",
+1
+]
+]
+},
+{
+"t": "Systolický TK < 90 alebo diastolický ≤ 60 mmHg",
+"o": [
+[
+"Nie",
+0
+],
+[
+"Áno",
+1
+]
+]
+},
+{
+"t": "Vek ≥ 65 rokov",
+"o": [
+[
+"Nie",
+0
+],
+[
+"Áno",
+1
+]
+]
+}
+],
+"res": [
+[
+0,
+1,
+"Nízke riziko",
+"Liečiť doma, ak je SpO2 dostatočná, prijíma p.o. a má zabezpečenú starostlivosť."
+],
+[
+2,
+2,
+"Stredné riziko",
+"Krátka hospitalizácia alebo ambulantná liečba s prísnym dohľadom."
+],
+[
+3,
+5,
+"Vysoké riziko",
+"Hospitalizovať. Pri 4-5 bodoch zvážiť JIS."
+]
+],
+"note": "30-dňová mortalita v pôvodnej štúdii: 0-1 bod 1,5 %, 2 body 9 %, 3 a viac 22 %. Hypoxémia sa neboduje: SpO2 < 92 % je dôvod na hospitalizáciu.",
+"ref": "Lim 2003"
+},
+{
+"id": "s03",
+"n": "Wellsovo skóre: pľúcna embólia",
+"cat": "pneumo",
+"use": "Predtestová pravdepodobnosť PE pred D-dimérmi alebo CT",
+"items": [
+{
+"t": "Klinické známky HVT",
+"o": [
+[
+"Nie",
+0
+],
+[
+"Áno",
+3
+]
+]
+},
+{
+"t": "PE je najpravdepodobnejšia diagnóza",
+"o": [
+[
+"Nie",
+0
+],
+[
+"Áno",
+3
+]
+]
+},
+{
+"t": "Srdcová frekvencia > 100/min",
+"o": [
+[
+"Nie",
+0
+],
+[
+"Áno",
+1.5
+]
+]
+},
+{
+"t": "Imobilizácia ≥ 3 dni alebo operácia za posledné 4 týždne",
+"o": [
+[
+"Nie",
+0
+],
+[
+"Áno",
+1.5
+]
+]
+},
+{
+"t": "HVT alebo PE v anamnéze",
+"o": [
+[
+"Nie",
+0
+],
+[
+"Áno",
+1.5
+]
+]
+},
+{
+"t": "Hemoptýza",
+"o": [
+[
+"Nie",
+0
+],
+[
+"Áno",
+1
+]
+]
+},
+{
+"t": "Aktívna malignita (liečba za posledných 6 mesiacov alebo paliatívna)",
+"o": [
+[
+"Nie",
+0
+],
+[
+"Áno",
+1
+]
+]
+}
+],
+"res": [
+[
+0,
+4,
+"PE nepravdepodobná",
+"D-diméry (nad 50 rokov hranica podľa veku). Negatívne → PE vylúčená. Pozitívne → CT angiografia."
+],
+[
+4.5,
+12.5,
+"PE pravdepodobná",
+"Priamo CT angiografia, bez D-dimérov. Pri nízkom riziku krvácania medzitým antikoagulovať."
+]
+],
+"note": "Dvojstupňová verzia. Nie pre pacienta v šoku: echo pri lôžku a CT, nestrácať čas bodovaním.",
+"ref": "Wells 2000; van Belle 2006"
+},
+{
+"id": "s04",
+"n": "Wellsovo skóre: hĺbková venózna trombóza",
+"cat": "pneumo",
+"use": "Predtestová pravdepodobnosť HVT",
+"items": [
+{
+"t": "Aktívna malignita (liečba za posledných 6 mesiacov alebo paliatívna)",
+"o": [
+[
+"Nie",
+0
+],
+[
+"Áno",
+1
+]
+]
+},
+{
+"t": "Paralýza, paréza alebo nedávna sadra na dolnej končatine",
+"o": [
+[
+"Nie",
+0
+],
+[
+"Áno",
+1
+]
+]
+},
+{
+"t": "Pripútaný na lôžko ≥ 3 dni alebo veľká operácia za posledných 12 týždňov",
+"o": [
+[
+"Nie",
+0
+],
+[
+"Áno",
+1
+]
+]
+},
+{
+"t": "Citlivosť v priebehu hĺbkových žíl",
+"o": [
+[
+"Nie",
+0
+],
+[
+"Áno",
+1
+]
+]
+},
+{
+"t": "Opuch celej dolnej končatiny",
+"o": [
+[
+"Nie",
+0
+],
+[
+"Áno",
+1
+]
+]
+},
+{
+"t": "Lýtko o > 3 cm hrubšie než na druhej strane",
+"o": [
+[
+"Nie",
+0
+],
+[
+"Áno",
+1
+]
+]
+},
+{
+"t": "Jamkový edém len na symptomatickej končatine",
+"o": [
+[
+"Nie",
+0
+],
+[
+"Áno",
+1
+]
+]
+},
+{
+"t": "Kolaterálne povrchové žily (nie varikózne)",
+"o": [
+[
+"Nie",
+0
+],
+[
+"Áno",
+1
+]
+]
+},
+{
+"t": "Dokumentovaná HVT v anamnéze",
+"o": [
+[
+"Nie",
+0
+],
+[
+"Áno",
+1
+]
+]
+},
+{
+"t": "Alternatívna diagnóza aspoň taká pravdepodobná ako HVT",
+"o": [
+[
+"Nie",
+0
+],
+[
+"Áno",
+-2
+]
+]
+}
+],
+"res": [
+[
+-2,
+1,
+"HVT nepravdepodobná",
+"D-diméry. Negatívne → HVT vylúčená. Pozitívne → kompresná sonografia."
+],
+[
+2,
+9,
+"HVT pravdepodobná",
+"Kompresná sonografia. Ak sa oneskorí, pri nízkom riziku krvácania začať antikoaguláciu. Negatívna sonografia s pozitívnymi D-dimérmi → opakovať asi o 1 týždeň."
+]
+],
+"note": "Lýtko merať 10 cm pod tuberositas tibiae.",
+"ref": "Wells 2003"
+},
+{
+"id": "s05",
+"n": "Pravidlo PERC",
+"cat": "pneumo",
+"use": "Vylúčenie PE bez D-dimérov pri už nízkom podozrení",
+"items": [
+{
+"t": "Vek ≥ 50 rokov",
+"o": [
+[
+"Nie",
+0
+],
+[
+"Áno",
+1
+]
+]
+},
+{
+"t": "Srdcová frekvencia ≥ 100/min",
+"o": [
+[
+"Nie",
+0
+],
+[
+"Áno",
+1
+]
+]
+},
+{
+"t": "SpO2 < 95 % na vzduchu",
+"o": [
+[
+"Nie",
+0
+],
+[
+"Áno",
+1
+]
+]
+},
+{
+"t": "Hemoptýza",
+"o": [
+[
+"Nie",
+0
+],
+[
+"Áno",
+1
+]
+]
+},
+{
+"t": "Užívanie estrogénov",
+"o": [
+[
+"Nie",
+0
+],
+[
+"Áno",
+1
+]
+]
+},
+{
+"t": "HVT alebo PE v anamnéze",
+"o": [
+[
+"Nie",
+0
+],
+[
+"Áno",
+1
+]
+]
+},
+{
+"t": "Jednostranný opuch dolnej končatiny",
+"o": [
+[
+"Nie",
+0
+],
+[
+"Áno",
+1
+]
+]
+},
+{
+"t": "Operácia alebo trauma s hospitalizáciou za posledné 4 týždne",
+"o": [
+[
+"Nie",
+0
+],
+[
+"Áno",
+1
+]
+]
+}
+],
+"res": [
+[
+0,
+0,
+"PERC negatívne",
+"PE vylúčená bez ďalších vyšetrení, len ak je klinické podozrenie nízke (< 15 %)."
+],
+[
+1,
+8,
+"PERC pozitívne",
+"PE nie je vylúčená: vyžiadať D-diméry alebo postupovať podľa Wellsovho skóre."
+]
+],
+"note": "Nepoužívať pri strednom alebo vysokom podozrení ani v gravidite.",
+"ref": "Kline 2004, 2008"
+},
+{
+"id": "s06",
+"n": "Skóre HEART",
+"cat": "cardio",
+"use": "Bolesť na hrudníku s možným akútnym koronárnym syndrómom",
+"items": [
+{
+"t": "Anamnéza",
+"o": [
+[
+"Málo podozrivá",
+0
+],
+[
+"Stredne podozrivá",
+1
+],
+[
+"Vysoko podozrivá",
+2
+]
+]
+},
+{
+"t": "EKG",
+"o": [
+[
+"Normálny nález",
+0
+],
+[
+"Nešpecifická porucha repolarizácie, BĽTR alebo stimulácia",
+1
+],
+[
+"Významná odchýlka ST",
+2
+]
+]
+},
+{
+"t": "Vek",
+"o": [
+[
+"< 45 rokov",
+0
+],
+[
+"45-64 rokov",
+1
+],
+[
+"≥ 65 rokov",
+2
+]
+]
+},
+{
+"t": "Rizikové faktory",
+"o": [
+[
+"Žiadne",
+0
+],
+[
+"1-2 faktory",
+1
+],
+[
+"≥ 3 faktory alebo známe aterosklerotické ochorenie",
+2
+]
+]
+},
+{
+"t": "Vstupný troponín",
+"o": [
+[
+"≤ norma",
+0
+],
+[
+"1- až 3-násobok normy",
+1
+],
+[
+"> 3-násobok normy",
+2
+]
+]
+}
+],
+"res": [
+[
+0,
+3,
+"Nízke riziko",
+"Prepustenie je rozumné, ak sú sériové troponíny negatívne a EKG sa nemení. Skorá kontrola."
+],
+[
+4,
+6,
+"Stredné riziko",
+"Pozorovať: sériové EKG a troponín, kardiologické vyšetrenie, neinvazívne testovanie."
+],
+[
+7,
+10,
+"Vysoké riziko",
+"Hospitalizovať. Liečiť ako akútny koronárny syndróm a konzultovať skorú koronarografiu."
+]
+],
+"note": "Nie pri STEMI, nestabilite alebo zjavnej alternatíve, napr. disekcii. Závažné príhody do 6 týždňov: asi 1,7 %, 17 % a 50 %. Rizikové faktory: hypertenzia, hypercholesterolémia, diabetes, obezita, fajčenie, rodinná anamnéza.",
+"ref": "Six 2008; Backus 2013"
+},
+{
+"id": "s07",
+"n": "CHA2DS2-VASc",
+"cat": "cardio",
+"use": "Riziko NCMP pri fibrilácii predsiení",
+"items": [
+{
+"t": "Srdcové zlyhávanie alebo dysfunkcia ĽK",
+"o": [
+[
+"Nie",
+0
+],
+[
+"Áno",
+1
+]
+]
+},
+{
+"t": "Hypertenzia",
+"o": [
+[
+"Nie",
+0
+],
+[
+"Áno",
+1
+]
+]
+},
+{
+"t": "Vek",
+"o": [
+[
+"< 65 rokov",
+0
+],
+[
+"65-74 rokov",
+1
+],
+[
+"≥ 75 rokov",
+2
+]
+]
+},
+{
+"t": "Diabetes",
+"o": [
+[
+"Nie",
+0
+],
+[
+"Áno",
+1
+]
+]
+},
+{
+"t": "NCMP, TIA alebo systémová embólia v anamnéze",
+"o": [
+[
+"Nie",
+0
+],
+[
+"Áno",
+2
+]
+]
+},
+{
+"t": "Cievne ochorenie (infarkt myokardu, periférna artériová choroba, plaky v aorte)",
+"o": [
+[
+"Nie",
+0
+],
+[
+"Áno",
+1
+]
+]
+},
+{
+"t": "Ženské pohlavie",
+"o": [
+[
+"Nie",
+0
+],
+[
+"Áno",
+1
+]
+]
+}
+],
+"res": [
+[
+0,
+0,
+"Nízke riziko",
+"Bez antikoagulácie na prevenciu NCMP."
+],
+[
+1,
+1,
+"Nízke až stredné",
+"Ak je jediným bodom ženské pohlavie: bez antikoagulácie. Muž s 1 bodom: zvážiť."
+],
+[
+2,
+9,
+"Vysoké riziko",
+"Muž ≥ 2 alebo žena ≥ 3: antikoagulovať, prednostne priame perorálne antikoagulancium. Žena s 2: zvážiť."
+]
+],
+"note": "Stredná alebo ťažká mitrálna stenóza či mechanická chlopňa: warfarín bez ohľadu na skóre. ESC 2024 používa verziu bez pohlavia (CHA2DS2-VA): zvážiť od 1, odporúčať od 2. Kardioverzia vyžaduje vlastný plán antikoagulácie.",
+"ref": "Lip 2010; ACC/AHA 2023; ESC 2024"
+},
+{
+"id": "s08",
+"n": "HAS-BLED",
+"cat": "cardio",
+"use": "Riziko krvácania pri antikoagulanciách",
+"items": [
+{
+"t": "Nekontrolovaná hypertenzia (systolický TK > 160 mmHg)",
+"o": [
+[
+"Nie",
+0
+],
+[
+"Áno",
+1
+]
+]
+},
+{
+"t": "Porucha funkcie obličiek (dialýza, transplantácia alebo kreatinín > 2,26 mg/dl [200 µmol/l])",
+"o": [
+[
+"Nie",
+0
+],
+[
+"Áno",
+1
+]
+]
+},
+{
+"t": "Porucha funkcie pečene (cirhóza, bilirubín > 2-násobok alebo transaminázy > 3-násobok normy)",
+"o": [
+[
+"Nie",
+0
+],
+[
+"Áno",
+1
+]
+]
+},
+{
+"t": "NCMP v anamnéze",
+"o": [
+[
+"Nie",
+0
+],
+[
+"Áno",
+1
+]
+]
+},
+{
+"t": "Veľké krvácanie alebo predispozícia v anamnéze",
+"o": [
+[
+"Nie",
+0
+],
+[
+"Áno",
+1
+]
+]
+},
+{
+"t": "Labilné INR na warfaríne",
+"o": [
+[
+"Nie",
+0
+],
+[
+"Áno",
+1
+]
+]
+},
+{
+"t": "Vek > 65 rokov",
+"o": [
+[
+"Nie",
+0
+],
+[
+"Áno",
+1
+]
+]
+},
+{
+"t": "Antiagreganciá alebo NSA",
+"o": [
+[
+"Nie",
+0
+],
+[
+"Áno",
+1
+]
+]
+},
+{
+"t": "Alkohol ≥ 8 nápojov týždenne",
+"o": [
+[
+"Nie",
+0
+],
+[
+"Áno",
+1
+]
+]
+}
+],
+"res": [
+[
+0,
+2,
+"Nízke až stredné riziko",
+"Pri indikácii antikoagulovať. Bežné sledovanie."
+],
+[
+3,
+9,
+"Vysoké riziko",
+"Upraviť ovplyvniteľné faktory: TK, NSA, alkohol, INR. Skorá kontrola."
+]
+],
+"note": "Vysoké skóre nie je dôvodom antikoaguláciu odoprieť.",
+"ref": "Pisters 2010"
+},
+{
+"id": "s09",
+"n": "NIHSS",
+"cat": "neuro",
+"use": "Závažnosť NCMP",
+"items": [
+{
+"t": "1a. Úroveň vedomia",
+"o": [
+[
+"Bdelý",
+0
+],
+[
+"Ospalý, zobudí sa na slabý podnet",
+1
+],
+[
+"Vyžaduje opakovaný alebo bolestivý podnet",
+2
+],
+[
+"Kóma alebo len reflexné odpovede",
+3
+]
+]
+},
+{
+"t": "1b. Otázky: mesiac a vek",
+"o": [
+[
+"Obe správne",
+0
+],
+[
+"Jedna správna",
+1
+],
+[
+"Žiadna správna",
+2
+]
+]
+},
+{
+"t": "1c. Príkazy: zavrieť oči, zovrieť päsť",
+"o": [
+[
+"Vykoná oba",
+0
+],
+[
+"Vykoná jeden",
+1
+],
+[
+"Nevykoná žiadny",
+2
+]
+]
+},
+{
+"t": "2. Horizontálny pohľad",
+"o": [
+[
+"Normálny nález",
+0
+],
+[
+"Čiastočná obrna",
+1
+],
+[
+"Nútená deviácia",
+2
+]
+]
+},
+{
+"t": "3. Zorné polia",
+"o": [
+[
+"Normálny nález",
+0
+],
+[
+"Čiastočná hemianopsia",
+1
+],
+[
+"Úplná hemianopsia",
+2
+],
+[
+"Obojstranná alebo slepota",
+3
+]
+]
+},
+{
+"t": "4. Obrna tváre",
+"o": [
+[
+"Žiadne",
+0
+],
+[
+"Ľahká",
+1
+],
+[
+"Čiastočná (dolná časť tváre)",
+2
+],
+[
+"Úplná",
+3
+]
+]
+},
+{
+"t": "5a. Ľavá horná končatina, 10 sekúnd",
+"o": [
+[
+"Bez poklesu",
+0
+],
+[
+"Klesá, nedotkne sa lôžka",
+1
+],
+[
+"Čiastočne prekoná gravitáciu",
+2
+],
+[
+"Neprekoná gravitáciu",
+3
+],
+[
+"Bez pohybu",
+4
+]
+]
+},
+{
+"t": "5b. Pravá horná končatina, 10 sekúnd",
+"o": [
+[
+"Bez poklesu",
+0
+],
+[
+"Klesá, nedotkne sa lôžka",
+1
+],
+[
+"Čiastočne prekoná gravitáciu",
+2
+],
+[
+"Neprekoná gravitáciu",
+3
+],
+[
+"Bez pohybu",
+4
+]
+]
+},
+{
+"t": "6a. Ľavá dolná končatina, 5 sekúnd",
+"o": [
+[
+"Bez poklesu",
+0
+],
+[
+"Klesá, nedotkne sa lôžka",
+1
+],
+[
+"Čiastočne prekoná gravitáciu",
+2
+],
+[
+"Neprekoná gravitáciu",
+3
+],
+[
+"Bez pohybu",
+4
+]
+]
+},
+{
+"t": "6b. Pravá dolná končatina, 5 sekúnd",
+"o": [
+[
+"Bez poklesu",
+0
+],
+[
+"Klesá, nedotkne sa lôžka",
+1
+],
+[
+"Čiastočne prekoná gravitáciu",
+2
+],
+[
+"Neprekoná gravitáciu",
+3
+],
+[
+"Bez pohybu",
+4
+]
+]
+},
+{
+"t": "7. Ataxia končatín",
+"o": [
+[
+"Neprítomná",
+0
+],
+[
+"Jedna končatina",
+1
+],
+[
+"Dve končatiny",
+2
+]
+]
+},
+{
+"t": "8. Citlivosť",
+"o": [
+[
+"Normálny nález",
+0
+],
+[
+"Ľahká až stredná porucha",
+1
+],
+[
+"Ťažká alebo úplná strata",
+2
+]
+]
+},
+{
+"t": "9. Reč",
+"o": [
+[
+"Normálny nález",
+0
+],
+[
+"Ľahká až stredná afázia",
+1
+],
+[
+"Ťažká afázia",
+2
+],
+[
+"Mutizmus alebo globálna afázia",
+3
+]
+]
+},
+{
+"t": "10. Dyzartria",
+"o": [
+[
+"Normálny nález",
+0
+],
+[
+"Ľahká až stredná",
+1
+],
+[
+"Ťažká alebo nezrozumiteľná",
+2
+]
+]
+},
+{
+"t": "11. Extinkcia a neglekt",
+"o": [
+[
+"Žiadne",
+0
+],
+[
+"Jedna modalita",
+1
+],
+[
+"Ťažký alebo viac než jedna modalita",
+2
+]
+]
+}
+],
+"res": [
+[
+0,
+0,
+"Bez bodovaného deficitu",
+"Nevylučuje NCMP: overiť chôdzu, rovnováhu a prechodné príznaky."
+],
+[
+1,
+4,
+"Malá NCMP",
+"Ak deficit invalidizuje, liečiť ako akútnu NCMP: posúdiť trombolýzu. Ak neinvalidizuje, duálna antiagregácia po vylúčení krvácania."
+],
+[
+5,
+15,
+"Stredne ťažká NCMP",
+"Trombolýza v časovom okne bez KI. CT angiografia: od 6 bodov posúdiť trombektómiu."
+],
+[
+16,
+20,
+"Stredne ťažká až ťažká NCMP",
+"Trombolýza, ak spĺňa kritériá, a urgentné posúdenie trombektómie. Iktová jednotka."
+],
+[
+21,
+42,
+"Ťažká NCMP",
+"Rovnaké posúdenie reperfúzie. Sledovať dýchacie cesty a edém mozgu. JIS alebo iktová jednotka."
+]
+],
+"note": "Hodnotiť, čo pacient urobí, nie čo by podľa vás mohol. Podhodnocuje NCMP v zadnom povodí. Amputácia, artrodéza alebo intubácia: označiť ako netestovateľné, 0 bodov.",
+"ref": "Brott 1989; NINDS"
+},
+{
+"id": "s10",
+"n": "qSOFA",
+"cat": "infecto",
+"use": "Podozrenie na infekciu: riziko zlého priebehu",
+"items": [
+{
+"t": "Dychová frekvencia ≥ 22/min",
+"o": [
+[
+"Nie",
+0
+],
+[
+"Áno",
+1
+]
+]
+},
+{
+"t": "Porucha vedomia (GCS < 15)",
+"o": [
+[
+"Nie",
+0
+],
+[
+"Áno",
+1
+]
+]
+},
+{
+"t": "Systolický TK ≤ 100 mmHg",
+"o": [
+[
+"Nie",
+0
+],
+[
+"Áno",
+1
+]
+]
+}
+],
+"res": [
+[
+0,
+1,
+"Podľa qSOFA nie je vysoké riziko",
+"Sepsu nevylučuje. Pri podozrení: laktát, NEWS2 a SOFA."
+],
+[
+2,
+3,
+"Vysoké riziko",
+"Liečiť ako možnú sepsu: laktát, kultivácie, včasné antibiotiká, hľadať orgánovú dysfunkciu, prísne monitorovať."
+]
+],
+"note": "Surviving Sepsis Campaign neodporúča qSOFA ako jediný skríningový nástroj pre nízku senzitivitu.",
+"ref": "Seymour 2016; Sepsis-3 2016; SSC 2021"
+},
+{
+"id": "s11",
+"n": "SOFA",
+"cat": "infecto",
+"use": "Orgánová dysfunkcia pri podozrení na sepsu",
+"items": [
+{
+"t": "Dýchanie: PaO2/FiO2 v mmHg",
+"o": [
+[
+"≥ 400",
+0
+],
+[
+"300-399",
+1
+],
+[
+"200-299 alebo < 200 bez ventilačnej podpory",
+2
+],
+[
+"100-199 s ventilačnou podporou",
+3
+],
+[
+"< 100 s ventilačnou podporou",
+4
+]
+]
+},
+{
+"t": "Trombocyty × 1000/mm³",
+"o": [
+[
+"≥ 150",
+0
+],
+[
+"100-149",
+1
+],
+[
+"50-99",
+2
+],
+[
+"20-49",
+3
+],
+[
+"< 20",
+4
+]
+]
+},
+{
+"t": "Bilirubín v mg/dl [µmol/l]",
+"o": [
+[
+"< 1.2 [< 20]",
+0
+],
+[
+"1.2-1.9 [20-32]",
+1
+],
+[
+"2.0-5.9 [33-101]",
+2
+],
+[
+"6.0-11.9 [102-204]",
+3
+],
+[
+"≥ 12 [> 204]",
+4
+]
+]
+},
+{
+"t": "Kardiovaskulárne (dávky v mcg/kg/min počas ≥ 1 h)",
+"o": [
+[
+"MAP ≥ 70 mmHg",
+0
+],
+[
+"MAP < 70 mmHg",
+1
+],
+[
+"Dopamín ≤ 5 alebo akákoľvek dávka dobutamínu",
+2
+],
+[
+"Dopamín > 5 alebo adrenalín či noradrenalín ≤ 0,1",
+3
+],
+[
+"Dopamín > 15 alebo adrenalín či noradrenalín > 0,1",
+4
+]
+]
+},
+{
+"t": "Glasgowská stupnica kómy (GCS)",
+"o": [
+[
+"15",
+0
+],
+[
+"13-14",
+1
+],
+[
+"10-12",
+2
+],
+[
+"6-9",
+3
+],
+[
+"< 6",
+4
+]
+]
+},
+{
+"t": "Kreatinín v mg/dl [µmol/l] alebo diuréza",
+"o": [
+[
+"< 1.2 [< 110]",
+0
+],
+[
+"1.2-1.9 [110-170]",
+1
+],
+[
+"2.0-3.4 [171-299]",
+2
+],
+[
+"3,5-4,9 [300-440] alebo diuréza < 500 ml/deň",
+3
+],
+[
+"≥ 5,0 [> 440] alebo diuréza < 200 ml/deň",
+4
+]
+]
+}
+],
+"res": [
+[
+0,
+1,
+"Bez významnej dysfunkcie",
+"Sepsa podľa definície nepravdepodobná, ale pri podozrení na infekciu prehodnotiť."
+],
+[
+2,
+6,
+"Orgánová dysfunkcia",
+"Ak ide o akútny vzostup o ≥ 2 body v dôsledku infekcie: sepsa. Antibiotiká, laktát, tekutiny, sanácia zdroja."
+],
+[
+7,
+9,
+"Stredne ťažká až ťažká dysfunkcia",
+"Sepsa s postihnutím viacerých orgánov: posúdiť na JIS."
+],
+[
+10,
+24,
+"Ťažká multiorgánová dysfunkcia",
+"Ihneď JIS. Veľmi vysoká mortalita."
+]
+],
+"note": "Rozhoduje zmena oproti východiskovému stavu (bez známeho ochorenia počítať 0). Vzostup o ≥ 2 body znamená asi 10 % nemocničnú mortalitu. Aktualizované SOFA-2 s inými hranicami vyšlo v 2025: toto je pôvodná verzia z definície Sepsis-3.",
+"ref": "Vincent 1996; Sepsis-3 2016"
+},
+{
+"id": "s12",
+"n": "NEWS2",
+"cat": "shock",
+"use": "Včasné zachytenie zhoršenia stavu",
+"items": [
+{
+"t": "Dychová frekvencia za min",
+"o": [
+[
+"12-20",
+0
+],
+[
+"9-11",
+1
+],
+[
+"21-24",
+2
+],
+[
+"≤ 8",
+3
+],
+[
+"≥ 25",
+3
+]
+]
+},
+{
+"t": "SpO2: stupnica 1 pre väčšinu pacientov, stupnica 2 len pri potvrdenom hyperkapnickom zlyhaní (cieľ 88-92 %)",
+"o": [
+[
+"Stupnica 1: ≥ 96 %",
+0
+],
+[
+"Stupnica 1: 94-95 %",
+1
+],
+[
+"Stupnica 1: 92-93 %",
+2
+],
+[
+"Stupnica 1: ≤ 91 %",
+3
+],
+[
+"Stupnica 2: 88-92 % alebo ≥ 93 % na vzduchu",
+0
+],
+[
+"Stupnica 2: 86-87 % alebo 93-94 % na kyslíku",
+1
+],
+[
+"Stupnica 2: 84-85 % alebo 95-96 % na kyslíku",
+2
+],
+[
+"Stupnica 2: ≤ 83 % alebo ≥ 97 % na kyslíku",
+3
+]
+]
+},
+{
+"t": "Vzduch alebo kyslík",
+"o": [
+[
+"Vzduch",
+0
+],
+[
+"Podávaný kyslík",
+2
+]
+]
+},
+{
+"t": "Systolický TK v mmHg",
+"o": [
+[
+"111-219",
+0
+],
+[
+"101-110",
+1
+],
+[
+"91-100",
+2
+],
+[
+"≤ 90",
+3
+],
+[
+"≥ 220",
+3
+]
+]
+},
+{
+"t": "Pulz za min",
+"o": [
+[
+"51-90",
+0
+],
+[
+"41-50",
+1
+],
+[
+"91-110",
+1
+],
+[
+"111-130",
+2
+],
+[
+"≤ 40",
+3
+],
+[
+"≥ 131",
+3
+]
+]
+},
+{
+"t": "Vedomie",
+"o": [
+[
+"Bdelý",
+0
+],
+[
+"Novovzniknutá zmätenosť, reaguje len na hlas alebo bolesť, alebo nereaguje",
+3
+]
+]
+},
+{
+"t": "Teplota",
+"o": [
+[
+"36,1-38,0 °C",
+0
+],
+[
+"35,1-36,0 °C",
+1
+],
+[
+"38,1-39,0 °C",
+1
+],
+[
+"≥ 39,1 °C",
+2
+],
+[
+"≤ 35,0 °C",
+3
+]
+]
+}
+],
+"res": [
+[
+0,
+4,
+"Nízke",
+"Sledovanie na oddelení: každých 12 h pri 0 bodoch, každých 4-6 h pri 1-4. Ak má niektorý parameter 3 body: urgentné vyšetrenie lekárom a kontroly každú hodinu."
+],
+[
+5,
+6,
+"Stredné",
+"Urgentné vyšetrenie lekárom. Kontroly aspoň každú hodinu. Myslieť na sepsu."
+],
+[
+7,
+20,
+"Vysoké",
+"Neodkladné posúdenie tímom intenzívnej medicíny. Kontinuálne monitorovanie."
+]
+],
+"note": "Nie pre pacientov do 16 rokov ani v gravidite.",
+"ref": "Royal College of Physicians 2017"
+},
+{
+"id": "s13",
+"n": "Glasgow-Blatchford skóre",
+"cat": "gastro",
+"use": "Krvácanie z horného GIT: kto môže ísť domov",
+"items": [
+{
+"t": "BUN v mg/dl [urea v mmol/l]",
+"o": [
+[
+"< 18.2 [< 6.5]",
+0
+],
+[
+"18.2-22.3 [6.5-7.9]",
+2
+],
+[
+"22.4-27.9 [8.0-9.9]",
+3
+],
+[
+"28-69.9 [10.0-24.9]",
+4
+],
+[
+"≥ 70 [≥ 25]",
+6
+]
+]
+},
+{
+"t": "Hemoglobín v g/dl",
+"o": [
+[
+"Muž ≥ 13 alebo žena ≥ 12",
+0
+],
+[
+"Muž 12,0-12,9",
+1
+],
+[
+"Muž 10,0-11,9",
+3
+],
+[
+"Muž < 10",
+6
+],
+[
+"Žena 10,0-11,9",
+1
+],
+[
+"Žena < 10",
+6
+]
+]
+},
+{
+"t": "Systolický TK v mmHg",
+"o": [
+[
+"≥ 110",
+0
+],
+[
+"100-109",
+1
+],
+[
+"90-99",
+2
+],
+[
+"< 90",
+3
+]
+]
+},
+{
+"t": "Pulz ≥ 100/min",
+"o": [
+[
+"Nie",
+0
+],
+[
+"Áno",
+1
+]
+]
+},
+{
+"t": "Meléna",
+"o": [
+[
+"Nie",
+0
+],
+[
+"Áno",
+1
+]
+]
+},
+{
+"t": "Synkopa",
+"o": [
+[
+"Nie",
+0
+],
+[
+"Áno",
+2
+]
+]
+},
+{
+"t": "Ochorenie pečene",
+"o": [
+[
+"Nie",
+0
+],
+[
+"Áno",
+2
+]
+]
+},
+{
+"t": "Srdcové zlyhávanie",
+"o": [
+[
+"Nie",
+0
+],
+[
+"Áno",
+2
+]
+]
+}
+],
+"res": [
+[
+0,
+1,
+"Veľmi nízke riziko",
+"Prepustiť so skorou ambulantnou endoskopiou, ak nie je iný dôvod na hospitalizáciu."
+],
+[
+2,
+6,
+"Vyžaduje hospitalizáciu",
+"Inhibítor protónovej pumpy, resuscitácia a endoskopia do 24 h."
+],
+[
+7,
+23,
+"Vysoké riziko",
+"Vysoká pravdepodobnosť endoskopickej liečby alebo transfúzie. Monitorované lôžko, resuscitovať, po stabilizácii endoskopia do 24 h."
+]
+],
+"note": "Jediná validovaná hranica na prepustenie je 0-1.",
+"ref": "Blatchford 2000; Stanley 2017; ESGE 2021; ACG 2021"
+},
+{
+"id": "s14",
+"n": "Kanadské pravidlo pre CT hlavy",
+"cat": "trauma",
+"use": "Ľahký úraz hlavy: kto potrebuje CT",
+"items": [
+{
+"t": "GCS < 15 o 2 h po úraze (vysoké riziko)",
+"o": [
+[
+"Nie",
+0
+],
+[
+"Áno",
+1
+]
+]
+},
+{
+"t": "Podozrenie na otvorenú alebo impresívnu zlomeninu lebky (vysoké riziko)",
+"o": [
+[
+"Nie",
+0
+],
+[
+"Áno",
+1
+]
+]
+},
+{
+"t": "Akákoľvek známka zlomeniny bázy lebky (vysoké riziko)",
+"o": [
+[
+"Nie",
+0
+],
+[
+"Áno",
+1
+]
+]
+},
+{
+"t": "Vracanie ≥ 2 epizódy (vysoké riziko)",
+"o": [
+[
+"Nie",
+0
+],
+[
+"Áno",
+1
+]
+]
+},
+{
+"t": "Vek ≥ 65 rokov (vysoké riziko)",
+"o": [
+[
+"Nie",
+0
+],
+[
+"Áno",
+1
+]
+]
+},
+{
+"t": "Amnézia ≥ 30 min pred nárazom (stredné riziko)",
+"o": [
+[
+"Nie",
+0
+],
+[
+"Áno",
+1
+]
+]
+},
+{
+"t": "Nebezpečný mechanizmus: zrazený chodec, vymrštenie z vozidla, pád z > 1 m alebo 5 schodov (stredné riziko)",
+"o": [
+[
+"Nie",
+0
+],
+[
+"Áno",
+1
+]
+]
+}
+],
+"res": [
+[
+0,
+0,
+"CT netreba",
+"Prepustiť s písomným poučením o varovných príznakoch a so sprievodom, ak je zvyšok vyšetrenia v norme."
+],
+[
+1,
+7,
+"CT indikované",
+"Vyžiadať CT hlavy. Kritériá vysokého rizika predpovedajú neurochirurgický zákrok."
+]
+],
+"note": "Len pre GCS 13-15 s dosvedčenou stratou vedomia, amnéziou alebo dezorientáciou. Neuplatňovať pri antikoagulanciách, poruche zrážania, kŕčoch, ložiskovom deficite, gravidite alebo veku < 16: rozhodnúť priamo o CT.",
+"ref": "Stiell 2001"
+},
+{
+"id": "s15",
+"n": "Kanadské pravidlo pre krčnú chrbticu",
+"cat": "trauma",
+"use": "Zobrazenie krčnej chrbtice pri traume, pacient bdelý a stabilný",
+"items": [
+{
+"t": "Vek ≥ 65 rokov",
+"o": [
+[
+"Nie",
+0
+],
+[
+"Áno",
+1
+]
+]
+},
+{
+"t": "Nebezpečný mechanizmus: pád z ≥ 1 m alebo 5 schodov, axiálna záťaž, náraz vo vysokej rýchlosti, prevrátenie, vymrštenie, motorové rekreačné vozidlo, zrážka na bicykli",
+"o": [
+[
+"Nie",
+0
+],
+[
+"Áno",
+1
+]
+]
+},
+{
+"t": "Parestézie končatín",
+"o": [
+[
+"Nie",
+0
+],
+[
+"Áno",
+1
+]
+]
+},
+{
+"t": "Žiadny faktor nízkeho rizika. Faktory nízkeho rizika: jednoduchý náraz zozadu, sedí na urgente, kedykoľvek chodil, oneskorená bolesť krku, bez citlivosti v strednej čiare",
+"o": [
+[
+"Nie",
+0
+],
+[
+"Áno",
+1
+]
+]
+},
+{
+"t": "Aktívne neotočí krk o 45° doľava aj doprava",
+"o": [
+[
+"Nie",
+0
+],
+[
+"Áno",
+1
+]
+]
+}
+],
+"res": [
+[
+0,
+0,
+"Zobrazenie netreba",
+"Zložiť golier."
+],
+[
+1,
+5,
+"Zobraziť krčnú chrbticu",
+"Ponechať imobilizáciu a vyžiadať CT."
+]
+],
+"note": "Len GCS 15 a stabilný. Netestovať rotáciu, ak je prítomný faktor vysokého rizika alebo chýba faktor nízkeho rizika: najprv zobraziť. Nie pri známom ochorení stavcov, po operácii krčnej chrbtice, pri akútnej paralýze, gravidite alebo veku < 16.",
+"ref": "Stiell 2001"
+},
+{
+"id": "s16",
+"n": "Kritériá NEXUS",
+"cat": "trauma",
+"use": "Zobrazenie krčnej chrbtice pri tupej traume",
+"items": [
+{
+"t": "Citlivosť krčnej chrbtice v strednej čiare",
+"o": [
+[
+"Nie",
+0
+],
+[
+"Áno",
+1
+]
+]
+},
+{
+"t": "Ložiskový neurologický deficit",
+"o": [
+[
+"Nie",
+0
+],
+[
+"Áno",
+1
+]
+]
+},
+{
+"t": "Porucha bdelosti",
+"o": [
+[
+"Nie",
+0
+],
+[
+"Áno",
+1
+]
+]
+},
+{
+"t": "Intoxikácia",
+"o": [
+[
+"Nie",
+0
+],
+[
+"Áno",
+1
+]
+]
+},
+{
+"t": "Bolestivé poranenie odvádzajúce pozornosť",
+"o": [
+[
+"Nie",
+0
+],
+[
+"Áno",
+1
+]
+]
+}
+],
+"res": [
+[
+0,
+0,
+"Zobrazenie netreba",
+"Krčná chrbtica vylúčená klinicky."
+],
+[
+1,
+5,
+"Zobraziť krčnú chrbticu",
+"Ponechať imobilizáciu a vyžiadať CT."
+]
+],
+"note": "Nad 65 rokov menej spoľahlivé: CT indikovať voľnejšie.",
+"ref": "Hoffman 2000"
+},
+{
+"id": "s17",
+"n": "Ottawské pravidlá pre členok a nohu",
+"cat": "trauma",
+"use": "Vyvrtnutie členka alebo nohy: kto potrebuje RTG",
+"items": [
+{
+"t": "Kostná citlivosť na zadnom okraji alebo hrote laterálneho maleolu (distálnych 6 cm)",
+"o": [
+[
+"Nie",
+0
+],
+[
+"Áno",
+1
+]
+]
+},
+{
+"t": "Kostná citlivosť na zadnom okraji alebo hrote mediálneho maleolu (distálnych 6 cm)",
+"o": [
+[
+"Nie",
+0
+],
+[
+"Áno",
+1
+]
+]
+},
+{
+"t": "Kostná citlivosť na báze piateho metatarzu",
+"o": [
+[
+"Nie",
+0
+],
+[
+"Áno",
+1
+]
+]
+},
+{
+"t": "Kostná citlivosť na os naviculare",
+"o": [
+[
+"Nie",
+0
+],
+[
+"Áno",
+1
+]
+]
+},
+{
+"t": "Neprejde 4 kroky, hneď po úraze ani na urgente",
+"o": [
+[
+"Nie",
+0
+],
+[
+"Áno",
+1
+]
+]
+}
+],
+"res": [
+[
+0,
+0,
+"RTG netreba",
+"Liečiť ako distorziu: kompresia, skoré zaťažovanie, analgézia. Kontrola, ak do 5-7 dní nechodí."
+],
+[
+1,
+5,
+"RTG indikovaný",
+"Citlivosť maleolov → snímky členka. Citlivosť stredonožia → snímky nohy. Neudrží váhu → snímky bolestivej oblasti."
+]
+],
+"note": "Vyžaduje bolesť v oblasti maleolov alebo stredonožia. Nespoľahlivé pri intoxikácii, neuropatii, inom bolestivom poranení alebo výraznom opuchu.",
+"ref": "Stiell 1992, 1994"
+},
+{
+"id": "s18",
+"n": "Ottawské pravidlo pre koleno",
+"cat": "trauma",
+"use": "Úraz kolena: kto potrebuje RTG",
+"items": [
+{
+"t": "Vek ≥ 55 rokov",
+"o": [
+[
+"Nie",
+0
+],
+[
+"Áno",
+1
+]
+]
+},
+{
+"t": "Izolovaná citlivosť pately",
+"o": [
+[
+"Nie",
+0
+],
+[
+"Áno",
+1
+]
+]
+},
+{
+"t": "Citlivosť hlavičky fibuly",
+"o": [
+[
+"Nie",
+0
+],
+[
+"Áno",
+1
+]
+]
+},
+{
+"t": "Neohne koleno do 90°",
+"o": [
+[
+"Nie",
+0
+],
+[
+"Áno",
+1
+]
+]
+},
+{
+"t": "Neprejde 4 kroky, hneď po úraze ani na urgente",
+"o": [
+[
+"Nie",
+0
+],
+[
+"Áno",
+1
+]
+]
+}
+],
+"res": [
+[
+0,
+0,
+"RTG netreba",
+"Poranenie mäkkých tkanív: analgézia a kontrola o 5-7 dní. Vyšetriť väzy a extenzorový aparát."
+],
+[
+1,
+5,
+"RTG indikovaný",
+"Vyžiadať snímky kolena."
+]
+],
+"note": "Pre akútne úrazy < 7 dní. Normálny RTG nevylučuje luxáciu kolena s poranením cievy: overiť pulzácie.",
+"ref": "Stiell 1995"
+},
+{
+"id": "s19",
+"n": "Alvaradovo skóre",
+"cat": "cirugia",
+"use": "Podozrenie na apendicitídu",
+"items": [
+{
+"t": "Bolesť sa presunula do pravého dolného kvadrantu",
+"o": [
+[
+"Nie",
+0
+],
+[
+"Áno",
+1
+]
+]
+},
+{
+"t": "Anorexia (alebo ketóny v moči)",
+"o": [
+[
+"Nie",
+0
+],
+[
+"Áno",
+1
+]
+]
+},
+{
+"t": "Nauzea alebo vracanie",
+"o": [
+[
+"Nie",
+0
+],
+[
+"Áno",
+1
+]
+]
+},
+{
+"t": "Citlivosť v pravom dolnom kvadrante",
+"o": [
+[
+"Nie",
+0
+],
+[
+"Áno",
+2
+]
+]
+},
+{
+"t": "Rebound (Blumbergov príznak)",
+"o": [
+[
+"Nie",
+0
+],
+[
+"Áno",
+1
+]
+]
+},
+{
+"t": "Teplota ≥ 37,3 °C",
+"o": [
+[
+"Nie",
+0
+],
+[
+"Áno",
+1
+]
+]
+},
+{
+"t": "Leukocyty > 10 000/mm³",
+"o": [
+[
+"Nie",
+0
+],
+[
+"Áno",
+2
+]
+]
+},
+{
+"t": "Neutrofily > 75 % (posun doľava)",
+"o": [
+[
+"Nie",
+0
+],
+[
+"Áno",
+1
+]
+]
+}
+],
+"res": [
+[
+0,
+4,
+"Nízka pravdepodobnosť",
+"Hľadať inú diagnózu. Prepustiť len s kontrolou o 12-24 h."
+],
+[
+5,
+6,
+"Stredná",
+"USG alebo CT a pozorovanie."
+],
+[
+7,
+10,
+"Vysoká pravdepodobnosť",
+"Chirurgické konzílium, nič per os, analgézia, antibiotiká. U väčšiny dospelých zobrazenie."
+]
+],
+"note": "U žien nadhodnocuje: vždy tehotenský test a myslieť na gynekologické príčiny. U starších menej spoľahlivé: CT indikovať voľnejšie.",
+"ref": "Alvarado 1986; WSES 2020"
+},
+{
+"id": "s20",
+"n": "BISAP",
+"cat": "gastro",
+"use": "Akútna pankreatitída: včasná závažnosť",
+"items": [
+{
+"t": "BUN > 25 mg/dl (urea > 8,9 mmol/l)",
+"o": [
+[
+"Nie",
+0
+],
+[
+"Áno",
+1
+]
+]
+},
+{
+"t": "Porucha mentálneho stavu (GCS < 15)",
+"o": [
+[
+"Nie",
+0
+],
+[
+"Áno",
+1
+]
+]
+},
+{
+"t": "SIRS: 2 alebo viac kritérií",
+"o": [
+[
+"Nie",
+0
+],
+[
+"Áno",
+1
+]
+]
+},
+{
+"t": "Vek > 60 rokov",
+"o": [
+[
+"Nie",
+0
+],
+[
+"Áno",
+1
+]
+]
+},
+{
+"t": "Pleurálny výpotok na zobrazení",
+"o": [
+[
+"Nie",
+0
+],
+[
+"Áno",
+1
+]
+]
+}
+],
+"res": [
+[
+0,
+2,
+"Nižšie riziko",
+"Oddelenie: primerané tekutiny, analgézia, skorý perorálny príjem. Opakovať o 24-48 h."
+],
+[
+3,
+5,
+"Vysoké riziko",
+"Vyššie riziko orgánového zlyhania a smrti: monitorované lôžko a posúdenie na JIS."
+]
+],
+"note": "Používa údaje z prvých 24 h. SIRS: teplota < 36 alebo > 38 °C, pulz > 90, dychová frekvencia > 20 alebo PaCO2 < 32 mmHg, leukocyty < 4 000 alebo > 12 000 alebo > 10 % tyčiek.",
+"ref": "Wu 2008"
+},
+{
+"id": "s21",
+"n": "CIWA-Ar",
+"cat": "toxi",
+"use": "Závažnosť abstinenčného syndrómu od alkoholu",
+"items": [
+{
+"t": "Nauzea a vracanie",
+"o": [
+[
+"Žiadne",
+0
+],
+[
+"Mierna nauzea, bez vracania",
+1
+],
+[
+"Medzi miernou a občasnou nauzeou: 2",
+2
+],
+[
+"Medzi miernou a občasnou nauzeou: 3",
+3
+],
+[
+"Občasná nauzea s napínaním na vracanie",
+4
+],
+[
+"Medzi občasnou a stálou: 5",
+5
+],
+[
+"Medzi občasnou a stálou: 6",
+6
+],
+[
+"Stála nauzea, časté vracanie",
+7
+]
+]
+},
+{
+"t": "Tremor, predpažené ruky",
+"o": [
+[
+"Žiadne",
+0
+],
+[
+"Neviditeľný, cítiť ho končekmi prstov",
+1
+],
+[
+"Medzi hmatateľným a stredným: 2",
+2
+],
+[
+"Medzi hmatateľným a stredným: 3",
+3
+],
+[
+"Stredný pri predpažených rukách",
+4
+],
+[
+"Medzi stredným a ťažkým: 5",
+5
+],
+[
+"Medzi stredným a ťažkým: 6",
+6
+],
+[
+"Ťažký aj bez predpaženia",
+7
+]
+]
+},
+{
+"t": "Potenie",
+"o": [
+[
+"Neviditeľné",
+0
+],
+[
+"Sotva badateľné, vlhké dlane",
+1
+],
+[
+"Medzi vlhkými dlaňami a kvapkami: 2",
+2
+],
+[
+"Medzi vlhkými dlaňami a kvapkami: 3",
+3
+],
+[
+"Kvapky potu na čele",
+4
+],
+[
+"Medzi kvapkami a profúznym potením: 5",
+5
+],
+[
+"Medzi kvapkami a profúznym potením: 6",
+6
+],
+[
+"Profúzne potenie",
+7
+]
+]
+},
+{
+"t": "Úzkosť",
+"o": [
+[
+"Žiadna, pokojný",
+0
+],
+[
+"Mierne úzkostný",
+1
+],
+[
+"Medzi miernou a strednou: 2",
+2
+],
+[
+"Medzi miernou a strednou: 3",
+3
+],
+[
+"Stredne úzkostný alebo ostražitý",
+4
+],
+[
+"Medzi strednou a panikou: 5",
+5
+],
+[
+"Medzi strednou a panikou: 6",
+6
+],
+[
+"Akútna panika",
+7
+]
+]
+},
+{
+"t": "Agitovanosť",
+"o": [
+[
+"Normálna aktivita",
+0
+],
+[
+"O niečo viac než normálna",
+1
+],
+[
+"Medzi ľahkou a strednou: 2",
+2
+],
+[
+"Medzi ľahkou a strednou: 3",
+3
+],
+[
+"Stredne nepokojný, vrtí sa",
+4
+],
+[
+"Medzi stredným a ťažkým: 5",
+5
+],
+[
+"Medzi stredným a ťažkým: 6",
+6
+],
+[
+"Stále prechádza alebo sa hádže",
+7
+]
+]
+},
+{
+"t": "Hmatové poruchy (svrbenie, mravčenie, pálenie)",
+"o": [
+[
+"Žiadne",
+0
+],
+[
+"Veľmi mierne",
+1
+],
+[
+"Mierne",
+2
+],
+[
+"Stredne ťažká porucha",
+3
+],
+[
+"Stredne ťažké halucinácie",
+4
+],
+[
+"Ťažké halucinácie",
+5
+],
+[
+"Mimoriadne ťažké halucinácie",
+6
+],
+[
+"Nepretržité halucinácie",
+7
+]
+]
+},
+{
+"t": "Sluchové poruchy",
+"o": [
+[
+"Žiadne",
+0
+],
+[
+"Veľmi mierne",
+1
+],
+[
+"Mierne",
+2
+],
+[
+"Stredne ťažká porucha",
+3
+],
+[
+"Stredne ťažké halucinácie",
+4
+],
+[
+"Ťažké halucinácie",
+5
+],
+[
+"Mimoriadne ťažké halucinácie",
+6
+],
+[
+"Nepretržité halucinácie",
+7
+]
+]
+},
+{
+"t": "Zrakové poruchy",
+"o": [
+[
+"Žiadne",
+0
+],
+[
+"Veľmi mierne",
+1
+],
+[
+"Mierne",
+2
+],
+[
+"Stredne ťažká porucha",
+3
+],
+[
+"Stredne ťažké halucinácie",
+4
+],
+[
+"Ťažké halucinácie",
+5
+],
+[
+"Mimoriadne ťažké halucinácie",
+6
+],
+[
+"Nepretržité halucinácie",
+7
+]
+]
+},
+{
+"t": "Bolesť hlavy alebo pocit plnej hlavy",
+"o": [
+[
+"Žiadne",
+0
+],
+[
+"Veľmi mierne",
+1
+],
+[
+"Mierne",
+2
+],
+[
+"Stredne ťažká porucha",
+3
+],
+[
+"Stredne ťažké",
+4
+],
+[
+"Ťažká porucha",
+5
+],
+[
+"Veľmi ťažké",
+6
+],
+[
+"Mimoriadne ťažké",
+7
+]
+]
+},
+{
+"t": "Orientácia",
+"o": [
+[
+"Orientovaný, zvládne postupné sčítanie",
+0
+],
+[
+"Nezvládne postupné sčítanie alebo si nie je istý dátumom",
+1
+],
+[
+"Dátum nesprávny najviac o 2 dni",
+2
+],
+[
+"Dátum nesprávny o viac než 2 dni",
+3
+],
+[
+"Dezorientovaný miestom alebo osobou",
+4
+]
+]
+}
+],
+"res": [
+[
+0,
+9,
+"Mierne",
+"Tiamín, hydratácia, prehodnotiť každých 4-6 h. Mnohé protokoly podávajú benzodiazepín už od 8 bodov."
+],
+[
+10,
+18,
+"Stredne ťažká porucha",
+"Benzodiazepín podľa príznakov: diazepam 10 mg p.o. alebo lorazepam 2 mg pri ochorení pečene alebo vyššom veku. Prehodnotiť o 1 h."
+],
+[
+19,
+67,
+"Ťažká porucha",
+"Rýchle nasýtenie benzodiazepínom, monitorované lôžko. Pri delíriu, kŕčoch alebo bez odpovede zvážiť JIS."
+]
+],
+"note": "Vyžaduje komunikujúceho pacienta. Abstinenčný syndróm nediagnostikuje: najprv vylúčiť infekciu, úraz hlavy a hypoglykémiu. Kŕče alebo delirium tremens v anamnéze: liečiť aj pri nízkom skóre.",
+"ref": "Sullivan 1989; ASAM 2020"
+},
+{
+"id": "s22",
+"n": "ABCD2",
+"cat": "neuro",
+"use": "Včasné riziko NCMP po TIA",
+"items": [
+{
+"t": "Vek ≥ 60 rokov",
+"o": [
+[
+"Nie",
+0
+],
+[
+"Áno",
+1
+]
+]
+},
+{
+"t": "TK ≥ 140/90 mmHg pri príchode",
+"o": [
+[
+"Nie",
+0
+],
+[
+"Áno",
+1
+]
+]
+},
+{
+"t": "Klinický obraz",
+"o": [
+[
+"Iné",
+0
+],
+[
+"Porucha reči bez slabosti",
+1
+],
+[
+"Jednostranná slabosť",
+2
+]
+]
+},
+{
+"t": "Trvanie",
+"o": [
+[
+"< 10 min",
+0
+],
+[
+"10-59 min",
+1
+],
+[
+"≥ 60 min",
+2
+]
+]
+},
+{
+"t": "Diabetes",
+"o": [
+[
+"Nie",
+0
+],
+[
+"Áno",
+1
+]
+]
+}
+],
+"res": [
+[
+0,
+3,
+"Nižšie skóre",
+"Aj tak treba zobrazenie mozgu a ciev a špecialistu do 24 h, ak je TIA nedávna. Aspirín."
+],
+[
+4,
+5,
+"Stredné riziko",
+"Zobrazenie a cievne vyšetrenie ešte dnes. Duálna antiagregácia 21 dní, ak sa začne do 24 h a nie je riziko krvácania."
+],
+[
+6,
+7,
+"Vysoké riziko",
+"Hospitalizovať alebo pozorovať. Rovnaké zobrazenie a duálna antiagregácia."
+]
+],
+"note": "NCMP do 2 dní: 1,0 %, 4,1 % a 8,1 %. Neprepúšťať len podľa neho: neboduje stenózu karotíd ani fibriláciu predsiení. Pri fibrilácii predsiení namiesto toho antikoagulovať.",
+"ref": "Johnston 2007; AHA/ASA 2021; NICE NG128"
+},
+{
+"id": "s23",
+"n": "Stupnica Hunt a Hess",
+"cat": "neuro",
+"use": "Klinická závažnosť subarachnoidálneho krvácania",
+"items": [
+{
+"t": "Najhorší klinický stav",
+"o": [
+[
+"Bez príznakov alebo mierna bolesť hlavy a ľahké stuhnutie šije",
+1
+],
+[
+"Stredná až silná bolesť hlavy, stuhnutá šija, bez deficitu okrem obrny hlavového nervu",
+2
+],
+[
+"Ospalý, zmätený alebo ľahký ložiskový deficit",
+3
+],
+[
+"Stupor, stredná až ťažká hemiparéza",
+4
+],
+[
+"Hlboká kóma, decerebračné postavenie",
+5
+]
+]
+}
+],
+"res": [
+[
+1,
+2,
+"Dobrý stupeň",
+"Kontrolovať TK a bolesť, nimodipín, urgentne neurochirurg a včasné ošetrenie aneuryzmy."
+],
+[
+3,
+3,
+"Stredný stupeň",
+"JIS. Pri zhoršení zopakovať CT: hľadať hydrocefalus a opätovné krvácanie."
+],
+[
+4,
+5,
+"Zlý stupeň",
+"Zabezpečiť dýchacie cesty, JIS, pri hydrocefale urgentná komorová drenáž. Liečbu neodopierať len pre stupeň."
+]
+],
+"note": "Hodnotiť po úvodnej resuscitácii.",
+"ref": "Hunt and Hess 1968; AHA/ASA 2023"
+},
+{
+"id": "s24",
+"n": "Kanadské skóre rizika synkopy",
+"cat": "cardio",
+"use": "30-dňové riziko po synkope",
+"items": [
+{
+"t": "Predispozícia k vazovagálnej synkope (teplo, dlhé státie, strach, bolesť alebo emócie)",
+"o": [
+[
+"Nie",
+0
+],
+[
+"Áno",
+-1
+]
+]
+},
+{
+"t": "Ochorenie srdca v anamnéze",
+"o": [
+[
+"Nie",
+0
+],
+[
+"Áno",
+1
+]
+]
+},
+{
+"t": "Akýkoľvek systolický TK < 90 alebo > 180 mmHg",
+"o": [
+[
+"Nie",
+0
+],
+[
+"Áno",
+2
+]
+]
+},
+{
+"t": "Troponín nad 99. percentilom",
+"o": [
+[
+"Nie",
+0
+],
+[
+"Áno",
+2
+]
+]
+},
+{
+"t": "Abnormálna os QRS (< -30° alebo > 100°)",
+"o": [
+[
+"Nie",
+0
+],
+[
+"Áno",
+1
+]
+]
+},
+{
+"t": "QRS > 130 ms",
+"o": [
+[
+"Nie",
+0
+],
+[
+"Áno",
+1
+]
+]
+},
+{
+"t": "Korigovaný QT > 480 ms",
+"o": [
+[
+"Nie",
+0
+],
+[
+"Áno",
+2
+]
+]
+},
+{
+"t": "Diagnóza pri odchode z urgentu",
+"o": [
+[
+"Ani vazovagálna, ani kardiálna",
+0
+],
+[
+"Vazovagálna synkopa",
+-2
+],
+[
+"Kardiálna synkopa",
+2
+]
+]
+}
+],
+"res": [
+[
+-3,
+-2,
+"Veľmi nízke riziko",
+"Prepustiť s poučením."
+],
+[
+-1,
+0,
+"Nízke riziko",
+"Prepustiť s bežnou kontrolou."
+],
+[
+1,
+3,
+"Stredné riziko",
+"Pozorovať alebo zabezpečiť skoré ambulantné monitorovanie, spoločné rozhodnutie."
+],
+[
+4,
+5,
+"Vysoké riziko",
+"Hospitalizovať s monitorovaním EKG a kardiológom."
+],
+[
+6,
+11,
+"Veľmi vysoké riziko",
+"Hospitalizovať s kontinuálnym monitorovaním. Urgentne kardiológ."
+]
+],
+"note": "Použiť, len ak sa na urgente nenašla závažná príčina. Troponín len pri klinickej indikácii: ak nebol žiadaný, 0 bodov. Ochorenie srdca: koronárne, chlopňové, kardiomyopatia, srdcové zlyhávanie alebo arytmia.",
+"ref": "Thiruganasambandamoorthy 2016, 2020"
+},
+{
+"id": "s25",
+"n": "Zjednodušené PESI",
+"cat": "pneumo",
+"use": "Potvrdená PE: včasná mortalita a ambulantná liečba",
+"items": [
+{
+"t": "Vek > 80 rokov",
+"o": [
+[
+"Nie",
+0
+],
+[
+"Áno",
+1
+]
+]
+},
+{
+"t": "Malignita",
+"o": [
+[
+"Nie",
+0
+],
+[
+"Áno",
+1
+]
+]
+},
+{
+"t": "Chronické srdcové zlyhávanie alebo chronické ochorenie pľúc",
+"o": [
+[
+"Nie",
+0
+],
+[
+"Áno",
+1
+]
+]
+},
+{
+"t": "Srdcová frekvencia ≥ 110/min",
+"o": [
+[
+"Nie",
+0
+],
+[
+"Áno",
+1
+]
+]
+},
+{
+"t": "Systolický TK < 100 mmHg",
+"o": [
+[
+"Nie",
+0
+],
+[
+"Áno",
+1
+]
+]
+},
+{
+"t": "SpO2 < 90 %",
+"o": [
+[
+"Nie",
+0
+],
+[
+"Áno",
+1
+]
+]
+}
+],
+"res": [
+[
+0,
+0,
+"Nízke riziko",
+"30-dňová mortalita asi 1 %. Domáca liečba bez dysfunkcie pravej komory, bez rizika krvácania a s dobrým zázemím."
+],
+[
+1,
+6,
+"Nie je nízke riziko",
+"30-dňová mortalita asi 11 %. Hospitalizovať. Troponín a zobrazenie pravej komory."
+]
+],
+"note": "Šok alebo pretrvávajúca hypotenzia je vysokoriziková PE bez ohľadu na skóre: posúdiť reperfúziu.",
+"ref": "Jimenez 2010; ESC 2019"
+},
+{
+"id": "s26",
+"n": "Skóre TIMI pre NAP/NSTEMI",
+"cat": "cardio",
+"use": "Riziko pri akútnom koronárnom syndróme bez elevácie ST",
+"items": [
+{
+"t": "Vek ≥ 65 rokov",
+"o": [
+[
+"Nie",
+0
+],
+[
+"Áno",
+1
+]
+]
+},
+{
+"t": "≥ 3 koronárne rizikové faktory",
+"o": [
+[
+"Nie",
+0
+],
+[
+"Áno",
+1
+]
+]
+},
+{
+"t": "Známa koronárna stenóza ≥ 50 %",
+"o": [
+[
+"Nie",
+0
+],
+[
+"Áno",
+1
+]
+]
+},
+{
+"t": "Aspirín za posledných 7 dní",
+"o": [
+[
+"Nie",
+0
+],
+[
+"Áno",
+1
+]
+]
+},
+{
+"t": "≥ 2 epizódy angíny za posledných 24 h",
+"o": [
+[
+"Nie",
+0
+],
+[
+"Áno",
+1
+]
+]
+},
+{
+"t": "Odchýlka ST ≥ 0,5 mm",
+"o": [
+[
+"Nie",
+0
+],
+[
+"Áno",
+1
+]
+]
+},
+{
+"t": "Zvýšené kardiálne markery",
+"o": [
+[
+"Nie",
+0
+],
+[
+"Áno",
+1
+]
+]
+}
+],
+"res": [
+[
+0,
+2,
+"Nízke riziko",
+"Sériové EKG a troponín. Samo osebe neumožňuje prepustenie."
+],
+[
+3,
+4,
+"Stredné riziko",
+"Hospitalizovať, antitrombotická liečba, zvyčajne skorá invazívna stratégia."
+],
+[
+5,
+7,
+"Vysoké riziko",
+"Hospitalizovať na koronárnej jednotke. Skorá koronarografia, do 24 h."
+]
+],
+"note": "Príhody do 14 dní: 0-1 bod 4,7 %, 2 body 8,3 %, 3 body 13,2 %, 4 body 19,9 %, 5 bodov 26,2 %, 6-7 bodov 40,9 %. Nestabilita alebo refraktérna bolesť: okamžitá koronarografia bez ohľadu na skóre.",
+"ref": "Antman 2000"
+},
+{
+"id": "s27",
+"n": "Killipova klasifikácia",
+"cat": "cardio",
+"use": "Srdcové zlyhávanie pri infarkte myokardu",
+"items": [
+{
+"t": "Klinický nález",
+"o": [
+[
+"I: bez známok srdcového zlyhávania",
+1
+],
+[
+"II: krepitácie v dolnej polovici pľúc, tretia ozva alebo zvýšená náplň krčných žíl",
+2
+],
+[
+"III: akútny pľúcny edém",
+3
+],
+[
+"IV: kardiogénny šok",
+4
+]
+]
+}
+],
+"res": [
+[
+1,
+1,
+"Trieda I",
+"Štandardná liečba infarktu a reperfúzia."
+],
+[
+2,
+2,
+"Trieda II",
+"Pri kongescii kľučkové diuretikum. Vyhnúť sa skorému i.v. betablokátoru."
+],
+[
+3,
+3,
+"Trieda III",
+"Neinvazívna ventilácia, nitráty, ak to TK dovolí, diuretikum. Neodkladná koronarografia."
+],
+[
+4,
+4,
+"Trieda IV",
+"Neodkladná revaskularizácia bez ohľadu na čas od začiatku. Noradrenalín, echo, JIS."
+]
+],
+"note": "Pôvodná mortalita z 1967 bola 6 %, 17 %, 38 % a 81 %. Dnes je oveľa nižšia, ale poradie stále platí.",
+"ref": "Killip and Kimball 1967"
+},
+{
+"id": "s28",
+"n": "Child-Pugh",
+"cat": "gastro",
+"use": "Závažnosť cirhózy",
+"items": [
+{
+"t": "Bilirubín v mg/dl [µmol/l]",
+"o": [
+[
+"< 2 [< 34]",
+1
+],
+[
+"2-3 [34-51]",
+2
+],
+[
+"> 3 [> 51]",
+3
+]
+]
+},
+{
+"t": "Albumín",
+"o": [
+[
+"> 3,5 g/dl",
+1
+],
+[
+"2,8-3,5 g/dl",
+2
+],
+[
+"< 2,8 g/dl",
+3
+]
+]
+},
+{
+"t": "INR",
+"o": [
+[
+"< 1.7",
+1
+],
+[
+"1.7-2.3",
+2
+],
+[
+"> 2.3",
+3
+]
+]
+},
+{
+"t": "Ascites",
+"o": [
+[
+"Žiadne",
+1
+],
+[
+"Mierny alebo zvládnutý liekmi",
+2
+],
+[
+"Stredný až ťažký alebo refraktérny",
+3
+]
+]
+},
+{
+"t": "Encefalopatia",
+"o": [
+[
+"Žiadne",
+1
+],
+[
+"Stupeň 1-2",
+2
+],
+[
+"Stupeň 3-4",
+3
+]
+]
+}
+],
+"res": [
+[
+5,
+6,
+"Trieda A",
+"Kompenzovaná. Bežné sledovanie."
+],
+[
+7,
+9,
+"Trieda B",
+"Významná porucha. Upraviť lieky metabolizované v pečeni."
+],
+[
+10,
+15,
+"Trieda C",
+"Dekompenzovaná. Vyhnúť sa NSA a sedatívam. Konzultovať hepatológa a transplantačné centrum."
+]
+],
+"note": "Pri krvácaní z varixov trieda C (10-13) alebo trieda B > 7 s aktívnym krvácaním pri endoskopii: zvážiť skorý TIPS do 72 h.",
+"ref": "Pugh 1973; Baveno VII 2022"
+},
+{
+"id": "s29",
+"n": "RASS",
+"cat": "shock",
+"use": "Sedácia a agitovanosť",
+"items": [
+{
+"t": "Pozorovať, potom osloviť, potom stimulovať",
+"o": [
+[
+"0: bdelý a pokojný",
+0
+],
+[
+"+4: bojovný, nebezpečný pre personál",
+4
+],
+[
+"+3: veľmi agitovaný, ťahá hadičky",
+3
+],
+[
+"+2: agitovaný, bojuje s ventilátorom",
+2
+],
+[
+"+1: nepokojný, úzkostný",
+1
+],
+[
+"-1: ospalý, očný kontakt > 10 s na hlas",
+-1
+],
+[
+"-2: ľahká sedácia, očný kontakt < 10 s na hlas",
+-2
+],
+[
+"-3: na hlas pohyb alebo otvorenie očí, bez očného kontaktu",
+-3
+],
+[
+"-4: nereaguje na hlas, pohyb na fyzický podnet",
+-4
+],
+[
+"-5: žiadna odpoveď",
+-5
+]
+]
+}
+],
+"res": [
+[
+-5,
+-3,
+"Hlboká sedácia",
+"Znížiť sedáciu, ak hlboká nie je zámerom: nervovosvalová blokáda, ťažké ARDS, status epilepticus, intrakraniálna hypertenzia."
+],
+[
+-2,
+0,
+"Obvyklý cieľ",
+"Ľahká sedácia alebo pokoj. Udržiavať."
+],
+[
+1,
+1,
+"Nepokojný",
+"Hľadať bolesť, hypoxémiu, plný mechúr, delírium. Najprv analgézia."
+],
+[
+2,
+4,
+"Agitovaný",
+"Chrániť dýchacie cesty a personál. Upraviť hypoxémiu, bolesť a asynchróniu s ventilátorom, potom sedáciu."
+]
+],
+"note": "Pri -4 alebo -5 sa delírium nedá hodnotiť.",
+"ref": "Sessler 2002; PADIS 2018"
+},
+{
+"id": "s30",
+"n": "4AT",
+"cat": "psiq",
+"use": "Delírium do 2 minút",
+"items": [
+{
+"t": "Bdelosť",
+"o": [
+[
+"Normálna alebo ospalý < 10 s po zobudení a potom normálny",
+0
+],
+[
+"Jasne abnormálna",
+4
+]
+]
+},
+{
+"t": "AMT4: vek, dátum narodenia, miesto, aktuálny rok",
+"o": [
+[
+"Bez chyby",
+0
+],
+[
+"1 chyba",
+1
+],
+[
+"2 alebo viac chýb alebo netestovateľný",
+2
+]
+]
+},
+{
+"t": "Pozornosť: mesiace roka odzadu",
+"o": [
+[
+"7 mesiacov alebo viac správne",
+0
+],
+[
+"Začne, ale < 7 mesiacov, alebo odmieta",
+1
+],
+[
+"Netestovateľný: chorý, ospalý, nepozorný",
+2
+]
+]
+},
+{
+"t": "Akútna zmena alebo kolísavý priebeh",
+"o": [
+[
+"Nie",
+0
+],
+[
+"Áno",
+4
+]
+]
+}
+],
+"res": [
+[
+0,
+0,
+"Delírium nepravdepodobné",
+"Nepravdepodobná je aj ťažká kognitívna porucha. Opakovať pri neúplnej anamnéze alebo zmene stavu."
+],
+[
+1,
+3,
+"Možná kognitívna porucha",
+"Delírium menej pravdepodobné, nie vylúčené. Opýtať sa rodiny na východiskový stav."
+],
+[
+4,
+12,
+"Možné delírium",
+"Hneď hľadať príčinu: infekcia, lieky, retencia moču, bolesť, hypoxémia, glykémia, sodík, úraz hlavy."
+]
+],
+"note": "Akútna zmena: preukázaná významná zmena bdelosti, kognície alebo mentálnych funkcií za posledné 2 týždne, pretrvávajúca v posledných 24 h.",
+"ref": "Bellelli 2014; SIGN 157 2019"
+},
+{
+"id": "s31",
+"n": "Šokový index",
+"cat": "shock",
+"use": "Skrytá hypovolémia pri traume: pulz delený systolickým TK",
+"items": [
+{
+"t": "Pulz delený systolickým TK",
+"o": [
+[
+"< 0.6",
+0
+],
+[
+"0,6 až < 1,0",
+1
+],
+[
+"1,0 až < 1,4",
+2
+],
+[
+"≥ 1.4",
+3
+]
+]
+}
+],
+"res": [
+[
+0,
+0,
+"Bez šoku",
+"Ďalej prehodnocovať: trend je dôležitejší než jedna hodnota."
+],
+[
+1,
+1,
+"Ľahký šok alebo norma",
+"Hodnoty do 0,7 sú v pokoji bežné. Nad 0,9 aktívne hľadať krvácanie."
+],
+[
+2,
+2,
+"Stredne ťažký šok",
+"Nájsť a zastaviť krvácanie. Pripraviť krvné prípravky, kyselina tranexámová, ak < 3 h od úrazu."
+],
+[
+3,
+3,
+"Ťažký šok",
+"Aktivovať masívnu transfúziu a okamžite kontrolovať krvácanie."
+]
+],
+"note": "Body len určujú pásmo. Príklad: pulz 110 a systolický TK 100 = 1,1. Falošne nízky pri betablokátoroch, kardiostimulátore, vyššom veku alebo u športovcov. Pri popôrodnom krvácaní je ≥ 0,9 už alarm.",
+"ref": "Mutschler 2013"
+},
+{
+"id": "s32",
+"n": "LRINEC",
+"cat": "infecto",
+"use": "Nekrotizujúca fasciitída: laboratórne riziko",
+"items": [
+{
+"t": "C-reaktívny proteín ≥ 150 mg/l",
+"o": [
+[
+"Nie",
+0
+],
+[
+"Áno",
+4
+]
+]
+},
+{
+"t": "Leukocyty na mm³",
+"o": [
+[
+"< 15,000",
+0
+],
+[
+"15,000-25,000",
+1
+],
+[
+"> 25,000",
+2
+]
+]
+},
+{
+"t": "Hemoglobín v g/dl",
+"o": [
+[
+"> 13.5",
+0
+],
+[
+"11.0-13.5",
+1
+],
+[
+"< 11.0",
+2
+]
+]
+},
+{
+"t": "Sodík < 135 mEq/l",
+"o": [
+[
+"Nie",
+0
+],
+[
+"Áno",
+2
+]
+]
+},
+{
+"t": "Kreatinín > 1,6 mg/dl [141 µmol/l]",
+"o": [
+[
+"Nie",
+0
+],
+[
+"Áno",
+2
+]
+]
+},
+{
+"t": "Glykémia > 180 mg/dl [10 mmol/l]",
+"o": [
+[
+"Nie",
+0
+],
+[
+"Áno",
+1
+]
+]
+}
+],
+"res": [
+[
+0,
+5,
+"Nízke skóre",
+"NEVYLUČUJE ju. Pri neprimeranej bolesti aj tak volať chirurga."
+],
+[
+6,
+7,
+"Stredná",
+"Silné podozrenie: ihneď chirurgické konzílium, širokospektrálne antibiotiká."
+],
+[
+8,
+13,
+"Vysoké",
+"Veľmi pravdepodobná: urgentná chirurgická explorácia, antibiotiká vrátane klindamycínu alebo linezolidu."
+]
+],
+"note": "Nízka senzitivita. Diagnóza je klinická a chirurgická: exploráciu nikdy neodkladať pre skóre alebo zobrazenie.",
+"ref": "Wong 2004; WSES/SIS-E 2018"
+},
+{
+"id": "s33",
+"n": "LEMON",
+"cat": "shock",
+"use": "Predpoveď ťažkej intubácie",
+"items": [
+{
+"t": "Pohľad: poranenie tváre",
+"o": [
+[
+"Nie",
+0
+],
+[
+"Áno",
+1
+]
+]
+},
+{
+"t": "Pohľad: veľké rezáky",
+"o": [
+[
+"Nie",
+0
+],
+[
+"Áno",
+1
+]
+]
+},
+{
+"t": "Pohľad: brada alebo fúzy",
+"o": [
+[
+"Nie",
+0
+],
+[
+"Áno",
+1
+]
+]
+},
+{
+"t": "Pohľad: veľký jazyk",
+"o": [
+[
+"Nie",
+0
+],
+[
+"Áno",
+1
+]
+]
+},
+{
+"t": "Zmerať: otvorenie úst < 3 prsty",
+"o": [
+[
+"Nie",
+0
+],
+[
+"Áno",
+1
+]
+]
+},
+{
+"t": "Zmerať: brada - jazylka < 3 prsty",
+"o": [
+[
+"Nie",
+0
+],
+[
+"Áno",
+1
+]
+]
+},
+{
+"t": "Zmerať: jazylka - zárez štítnej chrupky < 2 prsty",
+"o": [
+[
+"Nie",
+0
+],
+[
+"Áno",
+1
+]
+]
+},
+{
+"t": "Mallampati III alebo IV",
+"o": [
+[
+"Nie",
+0
+],
+[
+"Áno",
+1
+]
+]
+},
+{
+"t": "Obštrukcia: epiglotitída, absces, nádor, hematóm, stridor",
+"o": [
+[
+"Nie",
+0
+],
+[
+"Áno",
+1
+]
+]
+},
+{
+"t": "Obmedzená pohyblivosť krku alebo golier",
+"o": [
+[
+"Nie",
+0
+],
+[
+"Áno",
+1
+]
+]
+}
+],
+"res": [
+[
+0,
+0,
+"Bez prediktorov",
+"Ťažkosti sú stále možné: vždy mať plán B a pripravenú supraglotickú pomôcku."
+],
+[
+1,
+10,
+"Možné ťažké dýchacie cesty",
+"Najskúsenejší lekár, videolaryngoskop a bužia ako prvé, optimálna preoxygenácia, otvorený set na koniotómiu. Zvážiť intubáciu pri vedomí."
+]
+],
+"note": "Viac bodov znamená väčšiu náročnosť, no validovaná hranica neexistuje. Samotná obštrukcia stačí na privolanie pomoci.",
+"ref": "Reed 2005"
+},
+{
+"id": "s34",
+"n": "Centorovo skóre upravené podľa McIsaaca",
+"cat": "infecto",
+"use": "Bolesť hrdla: koho testovať na streptokoka",
+"items": [
+{
+"t": "Teplota > 38 °C",
+"o": [
+[
+"Nie",
+0
+],
+[
+"Áno",
+1
+]
+]
+},
+{
+"t": "Bez kašľa",
+"o": [
+[
+"Nie",
+0
+],
+[
+"Áno",
+1
+]
+]
+},
+{
+"t": "Citlivé predné krčné uzliny",
+"o": [
+[
+"Nie",
+0
+],
+[
+"Áno",
+1
+]
+]
+},
+{
+"t": "Zväčšené tonzily alebo exsudát",
+"o": [
+[
+"Nie",
+0
+],
+[
+"Áno",
+1
+]
+]
+},
+{
+"t": "Vek",
+"o": [
+[
+"15-44 rokov",
+0
+],
+[
+"≥ 45 rokov",
+-1
+]
+]
+}
+],
+"res": [
+[
+-1,
+1,
+"Nízka pravdepodobnosť",
+"Bez testu, bez antibiotika. Symptomatická liečba."
+],
+[
+2,
+3,
+"Stredná",
+"Rýchly test alebo kultivácia. Antibiotikum len pri pozitivite."
+],
+[
+4,
+4,
+"Vysoká pravdepodobnosť",
+"Testovať a liečiť pri pozitivite. Ak test nie je dostupný, zvážiť antibiotikum."
+]
+],
+"note": "Najprv vylúčiť nebezpečnú bolesť hrdla: slinenie, trizmus, stridor, zastretý hlas, opuch krku. Pri liečbe: penicilín V 500 mg p.o. každých 12 h počas 10 dní.",
+"ref": "McIsaac 1998; IDSA 2012"
+},
+{
+"id": "s35",
+"n": "Skóre FOUR",
+"cat": "neuro",
+"use": "Kóma, použiteľné aj u intubovaného",
+"items": [
+{
+"t": "Očná odpoveď",
+"o": [
+[
+"Oči otvorené alebo otvorí, sleduje alebo žmurkne na príkaz",
+4
+],
+[
+"Otvorené, ale nesleduje",
+3
+],
+[
+"Zatvorené, otvorí na hlasné oslovenie",
+2
+],
+[
+"Zatvorené, otvorí na bolesť",
+1
+],
+[
+"Zatvorené aj pri bolesti",
+0
+]
+]
+},
+{
+"t": "Motorická odpoveď",
+"o": [
+[
+"Palec hore, päsť alebo znak víťazstva",
+4
+],
+[
+"Lokalizuje bolesť",
+3
+],
+[
+"Flexia na bolesť",
+2
+],
+[
+"Extenzia na bolesť",
+1
+],
+[
+"Bez odpovede alebo generalizovaný myoklonický status",
+0
+]
+]
+},
+{
+"t": "Kmeňové reflexy",
+"o": [
+[
+"Zrenicové aj korneálne reflexy prítomné",
+4
+],
+[
+"Jedna zrenica široká a fixovaná",
+3
+],
+[
+"Zrenicové alebo korneálne reflexy chýbajú",
+2
+],
+[
+"Zrenicové aj korneálne reflexy chýbajú",
+1
+],
+[
+"Zrenicové, korneálne aj kašľový reflex chýbajú",
+0
+]
+]
+},
+{
+"t": "Dýchanie",
+"o": [
+[
+"Neintubovaný, pravidelné dýchanie",
+4
+],
+[
+"Neintubovaný, Cheyne-Stokes",
+3
+],
+[
+"Neintubovaný, nepravidelné",
+2
+],
+[
+"Dýcha nad frekvenciu ventilátora",
+1
+],
+[
+"Dýcha s frekvenciou ventilátora alebo apnoe",
+0
+]
+]
+}
+],
+"res": [
+[
+0,
+0,
+"Žiadne odpovede",
+"Vylúčiť sedáciu, hypotermiu, intoxikáciu a nervovosvalovú blokádu. Potom zvážiť formálne vyšetrenie smrti mozgu."
+],
+[
+1,
+8,
+"Ťažká porucha vedomia",
+"Zabezpečiť dýchacie cesty, urgentné CT, pri známkach herniácie liečiť intrakraniálnu hypertenziu."
+],
+[
+9,
+15,
+"Porucha vedomia",
+"Nájsť príčinu. Opakovať každú hodinu: pokles je alarm."
+],
+[
+16,
+16,
+"Normálny nález",
+"Podľa tejto stupnice bez poruchy."
+]
+],
+"note": "Pásma sú len opisné: všeobecná hranica neexistuje. Čím nižší súčet, tým vyššia mortalita.",
+"ref": "Wijdicks 2005"
+},
+{
+"id": "s36",
+"n": "Revised Trauma Score (triáž)",
+"cat": "trauma",
+"use": "Triáž traumy pri prvom kontakte",
+"items": [
+{
+"t": "Glasgowská stupnica kómy (GCS)",
+"o": [
+[
+"13-15",
+4
+],
+[
+"9-12",
+3
+],
+[
+"6-8",
+2
+],
+[
+"4-5",
+1
+],
+[
+"3",
+0
+]
+]
+},
+{
+"t": "Systolický TK v mmHg",
+"o": [
+[
+"> 89",
+4
+],
+[
+"76-89",
+3
+],
+[
+"50-75",
+2
+],
+[
+"1-49",
+1
+],
+[
+"0",
+0
+]
+]
+},
+{
+"t": "Dychová frekvencia za min",
+"o": [
+[
+"10-29",
+4
+],
+[
+"> 29",
+3
+],
+[
+"6-9",
+2
+],
+[
+"1-5",
+1
+],
+[
+"0",
+0
+]
+]
+}
+],
+"res": [
+[
+0,
+0,
+"Bez známok života",
+"Liečiť ako traumatické zastavenie obehu: najprv reverzibilné príčiny, ak nie je beznádejné."
+],
+[
+1,
+10,
+"Kritický",
+"Okamžitá resuscitácia a trauma tím. Preklad do traumacentra."
+],
+[
+11,
+11,
+"Urgentný",
+"Posúdenie v traumacentre alebo trauma tímom."
+],
+[
+12,
+12,
+"Normálne vitálne funkcie",
+"Nevylučuje závažné poranenie: zohľadniť mechanizmus, anatómiu a vek."
+]
+],
+"note": "Nevážená triážna verzia (0-12), nie vážená na predpoveď prežitia.",
+"ref": "Champion 1989"
+},
+{
+"id": "s37",
+"n": "Tokijská závažnosť: akútna cholecystitída",
+"cat": "cirugia",
+"use": "Stupeň závažnosti po diagnostikovaní cholecystitídy",
+"items": [
+{
+"t": "Hypotenzia vyžadujúca dopamín ≥ 5 mcg/kg/min alebo akýkoľvek noradrenalín (stupeň III)",
+"o": [
+[
+"Nie",
+0
+],
+[
+"Áno",
+10
+]
+]
+},
+{
+"t": "Znížená úroveň vedomia (stupeň III)",
+"o": [
+[
+"Nie",
+0
+],
+[
+"Áno",
+10
+]
+]
+},
+{
+"t": "PaO2/FiO2 < 300 (stupeň III)",
+"o": [
+[
+"Nie",
+0
+],
+[
+"Áno",
+10
+]
+]
+},
+{
+"t": "Oligúria alebo kreatinín > 2,0 mg/dl [177 µmol/l] (stupeň III)",
+"o": [
+[
+"Nie",
+0
+],
+[
+"Áno",
+10
+]
+]
+},
+{
+"t": "INR > 1,5 (stupeň III)",
+"o": [
+[
+"Nie",
+0
+],
+[
+"Áno",
+10
+]
+]
+},
+{
+"t": "Trombocyty < 100 000/mm³ (stupeň III)",
+"o": [
+[
+"Nie",
+0
+],
+[
+"Áno",
+10
+]
+]
+},
+{
+"t": "Leukocyty > 18 000/mm³ (stupeň II)",
+"o": [
+[
+"Nie",
+0
+],
+[
+"Áno",
+1
+]
+]
+},
+{
+"t": "Hmatná citlivá rezistencia v pravom hornom kvadrante (stupeň II)",
+"o": [
+[
+"Nie",
+0
+],
+[
+"Áno",
+1
+]
+]
+},
+{
+"t": "Príznaky > 72 h (stupeň II)",
+"o": [
+[
+"Nie",
+0
+],
+[
+"Áno",
+1
+]
+]
+},
+{
+"t": "Výrazný lokálny zápal: gangréna, absces, biliárna peritonitída, emfyzematózna forma (stupeň II)",
+"o": [
+[
+"Nie",
+0
+],
+[
+"Áno",
+1
+]
+]
+}
+],
+"res": [
+[
+0,
+0,
+"Stupeň I: ľahká",
+"Antibiotiká a skorá laparoskopická cholecystektómia."
+],
+[
+1,
+9,
+"Stupeň II: stredne ťažká",
+"Antibiotiká a skorá cholecystektómia v skúsenom centre. Drenáž, ak operácia nie je možná."
+],
+[
+10,
+64,
+"Stupeň III: ťažká",
+"Orgánová podpora, JIS, širokospektrálne antibiotiká. Urgentná drenáž alebo operácia podľa celkového stavu."
+]
+],
+"note": "Body sú len kód: akákoľvek orgánová dysfunkcia = stupeň III, akékoľvek lokálne kritérium bez orgánovej dysfunkcie = stupeň II.",
+"ref": "Tokyo Guidelines 2018"
+},
+{
+"id": "s38",
+"n": "MASCC",
+"cat": "infecto",
+"use": "Febrilná neutropénia: nízke alebo vysoké riziko",
+"items": [
+{
+"t": "Záťaž príznakmi",
+"o": [
+[
+"Ťažké príznaky alebo moribundný",
+0
+],
+[
+"Stredné príznaky",
+3
+],
+[
+"Žiadne alebo mierne príznaky",
+5
+]
+]
+},
+{
+"t": "Systolický TK nad 90 mmHg",
+"o": [
+[
+"Nie",
+0
+],
+[
+"Áno",
+5
+]
+]
+},
+{
+"t": "Bez CHOCHP",
+"o": [
+[
+"Nie",
+0
+],
+[
+"Áno",
+4
+]
+]
+},
+{
+"t": "Solídny nádor alebo hematologická malignita bez predchádzajúcej mykotickej infekcie",
+"o": [
+[
+"Nie",
+0
+],
+[
+"Áno",
+4
+]
+]
+},
+{
+"t": "Bez dehydratácie vyžadujúcej i.v. tekutiny",
+"o": [
+[
+"Nie",
+0
+],
+[
+"Áno",
+3
+]
+]
+},
+{
+"t": "Pri začiatku horúčky bol ambulantný",
+"o": [
+[
+"Nie",
+0
+],
+[
+"Áno",
+3
+]
+]
+},
+{
+"t": "Vek < 60 rokov",
+"o": [
+[
+"Nie",
+0
+],
+[
+"Áno",
+2
+]
+]
+}
+],
+"res": [
+[
+0,
+20,
+"Vysoké riziko",
+"Hospitalizovať. I.v. antipseudomonádový betalaktám do 60 min: nečakať na výsledky."
+],
+[
+21,
+26,
+"Nízke riziko",
+"Prvá dávka na urgente, pozorovať ≥ 4 h. Ambulantná p.o. liečba len u stabilného, so zázemím, rýchlou dostupnosťou nemocnice a súhlasom onkológa."
+]
+],
+"note": "Tu je Áno priaznivá odpoveď. Skóre nenahrádza úsudok: očakávaná neutropénia > 7 dní, akútna leukémia, pneumónia alebo orgánová dysfunkcia sú vysoké riziko pri akomkoľvek súčte.",
+"ref": "Klastersky 2000; ASCO/IDSA 2018"
+},
+{
+"id": "s39",
+"n": "Burchovo-Wartofského skóre",
+"cat": "endo",
+"use": "Pravdepodobnosť tyreotoxickej krízy",
+"items": [
+{
+"t": "Teplota",
+"o": [
+[
+"< 37,2 °C",
+0
+],
+[
+"37,2-37,7 °C",
+5
+],
+[
+"37,8-38,2 °C",
+10
+],
+[
+"38,3-38,8 °C",
+15
+],
+[
+"38,9-39,4 °C",
+20
+],
+[
+"39,5-39,9 °C",
+25
+],
+[
+"≥ 40 °C",
+30
+]
+]
+},
+{
+"t": "Centrálny nervový systém",
+"o": [
+[
+"Normálny nález",
+0
+],
+[
+"Ľahké: agitovanosť",
+10
+],
+[
+"Stredné: delírium, psychóza, extrémna letargia",
+20
+],
+[
+"Ťažké: kŕče alebo kóma",
+30
+]
+]
+},
+{
+"t": "GIT a pečeň",
+"o": [
+[
+"Normálny nález",
+0
+],
+[
+"Hnačka, nauzea, vracanie alebo bolesť brucha",
+10
+],
+[
+"Nevysvetlená žltačka",
+20
+]
+]
+},
+{
+"t": "Srdcová frekvencia za min",
+"o": [
+[
+"< 90",
+0
+],
+[
+"90-109",
+5
+],
+[
+"110-119",
+10
+],
+[
+"120-129",
+15
+],
+[
+"130-139",
+20
+],
+[
+"≥ 140",
+25
+]
+]
+},
+{
+"t": "Srdcové zlyhávanie",
+"o": [
+[
+"Žiadne",
+0
+],
+[
+"Ľahké: edémy nôh",
+5
+],
+[
+"Stredné: krepitácie obojstranne bazálne",
+10
+],
+[
+"Ťažké: pľúcny edém",
+15
+]
+]
+},
+{
+"t": "Fibrilácia predsiení",
+"o": [
+[
+"Nie",
+0
+],
+[
+"Áno",
+10
+]
+]
+},
+{
+"t": "Zistený vyvolávajúci faktor",
+"o": [
+[
+"Nie",
+0
+],
+[
+"Áno",
+10
+]
+]
+}
+],
+"res": [
+[
+0,
+24,
+"Kríza nepravdepodobná",
+"Hľadať inú príčinu. Symptomatickú tyreotoxikózu aj tak liečiť."
+],
+[
+25,
+44,
+"Hroziaca kríza",
+"Hospitalizovať a monitorovať. Pri silnom klinickom podozrení začať liečbu."
+],
+[
+45,
+140,
+"Vysoko suspektná kríza",
+"Liečiť hneď, nečakať na hormóny: betablokátor, tyreostatikum, jód o ≥ 1 h neskôr, hydrokortizón. JIS."
+]
+],
+"note": "Je senzitívne, nie špecifické: vysoko boduje aj sepsa.",
+"ref": "Burch and Wartofsky 1993; ATA 2016"
+},
+{
+"id": "s40",
+"n": "Štádium akútneho poškodenia obličiek podľa KDIGO",
+"cat": "renal",
+"use": "Závažnosť akútneho poškodenia obličiek",
+"items": [
+{
+"t": "Vybrať horšie: kreatinín alebo diuréza",
+"o": [
+[
+"Žiadne kritérium",
+0
+],
+[
+"Kreatinín 1,5-1,9-násobok východiskového, alebo vzostup ≥ 0,3 mg/dl [26,5 µmol/l] za 48 h, alebo diuréza < 0,5 ml/kg/h počas 6-12 h",
+1
+],
+[
+"Kreatinín 2,0-2,9-násobok východiskového alebo diuréza < 0,5 ml/kg/h počas ≥ 12 h",
+2
+],
+[
+"Kreatinín ≥ 3-násobok východiskového alebo ≥ 4,0 mg/dl [353,6 µmol/l], alebo dialýza, alebo diuréza < 0,3 ml/kg/h počas ≥ 24 h, alebo anúria ≥ 12 h",
+3
+]
+]
+}
+],
+"res": [
+[
+0,
+0,
+"Bez akútneho poškodenia obličiek",
+"Pri expozícii alebo oligúrii zopakovať kreatinín o 24-48 h."
+],
+[
+1,
+1,
+"Štádium 1",
+"Nájsť príčinu, upraviť objem, vysadiť nefrotoxické lieky, zopakovať kreatinín o 24 h."
+],
+[
+2,
+2,
+"Štádium 2",
+"To isté plus hospitalizácia, USG, hodinová diuréza, úprava dávok liekov."
+],
+[
+3,
+3,
+"Štádium 3",
+"Ihneď nefrológ. Overiť kritériá urgentnej dialýzy: draslík, acidóza, objemové preťaženie, urémia."
+]
+],
+"note": "Vzostup na 1,5-násobok musí byť známy alebo predpokladaný za posledných 7 dní. Pri kreatiníne ≥ 4,0 mg/dl musí byť splnené aj kritérium akútneho vzostupu.",
+"ref": "KDIGO 2012"
+}
+]

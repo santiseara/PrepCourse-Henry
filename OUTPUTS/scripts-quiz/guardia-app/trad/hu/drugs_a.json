@@ -1,0 +1,1195 @@
+[
+{
+"id": "d001",
+"n": "Adrenalin",
+"alt": "Epinefrin",
+"c": "resus",
+"amp": "1 mg/1 ml (1 mg/ml) ampulla",
+"use": "Keringésmegállás, anafilaxia, sokk",
+"dose": [
+"Keringésmegállás: 1 mg iv. 3-5 percenként",
+"Anafilaxia: 0,5 mg im. a comb középső-külső részébe, 5 percenként ismételhető",
+"Sokk vagy refrakter anafilaxia: 0,05-1 mcg/kg/perc iv. infúzió"
+],
+"dil": "Infúzió: 4 mg 5%-os glükózban, végtérfogat 250 ml (16 mcg/ml)",
+"rate": "0,05-1 mcg/kg/perc",
+"max": "Hatásig titrálva",
+"warn": "Tapintható pulzussal járó anafilaxiában az első adag im. Megtartott keringésnél az 1 mg iv. bolus halálos lehet."
+},
+{
+"id": "d002",
+"n": "Noradrenalin",
+"alt": "Norepinefrin",
+"c": "resus",
+"amp": "4 mg/4 ml (1 mg/ml) ampulla",
+"use": "Szeptikus, vazodilatációs és kardiogén sokk",
+"dose": [
+"Kezdés: 0,05-0,1 mcg/kg/perc iv.",
+"2-5 percenként titrálva, cél MAP ≥ 65 Hgmm"
+],
+"dil": "Infúzió: 8 mg 5%-os glükózban, végtérfogat 250 ml (32 mcg/ml)",
+"rate": "0,05-1 mcg/kg/perc",
+"max": "Hatásig titrálva",
+"warn": "Nézd meg, bázist vagy tartarátot jelöl a címke: 2 mg tartarát = 1 mg bázis. Jó perifériás vénán elindítható, extravasatio figyelése mellett."
+},
+{
+"id": "d003",
+"n": "Vazopresszin",
+"alt": "Argipresszin",
+"c": "resus",
+"amp": "20 NE/1 ml ampulla",
+"use": "Noradrenalinra nem reagáló szeptikus sokk",
+"dose": [
+"Adj hozzá 0,03 NE/perc iv., ha a noradrenalin eléri a 0,25-0,5 mcg/kg/perc adagot"
+],
+"dil": "Infúzió: 20 NE 0,9%-os NaCl-ban, végtérfogat 100 ml (0,2 NE/ml)",
+"rate": "0,01-0,04 NE/perc, fix adag",
+"max": "0,04 NE/perc",
+"warn": "Nem testsúlyra számolt. Nagyobb adag coronaria-, ujj- és mesenterialis ischaemiát okoz."
+},
+{
+"id": "d004",
+"n": "Dopamin",
+"alt": "",
+"c": "resus",
+"amp": "200 mg/5 ml (40 mg/ml) ampulla",
+"use": "Bradycardia hypotoniával; másodvonalbeli vazopresszor",
+"dose": [
+"Bradycardia vagy sokk: 5-20 mcg/kg/perc iv., titrálva"
+],
+"dil": "Infúzió: 400 mg 5%-os glükózban, végtérfogat 250 ml (1,6 mg/ml)",
+"rate": "5-20 mcg/kg/perc",
+"max": "20 mcg/kg/perc",
+"warn": "Több arrhythmia, mint noradrenalinnal. Kis adagban sem védi a vesét."
+},
+{
+"id": "d005",
+"n": "Dobutamin",
+"alt": "",
+"c": "resus",
+"amp": "250 mg/20 ml (12,5 mg/ml) injekciós üveg",
+"use": "Kardiogén sokk, alacsony perctérfogat",
+"dose": [
+"Kezdés: 2-5 mcg/kg/perc iv., 10 percenként titrálva"
+],
+"dil": "Infúzió: 250 mg 5%-os glükózban, végtérfogat 250 ml (1 mg/ml)",
+"rate": "2-20 mcg/kg/perc",
+"max": "20 mcg/kg/perc",
+"warn": "Vazodilatál: ha a szisztolés < 90 Hgmm, előbb noradrenalint indíts. Tachycardia és arrhythmiák."
+},
+{
+"id": "d006",
+"n": "Milrinon",
+"alt": "",
+"c": "resus",
+"amp": "10 mg/10 ml (1 mg/ml) ampulla",
+"use": "Alacsony perctérfogat, főleg béta-blokkolót szedőknél",
+"dose": [
+"0,375-0,75 mcg/kg/perc iv., általában telítő adag nélkül",
+"Súlyos vesekárosodás: kezdés 0,2 mcg/kg/perc"
+],
+"dil": "Infúzió: 20 mg (20 ml) + 80 ml 5%-os glükóz, végtérfogat 100 ml (0,2 mg/ml)",
+"rate": "0,375-0,75 mcg/kg/perc",
+"max": "0,75 mcg/kg/perc",
+"warn": "Hypotonia és arrhythmiák. Veseelégtelenségben kumulálódik, hatása órákig tart."
+},
+{
+"id": "d007",
+"n": "Levoszimendán",
+"alt": "",
+"c": "resus",
+"amp": "12,5 mg/5 ml (2,5 mg/ml) injekciós üveg",
+"use": "Akut dekompenzált szívelégtelenség alacsony perctérfogattal",
+"dose": [
+"0,1 mcg/kg/perc iv. 24 órán át",
+"Hypotonia esetén: 0,05 mcg/kg/perc"
+],
+"dil": "Infúzió: 12,5 mg 5%-os glükózban, végtérfogat 250 ml (50 mcg/ml)",
+"rate": "0,05-0,2 mcg/kg/perc",
+"max": "0,2 mcg/kg/perc 24 órán át",
+"warn": "Kerüld súlyos hypotoniában vagy ha a CrCl < 30 ml/perc. Az SBO-n hagyd el a telítő adagot. Hatása napokig tart."
+},
+{
+"id": "d008",
+"n": "Izoproterenol",
+"alt": "Izoprenalin",
+"c": "resus",
+"amp": "0,2 mg/1 ml ampulla",
+"use": "Atropinra refrakter bradycardia vagy AV-blokk; pauzafüggő torsades",
+"dose": [
+"2-10 mcg/perc iv., szívfrekvenciára titrálva"
+],
+"dil": "Infúzió: 1 mg 5%-os glükózban, végtérfogat 250 ml (4 mcg/ml)",
+"rate": "2-10 mcg/perc",
+"max": "10 mcg/perc (szakorvosi alkalmazásban legfeljebb 20 mcg/perc)",
+"warn": "Növeli a szívizom oxigénigényét: akut ischaemiában kerüld. Veleszületett hosszú QT-ben ellenjavallt."
+},
+{
+"id": "d009",
+"n": "Fenilefrin",
+"alt": "",
+"c": "resus",
+"amp": "10 mg/1 ml ampulla",
+"use": "Anesztézia vagy vazodilatáció okozta hypotonia, áthidalás noradrenalinig",
+"dose": [
+"Bolus: 50-200 mcg iv. 2-5 percenként",
+"Infúzió: 10-200 mcg/perc iv."
+],
+"dil": "10 mg 0,9%-os NaCl-ban, végtérfogat 100 ml (100 mcg/ml), bolushoz vagy infúzióhoz",
+"rate": "Bolus 20-30 mp alatt. Infúzió 10-200 mcg/perc",
+"max": "200 mcg/perc",
+"warn": "Az ampulla a bolusadag 100-szorosa: hígítatlanul soha ne add. Reflexes bradycardia."
+},
+{
+"id": "d010",
+"n": "Atropin",
+"alt": "",
+"c": "resus",
+"amp": "1 mg/1 ml ampulla (0,5 mg/1 ml is van)",
+"use": "Tünetes bradycardia, szerves foszfát mérgezés",
+"dose": [
+"Bradycardia: 1 mg iv. 3-5 percenként",
+"Szerves foszfát: 1-3 mg iv., az adagot 5 percenként duplázd, amíg a tüdő fel nem tisztul"
+],
+"dil": "Hígítatlanul",
+"rate": "Gyors iv. bolus",
+"max": "3 mg bradycardiában; szerves foszfátnál nincs maximum",
+"warn": "Infranodalis blokkban és szívtranszplantáltnál hatástalan: pacemaker kell. < 0,5 mg adag tovább lassíthatja a szívet."
+},
+{
+"id": "d011",
+"n": "Nátrium-hidrogén-karbonát",
+"alt": "",
+"c": "resus",
+"amp": "8,4% 50 ml (50 mEq, 1 mEq/ml) injekciós üveg",
+"use": "Triciklikus túladagolás széles QRS-sel, hyperkalaemia acidosissal, súlyos metabolikus acidosis",
+"dose": [
+"Triciklikus túladagolás: 1-2 mEq/kg iv. bolus, ismételd, amíg QRS < 100 ms vagy pH 7,50-7,55",
+"pH ≤ 7,20 akut vesekárosodással: 60-125 mEq iv. 30 perc alatt, ismétlés vérgáz szerint"
+],
+"dil": "Bolus: hígítatlanul. Acidosisban: 1:1 hígítás injekcióhoz való vízzel (4,2%). Infúzió: 150 mEq (150 ml) + 850 ml 5%-os glükóz, végtérfogat 1 liter (150 mEq/l)",
+"rate": "Bolus 1-5 perc alatt. Infúzió 150-250 ml/óra",
+"max": "pH 7,55-nél állítsd le",
+"warn": "Hypokalaemia, hypocalcaemia, nátriumterhelés. Soha ne menjen egy szereléken kalciummal vagy katekolaminnal. Megfelelő ventiláció szükséges."
+},
+{
+"id": "d012",
+"n": "Amiodaron",
+"alt": "",
+"c": "cardio",
+"amp": "150 mg/3 ml (50 mg/ml) ampulla",
+"use": "VF vagy pulzus nélküli VT, stabil VT, pitvarfibrilláció szívelégtelenségben",
+"dose": [
+"Keringésmegállás: 300 mg iv. bolus a 3. sokk után, majd 150 mg az 5. után",
+"Stabil arrhythmia: 150 mg iv. 10 perc alatt, ismételhető, majd 1 mg/perc 6 órán át, ezután 0,5 mg/perc 18 órán át"
+],
+"dil": "Telítés: 150 mg 100 ml 5%-os glükózban. Infúzió: 900 mg 5%-os glükózban, végtérfogat 500 ml (1,8 mg/ml)",
+"rate": "Telítés legalább 10 perc alatt. Majd 1 mg/perc, ezután 0,5 mg/perc",
+"max": "2,2 g 24 óra alatt",
+"warn": "Csak 5%-os glükózban. Ellenjavallt preexcitált pitvarfibrillációban és torsades esetén. Gyorsan adva hypotonia. Phlebitis: tartós adásnál centrális véna."
+},
+{
+"id": "d013",
+"n": "Adenozin",
+"alt": "",
+"c": "cardio",
+"amp": "6 mg/2 ml (3 mg/ml) injekciós üveg",
+"use": "Szabályos, keskeny QRS-ű supraventricularis tachycardia",
+"dose": [
+"6 mg iv. gyors bolus",
+"Ha 1-2 perc alatt nincs válasz: 12 mg, a 12 mg egyszer ismételhető"
+],
+"dil": "Hígítatlanul, utána azonnal 20 ml 0,9%-os NaCl átmosás",
+"rate": "1-2 mp alatti bolus nagy, proximalis vénába",
+"max": "12 mg adagonként (egyes ajánlásokban 18 mg)",
+"warn": "Ellenjavallt súlyos asthmában és szabálytalan széles QRS-ű tachycardiában. Kezdj 3 mg-mal dipiridamol, karbamazepin, szívtranszplantáció vagy centrális véna esetén."
+},
+{
+"id": "d014",
+"n": "Lidokain",
+"alt": "Lignokain",
+"c": "cardio",
+"amp": "2% (20 mg/ml) ampulla, tartósítószer-mentes",
+"use": "VF vagy pulzus nélküli VT, stabil kamrai tachycardia, helyi érzéstelenítés",
+"dose": [
+"Keringésmegállás: 1-1,5 mg/kg iv., majd 0,5-0,75 mg/kg 5-10 percenként",
+"Stabil VT: 1-1,5 mg/kg iv. 2-3 perc alatt, majd 1-4 mg/perc",
+"Helyi: legfeljebb 4,5 mg/kg önmagában, 7 mg/kg adrenalinnal"
+],
+"dil": "Bolus: hígítatlanul. Infúzió: 1 g 5%-os glükózban, végtérfogat 250 ml (4 mg/ml)",
+"rate": "1-4 mg/perc",
+"max": "3 mg/kg iv. összes bolus; helyileg 300 mg önmagában, 500 mg adrenalinnal",
+"warn": "Az adrenalintartalmú kiszerelést soha ne add iv. Száj körüli zsibbadás, aluszékonyság vagy görcs → állítsd le: toxicitás."
+},
+{
+"id": "d015",
+"n": "Prokainamid",
+"alt": "",
+"c": "cardio",
+"amp": "1 g/10 ml (100 mg/ml) injekciós üveg",
+"use": "Stabil monomorf VT, preexcitált pitvarfibrilláció",
+"dose": [
+"10-17 mg/kg iv., 20-50 mg/perc sebességgel",
+"Majd 1-4 mg/perc"
+],
+"dil": "1 g 0,9%-os NaCl-ban, végtérfogat 100 ml (10 mg/ml)",
+"rate": "20-50 mg/perc (2-5 ml/perc)",
+"max": "17 mg/kg",
+"warn": "Állítsd le, ha a QRS > 50%-kal szélesedik, hypotonia lép fel vagy az arrhythmia megszűnik. Kerüld hosszú QT-ben és szívelégtelenségben."
+},
+{
+"id": "d016",
+"n": "Digoxin",
+"alt": "",
+"c": "cardio",
+"amp": "0,5 mg/2 ml (0,25 mg/ml) ampulla",
+"use": "Gyors kamrai válaszú pitvarfibrilláció szívelégtelenséggel vagy alacsony vérnyomással",
+"dose": [
+"0,5 mg iv., majd 0,25 mg iv. 6 óránként",
+"Idős vagy vesekárosodott beteg: felezd az adagot"
+],
+"dil": "0,5 mg 50 ml 0,9%-os NaCl-ban",
+"rate": "15-30 perc alatt",
+"max": "1,5 mg 24 óra alatt",
+"warn": "Előbb rendezd a K⁺- és Mg²⁺-szintet. Hatása órák múlva kezdődik. Preexcitált pitvarfibrillációban ellenjavallt."
+},
+{
+"id": "d017",
+"n": "Metoprolol",
+"alt": "",
+"c": "cardio",
+"amp": "5 mg/5 ml (1 mg/ml) ampulla",
+"use": "Pitvarfibrilláció vagy pitvari flutter, supraventricularis tachycardia",
+"dose": [
+"2,5-5 mg iv. 2 perc alatt, 5 percenként ismételhető"
+],
+"dil": "Hígítatlanul",
+"rate": "5 mg-onként 2-5 perc alatt",
+"max": "15 mg iv.",
+"warn": "Kerüld dekompenzált szívelégtelenségben, asthmában, AV-blokkban, sokkban vagy preexcitált pitvarfibrillációban. Ne kombináld iv. verapamillal vagy diltiazemmel."
+},
+{
+"id": "d018",
+"n": "Eszmolol",
+"alt": "",
+"c": "cardio",
+"amp": "100 mg/10 ml (10 mg/ml) injekciós üveg; 2500 mg/250 ml infúziós zsák",
+"use": "Aortadissectio, supraventricularis tachycardia, hypertensiv vészhelyzet",
+"dose": [
+"Telítés: 500 mcg/kg iv. 1 perc alatt",
+"Majd 50 mcg/kg/perc, 4-5 percenként 50-nel emelve"
+],
+"dil": "Infúzió: 2500 mg 250 ml-ben, felhasználásra kész zsák (10 mg/ml)",
+"rate": "50-300 mcg/kg/perc",
+"max": "200 mcg/kg/perc frekvenciakontrollra, 300 mcg/kg/perc hypertoniában",
+"warn": "Dissectióban minden vazodilatátor előtt add. A hypotonia a leállítás után 10-30 perccel rendeződik. Ha nincs, labetalol."
+},
+{
+"id": "d019",
+"n": "Propranolol",
+"alt": "",
+"c": "cardio",
+"amp": "1 mg/1 ml ampulla; 40 mg tabletta",
+"use": "Thyreotoxicus krízis, thyreotoxicus tachycardia",
+"dose": [
+"Thyreotoxicus krízis: 60-80 mg po. 4-6 óránként",
+"Ha po. nem adható: 0,5-1 mg lassan iv., szükség esetén 5 percenként ismételhető"
+],
+"dil": "Hígítatlanul",
+"rate": "Iv. legfeljebb 1 mg/perc",
+"max": "Iv. kezdetben 3 mg, EKG-monitorozás mellett",
+"warn": "Asthmában ellenjavallt. Alacsony perctérfogatú szívelégtelenségben inkább eszmolol az ITO-n."
+},
+{
+"id": "d020",
+"n": "Diltiazem",
+"alt": "",
+"c": "cardio",
+"amp": "25 mg/5 ml (5 mg/ml) injekciós üveg",
+"use": "Pitvarfibrilláció vagy pitvari flutter, supraventricularis tachycardia",
+"dose": [
+"0,25 mg/kg iv. 2 perc alatt",
+"Szükség esetén 15 perc múlva: 0,35 mg/kg iv. 2 perc alatt",
+"Majd 5-15 mg/óra"
+],
+"dil": "Bolus: hígítatlanul. Infúzió: 125 mg (25 ml) + 100 ml 5%-os glükóz, végtérfogat 125 ml (1 mg/ml)",
+"rate": "5-15 mg/óra",
+"max": "15 mg/óra, legfeljebb 24 órán át",
+"warn": "Ellenjavallt csökkent ejekciós frakciónál, preexcitált PF-ben és széles QRS-ű tachycardiában. Ha iv. nem elérhető, verapamil vagy metoprolol."
+},
+{
+"id": "d021",
+"n": "Verapamil",
+"alt": "",
+"c": "cardio",
+"amp": "5 mg/2 ml (2,5 mg/ml) ampulla",
+"use": "Supraventricularis tachycardia, pitvarfibrilláció szívelégtelenség nélkül",
+"dose": [
+"2,5-5 mg iv. 2 perc alatt",
+"15-30 perc múlva 5-10 mg ismételhető"
+],
+"dil": "Hígítatlanul",
+"rate": "2 perc alatt; időseknél 3 perc alatt",
+"max": "20 mg",
+"warn": "Soha széles QRS-ű tachycardiában, csökkent ejekciós frakciónál, preexcitált PF-ben vagy iv. béta-blokkoló után: keringésmegállás."
+},
+{
+"id": "d022",
+"n": "Nitroglicerin",
+"alt": "Gliceril-trinitrát",
+"c": "cardio",
+"amp": "50 mg/10 ml (5 mg/ml) ampulla; 0,4 mg sublingualis",
+"use": "Akut tüdőödéma, ischaemiás mellkasi fájdalom, hypertensiv vészhelyzet",
+"dose": [
+"Sublingualis: 0,4 mg 5 percenként, legfeljebb 3 adag",
+"Iv.: kezdés 10 mcg/perc, 5 percenként 5-20 mcg/perc emelés"
+],
+"dil": "Infúzió: 50 mg 5%-os glükózban, végtérfogat 250 ml (200 mcg/ml)",
+"rate": "5-200 mcg/perc",
+"max": "200 mcg/perc",
+"warn": "Ellenjavallt jobb kamrai infarctusban, ha a szisztolés < 90 Hgmm, súlyos aortastenosisban, szildenafil után 24 órán, tadalafil után 48 órán belül."
+},
+{
+"id": "d023",
+"n": "Nátrium-nitroprusszid",
+"alt": "",
+"c": "cardio",
+"amp": "50 mg/2 ml injekciós üveg",
+"use": "Hypertensiv vészhelyzet, ha más nem elérhető",
+"dose": [
+"Kezdés 0,3 mcg/kg/perc iv., 5 percenként 0,5 mcg/kg/perc emelés"
+],
+"dil": "Infúzió: 50 mg 5%-os glükózban, végtérfogat 250 ml (200 mcg/ml), fénytől védve",
+"rate": "0,3-5 mcg/kg/perc",
+"max": "10 mcg/kg/perc, legfeljebb 10 percig",
+"warn": "Fénytől védd. Cianidtoxicitás nagy adagnál, vese- vagy májelégtelenségben. Kerüld emelkedett koponyaűri nyomásban, coronariaischaemiában és terhességben."
+},
+{
+"id": "d024",
+"n": "Labetalol",
+"alt": "",
+"c": "cardio",
+"amp": "100 mg/20 ml (5 mg/ml) ampulla",
+"use": "Hypertensiv vészhelyzet, stroke, praeeclampsia, aortadissectio",
+"dose": [
+"10-20 mg iv. 2 perc alatt, majd 20-80 mg 10 percenként",
+"Vagy infúzió 2 mg/perc, titrálás 0,5-8 mg/perc"
+],
+"dil": "Bolus: hígítatlanul. Infúzió: 200 mg (40 ml) + 160 ml 5%-os glükóz, végtérfogat 200 ml (1 mg/ml)",
+"rate": "0,5-8 mg/perc",
+"max": "300 mg kumulatív",
+"warn": "Ellenjavallt asthmában, AV-blokkban, bradycardiában, akut szívelégtelenségben és kokainmérgezésben. Ha nincs, urapidil vagy nikardipin."
+},
+{
+"id": "d025",
+"n": "Nikardipin",
+"alt": "",
+"c": "cardio",
+"amp": "25 mg/10 ml (2,5 mg/ml) ampulla",
+"use": "Hypertensiv vészhelyzet, stroke, praeeclampsia",
+"dose": [
+"Kezdés 5 mg/óra iv., 5-15 percenként 2,5 mg/óra emelés"
+],
+"dil": "Infúzió: 25 mg 5%-os glükózban, végtérfogat 250 ml (0,1 mg/ml)",
+"rate": "3-15 mg/óra",
+"max": "15 mg/óra",
+"warn": "Súlyos aortastenosisban ellenjavallt. Reflexes tachycardia: dissectióban előbb béta-blokkoló. Phlebitis."
+},
+{
+"id": "d026",
+"n": "Urapidil",
+"alt": "",
+"c": "cardio",
+"amp": "50 mg/10 ml (5 mg/ml) ampulla",
+"use": "Hypertensiv vészhelyzet, stroke",
+"dose": [
+"12,5-25 mg iv. 20 mp alatt, szükség esetén 5 perc múlva ismételhető",
+"Majd fenntartó 9 mg/óra (tartomány 5-40 mg/óra)"
+],
+"dil": "Bolus: hígítatlanul. Infúzió: 100 mg (20 ml) + 30 ml 0,9%-os NaCl, végtérfogat 50 ml (2 mg/ml)",
+"rate": "5-40 mg/óra",
+"max": "A koncentráció legfeljebb 4 mg/ml",
+"warn": "Két bolus között várj 5 percet: késői hypotonia. Aortaisthmus-stenosisban ellenjavallt. Nem mindenhol kapható: labetalol."
+},
+{
+"id": "d027",
+"n": "Hidralazin",
+"alt": "",
+"c": "cardio",
+"amp": "20 mg/1 ml ampulla",
+"use": "Súlyos hypertonia terhességben",
+"dose": [
+"5 mg iv. 2 perc alatt, majd 5-10 mg 20 percenként"
+],
+"dil": "20 mg 0,9%-os NaCl-ban, végtérfogat 20 ml (1 mg/ml)",
+"rate": "Legalább 2 perc alatt",
+"max": "20 mg, utána válts gyógyszert",
+"warn": "Kiszámíthatatlan, késői hypotonia. Reflexes tachycardia: kerüld coronariabetegségben és aortadissectióban."
+},
+{
+"id": "d028",
+"n": "Fentolamin",
+"alt": "",
+"c": "cardio",
+"amp": "5 mg porampulla vagy 10 mg/1 ml ampulla",
+"use": "Phaeochromocytoma-krízis, kokain okozta hypertonia, vazopresszor-extravasatio",
+"dose": [
+"Krízis: 1-5 mg iv., 5-15 percenként ismételhető",
+"Extravasatio: 5-10 mg a területbe infiltrálva 12 órán belül"
+],
+"dil": "Krízis: hígítás 1 mg/ml-re 0,9%-os NaCl-dal. Extravasatio: 5-10 mg 10 ml 0,9%-os NaCl-ban",
+"rate": "Iv. bolus 1 perc alatt",
+"max": "15 mg adagonként",
+"warn": "Tachycardia és hypotonia. Phaeochromocytomában alfa-blokád előtt soha ne adj béta-blokkolót."
+},
+{
+"id": "d029",
+"n": "Kaptopril",
+"alt": "",
+"c": "cardio",
+"amp": "25 mg tabletta",
+"use": "Súlyosan magas vérnyomás szervkárosodás nélkül",
+"dose": [
+"25 mg po., szükség esetén 1-2 óra múlva ismételhető"
+],
+"dil": "Po.",
+"rate": "",
+"max": "50 mg az első órákban",
+"warn": "Ellenjavallt terhességben, korábbi angiooedema és kétoldali veseartéria-stenosis esetén. Ne törekedj normális vérnyomásra az SBO-n."
+},
+{
+"id": "d030",
+"n": "Amlodipin",
+"alt": "",
+"c": "cardio",
+"amp": "5 mg tabletta; 10 mg tabletta",
+"use": "Súlyosan magas vérnyomás szervkárosodás nélkül, kezelés indítása vagy újraindítása",
+"dose": [
+"5 mg po. naponta egyszer; esendő időseknél 2,5 mg"
+],
+"dil": "Po.",
+"rate": "",
+"max": "10 mg/nap",
+"warn": "Hatása lassan, órák alatt alakul ki: az SBO-n ne ismételd gyors hatást várva. Bokaödéma."
+},
+{
+"id": "d031",
+"n": "Furoszemid",
+"alt": "",
+"c": "cardio",
+"amp": "20 mg/2 ml (10 mg/ml) ampulla",
+"use": "Akut tüdőödéma, volumenterhelés",
+"dose": [
+"Diuretikumot nem szed: 20-40 mg iv.",
+"Po. kacsdiuretikumot szed: ugyanaz a teljes napi adag iv., vagy legfeljebb 2,5-szerese",
+"Gyenge válasz esetén: dupla adag vagy 5-40 mg/óra"
+],
+"dil": "Bolus: hígítatlanul. Infúzió: 200 mg (20 ml) + 180 ml 0,9%-os NaCl, végtérfogat 200 ml (1 mg/ml)",
+"rate": "Nagy adagnál iv. legfeljebb 4 mg/perc; infúzió 5-40 mg/óra",
+"max": "600 mg/nap",
+"warn": "Gyors, nagy adag → ototoxicitás. Hypertensiv tüdőödémában előbb nitrátot adj. Ellenőrizd a K⁺- és Mg²⁺-szintet."
+},
+{
+"id": "d032",
+"n": "Ketamin",
+"alt": "",
+"c": "airway",
+"amp": "500 mg/10 ml (50 mg/ml) injekciós üveg",
+"use": "Intubálás sokkban vagy asthmában, procedurális szedálás, analgézia, súlyos agitatio",
+"dose": [
+"Intubálás: 1-2 mg/kg iv.; sokkban 0,5-1 mg/kg",
+"Procedurális szedálás: 1 mg/kg iv., majd 0,25-0,5 mg/kg",
+"Analgézia: 0,1-0,3 mg/kg iv. 10-15 perc alatt",
+"Agitatio: 4 mg/kg im."
+],
+"dil": "Bolus: hígítás 10 mg/ml-re 0,9%-os NaCl-dal. Infúzió: 500 mg 0,9%-os NaCl-ban, végtérfogat 250 ml (2 mg/ml)",
+"rate": "Szedáló bolus 1 perc alatt; analgézia 10-15 perc alatt; infúzió 0,1-2 mg/kg/óra",
+"max": "Im. 5 mg/kg",
+"warn": "Nézd meg az üveget: 10, 50 és 100 mg/ml is létezik. Gyors bolus → apnoe. Laryngospasmus, ébredési reakciók, hányás."
+},
+{
+"id": "d033",
+"n": "Etomidát",
+"alt": "",
+"c": "airway",
+"amp": "20 mg/10 ml (2 mg/ml) ampulla",
+"use": "Instabil beteg intubálása",
+"dose": [
+"Intubálás: 0,3 mg/kg iv.",
+"Sokk: 0,15-0,2 mg/kg iv."
+],
+"dil": "Hígítatlanul",
+"rate": "30-60 mp alatt",
+"max": "",
+"warn": "Csak egyszeri adag: mellékvese-szuppresszió. Myoclonus. Nincs analgetikus hatása. Ha nincs, ketamin."
+},
+{
+"id": "d034",
+"n": "Propofol",
+"alt": "",
+"c": "airway",
+"amp": "200 mg/20 ml (10 mg/ml) ampulla; 1000 mg/100 ml injekciós üveg",
+"use": "Procedurális szedálás, intubálás utáni szedálás, refrakter status epilepticus",
+"dose": [
+"Procedurális szedálás: 0,5-1 mg/kg iv., majd 0,25-0,5 mg/kg 1-3 percenként",
+"Intubálás stabil betegnél: 1,5-2 mg/kg iv.",
+"Lélegeztetett: 0,3-4 mg/kg/óra"
+],
+"dil": "Infúzió: 1000 mg 100 ml-ben, hígítatlan 1%-os emulzió (10 mg/ml)",
+"rate": "0,3-4 mg/kg/óra",
+"max": "4 mg/kg/óra tartós infúzióban",
+"warn": "Hypotonia és apnoe: idősnél vagy sokkban felezd az adagot. Nincs analgetikus hatása. A felbontott üveget 12 óra után dobd ki."
+},
+{
+"id": "d035",
+"n": "Midazolám",
+"alt": "",
+"c": "airway",
+"amp": "15 mg/3 ml (5 mg/ml) ampulla; 5 mg/5 ml (1 mg/ml) ampulla",
+"use": "Status epilepticus, szedálás, agitatio",
+"dose": [
+"Görcsroham véna nélkül: 10 mg im. (> 40 kg)",
+"Procedurális szedálás: 1-2 mg iv. 2-3 percenként",
+"Lélegeztetett: 0,02-0,1 mg/kg/óra"
+],
+"dil": "Bolus: hígítás 1 mg/ml-re. Infúzió: 50 mg 0,9%-os NaCl-ban, végtérfogat 50 ml (1 mg/ml)",
+"rate": "Bolus 2 perc alatt; infúzió 0,02-0,1 mg/kg/óra",
+"max": "Szedálásra összesen kb. 5 mg; 2,5-3,5 mg, ha > 60 éves",
+"warn": "Két hasonló kinézetű hatáserősség: 1 és 5 mg/ml. Légzésdepresszió, opioiddal fokozott. Időseknél felezd az adagot."
+},
+{
+"id": "d036",
+"n": "Fentanil",
+"alt": "",
+"c": "airway",
+"amp": "500 mcg/10 ml (50 mcg/ml) ampulla; 100 mcg/2 ml ampulla",
+"use": "Súlyos fájdalom, procedurális szedálás, intubálás utáni szedálás",
+"dose": [
+"Fájdalom: 0,5-1 mcg/kg iv. 5-10 percenként",
+"Intubálás: 1-3 mcg/kg iv., 3 perccel előtte",
+"Lélegeztetett: 0,5-5 mcg/kg/óra"
+],
+"dil": "Bolus: hígítatlanul. Infúzió: 500 mcg (10 ml) + 40 ml 0,9%-os NaCl, végtérfogat 50 ml (10 mcg/ml)",
+"rate": "Bolus 1-2 perc alatt; infúzió 0,5-5 mcg/kg/óra",
+"max": "Hatásig titrálva",
+"warn": "Mikrogramm, nem milligramm. Gyors, nagy adag → mellkasfali rigiditás. Legyen kéznél naloxon és ballonmaszk."
+},
+{
+"id": "d037",
+"n": "Szukcinilkolin",
+"alt": "Szuxametónium",
+"c": "airway",
+"amp": "100 mg/2 ml (50 mg/ml) ampulla; 200 mg/10 ml injekciós üveg",
+"use": "Gyors szekvenciájú intubálás",
+"dose": [
+"1-1,5 mg/kg iv.",
+"Ha nincs véna: 3-4 mg/kg im."
+],
+"dil": "Hígítatlanul",
+"rate": "Gyors iv. bolus",
+"max": "150 mg im.",
+"warn": "Ellenjavallt: hyperkalaemia, > 24-72 órás égés vagy crush sérülés, denervatio, myopathia, malignus hyperthermia. Ilyenkor rokurónium."
+},
+{
+"id": "d038",
+"n": "Rokurónium",
+"alt": "",
+"c": "airway",
+"amp": "50 mg/5 ml (10 mg/ml) injekciós üveg",
+"use": "Gyors szekvenciájú intubálás, lélegeztetett beteg relaxálása",
+"dose": [
+"Intubálás: 1,2 mg/kg iv. (ideális testsúly)",
+"Ismétlés: 0,1-0,2 mg/kg iv."
+],
+"dil": "Hígítatlanul",
+"rate": "Gyors iv. bolus",
+"max": "",
+"warn": "45-90 percre bénít: azonnal kezdj szedálást és analgéziát. A relaxált beteg ébren lehet."
+},
+{
+"id": "d039",
+"n": "Szugammadex",
+"alt": "",
+"c": "airway",
+"amp": "200 mg/2 ml (100 mg/ml) injekciós üveg",
+"use": "Rokurónium vagy vekurónium felfüggesztése",
+"dose": [
+"Azonnali felfüggesztés 1,2 mg/kg rokurónium után: 16 mg/kg iv.",
+"Mély blokk: 4 mg/kg iv.",
+"Közepes blokk: 2 mg/kg iv."
+],
+"dil": "Hígítatlanul",
+"rate": "Iv. bolus 10 mp alatt",
+"max": "16 mg/kg",
+"warn": "Bradycardia és anafilaxia. A sikertelen légútbiztosítást nem oldja meg. 7 napig csökkenti a hormonális fogamzásgátló hatását."
+},
+{
+"id": "d040",
+"n": "Dexmedetomidin",
+"alt": "",
+"c": "airway",
+"amp": "200 mcg/2 ml (100 mcg/ml) injekciós üveg",
+"use": "Enyhe szedálás, agitatio noninvazív lélegeztetés alatt",
+"dose": [
+"0,2-1,4 mcg/kg/óra iv., általában telítő adag nélkül"
+],
+"dil": "Infúzió: 400 mcg 0,9%-os NaCl-ban, végtérfogat 100 ml (4 mcg/ml)",
+"rate": "0,2-1,4 mcg/kg/óra",
+"max": "1,4 mcg/kg/óra",
+"warn": "Bradycardia és hypotonia. Relaxált betegnél önmagában nem elég szedálásra."
+},
+{
+"id": "d041",
+"n": "Paracetamol",
+"alt": "Acetaminofen",
+"c": "pain",
+"amp": "1 g/100 ml (10 mg/ml) injekciós üveg; 500 mg tabletta",
+"use": "Fájdalom, láz",
+"dose": [
+"1 g iv. vagy po. 6-8 óránként",
+"Ha < 50 kg: 15 mg/kg iv. 6 óránként"
+],
+"dil": "Felhasználásra kész",
+"rate": "Iv. 15 perc alatt",
+"max": "4 g/nap; alultápláltság, alkoholfogyasztás vagy májbetegség esetén legfeljebb 3 g/nap",
+"warn": "Add össze az összes forrást, a megfázás elleni és kombinált szereket is. A mg és a ml felcserélése 10-szeres hibát okoz."
+},
+{
+"id": "d042",
+"n": "Metamizol",
+"alt": "Metamizol-nátrium",
+"c": "pain",
+"amp": "2 g/5 ml (400 mg/ml) ampulla",
+"use": "Súlyos fájdalom, vesekólika, más szerre nem reagáló láz",
+"dose": [
+"1-2 g iv. vagy im. 8 óránként"
+],
+"dil": "1-2 g 100 ml 0,9%-os NaCl-ban",
+"rate": "15-20 perc alatt",
+"max": "4 g/nap",
+"warn": "Több országban betiltott vagy nem kapható: agranulocytosis. Kerüld korábbi vérképzőszervi károsodás esetén és terhességben. Gyors beadás → hypotonia."
+},
+{
+"id": "d043",
+"n": "Ibuprofén",
+"alt": "",
+"c": "pain",
+"amp": "400 mg tabletta; 600 mg tabletta",
+"use": "Enyhe-közepes fájdalom, pericarditis",
+"dose": [
+"Fájdalom: 400 mg po. 6-8 óránként",
+"Pericarditis: 600 mg po. 8 óránként"
+],
+"dil": "Po.",
+"rate": "",
+"max": "2,4 g/nap",
+"warn": "Kerüld veseelégtelenségben, GI vérzésben, antikoaguláns mellett, szívelégtelenségben és a terhesség 20. hetétől. Pericarditisben adj mellé protonpumpagátlót."
+},
+{
+"id": "d044",
+"n": "Ketorolak",
+"alt": "",
+"c": "pain",
+"amp": "30 mg/1 ml ampulla",
+"use": "Vesekólika, közepes-súlyos fájdalom",
+"dose": [
+"10-15 mg iv. 6 óránként",
+"Vagy 30 mg im. egyszeri adag; 15 mg, ha ≥ 65 éves vagy < 50 kg"
+],
+"dil": "Hígítatlanul vagy 50 ml 0,9%-os NaCl-ban",
+"rate": "Iv. legalább 15 mp alatt",
+"max": "90 mg/nap; 60 mg/nap, ha ≥ 65 éves vagy < 50 kg. Legfeljebb 5 napig",
+"warn": "Iv. 15 mg felett nem csillapít jobban. Ellenjavallt veseelégtelenségben, vérzésveszélyben, peptikus fekélyben és terhességben."
+},
+{
+"id": "d045",
+"n": "Diklofenák",
+"alt": "",
+"c": "pain",
+"amp": "75 mg/3 ml ampulla; 50 mg tabletta",
+"use": "Vesekólika, mozgásszervi fájdalom",
+"dose": [
+"75 mg mélyen im. egyszer, 6 óra múlva ismételhető",
+"50 mg po. 8-12 óránként"
+],
+"dil": "Hígítatlanul, im.",
+"rate": "",
+"max": "150 mg/nap",
+"warn": "Ellenjavallt ischaemiás szívbetegségben, szívelégtelenségben, stroke-ban, veseelégtelenségben, aktív fekélyben és a terhesség 20. hetétől. Csak mélyen a farizomba."
+},
+{
+"id": "d046",
+"n": "Morfin",
+"alt": "",
+"c": "pain",
+"amp": "10 mg/1 ml ampulla",
+"use": "Súlyos fájdalom",
+"dose": [
+"0,05-0,1 mg/kg iv., majd 2-3 mg 5-10 percenként a fájdalom csillapodásáig",
+"Idős vagy esendő: 1-2 mg iv. adagonként"
+],
+"dil": "10 mg 0,9%-os NaCl-ban, végtérfogat 10 ml (1 mg/ml)",
+"rate": "2-5 perc alatt",
+"max": "Hatásig titrálva",
+"warn": "Veseelégtelenségben kumulálódik: adj fentanilt. Hypotonia, hányás. Legyen kéznél naloxon."
+},
+{
+"id": "d047",
+"n": "Tramadol",
+"alt": "",
+"c": "pain",
+"amp": "100 mg/2 ml (50 mg/ml) ampulla; 50 mg kapszula",
+"use": "Közepes fájdalom",
+"dose": [
+"50-100 mg iv. vagy po. 6-8 óránként"
+],
+"dil": "100 mg 100 ml 0,9%-os NaCl-ban",
+"rate": "20-30 perc alatt",
+"max": "400 mg/nap; 300 mg/nap, ha > 75 éves",
+"warn": "Csökkenti a görcsküszöböt. Szerotonin-szindróma SSRI vagy MAO-gátló mellett. Hypoglykaemia. Gyorsan adva hányás."
+},
+{
+"id": "d048",
+"n": "Butilszkopolamin",
+"alt": "Hioszcin-butilbromid",
+"c": "pain",
+"amp": "20 mg/1 ml ampulla",
+"use": "Epeúti, bél- vagy hólyagspasmus",
+"dose": [
+"20 mg iv. vagy im., szükség esetén 30 perc múlva ismételhető"
+],
+"dil": "Hígítatlanul vagy 50 ml 0,9%-os NaCl-ban",
+"rate": "Lassan iv., 2-5 perc alatt",
+"max": "100 mg/nap",
+"warn": "Tachycardia, vizeletretenció, glaucoma. Szívbetegségben óvatosan. Ne keverd össze a szkopolamin-hidrobromiddal."
+},
+{
+"id": "d049",
+"n": "Bupivakain",
+"alt": "",
+"c": "pain",
+"amp": "0,5% (5 mg/ml) injekciós üveg",
+"use": "Idegblokádok, tartós helyi érzéstelenítés",
+"dose": [
+"Infiltráció vagy blokád: legfeljebb 2 mg/kg"
+],
+"dil": "Hígítatlanul, vagy 0,25%-ra hígítva 0,9%-os NaCl-dal",
+"rate": "Lassú befecskendezés, 3-5 ml-enként aspirálva",
+"max": "2 mg/kg, legfeljebb 150 mg",
+"warn": "Soha ne iv.: refrakter keringésmegállás. Legyen elérhető 20%-os lipidemulzió. 0,5% = 5 mg/ml."
+},
+{
+"id": "d050",
+"n": "Kolchicin",
+"alt": "",
+"c": "pain",
+"amp": "0,5 mg vagy 0,6 mg tabletta",
+"use": "Akut pericarditis, köszvényes roham",
+"dose": [
+"Pericarditis: 0,5 mg po. 12 óránként 3 hónapig; naponta egyszer, ha < 70 kg",
+"Köszvény: 1 mg po., majd 1 óra múlva 0,5 mg"
+],
+"dil": "Po.",
+"rate": "",
+"max": "Köszvényben 1,5 mg az első napon (0,6 mg-os tablettával 1,8 mg)",
+"warn": "Túladagolása halálos. Klaritromicinnel, azolokkal vagy ciklosporinnal veszélyes. Kerüld, ha a CrCl < 30 ml/perc."
+},
+{
+"id": "d051",
+"n": "Lorazepám",
+"alt": "",
+"c": "neuro",
+"amp": "4 mg/1 ml ampulla (2 mg/ml is van)",
+"use": "Status epilepticus, alkoholmegvonás, agitatio",
+"dose": [
+"Status epilepticus: 4 mg iv. (0,1 mg/kg), 5-10 perc múlva egyszer ismételhető",
+"Agitatio vagy megvonás: 1-2 mg iv. vagy po."
+],
+"dil": "1:1 hígítás 0,9%-os NaCl-dal",
+"rate": "Legfeljebb 2 mg/perc",
+"max": "4 mg adagonként, status epilepticusban 8 mg",
+"warn": "Leggyakoribb hiba az aluldozírozás status epilepticusban. Ha nincs injekciós forma, diazepám iv. vagy midazolám im."
+},
+{
+"id": "d052",
+"n": "Diazepám",
+"alt": "",
+"c": "neuro",
+"amp": "10 mg/2 ml (5 mg/ml) ampulla",
+"use": "Status epilepticus, alkoholmegvonás",
+"dose": [
+"Status epilepticus: 10 mg iv. (0,15-0,2 mg/kg), 5 perc múlva egyszer ismételhető",
+"Alkoholmegvonás: 10 mg iv. vagy po., tünetek szerint ismételve"
+],
+"dil": "Hígítatlanul; ne keverd más gyógyszerrel",
+"rate": "Legfeljebb 5 mg/perc",
+"max": "10 mg adagonként; 20 mg status epilepticusban",
+"warn": "Görcsrohamban ne im.: kiszámíthatatlan felszívódás. Rövid antikonvulzív hatás: telíts második szerrel. Cirrhosisban inkább lorazepám."
+},
+{
+"id": "d053",
+"n": "Levetiracetám",
+"alt": "",
+"c": "neuro",
+"amp": "500 mg/5 ml (100 mg/ml) injekciós üveg",
+"use": "Status epilepticus benzodiazepin után",
+"dose": [
+"Status epilepticus: 60 mg/kg iv. egyszer",
+"Fenntartás: 500-1500 mg iv. vagy po. 12 óránként"
+],
+"dil": "Az adag 100 ml 0,9%-os NaCl-ban",
+"rate": "Telítés statusban 10 perc alatt; fenntartás 15 perc alatt",
+"max": "4500 mg",
+"warn": "Ne adj mindenkinek 1 g-ot: az aluldozírozás. Veseelégtelenségben csökkentsd a fenntartó adagot."
+},
+{
+"id": "d054",
+"n": "Valproát",
+"alt": "Valproinsav",
+"c": "neuro",
+"amp": "400 mg/4 ml vagy 500 mg/5 ml (100 mg/ml) injekciós üveg",
+"use": "Status epilepticus benzodiazepin után",
+"dose": [
+"Status epilepticus: 40 mg/kg iv. egyszer"
+],
+"dil": "Az adag 100 ml 0,9%-os NaCl-ban",
+"rate": "10 perc alatt",
+"max": "3000 mg",
+"warn": "Ellenjavallt terhességben, májbetegségben, ureaciklus- vagy mitochondrialis zavarban. A meropenem megszünteti a hatását."
+},
+{
+"id": "d055",
+"n": "Fenitoin",
+"alt": "",
+"c": "neuro",
+"amp": "250 mg/5 ml (50 mg/ml) ampulla",
+"use": "Status epilepticus benzodiazepin után",
+"dose": [
+"20 mg/kg iv. egyszer"
+],
+"dil": "Az adag csak 0,9%-os NaCl-ban, 5-10 mg/ml (1 g 100-200 ml-ben), beépített szűrővel",
+"rate": "Legfeljebb 50 mg/perc; idős vagy szívbeteg esetén 25 mg/perc",
+"max": "2000 mg",
+"warn": "Glükózban kicsapódik. Hypotonia és arrhythmia: EKG-monitorozás. Paravasatio esetén szövetelhalás. Toxikus eredetű görcsben kerüld."
+},
+{
+"id": "d056",
+"n": "Fenobarbitál",
+"alt": "",
+"c": "neuro",
+"amp": "200 mg/1 ml ampulla (hatáserőssége országonként eltér)",
+"use": "Status epilepticus, ha más szer nem elérhető",
+"dose": [
+"15 mg/kg iv. egyszer"
+],
+"dil": "Az adag 100 ml 0,9%-os NaCl-ban",
+"rate": "Legfeljebb 100 mg/perc",
+"max": "15 mg/kg első adag; összesen legfeljebb 20 mg/kg",
+"warn": "Légzésdepresszió, főleg benzodiazepin után: készülj intubálásra. Hypotonia."
+},
+{
+"id": "d057",
+"n": "Haloperidol",
+"alt": "",
+"c": "neuro",
+"amp": "5 mg/1 ml ampulla",
+"use": "Agitatio, pszichózis",
+"dose": [
+"Agitatio: 5 mg im., 30-60 perc múlva ismételhető",
+"Idős vagy delirium: 0,5-1 mg po. vagy im."
+],
+"dil": "Hígítatlanul, im.",
+"rate": "",
+"max": "20 mg/nap; időseknél 5 mg/nap",
+"warn": "QT-megnyúlás, iv. nagyobb kockázat: készíts EKG-t. Akut dystonia. Parkinson-kórban és Lewy-testes demenciában ellenjavallt."
+},
+{
+"id": "d058",
+"n": "Droperidol",
+"alt": "",
+"c": "neuro",
+"amp": "2,5 mg/1 ml ampulla",
+"use": "Súlyos agitatio, refrakter hányás",
+"dose": [
+"Agitatio: 5-10 mg im.",
+"Hányás: 0,625-1,25 mg iv."
+],
+"dil": "Hígítatlanul",
+"rate": "Iv. 1-2 perc alatt",
+"max": "10 mg adagonként",
+"warn": "QT-megnyúlás: EKG előtte vagy mielőbb. Kerüld, ha alacsony a K⁺ vagy a Mg²⁺. Dystonia és akathisia."
+},
+{
+"id": "d059",
+"n": "Olanzapin",
+"alt": "",
+"c": "neuro",
+"amp": "10 mg porampulla; 5 mg és 10 mg szájban diszpergálódó tabletta",
+"use": "Agitatio, akut pszichózis",
+"dose": [
+"10 mg im.; idősnél 2,5-5 mg",
+"10 mg po., ha a beteg együttműködik",
+"Második im. adag legalább 2 óra múlva"
+],
+"dil": "10 mg feloldva 2,1 ml injekcióhoz való vízben (5 mg/ml), im.",
+"rate": "",
+"max": "20 mg/nap",
+"warn": "Im. ne add parenterális benzodiazepinnel együtt: kardiorespiratorikus leállás. Alkoholintoxikációban kerüld az im. utat."
+},
+{
+"id": "d060",
+"n": "Kvetiapin",
+"alt": "",
+"c": "neuro",
+"amp": "25 mg tabletta",
+"use": "Szenvedést okozó delirium, pszichózis Parkinson-kórban",
+"dose": [
+"12,5-25 mg po., 12 óránként ismételhető"
+],
+"dil": "Po.",
+"rate": "",
+"max": "100 mg/nap időseknél az SBO-n",
+"warn": "Szedáció, orthostaticus hypotonia és elesés. QT-megnyúlás. Előbb a delirium okát kezeld."
+},
+{
+"id": "d061",
+"n": "Szumatriptán",
+"alt": "",
+"c": "neuro",
+"amp": "6 mg/0,5 ml előretöltött fecskendő; 50 mg tabletta",
+"use": "Migrénes roham, cluster fejfájás",
+"dose": [
+"6 mg sc., 1 óra múlva egyszer ismételhető",
+"50-100 mg po., 2 óra múlva ismételhető"
+],
+"dil": "Hígítatlanul, sc.",
+"rate": "",
+"max": "12 mg/nap sc.; 200 mg/nap po. (egyes országokban 300 mg)",
+"warn": "Ellenjavallt coronariabetegségben, stroke-ban, nem kontrollált hypertoniában és ergotamin után 24 órán belül. Soha ne iv."
+},
+{
+"id": "d062",
+"n": "Mannit",
+"alt": "",
+"c": "neuro",
+"amp": "20%-os zsák (200 mg/ml), 250 ml vagy 500 ml",
+"use": "Emelkedett koponyaűri nyomás, agyi beékelődés",
+"dose": [
+"0,5-1 g/kg iv. (2,5-5 ml/kg a 20%-osból)"
+],
+"dil": "Felhasználásra kész, beépített szűrővel",
+"rate": "15-20 perc alatt",
+"max": "Állítsd le, ha az ozmolalitás > 320 mOsm/kg",
+"warn": "Hypotoniában és anuriában ellenjavallt: hipertóniás NaCl. Kristályok: melegítsd fel a zsákot. Hólyagkatéter."
+},
+{
+"id": "d063",
+"n": "Nimodipin",
+"alt": "",
+"c": "neuro",
+"amp": "30 mg tabletta",
+"use": "Aneurysma eredetű subarachnoidealis vérzés",
+"dose": [
+"60 mg po. vagy szondán 4 óránként 21 napig",
+"Hypotonia esetén: 30 mg 2 óránként"
+],
+"dil": "Po.",
+"rate": "",
+"max": "360 mg/nap",
+"warn": "Az orális formát soha ne add injekcióban: halálos. Minden adag után mérj vérnyomást. Kerüld a klaritromicint és az azolokat."
+},
+{
+"id": "d064",
+"n": "Biperidén",
+"alt": "",
+"c": "neuro",
+"amp": "5 mg/1 ml ampulla",
+"use": "Antipszichotikum vagy metoklopramid okozta akut dystonia",
+"dose": [
+"2,5-5 mg im. vagy lassan iv., 30 perc múlva egyszer ismételhető"
+],
+"dil": "Hígítatlanul",
+"rate": "Lassan iv., 3-5 perc alatt",
+"max": "10 mg az SBO-n",
+"warn": "Zavartság időseknél, vizeletretenció, glaucoma. Ha nincs: difenhidramin 50 mg iv. Folytasd po. 2-3 napig."
+},
+{
+"id": "d065",
+"n": "Tiamin",
+"alt": "B1-vitamin",
+"c": "neuro",
+"amp": "100 mg/1 ml ampulla (hatáserőssége országonként eltér)",
+"use": "Wernicke-encephalopathia, alkoholbetegség, alultápláltság",
+"dose": [
+"Wernicke gyanúja: 500 mg iv. 8 óránként 2-3 napig",
+"Megelőzés: 100-250 mg iv. vagy im. naponta"
+],
+"dil": "Az adag 100 ml 0,9%-os NaCl-ban",
+"rate": "30 perc alatt",
+"max": "1500 mg/nap",
+"warn": "Glükóz előtt vagy azzal együtt add, de hypoglykaemiában soha ne késleltesd miatta a glükózt. Ritkán anafilaxia."
+},
+{
+"id": "d066",
+"n": "Neosztigmin",
+"alt": "",
+"c": "neuro",
+"amp": "0,5 mg/1 ml ampulla (2,5 mg/ml is van)",
+"use": "Neuromuscularis blokk felfüggesztése, akut colon-pseudoobstructio",
+"dose": [
+"Felfüggesztés: 0,03-0,07 mg/kg iv. 0,02 mg/kg atropinnal",
+"Pseudoobstructio: 2 mg iv. EKG-monitorozás mellett"
+],
+"dil": "Hígítatlanul",
+"rate": "Felfüggesztés 1 perc alatt; pseudoobstructio 3-5 perc alatt",
+"max": "5 mg",
+"warn": "Bradycardia és bronchospasmus: atropin legyen kéznél. Mechanikus ileusban ellenjavallt. Mély blokkot nem függeszt fel."
+},
+{
+"id": "d067",
+"n": "Szalbutamol",
+"alt": "Albuterol",
+"c": "resp",
+"amp": "2,5 mg/2,5 ml vagy 5 mg/2,5 ml inhalációs ampulla; 100 mcg/puff adagolóaeroszol",
+"use": "Asthma, COPD, hyperkalaemia",
+"dose": [
+"Porlasztva: 2,5-5 mg 20 percenként, 3 adag",
+"Adagolóaeroszol toldalékkal: 4-10 puff 20 percenként az első órában",
+"Hyperkalaemia: 10-20 mg porlasztva"
+],
+"dil": "Az inhalációs ampulla kész; 5 mg/ml oldatból 0,9%-os NaCl-dal 4 ml-re egészítsd ki",
+"rate": "Porlasztás 10 perc alatt, 6-8 l/perc",
+"max": "",
+"warn": "Tachycardia, hypokalaemia, emelkedett laktát. COPD-ben levegővel porlassz, és orrszondán adj oxigént."
+},
+{
+"id": "d068",
+"n": "Ipratrópium",
+"alt": "",
+"c": "resp",
+"amp": "0,5 mg/2 ml inhalációs ampulla",
+"use": "Súlyos asthma, COPD exacerbatio",
+"dose": [
+"0,5 mg porlasztva 20 percenként, 3 adag, szalbutamollal",
+"Majd 4-6 óránként"
+],
+"dil": "Szalbutamollal egy porlasztóban keverhető",
+"rate": "Porlasztás 10 perc alatt",
+"max": "",
+"warn": "Soha ne egyedüli hörgőtágítóként. Védd a szemet: akut glaucoma. Vizeletretenció."
+},
+{
+"id": "d069",
+"n": "Budezonid",
+"alt": "",
+"c": "resp",
+"amp": "0,5 mg/2 ml vagy 1 mg/2 ml inhalációs ampulla",
+"use": "COPD exacerbatio szisztémás szteroid helyett, asthma kiegészítésként",
+"dose": [
+"COPD: 4-8 mg/nap porlasztva, több részletben",
+"Asthma: 0,5-1 mg porlasztva 12 óránként, szisztémás szteroid mellé"
+],
+"dil": "Felhasználásra kész; szalbutamollal és ipratrópiummal keverhető",
+"rate": "Porlasztás 10-15 perc alatt",
+"max": "8 mg/nap",
+"warn": "Súlyos asthmában nem helyettesíti a szisztémás szteroidot. Sűrített levegős, nem ultrahangos porlasztó. Utána szájöblítés."
+},
+{
+"id": "d070",
+"n": "Metilprednizolon",
+"alt": "",
+"c": "resp",
+"amp": "40 mg injekciós üveg; 125 mg injekciós üveg; 500 mg injekciós üveg",
+"use": "Súlyos asthma, COPD, súlyos allergiás reakció",
+"dose": [
+"Asthma vagy COPD: 40 mg iv. 12-24 óránként",
+"Életveszélyes asthma: 40-125 mg iv. első adag"
+],
+"dil": "Az adag 50-100 ml 0,9%-os NaCl-ban",
+"rate": "125 mg-ig legalább 5 perc alatt; ≥ 500 mg 60 perc alatt",
+"max": "",
+"warn": "Gyors, nagy adag → arrhythmia és keringésmegállás. Ellenőrizd a vércukrot. Ha a beteg nyelni tud, a po. prednizon ugyanolyan jó."
+},
+{
+"id": "d071",
+"n": "Prednizon",
+"alt": "Prednizolon",
+"c": "resp",
+"amp": "5 mg, 20 mg és 50 mg tabletta",
+"use": "Asthma, COPD, Bell-paresis",
+"dose": [
+"Asthma: 50 mg po. naponta 5-7 napig",
+"COPD: 40 mg po. naponta 5 napig",
+"Bell-paresis: 60 mg po. naponta 5 napig, majd leépítés 5 nap alatt"
+],
+"dil": "Po.",
+"rate": "",
+"max": "60 mg/nap ezekben a javallatokban",
+"warn": "Diabetesben magas vércukor. Asthmában az első órában add. Rövid kúrát nem kell leépíteni."
+},
+{
+"id": "d072",
+"n": "Hidrokortizon",
+"alt": "",
+"c": "resp",
+"amp": "100 mg porampulla; 500 mg porampulla",
+"use": "Mellékvesekrízis, refrakter szeptikus sokk, thyreotoxicus krízis, súlyos asthma",
+"dose": [
+"Mellékvesekrízis: 100 mg iv. vagy im., majd 200 mg/24 óra",
+"Szeptikus sokk: 50 mg iv. 6 óránként",
+"Asthma: 100 mg iv. 6-8 óránként"
+],
+"dil": "100 mg feloldva 2 ml vízben; infúzióhoz tovább 100 ml 0,9%-os NaCl-ban",
+"rate": "100 mg 1-2 perc alatt; 500 mg 10 perc alatt",
+"max": "",
+"warn": "Mellékvesekrízisben ne várj a kortizolra. Hyperglykaemia, hypokalaemia."
+},
+{
+"id": "d073",
+"n": "Dexametazon",
+"alt": "",
+"c": "resp",
+"amp": "4 mg/1 ml ampulla; 8 mg/2 ml ampulla",
+"use": "Bakteriális meningitis, tumoros agyoedema, oxigénigényes COVID-19",
+"dose": [
+"Meningitis: 10 mg iv. 6 óránként 4 napig, az első antibiotikummal vagy előtte",
+"Tumor vagy gerincvelő-kompresszió: 10 mg iv., majd 4 mg 6 óránként",
+"Oxigénigényes COVID-19: 6 mg naponta, legfeljebb 10 napig"
+],
+"dil": "Hígítatlanul vagy 50 ml 0,9%-os NaCl-ban",
+"rate": "2-5 perc alatt",
+"max": "40 mg/nap meningitisben",
+"warn": "Gyors bolus → perinealis égő érzés. Koponyatraumában és stroke-ban nincs haszna. Hyperglykaemia."
+},
+{
+"id": "d074",
+"n": "Aminofillin",
+"alt": "",
+"c": "resp",
+"amp": "250 mg/10 ml (25 mg/ml) ampulla",
+"use": "Minden másra refrakter súlyos asthma, ITO-n",
+"dose": [
+"Telítés: 5 mg/kg iv. 20-30 perc alatt, csak ha nem szed teofillint",
+"Fenntartás: 0,5 mg/kg/óra; 0,3 mg/kg/óra időseknél, szív- vagy májelégtelenségben"
+],
+"dil": "Telítés: 100 ml 0,9%-os NaCl-ban. Fenntartás: 500 mg 0,9%-os NaCl-ban, végtérfogat 500 ml (1 mg/ml)",
+"rate": "0,3-0,5 mg/kg/óra",
+"max": "Telítés 500 mg",
+"warn": "Szűk terápiás tartomány: arrhythmiák és görcsök. Mérj szintet. Interakció ciprofloxacinnal és makrolidokkal. A GINA nem ajánlja."
+},
+{
+"id": "d075",
+"n": "Difenhidramin",
+"alt": "",
+"c": "resp",
+"amp": "50 mg/1 ml ampulla",
+"use": "Urticaria, akut dystonia, másodvonalban anafilaxiában",
+"dose": [
+"25-50 mg iv. vagy im. 6 óránként"
+],
+"dil": "Hígítatlanul vagy 50 ml 0,9%-os NaCl-ban",
+"rate": "Legfeljebb 25 mg/perc",
+"max": "100 mg adagonként; 400 mg/nap",
+"warn": "Anafilaxiában soha ne adrenalin helyett. Időseknél delirium és elesés. Ha nincs, klórfenamin 10 mg iv."
+}
+]

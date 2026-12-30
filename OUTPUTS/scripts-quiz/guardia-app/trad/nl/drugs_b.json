@@ -1,0 +1,1202 @@
+[
+{
+"id": "d076",
+"n": "Cetirizine",
+"alt": "",
+"c": "resp",
+"amp": "Tablet 10 mg",
+"use": "Urticaria, allergische rinitis, huidklachten na anafylaxie",
+"dose": [
+"10 mg oraal eenmaal daags; 5 mg bij nierfunctiestoornis"
+],
+"dil": "Oraal",
+"rate": "",
+"max": "10 mg/dag (specialisten geven hogere doses bij urticaria)",
+"warn": "Behandelt geen luchtweg-, ademhalingsprobleem of shock: dat doet adrenaline. Kan suf maken."
+},
+{
+"id": "d077",
+"n": "Ceftriaxon",
+"alt": "",
+"c": "infect",
+"amp": "Flacon 1 g poeder",
+"use": "Pneumonie, pyelonefritis, meningitis, sepsis, intra-abdominale infectie",
+"dose": [
+"Gebruikelijk: 1-2 g i.v. elke 24 uur",
+"Meningitis: 2 g i.v. elke 12 uur",
+"Gonorroe: 500 mg-1 g i.m. eenmalig"
+],
+"dil": "1-2 g in 100 ml NaCl 0,9%",
+"rate": "In 30 min",
+"max": "4 g/dag",
+"warn": "Niet mengen met calciumhoudende vloeistoffen zoals Ringerlactaat. Dekt Pseudomonas, enterokokken en Listeria niet."
+},
+{
+"id": "d078",
+"n": "Cefazoline",
+"alt": "",
+"c": "infect",
+"amp": "Flacon 1 g poeder",
+"use": "Cellulitis, open fractuur, chirurgische profylaxe",
+"dose": [
+"Cellulitis: 1-2 g i.v. elke 8 uur",
+"Open fractuur of profylaxe: 2 g i.v.; 3 g bij ≥ 120 kg"
+],
+"dil": "1-2 g in 50-100 ml NaCl 0,9%",
+"rate": "Bolus in 3-5 min of infuus in 30 min",
+"max": "6 g/dag; 12 g/dag bij ernstige infectie",
+"warn": "Dekt MRSA niet. Aanpassen bij nierinsufficiëntie. Dringt niet door in de liquor."
+},
+{
+"id": "d079",
+"n": "Cefepim",
+"alt": "",
+"c": "infect",
+"amp": "Flacon 1 g en 2 g poeder",
+"use": "Febriele neutropenie, risico op Pseudomonas, ziekenhuisinfectie",
+"dose": [
+"2 g i.v. elke 8 uur",
+"Minder ernstige infectie: 1-2 g i.v. elke 12 uur"
+],
+"dil": "2 g in 100 ml NaCl 0,9%",
+"rate": "In 30 min",
+"max": "6 g/dag",
+"warn": "Encefalopathie en non-convulsieve status zonder aanpassing bij nierinsufficiëntie. Dekt anaeroben en ESBL niet."
+},
+{
+"id": "d080",
+"n": "Piperacilline-tazobactam",
+"alt": "",
+"c": "infect",
+"amp": "Flacon 4,5 g (4 g + 0,5 g) poeder",
+"use": "Ernstige intra-abdominale infectie, febriele neutropenie, nosocomiale sepsis",
+"dose": [
+"4,5 g i.v. elke 6-8 uur; eerste dosis zonder uitstel"
+],
+"dil": "4,5 g in 100 ml NaCl 0,9%",
+"rate": "In 30 min; volgende doses eventueel in 4 uur",
+"max": "18 g/dag",
+"warn": "Gecontra-indiceerd bij penicillineallergie. Geen betrouwbare dekking van MRSA of ESBL. Aanpassen bij nierinsufficiëntie."
+},
+{
+"id": "d081",
+"n": "Amoxicilline-clavulaanzuur",
+"alt": "",
+"c": "infect",
+"amp": "Tablet 875/125 mg; flacon 1 g/200 mg poeder",
+"use": "Bijtwonden, sinusitis, pneumonie met comorbiditeit, diverticulitis",
+"dose": [
+"Oraal: 875/125 mg elke 12 uur",
+"I.v.: 1,2 g (1 g/200 mg) elke 8 uur"
+],
+"dil": "I.v.: 1,2 g in 100 ml NaCl 0,9%",
+"rate": "I.v. in 30 min",
+"max": "I.v. 1,2 g elke 6 uur",
+"warn": "Gecontra-indiceerd bij penicillineallergie of eerdere icterus door dit middel. Diarree. I.v. vorm niet in elk land verkrijgbaar."
+},
+{
+"id": "d082",
+"n": "Amoxicilline",
+"alt": "",
+"c": "infect",
+"amp": "Capsule 500 mg; tablet 1 g",
+"use": "Laagrisicopneumonie, streptokokkenfaryngitis, tandinfectie",
+"dose": [
+"Pneumonie: 1 g oraal elke 8 uur gedurende 5 dagen",
+"Streptokokkenfaryngitis: 500 mg oraal elke 12 uur gedurende 10 dagen"
+],
+"dil": "Oraal",
+"rate": "",
+"max": "3 g/dag bij deze indicaties",
+"warn": "Gecontra-indiceerd bij penicillineallergie. Exantheem bij mononucleosis infectiosa. Dekt atypische verwekkers niet."
+},
+{
+"id": "d083",
+"n": "Ampicilline",
+"alt": "",
+"c": "infect",
+"amp": "Flacon 1 g poeder",
+"use": "Listeriameningitis (> 50 jaar, zwangerschap, immuungecompromitteerd), enterokokken",
+"dose": [
+"Meningitis: 2 g i.v. elke 4 uur, naast ceftriaxon",
+"Overige infecties: 1-2 g i.v. elke 6 uur"
+],
+"dil": "2 g in 100 ml NaCl 0,9%",
+"rate": "In 15-30 min",
+"max": "12 g/dag",
+"warn": "Vergeten bij ouderen betekent Listeria niet gedekt. Gecontra-indiceerd bij penicillineallergie."
+},
+{
+"id": "d084",
+"n": "Meropenem",
+"alt": "",
+"c": "infect",
+"amp": "Flacon 1 g poeder",
+"use": "Ernstige sepsis met ESBL-risico, meningitis, necrotiserende infectie",
+"dose": [
+"1 g i.v. elke 8 uur",
+"Meningitis: 2 g i.v. elke 8 uur"
+],
+"dil": "1-2 g in 100 ml NaCl 0,9%",
+"rate": "In 15-30 min; verlengde infusie in 3 uur na de eerste dosis",
+"max": "6 g/dag",
+"warn": "Verlaagt valproaat tot onwerkzame spiegels → insulten. Aanpassen bij nierinsufficiëntie. Dekt MRSA niet."
+},
+{
+"id": "d085",
+"n": "Vancomycine",
+"alt": "",
+"c": "infect",
+"amp": "Flacon 500 mg en 1 g poeder",
+"use": "MRSA, ernstige sepsis, meningitis",
+"dose": [
+"Oplaaddosis: 25-30 mg/kg i.v.",
+"Dan 15-20 mg/kg i.v. elke 8-12 uur op geleide van spiegels"
+],
+"dil": "5 mg/ml of minder: 1 g in 250 ml, 2 g in 500 ml NaCl 0,9%",
+"rate": "Niet sneller dan 1 g/h",
+"max": "Oplaaddosis 3 g",
+"warn": "Snelle infusie → flushing en hypotensie: vertragen. Nefrotoxisch, erger met piperacilline-tazobactam. Oplaaddosis niet verlagen bij nierinsufficiëntie."
+},
+{
+"id": "d086",
+"n": "Linezolid",
+"alt": "",
+"c": "infect",
+"amp": "Zak 600 mg/300 ml; tablet 600 mg",
+"use": "MRSA-pneumonie of -huidinfectie, vancomycine niet mogelijk",
+"dose": [
+"600 mg i.v. of oraal elke 12 uur"
+],
+"dil": "Klaar voor gebruik",
+"rate": "I.v. in 30-120 min",
+"max": "1200 mg/dag",
+"warn": "Serotoninesyndroom met SSRI's, tramadol of MAO-remmers. Trombocytopenie na 10-14 dagen."
+},
+{
+"id": "d087",
+"n": "Clindamycine",
+"alt": "",
+"c": "infect",
+"amp": "Ampul 600 mg/4 ml (150 mg/ml); capsule 300 mg",
+"use": "Necrotiserende fasciitis (toxineremming), penicillineallergie",
+"dose": [
+"Ernstig: 600-900 mg i.v. elke 8 uur",
+"Oraal: 300-450 mg elke 6-8 uur"
+],
+"dil": "600-900 mg in 100 ml NaCl 0,9%",
+"rate": "In 30 min, niet sneller dan 30 mg/min",
+"max": "2700 mg/dag",
+"warn": "Nooit als i.v. bolus: circulatiestilstand. Clostridioides difficile. Bij necrotiserende infectie als toevoeging, nooit alleen."
+},
+{
+"id": "d088",
+"n": "Metronidazol",
+"alt": "",
+"c": "infect",
+"amp": "Zak 500 mg/100 ml; tablet 500 mg",
+"use": "Anaeroben, intra-abdominale infectie, pelvic inflammatory disease",
+"dose": [
+"500 mg i.v. elke 8 uur",
+"Oraal: 500 mg elke 8-12 uur"
+],
+"dil": "Klaar voor gebruik",
+"rate": "In 30-60 min",
+"max": "4 g/dag",
+"warn": "Geen alcohol tijdens de kuur en tot 48-72 uur erna. Verhoogt INR met warfarine. Insulten en neuropathie bij langdurig gebruik."
+},
+{
+"id": "d089",
+"n": "Azitromycine",
+"alt": "",
+"c": "infect",
+"amp": "Flacon 500 mg poeder; tablet 500 mg",
+"use": "Pneumonie (atypische dekking), chlamydia als doxycycline niet mogelijk is",
+"dose": [
+"Pneumonie: 500 mg i.v. of oraal per dag gedurende 3-5 dagen",
+"Chlamydia: 1 g oraal eenmalig"
+],
+"dil": "500 mg in 250 ml NaCl 0,9% (2 mg/ml)",
+"rate": "In 60 min of langer",
+"max": "500 mg/dag i.v.",
+"warn": "Nooit als bolus. QT-verlenging: ECG bij andere QT-verlengende middelen of laag K⁺."
+},
+{
+"id": "d090",
+"n": "Doxycycline",
+"alt": "",
+"c": "infect",
+"amp": "Tablet 100 mg; flacon 100 mg",
+"use": "Pneumonie, pelvic inflammatory disease, MRSA van de huid, tekenbeetziekten",
+"dose": [
+"100 mg oraal elke 12 uur",
+"I.v.: 100 mg elke 12 uur"
+],
+"dil": "Oraal. I.v.: 100 mg in 250 ml NaCl 0,9%",
+"rate": "I.v. in 1-2 uur",
+"max": "200 mg/dag",
+"warn": "Vermijd in de zwangerschap. Rechtop innemen met water: oesofagusulcus. Fotosensibiliteit."
+},
+{
+"id": "d091",
+"n": "Levofloxacine",
+"alt": "",
+"c": "infect",
+"amp": "Zak 500 mg/100 ml; zak 750 mg/150 ml; tablet 500 mg",
+"use": "Pneumonie bij bètalactamallergie, pyelonefritis",
+"dose": [
+"750 mg i.v. of oraal elke 24 uur",
+"Of 500 mg elke 12-24 uur waar 750 mg niet beschikbaar is"
+],
+"dil": "Klaar voor gebruik",
+"rate": "500 mg in 60 min; 750 mg in 90 min",
+"max": "1000 mg/dag",
+"warn": "QT-verlenging, peesruptuur, aorta-aneurysma, lage glucose, insulten. Kan tuberculose maskeren. Aanpassen bij nierinsufficiëntie."
+},
+{
+"id": "d092",
+"n": "Ciprofloxacine",
+"alt": "",
+"c": "infect",
+"amp": "Zak 200 mg/100 ml of 400 mg/200 ml; tablet 500 mg",
+"use": "Pyelonefritis, intra-abdominale infectie met metronidazol, ernstige reizigersdiarree",
+"dose": [
+"I.v.: 400 mg elke 12 uur; elke 8 uur bij Pseudomonas",
+"Oraal: 500 mg elke 12 uur"
+],
+"dil": "Klaar voor gebruik",
+"rate": "In 60 min",
+"max": "1200 mg/dag i.v.",
+"warn": "Matige pneumokokkendekking: niet voor pneumonie. Gecontra-indiceerd met tizanidine. Pees, aorta, QT."
+},
+{
+"id": "d093",
+"n": "Gentamicine",
+"alt": "",
+"c": "infect",
+"amp": "Ampul 80 mg/2 ml (40 mg/ml)",
+"use": "Pyelonefritis, gramnegatieve sepsis, open fractuur met contaminatie",
+"dose": [
+"5-7 mg/kg i.v. eenmaal daags"
+],
+"dil": "Dosis in 100 ml NaCl 0,9%",
+"rate": "In 30-60 min",
+"max": "7 mg/kg/dag",
+"warn": "Nefro- en ototoxisch: geen herhaaldoses bij stijgend creatinine. Gecontra-indiceerd bij myasthenia gravis. Bij obesitas gecorrigeerd gewicht gebruiken."
+},
+{
+"id": "d094",
+"n": "Cotrimoxazol",
+"alt": "Trimethoprim-sulfamethoxazol",
+"c": "infect",
+"amp": "Tablet 160/800 mg; ampul 80/400 mg per 5 ml",
+"use": "Cystitis, MRSA van de huid, Pneumocystispneumonie",
+"dose": [
+"Cystitis: 160/800 mg oraal elke 12 uur gedurende 3 dagen",
+"Pneumocystis: 15-20 mg/kg/dag trimethoprim i.v., verdeeld elke 6-8 uur"
+],
+"dil": "Oraal. I.v.: elke ampul van 5 ml in 125 ml glucose 5%",
+"rate": "I.v. in 60-90 min",
+"max": "20 mg/kg/dag trimethoprim",
+"warn": "Hyperkaliëmie met ACE-remmers of spironolacton. Verhoogt INR. Gecontra-indiceerd bij sulfa-allergie. Vermijd laat in de zwangerschap."
+},
+{
+"id": "d095",
+"n": "Nitrofurantoïne",
+"alt": "",
+"c": "infect",
+"amp": "Capsule 100 mg met gereguleerde afgifte",
+"use": "Ongecompliceerde cystitis",
+"dose": [
+"100 mg oraal elke 12 uur gedurende 5 dagen",
+"Vorm met directe afgifte: 50-100 mg elke 6 uur"
+],
+"dil": "Oraal",
+"rate": "",
+"max": "400 mg/dag",
+"warn": "Zinloos bij pyelonefritis of prostatitis. Vermijd bij klaring < 30-45 ml/min, G6PD-deficiëntie of à terme zwangerschap."
+},
+{
+"id": "d096",
+"n": "Fosfomycine",
+"alt": "Fosfomycine-trometamol",
+"c": "infect",
+"amp": "Sachet 3 g",
+"use": "Ongecompliceerde cystitis, ook in de zwangerschap",
+"dose": [
+"3 g oraal eenmalig, voor de nacht met lege blaas"
+],
+"dil": "Oplossen in een glas water. Oraal",
+"rate": "",
+"max": "3 g",
+"warn": "Niet bij pyelonefritis. Metoclopramide vermindert de absorptie. Milde diarree."
+},
+{
+"id": "d097",
+"n": "Aciclovir",
+"alt": "Acyclovir",
+"c": "infect",
+"amp": "Flacon 250 mg poeder; tablet 800 mg",
+"use": "Herpesencefalitis, herpes zoster",
+"dose": [
+"Encefalitis: 10 mg/kg i.v. elke 8 uur, 14-21 dagen",
+"Zoster: 800 mg oraal 5 maal daags gedurende 7 dagen"
+],
+"dil": "5 mg/ml of minder: dosis in 250 ml NaCl 0,9%",
+"rate": "In 60 min",
+"max": "",
+"warn": "Snelle infusie of dehydratie → nierfalen door kristallen: hydrateren. Aanpassen bij nierinsufficiëntie: neurotoxiciteit. Wacht niet op PCR."
+},
+{
+"id": "d098",
+"n": "Oseltamivir",
+"alt": "",
+"c": "infect",
+"amp": "Capsule 75 mg",
+"use": "Influenza bij risicogroepen of opgenomen volwassenen",
+"dose": [
+"Behandeling: 75 mg oraal elke 12 uur gedurende 5 dagen",
+"Klaring 30-60 ml/min: 30 mg elke 12 uur"
+],
+"dil": "Oraal",
+"rate": "",
+"max": "150 mg/dag",
+"warn": "Meeste effect in de eerste 48 uur, maar geef later ook bij opname of ernstig beloop. Braken: innemen met voedsel."
+},
+{
+"id": "d099",
+"n": "Artesunaat",
+"alt": "",
+"c": "infect",
+"amp": "Flacon 60 mg poeder (ook 30, 110 en 120 mg)",
+"use": "Ernstige malaria",
+"dose": [
+"2,4 mg/kg i.v. of i.m. op 0, 12 en 24 uur, dan elke 24 uur",
+"Minstens 3 doses, daarna een volledige orale combinatiekuur"
+],
+"dil": "Flacon 60 mg: 1 ml natriumbicarbonaat 5% + 5 ml NaCl 0,9% (10 mg/ml). Andere flacons: volg de bijsluiter",
+"rate": "Langzame i.v. bolus in 1-2 min",
+"max": "",
+"warn": "Binnen 1 uur na bereiding gebruiken. Niet als infuus. Late hemolyse: 4 weken lang wekelijks bloedbeeld."
+},
+{
+"id": "d100",
+"n": "Kortwerkende humane insuline",
+"alt": "Gewone insuline",
+"c": "endo",
+"amp": "100 IE/ml, flacon 10 ml",
+"use": "Diabetische ketoacidose, hyperosmolaire ontregeling, hyperkaliëmie",
+"dose": [
+"Ketoacidose: 0,1 IE/kg/h i.v.",
+"Hyperosmolair zonder ketose: 0,05 IE/kg/h i.v.",
+"Hyperkaliëmie: 10 IE i.v. met 25 g glucose"
+],
+"dil": "Infuus: 50 IE in NaCl 0,9%, eindvolume 50 ml (1 IE/ml)",
+"rate": "0,02-0,14 IE/kg/h",
+"max": "",
+"warn": "Niet starten bij K⁺ < 3,5 mEq/L. Gebruik een insulinespuit: fouten met factor 10 zijn dodelijk. Spoel eerst 20 ml door de lijn. Glucose elk uur."
+},
+{
+"id": "d101",
+"n": "Glucose 50%",
+"alt": "Dextrose 50%",
+"c": "endo",
+"amp": "Ampul 50% (0,5 g/ml): 25 g = 50 ml",
+"use": "Ernstige hypoglykemie, hyperkaliëmie met insuline",
+"dose": [
+"Hypoglykemie: 25 g i.v. (50 ml van 50%, of 250 ml van 10%)",
+"Herhalen na 10-15 min bij glucose < 70 mg/dL (3,9 mmol/L)"
+],
+"dil": "Perifeer liever 10% of 20%; 50% via een grote vene",
+"rate": "50 ml van 50% in 3-5 min; 250 ml van 10% in 10-15 min",
+"max": "",
+"warn": "Extravasatie → necrose. Na sulfonylureum of langwerkende insuline komt de hypoglykemie terug: infuus en opname."
+},
+{
+"id": "d102",
+"n": "Kaliumchloride",
+"alt": "",
+"c": "endo",
+"amp": "Ampullen van 10 ml met 10-20 mEq: lees het etiket",
+"use": "Hypokaliëmie, ketoacidose",
+"dose": [
+"Mild: 40 mEq oraal elke 6-8 uur",
+"Ernstig of ECG-afwijkingen: 10-20 mEq/h i.v.",
+"Ketoacidose met K⁺ 3,5-5: 10-20 mEq per liter vocht"
+],
+"dil": "Perifeer: 20-40 mEq in 1 liter NaCl 0,9%, goed mengen",
+"rate": "10 mEq/h perifeer; 20 mEq/h onder ECG-bewaking",
+"max": "20 mEq/h (tot 40 mEq/h alleen op IC, centrale lijn)",
+"warn": "Nooit onverdund, nooit als bolus: circulatiestilstand. Bij nierinsufficiëntie of anurie mogelijk dodelijk: lagere dosis, K⁺ vroeg controleren. Corrigeer ook Mg²⁺. In het begin niet in glucose verdunnen."
+},
+{
+"id": "d103",
+"n": "Calciumgluconaat",
+"alt": "",
+"c": "endo",
+"amp": "Ampul 10% 10 ml (1 g, 2,2 mmol Ca²⁺)",
+"use": "Hyperkaliëmie met ECG-afwijkingen, hypocalciëmie, intoxicatie met calciumantagonist",
+"dose": [
+"Hyperkaliëmie: 30 ml van 10% i.v., herhalen na 5-10 min als het ECG afwijkend blijft",
+"Hypocalciëmie: 10-20 ml van 10% i.v., dan infuus"
+],
+"dil": "Onverdund, of in 50-100 ml glucose 5%. Infuus bij hypocalciëmie: 100 ml van 10% + 900 ml glucose 5%, eindvolume 1 liter",
+"rate": "In 5-10 min; infuus 50 ml/h",
+"max": "",
+"warn": "Verlaagt K⁺ niet: beschermt alleen het hart, 30-60 min. Nooit met bicarbonaat of ceftriaxon. Bij digoxinegebruik in 20-30 min geven."
+},
+{
+"id": "d104",
+"n": "Calciumchloride",
+"alt": "",
+"c": "endo",
+"amp": "Ampul 10% 10 ml (1 g, 6,8 mmol Ca²⁺)",
+"use": "Hyperkaliëmie bij circulatiestilstand, massale transfusie, intoxicatie met calciumantagonist",
+"dose": [
+"Hyperkaliëmie of circulatiestilstand: 10 ml van 10% i.v.",
+"Massale transfusie: 10 ml van 10% i.v. na de eerste eenheden, dan op geleide van geïoniseerd calcium"
+],
+"dil": "Onverdund via centrale lijn; perifeer in 100 ml NaCl 0,9% alleen als het niet anders kan",
+"rate": "In 5-10 min; bolus in 2-5 min bij circulatiestilstand",
+"max": "",
+"warn": "Drie keer zoveel calcium als gluconaat: niet ml voor ml omwisselen. Extravasatie → necrose."
+},
+{
+"id": "d105",
+"n": "NaCl 0,9%",
+"alt": "Fysiologisch zout",
+"c": "endo",
+"amp": "Zak 500 ml en 1 liter (154 mEq/L natrium)",
+"use": "Hypovolemie, ketoacidose, hypercalciëmie, verdunnen van medicatie",
+"dose": [
+"Hypovolemie: 500 ml i.v., herbeoordelen en herhalen",
+"Sepsis met hypotensie: 30 ml/kg in de eerste 3 uur",
+"Ketoacidose: 500-1000 ml/h in de eerste 2-4 uur"
+],
+"dil": "Klaar voor gebruik",
+"rate": "500 ml in 10-15 min bij shock",
+"max": "",
+"warn": "Grote volumes → hyperchloremische acidose. Bij hart- of nierfalen bolussen van 250 ml en herbeoordelen."
+},
+{
+"id": "d106",
+"n": "Ringerlactaat",
+"alt": "Hartmann-oplossing",
+"c": "endo",
+"amp": "Zak 500 ml en 1 liter (K⁺ 4-5 mEq/L)",
+"use": "Sepsis, pancreatitis, brandwonden, hypovolemie",
+"dose": [
+"Sepsis met hypotensie: 30 ml/kg in de eerste 3 uur",
+"Pancreatitis: 1,5 ml/kg/h, na 10 ml/kg bij hypovolemie",
+"Brandwonden: 2-4 ml/kg per % verbrand oppervlak in 24 uur, helft in de eerste 8 uur"
+],
+"dil": "Klaar voor gebruik",
+"rate": "Afhankelijk van indicatie",
+"max": "",
+"warn": "Vermijd bij ernstig hoofdtrauma: hypotoon. Niet over dezelfde lijn als bloed of ceftriaxon. Het kalium erin is geen contra-indicatie bij hyperkaliëmie."
+},
+{
+"id": "d107",
+"n": "Hypertoon zout 3%",
+"alt": "NaCl 3%",
+"c": "endo",
+"amp": "Zak 3% (513 mEq/L); of bereiden uit ampullen 20%",
+"use": "Ernstige symptomatische hyponatriëmie, inklemming",
+"dose": [
+"Hyponatriëmie met insult of coma: 150 ml i.v., tot 3 maal herhalen",
+"Verhoogde intracraniële druk: 250 ml i.v."
+],
+"dil": "Geen zak 3%: 55 ml NaCl 20% + 445 ml 0,9%, eindvolume 500 ml",
+"rate": "150 ml in 10-20 min; 250 ml in 10-20 min",
+"max": "Stijging Na⁺: 10 mEq/L in 24 uur, 8 bij hoog risico",
+"warn": "Overcorrectie → osmotische demyelinisatie. Stop zodra de symptomen verbeteren of Na⁺ 5 mEq/L stijgt. Geef 20% nooit onverdund."
+},
+{
+"id": "d108",
+"n": "Kaliumfosfaat",
+"alt": "",
+"c": "endo",
+"amp": "Sterkte verschilt: 1 mmol/ml of 3 mmol/ml fosfaat",
+"use": "Ernstige hypofosfatemie",
+"dose": [
+"1-1,3 mg/dL (0,32-0,42 mmol/L): 0,08-0,24 mmol/kg i.v. in 6 uur",
+"< 1 mg/dL (0,32 mmol/L): 0,25-0,5 mmol/kg i.v. in 8-12 uur"
+],
+"dil": "NaCl 0,9% of glucose 5%. Perifeer: niet meer dan 6,8 mmol fosfaat per 100 ml (30 mmol in 500 ml). Centrale lijn: tot 18 mmol per 100 ml",
+"rate": "In 6-12 uur, niet sneller dan 7 mmol/h fosfaat",
+"max": "30 mmol bij de matige dosis, 80 mmol bij de ernstige dosis",
+"warn": "Schrijf voor in mmol fosfaat en tel het kalium mee. Hypocalciëmie. Bij K⁺ > 4 mEq/L natriumfosfaat gebruiken. Vermijd bij GFR < 30 ml/min. Nooit onverdund, nooit als bolus."
+},
+{
+"id": "d109",
+"n": "Zoledroninezuur",
+"alt": "",
+"c": "endo",
+"amp": "Flacon 4 mg/5 ml",
+"use": "Hypercalciëmie bij maligniteit",
+"dose": [
+"4 mg i.v. eenmalig, na rehydratie"
+],
+"dil": "4 mg in 100 ml NaCl 0,9%",
+"rate": "In minstens 15 min",
+"max": "4 mg",
+"warn": "Werkt pas na 2-4 dagen: start nu vocht en calcitonine. Vermijd bij klaring < 30 ml/min. Niet met calciumhoudende vloeistoffen."
+},
+{
+"id": "d110",
+"n": "Levothyroxine",
+"alt": "",
+"c": "endo",
+"amp": "Flacon 200 mcg of 500 mcg poeder; tablet 100 mcg",
+"use": "Myxoedeemcoma",
+"dose": [
+"Oplaaddosis: 200-400 mcg i.v.; ondergrens bij ouderen of hartziekte",
+"Dan 1,6 mcg/kg/dag, 75% daarvan indien i.v."
+],
+"dil": "Oplossen met NaCl 0,9% tot 100 mcg/ml",
+"rate": "Langzame i.v. bolus in 2-3 min",
+"max": "Oplaaddosis 400 mcg",
+"warn": "Geef eerst hydrocortison 100 mg i.v. Risico op aritmie en infarct. Geen i.v. vorm: per maagsonde, dosis via endocrinoloog."
+},
+{
+"id": "d111",
+"n": "Propylthiouracil",
+"alt": "PTU",
+"c": "endo",
+"amp": "Tablet 50 mg (100 mg in sommige landen)",
+"use": "Thyreotoxische storm",
+"dose": [
+"500-1000 mg oraal of per sonde, dan 250 mg elke 4 uur"
+],
+"dil": "Oraal",
+"rate": "",
+"max": "1500 mg/dag na de oplaaddosis",
+"warn": "Geef jodium minstens 1 uur later, nooit ervoor. Ernstige levertoxiciteit, agranulocytose. Niet beschikbaar: thiamazol 60-80 mg/dag."
+},
+{
+"id": "d112",
+"n": "Ondansetron",
+"alt": "",
+"c": "gi",
+"amp": "Ampul 4 mg/2 ml (2 mg/ml); ampul 8 mg/4 ml",
+"use": "Misselijkheid en braken",
+"dose": [
+"4-8 mg i.v., i.m. of oraal elke 8 uur"
+],
+"dil": "Onverdund of in 50 ml NaCl 0,9%",
+"rate": "In 2-5 min; bij ouderen in 15 min",
+"max": "16 mg per i.v. dosis; 8 mg bij > 75 jaar",
+"warn": "QT-verlenging: corrigeer K⁺ en Mg²⁺. Obstipatie, hoofdpijn. Serotoninesyndroom bij combinatie."
+},
+{
+"id": "d113",
+"n": "Metoclopramide",
+"alt": "",
+"c": "gi",
+"amp": "Ampul 10 mg/2 ml (5 mg/ml)",
+"use": "Braken, migraine",
+"dose": [
+"10 mg i.v. of i.m. elke 8 uur; 5 mg bij klaring < 60 ml/min of kwetsbaarheid"
+],
+"dil": "Onverdund of in 50 ml NaCl 0,9%",
+"rate": "Langzaam i.v., in 3 min of langer; 15 min voorkomt acathisie",
+"max": "30 mg/dag of 0,5 mg/kg/dag, tot 5 dagen",
+"warn": "Dystonie en acathisie, vaker bij jongeren. Gecontra-indiceerd bij ileus, ziekte van Parkinson en feochromocytoom."
+},
+{
+"id": "d114",
+"n": "Pantoprazol",
+"alt": "",
+"c": "gi",
+"amp": "Flacon 40 mg poeder",
+"use": "Hoge GI-bloeding, ulcus pepticum",
+"dose": [
+"Bloeding: 80 mg i.v., dan 40 mg i.v. elke 12 uur",
+"Na endoscopie met hoog risico: 8 mg/h gedurende 72 uur is gelijkwaardig"
+],
+"dil": "Bolus: 80 mg in 100 ml NaCl 0,9%. Infuus: 80 mg in NaCl 0,9%, eindvolume 100 ml (0,8 mg/ml)",
+"rate": "Bolus in 15 min; infuus 8 mg/h (10 ml/h)",
+"max": "",
+"warn": "Vervangt resuscitatie of endoscopie niet. Niet beschikbaar: omeprazol of esomeprazol i.v. in dezelfde dosis."
+},
+{
+"id": "d115",
+"n": "Octreotide",
+"alt": "",
+"c": "gi",
+"amp": "Ampul 0,1 mg/1 ml (100 mcg/ml)",
+"use": "Varicesbloeding, hypoglykemie door sulfonylureum",
+"dose": [
+"Varices: 50 mcg i.v. bolus, dan 50 mcg/h gedurende 2-5 dagen",
+"Sulfonylureum: 50 mcg s.c. elke 6-8 uur"
+],
+"dil": "Bolus: onverdund of in 10 ml NaCl 0,9%. Infuus: 500 mcg in NaCl 0,9%, eindvolume 250 ml (2 mcg/ml)",
+"rate": "25-50 mcg/h (0,025-0,05 mg/h)",
+"max": "50 mcg/h",
+"warn": "Start bij verdenking, vóór endoscopie. Bradycardie en glucoseschommelingen. Bij varices samen met ceftriaxon 1 g/dag."
+},
+{
+"id": "d116",
+"n": "Terlipressine",
+"alt": "",
+"c": "gi",
+"amp": "Flacon 1 mg poeder met 5 ml oplosmiddel",
+"use": "Varicesbloeding, hepatorenaal syndroom",
+"dose": [
+"Varices: 2 mg i.v. elke 4 uur tot de bloeding staat, dan 1 mg elke 4 uur, 2-5 dagen",
+"< 50 kg: 1 mg elke 4 uur",
+"Hepatorenaal: 1 mg i.v. elke 4-6 uur met albumine"
+],
+"dil": "1 mg oplossen in 5 ml NaCl 0,9%",
+"rate": "Langzame i.v. bolus in 2 min",
+"max": "12 mg/dag in de eerste 48 uur; sommige bijsluiters beperken tot 120 mcg/kg/dag",
+"warn": "Ischemie: gecontra-indiceerd bij coronair of perifeer arterieel vaatlijden en bij SpO2 < 90%. Hyponatriëmie. Bij contra-indicatie octreotide."
+},
+{
+"id": "d117",
+"n": "Lactulose",
+"alt": "",
+"c": "gi",
+"amp": "Drank 10 g/15 ml",
+"use": "Hepatische encefalopathie, obstipatie",
+"dose": [
+"Encefalopathie: 30 ml oraal elke 1-2 uur tot ontlasting, dan 15-30 ml elke 8-12 uur",
+"Coma: 300 ml + 700 ml water als retentieklysma"
+],
+"dil": "Oraal, per sonde of klysma",
+"rate": "",
+"max": "Streef naar 2-3 zachte ontlastingen per dag",
+"warn": "Te veel → dehydratie en hypernatriëmie die de encefalopathie verergeren. Niet oraal geven zonder beschermde luchtweg."
+},
+{
+"id": "d118",
+"n": "Naloxon",
+"alt": "",
+"c": "antidote",
+"amp": "Ampul 0,4 mg/1 ml",
+"use": "Opioïdintoxicatie",
+"dose": [
+"Ademt nog: 0,04-0,1 mg i.v. elke 2-3 min tot ademfrequentie > 10/min",
+"Apneu: 0,4-2 mg i.v., i.m. of intranasaal, herhalen",
+"Infuus: twee derde van de effectieve dosis per uur"
+],
+"dil": "Bolus: 0,4 mg in NaCl 0,9%, eindvolume 10 ml (0,04 mg/ml). Infuus: 4 mg in NaCl 0,9%, eindvolume 250 ml (16 mcg/ml)",
+"rate": "Elke 2-3 min titreren; infuus op geleide van effect",
+"max": "10 mg: geen reactie, zoek een andere oorzaak",
+"warn": "Doel is ademen, niet wakker worden. Werkt korter dan de meeste opioïden: minstens 2 uur observeren, langer bij methadon. Onthouding, longoedeem."
+},
+{
+"id": "d119",
+"n": "Flumazenil",
+"alt": "",
+"c": "antidote",
+"amp": "Ampul 0,5 mg/5 ml (0,1 mg/ml)",
+"use": "Zuivere benzodiazepine-intoxicatie, antagoneren van procedurele sedatie",
+"dose": [
+"0,2 mg i.v. in 15-30 s, dan 0,1-0,2 mg elke 1 min"
+],
+"dil": "Onverdund",
+"rate": "15-30 s per dosis",
+"max": "1 mg (3 mg in uitzonderlijke gevallen)",
+"warn": "Insulten bij chronisch gebruik, epilepsie of co-ingestie van TCA: niet gebruiken bij onbekende intoxicatie. Resedatie na 45-60 min."
+},
+{
+"id": "d120",
+"n": "Acetylcysteïne",
+"alt": "N-acetylcysteïne, NAC",
+"c": "antidote",
+"amp": "Flacon 2 g/10 ml of 6 g/30 ml (200 mg/ml)",
+"use": "Paracetamolintoxicatie, acuut leverfalen",
+"dose": [
+"1e: 150 mg/kg i.v. in 60 min",
+"2e: 50 mg/kg i.v. in 4 uur",
+"3e: 100 mg/kg i.v. in 16 uur"
+],
+"dil": "Glucose 5%: 1e in 200 ml, 2e in 500 ml, 3e in 1000 ml",
+"rate": "Totaal 300 mg/kg in 21 uur",
+"max": "Reken met maximaal 110 kg",
+"warn": "Anafylactoïde reactie bij de 1e zak: stop, antihistaminicum, langzamer hervatten. Controleer ALAT en INR voor je stopt."
+},
+{
+"id": "d121",
+"n": "Glucagon",
+"alt": "",
+"c": "antidote",
+"amp": "Flacon 1 mg poeder",
+"use": "Hypoglykemie zonder i.v. toegang, bètablokkerintoxicatie",
+"dose": [
+"Hypoglykemie: 1 mg i.m. of s.c.",
+"Bètablokker: 5-10 mg i.v., dan 2-5 mg/h op geleide van effect"
+],
+"dil": "Elke 1 mg oplossen in 1 ml bijgeleverd oplosmiddel. Infuus in glucose 5%",
+"rate": "Bolus in 3-5 min",
+"max": "10 mg/h",
+"warn": "Braken: bescherm de luchtweg. Werkt niet bij alcohol, vasten of leverziekte. De dosis bij bètablokkers maakt de ziekenhuisvoorraad op: vraag meer aan."
+},
+{
+"id": "d122",
+"n": "Digoxine-specifieke antistoffen",
+"alt": "Digoxine-Fab",
+"c": "antidote",
+"amp": "Flacon 40 mg poeder (bindt 0,5 mg digoxine)",
+"use": "Digoxine-intoxicatie met aritmie, K⁺ > 5 mEq/L bij acute overdosis, of circulatiestilstand",
+"dose": [
+"Bekende spiegel: flacons = spiegel (ng/ml) x gewicht (kg) / 100",
+"Acuut, onbekende hoeveelheid: 10 flacons i.v., zo nodig herhalen",
+"Chronisch, onbekende spiegel: 3-6 flacons i.v."
+],
+"dil": "Elke flacon oplossen in 4 ml water (10 mg/ml), dan in 100 ml NaCl 0,9%",
+"rate": "In 30 min; bolus bij circulatiestilstand",
+"max": "20 flacons",
+"warn": "Digoxinespiegel is daarna onbruikbaar. K⁺ daalt snel. Hartfalen of snel AF kan terugkeren."
+},
+{
+"id": "d123",
+"n": "Pralidoxim",
+"alt": "2-PAM",
+"c": "antidote",
+"amp": "Flacon 1 g poeder (sterkte verschilt per land)",
+"use": "Organofosfaatintoxicatie met spierzwakte, altijd met atropine",
+"dose": [
+"Oplaaddosis: 30 mg/kg i.v.",
+"Dan 8 mg/kg/h i.v."
+],
+"dil": "Oplaaddosis in 100 ml NaCl 0,9%. Infuus: 5 g in NaCl 0,9%, eindvolume 250 ml (20 mg/ml)",
+"rate": "Oplaaddosis in 20-30 min; dan 8 mg/kg/h",
+"max": "Oplaaddosis 2 g; infuus 650 mg/h",
+"warn": "Eerst atropine. Snelle injectie → circulatiestilstand, laryngospasme. Dosis verlagen bij nierinsufficiëntie. Bewijs onzeker: overleg met het vergiftigingencentrum (NVIC)."
+},
+{
+"id": "d124",
+"n": "Hydroxocobalamine",
+"alt": "",
+"c": "antidote",
+"amp": "Flacon 5 g poeder",
+"use": "Cyanide-intoxicatie, rookinhalatie met coma, shock of hoog lactaat",
+"dose": [
+"5 g i.v.; 5 g herhalen bij ernstig beeld of circulatiestilstand"
+],
+"dil": "5 g oplossen in 200 ml NaCl 0,9% (25 mg/ml)",
+"rate": "In 15 min; bolus bij circulatiestilstand",
+"max": "10 g",
+"warn": "Dagenlang rode huid en urine; stoort labbepalingen en SpO2. Aparte lijn. De ampul vitamine B12 van 1 mg is hier zinloos."
+},
+{
+"id": "d125",
+"n": "Fomepizol",
+"alt": "",
+"c": "antidote",
+"amp": "Flacon 1,5 g/1,5 ml (1 g/ml) of ampul 100 mg/20 ml (5 mg/ml)",
+"use": "Methanol- of ethyleenglycolintoxicatie",
+"dose": [
+"Oplaaddosis: 15 mg/kg i.v.",
+"Dan 10 mg/kg elke 12 uur, 4 doses, dan 15 mg/kg elke 12 uur",
+"Tijdens hemodialyse: elke 4 uur"
+],
+"dil": "Dosis in minstens 100 ml NaCl 0,9% of glucose 5%",
+"rate": "In 30 min",
+"max": "",
+"warn": "Verwijdert reeds gevormde toxische zuren niet: bel de nefroloog. Niet beschikbaar: ethanol volgens lokaal protocol."
+},
+{
+"id": "d126",
+"n": "Geactiveerde kool",
+"alt": "",
+"c": "antidote",
+"amp": "50 g poeder of suspensie",
+"use": "Recente intoxicatie met een adsorbeerbare stof",
+"dose": [
+"50 g oraal (1 g/kg), liefst in het eerste uur"
+],
+"dil": "50 g in 250-400 ml water. Oraal",
+"rate": "",
+"max": "100 g",
+"warn": "Nooit bij sufheid zonder beschermde luchtweg: aspiratie. Zinloos bij alcoholen, lithium, ijzer, zuren en logen."
+},
+{
+"id": "d127",
+"n": "Lipidenemulsie 20%",
+"alt": "Intralipid 20%",
+"c": "antidote",
+"amp": "Zak 20%, 250 ml of 500 ml",
+"use": "Systemische toxiciteit van lokaal anestheticum, circulatiestilstand door lipofiel middel",
+"dose": [
+"Bolus: 1,5 ml/kg i.v. (100 ml bij > 70 kg)",
+"Dan 0,25 ml/kg/min; bij instabiliteit bolus tweemaal herhalen en snelheid verdubbelen"
+],
+"dil": "Klaar voor gebruik",
+"rate": "Bolus in 2-3 min; infuus 0,25 ml/kg/min tot minstens 10 min na stabilisatie",
+"max": "12 ml/kg",
+"warn": "Propofol is geen alternatief. Bij circulatiestilstand door lokaal anestheticum adrenaline ≤ 1 mcg/kg per dosis. Pancreatitis, storing van labbepalingen."
+},
+{
+"id": "d128",
+"n": "Dantroleen",
+"alt": "",
+"c": "antidote",
+"amp": "Flacon 20 mg poeder",
+"use": "Maligne hyperthermie, ernstig maligne neurolepticasyndroom",
+"dose": [
+"Maligne hyperthermie: 2,5 mg/kg i.v., elke 5-10 min herhalen",
+"Maligne neurolepticasyndroom: 1-2,5 mg/kg i.v., dan 1 mg/kg elke 6 uur"
+],
+"dil": "Elke 20 mg oplossen in 60 ml water voor injectie, nooit NaCl of glucose",
+"rate": "Snelle i.v. bolus",
+"max": "10 mg/kg (zo nodig meer bij maligne hyperthermie)",
+"warn": "Bij 70 kg zijn 9 flacons nodig voor de eerste dosis: haal hulp bij het oplossen. Nooit met verapamil of diltiazem. Spierzwakte, flebitis."
+},
+{
+"id": "d129",
+"n": "Acetylsalicylzuur",
+"alt": "Aspirine",
+"c": "blood",
+"amp": "Tablet 100 mg; tablet 300 mg of 325 mg",
+"use": "Acuut coronair syndroom, herseninfarct",
+"dose": [
+"Coronair syndroom: 150-300 mg kauwen, dan 75-100 mg/dag",
+"Herseninfarct: 160-300 mg na uitsluiten van bloeding"
+],
+"dil": "Oraal, kauwen",
+"rate": "",
+"max": "325 mg eerste dosis",
+"warn": "Na trombolyse bij herseninfarct 24 uur wachten en CT herhalen. Gecontra-indiceerd bij echte allergie en actieve bloeding. Denk eerst aan dissectie."
+},
+{
+"id": "d130",
+"n": "Clopidogrel",
+"alt": "",
+"c": "blood",
+"amp": "Tablet 75 mg; tablet 300 mg",
+"use": "Acuut coronair syndroom, klein herseninfarct of TIA met hoog risico",
+"dose": [
+"PCI: 600 mg oraal",
+"Trombolyse: 300 mg; geen oplaaddosis (75 mg) bij > 75 jaar",
+"Klein herseninfarct of TIA: 300-600 mg, dan 75 mg/dag met acetylsalicylzuur gedurende 21 dagen"
+],
+"dil": "Oraal",
+"rate": "",
+"max": "Oplaaddosis 600 mg",
+"warn": "Vermijd omeprazol en esomeprazol. Bloeding. Stelt chirurgie 5 dagen uit."
+},
+{
+"id": "d131",
+"n": "Ticagrelor",
+"alt": "",
+"c": "blood",
+"amp": "Tablet 90 mg",
+"use": "Acuut coronair syndroom",
+"dose": [
+"Oplaaddosis 180 mg oraal, dan 90 mg elke 12 uur"
+],
+"dil": "Oraal; mag vermalen worden",
+"rate": "",
+"max": "Oplaaddosis 180 mg",
+"warn": "Gecontra-indiceerd bij eerdere intracraniële bloeding. Dyspneu en bradycardie. Niet in de eerste 24 uur na fibrinolyse."
+},
+{
+"id": "d132",
+"n": "Ongefractioneerde heparine",
+"alt": "Heparine-natrium",
+"c": "blood",
+"amp": "Flacon 25.000 IE/5 ml (5000 IE/ml)",
+"use": "Longembolie, acuut coronair syndroom, extremiteitsischemie, ernstige nierinsufficiëntie",
+"dose": [
+"Embolie: 80 IE/kg i.v., dan 18 IE/kg/h",
+"Coronair syndroom: 60 IE/kg i.v. (max 4000), dan 12 IE/kg/h (max 1000 IE/h)"
+],
+"dil": "Bolus: onverdund. Infuus: 25.000 IE in NaCl 0,9%, eindvolume 250 ml (100 IE/ml)",
+"rate": "10-25 IE/kg/h",
+"max": "Coronair syndroom: bolus 4000 IE, 1000 IE/h",
+"warn": "Meerdere flaconsterktes: lees tweemaal. aPTT of anti-Xa na 6 uur. Trombocyten i.v.m. HIT. Antidotum: protamine."
+},
+{
+"id": "d133",
+"n": "Enoxaparine",
+"alt": "",
+"c": "blood",
+"amp": "Spuit 40 mg/0,4 ml, 60 mg/0,6 ml en 80 mg/0,8 ml (100 mg/ml)",
+"use": "Veneuze trombo-embolie, acuut coronair syndroom, profylaxe",
+"dose": [
+"Behandeling: 1 mg/kg s.c. elke 12 uur",
+"Klaring < 30 ml/min: 1 mg/kg elke 24 uur",
+"STEMI met lyse: eerst 30 mg i.v.; bij ≥ 75 jaar geen bolus en 0,75 mg/kg elke 12 uur",
+"Profylaxe: 40 mg s.c. per dag; 20-30 mg bij klaring < 30 ml/min"
+],
+"dil": "Onverdund, s.c.",
+"rate": "",
+"max": "STEMI: eerste twee doses elk 100 mg (75 mg bij ≥ 75 jaar)",
+"warn": "Niet heen en weer wisselen met heparine. Spinaal hematoom bij lumbaalpunctie: wacht 24 uur na een therapeutische dosis."
+},
+{
+"id": "d134",
+"n": "Apixaban",
+"alt": "",
+"c": "blood",
+"amp": "Tablet 5 mg; tablet 2,5 mg",
+"use": "Veneuze trombo-embolie, atriumfibrilleren",
+"dose": [
+"Embolie of DVT: 10 mg oraal elke 12 uur gedurende 7 dagen, dan 5 mg elke 12 uur",
+"Atriumfibrilleren: 5 mg elke 12 uur; 2,5 mg bij criteria voor dosisreductie"
+],
+"dil": "Oraal",
+"rate": "",
+"max": "20 mg/dag",
+"warn": "Niet bij mechanische klep, antifosfolipidensyndroom of zwangerschap. Let op carbamazepine, fenytoïne, azolen."
+},
+{
+"id": "d135",
+"n": "Rivaroxaban",
+"alt": "",
+"c": "blood",
+"amp": "Tablet 15 mg; tablet 20 mg",
+"use": "Veneuze trombo-embolie, atriumfibrilleren",
+"dose": [
+"Embolie of DVT: 15 mg oraal elke 12 uur gedurende 21 dagen, dan 20 mg per dag",
+"Atriumfibrilleren: 20 mg per dag; 15 mg bij klaring 15-49 ml/min"
+],
+"dil": "Oraal, met voedsel",
+"rate": "",
+"max": "30 mg/dag",
+"warn": "Zonder voedsel daalt de absorptie. Niet bij mechanische klep, antifosfolipidensyndroom of zwangerschap."
+},
+{
+"id": "d136",
+"n": "Alteplase",
+"alt": "rt-PA",
+"c": "blood",
+"amp": "Flacon 50 mg poeder met 50 ml oplosmiddel",
+"use": "Herseninfarct, hoogrisicolongembolie, STEMI zonder PCI",
+"dose": [
+"Herseninfarct: 0,9 mg/kg i.v., 10% als bolus en de rest in 60 min",
+"Embolie met shock: 100 mg i.v. in 2 uur; bij circulatiestilstand bolus 50 mg",
+"STEMI: bolus 15 mg, 0,75 mg/kg in 30 min (max 50 mg), 0,5 mg/kg in 60 min (max 35 mg)"
+],
+"dil": "50 mg oplossen in 50 ml bijgeleverd water (1 mg/ml)",
+"rate": "Herseninfarct: bolus in 1 min, rest in 60 min",
+"max": "Herseninfarct 90 mg; embolie 100 mg (1,5 mg/kg bij < 65 kg); STEMI 100 mg",
+"warn": "De dosis bij herseninfarct is niet die bij embolie. Vooraf bloeddruk < 185/110 mmHg. Bij herseninfarct 24 uur geen antistolling of plaatjesremmer."
+},
+{
+"id": "d137",
+"n": "Tenecteplase",
+"alt": "TNK",
+"c": "blood",
+"amp": "Flacon 40 mg of 50 mg poeder (5 mg/ml); flacon 25 mg voor herseninfarct",
+"use": "STEMI zonder PCI binnen 120 min, herseninfarct",
+"dose": [
+"STEMI op gewicht: < 60 kg 30 mg, 60-69 kg 35 mg, 70-79 kg 40 mg, 80-89 kg 45 mg, ≥ 90 kg 50 mg",
+"STEMI bij patiënten > 75 jaar: halve dosis",
+"Herseninfarct: 0,25 mg/kg i.v."
+],
+"dil": "Oplossen met bijgeleverd water tot 5 mg/ml",
+"rate": "Eenmalige i.v. bolus in 5-10 s",
+"max": "STEMI 50 mg; herseninfarct 25 mg",
+"warn": "Gebruik nooit de STEMI-dosis bij herseninfarct. Slaat neer in glucose: spoelen met NaCl 0,9%. Niet beschikbaar: alteplase."
+},
+{
+"id": "d138",
+"n": "Tranexaminezuur",
+"alt": "",
+"c": "blood",
+"amp": "Ampul 500 mg/5 ml (100 mg/ml)",
+"use": "Traumabloeding < 3 uur, fluxus postpartum < 3 uur, hevig vaginaal bloedverlies",
+"dose": [
+"Trauma: 1 g i.v. in 10 min, dan 1 g in 8 uur",
+"Postpartum: 1 g i.v. in 10 min, na 30 min herhalen bij aanhoudend bloedverlies",
+"Hevige menstruatie: 1 g oraal elke 8 uur, tot 5 dagen"
+],
+"dil": "1 g in 100 ml NaCl 0,9%; tweede gram in 500 ml",
+"rate": "1 g in 10 min",
+"max": "2 g bij trauma",
+"warn": "Na 3 uur mogelijk meer sterfte. Snelle bolus → hypotensie; hoge doses → insulten. Niet zinvol bij GI-bloeding."
+},
+{
+"id": "d139",
+"n": "Vitamine K",
+"alt": "Fytomenadion",
+"c": "blood",
+"amp": "Ampul 10 mg/1 ml",
+"use": "Ernstige bloeding onder warfarine, zeer hoge INR",
+"dose": [
+"Ernstige bloeding: 10 mg i.v. met protrombinecomplex",
+"INR > 10 zonder bloeding: 2,5-5 mg oraal"
+],
+"dil": "10 mg in 50-100 ml NaCl 0,9% of glucose 5%",
+"rate": "In 20-30 min, niet sneller dan 1 mg/min",
+"max": "10 mg per dosis",
+"warn": "Werkt na 6-12 uur: stelpt alleen geen bloeding. Anafylactoïde reactie bij snel geven. Niet i.m."
+},
+{
+"id": "d140",
+"n": "Protamine",
+"alt": "Protaminesulfaat",
+"c": "blood",
+"amp": "Ampul 50 mg/5 ml (10 mg/ml)",
+"use": "Antagoneren van heparine",
+"dose": [
+"Heparine: 1 mg i.v. per 100 IE gegeven in de laatste 2-3 uur",
+"Enoxaparine < 8 uur: 1 mg per 1 mg; 8-12 uur: 0,5 mg per 1 mg"
+],
+"dil": "Onverdund of in 50 ml NaCl 0,9%",
+"rate": "In 10 min, niet sneller dan 5 mg/min",
+"max": "50 mg per dosis",
+"warn": "Hypotensie, bradycardie, anafylaxie (visallergie, eerdere blootstelling). Antagoneert enoxaparine slechts deels. Overmaat werkt antistollend."
+},
+{
+"id": "d141",
+"n": "Protrombinecomplexconcentraat",
+"alt": "4F-PCC",
+"c": "blood",
+"amp": "Flacon 500 IE en 1000 IE poeder",
+"use": "Ernstige bloeding onder warfarine of factor Xa-remmers",
+"dose": [
+"Warfarine, INR 2-3,9: 25 IE/kg i.v.",
+"INR 4-6: 35 IE/kg; INR > 6: 50 IE/kg",
+"Factor Xa-remmers: 2000 IE of 25-50 IE/kg"
+],
+"dil": "Oplossen met bijgeleverd oplosmiddel, 25 IE/ml",
+"rate": "Tot 8 ml/min (circa 200 IE/min)",
+"max": "Respectievelijk 2500, 3500 en 5000 IE",
+"warn": "Altijd met vitamine K bij warfarine. Trombose. Sommige merken bevatten heparine. Niet beschikbaar: plasma 15 ml/kg."
+},
+{
+"id": "d142",
+"n": "Idarucizumab",
+"alt": "",
+"c": "blood",
+"amp": "Flacon 2,5 g/50 ml",
+"use": "Antagoneren van dabigatran bij ernstige bloeding of spoedoperatie",
+"dose": [
+"5 g i.v. (twee flacons van 2,5 g)"
+],
+"dil": "Onverdund",
+"rate": "Elke flacon in 5-10 min, na elkaar",
+"max": "5 g",
+"warn": "Alleen voor dabigatran, niet voor apixaban of rivaroxaban. Niet beschikbaar: protrombinecomplex 50 IE/kg en overweeg dialyse."
+},
+{
+"id": "d143",
+"n": "Fibrinogeenconcentraat",
+"alt": "",
+"c": "blood",
+"amp": "Flacon 1 g poeder",
+"use": "Ernstige bloeding met fibrinogeen < 1,5 g/L (< 2 g/L in de verloskunde)",
+"dose": [
+"3-4 g i.v., herhalen op geleide van spiegel"
+],
+"dil": "1 g oplossen in 50 ml water voor injectie, niet schudden",
+"rate": "Niet sneller dan 5 ml/min; sneller alleen bij massaal bloedverlies",
+"max": "",
+"warn": "Trombose. Niet beschikbaar: cryoprecipitaat 10 eenheden (twee pools). Bepaal fibrinogeen vroeg bij fluxus postpartum."
+},
+{
+"id": "d144",
+"n": "Oxytocine",
+"alt": "",
+"c": "ob",
+"amp": "Ampul 10 IE/1 ml (ook 5 IE/ml)",
+"use": "Preventie en behandeling van fluxus postpartum",
+"dose": [
+"Preventie: 10 IE i.m. na geboorte van het kind",
+"Fluxus: 5 IE langzaam i.v., eventueel eenmaal herhalen, dan 10 IE/h gedurende 4 uur"
+],
+"dil": "Bolus: onverdund of in 10 ml NaCl 0,9%. Infuus: 40 IE in NaCl 0,9%, eindvolume 500 ml (0,08 IE/ml)",
+"rate": "5 IE in 1-2 min of langer; infuus 10 IE/h",
+"max": "40 IE in het infuus",
+"warn": "Snelle i.v. bolus → hypotensie en circulatiestilstand. Grote volumes → hyponatriëmie. Gekoeld bewaren."
+},
+{
+"id": "d145",
+"n": "Misoprostol",
+"alt": "",
+"c": "ob",
+"amp": "Tablet 200 mcg",
+"use": "Fluxus postpartum als oxytocine faalt of ontbreekt, vroege miskraam",
+"dose": [
+"Fluxus: 800 mcg sublinguaal eenmalig",
+"Incomplete miskraam < 13 weken: 600 mcg oraal of 400 mcg sublinguaal"
+],
+"dil": "Sublinguaal, oraal of vaginaal",
+"rate": "",
+"max": "800 mcg per dosis",
+"warn": "Koorts en rillen zijn te verwachten. Gecontra-indiceerd bij gewenste doorgaande zwangerschap. Uterusruptuur bij littekenuterus laat in de zwangerschap."
+},
+{
+"id": "d146",
+"n": "Methylergometrine",
+"alt": "Methylergonovine",
+"c": "ob",
+"amp": "Ampul 0,2 mg/1 ml",
+"use": "Fluxus postpartum door uterusatonie",
+"dose": [
+"0,2 mg i.m., elke 2-4 uur herhalen"
+],
+"dil": "Onverdund, i.m.",
+"rate": "",
+"max": "5 doses (1 mg)",
+"warn": "Gecontra-indiceerd bij hypertensie, pre-eclampsie en coronairlijden. Vermijd i.v. Alleen ergometrine beschikbaar: 0,2-0,5 mg i.m."
+},
+{
+"id": "d147",
+"n": "Carboprost",
+"alt": "",
+"c": "ob",
+"amp": "Ampul 0,25 mg/1 ml",
+"use": "Fluxus postpartum refractair voor oxytocine",
+"dose": [
+"0,25 mg diep i.m., elke 15-90 min herhalen"
+],
+"dil": "Onverdund, i.m.",
+"rate": "",
+"max": "2 mg (8 doses)",
+"warn": "Gecontra-indiceerd bij astma. Nooit i.v. Diarree, braken, koorts. Gekoeld bewaren."
+},
+{
+"id": "d148",
+"n": "Magnesiumsulfaat",
+"alt": "",
+"c": "ob",
+"amp": "Ampul 50% 10 ml (5 g); sterkte verschilt per land",
+"use": "Eclampsie, ernstige pre-eclampsie, torsades de pointes, ernstig astma",
+"dose": [
+"Eclampsie: 4 g i.v., dan 1 g/h gedurende 24 uur; bij nieuw insult nog 2 g i.v.",
+"Torsades: 2 g i.v.",
+"Astma: 2 g i.v. eenmalig"
+],
+"dil": "Oplaaddosis: 4 g (8 ml van 50%) in 100 ml NaCl 0,9%. Infuus: 20 g (40 ml van 50%) + 460 ml NaCl 0,9%, eindvolume 500 ml (40 mg/ml)",
+"rate": "Oplaaddosis eclampsie in 5-15 min; torsades in 10 min, bolus indien polsloos; astma in 20 min; infuus 1-2 g/h",
+"max": "2 g/h",
+"warn": "Areflexie → stop. Antidotum: calciumgluconaat 10% 10 ml i.v. Bij nierinsufficiëntie infuus halveren of stoppen. Geef 50% nooit onverdund i.v."
+},
+{
+"id": "d149",
+"n": "Nifedipine",
+"alt": "",
+"c": "ob",
+"amp": "Capsule 10 mg met directe afgifte; tablet 20 mg",
+"use": "Ernstige hypertensie in de zwangerschap, vroegtijdige weeën",
+"dose": [
+"Hypertensie: 10 mg oraal, dan 20 mg elke 20 min, nog 2 doses",
+"Vroegtijdige weeën: 20 mg oraal, dan 10-20 mg elke 6-8 uur"
+],
+"dil": "Oraal, doorslikken",
+"rate": "",
+"max": "50 mg in het eerste uur bij hypertensie",
+"warn": "Nooit sublinguaal of stukbijten: plotselinge hypotensie. Niet bij hypertensieve urgentie buiten de zwangerschap. Vermijd bij hartziekte."
+},
+{
+"id": "d150",
+"n": "Betamethason",
+"alt": "",
+"c": "ob",
+"amp": "Suspensie 6 mg/ml of ampul 4 mg/ml: lees het etiket",
+"use": "Foetale longrijping bij dreigende vroeggeboorte",
+"dose": [
+"12 mg i.m., 2 doses met 24 uur ertussen, van 24 tot 34 weken"
+],
+"dil": "Onverdund, i.m.",
+"rate": "",
+"max": "24 mg per kuur",
+"warn": "Stel overplaatsing niet uit voor de tweede dosis. Verhoogt dagenlang de maternale glucose. Niet beschikbaar: dexamethason 6 mg i.m. elke 12 uur, 4 doses."
+}
+]

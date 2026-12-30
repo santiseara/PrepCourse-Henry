@@ -1,0 +1,1202 @@
+[
+{
+"id": "d076",
+"n": "Cetirizin",
+"alt": "",
+"c": "resp",
+"amp": "10 mg tabletta",
+"use": "Urticaria, allergiás rhinitis, bőrtünetek anafilaxia után",
+"dose": [
+"10 mg po. naponta egyszer; vesekárosodásban 5 mg"
+],
+"dil": "Po.",
+"rate": "",
+"max": "10 mg/nap (urticariában szakorvos nagyobb adagot is ad)",
+"warn": "Nem kezeli a légutat, a légzést vagy a sokkot: arra adrenalin kell. Álmosságot okozhat."
+},
+{
+"id": "d077",
+"n": "Ceftriaxon",
+"alt": "",
+"c": "infect",
+"amp": "1 g porampulla",
+"use": "Pneumonia, pyelonephritis, meningitis, sepsis, hasűri infekció",
+"dose": [
+"Szokásos: 1-2 g iv. 24 óránként",
+"Meningitis: 2 g iv. 12 óránként",
+"Gonorrhoea: 500 mg-1 g im. egyszeri adag"
+],
+"dil": "1-2 g 100 ml 0,9%-os NaCl-ban",
+"rate": "30 perc alatt",
+"max": "4 g/nap",
+"warn": "Ne keverd kalciumtartalmú oldattal, pl. Ringer-laktáttal. Nem hat Pseudomonasra, enterococcusra és Listeriára."
+},
+{
+"id": "d078",
+"n": "Cefazolin",
+"alt": "",
+"c": "infect",
+"amp": "1 g porampulla",
+"use": "Cellulitis, nyílt törés, sebészi profilaxis",
+"dose": [
+"Cellulitis: 1-2 g iv. 8 óránként",
+"Nyílt törés vagy profilaxis: 2 g iv.; 3 g, ha ≥ 120 kg"
+],
+"dil": "1-2 g 50-100 ml 0,9%-os NaCl-ban",
+"rate": "Bolus 3-5 perc alatt vagy infúzió 30 perc alatt",
+"max": "6 g/nap; súlyos infekcióban 12 g/nap",
+"warn": "MRSA-ra nem hat. Veseelégtelenségben módosítsd az adagot. A liquorba nem jut be."
+},
+{
+"id": "d079",
+"n": "Cefepim",
+"alt": "",
+"c": "infect",
+"amp": "1 g és 2 g porampulla",
+"use": "Lázas neutropenia, Pseudomonas-kockázat, nosocomialis infekció",
+"dose": [
+"2 g iv. 8 óránként",
+"Kevésbé súlyos infekció: 1-2 g iv. 12 óránként"
+],
+"dil": "2 g 100 ml 0,9%-os NaCl-ban",
+"rate": "30 perc alatt",
+"max": "6 g/nap",
+"warn": "Encephalopathia és nonconvulsiv status, ha veseelégtelenségben nem módosítod. Anaerobokra és ESBL-re nem hat."
+},
+{
+"id": "d080",
+"n": "Piperacillin-tazobaktám",
+"alt": "",
+"c": "infect",
+"amp": "4,5 g (4 g + 0,5 g) porampulla",
+"use": "Súlyos hasűri infekció, lázas neutropenia, nosocomialis sepsis",
+"dose": [
+"4,5 g iv. 6-8 óránként; az első adag azonnal"
+],
+"dil": "4,5 g 100 ml 0,9%-os NaCl-ban",
+"rate": "30 perc alatt; a további adagok 4 óra alatt is mehetnek",
+"max": "18 g/nap",
+"warn": "Penicillinallergiában ellenjavallt. MRSA-ra és ESBL-re nem megbízható. Veseelégtelenségben módosítsd."
+},
+{
+"id": "d081",
+"n": "Amoxicillin-klavulánsav",
+"alt": "",
+"c": "infect",
+"amp": "875/125 mg tabletta; 1 g/200 mg porampulla",
+"use": "Harapás, sinusitis, pneumonia társbetegséggel, diverticulitis",
+"dose": [
+"Po.: 875/125 mg 12 óránként",
+"Iv.: 1,2 g (1 g/200 mg) 8 óránként"
+],
+"dil": "Iv.: 1,2 g 100 ml 0,9%-os NaCl-ban",
+"rate": "Iv. 30 perc alatt",
+"max": "Iv. 1,2 g 6 óránként",
+"warn": "Ellenjavallt penicillinallergiában vagy korábbi gyógyszeres icterus után. Hasmenés. Iv. forma nem mindenhol kapható."
+},
+{
+"id": "d082",
+"n": "Amoxicillin",
+"alt": "",
+"c": "infect",
+"amp": "500 mg kapszula; 1 g tabletta",
+"use": "Alacsony kockázatú pneumonia, streptococcus-pharyngitis, fogászati infekció",
+"dose": [
+"Pneumonia: 1 g po. 8 óránként 5 napig",
+"Streptococcus-pharyngitis: 500 mg po. 12 óránként 10 napig"
+],
+"dil": "Po.",
+"rate": "",
+"max": "3 g/nap ezekben a javallatokban",
+"warn": "Penicillinallergiában ellenjavallt. Mononucleosis infectiosában kiütés. Atípusos kórokozókra nem hat."
+},
+{
+"id": "d083",
+"n": "Ampicillin",
+"alt": "",
+"c": "infect",
+"amp": "1 g porampulla",
+"use": "Listeria-meningitis (> 50 év, terhesség, immunszuppresszió), enterococcus",
+"dose": [
+"Meningitis: 2 g iv. 4 óránként, ceftriaxon mellé",
+"Egyéb infekció: 1-2 g iv. 6 óránként"
+],
+"dil": "2 g 100 ml 0,9%-os NaCl-ban",
+"rate": "15-30 perc alatt",
+"max": "12 g/nap",
+"warn": "Ha időseknél kimarad, a Listeria fedezetlen marad. Penicillinallergiában ellenjavallt."
+},
+{
+"id": "d084",
+"n": "Meropenem",
+"alt": "",
+"c": "infect",
+"amp": "1 g porampulla",
+"use": "Súlyos sepsis ESBL-kockázattal, meningitis, necrotizáló infekció",
+"dose": [
+"1 g iv. 8 óránként",
+"Meningitis: 2 g iv. 8 óránként"
+],
+"dil": "1-2 g 100 ml 0,9%-os NaCl-ban",
+"rate": "15-30 perc alatt; az első adag után nyújtott infúzió 3 óra alatt",
+"max": "6 g/nap",
+"warn": "A valproát szintjét hatástalanra csökkenti → görcsök. Veseelégtelenségben módosítsd. MRSA-ra nem hat."
+},
+{
+"id": "d085",
+"n": "Vankomicin",
+"alt": "",
+"c": "infect",
+"amp": "500 mg és 1 g porampulla",
+"use": "MRSA, súlyos sepsis, meningitis",
+"dose": [
+"Telítés: 25-30 mg/kg iv.",
+"Majd 15-20 mg/kg iv. 8-12 óránként, szint szerint"
+],
+"dil": "Legfeljebb 5 mg/ml: 1 g 250 ml, 2 g 500 ml 0,9%-os NaCl-ban",
+"rate": "Legfeljebb 1 g/óra",
+"max": "3 g telítő adag",
+"warn": "Gyors infúzió → kipirulás és hypotonia: lassítsd. Nephrotoxicus, piperacillin-tazobaktámmal fokozottan. A telítő adagot veseelégtelenségben sem csökkentjük."
+},
+{
+"id": "d086",
+"n": "Linezolid",
+"alt": "",
+"c": "infect",
+"amp": "600 mg/300 ml zsák; 600 mg tabletta",
+"use": "MRSA-pneumonia vagy -bőrinfekció, ha vankomicin nem adható",
+"dose": [
+"600 mg iv. vagy po. 12 óránként"
+],
+"dil": "Felhasználásra kész",
+"rate": "Iv. 30-120 perc alatt",
+"max": "1200 mg/nap",
+"warn": "Szerotonin-szindróma SSRI, tramadol vagy MAO-gátló mellett. 10-14 nap után thrombocytopenia."
+},
+{
+"id": "d087",
+"n": "Klindamicin",
+"alt": "",
+"c": "infect",
+"amp": "600 mg/4 ml (150 mg/ml) ampulla; 300 mg kapszula",
+"use": "Necrotizáló fasciitis (toxingátlás), penicillinallergia",
+"dose": [
+"Súlyos: 600-900 mg iv. 8 óránként",
+"Po.: 300-450 mg 6-8 óránként"
+],
+"dil": "600-900 mg 100 ml 0,9%-os NaCl-ban",
+"rate": "30 perc alatt, legfeljebb 30 mg/perc",
+"max": "2700 mg/nap",
+"warn": "Soha ne iv. bolusban: keringésmegállás. Clostridioides difficile. Necrotizáló infekcióban kiegészítés, nem monoterápia."
+},
+{
+"id": "d088",
+"n": "Metronidazol",
+"alt": "",
+"c": "infect",
+"amp": "500 mg/100 ml zsák; 500 mg tabletta",
+"use": "Anaerobok, hasűri infekció, kismedencei gyulladás",
+"dose": [
+"500 mg iv. 8 óránként",
+"Po.: 500 mg 8-12 óránként"
+],
+"dil": "Felhasználásra kész",
+"rate": "30-60 perc alatt",
+"max": "4 g/nap",
+"warn": "Alkohol tilos a kezelés alatt és utána 48-72 óráig. Warfarin mellett emeli az INR-t. Tartós adásnál görcsök és neuropathia."
+},
+{
+"id": "d089",
+"n": "Azitromicin",
+"alt": "",
+"c": "infect",
+"amp": "500 mg porampulla; 500 mg tabletta",
+"use": "Pneumonia (atípusos kórokozók), chlamydia, ha doxiciklin nem adható",
+"dose": [
+"Pneumonia: 500 mg iv. vagy po. naponta 3-5 napig",
+"Chlamydia: 1 g po. egyszeri adag"
+],
+"dil": "500 mg 250 ml 0,9%-os NaCl-ban (2 mg/ml)",
+"rate": "Legalább 60 perc alatt",
+"max": "500 mg/nap iv.",
+"warn": "Soha ne bolusban. QT-megnyúlás: EKG, ha más QT-nyújtó szert kap vagy alacsony a K⁺."
+},
+{
+"id": "d090",
+"n": "Doxiciklin",
+"alt": "",
+"c": "infect",
+"amp": "100 mg tabletta; 100 mg injekciós üveg",
+"use": "Pneumonia, kismedencei gyulladás, bőr-MRSA, kullancs terjesztette betegség",
+"dose": [
+"100 mg po. 12 óránként",
+"Iv.: 100 mg 12 óránként"
+],
+"dil": "Po. Iv.: 100 mg 250 ml 0,9%-os NaCl-ban",
+"rate": "Iv. 1-2 óra alatt",
+"max": "200 mg/nap",
+"warn": "Terhességben kerüld. Vízzel, ülve vegye be: nyelőcsőfekély. Fényérzékenység."
+},
+{
+"id": "d091",
+"n": "Levofloxacin",
+"alt": "",
+"c": "infect",
+"amp": "500 mg/100 ml zsák; 750 mg/150 ml zsák; 500 mg tabletta",
+"use": "Pneumonia béta-laktám-allergiában, pyelonephritis",
+"dose": [
+"750 mg iv. vagy po. 24 óránként",
+"Vagy 500 mg 12-24 óránként, ahol nincs 750 mg"
+],
+"dil": "Felhasználásra kész",
+"rate": "500 mg 60 perc alatt; 750 mg 90 perc alatt",
+"max": "1000 mg/nap",
+"warn": "QT-megnyúlás, ínszakadás, aortaaneurysma, hypoglykaemia, görcsök. Elfedheti a tuberculosist. Veseelégtelenségben módosítsd."
+},
+{
+"id": "d092",
+"n": "Ciprofloxacin",
+"alt": "",
+"c": "infect",
+"amp": "200 mg/100 ml vagy 400 mg/200 ml zsák; 500 mg tabletta",
+"use": "Pyelonephritis, hasűri infekció metronidazollal, súlyos utazók hasmenése",
+"dose": [
+"Iv.: 400 mg 12 óránként; Pseudomonasra 8 óránként",
+"Po.: 500 mg 12 óránként"
+],
+"dil": "Felhasználásra kész",
+"rate": "60 perc alatt",
+"max": "1200 mg/nap iv.",
+"warn": "Pneumococcusra gyenge: pneumoniára nem való. Tizanidinnel ellenjavallt. Ín, aorta, QT."
+},
+{
+"id": "d093",
+"n": "Gentamicin",
+"alt": "",
+"c": "infect",
+"amp": "80 mg/2 ml (40 mg/ml) ampulla",
+"use": "Pyelonephritis, Gram-negatív sepsis, szennyezett nyílt törés",
+"dose": [
+"5-7 mg/kg iv. naponta egyszer"
+],
+"dil": "Az adag 100 ml 0,9%-os NaCl-ban",
+"rate": "30-60 perc alatt",
+"max": "7 mg/kg/nap",
+"warn": "Nephro- és ototoxicus: ne ismételd, ha a kreatinin emelkedik. Myasthenia gravisban ellenjavallt. Obesitasban korrigált testsúllyal számolj."
+},
+{
+"id": "d094",
+"n": "Trimetoprim-szulfametoxazol",
+"alt": "Ko-trimoxazol",
+"c": "infect",
+"amp": "160/800 mg tabletta; 80/400 mg 5 ml-es ampullánként",
+"use": "Cystitis, bőr-MRSA, Pneumocystis-pneumonia",
+"dose": [
+"Cystitis: 160/800 mg po. 12 óránként 3 napig",
+"Pneumocystis: 15-20 mg/kg/nap trimetoprim iv., 6-8 óránkénti részletekben"
+],
+"dil": "Po. Iv.: minden 5 ml-es ampulla 125 ml 5%-os glükózban",
+"rate": "Iv. 60-90 perc alatt",
+"max": "20 mg/kg/nap trimetoprim",
+"warn": "Hyperkalaemia ACE-gátló vagy spironolakton mellett. Emeli az INR-t. Szulfonamidallergiában ellenjavallt. Késői terhességben kerüld."
+},
+{
+"id": "d095",
+"n": "Nitrofurantoin",
+"alt": "",
+"c": "infect",
+"amp": "100 mg módosított hatóanyag-leadású kapszula",
+"use": "Szövődménymentes cystitis",
+"dose": [
+"100 mg po. 12 óránként 5 napig",
+"Azonnali hatóanyag-leadású forma: 50-100 mg 6 óránként"
+],
+"dil": "Po.",
+"rate": "",
+"max": "400 mg/nap",
+"warn": "Pyelonephritisben, prostatitisben hatástalan. Kerüld, ha CrCl < 30-45 ml/perc, G6PD-hiányban vagy a terhesség végén."
+},
+{
+"id": "d096",
+"n": "Foszfomicin",
+"alt": "Foszfomicin-trometamol",
+"c": "infect",
+"amp": "3 g tasak",
+"use": "Szövődménymentes cystitis, terhességben is",
+"dose": [
+"3 g po. egyszeri adag, este, üres hólyaggal"
+],
+"dil": "Egy pohár vízben feloldva. Po.",
+"rate": "",
+"max": "3 g",
+"warn": "Pyelonephritisre nem való. A metoklopramid csökkenti a felszívódását. Enyhe hasmenés."
+},
+{
+"id": "d097",
+"n": "Aciklovir",
+"alt": "Aciklovir",
+"c": "infect",
+"amp": "250 mg porampulla; 800 mg tabletta",
+"use": "Herpes-encephalitis, herpes zoster",
+"dose": [
+"Encephalitis: 10 mg/kg iv. 8 óránként, 14-21 napig",
+"Zoster: 800 mg po. naponta 5-ször 7 napig"
+],
+"dil": "Legfeljebb 5 mg/ml: az adag 250 ml 0,9%-os NaCl-ban",
+"rate": "60 perc alatt",
+"max": "",
+"warn": "Gyors infúzió vagy exsiccosis → veseelégtelenség kristályoktól: hidrálj. Veseelégtelenségben módosítsd: neurotoxicitás. Ne várj a PCR-re."
+},
+{
+"id": "d098",
+"n": "Oszeltamivir",
+"alt": "",
+"c": "infect",
+"amp": "75 mg kapszula",
+"use": "Influenza kockázati csoportba tartozó vagy hospitalizált felnőttnél",
+"dose": [
+"Kezelés: 75 mg po. 12 óránként 5 napig",
+"CrCl 30-60 ml/perc: 30 mg 12 óránként"
+],
+"dil": "Po.",
+"rate": "",
+"max": "150 mg/nap",
+"warn": "Az első 48 órában a leghasznosabb, de súlyos vagy hospitalizált betegnek később is add. Hányás: étkezés közben vegye be."
+},
+{
+"id": "d099",
+"n": "Artezunát",
+"alt": "",
+"c": "infect",
+"amp": "60 mg porampulla (30, 110 és 120 mg is van)",
+"use": "Súlyos malária",
+"dose": [
+"2,4 mg/kg iv. vagy im. a 0., 12. és 24. órában, majd 24 óránként",
+"Legalább 3 adag, majd teljes po. kombinált kúra"
+],
+"dil": "60 mg üveg: 1 ml 5%-os nátrium-hidrogén-karbonát + 5 ml 0,9%-os NaCl (10 mg/ml). Más kiszerelés: a betegtájékoztató szerint",
+"rate": "Lassú iv. bolus 1-2 perc alatt",
+"max": "",
+"warn": "Elkészítés után 1 órán belül add be. Infúzióban nem adható. Késői haemolysis: hetente vérkép 4 hétig."
+},
+{
+"id": "d100",
+"n": "Humán gyors hatású inzulin",
+"alt": "Reguláris inzulin",
+"c": "endo",
+"amp": "100 NE/ml, 10 ml injekciós üveg",
+"use": "Diabeteses ketoacidosis, hyperosmolaris állapot, hyperkalaemia",
+"dose": [
+"Ketoacidosis: 0,1 NE/kg/óra iv.",
+"Hyperosmolaris állapot ketosis nélkül: 0,05 NE/kg/óra iv.",
+"Hyperkalaemia: 10 NE iv. 25 g glükózzal"
+],
+"dil": "Infúzió: 50 NE 0,9%-os NaCl-ban, végtérfogat 50 ml (1 NE/ml)",
+"rate": "0,02-0,14 NE/kg/óra",
+"max": "",
+"warn": "Ne indítsd, ha K⁺ < 3,5 mEq/l. Inzulinfecskendőt használj: a 10-szeres hiba öl. Előbb folyass át 20 ml-t a szereléken. Óránként vércukor."
+},
+{
+"id": "d101",
+"n": "50%-os glükóz",
+"alt": "50%-os dextróz",
+"c": "endo",
+"amp": "50%-os ampulla (0,5 g/ml): 25 g = 50 ml",
+"use": "Súlyos hypoglykaemia, hyperkalaemia inzulinnal",
+"dose": [
+"Hypoglykaemia: 25 g iv. (50 ml 50%-os vagy 250 ml 10%-os)",
+"10-15 perc múlva ismételd, ha a vércukor < 70 mg/dl (3,9 mmol/l)"
+],
+"dil": "Perifériás vénába inkább 10% vagy 20%; 50% nagy vénába",
+"rate": "50 ml 50%-os 3-5 perc alatt; 250 ml 10%-os 10-15 perc alatt",
+"max": "",
+"warn": "Extravasatio → necrosis. Szulfonilurea vagy tartós hatású inzulin után a hypoglykaemia visszatér: infúzió és felvétel."
+},
+{
+"id": "d102",
+"n": "Kálium-klorid",
+"alt": "",
+"c": "endo",
+"amp": "10 ml-es ampullák 10-20 mEq tartalommal: olvasd el a címkét",
+"use": "Hypokalaemia, ketoacidosis",
+"dose": [
+"Enyhe: 40 mEq po. 6-8 óránként",
+"Súlyos vagy EKG-eltérés: 10-20 mEq/óra iv.",
+"Ketoacidosis, K⁺ 3,5-5: 10-20 mEq a folyadék minden literébe"
+],
+"dil": "Periférián: 20-40 mEq 1 liter 0,9%-os NaCl-ban, jól összekeverve",
+"rate": "Periférián 10 mEq/óra; 20 mEq/óra EKG-monitorozással",
+"max": "20 mEq/óra (legfeljebb 40 mEq/óra csak ITO-n, centrális vénán)",
+"warn": "Soha ne hígítatlanul, soha ne bolusban: keringésmegállás. Veseelégtelenségben vagy anuriában halálos lehet: kisebb adag, korai K⁺-kontroll. A Mg²⁺-t is rendezd. Kezdetben ne glükózban hígítsd."
+},
+{
+"id": "d103",
+"n": "Kalcium-glükonát",
+"alt": "",
+"c": "endo",
+"amp": "10% 10 ml (1 g, 2,2 mmol Ca²⁺) ampulla",
+"use": "Hyperkalaemia EKG-eltéréssel, hypocalcaemia, kalciumcsatorna-blokkoló túladagolás",
+"dose": [
+"Hyperkalaemia: 30 ml 10%-os iv., 5-10 perc múlva ismételd, ha az EKG-eltérés marad",
+"Hypocalcaemia: 10-20 ml 10%-os iv., majd infúzió"
+],
+"dil": "Hígítatlanul vagy 50-100 ml 5%-os glükózban. Infúzió hypocalcaemiában: 100 ml 10%-os + 900 ml 5%-os glükóz, végtérfogat 1 liter",
+"rate": "5-10 perc alatt; infúzió 50 ml/óra",
+"max": "",
+"warn": "A K⁺-t nem csökkenti: csak a szívet védi 30-60 percig. Soha ne bikarbonáttal vagy ceftriaxonnal. Digoxin mellett 20-30 perc alatt add."
+},
+{
+"id": "d104",
+"n": "Kalcium-klorid",
+"alt": "",
+"c": "endo",
+"amp": "10% 10 ml (1 g, 6,8 mmol Ca²⁺) ampulla",
+"use": "Hyperkalaemia keringésmegállásban, masszív transzfúzió, kalciumcsatorna-blokkoló túladagolás",
+"dose": [
+"Hyperkalaemia vagy keringésmegállás: 10 ml 10%-os iv.",
+"Masszív transzfúzió: 10 ml 10%-os iv. az első egységek után, majd ionizált kalcium szerint"
+],
+"dil": "Hígítatlanul centrális vénán; periférián 100 ml 0,9%-os NaCl-ban, csak ha nincs más út",
+"rate": "5-10 perc alatt; keringésmegállásban bolus 2-5 perc alatt",
+"max": "",
+"warn": "Háromszor annyi kalcium, mint a glükonátban: ne cseréld ml-t ml-re. Extravasatio → necrosis."
+},
+{
+"id": "d105",
+"n": "0,9%-os nátrium-klorid",
+"alt": "Fiziológiás sóoldat",
+"c": "endo",
+"amp": "500 ml és 1 liter zsák (154 mEq/l nátrium)",
+"use": "Hypovolaemia, ketoacidosis, hypercalcaemia, gyógyszerek hígítása",
+"dose": [
+"Hypovolaemia: 500 ml iv., értékeld újra és ismételd",
+"Sepsis hypotoniával: 30 ml/kg az első 3 órában",
+"Ketoacidosis: 500-1000 ml/óra az első 2-4 órában"
+],
+"dil": "Felhasználásra kész",
+"rate": "Sokkban 500 ml 10-15 perc alatt",
+"max": "",
+"warn": "Nagy térfogat → hyperchloraemiás acidosis. Szív- vagy veseelégtelenségben 250 ml-es bolusok, majd újraértékelés."
+},
+{
+"id": "d106",
+"n": "Ringer-laktát",
+"alt": "Hartmann-oldat",
+"c": "endo",
+"amp": "500 ml és 1 liter zsák (K⁺ 4-5 mEq/l)",
+"use": "Sepsis, pancreatitis, égés, hypovolaemia",
+"dose": [
+"Sepsis hypotoniával: 30 ml/kg az első 3 órában",
+"Pancreatitis: 1,5 ml/kg/óra, hypovolaemiában előtte 10 ml/kg",
+"Égés: 2-4 ml/kg égett testfelszín%-onként 24 óra alatt, a fele az első 8 órában"
+],
+"dil": "Felhasználásra kész",
+"rate": "Javallat szerint",
+"max": "",
+"warn": "Súlyos koponyatraumában kerüld: hipotóniás. Ne egy szereléken vérrel vagy ceftriaxonnal. Káliumtartalma miatt hyperkalaemiában nem ellenjavallt."
+},
+{
+"id": "d107",
+"n": "3%-os hipertóniás NaCl",
+"alt": "3%-os nátrium-klorid",
+"c": "endo",
+"amp": "3%-os zsák (513 mEq/l); vagy 20%-os ampullából készítve",
+"use": "Súlyos tünetes hyponatraemia, agyi beékelődés",
+"dose": [
+"Hyponatraemia görccsel vagy comával: 150 ml iv., legfeljebb 3-szor ismételve",
+"Emelkedett koponyaűri nyomás: 250 ml iv."
+],
+"dil": "Ha nincs 3%-os zsák: 55 ml 20%-os NaCl + 445 ml 0,9%-os, végtérfogat 500 ml",
+"rate": "150 ml 10-20 perc alatt; 250 ml 10-20 perc alatt",
+"max": "Na⁺-emelkedés: 10 mEq/l 24 óra alatt, magas kockázatnál 8",
+"warn": "Túlkorrekció → ozmotikus demyelinisatio. Állj le, ha a tünetek javulnak vagy a Na⁺ 5 mEq/l-t emelkedett. A 20%-osat soha ne add hígítatlanul."
+},
+{
+"id": "d108",
+"n": "Kálium-foszfát",
+"alt": "",
+"c": "endo",
+"amp": "Hatáserőssége változó: 1 mmol/ml vagy 3 mmol/ml foszfát",
+"use": "Súlyos hypophosphataemia",
+"dose": [
+"1-1,3 mg/dl (0,32-0,42 mmol/l): 0,08-0,24 mmol/kg iv. 6 óra alatt",
+"< 1 mg/dl (0,32 mmol/l): 0,25-0,5 mmol/kg iv. 8-12 óra alatt"
+],
+"dil": "0,9%-os NaCl vagy 5%-os glükóz. Periférián: legfeljebb 6,8 mmol foszfát 100 ml-enként (30 mmol 500 ml-ben). Centrális vénán: legfeljebb 18 mmol 100 ml-enként",
+"rate": "6-12 óra alatt, legfeljebb 7 mmol/óra foszfát",
+"max": "30 mmol a közepes, 80 mmol a súlyos adagnál",
+"warn": "Foszfát-mmol-ban rendeld, és számold bele a káliumot. Hypocalcaemia. Ha K⁺ > 4 mEq/l, nátrium-foszfát. Kerüld, ha GFR < 30 ml/perc. Soha ne hígítatlanul, soha ne bolusban."
+},
+{
+"id": "d109",
+"n": "Zoledronsav",
+"alt": "",
+"c": "endo",
+"amp": "4 mg/5 ml injekciós üveg",
+"use": "Malignitáshoz társuló hypercalcaemia",
+"dose": [
+"4 mg iv. egyszeri adag, rehidrálás után"
+],
+"dil": "4 mg 100 ml 0,9%-os NaCl-ban",
+"rate": "Legalább 15 perc alatt",
+"max": "4 mg",
+"warn": "2-4 nap múlva hat: folyadékot és kalcitonint most indíts. Kerüld, ha CrCl < 30 ml/perc. Ne kalciumtartalmú oldattal."
+},
+{
+"id": "d110",
+"n": "Levotiroxin",
+"alt": "",
+"c": "endo",
+"amp": "200 mcg vagy 500 mcg porampulla; 100 mcg tabletta",
+"use": "Myxoedemás coma",
+"dose": [
+"Telítés: 200-400 mcg iv.; idősnél vagy szívbetegnél az alsó határ",
+"Majd 1,6 mcg/kg/nap, iv. ennek 75%-a"
+],
+"dil": "Feloldás 0,9%-os NaCl-dal 100 mcg/ml-re",
+"rate": "Lassú iv. bolus 2-3 perc alatt",
+"max": "400 mcg telítés",
+"warn": "Előbb hidrokortizon 100 mg iv. Arrhythmia- és infarctusveszély. Ha nincs iv. forma: nasogastricus szondán, endokrinológus szerinti adagban."
+},
+{
+"id": "d111",
+"n": "Propiltiouracil",
+"alt": "PTU",
+"c": "endo",
+"amp": "50 mg tabletta (egyes országokban 100 mg)",
+"use": "Thyreotoxicus krízis",
+"dose": [
+"500-1000 mg po. vagy szondán, majd 250 mg 4 óránként"
+],
+"dil": "Po.",
+"rate": "",
+"max": "1500 mg/nap a telítés után",
+"warn": "Jódot legalább 1 órával később adj, soha ne előtte. Súlyos májtoxicitás, agranulocytosis. Ha nincs: tiamazol 60-80 mg/nap."
+},
+{
+"id": "d112",
+"n": "Ondanszetron",
+"alt": "",
+"c": "gi",
+"amp": "4 mg/2 ml (2 mg/ml) ampulla; 8 mg/4 ml ampulla",
+"use": "Hányinger, hányás",
+"dose": [
+"4-8 mg iv., im. vagy po. 8 óránként"
+],
+"dil": "Hígítatlanul vagy 50 ml 0,9%-os NaCl-ban",
+"rate": "2-5 perc alatt; időseknél 15 perc",
+"max": "16 mg iv. adagonként; 8 mg, ha > 75 éves",
+"warn": "QT-megnyúlás: rendezd a K⁺-t és a Mg²⁺-t. Obstipatio, fejfájás. Kombinációban szerotonin-szindróma."
+},
+{
+"id": "d113",
+"n": "Metoklopramid",
+"alt": "",
+"c": "gi",
+"amp": "10 mg/2 ml (5 mg/ml) ampulla",
+"use": "Hányás, migrén",
+"dose": [
+"10 mg iv. vagy im. 8 óránként; 5 mg, ha CrCl < 60 ml/perc vagy esendő"
+],
+"dil": "Hígítatlanul vagy 50 ml 0,9%-os NaCl-ban",
+"rate": "Lassan iv., legalább 3 perc alatt; 15 perc megelőzi az akathisiát",
+"max": "30 mg/nap vagy 0,5 mg/kg/nap, legfeljebb 5 napig",
+"warn": "Dystonia és akathisia, fiataloknál gyakrabban. Ellenjavallt bélelzáródásban, Parkinson-kórban és phaeochromocytomában."
+},
+{
+"id": "d114",
+"n": "Pantoprazol",
+"alt": "",
+"c": "gi",
+"amp": "40 mg porampulla",
+"use": "Felső GI vérzés, peptikus fekély",
+"dose": [
+"Vérzés: 80 mg iv., majd 40 mg iv. 12 óránként",
+"Magas kockázatú endoszkópos lelet után: 8 mg/óra 72 órán át egyenértékű"
+],
+"dil": "Bolus: 80 mg 100 ml 0,9%-os NaCl-ban. Infúzió: 80 mg 0,9%-os NaCl-ban, végtérfogat 100 ml (0,8 mg/ml)",
+"rate": "Bolus 15 perc alatt; infúzió 8 mg/óra (10 ml/óra)",
+"max": "",
+"warn": "Nem helyettesíti a reszuszcitációt és az endoszkópiát. Ha nincs: omeprazol vagy ezomeprazol iv. azonos adagban."
+},
+{
+"id": "d115",
+"n": "Oktreotid",
+"alt": "",
+"c": "gi",
+"amp": "0,1 mg/1 ml (100 mcg/ml) ampulla",
+"use": "Varixvérzés, szulfonilurea okozta hypoglykaemia",
+"dose": [
+"Varix: 50 mcg iv. bolus, majd 50 mcg/óra 2-5 napig",
+"Szulfonilurea: 50 mcg sc. 6-8 óránként"
+],
+"dil": "Bolus: hígítatlanul vagy 10 ml 0,9%-os NaCl-ban. Infúzió: 500 mcg 0,9%-os NaCl-ban, végtérfogat 250 ml (2 mcg/ml)",
+"rate": "25-50 mcg/óra (0,025-0,05 mg/óra)",
+"max": "50 mcg/óra",
+"warn": "Már gyanú esetén, endoszkópia előtt indítsd. Bradycardia, vércukor-ingadozás. Varixvérzésben ceftriaxon 1 g/nap is kell mellé."
+},
+{
+"id": "d116",
+"n": "Terlipresszin",
+"alt": "",
+"c": "gi",
+"amp": "1 mg porampulla 5 ml oldószerrel",
+"use": "Varixvérzés, hepatorenalis szindróma",
+"dose": [
+"Varix: 2 mg iv. 4 óránként a vérzés megállásáig, majd 1 mg 4 óránként, 2-5 napig",
+"< 50 kg: 1 mg 4 óránként",
+"Hepatorenalis: 1 mg iv. 4-6 óránként albuminnal"
+],
+"dil": "1 mg feloldva 5 ml 0,9%-os NaCl-ban",
+"rate": "Lassú iv. bolus 2 perc alatt",
+"max": "12 mg/nap az első 48 órában; egyes előiratok szerint legfeljebb 120 mcg/kg/nap",
+"warn": "Ischaemia: ellenjavallt coronaria- vagy perifériás artériás betegségben, és ha SpO2 < 90%. Hyponatraemia. Ha ellenjavallt, oktreotid."
+},
+{
+"id": "d117",
+"n": "Laktulóz",
+"alt": "",
+"c": "gi",
+"amp": "10 g/15 ml belsőleges oldat",
+"use": "Hepaticus encephalopathia, obstipatio",
+"dose": [
+"Encephalopathia: 30 ml po. 1-2 óránként székletürítésig, majd 15-30 ml 8-12 óránként",
+"Coma: 300 ml + 700 ml víz, retenciós beöntésként"
+],
+"dil": "Po., szondán vagy beöntésben",
+"rate": "",
+"max": "Cél napi 2-3 lágy széklet",
+"warn": "Túl sok → exsiccosis és hypernatraemia, ami rontja az encephalopathiát. Biztosított légút nélkül ne add szájon át."
+},
+{
+"id": "d118",
+"n": "Naloxon",
+"alt": "",
+"c": "antidote",
+"amp": "0,4 mg/1 ml ampulla",
+"use": "Opioid-túladagolás",
+"dose": [
+"Megtartott légzés: 0,04-0,1 mg iv. 2-3 percenként, amíg a légzésszám > 10/perc",
+"Apnoe: 0,4-2 mg iv., im. vagy intranasalisan, ismételve",
+"Infúzió: a hatásos adag kétharmada óránként"
+],
+"dil": "Bolus: 0,4 mg 0,9%-os NaCl-ban, végtérfogat 10 ml (0,04 mg/ml). Infúzió: 4 mg 0,9%-os NaCl-ban, végtérfogat 250 ml (16 mcg/ml)",
+"rate": "2-3 percenként titrálva; infúzió a válasz szerint",
+"max": "10 mg: ha nincs válasz, keress más okot",
+"warn": "A cél a légzés, nem az ébresztés. A legtöbb opioidnál rövidebb hatású: legalább 2 óra megfigyelés, metadonnál tovább. Megvonás, tüdőödéma."
+},
+{
+"id": "d119",
+"n": "Flumazenil",
+"alt": "",
+"c": "antidote",
+"amp": "0,5 mg/5 ml (0,1 mg/ml) ampulla",
+"use": "Tiszta benzodiazepin-túladagolás, procedurális szedálás felfüggesztése",
+"dose": [
+"0,2 mg iv. 15-30 mp alatt, majd 0,1-0,2 mg 1 percenként"
+],
+"dil": "Hígítatlanul",
+"rate": "15-30 mp adagonként",
+"max": "1 mg (kivételes esetben 3 mg)",
+"warn": "Görcsveszély krónikus szedésnél, epilepsziában vagy triciklikus együttes bevételekor: ismeretlen túladagolásban ne add. 45-60 perc múlva reszedáció."
+},
+{
+"id": "d120",
+"n": "Acetilcisztein",
+"alt": "N-acetilcisztein, NAC",
+"c": "antidote",
+"amp": "2 g/10 ml vagy 6 g/30 ml (200 mg/ml) injekciós üveg",
+"use": "Paracetamol-túladagolás, akut májelégtelenség",
+"dose": [
+"1.: 150 mg/kg iv. 60 perc alatt",
+"2.: 50 mg/kg iv. 4 óra alatt",
+"3.: 100 mg/kg iv. 16 óra alatt"
+],
+"dil": "5%-os glükóz: 1. 200 ml-ben, 2. 500 ml-ben, 3. 1000 ml-ben",
+"rate": "Összesen 300 mg/kg 21 óra alatt",
+"max": "Legfeljebb 110 kg-mal számolj",
+"warn": "Anaphylactoid reakció az 1. zsáknál: állítsd le, antihisztamin, majd lassabban újra. Leállítás előtt ALT és INR."
+},
+{
+"id": "d121",
+"n": "Glukagon",
+"alt": "",
+"c": "antidote",
+"amp": "1 mg porampulla",
+"use": "Hypoglykaemia véna nélkül, béta-blokkoló túladagolás",
+"dose": [
+"Hypoglykaemia: 1 mg im. vagy sc.",
+"Béta-blokkoló: 5-10 mg iv., majd 2-5 mg/óra a válasz szerint"
+],
+"dil": "Minden 1 mg feloldva 1 ml mellékelt oldószerben. Infúzió 5%-os glükózban",
+"rate": "Bolus 3-5 perc alatt",
+"max": "10 mg/óra",
+"warn": "Hányás: védd a légutat. Alkohol, éhezés vagy májbetegség esetén hatástalan. A béta-blokkoló adag kimeríti a kórházi készletet: kérj még."
+},
+{
+"id": "d122",
+"n": "Digoxin-specifikus antitest",
+"alt": "Digoxin immun Fab",
+"c": "antidote",
+"amp": "40 mg porampulla (0,5 mg digoxint köt meg)",
+"use": "Digoxintoxicitás arrhythmiával, akut túladagolásban K⁺ > 5 mEq/l, vagy keringésmegállás",
+"dose": [
+"Ismert szint: üvegek száma = szint (ng/ml) x testsúly (kg) / 100",
+"Akut, ismeretlen mennyiség: 10 üveg iv., szükség esetén ismételve",
+"Krónikus, ismeretlen szint: 3-6 üveg iv."
+],
+"dil": "Üvegenként feloldás 4 ml vízben (10 mg/ml), majd 100 ml 0,9%-os NaCl-ban",
+"rate": "30 perc alatt; keringésmegállásban bolus",
+"max": "20 üveg",
+"warn": "Utána a digoxinszint nem értékelhető. A K⁺ gyorsan csökken. Szívelégtelenség vagy gyors PF visszatérhet."
+},
+{
+"id": "d123",
+"n": "Pralidoxim",
+"alt": "2-PAM",
+"c": "antidote",
+"amp": "1 g porampulla (hatáserőssége országonként eltér)",
+"use": "Szerves foszfát mérgezés izomgyengeséggel, mindig atropinnal",
+"dose": [
+"Telítés: 30 mg/kg iv.",
+"Majd 8 mg/kg/óra iv."
+],
+"dil": "Telítés 100 ml 0,9%-os NaCl-ban. Infúzió: 5 g 0,9%-os NaCl-ban, végtérfogat 250 ml (20 mg/ml)",
+"rate": "Telítés 20-30 perc alatt; majd 8 mg/kg/óra",
+"max": "2 g telítés; infúzió 650 mg/óra",
+"warn": "Előbb atropin. Gyors beadás → keringésmegállás, laryngospasmus. Veseelégtelenségben csökkentsd. Bizonytalan evidencia: egyeztess a toxikológiával."
+},
+{
+"id": "d124",
+"n": "Hidroxokobalamin",
+"alt": "",
+"c": "antidote",
+"amp": "5 g porampulla",
+"use": "Cianidmérgezés, füstmérgezés comával, sokkal vagy magas laktáttal",
+"dose": [
+"5 g iv.; súlyos esetben vagy keringésmegállásban 5 g ismételhető"
+],
+"dil": "5 g feloldva 200 ml 0,9%-os NaCl-ban (25 mg/ml)",
+"rate": "15 perc alatt; keringésmegállásban bolus",
+"max": "10 g",
+"warn": "Napokig vörös bőr és vizelet; zavarja a laborvizsgálatokat és az SpO2-t. Külön szerelék. Az 1 mg-os B12-vitamin-ampulla itt haszontalan."
+},
+{
+"id": "d125",
+"n": "Fomepizol",
+"alt": "",
+"c": "antidote",
+"amp": "1,5 g/1,5 ml (1 g/ml) injekciós üveg vagy 100 mg/20 ml (5 mg/ml) ampulla",
+"use": "Metanol- vagy etilénglikol-mérgezés",
+"dose": [
+"Telítés: 15 mg/kg iv.",
+"Majd 10 mg/kg 12 óránként, 4 adag, ezután 15 mg/kg 12 óránként",
+"Hemodialízis alatt: 4 óránként"
+],
+"dil": "Az adag legalább 100 ml 0,9%-os NaCl-ban vagy 5%-os glükózban",
+"rate": "30 perc alatt",
+"max": "",
+"warn": "A már képződött toxikus savakat nem távolítja el: hívj nefrológust. Ha nincs: etanol a helyi protokoll szerint."
+},
+{
+"id": "d126",
+"n": "Aktív szén",
+"alt": "",
+"c": "antidote",
+"amp": "50 g por vagy szuszpenzió",
+"use": "Friss mérgezés adszorbeálódó anyaggal",
+"dose": [
+"50 g po. (1 g/kg), lehetőleg az első órában"
+],
+"dil": "50 g 250-400 ml vízben. Po.",
+"rate": "",
+"max": "100 g",
+"warn": "Aluszékony betegnek biztosított légút nélkül soha: aspiráció. Alkoholokra, lítiumra, vasra, savra és lúgra hatástalan."
+},
+{
+"id": "d127",
+"n": "20%-os lipidemulzió",
+"alt": "Intralipid 20%",
+"c": "antidote",
+"amp": "20%-os zsák, 250 ml vagy 500 ml",
+"use": "Helyi érzéstelenítő szisztémás toxicitása, lipofil szer okozta keringésmegállás",
+"dose": [
+"Bolus: 1,5 ml/kg iv. (100 ml, ha > 70 kg)",
+"Majd 0,25 ml/kg/perc; ha instabil, a bolus kétszer ismételhető, a sebesség duplázható"
+],
+"dil": "Felhasználásra kész",
+"rate": "Bolus 2-3 perc alatt; infúzió 0,25 ml/kg/perc a stabilizálódás után még legalább 10 percig",
+"max": "12 ml/kg",
+"warn": "A propofol nem helyettesíti. Helyi érzéstelenítő okozta keringésmegállásban adrenalin ≤ 1 mcg/kg adagonként. Pancreatitis, laborinterferencia."
+},
+{
+"id": "d128",
+"n": "Dantrolén",
+"alt": "",
+"c": "antidote",
+"amp": "20 mg porampulla",
+"use": "Malignus hyperthermia, súlyos neurolepticus malignus szindróma",
+"dose": [
+"Malignus hyperthermia: 2,5 mg/kg iv., 5-10 percenként ismételve",
+"Neurolepticus malignus szindróma: 1-2,5 mg/kg iv., majd 1 mg/kg 6 óránként"
+],
+"dil": "Minden 20 mg feloldva 60 ml injekcióhoz való vízben, soha ne NaCl-ban vagy glükózban",
+"rate": "Gyors iv. bolus",
+"max": "10 mg/kg (malignus hyperthermiában szükség esetén több)",
+"warn": "70 kg-hoz az első adag 9 üveg: kérj segítséget a feloldáshoz. Soha ne verapamillal vagy diltiazemmel. Izomgyengeség, phlebitis."
+},
+{
+"id": "d129",
+"n": "Aszpirin",
+"alt": "Acetilszalicilsav",
+"c": "blood",
+"amp": "100 mg tabletta; 300 mg vagy 325 mg tabletta",
+"use": "Akut coronariaszindróma, ischaemiás stroke",
+"dose": [
+"Coronariaszindróma: 150-300 mg szétrágva, majd 75-100 mg/nap",
+"Stroke: 160-300 mg a vérzés kizárása után"
+],
+"dil": "Po., szétrágva",
+"rate": "",
+"max": "325 mg első adag",
+"warn": "Stroke-lízis után várj 24 órát, és ismételd a CT-t. Valódi allergiában és aktív vérzésben ellenjavallt. Előbb gondolj dissectióra."
+},
+{
+"id": "d130",
+"n": "Klopidogrel",
+"alt": "",
+"c": "blood",
+"amp": "75 mg tabletta; 300 mg tabletta",
+"use": "Akut coronariaszindróma, minor stroke vagy magas kockázatú TIA",
+"dose": [
+"PCI: 600 mg po.",
+"Lízis: 300 mg; telítés nélkül (75 mg), ha > 75 éves",
+"Minor stroke vagy TIA: 300-600 mg, majd 75 mg/nap aszpirinnel 21 napig"
+],
+"dil": "Po.",
+"rate": "",
+"max": "600 mg telítés",
+"warn": "Kerüld az omeprazolt és az ezomeprazolt. Vérzés. A műtétet 5 nappal késlelteti."
+},
+{
+"id": "d131",
+"n": "Tikagrelor",
+"alt": "",
+"c": "blood",
+"amp": "90 mg tabletta",
+"use": "Akut coronariaszindróma",
+"dose": [
+"180 mg po. telítés, majd 90 mg 12 óránként"
+],
+"dil": "Po.; porítható",
+"rate": "",
+"max": "180 mg telítés",
+"warn": "Korábbi intracranialis vérzés esetén ellenjavallt. Dyspnoe és bradycardia. Lízis mellé az első 24 órában ne."
+},
+{
+"id": "d132",
+"n": "Nem frakcionált heparin",
+"alt": "Heparin-nátrium",
+"c": "blood",
+"amp": "25.000 NE/5 ml (5000 NE/ml) injekciós üveg",
+"use": "Tüdőembólia, akut coronariaszindróma, végtagischaemia, súlyos veseelégtelenség",
+"dose": [
+"Embólia: 80 NE/kg iv., majd 18 NE/kg/óra",
+"Coronariaszindróma: 60 NE/kg iv. (max. 4000), majd 12 NE/kg/óra (max. 1000 NE/óra)"
+],
+"dil": "Bolus: hígítatlanul. Infúzió: 25.000 NE 0,9%-os NaCl-ban, végtérfogat 250 ml (100 NE/ml)",
+"rate": "10-25 NE/kg/óra",
+"max": "Coronariaszindróma: 4000 NE bolus, 1000 NE/óra",
+"warn": "Többféle hatáserősség: olvasd el kétszer. 6 óra múlva aPTI vagy anti-Xa. Thrombocytaszám heparin indukálta thrombocytopenia miatt. Antidotum: protamin."
+},
+{
+"id": "d133",
+"n": "Enoxaparin",
+"alt": "",
+"c": "blood",
+"amp": "40 mg/0,4 ml, 60 mg/0,6 ml és 80 mg/0,8 ml fecskendő (100 mg/ml)",
+"use": "Vénás thromboembolia, akut coronariaszindróma, profilaxis",
+"dose": [
+"Kezelés: 1 mg/kg sc. 12 óránként",
+"CrCl < 30 ml/perc: 1 mg/kg 24 óránként",
+"STEMI lízissel: előbb 30 mg iv.; ha ≥ 75 éves, bolus nélkül, 0,75 mg/kg 12 óránként",
+"Profilaxis: 40 mg sc. naponta; 20-30 mg, ha CrCl < 30 ml/perc"
+],
+"dil": "Hígítatlanul, sc.",
+"rate": "",
+"max": "STEMI: az első két adag egyenként 100 mg (75 mg, ha ≥ 75 éves)",
+"warn": "Ne váltogasd heparinnal. Spinalis haematoma lumbálpunkciónál: terápiás adag után várj 24 órát."
+},
+{
+"id": "d134",
+"n": "Apixabán",
+"alt": "",
+"c": "blood",
+"amp": "5 mg tabletta; 2,5 mg tabletta",
+"use": "Vénás thromboembolia, pitvarfibrilláció",
+"dose": [
+"Embólia vagy MVT: 10 mg po. 12 óránként 7 napig, majd 5 mg 12 óránként",
+"Pitvarfibrilláció: 5 mg 12 óránként; 2,5 mg dóziscsökkentési kritériumok esetén"
+],
+"dil": "Po.",
+"rate": "",
+"max": "20 mg/nap",
+"warn": "Ne add mechanikus műbillentyűnél, antifoszfolipid szindrómában és terhességben. Figyelj: karbamazepin, fenitoin, azolok."
+},
+{
+"id": "d135",
+"n": "Rivaroxabán",
+"alt": "",
+"c": "blood",
+"amp": "15 mg tabletta; 20 mg tabletta",
+"use": "Vénás thromboembolia, pitvarfibrilláció",
+"dose": [
+"Embólia vagy MVT: 15 mg po. 12 óránként 21 napig, majd 20 mg naponta",
+"Pitvarfibrilláció: 20 mg naponta; 15 mg, ha CrCl 15-49 ml/perc"
+],
+"dil": "Po., étkezés közben",
+"rate": "",
+"max": "30 mg/nap",
+"warn": "Étel nélkül csökken a felszívódása. Ne add mechanikus műbillentyűnél, antifoszfolipid szindrómában és terhességben."
+},
+{
+"id": "d136",
+"n": "Altepláz",
+"alt": "rt-PA",
+"c": "blood",
+"amp": "50 mg porampulla 50 ml oldószerrel",
+"use": "Ischaemiás stroke, magas kockázatú tüdőembólia, STEMI PCI nélkül",
+"dose": [
+"Stroke: 0,9 mg/kg iv., 10% bolusban, a többi 60 perc alatt",
+"Embólia sokkal: 100 mg iv. 2 óra alatt; keringésmegállásban 50 mg bolus",
+"STEMI: 15 mg bolus, 0,75 mg/kg 30 perc alatt (max. 50 mg), 0,5 mg/kg 60 perc alatt (max. 35 mg)"
+],
+"dil": "50 mg feloldva 50 ml mellékelt vízben (1 mg/ml)",
+"rate": "Stroke: bolus 1 perc alatt, a többi 60 perc alatt",
+"max": "Stroke 90 mg; embólia 100 mg (1,5 mg/kg, ha < 65 kg); STEMI 100 mg",
+"warn": "A stroke-adag nem azonos az embólia adagjával. Előtte vérnyomás < 185/110 Hgmm. Stroke-ban 24 óráig se antikoaguláns, se thrombocytagátló."
+},
+{
+"id": "d137",
+"n": "Tenektepláz",
+"alt": "TNK",
+"c": "blood",
+"amp": "40 mg vagy 50 mg porampulla (5 mg/ml); 25 mg üveg stroke-ra",
+"use": "STEMI, ha PCI 120 percen belül nem elérhető, ischaemiás stroke",
+"dose": [
+"STEMI testsúly szerint: < 60 kg 30 mg, 60-69 kg 35 mg, 70-79 kg 40 mg, 80-89 kg 45 mg, ≥ 90 kg 50 mg",
+"STEMI > 75 éves betegnél: fél adag",
+"Stroke: 0,25 mg/kg iv."
+],
+"dil": "Feloldás a mellékelt vízzel 5 mg/ml-re",
+"rate": "Egyetlen iv. bolus 5-10 mp alatt",
+"max": "STEMI 50 mg; stroke 25 mg",
+"warn": "Stroke-ban soha ne a STEMI-adagot add. Glükózban kicsapódik: 0,9%-os NaCl-dal moss át. Ha nincs, altepláz."
+},
+{
+"id": "d138",
+"n": "Tranexámsav",
+"alt": "",
+"c": "blood",
+"amp": "500 mg/5 ml (100 mg/ml) ampulla",
+"use": "Traumás vérzés < 3 óra, postpartum vérzés < 3 óra, erős méhvérzés",
+"dose": [
+"Trauma: 1 g iv. 10 perc alatt, majd 1 g 8 óra alatt",
+"Postpartum: 1 g iv. 10 perc alatt, ha vérzik, 30 perc múlva ismételd",
+"Erős menstruáció: 1 g po. 8 óránként, legfeljebb 5 napig"
+],
+"dil": "1 g 100 ml 0,9%-os NaCl-ban; a második gramm 500 ml-ben",
+"rate": "1 g 10 perc alatt",
+"max": "2 g traumában",
+"warn": "3 óra után növelheti a halálozást. Gyors bolus → hypotonia; nagy adag → görcsök. GI vérzésben nem hasznos."
+},
+{
+"id": "d139",
+"n": "K-vitamin",
+"alt": "Fitomenadion",
+"c": "blood",
+"amp": "10 mg/1 ml ampulla",
+"use": "Súlyos vérzés warfarin mellett, nagyon magas INR",
+"dose": [
+"Súlyos vérzés: 10 mg iv. prothrombin-komplex mellé",
+"INR > 10 vérzés nélkül: 2,5-5 mg po."
+],
+"dil": "10 mg 50-100 ml 0,9%-os NaCl-ban vagy 5%-os glükózban",
+"rate": "20-30 perc alatt, legfeljebb 1 mg/perc",
+"max": "10 mg adagonként",
+"warn": "6-12 óra múlva hat: önmagában nem állítja meg a vérzést. Gyorsan adva anaphylactoid reakció. Im. ne."
+},
+{
+"id": "d140",
+"n": "Protamin",
+"alt": "Protamin-szulfát",
+"c": "blood",
+"amp": "50 mg/5 ml (10 mg/ml) ampulla",
+"use": "Heparin felfüggesztése",
+"dose": [
+"Heparin: 1 mg iv. az utolsó 2-3 órában adott 100 NE-nként",
+"Enoxaparin < 8 óra: 1 mg / 1 mg; 8-12 óra: 0,5 mg / 1 mg"
+],
+"dil": "Hígítatlanul vagy 50 ml 0,9%-os NaCl-ban",
+"rate": "10 perc alatt, legfeljebb 5 mg/perc",
+"max": "50 mg adagonként",
+"warn": "Hypotonia, bradycardia, anafilaxia (halallergia, korábbi expozíció). Az enoxaparint csak részben függeszti fel. Túladagolva antikoaguláns."
+},
+{
+"id": "d141",
+"n": "Prothrombin-komplex koncentrátum",
+"alt": "4F-PCC",
+"c": "blood",
+"amp": "500 NE és 1000 NE porampulla",
+"use": "Súlyos vérzés warfarin vagy Xa-faktor-gátló mellett",
+"dose": [
+"Warfarin, INR 2-3,9: 25 NE/kg iv.",
+"INR 4-6: 35 NE/kg; INR > 6: 50 NE/kg",
+"Xa-faktor-gátlók: 2000 NE vagy 25-50 NE/kg"
+],
+"dil": "Feloldás a mellékelt oldószerrel, 25 NE/ml",
+"rate": "Legfeljebb 8 ml/perc (kb. 200 NE/perc)",
+"max": "Sorrendben 2500, 3500 és 5000 NE",
+"warn": "Warfarin esetén mindig K-vitaminnal. Thrombosis. Egyes készítmények heparint tartalmaznak. Ha nincs: friss fagyasztott plazma 15 ml/kg."
+},
+{
+"id": "d142",
+"n": "Idarucizumab",
+"alt": "",
+"c": "blood",
+"amp": "2,5 g/50 ml injekciós üveg",
+"use": "Dabigatrán felfüggesztése súlyos vérzésben vagy sürgős műtétnél",
+"dose": [
+"5 g iv. (két 2,5 g-os üveg)"
+],
+"dil": "Hígítatlanul",
+"rate": "Üvegenként 5-10 perc alatt, egymás után",
+"max": "5 g",
+"warn": "Csak dabigatránra, apixabánra és rivaroxabánra nem. Ha nincs: prothrombin-komplex 50 NE/kg, és mérlegelj dialízist."
+},
+{
+"id": "d143",
+"n": "Fibrinogén-koncentrátum",
+"alt": "",
+"c": "blood",
+"amp": "1 g porampulla",
+"use": "Súlyos vérzés, fibrinogén < 1,5 g/l (szülészetben < 2 g/l)",
+"dose": [
+"3-4 g iv., szint szerint ismételve"
+],
+"dil": "1 g feloldva 50 ml injekcióhoz való vízben, rázás nélkül",
+"rate": "Legfeljebb 5 ml/perc; gyorsabban csak masszív vérzésben",
+"max": "",
+"warn": "Thrombosis. Ha nincs: krioprecipitátum 10 egység (két pool). Postpartum vérzésben korán kérj fibrinogént."
+},
+{
+"id": "d144",
+"n": "Oxitocin",
+"alt": "",
+"c": "ob",
+"amp": "10 NE/1 ml ampulla (5 NE/ml is van)",
+"use": "Postpartum vérzés megelőzése és kezelése",
+"dose": [
+"Megelőzés: 10 NE im. az újszülött világrajötte után",
+"Vérzés: 5 NE lassan iv., egyszer ismételhető, majd 10 NE/óra 4 órán át"
+],
+"dil": "Bolus: hígítatlanul vagy 10 ml 0,9%-os NaCl-ban. Infúzió: 40 NE 0,9%-os NaCl-ban, végtérfogat 500 ml (0,08 NE/ml)",
+"rate": "5 NE legalább 1-2 perc alatt; infúzió 10 NE/óra",
+"max": "40 NE az infúzióban",
+"warn": "Gyors iv. bolus → hypotonia és keringésmegállás. Nagy térfogat → hyponatraemia. Hűtve tárolandó."
+},
+{
+"id": "d145",
+"n": "Mizoprosztol",
+"alt": "",
+"c": "ob",
+"amp": "200 mcg tabletta",
+"use": "Postpartum vérzés, ha az oxitocin hatástalan vagy nincs, korai vetélés",
+"dose": [
+"Vérzés: 800 mcg sublingualis egyszeri adag",
+"Inkomplett vetélés < 13 hét: 600 mcg po. vagy 400 mcg sublingualis"
+],
+"dil": "Sublingualis, po. vagy vaginalis",
+"rate": "",
+"max": "800 mcg adagonként",
+"warn": "Láz és hidegrázás várható. Megtartandó terhességben ellenjavallt. Hegesedett méhnél késői terhességben méhruptura."
+},
+{
+"id": "d146",
+"n": "Metilergometrin",
+"alt": "Metilergonovin",
+"c": "ob",
+"amp": "0,2 mg/1 ml ampulla",
+"use": "Postpartum vérzés méhatonia miatt",
+"dose": [
+"0,2 mg im., 2-4 óránként ismételhető"
+],
+"dil": "Hígítatlanul, im.",
+"rate": "",
+"max": "5 adag (1 mg)",
+"warn": "Ellenjavallt hypertoniában, praeeclampsiában és coronariabetegségben. Iv. kerüld. Ha csak ergometrin van: 0,2-0,5 mg im."
+},
+{
+"id": "d147",
+"n": "Karboproszt",
+"alt": "",
+"c": "ob",
+"amp": "0,25 mg/1 ml ampulla",
+"use": "Oxitocinra refrakter postpartum vérzés",
+"dose": [
+"0,25 mg mélyen im., 15-90 percenként ismételhető"
+],
+"dil": "Hígítatlanul, im.",
+"rate": "",
+"max": "2 mg (8 adag)",
+"warn": "Asthmában ellenjavallt. Soha ne iv. Hasmenés, hányás, láz. Hűtve tárolandó."
+},
+{
+"id": "d148",
+"n": "Magnézium-szulfát",
+"alt": "",
+"c": "ob",
+"amp": "50% 10 ml (5 g) ampulla; hatáserőssége országonként eltér",
+"use": "Eclampsia, súlyos praeeclampsia, torsades de pointes, súlyos asthma",
+"dose": [
+"Eclampsia: 4 g iv., majd 1 g/óra 24 órán át; ismétlődő görcsnél további 2 g iv.",
+"Torsades: 2 g iv.",
+"Asthma: 2 g iv. egyszeri adag"
+],
+"dil": "Telítés: 4 g (8 ml 50%-os) 100 ml 0,9%-os NaCl-ban. Infúzió: 20 g (40 ml 50%-os) + 460 ml 0,9%-os NaCl, végtérfogat 500 ml (40 mg/ml)",
+"rate": "Eclampsia telítés 5-15 perc alatt; torsades 10 perc alatt, pulzus nélkül bolus; asthma 20 perc alatt; infúzió 1-2 g/óra",
+"max": "2 g/óra",
+"warn": "Reflexek kiesése → állítsd le. Antidotum: 10%-os kalcium-glükonát 10 ml iv. Veseelégtelenségben felezd vagy állítsd le az infúziót. Az 50%-osat soha ne add hígítatlanul iv."
+},
+{
+"id": "d149",
+"n": "Nifedipin",
+"alt": "",
+"c": "ob",
+"amp": "10 mg azonnali hatóanyag-leadású kapszula; 20 mg tabletta",
+"use": "Súlyos hypertonia terhességben, koraszülési fájások",
+"dose": [
+"Hypertonia: 10 mg po., majd 20 mg 20 percenként, még 2 adag",
+"Koraszülési fájások: 20 mg po., majd 10-20 mg 6-8 óránként"
+],
+"dil": "Po., lenyelve",
+"rate": "",
+"max": "50 mg az első órában hypertoniára",
+"warn": "Soha ne sublingualisan vagy szétharapva: hirtelen hypotonia. Nem terhes beteg hypertensiv krízisében ne. Szívbetegségben kerüld."
+},
+{
+"id": "d150",
+"n": "Betametazon",
+"alt": "",
+"c": "ob",
+"amp": "Szuszpenzió 6 mg/ml vagy ampulla 4 mg/ml: olvasd el a címkét",
+"use": "Magzati tüdőérlelés fenyegető koraszülésben",
+"dose": [
+"12 mg im., 2 adag 24 óra különbséggel, a 24-34. héten"
+],
+"dil": "Hígítatlanul, im.",
+"rate": "",
+"max": "24 mg kúránként",
+"warn": "A második adag miatt ne késleltesd az áthelyezést. Napokig emeli az anyai vércukrot. Ha nincs: dexametazon 6 mg im. 12 óránként, 4 adag."
+}
+]

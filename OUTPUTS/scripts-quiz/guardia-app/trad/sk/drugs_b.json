@@ -1,0 +1,1202 @@
+[
+{
+"id": "d076",
+"n": "Cetirizín",
+"alt": "",
+"c": "resp",
+"amp": "Tableta 10 mg",
+"use": "Urtikária, alergická rinitída, kožné príznaky po anafylaxii",
+"dose": [
+"10 mg p.o. raz denne; 5 mg pri poruche funkcie obličiek"
+],
+"dil": "P.o.",
+"rate": "",
+"max": "10 mg/deň (pri urtikárii špecialisti používajú vyššie dávky)",
+"warn": "Nelieči dýchacie cesty, dýchanie ani šok: na to je adrenalín. Môže spôsobiť ospalosť."
+},
+{
+"id": "d077",
+"n": "Ceftriaxón",
+"alt": "",
+"c": "infect",
+"amp": "Liekovka s práškom 1 g",
+"use": "Pneumónia, pyelonefritída, meningitída, sepsa, brušná infekcia",
+"dose": [
+"Obvykle: 1-2 g i.v. každých 24 h",
+"Meningitída: 2 g i.v. každých 12 h",
+"Kvapavka: 500 mg-1 g i.m. jednorazovo"
+],
+"dil": "1-2 g v 100 ml NaCl 0,9 %",
+"rate": "Počas 30 min",
+"max": "4 g/deň",
+"warn": "Nemiešať s roztokmi obsahujúcimi vápnik, napr. Ringerov laktát. Nepokrýva pseudomonády, enterokoky ani listérie."
+},
+{
+"id": "d078",
+"n": "Cefazolín",
+"alt": "",
+"c": "infect",
+"amp": "Liekovka s práškom 1 g",
+"use": "Celulitída, otvorená zlomenina, chirurgická profylaxia",
+"dose": [
+"Celulitída: 1-2 g i.v. každých 8 h",
+"Otvorená zlomenina alebo profylaxia: 2 g i.v.; 3 g pri ≥ 120 kg"
+],
+"dil": "1-2 g v 50-100 ml NaCl 0,9 %",
+"rate": "Bolus počas 3-5 min alebo infúzia počas 30 min",
+"max": "6 g/deň; 12 g/deň pri ťažkej infekcii",
+"warn": "Nepokrýva MRSA. Upraviť pri zlyhaní obličiek. Nepreniká do likvoru."
+},
+{
+"id": "d079",
+"n": "Cefepím",
+"alt": "",
+"c": "infect",
+"amp": "Liekovka s práškom 1 g a 2 g",
+"use": "Febrilná neutropénia, riziko pseudomonád, nozokomiálna infekcia",
+"dose": [
+"2 g i.v. každých 8 h",
+"Menej závažná infekcia: 1-2 g i.v. každých 12 h"
+],
+"dil": "2 g v 100 ml NaCl 0,9 %",
+"rate": "Počas 30 min",
+"max": "6 g/deň",
+"warn": "Bez úpravy dávky pri zlyhaní obličiek encefalopatia a nekonvulzívny status. Nepokrýva anaeróby ani ESBL."
+},
+{
+"id": "d080",
+"n": "Piperacilín/tazobaktám",
+"alt": "",
+"c": "infect",
+"amp": "Liekovka s práškom 4,5 g (4 g + 0,5 g)",
+"use": "Ťažká brušná infekcia, febrilná neutropénia, nozokomiálna sepsa",
+"dose": [
+"4,5 g i.v. každých 6-8 h; prvá dávka bez odkladu"
+],
+"dil": "4,5 g v 100 ml NaCl 0,9 %",
+"rate": "Počas 30 min; ďalšie dávky možno podávať 4 h",
+"max": "18 g/deň",
+"warn": "KI: alergia na penicilín. Nespoľahlivé pokrytie MRSA a ESBL. Upraviť pri zlyhaní obličiek."
+},
+{
+"id": "d081",
+"n": "Amoxicilín/klavulanát",
+"alt": "",
+"c": "infect",
+"amp": "Tableta 875/125 mg; liekovka s práškom 1 g/200 mg",
+"use": "Pohryznutia, sinusitída, pneumónia s komorbiditou, divertikulitída",
+"dose": [
+"P.o.: 875/125 mg každých 12 h",
+"I.v.: 1,2 g (1 g/200 mg) každých 8 h"
+],
+"dil": "I.v.: 1,2 g v 100 ml NaCl 0,9 %",
+"rate": "I.v. počas 30 min",
+"max": "I.v. 1,2 g každých 6 h",
+"warn": "KI: alergia na penicilín alebo lieková žltačka v anamnéze. Hnačka. I.v. forma nie je dostupná v každej krajine."
+},
+{
+"id": "d082",
+"n": "Amoxicilín",
+"alt": "",
+"c": "infect",
+"amp": "Kapsula 500 mg; tableta 1 g",
+"use": "Nízkoriziková pneumónia, streptokoková faryngitída, zubná infekcia",
+"dose": [
+"Pneumónia: 1 g p.o. každých 8 h počas 5 dní",
+"Streptokoková faryngitída: 500 mg p.o. každých 12 h počas 10 dní"
+],
+"dil": "P.o.",
+"rate": "",
+"max": "3 g/deň v týchto indikáciách",
+"warn": "KI: alergia na penicilín. Exantém pri infekčnej mononukleóze. Nepokrýva atypické baktérie."
+},
+{
+"id": "d083",
+"n": "Ampicilín",
+"alt": "",
+"c": "infect",
+"amp": "Liekovka s práškom 1 g",
+"use": "Listériová meningitída (> 50 rokov, gravidita, imunosupresia), enterokoky",
+"dose": [
+"Meningitída: 2 g i.v. každé 4 h, k ceftriaxónu",
+"Iné infekcie: 1-2 g i.v. každých 6 h"
+],
+"dil": "2 g v 100 ml NaCl 0,9 %",
+"rate": "Počas 15-30 min",
+"max": "12 g/deň",
+"warn": "Ak sa naň u starších zabudne, listérie zostanú nepokryté. KI: alergia na penicilín."
+},
+{
+"id": "d084",
+"n": "Meropeném",
+"alt": "",
+"c": "infect",
+"amp": "Liekovka s práškom 1 g",
+"use": "Ťažká sepsa s rizikom ESBL, meningitída, nekrotizujúca infekcia",
+"dose": [
+"1 g i.v. každých 8 h",
+"Meningitída: 2 g i.v. každých 8 h"
+],
+"dil": "1-2 g v 100 ml NaCl 0,9 %",
+"rate": "Počas 15-30 min; po prvej dávke predĺžená infúzia počas 3 h",
+"max": "6 g/deň",
+"warn": "Znižuje valproát na neúčinné hladiny → kŕče. Upraviť pri zlyhaní obličiek. Nepokrýva MRSA."
+},
+{
+"id": "d085",
+"n": "Vankomycín",
+"alt": "",
+"c": "infect",
+"amp": "Liekovka s práškom 500 mg a 1 g",
+"use": "MRSA, ťažká sepsa, meningitída",
+"dose": [
+"Nasýtenie: 25-30 mg/kg i.v.",
+"Potom 15-20 mg/kg i.v. každých 8-12 h podľa hladín"
+],
+"dil": "5 mg/ml alebo menej: 1 g v 250 ml, 2 g v 500 ml NaCl 0,9 %",
+"rate": "Nie rýchlejšie než 1 g/h",
+"max": "Nasýtenie 3 g",
+"warn": "Rýchla infúzia → sčervenanie a hypotenzia: spomaliť. Nefrotoxický, horšie s piperacilínom/tazobaktámom. Nasýtenie sa pri zlyhaní obličiek neznižuje."
+},
+{
+"id": "d086",
+"n": "Linezolid",
+"alt": "",
+"c": "infect",
+"amp": "Vak 600 mg/300 ml; tableta 600 mg",
+"use": "MRSA pneumónia alebo infekcia kože, ak nemožno vankomycín",
+"dose": [
+"600 mg i.v. alebo p.o. každých 12 h"
+],
+"dil": "Pripravený na použitie",
+"rate": "I.v. počas 30-120 min",
+"max": "1200 mg/deň",
+"warn": "Sérotonínový syndróm s SSRI, tramadolom alebo IMAO. Trombocytopénia po 10-14 dňoch."
+},
+{
+"id": "d087",
+"n": "Klindamycín",
+"alt": "",
+"c": "infect",
+"amp": "Ampulka 600 mg/4 ml (150 mg/ml); kapsula 300 mg",
+"use": "Nekrotizujúca fasciitída (potlačenie tvorby toxínu), alergia na penicilín",
+"dose": [
+"Ťažká infekcia: 600-900 mg i.v. každých 8 h",
+"P.o.: 300-450 mg každých 6-8 h"
+],
+"dil": "600-900 mg v 100 ml NaCl 0,9 %",
+"rate": "Počas 30 min, nie rýchlejšie než 30 mg/min",
+"max": "2700 mg/deň",
+"warn": "Nikdy ako i.v. bolus: zastavenie obehu. Clostridioides difficile. Pri nekrotizujúcej infekcii sa pridáva, nie samostatne."
+},
+{
+"id": "d088",
+"n": "Metronidazol",
+"alt": "",
+"c": "infect",
+"amp": "Vak 500 mg/100 ml; tableta 500 mg",
+"use": "Anaeróby, brušná infekcia, hlboký pelvický zápal",
+"dose": [
+"500 mg i.v. každých 8 h",
+"P.o.: 500 mg každých 8-12 h"
+],
+"dil": "Pripravený na použitie",
+"rate": "Počas 30-60 min",
+"max": "4 g/deň",
+"warn": "Žiadny alkohol počas liečby a 48-72 h po nej. S warfarínom zvyšuje INR. Pri dlhom užívaní kŕče a neuropatia."
+},
+{
+"id": "d089",
+"n": "Azitromycín",
+"alt": "",
+"c": "infect",
+"amp": "Liekovka s práškom 500 mg; tableta 500 mg",
+"use": "Pneumónia (atypické pokrytie), chlamýdie, ak nemožno doxycyklín",
+"dose": [
+"Pneumónia: 500 mg i.v. alebo p.o. denne počas 3-5 dní",
+"Chlamýdie: 1 g p.o. jednorazovo"
+],
+"dil": "500 mg v 250 ml NaCl 0,9 % (2 mg/ml)",
+"rate": "Počas 60 min alebo dlhšie",
+"max": "500 mg/deň i.v.",
+"warn": "Nikdy ako bolus. Predĺženie QT: EKG pri iných liekoch predlžujúcich QT alebo nízkom K⁺."
+},
+{
+"id": "d090",
+"n": "Doxycyklín",
+"alt": "",
+"c": "infect",
+"amp": "Tableta 100 mg; liekovka 100 mg",
+"use": "Pneumónia, hlboký pelvický zápal, kožná MRSA, kliešťové infekcie",
+"dose": [
+"100 mg p.o. každých 12 h",
+"I.v.: 100 mg každých 12 h"
+],
+"dil": "P.o. I.v.: 100 mg v 250 ml NaCl 0,9 %",
+"rate": "I.v. počas 1-2 h",
+"max": "200 mg/deň",
+"warn": "Nepodávať v gravidite. Zapiť vodou, v sede: vred pažeráka. Fotosenzitivita."
+},
+{
+"id": "d091",
+"n": "Levofloxacín",
+"alt": "",
+"c": "infect",
+"amp": "Vak 500 mg/100 ml; vak 750 mg/150 ml; tableta 500 mg",
+"use": "Pneumónia pri alergii na betalaktámy, pyelonefritída",
+"dose": [
+"750 mg i.v. alebo p.o. každých 24 h",
+"Alebo 500 mg každých 12-24 h, kde nie je dostupných 750 mg"
+],
+"dil": "Pripravený na použitie",
+"rate": "500 mg počas 60 min; 750 mg počas 90 min",
+"max": "1000 mg/deň",
+"warn": "Predĺženie QT, ruptúra šľachy, aneuryzma aorty, hypoglykémia, kŕče. Môže maskovať tuberkulózu. Upraviť pri zlyhaní obličiek."
+},
+{
+"id": "d092",
+"n": "Ciprofloxacín",
+"alt": "",
+"c": "infect",
+"amp": "Vak 200 mg/100 ml alebo 400 mg/200 ml; tableta 500 mg",
+"use": "Pyelonefritída, brušná infekcia s metronidazolom, ťažká cestovateľská hnačka",
+"dose": [
+"I.v.: 400 mg každých 12 h; pri pseudomonádach každých 8 h",
+"P.o.: 500 mg každých 12 h"
+],
+"dil": "Pripravený na použitie",
+"rate": "Počas 60 min",
+"max": "1200 mg/deň i.v.",
+"warn": "Slabé pokrytie pneumokoka: nie na pneumóniu. KI: tizanidín. Šľachy, aorta, QT."
+},
+{
+"id": "d093",
+"n": "Gentamicín",
+"alt": "",
+"c": "infect",
+"amp": "Ampulka 80 mg/2 ml (40 mg/ml)",
+"use": "Pyelonefritída, gramnegatívna sepsa, kontaminovaná otvorená zlomenina",
+"dose": [
+"5-7 mg/kg i.v. raz denne"
+],
+"dil": "Dávka v 100 ml NaCl 0,9 %",
+"rate": "Počas 30-60 min",
+"max": "7 mg/kg/deň",
+"warn": "Nefrotoxický a ototoxický: neopakovať pri stúpajúcom kreatiníne. KI: myasthenia gravis. Pri obezite adjustovaná hmotnosť."
+},
+{
+"id": "d094",
+"n": "Trimetoprim/sulfametoxazol",
+"alt": "Kotrimoxazol",
+"c": "infect",
+"amp": "Tableta 160/800 mg; ampulka 80/400 mg v 5 ml",
+"use": "Cystitída, kožná MRSA, pneumocystová pneumónia",
+"dose": [
+"Cystitída: 160/800 mg p.o. každých 12 h počas 3 dní",
+"Pneumocysta: 15-20 mg/kg/deň trimetoprimu i.v., rozdelené každých 6-8 h"
+],
+"dil": "P.o. I.v.: každú 5 ml ampulku do 125 ml glukózy 5 %",
+"rate": "I.v. počas 60-90 min",
+"max": "20 mg/kg/deň trimetoprimu",
+"warn": "Hyperkaliémia s ACE inhibítormi alebo spironolaktónom. Zvyšuje INR. KI: alergia na sulfónamidy. Nepodávať na konci gravidity."
+},
+{
+"id": "d095",
+"n": "Nitrofurantoín",
+"alt": "",
+"c": "infect",
+"amp": "Kapsula s riadeným uvoľňovaním 100 mg",
+"use": "Nekomplikovaná cystitída",
+"dose": [
+"100 mg p.o. každých 12 h počas 5 dní",
+"Forma s okamžitým uvoľňovaním: 50-100 mg každých 6 h"
+],
+"dil": "P.o.",
+"rate": "",
+"max": "400 mg/deň",
+"warn": "Neúčinný pri pyelonefritíde a prostatitíde. Nepodávať pri CLkr < 30-45 ml/min, deficite G6PD alebo v termíne pôrodu."
+},
+{
+"id": "d096",
+"n": "Fosfomycín",
+"alt": "Fosfomycín trometamol",
+"c": "infect",
+"amp": "Vrecko 3 g",
+"use": "Nekomplikovaná cystitída, aj v gravidite",
+"dose": [
+"3 g p.o. jednorazovo, večer po vymočení"
+],
+"dil": "Rozpustiť v pohári vody. P.o.",
+"rate": "",
+"max": "3 g",
+"warn": "Nie na pyelonefritídu. Metoklopramid znižuje absorpciu. Mierna hnačka."
+},
+{
+"id": "d097",
+"n": "Aciklovir",
+"alt": "Acyklovir",
+"c": "infect",
+"amp": "Liekovka s práškom 250 mg; tableta 800 mg",
+"use": "Herpetická encefalitída, herpes zoster",
+"dose": [
+"Encefalitída: 10 mg/kg i.v. každých 8 h, 14-21 dní",
+"Zoster: 800 mg p.o. 5-krát denne počas 7 dní"
+],
+"dil": "5 mg/ml alebo menej: dávka v 250 ml NaCl 0,9 %",
+"rate": "Počas 60 min",
+"max": "",
+"warn": "Rýchla infúzia alebo dehydratácia → zlyhanie obličiek z kryštálov: hydratovať. Upraviť pri zlyhaní obličiek: neurotoxicita. Nečakať na PCR."
+},
+{
+"id": "d098",
+"n": "Oseltamivir",
+"alt": "",
+"c": "infect",
+"amp": "Kapsula 75 mg",
+"use": "Chrípka u rizikových alebo hospitalizovaných dospelých",
+"dose": [
+"Liečba: 75 mg p.o. každých 12 h počas 5 dní",
+"CLkr 30-60 ml/min: 30 mg každých 12 h"
+],
+"dil": "P.o.",
+"rate": "",
+"max": "150 mg/deň",
+"warn": "Najúčinnejší v prvých 48 h, ale pri hospitalizácii alebo ťažkom priebehu podať aj neskôr. Vracanie: užiť s jedlom."
+},
+{
+"id": "d099",
+"n": "Artesunát",
+"alt": "",
+"c": "infect",
+"amp": "Liekovka s práškom 60 mg (aj 30, 110 a 120 mg)",
+"use": "Ťažká malária",
+"dose": [
+"2,4 mg/kg i.v. alebo i.m. v čase 0, 12 a 24 h, potom každých 24 h",
+"Najmenej 3 dávky, potom celá perorálna kombinovaná kúra"
+],
+"dil": "Liekovka 60 mg: 1 ml hydrogénuhličitanu sodného 5 % + 5 ml NaCl 0,9 % (10 mg/ml). Iné liekovky: podľa príbalového letáka",
+"rate": "Pomalý i.v. bolus počas 1-2 min",
+"max": "",
+"warn": "Použiť do 1 h od prípravy. Nie na infúziu. Neskorá hemolýza: krvný obraz týždenne počas 4 týždňov."
+},
+{
+"id": "d100",
+"n": "Rýchlo pôsobiaci humánny inzulín",
+"alt": "Rozpustný (regulárny) inzulín",
+"c": "endo",
+"amp": "100 IU/ml, liekovka 10 ml",
+"use": "Diabetická ketoacidóza, hyperosmolárny stav, hyperkaliémia",
+"dose": [
+"Ketoacidóza: 0,1 IU/kg/h i.v.",
+"Hyperosmolárny stav bez ketózy: 0,05 IU/kg/h i.v.",
+"Hyperkaliémia: 10 IU i.v. s 25 g glukózy"
+],
+"dil": "Infúzia: 50 IU v NaCl 0,9 %, konečný objem 50 ml (1 IU/ml)",
+"rate": "0,02-0,14 IU/kg/h",
+"max": "",
+"warn": "Nezačínať pri K⁺ < 3,5 mEq/l. Použiť inzulínovú striekačku: 10-násobné chyby zabíjajú. Najprv prepláchnuť hadičku 20 ml. Glykémia každú hodinu."
+},
+{
+"id": "d101",
+"n": "Glukóza 50 %",
+"alt": "Dextróza 50 %",
+"c": "endo",
+"amp": "Ampulka 50 % (0,5 g/ml): 25 g = 50 ml",
+"use": "Ťažká hypoglykémia, hyperkaliémia spolu s inzulínom",
+"dose": [
+"Hypoglykémia: 25 g i.v. (50 ml 50 % alebo 250 ml 10 %)",
+"Opakovať po 10-15 min, ak je glykémia < 70 mg/dl (3,9 mmol/l)"
+],
+"dil": "Do periférnej žily radšej 10 % alebo 20 %; 50 % do veľkej žily",
+"rate": "50 ml 50 % počas 3-5 min; 250 ml 10 % počas 10-15 min",
+"max": "",
+"warn": "Extravazácia → nekróza. Po derivátoch sulfonylurey alebo dlhodobo pôsobiacom inzulíne sa hypoglykémia vracia: infúzia a hospitalizácia."
+},
+{
+"id": "d102",
+"n": "Chlorid draselný",
+"alt": "",
+"c": "endo",
+"amp": "Ampulky 10 ml s 10-20 mEq: čítať etiketu",
+"use": "Hypokaliémia, ketoacidóza",
+"dose": [
+"Mierna: 40 mEq p.o. každých 6-8 h",
+"Ťažká alebo zmeny na EKG: 10-20 mEq/h i.v.",
+"Ketoacidóza s K⁺ 3,5-5: 10-20 mEq na liter tekutiny"
+],
+"dil": "Periférne: 20-40 mEq v 1 litri NaCl 0,9 %, dobre premiešať",
+"rate": "10 mEq/h periférne; 20 mEq/h s monitorovaním EKG",
+"max": "20 mEq/h (do 40 mEq/h len na JIS, centrálny katéter)",
+"warn": "Nikdy neriedený, nikdy ako bolus: zastavenie obehu. Pri zlyhaní obličiek alebo anúrii môže byť smrteľný: nižšia dávka, skorá kontrola K⁺. Upraviť aj Mg²⁺. Na začiatku neriediť v glukóze."
+},
+{
+"id": "d103",
+"n": "Kalciumglukonát",
+"alt": "",
+"c": "endo",
+"amp": "Ampulka 10 % 10 ml (1 g, 2,2 mmol Ca²⁺)",
+"use": "Hyperkaliémia so zmenami na EKG, hypokalciémia, predávkovanie blokátormi kalciových kanálov",
+"dose": [
+"Hyperkaliémia: 30 ml 10 % i.v., opakovať po 5-10 min, ak zmeny na EKG pretrvávajú",
+"Hypokalciémia: 10-20 ml 10 % i.v., potom infúzia"
+],
+"dil": "Neriedený alebo v 50-100 ml glukózy 5 %. Infúzia pri hypokalciémii: 100 ml 10 % + 900 ml glukózy 5 %, konečný objem 1 liter",
+"rate": "Počas 5-10 min; infúzia 50 ml/h",
+"max": "",
+"warn": "K⁺ neznižuje: len chráni srdce na 30-60 min. Nikdy s bikarbonátom ani ceftriaxónom. Pri digoxíne podať počas 20-30 min."
+},
+{
+"id": "d104",
+"n": "Chlorid vápenatý",
+"alt": "",
+"c": "endo",
+"amp": "Ampulka 10 % 10 ml (1 g, 6,8 mmol Ca²⁺)",
+"use": "Hyperkaliémia pri zastavení obehu, masívna transfúzia, predávkovanie blokátormi kalciových kanálov",
+"dose": [
+"Hyperkaliémia alebo zastavenie obehu: 10 ml 10 % i.v.",
+"Masívna transfúzia: 10 ml 10 % i.v. po prvých jednotkách, potom podľa ionizovaného vápnika"
+],
+"dil": "Neriedený do centrálneho katétra; periférne v 100 ml NaCl 0,9 % len bez inej možnosti",
+"rate": "Počas 5-10 min; pri zastavení obehu bolus počas 2-5 min",
+"max": "",
+"warn": "Trikrát viac vápnika než glukonát: nezamieňať ml za ml. Extravazácia → nekróza."
+},
+{
+"id": "d105",
+"n": "NaCl 0,9 %",
+"alt": "Fyziologický roztok",
+"c": "endo",
+"amp": "Vak 500 ml a 1 liter (154 mEq/l sodíka)",
+"use": "Hypovolémia, ketoacidóza, hyperkalciémia, riedenie liekov",
+"dose": [
+"Hypovolémia: 500 ml i.v., prehodnotiť a opakovať",
+"Sepsa s hypotenziou: 30 ml/kg v prvých 3 h",
+"Ketoacidóza: 500-1000 ml/h prvé 2-4 h"
+],
+"dil": "Pripravený na použitie",
+"rate": "V šoku 500 ml počas 10-15 min",
+"max": "",
+"warn": "Veľké objemy → hyperchloremická acidóza. Pri zlyhávaní srdca alebo obličiek bolusy 250 ml a prehodnotiť."
+},
+{
+"id": "d106",
+"n": "Ringerov laktát",
+"alt": "Hartmannov roztok",
+"c": "endo",
+"amp": "Vak 500 ml a 1 liter (K⁺ 4-5 mEq/l)",
+"use": "Sepsa, pankreatitída, popáleniny, hypovolémia",
+"dose": [
+"Sepsa s hypotenziou: 30 ml/kg v prvých 3 h",
+"Pankreatitída: 1,5 ml/kg/h, pri hypovolémii po 10 ml/kg",
+"Popáleniny: 2-4 ml/kg na % popálenej plochy za 24 h, polovica v prvých 8 h"
+],
+"dil": "Pripravený na použitie",
+"rate": "Podľa indikácie",
+"max": "",
+"warn": "Nepodávať pri ťažkom úraze hlavy: hypotonický. Nie v jednej linke s krvou alebo ceftriaxónom. Obsah draslíka nie je KI pri hyperkaliémii."
+},
+{
+"id": "d107",
+"n": "Hypertonický NaCl 3 %",
+"alt": "Chlorid sodný 3 %",
+"c": "endo",
+"amp": "Vak 3 % (513 mEq/l); alebo pripraviť z 20 % ampuliek",
+"use": "Ťažká symptomatická hyponatriémia, herniácia mozgu",
+"dose": [
+"Hyponatriémia s kŕčmi alebo kómou: 150 ml i.v., opakovať najviac 3-krát",
+"Intrakraniálna hypertenzia: 250 ml i.v."
+],
+"dil": "Ak nie je 3 % vak: 55 ml NaCl 20 % + 445 ml 0,9 %, konečný objem 500 ml",
+"rate": "150 ml počas 10-20 min; 250 ml počas 10-20 min",
+"max": "Vzostup Na⁺: 10 mEq/l za 24 h, 8 pri vysokom riziku",
+"warn": "Prekorigovanie → osmotická demyelinizácia. Zastaviť po ústupe príznakov alebo pri vzostupe Na⁺ o 5 mEq/l. 20 % nikdy nepodať neriedený."
+},
+{
+"id": "d108",
+"n": "Fosforečnan draselný",
+"alt": "",
+"c": "endo",
+"amp": "Koncentrácia sa líši: 1 mmol/ml alebo 3 mmol/ml fosfátu",
+"use": "Ťažká hypofosfatémia",
+"dose": [
+"1-1,3 mg/dl (0,32-0,42 mmol/l): 0,08-0,24 mmol/kg i.v. počas 6 h",
+"< 1 mg/dl (0,32 mmol/l): 0,25-0,5 mmol/kg i.v. počas 8-12 h"
+],
+"dil": "NaCl 0,9 % alebo glukóza 5 %. Periférne: najviac 6,8 mmol fosfátu na 100 ml (30 mmol v 500 ml). Centrálny katéter: do 18 mmol na 100 ml",
+"rate": "Počas 6-12 h, nie rýchlejšie než 7 mmol/h fosfátu",
+"max": "30 mmol pri strednej dávke, 80 mmol pri dávke pre ťažký deficit",
+"warn": "Predpisovať v mmol fosfátu a započítať draslík. Hypokalciémia. Pri K⁺ > 4 mEq/l použiť fosforečnan sodný. Nepodávať pri GFR < 30 ml/min. Nikdy neriedený, nikdy ako bolus."
+},
+{
+"id": "d109",
+"n": "Kyselina zoledrónová",
+"alt": "",
+"c": "endo",
+"amp": "Liekovka 4 mg/5 ml",
+"use": "Hyperkalciémia pri malignite",
+"dose": [
+"4 mg i.v. jednorazovo, po rehydratácii"
+],
+"dil": "4 mg v 100 ml NaCl 0,9 %",
+"rate": "Počas najmenej 15 min",
+"max": "4 mg",
+"warn": "Účinok nastupuje za 2-4 dni: tekutiny a kalcitonín začať hneď. Nepodávať pri CLkr < 30 ml/min. Nie s roztokmi obsahujúcimi vápnik."
+},
+{
+"id": "d110",
+"n": "Levotyroxín",
+"alt": "",
+"c": "endo",
+"amp": "Liekovka s práškom 200 mcg alebo 500 mcg; tableta 100 mcg",
+"use": "Myxedémová kóma",
+"dose": [
+"Nasýtenie: 200-400 mcg i.v.; dolná hranica u starších alebo pri ochorení srdca",
+"Potom 1,6 mcg/kg/deň, pri i.v. podaní 75 % z toho"
+],
+"dil": "Rozpustiť v NaCl 0,9 % na 100 mcg/ml",
+"rate": "Pomalý i.v. bolus počas 2-3 min",
+"max": "Nasýtenie 400 mcg",
+"warn": "Najprv hydrokortizón 100 mg i.v. Riziko arytmie a infarktu. Ak nie je i.v. forma: nazogastrickou sondou, dávka podľa endokrinológa."
+},
+{
+"id": "d111",
+"n": "Propyltiouracil",
+"alt": "PTU",
+"c": "endo",
+"amp": "Tableta 50 mg (100 mg v niektorých krajinách)",
+"use": "Tyreotoxická kríza",
+"dose": [
+"500-1000 mg p.o. alebo sondou, potom 250 mg každé 4 h"
+],
+"dil": "P.o.",
+"rate": "",
+"max": "1500 mg/deň po nasýtení",
+"warn": "Jód podať najskôr o 1 h, nikdy nie skôr. Ťažká hepatotoxicita, agranulocytóza. Ak nie je dostupný: tiamazol 60-80 mg/deň."
+},
+{
+"id": "d112",
+"n": "Ondansetrón",
+"alt": "",
+"c": "gi",
+"amp": "Ampulka 4 mg/2 ml (2 mg/ml); ampulka 8 mg/4 ml",
+"use": "Nauzea a vracanie",
+"dose": [
+"4-8 mg i.v., i.m. alebo p.o. každých 8 h"
+],
+"dil": "Neriedený alebo v 50 ml NaCl 0,9 %",
+"rate": "Počas 2-5 min; u starších 15 min",
+"max": "16 mg na i.v. dávku; 8 mg vo veku > 75 rokov",
+"warn": "Predĺženie QT: upraviť K⁺ a Mg²⁺. Zápcha, bolesť hlavy. Pri kombináciách sérotonínový syndróm."
+},
+{
+"id": "d113",
+"n": "Metoklopramid",
+"alt": "",
+"c": "gi",
+"amp": "Ampulka 10 mg/2 ml (5 mg/ml)",
+"use": "Vracanie, migréna",
+"dose": [
+"10 mg i.v. alebo i.m. každých 8 h; 5 mg pri CLkr < 60 ml/min alebo u krehkých"
+],
+"dil": "Neriedený alebo v 50 ml NaCl 0,9 %",
+"rate": "Pomaly i.v., počas 3 min alebo dlhšie; 15 min predíde akatízii",
+"max": "30 mg/deň alebo 0,5 mg/kg/deň, najviac 5 dní",
+"warn": "Dystónia a akatízia, viac u mladých. KI: obštrukcia čreva, Parkinsonova choroba a feochromocytóm."
+},
+{
+"id": "d114",
+"n": "Pantoprazol",
+"alt": "",
+"c": "gi",
+"amp": "Liekovka s práškom 40 mg",
+"use": "Krvácanie z horného GIT, peptický vred",
+"dose": [
+"Krvácanie: 80 mg i.v., potom 40 mg i.v. každých 12 h",
+"Po endoskopii s vysokým rizikom: rovnocenne 8 mg/h počas 72 h"
+],
+"dil": "Bolus: 80 mg v 100 ml NaCl 0,9 %. Infúzia: 80 mg v NaCl 0,9 %, konečný objem 100 ml (0,8 mg/ml)",
+"rate": "Bolus počas 15 min; infúzia 8 mg/h (10 ml/h)",
+"max": "",
+"warn": "Nenahrádza resuscitáciu ani endoskopiu. Ak nie je dostupný: omeprazol alebo ezomeprazol i.v. v rovnakej dávke."
+},
+{
+"id": "d115",
+"n": "Oktreotid",
+"alt": "",
+"c": "gi",
+"amp": "Ampulka 0,1 mg/1 ml (100 mcg/ml)",
+"use": "Krvácanie z varixov, hypoglykémia po sulfonyluree",
+"dose": [
+"Varixy: 50 mcg i.v. bolus, potom 50 mcg/h počas 2-5 dní",
+"Sulfonylurea: 50 mcg s.c. každých 6-8 h"
+],
+"dil": "Bolus: neriedený alebo v 10 ml NaCl 0,9 %. Infúzia: 500 mcg v NaCl 0,9 %, konečný objem 250 ml (2 mcg/ml)",
+"rate": "25-50 mcg/h (0,025-0,05 mg/h)",
+"max": "50 mcg/h",
+"warn": "Začať už pri podozrení, pred endoskopiou. Bradykardia a výkyvy glykémie. Pri varixoch k nemu patrí ceftriaxón 1 g/deň."
+},
+{
+"id": "d116",
+"n": "Terlipresín",
+"alt": "",
+"c": "gi",
+"amp": "Liekovka s práškom 1 mg s 5 ml rozpúšťadla",
+"use": "Krvácanie z varixov, hepatorenálny syndróm",
+"dose": [
+"Varixy: 2 mg i.v. každé 4 h do zvládnutia, potom 1 mg každé 4 h, 2-5 dní",
+"< 50 kg: 1 mg každé 4 h",
+"Hepatorenálny syndróm: 1 mg i.v. každých 4-6 h s albumínom"
+],
+"dil": "Rozpustiť 1 mg v 5 ml NaCl 0,9 %",
+"rate": "Pomalý i.v. bolus počas 2 min",
+"max": "12 mg/deň v prvých 48 h; niektoré SPC obmedzujú na 120 mcg/kg/deň",
+"warn": "Ischémia: KI pri koronárnej alebo periférnej artériovej chorobe a pri SpO2 < 90 %. Hyponatriémia. Pri KI použiť oktreotid."
+},
+{
+"id": "d117",
+"n": "Laktulóza",
+"alt": "",
+"c": "gi",
+"amp": "Perorálny roztok 10 g/15 ml",
+"use": "Hepatálna encefalopatia, zápcha",
+"dose": [
+"Encefalopatia: 30 ml p.o. každé 1-2 h do stolice, potom 15-30 ml každých 8-12 h",
+"Kóma: 300 ml + 700 ml vody ako retenčná klyzma"
+],
+"dil": "P.o., sondou alebo klyzmou",
+"rate": "",
+"max": "Cieľ sú 2-3 mäkké stolice denne",
+"warn": "Nadbytok → dehydratácia a hypernatriémia, ktoré encefalopatiu zhoršia. Nepodávať p.o. bez zabezpečených dýchacích ciest."
+},
+{
+"id": "d118",
+"n": "Naloxón",
+"alt": "",
+"c": "antidote",
+"amp": "Ampulka 0,4 mg/1 ml",
+"use": "Predávkovanie opioidmi",
+"dose": [
+"Dýcha: 0,04-0,1 mg i.v. každé 2-3 min do dychovej frekvencie > 10/min",
+"Apnoe: 0,4-2 mg i.v., i.m. alebo intranazálne, opakovať",
+"Infúzia: dve tretiny účinnej dávky za hodinu"
+],
+"dil": "Bolus: 0,4 mg v NaCl 0,9 %, konečný objem 10 ml (0,04 mg/ml). Infúzia: 4 mg v NaCl 0,9 %, konečný objem 250 ml (16 mcg/ml)",
+"rate": "Titrovať každé 2-3 min; infúzia podľa odpovede",
+"max": "10 mg: bez odpovede hľadať inú príčinu",
+"warn": "Cieľom je dýchanie, nie prebudenie. Účinkuje kratšie než väčšina opioidov: pozorovať najmenej 2 h, pri metadóne dlhšie. Abstinenčný stav, pľúcny edém."
+},
+{
+"id": "d119",
+"n": "Flumazenil",
+"alt": "",
+"c": "antidote",
+"amp": "Ampulka 0,5 mg/5 ml (0,1 mg/ml)",
+"use": "Čisté predávkovanie benzodiazepínmi, zrušenie procedurálnej sedácie",
+"dose": [
+"0,2 mg i.v. počas 15-30 s, potom 0,1-0,2 mg každú 1 min"
+],
+"dil": "Neriedený",
+"rate": "15-30 s na dávku",
+"max": "1 mg (výnimočne 3 mg)",
+"warn": "Kŕče pri chronickom užívaní, epilepsii alebo súčasnom požití tricyklík: nepoužiť pri neznámej intoxikácii. Opätovná sedácia po 45-60 min."
+},
+{
+"id": "d120",
+"n": "Acetylcysteín",
+"alt": "N-acetylcysteín, NAC",
+"c": "antidote",
+"amp": "Liekovka 2 g/10 ml alebo 6 g/30 ml (200 mg/ml)",
+"use": "Predávkovanie paracetamolom, akútne zlyhanie pečene",
+"dose": [
+"1.: 150 mg/kg i.v. počas 60 min",
+"2.: 50 mg/kg i.v. počas 4 h",
+"3.: 100 mg/kg i.v. počas 16 h"
+],
+"dil": "Glukóza 5 %: 1. v 200 ml, 2. v 500 ml, 3. v 1000 ml",
+"rate": "Spolu 300 mg/kg počas 21 h",
+"max": "Počítať najviac so 110 kg",
+"warn": "Anafylaktoidná reakcia pri 1. vaku: zastaviť, antihistaminikum, znova pomalšie. Pred ukončením kontrolovať ALT a INR."
+},
+{
+"id": "d121",
+"n": "Glukagón",
+"alt": "",
+"c": "antidote",
+"amp": "Liekovka s práškom 1 mg",
+"use": "Hypoglykémia bez i.v. prístupu, predávkovanie betablokátormi",
+"dose": [
+"Hypoglykémia: 1 mg i.m. alebo s.c.",
+"Betablokátor: 5-10 mg i.v., potom 2-5 mg/h podľa odpovede"
+],
+"dil": "Každý 1 mg rozpustiť v 1 ml priloženého rozpúšťadla. Infúzia v glukóze 5 %",
+"rate": "Bolus počas 3-5 min",
+"max": "10 mg/h",
+"warn": "Vracanie: chrániť dýchacie cesty. Zlyháva pri alkohole, hladovaní alebo ochorení pečene. Dávka pri betablokátoroch vyčerpá nemocničné zásoby: vyžiadať ďalšie."
+},
+{
+"id": "d122",
+"n": "Protilátky proti digoxínu",
+"alt": "Digoxínový imúnny Fab",
+"c": "antidote",
+"amp": "Liekovka s práškom 40 mg (viaže 0,5 mg digoxínu)",
+"use": "Toxicita digoxínu s arytmiou, K⁺ > 5 mEq/l pri akútnom predávkovaní alebo zastavenie obehu",
+"dose": [
+"Známa hladina: liekovky = hladina (ng/ml) x hmotnosť (kg) / 100",
+"Akútne, neznáme množstvo: 10 liekoviek i.v., podľa potreby opakovať",
+"Chronické, neznáma hladina: 3-6 liekoviek i.v."
+],
+"dil": "Každú liekovku rozpustiť v 4 ml vody (10 mg/ml), potom do 100 ml NaCl 0,9 %",
+"rate": "Počas 30 min; pri zastavení obehu bolus",
+"max": "20 liekoviek",
+"warn": "Hladina digoxínu je potom bezcenná. K⁺ rýchlo klesá. Môže sa vrátiť srdcové zlyhávanie alebo rýchla FP."
+},
+{
+"id": "d123",
+"n": "Pralidoxím",
+"alt": "2-PAM",
+"c": "antidote",
+"amp": "Liekovka s práškom 1 g (obsah sa líši podľa krajiny)",
+"use": "Otrava organofosfátmi so slabosťou, vždy s atropínom",
+"dose": [
+"Nasýtenie: 30 mg/kg i.v.",
+"Potom 8 mg/kg/h i.v."
+],
+"dil": "Nasýtenie v 100 ml NaCl 0,9 %. Infúzia: 5 g v NaCl 0,9 %, konečný objem 250 ml (20 mg/ml)",
+"rate": "Nasýtenie počas 20-30 min; potom 8 mg/kg/h",
+"max": "Nasýtenie 2 g; infúzia 650 mg/h",
+"warn": "Najprv atropín. Rýchla injekcia → zastavenie obehu, laryngospazmus. Pri zlyhaní obličiek znížiť dávku. Dôkazy sú neisté: konzultovať toxikologické centrum."
+},
+{
+"id": "d124",
+"n": "Hydroxokobalamín",
+"alt": "",
+"c": "antidote",
+"amp": "Liekovka s práškom 5 g",
+"use": "Otrava kyanidmi, inhalácia dymu s kómou, šokom alebo vysokým laktátom",
+"dose": [
+"5 g i.v.; opakovať 5 g pri ťažkom stave alebo zastavení obehu"
+],
+"dil": "Rozpustiť 5 g v 200 ml NaCl 0,9 % (25 mg/ml)",
+"rate": "Počas 15 min; pri zastavení obehu bolus",
+"max": "10 g",
+"warn": "Červená koža a moč celé dni; ruší laboratórne vyšetrenia a SpO2. Samostatná linka. Ampulka 1 mg vitamínu B12 je tu nanič."
+},
+{
+"id": "d125",
+"n": "Fomepizol",
+"alt": "",
+"c": "antidote",
+"amp": "Liekovka 1,5 g/1,5 ml (1 g/ml) alebo ampulka 100 mg/20 ml (5 mg/ml)",
+"use": "Otrava metanolom alebo etylénglykolom",
+"dose": [
+"Nasýtenie: 15 mg/kg i.v.",
+"Potom 10 mg/kg každých 12 h, 4 dávky, potom 15 mg/kg každých 12 h",
+"Počas hemodialýzy: každé 4 h"
+],
+"dil": "Dávka v najmenej 100 ml NaCl 0,9 % alebo glukózy 5 %",
+"rate": "Počas 30 min",
+"max": "",
+"warn": "Neodstráni už vzniknuté toxické kyseliny: volať nefrológa. Ak nie je dostupný: etanol podľa lokálneho protokolu."
+},
+{
+"id": "d126",
+"n": "Aktívne uhlie",
+"alt": "",
+"c": "antidote",
+"amp": "Prášok alebo suspenzia 50 g",
+"use": "Nedávna otrava adsorbovateľnou látkou",
+"dose": [
+"50 g p.o. (1 g/kg), ideálne v prvej hodine"
+],
+"dil": "50 g v 250-400 ml vody. P.o.",
+"rate": "",
+"max": "100 g",
+"warn": "Nikdy u ospalého bez zabezpečených dýchacích ciest: aspirácia. Neúčinné pri alkoholoch, lítiu, železe, kyselinách a lúhoch."
+},
+{
+"id": "d127",
+"n": "Lipidová emulzia 20 %",
+"alt": "Intralipid 20 %",
+"c": "antidote",
+"amp": "Vak 20 %, 250 ml alebo 500 ml",
+"use": "Systémová toxicita lokálnych anestetík, zastavenie obehu po lipofilnom lieku",
+"dose": [
+"Bolus: 1,5 ml/kg i.v. (100 ml pri > 70 kg)",
+"Potom 0,25 ml/kg/min; pri nestabilite bolus dvakrát zopakovať a rýchlosť zdvojnásobiť"
+],
+"dil": "Pripravený na použitie",
+"rate": "Bolus počas 2-3 min; infúzia 0,25 ml/kg/min najmenej 10 min po stabilizácii",
+"max": "12 ml/kg",
+"warn": "Propofol ju nenahradí. Pri zastavení obehu po lokálnom anestetiku adrenalín ≤ 1 mcg/kg na dávku. Pankreatitída, skreslenie laboratórnych výsledkov."
+},
+{
+"id": "d128",
+"n": "Dantrolén",
+"alt": "",
+"c": "antidote",
+"amp": "Liekovka s práškom 20 mg",
+"use": "Malígna hypertermia, ťažký neuroleptický malígny syndróm",
+"dose": [
+"Malígna hypertermia: 2,5 mg/kg i.v., opakovať každých 5-10 min",
+"Neuroleptický malígny syndróm: 1-2,5 mg/kg i.v., potom 1 mg/kg každých 6 h"
+],
+"dil": "Každých 20 mg rozpustiť v 60 ml vody na injekcie, nikdy v NaCl ani glukóze",
+"rate": "Rýchly i.v. bolus",
+"max": "10 mg/kg (pri malígnej hypertermii podľa potreby viac)",
+"warn": "Na 70 kg treba na prvú dávku 9 liekoviek: zavolať pomoc na riedenie. Nikdy s verapamilom alebo diltiazemom. Slabosť, flebitída."
+},
+{
+"id": "d129",
+"n": "Aspirín",
+"alt": "Kyselina acetylsalicylová",
+"c": "blood",
+"amp": "Tableta 100 mg; tableta 300 mg alebo 325 mg",
+"use": "Akútny koronárny syndróm, ischemická NCMP",
+"dose": [
+"Koronárny syndróm: 150-300 mg rozhrýzť, potom 75-100 mg/deň",
+"NCMP: 160-300 mg po vylúčení krvácania"
+],
+"dil": "P.o., rozhrýzť",
+"rate": "",
+"max": "Prvá dávka 325 mg",
+"warn": "Po trombolýze NCMP čakať 24 h a zopakovať CT. KI: skutočná alergia a aktívne krvácanie. Najprv myslieť na disekciu."
+},
+{
+"id": "d130",
+"n": "Klopidogrel",
+"alt": "",
+"c": "blood",
+"amp": "Tableta 75 mg; tableta 300 mg",
+"use": "Akútny koronárny syndróm, malá NCMP alebo vysokoriziková TIA",
+"dose": [
+"PCI: 600 mg p.o.",
+"Trombolýza: 300 mg; bez nasýtenia (75 mg) vo veku > 75 rokov",
+"Malá NCMP alebo TIA: 300-600 mg, potom 75 mg/deň s aspirínom počas 21 dní"
+],
+"dil": "P.o.",
+"rate": "",
+"max": "Nasýtenie 600 mg",
+"warn": "Vyhnúť sa omeprazolu a ezomeprazolu. Krvácanie. Operáciu odkladá o 5 dní."
+},
+{
+"id": "d131",
+"n": "Tikagrelor",
+"alt": "",
+"c": "blood",
+"amp": "Tableta 90 mg",
+"use": "Akútny koronárny syndróm",
+"dose": [
+"Nasýtenie 180 mg p.o., potom 90 mg každých 12 h"
+],
+"dil": "P.o.; možno rozdrviť",
+"rate": "",
+"max": "Nasýtenie 180 mg",
+"warn": "KI: intrakraniálne krvácanie v anamnéze. Dýchavica a bradykardia. Nie s fibrinolýzou v prvých 24 h."
+},
+{
+"id": "d132",
+"n": "Nefrakcionovaný heparín",
+"alt": "Sodná soľ heparínu",
+"c": "blood",
+"amp": "Liekovka 25 000 IU/5 ml (5000 IU/ml)",
+"use": "Pľúcna embólia, akútny koronárny syndróm, končatinová ischémia, ťažké zlyhanie obličiek",
+"dose": [
+"Embólia: 80 IU/kg i.v., potom 18 IU/kg/h",
+"Koronárny syndróm: 60 IU/kg i.v. (max. 4000), potom 12 IU/kg/h (max. 1000 IU/h)"
+],
+"dil": "Bolus: neriedený. Infúzia: 25 000 IU v NaCl 0,9 %, konečný objem 250 ml (100 IU/ml)",
+"rate": "10-25 IU/kg/h",
+"max": "Koronárny syndróm: bolus 4000 IU, 1000 IU/h",
+"warn": "Viacero koncentrácií liekoviek: čítať dvakrát. aPTT alebo anti-Xa o 6 h. Trombocyty pre heparínom indukovanú trombocytopéniu. Antidotum: protamín."
+},
+{
+"id": "d133",
+"n": "Enoxaparín",
+"alt": "",
+"c": "blood",
+"amp": "Striekačka 40 mg/0,4 ml, 60 mg/0,6 ml a 80 mg/0,8 ml (100 mg/ml)",
+"use": "Venózny tromboembolizmus, akútny koronárny syndróm, profylaxia",
+"dose": [
+"Liečba: 1 mg/kg s.c. každých 12 h",
+"CLkr < 30 ml/min: 1 mg/kg každých 24 h",
+"STEMI s trombolýzou: najprv 30 mg i.v.; vo veku ≥ 75 rokov bez bolusu a 0,75 mg/kg každých 12 h",
+"Profylaxia: 40 mg s.c. denne; 20-30 mg pri CLkr < 30 ml/min"
+],
+"dil": "Neriedený, s.c.",
+"rate": "",
+"max": "STEMI: prvé dve dávky po najviac 100 mg (75 mg vo veku ≥ 75 rokov)",
+"warn": "Nestriedať s heparínom. Spinálny hematóm pri lumbálnej punkcii: po liečebnej dávke čakať 24 h."
+},
+{
+"id": "d134",
+"n": "Apixabán",
+"alt": "",
+"c": "blood",
+"amp": "Tableta 5 mg; tableta 2,5 mg",
+"use": "Venózny tromboembolizmus, fibrilácia predsiení",
+"dose": [
+"Embólia alebo HVT: 10 mg p.o. každých 12 h počas 7 dní, potom 5 mg každých 12 h",
+"Fibrilácia predsiení: 5 mg každých 12 h; 2,5 mg pri kritériách na redukciu dávky"
+],
+"dil": "P.o.",
+"rate": "",
+"max": "20 mg/deň",
+"warn": "Nie pri mechanickej chlopni, antifosfolipidovom syndróme a v gravidite. Overiť karbamazepín, fenytoín, azoly."
+},
+{
+"id": "d135",
+"n": "Rivaroxabán",
+"alt": "",
+"c": "blood",
+"amp": "Tableta 15 mg; tableta 20 mg",
+"use": "Venózny tromboembolizmus, fibrilácia predsiení",
+"dose": [
+"Embólia alebo HVT: 15 mg p.o. každých 12 h počas 21 dní, potom 20 mg denne",
+"Fibrilácia predsiení: 20 mg denne; 15 mg pri CLkr 15-49 ml/min"
+],
+"dil": "P.o., s jedlom",
+"rate": "",
+"max": "30 mg/deň",
+"warn": "Bez jedla absorpcia klesá. Nie pri mechanickej chlopni, antifosfolipidovom syndróme a v gravidite."
+},
+{
+"id": "d136",
+"n": "Altepláza",
+"alt": "rt-PA",
+"c": "blood",
+"amp": "Liekovka s práškom 50 mg s 50 ml rozpúšťadla",
+"use": "Ischemická NCMP, vysokoriziková pľúcna embólia, STEMI bez PCI",
+"dose": [
+"NCMP: 0,9 mg/kg i.v., 10 % ako bolus a zvyšok počas 60 min",
+"Embólia so šokom: 100 mg i.v. počas 2 h; pri zastavení obehu bolus 50 mg",
+"STEMI: bolus 15 mg, 0,75 mg/kg počas 30 min (max. 50 mg), 0,5 mg/kg počas 60 min (max. 35 mg)"
+],
+"dil": "Rozpustiť 50 mg v 50 ml priloženej vody (1 mg/ml)",
+"rate": "NCMP: bolus počas 1 min, zvyšok počas 60 min",
+"max": "NCMP 90 mg; embólia 100 mg (1,5 mg/kg pri < 65 kg); STEMI 100 mg",
+"warn": "Dávka pri NCMP nie je dávka pri embólii. TK vopred < 185/110 mmHg. Pri NCMP 24 h žiadne antikoagulanciá ani antiagreganciá."
+},
+{
+"id": "d137",
+"n": "Tenektepláza",
+"alt": "TNK",
+"c": "blood",
+"amp": "Liekovka s práškom 40 mg alebo 50 mg (5 mg/ml); liekovka 25 mg na NCMP",
+"use": "STEMI bez PCI do 120 min, ischemická NCMP",
+"dose": [
+"STEMI podľa hmotnosti: < 60 kg 30 mg, 60-69 kg 35 mg, 70-79 kg 40 mg, 80-89 kg 45 mg, ≥ 90 kg 50 mg",
+"STEMI u pacientov > 75 rokov: polovičná dávka",
+"NCMP: 0,25 mg/kg i.v."
+],
+"dil": "Rozpustiť v priloženej vode na 5 mg/ml",
+"rate": "Jeden i.v. bolus počas 5-10 s",
+"max": "STEMI 50 mg; NCMP 25 mg",
+"warn": "Dávku pre STEMI nikdy nepoužiť pri NCMP. V glukóze sa vyzráža: prepláchnuť NaCl 0,9 %. Ak nie je dostupná, altepláza."
+},
+{
+"id": "d138",
+"n": "Kyselina tranexámová",
+"alt": "",
+"c": "blood",
+"amp": "Ampulka 500 mg/5 ml (100 mg/ml)",
+"use": "Krvácanie pri traume < 3 h, popôrodné krvácanie < 3 h, silné maternicové krvácanie",
+"dose": [
+"Trauma: 1 g i.v. počas 10 min, potom 1 g počas 8 h",
+"Po pôrode: 1 g i.v. počas 10 min, opakovať po 30 min, ak krváca",
+"Silná menštruácia: 1 g p.o. každých 8 h, najviac 5 dní"
+],
+"dil": "1 g v 100 ml NaCl 0,9 %; druhý gram v 500 ml",
+"rate": "1 g počas 10 min",
+"max": "2 g pri traume",
+"warn": "Po 3 h môže zvýšiť úmrtnosť. Rýchly bolus → hypotenzia; vysoké dávky → kŕče. Pri krvácaní do GIT neprináša úžitok."
+},
+{
+"id": "d139",
+"n": "Vitamín K",
+"alt": "Fytomenadión",
+"c": "blood",
+"amp": "Ampulka 10 mg/1 ml",
+"use": "Veľké krvácanie na warfaríne, veľmi vysoké INR",
+"dose": [
+"Veľké krvácanie: 10 mg i.v. s protrombínovým komplexom",
+"INR > 10 bez krvácania: 2,5-5 mg p.o."
+],
+"dil": "10 mg v 50-100 ml NaCl 0,9 % alebo glukózy 5 %",
+"rate": "Počas 20-30 min, nie rýchlejšie než 1 mg/min",
+"max": "10 mg na dávku",
+"warn": "Účinkuje za 6-12 h: sám krvácanie nezastaví. Pri rýchlom podaní anafylaktoidná reakcia. Nie i.m."
+},
+{
+"id": "d140",
+"n": "Protamín",
+"alt": "Protamíniumsulfát",
+"c": "blood",
+"amp": "Ampulka 50 mg/5 ml (10 mg/ml)",
+"use": "Zrušenie účinku heparínu",
+"dose": [
+"Heparín: 1 mg i.v. na 100 IU podaných za posledné 2-3 h",
+"Enoxaparín < 8 h: 1 mg na 1 mg; 8-12 h: 0,5 mg na 1 mg"
+],
+"dil": "Neriedený alebo v 50 ml NaCl 0,9 %",
+"rate": "Počas 10 min, nie rýchlejšie než 5 mg/min",
+"max": "50 mg na dávku",
+"warn": "Hypotenzia, bradykardia, anafylaxia (alergia na ryby, predchádzajúca expozícia). Enoxaparín zruší len čiastočne. Nadbytok antikoaguluje."
+},
+{
+"id": "d141",
+"n": "Koncentrát protrombínového komplexu",
+"alt": "4F-PCC",
+"c": "blood",
+"amp": "Liekovka s práškom 500 IU a 1000 IU",
+"use": "Veľké krvácanie na warfaríne alebo inhibítoroch faktora Xa",
+"dose": [
+"Warfarín, INR 2-3,9: 25 IU/kg i.v.",
+"INR 4-6: 35 IU/kg; INR > 6: 50 IU/kg",
+"Inhibítory faktora Xa: 2000 IU alebo 25-50 IU/kg"
+],
+"dil": "Rozpustiť v priloženom rozpúšťadle, 25 IU/ml",
+"rate": "Do 8 ml/min (asi 200 IU/min)",
+"max": "2500, 3500 a 5000 IU v uvedenom poradí",
+"warn": "Pri warfaríne vždy s vitamínom K. Trombóza. Niektoré značky obsahujú heparín. Ak nie je dostupný: čerstvá zmrazená plazma 15 ml/kg."
+},
+{
+"id": "d142",
+"n": "Idarucizumab",
+"alt": "",
+"c": "blood",
+"amp": "Liekovka 2,5 g/50 ml",
+"use": "Zrušenie účinku dabigatranu pri veľkom krvácaní alebo urgentnej operácii",
+"dose": [
+"5 g i.v. (dve liekovky 2,5 g)"
+],
+"dil": "Neriedený",
+"rate": "Každá liekovka počas 5-10 min, jedna po druhej",
+"max": "5 g",
+"warn": "Len na dabigatran, nie na apixabán ani rivaroxabán. Ak nie je dostupný: protrombínový komplex 50 IU/kg a zvážiť dialýzu."
+},
+{
+"id": "d143",
+"n": "Koncentrát fibrinogénu",
+"alt": "",
+"c": "blood",
+"amp": "Liekovka s práškom 1 g",
+"use": "Veľké krvácanie s fibrinogénom < 1,5 g/l (< 2 g/l v pôrodníctve)",
+"dose": [
+"3-4 g i.v., opakovať podľa hladiny"
+],
+"dil": "Rozpustiť 1 g v 50 ml vody na injekcie, netrepať",
+"rate": "Nie rýchlejšie než 5 ml/min; rýchlejšie len pri masívnom krvácaní",
+"max": "",
+"warn": "Trombóza. Ak nie je dostupný: kryoprecipitát 10 jednotiek (dva pooly). Pri popôrodnom krvácaní vyžiadať fibrinogén včas."
+},
+{
+"id": "d144",
+"n": "Oxytocín",
+"alt": "",
+"c": "ob",
+"amp": "Ampulka 10 IU/1 ml (aj 5 IU/ml)",
+"use": "Prevencia a liečba popôrodného krvácania",
+"dose": [
+"Prevencia: 10 IU i.m. po pôrode dieťaťa",
+"Krvácanie: 5 IU pomaly i.v., možno raz opakovať, potom 10 IU/h počas 4 h"
+],
+"dil": "Bolus: neriedený alebo v 10 ml NaCl 0,9 %. Infúzia: 40 IU v NaCl 0,9 %, konečný objem 500 ml (0,08 IU/ml)",
+"rate": "5 IU počas 1-2 min alebo dlhšie; infúzia 10 IU/h",
+"max": "40 IU v infúzii",
+"warn": "Rýchly i.v. bolus → hypotenzia a zastavenie obehu. Veľké objemy → hyponatriémia. Uchovávať v chladničke."
+},
+{
+"id": "d145",
+"n": "Mizoprostol",
+"alt": "",
+"c": "ob",
+"amp": "Tableta 200 mcg",
+"use": "Popôrodné krvácanie pri zlyhaní alebo nedostupnosti oxytocínu, včasná strata gravidity",
+"dose": [
+"Krvácanie: 800 mcg sublingválne jednorazovo",
+"Neúplný potrat < 13 týždňov: 600 mcg p.o. alebo 400 mcg sublingválne"
+],
+"dil": "Sublingválne, p.o. alebo vaginálne",
+"rate": "",
+"max": "800 mcg na dávku",
+"warn": "Horúčka a triaška sú očakávané. KI: prebiehajúca želaná gravidita. Ruptúra maternice pri jazve na maternici v pokročilej gravidite."
+},
+{
+"id": "d146",
+"n": "Metylergometrín",
+"alt": "Metylergonovín",
+"c": "ob",
+"amp": "Ampulka 0,2 mg/1 ml",
+"use": "Popôrodné krvácanie pri atónii maternice",
+"dose": [
+"0,2 mg i.m., opakovať každé 2-4 h"
+],
+"dil": "Neriedený, i.m.",
+"rate": "",
+"max": "5 dávok (1 mg)",
+"warn": "KI: hypertenzia, preeklampsia a koronárna choroba. Vyhnúť sa i.v. Ak je dostupný len ergometrín: 0,2-0,5 mg i.m."
+},
+{
+"id": "d147",
+"n": "Karboprost",
+"alt": "",
+"c": "ob",
+"amp": "Ampulka 0,25 mg/1 ml",
+"use": "Popôrodné krvácanie refraktérne na oxytocín",
+"dose": [
+"0,25 mg hlboko i.m., opakovať každých 15-90 min"
+],
+"dil": "Neriedený, i.m.",
+"rate": "",
+"max": "2 mg (8 dávok)",
+"warn": "KI: astma. Nikdy i.v. Hnačka, vracanie, horúčka. Uchovávať v chladničke."
+},
+{
+"id": "d148",
+"n": "Síran horečnatý",
+"alt": "",
+"c": "ob",
+"amp": "Ampulka 50 % 10 ml (5 g); koncentrácia sa líši podľa krajiny",
+"use": "Eklampsia, ťažká preeklampsia, torsades de pointes, ťažká astma",
+"dose": [
+"Eklampsia: 4 g i.v., potom 1 g/h počas 24 h; pri opakovaní kŕčov ďalšie 2 g i.v.",
+"Torsades: 2 g i.v.",
+"Astma: 2 g i.v. jednorazovo"
+],
+"dil": "Nasýtenie: 4 g (8 ml 50 %) v 100 ml NaCl 0,9 %. Infúzia: 20 g (40 ml 50 %) + 460 ml NaCl 0,9 %, konečný objem 500 ml (40 mg/ml)",
+"rate": "Eklampsia nasýtenie počas 5-15 min; torsades počas 10 min, bez pulzu bolus; astma počas 20 min; infúzia 1-2 g/h",
+"max": "2 g/h",
+"warn": "Vyhasnutie reflexov → zastaviť. Antidotum: kalciumglukonát 10 % 10 ml i.v. Pri zlyhaní obličiek infúziu na polovicu alebo zastaviť. 50 % nikdy nepodať i.v. neriedený."
+},
+{
+"id": "d149",
+"n": "Nifedipín",
+"alt": "",
+"c": "ob",
+"amp": "Kapsula s okamžitým uvoľňovaním 10 mg; tableta 20 mg",
+"use": "Ťažká hypertenzia v gravidite, predčasný pôrod",
+"dose": [
+"Hypertenzia: 10 mg p.o., potom 20 mg každých 20 min, ešte 2 dávky",
+"Predčasný pôrod: 20 mg p.o., potom 10-20 mg každých 6-8 h"
+],
+"dil": "P.o., prehltnúť",
+"rate": "",
+"max": "Pri hypertenzii 50 mg v prvej hodine",
+"warn": "Nikdy sublingválne ani rozhryznúť: náhla hypotenzia. Nie pri hypertenznej kríze bez orgánového poškodenia mimo gravidity. Nepodávať pri ochorení srdca."
+},
+{
+"id": "d150",
+"n": "Betametazón",
+"alt": "",
+"c": "ob",
+"amp": "Suspenzia 6 mg/ml alebo ampulka 4 mg/ml: čítať etiketu",
+"use": "Indukcia pľúcnej zrelosti plodu pri hroziacom predčasnom pôrode",
+"dose": [
+"12 mg i.m., 2 dávky s odstupom 24 h, od 24. do 34. týždňa"
+],
+"dil": "Neriedený, i.m.",
+"rate": "",
+"max": "24 mg na kúru",
+"warn": "Kvôli druhej dávke neodkladať preklad. Matke na dni zvyšuje glykémiu. Ak nie je dostupný: dexametazón 6 mg i.m. každých 12 h, 4 dávky."
+}
+]

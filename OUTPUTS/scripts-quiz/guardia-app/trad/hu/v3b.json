@@ -1,0 +1,1443 @@
+[
+{
+"id": "125",
+"sp": "toxi",
+"t": "A mérgezett beteg: első lépések",
+"s": "Ismeretlen vagy vegyes túladagolás",
+"sev": "high",
+"k": [
+[
+"QRS > 100 ms",
+"nátriumcsatorna: bikarbonát"
+],
+[
+"QTc > 500 ms",
+"torsades veszélye: magnézium"
+],
+[
+"1 óra",
+"időablak az aktív szénre"
+]
+],
+"ask": [
+"Mit, mennyit, mikor",
+"EKG most, ismétlés 2-4 óra múlva: QRS, QTc és R aVR-ben 3 mm felett",
+"Vércukor, testhőmérséklet, pupillák, bőr, clonus",
+"Paracetamolszint, vérgáz, ozmolalitás, elektrolitok"
+],
+"pearl": "Az EKG a labor előtt megtalálja a veszélyes pszichotróp szert.",
+"steps": [
+{
+"h": "ABC és ami visszafordítható",
+"d": [
+"Naloxon · 0,04-0,4 mg iv.",
+"Glükóz · 25 g iv."
+],
+"n": "Naloxon lassú légzésnél. Glükóz 60 mg/dl (3,3 mmol/l) alatt."
+},
+{
+"h": "QRS 100 ms felett vagy R aVR-ben 3 mm felett",
+"d": [
+"8,4%-os nátrium-bikarbonát · 1-2 mEq/kg iv."
+],
+"n": "1-5 perc alatt beadva. Ismételd, amíg keskenyedik. pH-cél 7,45-7,55."
+},
+{
+"h": "QTc 500 ms felett",
+"d": [
+"Magnézium-szulfát · 2 g iv."
+],
+"n": "100 ml-ben 10-15 perc alatt, torsadesban gyorsabban. Kálium 4,5-5 mEq/l. Állítsd le a QT-nyújtó szereket."
+},
+{
+"h": "Görcsroham vagy agitatio",
+"d": [
+"Diazepám · 5-10 mg iv."
+],
+"n": "2-5 perc alatt, 5-10 perc múlva ismételd."
+},
+{
+"h": "1 órán belül, éber és biztonságos légút",
+"d": [
+"Aktív szén · 50 g po."
+],
+"n": "Alkoholra, fémre, lítiumra, maró anyagra vagy szénhidrogénre ne."
+}
+],
+"warn": [
+"Aktív szén vagy gyomormosás aluszékony betegnél",
+"Fenitoin toxikus görcsrohamra",
+"Hazaadás paracetamolszint nélkül",
+"Flumazenil vegyes túladagolásban"
+],
+"call": [
+"Széles QRS, QTc 500 ms felett, görcsroham, coma vagy hypotonia → ITO",
+"Bármilyen kétség → toxikológiai információs szolgálat"
+],
+"out": [
+"Második EKG kész",
+"Megfigyelés ≥ 6 óra, retard szernél 24 óra",
+"Paracetamoleredmény megnézve",
+"Öngyilkossági kockázat felmérve"
+],
+"kw": [
+"mérgezés",
+"túladagolás",
+"tabletták",
+"bevétel",
+"pszichotróp szerek",
+"toxidroma"
+],
+"ref": "AHA toxicology focused update 2023, AACT/EAPCCT charcoal 2005"
+},
+{
+"id": "126",
+"sp": "toxi",
+"t": "Paracetamol-túladagolás",
+"s": "≥ 10 g vagy ≥ 200 mg/kg egyszerre, vagy ismételt nagy adagok",
+"sev": "high",
+"k": [
+[
+"150 mcg/ml",
+"4 óránál: kezeld"
+],
+[
+"8 óra",
+"az antidotum közel 100%-ban hatásos"
+],
+[
+"300 mg/kg",
+"teljes iv. acetilcisztein"
+]
+],
+"ask": [
+"Idő, adag, retard?",
+"Szint ≥ 4 óránál, előbb nem",
+"ALT, INR, kreatinin, vérgáz, laktát",
+"Ismételt bevétel vagy ismeretlen idő: nincs nomogram"
+],
+"pearl": "Az 1. napon jól van. A máj a 3. napon mondja fel.",
+"steps": [
+{
+"h": "4 órán belül, éber",
+"d": [
+"Aktív szén · 50 g po."
+],
+"n": "Később is, ha masszív vagy retard."
+},
+{
+"h": "Acetilcisztein: 1. zsák",
+"d": [
+"Acetilcisztein · 150 mg/kg iv."
+],
+"n": "200 ml 5%-os glükózban 60 perc alatt. Minden zsák: legfeljebb 100 kg-ra számolva (UK 110 kg)."
+},
+{
+"h": "2. zsák",
+"d": [
+"Acetilcisztein · 50 mg/kg iv."
+],
+"n": "500 ml 5%-os glükózban 4 óra alatt."
+},
+{
+"h": "3. zsák",
+"d": [
+"Acetilcisztein · 100 mg/kg iv."
+],
+"n": "1000 ml 5%-os glükózban 16 óra alatt. Ismételd a leállítási kritériumok teljesüléséig."
+},
+{
+"h": "Mikor kezdd várakozás nélkül",
+"d": [],
+"n": "8 órán túl, kóros ALT, ismeretlen idő 20 mcg/ml feletti szinttel, vagy 8 óráig nincs szint."
+}
+],
+"warn": [
+"Leállítás 21 óránál szint, ALT és INR nélkül",
+"Végleges leállítás kipirulás miatt: szünet, antihisztamin, lassabb újraindítás",
+"A mg és a ml összekeverése: nézd meg az üveget"
+],
+"call": [
+"pH 7,30 alatt, INR 6,5 felett, kreatinin 3,4 mg/dl (300 mikromol/l) felett vagy encephalopathia → májtranszplantációs centrum",
+"≥ 30 g vagy 4 óránál 300 mcg/ml felett → toxikológia: nagyobb adag",
+"900 mcg/ml felett comával vagy acidosissal → dialízis"
+],
+"out": [
+"Csak akkor állítsd le, ha szint < 10 mcg/ml, INR < 2, ALT normális vagy csökken, és jól van",
+"A zsákokat ketten számolták",
+"Pszichiátriai felmérés"
+],
+"kw": [
+"paracetamol",
+"májelégtelenség",
+"hepatotoxicitás",
+"túladagolás",
+"acetilcisztein"
+],
+"ref": "US and Canada consensus 2023 (Dart), EXTRIP 2014, King's College criteria"
+},
+{
+"id": "127",
+"sp": "toxi",
+"t": "Opioid-túladagolás",
+"s": "Lassú légzés, tűhegynyi pupillák, csökkent tudat",
+"sev": "max",
+"k": [
+[
+"< 12/perc",
+"légzésszám: cselekedj"
+],
+[
+"A légzés",
+"a cél, nem az ébresztés"
+],
+[
+"2-3 perc",
+"két adag között"
+]
+],
+"ask": [
+"Légzésszám, SpO2, kapnográfia",
+"Vércukor",
+"Tapasz a bőrön, metadon, retard készítmény",
+"EKG: QT metadonnál",
+"Paracetamolszint kombinált tablettánál"
+],
+"pearl": "A naloxon 30-90 percig hat: sok opioid tovább.",
+"steps": [
+{
+"h": "Előbb lélegeztess",
+"d": [],
+"n": "Nyisd meg a légutat, ballonmaszk oxigénnel."
+},
+{
+"h": "Lélegzik, de lassan",
+"d": [
+"Naloxon · 0,04-0,1 mg iv."
+],
+"n": "0,4 mg 10 ml fiz. sóban = 0,04 mg/ml. 2-3 percenként ≥ 12 légzés/percig."
+},
+{
+"h": "Apnoe vagy fenyegető keringésmegállás",
+"d": [
+"Naloxon · 0,4-2 mg iv."
+],
+"n": "2-3 percenként. 10 mg után sincs válasz: keress más okot."
+},
+{
+"h": "Nincs véna",
+"d": [
+"Naloxon · 4 mg intranasalisan",
+"Naloxon · 0,4 mg im."
+],
+"n": "2-3 perc múlva ismételd a másik orrlyukba vagy izomba."
+},
+{
+"h": "Újra elalszik",
+"d": [
+"Naloxon · a hatásos adag 2/3-a óránként iv."
+],
+"n": "4 mg fiz. sóban, végtérfogat 250 ml = 16 mcg/ml. A légzéshez igazítsd."
+}
+],
+"warn": [
+"2 mg egyszerre függő betegnél: hányás, agitatio, tüdőödéma",
+"Hazaadás, amint felébred",
+"Tűhegynyi pupillára várni: tramadolnál, petidinnél vagy hypoxiában hiányzik",
+"Nem keresett tapasz"
+],
+"call": [
+"Második adag vagy infúzió kell, metadon vagy retard → ITO vagy monitorozott ágy",
+"Alacsony SpO2 a felfüggesztés után → tüdőödéma vagy aspiratio, röntgen"
+],
+"out": [
+"Megfigyelés ≥ 2 óra az utolsó naloxon után, ≥ 24 óra metadonnál vagy retard szernél",
+"Légzésszám ≥ 12 ingerlés nélkül",
+"Hazavihető naloxon",
+"Szándék kikérdezve"
+],
+"kw": [
+"heroin",
+"fentanil",
+"morfin",
+"metadon",
+"légzésdepresszió",
+"miosis"
+],
+"ref": "AHA toxicology focused update 2023, AHA 2025 special circumstances"
+},
+{
+"id": "128",
+"sp": "toxi",
+"t": "Benzodiazepin-túladagolás",
+"s": "Aluszékony, normális vitális paraméterek, elkent beszéd",
+"sev": "mod",
+"k": [
+[
+"Szupportív",
+"a kezelés"
+],
+[
+"0,2 mg",
+"flumazenil, első adag"
+],
+[
+"1 mg",
+"flumazenil, összesen"
+]
+],
+"ask": [
+"Glasgow, SpO2, kapnográfia",
+"Vércukor és EKG: széles QRS-nél nem csak ez a baj",
+"Paracetamolszint",
+"Opioid, alkohol vagy triciklikus is?",
+"Tartós szedés vagy epilepszia"
+],
+"pearl": "Önmagában ritkán öl. Ha mély comában van, keress mást.",
+"steps": [
+{
+"h": "Légút és testhelyzet",
+"d": [],
+"n": "Oldalfekvés, szükség esetén oxigén. Intubálj, ha nem védi a légutat."
+},
+{
+"h": "Lassú légzés",
+"d": [
+"Naloxon · 0,04-0,4 mg iv."
+],
+"n": "Először ezt, hátha opioid is van. 2-3 percenként."
+},
+{
+"h": "Hypotonia",
+"d": [
+"0,9%-os NaCl · 500 ml iv."
+],
+"n": "15-30 perc alatt. Ha nem szűnik, keress más szert."
+},
+{
+"h": "Flumazenil: ritkán, csak ha minden feltétel teljesül",
+"d": [
+"Flumazenil · 0,2 mg iv."
+],
+"n": "30 mp alatt, 1 percenként 0,1-0,2 mg ismétlés, max. 1 mg. Tiszta vagy iatrogén túladagolás, nincs tartós szedés, nincs epilepszia, normális EKG."
+},
+{
+"h": "1 órán belül és éber",
+"d": [],
+"n": "Aktív szén csak ha veszélyesebb szert is bevett."
+}
+],
+"warn": [
+"Flumazenil tartós szedőnél vagy triciklikusnál: kezelésre nem reagáló görcsroham",
+"Flumazenil keringésmegállásban: nincs helye",
+"Hazaadás, amikor ébred: 1 óráig hat, a szer tovább",
+"Diagnózis vizeletteszttel: sokat nem mutat ki"
+],
+"call": [
+"Glasgow ≤ 8 vagy emelkedő CO2 → ITO",
+"Idős, esendő vagy hosszú hatású szer → felvétel 24 órára"
+],
+"out": [
+"Normálisan jár és beszél",
+"EKG normális és megismételve",
+"Paracetamol kizárva",
+"Öngyilkossági kockázat felmérve"
+],
+"kw": [
+"diazepám",
+"klonazepám",
+"alprazolám",
+"nyugtatók",
+"aluszékonyság",
+"tabletták"
+],
+"ref": "AHA toxicology focused update 2023"
+},
+{
+"id": "129",
+"sp": "toxi",
+"t": "Triciklikus antidepresszáns túladagolás",
+"s": "Triciklikus bevétele, aluszékony, tachycardia vagy széles QRS",
+"sev": "max",
+"k": [
+[
+"QRS > 100 ms",
+"görcsroham: bikarbonát"
+],
+[
+"QRS > 160 ms",
+"kamrai arrhythmia"
+],
+[
+"6 óra",
+"addig romlik az állapot"
+]
+],
+"ask": [
+"EKG most, majd 30-60 percenként, amíg stabil",
+"QRS II-ben, R aVR-ben 3 mm felett, R/S aVR-ben 0,7 felett",
+"Vérgáz, nátrium, kálium",
+"Paracetamolszint"
+],
+"pearl": "Most éber, 30 perc múlva coma: monitorozd az ajtótól.",
+"steps": [
+{
+"h": "QRS 100 ms felett, arrhythmia vagy hypotonia",
+"d": [
+"8,4%-os nátrium-bikarbonát · 1-2 mEq/kg iv."
+],
+"n": "1-5 perc alatt (1 ml = 1 mEq). 5 percenként ismételd, amíg a QRS 100 ms alá nem ér."
+},
+{
+"h": "Fenntartás",
+"d": [
+"Nátrium-bikarbonát · 150 mEq/l iv."
+],
+"n": "150 ml 8,4%-os 850 ml 5%-os glükózban, 1-3 ml/kg/óra. pH 7,45-7,55, nátrium 155 alatt, figyeld a káliumot."
+},
+{
+"h": "Görcsroham",
+"d": [
+"Diazepám · 10 mg iv.",
+"Lorazepám · 4 mg iv."
+],
+"n": "Egyet válassz, 2-5 perc alatt."
+},
+{
+"h": "A hypotonia fennáll",
+"d": [
+"Noradrenalin · 0,1 mcg/kg/perc iv."
+],
+"n": "8 mg 250 ml 5%-os glükózban (32 mcg/ml). 500-1000 ml fiz. só és bikarbonát után."
+},
+{
+"h": "Arrhythmia 7,55-ös pH ellenére",
+"d": [
+"Lidokain · 1-1,5 mg/kg iv.",
+"20%-os lipidemulzió · 1,5 ml/kg iv."
+],
+"n": "Lidokain 2-3 perc alatt. Lipid max. 100 ml 2-3 perc alatt, végső eszköz."
+}
+],
+"warn": [
+"Fenitoin, amiodaron vagy prokainamid",
+"Flumazenil vagy fizosztigmin",
+"CO2-emelkedés intubálás közben: keringésmegállás",
+"A CPR korai abbahagyása"
+],
+"call": [
+"QRS 100 ms felett, görcsroham vagy Glasgow 15 alatt → ITO",
+"Refrakter sokk → ECMO-centrum"
+],
+"out": [
+"QRS normális bikarbonát nélkül",
+"6 óra tünetmentesség és normális EKG: szomatikusan biztonságos",
+"Öngyilkossági kockázat felmérve"
+],
+"kw": [
+"amitriptilin",
+"TCA",
+"széles QRS",
+"antikolinerg",
+"pszichotróp túladagolás",
+"coma"
+],
+"ref": "AHA toxicology focused update 2023"
+},
+{
+"id": "130",
+"sp": "toxi",
+"t": "Béta-blokkoló-túladagolás",
+"s": "Bradycardia és hypotonia béta-blokkoló után",
+"sev": "max",
+"k": [
+[
+"2-10 mg iv.",
+"glukagon"
+],
+[
+"1 NE/kg",
+"inzulin bolus"
+],
+[
+"Propranolol",
+"széles QRS és görcsroham"
+]
+],
+"ask": [
+"Melyik, mennyi, retard?",
+"EKG: PR, QRS (propranolol), QT (szotalol)",
+"Vércukor, kálium, vérgáz, laktát",
+"Ágy melletti echo: kontrahál?"
+],
+"pearl": "Alacsony vagy normális vércukor: béta-blokkoló. Magas: kalciumcsatorna-blokkoló.",
+"steps": [
+{
+"h": "Első lépések",
+"d": [
+"Atropin · 1 mg iv.",
+"0,9%-os NaCl · 500 ml iv."
+],
+"n": "Atropin 3-5 percenként, max. 3 mg. 1 órán belül, ha éber: aktív szén 50 g po."
+},
+{
+"h": "Glukagon",
+"d": [
+"Glukagon · 5 mg iv."
+],
+"n": "5-10 perc alatt (tartomány 2-10 mg), egyszer ismételd. Ha hat: 1-15 mg/óra. Hányás: ondanszetron 4 mg iv."
+},
+{
+"h": "Vazopresszor egyidejűleg",
+"d": [
+"Adrenalin · 0,05-0,5 mcg/kg/perc iv."
+],
+"n": "4 mg 250 ml 5%-os glükózban (16 mcg/ml). Vazodilatációban noradrenalin."
+},
+{
+"h": "Nagy adagú inzulin, korán",
+"d": [
+"Gyors hatású inzulin · 1 NE/kg iv.",
+"Glükóz · 25 g iv."
+],
+"n": "Glükóz 200 mg/dl (11 mmol/l) alatt. Majd inzulin 1 NE/kg/óra (1 NE/ml; nagyobb adagnál töményebb), legfeljebb 10, 10%-os glükózzal 5 ml/kg/óra."
+},
+{
+"h": "Specifikus",
+"d": [
+"Propranolol: nátrium-bikarbonát · 1-2 mEq/kg iv.",
+"Szotalol: magnézium-szulfát · 2 g iv."
+],
+"n": "Bikarbonát 1-5 perc alatt, ha a QRS 100 ms felett. Magnézium 10-15 perc alatt hosszú QT-nél."
+}
+],
+"warn": [
+"Késve kezdett inzulin: 15-45 perc múlva hat",
+"Inzulin 2,8-3 mEq/l alatti káliumnál: előbb pótold",
+"Bízni a normális első órában"
+],
+"call": [
+"Hypotonia vagy bradycardia → ITO",
+"Nincs válasz → pacemaker és ECMO-centrum"
+],
+"out": [
+"Vércukor 15-30 percenként, kálium 1 óránként",
+"EKG 1-2 óránként",
+"Megfigyelés ≥ 6 óra, szotalol ≥ 12 óra, retard 24 óra"
+],
+"kw": [
+"propranolol",
+"atenolol",
+"bradycardia",
+"hypotonia",
+"kardiogén sokk"
+],
+"ref": "AHA toxicology focused update 2023"
+},
+{
+"id": "131",
+"sp": "toxi",
+"t": "Kalciumcsatorna-blokkoló-túladagolás",
+"s": "Hypotonia magas vércukorral kalciumcsatorna-blokkoló után",
+"sev": "max",
+"k": [
+[
+"30-60 ml",
+"10%-os kalcium-glükonát"
+],
+[
+"1 NE/kg",
+"inzulin bolus"
+],
+[
+"24 óra",
+"megfigyelés retard szernél"
+]
+],
+"ask": [
+"Verapamil, diltiazem (szív) vagy amlodipin (erek)?",
+"EKG: bradycardia, AV-blokk",
+"Vércukor, ionizált kalcium, kálium, laktát",
+"Ágy melletti echo: pumpa vagy erek?"
+],
+"pearl": "Sokkban is éber: ez nem jelent enyhe esetet.",
+"steps": [
+{
+"h": "Dekontaminálj",
+"d": [
+"Aktív szén · 50 g po."
+],
+"n": "Éber, 1 órán belül (retardnál 4 óra). Teljes bélöblítés, ha stabil."
+},
+{
+"h": "Kalcium",
+"d": [
+"10%-os kalcium-glükonát · 30-60 ml iv.",
+"10%-os kalcium-klorid · 10-20 ml iv."
+],
+"n": "Egyet válassz, 10 perc alatt. Klorid centrális vénán. 10-20 percenként ismételd, legfeljebb 3-4 adag."
+},
+{
+"h": "Vazopresszor azonnal",
+"d": [
+"Noradrenalin · 0,1 mcg/kg/perc iv.",
+"Adrenalin · 0,1 mcg/kg/perc iv."
+],
+"n": "Vazodilatációban noradrenalin: 8 mg 250 ml 5%-os glükózban (32 mcg/ml). Gyenge szívnél adrenalin: 4 mg 250 ml-ben (16 mcg/ml)."
+},
+{
+"h": "Nagy adagú inzulin",
+"d": [
+"Gyors hatású inzulin · 1 NE/kg iv.",
+"Glükóz · 25 g iv."
+],
+"n": "Glükóz 200 mg/dl (11 mmol/l) alatt. Majd inzulin 1 NE/kg/óra (1 NE/ml; nagyobb adagnál töményebb), legfeljebb 10, 10%-os glükózzal 5 ml/kg/óra."
+},
+{
+"h": "Bradycardia",
+"d": [
+"Atropin · 1 mg iv."
+],
+"n": "3-5 percenként, max. 3 mg. Majd pacemaker."
+}
+],
+"warn": [
+"Korai hazaadás: késői sokk 12-24 óránál",
+"Liternyi folyadék: tüdőödéma",
+"Inzulin 2,8-3 mEq/l alatti káliumnál: előbb pótold"
+],
+"call": [
+"Bármely tünet vagy retard szer → ITO",
+"Refrakter sokk → ECMO-centrum",
+"Refrakter vasoplegia → toxikológia: metilénkék 1-2 mg/kg iv. 5 perc alatt (G6PD-hiányban vagy SSRI mellett ne)"
+],
+"out": [
+"Vércukor 15-30 percenként",
+"Kálium 1 óránként",
+"Ionizált kalcium a normális kétszerese alatt"
+],
+"kw": [
+"verapamil",
+"diltiazem",
+"amlodipin",
+"sokk",
+"szívblokk",
+"hyperglykaemia"
+],
+"ref": "AHA toxicology focused update 2023, expert consensus 2017 (St-Onge)"
+},
+{
+"id": "132",
+"sp": "toxi",
+"t": "Digoxintoxicitás",
+"s": "Bármilyen arrhythmia, hányinger vagy sárgalátás digoxin mellett",
+"sev": "high",
+"k": [
+[
+"K⁺ > 5 mEq/l",
+"akut: adj antitestet"
+],
+[
+"0,5 mg",
+"digoxint köt meg egy üveg"
+],
+[
+"6 óra",
+"a szint csak ezután értékelhető"
+]
+],
+"ask": [
+"EKG: ectopia blokkal, lassú PF, kétirányú VT",
+"Kálium, magnézium, kreatinin",
+"Szint ≥ 6 órával az utolsó adag után",
+"Akut vagy krónikus? Amiodaron, verapamil, makrolid?"
+],
+"pearl": "Krónikus: a szint alig lehet emelkedett.",
+"steps": [
+{
+"h": "Antitest javallatai",
+"d": [],
+"n": "Veszélyes arrhythmia, sokk, akutban kálium 5 mEq/l felett, ≥ 10 mg bevétele, vagy 6 óránál szint ≥ 10 ng/ml."
+},
+{
+"h": "Digoxin-antitest (Fab)",
+"d": [
+"Akut, ismeretlen adag · 10-20 üveg iv.",
+"Krónikus · szint (ng/ml) x kg / 100 = üvegek száma iv."
+],
+"n": "Akut, ismert adag: bevett mg x 0,8 / 0,5. Krónikus, ismeretlen szint: 3-6 üveg. 100 ml fiz. sóban 30 perc alatt, keringésmegállásban bolusban."
+},
+{
+"h": "Bradycardia, amíg megérkezik",
+"d": [
+"Atropin · 0,5-1 mg iv."
+],
+"n": "3-5 percenként, max. 3 mg. Külső ingerlés."
+},
+{
+"h": "Kamrai arrhythmia, amíg megérkezik",
+"d": [
+"Lidokain · 1-1,5 mg/kg iv.",
+"Magnézium-szulfát · 2 g iv."
+],
+"n": "Lidokain 2-3 perc alatt. Magnézium 10-15 perc alatt, veseelégtelenségben vagy blokkban ne."
+},
+{
+"h": "Kálium",
+"d": [
+"Kálium-klorid · 10 mEq/óra iv."
+],
+"n": "10 mEq 100 ml fiz. sóban 1 óra alatt. Csak krónikusban, 4 mEq/l alatt. Magas kálium: az antitest rendezi."
+}
+],
+"warn": [
+"Kalcium magas káliumra, az antitest késleltetésével",
+"Szükségtelen cardioversio: VF. Ha elkerülhetetlen, legkisebb energia",
+"Digoxinszint az antitest után: tévesen magas",
+"Kálium blokkban vagy veseelégtelenségben"
+],
+"call": [
+"Antitest javallt → áthelyezés előtt add be, ITO",
+"Nem elérhető → pacemaker, sürgős áthelyezés"
+],
+"out": [
+"Folyamatos EKG ≥ 6 óra",
+"Kálium 1-2 óránként: esik",
+"Kreatinin, a kumuláció oka"
+],
+"kw": [
+"digitálisz",
+"bradycardia",
+"sárgalátás",
+"hányinger",
+"PF",
+"hyperkalaemia"
+],
+"ref": "AHA toxicology focused update 2023, DigiFab label"
+},
+{
+"id": "133",
+"sp": "toxi",
+"t": "Szalicilátmérgezés",
+"s": "Fülzúgás, szapora légzés, kevert sav-bázis zavar",
+"sev": "high",
+"k": [
+[
+"150 mg/kg",
+"toxikus adag"
+],
+[
+"Fülzúgás",
+"korai jel"
+],
+[
+"100 mg/dl",
+"dialízis (7,2 mmol/l)"
+]
+],
+"ask": [
+"Szint most, 2 óránként, amíg kétszer csökken",
+"Vérgáz: respiratoricus alkalosis + metabolikus acidosis",
+"Kálium, vércukor, kreatinin, INR",
+"Metil-szalicilát, retard, tartós szedés?"
+],
+"pearl": "Normális pH 20-as CO2-vel már súlyos. Ha a légzés kifárad, meghal.",
+"steps": [
+{
+"h": "Aktív szén, ha éber",
+"d": [
+"Aktív szén · 50 g po."
+],
+"n": "4 óráig vagy később is. 25-50 g ismétlés 4 óránként, ha a szint emelkedik."
+},
+{
+"h": "Pótold a volument",
+"d": [
+"0,9%-os NaCl · 1-2 l iv."
+],
+"n": "1-2 óra alatt. Nagyon exsiccált, de figyeld a tüdőödémát."
+},
+{
+"h": "Alkalizálj",
+"d": [
+"8,4%-os nátrium-bikarbonát · 1-2 mEq/kg iv.",
+"Bikarbonát · 150 mEq 1 l 5%-os glükózban iv."
+],
+"n": "Bolus 5 perc alatt, majd 150-250 ml/óra. Vizelet pH 7,5-8, vér pH legfeljebb 7,55."
+},
+{
+"h": "Kálium",
+"d": [
+"Kálium-klorid · 40 mEq az infúzió minden 1 l-éhez"
+],
+"n": "Ha van vizelet és nem magas: nélküle a vizelet nem alkalizálódik. Cél 4-5 mEq/l."
+},
+{
+"h": "Zavart",
+"d": [
+"Glükóz · 25 g iv."
+],
+"n": "Normális vércukornál is."
+}
+],
+"warn": [
+"Intubálás erőteljes lélegeztetés nélkül: acidosis és keringésmegállás",
+"Szedálás: lassítja az életmentő légzést",
+"Egyetlen normális szint: lassú a felszívódás",
+"A mg/dl és a mg/l összekeverése"
+],
+"call": [
+"Szint 100 mg/dl felett (veseelégtelenségben 90), zavartság, hypoxaemia vagy pH ≤ 7,20 → azonnal dialízis",
+"Bármilyen tudatzavar → ITO"
+],
+"out": [
+"A szint két mintában csökken",
+"Vizelet pH óránként",
+"Kálium 2 óránként",
+"Hazaadás csak ha szint < 30 mg/dl és jól van"
+],
+"kw": [
+"aszpirin",
+"fülcsengés",
+"hiperventiláció",
+"acidosis",
+"láz"
+],
+"ref": "EXTRIP 2015, ACMT salicylate guidance 2015"
+},
+{
+"id": "134",
+"sp": "toxi",
+"t": "Szerves foszfát mérgezés",
+"s": "Szűk pupillák, váladék, lassú pulzus, gyengeség",
+"sev": "max",
+"k": [
+[
+"Száraz tüdő",
+"az atropin célja"
+],
+[
+"Duplázd",
+"atropin 5 percenként"
+],
+[
+"Védőfelszerelés",
+"mielőtt a beteghez érsz"
+]
+],
+"ask": [
+"Váladék, sípolás, pupillák, verejtékezés, rángás",
+"Szívfrekvencia, vérnyomás, SpO2",
+"Kolinészteráz, ha elérhető, ne várj rá",
+"EKG: QT",
+"A növényvédő szer neve és az idő"
+],
+"pearl": "A saját váladékukba fulladnak: ezt kell az atropinnak kiszárítania.",
+"steps": [
+{
+"h": "Védekezz és dekontaminálj",
+"d": [],
+"n": "Kesztyű, maszk, köpeny. Vegyél le minden ruhát, mosd le szappannal és vízzel."
+},
+{
+"h": "Légút",
+"d": [
+"Rokurónium · 1,2 mg/kg iv."
+],
+"n": "Szívás, oxigén, korai intubálás. Szukcinilkolint soha."
+},
+{
+"h": "Atropin, amíg a tüdő ki nem szárad",
+"d": [
+"Atropin · 1-2 mg iv."
+],
+"n": "5 percenként duplázd: 2, 4, 8, 16 mg. Cél: tiszta tüdő, pulzus 80 felett, szisztolés 80 Hgmm felett."
+},
+{
+"h": "Tartsd fenn az atropint",
+"d": [
+"Atropininfúzió · a teljes adag 10-20%-a óránként iv."
+],
+"n": "Ha a sípolás visszatér, indítsd újra a bolusokat."
+},
+{
+"h": "Oxim és benzodiazepin",
+"d": [
+"Pralidoxim · 30 mg/kg iv., max. 2 g",
+"Diazepám · 10 mg iv."
+],
+"n": "Pralidoxim 100 ml-ben 30 perc alatt, majd 8 mg/kg/óra (max. 650 mg/óra). Alternatíva: obidoxim 250 mg iv., majd 750 mg/24 óra. Görcsrohamra vagy agitatióra diazepám."
+}
+],
+"warn": [
+"Atropin leállítása a gyors pulzus miatt",
+"A pupillák alapján dönteni",
+"Oxim előzetes atropin nélkül",
+"Megfeledkezni a 24-96 órás késői gyengeségről: nyakhajlítás"
+],
+"call": [
+"Minden tünetes eset → ITO",
+"Nyak- vagy légzőizom-gyengeség → intubálj"
+],
+"out": [
+"Tiszta tüdő, 15 percenként ellenőrizve",
+"Nyakhajlítás és vitálkapacitás",
+"Túl sok atropin: láz, delirium, nincs bélhang",
+"Megfigyelés ≥ 24 óra"
+],
+"kw": [
+"növényvédő szer",
+"rovarirtó",
+"karbamát",
+"miosis",
+"nyálfolyás",
+"bradycardia",
+"idegméreg"
+],
+"ref": "AHA toxicology focused update 2023, Eddleston Lancet 2008"
+},
+{
+"id": "135",
+"sp": "toxi",
+"t": "Szén-monoxid-mérgezés",
+"s": "Fejfájás több embernél, vagy tűz áldozata",
+"sev": "high",
+"k": [
+[
+"SpO2",
+"normális: becsap"
+],
+[
+"≥ 25%",
+"COHb: hyperbar"
+],
+[
+"60-90 perc",
+"felezési idő 100%-os oxigénen"
+]
+],
+"ask": [
+"COHb CO-oximetriával, vénás is elég",
+"EKG és troponin",
+"Laktát, vérgáz",
+"Terhességi teszt, neurológiai vizsgálat",
+"Ki volt még ott? Hol? Mennyi ideig?"
+],
+"pearl": "A pulzoximéter a CO-t oxigénnek olvassa: 100%-ot mutat annál is, aki fuldoklik.",
+"steps": [
+{
+"h": "Oxigén most",
+"d": [
+"Oxigén 100% · 15 l/perc rezervoáros maszkon"
+],
+"n": "Az eredmény előtt, amíg a COHb 5% alatti és tünetmentes, általában ≥ 6 óra."
+},
+{
+"h": "Coma vagy légúti égés",
+"d": [],
+"n": "Intubálj, FiO2 100%."
+},
+{
+"h": "Tűz comával, sokkal vagy laktát ≥ 8 mmol/l: gondolj cianidra is",
+"d": [
+"Hidroxokobalamin · 5 g iv."
+],
+"n": "200 ml fiz. sóban 15 perc alatt. 5 g ismételhető. Előbb vegyél vért: zavarja a CO-oximetriát."
+},
+{
+"h": "Mérlegelj hyperbar oxigént",
+"d": [],
+"n": "Eszméletvesztés, deficit, ischaemia, COHb ≥ 25%, vagy terhes COHb ≥ 15%-kal. Ideálisan 6 órán belül."
+},
+{
+"h": "Görcsroham",
+"d": [
+"Diazepám · 5-10 mg iv."
+],
+"n": "2-5 perc alatt."
+}
+],
+"warn": [
+"Hazaadás, mert az SpO2 99%",
+"Influenzát, migrént vagy ételmérgezést diagnosztizálni egy egész családnál",
+"Elvetni, mert órákig tartó oxigén után alacsony a COHb",
+"Hazaküldeni ugyanahhoz a forráshoz"
+],
+"call": [
+"Hyperbar kritériumok → hyperbar centrum",
+"Emelkedett troponin vagy EKG-eltérés → kardiológia"
+],
+"out": [
+"COHb 5% alatt és normális vizsgálat",
+"Többi érintett behívva",
+"Forrás elzárva a hazamenetel előtt",
+"Figyelmeztetve: memória- vagy hangulatzavar 2-40 nap múlva"
+],
+"kw": [
+"CO",
+"kályha",
+"fűtőtest",
+"füst",
+"fejfájás",
+"karboxihemoglobin"
+],
+"ref": "UHMS 2020, ACEP carbon monoxide 2017, AHA toxicology focused update 2023"
+},
+{
+"id": "136",
+"sp": "toxi",
+"t": "Kokain- és amfetamintoxicitás",
+"s": "Agitatio, tachycardia, magas vérnyomás, tág pupillák",
+"sev": "high",
+"k": [
+[
+"Benzodiazepin",
+"első vonal mindenre"
+],
+[
+"≥ 40 °C",
+"hűts most, ez öl"
+],
+[
+"QRS > 120 ms",
+"bikarbonát"
+]
+],
+"ask": [
+"Maghőmérséklet",
+"EKG és troponin: ischaemia, QRS",
+"Nátrium, CK, kálium, kreatinin, vércukor",
+"MDMA: alacsony nátrium",
+"Testben csempészett drog?"
+],
+"pearl": "A láz többet öl, mint a vérnyomás.",
+"steps": [
+{
+"h": "Nyugtasd: javul a szív, a vérnyomás és a testhőmérséklet",
+"d": [
+"Diazepám · 5-10 mg iv.",
+"Midazolám · 5 mg im."
+],
+"n": "Egyet válassz. Diazepám 2 perc alatt, 5-10 percenként, amíg megnyugszik. Im., ha nincs véna."
+},
+{
+"h": "40 °C felett",
+"d": [
+"Rokurónium · 1,2 mg/kg iv."
+],
+"n": "Jeges víz vagy nedves lepedő ventilátorral, 39 °C alá 30 perc alatt. Nem csökken: intubálj és relaxálj."
+},
+{
+"h": "Mellkasi fájdalom vagy továbbra is magas vérnyomás",
+"d": [
+"Nitroglicerin · 0,4 mg sl.",
+"Aszpirin · 300 mg po.",
+"Fentolamin · 1-2,5 mg iv."
+],
+"n": "Nitroglicerin 5 percenként, max. 3. Fentolamin 2 perc alatt, 5-10 perc múlva ismételd."
+},
+{
+"h": "Széles QRS vagy kamrai arrhythmia",
+"d": [
+"8,4%-os nátrium-bikarbonát · 1-2 mEq/kg iv.",
+"Lidokain · 1-1,5 mg/kg iv."
+],
+"n": "Bikarbonát 1-5 perc alatt. Ha nem szűnik, lidokain 2-3 perc alatt."
+},
+{
+"h": "MDMA görcsrohammal és alacsony nátriummal",
+"d": [
+"3%-os NaCl · 150 ml iv."
+],
+"n": "10-20 perc alatt."
+}
+],
+"warn": [
+"Béta-blokkoló önmagában akut kokainhatásban: vasospasmus",
+"Fizikai rögzítés szedálás nélkül",
+"Elsőként haloperidol: görcsroham és hőtermelés",
+"Szukcinilkolin magas CK vagy kálium mellett"
+],
+"call": [
+"Testhőmérséklet ≥ 40 °C, görcsroham vagy arrhythmia → ITO",
+"ST-elevatio → katéteres labor",
+"Tünetes drogcsempész (body packer) → sebészet"
+],
+"out": [
+"Testhőmérséklet 38,5 °C alatt",
+"EKG és troponin megismételve",
+"CK és kreatinin csökken",
+"Megfigyelés 6-9 óra mellkasi fájdalom után"
+],
+"kw": [
+"stimulánsok",
+"MDMA",
+"metamfetamin",
+"mellkasi fájdalom",
+"hyperthermia",
+"szimpatomimetikus"
+],
+"ref": "AHA toxicology focused update 2023, AHA cocaine chest pain 2008"
+},
+{
+"id": "137",
+"sp": "toxi",
+"t": "Metanol és etilénglikol",
+"s": "Acidosis magas anionréssel, „részeg” alkohol nélkül",
+"sev": "max",
+"k": [
+[
+"15 mg/kg",
+"fomepizol, első adag"
+],
+[
+"pH ≤ 7,15",
+"dialízis"
+],
+[
+"Homályos látás",
+"metanol"
+]
+],
+"ask": [
+"Vérgáz, laktát, nátrium, karbamid, vércukor, klorid",
+"Mért ozmolalitás: rés 10 felett",
+"Metanol-, etilénglikol-, etanolszint: ne várj rá",
+"Kalcium és kreatinin (etilénglikol)",
+"Szemfenék és látás"
+],
+"pearl": "Korán: ozmoláris rés, nincs acidosis. Később: fordítva.",
+"steps": [
+{
+"h": "Blokkold az anyagcserét, egyet válassz",
+"d": [
+"Fomepizol · 15 mg/kg iv.",
+"10%-os v/v etanol · 8 ml/kg iv."
+],
+"n": "Fomepizol 100 ml-ben 30 perc alatt, majd 10 mg/kg 12 óránként (4 adag), utána 15 mg/kg 12 óránként. Etanol: 30-60 perc alatt, majd 1-2 ml/kg/óra, vérszint 100-150 mg/dl."
+},
+{
+"h": "pH 7,30 alatt",
+"d": [
+"8,4%-os nátrium-bikarbonát · 1-2 mEq/kg iv."
+],
+"n": "5-10 perc alatt, ismételd 7,35 feletti pH-ig."
+},
+{
+"h": "Metanol: kofaktor",
+"d": [
+"Folinsav · 50 mg iv. 6 óránként"
+],
+"n": "100 ml-ben 30 perc alatt. Vagy folsav, azonos adag."
+},
+{
+"h": "Etilénglikol: kofaktorok",
+"d": [
+"Tiamin · 100 mg iv. naponta",
+"Piridoxin · 50 mg iv. 6 óránként"
+],
+"n": "Tiamin 30 perc alatt. Kalcium csak tünetek esetén: kicsapódik."
+},
+{
+"h": "Dialízis",
+"d": [],
+"n": "Közben: fomepizol 4 óránként, vagy etanol 2-3,5 ml/kg/óra."
+}
+],
+"warn": [
+"Szintre vagy tünetekre várni: a vakság végleges",
+"Megnyugodni a normális ozmoláris réstől",
+"Etanol és fomepizol együtt",
+"Etanol 1-2 óránkénti vércukormérés nélkül"
+],
+"call": [
+"pH ≤ 7,15, látásvesztés, coma, görcsroham, veseelégtelenség, anionrés 24 (metanol) vagy 27 (etilénglikol) felett → azonnal dialízis"
+],
+"out": [
+"Vérgáz 2 óránként",
+"Látás dokumentálva",
+"Hívd be a többieket, akik ittak belőle"
+],
+"kw": [
+"fagyálló",
+"házi pálinka",
+"vakság",
+"anionrés",
+"ozmoláris rés",
+"toxikus alkoholok"
+],
+"ref": "EXTRIP 2015 (methanol) and 2023 (ethylene glycol)"
+},
+{
+"id": "138",
+"sp": "toxi",
+"t": "Akut alkoholmérgezés",
+"s": "Ittas: biztonságosan kialudhatja?",
+"sev": "mod",
+"k": [
+[
+"Vércukor",
+"mindig, az első percben"
+],
+[
+"Óráról órára jobb",
+"vagy más a baj"
+],
+[
+"Tiamin",
+"távozás előtt"
+]
+],
+"ask": [
+"Vércukor, testhőmérséklet, SpO2",
+"Glasgow, pupillák, koponyasérülés",
+"CT trauma, antikoaguláns, deficit vagy elmaradó javulás esetén",
+"Egyéb szerek. Önártalomnál paracetamolszint",
+"Vérgáz szapora légzésnél vagy súlyos állapotban"
+],
+"pearl": "Az alkohol csak akkor magyarázat, ha óráról órára javul.",
+"steps": [
+{
+"h": "Légút",
+"d": [],
+"n": "Oldalfekvés, monitor, emelt fejvég. Intubálj, ha nincs garatreflex és hány."
+},
+{
+"h": "Vércukor 60 mg/dl (3,3 mmol/l) alatt",
+"d": [
+"Glükóz · 25 g iv."
+],
+"n": "50 ml 50%-os. Ne késleltesd a tiamin miatt."
+},
+{
+"h": "Idült alkoholista vagy alultáplált: tiamin",
+"d": [
+"Tiamin · 100-200 mg iv."
+],
+"n": "100 ml-ben 30 perc alatt. Zavartság, szemtünet vagy bizonytalan járás: 500 mg 8 óránként, kezeld Wernickeként."
+},
+{
+"h": "Hányás",
+"d": [
+"Ondanszetron · 4 mg iv."
+],
+"n": "2-5 perc alatt. 500-1000 ml fiz. só csak exsiccosisban: nem józanít ki."
+},
+{
+"h": "Veszélyes agitatio",
+"d": [
+"Haloperidol · 5 mg im."
+],
+"n": "Vagy droperidol 5 mg im. Benzodiazepin csak megvonásban: légzésdepresszió."
+}
+],
+"warn": [
+"Benzodiazepin, mert alkoholszagú",
+"Nem nézni a takaró alá: hypothermia, sérülések",
+"Koponyasérülést az italra fogni",
+"Hazaadás egyedül vagy járásképtelenül"
+],
+"call": [
+"Glasgow ≤ 8 vagy 3-4 óra alatt nem javul → CT és ITO",
+"Acidosis → toxikus alkohol vagy ketoacidosis"
+],
+"out": [
+"Jár, beszél és eszik",
+"Neurológiai vizsgálat megismételve",
+"Megvonási kockázat kikérdezve: utolsó ital, korábbi görcsrohamok",
+"Valakivel megy haza"
+],
+"kw": [
+"részeg",
+"etanol",
+"ittas",
+"hypoglykaemia",
+"lerészegedés"
+],
+"ref": "Standard ED practice; EFNS Wernicke 2010"
+},
+{
+"id": "139",
+"sp": "toxi",
+"t": "Alkoholmegvonás és delirium tremens",
+"s": "Tremor, verejtékezés, szorongás 6-72 órával az utolsó ital után",
+"sev": "high",
+"k": [
+[
+"CIWA-Ar ≥ 10",
+"kezdj benzodiazepint"
+],
+[
+"6-48 óra",
+"görcsrohamok"
+],
+[
+"48-96 óra",
+"delirium tremens"
+]
+],
+"ask": [
+"Utolsó ital, korábbi delirium vagy görcsroham",
+"CIWA-Ar 1-2 óránként",
+"Vércukor, kálium, magnézium, foszfát",
+"Infekció, koponyasérülés, pancreatitis, vérzés"
+],
+"pearl": "Benzodiazepin a tremorra, tiamin az agynak: mindkettő az első órában.",
+"steps": [
+{
+"h": "Tiamin mindenkinek, glükóz előtt vagy azzal együtt",
+"d": [
+"Megelőzés: tiamin · 100-200 mg iv. naponta",
+"Wernicke gyanúja: tiamin · 500 mg iv. 8 óránként"
+],
+"n": "100 ml-ben 30 perc alatt. Wernicke: 3-5 nap. Hypoglykaemiában soha ne késleltesd a glükózt."
+},
+{
+"h": "CIWA-Ar 10-18",
+"d": [
+"Diazepám · 10-20 mg po.",
+"Lorazepám · 2-4 mg po."
+],
+"n": "Egyet válassz, 1-2 óránként 10 alá. Májbetegnél vagy idősnél lorazepám."
+},
+{
+"h": "CIWA-Ar ≥ 19, görcsroham vagy delirium",
+"d": [
+"Diazepám · 10 mg iv.",
+"Lorazepám · 2-4 mg iv."
+],
+"n": "Egyet válassz. Diazepám 2 perc alatt, 5-10 percenként. Lorazepám 2 perc alatt, 15-20 percenként. Cél: nyugodt, de ébreszthető."
+},
+{
+"h": "Rezisztens, monitorozva",
+"d": [
+"Fenobarbitál · 10 mg/kg iv."
+],
+"n": "Ideális testsúlyra, 100 ml-ben 30 perc alatt. ITO, légút előkészítve."
+},
+{
+"h": "Elektrolitok",
+"d": [
+"Magnézium-szulfát · 2 g iv."
+],
+"n": "Ha alacsony, 1 óra alatt. Kálium és foszfát szükség szerint."
+}
+],
+"warn": [
+"Haloperidol önmagában: görcsroham és hosszú QT",
+"Fenitoin: nincs haszna",
+"Kis fix adagok romló állapotban",
+"Benzodiazepin ittasan, megvonás nélkül"
+],
+"call": [
+"Delirium, ismétlődő görcsroham vagy 1 óra alatt 50 mg feletti diazepám → ITO",
+"Első görcsroham vagy gócjel → CT"
+],
+"out": [
+"CIWA-Ar két alkalommal 10 alatt",
+"Tiamin po. folytatva",
+"Vércukor és magnézium rendezve",
+"Más ok kizárva"
+],
+"kw": [
+"DT",
+"tremor",
+"hallucinációk",
+"alkoholos görcsroham",
+"Wernicke",
+"delirium"
+],
+"ref": "ASAM 2020, EFNS Wernicke 2010, RCP 2002"
+},
+{
+"id": "140",
+"sp": "toxi",
+"t": "Helyi érzéstelenítők szisztémás toxicitása",
+"s": "Fémes íz, görcsroham vagy arrhythmia helyi érzéstelenítő után",
+"sev": "max",
+"k": [
+[
+"100 ml",
+"20%-os lipid bolus, ha > 70 kg"
+],
+[
+"≤ 1 mcg/kg",
+"adrenalin, kis adagok"
+],
+[
+"12 ml/kg",
+"lipid maximum"
+]
+],
+"ask": [
+"Hagyd abba az injekciót",
+"EKG: QRS, bradycardia, asystolia",
+"Idő, szer és beadott összadag",
+"Vérgáz: az acidosis rontja"
+],
+"pearl": "A lipidet az első jelnél kérd, ne a keringésmegállás után.",
+"steps": [
+{
+"h": "Segítség, oxigén, légút",
+"d": [],
+"n": "100% oxigén, kerüld a magas CO2-t és az acidosist."
+},
+{
+"h": "20%-os lipidemulzió: bolus",
+"d": [
+"70 kg felett: lipid · 100 ml iv.",
+"70 kg alatt: lipid · 1,5 ml/kg iv."
+],
+"n": "2-3 perc alatt. Ha instabil, 1-2-szer ismételd."
+},
+{
+"h": "20%-os lipidemulzió: infúzió",
+"d": [
+"70 kg felett: lipid · 200-250 ml iv.",
+"70 kg alatt: lipid · 0,25 ml/kg/perc iv."
+],
+"n": "200-250 ml 15-20 perc alatt. Stabilizálódás után még ≥ 15 percig. Összesen max. 12 ml/kg."
+},
+{
+"h": "Görcsroham",
+"d": [
+"Midazolám · 2-5 mg iv."
+],
+"n": "1-2 perc alatt. Instabil betegnél kerüld a propofolt."
+},
+{
+"h": "Keringésmegállás",
+"d": [
+"Adrenalin · ≤ 1 mcg/kg iv.",
+"Amiodaron · 300 mg iv."
+],
+"n": "CPR, ameddig kell: 1 óránál tovább is tarthat."
+}
+],
+"warn": [
+"Adrenalin 1 mg: rontja az arrhythmiát és a lipid hatását",
+"Lidokain vagy prokainamid antiarrhythmiás szerként",
+"Propofol lipid helyett",
+"Vazopresszin, béta-blokkoló vagy kalciumcsatorna-blokkoló"
+],
+"call": [
+"Keringésmegállás vagy refrakter arrhythmia → azonnal ECMO- vagy bypass-csapat",
+"Bármely cardiovascularis jel → ITO"
+],
+"out": [
+"Megfigyelés 2 óra görcsroham után, 4-6 óra szívtünet után",
+"Lipáz és triglicerid",
+"Összadag dokumentálva",
+"Lipidkészlet feltöltve"
+],
+"kw": [
+"LAST",
+"bupivakain",
+"lidokain",
+"idegblokád",
+"fülzúgás",
+"fémes íz"
+],
+"ref": "ASRA checklist 2020, AHA toxicology focused update 2023"
+}
+]

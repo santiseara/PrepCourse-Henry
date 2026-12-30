@@ -1,0 +1,1520 @@
+[
+{
+"id": "141",
+"sp": "trauma",
+"t": "Trauma maggiore: ABCDE",
+"s": "Dinamica ad alta energia, shock, o due o più distretti lesi",
+"sev": "max",
+"k": [
+[
+"x-A-B-C-D-E",
+"trattare prima di andare avanti"
+],
+[
+"< 3 h",
+"finestra per l'acido tranexamico"
+],
+[
+"1:1:1",
+"plasma, piastrine, emazie"
+]
+],
+"ask": [
+"eFAST, RX torace e bacino in sala rossa",
+"Prove crociate, emocromo, INR, fibrinogeno",
+"EGA: lattati, deficit di basi, calcio ionizzato",
+"hCG se in età fertile"
+],
+"pearl": "Lo shock nel trauma è emorragia fino a prova contraria: torace, addome, bacino, ossa lunghe, pavimento.",
+"steps": [
+{
+"h": "x · Emorragia esterna",
+"d": [],
+"n": "Compressione diretta, zaffamento, tourniquet con ora scritta."
+},
+{
+"h": "A · Vie aeree con controllo cervicale",
+"d": [
+"Ketamina · 1 mg/kg EV (0,5 mg/kg nello shock)",
+"Rocuronio · 1,2 mg/kg EV"
+],
+"n": "Intubare se GCS ≤ 8 o vie aeree a rischio. Se in shock, prima rianimazione volemica."
+},
+{
+"h": "B · Respiro",
+"d": [],
+"n": "SpO₂ ≥ 94%. Pneumotorace iperteso: decomprimere subito, 4º-5º spazio intercostale davanti alla linea ascellare media, poi drenaggio toracico."
+},
+{
+"h": "C · Circolo",
+"d": [
+"Acido tranexamico · 1 g EV in 100 ml di fisiologica in 10 min",
+"Poi acido tranexamico · 1 g EV in 500 ml di fisiologica in 8 h",
+"Calcio gluconato 10% · 30 ml EV in 10 min"
+],
+"n": "Due vie di grosso calibro, sangue precoce, cristalloidi ≤ 1 L. PAS 80-90 mmHg finché l'emorragia non è controllata."
+},
+{
+"h": "D · Disabilità neurologica",
+"d": [],
+"n": "GCS, pupille, glicemia. Se trauma cranico: PAS ≥ 110 mmHg."
+},
+{
+"h": "E · Esposizione",
+"d": [],
+"n": "Spogliare, log roll, riscaldare a ≥ 36 °C."
+}
+],
+"warn": [
+"TC nel paziente instabile",
+"Ipotensione permissiva con trauma cranico o midollare",
+"Litri di fisiologica: diluizione, ipotermia",
+"Acido tranexamico dopo 3 h: può aumentare le morti per emorragia"
+],
+"call": [
+"Shock con FAST positiva → sala operatoria subito",
+"Senza chirurgo, neurochirurgo o sangue → trasferire presto, senza completare la TC"
+],
+"out": [
+"Rivalutato da x a E",
+"Stato antitetanico verificato",
+"Lattati e calcio ionizzato ripetuti"
+],
+"kw": [
+"politrauma",
+"incidente stradale",
+"caduta dall'alto",
+"shock emorragico",
+"trasfusione massiva"
+],
+"ref": "ATLS 11th ed. 2025, European major bleeding guideline 2023, CRASH-2"
+},
+{
+"id": "142",
+"sp": "trauma",
+"t": "Trauma cranico grave",
+"s": "Trauma cranico con GCS ≤ 8 dopo la rianimazione",
+"sev": "max",
+"k": [
+[
+"GCS ≤ 8",
+"intubare"
+],
+[
+"PAS ≥ 110",
+"un solo valore basso peggiora l'esito"
+],
+[
+"PaCO₂ 35-40",
+"mmHg, obiettivo di routine"
+]
+],
+"ask": [
+"TC cranio e rachide cervicale subito",
+"Glicemia, sodio, EGA",
+"INR, piastrine, fibrinogeno, prove crociate",
+"GCS e pupille prima della sedazione"
+],
+"pearl": "Ipossia e ipotensione uccidono più cervello del primo impatto. Correggerle entrambe prima della TC.",
+"steps": [
+{
+"h": "Vie aeree e ossigeno",
+"d": [
+"Ketamina · 1-2 mg/kg EV",
+"Rocuronio · 1,2 mg/kg EV"
+],
+"n": "SpO₂ ≥ 94%. Controllo cervicale. Dimezzare la ketamina se in shock."
+},
+{
+"h": "Proteggere la perfusione",
+"d": [
+"Noradrenalina · 0,05-0,5 mcg/kg/min EV"
+],
+"n": "Prima fisiologica isotonica. Noradrenalina: 8 mg in 250 ml di glucosata 5% (32 mcg/ml)."
+},
+{
+"h": "Entro 2-3 h dal trauma",
+"d": [
+"Acido tranexamico · 1 g EV in 100 ml di fisiologica in 10 min",
+"Poi acido tranexamico · 1 g EV in 500 ml di fisiologica in 8 h"
+],
+"n": "Massimo beneficio se GCS 9-12 o pupille reagenti. Opzione NICE: dose unica di 2 g entro 2 h."
+},
+{
+"h": "Midriasi monolaterale o Cushing: erniazione",
+"d": [
+"Salina 3% · 250 ml EV in 15-20 min",
+"o Mannitolo 20% · 0,5-1 g/kg EV in 15-20 min"
+],
+"n": "Testa a 30°, collare allentato. PaCO₂ 30-35 mmHg per breve tempo, solo come ponte."
+},
+{
+"h": "Prevenire le crisi precoci",
+"d": [
+"Levetiracetam · 1 g EV in 100 ml di fisiologica in 15 min",
+"Poi levetiracetam · 500-1000 mg ogni 12 h"
+],
+"n": "Massimo 7 giorni se nessuna crisi."
+}
+],
+"warn": [
+"Corticosteroidi: aumentano la mortalità",
+"Mannitolo nel paziente ipoteso: usare salina ipertonica",
+"Iperventilazione prolungata: ischemia cerebrale",
+"Glucosata 5% o fluidi ipotonici: più edema"
+],
+"call": [
+"Ogni GCS ≤ 8, lesione alla TC o anisocoria → neurochirurgo subito",
+"Senza neurochirurgia in sede → trasferire intubato"
+],
+"out": [
+"GCS e pupille ogni 15 min",
+"Temperatura < 38 °C",
+"Glicemia 100-180 mg/dL (5,6-10 mmol/L)"
+],
+"kw": [
+"TCE",
+"coma",
+"anisocoria",
+"erniazione cerebrale",
+"ipertensione endocranica"
+],
+"ref": "Brain Trauma Foundation 4th ed. 2016, NICE NG232 2023, CRASH-3"
+},
+{
+"id": "143",
+"sp": "trauma",
+"t": "Trauma cranico minore: chi deve fare la TC",
+"s": "GCS 13-15 dopo un colpo alla testa",
+"sev": "mod",
+"k": [
+[
+"≥ 65 anni",
+"TC se perdita di coscienza o amnesia"
+],
+[
+"≥ 2 episodi di vomito",
+"criterio di alto rischio"
+],
+[
+"GCS < 15",
+"a 2 h: TC"
+]
+],
+"ask": [
+"Ora esatta, dinamica, perdita di coscienza, amnesia",
+"Anticoagulante, antiaggregante, coagulopatia, alcol",
+"GCS ora e a 2 h, esame neurologico",
+"Collo: serve la TC anche lì?"
+],
+"pearl": "La regola canadese vale solo per GCS 13-15 con perdita di coscienza, amnesia o disorientamento, età ≥ 16, senza anticoagulante e senza convulsioni.",
+"steps": [
+{
+"h": "TC entro 1 h",
+"d": [],
+"n": "GCS < 15 a 2 h, sospetta frattura esposta, infossata o della base cranica, ≥ 2 episodi di vomito, convulsioni o deficit focale."
+},
+{
+"h": "TC entro 8 h",
+"d": [],
+"n": "Perdita di coscienza o amnesia più: età ≥ 65, amnesia ≥ 30 min prima dell'impatto, o dinamica pericolosa (pedone investito, sbalzato dal veicolo, caduta > 1 m o 5 gradini)."
+},
+{
+"h": "Nessun criterio",
+"d": [],
+"n": "Niente TC. GCS 15, esame normale e un adulto responsabile a casa → dimissione."
+},
+{
+"h": "Sintomi",
+"d": [
+"Paracetamolo · 1 g per os ogni 6-8 h, max 4 g/die",
+"Ondansetron · 4 mg per os o EV in 2-5 min"
+],
+"n": "Il vomito resta un criterio per la TC anche dopo ondansetron."
+}
+],
+"warn": [
+"Attribuire all'alcol un GCS basso: TC se non migliora",
+"Applicare la regola al paziente anticoagulato",
+"Radiografia del cranio per escludere l'emorragia",
+"Dimettere chi è solo a casa"
+],
+"call": [
+"Qualsiasi emorragia o frattura alla TC → neurochirurgo",
+"Calo del GCS, nuovo vomito o convulsioni → ripetere la TC subito"
+],
+"out": [
+"GCS 15 documentato",
+"Segnali d'allarme scritti consegnati a un accompagnatore",
+"Riposo relativo 24-48 h, niente sport di contatto fino al via libera",
+"Rachide cervicale escluso"
+],
+"kw": [
+"commozione cerebrale",
+"TCE lieve",
+"botta in testa",
+"perdita di coscienza",
+"Canadian CT Head Rule"
+],
+"ref": "Canadian CT Head Rule 2001, NICE NG232 2023, ACEP 2023"
+},
+{
+"id": "144",
+"sp": "trauma",
+"t": "Trauma cranico in anticoagulante",
+"s": "Qualsiasi colpo alla testa in warfarin, DOAC, eparina o doppia antiaggregazione",
+"sev": "high",
+"k": [
+[
+"TC a tutti",
+"anche con GCS 15"
+],
+[
+"< 1 h",
+"TC se qualsiasi sintomo o segno"
+],
+[
+"Circa 1%",
+"emorragia tardiva dopo TC normale"
+]
+],
+"ask": [
+"Farmaco, dose e ora dell'ultima assunzione",
+"TC cranio; aggiungere TC cervicale se età ≥ 65",
+"INR, piastrine, creatinina",
+"Anti-Xa o tempo di trombina se disponibili"
+],
+"pearl": "Basta una caduta da in piedi. Un esame normale non esclude l'emorragia.",
+"steps": [
+{
+"h": "TC cranio",
+"d": [],
+"n": "Entro 1 h se qualsiasi segno di rischio. Altrimenti entro 8 h dal trauma."
+},
+{
+"h": "Deficit focale o GCS basso in warfarin",
+"d": [],
+"n": "Antagonizzare senza aspettare TC o INR."
+},
+{
+"h": "Emorragia in warfarin",
+"d": [
+"CCP 4F · 25-50 UI/kg EV in base all'INR",
+"Vitamina K · 10 mg EV in 100 ml di fisiologica in 30 min"
+],
+"n": "INR 2-3,9: 25; 4-6: 35; > 6: 50 UI/kg; max 2500 / 3500 / 5000 UI. Velocità da scheda tecnica, mai > 8 ml/min. Ripetere INR dopo 15-30 min."
+},
+{
+"h": "Emorragia in DOAC",
+"d": [
+"Dabigatran: idarucizumab · 5 g EV",
+"Apixaban, rivaroxaban, edoxaban: CCP 4F · 2000 UI EV"
+],
+"n": "Idarucizumab: due flaconcini da 2,5 g, ciascuno in 5-10 min."
+},
+{
+"h": "TC normale e GCS 15",
+"d": [],
+"n": "Dimettere con accompagnatore se l'INR non è sovraterapeutico. Osservare fino a 24 h se INR > 3, fragile o solo."
+}
+],
+"warn": [
+"Aspettare l'INR con un'emorragia visibile",
+"Fidarsi di un INR normale nel paziente in DOAC",
+"Sola vitamina K: impiega 6-12 h",
+"Trasfusione di piastrine per l'aspirina senza chirurgia: può nuocere"
+],
+"call": [
+"Qualsiasi emorragia intracranica → neurochirurgo e rianimazione",
+"Variazione neurologica dopo TC normale → ripetere subito la TC"
+],
+"out": [
+"PAS < 160 mmHg se c'è emorragia, ≥ 110 sempre",
+"Piano scritto: continuare o sospendere l'anticoagulante",
+"Segnali per tornare spiegati"
+],
+"kw": [
+"fluidificante del sangue",
+"warfarin",
+"DOAC",
+"caduta nell'anziano",
+"ematoma subdurale"
+],
+"ref": "NICE NG232 2023, ACEP 2023, ACC 2020"
+},
+{
+"id": "145",
+"sp": "trauma",
+"t": "Antagonizzazione degli anticoagulanti nell'emorragia",
+"s": "Emorragia a rischio di vita o in sede critica in anticoagulante",
+"sev": "max",
+"k": [
+[
+"10 mg EV",
+"vitamina K, sempre con CCP"
+],
+[
+"5 g EV",
+"idarucizumab per dabigatran"
+],
+[
+"50 mg",
+"protamina, dose singola max"
+]
+],
+"ask": [
+"Quale farmaco, dose, ultima assunzione",
+"INR, aPTT, piastrine, fibrinogeno",
+"Creatinina: accumulo dei DOAC",
+"Prove crociate, calcio ionizzato"
+],
+"pearl": "L'emorragia minore si comprime, non si antagonizza. Antagonizzare se intracranica, instabile o incontrollabile.",
+"steps": [
+{
+"h": "Warfarin",
+"d": [
+"CCP 4F · 25 / 35 / 50 UI/kg EV",
+"Vitamina K · 10 mg EV in 100 ml di fisiologica in 30 min"
+],
+"n": "INR 2-3,9 / 4-6 / > 6. Max 2500 / 3500 / 5000 UI. Velocità da scheda tecnica, mai > 8 ml/min. Intracranica con INR 1,3-1,9: valutare 10-20 UI/kg. Senza CCP: plasma 10-15 ml/kg."
+},
+{
+"h": "Dabigatran",
+"d": [
+"Idarucizumab · 5 g EV (2 × 2,5 g, ciascuno in 5-10 min)"
+],
+"n": "Non disponibile: CCP 4F 50 UI/kg o emodialisi."
+},
+{
+"h": "Apixaban, rivaroxaban, edoxaban",
+"d": [
+"CCP 4F · 2000 UI EV o 25-50 UI/kg"
+],
+"n": "Andexanet: solo dove ancora in commercio, da scheda tecnica."
+},
+{
+"h": "Eparina non frazionata",
+"d": [
+"Protamina · 1 mg ogni 100 UI date nelle ultime 2-3 h, EV in 10 min"
+],
+"n": "Max 50 mg, mai oltre 5 mg/min."
+},
+{
+"h": "Enoxaparina",
+"d": [
+"Protamina · 1 mg per mg se < 8 h; 0,5 mg per mg se 8-12 h, EV in 10 min"
+],
+"n": "Max 50 mg. Antagonizza solo circa 60%."
+},
+{
+"h": "DOAC assunto < 2-4 h fa",
+"d": [
+"Carbone attivo · 50 g per os"
+],
+"n": "Solo se sveglio con vie aeree protette."
+}
+],
+"warn": [
+"CCP senza vitamina K: l'INR risale in 12-24 h",
+"Vitamina K intramuscolare: ematoma",
+"Protamina rapida: ipotensione, anafilassi",
+"CCP con pregressa trombocitopenia da eparina, se contiene eparina"
+],
+"call": [
+"Emorragia intracranica, retroperitoneale o delle vie aeree → rianimazione e chirurgo",
+"Senza CCP o antidoto in sede → trasferire presto"
+],
+"out": [
+"INR a 15-30 min e 6 h",
+"Fonte controllata",
+"Sorveglianza della trombosi dopo CCP"
+],
+"kw": [
+"warfarin",
+"DOAC",
+"CCP",
+"antidoto",
+"INR alto",
+"protamina"
+],
+"ref": "ACC Expert Consensus 2020, AHA/ASA ICH 2022"
+},
+{
+"id": "146",
+"sp": "trauma",
+"t": "Trauma toracico: emotorace e lembo costale",
+"s": "Trauma toracico chiuso o penetrante con ipossia, dolore o shock",
+"sev": "max",
+"k": [
+[
+"≥ 1500 ml",
+"drenaggio iniziale: toracotomia"
+],
+[
+"≥ 200 ml/h",
+"per 2-4 h: chirurgia"
+],
+[
+"≥ 3 coste",
+"in ≥ 2 punti: lembo mobile"
+]
+],
+"ask": [
+"eFAST prima della radiografia",
+"RX torace, poi TC con mdc se stabile",
+"ECG e troponina: contusione cardiaca",
+"EGA, prove crociate, INR"
+],
+"pearl": "Nel lembo costale l'ipossia la causa la contusione, non il movimento. Picco a 24-48 h.",
+"steps": [
+{
+"h": "Iperteso: ipotensione, murmure assente",
+"d": [],
+"n": "Decompressione digitale o con ago (14G, 8 cm) al 4º-5º spazio, appena davanti alla linea ascellare media. Senza radiografia prima."
+},
+{
+"h": "Emotorace: drenaggio",
+"d": [
+"Lidocaina 1% · fino a 20 ml in locale, max 4,5 mg/kg",
+"Cefazolina · 2 g EV in 3-5 min, dose singola"
+],
+"n": "Drenaggio 28-32 Fr, 4º-5º spazio. Sangue pronto prima di aprire."
+},
+{
+"h": "Shock emorragico < 3 h",
+"d": [
+"Acido tranexamico · 1 g EV in 100 ml di fisiologica in 10 min",
+"Poi acido tranexamico · 1 g EV in 500 ml di fisiologica in 8 h"
+],
+"n": "Emocomponenti, non litri di cristalloidi."
+},
+{
+"h": "Controllo del dolore, lembo o fratture costali",
+"d": [
+"Paracetamolo · 1 g EV in 15 min ogni 6 h",
+"Morfina · 0,05-0,1 mg/kg EV lento",
+"Ketamina · 0,1-0,3 mg/kg EV in 15 min"
+],
+"n": "Chiedere presto epidurale, blocco paravertebrale o del serrato."
+},
+{
+"h": "Ipossia nonostante l'analgesia",
+"d": [],
+"n": "Alti flussi o CPAP con pneumotorace drenato. Intubare se esausto o PaO₂ < 60 mmHg."
+}
+],
+"warn": [
+"Pressione positiva con pneumotorace non drenato: diventa iperteso",
+"Clampare il drenaggio nell'emotorace massivo",
+"Sovraccarico di fluidi sul polmone contuso",
+"Dimettere età ≥ 65 con ≥ 3 fratture costali"
+],
+"call": [
+"Emotorace massivo, tamponamento o mediastino allargato → chirurgo toracico subito",
+"Lembo costale o ≥ 3 coste con età ≥ 65 → rianimazione"
+],
+"out": [
+"Radiografia dopo il drenaggio",
+"Output del drenaggio ogni ora",
+"Tosse e spirometria incentivante"
+],
+"kw": [
+"fratture costali",
+"drenaggio toracico",
+"pneumotorace iperteso",
+"contusione polmonare",
+"toracotomia"
+],
+"ref": "ATLS 11th ed. 2025, EAST, WTA"
+},
+{
+"id": "147",
+"sp": "trauma",
+"t": "Trauma addominale",
+"s": "Trauma addominale chiuso o penetrante",
+"sev": "max",
+"k": [
+[
+"FAST +",
+"più shock: laparotomia"
+],
+[
+"TC",
+"solo se emodinamicamente stabile"
+],
+[
+"Segno della cintura",
+"sospettare lesione intestinale"
+]
+],
+"ask": [
+"FAST, ripetere se il paziente cambia",
+"TC con mdc EV se stabile",
+"Emocromo, lattati, lipasi, funzione epatica, prove crociate",
+"Esame urine e hCG"
+],
+"pearl": "Una FAST negativa non esclude lesioni intestinali, retroperitoneali o lesioni precoci di organi parenchimatosi.",
+"steps": [
+{
+"h": "Instabile: shock",
+"d": [
+"Acido tranexamico · 1 g EV in 100 ml di fisiologica in 10 min",
+"Poi acido tranexamico · 1 g EV in 500 ml di fisiologica in 8 h"
+],
+"n": "Trasfusione massiva 1:1:1. PAS 80-90 mmHg se nessun trauma cranico."
+},
+{
+"h": "Instabile e FAST positiva",
+"d": [],
+"n": "Sala operatoria. Niente TC, niente altri esami."
+},
+{
+"h": "Instabile e FAST negativa",
+"d": [],
+"n": "Cercare in torace, bacino, ossa lunghe. Ripetere la FAST dopo pochi minuti."
+},
+{
+"h": "Penetrante o sospetta perforazione",
+"d": [
+"Ceftriaxone · 2 g EV in 30 min",
+"Metronidazolo · 500 mg EV in 30 min"
+],
+"n": "Prima dell'incisione. Sospendere a 24 h dall'intervento."
+},
+{
+"h": "Lesione stabile di organo parenchimatoso",
+"d": [
+"Morfina · 0,05-0,1 mg/kg EV lento"
+],
+"n": "Ricovero, esami obiettivi seriati, emoglobina ogni 6 h. Blush di mdc: angioembolizzazione."
+}
+],
+"warn": [
+"Rimuovere un oggetto conficcato fuori dalla sala operatoria",
+"Leggere una prima emoglobina normale come assenza di emorragia",
+"Negare l'analgesia per non mascherare l'esame obiettivo",
+"Dimettere un segno della cintura dopo una TC normale senza osservazione"
+],
+"call": [
+"Peritonite, eviscerazione o arma da fuoco transperitoneale → laparotomia",
+"Shock senza chirurgo → trasferire subito con sangue in infusione"
+],
+"out": [
+"Esame addominale seriato",
+"Emoglobina e lattati ripetuti",
+"Antitetanica in regola",
+"Colore delle urine controllato"
+],
+"kw": [
+"rottura di milza",
+"lacerazione epatica",
+"ferita da arma bianca",
+"arma da fuoco",
+"emoperitoneo"
+],
+"ref": "ATLS 11th ed. 2025, WSES, EAST"
+},
+{
+"id": "148",
+"sp": "trauma",
+"t": "Frattura instabile di bacino",
+"s": "Trauma ad alta energia, dolore pelvico e shock",
+"sev": "max",
+"k": [
+[
+"Trocanteri",
+"livello della cintura pelvica, non le creste iliache"
+],
+[
+"Diversi litri",
+"possono nascondersi nel retroperitoneo"
+],
+[
+"1 solo esame",
+"mai compressioni ripetute del bacino"
+]
+],
+"ask": [
+"RX bacino in sala rossa",
+"FAST: sanguina anche l'addome?",
+"EGA, INR, fibrinogeno, prove crociate",
+"Perineo, retto, vagina, meato: sangue?"
+],
+"pearl": "Chiudere il bacino al sospetto, prima della radiografia. La cintura pelvica è il primo emostatico.",
+"steps": [
+{
+"h": "Chiuderlo",
+"d": [],
+"n": "Cintura pelvica o lenzuolo sui grandi trocanteri, ginocchia unite, piedi intraruotati."
+},
+{
+"h": "Emorragia < 3 h",
+"d": [
+"Acido tranexamico · 1 g EV in 100 ml di fisiologica in 10 min",
+"Poi acido tranexamico · 1 g EV in 500 ml di fisiologica in 8 h",
+"Calcio gluconato 10% · 30 ml EV in 10 min"
+],
+"n": "Trasfusione massiva 1:1:1. PAS 80-90 mmHg se nessun trauma cranico."
+},
+{
+"h": "FAST positiva e instabile",
+"d": [],
+"n": "Laparotomia con packing preperitoneale e fissazione esterna."
+},
+{
+"h": "FAST negativa e instabile",
+"d": [],
+"n": "Packing preperitoneale o angioembolizzazione, ciò che è più rapido."
+},
+{
+"h": "Frattura esposta: ferita perineale, rettale o vaginale",
+"d": [
+"Ceftriaxone · 2 g EV in 30 min",
+"Metronidazolo · 500 mg EV in 30 min"
+],
+"n": "Antitetanica. Valutazione chirurgica precoce."
+},
+{
+"h": "Dolore",
+"d": [
+"Ketamina · 0,1-0,3 mg/kg EV in 15 min",
+"Fentanil · 0,5-1 mcg/kg EV lento"
+]
+}
+],
+"warn": [
+"Cintura sulle creste iliache: non chiude",
+"Compressioni ripetute del bacino: staccano il coagulo",
+"Catetere uretrale con sangue al meato: prima l'uretrografia",
+"Log roll prima di applicare la cintura"
+],
+"call": [
+"Qualsiasi bacino instabile → ortopedico, chirurgo e radiologo interventista insieme",
+"Senza angiografia né packing → trasferire con la cintura applicata"
+],
+"out": [
+"Polsi distali e sensibilità",
+"Cute sotto la cintura; rimuoverla entro 24 h",
+"Lattati ed emoglobina ripetuti",
+"Esplorazione vaginale e rettale registrata"
+],
+"kw": [
+"anello pelvico",
+"bacino a libro aperto",
+"cintura pelvica",
+"ematoma retroperitoneale"
+],
+"ref": "ATLS 11th ed. 2025, WSES 2017"
+},
+{
+"id": "149",
+"sp": "trauma",
+"t": "Trauma del rachide cervicale",
+"s": "Trauma del collo con dolore, deficit o coscienza alterata",
+"sev": "high",
+"k": [
+[
+"NEXUS 0/5",
+"niente imaging se < 65 anni"
+],
+[
+"TC",
+"primo esame, non la radiografia"
+],
+[
+"C3-C5",
+"diaframma a rischio"
+]
+],
+"ask": [
+"TC cervicale se qualsiasi criterio NEXUS o età ≥ 65",
+"Livello motorio, livello sensitivo, sensibilità perianale",
+"Capacità vitale e CO₂ se deficit",
+"RM se deficit o se la TC non lo spiega"
+],
+"pearl": "Ipotensione con bradicardia e cute calda fa pensare a shock neurogeno, ma escludere prima l'emorragia.",
+"steps": [
+{
+"h": "NEXUS, tutti e cinque assenti",
+"d": [],
+"n": "Dolorabilità mediana, deficit focale, vigilanza alterata, intossicazione, lesione distraente dolorosa. Tutti assenti e < 65 anni: esclusione clinica."
+},
+{
+"h": "Limitare il movimento",
+"d": [],
+"n": "Collare, blocchi, stabilizzazione manuale in linea. Via dalla tavola rigida appena possibile."
+},
+{
+"h": "Vie aeree",
+"d": [
+"Ketamina · 1-2 mg/kg EV",
+"Rocuronio · 1,2 mg/kg EV"
+],
+"n": "Intubare se lesione completa sopra C5, capacità vitale < 15 ml/kg o CO₂ in aumento. Videolaringoscopio."
+},
+{
+"h": "Shock neurogeno",
+"d": [
+"Noradrenalina · 0,05-0,5 mcg/kg/min EV",
+"Atropina · 1 mg EV ogni 3-5 min, max 3 mg"
+],
+"n": "Prima fluidi 500-1000 ml. PAM ≥ 75-80 mmHg per 3-7 giorni, max 90-95. Noradrenalina: 8 mg in 250 ml di glucosata 5% (32 mcg/ml)."
+},
+{
+"h": "Dolore",
+"d": [
+"Paracetamolo · 1 g EV in 15 min ogni 6 h",
+"Morfina · 0,05-0,1 mg/kg EV lento"
+]
+}
+],
+"warn": [
+"Attribuire lo shock al midollo senza escludere l'emorragia",
+"Forzare il collare nella spondilite anchilosante: mantenere la sua posizione",
+"Metilprednisolone ad alte dosi: non di routine",
+"Sola radiografia standard per escludere lesioni nell'adulto"
+],
+"call": [
+"Frattura, lussazione o deficit → chirurgo spinale subito; decompressione idealmente < 24 h",
+"Livello C5 o superiore → rianimazione"
+],
+"out": [
+"Esame neurologico ripetuto con orario",
+"Catetere vescicale se deficit",
+"Punti di pressione protetti",
+"Imaging del resto del rachide"
+],
+"kw": [
+"frattura cervicale",
+"tetraplegia",
+"collare",
+"shock neurogeno",
+"NEXUS"
+],
+"ref": "NEXUS, Canadian C-Spine Rule, AO Spine 2024"
+},
+{
+"id": "150",
+"sp": "trauma",
+"t": "Frattura esposta",
+"s": "Frattura in comunicazione con una ferita",
+"sev": "high",
+"k": [
+[
+"< 1 h",
+"prima dose di antibiotico"
+],
+[
+"< 24 h",
+"debridement chirurgico"
+],
+[
+"2 g EV",
+"cefazolina; 3 g se ≥ 120 kg"
+]
+],
+"ask": [
+"Polsi, sensibilità e motilità prima e dopo la riduzione",
+"Radiografia in due proiezioni con entrambe le articolazioni",
+"Fotografare la ferita, poi coprirla",
+"Angio-TC se polso anormale dopo la riduzione"
+],
+"pearl": "Una piccola ferita sopra una frattura è una frattura esposta finché il chirurgo non dimostra il contrario.",
+"steps": [
+{
+"h": "Antibiotico subito",
+"d": [
+"Cefazolina · 2 g EV in 3-5 min ogni 8 h"
+],
+"n": "Allergia grave a penicillina o cefalosporine: clindamicina 900 mg EV in 30 min ogni 8 h."
+},
+{
+"h": "Ampia, da schiacciamento o molto sporca: Gustilo III",
+"d": [
+"Ceftriaxone · 2 g EV in 30 min ogni 24 h al posto di cefazolina",
+"o aggiungere Gentamicina · 5 mg/kg EV in 100 ml di fisiologica in 30-60 min ogni 24 h"
+],
+"n": "Evitare gentamicina in shock o insufficienza renale."
+},
+{
+"h": "Terra, stalla o feci",
+"d": [
+"Aggiungere Metronidazolo · 500 mg EV in 30 min ogni 8 h"
+],
+"n": "Copre gli anaerobi incluso Clostridium."
+},
+{
+"h": "Tetano",
+"d": [
+"Vaccino antitetanico · 0,5 ml IM se ≥ 5 anni, < 3 dosi o ignoto",
+"Immunoglobulina antitetanica · 250 UI IM se < 3 dosi o ignoto"
+],
+"n": "Sedi diverse."
+},
+{
+"h": "Dolore, ridurre e coprire",
+"d": [
+"Ketamina · 0,1-0,3 mg/kg EV in 15 min"
+],
+"n": "Rimuovere i detriti grossolani, medicazione con fisiologica, riallineare e immobilizzare."
+}
+],
+"warn": [
+"Ritardare l'antibiotico per la radiografia",
+"Sondare la ferita o irrigare ad alta pressione in PS",
+"Scoprire ripetutamente la ferita",
+"Chiudere la ferita in PS"
+],
+"call": [
+"Tutte → ortopedico subito",
+"Polso assente dopo il riallineamento o sindrome compartimentale → sala operatoria immediata"
+],
+"out": [
+"Polso registrato dopo l'immobilizzazione",
+"Ora dell'antibiotico scritta",
+"Sospendere a 24 h dalla chiusura; tipo III max 72 h"
+],
+"kw": [
+"frattura con ferita",
+"Gustilo",
+"osso esposto",
+"tibia"
+],
+"ref": "ACS TQIP Orthopaedic Trauma, AAOS 2022, BOAST 4"
+},
+{
+"id": "151",
+"sp": "trauma",
+"t": "Frattura d'anca nell'anziano",
+"s": "Caduta, dolore inguinale, arto accorciato ed extraruotato",
+"sev": "high",
+"k": [
+[
+"< 24-48 h",
+"chirurgia"
+],
+[
+"Blocco nervoso",
+"miglior analgesico, risparmia oppioidi"
+],
+[
+"2-10%",
+"nascosta alla prima radiografia"
+]
+],
+"ask": [
+"RX bacino AP e anca laterale; RM o TC se negativa e non cammina",
+"ECG, emocromo, elettroliti, creatinina, INR",
+"CK se è rimasto a terra a lungo",
+"Perché è caduto? Sincope, sepsi, ictus"
+],
+"pearl": "Ogni ora a letto aggiunge delirium, polmonite e lesioni da pressione. Correggere ciò che è rapido; non aspettare la perfezione.",
+"steps": [
+{
+"h": "Dolore all'arrivo",
+"d": [
+"Paracetamolo · 1 g EV in 15 min ogni 6-8 h"
+],
+"n": "15 mg/kg se < 50 kg. Massimo 3 g/die se fragile."
+},
+{
+"h": "Blocco della fascia iliaca o femorale",
+"d": [
+"Bupivacaina 0,25% · 30 ml (75 mg), max 2 mg/kg"
+],
+"n": "Ecoguidato, aspirare ogni 5 ml. Sotto 40 kg ridurre il volume. Emulsione lipidica 20% a portata di mano."
+},
+{
+"h": "Ancora dolore",
+"d": [
+"Morfina · 1-2 mg EV ogni 5-10 min, titolata"
+],
+"n": "Insufficienza renale: fentanil 12,5-25 mcg EV."
+},
+{
+"h": "Fluidi",
+"d": [
+"Ringer lattato · 250-500 ml EV in 1-2 h"
+],
+"n": "Rivalutare il torace. Poi in base all'assunzione per os."
+},
+{
+"h": "Prima dell'intervento",
+"d": [
+"Cefazolina · 2 g EV entro 60 min dall'incisione",
+"Enoxaparina · 40 mg SC ogni 24 h"
+],
+"n": "Enoxaparina ≥ 12 h prima della spinale. 30 mg se clearance < 30 ml/min."
+}
+],
+"warn": [
+"Mandare a casa chi non cammina con radiografia normale",
+"FANS nel fragile o nel nefropatico",
+"Ritardare la chirurgia per un ecocardiogramma che non cambia nulla",
+"Benzodiazepine per l'agitazione: più delirium"
+],
+"call": [
+"Tutti → ortopedico e geriatra al ricovero",
+"In anticoagulante → pianificare oggi antagonizzazione o tempi con l'anestesista"
+],
+"out": [
+"Materasso antidecubito, talloni sollevati dal letto",
+"Screening del delirium (4AT)",
+"Ultima assunzione per os registrata"
+],
+"kw": [
+"femore rotto",
+"collo del femore",
+"caduta nell'anziano",
+"fascia iliaca"
+],
+"ref": "AAOS 2021, NICE CG124"
+},
+{
+"id": "152",
+"sp": "trauma",
+"t": "Sindrome compartimentale",
+"s": "Forte dolore a un arto dopo frattura, schiacciamento, gesso o riperfusione",
+"sev": "max",
+"k": [
+[
+"≤ 30 mmHg",
+"diastolica meno compartimentale"
+],
+[
+"Stiramento passivo",
+"dolore: segno più precoce"
+],
+[
+"< 6 h",
+"alla fasciotomia"
+]
+],
+"ask": [
+"Diagnosi clinica: dolore sproporzionato",
+"Pressione compartimentale se sedato o dubbio",
+"CK, potassio, creatinina, urine",
+"Ora del trauma e dell'esordio"
+],
+"pearl": "I polsi restano presenti fino a molto tardi. Aspettare le cinque P significa aspettare la necrosi.",
+"steps": [
+{
+"h": "Liberare tutto",
+"d": [],
+"n": "Aprire gesso e ovatta fino alla cute, togliere le medicazioni. Arto all'altezza del cuore, non sollevato."
+},
+{
+"h": "Ripristinare la perfusione",
+"d": [
+"Fisiologica 0,9% · 500 ml EV in 15-30 min"
+],
+"n": "Correggere l'ipotensione: abbassa la pressione di perfusione. Ossigeno."
+},
+{
+"h": "Dolore",
+"d": [
+"Morfina · 0,05-0,1 mg/kg EV lento"
+],
+"n": "Il bisogno crescente di oppioidi è un segno, non un fastidio."
+},
+{
+"h": "Nessun miglioramento in 30 min o delta ≤ 30 mmHg",
+"d": [],
+"n": "Fasciotomia di tutti i compartimenti. Delta = pressione diastolica meno pressione compartimentale."
+},
+{
+"h": "CK > 5000 U/L o urine scure",
+"d": [
+"Fisiologica 0,9% · 500-1000 ml/h EV all'inizio"
+],
+"n": "Obiettivo diuresi 200-300 ml/h. Ridurre se manca la diuresi."
+},
+{
+"h": "K⁺ ≥ 6,5 mEq/L o alterazioni ECG",
+"d": [
+"Calcio gluconato 10% · 30 ml EV in 5-10 min"
+],
+"n": "Poi trattare come iperkaliemia."
+}
+],
+"warn": [
+"Escluderla perché il polso è presente",
+"Blocco nervoso senza avvisare il chirurgo: maschera il dolore",
+"Ghiaccio o arto sollevato: meno perfusione",
+"Una sola pressione normale con sintomi persistenti"
+],
+"call": [
+"Il solo sospetto → ortopedico o chirurgo vascolare al letto subito",
+"Arrivo > 24-48 h → decide il chirurgo: la fasciotomia può nuocere"
+],
+"out": [
+"Dolore allo stiramento passivo registrato ogni ora",
+"Sensibilità al primo spazio interdigitale",
+"CK e K⁺ ogni 6 h",
+"Digiuno"
+],
+"kw": [
+"gesso stretto",
+"frattura di tibia",
+"trauma da schiacciamento",
+"fasciotomia",
+"rabdomiolisi"
+],
+"ref": "BOAST 2016, AAOS 2018"
+},
+{
+"id": "153",
+"sp": "trauma",
+"t": "Lussazione di spalla",
+"s": "Spalla deformata e dolente dopo caduta o convulsioni",
+"sev": "mod",
+"k": [
+[
+"95%",
+"sono anteriori"
+],
+[
+"Nervo ascellare",
+"testare prima e dopo"
+],
+[
+"Segno della lampadina",
+"posteriore: convulsioni, folgorazione"
+]
+],
+"ask": [
+"Radiografia AP più ascellare o a Y di scapola",
+"Sensibilità sul deltoide, polso radiale",
+"Primo episodio? Tempo dal trauma",
+"Frattura del collo omerale?"
+],
+"pearl": "La tecnica migliore è quella lenta: paziente rilassato, trazione costante, niente forza.",
+"steps": [
+{
+"h": "Analgesia",
+"d": [
+"Lidocaina 1% · 20 ml (200 mg) intrarticolare, max 4,5 mg/kg"
+],
+"n": "Laterale, 2 cm sotto l'acromion. Aspirare, iniettare in 30 s, attendere 15 min."
+},
+{
+"h": "Se fallisce: sedazione",
+"d": [
+"Propofol · 0,5-1 mg/kg EV in 1-2 min, poi 0,25-0,5 mg/kg",
+"o Ketamina · 1 mg/kg EV in 1-2 min"
+],
+"n": "Dose minore nell'anziano. Monitor, ossigeno, capnografia, secondo medico."
+},
+{
+"h": "Ridurre l'anteriore",
+"d": [],
+"n": "Rotazione esterna, Cunningham, manipolazione della scapola o trazione-controtrazione."
+},
+{
+"h": "Ridurre la posteriore",
+"d": [],
+"n": "Con l'ortopedico: trazione assiale e rotazione esterna delicata."
+},
+{
+"h": "Dopo",
+"d": [
+"Ibuprofene · 400 mg per os ogni 8 h",
+"Paracetamolo · 1 g per os ogni 6-8 h, max 4 g/die"
+],
+"n": "Tutore 1-3 settimane, poi fisioterapia."
+}
+],
+"warn": [
+"Ridurre con frattura del collo omerale: la scompone",
+"Metodo di Ippocrate o Kocher con forza: frattura, lesione nervosa",
+"Non vedere una lussazione posteriore con la sola AP",
+"Non registrare l'esame del nervo prima della riduzione"
+],
+"call": [
+"Frattura-lussazione, > 3 settimane o 2 tentativi falliti → ortopedico",
+"Polso assente o mano fredda → chirurgo vascolare subito"
+],
+"out": [
+"Radiografia dopo la riduzione",
+"Sensibilità deltoidea e polso ripetuti",
+"Completamente sveglio dopo la sedazione",
+"Età > 40: controllare la cuffia dei rotatori a 1-2 settimane"
+],
+"kw": [
+"spalla uscita",
+"lussazione",
+"convulsioni",
+"Hill-Sachs",
+"Bankart"
+],
+"ref": "ACEP procedural sedation 2014, BESS/BOA"
+},
+{
+"id": "154",
+"sp": "trauma",
+"t": "Ferite: chiusura, antibiotico e tetano",
+"s": "Ferite lacere e da punta",
+"sev": "mod",
+"k": [
+[
+"Niente antibiotico",
+"per ferite semplici e pulite"
+],
+[
+"≥ 5 anni",
+"ferita sporca: vaccinare"
+],
+[
+"250 UI IM",
+"immunoglobulina antitetanica"
+]
+],
+"ask": [
+"Dinamica, ora, corpo estraneo, professione, mano dominante",
+"Sensibilità, tendini e perfusione prima dell'anestesia",
+"Radiografia se vetro, metallo o sopra un'articolazione",
+"Dosi antitetaniche: quante, quando"
+],
+"pearl": "L'irrigazione previene più infezioni di qualsiasi antibiotico: 50-100 ml per cm. L'acqua del rubinetto va bene.",
+"steps": [
+{
+"h": "Anestetizzare",
+"d": [
+"Lidocaina 1% · max 4,5 mg/kg (300 mg)",
+"Con adrenalina · max 7 mg/kg (500 mg)"
+],
+"n": "1% = 10 mg/ml. Infiltrare lentamente, attraverso i margini della ferita."
+},
+{
+"h": "Chiudere o lasciare aperta",
+"d": [],
+"n": "Chiudere se pulita e < 12-18 h; volto fino a 24 h. Lasciare aperta se infetta, devitalizzata o da punta profonda."
+},
+{
+"h": "Antibiotico SÌ",
+"d": [
+"Cefalexina · 500 mg per os ogni 6 h per 3-5 giorni"
+],
+"n": "Forte contaminazione, schiacciamento, tendine, articolazione o cartilagine esposti, immunodepressione. Morsi: vedi scheda morsi. Altrimenti NO."
+},
+{
+"h": "Tetano, ferita minore pulita",
+"d": [
+"Vaccino antitetanico · 0,5 ml IM se ≥ 10 anni, < 3 dosi o ignoto"
+],
+"n": "Niente immunoglobulina."
+},
+{
+"h": "Tetano, ferita sporca o profonda",
+"d": [
+"Vaccino antitetanico · 0,5 ml IM se ≥ 5 anni, < 3 dosi o ignoto",
+"Immunoglobulina antitetanica · 250 UI IM se < 3 dosi o ignoto"
+],
+"n": "In sede diversa dal vaccino."
+}
+],
+"warn": [
+"Testare la sensibilità dopo l'anestesia",
+"Non vedere il vetro: sempre radiografia",
+"Suturare sopra un'articolazione senza escluderne l'apertura",
+"Antibiotico al posto dell'irrigazione"
+],
+"call": [
+"Tendine, nervo, articolazione, vaso, margine palpebrale → chirurgo",
+"Iniezione ad alta pressione, anche se minuscola → chirurgo della mano subito"
+],
+"out": [
+"Funzione registrata",
+"Rimozione punti: volto 5, cuoio capelluto 7-10, tronco 10, arti 10-14 giorni",
+"Segni di infezione spiegati",
+"Libretto vaccinale aggiornato"
+],
+"kw": [
+"taglio",
+"punti di sutura",
+"ferita lacera",
+"antitetanica",
+"puntura da chiodo"
+],
+"ref": "CDC tetanus guidance, ACEP, WHO"
+},
+{
+"id": "155",
+"sp": "trauma",
+"t": "Morsi di animale e umani",
+"s": "Qualsiasi soluzione di continuo della cute da denti",
+"sev": "mod",
+"k": [
+[
+"875/125 mg",
+"amoxicillina-acido clavulanico"
+],
+[
+"20 UI/kg",
+"immunoglobulina antirabbica"
+],
+[
+"15 min",
+"lavaggio con acqua e sapone"
+]
+],
+"ask": [
+"Animale, proprietario, vaccinazione, provocato o no",
+"Mano, articolazione o tendine coinvolti?",
+"Radiografia: morsi alla mano, di gatto, frammenti di dente",
+"Tetano, milza, immunodepressione, epatopatia"
+],
+"pearl": "Una nocca tagliata dopo una rissa è un morso umano in articolazione fino a prova contraria.",
+"steps": [
+{
+"h": "Lavare",
+"d": [
+"Iodopovidone · topico dopo il lavaggio"
+],
+"n": "15 min, poi irrigare. Rimuovere il tessuto devitalizzato."
+},
+{
+"h": "Chiudere?",
+"d": [],
+"n": "Volto: sì, dopo irrigazione. Mano, da punta, gatto, umano o > 12 h: lasciare aperta."
+},
+{
+"h": "Antibiotico SÌ: gatto, umano, mano, volto, da punta, suturata, immunodepresso",
+"d": [
+"Amoxicillina-acido clavulanico · 875/125 mg per os ogni 12 h per 3-5 giorni"
+],
+"n": "Allergia: doxiciclina 100 mg ogni 12 h più metronidazolo 500 mg ogni 8 h per os. Morso di cane superficiale: NO."
+},
+{
+"h": "Già infetto o mano profonda",
+"d": [
+"Ampicillina-sulbactam · 3 g EV in 100 ml di fisiologica in 30 min ogni 6 h"
+],
+"n": "Coltura e lavaggio chirurgico."
+},
+{
+"h": "Rischio di rabbia",
+"d": [
+"Vaccino antirabbico · 1 dose IM nel deltoide nei giorni 0, 3, 7, 14",
+"Immunoglobulina antirabbica · 20 UI/kg dentro e intorno alla ferita"
+],
+"n": "Prodotto equino: 40 UI/kg. Non dopo il giorno 7 del vaccino. Immunodepresso: anche giorno 28. Già vaccinato: giorni 0 e 3, senza immunoglobulina."
+},
+{
+"h": "Tetano",
+"d": [
+"Vaccino antitetanico · 0,5 ml IM se ≥ 5 anni, < 3 dosi o ignoto"
+],
+"n": "< 3 dosi o ignoto: aggiungere immunoglobulina 250 UI IM."
+}
+],
+"warn": [
+"Sola cefalexina: non copre Pasteurella né Eikenella",
+"Vaccino antirabbico nel gluteo",
+"Pipistrelli: vaccinare anche senza ferita visibile",
+"Morso umano: non valutare epatite B e HIV"
+],
+"call": [
+"Articolazione, tendine o infezione della mano in estensione → chirurgo della mano subito",
+"Febbre o shock dopo morso di cane, asplenia → rianimazione"
+],
+"out": [
+"Rivalutazione a 24-48 h",
+"Animale osservato per 10 giorni se cane o gatto",
+"Date del vaccino scritte"
+],
+"kw": [
+"morso di cane",
+"morso di gatto",
+"morso da rissa",
+"rabbia",
+"pugno chiuso"
+],
+"ref": "IDSA 2014, CDC rabies PEP, WHO 2018"
+},
+{
+"id": "156",
+"sp": "trauma",
+"t": "Grandi ustioni",
+"s": "Ustioni di secondo o terzo grado ≥ 20% della superficie corporea, o vie aeree",
+"sev": "max",
+"k": [
+[
+"2 ml/kg/%",
+"Ringer in 24 h"
+],
+[
+"8 h",
+"metà, contate dall'ustione"
+],
+[
+"0,5 ml/kg/h",
+"obiettivo di diuresi"
+]
+],
+"ask": [
+"% ustionata: regola del nove, escludere il primo grado",
+"Ora dell'ustione, peso, ambiente chiuso",
+"EGA con carbossiemoglobina, lattati",
+"CK, K⁺ ed ECG se elettrica"
+],
+"pearl": "La formula dà solo la velocità iniziale. Dalla prima ora comanda la diuresi.",
+"steps": [
+{
+"h": "Vie aeree e ossigeno",
+"d": [
+"Ossigeno · 100% con maschera reservoir"
+],
+"n": "Raucedine, stridore, bocca ustionata o ustione profonda del volto: intubare presto, tubo ≥ 8 mm."
+},
+{
+"h": "Fluidi",
+"d": [
+"Ringer lattato · 2 ml × kg × % ustionata EV in 24 h"
+],
+"n": "80 kg, 30%: 4800 ml; 300 ml/h per le prime 8 h. Elettrica ad alta tensione: 4 ml."
+},
+{
+"h": "Regolare ogni ora",
+"d": [],
+"n": "Diuresi 0,5 ml/kg/h (75-100 ml/h se elettrica con urine scure). Variare la velocità del 20-25%."
+},
+{
+"h": "Fumo più coma, shock o lattati ≥ 8-10 mmol/L",
+"d": [
+"Idrossocobalamina · 5 g EV in 200 ml di fisiologica in 15 min"
+],
+"n": "Cianuro. Si possono ripetere 5 g."
+},
+{
+"h": "Dolore",
+"d": [
+"Morfina · 0,05-0,1 mg/kg EV lento, titolata",
+"Ketamina · 0,1-0,3 mg/kg EV in 15 min"
+],
+"n": "Solo EV, mai IM."
+},
+{
+"h": "Ferita",
+"d": [
+"Vaccino antitetanico · 0,5 ml IM se ≥ 5 anni, < 3 dosi o ignoto"
+],
+"n": "Raffreddare 20 min con acqua corrente entro 3 h, poi coprire con telo pulito e asciutto, tenere al caldo. < 3 dosi o ignoto: aggiungere immunoglobulina 250 UI IM."
+}
+],
+"warn": [
+"Antibiotici sistemici in profilassi: no",
+"Ghiaccio: approfondisce l'ustione, ipotermia",
+"Contare l'eritema: sovraccarico di fluidi",
+"SpO₂ normale letta come assenza di monossido di carbonio"
+],
+"call": [
+"≥ 10% a spessore parziale, qualsiasi a tutto spessore, volto, mani, genitali, articolazioni, inalazione, elettrica, chimica → centro ustioni",
+"Circonferenziale con polso assente o ventilazione scarsa → escarotomia subito"
+],
+"out": [
+"Diuresi oraria con catetere",
+"Anelli e vestiti rimossi",
+"Polsi distali ogni ora"
+],
+"kw": [
+"incendio",
+"scottatura",
+"Parkland",
+"inalazione di fumo",
+"ustione elettrica"
+],
+"ref": "American Burn Association 2023, ABLS, ATLS 11th ed. 2025"
+},
+{
+"id": "157",
+"sp": "trauma",
+"t": "Colpo di calore",
+"s": "Temperatura interna > 40 °C con stato mentale alterato",
+"sev": "max",
+"k": [
+[
+"> 40 °C",
+"rettale, più confusione"
+],
+[
+"< 30 min",
+"per scendere sotto 39 °C"
+],
+[
+"39 °C",
+"fermare il raffreddamento attivo"
+]
+],
+"ask": [
+"Temperatura rettale o esofagea",
+"Glicemia, Na⁺, K⁺, EGA, lattati",
+"CK, creatinina, funzione epatica, INR",
+"ECG; TC o puntura lombare se non si riprende"
+],
+"pearl": "Prima raffreddare, poi trasportare e indagare. La sudorazione non lo esclude.",
+"steps": [
+{
+"h": "Vie aeree, glicemia, spogliare",
+"d": [
+"Se bassa: Glucosio 50% · 50 ml (25 g) EV in 3-5 min"
+],
+"n": "Intubare se non protegge le vie aeree: rocuronio, non succinilcolina, se K⁺ o CK possono essere alti."
+},
+{
+"h": "Raffreddare: giovane, da sforzo",
+"d": [],
+"n": "Immersione in acqua e ghiaccio o acqua fredda fino al collo, acqua in movimento."
+},
+{
+"h": "Raffreddare: anziano o senza vasca",
+"d": [],
+"n": "Nebulizzare acqua tiepida più ventilatori, ghiaccio su collo, ascelle e inguine, lenzuola bagnate cambiate spesso."
+},
+{
+"h": "Fluidi",
+"d": [
+"Ringer lattato o fisiologica · 500 ml EV in 15 min"
+],
+"n": "Ripetere in base alla risposta, di solito 1-2 L nella prima ora. Meno nell'anziano."
+},
+{
+"h": "Brividi, agitazione o convulsioni",
+"d": [
+"Midazolam · 2-2,5 mg EV in 2 min, ripetere ogni 5 min",
+"Convulsioni: Lorazepam · 4 mg EV in 2 min"
+],
+"n": "Sorvegliare il respiro."
+},
+{
+"h": "A 39 °C",
+"d": [],
+"n": "Fermarsi, asciugare, monitorare: possibili sia raffreddamento eccessivo sia rimbalzo."
+}
+],
+"warn": [
+"Paracetamolo, aspirina o FANS: qui inutili e tossici",
+"Dantrolene: non raccomandato",
+"Termometro ascellare o auricolare: sottostima",
+"Dare per scontato il calore in un febbrile: pensare a sepsi, sindrome serotoninergica"
+],
+"call": [
+"Tutti → rianimazione o letto monitorato",
+"INR, transaminasi o CK in aumento, o anuria → rianimazione e trasferimento precoce"
+],
+"out": [
+"Temperatura interna ogni 5 min, poi ogni ora",
+"CK, funzione epatica e INR a 12-24 h",
+"Diuresi > 0,5 ml/kg/h",
+"Elenco dei farmaci: anticolinergici, diuretici"
+],
+"kw": [
+"ipertermia",
+"collasso da caldo",
+"ondata di caldo",
+"maratona",
+"da sforzo"
+],
+"ref": "SCCM 2025, Wilderness Medical Society 2024"
+}
+]

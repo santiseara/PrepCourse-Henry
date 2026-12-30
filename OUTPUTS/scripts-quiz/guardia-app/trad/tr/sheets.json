@@ -1,0 +1,795 @@
+[
+{
+"id": "h01",
+"t": "Göğüs ağrısı, düşük risk",
+"sp": "cardio",
+"orders": [
+"Diyet: ikinci troponine kadar oral kapalı, sonra hafif diyet",
+"Monitörizasyon: sürekli EKG, TA ve SpO2. 12 derivasyonlu EKG'yi 1. saatte, 3. saatte ve her yeni ağrıda tekrarla",
+"Damar yolu: SF ile kilitli",
+"Aspirin · 300 mg çiğnetilerek · PO · tek doz, alerji veya aktif kanama yoksa",
+"Parasetamol · 1 g · PO · göğüs duvarı ağrısı varsa 8 saatte bir",
+"Lab: 0. ve 1-3. saatte yüksek duyarlıklı troponin, hemogram, kreatinin, elektrolitler, kan şekeri",
+"Görüntüleme: akciğer grafisi",
+"Gözlem sonunda HEART skoru: ___ puan",
+"Haber ver: yeni ağrı, ST değişikliği, pozitif troponin, sistolik TA < 100 veya > 180 mmHg, nabız < 50 veya > 110/dk"
+],
+"discharge": [
+"Tanı: göğüs ağrısı, akut koroner sendrom açısından düşük risk. HEART skoru ___",
+"Yapılanlar: ___ EKG ve ___ troponin, kalp krizi bulgusu yok. Akciğer grafisi: ___",
+"Evde tedavi: ağrı olursa ___ gün boyunca 8 saatte bir parasetamol 1 g. Her zamanki ilaçlarınıza devam edin",
+"Sigara içmeyin. Kontrol muayenenize kadar ağır egzersizden kaçının",
+"Şu durumlarda hemen acile başvurun: ağrı geri gelir ve 10 dakikadan uzun sürerse; kola, çeneye veya sırta yayılırsa; terleme, nefes darlığı veya bayılma eşlik ederse",
+"Kontrol: ___ gün içinde aile hekimi veya kardiyoloji (tercihen 14 gün içinde). Bu notu ve EKG'lerinizi yanınızda götürün"
+],
+"card": "001"
+},
+{
+"id": "h02",
+"t": "Hızlı yanıtlı atriyal fibrilasyon, stabil",
+"sp": "cardio",
+"orders": [
+"Diyet: kardiyoversiyon planlanmıyorsa hafif diyet, planlanıyorsa oral kapalı",
+"Monitörizasyon: sürekli EKG, TA 1 saat 15 dk'da bir, sonra saatlik. Hedef istirahat hızı < 110/dk",
+"Damar yolu: bir periferik yol",
+"Metoprolol · 5 mg · 2 dk'da yavaş IV · 5 dk'da bir tekrarlanabilir, maksimum 15 mg. Akut kalp yetmezliği, aktif astım veya preeksitasyonda verme",
+"Beta bloker kontrendike ve ejeksiyon fraksiyonu > %40 ise: diltiazem · 0,25 mg/kg · 2 dk'da IV · bir kez, 15 dk sonra ikinci doz 0,35 mg/kg. Preeksitasyonda veya IV beta blokerle birlikte asla verme",
+"Sonra beta bloker kontrendike değilse: metoprolol tartarat · 25-50 mg · PO · 12 saatte bir",
+"Apiksaban · 5 mg · PO · inme riskine göre endikeyse 12 saatte bir. Şunlardan ikisi varsa 2,5 mg: yaş ≥ 80, kilo ≤ 60 kg, kreatinin ≥ 1,5 mg/dL [133 mcmol/L]. Mekanik kapakta veya orta-ağır mitral darlığında verme: varfarin",
+"Lab: potasyum, magnezyum, kreatinin, hemogram, tiroid fonksiyonları, INR. Göğüs ağrısı veya EKG'de iskemi varsa troponin",
+"Haber ver: sistolik TA < 100 mmHg, göğüs ağrısı, dispne, hız > 130 veya < 50/dk, geniş QRS"
+],
+"discharge": [
+"Tanı: hızlı kalp atımlı atriyal fibrilasyon. Başlangıç: ___. CHA2DS2-VASc ___",
+"Yapılanlar: EKG, kan tahlilleri ve kalbi yavaşlatan ilaçlar. Taburculukta kalp hızı: dakikada ___",
+"Evde tedavi: 12 saatte bir metoprolol ___ mg",
+"Kan sulandırıcı: ___, doz ___, ___ saatte bir. Doz atlamayın ve kendiliğinizden kesmeyin. İbuprofen ve benzeri ilaçlardan kaçının",
+"Şu durumlarda hemen acile başvurun: yüz, kol veya bacakta güçsüzlük, konuşma güçlüğü, göğüs ağrısı, bayılma, nefes darlığı, siyah dışkı veya durmayan kanama",
+"Kontrol: ___ gün içinde ekokardiyografi ile kardiyoloji (tercihen 7-10)"
+],
+"card": "006"
+},
+{
+"id": "h03",
+"t": "Organ hasarı olmayan ciddi kan basıncı yüksekliği",
+"sp": "cardio",
+"orders": [
+"Diyet: tuzsuz",
+"Aktivite: sessiz odada 30 dk oturarak dinlenme. Sonra uygun manşonla her iki koldan TA tekrarı",
+"Monitörizasyon: 30 dk'da bir TA, 3 kez. Sürekli monitörizasyon gerekmez",
+"Damar yolu: gerekmez",
+"Önce: ağrı, anksiyete, idrar retansiyonu veya yoksunluğu tedavi et",
+"Her zamanki ilacını atladıysa: olağan dozunu şimdi PO ver",
+"Tedavi almıyorsa ve takibi belirsizse: amlodipin · 5 mg · PO · günde bir kez. Hızlı etkili IV ilaç veya dilaltı nifedipin kullanma",
+"Tetkik: EKG, kreatinin, potasyum, yakında yapılmadıysa tam idrar tahlili. Gebelik olasılığı varsa gebelik testi",
+"Haber ver: konfüzyonla baş ağrısı, görme kaybı, göğüs ağrısı, dispne, nörolojik defisit"
+],
+"discharge": [
+"Tanı: organ hasarı olmayan yüksek tansiyon. İlk TA ___ / ___, taburculukta ___ / ___",
+"Yapılanlar: muayene, EKG ve ___. Beyin, kalp veya böbreklerde hasar saptanmadı",
+"Evde tedavi: günde bir kez, her gün aynı saatte ___ mg ___. Kendinizi iyi hissedince ilacı kesmeyin",
+"Tansiyonunuzu günde bir kez dinlenmiş hâlde ölçün ve yazın. Belirti olmadan yüksek bir değer acil durum değildir",
+"Şu durumlarda hemen acile başvurun: göğüs ağrısı, nefes darlığı, ani şiddetli baş ağrısı, görme kaybı, bilinç bulanıklığı veya yüz, kol ya da bacakta güçsüzlük",
+"Kontrol: tedaviyi ayarlamak için ___ gün içinde aile hekimi (tercihen 7 gün içinde)"
+],
+"card": "016"
+},
+{
+"id": "h04",
+"t": "Vazovagal senkop, düşük risk",
+"sp": "cardio",
+"orders": [
+"Diyet: normal, şimdi ağızdan 500 ml sıvı",
+"Monitörizasyon: 2 saat EKG monitörü, 30 dk'da bir vital bulgular",
+"Yatarken ve ayakta 1. ve 3. dk'da TA ve nabız: ___",
+"Damar yolu: yalnızca içemiyorsa",
+"Dehidrateyse ve içemiyorsa: %0,9 NaCl · 500 ml · IV · 30-60 dk'da, bir kez",
+"Tetkik: 12 derivasyonlu EKG, parmak ucu kan şekeri, gebelik olasılığı varsa gebelik testi, kanama şüphesinde hemoglobin",
+"EKG'de ara: uzun QT, blok, preeksitasyon, Brugada paterni, hipertrofi, iskemi",
+"Düşmeye bağlı yaralanma ara. Kafa travması varsa BT kuralını uygula",
+"Haber ver: yeni senkop, nabız < 45 veya > 120/dk, sistolik TA < 90 mmHg, göğüs ağrısı, dispne, karın veya sırt ağrısı"
+],
+"discharge": [
+"Tanı: vazovagal senkop (basit bayılma)",
+"Yapılanlar: muayene, EKG ve kan şekeri. Kalp sorunu bulgusu saptanmadı",
+"Evde tedavi: ilaç gerekmez. Kalp veya böbrek hastalığınız yoksa günde yaklaşık 2 litre sıvı için. Yavaşça ayağa kalkın",
+"Baş dönmesi, sıcaklık basması veya terleme hissederseniz: hemen uzanın ve bacaklarınızı yükseltin ya da oturup bacaklarınızı çaprazlayarak sıkın",
+"Şu durumlarda hemen acile başvurun: egzersiz sırasında veya yatarken, habersizce, göğüs ağrısı veya çarpıntıyla bayılırsanız ya da yaralanırsanız",
+"Güvenli olduğu söylenene kadar araç kullanmayın. Yerel kurallara uyun",
+"Kontrol: ___ gün içinde aile hekimi"
+],
+"card": "019"
+},
+{
+"id": "h05",
+"t": "Akut kalp yetmezliği, stabilize, yatış",
+"sp": "cardio",
+"orders": [
+"Diyet: tuzsuz. Ağızdan sıvı: günde ___ L",
+"Pozisyon: 45° oturur. Günlük kilo ve sıkı sıvı dengesi",
+"Monitörizasyon: sürekli EKG ve SpO2, TA 6 saat saatlik, sonra 4 saatte bir. Hedef SpO2 %92-96 (hiperkapni riskinde %88-92)",
+"Damar yolu: SF ile kilitli, idame sıvısı yok",
+"Furosemid · diüretik kullanmıyorsa 40 mg veya günlük oral dozun 1-2 katı · IV · 12 saatte bir. İlk 6 saatte idrar < 100 ml/sa ise dozu ikiye katla",
+"Enoksaparin · 40 mg · SC · 24 saatte bir (KrKl < 30 ml/dk ise yerel protokole göre 20-30 mg)",
+"Şok veya bradikardi yoksa kullandığı beta blokere devam. NSAİİ yok",
+"Lab: natriüretik peptid, troponin, kreatinin, sodyum, potasyum şimdi. Kreatinin ve elektrolitleri 24 saatte bir tekrarla",
+"Tetkik: EKG, akciğer grafisi veya akciğer USG, 48 saat içinde ekokardiyografi",
+"Haber ver: sistolik TA < 90 mmHg, SpO2 < %90, solunum sayısı > 25/dk, idrar < 50 ml/sa, potasyum < 3,5 veya > 5,5 mEq/L"
+],
+"discharge": [
+"Tanı: akut kalp yetmezliği. Neden: ___. Ejeksiyon fraksiyonu % ___",
+"Yapılanlar: idrar söktürücü, oksijen ve ___. Taburculuk kilosu: ___ kg",
+"Evde tedavi: ___ mg furosemid, ___ saatte bir. Diğer ilaçlar: ___",
+"Her sabah tartılın. Tuz eklemeden yiyin. İbuprofen, diklofenak veya naproksen almayın",
+"Şu durumlarda hemen acile başvurun: yatarken nefes alamıyorsanız, nefes darlığıyla uyanıyorsanız, göğüs ağrısı veya bayılma olursa",
+"Şu durumlarda doktorunuzu arayın: 3 günde 2 kg'dan fazla alırsanız veya bacaklarınız şişerse",
+"Kontrol: kreatinin ve potasyum ile ___ gün içinde kardiyoloji (tercihen 7 gün içinde)"
+],
+"card": "014"
+},
+{
+"id": "h06",
+"t": "Astım atağı, iyi yanıt",
+"sp": "pneumo",
+"orders": [
+"Diyet: normal, ağızdan sıvı",
+"Pozisyon: oturur. SpO2 %93-95 olacak şekilde oksijen",
+"Monitörizasyon: sürekli SpO2, ilk saatte 20 dk'da bir nabız ve solunum sayısı, tedaviden önce ve 1. saatte PEF",
+"Damar yolu: yalnızca ağırsa veya düzelmiyorsa",
+"Salbutamol · ara hazneyle 4-10 puf veya 2,5-5 mg nebülize · inhale · 1 saat 20 dk'da bir, sonra 1-4 saatte bir",
+"İpratropium · 0,5 mg nebülize · inhale · ağırsa 20 dk'da bir, 3 doz",
+"Prednizolon · 50 mg · PO · 5-7 gün günde bir kez, ilk doz 1 saat içinde",
+"Ağırsa ve 1. saatte yanıt yoksa: magnezyum sülfat · 100 ml %0,9 NaCl içinde 2 g · IV · 20 dk'da, bir kez",
+"Akciğer grafisi yalnızca ateş, tek taraflı bulgu veya kötü yanıtta. Sedatif yok. Rutin antibiyotik yok",
+"Haber ver: uykuya eğilim, sessiz akciğer, oksijenle SpO2 < %92, solunum sayısı > 30/dk, normal veya yüksek PaCO2"
+],
+"discharge": [
+"Tanı: astım atağı. Taburculukta PEF beklenenin % ___. Oda havasında SpO2 % ___",
+"Yapılanlar: inhale bronkodilatör ve kortikosteroid, ___ saat gözlem sonunda düzelme",
+"Evde tedavi: ___ gün daha her sabah prednizolon 50 mg (toplam 5-7). Azaltarak kesmek gerekmez",
+"Günlük inhaler: ___ (inhale kortikosteroid içermeli), kendinizi iyi hissetseniz bile ___ puf, ___ saatte bir. İnhaler tekniği kontrol edildi: ___",
+"Rahatlatıcı inhaler: ___, yalnızca belirti olduğunda",
+"Şu durumlarda hemen acile başvurun: rahatlatıcı inhalere 4 saatten daha sık ihtiyaç duyarsanız, tam cümle kuramazsanız veya dudaklarınız morarırsa",
+"Kontrol: 2-7 gün içinde aile hekimi. Sigara içmeyin. Kaçınılacaklar: ___"
+],
+"card": "021"
+},
+{
+"id": "h07",
+"t": "KOAH alevlenmesi, orta",
+"sp": "pneumo",
+"orders": [
+"Diyet: normal, az az sık sık",
+"Venturi maskeyle %24-28 veya nazal kanülle 1-2 L/dk oksijen. Hedef SpO2 %88-92",
+"Monitörizasyon: sürekli SpO2, 2 saat 30 dk'da bir solunum sayısı ve bilinç, sonra 4 saatte bir",
+"Damar yolu: SF ile kilitli",
+"Salbutamol · havayla 2,5-5 mg nebülize · inhale · 4 saatte bir, başlangıçta gerekirse 20-30 dk'da bir",
+"İpratropium · 0,5 mg nebülize · inhale · 6 saatte bir",
+"Prednizolon · 40 mg · PO · 5 gün günde bir kez",
+"Balgam daha pürülansa: amoksisilin-klavulanat · 875/125 mg · PO · 5 gün 12 saatte bir. Penisilin alerjisi: doksisiklin · 100 mg · PO · 5 gün 12 saatte bir",
+"Tetkik: arteriyel veya venöz kan gazı, akciğer grafisi, EKG, hemogram, kreatinin, elektrolitler. Oksijen değişikliğinden 30-60 dk sonra gazı tekrarla",
+"Haber ver: uykuya eğilim, pH < 7,35 ve PaCO2 > 45 mmHg, tedaviden sonra solunum sayısı > 25/dk, SpO2 < %88"
+],
+"discharge": [
+"Tanı: KOAH alevlenmesi. Taburculukta SpO2 % ___, ___ ile",
+"Yapılanlar: inhale bronkodilatör, kortikosteroid ve ___. Akciğer grafisi: ___",
+"Evde tedavi: ___ tarihine kadar her sabah prednizolon 40 mg (toplam 5 gün). Antibiyotik: ___, ___ tarihine kadar",
+"İnhalerler: ___, ___ puf, ___ saatte bir. Rahatlatıcı inhaler: nefes darlığında 4-6 saatte bir ___ puf. Teknik kontrol edildi: ___",
+"Şu durumlarda hemen acile başvurun: nefes darlığınız artarsa, uykulu olursanız veya bilinciniz bulanırsa, dudaklarınız morarırsa veya göğüs ağrınız olursa",
+"En çok yarar sağlayan tedavi sigarayı bırakmaktır. Bizden yardım isteyin. Eksik aşılar: ___",
+"Kontrol: ___ gün içinde aile hekimi veya göğüs hastalıkları (tercihen 7-14 gün içinde)"
+],
+"card": "023"
+},
+{
+"id": "h08",
+"t": "Toplum kökenli pnömoni, servis",
+"sp": "pneumo",
+"orders": [
+"Diyet: tolere ettiği kadar normal, bol ağızdan sıvı",
+"SpO2 < %92 ise oksijen. Hedef %92-96 (hiperkapni riskinde %88-92)",
+"Monitörizasyon: 4 saatte bir vital bulgular ve SpO2",
+"Damar yolu: SF ile kilitli. IV sıvı yalnızca dehidrateyse",
+"Seftriakson · 100 ml %0,9 NaCl içinde 1-2 g · 30 dk'da IV · 24 saatte bir",
+"Azitromisin · 500 mg · PO · 3 gün 24 saatte bir. Önce QT'ye bak. Alternatif: doksisiklin · 100 mg · PO · 12 saatte bir",
+"Parasetamol · 1 g · PO · ateş veya ağrı varsa 8 saatte bir",
+"Enoksaparin · 40 mg · SC · hareketliliği azalmış ve kanama riski yoksa 24 saatte bir (KrKl < 30 ml/dk ise ayarla)",
+"Tetkik: akciğer grafisi, hemogram, kreatinin, elektrolitler, kan şekeri, influenza ve COVID-19 testi. Ağırsa veya dirençli bakteri riski varsa kan kültürü",
+"Haber ver: SpO2 < %90, solunum sayısı ≥ 30/dk, sistolik TA < 90 mmHg, konfüzyon"
+],
+"discharge": [
+"Tanı: toplum kökenli pnömoni (zatürre). CURB-65 ___. Taburculukta oda havasında SpO2 % ___",
+"Yapılanlar: akciğer grafisi, kan tahlilleri ve ___ gün antibiyotik",
+"Evde tedavi: ___ mg ___, ___ saatte bir, ___ tarihine kadar. Kendinizi iyi hissetseniz de bitirin. Toplam: en az 5 gün",
+"Ateş veya ağrı olursa 8 saatte bir parasetamol 1 g. Dinlenin ve sıvı için. Öksürük ve yorgunluk birkaç hafta sürebilir",
+"Şu durumlarda hemen acile başvurun: nefes darlığı, bilinç bulanıklığı, göğüs ağrısı, sıvı içememe veya 3 günlük antibiyotiğe rağmen süren ateş",
+"Kontrol: ___ gün içinde aile hekimi (evde tedavide tercihen 2-3). Sigara içiyorsanız veya 50 yaşın üzerindeyseniz 6-8 haftada akciğer grafisi"
+],
+"card": "026"
+},
+{
+"id": "h09",
+"t": "Pulmoner emboli, düşük risk, erken taburculuk",
+"sp": "pneumo",
+"orders": [
+"Diyet: normal",
+"Monitörizasyon: sürekli EKG ve SpO2, saatlik TA. Hedef SpO2 ≥ %92",
+"Damar yolu: SF ile kilitli",
+"Apiksaban · 10 mg · PO · 7 gün 12 saatte bir, sonra 12 saatte bir 5 mg",
+"Alternatif: rivaroksaban · yemekle 15 mg · PO · 21 gün 12 saatte bir, sonra günde bir kez 20 mg",
+"Gebelik, ağır böbrek yetmezliği veya antifosfolipid sendromunda DOAK yerine: enoksaparin · 1 mg/kg · SC · 12 saatte bir (KrKl < 30 ml/dk ise 24 saatte bir) ve konsülte et",
+"Parasetamol · 1 g · PO · plöritik ağrı varsa 8 saatte bir. NSAİİ yok",
+"Lab: hemogram, kreatinin, karaciğer testleri, INR, troponin. Gebelik olasılığı varsa gebelik testi",
+"Taburculuktan önce: sPESI ___ (0 olmalı), sağ ventrikül disfonksiyonu yok, kanama riski yok, ilaçları elinde",
+"Haber ver: nabız > 110/dk, sistolik TA < 100 mmHg, SpO2 < %90, senkop, herhangi bir kanama"
+],
+"discharge": [
+"Tanı: pulmoner emboli (akciğerde pıhtı), düşük risk. sPESI ___",
+"Yapılanlar: BT ve kan tahlilleri. Kan sulandırıcıya başlandı: tarih ___, saat ___",
+"Evde tedavi: ___ tarihine kadar (7 gün) 12 saatte bir apiksaban 10 mg, sonra en az 3 ay 12 saatte bir 5 mg",
+"Asla doz atlamayın. Doktorunuz söylemedikçe aspirin, ibuprofen veya benzeri ilaçlar almayın",
+"Şu durumlarda hemen acile başvurun: artan nefes darlığı, bayılma, göğüs ağrısı, kan kusma veya kanlı öksürük, siyah dışkı ya da başınıza darbe alma",
+"Kan sulandırıcı kullandığınızı her doktora ve diş hekimine söyleyin. Gebelik ihtimaliniz varsa bize hemen bildirin",
+"Kontrol: ___ gün içinde telefon veya muayene (tercihen 7 gün içinde) ve 3. ayda uzman"
+],
+"card": "024"
+},
+{
+"id": "h10",
+"t": "Düşük tehdidi, stabil",
+"sp": "gine",
+"orders": [
+"Diyet: USG gebeliğin rahim içinde olduğunu doğrulayana kadar oral kapalı, sonra normal",
+"Monitörizasyon: 30 dk'da bir TA ve nabız. Ped say",
+"Damar yolu: kanama adetten fazlaysa bir yol",
+"Parasetamol · 1 g · PO · ağrı varsa 8 saatte bir. NSAİİ yok",
+"İntrauterin gebelik doğrulandıysa, kanama ve düşük öyküsü varsa: mikronize progesteron · 400 mg · vajinal · 12 saatte bir, kalp atımı doğrulanırsa 16. hafta tamamlanana kadar",
+"Tetkik: transvajinal USG, kantitatif hCG, hemogram, kan grubu ve Rh",
+"Rh negatifse: gebelik haftasına ve yerel protokole göre anti-D immünoglobulin. 12 haftadan önce kılavuzlar farklıdır",
+"Spekulum muayenesi: kanamanın kaynağı ve miktarı, serviks açık veya kapalı: ___",
+"Haber ver: 2 saat boyunca saatte 2'den fazla ped dolması, sistolik TA < 100 mmHg, nabız > 100/dk, şiddetli veya tek taraflı ağrı, senkop, rahim içinde gebelik görülmemesi"
+],
+"discharge": [
+"Tanı: ___ haftalık gebelikte düşük tehdidi. Kan grubu ___ Rh ___",
+"Yapılanlar: USG'de rahim içinde gebelik görüldü, kalp atımı: ___. hCG: ___. Anti-D yapıldı: ___",
+"Evde tedavi: ağrı olursa 8 saatte bir parasetamol 1 g. Progesteron: ___. Günde bir kez folik asit 0,4 mg",
+"Kesin yatak istirahati düşüğü önlemez. Yanlış bir şey yapmadınız, normal aktivite güvenlidir",
+"Şu durumlarda hemen acile başvurun: 2 saat boyunca saatte 2'den fazla ped doluyorsa, bayılırsanız, şiddetli karın veya omuz ağrınız ya da ateşiniz olursa",
+"Kontrol: ___ gün içinde kadın doğum ve USG tekrarı (7-14)"
+],
+"card": "169"
+},
+{
+"id": "h11",
+"t": "Anafilaksi, düzelmiş, gözlemde",
+"sp": "shock",
+"orders": [
+"Diyet: 2 saat oral kapalı, sonra hafif. Tetikleyiciden kaçın: ___",
+"Pozisyon: sırtüstü, bacaklar yukarıda. Stabil olana kadar ayağa kaldırma, yürütme",
+"Monitörizasyon: sürekli EKG, SpO2 ve TA 1 saat 15 dk'da bir, sonra 30 dk'da bir. ≥ 6 saat gözle (ağırsa, 2 veya daha fazla doz adrenalin aldıysa, astım veya bifazik reaksiyon öyküsü varsa ≥ 12 saat)",
+"Damar yolu: bir geniş yol",
+"Semptomlar dönerse: adrenalin 1 mg/ml · 0,5 mg (0,5 ml) · uyluk dış yüzüne IM · hemen, 5 dk'da bir tekrarla. Hasta başında bulundur",
+"Hipotansiyon varsa: %0,9 NaCl veya dengeli kristaloid · 500-1000 ml · IV · hızlı, bir kez ve yeniden değerlendir",
+"Kaşıntı veya ürtiker varsa: setirizin · 10 mg · PO · günde bir kez. Asla adrenalinin yerine değil",
+"Astım varsa: salbutamol · 2,5-5 mg nebülize · inhale ve prednizolon · 50 mg · PO · bir kez",
+"Lab: varsa triptaz, en kısa sürede, ideali 2 saat içinde, en geç 4. saatte",
+"Haber ver: ses kısıklığı, stridor, wheezing, kusma, baş dönmesi, sistolik TA < 90 mmHg"
+],
+"discharge": [
+"Tanı: anafilaksi. Şüpheli tetikleyici: ___",
+"Yapılanlar: ___ doz adrenalin ve belirtiler geri dönmeden ___ saat gözlem",
+"Evde tedavi: kaşıntı olursa ___ gün günde bir kez setirizin 10 mg",
+"Adrenalin otoenjektörü 0,3 mg: yanınızda her zaman 2 adet taşıyın. Nefes darlığı, boğazda şişme, baş dönmesi veya tekrarlayan kusma olursa: uyluğunuzun dış yüzüne uygulayın, uzanın ve ambulans çağırın",
+"Eğitim cihazıyla uygulama yapıldı: ___. Uzmana görünene kadar bir daha asla ___ yemeyin, almayın, dokunmayın",
+"Şu durumlarda hemen acile başvurun: hafif bile olsa herhangi bir belirti geri dönerse. 72 saat içinde olabilir",
+"Kontrol: ___ hafta içinde alerji uzmanı"
+],
+"card": "037"
+},
+{
+"id": "h12",
+"t": "Akut perikardit, düşük risk",
+"sp": "cardio",
+"orders": [
+"Diyet: normal",
+"Aktivite: istirahat. Egzersiz yok",
+"Monitörizasyon: 4-6 saat sürekli EKG, saatlik TA",
+"Damar yolu: SF ile kilitli",
+"İbuprofen · yemekle 600 mg · PO · 8 saatte bir. Alternatif: aspirin · 750-1000 mg · PO · 8 saatte bir (miyokard infarktüsü sonrasında tercih edilir)",
+"Kolşisin · ≥ 70 kg ise 12 saatte bir 0,5 mg, < 70 kg ise 24 saatte bir 0,5 mg · PO · yükleme dozu yok. Ağır böbrek yetmezliğinde ve klaritromisinle kaçın",
+"Omeprazol · 20 mg · PO · 24 saatte bir",
+"Tetkik: EKG, troponin, CRP, hemogram, kreatinin, akciğer grafisi, ekokardiyografi",
+"Haber ver: ateş > 38 °C, sistolik TA < 100 mmHg, juguler venöz dolgunluk, dispne, troponin yüksekliği, efüzyon > 20 mm"
+],
+"discharge": [
+"Tanı: akut perikardit (kalp zarı iltihabı), düşük risk",
+"Yapılanlar: EKG, kan tahlilleri ve ekokardiyografi. Efüzyon: ___",
+"Evde tedavi: 1-2 hafta 8 saatte bir yemekle ibuprofen 600 mg, sonra dozu doktorunuzun söylediği gibi azaltın. Günde bir kez omeprazol 20 mg",
+"3 ay boyunca ___ saatte bir kolşisin 0,5 mg. Tekrarlamayı önler. Şiddetli ishal olursa kesin ve arayın",
+"Doktorunuz izin verene kadar spor veya ağır efor yapmayın; genellikle en az 4 hafta ve tetkikler normalken",
+"Şu durumlarda hemen acile başvurun: nefes darlığı, bayılma, 38 °C üzerinde ateş veya 7 günde düzelmeyen ağrı",
+"Kontrol: CRP ile ___ gün içinde kardiyoloji (tercihen 7)"
+],
+"card": "017"
+},
+{
+"id": "h13",
+"t": "Ağır hipoglisemi, düzelmiş",
+"sp": "endo",
+"orders": [
+"Diyet: uyanık olup yutabildiği anda 15-20 g hızlı şeker, sonra nişastalı tam öğün",
+"Monitörizasyon: iki kez > 100 mg/dL [5,6 mmol/L] olana dek 15 dk'da bir parmak ucu kan şekeri, sonra 4 saat saatlik. Uzun etkili insülinde daha uzun",
+"Damar yolu: sağlam bir yol. Taburculuktan önce çıkarma",
+"Kan şekeri < 70 mg/dL [3,9 mmol/L] ve yutamıyorsa: dekstroz · 25 g (%10'luktan 250 ml veya %50'likten 50 ml) · IV · 10-15 dk'da, gerekirse tekrarla",
+"Damar yolu yoksa: glukagon · 1 mg · IM · bir kez",
+"Malnütrisyon veya alkol: tiamin · 200-300 mg · 100 ml içinde 30 dk'da IV · bir kez, dekstrozu geciktirme",
+"Neden sülfonilüre ise: oktreotid · 50 mcg · SC · 6-8 saatte bir, %10 dekstroz infüzyonu ve ≥ 24 saat yatış",
+"Şimdi kes: ___ (sorumlu insülin veya tablet). Yeniden başlamadan dozu ayarla",
+"Lab: kreatinin, elektrolitler, karaciğer testleri, hemogram. Enfeksiyon, doz aşımı, atlanan öğün ara",
+"Haber ver: yeniden kan şekeri < 70 mg/dL [3,9 mmol/L], uykuya eğilim, nöbet, nörolojik defisit"
+],
+"discharge": [
+"Tanı: ağır hipoglisemi (düşük kan şekeri). En düşük değer ___ , taburculukta ___",
+"Yapılanlar: damardan şeker ve ___ saat gözlem. Olası neden: ___",
+"Evde tedavi, yeni doz: insülin veya tablet ___, doz ___. Kesilen: ___",
+"Önümüzdeki ___ gün kan şekerinizi her öğünden önce, yatarken ve araç kullanmadan önce ölçün. Öğün atlamayın, alkol almayın",
+"70 mg/dL [3,9 mmol/L] altındaysa: 3-4 glukoz tableti veya yarım bardak meyve suyu, 15 dakika sonra yeniden ölçün, hâlâ düşükse tekrarlayın. Sonra yemek yiyin",
+"Şu durumlarda hemen acile başvurun: 3 denemeden sonra yükselmezse veya bilinç bulanıklığı, bayılma ya da nöbet olursa. Uyanık değilseniz yakınlarınız ağzınızdan yiyecek veya içecek vermemelidir",
+"Kontrol: ___ gün içinde diyabet doktorunuz (tercihen 7 gün içinde). Evde glukagon: ___"
+],
+"card": "061"
+},
+{
+"id": "h14",
+"t": "Alkol yoksunluğu, hafif-orta",
+"sp": "toxi",
+"orders": [
+"Diyet: normal, ağızdan sıvı. Uykuya eğilimliyse oral kapalı",
+"Ortam: sessiz, iyi aydınlatılmış oda. Düşme önlemleri",
+"Monitörizasyon: iki kez < 10 olana dek saatlik vital bulgular, SpO2 ve CIWA-Ar, sonra 4 saatte bir",
+"Damar yolu: bir yol",
+"Diazepam · 10 mg · PO · CIWA-Ar ≥ 10 oldukça saatte bir. Her dozdan önce yeniden değerlendir, uykuya eğilimliyse verme",
+"İleri yaş, siroz veya solunum hastalığı: lorazepam · 1-2 mg · PO veya IV · diazepam yerine",
+"Tiamin · 100 ml %0,9 NaCl içinde 200-300 mg · 30 dk'da IV · günde bir kez. Konfüzyon, ataksi veya göz bulgusu varsa: 8 saatte bir 500 mg",
+"Magnezyum sülfat · 100 ml içinde 2 g · 1 saatte IV · düşükse. Potasyum < 3,5 mEq/L ise yerine koy",
+"Lab: kan şekeri, elektrolitler, magnezyum, fosfat, kreatinin, karaciğer testleri, hemogram, INR. Travma, fokal bulgu veya ilk nöbette beyin BT",
+"Haber ver: CIWA-Ar ≥ 19, nöbet, konfüzyonla halüsinasyon, ateş > 38 °C, nabız > 120/dk, 4 saatte 40 mg'dan fazla diazepam"
+],
+"discharge": [
+"Tanı: alkol yoksunluğu, hafif-orta. Son CIWA-Ar: ___. Son içki: ___",
+"Yapılanlar: toplam ___ mg diazepam, tiamin ve ___ saat gözlem",
+"Evde tedavi: günde bir kez tiamin 100 mg. Yatıştırıcı, yalnızca reçete edildiyse, her gün bir yakınınız tarafından verilir: ___",
+"Yatıştırıcı alırken alkol içmeyin ve araç kullanmayın. İkisi birlikte solunumunuzu durdurabilir",
+"Şu durumlarda hemen acile başvurun: nöbet, bilinç bulanıklığı, olmayan şeyleri görme veya duyma, ateş, tekrarlayan kusma ya da kendinize zarar verme düşünceleri",
+"Yanınızda kalacak kişi: ___",
+"Kontrol: ___ gün içinde bağımlılık polikliniği veya aile hekimi (ilk 3-5 gün her gün temas)"
+],
+"card": "139"
+},
+{
+"id": "h15",
+"t": "Renal kolik, komplike olmayan",
+"sp": "renal",
+"orders": [
+"Diyet: normal, susadıkça içsin. Zorla sıvı yarar sağlamaz",
+"Monitörizasyon: 30. dk ve 1. saatte ağrı 0-10, ateş, TA ve idrar çıkışı",
+"Damar yolu: SF ile kilitli",
+"Ketorolak · 30 mg (≥ 65 yaş veya < 50 kg ise 15 mg) · en az 15 sn'de IV · bir kez, 6 saatte bir tekrarlanabilir, maksimum günde 90 mg (≥ 65 yaş veya < 50 kg ise 60 mg). Böbrek yetmezliği, aktif ülser, antikoagülan veya gebelikte verme",
+"Parasetamol · 1 g · 15 dk'da IV · 8 saatte bir",
+"30. dk'da ağrı > 6 ise: morfin · 0,05-0,1 mg/kg · 5 dk'da IV · 15 dk sonra tekrarlanabilir",
+"Ondansetron · 4 mg · 2-5 dk'da IV · kusma varsa 8 saatte bir",
+"Tetkik: tam idrar tahlili, kreatinin, hemogram, gebelik testi. Enfeksiyon bulgusu varsa idrar kültürü",
+"Görüntüleme: USG veya düşük doz BT. 50 yaş üzerinde: aorta bak",
+"Haber ver: ateş ≥ 38 °C, idrar çıkışı yok, tek böbrek, 2. saatte kontrol edilemeyen ağrı, hipotansiyon"
+],
+"discharge": [
+"Tanı: renal kolik (böbrek taşı ağrısı). Taş ___ mm, yeri: ___. Kreatinin ___",
+"Yapılanlar: ağrı tedavisi, idrar ve kan tahlilleri, görüntüleme: ___",
+"Evde tedavi: ___ gün 8 saatte bir yemekle ibuprofen 400-600 mg (en fazla 5-7). Gerekirse 8 saatte bir parasetamol 1 g ekleyin",
+"Tamsulosin 0,4 mg günde bir kez, en fazla 4 hafta, yalnızca reçete edildiyse (alt üreterde 5 mm'den büyük taş): ___. Ayağa kalkarken baş dönmesi yapabilir",
+"İdrarınızı süzün ve taşı analiz için saklayın",
+"Şu durumlarda hemen acile başvurun: ateş veya titreme, idrar yapamama, ilaç almanızı engelleyen kusma ya da geçmeyen ağrı",
+"Kontrol: taşın düştüğünü doğrulamak için görüntülemeyle ___ gün içinde üroloji (tercihen 7-14)"
+],
+"card": "069"
+},
+{
+"id": "h16",
+"t": "Kadında komplike olmayan sistit",
+"sp": "infecto",
+"orders": [
+"Diyet: normal, ağızdan sıvı",
+"Monitörizasyon: bir kez vital bulgular. Ateş < 38 °C olmalı",
+"Damar yolu: gerekmez",
+"Muayene: kostovertebral açı hassasiyeti yok, vajinal akıntı yok. Gebelik olasılığı varsa gebelik testi",
+"Nitrofurantoin (makrokristal/monohidrat) · 100 mg · PO · 5 gün 12 saatte bir. KrKl < 30-45 ml/dk ise veya piyelonefrit şüphesinde verme",
+"Alternatif: fosfomisin trometamol · 3 g · PO · tek doz, aç karnına",
+"İbuprofen · 400 mg · PO · ağrı varsa 8 saatte bir, 2-3 gün",
+"Tetkik: şüphede idrar stripi. İdrar kültürü yalnızca gebelik, tekrarlama, tedavi başarısızlığı veya direnç riskinde",
+"Haber ver: ateş, kusma, yan ağrısı, gebelik, idrar retansiyonu"
+],
+"discharge": [
+"Tanı: komplike olmayan sistit (mesane enfeksiyonu)",
+"Yapılanlar: muayene ve ___. Kültür gönderildi: ___",
+"Evde tedavi: ___, doz ___, ___ gün, ___ saatte bir. Kendinizi iyi hissetseniz de bitirin",
+"Normal miktarda sıvı için. Nitrofurantoin yemekle alınır ve idrarı kahverengi yapabilir, zararsızdır",
+"Şu durumlarda hemen acile başvurun: ateş veya titreme, sırt ağrısı, kusma, gebelik veya gebelik şüphesi",
+"Kontrol: 2-3 günde düzelme olmazsa veya 2 hafta içinde tekrarlarsa aile hekimi. İyiyseniz idrar tahlili gerekmez"
+],
+"card": "077"
+},
+{
+"id": "h17",
+"t": "Piyelonefrit, gözlem ve erken taburculuk",
+"sp": "infecto",
+"orders": [
+"Diyet: tolere ettiği kadar normal",
+"Monitörizasyon: saatlik ateş, TA, nabız ve solunum sayısı. Gelişte ve taburculuktan önce NEWS2",
+"Damar yolu: bir yol",
+"Seftriakson · 100 ml %0,9 NaCl içinde 1-2 g · 30 dk'da IV · şimdi tek doz, yatarsa 24 saatte bir",
+"Dengeli kristaloid · 1000 ml · IV · kusma veya dehidratasyon varsa 2 saatte",
+"Parasetamol · 1 g · PO veya IV · 8 saatte bir",
+"Ondansetron · 4 mg · 2-5 dk'da IV · kusma varsa 8 saatte bir",
+"Tetkik: tam idrar tahlili, antibiyotikten önce idrar kültürü, hemogram, kreatinin, elektrolitler, gebelik testi. Sepsis şüphesinde laktat ve kan kültürü",
+"Bugün USG: kolik, taş, böbrek yetmezliği, tek böbrek, erkek veya 48-72 saatte düzelme yoksa",
+"Haber ver: sistolik TA < 100 mmHg, laktat > 2 mmol/L, gebelik, obstrüksiyon, oral tedavi alamama"
+],
+"discharge": [
+"Tanı: piyelonefrit (böbrek enfeksiyonu), tıkanıklık yok",
+"Yapılanlar: idrar kültürü gönderildi: ___, seftriakson ___ g IV. Kültür sonucunu takip edecek kişi: ___",
+"Evde tedavi (yerel dirence göre seç): 7 gün 12 saatte bir siprofloksasin 500 mg veya ___, ___ saatte bir, ___ gün",
+"Ateş veya ağrı olursa 8 saatte bir parasetamol 1 g. Ateş 48-72 saat sürebilir",
+"Şu durumlarda hemen acile başvurun: 3 günlük antibiyotiğe rağmen ateş, ilacı almanızı engelleyen kusma, bayılma, bilinç bulanıklığı veya idrarda azalma",
+"Siprofloksasin kullanırken tendon ağrısı hissederseniz ilacı kesin ve bizi arayın",
+"Kontrol: kültür sonucuyla ___ gün içinde aile hekimi (tercihen 2-3)"
+],
+"card": "078"
+},
+{
+"id": "h18",
+"t": "Selülit, pürülan olmayan",
+"sp": "infecto",
+"orders": [
+"Diyet: normal",
+"Pozisyon: etkilenen ekstremite yukarıda. Kızarıklığın sınırını kalemle çiz, tarih ve saat yaz",
+"Monitörizasyon: 4 saatte bir ateş, nabız ve TA. Ağrıyı cildin görünümüyle karşılaştır",
+"Damar yolu: yalnızca sistemik bulgu varsa veya oral tedavi mümkün değilse",
+"Hafif: sefaleksin · 500 mg · PO · 5 gün 6 saatte bir",
+"Sistemik bulgu varsa: sefazolin · 1-2 g · 5 dk'da IV veya 50 ml içinde 30 dk'da · 8 saatte bir",
+"Ağır penisilin alerjisi: klindamisin · 6-8 saatte bir 300-450 mg PO veya 8 saatte bir 600 mg IV",
+"Pü, apse veya MRSA riski: drene et ve trimetoprim-sülfametoksazol ekle · 160/800 mg · PO · 12 saatte bir",
+"Parasetamol · 1 g · PO · 8 saatte bir. Tetkik yalnızca sistemik bulgu varsa: hemogram, kreatinin, sodyum, CRP, kan şekeri",
+"Haber ver: orantısız ağrı, bül, mor cilt, krepitasyon, hipotansiyon, konfüzyon, saatler içinde çizgiyi aşan yayılım"
+],
+"discharge": [
+"Tanı: selülit (cilt enfeksiyonu), yeri: ___",
+"Yapılanlar: muayene, sınır çizildi: tarih ___, saat ___, ilk antibiyotik dozu verildi",
+"Evde tedavi: 5 gün 6 saatte bir sefaleksin 500 mg veya ___. Düzelmezse uzatılabilir",
+"Etkilenen kolu veya bacağı yukarıda tutun. Kızarıklık ilk 24-48 saatte biraz büyüyebilir",
+"Şu durumlarda hemen acile başvurun: çok şiddetli ağrı, su toplaması, siyah veya mor cilt, titremeyle ateş ya da 48 saatten sonra çizgiyi belirgin aşan kızarıklık",
+"Kontrol: ___ gün içinde muayene (tercihen 48-72 saat). Tekrarlamaması için parmak arası çatlakları ve cilt kuruluğunu tedavi edin"
+],
+"card": "079"
+},
+{
+"id": "h19",
+"t": "Hafif dehidratasyonlu akut gastroenterit",
+"sp": "gastro",
+"orders": [
+"Diyet: küçük yudumlarla oral rehidratasyon sıvısı, her sulu dışkıdan sonra 200-400 ml. Tolere edince hafif gıda",
+"Monitörizasyon: yatarak ve ayakta TA, nabız, idrar çıkışı. Dışkı sayısı",
+"Damar yolu: yalnızca oral yol başarısızsa veya orta-ağır dehidratasyonda",
+"Gerekirse: dengeli kristaloid (Ringer laktat) · 1000 ml · IV · 1-2 saatte, sonra yeniden değerlendir. Kalp veya böbrek yetmezliğinde daha yavaş",
+"Ondansetron · 4-8 mg · PO veya 2-5 dk'da IV · kusma varsa 8 saatte bir. Uzun QT'de verme",
+"Loperamid · 4 mg, sonra her sulu dışkıdan sonra 2 mg, maksimum günde 16 mg · PO · yalnızca ateş veya kan yoksa",
+"Antibiyotik yalnızca ateşli dizanteri, sepsis veya ağır turist ishalinde: azitromisin · tek doz 1 g veya 3 gün 24 saatte bir 500 mg · PO",
+"Lab yalnızca ağır, yaşlı veya immünsüprese hastada: kreatinin, elektrolitler, kan şekeri, hemogram. Kan, ateş, yakında antibiyotik kullanımı veya > 7 gün sürerse dışkı testi",
+"Dehidrateyken ara ver: ADE inhibitörü, diüretik, metformin, SGLT2 inhibitörü, NSAİİ",
+"Haber ver: sürekli karın ağrısı, dışkıda kan, sistolik TA < 100 mmHg, konfüzyon, 6 saattir idrar yok"
+],
+"discharge": [
+"Tanı: akut gastroenterit, hafif sıvı kaybı",
+"Yapılanlar: ___ ile sıvı tedavisi ve kusma tedavisi. Taburculuktan önce ağızdan sıvı alabildiniz",
+"Evde tedavi: her sulu dışkıdan sonra oral rehidratasyon sıvısı. Tolere ettiğinizi yiyin, alkolden kaçının. Kusma olursa ___, ___ saatte bir",
+"Normal yiyip içene kadar ara verilecek ilaçlar: ___",
+"Ellerinizi sabunla yıkayın. Son ishal veya kusmadan sonra 48 saat başkalarına yemek hazırlamayın",
+"Şu durumlarda hemen acile başvurun: dışkıda veya kusmukta kan, sürekli karın ağrısı, 2 günden uzun süren 38,5 °C üzeri ateş, bayılma veya 8 saattir idrar yapamama",
+"Kontrol: ishal 7 günden uzun sürerse ___ gün içinde aile hekimi"
+],
+"card": "092"
+},
+{
+"id": "h20",
+"t": "Üst GİS kanaması, varis dışı, yatış",
+"sp": "gastro",
+"orders": [
+"Diyet: endoskopiye kadar oral kapalı",
+"Monitörizasyon: sürekli EKG ve SpO2, stabil olana kadar 15 dk'da bir TA ve nabız, sonra saatlik. İdrar çıkışı",
+"Damar yolu: iki geniş yol (16-18 G). Hipotansifse 250-500 ml dengeli kristaloid bolusları",
+"Pantoprazol · 80 mg · 5 dk'da IV · bir kez, sonra 12 saatte bir 40 mg",
+"Eritromisin · 100 ml %0,9 NaCl içinde 250 mg · 30 dk'da IV · bir kez, endoskopiden 30-90 dk önce. QT'ye bak",
+"Hemoglobin < 7 g/dL ise eritrosit (kardiyovasküler hastalıkta < 8 g/dL). Masif kanamada bekleme",
+"Ara ver: NSAİİ, antikoagülan. Sekonder korumada aspirin: kesme veya endoskopiden sonra erken başla. Yeni stentte kardiyolojiye danışmadan ikili antiagreganı kesme",
+"Lab: hemogram, kan grubu ve cross-match, INR, üre, kreatinin, elektrolitler, karaciğer testleri. 6 saatte bir hemoglobin. Glasgow-Blatchford: ___",
+"Resüsitasyondan sonra, gelişten itibaren 24 saat içinde endoskopi. İstenen saat: ___",
+"Haber ver: taze hematemez, sistolik TA < 100 mmHg, nabız > 110/dk, hemoglobinde ≥ 2 g/dL düşüş, uykuya eğilim"
+],
+"discharge": [
+"Tanı: üst sindirim sistemi kanaması. Endoskopi: ___. Taburculukta hemoglobin ___ g/dL",
+"Yapılanlar: endoskopi: ___, tedavi ___, ___ ünite kan verildi. Helicobacter pylori: ___",
+"Evde tedavi: ___ (mide koruyucu) ___ mg, ___ saatte bir, ___ hafta",
+"Aspirin veya kan sulandırıcı: ___ ilacına başlama tarihi ___. Asla ibuprofen, diklofenak veya naproksen almayın",
+"Şu durumlarda hemen acile başvurun: kan veya kahve telvesi gibi kusma, siyah veya kanlı dışkı, bayılma ya da göğüs ağrısı",
+"Alkol ve sigaradan kaçının",
+"Kontrol: ___ gün içinde hemogramla gastroenteroloji ve biyopsi sonucunun alınması"
+],
+"card": "088"
+},
+{
+"id": "h21",
+"t": "Hafif akut pankreatit",
+"sp": "gastro",
+"orders": [
+"Diyet: tolere eder etmez, 24 saat içinde oral yağsız diyet. Yalnızca kusma varsa oral kapalı",
+"Monitörizasyon: 4 saatte bir TA, nabız, SpO2 ve idrar çıkışı. Hedef idrar > 0,5 ml/kg/sa. 12 saatte bir SIRS",
+"Damar yolu: bir geniş yol",
+"Ringer laktat · yalnızca hipovolemikse 2 saatte 10 ml/kg bolus, sonra 1,5 ml/kg/sa · IV · 12, 24 ve 48. saatte yeniden değerlendir, içmeye başlayınca kes",
+"Parasetamol · 1 g · 15 dk'da IV · 8 saatte bir",
+"Morfin · 0,05-0,1 mg/kg · 5 dk'da IV · ağrı > 4 ise 4 saatte bir",
+"Ondansetron · 4 mg · 2-5 dk'da IV · bulantı varsa 8 saatte bir",
+"Profilaktik antibiyotik yok. Enoksaparin · 40 mg · SC · hareketliliği azalmışsa 24 saatte bir",
+"Tetkik: lipaz, karaciğer testleri, kalsiyum, trigliserid, kreatinin, üre, hematokrit, kan şekeri, batın USG. 12-24 saatte bir üre ve hematokrit. BT yalnızca şüphede veya 48-72 saatten sonra kötüleşirse",
+"Haber ver: SpO2 < %92, idrar < 0,5 ml/kg/sa, sistolik TA < 100 mmHg, sarılıkla ateş, konfüzyon"
+],
+"discharge": [
+"Tanı: hafif akut pankreatit. Neden: ___",
+"Yapılanlar: sıvı, ağrı tedavisi ve USG: ___. Ağrısız yemek yiyebiliyorsunuz",
+"Evde tedavi: ağrı olursa 8 saatte bir parasetamol 1 g. Az yağlı öğünler. Kesinlikle alkol yok",
+"Neden safra taşıysa: safra kesesi ameliyatı bu yatışta veya ___ tarihinde. Geciktirmeyin",
+"Şu durumlarda hemen acile başvurun: şiddetli karın ağrısı, tekrarlayan kusma, ateş, ciltte sararma veya nefes darlığı",
+"Kontrol: ___ gün içinde genel cerrahi veya gastroenteroloji (tercihen 7-14)"
+],
+"card": "091"
+},
+{
+"id": "h22",
+"t": "Akut divertikülit, komplike olmayan",
+"sp": "cirugia",
+"orders": [
+"Diyet: berrak sıvı, ağrı azaldıkça artır",
+"Monitörizasyon: 4 saatte bir ateş, nabız, TA ve batın muayenesi",
+"Damar yolu: SF ile kilitli",
+"Parasetamol · 1 g · PO veya IV · 8 saatte bir. NSAİİ'den ve mümkünse opioidden kaçın",
+"Dengeli kristaloid · 1000 ml · IV · içemiyorsa 4 saatte",
+"Sağlıklıysa ve BT'de komplikasyon yoksa rutin antibiyotik yok",
+"İmmünsüpresyon, kırılganlık, sistemik bulgu, CRP > 140 mg/L, lökosit > 15.000/mm³ veya uzun inflame segment varsa antibiyotik: amoksisilin-klavulanat · 875/125 mg · PO · 4-7 gün 8-12 saatte bir",
+"Penisilin alerjisi: siprofloksasin · 12 saatte bir 500 mg, metronidazolle birlikte · 8 saatte bir 500 mg · PO",
+"Tetkik: kontrastlı BT, hemogram, CRP, kreatinin, tam idrar tahlili, gebelik olasılığı varsa gebelik testi",
+"Haber ver: tahta karın, ateş > 38,5 °C, kusma, sistolik TA < 100 mmHg, BT'de apse veya serbest hava"
+],
+"discharge": [
+"Tanı: akut komplike olmayan divertikülit, BT ile doğrulandı",
+"Yapılanlar: BT, kan tahlilleri ve ağrı tedavisi. CRP: ___",
+"Evde tedavi: 8 saatte bir parasetamol 1 g. Antibiyotik: ___, ___ tarihine kadar veya gerekmedi: ___",
+"2-3 gün sıvı veya hafif gıda, sonra normal. Daha sonra lifi artırın. İbuprofen ve benzeri ilaçlardan kaçının",
+"Şu durumlarda hemen acile başvurun: ağrı artar veya tüm karna yayılırsa, 38 °C üzeri ateş, kusma, gaz veya dışkı çıkaramama ya da kanama",
+"Kontrol: ___ gün içinde muayene (tercihen 2-3). Yakında yapılmadıysa 6-8 haftada kolonoskopi"
+],
+"card": "166"
+},
+{
+"id": "h23",
+"t": "Geçici iskemik atak, yüksek risk",
+"sp": "neuro",
+"orders": [
+"Diyet: yutma testi yapılana kadar oral kapalı, sonra normal",
+"Monitörizasyon: ≥ 24 saat sürekli EKG, 4 saat saatlik TA ve nörolojik muayene, sonra 4 saatte bir",
+"Damar yolu: SF ile kilitli",
+"Önce: kanama olmayan beyin BT veya MR. Öncesinde antiagregan yok",
+"Aspirin · 300 mg · PO · bir kez, sonra 24 saatte bir 75-100 mg",
+"Klopidogrel · 300 mg · PO · bir kez, sonra 21 gün 24 saatte bir 75 mg. ABCD2 ≥ 4 ise, 24 saat içinde ve kardiyoembolik neden yoksa",
+"Atriyal fibrilasyon varsa: ikili antiagregan yerine antikoagülan. Zamanlamaya nörolojiyle karar ver",
+"Atorvastatin · 80 mg · PO · 24 saatte bir",
+"Tetkik: bugün boyun ve beyin BT veya MR anjiyografi, EKG, kan şekeri, hemogram, kreatinin, INR, lipidler, HbA1c, ekokardiyografi",
+"Haber ver: kısa süreli bile olsa yeni defisit (inme kodunu başlat), TA > 220/120 mmHg, kan şekeri < 70 mg/dL [3,9 mmol/L]"
+],
+"discharge": [
+"Tanı: geçici iskemik atak (inme habercisi). ABCD2 ___",
+"Yapılanlar: beyin görüntülemesi ___, boyun damarları ___, EKG ___",
+"Evde tedavi: günde bir kez aspirin ___ mg, ek olarak ___ tarihine kadar (21 gün) günde bir kez klopidogrel 75 mg, sonra yalnızca ___",
+"Günde bir kez atorvastatin ___ mg. Tansiyon ilacı: ___. Hiçbirini kendiliğinizden kesmeyin. Sigara içmeyin",
+"Şu durumlarda geçse bile hemen ambulans çağırın ve acile başvurun: yüzde kayma, kol veya bacakta güçsüzlük, konuşma güçlüğü, görme veya denge kaybı",
+"Uzman izin verene kadar araç kullanmayın. Yerel kurallara uyun",
+"Kontrol: ___ gün içinde nöroloji veya inme polikliniği (tercihen 7 gün içinde)"
+],
+"card": "103"
+},
+{
+"id": "h24",
+"t": "Migren atağı",
+"sp": "neuro",
+"orders": [
+"Diyet: tolere ettiği kadar normal",
+"Ortam: sessiz, karanlık oda",
+"Monitörizasyon: 30. dk, 1. ve 2. saatte ağrı 0-10. Bir kez TA",
+"Damar yolu: bir yol. Kusma varsa %0,9 NaCl · 500 ml · 1 saatte IV",
+"Metoklopramid · 50-100 ml %0,9 NaCl içinde 10 mg · 15 dk'da IV · bir kez, 6 saat sonra tekrarlanabilir, maksimum günde 30 mg",
+"Ketorolak · 30 mg (≥ 65 yaş veya < 50 kg ise 15 mg) · en az 15 sn'de IV · bir kez. Gebelik, ülser veya böbrek yetmezliğinde verme",
+"24 saattir triptan veya ergot almadıysa ve damar hastalığı ya da kontrolsüz hipertansiyonu yoksa: sumatriptan · 6 mg · SC · bir kez",
+"Tekrarı önlemek için: deksametazon · 10 mg · 5 dk'da IV · bir kez. Opioid yok",
+"Huzursuzluk veya distoni olursa: metoklopramidi kes ve difenhidramin ver · 25-50 mg · 2-5 dk'da IV",
+"Haber ver: ani başlangıç, ateş, ense sertliği, defisit, gebelik veya postpartum, yeni baş ağrısıyla yaş > 50, 2. saatte rahatlama yok"
+],
+"discharge": [
+"Tanı: migren atağı, alarm bulgusu yok. Gelişte ağrı ___ /10, taburculukta ___ /10",
+"Yapılanlar: muayene ve ___ ile damardan tedavi",
+"Sonraki atakta, ilk belirtide: ibuprofen 400-600 mg veya naproksen 500 mg. Reçete edildiyse: ___ mg ___, 2 saat sonra tekrarlanabilir, günde en fazla ___",
+"Ağrı kesiciyi ayda 10 günden fazla kullanmayın: daha çok baş ağrısı yapar",
+"Uyku yapan ilaç aldıysanız bugün araç kullanmayın",
+"Şu durumlarda hemen acile başvurun: hayatınızın en şiddetli baş ağrısı veya ani başlangıç, ateş, bilinç bulanıklığı, güçsüzlük, çift görme, bayılma ya da nöbet",
+"Kontrol: ___ gün içinde aile hekimi veya nöroloji. Baş ağrısı günlüğünüzü getirin"
+],
+"card": "108"
+},
+{
+"id": "h25",
+"t": "İlk nöbet, düzelmiş",
+"sp": "neuro",
+"orders": [
+"Diyet: tam uyanana kadar oral kapalı, sonra normal",
+"Güvenlik: yatak kenarlıkları yukarıda, uykuya eğilimliyse koma pozisyonu, aspiratör ve oksijen hazır",
+"Monitörizasyon: 1 saat 15 dk'da bir SpO2, GKS ve vital bulgular, sonra saatlik. ≥ 4-6 saat gözle",
+"Damar yolu: bir yol",
+"Yeni nöbet > 5 dk sürerse: lorazepam · 4 mg · 2 dk'da IV · 5 dk sonra bir kez tekrarlanabilir. Damar yolu yoksa: midazolam · 10 mg · IM · bir kez (≤ 40 kg ise 5 mg)",
+"İlk nöbetten sonra düzelmişse ve görüntüleme normalse uzun süreli antinöbet ilaç yok. Beyin lezyonu varsa nörolojiyle karar ver",
+"Lab: şimdi parmak ucu kan şekeri, sodyum, kalsiyum, magnezyum, kreatinin, hemogram, gebelik testi. Şüphede toksikoloji",
+"Tetkik: EKG (uzun QT, blok), acilde beyin BT, ___ gün içinde EEG",
+"Ateş, meningismus veya immünsüpresyon varsa BT'den sonra lomber ponksiyon",
+"Haber ver: yeni nöbet, 60 dk'da bazale dönmeyen GKS, defisit, ateş, şiddetli baş ağrısı"
+],
+"discharge": [
+"Tanı: ilk epileptik nöbet, düzelmiş. Olası tetikleyici: ___",
+"Yapılanlar: kan tahlilleri, EKG ve beyin görüntülemesi: ___",
+"Evde tedavi: şimdilik nöbet ilacı yok veya ___ mg ___, ___ saatte bir",
+"Nörolog izin verene kadar araç kullanmayın, yalnız yüzmeyin veya banyo yapmayın, yükseğe çıkmayın, makine kullanmayın. İyi uyuyun ve alkolden kaçının",
+"Tekrarlarsa yakınlarınız: sizi yan yatırsın, ağzınıza bir şey koymasın, süre tutsun ve 5 dakikadan uzun sürerse ambulans çağırsın",
+"Şu durumlarda hemen acile başvurun: yeni nöbet, şiddetli baş ağrısı, ateş, bilinç bulanıklığı veya güçsüzlük",
+"Kontrol: EEG ve MR ile ___ gün içinde nöroloji (tercihen 14 gün içinde)"
+],
+"card": "107"
+},
+{
+"id": "h26",
+"t": "Akut periferik vertigo",
+"sp": "neuro",
+"orders": [
+"Diyet: tolere ettiği kadar hafif",
+"Düşme önlemleri. Gözler sabit bir noktada",
+"Monitörizasyon: saatlik vital bulgular. Gelişte ve taburculuktan önce nörolojik muayene, yürüyüş ve nistagmus",
+"Damar yolu: yalnızca kusma varsa",
+"Dix-Hallpike pozitif pozisyonel vertigo: şimdi Epley manevrası, gerekirse tekrarla. Sedatif ilaç yok",
+"Kusmalı sürekli vertigo: dimenhidrinat · 50 mg · PO veya IM · 6-8 saatte bir, en fazla 3 gün",
+"Ondansetron · 4 mg · PO veya 2-5 dk'da IV · kusma varsa 8 saatte bir",
+"72 saat içinde vestibüler nörit: prednizolonu görüş · 50 mg · PO · 5 gün 24 saatte bir, sonra azaltarak kes. Yararı belirsiz",
+"Tetkik: parmak ucu kan şekeri, EKG. Santral bulgu varsa MR. Normal BT serebellar inmeyi dışlamaz",
+"Haber ver: desteksiz ayakta duramama, vertikal veya yön değiştiren nistagmus, sürekli vertigoda normal head impulse testi, baş ağrısı, diplopi, dizartri, yeni işitme kaybı"
+],
+"discharge": [
+"Tanı: periferik vertigo: pozisyonel, nörit veya ___",
+"Yapılanlar: inme bulgusu olmayan nörolojik muayene, yapılan manevra: ___. Taburculuktan önce yürüyebiliyorsunuz",
+"Evde tedavi: ___ mg ___, ___ saatte bir, en fazla 3 gün. Daha uzun kullanım iyileşmeyi geciktirir",
+"Mümkün olan en kısa sürede başınızı hareket ettirin ve yürüyün: iyileşmeyi hızlandırır. Yavaş kalkın. Baş dönmesi varken araç kullanmayın, yükseğe çıkmayın",
+"Şu durumlarda hemen acile başvurun: şiddetli baş ağrısı, çift görme, konuşma veya yutma güçlüğü, güçsüzlük, uyuşma, yürüyememe ya da ani işitme kaybı",
+"Kontrol: ___ gün içinde aile hekimi veya kulak burun boğaz uzmanı (tercihen 7 gün içinde)"
+],
+"card": "110"
+},
+{
+"id": "h27",
+"t": "Minör kafa travması, düşük risk",
+"sp": "trauma",
+"orders": [
+"Diyet: görüntüleme kararı verilene kadar oral kapalı, sonra hafif",
+"Monitörizasyon: 2 saat 30 dk'da bir GKS, pupil ve vital bulgular, sonra 4 saat saatlik",
+"Damar yolu: yalnızca kusma varsa veya başka yaralanmayla BT'de",
+"Kanada kafa BT kuralı: ___ kriter. Antikoagülan veya antiagregan: ___",
+"Parasetamol · 1 g · PO · 8 saatte bir. İlk 24-48 saat NSAİİ veya sedatif yok",
+"Ondansetron · 4 mg · PO veya IV · bulantı varsa bir kez. Tekrarlayan kusma → BT",
+"Yara: yıka, kapat, tetanoz aşısı · 0,5 ml · IM · zamanı geldiyse",
+"Boynu değerlendir: boyunluğu çıkarmadan önce Kanada C-omurga kuralı",
+"Tetkik: parmak ucu kan şekeri. Varfarin alıyorsa INR",
+"Haber ver: GKS'de ≥ 1 puan düşüş, ≥ 2 kez kusma, şiddetli baş ağrısı, nöbet, anizokori, defisit"
+],
+"discharge": [
+"Tanı: minör kafa travması. Taburculukta GKS 15. BT: ___",
+"Yapılanlar: ___ saat gözlem ve nörolojik muayene: normal",
+"Evde tedavi: baş ağrısı olursa 8 saatte bir parasetamol 1 g. 48 saat ibuprofen, ağrı için aspirin, alkol ve uyku ilacı yok. Her gün aspirin veya kan sulandırıcı kullanıyorsanız çıkmadan bize sorun",
+"24 saat yanınızda bir yetişkin kalmalı: ___. Uyuyabilirsiniz",
+"24-48 saat dinlenin, sonra aktiviteye kademeli dönün. Doktor izin verene kadar temas sporu yok. Hafif baş ağrısı veya yorgunluk günlerce sürebilir",
+"Şu durumlarda hemen acile başvurun: artan baş ağrısı, kusma, alışılmadık uyku hâli, bilinç bulanıklığı, nöbet, güçsüzlük, göz bebeklerinde eşitsizlik ya da burun veya kulaktan berrak sıvı gelmesi",
+"Kontrol: ___ gün içinde aile hekimi"
+],
+"card": "143"
+},
+{
+"id": "h28",
+"t": "Köpek, kedi veya insan ısırığı, derin yaralanma yok",
+"sp": "trauma",
+"orders": [
+"Diyet: normal",
+"Monitörizasyon: bir kez vital bulgular. Yaranın distalinde nabız, duyu ve tendonlar",
+"Damar yolu: oral tedavide gerekmez",
+"15 dk su ve sabunla yıka, sonra lokal anestezi altında ≥ 250-500 ml %0,9 NaCl ile irrige et",
+"El, delici, kedi, insan ısırığı veya > 12 saatlik yarayı sütüre etme. Yüz: yıkadıktan sonra gevşek kapatma",
+"Amoksisilin-klavulanat · 875/125 mg · PO · 3-5 gün 12 saatte bir. El, yüz, kedi, insan, delici yara veya immünsüpresyonda",
+"Penisilin alerjisi: doksisiklin · 12 saatte bir 100 mg, metronidazolle birlikte · 8 saatte bir 500 mg · PO. Gebelikte verme",
+"Tetanoz aşısı · 0,5 ml · IM · son doz > 5 yıl önceyse. Bilinmiyor veya < 3 doz: tetanoz immünoglobulini ekle · 250 IU · başka bölgeye IM",
+"Kuduz: hayvanı ve bölgeyi değerlendir. Endikeyse bugün aşı ve yara içine ve çevresine immünoglobulin 20 IU/kg (insan) veya 40 IU/kg (at). İnsan ısırığı: hepatit B ve HIV'i değerlendir",
+"El, eklem, ezilme veya diş kalıntısı şüphesinde grafi. Haber ver: eklem, tendon veya kemik tutulumu, yumruk yaralanması, enfeksiyon bulgusu"
+],
+"discharge": [
+"Tanı: ___ ısırığı, yeri: ___. Tarih ve saat: ___",
+"Yapılanlar: yıkama, kapatma: ___, tetanoz aşısı: ___, kuduz aşısı: ___",
+"Evde tedavi: ___ gün 12 saatte bir yemekle amoksisilin-klavulanat 875/125 mg veya ___",
+"Temiz, kuru ve yukarıda tutun. Pansumanı her gün değiştirin. Ağrı olursa 8 saatte bir parasetamol 1 g",
+"Hayvan 10 gün gözlem altında (köpek veya kedi): ___. Hastalanır, ölür veya kaybolursa aynı gün gelin. Sonraki kuduz dozları: ___",
+"Şu durumlarda hemen acile başvurun: artan kızarıklık, şişlik, iltihap akıntısı, ateş, kırmızı çizgiler veya parmaklarınızı oynatamama",
+"Kontrol: ___ gün içinde yara kontrolü (24-48 saat)"
+],
+"card": "155"
+},
+{
+"id": "h29",
+"t": "Pelvik inflamatuvar hastalık, ayaktan",
+"sp": "gine",
+"orders": [
+"Diyet: normal",
+"Monitörizasyon: acilde kaldığı sürece saatlik ateş, TA ve nabız",
+"Damar yolu: yalnızca kusma veya ateş varsa",
+"Tedaviden önce gebelik testi: ___",
+"Seftriakson · 500 mg (≥ 150 kg ise 1 g) · IM · tek doz",
+"Doksisiklin · 100 mg · PO · 14 gün 12 saatte bir",
+"Metronidazol · 500 mg · PO · 14 gün 12 saatte bir",
+"İbuprofen · yemekle 600 mg · PO · 8 saatte bir. Ondansetron · 4 mg · PO · bulantı varsa 8 saatte bir",
+"Tetkik: klamidya ve gonore nükleik asit testi, HIV, sifiliz, hepatit B, hemogram, CRP, tam idrar tahlili; kitle, şiddetli ağrı veya şüphede pelvik USG",
+"Haber ver: pozitif gebelik testi, ateş > 38,5 °C, kusma, tahta karın, adneksiyal kitle. Bu hastalar yatırılır"
+],
+"discharge": [
+"Tanı: pelvik inflamatuvar hastalık (rahim ve yumurtalık çevresi enfeksiyonu), hafif-orta",
+"Yapılanlar: muayene, testler gönderildi: ___, seftriakson ___ mg IM",
+"Evde tedavi: 14 gün 12 saatte bir doksisiklin 100 mg ve 12 saatte bir metronidazol 500 mg, yemekle ve bir bardak dolusu suyla. Yoğun güneşten kaçının",
+"Siz ve partneriniz tedaviyi bitirene kadar cinsel ilişki yok. Son 60 gündeki partnerlerin de tedavisi gerekir",
+"Rahim içi aracınız varsa 48-72 saatte düzelirseniz yerinde kalabilir",
+"Şu durumlarda hemen acile başvurun: artan ağrı, ateş, tabletleri almanızı engelleyen kusma, bayılma veya adet gecikmesi",
+"Kontrol: ___ gün içinde muayene (72 saat içinde olmalı). 3 ay sonra klamidya ve gonore testini tekrarlayın"
+],
+"card": "178"
+},
+{
+"id": "h30",
+"t": "Omuz çıkığı, redükte edilmiş",
+"sp": "trauma",
+"orders": [
+"Diyet: redüksiyona kadar oral kapalı, sonra normal",
+"Pozisyon: kol en rahat pozisyonda desteklenir",
+"Redüksiyondan önce ve sonra: radial nabız, el hareketi, deltoid üzerinde duyu (aksiller sinir): ___",
+"Monitörizasyon: sedasyonda sürekli EKG, SpO2, varsa kapnografi ve 5 dk'da bir TA, sonra tam uyanana kadar 15 dk'da bir",
+"Damar yolu: bir yol. Hasta başında oksijen ve hava yolu ekipmanı",
+"Lidokain %1 · 20 ml (200 mg, maksimum 4,5 mg/kg) · intraartiküler · bir kez, 15 dk bekle. Sedasyonsuz ilk seçenek",
+"Sedasyon gerekirse: propofol · 0,5-1 mg/kg · 1-3 dk'da IV · sonra 3-5 dk'da bir 0,25-0,5 mg/kg. Yaşlıda yarıya indir. Hava yolu için ikinci hekim",
+"Parasetamol · 1 g · PO veya IV · 8 saatte bir",
+"Redüksiyondan önce (travmasız tipik tekrarlama hariç) ve sonra mutlaka 2 yönlü grafi",
+"Haber ver: nabız yok, yeni uyuşma veya güçsüzlük, humerus boyun kırığı, 2 denemede redükte edilememe, SpO2 < %92"
+],
+"discharge": [
+"Tanı: ___ omuz çıkığı, taraf ___, kaçıncı çıkık: ___",
+"Yapılanlar: redüksiyon tarihi ___, saati ___, sonrasında grafi: ___. Nabız ve duyu: ___",
+"Evde tedavi: ___ hafta kol askısı (genellikle 1-3). 8 saatte bir parasetamol 1 g, kullanabiliyorsanız ek olarak en fazla 5 gün 8 saatte bir yemekle ibuprofen 400 mg",
+"Bugünden itibaren parmak, el bileği ve dirseğinizi günde birkaç kez hareket ettirin. Kontrole kadar kolunuzu yana kaldırmayın, dışa çevirmeyin",
+"Askıyla ve sedasyondan sonraki 24 saat içinde araç kullanmayın",
+"Şu durumlarda hemen acile başvurun: omuz yeniden çıkarsa, el soğuk, soluk veya uyuşuksa, parmaklarınızı oynatamıyorsanız ya da ağrı çok artarsa",
+"Kontrol: rehabilitasyona başlamak için ___ gün içinde ortopedi (tercihen 7 gün içinde)"
+],
+"card": "153"
+}
+]

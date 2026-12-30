@@ -1,0 +1,1202 @@
+[
+{
+"id": "d076",
+"n": "Cetirizină",
+"alt": "",
+"c": "resp",
+"amp": "Comprimat 10 mg",
+"use": "Urticarie, rinită alergică, simptome cutanate după anafilaxie",
+"dose": [
+"10 mg p.o. o dată pe zi; 5 mg în insuficiența renală"
+],
+"dil": "P.o.",
+"rate": "",
+"max": "10 mg/zi (specialiștii folosesc doze mai mari în urticarie)",
+"warn": "Nu tratează calea aeriană, respirația sau șocul: pentru asta e adrenalina. Poate da somnolență."
+},
+{
+"id": "d077",
+"n": "Ceftriaxonă",
+"alt": "",
+"c": "infect",
+"amp": "Flacon pulbere 1 g",
+"use": "Pneumonie, pielonefrită, meningită, sepsis, infecție abdominală",
+"dose": [
+"Uzual: 1-2 g i.v. la 24 h",
+"Meningită: 2 g i.v. la 12 h",
+"Gonoree: 500 mg-1 g i.m. doză unică"
+],
+"dil": "1-2 g în 100 ml NaCl 0,9%",
+"rate": "În 30 min",
+"max": "4 g/zi",
+"warn": "Nu amesteca cu soluții cu calciu, precum Ringer lactat. Nu acoperă Pseudomonas, enterococul sau Listeria."
+},
+{
+"id": "d078",
+"n": "Cefazolină",
+"alt": "",
+"c": "infect",
+"amp": "Flacon pulbere 1 g",
+"use": "Celulită, fractură deschisă, profilaxie chirurgicală",
+"dose": [
+"Celulită: 1-2 g i.v. la 8 h",
+"Fractură deschisă sau profilaxie: 2 g i.v.; 3 g dacă ≥ 120 kg"
+],
+"dil": "1-2 g în 50-100 ml NaCl 0,9%",
+"rate": "Bolus în 3-5 min sau perfuzie în 30 min",
+"max": "6 g/zi; 12 g/zi în infecția severă",
+"warn": "Nu acoperă MRSA. Ajustează în insuficiența renală. Nu pătrunde în LCR."
+},
+{
+"id": "d079",
+"n": "Cefepimă",
+"alt": "",
+"c": "infect",
+"amp": "Flacon pulbere 1 g și 2 g",
+"use": "Neutropenie febrilă, risc de Pseudomonas, infecție nosocomială",
+"dose": [
+"2 g i.v. la 8 h",
+"Infecție mai puțin severă: 1-2 g i.v. la 12 h"
+],
+"dil": "2 g în 100 ml NaCl 0,9%",
+"rate": "În 30 min",
+"max": "6 g/zi",
+"warn": "Encefalopatie și status non-convulsiv dacă nu ajustezi în insuficiența renală. Nu acoperă anaerobii sau ESBL."
+},
+{
+"id": "d080",
+"n": "Piperacilină-tazobactam",
+"alt": "",
+"c": "infect",
+"amp": "Flacon pulbere 4,5 g (4 g + 0,5 g)",
+"use": "Infecție abdominală severă, neutropenie febrilă, sepsis nosocomial",
+"dose": [
+"4,5 g i.v. la 6-8 h; prima doză fără întârziere"
+],
+"dil": "4,5 g în 100 ml NaCl 0,9%",
+"rate": "În 30 min; dozele următoare pot curge în 4 h",
+"max": "18 g/zi",
+"warn": "Contraindicată în alergia la penicilină. Nu acoperă sigur MRSA sau ESBL. Ajustează în insuficiența renală."
+},
+{
+"id": "d081",
+"n": "Amoxicilină-acid clavulanic",
+"alt": "",
+"c": "infect",
+"amp": "Comprimat 875/125 mg; flacon pulbere 1 g/200 mg",
+"use": "Mușcături, sinuzită, pneumonie cu comorbidități, diverticulită",
+"dose": [
+"P.o.: 875/125 mg la 12 h",
+"I.v.: 1,2 g (1 g/200 mg) la 8 h"
+],
+"dil": "I.v.: 1,2 g în 100 ml NaCl 0,9%",
+"rate": "I.v. în 30 min",
+"max": "I.v. 1,2 g la 6 h",
+"warn": "Contraindicată în alergia la penicilină sau icter medicamentos în antecedente. Diaree. Forma i.v. nu se găsește în toate țările."
+},
+{
+"id": "d082",
+"n": "Amoxicilină",
+"alt": "",
+"c": "infect",
+"amp": "Capsulă 500 mg; comprimat 1 g",
+"use": "Pneumonie cu risc mic, angină streptococică, infecție dentară",
+"dose": [
+"Pneumonie: 1 g p.o. la 8 h timp de 5 zile",
+"Angină streptococică: 500 mg p.o. la 12 h timp de 10 zile"
+],
+"dil": "P.o.",
+"rate": "",
+"max": "3 g/zi în aceste indicații",
+"warn": "Contraindicată în alergia la penicilină. Erupție în mononucleoza infecțioasă. Nu acoperă germenii atipici."
+},
+{
+"id": "d083",
+"n": "Ampicilină",
+"alt": "",
+"c": "infect",
+"amp": "Flacon pulbere 1 g",
+"use": "Meningită cu Listeria (> 50 de ani, sarcină, imunosupresie), enterococ",
+"dose": [
+"Meningită: 2 g i.v. la 4 h, adăugată la ceftriaxonă",
+"Alte infecții: 1-2 g i.v. la 6 h"
+],
+"dil": "2 g în 100 ml NaCl 0,9%",
+"rate": "În 15-30 min",
+"max": "12 g/zi",
+"warn": "Dacă o uiți la vârstnici, Listeria rămâne neacoperită. Contraindicată în alergia la penicilină."
+},
+{
+"id": "d084",
+"n": "Meropenem",
+"alt": "",
+"c": "infect",
+"amp": "Flacon pulbere 1 g",
+"use": "Sepsis sever cu risc de ESBL, meningită, infecție necrozantă",
+"dose": [
+"1 g i.v. la 8 h",
+"Meningită: 2 g i.v. la 8 h"
+],
+"dil": "1-2 g în 100 ml NaCl 0,9%",
+"rate": "În 15-30 min; după prima doză, perfuzie prelungită în 3 h",
+"max": "6 g/zi",
+"warn": "Scade valproatul la niveluri inutile → convulsii. Ajustează în insuficiența renală. Nu acoperă MRSA."
+},
+{
+"id": "d085",
+"n": "Vancomicină",
+"alt": "",
+"c": "infect",
+"amp": "Flacon pulbere 500 mg și 1 g",
+"use": "MRSA, sepsis sever, meningită",
+"dose": [
+"Încărcare: 25-30 mg/kg i.v.",
+"Apoi 15-20 mg/kg i.v. la 8-12 h, după nivelul seric"
+],
+"dil": "Cel mult 5 mg/ml: 1 g în 250 ml, 2 g în 500 ml NaCl 0,9%",
+"rate": "Cel mult 1 g/h",
+"max": "3 g la încărcare",
+"warn": "Perfuzie rapidă → eritem și hipotensiune: rărește ritmul. Nefrotoxică, mai ales cu piperacilină-tazobactam. Încărcarea nu se reduce în insuficiența renală."
+},
+{
+"id": "d086",
+"n": "Linezolid",
+"alt": "",
+"c": "infect",
+"amp": "Pungă 600 mg/300 ml; comprimat 600 mg",
+"use": "Pneumonie sau infecție cutanată cu MRSA, când nu se poate vancomicină",
+"dose": [
+"600 mg i.v. sau p.o. la 12 h"
+],
+"dil": "Gata de folosit",
+"rate": "I.v. în 30-120 min",
+"max": "1200 mg/zi",
+"warn": "Sindrom serotoninergic cu ISRS, tramadol sau IMAO. Trombocitopenie după 10-14 zile."
+},
+{
+"id": "d087",
+"n": "Clindamicină",
+"alt": "",
+"c": "infect",
+"amp": "Fiolă 600 mg/4 ml (150 mg/ml); capsulă 300 mg",
+"use": "Fasceită necrozantă (blocarea toxinelor), alergie la penicilină",
+"dose": [
+"Sever: 600-900 mg i.v. la 8 h",
+"P.o.: 300-450 mg la 6-8 h"
+],
+"dil": "600-900 mg în 100 ml NaCl 0,9%",
+"rate": "În 30 min, cel mult 30 mg/min",
+"max": "2700 mg/zi",
+"warn": "Niciodată bolus i.v.: stop cardiac. Clostridioides difficile. În infecția necrozantă se adaugă, nu se dă singură."
+},
+{
+"id": "d088",
+"n": "Metronidazol",
+"alt": "",
+"c": "infect",
+"amp": "Pungă 500 mg/100 ml; comprimat 500 mg",
+"use": "Anaerobi, infecție abdominală, boală inflamatorie pelvină",
+"dose": [
+"500 mg i.v. la 8 h",
+"P.o.: 500 mg la 8-12 h"
+],
+"dil": "Gata de folosit",
+"rate": "În 30-60 min",
+"max": "4 g/zi",
+"warn": "Fără alcool în timpul tratamentului și încă 48-72 h. Crește INR-ul cu warfarină. Convulsii și neuropatie la utilizare prelungită."
+},
+{
+"id": "d089",
+"n": "Azitromicină",
+"alt": "",
+"c": "infect",
+"amp": "Flacon pulbere 500 mg; comprimat 500 mg",
+"use": "Pneumonie (germeni atipici), Chlamydia când nu se poate doxiciclină",
+"dose": [
+"Pneumonie: 500 mg i.v. sau p.o. zilnic timp de 3-5 zile",
+"Chlamydia: 1 g p.o. doză unică"
+],
+"dil": "500 mg în 250 ml NaCl 0,9% (2 mg/ml)",
+"rate": "În minimum 60 min",
+"max": "500 mg/zi i.v.",
+"warn": "Niciodată bolus. Alungire QT: EKG dacă ia alte medicamente care alungesc QT sau are K⁺ scăzut."
+},
+{
+"id": "d090",
+"n": "Doxiciclină",
+"alt": "",
+"c": "infect",
+"amp": "Comprimat 100 mg; flacon 100 mg",
+"use": "Pneumonie, boală inflamatorie pelvină, MRSA cutanat, boli transmise de căpușe",
+"dose": [
+"100 mg p.o. la 12 h",
+"I.v.: 100 mg la 12 h"
+],
+"dil": "P.o. I.v.: 100 mg în 250 ml NaCl 0,9%",
+"rate": "I.v. în 1-2 h",
+"max": "200 mg/zi",
+"warn": "Evită în sarcină. Se ia cu apă, în șezut: ulcer esofagian. Fotosensibilitate."
+},
+{
+"id": "d091",
+"n": "Levofloxacină",
+"alt": "",
+"c": "infect",
+"amp": "Pungă 500 mg/100 ml; pungă 750 mg/150 ml; comprimat 500 mg",
+"use": "Pneumonie cu alergie la betalactamine, pielonefrită",
+"dose": [
+"750 mg i.v. sau p.o. la 24 h",
+"Sau 500 mg la 12-24 h unde nu există 750 mg"
+],
+"dil": "Gata de folosit",
+"rate": "500 mg în 60 min; 750 mg în 90 min",
+"max": "1000 mg/zi",
+"warn": "Alungire QT, ruptură de tendon, anevrism de aortă, hipoglicemie, convulsii. Poate masca tuberculoza. Ajustează în insuficiența renală."
+},
+{
+"id": "d092",
+"n": "Ciprofloxacină",
+"alt": "",
+"c": "infect",
+"amp": "Pungă 200 mg/100 ml sau 400 mg/200 ml; comprimat 500 mg",
+"use": "Pielonefrită, infecție abdominală împreună cu metronidazol, diareea severă a călătorului",
+"dose": [
+"I.v.: 400 mg la 12 h; la 8 h pentru Pseudomonas",
+"P.o.: 500 mg la 12 h"
+],
+"dil": "Gata de folosit",
+"rate": "În 60 min",
+"max": "1200 mg/zi i.v.",
+"warn": "Acoperă slab pneumococul: nu în pneumonie. Contraindicată cu tizanidină. Tendon, aortă, QT."
+},
+{
+"id": "d093",
+"n": "Gentamicină",
+"alt": "",
+"c": "infect",
+"amp": "Fiolă 80 mg/2 ml (40 mg/ml)",
+"use": "Pielonefrită, sepsis cu gram-negativi, fractură deschisă contaminată",
+"dose": [
+"5-7 mg/kg i.v. o dată pe zi"
+],
+"dil": "Doza în 100 ml NaCl 0,9%",
+"rate": "În 30-60 min",
+"max": "7 mg/kg/zi",
+"warn": "Nefrotoxică și ototoxică: evită dozele repetate dacă crește creatinina. Contraindicată în miastenia gravis. În obezitate folosește greutatea ajustată."
+},
+{
+"id": "d094",
+"n": "Trimetoprim-sulfametoxazol",
+"alt": "Cotrimoxazol",
+"c": "infect",
+"amp": "Comprimat 160/800 mg; fiolă 80/400 mg la 5 ml",
+"use": "Cistită, MRSA cutanat, pneumonie cu Pneumocystis",
+"dose": [
+"Cistită: 160/800 mg p.o. la 12 h timp de 3 zile",
+"Pneumocystis: 15-20 mg/kg/zi de trimetoprim i.v., divizat la 6-8 h"
+],
+"dil": "P.o. I.v.: fiecare fiolă de 5 ml în 125 ml glucoză 5%",
+"rate": "I.v. în 60-90 min",
+"max": "20 mg/kg/zi de trimetoprim",
+"warn": "Hiperpotasemie cu IECA sau spironolactonă. Crește INR-ul. Contraindicat în alergia la sulfamide. Evită la sfârșitul sarcinii."
+},
+{
+"id": "d095",
+"n": "Nitrofurantoină",
+"alt": "",
+"c": "infect",
+"amp": "Capsulă cu eliberare modificată 100 mg",
+"use": "Cistită necomplicată",
+"dose": [
+"100 mg p.o. la 12 h timp de 5 zile",
+"Forma cu eliberare imediată: 50-100 mg la 6 h"
+],
+"dil": "P.o.",
+"rate": "",
+"max": "400 mg/zi",
+"warn": "Inutilă în pielonefrită sau prostatită. Evită dacă ClCr < 30-45 ml/min, deficit de G6PD sau sarcină la termen."
+},
+{
+"id": "d096",
+"n": "Fosfomicină",
+"alt": "Fosfomicină trometamol",
+"c": "infect",
+"amp": "Plic 3 g",
+"use": "Cistită necomplicată, inclusiv în sarcină",
+"dose": [
+"3 g p.o. doză unică, seara, cu vezica goală"
+],
+"dil": "Dizolvă într-un pahar cu apă. P.o.",
+"rate": "",
+"max": "3 g",
+"warn": "Nu în pielonefrită. Metoclopramidul îi scade absorbția. Diaree ușoară."
+},
+{
+"id": "d097",
+"n": "Aciclovir",
+"alt": "Acyclovir",
+"c": "infect",
+"amp": "Flacon pulbere 250 mg; comprimat 800 mg",
+"use": "Encefalită herpetică, herpes zoster",
+"dose": [
+"Encefalită: 10 mg/kg i.v. la 8 h, 14-21 de zile",
+"Zoster: 800 mg p.o. de 5 ori pe zi timp de 7 zile"
+],
+"dil": "Cel mult 5 mg/ml: doza în 250 ml NaCl 0,9%",
+"rate": "În 60 min",
+"max": "",
+"warn": "Perfuzie rapidă sau deshidratare → insuficiență renală prin cristale: hidratează. Ajustează în insuficiența renală: neurotoxicitate. Nu aștepta PCR-ul."
+},
+{
+"id": "d098",
+"n": "Oseltamivir",
+"alt": "",
+"c": "infect",
+"amp": "Capsulă 75 mg",
+"use": "Gripă la adulți cu risc sau internați",
+"dose": [
+"Tratament: 75 mg p.o. la 12 h timp de 5 zile",
+"ClCr 30-60 ml/min: 30 mg la 12 h"
+],
+"dil": "P.o.",
+"rate": "",
+"max": "150 mg/zi",
+"warn": "Cel mai util în primele 48 h, dar dă-l și mai târziu dacă e internat sau sever. Vărsături: se ia cu mâncare."
+},
+{
+"id": "d099",
+"n": "Artesunat",
+"alt": "",
+"c": "infect",
+"amp": "Flacon pulbere 60 mg (și 30, 110 și 120 mg)",
+"use": "Malarie severă",
+"dose": [
+"2,4 mg/kg i.v. sau i.m. la 0, 12 și 24 h, apoi la 24 h",
+"Minimum 3 doze, apoi o cură completă de combinație p.o."
+],
+"dil": "Flacon 60 mg: 1 ml bicarbonat de sodiu 5% + 5 ml NaCl 0,9% (10 mg/ml). Alte flacoane: urmează prospectul",
+"rate": "Bolus i.v. lent în 1-2 min",
+"max": "",
+"warn": "Folosește în cel mult 1 h de la preparare. Nu în perfuzie. Hemoliză tardivă: hemogramă săptămânal timp de 4 săptămâni."
+},
+{
+"id": "d100",
+"n": "Insulină rapidă",
+"alt": "Insulină umană solubilă",
+"c": "endo",
+"amp": "100 UI/ml, flacon 10 ml",
+"use": "Cetoacidoză diabetică, stare hiperosmolară, hiperpotasemie",
+"dose": [
+"Cetoacidoză: 0,1 UI/kg/h i.v.",
+"Stare hiperosmolară fără cetoză: 0,05 UI/kg/h i.v.",
+"Hiperpotasemie: 10 UI i.v. cu 25 g glucoză"
+],
+"dil": "Perfuzie: 50 UI în NaCl 0,9%, volum final 50 ml (1 UI/ml)",
+"rate": "0,02-0,14 UI/kg/h",
+"max": "",
+"warn": "Nu începe dacă K⁺ < 3,5 mEq/l. Folosește seringă de insulină: erorile de 10 ori ucid. Spală întâi tubulatura cu 20 ml. Glicemie la fiecare oră."
+},
+{
+"id": "d101",
+"n": "Glucoză 50%",
+"alt": "Dextroză 50%",
+"c": "endo",
+"amp": "Fiolă 50% (0,5 g/ml): 25 g = 50 ml",
+"use": "Hipoglicemie severă, hiperpotasemie împreună cu insulina",
+"dose": [
+"Hipoglicemie: 25 g i.v. (50 ml din 50% sau 250 ml din 10%)",
+"Repetă după 10-15 min dacă glicemia < 70 mg/dl (3,9 mmol/l)"
+],
+"dil": "Preferă 10% sau 20% pe venă periferică; 50% pe venă mare",
+"rate": "50 ml din 50% în 3-5 min; 250 ml din 10% în 10-15 min",
+"max": "",
+"warn": "Extravazare → necroză. După sulfonilureice sau insulină cu acțiune lungă hipoglicemia revine: perfuzie și internare."
+},
+{
+"id": "d102",
+"n": "Clorură de potasiu",
+"alt": "",
+"c": "endo",
+"amp": "Fiole de 10 ml cu 10-20 mEq: citește eticheta",
+"use": "Hipopotasemie, cetoacidoză",
+"dose": [
+"Ușoară: 40 mEq p.o. la 6-8 h",
+"Severă sau modificări EKG: 10-20 mEq/h i.v.",
+"Cetoacidoză cu K⁺ 3,5-5: 10-20 mEq la litrul de soluție"
+],
+"dil": "Periferic: 20-40 mEq în 1 litru NaCl 0,9%, bine omogenizat",
+"rate": "10 mEq/h periferic; 20 mEq/h cu monitorizare EKG",
+"max": "20 mEq/h (până la 40 mEq/h doar în ATI, pe cateter central)",
+"warn": "Niciodată nediluată, niciodată bolus: stop cardiac. În insuficiența renală sau anurie poate fi letală: doză mai mică, control precoce al K⁺. Corectează și Mg²⁺. La început nu dilua în glucoză."
+},
+{
+"id": "d103",
+"n": "Calciu gluconic",
+"alt": "",
+"c": "endo",
+"amp": "Fiolă 10% 10 ml (1 g, 2,2 mmol Ca²⁺)",
+"use": "Hiperpotasemie cu modificări EKG, hipocalcemie, intoxicație cu blocante de calciu",
+"dose": [
+"Hiperpotasemie: 30 ml din 10% i.v., repetă după 5-10 min dacă persistă modificările EKG",
+"Hipocalcemie: 10-20 ml din 10% i.v., apoi perfuzie"
+],
+"dil": "Nediluat sau în 50-100 ml glucoză 5%. Perfuzie în hipocalcemie: 100 ml din 10% + 900 ml glucoză 5%, volum final 1 litru",
+"rate": "În 5-10 min; perfuzie 50 ml/h",
+"max": "",
+"warn": "Nu scade K⁺: doar protejează inima 30-60 min. Niciodată cu bicarbonat sau ceftriaxonă. Dacă ia digoxină, dă-l în 20-30 min."
+},
+{
+"id": "d104",
+"n": "Clorură de calciu",
+"alt": "",
+"c": "endo",
+"amp": "Fiolă 10% 10 ml (1 g, 6,8 mmol Ca²⁺)",
+"use": "Hiperpotasemie în stop, transfuzie masivă, intoxicație cu blocante de calciu",
+"dose": [
+"Hiperpotasemie sau stop: 10 ml din 10% i.v.",
+"Transfuzie masivă: 10 ml din 10% i.v. după primele unități, apoi după calciul ionic"
+],
+"dil": "Nediluată pe cateter central; periferic în 100 ml NaCl 0,9% doar dacă nu ai alternativă",
+"rate": "În 5-10 min; în stop, bolus în 2-5 min",
+"max": "",
+"warn": "De trei ori mai mult calciu decât gluconatul: nu le schimba ml la ml. Extravazare → necroză."
+},
+{
+"id": "d105",
+"n": "Clorură de sodiu 0,9%",
+"alt": "Ser fiziologic",
+"c": "endo",
+"amp": "Pungă 500 ml și 1 litru (sodiu 154 mEq/l)",
+"use": "Hipovolemie, cetoacidoză, hipercalcemie, diluarea medicamentelor",
+"dose": [
+"Hipovolemie: 500 ml i.v., reevaluează și repetă",
+"Sepsis cu hipotensiune: 30 ml/kg în primele 3 h",
+"Cetoacidoză: 500-1000 ml/h în primele 2-4 h"
+],
+"dil": "Gata de folosit",
+"rate": "500 ml în 10-15 min în șoc",
+"max": "",
+"warn": "Volume mari → acidoză hipercloremică. În insuficiența cardiacă sau renală, bolusuri de 250 ml și reevaluare."
+},
+{
+"id": "d106",
+"n": "Ringer lactat",
+"alt": "Soluție Hartmann",
+"c": "endo",
+"amp": "Pungă 500 ml și 1 litru (K⁺ 4-5 mEq/l)",
+"use": "Sepsis, pancreatită, arsuri, hipovolemie",
+"dose": [
+"Sepsis cu hipotensiune: 30 ml/kg în primele 3 h",
+"Pancreatită: 1,5 ml/kg/h, după 10 ml/kg dacă e hipovolemic",
+"Arsuri: 2-4 ml/kg per % ars în 24 h, jumătate în primele 8 h"
+],
+"dil": "Gata de folosit",
+"rate": "În funcție de indicație",
+"max": "",
+"warn": "Evită în traumatismul cranian sever: hipoton. Nu pe aceeași linie cu sângele sau ceftriaxona. Potasiul din el nu îl contraindică în hiperpotasemie."
+},
+{
+"id": "d107",
+"n": "Ser hipertonic 3%",
+"alt": "Clorură de sodiu 3%",
+"c": "endo",
+"amp": "Pungă 3% (513 mEq/l); sau prepară din fiole de 20%",
+"use": "Hiponatremie severă simptomatică, herniere cerebrală",
+"dose": [
+"Hiponatremie cu convulsii sau comă: 150 ml i.v., repetă de până la 3 ori",
+"Hipertensiune intracraniană: 250 ml i.v."
+],
+"dil": "Fără pungă de 3%: 55 ml NaCl 20% + 445 ml de 0,9%, volum final 500 ml",
+"rate": "150 ml în 10-20 min; 250 ml în 10-20 min",
+"max": "Creșterea Na⁺: 10 mEq/l în 24 h, 8 dacă riscul e mare",
+"warn": "Supracorecție → demielinizare osmotică. Oprește când se ameliorează simptomele sau Na⁺ crește cu 5 mEq/l. Nu da niciodată 20% nediluat."
+},
+{
+"id": "d108",
+"n": "Fosfat de potasiu",
+"alt": "",
+"c": "endo",
+"amp": "Concentrația variază: 1 mmol/ml sau 3 mmol/ml de fosfat",
+"use": "Hipofosfatemie severă",
+"dose": [
+"1-1,3 mg/dl (0,32-0,42 mmol/l): 0,08-0,24 mmol/kg i.v. în 6 h",
+"< 1 mg/dl (0,32 mmol/l): 0,25-0,5 mmol/kg i.v. în 8-12 h"
+],
+"dil": "NaCl 0,9% sau glucoză 5%. Periferic: cel mult 6,8 mmol de fosfat la 100 ml (30 mmol în 500 ml). Cateter central: până la 18 mmol la 100 ml",
+"rate": "În 6-12 h, cel mult 7 mmol/h de fosfat",
+"max": "30 mmol la doza moderată, 80 mmol la doza severă",
+"warn": "Prescrie în mmol de fosfat și ia în calcul potasiul. Hipocalcemie. Dacă K⁺ > 4 mEq/l, folosește fosfat de sodiu. Evită dacă RFG < 30 ml/min. Niciodată nediluat, niciodată bolus."
+},
+{
+"id": "d109",
+"n": "Acid zoledronic",
+"alt": "",
+"c": "endo",
+"amp": "Flacon 4 mg/5 ml",
+"use": "Hipercalcemie malignă",
+"dose": [
+"4 mg i.v. doză unică, după rehidratare"
+],
+"dil": "4 mg în 100 ml NaCl 0,9%",
+"rate": "În minimum 15 min",
+"max": "4 mg",
+"warn": "Acționează în 2-4 zile: începe acum lichidele și calcitonina. Evită dacă ClCr < 30 ml/min. Nu cu soluții care conțin calciu."
+},
+{
+"id": "d110",
+"n": "Levotiroxină",
+"alt": "",
+"c": "endo",
+"amp": "Flacon pulbere 200 mcg sau 500 mcg; comprimat 100 mcg",
+"use": "Comă mixedematoasă",
+"dose": [
+"Încărcare: 200-400 mcg i.v.; limita de jos la vârstnici sau cardiaci",
+"Apoi 1,6 mcg/kg/zi, 75% din ea dacă e i.v."
+],
+"dil": "Reconstituie cu NaCl 0,9% la 100 mcg/ml",
+"rate": "Bolus i.v. lent în 2-3 min",
+"max": "400 mcg la încărcare",
+"warn": "Dă întâi hidrocortizon 100 mg i.v. Risc de aritmie și infarct. Fără formă i.v.: pe sondă nazogastrică, doza o stabilește endocrinologul."
+},
+{
+"id": "d111",
+"n": "Propiltiouracil",
+"alt": "PTU",
+"c": "endo",
+"amp": "Comprimat 50 mg (100 mg în unele țări)",
+"use": "Criză tireotoxică",
+"dose": [
+"500-1000 mg p.o. sau pe sondă, apoi 250 mg la 4 h"
+],
+"dil": "P.o.",
+"rate": "",
+"max": "1500 mg/zi după încărcare",
+"warn": "Dă iodul la minimum 1 h după, niciodată înainte. Toxicitate hepatică severă, agranulocitoză. Dacă nu ai: tiamazol 60-80 mg/zi."
+},
+{
+"id": "d112",
+"n": "Ondansetron",
+"alt": "",
+"c": "gi",
+"amp": "Fiolă 4 mg/2 ml (2 mg/ml); fiolă 8 mg/4 ml",
+"use": "Greață și vărsături",
+"dose": [
+"4-8 mg i.v., i.m. sau p.o. la 8 h"
+],
+"dil": "Nediluat sau în 50 ml NaCl 0,9%",
+"rate": "În 2-5 min; 15 min la vârstnici",
+"max": "16 mg pe doza i.v.; 8 mg dacă > 75 de ani",
+"warn": "Alungire QT: corectează K⁺ și Mg²⁺. Constipație, cefalee. Sindrom serotoninergic în asocieri."
+},
+{
+"id": "d113",
+"n": "Metoclopramid",
+"alt": "",
+"c": "gi",
+"amp": "Fiolă 10 mg/2 ml (5 mg/ml)",
+"use": "Vărsături, migrenă",
+"dose": [
+"10 mg i.v. sau i.m. la 8 h; 5 mg dacă ClCr < 60 ml/min sau fragil"
+],
+"dil": "Nediluat sau în 50 ml NaCl 0,9%",
+"rate": "I.v. lent, în minimum 3 min; 15 min evită acatisia",
+"max": "30 mg/zi sau 0,5 mg/kg/zi, până la 5 zile",
+"warn": "Distonie și acatisie, mai ales la tineri. Contraindicat în ocluzia intestinală, boala Parkinson și feocromocitom."
+},
+{
+"id": "d114",
+"n": "Pantoprazol",
+"alt": "",
+"c": "gi",
+"amp": "Flacon pulbere 40 mg",
+"use": "Hemoragie digestivă superioară, ulcer peptic",
+"dose": [
+"Hemoragie: 80 mg i.v., apoi 40 mg i.v. la 12 h",
+"După endoscopie cu risc înalt: 8 mg/h timp de 72 h este echivalent"
+],
+"dil": "Bolus: 80 mg în 100 ml NaCl 0,9%. Perfuzie: 80 mg în NaCl 0,9%, volum final 100 ml (0,8 mg/ml)",
+"rate": "Bolus în 15 min; perfuzie 8 mg/h (10 ml/h)",
+"max": "",
+"warn": "Nu înlocuiește resuscitarea sau endoscopia. Dacă nu ai: omeprazol sau esomeprazol i.v., aceeași doză."
+},
+{
+"id": "d115",
+"n": "Octreotid",
+"alt": "",
+"c": "gi",
+"amp": "Fiolă 0,1 mg/1 ml (100 mcg/ml)",
+"use": "Hemoragie variceală, hipoglicemie prin sulfonilureice",
+"dose": [
+"Varice: 50 mcg i.v. bolus, apoi 50 mcg/h timp de 2-5 zile",
+"Sulfonilureice: 50 mcg s.c. la 6-8 h"
+],
+"dil": "Bolus: nediluat sau în 10 ml NaCl 0,9%. Perfuzie: 500 mcg în NaCl 0,9%, volum final 250 ml (2 mcg/ml)",
+"rate": "25-50 mcg/h (0,025-0,05 mg/h)",
+"max": "50 mcg/h",
+"warn": "Începe la suspiciune, înaintea endoscopiei. Bradicardie și variații ale glicemiei. În varice se asociază cu ceftriaxonă 1 g/zi."
+},
+{
+"id": "d116",
+"n": "Terlipresină",
+"alt": "",
+"c": "gi",
+"amp": "Flacon pulbere 1 mg cu 5 ml solvent",
+"use": "Hemoragie variceală, sindrom hepatorenal",
+"dose": [
+"Varice: 2 mg i.v. la 4 h până la control, apoi 1 mg la 4 h, 2-5 zile",
+"< 50 kg: 1 mg la 4 h",
+"Hepatorenal: 1 mg i.v. la 4-6 h cu albumină"
+],
+"dil": "Reconstituie 1 mg în 5 ml NaCl 0,9%",
+"rate": "Bolus i.v. lent în 2 min",
+"max": "12 mg/zi în primele 48 h; unele prospecte limitează la 120 mcg/kg/zi",
+"warn": "Ischemie: contraindicată în boala coronariană sau arterială periferică și dacă SpO2 < 90%. Hiponatremie. Dacă e contraindicată, folosește octreotid."
+},
+{
+"id": "d117",
+"n": "Lactuloză",
+"alt": "",
+"c": "gi",
+"amp": "Soluție orală 10 g/15 ml",
+"use": "Encefalopatie hepatică, constipație",
+"dose": [
+"Encefalopatie: 30 ml p.o. la 1-2 h până are scaun, apoi 15-30 ml la 8-12 h",
+"Comă: 300 ml + 700 ml apă în clismă cu retenție"
+],
+"dil": "P.o., pe sondă sau clismă",
+"rate": "",
+"max": "Țintă: 2-3 scaune moi pe zi",
+"warn": "Excesul → deshidratare și hipernatremie care agravează encefalopatia. Nu da p.o. fără cale aeriană protejată."
+},
+{
+"id": "d118",
+"n": "Naloxonă",
+"alt": "",
+"c": "antidote",
+"amp": "Fiolă 0,4 mg/1 ml",
+"use": "Supradozaj cu opioide",
+"dose": [
+"Dacă respiră: 0,04-0,1 mg i.v. la 2-3 min până la FR > 10/min",
+"Apnee: 0,4-2 mg i.v., i.m. sau intranazal, repetă",
+"Perfuzie: două treimi din doza eficientă pe oră"
+],
+"dil": "Bolus: 0,4 mg în NaCl 0,9%, volum final 10 ml (0,04 mg/ml). Perfuzie: 4 mg în NaCl 0,9%, volum final 250 ml (16 mcg/ml)",
+"rate": "Titrează la 2-3 min; perfuzia după răspuns",
+"max": "10 mg: dacă nu răspunde, caută altă cauză",
+"warn": "Ținta este respirația, nu trezirea. Durează mai puțin decât majoritatea opioidelor: supraveghează minimum 2 h, mai mult la metadonă. Sevraj, edem pulmonar."
+},
+{
+"id": "d119",
+"n": "Flumazenil",
+"alt": "",
+"c": "antidote",
+"amp": "Fiolă 0,5 mg/5 ml (0,1 mg/ml)",
+"use": "Supradozaj pur cu benzodiazepine, reversia sedării procedurale",
+"dose": [
+"0,2 mg i.v. în 15-30 s, apoi 0,1-0,2 mg la 1 min"
+],
+"dil": "Nediluată",
+"rate": "15-30 s pe doză",
+"max": "1 mg (3 mg în cazuri excepționale)",
+"warn": "Convulsii la consum cronic, epilepsie sau coingestie de triciclice: nu folosi în supradozajul necunoscut. Resedare după 45-60 min."
+},
+{
+"id": "d120",
+"n": "Acetilcisteină",
+"alt": "N-acetilcisteină, NAC",
+"c": "antidote",
+"amp": "Flacon 2 g/10 ml sau 6 g/30 ml (200 mg/ml)",
+"use": "Supradozaj cu paracetamol, insuficiență hepatică acută",
+"dose": [
+"Perfuzia 1: 150 mg/kg i.v. în 60 min",
+"Perfuzia 2: 50 mg/kg i.v. în 4 h",
+"Perfuzia 3: 100 mg/kg i.v. în 16 h"
+],
+"dil": "Glucoză 5%: perfuzia 1 în 200 ml, perfuzia 2 în 500 ml, perfuzia 3 în 1000 ml",
+"rate": "Total 300 mg/kg în 21 h",
+"max": "Calculează cu maximum 110 kg",
+"warn": "Reacție anafilactoidă la perfuzia 1: oprește, antihistaminic, reia mai lent. Verifică ALT și INR înainte de oprire."
+},
+{
+"id": "d121",
+"n": "Glucagon",
+"alt": "",
+"c": "antidote",
+"amp": "Flacon pulbere 1 mg",
+"use": "Hipoglicemie fără acces i.v., intoxicație cu betablocante",
+"dose": [
+"Hipoglicemie: 1 mg i.m. sau s.c.",
+"Betablocante: 5-10 mg i.v., apoi 2-5 mg/h după răspuns"
+],
+"dil": "Reconstituie fiecare 1 mg în 1 ml din solventul furnizat. Perfuzie în glucoză 5%",
+"rate": "Bolus în 3-5 min",
+"max": "10 mg/h",
+"warn": "Vărsături: protejează calea aeriană. Ineficient la alcool, post sau boală hepatică. Doza pentru betablocante golește stocul spitalului: cere din timp."
+},
+{
+"id": "d122",
+"n": "Anticorpi antidigoxină",
+"alt": "Fragmente Fab antidigoxină",
+"c": "antidote",
+"amp": "Flacon pulbere 40 mg (leagă 0,5 mg de digoxină)",
+"use": "Intoxicație cu digoxină cu aritmie, K⁺ > 5 mEq/l în supradozajul acut sau stop",
+"dose": [
+"Nivel cunoscut: flacoane = digoxinemie (ng/ml) x greutate (kg) / 100",
+"Acut, cantitate necunoscută: 10 flacoane i.v., repetă la nevoie",
+"Cronic, nivel necunoscut: 3-6 flacoane i.v."
+],
+"dil": "Reconstituie fiecare flacon în 4 ml apă (10 mg/ml), apoi în 100 ml NaCl 0,9%",
+"rate": "În 30 min; bolus în stop cardiac",
+"max": "20 de flacoane",
+"warn": "După administrare digoxinemia nu mai e utilă. K⁺ scade repede. Pot reveni insuficiența cardiacă sau FA rapidă."
+},
+{
+"id": "d123",
+"n": "Pralidoximă",
+"alt": "2-PAM",
+"c": "antidote",
+"amp": "Flacon pulbere 1 g (concentrația variază în funcție de țară)",
+"use": "Intoxicație cu organofosforice cu slăbiciune musculară, mereu cu atropină",
+"dose": [
+"Încărcare: 30 mg/kg i.v.",
+"Apoi 8 mg/kg/h i.v."
+],
+"dil": "Încărcare în 100 ml NaCl 0,9%. Perfuzie: 5 g în NaCl 0,9%, volum final 250 ml (20 mg/ml)",
+"rate": "Încărcare în 20-30 min; apoi 8 mg/kg/h",
+"max": "2 g la încărcare; perfuzie 650 mg/h",
+"warn": "Întâi atropina. Injectare rapidă → stop, laringospasm. Redu doza în insuficiența renală. Dovezi incerte: discută cu centrul de toxicologie."
+},
+{
+"id": "d124",
+"n": "Hidroxocobalamină",
+"alt": "",
+"c": "antidote",
+"amp": "Flacon pulbere 5 g",
+"use": "Intoxicație cu cianuri, inhalare de fum cu comă, șoc sau lactat mare",
+"dose": [
+"5 g i.v.; repetă 5 g dacă e sever sau în stop"
+],
+"dil": "Reconstituie 5 g în 200 ml NaCl 0,9% (25 mg/ml)",
+"rate": "În 15 min; bolus în stop cardiac",
+"max": "10 g",
+"warn": "Piele și urină roșii timp de zile; interferează cu analizele și SpO2. Linie separată. Fiola de 1 mg de vitamina B12 nu ajută aici."
+},
+{
+"id": "d125",
+"n": "Fomepizol",
+"alt": "",
+"c": "antidote",
+"amp": "Flacon 1,5 g/1,5 ml (1 g/ml) sau fiolă 100 mg/20 ml (5 mg/ml)",
+"use": "Intoxicație cu metanol sau etilenglicol",
+"dose": [
+"Încărcare: 15 mg/kg i.v.",
+"Apoi 10 mg/kg la 12 h, 4 doze, apoi 15 mg/kg la 12 h",
+"În timpul hemodializei: la 4 h"
+],
+"dil": "Doza în minimum 100 ml NaCl 0,9% sau glucoză 5%",
+"rate": "În 30 min",
+"max": "",
+"warn": "Nu elimină acizii toxici deja formați: sună nefrologul. Dacă nu ai: etanol după protocolul local."
+},
+{
+"id": "d126",
+"n": "Cărbune activat",
+"alt": "",
+"c": "antidote",
+"amp": "Pulbere sau suspensie 50 g",
+"use": "Intoxicație recentă cu o substanță adsorbabilă",
+"dose": [
+"50 g p.o. (1 g/kg), ideal în prima oră"
+],
+"dil": "50 g în 250-400 ml apă. P.o.",
+"rate": "",
+"max": "100 g",
+"warn": "Niciodată la pacientul somnolent fără cale aeriană protejată: aspirație. Inutil la alcooli, litiu, fier, acizi și baze."
+},
+{
+"id": "d127",
+"n": "Emulsie lipidică 20%",
+"alt": "Intralipid 20%",
+"c": "antidote",
+"amp": "Pungă 20%, 250 ml sau 500 ml",
+"use": "Toxicitate sistemică la anestezice locale, stop prin medicament lipofil",
+"dose": [
+"Bolus: 1,5 ml/kg i.v. (100 ml dacă > 70 kg)",
+"Apoi 0,25 ml/kg/min; dacă e instabil, repetă bolusul de două ori și dublează ritmul"
+],
+"dil": "Gata de folosit",
+"rate": "Bolus în 2-3 min; perfuzie 0,25 ml/kg/min încă minimum 10 min după stabilizare",
+"max": "12 ml/kg",
+"warn": "Propofolul nu o înlocuiește. În stopul prin anestezic local, adrenalină ≤ 1 mcg/kg pe doză. Pancreatită, interferență cu analizele."
+},
+{
+"id": "d128",
+"n": "Dantrolen",
+"alt": "",
+"c": "antidote",
+"amp": "Flacon pulbere 20 mg",
+"use": "Hipertermie malignă, sindrom neuroleptic malign sever",
+"dose": [
+"Hipertermie malignă: 2,5 mg/kg i.v., repetă la 5-10 min",
+"Sindrom neuroleptic malign: 1-2,5 mg/kg i.v., apoi 1 mg/kg la 6 h"
+],
+"dil": "Reconstituie fiecare 20 mg în 60 ml apă pentru preparate injectabile, niciodată în ser fiziologic sau glucoză",
+"rate": "Bolus i.v. rapid",
+"max": "10 mg/kg (mai mult în hipertermia malignă, la nevoie)",
+"warn": "La 70 kg prima doză înseamnă 9 flacoane: cere ajutor la preparare. Niciodată cu verapamil sau diltiazem. Slăbiciune, flebită."
+},
+{
+"id": "d129",
+"n": "Aspirină",
+"alt": "Acid acetilsalicilic",
+"c": "blood",
+"amp": "Comprimat 100 mg; comprimat 300 mg sau 325 mg",
+"use": "Sindrom coronarian acut, AVC ischemic",
+"dose": [
+"Sindrom coronarian: 150-300 mg mestecat, apoi 75-100 mg/zi",
+"AVC: 160-300 mg după excluderea hemoragiei"
+],
+"dil": "P.o., mestecată",
+"rate": "",
+"max": "325 mg prima doză",
+"warn": "După tromboliză în AVC așteaptă 24 h și repetă CT-ul. Contraindicată în alergia adevărată și sângerarea activă. Gândește-te întâi la disecție."
+},
+{
+"id": "d130",
+"n": "Clopidogrel",
+"alt": "",
+"c": "blood",
+"amp": "Comprimat 75 mg; comprimat 300 mg",
+"use": "Sindrom coronarian acut, AVC minor sau AIT cu risc înalt",
+"dose": [
+"PCI: 600 mg p.o.",
+"Tromboliză: 300 mg; fără încărcare (75 mg) dacă > 75 de ani",
+"AVC minor sau AIT: 300-600 mg, apoi 75 mg/zi cu aspirină timp de 21 de zile"
+],
+"dil": "P.o.",
+"rate": "",
+"max": "600 mg la încărcare",
+"warn": "Evită omeprazolul și esomeprazolul. Sângerare. Amână intervenția chirurgicală cu 5 zile."
+},
+{
+"id": "d131",
+"n": "Ticagrelor",
+"alt": "",
+"c": "blood",
+"amp": "Comprimat 90 mg",
+"use": "Sindrom coronarian acut",
+"dose": [
+"180 mg p.o. la încărcare, apoi 90 mg la 12 h"
+],
+"dil": "P.o.; se poate zdrobi",
+"rate": "",
+"max": "180 mg la încărcare",
+"warn": "Contraindicat după hemoragie intracraniană. Dispnee și bradicardie. Nu cu fibrinoliză în primele 24 h."
+},
+{
+"id": "d132",
+"n": "Heparină nefracționată",
+"alt": "Heparină sodică",
+"c": "blood",
+"amp": "Flacon 25.000 UI/5 ml (5000 UI/ml)",
+"use": "Embolie pulmonară, sindrom coronarian acut, ischemie de membru, insuficiență renală severă",
+"dose": [
+"Embolie: 80 UI/kg i.v., apoi 18 UI/kg/h",
+"Sindrom coronarian: 60 UI/kg i.v. (max. 4000), apoi 12 UI/kg/h (max. 1000 UI/h)"
+],
+"dil": "Bolus: nediluată. Perfuzie: 25.000 UI în NaCl 0,9%, volum final 250 ml (100 UI/ml)",
+"rate": "10-25 UI/kg/h",
+"max": "Sindrom coronarian: bolus 4000 UI, 1000 UI/h",
+"warn": "Flacoane cu mai multe concentrații: citește de două ori. Controlează aPTT sau anti-Xa la 6 h. Trombocite pentru trombocitopenia indusă de heparină. Antidot: protamina."
+},
+{
+"id": "d133",
+"n": "Enoxaparină",
+"alt": "",
+"c": "blood",
+"amp": "Seringă 40 mg/0,4 ml, 60 mg/0,6 ml și 80 mg/0,8 ml (100 mg/ml)",
+"use": "Tromboembolism venos, sindrom coronarian acut, profilaxie",
+"dose": [
+"Tratament: 1 mg/kg s.c. la 12 h",
+"ClCr < 30 ml/min: 1 mg/kg la 24 h",
+"STEMI cu tromboliză: întâi 30 mg i.v.; dacă ≥ 75 de ani, fără bolus și 0,75 mg/kg la 12 h",
+"Profilaxie: 40 mg s.c. zilnic; 20-30 mg dacă ClCr < 30 ml/min"
+],
+"dil": "Nediluat, s.c.",
+"rate": "",
+"max": "STEMI: primele două doze câte 100 mg (75 mg dacă ≥ 75 de ani)",
+"warn": "Nu alterna cu heparina. Hematom spinal la puncția lombară: așteaptă 24 h după o doză terapeutică."
+},
+{
+"id": "d134",
+"n": "Apixaban",
+"alt": "",
+"c": "blood",
+"amp": "Comprimat 5 mg; comprimat 2,5 mg",
+"use": "Tromboembolism venos, fibrilație atrială",
+"dose": [
+"Embolie sau TVP: 10 mg p.o. la 12 h timp de 7 zile, apoi 5 mg la 12 h",
+"Fibrilație atrială: 5 mg la 12 h; 2,5 mg dacă are criterii de reducere a dozei"
+],
+"dil": "P.o.",
+"rate": "",
+"max": "20 mg/zi",
+"warn": "Nu la proteze valvulare mecanice, sindrom antifosfolipidic sau sarcină. Verifică dacă ia carbamazepină, fenitoină, azoli."
+},
+{
+"id": "d135",
+"n": "Rivaroxaban",
+"alt": "",
+"c": "blood",
+"amp": "Comprimat 15 mg; comprimat 20 mg",
+"use": "Tromboembolism venos, fibrilație atrială",
+"dose": [
+"Embolie sau TVP: 15 mg p.o. la 12 h timp de 21 de zile, apoi 20 mg zilnic",
+"Fibrilație atrială: 20 mg zilnic; 15 mg dacă ClCr 15-49 ml/min"
+],
+"dil": "P.o., cu mâncare",
+"rate": "",
+"max": "30 mg/zi",
+"warn": "Fără mâncare scade absorbția. Nu la proteze valvulare mecanice, sindrom antifosfolipidic sau sarcină."
+},
+{
+"id": "d136",
+"n": "Alteplază",
+"alt": "rt-PA",
+"c": "blood",
+"amp": "Flacon pulbere 50 mg cu 50 ml solvent",
+"use": "AVC ischemic, embolie pulmonară cu risc înalt, STEMI fără PCI",
+"dose": [
+"AVC: 0,9 mg/kg i.v., 10% în bolus și restul în 60 min",
+"Embolie cu șoc: 100 mg i.v. în 2 h; în stop, bolus 50 mg",
+"STEMI: bolus 15 mg, 0,75 mg/kg în 30 min (max. 50 mg), 0,5 mg/kg în 60 min (max. 35 mg)"
+],
+"dil": "Reconstituie 50 mg în 50 ml din apa furnizată (1 mg/ml)",
+"rate": "AVC: bolus în 1 min, restul în 60 min",
+"max": "AVC 90 mg; embolie 100 mg (1,5 mg/kg dacă < 65 kg); STEMI 100 mg",
+"warn": "Doza din AVC nu e doza din embolie. TA < 185/110 mmHg înainte. În AVC, fără anticoagulant sau antiagregant 24 h."
+},
+{
+"id": "d137",
+"n": "Tenecteplază",
+"alt": "TNK",
+"c": "blood",
+"amp": "Flacon pulbere 40 mg sau 50 mg (5 mg/ml); flacon 25 mg pentru AVC",
+"use": "STEMI fără PCI în 120 min, AVC ischemic",
+"dose": [
+"STEMI după greutate: < 60 kg 30 mg, 60-69 kg 35 mg, 70-79 kg 40 mg, 80-89 kg 45 mg, ≥ 90 kg 50 mg",
+"STEMI la > 75 de ani: jumătate de doză",
+"AVC: 0,25 mg/kg i.v."
+],
+"dil": "Reconstituie cu apa furnizată la 5 mg/ml",
+"rate": "Bolus i.v. unic în 5-10 s",
+"max": "STEMI 50 mg; AVC 25 mg",
+"warn": "Nu folosi niciodată doza de STEMI în AVC. Precipită în glucoză: spală cu NaCl 0,9%. Dacă nu ai, folosește alteplază."
+},
+{
+"id": "d138",
+"n": "Acid tranexamic",
+"alt": "",
+"c": "blood",
+"amp": "Fiolă 500 mg/5 ml (100 mg/ml)",
+"use": "Hemoragie traumatică < 3 h, hemoragie postpartum < 3 h, sângerare uterină abundentă",
+"dose": [
+"Traumă: 1 g i.v. în 10 min, apoi 1 g în 8 h",
+"Postpartum: 1 g i.v. în 10 min, repetă după 30 min dacă sângerează",
+"Menstruații abundente: 1 g p.o. la 8 h, până la 5 zile"
+],
+"dil": "1 g în 100 ml NaCl 0,9%; al doilea gram în 500 ml",
+"rate": "1 g în 10 min",
+"max": "2 g în traumă",
+"warn": "După 3 h poate crește mortalitatea. Bolus rapid → hipotensiune; doze mari → convulsii. Fără folos în hemoragia digestivă."
+},
+{
+"id": "d139",
+"n": "Vitamina K",
+"alt": "Fitomenadionă",
+"c": "blood",
+"amp": "Fiolă 10 mg/1 ml",
+"use": "Hemoragie majoră sub warfarină, INR foarte mare",
+"dose": [
+"Hemoragie majoră: 10 mg i.v. cu complex protrombinic",
+"INR > 10 fără sângerare: 2,5-5 mg p.o."
+],
+"dil": "10 mg în 50-100 ml NaCl 0,9% sau glucoză 5%",
+"rate": "În 20-30 min, cel mult 1 mg/min",
+"max": "10 mg pe doză",
+"warn": "Acționează în 6-12 h: singură nu oprește o hemoragie. Reacție anafilactoidă dacă se dă repede. Nu i.m."
+},
+{
+"id": "d140",
+"n": "Protamină",
+"alt": "Sulfat de protamină",
+"c": "blood",
+"amp": "Fiolă 50 mg/5 ml (10 mg/ml)",
+"use": "Antagonizarea heparinei",
+"dose": [
+"Heparină: 1 mg i.v. la fiecare 100 UI date în ultimele 2-3 h",
+"Enoxaparină < 8 h: 1 mg la 1 mg; 8-12 h: 0,5 mg la 1 mg"
+],
+"dil": "Nediluat sau în 50 ml NaCl 0,9%",
+"rate": "În 10 min, cel mult 5 mg/min",
+"max": "50 mg pe doză",
+"warn": "Hipotensiune, bradicardie, anafilaxie (alergie la pește, expunere anterioară). Antagonizează doar parțial enoxaparina. Excesul anticoagulează."
+},
+{
+"id": "d141",
+"n": "Concentrat de complex protrombinic",
+"alt": "4F-PCC",
+"c": "blood",
+"amp": "Flacon pulbere 500 UI și 1000 UI",
+"use": "Hemoragie majoră sub warfarină sau inhibitori de factor Xa",
+"dose": [
+"Warfarină, INR 2-3,9: 25 UI/kg i.v.",
+"INR 4-6: 35 UI/kg; INR > 6: 50 UI/kg",
+"Inhibitori de factor Xa: 2000 UI sau 25-50 UI/kg"
+],
+"dil": "Reconstituie cu solventul furnizat, 25 UI/ml",
+"rate": "Până la 8 ml/min (circa 200 UI/min)",
+"max": "2500, 3500 și respectiv 5000 UI",
+"warn": "Mereu cu vitamina K dacă ia warfarină. Tromboză. Unele preparate conțin heparină. Dacă nu ai: plasmă proaspătă congelată 15 ml/kg."
+},
+{
+"id": "d142",
+"n": "Idarucizumab",
+"alt": "",
+"c": "blood",
+"amp": "Flacon 2,5 g/50 ml",
+"use": "Antagonizarea dabigatranului în hemoragie majoră sau chirurgie de urgență",
+"dose": [
+"5 g i.v. (două flacoane de 2,5 g)"
+],
+"dil": "Nediluată",
+"rate": "Fiecare flacon în 5-10 min, unul după altul",
+"max": "5 g",
+"warn": "Doar pentru dabigatran, nu pentru apixaban sau rivaroxaban. Dacă nu ai: complex protrombinic 50 UI/kg și ia în calcul dializa."
+},
+{
+"id": "d143",
+"n": "Concentrat de fibrinogen",
+"alt": "",
+"c": "blood",
+"amp": "Flacon pulbere 1 g",
+"use": "Hemoragie majoră cu fibrinogen < 1,5 g/l (< 2 g/l în obstetrică)",
+"dose": [
+"3-4 g i.v., repetă după nivelul seric"
+],
+"dil": "Reconstituie 1 g în 50 ml apă pentru preparate injectabile, fără să agiți",
+"rate": "Cel mult 5 ml/min; mai repede doar în hemoragia masivă",
+"max": "",
+"warn": "Tromboză. Dacă nu ai: crioprecipitat 10 unități (două pooluri). În hemoragia postpartum cere fibrinogenul devreme."
+},
+{
+"id": "d144",
+"n": "Oxitocină",
+"alt": "",
+"c": "ob",
+"amp": "Fiolă 10 UI/1 ml (și 5 UI/ml)",
+"use": "Prevenția și tratamentul hemoragiei postpartum",
+"dose": [
+"Prevenție: 10 UI i.m. după expulzia fătului",
+"Hemoragie: 5 UI i.v. lent, se poate repeta o dată, apoi 10 UI/h timp de 4 h"
+],
+"dil": "Bolus: nediluată sau în 10 ml NaCl 0,9%. Perfuzie: 40 UI în NaCl 0,9%, volum final 500 ml (0,08 UI/ml)",
+"rate": "5 UI în minimum 1-2 min; perfuzie 10 UI/h",
+"max": "40 UI în perfuzie",
+"warn": "Bolus i.v. rapid → hipotensiune și stop. Volume mari → hiponatremie. Se păstrează la frigider."
+},
+{
+"id": "d145",
+"n": "Misoprostol",
+"alt": "",
+"c": "ob",
+"amp": "Comprimat 200 mcg",
+"use": "Hemoragie postpartum când oxitocina nu ajunge sau lipsește, pierdere de sarcină în primul trimestru",
+"dose": [
+"Hemoragie: 800 mcg sublingual doză unică",
+"Avort incomplet < 13 săptămâni: 600 mcg p.o. sau 400 mcg sublingual"
+],
+"dil": "Sublingual, p.o. sau vaginal",
+"rate": "",
+"max": "800 mcg pe doză",
+"warn": "Febra și frisoanele sunt de așteptat. Contraindicat în sarcina dorită în evoluție. Ruptură uterină pe uter cicatriceal la vârstă gestațională mare."
+},
+{
+"id": "d146",
+"n": "Metilergometrină",
+"alt": "Metilergonovină",
+"c": "ob",
+"amp": "Fiolă 0,2 mg/1 ml",
+"use": "Hemoragie postpartum prin atonie uterină",
+"dose": [
+"0,2 mg i.m., repetă la 2-4 h"
+],
+"dil": "Nediluat, i.m.",
+"rate": "",
+"max": "5 doze (1 mg)",
+"warn": "Contraindicată în hipertensiune, preeclampsie și boală coronariană. Evită i.v. Dacă ai doar ergometrină: 0,2-0,5 mg i.m."
+},
+{
+"id": "d147",
+"n": "Carboprost",
+"alt": "",
+"c": "ob",
+"amp": "Fiolă 0,25 mg/1 ml",
+"use": "Hemoragie postpartum refractară la oxitocină",
+"dose": [
+"0,25 mg i.m. profund, repetă la 15-90 min"
+],
+"dil": "Nediluat, i.m.",
+"rate": "",
+"max": "2 mg (8 doze)",
+"warn": "Contraindicat în astm. Niciodată i.v. Diaree, vărsături, febră. Se păstrează la frigider."
+},
+{
+"id": "d148",
+"n": "Sulfat de magneziu",
+"alt": "",
+"c": "ob",
+"amp": "Fiolă 50% 10 ml (5 g); concentrația variază în funcție de țară",
+"use": "Eclampsie, preeclampsie severă, torsada vârfurilor, astm sever",
+"dose": [
+"Eclampsie: 4 g i.v., apoi 1 g/h timp de 24 h; dacă reapar convulsiile, încă 2 g i.v.",
+"Torsade: 2 g i.v.",
+"Astm: 2 g i.v. doză unică"
+],
+"dil": "Încărcare: 4 g (8 ml din 50%) în 100 ml NaCl 0,9%. Perfuzie: 20 g (40 ml din 50%) + 460 ml NaCl 0,9%, volum final 500 ml (40 mg/ml)",
+"rate": "Eclampsie: încărcare în 5-15 min; torsade în 10 min, bolus dacă nu are puls; astm în 20 min; perfuzie 1-2 g/h",
+"max": "2 g/h",
+"warn": "Dispar reflexele → oprește. Antidot: calciu gluconic 10% 10 ml i.v. În insuficiența renală înjumătățește sau oprește perfuzia. Niciodată 50% nediluat i.v."
+},
+{
+"id": "d149",
+"n": "Nifedipină",
+"alt": "",
+"c": "ob",
+"amp": "Capsulă cu eliberare imediată 10 mg; comprimat 20 mg",
+"use": "Hipertensiune severă în sarcină, travaliu prematur",
+"dose": [
+"Hipertensiune: 10 mg p.o., apoi 20 mg la 20 min, încă 2 doze",
+"Travaliu prematur: 20 mg p.o., apoi 10-20 mg la 6-8 h"
+],
+"dil": "P.o., înghițită",
+"rate": "",
+"max": "50 mg în prima oră în hipertensiune",
+"warn": "Niciodată sublingual sau mușcată: hipotensiune bruscă. Nu în puseul hipertensiv din afara sarcinii. Evită la cardiaci."
+},
+{
+"id": "d150",
+"n": "Betametazonă",
+"alt": "",
+"c": "ob",
+"amp": "Suspensie 6 mg/ml sau fiolă 4 mg/ml: citește eticheta",
+"use": "Maturarea pulmonară fetală în amenințarea de naștere prematură",
+"dose": [
+"12 mg i.m., 2 doze la 24 h distanță, de la 24 la 34 de săptămâni"
+],
+"dil": "Nediluat, i.m.",
+"rate": "",
+"max": "24 mg pe cură",
+"warn": "Nu întârzia transferul pentru a doua doză. Crește glicemia mamei timp de zile. Dacă nu ai: dexametazonă 6 mg i.m. la 12 h, 4 doze."
+}
+]

@@ -1,0 +1,2123 @@
+[
+{
+"id": "101",
+"sp": "neuro",
+"t": "Ischemická NCMP: trombolýza",
+"s": "Invalidizujúci deficit, naposledy v poriadku pred menej než 4,5 h",
+"sev": "max",
+"k": [
+[
+"4,5 h",
+"od posledného videnia v poriadku"
+],
+[
+"≤ 25 min",
+"od príchodu po CT mozgu"
+],
+[
+"≤ 60 min",
+"od príchodu po ihlu, ideálne ≤ 30"
+]
+],
+"ask": [
+"Presný čas posledného videnia v poriadku, NIHSS",
+"Najprv glykémia: pod 60 mg/dl (3,3 mmol/l) upraviť a znova vyšetriť",
+"CT, potom bez odkladu CT angiografia",
+"INR, trombocyty len pri antikoagulácii alebo podozrení na poruchu"
+],
+"pearl": "Rátať od posledného videnia v poriadku, nie od nájdenia.",
+"steps": [
+{
+"h": "TK nad 185/110? Najprv znížiť",
+"d": [
+"Labetalol · 10-20 mg i.v.",
+"Nikardipín · 5 mg/h i.v.",
+"Urapidil · 12,5-25 mg i.v."
+],
+"n": "Vybrať jeden. Labetalol počas 1-2 min. Nikardipín: zvyšovať o 2,5 mg/h každých 5-15 min, max. 15 mg/h."
+},
+{
+"h": "CT bez krvi: trombolýza (vybrať jeden)",
+"d": [
+"Tenektepláza · 0,25 mg/kg i.v., max. 25 mg",
+"Altepláza · 0,9 mg/kg i.v., max. 90 mg"
+],
+"n": "Tenektepláza: jeden bolus počas 5 s. Altepláza: 10 % počas 1 min, zvyšok počas 60 min."
+},
+{
+"h": "Uzáver veľkej tepny?",
+"d": [],
+"n": "Aj trombektómia, bez čakania na trombolytikum."
+},
+{
+"h": "Prvých 24 h",
+"d": [],
+"n": "TK pod 180/105. Kontrola každých 15 min počas 2 h, každých 30 min počas 6 h, potom každú hodinu."
+},
+{
+"h": "Bolesť hlavy, vracanie alebo zhoršenie po trombolytiku?",
+"d": [
+"Kryoprecipitát · 10 jednotiek i.v.",
+"Kyselina tranexámová · 1 g i.v."
+],
+"n": "Zastaviť alteplázu, urgentné CT. Pri krvi: kryoprecipitát počas 10-30 min, kyselina tranexámová počas 10 min."
+}
+],
+"warn": [
+"Kardiologická dávka tenekteplázy (0,5 mg/kg)",
+"Antitrombotiká do 24 h po trombolytiku",
+"INR nad 1,7, trombocyty pod 100 000/mm³, DOAK za posledných 48 h: bez trombolytika bez špecialistu",
+"Bez trombolytika: rozsiahla hypodenzita, endokarditída, disekcia aorty, nádor mozgu, úraz hlavy alebo neurochirurgický výkon za posledných 14 dní"
+],
+"call": [
+"Uzáver veľkej tepny → ihneď trombektomické centrum",
+"Neznámy začiatok alebo 4,5-24 h so zachrániteľným tkanivom → iktový tím"
+],
+"out": [
+"Dávka a hmotnosť dvakrát skontrolované",
+"Test prehĺtania pred príjmom p.o.",
+"CT o 24 h pred antitrombotikami"
+],
+"kw": [
+"mŕtvica",
+"pokles kútika",
+"afázia",
+"hemiparéza",
+"trombolýza",
+"tenektepláza",
+"altepláza"
+],
+"ref": "AHA/ASA acute ischemic stroke 2026"
+},
+{
+"id": "102",
+"sp": "neuro",
+"t": "Ischemická NCMP mimo časového okna",
+"s": "Trombolýza nie je možná alebo neinvalidizujúci deficit",
+"sev": "high",
+"k": [
+[
+"≤ 24 h",
+"trombektómia je ešte možná"
+],
+[
+"220/120",
+"TK liečiť len nad touto hodnotou"
+],
+[
+"24-48 h",
+"okno na nasadenie aspirínu"
+]
+],
+"ask": [
+"CT a CT angiografia: uzáver?",
+"Glykémia pri lôžku",
+"EKG a troponín: fibrilácia predsiení"
+],
+"pearl": "Mimo okna na trombolýzu neznamená mimo okna na trombektómiu.",
+"steps": [
+{
+"h": "Uzáver do 24 h?",
+"d": [],
+"n": "Najprv volať trombektomické centrum, aj pri uzávere a. basilaris."
+},
+{
+"h": "Test prehĺtania, potom antiagregancium",
+"d": [
+"Aspirín · 300 mg p.o."
+],
+"n": "Ak prehĺtanie zlyhá: 300 mg rektálne. Potom 75-100 mg denne."
+},
+{
+"h": "Ľahká NCMP (NIHSS ≤ 3), nie kardioembolická, bez trombolýzy",
+"d": [
+"Aspirín · 300 mg p.o.",
+"Klopidogrel · 300 mg p.o."
+],
+"n": "Namiesto kroku 2, do 24 h. Potom aspirín 75-100 mg + klopidogrel 75 mg denne počas 21 dní, potom jeden liek."
+},
+{
+"h": "TK nad 220/120?",
+"d": [
+"Labetalol · 10 mg i.v.",
+"Nikardipín · 5 mg/h i.v."
+],
+"n": "Vybrať jeden. Labetalol počas 1-2 min. Znížiť len asi o 15 % za 24 h."
+},
+{
+"h": "Chrániť mozog",
+"d": [
+"Paracetamol · 1 g p.o. alebo i.v."
+],
+"n": "Nad 38 °C: každých 6 h, max. 4 g/deň. Glykémia 140-180 mg/dl (7,8-10 mmol/l). SpO2 ≥ 94 %."
+}
+],
+"warn": [
+"Znižovať TK 180 alebo 200: zväčší infarkt",
+"P.o. lieky alebo jedlo pred testom prehĺtania",
+"Plná dávka heparínu ako rutinná liečba",
+"Duálna antiagregácia pri veľkom infarkte"
+],
+"call": [
+"Uzáver na CT angiografii → trombektomické centrum",
+"Ospalosť pri veľkom alebo mozočkovom infarkte → neurochirurg a JIS"
+],
+"out": [
+"Test prehĺtania zdokumentovaný",
+"Pneumatická kompresia pri imobilite",
+"Atorvastatín 80 mg p.o. denne pri ateroskleróze"
+],
+"kw": [
+"neskorá mŕtvica",
+"mŕtvica po prebudení",
+"ľahká mŕtvica",
+"trombektómia",
+"hemiparéza"
+],
+"ref": "AHA/ASA acute ischemic stroke 2026, AHA/ASA secondary prevention 2021"
+},
+{
+"id": "103",
+"sp": "neuro",
+"t": "Tranzitórny ischemický atak",
+"s": "Deficit úplne ustúpil, zobrazenie mozgu bez infarktu",
+"sev": "high",
+"k": [
+[
+"48 h",
+"najvyššie riziko NCMP"
+],
+[
+"ABCD2 ≥ 4",
+"vysoké riziko"
+],
+[
+"21 dní",
+"duálnej antiagregácie"
+]
+],
+"ask": [
+"Glykémia pri lôžku",
+"EKG: fibrilácia predsiení",
+"CT alebo lepšie difúzna MR",
+"CT angiografia alebo Doppler krčných tepien"
+],
+"pearl": "Riziko prudko klesne, ak sa liečba začne v ten istý deň.",
+"steps": [
+{
+"h": "Potvrdiť, že nezostal deficit",
+"d": [],
+"n": "Pretrvávajúci deficit: aktivovať iktový protokol."
+},
+{
+"h": "Vylúčiť krvácanie, potom ABCD2 ≥ 4",
+"d": [
+"Aspirín · 300 mg p.o.",
+"Klopidogrel · 300 mg p.o."
+],
+"n": "Do 24 h. Potom aspirín 75-100 mg + klopidogrel 75 mg denne počas 21 dní, potom jeden liek."
+},
+{
+"h": "ABCD2 pod 4",
+"d": [
+"Aspirín · 300 mg p.o."
+],
+"n": "Potom 75-100 mg denne."
+},
+{
+"h": "Fibrilácia predsiení?",
+"d": [
+"Apixabán · 5 mg p.o. každých 12 h"
+],
+"n": "Namiesto antiagregancií, po vylúčení krvácania. 2,5 mg pri 2 z: vek ≥ 80, hmotnosť ≤ 60 kg, kreatinín ≥ 1,5 mg/dl (133 µmol/l)."
+},
+{
+"h": "Znížiť dlhodobé riziko",
+"d": [
+"Atorvastatín · 80 mg p.o. denne"
+],
+"n": "Liečbu TK začať pred prepustením alebo skoro po ňom."
+}
+],
+"warn": [
+"Prepustiť bez zobrazenia karotíd",
+"Označiť za TIA izolovanú synkopu, zmätenosť alebo závrat",
+"Duálna antiagregácia celé mesiace: krvácanie bez prínosu",
+"Spoliehať sa len na nízke ABCD2: stenóza karotídy alebo FP je aj tak vysoké riziko"
+],
+"call": [
+"Opakované alebo pribúdajúce epizódy → prijať, iktový tím",
+"Symptomatická stenóza karotídy ≥ 50 % → cievny chirurg, ideálne do 2 týždňov"
+],
+"out": [
+"Normálne neurologické vyšetrenie",
+"Skontrolované EKG a zobrazenie ciev",
+"Iktová ambulancia do 24-48 h alebo prijatie"
+],
+"kw": [
+"TIA",
+"malá mŕtvica",
+"prechodná slabosť",
+"amaurosis fugax",
+"prechodná afázia"
+],
+"ref": "AHA/ASA secondary prevention 2021, AHA TIA in the ED 2023"
+},
+{
+"id": "104",
+"sp": "neuro",
+"t": "Intracerebrálne krvácanie",
+"s": "Krv na CT, bez úrazu",
+"sev": "max",
+"k": [
+[
+"130-140 mmHg",
+"cieľový systolický TK"
+],
+[
+"≤ 60 min",
+"po prvý liek na TK a zrušenie antikoagulácie"
+],
+[
+"≥ 15 ml",
+"mozoček: operácia"
+]
+],
+"ask": [
+"Ihneď CT, CT angiografia, ak je dostupná",
+"GCS, zrenice, NIHSS",
+"INR, trombocyty, kreatinín",
+"Ktoré antikoagulancium, čas poslednej dávky"
+],
+"pearl": "Hematóm rastie skoro: TK a zrušenie antikoagulácie naraz.",
+"steps": [
+{
+"h": "Dýchacie cesty",
+"d": [],
+"n": "Intubovať pri GCS ≤ 8 alebo nechránených dýchacích cestách. Hlava 30°."
+},
+{
+"h": "Systolický 140-220: znížiť na 130-140",
+"d": [
+"Labetalol · 10-20 mg i.v.",
+"Nikardipín · 5 mg/h i.v.",
+"Urapidil · 12,5-25 mg i.v."
+],
+"n": "Vybrať jeden. Labetalol počas 1-2 min. Nikardipín: zvyšovať o 2,5 mg/h každých 5-15 min, max. 15 mg/h. Cieľ do 30-60 min. Nad 220: pomalšie."
+},
+{
+"h": "Warfarín, INR ≥ 2",
+"d": [
+"4-faktorový PCC · 25-50 IU/kg i.v.",
+"Vitamín K · 10 mg i.v."
+],
+"n": "INR 1,3-1,9: 10-20 IU/kg. Vitamín K v 50 ml fyziologického roztoku počas 20-30 min. Bez PCC: plazma 10-15 ml/kg i.v."
+},
+{
+"h": "Priame antikoagulancium",
+"d": [
+"Dabigatran: idarucizumab · 5 g i.v.",
+"Apixabán alebo rivaroxabán: 4-faktorový PCC · 50 IU/kg i.v."
+],
+"n": "Idarucizumab: dve liekovky 2,5 g, každá 5-10 min. Ak nie je dostupný: PCC 50 IU/kg."
+},
+{
+"h": "Heparín",
+"d": [
+"Protamín · 1 mg na 100 IU i.v., max. 50 mg"
+],
+"n": "Rátať posledné 2-3 h. Počas 10 min."
+}
+],
+"warn": [
+"Klesnúť pod 130 mmHg systolického TK",
+"Čakať so zrušením antikoagulácie na INR",
+"Trombocyty pre aspirín bez operácie: škodia",
+"Kortikoidy alebo preventívne antiepileptiká"
+],
+"call": [
+"Mozoček ≥ 15 ml, hydrocefalus alebo zhoršenie → ihneď neurochirurg",
+"Všetky ostatné → iktová jednotka alebo JIS"
+],
+"out": [
+"Systolický 130-140 a stabilný",
+"INR znova po PCC",
+"CT znova o 6-24 h"
+],
+"kw": [
+"hemoragická mŕtvica",
+"krvácanie do mozgu",
+"bolesť hlavy",
+"vracanie",
+"hemiparéza",
+"kóma"
+],
+"ref": "AHA/ASA intracerebral hemorrhage 2026 and 2022"
+},
+{
+"id": "105",
+"sp": "neuro",
+"t": "Subarachnoidálne krvácanie",
+"s": "Najhoršia bolesť hlavy v živote, náhly začiatok",
+"sev": "max",
+"k": [
+[
+"< 6 h",
+"CT ho takmer vylúči"
+],
+[
+"< 160 mmHg",
+"systolický TK pred ošetrením aneuryzmy"
+],
+[
+"60 mg / 4 h",
+"nimodipín počas 21 dní"
+]
+],
+"ask": [
+"Ihneď natívne CT",
+"CT negatívne a viac než 6 h: lumbálna punkcia alebo CT angiografia",
+"CT angiografia, ak sa potvrdí krv",
+"EKG, troponín, sodík, koagulácia"
+],
+"pearl": "Zabíja opätovné krvácanie v prvých 24 h: aneuryzmu ošetriť včas.",
+"steps": [
+{
+"h": "Dýchacie cesty a stupeň",
+"d": [],
+"n": "GCS, zrenice, Hunt-Hess. Hlava 30°, tichá miestnosť."
+},
+{
+"h": "Bolesť a vracanie",
+"d": [
+"Paracetamol · 1 g i.v.",
+"Fentanyl · 25-50 mcg i.v.",
+"Ondansetrón · 4 mg i.v."
+],
+"n": "Paracetamol počas 15 min. Fentanyl a ondansetrón pomaly, aspoň 2 min."
+},
+{
+"h": "Systolický nad 160?",
+"d": [
+"Labetalol · 10-20 mg i.v.",
+"Nikardipín · 5 mg/h i.v."
+],
+"n": "Vybrať jeden. Labetalol počas 1-2 min. Vyhnúť sa výkyvom a hypotenzii: MAP nad 65 mmHg."
+},
+{
+"h": "Predísť oneskorenej ischémii",
+"d": [
+"Nimodipín · 60 mg p.o. každé 4 h"
+],
+"n": "Počas 21 dní. Ak TK klesne: 30 mg každé 2 h. Sondou, ak neprehĺta."
+},
+{
+"h": "Antikoagulovaný?",
+"d": [],
+"n": "Okamžite zrušiť účinok ako pri intracerebrálnom krvácaní."
+}
+],
+"warn": [
+"Nimodipínové kapsuly podané i.v.: smrteľné, len p.o. alebo sondou",
+"Skončiť pri negatívnom CT urobenom po 6 h",
+"Označiť ju za migrénu, lebo bolesť ustúpila",
+"Obmedziť tekutiny pri nízkom sodíku: spôsobí ischémiu"
+],
+"call": [
+"Akákoľvek subarachnoidálna krv → neurochirurg a endovaskulárne centrum",
+"Ospalosť alebo hydrocefalus → ihneď vonkajšia komorová drenáž"
+],
+"out": [
+"Ošetrenie aneuryzmy naplánované do 24 h",
+"Neurologická kontrola každú hodinu",
+"Sodík dvakrát denne",
+"TK pod 160 a bez hypotenzie"
+],
+"kw": [
+"SAK",
+"blesková bolesť hlavy",
+"stuhnutá šija",
+"aneuryzma",
+"najhoršia bolesť hlavy",
+"synkopa"
+],
+"ref": "AHA/ASA aneurysmal SAH 2023"
+},
+{
+"id": "106",
+"sp": "neuro",
+"t": "Status epilepticus",
+"s": "Záchvat ≥ 5 min alebo bez úpravy medzi záchvatmi",
+"sev": "max",
+"k": [
+[
+"5 min",
+"začať liečbu"
+],
+[
+"20 min",
+"beží druhá línia"
+],
+[
+"40 min",
+"anestézia a intubácia"
+]
+],
+"ask": [
+"Glykémia v prvej minúte",
+"Sodík, vápnik, horčík, ABR",
+"Hladiny liekov, tehotenský test",
+"CT po zvládnutí"
+],
+"pearl": "Obvyklá chyba: príliš malá prvá dávka.",
+"steps": [
+{
+"h": "0-5 min: ABC a glykémia",
+"d": [
+"Glukóza · 25 g i.v."
+],
+"n": "Len pod 60 mg/dl (3,3 mmol/l): 50 ml 50 %. Alkohol alebo malnutrícia: tiamín 100 mg i.v."
+},
+{
+"h": "Nad 20 týždňov gravidity alebo po pôrode: najprv magnézium",
+"d": [
+"Síran horečnatý · 4 g i.v."
+],
+"n": "V 100 ml počas 15-20 min, potom 1 g/h."
+},
+{
+"h": "5-20 min: prvá línia, vybrať jeden",
+"d": [
+"Midazolam · 10 mg i.m.",
+"Lorazepam · 0,1 mg/kg i.v., max. 4 mg",
+"Diazepam · 0,15-0,2 mg/kg i.v., max. 10 mg"
+],
+"n": "Midazolam, ak nie je i.v. prístup (nad 40 kg, raz). I.v. počas 2-5 min, raz opakovať po 5 min."
+},
+{
+"h": "20-40 min: druhá línia, vybrať jeden",
+"d": [
+"Levetiracetam · 60 mg/kg i.v., max. 4500 mg",
+"Valproát · 40 mg/kg i.v., max. 3000 mg",
+"Fenytoín · 20 mg/kg i.v., max. 2000 mg"
+],
+"n": "Prvé dva: 100 ml fyziologického roztoku, 10-15 min. Fenytoín: len vo fyziologickom roztoku, max. 50 mg/min (25 u starších alebo pri ochorení srdca), monitorovať EKG a TK."
+},
+{
+"h": "Nad 40 min: tretia línia, intubovať",
+"d": [
+"Midazolam · 0,2 mg/kg i.v.",
+"Propofol · 1-2 mg/kg i.v."
+],
+"n": "Potom midazolam 0,05-2 mg/kg/h alebo propofol 1-4 mg/kg/h, s EEG."
+}
+],
+"warn": [
+"Deliť benzodiazepín po 1-2 mg",
+"Valproát v gravidite alebo pri ochorení pečene",
+"Fenytoín pri toxických kŕčoch",
+"Prehliadnuť nekonvulzívny status"
+],
+"call": [
+"Bez odpovede na druhú líniu → JIS",
+"Nepreberá sa do 30-60 min → urgentné EEG"
+],
+"out": [
+"Zistená príčina",
+"Liek druhej línie podaný, aj keď záchvat ustal",
+"Dýchacie cesty bezpečné"
+],
+"kw": [
+"kŕče",
+"konvulzia",
+"epilepsia",
+"záchvat",
+"postiktálny stav",
+"status"
+],
+"ref": "AES 2016, ESETT 2019, Neurocritical Care Society 2012"
+},
+{
+"id": "107",
+"sp": "neuro",
+"t": "Prvý záchvat, už upravený",
+"s": "Prvý záchvat, normálne vyšetrenie, východiskový stav",
+"sev": "mod",
+"k": [
+[
+"Glykémia",
+"a sodík ako prvé"
+],
+[
+"CT",
+"pred prepustením u dospelých"
+],
+[
+"Bez liekov",
+"pri normálnom vyšetrení a testoch"
+]
+],
+"ask": [
+"Výpoveď svedka: čo videl, ako dlho, ako sa prebral",
+"Glykémia pri lôžku, sodík, vápnik",
+"Tehotenský test a EKG",
+"Natívne CT",
+"Alkohol, tramadol, bupropión, abstinencia"
+],
+"pearl": "Jeden neprovokovaný záchvat nie je epilepsia a na urgente zvyčajne nepotrebuje liečbu.",
+"steps": [
+{
+"h": "Bol to naozaj záchvat?",
+"d": [],
+"n": "Pohryznutie jazyka zboku a následná zmätenosť: záchvat. Bledosť, rýchla úprava: synkopa. Skontrolovať QT."
+},
+{
+"h": "Upraviť spúšťač",
+"d": [
+"Glukóza · 25 g i.v."
+],
+"n": "Pod 60 mg/dl (3,3 mmol/l). Sodík pod 120 so záchvatom: pozri protokol hyponatriémie."
+},
+{
+"h": "Súvisí s alkoholom",
+"d": [
+"Lorazepam · 2 mg i.v."
+],
+"n": "Pomaly počas 2 min. Znižuje recidívu. Pridať tiamín 100 mg i.v."
+},
+{
+"h": "Lézia na CT alebo predchádzajúce záchvaty?",
+"d": [
+"Levetiracetam · 500 mg p.o. každých 12 h"
+],
+"n": "Začať po porade s neurológom. Pri klírense kreatinínu pod 30 ml/min polovica."
+},
+{
+"h": "Kŕče sa opakujú",
+"d": [
+"Lorazepam · 4 mg i.v."
+],
+"n": "Počas 2 min. Ak trvá ≥ 5 min, protokol status epilepticus."
+}
+],
+"warn": [
+"Označiť synkopu so zášklbmi za epilepsiu",
+"Prepustiť bez EKG alebo tehotenského testu",
+"Prepustiť s horúčkou, bolesťou hlavy, HIV alebo na antikoagulanciách bez indikovaného zobrazenia alebo lumbálnej punkcie",
+"Zabudnúť na zadnú luxáciu ramena"
+],
+"call": [
+"Ložiskový deficit, horúčka, druhý záchvat alebo neúplná úprava → prijať",
+"Lézia na CT → neurológ alebo neurochirurg"
+],
+"out": [
+"Normálne vyšetrenie a východiskový duševný stav",
+"Neviesť vozidlo, vyhýbať sa výškam a plávaniu osamote až do kontroly",
+"Ambulantné EEG a MR",
+"Prepustenie so sprievodom"
+],
+"kw": [
+"prvý záchvat",
+"konvulzia",
+"pohryznutý jazyk",
+"epilepsia",
+"strata vedomia"
+],
+"ref": "ACEP seizure policy 2024, AAN/AES first seizure 2015"
+},
+{
+"id": "108",
+"sp": "neuro",
+"t": "Záchvat migrény",
+"s": "Známy priebeh, normálne neurologické vyšetrenie",
+"sev": "mod",
+"k": [
+[
+"10 mg i.v.",
+"prochlórperazín"
+],
+[
+"15 min",
+"trvanie infúzie: menej akatízie"
+],
+[
+"0 opioidov",
+"zhoršujú ju"
+]
+],
+"ask": [
+"Je to obvyklá migréna? Ak nie, protokol varovných príznakov",
+"Úplné neurologické vyšetrenie, šija a teplota",
+"Tehotenský test",
+"Triptány alebo ergotamíny za posledných 24 h"
+],
+"pearl": "Antiemetikum lieči bolesť, nielen vracanie.",
+"steps": [
+{
+"h": "Prvá línia, vybrať jeden",
+"d": [
+"Prochlórperazín · 10 mg i.v.",
+"Metoklopramid · 10 mg i.v."
+],
+"n": "V 50-100 ml fyziologického roztoku počas 15 min. Nepokoj: difenhydramín 25 mg i.v. počas 2 min."
+},
+{
+"h": "Pridať protizápalový liek",
+"d": [
+"Ketorolak · 15-30 mg i.v."
+],
+"n": "Počas 1-2 min. Nie pri ochorení obličiek, vrede, antikoagulácii alebo gravidite."
+},
+{
+"h": "Bez cievneho ochorenia a bez triptánu za 24 h",
+"d": [
+"Sumatriptán · 6 mg s.c."
+],
+"n": "Možno raz opakovať po 1 h, max. 12 mg za 24 h."
+},
+{
+"h": "Nezlepšuje sa, alebo prvá línia, ak ju ovládate",
+"d": [
+"Blokáda okcipitálneho nervu: bupivakaín 0,5 % · 2-3 ml na každú stranu"
+],
+"n": "N. occipitalis major, najprv aspirovať."
+},
+{
+"h": "Znížiť riziko recidívy",
+"d": [
+"Dexametazón · 10 mg i.v."
+],
+"n": "Jednorazovo, počas 2-5 min."
+}
+],
+"warn": [
+"Morfín, hydromorfón alebo tramadol: menšia úľava a viac návratov",
+"Triptány pri koronárnej chorobe, NCMP alebo nekontrolovanej hypertenzii",
+"Triptán do 24 h od ergotamínu",
+"Označiť za migrénu každú bolesť hlavy, ktorá ustúpi"
+],
+"call": [
+"Nový deficit, horúčka alebo iná než obvykle → protokol varovných príznakov",
+"Nad 72 h alebo bez odpovede → neurológ"
+],
+"out": [
+"Bolesť zmiernená a toleruje tekutiny",
+"Zopakované normálne vyšetrenie",
+"Akútne lieky ≤ 2 dni v týždni",
+"Vie, kedy sa vrátiť"
+],
+"kw": [
+"bolesť hlavy",
+"svetloplachosť",
+"aura",
+"vracanie",
+"hemikránia"
+],
+"ref": "American Headache Society ED guideline 2025"
+},
+{
+"id": "109",
+"sp": "neuro",
+"t": "Blesková bolesť hlavy a varovné príznaky",
+"s": "Bolesť vrcholí do 1 min alebo akýkoľvek varovný príznak",
+"sev": "high",
+"k": [
+[
+"< 1 min",
+"do maxima bolesti"
+],
+[
+"> 50 rokov",
+"nová bolesť hlavy: myslieť na temporálnu arteritídu"
+],
+[
+"Normálne CT",
+"prípad neuzatvára"
+]
+],
+"ask": [
+"Ihneď natívne CT",
+"CT angiografia hlavy a krku, venózna fáza",
+"Lumbálna punkcia, ak je CT negatívne a viac než 6 h",
+"FW a CRP vo veku nad 50",
+"Karboxyhemoglobín, ak je chorých viac ľudí"
+],
+"pearl": "Aj disekcia, venózna trombóza a vazokonstrikcia majú normálne CT.",
+"steps": [
+{
+"h": "Prejsť varovné príznaky",
+"d": [],
+"n": "Horúčka, deficit, edém papily, nádor, HIV, gravidita alebo šestonedelie, antikoagulanciá, námaha."
+},
+{
+"h": "Horúčka alebo stuhnutá šija: nečakať",
+"d": [
+"Dexametazón · 10 mg i.v.",
+"Ceftriaxón · 2 g i.v.",
+"Vankomycín · 25-30 mg/kg i.v."
+],
+"n": "Dexametazón najprv alebo súčasne. Ceftriaxón počas 30 min, vankomycín 15 mg/min alebo pomalšie. Nad 50 alebo imunosupresia: ampicilín 2 g i.v."
+},
+{
+"h": "Nad 50 s bolesťou čeľuste alebo stratou zraku",
+"d": [
+"Metylprednizolón · 1 g i.v.",
+"Prednizón · 60 mg p.o."
+],
+"n": "Strata zraku: i.v. v 250 ml počas ≥ 1 h, denne 3 dni. Inak p.o."
+},
+{
+"h": "Potvrdená venózna trombóza",
+"d": [
+"Enoxaparín · 1 mg/kg s.c. každých 12 h"
+],
+"n": "Aj pri hemoragickom infarkte. Pri klírense pod 30 ml/min každých 24 h."
+},
+{
+"h": "Bolesť",
+"d": [
+"Paracetamol · 1 g i.v."
+],
+"n": "Počas 15 min. Bez triptánov, kým sa nevylúči vazokonstrikcia."
+}
+],
+"warn": [
+"Prepustiť, lebo analgetikum zabralo",
+"Čakať s kortikoidmi na biopsiu",
+"Prehliadnuť akútny glaukóm: pozrieť oko",
+"Popôrodná bolesť hlavy označená za tenznú"
+],
+"call": [
+"Krv, disekcia alebo trombóza → neurochirurg alebo iktový tím",
+"Strata zraku → ihneď oftalmológ"
+],
+"out": [
+"Príčina určená alebo vylúčená",
+"Očné pozadie a zorné pole",
+"Jasné pokyny na návrat"
+],
+"kw": [
+"náhla bolesť hlavy",
+"najhoršia bolesť hlavy",
+"temporálna arteritída",
+"disekcia",
+"venózna trombóza",
+"RCVS"
+],
+"ref": "ACEP headache policy 2019, ACR/VF GCA 2021, IDSA meningitis 2004"
+},
+{
+"id": "110",
+"sp": "neuro",
+"t": "Akútne vertigo",
+"s": "Je to ucho alebo mozoček?",
+"sev": "mod",
+"k": [
+[
+"HINTS",
+"len pri práve prítomnom nystagme"
+],
+[
+"< 1 min",
+"polohové: Dix-Hallpike"
+],
+[
+"Nedokáže chodiť",
+"myslieť na NCMP"
+]
+],
+"ask": [
+"Trvalé alebo v záchvatoch? Čo ho spúšťa?",
+"Chôdza: dokáže sám sedieť a chodiť?",
+"Trvalé s nystagmom: HINTS",
+"Záchvaty pri zmene polohy: Dix-Hallpike",
+"Glykémia a EKG"
+],
+"pearl": "Pri trvalom vertigu je zlým znamením normálny head impulse test.",
+"steps": [
+{
+"h": "Nejaký centrálny príznak?",
+"d": [],
+"n": "Normálny head impulse test, nystagmus meniaci smer, vertikálna odchýlka očí, nová hluchota, deficit alebo nechodí: liečiť ako NCMP."
+},
+{
+"h": "Polohové, zadný kanálik",
+"d": [],
+"n": "Epleyho manéver na postihnutej strane. Ak pretrváva, opakovať. Lieky netreba."
+},
+{
+"h": "Vracanie a nauzea",
+"d": [
+"Ondansetrón · 4 mg i.v.",
+"Metoklopramid · 10 mg i.v."
+],
+"n": "Vybrať jeden. Ondansetrón počas 2-5 min. Metoklopramid počas 15 min."
+},
+{
+"h": "Trvalé vertigo, krátkodobá úľava",
+"d": [
+"Dimenhydrinát · 50 mg i.v. alebo i.m.",
+"Diazepam · 5 mg p.o."
+],
+"n": "I.v. v 10 ml fyziologického roztoku počas 2 min. Najviac 2-3 dni: spomaľuje kompenzáciu."
+},
+{
+"h": "Vestibulárna neuritída do 72 h",
+"d": [
+"Prednizón · 60 mg p.o. denne"
+],
+"n": "5 dní, potom počas 5 znižovať. Slabé dôkazy: rozhodnúť s pacientom."
+}
+],
+"warn": [
+"Natívne CT na vylúčenie NCMP v zadnej jame: väčšinu prehliadne",
+"HINTS u pacienta bez aktuálneho vertiga alebo nystagmu",
+"Týždne sedatív",
+"Prepustiť niekoho, kto nedokáže chodiť"
+],
+"call": [
+"Akýkoľvek centrálny príznak → MR s difúziou a angiografiou, neurológ",
+"Náhla hluchota → najprv NCMP, potom ORL"
+],
+"out": [
+"Chodí bez pomoci",
+"Toleruje tekutiny",
+"Zapísaný HINTS alebo Dix-Hallpike",
+"Neviesť vozidlo, kým trvajú príznaky"
+],
+"kw": [
+"závrat",
+"BPPV",
+"vestibulárna neuritída",
+"nystagmus",
+"mŕtvica v mozočku",
+"vracanie"
+],
+"ref": "SAEM GRACE-3 2023"
+},
+{
+"id": "111",
+"sp": "neuro",
+"t": "Guillainov-Barrého syndróm",
+"s": "Vzostupná slabosť so slabými alebo chýbajúcimi reflexmi",
+"sev": "high",
+"k": [
+[
+"< 20 ml/kg",
+"vitálna kapacita: intubovať"
+],
+[
+"0,4 g/kg",
+"IVIG denne počas 5 dní"
+],
+[
+"4 týždne",
+"vrchol slabosti"
+]
+],
+"ask": [
+"Vitálna kapacita a inspiračný tlak hneď, potom každých 4-6 h",
+"Reflexy, flexia krku, prehĺtanie, chôdza",
+"Draslík, horčík, fosfát, CK",
+"Lumbálna punkcia: vysoký proteín, málo buniek",
+"EKG a kontinuálne monitorovanie"
+],
+"pearl": "Normálna saturácia kyslíka je falošné upokojenie: klesá posledná.",
+"steps": [
+{
+"h": "Dokáže dýchať?",
+"d": [],
+"n": "Vitálna kapacita pod 20 ml/kg, inspiračný tlak slabší než -30 cmH2O, exspiračný pod 40 alebo pokles o 30 %: elektívna intubácia."
+},
+{
+"h": "Intubácia",
+"d": [
+"Rokurónium · 1,2 mg/kg i.v.",
+"Ketamín · 1 mg/kg i.v."
+],
+"n": "Rátať s veľkými výkyvmi TK: pri nestabilite znížiť dávku ketamínu."
+},
+{
+"h": "Nedokáže sám chodiť, prvé 2 týždne",
+"d": [
+"Imunoglobulín · 0,4 g/kg/deň i.v."
+],
+"n": "Počas 5 dní, pomalý začiatok. Plazmaferéza (4-5 sedení, do 4 týždňov) je rovnocenná."
+},
+{
+"h": "Predchádzať a zmierniť",
+"d": [
+"Enoxaparín · 40 mg s.c. denne",
+"Gabapentín · 300 mg p.o. každých 8 h"
+],
+"n": "Neuropatická bolesť je častá. Pri zlyhaní obličiek oba upraviť."
+},
+{
+"h": "Nestabilný TK alebo rytmus",
+"d": [],
+"n": "Malé dávky krátkodobo pôsobiacich liekov. Bradykardia pri odsávaní: atropín 0,5-1 mg i.v."
+}
+],
+"warn": [
+"Suxametónium: smrteľná hyperkaliémia",
+"Kortikosteroidy: nepomáhajú",
+"Čakať na lumbálnu punkciu: proteín môže byť v prvom týždni normálny",
+"Kombinovať plazmaferézu a potom IVIG"
+],
+"call": [
+"Klesajúca vitálna kapacita, slabosť tváre alebo prehĺtania, dysautonómia → JIS",
+"Každé podozrenie → neurológ a prijatie"
+],
+"out": [
+"Vitálna kapacita zapisovaná každých 4-6 h",
+"Posúdené prehĺtanie",
+"Kontinuálne EKG a TK",
+"Senzitívna úroveň alebo zvierače → MR miechy"
+],
+"kw": [
+"vzostupná obrna",
+"areflexia",
+"slabosť",
+"mravčenie",
+"postinfekčná"
+],
+"ref": "EAN/PNS 2023"
+},
+{
+"id": "112",
+"sp": "neuro",
+"t": "Myastenická kríza",
+"s": "Myasténia so zlyhaním dýchania alebo prehĺtania",
+"sev": "max",
+"k": [
+[
+"< 20 ml/kg",
+"vitálna kapacita: JIS"
+],
+[
+"< 15 ml/kg",
+"intubovať"
+],
+[
+"2 g/kg",
+"IVIG spolu, počas 2-5 dní"
+]
+],
+"ask": [
+"Vitálna kapacita a inspiračný tlak každé 2-4 h",
+"Flexia krku, narátať do 20 na jeden nádych, prehĺtanie",
+"ABR: vzostup CO2 je neskorý",
+"Spúšťač: infekcia, nový liek, operácia",
+"RTG hrudníka"
+],
+"pearl": "Pacient vyzerá pokojne, lebo tvárové svaly nedokážu vyjadriť tieseň.",
+"steps": [
+{
+"h": "Včas podporiť dýchanie",
+"d": [],
+"n": "Posadiť, odsávať, NIV skôr, než CO2 prekročí 45 mmHg, ak sú sekréty zvládnuté. Intubovať elektívne."
+},
+{
+"h": "Intubácia",
+"d": [
+"Rokurónium · 0,6 mg/kg i.v.",
+"Ketamín · 1-2 mg/kg i.v."
+],
+"n": "Rokurónium v polovičnej dávke: veľmi citliví, dlhý účinok. Zrušenie: sugamadex 2-4 mg/kg i.v."
+},
+{
+"h": "Prerušiť pyridostigmín",
+"d": [],
+"n": "Počas intubácie alebo pri množstve sekrétov. Pri zlepšení znova nasadiť."
+},
+{
+"h": "Rýchla imunoterapia, vybrať jednu",
+"d": [
+"Plazmaferéza · 5 sedení",
+"Imunoglobulín · 0,4 g/kg/deň i.v., 5 dní"
+],
+"n": "Plazmaferéza účinkuje rýchlejšie. IVIG začať pomaly."
+},
+{
+"h": "Liečiť infekciu",
+"d": [
+"Ceftriaxón · 2 g i.v. denne"
+],
+"n": "V 100 ml počas 30 min. Voliť lieky, ktoré neblokujú nervovosvalové spojenie."
+}
+],
+"warn": [
+"Fluórchinolóny, makrolidy, aminoglykozidy, i.v. magnézium, betablokátory: respiračné zlyhanie",
+"Vysoké dávky kortikoidov bez zaistených dýchacích ciest",
+"Spoliehať sa na SpO2 alebo ABR",
+"Suxametónium v bežnej dávke: nepredvídateľná odpoveď"
+],
+"call": [
+"Vitálna kapacita pod 20 ml/kg alebo zlé prehĺtanie → JIS",
+"Každá kríza → neurológ kvôli plazmaferéze alebo IVIG"
+],
+"out": [
+"Vývoj vitálnej kapacity",
+"Nové lieky skontrolované po jednom",
+"Liečený spúšťač",
+"Nič per os pri zlom prehĺtaní"
+],
+"kw": [
+"ptóza",
+"diplopia",
+"dysfágia",
+"myasthenia gravis",
+"respiračné zlyhanie"
+],
+"ref": "MGFA international consensus 2016 and 2020"
+},
+{
+"id": "113",
+"sp": "neuro",
+"t": "Akútna kompresia miechy",
+"s": "Slabé nohy, senzitívna úroveň, retencia alebo sedlovitá anestézia",
+"sev": "max",
+"k": [
+[
+"16 mg",
+"dexametazón pri metastáze"
+],
+[
+"> 200 ml",
+"reziduum: podozrenie na cauda equina"
+],
+[
+"Celá chrbtica",
+"MR, nielen bolestivá úroveň"
+]
+],
+"ask": [
+"Urgentná MR celej chrbtice",
+"Močové reziduum, perineálna citlivosť, tonus zvierača",
+"Presný čas straty sily v nohách",
+"CRP, hemokultúry pri horúčke, INR",
+"Nádor, injekčné užívanie drog, antikoagulanciá"
+],
+"pearl": "Kto príde na operáciu po vlastných, po vlastných aj odíde. Kto príde ochrnutý, zriedka sa upraví.",
+"steps": [
+{
+"h": "Chrániť chrbticu",
+"d": [],
+"n": "Pri nestabilite alebo úraze ležať rovno v osi. Pri retencii močový katéter."
+},
+{
+"h": "Metastáza s deficitom",
+"d": [
+"Dexametazón · 16 mg p.o. alebo i.v."
+],
+"n": "I.v. počas 5 min. Potom 16 mg denne v 1-2 dávkach až do operácie alebo rádioterapie."
+},
+{
+"h": "Epidurálny absces: kultivácie, potom antibiotiká",
+"d": [
+"Vankomycín · 25-30 mg/kg i.v.",
+"Ceftriaxón · 2 g i.v. každých 12 h"
+],
+"n": "Vankomycín 15 mg/min alebo pomalšie. Ceftriaxón počas 30 min. Pri deficite alebo sepse neodkladať."
+},
+{
+"h": "Epidurálny hematóm",
+"d": [],
+"n": "Okamžite zrušiť účinok antikoagulancia a operovať."
+},
+{
+"h": "Bolesť",
+"d": [
+"Morfín · 2-5 mg i.v.",
+"Paracetamol · 1 g i.v."
+],
+"n": "Morfín každých 5-10 min podľa účinku. Paracetamol počas 15 min."
+}
+],
+"warn": [
+"Čakať na inkontinenciu: je to neskorý príznak",
+"MR len drieku pri slabosti nôh",
+"Rutinné vysoké dávky metylprednizolónu pri úraze",
+"Kortikoidy pred biopsiou pri pravdepodobnom lymfóme bez deficitu"
+],
+"call": [
+"Potvrdená kompresia → ihneď spinálny chirurg",
+"Metastatická → onkológ a rádioterapia v ten istý deň"
+],
+"out": [
+"Sila, úroveň a zvierače zapísané s časom",
+"Mechúr vyprázdnený",
+"MR hotová alebo preklad prijatý"
+],
+"kw": [
+"cauda equina",
+"paraparéza",
+"retencia moču",
+"bolesť chrbta",
+"epidurálny absces",
+"metastáza"
+],
+"ref": "NICE NG234 2023, IDSA vertebral osteomyelitis 2015"
+},
+{
+"id": "114",
+"sp": "neuro",
+"t": "Intrakraniálna hypertenzia a herniácia",
+"s": "Klesajúce vedomie, rozšírená zrenica, patologické postúry",
+"sev": "max",
+"k": [
+[
+"Hlava 30°",
+"krk rovno, prvý krok"
+],
+[
+"0,5-1 g/kg",
+"manitol"
+],
+[
+"PaCO2 30-35",
+"len ako premostenie"
+]
+],
+"ask": [
+"GCS a zrenice každých 15 min",
+"CT hneď po zaistení dýchacích ciest",
+"Sodík, osmolalita, glykémia, ABR",
+"Koagulácia a antikoagulanciá"
+],
+"pearl": "Bradykardia s hypertenziou a nepravidelným dýchaním: už herniuje.",
+"steps": [
+{
+"h": "Jednoduché opatrenia",
+"d": [],
+"n": "Hlava 30°, krk v strednej čiare, uvoľniť golier a fixáciu kanyly. SpO2 ≥ 94 %, systolický ≥ 110 mmHg."
+},
+{
+"h": "Dýchacie cesty, GCS ≤ 8",
+"d": [
+"Propofol · 1-2 mg/kg i.v.",
+"Rokurónium · 1,2 mg/kg i.v."
+],
+"n": "Pri nízkom TK: ketamín 1-2 mg/kg i.v. namiesto propofolu. Vyhnúť sa hypotenzii."
+},
+{
+"h": "Osmoterapia, vybrať jednu",
+"d": [
+"Manitol 20 % · 0,5-1 g/kg i.v.",
+"NaCl 3 % · 250 ml i.v.",
+"NaCl 23,4 % · 30 ml i.v."
+],
+"n": "Počas 10-20 min. 23,4 % len centrálnym katétrom. Pri hypotenzii hypertonický NaCl."
+},
+{
+"h": "Zrenica stále rozšírená",
+"d": [],
+"n": "Hyperventilovať na PaCO2 30-35 mmHg len cestou na operáciu."
+},
+{
+"h": "Edém pri nádore",
+"d": [
+"Dexametazón · 10 mg i.v."
+],
+"n": "Potom 4 mg každých 6 h. Nie pri NCMP, krvácaní alebo úraze."
+}
+],
+"warn": [
+"Lumbálna punkcia pred CT",
+"Hypotonické alebo glukózové roztoky",
+"Dlhá hyperventilácia: spôsobuje ischémiu",
+"Nitroprusid alebo znižovanie TK pri Cushingovom reflexe"
+],
+"call": [
+"Akýkoľvek príznak herniácie → ihneď neurochirurg, aj pred popisom CT",
+"Hydrocefalus → komorová drenáž"
+],
+"out": [
+"Zrenice skontrolované po každej dávke",
+"Sodík pod 155-160 mEq/l",
+"MAP ≥ 80 mmHg",
+"Diuréza katétrom po manitole"
+],
+"kw": [
+"herniácia",
+"anizokória",
+"Cushingov reflex",
+"intrakraniálna hypertenzia",
+"kóma"
+],
+"ref": "Neurocritical Care Society ENLS, Brain Trauma Foundation 2016"
+},
+{
+"id": "115",
+"sp": "neuro",
+"t": "Kóma neznámej príčiny",
+"s": "GCS ≤ 8 bez jasnej príčiny",
+"sev": "max",
+"k": [
+[
+"Glykémia",
+"v prvej minúte"
+],
+[
+"Zrenice",
+"štrukturálna či toxická?"
+],
+[
+"A. basilaris",
+"NCMP, ktorá sa prehliada"
+]
+],
+"ask": [
+"Glykémia pri lôžku",
+"Zrenice, postavenie očí, odpoveď na každej strane",
+"ABR s CO a laktátom, sodík, vápnik, amoniak",
+"EKG: QRS a QT",
+"CT plus CT angiografia"
+],
+"pearl": "Normálne CT: a. basilaris, nekonvulzívny záchvat, otrava, infekcia.",
+"steps": [
+{
+"h": "ABC a krk",
+"d": [],
+"n": "Kyslík, teplota, golier pri možnom úraze."
+},
+{
+"h": "Čo sa dá zvrátiť hneď",
+"d": [
+"Glukóza · 25 g i.v.",
+"Naloxón · 0,04-0,4 mg i.v.",
+"Tiamín · 200 mg i.v."
+],
+"n": "Glukóza pod 60 mg/dl (3,3 mmol/l). Naloxón každé 2-3 min pri pomalom dýchaní. Tiamín v 100 ml počas 30 min."
+},
+{
+"h": "Nechráni si dýchacie cesty",
+"d": [
+"Ketamín · 1-2 mg/kg i.v.",
+"Rokurónium · 1,2 mg/kg i.v."
+],
+"n": "Pred relaxáciou zapísať neurologické vyšetrenie."
+},
+{
+"h": "Horúčka alebo bez vysvetlenia",
+"d": [
+"Ceftriaxón · 2 g i.v.",
+"Vankomycín · 25-30 mg/kg i.v.",
+"Aciklovir · 10 mg/kg i.v."
+],
+"n": "Najprv dexametazón 10 mg i.v. Ceftriaxón počas 30 min, aciklovir počas 1 h, vankomycín 15 mg/min alebo pomalšie. Nad 50: pridať ampicilín 2 g i.v."
+},
+{
+"h": "Deviácia očí alebo jemné zášklby",
+"d": [
+"Lorazepam · 4 mg i.v."
+],
+"n": "Počas 2 min. Liečiť ako status a žiadať EEG."
+}
+],
+"warn": [
+"Flumazenil ako test: kŕče",
+"Zvaliť to na alkohol bez CT alebo glykémie",
+"CT s nechránenými dýchacími cestami",
+"Bez CT angiografie pri kmeňových príznakoch"
+],
+"call": [
+"Uzáver a. basilaris → trombektomické centrum",
+"Expanzia alebo herniácia → neurochirurg",
+"Príčina nezistená → JIS, punkcia, EEG"
+],
+"out": [
+"GCS a zrenice každých 15 min",
+"Anamnéza: lieky, kedy bol naposledy v poriadku",
+"Zapísaná príčina alebo plán"
+],
+"kw": [
+"v bezvedomí",
+"nereaguje",
+"nízke GCS",
+"sopor",
+"predávkovanie"
+],
+"ref": "Neurocritical Care Society ENLS coma, IDSA meningitis 2004"
+},
+{
+"id": "116",
+"sp": "neuro",
+"t": "Bellova obrna",
+"s": "Celá polovica tváre vrátane čela",
+"sev": "mod",
+"k": [
+[
+"Čelo",
+"postihnuté: periférna"
+],
+[
+"72 h",
+"na začatie kortikoidov"
+],
+[
+"Oko",
+"je to, čo sa stratí"
+]
+],
+"ask": [
+"Vie zvraštiť čelo a zavrieť oko?",
+"Zvyšok neurologického vyšetrenia vrátane chôdze",
+"Pozrieť ucho a podnebie, či sú vezikuly",
+"Glykémia u diabetika",
+"Začiatok: hodiny, nie mesiace"
+],
+"pearl": "Ak je čelo ušetrené, je to NCMP, kým sa nedokáže opak.",
+"steps": [
+{
+"h": "Potvrdiť, že je periférna a izolovaná",
+"d": [],
+"n": "Akákoľvek slabosť končatiny, diplopia, vertigo alebo dyzartria: protokol NCMP."
+},
+{
+"h": "Kortikoid do 72 h",
+"d": [
+"Prednizón · 60 mg p.o. denne"
+],
+"n": "5 dní, potom znižovať o 10 mg za deň (spolu 10 dní). Alternatíva: prednizolón 50 mg p.o. denne počas 10 dní."
+},
+{
+"h": "Ťažká alebo úplná obrna: pridať antivirotikum",
+"d": [
+"Valaciklovir · 1 g p.o. každých 8 h"
+],
+"n": "7 dní. Nikdy samotný. Pri zlyhaní obličiek upraviť."
+},
+{
+"h": "Vezikuly alebo silná bolesť ucha (Ramsay Hunt)",
+"d": [
+"Valaciklovir · 1 g p.o. každých 8 h",
+"Prednizón · 60 mg p.o. denne"
+],
+"n": "7-10 dní, kontrola ORL."
+},
+{
+"h": "Chrániť oko",
+"d": [],
+"n": "Cez deň umelé slzy každé 1-2 h, na noc masť a prelepenie, vonku okuliare."
+}
+],
+"warn": [
+"Zabudnúť na ochranu oka: vred rohovky",
+"Antivirotikum bez kortikoidu",
+"Nekontrolovať glykémiu diabetika na kortikoidoch",
+"Označiť za Bellovu obrnu pomaly postupujúcu alebo obojstrannú obrnu"
+],
+"call": [
+"Červené alebo bolestivé oko → oftalmológ do 24 h",
+"Obojstranná, recidivujúca alebo s inými nervami → neurológ"
+],
+"out": [
+"Zvyšok vyšetrenia normálny",
+"Pokyny k oku odovzdané a pochopené",
+"Kontrola o 1-2 týždne",
+"Bez úpravy o 3 mesiace → špecialista"
+],
+"kw": [
+"obrna tváre",
+"pokles kútika",
+"nezavrie oko",
+"Ramsay Hunt",
+"krivé ústa"
+],
+"ref": "AAO-HNS Bell's palsy 2013, AAN 2012"
+},
+{
+"id": "117",
+"sp": "psiq",
+"t": "Agitovaný pacient",
+"s": "Nebezpečný sebe alebo iným, slová ho neupokoja",
+"sev": "high",
+"k": [
+[
+"5 min",
+"najprv skúsiť rozhovor"
+],
+[
+"Glykémia",
+"a SpO2: vždy"
+],
+[
+"15 min",
+"prehodnotiť po každej dávke"
+]
+],
+"ask": [
+"Glykémia, SpO2, teplota, pulz čo najskôr",
+"Somatická príčina? Horúčka, dezorientácia, abnormálne vitálne funkcie, nad 45 bez anamnézy",
+"Alkohol, stimulanciá, abstinencia",
+"Po upokojení EKG: QTc"
+],
+"pearl": "Bez psychiatrickej anamnézy: somatická príčina, kým sa nedokáže opak.",
+"steps": [
+{
+"h": "Deeskalácia",
+"d": [],
+"n": "Hovorí jeden, odstup dvoch natiahnutých rúk, voľný východ, ponúknuť možnosti. Ochranka mimo dohľadu."
+},
+{
+"h": "Prijíma lieky p.o.",
+"d": [
+"Lorazepam · 1-2 mg p.o.",
+"Olanzapín · 10 mg p.o."
+],
+"n": "Vybrať jeden. Lorazepam: abstinencia alebo stimulanciá. Olanzapín: psychóza."
+},
+{
+"h": "Odmieta: intramuskulárne, vybrať jednu možnosť",
+"d": [
+"Droperidol · 5 mg i.m. + midazolam · 5 mg i.m.",
+"Haloperidol · 5 mg i.m. + midazolam · 5 mg i.m.",
+"Olanzapín · 10 mg i.m. samotný"
+],
+"n": "Podľa potreby raz opakovať po 15-20 min (olanzapín: po 2 h). Nad 65 alebo krehký: polovica dávky alebo menej."
+},
+{
+"h": "Bezprostredné ohrozenie života",
+"d": [
+"Ketamín · 4 mg/kg i.m.",
+"Ketamín · 1 mg/kg i.v."
+],
+"n": "I.v. počas 1-2 min. Len s pripravenosťou intubovať."
+},
+{
+"h": "Po každej sedácii",
+"d": [],
+"n": "Na bok, SpO2 a kapnografia, TK každých 5-15 min, obmedzenia včas odstrániť."
+}
+],
+"warn": [
+"Obmedzenie tvárou nadol alebo tlak na hrudník: zabíja",
+"I.m. olanzapín s parenterálnym benzodiazepínom alebo alkoholom: kardiorespiračné zastavenie",
+"Benzodiazepín u opitého bez monitora",
+"Nikdy nehľadať príčinu"
+],
+"call": [
+"Teplota nad 39 °C, rigidita alebo hlboká sedácia → JIS",
+"Somatická príčina vylúčená → psychiater"
+],
+"out": [
+"Glykémia, teplota a EKG hotové",
+"Zapísaný čas a dôvod obmedzenia",
+"Nepretržité monitorovanie počas sedácie"
+],
+"kw": [
+"agresívny",
+"násilný",
+"agitovanosť",
+"excitovaný",
+"obmedzenie",
+"sedácia"
+],
+"ref": "ACEP severe agitation 2023, Project BETA 2012"
+},
+{
+"id": "118",
+"sp": "psiq",
+"t": "Delírium u staršieho pacienta",
+"s": "Akútna kolísavá zmätenosť s poruchou pozornosti",
+"sev": "high",
+"k": [
+[
+"4AT ≥ 4",
+"pravdepodobné delírium"
+],
+[
+"Hodiny-dni",
+"začiatok, a kolíše"
+],
+[
+"Príčina",
+"je liečba"
+]
+],
+"ask": [
+"Glykémia, SpO2, teplota, mechúr a rektum",
+"Zoznam liekov: anticholinergiká, benzodiazepíny, opioidy",
+"Sodík, vápnik, kreatinín, krvný obraz, moč pri príznakoch",
+"EKG, RTG hrudníka. CT pri páde, antikoagulanciu alebo deficite"
+],
+"pearl": "Aj tichý, ospalý pacient má delírium, a má najhoršiu prognózu.",
+"steps": [
+{
+"h": "Hľadať a liečiť príčinu",
+"d": [],
+"n": "Infekcia, retencia, zápcha, bolesť, hypoxia, infarkt, lieky, abstinencia."
+},
+{
+"h": "Najprv liečiť bolesť",
+"d": [
+"Paracetamol · 1 g p.o."
+],
+"n": "Každých 8 h, max. 3 g/deň. Pod 50 kg: 15 mg/kg na dávku."
+},
+{
+"h": "Bez liekov",
+"d": [],
+"n": "Okuliare, načúvacie prístroje, rodina, cez deň svetlo, chodiť, voda, odstrániť kanyly a katétre."
+},
+{
+"h": "Len ak je nebezpečný alebo trpí",
+"d": [
+"Haloperidol · 0,5 mg p.o. alebo i.m.",
+"Olanzapín · 2,5 mg p.o."
+],
+"n": "Vybrať jeden. Možno opakovať po 30-60 min. Najprv EKG."
+},
+{
+"h": "Parkinsonova choroba alebo demencia s Lewyho telieskami",
+"d": [
+"Kvetiapín · 12,5-25 mg p.o."
+],
+"n": "Nikdy haloperidol."
+}
+],
+"warn": [
+"Haloperidol 5 mg u staršieho pacienta",
+"Benzodiazepíny, okrem abstinencie od alkoholu alebo sedatív",
+"Liečiť asymptomatickú bakteriúriu ako príčinu",
+"Fyzické obmedzenie alebo katéter z pohodlnosti"
+],
+"call": [
+"Sepsa, deficit alebo klesajúce GCS → resuscitačná miestnosť, CT",
+"Príčina neznáma → prijať, geriater alebo internista"
+],
+"out": [
+"Zapísaná príčina",
+"Skontrolovaný mechúr a liečená bolesť",
+"QTc pod 500 ms",
+"Rodina informovaná: nie je to demencia"
+],
+"kw": [
+"zmätenosť",
+"dezorientácia",
+"starší",
+"večerný nepokoj",
+"hypoaktívne",
+"agitovanosť"
+],
+"ref": "NICE CG103, SIGN 157"
+},
+{
+"id": "119",
+"sp": "psiq",
+"t": "Akútna psychóza",
+"s": "Bludy alebo halucinácie pri jasnom vedomí",
+"sev": "high",
+"k": [
+[
+"Najprv organická",
+"pri prvej epizóde alebo nad 40"
+],
+[
+"Hlasy",
+"opýtať sa: dávajú príkazy?"
+],
+[
+"QTc",
+"pred antipsychotikom"
+]
+],
+"ask": [
+"Vitálne funkcie, teplota, glykémia",
+"Orientácia a pozornosť: ak sú narušené, je to delírium",
+"Drogy, kortikoidy, dopaminergiká, abstinencia",
+"Neurologické vyšetrenie. CT pri prvej epizóde s atypickými znakmi",
+"Tehotenský test, EKG, elektrolyty, TSH"
+],
+"pearl": "Zrakové halucinácie s kolísavou pozornosťou ukazujú na somatickú príčinu.",
+"steps": [
+{
+"h": "Bezpečná miestnosť",
+"d": [],
+"n": "Odstrániť predmety, dvaja pracovníci, krátke vety, blud nevyvracať."
+},
+{
+"h": "Prijíma p.o. liečbu, vybrať jeden",
+"d": [
+"Olanzapín · 10 mg p.o.",
+"Risperidón · 2 mg p.o."
+],
+"n": "Prvá epizóda: začať polovičnou dávkou. Lorazepam 1-2 mg p.o. pri veľkej úzkosti."
+},
+{
+"h": "Odmieta a je riziko",
+"d": [
+"Haloperidol · 5 mg i.m.",
+"Lorazepam · 2 mg i.m."
+],
+"n": "Oba spolu. Alternatíva: samotný olanzapín 10 mg i.m. Prehodnotiť o 15-30 min."
+},
+{
+"h": "Mutistický, rigidný, zotrváva v polohách: katatónia",
+"d": [
+"Lorazepam · 1-2 mg i.v."
+],
+"n": "Pomaly počas 2 min. Zlepšenie za 10-30 min ju podporuje. Vysadiť antipsychotiká."
+}
+],
+"warn": [
+"Označiť ju za psychiatrickú bez zmerania teploty, glykémie a pozornosti",
+"Prehliadnuť autoimunitnú encefalitídu: mladý, kŕče, abnormálne pohyby",
+"Prepustiť bez otázky na samovraždu a príkazy ublížiť",
+"Antipsychotikum pri katatónii: môže spustiť malígny syndróm"
+],
+"call": [
+"Riziko pre seba alebo iných, alebo prvá epizóda → psychiater pred prepustením",
+"Horúčka, kŕče alebo kolísavé vedomie → prijať na somatické oddelenie, lumbálna punkcia"
+],
+"out": [
+"Zapísané riziko samovraždy a násilia",
+"Skontrolované EKG a glykémia",
+"Prítomný zodpovedný dospelý",
+"Po haloperidole vyšetrená dystónia"
+],
+"kw": [
+"halucinácie",
+"bludy",
+"hlasy",
+"paranoja",
+"schizofrénia",
+"mánia"
+],
+"ref": "NICE CG178, ACEP adult psychiatric patient 2017"
+},
+{
+"id": "120",
+"sp": "psiq",
+"t": "Riziko samovraždy",
+"s": "Pokus, plán alebo myšlienky na smrť",
+"sev": "high",
+"k": [
+[
+"Pýtať sa priamo",
+"myšlienku to nenasadí"
+],
+[
+"Nikdy sám",
+"kým nie je vyšetrený"
+],
+[
+"Paracetamol",
+"hladina pri každom predávkovaní"
+]
+],
+"ask": [
+"Myšlienky, plán, prostriedky, úmysel, predchádzajúce pokusy",
+"Čo užil, koľko, o ktorej",
+"Hladina paracetamolu, EKG, glykémia, tehotenský test",
+"Alkohol, psychóza, s kým žije"
+],
+"pearl": "Smrteľnosť metódy nemeria úmysel: opýtať sa, čo očakával, že sa stane.",
+"steps": [
+{
+"h": "Najprv telo",
+"d": [],
+"n": "Liečiť predávkovanie, ranu alebo obesenie. Pozri protokol otráveného pacienta."
+},
+{
+"h": "Nepretržitý dohľad",
+"d": [],
+"n": "Určená jedna osoba. Odobrať lieky, opasky, čepele a šnúry."
+},
+{
+"h": "Hovoriť osamote a s triezvym",
+"d": [],
+"n": "Použiť štruktúrovaný nástroj (C-SSRS), potom hovoriť s rodinou."
+},
+{
+"h": "Silná tieseň",
+"d": [
+"Lorazepam · 1 mg p.o."
+],
+"n": "Jednorazovo. Nie pri intoxikácii alebo sedácii."
+},
+{
+"h": "Ak je bezpečné ísť domov",
+"d": [],
+"n": "Písomný bezpečnostný plán, prostriedky odstránené, niekto je s ním, termín do 7 dní."
+}
+],
+"warn": [
+"Prepustiť na základe škály alebo sľubu, že si neublíži",
+"Hodnotiť ešte počas intoxikácie",
+"Prepustiť s plným balením tricyklických antidepresív alebo bez otázky na strelné zbrane",
+"„Chce len pozornosť“: veta, ktorá predchádza mnohým úmrtiam"
+],
+"call": [
+"Plán s úmyslom, násilná metóda, psychóza alebo bez opory → psychiater a prijatie",
+"Užitý paracetamol, tricyklické antidepresívum, blokátor kalciových kanálov alebo betablokátor → toxikológ"
+],
+"out": [
+"Somaticky stabilizovaný",
+"Zapísané riziko a zdôvodnenie",
+"Vyriešený sprievod a prostriedky",
+"Termín s dátumom a hodinou"
+],
+"kw": [
+"samovražedné myšlienky",
+"sebapoškodzovanie",
+"predávkovanie",
+"depresia",
+"pokus o samovraždu"
+],
+"ref": "NICE NG225 2022, ACEP adult psychiatric patient 2017"
+},
+{
+"id": "121",
+"sp": "psiq",
+"t": "Panický atak",
+"s": "Strach vrcholí do 10 min, vyšetrenia normálne",
+"sev": "mod",
+"k": [
+[
+"10 min",
+"do vrcholu"
+],
+[
+"EKG",
+"u každého pacienta"
+],
+[
+"Vylúčenie",
+"tak sa diagnostikuje"
+]
+],
+"ask": [
+"EKG, SpO2, teplota, dychová frekvencia",
+"Glykémia",
+"Riziko pľúcnej embólie, koronárnej choroby, astmy",
+"Drogy, kofeín, abstinencia od alkoholu, štítna žľaza",
+"Troponín pri bolesti na hrudníku a rizikových faktoroch"
+],
+"pearl": "SpO2 je pri panike normálna: ak je nízka, hľadať niečo iné.",
+"steps": [
+{
+"h": "Najprv vylúčiť, čo zabíja",
+"d": [],
+"n": "Embólia, infarkt, arytmia, astma, hypoglykémia, abstinencia."
+},
+{
+"h": "Upokojiť a spomaliť dýchanie",
+"d": [],
+"n": "Tiché miesto. Nádych nosom 4 s, výdych ústami 6 s, spolu s lekárom."
+},
+{
+"h": "Vysvetliť, čo sa deje",
+"d": [],
+"n": "Príznaky sú skutočné, prejdú za 20-30 min a nespôsobia smrť ani zošalenie."
+},
+{
+"h": "Neutíši sa",
+"d": [
+"Lorazepam · 1 mg p.o."
+],
+"n": "Jednorazovo, u starších 0,5 mg. Alternatíva: diazepam 5 mg p.o."
+},
+{
+"h": "Pri prepustení",
+"d": [],
+"n": "Odoslať na kognitívno-behaviorálnu terapiu a pri recidívach SSRI cez všeobecného lekára."
+}
+],
+"warn": [
+"Dýchanie do papierového vrecka: hypoxia",
+"Diagnostikovať paniku pri neustupujúcej tachykardii",
+"Prepustiť s balením benzodiazepínov",
+"Prvá epizóda nad 40: somatická príčina, kým sa nedokáže opak"
+],
+"call": [
+"Abnormálne EKG, SpO2 pod 95 % alebo synkopa → somatické vyšetrenie",
+"Samovražedné myšlienky → psychiater"
+],
+"out": [
+"Vitálne funkcie opäť normálne",
+"EKG normálne a podpísané",
+"Opýtané na samovraždu a alkohol",
+"Dohodnutá kontrola"
+],
+"kw": [
+"úzkosť",
+"palpitácie",
+"hyperventilácia",
+"mravčenie",
+"strach zo smrti",
+"tlak na hrudníku"
+],
+"ref": "NICE CG113"
+},
+{
+"id": "122",
+"sp": "psiq",
+"t": "Akútna dystónia",
+"s": "Náhly bolestivý spazmus po antipsychotiku alebo antiemetiku",
+"sev": "mod",
+"k": [
+[
+"< 5 dní",
+"od lieku, zvyčajne hodiny"
+],
+[
+"10-20 min",
+"do odpovede i.v."
+],
+[
+"Stridor",
+"laryngeálna: urgentný stav"
+]
+],
+"ask": [
+"Haloperidol, metoklopramid, droperidol, prochlórperazín v posledných dňoch",
+"Pri vedomí a orientovaný? Pri dystónii áno",
+"Stridor, hlas, SpO2",
+"Teplota a rigidita: malígny syndróm?"
+],
+"pearl": "Ak po anticholinergiku ustúpi, diagnóza je potvrdená.",
+"steps": [
+{
+"h": "Dýchacie cesty",
+"d": [],
+"n": "Stridor alebo nízka SpO2: kyslík, ihneď i.v. liečba a tím na dýchacie cesty."
+},
+{
+"h": "Anticholinergikum, vybrať jedno",
+"d": [
+"Difenhydramín · 25-50 mg i.v.",
+"Benztropín · 1-2 mg i.v.",
+"Biperidén · 2,5-5 mg i.v."
+],
+"n": "I.v. počas 2-5 min alebo i.m. Pri neúplnej úprave raz opakovať po 15-30 min."
+},
+{
+"h": "Neustupuje",
+"d": [
+"Diazepam · 5 mg i.v."
+],
+"n": "Pomaly počas 2 min. Znova zvážiť tetanus, kŕče, nízky vápnik, strychnín."
+},
+{
+"h": "Zabrániť návratu, vybrať jeden",
+"d": [
+"Biperidén · 2 mg p.o. každých 12 h",
+"Benztropín · 1-2 mg p.o. každých 12 h"
+],
+"n": "Počas 2-3 dní: vyvolávajúci liek účinkuje dlhšie než injekcia."
+},
+{
+"h": "Vysadiť vyvolávajúci liek",
+"d": [],
+"n": "Zapísať ho do dokumentácie a povedať pacientovi jeho názov."
+}
+],
+"warn": [
+"Diagnostikovať hystériu, kŕče alebo tetanus bez otázky na lieky",
+"Prepustiť bez p.o. liečby na 2-3 dni",
+"Znova podať na nauzeu metoklopramid",
+"Anticholinergikum bez opatrnosti pri glaukóme s uzavretým uhlom alebo retencii moču"
+],
+"call": [
+"Laryngeálny spazmus → resuscitačná miestnosť",
+"Horúčka, rigidita alebo zmätenosť → protokol malígneho syndrómu"
+],
+"out": [
+"Bez príznakov 1-2 h",
+"P.o. liek vydaný",
+"Vyvolávajúci liek zapísaný ako nežiaduca reakcia",
+"Neviesť vozidlo: sedácia"
+],
+"kw": [
+"tortikolis",
+"okulogyrická kríza",
+"trizmus",
+"stuhnutý krk",
+"vyplazený jazyk",
+"metoklopramid"
+],
+"ref": "Goldfrank's Toxicologic Emergencies; StatPearls Dystonic Reactions"
+},
+{
+"id": "123",
+"sp": "psiq",
+"t": "Malígny neuroleptický syndróm",
+"s": "Horúčka, rigidita „olovenej rúrky“ a zmätenosť na antipsychotikách",
+"sev": "max",
+"k": [
+[
+"Dni",
+"vývoja, nie hodiny"
+],
+[
+"CK > 1000",
+"U/l, typicky"
+],
+[
+"Vysadiť",
+"antipsychotikum ešte dnes"
+]
+],
+"ask": [
+"Teplota jadra",
+"CK, kreatinín, draslík, vápnik, ABR",
+"Leukocyty, kultivácie, lumbálna punkcia pri možnej infekcii",
+"Zmena dávky, depotná injekcia, vysadená levodopa?",
+"EKG"
+],
+"pearl": "Pomalý, rigidný, znížené reflexy: malígny. Rýchly, tremor, klonus: sérotonínový.",
+"steps": [
+{
+"h": "Odstrániť spúšťač",
+"d": [],
+"n": "Všetky blokátory dopamínu vrátane metoklopramidu. Ak bola vysadená levodopa, znova nasadiť."
+},
+{
+"h": "Chladiť a hydratovať",
+"d": [
+"NaCl 0,9 % · 1-2 l i.v."
+],
+"n": "V prvých hodinách, potom diuréza 1-2 ml/kg/h pri vysokej CK. Aktívne chladiť pod 38,5 °C."
+},
+{
+"h": "Rigidita a agitovanosť",
+"d": [
+"Lorazepam · 1-2 mg i.v."
+],
+"n": "Počas 2 min, každých 4-6 h."
+},
+{
+"h": "Stredne ťažký až ťažký",
+"d": [
+"Bromokriptín · 2,5 mg sondou alebo p.o. každých 8 h",
+"Dantrolén · 1-2,5 mg/kg i.v."
+],
+"n": "Dantrolén: každá 20 mg liekovka v 60 ml sterilnej vody, rýchlo. Potom 1 mg/kg každých 6 h, max. 10 mg/kg/deň."
+},
+{
+"h": "Nad 41 °C alebo nedokáže dýchať",
+"d": [
+"Rokurónium · 1,2 mg/kg i.v."
+],
+"n": "Intubovať a relaxovať. Nie suxametónium: hyperkaliémia."
+}
+],
+"warn": [
+"Viac haloperidolu pre agitovanosť",
+"Paracetamol namiesto fyzikálneho chladenia",
+"Nezmerať CK u rigidného pacienta s horúčkou",
+"Bromokriptín pri možnom sérotonínovom syndróme"
+],
+"call": [
+"Každý prípad → JIS",
+"Anúria, draslík ≥ 6 mEq/l alebo refraktérna acidóza → dialýza"
+],
+"out": [
+"Teplota každých 15-30 min",
+"CK, kreatinín a draslík každých 6-12 h",
+"Tromboprofylaxia",
+"Bez antipsychotika najmenej 2 týždne"
+],
+"kw": [
+"NMS",
+"rigidita",
+"hypertermia",
+"vysoká CK",
+"haloperidol",
+"zmätenosť"
+],
+"ref": "Goldfrank's Toxicologic Emergencies, Berman 2011"
+},
+{
+"id": "124",
+"sp": "psiq",
+"t": "Sérotonínový syndróm",
+"s": "Klonus, tremor a agitovanosť po sérotonergnom lieku",
+"sev": "high",
+"k": [
+[
+"Klonus",
+"kľúčový príznak, vyšetriť členky"
+],
+[
+"< 24 h",
+"od lieku alebo zmeny dávky"
+],
+[
+"41 °C",
+"intubovať a relaxovať"
+]
+],
+"ask": [
+"Vyvolateľný, spontánny alebo okulárny klonus (Hunterove kritériá)",
+"SSRI, inhibítor MAO, tramadol, linezolid, MDMA, metylénová modrá",
+"Teplota jadra",
+"CK, kreatinín, draslík, ABR",
+"EKG: QRS a QT"
+],
+"pearl": "Rigidita v nohách väčšia než v rukách, s klonom a hnačkou: sérotonínový.",
+"steps": [
+{
+"h": "Vysadiť všetky sérotonergné lieky",
+"d": [],
+"n": "Väčšina ľahkých prípadov sa len s týmto upraví do 24 h."
+},
+{
+"h": "Agitovanosť, tremor, vysoký TK",
+"d": [
+"Diazepam · 5-10 mg i.v."
+],
+"n": "Počas 2-5 min, opakovať každých 10 min podľa účinku. Alternatíva: lorazepam 2 mg i.v."
+},
+{
+"h": "Stredne ťažký alebo bez odpovede",
+"d": [
+"Cyproheptadín · 12 mg p.o. alebo sondou"
+],
+"n": "Potom 2 mg každé 2 h do zlepšenia, potom 8 mg každých 6 h. Max. 32 mg/deň."
+},
+{
+"h": "Hypotenzia",
+"d": [
+"Noradrenalín · 0,05-0,1 mcg/kg/min i.v."
+],
+"n": "8 mg v 250 ml glukózy 5 % (32 mcg/ml). Na inhibítore MAO: nikdy dopamín."
+},
+{
+"h": "Nad 41 °C alebo ťažká rigidita",
+"d": [
+"Rokurónium · 1,2 mg/kg i.v."
+],
+"n": "Intubovať, relaxovať a aktívne chladiť. Teplo vzniká vo svaloch."
+}
+],
+"warn": [
+"Fentanyl, tramadol alebo petidín na bolesť či sedáciu",
+"Fyzické obmedzenie: zvyšuje teplotu a laktát",
+"Paracetamol na horúčku: neúčinkuje",
+"Suxametónium pri hyperkaliémii alebo rabdomyolýze"
+],
+"call": [
+"Teplota nad 38,5 °C, rigidita alebo nestabilita → JIS",
+"Pochybnosť s malígnym syndrómom → toxikológ"
+],
+"out": [
+"Klonus ustupuje",
+"Zopakovaná teplota a CK",
+"Pozorovať ≥ 6 h pri ľahkom, 24 h pri stredne ťažkom",
+"Zapísaná interakcia"
+],
+"kw": [
+"sérotonínová toxicita",
+"klonus",
+"tremor",
+"hyperreflexia",
+"SSRI",
+"MDMA",
+"hnačka"
+],
+"ref": "Hunter criteria 2003, Boyer NEJM 2005"
+}
+]

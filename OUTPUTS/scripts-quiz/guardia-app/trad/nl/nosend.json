@@ -1,0 +1,594 @@
+[
+{
+"id": "n01",
+"t": "Epigastrische pijn bij diabetes",
+"looks": "Gastritis",
+"is": "Onderwandinfarct",
+"ask": [
+"Begon het in rust of bij inspanning?",
+"Zweten, misselijk of kortademig?",
+"Diabetes, roken, hoge bloeddruk, coronairlijden?",
+"Is de buik soepel en niet drukpijnlijk?"
+],
+"req": [
+"12-afleidingen-ECG binnen 10 min, plus rechtszijdige afleidingen V3R-V4R bij inferieure afwijkingen",
+"Posterieure afleidingen V7-V9 bij ST-depressie in V1-V3",
+"Hoogsensitieve troponine op 0 en 1-3 uur"
+],
+"rule": [
+"Geen ontslag voordat: twee ECG's en seriële troponines normaal zijn",
+"Verlichting door een antacidum bewijst niets",
+"ST-elevatie → activeer reperfusie, wacht niet op troponine"
+],
+"card": "002"
+},
+{
+"id": "n02",
+"t": "Eerste niersteenkoliek na het 60e jaar",
+"looks": "Niersteen",
+"is": "Lekkend aneurysma van de abdominale aorta",
+"ask": [
+"Eerder stenen gehad?",
+"Flauwgevallen of bijna?",
+"Roken, hoge bloeddruk, bekend aneurysma of familieanamnese?",
+"Pijn in rug of lies die niet verandert met houding?"
+],
+"req": [
+"Nu echo aorta aan bed",
+"CT-angiografie bij aorta ≥ 3 cm en stabiel",
+"Bloedbeeld, kruisproef, creatinine"
+],
+"rule": [
+"Geen ontslag voordat: de aorta in beeld is geweest en < 3 cm meet",
+"Bloed in de urine sluit een aneurysma niet uit",
+"Hypotensie met bekend aneurysma → OK, niet in de rij voor CT"
+],
+"card": "165"
+},
+{
+"id": "n03",
+"t": "Acute pijn op de borst of in de rug met normaal ECG",
+"looks": "Spierverrekking",
+"is": "Acute aortadissectie",
+"ask": [
+"Was de pijn vanaf de eerste minuut maximaal?",
+"Trekt de pijn naar rug, nek of buik?",
+"Bekend aneurysma, Marfansyndroom, bicuspide klep of aortachirurgie?",
+"Flauwvallen, zwakte van een ledemaat of visusverlies, ook kort?"
+],
+"req": [
+"Bloeddruk aan beide armen en pulsaties in vier ledematen",
+"CT-angiografie van de hele aorta bij hoog risico",
+"D-dimeer alleen bij laag risico (ADD-RS 0-1)",
+"Echo aan bed: effusie, aorta-insufficiëntie"
+],
+"rule": [
+"Geen ontslag voordat: de risicoscore voor aortadissectie is vastgelegd en de bijbehorende test negatief is",
+"Een normale X-thorax sluit het niet uit",
+"Geen antistolling of trombolytica zolang de verdenking bestaat"
+],
+"card": "005"
+},
+{
+"id": "n04",
+"t": "Acute hoofdpijn die verdween met een pijnstiller",
+"looks": "Migraine",
+"is": "Subarachnoïdale bloeding",
+"ask": [
+"Was de pijn maximaal in minder dan 1 min?",
+"Anders dan alle eerdere hoofdpijn?",
+"Flauwvallen, braken, insult of nekpijn bij het begin?",
+"Begonnen bij inspanning of seks?",
+"Aneurysma in de familie?"
+],
+"req": [
+"CT hersenen zonder contrast, liefst binnen 6 uur na begin",
+"Bij > 6 uur en normale CT: lumbaalpunctie of CT-angiografie",
+"Nekstijfheid, n. oculomotorius en fundoscopie"
+],
+"rule": [
+"Geen ontslag voordat: CT binnen 6 uur na begin normaal is, beoordeeld door een expert, of lumbaalpunctie of CT-angiografie normaal is",
+"Verlichting door behandeling sluit een bloeding niet uit",
+"Normaal neurologisch onderzoek sluit het niet uit"
+],
+"card": "105"
+},
+{
+"id": "n05",
+"t": "Flauwvallen bij inspanning of zonder waarschuwing",
+"looks": "Gewoon flauwvallen",
+"is": "Aritmie of structurele hartziekte",
+"ask": [
+"Was het bij inspanning of liggend?",
+"Hartkloppingen of pijn op de borst vooraf?",
+"Voortekenen zoals warmte, misselijkheid of zweten?",
+"Plotse dood in de familie vóór het 50e jaar?",
+"Bekende hartziekte of QT-verlengende middelen?"
+],
+"req": [
+"12-afleidingen-ECG: QT, deltagolf, Brugada-patroon, blok, hypertrofie",
+"Continue ECG-bewaking",
+"Echocardiogram bij souffle, afwijkend ECG of inspanningsgebonden",
+"Troponine bij pijn op de borst of afwijkend ECG"
+],
+"rule": [
+"Geen ontslag voordat: het ECG normaal is en er geen cardiaal alarmsignaal is",
+"Syncope bij inspanning → opnemen of dezelfde dag cardioloog",
+"Geen sport tot het onderzocht is"
+],
+"card": "019"
+},
+{
+"id": "n06",
+"t": "Angst met benauwdheid en snelle pols",
+"looks": "Paniekaanval",
+"is": "Longembolie",
+"ask": [
+"Recente operatie, immobiliteit of lange reis?",
+"Oestrogenen, zwanger of postpartum?",
+"Maligniteit of eerder een stolsel?",
+"Zwelling of pijn in één been?",
+"Pijn bij inademen, bloed ophoesten of flauwvallen?"
+],
+"req": [
+"SpO2 in rust en bij lopen, ademfrequentie, ECG",
+"Wells of PERC vastgelegd in het dossier",
+"D-dimeer of CT-angiografie afhankelijk van de kans"
+],
+"rule": [
+"Geen ontslag voordat: pols en SpO2 weer normaal zijn en LE is uitgesloten met een beslisregel of test",
+"Paniek is een diagnose per exclusionem, zeker bij een eerste episode",
+"Schone longen met hypoxemie = embolie tot het tegendeel bewezen is"
+],
+"card": "024"
+},
+{
+"id": "n07",
+"t": "Onderbuikpijn bij een vrouw in de vruchtbare leeftijd",
+"looks": "Menstruatiepijn of cystitis",
+"is": "Extra-uteriene graviditeit",
+"ask": [
+"Datum laatste normale menstruatie?",
+"Bloedverlies, ook weinig?",
+"Schouderpijn of flauwvallen?",
+"Eerdere EUG, tubachirurgie, infectie of spiraaltje?"
+],
+"req": [
+"Zwangerschapstest bij elke patiënte, ongeacht de anamnese",
+"Transvaginale echo indien positief, ongeacht de hCG-waarde",
+"Echo aan bed op vrij vocht",
+"Bloedgroep, rhesusfactor en bloedbeeld"
+],
+"rule": [
+"Geen ontslag voordat: de zwangerschapstest negatief is, of de zwangerschap in de uterus is gezien",
+"Anticonceptie, sterilisatie of recente menstruatie sluit zwangerschap niet uit",
+"Positieve test met lege uterus → vandaag gynaecoloog"
+],
+"card": "168"
+},
+{
+"id": "n08",
+"t": "Lage rugpijn met moeite met plassen",
+"looks": "Mechanische rugpijn",
+"is": "Caudasyndroom",
+"ask": [
+"Moeite met op gang komen, retentie of incontinentie?",
+"Doof gevoel tussen de benen of bij het afvegen?",
+"Zwakte of pijn in beide benen?",
+"Verandering in seksuele functie of controle over de ontlasting?",
+"Maligniteit?"
+],
+"req": [
+"Perineale sensibiliteit en anale tonus",
+"Residu na mictie met bladderscan",
+"Spoed-MRI van de lumbosacrale wervelkolom"
+],
+"rule": [
+"Geen ontslag voordat: perineale sensibiliteit, beenkracht en mictie normaal en vastgelegd zijn",
+"Residu > 200 ml verhoogt de verdenking, een laag volume sluit het niet uit",
+"Klinische verdenking → vandaag MRI en wervelkolomchirurg, niet poliklinisch"
+],
+"card": "113"
+},
+{
+"id": "n09",
+"t": "Rood been met veel meer pijn dan je op het oog verwacht",
+"looks": "Cellulitis",
+"is": "Necrotiserende fasciitis",
+"ask": [
+"Hoeveel uur breidt het zich al uit?",
+"Pijn buiten het rode gebied, of gevoelloze huid?",
+"Diabetes, immuunsuppressie, cirrose of i.v. drugsgebruik?",
+"Recente wond, operatie, varicella of bevalling?"
+],
+"req": [
+"Rand markeren en na 1-2 uur opnieuw onderzoeken",
+"Lactaat, creatinine, natrium, CK, bloedbeeld, CRP",
+"Consult chirurg aan bed",
+"CT alleen als het de operatie niet vertraagt"
+],
+"rule": [
+"Geen ontslag voordat: de pijn in verhouding is en de rand bij heronderzoek niet is opgeschoven",
+"Bullae, paarse huid, crepitatie of shock → OK",
+"Lage LRINEC of normale röntgenfoto sluit het niet uit"
+],
+"card": "080"
+},
+{
+"id": "n10",
+"t": "Vreselijke buikpijn met een soepele buik",
+"looks": "Gastro-enteritis of obstipatie",
+"is": "Acute mesenteriale ischemie",
+"ask": [
+"Atriumfibrilleren of recent infarct?",
+"Acuut begin, gevolgd door braken of diarree?",
+"Pijn na maaltijden en gewichtsverlies in de maanden ervoor?",
+"Eerdere stolsels of antistolling overgeslagen?"
+],
+"req": [
+"Nu trifasische CT-angiografie, wacht niet op creatinine",
+"Lactaat en bloedgas",
+"ECG",
+"Spoedconsult chirurgie"
+],
+"rule": [
+"Geen ontslag voordat: CT-angiografie normaal is, bij disproportionele pijn",
+"Een normaal lactaat sluit het niet uit",
+"Stel bij een oudere zonder diarree niet de diagnose gastro-enteritis"
+],
+"card": "164"
+},
+{
+"id": "n11",
+"t": "Vertigo en braken met vasculair risico",
+"looks": "Labyrintitis",
+"is": "Cerebellair of hersenstaminfarct",
+"ask": [
+"Is het continu, of alleen bij bewegen van het hoofd?",
+"Kunt u zonder hulp staan en lopen?",
+"Hoofd- of nekpijn, dubbelzien, moeite met praten of slikken?",
+"Nieuw gehoorverlies?",
+"Hoge bloeddruk, diabetes, atriumfibrilleren, nektrauma?"
+],
+"req": [
+"Looppatroon: laat de patiënt lopen",
+"HINTS door een getrainde onderzoeker bij continue vertigo met nystagmus",
+"MRI met diffusie en CT-angiografie bij elk centraal teken",
+"Glucose en ECG"
+],
+"rule": [
+"Geen ontslag voordat: de patiënt zelfstandig loopt en geen centraal teken heeft",
+"Een normale CT sluit een infarct in de fossa posterior niet uit",
+"MRI normaal in de eerste 48 uur en verdenking blijft: herhalen"
+],
+"card": "110"
+},
+{
+"id": "n12",
+"t": "Griepachtig beeld met petechiën of hevige pijn in de ledematen",
+"looks": "Influenza",
+"is": "Meningokokkensepsis of -meningitis",
+"ask": [
+"Hoeveel uur sinds het begin?",
+"Nieuwe vlekjes op de huid?",
+"Hoofdpijn, nekpijn of last van licht?",
+"Contact met een geval, internaat of studentenhuis, geen milt?"
+],
+"req": [
+"Volledig uitkleden en glastest op de vlekjes",
+"Lactaat, bloedkweken, bloedbeeld, stolling",
+"Lumbaalpunctie zonder contra-indicatie, zonder het antibioticum uit te stellen"
+],
+"rule": [
+"Geen ontslag voordat: de hele huid is onderzocht en de vitale functies normaal zijn",
+"Niet-wegdrukbare vlekjes met koorts → direct ceftriaxon 2 g i.v.",
+"Afwezigheid van nekstijfheid sluit het niet uit"
+],
+"card": "075"
+},
+{
+"id": "n13",
+"t": "Hoofdpijn en misselijkheid bij meerdere huisgenoten",
+"looks": "Virusinfectie of voedselvergiftiging",
+"is": "Koolmonoxide-intoxicatie",
+"ask": [
+"Is er nog iemand, of een huisdier, ziek op dezelfde plek?",
+"Kachel, fornuis, geiser, generator of brand?",
+"Wordt het beter als u naar buiten gaat?",
+"Bent u flauwgevallen, ook kort?",
+"Zwanger?"
+],
+"req": [
+"Carboxyhemoglobine met co-oximetrie, veneus of arterieel",
+"ECG en troponine",
+"Lactaat en zwangerschapstest"
+],
+"rule": [
+"Geen ontslag voordat: het carboxyhemoglobine bekend is, geïnterpreteerd met tijd sinds blootstelling en gegeven zuurstof",
+"Een normale SpO2 op de pulsoximeter sluit niets uit",
+"Niemand gaat naar huis voordat de bron is gecontroleerd"
+],
+"card": "135"
+},
+{
+"id": "n14",
+"t": "Braken en buikpijn bij een jong persoon",
+"looks": "Gastro-enteritis",
+"is": "Diabetische ketoacidose",
+"ask": [
+"Meer dorst en plassen in de laatste weken?",
+"Gewichtsverlies?",
+"Diabetes, insuline overgeslagen of pompstoring?",
+"SGLT2-remmer?"
+],
+"req": [
+"Capillaire glucose bij iedereen die braakt",
+"Ketonen in bloed, of in urine als dat niet beschikbaar is",
+"Veneus bloedgas en elektrolyten"
+],
+"rule": [
+"Geen ontslag voordat: de glucose bekend is en, bij hoge waarde of SGLT2-remmer, ketonen en pH normaal zijn",
+"Diepe ademhaling met schone longen is acidose, geen angst",
+"Normale glucose sluit het niet uit bij SGLT2-remmers, zwangerschap of vasten"
+],
+"card": "058"
+},
+{
+"id": "n15",
+"t": "Onderbuikpijn en braken bij een jonge man",
+"looks": "Appendicitis of koliek",
+"is": "Torsio testis",
+"ask": [
+"Exact tijdstip van begin?",
+"Pijn aan de testis, ook kort of eerder?",
+"Begon het plotseling of tijdens de slaap?",
+"Koorts of branderig plassen?"
+],
+"req": [
+"Onderzoek de testes bij elke man met buikpijn",
+"Cremasterreflex, hoogstaande of horizontale testis",
+"Direct uroloog. Doppler alleen als het de operatie niet vertraagt"
+],
+"rule": [
+"Geen ontslag voordat: beide testes zijn onderzocht en normaal zijn",
+"Hoge verdenking → exploratie binnen 6 uur na begin, niet wachten op echo",
+"Normale Doppler bij typische pijn sluit het niet uit"
+],
+"card": "167"
+},
+{
+"id": "n16",
+"t": "Oudere met antistolling na een kleine val",
+"looks": "Gewone kneuzing",
+"is": "Intracraniële bloeding",
+"ask": [
+"Welke antistolling of plaatjesremmer, en hoe laat de laatste dosis?",
+"Is het hoofd ergens tegenaan gekomen?",
+"Hoofdpijn, braken of gedragsverandering?",
+"Waarom de val: syncope, CVA, infectie?"
+],
+"req": [
+"CT hersenen, ook bij EMV 15 en zonder klachten",
+"INR bij warfarine, bloedbeeld, creatinine",
+"CWK beoordelen en heup onderzoeken"
+],
+"rule": [
+"Geen ontslag voordat: de CT normaal is en iemand 24 uur op de patiënt let",
+"Nieuwe klachten na een normale CT → herhalen",
+"Bloeding op CT → antistolling direct antagoneren"
+],
+"card": "144"
+},
+{
+"id": "n17",
+"t": "Oudere die alleen zwak is of zichzelf niet is",
+"looks": "Ouderdom of dementie",
+"is": "Sepsis",
+"ask": [
+"Hoe was de patiënt 3 dagen geleden?",
+"Eten, drinken en plassen?",
+"Nieuwe verwardheid of vallen?",
+"Katheter, decubitus, recente opname of antibiotica?"
+],
+"req": [
+"Volledige vitale functies met ademfrequentie, en NEWS2",
+"Lactaat, bloedbeeld, creatinine, glucose, elektrolyten",
+"Urine, X-thorax, huid en buik",
+"ECG en troponine"
+],
+"rule": [
+"Geen ontslag voordat: er een bewezen oorzaak is en de vitale functies op uitgangsniveau zijn",
+"Geen koorts sluit infectie bij ouderen niet uit",
+"Geef bacteriurie zonder mictieklachten niet de schuld: zoek verder"
+],
+"card": "074"
+},
+{
+"id": "n18",
+"t": "Koorts na chemotherapie, oogt goed",
+"looks": "Virusinfectie",
+"is": "Febriele neutropenie",
+"ask": [
+"Datum laatste chemotherapie?",
+"Hoogste temperatuur thuis?",
+"Centrale lijn, of koude rillingen bij gebruik ervan?",
+"Eerder resistente bacteriën?"
+],
+"req": [
+"Bloedbeeld met differentiatie, spoed",
+"Bloedkweken: perifeer en uit de lijn",
+"Lactaat, creatinine, leverwaarden, X-thorax bij luchtwegklachten"
+],
+"rule": [
+"Geen ontslag voordat: het aantal neutrofielen bekend is",
+"Eerste dosis antibioticum binnen 60 min, vóór de uitslagen",
+"Alleen MASCC ≥ 21, stabiel, met steun en akkoord van de oncoloog mag naar huis"
+],
+"card": "081"
+},
+{
+"id": "n19",
+"t": "Rugpijn met koorts",
+"looks": "Spierpijn of nierbekkenontsteking",
+"is": "Spinaal epiduraal abces",
+"ask": [
+"I.v. drugsgebruik, diabetes, immuunsuppressie of dialyse?",
+"Recente bacteriëmie, spinale injectie of operatie?",
+"Nachtelijke pijn of pijn op één exact punt?",
+"Zwakte, doof gevoel of moeite met plassen?"
+],
+"req": [
+"CRP en bezinking, bloedbeeld, 2 sets bloedkweken",
+"MRI van de hele wervelkolom met contrast",
+"Neurologisch onderzoek en residu na mictie"
+],
+"rule": [
+"Geen ontslag voordat: MRI normaal is, of beide ontstekingswaarden normaal zijn zonder risicofactor en zonder uitval",
+"Wacht niet op uitval: eenmaal opgetreden verlamming kan blijvend zijn",
+"Koorts, rugpijn en uitval → nu MRI, antibiotica en chirurg"
+],
+"card": "113"
+},
+{
+"id": "n20",
+"t": "Tintelingen en zware benen na een recente infectie",
+"looks": "Angst of moeheid",
+"is": "Guillain-Barrésyndroom",
+"ask": [
+"Stijgt het op vanaf de voeten?",
+"Diarree of luchtweginfectie in de laatste 6 weken?",
+"Moeite met traplopen of opstaan?",
+"Moeite met slikken, ademen of bewegen van het gezicht?"
+],
+"req": [
+"Reflexen: verlaagd of afwezig",
+"Geforceerde vitale capaciteit, elke 2-4 uur herhalen",
+"Kalium, CK, ECG",
+"Lumbaalpunctie en neuroloog"
+],
+"rule": [
+"Geen ontslag voordat: kracht, reflexen en looppatroon normaal zijn",
+"Normale SpO2 stelt niet gerust: die daalt laat",
+"Vitale capaciteit < 20 ml/kg of snelle daling → IC"
+],
+"card": "111"
+},
+{
+"id": "n21",
+"t": "Bovenbuikpijn of hoofdpijn na 20 weken zwangerschap",
+"looks": "Zuurbranden of spanningshoofdpijn",
+"is": "Ernstige pre-eclampsie of HELLP-syndroom",
+"ask": [
+"Hoeveel weken zwanger, of dagen sinds de bevalling?",
+"Lichtflitsen of wazig zien?",
+"Plotselinge zwelling, misselijkheid of malaise?",
+"Hoge bloeddruk nu of in een eerdere zwangerschap?"
+],
+"req": [
+"Bloeddruk correct gemeten, binnen 15 min herhalen bij ≥ 160/110 mmHg",
+"Trombocyten, transaminasen, creatinine, LDH",
+"Eiwit-creatinineratio in urine",
+"Foetale beoordeling en gynaecoloog"
+],
+"rule": [
+"Geen ontslag voordat: de bloeddruk < 140/90 mmHg is en trombocyten en transaminasen normaal zijn",
+"Kan tot 6 weken na de bevalling optreden",
+"HELLP kan voorkomen met normale bloeddruk en zonder eiwit in de urine"
+],
+"card": "173"
+},
+{
+"id": "n22",
+"t": "Braken en lage bloeddruk bij een patiënt met steroïden",
+"looks": "Gastro-enteritis",
+"is": "Bijniercrisis",
+"ask": [
+"Steroïden via welke route dan ook, en wanneer gestopt of overgeslagen?",
+"Ziekte van Addison, hypofyse- of bijnierchirurgie?",
+"Recente infectie, operatie of trauma?",
+"Immunotherapie met checkpointremmer?"
+],
+"req": [
+"Natrium, kalium, glucose, creatinine",
+"Cortisol en ACTH indien mogelijk, zonder de behandeling uit te stellen",
+"Zoek de uitlokker: infectie, infarct"
+],
+"rule": [
+"Geen ontslag voordat: de bloeddruk normaal is zonder vocht en orale steroïden verdragen worden",
+"Bij verdenking: direct hydrocortison 100 mg i.v. of i.m.",
+"Braken bij een steroïdafhankelijke patiënt = injectie, geen tabletten"
+],
+"card": "065"
+},
+{
+"id": "n23",
+"t": "Koorts na een reis naar de tropen",
+"looks": "Influenza",
+"is": "Malaria",
+"ask": [
+"Welke landen, en wanneer teruggekomen?",
+"Profylaxe: welk middel en afgemaakt?",
+"Koorts in de laatste dagen, ook als die nu weg is?",
+"Zwanger, geen milt of immuungecompromitteerd?",
+"Donkere urine, icterus of verwardheid?"
+],
+"req": [
+"Vandaag sneltest en dikkedruppel en dunne uitstrijk",
+"Elke 12-24 uur herhalen, tot 3 maal, indien negatief",
+"Bloedbeeld, glucose, creatinine, bilirubine, lactaat"
+],
+"rule": [
+"Geen ontslag voordat: de eerste test negatief is en de herhalingen zijn geregeld",
+"Profylaxe sluit malaria niet uit",
+"Falciparum of elk teken van ernst → opnemen, artesunaat i.v. indien ernstig"
+],
+"card": "085"
+},
+{
+"id": "n24",
+"t": "Nam veel paracetamoltabletten en voelt zich goed",
+"looks": "Geen intoxicatie",
+"is": "Paracetamolintoxicatie vóór leverfalen",
+"ask": [
+"Exacte hoeveelheid, product en tijdstip?",
+"Eenmalige dosis, of herhaald over uren of dagen?",
+"Andere middelen of alcohol?",
+"Was er de intentie tot zelfbeschadiging?"
+],
+"req": [
+"Paracetamolspiegel op ≥ 4 uur na inname",
+"ALAT, INR, creatinine, veneus bloedgas",
+"ECG en andere spiegels op indicatie"
+],
+"rule": [
+"Geen ontslag voordat: de spiegel onder de behandellijn ligt en ALAT normaal is",
+"Onbekend tijdstip, gespreide inname of > 8 uur met toxische dosis → start acetylcysteïne zonder op de spiegel te wachten",
+"Geen klachten in de eerste 24 uur zegt niets. Altijd psychiatrische beoordeling"
+],
+"card": "126"
+},
+{
+"id": "n25",
+"t": "Beenpijn die toeneemt in het gips of na een klap",
+"looks": "Te verwachten fractuurpijn",
+"is": "Compartimentsyndroom",
+"ask": [
+"Wordt het erger ondanks analgesie?",
+"Doet het pijn als tenen of vingers bewogen worden?",
+"Tintelingen of doof gevoel?",
+"Crush, strak verband of antistolling?"
+],
+"req": [
+"Gips en alle verband openen tot op de huid",
+"Pijn bij passief rekken, spanning, sensibiliteit. Elke 30-60 min herhalen",
+"Compartimentdruk bij twijfel of bewusteloze patiënt",
+"CK, kalium, creatinine"
+],
+"rule": [
+"Geen ontslag voordat: de pijn onder controle is en passief rekken pijnloos is",
+"Een palpabele pols sluit het niet uit",
+"Klinische diagnose → fasciotomie binnen 6 uur, niet wachten op onderzoek"
+],
+"card": "152"
+}
+]

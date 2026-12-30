@@ -1,0 +1,301 @@
+2174	INR > 1,5 (III. fokozat)
+2175	Thrombocyta < 100.000/mm³ (III. fokozat)
+2176	Fehérvérsejt > 18.000/mm³ (II. fokozat)
+2177	Tapintható érzékeny terime a jobb bordaív alatt (II. fokozat)
+2178	Tünetek > 72 órája (II. fokozat)
+2179	Kifejezett helyi gyulladás: gangraena, tályog, epés peritonitis, emphysemás (II. fokozat)
+2180	I. fokozat: enyhe
+2181	Antibiotikum és korai laparoszkópos cholecystectomia.
+2182	II. fokozat: közepes
+2183	Antibiotikum és korai cholecystectomia tapasztalt centrumban. Drenázs, ha nem operálható.
+2184	III. fokozat: súlyos
+2185	Szervtámogatás, ITO, széles spektrumú antibiotikum. Sürgős drenázs vagy műtét az állapottól függően.
+2186	A pontok csak kódok: bármely szervi diszfunkció = III. fokozat, bármely helyi kritérium szervi diszfunkció nélkül = II. fokozat.
+2187	MASCC
+2188	Lázas neutropenia: alacsony vagy magas kockázat
+2189	Tüneti teher
+2190	Súlyos tünetek vagy moribund
+2191	Közepes tünetek
+2192	Tünetmentes vagy enyhe tünetek
+2193	Szisztolés 90 Hgmm felett
+2194	Nincs COPD
+2195	Szolid tumor, vagy hematológiai malignitás korábbi gombafertőzés nélkül
+2196	Nincs iv. folyadékot igénylő exsiccosis
+2197	A láz kezdetekor nem feküdt kórházban
+2198	Életkor < 60 év
+2199	Vedd fel. Iv. Pseudomonas-ellenes béta-laktám 60 percen belül: ne várj az eredményekre.
+2200	Első adag az SBO-n, megfigyelés ≥ 4 óra. Ambuláns po. kezelés csak stabil állapotban, segítséggel, gyors kórházi eléréssel és onkológiai egyetértéssel.
+2201	Itt az Igen a jó válasz. A pontszám nem helyettesíti a mérlegelést: várhatóan > 7 napos neutropenia, akut leukaemia, pneumonia vagy szervi diszfunkció az összpontszámtól függetlenül magas kockázat.
+2202	Burch-Wartofsky-pontszám
+2203	A thyreotoxicus krízis valószínűsége
+2204	< 37,2 °C
+2205	37,2-37,7 °C
+2206	37,8-38,2 °C
+2207	38,3-38,8 °C
+2208	38,9-39,4 °C
+2209	39,5-39,9 °C
+2210	≥ 40 °C
+2211	Központi idegrendszer
+2212	Enyhe: agitatio
+2213	Közepes: delirium, pszichózis, kifejezett letargia
+2214	Súlyos: görcsroham vagy coma
+2215	Gasztrointesztinális és máj
+2216	Hasmenés, hányinger, hányás vagy hasi fájdalom
+2217	Tisztázatlan icterus
+2218	Szívfrekvencia percenként
+2219	Enyhe: lábödéma
+2220	Közepes: kétoldali basalis szörcsölés
+2221	Súlyos: tüdőödéma
+2222	Pitvarfibrilláció
+2223	Azonosított kiváltó ok
+2224	Krízis nem valószínű
+2225	Keress más okot. A tünetes thyreotoxicosist így is kezeld.
+2226	Fenyegető krízis
+2227	Felvétel és monitorozás. Erős klinikai gyanúnál kezdj kezelést.
+2228	Krízisre erősen utal
+2229	Most kezeld, ne várj a hormonokra: béta-blokkoló, tionamid, jód ≥ 1 órával később, hidrokortizon. ITO.
+2230	Szenzitív, de nem specifikus: a sepsis is magas pontszámot ad.
+2231	KDIGO-stádium akut vesekárosodásban
+2232	Az akut vesekárosodás súlyossága
+2233	A rosszabbat válaszd: kreatinin vagy vizeletmennyiség
+2234	Egyik kritérium sem teljesül
+2235	Kreatinin a kiindulási 1,5-1,9-szerese, vagy ≥ 0,3 mg/dl [26,5 mcmol/l] emelkedés 48 órán belül, vagy vizelet < 0,5 ml/kg/óra 6-12 órán át
+2236	Kreatinin a kiindulási 2,0-2,9-szerese, vagy vizelet < 0,5 ml/kg/óra ≥ 12 órán át
+2237	Kreatinin a kiindulási ≥ 3-szorosa vagy ≥ 4,0 mg/dl [353,6 mcmol/l], vagy dialízis, vagy vizelet < 0,3 ml/kg/óra ≥ 24 órán át, vagy anuria ≥ 12 órán át
+2238	Nincs akut vesekárosodás
+2239	Kreatinin-ismétlés 24-48 óra múlva, ha van expozíció vagy oliguria.
+2240	1. stádium
+2241	Keresd az okot, rendezd a volument, állítsd le a nephrotoxicus szereket, kreatinin-ismétlés 24 óra múlva.
+2242	2. stádium
+2243	Ugyanez, plusz felvétel, ultrahang, óradiuresis, gyógyszeradagok módosítása.
+2244	3. stádium
+2245	Azonnal nefrológia. Nézd a sürgős dialízis kritériumait: kálium, acidosis, folyadékterhelés, uraemia.
+2246	Az 1,5-szeres emelkedésnek ismerten vagy feltételezhetően az elmúlt 7 napban kellett kialakulnia. ≥ 4,0 mg/dl kreatininnél az akut emelkedés kritériumának is teljesülnie kell.
+2247	Mellkasi fájdalom, alacsony kockázat
+2248	Étrend: a második troponinig semmi szájon át, utána könnyű étrend
+2249	Monitorozás: folyamatos EKG, vérnyomás és SpO2. 12 elvezetéses EKG-ismétlés 1 óra, 3 óra múlva és minden új fájdalomnál
+2250	Véna: kanül, lezárva
+2251	Aszpirin · 300 mg szétrágva · po. · egyszeri adag, kivéve allergia vagy aktív vérzés
+2252	Paracetamol · 1 g · po. · 8 óránként, mellkasfali fájdalomra
+2253	Labor: nagy érzékenységű troponin 0 és 1-3 órakor, vérkép, kreatinin, elektrolitok, vércukor
+2254	Képalkotás: mellkasröntgen
+2255	HEART-pontszám a megfigyelés végén: ___ pont
+2256	Hívj, ha: új fájdalom, ST-változás, pozitív troponin, szisztolés < 100 vagy > 180 Hgmm, pulzus < 50 vagy > 110/perc
+2257	Diagnózis: mellkasi fájdalom, akut coronariaszindróma szempontjából alacsony kockázat. HEART-pontszám ___
+2258	Elvégzett vizsgálatok: ___ EKG és ___ troponin, szívinfarktusra utaló jel nincs. Mellkasröntgen: ___
+2259	Otthoni kezelés: fájdalom esetén paracetamol 1 g 8 óránként, ___ napig. Szokásos gyógyszereit szedje tovább
+2260	Ne dohányozzon. A kontrollig kerülje a megerőltető testmozgást
+2261	Azonnal jöjjön vissza, ha: a fájdalom visszatér és 10 percnél tovább tart, a karba, állkapocsba vagy hátba sugárzik, vagy verejtékezés, légszomj, ájulás kíséri
+2262	Kontroll: háziorvos vagy kardiológia ___ nap múlva (lehetőleg 14 napon belül). Hozza magával ezt a levelet és az EKG-kat
+2263	Gyors kamrai válaszú pitvarfibrilláció, stabil
+2264	Étrend: könnyű, ha nem tervezünk cardioversiót, egyébként semmi szájon át
+2265	Monitorozás: folyamatos EKG, vérnyomás 15 percenként 1 órán át, majd óránként. Nyugalmi célfrekvencia < 110/perc
+2266	Véna: egy perifériás kanül
+2267	Metoprolol · 5 mg · lassan iv. 2 perc alatt · 5 percenként ismételhető, maximum 15 mg. Ne akut szívelégtelenségben, aktív asthmában vagy preexcitatióban
+2268	Ha a béta-blokkoló ellenjavallt és az ejekciós frakció > 40%: diltiazem · 0,25 mg/kg · iv. 2 perc alatt · egyszer, második adag 0,35 mg/kg 15 perc múlva. Soha preexcitatióban vagy iv. béta-blokkolóval együtt
+2269	Utána, ha a béta-blokkoló nem ellenjavallt: metoprolol-tartarát · 25-50 mg · po. · 12 óránként
+2270	Apixabán · 5 mg · po. · 12 óránként, ha a stroke-kockázat indokolja. 2,5 mg, ha kettő teljesül: életkor ≥ 80, testsúly ≤ 60 kg, kreatinin ≥ 1,5 mg/dl [133 mcmol/l]. Mechanikus műbillentyűnél és közepes-súlyos mitralis stenosisban ne: warfarin
+2271	Labor: kálium, magnézium, kreatinin, vérkép, pajzsmirigyfunkció, INR. Troponin, ha mellkasi fájdalom vagy ischaemia az EKG-n
+2272	Hívj, ha: szisztolés < 100 Hgmm, mellkasi fájdalom, dyspnoe, frekvencia > 130 vagy < 50/perc, széles QRS
+2273	Diagnózis: pitvarfibrilláció gyors szívveréssel. Kezdete: ___. CHA2DS2-VASc ___
+2274	Elvégzett ellátás: EKG, vérvétel és szívverést lassító gyógyszerek. Pulzus távozáskor: ___ percenként
+2275	Otthoni kezelés: metoprolol ___ mg 12 óránként
+2276	Véralvadásgátló: ___, adag ___, ___ óránként. Ne hagyjon ki adagot, és önállóan ne hagyja abba. Kerülje az ibuprofént és a hasonló szereket
+2277	Azonnal jöjjön vissza, ha: arc-, kar- vagy lábgyengeség, beszédzavar, mellkasi fájdalom, ájulás, légszomj, fekete széklet vagy nem szűnő vérzés jelentkezik
+2278	Kontroll: kardiológia ___ nap múlva (lehetőleg 7-10) szívultrahanggal
+2279	Étrend: sószegény
+2280	Aktivitás: csendes szobában, ülve 30 percig. Utána vérnyomás mindkét karon, megfelelő méretű mandzsettával
+2281	Monitorozás: vérnyomás 30 percenként, 3-szor. Folyamatos monitorozás nem kell
+2282	Véna: nem szükséges
+2283	Először: kezeld a fájdalmat, szorongást, vizeletretenciót vagy megvonást
+2284	Ha kimaradt a szokásos gyógyszere: add be most a szokásos adagot, po.
+2285	Ha nem kezelt és bizonytalan a kontroll: amlodipin · 5 mg · po. · naponta egyszer. Ne adj gyors iv. szert vagy sublingualis nifedipint
+2286	Vizsgálatok: EKG, kreatinin, kálium, vizelet, ha nincs friss. Terhességi teszt, ha szóba jön
+2287	Hívj, ha: fejfájás zavartsággal, látásvesztés, mellkasi fájdalom, dyspnoe, neurológiai deficit
+2288	Diagnózis: magas vérnyomás szervkárosodás nélkül. Első vérnyomás ___ / ___, távozáskor ___ / ___
+2289	Elvégzett vizsgálatok: fizikális vizsgálat, EKG és ___. Az agy, a szív és a vese károsodását nem találtuk
+2290	Otthoni kezelés: ___ mg ___ naponta egyszer, mindig ugyanabban az időben. Akkor se hagyja abba, ha jól érzi magát
+2291	Naponta egyszer, nyugalomban mérje meg a vérnyomását, és írja fel. A tünet nélküli magas érték nem sürgősségi állapot
+2292	Azonnal jöjjön vissza, ha: mellkasi fájdalom, légszomj, hirtelen erős fejfájás, látásvesztés, zavartság, vagy arc-, kar- vagy lábgyengeség jelentkezik
+2293	Kontroll: háziorvos ___ nap múlva (lehetőleg 7 napon belül) a kezelés beállítására
+2294	Vasovagalis syncope, alacsony kockázat
+2295	Étrend: normál, most 500 ml folyadék po.
+2296	Monitorozás: EKG-monitor 2 órán át, vitális paraméterek 30 percenként
+2297	Vérnyomás és pulzus fekve, majd felállás után 1 és 3 perccel: ___
+2298	Véna: csak ha nem tud inni
+2299	Ha exsiccált és nem tud inni: 0,9%-os NaCl · 500 ml · iv. · 30-60 perc alatt, egyszer
+2300	Vizsgálatok: 12 elvezetéses EKG, kapilláris vércukor, terhességi teszt, ha szóba jön, hemoglobin vérzés gyanújánál
+2301	EKG-n keresd: hosszú QT, blokk, preexcitatio, Brugada-mintázat, hypertrophia, ischaemia
+2302	Keresd az esés okozta sérüléseket. Koponyasérülésnél alkalmazd a CT-szabályt
+2303	Hívj, ha: újabb syncope, pulzus < 45 vagy > 120/perc, szisztolés < 90 Hgmm, mellkasi fájdalom, dyspnoe, has- vagy hátfájás
+2304	Diagnózis: vasovagalis syncope (egyszerű ájulás)
+2305	Elvégzett vizsgálatok: fizikális vizsgálat, EKG és vércukor. Szívprobléma jelét nem találtuk
+2306	Otthoni kezelés: gyógyszer nem kell. Igyon naponta kb. 2 liter folyadékot, kivéve, ha szív- vagy vesebeteg. Lassan álljon fel
+2307	Ha szédül, melege van vagy verejtékezik: azonnal feküdjön le és emelje fel a lábát, vagy üljön le, tegye keresztbe és feszítse meg a lábát
+2308	Azonnal jöjjön vissza, ha: terhelés közben vagy fekve ájul el, előjel nélkül, mellkasi fájdalommal vagy szívdobogással, vagy ha megsérül
+2309	Ne vezessen, amíg nem mondják, hogy biztonságos. Tartsa be a helyi szabályokat
+2310	Kontroll: háziorvos ___ nap múlva
+2311	Akut szívelégtelenség, stabilizált, felvéve
+2312	Étrend: sószegény. Folyadék po.: ___ l naponta
+2313	Testhelyzet: 45°-ban ülve. Napi testsúlymérés és pontos folyadékegyenleg
+2314	Monitorozás: folyamatos EKG és SpO2, vérnyomás óránként 6 órán át, majd 4 óránként. Cél SpO2 92-96% (hypercapnia veszélyénél 88-92%)
+2315	Véna: kanül, lezárva, fenntartó folyadék nélkül
+2316	Furoszemid · 40 mg, ha nem szed diuretikumot, vagy a szokásos napi po. adag 1-2-szerese · iv. · 12 óránként. Ha az első 6 órában a vizelet < 100 ml/óra, duplázd az adagot
+2317	Enoxaparin · 40 mg · sc. · 24 óránként (20-30 mg a helyi protokoll szerint, ha a kreatinin-clearance < 30 ml/perc)
+2318	A szokásos béta-blokkolót folytasd, kivéve sokk vagy bradycardia. NSAID tilos
+2319	Labor: natriureticus peptid, troponin, kreatinin, nátrium, kálium most. Kreatinin és elektrolitok 24 óránként
+2320	Vizsgálatok: EKG, mellkasröntgen vagy tüdőultrahang, echokardiográfia 48 órán belül
+2321	Hívj, ha: szisztolés < 90 Hgmm, SpO2 < 90%, légzésszám > 25/perc, vizelet < 50 ml/óra, kálium < 3,5 vagy > 5,5 mEq/l
+2322	Diagnózis: akut szívelégtelenség. Ok: ___. Ejekciós frakció ___ %
+2323	Elvégzett ellátás: vízhajtók, oxigén és ___. Testsúly távozáskor: ___ kg
+2324	Otthoni kezelés: furoszemid ___ mg ___ óránként. Egyéb gyógyszerek: ___
+2325	Minden reggel mérje meg a testsúlyát. Ne sózza az ételt. Ne szedjen ibuprofént, diklofenákot vagy naproxént
+2326	Azonnal jöjjön vissza, ha: fekve nem kap levegőt, légszomjra ébred, mellkasi fájdalma van vagy elájul
+2327	Hívja orvosát, ha: 3 nap alatt több mint 2 kg-ot hízik, vagy megdagad a lába
+2328	Kontroll: kardiológia ___ nap múlva (lehetőleg 7 napon belül) kreatinin- és káliumértékkel
+2329	Asthmás roham jó válasszal
+2330	Étrend: normál, folyadék po.
+2331	Testhelyzet: ülő. Oxigén, cél SpO2 93-95%
+2332	Monitorozás: folyamatos SpO2, pulzus és légzésszám 20 percenként az első órában, csúcsáramlás kezelés előtt és 1 óra múlva
+2333	Véna: csak ha súlyos vagy nem javul
+2334	Szalbutamol · 4-10 puff toldalékkal, vagy 2,5-5 mg porlasztva · inhalálva · 20 percenként 1 órán át, majd 1-4 óránként
+2335	Ipratrópium · 0,5 mg porlasztva · inhalálva · 20 percenként, 3 adag, ha súlyos
+2336	Prednizon · 50 mg · po. · naponta egyszer 5-7 napig, első adag 1 órán belül
+2337	Ha súlyos és 1 óra múlva sincs válasz: magnézium-szulfát · 2 g 100 ml 0,9%-os NaCl-ban · iv. · 20 perc alatt, egyszer
+2338	Mellkasröntgen csak láz, féloldali eltérés vagy gyenge válasz esetén. Szedatívum tilos. Rutinszerű antibiotikum nem kell
+2339	Hívj, ha: aluszékonyság, néma mellkas, SpO2 < 92% oxigén mellett, légzésszám > 30/perc, normális vagy magas PaCO2
+2340	Diagnózis: asthmás roham. Csúcsáramlás távozáskor a kívánt érték ___ %-a. SpO2 ___ % szobalevegőn
+2341	Elvégzett ellátás: belélegzett hörgőtágítók és kortikoszteroid, javulás ___ óra megfigyelés után
+2342	Otthoni kezelés: prednizon 50 mg minden reggel még ___ napig (összesen 5-7). Fokozatos csökkentés nem kell
+2343	Napi inhalátor: ___ (tartalmaznia kell belélegzett kortikoszteroidot), ___ belégzés ___ óránként, akkor is, ha jól van. Inhalációs technika ellenőrizve: ___
+2344	Rohamoldó inhalátor: ___, csak tünetek esetén
+2345	Azonnal jöjjön vissza, ha: a rohamoldó 4 óránál gyakrabban kell, nem tud egész mondatokban beszélni, vagy elkékül az ajka
+2346	Kontroll: háziorvos 2-7 nap múlva. Ne dohányozzon, és kerülje: ___
+2347	COPD exacerbatio, közepes
+2348	Étrend: normál, kis étkezések
+2349	Oxigén Venturi-maszkon 24-28% vagy orrszondán 1-2 l/perc. Cél SpO2 88-92%
+2350	Monitorozás: folyamatos SpO2, légzésszám és tudat 30 percenként 2 órán át, majd 4 óránként
+2351	Szalbutamol · 2,5-5 mg levegővel porlasztva · inhalálva · 4 óránként, kezdetben szükség esetén 20-30 percenként
+2352	Ipratrópium · 0,5 mg porlasztva · inhalálva · 6 óránként
+2353	Prednizon · 40 mg · po. · naponta egyszer 5 napig
+2354	Ha a köpet gennyesebb: amoxicillin-klavulánsav · 875/125 mg · po. · 12 óránként 5 napig. Penicillinallergia: doxiciklin · 100 mg · po. · 12 óránként 5 napig
+2355	Vizsgálatok: artériás vagy vénás vérgáz, mellkasröntgen, EKG, vérkép, kreatinin, elektrolitok. Vérgáz-ismétlés 30-60 perccel az oxigén módosítása után
+2356	Hívj, ha: aluszékonyság, pH < 7,35 PaCO2 > 45 Hgmm mellett, légzésszám > 25/perc kezelés után, SpO2 < 88%
+2357	Diagnózis: COPD exacerbatio. SpO2 távozáskor ___ % (___)
+2358	Elvégzett ellátás: belélegzett hörgőtágítók, kortikoszteroid és ___. Mellkasröntgen: ___
+2359	Otthoni kezelés: prednizon 40 mg minden reggel eddig: ___ (összesen 5 nap). Antibiotikum: ___ eddig: ___
+2360	Inhalátorok: ___, ___ belégzés ___ óránként. Rohamoldó: ___ belégzés 4-6 óránként légszomj esetén. Technika ellenőrizve: ___
+2361	Azonnal jöjjön vissza, ha: jobban fullad, aluszékony vagy zavart, elkékül az ajka vagy mellkasi fájdalma van
+2362	A dohányzás elhagyása segít a legtöbbet. Kérjen tőlünk segítséget. Hiányzó védőoltások: ___
+2363	Kontroll: háziorvos vagy tüdőgyógyász ___ nap múlva (lehetőleg 7-14 napon belül)
+2364	Otthon szerzett pneumonia, osztályos
+2365	Étrend: normál, ahogy tolerálja, bőséges folyadék po.
+2366	Oxigén, ha SpO2 < 92%. Cél 92-96% (hypercapnia veszélyénél 88-92%)
+2367	Monitorozás: vitális paraméterek és SpO2 4 óránként
+2368	Véna: kanül, lezárva. Iv. folyadék csak exsiccosisban
+2369	Ceftriaxon · 1-2 g 100 ml 0,9%-os NaCl-ban · iv. 30 perc alatt · 24 óránként
+2370	Azitromicin · 500 mg · po. · 24 óránként 3 napig. Előbb QT-ellenőrzés. Alternatíva: doxiciklin · 100 mg · po. · 12 óránként
+2371	Paracetamol · 1 g · po. · 8 óránként láz vagy fájdalom esetén
+2372	Enoxaparin · 40 mg · sc. · 24 óránként, ha csökkent mobilitású és nincs vérzésveszély (módosítsd, ha a kreatinin-clearance < 30 ml/perc)
+2373	Vizsgálatok: mellkasröntgen, vérkép, kreatinin, elektrolitok, vércukor, influenza- és COVID-19-teszt. Hemokultúra, ha súlyos vagy rezisztens kórokozó gyanítható
+2374	Hívj, ha: SpO2 < 90%, légzésszám ≥ 30/perc, szisztolés < 90 Hgmm, zavartság
+2375	Diagnózis: otthon szerzett tüdőgyulladás. CURB-65 ___. SpO2 távozáskor ___ % szobalevegőn
+2376	Elvégzett ellátás: mellkasröntgen, vérvizsgálat és antibiotikum ___ napig
+2377	Otthoni kezelés: ___ mg ___ ___ óránként eddig: ___. Szedje végig akkor is, ha jobban van. Összesen legalább 5 nap
+2378	Láz vagy fájdalom esetén paracetamol 1 g 8 óránként. Pihenjen és igyon eleget. A köhögés és a fáradtság több hétig tarthat
+2379	Azonnal jöjjön vissza, ha: légszomja, zavartsága, mellkasi fájdalma van, nem tud inni, vagy 3 nap antibiotikum után is lázas
+2380	Kontroll: háziorvos ___ nap múlva (otthoni kezelésnél lehetőleg 2-3). Mellkasröntgen 6-8 hét múlva, ha dohányzik vagy 50 év feletti
+2381	Tüdőembólia, alacsony kockázat, korai hazaadás
+2382	Étrend: normál
+2383	Monitorozás: folyamatos EKG és SpO2, vérnyomás óránként. Cél SpO2 ≥ 92%
+2384	Apixabán · 10 mg · po. · 12 óránként 7 napig, majd 5 mg 12 óránként
+2385	Alternatíva: rivaroxabán · 15 mg étkezés közben · po. · 12 óránként 21 napig, majd 20 mg naponta egyszer
+2386	Terhességben, súlyos veseelégtelenségben vagy antifoszfolipid szindrómában ne: enoxaparin · 1 mg/kg · sc. · 12 óránként (24 óránként, ha a kreatinin-clearance < 30 ml/perc), és konzultálj
+2387	Paracetamol · 1 g · po. · 8 óránként pleuralis fájdalomra. NSAID tilos
+2388	Labor: vérkép, kreatinin, májfunkció, INR, troponin. Terhességi teszt, ha szóba jön
+2389	Hazaadás előtt: sPESI ___ (0 kell legyen), nincs jobb kamrai diszfunkció, nincs vérzésveszély, a tabletta a kezében van
+2390	Hívj, ha: pulzus > 110/perc, szisztolés < 100 Hgmm, SpO2 < 90%, syncope, bármilyen vérzés
+2391	Diagnózis: tüdőembólia (vérrög a tüdőben), alacsony kockázat. sPESI ___
+2392	Elvégzett ellátás: CT és vérvizsgálat. Véralvadásgátló kezdete: ___, ___ órakor
+2393	Otthoni kezelés: apixabán 10 mg 12 óránként eddig: ___ (7 nap), majd 5 mg 12 óránként legalább 3 hónapig
+2394	Soha ne hagyjon ki adagot. Ne szedjen aszpirint, ibuprofént vagy hasonlót, hacsak orvosa nem mondja
+2395	Azonnal jöjjön vissza, ha: erősödő légszomj, ájulás, mellkasi fájdalom, vér hányása vagy felköhögése, fekete széklet, vagy fejét ért ütés
+2396	Minden orvosnak és fogorvosnak mondja el, hogy véralvadásgátlót szed. Azonnal szóljon, ha terhes lehet
+2397	Kontroll: telefon vagy vizit ___ nap múlva (lehetőleg 7 napon belül), szakorvos 3 hónap múlva
+2398	Fenyegető vetélés, stabil
+2399	Étrend: semmi szájon át, amíg az ultrahang nem igazolja a méhen belüli terhességet, utána normál
+2400	Monitorozás: vérnyomás és pulzus 30 percenként. Betétszámolás
+2401	Véna: egy kanül, ha a vérzés erősebb a menstruációnál
+2402	Paracetamol · 1 g · po. · 8 óránként fájdalomra. NSAID tilos
+2403	Igazolt méhen belüli terhesség, vérzés és korábbi vetélés esetén: mikronizált progeszteron · 400 mg · vaginalisan · 12 óránként, a betöltött 16. hétig, ha a szívműködés igazolt
+2404	Vizsgálatok: transvaginalis ultrahang, kvantitatív hCG, vérkép, vércsoport és Rh
+2405	Ha Rh-negatív: anti-D immunglobulin a terhességi kor és a helyi protokoll szerint. 12 hét előtt az ajánlások eltérnek
+2406	Tükrözéses vizsgálat: a vérzés forrása és mennyisége, méhszáj nyitott vagy zárt: ___
+2407	Hívj, ha: 2 órán át óránként több mint 2 átázott betét, szisztolés < 100 Hgmm, pulzus > 100/perc, erős vagy féloldali fájdalom, syncope, a méhben nem látható terhesség
+2408	Diagnózis: fenyegető vetélés, ___ hét. Vércsoport ___ Rh ___
+2409	Elvégzett vizsgálatok: ultrahangon méhen belüli terhesség, szívműködés: ___. hCG: ___. Anti-D beadva: ___
+2410	Otthoni kezelés: fájdalomra paracetamol 1 g 8 óránként. Progeszteron: ___. Folsav 0,4 mg naponta egyszer
+2411	A szigorú ágynyugalom nem előzi meg a vetélést. Ön nem hibázott, a szokásos tevékenység biztonságos
+2412	Azonnal jöjjön vissza, ha: 2 órán át óránként több mint 2 betétet átáztat, elájul, erős has- vagy vállfájdalma vagy láza van
+2413	Kontroll: nőgyógyászat és ismételt ultrahang ___ nap múlva (7-14)
+2414	Anafilaxia, megszűnt, megfigyelés alatt
+2415	Étrend: 2 órán át semmi szájon át, utána könnyű. Kerülendő kiváltó: ___
+2416	Testhelyzet: fekve, felemelt lábakkal. Amíg nem stabil, ne álljon fel és ne járjon
+2417	Monitorozás: folyamatos EKG, SpO2 és vérnyomás 15 percenként 1 órán át, majd 30 percenként. Megfigyelés ≥ 6 óra (≥ 12 óra, ha súlyos, 2 vagy több adag adrenalin, asthma vagy korábbi bifázisos reakció)
+2418	Véna: egy vastag kanül
+2419	Ha a tünetek visszatérnek: adrenalin 1 mg/ml · 0,5 mg (0,5 ml) · im. a comb külső részébe · azonnal, 5 percenként ismételhető. Legyen az ágynál
+2420	Hypotonia esetén: 0,9%-os NaCl vagy balanszírozott krisztalloid · 500-1000 ml · iv. · gyorsan, egyszer, majd újraértékelés
+2421	Viszketés vagy urticaria esetén: cetirizin · 10 mg · po. · naponta egyszer. Soha ne adrenalin helyett
+2422	Asthma esetén: szalbutamol · 2,5-5 mg porlasztva · inhalálva, és prednizon · 50 mg · po. · egyszer
+2423	Labor: triptáz mielőbb, lehetőleg 2 órán belül, legkésőbb 4 órán belül, ha elérhető
+2424	Hívj, ha: rekedtség, stridor, sípoló légzés, hányás, szédülés, szisztolés < 90 Hgmm
+2425	Diagnózis: anafilaxia. Feltételezett kiváltó: ___
+2426	Elvégzett ellátás: adrenalin ___ adag és ___ óra megfigyelés, a tünetek nem tértek vissza
+2427	Otthoni kezelés: viszketés esetén cetirizin 10 mg naponta egyszer, ___ napig
+2428	Adrenalin autoinjektor 0,3 mg: mindig legyen Önnél 2 darab. Nehézlégzés, torokduzzanat, szédülés vagy ismételt hányás esetén: szúrja a comb külső részébe, feküdjön le és hívjon mentőt
+2429	Gyakorlóeszközzel begyakorolva: ___. Soha többé ne egye, szedje vagy érintse: ___, amíg szakorvos nem látta
+2430	Azonnal jöjjön vissza, ha: bármelyik tünet visszatér, akár enyhén is. Ez 72 órán belül előfordulhat
+2431	Kontroll: allergológus ___ hét múlva
+2432	Akut pericarditis, alacsony kockázat
+2433	Aktivitás: pihenés. Testmozgás tilos
+2434	Monitorozás: folyamatos EKG 4-6 órán át, vérnyomás óránként
+2435	Ibuprofén · 600 mg étkezés közben · po. · 8 óránként. Alternatíva: aszpirin · 750-1000 mg · po. · 8 óránként (szívinfarctus után ez javasolt)
+2436	Kolchicin · 0,5 mg 12 óránként, ha ≥ 70 kg, 0,5 mg 24 óránként, ha < 70 kg · po. · telítő adag nélkül. Kerüld súlyos veseelégtelenségben és klaritromicin mellett
+2437	Omeprazol · 20 mg · po. · 24 óránként
+2438	Vizsgálatok: EKG, troponin, C-reaktív protein, vérkép, kreatinin, mellkasröntgen, echokardiográfia
+2439	Hívj, ha: testhőmérséklet > 38 °C, szisztolés < 100 Hgmm, emelkedett jugularis nyomás, dyspnoe, emelkedett troponin, folyadék > 20 mm
+2440	Diagnózis: akut pericarditis (szívburokgyulladás), alacsony kockázat
+2441	Elvégzett vizsgálatok: EKG, vérvizsgálat és szívultrahang. Folyadék: ___
+2442	Otthoni kezelés: ibuprofén 600 mg 8 óránként étkezés közben 1-2 hétig, majd orvosa utasítása szerint csökkentve. Omeprazol 20 mg naponta egyszer
+2443	Kolchicin 0,5 mg ___ óránként 3 hónapig. Megelőzi a kiújulást. Erős hasmenés esetén hagyja abba és hívjon minket
+2444	Ne sportoljon és ne erőltesse meg magát, amíg orvosa nem engedi, általában legalább 4 hétig és normális leletekig
+2445	Azonnal jöjjön vissza, ha: légszomj, ájulás, 38 °C feletti láz, vagy 7 nap alatt sem javuló fájdalom jelentkezik
+2446	Kontroll: kardiológia ___ nap múlva (lehetőleg 7) C-reaktív proteinnel
+2447	Súlyos hypoglykaemia, rendeződött
+2448	Étrend: amint éber és nyelni tud, 15-20 g gyors cukor, majd teljes, keményítőtartalmú étkezés
+2449	Monitorozás: kapilláris vércukor 15 percenként, amíg kétszer > 100 mg/dl [5,6 mmol/l], majd óránként 4 órán át. Tartós hatású inzulinnál tovább
+2450	Véna: egy jó kanül. Hazaadás előtt ne vedd ki
+2451	Ha a vércukor < 70 mg/dl [3,9 mmol/l] és nem tud nyelni: glükóz · 25 g (250 ml 10%-os vagy 50 ml 50%-os) · iv. · 10-15 perc alatt, szükség esetén ismételve
+2452	Nincs véna: glukagon · 1 mg · im. · egyszer
+2453	Alultápláltság vagy alkohol: tiamin · 200-300 mg · iv. 100 ml-ben 30 perc alatt · egyszer, a glükózt ne késleltesd
+2454	Ha szulfonilurea okozta: oktreotid · 50 mcg · sc. · 6-8 óránként, 10%-os glükózinfúzió és felvétel ≥ 24 órára
+2455	Most állítsd le: ___ (a felelős inzulin vagy tabletta). Újraindítás előtt új adag
+2456	Labor: kreatinin, elektrolitok, májfunkció, vérkép. Keress infekciót, túladagolást, kihagyott étkezést
+2457	Hívj, ha: a vércukor ismét < 70 mg/dl [3,9 mmol/l], aluszékonyság, görcsroham, neurológiai deficit
+2458	Diagnózis: súlyos hypoglykaemia (alacsony vércukor). Legalacsonyabb érték ___ , távozáskor ___
+2459	Elvégzett ellátás: iv. glükóz és ___ óra megfigyelés. Valószínű ok: ___
+2460	Otthoni kezelés, új adag: inzulin vagy tabletta ___, adag ___. Leállítva: ___
+2461	A következő ___ napban mérje meg a vércukrát minden étkezés előtt, lefekvéskor és vezetés előtt. Ne hagyjon ki étkezést, és ne igyon alkoholt
+2462	Ha 70 mg/dl [3,9 mmol/l] alatt van: 3-4 szőlőcukor-tabletta vagy fél pohár gyümölcslé, 15 perc múlva mérje újra, és ismételje, ha még alacsony. Utána egyen
+2463	Azonnal jöjjön vissza, ha: 3 próbálkozás után sem emelkedik, vagy zavartság, ájulás, görcsroham lép fel. Ha nincs ébren, családja ne adjon Önnek ételt vagy italt
+2464	Kontroll: diabetológus ___ nap múlva (lehetőleg 7 napon belül). Glukagon otthon: ___
+2465	Alkoholmegvonás, enyhe-közepes
+2466	Étrend: normál, folyadék po. Aluszékonyság esetén semmi szájon át
+2467	Környezet: csendes, jól megvilágított szoba. Elesésveszély elleni óvintézkedések
+2468	Monitorozás: vitális paraméterek, SpO2 és CIWA-Ar óránként, amíg kétszer < 10, majd 4 óránként
+2469	Véna: egy kanül
+2470	Diazepám · 10 mg · po. · óránként, amíg CIWA-Ar ≥ 10. Minden adag előtt újraértékelés, aluszékonyság esetén hagyd ki
+2471	Idős kor, cirrhosis vagy légzőszervi betegség: lorazepám · 1-2 mg · po. vagy iv. · diazepám helyett
+2472	Tiamin · 200-300 mg 100 ml 0,9%-os NaCl-ban · iv. 30 perc alatt · naponta egyszer. Zavartság, ataxia vagy szemtünet esetén: 500 mg 8 óránként
+2473	Magnézium-szulfát · 2 g 100 ml-ben · iv. 1 óra alatt · ha alacsony. Pótold a káliumot, ha < 3,5 mEq/l
+2474	Labor: vércukor, elektrolitok, magnézium, foszfát, kreatinin, májfunkció, vérkép, INR. Koponya-CT trauma, gócjel vagy első görcsroham esetén

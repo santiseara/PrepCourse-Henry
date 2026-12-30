@@ -1,0 +1,301 @@
+2174	INR > 1,5 (gradul III)
+2175	Trombocite < 100.000/mm³ (gradul III)
+2176	Leucocite > 18.000/mm³ (gradul II)
+2177	Masă palpabilă dureroasă în hipocondrul drept (gradul II)
+2178	Simptome de > 72 h (gradul II)
+2179	Inflamație locală marcată: gangrenă, abces, peritonită biliară, formă emfizematoasă (gradul II)
+2180	Gradul I: ușoară
+2181	Antibiotic și colecistectomie laparoscopică precoce.
+2182	Gradul II: moderată
+2183	Antibiotic și colecistectomie precoce într-un centru cu experiență. Drenaj dacă nu se poate opera.
+2184	Gradul III: severă
+2185	Suport de organ, ATI, antibiotic cu spectru larg. Drenaj sau operație de urgență, după starea pacientului.
+2186	Punctele sunt doar un cod: orice disfuncție de organ = gradul III, orice criteriu local fără disfuncție de organ = gradul II.
+2187	MASCC
+2188	Neutropenie febrilă: risc mic sau mare
+2189	Intensitatea simptomelor
+2190	Simptome severe sau muribund
+2191	Simptome moderate
+2192	Fără simptome sau ușoare
+2193	TAs peste 90 mmHg
+2194	Fără BPOC
+2195	Tumoră solidă sau hemopatie malignă fără infecție fungică anterioară
+2196	Fără deshidratare care cere lichide i.v.
+2197	Era în ambulatoriu când a apărut febra
+2198	Vârsta < 60 de ani
+2199	Internează. Betalactamină antipseudomonas i.v. în 60 min: nu aștepta rezultatele.
+2200	Prima doză în UPU, supraveghere ≥ 4 h. Tratament oral ambulatoriu doar dacă e stabil, are sprijin, ajunge repede la spital și oncologul e de acord.
+2201	Aici răspunsul bun este Da. Scorul nu înlocuiește judecata: neutropenie estimată > 7 zile, leucemie acută, pneumonie sau disfuncție de organ înseamnă risc mare indiferent de total.
+2202	Scorul Burch-Wartofsky
+2203	Probabilitatea de criză tireotoxică
+2204	< 37,2 °C
+2205	37,2-37,7 °C
+2206	37,8-38,2 °C
+2207	38,3-38,8 °C
+2208	38,9-39,4 °C
+2209	39,5-39,9 °C
+2210	≥ 40 °C
+2211	Sistem nervos central
+2212	Ușor: agitație
+2213	Moderat: delirium, psihoză, letargie extremă
+2214	Sever: convulsii sau comă
+2215	Gastrointestinal și hepatic
+2216	Diaree, greață, vărsături sau durere abdominală
+2217	Icter neexplicat
+2218	Frecvență cardiacă pe minut
+2219	Ușoară: edeme gambiere
+2220	Moderată: raluri bibazale
+2221	Severă: edem pulmonar
+2222	Fibrilație atrială
+2223	Factor declanșator identificat
+2224	Criză improbabilă
+2225	Caută altă cauză. Tratează totuși tireotoxicoza simptomatică.
+2226	Criză iminentă
+2227	Internează și monitorizează. Începe tratamentul dacă suspiciunea clinică e mare.
+2228	Foarte sugestiv pentru criză
+2229	Tratează acum, fără să aștepți hormonii: betablocant, antitiroidian de sinteză, iod la ≥ 1 h după, hidrocortizon. ATI.
+2230	E sensibil, dar nu specific: și sepsisul dă scor mare.
+2231	Stadiul KDIGO al leziunii renale acute
+2232	Severitatea leziunii renale acute
+2233	Alege varianta cea mai rea: creatinină sau diureză
+2234	Niciun criteriu îndeplinit
+2235	Creatinină de 1,5-1,9 ori valoarea de bază sau creștere ≥ 0,3 mg/dl [26,5 mcmol/l] în 48 h sau diureză < 0,5 ml/kg/h timp de 6-12 h
+2236	Creatinină de 2,0-2,9 ori valoarea de bază sau diureză < 0,5 ml/kg/h timp de ≥ 12 h
+2237	Creatinină ≥ 3 ori valoarea de bază sau ≥ 4,0 mg/dl [353,6 mcmol/l] sau dializă sau diureză < 0,3 ml/kg/h timp de ≥ 24 h sau anurie ≥ 12 h
+2238	Fără leziune renală acută
+2239	Repetă creatinina la 24-48 h dacă există expunere sau oligurie.
+2240	Stadiul 1
+2241	Găsește cauza, corectează volumul, oprește nefrotoxicele, repetă creatinina la 24 h.
+2242	Stadiul 2
+2243	La fel, plus internare, ecografie, diureză orară, ajustarea dozelor.
+2244	Stadiul 3
+2245	Nefrologul acum. Verifică criteriile de dializă de urgență: potasiu, acidoză, supraîncărcare de volum, uremie.
+2246	Creșterea de 1,5 ori trebuie să fie cunoscută sau presupusă în ultimele 7 zile. La creatinină ≥ 4,0 mg/dl trebuie îndeplinit și criteriul de creștere acută.
+2247	Durere toracică, risc mic
+2248	Dietă: nimic per os până la a doua troponină, apoi regim ușor
+2249	Monitorizare: EKG continuu, TA și SpO2. Repetă EKG în 12 derivații la 1 h, 3 h și la orice durere nouă
+2250	Acces i.v.: cateter periferic închis
+2251	Aspirină · 300 mg mestecat · p.o. · doză unică, dacă nu are alergie sau sângerare activă
+2252	Paracetamol · 1 g · p.o. · la 8 h dacă durerea e parietală
+2253	Analize: troponină înalt sensibilă la 0 și 1-3 h, hemogramă, creatinină, ionogramă, glicemie
+2254	Imagistică: radiografie toracică
+2255	Scorul HEART la finalul supravegherii: ___ puncte
+2256	Sună-mă dacă: durere nouă, modificare ST, troponină pozitivă, TAs < 100 sau > 180 mmHg, puls < 50 sau > 110/min
+2257	Diagnostic: durere toracică, risc mic de sindrom coronarian acut. Scor HEART ___
+2258	Ce s-a făcut: ___ EKG-uri și ___ troponine, fără semne de infarct. Radiografie toracică: ___
+2259	Tratament acasă: paracetamol 1 g la 8 h dacă aveți dureri, timp de ___ zile. Continuați medicamentele obișnuite
+2260	Nu fumați. Evitați efortul intens până la control
+2261	Reveniți imediat dacă: durerea reapare și durează peste 10 minute, se întinde spre braț, mandibulă sau spate ori apare cu transpirații, lipsă de aer sau leșin
+2262	Control: medic de familie sau cardiolog în ___ zile (ideal în cel mult 14). Luați cu dumneavoastră acest bilet și EKG-urile
+2263	Fibrilație atrială cu alură rapidă, stabilă
+2264	Dietă: regim ușor dacă nu se planifică cardioversie, altfel nimic per os
+2265	Monitorizare: EKG continuu, TA la 15 min timp de 1 h, apoi din oră în oră. Țintă în repaus < 110/min
+2266	Acces i.v.: o linie periferică
+2267	Metoprolol · 5 mg · i.v. lent în 2 min · se poate repeta la 5 min, maximum 15 mg. Nu în insuficiență cardiacă acută, astm activ sau preexcitație
+2268	Dacă betablocantul e contraindicat și fracția de ejecție > 40%: diltiazem · 0,25 mg/kg · i.v. în 2 min · o dată, a doua doză 0,35 mg/kg după 15 min. Niciodată în preexcitație sau împreună cu betablocant i.v.
+2269	Apoi, dacă betablocantul nu e contraindicat: metoprolol tartrat · 25-50 mg · p.o. · la 12 h
+2270	Apixaban · 5 mg · p.o. · la 12 h dacă e indicat după riscul de AVC. 2,5 mg dacă are două din: vârsta ≥ 80, greutate ≤ 60 kg, creatinină ≥ 1,5 mg/dl [133 mcmol/l]. Nu la proteză mecanică sau stenoză mitrală moderată-severă: warfarină
+2271	Analize: potasiu, magneziu, creatinină, hemogramă, funcție tiroidiană, INR. Troponină dacă are durere toracică sau ischemie pe EKG
+2272	Sună-mă dacă: TAs < 100 mmHg, durere toracică, dispnee, alură > 130 sau < 50/min, QRS larg
+2273	Diagnostic: fibrilație atrială cu puls rapid. Debut: ___. CHA2DS2-VASc ___
+2274	Ce s-a făcut: EKG, analize de sânge și medicamente pentru rărirea pulsului. Puls la externare: ___ pe minut
+2275	Tratament acasă: metoprolol ___ mg la 12 h
+2276	Anticoagulant: ___, doza ___, la ___ h. Nu săriți doze și nu îl opriți din proprie inițiativă. Evitați ibuprofenul și medicamentele similare
+2277	Reveniți imediat dacă: apare slăbiciune la față, braț sau picior, vorbiți greu, aveți durere în piept, leșin, lipsă de aer, scaune negre sau o sângerare care nu se oprește
+2278	Control: cardiolog în ___ zile (ideal 7-10), cu ecocardiografie
+2279	Dietă: hiposodată
+2280	Activitate: cameră liniștită, în șezut, 30 min. Apoi repetă TA la ambele brațe cu manșeta potrivită
+2281	Monitorizare: TA la 30 min, de 3 ori. Nu necesită monitorizare continuă
+2282	Acces i.v.: nu este necesar
+2283	Întâi: tratează durerea, anxietatea, retenția de urină sau sevrajul
+2284	Dacă a uitat medicația obișnuită: dă acum doza obișnuită, p.o.
+2285	Fără tratament și cu control nesigur: amlodipină · 5 mg · p.o. · o dată pe zi. Nu folosi medicamente i.v. rapide sau nifedipină sublingual
+2286	Investigații: EKG, creatinină, potasiu, sumar de urină dacă nu are recente. Test de sarcină dacă e posibilă
+2287	Sună-mă dacă: cefalee cu confuzie, pierderea vederii, durere toracică, dispnee, deficit neurologic
+2288	Diagnostic: tensiune arterială mare fără afectare de organ. Prima TA ___ / ___, la externare ___ / ___
+2289	Ce s-a făcut: consult, EKG și ___. Nu s-au găsit leziuni la creier, inimă sau rinichi
+2290	Tratament acasă: ___ mg de ___ o dată pe zi, la aceeași oră. Nu îl opriți când vă simțiți bine
+2291	Măsurați tensiunea în repaus o dată pe zi și notați-o. O valoare mare fără simptome nu este o urgență
+2292	Reveniți imediat dacă: aveți durere în piept, lipsă de aer, durere de cap bruscă și puternică, pierderea vederii, confuzie sau slăbiciune la față, braț sau picior
+2293	Control: medic de familie în ___ zile (ideal în cel mult 7) pentru ajustarea tratamentului
+2294	Sincopă vasovagală, risc mic
+2295	Dietă: normală, lichide p.o. 500 ml acum
+2296	Monitorizare: EKG continuu 2 h, funcții vitale la 30 min
+2297	TA și puls culcat și după 1 și 3 min în picioare: ___
+2298	Acces i.v.: doar dacă nu poate bea
+2299	Dacă e deshidratat și nu poate bea: NaCl 0,9% · 500 ml · i.v. · în 30-60 min, o dată
+2300	Investigații: EKG în 12 derivații, glicemie capilară, test de sarcină dacă e posibilă, hemoglobină dacă suspectezi sângerare
+2301	Caută pe EKG: QT lung, bloc, preexcitație, aspect Brugada, hipertrofie, ischemie
+2302	Caută leziuni de la cădere. La traumatism cranian aplică regula pentru CT
+2303	Sună-mă dacă: sincopă nouă, puls < 45 sau > 120/min, TAs < 90 mmHg, durere toracică, dispnee, durere abdominală sau de spate
+2304	Diagnostic: sincopă vasovagală (leșin simplu)
+2305	Ce s-a făcut: consult, EKG și glicemie. Nu s-au găsit semne de boală de inimă
+2306	Tratament acasă: fără medicamente. Beți circa 2 litri de lichide pe zi, dacă nu aveți boală de inimă sau de rinichi. Ridicați-vă încet
+2307	Dacă aveți amețeală, căldură sau transpirații: întindeți-vă imediat și ridicați picioarele sau așezați-vă, încrucișați și încordați picioarele
+2308	Reveniți imediat dacă: leșinați la efort sau culcat, fără semne prevestitoare, cu durere în piept sau palpitații ori dacă vă răniți
+2309	Nu conduceți până nu vi se spune că este sigur. Respectați regulile locale
+2310	Control: medic de familie în ___ zile
+2311	Insuficiență cardiacă acută, stabilizată, internată
+2312	Dietă: hiposodată. Lichide p.o.: ___ l pe zi
+2313	Poziție: șezând la 45°. Greutate zilnică și bilanț hidric strict
+2314	Monitorizare: EKG și SpO2 continuu, TA din oră în oră timp de 6 h, apoi la 4 h. Țintă SpO2 92-96% (88-92% la risc de hipercapnie)
+2315	Acces i.v.: cateter periferic închis, fără lichide de întreținere
+2316	Furosemid · 40 mg dacă nu lua diuretic sau de 1-2 ori doza orală zilnică obișnuită · i.v. · la 12 h. Dacă diureza < 100 ml/h în primele 6 h, dublează doza
+2317	Enoxaparină · 40 mg · s.c. · la 24 h (20-30 mg după protocolul local dacă ClCr < 30 ml/min)
+2318	Continuă betablocantul obișnuit, dacă nu e în șoc sau bradicardic. Fără AINS
+2319	Analize: peptid natriuretic, troponină, creatinină, sodiu, potasiu acum. Repetă creatinina și ionograma la 24 h
+2320	Investigații: EKG, radiografie toracică sau ecografie pulmonară, ecocardiografie în 48 h
+2321	Sună-mă dacă: TAs < 90 mmHg, SpO2 < 90%, FR > 25/min, diureză < 50 ml/h, potasiu < 3,5 sau > 5,5 mEq/l
+2322	Diagnostic: insuficiență cardiacă acută. Cauză: ___. Fracție de ejecție ___ %
+2323	Ce s-a făcut: diuretice, oxigen și ___. Greutate la externare: ___ kg
+2324	Tratament acasă: furosemid ___ mg la ___ h. Alte medicamente: ___
+2325	Cântăriți-vă în fiecare dimineață. Mâncați fără sare adăugată. Nu luați ibuprofen, diclofenac sau naproxen
+2326	Reveniți imediat dacă: nu puteți respira culcat, vă treziți cu lipsă de aer, aveți durere în piept sau leșin
+2327	Sunați medicul dacă: luați peste 2 kg în 3 zile sau vi se umflă picioarele
+2328	Control: cardiolog în ___ zile (ideal în cel mult 7), cu creatinină și potasiu
+2329	Criză de astm cu răspuns bun
+2330	Dietă: normală, lichide p.o.
+2331	Poziție: șezând. Oxigen pentru SpO2 93-95%
+2332	Monitorizare: SpO2 continuu, puls și FR la 20 min în prima oră, PEF înainte de tratament și la 1 h
+2333	Acces i.v.: doar dacă e sever sau nu se ameliorează
+2334	Salbutamol · 4-10 pufuri cu spacer sau 2,5-5 mg în nebulizare · inhalator · la 20 min timp de 1 h, apoi la 1-4 h
+2335	Ipratropiu · 0,5 mg în nebulizare · inhalator · la 20 min, 3 doze, dacă e sever
+2336	Prednison · 50 mg · p.o. · o dată pe zi timp de 5-7 zile, prima doză în prima 1 h
+2337	Dacă e sever și fără răspuns la 1 h: sulfat de magneziu · 2 g în 100 ml NaCl 0,9% · i.v. · în 20 min, o dată
+2338	Radiografie toracică doar la febră, semne unilaterale sau răspuns slab. Fără sedative. Fără antibiotic de rutină
+2339	Sună-mă dacă: somnolență, torace mut, SpO2 < 92% cu oxigen, FR > 30/min, PaCO2 normală sau mare
+2340	Diagnostic: criză de astm. PEF la externare ___ % din prezis. SpO2 ___ % în aer atmosferic
+2341	Ce s-a făcut: bronhodilatatoare inhalatorii și corticoizi, cu ameliorare după ___ h de supraveghere
+2342	Tratament acasă: prednison 50 mg în fiecare dimineață încă ___ zile (5-7 în total). Nu trebuie scăzut treptat
+2343	Inhalator zilnic: ___ (trebuie să conțină corticoid inhalator), ___ pufuri la ___ h, chiar și când vă simțiți bine. Tehnică de inhalare verificată: ___
+2344	Inhalator de criză: ___, doar când aveți simptome
+2345	Reveniți imediat dacă: aveți nevoie de inhalatorul de criză mai des de 4 ore, nu puteți vorbi în propoziții întregi sau vi se învinețesc buzele
+2346	Control: medic de familie în 2-7 zile. Nu fumați și evitați ___
+2347	Exacerbare BPOC, moderată
+2348	Dietă: normală, mese mici
+2349	Oxigen pe mască Venturi 24-28% sau canulă nazală 1-2 l/min. Țintă SpO2 88-92%
+2350	Monitorizare: SpO2 continuu, FR și stare de conștiență la 30 min timp de 2 h, apoi la 4 h
+2351	Salbutamol · 2,5-5 mg nebulizat cu aer · inhalator · la 4 h, iar la început la 20-30 min dacă e nevoie
+2352	Ipratropiu · 0,5 mg în nebulizare · inhalator · la 6 h
+2353	Prednison · 40 mg · p.o. · o dată pe zi timp de 5 zile
+2354	Dacă sputa e mai purulentă: amoxicilină-acid clavulanic · 875/125 mg · p.o. · la 12 h timp de 5 zile. Alergie la penicilină: doxiciclină · 100 mg · p.o. · la 12 h timp de 5 zile
+2355	Investigații: gazometrie arterială sau venoasă, radiografie toracică, EKG, hemogramă, creatinină, ionogramă. Repetă gazometria la 30-60 min după schimbarea oxigenului
+2356	Sună-mă dacă: somnolență, pH < 7,35 cu PaCO2 > 45 mmHg, FR > 25/min după tratament, SpO2 < 88%
+2357	Diagnostic: exacerbare BPOC. SpO2 la externare ___ % cu ___
+2358	Ce s-a făcut: bronhodilatatoare inhalatorii, corticoizi și ___. Radiografie toracică: ___
+2359	Tratament acasă: prednison 40 mg în fiecare dimineață până la ___ (5 zile în total). Antibiotic: ___ până la ___
+2360	Inhalatoare: ___, ___ pufuri la ___ h. Inhalator de criză: ___ pufuri la 4-6 h dacă aveți lipsă de aer. Tehnică verificată: ___
+2361	Reveniți imediat dacă: respirați mai greu, sunteți somnolent sau confuz, aveți buzele vinete sau durere în piept
+2362	Renunțarea la fumat este tratamentul care ajută cel mai mult. Cereți-ne ajutorul. Vaccinuri de făcut: ___
+2363	Control: medic de familie sau pneumolog în ___ zile (ideal în 7-14)
+2364	Pneumonie comunitară, pe secție
+2365	Dietă: normală, după toleranță, hidratare orală bună
+2366	Oxigen dacă SpO2 < 92%. Țintă 92-96% (88-92% la risc de hipercapnie)
+2367	Monitorizare: funcții vitale și SpO2 la 4 h
+2368	Acces i.v.: cateter periferic închis. Lichide i.v. doar dacă e deshidratat
+2369	Ceftriaxonă · 1-2 g în 100 ml NaCl 0,9% · i.v. în 30 min · la 24 h
+2370	Azitromicină · 500 mg · p.o. · la 24 h timp de 3 zile. Verifică întâi QT. Alternativă: doxiciclină · 100 mg · p.o. · la 12 h
+2371	Paracetamol · 1 g · p.o. · la 8 h dacă are febră sau durere
+2372	Enoxaparină · 40 mg · s.c. · la 24 h dacă are mobilitate redusă și fără risc de sângerare (ajustează dacă ClCr < 30 ml/min)
+2373	Investigații: radiografie toracică, hemogramă, creatinină, ionogramă, glicemie, test gripă și COVID-19. Hemoculturi dacă e severă sau există risc de germeni rezistenți
+2374	Sună-mă dacă: SpO2 < 90%, FR ≥ 30/min, TAs < 90 mmHg, confuzie
+2375	Diagnostic: pneumonie comunitară. CURB-65 ___. SpO2 la externare ___ % în aer atmosferic
+2376	Ce s-a făcut: radiografie toracică, analize de sânge și antibiotic timp de ___ zile
+2377	Tratament acasă: ___ mg de ___ la ___ h până la ___. Terminați-l chiar dacă vă simțiți mai bine. În total: minimum 5 zile
+2378	Paracetamol 1 g la 8 h dacă aveți febră sau dureri. Odihnă și lichide. Tusea și oboseala pot dura câteva săptămâni
+2379	Reveniți imediat dacă: aveți lipsă de aer, confuzie, durere în piept, nu puteți bea sau febra continuă după 3 zile de antibiotic
+2380	Control: medic de familie în ___ zile (ideal 2-3 dacă vă tratați acasă). Radiografie toracică în 6-8 săptămâni dacă fumați sau aveți peste 50 de ani
+2381	Embolie pulmonară, risc mic, externare precoce
+2382	Dietă: normală
+2383	Monitorizare: EKG și SpO2 continuu, TA din oră în oră. Țintă SpO2 ≥ 92%
+2384	Apixaban · 10 mg · p.o. · la 12 h timp de 7 zile, apoi 5 mg la 12 h
+2385	Alternativă: rivaroxaban · 15 mg cu mâncare · p.o. · la 12 h timp de 21 de zile, apoi 20 mg o dată pe zi
+2386	Nu în sarcină, insuficiență renală severă sau sindrom antifosfolipidic: enoxaparină · 1 mg/kg · s.c. · la 12 h (la 24 h dacă ClCr < 30 ml/min) și discută cazul
+2387	Paracetamol · 1 g · p.o. · la 8 h dacă are durere pleuritică. Fără AINS
+2388	Analize: hemogramă, creatinină, probe hepatice, INR, troponină. Test de sarcină dacă e posibilă
+2389	Înainte de externare: sPESI ___ (trebuie să fie 0), fără disfuncție de ventricul drept, fără risc de sângerare, comprimatele în mână
+2390	Sună-mă dacă: puls > 110/min, TAs < 100 mmHg, SpO2 < 90%, sincopă, orice sângerare
+2391	Diagnostic: embolie pulmonară (cheag de sânge în plămân), risc mic. sPESI ___
+2392	Ce s-a făcut: CT și analize de sânge. Anticoagulant început în data de ___ la ora ___
+2393	Tratament acasă: apixaban 10 mg la 12 h până la ___ (7 zile), apoi 5 mg la 12 h timp de minimum 3 luni
+2394	Nu săriți nicio doză. Nu luați aspirină, ibuprofen sau medicamente similare decât dacă vă spune medicul
+2395	Reveniți imediat dacă: respirați mai greu, leșinați, aveți durere în piept, vărsați sau tușiți sânge, aveți scaune negre sau v-ați lovit la cap
+2396	Spuneți oricărui medic și dentist că luați anticoagulant. Anunțați-ne imediat dacă ați putea fi însărcinată
+2397	Control: telefon sau consult în ___ zile (ideal în cel mult 7) și specialist la 3 luni
+2398	Amenințare de avort, stabilă
+2399	Dietă: nimic per os până când ecografia confirmă sarcina în uter, apoi normală
+2400	Monitorizare: TA și puls la 30 min. Numără tampoanele
+2401	Acces i.v.: o linie dacă sângerează mai mult decât la menstruație
+2402	Paracetamol · 1 g · p.o. · la 8 h dacă are durere. Fără AINS
+2403	Dacă sarcina intrauterină e confirmată, sângerează și are un avort în antecedente: progesteron micronizat · 400 mg · vaginal · la 12 h, până la 16 săptămâni împlinite dacă se confirmă activitatea cardiacă
+2404	Investigații: ecografie transvaginală, hCG cantitativ, hemogramă, grup sanguin și Rh
+2405	Dacă e Rh negativ: imunoglobulină anti-D după vârsta gestațională și protocolul local. Ghidurile diferă înainte de 12 săptămâni
+2406	Examen cu valve: originea și cantitatea sângerării, col deschis sau închis: ___
+2407	Sună-mă dacă: peste 2 tampoane îmbibate pe oră timp de 2 ore, TAs < 100 mmHg, puls > 100/min, durere severă sau unilaterală, sincopă, sarcina nu se vede în uter
+2408	Diagnostic: amenințare de avort la ___ săptămâni. Grup sanguin ___ Rh ___
+2409	Ce s-a făcut: ecografia a arătat o sarcină în uter, bătăi ale inimii: ___. hCG: ___. Anti-D administrată: ___
+2410	Tratament acasă: paracetamol 1 g la 8 h dacă aveți dureri. Progesteron: ___. Acid folic 0,4 mg o dată pe zi
+2411	Repausul strict la pat nu previne avortul. Nu ați greșit cu nimic, iar activitatea normală este sigură
+2412	Reveniți imediat dacă: îmbibați peste 2 tampoane pe oră timp de 2 ore, leșinați, aveți durere puternică de burtă sau de umăr ori febră
+2413	Control: ginecolog și ecografie repetată în ___ zile (7-14)
+2414	Anafilaxie remisă, sub supraveghere
+2415	Dietă: nimic per os 2 h, apoi ușoară. Evită declanșatorul: ___
+2416	Poziție: culcat cu picioarele ridicate. Nu se ridică și nu merge până nu e stabil
+2417	Monitorizare: EKG continuu, SpO2 și TA la 15 min timp de 1 h, apoi la 30 min. Supraveghere ≥ 6 h (≥ 12 h dacă e severă, 2 sau mai multe doze de adrenalină, astm sau reacție bifazică anterioară)
+2418	Acces i.v.: o linie groasă
+2419	Dacă revin simptomele: adrenalină 1 mg/ml · 0,5 mg (0,5 ml) · i.m. în coapsă, lateral · imediat, repetă la 5 min. Ține-o la patul bolnavului
+2420	Dacă apare hipotensiune: NaCl 0,9% sau cristaloid balansat · 500-1000 ml · i.v. · rapid, o dată și reevaluează
+2421	Dacă are prurit sau urticarie: cetirizină · 10 mg · p.o. · o dată pe zi. Niciodată în locul adrenalinei
+2422	Dacă are astm: salbutamol · 2,5-5 mg în nebulizare · inhalator, și prednison · 50 mg · p.o. · o dată
+2423	Analize: triptază cât mai repede, ideal în 2 h și cel târziu la 4 h, dacă e disponibilă
+2424	Sună-mă dacă: răgușeală, stridor, wheezing, vărsături, amețeală, TAs < 90 mmHg
+2425	Diagnostic: anafilaxie. Declanșator suspectat: ___
+2426	Ce s-a făcut: adrenalină ___ doze și supraveghere ___ ore fără revenirea simptomelor
+2427	Tratament acasă: cetirizină 10 mg o dată pe zi timp de ___ zile dacă aveți mâncărimi
+2428	Autoinjector cu adrenalină 0,3 mg: purtați mereu 2 la dumneavoastră. Dacă respirați greu, vi se umflă gâtul, aveți amețeală sau vărsături repetate: injectați în coapsă, pe partea laterală, întindeți-vă și sunați la ambulanță
+2429	Exersat cu dispozitiv de antrenament: ___. Nu mâncați, nu luați și nu atingeți ___ până la consultul de specialitate
+2430	Reveniți imediat dacă: reapare orice simptom, chiar ușor. Se poate întâmpla în primele 72 de ore
+2431	Control: alergolog în ___ săptămâni
+2432	Pericardită acută, risc mic
+2433	Activitate: repaus. Fără efort fizic
+2434	Monitorizare: EKG continuu 4-6 h, TA din oră în oră
+2435	Ibuprofen · 600 mg cu mâncare · p.o. · la 8 h. Alternativă: aspirină · 750-1000 mg · p.o. · la 8 h (de preferat după infarct miocardic)
+2436	Colchicină · 0,5 mg la 12 h dacă ≥ 70 kg, 0,5 mg la 24 h dacă < 70 kg · p.o. · fără doză de încărcare. Evită în insuficiența renală severă și cu claritromicină
+2437	Omeprazol · 20 mg · p.o. · la 24 h
+2438	Investigații: EKG, troponină, proteina C reactivă, hemogramă, creatinină, radiografie toracică, ecocardiografie
+2439	Sună-mă dacă: temperatură > 38 °C, TAs < 100 mmHg, jugulare turgescente, dispnee, troponină crescută, revărsat > 20 mm
+2440	Diagnostic: pericardită acută (inflamația foiței care învelește inima), risc mic
+2441	Ce s-a făcut: EKG, analize de sânge și ecocardiografie. Revărsat: ___
+2442	Tratament acasă: ibuprofen 600 mg la 8 h cu mâncare timp de 1-2 săptămâni, apoi scădeți doza cum vă spune medicul. Omeprazol 20 mg o dată pe zi
+2443	Colchicină 0,5 mg la ___ h timp de 3 luni. Previne recidivele. Opriți-o și sunați dacă aveți diaree severă
+2444	Fără sport sau efort intens până vă permite medicul, de obicei minimum 4 săptămâni și cu analize normale
+2445	Reveniți imediat dacă: aveți lipsă de aer, leșin, febră peste 38 °C sau durerea nu se ameliorează în 7 zile
+2446	Control: cardiolog în ___ zile (ideal 7), cu proteina C reactivă
+2447	Hipoglicemie severă, recuperată
+2448	Dietă: când e treaz și poate înghiți, 15-20 g zahăr rapid, apoi o masă completă cu amidon
+2449	Monitorizare: glicemie capilară la 15 min până la > 100 mg/dl [5,6 mmol/l] de două ori, apoi din oră în oră timp de 4 h. Mai mult dacă ia insulină cu acțiune lungă
+2450	Acces i.v.: o linie bună. Nu o scoate înainte de externare
+2451	Dacă glicemia < 70 mg/dl [3,9 mmol/l] și nu poate înghiți: glucoză · 25 g (250 ml din 10% sau 50 ml din 50%) · i.v. · în 10-15 min, repetă la nevoie
+2452	Fără acces i.v.: glucagon · 1 mg · i.m. · o dată
+2453	Malnutriție sau alcool: tiamină · 200-300 mg · i.v. în 100 ml în 30 min · o dată, fără să întârzii glucoza
+2454	Dacă e de la o sulfoniluree: octreotid · 50 mcg · s.c. · la 6-8 h, glucoză 10% în perfuzie și internare ≥ 24 h
+2455	Oprește acum: ___ (insulina sau comprimatul responsabil). Recalculează doza înainte de reluare
+2456	Analize: creatinină, ionogramă, probe hepatice, hemogramă. Caută infecție, supradozaj, masă omisă
+2457	Sună-mă dacă: glicemie din nou < 70 mg/dl [3,9 mmol/l], somnolență, convulsii, deficit neurologic
+2458	Diagnostic: hipoglicemie severă (zahăr mic în sânge). Valoarea minimă ___ , la externare ___
+2459	Ce s-a făcut: glucoză i.v. și supraveghere ___ ore. Cauză probabilă: ___
+2460	Tratament acasă, doză nouă: insulină sau comprimat ___, doza ___. Oprit: ___
+2461	Măsurați glicemia înainte de fiecare masă, la culcare și înainte de a conduce în următoarele ___ zile. Nu săriți mese și nu beți alcool
+2462	Dacă e sub 70 mg/dl [3,9 mmol/l]: 3-4 tablete de glucoză sau o jumătate de pahar de suc, măsurați din nou după 15 minute și repetați dacă e tot mică. Apoi mâncați
+2463	Reveniți imediat dacă: nu crește după 3 încercări sau apare confuzie, leșin ori convulsii. Familia nu trebuie să vă dea mâncare sau băutură dacă nu sunteți treaz
+2464	Control: medic diabetolog în ___ zile (ideal în cel mult 7). Glucagon acasă: ___
+2465	Sevraj alcoolic ușor-moderat
+2466	Dietă: normală, lichide p.o. Nimic per os dacă e somnolent
+2467	Mediu: cameră liniștită, bine luminată. Prevenirea căderilor
+2468	Monitorizare: funcții vitale, SpO2 și CIWA-Ar din oră în oră până la < 10 de două ori, apoi la 4 h
+2469	Acces i.v.: o linie
+2470	Diazepam · 10 mg · p.o. · din oră în oră cât timp CIWA-Ar ≥ 10. Reevaluează înainte de fiecare doză, nu da dacă e somnolent
+2471	Vârstnic, ciroză sau boală respiratorie: lorazepam · 1-2 mg · p.o. sau i.v. · în loc de diazepam
+2472	Tiamină · 200-300 mg în 100 ml NaCl 0,9% · i.v. în 30 min · o dată pe zi. La confuzie, ataxie sau semne oculare: 500 mg la 8 h
+2473	Sulfat de magneziu · 2 g în 100 ml · i.v. în 1 h · dacă e scăzut. Suplimentează potasiul dacă < 3,5 mEq/l
+2474	Analize: glicemie, ionogramă, magneziu, fosfat, creatinină, probe hepatice, hemogramă, INR. CT cranian la traumă, semne focale sau prima convulsie

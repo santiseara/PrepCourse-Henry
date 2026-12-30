@@ -1,0 +1,1443 @@
+[
+{
+"id": "125",
+"sp": "toxi",
+"t": "Den forgiftede patient: de første skridt",
+"s": "Ukendt eller blandet overdosis",
+"sev": "high",
+"k": [
+[
+"QRS > 100 ms",
+"natriumkanal: bicarbonat"
+],
+[
+"QTc > 500 ms",
+"risiko for torsades: magnesium"
+],
+[
+"1 time",
+"vindue for aktivt kul"
+]
+],
+"ask": [
+"Hvad, hvor meget, hvornår",
+"EKG nu, gentag efter 2-4 timer: QRS, QTc og R i aVR over 3 mm",
+"Blodsukker, temperatur, pupiller, hud, klonus",
+"Paracetamolkoncentration, blodgas, osmolalitet, elektrolytter"
+],
+"pearl": "EKG finder det farlige psykofarmakon før laboratoriet.",
+"steps": [
+{
+"h": "ABC og det, der kan reverteres",
+"d": [
+"Naloxon · 0,04-0,4 mg i.v.",
+"Glukose · 25 g i.v."
+],
+"n": "Naloxon ved langsom respiration. Glukose ved under 60 mg/dl (3,3 mmol/l)."
+},
+{
+"h": "QRS over 100 ms eller R i aVR over 3 mm",
+"d": [
+"Natriumbicarbonat 8,4 % · 1-2 mEq/kg i.v."
+],
+"n": "Injektion over 1-5 min. Gentag, til QRS bliver smallere. pH-mål 7,45-7,55."
+},
+{
+"h": "QTc over 500 ms",
+"d": [
+"Magnesiumsulfat · 2 g i.v."
+],
+"n": "I 100 ml over 10-15 min, hurtigere ved torsades. Kalium 4,5-5 mEq/l. Stop QT-forlængende lægemidler."
+},
+{
+"h": "Kramper eller agitation",
+"d": [
+"Diazepam · 5-10 mg i.v."
+],
+"n": "Over 2-5 min, gentag efter 5-10 min."
+},
+{
+"h": "Inden for 1 time, vågen og med sikker luftvej",
+"d": [
+"Aktivt kul · 50 g p.o."
+],
+"n": "Ikke ved alkoholer, metaller, lithium, ætsende stoffer eller kulbrinter."
+}
+],
+"warn": [
+"Aktivt kul eller ventrikelskylning hos en søvnig patient",
+"Phenytoin mod toksiske kramper",
+"At udskrive uden paracetamolkoncentration",
+"Flumazenil ved blandet overdosis"
+],
+"call": [
+"Brede QRS, QTc over 500 ms, kramper, koma eller hypotension → intensiv",
+"Enhver tvivl → Giftlinjen"
+],
+"out": [
+"Andet EKG udført",
+"Observér ≥ 6 timer, 24 timer ved depotpræparater",
+"Paracetamolsvar set",
+"Selvmordsrisiko vurderet"
+],
+"kw": [
+"forgiftning",
+"overdosis",
+"piller",
+"indtagelse",
+"psykofarmaka",
+"toksidrom"
+],
+"ref": "AHA toxicology focused update 2023, AACT/EAPCCT charcoal 2005"
+},
+{
+"id": "126",
+"sp": "toxi",
+"t": "Paracetamolforgiftning",
+"s": "≥ 10 g eller ≥ 200 mg/kg på én gang, eller gentagne høje doser",
+"sev": "high",
+"k": [
+[
+"150 mcg/ml",
+"efter 4 timer: behandl"
+],
+[
+"8 timer",
+"antidot næsten 100 % effektiv"
+],
+[
+"300 mg/kg",
+"acetylcystein i.v. i alt"
+]
+],
+"ask": [
+"Tidspunkt, dosis, depotpræparat?",
+"Koncentration efter ≥ 4 timer, ikke før",
+"ALAT, INR, kreatinin, blodgas, laktat",
+"Gentaget indtag eller ukendt tidspunkt: intet nomogram"
+],
+"pearl": "Velbefindende på dag 1. Leveren svigter på dag 3.",
+"steps": [
+{
+"h": "Inden for 4 timer, vågen",
+"d": [
+"Aktivt kul · 50 g p.o."
+],
+"n": "Senere ved massiv dosis eller depotpræparat."
+},
+{
+"h": "Acetylcystein: pose 1",
+"d": [
+"Acetylcystein · 150 mg/kg i.v."
+],
+"n": "I 200 ml glukose 5 % over 60 min. Alle poser: vægtloft 100 kg (UK 110 kg)."
+},
+{
+"h": "Pose 2",
+"d": [
+"Acetylcystein · 50 mg/kg i.v."
+],
+"n": "I 500 ml glukose 5 % over 4 timer."
+},
+{
+"h": "Pose 3",
+"d": [
+"Acetylcystein · 100 mg/kg i.v."
+],
+"n": "I 1000 ml glukose 5 % over 16 timer. Gentag, til stopkriterierne er opfyldt."
+},
+{
+"h": "Hvornår du starter uden at vente",
+"d": [],
+"n": "Over 8 timer, abnorm ALAT, ukendt tidspunkt med koncentration over 20 mcg/ml, eller intet svar inden 8 timer."
+}
+],
+"warn": [
+"At stoppe efter 21 timer uden koncentration, ALAT og INR",
+"At stoppe helt efter flushing: pausér, antihistamin, genoptag langsommere",
+"At forveksle mg og ml: tjek hætteglasset"
+],
+"call": [
+"pH under 7,30, INR over 6,5, kreatinin over 3,4 mg/dl (300 mikromol/l) eller encefalopati → levertransplantationscenter",
+"≥ 30 g eller over 300 mcg/ml efter 4 timer → toksikolog: højere dosis",
+"Over 900 mcg/ml med koma eller acidose → dialyse"
+],
+"out": [
+"Stop kun ved koncentration < 10 mcg/ml, INR < 2, ALAT normal eller faldende, velbefindende",
+"Poser beregnet af to personer",
+"Psykiatrisk vurdering"
+],
+"kw": [
+"paracetamol",
+"leversvigt",
+"hepatotoksicitet",
+"overdosis",
+"acetylcystein"
+],
+"ref": "US and Canada consensus 2023 (Dart), EXTRIP 2014, King's College criteria"
+},
+{
+"id": "127",
+"sp": "toxi",
+"t": "Opioidforgiftning",
+"s": "Langsom respiration, knappenålspupiller, nedsat bevidsthed",
+"sev": "max",
+"k": [
+[
+"< 12/min",
+"respirationsfrekvens: handl"
+],
+[
+"Respirationen",
+"er målet, ikke opvågning"
+],
+[
+"2-3 min",
+"mellem doserne"
+]
+],
+"ask": [
+"Respirationsfrekvens, SpO2, kapnografi",
+"Glukose",
+"Plastre på huden, metadon, depotpræparater",
+"EKG: QT ved metadon",
+"Paracetamolkoncentration ved kombinationstabletter"
+],
+"pearl": "Naloxon virker 30-90 min: mange opioider virker længere.",
+"steps": [
+{
+"h": "Ventilér først",
+"d": [],
+"n": "Skab frie luftveje, maskeventilation med ilt."
+},
+{
+"h": "Trækker vejret, men langsomt",
+"d": [
+"Naloxon · 0,04-0,1 mg i.v."
+],
+"n": "0,4 mg i 10 ml NaCl = 0,04 mg/ml. Hver 2.-3. min til ≥ 12 vejrtrækninger/min."
+},
+{
+"h": "Apnø eller truende hjertestop",
+"d": [
+"Naloxon · 0,4-2 mg i.v."
+],
+"n": "Hver 2.-3. min. Ingen respons efter 10 mg: led efter anden årsag."
+},
+{
+"h": "Ingen i.v.-adgang",
+"d": [
+"Naloxon · 4 mg intranasalt",
+"Naloxon · 0,4 mg i.m."
+],
+"n": "Gentag efter 2-3 min i det andet næsebor eller i.m."
+},
+{
+"h": "Falder i søvn igen",
+"d": [
+"Naloxon · 2/3 af den effektive dosis pr. time i.v."
+],
+"n": "4 mg i NaCl, slutvolumen 250 ml = 16 mcg/ml. Justér efter respirationen."
+}
+],
+"warn": [
+"2 mg på én gang til en afhængig patient: opkastning, agitation, lungeødem",
+"At udskrive, så snart patienten vågner",
+"At vente på knappenålspupiller: mangler ved tramadol, pethidin eller hypoksi",
+"At undlade at lede efter plastre"
+],
+"call": [
+"Behov for anden dosis eller infusion, metadon eller depotpræparat → intensiv eller monitoreret seng",
+"Lav SpO2 efter revertering → lungeødem eller aspiration, røntgen"
+],
+"out": [
+"Observér ≥ 2 timer efter sidste naloxon, ≥ 24 timer ved metadon eller depotpræparat",
+"Respirationsfrekvens ≥ 12 uden stimulation",
+"Naloxon med hjem",
+"Spurgt til hensigt"
+],
+"kw": [
+"heroin",
+"fentanyl",
+"morfin",
+"metadon",
+"respirationsdepression",
+"miose"
+],
+"ref": "AHA toxicology focused update 2023, AHA 2025 special circumstances"
+},
+{
+"id": "128",
+"sp": "toxi",
+"t": "Benzodiazepinforgiftning",
+"s": "Søvnig, normale værdier, sløret tale",
+"sev": "mod",
+"k": [
+[
+"Støttende",
+"er behandlingen"
+],
+[
+"0,2 mg",
+"flumazenil, første dosis"
+],
+[
+"1 mg",
+"flumazenil, i alt"
+]
+],
+"ask": [
+"GCS, SpO2, kapnografi",
+"Blodsukker og EKG: ved brede QRS er det ikke kun dette",
+"Paracetamolkoncentration",
+"Også opioider, alkohol eller tricykliske?",
+"Kronisk forbrug eller epilepsi"
+],
+"pearl": "Taget alene slår de sjældent ihjel. Ved dyb koma: led efter noget andet.",
+"steps": [
+{
+"h": "Luftvej og lejring",
+"d": [],
+"n": "Sideleje, ilt ved behov. Intubér ved usikret luftvej."
+},
+{
+"h": "Langsom respiration",
+"d": [
+"Naloxon · 0,04-0,4 mg i.v."
+],
+"n": "Først, hvis et opioid er involveret. Hver 2.-3. min."
+},
+{
+"h": "Hypotension",
+"d": [
+"NaCl 0,9 % · 500 ml i.v."
+],
+"n": "Over 15-30 min. Ved fortsat hypotension: led efter et andet stof."
+},
+{
+"h": "Flumazenil: sjældent, kun hvis alle er opfyldt",
+"d": [
+"Flumazenil · 0,2 mg i.v."
+],
+"n": "Over 30 s, gentag 0,1-0,2 mg hvert 1. min, maks. 1 mg. Ren overdosis eller iatrogen, intet kronisk forbrug, ingen epilepsi, normalt EKG."
+},
+{
+"h": "Inden for 1 time og vågen",
+"d": [],
+"n": "Aktivt kul kun, hvis noget farligere også er taget."
+}
+],
+"warn": [
+"Flumazenil til kroniske brugere eller med tricykliske: kramper, der ikke responderer",
+"Flumazenil ved hjertestop: ingen plads",
+"At udskrive, når det aftager: det virker 1 time, benzodiazepinet længere",
+"At diagnosticere med urintest: den overser mange"
+],
+"call": [
+"GCS ≤ 8 eller stigende CO2 → intensiv",
+"Ældre eller skrøbelig, eller langtidsvirkende middel → indlæggelse i 24 timer"
+],
+"out": [
+"Går og taler normalt",
+"EKG normalt og gentaget",
+"Paracetamol udelukket",
+"Selvmordsrisiko vurderet"
+],
+"kw": [
+"diazepam",
+"clonazepam",
+"alprazolam",
+"sedativa",
+"døsighed",
+"piller"
+],
+"ref": "AHA toxicology focused update 2023"
+},
+{
+"id": "129",
+"sp": "toxi",
+"t": "Forgiftning med tricykliske antidepressiva",
+"s": "Tricyklisk indtaget, døsig, takykardi eller brede QRS",
+"sev": "max",
+"k": [
+[
+"QRS > 100 ms",
+"kramper: bicarbonat"
+],
+[
+"QRS > 160 ms",
+"ventrikulær arytmi"
+],
+[
+"6 timer",
+"forværringen kommer inden da"
+]
+],
+"ask": [
+"EKG nu, derefter hver 30.-60. min til stabilt",
+"QRS i II, R i aVR over 3 mm, R/S i aVR over 0,7",
+"Blodgas, natrium, kalium",
+"Paracetamolkoncentration"
+],
+"pearl": "Vågen nu, koma om 30 min: monitorér fra døren.",
+"steps": [
+{
+"h": "QRS over 100 ms, arytmi eller hypotension",
+"d": [
+"Natriumbicarbonat 8,4 % · 1-2 mEq/kg i.v."
+],
+"n": "Over 1-5 min (1 ml = 1 mEq). Gentag hver 5. min til QRS under 100 ms."
+},
+{
+"h": "Vedligehold",
+"d": [
+"Natriumbicarbonat · 150 mEq/l i.v."
+],
+"n": "150 ml af 8,4 % i 850 ml glukose 5 %, med 1-3 ml/kg/h. pH 7,45-7,55, natrium under 155, hold øje med kalium."
+},
+{
+"h": "Kramper",
+"d": [
+"Diazepam · 10 mg i.v.",
+"Lorazepam · 4 mg i.v."
+],
+"n": "Vælg ét, over 2-5 min."
+},
+{
+"h": "Vedvarende hypotension",
+"d": [
+"Noradrenalin · 0,1 mcg/kg/min i.v."
+],
+"n": "8 mg i 250 ml glukose 5 % (32 mcg/ml). Efter NaCl 500-1000 ml og bicarbonat."
+},
+{
+"h": "Arytmi trods pH 7,55",
+"d": [
+"Lidocain · 1-1,5 mg/kg i.v.",
+"Lipidemulsion 20 % · 1,5 ml/kg i.v."
+],
+"n": "Lidocain over 2-3 min. Lipid maks. 100 ml over 2-3 min, sidste udvej."
+}
+],
+"warn": [
+"Phenytoin, amiodaron eller procainamid",
+"Flumazenil eller physostigmin",
+"At lade CO2 stige under intubation: hjertestop",
+"At stoppe HLR tidligt"
+],
+"call": [
+"QRS over 100 ms, kramper eller GCS under 15 → intensiv",
+"Refraktært shock → ECMO-center"
+],
+"out": [
+"Normal QRS uden bicarbonat",
+"6 timer uden symptomer og med normalt EKG: somatisk færdig",
+"Selvmordsrisiko vurderet"
+],
+"kw": [
+"amitriptylin",
+"TCA",
+"brede QRS",
+"antikolinerg",
+"overdosis af psykofarmaka",
+"koma"
+],
+"ref": "AHA toxicology focused update 2023"
+},
+{
+"id": "130",
+"sp": "toxi",
+"t": "Betablokkerforgiftning",
+"s": "Bradykardi og hypotension efter en betablokker",
+"sev": "max",
+"k": [
+[
+"2-10 mg i.v.",
+"glucagon"
+],
+[
+"1 IE/kg",
+"insulinbolus"
+],
+[
+"Propranolol",
+"brede QRS og kramper"
+]
+],
+"ask": [
+"Hvilken, hvor meget, depotpræparat?",
+"EKG: PR, QRS (propranolol), QT (sotalol)",
+"Blodsukker, kalium, blodgas, laktat",
+"Bedside ekko: kontraherer det?"
+],
+"pearl": "Lavt eller normalt blodsukker: betablokker. Højt: calciumantagonist.",
+"steps": [
+{
+"h": "Første tiltag",
+"d": [
+"Atropin · 1 mg i.v.",
+"NaCl 0,9 % · 500 ml i.v."
+],
+"n": "Atropin hver 3.-5. min, maks. 3 mg. Inden for 1 time og vågen: aktivt kul 50 g p.o."
+},
+{
+"h": "Glucagon",
+"d": [
+"Glucagon · 5 mg i.v."
+],
+"n": "Over 5-10 min (interval 2-10 mg), gentag én gang. Ved effekt: 1-15 mg/h. Opkastning: ondansetron 4 mg i.v."
+},
+{
+"h": "Vasopressor samtidig",
+"d": [
+"Adrenalin · 0,05-0,5 mcg/kg/min i.v."
+],
+"n": "4 mg i 250 ml glukose 5 % (16 mcg/ml). Noradrenalin ved vasodilatation."
+},
+{
+"h": "Højdosis insulin, tidligt",
+"d": [
+"Hurtigtvirkende insulin · 1 IE/kg i.v.",
+"Glukose · 25 g i.v."
+],
+"n": "Glukose ved under 200 mg/dl (11 mmol/l). Derefter insulin 1 IE/kg/h (1 IE/ml; koncentrér ved højere dosis), op til 10, med glukose 10 % 5 ml/kg/h."
+},
+{
+"h": "Specifikt",
+"d": [
+"Propranolol: natriumbicarbonat · 1-2 mEq/kg i.v.",
+"Sotalol: magnesiumsulfat · 2 g i.v."
+],
+"n": "Bicarbonat over 1-5 min ved QRS over 100 ms. Magnesium over 10-15 min ved langt QT."
+}
+],
+"warn": [
+"At starte insulin sent: det virker først efter 15-45 min",
+"Insulin ved kalium under 2,8-3 mEq/l: erstat først",
+"At stole på en normal første time"
+],
+"call": [
+"Hypotension eller bradykardi → intensiv",
+"Ingen respons → pacing og ECMO-center"
+],
+"out": [
+"Blodsukker hver 15.-30. min, kalium hver 1. time",
+"EKG hver 1.-2. time",
+"Observér ≥ 6 timer, sotalol ≥ 12 timer, depotpræparat 24 timer"
+],
+"kw": [
+"propranolol",
+"atenolol",
+"bradykardi",
+"hypotension",
+"kardiogent shock"
+],
+"ref": "AHA toxicology focused update 2023"
+},
+{
+"id": "131",
+"sp": "toxi",
+"t": "Calciumantagonistforgiftning",
+"s": "Hypotension med højt blodsukker efter en calciumantagonist",
+"sev": "max",
+"k": [
+[
+"30-60 ml",
+"calciumgluconat 10 %"
+],
+[
+"1 IE/kg",
+"insulinbolus"
+],
+[
+"24 timer",
+"observér ved depotpræparat"
+]
+],
+"ask": [
+"Verapamil, diltiazem (hjerte) eller amlodipin (kar)?",
+"EKG: bradykardi, AV-blok",
+"Blodsukker, ioniseret calcium, kalium, laktat",
+"Bedside ekko: pumpe eller kar?"
+],
+"pearl": "Vågen selv i shock: det er ikke et let tilfælde.",
+"steps": [
+{
+"h": "Dekontaminér",
+"d": [
+"Aktivt kul · 50 g p.o."
+],
+"n": "Vågen, inden for 1 time (4 timer ved depotpræparat). Tarmskylning hvis stabil."
+},
+{
+"h": "Calcium",
+"d": [
+"Calciumgluconat 10 % · 30-60 ml i.v.",
+"Calciumchlorid 10 % · 10-20 ml i.v."
+],
+"n": "Vælg ét, over 10 min. Klorid i CVK. Gentag hver 10.-20. min, op til 3-4 doser."
+},
+{
+"h": "Vasopressor straks",
+"d": [
+"Noradrenalin · 0,1 mcg/kg/min i.v.",
+"Adrenalin · 0,1 mcg/kg/min i.v."
+],
+"n": "Noradrenalin ved vasodilatation: 8 mg i 250 ml glukose 5 % (32 mcg/ml). Adrenalin ved svagt hjerte: 4 mg i 250 ml (16 mcg/ml)."
+},
+{
+"h": "Højdosis insulin",
+"d": [
+"Hurtigtvirkende insulin · 1 IE/kg i.v.",
+"Glukose · 25 g i.v."
+],
+"n": "Glukose ved under 200 mg/dl (11 mmol/l). Derefter insulin 1 IE/kg/h (1 IE/ml; koncentrér ved højere dosis), op til 10, med glukose 10 % 5 ml/kg/h."
+},
+{
+"h": "Bradykardi",
+"d": [
+"Atropin · 1 mg i.v."
+],
+"n": "Hver 3.-5. min, maks. 3 mg. Derefter pacing."
+}
+],
+"warn": [
+"At udskrive tidligt: sent shock efter 12-24 timer",
+"Litervis af væske: lungeødem",
+"Insulin ved kalium under 2,8-3 mEq/l: erstat først"
+],
+"call": [
+"Ethvert symptom eller depotpræparat → intensiv",
+"Refraktært shock → ECMO-center",
+"Refraktær vasoplegi → toksikolog: methylenblåt 1-2 mg/kg i.v. over 5 min (ikke ved G6PD-mangel eller SSRI)"
+],
+"out": [
+"Blodsukker hver 15.-30. min",
+"Kalium hver 1. time",
+"Ioniseret calcium under to gange normalen"
+],
+"kw": [
+"verapamil",
+"diltiazem",
+"amlodipin",
+"shock",
+"hjerteblok",
+"hyperglykæmi"
+],
+"ref": "AHA toxicology focused update 2023, expert consensus 2017 (St-Onge)"
+},
+{
+"id": "132",
+"sp": "toxi",
+"t": "Digoxinforgiftning",
+"s": "Enhver arytmi, kvalme eller gulsyn på digoxin",
+"sev": "high",
+"k": [
+[
+"K⁺ > 5 mEq/l",
+"akut: giv antistof"
+],
+[
+"0,5 mg",
+"digoxin bundet pr. hætteglas"
+],
+[
+"6 timer",
+"koncentration kun valid herefter"
+]
+],
+"ask": [
+"EKG: ekstrasystoler med blok, langsom AFLI, bidirektionel VT",
+"Kalium, magnesium, kreatinin",
+"Koncentration ≥ 6 timer efter sidste dosis",
+"Akut eller kronisk? Amiodaron, verapamil, makrolider?"
+],
+"pearl": "Kronisk: koncentrationen kan være kun let forhøjet.",
+"steps": [
+{
+"h": "Indikationer for antistof",
+"d": [],
+"n": "Farlig arytmi, shock, kalium over 5 mEq/l ved akut, ≥ 10 mg indtaget, eller koncentration ≥ 10 ng/ml efter 6 timer."
+},
+{
+"h": "Digoxinantistof (Fab)",
+"d": [
+"Akut, ukendt dosis · 10-20 hætteglas i.v.",
+"Kronisk · koncentration (ng/ml) x kg / 100 = hætteglas i.v."
+],
+"n": "Akut, kendt dosis: indtaget mg x 0,8 / 0,5. Kronisk, ukendt koncentration: 3-6 hætteglas. I 100 ml NaCl over 30 min, som bolus ved hjertestop."
+},
+{
+"h": "Bradykardi i ventetiden",
+"d": [
+"Atropin · 0,5-1 mg i.v."
+],
+"n": "Hver 3.-5. min, maks. 3 mg. Ekstern pacing."
+},
+{
+"h": "Ventrikulær arytmi i ventetiden",
+"d": [
+"Lidocain · 1-1,5 mg/kg i.v.",
+"Magnesiumsulfat · 2 g i.v."
+],
+"n": "Lidocain over 2-3 min. Magnesium over 10-15 min, ikke ved nyresvigt eller blok."
+},
+{
+"h": "Kalium",
+"d": [
+"Kaliumchlorid · 10 mEq/h i.v."
+],
+"n": "10 mEq i 100 ml NaCl over 1 time. Kun kronisk, under 4 mEq/l. Højt kalium: antistoffet korrigerer det."
+}
+],
+"warn": [
+"Calcium for højt kalium, der forsinker antistoffet",
+"Unødig DC-konvertering: VF. Hvis uundgåelig, laveste energi",
+"Digoxinkoncentration efter antistof: falsk høj",
+"Kalium ved blok eller nyresvigt"
+],
+"call": [
+"Indikation for antistof → før overflytning, intensiv",
+"Haves det ikke → pacing, akut overflytning"
+],
+"out": [
+"Kontinuerligt EKG ≥ 6 timer",
+"Kalium hver 1.-2. time: det falder",
+"Kreatinin, årsag til akkumulation"
+],
+"kw": [
+"digitalis",
+"bradykardi",
+"gulsyn",
+"kvalme",
+"AFLI",
+"hyperkaliæmi"
+],
+"ref": "AHA toxicology focused update 2023, DigiFab label"
+},
+{
+"id": "133",
+"sp": "toxi",
+"t": "Salicylatforgiftning",
+"s": "Tinnitus, hurtig respiration, blandet syre-base-forstyrrelse",
+"sev": "high",
+"k": [
+[
+"150 mg/kg",
+"toksisk dosis"
+],
+[
+"Tinnitus",
+"tidligt tegn"
+],
+[
+"100 mg/dl",
+"dialyse (7,2 mmol/l)"
+]
+],
+"ask": [
+"Koncentration nu, hver 2. time til to fald i træk",
+"Blodgas: respiratorisk alkalose + metabolisk acidose",
+"Kalium, glukose, kreatinin, INR",
+"Methylsalicylat, depotpræparat, kronisk brug?"
+],
+"pearl": "Normal pH med CO2 på 20 er allerede svært. Når respirationen trættes, dør de.",
+"steps": [
+{
+"h": "Aktivt kul, vågen",
+"d": [
+"Aktivt kul · 50 g p.o."
+],
+"n": "Op til 4 timer eller senere. Gentag 25-50 g hver 4. time ved stigende koncentration."
+},
+{
+"h": "Genopret volumen",
+"d": [
+"NaCl 0,9 % · 1-2 l i.v."
+],
+"n": "Over 1-2 timer. Meget dehydrerede, men hold øje med lungeødem."
+},
+{
+"h": "Alkalinisér",
+"d": [
+"Natriumbicarbonat 8,4 % · 1-2 mEq/kg i.v.",
+"Bicarbonat · 150 mEq i 1 l glukose 5 % i.v."
+],
+"n": "Bolus over 5 min, derefter 150-250 ml/h. Urin-pH 7,5-8, blod-pH op til 7,55."
+},
+{
+"h": "Kalium",
+"d": [
+"Kaliumchlorid · 40 mEq tilsat hver 1 l infusion"
+],
+"n": "Ved diurese og ikke-højt kalium: uden det alkaliniseres urinen ikke. Mål 4-5 mEq/l."
+},
+{
+"h": "Konfus",
+"d": [
+"Glukose · 25 g i.v."
+],
+"n": "Også ved normalt blodsukker."
+}
+],
+"warn": [
+"At intubere uden kraftig ventilation: acidose og hjertestop",
+"Sedation: bremser livreddende respiration",
+"En enkelt normal koncentration: absorptionen er langsom",
+"At forveksle mg/dl med mg/l"
+],
+"call": [
+"Koncentration over 100 mg/dl (90 ved nyresvigt), konfusion, hypoksæmi eller pH ≤ 7,20 → dialyse nu",
+"Enhver bevidsthedspåvirkning → intensiv"
+],
+"out": [
+"Faldende koncentration i to prøver",
+"Urin-pH hver time",
+"Kalium hver 2. time",
+"Udskriv kun ved koncentration < 30 mg/dl og velbefindende"
+],
+"kw": [
+"acetylsalicylsyre",
+"ringen for ørerne",
+"hyperventilation",
+"acidose",
+"feber"
+],
+"ref": "EXTRIP 2015, ACMT salicylate guidance 2015"
+},
+{
+"id": "134",
+"sp": "toxi",
+"t": "Organofosfatforgiftning",
+"s": "Små pupiller, sekret, langsom puls, kraftnedsættelse",
+"sev": "max",
+"k": [
+[
+"Tørre lunger",
+"er målet for atropin"
+],
+[
+"Fordobl",
+"atropin hver 5. min"
+],
+[
+"Værnemidler",
+"før du rører patienten"
+]
+],
+"ask": [
+"Sekret, hvæsen, pupiller, svedtendens, muskeltrækninger",
+"Puls, BT, SpO2",
+"Kolinesterase hvis muligt, vent ikke på den",
+"EKG: QT",
+"Pesticidets navn og tidspunkt"
+],
+"pearl": "De drukner i deres eget sekret: det er det, atropin skal tørre ud.",
+"steps": [
+{
+"h": "Beskyt dig og dekontaminér",
+"d": [],
+"n": "Handsker, maske, kittel. Fjern alt tøj, vask med vand og sæbe."
+},
+{
+"h": "Luftvej",
+"d": [
+"Rocuronium · 1,2 mg/kg i.v."
+],
+"n": "Sug, ilt, tidlig intubation. Aldrig suxamethonium."
+},
+{
+"h": "Atropin, til lungerne er tørre",
+"d": [
+"Atropin · 1-2 mg i.v."
+],
+"n": "Fordobl hver 5. min: 2, 4, 8, 16 mg. Mål: rene lunger, puls over 80, systolisk over 80 mmHg."
+},
+{
+"h": "Hold atropin i gang",
+"d": [
+"Atropininfusion · 10-20 % af den samlede dosis pr. time i.v."
+],
+"n": "Genoptag boli, hvis hvæsen vender tilbage."
+},
+{
+"h": "Oxim og benzodiazepin",
+"d": [
+"Pralidoxim · 30 mg/kg i.v., maks. 2 g",
+"Diazepam · 10 mg i.v."
+],
+"n": "Pralidoxim i 100 ml over 30 min, derefter 8 mg/kg/h (maks. 650 mg/h). Alternativ: obidoxim 250 mg i.v., derefter 750 mg/24 timer. Diazepam ved kramper eller agitation."
+}
+],
+"warn": [
+"At stoppe atropin på grund af hurtig puls",
+"At vurdere ud fra pupillerne",
+"Oxim uden atropin først",
+"At glemme sen kraftnedsættelse efter 24-96 timer: nakkefleksion"
+],
+"call": [
+"Alle symptomatiske → intensiv",
+"Svag nakke eller respiration → intubér"
+],
+"out": [
+"Rene lunger, tjek hver 15. min",
+"Nakkefleksion og vitalkapacitet",
+"For meget atropin: feber, delirium, ingen tarmlyde",
+"Observér ≥ 24 timer"
+],
+"kw": [
+"pesticid",
+"insektmiddel",
+"carbamat",
+"miose",
+"spytflåd",
+"bradykardi",
+"nervegas"
+],
+"ref": "AHA toxicology focused update 2023, Eddleston Lancet 2008"
+},
+{
+"id": "135",
+"sp": "toxi",
+"t": "Kulilteforgiftning",
+"s": "Hovedpine hos flere personer, eller brandoffer",
+"sev": "high",
+"k": [
+[
+"SpO2",
+"normal: den lyver"
+],
+[
+"≥ 25%",
+"COHb: hyperbar"
+],
+[
+"60-90 min",
+"halveringstid på 100 % ilt"
+]
+],
+"ask": [
+"COHb med CO-oximetri, venøs er nok",
+"EKG og troponin",
+"Laktat, blodgas",
+"Graviditetstest, neurologisk undersøgelse",
+"Hvem var ellers til stede? Hvor? Hvor længe?"
+],
+"pearl": "Pulsoximetret læser CO som ilt: 100 % hos en, der er ved at blive kvalt.",
+"steps": [
+{
+"h": "Ilt nu",
+"d": [
+"Ilt 100 % · 15 l/min på maske med reservoir"
+],
+"n": "Før svaret, til COHb er under 5 % og patienten symptomfri, normalt ≥ 6 timer."
+},
+{
+"h": "Koma eller luftvejsforbrænding",
+"d": [],
+"n": "Intubér, FiO2 100 %."
+},
+{
+"h": "Brand med koma, shock eller laktat ≥ 8 mmol/l: behandl også cyanid",
+"d": [
+"Hydroxocobalamin · 5 g i.v."
+],
+"n": "I 200 ml NaCl over 15 min. Kan gentages med 5 g. Tag blodprøver først: det påvirker CO-oximetrien."
+},
+{
+"h": "Overvej hyperbar iltbehandling",
+"d": [],
+"n": "Bevidsthedstab, udfald, iskæmi, COHb ≥ 25 %, eller gravid med COHb ≥ 15 %. Helst inden for 6 timer."
+},
+{
+"h": "Kramper",
+"d": [
+"Diazepam · 5-10 mg i.v."
+],
+"n": "Over 2-5 min."
+}
+],
+"warn": [
+"At udskrive, fordi SpO2 er 99 %",
+"At diagnosticere influenza, migræne eller madforgiftning hos en hel familie",
+"At afvise det, fordi COHb er lav efter timer på ilt",
+"At sende dem hjem til samme kilde"
+],
+"call": [
+"Hyperbare kriterier → trykkammer",
+"Forhøjet troponin eller EKG-forandringer → kardiolog"
+],
+"out": [
+"COHb under 5 % og normal undersøgelse",
+"Andre eksponerede indkaldt",
+"Kilden lukket før hjemsendelse",
+"Advaret om hukommelses- eller humørændringer efter 2-40 dage"
+],
+"kw": [
+"CO",
+"brændeovn",
+"varmeapparat",
+"røg",
+"hovedpine",
+"kuliltehæmoglobin"
+],
+"ref": "UHMS 2020, ACEP carbon monoxide 2017, AHA toxicology focused update 2023"
+},
+{
+"id": "136",
+"sp": "toxi",
+"t": "Kokain- og amfetaminforgiftning",
+"s": "Agitation, takykardi, højt BT, dilaterede pupiller",
+"sev": "high",
+"k": [
+[
+"Benzodiazepin",
+"førstevalg til det hele"
+],
+[
+"≥ 40 °C",
+"køl nu, det slår ihjel"
+],
+[
+"QRS > 120 ms",
+"bicarbonat"
+]
+],
+"ask": [
+"Kernetemperatur",
+"EKG og troponin: iskæmi, QRS",
+"Natrium, CK, kalium, kreatinin, glukose",
+"MDMA: lavt natrium",
+"Body packing?"
+],
+"pearl": "Feberen slår flere ihjel end blodtrykket.",
+"steps": [
+{
+"h": "Berolig: bedrer hjerte, BT og temperatur",
+"d": [
+"Diazepam · 5-10 mg i.v.",
+"Midazolam · 5 mg i.m."
+],
+"n": "Vælg ét. Diazepam over 2 min, hver 5.-10. min til rolig. I.m. ved manglende i.v.-adgang."
+},
+{
+"h": "Over 40 °C",
+"d": [
+"Rocuronium · 1,2 mg/kg i.v."
+],
+"n": "Isvand, eller våde lagner med ventilatorer, til under 39 °C på 30 min. Falder den ikke: intubér og relaksér."
+},
+{
+"h": "Brystsmerter eller fortsat højt BT",
+"d": [
+"Nitroglycerin · 0,4 mg sublingualt",
+"ASA · 300 mg p.o.",
+"Phentolamin · 1-2,5 mg i.v."
+],
+"n": "Nitroglycerin hver 5. min, maks. 3. Phentolamin over 2 min, gentag efter 5-10 min."
+},
+{
+"h": "Brede QRS eller ventrikulær arytmi",
+"d": [
+"Natriumbicarbonat 8,4 % · 1-2 mEq/kg i.v.",
+"Lidocain · 1-1,5 mg/kg i.v."
+],
+"n": "Bicarbonat over 1-5 min. Lidocain over 2-3 min ved fortsat arytmi."
+},
+{
+"h": "MDMA med kramper og lavt natrium",
+"d": [
+"NaCl 3 % · 150 ml i.v."
+],
+"n": "Over 10-20 min."
+}
+],
+"warn": [
+"Betablokker alene ved akut kokain: vasospasme",
+"Fysisk fiksering uden sedation",
+"Haloperidol først: kramper og hypertermi",
+"Suxamethonium ved høj CK eller højt kalium"
+],
+"call": [
+"Temperatur ≥ 40 °C, kramper eller arytmi → intensiv",
+"ST-elevation → KAG",
+"Body packer med symptomer → kirurg"
+],
+"out": [
+"Temperatur under 38,5 °C",
+"Gentag EKG og troponin",
+"Faldende CK og kreatinin",
+"Observér 6-9 timer efter brystsmerter"
+],
+"kw": [
+"stimulantia",
+"MDMA",
+"metamfetamin",
+"brystsmerter",
+"hypertermi",
+"sympatomimetisk"
+],
+"ref": "AHA toxicology focused update 2023, AHA cocaine chest pain 2008"
+},
+{
+"id": "137",
+"sp": "toxi",
+"t": "Methanol og ethylenglykol",
+"s": "Acidose med højt anion gap, beruset uden alkohol",
+"sev": "max",
+"k": [
+[
+"15 mg/kg",
+"fomepizol, første dosis"
+],
+[
+"pH ≤ 7,15",
+"dialyse"
+],
+[
+"Sløret syn",
+"methanol"
+]
+],
+"ask": [
+"Blodgas, laktat, natrium, karbamid, glukose, klorid",
+"Målt osmolalitet: gap over 10",
+"Koncentration af methanol, ethylenglykol, ethanol: vent ikke",
+"Calcium og kreatinin (ethylenglykol)",
+"Øjenbaggrund og syn"
+],
+"pearl": "Tidligt: osmolalt gap, ingen acidose. Sent: omvendt.",
+"steps": [
+{
+"h": "Blokér metabolismen, vælg ét",
+"d": [
+"Fomepizol · 15 mg/kg i.v.",
+"Ethanol 10 % v/v · 8 ml/kg i.v."
+],
+"n": "Fomepizol i 100 ml over 30 min, derefter 10 mg/kg hver 12. time (4 doser), derefter 15 mg/kg hver 12. time. Ethanol: over 30-60 min, derefter 1-2 ml/kg/h, blodkoncentration 100-150 mg/dl."
+},
+{
+"h": "pH under 7,30",
+"d": [
+"Natriumbicarbonat 8,4 % · 1-2 mEq/kg i.v."
+],
+"n": "Over 5-10 min, gentag til pH over 7,35."
+},
+{
+"h": "Methanol: kofaktor",
+"d": [
+"Folininsyre · 50 mg i.v. hver 6. time"
+],
+"n": "I 100 ml over 30 min. Eller folsyre, samme dosis."
+},
+{
+"h": "Ethylenglykol: kofaktorer",
+"d": [
+"Thiamin · 100 mg i.v. dagligt",
+"Pyridoxin · 50 mg i.v. hver 6. time"
+],
+"n": "Thiamin over 30 min. Calcium kun ved symptomer: det udfælder."
+},
+{
+"h": "Dialyse",
+"d": [],
+"n": "Under dialyse: fomepizol hver 4. time, eller ethanol 2-3,5 ml/kg/h."
+}
+],
+"warn": [
+"At vente på koncentrationer eller symptomer: blindheden er permanent",
+"At lade sig berolige af et normalt osmolalt gap",
+"At give ethanol og fomepizol sammen",
+"Ethanol uden blodsukkermåling hver 1.-2. time"
+],
+"call": [
+"pH ≤ 7,15, synstab, koma, kramper, nyresvigt, anion gap over 24 (methanol) eller 27 (ethylenglykol) → dialyse nu"
+],
+"out": [
+"Blodgas hver 2. time",
+"Syn dokumenteret",
+"Indkald andre, der har drukket det"
+],
+"kw": [
+"frostvæske",
+"hjemmebrændt",
+"blindhed",
+"anion gap",
+"osmolalt gap",
+"toksiske alkoholer"
+],
+"ref": "EXTRIP 2015 (methanol) and 2023 (ethylene glycol)"
+},
+{
+"id": "138",
+"sp": "toxi",
+"t": "Akut alkoholforgiftning",
+"s": "Beruset: sikkert at lade patienten sove den ud?",
+"sev": "mod",
+"k": [
+[
+"Glukose",
+"altid, i det første minut"
+],
+[
+"Bedre time for time",
+"ellers er det noget andet"
+],
+[
+"Thiamin",
+"før hjemsendelse"
+]
+],
+"ask": [
+"Blodsukker, temperatur, SpO2",
+"GCS, pupiller, hovedtraume",
+"CT ved traume, antikoagulantia, udfald eller manglende bedring",
+"Andre stoffer. Paracetamolkoncentration ved selvskade",
+"Blodgas ved hurtig respiration eller svært påvirket"
+],
+"pearl": "Alkohol forklarer det kun, hvis patienten får det bedre time for time.",
+"steps": [
+{
+"h": "Luftvej",
+"d": [],
+"n": "Sideleje, monitoreret, hovedet hævet. Intubér ved manglende svælgrefleks og opkastning."
+},
+{
+"h": "Blodsukker under 60 mg/dl (3,3 mmol/l)",
+"d": [
+"Glukose · 25 g i.v."
+],
+"n": "50 ml af 50 %. Udsæt det ikke for thiamin."
+},
+{
+"h": "Kronisk alkoholbruger eller underernæret: thiamin",
+"d": [
+"Thiamin · 100-200 mg i.v."
+],
+"n": "I 100 ml over 30 min. Konfusion, øjensymptomer eller usikker gang: 500 mg hver 8. time, behandl som Wernicke."
+},
+{
+"h": "Opkastning",
+"d": [
+"Ondansetron · 4 mg i.v."
+],
+"n": "Over 2-5 min. NaCl 500-1000 ml kun ved dehydrering: man bliver ikke ædru af det."
+},
+{
+"h": "Farlig agitation",
+"d": [
+"Haloperidol · 5 mg i.m."
+],
+"n": "Eller droperidol 5 mg i.m. Benzodiazepin kun ved abstinenser: respirationsdepression."
+}
+],
+"warn": [
+"Benzodiazepin, fordi patienten lugter af alkohol",
+"At undlade at fjerne tæppet: hypotermi, skader",
+"Hovedtraume tilskrevet alkohol",
+"Udskrivelse alene, eller når patienten ikke kan gå"
+],
+"call": [
+"GCS ≤ 8 eller ingen bedring på 3-4 timer → CT og intensiv",
+"Acidose → toksiske alkoholer eller ketoacidose"
+],
+"out": [
+"Går, taler og spiser",
+"Neurologisk undersøgelse gentaget",
+"Spurgt til abstinensrisiko: sidste genstand, tidligere kramper",
+"Tager hjem sammen med nogen"
+],
+"kw": [
+"fuld",
+"ethanol",
+"beruset",
+"hypoglykæmi",
+"druktur"
+],
+"ref": "Standard ED practice; EFNS Wernicke 2010"
+},
+{
+"id": "139",
+"sp": "toxi",
+"t": "Alkoholabstinenser og delirium tremens",
+"s": "Tremor, svedtendens, angst 6-72 timer efter sidste genstand",
+"sev": "high",
+"k": [
+[
+"CIWA-Ar ≥ 10",
+"start benzodiazepin"
+],
+[
+"6-48 timer",
+"kramper"
+],
+[
+"48-96 timer",
+"delirium tremens"
+]
+],
+"ask": [
+"Sidste genstand, tidligere delirium eller kramper",
+"CIWA-Ar hver 1.-2. time",
+"Glukose, kalium, magnesium, fosfat",
+"Infektion, hovedtraume, pankreatitis, blødning"
+],
+"pearl": "Benzodiazepin mod tremoren, thiamin til hjernen: begge i den første time.",
+"steps": [
+{
+"h": "Thiamin til alle, før eller sammen med glukose",
+"d": [
+"Forebyggelse: thiamin · 100-200 mg i.v. dagligt",
+"Mistanke om Wernicke: thiamin · 500 mg i.v. hver 8. time"
+],
+"n": "I 100 ml over 30 min. Wernicke: 3-5 dage. Udsæt aldrig glukose ved hypoglykæmi."
+},
+{
+"h": "CIWA-Ar 10-18",
+"d": [
+"Diazepam · 10-20 mg p.o.",
+"Lorazepam · 2-4 mg p.o."
+],
+"n": "Vælg ét, hver 1.-2. time til under 10. Lorazepam ved leversygdom eller ældre."
+},
+{
+"h": "CIWA-Ar ≥ 19, kramper eller delirium",
+"d": [
+"Diazepam · 10 mg i.v.",
+"Lorazepam · 2-4 mg i.v."
+],
+"n": "Vælg ét. Diazepam over 2 min, hver 5.-10. min. Lorazepam over 2 min, hver 15.-20. min. Mål: rolig, men vækbar."
+},
+{
+"h": "Refraktær, monitoreret",
+"d": [
+"Phenobarbital · 10 mg/kg i.v."
+],
+"n": "Idealvægt, i 100 ml over 30 min. Intensiv, luftvejsudstyr klar."
+},
+{
+"h": "Elektrolytter",
+"d": [
+"Magnesiumsulfat · 2 g i.v."
+],
+"n": "Over 1 time hvis lavt. Kalium og fosfat efter behov."
+}
+],
+"warn": [
+"Haloperidol alene: kramper og langt QT",
+"Phenytoin: ingen effekt",
+"Små faste doser under forværring",
+"Benzodiazepin til beruset uden abstinenser"
+],
+"call": [
+"Delirium, gentagne kramper eller over 50 mg diazepam på 1 time → intensiv",
+"Første krampeanfald eller fokale tegn → CT"
+],
+"out": [
+"CIWA-Ar under 10 to gange",
+"Thiamin fortsat p.o.",
+"Glukose og magnesium korrigeret",
+"Andre årsager udelukket"
+],
+"kw": [
+"delir",
+"tremor",
+"hallucinationer",
+"alkoholkramper",
+"Wernicke",
+"delirium"
+],
+"ref": "ASAM 2020, EFNS Wernicke 2010, RCP 2002"
+},
+{
+"id": "140",
+"sp": "toxi",
+"t": "Systemisk toksicitet af lokalbedøvelse (LAST)",
+"s": "Metalsmag, kramper eller arytmi efter lokalbedøvelse",
+"sev": "max",
+"k": [
+[
+"100 ml",
+"lipid 20 % bolus hvis > 70 kg"
+],
+[
+"≤ 1 mcg/kg",
+"adrenalin, små doser"
+],
+[
+"12 ml/kg",
+"lipid, maksimum"
+]
+],
+"ask": [
+"Stop injektionen",
+"EKG: QRS, bradykardi, asystoli",
+"Tidspunkt, præparat og samlet given dosis",
+"Blodgas: acidose forværrer det"
+],
+"pearl": "Bed om lipid ved første tegn, ikke efter hjertestoppet.",
+"steps": [
+{
+"h": "Hjælp, ilt, luftvej",
+"d": [],
+"n": "100 % ilt, undgå høj CO2 og acidose."
+},
+{
+"h": "Lipidemulsion 20 %: bolus",
+"d": [
+"Over 70 kg: lipid · 100 ml i.v.",
+"Under 70 kg: lipid · 1,5 ml/kg i.v."
+],
+"n": "Over 2-3 min. Gentag 1-2 gange hvis ustabil."
+},
+{
+"h": "Lipidemulsion 20 %: infusion",
+"d": [
+"Over 70 kg: lipid · 200-250 ml i.v.",
+"Under 70 kg: lipid · 0,25 ml/kg/min i.v."
+],
+"n": "200-250 ml over 15-20 min. Fortsæt ≥ 15 min efter stabilisering. Samlet maks. 12 ml/kg."
+},
+{
+"h": "Kramper",
+"d": [
+"Midazolam · 2-5 mg i.v."
+],
+"n": "Over 1-2 min. Undgå propofol hvis ustabil."
+},
+{
+"h": "Hjertestop",
+"d": [
+"Adrenalin · ≤ 1 mcg/kg i.v.",
+"Amiodaron · 300 mg i.v."
+],
+"n": "HLR så længe som nødvendigt: det kan tage over 1 time."
+}
+],
+"warn": [
+"Adrenalin 1 mg: forværrer arytmi og lipideffekt",
+"Lidocain eller procainamid som antiarytmikum",
+"Propofol i stedet for lipid",
+"Vasopressin, betablokkere eller calciumantagonister"
+],
+"call": [
+"Hjertestop eller refraktær arytmi → ECMO- eller bypassteam nu",
+"Ethvert kardiovaskulært tegn → intensiv"
+],
+"out": [
+"Observér 2 timer efter kramper, 4-6 timer efter hjertesymptomer",
+"Lipase og triglycerider",
+"Samlet dosis noteret",
+"Lipidkit fyldt op"
+],
+"kw": [
+"LAST",
+"bupivacain",
+"lidocain",
+"nerveblokade",
+"tinnitus",
+"metalsmag"
+],
+"ref": "ASRA checklist 2020, AHA toxicology focused update 2023"
+}
+]

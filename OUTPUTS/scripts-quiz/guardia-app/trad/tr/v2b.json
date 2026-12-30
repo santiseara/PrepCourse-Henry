@@ -1,0 +1,2555 @@
+[
+{
+"id": "074",
+"sp": "infecto",
+"t": "Sepsis: ilk saat",
+"s": "Organ disfonksiyonu veya hipotansiyonla enfeksiyon",
+"sev": "max",
+"k": [
+[
+"60 dk",
+"şoktaysa antibiyotiğe"
+],
+[
+"30 ml/kg",
+"3 saatte kristaloid"
+],
+[
+"≥ 65 mmHg",
+"ortalama arter basıncı"
+]
+],
+"ask": [
+"Laktat",
+"Antibiyotikten önce iki set kan kültürü",
+"Hemogram, kreatinin, bilirubin, koagülasyon, gaz",
+"Tam idrar tahlili ve akciğer grafisi",
+"Kaynağı ara: batın, cilt, kateterler, perine"
+],
+"pearl": "Normal vücut ısısı veya kan basıncı sepsisi dışlamaz.",
+"steps": [
+{
+"h": "SpO₂ < %92 ise oksijen; iki damar yolu",
+"d": []
+},
+{
+"h": "Olası kaynağa göre antibiyotik",
+"d": [
+"Kaynak bilinmiyor: piperasilin-tazobaktam · 4,5 g IV, 30 dk'da",
+"GSBL riski veya ağır penisilin alerjisi: meropenem · 1 g IV",
+"MRSA riski: vankomisin ekle · 25-30 mg/kg IV (maksimum 3 g)"
+],
+"n": "Vankomisin ≤ 1 g/sa. Kültür için geciktirme."
+},
+{
+"h": "Hipotansiyon veya laktat ≥ 4 mmol/L",
+"d": [
+"Dengeli kristaloid · 3 saat içinde 30 ml/kg IV"
+],
+"n": "500 ml boluslarla, her birinden sonra yeniden değerlendir."
+},
+{
+"h": "Hâlâ OAB < 65: bekleme",
+"d": [
+"Noradrenalin · 0,05-0,1 mcg/kg/dk IV"
+],
+"n": "250 ml %5 dekstroz içinde 8 mg (32 mcg/ml). Önkol veninden başla. ≥ 65 yaş: hedef 60-65 mmHg."
+},
+{
+"h": "4 saattir noradrenalin ≥ 0,25 mcg/kg/dk",
+"d": [
+"Hidrokortizon · 6 saatte bir 50 mg IV"
+],
+"n": "Vazopressin 0,03 ünite/dk ekle."
+},
+{
+"h": "Kaynağı drene et",
+"d": [],
+"n": "6 saat içinde: apse, obstrüksiyon, enfekte kateter, ölü doku."
+}
+],
+"warn": [
+"Dışlamak için yalnızca qSOFA kullanmak",
+"Antibiyotik için BT beklemek",
+"Yeniden değerlendirmeden sıvı: akciğer ödemi"
+],
+"call": [
+"Vazopressör, laktat ≥ 4 mmol/L veya bilinç değişikliği → YBÜ",
+"Drene edilebilir kaynak → hemen cerrahi, üroloji veya radyoloji"
+],
+"out": [
+"2-4. saatte laktat",
+"İdrar > 0,5 ml/kg/sa",
+"Kapiller dolum ≤ 3 sn",
+"Sonraki antibiyotik dozu order edildi"
+],
+"kw": [
+"ateş",
+"hipotansiyon",
+"konfüzyon, kafa karışıklığı",
+"enfeksiyon",
+"septik",
+"laktat"
+],
+"ref": "SSC 2026"
+},
+{
+"id": "075",
+"sp": "infecto",
+"t": "Akut bakteriyel menenjit",
+"s": "Ateş, baş ağrısı, ense sertliği veya bilinç değişikliği",
+"sev": "max",
+"k": [
+[
+"< 1 saat",
+"antibiyotiğe"
+],
+[
+"Deksametazon",
+"ilk dozdan önce veya birlikte"
+],
+[
+"≥ 50 yaş",
+"ampisilin ekle"
+]
+],
+"ask": [
+"İki set kan kültürü",
+"Kontrendikasyon yoksa lomber ponksiyon",
+"Hemogram, kan şekeri, koagülasyon, laktat",
+"Önce BT yalnızca fokal defisit, yeni nöbet, GKS < 10-12, papilödem veya immünsüpresyonda"
+],
+"pearl": "Ponksiyon gecikecekse: kültür, deksametazon, antibiyotik, sonra BT.",
+"steps": [
+{
+"h": "Glukokortikoid",
+"d": [
+"Deksametazon · 10 mg IV, sonra 4 gün 6 saatte bir"
+],
+"n": "Pnömokok veya H. influenzae değilse kes."
+},
+{
+"h": "Sefalosporin",
+"d": [
+"Seftriakson · 12 saatte bir 2 g IV"
+],
+"n": "100 ml %0,9 NaCl içinde 30 dk'da."
+},
+{
+"h": "Dirençli pnömokok olası",
+"d": [
+"Vankomisin · 25-30 mg/kg IV (maksimum 3 g)",
+"Sonra 8-12 saatte bir 15-20 mg/kg"
+],
+"n": "≤ 1 g/sa."
+},
+{
+"h": "≥ 50 yaş, gebe, alkol veya immünsüprese",
+"d": [
+"Ampisilin · 4 saatte bir 2 g IV"
+],
+"n": "Listeria'yı kapsar."
+},
+{
+"h": "Konfüzyon, nöbet veya fokal bulgu",
+"d": [
+"Asiklovir · 8 saatte bir 10 mg/kg IV"
+],
+"n": "1 saatte, HSV PCR negatif çıkana kadar."
+},
+{
+"h": "Ağır beta-laktam alerjisi",
+"d": [
+"Meropenem · 8 saatte bir 2 g IV, uzman önerisiyle"
+],
+"n": "Seftriakson ve ampisilinin yerine geçer."
+}
+],
+"warn": [
+"BT veya ponksiyon için antibiyotiği geciktirmek",
+"Seftriakson 1 g: menenjitte yetersiz",
+"Klasik triad yarıdan azında vardır: şart koşma"
+],
+"call": [
+"GKS ≤ 12, şok, nöbet veya hızla yayılan döküntü → YBÜ",
+"Tüm vakalar → yatır; meningokoksa halk sağlığına bildir"
+],
+"out": [
+"Deksametazon dahil sonraki dozlar order edildi",
+"24 saat damlacık izolasyonu",
+"Meningokok yakın temaslıları: siprofloksasin 500 mg PO bir kez",
+"Saatlik GKS"
+],
+"kw": [
+"menenjit",
+"boyun tutulması",
+"baş ağrısı",
+"peteşi",
+"fotofobi"
+],
+"ref": "ESCMID 2016, NICE NG240"
+},
+{
+"id": "076",
+"sp": "infecto",
+"t": "Viral ensefalit",
+"s": "Konfüzyon, davranış değişikliği, nöbet veya fokal defisitle ateş",
+"sev": "max",
+"k": [
+[
+"Hemen asiklovir",
+"MR ve PCR'den önce"
+],
+[
+"Temporal lob",
+"tipik HSV yeri"
+],
+[
+"> 24 saattir konfüze",
+"ensefalit düşün"
+]
+],
+"ask": [
+"Kan şekeri, elektrolitler, kreatinin, karaciğer fonksiyonu",
+"BT, sonra MR",
+"Lomber ponksiyon: hücre, protein, glukoz, HSV, VZV ve enterovirüs PCR",
+"Dalgalanıyorsa EEG",
+"HIV testi, seyahat, hayvan teması, vezikül"
+],
+"pearl": "Ateş ve tuhaf davranış, BOS söyleyene kadar psikiyatrik değildir.",
+"steps": [
+{
+"h": "Hemen antiviral",
+"d": [
+"Asiklovir · 8 saatte bir 10 mg/kg IV"
+],
+"n": "250 ml %0,9 NaCl içinde 1 saatte (≤ 5 mg/ml). Obezitede ideal kilo. HSV ise 14-21 gün."
+},
+{
+"h": "Böbreği koru",
+"d": [
+"%0,9 NaCl · 500 ml IV"
+],
+"n": "Dozdan önce veya birlikte. KrKl 25-50: 12 saatte bir. KrKl 10-24: 24 saatte bir."
+},
+{
+"h": "Bakteriyel menenjit dışlanana kadar",
+"d": [
+"Seftriakson · 12 saatte bir 2 g IV",
+"Deksametazon · 6 saatte bir 10 mg IV"
+],
+"n": "≥ 50 yaş veya immünsüpreseyse ampisilin 4 saatte bir 2 g ekle."
+},
+{
+"h": "Nöbet",
+"d": [
+"Lorazepam · 4 mg IV, 2 dk'da",
+"Levetirasetam · 60 mg/kg IV, 10-15 dk'da (maksimum 4500 mg)"
+],
+"n": "Lorazepam 5. dk'da bir kez tekrarlanabilir."
+},
+{
+"h": "GKS ≤ 8: entübe et",
+"d": [],
+"n": "Yatak başı 30°."
+}
+],
+"warn": [
+"Kuru hastada hızlı asiklovir: kristale bağlı böbrek hasarı",
+"Tek erken negatif PCR ile kesmek: şüphe sürüyorsa 3-7 günde ponksiyonu tekrarla",
+"Normal BT veya hücresiz BOS, HSV'yi dışlamaz"
+],
+"call": [
+"Tüm vakalar → yatır; GKS < 13, nöbet veya ödem → YBÜ",
+"PCR negatif ve kötüleşiyor → nöroloji: otoimmün ensefalit"
+],
+"out": [
+"Sonraki asiklovir dozu order edildi",
+"Günlük kreatinin",
+"Saatlik GKS"
+],
+"kw": [
+"ensefalit",
+"herpes, uçuk",
+"konfüzyon, kafa karışıklığı",
+"nöbet",
+"afazi",
+"ateş"
+],
+"ref": "IDSA 2008, ABN/BIA 2012"
+},
+{
+"id": "077",
+"sp": "infecto",
+"t": "Komplike olmayan sistit",
+"s": "Ateş, yan ağrısı veya gebelik olmadan dizüri ve sık idrara çıkma",
+"sev": "mod",
+"k": [
+[
+"Ateş yok",
+"yan ağrısı yok"
+],
+[
+"3-5 gün",
+"yeterlidir"
+],
+[
+"Kültür yok",
+"tipik ve ilk ataksa"
+]
+],
+"ask": [
+"Vajinal akıntı veya kaşıntı? Başka tanı",
+"Strip yalnızca semptomlar şüpheliyse",
+"Gebelik testi",
+"Erkek, gebe, tekrarlayan veya tedavi başarısızlığında kültür",
+"Yakında kullanılan antibiyotikler ve alerjiler"
+],
+"pearl": "Genç kadında akıntısız dizüri 10'da 9 sistittir.",
+"steps": [
+{
+"h": "İlk seçenek",
+"d": [
+"Nitrofurantoin (modifiye salımlı) · 5 gün 12 saatte bir 100 mg PO",
+"veya fosfomisin · 3 g PO, tek doz"
+],
+"n": "Nitrofurantoin yemekle; eGFR < 45 ise verme."
+},
+{
+"h": "Yerel direnç < %20 ise",
+"d": [
+"Trimetoprim-sülfametoksazol · 3 gün 12 saatte bir 160/800 mg PO"
+],
+"n": "Veya satıldığı yerlerde pivmesilinam 3 gün 8 saatte bir 400 mg PO."
+},
+{
+"h": "Hiçbiri mümkün değil",
+"d": [
+"Sefaleksin · 5-7 gün 12 saatte bir 500 mg PO"
+]
+},
+{
+"h": "Erkek",
+"d": [
+"Trimetoprim-sülfametoksazol · 7 gün 12 saatte bir 160/800 mg PO"
+],
+"n": "Kültür gönder. Prostat tutulmuş olabilirse nitrofurantoin verme."
+},
+{
+"h": "Gebe",
+"d": [
+"Sefaleksin · 7 gün 12 saatte bir 500 mg PO"
+],
+"n": "Önce ve sonra her zaman kültür."
+},
+{
+"h": "Ağrı",
+"d": [
+"İbuprofen · 2-3 gün 8 saatte bir 400 mg PO"
+],
+"n": "Gebelikte verme."
+}
+],
+"warn": [
+"Basit sistitte florokinolon: tendon, aort, sinir hasarı",
+"Yaşlı veya sondalıda semptomsuz bakteriyi tedavi etmek",
+"ADE inhibitörü, spironolakton veya varfarinle trimetoprim-sülfametoksazol: yüksek K⁺, kanama"
+],
+"call": [
+"Ateş, yan ağrısı veya kusma → piyelonefrit gibi tedavi et",
+"Tekrarlayan veya süren hematüri → üroloji"
+],
+"out": [
+"Gebe değil",
+"Etkileşimler kontrol edildi",
+"Ateş, yan ağrısı olursa veya 48 saatte düzelmezse geri gelsin"
+],
+"kw": [
+"dizüri",
+"idrarda yanma",
+"sık idrara çıkma",
+"İYE",
+"idrar yolu enfeksiyonu"
+],
+"ref": "IDSA 2011, EAU 2024, NICE NG109"
+},
+{
+"id": "078",
+"sp": "infecto",
+"t": "Piyelonefrit",
+"s": "Ateş ve yan ağrısı, üriner semptom olsun olmasın",
+"sev": "high",
+"k": [
+[
+"Ateş + yan ağrısı",
+"klinik tanı"
+],
+[
+"7 gün",
+"olağan toplam"
+],
+[
+"Tıkalı mı?",
+"saatler içinde drene et"
+]
+],
+"ask": [
+"Her zaman tam idrar tahlili ve idrar kültürü",
+"Hemogram, kreatinin",
+"Gebelik testi",
+"Septikse kan kültürü ve laktat",
+"Taş, şiddetli ağrı, böbrek hasarı veya 48-72 saatte yanıtsızlıkta USG"
+],
+"pearl": "Fazla hasta görünen piyelonefritte, görüntülenene kadar böbrek tıkalıdır.",
+"steps": [
+{
+"h": "İlk doz burada, tüm hastalara",
+"d": [
+"Seftriakson · 1-2 g IV, 30 dk'da"
+],
+"n": "%1 lidokainle IM olabilir: bu karışımı asla IV verme."
+},
+{
+"h": "Ev: stabil, oral tolere ediyor",
+"d": [
+"Siprofloksasin · 7 gün 12 saatte bir 500 mg PO",
+"veya levofloksasin · 5 gün günde 750 mg PO",
+"veya trimetoprim-sülfametoksazol · 7 gün 12 saatte bir 160/800 mg PO"
+],
+"n": "Sonuncusu yalnızca duyarlıysa. Kültüre göre ayarla."
+},
+{
+"h": "Yatır: kusma, gebe, desteği yok",
+"d": [
+"Seftriakson · 24 saatte bir 1-2 g IV"
+],
+"n": "Ateşsiz ve yiyebiliyorsa PO'ya geç."
+},
+{
+"h": "Sepsis",
+"d": [
+"Piperasilin-tazobaktam · 6 saatte bir 4,5 g IV",
+"GSBL riski: meropenem · 8 saatte bir 1 g IV"
+],
+"n": "Ayrıca sepsis paketi."
+},
+{
+"h": "Ağrı, ateş, kusma",
+"d": [
+"Parasetamol · 6 saatte bir 1 g PO veya IV",
+"Ondansetron · 4 mg IV"
+]
+}
+],
+"warn": [
+"Obstrüksiyon veya taşta görüntüleme yapmamak: piyonefroz öldürür",
+"Nitrofurantoin veya fosfomisin: böbrek dokusuna ulaşmaz",
+"Gebelikte veya son 12 ayda kullanılmışsa florokinolon"
+],
+"call": [
+"Obstrüksiyon veya apse → hemen üroloji",
+"Septik şok → YBÜ",
+"Gebe → yatır, kadın doğum"
+],
+"out": [
+"Kültür gönderildi",
+"Oral doz tolere edildi",
+"48-72 saatte kültüre biri bakacak",
+"Ateş > 72 saat sürerse geri gelsin"
+],
+"kw": [
+"yan ağrısı, böğür ağrısı",
+"ateş",
+"böbrek enfeksiyonu",
+"İYE",
+"titreme, üşüme"
+],
+"ref": "IDSA 2025, EAU 2024"
+},
+{
+"id": "079",
+"sp": "infecto",
+"t": "Selülit ve apse",
+"s": "Kızarık, sıcak, hassas cilt; tedaviyi pü olup olmaması belirler",
+"sev": "mod",
+"k": [
+[
+"Pü yok",
+"streptokok: beta-laktam"
+],
+[
+"Pü",
+"drene et"
+],
+[
+"5 gün",
+"düzeliyorsa"
+]
+],
+"ask": [
+"Sınırı kalemle işaretle",
+"USG: sıvı var mı?",
+"Kan şekeri; sistemik bulgu varsa hemogram ve kreatinin",
+"Orantısız ağrı, krepitasyon, bül?",
+"Püden kültür al"
+],
+"pearl": "Aynı anda iki bacağın kızarması neredeyse hiç selülit değildir: staz, ödem, dermatit düşün.",
+"steps": [
+{
+"h": "Apse > 2 cm: insizyon ve drenaj",
+"d": [
+"%1 lidokain · infiltrasyonla en fazla 4,5 mg/kg (maksimum 300 mg)"
+],
+"n": "Çevresine alan bloğu, içine değil."
+},
+{
+"h": "Drenajdan sonra MRSA kapsamı",
+"d": [
+"Trimetoprim-sülfametoksazol · 5-7 gün 12 saatte bir 160/800 mg PO",
+"veya doksisiklin · 5-7 gün 12 saatte bir 100 mg PO"
+]
+},
+{
+"h": "Selülit, ev",
+"d": [
+"Sefaleksin · 5 gün 6 saatte bir 500 mg PO",
+"veya flukloksasilin · 5 gün 6 saatte bir 500-1000 mg PO"
+],
+"n": "Penisilin alerjisi: klindamisin 8 saatte bir 300-450 mg PO."
+},
+{
+"h": "Selülit, yatış",
+"d": [
+"Sefazolin · 8 saatte bir 2 g IV"
+],
+"n": "Düzelince PO."
+},
+{
+"h": "Ağır veya MRSA riski",
+"d": [
+"Vankomisin · 25 mg/kg IV (maksimum 3 g), sonra 8-12 saatte bir 15-20 mg/kg"
+],
+"n": "≤ 1 g/sa."
+},
+{
+"h": "Ekstremiteyi yükselt; parmak arası mantarı tedavi et",
+"d": []
+}
+],
+"warn": [
+"Nekrotizan fasiiti atlamak: şiddetli ağrı, anestezi, mor cilt",
+"Derin ven trombozu, gut veya septik eklemi atlamak",
+"Apsede tek başına antibiyotik"
+],
+"call": [
+"Sepsis, hızlı yayılma veya 48-72 saatte başarısızlık → yatır",
+"El, yüz, perianal veya derin apse → cerrah"
+],
+"out": [
+"Sınır işaretlendi ve tarih yazıldı",
+"Tetanoz güncel",
+"48 saatte kontrol",
+"Uyarıldı: kızarıklık ilk 24 saatte büyüyebilir"
+],
+"kw": [
+"kırmızı bacak",
+"apse",
+"erizipel, yılancık",
+"pü, irin",
+"MRSA",
+"cilt enfeksiyonu"
+],
+"ref": "IDSA 2014, WHO AWaRe 2022, NICE NG141"
+},
+{
+"id": "080",
+"sp": "infecto",
+"t": "Nekrotizan fasiit",
+"s": "Toksisiteyle şiddetli yumuşak doku ağrısı: cerrahi acil",
+"sev": "max",
+"k": [
+[
+"Ağrı > bulgular",
+"en erken ipucu"
+],
+[
+"Cerrahi < 6 saat",
+"hayatı ve ekstremiteyi kurtarır"
+],
+[
+"Klindamisin",
+"toksini durdurur"
+]
+],
+"ask": [
+"Laktat, hemogram, kreatinin, CK, sodyum, kan şekeri",
+"Kan kültürü",
+"BT yalnızca stabil ve şüphedeyse",
+"Diyabet, cerrahi, suçiçeği, enjeksiyon, deniz suyu?"
+],
+"pearl": "LRINEC skoru < 6 veya gazsız BT dışlamaz.",
+"steps": [
+{
+"h": "Cerrahı hemen ara",
+"d": [],
+"n": "Sonuçlardan önce."
+},
+{
+"h": "Geniş kapsam",
+"d": [
+"Piperasilin-tazobaktam · 6 saatte bir 4,5 g IV",
+"veya meropenem · 8 saatte bir 1 g IV"
+],
+"n": "İlk doz 30 dk'da."
+},
+{
+"h": "MRSA kapsamı",
+"d": [
+"Vankomisin · 25-30 mg/kg IV (maksimum 3 g), sonra 8-12 saatte bir 15-20 mg/kg"
+],
+"n": "≤ 1 g/sa."
+},
+{
+"h": "Toksin üretimini durdur",
+"d": [
+"Klindamisin · 8 saatte bir 900 mg IV"
+],
+"n": "100 ml içinde 30 dk'da. Linezolid 12 saatte bir 600 mg IV hem vankomisinin hem klindamisinin yerine geçebilir."
+},
+{
+"h": "Şok",
+"d": [
+"Dengeli kristaloid · 30 ml/kg IV",
+"Noradrenalin · 0,05-0,1 mcg/kg/dk IV"
+],
+"n": "OAB ≥ 65 mmHg olacak şekilde titre et."
+},
+{
+"h": "Deniz suyu veya karaciğer hastalığı: Vibrio",
+"d": [
+"Doksisiklin ekle · 12 saatte bir 100 mg IV veya PO",
+"Seftriakson ekle · günde 2 g IV"
+]
+}
+],
+"warn": [
+"Antibiyotik verip gözlemek: mortalite saat saat artar",
+"Hafif cilt bulgusu veya ateş yokluğuyla rahatlamak",
+"Fournier'yi atlamak: perineyi muayene et"
+],
+"call": [
+"Yalnızca şüphe → cerrah ve ameliyathane, YBÜ yatağı",
+"Merkezde cerrah yok → antibiyotik ve hemen sevk"
+],
+"out": [
+"Cerrahın arandığı saat yazıldı",
+"Cilt sınırı işaretlendi, 30 dk'da bir kontrol",
+"Kan hazır",
+"24 saatte yeniden eksplorasyon planlandı"
+],
+"kw": [
+"nekrotizan",
+"Fournier",
+"krepitasyon",
+"gazlı gangren",
+"bül, su toplama",
+"şiddetli ağrı"
+],
+"ref": "IDSA 2014, WSES 2022"
+},
+{
+"id": "081",
+"sp": "infecto",
+"t": "Febril nötropeni",
+"s": "Genelde kemoterapi sonrası, nötrofil < 500 ile ateş",
+"sev": "max",
+"k": [
+[
+"≥ 38,3 °C",
+"bir kez veya 1 saat ≥ 38,0"
+],
+[
+"< 500/mm³",
+"nötrofil"
+],
+[
+"60 dk",
+"antibiyotiğe"
+]
+],
+"ask": [
+"Formüllü hemogram",
+"İki kan kültürü: her kateter lümeni ve bir ven",
+"Laktat, kreatinin, karaciğer fonksiyonu",
+"Tam idrar tahlili, akciğer grafisi, viral PCR",
+"Ağız, cilt, kateter, perianal bölge"
+],
+"pearl": "Son 6 haftada kemoterapi ve ateş: önce antibiyotik, sayım sonra.",
+"steps": [
+{
+"h": "Tek antipsödomonal ilaç",
+"d": [
+"Sefepim · 8 saatte bir 2 g IV",
+"veya piperasilin-tazobaktam · 6 saatte bir 4,5 g IV"
+],
+"n": "İlk doz 30 dk'da."
+},
+{
+"h": "Şok, GSBL öyküsü veya abdominal odak",
+"d": [
+"Meropenem · 8 saatte bir 1 g IV"
+],
+"n": "Şok: tek doz amikasin 15-20 mg/kg IV, 30-60 dk'da düşün."
+},
+{
+"h": "Kateter, cilt veya pnömoni, MRSA, şok",
+"d": [
+"Vankomisin ekle · 25-30 mg/kg IV (maksimum 3 g)"
+],
+"n": "≤ 1 g/sa. Rutin değil."
+},
+{
+"h": "Ağır penisilin alerjisi",
+"d": [
+"Aztreonam · 8 saatte bir 2 g IV + vankomisin"
+]
+},
+{
+"h": "Düşük risk: MASCC ≥ 21, stabil, odak yok",
+"d": [
+"Siprofloksasin · 12 saatte bir 750 mg PO",
+"Amoksisilin-klavulanat · 12 saatte bir 875/125 mg PO"
+],
+"n": "İlk doz burada, ≥ 4 saat gözle, onkolojiyle görüş. Kinolon profilaksisi alıyorsa verme."
+}
+],
+"warn": [
+"Rektal termometre, fitil veya lavman: bakteriyemi",
+"Nötrofil sayımını beklemek",
+"Pü olmaması ve temiz grafi enfeksiyonu dışlamaz"
+],
+"call": [
+"MASCC < 21, hipotansiyon, yeni oksijen ihtiyacı → yatır; şok → YBÜ",
+"Tüm vakalar → onkoloji veya hematoloji"
+],
+"out": [
+"Antibiyotiğe kadar geçen süre yazıldı",
+"Sonraki doz order edildi",
+"Düşük risk: telefon, hastaneye 1 saat mesafe, 24 saatte kontrol"
+],
+"kw": [
+"kemoterapi",
+"ateş",
+"nötropeni",
+"kanser",
+"lösemi"
+],
+"ref": "IDSA 2010, ASCO/IDSA 2018, NICE CG151"
+},
+{
+"id": "082",
+"sp": "infecto",
+"t": "Enfektif endokardit şüphesi",
+"s": "Kapak hastalığı, protez, cihaz, damar içi madde kullanımı veya yeni üfürümle ateş",
+"sev": "high",
+"k": [
+[
+"3 kültür",
+"stabilse antibiyotikten önce"
+],
+[
+"Ateş + inme",
+"aklına getir"
+],
+[
+"Uzun PR",
+"aort kökü apsesi"
+]
+],
+"ask": [
+"Ayrı venlerden üç set kan kültürü",
+"EKG: PR aralığını karşılaştır",
+"Ekokardiyografi: transtorasik, sonra transözofageal",
+"Hemogram, CRP, kreatinin, tam idrar tahlili",
+"Protez tarihi, diş işlemi, enjeksiyon"
+],
+"pearl": "Stabil: önce kültür, antibiyotik ekibi bekleyebilir. Septik veya yetmezlikte: kültür al, hemen tedavi et.",
+"steps": [
+{
+"h": "Doğal kapak veya ≥ 12 aylık protez",
+"d": [
+"Ampisilin · 4 saatte bir 2 g IV",
+"Seftriakson · 12 saatte bir 2 g IV"
+],
+"n": "Akut veya damar içi madde kullanımında S. aureus'u kapsa: seftriakson yerine flukloksasilin 4 saatte bir 2 g IV + gentamisin günde 3 mg/kg IV."
+},
+{
+"h": "Protez < 12 ay veya sağlık bakımıyla ilişkili",
+"d": [
+"Vankomisin · 12 saatte bir 15 mg/kg IV",
+"Gentamisin · günde 3 mg/kg IV",
+"Rifampisin · 8 saatte bir 300 mg PO veya IV"
+],
+"n": "Rifampisine daha sonra, uzman önerisiyle başla."
+},
+{
+"h": "Penisilin alerjisi, doğal kapak",
+"d": [
+"Vankomisin · 12 saatte bir 15 mg/kg IV",
+"Gentamisin · günde 3 mg/kg IV"
+],
+"n": "Vankomisin ≤ 1 g/sa."
+},
+{
+"h": "Kalp yetmezliği",
+"d": [
+"Furosemid · 40 mg IV"
+],
+"n": "Bu erken cerrahi demektir."
+},
+{
+"h": "İnme",
+"d": [],
+"n": "BT anjiyografi. Tromboliz yok; trombektomiyi düşün."
+}
+],
+"warn": [
+"Kapak hastasında açıklanamayan ateşe oral antibiyotik: kültürler steril çıkar",
+"Antikoagülan başlamak",
+"Negatif transtorasik EKO dışlamaz"
+],
+"call": [
+"Kalp yetmezliği, AV blok, apse, emboli veya protez → kalp cerrahisi ve YBÜ",
+"Tüm vakalar → yatır, endokardit ekibi"
+],
+"out": [
+"Kültürler saat ve bölgeyle etiketlendi",
+"Günlük EKG",
+"Kreatinin ve ilaç düzeyleri"
+],
+"kw": [
+"endokardit",
+"üfürüm",
+"protez kapak",
+"emboli",
+"nedeni bilinmeyen ateş"
+],
+"ref": "ESC 2023",
+"ecg": [
+[
+"AV blok",
+"avb3"
+]
+]
+},
+{
+"id": "083",
+"sp": "infecto",
+"t": "Septik artrit",
+"s": "Hareket kaybıyla akut sıcak, şiş eklem",
+"sev": "high",
+"k": [
+[
+"Önce aspire et",
+"sonra antibiyotik"
+],
+[
+"> 50.000/mm³",
+"lökosit: şüpheli"
+],
+[
+"Saatler önemli",
+"kıkırdak için"
+]
+],
+"ask": [
+"Eklem sıvısı: Gram, kültür, hücre sayımı, kristal",
+"İki set kan kültürü",
+"Hemogram, CRP, kreatinin, ürik asit",
+"Grafi; kalça için USG",
+"Cinsel öykü: boğaz, üretra, serviks, rektum testleri"
+],
+"pearl": "Kristal enfeksiyonu dışlamaz: gut ve sepsis aynı eklemde olabilir.",
+"steps": [
+{
+"h": "Temiz ciltten aspire et",
+"d": [
+"%1 lidokain · yalnızca cilde 2-5 ml"
+],
+"n": "Antikoagülan buna engel değildir."
+},
+{
+"h": "Gram pozitif veya bir şey görülmedi",
+"d": [
+"Vankomisin · 25-30 mg/kg IV (maksimum 3 g), sonra 8-12 saatte bir 15-20 mg/kg"
+],
+"n": "≤ 1 g/sa. MRSA'nın az olduğu bölge: sefazolin 8 saatte bir 2 g IV veya flukloksasilin 6 saatte bir 2 g IV."
+},
+{
+"h": "Yaşlı, immünsüprese veya Gram negatif",
+"d": [
+"Seftriakson ekle · günde 2 g IV"
+],
+"n": "Pseudomonas riski: yerine sefepim 8 saatte bir 2 g IV."
+},
+{
+"h": "Genç, tendon tutulumu ve püstül: gonokok",
+"d": [
+"Seftriakson · günde 1 g IV",
+"Doksisiklin · 7 gün 12 saatte bir 100 mg PO"
+],
+"n": "Klamidya dışlanmadıysa doksisiklin."
+},
+{
+"h": "Eklemi drene et",
+"d": [],
+"n": "Ortopedi: tekrarlayan aspirasyon, artroskopi veya açık. Kalça: ameliyathane."
+},
+{
+"h": "Ağrı",
+"d": [
+"Parasetamol · 6 saatte bir 1 g PO veya IV",
+"Morfin · 2-4 mg IV, titre et"
+]
+}
+],
+"warn": [
+"Stabil hastada aspirasyondan önce antibiyotik",
+"Düşük hücre sayısı dışlamaz",
+"Protez eklem: acilde aspire etme, ortopediyi ara"
+],
+"call": [
+"Tüm vakalar → hemen ortopedi, yatır",
+"Sepsis → antibiyotiği geciktirme, YBÜ"
+],
+"out": [
+"Sıvı laboratuvarda, kristal istendi",
+"Eklem atellendi",
+"Sonraki doz order edildi"
+],
+"kw": [
+"sıcak eklem",
+"diz şişmesi",
+"gut",
+"artrit",
+"gonokok, bel soğukluğu"
+],
+"ref": "SANJO 2023 (EBJIS), BSR 2006"
+},
+{
+"id": "084",
+"sp": "infecto",
+"t": "Riskli erişkinde influenza ve COVID-19",
+"s": "Yaş, hastalık veya gebelik riskiyle viral solunum yolu enfeksiyonu",
+"sev": "mod",
+"k": [
+[
+"< 48 saat",
+"influenza ilaçları için en iyi dönem"
+],
+[
+"≤ 5 gün",
+"COVID oral antivirali"
+],
+[
+"SpO₂ < %94",
+"yatır ve tedavi et"
+]
+],
+"ask": [
+"İstirahatte ve yürürken SpO₂",
+"İnfluenza ve SARS-CoV-2 testi",
+"Kreatinin/eGFR",
+"Kullandığı tüm ilaçlar: ritonavir etkileşimleri",
+"Hipoksi veya ral varsa akciğer grafisi"
+],
+"pearl": "Yüksek riskli veya yatan hasta: 48 saatten sonra bile, şüphede oseltamivir.",
+"steps": [
+{
+"h": "İnfluenza",
+"d": [
+"Oseltamivir · 5 gün 12 saatte bir 75 mg PO"
+],
+"n": "KrKl 31-60: 12 saatte bir 30 mg. KrKl 11-30: günde 30 mg."
+},
+{
+"h": "İnfluenza, ayaktan, tek doz",
+"d": [
+"Baloksavir · 40 mg PO; ≥ 80 kg ise 80 mg"
+],
+"n": "Gebelikte verme. Süt ürünü veya antiasitle birlikte alınmasın."
+},
+{
+"h": "Yüksek riskli COVID-19, hipoksi yok, ≤ 5 gün",
+"d": [
+"Nirmatrelvir/ritonavir · 5 gün 12 saatte bir 300/100 mg PO"
+],
+"n": "eGFR 30-59: 12 saatte bir 150/100 mg. eGFR < 30: 1. gün bir kez 300/100 mg, sonra 4 gün günde 150/100 mg."
+},
+{
+"h": "Etkileşim engelliyor, ≤ 7 gün",
+"d": [
+"Remdesivir · 200 mg IV, sonra 2 gün günde 100 mg IV"
+],
+"n": "30-120 dk'da."
+},
+{
+"h": "Oksijen gereken COVID-19",
+"d": [
+"Deksametazon · günde 6 mg PO veya IV, en fazla 10 gün",
+"Enoksaparin · günde 40 mg SC"
+],
+"n": "Hedef SpO₂ %92-96."
+}
+],
+"warn": [
+"Hipoksisiz COVID-19'da deksametazon: zararlı",
+"Simvastatin, amiodaron, rivaroksaban, takrolimusla nirmatrelvir/ritonavir: her ilacı kontrol et",
+"Bakteriyel pnömoni bulgusu yokken antibiyotik",
+"Düzeldikten sonra ikinci ateş: stafilokok pnömonisi"
+],
+"call": [
+"SpO₂ < %94, solunum sayısı > 24, konfüzyon → yatır",
+"Artan oksijen ihtiyacı → YBÜ"
+],
+"out": [
+"Yürürken SpO₂ kaydedildi",
+"Doz böbreğe göre ayarlandı",
+"Nefes darlığı, göğüs ağrısı, konfüzyonda geri gelsin"
+],
+"kw": [
+"grip",
+"COVID, korona",
+"öksürük",
+"ateş",
+"oseltamivir",
+"Paxlovid"
+],
+"ref": "WHO 2024, IDSA 2018, IDSA COVID-19 2024"
+},
+{
+"id": "085",
+"sp": "infecto",
+"t": "Ağır sıtma",
+"s": "Herhangi bir organ yetmezliği veya parazitemi > %10 (bağışık olmayanda ≥ %5) ile sıtma",
+"sev": "max",
+"k": [
+[
+"2,4 mg/kg",
+"artesunat IV"
+],
+[
+"0, 12, 24 saat",
+"ilk üç doz"
+],
+[
+"Kan şekeri",
+"hemen bak"
+]
+],
+"ask": [
+"Parazitemi %'siyle kalın damla ve ince yayma, hızlı test",
+"Kan şekeri, kan gazı, laktat",
+"Hemogram, kreatinin, bilirubin",
+"Kan kültürü",
+"Gebelik testi, G6PD, kilo, gidilen ülkeler"
+],
+"pearl": "Tropik seyahat sonrası her ateş, 48-72 saatte üç negatif yaymaya kadar sıtmadır.",
+"steps": [
+{
+"h": "Gecikmeden",
+"d": [
+"Artesunat · 0, 12 ve 24. saatte 2,4 mg/kg IV, sonra günde bir"
+],
+"n": "1-2 dk'da yavaş bolus, taze hazırlanmış. En az 24 saat, maksimum 7 gün."
+},
+{
+"h": "Artesunat yok",
+"d": [
+"Artemeter · 3,2 mg/kg IM, sonra günde 1,6 mg/kg",
+"veya kinin dihidroklorür · 20 mg tuz/kg IV, 4 saatte, sonra 8 saatte bir 10 mg tuz/kg"
+],
+"n": "Kinin %5 dekstroz içinde, her doz 4 saatte, EKG ile. Yakında kinin veya meflokin aldıysa yükleme yok."
+},
+{
+"h": "Hipoglisemi",
+"d": [
+"%10 dekstroz · 150-200 ml IV"
+],
+"n": "Sonra dekstroz infüzyonu."
+},
+{
+"h": "Nöbet",
+"d": [
+"Lorazepam · 4 mg IV, 2 dk'da"
+]
+},
+{
+"h": "Şok veya olası sepsis",
+"d": [
+"Seftriakson · günde 2 g IV",
+"Dengeli kristaloid · 250-500 ml IV"
+]
+},
+{
+"h": "Parazitemi ≤ %1 ve yiyebiliyor",
+"d": [
+"Artemeter-lumefantrin · 80/480 mg PO"
+],
+"n": "Son artesunattan 8-24 saat sonra başla: 0 ve 8. saat, sonra günde iki kez. 3 gün (DSÖ); falciparum 5 gün, 10 doz (CDC 2026)."
+}
+],
+"warn": [
+"İlk doz için tür tayinini beklemek",
+"Bol sıvı: akciğer ödemi",
+"Kinin IV puşe: ölümcül hipotansiyon ve hipoglisemi"
+],
+"call": [
+"Tüm vakalar → YBÜ ve enfeksiyon hastalıkları",
+"Anüri veya dirençli asidoz → diyaliz"
+],
+"out": [
+"1-4 saatte bir kan şekeri",
+"12 saatte bir parazitemi",
+"4 hafta haftalık Hb: geç hemoliz",
+"Vivax veya ovale ise G6PD sonrası primakin"
+],
+"kw": [
+"sıtma, malarya",
+"seyahat",
+"ateş",
+"falciparum",
+"Afrika",
+"sarılık"
+],
+"ref": "WHO 2025, CDC 2026"
+},
+{
+"id": "086",
+"sp": "infecto",
+"t": "Tetanoz",
+"s": "Bilinç açıkken trismus, rijidite ve ağrılı spazmlar",
+"sev": "max",
+"k": [
+[
+"Klinik",
+"doğrulayan test yok"
+],
+[
+"500 IU IM",
+"insan immünoglobulini"
+],
+[
+"Hava yolu",
+"laringospazm öldürür"
+]
+],
+"ask": [
+"Yara veya enjeksiyon, aşı öyküsü",
+"Kan gazı, CK, kreatinin, K⁺",
+"Kalsiyum: tetaniyi dışla",
+"EKG",
+"Antipsikotik veya metoklopramid? Distoni. Striknin?"
+],
+"pearl": "Bilinç açık, ses veya dokunmayla tetiklenen spazm: epilepsi değil tetanoz.",
+"steps": [
+{
+"h": "Sessiz karanlık oda; hava yolu hazır",
+"d": [],
+"n": "Spazm solunumu etkiliyorsa erken entübe et; trakeostomi planla."
+},
+{
+"h": "Toksini nötralize et",
+"d": [
+"İnsan tetanoz immünoglobulini · 500 IU IM, tek doz"
+],
+"n": "Yaraya dokunmadan önce. Yoksa: IVIG 200-400 mg/kg."
+},
+{
+"h": "Spazmı kontrol et",
+"d": [
+"Diazepam · 5-10 mg yavaş IV, etkiye göre tekrarla",
+"veya YBÜ'de titre edilen midazolam infüzyonu"
+],
+"n": "Yüksek günlük dozlar olağandır."
+},
+{
+"h": "Otonom fırtına veya süren spazm",
+"d": [
+"Magnezyum sülfat · 5 g IV, 20 dk'da, sonra 2-3 g/sa"
+],
+"n": "Patella refleksi kaybolursa veya böbrek yetmezliğinde azalt."
+},
+{
+"h": "Kaynağı yok et",
+"d": [
+"Metronidazol · 7-10 gün 6 saatte bir 500 mg IV"
+],
+"n": "Her biri 20-30 dk'da. Sonra geniş debridman."
+},
+{
+"h": "Aşıla",
+"d": [
+"Tetanoz toksoid aşısı · 0,5 ml IM"
+],
+"n": "Farklı bölgeye; hastalık bağışıklık bırakmaz."
+}
+],
+"warn": [
+"Hipertansiyona tek başına propranolol: ani ölüm",
+"Hava yolu desteği olmadan sedatifle magnezyum",
+"İmmünoglobulinden önce debridman",
+"Trismusu diş sorunu diye taburcu etmek"
+],
+"call": [
+"Tüm vakalar → YBÜ",
+"Yetersiz ventilasyon → entübe et, nondepolarizan ajanla paralize et"
+],
+"out": [
+"Saatlik refleks ve solunum sayısı",
+"Sürekli kan basıncı",
+"Günlük CK ve K⁺",
+"Aşı serisi planlandı"
+],
+"kw": [
+"trismus",
+"çene kilitlenmesi",
+"spazm, kasılma",
+"opistotonus",
+"yara"
+],
+"ref": "WHO 2010, CDC 2025"
+},
+{
+"id": "087",
+"sp": "infecto",
+"t": "HIV temas sonrası profilaksi",
+"s": "72 saatten yakın olası HIV teması",
+"sev": "high",
+"k": [
+[
+"< 72 saat",
+"sonrasında yarar yok"
+],
+[
+"28 gün",
+"tam kür"
+],
+[
+"İlk doz hemen",
+"laboratuvar sonucundan önce"
+]
+],
+"ask": [
+"Temas türü ve saati",
+"Kaynak: durum, viral yük, tedavi",
+"HIV antijen/antikor hızlı testi",
+"Kreatinin, karaciğer enzimleri, hepatit B ve C",
+"Gebelik testi; cinsel temassa sifiliz, gonore, klamidya"
+],
+"pearl": "İlk dozu triyajda ver, evrak sonra.",
+"steps": [
+{
+"h": "Yıka",
+"d": [
+"Su ve sabun; göz veya ağız su veya SF ile"
+],
+"n": "Sıkma, çamaşır suyu kullanma."
+},
+{
+"h": "Endike mi?",
+"d": [],
+"n": "Evet: pozitif veya durumu bilinmeyen yüksek riskli kaynağın kanı ya da genital sıvısıyla anal, vajinal, iğne veya mukoza teması. Hayır: idrar, tükürük, sağlam cilt veya viral yükü saptanamayan cinsel kaynak."
+},
+{
+"h": "Tercih edilen, 28 gün",
+"d": [
+"Biktegravir/emtrisitabin/tenofovir alafenamid · günde 50/200/25 mg PO",
+"veya dolutegravir · günde 50 mg PO + tenofovir disoproksil/emtrisitabin · günde 300/200 mg PO (300 mg fumarat = 245 mg disoproksil)"
+],
+"n": "KrKl < 50: tam doz tenofovir disoproksilden kaçın. KrKl < 30: uzman."
+},
+{
+"h": "Hepatit B",
+"d": [
+"Aşı · 1 erişkin dozu IM"
+],
+"n": "Bağışık değilse. Kaynak pozitifse hepatit B immünoglobulini 0,06 ml/kg IM ekle."
+},
+{
+"h": "Cinsel saldırı",
+"d": [
+"Seftriakson · 500 mg IM",
+"Doksisiklin · 7 gün 12 saatte bir 100 mg PO",
+"Metronidazol · 7 gün 12 saatte bir 500 mg PO"
+],
+"n": "Ayrıca acil kontrasepsiyon."
+}
+],
+"warn": [
+"İki ilaçlı rejim: üç ilaç kullan",
+"Kalsiyum, demir, antiasit birlikte: emilimi engeller",
+"Hepatit B'de aniden kesmek: alevlenme"
+],
+"call": [
+"Gebelik, böbrek hastalığı veya dirençli virüslü kaynak → hemen HIV uzmanı"
+],
+"out": [
+"İlk doz yutuldu",
+"Tam 28 günlük ilaç verildi",
+"4-6 ve 12. haftada HIV testi",
+"Sonrasında PrEP öner"
+],
+"kw": [
+"iğne batması",
+"cinsel saldırı, tecavüz",
+"HIV, AIDS",
+"PEP, TSP",
+"temas, maruziyet",
+"prezervatif yırtıldı"
+],
+"ref": "CDC 2025, WHO 2024"
+},
+{
+"id": "088",
+"sp": "gastro",
+"t": "Üst GİS kanaması, varis dışı",
+"s": "Portal hipertansiyon şüphesi olmadan hematemez veya melena",
+"sev": "high",
+"k": [
+[
+"Hb < 7 g/dL",
+"transfüze et"
+],
+[
+"≤ 24 saat",
+"endoskopi"
+],
+[
+"Skor 0-1",
+"Glasgow-Blatchford: ev"
+]
+],
+"ask": [
+"Nabız, kan basıncı, şok indeksi",
+"Hemogram, üre, kreatinin, koagülasyon, laktat",
+"Kan grubu ve cross-match",
+"50 yaş üstü veya kalp hastasıysa EKG",
+"NSAİİ, aspirin, antikoagülan, karaciğer hastalığı?"
+],
+"pearl": "Masif kanamada erken hemoglobin normal olabilir. Nabza ve laktata güven.",
+"steps": [
+{
+"h": "İki geniş damar yolu, oral kapalı",
+"d": [
+"Hipotansifse dengeli kristaloid · 500 ml IV"
+],
+"n": "Sonra litrelerce sıvı değil, erken kan."
+},
+{
+"h": "Transfüze et",
+"d": [
+"Eritrosit · hedef Hb 7-9 g/dL"
+],
+"n": "Kalp hastalığı: eşik 8 g/dL. Kan kaybından ölmek üzere: masif transfüzyon."
+},
+{
+"h": "Asit baskılama",
+"d": [
+"Pantoprazol · 80 mg IV, 5 dk'da",
+"Sonra 8 mg/sa veya 12 saatte bir 40 mg IV"
+],
+"n": "100 ml %0,9 NaCl içinde 80 mg = 0,8 mg/ml, 10 ml/sa."
+},
+{
+"h": "Mideyi temizle",
+"d": [
+"Eritromisin · 250 mg IV, 20-30 dk'da"
+],
+"n": "Endoskopiden 30-120 dk önce. QT'ye bak."
+},
+{
+"h": "Antikoagülan altında",
+"d": [],
+"n": "Ara ver. Yalnızca hayatı tehdit ediyorsa geri çevir. Trombosit < 50.000/mm³ ve kanıyorsa: transfüze et."
+},
+{
+"h": "Resüsitasyondan sonra endoskopi",
+"d": [],
+"n": "24 saat içinde; resüsitasyona rağmen anstabilse daha erken."
+}
+],
+"warn": [
+"Traneksamik asit: yararı yok, daha çok tromboz",
+"Hb normal diye melenayı taburcu etmek",
+"INR < 2,5 için endoskopiyi geciktirmek",
+"Sekonder koruma aspirinini 3-5 günden uzun kesmek"
+],
+"call": [
+"Şok, süren hematemez → YBÜ, hemen endoskopi, hava yolu risk altındaysa entübe et",
+"Endoskopi başarısız → girişimsel radyoloji veya cerrahi",
+"Önceden aort grefti → BT anjiyografi, damar cerrahisi"
+],
+"out": [
+"4-6 saatte bir Hb",
+"Cross-match yapılmış üniteler hazır",
+"Yeniden kanama planı yazıldı",
+"H. pylori testi istendi"
+],
+"kw": [
+"melena",
+"hematemez, kan kusma",
+"ülser",
+"siyah dışkı",
+"NSAİİ"
+],
+"ref": "ESGE 2021, ACG 2021"
+},
+{
+"id": "089",
+"sp": "gastro",
+"t": "Varis kanaması",
+"s": "Bilinen veya şüpheli sirozda üst GİS kanaması",
+"sev": "max",
+"k": [
+[
+"Önce ilaç",
+"endoskopiden önce"
+],
+[
+"≤ 12 saat",
+"endoskopi"
+],
+[
+"Hb 7-8 g/dL",
+"aşma"
+]
+],
+"ask": [
+"Hemogram, koagülasyon, kreatinin, Na⁺, bilirubin",
+"Kan grubu ve cross-match",
+"Laktat, kan kültürü",
+"Asit var mı? Tanısal parasentez",
+"Bilinç durumu, Child-Pugh skoru"
+],
+"pearl": "Şüphede vazoaktif ilaç ve antibiyotik: ikisi de ölümü azaltır.",
+"steps": [
+{
+"h": "Hava yolu",
+"d": [],
+"n": "Masif hematemez veya uykuya eğilim varsa entübe et."
+},
+{
+"h": "Kısıtlı transfüzyon",
+"d": [
+"Hb < 7 g/dL ise eritrosit"
+],
+"n": "Hedef 7-8. Kristaloid 250-500 ml yalnızca hipotansifse."
+},
+{
+"h": "Vazoaktif ilaç, bunlardan biri",
+"d": [
+"Oktreotid · 50 mcg IV bolus, sonra 50 mcg/sa",
+"veya terlipressin · 4 saatte bir 2 mg IV (< 50 kg ise 1 mg)",
+"veya somatostatin · 250 mcg IV bolus, sonra 250 mcg/sa"
+],
+"n": "2-5 gün. Oktreotid 250 ml'de 500 mcg = 25 ml/sa."
+},
+{
+"h": "Antibiyotik",
+"d": [
+"Seftriakson · 24 saatte bir 1 g IV, en fazla 7 gün"
+]
+},
+{
+"h": "Endoskopiden önce",
+"d": [
+"Eritromisin · 250 mg IV, 20-30 dk'da"
+],
+"n": "30-120 dk önce. QT'ye bak."
+},
+{
+"h": "Ensefalopatiyi önle",
+"d": [
+"Laktuloz · 6-8 saatte bir 30 ml PO veya sondadan"
+],
+"n": "Hedef günde 2-3 yumuşak dışkı."
+}
+],
+"warn": [
+"Fazla transfüzyon: portal basıncı artırır, yeniden kanatır",
+"INR düzeltmek için plazma: yararsız, hacim yükler",
+"SpO₂ < %90, koroner veya ekstremite iskemisinde terlipressin: kontrendike",
+"Aktif kanamada beta bloker"
+],
+"call": [
+"Tüm vakalar → YBÜ ve endoskopi",
+"Kontrolsüz → balon ≤ 24 saat veya özofagus stenti, sonra TIPS",
+"Child-Pugh C 10-13 veya aktif kanamalı B > 7 → 72 saat içinde preemptif TIPS"
+],
+"out": [
+"4-6 saatte bir Hb",
+"Terlipressinde SpO₂, EKG ve Na⁺",
+"2-5. günden sonra beta bloker planlandı"
+],
+"kw": [
+"siroz",
+"hematemez, kan kusma",
+"varis",
+"portal hipertansiyon",
+"alkol"
+],
+"ref": "Baveno VII 2022, AASLD 2024"
+},
+{
+"id": "090",
+"sp": "gastro",
+"t": "Alt GİS kanaması",
+"s": "Rektumdan taze kan veya pıhtı",
+"sev": "high",
+"k": [
+[
+"Şok indeksi ≥ 1",
+"hemen BT anjiyografi"
+],
+[
+"Oakland ≤ 8",
+"eve gitmesi güvenli"
+],
+[
+"7'de 1",
+"kaynak üst GİS"
+]
+],
+"ask": [
+"Nabız, kan basıncı, şok indeksi",
+"Rektal tuşe ve anoskopi",
+"Hemogram, kreatinin, koagülasyon, laktat",
+"Kan grubu ve cross-match",
+"NSAİİ, antiagregan, antikoagülan?"
+],
+"pearl": "Hipotansiyonla kırmızı kan: önce üst GİS'i düşün ve ara.",
+"steps": [
+{
+"h": "Anstabil",
+"d": [
+"Dengeli kristaloid · 500 ml IV",
+"Erken eritrosit"
+],
+"n": "Sonra kanarken BT anjiyografi, pozitifse embolizasyon."
+},
+{
+"h": "Transfüze et",
+"d": [
+"Hb < 7 g/dL ise eritrosit"
+],
+"n": "Kalp hastalığı: < 8 g/dL."
+},
+{
+"h": "Üst kaynak şüphesi",
+"d": [
+"Pantoprazol · 80 mg IV, 5 dk'da"
+],
+"n": "Önce üst endoskopi."
+},
+{
+"h": "Antikoagülan altında",
+"d": [],
+"n": "Ara ver. Hayatı tehdit ediyorsa: antikoagülan geri çevirme protokolüne göre geri çevir."
+},
+{
+"h": "Stabil, yatan hasta: kolonoskopi",
+"d": [
+"Polietilen glikol · 4 L PO, 3-4 saatte"
+],
+"n": "Acil değil: yatış sırasında. Kusma riski: sondadan, baş yukarıda."
+},
+{
+"h": "Oakland ≤ 8, kanama durdu",
+"d": [],
+"n": "Ev; 50 yaş üstü veya alarm bulgusu varsa 2 hafta içinde ayaktan kolonoskopi."
+}
+],
+"warn": [
+"Muayene etmeden hemoroide bağlamak",
+"Traneksamik asit: yararı yok",
+"Divertikül kanamasından sonra NSAİİ'ye yeniden başlamak",
+"Orantısız ağrı ve kan: iskemi, hemen BT"
+],
+"call": [
+"Şok indeksi ≥ 1 veya > 4 ünite → YBÜ ve girişimsel radyoloji",
+"Aort grefti → damar cerrahisi",
+"Embolizasyon başarısız → cerrahi"
+],
+"out": [
+"6 saatte bir Hb",
+"Dışkı takibi yapıldı",
+"Sekonder koruma aspirini sürdürüldü",
+"Antikoagülana yeniden başlama tarihi, genelde 7. güne kadar"
+],
+"kw": [
+"rektal kanama, makattan kan",
+"hematokezya",
+"divertikül",
+"hemoroid, basur",
+"kolit"
+],
+"ref": "ACG 2023, BSG 2019, ESGE 2021"
+},
+{
+"id": "091",
+"sp": "gastro",
+"t": "Akut pankreatit",
+"s": "Lipaz normalin ≥ 3 katıyla epigastrik ağrı",
+"sev": "high",
+"k": [
+[
+"3'ten 2'si",
+"ağrı, lipaz × 3, görüntüleme"
+],
+[
+"1,5 ml/kg/sa",
+"sıvı, daha fazla değil"
+],
+[
+"24-48 saat",
+"yemeye başla"
+]
+],
+"ask": [
+"Lipaz (bir kez: tekrarlama)",
+"Karaciğer enzimleri, bilirubin, kalsiyum, trigliserid",
+"Hemogram, üre, kreatinin, laktatlı gaz",
+"Biliyer USG",
+"EKG; akciğer grafisi"
+],
+"pearl": "Ağırlığı lipaz değeri değil, 48 saat belirler. Üre, hematokrit ve solunumu izle.",
+"steps": [
+{
+"h": "Sıvı, ölçülü",
+"d": [
+"Kuruysa Ringer laktat · 10 ml/kg IV, 2 saatte",
+"Sonra 1,5 ml/kg/sa IV"
+],
+"n": "12, 24, 48. saatte yeniden değerlendir. Yüklenmişse kes."
+},
+{
+"h": "Ağrı",
+"d": [
+"Parasetamol · 6 saatte bir 1 g IV",
+"Morfin · 5-10 dk'da bir 2-4 mg IV, titre et"
+],
+"n": "Opioidler burada güvenlidir."
+},
+{
+"h": "Kusma",
+"d": [
+"Ondansetron · 8 saatte bir 4 mg IV"
+]
+},
+{
+"h": "Erken besle",
+"d": [],
+"n": "Tolere ettikçe az yağlı katı diyet. 3-5. güne kadar olmuyorsa: parenteral değil, nazogastrik sonda."
+},
+{
+"h": "Kolanjit",
+"d": [
+"Piperasilin-tazobaktam · 6 saatte bir 4,5 g IV"
+],
+"n": "24 saat içinde ERCP."
+},
+{
+"h": "Trigliserid > 1000 mg/dL (11,3 mmol/L)",
+"d": [
+"Regüler insülin · 0,1 ünite/kg/sa IV + %5-10 dekstroz"
+],
+"n": "Hiperglisemi varsa veya ağırsa. Saatlik K⁺ ve kan şekeri."
+}
+],
+"warn": [
+"Agresif hidrasyon: yararsız, solunum yetmezliği yapar",
+"Nekroz olsa bile profilaktik antibiyotik",
+"Tanı netken 1. gün BT",
+"İnferior infarktüs, perfore ülser, anevrizmayı atlamak"
+],
+"call": [
+"Organ yetmezliği > 48 saat, SpO₂ < %90, şok → YBÜ",
+"Safra taşı → cerrahi: aynı yatışta kolesistektomi"
+],
+"out": [
+"İdrar > 0,5 ml/kg/sa",
+"12-24. saatte üre, hematokrit, kreatinin",
+"4 saatte bir SpO₂",
+"Tromboprofilaksi başlandı"
+],
+"kw": [
+"epigastrik ağrı, mide ağrısı",
+"lipaz",
+"safra taşı",
+"alkol",
+"kusma"
+],
+"ref": "ACG 2024, WSES 2019, AGA 2018"
+},
+{
+"id": "092",
+"sp": "gastro",
+"t": "Dehidratasyonlu akut gastroenterit",
+"s": "Sıvı kaybıyla akut ishal ve kusma",
+"sev": "mod",
+"k": [
+[
+"Önce oral",
+"yutabiliyorsa"
+],
+[
+"Kan veya ateş",
+"kültür, loperamid yok"
+],
+[
+"Az idrar",
+"orta dehidratasyon"
+]
+],
+"ask": [
+"Vital bulgular, kilo",
+"Orta dehidratasyon veya yaşlıysa K⁺, Na⁺, kreatinin",
+"Kan şekeri",
+"Kan, ateş, > 7 gün veya salgın varsa dışkı kültürü/PCR",
+"Son 3 ayda antibiyotik? C. difficile"
+],
+"pearl": "İshalsiz kusma: obstrüksiyon, infarktüs, ketoasidoz, gebelik?",
+"steps": [
+{
+"h": "Hafif-orta",
+"d": [
+"Oral rehidratasyon sıvısı · 4 saatte 2-4 L, küçük yudumlarla"
+],
+"n": "Sonra her sulu dışkıdan sonra 200-400 ml."
+},
+{
+"h": "Kusma",
+"d": [
+"Ondansetron · 4-8 mg PO veya 4 mg IV, 2-5 dk'da"
+],
+"n": "20-30 dk'da oral yeniden dene."
+},
+{
+"h": "Ağır veya şok",
+"d": [
+"Ringer laktat · 30 dk'da 30 ml/kg IV",
+"Sonra 70 ml/kg, 2,5 saatte"
+],
+"n": "Kolera tipi kayıp. Yaşlı veya kalp hastası: 500 ml boluslar ve yeniden değerlendir."
+},
+{
+"h": "Düşük K⁺",
+"d": [
+"Potasyum klorür · 20-40 mEq PO"
+],
+"n": "< 3,0 ise: IV, ≤ 10 mEq/sa."
+},
+{
+"h": "Sulu, ateş veya kan yok",
+"d": [
+"Loperamid · 4 mg PO, sonra her dışkıdan sonra 2 mg"
+],
+"n": "Maksimum 16 mg/gün, 2 gün."
+},
+{
+"h": "Dizanteri veya ağır turist ishali",
+"d": [
+"Azitromisin · 1 g PO tek doz veya 3 gün günde 500 mg"
+]
+}
+],
+"warn": [
+"STEC (E. coli O157) şüphesinde antibiyotik veya loperamid: hemolitik üremik sendrom",
+"Yaşlıda ağrıya gastroenterit demek: iskemi",
+"Dehidrateyken ADE inhibitörü, diüretik, metformin, SGLT2'ye devam etmek"
+],
+"call": [
+"Şok, kreatininde ikiye katlanma, Na⁺ < 125 veya içemiyor → yatır",
+"Sert veya çok ağrılı batın → cerrah"
+],
+"out": [
+"Kusmadan ≥ 500 ml içti",
+"İdrar yaptı",
+"Kan, bayılma, 8 saat idrar yapamamada geri gelsin"
+],
+"kw": [
+"ishal",
+"kusma",
+"dehidratasyon",
+"gıda zehirlenmesi",
+"kolera"
+],
+"ref": "IDSA 2017, ACG 2016, WHO 2005"
+},
+{
+"id": "093",
+"sp": "gastro",
+"t": "Clostridioides difficile enfeksiyonu",
+"s": "Pozitif C. difficile testiyle 24 saatte ≥ 3 sulu dışkı",
+"sev": "high",
+"k": [
+[
+"≥ 15.000/mm³",
+"lökosit: ağır"
+],
+[
+"> 1,5 mg/dL",
+"kreatinin: ağır"
+],
+[
+"İleus, şok",
+"fulminan"
+]
+],
+"ask": [
+"Dışkıda toksin/PCR: yalnızca şekilsiz dışkı, laksatif almamış",
+"Hemogram, kreatinin, laktat, albümin",
+"Distandü veya ağrılıysa batın BT",
+"Son 3 ayda antibiyotik, PPİ"
+],
+"pearl": "Antibiyotik altında çok yüksek lökosit: ishal olmasa da C. difficile düşün.",
+"steps": [
+{
+"h": "Mümkünse sorumlu antibiyotiği kes",
+"d": [],
+"n": "PPİ'yi gözden geçir."
+},
+{
+"h": "İlk atak, ağır olsun olmasın",
+"d": [
+"Fidaksomisin · 10 gün 12 saatte bir 200 mg PO",
+"veya vankomisin · 10 gün 6 saatte bir 125 mg PO"
+]
+},
+{
+"h": "İkisi de yok, ağır değil",
+"d": [
+"Metronidazol · 10-14 gün 8 saatte bir 500 mg PO"
+]
+},
+{
+"h": "Fulminan: hipotansiyon, ileus, megakolon",
+"d": [
+"Vankomisin · 6 saatte bir 500 mg PO veya sondadan",
+"Metronidazol · 8 saatte bir 500 mg IV"
+],
+"n": "İleus: 6 saatte bir 100 ml %0,9 NaCl içinde rektal vankomisin 500 mg ekle."
+},
+{
+"h": "Nüks",
+"d": [
+"Fidaksomisin · 10 gün 12 saatte bir 200 mg PO",
+"veya azalan dozlarda vankomisin"
+],
+"n": "Sonra enfeksiyon hastalıkları: mikrobiyota tedavisi."
+},
+{
+"h": "Dehidratasyon",
+"d": [
+"Dengeli kristaloid · 500-1000 ml IV"
+],
+"n": "K⁺ ve Mg²⁺'u düzelt."
+}
+],
+"warn": [
+"Vankomisin IV: kolona ulaşmaz",
+"Ağır hastalıkta loperamid veya opioid: megakolon",
+"Alkollü jel sporu öldürmez: su ve sabun",
+"İyileşme için testi tekrarlamak"
+],
+"call": [
+"Fulminan, laktat > 2,2 mmol/L veya lökosit > 50.000 → YBÜ ve cerrah",
+"Kolon > 6 cm veya peritonit → hemen cerrah"
+],
+"out": [
+"Tek kişilik oda, eldiven ve önlük",
+"Günlük dışkı sayısı ve batın muayenesi",
+"24. saatte kreatinin"
+],
+"kw": [
+"C. diff, klostridyum",
+"ishal",
+"antibiyotikler",
+"megakolon",
+"hastane"
+],
+"ref": "IDSA/SHEA 2021, ACG 2021, ESCMID 2021"
+},
+{
+"id": "094",
+"sp": "gastro",
+"t": "Spontan bakteriyel peritonit",
+"s": "Asitli siroz ve herhangi bir kötüleşme",
+"sev": "high",
+"k": [
+[
+"≥ 250/mm³",
+"asitte nötrofil"
+],
+[
+"Albümin",
+"böbrek yetmezliğini önler"
+],
+[
+"Herkese ponksiyon",
+"asitle yatan"
+]
+],
+"ask": [
+"Hemen parasentez: hücre sayımı, kültür, albümin, protein",
+"Sıvıyı yatak başında kan kültürü şişesine ek",
+"Kan kültürü, kreatinin, Na⁺, bilirubin",
+"Hemogram, koagülasyon"
+],
+"pearl": "Üçte birinde ateş veya ağrı yoktur. Tek bulgu konfüzyon veya kreatinin artışı olabilir.",
+"steps": [
+{
+"h": "Antibiyotikten önce ponksiyon, aynı saatte",
+"d": [],
+"n": "Yüksek INR veya düşük trombosit engel değildir; plazma gerekmez."
+},
+{
+"h": "Toplum kökenli",
+"d": [
+"Seftriakson · 24 saatte bir 2 g IV",
+"veya sefotaksim · 8 saatte bir 2 g IV"
+],
+"n": "5-7 gün."
+},
+{
+"h": "Nozokomiyal, yakında antibiyotik veya şok",
+"d": [
+"Piperasilin-tazobaktam · 6 saatte bir 4,5 g IV",
+"veya meropenem · 8 saatte bir 1 g IV"
+],
+"n": "MRSA riski varsa vankomisin 25-30 mg/kg IV ekle."
+},
+{
+"h": "Albümin",
+"d": [
+"%20 albümin · 6 saat içinde 1,5 g/kg IV",
+"3. gün: 1 g/kg IV"
+],
+"n": "70 kg: 105 g = 525 ml, sonra 70 g. Yavaş; akciğer ödemine dikkat."
+},
+{
+"h": "Kes",
+"d": [],
+"n": "Diüretik, NSAİİ, ADE inhibitörü; sistolik < 90 mmHg ise beta blokere ara ver."
+},
+{
+"h": "Sonrasında: korunma",
+"d": [
+"Siprofloksasin · günde 500 mg PO"
+],
+"n": "Uzun süreli, hepatoloji kararıyla."
+}
+],
+"warn": [
+"INR 2,5 diye ponksiyon yapmamak",
+"Aminoglikozid: böbrek yetmezliği",
+"Birden çok bakteri, glukoz < 50 mg/dL veya protein > 1 g/dL: perforasyon, BT"
+],
+"call": [
+"Şok, yükselen kreatinin, ensefalopati ≥ evre 3 → YBÜ",
+"Sekonder peritonit şüphesi → cerrah ve BT",
+"İlk atak → nakil değerlendirmesi"
+],
+"out": [
+"48. saatte ponksiyon tekrarı: nötrofil ≥ %25 düşmüş",
+"Günlük kreatinin",
+"3. gün albümini order edildi",
+"Ensefalopati varsa laktuloz"
+],
+"kw": [
+"asit, karında su",
+"siroz",
+"peritonit",
+"konfüzyon, kafa karışıklığı",
+"ateş"
+],
+"ref": "AASLD 2021, EASL 2018"
+},
+{
+"id": "095",
+"sp": "gastro",
+"t": "Hepatik ensefalopati",
+"s": "Konfüzyon, asteriksis veya komayla siroz",
+"sev": "high",
+"k": [
+[
+"Tetikleyiciyi bul",
+"10'da 9'unda vardır"
+],
+[
+"2-3 dışkı/gün",
+"laktuloz hedefi"
+],
+[
+"Evre 3-4",
+"hava yolunu koru"
+]
+],
+"ask": [
+"Hemen kan şekeri",
+"Na⁺, K⁺, kreatinin, hemogram, koagülasyon",
+"Asit varsa parasentez",
+"Rektal tuşe: kan, kabızlık",
+"İlk atak, düşme, fokal bulgu veya düzelmeme varsa beyin BT"
+],
+"pearl": "Amonyak tanı koydurmaz; normal değer başka neden aratır.",
+"steps": [
+{
+"h": "Hava yolu",
+"d": [],
+"n": "Evre 3-4 veya kusma: baş yukarıda, entübasyonu düşün."
+},
+{
+"h": "Tetikleyiciyi tedavi et",
+"d": [],
+"n": "Kanama, enfeksiyon, kabızlık, sedatif, diüretik, düşük K⁺ veya Na⁺."
+},
+{
+"h": "Laktuloz",
+"d": [
+"Laktuloz · dışkılayana kadar 1-2 saatte bir 30 ml (20 g) PO",
+"Sonra 8-12 saatte bir 15-30 ml"
+],
+"n": "Hedef günde 2-3 yumuşak dışkı."
+},
+{
+"h": "Yutamıyor",
+"d": [
+"Laktuloz lavmanı · 700 ml suda 300 ml, 30-60 dk tut"
+],
+"n": "4-6 saatte bir tekrarla. Veya nazogastrik sondadan."
+},
+{
+"h": "İkinci atak veya yavaş yanıt",
+"d": [
+"Rifaksimin ekle · 12 saatte bir 550 mg PO"
+],
+"n": "Veya yerel ürüne göre 8 saatte bir 400 mg."
+},
+{
+"h": "Düzelt",
+"d": [
+"Potasyum klorür · 40 mEq PO",
+"Tiamin · 200 mg IV"
+],
+"n": "< 3,5 ise K⁺. Alkol veya malnütrisyon varsa tiamin."
+}
+],
+"warn": [
+"Ajitasyona benzodiazepin: koma; tehlikeliyse QT kontrolüyle haloperidol 0,5-1 mg",
+"Fazla laktuloz: dehidratasyon, hipernatremi, kötüleştirir",
+"Protein kısıtlaması: zararlı",
+"Karaciğere bağlamak: subdural, hipoglisemi, Wernicke, alkol yoksunluğu"
+],
+"call": [
+"Evre 3-4 → YBÜ",
+"24-48 saatte düzelme yok → beyin BT ve yeniden düşün",
+"Tekrarlayan → hepatoloji, nakil"
+],
+"out": [
+"Dışkı sayıldı",
+"Her nöbette yönelim ve asteriksis",
+"Günlük Na⁺ ve K⁺",
+"Aile laktuloz hedefini biliyor; araç kullanmak yok"
+],
+"kw": [
+"siroz",
+"konfüzyon, kafa karışıklığı",
+"asteriksis",
+"amonyak",
+"flapping tremor"
+],
+"ref": "AASLD/EASL 2014, EASL 2022"
+},
+{
+"id": "096",
+"sp": "gastro",
+"t": "Akut karaciğer yetmezliği",
+"s": "Önceden siroz olmadan sarılık, INR ≥ 1,5 ve ensefalopati",
+"sev": "max",
+"k": [
+[
+"INR ≥ 1,5",
+"ve herhangi bir konfüzyon"
+],
+[
+"Erken NAC",
+"neden bilinmese bile"
+],
+[
+"Nakil",
+"bugün ara"
+]
+],
+"ask": [
+"INR, kan şekeri, laktatlı gaz, amonyak",
+"Karaciğer enzimleri, bilirubin, kreatinin, fosfat",
+"Parasetamol düzeyi, toksikoloji, gebelik testi",
+"Hepatit A, B, E, HSV; otoantikorlar, seruloplazmin",
+"Karaciğer Doppler USG"
+],
+"pearl": "Prognozun INR'dir: kanama yoksa plazma yok.",
+"steps": [
+{
+"h": "Asetilsistein",
+"d": [
+"150 mg/kg IV, 1 saatte",
+"Sonra 50 mg/kg, 4 saatte",
+"Sonra 100 mg/kg, 16 saatte"
+],
+"n": "200, 500 ve 1000 ml %5 dekstroz içinde. Kilo üst sınırı 110 kg. INR < 2 olana kadar son hızla sürdür."
+},
+{
+"h": "Kan şekeri",
+"d": [
+"%10 dekstroz · 100 ml/sa IV"
+],
+"n": "Hedef 140-180 mg/dL (7,8-10 mmol/L). Saatte bir bak."
+},
+{
+"h": "Ensefalopati evre 3-4: entübe et",
+"d": [
+"%3 NaCl · Na⁺ 145-150 mEq/L kalacak şekilde"
+],
+"n": "Baş 30°, en az uyaran."
+},
+{
+"h": "Dilate pupil, postür alma",
+"d": [
+"%20 mannitol · 0,5-1 g/kg IV, 15-20 dk'da"
+],
+"n": "Osmolalite < 320 mOsm/kg ve idrar varsa."
+},
+{
+"h": "Hipotansiyon",
+"d": [
+"Dengeli kristaloid · 500 ml IV",
+"Noradrenalin · 0,05-0,1 mcg/kg/dk IV"
+],
+"n": "Dirençliyse sonra hidrokortizon 6 saatte bir 50 mg."
+},
+{
+"h": "Amonyak > 150 mikromol/L veya anüri",
+"d": [],
+"n": "Erken sürekli renal replasman."
+}
+],
+"warn": [
+"Profilaktik plazma: prognozu gizler",
+"Erken ajitasyona sedatif",
+"Hipoglisemiyi atlamak: tekrarlar"
+],
+"call": [
+"Tüm vakalar → bugün YBÜ ve nakil merkezi",
+"Parasetamol: sıvıdan sonra pH < 7,3 veya INR > 6,5 + kreatinin > 3,4 mg/dL (300 mikromol/L) + evre 3-4 → acil nakil listesi"
+],
+"out": [
+"Saatlik kan şekeri ve nörolojik muayene",
+"6 saatte bir INR, laktat",
+"Fosfat, K⁺ yerine kondu",
+"Evre 3'ten önce sevk"
+],
+"kw": [
+"karaciğer yetmezliği",
+"sarılık",
+"parasetamol",
+"mantar",
+"koagülopati",
+"koma"
+],
+"ref": "ACG 2023, EASL 2017"
+},
+{
+"id": "097",
+"sp": "gastro",
+"t": "Ağır alkolik hepatit",
+"s": "Ağır içicide yeni sarılık, diskriminant fonksiyon ≥ 32",
+"sev": "high",
+"k": [
+[
+"≥ 32",
+"diskriminant fonksiyon: ağır"
+],
+[
+"MELD > 20",
+"prednizolonu düşün"
+],
+[
+"7. gün",
+"Lille skoru: kes veya devam et"
+]
+],
+"ask": [
+"Bilirubin, AST, ALT (AST/ALT > 1,5, ikisi de < 400)",
+"INR/protrombin zamanı, kreatinin, hemogram",
+"Kan ve idrar kültürü, akciğer grafisi, asit ponksiyonu",
+"USG; hepatit B, C, HIV",
+"Son içki ve yoksunluk bulguları"
+],
+"pearl": "Ateş ve yüksek lökosit hepatitin kendisi olabilir: steroidden önce kültür al.",
+"steps": [
+{
+"h": "Diskriminant fonksiyon",
+"d": [],
+"n": "4,6 × (protrombin zamanı − kontrol, sn) + bilirubin, mg/dL."
+},
+{
+"h": "Dekstrozdan önce vitaminler",
+"d": [
+"Tiamin · günde 200-500 mg IV",
+"Folik asit · günde 1 mg PO"
+],
+"n": "Wernicke bulguları: 8 saatte bir 500 mg IV."
+},
+{
+"h": "Yoksunluk",
+"d": [
+"Lorazepam · 1-2 mg PO veya IV, CIWA-Ar skoruna göre"
+],
+"n": "Diazepama tercih edilir."
+},
+{
+"h": "Ağır ve kontrendikasyon yok",
+"d": [
+"Prednizolon · 28 gün günde 40 mg PO",
+"veya metilprednizolon · günde 32 mg IV"
+],
+"n": "Lille > 0,45 ise 7. gün kes. Hepatolojiyle."
+},
+{
+"h": "Prednizolona eklenebilir",
+"d": [
+"Asetilsistein · 5 gün IV"
+],
+"n": "Yerel protokole göre."
+},
+{
+"h": "Besle",
+"d": [],
+"n": "30-35 kcal/kg/gün ve protein 1,2-1,5 g/kg/gün; alım kötüyse sonda."
+}
+],
+"warn": [
+"Kontrolsüz enfeksiyon, aktif GİS kanaması, kreatinin > 2,5 mg/dL veya tedavisiz hepatit B varken steroid",
+"ALT > 400: başka neden ara",
+"NSAİİ, aminoglikozid, fazla diüretik: böbrek yetmezliği"
+],
+"call": [
+"Ensefalopati, böbrek hasarı veya MELD > 30 → YBÜ veya karaciğer ünitesi",
+"7. gün yanıt yok → erken nakil veya palyatif ekip"
+],
+"out": [
+"Günlük kreatinin ve Na⁺",
+"Lille tarihi dosyada",
+"Taburculuktan önce alkol tedavisi başlandı"
+],
+"kw": [
+"alkol",
+"sarılık",
+"hepatit",
+"Maddrey",
+"karaciğer"
+],
+"ref": "ACG 2024, AASLD 2019, EASL 2018"
+},
+{
+"id": "098",
+"sp": "gastro",
+"t": "Dirençli kusma",
+"s": "Durmayan kusma: tedavi et ve nedeni bul",
+"sev": "mod",
+"k": [
+[
+"Önce QT",
+"ikinci ilaçtan önce"
+],
+[
+"Tanı değildir",
+"nedeni bul"
+],
+[
+"Düşük K⁺, Mg²⁺",
+"ikisini de yerine koy"
+]
+],
+"ask": [
+"EKG: QT ve iskemi",
+"Kan şekeri, keton, K⁺, Na⁺, kreatinin, gaz",
+"Gebelik testi",
+"Lipaz, karaciğer enzimleri, kalsiyum",
+"Karın, herni bölgeleri, baş ağrısı, ilaçlar, esrar"
+],
+"pearl": "Gastroenterit yazmadan önce infarktüs, ketoasidoz, obstrüksiyon, gebelik, kafa içi basınç artışı ve zehirlenmeyi dışla.",
+"steps": [
+{
+"h": "Rehidrate et",
+"d": [
+"Dengeli kristaloid veya %0,9 NaCl · 1 L IV, 1 saatte"
+],
+"n": "Kalp veya böbrek yetmezliğinde daha yavaş."
+},
+{
+"h": "İlk basamak",
+"d": [
+"Ondansetron · 4 mg IV, 2-5 dk'da"
+],
+"n": "15-30. dk'da bir kez tekrarlanabilir. PO/ağızda dağılan 4-8 mg."
+},
+{
+"h": "İkinci basamak, farklı sınıf",
+"d": [
+"Metoklopramid · 10 mg IV, 15 dk'da"
+],
+"n": "Maksimum 30 mg/gün. Barsak obstrüksiyonu veya Parkinson'da verme."
+},
+{
+"h": "Refrakter",
+"d": [
+"Droperidol · 1,25 mg IV",
+"veya haloperidol · 1-2,5 mg IV veya IM"
+],
+"n": "QTc < 500 ms ve K⁺ düzeltilmiş."
+},
+{
+"h": "Esrar kullanımı, sıcak duşla rahatlama",
+"d": [
+"Haloperidol · 2,5-5 mg IV veya IM",
+"Karına %0,025-0,1 kapsaisin krem"
+],
+"n": "Tek doz."
+},
+{
+"h": "Haftalardır kusma, alkol",
+"d": [
+"Tiamin · 200-500 mg IV"
+],
+"n": "Dekstrozdan önce."
+}
+],
+"warn": [
+"Hızlı metoklopramid: akatizi; distoni: difenhidramin 25-50 mg IV",
+"Düşük K⁺'ta QT uzatan ilaçları üst üste vermek: torsades",
+"Beyin kanaması, glokom, digoksini atlamak",
+"Kusma sonrası göğüs ağrısı: özofagus rüptürü"
+],
+"call": [
+"Distansiyonla safralı veya fekaloid kusma → cerrah, sonda, BT",
+"QTc > 500 ms, K⁺ < 2,5 veya oral alım yok → yatır"
+],
+"out": [
+"1 saat kusmadan içti",
+"EKG ve K⁺ görüldü",
+"Neden yazıldı",
+"Kan, baş ağrısı, karın ağrısında geri gelsin"
+],
+"kw": [
+"bulantı",
+"kusma",
+"esrar, kannabis",
+"hiperemezis",
+"antiemetik"
+],
+"ref": "AGA 2024 (cannabinoid hyperemesis), standard ED practice"
+},
+{
+"id": "099",
+"sp": "gastro",
+"t": "Gıda takılması ve özofagusta yabancı cisim",
+"s": "Et, kemik, pil veya cisim sonrası yutamıyor",
+"sev": "high",
+"k": [
+[
+"≤ 2 saat",
+"tükürüğünü yutamıyor"
+],
+[
+"≤ 2 saat",
+"özofagusta pil veya kesici cisim"
+],
+[
+"≤ 24 saat",
+"diğer tüm özofagus cisimleri"
+]
+],
+"ask": [
+"Ne, ne zaman, tükürüğünü yutabiliyor mu?",
+"Boyunda krepitasyon, ateş, göğüs ağrısı",
+"İki yönlü boyun, akciğer, batın grafisi",
+"Kemik, kesici cisim veya perforasyon şüphesinde BT",
+"Önceki ataklar, astım, alerji"
+],
+"pearl": "Salya akması = tam obstrüksiyon = 2 saat, en geç 6 saat içinde endoskopi.",
+"steps": [
+{
+"h": "Oturt, oral kapalı, aspirasyon el altında",
+"d": []
+},
+{
+"h": "Endoskopiyi ara",
+"d": [],
+"n": "İlaçla vakit kaybetme."
+},
+{
+"h": "Beklerken, yalnızca geciktirmiyorsa",
+"d": [
+"Glukagon · 1 mg IV, 1-2 dk'da"
+],
+"n": "Başarısı düşük; kusturur. Kesici cisimde verme."
+},
+{
+"h": "Bulantı",
+"d": [
+"Ondansetron · 4 mg IV, 2-5 dk'da"
+]
+},
+{
+"h": "Ağrı",
+"d": [
+"Parasetamol · 1 g IV, 15 dk'da"
+]
+},
+{
+"h": "Ateş, krepitasyon veya mediastende hava",
+"d": [
+"Piperasilin-tazobaktam · 4,5 g IV"
+],
+"n": "Oral kapalı, BT, cerrah."
+}
+],
+"warn": [
+"Baryumlu grafi: aspirasyon, endoskopistin görüşünü kapatır",
+"Et yumuşatıcı (papain) veya kör itme: perforasyon",
+"Normal grafi balık kılçığı, plastik, tahta veya alüminyumu dışlamaz",
+"Grafide çift halka madeni para değil pildir: 2 saatte yakar"
+],
+"call": [
+"Tam obstrüksiyon, pil, kesici cisim → hemen endoskopi",
+"İki veya daha fazla mıknatıs → semptom olmasa da endoskopi",
+"Hava yolu sesi veya sıkıntıyla salya akması → anestezi"
+],
+"out": [
+"Taburculuktan önce su yutuyor",
+"Ateş, ağrı veya krepitasyon yok",
+"Biyopsiyle gastroenteroloji: eozinofilik özofajit",
+"Lokmalar küçük kesilsin, takma diş kontrol edildi"
+],
+"kw": [
+"yemek takılması",
+"et",
+"balık kılçığı",
+"pil",
+"salya akması",
+"disfaji, yutma güçlüğü"
+],
+"ref": "ESGE 2016, ASGE 2011"
+},
+{
+"id": "100",
+"sp": "gastro",
+"t": "Ağır ülseratif kolit alevlenmesi",
+"s": "Günde ≥ 6 kanlı dışkı ve sistemik bulgular",
+"sev": "high",
+"k": [
+[
+"≥ 6 dışkı",
+"kanlı, günde"
+],
+[
+"> 90/dk",
+"veya > 37,8 °C veya Hb < 10,5"
+],
+[
+"≥ 6 cm",
+"kolon: megakolon"
+]
+],
+"ask": [
+"Hemogram, CRP, albümin, K⁺, Mg²⁺, kreatinin",
+"Dışkı: C. difficile ve kültür",
+"Batın grafisi, hassasiyet varsa BT",
+"24-48 saat içinde fleksibl sigmoidoskopi, CMV biyopsileri",
+"Bugün hepatit B ve tüberküloz taraması"
+],
+"pearl": "Kanama sürerken bile tromboz profilaksisi zorunludur.",
+"steps": [
+{
+"h": "IV steroid",
+"d": [
+"Metilprednizolon · günde 60 mg IV",
+"veya hidrokortizon · 6-8 saatte bir 100 mg IV"
+],
+"n": "Dışkı sonuçlarını bekleme. Daha yüksek doz bir şey katmaz."
+},
+{
+"h": "Trombozu önle",
+"d": [
+"Enoksaparin · günde 40 mg SC"
+],
+"n": "KrKl < 30: 20-30 mg."
+},
+{
+"h": "Sıvı ve potasyum",
+"d": [
+"Dengeli kristaloid · 500-1000 ml IV",
+"Potasyum klorür · 20-40 mEq PO veya IV ≤ 10 mEq/sa"
+],
+"n": "Düşük K⁺ ve Mg²⁺ megakolonu kolaylaştırır."
+},
+{
+"h": "C. difficile pozitif",
+"d": [
+"Vankomisin · 10 gün 6 saatte bir 125 mg PO"
+],
+"n": "Gastroenterolojiyle birlikte steroidi sürdür."
+},
+{
+"h": "3. gün yanıt yok: kurtarma tedavisi",
+"d": [
+"İnfliksimab · 5 mg/kg IV, 2 saatte",
+"veya siklosporin · 2 mg/kg/gün IV"
+],
+"n": "Uzman kararı, cerrah bilgilendirildi."
+},
+{
+"h": "Transfüze et",
+"d": [
+"Hb < 7 g/dL ise eritrosit"
+]
+}
+],
+"warn": [
+"Opioid, loperamid, antikolinerjik: megakolon",
+"NSAİİ alevlenmeyi kötüleştirir",
+"Tam kolonoskopi: perforasyon",
+"Steroid peritoniti maskeler: yeniden muayene et, grafiyi tekrarla"
+],
+"call": [
+"Megakolon, perforasyon, masif kanama veya şok → cerrah ve YBÜ",
+"Tüm vakalar → yatır, gastroenteroloji; cerrah hastayı 1. gün görür"
+],
+"out": [
+"Dışkı çizelgesi",
+"Günlük CRP, K⁺ ve Hb",
+"3. gün karar tarihi yazıldı"
+],
+"kw": [
+"kolit",
+"kanlı ishal",
+"megakolon",
+"İBH",
+"alevlenme"
+],
+"ref": "ACG 2025, ECCO 2022, BSG 2019"
+}
+]

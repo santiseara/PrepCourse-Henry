@@ -1,0 +1,2123 @@
+[
+{
+"id": "101",
+"sp": "neuro",
+"t": "İskemik inme: tromboliz",
+"s": "Engelleyici defisit, son iyi görülme 4,5 saatten yakın",
+"sev": "max",
+"k": [
+[
+"4,5 saat",
+"son iyi görülmeden itibaren"
+],
+[
+"≤ 25 dk",
+"kapıdan beyin BT'ye"
+],
+[
+"≤ 60 dk",
+"kapıdan iğneye, ideali ≤ 30"
+]
+],
+"ask": [
+"Son iyi görüldüğü kesin saat, NIHSS",
+"Önce kan şekeri: 60 mg/dL (3,3 mmol/L) altındaysa düzelt ve yeniden muayene et",
+"BT, ardından gecikmeden BT anjiyografi",
+"INR, trombosit yalnızca antikoagülan alıyorsa veya bozukluk şüphesinde"
+],
+"pearl": "Bulunduğu andan değil, son iyi görüldüğü andan say.",
+"steps": [
+{
+"h": "TA 185/110 üstünde mi? Önce düşür",
+"d": [
+"Labetalol · 10-20 mg IV",
+"Nikardipin · 5 mg/sa IV",
+"Urapidil · 12,5-25 mg IV"
+],
+"n": "Birini seç. Labetalol 1-2 dk'da. Nikardipin: 5-15 dk'da bir 2,5 mg/sa artır, maks 15 mg/sa."
+},
+{
+"h": "BT'de kan yok: tromboliz (birini seç)",
+"d": [
+"Tenekteplaz · 0,25 mg/kg IV, maks 25 mg",
+"Alteplaz · 0,9 mg/kg IV, maks 90 mg"
+],
+"n": "Tenekteplaz: 5 sn'de tek bolus. Alteplaz: %10'u 1 dk'da, kalanı 60 dk'da."
+},
+{
+"h": "Büyük damar tıkanıklığı?",
+"d": [],
+"n": "Trombektomi de; litiğin etkisini beklemeden."
+},
+{
+"h": "İlk 24 saat",
+"d": [],
+"n": "TA 180/105 altında. 2 saat 15 dk'da bir, 6 saat 30 dk'da bir, sonra saatlik ölç."
+},
+{
+"h": "Litikten sonra baş ağrısı, kusma veya kötüleşme?",
+"d": [
+"Kriyopresipitat · 10 ünite IV",
+"Traneksamik asit · 1 g IV"
+],
+"n": "Alteplazı kes, acil BT. Kan varsa: kriyopresipitat 10-30 dk'da, traneksamik asit 10 dk'da."
+}
+],
+"warn": [
+"Kardiyak tenekteplaz dozu (0,5 mg/kg)",
+"Litikten sonraki 24 saatte antitrombotik",
+"INR 1,7 üstü, trombosit 100.000/mm³ altı, 48 saat içinde DOAK: uzman olmadan litik yok",
+"Litik yok: yaygın hipodansite, endokardit, aort diseksiyonu, beyin tümörü, 14 gün içinde kafa travması veya beyin cerrahisi"
+],
+"call": [
+"Büyük damar tıkanıklığı → hemen trombektomi merkezi",
+"Başlangıcı bilinmeyen veya kurtarılabilir dokuyla 4,5-24 saat → inme ekibi"
+],
+"out": [
+"Doz, kilo iki kez kontrol edildi",
+"Oral alımdan önce yutma testi",
+"Antitrombotikten önce 24. saatte BT"
+],
+"kw": [
+"inme, felç",
+"yüzde kayma",
+"afazi",
+"hemiparezi",
+"tromboliz",
+"tenekteplaz",
+"alteplaz"
+],
+"ref": "AHA/ASA acute ischemic stroke 2026"
+},
+{
+"id": "102",
+"sp": "neuro",
+"t": "Pencere dışı iskemik inme",
+"s": "Tromboliz mümkün değil veya defisit engelleyici değil",
+"sev": "high",
+"k": [
+[
+"≤ 24 saat",
+"trombektomi hâlâ mümkün"
+],
+[
+"220/120",
+"TA'yı yalnızca bunun üstünde tedavi et"
+],
+[
+"24-48 saat",
+"aspirine başlama penceresi"
+]
+],
+"ask": [
+"BT ve BT anjiyografi: tıkanıklık?",
+"Yatak başı kan şekeri",
+"EKG ve troponin: atriyal fibrilasyon"
+],
+"pearl": "Litik penceresinin dışında olmak trombektomi penceresinin dışında olmak değildir.",
+"steps": [
+{
+"h": "24 saat içinde tıkanıklık?",
+"d": [],
+"n": "Önce trombektomi merkezini ara, baziler tıkanıklık dahil."
+},
+{
+"h": "Yutma testi, sonra antiagregan",
+"d": [
+"Aspirin · 300 mg PO"
+],
+"n": "Yutma testi başarısızsa: 300 mg rektal. Sonra günde 75-100 mg."
+},
+{
+"h": "Minör inme (NIHSS ≤ 3), kardiyoembolik değil, litik yok",
+"d": [
+"Aspirin · 300 mg PO",
+"Klopidogrel · 300 mg PO"
+],
+"n": "2. adımın yerine, 24 saat içinde. Sonra 21 gün günde aspirin 75-100 mg + klopidogrel 75 mg, ardından tek ilaç."
+},
+{
+"h": "TA 220/120 üstünde mi?",
+"d": [
+"Labetalol · 10 mg IV",
+"Nikardipin · 5 mg/sa IV"
+],
+"n": "Birini seç. Labetalol 1-2 dk'da. 24 saatte yalnızca yaklaşık %15 düşür."
+},
+{
+"h": "Beyni koru",
+"d": [
+"Parasetamol · 1 g PO veya IV"
+],
+"n": "38 °C üstündeyse: 6 saatte bir, maks 4 g/gün. Kan şekeri 140-180 mg/dL (7,8-10 mmol/L). SpO2 ≥ %94."
+}
+],
+"warn": [
+"180 veya 200 olan TA'yı düşürmek: infarktı büyütür",
+"Yutma testinden önce oral ilaç veya gıda",
+"Rutin tedavi olarak tam doz heparin",
+"Büyük infarktta ikili antiagregan tedavi"
+],
+"call": [
+"BT anjiyografide tıkanıklık → trombektomi merkezi",
+"Büyük veya serebellar infarktta uykuya eğilim → beyin cerrahisi ve YBÜ"
+],
+"out": [
+"Yutma testi kaydedildi",
+"İmmobilse pnömatik kompresyon",
+"Aterosklerotikse atorvastatin günde 80 mg PO"
+],
+"kw": [
+"geç inme",
+"uyanma inmesi",
+"minör inme",
+"trombektomi",
+"hemiparezi"
+],
+"ref": "AHA/ASA acute ischemic stroke 2026, AHA/ASA secondary prevention 2021"
+},
+{
+"id": "103",
+"sp": "neuro",
+"t": "Geçici iskemik atak",
+"s": "Defisit tamamen geçmiş, beyin görüntülemesinde infarkt yok",
+"sev": "high",
+"k": [
+[
+"48 saat",
+"inme riskinin en yüksek olduğu dönem"
+],
+[
+"ABCD2 ≥ 4",
+"yüksek risk"
+],
+[
+"21 gün",
+"ikili antiagregan"
+]
+],
+"ask": [
+"Yatak başı kan şekeri",
+"EKG: atriyal fibrilasyon",
+"BT veya daha iyisi difüzyon MR",
+"BT anjiyografi veya boyun damarlarının Doppler'i"
+],
+"pearl": "Tedavi aynı gün başlarsa risk belirgin düşer.",
+"steps": [
+{
+"h": "Kalan defisit olmadığını doğrula",
+"d": [],
+"n": "Süren defisit: inme kodunu başlat."
+},
+{
+"h": "Kanamayı dışla, sonra ABCD2 ≥ 4",
+"d": [
+"Aspirin · 300 mg PO",
+"Klopidogrel · 300 mg PO"
+],
+"n": "24 saat içinde. Sonra 21 gün günde aspirin 75-100 mg + klopidogrel 75 mg, ardından tek ilaç."
+},
+{
+"h": "ABCD2 4'ün altında",
+"d": [
+"Aspirin · 300 mg PO"
+],
+"n": "Sonra günde 75-100 mg."
+},
+{
+"h": "Atriyal fibrilasyon?",
+"d": [
+"Apiksaban · 12 saatte bir 5 mg PO"
+],
+"n": "Kanama dışlanınca antiagregan yerine. Şunlardan 2'si varsa 2,5 mg: yaş ≥ 80, kilo ≤ 60 kg, kreatinin ≥ 1,5 mg/dL (133 mikromol/L)."
+},
+{
+"h": "Uzun vadeli riski azalt",
+"d": [
+"Atorvastatin · günde 80 mg PO"
+],
+"n": "TA tedavisine taburculuktan önce veya hemen sonra başla."
+}
+],
+"warn": [
+"Karotisleri görüntülemeden taburcu etmek",
+"İzole senkop, konfüzyon veya baş dönmesine TİA demek",
+"Aylarca ikili antiagregan: yarar yok, kanama var",
+"Yalnızca düşük ABCD2'ye güvenmek: karotis darlığı veya AF zaten yüksek risktir"
+],
+"call": [
+"Tekrarlayan veya artan ataklar → yatır, inme ekibi",
+"Semptomatik karotis darlığı ≥ %50 → damar cerrahisi, ideali 2 hafta içinde"
+],
+"out": [
+"Nörolojik muayene normal",
+"EKG ve damar görüntülemesi değerlendirildi",
+"24-48 saat içinde inme polikliniği veya yatış"
+],
+"kw": [
+"TİA",
+"mini inme",
+"geçici güçsüzlük",
+"amaurosis fugaks",
+"geçici afazi"
+],
+"ref": "AHA/ASA secondary prevention 2021, AHA TIA in the ED 2023"
+},
+{
+"id": "104",
+"sp": "neuro",
+"t": "İntraserebral kanama",
+"s": "BT'de kan, travma yok",
+"sev": "max",
+"k": [
+[
+"130-140 mmHg",
+"sistolik hedef"
+],
+[
+"≤ 60 dk",
+"ilk TA ilacı ve geri çevirmeye"
+],
+[
+"≥ 15 ml",
+"serebellar: cerrahi"
+]
+],
+"ask": [
+"Hemen BT, varsa BT anjiyografi",
+"Glasgow, pupiller, NIHSS",
+"INR, trombosit, kreatinin",
+"Hangi antikoagülan, son doz saati"
+],
+"pearl": "Hematom erken büyür: TA ve geri çevirme birlikte.",
+"steps": [
+{
+"h": "Hava yolu",
+"d": [],
+"n": "Glasgow ≤ 8 veya hava yolu korunmuyorsa entübe et. Baş 30°."
+},
+{
+"h": "Sistolik 140-220: 130-140'a indir",
+"d": [
+"Labetalol · 10-20 mg IV",
+"Nikardipin · 5 mg/sa IV",
+"Urapidil · 12,5-25 mg IV"
+],
+"n": "Birini seç. Labetalol 1-2 dk'da. Nikardipin: 5-15 dk'da bir 2,5 mg/sa artır, maks 15 mg/sa. Hedefe 30-60 dk içinde. 220 üstü: daha yavaş."
+},
+{
+"h": "Varfarin, INR ≥ 2",
+"d": [
+"4 faktörlü PCC · 25-50 ünite/kg IV",
+"K vitamini · 10 mg IV"
+],
+"n": "INR 1,3-1,9: 10-20 ünite/kg. K vitamini 50 ml SF içinde, 20-30 dk'da. PCC yok: plazma 10-15 ml/kg IV."
+},
+{
+"h": "Direkt antikoagülan",
+"d": [
+"Dabigatran: idarusizumab · 5 g IV",
+"Apiksaban veya rivaroksaban: 4 faktörlü PCC · 50 ünite/kg IV"
+],
+"n": "İdarusizumab: iki adet 2,5 g flakon, her biri 5-10 dk'da. Yoksa: PCC 50 ünite/kg."
+},
+{
+"h": "Heparin",
+"d": [
+"Protamin · 100 ünite başına 1 mg IV, maks 50 mg"
+],
+"n": "Son 2-3 saati hesaba kat. 10 dk'da."
+}
+],
+"warn": [
+"Sistoliği 130 mmHg altına indirmek",
+"Geri çevirmek için INR beklemek",
+"Cerrahi yokken aspirin için trombosit: zararlı",
+"Steroid veya profilaktik antiepileptik"
+],
+"call": [
+"Serebellar ≥ 15 ml, hidrosefali veya kötüleşme → hemen beyin cerrahisi",
+"Diğer hepsi → inme ünitesi veya YBÜ"
+],
+"out": [
+"Sistolik 130-140 ve stabil",
+"PCC'den sonra INR tekrarı",
+"6-24. saatte BT tekrarı"
+],
+"kw": [
+"hemorajik inme",
+"beyin kanaması",
+"baş ağrısı",
+"kusma",
+"hemiparezi",
+"koma"
+],
+"ref": "AHA/ASA intracerebral hemorrhage 2026 and 2022"
+},
+{
+"id": "105",
+"sp": "neuro",
+"t": "Subaraknoid kanama",
+"s": "Hayatının en şiddetli baş ağrısı, ani başlangıç",
+"sev": "max",
+"k": [
+[
+"< 6 saat",
+"BT neredeyse dışlar"
+],
+[
+"< 160 mmHg",
+"anevrizma kapatılmadan önce sistolik"
+],
+[
+"60 mg / 4 saat",
+"21 gün nimodipin"
+]
+],
+"ask": [
+"Hemen kontrastsız BT",
+"BT negatif ve 6 saati geçmiş: lomber ponksiyon veya BT anjiyografi",
+"Kan doğrulanırsa BT anjiyografi",
+"EKG, troponin, sodyum, koagülasyon"
+],
+"pearl": "Öldüren, ilk 24 saatteki yeniden kanamadır: anevrizmayı erken kapat.",
+"steps": [
+{
+"h": "Hava yolu ve evre",
+"d": [],
+"n": "Glasgow, pupiller, Hunt-Hess. Baş 30°, sessiz oda."
+},
+{
+"h": "Ağrı ve kusma",
+"d": [
+"Parasetamol · 1 g IV",
+"Fentanil · 25-50 mcg IV",
+"Ondansetron · 4 mg IV"
+],
+"n": "Parasetamol 15 dk'da. Fentanil ve ondansetron yavaş, 2 dk veya daha uzun sürede."
+},
+{
+"h": "Sistolik 160 üstünde mi?",
+"d": [
+"Labetalol · 10-20 mg IV",
+"Nikardipin · 5 mg/sa IV"
+],
+"n": "Birini seç. Labetalol 1-2 dk'da. Dalgalanma ve hipotansiyondan kaçın: OAB 65 mmHg üstünde."
+},
+{
+"h": "Geç iskemiyi önle",
+"d": [
+"Nimodipin · 4 saatte bir 60 mg PO"
+],
+"n": "21 gün. TA düşerse: 2 saatte bir 30 mg. Yutamıyorsa sondadan."
+},
+{
+"h": "Antikoagülan alıyor mu?",
+"d": [],
+"n": "İntraserebral kanamadaki gibi hemen geri çevir."
+}
+],
+"warn": [
+"Nimodipin kapsülünü IV vermek: ölümcül, yalnızca oral veya sondadan",
+"6 saatten sonra çekilen negatif BT ile yetinmek",
+"Ağrı azaldı diye migren demek",
+"Düşük sodyum için sıvı kısıtlamak: iskemi yapar"
+],
+"call": [
+"Subaraknoid her kan → beyin cerrahisi ve endovasküler merkez",
+"Uykuya eğilim veya hidrosefali → hemen eksternal ventriküler drenaj"
+],
+"out": [
+"Anevrizma tedavisi 24 saat içinde planlandı",
+"Saatlik nörolojik kontrol",
+"Günde iki kez sodyum",
+"TA 160 altında ve hipotansiyon yok"
+],
+"kw": [
+"SAK",
+"gök gürültüsü baş ağrısı",
+"ense sertliği",
+"anevrizma",
+"en şiddetli baş ağrısı",
+"senkop"
+],
+"ref": "AHA/ASA aneurysmal SAH 2023"
+},
+{
+"id": "106",
+"sp": "neuro",
+"t": "Status epileptikus",
+"s": "≥ 5 dk nöbet veya nöbetler arasında düzelme yok",
+"sev": "max",
+"k": [
+[
+"5 dk",
+"tedaviye başla"
+],
+[
+"20 dk",
+"ikinci basamak gidiyor"
+],
+[
+"40 dk",
+"anestezi ve entübasyon"
+]
+],
+"ask": [
+"İlk dakikada kan şekeri",
+"Sodyum, kalsiyum, magnezyum, kan gazı",
+"İlaç düzeyleri, gebelik testi",
+"Kontrol altına alınınca BT"
+],
+"pearl": "Olağan hata: ilk dozun fazla düşük olması.",
+"steps": [
+{
+"h": "0-5 dk: ABC ve kan şekeri",
+"d": [
+"Dekstroz · 25 g IV"
+],
+"n": "Yalnızca 60 mg/dL (3,3 mmol/L) altındaysa: %50'likten 50 ml. Alkol veya malnütrisyon: tiamin 100 mg IV."
+},
+{
+"h": "20 haftadan büyük gebe veya postpartum: önce magnezyum",
+"d": [
+"Magnezyum sülfat · 4 g IV"
+],
+"n": "100 ml içinde 15-20 dk'da, sonra 1 g/sa."
+},
+{
+"h": "5-20 dk: ilk basamak, birini seç",
+"d": [
+"Midazolam · 10 mg IM",
+"Lorazepam · 0,1 mg/kg IV, maks 4 mg",
+"Diazepam · 0,15-0,2 mg/kg IV, maks 10 mg"
+],
+"n": "Damar yolu yoksa midazolam (40 kg üstü, bir kez). IV olanlar 2-5 dk'da, 5 dk sonra bir kez tekrarla."
+},
+{
+"h": "20-40 dk: ikinci basamak, birini seç",
+"d": [
+"Levetirasetam · 60 mg/kg IV, maks 4500 mg",
+"Valproat · 40 mg/kg IV, maks 3000 mg",
+"Fenitoin · 20 mg/kg IV, maks 2000 mg"
+],
+"n": "İlk ikisi: 100 ml SF, 10-15 dk. Fenitoin: yalnızca SF, maks 50 mg/dk (yaşlı veya kalp hastasında 25), EKG ve TA monitörizasyonu."
+},
+{
+"h": "40 dk üstü: üçüncü basamak, entübe et",
+"d": [
+"Midazolam · 0,2 mg/kg IV",
+"Propofol · 1-2 mg/kg IV"
+],
+"n": "Sonra EEG ile midazolam 0,05-2 mg/kg/sa veya propofol 1-4 mg/kg/sa."
+}
+],
+"warn": [
+"Benzodiazepini 1-2 mg'lık dozlara bölmek",
+"Gebelik veya karaciğer hastalığında valproat",
+"Toksik nöbette fenitoin",
+"Nonkonvülsif statusu atlamak"
+],
+"call": [
+"İkinci basamağa yanıt yok → YBÜ",
+"30-60 dk'da uyanmıyor → acil EEG"
+],
+"out": [
+"Neden belirlendi",
+"Nöbet dursa da ikinci basamak ilaç verildi",
+"Hava yolu güvende"
+],
+"kw": [
+"nöbet",
+"konvülsiyon, havale",
+"epilepsi, sara",
+"nöbet",
+"postiktal",
+"status"
+],
+"ref": "AES 2016, ESETT 2019, Neurocritical Care Society 2012"
+},
+{
+"id": "107",
+"sp": "neuro",
+"t": "İlk nöbet, düzelmiş",
+"s": "İlk nöbet, muayene normal, bazal duruma dönmüş",
+"sev": "mod",
+"k": [
+[
+"Kan şekeri",
+"ve sodyum önce"
+],
+[
+"BT",
+"erişkinde taburculuktan önce"
+],
+[
+"İlaç yok",
+"muayene ve tetkikler normalse"
+]
+],
+"ask": [
+"Tanık anlatımı: ne gördü, ne kadar sürdü, nasıl düzeldi",
+"Yatak başı kan şekeri, sodyum, kalsiyum",
+"Gebelik testi ve EKG",
+"Kontrastsız BT",
+"Alkol, tramadol, bupropion, yoksunluk"
+],
+"pearl": "Tek provoke edilmemiş nöbet epilepsi değildir ve genelde acilde tedavi gerektirmez.",
+"steps": [
+{
+"h": "Gerçekten nöbet miydi?",
+"d": [],
+"n": "Dil kenarı ısırığı ve sonrasında konfüzyon: nöbet. Solukluk, hızlı düzelme: senkop. QT'ye bak."
+},
+{
+"h": "Tetikleyiciyi düzelt",
+"d": [
+"Dekstroz · 25 g IV"
+],
+"n": "60 mg/dL (3,3 mmol/L) altındaysa. Nöbetle sodyum 120 altı: hiponatremi protokolüne bak."
+},
+{
+"h": "Alkole bağlı",
+"d": [
+"Lorazepam · 2 mg IV"
+],
+"n": "2 dk'da yavaş. Nüksü azaltır. Tiamin 100 mg IV ekle."
+},
+{
+"h": "BT'de lezyon veya önceki nöbetler?",
+"d": [
+"Levetirasetam · 12 saatte bir 500 mg PO"
+],
+"n": "Nöroloji önerisiyle başla. Kreatinin klirensi 30 ml/dk altındaysa yarıya indir."
+},
+{
+"h": "Yeniden nöbet",
+"d": [
+"Lorazepam · 4 mg IV"
+],
+"n": "2 dk'da. ≥ 5 dk sürerse status protokolünü uygula."
+}
+],
+"warn": [
+"Sıçramalı senkopa epilepsi demek",
+"EKG veya gebelik testi olmadan taburcu etmek",
+"Ateş, baş ağrısı, HIV veya antikoagülan varken endikasyona göre görüntüleme ya da lomber ponksiyon yapmadan taburcu etmek",
+"Posterior omuz çıkığını unutmak"
+],
+"call": [
+"Fokal defisit, ateş, ikinci nöbet veya tam düzelmeme → yatır",
+"BT'de lezyon → nöroloji veya beyin cerrahisi"
+],
+"out": [
+"Muayene normal ve bilinç bazal düzeyde",
+"Kontrole kadar araç kullanmak, yüksekte çalışmak, tek başına yüzmek yok",
+"Ayaktan EEG ve MR",
+"Refakatle taburcu"
+],
+"kw": [
+"ilk nöbet",
+"konvülsiyon, havale",
+"dil ısırığı",
+"epilepsi, sara",
+"bilinç kaybı"
+],
+"ref": "ACEP seizure policy 2024, AAN/AES first seizure 2015"
+},
+{
+"id": "108",
+"sp": "neuro",
+"t": "Migren atağı",
+"s": "Bilinen tarzda, nörolojik muayene normal",
+"sev": "mod",
+"k": [
+[
+"10 mg IV",
+"proklorperazin"
+],
+[
+"15 dk",
+"infüzyon süresi: daha az akatizi"
+],
+[
+"0 opioid",
+"kötüleştirir"
+]
+],
+"ask": [
+"Her zamanki migreni mi? Değilse alarm bulgusu protokolü",
+"Tam nörolojik muayene, ense ve ateş",
+"Gebelik testi",
+"Son 24 saatte triptan veya ergo türevi"
+],
+"pearl": "Antiemetik yalnızca kusmayı değil, ağrıyı da tedavi eder.",
+"steps": [
+{
+"h": "İlk basamak, birini seç",
+"d": [
+"Proklorperazin · 10 mg IV",
+"Metoklopramid · 10 mg IV"
+],
+"n": "50-100 ml SF içinde 15 dk'da. Huzursuzluk: difenhidramin 25 mg IV, 2 dk'da."
+},
+{
+"h": "Antiinflamatuvar ekle",
+"d": [
+"Ketorolak · 15-30 mg IV"
+],
+"n": "1-2 dk'da. Böbrek hastalığı, ülser, antikoagülan veya gebelikte verme."
+},
+{
+"h": "Damar hastalığı yok ve 24 saatte triptan almamış",
+"d": [
+"Sumatriptan · 6 mg SC"
+],
+"n": "1 saat sonra bir kez tekrarlanabilir, 24 saatte maks 12 mg."
+},
+{
+"h": "Düzelmiyor veya eğitimliysen ilk basamak",
+"d": [
+"Oksipital sinir bloğu: %0,5 bupivakain · her tarafa 2-3 ml"
+],
+"n": "Büyük oksipital sinir, önce aspire et."
+},
+{
+"h": "Nüks riskini azalt",
+"d": [
+"Deksametazon · 10 mg IV"
+],
+"n": "Tek doz, 2-5 dk'da."
+}
+],
+"warn": [
+"Morfin, hidromorfon veya tramadol: daha az rahatlama, daha çok geri dönüş",
+"Koroner hastalık, inme veya kontrolsüz hipertansiyonda triptan",
+"Ergo türevinden sonraki 24 saatte triptan",
+"Geçen her baş ağrısına migren demek"
+],
+"call": [
+"Yeni defisit, ateş veya her zamankinden farklı → alarm bulgulu baş ağrısı protokolü",
+"72 saati geçmiş veya yanıtsız → nöroloji"
+],
+"out": [
+"Ağrı azaldı ve sıvı tolere ediyor",
+"Normal muayene tekrarlandı",
+"Akut ilaçlar haftada ≤ 2 gün",
+"Ne zaman geri geleceğini biliyor"
+],
+"kw": [
+"baş ağrısı",
+"fotofobi",
+"aura",
+"kusma",
+"yarım baş ağrısı, hemikrani"
+],
+"ref": "American Headache Society ED guideline 2025"
+},
+{
+"id": "109",
+"sp": "neuro",
+"t": "Gök gürültüsü ve alarm bulgulu baş ağrısı",
+"s": "1 dk içinde doruğa ulaşan ağrı veya herhangi bir alarm bulgusu",
+"sev": "high",
+"k": [
+[
+"< 1 dk",
+"en şiddetli ağrıya"
+],
+[
+"> 50 yaş",
+"yeni baş ağrısı: dev hücreli arterit düşün"
+],
+[
+"Normal BT",
+"dosyayı kapatmaz"
+]
+],
+"ask": [
+"Hemen kontrastsız BT",
+"Kafa ve boyun BT anjiyografi, venöz faz",
+"BT negatif ve 6 saati geçmişse lomber ponksiyon",
+"50 yaş üstünde sedimantasyon ve CRP",
+"Birkaç kişi hastaysa karboksihemoglobin"
+],
+"pearl": "Diseksiyon, venöz tromboz ve vazokonstriksiyonda da BT normaldir.",
+"steps": [
+{
+"h": "Alarm bulgularını tek tek tara",
+"d": [],
+"n": "Ateş, defisit, papilödem, kanser, HIV, gebelik veya postpartum, antikoagülan, efor."
+},
+{
+"h": "Ateş veya ense sertliği: bekleme",
+"d": [
+"Deksametazon · 10 mg IV",
+"Seftriakson · 2 g IV",
+"Vankomisin · 25-30 mg/kg IV"
+],
+"n": "Önce veya birlikte deksametazon. Seftriakson 30 dk'da, vankomisin 15 mg/dk veya daha yavaş. 50 yaş üstü veya immünsüprese: ampisilin 2 g IV."
+},
+{
+"h": "50 yaş üstü ve çene ağrısı veya görme kaybı",
+"d": [
+"Metilprednizolon · 1 g IV",
+"Prednizolon · 60 mg PO"
+],
+"n": "Görme kaybı: 250 ml içinde IV, ≥ 1 saatte, 3 gün günde bir. Yoksa oral."
+},
+{
+"h": "Venöz tromboz doğrulandı",
+"d": [
+"Enoksaparin · 12 saatte bir 1 mg/kg SC"
+],
+"n": "Hemorajik infarkt olsa da. Klirens 30 ml/dk altındaysa 24 saatte bir."
+},
+{
+"h": "Ağrı",
+"d": [
+"Parasetamol · 1 g IV"
+],
+"n": "15 dk'da. Vazokonstriksiyon dışlanana kadar triptan yok."
+}
+],
+"warn": [
+"Analjezi işe yaradı diye taburcu etmek",
+"Steroid için biyopsi beklemek",
+"Akut glokomu atlamak: göze bak",
+"Postpartum baş ağrısına gerilim tipi demek"
+],
+"call": [
+"Kan, diseksiyon veya tromboz → beyin cerrahisi veya inme ekibi",
+"Görme kaybı → hemen göz hastalıkları"
+],
+"out": [
+"Neden bulundu veya dışlandı",
+"Fundus ve görme alanı",
+"Net geri gelme talimatı"
+],
+"kw": [
+"ani baş ağrısı",
+"en şiddetli baş ağrısı",
+"temporal arterit",
+"diseksiyon",
+"venöz tromboz",
+"RCVS"
+],
+"ref": "ACEP headache policy 2019, ACR/VF GCA 2021, IDSA meningitis 2004"
+},
+{
+"id": "110",
+"sp": "neuro",
+"t": "Akut vertigo",
+"s": "Kulak mı serebellum mu?",
+"sev": "mod",
+"k": [
+[
+"HINTS",
+"yalnızca o anda nistagmus varsa"
+],
+[
+"< 1 dk",
+"pozisyonel: Dix-Hallpike"
+],
+[
+"Yürüyemiyor",
+"inme düşün"
+]
+],
+"ask": [
+"Sürekli mi ataklar hâlinde mi? Ne tetikliyor?",
+"Yürüyüş: tek başına oturup yürüyebiliyor mu?",
+"Nistagmusla sürekli: HINTS",
+"Pozisyonla ataklar: Dix-Hallpike",
+"Kan şekeri ve EKG"
+],
+"pearl": "Sürekli vertigoda kötü bulgu, normal baş itme testidir.",
+"steps": [
+{
+"h": "Santral bulgu var mı?",
+"d": [],
+"n": "Normal baş itme, yön değiştiren nistagmus, vertikal skew, yeni işitme kaybı, defisit veya yürüyememe: inme gibi tedavi et."
+},
+{
+"h": "Pozisyonel, posterior kanal",
+"d": [],
+"n": "Etkilenen tarafa Epley manevrası. Sürerse tekrarla. İlaç gerekmez."
+},
+{
+"h": "Kusma ve bulantı",
+"d": [
+"Ondansetron · 4 mg IV",
+"Metoklopramid · 10 mg IV"
+],
+"n": "Birini seç. Ondansetron 2-5 dk'da. Metoklopramid 15 dk'da."
+},
+{
+"h": "Sürekli vertigo, kısa süreli rahatlatma",
+"d": [
+"Dimenhidrinat · 50 mg IV veya IM",
+"Diazepam · 5 mg PO"
+],
+"n": "IV: 10 ml SF içinde 2 dk'da. En fazla 2-3 gün: kompansasyonu geciktirir."
+},
+{
+"h": "72 saat içinde vestibüler nörit",
+"d": [
+"Prednizolon · günde 60 mg PO"
+],
+"n": "5 gün, sonra 5 günde azalt. Kanıt zayıf: hastayla karar ver."
+}
+],
+"warn": [
+"Posterior inmeyi kontrastsız BT ile dışlamak: çoğunu kaçırır",
+"O anda vertigo veya nistagmusu olmayan hastada HINTS",
+"Haftalarca sedatif",
+"Yürüyemeyeni taburcu etmek"
+],
+"call": [
+"Herhangi bir santral bulgu → difüzyonlu MR ve anjiyografi, nöroloji",
+"Ani işitme kaybı → önce inme, sonra KBB"
+],
+"out": [
+"Desteksiz yürüyor",
+"Sıvı tolere ediyor",
+"HINTS veya Dix-Hallpike yazıldı",
+"Semptom varken araç kullanmak yok"
+],
+"kw": [
+"baş dönmesi",
+"BPPV",
+"vestibüler nörit",
+"nistagmus",
+"serebellar inme",
+"kusma"
+],
+"ref": "SAEM GRACE-3 2023"
+},
+{
+"id": "111",
+"sp": "neuro",
+"t": "Guillain-Barré sendromu",
+"s": "Azalmış veya kayıp reflekslerle yükselen güçsüzlük",
+"sev": "high",
+"k": [
+[
+"< 20 ml/kg",
+"vital kapasite: entübe et"
+],
+[
+"0,4 g/kg",
+"5 gün günlük IVIG"
+],
+[
+"4 hafta",
+"güçsüzlüğün doruğu"
+]
+],
+"ask": [
+"Hemen vital kapasite ve inspiratuvar basınç, sonra 4-6 saatte bir",
+"Refleksler, boyun fleksiyonu, yutma, yürüyüş",
+"Potasyum, magnezyum, fosfat, CK",
+"Lomber ponksiyon: protein yüksek, hücre az",
+"EKG ve sürekli monitörizasyon"
+],
+"pearl": "Normal oksijen satürasyonu sahte güven verir: en son o düşer.",
+"steps": [
+{
+"h": "Soluyabiliyor mu?",
+"d": [],
+"n": "Vital kapasite 20 ml/kg altı, inspiratuvar basınç -30 cmH2O'dan zayıf, ekspiratuvar 40 altı veya %30 düşüş: elektif entübasyon."
+},
+{
+"h": "Entübasyon",
+"d": [
+"Roküronyum · 1,2 mg/kg IV",
+"Ketamin · 1 mg/kg IV"
+],
+"n": "Geniş TA dalgalanmalarına hazır ol: anstabilse ketamin dozunu azalt."
+},
+{
+"h": "Tek başına yürüyemiyor, ilk 2 hafta",
+"d": [
+"İmmünoglobulin · 0,4 g/kg/gün IV"
+],
+"n": "5 gün, yavaş başla. Plazmaferez (4-5 seans, en geç 4 haftaya kadar) eşdeğerdir."
+},
+{
+"h": "Önle ve rahatlat",
+"d": [
+"Enoksaparin · günde 40 mg SC",
+"Gabapentin · 8 saatte bir 300 mg PO"
+],
+"n": "Nöropatik ağrı sıktır. Böbrek yetmezliğinde ikisini de ayarla."
+},
+{
+"h": "TA veya ritim anstabil",
+"d": [],
+"n": "Kısa etkili ilaçlardan küçük dozlar. Aspirasyonda bradikardi: atropin 0,5-1 mg IV."
+}
+],
+"warn": [
+"Süksinilkolin: ölümcül hiperkalemi",
+"Kortikosteroid: işe yaramaz",
+"Lomber ponksiyonu beklemek: ilk haftada protein normal olabilir",
+"Plazmaferez ardından IVIG vermek"
+],
+"call": [
+"Düşen vital kapasite, yüz veya yutma güçsüzlüğü, disotonomi → YBÜ",
+"Her şüpheli vaka → nöroloji ve yatış"
+],
+"out": [
+"Vital kapasite 4-6 saatte bir kaydedildi",
+"Yutma değerlendirildi",
+"Sürekli EKG ve TA",
+"Duyu seviyesi veya sfinkter kusuru → spinal MR"
+],
+"kw": [
+"yükselen felç",
+"arefleksi",
+"güçsüzlük",
+"karıncalanma",
+"enfeksiyon sonrası"
+],
+"ref": "EAN/PNS 2023"
+},
+{
+"id": "112",
+"sp": "neuro",
+"t": "Miyastenik kriz",
+"s": "Solunum veya yutma yetmezliğiyle miyasteni",
+"sev": "max",
+"k": [
+[
+"< 20 ml/kg",
+"vital kapasite: YBÜ"
+],
+[
+"< 15 ml/kg",
+"entübe et"
+],
+[
+"2 g/kg",
+"toplam IVIG, 2-5 günde"
+]
+],
+"ask": [
+"2-4 saatte bir vital kapasite ve inspiratuvar basınç",
+"Boyun fleksiyonu, tek nefeste 20'ye kadar sayma, yutma",
+"Kan gazı: CO2 yükselmesi geçtir",
+"Tetikleyici: enfeksiyon, yeni ilaç, cerrahi",
+"Akciğer grafisi"
+],
+"pearl": "Yüz kasları sıkıntıyı yansıtmadığı için hasta sakin görünür.",
+"steps": [
+{
+"h": "Solunumu erken destekle",
+"d": [],
+"n": "Oturt, aspire et, sekresyonlar kontrol altındaysa CO2 45 mmHg'yi geçmeden NIMV. Elektif entübe et."
+},
+{
+"h": "Entübasyon",
+"d": [
+"Roküronyum · 0,6 mg/kg IV",
+"Ketamin · 1-2 mg/kg IV"
+],
+"n": "Roküronyum olağan dozun yarısı: çok duyarlı ve etki uzar. Geri çevirme: sugammadeks 2-4 mg/kg IV."
+},
+{
+"h": "Piridostigmine ara ver",
+"d": [],
+"n": "Entübeyken veya sekresyon çokken. Düzelirken yeniden başla."
+},
+{
+"h": "Hızlı immünoterapi, birini seç",
+"d": [
+"Plazmaferez · 5 seans",
+"İmmünoglobulin · 0,4 g/kg/gün IV, 5 gün"
+],
+"n": "Plazmaferez daha hızlı etki eder. IVIG'e düşük hızla başla."
+},
+{
+"h": "Enfeksiyonu tedavi et",
+"d": [
+"Seftriakson · günde 2 g IV"
+],
+"n": "100 ml içinde 30 dk'da. Nöromüsküler kavşağı bloke etmeyen ilaç seç."
+}
+],
+"warn": [
+"Florokinolon, makrolid, aminoglikozid, IV magnezyum, beta bloker: solunum yetmezliği",
+"Hava yolu güvende değilken yüksek doz steroid",
+"SpO2 veya kan gazına güvenmek",
+"Normal dozda süksinilkolin: öngörülemez yanıt"
+],
+"call": [
+"Vital kapasite 20 ml/kg altı veya kötü yutma → YBÜ",
+"Her kriz → plazmaferez veya IVIG için nöroloji"
+],
+"out": [
+"Vital kapasite seyri",
+"Yeni ilaçlar tek tek gözden geçirildi",
+"Tetikleyici tedavi edildi",
+"Yutma kötüyse oral kapalı"
+],
+"kw": [
+"pitozis",
+"diplopi, çift görme",
+"disfaji, yutma güçlüğü",
+"miyastenia gravis",
+"solunum yetmezliği"
+],
+"ref": "MGFA international consensus 2016 and 2020"
+},
+{
+"id": "113",
+"sp": "neuro",
+"t": "Akut spinal kord basısı",
+"s": "Bacaklarda güçsüzlük, duyu seviyesi, retansiyon veya eyer tarzı uyuşma",
+"sev": "max",
+"k": [
+[
+"16 mg",
+"metastatikse deksametazon"
+],
+[
+"> 200 ml",
+"rezidü: kauda ekuinadan şüphelen"
+],
+[
+"Tüm omurga",
+"MR, yalnızca ağrılı seviye değil"
+]
+],
+"ask": [
+"Acil tüm omurga MR",
+"Mesane rezidüsü, perineal duyu, anal tonus",
+"Bacakların gücünü kaybettiği kesin saat",
+"CRP, ateş varsa kan kültürü, INR",
+"Kanser, damar içi madde kullanımı, antikoagülan"
+],
+"pearl": "Ameliyata yürüyerek giren yürüyerek çıkar. Felçli gelen nadiren düzelir.",
+"steps": [
+{
+"h": "Omurgayı koru",
+"d": [],
+"n": "Anstabil veya travmaysa hizalı, düz yatır. Retansiyon varsa idrar sondası."
+},
+{
+"h": "Defisitle metastaz",
+"d": [
+"Deksametazon · 16 mg PO veya IV"
+],
+"n": "IV: 5 dk'da. Sonra cerrahi veya radyoterapiye kadar günde 16 mg, 1-2 dozda."
+},
+{
+"h": "Epidural apse: kültür, sonra antibiyotik",
+"d": [
+"Vankomisin · 25-30 mg/kg IV",
+"Seftriakson · 12 saatte bir 2 g IV"
+],
+"n": "Vankomisin 15 mg/dk veya daha yavaş. Seftriakson 30 dk'da. Defisit veya sepsis varsa gecikme yok."
+},
+{
+"h": "Epidural hematom",
+"d": [],
+"n": "Antikoagülanı hemen geri çevir ve ameliyat."
+},
+{
+"h": "Ağrı",
+"d": [
+"Morfin · 2-5 mg IV",
+"Parasetamol · 1 g IV"
+],
+"n": "Morfin etki görülene kadar 5-10 dk'da bir. Parasetamol 15 dk'da."
+}
+],
+"warn": [
+"İnkontinansı beklemek: geç bulgudur",
+"Bacak güçsüzlüğünde yalnızca lomber MR",
+"Travmada rutin yüksek doz metilprednizolon",
+"Lenfoma olası ve defisit yokken biyopsiden önce steroid"
+],
+"call": [
+"Doğrulanmış bası → hemen omurga cerrahisi",
+"Metastatik → aynı gün onkoloji ve radyoterapi"
+],
+"out": [
+"Güç, seviye ve sfinkterler saatiyle yazıldı",
+"Mesane boşaltıldı",
+"MR çekildi veya sevk kabul edildi"
+],
+"kw": [
+"kauda ekuina",
+"paraparezi",
+"idrar retansiyonu",
+"sırt ağrısı",
+"epidural apse",
+"metastaz"
+],
+"ref": "NICE NG234 2023, IDSA vertebral osteomyelitis 2015"
+},
+{
+"id": "114",
+"sp": "neuro",
+"t": "Kafa içi basınç artışı ve herniasyon",
+"s": "Kapanan bilinç, dilate pupil, postür alma",
+"sev": "max",
+"k": [
+[
+"Baş 30°",
+"boyun düz, ilk adım"
+],
+[
+"0,5-1 g/kg",
+"mannitol"
+],
+[
+"PaCO2 30-35",
+"yalnızca köprü olarak"
+]
+],
+"ask": [
+"15 dk'da bir Glasgow ve pupiller",
+"Hava yolu güvene alınır alınmaz BT",
+"Sodyum, osmolalite, kan şekeri, kan gazı",
+"Koagülasyon ve antikoagülanlar"
+],
+"pearl": "Hipertansiyon ve düzensiz solunumla bradikardi: zaten herniye oluyor.",
+"steps": [
+{
+"h": "Basit önlemler",
+"d": [],
+"n": "Baş 30°, boyun orta hatta, boyunluk ve tüp bağını gevşet. SpO2 ≥ %94, sistolik ≥ 110 mmHg."
+},
+{
+"h": "Hava yolu, Glasgow ≤ 8",
+"d": [
+"Propofol · 1-2 mg/kg IV",
+"Roküronyum · 1,2 mg/kg IV"
+],
+"n": "TA düşükse: propofol yerine ketamin 1-2 mg/kg IV. Hipotansiyondan kaçın."
+},
+{
+"h": "Osmotik tedavi, birini seç",
+"d": [
+"%20 mannitol · 0,5-1 g/kg IV",
+"%3 NaCl · 250 ml IV",
+"%23,4 NaCl · 30 ml IV"
+],
+"n": "10-20 dk'da. %23,4 yalnızca santral yoldan. Hipotansifse hipertonik salin kullan."
+},
+{
+"h": "Pupil hâlâ dilate",
+"d": [],
+"n": "Yalnızca ameliyata giderken PaCO2 30-35 mmHg olacak şekilde hiperventile et."
+},
+{
+"h": "Tümör ödemi",
+"d": [
+"Deksametazon · 10 mg IV"
+],
+"n": "Sonra 6 saatte bir 4 mg. İnme, kanama veya travmada verme."
+}
+],
+"warn": [
+"BT'den önce lomber ponksiyon",
+"Hipotonik veya dekstrozlu sıvı",
+"Uzun süreli hiperventilasyon: iskemi yapar",
+"Nitroprussid veya Cushing refleksindeki TA'yı düşürmek"
+],
+"call": [
+"Herhangi bir herniasyon bulgusu → BT raporundan bile önce, hemen beyin cerrahisi",
+"Hidrosefali → ventriküler drenaj"
+],
+"out": [
+"Her dozdan sonra pupiller yeniden kontrol edildi",
+"Sodyum 155-160 mEq/L altında",
+"OAB ≥ 80 mmHg",
+"Mannitolden sonra sondayla idrar takibi"
+],
+"kw": [
+"herniasyon",
+"anizokori",
+"Cushing refleksi",
+"kafa içi basınç artışı",
+"koma"
+],
+"ref": "Neurocritical Care Society ENLS, Brain Trauma Foundation 2016"
+},
+{
+"id": "115",
+"sp": "neuro",
+"t": "Nedeni bilinmeyen koma",
+"s": "Belirgin neden olmadan Glasgow ≤ 8",
+"sev": "max",
+"k": [
+[
+"Kan şekeri",
+"ilk dakikada"
+],
+[
+"Pupiller",
+"yapısal mı toksik mi?"
+],
+[
+"Baziler",
+"atlanan inme"
+]
+],
+"ask": [
+"Yatak başı kan şekeri",
+"Pupiller, göz pozisyonu, iki tarafın yanıtı",
+"CO ve laktatlı kan gazı, sodyum, kalsiyum, amonyak",
+"EKG: QRS ve QT",
+"BT ve BT anjiyografi"
+],
+"pearl": "Normal BT: baziler arter, nonkonvülsif nöbet, zehir, enfeksiyon.",
+"steps": [
+{
+"h": "ABC ve boyun",
+"d": [],
+"n": "Oksijen, vücut ısısı, travma olasıysa boyunluk."
+},
+{
+"h": "Şimdi geri çevrilebilecekler",
+"d": [
+"Dekstroz · 25 g IV",
+"Nalokson · 0,04-0,4 mg IV",
+"Tiamin · 200 mg IV"
+],
+"n": "60 mg/dL (3,3 mmol/L) altındaysa dekstroz. Solunum yavaşsa 2-3 dk'da bir nalokson. Tiamin 100 ml içinde 30 dk'da."
+},
+{
+"h": "Hava yolunu korumuyor",
+"d": [
+"Ketamin · 1-2 mg/kg IV",
+"Roküronyum · 1,2 mg/kg IV"
+],
+"n": "Paralizden önce nörolojik muayeneyi kaydet."
+},
+{
+"h": "Ateş veya açıklama yok",
+"d": [
+"Seftriakson · 2 g IV",
+"Vankomisin · 25-30 mg/kg IV",
+"Asiklovir · 10 mg/kg IV"
+],
+"n": "Önce deksametazon 10 mg IV. Seftriakson 30 dk'da, asiklovir 1 saatte, vankomisin 15 mg/dk veya daha yavaş. 50 yaş üstü: ampisilin 2 g IV ekle."
+},
+{
+"h": "Göz deviasyonu veya hafif seğirme",
+"d": [
+"Lorazepam · 4 mg IV"
+],
+"n": "2 dk'da. Status gibi tedavi et, EEG iste."
+}
+],
+"warn": [
+"Test amaçlı flumazenil: nöbet",
+"BT veya kan şekeri olmadan alkole bağlamak",
+"Hava yolu korunmadan BT",
+"Beyin sapı bulgusunda BT anjiyografi çekmemek"
+],
+"call": [
+"Baziler tıkanıklık → trombektomi merkezi",
+"Kitle veya herniasyon → beyin cerrahisi",
+"Neden bulunamadı → YBÜ, ponksiyon, EEG"
+],
+"out": [
+"15 dk'da bir Glasgow ve pupiller",
+"Öykü: ilaçlar, son iyi görülme",
+"Neden veya plan yazıldı"
+],
+"kw": [
+"bilinçsiz, bilinç kapalı",
+"yanıtsız",
+"düşük Glasgow",
+"stupor",
+"zehirlenme"
+],
+"ref": "Neurocritical Care Society ENLS coma, IDSA meningitis 2004"
+},
+{
+"id": "116",
+"sp": "neuro",
+"t": "Bell paralizisi",
+"s": "Alın dahil yüzün tüm yarısı",
+"sev": "mod",
+"k": [
+[
+"Alın",
+"etkilenmiş: periferik"
+],
+[
+"72 saat",
+"steroide başlamak için"
+],
+[
+"Göz",
+"kaybedilen odur"
+]
+],
+"ask": [
+"Alnını kırıştırıp gözünü kapatabiliyor mu?",
+"Yürüyüş dahil nörolojik muayenenin geri kalanı",
+"Vezikül için kulak ve damağa bak",
+"Diyabetikse kan şekeri",
+"Başlangıç: aylar değil, saatler içinde"
+],
+"pearl": "Alın korunmuşsa aksi kanıtlanana kadar inmedir.",
+"steps": [
+{
+"h": "Periferik ve izole olduğunu doğrula",
+"d": [],
+"n": "Ekstremite güçsüzlüğü, diplopi, vertigo veya dizartri: inme protokolü."
+},
+{
+"h": "72 saat içinde steroid",
+"d": [
+"Prednizolon · günde 60 mg PO"
+],
+"n": "5 gün, sonra günde 10 mg azalt (toplam 10 gün). Alternatif: prednizolon 10 gün günde 50 mg PO."
+},
+{
+"h": "Ağır veya tam paralizi: antiviral ekle",
+"d": [
+"Valasiklovir · 8 saatte bir 1 g PO"
+],
+"n": "7 gün. Asla tek başına değil. Böbrek yetmezliğinde ayarla."
+},
+{
+"h": "Vezikül veya şiddetli kulak ağrısı (Ramsay Hunt)",
+"d": [
+"Valasiklovir · 8 saatte bir 1 g PO",
+"Prednizolon · günde 60 mg PO"
+],
+"n": "7-10 gün, KBB kontrolü."
+},
+{
+"h": "Gözü koru",
+"d": [],
+"n": "Gündüz 1-2 saatte bir suni gözyaşı, gece pomad ve bant, dışarıda gözlük."
+}
+],
+"warn": [
+"Göz korumasını atlamak: kornea ülseri",
+"Steroidsiz antiviral",
+"Diyabetikte steroid altında kan şekerine bakmamak",
+"Yavaş ilerleyen veya bilateral paraliziye Bell demek"
+],
+"call": [
+"Kırmızı veya ağrılı göz → 24 saatte göz hastalıkları",
+"Bilateral, tekrarlayan veya başka sinirlerle → nöroloji"
+],
+"out": [
+"Muayenenin geri kalanı normal",
+"Göz talimatları verildi ve anlaşıldı",
+"1-2 haftada kontrol",
+"3 ayda düzelme yok → uzman"
+],
+"kw": [
+"yüz felci, fasiyal paralizi",
+"yüzde kayma",
+"gözünü kapatamıyor",
+"Ramsay Hunt",
+"ağız kayması"
+],
+"ref": "AAO-HNS Bell's palsy 2013, AAN 2012"
+},
+{
+"id": "117",
+"sp": "psiq",
+"t": "Ajite hasta",
+"s": "Kendisi veya başkaları için tehlike, sözle yatışmıyor",
+"sev": "high",
+"k": [
+[
+"5 dk",
+"önce konuşmayı dene"
+],
+[
+"Kan şekeri",
+"ve SpO2: her zaman"
+],
+[
+"15 dk",
+"her dozu yeniden değerlendir"
+]
+],
+"ask": [
+"En kısa sürede kan şekeri, SpO2, vücut ısısı, nabız",
+"Tıbbi mi? Ateş, dezoryantasyon, anormal vital bulgular, öyküsüz 45 yaş üstü",
+"Alkol, uyarıcı, yoksunluk",
+"Sakinleşince EKG: QTc"
+],
+"pearl": "Psikiyatrik öykü yok: aksi kanıtlanana kadar tıbbi.",
+"steps": [
+{
+"h": "Sözle yatıştır",
+"d": [],
+"n": "Tek kişi konuşur, iki kol boyu mesafe, çıkış açık, seçenek sun. Güvenlik göz önünde değil."
+},
+{
+"h": "Oral ilacı kabul ediyor",
+"d": [
+"Lorazepam · 1-2 mg PO",
+"Olanzapin · 10 mg PO"
+],
+"n": "Birini seç. Lorazepam: yoksunluk veya uyarıcı. Olanzapin: psikoz."
+},
+{
+"h": "Reddediyor: intramüsküler, birini seç",
+"d": [
+"Droperidol · 5 mg IM + midazolam · 5 mg IM",
+"Haloperidol · 5 mg IM + midazolam · 5 mg IM",
+"Olanzapin · tek başına 10 mg IM"
+],
+"n": "Gerekirse 15-20 dk sonra bir kez tekrarla (olanzapin: 2 saat sonra). 65 yaş üstü veya kırılgan: yarı doz veya daha az."
+},
+{
+"h": "Yakın yaşamsal tehlike",
+"d": [
+"Ketamin · 4 mg/kg IM",
+"Ketamin · 1 mg/kg IV"
+],
+"n": "IV: 1-2 dk'da. Yalnızca entübasyona hazırsan."
+},
+{
+"h": "Her sedasyondan sonra",
+"d": [],
+"n": "Yan yatır, SpO2 ve kapnografi, 5-15 dk'da bir TA, tespitleri erken çıkar."
+}
+],
+"warn": [
+"Yüzüstü tespit veya göğse baskı: öldürür",
+"Parenteral benzodiazepin veya alkolle IM olanzapin: kardiyorespiratuvar arrest",
+"Sarhoş hastada monitörsüz benzodiazepin",
+"Nedeni hiç aramamak"
+],
+"call": [
+"Vücut ısısı 39 °C üstü, rijidite veya derin sedasyon → YBÜ",
+"Tıbbi neden dışlandı → psikiyatri"
+],
+"out": [
+"Kan şekeri, vücut ısısı ve EKG yapıldı",
+"Tespit saati ve gerekçesi kaydedildi",
+"Sedatizeyken sürekli monitörizasyon"
+],
+"kw": [
+"agresif",
+"saldırgan",
+"ajitasyon",
+"eksitasyon, taşkın",
+"fiziksel tespit",
+"sedasyon"
+],
+"ref": "ACEP severe agitation 2023, Project BETA 2012"
+},
+{
+"id": "118",
+"sp": "psiq",
+"t": "Yaşlı hastada deliryum",
+"s": "Dikkat bozukluğuyla akut, dalgalı konfüzyon",
+"sev": "high",
+"k": [
+[
+"4AT ≥ 4",
+"olası deliryum"
+],
+[
+"Saatler-günler",
+"başlangıç, ve dalgalanır"
+],
+[
+"Neden",
+"tedavinin kendisidir"
+]
+],
+"ask": [
+"Kan şekeri, SpO2, vücut ısısı, mesane ve rektum",
+"İlaç listesi: antikolinerjik, benzodiazepin, opioid",
+"Sodyum, kalsiyum, kreatinin, hemogram, semptom varsa idrar",
+"EKG, akciğer grafisi. Düşme, antikoagülan veya defisit varsa BT"
+],
+"pearl": "Sessiz, uykulu hasta da deliryumdadır ve prognozu en kötü olandır.",
+"steps": [
+{
+"h": "Nedeni ara ve tedavi et",
+"d": [],
+"n": "Enfeksiyon, retansiyon, kabızlık, ağrı, hipoksi, infarktüs, ilaç, yoksunluk."
+},
+{
+"h": "Önce ağrıyı tedavi et",
+"d": [
+"Parasetamol · 1 g PO"
+],
+"n": "8 saatte bir, maks 3 g/gün. 50 kg altındaysa: doz başına 15 mg/kg."
+},
+{
+"h": "İlaçsız",
+"d": [],
+"n": "Gözlük, işitme cihazı, aile, gündüz ışığı, yürütme, su; damar yolu ve sondaları çıkar."
+},
+{
+"h": "Yalnızca tehlike veya belirgin sıkıntı varsa",
+"d": [
+"Haloperidol · 0,5 mg PO veya IM",
+"Olanzapin · 2,5 mg PO"
+],
+"n": "Birini seç. 30-60 dk sonra tekrarlanabilir. Önce EKG."
+},
+{
+"h": "Parkinson veya Lewy cisimcikli demans",
+"d": [
+"Ketiapin · 12,5-25 mg PO"
+],
+"n": "Asla haloperidol değil."
+}
+],
+"warn": [
+"Yaşlı hastada haloperidol 5 mg",
+"Alkol veya sedatif yoksunluğu dışında benzodiazepin",
+"Asemptomatik bakteriüriyi neden sayıp tedavi etmek",
+"Kolaylık için fiziksel tespit veya sonda"
+],
+"call": [
+"Sepsis, defisit veya düşen Glasgow → resüsitasyon alanı, BT",
+"Neden bilinmiyor → yatır, geriatri veya iç hastalıkları"
+],
+"out": [
+"Neden yazıldı",
+"Mesane kontrol edildi ve ağrı tedavi edildi",
+"QTc 500 ms altında",
+"Aile bilgilendirildi: demans değil"
+],
+"kw": [
+"konfüzyon, kafa karışıklığı",
+"dezoryantasyon",
+"yaşlı",
+"gün batımı sendromu",
+"hipoaktif",
+"ajitasyon"
+],
+"ref": "NICE CG103, SIGN 157"
+},
+{
+"id": "119",
+"sp": "psiq",
+"t": "Akut psikoz",
+"s": "Bilinç açıkken sanrı veya varsanı",
+"sev": "high",
+"k": [
+[
+"Önce organik",
+"ilk atak veya 40 yaş üstüyse"
+],
+[
+"Sesler",
+"sor: emir veriyorlar mı?"
+],
+[
+"QTc",
+"antipsikotikten önce"
+]
+],
+"ask": [
+"Vital bulgular, vücut ısısı, kan şekeri",
+"Yönelim ve dikkat: bozuksa deliryumdur",
+"Madde, steroid, dopaminerjik, yoksunluk",
+"Nörolojik muayene. Atipik özellikli ilk atakta BT",
+"Gebelik testi, EKG, elektrolitler, TSH"
+],
+"pearl": "Dalgalı dikkatle görsel varsanı tıbbi nedene işaret eder.",
+"steps": [
+{
+"h": "Güvenli oda",
+"d": [],
+"n": "Eşyaları kaldır, iki personel, kısa cümleler, sanrıyla tartışma."
+},
+{
+"h": "Oral tedaviyi kabul ediyor, birini seç",
+"d": [
+"Olanzapin · 10 mg PO",
+"Risperidon · 2 mg PO"
+],
+"n": "İlk atak: yarı dozla başla. Çok anksiyözse lorazepam 1-2 mg PO."
+},
+{
+"h": "Reddediyor ve risk var",
+"d": [
+"Haloperidol · 5 mg IM",
+"Lorazepam · 2 mg IM"
+],
+"n": "İkisi birlikte. Alternatif: tek başına olanzapin 10 mg IM. 15-30 dk'da yeniden değerlendir."
+},
+{
+"h": "Mutizm, rijidite, postür koruma: katatoni",
+"d": [
+"Lorazepam · 1-2 mg IV"
+],
+"n": "2 dk'da yavaş. 10-30 dk'da düzelme tanıyı destekler. Antipsikotikleri kes."
+}
+],
+"warn": [
+"Vücut ısısı, kan şekeri ve dikkat bakılmadan psikiyatrik demek",
+"Otoimmün ensefaliti atlamak: genç, nöbet, anormal hareketler",
+"İntiharı ve zarar verme emirlerini sormadan taburcu etmek",
+"Katatonide antipsikotik: malign sendromu tetikleyebilir"
+],
+"call": [
+"Kendine veya başkalarına risk ya da ilk atak → taburculuktan önce psikiyatri",
+"Ateş, nöbet veya dalgalı bilinç → dahili yatış, lomber ponksiyon"
+],
+"out": [
+"İntihar ve şiddet riski yazıldı",
+"EKG ve kan şekeri değerlendirildi",
+"Sorumlu erişkin yanında",
+"Haloperidolden sonra distoni arandı"
+],
+"kw": [
+"varsanı, halüsinasyon",
+"sanrı, hezeyan",
+"ses duyma",
+"paranoya",
+"şizofreni",
+"mani"
+],
+"ref": "NICE CG178, ACEP adult psychiatric patient 2017"
+},
+{
+"id": "120",
+"sp": "psiq",
+"t": "İntihar riski",
+"s": "Girişim, plan veya ölüm düşünceleri",
+"sev": "high",
+"k": [
+[
+"Doğrudan sor",
+"fikri aklına sokmaz"
+],
+[
+"Asla yalnız değil",
+"değerlendirilene kadar"
+],
+[
+"Parasetamol",
+"her zehirlenmede düzey"
+]
+],
+"ask": [
+"Düşünce, plan, araç, niyet, önceki girişimler",
+"Ne aldı, ne kadar, saat kaçta",
+"Parasetamol düzeyi, EKG, kan şekeri, gebelik testi",
+"Alkol, psikoz, kiminle yaşıyor"
+],
+"pearl": "Yöntemin öldürücülüğü niyeti ölçmez: ne olmasını beklediğini sor.",
+"steps": [
+{
+"h": "Önce beden",
+"d": [],
+"n": "Zehirlenmeyi, yarayı veya asıyı tedavi et. Zehirlenmiş hasta protokolüne bak."
+},
+{
+"h": "Sürekli gözlem",
+"d": [],
+"n": "Bir kişi görevlendir. İlaç, kemer, kesici ve ipleri uzaklaştır."
+},
+{
+"h": "Yalnız ve ayıkken konuş",
+"d": [],
+"n": "Yapılandırılmış araç kullan (C-SSRS), sonra aileyle görüş."
+},
+{
+"h": "Şiddetli sıkıntı",
+"d": [
+"Lorazepam · 1 mg PO"
+],
+"n": "Tek doz. İntoksike veya sedatizeyse verme."
+},
+{
+"h": "Eve gitmesi güvenliyse",
+"d": [],
+"n": "Yazılı güvenlik planı, araçlar uzaklaştırıldı, yanında biri var, 7 gün içinde randevu."
+}
+],
+"warn": [
+"Taburculukta ölçeğe veya zarar vermeme sözleşmesine güvenmek",
+"Hâlâ intoksikeyken değerlendirmek",
+"Tam kutu trisiklikle veya ateşli silahı sormadan taburcu etmek",
+"Dikkat çekmek için: pek çok ölümden önce söylenen cümle"
+],
+"call": [
+"Niyetli plan, şiddetli yöntem, psikoz veya desteksizlik → psikiyatri ve yatış",
+"Parasetamol, trisiklik, kalsiyum blokeri veya beta bloker almış → toksikoloji"
+],
+"out": [
+"Tıbbi açıdan uygun",
+"Risk ve gerekçe yazıldı",
+"Refakatçi ve araçlar ele alındı",
+"Tarih ve saatiyle randevu"
+],
+"kw": [
+"intihar düşüncesi, özkıyım",
+"kendine zarar verme",
+"zehirlenme",
+"depresyon",
+"intihar girişimi"
+],
+"ref": "NICE NG225 2022, ACEP adult psychiatric patient 2017"
+},
+{
+"id": "121",
+"sp": "psiq",
+"t": "Panik atak",
+"s": "10 dk içinde doruğa çıkan korku, tetkikler normal",
+"sev": "mod",
+"k": [
+[
+"10 dk",
+"doruğa"
+],
+[
+"EKG",
+"her hastada"
+],
+[
+"Dışlama",
+"tanı böyle konur"
+]
+],
+"ask": [
+"EKG, SpO2, vücut ısısı, solunum sayısı",
+"Kan şekeri",
+"Pulmoner emboli, koroner hastalık, astım riski",
+"Madde, kafein, alkol yoksunluğu, tiroid",
+"Göğüs ağrısı ve risk faktörü varsa troponin"
+],
+"pearl": "Panikte SpO2 normaldir: düşükse başka neden ara.",
+"steps": [
+{
+"h": "Önce öldüreni dışla",
+"d": [],
+"n": "Emboli, infarktüs, aritmi, astım, hipoglisemi, yoksunluk."
+},
+{
+"h": "Sakinleştir ve solunumu yavaşlat",
+"d": [],
+"n": "Sessiz ortam. Burundan 4 sn al, ağızdan 6 sn ver, hekimle birlikte."
+},
+{
+"h": "Olanı açıkla",
+"d": [],
+"n": "Semptomlar gerçektir, 20-30 dk'da geçer, ölüme veya deliliğe yol açmaz."
+},
+{
+"h": "Yatışmıyor",
+"d": [
+"Lorazepam · 1 mg PO"
+],
+"n": "Tek doz, yaşlıda 0,5 mg. Alternatif: diazepam 5 mg PO."
+},
+{
+"h": "Taburcu ederken",
+"d": [],
+"n": "Bilişsel davranışçı terapiye yönlendir; tekrarlıyorsa aile hekiminden SSRI."
+}
+],
+"warn": [
+"Kese kâğıdına solutmak: hipoksi",
+"Düzelmeyen taşikardide panik tanısı koymak",
+"Bir kutu benzodiazepinle taburcu etmek",
+"40 yaş üstünde ilk atak: aksi gösterilene kadar tıbbi"
+],
+"call": [
+"Anormal EKG, SpO2 %95 altı veya senkop → tıbbi araştırma",
+"İntihar düşüncesi → psikiyatri"
+],
+"out": [
+"Vital bulgular normale döndü",
+"EKG normal ve imzalı",
+"İntihar ve alkol soruldu",
+"Takip ayarlandı"
+],
+"kw": [
+"anksiyete, kaygı",
+"çarpıntı",
+"hiperventilasyon",
+"karıncalanma",
+"ölüm korkusu",
+"göğüste sıkışma"
+],
+"ref": "NICE CG113"
+},
+{
+"id": "122",
+"sp": "psiq",
+"t": "Akut distoni",
+"s": "Antipsikotik veya antiemetik sonrası ani ağrılı spazm",
+"sev": "mod",
+"k": [
+[
+"< 5 gün",
+"ilaçtan sonra, genelde saatler"
+],
+[
+"10-20 dk",
+"IV yanıt süresi"
+],
+[
+"Stridor",
+"laringeal: acil"
+]
+],
+"ask": [
+"Son günlerde haloperidol, metoklopramid, droperidol, proklorperazin",
+"Bilinç açık, yönelim tam mı? Distonide evet",
+"Stridor, ses, SpO2",
+"Vücut ısısı ve rijidite: malign sendrom mu?"
+],
+"pearl": "Antikolinerjikle geçerse tanı doğrulanır.",
+"steps": [
+{
+"h": "Hava yolu",
+"d": [],
+"n": "Stridor veya düşük SpO2: oksijen, hemen IV tedavi ve hava yolu ekibi."
+},
+{
+"h": "Antikolinerjik, birini seç",
+"d": [
+"Difenhidramin · 25-50 mg IV",
+"Benztropin · 1-2 mg IV",
+"Biperiden · 2,5-5 mg IV"
+],
+"n": "IV 2-5 dk'da veya IM. Tam düzelmezse 15-30 dk sonra bir kez tekrarla."
+},
+{
+"h": "Düzelmiyor",
+"d": [
+"Diazepam · 5 mg IV"
+],
+"n": "2 dk'da yavaş. Tetanoz, nöbet, düşük kalsiyum, striknini yeniden düşün."
+},
+{
+"h": "Nüksü önle, birini seç",
+"d": [
+"Biperiden · 12 saatte bir 2 mg PO",
+"Benztropin · 12 saatte bir 1-2 mg PO"
+],
+"n": "2-3 gün: sorumlu ilacın etkisi enjeksiyondan uzun sürer."
+},
+{
+"h": "Sorumlu ilacı kes",
+"d": [],
+"n": "Dosyaya yaz ve adını hastaya söyle."
+}
+],
+"warn": [
+"İlaç sormadan histeri, nöbet veya tetanoz tanısı koymak",
+"2-3 günlük oral tedavi vermeden taburcu etmek",
+"Bulantıya yeniden metoklopramid vermek",
+"Kapalı açılı glokom veya idrar retansiyonunda dikkatsizce antikolinerjik"
+],
+"call": [
+"Laringeal spazm → resüsitasyon alanı",
+"Ateş, rijidite veya konfüzyon → malign sendrom protokolü"
+],
+"out": [
+"1-2 saattir semptomsuz",
+"Oral ilaç verildi",
+"Sorumlu ilaç advers reaksiyon olarak kaydedildi",
+"Araç kullanmayacak: sedasyon"
+],
+"kw": [
+"tortikolis",
+"okülojirik kriz",
+"trismus",
+"boyun tutulması",
+"dil protrüzyonu",
+"metoklopramid"
+],
+"ref": "Goldfrank's Toxicologic Emergencies; StatPearls Dystonic Reactions"
+},
+{
+"id": "123",
+"sp": "psiq",
+"t": "Nöroleptik malign sendrom",
+"s": "Antipsikotik altında ateş, kurşun boru rijiditesi ve konfüzyon",
+"sev": "max",
+"k": [
+[
+"Günler",
+"içinde başlar, saatler değil"
+],
+[
+"CK > 1000",
+"ünite/L, tipik"
+],
+[
+"Kes",
+"antipsikotiği bugün"
+]
+],
+"ask": [
+"Kor ısı",
+"CK, kreatinin, potasyum, kalsiyum, kan gazı",
+"Lökosit, kültürler, enfeksiyon olasıysa lomber ponksiyon",
+"Doz değişikliği, depo enjeksiyon, kesilen levodopa?",
+"EKG"
+],
+"pearl": "Yavaş, rijit, refleksler azalmış: malign. Hızlı, tremor, klonus: serotonin.",
+"steps": [
+{
+"h": "Tetikleyiciyi kes",
+"d": [],
+"n": "Metoklopramid dahil tüm dopamin blokerleri. Levodopa kesildiyse yeniden başla."
+},
+{
+"h": "Soğut ve hidrate et",
+"d": [
+"%0,9 NaCl · 1-2 L IV"
+],
+"n": "İlk saatlerde, sonra CK yüksekse idrar 1-2 ml/kg/sa. 38,5 °C altına kadar aktif soğutma."
+},
+{
+"h": "Rijidite ve ajitasyon",
+"d": [
+"Lorazepam · 1-2 mg IV"
+],
+"n": "2 dk'da, 4-6 saatte bir."
+},
+{
+"h": "Orta-ağır",
+"d": [
+"Bromokriptin · 8 saatte bir 2,5 mg sondadan veya PO",
+"Dantrolen · 1-2,5 mg/kg IV"
+],
+"n": "Dantrolen: her 20 mg flakon 60 ml steril suda, hızlı puşe. Sonra 6 saatte bir 1 mg/kg, maks 10 mg/kg/gün."
+},
+{
+"h": "41 °C üstü veya soluyamıyor",
+"d": [
+"Roküronyum · 1,2 mg/kg IV"
+],
+"n": "Entübe et ve paralize et. Süksinilkolinden kaçın: hiperkalemi."
+}
+],
+"warn": [
+"Ajitasyon için daha çok haloperidol",
+"Fiziksel soğutma yerine parasetamol",
+"Ateşli rijit hastada CK bakmamak",
+"Serotonin sendromu olasıyken bromokriptin"
+],
+"call": [
+"Her vaka → YBÜ",
+"Anüri, potasyum ≥ 6 mEq/L veya dirençli asidoz → diyaliz"
+],
+"out": [
+"15-30 dk'da bir vücut ısısı",
+"6-12 saatte bir CK, kreatinin ve potasyum",
+"Tromboprofilaksi",
+"En az 2 hafta antipsikotik yok"
+],
+"kw": [
+"NMS",
+"rijidite",
+"hipertermi",
+"yüksek CK",
+"haloperidol",
+"konfüzyon, kafa karışıklığı"
+],
+"ref": "Goldfrank's Toxicologic Emergencies, Berman 2011"
+},
+{
+"id": "124",
+"sp": "psiq",
+"t": "Serotonin sendromu",
+"s": "Serotonerjik ilaç sonrası klonus, tremor ve ajitasyon",
+"sev": "high",
+"k": [
+[
+"Klonus",
+"anahtar bulgu, ayak bileğine bak"
+],
+[
+"< 24 saat",
+"ilaç veya doz değişikliğinden sonra"
+],
+[
+"41 °C",
+"entübe et ve paralize et"
+]
+],
+"ask": [
+"Uyarılabilir, spontan veya oküler klonus (Hunter kriterleri)",
+"SSRI, MAO inhibitörü, tramadol, linezolid, MDMA, metilen mavisi",
+"Kor ısı",
+"CK, kreatinin, potasyum, kan gazı",
+"EKG: QRS ve QT"
+],
+"pearl": "Klonus ve ishalle birlikte bacaklarda koldan fazla rijidite: serotonin.",
+"steps": [
+{
+"h": "Tüm serotonerjik ilaçları kes",
+"d": [],
+"n": "Hafif vakaların çoğu yalnızca bununla 24 saatte geçer."
+},
+{
+"h": "Ajitasyon, tremor, yüksek TA",
+"d": [
+"Diazepam · 5-10 mg IV"
+],
+"n": "2-5 dk'da, etki görülene kadar 10 dk'da bir tekrarla. Alternatif: lorazepam 2 mg IV."
+},
+{
+"h": "Orta veya yanıtsız",
+"d": [
+"Siproheptadin · 12 mg PO veya sondadan"
+],
+"n": "Sonra düzelene kadar 2 saatte bir 2 mg, ardından 6 saatte bir 8 mg. Maks 32 mg/gün."
+},
+{
+"h": "Hipotansiyon",
+"d": [
+"Noradrenalin · 0,05-0,1 mcg/kg/dk IV"
+],
+"n": "250 ml %5 dekstroz içinde 8 mg (32 mcg/ml). MAO inhibitörü alıyorsa: asla dopamin değil."
+},
+{
+"h": "41 °C üstü veya ağır rijidite",
+"d": [
+"Roküronyum · 1,2 mg/kg IV"
+],
+"n": "Entübe et, paralize et ve aktif soğut. Isı kastan gelir."
+}
+],
+"warn": [
+"Ağrı veya sedasyon için fentanil, tramadol ya da meperidin",
+"Fiziksel tespit: ısıyı ve laktatı artırır",
+"Ateşe parasetamol: işe yaramaz",
+"Hiperkalemi veya rabdomiyolizde süksinilkolin"
+],
+"call": [
+"Vücut ısısı 38,5 °C üstü, rijidite veya anstabil → YBÜ",
+"Malign sendromla karışıyorsa → toksikoloji"
+],
+"out": [
+"Klonus kayboluyor",
+"Vücut ısısı ve CK tekrarlandı",
+"Hafifse ≥ 6 saat, ortaysa 24 saat gözle",
+"Etkileşim kaydedildi"
+],
+"kw": [
+"serotonin toksisitesi",
+"klonus",
+"tremor, titreme",
+"hiperrefleksi",
+"SSRI",
+"MDMA, ekstazi",
+"ishal"
+],
+"ref": "Hunter criteria 2003, Boyer NEJM 2005"
+}
+]

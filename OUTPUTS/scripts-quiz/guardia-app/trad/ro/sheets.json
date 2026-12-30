@@ -1,0 +1,795 @@
+[
+{
+"id": "h01",
+"t": "Durere toracică, risc mic",
+"sp": "cardio",
+"orders": [
+"Dietă: nimic per os până la a doua troponină, apoi regim ușor",
+"Monitorizare: EKG continuu, TA și SpO2. Repetă EKG în 12 derivații la 1 h, 3 h și la orice durere nouă",
+"Acces i.v.: cateter periferic închis",
+"Aspirină · 300 mg mestecat · p.o. · doză unică, dacă nu are alergie sau sângerare activă",
+"Paracetamol · 1 g · p.o. · la 8 h dacă durerea e parietală",
+"Analize: troponină înalt sensibilă la 0 și 1-3 h, hemogramă, creatinină, ionogramă, glicemie",
+"Imagistică: radiografie toracică",
+"Scorul HEART la finalul supravegherii: ___ puncte",
+"Sună-mă dacă: durere nouă, modificare ST, troponină pozitivă, TAs < 100 sau > 180 mmHg, puls < 50 sau > 110/min"
+],
+"discharge": [
+"Diagnostic: durere toracică, risc mic de sindrom coronarian acut. Scor HEART ___",
+"Ce s-a făcut: ___ EKG-uri și ___ troponine, fără semne de infarct. Radiografie toracică: ___",
+"Tratament acasă: paracetamol 1 g la 8 h dacă aveți dureri, timp de ___ zile. Continuați medicamentele obișnuite",
+"Nu fumați. Evitați efortul intens până la control",
+"Reveniți imediat dacă: durerea reapare și durează peste 10 minute, se întinde spre braț, mandibulă sau spate ori apare cu transpirații, lipsă de aer sau leșin",
+"Control: medic de familie sau cardiolog în ___ zile (ideal în cel mult 14). Luați cu dumneavoastră acest bilet și EKG-urile"
+],
+"card": "001"
+},
+{
+"id": "h02",
+"t": "Fibrilație atrială cu alură rapidă, stabilă",
+"sp": "cardio",
+"orders": [
+"Dietă: regim ușor dacă nu se planifică cardioversie, altfel nimic per os",
+"Monitorizare: EKG continuu, TA la 15 min timp de 1 h, apoi din oră în oră. Țintă în repaus < 110/min",
+"Acces i.v.: o linie periferică",
+"Metoprolol · 5 mg · i.v. lent în 2 min · se poate repeta la 5 min, maximum 15 mg. Nu în insuficiență cardiacă acută, astm activ sau preexcitație",
+"Dacă betablocantul e contraindicat și fracția de ejecție > 40%: diltiazem · 0,25 mg/kg · i.v. în 2 min · o dată, a doua doză 0,35 mg/kg după 15 min. Niciodată în preexcitație sau împreună cu betablocant i.v.",
+"Apoi, dacă betablocantul nu e contraindicat: metoprolol tartrat · 25-50 mg · p.o. · la 12 h",
+"Apixaban · 5 mg · p.o. · la 12 h dacă e indicat după riscul de AVC. 2,5 mg dacă are două din: vârsta ≥ 80, greutate ≤ 60 kg, creatinină ≥ 1,5 mg/dl [133 mcmol/l]. Nu la proteză mecanică sau stenoză mitrală moderată-severă: warfarină",
+"Analize: potasiu, magneziu, creatinină, hemogramă, funcție tiroidiană, INR. Troponină dacă are durere toracică sau ischemie pe EKG",
+"Sună-mă dacă: TAs < 100 mmHg, durere toracică, dispnee, alură > 130 sau < 50/min, QRS larg"
+],
+"discharge": [
+"Diagnostic: fibrilație atrială cu puls rapid. Debut: ___. CHA2DS2-VASc ___",
+"Ce s-a făcut: EKG, analize de sânge și medicamente pentru rărirea pulsului. Puls la externare: ___ pe minut",
+"Tratament acasă: metoprolol ___ mg la 12 h",
+"Anticoagulant: ___, doza ___, la ___ h. Nu săriți doze și nu îl opriți din proprie inițiativă. Evitați ibuprofenul și medicamentele similare",
+"Reveniți imediat dacă: apare slăbiciune la față, braț sau picior, vorbiți greu, aveți durere în piept, leșin, lipsă de aer, scaune negre sau o sângerare care nu se oprește",
+"Control: cardiolog în ___ zile (ideal 7-10), cu ecocardiografie"
+],
+"card": "006"
+},
+{
+"id": "h03",
+"t": "Tensiune foarte mare fără afectare de organ",
+"sp": "cardio",
+"orders": [
+"Dietă: hiposodată",
+"Activitate: cameră liniștită, în șezut, 30 min. Apoi repetă TA la ambele brațe cu manșeta potrivită",
+"Monitorizare: TA la 30 min, de 3 ori. Nu necesită monitorizare continuă",
+"Acces i.v.: nu este necesar",
+"Întâi: tratează durerea, anxietatea, retenția de urină sau sevrajul",
+"Dacă a uitat medicația obișnuită: dă acum doza obișnuită, p.o.",
+"Fără tratament și cu control nesigur: amlodipină · 5 mg · p.o. · o dată pe zi. Nu folosi medicamente i.v. rapide sau nifedipină sublingual",
+"Investigații: EKG, creatinină, potasiu, sumar de urină dacă nu are recente. Test de sarcină dacă e posibilă",
+"Sună-mă dacă: cefalee cu confuzie, pierderea vederii, durere toracică, dispnee, deficit neurologic"
+],
+"discharge": [
+"Diagnostic: tensiune arterială mare fără afectare de organ. Prima TA ___ / ___, la externare ___ / ___",
+"Ce s-a făcut: consult, EKG și ___. Nu s-au găsit leziuni la creier, inimă sau rinichi",
+"Tratament acasă: ___ mg de ___ o dată pe zi, la aceeași oră. Nu îl opriți când vă simțiți bine",
+"Măsurați tensiunea în repaus o dată pe zi și notați-o. O valoare mare fără simptome nu este o urgență",
+"Reveniți imediat dacă: aveți durere în piept, lipsă de aer, durere de cap bruscă și puternică, pierderea vederii, confuzie sau slăbiciune la față, braț sau picior",
+"Control: medic de familie în ___ zile (ideal în cel mult 7) pentru ajustarea tratamentului"
+],
+"card": "016"
+},
+{
+"id": "h04",
+"t": "Sincopă vasovagală, risc mic",
+"sp": "cardio",
+"orders": [
+"Dietă: normală, lichide p.o. 500 ml acum",
+"Monitorizare: EKG continuu 2 h, funcții vitale la 30 min",
+"TA și puls culcat și după 1 și 3 min în picioare: ___",
+"Acces i.v.: doar dacă nu poate bea",
+"Dacă e deshidratat și nu poate bea: NaCl 0,9% · 500 ml · i.v. · în 30-60 min, o dată",
+"Investigații: EKG în 12 derivații, glicemie capilară, test de sarcină dacă e posibilă, hemoglobină dacă suspectezi sângerare",
+"Caută pe EKG: QT lung, bloc, preexcitație, aspect Brugada, hipertrofie, ischemie",
+"Caută leziuni de la cădere. La traumatism cranian aplică regula pentru CT",
+"Sună-mă dacă: sincopă nouă, puls < 45 sau > 120/min, TAs < 90 mmHg, durere toracică, dispnee, durere abdominală sau de spate"
+],
+"discharge": [
+"Diagnostic: sincopă vasovagală (leșin simplu)",
+"Ce s-a făcut: consult, EKG și glicemie. Nu s-au găsit semne de boală de inimă",
+"Tratament acasă: fără medicamente. Beți circa 2 litri de lichide pe zi, dacă nu aveți boală de inimă sau de rinichi. Ridicați-vă încet",
+"Dacă aveți amețeală, căldură sau transpirații: întindeți-vă imediat și ridicați picioarele sau așezați-vă, încrucișați și încordați picioarele",
+"Reveniți imediat dacă: leșinați la efort sau culcat, fără semne prevestitoare, cu durere în piept sau palpitații ori dacă vă răniți",
+"Nu conduceți până nu vi se spune că este sigur. Respectați regulile locale",
+"Control: medic de familie în ___ zile"
+],
+"card": "019"
+},
+{
+"id": "h05",
+"t": "Insuficiență cardiacă acută, stabilizată, internată",
+"sp": "cardio",
+"orders": [
+"Dietă: hiposodată. Lichide p.o.: ___ l pe zi",
+"Poziție: șezând la 45°. Greutate zilnică și bilanț hidric strict",
+"Monitorizare: EKG și SpO2 continuu, TA din oră în oră timp de 6 h, apoi la 4 h. Țintă SpO2 92-96% (88-92% la risc de hipercapnie)",
+"Acces i.v.: cateter periferic închis, fără lichide de întreținere",
+"Furosemid · 40 mg dacă nu lua diuretic sau de 1-2 ori doza orală zilnică obișnuită · i.v. · la 12 h. Dacă diureza < 100 ml/h în primele 6 h, dublează doza",
+"Enoxaparină · 40 mg · s.c. · la 24 h (20-30 mg după protocolul local dacă ClCr < 30 ml/min)",
+"Continuă betablocantul obișnuit, dacă nu e în șoc sau bradicardic. Fără AINS",
+"Analize: peptid natriuretic, troponină, creatinină, sodiu, potasiu acum. Repetă creatinina și ionograma la 24 h",
+"Investigații: EKG, radiografie toracică sau ecografie pulmonară, ecocardiografie în 48 h",
+"Sună-mă dacă: TAs < 90 mmHg, SpO2 < 90%, FR > 25/min, diureză < 50 ml/h, potasiu < 3,5 sau > 5,5 mEq/l"
+],
+"discharge": [
+"Diagnostic: insuficiență cardiacă acută. Cauză: ___. Fracție de ejecție ___ %",
+"Ce s-a făcut: diuretice, oxigen și ___. Greutate la externare: ___ kg",
+"Tratament acasă: furosemid ___ mg la ___ h. Alte medicamente: ___",
+"Cântăriți-vă în fiecare dimineață. Mâncați fără sare adăugată. Nu luați ibuprofen, diclofenac sau naproxen",
+"Reveniți imediat dacă: nu puteți respira culcat, vă treziți cu lipsă de aer, aveți durere în piept sau leșin",
+"Sunați medicul dacă: luați peste 2 kg în 3 zile sau vi se umflă picioarele",
+"Control: cardiolog în ___ zile (ideal în cel mult 7), cu creatinină și potasiu"
+],
+"card": "014"
+},
+{
+"id": "h06",
+"t": "Criză de astm cu răspuns bun",
+"sp": "pneumo",
+"orders": [
+"Dietă: normală, lichide p.o.",
+"Poziție: șezând. Oxigen pentru SpO2 93-95%",
+"Monitorizare: SpO2 continuu, puls și FR la 20 min în prima oră, PEF înainte de tratament și la 1 h",
+"Acces i.v.: doar dacă e sever sau nu se ameliorează",
+"Salbutamol · 4-10 pufuri cu spacer sau 2,5-5 mg în nebulizare · inhalator · la 20 min timp de 1 h, apoi la 1-4 h",
+"Ipratropiu · 0,5 mg în nebulizare · inhalator · la 20 min, 3 doze, dacă e sever",
+"Prednison · 50 mg · p.o. · o dată pe zi timp de 5-7 zile, prima doză în prima 1 h",
+"Dacă e sever și fără răspuns la 1 h: sulfat de magneziu · 2 g în 100 ml NaCl 0,9% · i.v. · în 20 min, o dată",
+"Radiografie toracică doar la febră, semne unilaterale sau răspuns slab. Fără sedative. Fără antibiotic de rutină",
+"Sună-mă dacă: somnolență, torace mut, SpO2 < 92% cu oxigen, FR > 30/min, PaCO2 normală sau mare"
+],
+"discharge": [
+"Diagnostic: criză de astm. PEF la externare ___ % din prezis. SpO2 ___ % în aer atmosferic",
+"Ce s-a făcut: bronhodilatatoare inhalatorii și corticoizi, cu ameliorare după ___ h de supraveghere",
+"Tratament acasă: prednison 50 mg în fiecare dimineață încă ___ zile (5-7 în total). Nu trebuie scăzut treptat",
+"Inhalator zilnic: ___ (trebuie să conțină corticoid inhalator), ___ pufuri la ___ h, chiar și când vă simțiți bine. Tehnică de inhalare verificată: ___",
+"Inhalator de criză: ___, doar când aveți simptome",
+"Reveniți imediat dacă: aveți nevoie de inhalatorul de criză mai des de 4 ore, nu puteți vorbi în propoziții întregi sau vi se învinețesc buzele",
+"Control: medic de familie în 2-7 zile. Nu fumați și evitați ___"
+],
+"card": "021"
+},
+{
+"id": "h07",
+"t": "Exacerbare BPOC, moderată",
+"sp": "pneumo",
+"orders": [
+"Dietă: normală, mese mici",
+"Oxigen pe mască Venturi 24-28% sau canulă nazală 1-2 l/min. Țintă SpO2 88-92%",
+"Monitorizare: SpO2 continuu, FR și stare de conștiență la 30 min timp de 2 h, apoi la 4 h",
+"Acces i.v.: cateter periferic închis",
+"Salbutamol · 2,5-5 mg nebulizat cu aer · inhalator · la 4 h, iar la început la 20-30 min dacă e nevoie",
+"Ipratropiu · 0,5 mg în nebulizare · inhalator · la 6 h",
+"Prednison · 40 mg · p.o. · o dată pe zi timp de 5 zile",
+"Dacă sputa e mai purulentă: amoxicilină-acid clavulanic · 875/125 mg · p.o. · la 12 h timp de 5 zile. Alergie la penicilină: doxiciclină · 100 mg · p.o. · la 12 h timp de 5 zile",
+"Investigații: gazometrie arterială sau venoasă, radiografie toracică, EKG, hemogramă, creatinină, ionogramă. Repetă gazometria la 30-60 min după schimbarea oxigenului",
+"Sună-mă dacă: somnolență, pH < 7,35 cu PaCO2 > 45 mmHg, FR > 25/min după tratament, SpO2 < 88%"
+],
+"discharge": [
+"Diagnostic: exacerbare BPOC. SpO2 la externare ___ % cu ___",
+"Ce s-a făcut: bronhodilatatoare inhalatorii, corticoizi și ___. Radiografie toracică: ___",
+"Tratament acasă: prednison 40 mg în fiecare dimineață până la ___ (5 zile în total). Antibiotic: ___ până la ___",
+"Inhalatoare: ___, ___ pufuri la ___ h. Inhalator de criză: ___ pufuri la 4-6 h dacă aveți lipsă de aer. Tehnică verificată: ___",
+"Reveniți imediat dacă: respirați mai greu, sunteți somnolent sau confuz, aveți buzele vinete sau durere în piept",
+"Renunțarea la fumat este tratamentul care ajută cel mai mult. Cereți-ne ajutorul. Vaccinuri de făcut: ___",
+"Control: medic de familie sau pneumolog în ___ zile (ideal în 7-14)"
+],
+"card": "023"
+},
+{
+"id": "h08",
+"t": "Pneumonie comunitară, pe secție",
+"sp": "pneumo",
+"orders": [
+"Dietă: normală, după toleranță, hidratare orală bună",
+"Oxigen dacă SpO2 < 92%. Țintă 92-96% (88-92% la risc de hipercapnie)",
+"Monitorizare: funcții vitale și SpO2 la 4 h",
+"Acces i.v.: cateter periferic închis. Lichide i.v. doar dacă e deshidratat",
+"Ceftriaxonă · 1-2 g în 100 ml NaCl 0,9% · i.v. în 30 min · la 24 h",
+"Azitromicină · 500 mg · p.o. · la 24 h timp de 3 zile. Verifică întâi QT. Alternativă: doxiciclină · 100 mg · p.o. · la 12 h",
+"Paracetamol · 1 g · p.o. · la 8 h dacă are febră sau durere",
+"Enoxaparină · 40 mg · s.c. · la 24 h dacă are mobilitate redusă și fără risc de sângerare (ajustează dacă ClCr < 30 ml/min)",
+"Investigații: radiografie toracică, hemogramă, creatinină, ionogramă, glicemie, test gripă și COVID-19. Hemoculturi dacă e severă sau există risc de germeni rezistenți",
+"Sună-mă dacă: SpO2 < 90%, FR ≥ 30/min, TAs < 90 mmHg, confuzie"
+],
+"discharge": [
+"Diagnostic: pneumonie comunitară. CURB-65 ___. SpO2 la externare ___ % în aer atmosferic",
+"Ce s-a făcut: radiografie toracică, analize de sânge și antibiotic timp de ___ zile",
+"Tratament acasă: ___ mg de ___ la ___ h până la ___. Terminați-l chiar dacă vă simțiți mai bine. În total: minimum 5 zile",
+"Paracetamol 1 g la 8 h dacă aveți febră sau dureri. Odihnă și lichide. Tusea și oboseala pot dura câteva săptămâni",
+"Reveniți imediat dacă: aveți lipsă de aer, confuzie, durere în piept, nu puteți bea sau febra continuă după 3 zile de antibiotic",
+"Control: medic de familie în ___ zile (ideal 2-3 dacă vă tratați acasă). Radiografie toracică în 6-8 săptămâni dacă fumați sau aveți peste 50 de ani"
+],
+"card": "026"
+},
+{
+"id": "h09",
+"t": "Embolie pulmonară, risc mic, externare precoce",
+"sp": "pneumo",
+"orders": [
+"Dietă: normală",
+"Monitorizare: EKG și SpO2 continuu, TA din oră în oră. Țintă SpO2 ≥ 92%",
+"Acces i.v.: cateter periferic închis",
+"Apixaban · 10 mg · p.o. · la 12 h timp de 7 zile, apoi 5 mg la 12 h",
+"Alternativă: rivaroxaban · 15 mg cu mâncare · p.o. · la 12 h timp de 21 de zile, apoi 20 mg o dată pe zi",
+"Nu în sarcină, insuficiență renală severă sau sindrom antifosfolipidic: enoxaparină · 1 mg/kg · s.c. · la 12 h (la 24 h dacă ClCr < 30 ml/min) și discută cazul",
+"Paracetamol · 1 g · p.o. · la 8 h dacă are durere pleuritică. Fără AINS",
+"Analize: hemogramă, creatinină, probe hepatice, INR, troponină. Test de sarcină dacă e posibilă",
+"Înainte de externare: sPESI ___ (trebuie să fie 0), fără disfuncție de ventricul drept, fără risc de sângerare, comprimatele în mână",
+"Sună-mă dacă: puls > 110/min, TAs < 100 mmHg, SpO2 < 90%, sincopă, orice sângerare"
+],
+"discharge": [
+"Diagnostic: embolie pulmonară (cheag de sânge în plămân), risc mic. sPESI ___",
+"Ce s-a făcut: CT și analize de sânge. Anticoagulant început în data de ___ la ora ___",
+"Tratament acasă: apixaban 10 mg la 12 h până la ___ (7 zile), apoi 5 mg la 12 h timp de minimum 3 luni",
+"Nu săriți nicio doză. Nu luați aspirină, ibuprofen sau medicamente similare decât dacă vă spune medicul",
+"Reveniți imediat dacă: respirați mai greu, leșinați, aveți durere în piept, vărsați sau tușiți sânge, aveți scaune negre sau v-ați lovit la cap",
+"Spuneți oricărui medic și dentist că luați anticoagulant. Anunțați-ne imediat dacă ați putea fi însărcinată",
+"Control: telefon sau consult în ___ zile (ideal în cel mult 7) și specialist la 3 luni"
+],
+"card": "024"
+},
+{
+"id": "h10",
+"t": "Amenințare de avort, stabilă",
+"sp": "gine",
+"orders": [
+"Dietă: nimic per os până când ecografia confirmă sarcina în uter, apoi normală",
+"Monitorizare: TA și puls la 30 min. Numără tampoanele",
+"Acces i.v.: o linie dacă sângerează mai mult decât la menstruație",
+"Paracetamol · 1 g · p.o. · la 8 h dacă are durere. Fără AINS",
+"Dacă sarcina intrauterină e confirmată, sângerează și are un avort în antecedente: progesteron micronizat · 400 mg · vaginal · la 12 h, până la 16 săptămâni împlinite dacă se confirmă activitatea cardiacă",
+"Investigații: ecografie transvaginală, hCG cantitativ, hemogramă, grup sanguin și Rh",
+"Dacă e Rh negativ: imunoglobulină anti-D după vârsta gestațională și protocolul local. Ghidurile diferă înainte de 12 săptămâni",
+"Examen cu valve: originea și cantitatea sângerării, col deschis sau închis: ___",
+"Sună-mă dacă: peste 2 tampoane îmbibate pe oră timp de 2 ore, TAs < 100 mmHg, puls > 100/min, durere severă sau unilaterală, sincopă, sarcina nu se vede în uter"
+],
+"discharge": [
+"Diagnostic: amenințare de avort la ___ săptămâni. Grup sanguin ___ Rh ___",
+"Ce s-a făcut: ecografia a arătat o sarcină în uter, bătăi ale inimii: ___. hCG: ___. Anti-D administrată: ___",
+"Tratament acasă: paracetamol 1 g la 8 h dacă aveți dureri. Progesteron: ___. Acid folic 0,4 mg o dată pe zi",
+"Repausul strict la pat nu previne avortul. Nu ați greșit cu nimic, iar activitatea normală este sigură",
+"Reveniți imediat dacă: îmbibați peste 2 tampoane pe oră timp de 2 ore, leșinați, aveți durere puternică de burtă sau de umăr ori febră",
+"Control: ginecolog și ecografie repetată în ___ zile (7-14)"
+],
+"card": "169"
+},
+{
+"id": "h11",
+"t": "Anafilaxie remisă, sub supraveghere",
+"sp": "shock",
+"orders": [
+"Dietă: nimic per os 2 h, apoi ușoară. Evită declanșatorul: ___",
+"Poziție: culcat cu picioarele ridicate. Nu se ridică și nu merge până nu e stabil",
+"Monitorizare: EKG continuu, SpO2 și TA la 15 min timp de 1 h, apoi la 30 min. Supraveghere ≥ 6 h (≥ 12 h dacă e severă, 2 sau mai multe doze de adrenalină, astm sau reacție bifazică anterioară)",
+"Acces i.v.: o linie groasă",
+"Dacă revin simptomele: adrenalină 1 mg/ml · 0,5 mg (0,5 ml) · i.m. în coapsă, lateral · imediat, repetă la 5 min. Ține-o la patul bolnavului",
+"Dacă apare hipotensiune: NaCl 0,9% sau cristaloid balansat · 500-1000 ml · i.v. · rapid, o dată și reevaluează",
+"Dacă are prurit sau urticarie: cetirizină · 10 mg · p.o. · o dată pe zi. Niciodată în locul adrenalinei",
+"Dacă are astm: salbutamol · 2,5-5 mg în nebulizare · inhalator, și prednison · 50 mg · p.o. · o dată",
+"Analize: triptază cât mai repede, ideal în 2 h și cel târziu la 4 h, dacă e disponibilă",
+"Sună-mă dacă: răgușeală, stridor, wheezing, vărsături, amețeală, TAs < 90 mmHg"
+],
+"discharge": [
+"Diagnostic: anafilaxie. Declanșator suspectat: ___",
+"Ce s-a făcut: adrenalină ___ doze și supraveghere ___ ore fără revenirea simptomelor",
+"Tratament acasă: cetirizină 10 mg o dată pe zi timp de ___ zile dacă aveți mâncărimi",
+"Autoinjector cu adrenalină 0,3 mg: purtați mereu 2 la dumneavoastră. Dacă respirați greu, vi se umflă gâtul, aveți amețeală sau vărsături repetate: injectați în coapsă, pe partea laterală, întindeți-vă și sunați la ambulanță",
+"Exersat cu dispozitiv de antrenament: ___. Nu mâncați, nu luați și nu atingeți ___ până la consultul de specialitate",
+"Reveniți imediat dacă: reapare orice simptom, chiar ușor. Se poate întâmpla în primele 72 de ore",
+"Control: alergolog în ___ săptămâni"
+],
+"card": "037"
+},
+{
+"id": "h12",
+"t": "Pericardită acută, risc mic",
+"sp": "cardio",
+"orders": [
+"Dietă: normală",
+"Activitate: repaus. Fără efort fizic",
+"Monitorizare: EKG continuu 4-6 h, TA din oră în oră",
+"Acces i.v.: cateter periferic închis",
+"Ibuprofen · 600 mg cu mâncare · p.o. · la 8 h. Alternativă: aspirină · 750-1000 mg · p.o. · la 8 h (de preferat după infarct miocardic)",
+"Colchicină · 0,5 mg la 12 h dacă ≥ 70 kg, 0,5 mg la 24 h dacă < 70 kg · p.o. · fără doză de încărcare. Evită în insuficiența renală severă și cu claritromicină",
+"Omeprazol · 20 mg · p.o. · la 24 h",
+"Investigații: EKG, troponină, proteina C reactivă, hemogramă, creatinină, radiografie toracică, ecocardiografie",
+"Sună-mă dacă: temperatură > 38 °C, TAs < 100 mmHg, jugulare turgescente, dispnee, troponină crescută, revărsat > 20 mm"
+],
+"discharge": [
+"Diagnostic: pericardită acută (inflamația foiței care învelește inima), risc mic",
+"Ce s-a făcut: EKG, analize de sânge și ecocardiografie. Revărsat: ___",
+"Tratament acasă: ibuprofen 600 mg la 8 h cu mâncare timp de 1-2 săptămâni, apoi scădeți doza cum vă spune medicul. Omeprazol 20 mg o dată pe zi",
+"Colchicină 0,5 mg la ___ h timp de 3 luni. Previne recidivele. Opriți-o și sunați dacă aveți diaree severă",
+"Fără sport sau efort intens până vă permite medicul, de obicei minimum 4 săptămâni și cu analize normale",
+"Reveniți imediat dacă: aveți lipsă de aer, leșin, febră peste 38 °C sau durerea nu se ameliorează în 7 zile",
+"Control: cardiolog în ___ zile (ideal 7), cu proteina C reactivă"
+],
+"card": "017"
+},
+{
+"id": "h13",
+"t": "Hipoglicemie severă, recuperată",
+"sp": "endo",
+"orders": [
+"Dietă: când e treaz și poate înghiți, 15-20 g zahăr rapid, apoi o masă completă cu amidon",
+"Monitorizare: glicemie capilară la 15 min până la > 100 mg/dl [5,6 mmol/l] de două ori, apoi din oră în oră timp de 4 h. Mai mult dacă ia insulină cu acțiune lungă",
+"Acces i.v.: o linie bună. Nu o scoate înainte de externare",
+"Dacă glicemia < 70 mg/dl [3,9 mmol/l] și nu poate înghiți: glucoză · 25 g (250 ml din 10% sau 50 ml din 50%) · i.v. · în 10-15 min, repetă la nevoie",
+"Fără acces i.v.: glucagon · 1 mg · i.m. · o dată",
+"Malnutriție sau alcool: tiamină · 200-300 mg · i.v. în 100 ml în 30 min · o dată, fără să întârzii glucoza",
+"Dacă e de la o sulfoniluree: octreotid · 50 mcg · s.c. · la 6-8 h, glucoză 10% în perfuzie și internare ≥ 24 h",
+"Oprește acum: ___ (insulina sau comprimatul responsabil). Recalculează doza înainte de reluare",
+"Analize: creatinină, ionogramă, probe hepatice, hemogramă. Caută infecție, supradozaj, masă omisă",
+"Sună-mă dacă: glicemie din nou < 70 mg/dl [3,9 mmol/l], somnolență, convulsii, deficit neurologic"
+],
+"discharge": [
+"Diagnostic: hipoglicemie severă (zahăr mic în sânge). Valoarea minimă ___ , la externare ___",
+"Ce s-a făcut: glucoză i.v. și supraveghere ___ ore. Cauză probabilă: ___",
+"Tratament acasă, doză nouă: insulină sau comprimat ___, doza ___. Oprit: ___",
+"Măsurați glicemia înainte de fiecare masă, la culcare și înainte de a conduce în următoarele ___ zile. Nu săriți mese și nu beți alcool",
+"Dacă e sub 70 mg/dl [3,9 mmol/l]: 3-4 tablete de glucoză sau o jumătate de pahar de suc, măsurați din nou după 15 minute și repetați dacă e tot mică. Apoi mâncați",
+"Reveniți imediat dacă: nu crește după 3 încercări sau apare confuzie, leșin ori convulsii. Familia nu trebuie să vă dea mâncare sau băutură dacă nu sunteți treaz",
+"Control: medic diabetolog în ___ zile (ideal în cel mult 7). Glucagon acasă: ___"
+],
+"card": "061"
+},
+{
+"id": "h14",
+"t": "Sevraj alcoolic ușor-moderat",
+"sp": "toxi",
+"orders": [
+"Dietă: normală, lichide p.o. Nimic per os dacă e somnolent",
+"Mediu: cameră liniștită, bine luminată. Prevenirea căderilor",
+"Monitorizare: funcții vitale, SpO2 și CIWA-Ar din oră în oră până la < 10 de două ori, apoi la 4 h",
+"Acces i.v.: o linie",
+"Diazepam · 10 mg · p.o. · din oră în oră cât timp CIWA-Ar ≥ 10. Reevaluează înainte de fiecare doză, nu da dacă e somnolent",
+"Vârstnic, ciroză sau boală respiratorie: lorazepam · 1-2 mg · p.o. sau i.v. · în loc de diazepam",
+"Tiamină · 200-300 mg în 100 ml NaCl 0,9% · i.v. în 30 min · o dată pe zi. La confuzie, ataxie sau semne oculare: 500 mg la 8 h",
+"Sulfat de magneziu · 2 g în 100 ml · i.v. în 1 h · dacă e scăzut. Suplimentează potasiul dacă < 3,5 mEq/l",
+"Analize: glicemie, ionogramă, magneziu, fosfat, creatinină, probe hepatice, hemogramă, INR. CT cranian la traumă, semne focale sau prima convulsie",
+"Sună-mă dacă: CIWA-Ar ≥ 19, convulsii, halucinații cu confuzie, temperatură > 38 °C, puls > 120/min, peste 40 mg de diazepam în 4 h"
+],
+"discharge": [
+"Diagnostic: sevraj alcoolic ușor-moderat. Ultimul CIWA-Ar: ___. Ultimul consum: ___",
+"Ce s-a făcut: diazepam ___ mg în total, tiamină și supraveghere ___ h",
+"Tratament acasă: tiamină 100 mg o dată pe zi. Sedativ, doar dacă a fost prescris, dat zilnic de o rudă: ___",
+"Nu beți alcool cât timp luați sedativul și nu conduceți. Împreună vă pot opri respirația",
+"Reveniți imediat dacă: aveți convulsii, confuzie, vedeți sau auziți lucruri care nu există, febră, vărsături repetate sau gânduri de a vă face rău",
+"Persoana care va sta cu dumneavoastră: ___",
+"Control: centru de dependențe sau medic de familie în ___ zile (contact zilnic în primele 3-5 zile)"
+],
+"card": "139"
+},
+{
+"id": "h15",
+"t": "Colică renală necomplicată",
+"sp": "renal",
+"orders": [
+"Dietă: normală, bea după sete. Hidratarea forțată nu ajută",
+"Monitorizare: durere 0-10 la 30 min și 1 h, temperatură, TA și diureză",
+"Acces i.v.: cateter periferic închis",
+"Ketorolac · 30 mg (15 mg dacă ≥ 65 de ani sau < 50 kg) · i.v. în minimum 15 s · o dată, se poate repeta la 6 h, maximum 90 mg pe zi (60 mg dacă ≥ 65 de ani sau < 50 kg). Nu în insuficiență renală, ulcer activ, anticoagulare sau sarcină",
+"Paracetamol · 1 g · i.v. în 15 min · la 8 h",
+"Dacă durerea > 6 la 30 min: morfină · 0,05-0,1 mg/kg · i.v. în 5 min · se poate repeta în 15 min",
+"Ondansetron · 4 mg · i.v. în 2-5 min · la 8 h dacă varsă",
+"Investigații: sumar de urină, creatinină, hemogramă, test de sarcină. Urocultură dacă are semne de infecție",
+"Imagistică: ecografie sau CT cu doză mică. Peste 50 de ani: uită-te la aortă",
+"Sună-mă dacă: temperatură ≥ 38 °C, anurie, rinichi unic, durere necontrolată la 2 h, hipotensiune"
+],
+"discharge": [
+"Diagnostic: colică renală. Calcul de ___ mm în ___. Creatinină ___",
+"Ce s-a făcut: tratamentul durerii, analize de urină și sânge, imagistică: ___",
+"Tratament acasă: ibuprofen 400-600 mg la 8 h cu mâncare timp de ___ zile (maximum 5-7). La nevoie adăugați paracetamol 1 g la 8 h",
+"Tamsulosin 0,4 mg o dată pe zi până la 4 săptămâni, doar dacă a fost prescris (calcul în ureterul inferior mai mare de 5 mm): ___. Vă poate da amețeală când vă ridicați",
+"Strecurați urina și păstrați piatra pentru analiză",
+"Reveniți imediat dacă: aveți febră sau frisoane, nu puteți urina, vărsați și nu puteți lua medicamentele sau durerea nu cedează",
+"Control: urolog în ___ zile (ideal 7-14), cu imagistică pentru a confirma eliminarea pietrei"
+],
+"card": "069"
+},
+{
+"id": "h16",
+"t": "Cistită necomplicată la femeie",
+"sp": "infecto",
+"orders": [
+"Dietă: normală, lichide p.o.",
+"Monitorizare: funcții vitale o dată. Temperatura trebuie să fie < 38 °C",
+"Acces i.v.: nu este necesar",
+"Examinează: fără durere în lombe, fără secreție vaginală. Test de sarcină dacă e posibilă",
+"Nitrofurantoină (macrocristale/monohidrat) · 100 mg · p.o. · la 12 h timp de 5 zile. Nu dacă ClCr < 30-45 ml/min sau suspiciune de pielonefrită",
+"Alternativă: fosfomicină trometamol · 3 g · p.o. · doză unică, pe stomacul gol",
+"Ibuprofen · 400 mg · p.o. · la 8 h dacă are durere, 2-3 zile",
+"Investigații: test rapid de urină dacă ai dubii. Urocultură doar în sarcină, recidivă, eșec terapeutic sau risc de rezistență",
+"Sună-mă dacă: febră, vărsături, durere lombară, sarcină, retenție de urină"
+],
+"discharge": [
+"Diagnostic: cistită necomplicată (infecție a vezicii urinare)",
+"Ce s-a făcut: consult și ___. Urocultură trimisă: ___",
+"Tratament acasă: ___, doza ___, la ___ h timp de ___ zile. Terminați-l chiar dacă vă simțiți mai bine",
+"Beți lichide normal. Nitrofurantoina se ia cu mâncare și poate colora urina în maro, ceea ce nu e periculos",
+"Reveniți imediat dacă: aveți febră sau frisoane, durere de spate, vărsături ori sunteți sau credeți că sunteți însărcinată",
+"Control: medic de familie dacă nu vă simțiți mai bine în 2-3 zile sau dacă revine în 2 săptămâni. Dacă vă simțiți bine nu e nevoie de analiză de urină"
+],
+"card": "077"
+},
+{
+"id": "h17",
+"t": "Pielonefrită, supraveghere și externare precoce",
+"sp": "infecto",
+"orders": [
+"Dietă: normală, după toleranță",
+"Monitorizare: temperatură, TA, puls și FR din oră în oră. NEWS2 la sosire și înainte de externare",
+"Acces i.v.: o linie",
+"Ceftriaxonă · 1-2 g în 100 ml NaCl 0,9% · i.v. în 30 min · doză unică acum, apoi la 24 h dacă se internează",
+"Cristaloid balansat · 1000 ml · i.v. · în 2 h dacă varsă sau e deshidratat",
+"Paracetamol · 1 g · p.o. sau i.v. · la 8 h",
+"Ondansetron · 4 mg · i.v. în 2-5 min · la 8 h dacă varsă",
+"Investigații: sumar de urină, urocultură înainte de antibiotic, hemogramă, creatinină, ionogramă, test de sarcină. Lactat și hemoculturi dacă suspectezi sepsis",
+"Ecografie azi dacă: colică, calculi, insuficiență renală, rinichi unic, bărbat sau fără ameliorare în 48-72 h",
+"Sună-mă dacă: TAs < 100 mmHg, lactat > 2 mmol/l, sarcină, obstrucție, nu poate lua tratament p.o."
+],
+"discharge": [
+"Diagnostic: pielonefrită (infecție a rinichiului), fără obstrucție",
+"Ce s-a făcut: urocultură trimisă în data de ___, ceftriaxonă ___ g i.v. Rezultatul uroculturii va fi verificat de: ___",
+"Tratament acasă (ales după rezistența locală): ciprofloxacină 500 mg la 12 h timp de 7 zile sau ___ la ___ h timp de ___ zile",
+"Paracetamol 1 g la 8 h dacă aveți febră sau dureri. Febra poate dura 48-72 de ore",
+"Reveniți imediat dacă: aveți febră după 3 zile de antibiotic, vărsați și nu îl puteți lua, leșinați, sunteți confuz sau urinați puțin",
+"Dacă luați ciprofloxacină și simțiți durere în tendoane, opriți-o și sunați-ne",
+"Control: medic de familie în ___ zile (ideal 2-3), cu rezultatul uroculturii"
+],
+"card": "078"
+},
+{
+"id": "h18",
+"t": "Celulită nepurulentă",
+"sp": "infecto",
+"orders": [
+"Dietă: normală",
+"Poziție: membrul afectat ridicat. Marchează cu pixul marginea roșeții, cu data și ora",
+"Monitorizare: temperatură, puls și TA la 4 h. Durerea comparată cu aspectul pielii",
+"Acces i.v.: doar cu semne sistemice sau dacă nu se poate p.o.",
+"Ușoară: cefalexină · 500 mg · p.o. · la 6 h timp de 5 zile",
+"Cu semne sistemice: cefazolină · 1-2 g · i.v. în 5 min sau în 50 ml în 30 min · la 8 h",
+"Alergie severă la penicilină: clindamicină · 300-450 mg p.o. la 6-8 h sau 600 mg i.v. la 8 h",
+"Puroi, abces sau risc de MRSA: drenează și adaugă trimetoprim-sulfametoxazol · 160/800 mg · p.o. · la 12 h",
+"Paracetamol · 1 g · p.o. · la 8 h. Analize doar cu semne sistemice: hemogramă, creatinină, sodiu, proteina C reactivă, glicemie",
+"Sună-mă dacă: durere disproporționată, bule, piele violacee, crepitații, hipotensiune, confuzie, extindere peste marcaj în câteva ore"
+],
+"discharge": [
+"Diagnostic: celulită (infecție a pielii) la ___",
+"Ce s-a făcut: consult, margine marcată în data de ___ la ora ___, prima doză de antibiotic administrată",
+"Tratament acasă: cefalexină 500 mg la 6 h timp de 5 zile sau ___. Se poate prelungi dacă nu se ameliorează",
+"Țineți membrul ridicat. Roșeața se poate întinde puțin în primele 24-48 de ore",
+"Reveniți imediat dacă: aveți durere foarte puternică, bășici, piele neagră sau violacee, febră cu frisoane ori roșeața depășește clar marcajul după 48 de ore",
+"Control: verificare în ___ zile (ideal 48-72 h). Tratați crăpăturile dintre degetele de la picioare și pielea uscată ca să evitați alt episod"
+],
+"card": "079"
+},
+{
+"id": "h19",
+"t": "Gastroenterită acută cu deshidratare ușoară",
+"sp": "gastro",
+"orders": [
+"Dietă: soluție de rehidratare orală în înghițituri mici, 200-400 ml după fiecare scaun moale. Mâncare ușoară cât mai repede",
+"Monitorizare: TA culcat și în picioare, puls, diureză. Numărul scaunelor",
+"Acces i.v.: doar dacă nu merge p.o. sau deshidratare moderată-severă",
+"La nevoie: cristaloid balansat (Ringer lactat) · 1000 ml · i.v. · în 1-2 h, apoi reevaluează. Mai lent în insuficiența cardiacă sau renală",
+"Ondansetron · 4-8 mg · p.o. sau i.v. în 2-5 min · la 8 h dacă varsă. Nu în QT lung",
+"Loperamid · 4 mg, apoi 2 mg după fiecare scaun moale, maximum 16 mg pe zi · p.o. · doar fără febră sau sânge",
+"Antibiotic doar în dizenterie cu febră, sepsis sau diaree severă a călătorului: azitromicină · 1 g doză unică sau 500 mg la 24 h timp de 3 zile · p.o.",
+"Analize doar în forme severe, la vârstnici sau imunosupresați: creatinină, ionogramă, glicemie, hemogramă. Coprocultură dacă are sânge, febră, antibiotic recent sau > 7 zile",
+"Suspendă cât e deshidratat: IECA, diuretic, metformin, inhibitor SGLT2, AINS",
+"Sună-mă dacă: durere abdominală continuă, sânge în scaun, TAs < 100 mmHg, confuzie, fără urină în 6 h"
+],
+"discharge": [
+"Diagnostic: gastroenterită acută, deshidratare ușoară",
+"Ce s-a făcut: rehidratare cu ___ și tratament pentru vărsături. Ați tolerat lichidele pe gură înainte de externare",
+"Tratament acasă: soluție de rehidratare orală după fiecare scaun moale. Mâncați ce tolerați, evitați alcoolul. ___ la ___ h dacă vărsați",
+"Medicamente de întrerupt până mâncați și beți normal: ___",
+"Spălați-vă pe mâini cu săpun. Nu pregătiți mâncare pentru alții până la 48 de ore după ultimul episod",
+"Reveniți imediat dacă: aveți sânge în scaun sau vărsătură, durere de burtă continuă, febră peste 38,5 °C mai mult de 2 zile, leșin sau nu ați urinat în 8 ore",
+"Control: medic de familie în ___ zile dacă diareea durează peste 7 zile"
+],
+"card": "092"
+},
+{
+"id": "h20",
+"t": "Hemoragie digestivă superioară nonvariceală, internată",
+"sp": "gastro",
+"orders": [
+"Dietă: nimic per os până la endoscopie",
+"Monitorizare: EKG și SpO2 continuu, TA și puls la 15 min până e stabil, apoi din oră în oră. Diureză",
+"Acces i.v.: două linii groase (16-18 G). Cristaloid balansat în bolusuri de 250-500 ml dacă e hipotensiv",
+"Pantoprazol · 80 mg · i.v. în 5 min · o dată, apoi 40 mg la 12 h",
+"Eritromicină · 250 mg în 100 ml NaCl 0,9% · i.v. în 30 min · o dată, cu 30-90 min înainte de endoscopie. Verifică QT",
+"Masă eritrocitară dacă hemoglobina < 7 g/dl (< 8 g/dl în boala cardiovasculară). Nu aștepta în hemoragia masivă",
+"Suspendă: AINS, anticoagulant. Aspirina în prevenție secundară: nu o opri sau reia-o devreme după endoscopie. Nu opri dubla antiagregare la stent recent fără cardiolog",
+"Analize: hemogramă, grup și probă de compatibilitate, INR, uree, creatinină, ionogramă, probe hepatice. Hemoglobină la 6 h. Glasgow-Blatchford: ___",
+"Endoscopie în 24 h de la sosire, după resuscitare. Ora solicitării: ___",
+"Sună-mă dacă: hematemeză proaspătă, TAs < 100 mmHg, puls > 110/min, hemoglobina scade cu ≥ 2 g/dl, somnolență"
+],
+"discharge": [
+"Diagnostic: hemoragie digestivă superioară. Endoscopie: ___. Hemoglobină la externare ___ g/dl",
+"Ce s-a făcut: endoscopie în data de ___, tratament ___, transfuzie de ___ unități. Helicobacter pylori: ___",
+"Tratament acasă: ___ (protector gastric) ___ mg la ___ h timp de ___ săptămâni",
+"Aspirină sau anticoagulant: reluați ___ în data de ___. Nu luați niciodată ibuprofen, diclofenac sau naproxen",
+"Reveniți imediat dacă: vărsați sânge sau ceva ca zațul de cafea, aveți scaune negre sau cu sânge, leșinați sau aveți durere în piept",
+"Evitați alcoolul și tutunul",
+"Control: gastroenterolog în ___ zile, cu hemogramă, și pentru rezultatul biopsiei"
+],
+"card": "088"
+},
+{
+"id": "h21",
+"t": "Pancreatită acută ușoară",
+"sp": "gastro",
+"orders": [
+"Dietă: oral, săracă în grăsimi, imediat ce tolerează, în 24 h. Nimic per os doar dacă varsă",
+"Monitorizare: TA, puls, SpO2 și diureză la 4 h. Țintă diureză > 0,5 ml/kg/h. SIRS la 12 h",
+"Acces i.v.: o linie groasă",
+"Ringer lactat · bolus 10 ml/kg în 2 h doar dacă e hipovolemic, apoi 1,5 ml/kg/h · i.v. · reevaluează la 12, 24 și 48 h și oprește când bea",
+"Paracetamol · 1 g · i.v. în 15 min · la 8 h",
+"Morfină · 0,05-0,1 mg/kg · i.v. în 5 min · la 4 h dacă durerea > 4",
+"Ondansetron · 4 mg · i.v. în 2-5 min · la 8 h dacă are greață",
+"Fără antibiotic profilactic. Enoxaparină · 40 mg · s.c. · la 24 h dacă are mobilitate redusă",
+"Investigații: lipază, probe hepatice, calciu, trigliceride, creatinină, uree, hematocrit, glicemie, ecografie abdominală. Uree și hematocrit la 12-24 h. CT doar dacă ai dubii sau se agravează după 48-72 h",
+"Sună-mă dacă: SpO2 < 92%, diureză < 0,5 ml/kg/h, TAs < 100 mmHg, febră cu icter, confuzie"
+],
+"discharge": [
+"Diagnostic: pancreatită acută ușoară. Cauză: ___",
+"Ce s-a făcut: lichide, tratamentul durerii și ecografie: ___. Mâncați fără durere",
+"Tratament acasă: paracetamol 1 g la 8 h dacă aveți dureri. Mese sărace în grăsimi. Deloc alcool",
+"Dacă e de la pietre la fiere: operația de colecist în această internare sau în data de ___. Nu o amânați",
+"Reveniți imediat dacă: aveți durere puternică de burtă, vărsături repetate, febră, piele galbenă sau lipsă de aer",
+"Control: chirurg sau gastroenterolog în ___ zile (ideal 7-14)"
+],
+"card": "091"
+},
+{
+"id": "h22",
+"t": "Diverticulită acută necomplicată",
+"sp": "cirugia",
+"orders": [
+"Dietă: lichide clare, apoi progresiv pe măsură ce cedează durerea",
+"Monitorizare: temperatură, puls, TA și examen abdominal la 4 h",
+"Acces i.v.: cateter periferic închis",
+"Paracetamol · 1 g · p.o. sau i.v. · la 8 h. Evită AINS și, pe cât posibil, opioidele",
+"Cristaloid balansat · 1000 ml · i.v. · în 4 h dacă nu bea",
+"Fără antibiotic de rutină dacă e sănătos și CT-ul nu arată complicații",
+"Antibiotic la imunosupresie, fragilitate, semne sistemice, proteina C reactivă > 140 mg/l, leucocite > 15.000/mm³ sau segment inflamat lung: amoxicilină-acid clavulanic · 875/125 mg · p.o. · la 8-12 h timp de 4-7 zile",
+"Alergie la penicilină: ciprofloxacină · 500 mg la 12 h, cu metronidazol · 500 mg la 8 h · p.o.",
+"Investigații: CT cu contrast, hemogramă, proteina C reactivă, creatinină, sumar de urină, test de sarcină dacă e posibilă",
+"Sună-mă dacă: abdomen rigid, temperatură > 38,5 °C, vărsături, TAs < 100 mmHg, abces sau aer liber pe CT"
+],
+"discharge": [
+"Diagnostic: diverticulită acută necomplicată, confirmată la CT",
+"Ce s-a făcut: CT, analize de sânge și tratamentul durerii. Proteina C reactivă: ___",
+"Tratament acasă: paracetamol 1 g la 8 h. Antibiotic: ___ până la ___ sau nu e necesar: ___",
+"Lichide sau mâncare ușoară 2-3 zile, apoi normal. Ulterior, mai multe fibre. Evitați ibuprofenul și medicamentele similare",
+"Reveniți imediat dacă: durerea se agravează sau cuprinde toată burta, aveți febră peste 38 °C, vărsături, nu eliminați gaze sau scaun ori sângerați",
+"Control: verificare în ___ zile (ideal 2-3). Colonoscopie în 6-8 săptămâni dacă nu ați făcut una recent"
+],
+"card": "166"
+},
+{
+"id": "h23",
+"t": "Atac ischemic tranzitor, risc mare",
+"sp": "neuro",
+"orders": [
+"Dietă: nimic per os până se testează deglutiția, apoi normală",
+"Monitorizare: EKG continuu ≥ 24 h, TA și examen neurologic din oră în oră timp de 4 h, apoi la 4 h",
+"Acces i.v.: cateter periferic închis",
+"Întâi: CT sau RMN cerebral fără hemoragie. Niciun antiagregant înainte",
+"Aspirină · 300 mg · p.o. · o dată, apoi 75-100 mg la 24 h",
+"Clopidogrel · 300 mg · p.o. · o dată, apoi 75 mg la 24 h timp de 21 de zile. Dacă ABCD2 ≥ 4, în primele 24 h și fără cauză cardioembolică",
+"Dacă are fibrilație atrială: anticoagulant în loc de dublă antiagregare. Momentul se decide cu neurologul",
+"Atorvastatină · 80 mg · p.o. · la 24 h",
+"Investigații: angio-CT sau angio-RMN cervical și cerebral azi, EKG, glicemie, hemogramă, creatinină, INR, lipide, HbA1c, ecocardiografie",
+"Sună-mă dacă: orice deficit nou, chiar scurt (activează codul AVC), TA > 220/120 mmHg, glicemie < 70 mg/dl [3,9 mmol/l]"
+],
+"discharge": [
+"Diagnostic: atac ischemic tranzitor (avertisment de AVC). ABCD2 ___",
+"Ce s-a făcut: imagistică cerebrală ___, arterele gâtului ___, EKG ___",
+"Tratament acasă: aspirină ___ mg o dată pe zi, plus clopidogrel 75 mg o dată pe zi până la ___ (21 de zile), apoi doar ___",
+"Atorvastatină ___ mg o dată pe zi. Medicament pentru tensiune: ___. Nu opriți niciunul din proprie inițiativă. Nu fumați",
+"Reveniți imediat și sunați la ambulanță dacă: aveți gura strâmbă, braț sau picior slăbit, vorbiți greu, pierdeți vederea sau echilibrul, chiar dacă trece",
+"Nu conduceți până vă permite specialistul. Respectați regulile locale",
+"Control: neurolog sau clinică de AVC în ___ zile (ideal în cel mult 7)"
+],
+"card": "103"
+},
+{
+"id": "h24",
+"t": "Criză de migrenă",
+"sp": "neuro",
+"orders": [
+"Dietă: normală, după toleranță",
+"Mediu: cameră liniștită, întunecată",
+"Monitorizare: durere 0-10 la 30 min, 1 h și 2 h. TA o dată",
+"Acces i.v.: o linie. NaCl 0,9% · 500 ml · i.v. în 1 h dacă varsă",
+"Metoclopramid · 10 mg în 50-100 ml NaCl 0,9% · i.v. în 15 min · o dată, se poate repeta după 6 h, maximum 30 mg pe zi",
+"Ketorolac · 30 mg (15 mg dacă ≥ 65 de ani sau < 50 kg) · i.v. în minimum 15 s · o dată. Nu în sarcină, ulcer sau insuficiență renală",
+"Dacă nu a luat triptan sau ergotamină în 24 h și nu are boală vasculară sau hipertensiune necontrolată: sumatriptan · 6 mg · s.c. · o dată",
+"Pentru prevenirea recurenței: dexametazonă · 10 mg · i.v. în 5 min · o dată. Fără opioide",
+"La neliniște sau distonie: oprește metoclopramidul și dă difenhidramină · 25-50 mg · i.v. în 2-5 min",
+"Sună-mă dacă: debut brusc, febră, redoare de ceafă, deficit, sarcină sau postpartum, vârsta > 50 cu cefalee nouă, fără ameliorare la 2 h"
+],
+"discharge": [
+"Diagnostic: criză de migrenă, fără semne de alarmă. Durere la sosire ___ /10, la externare ___ /10",
+"Ce s-a făcut: consult și tratament i.v. cu ___",
+"Tratament pentru următoarea criză, la primul semn: ibuprofen 400-600 mg sau naproxen 500 mg. Dacă e prescris: ___ mg de ___, se poate repeta după 2 h, maximum ___ pe zi",
+"Nu luați calmante mai mult de 10 zile pe lună: dau și mai multe dureri de cap",
+"Nu conduceți astăzi dacă ați primit medicamente care dau somnolență",
+"Reveniți imediat dacă: aveți cea mai puternică durere de cap din viață sau cu debut brusc, febră, confuzie, slăbiciune, vedere dublă, leșin sau convulsii",
+"Control: medic de familie sau neurolog în ___ zile. Aduceți un jurnal al durerilor de cap"
+],
+"card": "108"
+},
+{
+"id": "h25",
+"t": "Prima criză convulsivă, recuperată",
+"sp": "neuro",
+"orders": [
+"Dietă: nimic per os până e complet treaz, apoi normală",
+"Siguranță: bare laterale ridicate, poziție de siguranță dacă e somnolent, aspirație și oxigen pregătite",
+"Monitorizare: SpO2, GCS și funcții vitale la 15 min timp de 1 h, apoi din oră în oră. Supraveghere ≥ 4-6 h",
+"Acces i.v.: o linie",
+"Dacă o nouă criză durează > 5 min: lorazepam · 4 mg · i.v. în 2 min · se poate repeta o dată după 5 min. Fără acces i.v.: midazolam · 10 mg · i.m. · o dată (5 mg dacă ≤ 40 kg)",
+"Fără antiepileptic pe termen lung după prima criză dacă s-a recuperat și imagistica e normală. Decide cu neurologul dacă există o leziune cerebrală",
+"Analize: glicemie capilară acum, sodiu, calciu, magneziu, creatinină, hemogramă, test de sarcină. Toxicologie dacă suspectezi",
+"Investigații: EKG (QT lung, bloc), CT cranian în UPU, EEG în ___ zile",
+"Puncție lombară la febră, meningism sau imunosupresie, după CT",
+"Sună-mă dacă: criză nouă, GCS nu revine la valoarea de bază în 60 min, deficit, febră, cefalee severă"
+],
+"discharge": [
+"Diagnostic: prima criză epileptică, recuperată. Declanșator probabil: ___",
+"Ce s-a făcut: analize de sânge, EKG și imagistică cerebrală: ___",
+"Tratament acasă: deocamdată fără antiepileptic sau ___ mg de ___ la ___ h",
+"Nu conduceți, nu înotați și nu faceți baie singur, nu urcați la înălțime și nu folosiți utilaje până vă permite neurologul. Dormiți bine și evitați alcoolul",
+"Dacă se repetă, familia trebuie: să vă întoarcă pe o parte, să nu vă pună nimic în gură, să cronometreze și să sune la ambulanță dacă durează peste 5 minute",
+"Reveniți imediat dacă: aveți altă criză, durere de cap severă, febră, confuzie sau slăbiciune",
+"Control: neurolog în ___ zile (ideal în cel mult 14), cu EEG și RMN"
+],
+"card": "107"
+},
+{
+"id": "h26",
+"t": "Vertij periferic acut",
+"sp": "neuro",
+"orders": [
+"Dietă: ușoară, după toleranță",
+"Prevenirea căderilor. Privirea fixată într-un punct",
+"Monitorizare: funcții vitale din oră în oră. Examen neurologic, mers și nistagmus la sosire și înainte de externare",
+"Acces i.v.: doar dacă varsă",
+"Vertij pozițional cu test Dix-Hallpike pozitiv: manevra Epley acum, repetă la nevoie. Fără sedative",
+"Vertij continuu cu vărsături: dimenhidrinat · 50 mg · p.o. sau i.m. · la 6-8 h, maximum 3 zile",
+"Ondansetron · 4 mg · p.o. sau i.v. în 2-5 min · la 8 h dacă varsă",
+"Nevrită vestibulară în primele 72 h: discută prednison · 50 mg · p.o. · la 24 h timp de 5 zile, apoi scade treptat. Beneficiu incert",
+"Investigații: glicemie capilară, EKG. RMN la orice semn central. Un CT normal nu exclude AVC-ul cerebelos",
+"Sună-mă dacă: nu poate sta în picioare fără ajutor, nistagmus vertical sau care își schimbă direcția, test de impuls cefalic normal în vertijul continuu, cefalee, diplopie, dizartrie, surditate nouă"
+],
+"discharge": [
+"Diagnostic: vertij periferic: pozițional, nevrită sau ___",
+"Ce s-a făcut: examen neurologic fără semne de AVC, manevră efectuată: ___. Puteți merge înainte de externare",
+"Tratament acasă: ___ mg de ___ la ___ h, cel mult 3 zile. Dacă îl luați mai mult, recuperarea întârzie",
+"Mișcați capul și mergeți cât mai repede: grăbește recuperarea. Ridicați-vă încet. Nu conduceți și nu urcați la înălțime cât sunteți amețit",
+"Reveniți imediat dacă: aveți durere de cap puternică, vedere dublă, vorbiți sau înghițiți greu, slăbiciune, amorțeală, nu puteți merge sau vă pierdeți brusc auzul",
+"Control: medic de familie sau ORL-ist în ___ zile (ideal în cel mult 7)"
+],
+"card": "110"
+},
+{
+"id": "h27",
+"t": "Traumatism cranian minor, risc mic",
+"sp": "trauma",
+"orders": [
+"Dietă: nimic per os până se decide imagistica, apoi ușoară",
+"Monitorizare: GCS, pupile și funcții vitale la 30 min timp de 2 h, apoi din oră în oră timp de 4 h",
+"Acces i.v.: doar la vărsături sau CT cu alte leziuni",
+"Regula canadiană pentru CT cranian: ___ criterii. Sub anticoagulant sau antiagregant: ___",
+"Paracetamol · 1 g · p.o. · la 8 h. Fără AINS sau sedative în primele 24-48 h",
+"Ondansetron · 4 mg · p.o. sau i.v. · o dată dacă are greață. Vărsături repetate → CT",
+"Plagă: spală, suturează, vaccin antitetanic · 0,5 ml · i.m. · dacă e cazul",
+"Evaluează gâtul: regula canadiană pentru coloana cervicală înainte să scoți gulerul",
+"Investigații: glicemie capilară. INR dacă ia warfarină",
+"Sună-mă dacă: GCS scade cu ≥ 1 punct, vărsături ≥ 2 ori, cefalee severă, convulsii, anizocorie, deficit"
+],
+"discharge": [
+"Diagnostic: traumatism cranian minor. GCS 15 la externare. CT: ___",
+"Ce s-a făcut: supraveghere ___ h și examen neurologic: normal",
+"Tratament acasă: paracetamol 1 g la 8 h dacă vă doare capul. Fără ibuprofen, aspirină pentru durere, alcool sau somnifere timp de 48 de ore. Dacă luați zilnic aspirină sau anticoagulant, întrebați-ne înainte să plecați",
+"Un adult trebuie să stea cu dumneavoastră 24 de ore: ___. Puteți dormi",
+"Odihnă 24-48 de ore, apoi reluați activitatea treptat. Fără sporturi de contact până vă permite medicul. Durerea de cap ușoară sau oboseala pot dura zile",
+"Reveniți imediat dacă: durerea de cap se agravează, vărsați, sunteți neobișnuit de somnolent, confuz, aveți convulsii, slăbiciune, pupile inegale sau lichid clar din nas ori ureche",
+"Control: medic de familie în ___ zile"
+],
+"card": "143"
+},
+{
+"id": "h28",
+"t": "Mușcătură de câine, pisică sau om, fără leziuni profunde",
+"sp": "trauma",
+"orders": [
+"Dietă: normală",
+"Monitorizare: funcții vitale o dată. Pulsuri, sensibilitate și tendoane distal de plagă",
+"Acces i.v.: nu e necesar dacă tratamentul e p.o.",
+"Spală cu apă și săpun 15 min, apoi irigă cu ≥ 250-500 ml de NaCl 0,9% sub anestezie locală",
+"Nu sutura plăgile la mână, înțepate, de pisică, de om sau > 12 h. Față: sutură laxă după spălare",
+"Amoxicilină-acid clavulanic · 875/125 mg · p.o. · la 12 h timp de 3-5 zile. Pentru mână, față, pisică, om, plagă înțepată sau imunosupresie",
+"Alergie la penicilină: doxiciclină · 100 mg la 12 h, cu metronidazol · 500 mg la 8 h · p.o. Nu în sarcină",
+"Vaccin antitetanic · 0,5 ml · i.m. · dacă ultima doză e de > 5 ani. Necunoscut sau < 3 doze: adaugă imunoglobulină antitetanică · 250 UI · i.m. în alt loc",
+"Rabie: evaluează animalul și zona. Dacă e indicat, vaccin azi și imunoglobulină 20 UI/kg (umană) sau 40 UI/kg (ecvină) în plagă și în jurul ei. Mușcătură de om: evaluează hepatita B și HIV",
+"Radiografie la mână, articulație, strivire sau posibil dinte. Sună-mă dacă: articulație, tendon sau os afectat, plagă prin lovitură cu pumnul, semne de infecție"
+],
+"discharge": [
+"Diagnostic: mușcătură de ___ la ___. Data și ora: ___",
+"Ce s-a făcut: spălare, sutură: ___, vaccin antitetanic: ___, vaccin antirabic: ___",
+"Tratament acasă: amoxicilină-acid clavulanic 875/125 mg la 12 h cu mâncare timp de ___ zile sau ___",
+"Țineți rana curată, uscată și ridicată. Schimbați pansamentul zilnic. Paracetamol 1 g la 8 h dacă aveți dureri",
+"Animal ținut sub observație 10 zile (câine sau pisică): ___. Dacă se îmbolnăvește, moare sau dispare, reveniți în aceeași zi. Următoarele doze antirabice: ___",
+"Reveniți imediat dacă: aveți mai multă roșeață, umflătură, puroi, febră, dungi roșii sau nu puteți mișca degetele",
+"Control: verificarea rănii în ___ zile (24-48 h)"
+],
+"card": "155"
+},
+{
+"id": "h29",
+"t": "Boală inflamatorie pelvină, ambulatoriu",
+"sp": "gine",
+"orders": [
+"Dietă: normală",
+"Monitorizare: temperatură, TA și puls din oră în oră cât e în UPU",
+"Acces i.v.: doar la vărsături sau febră",
+"Test de sarcină înainte de tratament: ___",
+"Ceftriaxonă · 500 mg (1 g dacă ≥ 150 kg) · i.m. · doză unică",
+"Doxiciclină · 100 mg · p.o. · la 12 h timp de 14 zile",
+"Metronidazol · 500 mg · p.o. · la 12 h timp de 14 zile",
+"Ibuprofen · 600 mg cu mâncare · p.o. · la 8 h. Ondansetron · 4 mg · p.o. · la 8 h dacă are greață",
+"Investigații: PCR pentru Chlamydia și gonococ, HIV, sifilis, hepatită B, hemogramă, proteina C reactivă, sumar de urină, ecografie pelvină dacă are masă, durere severă sau ai dubii",
+"Sună-mă dacă: test de sarcină pozitiv, temperatură > 38,5 °C, vărsături, abdomen rigid, masă anexială. Aceste paciente se internează"
+],
+"discharge": [
+"Diagnostic: boală inflamatorie pelvină, ușoară-moderată",
+"Ce s-a făcut: consult, probe trimise în data de ___, ceftriaxonă ___ mg i.m.",
+"Tratament acasă: doxiciclină 100 mg la 12 h și metronidazol 500 mg la 12 h, ambele 14 zile, cu mâncare și un pahar plin cu apă. Evitați soarele puternic",
+"Fără contact sexual până când dumneavoastră și partenerul ați terminat tratamentul. Și partenerii din ultimele 60 de zile trebuie tratați",
+"Dacă aveți sterilet, poate rămâne pe loc dacă vă simțiți mai bine în 48-72 de ore",
+"Reveniți imediat dacă: aveți mai multă durere, febră, vărsați și nu puteți lua comprimatele, leșinați sau vă întârzie menstruația",
+"Control: verificare în ___ zile (obligatoriu în 72 h). Repetați testul pentru Chlamydia și gonococ la 3 luni"
+],
+"card": "178"
+},
+{
+"id": "h30",
+"t": "Luxație de umăr, redusă",
+"sp": "trauma",
+"orders": [
+"Dietă: nimic per os până la reducere, apoi normală",
+"Poziție: brațul sprijinit în poziția cea mai comodă",
+"Înainte și după reducere: puls radial, mișcările mâinii, sensibilitatea pe deltoid (nervul axilar): ___",
+"Monitorizare: EKG continuu, SpO2, capnografie dacă ai și TA la 5 min în timpul sedării, apoi la 15 min până e complet treaz",
+"Acces i.v.: o linie. Oxigen și echipament de cale aeriană la pat",
+"Lidocaină 1% · 20 ml (200 mg, maximum 4,5 mg/kg) · intraarticular · o dată, așteaptă 15 min. Prima opțiune fără sedare",
+"Dacă e nevoie de sedare: propofol · 0,5-1 mg/kg · i.v. în 1-3 min · apoi 0,25-0,5 mg/kg la 3-5 min. Jumătate de doză la vârstnici. Un al doilea medic pentru calea aeriană",
+"Paracetamol · 1 g · p.o. sau i.v. · la 8 h",
+"Radiografie în 2 planuri înainte (excepție: recidivă tipică fără traumă) și mereu după reducere",
+"Sună-mă dacă: puls absent, amorțeală sau slăbiciune nouă, fractură de col humeral, reducere eșuată după 2 încercări, SpO2 < 92%"
+],
+"discharge": [
+"Diagnostic: luxație de umăr ___, partea ___, episodul numărul ___",
+"Ce s-a făcut: reducere în data de ___ la ora ___, radiografie după reducere: ___. Puls și sensibilitate: ___",
+"Tratament acasă: eșarfă timp de ___ săptămâni (de obicei 1-3). Paracetamol 1 g la 8 h, plus ibuprofen 400 mg la 8 h cu mâncare până la 5 zile, dacă îl puteți lua",
+"Mișcați degetele, încheietura și cotul de mai multe ori pe zi începând de azi. Nu ridicați brațul în lateral și nu îl rotiți în afară până la control",
+"Nu conduceți cu eșarfa și nici 24 de ore după sedare",
+"Reveniți imediat dacă: umărul iese din nou, mâna e rece, palidă sau amorțită, nu puteți mișca degetele sau durerea crește mult",
+"Control: ortoped în ___ zile (ideal în cel mult 7) pentru începerea recuperării"
+],
+"card": "153"
+}
+]

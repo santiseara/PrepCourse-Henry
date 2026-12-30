@@ -2,6 +2,8 @@
 
 > Clon griego de la oferta de guardia (copia de la tienda HR): tienda `epeigousa-iatriki-xoris-eikasies` con landing EL, 8 ebooks de la IA de Impul, embudo 4 UP + 4 DS al 50 %, app de entrega sin login y 10 ads EM01-EM10 con voz Orus en griego. Palabra clave: **EMERGENCY EL**.
 
+> **Entregable desde el 30/12/2026:** app de las 180 tarjetas y bonos en PDF nuevos, ver [[emergency-app-tarjetas]].
+
 ## Ideas clave
 - **Pedido (27/12/2026):** «Haceme la oferta de emergency pero en griego, completa, con todo, como siempre, subime todo a impultienda».
 - **Precio:** **19,90 €** en ads y landing (tachado 97 €). En Impul: principal **US$ 21,30** (tachado 103,81). Bonos tachados 15,95 / 10,59 / 8,45. UP 59,90 / 39,90 / 20,90 / 59,90 (tachados ×2), DS al 50 %.

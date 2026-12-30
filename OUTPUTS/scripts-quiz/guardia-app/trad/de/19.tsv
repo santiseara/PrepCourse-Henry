@@ -1,0 +1,662 @@
+9500	Auf die Neutrophilenzahl warten
+9501	Kein Eiter und ein unauffälliges Röntgen schließen eine Infektion nicht aus
+9502	MASCC < 21, Hypotonie, neuer Sauerstoffbedarf → aufnehmen; Schock → Intensivstation
+9503	Alle → Onkologie oder Hämatologie
+9504	Zeit bis zum Antibiotikum notiert
+9505	Nächste Dosis angeordnet
+9506	Geringes Risiko: Telefon, 1 h bis zur Klinik, Kontrolle in 24 h
+9507	Chemotherapie
+9508	Neutropenie
+9509	Leukämie
+9510	V. a. infektiöse Endokarditis
+9511	Fieber bei Klappenerkrankung, Prothese, Device, i.v. Drogenkonsum oder neuem Herzgeräusch
+9512	3 Kulturen
+9513	vor dem Antibiotikum, wenn stabil
+9514	Fieber + Schlaganfall
+9515	Lange PQ-Zeit
+9516	Aortenwurzelabszess
+9517	Drei Blutkultursets aus getrennten Venen
+9518	EKG: PQ-Zeit vergleichen
+9519	Echokardiographie: transthorakal, dann transösophageal
+9520	Blutbild, CRP, Kreatinin, Urinstatus
+9521	Datum der Prothese, Zahnbehandlung, Injektion
+9522	Stabil: zuerst Kulturen, das Antibiotikum kann auf das Team warten. Septisch oder dekompensiert: Kulturen, dann sofort behandeln.
+9523	Nativklappe, oder Prothese ≥ 12 Monate
+9524	S. aureus abdecken bei akutem Verlauf oder i.v. Drogenkonsum: Ceftriaxon ersetzen durch Flucloxacillin 2 g i.v. alle 4 h + Gentamicin 3 mg/kg i.v. täglich.
+9525	Prothese < 12 Monate oder nosokomial
+9526	Vancomycin · 15 mg/kg i.v. alle 12 h
+9527	Gentamicin · 3 mg/kg i.v. täglich
+9528	Rifampicin · 300 mg p.o. oder i.v. alle 8 h
+9529	Rifampicin später beginnen, nach fachärztlichem Rat.
+9530	Penicillinallergie, Nativklappe
+9531	Das bedeutet frühe OP.
+9532	Schlaganfall
+9533	CT-Angiographie. Keine Thrombolyse; Thrombektomie erwägen.
+9534	Orales Antibiotikum bei unklarem Fieber und Klappenerkrankung: sterile Kulturen
+9535	Antikoagulation beginnen
+9536	Ein negatives transthorakales Echo schließt sie nicht aus
+9537	Herzinsuffizienz, AV-Block, Abszess, Embolien oder Prothese → Herzchirurgie und Intensivstation
+9538	Alle → aufnehmen, Endokarditis-Team
+9539	Kulturen mit Uhrzeit und Entnahmestelle beschriftet
+9540	EKG täglich
+9541	Kreatinin und Medikamentenspiegel
+9542	Endokarditis
+9543	Herzgeräusch
+9544	Klappenprothese
+9545	Embolie
+9546	Fieber unklarer Ursache
+9547	Septische Arthritis
+9548	Akut überwärmtes, geschwollenes Gelenk mit Bewegungseinschränkung
+9549	Zuerst punktieren
+9550	dann Antibiotikum
+9551	> 50.000/mm³
+9552	Leukozyten: verdächtig
+9553	Stunden zählen
+9554	für den Knorpel
+9555	Gelenkpunktat: Gram, Kultur, Zellzahl, Kristalle
+9556	Blutbild, CRP, Kreatinin, Harnsäure
+9557	Röntgen; Sono bei der Hüfte
+9558	Sexualanamnese: Abstriche Rachen, Urethra, Zervix, Rektum
+9559	Kristalle schließen eine Infektion nicht aus: Gicht und Sepsis können sich ein Gelenk teilen.
+9560	Durch gesunde Haut punktieren
+9561	Lidocain 1 % · 2-5 ml nur in die Haut
+9562	Antikoagulanzien sind kein Hindernis.
+9563	Grampositiv, oder nichts gesehen
+9564	≤ 1 g/h. Region mit wenig MRSA: Cefazolin 2 g i.v. alle 8 h oder Flucloxacillin 2 g i.v. alle 6 h.
+9565	Älter, immunsupprimiert oder gramnegativ
+9566	Pseudomonas-Risiko: stattdessen Cefepim 2 g i.v. alle 8 h.
+9567	Jung, Sehnen und Pusteln: Gonokokken
+9568	Ceftriaxon · 1 g i.v. täglich
+9569	Doxycyclin · 100 mg p.o. alle 12 h, 7 Tage
+9570	Doxycyclin, wenn Chlamydien nicht ausgeschlossen sind.
+9571	Gelenk entlasten
+9572	Orthopädie: wiederholte Punktion, Arthroskopie oder offen. Hüfte: OP.
+9573	Morphin · 2-4 mg i.v., titrieren
+9574	Antibiotikum vor der Punktion beim stabilen Patienten
+9575	Eine niedrige Zellzahl schließt sie nicht aus
+9576	Gelenkprothese: nicht in der Notaufnahme punktieren, Orthopädie anrufen
+9577	Alle → sofort Orthopädie, aufnehmen
+9578	Sepsis → Antibiotikum nicht verzögern, Intensivstation
+9579	Punktat im Labor, Kristalle angefordert
+9580	Gelenk ruhiggestellt
+9581	heißes Gelenk
+9582	Knieschwellung
+9583	Gicht
+9584	Arthritis
+9585	Gonokokken
+9586	Influenza und COVID-19 bei Erwachsenen mit Risiko
+9587	Virale Atemwegsinfektion mit Risiko durch Alter, Erkrankung oder Schwangerschaft
+9588	optimal für Influenza-Medikamente
+9589	≤ 5 Tage
+9590	orales COVID-Virostatikum
+9591	SpO₂ < 94 %
+9592	aufnehmen und behandeln
+9593	SpO₂ in Ruhe und beim Gehen
+9594	Influenza- und SARS-CoV-2-Test
+9595	Kreatinin/eGFR
+9596	Alle aktuellen Medikamente: Ritonavir-Interaktionen
+9597	Röntgen-Thorax bei Hypoxie oder Rasselgeräuschen
+9598	Hohes Risiko oder stationär: Oseltamivir auf Verdacht, auch nach 48 h.
+9599	Oseltamivir · 75 mg p.o. alle 12 h, 5 Tage
+9600	KrCl 31-60: 30 mg alle 12 h. KrCl 11-30: 30 mg täglich.
+9601	Influenza, ambulant, Einzeldosis
+9602	Baloxavir · 40 mg p.o.; 80 mg bei ≥ 80 kg
+9603	Nicht in der Schwangerschaft. Nicht mit Milchprodukten oder Antazida.
+9604	COVID-19 mit hohem Risiko, keine Hypoxie, ≤ 5 Tage
+9605	Nirmatrelvir/Ritonavir · 300/100 mg p.o. alle 12 h, 5 Tage
+9606	eGFR 30-59: 150/100 mg alle 12 h. eGFR < 30: 300/100 mg einmal am Tag 1, dann 150/100 mg täglich für 4 Tage.
+9607	Interaktion verhindert es, ≤ 7 Tage
+9608	Remdesivir · 200 mg i.v., dann 100 mg i.v. täglich für 2 Tage
+9609	Über 30-120 min.
+9610	COVID-19 mit Sauerstoffbedarf
+9611	Dexamethason · 6 mg p.o. oder i.v. täglich, bis 10 Tage
+9612	Ziel SpO₂ 92-96 %.
+9613	Dexamethason bei COVID-19 ohne Hypoxie: schädlich
+9614	Nirmatrelvir/Ritonavir mit Simvastatin, Amiodaron, Rivaroxaban, Tacrolimus: jedes Medikament prüfen
+9615	Antibiotikum ohne Zeichen einer bakteriellen Pneumonie
+9616	Zweites Fieber nach Besserung: Staphylokokken-Pneumonie
+9617	SpO₂ < 94 %, Atemfrequenz > 24, Verwirrtheit → aufnehmen
+9618	Steigender Sauerstoffbedarf → Intensivstation
+9619	SpO₂ beim Gehen dokumentiert
+9620	Dosis an die Niere angepasst
+9621	Wiederkommen bei Atemnot, Brustschmerz, Verwirrtheit
+9622	Grippe
+9623	COVID
+9624	Oseltamivir
+9625	Paxlovid
+9626	Malaria mit Organversagen oder Parasitämie > 10 % (≥ 5 % bei Nichtimmunen)
+9627	2,4 mg/kg
+9628	Artesunat i.v.
+9629	0, 12, 24 h
+9630	die ersten drei Dosen
+9631	jetzt prüfen
+9632	Dicker Tropfen und Ausstrich mit % Parasitämie, Schnelltest
+9633	BZ, BGA, Laktat
+9634	Blutbild, Kreatinin, Bilirubin
+9635	Schwangerschaftstest, G6PD, Gewicht, bereiste Länder
+9636	Jedes Fieber nach einer Tropenreise ist Malaria bis zu drei negativen Ausstrichen über 48-72 h.
+9637	Ohne Verzögerung
+9638	Artesunat · 2,4 mg/kg i.v. bei 0, 12 und 24 h, dann täglich
+9639	Langsamer Bolus über 1-2 min, frisch rekonstituiert. Mindestens 24 h, maximal 7 Tage.
+9640	Kein Artesunat
+9641	Artemether · 3,2 mg/kg i.m., dann 1,6 mg/kg täglich
+9642	oder Chinindihydrochlorid · 20 mg Salz/kg i.v. über 4 h, dann 10 mg Salz/kg alle 8 h
+9643	Chinin in Glukose 5 %, jede Dosis über 4 h, mit EKG. Keine Aufsättigung nach kürzlicher Einnahme von Chinin oder Mefloquin.
+9644	Dann Glukoseinfusion.
+9645	Schock oder mögliche Sepsis
+9646	Parasitämie ≤ 1 % und isst
+9647	Artemether/Lumefantrin · 80/480 mg p.o.
+9648	Beginn 8-24 h nach dem letzten Artesunat: bei 0 und 8 h, dann zweimal täglich. 3 Tage (WHO); falciparum 5 Tage, 10 Dosen (CDC 2026).
+9649	Mit der ersten Dosis auf die Spezies warten
+9650	Volumen großzügig: Lungenödem
+9651	Chinin als i.v. Bolus: tödliche Hypotonie und Hypoglykämie
+9652	Alle → Intensivstation und Infektiologie
+9653	Anurie oder refraktäre Azidose → Dialyse
+9654	BZ alle 1-4 h
+9655	Parasitämie alle 12 h
+9656	Hb wöchentlich für 4 Wochen: verzögerte Hämolyse
+9657	Primaquin bei vivax oder ovale, nach G6PD
+9658	Malaria
+9659	Reise
+9660	falciparum
+9661	Afrika
+9662	Trismus, Rigidität und schmerzhafte Spasmen bei klarem Bewusstsein
+9663	Klinisch
+9664	kein Test bestätigt ihn
+9665	500 I.E. i.m.
+9666	humanes Immunglobulin
+9667	der Laryngospasmus tötet
+9668	Wunde oder Injektion, Impfanamnese
+9669	BGA, CK, Kreatinin, K⁺
+9670	Kalzium: Tetanie ausschließen
+9671	Antipsychotikum oder Metoclopramid? Dystonie. Strychnin?
+9672	Klares Bewusstsein mit Spasmen, die Lärm oder Berührung auslösen: Tetanus, keine Epilepsie.
+9673	Ruhiger dunkler Raum; Atemweg bereit
+9674	Früh intubieren, wenn Spasmen die Atmung beeinträchtigen; Tracheotomie einplanen.
+9675	Toxin neutralisieren
+9676	Humanes Tetanus-Immunglobulin · 500 I.E. i.m., Einzeldosis
+9677	Vor der Wundversorgung. Falls nicht verfügbar: IVIG 200-400 mg/kg.
+9678	Spasmen beherrschen
+9679	Diazepam · 5-10 mg langsam i.v., nach Wirkung wiederholen
+9680	oder Midazolam-Infusion, auf der Intensivstation titriert
+9681	Hohe Tagesdosen sind üblich.
+9682	Autonomer Sturm oder anhaltende Spasmen
+9683	Magnesiumsulfat · 5 g i.v. über 20 min, dann 2-3 g/h
+9684	Reduzieren bei erloschenem Patellarsehnenreflex oder Niereninsuffizienz.
+9685	Quelle beseitigen
+9686	Metronidazol · 500 mg i.v. alle 6 h, 7-10 Tage
+9687	Jeweils über 20-30 min. Dann ausgedehntes Débridement.
+9688	Impfen
+9689	Tetanustoxoid-Impfstoff · 0,5 ml i.m.
+9690	An anderer Stelle; die Erkrankung hinterlässt keine Immunität.
+9691	Propranolol allein gegen die Hypertonie: plötzlicher Tod
+9692	Magnesium mit Sedativa ohne Atemwegsreserve
+9693	Débridement vor dem Immunglobulin
+9694	Trismus als Zahnproblem entlassen
+9695	Ineffektive Ventilation → intubieren, mit nicht depolarisierendem Mittel relaxieren
+9696	Reflexe und Atemfrequenz stündlich
+9697	RR kontinuierlich
+9698	CK und K⁺ täglich
+9699	Impfserie geplant
+9700	Kiefersperre
+9701	Spasmen
+9702	Opisthotonus
+9703	Wunde
+9704	HIV-Postexpositionsprophylaxe
+9705	Mögliche HIV-Exposition vor weniger als 72 Stunden
+9706	danach kein Nutzen
+9707	28 Tage
+9708	komplette Dauer
+9709	Erste Dosis sofort
+9710	vor den Laborbefunden
+9711	Art und Uhrzeit der Exposition
+9712	Indexperson: Status, Viruslast, Therapie
+9713	HIV-Antigen/Antikörper-Schnelltest
+9714	Kreatinin, Leberenzyme, Hepatitis B und C
+9715	Schwangerschaftstest; Syphilis, Gonorrhö, Chlamydien bei sexueller Exposition
+9716	Gib die erste Dosis schon in der Triage, Formulare später.
+9717	Wasser und Seife; Augen oder Mund mit Wasser oder NaCl
+9718	Nicht drücken, keine Bleiche.
+9719	Ist sie indiziert?
+9720	Ja: analer, vaginaler, Nadel- oder Schleimhautkontakt mit Blut oder Genitalsekret einer positiven oder unbekannten Hochrisiko-Quelle. Nein: Urin, Speichel, intakte Haut oder sexuelle Quelle mit nicht nachweisbarer Viruslast.
+9721	Bevorzugt, 28 Tage
+9722	Bictegravir/Emtricitabin/Tenofoviralafenamid · 50/200/25 mg p.o. täglich
+9723	oder Dolutegravir · 50 mg p.o. täglich + Tenofovirdisoproxil/Emtricitabin · 300/200 mg p.o. täglich (300 mg Fumarat = 245 mg Disoproxil)
+9724	KrCl < 50: kein Tenofovirdisoproxil in voller Dosis. KrCl < 30: Spezialist.
+9725	Hepatitis B
+9726	Impfstoff · 1 Erwachsenendosis i.m.
+9727	Wenn nicht immun. Zusätzlich Hepatitis-B-Immunglobulin 0,06 ml/kg i.m., wenn die Quelle positiv ist.
+9728	Sexuelle Gewalt
+9729	Ceftriaxon · 500 mg i.m.
+9730	Metronidazol · 500 mg p.o. alle 12 h, 7 Tage
+9731	Plus Notfallkontrazeption.
+9732	Zweierkombination: drei Wirkstoffe nehmen
+9733	Gleichzeitig Kalzium, Eisen, Antazida: blockieren die Resorption
+9734	Abruptes Absetzen bei Hepatitis B: Schub
+9735	Schwangerschaft, Nierenerkrankung oder Quelle mit resistentem Virus → sofort HIV-Spezialist
+9736	Erste Dosis geschluckt
+9737	Volle 28 Tage mitgegeben
+9738	HIV-Test nach 4-6 und 12 Wochen
+9739	Danach PrEP anbieten
+9740	Nadelstichverletzung
+9741	Vergewaltigung
+9742	HIV
+9743	PEP
+9744	Exposition
+9745	Kondom gerissen
+9746	Obere GI-Blutung, nicht varikös
+9747	Hämatemesis oder Meläna ohne V. a. portale Hypertension
+9748	Hb < 7 g/dL
+9749	transfundieren
+9750	Endoskopie
+9751	Score 0-1
+9752	Glasgow-Blatchford: nach Hause
+9753	Puls, RR, Schockindex
+9754	Blutbild, Harnstoff, Kreatinin, Gerinnung, Laktat
+9755	Blutgruppe und Kreuzprobe
+9756	EKG bei über 50 oder Herzkranken
+9757	NSAR, ASS, Antikoagulans, Lebererkrankung?
+9758	Der frühe Hb kann bei massiver Blutung normal sein. Vertraue Puls und Laktat.
+9759	Zwei großlumige Zugänge, nüchtern
+9760	Balancierte Vollelektrolytlösung · 500 ml i.v. bei Hypotonie
+9761	Dann früh Blut, nicht literweise Volumen.
+9762	Transfundieren
+9763	EK · Ziel-Hb 7-9 g/dL
+9764	Herzerkrankung: Schwelle 8 g/dL. Verblutend: Massivtransfusion.
+9765	Säuresuppression
+9766	Pantoprazol · 80 mg i.v. über 5 min
+9767	Dann 8 mg/h, oder 40 mg i.v. alle 12 h
+9768	80 mg in 100 ml NaCl 0,9 % = 0,8 mg/ml, 10 ml/h.
+9769	Magen entleeren
+9770	Erythromycin · 250 mg i.v. über 20-30 min
+9771	30-120 min vor der Endoskopie. QT prüfen.
+9772	Pausieren. Nur bei Lebensgefahr antagonisieren. Thrombozyten < 50.000/mm³ und Blutung: transfundieren.
+9773	Endoskopie nach Stabilisierung
+9774	Innerhalb von 24 h; früher, wenn trotz Stabilisierung instabil.
+9775	Tranexamsäure: kein Nutzen, mehr Thrombosen
+9776	Meläna entlassen, weil der Hb normal ist
+9777	Endoskopie wegen INR < 2,5 verzögern
+9778	ASS zur Sekundärprophylaxe länger als 3-5 Tage pausieren
+9779	Schock, anhaltende Hämatemesis → Intensivstation, sofort Endoskopie, intubieren bei gefährdetem Atemweg
+9780	Endoskopie erfolglos → interventionelle Radiologie oder Chirurgie
+9781	Früherer Aortenersatz → CT-Angiographie, Gefäßchirurgie
+9782	Hb alle 4-6 h
+9783	Gekreuzte Konserven verfügbar
+9784	Plan bei Rezidivblutung notiert
+9785	H.-pylori-Test angefordert
+9786	Meläna
+9787	Hämatemesis
+9788	Ulkus
+9789	Teerstuhl
+9790	NSAR
+9791	Varizenblutung
+9792	Obere GI-Blutung bei bekannter oder vermuteter Zirrhose
+9793	Zuerst das Medikament
+9794	vor der Endoskopie
+9795	≤ 12 h
+9796	Hb 7-8 g/dL
+9797	nicht überschreiten
+9798	Blutbild, Gerinnung, Kreatinin, Na⁺, Bilirubin
+9799	Laktat, Blutkulturen
+9800	Aszites? Diagnostische Punktion
+9801	Bewusstseinslage, Child-Pugh-Score
+9802	Vasoaktives Medikament und Antibiotikum auf Verdacht: beide senken die Letalität.
+9803	Intubieren bei massiver Hämatemesis oder Somnolenz.
+9804	Restriktiv transfundieren
+9805	Ziel 7-8. Kristalloid 250-500 ml nur bei Hypotonie.
+9806	Vasoaktives Medikament, eines davon
+9807	Octreotid · 50 mcg i.v. als Bolus, dann 50 mcg/h
+9808	oder Terlipressin · 2 mg i.v. alle 4 h (1 mg bei < 50 kg)
+9809	oder Somatostatin · 250 mcg i.v. als Bolus, dann 250 mcg/h
+9810	2-5 Tage. Octreotid 500 mcg in 250 ml = 25 ml/h.
+9811	Ceftriaxon · 1 g i.v. alle 24 h, bis 7 Tage
+9812	Vor der Endoskopie
+9813	30-120 min vorher. QT prüfen.
+9814	Enzephalopathie vorbeugen
+9815	Lactulose · 30 ml p.o. oder über Sonde alle 6-8 h
+9816	Ziel 2-3 weiche Stühle pro Tag.
+9817	Zu viel transfundieren: erhöht den Pfortaderdruck, Rezidivblutung
+9818	Plasma zur INR-Korrektur: nutzlos und mehr Volumen
+9819	Terlipressin bei SpO₂ < 90 %, koronarer oder peripherer Ischämie: kontraindiziert
+9820	Betablocker bei aktiver Blutung
+9821	Alle → Intensivstation und Endoskopie
+9822	Nicht beherrscht → Ballon ≤ 24 h oder Ösophagusstent, dann TIPS
+9823	Child-Pugh C 10-13, oder B > 7 mit aktiver Blutung → präemptiver TIPS innerhalb von 72 h
+9824	SpO₂, EKG und Na⁺ unter Terlipressin
+9825	Betablocker nach Tag 2-5 geplant
+9826	Zirrhose
+9827	Varizen
+9828	portale Hypertension
+9829	Untere GI-Blutung
+9830	Frisches Blut oder Koagel peranal
+9831	Schockindex ≥ 1
+9832	sofort CT-Angiographie
+9833	Oakland ≤ 8
+9834	Entlassung sicher
+9835	1 von 7
+9836	hat die Quelle im oberen GI-Trakt
+9837	Rektale Untersuchung und Proktoskopie
+9838	Blutbild, Kreatinin, Gerinnung, Laktat
+9839	NSAR, Plättchenhemmer, Antikoagulans?
+9840	Rotes Blut mit Hypotonie: denk zuerst an eine obere GI-Blutung und such danach.
+9841	Früh EK
+9842	Dann CT-Angiographie während der Blutung, bei Nachweis Embolisation.
+9843	Herzerkrankung: < 8 g/dL.
+9844	V. a. obere Quelle
+9845	Zuerst Gastroskopie.
+9846	Pausieren. Lebensbedrohlich: antagonisieren nach Protokoll Antagonisierung.
+9847	Stabil, stationär: Koloskopie
+9848	Macrogol · 4 L p.o. über 3-4 h
+9849	Nicht dringend: während des Aufenthalts. Bei Risiko für Erbrechen: über Sonde, Oberkörper hoch.
+9850	Oakland ≤ 8, Blutung steht
+9851	Nach Hause; ambulante Koloskopie innerhalb von 2 Wochen bei über 50 oder Alarmzeichen.
+9852	Ohne Untersuchung Hämorrhoiden verantwortlich machen
+9853	Tranexamsäure: kein Nutzen
+9854	NSAR nach Divertikelblutung wieder ansetzen
+9855	Unverhältnismäßiger Schmerz plus Blut: Ischämie, sofort CT
+9856	Schockindex ≥ 1 oder > 4 Konserven → Intensivstation und interventionelle Radiologie
+9857	Aortenprothese → Gefäßchirurgie
+9858	Embolisation erfolglos → Chirurgie
+9859	Hb alle 6 h
+9860	Stühle dokumentiert
+9861	ASS zur Sekundärprophylaxe fortgeführt
+9862	Datum für den Wiederbeginn der Antikoagulation, meist bis Tag 7
+9863	rektale Blutung
+9864	Hämatochezie
+9865	Divertikel
+9866	Hämorrhoiden
+9867	Kolitis
+9868	Akute Pankreatitis
+9869	Epigastrischer Schmerz mit Lipase ≥ 3-fach der Norm
+9870	2 von 3
+9871	Schmerz, Lipase × 3, Bildgebung
+9872	1,5 ml/kg/h
+9873	Volumen, nicht mehr
+9874	mit dem Essen beginnen
+9875	Lipase (einmal: nicht wiederholen)
+9876	Leberenzyme, Bilirubin, Kalzium, Triglyzeride
+9877	Blutbild, Harnstoff, Kreatinin, BGA mit Laktat
+9878	Gallenwegssono
+9879	EKG; Röntgen-Thorax
+9880	Der Schweregrad zeigt sich in 48 h, nicht am Lipasewert. Achte auf Harnstoff, Hämatokrit und Atmung.
+9881	Volumen, moderat
+9882	Ringer-Laktat · 10 ml/kg i.v. über 2 h, wenn trocken
+9883	Dann 1,5 ml/kg/h i.v.
+9884	Nach 12, 24, 48 h reevaluieren. Stopp bei Überwässerung.
+9885	Paracetamol · 1 g i.v. alle 6 h
+9886	Morphin · 2-4 mg i.v. alle 5-10 min, titrieren
+9887	Opioide sind hier sicher.
+9888	Ondansetron · 4 mg i.v. alle 8 h
+9889	Früh ernähren
+9890	Fettarme feste Kost nach Verträglichkeit. Bis Tag 3-5 nicht möglich: Magensonde, nicht parenteral.
+9891	Cholangitis
+9892	ERCP innerhalb von 24 h.
+9893	Triglyzeride > 1000 mg/dL (11,3 mmol/L)
+9894	Normalinsulin · 0,1 I.E./kg/h i.v. + Glukose 5-10 %
+9895	Bei Hyperglykämie oder schwerem Verlauf. K⁺ und BZ stündlich.
+9896	Aggressive Volumentherapie: respiratorische Insuffizienz ohne Nutzen
+9897	Prophylaktische Antibiotika, auch bei Nekrose
+9898	CT am Tag 1 bei klarer Diagnose
+9899	Inferioren Infarkt, Ulkusperforation, Aneurysma übersehen
+9900	Organversagen > 48 h, SpO₂ < 90 %, Schock → Intensivstation
+9901	Gallensteine → Chirurgie: Cholezystektomie im selben Aufenthalt
+9902	Harnstoff, Hämatokrit, Kreatinin nach 12-24 h
+9903	SpO₂ alle 4 h
+9904	Thromboseprophylaxe begonnen
+9905	Oberbauchschmerz
+9906	Lipase
+9907	Akute Gastroenteritis mit Dehydratation
+9908	Akute Diarrhö und Erbrechen mit Flüssigkeitsverlust
+9909	Zuerst oral
+9910	wenn Schlucken möglich
+9911	Blut oder Fieber
+9912	Kultur, kein Loperamid
+9913	Wenig Urin
+9914	mittelschwere Dehydratation
+9915	Vitalzeichen, Gewicht
+9916	K⁺, Na⁺, Kreatinin bei mittelschwerem Verlauf oder Älteren
+9917	Stuhlkultur/PCR bei Blut, Fieber, > 7 Tagen oder Ausbruch
+9918	Antibiotika in den letzten 3 Monaten? C. difficile
+9919	Erbrechen ohne Diarrhö: Ileus, Infarkt, Ketoazidose, Schwangerschaft?
+9920	Orale Rehydratationslösung · 2-4 L über 4 h in kleinen Schlucken
+9921	Dann 200-400 ml nach jedem flüssigen Stuhl.
+9922	Ondansetron · 4-8 mg p.o. oder 4 mg i.v. über 2-5 min
+9923	Nach 20-30 min erneut oral versuchen.
+9924	Schwer oder Schock
+9925	Ringer-Laktat · 30 ml/kg i.v. in 30 min
+9926	Dann 70 ml/kg über 2,5 h
+9927	Choleraartiger Verlust. Ältere oder Herzkranke: Boli zu 500 ml und reevaluieren.
+9928	Kaliumchlorid · 20-40 mEq p.o.
+9929	Bei < 3,0: i.v., ≤ 10 mEq/h.
+9930	Wässrig, kein Fieber, kein Blut
+9931	Loperamid · 4 mg p.o., dann 2 mg nach jedem Stuhl
+9932	Maximal 16 mg/Tag, 2 Tage.
+9933	Dysenterie oder schwere Reisediarrhö
+9934	Azithromycin · 1 g p.o. Einzeldosis, oder 500 mg täglich für 3 Tage
+9935	Antibiotika oder Loperamid bei V. a. STEC (E. coli O157): hämolytisch-urämisches Syndrom
+9936	Schmerz bei Älteren als Gastroenteritis einordnen: Ischämie
+9937	ACE-Hemmer, Diuretikum, Metformin, SGLT2 bei Dehydratation weitergeben
+9938	Schock, Kreatininverdopplung, Na⁺ < 125 oder kann nicht trinken → aufnehmen
+9939	Bretthartes oder sehr schmerzhaftes Abdomen → Chirurgie
+9940	≥ 500 ml getrunken ohne Erbrechen
+9941	Wasser gelassen
+9942	Wiederkommen bei Blut, Ohnmacht, 8 h ohne Urin
+9943	Lebensmittelvergiftung
+9944	Clostridioides-difficile-Infektion
+9945	≥ 3 flüssige Stühle in 24 h mit positivem C.-difficile-Test
+9946	≥ 15.000/mm³
+9947	Leukozyten: schwer
+9948	> 1,5 mg/dL
+9949	Kreatinin: schwer
+9950	Ileus, Schock
+9951	fulminant
+9952	Stuhltoxin/PCR: nur ungeformter Stuhl, keine Laxanzien
+9953	Blutbild, Kreatinin, Laktat, Albumin
+9954	CT Abdomen bei Distension oder Schmerz
+9955	Antibiotika in den letzten 3 Monaten, PPI
+9956	Sehr hohe Leukozyten unter Antibiotika: denk an C. difficile, auch ohne Diarrhö.
+9957	Auslösendes Antibiotikum möglichst absetzen
+9958	PPI überprüfen.
+9959	Erste Episode, schwer oder nicht
+9960	Fidaxomicin · 200 mg p.o. alle 12 h, 10 Tage
+9961	oder Vancomycin · 125 mg p.o. alle 6 h, 10 Tage
+9962	Keines verfügbar, nicht schwer
+9963	Metronidazol · 500 mg p.o. alle 8 h, 10-14 Tage
+9964	Fulminant: Hypotonie, Ileus, Megakolon
+9965	Vancomycin · 500 mg p.o. oder über Sonde alle 6 h
+9966	Metronidazol · 500 mg i.v. alle 8 h
+9967	Ileus: zusätzlich Vancomycin 500 mg in 100 ml NaCl 0,9 % rektal alle 6 h.
+9968	Rezidiv
+9969	oder Vancomycin ausschleichend
+9970	Dann Infektiologie: Mikrobiota-Therapie.
+9971	Dehydratation
+9972	Balancierte Vollelektrolytlösung · 500-1000 ml i.v.
+9973	K⁺ und Mg²⁺ ausgleichen.
+9974	Vancomycin i.v.: erreicht das Kolon nicht
+9975	Loperamid oder Opioide bei schwerem Verlauf: Megakolon
+9976	Alkoholgel tötet keine Sporen: Wasser und Seife
+9977	Kontrolltest zum Heilungsnachweis
+9978	Fulminant, Laktat > 2,2 mmol/L oder Leukozyten > 50.000 → Intensivstation und Chirurgie
+9979	Kolon > 6 cm oder Peritonitis → sofort Chirurgie
+9980	Einzelzimmer, Handschuhe und Kittel
+9981	Stuhlfrequenz und Abdomen täglich
+9982	Kreatinin nach 24 h
+9983	C. diff.
+9984	Antibiotika
+9985	Megakolon
+9986	Krankenhaus
+9987	Spontan bakterielle Peritonitis
+9988	Zirrhose mit Aszites und jede Verschlechterung
+9989	≥ 250/mm³
+9990	Neutrophile im Aszites
+9991	verhindert Nierenversagen
+9992	Alle punktieren
+9993	die mit Aszites aufgenommen werden
+9994	Sofort Parazentese: Zellzahl, Kultur, Albumin, Protein
+9995	Punktat am Bett in Blutkulturflaschen
+9996	Blutkulturen, Kreatinin, Na⁺, Bilirubin
+9997	Blutbild, Gerinnung
+9998	Jeder Dritte hat weder Fieber noch Schmerz. Verwirrtheit oder ein höheres Kreatinin kann das einzige Zeichen sein.
+9999	Punktion vor dem Antibiotikum, in derselben Stunde
+10000	Hohe INR oder niedrige Thrombozyten sind kein Hindernis; kein Plasma nötig.
+10001	Ambulant erworben
+10002	Ceftriaxon · 2 g i.v. alle 24 h
+10003	oder Cefotaxim · 2 g i.v. alle 8 h
+10004	5-7 Tage.
+10005	Nosokomial, kürzlich Antibiotika oder Schock
+10006	Zusätzlich Vancomycin 25-30 mg/kg i.v. bei MRSA-Risiko.
+10007	Albumin 20 % · 1,5 g/kg i.v. innerhalb von 6 h
+10008	Tag 3: 1 g/kg i.v.
+10009	70 kg: 105 g = 525 ml, dann 70 g. Langsam; auf Lungenödem achten.
+10010	Diuretika, NSAR, ACE-Hemmer; Betablocker pausieren, wenn systolisch < 90 mmHg.
+10011	Danach: Prophylaxe
+10012	Ciprofloxacin · 500 mg p.o. täglich
+10013	Langfristig, durch die Hepatologie.
+10014	Nicht punktieren, weil die INR 2,5 ist
+10015	Aminoglykosid: Nierenversagen
+10016	Mehrere Bakterien, Glukose < 50 mg/dL oder Protein > 1 g/dL: Perforation, CT
+10017	Schock, steigendes Kreatinin, Enzephalopathie ≥ Grad 3 → Intensivstation
+10018	V. a. sekundäre Peritonitis → Chirurgie und CT
+10019	Erste Episode → Transplantationsevaluation
+10020	Punktion nach 48 h wiederholen: Neutrophile ≥ 25 % gefallen
+10021	Albumin für Tag 3 angeordnet
+10022	Lactulose bei Enzephalopathie
+10023	Aszites
+10024	Hepatische Enzephalopathie
+10025	Zirrhose mit Verwirrtheit, Asterixis oder Koma
+10026	Auslöser finden
+10027	9 von 10 haben einen
+10028	2-3 Stühle/Tag
+10029	Lactulose-Ziel
+10030	Atemweg schützen
+10031	Na⁺, K⁺, Kreatinin, Blutbild, Gerinnung
+10032	Parazentese bei Aszites
+10033	Rektale Untersuchung: Blut, Obstipation
+10034	CCT bei erster Episode, Sturz, fokalem Zeichen oder fehlender Besserung
+10035	Ammoniak stellt die Diagnose nicht; bei einem normalen Wert suchst du eine andere Ursache.
+10036	Grad 3-4 oder Erbrechen: Oberkörper hoch, Intubation erwägen.
+10037	Blutung, Infektion, Obstipation, Sedativa, Diuretika, niedriges K⁺ oder Na⁺.
+10038	Lactulose · 30 ml (20 g) p.o. alle 1-2 h bis zum Stuhlgang
+10039	Dann 15-30 ml alle 8-12 h
+10040	Kann nicht schlucken
+10041	Lactulose-Einlauf · 300 ml in 700 ml Wasser, 30-60 min halten
+10042	Alle 4-6 h wiederholen. Oder über Magensonde.
+10043	Zweite Episode oder langsames Ansprechen
+10044	Zusätzlich Rifaximin · 550 mg p.o. alle 12 h
+10045	Oder 400 mg alle 8 h, je nach lokalem Präparat.
+10046	Kaliumchlorid · 40 mEq p.o.
+10047	K⁺ bei < 3,5. Thiamin bei Alkohol oder Mangelernährung.
+10048	Benzodiazepin gegen Agitation: Koma; bei Gefährdung Haloperidol 0,5-1 mg mit QT-Kontrolle
+10049	Zu viel Lactulose: Dehydratation, Hypernatriämie, Verschlechterung
+10050	Eiweißrestriktion: schädlich
+10051	Leber annehmen: Subduralhämatom, Hypoglykämie, Wernicke, Alkoholentzug
+10052	Grad 3-4 → Intensivstation
+10053	Keine Besserung in 24-48 h → CCT und neu denken
+10054	Rezidivierend → Hepatologie, Transplantation
+10055	Stühle gezählt
+10056	Orientierung und Asterixis in jeder Schicht
+10057	Na⁺ und K⁺ täglich
+10058	Angehörige kennen das Lactulose-Ziel; kein Autofahren
+10059	Asterixis
+10060	Ammoniak
+10061	Flapping Tremor
+10062	Akutes Leberversagen
+10063	Ikterus, INR ≥ 1,5 und Enzephalopathie ohne vorbestehende Zirrhose
+10064	INR ≥ 1,5
+10065	plus jede Verwirrtheit
+10066	NAC früh
+10067	auch bei unklarer Ursache
+10068	Transplantation
+10069	heute anrufen
+10070	INR, Glukose, BGA mit Laktat, Ammoniak
+10071	Leberenzyme, Bilirubin, Kreatinin, Phosphat
+10072	Paracetamolspiegel, Toxikologie, Schwangerschaftstest
+10073	Hepatitis A, B, E, HSV; Autoantikörper, Coeruloplasmin
+10074	Dopplersonographie der Leber
+10075	Die INR ist dein Prognosemarker: kein Plasma, außer bei Blutung.
+10076	150 mg/kg i.v. über 1 h
+10077	Dann 50 mg/kg über 4 h
+10078	Dann 100 mg/kg über 16 h
+10079	In 200, 500 und 1000 ml Glukose 5 %. Gewichtsgrenze 110 kg. Letzte Rate fortsetzen, bis INR < 2.
+10080	Ziel 140-180 mg/dL (7,8-10 mmol/L). Stündlich prüfen.
+10081	Enzephalopathie Grad 3-4: intubieren
+10082	NaCl 3 % · um Na⁺ bei 145-150 mEq/L zu halten
+10083	Oberkörper 30°, minimale Stimulation.
+10084	Weite Pupille, Strecksynergismen
+10085	Mannitol 20 % · 0,5-1 g/kg i.v. über 15-20 min
+10086	Wenn Osmolalität < 320 mOsm/kg und Diurese vorhanden.
+10087	Dann Hydrocortison 50 mg alle 6 h, wenn therapierefraktär.
+10088	Ammoniak > 150 µmol/L oder Anurie
+10089	Früh kontinuierliche Nierenersatztherapie.
+10090	Prophylaktisches Plasma: verschleiert die Prognose
+10091	Sedativa bei früher Agitation
+10092	Hypoglykämie übersehen: sie kehrt wieder
+10093	Alle → heute Intensivstation und Transplantationszentrum
+10094	Paracetamol: pH < 7,3 nach Volumen, oder INR > 6,5 + Kreatinin > 3,4 mg/dL (300 µmol/L) + Grad 3-4 → Hochdringlichkeitslistung
+10095	BZ und neurologische Untersuchung stündlich
+10096	INR, Laktat alle 6 h
+10097	Phosphat, K⁺ ersetzt
+10098	Verlegung vor Grad 3
+10099	Paracetamol
+10100	Pilze
+10101	Koagulopathie
+10102	Schwere alkoholische Hepatitis
+10103	Neuer Ikterus bei starkem Alkoholkonsum, Diskriminanzfunktion ≥ 32
+10104	Diskriminanzfunktion: schwer
+10105	MELD > 20
+10106	Prednisolon erwägen
+10107	Tag 7
+10108	Lille-Score: stoppen oder weiter
+10109	Bilirubin, AST, ALT (AST/ALT > 1,5, beide < 400)
+10110	INR/Prothrombinzeit, Kreatinin, Blutbild
+10111	Blut- und Urinkulturen, Röntgen-Thorax, Aszitespunktion
+10112	Sono; Hepatitis B, C, HIV
+10113	Letzter Alkohol und Entzugszeichen
+10114	Fieber und hohe Leukozyten können die Hepatitis selbst sein: Kulturen vor dem Steroid.
+10115	Diskriminanzfunktion
+10116	4,6 × (Prothrombinzeit − Kontrolle, in s) + Bilirubin in mg/dL.
+10117	Vitamine vor Glukose
+10118	Thiamin · 200-500 mg i.v. täglich
+10119	Folsäure · 1 mg p.o. täglich
+10120	Wernicke-Zeichen: 500 mg i.v. alle 8 h.
+10121	Entzug
+10122	Lorazepam · 1-2 mg p.o. oder i.v., nach CIWA-Ar-Score
+10123	Gegenüber Diazepam bevorzugt.
+10124	Schwer und keine Kontraindikation
+10125	Prednisolon · 40 mg p.o. täglich, 28 Tage
+10126	oder Methylprednisolon · 32 mg i.v. täglich
+10127	Am Tag 7 absetzen, wenn Lille > 0,45. Mit der Hepatologie.
+10128	Kann zu Prednisolon ergänzt werden
+10129	Acetylcystein · i.v. für 5 Tage
+10130	Nach Hausstandard.
+10131	Ernähren
+10132	30-35 kcal/kg/Tag und Eiweiß 1,2-1,5 g/kg/Tag; Sonde bei geringer Aufnahme.
+10133	Steroid bei unkontrollierter Infektion, aktiver GI-Blutung, Kreatinin > 2,5 mg/dL oder unbehandelter Hepatitis B
+10134	ALT > 400: andere Ursache suchen
+10135	NSAR, Aminoglykoside, zu viel Diuretika: Nierenversagen
+10136	Enzephalopathie, Nierenversagen oder MELD > 30 → Intensivstation oder Leberzentrum
+10137	Kein Ansprechen am Tag 7 → frühe Transplantation oder Palliativteam
+10138	Kreatinin und Na⁺ täglich
+10139	Lille-Datum in der Kurve
+10140	Alkoholtherapie vor der Entlassung begonnen
+10141	Hepatitis
+10142	Maddrey-Score
+10143	Leber
+10144	Anhaltendes Erbrechen
+10145	Erbrechen, das nicht aufhört: behandeln und Ursache finden
+10146	Zuerst QT
+10147	vor dem zweiten Medikament
+10148	Keine Diagnose
+10149	K⁺, Mg²⁺ niedrig
+10150	beides ersetzen
+10151	EKG: QT und Ischämie
+10152	BZ, Ketone, K⁺, Na⁺, Kreatinin, BGA
+10153	Lipase, Leberenzyme, Kalzium
+10154	Abdomen, Bruchpforten, Kopfschmerz, Medikamente, Cannabis
+10155	Bevor du Gastroenteritis schreibst: Infarkt, Ketoazidose, Ileus, Schwangerschaft, erhöhten Hirndruck und Vergiftung ausschließen.
+10156	Balancierte Vollelektrolytlösung oder NaCl 0,9 % · 1 L i.v. über 1 h
+10157	Langsamer bei Herz- oder Niereninsuffizienz.
+10158	Nach 15-30 min einmal wiederholbar. p.o./Schmelztablette 4-8 mg.
+10159	Zweitlinie, andere Klasse
+10160	Metoclopramid · 10 mg i.v. über 15 min
+10161	Maximal 30 mg/Tag. Nicht bei Ileus oder Parkinson.

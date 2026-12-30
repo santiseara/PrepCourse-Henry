@@ -1,0 +1,2123 @@
+[
+{
+"id": "101",
+"sp": "neuro",
+"t": "Herseninfarct: trombolyse",
+"s": "Invaliderende uitval, laatst goed gezien < 4,5 uur geleden",
+"sev": "max",
+"k": [
+[
+"4,5 uur",
+"vanaf laatst goed gezien"
+],
+[
+"≤ 25 min",
+"deur tot CT hersenen"
+],
+[
+"≤ 60 min",
+"deur tot naald, ideaal ≤ 30"
+]
+],
+"ask": [
+"Exact tijdstip laatst goed gezien, NIHSS",
+"Eerst glucose: onder 60 mg/dL (3,3 mmol/L) corrigeren en opnieuw onderzoeken",
+"CT, dan zonder uitstel CT-angiografie",
+"INR en trombocyten alleen bij antistolling of verdenking stollingsstoornis"
+],
+"pearl": "Reken vanaf laatst goed gezien, niet vanaf het moment van vinden.",
+"steps": [
+{
+"h": "RR boven 185/110? Eerst verlagen",
+"d": [
+"Labetalol · 10-20 mg i.v.",
+"Nicardipine · 5 mg/h i.v.",
+"Urapidil · 12,5-25 mg i.v."
+],
+"n": "Kies er één. Labetalol in 1-2 min. Nicardipine: ophogen met 2,5 mg/h elke 5-15 min, max 15 mg/h."
+},
+{
+"h": "CT zonder bloed: trombolyse (kies één middel)",
+"d": [
+"Tenecteplase · 0,25 mg/kg i.v., max 25 mg",
+"Alteplase · 0,9 mg/kg i.v., max 90 mg"
+],
+"n": "Tenecteplase: eenmalige bolus in 5 s. Alteplase: 10% in 1 min, de rest in 60 min."
+},
+{
+"h": "Occlusie van een groot vat?",
+"d": [],
+"n": "Ook trombectomie, zonder op de trombolyse te wachten."
+},
+{
+"h": "Eerste 24 uur",
+"d": [],
+"n": "RR onder 180/105. Controle elke 15 min gedurende 2 uur, elke 30 min gedurende 6 uur, dan elk uur."
+},
+{
+"h": "Hoofdpijn, braken of slechter na trombolyse?",
+"d": [
+"Cryoprecipitaat · 10 eenheden i.v.",
+"Tranexaminezuur · 1 g i.v."
+],
+"n": "Stop alteplase, spoed-CT. Bij bloed: cryoprecipitaat in 10-30 min, tranexaminezuur in 10 min."
+}
+],
+"warn": [
+"Cardiale dosis tenecteplase (0,5 mg/kg)",
+"Antitrombotica binnen 24 uur na trombolyse",
+"INR boven 1,7, trombocyten onder 100.000/mm³, DOAC binnen 48 uur: geen trombolyse zonder specialist",
+"Geen trombolyse: uitgebreide hypodensiteit, endocarditis, aortadissectie, hersentumor, hoofdtrauma of neurochirurgie binnen 14 dagen"
+],
+"call": [
+"Occlusie van een groot vat → nu trombectomiecentrum",
+"Onbekend begin of 4,5-24 uur met nog te redden weefsel → stroketeam"
+],
+"out": [
+"Dosis en gewicht dubbel gecontroleerd",
+"Sliktest vóór orale inname",
+"CT na 24 uur vóór antitrombotica"
+],
+"kw": [
+"beroerte",
+"scheve mond",
+"afasie",
+"hemiparese",
+"trombolyse",
+"tenecteplase",
+"alteplase"
+],
+"ref": "AHA/ASA acute ischemic stroke 2026"
+},
+{
+"id": "102",
+"sp": "neuro",
+"t": "Herseninfarct buiten het tijdvenster",
+"s": "Geen trombolyse mogelijk, of niet-invaliderende uitval",
+"sev": "high",
+"k": [
+[
+"≤ 24 uur",
+"trombectomie nog mogelijk"
+],
+[
+"220/120",
+"RR alleen hierboven behandelen"
+],
+[
+"24-48 uur",
+"venster om acetylsalicylzuur te starten"
+]
+],
+"ask": [
+"CT en CT-angiografie: occlusie?",
+"Glucose aan bed",
+"ECG en troponine: atriumfibrilleren"
+],
+"pearl": "Buiten het trombolysevenster is niet buiten het trombectomievenster.",
+"steps": [
+{
+"h": "Occlusie binnen 24 uur?",
+"d": [],
+"n": "Bel eerst het trombectomiecentrum, ook bij basilarisocclusie."
+},
+{
+"h": "Sliktest, dan plaatjesremmer",
+"d": [
+"Acetylsalicylzuur · 300 mg oraal"
+],
+"n": "Bij mislukte sliktest: 300 mg rectaal. Daarna 75-100 mg per dag."
+},
+{
+"h": "Licht infarct (NIHSS ≤ 3), niet cardio-embolisch, geen trombolyse",
+"d": [
+"Acetylsalicylzuur · 300 mg oraal",
+"Clopidogrel · 300 mg oraal"
+],
+"n": "In plaats van stap 2, binnen 24 uur. Daarna acetylsalicylzuur 75-100 mg + clopidogrel 75 mg per dag gedurende 21 dagen, dan één middel."
+},
+{
+"h": "RR boven 220/120?",
+"d": [
+"Labetalol · 10 mg i.v.",
+"Nicardipine · 5 mg/h i.v."
+],
+"n": "Kies er één. Labetalol in 1-2 min. Slechts circa 15% verlagen in 24 uur."
+},
+{
+"h": "Bescherm de hersenen",
+"d": [
+"Paracetamol · 1 g oraal of i.v."
+],
+"n": "Bij temperatuur boven 38 °C: elke 6 uur, max 4 g/dag. Glucose 140-180 mg/dL (7,8-10 mmol/L). SpO2 ≥ 94%."
+}
+],
+"warn": [
+"Een RR van 180 of 200 verlagen: vergroot het infarct",
+"Orale medicatie of voedsel vóór de sliktest",
+"Therapeutische dosis heparine als routinebehandeling",
+"Dubbele plaatjesremming bij een groot infarct"
+],
+"call": [
+"Occlusie op CT-angiografie → trombectomiecentrum",
+"Sufheid bij een groot of cerebellair infarct → neurochirurgie en IC"
+],
+"out": [
+"Sliktest vastgelegd",
+"Pneumatische compressie bij immobiliteit",
+"Atorvastatine 80 mg oraal per dag bij atherosclerose"
+],
+"kw": [
+"laat herseninfarct",
+"wake-up stroke",
+"licht herseninfarct",
+"trombectomie",
+"hemiparese"
+],
+"ref": "AHA/ASA acute ischemic stroke 2026, AHA/ASA secondary prevention 2021"
+},
+{
+"id": "103",
+"sp": "neuro",
+"t": "Transient ischaemic attack (TIA)",
+"s": "Uitval volledig verdwenen, beeldvorming hersenen zonder infarct",
+"sev": "high",
+"k": [
+[
+"48 uur",
+"hoogste risico op herseninfarct"
+],
+[
+"ABCD2 ≥ 4",
+"hoog risico"
+],
+[
+"21 dagen",
+"dubbele plaatjesremming"
+]
+],
+"ask": [
+"Glucose aan bed",
+"ECG: atriumfibrilleren",
+"CT of, liever, diffusie-MRI",
+"CT-angiografie of Doppler van de halsvaten"
+],
+"pearl": "Het risico daalt sterk als de behandeling dezelfde dag start.",
+"steps": [
+{
+"h": "Bevestig dat er geen uitval meer is",
+"d": [],
+"n": "Blijvende uitval: activeer het strokeprotocol."
+},
+{
+"h": "Sluit een bloeding uit, dan ABCD2 ≥ 4",
+"d": [
+"Acetylsalicylzuur · 300 mg oraal",
+"Clopidogrel · 300 mg oraal"
+],
+"n": "Binnen 24 uur. Daarna acetylsalicylzuur 75-100 mg + clopidogrel 75 mg per dag gedurende 21 dagen, dan één middel."
+},
+{
+"h": "ABCD2 onder 4",
+"d": [
+"Acetylsalicylzuur · 300 mg oraal"
+],
+"n": "Daarna 75-100 mg per dag."
+},
+{
+"h": "Atriumfibrilleren?",
+"d": [
+"Apixaban · 5 mg oraal elke 12 uur"
+],
+"n": "In plaats van plaatjesremmers, zodra een bloeding is uitgesloten. 2,5 mg bij 2 van: leeftijd ≥ 80, gewicht ≤ 60 kg, creatinine ≥ 1,5 mg/dL (133 micromol/L)."
+},
+{
+"h": "Verlaag het langetermijnrisico",
+"d": [
+"Atorvastatine · 80 mg oraal per dag"
+],
+"n": "Start bloeddrukbehandeling vóór ontslag of kort daarna."
+}
+],
+"warn": [
+"Ontslag zonder beeldvorming van de carotiden",
+"Een TIA noemen bij geïsoleerde syncope, verwardheid of duizeligheid",
+"Maandenlang dubbele plaatjesremming: bloedingen zonder winst",
+"Alleen op een lage ABCD2 varen: carotisstenose of AF is sowieso hoog risico"
+],
+"call": [
+"Herhaalde of toenemende episodes → opnemen, stroketeam",
+"Symptomatische carotisstenose ≥ 50% → vaatchirurg, ideaal binnen 2 weken"
+],
+"out": [
+"Neurologisch onderzoek normaal",
+"ECG en vaatbeeldvorming beoordeeld",
+"TIA-poli binnen 24-48 uur of opname"
+],
+"kw": [
+"TIA",
+"miniberoerte",
+"voorbijgaande zwakte",
+"amaurosis fugax",
+"voorbijgaande afasie"
+],
+"ref": "AHA/ASA secondary prevention 2021, AHA TIA in the ED 2023"
+},
+{
+"id": "104",
+"sp": "neuro",
+"t": "Intracerebrale bloeding",
+"s": "Bloed op CT, geen trauma",
+"sev": "max",
+"k": [
+[
+"130-140 mmHg",
+"systolische streefwaarde"
+],
+[
+"≤ 60 min",
+"tot eerste bloeddrukmiddel en antagoneren"
+],
+[
+"≥ 15 ml",
+"cerebellair: opereren"
+]
+],
+"ask": [
+"Nu CT, CT-angiografie indien beschikbaar",
+"EMV, pupillen, NIHSS",
+"INR, trombocyten, creatinine",
+"Welk antistollingsmiddel, tijdstip laatste dosis"
+],
+"pearl": "Het hematoom groeit vroeg: bloeddruk en antagoneren tegelijk.",
+"steps": [
+{
+"h": "Luchtweg",
+"d": [],
+"n": "Intuberen bij EMV ≤ 8 of onbeschermde luchtweg. Hoofdeinde op 30°."
+},
+{
+"h": "Systolisch 140-220: naar 130-140 brengen",
+"d": [
+"Labetalol · 10-20 mg i.v.",
+"Nicardipine · 5 mg/h i.v.",
+"Urapidil · 12,5-25 mg i.v."
+],
+"n": "Kies er één. Labetalol in 1-2 min. Nicardipine: ophogen met 2,5 mg/h elke 5-15 min, max 15 mg/h. Streefwaarde binnen 30-60 min. Boven 220: langzamer."
+},
+{
+"h": "Warfarine, INR ≥ 2",
+"d": [
+"4F-PCC · 25-50 IE/kg i.v.",
+"Vitamine K · 10 mg i.v."
+],
+"n": "INR 1,3-1,9: 10-20 IE/kg. Vitamine K in 50 ml fys. zout in 20-30 min. Geen PCC: plasma 10-15 ml/kg i.v."
+},
+{
+"h": "DOAC",
+"d": [
+"Dabigatran: idarucizumab · 5 g i.v.",
+"Apixaban of rivaroxaban: 4F-PCC · 50 IE/kg i.v."
+],
+"n": "Idarucizumab: twee flacons van 2,5 g, elk 5-10 min. Niet beschikbaar: PCC 50 IE/kg."
+},
+{
+"h": "Heparine",
+"d": [
+"Protamine · 1 mg per 100 IE i.v., max 50 mg"
+],
+"n": "Reken de laatste 2-3 uur mee. In 10 min."
+}
+],
+"warn": [
+"Systolisch onder 130 mmHg gaan",
+"Op de INR wachten vóór antagoneren",
+"Trombocyten bij aspirine zonder operatie: schadelijk",
+"Steroïden of preventieve anti-epileptica"
+],
+"call": [
+"Cerebellair ≥ 15 ml, hydrocefalus of verslechtering → nu neurochirurg",
+"Alle anderen → stroke-unit of IC"
+],
+"out": [
+"Systolisch 130-140 en stabiel",
+"INR herhalen na PCC",
+"CT herhalen na 6-24 uur"
+],
+"kw": [
+"hemorragisch CVA",
+"hersenbloeding",
+"hoofdpijn",
+"braken",
+"hemiparese",
+"coma"
+],
+"ref": "AHA/ASA intracerebral hemorrhage 2026 and 2022"
+},
+{
+"id": "105",
+"sp": "neuro",
+"t": "Subarachnoïdale bloeding",
+"s": "Ergste hoofdpijn ooit, acuut begin",
+"sev": "max",
+"k": [
+[
+"< 6 uur",
+"CT sluit het vrijwel uit"
+],
+[
+"< 160 mmHg",
+"systolisch tot het aneurysma behandeld is"
+],
+[
+"60 mg / 4 uur",
+"nimodipine gedurende 21 dagen"
+]
+],
+"ask": [
+"Nu CT zonder contrast",
+"CT negatief en na 6 uur: lumbaalpunctie of CT-angiografie",
+"CT-angiografie bij bevestigd bloed",
+"ECG, troponine, natrium, stolling"
+],
+"pearl": "De recidiefbloeding in de eerste 24 uur is dodelijk: behandel het aneurysma vroeg.",
+"steps": [
+{
+"h": "Luchtweg en gradering",
+"d": [],
+"n": "EMV, pupillen, Hunt-Hess. Hoofdeinde op 30°, rustige kamer."
+},
+{
+"h": "Pijn en braken",
+"d": [
+"Paracetamol · 1 g i.v.",
+"Fentanyl · 25-50 mcg i.v.",
+"Ondansetron · 4 mg i.v."
+],
+"n": "Paracetamol in 15 min. Fentanyl en ondansetron langzaam, in 2 min of meer."
+},
+{
+"h": "Systolisch boven 160?",
+"d": [
+"Labetalol · 10-20 mg i.v.",
+"Nicardipine · 5 mg/h i.v."
+],
+"n": "Kies er één. Labetalol in 1-2 min. Vermijd schommelingen en hypotensie: MAP boven 65 mmHg."
+},
+{
+"h": "Voorkom late ischemie",
+"d": [
+"Nimodipine · 60 mg oraal elke 4 uur"
+],
+"n": "Gedurende 21 dagen. Bij dalende RR: 30 mg elke 2 uur. Via sonde als slikken niet lukt."
+},
+{
+"h": "Antistolling?",
+"d": [],
+"n": "Direct antagoneren, zoals bij intracerebrale bloeding."
+}
+],
+"warn": [
+"Nimodipinecapsules i.v. gegeven: fataal, alleen oraal of via sonde",
+"Stoppen bij een negatieve CT die na 6 uur is gemaakt",
+"Migraine noemen omdat de pijn afnam",
+"Vochtbeperking bij laag natrium: geeft ischemie"
+],
+"call": [
+"Elk subarachnoïdaal bloed → neurochirurgie en endovasculair centrum",
+"Sufheid of hydrocefalus → nu externe ventrikeldrain"
+],
+"out": [
+"Behandeling aneurysma gepland binnen 24 uur",
+"Neurologische controle elk uur",
+"Natrium tweemaal daags",
+"RR onder 160 en geen hypotensie"
+],
+"kw": [
+"SAB",
+"donderslaghoofdpijn",
+"nekstijfheid",
+"aneurysma",
+"ergste hoofdpijn",
+"syncope"
+],
+"ref": "AHA/ASA aneurysmal SAH 2023"
+},
+{
+"id": "106",
+"sp": "neuro",
+"t": "Status epilepticus",
+"s": "Insult ≥ 5 min, of geen herstel tussen insulten",
+"sev": "max",
+"k": [
+[
+"5 min",
+"start behandeling"
+],
+[
+"20 min",
+"tweede lijn loopt"
+],
+[
+"40 min",
+"anesthesie en intubatie"
+]
+],
+"ask": [
+"Glucose in de eerste minuut",
+"Natrium, calcium, magnesium, bloedgas",
+"Medicijnspiegels, zwangerschapstest",
+"CT zodra het insult gestopt is"
+],
+"pearl": "De gebruikelijke fout: een te kleine eerste dosis.",
+"steps": [
+{
+"h": "0-5 min: ABC en glucose",
+"d": [
+"Glucose · 25 g i.v."
+],
+"n": "Alleen onder 60 mg/dL (3,3 mmol/L): 50 ml van 50%. Alcohol of ondervoeding: thiamine 100 mg i.v."
+},
+{
+"h": "Meer dan 20 weken zwanger of postpartum: eerst magnesium",
+"d": [
+"Magnesiumsulfaat · 4 g i.v."
+],
+"n": "In 100 ml in 15-20 min, dan 1 g/h."
+},
+{
+"h": "5-20 min: eerste lijn, kies er één",
+"d": [
+"Midazolam · 10 mg i.m.",
+"Lorazepam · 0,1 mg/kg i.v., max 4 mg",
+"Diazepam · 0,15-0,2 mg/kg i.v., max 10 mg"
+],
+"n": "Midazolam zonder infuus (boven 40 kg, eenmalig). I.v. in 2-5 min, eenmaal herhalen na 5 min."
+},
+{
+"h": "20-40 min: tweede lijn, kies er één",
+"d": [
+"Levetiracetam · 60 mg/kg i.v., max 4500 mg",
+"Valproaat · 40 mg/kg i.v., max 3000 mg",
+"Fenytoïne · 20 mg/kg i.v., max 2000 mg"
+],
+"n": "Eerste twee: 100 ml fys. zout, 10-15 min. Fenytoïne: alleen fys. zout, max 50 mg/min (25 bij ouderen of hartziekte), ECG- en RR-bewaking."
+},
+{
+"h": "Na 40 min: derde lijn, intuberen",
+"d": [
+"Midazolam · 0,2 mg/kg i.v.",
+"Propofol · 1-2 mg/kg i.v."
+],
+"n": "Dan midazolam 0,05-2 mg/kg/h of propofol 1-4 mg/kg/h, met EEG."
+}
+],
+"warn": [
+"Het benzodiazepine opsplitsen in 1-2 mg",
+"Valproaat bij zwangerschap of leverziekte",
+"Fenytoïne bij insulten door intoxicatie",
+"Niet-convulsieve status missen"
+],
+"call": [
+"Geen respons op tweede lijn → IC",
+"Niet wakker binnen 30-60 min → spoed-EEG"
+],
+"out": [
+"Oorzaak gevonden",
+"Tweedelijnsmiddel gegeven, ook als het insult stopte",
+"Luchtweg veilig"
+],
+"kw": [
+"insult",
+"convulsie",
+"epilepsie",
+"toeval",
+"postictaal",
+"status"
+],
+"ref": "AES 2016, ESETT 2019, Neurocritical Care Society 2012"
+},
+{
+"id": "107",
+"sp": "neuro",
+"t": "Eerste insult, al hersteld",
+"s": "Eerste insult, normaal onderzoek, terug op uitgangsniveau",
+"sev": "mod",
+"k": [
+[
+"Glucose",
+"en natrium eerst"
+],
+[
+"CT",
+"vóór ontslag bij volwassenen"
+],
+[
+"Geen medicatie",
+"bij normaal onderzoek en normale uitslagen"
+]
+],
+"ask": [
+"Heteroanamnese: wat zagen ze, hoelang, hoe verliep het herstel",
+"Glucose aan bed, natrium, calcium",
+"Zwangerschapstest en ECG",
+"CT zonder contrast",
+"Alcohol, tramadol, bupropion, onttrekking"
+],
+"pearl": "Eén niet-uitgelokt insult is geen epilepsie en vraagt op de SEH meestal geen behandeling.",
+"steps": [
+{
+"h": "Was het echt een insult?",
+"d": [],
+"n": "Laterale tongbeet en verwardheid achteraf: insult. Bleekheid, snel herstel: syncope. Controleer het QT."
+},
+{
+"h": "Corrigeer de uitlokker",
+"d": [
+"Glucose · 25 g i.v."
+],
+"n": "Indien onder 60 mg/dL (3,3 mmol/L). Natrium onder 120 met insult: zie protocol hyponatriëmie."
+},
+{
+"h": "Alcoholgerelateerd",
+"d": [
+"Lorazepam · 2 mg i.v."
+],
+"n": "Langzaam in 2 min. Vermindert recidief. Voeg thiamine 100 mg i.v. toe."
+},
+{
+"h": "Afwijking op CT of eerdere insulten?",
+"d": [
+"Levetiracetam · 500 mg oraal elke 12 uur"
+],
+"n": "Starten in overleg met neuroloog. Halveren bij creatinineklaring onder 30 ml/min."
+},
+{
+"h": "Nieuw insult",
+"d": [
+"Lorazepam · 4 mg i.v."
+],
+"n": "In 2 min. Volg het statusprotocol als het ≥ 5 min duurt."
+}
+],
+"warn": [
+"Syncope met schokken als epilepsie bestempelen",
+"Ontslag zonder ECG of zwangerschapstest",
+"Ontslag bij koorts, hoofdpijn, hiv of antistolling zonder beeldvorming of lumbaalpunctie waar geïndiceerd",
+"Een posterieure schouderluxatie vergeten"
+],
+"call": [
+"Focale uitval, koorts, tweede insult of geen volledig herstel → opnemen",
+"Afwijking op CT → neuroloog of neurochirurg"
+],
+"out": [
+"Normaal onderzoek en bewustzijn als voorheen",
+"Niet autorijden, geen hoogtes, niet alleen zwemmen tot controle",
+"Poliklinisch EEG en MRI",
+"Ontslag met begeleiding"
+],
+"kw": [
+"eerste aanval",
+"convulsie",
+"tongbeet",
+"epilepsie",
+"bewustzijnsverlies"
+],
+"ref": "ACEP seizure policy 2024, AAN/AES first seizure 2015"
+},
+{
+"id": "108",
+"sp": "neuro",
+"t": "Migraineaanval",
+"s": "Bekend patroon, normaal neurologisch onderzoek",
+"sev": "mod",
+"k": [
+[
+"10 mg i.v.",
+"prochloorperazine"
+],
+[
+"15 min",
+"inlooptijd: minder acathisie"
+],
+[
+"0 opioïden",
+"ze maken het erger"
+]
+],
+"ask": [
+"Is het de gebruikelijke migraine? Zo niet, alarmprotocol",
+"Volledig neurologisch onderzoek, nek en temperatuur",
+"Zwangerschapstest",
+"Triptanen of ergotamines in de laatste 24 uur"
+],
+"pearl": "Het anti-emeticum behandelt de pijn, niet alleen het braken.",
+"steps": [
+{
+"h": "Eerste lijn, kies er één",
+"d": [
+"Prochloorperazine · 10 mg i.v.",
+"Metoclopramide · 10 mg i.v."
+],
+"n": "In 50-100 ml fys. zout in 15 min. Rusteloosheid: difenhydramine 25 mg i.v. in 2 min."
+},
+{
+"h": "Voeg een NSAID toe",
+"d": [
+"Ketorolac · 15-30 mg i.v."
+],
+"n": "In 1-2 min. Niet bij nierziekte, ulcus, antistolling of zwangerschap."
+},
+{
+"h": "Geen vaatlijden en geen triptaan in 24 uur",
+"d": [
+"Sumatriptan · 6 mg s.c."
+],
+"n": "Eventueel eenmaal herhalen na 1 uur, max 12 mg in 24 uur."
+},
+{
+"h": "Geen verbetering, of als eerste lijn indien getraind",
+"d": [
+"N. occipitalisblok: bupivacaïne 0,5% · 2-3 ml per zijde"
+],
+"n": "N. occipitalis major, eerst aspireren."
+},
+{
+"h": "Verlaag het recidiefrisico",
+"d": [
+"Dexamethason · 10 mg i.v."
+],
+"n": "Eenmalig, in 2-5 min."
+}
+],
+"warn": [
+"Morfine, hydromorfon of tramadol: minder verlichting en meer terugkeer",
+"Triptanen bij coronairlijden, CVA of ongecontroleerde hypertensie",
+"Triptaan binnen 24 uur na een ergotamine",
+"Elke hoofdpijn die verbetert migraine noemen"
+],
+"call": [
+"Nieuwe uitval, koorts of anders dan gebruikelijk → protocol alarmhoofdpijn",
+"Meer dan 72 uur of geen respons → neuroloog"
+],
+"out": [
+"Pijn verminderd en verdraagt vocht",
+"Normaal onderzoek herhaald",
+"Aanvalsmedicatie ≤ 2 dagen per week",
+"Weet wanneer terug te komen"
+],
+"kw": [
+"hoofdpijn",
+"fotofobie",
+"aura",
+"braken",
+"hemicranie"
+],
+"ref": "American Headache Society ED guideline 2025"
+},
+{
+"id": "109",
+"sp": "neuro",
+"t": "Donderslaghoofdpijn en alarmhoofdpijn",
+"s": "Pijn binnen 1 min op zijn hevigst, of elk alarmsignaal",
+"sev": "high",
+"k": [
+[
+"< 1 min",
+"tot maximale pijn"
+],
+[
+"> 50 jaar",
+"nieuwe hoofdpijn: denk aan arteriitis temporalis"
+],
+[
+"Normale CT",
+"sluit de zaak niet"
+]
+],
+"ask": [
+"Nu CT zonder contrast",
+"CT-angiografie van hoofd en hals, veneuze fase",
+"Lumbaalpunctie bij negatieve CT na 6 uur",
+"BSE en CRP boven 50 jaar",
+"Carboxyhemoglobine als meerderen ziek zijn"
+],
+"pearl": "Ook dissectie, veneuze trombose en vasoconstrictie geven een normale CT.",
+"steps": [
+{
+"h": "Loop de alarmsignalen na",
+"d": [],
+"n": "Koorts, uitval, papiloedeem, kanker, hiv, zwangerschap of postpartum, antistolling, inspanning."
+},
+{
+"h": "Koorts of stijve nek: niet wachten",
+"d": [
+"Dexamethason · 10 mg i.v.",
+"Ceftriaxon · 2 g i.v.",
+"Vancomycine · 25-30 mg/kg i.v."
+],
+"n": "Dexamethason eerst of tegelijk. Ceftriaxon in 30 min, vancomycine met 15 mg/min of langzamer. Boven 50 jaar of immuungecompromitteerd: ampicilline 2 g i.v."
+},
+{
+"h": "Boven 50 jaar met kaakpijn of visusverlies",
+"d": [
+"Methylprednisolon · 1 g i.v.",
+"Prednison · 60 mg oraal"
+],
+"n": "Visusverlies: i.v. in 250 ml in ≥ 1 uur, dagelijks gedurende 3 dagen. Anders oraal."
+},
+{
+"h": "Veneuze trombose bevestigd",
+"d": [
+"Enoxaparine · 1 mg/kg s.c. elke 12 uur"
+],
+"n": "Ook bij hemorragisch infarct. Elke 24 uur bij klaring onder 30 ml/min."
+},
+{
+"h": "Pijn",
+"d": [
+"Paracetamol · 1 g i.v."
+],
+"n": "In 15 min. Geen triptanen tot vasoconstrictie is uitgesloten."
+}
+],
+"warn": [
+"Ontslag omdat de pijnstilling werkte",
+"Op het biopt wachten om steroïden te geven",
+"Acuut glaucoom missen: kijk naar het oog",
+"Postpartum hoofdpijn spanningshoofdpijn noemen"
+],
+"call": [
+"Bloed, dissectie of trombose → neurochirurg of stroketeam",
+"Visusverlies → nu oogarts"
+],
+"out": [
+"Oorzaak benoemd of uitgesloten",
+"Fundus en gezichtsvelden",
+"Duidelijke instructies wanneer terug te komen"
+],
+"kw": [
+"plotselinge hoofdpijn",
+"ergste hoofdpijn",
+"arteriitis temporalis",
+"dissectie",
+"veneuze trombose",
+"RCVS"
+],
+"ref": "ACEP headache policy 2019, ACR/VF GCA 2021, IDSA meningitis 2004"
+},
+{
+"id": "110",
+"sp": "neuro",
+"t": "Acute vertigo",
+"s": "Is het het oor of het cerebellum?",
+"sev": "mod",
+"k": [
+[
+"HINTS",
+"alleen bij nystagmus op dit moment"
+],
+[
+"< 1 min",
+"positioneel: Dix-Hallpike"
+],
+[
+"Kan niet lopen",
+"denk aan CVA"
+]
+],
+"ask": [
+"Continu of in aanvallen? Wat lokt het uit?",
+"Gang: kan de patiënt alleen zitten en lopen?",
+"Continu met nystagmus: HINTS",
+"Aanvallen bij houding: Dix-Hallpike",
+"Glucose en ECG"
+],
+"pearl": "Bij continue vertigo is een normale head impulse test het slechte teken.",
+"steps": [
+{
+"h": "Een centraal teken?",
+"d": [],
+"n": "Normale head impulse, nystagmus met wisselende richting, verticale skew, nieuwe doofheid, uitval of niet kunnen lopen: behandel als CVA."
+},
+{
+"h": "Positioneel, posterieur kanaal",
+"d": [],
+"n": "Epley-manoeuvre aan de aangedane zijde. Herhalen als het aanhoudt. Geen medicatie nodig."
+},
+{
+"h": "Braken en misselijkheid",
+"d": [
+"Ondansetron · 4 mg i.v.",
+"Metoclopramide · 10 mg i.v."
+],
+"n": "Kies er één. Ondansetron in 2-5 min. Metoclopramide in 15 min."
+},
+{
+"h": "Continue vertigo, korte verlichting",
+"d": [
+"Dimenhydrinaat · 50 mg i.v. of i.m.",
+"Diazepam · 5 mg oraal"
+],
+"n": "I.v. in 10 ml fys. zout in 2 min. Maximaal 2-3 dagen: het vertraagt de compensatie."
+},
+{
+"h": "Neuritis vestibularis binnen 72 uur",
+"d": [
+"Prednison · 60 mg oraal per dag"
+],
+"n": "5 dagen, dan afbouwen in 5. Zwak bewijs: beslis samen met de patiënt."
+}
+],
+"warn": [
+"CT zonder contrast om een infarct in de achterste schedelgroeve uit te sluiten: mist de meeste",
+"HINTS bij een patiënt zonder vertigo of nystagmus op dat moment",
+"Wekenlang sedativa",
+"Iemand ontslaan die niet kan lopen"
+],
+"call": [
+"Elk centraal teken → MRI met diffusie en angiografie, neuroloog",
+"Plotse doofheid → eerst CVA, dan kno-arts"
+],
+"out": [
+"Loopt zonder hulp",
+"Verdraagt vocht",
+"HINTS of Dix-Hallpike opgeschreven",
+"Niet autorijden zolang er klachten zijn"
+],
+"kw": [
+"duizeligheid",
+"BPPD",
+"neuritis vestibularis",
+"nystagmus",
+"cerebellair infarct",
+"braken"
+],
+"ref": "SAEM GRACE-3 2023"
+},
+{
+"id": "111",
+"sp": "neuro",
+"t": "Guillain-Barrésyndroom",
+"s": "Opstijgende zwakte met lage of afwezige reflexen",
+"sev": "high",
+"k": [
+[
+"< 20 ml/kg",
+"vitale capaciteit: intuberen"
+],
+[
+"0,4 g/kg",
+"IVIG per dag gedurende 5 dagen"
+],
+[
+"4 weken",
+"dieptepunt van de zwakte"
+]
+],
+"ask": [
+"Vitale capaciteit en inspiratoire druk nu, dan elke 4-6 uur",
+"Reflexen, nekflexie, slikken, gang",
+"Kalium, magnesium, fosfaat, CK",
+"Lumbaalpunctie: hoog eiwit, weinig cellen",
+"ECG en continue bewaking"
+],
+"pearl": "Normale saturatie is valse geruststelling: die daalt als laatste.",
+"steps": [
+{
+"h": "Kan de patiënt ademen?",
+"d": [],
+"n": "Vitale capaciteit onder 20 ml/kg, inspiratoire druk zwakker dan -30 cmH2O, expiratoire onder 40, of 30% daling: electieve intubatie."
+},
+{
+"h": "Intubatie",
+"d": [
+"Rocuronium · 1,2 mg/kg i.v.",
+"Ketamine · 1 mg/kg i.v."
+],
+"n": "Reken op grote bloeddrukschommelingen: lagere dosis ketamine bij instabiliteit."
+},
+{
+"h": "Kan niet zelfstandig lopen, eerste 2 weken",
+"d": [
+"Immunoglobuline · 0,4 g/kg/dag i.v."
+],
+"n": "Gedurende 5 dagen, langzaam starten. Plasmaferese (4-5 sessies, tot 4 weken) is gelijkwaardig."
+},
+{
+"h": "Voorkomen en verlichten",
+"d": [
+"Enoxaparine · 40 mg s.c. per dag",
+"Gabapentine · 300 mg oraal elke 8 uur"
+],
+"n": "Neuropathische pijn komt vaak voor. Beide aanpassen bij nierfalen."
+},
+{
+"h": "Instabiele RR of ritme",
+"d": [],
+"n": "Kleine doses kortwerkende middelen. Bradycardie bij uitzuigen: atropine 0,5-1 mg i.v."
+}
+],
+"warn": [
+"Suxamethonium: fatale hyperkaliëmie",
+"Corticosteroïden: helpen niet",
+"Op de lumbaalpunctie wachten: het eiwit kan de eerste week normaal zijn",
+"Plasmaferese combineren met daarna IVIG"
+],
+"call": [
+"Dalende vitale capaciteit, facialis- of slikzwakte, dysautonomie → IC",
+"Elke verdenking → neuroloog en opname"
+],
+"out": [
+"Vitale capaciteit elke 4-6 uur genoteerd",
+"Slikken beoordeeld",
+"Continu ECG en RR",
+"Sensibel niveau of sfincters → MRI wervelkolom"
+],
+"kw": [
+"opstijgende verlamming",
+"areflexie",
+"zwakte",
+"tintelingen",
+"postinfectieus"
+],
+"ref": "EAN/PNS 2023"
+},
+{
+"id": "112",
+"sp": "neuro",
+"t": "Myasthene crisis",
+"s": "Myasthenie met respiratoir falen of slikfalen",
+"sev": "max",
+"k": [
+[
+"< 20 ml/kg",
+"vitale capaciteit: IC"
+],
+[
+"< 15 ml/kg",
+"intuberen"
+],
+[
+"2 g/kg",
+"totaal IVIG, in 2-5 dagen"
+]
+],
+"ask": [
+"Vitale capaciteit en inspiratoire druk elke 2-4 uur",
+"Nekflexie, tot 20 tellen in één adem, slikken",
+"Bloedgas: stijgend CO2 is laat",
+"Uitlokker: infectie, nieuw middel, operatie",
+"X-thorax"
+],
+"pearl": "De patiënt lijkt rustig omdat de gelaatsspieren geen nood tonen.",
+"steps": [
+{
+"h": "Ondersteun de ademhaling vroeg",
+"d": [],
+"n": "Rechtop, uitzuigen, NIV voordat CO2 boven 45 mmHg komt als secreet onder controle is. Electief intuberen."
+},
+{
+"h": "Intubatie",
+"d": [
+"Rocuronium · 0,6 mg/kg i.v.",
+"Ketamine · 1-2 mg/kg i.v."
+],
+"n": "Rocuronium op de helft van de gebruikelijke dosis: zeer gevoelig en verlengde werking. Antagoneren: sugammadex 2-4 mg/kg i.v."
+},
+{
+"h": "Pauzeer pyridostigmine",
+"d": [],
+"n": "Zolang geïntubeerd of veel secreet. Herstarten bij verbetering."
+},
+{
+"h": "Snelle immunotherapie, kies er één",
+"d": [
+"Plasmaferese · 5 sessies",
+"Immunoglobuline · 0,4 g/kg/dag i.v., 5 dagen"
+],
+"n": "Plasmaferese werkt sneller. IVIG langzaam starten."
+},
+{
+"h": "Behandel de infectie",
+"d": [
+"Ceftriaxon · 2 g i.v. per dag"
+],
+"n": "In 100 ml in 30 min. Kies middelen die de neuromusculaire overgang niet blokkeren."
+}
+],
+"warn": [
+"Fluorchinolonen, macroliden, aminoglycosiden, magnesium i.v., bètablokkers: respiratoir falen",
+"Hoge dosis steroïden zonder beveiligde luchtweg",
+"Vertrouwen op SpO2 of bloedgas",
+"Suxamethonium in normale dosis: onvoorspelbare respons"
+],
+"call": [
+"Vitale capaciteit onder 20 ml/kg of slecht slikken → IC",
+"Elke crisis → neuroloog voor plasmaferese of IVIG"
+],
+"out": [
+"Verloop van de vitale capaciteit",
+"Nieuwe medicatie één voor één nagelopen",
+"Uitlokkende factor behandeld",
+"Nuchter bij slecht slikken"
+],
+"kw": [
+"ptosis",
+"diplopie",
+"dysfagie",
+"myasthenia gravis",
+"respiratoire insufficiëntie"
+],
+"ref": "MGFA international consensus 2016 and 2020"
+},
+{
+"id": "113",
+"sp": "neuro",
+"t": "Acute myelumcompressie",
+"s": "Zwakke benen, sensibel niveau, retentie of rijbroekanesthesie",
+"sev": "max",
+"k": [
+[
+"16 mg",
+"dexamethason bij metastase"
+],
+[
+"> 200 ml",
+"residu: denk aan caudasyndroom"
+],
+[
+"Hele wervelkolom",
+"MRI, niet alleen het pijnlijke niveau"
+]
+],
+"ask": [
+"Spoed-MRI van de hele wervelkolom",
+"Blaasresidu, perineale sensibiliteit, anale tonus",
+"Exact tijdstip van krachtverlies in de benen",
+"CRP, bloedkweken bij koorts, INR",
+"Kanker, intraveneus drugsgebruik, antistolling"
+],
+"pearl": "Wie lopend de OK ingaat, komt er lopend uit. Wie verlamd binnenkomt, herstelt zelden.",
+"steps": [
+{
+"h": "Bescherm de wervelkolom",
+"d": [],
+"n": "Plat en in lijn bij instabiliteit of trauma. Blaaskatheter bij retentie."
+},
+{
+"h": "Metastase met uitval",
+"d": [
+"Dexamethason · 16 mg oraal of i.v."
+],
+"n": "I.v. in 5 min. Dan 16 mg per dag in 1-2 doses tot operatie of radiotherapie."
+},
+{
+"h": "Epiduraal abces: kweken, dan antibiotica",
+"d": [
+"Vancomycine · 25-30 mg/kg i.v.",
+"Ceftriaxon · 2 g i.v. elke 12 uur"
+],
+"n": "Vancomycine met 15 mg/min of langzamer. Ceftriaxon in 30 min. Geen uitstel bij uitval of sepsis."
+},
+{
+"h": "Epiduraal hematoom",
+"d": [],
+"n": "Antistolling direct antagoneren en opereren."
+},
+{
+"h": "Pijn",
+"d": [
+"Morfine · 2-5 mg i.v.",
+"Paracetamol · 1 g i.v."
+],
+"n": "Morfine elke 5-10 min op geleide van effect. Paracetamol in 15 min."
+}
+],
+"warn": [
+"Wachten op incontinentie: dat is een laat teken",
+"MRI alleen lumbaal bij zwakke benen",
+"Routinematig hoge dosis methylprednisolon bij trauma",
+"Steroïden vóór het biopt bij waarschijnlijk lymfoom zonder uitval"
+],
+"call": [
+"Bevestigde compressie → nu wervelkolomchirurg",
+"Metastase → dezelfde dag oncoloog en radiotherapie"
+],
+"out": [
+"Kracht, niveau en sfincters genoteerd met tijdstip",
+"Blaas gedraineerd",
+"MRI gemaakt of overplaatsing geaccepteerd"
+],
+"kw": [
+"cauda equina",
+"paraparese",
+"urineretentie",
+"rugpijn",
+"epiduraal abces",
+"metastase"
+],
+"ref": "NICE NG234 2023, IDSA vertebral osteomyelitis 2015"
+},
+{
+"id": "114",
+"sp": "neuro",
+"t": "Verhoogde intracraniële druk en inklemming",
+"s": "Dalend bewustzijn, wijde pupil, strekkrampen",
+"sev": "max",
+"k": [
+[
+"Hoofdeinde 30°",
+"nek recht, eerste stap"
+],
+[
+"0,5-1 g/kg",
+"mannitol"
+],
+[
+"PaCO2 30-35",
+"alleen als overbrugging"
+]
+],
+"ask": [
+"EMV en pupillen elke 15 min",
+"CT zodra de luchtweg veilig is",
+"Natrium, osmolaliteit, glucose, bloedgas",
+"Stolling en antistollingsmiddelen"
+],
+"pearl": "Bradycardie met hypertensie en onregelmatige ademhaling: inklemming is al gaande.",
+"steps": [
+{
+"h": "Eenvoudige maatregelen",
+"d": [],
+"n": "Hoofdeinde op 30°, nek in middenlijn, halskraag en tubeband losser. SpO2 ≥ 94%, systolisch ≥ 110 mmHg."
+},
+{
+"h": "Luchtweg, EMV ≤ 8",
+"d": [
+"Propofol · 1-2 mg/kg i.v.",
+"Rocuronium · 1,2 mg/kg i.v."
+],
+"n": "Bij lage RR: ketamine 1-2 mg/kg i.v. in plaats van propofol. Vermijd hypotensie."
+},
+{
+"h": "Osmotherapie, kies er één",
+"d": [
+"Mannitol 20% · 0,5-1 g/kg i.v.",
+"NaCl 3% · 250 ml i.v.",
+"NaCl 23,4% · 30 ml i.v."
+],
+"n": "In 10-20 min. 23,4% alleen via centrale lijn. Bij hypotensie: hypertoon zout."
+},
+{
+"h": "Pupil nog steeds wijd",
+"d": [],
+"n": "Hyperventileren tot PaCO2 30-35 mmHg, alleen onderweg naar de OK."
+},
+{
+"h": "Tumoroedeem",
+"d": [
+"Dexamethason · 10 mg i.v."
+],
+"n": "Dan 4 mg elke 6 uur. Niet bij infarct, bloeding of trauma."
+}
+],
+"warn": [
+"Lumbaalpunctie vóór CT",
+"Hypotone of glucosehoudende vloeistoffen",
+"Langdurige hyperventilatie: geeft ischemie",
+"Nitroprusside, of de RR verlagen bij een cushingreflex"
+],
+"call": [
+"Elk teken van inklemming → nu neurochirurg, ook vóór het CT-verslag",
+"Hydrocefalus → ventrikeldrain"
+],
+"out": [
+"Pupillen opnieuw beoordeeld na elke dosis",
+"Natrium onder 155-160 mEq/L",
+"MAP ≥ 80 mmHg",
+"Urineproductie via katheter na mannitol"
+],
+"kw": [
+"inklemming",
+"anisocorie",
+"cushingreflex",
+"verhoogde hersendruk",
+"coma"
+],
+"ref": "Neurocritical Care Society ENLS, Brain Trauma Foundation 2016"
+},
+{
+"id": "115",
+"sp": "neuro",
+"t": "Coma e.c.i.",
+"s": "EMV ≤ 8 zonder duidelijke oorzaak",
+"sev": "max",
+"k": [
+[
+"Glucose",
+"in de eerste minuut"
+],
+[
+"Pupillen",
+"structureel of toxisch?"
+],
+[
+"Basilaris",
+"het infarct dat gemist wordt"
+]
+],
+"ask": [
+"Glucose aan bed",
+"Pupillen, oogstand, reactie per zijde",
+"Bloedgas met CO en lactaat, natrium, calcium, ammoniak",
+"ECG: QRS en QT",
+"CT plus CT-angiografie"
+],
+"pearl": "Normale CT: a. basilaris, niet-convulsief insult, intoxicatie, infectie.",
+"steps": [
+{
+"h": "ABC en nek",
+"d": [],
+"n": "Zuurstof, temperatuur, halskraag bij mogelijk trauma."
+},
+{
+"h": "Wat nu omkeerbaar is",
+"d": [
+"Glucose · 25 g i.v.",
+"Naloxon · 0,04-0,4 mg i.v.",
+"Thiamine · 200 mg i.v."
+],
+"n": "Glucose indien onder 60 mg/dL (3,3 mmol/L). Naloxon elke 2-3 min bij trage ademhaling. Thiamine in 100 ml in 30 min."
+},
+{
+"h": "Beschermt de luchtweg niet",
+"d": [
+"Ketamine · 1-2 mg/kg i.v.",
+"Rocuronium · 1,2 mg/kg i.v."
+],
+"n": "Leg het neurologisch onderzoek vast vóór verslapping."
+},
+{
+"h": "Koorts of geen verklaring",
+"d": [
+"Ceftriaxon · 2 g i.v.",
+"Vancomycine · 25-30 mg/kg i.v.",
+"Aciclovir · 10 mg/kg i.v."
+],
+"n": "Eerst dexamethason 10 mg i.v. Ceftriaxon in 30 min, aciclovir in 1 uur, vancomycine met 15 mg/min of langzamer. Boven 50 jaar: voeg ampicilline 2 g i.v. toe."
+},
+{
+"h": "Blikdeviatie of subtiele trekkingen",
+"d": [
+"Lorazepam · 4 mg i.v."
+],
+"n": "In 2 min. Behandel als status en vraag EEG aan."
+}
+],
+"warn": [
+"Flumazenil als test: insulten",
+"Alcohol de schuld geven zonder CT of glucose",
+"CT met onbeschermde luchtweg",
+"Geen CT-angiografie bij hersenstamverschijnselen"
+],
+"call": [
+"Basilarisocclusie → trombectomiecentrum",
+"Ruimte-innemend proces of inklemming → neurochirurg",
+"Geen oorzaak gevonden → IC, punctie, EEG"
+],
+"out": [
+"EMV en pupillen elke 15 min",
+"Anamnese: medicatie, laatst goed gezien",
+"Oorzaak of plan opgeschreven"
+],
+"kw": [
+"bewusteloos",
+"reageert niet",
+"lage EMV",
+"stupor",
+"overdosis"
+],
+"ref": "Neurocritical Care Society ENLS coma, IDSA meningitis 2004"
+},
+{
+"id": "116",
+"sp": "neuro",
+"t": "Bell-parese",
+"s": "Hele gezichtshelft, voorhoofd inbegrepen",
+"sev": "mod",
+"k": [
+[
+"Voorhoofd",
+"aangedaan: perifeer"
+],
+[
+"72 uur",
+"om steroïden te starten"
+],
+[
+"Het oog",
+"is wat verloren gaat"
+]
+],
+"ask": [
+"Kan de patiënt het voorhoofd fronsen en het oog sluiten?",
+"Rest van het neurologisch onderzoek, ook de gang",
+"Kijk in oor en gehemelte naar blaasjes",
+"Glucose bij diabetes",
+"Begin: in uren, niet maanden"
+],
+"pearl": "Is het voorhoofd gespaard, dan is het een CVA tot het tegendeel bewezen is.",
+"steps": [
+{
+"h": "Bevestig dat het perifeer en geïsoleerd is",
+"d": [],
+"n": "Elke zwakte van arm of been, diplopie, vertigo of dysartrie: strokeprotocol."
+},
+{
+"h": "Steroïden binnen 72 uur",
+"d": [
+"Prednison · 60 mg oraal per dag"
+],
+"n": "5 dagen, dan 10 mg per dag verlagen (10 dagen in totaal). Alternatief: prednisolon 50 mg oraal per dag gedurende 10 dagen."
+},
+{
+"h": "Ernstige of volledige parese: voeg antiviraal middel toe",
+"d": [
+"Valaciclovir · 1 g oraal elke 8 uur"
+],
+"n": "7 dagen. Nooit alleen. Aanpassen bij nierfalen."
+},
+{
+"h": "Blaasjes of hevige oorpijn (Ramsay Hunt)",
+"d": [
+"Valaciclovir · 1 g oraal elke 8 uur",
+"Prednison · 60 mg oraal per dag"
+],
+"n": "7-10 dagen, controle kno-arts."
+},
+{
+"h": "Bescherm het oog",
+"d": [],
+"n": "Kunsttranen elke 1-2 uur overdag, zalf en tape 's nachts, bril buiten."
+}
+],
+"warn": [
+"Oogbescherming vergeten: cornea-ulcus",
+"Antiviraal middel zonder steroïden",
+"Glucose niet controleren bij diabetici aan de steroïden",
+"Een langzaam progressieve of dubbelzijdige verlamming Bell-parese noemen"
+],
+"call": [
+"Rood of pijnlijk oog → oogarts binnen 24 uur",
+"Dubbelzijdig, recidiverend of met andere zenuwen → neuroloog"
+],
+"out": [
+"Rest van het onderzoek normaal",
+"Ooginstructies gegeven en begrepen",
+"Controle over 1-2 weken",
+"Geen herstel na 3 maanden → specialist"
+],
+"kw": [
+"aangezichtsverlamming",
+"scheve mond",
+"kan oog niet sluiten",
+"Ramsay Hunt",
+"scheef gezicht"
+],
+"ref": "AAO-HNS Bell's palsy 2013, AAN 2012"
+},
+{
+"id": "117",
+"sp": "psiq",
+"t": "De geagiteerde patiënt",
+"s": "Gevaar voor zichzelf of anderen, niet met woorden te kalmeren",
+"sev": "high",
+"k": [
+[
+"5 min",
+"eerst praten"
+],
+[
+"Glucose",
+"en SpO2: altijd"
+],
+[
+"15 min",
+"herbeoordelen na elke dosis"
+]
+],
+"ask": [
+"Glucose, SpO2, temperatuur, pols zodra mogelijk",
+"Somatisch? Koorts, desoriëntatie, afwijkende vitale functies, ouder dan 45 zonder voorgeschiedenis",
+"Alcohol, stimulantia, onttrekking",
+"ECG zodra rustig: QTc"
+],
+"pearl": "Geen psychiatrische voorgeschiedenis: somatisch tot het tegendeel bewezen is.",
+"steps": [
+{
+"h": "De-escaleren",
+"d": [],
+"n": "Eén persoon praat, twee armlengtes afstand, vrije uitgang, bied keuzes. Beveiliging uit zicht."
+},
+{
+"h": "Accepteert orale medicatie",
+"d": [
+"Lorazepam · 1-2 mg oraal",
+"Olanzapine · 10 mg oraal"
+],
+"n": "Kies er één. Lorazepam: onttrekking of stimulantia. Olanzapine: psychose."
+},
+{
+"h": "Weigert: intramusculair, kies er één",
+"d": [
+"Droperidol · 5 mg i.m. + midazolam · 5 mg i.m.",
+"Haloperidol · 5 mg i.m. + midazolam · 5 mg i.m.",
+"Olanzapine · 10 mg i.m. alleen"
+],
+"n": "Zo nodig eenmaal herhalen na 15-20 min (olanzapine: na 2 uur). Boven 65 of kwetsbaar: halve dosis of minder."
+},
+{
+"h": "Direct levensgevaar",
+"d": [
+"Ketamine · 4 mg/kg i.m.",
+"Ketamine · 1 mg/kg i.v."
+],
+"n": "I.v. in 1-2 min. Alleen als je klaar bent om te intuberen."
+},
+{
+"h": "Na elke sedatie",
+"d": [],
+"n": "Op de zij, SpO2 en capnografie, RR elke 5-15 min, fixatie snel los."
+}
+],
+"warn": [
+"Fixatie op de buik of druk op de thorax: dodelijk",
+"Olanzapine i.m. met parenteraal benzodiazepine of alcohol: cardiorespiratoire stilstand",
+"Benzodiazepine bij een dronken patiënt, zonder bewaking",
+"Nooit naar de oorzaak zoeken"
+],
+"call": [
+"Temperatuur boven 39 °C, rigiditeit of diepe sedatie → IC",
+"Somatische oorzaak uitgesloten → psychiater"
+],
+"out": [
+"Glucose, temperatuur en ECG gedaan",
+"Tijd en reden van fixatie vastgelegd",
+"Continue bewaking zolang gesedeerd"
+],
+"kw": [
+"agressief",
+"gewelddadig",
+"agitatie",
+"opgewonden",
+"fixatie",
+"sedatie"
+],
+"ref": "ACEP severe agitation 2023, Project BETA 2012"
+},
+{
+"id": "118",
+"sp": "psiq",
+"t": "Delier bij ouderen",
+"s": "Acute, wisselende verwardheid met aandachtsstoornis",
+"sev": "high",
+"k": [
+[
+"4AT ≥ 4",
+"waarschijnlijk delier"
+],
+[
+"Uren-dagen",
+"begin, en het wisselt"
+],
+[
+"De oorzaak",
+"is de behandeling"
+]
+],
+"ask": [
+"Glucose, SpO2, temperatuur, blaas en rectum",
+"Medicatielijst: anticholinergica, benzodiazepines, opioïden",
+"Natrium, calcium, creatinine, bloedbeeld, urine bij klachten",
+"ECG, X-thorax. CT bij val, antistolling of uitval"
+],
+"pearl": "De stille, slaperige patiënt heeft ook een delier, met de slechtste prognose.",
+"steps": [
+{
+"h": "Zoek en behandel de oorzaak",
+"d": [],
+"n": "Infectie, retentie, obstipatie, pijn, hypoxie, infarct, medicatie, onttrekking."
+},
+{
+"h": "Behandel eerst de pijn",
+"d": [
+"Paracetamol · 1 g oraal"
+],
+"n": "Elke 8 uur, max 3 g/dag. Onder 50 kg: 15 mg/kg per dosis."
+},
+{
+"h": "Zonder medicatie",
+"d": [],
+"n": "Bril, hoortoestel, familie, daglicht, lopen, water, infusen en katheters eruit."
+},
+{
+"h": "Alleen bij gevaar of lijden",
+"d": [
+"Haloperidol · 0,5 mg oraal of i.m.",
+"Olanzapine · 2,5 mg oraal"
+],
+"n": "Kies er één. Eventueel herhalen na 30-60 min. Eerst ECG."
+},
+{
+"h": "Parkinson of Lewy-body-dementie",
+"d": [
+"Quetiapine · 12,5-25 mg oraal"
+],
+"n": "Nooit haloperidol."
+}
+],
+"warn": [
+"Haloperidol 5 mg bij een oudere",
+"Benzodiazepines, behalve bij onttrekking van alcohol of sedativa",
+"Asymptomatische bacteriurie als oorzaak behandelen",
+"Fixatie of een katheter voor het gemak"
+],
+"call": [
+"Sepsis, uitval of dalende EMV → acute opvangkamer, CT",
+"Oorzaak onbekend → opnemen, geriatrie of interne"
+],
+"out": [
+"Oorzaak opgeschreven",
+"Blaas gecontroleerd en pijn behandeld",
+"QTc onder 500 ms",
+"Familie ingelicht: het is geen dementie"
+],
+"kw": [
+"verwardheid",
+"desoriëntatie",
+"oudere",
+"sundowning",
+"hypoactief",
+"agitatie"
+],
+"ref": "NICE CG103, SIGN 157"
+},
+{
+"id": "119",
+"sp": "psiq",
+"t": "Acute psychose",
+"s": "Wanen of hallucinaties bij helder bewustzijn",
+"sev": "high",
+"k": [
+[
+"Eerst somatisch",
+"bij eerste episode of ouder dan 40"
+],
+[
+"Stemmen",
+"vraag: geven ze opdrachten?"
+],
+[
+"QTc",
+"vóór het antipsychoticum"
+]
+],
+"ask": [
+"Vitale functies, temperatuur, glucose",
+"Oriëntatie en aandacht: gestoord betekent delier",
+"Drugs, steroïden, dopaminerge middelen, onttrekking",
+"Neurologisch onderzoek. CT bij eerste episode met atypische kenmerken",
+"Zwangerschapstest, ECG, elektrolyten, TSH"
+],
+"pearl": "Visuele hallucinaties met wisselende aandacht wijzen op een somatische oorzaak.",
+"steps": [
+{
+"h": "Veilige kamer",
+"d": [],
+"n": "Verwijder voorwerpen, twee medewerkers, korte zinnen, niet in discussie over de waan."
+},
+{
+"h": "Accepteert orale behandeling, kies er één",
+"d": [
+"Olanzapine · 10 mg oraal",
+"Risperidon · 2 mg oraal"
+],
+"n": "Eerste episode: start met halve dosis. Lorazepam 1-2 mg oraal bij veel angst."
+},
+{
+"h": "Weigert en er is risico",
+"d": [
+"Haloperidol · 5 mg i.m.",
+"Lorazepam · 2 mg i.m."
+],
+"n": "Beide samen. Alternatief: olanzapine 10 mg i.m. alleen. Herbeoordelen na 15-30 min."
+},
+{
+"h": "Mutistisch, rigide, houdt houdingen vast: katatonie",
+"d": [
+"Lorazepam · 1-2 mg i.v."
+],
+"n": "Langzaam in 2 min. Verbetering in 10-30 min ondersteunt de diagnose. Stop antipsychotica."
+}
+],
+"warn": [
+"Psychiatrisch noemen zonder temperatuur, glucose en aandacht te testen",
+"Auto-immuunencefalitis missen: jong, insulten, abnormale bewegingen",
+"Ontslag zonder te vragen naar suïcidaliteit en opdrachten om schade te doen",
+"Antipsychoticum bij katatonie: kan maligne syndroom uitlokken"
+],
+"call": [
+"Risico voor zichzelf of anderen, of eerste episode → psychiater vóór ontslag",
+"Koorts, insult of wisselend bewustzijn → somatische opname, lumbaalpunctie"
+],
+"out": [
+"Suïcide- en geweldsrisico opgeschreven",
+"ECG en glucose beoordeeld",
+"Verantwoordelijke volwassene aanwezig",
+"Gelet op dystonie na haloperidol"
+],
+"kw": [
+"hallucinaties",
+"wanen",
+"stemmen",
+"paranoia",
+"schizofrenie",
+"manie"
+],
+"ref": "NICE CG178, ACEP adult psychiatric patient 2017"
+},
+{
+"id": "120",
+"sp": "psiq",
+"t": "Suïciderisico",
+"s": "Poging, plan of doodsgedachten",
+"sev": "high",
+"k": [
+[
+"Vraag het direct",
+"dat brengt niemand op het idee"
+],
+[
+"Nooit alleen",
+"tot de beoordeling"
+],
+[
+"Paracetamol",
+"spiegel bij elke overdosis"
+]
+],
+"ask": [
+"Gedachten, plan, middelen, intentie, eerdere pogingen",
+"Wat is ingenomen, hoeveel, hoe laat",
+"Paracetamolspiegel, ECG, glucose, zwangerschapstest",
+"Alcohol, psychose, met wie woont de patiënt"
+],
+"pearl": "De dodelijkheid van de methode meet niet de intentie: vraag wat de patiënt verwachtte.",
+"steps": [
+{
+"h": "Eerst het lichaam",
+"d": [],
+"n": "Behandel de overdosis, de wond of de verhanging. Zie het protocol intoxicatie."
+},
+{
+"h": "Continue observatie",
+"d": [],
+"n": "Eén vaste persoon. Verwijder medicijnen, riemen, messen en koorden."
+},
+{
+"h": "Praat alleen en nuchter",
+"d": [],
+"n": "Gebruik een gestructureerd instrument (C-SSRS), praat dan met de familie."
+},
+{
+"h": "Hevige spanning",
+"d": [
+"Lorazepam · 1 mg oraal"
+],
+"n": "Eenmalig. Niet bij intoxicatie of sedatie."
+},
+{
+"h": "Als het veilig is om naar huis te gaan",
+"d": [],
+"n": "Schriftelijk veiligheidsplan, middelen verwijderd, iemand erbij, afspraak binnen 7 dagen."
+}
+],
+"warn": [
+"Op een schaal of een non-suïcidecontract varen voor ontslag",
+"Beoordelen terwijl de patiënt nog onder invloed is",
+"Ontslag met een volle verpakking tricyclische antidepressiva, of zonder naar vuurwapens te vragen",
+"Aandacht vragen: de zin die aan veel doden voorafgaat"
+],
+"call": [
+"Plan met intentie, gewelddadige methode, psychose of geen steun → psychiater en opname",
+"Paracetamol, TCA, calciumantagonist of bètablokker ingenomen → toxicoloog"
+],
+"out": [
+"Somatisch vrijgegeven",
+"Risico en afweging opgeschreven",
+"Begeleider en middelen geregeld",
+"Afspraak met datum en tijd"
+],
+"kw": [
+"suïcidegedachten",
+"zelfbeschadiging",
+"overdosis",
+"depressie",
+"poging"
+],
+"ref": "NICE NG225 2022, ACEP adult psychiatric patient 2017"
+},
+{
+"id": "121",
+"sp": "psiq",
+"t": "Paniekaanval",
+"s": "Angstpiek binnen 10 min, bij normaal onderzoek",
+"sev": "mod",
+"k": [
+[
+"10 min",
+"tot de piek"
+],
+[
+"ECG",
+"bij elke patiënt"
+],
+[
+"Uitsluiten",
+"zo wordt de diagnose gesteld"
+]
+],
+"ask": [
+"ECG, SpO2, temperatuur, ademfrequentie",
+"Glucose",
+"Risico op longembolie, coronairlijden, astma",
+"Drugs, cafeïne, alcoholonttrekking, schildklier",
+"Troponine bij pijn op de borst en risicofactoren"
+],
+"pearl": "SpO2 is normaal bij paniek: is die laag, zoek dan iets anders.",
+"steps": [
+{
+"h": "Sluit eerst uit wat dodelijk is",
+"d": [],
+"n": "Embolie, infarct, aritmie, astma, hypoglykemie, onttrekking."
+},
+{
+"h": "Kalmeer en vertraag de ademhaling",
+"d": [],
+"n": "Rustige plek. In door de neus 4 s, uit door de mond 6 s, samen met de arts."
+},
+{
+"h": "Leg uit wat er gebeurt",
+"d": [],
+"n": "De klachten zijn echt, zakken in 20-30 min en leiden niet tot de dood of gekte."
+},
+{
+"h": "Zakt niet",
+"d": [
+"Lorazepam · 1 mg oraal"
+],
+"n": "Eenmalig, 0,5 mg bij ouderen. Alternatief: diazepam 5 mg oraal."
+},
+{
+"h": "Bij ontslag",
+"d": [],
+"n": "Verwijzing voor cognitieve gedragstherapie en, bij recidief, een SSRI via de huisarts."
+}
+],
+"warn": [
+"In een papieren zak ademen: hypoxie",
+"Paniek diagnosticeren bij tachycardie die niet zakt",
+"Ontslag met een doos benzodiazepines",
+"Eerste episode boven 40: somatisch tot het tegendeel blijkt"
+],
+"call": [
+"Afwijkend ECG, SpO2 onder 95% of syncope → somatisch onderzoek",
+"Suïcidale gedachten → psychiater"
+],
+"out": [
+"Vitale functies weer normaal",
+"ECG normaal en afgetekend",
+"Gevraagd naar suïcidaliteit en alcohol",
+"Vervolgafspraak geregeld"
+],
+"kw": [
+"angst",
+"hartkloppingen",
+"hyperventilatie",
+"tintelingen",
+"doodsangst",
+"druk op de borst"
+],
+"ref": "NICE CG113"
+},
+{
+"id": "122",
+"sp": "psiq",
+"t": "Acute dystonie",
+"s": "Plotse pijnlijke spasme na een antipsychoticum of anti-emeticum",
+"sev": "mod",
+"k": [
+[
+"< 5 dagen",
+"na het middel, meestal uren"
+],
+[
+"10-20 min",
+"tot effect i.v."
+],
+[
+"Stridor",
+"laryngeaal: spoed"
+]
+],
+"ask": [
+"Haloperidol, metoclopramide, droperidol, prochloorperazine in de laatste dagen",
+"Bij bewustzijn en georiënteerd? Ja bij dystonie",
+"Stridor, stem, SpO2",
+"Temperatuur en rigiditeit: maligne syndroom?"
+],
+"pearl": "Verdwijnt het met een anticholinergicum, dan is de diagnose bevestigd.",
+"steps": [
+{
+"h": "Luchtweg",
+"d": [],
+"n": "Stridor of lage SpO2: zuurstof, nu i.v. behandelen en luchtwegteam."
+},
+{
+"h": "Anticholinergicum, kies er één",
+"d": [
+"Difenhydramine · 25-50 mg i.v.",
+"Benzatropine · 1-2 mg i.v.",
+"Biperideen · 2,5-5 mg i.v."
+],
+"n": "I.v. in 2-5 min, of i.m. Eenmaal herhalen na 15-30 min bij onvolledig effect."
+},
+{
+"h": "Verdwijnt niet",
+"d": [
+"Diazepam · 5 mg i.v."
+],
+"n": "Langzaam in 2 min. Heroverweeg tetanus, insult, laag calcium, strychnine."
+},
+{
+"h": "Voorkom terugval, kies er één",
+"d": [
+"Biperideen · 2 mg oraal elke 12 uur",
+"Benzatropine · 1-2 mg oraal elke 12 uur"
+],
+"n": "Gedurende 2-3 dagen: het veroorzakende middel werkt langer dan de injectie."
+},
+{
+"h": "Stop het veroorzakende middel",
+"d": [],
+"n": "Noteer het in het dossier en vertel de patiënt de naam."
+}
+],
+"warn": [
+"Hysterie, insult of tetanus diagnosticeren zonder naar medicatie te vragen",
+"Ontslag zonder 2-3 dagen orale behandeling",
+"Opnieuw metoclopramide geven tegen de misselijkheid",
+"Anticholinergicum bij geslotenkamerhoekglaucoom of urineretentie zonder voorzichtigheid"
+],
+"call": [
+"Laryngeale spasme → acute opvangkamer",
+"Koorts, rigiditeit of verwardheid → protocol maligne syndroom"
+],
+"out": [
+"1-2 uur klachtenvrij",
+"Orale medicatie meegegeven",
+"Middel vastgelegd als bijwerking",
+"Niet autorijden: sedatie"
+],
+"kw": [
+"torticollis",
+"oculogyre crisis",
+"trismus",
+"stijve nek",
+"tong uitsteken",
+"metoclopramide"
+],
+"ref": "Goldfrank's Toxicologic Emergencies; StatPearls Dystonic Reactions"
+},
+{
+"id": "123",
+"sp": "psiq",
+"t": "Maligne neurolepticasyndroom",
+"s": "Koorts, lodenpijprigiditeit en verwardheid bij antipsychotica",
+"sev": "max",
+"k": [
+[
+"Dagen",
+"tot begin, geen uren"
+],
+[
+"CK > 1000",
+"U/L, typisch"
+],
+[
+"Stop",
+"vandaag het antipsychoticum"
+]
+],
+"ask": [
+"Kerntemperatuur",
+"CK, creatinine, kalium, calcium, bloedgas",
+"Leukocyten, kweken, lumbaalpunctie bij mogelijke infectie",
+"Dosiswijziging, depotinjectie, levodopa gestopt?",
+"ECG"
+],
+"pearl": "Traag, rigide, lage reflexen: maligne. Snel, tremor, clonus: serotonine.",
+"steps": [
+{
+"h": "Stop de uitlokker",
+"d": [],
+"n": "Alle dopamineblokkers, ook metoclopramide. Is levodopa gestopt, herstart het."
+},
+{
+"h": "Koelen en hydrateren",
+"d": [
+"NaCl 0,9% · 1-2 L i.v."
+],
+"n": "In de eerste uren, dan urineproductie 1-2 ml/kg/h bij hoog CK. Actief koelen tot onder 38,5 °C."
+},
+{
+"h": "Rigiditeit en agitatie",
+"d": [
+"Lorazepam · 1-2 mg i.v."
+],
+"n": "In 2 min, elke 4-6 uur."
+},
+{
+"h": "Matig tot ernstig",
+"d": [
+"Bromocriptine · 2,5 mg via sonde of oraal elke 8 uur",
+"Dantroleen · 1-2,5 mg/kg i.v."
+],
+"n": "Dantroleen: elke flacon van 20 mg in 60 ml steriel water, snel inspuiten. Dan 1 mg/kg elke 6 uur, max 10 mg/kg/dag."
+},
+{
+"h": "Boven 41 °C of kan niet ademen",
+"d": [
+"Rocuronium · 1,2 mg/kg i.v."
+],
+"n": "Intuberen en verslappen. Vermijd suxamethonium: hyperkaliëmie."
+}
+],
+"warn": [
+"Meer haloperidol vanwege de agitatie",
+"Paracetamol in plaats van fysiek koelen",
+"Geen CK bepalen bij een rigide patiënt met koorts",
+"Bromocriptine als serotoninesyndroom mogelijk is"
+],
+"call": [
+"Allen → IC",
+"Anurie, kalium ≥ 6 mEq/L of refractaire acidose → dialyse"
+],
+"out": [
+"Temperatuur elke 15-30 min",
+"CK, creatinine en kalium elke 6-12 uur",
+"Tromboseprofylaxe",
+"Minstens 2 weken geen antipsychoticum"
+],
+"kw": [
+"MNS",
+"rigiditeit",
+"hyperthermie",
+"hoog CK",
+"haloperidol",
+"verwardheid"
+],
+"ref": "Goldfrank's Toxicologic Emergencies, Berman 2011"
+},
+{
+"id": "124",
+"sp": "psiq",
+"t": "Serotoninesyndroom",
+"s": "Clonus, tremor en agitatie na een serotonerg middel",
+"sev": "high",
+"k": [
+[
+"Clonus",
+"het sleutelteken, test de enkels"
+],
+[
+"< 24 uur",
+"na het middel of de dosiswijziging"
+],
+[
+"41 °C",
+"intuberen en verslappen"
+]
+],
+"ask": [
+"Opwekbare, spontane of oculaire clonus (Hunter-criteria)",
+"SSRI, MAO-remmer, tramadol, linezolid, MDMA, methyleenblauw",
+"Kerntemperatuur",
+"CK, creatinine, kalium, bloedgas",
+"ECG: QRS en QT"
+],
+"pearl": "Rigiditeit in de benen meer dan in de armen, met clonus en diarree: serotonine.",
+"steps": [
+{
+"h": "Stop elk serotonerg middel",
+"d": [],
+"n": "De meeste lichte gevallen zakken hiermee alleen al in 24 uur."
+},
+{
+"h": "Agitatie, tremor, hoge RR",
+"d": [
+"Diazepam · 5-10 mg i.v."
+],
+"n": "In 2-5 min, elke 10 min herhalen op geleide van effect. Alternatief: lorazepam 2 mg i.v."
+},
+{
+"h": "Matig of geen respons",
+"d": [
+"Cyproheptadine · 12 mg oraal of via sonde"
+],
+"n": "Dan 2 mg elke 2 uur tot verbetering, dan 8 mg elke 6 uur. Max 32 mg/dag."
+},
+{
+"h": "Hypotensie",
+"d": [
+"Noradrenaline · 0,05-0,1 mcg/kg/min i.v."
+],
+"n": "8 mg in 250 ml glucose 5% (32 mcg/ml). Bij MAO-remmer: nooit dopamine."
+},
+{
+"h": "Boven 41 °C of ernstige rigiditeit",
+"d": [
+"Rocuronium · 1,2 mg/kg i.v."
+],
+"n": "Intuberen, verslappen en actief koelen. De warmte komt uit de spier."
+}
+],
+"warn": [
+"Fentanyl, tramadol of pethidine voor pijn of sedatie",
+"Fixatie: verhoogt temperatuur en lactaat",
+"Paracetamol tegen de koorts: werkt niet",
+"Suxamethonium bij hyperkaliëmie of rabdomyolyse"
+],
+"call": [
+"Temperatuur boven 38,5 °C, rigiditeit of instabiel → IC",
+"Twijfel met maligne syndroom → toxicoloog"
+],
+"out": [
+"Clonus verdwijnt",
+"Temperatuur en CK herhaald",
+"≥ 6 uur observeren indien licht, 24 uur indien matig",
+"Interactie vastgelegd"
+],
+"kw": [
+"serotoninetoxiciteit",
+"clonus",
+"tremor",
+"hyperreflexie",
+"SSRI",
+"MDMA",
+"diarree"
+],
+"ref": "Hunter criteria 2003, Boyer NEJM 2005"
+}
+]

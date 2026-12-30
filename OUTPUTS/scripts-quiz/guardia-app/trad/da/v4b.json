@@ -1,0 +1,2110 @@
+[
+{
+"id": "158",
+"sp": "cirugia",
+"t": "Akut abdomen: er det kirurgisk?",
+"s": "Stærke mavesmerter < 7 dage: afgør, om det er kirurgisk",
+"sev": "high",
+"k": [
+[
+"Smerter først",
+"derefter opkastning: kirurgisk"
+],
+[
+"EKG",
+"ved alle epigastriesmerter ≥ 40"
+],
+[
+"hCG",
+"hos alle fertile kvinder"
+]
+],
+"ask": [
+"EKG, hCG, blodsukker, laktat",
+"Hæmatologi, kreatinin, levertal, lipase, urin",
+"Bedside ultralyd: aorta, fri væske, galdeblære",
+"CT med i.v. kontrast hvis > 65 eller ved tvivl"
+],
+"pearl": "Ældre: blødt abdomen og normale leukocytter udelukker ikke katastrofen. Skan.",
+"steps": [
+{
+"h": "Kirurgisk nu",
+"d": [],
+"n": "Bræthårdt abdomen, shock med smerter, fri luft, pulserende udfyldning, uforholdsmæssige smerter, irreponibelt hernie, torsion."
+},
+{
+"h": "Resuscitér",
+"d": [
+"Ringer-laktat · 500 ml i.v. over 15 min, gentag efter respons"
+],
+"n": "Fastende. Ventrikelsonde ved opkastning eller udspilet abdomen."
+},
+{
+"h": "Behandl smerter nu",
+"d": [
+"Morfin · 0,05-0,1 mg/kg langsomt i.v.",
+"Ondansetron · 4 mg i.v. over 2-5 min"
+],
+"n": "Skjuler ikke diagnosen."
+},
+{
+"h": "Peritonitis eller sepsis",
+"d": [
+"Piperacillin-tazobactam · 4,5 g i.v. i 100 ml NaCl over 30 min hver 6. time"
+],
+"n": "Eller ceftriaxon 2 g i.v. hver 24. time plus metronidazol 500 mg i.v. hver 8. time. Inden for 1 time ved shock."
+},
+{
+"h": "Ikke kirurgisk, men farligt",
+"d": [],
+"n": "Inferiort infarkt, ketoacidose, basal pneumoni, pankreatitis, binyrekrise, zoster."
+},
+{
+"h": "Uafklaret og stabil",
+"d": [],
+"n": "Observér, ny undersøgelse efter 6-12 timer ved samme læge."
+}
+],
+"warn": [
+"At diagnosticere gastroenteritis uden diarré",
+"Obstipation som diagnose hos ældre",
+"At undlade at undersøge lysker, testikler og ar",
+"At vente på kreatinin før CT ved mistanke om iskæmi eller aneurisme"
+],
+"call": [
+"Bræthårdt abdomen, fri luft, shock eller laktat ≥ 4 mmol/l → kirurg nu",
+"Ingen kirurg eller CT og røde flag → overflyt i dag"
+],
+"out": [
+"Smerter revurderet efter analgetika",
+"Hernieporte undersøgt",
+"Kontrol om 12-24 timer ved udskrivelse uden diagnose"
+],
+"kw": [
+"mavesmerter",
+"peritonitis",
+"défense",
+"slipømhed",
+"kirurgisk abdomen"
+],
+"ref": "WSES, ACEP, SSC 2021"
+},
+{
+"id": "159",
+"sp": "cirugia",
+"t": "Appendicitis",
+"s": "Periumbilikale smerter, der flytter sig til højre fossa iliaca",
+"sev": "high",
+"k": [
+[
+"Alvarado ≥ 7",
+"sandsynlig"
+],
+[
+"< 24 timer",
+"operation hvis ukompliceret"
+],
+[
+"Fækolit",
+"antibiotika alene svigter oftere"
+]
+],
+"ask": [
+"Alvarado- eller AIR-score",
+"Hæmatologi, CRP, urin, hCG",
+"Ultralyd først hos unge eller gravide",
+"CT ved tvivl, > 40 år eller mistanke om absces"
+],
+"pearl": "Hos gravide og ældre kan smerterne sidde et andet sted, og leukocytterne kan vildlede.",
+"steps": [
+{
+"h": "Forbered",
+"d": [
+"Ringer-laktat · 500-1000 ml i.v. over 1 time",
+"Morfin · 0,05-0,1 mg/kg langsomt i.v.",
+"Ondansetron · 4 mg i.v. over 2-5 min"
+],
+"n": "Fastende."
+},
+{
+"h": "Antibiotika ved diagnosen",
+"d": [
+"Ceftriaxon · 2 g i.v. i 100 ml NaCl over 30 min hver 24. time",
+"Metronidazol · 500 mg i.v. over 30 min hver 8. time"
+],
+"n": "Svær betalaktamallergi: ciprofloxacin 400 mg i.v. over 60 min hver 12. time plus metronidazol."
+},
+{
+"h": "Ukompliceret",
+"d": [],
+"n": "Laparoskopisk appendektomi inden for 24 timer. Ingen antibiotika bagefter."
+},
+{
+"h": "Perforeret eller septisk",
+"d": [
+"Piperacillin-tazobactam · 4,5 g i.v. i 100 ml NaCl over 30 min hver 6. time"
+],
+"n": "Operation nu. 3-5 dage efter fokussanering."
+},
+{
+"h": "Absces, stabil",
+"d": [],
+"n": "Perkutan drænage plus antibiotika; kirurgen afgør tidspunktet."
+},
+{
+"h": "Udvalgte: ingen fækolit, ønsker ikke operation",
+"d": [
+"Derefter Amoxicillin-clavulansyre · 875/125 mg p.o. hver 12. time"
+],
+"n": "Efter 1-3 dage i.v., i alt 7-10 dage. Ca. 30-40 % skal opereres inden for nogle år."
+}
+],
+"warn": [
+"At udelukke det på normale leukocytter",
+"At give urinvejsinfektion skylden for pyuri: irriteret ureter",
+"Pludselig smertelindring: perforation",
+"At udskrive tidlige smerter uden kontrol inden for 12-24 timer"
+],
+"call": [
+"Bekræftet eller Alvarado ≥ 7 → kirurg",
+"Diffus peritonitis eller sepsis → operationsstuen nu"
+],
+"out": [
+"hCG noteret",
+"Tidspunkt for antibiotika noteret",
+"Seneste måltid noteret"
+],
+"kw": [
+"smerter nederst i højre side",
+"McBurney",
+"Rovsing",
+"blindtarm"
+],
+"ref": "WSES Jerusalem 2020, CODA 2020"
+},
+{
+"id": "160",
+"sp": "cirugia",
+"t": "Galdestensanfald og akut kolecystitis",
+"s": "Smerter under højre kurvatur efter et måltid",
+"sev": "high",
+"k": [
+[
+"< 6 timer",
+"galdestensanfald; længere: kolecystitis"
+],
+[
+"Murphy",
+"bedst med ultralydsproben"
+],
+[
+"< 72 timer",
+"ideel kolecystektomi"
+]
+],
+"ask": [
+"Ultralyd: sten, væg > 4 mm, væske, galdegang",
+"Hæmatologi, CRP, bilirubin, levertal, lipase",
+"EKG hvis alder ≥ 40",
+"hCG"
+],
+"pearl": "Ikterus hører ikke til simpel kolecystitis: led efter galdegangssten eller kolangitis.",
+"steps": [
+{
+"h": "Smerter: NSAID først",
+"d": [
+"Ketorolac · 15-30 mg i.v. over 1 min",
+"eller Diclofenac · 75 mg i.m.",
+"Ved behov: Morfin · 0,05-0,1 mg/kg langsomt i.v."
+],
+"n": "Undgå NSAID ved nyresvigt, ulcus eller AK-behandling."
+},
+{
+"h": "Opkastning",
+"d": [
+"Ondansetron · 4 mg i.v. over 2-5 min"
+]
+},
+{
+"h": "Galdestensanfald: smertefri, normale prøver, ingen feber",
+"d": [],
+"n": "Udskriv, fedtfattig kost, elektiv operation inden for uger."
+},
+{
+"h": "Kolecystitis: feber, Murphy eller CRP",
+"d": [
+"Ceftriaxon · 2 g i.v. i 100 ml NaCl over 30 min hver 24. time",
+"Metronidazol · 500 mg i.v. over 30 min hver 8. time"
+],
+"n": "Fastende, væske. Metronidazol primært ved svær sygdom eller biliodigestiv anastomose."
+},
+{
+"h": "Sepsis eller nosokomiel",
+"d": [
+"Piperacillin-tazobactam · 4,5 g i.v. i 100 ml NaCl over 30 min hver 6. time"
+]
+},
+{
+"h": "Fokussanering",
+"d": [],
+"n": "Tidlig laparoskopisk kolecystektomi, ≤ 72 timer og op til 7-10 dage. For syg: perkutan drænage. Stop antibiotika ≤ 24 timer efter operationen."
+}
+],
+"warn": [
+"Epigastriesmerter kaldt galdesten uden EKG",
+"Diabetiker eller ældre: gangræn med få smerter",
+"At udskrive med feber eller smerter > 6 timer",
+"At overse pankreatitis: bestil altid lipase"
+],
+"call": [
+"Kolecystitis → kirurg i dag",
+"Organsvigt, luft i væggen eller perforation → operation nu og intensiv"
+],
+"out": [
+"Smertefri og tåler væske",
+"Normal bilirubin",
+"Operationsdato ved galdestensanfald"
+],
+"kw": [
+"galdesten",
+"Murphys tegn",
+"fed mad",
+"galdeblære"
+],
+"ref": "Tokyo Guidelines 2018, WSES 2020"
+},
+{
+"id": "161",
+"sp": "cirugia",
+"t": "Akut kolangitis",
+"s": "Feber, ikterus og smerter under højre kurvatur",
+"sev": "max",
+"k": [
+[
+"Charcot",
+"komplet hos ca. 1 af 4"
+],
+[
+"< 24 timer",
+"drænér ved organsvigt"
+],
+[
+"< 48 timer",
+"drænér hvis moderat"
+]
+],
+"ask": [
+"Bloddyrkning ×2 før antibiotika",
+"Bilirubin, basisk fosfatase, GGT, ASAT, ALAT, lipase",
+"INR, trombocytter, kreatinin, laktat",
+"Ultralyd; CT eller MRCP hvis galdegangen ikke er afklaret"
+],
+"pearl": "Antibiotika køber timer. Behandlingen er at drænere galdegangen.",
+"steps": [
+{
+"h": "Antibiotika inden for 1 time",
+"d": [
+"Piperacillin-tazobactam · 4,5 g i.v. i 100 ml NaCl over 30 min hver 6. time"
+],
+"n": "Let til moderat: ceftriaxon 2 g i.v. hver 24. time plus metronidazol 500 mg i.v. hver 8. time."
+},
+{
+"h": "Nosokomiel, stent eller resistente bakterier",
+"d": [
+"Meropenem · 1 g i.v. i 100 ml NaCl over 30 min hver 8. time"
+],
+"n": "Tillæg vancomycin efter lokal instruks ved svær sygdom."
+},
+{
+"h": "Hypotension eller laktat ≥ 4 mmol/l",
+"d": [
+"Ringer-laktat · 30 ml/kg i.v. på 3 timer",
+"Noradrenalin · 0,05-0,5 mcg/kg/min i.v."
+],
+"n": "MAP ≥ 65 mmHg. Noradrenalin: 8 mg i 250 ml glukose 5 % (32 mcg/ml)."
+},
+{
+"h": "Forhøjet INR",
+"d": [
+"Vitamin K · 10 mg i.v. i 100 ml NaCl over 30 min"
+],
+"n": "Korrigerer mangel pga. galdeobstruktion før ERCP."
+},
+{
+"h": "Drænér",
+"d": [],
+"n": "ERCP. Organsvigt: straks efter stabilisering, < 24 timer. Moderat: 24-48 timer. Ingen ERCP: perkutant."
+},
+{
+"h": "Efter drænage",
+"d": [],
+"n": "Antibiotika 4-7 dage mere. Kolecystektomi under samme indlæggelse ved sten."
+}
+],
+"warn": [
+"At vente på ikterus: den kan mangle",
+"Normal ultralyd brugt til udelukkelse",
+"At udsætte drænage, fordi feberen faldt",
+"Gentamicin til en ikterisk, hypotensiv patient: nyresvigt"
+],
+"call": [
+"Shock, konfusion, kreatinin > 2 mg/dl (177 mikromol/l), trombocytter < 100.000 → intensiv og ERCP nu",
+"Ingen ERCP på stedet → overflyt i dag"
+],
+"out": [
+"Dyrkninger taget før antibiotika",
+"Laktat gentaget efter 2 timer",
+"Diurese ≥ 0,5 ml/kg/h"
+],
+"kw": [
+"Charcots triade",
+"Reynolds",
+"galdegangssten",
+"ikterus",
+"galdevejssepsis"
+],
+"ref": "Tokyo Guidelines 2018, ESGE 2019, SSC 2021"
+},
+{
+"id": "162",
+"sp": "cirugia",
+"t": "Ileus",
+"s": "Opkastning, udspilet abdomen, koliksmerter, ingen flatus eller afføring",
+"sev": "high",
+"k": [
+[
+"> 3 cm",
+"tyndtarmsdiameter"
+],
+[
+"≥ 12 cm",
+"caecum: risiko for perforation"
+],
+[
+"100 ml",
+"vandopløselig kontrast i sonde"
+]
+],
+"ask": [
+"CT med i.v. kontrast: niveau, årsag, iskæmi",
+"Laktat, hæmatologi, kreatinin, K⁺",
+"Lysker, ar, rektal eksploration",
+"EKG ved abnormt K⁺"
+],
+"pearl": "Ingen tidligere operation og intet hernie: det er ikke adhærencer. Led efter en tumor.",
+"steps": [
+{
+"h": "Dekomprimér",
+"d": [],
+"n": "Fastende, ventrikelsonde til sug eller frit afløb, blærekateter."
+},
+{
+"h": "Erstat tab",
+"d": [
+"Ringer-laktat · 1000 ml i.v. over 1 time, derefter efter diurese"
+],
+"n": "Langsommere ved hjerteinsufficiens. Erstat sondetab."
+},
+{
+"h": "K⁺ < 3,5 mEq/l og diurese til stede",
+"d": [
+"Kaliumchlorid · 20-40 mEq i 1 l NaCl i.v., maks. 10 mEq/h"
+],
+"n": "Perifer adgang."
+},
+{
+"h": "Smerter og kvalme",
+"d": [
+"Morfin · 0,05-0,1 mg/kg langsomt i.v.",
+"Ondansetron · 4 mg i.v. over 2-5 min"
+]
+},
+{
+"h": "Adhærencer uden iskæmi",
+"d": [
+"Vandopløselig kontrast · 100 ml i ventrikelsonde"
+],
+"n": "Efter 2 timers drænage; afklem 2-4 timer. Røntgen efter 8-24 timer: kontrast i colon forudsiger bedring. Grænse 72 timer."
+},
+{
+"h": "Iskæmi, perforation eller feber",
+"d": [
+"Piperacillin-tazobactam · 4,5 g i.v. i 100 ml NaCl over 30 min hver 6. time"
+],
+"n": "Operation nu. Sigmoideumvolvulus uden peritonitis: endoskopisk dekompression."
+}
+],
+"warn": [
+"Metoclopramid ved komplet obstruktion: perforation",
+"Barium p.o.",
+"Opioid og hjem for obstipation hos ældre",
+"Femoralhernie, der ikke er undersøgt"
+],
+"call": [
+"Konstante smerter, peritoneal reaktion, stigende laktat eller closed loop → kirurg nu",
+"Kolonileus eller caecum ≥ 12 cm → kirurg nu"
+],
+"out": [
+"Sondens placering og mængde",
+"Diurese ≥ 0,5 ml/kg/h",
+"Laktat og undersøgelse hver 4.-6. time",
+"K⁺ korrigeret"
+],
+"kw": [
+"tarmslyng",
+"adhærencer",
+"hernie",
+"volvulus",
+"udspilet mave"
+],
+"ref": "WSES Bologna 2017"
+},
+{
+"id": "163",
+"sp": "cirugia",
+"t": "Perforeret hulorgan",
+"s": "Pludselige voldsomme smerter med bræthårdt abdomen",
+"sev": "max",
+"k": [
+[
+"Pludselig",
+"patienten husker minuttet"
+],
+[
+"Fri luft",
+"mangler på op til 1 af 3 røntgenbilleder"
+],
+[
+"Hver time",
+"forsinkelse øger mortaliteten"
+]
+],
+"ask": [
+"Stående røntgen af thorax; CT hvis negativt eller tvivlsomt",
+"Laktat, blodgas, kreatinin, forlig",
+"EKG og lipase",
+"NSAID, steroid, nylig endoskopi?"
+],
+"pearl": "Ældre og steroidbehandlede perforerer stille: få smerter, intet bræthårdt abdomen, kun konfusion eller takykardi.",
+"steps": [
+{
+"h": "Resuscitér",
+"d": [
+"Ringer-laktat · 500-1000 ml i.v. over 30 min, op til 30 ml/kg"
+],
+"n": "Fastende, ventrikelsonde, blærekateter."
+},
+{
+"h": "Antibiotika inden for 1 time",
+"d": [
+"Piperacillin-tazobactam · 4,5 g i.v. i 100 ml NaCl over 30 min hver 6. time"
+],
+"n": "Alternativ: ceftriaxon 2 g i.v. hver 24. time plus metronidazol 500 mg i.v. hver 8. time."
+},
+{
+"h": "Mistanke om ulcus",
+"d": [
+"Pantoprazol · 80 mg i.v. i 100 ml NaCl over 15-30 min",
+"Derefter pantoprazol · 40 mg i.v. hver 12. time"
+],
+"n": "Test for Helicobacter pylori senere."
+},
+{
+"h": "Smerter",
+"d": [
+"Morfin · 0,05-0,1 mg/kg langsomt i.v.",
+"eller Fentanyl · 0,5-1 mcg/kg i.v. ved hypotension"
+]
+},
+{
+"h": "MAP < 65 mmHg efter væske",
+"d": [
+"Noradrenalin · 0,05-0,5 mcg/kg/min i.v."
+],
+"n": "Noradrenalin: 8 mg i 250 ml glukose 5 % (32 mcg/ml). Udsæt ikke operationen for at normalisere tal."
+},
+{
+"h": "Luk det",
+"d": [],
+"n": "Operationsstuen, så snart resusciteringen er i gang, inden for 6 timer; straks ved shock."
+}
+],
+"warn": [
+"Normalt røntgen brugt til at udelukke det",
+"Barium eller endoskopi ved mistanke",
+"Ketorolac mod smerterne: NSAID ved ulcus",
+"Empirisk antimykotikum til alle: kun hvis kritisk syg eller immunsupprimeret"
+],
+"call": [
+"Enhver fri luft eller bræthårdt abdomen → kirurg nu",
+"Shock → kirurg, anæstesi og intensiv samtidig"
+],
+"out": [
+"Tidspunkt for antibiotika noteret",
+"Laktat efter 2 timer",
+"Forligt blod klar"
+],
+"kw": [
+"perforeret mavesår",
+"pneumoperitoneum",
+"bræthård mave",
+"fri luft"
+],
+"ref": "WSES 2020 perforated peptic ulcer, SSC 2021"
+},
+{
+"id": "164",
+"sp": "cirugia",
+"t": "Akut mesenteriel iskæmi",
+"s": "Stærke smerter med blødt abdomen, AFLI eller karsygdom",
+"sev": "max",
+"k": [
+[
+"Smerter >> fund",
+"uforholdsmæssige"
+],
+[
+"CT-angiografi",
+"nu, også ved nyresvigt"
+],
+[
+"< 6 timer",
+"før tarmnekrose"
+]
+],
+"ask": [
+"CT-angiografi, arteriel og venøs fase, ingen oral kontrast",
+"Laktat: normalt udelukker det ikke",
+"Blodgas, kreatinin, INR, forlig",
+"EKG: AFLI, infarkt"
+],
+"pearl": "Så stærke smerter, at morfin ikke hjælper, hos en arytmipatient er en embolus, til CT viser andet.",
+"steps": [
+{
+"h": "Resuscitér",
+"d": [
+"Ringer-laktat · 500-1000 ml i.v. over 30 min, gentag efter respons"
+],
+"n": "Ilt, fastende, ventrikelsonde."
+},
+{
+"h": "Antikoagulér ved diagnosen",
+"d": [
+"Heparin · 80 IE/kg i.v. bolus, maks. 5000 IE",
+"Derefter heparin · 18 IE/kg/h i.v."
+],
+"n": "25.000 IE i 250 ml NaCl (100 IE/ml). APTT 1,5-2,5 gange kontrol efter 6 timer. Ikke ved aktiv blødning."
+},
+{
+"h": "Antibiotika",
+"d": [
+"Piperacillin-tazobactam · 4,5 g i.v. i 100 ml NaCl over 30 min hver 6. time"
+],
+"n": "Bakteriel translokation."
+},
+{
+"h": "Smerter",
+"d": [
+"Fentanyl · 0,5-1 mcg/kg i.v. hver 10.-15. min"
+]
+},
+{
+"h": "Reperfundér",
+"d": [],
+"n": "Embolus eller trombose: endovaskulært uden peritonitis. Peritonitis: laparotomi. Venøs: heparin først."
+},
+{
+"h": "Vedvarende shock",
+"d": [
+"Noradrenalin · laveste effektive dosis, fra 0,05 mcg/kg/min i.v."
+],
+"n": "Noradrenalin: 8 mg i 250 ml glukose 5 % (32 mcg/ml). Væske først; undgå om muligt vasopressin."
+}
+],
+"warn": [
+"At vente på stigende laktat: det er nekrose",
+"At vente på kreatinin før CT",
+"Digoxin eller højdosis vasokonstriktor: forværrer iskæmien",
+"At kalde det gastroenteritis pga. tidlig diarré"
+],
+"call": [
+"Enhver mistanke → karkirurg og abdominalkirurg samtidig med CT-henvisningen",
+"Ingen karkirurgi → overflyt på heparin"
+],
+"out": [
+"Tid til CT < 1 time",
+"Laktat hver 2.-4. time",
+"APTT efter 6 timer"
+],
+"kw": [
+"tarmiskæmi",
+"mesenteriel emboli",
+"atrieflimren",
+"smerter efter måltid"
+],
+"ref": "WSES 2022, ESVS 2017"
+},
+{
+"id": "165",
+"sp": "cirugia",
+"t": "Rumperet abdominalt aortaaneurisme",
+"s": "Mave- eller rygsmerter, hypotension, pulserende udfyldning",
+"sev": "max",
+"k": [
+[
+"SBT 70-90",
+"hvis vågen og talende"
+],
+[
+"Ultralyd",
+"aorta > 3 cm, ved sengen"
+],
+[
+"> 50 år",
+"første nyrestensanfald: skan aorta"
+]
+],
+"ask": [
+"Bedside ultralyd: 1 minut",
+"CT-angiografi kun, hvis det ikke forsinker operationen",
+"Forlig 6-10 portioner, INR, blodgas",
+"EKG"
+],
+"pearl": "Ultralyd ser aneurismet, ikke lækagen. Aneurisme plus shock er ruptur.",
+"steps": [
+{
+"h": "Ring først",
+"d": [],
+"n": "Karkirurg, anæstesi, operationsgang og blodbank på samme tid."
+},
+{
+"h": "Permissiv hypotension",
+"d": [],
+"n": "To PVK 14-16G. Ingen væske, hvis ved bevidsthed med SBT ≥ 70 mmHg."
+},
+{
+"h": "Bevidstløs eller SBT < 70 mmHg",
+"d": [
+"Erytrocytter og plasma · 1:1, opvarmet, i.v."
+],
+"n": "Massiv transfusion. Uden blod: krystalloidboli à 250 ml."
+},
+{
+"h": "Smerter",
+"d": [
+"Fentanyl · 25-50 mcg i.v. hver 5.-10. min"
+],
+"n": "Undgå at flytte blodtrykket i nogen retning."
+},
+{
+"h": "I AK-behandling",
+"d": [
+"Warfarin: 4F-PCC · 25-50 IE/kg i.v. plus vitamin K 10 mg i.v. over 30 min"
+],
+"n": "DOAK: se kortet om revertering."
+},
+{
+"h": "Reparation",
+"d": [],
+"n": "Endovaskulært, hvis anatomien tillader det; ellers åbent. Intubér først på operationslejet, afvasket og afdækket."
+}
+],
+"warn": [
+"At hæve SBT til normalt: bryder tamponaden",
+"At intubere i akutmodtagelsen: kollaps ved indledning",
+"At diagnosticere nyresten hos en ældre ryger uden ultralyd",
+"At sende en ustabil patient til CT"
+],
+"call": [
+"Alle → karkirurg nu",
+"Ingen karkirurgi → overflyt straks, vent ikke på CT eller svar"
+],
+"out": [
+"Tidspunkt for opkald til kirurg noteret",
+"Blod følger med patienten",
+"Bevidsthed hver 5. min",
+"Ønsker og prognose drøftet med familien"
+],
+"kw": [
+"AAA",
+"bristet aneurisme",
+"rygsmerter og shock",
+"synkope"
+],
+"ref": "ESVS 2024, SVS 2018, NICE NG156"
+},
+{
+"id": "166",
+"sp": "cirugia",
+"t": "Akut divertikulitis",
+"s": "Smerter i venstre fossa iliaca, feber, forhøjet CRP",
+"sev": "mod",
+"k": [
+[
+"Ingen antibiotika",
+"let, rask, på CT"
+],
+[
+"≥ 3-4 cm",
+"absces: drænér"
+],
+[
+"6-8 uger",
+"koloskopi, hvis ikke nylig"
+]
+],
+"ask": [
+"CT med i.v. kontrast: bekræfter og stadieinddeler",
+"Hæmatologi, CRP, kreatinin",
+"Urin, hCG",
+"Immunsuppression, steroid, transplantation?"
+],
+"pearl": "CRP > 140 mg/l eller immunsuppression: behandl som kompliceret, til CT foreligger.",
+"steps": [
+{
+"h": "Ukompliceret, rask, tåler væske",
+"d": [
+"Paracetamol · 1 g p.o. hver 6.-8. time, maks. 4 g/døgn"
+],
+"n": "Hjem, flydende kost og øg gradvist. Ingen antibiotika. Kontrol om 48-72 timer."
+},
+{
+"h": "Ukompliceret med risiko",
+"d": [
+"Amoxicillin-clavulansyre · 875/125 mg p.o. hver 12. time i 4-7 dage"
+],
+"n": "Skrøbelig, immunsupprimeret (10-14 dage), opkastning, CRP > 140 mg/l eller symptomer > 5 dage. Allergi: ciprofloxacin 500 mg hver 12. time plus metronidazol 500 mg hver 8. time."
+},
+{
+"h": "Indlagt eller lille absces",
+"d": [
+"Ceftriaxon · 2 g i.v. i 100 ml NaCl over 30 min hver 24. time",
+"Metronidazol · 500 mg i.v. over 30 min hver 8. time"
+],
+"n": "Væske, tarmhvile."
+},
+{
+"h": "Absces ≥ 3-4 cm",
+"d": [],
+"n": "Perkutan drænage plus i.v. antibiotika, 4 dage efter drænage."
+},
+{
+"h": "Peritonitis, fri luft eller sepsis",
+"d": [
+"Piperacillin-tazobactam · 4,5 g i.v. i 100 ml NaCl over 30 min hver 6. time"
+],
+"n": "Operation nu. Væske 30 ml/kg ved shock."
+}
+],
+"warn": [
+"NSAID eller opioider derhjemme: flere perforationer",
+"Koloskopi i den akutte fase",
+"At stille diagnosen uden CT ved første episode",
+"At udelukke det ved højresidige smerter: caecum eller langt sigmoideum"
+],
+"call": [
+"Peritonitis eller fri luft på afstand → kirurg nu",
+"Absces, obstruktion eller fistel → kirurg i dag"
+],
+"out": [
+"Tåler væske",
+"Smerter kontrolleret uden opioider",
+"Genhenvendelse ved feber, værre smerter eller opkastning",
+"Koloskopi bestilt"
+],
+"kw": [
+"smerter nederst i venstre side",
+"sigmoideum",
+"colon",
+"absces",
+"Hinchey"
+],
+"ref": "AGA 2021, WSES 2020, ASCRS 2020"
+},
+{
+"id": "167",
+"sp": "cirugia",
+"t": "Testistorsion",
+"s": "Pludselige testikelsmerter, alle aldre, hyppigst 12-18 år",
+"sev": "max",
+"k": [
+[
+"< 6 timer",
+"over 90 % reddes"
+],
+[
+"TWIST ≥ 5",
+"direkte til operation"
+],
+[
+"Åbn bogen",
+"retning for manuel detorsion"
+]
+],
+"ask": [
+"TWIST: hævelse 2, hård 2, ingen kremasterrefleks 1, kvalme 1, højtstående 1",
+"Doppler kun ved TWIST 3-4 og uden forsinkelse",
+"Urinstix",
+"Præcist tidspunkt for debut"
+],
+"pearl": "Smerter nedadtil i maven hos en dreng: afklæd og undersøg testiklerne, altid.",
+"steps": [
+{
+"h": "Ring til urolog først",
+"d": [],
+"n": "Høj mistanke: operationsstuen uden ultralyd. Fastende."
+},
+{
+"h": "Smerter og opkastning",
+"d": [
+"Morfin · 0,05-0,1 mg/kg langsomt i.v.",
+"Ondansetron · 4 mg i.v. over 2-5 min"
+]
+},
+{
+"h": "Operation ikke mulig inden for minutter: detorkvér",
+"d": [],
+"n": "Rotér udad som at åbne en bog, 1-3 halve omgange. Succes: pludselig lindring, testiklen synker ned. Tager smerterne til, så drej modsat."
+},
+{
+"h": "Efter detorsion",
+"d": [],
+"n": "Operation samme dag alligevel: resttorsion og fiksation af begge sider."
+},
+{
+"h": "TWIST 0-2 og normal Doppler",
+"d": [
+"Ibuprofen · 400 mg p.o. hver 8. time"
+],
+"n": "Overvej appendikstorsion eller epididymitis: se urologikortene. Kontrol inden for 24 timer."
+}
+],
+"warn": [
+"At vente på Doppler ved et klart billede",
+"Normal Doppler brugt til udelukkelse ved intermitterende eller partiel torsion",
+"At kalde det epididymitis hos en teenager uden urinvejssymptomer",
+"At give op efter 6 timer: eksplorér op til 24 timer eller mere"
+],
+"call": [
+"Enhver mistanke → urolog eller kirurg nu",
+"Ingen kirurg inden for 1-2 timer → detorkvér og overflyt"
+],
+"out": [
+"Debut- og opkaldstidspunkt noteret",
+"Kremasterrefleks noteret",
+"Samtykke: mulig orkiektomi",
+"Ved udskrivelse: kom straks igen, hvis smerterne vender tilbage"
+],
+"kw": [
+"smerter i pungen",
+"akut skrotum",
+"testikel",
+"TWIST-score"
+],
+"ref": "EAU 2024, AUA"
+},
+{
+"id": "168",
+"sp": "gine",
+"t": "Ekstrauterin graviditet",
+"s": "Positiv hCG med smerter, blødning eller synkope",
+"sev": "max",
+"k": [
+[
+"hCG + fri væske",
+"operationsstuen"
+],
+[
+"50 mg/m² i.m.",
+"methotrexat hvis stabil"
+],
+[
+"Ingen sæk",
+"ekstrauterin, indtil den er lokaliseret"
+]
+],
+"ask": [
+"Transvaginal ultralyd uanset hCG-værdi",
+"Kvantitativ hCG, gentag efter 48 timer",
+"Blodtype og RhD, forlig, hæmatologi",
+"Kreatinin, levertal før methotrexat"
+],
+"pearl": "Lav hCG udelukker ikke ruptur. Skuldersmerter eller synkope er hæmoperitoneum.",
+"steps": [
+{
+"h": "Ustabil",
+"d": [
+"O-negative erytrocytter · i.v., hurtigt",
+"Tranexamsyre · 1 g i.v. i 100 ml NaCl over 10 min"
+],
+"n": "To store PVK, FAST, gynækolog ved sengen, operation. SBT 80-90 mmHg imens."
+},
+{
+"h": "Stabil, bekræftet, ikke-rumperet",
+"d": [
+"Methotrexat · 50 mg/m² i.m., enkeltdosis"
+],
+"n": "Kun uden hjerteaktivitet, udfyldning < 3,5-4 cm, hCG < 5000 IE/l, normale prøver og sikret opfølgning."
+},
+{
+"h": "Efter methotrexat",
+"d": [],
+"n": "hCG dag 4 og 7: skal falde ≥ 15 %. Ellers anden dosis eller operation. Derefter ugentligt til negativ."
+},
+{
+"h": "Ikke egnet eller ønsker det ikke",
+"d": [],
+"n": "Laparoskopi."
+},
+{
+"h": "Ukendt lokalisation, stabil",
+"d": [],
+"n": "hCG og ultralyd om 48 timer. Aldrig methotrexat på én værdi."
+},
+{
+"h": "RhD-negativ",
+"d": [
+"Anti-D-immunglobulin · 50 mcg (250 IE) i.m. inden for 72 timer"
+],
+"n": "300 mcg, hvis det er den eneste pakning. Følg lokal instruks < 12 uger."
+}
+],
+"warn": [
+"At udskrive smerter og hCG uden ultralyd",
+"Methotrexat ved mulig levedygtig intrauterin graviditet",
+"NSAID, alkohol eller folsyre sammen med methotrexat",
+"At overse heterotop graviditet efter IVF"
+],
+"call": [
+"Fri væske, peritoneal reaktion, SBT < 100 eller synkope → gynækolog og operationsstuen",
+"Ingen kirurgi på stedet → overflyt med blod"
+],
+"out": [
+"RhD noteret",
+"Kontroltid om 48 timer med dato",
+"Genhenvendelse ved smerter, besvimelse eller skuldersmerter",
+"Prævention 3 måneder efter methotrexat"
+],
+"kw": [
+"graviditet uden for livmoderen",
+"skuldersmerter",
+"vaginalblødning",
+"graviditet med ukendt lokalisation"
+],
+"ref": "ACOG PB 193 2018, NICE NG126, RCOG GTG 21"
+},
+{
+"id": "169",
+"sp": "gine",
+"t": "Blødning i første halvdel af graviditeten",
+"s": "Vaginalblødning før uge 20",
+"sev": "high",
+"k": [
+[
+"Ekstrauterin",
+"det første, der skal udelukkes"
+],
+[
+"CRL ≥ 7 mm",
+"ingen hjerteaktivitet: ikke levedygtig"
+],
+[
+"Sæk ≥ 25 mm",
+"intet embryo: ikke levedygtig"
+]
+],
+"ask": [
+"Transvaginal ultralyd",
+"hCG hvis ingen intrauterin graviditet ses",
+"Hæmatologi, blodtype og RhD",
+"Spekulum: åben cervix, væv, mængde"
+],
+"pearl": "Hypotension med bradykardi: væv i cervix. Fjern det.",
+"steps": [
+{
+"h": "Shock eller kraftig blødning",
+"d": [
+"Ringer-laktat · 500 ml i.v. hurtigt, derefter blod",
+"Tranexamsyre · 1 g i.v. i 100 ml NaCl over 10 min"
+],
+"n": "Fjern væv fra orificium. Akut evacuatio."
+},
+{
+"h": "Truende: lukket cervix, hjerteaktivitet",
+"d": [
+"Ved tidligere abort: Progesteron · 400 mg vaginalt hver 12. time"
+],
+"n": "Til uge 16. Intet sengeleje. Skanning om 1-2 uger."
+},
+{
+"h": "Inkomplet, stabil, < 13 uger",
+"d": [
+"Misoprostol · 600 mcg p.o., enkeltdosis"
+],
+"n": "Eller afventende, eller evacuatio."
+},
+{
+"h": "Missed abortion, < 13 uger",
+"d": [
+"Mifepriston · 200 mg p.o.",
+"24-48 timer senere: Misoprostol · 800 mcg vaginalt"
+],
+"n": "Misoprostol alene uden mifepriston. Ibuprofen 400 mg p.o. mod smerter."
+},
+{
+"h": "Septisk: feber, ildelugtende udflåd",
+"d": [
+"Clindamycin · 900 mg i.v. over 30 min hver 8. time",
+"Gentamicin · 5 mg/kg i.v. over 30-60 min hver 24. time",
+"Ampicillin · 2 g i.v. over 15 min hver 6. time"
+],
+"n": "Evakuér inden for timer."
+},
+{
+"h": "RhD-negativ",
+"d": [
+"Anti-D-immunglobulin · 50 mcg (250 IE) i.m. < 12 uger"
+],
+"n": "Fra uge 12 300 mcg, inden for 72 timer. < 12 uger ofte udeladt: lokal instruks."
+}
+],
+"warn": [
+"At antage abort uden set intrauterin graviditet",
+"At erklære ikke-levedygtig under grænserne: skan igen om 7-14 dage",
+"Disse misoprostoldoser i fremskreden graviditet: uterusruptur",
+"Snestormsbillede, meget høj hCG: mola"
+],
+"call": [
+"Shock, > 2 bind/time i 2 timer eller sepsis → gynækolog nu",
+"Ingen intrauterin graviditet og positiv hCG → forløb for ekstrauterin graviditet"
+],
+"out": [
+"RhD noteret",
+"Dato for kontrolskanning",
+"Genhenvendelse ved > 2 bind/time, feber eller besvimelse"
+],
+"kw": [
+"spontan abort",
+"truende abort",
+"inkomplet abort",
+"septisk abort"
+],
+"ref": "NICE NG126 2023, ACOG PB 200 2018, ACOG 2024 RhD"
+},
+{
+"id": "170",
+"sp": "gine",
+"t": "Blødning i anden halvdel af graviditeten",
+"s": "Vaginalblødning fra uge 20 til fødslen",
+"sev": "max",
+"k": [
+[
+"Ingen fingre",
+"før placenta er lokaliseret"
+],
+[
+"Træhård uterus",
+"løsning, også uden blod"
+],
+[
+"Smertefri",
+"tænk placenta praevia"
+]
+],
+"ask": [
+"Ultralyd: placentas placering, hjerteaktivitet",
+"Kontinuerlig CTG ved ≥ 23-24 uger",
+"Hæmatologi, fibrinogen, INR, forlig 4 portioner",
+"Blodtype, RhD, Kleihauer hvis RhD-negativ"
+],
+"pearl": "Ultralyd overser de fleste løsninger: smerter, veer og blødning er nok.",
+"steps": [
+{
+"h": "Resuscitér moderen",
+"d": [
+"Ringer-laktat · 500-1000 ml i.v. hurtigt, derefter blod",
+"Tranexamsyre · 1 g i.v. i 100 ml NaCl over 10 min"
+],
+"n": "Venstre sideleje, ilt ved SpO₂ < 94 %, to store PVK."
+},
+{
+"h": "Fibrinogen < 200 mg/dl (2 g/l)",
+"d": [
+"Fibrinogenkoncentrat · 2-4 g i.v. over 10-20 min",
+"eller Kryopræcipitat · 10 enheder i.v."
+],
+"n": "Giv tidligt: under 200 forudsiger svær blødning."
+},
+{
+"h": "Forløs",
+"d": [],
+"n": "Ustabil, truet foster eller massiv blødning: sectio nu. Praevia: altid sectio."
+},
+{
+"h": "Lunger, uge 24-34",
+"d": [
+"Betamethason · 12 mg i.m., gentag efter 24 timer"
+],
+"n": "Overvej op til 36+6. Alternativ: dexamethason 6 mg i.m. hver 12. time, 4 doser."
+},
+{
+"h": "Forventet fødsel < 32 uger",
+"d": [
+"Magnesiumsulfat · 4 g i.v. i 100 ml NaCl over 20 min, derefter 1 g/h"
+],
+"n": "Neuroprotektion. Forsink aldrig en akut forløsning for det."
+},
+{
+"h": "RhD-negativ",
+"d": [
+"Anti-D-immunglobulin · 300 mcg (1500 IE) i.m. inden for 72 timer"
+],
+"n": "Mere efter Kleihauer."
+}
+],
+"warn": [
+"Digital eksploration ved uopdaget praevia: katastrofal blødning",
+"Tokolyse ved løsning eller kraftig blødning",
+"Lidt synligt blod tolket som let: kan være skjult",
+"Blødning ved vandafgang med føtal bradykardi: vasa praevia"
+],
+"call": [
+"Enhver blødning ≥ 20 uger → obstetriker nu",
+"Shock, træhård uterus eller føtal bradykardi → operationsstuen; neonatolog til stede"
+],
+"out": [
+"Uterustonus hver 15. min",
+"Fibrinogen gentaget efter 1-2 timer",
+"RhD og anti-D noteret"
+],
+"kw": [
+"placentaløsning",
+"placenta praevia",
+"antepartum blødning",
+"vasa praevia"
+],
+"ref": "RCOG GTG 63, ACOG, NICE NG25"
+},
+{
+"id": "171",
+"sp": "gine",
+"t": "Svær præeklampsi",
+"s": "≥ 20 uger eller postpartum: BT ≥ 160/110 eller organpåvirkning",
+"sev": "max",
+"k": [
+[
+"≥ 160 / 110",
+"behandl inden for 30-60 min"
+],
+[
+"4 g + 1 g/h",
+"magnesiumsulfat i.v."
+],
+[
+"130-150 / 80-100",
+"BT-mål, ikke lavere"
+]
+],
+"ask": [
+"Trombocytter, ASAT, ALAT, kreatinin, LDH",
+"Protein/kreatinin-ratio i urinen",
+"Hovedpine, synsforstyrrelser, epigastriesmerter, reflekser",
+"CTG og ultralyd"
+],
+"pearl": "Magnesium forebygger kramper, ikke hypertension. Hun skal have begge dele nu.",
+"steps": [
+{
+"h": "Sænk BT: vælg ét",
+"d": [
+"Labetalol · 20 mg i.v. over 2 min, så 40, så 80 mg hver 10. min",
+"Hydralazin · 5 mg i.v. over 2 min, derefter 5-10 mg hver 20. min",
+"Nifedipin hurtigt frigivende · 10 mg p.o., derefter 20 mg hver 20. min"
+],
+"n": "Maks. labetalol 300 mg, hydralazin 20 mg, nifedipin 50 mg den første time. Uden i.v.-adgang: nifedipin."
+},
+{
+"h": "Magnesium, bolus",
+"d": [
+"Magnesiumsulfat · 4 g i.v. over 20 min"
+],
+"n": "4 g = 8 ml af 50 % = 20 ml af 20 % = 40 ml af 10 %: tjek din ampul. Op til 100 ml NaCl: 300 ml/h. 6 g ved BMI > 35."
+},
+{
+"h": "Magnesium, vedligeholdelse",
+"d": [
+"Magnesiumsulfat · 1 g/h i.v. (op til 2 g/h)"
+],
+"n": "20 g (40 ml af 50 %) op til 500 ml NaCl = 40 mg/ml: 25 ml/h = 1 g/h. Til 24 timer efter fødslen."
+},
+{
+"h": "Ingen i.v.-adgang",
+"d": [
+"Magnesiumsulfat 50 % · 5 g i.m. i hver balle (10 g)"
+],
+"n": "Derefter 5 g i.m. hver 4. time, hvis reflekser og diurese er til stede."
+},
+{
+"h": "Begræns væske",
+"d": [],
+"n": "I alt 80 ml/h. Kateter."
+},
+{
+"h": "Forløsning",
+"d": [
+"< 34 uger: Betamethason · 12 mg i.m., gentag efter 24 timer"
+],
+"n": "≥ 34 uger eller enhver ustabilitet: forløs efter stabilisering."
+}
+],
+"warn": [
+"Labetalol ved astma, hjerteinsufficiens, bradykardi",
+"Magnesium ved myasthenia gravis: kontraindiceret",
+"Kreatinin > 1,1 mg/dl (97 mikromol/l) eller oliguri: bolus 4 g, derefter 0,5-1 g/h og serumkoncentration",
+"Væskeboli eller furosemid alene for oliguri"
+],
+"call": [
+"Alle → obstetriker nu",
+"Lungeødem, BT ukontrolleret efter 2 præparater eller trombocytter < 100.000 → intensiv"
+],
+"out": [
+"BT hver 10. min",
+"Reflekser, respiration > 12/min, diurese > 25-30 ml/h hver time",
+"Ophævede reflekser: stop magnesium, calciumgluconat 10 % 10 ml i.v. over 3-5 min"
+],
+"kw": [
+"forhøjet blodtryk i graviditeten",
+"hovedpine",
+"synsforstyrrelser",
+"svangerskabsforgiftning",
+"hypertension postpartum"
+],
+"ref": "ACOG PB 222 2020, NICE NG133, WHO"
+},
+{
+"id": "172",
+"sp": "gine",
+"t": "Eklampsi",
+"s": "Kramper fra uge 20 til 6 uger postpartum",
+"sev": "max",
+"k": [
+[
+"4-6 g i.v.",
+"magnesium på 20 min"
+],
+[
+"2 g i.v.",
+"hvis hun kramper igen"
+],
+[
+"10 ml af 10 %",
+"calciumgluconat: antidot"
+]
+],
+"ask": [
+"Blodsukker straks",
+"Trombocytter, levertal, kreatinin, INR",
+"Fosterets hjerteaktivitet efter kramperne",
+"CT ved fokale udfald, langvarige kramper eller manglende opvågning"
+],
+"pearl": "Kramper efter uge 20 er eklampsi, indtil andet er bevist, også ved normalt blodtryk.",
+"steps": [
+{
+"h": "Under kramperne",
+"d": [
+"Ilt · 10-15 l/min på maske"
+],
+"n": "Venstre sideleje, sug. Ophører normalt på 1-2 min."
+},
+{
+"h": "Magnesium, bolus",
+"d": [
+"Magnesiumsulfat · 4 g i.v. over 5-20 min (op til 6 g over 20 min)"
+],
+"n": "4 g = 8 ml af 50 % = 20 ml af 20 % = 40 ml af 10 %: tjek din ampul. Op til 100 ml NaCl. Ingen vene: 10 g i.m., 5 g i hver balle."
+},
+{
+"h": "Vedligeholdelse",
+"d": [
+"Magnesiumsulfat · 1 g/h i.v. (op til 2 g/h)"
+],
+"n": "20 g op til 500 ml NaCl (40 mg/ml): 25 ml/h = 1 g/h. Til 24 timer efter seneste kramper eller fødslen."
+},
+{
+"h": "Kramper igen",
+"d": [
+"Magnesiumsulfat · 2 g i.v. over 5 min (op til 4 g hvis > 70 kg)"
+],
+"n": "2 g = 4 ml af 50 %, op til 20 ml med NaCl. Fortsatte kramper: lorazepam 2-4 mg i.v. over 2 min, intubér, CT."
+},
+{
+"h": "BT ≥ 160/110",
+"d": [
+"Labetalol · 20 mg i.v. over 2 min, så 40, så 80 mg hver 10. min",
+"eller Hydralazin · 5 mg i.v. over 2 min, derefter 5-10 mg hver 20. min",
+"eller Nifedipin · 10 mg p.o. kun hvis helt vågen"
+],
+"n": "Maks. labetalol 300 mg, hydralazin 20 mg. Mål 130-150 / 80-100 mmHg."
+},
+{
+"h": "Forløsning",
+"d": [],
+"n": "Når hun er stabil. Føtal bradykardi retter sig normalt på 3-10 min."
+}
+],
+"warn": [
+"Diazepam eller phenytoin i stedet for magnesium",
+"Ophævede reflekser eller < 12 vejrtrækninger/min: stop, calciumgluconat 10 % 10 ml i.v. over 3-5 min",
+"Ufortyndet magnesium 50 % i.v.: fortynd til ≤ 20 %, risiko for hjertestop",
+"Sectio før stabilisering af moderen"
+],
+"call": [
+"Alle → obstetriker, anæstesi og intensiv",
+"Fokale udfald eller andet krampeanfald på magnesium → CT og neurolog"
+],
+"out": [
+"Reflekser, respiration og diurese hver time",
+"Kreatinin: hvis forhøjet, halvér infusionen",
+"BT hver 10. min"
+],
+"kw": [
+"kramper i graviditeten",
+"krampeanfald",
+"magnesium",
+"kramper postpartum"
+],
+"ref": "ACOG PB 222 2020, NICE NG133, Collaborative Eclampsia Trial"
+},
+{
+"id": "173",
+"sp": "gine",
+"t": "HELLP-syndrom",
+"s": "Hæmolyse, høje transaminaser og lave trombocytter",
+"sev": "max",
+"k": [
+[
+"LDH ≥ 600",
+"U/l, eller schistocytter"
+],
+[
+"ASAT/ALAT ≥ 2×",
+"øvre normalgrænse"
+],
+[
+"< 100,000",
+"trombocytter pr. mm³"
+]
+],
+"ask": [
+"Hæmatologi, udstrygning, LDH, bilirubin, haptoglobin",
+"ASAT, ALAT, kreatinin, glukose",
+"INR, fibrinogen, forlig",
+"Ultralyd af lever ved stærke smerter"
+],
+"pearl": "Epigastriesmerter sent i graviditeten er ikke gastritis: bestil trombocytter. BT er normalt hos op til 1 af 5.",
+"steps": [
+{
+"h": "Forebyg kramper",
+"d": [
+"Magnesiumsulfat · 4 g i.v. i 100 ml NaCl over 20 min",
+"Derefter magnesiumsulfat · 1 g/h i.v."
+],
+"n": "20 g op til 500 ml NaCl (40 mg/ml): 25 ml/h. Halvér ved forhøjet kreatinin."
+},
+{
+"h": "BT ≥ 160/110",
+"d": [
+"Labetalol · 20 mg i.v. over 2 min, så 40, så 80 mg hver 10. min",
+"eller Nifedipin · 10 mg p.o., derefter 20 mg hver 20. min"
+],
+"n": "Maks. labetalol 300 mg, nifedipin 50 mg den første time. Mål 130-150 / 80-100 mmHg."
+},
+{
+"h": "Trombocytter",
+"d": [
+"Trombocytter · 1 voksendosis i.v."
+],
+"n": "Ved blødning, < 50.000 før sectio, eller < 20.000 før vaginal fødsel."
+},
+{
+"h": "Koagulopati eller blødning",
+"d": [
+"Fibrinogenkoncentrat · 2-4 g i.v. over 10-20 min",
+"Plasma · 15 ml/kg i.v."
+],
+"n": "Fibrinogenmål > 200 mg/dl (2 g/l)."
+},
+{
+"h": "Forløsning",
+"d": [
+"< 34 uger: Betamethason · 12 mg i.m., gentag efter 24 timer"
+],
+"n": "Den eneste helbredelse. ≥ 34 uger eller komplikationer: nu. < 34 uger og stabil: 24-48 timer til steroid på specialafdeling."
+}
+],
+"warn": [
+"At udskrive epigastriesmerter med et antacidum",
+"I.m.-injektioner eller spinal ved lave trombocytter: tjek først",
+"Højdosis dexamethason for at hæve trombocytter: udokumenteret",
+"Hård palpation af leveren: subkapsulært hæmatom"
+],
+"call": [
+"Alle → obstetriker og intensiv",
+"Skuldersmerter, shock eller faldende hæmoglobin → leverhæmatom: ultralyd og kirurg",
+"ADAMTS13 ved svære neurologiske tegn eller ingen bedring efter 72 timer → hæmatolog"
+],
+"out": [
+"Trombocytter, levertal hver 6. time",
+"Diurese > 30 ml/h",
+"Blodsukker: hypoglykæmi tyder på fedtlever"
+],
+"kw": [
+"epigastriesmerter i graviditeten",
+"lave trombocytter",
+"hæmolyse",
+"graviditetsfedtlever"
+],
+"ref": "ACOG PB 222 2020, Tennessee criteria"
+},
+{
+"id": "174",
+"sp": "gine",
+"t": "Postpartum-blødning",
+"s": "Tab ≥ 500 ml efter fødslen, eller ≥ 300 ml med abnorme værdier",
+"sev": "max",
+"k": [
+[
+"1 g i.v.",
+"tranexamsyre, < 3 timer"
+],
+[
+"Tonus 70 %",
+"uterusatoni, hyppigste årsag"
+],
+[
+"> 200 mg/dl",
+"fibrinogenmål"
+]
+],
+"ask": [
+"Vej blodet: 1 g = 1 ml",
+"Hæmatologi, fibrinogen, INR, forlig",
+"Tonus, Traume, Tissue (væv), Trombin",
+"Shock-indeks: ≥ 0,9 er alarm"
+],
+"pearl": "Gør det hele på én gang: massage, oxytocin, tranexamsyre, væske, undersøgelse.",
+"steps": [
+{
+"h": "Hænderne",
+"d": [],
+"n": "Massér fundus, tøm blæren, tjek placenta og bristninger. To store PVK, ilt, varme."
+},
+{
+"h": "Oxytocin",
+"d": [
+"Oxytocin · 5 IE i.v. over 3-5 min, eller 10 IE i.m.",
+"Derefter oxytocin · 40 IE i 500 ml NaCl i.v. med 125 ml/h (10 IE/h)"
+]
+},
+{
+"h": "Samtidig",
+"d": [
+"Tranexamsyre · 1 g i.v. i 100 ml NaCl over 10 min"
+],
+"n": "Gentag 1 g, hvis blødningen fortsætter efter 30 min. Kun inden for 3 timer efter fødslen."
+},
+{
+"h": "Fortsat blødning: tillæg ét ad gangen",
+"d": [
+"Methylergometrin eller ergometrin · 0,2 mg i.m., gentag efter 15 min én gang, derefter hver 4. time, maks. 1 mg/24 timer",
+"Carboprost · 250 mcg i.m. hver 15. min, maks. 8 doser",
+"Misoprostol · 800 mcg sublingualt, én gang"
+]
+},
+{
+"h": "Erstat",
+"d": [
+"Erytrocytter, plasma og trombocytter · 1:1:1 i.v.",
+"Fibrinogenkoncentrat · 2-4 g i.v. over 10-20 min",
+"Calciumgluconat 10 % · 10-20 ml i.v. over 10 min"
+],
+"n": "Krystalloid ≤ 2 l, mens blodet er på vej."
+},
+{
+"h": "Stopper ikke",
+"d": [],
+"n": "Bimanuel kompression, ballontamponade, derefter operation eller embolisering."
+}
+],
+"warn": [
+"Oxytocin 10 IE som hurtig i.v. bolus: hypotension, hjertestop",
+"Ergometrin ved hypertension eller præeklampsi",
+"Carboprost ved astma",
+"At stole på normalt BT: det falder sent"
+],
+"call": [
+"> 1000 ml eller shock → obstetriker, anæstesi, blodbank",
+"Ballonen svigter → operationsstuen, hysterektomi før hjertestop"
+],
+"out": [
+"Fundus og bind hver 15. min i 2 timer",
+"Temperatur ≥ 36 °C",
+"Ioniseret calcium, laktat, fibrinogen gentaget"
+],
+"kw": [
+"blødning efter fødslen",
+"uterusatoni",
+"retineret placenta",
+"E-MOTIVE"
+],
+"ref": "WHO/FIGO/ICM 2025, ACOG PB 183 2017, WOMAN 2017"
+},
+{
+"id": "175",
+"sp": "gine",
+"t": "Forestående fødsel i akutmodtagelsen",
+"s": "Hovedet synligt eller pressetrang: ingen tid til overflytning",
+"sev": "max",
+"k": [
+[
+"Flyt hende ikke",
+"hvis hovedet står i vulva"
+],
+[
+"10 IE i.m.",
+"oxytocin efter barnet"
+],
+[
+"≥ 1 min",
+"før afnavling"
+]
+],
+"ask": [
+"Uge, antal fødsler, antal børn",
+"Hinder: vandets farve, synlig navlesnor?",
+"Sæde- eller hovedstilling? Tidligere sectio, blødning?",
+"Fosterets hjertefrekvens; to genoplivningspladser klar"
+],
+"pearl": "Dine hænder bremser hovedet, de trækker aldrig i det.",
+"steps": [
+{
+"h": "Forbered",
+"d": [],
+"n": "Ring til obstetriker og neonatolog. Handsker, 2 klemmer, saks, varme håndklæder, pose og maske, varmelampe tændt."
+},
+{
+"h": "Hovedet",
+"d": [],
+"n": "Støt perineum, kontrolleret fremføring mellem veer. Navlesnor om halsen: før den over; hvis stram, føres barnet gennem løkken."
+},
+{
+"h": "Skuldre og krop",
+"d": [],
+"n": "Let træk nedad, derefter opad. Notér tidspunktet."
+},
+{
+"h": "Skuldre fast > 60 s",
+"d": [],
+"n": "McRoberts (knæ mod brystet), suprapubisk tryk, bageste arm. Aldrig fundustryk."
+},
+{
+"h": "Barnet",
+"d": [
+"Vitamin K · 1 mg i.m. til den nyfødte"
+],
+"n": "Tør, hud mod hud. Ingen vejrtrækning eller hjertefrekvens < 100: ventilér med atmosfærisk luft 30-60/min inden for 60 s."
+},
+{
+"h": "Moderen efter fødslen",
+"d": [
+"Oxytocin · 10 IE i.m. inden for 1 min"
+],
+"n": "Udeluk først barn nummer to. Kontrolleret træk med modtryk; placenta inden for 30 min. Massage."
+}
+],
+"warn": [
+"At trække i hovedet eller trykke på fundus",
+"At trække i navlesnoren uden modtryk: inversion",
+"Rutinemæssig episiotomi",
+"Utildækket nyfødt: hypotermi"
+],
+"call": [
+"Navlesnorsfremfald → knæ-albue-leje, løft hovedet med hånden, sectio nu",
+"Sædestilling → hænderne væk indtil navlen, obstetriker nu",
+"Tab ≥ 500 ml → blødningsprotokol"
+],
+"out": [
+"Fødselstidspunkt og Apgar ved 1 og 5 min",
+"Placenta komplet",
+"Bristninger, blødning og uterustonus hver 15. min"
+],
+"kw": [
+"styrtfødsel",
+"hovedet står i vulva",
+"skulderdystoci",
+"navlesnorsfremfald",
+"nyfødt"
+],
+"ref": "WHO 2018, ACOG, ILCOR/ERC 2025"
+},
+{
+"id": "176",
+"sp": "gine",
+"t": "Truende præterm fødsel",
+"s": "Regelmæssige veer fra uge 24 til 36+6",
+"sev": "high",
+"k": [
+[
+"48 timer",
+"det, tokolyse køber"
+],
+[
+"≤ 15 mm",
+"cervix: reel risiko"
+],
+[
+"2 × 12 mg",
+"betamethason, 24 timers mellemrum"
+]
+],
+"ask": [
+"Spekulum: hinder, dilatation, blødning",
+"Fibronektin før digital eksploration; cervixlængde",
+"Urindyrkning, podning for gruppe B-streptokokker, CRP",
+"CTG, fosterpræsentation, vægt"
+],
+"pearl": "Målet er ikke at stoppe fødslen: det er steroid, magnesium og et sted med neonatalafdeling.",
+"steps": [
+{
+"h": "Lunger, uge 24-34",
+"d": [
+"Betamethason · 12 mg i.m., gentag efter 24 timer"
+],
+"n": "Eller dexamethason 6 mg i.m. hver 12. time, 4 doser. Overvej op til 36+6."
+},
+{
+"h": "Tokolyse, < 34 uger, maks. 48 timer",
+"d": [
+"Nifedipin hurtigt frigivende · 20 mg p.o., derefter 10-20 mg hver 4.-6. time"
+],
+"n": "Ikke ved SBT < 100. Alternativ: atosiban 6,75 mg i.v. over 1 min, 18 mg/h i 3 timer, derefter 6 mg/h op til 45 timer."
+},
+{
+"h": "< 32 uger, nifedipin ikke mulig",
+"d": [
+"Indometacin · 50-100 mg p.o. eller rektalt, derefter 25 mg p.o. hver 6. time"
+],
+"n": "Højst 48 timer."
+},
+{
+"h": "Fødsel forventet inden for 24 timer, < 32 uger",
+"d": [
+"Magnesiumsulfat · 4 g i.v. i 100 ml NaCl over 20 min, derefter 1 g/h"
+],
+"n": "Neuroprotektion til fødslen, maks. 24 timer."
+},
+{
+"h": "Aktiv præterm fødsel",
+"d": [
+"Benzylpenicillin · 5 mio. IE i.v. over 30-60 min, derefter 2,5-3 mio. hver 4. time",
+"eller Ampicillin · 2 g i.v. over 15 min, derefter 1 g hver 4. time"
+],
+"n": "Til fødslen. Ikke-svær allergi: cefazolin 2 g i.v., derefter 1 g hver 8. time. Svær: clindamycin 900 mg i.v. hver 8. time hvis følsom, ellers vancomycin 20 mg/kg (maks. 2 g) i.v. hver 8. time med ≤ 1 g/h."
+}
+],
+"warn": [
+"Tokolyse ved infektion, løsning, truet foster eller eklampsi",
+"Nifedipin med magnesium: hypotension, muskelsvaghed",
+"Antibiotika ved intakte hinder uden fødsel",
+"Store væskeboli: lungeødem"
+],
+"call": [
+"Dilatation ≥ 3 cm, vandafgang eller blødning → obstetriker nu",
+"Ingen neonatalafdeling → overflyt før fødslen, første steroiddosis givet"
+],
+"out": [
+"Tidspunkt for steroid noteret",
+"Reflekser og respiration hver time på magnesium",
+"BT hver 15. min den første time"
+],
+"kw": [
+"for tidlig fødsel",
+"veer",
+"tokolyse",
+"føtal lungemodning"
+],
+"ref": "NICE NG25, ACOG PB 171 2016, ACOG CO 797"
+},
+{
+"id": "177",
+"sp": "gine",
+"t": "Hyperemesis gravidarum",
+"s": "Vedvarende opkastning, vægttab ≥ 5 %, dehydrering",
+"sev": "high",
+"k": [
+[
+"Thiamin først",
+"før al glukose"
+],
+[
+"≥ 5%",
+"vægttab"
+],
+[
+"PUQE ≥ 13",
+"svær"
+]
+],
+"ask": [
+"Na⁺, K⁺, Mg²⁺, kreatinin, glukose",
+"Urin: infektion; ketonstoffer graderer ikke sværhedsgraden",
+"Ultralyd: tvillinger, mola",
+"TSH, levertal, lipase ved svær sygdom"
+],
+"pearl": "Debut efter 10-12 uger, feber, hovedpine, mavesmerter: en anden diagnose.",
+"steps": [
+{
+"h": "Rehydrér",
+"d": [
+"NaCl 0,9 % · 1 l i.v. over 1-2 timer, derefter 1 l hver 4.-8. time"
+],
+"n": "Når der er diurese, tillægges kaliumchlorid 20-40 mEq til de langsomme litre efter K⁺, maks. 10 mEq/h. Ingen glukose i starten."
+},
+{
+"h": "Beskyt hjernen",
+"d": [
+"Thiamin · 100 mg i.v. i 100 ml NaCl over 30 min dagligt"
+],
+"n": "200-500 mg i.v. hver 8. time ved konfusion, ataksi eller øjensymptomer."
+},
+{
+"h": "Førstevalg",
+"d": [
+"Doxylamin-pyridoxin · 20/20 mg p.o. til natten",
+"eller Promethazin · 12,5-25 mg p.o. eller i.m. hver 6.-8. time",
+"eller Prochlorperazin · 5-10 mg p.o. hver 6.-8. time eller 12,5 mg i.m. hver 8. time"
+]
+},
+{
+"h": "Andetvalg: tillæg",
+"d": [
+"Metoclopramid · 10 mg i.v. over 3 min hver 8. time",
+"Ondansetron · 8 mg i.v. i 50 ml NaCl over 15 min hver 12. time"
+],
+"n": "Metoclopramid maks. 5 dage. Ondansetron før uge 10: oplys om lille risiko for læbe-ganespalte; EKG ved lavt K⁺."
+},
+{
+"h": "Refraktær",
+"d": [
+"Hydrocortison · 100 mg i.v. hver 12. time"
+],
+"n": "Sammen med obstetriker. Derefter prednisolon 40-50 mg p.o., aftrapning."
+},
+{
+"h": "Indlagt",
+"d": [
+"Enoxaparin · 40 mg s.c. hver 24. time"
+],
+"n": "Medmindre kontraindiceret."
+}
+],
+"warn": [
+"Glukose uden thiamin: Wernicke",
+"At korrigere Na⁺ > 8-10 mEq/l på 24 timer",
+"Promethazin i.v.: vævsnekrose",
+"Metoclopramid plus prochlorperazin: dystoni"
+],
+"call": [
+"K⁺ < 3, konfusion, intet indtag p.o. efter 2 l eller vægttab > 10 % → indlæg",
+"Øjensymptomer eller ataksi → intensiv eller neurolog, thiamin nu"
+],
+"out": [
+"Tåler væske og tabletter",
+"K⁺ gentaget",
+"Kvalmestillende p.o. fast, ikke efter behov"
+],
+"kw": [
+"graviditetskvalme",
+"opkastning i graviditeten",
+"ketonstoffer",
+"Wernicke"
+],
+"ref": "RCOG GTG 69 2024, ACOG PB 189 2018"
+},
+{
+"id": "178",
+"sp": "gine",
+"t": "Underlivsbetændelse (PID)",
+"s": "Bækkensmerter hos en seksuelt aktiv kvinde med rokkeømhed af cervix",
+"sev": "high",
+"k": [
+[
+"1 tegn",
+"er nok til at behandle"
+],
+[
+"14 dage",
+"altid hele kuren"
+],
+[
+"72 timer",
+"obligatorisk kontrol"
+]
+],
+"ask": [
+"hCG først",
+"PCR for klamydia og gonoré, hiv, syfilis",
+"Ultralyd: tuboovariel absces",
+"Hæmatologi, CRP, urin"
+],
+"pearl": "Rokkeømhed, uterin ømhed eller adneksømhed er nok. At vente på sikkerhed koster fertilitet.",
+"steps": [
+{
+"h": "Ambulant",
+"d": [
+"Ceftriaxon · 500 mg i.m., enkeltdosis",
+"Doxycyclin · 100 mg p.o. hver 12. time i 14 dage",
+"Metronidazol · 500 mg p.o. hver 12. time i 14 dage"
+],
+"n": "Ceftriaxon 1 g hvis ≥ 150 kg, og hvor man lokalt bruger den dosis."
+},
+{
+"h": "Indlagt",
+"d": [
+"Ceftriaxon · 1 g i.v. over 30 min hver 24. time",
+"Doxycyclin · 100 mg p.o. eller i.v. over 1-2 timer hver 12. time",
+"Metronidazol · 500 mg p.o. eller i.v. over 30 min hver 12. time"
+],
+"n": "Skift til p.o. 24-48 timer efter bedring, 14 dage i alt."
+},
+{
+"h": "Svær cefalosporinallergi",
+"d": [
+"Clindamycin · 900 mg i.v. over 30 min hver 8. time",
+"Gentamicin · 5 mg/kg i.v. over 30-60 min hver 24. time"
+],
+"n": "Derefter doxycyclin plus metronidazol p.o."
+},
+{
+"h": "Tuboovariel absces",
+"d": [],
+"n": "Indlæg. Drænér hvis ≥ 7-8 cm eller ingen respons efter 48-72 timer."
+},
+{
+"h": "Smerter",
+"d": [
+"Ibuprofen · 400-600 mg p.o. hver 8. time"
+],
+"n": "Med mad. Kun ved negativ hCG."
+}
+],
+"warn": [
+"Doxycyclin i graviditeten: indlæg, brug andet regime",
+"At fjerne spiralen straks: kun ved manglende respons efter 48-72 timer",
+"At undlade at behandle partnere fra de seneste 60 dage",
+"At overse appendicitis, torsion eller ekstrauterin graviditet"
+],
+"call": [
+"Graviditet, absces, opkastning, feber > 38,5 °C eller ingen respons → indlæg",
+"Rumperet absces eller sepsis → operation nu"
+],
+"out": [
+"hCG noteret",
+"Partnerbehandling arrangeret",
+"Ingen sex, før begge er færdigbehandlet"
+],
+"kw": [
+"PID",
+"salpingitis",
+"rokkeømhed",
+"underlivsbetændelse",
+"spiral"
+],
+"ref": "CDC STI Guidelines 2021, IUSTI 2017"
+},
+{
+"id": "179",
+"sp": "gine",
+"t": "Ovarietorsion og rumperet cyste",
+"s": "Pludselige ensidige bækkensmerter, ofte med opkastning",
+"sev": "high",
+"k": [
+[
+"Flow på Doppler",
+"udelukker ikke torsion"
+],
+[
+"≥ 5 cm",
+"ovarie eller cyste: større risiko"
+],
+[
+"< 6-8 timer",
+"bedste chance for at redde ovariet"
+]
+],
+"ask": [
+"hCG før alt andet",
+"Gynækologisk ultralyd: størrelse, cyste, fri væske",
+"Hæmatologi til tiden 0 og 4-6 timer, forlig",
+"Antikoagulantia eller blødningsforstyrrelse?"
+],
+"pearl": "Smerter, der kommer og går med opkastning, er intermitterende torsion. En pause beroliger ikke.",
+"steps": [
+{
+"h": "Smerter og opkastning",
+"d": [
+"Ketorolac · 15-30 mg i.v. over 1 min",
+"Morfin · 0,05-0,1 mg/kg langsomt i.v.",
+"Ondansetron · 4 mg i.v. over 2-5 min"
+],
+"n": "Ingen ketorolac ved graviditet, blødning eller hypotension."
+},
+{
+"h": "Mistanke om torsion",
+"d": [],
+"n": "Fastende, laparoskopisk detorsion nu. Bevar ovariet, også hvis det er mørkt."
+},
+{
+"h": "Rumperet cyste, stabil, lidt væske",
+"d": [
+"Ibuprofen · 400-600 mg p.o. hver 8. time",
+"Paracetamol · 1 g p.o. hver 6.-8. time, maks. 4 g/døgn"
+],
+"n": "Gentag hæmoglobin efter 4-6 timer. Udskriv hvis stabil."
+},
+{
+"h": "Rumperet cyste, blødende",
+"d": [
+"Ringer-laktat · 500 ml i.v. hurtigt, derefter blod",
+"Tranexamsyre · 1 g i.v. i 100 ml NaCl over 10 min"
+],
+"n": "Laparoskopi ved ustabilitet, faldende hæmoglobin eller stort hæmoperitoneum."
+},
+{
+"h": "På warfarin",
+"d": [
+"4F-PCC · 25-50 IE/kg i.v. efter INR",
+"Vitamin K · 10 mg i.v. i 100 ml NaCl over 30 min"
+],
+"n": "DOAK: se kortet om revertering."
+}
+],
+"warn": [
+"At udskrive, fordi Doppler viser flow",
+"At kalde det nyresten eller appendicitis uden gynækologisk ultralyd",
+"Fri væske og positiv hCG: det er ekstrauterin graviditet",
+"At glemme torsion i graviditeten og efter ovariestimulation"
+],
+"call": [
+"Mistanke om torsion → gynækolog nu, også ved normal ultralyd",
+"Shock eller hæmoglobinfald ≥ 2 g/dl → operationsstuen"
+],
+"out": [
+"hCG noteret",
+"Anden undersøgelse og hæmoglobin",
+"Kontrolultralyd om 6-12 uger ved cyste"
+],
+"kw": [
+"adnekstorsion",
+"ovariecyste",
+"hæmoragisk cyste",
+"bækkensmerter"
+],
+"ref": "ACOG CO 783 2019"
+},
+{
+"id": "180",
+"sp": "gine",
+"t": "Kraftig uterin blødning, ikke gravid",
+"s": "Gennembløder ≥ 1 bind i timen, koagler eller anæmi, hCG negativ",
+"sev": "high",
+"k": [
+[
+"hCG først",
+"altid"
+],
+[
+"≥ 1 bind/time",
+"i 2 timer: kraftig"
+],
+[
+"≥ 45 år",
+"endometriebiopsi"
+]
+],
+"ask": [
+"hCG, hæmatologi, ferritin",
+"INR, APTT, TSH; von Willebrand hvis siden menarche",
+"Spekulum: bristning, cervixlæsion, fremmedlegeme",
+"Ultralyd; blodtype ved kraftig blødning"
+],
+"pearl": "Blødning efter menopausen er endometriecancer, til biopsien foreligger.",
+"steps": [
+{
+"h": "Shock",
+"d": [
+"Ringer-laktat · 500 ml i.v. hurtigt, derefter erytrocytter"
+],
+"n": "Uterustamponade: Foley-kateter med 30 ml. Gynækolog nu."
+},
+{
+"h": "Stop blødningen, uden hormoner",
+"d": [
+"Tranexamsyre · 1-1,3 g p.o. hver 8. time, maks. 5 dage",
+"eller 10 mg/kg i.v. (maks. 600 mg) i 100 ml NaCl over 10 min hver 8. time"
+],
+"n": "Ikke ved aktiv eller tidligere trombose."
+},
+{
+"h": "Svær, ingen kontraindikation mod østrogen",
+"d": [
+"Konjugerede østrogener · 25 mg i.v. over 5 min hver 4.-6. time, maks. 24 timer"
+],
+"n": "Derefter gestagen eller p-piller. Giv kvalmestillende."
+},
+{
+"h": "Stabil, tåler østrogen",
+"d": [
+"P-pille med ethinylestradiol 30-35 mcg · 1 tablet p.o. hver 8. time i 7 dage"
+],
+"n": "Derefter 1 dagligt."
+},
+{
+"h": "Stabil, må ikke få østrogen",
+"d": [
+"Medroxyprogesteron · 20 mg p.o. hver 8. time i 7 dage"
+],
+"n": "Eller norethisteron 5 mg p.o. hver 8. time i 10 dage."
+},
+{
+"h": "Anæmi",
+"d": [
+"Elementært jern · 60-100 mg p.o. dagligt eller hver anden dag"
+],
+"n": "Transfundér ved hæmoglobin < 7 g/dl eller symptomer."
+}
+],
+"warn": [
+"Østrogen ved trombose, migræne med aura, brystkræft eller ryger ≥ 35",
+"Tranexamsyre plus østrogen: tromboserisiko, specialistbeslutning",
+"Hormoner uden hCG",
+"ASA mod smerterne: mere blødning"
+],
+"call": [
+"Ustabil, hæmoglobin < 7 g/dl eller blødning efter 24 timers behandling → gynækolog, indlæg",
+"Postmenopausal → biopsi inden for 2 uger"
+],
+"out": [
+"Blødningen aftaget før udskrivelse",
+"Hæmoglobin gentaget",
+"Skriftligt doseringsskema"
+],
+"kw": [
+"menoragi",
+"kraftig menstruation",
+"fibromer",
+"abnorm uterinblødning",
+"anæmi"
+],
+"ref": "ACOG CO 557 2013, NICE NG88, FIGO"
+}
+]

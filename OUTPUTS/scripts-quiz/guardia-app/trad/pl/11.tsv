@@ -1,0 +1,670 @@
+4698	Pierwsze 10 minut bólu w klatce
+4699	Zanim znana jest przyczyna: wykluczyć to, co zabija
+4700	10 min
+4701	na odczytanie pierwszego EKG
+4702	5 zabójców
+4703	zawał, aorta, ZP, odma, przełyk
+4704	HEART ≤ 3
+4705	małe ryzyko, jeśli troponina ujemna
+4706	12-odprowadzeniowe EKG w < 10 min; dodać V7-V9 i V3R-V4R, jeśli ściana dolna lub niejasne
+4707	RTG klatki, ciśnienie na obu ramionach
+4708	Morfologia, kreatynina, elektrolity, glikemia
+4709	Echo przyłóżkowe, jeśli niestabilny
+4710	Jedno prawidłowe EKG niczego nie wyklucza: powtarzać co 15-30 min, dopóki trwa ból.
+4711	Monitor i dostęp i.v.
+4712	Tlen tylko przy SpO₂ < 90%
+4713	Defibrylator przy łóżku.
+4714	Prawdopodobny ostry zespół wieńcowy, rozwarstwienie mało prawdopodobne
+4715	Aspiryna · 162-325 mg rozgryźć
+4716	Pominąć tylko przy prawdziwej alergii lub dużym krwawieniu.
+4717	Ból niedokrwienny, SBP ≥ 100
+4718	Nitrogliceryna · 0,4 mg podjęzykowo
+4719	Co 5 min, do 3 dawek.
+4720	Ból się utrzymuje
+4721	Morfina · 2-4 mg i.v. powoli
+4722	Powtarzać co 5-15 min. Może opóźniać wchłanianie doustnych inhibitorów P2Y12.
+4723	Uniesienie ST?
+4724	Przejść do protokołu STEMI; nie czekać na troponinę.
+4725	Azotany w zawale prawej komory lub po sildenafilu albo wardenafilu < 24 h, tadalafilu < 48 h: ciężka hipotensja
+4726	Lek przeciwkrzepliwy przy rozdzierającym bólu promieniującym do pleców przed wykluczeniem rozwarstwienia
+4727	Ulga po nitroglicerynie lub lekach zobojętniających nie wyklucza ostrego zespołu wieńcowego
+4728	Wypis po jednej wczesnej troponinie
+4729	Uniesienie ST, wstrząs lub oporny ból → kardiolog i hemodynamika od razu
+4730	Podejrzenie rozwarstwienia → angio-TK i chirurg
+4731	Drugie EKG porównane z pierwszym
+4732	Wykonano seryjne troponiny
+4733	Zapisano skalę HEART
+4734	Ponownie oceniono parametry i ból
+4735	ból w klatce piersiowej
+4736	dławica
+4737	ucisk w klatce
+4738	troponina
+4739	OZW
+4740	Uniesienie ST
+4741	Obniżenie ST
+4742	Prawidłowe: powtórzyć
+4743	STEMI
+4744	Przetrwałe uniesienie ST z objawami niedokrwienia
+4745	≤ 90 min
+4746	od pierwszego kontaktu do PCI
+4747	≤ 120 min
+4748	jeśli przekazany na PCI
+4749	do fibrynolizy, jeśli PCI późno
+4750	12-odprowadzeniowe EKG; V4R, V7-V9 przy ścianie dolnej
+4751	Troponina: nie czekać na nią
+4752	Morfologia, kreatynina, krzepnięcie
+4753	Przeciwwskazania do fibrynolizy, godzina początku
+4754	Zawał ściany tylnej: tylko obniżenie ST w V1-V3. Wykonać V7-V9.
+4755	Lek przeciwpłytkowy od razu
+4756	Potem 75-100 mg raz na dobę.
+4757	PCI dostępna na czas
+4758	Tikagrelor · 180 mg p.o. lub prasugrel · 60 mg p.o.
+4759	Heparyna · 70-100 j./kg i.v. w bolusie
+4760	Lub klopidogrel 600 mg p.o. Bez prasugrelu po udarze lub TIA.
+4761	PCI > 120 min i początek < 12 h: fibrynoliza
+4762	Tenekteplaza · bolus i.v. w 5 s
+4763	< 60 kg 30 mg · 60-69 kg 35 mg · 70-79 kg 40 mg · 80-89 kg 45 mg · ≥ 90 kg 50 mg. Od 75 lat połowa dawki. Lub streptokinaza 1,5 mln j. i.v. w 30-60 min.
+4764	Razem z fibrynolizą
+4765	Klopidogrel · 300 mg p.o.
+4766	Enoksaparyna · 30 mg i.v., potem 1 mg/kg s.c. co 12 h
+4767	Pierwsze 2 dawki s.c. maks. 100 mg. Wiek ≥ 75: klopidogrel 75 mg, bez enoksaparyny i.v., 0,75 mg/kg s.c. (pierwsze 2 maks. 75 mg). CrCl < 30: dawka s.c. co 24 h.
+4768	Statyna
+4769	Atorwastatyna · 80 mg p.o.
+4770	Opóźnianie reperfuzji z powodu troponiny
+4771	Azotany w zawale prawej komory lub przy SBP < 90
+4772	Fibrynoliza przy czynnym krwawieniu, możliwym rozwarstwieniu, jakimkolwiek przebytym krwawieniu śródczaszkowym lub udarze niedokrwiennym < 3 miesięcy (ESC: 6)
+4773	Beta-bloker i.v. w niewydolności serca lub wstrząsie
+4774	Każdy STEMI → hemodynamika
+4775	Po fibrynolizie → przekazać; spadek ST < 50% po 60-90 min → ratunkowa PCI
+4776	EKG po 60-90 min od fibrynolizy
+4777	Zapisano czasy
+4778	Elektrody naklejone
+4779	Kontrola krwawienia
+4780	zawał serca
+4781	zawał mięśnia sercowego
+4782	tromboliza
+4783	PCI
+4784	Tylna: V1-V3
+4785	NSTEMI i niestabilna dławica
+4786	Ból niedokrwienny bez przetrwałego uniesienia ST
+4787	< 2 h
+4788	koronarografia przy bardzo dużym ryzyku
+4789	koronarografia przy dużym ryzyku
+4790	0 i 1-3 h
+4791	seryjna hs-troponina
+4792	12-odprowadzeniowe EKG, powtórzyć przy bólu
+4793	Kreatynina, morfologia, K⁺, glikemia
+4794	Echo: kurczliwość odcinkowa i czynność LV
+4795	Obniżenie ST w ≥ 6 odprowadzeniach z uniesieniem ST w aVR sugeruje pień lewej tętnicy lub chorobę wielonaczyniową.
+4796	Leczenie przeciwkrzepliwe: wybrać jeden
+4797	Enoksaparyna · 1 mg/kg s.c. co 12 h
+4798	Fondaparynuks · 2,5 mg s.c. raz na dobę
+4799	Heparyna · 60 j./kg i.v. (maks. 4000), potem 12 j./kg/h (maks. 1000/h)
+4800	CrCl < 30: enoksaparyna co 24 h; bez fondaparynuksu poniżej 20 (ESC) lub 30 (ChPL w USA).
+4801	Drugi lek przeciwpłytkowy
+4802	Tikagrelor · 180 mg p.o. lub klopidogrel · 300-600 mg p.o.
+4803	Przy wczesnej koronarografii termin ustalić z kardiologiem. Prasugrel dopiero po poznaniu anatomii.
+4804	Trwający ból
+4805	Nitrogliceryna · 10 mcg/min i.v.
+4806	50 mg w 250 ml 5% glukozy (200 mcg/ml): 3 ml/h. Zwiększać o 5-10 mcg/min co 5 min, maks. 200 mcg/min; utrzymać SBP ≥ 100.
+4807	Bez niewydolności, wstrząsu i bloku
+4808	Winian metoprololu · 25 mg p.o.
+4809	Dwa leki przeciwkrzepliwe lub zamiana heparyny na enoksaparynę i odwrotnie
+4810	Fibrynoliza bez uniesienia ST: przeciwwskazana
+4811	Przeoczenie sepsy, ZP, niedokrwistości lub tachyarytmii jako przyczyny troponiny
+4812	Oporny ból, wstrząs, ostra niewydolność serca, VT/VF → koronarografia < 2 h
+4813	Dynamiczne zmiany ST lub potwierdzony NSTEMI → kardiolog, < 24 h
+4814	Bez bólu
+4815	EKG powtórzone bez bólu
+4816	Sprawdzono dawki według nerek
+4817	Zapisano ryzyko krwawienia
+4818	NSTEMI
+4819	niestabilna dławica piersiowa
+4820	Zawał prawej komory
+4821	STEMI ściany dolnej z hipotensją i czystymi płucami
+4822	V4R
+4823	uniesienie ST ≥ 1 mm
+4824	Czyste płuca
+4825	z wypełnionymi żyłami szyjnymi
+4826	Bez azotanów
+4827	zależny od obciążenia wstępnego
+4828	EKG prawostronne (V3R-V4R) w każdym STEMI ściany dolnej
+4829	Echo przyłóżkowe: poszerzona, hipokinetyczna RV; wykluczyć tamponadę
+4830	Troponina, K⁺, Mg²⁺, kreatynina, mleczany
+4831	Uniesienie ST większe w III niż w II wskazuje na prawą tętnicę wieńcową i zajęcie RV.
+4832	Reperfuzja: to jest leczenie
+4833	Pierwotna PCI lub fibrynoliza, jeśli PCI > 120 min. Leki jak w STEMI.
+4834	Hipotensja, bez zastoju
+4835	NaCl 0,9% · 250 ml i.v. w 10 min
+4836	Powtórzyć raz lub dwa, tylko jeśli ciśnienie rośnie. Przerwać, gdy wypełniają się żyły szyjne lub RV się poszerza.
+4837	Hipotensja się utrzymuje
+4838	Noradrenalina · 0,05-0,1 mcg/kg/min i.v.
+4839	8 mg w 250 ml 5% glukozy (32 mcg/ml). Miareczkować do MAP ≥ 65.
+4840	Mały rzut się utrzymuje
+4841	Dobutamina · 2,5 mcg/kg/min i.v.
+4842	250 mg w 250 ml 5% glukozy (1 mg/ml). Do 10-20 mcg/kg/min.
+4843	Bradykardia
+4844	Atropina · 1 mg i.v.
+4845	Co 3-5 min, maks. 3 mg. Brak odpowiedzi → stymulacja, najlepiej z synchronią AV.
+4846	Nitrogliceryna, morfina lub diuretyki mogą wywołać zapaść
+4847	Litry soli fizjologicznej: przepełniona RV uciska LV
+4848	Beta-bloker przy hipotensji lub bloku AV
+4849	Wysoki PEEP: zwiększa obciążenie następcze RV
+4850	Każdy przypadek → hemodynamika od razu
+4851	Wstrząs mimo jednego leku wazoaktywnego → OIT i ośrodek wspomagania mechanicznego
+4852	Zapisano V4R
+4853	Ciśnienie po każdym bolusie
+4854	Rytm: blok AV czy AF?
+4855	Diureza i mleczany
+4856	zawał ściany dolnej
+4857	zawał RV
+4858	hipotensja
+4859	wypełnione żyły szyjne
+4860	Uniesienie ST ściana dolna
+4861	Często z blokiem AV
+4862	Nagły silny ból w klatce lub plecach, deficyt tętna lub różnica ciśnień
+4863	Tętno < 60
+4864	pierwszy cel
+4865	SBP 100-120
+4866	drugi cel
+4867	Typ A
+4868	operacja od razu
+4869	Angio-TK całej aorty, w miarę możliwości bramkowane EKG
+4870	Ciśnienie na obu ramionach, tętno obwodowe, badanie neurologiczne
+4871	Echo przyłóżkowe: płyn, niedomykalność aortalna, płat błony wewnętrznej
+4872	EKG, troponina, kreatynina, mleczany, próba krzyżowa
+4873	Najpierw beta-bloker, potem lek naczyniorozszerzający. Odwrotna kolejność zwiększa siły ścinające w aorcie.
+4874	Leczyć ból
+4875	Fentanyl · 50-100 mcg i.v. powoli
+4876	Powtarzać co 5-10 min. Lub morfina 2-4 mg i.v.
+4877	Najpierw zwolnić tętno
+4878	Esmolol · 500 mcg/kg i.v. w 1 min, potem 50 mcg/kg/min
+4879	lub Labetalol · 20 mg i.v. w 2 min
+4880	Esmolol 10 mg/ml, do 200-300 mcg/kg/min. Labetalol: 40-80 mg co 10 min, maks. 300 mg. Brak obu: metoprolol 5 mg i.v. w 2 min, do 3 dawek.
+4881	Tętno < 60, ale SBP > 120
+4882	Nikardypina · 5 mg/h i.v.
+4883	25 mg w 250 ml (0,1 mg/ml). Zwiększać o 2,5 mg/h co 5-15 min, maks. 15 mg/h. Alternatywa: nitroprusydek 0,25-0,5 mcg/kg/min.
+4884	Hipotensja?
+4885	Krystaloid zbilansowany · 250-500 ml i.v.
+4886	Krew przy pęknięciu
+4887	Tamponada, pęknięcie, niedomykalność: operacja nie może czekać.
+4888	Leki przeciwpłytkowe, heparyna lub fibrynoliza z powodu rzekomego zawału
+4889	Lek naczyniorozszerzający bez kontroli tętna
+4890	Pomiar tylko na ramieniu z niższym ciśnieniem
+4891	Typ A → kardiochirurg natychmiast, przekazać bez zwłoki
+4892	Typ B z niedokrwieniem, pęknięciem lub opornym bólem → chirurg naczyniowy
+4893	Tętno i SBP w celu na ramieniu z wyższym ciśnieniem
+4894	Ból opanowany
+4895	Ponownie zbadano tętno obwodowe i neurologicznie
+4896	Krew po próbie krzyżowej
+4897	rozdzierający ból
+4898	ból pleców
+4899	deficyt tętna
+4900	aorta
+4901	typ A
+4902	szerokie śródpiersie
+4903	Migotanie przedsionków z szybką czynnością komór
+4904	Niemiarowe wąskie QRS, czynność komór > 110
+4905	< 110/min
+4906	początkowy cel częstości
+4907	≥ 200 J
+4908	zsynchronizowana, jeśli niestabilny
+4909	24-48 h
+4910	ryzyko skrzepliny przed kardiowersją
+4911	12-odprowadzeniowe EKG: szerokość QRS, preekscytacja
+4912	K⁺, Mg²⁺, kreatynina, morfologia, TSH
+4913	Troponina przy podejrzeniu niedokrwienia
+4914	Echo: LVEF przed diltiazemem
+4915	Dlaczego szybko? Najpierw leczyć sepsę, krwawienie, ZP lub hipoksję.
+4916	Niestabilny?
+4917	Kardiowersja zsynchronizowana · ≥ 200 J dwufazowo
+4918	Wstrząs, niedokrwienie, obrzęk płuc. Sedacja.
+4919	Stabilny, bez niewydolności serca
+4920	Diltiazem · 0,25 mg/kg i.v. w 2 min
+4921	lub Metoprolol · 5 mg i.v. w 2 min
+4922	Diltiazem: 0,35 mg/kg po 15 min. Metoprolol: co 5 min, do 3 dawek.
+4923	Niewydolność serca lub niska LVEF
+4924	Digoksyna · 0,25-0,5 mg i.v. w 5 min
+4925	lub Amiodaron · 150 mg i.v. w 10 min
+4926	Amiodaron w 100 ml 5% glukozy; może przywrócić rytm zatokowy. Digoksyna: potem 0,25 mg co 6 h, maks. 1,5 mg/24 h; mniej u starszych i w niewydolności nerek.
+4927	Wyrównać elektrolity
+4928	K⁺ do ≥ 4 mEq/l
+4929	Siarczan magnezu · 2 g i.v. w 15-20 min
+4930	W 100 ml 0,9% NaCl. Cel Mg²⁺ ≥ 2 mg/dl (0,8 mmol/l).
+4931	Leczenie przeciwkrzepliwe według skali
+4932	Apiksaban · 5 mg p.o. co 12 h
+4933	lub Enoksaparyna · 1 mg/kg s.c. co 12 h
+4934	Według CHA₂DS₂-VASc. Apiksaban 2,5 mg przy 2 z: wiek ≥ 80, ≤ 60 kg, kreatynina ≥ 1,5 mg/dl (133 mcmol/l). Enoksaparyna raz na dobę przy CrCl < 30.
+4935	Szerokie niemiarowe QRS = WPW: bez leków blokujących węzeł AV, bez amiodaronu
+4936	Diltiazem lub werapamil przy niskiej LVEF
+4937	Beta-bloker i.v. z antagonistą wapnia i.v.: asystolia
+4938	Późna kardiowersja (> 24-48 h) bez leczenia przeciwkrzepliwego lub TEE
+4939	Niestabilny, z preekscytacją lub bez kontroli → kardiolog
+4940	Częstość spoczynkowa < 110
+4941	Ciśnienie stabilne
+4942	Podjęto decyzję o leczeniu przeciwkrzepliwym
+4943	Leczono czynnik wyzwalający
+4944	AF
+4945	kołatanie serca
+4946	niemiarowe tętno
+4947	szybkie migotanie
+4948	szybkie bicie serca
+4949	Szerokie niemiarowe: WPW
+4950	Migotanie przedsionków z preekscytacją (WPW)
+4951	Szybkie, niemiarowe, szerokie QRS o zmiennym kształcie
+4952	> 200/min
+4953	typowa częstość
+4954	Bez blokerów AV
+4955	mogą wywołać VF
+4956	12-odprowadzeniowe EKG: niemiarowe RR, QRS zmienne z pobudzenia na pobudzenie
+4957	Stare EKG: krótki PR i fala delta
+4958	K⁺, Mg²⁺, kreatynina
+4959	EKG po umiarowieniu
+4960	Szybkie + szerokie + niemiarowe = AF z preekscytacją, dopóki nie udowodniono inaczej. W razie wątpliwości kardiowersja.
+4961	Naklejone elektrody defibrylatora
+4962	W kilka sekund może przejść w VF.
+4963	Niestabilny lub jakakolwiek wątpliwość
+4964	Jeśli wystąpi VF lub aparat nie może się zsynchronizować: wyładowanie niezsynchronizowane.
+4965	Sedacja, jeśli przytomny
+4966	Etomidat · 0,1-0,15 mg/kg i.v.
+4967	lub Midazolam · 1-2 mg i.v.
+4968	We wstrząsie nie opóźniać wyładowania.
+4969	Stabilny: wybrać jeden
+4970	Prokainamid · 20-50 mg/min i.v., maks. 17 mg/kg
+4971	lub Ibutylid · 1 mg i.v. w 10 min
+4972	Prokainamid 1 g w 100 ml 0,9% NaCl (10 mg/ml): 2-5 ml/min. Przerwać przy hipotensji lub poszerzeniu QRS > 50%. Ibutylid < 60 kg: 0,01 mg/kg. Brak obu → kardiowersja elektryczna.
+4973	Adenozyna, werapamil, diltiazem, beta-blokery i digoksyna mogą wywołać VF
+4974	Amiodaron i.v. też jest tu przeciwwskazany
+4975	Uznanie za VT i podanie werapamilu
+4976	Ibutylid lub prokainamid przy długim QT albo niskim K⁺/Mg²⁺
+4977	Każdy przypadek → kardiolog lub elektrofizjolog: ablacja drogi dodatkowej
+4978	VF lub nieskuteczna kardiowersja → zespół resuscytacyjny i OIT
+4979	EKG w rytmie zatokowym: fala delta?
+4980	QTc i QRS po lekach
+4981	Monitorować ≥ 4 h po ibutylidzie
+4982	Pouczono o unikaniu leków blokujących węzeł AV
+4983	Wolff-Parkinson-White
+4984	fala delta
+4985	droga dodatkowa
+4986	szerokie niemiarowe
+4987	AF z preekscytacją
+4988	Trzepotanie przedsionków
+4989	Miarowy częstoskurcz około 150 z falami piły
+4990	150/min
+4991	myśleć o trzepotaniu 2:1
+4992	200 J
+4993	kardiowersja zsynchronizowana
+4994	Tak jak w AF
+4995	zapobieganie udarowi
+4996	12-odprowadzeniowe EKG: II, III, aVF i V1
+4997	K⁺, Mg²⁺, kreatynina, TSH
+4998	Echo: LVEF
+4999	ZP, sepsa, POChP, niedokrwienie?
+5000	Stała częstość 150 to trzepotanie, dopóki nie udowodniono inaczej. Adenozyna je ujawnia, ale nie przerywa.
+5001	Kardiowersja zsynchronizowana · 200 J dwufazowo
+5002	Zwiększyć energię, jeśli nieskuteczna.
+5003	Stabilny, bez niewydolności serca: zwolnić
+5004	Amiodaron · 150 mg i.v. w 10 min
+5005	W 100 ml 5% glukozy. Może umiarowić: ocenić ryzyko skrzepliny.
+5006	Kontrola rytmu, wykluczone ryzyko skrzepliny
+5007	Kardiowersja zsynchronizowana
+5008	< 60 kg: 0,01 mg/kg. Powtórzyć raz po 10 min. Najpierw wyrównać K⁺ i Mg²⁺; nie przy długim QTc lub niskiej LVEF.
+5009	Leczenie przeciwkrzepliwe jak w AF
+5010	Według CHA₂DS₂-VASc; kontynuować ≥ 4 tygodnie po kardiowersji.
+5011	Uznanie trzepotania 2:1 za tachykardię zatokową
+5012	Sam flekainid lub propafenon: przewodzenie 1:1 z częstością > 200
+5013	Kardiowersja po 24-48 h bez leczenia przeciwkrzepliwego lub TEE
+5014	Diltiazem przy niskiej LVEF
+5015	Niestabilność lub przewodzenie 1:1 → kardiowersja, kardiolog
+5016	Pierwszy epizod → elektrofizjolog
+5017	Powtórzyć EKG
+5018	Częstość < 110 w spoczynku
+5019	QTc monitorowany ≥ 4 h po ibutylidzie
+5020	trzepotanie
+5021	fala piły
+5022	częstość 150
+5023	blok 2:1
+5024	Trzepotanie
+5025	Częstoskurcz nadkomorowy (wąskie QRS, miarowy)
+5026	Miarowe wąskie QRS, zwykle 150-220/min
+5027	15 s
+5028	parcie, potem unieść nogi
+5029	6 → 12 → 12 mg
+5030	kolejne dawki adenozyny
+5031	100 J
+5032	12-odprowadzeniowe EKG przed umiarowieniem i po nim
+5033	Długi zapis rytmu podczas podawania adenozyny
+5034	K⁺ i Mg²⁺ przy nawrotach
+5035	Troponina tylko przy bólu niedokrwiennym lub czynnikach ryzyka
+5036	Obniżenie ST w SVT jest częste: niedokrwienie oceniać po umiarowieniu.
+5037	Kardiowersja zsynchronizowana · 100 J dwufazowo
+5038	W trakcie przygotowań można podać adenozynę.
+5039	Zmodyfikowana próba Valsalvy
+5040	Pozycja półleżąca, dmuchać 15 s z siłą 40 mmHg, potem na płasko z nogami uniesionymi 45° przez 15 s. Powtórzyć raz.
+5041	Adenozyna · 6 mg szybko i.v.
+5042	potem 12 mg, potem 12 mg
+5043	Duża żyła proksymalna, przepłukać 20 ml soli fizj. Odstęp 1-2 min między dawkami. Zacząć od 3 mg przy linii centralnej, przeszczepie serca, dipirydamolu lub karbamazepinie.
+5044	Nieskuteczne lub nawrót
+5045	Werapamil · 5 mg i.v. w 2 min
+5046	lub Diltiazem · 0,25 mg/kg i.v. w 2 min
+5047	Werapamil: u starszych w 3 min; 5-10 mg po 15-30 min, maks. 20 mg.
+5048	SVT nadal trwa
+5049	W sedacji proceduralnej.
+5050	Werapamil lub diltiazem przy szerokich QRS, hipotensji lub niskiej LVEF
+5051	Adenozyna w czynnej astmie lub przy niemiarowych szerokich QRS
+5052	Powolne podanie adenozyny do żyły na ręce
+5053	Uznanie tachykardii zatokowej za SVT: szukać sepsy, krwawienia, ZP
+5054	Preekscytacja, omdlenie lub oporny SVT → kardiolog
+5055	EKG w rytmie zatokowym: fala delta?
+5056	Bez objawów, ciśnienie prawidłowe
+5057	Pacjent nauczony zmodyfikowanej próby Valsalvy
+5058	Skierowanie do elektrofizjologa przy nawrotach
+5059	SVT
+5060	AVNRT
+5061	adenozyna
+5062	Valsalva
+5063	napadowy częstoskurcz
+5064	Po umiarowieniu
+5065	Stabilny jednokształtny częstoskurcz komorowy
+5066	Miarowe QRS ≥ 120 ms, z tętnem i ciśnieniem
+5067	≥ 120 ms
+5068	miarowe szerokie QRS
+5069	Zakładać VT
+5070	dopóki nie udowodniono inaczej
+5071	12-odprowadzeniowe EKG, porównać ze starym
+5072	K⁺, Mg²⁺, kreatynina, troponina
+5073	Digoksyna, antyarytmiki, TLPD?
+5074	Echo: LVEF i blizna
+5075	Przebyty zawał i miarowy częstoskurcz z szerokimi QRS to VT, nawet jeśli pacjent rozmawia.
+5076	Elektrody naklejone. Niestabilny?
+5077	Potem zwiększać energię. Brak tętna → defibrylacja.
+5078	Stabilny: wybrać jeden lek
+5079	Prokainamid 1 g w 100 ml 0,9% NaCl; przerwać przy hipotensji lub poszerzeniu QRS > 50%; nie w niewydolności serca ani przy długim QT. Amiodaron w 100 ml 5% glukozy; można powtórzyć.
+5080	Po amiodaronie
+5081	Amiodaron · 1 mg/min i.v. przez 6 h, potem 0,5 mg/min przez 18 h
+5082	900 mg w 500 ml 5% glukozy (1,8 mg/ml): 33 ml/h, potem 17 ml/h. Maks. 2,2 g/24 h.
+5083	Alternatywa
+5084	Lidokaina · 1-1,5 mg/kg i.v.
+5085	Powtarzać 0,5-0,75 mg/kg co 5-10 min, maks. 3 mg/kg.
+5086	Jeden lek nieskuteczny
+5087	Sedacja + kardiowersja zsynchronizowana · 100 J
+5088	Bez drugiego antyarytmiku.
+5089	Wyrównać
+5090	K⁺ do 4,5-5 mEq/l
+5091	Siarczan magnezu · 2 g i.v. w 15 min
+5092	Werapamil lub diltiazem przy szerokich QRS: zapaść
+5093	Zakładanie SVT, bo pacjent jest stabilny
+5094	Kilka antyarytmików razem
+5095	Przeoczenie hiperkaliemii lub zatrucia TLPD
+5096	Każdy VT → kardiolog i łóżko monitorowane
+5097	≥ 3 w 24 h → OIT, burza elektryczna
+5098	EKG w rytmie zatokowym
+5099	Powtórzono K⁺ i Mg²⁺
+5100	Oceniono niedokrwienie
+5101	Skontrolowano ICD
+5102	VT
+5103	szerokie QRS
+5104	częstoskurcz z szerokimi zespołami
+5105	Jednokształtny VT
+5106	Torsades de pointes
+5107	Wielokształtny VT z długim QT
+5108	QTc > 500 ms
+5109	duże ryzyko
+5110	magnez, nawet jeśli w normie
+5111	K⁺ 4,5-5
+5112	mEq/l, cel
+5113	12-odprowadzeniowe EKG w rytmie zatokowym: QTc
+5114	K⁺, Mg²⁺, Ca²⁺, kreatynina
+5115	Lista leków: przeciwpsychotyczne, makrolidy, chinolony, metadon, antyarytmiki, ondansetron
+5116	Troponina
+5117	Wielokształtny VT z prawidłowym QT to zwykle niedokrwienie: ten pacjent potrzebuje hemodynamiki, nie tylko magnezu.
+5118	Bez tętna lub utrwalony niestabilny
+5119	Wyładowanie niezsynchronizowane · 120-200 J dwufazowo
+5120	Energia według aparatu lub maksymalna. Brak tętna → RKO.
+5121	Magnez u wszystkich
+5122	Siarczan magnezu · 2 g i.v. w 10-15 min
+5123	W 100 ml 5% glukozy; w NZK w bolusie. Można powtórzyć raz. Potem 0,5-1 g/h; zmniejszyć w niewydolności nerek.
+5124	Potas
+5125	Chlorek potasu · 10-20 mEq/h i.v.
+5126	Do żyły obwodowej rozcieńczyć do ≤ 40 mEq/l. Powyżej 10 mEq/h tylko z ciągłym EKG. Cel 4,5-5 mEq/l.
+5127	Nawraca przy bradykardii lub pauzach
+5128	Stymulacja overdrive · 90-110/min
+5129	lub Izoprenalina · 2-10 mcg/min i.v.
+5130	Izoprenalina 1 mg w 250 ml 5% glukozy (4 mcg/ml): 30-150 ml/h. Nie we wrodzonym długim QT ani w niedokrwieniu.
+5131	Odstawić każdy lek wydłużający QT
+5132	Także ondansetron i haloperydol.
+5133	Amiodaron, prokainamid lub sotalol: dalej wydłużają QT
+5134	Czekanie na wynik magnezu
+5135	Tryb zsynchronizowany: aparat może nie wyładować
+5136	Podanie ondansetronu na nudności
+5137	Każdy przypadek → OIT lub OIOK
+5138	Nawracające lub wrodzony długi QT → kardiolog, stymulacja
+5139	QTc co kilka godzin do < 500 ms
+5140	K⁺ i Mg²⁺ po 2-4 h
+5141	Odruchy i oddech przy magnezie
+5142	Zapisano lek sprawczy
+5143	długi QT
+5144	wielokształtny VT
+5145	skręcające się QRS
+5146	Torsades
+5147	Objawowa bradykardia
+5148	Częstość < 50 z hipotensją, wstrząsem, omdleniem lub niedokrwieniem
+5149	< 50/min
+5150	i słaba perfuzja
+5151	1 mg
+5152	atropina i.v.
+5153	3 mg
+5154	atropina, łączna dawka maksymalna
+5155	12-odprowadzeniowe EKG: jaki rytm, jaki blok?
+5156	Od razu K⁺ i gazometria
+5157	Kreatynina, glikemia, troponina, stężenie digoksyny
+5158	Leki: beta-bloker, antagonista wapnia, digoksyna, klonidyna
+5159	Bradykardia, szerokie QRS i niewydolność nerek to hiperkaliemia: podać wapń przed odpowiedzią laboratorium.
+5160	Drogi oddechowe, tlen przy SpO₂ < 90%, naklejone elektrody
+5161	Pierwszy lek
+5162	Atropina · 1 mg i.v. w bolusie
+5163	Co 3-5 min, maks. 3 mg.
+5164	Brak odpowiedzi: stymulować
+5165	Stymulacja przezskórna · 60-80/min
+5166	Zwiększać mA do przechwycenia, potem jeszcze o 5-10 mA. Potwierdzić tętnem udowym lub pletyzmografią.
+5167	Analgezja podczas stymulacji
+5168	Fentanyl · 25-50 mcg i.v.
+5169	Midazolam · 1-2 mg i.v.
+5170	Tylko jeśli ciśnienie pozwala.
+5171	Lub w tym czasie wlew
+5172	Adrenalina · 2-10 mcg/min i.v.
+5173	lub Dopamina · 5-20 mcg/kg/min i.v.
+5174	Adrenalina 4 mg w 250 ml 5% glukozy (16 mcg/ml): 7,5-37,5 ml/h. Dopamina 400 mg w 250 ml (1,6 mg/ml): 70 kg = 13-53 ml/h.
+5175	Leczyć przyczynę
+5176	Hiperkaliemia: glukonian wapnia 10% · 30 ml i.v. w 5-10 min
+5177	Przedawkowanie beta-blokera: glukagon · 5-10 mg i.v. w 5 min
+5178	Atropina < 0,5 mg może jeszcze zwolnić serce
+5179	Iglice bez tętna to nie przechwycenie
+5180	Atropina po przeszczepie serca: nieskuteczna, może wywołać blok
+5181	Opóźnianie stymulacji we wstrząsie przez powtarzanie atropiny
+5182	Brak odpowiedzi na atropinę lub Mobitz II / blok całkowity → kardiolog, stymulacja przezżylna
+5183	Tętno zgodne z monitorem
+5184	Poprawa ciśnienia i świadomości
+5185	Odczytano wynik K⁺
+5186	Odstawiono lek sprawczy
+5187	wolne bicie serca
+5188	bradykardia
+5189	stymulacja
+5190	atropina
+5191	Bradykardia zatokowa
+5192	Blok całkowity
+5193	Całkowity blok AV
+5194	Załamki P i QRS niezależne od siebie
+5195	20-40/min
+5196	rytm zastępczy z szerokimi QRS
+5197	40-60/min
+5198	rytm zastępczy z wąskimi QRS
+5199	nawet jeśli stabilny
+5200	12-odprowadzeniowe EKG: szerokość QRS rytmu zastępczego, niedokrwienie
+5201	K⁺, Mg²⁺, kreatynina, stężenie digoksyny
+5202	Echo; serologia boreliozy przy narażeniu
+5203	Leki blokujące węzeł AV
+5204	Rytm zastępczy z szerokimi QRS jest niepewny i rzadko reaguje na atropinę: najpierw przygotować stymulację.
+5205	Naklejone elektrody, sprawdzić przechwycenie
+5206	Zanotować próg, potem trzymać w gotowości, jeśli stabilny.
+5207	Niestabilny, wąskie QRS
+5208	Co 3-5 min, maks. 3 mg. Nie czekać na efekt przy szerokich QRS.
+5209	Niestabilny, szerokie QRS lub brak odpowiedzi
+5210	Próg przechwycenia + 5-10 mA. Analgezja: fentanyl 25-50 mcg i.v.
+5211	Pomost
+5212	Adrenalina 4 mg w 250 ml 5% glukozy (16 mcg/ml): 7,5-37,5 ml/h. Izoprenalina 1 mg w 250 ml (4 mcg/ml): 30-150 ml/h; nie w niedokrwieniu.
+5213	Przyczyna odwracalna
+5214	Zawał ściany dolnej: reperfuzja
+5215	Leczenie ostateczne
+5216	Stymulacja przezżylna, potem stały rozrusznik, jeśli nieodwracalny
+5217	Lidokaina lub amiodaron przy komorowym rytmie zastępczym: asystolia
+5218	Zaufanie do stabilnego ciśnienia przy szerokim rytmie zastępczym
+5219	Transport lub badanie obrazowe bez monitora
+5220	Zawał ściany przedniej z blokiem: rozległa martwica, duża śmiertelność
+5221	Każdy blok całkowity → kardiolog, łóżko monitorowane
+5222	Niestabilność lub szerokie QRS → stymulacja przezżylna od razu
+5223	Potwierdzono mechaniczne przechwycenie
+5224	Ciśnienie i stan świadomości
+5225	Odstawiono leki blokujące węzeł AV
+5226	Elektrody i stymulator jadą z pacjentem
+5227	blok trzeciego stopnia
+5228	blok serca
+5229	Stokes-Adams
+5230	Ostry obrzęk płuc
+5231	Nagła duszność, trzeszczenia, SBP zwykle wysokie
+5232	Wczesna NIV
+5233	zmniejsza liczbę intubacji
+5234	SBP > 110
+5235	azotany to lek kluczowy
+5236	100-150 ml/h
+5237	diureza w pierwszych 6 h
+5238	12-odprowadzeniowe EKG: niedokrwienie, arytmia
+5239	USG płuc (linie B) i echo
+5240	BNP lub NT-proBNP, troponina, K⁺, kreatynina
+5241	Gazometria przy wyczerpaniu lub senności
+5242	RTG klatki
+5243	SBP > 160: problemem jest obciążenie następcze, nie objętość. Lek naczyniorozszerzający przed dużymi dawkami diuretyku.
+5244	Posadzić, tlen przy SpO₂ < 90%
+5245	CPAP · 5-10 cmH₂O
+5246	lub BiPAP · IPAP 10-15 / EPAP 5
+5247	Przy częstości oddechów > 25 lub SpO₂ < 90%.
+5248	SBP > 110: rozszerzyć naczynia
+5249	Nitrogliceryna · 0,4 mg podjęzykowo co 5 min
+5250	potem 10-20 mcg/min i.v.
+5251	50 mg w 250 ml 5% glukozy (200 mcg/ml): 3-6 ml/h. Podwajać co 5 min, maks. 200 mcg/min.
+5252	Diuretyk
+5253	Furosemid · 40 mg i.v.
+5254	Już przyjmuje: 1-2 dobowe dawki doustne i.v. Podwoić po 2-6 h, jeśli Na⁺ w moczu < 50-70 mEq/l lub diureza < 100-150 ml/h.
+5255	SBP < 90
+5256	8 mg w 250 ml 5% glukozy (32 mcg/ml). Przejść do wstrząsu kardiogennego.
+5257	Przyczyna
+5258	Ostry zespół wieńcowy, AF, niewydolność zastawki, nadciśnienie, pominięta dializa.
+5259	Rutynowa morfina: więcej intubacji i zgonów
+5260	NIV przy wymiotach, śpiączce lub wstrząsie
+5261	Azotany w ciężkiej stenozie aortalnej lub po niedawnym sildenafilu
+5262	Nowy beta-bloker w ostrej fazie
+5263	Wyczerpanie, pH < 7,25 lub nieskuteczna NIV po 1 h → OIT, intubacja
+5264	Ostry zespół wieńcowy lub ostra niewydolność zastawki → kardiolog od razu
+5265	Częstość oddechów i SpO₂ po 30-60 min
+5266	Diureza co godzinę
+5267	K⁺ i kreatynina po 6 h
+5268	Ciśnienie przy azotanach
+5269	niewydolność serca
+5270	duszność
+5271	trzeszczenia
+5272	orthopnoë
+5273	piorunujący obrzęk płuc
+5274	Stan nagły nadciśnieniowy
+5275	Ciśnienie > 180/120 z ostrym uszkodzeniem narządów
+5276	maks. spadek MAP w pierwszej godzinie
+5277	cel po 2-6 h
+5278	Uszkodzenie narządów
+5279	ono decyduje, nie liczba
+5280	Dno oka, badanie neurologiczne, ciśnienie na obu ramionach
+5281	EKG, troponina, RTG klatki
+5282	Kreatynina, K⁺, badanie moczu, morfologia z rozmazem
+5283	TK głowy przy objawach neurologicznych
+5284	Test ciążowy
+5285	Cel zależy od narządu.
+5286	Łóżko monitorowane, linia tętnicza
+5287	Wlew pierwszego wyboru
+5288	25 mg w 250 ml (0,1 mg/ml): 50 ml/h. Zwiększać o 2,5 mg/h co 5-15 min, maks. 15 mg/h.
+5289	Lub bolusy
+5290	Labetalol · 20 mg i.v. w 2 min
+5291	lub Urapidyl · 12,5-25 mg i.v. powoli
+5292	Labetalol 40-80 mg co 10 min, maks. 300 mg. Urapidyl: potem 5-40 mg/h.
+5293	Obrzęk płuc lub ostry zespół wieńcowy
+5294	Nitrogliceryna · 10-20 mcg/min i.v.
+5295	50 mg w 250 ml 5% glukozy. Maks. 200 mcg/min.
+5296	Żaden niedostępny
+5297	Nitroprusydek · 0,25-0,5 mcg/kg/min i.v.
+5298	50 mg w 250 ml 5% glukozy (200 mcg/ml), chronić przed światłem. Zwykle maks. 2; 10 mcg/kg/min przez ≤ 10 min.
+5299	Inne cele
+5300	Rozwarstwienie: najpierw beta-bloker, potem SBP < 120 w ciągu 20 min
+5301	Ciężki stan przedrzucawkowy: < 160/110
+5302	Krwawienie śródmózgowe: SBP 130-150. Udar niedokrwienny: leczyć tylko > 220/120 lub > 185/110 przed trombolizą.
+5303	Normalizacja ciśnienia w pierwszej godzinie: udar, zawał, niewydolność nerek
+5304	Nifedypina podjęzykowo: nieprzewidywalna zapaść
+5305	Labetalol w astmie, bloku lub ostrej niewydolności serca
+5306	Sam beta-bloker przy kokainie lub guzie chromochłonnym
+5307	Każdy przypadek → OIT lub oddział intensywnego nadzoru
+5308	Rozwarstwienie, krwawienie lub rzucawka → od razu właściwy specjalista
+5309	Ciśnienie co 5-15 min
+5310	Powtórzono badanie neurologiczne
+5311	Diureza
+5312	Leki doustne włączone przed odstawianiem wlewu
+5313	przełom nadciśnieniowy
+5314	encefalopatia
+5315	wysokie ciśnienie
+5316	obrzęk tarczy nerwu wzrokowego
+5317	nadciśnienie złośliwe
+5318	> 180/120, bez ostrych objawów uszkodzenia narządów
+5319	Bez leków i.v.
+5320	tutaj szkodzą
+5321	30 min
+5322	odpoczynek, potem pomiar ponownie
+5323	1-7 dni
+5324	kontrola ambulatoryjna
+5325	Powtórzyć ciśnienie na siedząco, właściwy mankiet, oba ramiona
+5326	Badanie celowane: neurologia, serce, płuca, dno oka
+5327	EKG, kreatynina, K⁺, badanie moczu, jeśli kontrola niepewna
+5328	Pominięte dawki, NLPZ, leki obkurczające śluzówkę, stymulanty, ból, pełny pęcherz
+5329	Leczyć pacjenta, nie liczbę. Najczęstsza przyczyna to pominięte leki.
+5330	Wykluczyć uszkodzenie narządów
+5331	Ból w klatce, duszność, deficyt neurologiczny, utrata widzenia, ostre uszkodzenie nerek. Cokolwiek obecne → stan nagły nadciśnieniowy.
+5332	Ciche pomieszczenie, leczyć ból i lęk
+5333	Ponowny pomiar po 30 min.
+5334	Odstawił leki?
+5335	Wrócić do dotychczasowych leków doustnych
+5336	Odstawienie klonidyny lub beta-blokera: włączyć ten sam lek.
+5337	Nieleczone lub niekontrolowane
+5338	Amlodypina · 5-10 mg p.o. raz na dobę
+5339	lub Losartan · 50 mg p.o. raz na dobę
+5340	Zwykle jeden długo działający lek doustny lub połączenie. Losartan: nie w ciąży ani hiperkaliemii; K⁺ i kreatynina po 1-2 tygodniach.
+5341	Wypis
+5342	Prawidłowe ciśnienie nie jest warunkiem wypisu. Pomiary w domu dwa razy na dobę.
+5343	Nifedypina lub kaptopryl podjęzykowo, żeby szybko obniżyć liczbę
+5344	Labetalol lub hydralazyna i.v. bez uszkodzenia narządów
+5345	Zatrzymywanie pacjenta do normalizacji ciśnienia
+5346	Przeoczenie ciąży lub połogu: ≥ 160/110 to stan nagły
+5347	Jakiekolwiek uszkodzenie narządów → stan nagły nadciśnieniowy, łóżko monitorowane
+5348	Ciąża lub < 6 tygodni po porodzie z ≥ 160/110 → położnik od razu
+5349	Bez objawów alarmowych
+5350	Recepta wydana
+5351	Wizyta w ciągu 1-7 dni
+5352	Omówiono objawy wymagające powrotu
+5353	pilny stan nadciśnieniowy
+5354	bezobjawowe nadciśnienie
+5355	Ostre zapalenie osierdzia
+5356	Ból opłucnowy zmniejszający się po pochyleniu do przodu
+5357	2 z 4
+5358	ból, tarcie, EKG, płyn
+5359	3 miesiące
+5360	kolchicyna
+5361	> 38 °C
+5362	cecha dużego ryzyka: przyjąć
+5363	EKG: rozlane uniesienie ST, obniżenie PR
+5364	Troponina: zapalenie mięśnia sercowego, jeśli podwyższona
+5365	Echo: płyn
+5366	CRP, morfologia, kreatynina
+5367	Uniesienie ST z lustrzanym obniżeniem poza aVR i V1 to zawał, nie zapalenie osierdzia.

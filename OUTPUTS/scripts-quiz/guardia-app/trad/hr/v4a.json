@@ -1,0 +1,1520 @@
+[
+{
+"id": "141",
+"sp": "trauma",
+"t": "Politrauma: ABCDE",
+"s": "Visokoenergetski mehanizam, šok ili dvije ili više ozlijeđenih regija",
+"sev": "max",
+"k": [
+[
+"x-A-B-C-D-E",
+"zbrini prije sljedećeg koraka"
+],
+[
+"< 3 h",
+"prozor za traneksamičnu kiselinu"
+],
+[
+"1:1:1",
+"plazma, trombociti, eritrociti"
+]
+],
+"ask": [
+"eFAST, RTG toraksa i zdjelice u reanimaciji",
+"Križna proba, KKS, INR, fibrinogen",
+"ABS: laktat, manjak baza, ionizirani kalcij",
+"hCG kod žena u generativnoj dobi"
+],
+"pearl": "Šok u traumi je krvarenje dok se ne dokaže suprotno: toraks, abdomen, zdjelica, duge kosti, pod.",
+"steps": [
+{
+"h": "x · Vanjsko krvarenje",
+"d": [],
+"n": "Izravan pritisak, tamponada, podvez s upisanim vremenom."
+},
+{
+"h": "A · Dišni put uz zaštitu vrata",
+"d": [
+"Ketamin · 1 mg/kg i.v. (0,5 mg/kg u šoku)",
+"Rokuronij · 1,2 mg/kg i.v."
+],
+"n": "Intubiraj ako je GCS ≤ 8 ili je dišni put ugrožen. U šoku prvo nadoknada."
+},
+{
+"h": "B · Disanje",
+"d": [],
+"n": "SpO₂ ≥ 94 %. Tenzijski pneumotoraks: odmah dekomprimiraj, 4.-5. međurebreni prostor ispred srednje aksilarne linije, zatim torakalni dren."
+},
+{
+"h": "C · Cirkulacija",
+"d": [
+"Traneksamična kiselina · 1 g i.v. u 100 ml fiziološke kroz 10 min",
+"Zatim traneksamična kiselina · 1 g i.v. u 500 ml fiziološke kroz 8 h",
+"Kalcijev glukonat 10 % · 30 ml i.v. kroz 10 min"
+],
+"n": "Dva široka venska puta, rano krv, kristaloidi ≤ 1 L. Sistolički 80-90 mmHg do kontrole krvarenja."
+},
+{
+"h": "D · Neurološki status",
+"d": [],
+"n": "GCS, zjenice, glukoza. Kod ozljede glave: sistolički ≥ 110 mmHg."
+},
+{
+"h": "E · Izloženost",
+"d": [],
+"n": "Razodjeni, okreni u osovini, grij do ≥ 36 °C."
+}
+],
+"warn": [
+"CT kod nestabilnog pacijenta",
+"Permisivna hipotenzija kod ozljede glave ili leđne moždine",
+"Litre fiziološke: dilucija, hipotermija",
+"Traneksamična kiselina nakon 3 h: može povećati smrtnost od krvarenja"
+],
+"call": [
+"Šok s pozitivnim FAST-om → odmah operacijska dvorana",
+"Nema kirurga, neurokirurga ili krvi → rani premještaj, bez dovršavanja CT-a"
+],
+"out": [
+"Ponovno procijenjen od x do E",
+"Provjeren tetanus",
+"Ponovljeni laktat i ionizirani kalcij"
+],
+"kw": [
+"politrauma",
+"prometna nesreća",
+"pad s visine",
+"hemoragijski šok",
+"masivna transfuzija"
+],
+"ref": "ATLS 11th ed. 2025, European major bleeding guideline 2023, CRASH-2"
+},
+{
+"id": "142",
+"sp": "trauma",
+"t": "Teška ozljeda glave",
+"s": "Ozljeda glave s GCS ≤ 8 nakon stabilizacije",
+"sev": "max",
+"k": [
+[
+"GCS ≤ 8",
+"intubiraj"
+],
+[
+"Sistolički ≥ 110",
+"i jedna niska vrijednost pogoršava ishod"
+],
+[
+"PaCO₂ 35-40",
+"mmHg, uobičajeni cilj"
+]
+],
+"ask": [
+"Odmah CT glave i vratne kralježnice",
+"Glukoza, natrij, ABS",
+"INR, trombociti, fibrinogen, križna proba",
+"GCS i zjenice prije sedacije"
+],
+"pearl": "Hipoksija i hipotenzija unište više mozga nego prvi udarac. Korigiraj oboje prije CT-a.",
+"steps": [
+{
+"h": "Dišni put i kisik",
+"d": [
+"Ketamin · 1-2 mg/kg i.v.",
+"Rokuronij · 1,2 mg/kg i.v."
+],
+"n": "SpO₂ ≥ 94 %. Zaštita vrata. U šoku prepolovi ketamin."
+},
+{
+"h": "Održi perfuziju",
+"d": [
+"Noradrenalin · 0,05-0,5 mcg/kg/min i.v."
+],
+"n": "Prvo fiziološka. Noradrenalin: 8 mg u 250 ml glukoze 5 % (32 mcg/ml)."
+},
+{
+"h": "Unutar 2-3 h od ozljede",
+"d": [
+"Traneksamična kiselina · 1 g i.v. u 100 ml fiziološke kroz 10 min",
+"Zatim traneksamična kiselina · 1 g i.v. u 500 ml fiziološke kroz 8 h"
+],
+"n": "Najveća korist ako je GCS 9-12 ili zjenice reagiraju. NICE: jedna doza od 2 g unutar 2 h."
+},
+{
+"h": "Široka zjenica ili Cushing: hernijacija",
+"d": [
+"NaCl 3 % · 250 ml i.v. kroz 15-20 min",
+"ili Manitol 20 % · 0,5-1 g/kg i.v. kroz 15-20 min"
+],
+"n": "Uzglavlje 30°, labav ovratnik. Kratkotrajno PaCO₂ 30-35 mmHg samo kao most."
+},
+{
+"h": "Spriječi rane konvulzije",
+"d": [
+"Levetiracetam · 1 g i.v. u 100 ml fiziološke kroz 15 min",
+"Zatim levetiracetam · 500-1000 mg svakih 12 h"
+],
+"n": "Najdulje 7 dana ako nema konvulzija."
+}
+],
+"warn": [
+"Kortikosteroidi: povećavaju smrtnost",
+"Manitol kod hipotenzije: daj hipertonični NaCl",
+"Dugotrajna hiperventilacija: ishemija mozga",
+"Glukoza 5 % ili hipotonične otopine: veći edem"
+],
+"call": [
+"Svaki GCS ≤ 8, lezija na CT-u ili nejednake zjenice → odmah neurokirurg",
+"Nema neurokirurgije → premjesti intubiranog"
+],
+"out": [
+"GCS i zjenice svakih 15 min",
+"Temperatura < 38 °C",
+"Glukoza 100-180 mg/dL (5,6-10 mmol/L)"
+],
+"kw": [
+"TBI, kraniocerebralna ozljeda",
+"koma",
+"anizokorija",
+"hernijacija mozga",
+"intrakranijska hipertenzija"
+],
+"ref": "Brain Trauma Foundation 4th ed. 2016, NICE NG232 2023, CRASH-3"
+},
+{
+"id": "143",
+"sp": "trauma",
+"t": "Lakša ozljeda glave: kome treba CT",
+"s": "GCS 13-15 nakon udarca u glavu",
+"sev": "mod",
+"k": [
+[
+"≥ 65 godina",
+"CT kod gubitka svijesti ili amnezije"
+],
+[
+"≥ 2 povraćanja",
+"kriterij visokog rizika"
+],
+[
+"GCS < 15",
+"nakon 2 h: CT"
+]
+],
+"ask": [
+"Točno vrijeme, mehanizam, gubitak svijesti, amnezija",
+"Antikoagulans, antiagregacijski lijek, poremećaj zgrušavanja, alkohol",
+"GCS sada i nakon 2 h, neurološki pregled",
+"Vrat: treba li i njemu CT?"
+],
+"pearl": "Kanadsko pravilo vrijedi samo za GCS 13-15 s gubitkom svijesti, amnezijom ili dezorijentacijom, dob ≥ 16, bez antikoagulansa i bez konvulzija.",
+"steps": [
+{
+"h": "CT unutar 1 h",
+"d": [],
+"n": "GCS < 15 nakon 2 h, sumnja na otvoreni, impresijski ili prijelom baze lubanje, ≥ 2 povraćanja, konvulzije ili žarišni deficit."
+},
+{
+"h": "CT unutar 8 h",
+"d": [],
+"n": "Gubitak svijesti ili amnezija uz: dob ≥ 65, amneziju ≥ 30 min prije udarca ili opasan mehanizam (udaren pješak, izbacivanje iz vozila, pad > 1 m ili 5 stuba)."
+},
+{
+"h": "Bez kriterija",
+"d": [],
+"n": "Bez CT-a. GCS 15, uredan pregled i odgovorna odrasla osoba kod kuće → otpust."
+},
+{
+"h": "Simptomi",
+"d": [
+"Paracetamol · 1 g p.o. svakih 6-8 h, maks. 4 g/dan",
+"Ondansetron · 4 mg p.o. ili i.v. kroz 2-5 min"
+],
+"n": "Povraćanje ostaje kriterij za CT i nakon ondansetrona."
+}
+],
+"warn": [
+"Pripisati nizak GCS alkoholu: CT ako se ne popravlja",
+"Primijeniti pravilo na antikoagulirane pacijente",
+"RTG lubanje za isključenje krvarenja",
+"Otpustiti kući osobu koja je sama"
+],
+"call": [
+"Bilo kakvo krvarenje ili prijelom na CT-u → neurokirurg",
+"Pad GCS-a, novo povraćanje ili konvulzije → odmah ponovi CT"
+],
+"out": [
+"Upisan GCS 15",
+"Pisani znakovi za uzbunu dani pratnji",
+"Relativno mirovanje 24-48 h, bez kontaktnih sportova do dopuštenja",
+"Isključena ozljeda vratne kralježnice"
+],
+"kw": [
+"potres mozga",
+"blaga ozljeda mozga",
+"udarac u glavu",
+"gubitak svijesti",
+"Kanadsko pravilo za CT glave"
+],
+"ref": "Canadian CT Head Rule 2001, NICE NG232 2023, ACEP 2023"
+},
+{
+"id": "144",
+"sp": "trauma",
+"t": "Ozljeda glave uz antikoagulanse",
+"s": "Svaki udarac u glavu uz varfarin, DOAK, heparin ili dvojnu antiagregacijsku terapiju",
+"sev": "high",
+"k": [
+[
+"CT svima",
+"i uz GCS 15"
+],
+[
+"< 1 h",
+"CT kod bilo kojeg simptoma ili znaka"
+],
+[
+"Oko 1 %",
+"odgođeno krvarenje nakon urednog CT-a"
+]
+],
+"ask": [
+"Lijek, doza i vrijeme zadnjeg uzimanja",
+"CT glave; dodaj CT vrata ako je dob ≥ 65",
+"INR, trombociti, kreatinin",
+"Anti-Xa ili trombinsko vrijeme ako je dostupno"
+],
+"pearl": "Dovoljan je pad iz stojećeg stava. Uredan pregled ne isključuje krvarenje.",
+"steps": [
+{
+"h": "CT glave",
+"d": [],
+"n": "Unutar 1 h kod bilo kojeg znaka rizika. Inače unutar 8 h od ozljede."
+},
+{
+"h": "Žarišni deficit ili nizak GCS uz varfarin",
+"d": [],
+"n": "Reverzija bez čekanja CT-a ili INR-a."
+},
+{
+"h": "Krvarenje uz varfarin",
+"d": [
+"4F-PCC · 25-50 IJ/kg i.v. prema INR-u",
+"Vitamin K · 10 mg i.v. u 100 ml fiziološke kroz 30 min"
+],
+"n": "INR 2-3,9: 25; 4-6: 35; > 6: 50 IJ/kg; maks. 2500 / 3500 / 5000 IJ. Brzina prema uputi, nikad > 8 ml/min. Ponovi INR za 15-30 min."
+},
+{
+"h": "Krvarenje uz DOAK",
+"d": [
+"Dabigatran: idarucizumab · 5 g i.v.",
+"Apiksaban, rivaroksaban, edoksaban: 4F-PCC · 2000 IJ i.v."
+],
+"n": "Idarucizumab: dvije bočice od 2,5 g, svaka kroz 5-10 min."
+},
+{
+"h": "Uredan CT i GCS 15",
+"d": [],
+"n": "Otpust uz pratnju ako INR nije iznad terapijskog. Promatraj do 24 h ako je INR > 3, krhak ili živi sam."
+}
+],
+"warn": [
+"Čekati INR uz vidljivo krvarenje",
+"Vjerovati normalnom INR-u kod pacijenta na DOAK-u",
+"Samo vitamin K: djeluje tek za 6-12 h",
+"Transfuzija trombocita zbog ASK-a bez operacije: može štetiti"
+],
+"call": [
+"Bilo kakvo intrakranijsko krvarenje → neurokirurg i JIL",
+"Neurološka promjena nakon urednog CT-a → odmah ponovi CT"
+],
+"out": [
+"Sistolički < 160 mmHg kod krvarenja, uvijek ≥ 110",
+"Pisani plan: nastaviti ili pauzirati antikoagulans",
+"Objašnjeni znakovi za povratak"
+],
+"kw": [
+"lijek za razrjeđivanje krvi",
+"varfarin, Martefarin",
+"DOAK",
+"pad starije osobe",
+"subduralni hematom"
+],
+"ref": "NICE NG232 2023, ACEP 2023, ACC 2020"
+},
+{
+"id": "145",
+"sp": "trauma",
+"t": "Reverzija antikoagulacije kod krvarenja",
+"s": "Po život opasno krvarenje ili krvarenje na kritičnom mjestu uz antikoagulans",
+"sev": "max",
+"k": [
+[
+"10 mg i.v.",
+"vitamin K, uvijek uz PCC"
+],
+[
+"5 g i.v.",
+"idarucizumab za dabigatran"
+],
+[
+"50 mg",
+"protamin, maks. jednokratna doza"
+]
+],
+"ask": [
+"Koji lijek, doza, zadnje uzimanje",
+"INR, aPTV, trombociti, fibrinogen",
+"Kreatinin: nakupljanje DOAK-a",
+"Križna proba, ionizirani kalcij"
+],
+"pearl": "Manje krvarenje se komprimira, ne radi se reverzija. Reverzija kod intrakranijskog, nestabilnosti ili nekontroliranog krvarenja.",
+"steps": [
+{
+"h": "Varfarin",
+"d": [
+"4F-PCC · 25 / 35 / 50 IJ/kg i.v.",
+"Vitamin K · 10 mg i.v. u 100 ml fiziološke kroz 30 min"
+],
+"n": "INR 2-3,9 / 4-6 / > 6. Maks. 2500 / 3500 / 5000 IJ. Brzina prema uputi, nikad > 8 ml/min. Intrakranijsko uz INR 1,3-1,9: razmotri 10-20 IJ/kg. Nema PCC-a: plazma 10-15 ml/kg."
+},
+{
+"h": "Dabigatran",
+"d": [
+"Idarucizumab · 5 g i.v. (2 × 2,5 g, svaka kroz 5-10 min)"
+],
+"n": "Ako ga nema: 4F-PCC 50 IJ/kg ili hemodijaliza."
+},
+{
+"h": "Apiksaban, rivaroksaban, edoksaban",
+"d": [
+"4F-PCC · 2000 IJ i.v. ili 25-50 IJ/kg"
+],
+"n": "Andeksanet: samo gdje je još u prodaji, prema uputi."
+},
+{
+"h": "Nefrakcionirani heparin",
+"d": [
+"Protamin · 1 mg na 100 IJ danih u zadnja 2-3 h, i.v. kroz 10 min"
+],
+"n": "Maks. 50 mg, nikad brže od 5 mg/min."
+},
+{
+"h": "Enoksaparin",
+"d": [
+"Protamin · 1 mg po mg ako je < 8 h; 0,5 mg po mg ako je 8-12 h, i.v. kroz 10 min"
+],
+"n": "Maks. 50 mg. Poništava samo oko 60 %."
+},
+{
+"h": "DOAK uzet prije < 2-4 h",
+"d": [
+"Aktivni ugljen · 50 g p.o."
+],
+"n": "Samo ako je budan i štiti dišni put."
+}
+],
+"warn": [
+"PCC bez vitamina K: INR ponovno raste za 12-24 h",
+"Vitamin K i.m.: hematom",
+"Protamin brzo: hipotenzija, anafilaksija",
+"PCC koji sadrži heparin kod ranije heparinom izazvane trombocitopenije"
+],
+"call": [
+"Intrakranijsko, retroperitonealno ili krvarenje u dišnom putu → JIL i kirurg",
+"Nema PCC-a ili antidota → rani premještaj"
+],
+"out": [
+"INR nakon 15-30 min i 6 h",
+"Izvor pod kontrolom",
+"Praćenje tromboze nakon PCC-a"
+],
+"kw": [
+"varfarin, Martefarin",
+"DOAK",
+"PCC, protrombinski kompleks",
+"antidot",
+"visok INR",
+"protamin"
+],
+"ref": "ACC Expert Consensus 2020, AHA/ASA ICH 2022"
+},
+{
+"id": "146",
+"sp": "trauma",
+"t": "Trauma toraksa: hematotoraks i nestabilni prsni koš",
+"s": "Tupa ili penetrantna ozljeda toraksa s hipoksijom, boli ili šokom",
+"sev": "max",
+"k": [
+[
+"≥ 1500 ml",
+"početna drenaža: torakotomija"
+],
+[
+"≥ 200 ml/h",
+"tijekom 2-4 h: operacija"
+],
+[
+"≥ 3 rebra",
+"na ≥ 2 mjesta: nestabilni prsni koš"
+]
+],
+"ask": [
+"eFAST prije RTG-a",
+"RTG toraksa, zatim CT s kontrastom ako je stabilan",
+"EKG i troponin: kontuzija srca",
+"ABS, križna proba, INR"
+],
+"pearl": "Kod nestabilnog prsnog koša hipoksiju uzrokuje kontuzija, ne gibanje. Najgora je nakon 24-48 h.",
+"steps": [
+{
+"h": "Tenzijski: hipotenzija, odsutan šum disanja",
+"d": [],
+"n": "Dekompresija prstom ili iglom (14G, 8 cm) u 4.-5. međurebrenom prostoru, odmah ispred srednje aksilarne linije. Bez prethodnog RTG-a."
+},
+{
+"h": "Hematotoraks: drenaža",
+"d": [
+"Lidokain 1 % · do 20 ml lokalno, maks. 4,5 mg/kg",
+"Cefazolin · 2 g i.v. kroz 3-5 min, jednokratno"
+],
+"n": "Dren 28-32 Fr, 4.-5. međurebreni prostor. Krv spremna prije otvaranja."
+},
+{
+"h": "Šok zbog krvarenja < 3 h",
+"d": [
+"Traneksamična kiselina · 1 g i.v. u 100 ml fiziološke kroz 10 min",
+"Zatim traneksamična kiselina · 1 g i.v. u 500 ml fiziološke kroz 8 h"
+],
+"n": "Krvni pripravci, ne litre kristaloida."
+},
+{
+"h": "Analgezija, nestabilni prsni koš ili prijelomi rebara",
+"d": [
+"Paracetamol · 1 g i.v. kroz 15 min svakih 6 h",
+"Morfin · 0,05-0,1 mg/kg sporo i.v.",
+"Ketamin · 0,1-0,3 mg/kg i.v. kroz 15 min"
+],
+"n": "Rano zatraži epiduralni, paravertebralni ili serratus blok."
+},
+{
+"h": "Hipoksija unatoč analgeziji",
+"d": [],
+"n": "Visokoprotočni kisik ili CPAP nakon drenaže pneumotoraksa. Intubiraj kod iscrpljenosti ili PaO₂ < 60 mmHg."
+}
+],
+"warn": [
+"Pozitivni tlak uz nedreniran pneumotoraks: tenzijski",
+"Klemanje drena kod masivnog hematotoraksa",
+"Previše tekućine uz kontuziju pluća",
+"Otpustiti dob ≥ 65 s ≥ 3 prijeloma rebara"
+],
+"call": [
+"Masivni hematotoraks, tamponada ili proširen medijastinum → odmah torakalni kirurg",
+"Nestabilni prsni koš ili ≥ 3 rebra uz dob ≥ 65 → JIL"
+],
+"out": [
+"RTG nakon drenaže",
+"Izdašnost drena svakih sat vremena",
+"Iskašljavanje i poticajna spirometrija"
+],
+"kw": [
+"prijelom rebara",
+"torakalni dren",
+"tenzijski pneumotoraks",
+"kontuzija pluća",
+"torakotomija"
+],
+"ref": "ATLS 11th ed. 2025, EAST, WTA"
+},
+{
+"id": "147",
+"sp": "trauma",
+"t": "Trauma abdomena",
+"s": "Tupa ili penetrantna ozljeda abdomena",
+"sev": "max",
+"k": [
+[
+"FAST +",
+"uz šok: laparotomija"
+],
+[
+"CT",
+"samo ako je hemodinamski stabilan"
+],
+[
+"Znak sigurnosnog pojasa",
+"sumnjaj na ozljedu crijeva"
+]
+],
+"ask": [
+"FAST, ponovi ako se stanje promijeni",
+"CT s i.v. kontrastom ako je stabilan",
+"KKS, laktat, lipaza, jetreni nalazi, križna proba",
+"Urin i hCG"
+],
+"pearl": "Negativan FAST ne isključuje ozljedu crijeva, retroperitoneja ni ranu ozljedu parenhimnih organa.",
+"steps": [
+{
+"h": "Nestabilan: šok",
+"d": [
+"Traneksamična kiselina · 1 g i.v. u 100 ml fiziološke kroz 10 min",
+"Zatim traneksamična kiselina · 1 g i.v. u 500 ml fiziološke kroz 8 h"
+],
+"n": "Masivna transfuzija 1:1:1. Sistolički 80-90 mmHg ako nema ozljede glave."
+},
+{
+"h": "Nestabilan i FAST pozitivan",
+"d": [],
+"n": "Operacijska dvorana. Bez CT-a, bez daljnjih pretraga."
+},
+{
+"h": "Nestabilan i FAST negativan",
+"d": [],
+"n": "Traži u toraksu, zdjelici, dugim kostima. Ponovi FAST za nekoliko minuta."
+},
+{
+"h": "Penetrantna ozljeda ili sumnja na perforaciju",
+"d": [
+"Ceftriakson · 2 g i.v. kroz 30 min",
+"Metronidazol · 500 mg i.v. kroz 30 min"
+],
+"n": "Prije incizije. Prekini 24 h nakon operacije."
+},
+{
+"h": "Stabilna ozljeda parenhimnog organa",
+"d": [
+"Morfin · 0,05-0,1 mg/kg sporo i.v."
+],
+"n": "Prijem, ponavljani pregledi, hemoglobin svakih 6 h. Ekstravazacija kontrasta: angioembolizacija."
+}
+],
+"warn": [
+"Vaditi zabodeni predmet izvan operacijske dvorane",
+"Normalan prvi hemoglobin shvatiti kao da nema krvarenja",
+"Uskratiti analgeziju da se ne prikrije nalaz",
+"Otpustiti znak pojasa nakon jednog urednog CT-a bez promatranja"
+],
+"call": [
+"Peritonitis, evisceracija ili prostrijel kroz peritoneum → laparotomija",
+"Šok, a nema kirurga → odmah premjesti uz transfuziju"
+],
+"out": [
+"Ponavljani pregledi abdomena",
+"Ponovljeni hemoglobin i laktat",
+"Tetanus zaštićen",
+"Provjerena boja urina"
+],
+"kw": [
+"ruptura slezene",
+"laceracija jetre",
+"ubodna rana",
+"strijelna rana",
+"hemoperitoneum"
+],
+"ref": "ATLS 11th ed. 2025, WSES, EAST"
+},
+{
+"id": "148",
+"sp": "trauma",
+"t": "Nestabilni prijelom zdjelice",
+"s": "Visokoenergetska trauma, bol u zdjelici i šok",
+"sev": "max",
+"k": [
+[
+"Trohanteri",
+"visina pojasa, ne ilijačni grebeni"
+],
+[
+"Nekoliko litara",
+"može se skriti u retroperitoneju"
+],
+[
+"1 pregled",
+"nikad ne ljuljaj zdjelicu"
+]
+],
+"ask": [
+"RTG zdjelice u reanimaciji",
+"FAST: krvari li i abdomen?",
+"ABS, INR, fibrinogen, križna proba",
+"Perineum, rektum, rodnica, meatus: krv?"
+],
+"pearl": "Zatvori zdjelicu već na sumnju, prije RTG-a. Zdjelični pojas je prvi hemostatik.",
+"steps": [
+{
+"h": "Zatvori je",
+"d": [],
+"n": "Zdjelični pojas ili plahta preko velikih trohantera, koljena skupljena, stopala rotirana prema unutra."
+},
+{
+"h": "Krvarenje < 3 h",
+"d": [
+"Traneksamična kiselina · 1 g i.v. u 100 ml fiziološke kroz 10 min",
+"Zatim traneksamična kiselina · 1 g i.v. u 500 ml fiziološke kroz 8 h",
+"Kalcijev glukonat 10 % · 30 ml i.v. kroz 10 min"
+],
+"n": "Masivna transfuzija 1:1:1. Sistolički 80-90 mmHg ako nema ozljede glave."
+},
+{
+"h": "FAST pozitivan i nestabilan",
+"d": [],
+"n": "Laparotomija s preperitonealnom tamponadom i vanjskom fiksacijom."
+},
+{
+"h": "FAST negativan i nestabilan",
+"d": [],
+"n": "Preperitonealna tamponada ili angioembolizacija, što je brže."
+},
+{
+"h": "Otvoreni prijelom: rana perineuma, rektuma ili rodnice",
+"d": [
+"Ceftriakson · 2 g i.v. kroz 30 min",
+"Metronidazol · 500 mg i.v. kroz 30 min"
+],
+"n": "Tetanus. Rani pregled kirurga."
+},
+{
+"h": "Bol",
+"d": [
+"Ketamin · 0,1-0,3 mg/kg i.v. kroz 15 min",
+"Fentanil · 0,5-1 mcg/kg sporo i.v."
+]
+}
+],
+"warn": [
+"Pojas preko ilijačnih grebena: ne zatvara",
+"Ponavljana kompresija zdjelice: pokreće ugrušak",
+"Uretralni kateter uz krv na meatusu: prvo uretrografija",
+"Okretanje u osovini prije postavljanja pojasa"
+],
+"call": [
+"Svaka nestabilna zdjelica → ortoped, kirurg i intervencijski radiolog zajedno",
+"Nema angiografije ni tamponade → premjesti s postavljenim pojasom"
+],
+"out": [
+"Distalni pulsevi i osjet",
+"Koža ispod pojasa; skini unutar 24 h",
+"Ponovljeni laktat i hemoglobin",
+"Upisan vaginalni i rektalni pregled"
+],
+"kw": [
+"zdjelični prsten",
+"open book, otvorena knjiga",
+"zdjelični pojas",
+"retroperitonealni hematom"
+],
+"ref": "ATLS 11th ed. 2025, WSES 2017"
+},
+{
+"id": "149",
+"sp": "trauma",
+"t": "Ozljeda vratne kralježnice",
+"s": "Trauma vrata s boli, deficitom ili promijenjenom svijesti",
+"sev": "high",
+"k": [
+[
+"NEXUS 0/5",
+"bez snimanja ako je < 65 godina"
+],
+[
+"CT",
+"prva pretraga, ne RTG"
+],
+[
+"C3-C5",
+"ugrožena dijafragma"
+]
+],
+"ask": [
+"CT vrata kod bilo kojeg NEXUS kriterija ili dobi ≥ 65",
+"Motorička razina, senzorna razina, perianalni osjet",
+"Vitalni kapacitet i CO₂ kod deficita",
+"MR kod deficita ili ako ga CT ne objašnjava"
+],
+"pearl": "Hipotenzija s bradikardijom i toplom kožom upućuje na neurogeni šok, ali prvo isključi krvarenje.",
+"steps": [
+{
+"h": "NEXUS, svih pet odsutno",
+"d": [],
+"n": "Bolnost u medijalnoj liniji, žarišni deficit, promijenjena budnost, intoksikacija, bolna ozljeda koja odvlači pažnju. Sve odsutno i < 65 godina: isključi klinički."
+},
+{
+"h": "Ograniči pokrete",
+"d": [],
+"n": "Ovratnik, blokovi, ručna stabilizacija u osovini. Što prije s tvrde daske."
+},
+{
+"h": "Dišni put",
+"d": [
+"Ketamin · 1-2 mg/kg i.v.",
+"Rokuronij · 1,2 mg/kg i.v."
+],
+"n": "Intubiraj kod potpune ozljede iznad C5, vitalnog kapaciteta < 15 ml/kg ili porasta CO₂. Videolaringoskop."
+},
+{
+"h": "Neurogeni šok",
+"d": [
+"Noradrenalin · 0,05-0,5 mcg/kg/min i.v.",
+"Atropin · 1 mg i.v. svakih 3-5 min, maks. 3 mg"
+],
+"n": "Prvo tekućina 500-1000 ml. MAP ≥ 75-80 mmHg tijekom 3-7 dana, maks. 90-95. Noradrenalin: 8 mg u 250 ml glukoze 5 % (32 mcg/ml)."
+},
+{
+"h": "Bol",
+"d": [
+"Paracetamol · 1 g i.v. kroz 15 min svakih 6 h",
+"Morfin · 0,05-0,1 mg/kg sporo i.v."
+]
+}
+],
+"warn": [
+"Pripisati šok leđnoj moždini bez isključenja krvarenja",
+"Nasilno staviti ovratnik kod ankilozantnog spondilitisa: zadrži njihov položaj",
+"Visoke doze metilprednizolona: nisu rutina",
+"Samo RTG za isključenje ozljede kod odraslih"
+],
+"call": [
+"Prijelom, luksacija ili deficit → odmah spinalni kirurg; dekompresija najbolje < 24 h",
+"Razina C5 ili više → JIL"
+],
+"out": [
+"Ponovljen neurološki pregled s upisanim vremenom",
+"Urinarni kateter kod deficita",
+"Zaštićena mjesta pritiska",
+"Snimljen ostatak kralježnice"
+],
+"kw": [
+"prijelom vrata",
+"tetraplegija",
+"ovratnik",
+"neurogeni šok",
+"NEXUS"
+],
+"ref": "NEXUS, Canadian C-Spine Rule, AO Spine 2024"
+},
+{
+"id": "150",
+"sp": "trauma",
+"t": "Otvoreni prijelom",
+"s": "Prijelom koji komunicira s ranom",
+"sev": "high",
+"k": [
+[
+"< 1 h",
+"prva doza antibiotika"
+],
+[
+"< 24 h",
+"kirurški debridman"
+],
+[
+"2 g i.v.",
+"cefazolin; 3 g ako ≥ 120 kg"
+]
+],
+"ask": [
+"Pulsevi, osjet i pokreti prije i nakon repozicije",
+"RTG u dvije projekcije s oba zgloba",
+"Fotografiraj ranu, zatim je pokrij",
+"CT angiografija ako je puls nakon repozicije abnormalan"
+],
+"pearl": "Mala rana iznad prijeloma je otvoreni prijelom dok kirurg ne dokaže suprotno.",
+"steps": [
+{
+"h": "Odmah antibiotik",
+"d": [
+"Cefazolin · 2 g i.v. kroz 3-5 min svakih 8 h"
+],
+"n": "Teška alergija na penicilin ili cefalosporine: klindamicin 900 mg i.v. kroz 30 min svakih 8 h."
+},
+{
+"h": "Velika, zgnječena ili jako prljava: Gustilo III",
+"d": [
+"Ceftriakson · 2 g i.v. kroz 30 min svakih 24 h umjesto cefazolina",
+"ili dodaj Gentamicin · 5 mg/kg i.v. u 100 ml fiziološke kroz 30-60 min svakih 24 h"
+],
+"n": "Izbjegavaj gentamicin u šoku ili bubrežnom zatajenju."
+},
+{
+"h": "Zemlja, farma ili feces",
+"d": [
+"Dodaj Metronidazol · 500 mg i.v. kroz 30 min svakih 8 h"
+],
+"n": "Pokriva anaerobe uključujući Clostridium."
+},
+{
+"h": "Tetanus",
+"d": [
+"Cjepivo protiv tetanusa · 0,5 ml i.m. ako je ≥ 5 godina, < 3 doze ili nepoznato",
+"Imunoglobulin protiv tetanusa · 250 IJ i.m. ako je < 3 doze ili nepoznato"
+],
+"n": "Na različita mjesta."
+},
+{
+"h": "Analgezija, repozicija i pokrivanje",
+"d": [
+"Ketamin · 0,1-0,3 mg/kg i.v. kroz 15 min"
+],
+"n": "Ukloni grubu nečistoću, gaza natopljena fiziološkom, namjesti i imobiliziraj."
+}
+],
+"warn": [
+"Odgađati antibiotik zbog RTG-a",
+"Sondiranje ili ispiranje pod visokim tlakom na hitnoj",
+"Ponavljano otkrivanje rane",
+"Zatvoriti ranu na hitnoj"
+],
+"call": [
+"Svi → odmah ortoped",
+"Nema pulsa nakon namještanja ili kompartment sindrom → odmah operacijska dvorana"
+],
+"out": [
+"Upisan puls nakon imobilizacije",
+"Upisano vrijeme antibiotika",
+"Prekini 24 h nakon zatvaranja; tip III najdulje 72 h"
+],
+"kw": [
+"komplicirani prijelom",
+"Gustilo",
+"izložena kost",
+"tibija, potkoljenica"
+],
+"ref": "ACS TQIP Orthopaedic Trauma, AAOS 2022, BOAST 4"
+},
+{
+"id": "151",
+"sp": "trauma",
+"t": "Prijelom kuka kod starije osobe",
+"s": "Pad, bol u preponi, noga skraćena i rotirana prema van",
+"sev": "high",
+"k": [
+[
+"< 24-48 h",
+"operacija"
+],
+[
+"Živčani blok",
+"najbolji analgetik, štedi opioide"
+],
+[
+"2-10%",
+"ne vidi se na prvom RTG-u"
+]
+],
+"ask": [
+"RTG zdjelice AP i kuka u profilu; MR ili CT ako je negativan, a ne može hodati",
+"EKG, KKS, elektroliti, kreatinin, INR",
+"CK ako je dugo ležao na podu",
+"Zašto je pao? Sinkopa, sepsa, moždani udar"
+],
+"pearl": "Svaki sat u krevetu donosi delirij, pneumoniju i dekubitus. Korigiraj ono što je brzo; ne čekaj savršeno.",
+"steps": [
+{
+"h": "Bol pri dolasku",
+"d": [
+"Paracetamol · 1 g i.v. kroz 15 min svakih 6-8 h"
+],
+"n": "15 mg/kg ako < 50 kg. Maksimalno 3 g/dan kod krhkih."
+},
+{
+"h": "Blok fasciae iliacae ili femoralni blok",
+"d": [
+"Bupivakain 0,25 % · 30 ml (75 mg), maks. 2 mg/kg"
+],
+"n": "Pod UZV-om, aspiriraj svakih 5 ml. Ispod 40 kg smanji volumen. Lipidna emulzija 20 % pri ruci."
+},
+{
+"h": "I dalje boli",
+"d": [
+"Morfin · 1-2 mg i.v. svakih 5-10 min, titriraj"
+],
+"n": "Bubrežno zatajenje: fentanil 12,5-25 mcg i.v."
+},
+{
+"h": "Tekućina",
+"d": [
+"Ringerov laktat · 250-500 ml i.v. kroz 1-2 h"
+],
+"n": "Ponovno poslušaj pluća. Dalje prema unosu."
+},
+{
+"h": "Prije operacije",
+"d": [
+"Cefazolin · 2 g i.v. unutar 60 min prije incizije",
+"Enoksaparin · 40 mg s.c. svakih 24 h"
+],
+"n": "Enoksaparin ≥ 12 h prije spinalne. 30 mg ako je klirens < 30 ml/min."
+}
+],
+"warn": [
+"Poslati kući pacijenta koji ne može hodati uz uredan RTG",
+"NSAR kod krhkih ili bubrežnih pacijenata",
+"Odgađati operaciju zbog UZV-a srca koji ništa ne mijenja",
+"Benzodiazepini za agitaciju: više delirija"
+],
+"call": [
+"Svi → ortoped i gerijatar pri prijemu",
+"Uzima antikoagulans → danas dogovori reverziju ili termin s anesteziologom"
+],
+"out": [
+"Antidekubitalni madrac, pete odignute od kreveta",
+"Probir na delirij (4AT)",
+"Upisan zadnji unos na usta"
+],
+"kw": [
+"slomljen kuk",
+"vrat femura",
+"pad starije osobe",
+"fascia iliaca"
+],
+"ref": "AAOS 2021, NICE CG124"
+},
+{
+"id": "152",
+"sp": "trauma",
+"t": "Kompartment sindrom",
+"s": "Jaka bol u ekstremitetu nakon prijeloma, nagnječenja, gipsa ili reperfuzije",
+"sev": "max",
+"k": [
+[
+"≤ 30 mmHg",
+"dijastolički minus tlak u odjeljku"
+],
+[
+"Pasivno istezanje",
+"bol: najraniji znak"
+],
+[
+"< 6 h",
+"do fasciotomije"
+]
+],
+"ask": [
+"Klinička dijagnoza: bol nerazmjerna nalazu",
+"Tlak u odjeljku ako je sediran ili postoji dvojba",
+"CK, kalij, kreatinin, urin",
+"Vrijeme ozljede i početka"
+],
+"pearl": "Pulsevi su prisutni do vrlo kasno. Čekati svih pet P znači čekati nekrozu.",
+"steps": [
+{
+"h": "Oslobodi sve",
+"d": [],
+"n": "Raspori gips i podlogu do kože, skini zavoje. Ekstremitet u visini srca, ne povišen."
+},
+{
+"h": "Vrati perfuziju",
+"d": [
+"NaCl 0,9 % · 500 ml i.v. kroz 15-30 min"
+],
+"n": "Korigiraj hipotenziju: snižava perfuzijski tlak. Kisik."
+},
+{
+"h": "Bol",
+"d": [
+"Morfin · 0,05-0,1 mg/kg sporo i.v."
+],
+"n": "Sve veća potreba za opioidima je znak, ne smetnja."
+},
+{
+"h": "Nije bolje za 30 min ili delta ≤ 30 mmHg",
+"d": [],
+"n": "Fasciotomija svih odjeljaka. Delta = dijastolički tlak minus tlak u odjeljku."
+},
+{
+"h": "CK > 5000 U/L ili taman urin",
+"d": [
+"NaCl 0,9 % · početno 500-1000 ml/h i.v."
+],
+"n": "Cilj diureza 200-300 ml/h. Smanji ako nema diureze."
+},
+{
+"h": "K⁺ ≥ 6,5 mEq/L ili promjene na EKG-u",
+"d": [
+"Kalcijev glukonat 10 % · 30 ml i.v. kroz 5-10 min"
+],
+"n": "Zatim liječi kao hiperkalijemiju."
+}
+],
+"warn": [
+"Isključiti ga jer je puls prisutan",
+"Živčani blok bez upozorenja kirurgu: prikriva bol",
+"Led ili povišen položaj: slabija perfuzija",
+"Jedan normalan tlak uz trajne simptome"
+],
+"call": [
+"Već sama sumnja → odmah ortoped ili vaskularni kirurg uz krevet",
+"Dolazak > 24-48 h → odlučuje kirurg: fasciotomija može štetiti"
+],
+"out": [
+"Bol pri pasivnom istezanju upisana svakih sat vremena",
+"Osjet u prvom interdigitalnom prostoru",
+"CK i K⁺ svakih 6 h",
+"Natašte"
+],
+"kw": [
+"tijesan gips",
+"prijelom tibije",
+"crush ozljeda, nagnječenje",
+"fasciotomija",
+"rabdomioliza"
+],
+"ref": "BOAST 2016, AAOS 2018"
+},
+{
+"id": "153",
+"sp": "trauma",
+"t": "Luksacija ramena",
+"s": "Deformirano, bolno rame nakon pada ili konvulzija",
+"sev": "mod",
+"k": [
+[
+"95%",
+"su prednje"
+],
+[
+"N. axillaris",
+"ispitaj prije i poslije"
+],
+[
+"Znak žarulje",
+"stražnja: konvulzije, struja"
+]
+],
+"ask": [
+"RTG AP uz aksilarnu ili Y projekciju skapule",
+"Osjet iznad deltoida, radijalni puls",
+"Prva epizoda? Vrijeme od ozljede",
+"Prijelom vrata humerusa?"
+],
+"pearl": "Najbolja je tehnika ona spora: opušten pacijent, stalna trakcija, bez sile.",
+"steps": [
+{
+"h": "Analgezija",
+"d": [
+"Lidokain 1 % · 20 ml (200 mg) intraartikularno, maks. 4,5 mg/kg"
+],
+"n": "Lateralno, 2 cm ispod akromiona. Aspiriraj, injiciraj kroz 30 s, čekaj 15 min."
+},
+{
+"h": "Ako ne uspije: sedacija",
+"d": [
+"Propofol · 0,5-1 mg/kg i.v. kroz 1-2 min, zatim 0,25-0,5 mg/kg",
+"ili Ketamin · 1 mg/kg i.v. kroz 1-2 min"
+],
+"n": "Niža doza kod starijih. Monitor, kisik, kapnografija, drugi liječnik."
+},
+{
+"h": "Repozicija prednje",
+"d": [],
+"n": "Vanjska rotacija, Cunningham, manipulacija skapule ili trakcija-kontratrakcija."
+},
+{
+"h": "Repozicija stražnje",
+"d": [],
+"n": "S ortopedom: aksijalna trakcija i nježna vanjska rotacija."
+},
+{
+"h": "Poslije",
+"d": [
+"Ibuprofen · 400 mg p.o. svakih 8 h",
+"Paracetamol · 1 g p.o. svakih 6-8 h, maks. 4 g/dan"
+],
+"n": "Ortoza 1-3 tjedna, zatim fizikalna terapija."
+}
+],
+"warn": [
+"Repozicija uz prijelom vrata humerusa: pomiče ga",
+"Hipokratova ili Kocherova metoda na silu: prijelom, ozljeda živca",
+"Previdjeti stražnju luksaciju samo na AP snimci",
+"Ne upisati neurološki nalaz prije repozicije"
+],
+"call": [
+"Luksacijski prijelom, > 3 tjedna ili 2 neuspjela pokušaja → ortoped",
+"Nema pulsa ili hladna šaka → odmah vaskularni kirurg"
+],
+"out": [
+"RTG nakon repozicije",
+"Ponovljen osjet deltoida i puls",
+"Potpuno budan nakon sedacije",
+"Dob > 40: provjeri rotatornu manžetu za 1-2 tjedna"
+],
+"kw": [
+"iščašeno rame",
+"luksacija",
+"konvulzije",
+"Hill-Sachs",
+"Bankart"
+],
+"ref": "ACEP procedural sedation 2014, BESS/BOA"
+},
+{
+"id": "154",
+"sp": "trauma",
+"t": "Rane: šivanje, antibiotik i tetanus",
+"s": "Laceracije i ubodne rane",
+"sev": "mod",
+"k": [
+[
+"Bez antibiotika",
+"za jednostavne čiste rane"
+],
+[
+"≥ 5 godina",
+"prljava rana: cijepi"
+],
+[
+"250 IJ i.m.",
+"imunoglobulin protiv tetanusa"
+]
+],
+"ask": [
+"Mehanizam, vrijeme, strano tijelo, zanimanje, dominantna ruka",
+"Osjet, tetive i perfuzija prije anestezije",
+"RTG kod stakla, metala ili rane iznad zgloba",
+"Doze protiv tetanusa: koliko, kada"
+],
+"pearl": "Ispiranje sprječava više infekcija nego bilo koji antibiotik: 50-100 ml po cm. Može i voda iz slavine.",
+"steps": [
+{
+"h": "Anesteziraj",
+"d": [
+"Lidokain 1 % · maks. 4,5 mg/kg (300 mg)",
+"S adrenalinom · maks. 7 mg/kg (500 mg)"
+],
+"n": "1 % = 10 mg/ml. Infiltriraj polako, kroz rubove rane."
+},
+{
+"h": "Zatvori ili ostavi otvorenu",
+"d": [],
+"n": "Zatvori ako je čista i < 12-18 h; lice do 24 h. Ostavi otvorenu ako je inficirana, devitalizirana ili duboka ubodna."
+},
+{
+"h": "Antibiotik DA",
+"d": [
+"Cefaleksin · 500 mg p.o. svakih 6 h tijekom 3-5 dana"
+],
+"n": "Jaka kontaminacija, nagnječenje, izložena tetiva, zglob ili hrskavica, imunosupresija. Ugrizi: vidi protokol za ugrize. Inače NE."
+},
+{
+"h": "Tetanus, čista manja rana",
+"d": [
+"Cjepivo protiv tetanusa · 0,5 ml i.m. ako je ≥ 10 godina, < 3 doze ili nepoznato"
+],
+"n": "Bez imunoglobulina."
+},
+{
+"h": "Tetanus, prljava ili duboka rana",
+"d": [
+"Cjepivo protiv tetanusa · 0,5 ml i.m. ako je ≥ 5 godina, < 3 doze ili nepoznato",
+"Imunoglobulin protiv tetanusa · 250 IJ i.m. ako je < 3 doze ili nepoznato"
+],
+"n": "Na drugo mjesto od cjepiva."
+}
+],
+"warn": [
+"Ispitivati osjet nakon anestezije",
+"Previdjeti staklo: uvijek RTG",
+"Šivati iznad zgloba bez isključenja ulaska u zglob",
+"Antibiotik umjesto ispiranja"
+],
+"call": [
+"Tetiva, živac, zglob, žila, rub vjeđe → kirurg",
+"Ozljeda ubrizgavanjem pod visokim tlakom, i sasvim mala → odmah kirurg za šaku"
+],
+"out": [
+"Upisana funkcija",
+"Vađenje šavova: lice 5, vlasište 7-10, trup 10, udovi 10-14 dana",
+"Objašnjeni znakovi infekcije",
+"Ažurirana iskaznica cijepljenja"
+],
+"kw": [
+"posjekotina",
+"šavovi",
+"laceracija, razderotina",
+"cjepivo protiv tetanusa, Ana-Te",
+"ubod na čavao"
+],
+"ref": "CDC tetanus guidance, ACEP, WHO"
+},
+{
+"id": "155",
+"sp": "trauma",
+"t": "Ugrizi životinja i ljudi",
+"s": "Svako oštećenje kože zubima",
+"sev": "mod",
+"k": [
+[
+"875/125 mg",
+"amoksicilin-klavulanat"
+],
+[
+"20 IJ/kg",
+"imunoglobulin protiv bjesnoće"
+],
+[
+"15 min",
+"pranje vodom i sapunom"
+]
+],
+"ask": [
+"Životinja, vlasnik, cijepljenje, izazvan ili ne",
+"Zahvaćena šaka, zglob ili tetiva?",
+"RTG: ugrizi šake, mačji ugrizi, ostaci zuba",
+"Tetanus, slezena, imunosupresija, bolest jetre"
+],
+"pearl": "Posjekotina na zglobu šake nakon tučnjave je ljudski ugriz u zglob dok se ne dokaže suprotno.",
+"steps": [
+{
+"h": "Operi",
+"d": [
+"Povidon-jod · lokalno nakon pranja"
+],
+"n": "15 min, zatim ispiraj. Ukloni devitalizirano tkivo."
+},
+{
+"h": "Zatvoriti?",
+"d": [],
+"n": "Lice: da, nakon ispiranja. Šaka, ubodna, mačka, čovjek ili > 12 h: ostavi otvoreno."
+},
+{
+"h": "Antibiotik DA: mačka, čovjek, šaka, lice, ubodna, šivana, imunosupresija",
+"d": [
+"Amoksicilin-klavulanat · 875/125 mg p.o. svakih 12 h tijekom 3-5 dana"
+],
+"n": "Alergija: doksiciklin 100 mg svakih 12 h uz metronidazol 500 mg svakih 8 h p.o. Površinski ugriz psa: NE."
+},
+{
+"h": "Već inficirano ili duboko na šaci",
+"d": [
+"Ampicilin-sulbaktam · 3 g i.v. u 100 ml fiziološke kroz 30 min svakih 6 h"
+],
+"n": "Kultura i kirurško ispiranje."
+},
+{
+"h": "Rizik od bjesnoće",
+"d": [
+"Cjepivo protiv bjesnoće · 1 doza i.m. u deltoid dana 0, 3, 7, 14",
+"Imunoglobulin protiv bjesnoće · 20 IJ/kg u ranu i oko nje"
+],
+"n": "Konjski pripravak: 40 IJ/kg. Ne nakon 7. dana cijepljenja. Imunosuprimirani: i dan 28. Već cijepljen: dani 0 i 3, bez imunoglobulina."
+},
+{
+"h": "Tetanus",
+"d": [
+"Cjepivo protiv tetanusa · 0,5 ml i.m. ako je ≥ 5 godina, < 3 doze ili nepoznato"
+],
+"n": "< 3 doze ili nepoznato: dodaj imunoglobulin 250 IJ i.m."
+}
+],
+"warn": [
+"Samo cefaleksin: ne pokriva Pasteurellu ni Eikenellu",
+"Cjepivo protiv bjesnoće u stražnjicu",
+"Šišmiši: cijepi i bez vidljive rane",
+"Ljudski ugriz: ne procijeniti hepatitis B i HIV"
+],
+"call": [
+"Zglob, tetiva ili infekcija šake koja se širi → odmah kirurg za šaku",
+"Vrućica ili šok nakon ugriza psa, bez slezene → JIL"
+],
+"out": [
+"Kontrola za 24-48 h",
+"Životinja pod nadzorom 10 dana ako je pas ili mačka",
+"Upisani datumi cijepljenja"
+],
+"kw": [
+"ugriz psa",
+"ugriz mačke",
+"ugriz u tučnjavi",
+"bjesnoća",
+"udarac šakom u zube"
+],
+"ref": "IDSA 2014, CDC rabies PEP, WHO 2018"
+},
+{
+"id": "156",
+"sp": "trauma",
+"t": "Teške opekline",
+"s": "Opekline drugog ili trećeg stupnja ≥ 20 % površine tijela, ili dišnog puta",
+"sev": "max",
+"k": [
+[
+"2 ml/kg/%",
+"Ringer u 24 h"
+],
+[
+"8 h",
+"polovica, računa se od opekline"
+],
+[
+"0,5 ml/kg/h",
+"ciljna diureza"
+]
+],
+"ask": [
+"% opečeno: pravilo devetki, bez prvog stupnja",
+"Sat opekline, masa, zatvoren prostor",
+"ABS s karboksihemoglobinom, laktat",
+"CK, K⁺ i EKG kod strujnog udara"
+],
+"pearl": "Formula određuje samo početnu brzinu. Od prvog sata odlučuje diureza.",
+"steps": [
+{
+"h": "Dišni put i kisik",
+"d": [
+"Kisik · 100 % maskom s rezervoarom bez povratnog disanja"
+],
+"n": "Promuklost, stridor, opečena usta ili duboka opeklina lica: rano intubiraj, tubus ≥ 8 mm."
+},
+{
+"h": "Tekućina",
+"d": [
+"Ringerov laktat · 2 ml × kg × % opečeno i.v. u 24 h"
+],
+"n": "80 kg, 30 %: 4800 ml; 300 ml/h prvih 8 h. Struja visokog napona: 4 ml."
+},
+{
+"h": "Prilagođavaj svakih sat vremena",
+"d": [],
+"n": "Diureza 0,5 ml/kg/h (75-100 ml/h kod strujnog udara s tamnim urinom). Mijenjaj brzinu za 20-25 %."
+},
+{
+"h": "Dim uz komu, šok ili laktat ≥ 8-10 mmol/L",
+"d": [
+"Hidroksokobalamin · 5 g i.v. u 200 ml fiziološke kroz 15 min"
+],
+"n": "Cijanid. Može se ponoviti 5 g."
+},
+{
+"h": "Bol",
+"d": [
+"Morfin · 0,05-0,1 mg/kg sporo i.v., titriraj",
+"Ketamin · 0,1-0,3 mg/kg i.v. kroz 15 min"
+],
+"n": "Samo i.v., nikad i.m."
+},
+{
+"h": "Rana",
+"d": [
+"Cjepivo protiv tetanusa · 0,5 ml i.m. ako je ≥ 5 godina, < 3 doze ili nepoznato"
+],
+"n": "Hladi 20 min tekućom vodom unutar 3 h, zatim čisto i suho pokrij, utopli. < 3 doze ili nepoznato: dodaj imunoglobulin 250 IJ i.m."
+}
+],
+"warn": [
+"Profilaktički sistemski antibiotici: ne",
+"Led: produbljuje opeklinu, hipotermija",
+"Računati eritem: previše tekućine",
+"Normalan SpO₂ shvatiti kao da nema ugljikova monoksida"
+],
+"call": [
+"≥ 10 % djelomične debljine, bilo koja pune debljine, lice, šake, genitalije, zglobovi, inhalacija, struja, kemijska → centar za opekline",
+"Cirkumferentna bez pulsa ili s lošom ventilacijom → odmah esharotomija"
+],
+"out": [
+"Satna diureza na kateter",
+"Skinuti prstenje i odjeća",
+"Distalni pulsevi svakih sat vremena"
+],
+"kw": [
+"požar",
+"oparina",
+"Parkland",
+"inhalacija dima",
+"strujna opeklina"
+],
+"ref": "American Burn Association 2023, ABLS, ATLS 11th ed. 2025"
+},
+{
+"id": "157",
+"sp": "trauma",
+"t": "Toplinski udar",
+"s": "Središnja temperatura > 40 °C s promijenjenom svijesti",
+"sev": "max",
+"k": [
+[
+"> 40 °C",
+"rektalno, uz smetenost"
+],
+[
+"< 30 min",
+"do ispod 39 °C"
+],
+[
+"39 °C",
+"prekini aktivno hlađenje"
+]
+],
+"ask": [
+"Rektalna ili ezofagealna temperatura",
+"Glukoza, Na⁺, K⁺, ABS, laktat",
+"CK, kreatinin, jetreni nalazi, INR",
+"EKG; CT ili lumbalna punkcija ako nema oporavka"
+],
+"pearl": "Prvo hladi, tek onda prevozi i obrađuj. Znojenje ga ne isključuje.",
+"steps": [
+{
+"h": "Dišni put, glukoza, razodijevanje",
+"d": [
+"Ako je niska: Glukoza 50 % · 50 ml (25 g) i.v. kroz 3-5 min"
+],
+"n": "Intubiraj ako ne štiti dišni put: rokuronij, ne suksametonij, ako K⁺ ili CK mogu biti visoki."
+},
+{
+"h": "Hlađenje: mladi, napor",
+"d": [],
+"n": "Uranjanje do vrata u ledenu ili hladnu vodu, vodu miješaj."
+},
+{
+"h": "Hlađenje: stariji ili nema kade",
+"d": [],
+"n": "Prskanje mlakom vodom uz ventilatore, led na vrat, pazuha i prepone, mokre plahte često mijenjaj."
+},
+{
+"h": "Tekućina",
+"d": [
+"Ringerov laktat ili fiziološka · 500 ml i.v. kroz 15 min"
+],
+"n": "Ponovi prema odgovoru, obično 1-2 L u prvom satu. Manje kod starijih."
+},
+{
+"h": "Drhtanje, agitacija ili konvulzije",
+"d": [
+"Midazolam · 2-2,5 mg i.v. kroz 2 min, ponovi svakih 5 min",
+"Konvulzije: Lorazepam · 4 mg i.v. kroz 2 min"
+],
+"n": "Prati disanje."
+},
+{
+"h": "Na 39 °C",
+"d": [],
+"n": "Prekini, osuši, monitoriraj: mogući su i pretjerano hlađenje i ponovni porast."
+}
+],
+"warn": [
+"Paracetamol, ASK ili NSAR: ovdje beskorisni i toksični",
+"Dantrolen: ne preporučuje se",
+"Aksilarni ili ušni toplomjer: podcjenjuje",
+"Pripisati vrućicu toplini: pomisli na sepsu, serotoninski sindrom"
+],
+"call": [
+"Svi → JIL ili monitorirani krevet",
+"Porast INR-a, transaminaza, CK ili anurija → JIL i rani premještaj"
+],
+"out": [
+"Središnja temperatura svakih 5 min, zatim svakih sat vremena",
+"CK, jetreni nalazi i INR nakon 12-24 h",
+"Diureza > 0,5 ml/kg/h",
+"Popis lijekova: antikolinergici, diuretici"
+],
+"kw": [
+"hipertermija",
+"kolaps na vrućini",
+"toplinski val",
+"maraton",
+"pri naporu"
+],
+"ref": "SCCM 2025, Wilderness Medical Society 2024"
+}
+]

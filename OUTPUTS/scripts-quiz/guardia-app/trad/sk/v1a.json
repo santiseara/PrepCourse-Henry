@@ -1,0 +1,1928 @@
+[
+{
+"id": "001",
+"sp": "cardio",
+"t": "Prvých 10 minút pri bolesti na hrudníku",
+"s": "Kým nepoznáte príčinu: vylúčiť to, čo zabíja",
+"sev": "max",
+"k": [
+[
+"10 min",
+"do prečítania prvého EKG"
+],
+[
+"5 zabijakov",
+"infarkt, aorta, PE, PNO, pažerák"
+],
+[
+"HEART ≤ 3",
+"nízke riziko, ak je troponín negatívny"
+]
+],
+"ask": [
+"12-zvodové EKG do < 10 min; pri spodnom alebo nejasnom pridať V7-V9 a V3R-V4R",
+"Vysokosenzitívny troponín v čase 0 a o 1-3 h",
+"RTG hrudníka, TK na oboch rukách",
+"Krvný obraz, kreatinín, elektrolyty, glykémia",
+"Echo pri lôžku, ak je nestabilný"
+],
+"pearl": "Jedno normálne EKG nič nevylučuje: opakovať každých 15-30 min, kým trvá bolesť.",
+"steps": [
+{
+"h": "Monitor a i.v. prístup",
+"d": [
+"Kyslík len pri SpO₂ < 90 %"
+],
+"n": "Defibrilátor pri lôžku."
+},
+{
+"h": "AKS pravdepodobný, disekcia nepravdepodobná",
+"d": [
+"Aspirín · 162-325 mg rozhrýzť"
+],
+"n": "Vynechať len pri skutočnej alergii alebo veľkom krvácaní."
+},
+{
+"h": "Ischemická bolesť, STK ≥ 100",
+"d": [
+"Nitroglycerín · 0,4 mg s.l."
+],
+"n": "Každých 5 min, najviac 3 dávky."
+},
+{
+"h": "Bolesť pretrváva",
+"d": [
+"Morfín · 2-4 mg i.v. pomaly"
+],
+"n": "Opakovať každých 5-15 min. Môže spomaliť vstrebávanie perorálnych inhibítorov P2Y12."
+},
+{
+"h": "Elevácia ST?",
+"d": [],
+"n": "Prejsť na protokol STEMI; nečakať na troponín."
+}
+],
+"warn": [
+"Nitráty pri infarkte PK alebo po sildenafile či vardenafile < 24 h, tadalafile < 48 h: ťažká hypotenzia",
+"Antikoagulovať trhavú bolesť vyžarujúcu do chrbta pred vylúčením disekcie",
+"Úľava po nitroglyceríne alebo antacidách AKS nevylučuje",
+"Prepustiť s jedným včasným troponínom"
+],
+"call": [
+"Elevácia ST, šok alebo refraktérna bolesť → ihneď kardiológ a katetrizačná sála",
+"Podozrenie na disekciu → CT angiografia a chirurg"
+],
+"out": [
+"Druhé EKG porovnané s prvým",
+"Sériový troponín hotový",
+"Zapísané skóre HEART",
+"Skontrolované vitálne funkcie a bolesť"
+],
+"kw": [
+"bolesť na hrudníku",
+"angína pektoris",
+"tlak na hrudníku",
+"troponín",
+"Skóre HEART",
+"AKS"
+],
+"ref": "AHA/ACC 2021 Chest Pain, ESC 2023 ACS",
+"ecg": [
+[
+"Elevácia ST",
+"stemi"
+],
+[
+"Depresia ST",
+"stdep"
+],
+[
+"Normálne: zopakovať",
+"normal"
+]
+]
+},
+{
+"id": "002",
+"sp": "cardio",
+"t": "STEMI",
+"s": "Pretrvávajúca elevácia ST s ischemickými príznakmi",
+"sev": "max",
+"k": [
+[
+"≤ 90 min",
+"od prvého kontaktu po PCI"
+],
+[
+"≤ 120 min",
+"pri preklade na PCI"
+],
+[
+"< 30 min",
+"do trombolýzy, ak PCI mešká"
+]
+],
+"ask": [
+"12-zvodové EKG; pri spodnom V4R, V7-V9",
+"Troponín: nečakať naň",
+"Krvný obraz, kreatinín, koagulácia",
+"Kontraindikácie trombolýzy, čas začiatku"
+],
+"pearl": "Zadný infarkt: len depresia ST vo V1-V3. Natočiť V7-V9.",
+"steps": [
+{
+"h": "Antiagregancium hneď",
+"d": [
+"Aspirín · 162-325 mg rozhrýzť"
+],
+"n": "Potom 75-100 mg denne."
+},
+{
+"h": "PCI dostupná včas",
+"d": [
+"Tikagrelor · 180 mg p.o. alebo prasugrel · 60 mg p.o.",
+"Heparín · 70-100 IU/kg i.v. bolus"
+],
+"n": "Alebo klopidogrel 600 mg p.o. Bez prasugrelu po NCMP alebo TIA."
+},
+{
+"h": "PCI > 120 min a začiatok < 12 h: trombolýza",
+"d": [
+"Tenektepláza · i.v. bolus počas 5 s"
+],
+"n": "< 60 kg 30 mg · 60-69 kg 35 mg · 70-79 kg 40 mg · 80-89 kg 45 mg · ≥ 90 kg 50 mg. Od 75 rokov polovičná dávka. Alebo streptokináza 1,5 milióna IU i.v. počas 30-60 min."
+},
+{
+"h": "S trombolýzou",
+"d": [
+"Klopidogrel · 300 mg p.o.",
+"Enoxaparín · 30 mg i.v., potom 1 mg/kg s.c. každých 12 h"
+],
+"n": "Prvé 2 s.c. dávky max. 100 mg. Vek ≥ 75: klopidogrel 75 mg, bez i.v. enoxaparínu, 0,75 mg/kg s.c. (prvé 2 max. 75 mg). CLkr < 30: s.c. dávka každých 24 h."
+},
+{
+"h": "Statín",
+"d": [
+"Atorvastatín · 80 mg p.o."
+]
+}
+],
+"warn": [
+"Odkladať reperfúziu kvôli troponínu",
+"Nitráty pri infarkte pravej komory alebo STK < 90",
+"Trombolýza pri aktívnom krvácaní, možnej disekcii, akomkoľvek predchádzajúcom intrakraniálnom krvácaní alebo ischemickej NCMP < 3 mesiace (ESC: 6)",
+"I.v. betablokátor pri zlyhávaní alebo šoku"
+],
+"call": [
+"Každý STEMI → katetrizačná sála",
+"Po trombolýze → preklad; pokles ST < 50 % o 60-90 min → záchranná PCI"
+],
+"out": [
+"EKG 60-90 min po trombolýze",
+"Zapísané časy",
+"Nalepené elektródy",
+"Kontrola krvácania"
+],
+"kw": [
+"srdcový infarkt",
+"infarkt myokardu",
+"Elevácia ST",
+"trombolýza",
+"PCI"
+],
+"ref": "ACC/AHA 2025 ACS, ESC 2023 ACS",
+"ecg": [
+[
+"Elevácia ST",
+"stemi"
+],
+[
+"Zadný: V1-V3",
+"stdep"
+]
+]
+},
+{
+"id": "003",
+"sp": "cardio",
+"t": "NSTEMI a nestabilná angína",
+"s": "Ischemická bolesť bez pretrvávajúcej elevácie ST",
+"sev": "high",
+"k": [
+[
+"< 2 h",
+"koronarografia pri veľmi vysokom riziku"
+],
+[
+"< 24 h",
+"koronarografia pri vysokom riziku"
+],
+[
+"0 a 1-3 h",
+"sériový hs-troponín"
+]
+],
+"ask": [
+"12-zvodové EKG, opakovať pri bolesti",
+"Vysokosenzitívny troponín v čase 0 a o 1-3 h",
+"Kreatinín, krvný obraz, K⁺, glykémia",
+"Echo: kinetika stien a funkcia ĽK"
+],
+"pearl": "Depresia ST v ≥ 6 zvodoch plus elevácia ST v aVR svedčí pre postihnutie kmeňa alebo viacerých ciev.",
+"steps": [
+{
+"h": "Aspirín",
+"d": [
+"Aspirín · 162-325 mg rozhrýzť"
+],
+"n": "Potom 75-100 mg denne."
+},
+{
+"h": "Antikoagulovať: vybrať jeden",
+"d": [
+"Enoxaparín · 1 mg/kg s.c. každých 12 h",
+"Fondaparín · 2,5 mg s.c. denne",
+"Heparín · 60 IU/kg i.v. (max. 4000), potom 12 IU/kg/h (max. 1000/h)"
+],
+"n": "CLkr < 30: enoxaparín každých 24 h; bez fondaparínu pod 20 (ESC) alebo 30 (SPC v USA)."
+},
+{
+"h": "Druhé antiagregancium",
+"d": [
+"Tikagrelor · 180 mg p.o. alebo klopidogrel · 300-600 mg p.o."
+],
+"n": "Pri včasnej koronarografii načasovať s kardiológom. Prasugrel až po zistení anatómie."
+},
+{
+"h": "Bolesť trvá",
+"d": [
+"Nitroglycerín · 10 mcg/min i.v."
+],
+"n": "50 mg v 250 ml glukózy 5 % (200 mcg/ml): 3 ml/h. Zvyšovať o 5-10 mcg/min každých 5 min, max. 200 mcg/min; udržať STK ≥ 100."
+},
+{
+"h": "Bez zlyhávania, šoku alebo blokády",
+"d": [
+"Metoprololtartarát · 25 mg p.o.",
+"Atorvastatín · 80 mg p.o."
+]
+}
+],
+"warn": [
+"Dve antikoagulanciá alebo striedanie heparínu a enoxaparínu",
+"Fibrinolýza bez elevácie ST: kontraindikovaná",
+"Prehliadnuť za troponínom sepsu, PE, anémiu alebo tachyarytmiu"
+],
+"call": [
+"Refraktérna bolesť, šok, akútne srdcové zlyhávanie, KT/KF → koronarografia < 2 h",
+"Dynamické zmeny ST alebo potvrdený NSTEMI → kardiológ, < 24 h"
+],
+"out": [
+"Bez bolesti",
+"EKG zopakované bez bolesti",
+"Skontrolovaná renálna dávka",
+"Zapísané riziko krvácania"
+],
+"kw": [
+"NSTEMI",
+"nestabilná angína",
+"Depresia ST",
+"troponín",
+"AKS"
+],
+"ref": "ACC/AHA 2025 ACS, ESC 2023 ACS",
+"ecg": [
+[
+"Depresia ST",
+"stdep"
+]
+]
+},
+{
+"id": "004",
+"sp": "cardio",
+"t": "Infarkt pravej komory",
+"s": "Spodný STEMI s hypotenziou a čistými pľúcami",
+"sev": "max",
+"k": [
+[
+"V4R",
+"elevácia ST ≥ 1 mm"
+],
+[
+"Čisté pľúca",
+"so zvýšenou náplňou krčných žíl"
+],
+[
+"Bez nitrátov",
+"závislosť od preloadu"
+]
+],
+"ask": [
+"Pravostranné EKG (V3R-V4R) pri každom spodnom STEMI",
+"Echo pri lôžku: dilatovaná, hypokinetická PK; vylúčiť tamponádu",
+"Troponín, K⁺, Mg²⁺, kreatinín, laktát"
+],
+"pearl": "Elevácia ST väčšia v III než v II ukazuje na pravú koronárnu artériu a postihnutie PK.",
+"steps": [
+{
+"h": "Reperfúzia: toto je liečba",
+"d": [
+"Aspirín · 162-325 mg rozhrýzť"
+],
+"n": "Primárna PCI alebo trombolýza, ak PCI > 120 min. Rovnaké lieky ako pri STEMI."
+},
+{
+"h": "Hypotenzný, bez kongescie",
+"d": [
+"NaCl 0,9 % · 250 ml i.v. počas 10 min"
+],
+"n": "Opakovať raz či dvakrát, len ak sa TK zlepší. Ukončiť, ak stúpa náplň krčných žíl alebo sa PK dilatuje."
+},
+{
+"h": "Hypotenzia trvá",
+"d": [
+"Noradrenalín · 0,05-0,1 mcg/kg/min i.v."
+],
+"n": "8 mg v 250 ml glukózy 5 % (32 mcg/ml). Titrovať na MAP ≥ 65."
+},
+{
+"h": "Nízky výdaj trvá",
+"d": [
+"Dobutamín · 2,5 mcg/kg/min i.v."
+],
+"n": "250 mg v 250 ml glukózy 5 % (1 mg/ml). Do 10-20 mcg/kg/min."
+},
+{
+"h": "Bradykardia",
+"d": [
+"Atropín · 1 mg i.v."
+],
+"n": "Každých 3-5 min, max. 3 mg. Bez odpovede → stimulácia, ideálne s AV synchróniou."
+}
+],
+"warn": [
+"Nitroglycerín, morfín alebo diuretiká môžu spôsobiť kolaps",
+"Litre fyziologického roztoku: preplnená PK utláča ĽK",
+"Betablokátor pri hypotenzii alebo AV blokáde",
+"Vysoký PEEP: zvyšuje afterload PK"
+],
+"call": [
+"Každý prípad → ihneď katetrizačná sála",
+"Šok napriek jednému vazoaktívnemu lieku → JIS a centrum mechanickej podpory"
+],
+"out": [
+"Zapísaný V4R",
+"TK po každom boluse",
+"Rytmus: AV blokáda alebo FP?",
+"Diuréza a laktát"
+],
+"kw": [
+"spodný infarkt",
+"infarkt PK",
+"hypotenzia",
+"V4R",
+"naplnené krčné žily"
+],
+"ref": "ACC/AHA 2025 ACS, ESC 2023 ACS",
+"ecg": [
+[
+"Spodná elevácia ST",
+"stemi"
+],
+[
+"Často s AV blokádou",
+"avb3"
+]
+]
+},
+{
+"id": "005",
+"sp": "cardio",
+"t": "Akútna disekcia aorty",
+"s": "Náhla krutá bolesť hrudníka alebo chrbta, deficit pulzu alebo TK",
+"sev": "max",
+"k": [
+[
+"Frekvencia < 60",
+"prvý cieľ"
+],
+[
+"STK 100-120",
+"druhý cieľ"
+],
+[
+"Typ A",
+"ihneď operácia"
+]
+],
+"ask": [
+"CT angiografia celej aorty, podľa možnosti s EKG synchronizáciou",
+"TK na oboch rukách, pulzácie, neurologické vyšetrenie",
+"Echo pri lôžku: výpotok, aortálna regurgitácia, flap",
+"EKG, troponín, kreatinín, laktát, krížová skúška"
+],
+"pearl": "Najprv betablokátor, potom vazodilatancium. Opačné poradie zvyšuje strižné napätie v aorte.",
+"steps": [
+{
+"h": "Liečiť bolesť",
+"d": [
+"Fentanyl · 50-100 mcg i.v. pomaly"
+],
+"n": "Opakovať každých 5-10 min. Alebo morfín 2-4 mg i.v."
+},
+{
+"h": "Najprv znížiť frekvenciu",
+"d": [
+"Esmolol · 500 mcg/kg i.v. počas 1 min, potom 50 mcg/kg/min",
+"alebo Labetalol · 20 mg i.v. počas 2 min"
+],
+"n": "Esmolol 10 mg/ml, do 200-300 mcg/kg/min. Labetalol: 40-80 mg každých 10 min, max. 300 mg. Ani jeden: metoprolol 5 mg i.v. počas 2 min, najviac 3 dávky."
+},
+{
+"h": "Frekvencia < 60, ale STK > 120",
+"d": [
+"Nikardipín · 5 mg/h i.v."
+],
+"n": "25 mg v 250 ml (0,1 mg/ml). Zvyšovať o 2,5 mg/h každých 5-15 min, max. 15 mg/h. Alternatíva: nitroprusid 0,25-0,5 mcg/kg/min."
+},
+{
+"h": "Hypotenzný?",
+"d": [
+"Balansovaný kryštaloid · 250-500 ml i.v.",
+"Pri ruptúre krv"
+],
+"n": "Tamponáda, ruptúra, regurgitácia: operácia nepočká."
+}
+],
+"warn": [
+"Antiagreganciá, heparín alebo trombolýza pri domnelom infarkte",
+"Vazodilatancium bez kontroly frekvencie",
+"Normálny RTG hrudníka ju nevylučuje",
+"Merať len na ruke s nižším tlakom"
+],
+"call": [
+"Typ A → okamžite kardiochirurg, preklad bez odkladu",
+"Typ B s ischémiou, ruptúrou alebo refraktérnou bolesťou → cievny chirurg"
+],
+"out": [
+"Frekvencia a STK v cieli na ruke s vyšším tlakom",
+"Bolesť zvládnutá",
+"Znova skontrolované pulzácie a neurologický stav",
+"Skrížená krv"
+],
+"kw": [
+"trhavá bolesť",
+"bolesť chrbta",
+"deficit pulzu",
+"aorta",
+"typ A",
+"rozšírené mediastínum"
+],
+"ref": "ACC/AHA 2022 Aortic Disease, ESC 2024 Aortic Diseases"
+},
+{
+"id": "006",
+"sp": "cardio",
+"t": "Fibrilácia predsiení s rýchlou odpoveďou komôr",
+"s": "Nepravidelný úzky QRS, frekvencia komôr > 110",
+"sev": "high",
+"k": [
+[
+"< 110/min",
+"úvodný cieľ frekvencie"
+],
+[
+"≥ 200 J",
+"synchronizovane, ak je nestabilný"
+],
+[
+"24-48 h",
+"riziko trombu pred kardioverziou"
+]
+],
+"ask": [
+"12-zvodové EKG: šírka QRS, preexcitácia",
+"K⁺, Mg²⁺, kreatinín, krvný obraz, TSH",
+"Troponín pri podozrení na ischémiu",
+"Echo: EF ĽK pred diltiazemom"
+],
+"pearl": "Prečo je rýchla? Najprv liečiť sepsu, krvácanie, PE alebo hypoxiu.",
+"steps": [
+{
+"h": "Nestabilný?",
+"d": [
+"Synchronizovaná kardioverzia · ≥ 200 J bifázicky"
+],
+"n": "Šok, ischémia, pľúcny edém. Sedovať."
+},
+{
+"h": "Stabilný, bez srdcového zlyhávania",
+"d": [
+"Diltiazem · 0,25 mg/kg i.v. počas 2 min",
+"alebo Metoprolol · 5 mg i.v. počas 2 min"
+],
+"n": "Diltiazem: 0,35 mg/kg po 15 min. Metoprolol: každých 5 min, najviac 3 dávky."
+},
+{
+"h": "Srdcové zlyhávanie alebo nízka EF ĽK",
+"d": [
+"Digoxín · 0,25-0,5 mg i.v. počas 5 min",
+"alebo Amiodarón · 150 mg i.v. počas 10 min"
+],
+"n": "Amiodarón v 100 ml glukózy 5 %; môže kardiovertovať. Digoxín: potom 0,25 mg každých 6 h, max. 1,5 mg/24 h; menej u starších alebo pri zlyhaní obličiek."
+},
+{
+"h": "Upraviť elektrolyty",
+"d": [
+"K⁺ na ≥ 4 mEq/l",
+"Síran horečnatý · 2 g i.v. počas 15-20 min"
+],
+"n": "V 100 ml NaCl 0,9 %. Cieľ Mg²⁺ ≥ 2 mg/dl (0,8 mmol/l)."
+},
+{
+"h": "Antikoagulovať podľa skóre",
+"d": [
+"Apixabán · 5 mg p.o. každých 12 h",
+"alebo Enoxaparín · 1 mg/kg s.c. každých 12 h"
+],
+"n": "Podľa CHA₂DS₂-VASc. Apixabán 2,5 mg pri 2 z: vek ≥ 80, ≤ 60 kg, kreatinín ≥ 1,5 mg/dl (133 µmol/l). Enoxaparín raz denne pri CLkr < 30."
+}
+],
+"warn": [
+"Široký nepravidelný QRS = WPW: bez blokátorov AV uzla, bez amiodarónu",
+"Diltiazem alebo verapamil pri nízkej EF ĽK",
+"I.v. betablokátor plus i.v. blokátor kalciových kanálov: asystólia",
+"Neskorá kardioverzia (> 24-48 h) bez antikoagulácie alebo TEE"
+],
+"call": [
+"Nestabilná, preexcitovaná alebo nezvládnutá → kardiológ"
+],
+"out": [
+"Pokojová frekvencia < 110",
+"TK stabilný",
+"Rozhodnuté o antikoagulácii",
+"Liečený spúšťač"
+],
+"kw": [
+"FP",
+"palpitácie",
+"nepravidelný pulz",
+"fibrilácia",
+"rýchly tep"
+],
+"ref": "ACC/AHA/ACCP/HRS 2023 AF, ESC 2024 AF, AHA 2025",
+"ecg": [
+[
+"FP",
+"af"
+],
+[
+"Široká nepravidelná: WPW",
+"wpw"
+]
+]
+},
+{
+"id": "007",
+"sp": "cardio",
+"t": "Preexcitovaná fibrilácia predsiení (WPW)",
+"s": "Rýchly, nepravidelný, široký QRS meniaceho sa tvaru",
+"sev": "max",
+"k": [
+[
+"> 200/min",
+"typická frekvencia"
+],
+[
+"≥ 200 J",
+"synchronizovane, ak je nestabilný"
+],
+[
+"Bez AV blokátorov",
+"môžu vyvolať KF"
+]
+],
+"ask": [
+"12-zvodové EKG: nepravidelné RR, QRS sa mení z úderu na úder",
+"Staré EKG: krátke PR a delta vlna",
+"K⁺, Mg²⁺, kreatinín",
+"EKG po konverzii"
+],
+"pearl": "Rýchla + široká + nepravidelná = preexcitovaná FP, kým sa nedokáže opak. Pri pochybnosti kardiovertovať.",
+"steps": [
+{
+"h": "Nalepené defibrilačné elektródy",
+"d": [],
+"n": "Do niekoľkých sekúnd môže prejsť do KF."
+},
+{
+"h": "Nestabilný alebo akákoľvek pochybnosť",
+"d": [
+"Synchronizovaná kardioverzia · ≥ 200 J bifázicky"
+],
+"n": "Pri KF alebo ak prístroj nedokáže synchronizovať: nesynchronizovaný výboj."
+},
+{
+"h": "Pri vedomí sedovať",
+"d": [
+"Etomidát · 0,1-0,15 mg/kg i.v.",
+"alebo Midazolam · 1-2 mg i.v."
+],
+"n": "V šoku výboj neodkladať."
+},
+{
+"h": "Stabilný: vybrať jeden",
+"d": [
+"Prokaínamid · 20-50 mg/min i.v., max. 17 mg/kg",
+"alebo Ibutilid · 1 mg i.v. počas 10 min"
+],
+"n": "Prokaínamid 1 g v 100 ml NaCl 0,9 % (10 mg/ml): 2-5 ml/min. Zastaviť pri hypotenzii alebo rozšírení QRS > 50 %. Ibutilid < 60 kg: 0,01 mg/kg. Ani jeden nie je dostupný → elektrická kardioverzia."
+}
+],
+"warn": [
+"Adenozín, verapamil, diltiazem, betablokátory a digoxín môžu vyvolať KF",
+"I.v. amiodarón je tu tiež kontraindikovaný",
+"Považovať ju za KT a liečiť verapamilom",
+"Ibutilid alebo prokaínamid pri dlhom QT alebo nízkom K⁺/Mg²⁺"
+],
+"call": [
+"Každý prípad → kardiológ alebo elektrofyziológ: ablácia prídavnej dráhy",
+"KF alebo neúspešná kardioverzia → resuscitačný tím a JIS"
+],
+"out": [
+"EKG v sínusovom rytme: delta vlna?",
+"QTc a QRS po liekoch",
+"Monitor ≥ 4 h po ibutilide",
+"Poučený vyhýbať sa blokátorom AV uzla"
+],
+"kw": [
+"Wolff-Parkinson-White",
+"delta vlna",
+"prídavná dráha",
+"široká nepravidelná",
+"palpitácie"
+],
+"ref": "ACC/AHA/ACCP/HRS 2023 AF, AHA 2025",
+"ecg": [
+[
+"Preexcitovaná FP",
+"wpw"
+]
+]
+},
+{
+"id": "008",
+"sp": "cardio",
+"t": "Flutter predsiení",
+"s": "Pravidelná tachykardia okolo 150 s pílovitými vlnami",
+"sev": "high",
+"k": [
+[
+"150/min",
+"myslieť na flutter 2:1"
+],
+[
+"200 J",
+"synchronizovaná kardioverzia"
+],
+[
+"Ako pri FP",
+"prevencia NCMP"
+]
+],
+"ask": [
+"12-zvodové EKG: zvody II, III, aVF a V1",
+"K⁺, Mg²⁺, kreatinín, TSH",
+"Echo: EF ĽK",
+"PE, sepsa, CHOCHP, ischémia?"
+],
+"pearl": "Stála frekvencia 150 je flutter, kým sa nedokáže opak. Adenozín ho odhalí, ale neukončí.",
+"steps": [
+{
+"h": "Nestabilný?",
+"d": [
+"Synchronizovaná kardioverzia · 200 J bifázicky"
+],
+"n": "Pri neúspechu energiu zvýšiť."
+},
+{
+"h": "Stabilný, bez srdcového zlyhávania: spomaliť",
+"d": [
+"Diltiazem · 0,25 mg/kg i.v. počas 2 min",
+"alebo Metoprolol · 5 mg i.v. počas 2 min"
+],
+"n": "Diltiazem: 0,35 mg/kg po 15 min. Metoprolol: každých 5 min, najviac 3 dávky."
+},
+{
+"h": "Srdcové zlyhávanie alebo nízka EF ĽK",
+"d": [
+"Amiodarón · 150 mg i.v. počas 10 min"
+],
+"n": "V 100 ml glukózy 5 %. Môže kardiovertovať: overiť riziko trombu."
+},
+{
+"h": "Kontrola rytmu, riziko trombu vylúčené",
+"d": [
+"Synchronizovaná kardioverzia",
+"alebo Ibutilid · 1 mg i.v. počas 10 min"
+],
+"n": "< 60 kg: 0,01 mg/kg. Raz opakovať po 10 min. Najprv upraviť K⁺ a Mg²⁺; nie pri dlhom QTc alebo nízkej EF ĽK."
+},
+{
+"h": "Antikoagulovať ako pri FP",
+"d": [
+"Apixabán · 5 mg p.o. každých 12 h",
+"alebo Enoxaparín · 1 mg/kg s.c. každých 12 h"
+],
+"n": "Podľa CHA₂DS₂-VASc; pokračovať ≥ 4 týždne po kardioverzii."
+}
+],
+"warn": [
+"Označiť flutter 2:1 za sínusovú tachykardiu",
+"Samotný flekainid alebo propafenón: prevod 1:1 s frekvenciou > 200",
+"Kardioverzia po 24-48 h bez antikoagulácie alebo TEE",
+"Diltiazem pri nízkej EF ĽK"
+],
+"call": [
+"Nestabilita alebo prevod 1:1 → kardioverzia, kardiológ",
+"Prvá epizóda → elektrofyziológ"
+],
+"out": [
+"Zopakovať EKG",
+"Frekvencia < 110 v pokoji",
+"Rozhodnuté o antikoagulácii",
+"QTc sledované ≥ 4 h po ibutilide"
+],
+"kw": [
+"flutter",
+"pílovité vlny",
+"frekvencia 150",
+"palpitácie",
+"blokáda 2:1"
+],
+"ref": "ACC/AHA/ACCP/HRS 2023 AF, AHA 2025",
+"ecg": [
+[
+"Flutter",
+"flutter"
+]
+]
+},
+{
+"id": "009",
+"sp": "cardio",
+"t": "Supraventrikulárna tachykardia (úzka, pravidelná)",
+"s": "Pravidelný úzky QRS, zvyčajne 150-220/min",
+"sev": "high",
+"k": [
+[
+"15 s",
+"tlačiť, potom zdvihnúť nohy"
+],
+[
+"6 → 12 → 12 mg",
+"postupnosť adenozínu"
+],
+[
+"100 J",
+"synchronizovane, ak je nestabilný"
+]
+],
+"ask": [
+"12-zvodové EKG pred konverziou a po nej",
+"Dlhý záznam rytmu počas adenozínu",
+"K⁺ a Mg²⁺ pri recidíve",
+"Troponín len pri ischemickej bolesti alebo rizikových faktoroch"
+],
+"pearl": "Depresia ST je pri SVT častá: ischémiu hodnotiť po konverzii.",
+"steps": [
+{
+"h": "Nestabilný?",
+"d": [
+"Synchronizovaná kardioverzia · 100 J bifázicky"
+],
+"n": "Počas prípravy je adenozín prijateľný."
+},
+{
+"h": "Modifikovaný Valsalvov manéver",
+"d": [],
+"n": "V polosede fúkať 15 s tlakom 40 mmHg, potom ľahnúť a zdvihnúť nohy na 45° počas 15 s. Raz opakovať."
+},
+{
+"h": "Adenozín",
+"d": [
+"Adenozín · 6 mg i.v. rýchlo",
+"potom 12 mg, potom 12 mg"
+],
+"n": "Veľká proximálna žila, preplach 20 ml fyziologického roztoku. Medzi dávkami čakať 1-2 min. Začať 3 mg pri centrálnom katétri, transplantovanom srdci, dipyridamole alebo karbamazepíne."
+},
+{
+"h": "Zlyhá alebo sa vráti",
+"d": [
+"Verapamil · 5 mg i.v. počas 2 min",
+"alebo Diltiazem · 0,25 mg/kg i.v. počas 2 min",
+"alebo Metoprolol · 5 mg i.v. počas 2 min"
+],
+"n": "Verapamil: u starších počas 3 min; 5-10 mg po 15-30 min, max. 20 mg."
+},
+{
+"h": "SVT trvá",
+"d": [
+"Synchronizovaná kardioverzia · 100 J bifázicky"
+],
+"n": "S procedurálnou sedáciou."
+}
+],
+"warn": [
+"Verapamil alebo diltiazem pri širokom QRS, hypotenzii alebo nízkej EF ĽK",
+"Adenozín pri aktívnej astme alebo nepravidelnom širokom QRS",
+"Pomalé podanie adenozínu do ruky",
+"Označiť sínusovú tachykardiu za SVT: hľadať sepsu, krvácanie, PE"
+],
+"call": [
+"Preexcitácia, synkopa alebo refraktérna SVT → kardiológ"
+],
+"out": [
+"EKG v sínusovom rytme: delta vlna?",
+"Bez príznakov, TK normálny",
+"Pacient naučený modifikovaný Valsalvov manéver",
+"Pri recidívach odoslať k elektrofyziológovi"
+],
+"kw": [
+"SVT",
+"AVNRT",
+"palpitácie",
+"adenozín",
+"Valsalva",
+"PSVT"
+],
+"ref": "ACC/AHA/HRS 2015 SVT, ESC 2019 SVT, AHA 2025",
+"ecg": [
+[
+"SVT",
+"svt"
+],
+[
+"Po konverzii",
+"normal"
+]
+]
+},
+{
+"id": "010",
+"sp": "cardio",
+"t": "Stabilná monomorfná komorová tachykardia",
+"s": "Pravidelný QRS ≥ 120 ms, s pulzom a TK",
+"sev": "max",
+"k": [
+[
+"≥ 120 ms",
+"pravidelný široký QRS"
+],
+[
+"100 J",
+"synchronizovaná kardioverzia"
+],
+[
+"Považovať za KT",
+"kým sa nedokáže opak"
+]
+],
+"ask": [
+"12-zvodové EKG, porovnať so starým",
+"K⁺, Mg²⁺, kreatinín, troponín",
+"Digoxín, antiarytmiká, tricyklické antidepresíva?",
+"Echo: EF ĽK a jazva"
+],
+"pearl": "Prekonaný infarkt plus široká pravidelná tachykardia je KT, aj keď pacient rozpráva.",
+"steps": [
+{
+"h": "Nalepené elektródy. Nestabilný?",
+"d": [
+"Synchronizovaná kardioverzia · 100 J bifázicky"
+],
+"n": "Potom zvyšovať. Bez pulzu → defibrilovať."
+},
+{
+"h": "Stabilný: vybrať jeden liek",
+"d": [
+"Prokaínamid · 20-50 mg/min i.v., max. 17 mg/kg",
+"alebo Amiodarón · 150 mg i.v. počas 10 min"
+],
+"n": "Prokaínamid 1 g v 100 ml NaCl 0,9 %; zastaviť pri hypotenzii alebo rozšírení QRS > 50 %; nie pri srdcovom zlyhávaní alebo dlhom QT. Amiodarón v 100 ml glukózy 5 %; možno opakovať."
+},
+{
+"h": "Po amiodaróne",
+"d": [
+"Amiodarón · 1 mg/min i.v. počas 6 h, potom 0,5 mg/min počas 18 h"
+],
+"n": "900 mg v 500 ml glukózy 5 % (1,8 mg/ml): 33 ml/h, potom 17 ml/h. Max. 2,2 g/24 h."
+},
+{
+"h": "Alternatíva",
+"d": [
+"Lidokaín · 1-1,5 mg/kg i.v."
+],
+"n": "Opakovať 0,5-0,75 mg/kg každých 5-10 min, max. 3 mg/kg."
+},
+{
+"h": "Jeden liek zlyhá",
+"d": [
+"Sedácia + synchronizovaná kardioverzia · 100 J"
+],
+"n": "Žiadne druhé antiarytmikum."
+},
+{
+"h": "Upraviť",
+"d": [
+"K⁺ na 4,5-5 mEq/l",
+"Síran horečnatý · 2 g i.v. počas 15 min"
+]
+}
+],
+"warn": [
+"Verapamil alebo diltiazem pri širokom QRS: kolaps",
+"Predpokladať SVT, lebo je pacient stabilný",
+"Viac antiarytmík naraz",
+"Prehliadnuť hyperkaliémiu alebo intoxikáciu tricyklickými antidepresívami"
+],
+"call": [
+"Každá KT → kardiológ a monitorované lôžko",
+"≥ 3 za 24 h → JIS, elektrická búrka"
+],
+"out": [
+"EKG v sínusovom rytme",
+"Znova skontrolované K⁺ a Mg²⁺",
+"Posúdená ischémia",
+"Skontrolovaný ICD"
+],
+"kw": [
+"KT",
+"široký QRS",
+"palpitácie",
+"tachykardia so širokými komplexmi"
+],
+"ref": "AHA 2025, ESC 2022 Ventricular Arrhythmias",
+"ecg": [
+[
+"Monomorfná KT",
+"vt"
+]
+]
+},
+{
+"id": "011",
+"sp": "cardio",
+"t": "Torsades de pointes",
+"s": "Polymorfná KT s dlhým QT",
+"sev": "max",
+"k": [
+[
+"QTc > 500 ms",
+"vysoké riziko"
+],
+[
+"2 g i.v.",
+"magnézium, aj pri normálnej hladine"
+],
+[
+"K⁺ 4,5-5",
+"mEq/l, cieľ"
+]
+],
+"ask": [
+"12-zvodové EKG v sínusovom rytme: QTc",
+"K⁺, Mg²⁺, Ca²⁺, kreatinín",
+"Zoznam liekov: antipsychotiká, makrolidy, chinolóny, metadón, antiarytmiká, ondansetrón",
+"Troponín"
+],
+"pearl": "Polymorfná KT s normálnym QT je zvyčajne ischémia: tento pacient potrebuje katetrizačnú sálu, nielen magnézium.",
+"steps": [
+{
+"h": "Bez pulzu alebo trvalo nestabilný",
+"d": [
+"Nesynchronizovaný výboj · 120-200 J bifázicky"
+],
+"n": "Dávka podľa prístroja alebo maximum. Bez pulzu → KPR."
+},
+{
+"h": "Magnézium všetkým",
+"d": [
+"Síran horečnatý · 2 g i.v. počas 10-15 min"
+],
+"n": "V 100 ml glukózy 5 %; pri zastavení obehu ako bolus. Možno raz opakovať. Potom 0,5-1 g/h; pri zlyhaní obličiek znížiť."
+},
+{
+"h": "Draslík",
+"d": [
+"Chlorid draselný · 10-20 mEq/h i.v."
+],
+"n": "Do periférnej žily zriediť na ≤ 40 mEq/l. Nad 10 mEq/h len s kontinuálnym EKG. Cieľ 4,5-5 mEq/l."
+},
+{
+"h": "Vracia sa pri bradykardii alebo pauzách",
+"d": [
+"Overdrive stimulácia · 90-110/min",
+"alebo Izoproterenol · 2-10 mcg/min i.v."
+],
+"n": "Izoproterenol 1 mg v 250 ml glukózy 5 % (4 mcg/ml): 30-150 ml/h. Nie pri vrodenom dlhom QT alebo ischémii."
+},
+{
+"h": "Vysadiť všetky lieky predlžujúce QT",
+"d": [],
+"n": "Vrátane ondansetrónu a haloperidolu."
+}
+],
+"warn": [
+"Amiodarón, prokaínamid alebo sotalol: ďalej predlžujú QT",
+"Čakať na výsledok magnézia",
+"Synchronizovaný režim: prístroj nemusí dať výboj",
+"Podať na nauzeu ondansetrón"
+],
+"call": [
+"Každý prípad → JIS alebo koronárna jednotka",
+"Recidivujúca alebo vrodený dlhý QT → kardiológ, stimulácia"
+],
+"out": [
+"QTc každých pár hodín, kým nie je < 500 ms",
+"K⁺ a Mg²⁺ o 2-4 h",
+"Reflexy a dýchanie pri magnéziu",
+"Zapísaný vyvolávajúci liek"
+],
+"kw": [
+"dlhý QT",
+"polymorfná KT",
+"synkopa",
+"magnézium",
+"krútiaci sa QRS"
+],
+"ref": "AHA 2025, ESC 2022 Ventricular Arrhythmias",
+"ecg": [
+[
+"Torsades",
+"torsades"
+]
+]
+},
+{
+"id": "012",
+"sp": "cardio",
+"t": "Symptomatická bradykardia",
+"s": "Frekvencia < 50 s hypotenziou, šokom, synkopou alebo ischémiou",
+"sev": "max",
+"k": [
+[
+"< 50/min",
+"plus zlá perfúzia"
+],
+[
+"1 mg",
+"atropín i.v."
+],
+[
+"3 mg",
+"atropín, maximálna celková dávka"
+]
+],
+"ask": [
+"12-zvodové EKG: aký rytmus, aká blokáda?",
+"K⁺ a ABR hneď",
+"Kreatinín, glykémia, troponín, hladina digoxínu",
+"Lieky: betablokátor, blokátor kalciových kanálov, digoxín, klonidín"
+],
+"pearl": "Bradykardia plus široký QRS plus zlyhanie obličiek je hyperkaliémia: kalcium podať skôr, než odpovie laboratórium.",
+"steps": [
+{
+"h": "Dýchacie cesty, kyslík pri SpO₂ < 90 %, nalepené elektródy",
+"d": []
+},
+{
+"h": "Prvý liek",
+"d": [
+"Atropín · 1 mg i.v. bolus"
+],
+"n": "Každých 3-5 min, max. 3 mg."
+},
+{
+"h": "Bez odpovede: stimulovať",
+"d": [
+"Transkutánna stimulácia · 60-80/min"
+],
+"n": "Zvyšovať mA do zachytenia, potom o 5-10 mA viac. Overiť pulzom na a. femoralis alebo pletyzmografiou."
+},
+{
+"h": "Analgézia pri stimulácii",
+"d": [
+"Fentanyl · 25-50 mcg i.v.",
+"Midazolam · 1-2 mg i.v."
+],
+"n": "Len ak to TK dovolí."
+},
+{
+"h": "Alebo zatiaľ infúzia",
+"d": [
+"Adrenalín · 2-10 mcg/min i.v.",
+"alebo Dopamín · 5-20 mcg/kg/min i.v."
+],
+"n": "Adrenalín 4 mg v 250 ml glukózy 5 % (16 mcg/ml): 7,5-37,5 ml/h. Dopamín 400 mg v 250 ml (1,6 mg/ml): 70 kg = 13-53 ml/h."
+},
+{
+"h": "Liečiť príčinu",
+"d": [
+"Hyperkaliémia: kalciumglukonát 10 % · 30 ml i.v. počas 5-10 min",
+"Predávkovanie betablokátorom: glukagón · 5-10 mg i.v. počas 5 min"
+]
+}
+],
+"warn": [
+"Atropín < 0,5 mg môže srdce ešte spomaliť",
+"Elektrické impulzy bez pulzu nie sú zachytenie",
+"Atropín po transplantácii srdca: neúčinný, môže spôsobiť blokádu",
+"Odkladať v šoku stimuláciu a opakovať atropín"
+],
+"call": [
+"Bez odpovede na atropín alebo Mobitz II / kompletná blokáda → kardiológ, transvenózna stimulácia"
+],
+"out": [
+"Pulz zodpovedá monitoru",
+"Zlepšený TK a vedomie",
+"Videný výsledok K⁺",
+"Vyvolávajúci liek vysadený"
+],
+"kw": [
+"pomalý tep",
+"bradykardia",
+"synkopa",
+"kardiostimulácia",
+"atropín"
+],
+"ref": "AHA 2025, ACC/AHA/HRS 2018 Bradycardia",
+"ecg": [
+[
+"Sínusová bradykardia",
+"brady"
+],
+[
+"Kompletná blokáda",
+"avb3"
+]
+]
+},
+{
+"id": "013",
+"sp": "cardio",
+"t": "Kompletná AV blokáda",
+"s": "Vlny P a QRS navzájom nezávislé",
+"sev": "max",
+"k": [
+[
+"20-40/min",
+"široký náhradný rytmus"
+],
+[
+"40-60/min",
+"úzky náhradný rytmus"
+],
+[
+"Nalepené elektródy",
+"aj pri stabilnom"
+]
+],
+"ask": [
+"12-zvodové EKG: šírka náhradného QRS, ischémia",
+"K⁺, Mg²⁺, kreatinín, hladina digoxínu",
+"Troponín",
+"Echo; sérológia na boreliózu pri expozícii",
+"Lieky blokujúce AV uzol"
+],
+"pearl": "Široký náhradný rytmus je nespoľahlivý a na atropín reaguje zriedka: najprv pripraviť stimuláciu.",
+"steps": [
+{
+"h": "Nalepiť elektródy, vyskúšať zachytenie",
+"d": [],
+"n": "Zapísať prah, potom pri stabilnom nechať v pohotovosti."
+},
+{
+"h": "Nestabilný, úzky QRS",
+"d": [
+"Atropín · 1 mg i.v. bolus"
+],
+"n": "Každých 3-5 min, max. 3 mg. Pri širokom QRS naň nečakať."
+},
+{
+"h": "Nestabilný, široký QRS alebo bez odpovede",
+"d": [
+"Transkutánna stimulácia · 60-80/min"
+],
+"n": "Prah zachytenia + 5-10 mA. Analgézia: fentanyl 25-50 mcg i.v."
+},
+{
+"h": "Premostenie",
+"d": [
+"Adrenalín · 2-10 mcg/min i.v.",
+"alebo Izoproterenol · 2-10 mcg/min i.v."
+],
+"n": "Adrenalín 4 mg v 250 ml glukózy 5 % (16 mcg/ml): 7,5-37,5 ml/h. Izoproterenol 1 mg v 250 ml (4 mcg/ml): 30-150 ml/h; nie pri ischémii."
+},
+{
+"h": "Reverzibilná príčina",
+"d": [
+"Hyperkaliémia: kalciumglukonát 10 % · 30 ml i.v. počas 5-10 min",
+"Spodný infarkt: reperfúzia"
+]
+},
+{
+"h": "Definitívne",
+"d": [
+"Transvenózna stimulácia, pri ireverzibilnej trvalý kardiostimulátor"
+]
+}
+],
+"warn": [
+"Lidokaín alebo amiodarón pri komorovom náhradnom rytme: asystólia",
+"Veriť stabilnému TK pri širokom náhradnom rytme",
+"Preklad alebo cesta na zobrazenie bez monitora",
+"Predný infarkt s blokádou: rozsiahla nekróza, vysoká mortalita"
+],
+"call": [
+"Každá kompletná blokáda → kardiológ, monitorované lôžko",
+"Nestabilita alebo široký QRS → ihneď transvenózna stimulácia"
+],
+"out": [
+"Potvrdené mechanické zachytenie",
+"TK a stav vedomia",
+"Vysadené blokátory AV uzla",
+"Elektródy a stimulátor idú s pacientom"
+],
+"kw": [
+"blokáda tretieho stupňa",
+"srdcová blokáda",
+"Stokes-Adams",
+"synkopa",
+"bradykardia"
+],
+"ref": "ACC/AHA/HRS 2018 Bradycardia, ESC 2021 Pacing, AHA 2025",
+"ecg": [
+[
+"Kompletná AV blokáda",
+"avb3"
+]
+]
+},
+{
+"id": "014",
+"sp": "cardio",
+"t": "Akútny pľúcny edém",
+"s": "Náhla dýchavica, krepitácie, STK zvyčajne vysoký",
+"sev": "max",
+"k": [
+[
+"NIV včas",
+"znižuje počet intubácií"
+],
+[
+"STK > 110",
+"kľúčovým liekom sú nitráty"
+],
+[
+"100-150 ml/h",
+"diuréza v prvých 6 h"
+]
+],
+"ask": [
+"12-zvodové EKG: ischémia, arytmia",
+"USG pľúc (B línie) a echo",
+"BNP alebo NT-proBNP, troponín, K⁺, kreatinín",
+"ABR pri vyčerpaní alebo ospalosti",
+"RTG hrudníka"
+],
+"pearl": "STK > 160: problémom je afterload, nie objem. Vazodilatancium pred veľkými dávkami diuretika.",
+"steps": [
+{
+"h": "Posadiť, kyslík pri SpO₂ < 90 %",
+"d": [
+"CPAP · 5-10 cmH₂O",
+"alebo BiPAP · IPAP 10-15 / EPAP 5"
+],
+"n": "Pri dychovej frekvencii > 25 alebo SpO₂ < 90 %."
+},
+{
+"h": "STK > 110: vazodilatácia",
+"d": [
+"Nitroglycerín · 0,4 mg s.l. každých 5 min",
+"potom 10-20 mcg/min i.v."
+],
+"n": "50 mg v 250 ml glukózy 5 % (200 mcg/ml): 3-6 ml/h. Zdvojnásobiť každých 5 min, max. 200 mcg/min."
+},
+{
+"h": "Diuretikum",
+"d": [
+"Furosemid · 40 mg i.v."
+],
+"n": "Už ho užíva: 1-2-násobok dennej p.o. dávky i.v. Zdvojnásobiť o 2-6 h pri Na⁺ v moči < 50-70 mEq/l alebo diuréze < 100-150 ml/h."
+},
+{
+"h": "STK < 90",
+"d": [
+"Noradrenalín · 0,05-0,1 mcg/kg/min i.v."
+],
+"n": "8 mg v 250 ml glukózy 5 % (32 mcg/ml). Prejsť na kardiogénny šok."
+},
+{
+"h": "Príčina",
+"d": [],
+"n": "AKS, FP, zlyhanie chlopne, hypertenzia, vynechaná dialýza."
+}
+],
+"warn": [
+"Rutinný morfín: viac intubácií a úmrtí",
+"NIV pri vracaní, kóme alebo šoku",
+"Nitráty pri ťažkej aortálnej stenóze alebo po nedávnom sildenafile",
+"Nový betablokátor v akútnej fáze"
+],
+"call": [
+"Vyčerpanie, pH < 7,25 alebo zlyhanie NIV po 1 h → JIS, intubácia",
+"AKS alebo akútne zlyhanie chlopne → ihneď kardiológ"
+],
+"out": [
+"Dychová frekvencia a SpO₂ o 30-60 min",
+"Diuréza každú hodinu",
+"K⁺ a kreatinín o 6 h",
+"TK pri nitrátoch"
+],
+"kw": [
+"srdcové zlyhávanie",
+"dýchavica",
+"krepitácie",
+"ortopnoe",
+"bleskový edém"
+],
+"ref": "ESC 2021 Heart Failure, AHA/ACC/HFSA 2022"
+},
+{
+"id": "015",
+"sp": "cardio",
+"t": "Hypertenzná kríza s orgánovým poškodením",
+"s": "TK > 180/120 s akútnym orgánovým poškodením",
+"sev": "max",
+"k": [
+[
+"20-25%",
+"max. pokles MAP v prvej hodine"
+],
+[
+"160/100",
+"cieľ o 2-6 h"
+],
+[
+"Orgánové poškodenie",
+"ju definuje, nie číslo"
+]
+],
+"ask": [
+"Očné pozadie, neurologické vyšetrenie, TK na oboch rukách",
+"EKG, troponín, RTG hrudníka",
+"Kreatinín, K⁺, moč, krvný obraz s náterom",
+"CT hlavy pri neurologických príznakoch",
+"Tehotenský test"
+],
+"pearl": "Cieľ určuje orgán.",
+"steps": [
+{
+"h": "Monitorované lôžko, arteriálna kanyla",
+"d": []
+},
+{
+"h": "Infúzia prvej línie",
+"d": [
+"Nikardipín · 5 mg/h i.v."
+],
+"n": "25 mg v 250 ml (0,1 mg/ml): 50 ml/h. Zvyšovať o 2,5 mg/h každých 5-15 min, max. 15 mg/h."
+},
+{
+"h": "Alebo bolusy",
+"d": [
+"Labetalol · 20 mg i.v. počas 2 min",
+"alebo Urapidil · 12,5-25 mg i.v. pomaly"
+],
+"n": "Labetalol 40-80 mg každých 10 min, max. 300 mg. Urapidil: potom 5-40 mg/h."
+},
+{
+"h": "Pľúcny edém alebo AKS",
+"d": [
+"Nitroglycerín · 10-20 mcg/min i.v."
+],
+"n": "50 mg v 250 ml glukózy 5 %. Max. 200 mcg/min."
+},
+{
+"h": "Nič z toho nie je dostupné",
+"d": [
+"Nitroprusid · 0,25-0,5 mcg/kg/min i.v."
+],
+"n": "50 mg v 250 ml glukózy 5 % (200 mcg/ml), chrániť pred svetlom. Bežné max. 2; 10 mcg/kg/min najviac ≤ 10 min."
+},
+{
+"h": "Iné ciele",
+"d": [
+"Disekcia: najprv betablokátor, potom STK < 120 do 20 min",
+"Ťažká preeklampsia: < 160/110"
+],
+"n": "Krvácanie do mozgu: STK 130-150. Ischemická NCMP: liečiť len > 220/120 alebo > 185/110 pred trombolýzou."
+}
+],
+"warn": [
+"Normalizovať TK v prvej hodine: NCMP, infarkt, zlyhanie obličiek",
+"Sublingválny nifedipín: nepredvídateľný kolaps",
+"Labetalol pri astme, blokáde alebo akútnom srdcovom zlyhávaní",
+"Samotný betablokátor pri kokaíne alebo feochromocytóme"
+],
+"call": [
+"Každý prípad → JIS alebo jednotka intermediárnej starostlivosti",
+"Disekcia, krvácanie alebo eklampsia → ihneď príslušný špecialista"
+],
+"out": [
+"TK každých 5-15 min",
+"Zopakované neurologické vyšetrenie",
+"Diuréza",
+"P.o. lieky nasadené pred odvykaním od infúzie"
+],
+"kw": [
+"hypertenzná kríza",
+"encefalopatia",
+"vysoký tlak",
+"edém papily",
+"malígna hypertenzia"
+],
+"ref": "AHA/ACC 2025 High Blood Pressure, ESC 2024 Hypertension"
+},
+{
+"id": "016",
+"sp": "cardio",
+"t": "Výrazne zvýšený TK bez orgánového poškodenia",
+"s": "> 180/120, bez akútnych príznakov orgánového poškodenia",
+"sev": "mod",
+"k": [
+[
+"Bez i.v. liekov",
+"tu škodia"
+],
+[
+"30 min",
+"pokoj, potom znova zmerať"
+],
+[
+"1-7 dní",
+"ambulantná kontrola"
+]
+],
+"ask": [
+"TK zopakovať posediačky, správna manžeta, obe ruky",
+"Cielené vyšetrenie: neurológia, srdce, pľúca, očné pozadie",
+"EKG, kreatinín, K⁺, moč, ak je kontrola neistá",
+"Vynechané dávky, NSA, dekongestíva, stimulanciá, bolesť, plný mechúr"
+],
+"pearl": "Liečiť pacienta, nie číslo. Najčastejšou príčinou sú vynechané lieky.",
+"steps": [
+{
+"h": "Vylúčiť orgánové poškodenie",
+"d": [],
+"n": "Bolesť na hrudníku, dýchavica, neurologický deficit, strata zraku, akútne poškodenie obličiek. Čokoľvek z toho → hypertenzná kríza s orgánovým poškodením."
+},
+{
+"h": "Tichá miestnosť, liečiť bolesť a úzkosť",
+"d": [],
+"n": "Znova zmerať po 30 min."
+},
+{
+"h": "Vysadil lieky?",
+"d": [
+"Znova nasadiť obvyklé p.o. lieky"
+],
+"n": "Vysadenie klonidínu alebo betablokátora: nasadiť ten istý liek."
+},
+{
+"h": "Neliečený alebo nedostatočne liečený",
+"d": [
+"Amlodipín · 5-10 mg p.o. denne",
+"alebo Losartan · 50 mg p.o. denne"
+],
+"n": "Zvyčajne jeden dlhodobo pôsobiaci p.o. liek alebo kombinácia. Losartan: nie v gravidite alebo pri hyperkaliémii; K⁺ a kreatinín o 1-2 týždne."
+},
+{
+"h": "Prepustenie",
+"d": [],
+"n": "Na odchod domov netreba normálny TK. Doma merať dvakrát denne."
+}
+],
+"warn": [
+"Sublingválny nifedipín alebo kaptopril na rýchle zníženie čísla",
+"I.v. labetalol alebo hydralazín bez orgánového poškodenia",
+"Držať pacienta, kým TK nie je normálny",
+"Prehliadnuť graviditu alebo šestonedelie: ≥ 160/110 je urgentný stav"
+],
+"call": [
+"Akékoľvek orgánové poškodenie → hypertenzná kríza, monitorované lôžko",
+"Gravidná alebo < 6 týždňov po pôrode s ≥ 160/110 → ihneď pôrodník"
+],
+"out": [
+"Bez varovných príznakov",
+"Recept v ruke",
+"Termín kontroly do 1-7 dní",
+"Vysvetlené dôvody na návrat"
+],
+"kw": [
+"hypertenzná urgencia",
+"vysoký tlak",
+"asymptomatická hypertenzia",
+"bolesť hlavy"
+],
+"ref": "AHA/ACC 2025 High Blood Pressure, ESC 2024 Hypertension"
+},
+{
+"id": "017",
+"sp": "cardio",
+"t": "Akútna perikarditída",
+"s": "Pleurálna bolesť, ktorá sa zmierni v predklone",
+"sev": "mod",
+"k": [
+[
+"2 zo 4",
+"bolesť, trecí šelest, EKG, výpotok"
+],
+[
+"3 mesiace",
+"kolchicín"
+],
+[
+"> 38 °C",
+"znak vysokého rizika: prijať"
+]
+],
+"ask": [
+"EKG: difúzna elevácia ST, depresia PR",
+"Troponín: pri zvýšení myokarditída",
+"Echo: výpotok",
+"CRP, krvný obraz, kreatinín",
+"RTG hrudníka"
+],
+"pearl": "Elevácia ST s recipročnou depresiou mimo aVR a V1 je infarkt, nie perikarditída.",
+"steps": [
+{
+"h": "Vylúčiť infarkt, disekciu a tamponádu",
+"d": []
+},
+{
+"h": "Protizápalový liek: vybrať jeden",
+"d": [
+"Ibuprofén · 600 mg p.o. každých 8 h",
+"alebo Aspirín · 750-1000 mg p.o. každých 8 h"
+],
+"n": "1-2 týždne, kým nie je bez bolesti a CRP normálne, potom znižovať 2-4 týždne. Po infarkte: aspirín."
+},
+{
+"h": "Pridať kolchicín",
+"d": [
+"Kolchicín · 0,5 mg p.o. každých 12 h"
+],
+"n": "< 70 kg: 0,5 mg denne. 3 mesiace. Pri zlyhaní obličiek znížiť alebo nepodávať; nie s klaritromycínom."
+},
+{
+"h": "Chrániť žalúdok",
+"d": [
+"Omeprazol · 20 mg p.o. denne"
+]
+},
+{
+"h": "NSA kontraindikované alebo zlyhali",
+"d": [
+"Prednizón · 0,2-0,5 mg/kg p.o. denne"
+],
+"n": "Len po vylúčení infekcie; pomaly znižovať."
+},
+{
+"h": "Pokoj",
+"d": [],
+"n": "Bez športu, kým nie sú príznaky, CRP a EKG v norme."
+}
+],
+"warn": [
+"Najprv kortikoidy: viac recidív",
+"Fibrinolýza pri difúznej elevácii ST",
+"Ukončiť v prvý deň bez bolesti",
+"NSA pri zlyhaní obličiek, antikoagulácii alebo peptickom vrede"
+],
+"call": [
+"Horúčka > 38 °C, výpotok > 20 mm, subakútny začiatok, imunosupresia, trauma alebo antikoagulanciá → prijať",
+"Hypotenzia alebo zvýšená náplň krčných žíl → tamponáda, drenáž"
+],
+"out": [
+"Echo hotové",
+"Troponín negatívny",
+"Kontrola CRP o 1 týždeň",
+"Návrat pri dýchavici alebo synkope"
+],
+"kw": [
+"pleurálna bolesť na hrudníku",
+"perikardiálny trecí šelest",
+"difúzna elevácia ST",
+"depresia PR"
+],
+"ref": "ESC 2015 and 2025 Pericardial Diseases",
+"ecg": [
+[
+"Difúzna elevácia ST",
+"stemi"
+]
+]
+},
+{
+"id": "018",
+"sp": "cardio",
+"t": "Tamponáda srdca",
+"s": "Šok, zvýšená náplň krčných žíl, perikardiálny výpotok",
+"sev": "max",
+"k": [
+[
+"> 10 mmHg",
+"pulsus paradoxus"
+],
+[
+"20-50 ml",
+"odsatých môže obnoviť TK"
+],
+[
+"Drenovať",
+"jediná liečba"
+]
+],
+"ask": [
+"Echo pri lôžku: výpotok, diastolický kolaps PK, dilatovaná dolná dutá žila",
+"EKG: nízka voltáž, alternans",
+"RTG hrudníka",
+"Krvný obraz, koagulácia, krížová skúška, kreatinín",
+"Príčina: nádor, disekcia, trauma, urémia, antikoagulanciá"
+],
+"pearl": "Rozhoduje rýchlosť, nie veľkosť: 150 ml nahromadených rýchlo môže zabiť.",
+"steps": [
+{
+"h": "Udržať preload a frekvenciu",
+"d": [
+"NaCl 0,9 % · 250-500 ml i.v. počas 10-15 min"
+],
+"n": "Len pri hypotenzii. Kyslík, pohodlná poloha."
+},
+{
+"h": "Drenovať hneď",
+"d": [
+"Lidokaín 1 % · 5-10 ml s.c.",
+"Perikardiocentéza pod USG"
+],
+"n": "Najväčšia kapsa: apikálne alebo subxifoidálne, ihla 30-45° k ľavému ramenu. Ponechať pigtail katéter."
+},
+{
+"h": "Premostenie počas prípravy",
+"d": [
+"Noradrenalín · 0,05-0,1 mcg/kg/min i.v."
+],
+"n": "8 mg v 250 ml glukózy 5 % (32 mcg/ml). Obmedzený účinok."
+},
+{
+"h": "Trauma alebo disekcia",
+"d": [
+"Operácia"
+],
+"n": "Ihla len ako záchrana pri hroziacom zastavení obehu: odsať len toľko, aby sa obnovil pulz."
+},
+{
+"h": "Tekutina",
+"d": [],
+"n": "Počet buniek, kultivácia, cytológia, proteín, LDH, ADA/TBC."
+}
+],
+"warn": [
+"Intubácia a pozitívny tlak pred drenážou: zastavenie obehu",
+"Diuretiká alebo nitráty na naplnené krčné žily",
+"Čakať na celú triádu: hypotenzia, krčné žily a tlmené ozvy",
+"Odsať > 1 l naraz: dekompresný syndróm"
+],
+"call": [
+"Každý prípad → kardiológ a JIS",
+"Trauma, disekcia alebo hnisavá tekutina → ihneď kardiochirurg"
+],
+"out": [
+"Zlepšený TK a náplň krčných žíl",
+"Echo po drenáži",
+"RTG hrudníka: pneumotorax?",
+"Odpad z drénu každú hodinu"
+],
+"kw": [
+"perikardiálny výpotok",
+"Beckova trias",
+"pulsus paradoxus",
+"šok",
+"elektrický alternans"
+],
+"ref": "ESC 2015 and 2025 Pericardial Diseases"
+},
+{
+"id": "019",
+"sp": "cardio",
+"t": "Synkopa",
+"s": "Krátka strata vedomia s úplnou úpravou",
+"sev": "mod",
+"k": [
+[
+"EKG",
+"povinné u každého pacienta"
+],
+[
+"Pri námahe",
+"alebo poležiačky = kardiálna"
+],
+[
+"3 min",
+"test TK postojačky"
+]
+],
+"ask": [
+"12-zvodové EKG: blokáda, dlhý QT, Brugada, delta vlna, hypertrofia ĽK, ischémia",
+"TK poležiačky, potom postojačky v 1. a 3. min",
+"Glykémia, hemoglobín; tehotenský test",
+"Troponín alebo D-dimér len pri podozrení",
+"Echo pri šeleste alebo známom ochorení srdca"
+],
+"pearl": "Diagnózu určí anamnéza a EKG. Rutinné CT hlavy bez úrazu alebo deficitu nič neprináša.",
+"steps": [
+{
+"h": "Bola to naozaj synkopa?",
+"d": [],
+"n": "Dlhá zmätenosť alebo pohryznutie jazyka zboku → epileptický záchvat."
+},
+{
+"h": "Hľadať to, čo zabíja",
+"d": [],
+"n": "Arytmia, AKS, PE, disekcia, aortálna stenóza, krvácanie do GIT, ektopická gravidita, subarachnoidálne krvácanie."
+},
+{
+"h": "Vysoké riziko: prijať a monitorovať",
+"d": [],
+"n": "Pri námahe alebo poležiačky, palpitácie pred ňou, bez prodrómov, srdcové zlyhávanie, abnormálne EKG, STK < 90, náhle úmrtie v rodine < 40 r."
+},
+{
+"h": "Ortostatická, dehydratácia",
+"d": [
+"Balansovaný kryštaloid · 500-1000 ml i.v. počas 30-60 min"
+],
+"n": "Skontrolovať diuretiká, alfablokátory, nitráty."
+},
+{
+"h": "Reflexná a nízke riziko",
+"d": [],
+"n": "Vysvetliť; hydratácia, vyhýbať sa spúšťačom, pri nástupe prekrížiť nohy a napnúť svaly. Prepustiť."
+}
+],
+"warn": [
+"Prepustiť bez EKG",
+"Označiť ju za vazovagálnu u staršieho pacienta s úrazom a bez prodrómov",
+"Prehliadnuť krvácanie do GIT: pýtať sa na melénu, vyšetriť per rectum",
+"Krátke zášklby sú pri synkope časté a nie sú epilepsia"
+],
+"call": [
+"Synkopa pri námahe, vysokorizikové EKG alebo štrukturálne ochorenie → kardiológ, monitorované lôžko",
+"Kardiostimulátor alebo ICD → kontrola prístroja"
+],
+"out": [
+"EKG prečítané a podpísané",
+"Zapísaný ortostatický TK",
+"Zapísané Canadian Syncope Risk Score",
+"Poučený o vedení vozidla"
+],
+"kw": [
+"odpadnutie",
+"mdloba",
+"kolaps",
+"ortostatická hypotenzia",
+"vazovagálna"
+],
+"ref": "ESC 2018 Syncope, ACC/AHA/HRS 2017 Syncope",
+"ecg": [
+[
+"AV blokáda",
+"avb3"
+],
+[
+"Preexcitácia",
+"wpw"
+],
+[
+"Bradykardia",
+"brady"
+]
+]
+},
+{
+"id": "020",
+"sp": "cardio",
+"t": "Problém s kardiostimulátorom alebo ICD",
+"s": "Synkopa, bradykardia alebo výboje u pacienta s prístrojom",
+"sev": "high",
+"k": [
+[
+"≥ 3 za 24 h",
+"elektrická búrka"
+],
+[
+"Magnet na ICD",
+"zastaví výboje, nie stimuláciu"
+],
+[
+"≥ 8 cm",
+"elektródy od generátora"
+]
+],
+"ask": [
+"12-zvodové EKG: impulzy, zachytenie, snímanie",
+"Kontrola prístroja a preukaz pacienta",
+"K⁺, Mg²⁺, troponín, hladiny liekov",
+"RTG hrudníka: elektródy",
+"Pozrieť kapsu"
+],
+"pearl": "Magnet na kardiostimulátore = stimulácia pevnou frekvenciou. Magnet na ICD = žiadne výboje, stimulácia bez zmeny.",
+"steps": [
+{
+"h": "Zlyhanie stimulácie alebo zachytenia, nestabilný",
+"d": [
+"Atropín · 1 mg i.v.",
+"Transkutánna stimulácia · 60-80/min"
+],
+"n": "Upraviť K⁺ a acidózu. Alebo adrenalín 2-10 mcg/min i.v.: 4 mg v 250 ml (16 mcg/ml), 7,5-37,5 ml/h."
+},
+{
+"h": "Pauzy pri oversensingu",
+"d": [
+"Magnet na kardiostimulátor"
+],
+"n": "Vynúti stimuláciu pevnou frekvenciou."
+},
+{
+"h": "Výboje ICD bez KT/KF",
+"d": [
+"Magnet na ICD",
+"Midazolam · 1-2 mg i.v."
+],
+"n": "FP, SVT alebo zlomená elektróda. Najprv defibrilačné elektródy."
+},
+{
+"h": "Výboje ICD pri skutočnej KT/KF",
+"d": [
+"Amiodarón · 150 mg i.v. počas 10 min",
+"Propranolol · 40 mg p.o. každých 6 h",
+"Síran horečnatý · 2 g i.v. počas 15 min"
+],
+"n": "Amiodarón v 100 ml glukózy 5 %, potom 1 mg/min počas 6 h. V šoku bez betablokátora. Sedovať; upraviť K⁺."
+},
+{
+"h": "Tachykardia z kardiostimulátora",
+"d": [
+"Magnet"
+],
+"n": "Preruší nekonečnú slučku."
+}
+],
+"warn": [
+"Odopierať vonkajšiu defibriláciu",
+"Magnet pri skutočnej KT bez vonkajšieho defibrilátora",
+"Punkcia opuchnutej kapsy",
+"Amiodarón, ak je búrka torsades: použiť magnézium a stimuláciu"
+],
+"call": [
+"≥ 2 výboje, synkopa alebo zlyhanie stimulácie → ihneď kardiológ",
+"Infekcia kapsy alebo horúčka → hemokultúry, tím pre prístroje"
+],
+"out": [
+"Prístroj skontrolovaný",
+"Magnet odstránený, terapie znova zapnuté",
+"Upravené elektrolyty",
+"Jeden výboj a dobrý stav: kontrola do 24-48 h"
+],
+"kw": [
+"výboj ICD",
+"porucha prístroja",
+"elektrická búrka",
+"magnet",
+"zlyhanie zachytenia"
+],
+"ref": "ESC 2021 Pacing, ESC 2022 Ventricular Arrhythmias, AHA 2025",
+"ecg": [
+[
+"Zlyhanie stimulácie",
+"brady"
+],
+[
+"KT",
+"vt"
+]
+]
+}
+]

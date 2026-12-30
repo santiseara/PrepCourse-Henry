@@ -1,0 +1,662 @@
+9500	Wachten op het aantal neutrofielen
+9501	Geen pus en een schone foto sluiten infectie niet uit
+9502	MASCC < 21, hypotensie, nieuwe zuurstofbehoefte → opnemen; shock → IC
+9503	Allen → oncoloog of hematoloog
+9504	Tijd tot antibioticum opgeschreven
+9505	Volgende dosis voorgeschreven
+9506	Laag risico: telefoon, 1 uur van het ziekenhuis, controle binnen 24 uur
+9507	chemotherapie
+9508	neutropenie
+9509	leukemie
+9510	Verdenking infectieuze endocarditis
+9511	Koorts met kleplijden, prothese, device, intraveneus drugsgebruik of nieuwe souffle
+9512	3 kweken
+9513	vóór antibioticum indien stabiel
+9514	Koorts + CVA
+9515	Lange PR
+9516	aortawortelabces
+9517	Drie sets bloedkweken uit verschillende venen
+9518	ECG: vergelijk PR-interval
+9519	Echo hart: transthoracaal, dan transoesofageaal
+9520	Bloedbeeld, CRP, creatinine, urineonderzoek
+9521	Datum prothese, tandheelkundige ingreep, injectie
+9522	Stabiel: eerst kweken, antibioticum kan op het team wachten. Septisch of hartfalen: kweken, dan direct behandelen.
+9523	Natieve klep, of prothese ≥ 12 maanden
+9524	Dek S. aureus indien acuut of intraveneus drugsgebruik: vervang ceftriaxon door flucloxacilline 2 g i.v. elke 4 uur + gentamicine 3 mg/kg i.v. per dag.
+9525	Prothese < 12 maanden of zorggerelateerd
+9526	Vancomycine · 15 mg/kg i.v. elke 12 uur
+9527	Gentamicine · 3 mg/kg i.v. per dag
+9528	Rifampicine · 300 mg oraal of i.v. elke 8 uur
+9529	Rifampicine later starten, op advies van specialist.
+9530	Penicillineallergie, natieve klep
+9531	Dit betekent vroeg opereren.
+9532	CVA
+9533	CT-angiografie. Geen trombolyse; overweeg trombectomie.
+9534	Oraal antibioticum bij onverklaarde koorts bij een kleppatiënt: steriele kweken
+9535	Antistolling starten
+9536	Een negatieve transthoracale echo sluit het niet uit
+9537	Hartfalen, AV-blok, abces, embolieën of prothese → cardiothoracaal chirurg en IC
+9538	Allen → opnemen, endocarditisteam
+9539	Kweken gelabeld met tijd en plaats
+9540	ECG dagelijks
+9541	Creatinine en medicijnspiegels
+9542	endocarditis
+9543	souffle
+9544	kunstklep
+9545	embolie
+9546	koorts e.c.i.
+9547	Septische artritis
+9548	Acuut warm, gezwollen gewricht met bewegingsbeperking
+9549	Eerst puncteren
+9550	dan antibioticum
+9551	> 50.000/mm³
+9552	leukocyten: verdacht
+9553	Uren tellen
+9554	voor het kraakbeen
+9555	Gewrichtsvocht: Gram, kweek, celtelling, kristallen
+9556	Bloedbeeld, CRP, creatinine, urinezuur
+9557	Röntgenfoto; echo bij heup
+9558	Seksuele anamnese: testen van keel, urethra, cervix, rectum
+9559	Kristallen sluiten infectie niet uit: jicht en sepsis kunnen in één gewricht zitten.
+9560	Punctie door schone huid
+9561	Lidocaïne 1% · 2-5 ml alleen in de huid
+9562	Antistolling is geen beletsel.
+9563	Grampositief, of niets gezien
+9564	≤ 1 g/h. Gebied met weinig MRSA: cefazoline 2 g i.v. elke 8 uur of flucloxacilline 2 g i.v. elke 6 uur.
+9565	Oudere, immuungecompromitteerd of gramnegatief
+9566	Pseudomonasrisico: in plaats daarvan cefepim 2 g i.v. elke 8 uur.
+9567	Jong, pezen en pustels: gonokok
+9568	Ceftriaxon · 1 g i.v. per dag
+9569	Doxycycline · 100 mg oraal elke 12 uur, 7 dagen
+9570	Doxycycline als chlamydia niet is uitgesloten.
+9571	Draineer het gewricht
+9572	Orthopeed: herhaalde punctie, artroscopie of open. Heup: OK.
+9573	Morfine · 2-4 mg i.v., titreren
+9574	Antibioticum vóór punctie bij een stabiele patiënt
+9575	Een laag celgetal sluit het niet uit
+9576	Gewrichtsprothese: niet puncteren op de SEH, bel de orthopeed
+9577	Allen → nu orthopeed, opnemen
+9578	Sepsis → antibioticum niet uitstellen, IC
+9579	Vocht in het lab met kristalonderzoek aangevraagd
+9580	Gewricht gespalkt
+9581	warm gewricht
+9582	gezwollen knie
+9583	jicht
+9584	artritis
+9585	gonokok
+9586	Influenza en COVID-19 bij risicovolwassenen
+9587	Virale luchtweginfectie met risico door leeftijd, ziekte of zwangerschap
+9588	beste moment voor influenzamiddelen
+9589	≤ 5 dagen
+9590	oraal COVID-middel
+9591	SpO₂ < 94%
+9592	opnemen en behandelen
+9593	SpO₂ in rust en bij lopen
+9594	Test op influenza en SARS-CoV-2
+9595	Creatinine/eGFR
+9596	Alle huidige medicatie: interacties met ritonavir
+9597	X-thorax bij hypoxie of crepitaties
+9598	Hoog risico of opgenomen: oseltamivir bij verdenking, ook na 48 uur.
+9599	Oseltamivir · 75 mg oraal elke 12 uur, 5 dagen
+9600	Klaring 31-60: 30 mg elke 12 uur. Klaring 11-30: 30 mg per dag.
+9601	Influenza, poliklinisch, eenmalig
+9602	Baloxavir · 40 mg oraal; 80 mg bij ≥ 80 kg
+9603	Niet in de zwangerschap. Niet met zuivel of antacida.
+9604	COVID-19 hoog risico, niet hypoxisch, ≤ 5 dagen
+9605	Nirmatrelvir/ritonavir · 300/100 mg oraal elke 12 uur, 5 dagen
+9606	eGFR 30-59: 150/100 mg elke 12 uur. eGFR < 30: 300/100 mg eenmaal op dag 1, dan 150/100 mg per dag gedurende 4 dagen.
+9607	Interactie verhindert het, ≤ 7 dagen
+9608	Remdesivir · 200 mg i.v., dan 100 mg i.v. per dag gedurende 2 dagen
+9609	In 30-120 min.
+9610	COVID-19 met zuurstofbehoefte
+9611	Dexamethason · 6 mg oraal of i.v. per dag, tot 10 dagen
+9612	Streef-SpO₂ 92-96%.
+9613	Dexamethason bij COVID-19 zonder hypoxie: schadelijk
+9614	Nirmatrelvir/ritonavir met simvastatine, amiodaron, rivaroxaban, tacrolimus: controleer elk middel
+9615	Antibioticum zonder tekenen van bacteriële pneumonie
+9616	Tweede koortspiek na verbetering: stafylokokkenpneumonie
+9617	SpO₂ < 94%, ademfrequentie > 24, verwardheid → opnemen
+9618	Stijgende zuurstofbehoefte → IC
+9619	SpO₂ bij lopen vastgelegd
+9620	Dosis aan de nierfunctie aangepast
+9621	Terug bij kortademigheid, pijn op de borst, verwardheid
+9622	griep
+9623	COVID
+9624	oseltamivir
+9625	Paxlovid
+9626	Malaria met orgaanfalen of parasitemie > 10% (≥ 5% bij niet-immunen)
+9627	2,4 mg/kg
+9628	artesunaat i.v.
+9629	0, 12, 24 uur
+9630	eerste drie doses
+9631	nu controleren
+9632	Dikke druppel en uitstrijk met % parasitemie, sneltest
+9633	Glucose, bloedgas, lactaat
+9634	Bloedbeeld, creatinine, bilirubine
+9635	Zwangerschapstest, G6PD, gewicht, bezochte landen
+9636	Elke koorts na een tropenreis is malaria tot drie negatieve uitstrijken in 48-72 uur.
+9637	Zonder uitstel
+9638	Artesunaat · 2,4 mg/kg i.v. op 0, 12 en 24 uur, dan dagelijks
+9639	Langzame bolus in 1-2 min, vers opgelost. Minstens 24 uur, maximaal 7 dagen.
+9640	Geen artesunaat
+9641	Artemether · 3,2 mg/kg i.m., dan 1,6 mg/kg per dag
+9642	of kininedihydrochloride · 20 mg zout/kg i.v. in 4 uur, dan 10 mg zout/kg elke 8 uur
+9643	Kinine in glucose 5%, elke dosis in 4 uur, met ECG. Geen oplaaddosis bij recent kinine of mefloquine.
+9644	Dan glucose-infuus.
+9645	Shock of mogelijke sepsis
+9646	Parasitemie ≤ 1% en eet
+9647	Artemether-lumefantrine · 80/480 mg oraal
+9648	Start 8-24 uur na de laatste artesunaat: 0 en 8 uur, dan tweemaal daags. 3 dagen (WHO); falciparum 5 dagen, 10 doses (CDC 2026).
+9649	Op de soort wachten vóór de eerste dosis
+9650	Ruim vocht: longoedeem
+9651	Kinine i.v. inspuiten: fatale hypotensie en hypoglykemie
+9652	Allen → IC en infectioloog
+9653	Anurie of refractaire acidose → dialyse
+9654	Glucose elke 1-4 uur
+9655	Parasitemie elke 12 uur
+9656	Hb wekelijks gedurende 4 weken: late hemolyse
+9657	Primaquine bij vivax of ovale, na G6PD
+9658	malaria
+9659	reis
+9660	falciparum
+9661	Afrika
+9662	Trismus, rigiditeit en pijnlijke spasmen bij helder bewustzijn
+9663	Klinisch
+9664	geen test bevestigt het
+9665	500 IE i.m.
+9666	humaan immunoglobuline
+9667	laryngospasme is dodelijk
+9668	Wond of injectie, vaccinatiestatus
+9669	Bloedgas, CK, creatinine, K⁺
+9670	Calcium: sluit tetanie uit
+9671	Antipsychoticum of metoclopramide? Dystonie. Strychnine?
+9672	Helder bewustzijn met spasmen door geluid of aanraking: tetanus, geen epilepsie.
+9673	Stille donkere kamer; luchtweg paraat
+9674	Vroeg intuberen als spasmen de ademhaling raken; plan tracheostomie.
+9675	Neutraliseer de toxine
+9676	Humaan tetanusimmunoglobuline · 500 IE i.m., eenmalig
+9677	Vóór wondbehandeling. Niet beschikbaar: IVIG 200-400 mg/kg.
+9678	Spasmen onder controle
+9679	Diazepam · 5-10 mg langzaam i.v., herhalen op geleide van effect
+9680	of midazolam continu, getitreerd op de IC
+9681	Hoge dagdoses zijn gebruikelijk.
+9682	Autonome storm of aanhoudende spasmen
+9683	Magnesiumsulfaat · 5 g i.v. in 20 min, dan 2-3 g/h
+9684	Verlagen bij verdwenen kniepeesreflex of nierfalen.
+9685	Pak de bron aan
+9686	Metronidazol · 500 mg i.v. elke 6 uur, 7-10 dagen
+9687	Elk in 20-30 min. Dan ruim debrideren.
+9688	Vaccineren
+9689	Tetanustoxoïdvaccin · 0,5 ml i.m.
+9690	Op een andere plaats; de ziekte geeft geen immuniteit.
+9691	Alleen propranolol bij hypertensie: plotse dood
+9692	Magnesium met sedativa zonder luchtwegback-up
+9693	Debrideren vóór immunoglobuline
+9694	Trismus als tandprobleem ontslaan
+9695	Ineffectieve ventilatie → intuberen, verslappen met een niet-depolariserend middel
+9696	Reflexen en ademfrequentie elk uur
+9697	Bloeddruk continu
+9698	CK en K⁺ dagelijks
+9699	Vaccinatiereeks gepland
+9700	kaakklem
+9701	spasmen
+9702	opisthotonus
+9703	wond
+9704	Hiv-postexpositieprofylaxe
+9705	Mogelijke hiv-blootstelling minder dan 72 uur geleden
+9706	daarna geen effect
+9707	28 dagen
+9708	volledige kuur
+9709	Nu eerste dosis
+9710	vóór de labuitslagen
+9711	Soort blootstelling en tijdstip
+9712	Bron: status, virale load, behandeling
+9713	Hiv-antigeen/antistof-sneltest
+9714	Creatinine, leverenzymen, hepatitis B en C
+9715	Zwangerschapstest; syfilis, gonorroe, chlamydia bij seksueel contact
+9716	Geef de eerste dosis bij triage, papierwerk later.
+9717	Water en zeep; ogen of mond met water of fys. zout
+9718	Niet knijpen, geen chloor.
+9719	Is er een indicatie?
+9720	Ja: anaal, vaginaal, naald- of slijmvliescontact met bloed of genitaal vocht van een positieve of onbekende hoogrisicobron. Nee: urine, speeksel, intacte huid, of seksuele bron met niet-detecteerbare virale load.
+9721	Voorkeur, 28 dagen
+9722	Bictegravir/emtricitabine/tenofoviralafenamide · 50/200/25 mg oraal per dag
+9723	of dolutegravir · 50 mg oraal per dag + tenofovirdisoproxil/emtricitabine · 300/200 mg oraal per dag (300 mg fumaraat = 245 mg disoproxil)
+9724	Klaring < 50: vermijd volle dosis tenofovirdisoproxil. Klaring < 30: specialist.
+9725	Hepatitis B
+9726	Vaccin · 1 volwassen dosis i.m.
+9727	Indien niet immuun. Voeg hepatitis B-immunoglobuline 0,06 ml/kg i.m. toe bij positieve bron.
+9728	Seksueel geweld
+9729	Ceftriaxon · 500 mg i.m.
+9730	Metronidazol · 500 mg oraal elke 12 uur, 7 dagen
+9731	Plus noodanticonceptie.
+9732	Schema met twee middelen: gebruik er drie
+9733	Calcium, ijzer, antacida tegelijk: blokkeren de opname
+9734	Plots stoppen bij hepatitis B: opvlamming
+9735	Zwangerschap, nierziekte of bron met resistent virus → nu hiv-specialist
+9736	Eerste dosis ingenomen
+9737	Volledige 28 dagen meegegeven
+9738	Hiv-test na 4-6 en 12 weken
+9739	Bied daarna PrEP aan
+9740	prikaccident
+9741	seksueel geweld
+9742	hiv
+9743	PEP
+9744	blootstelling
+9745	condoom gescheurd
+9746	Hoge GI-bloeding, niet-variceus
+9747	Hematemesis of melaena zonder verdenking portale hypertensie
+9748	Hb < 7 g/dL
+9749	transfusie
+9750	endoscopie
+9751	Score 0-1
+9752	Glasgow-Blatchford: naar huis
+9753	Pols, bloeddruk, shockindex
+9754	Bloedbeeld, ureum, creatinine, stolling, lactaat
+9755	Bloedgroep en kruisproef
+9756	ECG boven 50 jaar of bij hartziekte
+9757	NSAID, aspirine, antistolling, leverziekte?
+9758	Een vroeg hemoglobine kan normaal zijn bij massale bloeding. Vertrouw op pols en lactaat.
+9759	Twee grote infusen, nuchter
+9760	Gebalanceerd kristalloïd · 500 ml i.v. bij hypotensie
+9761	Dan vroeg bloed, geen liters vocht.
+9762	Transfunderen
+9763	Erytrocyten · streef-Hb 7-9 g/dL
+9764	Hartziekte: grens 8 g/dL. Verbloeding: massale transfusie.
+9765	Zuurremming
+9766	Pantoprazol · 80 mg i.v. in 5 min
+9767	Dan 8 mg/h, of 40 mg i.v. elke 12 uur
+9768	80 mg in 100 ml NaCl 0,9% = 0,8 mg/ml, 10 ml/h.
+9769	Maak de maag leeg
+9770	Erytromycine · 250 mg i.v. in 20-30 min
+9771	30-120 min vóór endoscopie. Controleer QT.
+9772	Pauzeren. Alleen antagoneren bij levensgevaar. Trombocyten < 50.000/mm³ en bloeding: transfusie.
+9773	Endoscopie na resuscitatie
+9774	Binnen 24 uur; eerder als instabiel ondanks resuscitatie.
+9775	Tranexaminezuur: geen effect, meer trombose
+9776	Ontslag bij melaena omdat Hb normaal is
+9777	Endoscopie uitstellen voor een INR < 2,5
+9778	Aspirine voor secundaire preventie langer dan 3-5 dagen stoppen
+9779	Shock, aanhoudende hematemesis → IC, nu endoscopie, intuberen bij bedreigde luchtweg
+9780	Endoscopie faalt → interventieradioloog of chirurg
+9781	Eerdere aortaprothese → CT-angiografie, vaatchirurg
+9782	Hb elke 4-6 uur
+9783	Gekruiste eenheden beschikbaar
+9784	Plan bij recidiefbloeding opgeschreven
+9785	H. pylori-test aangevraagd
+9786	melaena
+9787	hematemesis
+9788	ulcus
+9789	zwarte ontlasting
+9790	NSAID
+9791	Varicesbloeding
+9792	Hoge GI-bloeding bij bekende of vermoede cirrose
+9793	Eerst medicatie
+9794	vóór endoscopie
+9795	≤ 12 uur
+9796	Hb 7-8 g/dL
+9797	niet overschrijden
+9798	Bloedbeeld, stolling, creatinine, Na⁺, bilirubine
+9799	Lactaat, bloedkweken
+9800	Ascites? Diagnostische punctie
+9801	Bewustzijn, Child-Pugh-score
+9802	Vasoactief middel en antibioticum al bij verdenking: beide verlagen de sterfte.
+9803	Intuberen bij massale hematemesis of sufheid.
+9804	Restrictieve transfusie
+9805	Streef 7-8. Kristalloïd 250-500 ml alleen bij hypotensie.
+9806	Vasoactief middel, één hiervan
+9807	Octreotide · 50 mcg i.v. bolus, dan 50 mcg/h
+9808	of terlipressine · 2 mg i.v. elke 4 uur (1 mg bij < 50 kg)
+9809	of somatostatine · 250 mcg i.v. bolus, dan 250 mcg/h
+9810	2-5 dagen. Octreotide 500 mcg in 250 ml = 25 ml/h.
+9811	Ceftriaxon · 1 g i.v. elke 24 uur, tot 7 dagen
+9812	Vóór endoscopie
+9813	30-120 min vooraf. Controleer QT.
+9814	Voorkom encefalopathie
+9815	Lactulose · 30 ml oraal of via sonde elke 6-8 uur
+9816	Streef 2-3 maal zachte ontlasting per dag.
+9817	Te veel transfunderen: verhoogt de portale druk, nieuwe bloeding
+9818	Plasma om de INR te corrigeren: zinloos en geeft volume
+9819	Terlipressine bij SpO₂ < 90%, coronaire of perifere ischemie: gecontra-indiceerd
+9820	Bètablokker tijdens actieve bloeding
+9821	Allen → IC en endoscopie
+9822	Onbeheersbaar → ballon ≤ 24 uur of oesofagusstent, dan TIPS
+9823	Child-Pugh C 10-13, of B > 7 met actieve bloeding → preventieve TIPS binnen 72 uur
+9824	SpO₂, ECG en Na⁺ bij terlipressine
+9825	Bètablokker gepland na dag 2-5
+9826	cirrose
+9827	varices
+9828	portale hypertensie
+9829	Lage GI-bloeding
+9830	Vers bloed of stolsels per anum
+9831	Shockindex ≥ 1
+9832	nu CT-angiografie
+9833	Oakland ≤ 8
+9834	veilig naar huis
+9835	1 op 7
+9836	bron is hoge GI
+9837	Rectaal toucher en proctoscopie
+9838	Bloedbeeld, creatinine, stolling, lactaat
+9839	NSAID, plaatjesremmer, antistolling?
+9840	Rood bloed met hypotensie: denk eerst aan een hoge bron en zoek die.
+9841	Vroeg erytrocyten
+9842	Dan CT-angiografie tijdens de bloeding, embolisatie indien positief.
+9843	Hartziekte: < 8 g/dL.
+9844	Verdenking hoge bron
+9845	Eerst gastroscopie.
+9846	Pauzeren. Levensbedreigend: antagoneren volgens het protocol antistolling antagoneren.
+9847	Stabiel, opgenomen: coloscopie
+9848	Macrogol · 4 L oraal in 3-4 uur
+9849	Niet met spoed: tijdens opname. Braakrisico: via sonde, hoofdeinde omhoog.
+9850	Oakland ≤ 8, bloeding gestopt
+9851	Naar huis; poliklinische coloscopie binnen 2 weken bij ouder dan 50 of alarmsignalen.
+9852	Hemorroïden de schuld geven zonder onderzoek
+9853	Tranexaminezuur: geen effect
+9854	NSAID's herstarten na divertikelbloeding
+9855	Disproportionele pijn plus bloed: ischemie, nu CT
+9856	Shockindex ≥ 1 of > 4 eenheden → IC en interventieradioloog
+9857	Aortaprothese → vaatchirurg
+9858	Embolisatie faalt → chirurg
+9859	Hb elke 6 uur
+9860	Ontlasting genoteerd
+9861	Aspirine voor secundaire preventie voortgezet
+9862	Datum herstart antistolling, meestal uiterlijk dag 7
+9863	rectaal bloedverlies
+9864	hematochezie
+9865	divertikels
+9866	aambeien
+9867	colitis
+9868	Acute pancreatitis
+9869	Epigastrische pijn met lipase ≥ 3 maal normaal
+9870	2 van 3
+9871	pijn, lipase × 3, beeldvorming
+9872	1,5 ml/kg/h
+9873	vocht, niet meer
+9874	beginnen met eten
+9875	Lipase (eenmaal: niet herhalen)
+9876	Leverenzymen, bilirubine, calcium, triglyceriden
+9877	Bloedbeeld, ureum, creatinine, bloedgas met lactaat
+9878	Echo galwegen
+9879	ECG; X-thorax
+9880	De ernst blijkt in 48 uur, niet uit de lipasewaarde. Let op ureum, hematocriet en ademhaling.
+9881	Vocht, matig
+9882	Ringerlactaat · 10 ml/kg i.v. in 2 uur bij dehydratie
+9883	Dan 1,5 ml/kg/h i.v.
+9884	Herbeoordelen na 12, 24, 48 uur. Stop bij overvulling.
+9885	Paracetamol · 1 g i.v. elke 6 uur
+9886	Morfine · 2-4 mg i.v. elke 5-10 min, titreren
+9887	Opioïden zijn hier veilig.
+9888	Ondansetron · 4 mg i.v. elke 8 uur
+9889	Vroeg voeden
+9890	Vetarm vast dieet op geleide van tolerantie. Lukt het niet op dag 3-5: maagsonde, niet parenteraal.
+9891	Cholangitis
+9892	ERCP binnen 24 uur.
+9893	Triglyceriden > 1000 mg/dL (11,3 mmol/L)
+9894	Kortwerkende insuline · 0,1 IE/kg/h i.v. + glucose 5-10%
+9895	Bij hyperglykemie of ernstig beeld. K⁺ en glucose elk uur.
+9896	Agressief hydreren: respiratoir falen zonder winst
+9897	Profylactische antibiotica, ook bij necrose
+9898	CT op dag 1 als de diagnose duidelijk is
+9899	Onderwandinfarct, ulcusperforatie, aneurysma missen
+9900	Orgaanfalen > 48 uur, SpO₂ < 90%, shock → IC
+9901	Galstenen → chirurg: cholecystectomie in dezelfde opname
+9902	Ureum, hematocriet, creatinine na 12-24 uur
+9903	SpO₂ elke 4 uur
+9904	Tromboseprofylaxe gestart
+9905	pijn in de maagstreek
+9906	lipase
+9907	Acute gastro-enteritis met dehydratie
+9908	Acute diarree en braken met vochtverlies
+9909	Eerst oraal
+9910	als slikken lukt
+9911	Bloed of koorts
+9912	kweek, geen loperamide
+9913	Weinig urine
+9914	matige dehydratie
+9915	Vitale functies, gewicht
+9916	K⁺, Na⁺, creatinine bij matig beeld of ouderen
+9917	Feceskweek/PCR bij bloed, koorts, > 7 dagen of uitbraak
+9918	Antibiotica in de laatste 3 maanden? C. difficile
+9919	Braken zonder diarree: obstructie, infarct, ketoacidose, zwangerschap?
+9920	ORS · 2-4 L in 4 uur in kleine slokjes
+9921	Dan 200-400 ml na elke dunne ontlasting.
+9922	Ondansetron · 4-8 mg oraal of 4 mg i.v. in 2-5 min
+9923	Oraal opnieuw proberen na 20-30 min.
+9924	Ernstig of shock
+9925	Ringerlactaat · 30 ml/kg i.v. in 30 min
+9926	Dan 70 ml/kg in 2,5 uur
+9927	Verlies als bij cholera. Ouderen of hartpatiënten: bolussen van 500 ml en herbeoordelen.
+9928	Kaliumchloride · 20-40 mEq oraal
+9929	Bij < 3,0: i.v., ≤ 10 mEq/h.
+9930	Waterig, geen koorts of bloed
+9931	Loperamide · 4 mg oraal, dan 2 mg na elke ontlasting
+9932	Maximaal 16 mg/dag, 2 dagen.
+9933	Dysenterie, of ernstige reizigersdiarree
+9934	Azitromycine · 1 g oraal eenmalig, of 500 mg per dag gedurende 3 dagen
+9935	Antibiotica of loperamide bij verdenking STEC (E. coli O157): hemolytisch-uremisch syndroom
+9936	Pijn bij ouderen gastro-enteritis noemen: ischemie
+9937	ACE-remmer, diureticum, metformine, SGLT2-remmer doorgeven tijdens dehydratie
+9938	Shock, verdubbeld creatinine, Na⁺ < 125 of kan niet drinken → opnemen
+9939	Plankharde of zeer pijnlijke buik → chirurg
+9940	Dronk ≥ 500 ml zonder braken
+9941	Heeft geplast
+9942	Terug bij bloed, flauwvallen, 8 uur geen urine
+9943	voedselvergiftiging
+9944	Clostridioides difficile-infectie
+9945	≥ 3 maal dunne ontlasting in 24 uur met positieve C. difficile-test
+9946	≥ 15.000/mm³
+9947	leukocyten: ernstig
+9948	> 1,5 mg/dL
+9949	creatinine: ernstig
+9950	Ileus, shock
+9951	fulminant
+9952	Toxine/PCR in feces: alleen ongevormde ontlasting, geen laxantia
+9953	Bloedbeeld, creatinine, lactaat, albumine
+9954	CT abdomen bij opgezette of pijnlijke buik
+9955	Antibiotica in de laatste 3 maanden, PPI
+9956	Zeer hoge leukocyten onder antibiotica: denk aan C. difficile, ook zonder diarree.
+9957	Stop zo mogelijk het veroorzakende antibioticum
+9958	Heroverweeg de PPI.
+9959	Eerste episode, ernstig of niet
+9960	Fidaxomicine · 200 mg oraal elke 12 uur, 10 dagen
+9961	of vancomycine · 125 mg oraal elke 6 uur, 10 dagen
+9962	Geen van beide beschikbaar, niet ernstig
+9963	Metronidazol · 500 mg oraal elke 8 uur, 10-14 dagen
+9964	Fulminant: hypotensie, ileus, megacolon
+9965	Vancomycine · 500 mg oraal of via sonde elke 6 uur
+9966	Metronidazol · 500 mg i.v. elke 8 uur
+9967	Ileus: voeg vancomycine 500 mg in 100 ml NaCl 0,9% rectaal elke 6 uur toe.
+9968	Recidief
+9969	of vancomycine in afbouwschema
+9970	Dan infectioloog: microbiotatherapie.
+9971	Dehydratie
+9972	Gebalanceerd kristalloïd · 500-1000 ml i.v.
+9973	Corrigeer K⁺ en Mg²⁺.
+9974	Vancomycine i.v.: bereikt het colon niet
+9975	Loperamide of opioïden bij ernstige ziekte: megacolon
+9976	Handalcohol doodt geen sporen: water en zeep
+9977	Hertesten op genezing
+9978	Fulminant, lactaat > 2,2 mmol/L of leukocyten > 50.000 → IC en chirurg
+9979	Colon > 6 cm of peritonitis → nu chirurg
+9980	Eenpersoonskamer, handschoenen en schort
+9981	Ontlasting tellen en buik onderzoeken, dagelijks
+9982	Creatinine na 24 uur
+9983	C. diff
+9984	antibiotica
+9985	megacolon
+9986	ziekenhuis
+9987	Spontane bacteriële peritonitis
+9988	Cirrose met ascites en enige verslechtering
+9989	≥ 250/mm³
+9990	neutrofielen in ascites
+9991	voorkomt nierfalen
+9992	Puncteer iedereen
+9993	die met ascites wordt opgenomen
+9994	Nu ascitespunctie: celtelling, kweek, albumine, eiwit
+9995	Vocht aan bed in bloedkweekflessen
+9996	Bloedkweken, creatinine, Na⁺, bilirubine
+9997	Bloedbeeld, stolling
+9998	Eén op drie heeft geen koorts of pijn. Verwardheid of een hoger creatinine kan het enige teken zijn.
+9999	Punctie vóór antibioticum, zelfde uur
+10000	Hoge INR of lage trombocyten zijn geen beletsel; plasma niet nodig.
+10001	Buiten het ziekenhuis opgelopen
+10002	Ceftriaxon · 2 g i.v. elke 24 uur
+10003	of cefotaxim · 2 g i.v. elke 8 uur
+10004	5-7 dagen.
+10005	Nosocomiaal, recent antibiotica of shock
+10006	Voeg vancomycine 25-30 mg/kg i.v. toe bij MRSA-risico.
+10007	Albumine 20% · 1,5 g/kg i.v. binnen 6 uur
+10008	Dag 3: 1 g/kg i.v.
+10009	70 kg: 105 g = 525 ml, dan 70 g. Langzaam; let op longoedeem.
+10010	Diuretica, NSAID's, ACE-remmer; bètablokker pauzeren bij systolisch < 90 mmHg.
+10011	Daarna: preventie
+10012	Ciprofloxacine · 500 mg oraal per dag
+10013	Langdurig, via hepatoloog.
+10014	Niet puncteren omdat de INR 2,5 is
+10015	Aminoglycoside: nierfalen
+10016	Meerdere bacteriën, glucose < 50 mg/dL of eiwit > 1 g/dL: perforatie, CT
+10017	Shock, stijgend creatinine, encefalopathie ≥ graad 3 → IC
+10018	Verdenking secundaire peritonitis → chirurg en CT
+10019	Eerste episode → evaluatie voor transplantatie
+10020	Punctie herhalen na 48 uur: neutrofielen ≥ 25% gedaald
+10021	Albumine dag 3 voorgeschreven
+10022	Lactulose bij encefalopathie
+10023	ascites
+10024	Hepatische encefalopathie
+10025	Cirrose met verwardheid, asterixis of coma
+10026	Zoek de uitlokker
+10027	9 van 10 hebben er een
+10028	2-3 maal ontlasting/dag
+10029	doel van lactulose
+10030	bescherm de luchtweg
+10031	Na⁺, K⁺, creatinine, bloedbeeld, stolling
+10032	Ascitespunctie bij ascites
+10033	Rectaal toucher: bloed, obstipatie
+10034	CT hersenen bij eerste episode, val, focaal teken of geen verbetering
+10035	Ammoniak stelt de diagnose niet; bij een normale waarde: zoek een andere oorzaak.
+10036	Graad 3-4 of braken: hoofd omhoog, overweeg intubatie.
+10037	Bloeding, infectie, obstipatie, sedativa, diuretica, laag K⁺ of Na⁺.
+10038	Lactulose · 30 ml (20 g) oraal elke 1-2 uur tot er ontlasting is
+10039	Dan 15-30 ml elke 8-12 uur
+10040	Kan niet slikken
+10041	Lactuloseklysma · 300 ml in 700 ml water, 30-60 min ophouden
+10042	Herhalen elke 4-6 uur. Of via maagsonde.
+10043	Tweede episode of trage respons
+10044	Voeg rifaximine toe · 550 mg oraal elke 12 uur
+10045	Of 400 mg elke 8 uur, volgens lokaal product.
+10046	Kaliumchloride · 40 mEq oraal
+10047	K⁺ bij < 3,5. Thiamine bij alcohol of ondervoeding.
+10048	Benzodiazepine tegen agitatie: coma; bij gevaar haloperidol 0,5-1 mg met QT-controle
+10049	Te veel lactulose: dehydratie, hypernatriëmie, verslechtering
+10050	Eiwitbeperking: schadelijk
+10051	De lever aannemen: subduraal hematoom, hypoglykemie, Wernicke, alcoholonttrekking
+10052	Graad 3-4 → IC
+10053	Geen verbetering in 24-48 uur → CT hersenen en heroverwegen
+10054	Recidiverend → hepatoloog, transplantatie
+10055	Ontlasting geteld
+10056	Oriëntatie en asterixis elke dienst
+10057	Na⁺ en K⁺ dagelijks
+10058	Familie kent het lactulosedoel; niet autorijden
+10059	asterixis
+10060	ammoniak
+10061	flapping tremor
+10062	Acuut leverfalen
+10063	Icterus, INR ≥ 1,5 en encefalopathie zonder eerdere cirrose
+10064	INR ≥ 1,5
+10065	plus enige verwardheid
+10066	Vroeg NAC
+10067	ook bij onbekende oorzaak
+10068	Transplantatie
+10069	bel vandaag
+10070	INR, glucose, bloedgas met lactaat, ammoniak
+10071	Leverenzymen, bilirubine, creatinine, fosfaat
+10072	Paracetamolspiegel, toxicologie, zwangerschapstest
+10073	Hepatitis A, B, E, HSV; auto-antistoffen, ceruloplasmine
+10074	Doppler-echo van de lever
+10075	De INR is je prognose: geen plasma tenzij bloeding.
+10076	150 mg/kg i.v. in 1 uur
+10077	Dan 50 mg/kg in 4 uur
+10078	Dan 100 mg/kg in 16 uur
+10079	In 200, 500 en 1000 ml glucose 5%. Maximumgewicht 110 kg. Laatste snelheid voortzetten tot INR < 2.
+10080	Streef 140-180 mg/dL (7,8-10 mmol/L). Elk uur controleren.
+10081	Encefalopathie graad 3-4: intuberen
+10082	NaCl 3% · om Na⁺ op 145-150 mEq/L te houden
+10083	Hoofdeinde op 30°, minimale prikkels.
+10084	Wijde pupil, strekkrampen
+10085	Mannitol 20% · 0,5-1 g/kg i.v. in 15-20 min
+10086	Bij osmolaliteit < 320 mOsm/kg en urineproductie.
+10087	Dan hydrocortison 50 mg elke 6 uur indien refractair.
+10088	Ammoniak > 150 micromol/L of anurie
+10089	Vroeg continue nierfunctievervangende therapie.
+10090	Profylactisch plasma: verhult de prognose
+10091	Sedativa bij vroege agitatie
+10092	Hypoglykemie missen: die keert terug
+10093	Allen → vandaag IC en transplantatiecentrum
+10094	Paracetamol: pH < 7,3 na vocht, of INR > 6,5 + creatinine > 3,4 mg/dL (300 micromol/L) + graad 3-4 → met spoed op de wachtlijst
+10095	Glucose en neurologisch onderzoek elk uur
+10096	INR, lactaat elke 6 uur
+10097	Fosfaat, K⁺ aangevuld
+10098	Overplaatsen vóór graad 3
+10099	paracetamol
+10100	paddenstoel
+10101	coagulopathie
+10102	Ernstige alcoholische hepatitis
+10103	Recente icterus bij zware drinker, discriminantfunctie ≥ 32
+10104	discriminantfunctie: ernstig
+10105	MELD > 20
+10106	overweeg prednisolon
+10107	Dag 7
+10108	Lille-score: stoppen of doorgaan
+10109	Bilirubine, ASAT, ALAT (ASAT/ALAT > 1,5, beide < 400)
+10110	INR/protrombinetijd, creatinine, bloedbeeld
+10111	Bloed- en urinekweken, X-thorax, ascitespunctie
+10112	Echo; hepatitis B, C, hiv
+10113	Laatste drank en onttrekkingsverschijnselen
+10114	Koorts en hoge leukocyten kunnen de hepatitis zelf zijn: kweek vóór steroïden.
+10115	Discriminantfunctie
+10116	4,6 × (protrombinetijd − controle, in s) + bilirubine in mg/dL.
+10117	Vitamines vóór glucose
+10118	Thiamine · 200-500 mg i.v. per dag
+10119	Foliumzuur · 1 mg oraal per dag
+10120	Tekenen van Wernicke: 500 mg i.v. elke 8 uur.
+10121	Onttrekking
+10122	Lorazepam · 1-2 mg oraal of i.v., op geleide van CIWA-Ar-score
+10123	Voorkeur boven diazepam.
+10124	Ernstig en geen contra-indicatie
+10125	Prednisolon · 40 mg oraal per dag, 28 dagen
+10126	of methylprednisolon · 32 mg i.v. per dag
+10127	Stop op dag 7 bij Lille > 0,45. Met hepatoloog.
+10128	Kan aan prednisolon worden toegevoegd
+10129	Acetylcysteïne · i.v. gedurende 5 dagen
+10130	Volgens lokaal protocol.
+10131	Voeden
+10132	30-35 kcal/kg/dag en eiwit 1,2-1,5 g/kg/dag; sonde bij slechte inname.
+10133	Steroïden bij ongecontroleerde infectie, actieve GI-bloeding, creatinine > 2,5 mg/dL of onbehandelde hepatitis B
+10134	ALAT > 400: zoek een andere oorzaak
+10135	NSAID's, aminoglycosiden, te veel diuretica: nierfalen
+10136	Encefalopathie, nierschade of MELD > 30 → IC of leverafdeling
+10137	Geen respons op dag 7 → vroeg transplantatie- of palliatief team
+10138	Creatinine en Na⁺ dagelijks
+10139	Lille-datum in de status
+10140	Alcoholbehandeling gestart vóór ontslag
+10141	hepatitis
+10142	Maddrey
+10143	lever
+10144	Aanhoudend braken
+10145	Braken dat niet stopt: behandel het en vind de oorzaak
+10146	Eerst QT
+10147	vóór het tweede middel
+10148	Geen diagnose
+10149	Laag K⁺, Mg²⁺
+10150	vul beide aan
+10151	ECG: QT en ischemie
+10152	Glucose, ketonen, K⁺, Na⁺, creatinine, bloedgas
+10153	Lipase, leverenzymen, calcium
+10154	Buik, breukpoorten, hoofdpijn, medicatie, cannabis
+10155	Vóór je gastro-enteritis opschrijft: sluit infarct, ketoacidose, obstructie, zwangerschap, verhoogde intracraniële druk en vergiftiging uit.
+10156	Gebalanceerd kristalloïd of NaCl 0,9% · 1 L i.v. in 1 uur
+10157	Langzamer bij hart- of nierfalen.
+10158	Eventueel eenmaal herhalen na 15-30 min. Oraal/smelttablet 4-8 mg.
+10159	Tweede lijn, andere klasse
+10160	Metoclopramide · 10 mg i.v. in 15 min
+10161	Maximaal 30 mg/dag. Niet bij ileus of Parkinson.

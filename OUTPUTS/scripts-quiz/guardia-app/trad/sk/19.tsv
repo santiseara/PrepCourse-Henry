@@ -1,0 +1,662 @@
+9500	Čakať na počet neutrofilov
+9501	Bez hnisu a čistý RTG infekciu nevylučujú
+9502	MASCC < 21, hypotenzia, nová potreba kyslíka → prijať; šok → JIS
+9503	Všetky prípady → onkológ alebo hematológ
+9504	Zapísaný čas do antibiotika
+9505	Naordinovaná ďalšia dávka
+9506	Nízke riziko: telefón, 1 h od nemocnice, kontrola do 24 h
+9507	chemoterapia
+9508	neutropénia
+9509	leukémia
+9510	Podozrenie na infekčnú endokarditídu
+9511	Horúčka pri ochorení chlopne, protéze, prístroji, injekčnom užívaní drog alebo novom šeleste
+9512	3 hemokultúry
+9513	pred antibiotikom, ak je stabilný
+9514	Horúčka + NCMP
+9515	Dlhé PR
+9516	absces koreňa aorty
+9517	Tri páry hemokultúr z rôznych žíl
+9518	EKG: porovnať interval PR
+9519	Echokardiogram: transtorakálny, potom transezofágový
+9520	Krvný obraz, CRP, kreatinín, moč
+9521	Dátum protézy, zákrok na zuboch, injekcie
+9522	Stabilný: najprv hemokultúry, antibiotikum počká na tím. Septický alebo zlyhávajúci: hemokultúry a hneď liečiť.
+9523	Natívna chlopňa alebo protéza ≥ 12 mesiacov
+9524	Pokryť S. aureus pri akútnej alebo injekčnom užívaní drog: ceftriaxón nahradiť flukloxacilínom 2 g i.v. každé 4 h + gentamicín 3 mg/kg i.v. denne.
+9525	Protéza < 12 mesiacov alebo súvis so zdravotnou starostlivosťou
+9526	Vankomycín · 15 mg/kg i.v. každých 12 h
+9527	Gentamicín · 3 mg/kg i.v. denne
+9528	Rifampicín · 300 mg p.o. alebo i.v. každých 8 h
+9529	Rifampicín začať neskôr, podľa špecialistu.
+9530	Alergia na penicilín, natívna chlopňa
+9531	Znamená to včasnú operáciu.
+9532	NCMP
+9533	CT angiografia. Bez trombolýzy; zvážiť trombektómiu.
+9534	Perorálne antibiotikum na nevysvetlenú horúčku u pacienta s chlopňou: sterilné kultúry
+9535	Začať antikoaguláciu
+9536	Negatívne transtorakálne echo ju nevylučuje
+9537	Srdcové zlyhávanie, AV blokáda, absces, embólie alebo protéza → kardiochirurg a JIS
+9538	Všetky prípady → prijať, endokarditický tím
+9539	Kultúry označené časom a miestom
+9540	EKG denne
+9541	Kreatinín a hladiny liekov
+9542	endokarditída
+9543	šelest
+9544	umelá chlopňa
+9545	embólia
+9546	horúčka nejasného pôvodu
+9547	Septická artritída
+9548	Akútne horúci, opuchnutý kĺb so stratou pohybu
+9549	Najprv punkcia
+9550	potom antibiotikum
+9551	> 50000/mm³
+9552	leukocyty: podozrivé
+9553	Rozhodujú hodiny
+9554	pre chrupku
+9555	Kĺbová tekutina: Gram, kultivácia, počet buniek, kryštály
+9556	Krvný obraz, CRP, kreatinín, kyselina močová
+9557	RTG; pri bedre USG
+9558	Sexuálna anamnéza: testy z hrdla, uretry, krčka, rekta
+9559	Kryštály infekciu nevylučujú: dna a sepsa môžu byť v tom istom kĺbe.
+9560	Punkcia cez zdravú kožu
+9561	Lidokaín 1 % · 2-5 ml len do kože
+9562	Antikoagulanciá jej nebránia.
+9563	Grampozitívne alebo nič nevidno
+9564	≤ 1 g/h. Oblasť s malým výskytom MRSA: cefazolín 2 g i.v. každých 8 h alebo flukloxacilín 2 g i.v. každých 6 h.
+9565	Starší, imunosuprimovaný alebo gramnegatívne
+9566	Riziko Pseudomonas: namiesto toho cefepím 2 g i.v. každých 8 h.
+9567	Mladý, šľachy a pustuly: gonokok
+9568	Ceftriaxón · 1 g i.v. denne
+9569	Doxycyklín · 100 mg p.o. každých 12 h, 7 dní
+9570	Doxycyklín, ak nie sú vylúčené chlamýdie.
+9571	Drenovať kĺb
+9572	Ortopéd: opakované punkcie, artroskopia alebo otvorene. Bedro: operačná sála.
+9573	Morfín · 2-4 mg i.v., titrovať
+9574	Antibiotikum pred punkciou u stabilného pacienta
+9575	Nízky počet buniek ju nevylučuje
+9576	Kĺbová náhrada: na urgente nepunktovať, volať ortopéda
+9577	Všetky prípady → ihneď ortopéd, prijať
+9578	Sepsa → neodkladať antibiotikum, JIS
+9579	Tekutina v laboratóriu, vyžiadané aj kryštály
+9580	Kĺb dlahovaný
+9581	horúci kĺb
+9582	opuch kolena
+9583	dna
+9584	artritída
+9585	gonokok
+9586	Chrípka a COVID-19 u rizikových dospelých
+9587	Respiračná vírusová infekcia s rizikom pre vek, ochorenie alebo graviditu
+9588	najlepšie pre lieky na chrípku
+9589	≤ 5 dní
+9590	antivirotikum p.o. na COVID
+9591	SpO₂ < 94 %
+9592	prijať a liečiť
+9593	SpO₂ v pokoji a pri chôdzi
+9594	Test na chrípku a SARS-CoV-2
+9595	Kreatinín/eGFR
+9596	Všetky užívané lieky: interakcie ritonaviru
+9597	RTG hrudníka pri hypoxii alebo krepitáciách
+9598	Vysoké riziko alebo hospitalizovaný: oseltamivir už pri podozrení, aj po 48 h.
+9599	Oseltamivir · 75 mg p.o. každých 12 h, 5 dní
+9600	CLkr 31-60: 30 mg každých 12 h. CLkr 11-30: 30 mg denne.
+9601	Chrípka, ambulantne, jednorazovo
+9602	Baloxavir · 40 mg p.o.; 80 mg pri ≥ 80 kg
+9603	Nie v gravidite. Nie s mliečnymi výrobkami alebo antacidami.
+9604	COVID-19 vysoké riziko, bez hypoxie, ≤ 5 dní
+9605	Nirmatrelvir/ritonavir · 300/100 mg p.o. každých 12 h, 5 dní
+9606	eGFR 30-59: 150/100 mg každých 12 h. eGFR < 30: 300/100 mg raz v 1. deň, potom 150/100 mg denne počas 4 dní.
+9607	Bránia mu interakcie, ≤ 7 dní
+9608	Remdesivir · 200 mg i.v., potom 100 mg i.v. denne počas 2 dní
+9609	Počas 30-120 min.
+9610	COVID-19 s potrebou kyslíka
+9611	Dexametazón · 6 mg p.o. alebo i.v. denne, do 10 dní
+9612	Cieľ SpO₂ 92-96 %.
+9613	Dexametazón pri COVID-19 bez hypoxie: škodí
+9614	Nirmatrelvir/ritonavir so simvastatínom, amiodarónom, rivaroxabánom, takrolimom: skontrolovať každý liek
+9615	Antibiotikum bez známok bakteriálnej pneumónie
+9616	Druhá horúčka po zlepšení: stafylokoková pneumónia
+9617	SpO₂ < 94 %, dychová frekvencia > 24, zmätenosť → prijať
+9618	Stúpajúca potreba kyslíka → JIS
+9619	Zapísaná SpO₂ pri chôdzi
+9620	Dávka upravená podľa obličiek
+9621	Návrat pri dýchavici, bolesti na hrudníku, zmätenosti
+9622	chrípka
+9623	COVID
+9624	oseltamivir
+9625	Paxlovid
+9626	Malária s akýmkoľvek orgánovým zlyhaním alebo parazitémiou > 10 % (≥ 5 % u neimúnnych)
+9627	2,4 mg/kg
+9628	artesunát i.v.
+9629	0, 12, 24 h
+9630	prvé tri dávky
+9631	zmerať hneď
+9632	Hrubá kvapka a tenký náter s % parazitémie, rýchly test
+9633	Glykémia, ABR, laktát
+9634	Krvný obraz, kreatinín, bilirubín
+9635	Tehotenský test, G6PD, hmotnosť, navštívené krajiny
+9636	Každá horúčka po ceste do trópov je malária, kým nie sú tri negatívne nátery počas 48-72 h.
+9637	Bez odkladu
+9638	Artesunát · 2,4 mg/kg i.v. o 0, 12 a 24 h, potom denne
+9639	Pomalý bolus počas 1-2 min, čerstvo pripravený. Najmenej 24 h, najviac 7 dní.
+9640	Bez artesunátu
+9641	Artemeter · 3,2 mg/kg i.m., potom 1,6 mg/kg denne
+9642	alebo chinín dihydrochlorid · 20 mg soli/kg i.v. počas 4 h, potom 10 mg soli/kg každých 8 h
+9643	Chinín v glukóze 5 %, každá dávka počas 4 h, s EKG. Bez nasycovacej dávky po nedávnom chiníne alebo meflochíne.
+9644	Potom infúzia glukózy.
+9645	Šok alebo možná sepsa
+9646	Parazitémia ≤ 1 % a prijíma potravu
+9647	Artemeter/lumefantrín · 80/480 mg p.o.
+9648	Začať 8-24 h po poslednom artesunáte: o 0 a 8 h, potom dvakrát denne. 3 dni (WHO); falciparum 5 dní, 10 dávok (CDC 2026).
+9649	Čakať s prvou dávkou na určenie druhu
+9650	Štedré tekutiny: pľúcny edém
+9651	Chinín i.v. bolusom: smrteľná hypotenzia a hypoglykémia
+9652	Všetky prípady → JIS a infektológ
+9653	Anúria alebo refraktérna acidóza → dialýza
+9654	Glykémia každé 1-4 h
+9655	Parazitémia každých 12 h
+9656	Hb týždenne počas 4 týždňov: oneskorená hemolýza
+9657	Primachín pri vivax alebo ovale, po G6PD
+9658	malária
+9659	cestovanie
+9660	falciparum
+9661	Afrika
+9662	Trizmus, rigidita a bolestivé spazmy pri jasnom vedomí
+9663	Klinická
+9664	žiadny test ho nepotvrdí
+9665	500 IU i.m.
+9666	ľudský tetanový imunoglobulín
+9667	zabíja laryngospazmus
+9668	Rana alebo injekcia, očkovanie
+9669	ABR, CK, kreatinín, K⁺
+9670	Vápnik: vylúčiť tetániu
+9671	Antipsychotikum alebo metoklopramid? Dystónia. Strychnín?
+9672	Jasné vedomie so spazmami vyvolanými hlukom alebo dotykom: tetanus, nie epilepsia.
+9673	Tichá tmavá miestnosť; pripravené zaistenie dýchacích ciest
+9674	Ak spazmy ovplyvňujú dýchanie, včas intubovať; plánovať tracheostómiu.
+9675	Neutralizovať toxín
+9676	Ľudský tetanový imunoglobulín · 500 IU i.m., jednorazovo
+9677	Pred ošetrením rany. Ak nie je dostupný: IVIG 200-400 mg/kg.
+9678	Zvládnuť spazmy
+9679	Diazepam · 5-10 mg i.v. pomaly, opakovať podľa účinku
+9680	alebo infúzia midazolamu, titrovaná na JIS
+9681	Veľké denné dávky sú bežné.
+9682	Autonómna búrka alebo pretrvávajúce spazmy
+9683	Síran horečnatý · 5 g i.v. počas 20 min, potom 2-3 g/h
+9684	Znížiť pri vyhasnutom patelárnom reflexe alebo zlyhaní obličiek.
+9685	Zničiť zdroj
+9686	Metronidazol · 500 mg i.v. každých 6 h, 7-10 dní
+9687	Každá dávka počas 20-30 min. Potom široký débridement.
+9688	Očkovať
+9689	Vakcína proti tetanu · 0,5 ml i.m.
+9690	Na iné miesto; choroba nezanecháva imunitu.
+9691	Samotný propranolol na hypertenziu: náhla smrť
+9692	Magnézium so sedatívami bez pripraveného zaistenia dýchacích ciest
+9693	Débridement pred imunoglobulínom
+9694	Prepustiť trizmus ako zubný problém
+9695	Neúčinná ventilácia → intubovať, relaxovať nedepolarizujúcim relaxanciom
+9696	Reflexy a dychová frekvencia každú hodinu
+9697	Kontinuálny krvný tlak
+9698	CK a K⁺ denne
+9699	Naplánovaná očkovacia schéma
+9700	zaťaté čeľuste
+9701	spazmy
+9702	opistotonus
+9703	rana
+9704	Postexpozičná profylaxia HIV
+9705	Možná expozícia HIV pred menej než 72 hodinami
+9706	potom už bez prínosu
+9707	28 dní
+9708	celá kúra
+9709	Prvá dávka hneď
+9710	pred výsledkami laboratória
+9711	Typ expozície a čas
+9712	Zdroj: status, vírusová nálož, liečba
+9713	Rýchly test HIV antigén/protilátky
+9714	Kreatinín, pečeňové enzýmy, hepatitída B a C
+9715	Tehotenský test; pri sexuálnej syfilis, gonorea, chlamýdie
+9716	Prvú dávku podať na triáži, papiere neskôr.
+9717	Voda a mydlo; oči alebo ústa vodou či fyziologickým roztokom
+9718	Nestláčať, nepoužiť bielidlo.
+9719	Je indikovaná?
+9720	Áno: análny, vaginálny, ihlový alebo slizničný kontakt s krvou či genitálnym sekrétom pozitívneho alebo neznámeho vysokorizikového zdroja. Nie: moč, sliny, neporušená koža alebo sexuálny zdroj s nedetegovateľnou vírusovou náložou.
+9721	Preferovaná, 28 dní
+9722	Biktegravir/emtricitabín/tenofovir-alafenamid · 50/200/25 mg p.o. denne
+9723	alebo dolutegravir · 50 mg p.o. denne + tenofovir-dizoproxil/emtricitabín · 300/200 mg p.o. denne (300 mg fumarátu = 245 mg dizoproxilu)
+9724	CLkr < 50: nie plná dávka tenofovir-dizoproxilu. CLkr < 30: špecialista.
+9725	Hepatitída B
+9726	Vakcína · 1 dávka pre dospelých i.m.
+9727	Ak nie je imúnny. Pri pozitívnom zdroji pridať imunoglobulín proti hepatitíde B 0,06 ml/kg i.m.
+9728	Sexuálne napadnutie
+9729	Ceftriaxón · 500 mg i.m.
+9730	Metronidazol · 500 mg p.o. každých 12 h, 7 dní
+9731	Plus núdzová antikoncepcia.
+9732	Dvojkombinácia: použiť tri lieky
+9733	Vápnik, železo, antacidá súčasne: blokujú vstrebávanie
+9734	Náhle vysadenie pri hepatitíde B: vzplanutie
+9735	Gravidita, ochorenie obličiek alebo zdroj s rezistentným vírusom → ihneď špecialista na HIV
+9736	Prvá dávka prehltnutá
+9737	Vydané na celých 28 dní
+9738	Test na HIV o 4-6 a 12 týždňov
+9739	Neskôr ponúknuť PrEP
+9740	poranenie ihlou
+9741	sexuálne napadnutie
+9742	HIV
+9743	PEP
+9744	expozícia
+9745	praskol kondóm
+9746	Krvácanie do horného GIT, nevarikózne
+9747	Hemateméza alebo meléna bez podozrenia na portálnu hypertenziu
+9748	Hb < 7 g/dl
+9749	transfúzia
+9750	endoskopia
+9751	Skóre 0-1
+9752	Glasgow-Blatchford: domov
+9753	Pulz, krvný tlak, šokový index
+9754	Krvný obraz, urea, kreatinín, koagulácia, laktát
+9755	Krvná skupina a krížová skúška
+9756	EKG vo veku nad 50 alebo u kardiaka
+9757	NSA, aspirín, antikoagulancium, ochorenie pečene?
+9758	Včasný hemoglobín môže byť pri masívnom krvácaní normálny. Veriť pulzu a laktátu.
+9759	Dve široké i.v. kanyly, nič per os
+9760	Balansovaný kryštaloid · 500 ml i.v. pri hypotenzii
+9761	Potom včas krv, nie litre tekutín.
+9762	Transfúzia
+9763	Erytrocyty · cieľový Hb 7-9 g/dl
+9764	Ochorenie srdca: prah 8 g/dl. Vykrvácanie: masívna transfúzia.
+9765	Potlačenie kyseliny
+9766	Pantoprazol · 80 mg i.v. počas 5 min
+9767	Potom 8 mg/h alebo 40 mg i.v. každých 12 h
+9768	80 mg v 100 ml NaCl 0,9 % = 0,8 mg/ml, 10 ml/h.
+9769	Vyprázdniť žalúdok
+9770	Erytromycín · 250 mg i.v. počas 20-30 min
+9771	30-120 min pred endoskopiou. Skontrolovať QT.
+9772	Vynechať. Rušiť účinok len pri ohrození života. Trombocyty < 50000/mm³ a krvácanie: transfúzia.
+9773	Endoskopia po resuscitácii
+9774	Do 24 h; skôr pri nestabilite napriek resuscitácii.
+9775	Kyselina tranexámová: bez prínosu, viac trombóz
+9776	Prepustiť melénu, lebo Hb je normálny
+9777	Odkladať endoskopiu pre INR < 2,5
+9778	Vysadiť aspirín v sekundárnej prevencii na viac než 3-5 dní
+9779	Šok, pokračujúca hemateméza → JIS, ihneď endoskopia, intubovať pri ohrozených dýchacích cestách
+9780	Endoskopia zlyhá → intervenčný rádiológ alebo chirurg
+9781	Predchádzajúca protéza aorty → CT angiografia, cievny chirurg
+9782	Hb každých 4-6 h
+9783	Dostupné skrížené jednotky
+9784	Zapísaný plán pri opätovnom krvácaní
+9785	Vyžiadaný test na H. pylori
+9786	meléna
+9787	hemateméza
+9788	vred
+9789	čierna stolica
+9790	NSA
+9791	Varikózne krvácanie
+9792	Krvácanie do horného GIT pri známej alebo suspektnej cirhóze
+9793	Najprv liek
+9794	pred endoskopiou
+9795	≤ 12 h
+9796	Hb 7-8 g/dl
+9797	neprekročiť
+9798	Krvný obraz, koagulácia, kreatinín, Na⁺, bilirubín
+9799	Laktát, hemokultúry
+9800	Ascites? Diagnostická punkcia
+9801	Stav vedomia, Child-Pughovo skóre
+9802	Vazoaktívny liek a antibiotikum už pri podozrení: oba znižujú úmrtia.
+9803	Intubovať pri masívnej hemateméze alebo ospalosti.
+9804	Reštriktívna transfúzia
+9805	Cieľ 7-8. Kryštaloid 250-500 ml len pri hypotenzii.
+9806	Vazoaktívny liek, jeden z týchto
+9807	Oktreotid · 50 mcg i.v. bolus, potom 50 mcg/h
+9808	alebo terlipresín · 2 mg i.v. každé 4 h (1 mg pri < 50 kg)
+9809	alebo somatostatín · 250 mcg i.v. bolus, potom 250 mcg/h
+9810	2-5 dní. Oktreotid 500 mcg v 250 ml = 25 ml/h.
+9811	Ceftriaxón · 1 g i.v. každých 24 h, do 7 dní
+9812	Pred endoskopiou
+9813	30-120 min vopred. Skontrolovať QT.
+9814	Predísť encefalopatii
+9815	Laktulóza · 30 ml p.o. alebo sondou každých 6-8 h
+9816	Cieľ 2-3 mäkké stolice denne.
+9817	Nadmerná transfúzia: zvyšuje portálny tlak, znova krváca
+9818	Plazma na úpravu INR: zbytočná a pridáva objem
+9819	Terlipresín pri SpO₂ < 90 %, koronárnej alebo končatinovej ischémii: kontraindikovaný
+9820	Betablokátor pri aktívnom krvácaní
+9821	Všetky prípady → JIS a endoskopia
+9822	Nezvládnuté → balón ≤ 24 h alebo ezofágový stent, potom TIPS
+9823	Child-Pugh C 10-13 alebo B > 7 s aktívnym krvácaním → preemptívny TIPS do 72 h
+9824	SpO₂, EKG a Na⁺ pri terlipresíne
+9825	Betablokátor naplánovaný po 2.-5. dni
+9826	cirhóza
+9827	varixy
+9828	portálna hypertenzia
+9829	Krvácanie do dolného GIT
+9830	Čerstvá krv alebo zrazeniny z konečníka
+9831	Šokový index ≥ 1
+9832	ihneď CT angiografia
+9833	Oakland ≤ 8
+9834	bezpečne domov
+9835	1 zo 7
+9836	má zdroj v hornom GIT
+9837	Vyšetrenie per rectum a anoskopia
+9838	Krvný obraz, kreatinín, koagulácia, laktát
+9839	NSA, antiagregancium, antikoagulancium?
+9840	Červená krv s hypotenziou: najprv myslieť na horný GIT a hľadať ho.
+9841	Erytrocyty včas
+9842	Potom CT angiografia počas krvácania, pri pozitivite embolizácia.
+9843	Ochorenie srdca: < 8 g/dl.
+9844	Podozrenie na horný zdroj
+9845	Najprv horná endoskopia.
+9846	Vynechať. Ohrozenie života: zrušiť podľa protokolu zrušenia antikoagulácie.
+9847	Stabilný, prijatý: kolonoskopia
+9848	Polyetylénglykol · 4 l p.o. počas 3-4 h
+9849	Nie urgentne: počas hospitalizácie. Riziko vracania: sondou, hlava zvýšene.
+9850	Oakland ≤ 8, krvácanie ustalo
+9851	Domov; ambulantná kolonoskopia do 2 týždňov vo veku nad 50 alebo pri varovných príznakoch.
+9852	Zvaliť to na hemoroidy bez vyšetrenia
+9853	Kyselina tranexámová: bez prínosu
+9854	Znova nasadiť NSA po divertikulárnom krvácaní
+9855	Neprimeraná bolesť plus krv: ischémia, ihneď CT
+9856	Šokový index ≥ 1 alebo > 4 jednotky → JIS a intervenčný rádiológ
+9857	Protéza aorty → cievny chirurg
+9858	Embolizácia zlyhá → chirurg
+9859	Hb každých 6 h
+9860	Zapisované stolice
+9861	Aspirín v sekundárnej prevencii pokračuje
+9862	Dátum obnovenia antikoagulancia, zvyčajne do 7. dňa
+9863	krv z konečníka
+9864	hematochézia
+9865	divertikuly
+9866	hemoroidy
+9867	kolitída
+9868	Akútna pankreatitída
+9869	Bolesť v epigastriu s lipázou ≥ 3-násobok normy
+9870	2 z 3
+9871	bolesť, lipáza × 3, zobrazenie
+9872	1,5 ml/kg/h
+9873	tekutín, nie viac
+9874	začať jesť
+9875	Lipáza (raz: neopakovať)
+9876	Pečeňové enzýmy, bilirubín, vápnik, triacylglyceroly
+9877	Krvný obraz, urea, kreatinín, ABR s laktátom
+9878	USG žlčových ciest
+9879	EKG; RTG hrudníka
+9880	Závažnosť určí 48 h, nie hodnota lipázy. Sledovať ureu, hematokrit a dýchanie.
+9881	Tekutiny, stredne
+9882	Ringerov laktát · 10 ml/kg i.v. počas 2 h pri dehydratácii
+9883	Potom 1,5 ml/kg/h i.v.
+9884	Prehodnotiť o 12, 24, 48 h. Pri preťažení ukončiť.
+9885	Paracetamol · 1 g i.v. každých 6 h
+9886	Morfín · 2-4 mg i.v. každých 5-10 min, titrovať
+9887	Opioidy sú tu bezpečné.
+9888	Ondansetrón · 4 mg i.v. každých 8 h
+9889	Včas kŕmiť
+9890	Nízkotučná tuhá strava podľa tolerancie. Ak do 3.-5. dňa nemožno: nazogastrická sonda, nie parenterálne.
+9891	Cholangitída
+9892	ERCP do 24 h.
+9893	Triacylglyceroly > 1000 mg/dl (11,3 mmol/l)
+9894	Humánny inzulín · 0,1 IU/kg/h i.v. + glukóza 5-10 %
+9895	Pri hyperglykémii alebo ťažkej. K⁺ a glykémia každú hodinu.
+9896	Agresívna hydratácia: respiračné zlyhanie bez prínosu
+9897	Profylaktické antibiotiká, aj pri nekróze
+9898	CT v 1. deň, ak je diagnóza jasná
+9899	Prehliadnuť spodný infarkt, perforovaný vred, aneuryzmu
+9900	Orgánové zlyhanie > 48 h, SpO₂ < 90 %, šok → JIS
+9901	Žlčové kamene → chirurg: cholecystektómia počas tej istej hospitalizácie
+9902	Urea, hematokrit, kreatinín o 12-24 h
+9903	SpO₂ každé 4 h
+9904	Začatá tromboprofylaxia
+9905	bolesť v epigastriu
+9906	lipáza
+9907	Akútna gastroenteritída s dehydratáciou
+9908	Akútna hnačka a vracanie so stratou tekutín
+9909	Najprv p.o.
+9910	ak prehĺta
+9911	Krv alebo horúčka
+9912	kultivácia, bez loperamidu
+9913	Málo moču
+9914	stredná dehydratácia
+9915	Vitálne funkcie, hmotnosť
+9916	K⁺, Na⁺, kreatinín pri strednej alebo u starších
+9917	Kultivácia/PCR stolice pri krvi, horúčke, > 7 dní alebo epidémii
+9918	Antibiotiká za posledné 3 mesiace? C. difficile
+9919	Vracanie bez hnačky: obštrukcia, infarkt, ketoacidóza, gravidita?
+9920	Perorálny rehydratačný roztok · 2-4 l počas 4 h po malých dúškoch
+9921	Potom 200-400 ml po každej riedkej stolici.
+9922	Ondansetrón · 4-8 mg p.o. alebo 4 mg i.v. počas 2-5 min
+9923	P.o. skúsiť znova o 20-30 min.
+9924	Ťažká alebo šok
+9925	Ringerov laktát · 30 ml/kg i.v. za 30 min
+9926	Potom 70 ml/kg počas 2,5 h
+9927	Straty ako pri cholere. Starší alebo kardiak: bolusy 500 ml a prehodnotiť.
+9928	Chlorid draselný · 20-40 mEq p.o.
+9929	Pri < 3,0: i.v., ≤ 10 mEq/h.
+9930	Vodnatá, bez horúčky a krvi
+9931	Loperamid · 4 mg p.o., potom 2 mg po každej stolici
+9932	Najviac 16 mg/deň, 2 dni.
+9933	Dyzentéria alebo ťažká cestovateľská hnačka
+9934	Azitromycín · 1 g p.o. jednorazovo alebo 500 mg denne počas 3 dní
+9935	Antibiotiká alebo loperamid pri podozrení na STEC (E. coli O157): hemolyticko-uremický syndróm
+9936	Označiť bolesť u staršieho za gastroenteritídu: ischémia
+9937	ACE inhibítor, diuretikum, metformín, SGLT2 ponechané pri dehydratácii
+9938	Šok, zdvojnásobenie kreatinínu, Na⁺ < 125 alebo nedokáže piť → prijať
+9939	Rigidné alebo veľmi bolestivé brucho → chirurg
+9940	Vypil ≥ 500 ml bez vracania
+9941	Močil
+9942	Návrat pri krvi, odpadnutí, bez moču 8 h
+9943	otrava jedlom
+9944	Infekcia Clostridioides difficile
+9945	≥ 3 riedke stolice za 24 h s pozitívnym testom na C. difficile
+9946	≥ 15000/mm³
+9947	leukocyty: ťažká
+9948	> 1,5 mg/dl
+9949	kreatinín: ťažká
+9950	Ileus, šok
+9951	fulminantná
+9952	Toxín/PCR v stolici: len neformovaná stolica, bez laxatív
+9953	Krvný obraz, kreatinín, laktát, albumín
+9954	CT brucha pri distenzii alebo bolesti
+9955	Antibiotiká za posledné 3 mesiace, IPP
+9956	Veľmi vysoké leukocyty na antibiotikách: myslieť na C. difficile, aj bez hnačky.
+9957	Ak možno, vysadiť vyvolávajúce antibiotikum
+9958	Prehodnotiť IPP.
+9959	Prvá epizóda, ťažká aj neťažká
+9960	Fidaxomicín · 200 mg p.o. každých 12 h, 10 dní
+9961	alebo vankomycín · 125 mg p.o. každých 6 h, 10 dní
+9962	Ani jeden nie je dostupný, neťažká
+9963	Metronidazol · 500 mg p.o. každých 8 h, 10-14 dní
+9964	Fulminantná: hypotenzia, ileus, megakolón
+9965	Vankomycín · 500 mg p.o. alebo sondou každých 6 h
+9966	Metronidazol · 500 mg i.v. každých 8 h
+9967	Ileus: pridať vankomycín 500 mg v 100 ml NaCl 0,9 % rektálne každých 6 h.
+9968	Recidíva
+9969	alebo vankomycín v znižujúcich sa dávkach
+9970	Potom infektológ: mikrobiálna terapia.
+9971	Dehydratácia
+9972	Balansovaný kryštaloid · 500-1000 ml i.v.
+9973	Upraviť K⁺ a Mg²⁺.
+9974	Vankomycín i.v.: nedostane sa do hrubého čreva
+9975	Loperamid alebo opioidy pri ťažkej forme: megakolón
+9976	Alkoholový gél spóry nezničí: mydlo a voda
+9977	Opakovať test na potvrdenie vyliečenia
+9978	Fulminantná, laktát > 2,2 mmol/l alebo leukocyty > 50000 → JIS a chirurg
+9979	Hrubé črevo > 6 cm alebo peritonitída → ihneď chirurg
+9980	Samostatná izba, rukavice a plášť
+9981	Počet stolíc a brucho denne
+9982	Kreatinín o 24 h
+9983	klostrídie
+9984	antibiotiká
+9985	megakolón
+9986	nemocnica
+9987	Spontánna bakteriálna peritonitída
+9988	Cirhóza s ascitom a akékoľvek zhoršenie
+9989	≥ 250/mm³
+9990	neutrofily v ascite
+9991	bráni zlyhaniu obličiek
+9992	Punktovať každého
+9993	prijatého s ascitom
+9994	Paracentéza hneď: počet buniek, kultivácia, albumín, proteín
+9995	Tekutina do hemokultivačných fliaš pri lôžku
+9996	Hemokultúry, kreatinín, Na⁺, bilirubín
+9997	Krvný obraz, koagulácia
+9998	Každý tretí nemá horúčku ani bolesť. Jediným príznakom môže byť zmätenosť alebo vyšší kreatinín.
+9999	Punkcia pred antibiotikom, v tej istej hodine
+10000	Vysoké INR alebo nízke trombocyty jej nebránia; plazma netreba.
+10001	Komunitná
+10002	Ceftriaxón · 2 g i.v. každých 24 h
+10003	alebo cefotaxím · 2 g i.v. každých 8 h
+10004	5-7 dní.
+10005	Nozokomiálna, nedávne antibiotiká alebo šok
+10006	Pri riziku MRSA pridať vankomycín 25-30 mg/kg i.v.
+10007	Albumín 20 % · 1,5 g/kg i.v. do 6 h
+10008	3. deň: 1 g/kg i.v.
+10009	70 kg: 105 g = 525 ml, potom 70 g. Pomaly; sledovať pľúcny edém.
+10010	Diuretiká, NSA, ACE inhibítor; betablokátor prerušiť pri systolickom < 90 mmHg.
+10011	Potom: prevencia
+10012	Ciprofloxacín · 500 mg p.o. denne
+10013	Dlhodobo, vedie hepatológ.
+10014	Nepunktovať, lebo INR je 2,5
+10015	Aminoglykozid: zlyhanie obličiek
+10016	Viac baktérií, glukóza < 50 mg/dl alebo proteín > 1 g/dl: perforácia, CT
+10017	Šok, stúpajúci kreatinín, encefalopatia ≥ stupeň 3 → JIS
+10018	Podozrenie na sekundárnu peritonitídu → chirurg a CT
+10019	Prvá epizóda → posúdenie na transplantáciu
+10020	Punkcia znova o 48 h: pokles neutrofilov ≥ 25 %
+10021	Naordinovaný albumín na 3. deň
+10022	Laktulóza pri encefalopatii
+10023	ascites
+10024	Hepatálna encefalopatia
+10025	Cirhóza so zmätenosťou, asterixou alebo kómou
+10026	Nájsť spúšťač
+10027	9 z 10 ho má
+10028	2-3 stolice/deň
+10029	cieľ laktulózy
+10030	chrániť dýchacie cesty
+10031	Na⁺, K⁺, kreatinín, krvný obraz, koagulácia
+10032	Paracentéza pri ascite
+10033	Per rectum: krv, zápcha
+10034	CT hlavy pri prvej epizóde, páde, ložiskovom príznaku alebo bez zlepšenia
+10035	Amoniak diagnózu neurčí; normálna hodnota núti hľadať inú príčinu.
+10036	Stupeň 3-4 alebo vracanie: hlava zvýšene, zvážiť intubáciu.
+10037	Krvácanie, infekcia, zápcha, sedatíva, diuretiká, nízke K⁺ alebo Na⁺.
+10038	Laktulóza · 30 ml (20 g) p.o. každé 1-2 h do stolice
+10039	Potom 15-30 ml každých 8-12 h
+10040	Nemôže prehĺtať
+10041	Laktulózová klyzma · 300 ml v 700 ml vody, zadržať 30-60 min
+10042	Opakovať každých 4-6 h. Alebo nazogastrickou sondou.
+10043	Druhá epizóda alebo pomalá odpoveď
+10044	Pridať rifaximín · 550 mg p.o. každých 12 h
+10045	Alebo 400 mg každých 8 h, podľa dostupného prípravku.
+10046	Chlorid draselný · 40 mEq p.o.
+10047	K⁺ pri < 3,5. Tiamín pri alkohole alebo malnutrícii.
+10048	Benzodiazepín na agitovanosť: kóma; ak je nebezpečný, haloperidol 0,5-1 mg s kontrolou QT
+10049	Nadbytok laktulózy: dehydratácia, hypernatriémia, zhoršenie
+10050	Obmedzenie bielkovín: škodí
+10051	Predpokladať len pečeň: subdurálny hematóm, hypoglykémia, Wernicke, abstinencia od alkoholu
+10052	Stupeň 3-4 → JIS
+10053	Bez zlepšenia do 24-48 h → CT hlavy a prehodnotiť
+10054	Recidivujúca → hepatológ, transplantácia
+10055	Počítané stolice
+10056	Orientácia a asterixa každú zmenu
+10057	Na⁺ a K⁺ denne
+10058	Rodina pozná cieľ laktulózy; neviesť vozidlo
+10059	asterixa
+10060	amoniak
+10061	flapping tremor
+10062	Akútne zlyhanie pečene
+10063	Žltačka, INR ≥ 1,5 a encefalopatia bez predchádzajúcej cirhózy
+10064	INR ≥ 1,5
+10065	plus akákoľvek zmätenosť
+10066	NAC včas
+10067	aj pri neznámej príčine
+10068	Transplantácia
+10069	volať ešte dnes
+10070	INR, glykémia, ABR s laktátom, amoniak
+10071	Pečeňové enzýmy, bilirubín, kreatinín, fosfát
+10072	Hladina paracetamolu, toxikológia, tehotenský test
+10073	Hepatitída A, B, E, HSV; autoprotilátky, ceruloplazmín
+10074	Dopplerovské USG pečene
+10075	INR je vaša prognóza: bez plazmy, ak nekrváca.
+10076	150 mg/kg i.v. počas 1 h
+10077	Potom 50 mg/kg počas 4 h
+10078	Potom 100 mg/kg počas 16 h
+10079	V 200, 500 a 1000 ml glukózy 5 %. Hmotnosť najviac 110 kg. V poslednej rýchlosti pokračovať do INR < 2.
+10080	Cieľ 140-180 mg/dl (7,8-10 mmol/l). Kontrola každú hodinu.
+10081	Encefalopatia stupňa 3-4: intubovať
+10082	NaCl 3 % · na udržanie Na⁺ 145-150 mEq/l
+10083	Hlava 30°, minimum podnetov.
+10084	Rozšírená zrenica, patologické postúry
+10085	Manitol 20 % · 0,5-1 g/kg i.v. počas 15-20 min
+10086	Pri osmolalite < 320 mOsm/kg a zachovanej diuréze.
+10087	Potom pri refraktérnom hydrokortizón 50 mg každých 6 h.
+10088	Amoniak > 150 µmol/l alebo anúria
+10089	Včasná kontinuálna náhrada funkcie obličiek.
+10090	Profylaktická plazma: zakryje prognózu
+10091	Sedatíva na včasnú agitovanosť
+10092	Prehliadnuť hypoglykémiu: vracia sa
+10093	Všetky prípady → JIS a transplantačné centrum ešte dnes
+10094	Paracetamol: pH < 7,3 po tekutinách alebo INR > 6,5 + kreatinín > 3,4 mg/dl (300 µmol/l) + stupeň 3-4 → urgentné zaradenie na transplantáciu
+10095	Glykémia a neurologické vyšetrenie každú hodinu
+10096	INR, laktát každých 6 h
+10097	Doplnené fosfát, K⁺
+10098	Preklad pred stupňom 3
+10099	paracetamol
+10100	huby
+10101	koagulopatia
+10102	Ťažká alkoholová hepatitída
+10103	Nedávna žltačka u ťažkého alkoholika, diskriminačná funkcia ≥ 32
+10104	diskriminačná funkcia: ťažká
+10105	MELD > 20
+10106	zvážiť prednizolón
+10107	7. deň
+10108	Lilleské skóre: ukončiť alebo pokračovať
+10109	Bilirubín, AST, ALT (AST/ALT > 1,5, obe < 400)
+10110	INR/protrombínový čas, kreatinín, krvný obraz
+10111	Hemokultúry a kultivácia moču, RTG hrudníka, punkcia ascitu
+10112	USG; hepatitída B, C, HIV
+10113	Posledný alkohol a príznaky abstinencie
+10114	Horúčka a vysoké leukocyty môžu byť samotná hepatitída: pred kortikoidom kultivácie.
+10115	Diskriminačná funkcia
+10116	4,6 × (protrombínový čas − kontrola, v s) + bilirubín v mg/dl.
+10117	Vitamíny pred glukózou
+10118	Tiamín · 200-500 mg i.v. denne
+10119	Kyselina listová · 1 mg p.o. denne
+10120	Príznaky Wernickeho encefalopatie: 500 mg i.v. každých 8 h.
+10121	Abstinencia
+10122	Lorazepam · 1-2 mg p.o. alebo i.v., podľa skóre CIWA-Ar
+10123	Vhodnejší než diazepam.
+10124	Ťažká a bez kontraindikácie
+10125	Prednizolón · 40 mg p.o. denne, 28 dní
+10126	alebo metylprednizolón · 32 mg i.v. denne
+10127	Ukončiť na 7. deň pri Lille > 0,45. S hepatológom.
+10128	Možno pridať k prednizolónu
+10129	Acetylcysteín · i.v. počas 5 dní
+10130	Podľa lokálneho protokolu.
+10131	Výživa
+10132	30-35 kcal/kg/deň a bielkoviny 1,2-1,5 g/kg/deň; sonda pri slabom príjme.
+10133	Kortikoid pri nezvládnutej infekcii, aktívnom krvácaní do GIT, kreatiníne > 2,5 mg/dl alebo neliečenej hepatitíde B
+10134	ALT > 400: hľadať inú príčinu
+10135	NSA, aminoglykozidy, nadbytok diuretík: zlyhanie obličiek
+10136	Encefalopatia, poškodenie obličiek alebo MELD > 30 → JIS alebo hepatologické oddelenie
+10137	Bez odpovede na 7. deň → včasná transplantácia alebo paliatívny tím
+10138	Kreatinín a Na⁺ denne
+10139	Dátum Lilleského skóre v dokumentácii
+10140	Liečba závislosti od alkoholu začatá pred prepustením
+10141	hepatitída
+10142	Maddrey
+10143	pečeň
+10144	Pretrvávajúce vracanie
+10145	Vracanie, ktoré neprestáva: liečiť a nájsť príčinu
+10146	Najprv QT
+10147	pred druhým liekom
+10148	Nie je to diagnóza
+10149	Nízke K⁺, Mg²⁺
+10150	doplniť oba
+10151	EKG: QT a ischémia
+10152	Glykémia, ketóny, K⁺, Na⁺, kreatinín, ABR
+10153	Lipáza, pečeňové enzýmy, vápnik
+10154	Brucho, herniové brány, bolesť hlavy, lieky, kanabis
+10155	Skôr než napíšete gastroenteritída, vylúčiť infarkt, ketoacidózu, obštrukciu, graviditu, intrakraniálnu hypertenziu a otravu.
+10156	Balansovaný kryštaloid alebo NaCl 0,9 % · 1 l i.v. počas 1 h
+10157	Pri zlyhávaní srdca alebo obličiek pomalšie.
+10158	Možno raz opakovať o 15-30 min. P.o./ODT 4-8 mg.
+10159	Druhá línia, iná skupina
+10160	Metoklopramid · 10 mg i.v. počas 15 min
+10161	Najviac 30 mg/deň. Nie pri nepriechodnosti čreva alebo Parkinsonovej chorobe.

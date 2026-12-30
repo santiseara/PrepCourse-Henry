@@ -1,0 +1,5085 @@
+[
+{
+"id": "s01",
+"n": "Glasgowska ljestvica kome",
+"cat": "neuro",
+"use": "Stanje svijesti, bilo koji uzrok",
+"items": [
+{
+"t": "Otvaranje očiju",
+"o": [
+[
+"Spontano",
+4
+],
+[
+"Na zvuk",
+3
+],
+[
+"Na pritisak",
+2
+],
+[
+"Nema",
+1
+]
+]
+},
+{
+"t": "Verbalni odgovor",
+"o": [
+[
+"Orijentiran",
+5
+],
+[
+"Smeten",
+4
+],
+[
+"Riječi",
+3
+],
+[
+"Zvukovi",
+2
+],
+[
+"Nema",
+1
+]
+]
+},
+{
+"t": "Najbolji motorički odgovor",
+"o": [
+[
+"Izvršava naloge",
+6
+],
+[
+"Lokalizira",
+5
+],
+[
+"Normalna fleksija (povlači)",
+4
+],
+[
+"Abnormalna fleksija",
+3
+],
+[
+"Ekstenzija",
+2
+],
+[
+"Nema",
+1
+]
+]
+}
+],
+"res": [
+[
+3,
+8,
+"Teško",
+"Koma. Odmah procijeni dišni put: intubiraj ako nije zaštićen ili GCS pada. Glukoza i hitni CT."
+],
+[
+9,
+12,
+"Umjereno",
+"Hitni CT kod traume ili bez jasnog uzroka. Ponavljaj GCS svakih 15-30 min."
+],
+[
+13,
+14,
+"Blago oštećenje",
+"Traži uzrok: glukoza, lijekovi, sepsa, ozljeda glave. Kod traume primijeni pravilo za CT."
+],
+[
+15,
+15,
+"Uredno",
+"Ne isključuje intrakranijsku ozljedu. Kod traume primijeni pravilo za CT."
+]
+],
+"note": "Navedi tri komponente zasebno. Boduj bolju stranu. Ako je intubiran, verbalni upiši kao T: zbroj tada ne vrijedi.",
+"ref": "Teasdale and Jennett 1974; Teasdale 2014"
+},
+{
+"id": "s02",
+"n": "CURB-65",
+"cat": "pneumo",
+"use": "Pneumonija: kuća ili bolnica",
+"items": [
+{
+"t": "Novonastala smetenost",
+"o": [
+[
+"Ne",
+0
+],
+[
+"Da",
+1
+]
+]
+},
+{
+"t": "Ureja > 7 mmol/L (BUN > 19 mg/dL)",
+"o": [
+[
+"Ne",
+0
+],
+[
+"Da",
+1
+]
+]
+},
+{
+"t": "Frekvencija disanja ≥ 30/min",
+"o": [
+[
+"Ne",
+0
+],
+[
+"Da",
+1
+]
+]
+},
+{
+"t": "Sistolički tlak < 90 ili dijastolički ≤ 60 mmHg",
+"o": [
+[
+"Ne",
+0
+],
+[
+"Da",
+1
+]
+]
+},
+{
+"t": "Dob ≥ 65 godina",
+"o": [
+[
+"Ne",
+0
+],
+[
+"Da",
+1
+]
+]
+}
+],
+"res": [
+[
+0,
+1,
+"Nizak rizik",
+"Liječi kod kuće ako je SpO2 zadovoljavajući, može uzimati p.o. i ima podršku."
+],
+[
+2,
+2,
+"Srednji rizik",
+"Kratka hospitalizacija ili ambulantno liječenje pod strogim nadzorom."
+],
+[
+3,
+5,
+"Visok rizik",
+"Hospitaliziraj. S 4-5 bodova procijeni za JIL."
+]
+],
+"note": "30-dnevna smrtnost u izvornoj studiji: 0-1 bod 1,5 %, 2 boda 9 %, 3 ili više 22 %. Hipoksemija se ne boduje: SpO2 < 92 % razlog je za prijem.",
+"ref": "Lim 2003"
+},
+{
+"id": "s03",
+"n": "Wellsov zbroj: plućna embolija",
+"cat": "pneumo",
+"use": "Vjerojatnost PE prije D-dimera ili CT-a",
+"items": [
+{
+"t": "Klinički znakovi DVT-a",
+"o": [
+[
+"Ne",
+0
+],
+[
+"Da",
+3
+]
+]
+},
+{
+"t": "PE je najvjerojatnija dijagnoza",
+"o": [
+[
+"Ne",
+0
+],
+[
+"Da",
+3
+]
+]
+},
+{
+"t": "Srčana frekvencija > 100/min",
+"o": [
+[
+"Ne",
+0
+],
+[
+"Da",
+1.5
+]
+]
+},
+{
+"t": "Imobilizacija ≥ 3 dana ili operacija u zadnja 4 tjedna",
+"o": [
+[
+"Ne",
+0
+],
+[
+"Da",
+1.5
+]
+]
+},
+{
+"t": "Raniji DVT ili PE",
+"o": [
+[
+"Ne",
+0
+],
+[
+"Da",
+1.5
+]
+]
+},
+{
+"t": "Hemoptiza",
+"o": [
+[
+"Ne",
+0
+],
+[
+"Da",
+1
+]
+]
+},
+{
+"t": "Aktivni karcinom (liječen u zadnjih 6 mjeseci ili palijativno)",
+"o": [
+[
+"Ne",
+0
+],
+[
+"Da",
+1
+]
+]
+}
+],
+"res": [
+[
+0,
+4,
+"PE malo vjerojatna",
+"D-dimeri (korigirani za dob iznad 50 godina). Negativni → PE isključena. Pozitivni → CT angiografija."
+],
+[
+4.5,
+12.5,
+"PE vjerojatna",
+"Odmah CT angiografija, bez D-dimera. Antikoaguliraj dok čekaš ako je rizik od krvarenja nizak."
+]
+],
+"note": "Verzija s dvije razine. Nije za pacijenta u šoku: UZV srca uz krevet i CT, ne gubi vrijeme na bodovanje.",
+"ref": "Wells 2000; van Belle 2006"
+},
+{
+"id": "s04",
+"n": "Wellsov zbroj: duboka venska tromboza",
+"cat": "pneumo",
+"use": "Vjerojatnost DVT-a prije testiranja",
+"items": [
+{
+"t": "Aktivni karcinom (liječenje u zadnjih 6 mjeseci ili palijativno)",
+"o": [
+[
+"Ne",
+0
+],
+[
+"Da",
+1
+]
+]
+},
+{
+"t": "Paraliza, pareza ili nedavni gips noge",
+"o": [
+[
+"Ne",
+0
+],
+[
+"Da",
+1
+]
+]
+},
+{
+"t": "Vezan uz krevet ≥ 3 dana ili velika operacija u zadnjih 12 tjedana",
+"o": [
+[
+"Ne",
+0
+],
+[
+"Da",
+1
+]
+]
+},
+{
+"t": "Bolnost duž dubokih vena",
+"o": [
+[
+"Ne",
+0
+],
+[
+"Da",
+1
+]
+]
+},
+{
+"t": "Otečena cijela noga",
+"o": [
+[
+"Ne",
+0
+],
+[
+"Da",
+1
+]
+]
+},
+{
+"t": "List > 3 cm deblji nego na drugoj strani",
+"o": [
+[
+"Ne",
+0
+],
+[
+"Da",
+1
+]
+]
+},
+{
+"t": "Tjestasti edem samo na simptomatskoj nozi",
+"o": [
+[
+"Ne",
+0
+],
+[
+"Da",
+1
+]
+]
+},
+{
+"t": "Kolateralne površinske vene (nevarikozne)",
+"o": [
+[
+"Ne",
+0
+],
+[
+"Da",
+1
+]
+]
+},
+{
+"t": "Raniji dokazani DVT",
+"o": [
+[
+"Ne",
+0
+],
+[
+"Da",
+1
+]
+]
+},
+{
+"t": "Druga dijagnoza barem jednako vjerojatna kao DVT",
+"o": [
+[
+"Ne",
+0
+],
+[
+"Da",
+-2
+]
+]
+}
+],
+"res": [
+[
+-2,
+1,
+"DVT malo vjerojatan",
+"D-dimeri. Negativni → DVT isključen. Pozitivni → kompresijski UZV."
+],
+[
+2,
+9,
+"DVT vjerojatan",
+"Kompresijski UZV. Ako se čeka, započni antikoagulaciju kad je rizik od krvarenja nizak. Negativan UZV uz pozitivne D-dimere → ponovi za oko 1 tjedan."
+]
+],
+"note": "List mjeri 10 cm ispod tuberozitasa tibije.",
+"ref": "Wells 2003"
+},
+{
+"id": "s05",
+"n": "PERC pravilo",
+"cat": "pneumo",
+"use": "Isključi PE bez D-dimera kad je sumnja već niska",
+"items": [
+{
+"t": "Dob ≥ 50 godina",
+"o": [
+[
+"Ne",
+0
+],
+[
+"Da",
+1
+]
+]
+},
+{
+"t": "Srčana frekvencija ≥ 100/min",
+"o": [
+[
+"Ne",
+0
+],
+[
+"Da",
+1
+]
+]
+},
+{
+"t": "SpO2 < 95 % na sobnom zraku",
+"o": [
+[
+"Ne",
+0
+],
+[
+"Da",
+1
+]
+]
+},
+{
+"t": "Hemoptiza",
+"o": [
+[
+"Ne",
+0
+],
+[
+"Da",
+1
+]
+]
+},
+{
+"t": "Uzimanje estrogena",
+"o": [
+[
+"Ne",
+0
+],
+[
+"Da",
+1
+]
+]
+},
+{
+"t": "Raniji DVT ili PE",
+"o": [
+[
+"Ne",
+0
+],
+[
+"Da",
+1
+]
+]
+},
+{
+"t": "Jednostrana oteklina noge",
+"o": [
+[
+"Ne",
+0
+],
+[
+"Da",
+1
+]
+]
+},
+{
+"t": "Operacija ili trauma s hospitalizacijom u zadnja 4 tjedna",
+"o": [
+[
+"Ne",
+0
+],
+[
+"Da",
+1
+]
+]
+}
+],
+"res": [
+[
+0,
+0,
+"PERC negativan",
+"PE isključena bez daljnjih pretraga, samo ako je klinička sumnja niska (< 15 %)."
+],
+[
+1,
+8,
+"PERC pozitivan",
+"PE nije isključena: zatraži D-dimere ili slijedi Wellsov zbroj."
+]
+],
+"note": "Ne koristi ga kod srednje ili visoke sumnje ni u trudnoći.",
+"ref": "Kline 2004, 2008"
+},
+{
+"id": "s06",
+"n": "HEART zbroj",
+"cat": "cardio",
+"use": "Bol u prsima s mogućim akutnim koronarnim sindromom",
+"items": [
+{
+"t": "Anamneza",
+"o": [
+[
+"Malo sumnjiva",
+0
+],
+[
+"Umjereno sumnjiva",
+1
+],
+[
+"Jako sumnjiva",
+2
+]
+]
+},
+{
+"t": "EKG",
+"o": [
+[
+"Uredno",
+0
+],
+[
+"Nespecifične promjene repolarizacije, LBBB ili elektrostimulacija",
+1
+],
+[
+"Značajna devijacija ST-a",
+2
+]
+]
+},
+{
+"t": "Dob",
+"o": [
+[
+"< 45 godina",
+0
+],
+[
+"45-64 godine",
+1
+],
+[
+"≥ 65 godina",
+2
+]
+]
+},
+{
+"t": "Čimbenici rizika",
+"o": [
+[
+"Nema",
+0
+],
+[
+"1-2 čimbenika",
+1
+],
+[
+"≥ 3 čimbenika ili poznata aterosklerotska bolest",
+2
+]
+]
+},
+{
+"t": "Početni troponin",
+"o": [
+[
+"≤ gornje granice",
+0
+],
+[
+"1-3 puta iznad granice",
+1
+],
+[
+"> 3 puta iznad granice",
+2
+]
+]
+}
+],
+"res": [
+[
+0,
+3,
+"Nizak rizik",
+"Otpust je opravdan ako su serijski troponini negativni, a EKG se ne mijenja. Rana kontrola."
+],
+[
+4,
+6,
+"Srednji rizik",
+"Promatraj: serijski EKG i troponin, pregled kardiologa, neinvazivno testiranje."
+],
+[
+7,
+10,
+"Visok rizik",
+"Hospitaliziraj. Liječi kao akutni koronarni sindrom i dogovori ranu koronarografiju."
+]
+],
+"note": "Nije za STEMI, nestabilnost ni očitu drugu dijagnozu poput disekcije. Veliki događaji u 6 tjedana: oko 1,7 %, 17 % i 50 %. Čimbenici rizika: hipertenzija, hiperkolesterolemija, dijabetes, pretilost, pušenje, obiteljska anamneza.",
+"ref": "Six 2008; Backus 2013"
+},
+{
+"id": "s07",
+"n": "CHA2DS2-VASc",
+"cat": "cardio",
+"use": "Rizik od moždanog udara kod fibrilacije atrija",
+"items": [
+{
+"t": "Srčano zatajenje ili disfunkcija LV",
+"o": [
+[
+"Ne",
+0
+],
+[
+"Da",
+1
+]
+]
+},
+{
+"t": "Hipertenzija",
+"o": [
+[
+"Ne",
+0
+],
+[
+"Da",
+1
+]
+]
+},
+{
+"t": "Dob",
+"o": [
+[
+"< 65 godina",
+0
+],
+[
+"65-74 godine",
+1
+],
+[
+"≥ 75 godina",
+2
+]
+]
+},
+{
+"t": "Dijabetes",
+"o": [
+[
+"Ne",
+0
+],
+[
+"Da",
+1
+]
+]
+},
+{
+"t": "Raniji moždani udar, TIA ili sistemska embolija",
+"o": [
+[
+"Ne",
+0
+],
+[
+"Da",
+2
+]
+]
+},
+{
+"t": "Vaskularna bolest (infarkt miokarda, periferna arterijska bolest, aortni plak)",
+"o": [
+[
+"Ne",
+0
+],
+[
+"Da",
+1
+]
+]
+},
+{
+"t": "Ženski spol",
+"o": [
+[
+"Ne",
+0
+],
+[
+"Da",
+1
+]
+]
+}
+],
+"res": [
+[
+0,
+0,
+"Nizak rizik",
+"Bez antikoagulacije za prevenciju moždanog udara."
+],
+[
+1,
+1,
+"Nizak do srednji",
+"Ako je jedini bod ženski spol: bez antikoagulacije. Muškarac s 1 bodom: razmotri."
+],
+[
+2,
+9,
+"Visok rizik",
+"Muškarac ≥ 2 ili žena ≥ 3: antikoaguliraj, prednost ima direktni oralni antikoagulans. Žena s 2: razmotri."
+]
+],
+"note": "Umjerena ili teška mitralna stenoza ili mehanička valvula: varfarin bez obzira na zbroj. ESC 2024 koristi verziju bez spola (CHA2DS2-VA): razmotri od 1, preporuči od 2. Kardioverzija traži vlastiti plan antikoagulacije.",
+"ref": "Lip 2010; ACC/AHA 2023; ESC 2024"
+},
+{
+"id": "s08",
+"n": "HAS-BLED",
+"cat": "cardio",
+"use": "Rizik od krvarenja uz antikoagulanse",
+"items": [
+{
+"t": "Neregulirana hipertenzija (sistolički > 160 mmHg)",
+"o": [
+[
+"Ne",
+0
+],
+[
+"Da",
+1
+]
+]
+},
+{
+"t": "Oštećena funkcija bubrega (dijaliza, transplantacija ili kreatinin > 2,26 mg/dL [200 µmol/L])",
+"o": [
+[
+"Ne",
+0
+],
+[
+"Da",
+1
+]
+]
+},
+{
+"t": "Oštećena funkcija jetre (ciroza, bilirubin > 2 puta ili transaminaze > 3 puta iznad normale)",
+"o": [
+[
+"Ne",
+0
+],
+[
+"Da",
+1
+]
+]
+},
+{
+"t": "Raniji moždani udar",
+"o": [
+[
+"Ne",
+0
+],
+[
+"Da",
+1
+]
+]
+},
+{
+"t": "Ranije veliko krvarenje ili sklonost krvarenju",
+"o": [
+[
+"Ne",
+0
+],
+[
+"Da",
+1
+]
+]
+},
+{
+"t": "Labilan INR uz varfarin",
+"o": [
+[
+"Ne",
+0
+],
+[
+"Da",
+1
+]
+]
+},
+{
+"t": "Dob > 65 godina",
+"o": [
+[
+"Ne",
+0
+],
+[
+"Da",
+1
+]
+]
+},
+{
+"t": "Antiagregacijski lijekovi ili NSAR",
+"o": [
+[
+"Ne",
+0
+],
+[
+"Da",
+1
+]
+]
+},
+{
+"t": "Alkohol ≥ 8 pića tjedno",
+"o": [
+[
+"Ne",
+0
+],
+[
+"Da",
+1
+]
+]
+}
+],
+"res": [
+[
+0,
+2,
+"Nizak do umjeren rizik",
+"Antikoaguliraj ako je indicirano. Uobičajeno praćenje."
+],
+[
+3,
+9,
+"Visok rizik",
+"Korigiraj promjenjive čimbenike: tlak, NSAR, alkohol, INR. Rana kontrola."
+]
+],
+"note": "Visok zbroj nije razlog za uskraćivanje antikoagulacije.",
+"ref": "Pisters 2010"
+},
+{
+"id": "s09",
+"n": "NIHSS",
+"cat": "neuro",
+"use": "Težina moždanog udara",
+"items": [
+{
+"t": "1a. Razina svijesti",
+"o": [
+[
+"Budan",
+0
+],
+[
+"Pospan, budi se na blagi podražaj",
+1
+],
+[
+"Potreban ponavljan ili bolni podražaj",
+2
+],
+[
+"Koma ili samo refleksni odgovori",
+3
+]
+]
+},
+{
+"t": "1b. Pitanja: mjesec i dob",
+"o": [
+[
+"Oba točna",
+0
+],
+[
+"Jedan točan",
+1
+],
+[
+"Nijedan točan",
+2
+]
+]
+},
+{
+"t": "1c. Nalozi: zatvori oči, stisni šaku",
+"o": [
+[
+"Izvršava oba",
+0
+],
+[
+"Izvršava jedan",
+1
+],
+[
+"Ne izvršava nijedan",
+2
+]
+]
+},
+{
+"t": "2. Horizontalni pogled",
+"o": [
+[
+"Uredno",
+0
+],
+[
+"Djelomična pareza",
+1
+],
+[
+"Prisilna devijacija",
+2
+]
+]
+},
+{
+"t": "3. Vidno polje",
+"o": [
+[
+"Uredno",
+0
+],
+[
+"Djelomična hemianopsija",
+1
+],
+[
+"Potpuna hemianopsija",
+2
+],
+[
+"Obostrana ili sljepoća",
+3
+]
+]
+},
+{
+"t": "4. Facijalna pareza",
+"o": [
+[
+"Nema",
+0
+],
+[
+"Blaga",
+1
+],
+[
+"Djelomična (donji dio lica)",
+2
+],
+[
+"Potpuna",
+3
+]
+]
+},
+{
+"t": "5a. Lijeva ruka, 10 sekundi",
+"o": [
+[
+"Ne tone",
+0
+],
+[
+"Tone, ne dodiruje krevet",
+1
+],
+[
+"Djelomično svladava gravitaciju",
+2
+],
+[
+"Ne svladava gravitaciju",
+3
+],
+[
+"Bez pokreta",
+4
+]
+]
+},
+{
+"t": "5b. Desna ruka, 10 sekundi",
+"o": [
+[
+"Ne tone",
+0
+],
+[
+"Tone, ne dodiruje krevet",
+1
+],
+[
+"Djelomično svladava gravitaciju",
+2
+],
+[
+"Ne svladava gravitaciju",
+3
+],
+[
+"Bez pokreta",
+4
+]
+]
+},
+{
+"t": "6a. Lijeva noga, 5 sekundi",
+"o": [
+[
+"Ne tone",
+0
+],
+[
+"Tone, ne dodiruje krevet",
+1
+],
+[
+"Djelomično svladava gravitaciju",
+2
+],
+[
+"Ne svladava gravitaciju",
+3
+],
+[
+"Bez pokreta",
+4
+]
+]
+},
+{
+"t": "6b. Desna noga, 5 sekundi",
+"o": [
+[
+"Ne tone",
+0
+],
+[
+"Tone, ne dodiruje krevet",
+1
+],
+[
+"Djelomično svladava gravitaciju",
+2
+],
+[
+"Ne svladava gravitaciju",
+3
+],
+[
+"Bez pokreta",
+4
+]
+]
+},
+{
+"t": "7. Ataksija ekstremiteta",
+"o": [
+[
+"Nema",
+0
+],
+[
+"Jedan ekstremitet",
+1
+],
+[
+"Dva ekstremiteta",
+2
+]
+]
+},
+{
+"t": "8. Osjet",
+"o": [
+[
+"Uredno",
+0
+],
+[
+"Blagi do umjereni gubitak",
+1
+],
+[
+"Teški ili potpuni gubitak",
+2
+]
+]
+},
+{
+"t": "9. Jezik",
+"o": [
+[
+"Uredno",
+0
+],
+[
+"Blaga do umjerena afazija",
+1
+],
+[
+"Teška afazija",
+2
+],
+[
+"Mutizam ili globalna afazija",
+3
+]
+]
+},
+{
+"t": "10. Dizartrija",
+"o": [
+[
+"Uredno",
+0
+],
+[
+"Blaga do umjerena",
+1
+],
+[
+"Teška ili nerazumljiv govor",
+2
+]
+]
+},
+{
+"t": "11. Ekstinkcija i neglekt",
+"o": [
+[
+"Nema",
+0
+],
+[
+"Jedan modalitet",
+1
+],
+[
+"Teško ili više od jednog modaliteta",
+2
+]
+]
+}
+],
+"res": [
+[
+0,
+0,
+"Bez bodovanog deficita",
+"Ne isključuje moždani udar: provjeri hod, ravnotežu i prolazne simptome."
+],
+[
+1,
+4,
+"Manji moždani udar",
+"Ako deficit onesposobljava, liječi kao akutni moždani udar: procijeni trombolizu. Ako ne, dvojna antiagregacijska terapija kad se isključi krvarenje."
+],
+[
+5,
+15,
+"Umjereni moždani udar",
+"Tromboliza ako je unutar vremenskog prozora i nema kontraindikacija. CT angiografija: od 6 bodova procijeni trombektomiju."
+],
+[
+16,
+20,
+"Umjereni do teški moždani udar",
+"Tromboliza ako ispunjava kriterije i hitna procjena za trombektomiju. Jedinica za moždani udar."
+],
+[
+21,
+42,
+"Teški moždani udar",
+"Ista procjena za reperfuziju. Pazi na dišni put i edem mozga. JIL ili jedinica za moždani udar."
+]
+],
+"note": "Boduj što pacijent učini, a ne što misliš da može. Podcjenjuje moždani udar stražnje cirkulacije. Amputacija, ukočen zglob ili intubacija: označi kao nemjerljivo, 0 bodova.",
+"ref": "Brott 1989; NINDS"
+},
+{
+"id": "s10",
+"n": "qSOFA",
+"cat": "infecto",
+"use": "Sumnja na infekciju: rizik od lošeg ishoda",
+"items": [
+{
+"t": "Frekvencija disanja ≥ 22/min",
+"o": [
+[
+"Ne",
+0
+],
+[
+"Da",
+1
+]
+]
+},
+{
+"t": "Promijenjeno stanje svijesti (GCS < 15)",
+"o": [
+[
+"Ne",
+0
+],
+[
+"Da",
+1
+]
+]
+},
+{
+"t": "Sistolički tlak ≤ 100 mmHg",
+"o": [
+[
+"Ne",
+0
+],
+[
+"Da",
+1
+]
+]
+}
+],
+"res": [
+[
+0,
+1,
+"Nije visok rizik prema qSOFA",
+"Ne isključuje sepsu. Ako sumnjaš: laktat, NEWS2 i SOFA."
+],
+[
+2,
+3,
+"Visok rizik",
+"Liječi kao moguću sepsu: laktat, kulture, rani antibiotik, traži disfunkciju organa, strogi nadzor."
+]
+],
+"note": "Surviving Sepsis Campaign ne preporučuje qSOFA kao jedini alat probira zbog niske osjetljivosti.",
+"ref": "Seymour 2016; Sepsis-3 2016; SSC 2021"
+},
+{
+"id": "s11",
+"n": "SOFA",
+"cat": "infecto",
+"use": "Disfunkcija organa kod sumnje na sepsu",
+"items": [
+{
+"t": "Disanje: PaO2/FiO2 u mmHg",
+"o": [
+[
+"≥ 400",
+0
+],
+[
+"300-399",
+1
+],
+[
+"200-299, ili < 200 bez ventilacijske potpore",
+2
+],
+[
+"100-199 s ventilacijskom potporom",
+3
+],
+[
+"< 100 s ventilacijskom potporom",
+4
+]
+]
+},
+{
+"t": "Trombociti × 1000/mm³",
+"o": [
+[
+"≥ 150",
+0
+],
+[
+"100-149",
+1
+],
+[
+"50-99",
+2
+],
+[
+"20-49",
+3
+],
+[
+"< 20",
+4
+]
+]
+},
+{
+"t": "Bilirubin u mg/dL [µmol/L]",
+"o": [
+[
+"< 1.2 [< 20]",
+0
+],
+[
+"1.2-1.9 [20-32]",
+1
+],
+[
+"2.0-5.9 [33-101]",
+2
+],
+[
+"6.0-11.9 [102-204]",
+3
+],
+[
+"≥ 12 [> 204]",
+4
+]
+]
+},
+{
+"t": "Kardiovaskularno (doze u mcg/kg/min tijekom ≥ 1 h)",
+"o": [
+[
+"MAP ≥ 70 mmHg",
+0
+],
+[
+"MAP < 70 mmHg",
+1
+],
+[
+"Dopamin ≤ 5 ili bilo koja doza dobutamina",
+2
+],
+[
+"Dopamin > 5, ili adrenalin ili noradrenalin ≤ 0,1",
+3
+],
+[
+"Dopamin > 15, ili adrenalin ili noradrenalin > 0,1",
+4
+]
+]
+},
+{
+"t": "Glasgowska ljestvica kome",
+"o": [
+[
+"15",
+0
+],
+[
+"13-14",
+1
+],
+[
+"10-12",
+2
+],
+[
+"6-9",
+3
+],
+[
+"< 6",
+4
+]
+]
+},
+{
+"t": "Kreatinin u mg/dL [µmol/L] ili diureza",
+"o": [
+[
+"< 1.2 [< 110]",
+0
+],
+[
+"1.2-1.9 [110-170]",
+1
+],
+[
+"2.0-3.4 [171-299]",
+2
+],
+[
+"3,5-4,9 [300-440] ili diureza < 500 ml/dan",
+3
+],
+[
+"≥ 5,0 [> 440] ili diureza < 200 ml/dan",
+4
+]
+]
+}
+],
+"res": [
+[
+0,
+1,
+"Bez značajne disfunkcije",
+"Sepsa po definiciji malo vjerojatna, ali ponovno procijeni ako sumnjaš na infekciju."
+],
+[
+2,
+6,
+"Disfunkcija organa",
+"Ako je riječ o akutnom porastu od ≥ 2 boda zbog infekcije: sepsa. Antibiotici, laktat, tekućina, kontrola izvora."
+],
+[
+7,
+9,
+"Umjerena do teška disfunkcija",
+"Sepsa sa zahvaćanjem više organa: procjena za JIL."
+],
+[
+10,
+24,
+"Teška multiorganska disfunkcija",
+"Odmah JIL. Vrlo visoka smrtnost."
+]
+],
+"note": "Računa se promjena u odnosu na početno stanje (uzmi 0 ako nema poznate ranije bolesti). Porast ≥ 2 boda nosi oko 10 % bolničke smrtnosti. Ažurirani SOFA-2 s drukčijim granicama objavljen je 2025.: ovo je izvorni, korišten u definiciji Sepsis-3.",
+"ref": "Vincent 1996; Sepsis-3 2016"
+},
+{
+"id": "s12",
+"n": "NEWS2",
+"cat": "shock",
+"use": "Rano otkrivanje pogoršanja",
+"items": [
+{
+"t": "Frekvencija disanja u min",
+"o": [
+[
+"12-20",
+0
+],
+[
+"9-11",
+1
+],
+[
+"21-24",
+2
+],
+[
+"≤ 8",
+3
+],
+[
+"≥ 25",
+3
+]
+]
+},
+{
+"t": "SpO2: skala 1 za većinu pacijenata, skala 2 samo kod potvrđenog hiperkapnijskog zatajenja (cilj 88-92 %)",
+"o": [
+[
+"Skala 1: ≥ 96 %",
+0
+],
+[
+"Skala 1: 94-95 %",
+1
+],
+[
+"Skala 1: 92-93 %",
+2
+],
+[
+"Skala 1: ≤ 91 %",
+3
+],
+[
+"Skala 2: 88-92 %, ili ≥ 93 % na zraku",
+0
+],
+[
+"Skala 2: 86-87 %, ili 93-94 % na kisiku",
+1
+],
+[
+"Skala 2: 84-85 %, ili 95-96 % na kisiku",
+2
+],
+[
+"Skala 2: ≤ 83 %, ili ≥ 97 % na kisiku",
+3
+]
+]
+},
+{
+"t": "Zrak ili kisik",
+"o": [
+[
+"Sobni zrak",
+0
+],
+[
+"Dodatni kisik",
+2
+]
+]
+},
+{
+"t": "Sistolički tlak u mmHg",
+"o": [
+[
+"111-219",
+0
+],
+[
+"101-110",
+1
+],
+[
+"91-100",
+2
+],
+[
+"≤ 90",
+3
+],
+[
+"≥ 220",
+3
+]
+]
+},
+{
+"t": "Puls u min",
+"o": [
+[
+"51-90",
+0
+],
+[
+"41-50",
+1
+],
+[
+"91-110",
+1
+],
+[
+"111-130",
+2
+],
+[
+"≤ 40",
+3
+],
+[
+"≥ 131",
+3
+]
+]
+},
+{
+"t": "Svijest",
+"o": [
+[
+"Budan",
+0
+],
+[
+"Novonastala smetenost, reagira samo na glas ili bol, ili ne reagira",
+3
+]
+]
+},
+{
+"t": "Temperatura",
+"o": [
+[
+"36,1-38,0 °C",
+0
+],
+[
+"35,1-36,0 °C",
+1
+],
+[
+"38,1-39,0 °C",
+1
+],
+[
+"≥ 39,1 °C",
+2
+],
+[
+"≤ 35,0 °C",
+3
+]
+]
+}
+],
+"res": [
+[
+0,
+4,
+"Nizak",
+"Nadzor na odjelu: svakih 12 h s 0 bodova, svakih 4-6 h s 1-4. Ako bilo koji pojedinačni parametar nosi 3: hitan pregled i kontrola svakih sat vremena."
+],
+[
+5,
+6,
+"Srednji",
+"Hitan liječnički pregled. Kontrole barem svakih sat vremena. Pomisli na sepsu."
+],
+[
+7,
+20,
+"Visok",
+"Hitna procjena intenzivističkog tima. Kontinuirani nadzor."
+]
+],
+"note": "Nije za pacijente mlađe od 16 godina ni za trudnice.",
+"ref": "Royal College of Physicians 2017"
+},
+{
+"id": "s13",
+"n": "Glasgow-Blatchfordov zbroj",
+"cat": "gastro",
+"use": "Krvarenje iz gornjeg GI trakta: tko može kući",
+"items": [
+{
+"t": "BUN u mg/dL [ureja u mmol/L]",
+"o": [
+[
+"< 18.2 [< 6.5]",
+0
+],
+[
+"18.2-22.3 [6.5-7.9]",
+2
+],
+[
+"22.4-27.9 [8.0-9.9]",
+3
+],
+[
+"28-69.9 [10.0-24.9]",
+4
+],
+[
+"≥ 70 [≥ 25]",
+6
+]
+]
+},
+{
+"t": "Hemoglobin u g/dL",
+"o": [
+[
+"Muškarac ≥ 13 ili žena ≥ 12",
+0
+],
+[
+"Muškarac 12,0-12,9",
+1
+],
+[
+"Muškarac 10,0-11,9",
+3
+],
+[
+"Muškarac < 10",
+6
+],
+[
+"Žena 10,0-11,9",
+1
+],
+[
+"Žena < 10",
+6
+]
+]
+},
+{
+"t": "Sistolički tlak u mmHg",
+"o": [
+[
+"≥ 110",
+0
+],
+[
+"100-109",
+1
+],
+[
+"90-99",
+2
+],
+[
+"< 90",
+3
+]
+]
+},
+{
+"t": "Puls ≥ 100/min",
+"o": [
+[
+"Ne",
+0
+],
+[
+"Da",
+1
+]
+]
+},
+{
+"t": "Melena",
+"o": [
+[
+"Ne",
+0
+],
+[
+"Da",
+1
+]
+]
+},
+{
+"t": "Sinkopa",
+"o": [
+[
+"Ne",
+0
+],
+[
+"Da",
+2
+]
+]
+},
+{
+"t": "Bolest jetre",
+"o": [
+[
+"Ne",
+0
+],
+[
+"Da",
+2
+]
+]
+},
+{
+"t": "Srčano zatajenje",
+"o": [
+[
+"Ne",
+0
+],
+[
+"Da",
+2
+]
+]
+}
+],
+"res": [
+[
+0,
+1,
+"Vrlo nizak rizik",
+"Otpust uz ranu ambulantnu endoskopiju ako nema drugog razloga za prijem."
+],
+[
+2,
+6,
+"Potreban prijem",
+"Inhibitor protonske pumpe, reanimacija tekućinom i endoskopija unutar 24 h."
+],
+[
+7,
+23,
+"Visok rizik",
+"Velika vjerojatnost potrebe za endoskopskim liječenjem ili transfuzijom. Monitorirani krevet, stabiliziraj, endoskopija unutar 24 h nakon stabilizacije."
+]
+],
+"note": "Jedini validirani prag za otpust je 0-1.",
+"ref": "Blatchford 2000; Stanley 2017; ESGE 2021; ACG 2021"
+},
+{
+"id": "s14",
+"n": "Kanadsko pravilo za CT glave",
+"cat": "trauma",
+"use": "Lakša ozljeda glave: kome treba CT",
+"items": [
+{
+"t": "GCS < 15 nakon 2 h od ozljede (visok rizik)",
+"o": [
+[
+"Ne",
+0
+],
+[
+"Da",
+1
+]
+]
+},
+{
+"t": "Sumnja na otvoreni ili impresijski prijelom lubanje (visok rizik)",
+"o": [
+[
+"Ne",
+0
+],
+[
+"Da",
+1
+]
+]
+},
+{
+"t": "Bilo koji znak prijeloma baze lubanje (visok rizik)",
+"o": [
+[
+"Ne",
+0
+],
+[
+"Da",
+1
+]
+]
+},
+{
+"t": "Povraćanje ≥ 2 epizode (visok rizik)",
+"o": [
+[
+"Ne",
+0
+],
+[
+"Da",
+1
+]
+]
+},
+{
+"t": "Dob ≥ 65 godina (visok rizik)",
+"o": [
+[
+"Ne",
+0
+],
+[
+"Da",
+1
+]
+]
+},
+{
+"t": "Amnezija od ≥ 30 min prije udarca (srednji rizik)",
+"o": [
+[
+"Ne",
+0
+],
+[
+"Da",
+1
+]
+]
+},
+{
+"t": "Opasan mehanizam: udaren pješak, izbačen iz vozila, pad > 1 m ili 5 stuba (srednji rizik)",
+"o": [
+[
+"Ne",
+0
+],
+[
+"Da",
+1
+]
+]
+}
+],
+"res": [
+[
+0,
+0,
+"CT nije potreban",
+"Otpust s pisanim znakovima za uzbunu i pratnjom ako je ostali nalaz uredan."
+],
+[
+1,
+7,
+"CT indiciran",
+"Zatraži CT glave. Kriteriji visokog rizika predviđaju neurokirurški zahvat."
+]
+],
+"note": "Samo za GCS 13-15 s posvjedočenim gubitkom svijesti, amnezijom ili dezorijentacijom. Ne primjenjuj kod antikoagulansa, poremećaja zgrušavanja, konvulzija, žarišnog deficita, trudnoće ili dobi < 16: izravno odluči o CT-u.",
+"ref": "Stiell 2001"
+},
+{
+"id": "s15",
+"n": "Kanadsko pravilo za vratnu kralježnicu",
+"cat": "trauma",
+"use": "Snimanje vrata kod budnog, stabilnog pacijenta s traumom",
+"items": [
+{
+"t": "Dob ≥ 65 godina",
+"o": [
+[
+"Ne",
+0
+],
+[
+"Da",
+1
+]
+]
+},
+{
+"t": "Opasan mehanizam: pad ≥ 1 m ili 5 stuba, aksijalno opterećenje, sudar velikom brzinom, prevrtanje, izbacivanje, motorno rekreacijsko vozilo, sudar biciklom",
+"o": [
+[
+"Ne",
+0
+],
+[
+"Da",
+1
+]
+]
+},
+{
+"t": "Parestezije u ekstremitetima",
+"o": [
+[
+"Ne",
+0
+],
+[
+"Da",
+1
+]
+]
+},
+{
+"t": "NEMA nijednog čimbenika niskog rizika. Čimbenici niskog rizika: običan nalet straga, sjedi na OHBP-u, hodao u bilo kojem trenutku, odgođena bol u vratu, bez bolnosti u medijalnoj liniji",
+"o": [
+[
+"Ne",
+0
+],
+[
+"Da",
+1
+]
+]
+},
+{
+"t": "Ne može aktivno okrenuti vrat 45° ulijevo i udesno",
+"o": [
+[
+"Ne",
+0
+],
+[
+"Da",
+1
+]
+]
+}
+],
+"res": [
+[
+0,
+0,
+"Snimanje nije potrebno",
+"Skini ovratnik."
+],
+[
+1,
+5,
+"Snimi vratnu kralježnicu",
+"Zadrži imobilizaciju i zatraži CT."
+]
+],
+"note": "Samo GCS 15 i stabilan. Ne ispituj rotaciju ako postoji čimbenik visokog rizika ili nema čimbenika niskog rizika: prvo snimi. Nije za poznatu bolest kralježnice, raniju operaciju vrata, akutnu paralizu, trudnoću ni dob < 16.",
+"ref": "Stiell 2001"
+},
+{
+"id": "s16",
+"n": "NEXUS kriteriji",
+"cat": "trauma",
+"use": "Snimanje vrata kod tupe traume",
+"items": [
+{
+"t": "Bolnost vrata u medijalnoj liniji",
+"o": [
+[
+"Ne",
+0
+],
+[
+"Da",
+1
+]
+]
+},
+{
+"t": "Žarišni neurološki deficit",
+"o": [
+[
+"Ne",
+0
+],
+[
+"Da",
+1
+]
+]
+},
+{
+"t": "Promijenjena budnost",
+"o": [
+[
+"Ne",
+0
+],
+[
+"Da",
+1
+]
+]
+},
+{
+"t": "Intoksikacija",
+"o": [
+[
+"Ne",
+0
+],
+[
+"Da",
+1
+]
+]
+},
+{
+"t": "Bolna ozljeda koja odvlači pažnju",
+"o": [
+[
+"Ne",
+0
+],
+[
+"Da",
+1
+]
+]
+}
+],
+"res": [
+[
+0,
+0,
+"Snimanje nije potrebno",
+"Ozljeda vratne kralježnice klinički isključena."
+],
+[
+1,
+5,
+"Snimi vratnu kralježnicu",
+"Zadrži imobilizaciju i zatraži CT."
+]
+],
+"note": "Manje pouzdano iznad 65 godina: nizak prag za CT.",
+"ref": "Hoffman 2000"
+},
+{
+"id": "s17",
+"n": "Ottawska pravila za gležanj i stopalo",
+"cat": "trauma",
+"use": "Uganuće gležnja ili stopala: kome treba RTG",
+"items": [
+{
+"t": "Koštana bolnost stražnjeg ruba ili vrha lateralnog maleola (distalnih 6 cm)",
+"o": [
+[
+"Ne",
+0
+],
+[
+"Da",
+1
+]
+]
+},
+{
+"t": "Koštana bolnost stražnjeg ruba ili vrha medijalnog maleola (distalnih 6 cm)",
+"o": [
+[
+"Ne",
+0
+],
+[
+"Da",
+1
+]
+]
+},
+{
+"t": "Koštana bolnost baze pete metatarzalne kosti",
+"o": [
+[
+"Ne",
+0
+],
+[
+"Da",
+1
+]
+]
+},
+{
+"t": "Koštana bolnost navikularne kosti",
+"o": [
+[
+"Ne",
+0
+],
+[
+"Da",
+1
+]
+]
+},
+{
+"t": "Ne može napraviti 4 koraka, ni odmah ni na hitnoj",
+"o": [
+[
+"Ne",
+0
+],
+[
+"Da",
+1
+]
+]
+}
+],
+"res": [
+[
+0,
+0,
+"RTG nije potreban",
+"Liječi kao uganuće: kompresija, rano opterećenje, analgezija. Kontrola ako ne hoda za 5-7 dana."
+],
+[
+1,
+5,
+"RTG indiciran",
+"Bolnost maleola → snimke gležnja. Bolnost srednjeg stopala → snimke stopala. Ne može se osloniti → snimke bolnog područja."
+]
+],
+"note": "Traži bol u području maleola ili srednjeg stopala. Nepouzdano kod intoksikacije, neuropatije, druge ozljede koja odvlači pažnju ili jake otekline.",
+"ref": "Stiell 1992, 1994"
+},
+{
+"id": "s18",
+"n": "Ottawsko pravilo za koljeno",
+"cat": "trauma",
+"use": "Ozljeda koljena: kome treba RTG",
+"items": [
+{
+"t": "Dob ≥ 55 godina",
+"o": [
+[
+"Ne",
+0
+],
+[
+"Da",
+1
+]
+]
+},
+{
+"t": "Izolirana bolnost patele",
+"o": [
+[
+"Ne",
+0
+],
+[
+"Da",
+1
+]
+]
+},
+{
+"t": "Bolnost glave fibule",
+"o": [
+[
+"Ne",
+0
+],
+[
+"Da",
+1
+]
+]
+},
+{
+"t": "Ne može saviti do 90°",
+"o": [
+[
+"Ne",
+0
+],
+[
+"Da",
+1
+]
+]
+},
+{
+"t": "Ne može napraviti 4 koraka, ni odmah ni na hitnoj",
+"o": [
+[
+"Ne",
+0
+],
+[
+"Da",
+1
+]
+]
+}
+],
+"res": [
+[
+0,
+0,
+"RTG nije potreban",
+"Ozljeda mekih tkiva: analgezija i kontrola za 5-7 dana. Pregledaj ligamente i ekstenzorni mehanizam."
+],
+[
+1,
+5,
+"RTG indiciran",
+"Zatraži snimke koljena."
+]
+],
+"note": "Za akutne ozljede < 7 dana. Uredan RTG ne isključuje luksaciju koljena s ozljedom žile: provjeri pulseve.",
+"ref": "Stiell 1995"
+},
+{
+"id": "s19",
+"n": "Alvaradov zbroj",
+"cat": "cirugia",
+"use": "Sumnja na apendicitis",
+"items": [
+{
+"t": "Bol se preselila u donji desni kvadrant",
+"o": [
+[
+"Ne",
+0
+],
+[
+"Da",
+1
+]
+]
+},
+{
+"t": "Anoreksija (ili ketoni u urinu)",
+"o": [
+[
+"Ne",
+0
+],
+[
+"Da",
+1
+]
+]
+},
+{
+"t": "Mučnina ili povraćanje",
+"o": [
+[
+"Ne",
+0
+],
+[
+"Da",
+1
+]
+]
+},
+{
+"t": "Bolnost u donjem desnom kvadrantu",
+"o": [
+[
+"Ne",
+0
+],
+[
+"Da",
+2
+]
+]
+},
+{
+"t": "Bolnost na popuštanje pritiska (Blumberg)",
+"o": [
+[
+"Ne",
+0
+],
+[
+"Da",
+1
+]
+]
+},
+{
+"t": "Temperatura ≥ 37,3 °C",
+"o": [
+[
+"Ne",
+0
+],
+[
+"Da",
+1
+]
+]
+},
+{
+"t": "Leukociti > 10.000/mm³",
+"o": [
+[
+"Ne",
+0
+],
+[
+"Da",
+2
+]
+]
+},
+{
+"t": "Neutrofili > 75 % (skretanje ulijevo)",
+"o": [
+[
+"Ne",
+0
+],
+[
+"Da",
+1
+]
+]
+}
+],
+"res": [
+[
+0,
+4,
+"Mala vjerojatnost",
+"Traži drugu dijagnozu. Otpust samo uz ponovni pregled za 12-24 h."
+],
+[
+5,
+6,
+"Srednja",
+"UZV ili CT i promatranje."
+],
+[
+7,
+10,
+"Velika vjerojatnost",
+"Pregled kirurga, ništa na usta, analgezija, antibiotik. Slikovna obrada kod većine odraslih."
+]
+],
+"note": "Precjenjuje kod žena: uvijek test na trudnoću i pomisli na ginekološke uzroke. Manje pouzdan kod starijih: nizak prag za CT.",
+"ref": "Alvarado 1986; WSES 2020"
+},
+{
+"id": "s20",
+"n": "BISAP",
+"cat": "gastro",
+"use": "Akutni pankreatitis: rana procjena težine",
+"items": [
+{
+"t": "BUN > 25 mg/dL (ureja > 8,9 mmol/L)",
+"o": [
+[
+"Ne",
+0
+],
+[
+"Da",
+1
+]
+]
+},
+{
+"t": "Poremećeno stanje svijesti (GCS < 15)",
+"o": [
+[
+"Ne",
+0
+],
+[
+"Da",
+1
+]
+]
+},
+{
+"t": "SIRS: 2 ili više kriterija",
+"o": [
+[
+"Ne",
+0
+],
+[
+"Da",
+1
+]
+]
+},
+{
+"t": "Dob > 60 godina",
+"o": [
+[
+"Ne",
+0
+],
+[
+"Da",
+1
+]
+]
+},
+{
+"t": "Pleuralni izljev na slikovnoj obradi",
+"o": [
+[
+"Ne",
+0
+],
+[
+"Da",
+1
+]
+]
+}
+],
+"res": [
+[
+0,
+2,
+"Niži rizik",
+"Odjel: umjerena nadoknada tekućine, analgezija, rano hranjenje na usta. Ponovi za 24-48 h."
+],
+[
+3,
+5,
+"Visok rizik",
+"Veći rizik od zatajenja organa i smrti: monitorirani krevet i procjena za JIL."
+]
+],
+"note": "Koristi podatke iz prvih 24 h. SIRS: temperatura < 36 ili > 38 °C, puls > 90, frekvencija disanja > 20 ili PaCO2 < 32 mmHg, leukociti < 4.000 ili > 12.000 ili > 10 % nesegmentiranih.",
+"ref": "Wu 2008"
+},
+{
+"id": "s21",
+"n": "CIWA-Ar",
+"cat": "toxi",
+"use": "Težina apstinencije od alkohola",
+"items": [
+{
+"t": "Mučnina i povraćanje",
+"o": [
+[
+"Nema",
+0
+],
+[
+"Blaga mučnina, bez povraćanja",
+1
+],
+[
+"Između blage i povremene mučnine: 2",
+2
+],
+[
+"Između blage i povremene mučnine: 3",
+3
+],
+[
+"Povremena mučnina s nadraživanjem na povraćanje",
+4
+],
+[
+"Između povremene i stalne: 5",
+5
+],
+[
+"Između povremene i stalne: 6",
+6
+],
+[
+"Stalna mučnina, često povraćanje",
+7
+]
+]
+},
+{
+"t": "Tremor, ispružene ruke",
+"o": [
+[
+"Nema",
+0
+],
+[
+"Nije vidljiv, osjeti se vrhom prsta o vrh prsta",
+1
+],
+[
+"Između osjetnog i umjerenog: 2",
+2
+],
+[
+"Između osjetnog i umjerenog: 3",
+3
+],
+[
+"Umjeren s ispruženim rukama",
+4
+],
+[
+"Između umjerenog i jakog: 5",
+5
+],
+[
+"Između umjerenog i jakog: 6",
+6
+],
+[
+"Jak, i kad ruke nisu ispružene",
+7
+]
+]
+},
+{
+"t": "Znojenje",
+"o": [
+[
+"Nije vidljivo",
+0
+],
+[
+"Jedva primjetno, vlažni dlanovi",
+1
+],
+[
+"Između vlažnih dlanova i kapljica: 2",
+2
+],
+[
+"Između vlažnih dlanova i kapljica: 3",
+3
+],
+[
+"Kapljice znoja na čelu",
+4
+],
+[
+"Između kapljica i obilnog znojenja: 5",
+5
+],
+[
+"Između kapljica i obilnog znojenja: 6",
+6
+],
+[
+"Obilno, mokar od znoja",
+7
+]
+]
+},
+{
+"t": "Anksioznost",
+"o": [
+[
+"Nema, opušten",
+0
+],
+[
+"Blago anksiozan",
+1
+],
+[
+"Između blage i umjerene: 2",
+2
+],
+[
+"Između blage i umjerene: 3",
+3
+],
+[
+"Umjereno anksiozan ili na oprezu",
+4
+],
+[
+"Između umjerene i panike: 5",
+5
+],
+[
+"Između umjerene i panike: 6",
+6
+],
+[
+"Akutna panika",
+7
+]
+]
+},
+{
+"t": "Agitacija",
+"o": [
+[
+"Normalna aktivnost",
+0
+],
+[
+"Malo veća od normalne",
+1
+],
+[
+"Između blage i umjerene agitacije: 2",
+2
+],
+[
+"Između blage i umjerene agitacije: 3",
+3
+],
+[
+"Umjereno nemiran i uzvrpoljen",
+4
+],
+[
+"Između umjerenog i jakog: 5",
+5
+],
+[
+"Između umjerenog i jakog: 6",
+6
+],
+[
+"Stalno hoda amo-tamo ili se baca",
+7
+]
+]
+},
+{
+"t": "Taktilne smetnje (svrbež, trnci, žarenje)",
+"o": [
+[
+"Nema",
+0
+],
+[
+"Vrlo blage",
+1
+],
+[
+"Blage",
+2
+],
+[
+"Umjereno",
+3
+],
+[
+"Umjereno teške halucinacije",
+4
+],
+[
+"Teške halucinacije",
+5
+],
+[
+"Izrazito teške halucinacije",
+6
+],
+[
+"Neprekidne halucinacije",
+7
+]
+]
+},
+{
+"t": "Slušne smetnje",
+"o": [
+[
+"Nema",
+0
+],
+[
+"Vrlo blage",
+1
+],
+[
+"Blage",
+2
+],
+[
+"Umjereno",
+3
+],
+[
+"Umjereno teške halucinacije",
+4
+],
+[
+"Teške halucinacije",
+5
+],
+[
+"Izrazito teške halucinacije",
+6
+],
+[
+"Neprekidne halucinacije",
+7
+]
+]
+},
+{
+"t": "Vidne smetnje",
+"o": [
+[
+"Nema",
+0
+],
+[
+"Vrlo blage",
+1
+],
+[
+"Blage",
+2
+],
+[
+"Umjereno",
+3
+],
+[
+"Umjereno teške halucinacije",
+4
+],
+[
+"Teške halucinacije",
+5
+],
+[
+"Izrazito teške halucinacije",
+6
+],
+[
+"Neprekidne halucinacije",
+7
+]
+]
+},
+{
+"t": "Glavobolja ili pritisak u glavi",
+"o": [
+[
+"Nema",
+0
+],
+[
+"Vrlo blage",
+1
+],
+[
+"Blage",
+2
+],
+[
+"Umjereno",
+3
+],
+[
+"Umjereno jako",
+4
+],
+[
+"Teško",
+5
+],
+[
+"Vrlo jako",
+6
+],
+[
+"Izrazito jako",
+7
+]
+]
+},
+{
+"t": "Orijentacija",
+"o": [
+[
+"Orijentiran, može zbrajati u nizu",
+0
+],
+[
+"Ne može zbrajati u nizu ili nije siguran u datum",
+1
+],
+[
+"Griješi datum za najviše 2 dana",
+2
+],
+[
+"Griješi datum za više od 2 dana",
+3
+],
+[
+"Dezorijentiran u prostoru ili prema osobama",
+4
+]
+]
+}
+],
+"res": [
+[
+0,
+9,
+"Blage",
+"Tiamin, hidracija, ponovna procjena svakih 4-6 h. Mnogi protokoli već od 8 bodova daju benzodiazepin."
+],
+[
+10,
+18,
+"Umjereno",
+"Benzodiazepin prema simptomima: diazepam 10 mg p.o., ili lorazepam 2 mg kod bolesti jetre ili starije dobi. Ponovno procijeni za 1 h."
+],
+[
+19,
+67,
+"Teško",
+"Udarno doziranje benzodiazepina, monitorirani krevet. Procijeni za JIL kod delirija, konvulzija ili bez odgovora."
+]
+],
+"note": "Traži pacijenta koji može komunicirati. Ne dijagnosticira apstinenciju: prvo isključi infekciju, ozljedu glave i hipoglikemiju. Ranije konvulzije ili delirium tremens: liječi i kod niskog zbroja.",
+"ref": "Sullivan 1989; ASAM 2020"
+},
+{
+"id": "s22",
+"n": "ABCD2",
+"cat": "neuro",
+"use": "Rani rizik od moždanog udara nakon TIA-e",
+"items": [
+{
+"t": "Dob ≥ 60 godina",
+"o": [
+[
+"Ne",
+0
+],
+[
+"Da",
+1
+]
+]
+},
+{
+"t": "Tlak ≥ 140/90 mmHg pri dolasku",
+"o": [
+[
+"Ne",
+0
+],
+[
+"Da",
+1
+]
+]
+},
+{
+"t": "Klinička slika",
+"o": [
+[
+"Drugo",
+0
+],
+[
+"Smetnje govora bez slabosti",
+1
+],
+[
+"Jednostrana slabost",
+2
+]
+]
+},
+{
+"t": "Trajanje",
+"o": [
+[
+"< 10 min",
+0
+],
+[
+"10-59 min",
+1
+],
+[
+"≥ 60 min",
+2
+]
+]
+},
+{
+"t": "Dijabetes",
+"o": [
+[
+"Ne",
+0
+],
+[
+"Da",
+1
+]
+]
+}
+],
+"res": [
+[
+0,
+3,
+"Niži zbroj",
+"Ako je TIA nedavna, i dalje treba snimanje mozga i krvnih žila te pregled specijalista unutar 24 h. ASK."
+],
+[
+4,
+5,
+"Umjeren rizik",
+"Danas snimanje mozga i krvnih žila. Dvojna antiagregacijska terapija 21 dan ako se započne unutar 24 h i nema rizika od krvarenja."
+],
+[
+6,
+7,
+"Visok rizik",
+"Hospitaliziraj ili promatraj. Ista slikovna obrada i dvojna antiagregacijska terapija."
+]
+],
+"note": "Moždani udar u 2 dana: 1,0 %, 4,1 % i 8,1 %. Ne koristi sam za odluku o otpustu: stenoza karotide i fibrilacija atrija ne boduju se. Kod fibrilacije atrija umjesto toga antikoaguliraj.",
+"ref": "Johnston 2007; AHA/ASA 2021; NICE NG128"
+},
+{
+"id": "s23",
+"n": "Hunt i Hess",
+"cat": "neuro",
+"use": "Klinička težina subarahnoidalnog krvarenja",
+"items": [
+{
+"t": "Najgore kliničko stanje",
+"o": [
+[
+"Asimptomatski, ili blaga glavobolja i blago ukočen vrat",
+1
+],
+[
+"Umjerena do jaka glavobolja, ukočen vrat, bez deficita osim pareze moždanog živca",
+2
+],
+[
+"Pospan, smeten ili blagi žarišni deficit",
+3
+],
+[
+"Stupor, umjerena do teška hemipareza",
+4
+],
+[
+"Duboka koma, decerebracijski položaj",
+5
+]
+]
+}
+],
+"res": [
+[
+1,
+2,
+"Dobar stupanj",
+"Kontrola tlaka i boli, nimodipin, hitno neurokirurg i rano zbrinjavanje aneurizme."
+],
+[
+3,
+3,
+"Srednji stupanj",
+"JIL. Ponovi CT kod pogoršanja: traži hidrocefalus i ponovno krvarenje."
+],
+[
+4,
+5,
+"Loš stupanj",
+"Osiguraj dišni put, JIL, hitna ventrikularna drenaža kod hidrocefalusa. Ne uskraćuj liječenje samo zbog stupnja."
+]
+],
+"note": "Odredi stupanj nakon početne stabilizacije.",
+"ref": "Hunt and Hess 1968; AHA/ASA 2023"
+},
+{
+"id": "s24",
+"n": "Kanadski zbroj rizika za sinkopu",
+"cat": "cardio",
+"use": "30-dnevni rizik nakon sinkope",
+"items": [
+{
+"t": "Sklonost vazovagalnoj sinkopi (toplo mjesto, dugo stajanje, strah, bol ili emocija)",
+"o": [
+[
+"Ne",
+0
+],
+[
+"Da",
+-1
+]
+]
+},
+{
+"t": "Anamneza bolesti srca",
+"o": [
+[
+"Ne",
+0
+],
+[
+"Da",
+1
+]
+]
+},
+{
+"t": "Bilo koji sistolički tlak < 90 ili > 180 mmHg",
+"o": [
+[
+"Ne",
+0
+],
+[
+"Da",
+2
+]
+]
+},
+{
+"t": "Troponin iznad 99. percentile",
+"o": [
+[
+"Ne",
+0
+],
+[
+"Da",
+2
+]
+]
+},
+{
+"t": "Abnormalna os QRS-a (< -30° ili > 100°)",
+"o": [
+[
+"Ne",
+0
+],
+[
+"Da",
+1
+]
+]
+},
+{
+"t": "QRS > 130 ms",
+"o": [
+[
+"Ne",
+0
+],
+[
+"Da",
+1
+]
+]
+},
+{
+"t": "Korigirani QT > 480 ms",
+"o": [
+[
+"Ne",
+0
+],
+[
+"Da",
+2
+]
+]
+},
+{
+"t": "Dijagnoza na kraju obrade na hitnoj",
+"o": [
+[
+"Ni vazovagalna ni kardijalna",
+0
+],
+[
+"Vazovagalna sinkopa",
+-2
+],
+[
+"Kardijalna sinkopa",
+2
+]
+]
+}
+],
+"res": [
+[
+-3,
+-2,
+"Vrlo nizak rizik",
+"Otpust uz savjete."
+],
+[
+-1,
+0,
+"Nizak rizik",
+"Otpust uz redovitu kontrolu."
+],
+[
+1,
+3,
+"Srednji rizik",
+"Promatraj ili dogovori skori ambulantni monitoring, zajednička odluka."
+],
+[
+4,
+5,
+"Visok rizik",
+"Hospitaliziraj uz EKG monitoring i kardiologa."
+],
+[
+6,
+11,
+"Vrlo visok rizik",
+"Hospitaliziraj uz kontinuirani monitoring. Hitno kardiolog."
+]
+],
+"note": "Primijeni samo ako na hitnoj nije nađen ozbiljan uzrok. Troponin samo ako je klinički indiciran: ako nije tražen, 0 bodova. Bolest srca: koronarna, valvularna, kardiomiopatija, srčano zatajenje ili aritmija.",
+"ref": "Thiruganasambandamoorthy 2016, 2020"
+},
+{
+"id": "s25",
+"n": "Pojednostavljeni PESI",
+"cat": "pneumo",
+"use": "Potvrđena PE: rana smrtnost i ambulantno liječenje",
+"items": [
+{
+"t": "Dob > 80 godina",
+"o": [
+[
+"Ne",
+0
+],
+[
+"Da",
+1
+]
+]
+},
+{
+"t": "Karcinom",
+"o": [
+[
+"Ne",
+0
+],
+[
+"Da",
+1
+]
+]
+},
+{
+"t": "Kronično srčano zatajenje ili kronična plućna bolest",
+"o": [
+[
+"Ne",
+0
+],
+[
+"Da",
+1
+]
+]
+},
+{
+"t": "Srčana frekvencija ≥ 110/min",
+"o": [
+[
+"Ne",
+0
+],
+[
+"Da",
+1
+]
+]
+},
+{
+"t": "Sistolički tlak < 100 mmHg",
+"o": [
+[
+"Ne",
+0
+],
+[
+"Da",
+1
+]
+]
+},
+{
+"t": "SpO2 < 90 %",
+"o": [
+[
+"Ne",
+0
+],
+[
+"Da",
+1
+]
+]
+}
+],
+"res": [
+[
+0,
+0,
+"Nizak rizik",
+"30-dnevna smrtnost oko 1 %. Liječenje kod kuće ako nema disfunkcije desnog ventrikula ni rizika od krvarenja, uz dobru podršku."
+],
+[
+1,
+6,
+"Nije nizak rizik",
+"30-dnevna smrtnost oko 11 %. Hospitaliziraj. Troponin i slikovna procjena desnog ventrikula."
+]
+],
+"note": "Šok ili trajna hipotenzija znače PE visokog rizika bez obzira na zbroj: procijeni reperfuziju.",
+"ref": "Jimenez 2010; ESC 2019"
+},
+{
+"id": "s26",
+"n": "TIMI zbroj za UA/NSTEMI",
+"cat": "cardio",
+"use": "Rizik kod akutnog koronarnog sindroma bez elevacije ST-a",
+"items": [
+{
+"t": "Dob ≥ 65 godina",
+"o": [
+[
+"Ne",
+0
+],
+[
+"Da",
+1
+]
+]
+},
+{
+"t": "≥ 3 koronarna čimbenika rizika",
+"o": [
+[
+"Ne",
+0
+],
+[
+"Da",
+1
+]
+]
+},
+{
+"t": "Poznata koronarna stenoza ≥ 50 %",
+"o": [
+[
+"Ne",
+0
+],
+[
+"Da",
+1
+]
+]
+},
+{
+"t": "Uzimanje ASK-a u zadnjih 7 dana",
+"o": [
+[
+"Ne",
+0
+],
+[
+"Da",
+1
+]
+]
+},
+{
+"t": "≥ 2 epizode angine u zadnja 24 h",
+"o": [
+[
+"Ne",
+0
+],
+[
+"Da",
+1
+]
+]
+},
+{
+"t": "Devijacija ST-a ≥ 0,5 mm",
+"o": [
+[
+"Ne",
+0
+],
+[
+"Da",
+1
+]
+]
+},
+{
+"t": "Povišeni srčani biljezi",
+"o": [
+[
+"Ne",
+0
+],
+[
+"Da",
+1
+]
+]
+}
+],
+"res": [
+[
+0,
+2,
+"Nizak rizik",
+"Serijski EKG i troponin. Sam po sebi ne dopušta otpust."
+],
+[
+3,
+4,
+"Srednji rizik",
+"Hospitaliziraj, antitrombotska terapija, obično prednost ima rana invazivna strategija."
+],
+[
+5,
+7,
+"Visok rizik",
+"Prijem u koronarnu jedinicu. Rana koronarografija, unutar 24 h."
+]
+],
+"note": "Događaji u 14 dana: 0-1 bod 4,7 %, 2 boda 8,3 %, 3 boda 13,2 %, 4 boda 19,9 %, 5 bodova 26,2 %, 6-7 bodova 40,9 %. Nestabilnost ili refraktorna bol: odmah koronarografija bez obzira na zbroj.",
+"ref": "Antman 2000"
+},
+{
+"id": "s27",
+"n": "Killipova klasifikacija",
+"cat": "cardio",
+"use": "Srčano zatajenje u infarktu miokarda",
+"items": [
+{
+"t": "Klinički nalaz",
+"o": [
+[
+"I: bez znakova srčanog zatajenja",
+1
+],
+[
+"II: krepitacije u donjoj polovici pluća, treći srčani ton ili povišen jugularni tlak",
+2
+],
+[
+"III: akutni plućni edem",
+3
+],
+[
+"IV: kardiogeni šok",
+4
+]
+]
+}
+],
+"res": [
+[
+1,
+1,
+"Klasa I",
+"Standardno liječenje infarkta i reperfuzija."
+],
+[
+2,
+2,
+"Klasa II",
+"Diuretik Henleove petlje kod kongestije. Izbjegavaj rani i.v. beta-blokator."
+],
+[
+3,
+3,
+"Klasa III",
+"Neinvazivna ventilacija, nitrati ako tlak dopušta, diuretik. Hitna koronarografija."
+],
+[
+4,
+4,
+"Klasa IV",
+"Hitna revaskularizacija bez obzira na vrijeme od početka. Noradrenalin, UZV srca, JIL."
+]
+],
+"note": "Izvorna smrtnost iz 1967. bila je 6 %, 17 %, 38 % i 81 %. Danas je mnogo niža, ali redoslijed i dalje vrijedi.",
+"ref": "Killip and Kimball 1967"
+},
+{
+"id": "s28",
+"n": "Child-Pugh",
+"cat": "gastro",
+"use": "Težina ciroze",
+"items": [
+{
+"t": "Bilirubin u mg/dL [µmol/L]",
+"o": [
+[
+"< 2 [< 34]",
+1
+],
+[
+"2-3 [34-51]",
+2
+],
+[
+"> 3 [> 51]",
+3
+]
+]
+},
+{
+"t": "Albumin",
+"o": [
+[
+"> 3,5 g/dL",
+1
+],
+[
+"2,8-3,5 g/dL",
+2
+],
+[
+"< 2,8 g/dL",
+3
+]
+]
+},
+{
+"t": "INR",
+"o": [
+[
+"< 1.7",
+1
+],
+[
+"1.7-2.3",
+2
+],
+[
+"> 2.3",
+3
+]
+]
+},
+{
+"t": "Ascites",
+"o": [
+[
+"Nema",
+1
+],
+[
+"Blag ili reguliran lijekovima",
+2
+],
+[
+"Umjeren do teški ili refraktorni",
+3
+]
+]
+},
+{
+"t": "Encefalopatija",
+"o": [
+[
+"Nema",
+1
+],
+[
+"Stupanj 1-2",
+2
+],
+[
+"Stupanj 3-4",
+3
+]
+]
+}
+],
+"res": [
+[
+5,
+6,
+"Klasa A",
+"Kompenzirana. Uobičajeno praćenje."
+],
+[
+7,
+9,
+"Klasa B",
+"Značajno oštećenje. Prilagodi lijekove koji se metaboliziraju u jetri."
+],
+[
+10,
+15,
+"Klasa C",
+"Dekompenzirana. Izbjegavaj NSAR i sedative. Dogovori s hepatologom i transplantacijskim timom."
+]
+],
+"note": "Kod krvarenja iz varikoziteta, klasa C (10-13) ili klasa B > 7 s aktivnim krvarenjem na endoskopiji: razmotri rani TIPS unutar 72 h.",
+"ref": "Pugh 1973; Baveno VII 2022"
+},
+{
+"id": "s29",
+"n": "RASS",
+"cat": "shock",
+"use": "Sedacija i agitacija",
+"items": [
+{
+"t": "Promatraj, zatim oslovi, zatim podraži",
+"o": [
+[
+"0: budan i miran",
+0
+],
+[
+"+4: nasilan, opasan za osoblje",
+4
+],
+[
+"+3: vrlo agitiran, čupa tubus i katetere",
+3
+],
+[
+"+2: agitiran, bori se s ventilatorom",
+2
+],
+[
+"+1: nemiran, anksiozan",
+1
+],
+[
+"-1: pospan, kontakt očima > 10 s na glas",
+-1
+],
+[
+"-2: plitka sedacija, kontakt očima < 10 s na glas",
+-2
+],
+[
+"-3: miče se ili otvara oči na glas, bez kontakta očima",
+-3
+],
+[
+"-4: ne reagira na glas, miče se na fizički podražaj",
+-4
+],
+[
+"-5: uopće ne reagira",
+-5
+]
+]
+}
+],
+"res": [
+[
+-5,
+-3,
+"Duboka sedacija",
+"Smanji sedaciju osim ako je duboka sedacija cilj: neuromuskularni blok, teški ARDS, epileptički status, povišen intrakranijski tlak."
+],
+[
+-2,
+0,
+"Uobičajeni cilj",
+"Plitka sedacija ili miran. Održavaj."
+],
+[
+1,
+1,
+"Nemiran",
+"Traži bol, hipoksemiju, pun mjehur, delirij. Prvo analgezija."
+],
+[
+2,
+4,
+"Agitiran",
+"Zaštiti dišni put i osoblje. Korigiraj hipoksemiju, bol i asinkroniju s ventilatorom, zatim prilagodi sedaciju."
+]
+],
+"note": "Delirij se ne može procijeniti kod -4 ni -5.",
+"ref": "Sessler 2002; PADIS 2018"
+},
+{
+"id": "s30",
+"n": "4AT",
+"cat": "psiq",
+"use": "Delirij za manje od 2 minute",
+"items": [
+{
+"t": "Budnost",
+"o": [
+[
+"Normalna, ili pospan < 10 s nakon buđenja pa normalan",
+0
+],
+[
+"Jasno abnormalna",
+4
+]
+]
+},
+{
+"t": "AMT4: dob, datum rođenja, mjesto, tekuća godina",
+"o": [
+[
+"Bez pogrešaka",
+0
+],
+[
+"1 pogreška",
+1
+],
+[
+"2 ili više pogrešaka ili se ne može ispitati",
+2
+]
+]
+},
+{
+"t": "Pažnja: mjeseci u godini unatrag",
+"o": [
+[
+"7 ili više mjeseci točno",
+0
+],
+[
+"Započne, ali < 7 mjeseci, ili odbija",
+1
+],
+[
+"Ne može se ispitati: loše stanje, pospan, nepažljiv",
+2
+]
+]
+},
+{
+"t": "Akutna promjena ili fluktuirajući tijek",
+"o": [
+[
+"Ne",
+0
+],
+[
+"Da",
+4
+]
+]
+}
+],
+"res": [
+[
+0,
+0,
+"Delirij malo vjerojatan",
+"Teško kognitivno oštećenje također malo vjerojatno. Ponovi ako je anamneza nepotpuna ili se stanje promijeni."
+],
+[
+1,
+3,
+"Moguće kognitivno oštećenje",
+"Delirij manje vjerojatan, ali nije isključen. Pitaj obitelj za uobičajeno stanje."
+],
+[
+4,
+12,
+"Mogući delirij",
+"Odmah traži uzrok: infekcija, lijekovi, retencija urina, bol, hipoksemija, glukoza, natrij, ozljeda glave."
+]
+],
+"note": "Akutna promjena: dokaz značajne promjene budnosti, kognicije ili mentalne funkcije u zadnja 2 tjedna, prisutne i u zadnja 24 h.",
+"ref": "Bellelli 2014; SIGN 157 2019"
+},
+{
+"id": "s31",
+"n": "Indeks šoka",
+"cat": "shock",
+"use": "Skrivena hipovolemija kod traume: puls podijeljen sa sistoličkim tlakom",
+"items": [
+{
+"t": "Puls podijeljen sa sistoličkim tlakom",
+"o": [
+[
+"< 0.6",
+0
+],
+[
+"0,6 do < 1,0",
+1
+],
+[
+"1,0 do < 1,4",
+2
+],
+[
+"≥ 1.4",
+3
+]
+]
+}
+],
+"res": [
+[
+0,
+0,
+"Bez šoka",
+"Nastavi s procjenom: trend vrijedi više od jedne vrijednosti."
+],
+[
+1,
+1,
+"Blagi šok ili uredno",
+"Vrijednosti do 0,7 uobičajene su u mirovanju. Iznad 0,9 aktivno traži krvarenje."
+],
+[
+2,
+2,
+"Umjereni šok",
+"Pronađi i zaustavi krvarenje. Krvni pripravci spremni, traneksamična kiselina ako je < 3 h od traume."
+],
+[
+3,
+3,
+"Teški šok",
+"Aktiviraj masivnu transfuziju i odmah kontroliraj krvarenje."
+]
+],
+"note": "Bodovi samo označavaju raspon. Primjer: puls 110 i sistolički 100 = 1,1. Lažno nizak uz beta-blokatore, elektrostimulator, stariju dob ili kod sportaša. Kod postpartalnog krvarenja ≥ 0,9 već je alarm.",
+"ref": "Mutschler 2013"
+},
+{
+"id": "s32",
+"n": "LRINEC",
+"cat": "infecto",
+"use": "Nekrotizirajući fasciitis: laboratorijski rizik",
+"items": [
+{
+"t": "CRP ≥ 150 mg/L",
+"o": [
+[
+"Ne",
+0
+],
+[
+"Da",
+4
+]
+]
+},
+{
+"t": "Leukociti po mm³",
+"o": [
+[
+"< 15,000",
+0
+],
+[
+"15,000-25,000",
+1
+],
+[
+"> 25,000",
+2
+]
+]
+},
+{
+"t": "Hemoglobin u g/dL",
+"o": [
+[
+"> 13.5",
+0
+],
+[
+"11.0-13.5",
+1
+],
+[
+"< 11.0",
+2
+]
+]
+},
+{
+"t": "Natrij < 135 mEq/L",
+"o": [
+[
+"Ne",
+0
+],
+[
+"Da",
+2
+]
+]
+},
+{
+"t": "Kreatinin > 1,6 mg/dL [141 µmol/L]",
+"o": [
+[
+"Ne",
+0
+],
+[
+"Da",
+2
+]
+]
+},
+{
+"t": "Glukoza > 180 mg/dL [10 mmol/L]",
+"o": [
+[
+"Ne",
+0
+],
+[
+"Da",
+1
+]
+]
+}
+],
+"res": [
+[
+0,
+5,
+"Nizak zbroj",
+"NE isključuje ga. Ako je bol nerazmjerna nalazu, svejedno zovi kirurga."
+],
+[
+6,
+7,
+"Srednja",
+"Jaka sumnja: odmah kirurg, antibiotici širokog spektra."
+],
+[
+8,
+13,
+"Visok",
+"Vrlo vjerojatno: hitna kirurška eksploracija, antibiotici uključujući klindamicin ili linezolid."
+]
+],
+"note": "Niska osjetljivost. Dijagnoza je klinička i kirurška: nikad ne odgađaj eksploraciju zbog zbroja ili snimke.",
+"ref": "Wong 2004; WSES/SIS-E 2018"
+},
+{
+"id": "s33",
+"n": "LEMON",
+"cat": "shock",
+"use": "Predvidi otežanu intubaciju",
+"items": [
+{
+"t": "Pogledaj: ozljeda lica",
+"o": [
+[
+"Ne",
+0
+],
+[
+"Da",
+1
+]
+]
+},
+{
+"t": "Pogledaj: veliki sjekutići",
+"o": [
+[
+"Ne",
+0
+],
+[
+"Da",
+1
+]
+]
+},
+{
+"t": "Pogledaj: brada ili brkovi",
+"o": [
+[
+"Ne",
+0
+],
+[
+"Da",
+1
+]
+]
+},
+{
+"t": "Pogledaj: velik jezik",
+"o": [
+[
+"Ne",
+0
+],
+[
+"Da",
+1
+]
+]
+},
+{
+"t": "Procijeni: otvaranje usta < 3 prsta",
+"o": [
+[
+"Ne",
+0
+],
+[
+"Da",
+1
+]
+]
+},
+{
+"t": "Procijeni: od brade do hioida < 3 prsta",
+"o": [
+[
+"Ne",
+0
+],
+[
+"Da",
+1
+]
+]
+},
+{
+"t": "Procijeni: od hioida do tireoidnog usjeka < 2 prsta",
+"o": [
+[
+"Ne",
+0
+],
+[
+"Da",
+1
+]
+]
+},
+{
+"t": "Mallampati III ili IV",
+"o": [
+[
+"Ne",
+0
+],
+[
+"Da",
+1
+]
+]
+},
+{
+"t": "Opstrukcija: epiglotitis, apsces, tumor, hematom, stridor",
+"o": [
+[
+"Ne",
+0
+],
+[
+"Da",
+1
+]
+]
+},
+{
+"t": "Smanjena pokretljivost vrata ili ovratnik",
+"o": [
+[
+"Ne",
+0
+],
+[
+"Da",
+1
+]
+]
+}
+],
+"res": [
+[
+0,
+0,
+"Bez prediktora",
+"Poteškoće su i dalje moguće: uvijek imaj plan B i spremno supraglotično pomagalo."
+],
+[
+1,
+10,
+"Mogući otežan dišni put",
+"Najiskusniji operater, videolaringoskop i bougie odmah, optimalna preoksigenacija, otvoren set za krikotireotomiju. Razmotri intubaciju budnog pacijenta."
+]
+],
+"note": "Više bodova znači teže, ali nema validirane granice. Sama opstrukcija dovoljan je razlog da zoveš pomoć.",
+"ref": "Reed 2005"
+},
+{
+"id": "s34",
+"n": "Centorov zbroj prema McIsaacu",
+"cat": "infecto",
+"use": "Grlobolja: koga testirati na streptokok",
+"items": [
+{
+"t": "Temperatura > 38 °C",
+"o": [
+[
+"Ne",
+0
+],
+[
+"Da",
+1
+]
+]
+},
+{
+"t": "Bez kašlja",
+"o": [
+[
+"Ne",
+0
+],
+[
+"Da",
+1
+]
+]
+},
+{
+"t": "Bolni prednji vratni limfni čvorovi",
+"o": [
+[
+"Ne",
+0
+],
+[
+"Da",
+1
+]
+]
+},
+{
+"t": "Otečene tonzile ili eksudat",
+"o": [
+[
+"Ne",
+0
+],
+[
+"Da",
+1
+]
+]
+},
+{
+"t": "Dob",
+"o": [
+[
+"15-44 godine",
+0
+],
+[
+"≥ 45 godina",
+-1
+]
+]
+}
+],
+"res": [
+[
+-1,
+1,
+"Mala vjerojatnost",
+"Bez testa, bez antibiotika. Simptomatsko liječenje."
+],
+[
+2,
+3,
+"Srednja",
+"Brzi test ili kultura. Antibiotik samo ako je pozitivan."
+],
+[
+4,
+4,
+"Velika vjerojatnost",
+"Testiraj i liječi ako je pozitivan. Ako nema testa, razmotri antibiotik."
+]
+],
+"note": "Prvo isključi opasnu grlobolju: slinjenje, trizmus, stridor, prigušen glas, oteklina vrata. Ako liječiš: penicilin V 500 mg p.o. svakih 12 h tijekom 10 dana.",
+"ref": "McIsaac 1998; IDSA 2012"
+},
+{
+"id": "s35",
+"n": "FOUR zbroj",
+"cat": "neuro",
+"use": "Koma, vrijedi i kod intubiranog pacijenta",
+"items": [
+{
+"t": "Očni odgovor",
+"o": [
+[
+"Oči otvara ili su otvorene, prati ili trepće na nalog",
+4
+],
+[
+"Otvorene, ali ne prati",
+3
+],
+[
+"Zatvorene, otvara na glasan zvuk",
+2
+],
+[
+"Zatvorene, otvara na bol",
+1
+],
+[
+"Zatvorene i na bol",
+0
+]
+]
+},
+{
+"t": "Motorički odgovor",
+"o": [
+[
+"Palac gore, šaka ili znak V",
+4
+],
+[
+"Lokalizira bol",
+3
+],
+[
+"Fleksija na bol",
+2
+],
+[
+"Ekstenzija na bol",
+1
+],
+[
+"Bez odgovora ili generalizirani mioklonički status",
+0
+]
+]
+},
+{
+"t": "Refleksi moždanog debla",
+"o": [
+[
+"Zjenični i kornealni refleksi prisutni",
+4
+],
+[
+"Jedna zjenica široka i fiksirana",
+3
+],
+[
+"Zjenični ili kornealni refleksi odsutni",
+2
+],
+[
+"Zjenični i kornealni refleksi odsutni",
+1
+],
+[
+"Zjenični i kornealni refleksi te refleks kašlja odsutni",
+0
+]
+]
+},
+{
+"t": "Disanje",
+"o": [
+[
+"Nije intubiran, pravilno disanje",
+4
+],
+[
+"Nije intubiran, Cheyne-Stokes",
+3
+],
+[
+"Nije intubiran, nepravilno",
+2
+],
+[
+"Diše iznad frekvencije ventilatora",
+1
+],
+[
+"Diše frekvencijom ventilatora ili apneja",
+0
+]
+]
+}
+],
+"res": [
+[
+0,
+0,
+"Bez odgovora",
+"Isključi sedaciju, hipotermiju, intoksikaciju i neuromuskularni blok. Zatim razmotri formalno utvrđivanje moždane smrti."
+],
+[
+1,
+8,
+"Teško oštećenje",
+"Osiguraj dišni put, hitni CT, liječi povišen intrakranijski tlak kod znakova hernijacije."
+],
+[
+9,
+15,
+"Oštećenje",
+"Pronađi uzrok. Ponavljaj svakih sat vremena: pad je alarm."
+],
+[
+16,
+16,
+"Uredno",
+"Bez oštećenja prema ovoj ljestvici."
+]
+],
+"note": "Rasponi su opisni: nema univerzalne granice. Što je zbroj niži, smrtnost je veća.",
+"ref": "Wijdicks 2005"
+},
+{
+"id": "s36",
+"n": "Revidirani trauma zbroj (trijaža)",
+"cat": "trauma",
+"use": "Trijaža traume pri prvom kontaktu",
+"items": [
+{
+"t": "Glasgowska ljestvica kome",
+"o": [
+[
+"13-15",
+4
+],
+[
+"9-12",
+3
+],
+[
+"6-8",
+2
+],
+[
+"4-5",
+1
+],
+[
+"3",
+0
+]
+]
+},
+{
+"t": "Sistolički tlak u mmHg",
+"o": [
+[
+"> 89",
+4
+],
+[
+"76-89",
+3
+],
+[
+"50-75",
+2
+],
+[
+"1-49",
+1
+],
+[
+"0",
+0
+]
+]
+},
+{
+"t": "Frekvencija disanja u min",
+"o": [
+[
+"10-29",
+4
+],
+[
+"> 29",
+3
+],
+[
+"6-9",
+2
+],
+[
+"1-5",
+1
+],
+[
+"0",
+0
+]
+]
+}
+],
+"res": [
+[
+0,
+0,
+"Bez znakova života",
+"Liječi kao traumatski srčani zastoj: prvo reverzibilni uzroci, osim ako je uzaludno."
+],
+[
+1,
+10,
+"Kritično",
+"Odmah reanimacija i trauma tim. Premjesti u trauma centar."
+],
+[
+11,
+11,
+"Hitno",
+"Trauma centar ili procjena trauma tima."
+],
+[
+12,
+12,
+"Uredna fiziologija",
+"Ne isključuje tešku ozljedu: razmotri mehanizam, anatomiju i dob."
+]
+],
+"note": "Neponderirana trijažna verzija (0-12), a ne ponderirana za predviđanje preživljenja.",
+"ref": "Champion 1989"
+},
+{
+"id": "s37",
+"n": "Tokijski kriteriji: akutni kolecistitis",
+"cat": "cirugia",
+"use": "Stupanj težine nakon postavljene dijagnoze kolecistitisa",
+"items": [
+{
+"t": "Hipotenzija koja traži dopamin ≥ 5 mcg/kg/min ili bilo koju dozu noradrenalina (stupanj III)",
+"o": [
+[
+"Ne",
+0
+],
+[
+"Da",
+10
+]
+]
+},
+{
+"t": "Snižena razina svijesti (stupanj III)",
+"o": [
+[
+"Ne",
+0
+],
+[
+"Da",
+10
+]
+]
+},
+{
+"t": "PaO2/FiO2 < 300 (stupanj III)",
+"o": [
+[
+"Ne",
+0
+],
+[
+"Da",
+10
+]
+]
+},
+{
+"t": "Oligurija ili kreatinin > 2,0 mg/dL [177 µmol/L] (stupanj III)",
+"o": [
+[
+"Ne",
+0
+],
+[
+"Da",
+10
+]
+]
+},
+{
+"t": "INR > 1,5 (stupanj III)",
+"o": [
+[
+"Ne",
+0
+],
+[
+"Da",
+10
+]
+]
+},
+{
+"t": "Trombociti < 100.000/mm³ (stupanj III)",
+"o": [
+[
+"Ne",
+0
+],
+[
+"Da",
+10
+]
+]
+},
+{
+"t": "Leukociti > 18.000/mm³ (stupanj II)",
+"o": [
+[
+"Ne",
+0
+],
+[
+"Da",
+1
+]
+]
+},
+{
+"t": "Palpabilna bolna masa u gornjem desnom kvadrantu (stupanj II)",
+"o": [
+[
+"Ne",
+0
+],
+[
+"Da",
+1
+]
+]
+},
+{
+"t": "Simptomi > 72 h (stupanj II)",
+"o": [
+[
+"Ne",
+0
+],
+[
+"Da",
+1
+]
+]
+},
+{
+"t": "Izražena lokalna upala: gangrena, apsces, bilijarni peritonitis, emfizematozni (stupanj II)",
+"o": [
+[
+"Ne",
+0
+],
+[
+"Da",
+1
+]
+]
+}
+],
+"res": [
+[
+0,
+0,
+"Stupanj I: blagi",
+"Antibiotici i rana laparoskopska kolecistektomija."
+],
+[
+1,
+9,
+"Stupanj II: umjereni",
+"Antibiotici i rana kolecistektomija u iskusnom centru. Drenaža ako operacija nije moguća."
+],
+[
+10,
+64,
+"Stupanj III: teški",
+"Potpora organima, JIL, antibiotici širokog spektra. Hitna drenaža ili operacija prema općem stanju."
+]
+],
+"note": "Bodovi su samo šifra: bilo koja disfunkcija organa = stupanj III, bilo koji lokalni kriterij bez disfunkcije organa = stupanj II.",
+"ref": "Tokyo Guidelines 2018"
+},
+{
+"id": "s38",
+"n": "MASCC",
+"cat": "infecto",
+"use": "Febrilna neutropenija: nizak ili visok rizik",
+"items": [
+{
+"t": "Opterećenje simptomima",
+"o": [
+[
+"Teški simptomi ili moribundan",
+0
+],
+[
+"Umjereni simptomi",
+3
+],
+[
+"Bez simptoma ili blagi",
+5
+]
+]
+},
+{
+"t": "Sistolički tlak iznad 90 mmHg",
+"o": [
+[
+"Ne",
+0
+],
+[
+"Da",
+5
+]
+]
+},
+{
+"t": "Nema KOPB",
+"o": [
+[
+"Ne",
+0
+],
+[
+"Da",
+4
+]
+]
+},
+{
+"t": "Solidni tumor, ili hematološki bez ranije gljivične infekcije",
+"o": [
+[
+"Ne",
+0
+],
+[
+"Da",
+4
+]
+]
+},
+{
+"t": "Bez dehidracije koja traži i.v. tekućinu",
+"o": [
+[
+"Ne",
+0
+],
+[
+"Da",
+3
+]
+]
+},
+{
+"t": "Vrućica počela izvan bolnice",
+"o": [
+[
+"Ne",
+0
+],
+[
+"Da",
+3
+]
+]
+},
+{
+"t": "Dob < 60 godina",
+"o": [
+[
+"Ne",
+0
+],
+[
+"Da",
+2
+]
+]
+}
+],
+"res": [
+[
+0,
+20,
+"Visok rizik",
+"Hospitaliziraj. I.v. antipseudomonasni beta-laktam unutar 60 min: ne čekaj nalaze."
+],
+[
+21,
+26,
+"Nizak rizik",
+"Prva doza na hitnoj, promatraj ≥ 4 h. Ambulantno p.o. liječenje samo ako je stabilan, ima podršku i brz pristup bolnici te uz suglasnost onkologa."
+]
+],
+"note": "Ovdje je Da dobar odgovor. Zbroj ne zamjenjuje prosudbu: očekivana neutropenija > 7 dana, akutna leukemija, pneumonija ili disfunkcija organa visok su rizik bez obzira na zbroj.",
+"ref": "Klastersky 2000; ASCO/IDSA 2018"
+},
+{
+"id": "s39",
+"n": "Burch-Wartofsky zbroj",
+"cat": "endo",
+"use": "Vjerojatnost tireotoksične krize",
+"items": [
+{
+"t": "Temperatura",
+"o": [
+[
+"< 37,2 °C",
+0
+],
+[
+"37,2-37,7 °C",
+5
+],
+[
+"37,8-38,2 °C",
+10
+],
+[
+"38,3-38,8 °C",
+15
+],
+[
+"38,9-39,4 °C",
+20
+],
+[
+"39,5-39,9 °C",
+25
+],
+[
+"≥ 40 °C",
+30
+]
+]
+},
+{
+"t": "Središnji živčani sustav",
+"o": [
+[
+"Uredno",
+0
+],
+[
+"Blago: agitacija",
+10
+],
+[
+"Umjereno: delirij, psihoza, izrazita letargija",
+20
+],
+[
+"Teško: konvulzije ili koma",
+30
+]
+]
+},
+{
+"t": "Probavni sustav i jetra",
+"o": [
+[
+"Uredno",
+0
+],
+[
+"Proljev, mučnina, povraćanje ili bol u trbuhu",
+10
+],
+[
+"Neobjašnjena žutica",
+20
+]
+]
+},
+{
+"t": "Srčana frekvencija u min",
+"o": [
+[
+"< 90",
+0
+],
+[
+"90-109",
+5
+],
+[
+"110-119",
+10
+],
+[
+"120-129",
+15
+],
+[
+"130-139",
+20
+],
+[
+"≥ 140",
+25
+]
+]
+},
+{
+"t": "Srčano zatajenje",
+"o": [
+[
+"Nema",
+0
+],
+[
+"Blago: edemi stopala",
+5
+],
+[
+"Umjereno: krepitacije obostrano bazalno",
+10
+],
+[
+"Teško: plućni edem",
+15
+]
+]
+},
+{
+"t": "Fibrilacija atrija",
+"o": [
+[
+"Ne",
+0
+],
+[
+"Da",
+10
+]
+]
+},
+{
+"t": "Prepoznat precipitirajući čimbenik",
+"o": [
+[
+"Ne",
+0
+],
+[
+"Da",
+10
+]
+]
+}
+],
+"res": [
+[
+0,
+24,
+"Kriza malo vjerojatna",
+"Traži drugi uzrok. Simptomatsku tireotoksikozu svejedno liječi."
+],
+[
+25,
+44,
+"Prijeteća kriza",
+"Hospitaliziraj i monitoriraj. Započni liječenje ako je klinička sumnja visoka."
+],
+[
+45,
+140,
+"Vrlo sugestivno za krizu",
+"Liječi odmah, ne čekaj hormone: beta-blokator, tionamid, jod ≥ 1 h kasnije, hidrokortizon. JIL."
+]
+],
+"note": "Osjetljiv je, ali nije specifičan: i sepsa daje visok zbroj.",
+"ref": "Burch and Wartofsky 1993; ATA 2016"
+},
+{
+"id": "s40",
+"n": "KDIGO stadij akutnog oštećenja bubrega",
+"cat": "renal",
+"use": "Težina akutnog oštećenja bubrega",
+"items": [
+{
+"t": "Odaberi lošije: kreatinin ili diurezu",
+"o": [
+[
+"Nijedan kriterij nije ispunjen",
+0
+],
+[
+"Kreatinin 1,5-1,9 puta početna vrijednost, ili porast ≥ 0,3 mg/dL [26,5 µmol/L] u 48 h, ili diureza < 0,5 ml/kg/h tijekom 6-12 h",
+1
+],
+[
+"Kreatinin 2,0-2,9 puta početna vrijednost, ili diureza < 0,5 ml/kg/h tijekom ≥ 12 h",
+2
+],
+[
+"Kreatinin ≥ 3 puta početna vrijednost ili ≥ 4,0 mg/dL [353,6 µmol/L], ili dijaliza, ili diureza < 0,3 ml/kg/h tijekom ≥ 24 h, ili anurija ≥ 12 h",
+3
+]
+]
+}
+],
+"res": [
+[
+0,
+0,
+"Nema akutnog oštećenja bubrega",
+"Ponovi kreatinin za 24-48 h kod izloženosti ili oligurije."
+],
+[
+1,
+1,
+"Stadij 1",
+"Pronađi uzrok, korigiraj volumen, ukini nefrotoksične lijekove, ponovi kreatinin za 24 h."
+],
+[
+2,
+2,
+"Stadij 2",
+"Isto, uz prijem, UZV, satnu diurezu i prilagodbu doza lijekova."
+],
+[
+3,
+3,
+"Stadij 3",
+"Odmah nefrolog. Provjeri kriterije za hitnu dijalizu: kalij, acidoza, volumno opterećenje, uremija."
+]
+],
+"note": "Porast od 1,5 puta mora biti poznat ili se pretpostavlja da je nastao u zadnjih 7 dana. Za kreatinin ≥ 4,0 mg/dL mora biti ispunjen i kriterij akutnog porasta.",
+"ref": "KDIGO 2012"
+}
+]

@@ -1,0 +1,2529 @@
+[
+{
+"id": "047",
+"sp": "electro",
+"t": "Hyperkaliämie",
+"s": "Kalium ≥ 6 mEq/L oder EKG-Veränderungen",
+"sev": "high",
+"k": [
+[
+"≥ 6 mEq/L",
+"Serumkalium"
+],
+[
+"Hohe spitze T-Wellen",
+"erstes EKG-Zeichen"
+],
+[
+"Breiter QRS",
+"bereits dringend"
+]
+],
+"ask": [
+"Sofort 12-Kanal-EKG, vor dem Labor",
+"Elektrolyte und BGA",
+"Harnstoff, Kreatinin, Glukose",
+"Digoxin?"
+],
+"pearl": "Kalzium senkt das Kalium nicht: es schützt das Herz für 30-60 min.",
+"steps": [
+{
+"h": "EKG-Veränderungen: Herz schützen",
+"d": [
+"Kalziumglukonat 10 % · 10-30 ml i.v."
+],
+"n": "10 ml über 5-10 min, wiederholen, wenn die EKG-Veränderungen anhalten, oder 30 ml über 10 min (UKKA). Unter Digoxin: über 20-30 min."
+},
+{
+"h": "K⁺ in die Zellen verschieben",
+"d": [
+"Normalinsulin · 10 I.E. i.v.",
+"Glukose · 25 g i.v. (50 ml mit 50 % oder 250 ml mit 10 %)",
+"Salbutamol vernebelt · 10-20 mg"
+],
+"n": "Insulin mit Glukose über 15-30 min. Salbutamol 10 mg bei KHK."
+},
+{
+"h": "Ausgangs-BZ < 126 mg/dL (7 mmol/L)?",
+"d": [
+"Glukose 10 % · 50 ml/h i.v. für 5 h"
+],
+"n": "Nach Insulin-Glukose."
+},
+{
+"h": "Metabolische Azidose mit pH < 7,2?",
+"d": [
+"Natriumbikarbonat · 50 mEq i.v."
+],
+"n": "50 ml mit 8,4 % über 5-10 min. Nicht als Routine."
+},
+{
+"h": "K⁺ eliminieren",
+"d": [
+"Furosemid · 40-80 mg langsam i.v.",
+"Natrium-Zirkonium-Cyclosilikat · 10 g p.o. alle 8 h"
+],
+"n": "Furosemid nur bei erhaltener Diurese. Kaliumbinder: bis 72 h."
+}
+],
+"warn": [
+"Kalzium und Bikarbonat im selben Zugang: fallen aus",
+"Insulin ohne stündlichen BZ: späte Hypoglykämie, schlimmer bei Niereninsuffizienz",
+"Einem normalen EKG trauen"
+],
+"call": [
+"EKG normalisiert sich nicht, Anurie, K⁺ ≥ 6,5 trotz Therapie oder Dialysepatient → Intensivstation und Nephrologie"
+],
+"out": [
+"EKG wiederholen",
+"K⁺ nach 1, 2, 4 und 6 h",
+"BZ stündlich für 6 h",
+"ACE-Hemmer, Spironolacton, Kaliumpräparate abgesetzt"
+],
+"kw": [
+"Kalium hoch",
+"Schwäche",
+"spitze T-Welle",
+"Dialyse",
+"Niereninsuffizienz"
+],
+"ref": "UKKA 2023, ERC 2021",
+"ecg": [
+[
+"Hohes spitzes T",
+"peakedT"
+],
+[
+"Breiter QRS",
+"wideQRS"
+]
+]
+},
+{
+"id": "048",
+"sp": "electro",
+"t": "Hypokaliämie",
+"s": "K⁺ < 3,5 mEq/L; schwer, wenn < 2,5 oder EKG-Veränderungen",
+"sev": "high",
+"k": [
+[
+"< 2,5 mEq/L",
+"schwer"
+],
+[
+"U-Wellen, langes QT",
+"EKG-Zeichen"
+],
+[
+"Niedriges Mg²⁺",
+"üblicher Begleiter"
+]
+],
+"ask": [
+"12-Kanal-EKG",
+"Elektrolyte mit Magnesium",
+"Kreatinin und BGA",
+"Diuretika, Erbrechen, Diarrhö, Insulin, Beta-Mimetika?"
+],
+"pearl": "Steigt das Kalium nicht, ist das Magnesium niedrig: beides ersetzen.",
+"steps": [
+{
+"h": "Leicht, keine EKG-Veränderungen (3,0-3,4)",
+"d": [
+"Kaliumchlorid · 20-40 mEq p.o., 2-3-mal täglich"
+],
+"n": "Zum Essen."
+},
+{
+"h": "< 3,0, EKG-Veränderungen oder kann nicht schlucken",
+"d": [
+"Kaliumchlorid · 40 mEq in 1 L NaCl 0,9 % i.v."
+],
+"n": "Mit 250 ml/h = 10 mEq/h. Peripher sicher."
+},
+{
+"h": "< 2,5 mit Arrhythmie oder Lähmung",
+"d": [
+"Kaliumchlorid · bis 20 mEq/h i.v."
+],
+"n": "Über Infusionspumpe, bevorzugt ZVK, EKG-Dauerüberwachung."
+},
+{
+"h": "Magnesium niedrig, langes QT oder therapierefraktär",
+"d": [
+"Magnesiumsulfat · 2 g i.v."
+],
+"n": "In 100 ml NaCl 0,9 % über 30-60 min. Torsade: über 10 min."
+},
+{
+"h": "Kreislaufstillstand oder unmittelbar drohend",
+"d": [
+"Kaliumchlorid · 20 mEq i.v. über 10 min",
+"Dann 10 mEq i.v. über 5-10 min"
+],
+"n": "Verdünnt, ZVK, Reanimationsteam anwesend."
+}
+],
+"warn": [
+"Unverdünntes Kalium als i.v. Bolus: tödlich",
+"In Glukose verdünnen: die Insulinausschüttung senkt K⁺ weiter",
+"Volle Dosen bei Niereninsuffizienz: halbieren und früh kontrollieren"
+],
+"call": [
+"K⁺ < 2,5, Arrhythmie, Atemschwäche oder Bedarf > 10 mEq/h → Monitorplatz oder Intensivstation"
+],
+"out": [
+"K⁺ alle 2-4 h unter i.v. Ersatz",
+"EKG wiederholen",
+"Mg²⁺ ausgeglichen",
+"Ursache gefunden und Medikament abgesetzt"
+],
+"kw": [
+"Kalium niedrig",
+"Schwäche",
+"Muskelkrämpfe",
+"U-Welle",
+"Diuretika",
+"Lähmung"
+],
+"ref": "ERC 2021, AHA 2020",
+"ecg": [
+[
+"Torsade-Risiko",
+"torsades"
+]
+]
+},
+{
+"id": "049",
+"sp": "electro",
+"t": "Schwere symptomatische Hyponatriämie",
+"s": "Niedriges Natrium mit Krampfanfall, Koma, Erbrechen oder Atemnot",
+"sev": "max",
+"k": [
+[
+"Krampfanfall oder Koma",
+"vor der Ursache behandeln"
+],
+[
+"+5 mEq/L",
+"dieser Anstieg bildet das Ödem zurück"
+],
+[
+"≤ 10 mEq/L",
+"Maximum in den ersten 24 h"
+]
+],
+"ask": [
+"Natrium, Kalium, Glukose",
+"Serumosmolalität, Urinosmolalität und Urin-Natrium",
+"Kreatinin, BGA",
+"CCT bei fokalen Zeichen, Trauma oder fehlender Besserung"
+],
+"pearl": "Die Symptome, nicht die Zahl, entscheiden über hypertones NaCl.",
+"steps": [
+{
+"h": "Atemweg sichern, Sauerstoff, Monitor",
+"d": []
+},
+{
+"h": "Jetzt hypertones NaCl",
+"d": [
+"NaCl 3 % · 150 ml i.v. über 20 min"
+],
+"n": "Peripherer Zugang möglich. Kein 3-%-Beutel: aus 500 ml NaCl 0,9 % 55 ml entnehmen und 55 ml NaCl 20 % zugeben."
+},
+{
+"h": "Na⁺ nach 20 min prüfen; weiter symptomatisch?",
+"d": [
+"NaCl 3 % · 150 ml über 20 min wiederholen"
+],
+"n": "Bis die Symptome abklingen oder Na⁺ um 5 mEq/L steigt; meist maximal 3 Boli."
+},
+{
+"h": "Gebessert: hypertones NaCl stoppen",
+"d": [
+"NaCl 0,9 % · minimales Volumen zum Offenhalten des Zugangs"
+],
+"n": "Dann ursachenspezifische Therapie beginnen."
+},
+{
+"h": "Steigt zu schnell (> 10 in 24 h)",
+"d": [
+"Glukose 5 % · 10 ml/kg i.v. über 1 h",
+"Desmopressin · 2 mcg i.v."
+],
+"n": "Mit fachärztlicher Beratung. Desmopressin höchstens alle 8 h."
+}
+],
+"warn": [
+"Bis zum Normalwert korrigieren: osmotische Demyelinisierung, irreversibel",
+"Alkoholismus, Mangelernährung, Lebererkrankung, niedriges K⁺ oder Na⁺ ≤ 105: Grenze 8 mEq/L in 24 h",
+"NaCl 0,9 % bei SIADH: das Natrium kann weiter fallen",
+"Auch Kaliumersatz hebt das Natrium"
+],
+"call": [
+"Alle → Intensivstation",
+"Koma besteht nach +5 mEq/L weiter → CCT, andere Ursache"
+],
+"out": [
+"Na⁺ nach 1, 6, 12 und 24 h",
+"Urin stündlich: > 100 ml/h warnt vor Überkorrektur",
+"24-h-Grenze in der Kurve notiert"
+],
+"kw": [
+"Natrium niedrig",
+"Krampfanfall",
+"Verwirrtheit",
+"Marathon",
+"Ecstasy",
+"SIADH"
+],
+"ref": "ESE/ESICM/ERA-EDTA 2014"
+},
+{
+"id": "050",
+"sp": "electro",
+"t": "Hyponatriämie ohne schwere Symptome",
+"s": "Na⁺ < 135 mEq/L ohne Krampfanfall, Koma oder Erbrechen",
+"sev": "mod",
+"k": [
+[
+"< 135 mEq/L",
+"Definition"
+],
+[
+"Volumenstatus",
+"steuert die Therapie"
+],
+[
+"≤ 10 mEq/L",
+"Maximum in den ersten 24 h"
+]
+],
+"ask": [
+"Glukose: 2,4 mEq/L addieren pro 100 mg/dL (5,5 mmol/L) über der Norm",
+"Serumosmolalität",
+"Urinosmolalität und Urin-Natrium",
+"Kalium, Kreatinin, TSH, Morgencortisol",
+"Thiazid, SSRI, Carbamazepin?"
+],
+"pearl": "Urin-Na⁺ ≤ 30 mEq/L spricht für niedriges effektives Volumen; > 30 bei Euvolämie ohne Diuretikum für SIADH.",
+"steps": [
+{
+"h": "Auslösendes Medikament und hypotone Lösungen absetzen",
+"d": []
+},
+{
+"h": "Trockener Patient",
+"d": [
+"NaCl 0,9 % · 0,5-1 ml/kg/h i.v."
+],
+"n": "Hypotonie: Boli zu 500 ml haben Vorrang."
+},
+{
+"h": "Euvoläm (SIADH)",
+"d": [
+"Trinkmengenbeschränkung · < 1 L/Tag",
+"Harnstoff · 0,25-0,5 g/kg/Tag p.o."
+],
+"n": "Harnstoff ist Zweitlinie, wenn verfügbar."
+},
+{
+"h": "Ödeme: Herzinsuffizienz, Zirrhose",
+"d": [
+"Trinkmengenbeschränkung · < 1 L/Tag",
+"Furosemid · 40 mg i.v."
+],
+"n": "Furosemid bei Überwässerung."
+},
+{
+"h": "V. a. Nebenniereninsuffizienz",
+"d": [
+"Hydrocortison · 100 mg i.v."
+],
+"n": "Vorher Cortisol abnehmen, wenn ohne Verzögerung."
+},
+{
+"h": "Neue Verwirrtheit oder starke Übelkeit",
+"d": [
+"NaCl 3 % · 150 ml i.v. über 20 min, einmalig"
+],
+"n": "Dann Na⁺ kontrollieren."
+}
+],
+"warn": [
+"NaCl bei trockenem Patienten: ist das Volumen aufgefüllt, überkorrigiert die Wasserdiurese",
+"Grenze 8 mEq/L pro 24 h bei Alkoholismus, Mangelernährung, Lebererkrankung oder niedrigem K⁺",
+"Thiazid bei Entlassung wieder ansetzen",
+"SIADH diagnostizieren ohne Cortisol und Schilddrüse"
+],
+"call": [
+"Na⁺ < 125, neue Symptome oder unklare Ursache → aufnehmen",
+"Krampfanfall, Koma, Erbrechen → Protokoll schwere Form und Intensivstation"
+],
+"out": [
+"Na⁺ alle 6 h am Tag 1, wenn behandelt",
+"Urinausscheidung",
+"Auslösendes Medikament abgesetzt",
+"Datum der Na⁺-Kontrolle bei Entlassung festgelegt"
+],
+"kw": [
+"Natrium niedrig",
+"SIADH",
+"Thiazid",
+"Stürze im Alter",
+"Verwirrtheit"
+],
+"ref": "ESE/ESICM/ERA-EDTA 2014"
+},
+{
+"id": "051",
+"sp": "electro",
+"t": "Hypernatriämie",
+"s": "Na⁺ > 145 mEq/L; schwer, wenn > 160 oder Bewusstseinsveränderung",
+"sev": "high",
+"k": [
+[
+"> 145 mEq/L",
+"Definition"
+],
+[
+"Wassermangel",
+"fast immer die Ursache"
+],
+[
+"≤ 10 mEq/L",
+"Abfall pro 24 h, wenn chronisch"
+]
+],
+"ask": [
+"Natrium, Kalium, Glukose, Kalzium",
+"Kreatinin und Harnstoff",
+"Urinosmolalität und Urinausscheidung",
+"Beginn: vor weniger oder mehr als 48 h?"
+],
+"pearl": "Wasserdefizit in Litern = 0,6 × kg × (Na⁺/140 − 1). Bei Frauen und älteren Männern 0,5 verwenden.",
+"steps": [
+{
+"h": "Zuerst der Schock",
+"d": [
+"NaCl 0,9 % oder balancierte Vollelektrolytlösung · 500 ml i.v. über 15 min"
+],
+"n": "Wiederholen, bis die Perfusion wiederhergestellt ist."
+},
+{
+"h": "Wasserdefizit berechnen",
+"d": [],
+"n": "Mann, 70 kg, Na⁺ 160: 0,6 × 70 × 0,14 = 6 L."
+},
+{
+"h": "Wasser ersetzen, bevorzugt enteral",
+"d": [
+"Wasser oral oder über Sonde · 200-300 ml alle 4 h",
+"Glukose 5 % · 100-150 ml/h i.v."
+],
+"n": "Ziel: Na⁺ um 0,4 mEq/L/h senken. Laufende Verluste addieren und nach jedem Na⁺ anpassen."
+},
+{
+"h": "Akut (< 48 h, Salzbelastung)",
+"d": [
+"Glukose 5 % i.v. · schneller"
+],
+"n": "Bis 1-2 mEq/L/h, auf der Intensivstation."
+},
+{
+"h": "Polyurie mit verdünntem Urin: Diabetes insipidus",
+"d": [
+"Desmopressin · 1-2 mcg i.v. oder s.c. alle 12 h"
+],
+"n": "Urinverluste mit Wasser ersetzen. Na⁺ engmaschig kontrollieren."
+}
+],
+"warn": [
+"Chronische Hypernatriämie schnell korrigieren: Hirnödem und Krampfanfälle",
+"Glukose 5 % schnell: Hyperglykämie und mehr Wasserverlust",
+"NaCl 0,9 % als einzige Lösung nach überwundenem Schock"
+],
+"call": [
+"Na⁺ > 160, Koma, Krampfanfall oder Diabetes insipidus → Intensivstation"
+],
+"out": [
+"Na⁺ alle 4-6 h",
+"BZ alle 4-6 h",
+"Flüssigkeitsbilanz",
+"Zugang zu Wasser bei Entlassung gesichert"
+],
+"kw": [
+"Natrium hoch",
+"Dehydratation",
+"ältere Menschen",
+"Durst",
+"Diabetes insipidus",
+"Pflegeheim"
+],
+"ref": "NICE CG174, Adrogué-Madias 2000"
+},
+{
+"id": "052",
+"sp": "electro",
+"t": "Hypokalzämie",
+"s": "Niedriges ionisiertes Kalzium mit Tetanie, Krampfanfall oder langem QT",
+"sev": "high",
+"k": [
+[
+"< 7,6 mg/dL",
+"schwer (1,9 mmol/L)"
+],
+[
+"Langes QT",
+"EKG-Zeichen"
+],
+[
+"Tetanie, Stridor",
+"sofort behandeln"
+]
+],
+"ask": [
+"12-Kanal-EKG",
+"Ionisiertes Kalzium, oder Gesamtkalzium mit Albumin",
+"Magnesium, Phosphat, Kalium",
+"Kreatinin, PTH, Vitamin D",
+"Kürzlich Schilddrüsen- oder Nebenschilddrüsen-OP?"
+],
+"pearl": "Korrigiertes Ca (mg/dL) = Gesamt + 0,8 × (4 − Albumin in g/dL). Ionisiertes Kalzium ist besser.",
+"steps": [
+{
+"h": "Symptome, langes QT oder schwer",
+"d": [
+"Kalziumglukonat 10 % · 10-20 ml i.v."
+],
+"n": "In 50-100 ml Glukose 5 % über 10 min unter EKG-Überwachung. Wiederholen, bis die Symptome aufhören."
+},
+{
+"h": "Dann Dauerinfusion",
+"d": [
+"Kalziumglukonat 10 % · 100 ml in 1 L NaCl 0,9 % oder Glukose 5 %"
+],
+"n": "Mit 50-100 ml/h, nach Kalzium titriert."
+},
+{
+"h": "Magnesium niedrig",
+"d": [
+"Magnesiumsulfat · 2 g i.v."
+],
+"n": "In 100 ml NaCl 0,9 % über 15-30 min. Bei Niereninsuffizienz langsamer und weniger."
+},
+{
+"h": "Leicht, keine Symptome",
+"d": [
+"Kalziumkarbonat · 1-2 g elementares Kalzium/Tag p.o., aufgeteilt",
+"Calcitriol · 0,25-0,5 mcg p.o. alle 12 h"
+],
+"n": "Calcitriol bei Hypoparathyreoidismus oder Niereninsuffizienz."
+}
+],
+"warn": [
+"Kalzium mit Bikarbonat oder Phosphat mischen: fällt aus",
+"Schneller Bolus: Bradykardie und Kreislaufstillstand, vor allem unter Digoxin",
+"Magnesium ignorieren: das Kalzium steigt nicht",
+"Kalziumchlorid über kleine Vene: Nekrose; es enthält 3-mal mehr Kalzium pro ml"
+],
+"call": [
+"Krampfanfall, Laryngospasmus, Arrhythmie oder Infusion nötig → Monitorplatz oder Intensivstation",
+"Nach Hals-OP → Operateur und Endokrinologie",
+"Dialysepatient → Nephrologie vor einer großen Infusion"
+],
+"out": [
+"Ca²⁺ nach 1 h, dann alle 4-6 h",
+"QT normalisiert",
+"Mg²⁺ ausgeglichen",
+"Orales Kalzium vor Ende der Infusion begonnen"
+],
+"kw": [
+"Kalzium niedrig",
+"Tetanie",
+"Muskelkrämpfe",
+"Kribbeln",
+"Trousseau-Zeichen",
+"Thyreoidektomie"
+],
+"ref": "Society for Endocrinology 2016"
+},
+{
+"id": "053",
+"sp": "electro",
+"t": "Hyperkalzämie",
+"s": "Kalzium ≥ 14 mg/dL oder symptomatisch bei jedem Wert",
+"sev": "high",
+"k": [
+[
+"≥ 14 mg/dL",
+"schwer (3,5 mmol/L)"
+],
+[
+"Kurzes QT",
+"EKG-Zeichen"
+],
+[
+"Krebs oder PTH",
+"9 von 10 Fällen"
+]
+],
+"ask": [
+"12-Kanal-EKG",
+"Kalzium mit Albumin, oder ionisiertes Kalzium",
+"Kreatinin, Kalium, Magnesium, Phosphat",
+"PTH vor der Therapie",
+"Vitamin D, Lithium, Thiazide?"
+],
+"pearl": "Alle kommen trocken an: Volumen ist das erste Medikament. Bisphosphonate brauchen 2-4 Tage, also früh beginnen.",
+"steps": [
+{
+"h": "Rehydrieren",
+"d": [
+"NaCl 0,9 % · 1 L i.v. über 1-2 h",
+"Dann 200 ml/h"
+],
+"n": "4-6 L in den ersten 24 h; weniger bei Herz- oder Niereninsuffizienz."
+},
+{
+"h": "Schwer oder symptomatisch: schnelle Überbrückung",
+"d": [
+"Calcitonin · 4 I.E./kg s.c. oder i.m. alle 12 h"
+],
+"n": "Wirkt nach 4-6 h, verliert die Wirkung nach 48 h."
+},
+{
+"h": "Nach der Rehydratation",
+"d": [
+"Zoledronsäure · 4 mg i.v."
+],
+"n": "In 100 ml NaCl 0,9 % über mindestens 15 min. Alternative: Pamidronat 60-90 mg in 500 ml über 4 h."
+},
+{
+"h": "KrCl < 35 ml/min oder therapierefraktär bei Krebs",
+"d": [
+"Denosumab · 120 mg s.c."
+],
+"n": "Facharztentscheidung. Risiko anhaltender Hypokalzämie: Vitamin D prüfen."
+},
+{
+"h": "Lymphom, Sarkoidose, Vitamin-D-Überdosierung",
+"d": [
+"Prednison · 40 mg p.o. täglich"
+],
+"n": "Erst Rücksprache, wenn ein Lymphom noch nicht biopsiert ist."
+}
+],
+"warn": [
+"Furosemid als Routine: verschlimmert die Dehydratation; nur bei Überwässerung",
+"Zoledronsäure vor Volumen: Nierenversagen",
+"Digoxin: Hyperkalzämie erhöht die Toxizität"
+],
+"call": [
+"Ca ≥ 14 mg/dL, Koma, Arrhythmie → Intensivstation",
+"Ca > 18 mg/dL, Anurie oder Herzinsuffizienz → Nephrologie zur Dialyse"
+],
+"out": [
+"Ca²⁺ und Kreatinin alle 6-12 h",
+"Urinausscheidung > 100 ml/h",
+"K⁺ und Mg²⁺ ersetzt",
+"Tumorsuche und PTH angefordert"
+],
+"kw": [
+"Kalzium hoch",
+"Verwirrtheit",
+"Verstopfung",
+"Polyurie",
+"Krebs",
+"Myelom"
+],
+"ref": "Society for Endocrinology 2016, Endocrine Society 2023"
+},
+{
+"id": "054",
+"sp": "electro",
+"t": "Hypomagnesiämie",
+"s": "Mg²⁺ < 1,7 mg/dL; schwer, wenn < 1,2 oder symptomatisch",
+"sev": "high",
+"k": [
+[
+"< 1,2 mg/dL",
+"schwer (0,5 mmol/L)"
+],
+[
+"Torsade",
+"gefürchtetstes Risiko"
+],
+[
+"K⁺ und Ca²⁺ niedrig",
+"an Magnesium denken"
+]
+],
+"ask": [
+"12-Kanal-EKG",
+"Magnesium, Kalium, Kalzium, Phosphat",
+"Kreatinin vor weiteren Dosen",
+"Alkohol, PPI, Diuretika, Diarrhö, Cisplatin?"
+],
+"pearl": "Serum-Magnesium kann bei leeren Speichern normal sein: behandeln, wenn K⁺ oder Ca²⁺ therapierefraktär ist.",
+"steps": [
+{
+"h": "Torsade",
+"d": [
+"Magnesiumsulfat · 2 g i.v. über 10 min"
+],
+"n": "4 ml mit 50 % in 100 ml NaCl 0,9 %. Pulslos: defibrillieren und 2 g als Bolus geben."
+},
+{
+"h": "Krampfanfall oder schwere Symptome",
+"d": [
+"Magnesiumsulfat · 2 g i.v. über 15 min"
+],
+"n": "In 100 ml verdünnt."
+},
+{
+"h": "Dann Speicher auffüllen",
+"d": [
+"Magnesiumsulfat · 4-6 g i.v. über 24 h"
+],
+"n": "In 500-1000 ml NaCl 0,9 % oder Glukose 5 %. Halbieren bei KrCl < 30."
+},
+{
+"h": "Leicht, keine Symptome",
+"d": [
+"Magnesiumoxid · 400 mg p.o., 1-2-mal täglich"
+],
+"n": "Diarrhö begrenzt die Dosis."
+},
+{
+"h": "K⁺ und Ca²⁺ ausgleichen",
+"d": [],
+"n": "Parallel; ohne Magnesium steigen sie nicht."
+}
+],
+"warn": [
+"Schneller Bolus bei vorhandenem Puls: Hypotonie und Bradykardie",
+"Volle Dosen bei Niereninsuffizienz: Atemstillstand",
+"Gramm, ml und mEq verwechseln: 1 g = 8 mEq = 2 ml mit 50 %",
+"Kein Antidot bereit: Kalziumglukonat 10 % 10-20 ml i.v. über 5-10 min"
+],
+"call": [
+"Arrhythmie, Krampfanfall oder Mg²⁺ < 1,2 mg/dL → Monitorplatz",
+"KrCl < 30 → Nephrologie"
+],
+"out": [
+"Patellarsehnenreflexe vorhanden",
+"Atemfrequenz > 12",
+"Mg²⁺ 6-12 h nach der Dosis",
+"PPI oder Diuretikum überprüft"
+],
+"kw": [
+"Magnesium niedrig",
+"Torsade",
+"Alkohol",
+"Tremor",
+"langes QT",
+"PPI"
+],
+"ref": "AHA 2020, ERC 2021",
+"ecg": [
+[
+"Torsade",
+"torsades"
+]
+]
+},
+{
+"id": "055",
+"sp": "electro",
+"t": "Hypophosphatämie",
+"s": "Phosphat < 2,5 mg/dL; schwer, wenn < 1 mg/dL",
+"sev": "mod",
+"k": [
+[
+"< 1 mg/dL",
+"schwer (0,32 mmol/L)"
+],
+[
+"Schwache Atmung",
+"Weaning-Versagen, Fatigue"
+],
+[
+"Refeeding, Ketoazidose",
+"klassische Situationen"
+]
+],
+"ask": [
+"Phosphat, Kalzium, Magnesium",
+"Kalium: entscheidet über das Salz",
+"Kreatinin und CK",
+"Alkohol, Mangelernährung, Refeeding, Insulin?"
+],
+"pearl": "Refeeding: das Phosphat fällt in den ersten 72 h der Ernährung. Thiamin vor Kalorien geben.",
+"steps": [
+{
+"h": "Refeeding-Risiko",
+"d": [
+"Thiamin · 200-300 mg i.v. täglich"
+],
+"n": "Erste Dosis vor Glukose oder Ernährung. Ernährung mit ≤ 10 kcal/kg/Tag beginnen."
+},
+{
+"h": "Leicht bis mittelschwer, kann schlucken",
+"d": [
+"Phosphat oral · 500 mg elementarer Phosphor, 2-3-mal täglich"
+],
+"n": "500 mg = 16 mmol. Kann Diarrhö verursachen."
+},
+{
+"h": "< 1 mg/dL oder symptomatisch",
+"d": [
+"Kalium- oder Natriumphosphat · 0,25-0,5 mmol/kg i.v. (maximal 45 mmol)"
+],
+"n": "Über 8-12 h, ≤ 7 mmol/h. In NaCl 0,9 % oder Glukose 5 %, ≤ 30 mmol pro 500 ml. Zuerst niedriges Ca²⁺ ausgleichen. Natriumsalz, wenn K⁺ ≥ 4."
+},
+{
+"h": "Kontrollieren und wiederholen",
+"d": [],
+"n": "Phosphat 2-4 h nach dem Ende. Auf oral umstellen, wenn > 2 mg/dL (0,65 mmol/L)."
+}
+],
+"warn": [
+"i.v. Bolus: tödliche Hypokalzämie und Arrhythmie",
+"Gleicher Zugang wie Kalzium: fällt aus",
+"In ml anordnen: in mmol anordnen; Kaliumphosphat 3 mmol/ml enthält 4,4 mEq K⁺/ml",
+"Niereninsuffizienz: Dosis halbieren oder nicht i.v. geben"
+],
+"call": [
+"Atemschwäche, Arrhythmie, Rhabdomyolyse oder Hämolyse → Intensivstation",
+"KrCl < 30 → Nephrologie vor i.v. Gabe"
+],
+"out": [
+"Phosphat, Ca²⁺, K⁺, Mg²⁺ alle 6-12 h",
+"EKG-Überwachung bei Kaliumsalz",
+"Ernährungsplan"
+],
+"kw": [
+"Phosphat niedrig",
+"Refeeding-Syndrom",
+"Schwäche",
+"Anorexie",
+"Alkohol"
+],
+"ref": "NICE CG32 (refeeding), product labeling"
+},
+{
+"id": "056",
+"sp": "electro",
+"t": "Metabolische Azidose: die Ursache finden",
+"s": "pH < 7,35 mit HCO₃⁻ < 22 mEq/L",
+"sev": "high",
+"k": [
+[
+"> 12 mEq/L",
+"hohe Anionenlücke"
+],
+[
+"Laktat, Ketone",
+"die ersten zwei Antworten"
+],
+[
+"pH < 7,1",
+"Lebensgefahr"
+]
+],
+"ask": [
+"BGA mit Laktat",
+"Elektrolyte: Lücke = Na⁺ − (Cl⁻ + HCO₃⁻)",
+"Glukose und Ketone",
+"Kreatinin, Albumin, Osmolalität",
+"Salicylat und toxische Alkohole, wenn ungeklärt"
+],
+"pearl": "Pro 1 g/dL Albumin unter 4 zur Lücke 2,5 addieren.",
+"steps": [
+{
+"h": "Kompensiert die Atmung?",
+"d": [],
+"n": "Erwarteter pCO₂ = 1,5 × HCO₃⁻ + 8 (± 2). Ist er höher, ermüdet der Patient."
+},
+{
+"h": "Hohe Lücke: Ursache behandeln",
+"d": [],
+"n": "Laktat: Schock, Ischämie, Metformin. Ketone: Diabetes, Alkohol, SGLT2. Auch Urämie, Salicylat, Methanol, Ethylenglykol."
+},
+{
+"h": "Schock mit hohem Laktat",
+"d": [
+"Balancierte Vollelektrolytlösung · 30 ml/kg i.v. in 3 h"
+],
+"n": "Plus Fokussanierung und Vasopressoren."
+},
+{
+"h": "Alkoholische Ketoazidose",
+"d": [
+"Thiamin · 200 mg i.v.",
+"Glukose 5 % in NaCl 0,9 % · 150-250 ml/h i.v."
+]
+},
+{
+"h": "V. a. toxischen Alkohol",
+"d": [
+"Fomepizol · 15 mg/kg i.v. über 30 min"
+],
+"n": "In 100 ml NaCl 0,9 %. Alternative: Ethanol nach Hausstandard."
+},
+{
+"h": "pH ≤ 7,2 mit schwerem akutem Nierenversagen, oder Verlust mit normaler Lücke",
+"d": [
+"Natriumbikarbonat · 1-2 mEq/kg i.v. über 1-2 h"
+],
+"n": "Zuerst K⁺ ausgleichen; ausreichende Ventilation sicherstellen."
+}
+],
+"warn": [
+"Normale Lücke ist nicht harmlos: K⁺ prüfen",
+"Intubieren, ohne das hohe Atemminutenvolumen zu übernehmen: Kreislaufstillstand",
+"Den pH behandeln und nicht die Ursache"
+],
+"call": [
+"pH < 7,1, steigendes Laktat oder toxischer Alkohol → Intensivstation und Nephrologie",
+"V. a. Laktatazidose durch Metformin mit Laktat > 15 → Dialyse"
+],
+"out": [
+"BGA und Laktat alle 2 h",
+"K⁺ alle 2-4 h",
+"Ursache dokumentiert",
+"Metformin oder SGLT2 abgesetzt"
+],
+"kw": [
+"Azidose",
+"Anionenlücke",
+"Laktat",
+"Kußmaul-Atmung",
+"Metformin"
+],
+"ref": "BICAR-ICU 2018, EXTRIP, SSC 2026"
+},
+{
+"id": "057",
+"sp": "electro",
+"t": "Metabolische Alkalose",
+"s": "pH > 7,45 mit HCO₃⁻ > 28 mEq/L",
+"sev": "mod",
+"k": [
+[
+"< 20 mEq/L",
+"Urin-Cl⁻: spricht auf NaCl an"
+],
+[
+"K⁺ niedrig",
+"hält sie aufrecht"
+],
+[
+"pH > 7,55",
+"schwer"
+]
+],
+"ask": [
+"BGA",
+"Kalium, Magnesium, Chlorid, Kreatinin",
+"Urin-Chlorid",
+"EKG",
+"Erbrechen, Magendrainage, Diuretika, Alkali?"
+],
+"pearl": "Die Alkalose bessert sich erst, wenn Chlorid, Kalium und Volumen ersetzt sind.",
+"steps": [
+{
+"h": "Verlust stoppen",
+"d": [
+"Ondansetron · 4 mg langsam i.v.",
+"Pantoprazol · 40 mg i.v."
+],
+"n": "Bei Erbrechen oder Magendrainage. Diuretika und Alkali absetzen."
+},
+{
+"h": "Trocken, Urin-Chlorid niedrig",
+"d": [
+"NaCl 0,9 % · 1 L i.v. über 2 h",
+"Dann 150-250 ml/h"
+],
+"n": "Volumenstatus stündlich reevaluieren."
+},
+{
+"h": "Kalium niedrig",
+"d": [
+"Kaliumchlorid · 40 mEq in 1 L NaCl 0,9 % i.v."
+],
+"n": "Mit 250 ml/h = 10 mEq/h. Immer das Chloridsalz."
+},
+{
+"h": "Ödematös, NaCl nicht möglich",
+"d": [
+"Acetazolamid · 500 mg i.v. oder p.o., Einzeldosis"
+],
+"n": "Erst nach Ausgleich des K⁺."
+},
+{
+"h": "Hypertonie mit Urin-Chlorid > 20",
+"d": [
+"Spironolacton · 25-50 mg p.o. täglich"
+],
+"n": "V. a. Mineralokortikoidexzess; vorher Renin und Aldosteron abnehmen."
+}
+],
+"warn": [
+"Acetazolamid bei niedrigem K⁺: schwere Hypokaliämie",
+"K⁺ ohne Magnesium ausgleichen",
+"Kaliumcitrat oder -bikarbonat: verschlimmert die Alkalose",
+"Beatmete COPD-Patienten hyperventilieren: posthyperkapnische Alkalose"
+],
+"call": [
+"pH > 7,55, Arrhythmie, Krampfanfall oder Niereninsuffizienz → Intensivstation und Nephrologie",
+"Schwallartiges Erbrechen ohne Galle → Chirurgie, Magenausgangsstenose"
+],
+"out": [
+"BGA und K⁺ alle 4-6 h",
+"EKG",
+"Urinausscheidung",
+"Diuretikadosis überprüft"
+],
+"kw": [
+"Alkalose",
+"Erbrechen",
+"Diuretika",
+"Chlorid niedrig",
+"Muskelkrämpfe"
+],
+"ref": "Standard nephrology practice (AJKD Core Curriculum 2022)"
+},
+{
+"id": "058",
+"sp": "endo",
+"t": "Diabetische Ketoazidose",
+"s": "Hoher BZ, Ketone und Azidose",
+"sev": "max",
+"k": [
+[
+"≥ 3 mmol/L",
+"Blutketone"
+],
+[
+"pH < 7,3",
+"oder HCO₃⁻ < 18 mEq/L"
+],
+[
+"Zuerst K⁺",
+"vor Insulin"
+]
+],
+"ask": [
+"BZ, Blutketone, venöse BGA",
+"Kalium: ohne Wert kein Insulin beginnen",
+"Kreatinin, Natrium, Blutbild, EKG",
+"Auslöser: Infektion, Infarkt, ausgelassenes Insulin"
+],
+"pearl": "Insulin endet, wenn die Ketone weg sind, nicht wenn der BZ normal ist.",
+"steps": [
+{
+"h": "Flüssigkeit",
+"d": [
+"NaCl 0,9 % oder balancierte Vollelektrolytlösung · 500-1000 ml/h i.v. für die ersten 2-4 h"
+],
+"n": "Dann nach Volumenstatus und Na⁺. Herz- oder Niereninsuffizienz: Boli zu 250 ml."
+},
+{
+"h": "Kalium vor Insulin",
+"d": [
+"K⁺ < 3,5: Kaliumchlorid · 10-20 mEq/h i.v., kein Insulin",
+"K⁺ 3,5-5,0: jedem Liter 10-20 mEq zusetzen",
+"K⁺ > 5,0: keines, in 2 h kontrollieren"
+],
+"n": "Mehr als 10 mEq/h nur mit EKG-Überwachung. Diurese sicherstellen."
+},
+{
+"h": "Insulin",
+"d": [
+"Normalinsulin · 0,1 I.E./kg/h i.v."
+],
+"n": "50 I.E. in 50 ml NaCl 0,9 % (1 I.E./ml)."
+},
+{
+"h": "BZ < 250 mg/dL (13,9 mmol/L)",
+"d": [
+"Zusätzlich Glukose 5-10 % · 125 ml/h i.v.",
+"Insulin auf 0,05 I.E./kg/h reduzieren"
+],
+"n": "BZ um 200 mg/dL halten, bis die Ketose weg ist."
+},
+{
+"h": "Nur wenn pH < 7,0",
+"d": [
+"Natriumbikarbonat · 100 mEq in 400 ml Aqua i.v."
+],
+"n": "Über 2 h, mit K⁺-Kontrolle."
+},
+{
+"h": "Überwunden: Ketone < 0,6, pH ≥ 7,3 oder HCO₃⁻ ≥ 18",
+"d": [
+"Basalinsulin s.c."
+],
+"n": "Infusion 1-2 h später stoppen."
+}
+],
+"warn": [
+"Insulin bei K⁺ < 3,5: tödliche Arrhythmie",
+"Infusion stoppen, ohne dass Basalinsulin wirkt",
+"Kopfschmerz oder Schläfrigkeit unter Therapie: Hirnödem"
+],
+"call": [
+"pH < 7,0, K⁺ < 3,5, Koma, Schwangerschaft oder Schock → Intensivstation"
+],
+"out": [
+"BZ stündlich",
+"K⁺ und venöse BGA nach 2 h, dann alle 4 h",
+"Urinausscheidung stündlich",
+"Auslöser behandelt"
+],
+"kw": [
+"DKA",
+"Ketone",
+"Erbrechen",
+"Typ-1-Diabetes",
+"Kußmaul-Atmung",
+"Polyurie"
+],
+"ref": "ADA/EASD consensus 2024"
+},
+{
+"id": "059",
+"sp": "endo",
+"t": "Hyperosmolares hyperglykämisches Syndrom",
+"s": "Sehr hoher BZ, schwere Dehydratation, wenig oder keine Ketose",
+"sev": "max",
+"k": [
+[
+"≥ 600 mg/dL",
+"BZ (33,3 mmol/L)"
+],
+[
+"> 300 mOsm/kg",
+"effektive Osmolalität"
+],
+[
+"pH ≥ 7,3",
+"und HCO₃⁻ ≥ 15 mEq/L"
+]
+],
+"ask": [
+"BZ, Ketone, venöse BGA",
+"Natrium, Kalium, Kreatinin",
+"Effektive Osmolalität = 2 × Na⁺ + Glukose/18",
+"EKG und Troponin",
+"Infektion, Schlaganfall, Medikamente?"
+],
+"pearl": "Diesen Patienten fehlen 8-10 L Wasser. Volumen senkt den BZ; Insulin kommt danach und in halber Dosis.",
+"steps": [
+{
+"h": "Flüssigkeit",
+"d": [
+"NaCl 0,9 % oder balancierte Vollelektrolytlösung · 500-1000 ml/h i.v. für die ersten 2-4 h"
+],
+"n": "Dann nach Volumenstatus und Na⁺. Ältere, herz- oder nierenkrank: Boli zu 250 ml."
+},
+{
+"h": "Kalium vor Insulin",
+"d": [
+"K⁺ < 3,5: Kaliumchlorid · 10-20 mEq/h i.v., kein Insulin",
+"K⁺ 3,5-5,0: jedem Liter 10-20 mEq zusetzen"
+],
+"n": "EKG überwachen bei > 10 mEq/h."
+},
+{
+"h": "Insulin",
+"d": [
+"Normalinsulin · 0,05 I.E./kg/h i.v."
+],
+"n": "0,1 I.E./kg/h bei relevanter Ketose oder Azidose."
+},
+{
+"h": "BZ < 250 mg/dL (13,9 mmol/L)",
+"d": [
+"Zusätzlich Glukose 5-10 % · 125 ml/h i.v."
+],
+"n": "BZ bei 200-250 mg/dL halten, bis wach und Osmolalität < 300."
+},
+{
+"h": "Thrombose vorbeugen",
+"d": [
+"Enoxaparin · 40 mg s.c. täglich"
+],
+"n": "Wenn keine Blutung. KrCl < 30: 20-30 mg."
+}
+],
+"warn": [
+"Osmolalität > 8 mOsm/kg/h oder Na⁺ > 10 mEq/L in 24 h senken: Hirnödem",
+"Insulin in voller Dosis vor Volumen: Kreislaufkollaps",
+"Infarkt, Sepsis oder Schlaganfall dahinter übersehen"
+],
+"call": [
+"Alle → Intensivstation oder Intermediate Care"
+],
+"out": [
+"BZ stündlich, Abfall 90-120 mg/dL/h",
+"Na⁺, K⁺, Osmolalität alle 2-4 h",
+"Urinausscheidung stündlich",
+"Druckstellen und Füße"
+],
+"kw": [
+"HHS",
+"hyperosmolar",
+"Koma",
+"Typ-2-Diabetes",
+"ältere Menschen",
+"Dehydratation"
+],
+"ref": "ADA/EASD consensus 2024, JBDS 2022"
+},
+{
+"id": "060",
+"sp": "endo",
+"t": "Euglykämische Ketoazidose (SGLT2)",
+"s": "Unter SGLT2-Hemmer, krank, BZ kann normal aussehen",
+"sev": "max",
+"k": [
+[
+"< 200 mg/dL",
+"BZ (11,1 mmol/L)"
+],
+[
+"≥ 3 mmol/L",
+"Blutketone"
+],
+[
+"Jedes Gliflozin",
+"der Hinweis"
+]
+],
+"ask": [
+"Blutketone, auch bei normalem BZ",
+"Venöse BGA und Anionenlücke",
+"Kalium, Kreatinin, Glukose",
+"EKG",
+"OP, Fasten, Erbrechen, Low-Carb-Diät, Insulin reduziert?"
+],
+"pearl": "Übelkeit plus Gliflozin = Blutketone. Urinketone können falsch niedrig sein.",
+"steps": [
+{
+"h": "SGLT2-Hemmer absetzen",
+"d": []
+},
+{
+"h": "Flüssigkeit",
+"d": [
+"Balancierte Vollelektrolytlösung oder NaCl 0,9 % · 500-1000 ml/h i.v. für die ersten 2-4 h"
+],
+"n": "Dann nach Volumenstatus. Herz- oder Niereninsuffizienz: Boli zu 250 ml."
+},
+{
+"h": "Kalium vor Insulin",
+"d": [
+"K⁺ < 3,5: Kaliumchlorid · 10-20 mEq/h i.v., kein Insulin",
+"K⁺ 3,5-5,0: jedem Liter 10-20 mEq zusetzen"
+],
+"n": "EKG überwachen bei > 10 mEq/h."
+},
+{
+"h": "Glukose von Anfang an",
+"d": [
+"Glukose 10 % · 125 ml/h i.v."
+],
+"n": "Zusammen mit Insulin beginnen."
+},
+{
+"h": "Insulin",
+"d": [
+"Normalinsulin · 0,1 I.E./kg/h i.v."
+],
+"n": "50 I.E. in 50 ml NaCl 0,9 %. Fällt der BZ: zuerst mehr Glukose, dann 0,05 I.E./kg/h."
+},
+{
+"h": "Überwunden: Ketone < 0,6, pH ≥ 7,3",
+"d": [
+"Basalinsulin s.c."
+],
+"n": "Infusion 1-2 h später stoppen."
+}
+],
+"warn": [
+"Als Gastroenteritis entlassen, weil der BZ 160 ist",
+"Insulin weglassen, weil der BZ normal ist: die Ketose geht weiter",
+"Zu früh stoppen: das Medikament wirkt tagelang, die Ketose kommt zurück",
+"Gliflozin bei Entlassung wieder ansetzen"
+],
+"call": [
+"pH < 7,0, K⁺ < 3,5, Schwangerschaft oder postoperativ → Intensivstation"
+],
+"out": [
+"BZ stündlich",
+"Ketone, K⁺, venöse BGA alle 2-4 h",
+"Gliflozin als kontraindiziert eingetragen",
+"Aufgeklärt: solche Medikamente bei Krankheit pausieren; 3-4 Tage vor OP"
+],
+"kw": [
+"Empagliflozin",
+"Dapagliflozin",
+"euglykämische DKA",
+"Erbrechen",
+"Ketone"
+],
+"ref": "ADA/EASD consensus 2024, FDA 2020"
+},
+{
+"id": "061",
+"sp": "endo",
+"t": "Schwere Hypoglykämie",
+"s": "BZ < 54 mg/dL, oder braucht fremde Hilfe",
+"sev": "max",
+"k": [
+[
+"< 54 mg/dL",
+"BZ (3,0 mmol/L)"
+],
+[
+"15 min",
+"nach jeder Dosis kontrollieren"
+],
+[
+"24 h",
+"bei Sulfonylharnstoff beobachten"
+]
+],
+"ask": [
+"Sofort kapillärer BZ, vor dem CT",
+"Welches Medikament, Dosis und Uhrzeit",
+"Kreatinin und Leberwerte",
+"Kein Diabetes: Insulin, C-Peptid, Cortisol vor der Glukose, wenn ohne Verzögerung"
+],
+"pearl": "Bei jedem Koma, Krampfanfall oder fokalen Defizit zuerst BZ messen.",
+"steps": [
+{
+"h": "Wach und schluckt",
+"d": [
+"Schneller Zucker · 15-20 g p.o."
+],
+"n": "150-200 ml Saft oder 4 Traubenzuckertabletten. Alle 15 min wiederholen bis > 70 mg/dL (3,9 mmol/L)."
+},
+{
+"h": "Schläfrig, mit i.v. Zugang",
+"d": [
+"Glukose 10 % · 150-200 ml i.v. über 10-15 min",
+"oder Glukose 50 % · 50 ml i.v. über große Vene"
+],
+"n": "Wiederholen, wenn nach 10 min noch niedrig."
+},
+{
+"h": "Kein i.v. Zugang",
+"d": [
+"Glukagon · 1 mg i.m. oder s.c."
+],
+"n": "Wirkt in 10-15 min; schwach bei Alkohol, Lebererkrankung, Fasten und Sulfonylharnstoff."
+},
+{
+"h": "Alkohol oder Mangelernährung",
+"d": [
+"Thiamin · 200 mg i.v."
+],
+"n": "Mit der Glukose; die Glukose dafür nie verzögern."
+},
+{
+"h": "BZ halten",
+"d": [
+"Glukose 10 % · 100 ml/h i.v.",
+"Dann eine Mahlzeit mit langsamen Kohlenhydraten"
+]
+},
+{
+"h": "Sulfonylharnstoff und Rezidiv",
+"d": [
+"Octreotid · 50 mcg s.c. alle 6 h"
+],
+"n": "Mit Glukose. Meist 24 h."
+}
+],
+"warn": [
+"Patienten unter Sulfonylharnstoff nach einem normalen Wert entlassen",
+"Paravasat von Glukose 50 %: Gewebsnekrose",
+"Zucker oral bei schläfrigem Patienten: Aspiration"
+],
+"call": [
+"Sulfonylharnstoff, Überdosis Langzeitinsulin, Niereninsuffizienz oder Rezidiv → aufnehmen",
+"30 min nach normalem BZ nicht wach → CCT, Intensivstation"
+],
+"out": [
+"BZ alle 15 min, bis stabil, dann stündlich",
+"Volle Mahlzeit gegessen",
+"Dosis reduziert und Ursache gefunden",
+"Heute Nacht nicht allein"
+],
+"kw": [
+"Unterzucker",
+"Schwitzen",
+"Koma",
+"Insulin",
+"Glibenclamid",
+"Verwirrtheit"
+],
+"ref": "ADA Standards 2025, JBDS 2023"
+},
+{
+"id": "062",
+"sp": "endo",
+"t": "Hoher BZ ohne Entgleisung",
+"s": "BZ > 250 mg/dL, wohlauf, keine Ketose",
+"sev": "mod",
+"k": [
+[
+"< 0,6 mmol/L",
+"normale Blutketone"
+],
+[
+"Kein Erbrechen",
+"und wach"
+],
+[
+"Keine Entgleisung",
+"schnelle Senkung unnötig"
+]
+],
+"ask": [
+"Blutketone bei > 250 mg/dL (13,9 mmol/L) und Krankheitsgefühl",
+"Venöse BGA bei Ketonen ≥ 1,5 mmol/L",
+"Kreatinin, Natrium, Kalium",
+"HbA1c",
+"Infektion, Steroide, ausgelassene Dosen, Gewichtsverlust?"
+],
+"pearl": "Es gibt keinen sicheren Entlassungswert: Entgleisung ausschließen, Auslöser finden, Therapie anpassen.",
+"steps": [
+{
+"h": "Ketoazidose und hyperosmolares Syndrom ausschließen",
+"d": []
+},
+{
+"h": "Trocken",
+"d": [
+"Wasser oral, oder NaCl 0,9 % · 1000 ml i.v. über 1-2 h"
+],
+"n": "Schon Volumen allein senkt den BZ."
+},
+{
+"h": "Korrektur, wenn weiter > 300 mg/dL (16,7 mmol/L)",
+"d": [
+"Schnell wirksames Insulin · 0,05-0,1 I.E./kg s.c."
+],
+"n": "Nach 2 h kontrollieren. Nicht vor 4 h wiederholen."
+},
+{
+"h": "Neuer Typ 2, stabil",
+"d": [
+"Metformin · 500 mg p.o. zum Abendessen"
+],
+"n": "Wöchentlich steigern bis 1000 mg zweimal täglich. Für den Beginn eGFR ≥ 45 nötig."
+},
+{
+"h": "HbA1c > 10 %, Gewichtsverlust oder > 300 mg/dL",
+"d": [
+"Basalinsulin · 0,1-0,2 I.E./kg s.c. täglich"
+],
+"n": "Üblicher Beginn 10 I.E."
+},
+{
+"h": "Bekannter Diabetes, Dosen ausgelassen",
+"d": [],
+"n": "Gewohnte Therapie heute wieder aufnehmen."
+}
+],
+"warn": [
+"Insulin i.v. für eine schöne Zahl: Hypoglykämie zu Hause",
+"s.c. Dosen übereinanderlegen",
+"Schlank oder jung mit Gewichtsverlust: evtl. Typ 1, nicht nur mit Metformin entlassen",
+"Metformin bei eGFR < 30 oder akuter Erkrankung: Laktatazidose"
+],
+"call": [
+"Ketone ≥ 1,5, Erbrechen, V. a. Typ 1 oder Schwangerschaft → aufnehmen oder am selben Tag Endokrinologie"
+],
+"out": [
+"BZ fällt",
+"Messgerät und Rezept ausgehändigt",
+"Wiederkommen bei Erbrechen, Schläfrigkeit oder > 400 mg/dL (22,2 mmol/L)",
+"Termin innerhalb von 7 Tagen"
+],
+"kw": [
+"Zucker hoch",
+"Hyperglykämie",
+"Polyurie",
+"neuer Diabetes",
+"Steroide"
+],
+"ref": "ADA Standards 2025"
+},
+{
+"id": "063",
+"sp": "endo",
+"t": "Thyreotoxische Krise",
+"s": "Bekannte oder vermutete Hyperthyreose mit Fieber und Organversagen",
+"sev": "max",
+"k": [
+[
+"≥ 45 Punkte",
+"Burch-Wartofsky: wahrscheinlich"
+],
+[
+"Fieber, Agitation",
+"schnelles VHF, Herzinsuffizienz"
+],
+[
+"Jod zuletzt",
+"≥ 1 h nach dem Thionamid"
+]
+],
+"ask": [
+"TSH, fT4, fT3: mit der Therapie nicht warten",
+"EKG, Elektrolyte, Glukose, Kalzium",
+"Leberwerte, Blutbild",
+"Kulturen, Röntgen-Thorax",
+"Schwangerschaftstest"
+],
+"pearl": "Die Reihenfolge zählt: Betablocker, Thionamid, eine Stunde später Jod.",
+"steps": [
+{
+"h": "Herzfrequenz kontrollieren",
+"d": [
+"Propranolol · 60-80 mg p.o. alle 4 h"
+],
+"n": "Herzinsuffizienz oder instabil: Esmolol 250-500 mcg/kg i.v. über 1 min, dann 50-100 mcg/kg/min, auf der Intensivstation."
+},
+{
+"h": "Synthese blockieren",
+"d": [
+"Propylthiouracil · 500-1000 mg p.o., dann 250 mg alle 4 h",
+"oder Thiamazol · 20 mg p.o. alle 6-8 h"
+],
+"n": "Bei Bedarf gemörsert über Magensonde."
+},
+{
+"h": "Glukokortikoid",
+"d": [
+"Hydrocortison · 300 mg i.v., dann 100 mg alle 8 h"
+]
+},
+{
+"h": "Mindestens 1 h nach dem Thionamid",
+"d": [
+"Gesättigte Kaliumjodidlösung · 5 Tropfen p.o. alle 6 h",
+"oder Lugol-Lösung · 4-8 Tropfen p.o. alle 6-8 h"
+]
+},
+{
+"h": "Kühlen und unterstützen",
+"d": [
+"Paracetamol · 1 g p.o. oder i.v. alle 6 h",
+"Balancierte Vollelektrolytlösung · 500 ml i.v., reevaluieren"
+],
+"n": "Eispackungen und Ventilatoren. Auslöser behandeln, oft eine Infektion."
+}
+],
+"warn": [
+"Jod vor dem Thionamid: füttert die Krise",
+"ASS oder NSAR gegen Fieber: setzen freies Hormon frei",
+"Betablocker bei Low-Output-Herzinsuffizienz oder Asthma: Kollaps",
+"Thionamid bei Leberversagen oder Agranulozytose: zuerst Endokrinologie anrufen"
+],
+"call": [
+"Alle → Intensivstation und Endokrinologie",
+"Kein Ansprechen in 24-48 h → Plasmapherese oder OP"
+],
+"out": [
+"Herzfrequenz < 110",
+"Temperatur",
+"BZ und K⁺",
+"Ausgangswerte von Leber und Blutbild dokumentiert"
+],
+"kw": [
+"Hyperthyreose",
+"Fieber",
+"Tachykardie",
+"Morbus Basedow",
+"Agitation",
+"Vorhofflimmern"
+],
+"ref": "ATA 2016",
+"ecg": [
+[
+"Schnelles VHF",
+"af"
+]
+]
+},
+{
+"id": "064",
+"sp": "endo",
+"t": "Myxödemkoma",
+"s": "Hypothyreose mit Hypothermie, Bradykardie und Somnolenz",
+"sev": "max",
+"k": [
+[
+"< 35 °C",
+"Hypothermie"
+],
+[
+"Schläfrig, verlangsamt",
+"geschwollenes Gesicht, Na⁺ niedrig"
+],
+[
+"Zuerst Steroid",
+"dann Levothyroxin"
+]
+],
+"ask": [
+"TSH, fT4, Cortisol: abnehmen und behandeln",
+"Glukose, Natrium, CK, Kreatinin",
+"BGA: auf hohes CO₂ achten",
+"EKG, Röntgen-Thorax, Kulturen",
+"Thyreoidektomienarbe, Amiodaron, Lithium?"
+],
+"pearl": "Kein Fieber heißt nicht keine Infektion: diese Patienten können kein Fieber entwickeln.",
+"steps": [
+{
+"h": "Atemweg und Beatmung",
+"d": [],
+"n": "Hohes CO₂ oder Koma: früh intubieren; das Atemwegsödem erschwert es."
+},
+{
+"h": "Zuerst Glukokortikoid",
+"d": [
+"Hydrocortison · 100 mg i.v., dann 100 mg alle 8 h"
+],
+"n": "Bis eine Nebenniereninsuffizienz ausgeschlossen ist."
+},
+{
+"h": "Schilddrüsenhormon",
+"d": [
+"Levothyroxin · 200-400 mcg i.v."
+],
+"n": "Untere Grenze bei Älteren, zierlichen oder Herzkranken. Keine i.v. Form: über Magensonde, Dosis mit der Endokrinologie."
+},
+{
+"h": "Ab Tag 2",
+"d": [
+"Levothyroxin · 1,6 mcg/kg/Tag p.o."
+],
+"n": "Wenn i.v.: 75 % dieser Dosis."
+},
+{
+"h": "Supportiv",
+"d": [
+"Glukose 10 % · 150-200 ml i.v. bei Hypoglykämie",
+"NaCl 0,9 % · 500 ml i.v. bei Hypotonie"
+],
+"n": "Dann Noradrenalin. Nur Decken."
+},
+{
+"h": "Infektion abdecken",
+"d": [
+"Ceftriaxon · 2 g i.v. täglich"
+],
+"n": "An den Fokus anpassen."
+}
+],
+"warn": [
+"Aktive externe Erwärmung: Vasodilatation und Schock",
+"Levothyroxin ohne Hydrocortison: Addison-Krise",
+"Hohe Dosen bei KHK: Infarkt, Arrhythmie",
+"Sedativa oder Opioide: Atemstillstand"
+],
+"call": [
+"Alle → Intensivstation und Endokrinologie"
+],
+"out": [
+"Kerntemperatur stündlich",
+"EKG-Dauerüberwachung",
+"Na⁺ und BZ alle 4-6 h",
+"CO₂ wiederholt"
+],
+"kw": [
+"Hypothyreose",
+"Koma",
+"Hypothermie",
+"Bradykardie",
+"Schwellung",
+"Winter"
+],
+"ref": "ATA 2014",
+"ecg": [
+[
+"Bradykardie",
+"brady"
+]
+]
+},
+{
+"id": "065",
+"sp": "endo",
+"t": "Addison-Krise",
+"s": "Schock oder Erbrechen bei Nebenniereninsuffizienz oder Langzeitsteroiden",
+"sev": "max",
+"k": [
+[
+"100 mg",
+"Hydrocortison, sofort"
+],
+[
+"Na⁺ niedrig, K⁺ hoch",
+"typisch bei primärer Form"
+],
+[
+"Therapierefraktärer Schock",
+"daran denken"
+]
+],
+"ask": [
+"Sofort BZ",
+"Natrium, Kalium, Kreatinin",
+"Cortisol und ACTH nur, wenn ohne Verzögerung",
+"Kulturen, EKG",
+"Steroide abgesetzt, vergessen oder erbrochen?"
+],
+"pearl": "Eine unnötige Dosis Hydrocortison schadet niemandem. Eine versäumte Dosis tötet.",
+"steps": [
+{
+"h": "Sofort, vor jedem Befund",
+"d": [
+"Hydrocortison · 100 mg i.v. oder i.m."
+],
+"n": "i.v. Bolus über 2-3 min."
+},
+{
+"h": "Flüssigkeit",
+"d": [
+"NaCl 0,9 % · 1000 ml i.v. in der ersten Stunde"
+],
+"n": "Dann nach Ansprechen; meist 4-6 L in 24 h. Bei Herzkranken oder Älteren alle 500 ml reevaluieren."
+},
+{
+"h": "Hypoglykämie",
+"d": [
+"Glukose 10 % · 150-200 ml i.v."
+],
+"n": "Über 10-15 min, dann kontrollieren."
+},
+{
+"h": "Fortsetzen",
+"d": [
+"Hydrocortison · 200 mg/24 h i.v. als Dauerinfusion",
+"oder 50 mg i.v. oder i.m. alle 6 h"
+],
+"n": "Infusion in Glukose 5 % oder NaCl 0,9 %."
+},
+{
+"h": "Kein Hydrocortison verfügbar",
+"d": [
+"Methylprednisolon · 40 mg i.v."
+],
+"n": "So bald wie möglich auf Hydrocortison umstellen."
+},
+{
+"h": "Auslöser behandeln",
+"d": [],
+"n": "Infektion, OP, Erbrechen, Infarkt."
+}
+],
+"warn": [
+"Mit der Therapie auf das Cortisol warten",
+"K⁺ nur mit Insulin behandeln: Hypoglykämie; Steroid und Volumen korrigieren es",
+"Hypotone Lösungen: verschlimmern die Hyponatriämie",
+"Na⁺ um > 10 mEq/L in 24 h korrigieren: Demyelinisierung"
+],
+"call": [
+"Schock nach 1 h, Koma oder Arrhythmie → Intensivstation",
+"Alle → Endokrinologie"
+],
+"out": [
+"RR und BZ stündlich",
+"Na⁺ und K⁺ alle 4-6 h",
+"Orale Dosis bei Entlassung verdoppelt oder verdreifacht, wenn noch krank",
+"Notfallausweis, Injektionsset und Regeln für Krankheitstage"
+],
+"kw": [
+"Morbus Addison",
+"Hypotonie",
+"Steroide",
+"Erbrechen",
+"Hyperpigmentierung",
+"Hyponatriämie"
+],
+"ref": "Endocrine Society 2016, ESE/ES 2024"
+},
+{
+"id": "066",
+"sp": "endo",
+"t": "Phäochromozytom-Krise",
+"s": "Schwere paroxysmale Hypertonie mit Kopfschmerz, Schwitzen, Palpitationen",
+"sev": "max",
+"k": [
+[
+"3 Symptome",
+"Kopfschmerz, Schweiß, Palpitationen"
+],
+[
+"Zuerst Alpha",
+"Betablocker erst danach"
+],
+[
+"Volumenmangel",
+"trotz hohem Druck"
+]
+],
+"ask": [
+"EKG, Troponin, Echokardiographie",
+"Glukose, Kreatinin, Laktat",
+"Metanephrine im Plasma oder Urin",
+"CT Abdomen, sobald stabil",
+"Auslöser: Narkose, Steroid, Metoclopramid, Betablocker?"
+],
+"pearl": "RR, der zwischen Extremen schwankt oder nach einem Betablocker paradox steigt, ist ein Phäochromozytom bis zum Beweis des Gegenteils.",
+"steps": [
+{
+"h": "Alphablockade",
+"d": [
+"Phentolamin · 2-5 mg i.v. als Bolus"
+],
+"n": "Arterielle Kanüle. Alle 5-10 min bis zum Ziel wiederholen."
+},
+{
+"h": "Kein Phentolamin oder Infusion nötig",
+"d": [
+"Nicardipin · 5 mg/h i.v.",
+"oder Nitroprussid · 0,25-0,5 mcg/kg/min i.v."
+],
+"n": "Nicardipin: alle 5-15 min um 2,5 mg/h steigern, maximal 15 mg/h."
+},
+{
+"h": "Zusätzlich, wenn therapierefraktär oder Arrhythmie",
+"d": [
+"Magnesiumsulfat · 4 g i.v. über 15-20 min"
+],
+"n": "Dann 1-2 g/h; Reflexe prüfen. Nicht bei Niereninsuffizienz."
+},
+{
+"h": "Volumen ersetzen",
+"d": [
+"Balancierte Vollelektrolytlösung · 500 ml i.v."
+],
+"n": "Reevaluieren; Vorsicht bei Lungenödem."
+},
+{
+"h": "Tachyarrhythmie, erst nach Alphablockade",
+"d": [
+"Esmolol · 500 mcg/kg i.v. über 1 min, dann 50 mcg/kg/min"
+]
+},
+{
+"h": "Stabil: orale Alphablockade",
+"d": [
+"Doxazosin · 1-2 mg p.o. täglich"
+],
+"n": "Mit der Endokrinologie titrieren."
+}
+],
+"warn": [
+"Zuerst Betablocker, auch Labetalol: Alpha ohne Gegenspieler, die Krise verschlimmert sich",
+"Metoclopramid, Glukokortikoide, Glukagon: lösen Freisetzung aus",
+"Biopsie eines Nebennierentumors ohne Metanephrine",
+"Notfall-OP vor Alphablockade"
+],
+"call": [
+"Alle → Intensivstation, Endokrinologie, erfahrene Anästhesie",
+"Kardiogener Schock → Zentrum für mechanische Kreislaufunterstützung"
+],
+"out": [
+"Arterieller Druck alle 5 min",
+"EKG und Troponin wiederholt",
+"BZ: Hypoglykämie nach Blockade",
+"Metanephrine abgenommen; oraler Alphablocker geplant"
+],
+"kw": [
+"Phäochromozytom",
+"paroxysmale Hypertonie",
+"Schwitzen",
+"Kopfschmerz",
+"Nebennierentumor"
+],
+"ref": "Endocrine Society 2014, ESC 2024"
+},
+{
+"id": "067",
+"sp": "renal",
+"t": "Akutes Nierenversagen",
+"s": "Kreatininanstieg oder Rückgang der Urinausscheidung innerhalb von Stunden bis Tagen",
+"sev": "high",
+"k": [
+[
+"+0,3 mg/dL",
+"in 48 h (26 µmol/L)"
+],
+[
+"≥ 1.5 ×",
+"Ausgangswert in 7 Tagen"
+],
+[
+"< 0,5 ml/kg/h",
+"Urin über 6 h"
+]
+],
+"ask": [
+"Zuerst K⁺ und EKG",
+"Kreatinin, Harnstoff, BGA",
+"Urinstatus mit Sediment",
+"Blasenscan, dann Nierensono",
+"NSAR, ACE-Hemmer, KM, Diuretika?"
+],
+"pearl": "Drei Fragen: ist sie trocken, ist sie gestaut, ist es die Niere selbst? Den Stau behebst du noch heute Nacht.",
+"steps": [
+{
+"h": "Hyperkaliämie behandeln, falls vorhanden",
+"d": [],
+"n": "Siehe Protokoll Hyperkaliämie."
+},
+{
+"h": "Gestaut? Katheter legen",
+"d": [],
+"n": "Blase > 300 ml. Hydronephrose: Sono innerhalb von 24 h; innerhalb von 6 h bei Infektion."
+},
+{
+"h": "Trocken",
+"d": [
+"Balancierte Vollelektrolytlösung · 500 ml i.v. über 15-30 min"
+],
+"n": "Wiederholen, solange der Patient anspricht; Stopp bei jedem Zeichen der Überwässerung."
+},
+{
+"h": "Überwässert",
+"d": [
+"Furosemid · 40-80 mg i.v."
+],
+"n": "Bis 1-1,5 mg/kg bei chronischer Nierenerkrankung. Nur gegen Überwässerung, nicht als Therapie des Nierenversagens."
+},
+{
+"h": "Absetzen und anpassen",
+"d": [],
+"n": "NSAR, ACE-Hemmer/ARB, Metformin, SGLT2, Aminoglykoside absetzen. Jede Dosis neu berechnen."
+},
+{
+"h": "Blut und Protein im Urin",
+"d": [],
+"n": "V. a. Glomerulonephritis: am selben Tag Nephrologie."
+}
+],
+"warn": [
+"Volumen als Routine bei oligurischem, überwässertem Patienten: Lungenödem",
+"Furosemid, um bei trockenem Patienten Urin zu erzwingen",
+"Enoxaparin, Digoxin oder Gabapentin in voller Dosis: Kumulation",
+"Notwendiges KM-CT aus Angst verzögern"
+],
+"call": [
+"K⁺ ≥ 6,5 oder pH < 7,15 trotz Therapie, refraktäre Überwässerung, Urämie → Notfalldialyse",
+"Kreatinin ≥ 3 × Ausgangswert oder Hämaturie mit Proteinurie → Nephrologie",
+"Infizierte Obstruktion → sofort Urologie"
+],
+"out": [
+"Urinausscheidung stündlich",
+"K⁺ und Kreatinin nach 6-12 h",
+"Flüssigkeitsbilanz",
+"Nephrotoxika aus der Kurve gestrichen"
+],
+"kw": [
+"Niereninsuffizienz",
+"Oligurie",
+"Kreatinin",
+"Anurie",
+"Niere"
+],
+"ref": "KDIGO 2012, NICE NG148"
+},
+{
+"id": "068",
+"sp": "renal",
+"t": "Wann notfallmäßig dialysieren",
+"s": "Lebensbedrohliche renale Komplikation, die Medikamente nicht beheben",
+"sev": "max",
+"k": [
+[
+"K⁺ ≥ 6,5",
+"trotz Therapie"
+],
+[
+"pH < 7,15",
+"trotz Therapie"
+],
+[
+"Lungenödem",
+"kein Ansprechen auf Diuretikum"
+]
+],
+"ask": [
+"EKG und K⁺",
+"BGA, Harnstoff, Kreatinin",
+"Röntgen-Thorax oder Lungensonographie",
+"Spiegel: Lithium, Salicylat, Methanol",
+"Gerinnung und Thrombozyten vor dem Katheter"
+],
+"pearl": "Die Indikation ist die Komplikation, nicht der Kreatininwert.",
+"steps": [
+{
+"h": "Liste durchgehen: A E I O U",
+"d": [],
+"n": "Azidose, Elektrolyte, Intoxikation, Overload (Überwässerung), Urämie (Perikarditis, Enzephalopathie, Blutung)."
+},
+{
+"h": "Nephrologie anrufen, vor der Überbrückung",
+"d": [],
+"n": "Die Dialyse braucht 1-2 h bis zum Start."
+},
+{
+"h": "Überbrückung: Hyperkaliämie",
+"d": [
+"Kalziumglukonat 10 % · 30 ml i.v. über 10 min",
+"Normalinsulin · 10 I.E. i.v. + Glukose 25 g",
+"Salbutamol vernebelt · 10-20 mg"
+],
+"n": "Kalzium wiederholen, wenn die EKG-Veränderungen anhalten."
+},
+{
+"h": "Überbrückung: Lungenödem",
+"d": [
+"CPAP oder BiPAP",
+"Nitroglycerin · 10-20 mcg/min i.v., titrieren bis 200 mcg/min"
+],
+"n": "Wenn systolisch > 100 mmHg. Furosemid 80 mg i.v. bei Restdiurese."
+},
+{
+"h": "Überbrückung: Azidose pH < 7,15",
+"d": [
+"Natriumbikarbonat · 50-100 mEq i.v. über 30-60 min"
+],
+"n": "Nur wenn nicht überwässert und Ventilation gut."
+},
+{
+"h": "Urämische Blutung",
+"d": [
+"Desmopressin · 0,3 mcg/kg i.v."
+],
+"n": "In 50 ml NaCl 0,9 % über 30 min."
+}
+],
+"warn": [
+"Auf einen bestimmten Harnstoffwert warten, während das K⁺ 7 ist",
+"Succinylcholin bei hohem K⁺: Rocuronium nehmen",
+"Perikarditis mit Erguss: Tamponade ausschließen, kein Heparin"
+],
+"call": [
+"Jedes Kriterium oben → sofort Nephrologie und Intensivstation",
+"Keine Dialyse vor Ort → mit laufender Überbrückung verlegen, Monitor und Kalzium griffbereit"
+],
+"out": [
+"EKG alle 30-60 min",
+"K⁺ alle 1-2 h",
+"Uhrzeit und Kontakt der Verlegung notiert"
+],
+"kw": [
+"Dialyse",
+"Anurie",
+"Urämie",
+"Lithium",
+"Überwässerung",
+"Perikarditis"
+],
+"ref": "KDIGO 2012, UKKA 2023, EXTRIP"
+},
+{
+"id": "069",
+"sp": "renal",
+"t": "Nierenkolik",
+"s": "Plötzlicher Schmerz von der Flanke in die Leiste, unruhiger Patient",
+"sev": "mod",
+"k": [
+[
+"Unruhig",
+"bei Peritonitis liegt man still"
+],
+[
+"Fieber",
+"Notfall: infizierter Stein"
+],
+[
+"> 60 Jahre",
+"Aortenaneurysma ausschließen"
+]
+],
+"ask": [
+"Urinstatus",
+"Kreatinin, Blutbild",
+"Schwangerschaftstest",
+"Sono am Bett: Hydronephrose, Aorta",
+"Low-Dose-CT ohne KM bei erster Episode, Fieber oder Zweifel"
+],
+"pearl": "Die erste Kolik nach 60 ist ein Aneurysma, bis du die Aorta gesehen hast.",
+"steps": [
+{
+"h": "Erste Wahl",
+"d": [
+"Ketorolac · 15 mg i.v.",
+"oder Diclofenac · 75 mg i.m."
+],
+"n": "Nicht bei Niereninsuffizienz, Schwangerschaft, aktivem Ulkus."
+},
+{
+"h": "Zusätzlich oder stattdessen",
+"d": [
+"Paracetamol · 1 g i.v. über 15 min"
+],
+"n": "Erste Wahl in der Schwangerschaft."
+},
+{
+"h": "Nach 30 min weiter Schmerz",
+"d": [
+"Morphin · 0,05-0,1 mg/kg langsam i.v."
+],
+"n": "2-3 mg alle 5 min titrieren."
+},
+{
+"h": "Erbrechen",
+"d": [
+"Ondansetron · 4 mg i.v. über 2-5 min"
+],
+"n": "Volumen nur, wenn trocken: forcierte Hydrierung hilft nicht."
+},
+{
+"h": "Fieber oder Sepsis mit Obstruktion",
+"d": [
+"Ceftriaxon · 2 g i.v."
+],
+"n": "Plus Notfall-Entlastung über Schiene oder Nephrostomie."
+},
+{
+"h": "Zu Hause, distaler Stein 5-10 mm",
+"d": [
+"Tamsulosin · 0,4 mg p.o. täglich, bis 4 Wochen",
+"Ibuprofen · 400-600 mg p.o. alle 8 h, 3-5 Tage"
+]
+}
+],
+"warn": [
+"Kein Blut im Urin schließt einen Stein nicht aus",
+"Nur Antibiotika bei infizierter gestauter Niere: septischer Schock",
+"NSAR bei Einzelniere oder Niereninsuffizienz",
+"Torsion, EUG oder Aneurysma übersehen"
+],
+"call": [
+"Fieber, Einzelniere, Anurie, steigendes Kreatinin → sofort Urologie",
+"Schmerz nicht beherrscht oder Stein > 10 mm → Urologie, aufnehmen"
+],
+"out": [
+"Schmerz oral beherrscht",
+"Kreatinin bekannt",
+"Wiederkommen bei Fieber, keinem Urin, Erbrechen",
+"Urologie in 1-2 Wochen"
+],
+"kw": [
+"Nierenstein",
+"Flankenschmerz",
+"Hämaturie",
+"Kolik",
+"Leiste"
+],
+"ref": "EAU 2024, NICE NG118"
+},
+{
+"id": "070",
+"sp": "renal",
+"t": "Akuter Harnverhalt",
+"s": "Schmerzhaftes Unvermögen, bei voller Blase Wasser zu lassen",
+"sev": "mod",
+"k": [
+[
+"> 300 ml",
+"im Blasenscan"
+],
+[
+"Sofort Katheter",
+"die Therapie"
+],
+[
+"Schwache Beine",
+"an das Rückenmark denken"
+]
+],
+"ask": [
+"Blasensono",
+"Urinstatus und Kultur",
+"Kreatinin, K⁺",
+"Perineale Sensibilität, Analtonus, Kraft der Beine",
+"Anticholinergikum, Opioid, abschwellendes Mittel?"
+],
+"pearl": "Agitierter, verwirrter älterer Patient: Blase schallen, bevor du sedierst.",
+"steps": [
+{
+"h": "Betäubendes Gleitgel",
+"d": [
+"Lidocain-Gel 2 % · 10-20 ml intraurethral"
+],
+"n": "5 min warten."
+},
+{
+"h": "Katheterisieren",
+"d": [
+"Foley 14-16 Fr"
+],
+"n": "Große Prostata: 16-18 Fr mit Tiemann-Spitze. Koagel: 3-Wege 22-24 Fr. Ballon erst blocken, wenn Urin fließt."
+},
+{
+"h": "Vollständig ablassen",
+"d": [],
+"n": "Abklemmen unnötig. Volumen der ersten 15 min dokumentieren."
+},
+{
+"h": "Mann mit vergrößerter Prostata",
+"d": [
+"Tamsulosin · 0,4 mg p.o. täglich"
+],
+"n": "Sofort beginnen; Auslassversuch in 2-3 Tagen."
+},
+{
+"h": "Urin > 200 ml/h über mindestens 2 h",
+"d": [
+"NaCl 0,9 % · die Hälfte der stündlichen Urinmenge i.v. ersetzen"
+],
+"n": "Postobstruktive Polyurie: aufnehmen, K⁺ und Na⁺ alle 6 h."
+},
+{
+"h": "Katheter lässt sich nicht vorschieben",
+"d": [],
+"n": "Maximal 2 vorsichtige Versuche. Dann Urologie oder suprapubisch unter Sono."
+}
+],
+"warn": [
+"Katheter mit Gewalt, oder Blut am Meatus nach Trauma: Harnröhrenverletzung, nicht katheterisieren",
+"Cauda equina übersehen: heute MRT",
+"Antibiotika ohne Infektion",
+"Akute Prostatitis: suprapubisch evtl. sicherer, Urologie anrufen"
+],
+"call": [
+"Katheter gescheitert, Koagel, Prostatitis oder Harnröhrentrauma → Urologie",
+"Neurologisches Defizit → sofort MRT und Wirbelsäulenchirurgie"
+],
+"out": [
+"Abgelassenes Volumen dokumentiert",
+"Kreatinin bekannt",
+"Auslösendes Medikament abgesetzt",
+"Beinbeutel erklärt; Termin zur Katheterentfernung festgelegt"
+],
+"kw": [
+"kann nicht Wasser lassen",
+"Prostata",
+"Blase",
+"Katheter",
+"suprapubischer Schmerz"
+],
+"ref": "EAU 2024, AUA 2023, NICE CG97"
+},
+{
+"id": "071",
+"sp": "renal",
+"t": "Rhabdomyolyse",
+"s": "Muskelzerfall mit CK > 5-fach der Norm",
+"sev": "high",
+"k": [
+[
+"> 1000 U/L",
+"CK: Diagnose"
+],
+[
+"> 5000 U/L",
+"Niere gefährdet"
+],
+[
+"Colafarbener Urin",
+"Blut im Stix, keine Erythrozyten"
+]
+],
+"ask": [
+"Zuerst K⁺ und EKG",
+"CK, Kreatinin, BGA",
+"Kalzium, Phosphat, Harnsäure",
+"Urinstatus",
+"Crush, langes Liegen, Statin, Drogen, Belastung, Hitze?"
+],
+"pearl": "Stix positiv auf Blut ohne Erythrozyten im Sediment = Myoglobin.",
+"steps": [
+{
+"h": "Hyperkaliämie",
+"d": [],
+"n": "Zuerst behandeln: das tötet in den ersten Stunden."
+},
+{
+"h": "Früh Volumen",
+"d": [
+"Balancierte Vollelektrolytlösung oder NaCl 0,9 % · 1 L/h i.v. für die ersten 2 h"
+],
+"n": "Bei Älteren, Herzkranken oder Anurie reduzieren und stündlich reevaluieren."
+},
+{
+"h": "Dann nach Urin titrieren",
+"d": [
+"Balancierte Vollelektrolytlösung oder NaCl 0,9 % · 200-500 ml/h i.v."
+],
+"n": "Urinziel 200-300 ml/h, bis die CK unter 5000 U/L fällt. Blasenkatheter."
+},
+{
+"h": "Gespannte, schmerzhafte Extremität",
+"d": [],
+"n": "Kompartmentsyndrom: sofort Chirurgie zur Fasziotomie."
+},
+{
+"h": "Kalzium niedrig",
+"d": [],
+"n": "Nur bei Tetanie, langem QT oder Hyperkaliämie behandeln: es steigt später überschießend."
+},
+{
+"h": "Ursache beseitigen",
+"d": [],
+"n": "Statin, NSAR, Stimulans; bei Hyperthermie kühlen."
+}
+],
+"warn": [
+"Volumen in einen anurischen Patienten schütten: Lungenödem",
+"Bikarbonat, Mannitol oder Furosemid als Routine: kein belegter Nutzen",
+"Eine einzelne frühe CK: der Gipfel kommt nach 24-72 h",
+"Kompartmentsyndrom nach langem Liegen vergessen"
+],
+"call": [
+"Anurie, refraktäres K⁺ oder Azidose, Überwässerung → Nephrologie zur Dialyse",
+"CK > 5000, steigendes Kreatinin oder Crush → aufnehmen, Intensivstation, wenn instabil"
+],
+"out": [
+"Urinausscheidung stündlich",
+"K⁺ alle 4-6 h",
+"CK und Kreatinin alle 12-24 h",
+"Extremitäten erneut untersucht"
+],
+"kw": [
+"CK",
+"dunkler Urin",
+"Muskelschmerzen",
+"Crush-Verletzung",
+"langes Liegen",
+"Statin"
+],
+"ref": "AAST 2022"
+},
+{
+"id": "072",
+"sp": "renal",
+"t": "Dialysepatient in der Notaufnahme",
+"s": "Jedes akute Problem bei einem Dialysepatienten",
+"sev": "high",
+"k": [
+[
+"Zuerst K⁺",
+"egal bei welcher Beschwerde"
+],
+[
+"Letzte Sitzung",
+"wie lange, wie viel Gewicht entzogen"
+],
+[
+"Shuntarm",
+"keine Manschette, keine Nadeln"
+]
+],
+"ask": [
+"EKG bei Ankunft",
+"K⁺, BGA, Glukose, Blutbild",
+"Letzte Sitzung, Trockengewicht, ausgelassene Sitzungen",
+"Shuntschwirren oder Katheteraustrittsstelle"
+],
+"pearl": "Dyspnoe bei Dialysepatienten ist Volumen bis zum Beweis des Gegenteils. Schwäche ist Kalium.",
+"steps": [
+{
+"h": "EKG-Veränderungen oder K⁺ ≥ 6",
+"d": [
+"Kalziumglukonat 10 % · 30 ml i.v. über 10 min",
+"Normalinsulin · 5-10 I.E. i.v. + Glukose 25 g",
+"Salbutamol vernebelt · 10-20 mg"
+],
+"n": "Dialyse sofort organisieren."
+},
+{
+"h": "Lungenödem",
+"d": [
+"CPAP oder BiPAP",
+"Nitroglycerin · 0,4 mg s.l. alle 5 min, oder 10-20 mcg/min i.v."
+],
+"n": "Wenn systolisch > 100 mmHg. Dann Notfalldialyse."
+},
+{
+"h": "Fieber bei Katheter",
+"d": [
+"Vancomycin · 25 mg/kg i.v. (maximal 3 g)",
+"Cefepim · 2 g i.v."
+],
+"n": "Nach Kulturen aus Katheter und Vene. Vancomycin ≤ 1 g/h."
+},
+{
+"h": "Shuntblutung",
+"d": [
+"Protamin · 1 mg pro 100 I.E. kürzlich gegebenes Heparin langsam i.v. (maximal 50 mg)"
+],
+"n": "Druck mit der Fingerspitze 15-20 min. Protamin, wenn Heparin in den letzten 2-3 h."
+},
+{
+"h": "Hypotonie",
+"d": [
+"NaCl 0,9 % · 250 ml i.v."
+],
+"n": "Reevaluieren. An Sepsis, Tamponade, Blutung, Infarkt denken."
+},
+{
+"h": "Peritonealdialyse, trübes Dialysat",
+"d": [],
+"n": "Zellzahl und Kultur. > 100 Zellen/mm³ mit > 50 % Neutrophilen: intraperitoneale Antibiotika."
+}
+],
+"warn": [
+"Reflexartig literweise Volumen",
+"Enoxaparin, Morphin, Gabapentin, Magnesium in üblicher Dosis: kumulieren",
+"Troponin abtun: auf die Dynamik achten"
+],
+"call": [
+"K⁺ ≥ 6,5, Lungenödem, ausgelassene Sitzungen → sofort Dialyse",
+"Shuntblutung > 20 min, Ulkus oder fehlendes Schwirren → Gefäßchirurgie"
+],
+"out": [
+"K⁺ und BZ nach Therapie",
+"Schwirren vorhanden",
+"Nächste Sitzung bestätigt"
+],
+"kw": [
+"Hämodialyse",
+"Shunt",
+"Katheter",
+"ausgelassene Sitzung",
+"Peritonealdialyse"
+],
+"ref": "UKKA 2023, KDOQI 2019, ISPD 2022",
+"ecg": [
+[
+"Hohes spitzes T",
+"peakedT"
+]
+]
+},
+{
+"id": "073",
+"sp": "renal",
+"t": "Makrohämaturie mit Koageln",
+"s": "Sichtbares Blut im Urin mit Koageln, Gefahr des Harnverhalts",
+"sev": "high",
+"k": [
+[
+"Koagel",
+"Ursprung Blase, können verlegen"
+],
+[
+"3-Wege 22-24 Fr",
+"der richtige Katheter"
+],
+[
+"Schmerzlos",
+"Karzinom bis zum Ausschluss"
+]
+],
+"ask": [
+"Hämodynamik, Blutbild, Blutgruppe",
+"Kreatinin, Gerinnung",
+"Urinstatus und Kultur",
+"Sono von Blase und Nieren",
+"Antikoagulanzien, Trauma, kürzlich urologische OP?"
+],
+"pearl": "Dauerspülung entfernt keine Koagel: zuerst von Hand ausspülen.",
+"steps": [
+{
+"h": "Instabil",
+"d": [
+"Balancierte Vollelektrolytlösung · 500 ml i.v.",
+"EK bei Hb < 7 g/dL"
+],
+"n": "Schwelle 8 g/dL bei Herzerkrankung; bei starker Blutung nicht darauf warten."
+},
+{
+"h": "3-Wege-Katheter",
+"d": [
+"Lidocain-Gel 2 % · 10-20 ml",
+"Foley 3-Wege 22-24 Fr"
+]
+},
+{
+"h": "Manuelle Spülung",
+"d": [
+"NaCl 0,9 % · Spritzen mit 50-60 ml"
+],
+"n": "Spülen und aspirieren, bis keine Koagel mehr kommen."
+},
+{
+"h": "Dann Dauerspülung",
+"d": [
+"NaCl 0,9 % · Beutel mit 3 L, Tempo so, dass der Urin hellrosa bleibt"
+],
+"n": "Ein- und Auslauf stündlich messen."
+},
+{
+"h": "Antikoaguliert",
+"d": [],
+"n": "Dosis pausieren. Bei Instabilität antagonisieren: siehe Protokoll Antagonisierung."
+},
+{
+"h": "Infektion",
+"d": [
+"Ceftriaxon · 1-2 g i.v. täglich"
+],
+"n": "Fieber oder positiver Urinstatus."
+}
+],
+"warn": [
+"Dünner Katheter: verstopft in Minuten",
+"Spülen bei verlegtem Ablauf: Blasenruptur",
+"Dem Antikoagulans die Schuld geben: Tumoren bluten darunter, trotzdem abklären",
+"Tranexamsäure als Routine: Koagel können die Ureteren verlegen"
+],
+"call": [
+"Koagel nicht entfernt, Schock oder erneuter Harnverhalt → sofort Urologie",
+"Trauma oder kürzlich Nierenteilresektion → CT-Angiographie"
+],
+"out": [
+"Ablauf ≥ Einlauf",
+"Urin hellrosa",
+"Hb nach 6 h",
+"Zystoskopie und CT-Urographie angemeldet"
+],
+"kw": [
+"Blut im Urin",
+"Blutgerinnsel",
+"Blasenkarzinom",
+"Harnverhalt",
+"Antikoagulanzien"
+],
+"ref": "EAU 2024, AABB 2023"
+}
+]

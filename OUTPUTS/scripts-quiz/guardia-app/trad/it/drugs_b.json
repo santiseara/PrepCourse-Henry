@@ -1,0 +1,1202 @@
+[
+{
+"id": "d076",
+"n": "Cetirizina",
+"alt": "",
+"c": "resp",
+"amp": "Compressa 10 mg",
+"use": "Orticaria, rinite allergica, sintomi cutanei dopo anafilassi",
+"dose": [
+"10 mg per os una volta al giorno; 5 mg se insufficienza renale"
+],
+"dil": "Per os",
+"rate": "",
+"max": "10 mg/die (gli specialisti usano dosi maggiori nell'orticaria)",
+"warn": "Non tratta vie aeree, respiro o shock: per quello c'è l'adrenalina. Può dare sonnolenza."
+},
+{
+"id": "d077",
+"n": "Ceftriaxone",
+"alt": "",
+"c": "infect",
+"amp": "Flaconcino in polvere 1 g",
+"use": "Polmonite, pielonefrite, meningite, sepsi, infezione addominale",
+"dose": [
+"Abituale: 1-2 g EV ogni 24 h",
+"Meningite: 2 g EV ogni 12 h",
+"Gonorrea: 500 mg-1 g IM in dose singola"
+],
+"dil": "1-2 g in 100 ml di fisiologica 0,9%",
+"rate": "In 30 min",
+"max": "4 g/die",
+"warn": "Non mescolare con soluzioni contenenti calcio come il Ringer lattato. Non copre Pseudomonas, enterococco né Listeria."
+},
+{
+"id": "d078",
+"n": "Cefazolina",
+"alt": "",
+"c": "infect",
+"amp": "Flaconcino in polvere 1 g",
+"use": "Cellulite, frattura esposta, profilassi chirurgica",
+"dose": [
+"Cellulite: 1-2 g EV ogni 8 h",
+"Frattura esposta o profilassi: 2 g EV; 3 g se ≥ 120 kg"
+],
+"dil": "1-2 g in 50-100 ml di fisiologica 0,9%",
+"rate": "Bolo in 3-5 min o infusione in 30 min",
+"max": "6 g/die; 12 g/die nell'infezione grave",
+"warn": "Non copre MRSA. Adeguare nell'insufficienza renale. Non penetra nel liquor."
+},
+{
+"id": "d079",
+"n": "Cefepime",
+"alt": "",
+"c": "infect",
+"amp": "Flaconcino in polvere 1 g e 2 g",
+"use": "Neutropenia febbrile, rischio di Pseudomonas, infezione ospedaliera",
+"dose": [
+"2 g EV ogni 8 h",
+"Infezione meno grave: 1-2 g EV ogni 12 h"
+],
+"dil": "2 g in 100 ml di fisiologica 0,9%",
+"rate": "In 30 min",
+"max": "6 g/die",
+"warn": "Encefalopatia e stato epilettico non convulsivo se non adeguato nell'insufficienza renale. Non copre anaerobi né ESBL."
+},
+{
+"id": "d080",
+"n": "Piperacillina-tazobactam",
+"alt": "",
+"c": "infect",
+"amp": "Flaconcino in polvere 4,5 g (4 g + 0,5 g)",
+"use": "Infezione addominale grave, neutropenia febbrile, sepsi ospedaliera",
+"dose": [
+"4,5 g EV ogni 6-8 h; prima dose senza ritardo"
+],
+"dil": "4,5 g in 100 ml di fisiologica 0,9%",
+"rate": "In 30 min; le dosi successive anche in 4 h",
+"max": "18 g/die",
+"warn": "Controindicata nell'allergia alla penicillina. Copertura non affidabile per MRSA o ESBL. Adeguare nell'insufficienza renale."
+},
+{
+"id": "d081",
+"n": "Amoxicillina-acido clavulanico",
+"alt": "",
+"c": "infect",
+"amp": "Compressa 875/125 mg; flaconcino in polvere 1 g/200 mg",
+"use": "Morsi, sinusite, polmonite con comorbilità, diverticolite",
+"dose": [
+"Per os: 875/125 mg ogni 12 h",
+"EV: 1,2 g (1 g/200 mg) ogni 8 h"
+],
+"dil": "EV: 1,2 g in 100 ml di fisiologica 0,9%",
+"rate": "EV in 30 min",
+"max": "EV 1,2 g ogni 6 h",
+"warn": "Controindicata nell'allergia alla penicillina o in pregresso ittero da farmaco. Diarrea. La forma EV non è in commercio in tutti i Paesi."
+},
+{
+"id": "d082",
+"n": "Amoxicillina",
+"alt": "",
+"c": "infect",
+"amp": "Capsula 500 mg; compressa 1 g",
+"use": "Polmonite a basso rischio, faringite streptococcica, infezione dentale",
+"dose": [
+"Polmonite: 1 g per os ogni 8 h per 5 giorni",
+"Faringite streptococcica: 500 mg per os ogni 12 h per 10 giorni"
+],
+"dil": "Per os",
+"rate": "",
+"max": "3 g/die in queste indicazioni",
+"warn": "Controindicata nell'allergia alla penicillina. Rash nella mononucleosi infettiva. Non copre i batteri atipici."
+},
+{
+"id": "d083",
+"n": "Ampicillina",
+"alt": "",
+"c": "infect",
+"amp": "Flaconcino in polvere 1 g",
+"use": "Meningite da Listeria (> 50 anni, gravidanza, immunodepresso), enterococco",
+"dose": [
+"Meningite: 2 g EV ogni 4 h, in aggiunta a ceftriaxone",
+"Altre infezioni: 1-2 g EV ogni 6 h"
+],
+"dil": "2 g in 100 ml di fisiologica 0,9%",
+"rate": "In 15-30 min",
+"max": "12 g/die",
+"warn": "Dimenticarla nel paziente anziano lascia scoperta la Listeria. Controindicata nell'allergia alla penicillina."
+},
+{
+"id": "d084",
+"n": "Meropenem",
+"alt": "",
+"c": "infect",
+"amp": "Flaconcino in polvere 1 g",
+"use": "Sepsi grave con rischio ESBL, meningite, infezione necrotizzante",
+"dose": [
+"1 g EV ogni 8 h",
+"Meningite: 2 g EV ogni 8 h"
+],
+"dil": "1-2 g in 100 ml di fisiologica 0,9%",
+"rate": "In 15-30 min; infusione prolungata in 3 h dopo la prima dose",
+"max": "6 g/die",
+"warn": "Abbassa il valproato a livelli inefficaci → convulsioni. Adeguare nell'insufficienza renale. Non copre MRSA."
+},
+{
+"id": "d085",
+"n": "Vancomicina",
+"alt": "",
+"c": "infect",
+"amp": "Flaconcino in polvere 500 mg e 1 g",
+"use": "MRSA, sepsi grave, meningite",
+"dose": [
+"Carico: 25-30 mg/kg EV",
+"Poi 15-20 mg/kg EV ogni 8-12 h in base ai livelli"
+],
+"dil": "5 mg/ml o meno: 1 g in 250 ml, 2 g in 500 ml di fisiologica 0,9%",
+"rate": "Non oltre 1 g/h",
+"max": "Carico 3 g",
+"warn": "Infusione rapida → flushing e ipotensione: rallentarla. Nefrotossica, di più con piperacillina-tazobactam. Il carico non si riduce nell'insufficienza renale."
+},
+{
+"id": "d086",
+"n": "Linezolid",
+"alt": "",
+"c": "infect",
+"amp": "Sacca 600 mg/300 ml; compressa 600 mg",
+"use": "Polmonite o infezione cutanea da MRSA, vancomicina non utilizzabile",
+"dose": [
+"600 mg EV o per os ogni 12 h"
+],
+"dil": "Pronto all'uso",
+"rate": "EV in 30-120 min",
+"max": "1200 mg/die",
+"warn": "Sindrome serotoninergica con SSRI, tramadolo o IMAO. Piastrinopenia dopo 10-14 giorni."
+},
+{
+"id": "d087",
+"n": "Clindamicina",
+"alt": "",
+"c": "infect",
+"amp": "Fiala 600 mg/4 ml (150 mg/ml); capsula 300 mg",
+"use": "Fascite necrotizzante (blocco delle tossine), allergia alla penicillina",
+"dose": [
+"Grave: 600-900 mg EV ogni 8 h",
+"Per os: 300-450 mg ogni 6-8 h"
+],
+"dil": "600-900 mg in 100 ml di fisiologica 0,9%",
+"rate": "In 30 min, non oltre 30 mg/min",
+"max": "2700 mg/die",
+"warn": "Mai in bolo EV: arresto cardiaco. Clostridioides difficile. Nell'infezione necrotizzante si aggiunge, non si usa da sola."
+},
+{
+"id": "d088",
+"n": "Metronidazolo",
+"alt": "",
+"c": "infect",
+"amp": "Sacca 500 mg/100 ml; compressa 500 mg",
+"use": "Anaerobi, infezione addominale, malattia infiammatoria pelvica",
+"dose": [
+"500 mg EV ogni 8 h",
+"Per os: 500 mg ogni 8-12 h"
+],
+"dil": "Pronto all'uso",
+"rate": "In 30-60 min",
+"max": "4 g/die",
+"warn": "Niente alcol durante la terapia e per 48-72 h dopo. Aumenta l'INR con warfarin. Convulsioni e neuropatia nell'uso prolungato."
+},
+{
+"id": "d089",
+"n": "Azitromicina",
+"alt": "",
+"c": "infect",
+"amp": "Flaconcino in polvere 500 mg; compressa 500 mg",
+"use": "Polmonite (copertura degli atipici), clamidia quando la doxiciclina non è utilizzabile",
+"dose": [
+"Polmonite: 500 mg/die EV o per os per 3-5 giorni",
+"Clamidia: 1 g per os in dose singola"
+],
+"dil": "500 mg in 250 ml di fisiologica 0,9% (2 mg/ml)",
+"rate": "In 60 min o più",
+"max": "500 mg/die EV",
+"warn": "Mai in bolo. Allungamento del QT: ECG se altri farmaci che allungano il QT o K⁺ basso."
+},
+{
+"id": "d090",
+"n": "Doxiciclina",
+"alt": "",
+"c": "infect",
+"amp": "Compressa 100 mg; flaconcino 100 mg",
+"use": "Polmonite, malattia infiammatoria pelvica, MRSA cutaneo, malattie da zecche",
+"dose": [
+"100 mg per os ogni 12 h",
+"EV: 100 mg ogni 12 h"
+],
+"dil": "Per os. EV: 100 mg in 250 ml di fisiologica 0,9%",
+"rate": "EV in 1-2 h",
+"max": "200 mg/die",
+"warn": "Evitare in gravidanza. Assumere con acqua, da seduti: ulcera esofagea. Fotosensibilità."
+},
+{
+"id": "d091",
+"n": "Levofloxacina",
+"alt": "",
+"c": "infect",
+"amp": "Sacca 500 mg/100 ml; sacca 750 mg/150 ml; compressa 500 mg",
+"use": "Polmonite con allergia ai beta-lattamici, pielonefrite",
+"dose": [
+"750 mg EV o per os ogni 24 h",
+"Oppure 500 mg ogni 12-24 h dove il 750 mg non è disponibile"
+],
+"dil": "Pronto all'uso",
+"rate": "500 mg in 60 min; 750 mg in 90 min",
+"max": "1000 mg/die",
+"warn": "Allungamento del QT, rottura tendinea, aneurisma aortico, ipoglicemia, convulsioni. Può mascherare la tubercolosi. Adeguare nell'insufficienza renale."
+},
+{
+"id": "d092",
+"n": "Ciprofloxacina",
+"alt": "",
+"c": "infect",
+"amp": "Sacca 200 mg/100 ml o 400 mg/200 ml; compressa 500 mg",
+"use": "Pielonefrite, infezione addominale con metronidazolo, diarrea del viaggiatore grave",
+"dose": [
+"EV: 400 mg ogni 12 h; ogni 8 h per Pseudomonas",
+"Per os: 500 mg ogni 12 h"
+],
+"dil": "Pronto all'uso",
+"rate": "In 60 min",
+"max": "1200 mg/die EV",
+"warn": "Scarsa copertura dello pneumococco: non per la polmonite. Controindicata con tizanidina. Tendini, aorta, QT."
+},
+{
+"id": "d093",
+"n": "Gentamicina",
+"alt": "",
+"c": "infect",
+"amp": "Fiala 80 mg/2 ml (40 mg/ml)",
+"use": "Pielonefrite, sepsi da gram-negativi, frattura esposta contaminata",
+"dose": [
+"5-7 mg/kg EV una volta al giorno"
+],
+"dil": "Dose in 100 ml di fisiologica 0,9%",
+"rate": "In 30-60 min",
+"max": "7 mg/kg/die",
+"warn": "Nefrotossica e ototossica: non ripetere le dosi se la creatinina sale. Controindicata nella miastenia gravis. Nell'obeso usare il peso corretto."
+},
+{
+"id": "d094",
+"n": "Trimetoprim-sulfametoxazolo",
+"alt": "Cotrimossazolo",
+"c": "infect",
+"amp": "Compressa 160/800 mg; fiala 80/400 mg per 5 ml",
+"use": "Cistite, MRSA cutaneo, polmonite da Pneumocystis",
+"dose": [
+"Cistite: 160/800 mg per os ogni 12 h per 3 giorni",
+"Pneumocystis: 15-20 mg/kg/die di trimetoprim EV, divisi ogni 6-8 h"
+],
+"dil": "Per os. EV: ogni fiala da 5 ml in 125 ml di glucosata 5%",
+"rate": "EV in 60-90 min",
+"max": "20 mg/kg/die di trimetoprim",
+"warn": "Iperkaliemia con ACE-inibitori o spironolattone. Aumenta l'INR. Controindicato nell'allergia ai sulfamidici. Evitare a fine gravidanza."
+},
+{
+"id": "d095",
+"n": "Nitrofurantoina",
+"alt": "",
+"c": "infect",
+"amp": "Capsula a rilascio modificato 100 mg",
+"use": "Cistite non complicata",
+"dose": [
+"100 mg per os ogni 12 h per 5 giorni",
+"Forma a rilascio immediato: 50-100 mg ogni 6 h"
+],
+"dil": "Per os",
+"rate": "",
+"max": "400 mg/die",
+"warn": "Inutile in pielonefrite o prostatite. Evitare se ClCr < 30-45 ml/min, deficit di G6PD o gravidanza a termine."
+},
+{
+"id": "d096",
+"n": "Fosfomicina",
+"alt": "Fosfomicina trometamolo",
+"c": "infect",
+"amp": "Bustina 3 g",
+"use": "Cistite non complicata, anche in gravidanza",
+"dose": [
+"3 g per os in dose singola, la sera a vescica vuota"
+],
+"dil": "Sciogliere in un bicchiere d'acqua. Per os",
+"rate": "",
+"max": "3 g",
+"warn": "Non per la pielonefrite. La metoclopramide ne riduce l'assorbimento. Diarrea lieve."
+},
+{
+"id": "d097",
+"n": "Aciclovir",
+"alt": "Acicloguanosina",
+"c": "infect",
+"amp": "Flaconcino in polvere 250 mg; compressa 800 mg",
+"use": "Encefalite erpetica, herpes zoster",
+"dose": [
+"Encefalite: 10 mg/kg EV ogni 8 h, 14-21 giorni",
+"Zoster: 800 mg per os 5 volte al giorno per 7 giorni"
+],
+"dil": "5 mg/ml o meno: dose in 250 ml di fisiologica 0,9%",
+"rate": "In 60 min",
+"max": "",
+"warn": "Infusione rapida o disidratazione → insufficienza renale da cristalli: idratare. Adeguare nell'insufficienza renale: neurotossicità. Non aspettare la PCR."
+},
+{
+"id": "d098",
+"n": "Oseltamivir",
+"alt": "",
+"c": "infect",
+"amp": "Capsula 75 mg",
+"use": "Influenza nell'adulto a rischio o ricoverato",
+"dose": [
+"Terapia: 75 mg per os ogni 12 h per 5 giorni",
+"ClCr 30-60 ml/min: 30 mg ogni 12 h"
+],
+"dil": "Per os",
+"rate": "",
+"max": "150 mg/die",
+"warn": "Più utile nelle prime 48 h, ma darlo anche dopo se ricoverato o grave. Vomito: assumere a stomaco pieno."
+},
+{
+"id": "d099",
+"n": "Artesunato",
+"alt": "",
+"c": "infect",
+"amp": "Flaconcino in polvere 60 mg (anche 30, 110 e 120 mg)",
+"use": "Malaria grave",
+"dose": [
+"2,4 mg/kg EV o IM a 0, 12 e 24 h, poi ogni 24 h",
+"Almeno 3 dosi, poi un ciclo completo di associazione per os"
+],
+"dil": "Flaconcino 60 mg: 1 ml di sodio bicarbonato 5% + 5 ml di fisiologica 0,9% (10 mg/ml). Altri flaconcini: seguire il foglietto",
+"rate": "Bolo EV lento in 1-2 min",
+"max": "",
+"warn": "Usare entro 1 h dalla preparazione. Non per infusione. Emolisi tardiva: emocromo ogni settimana per 4 settimane."
+},
+{
+"id": "d100",
+"n": "Insulina rapida",
+"alt": "Insulina umana regolare",
+"c": "endo",
+"amp": "100 UI/ml, flaconcino da 10 ml",
+"use": "Chetoacidosi diabetica, stato iperosmolare, iperkaliemia",
+"dose": [
+"Chetoacidosi: 0,1 UI/kg/h EV",
+"Stato iperosmolare senza chetosi: 0,05 UI/kg/h EV",
+"Iperkaliemia: 10 UI EV con 25 g di glucosio"
+],
+"dil": "Infusione: 50 UI in fisiologica 0,9%, volume finale 50 ml (1 UI/ml)",
+"rate": "0,02-0,14 UI/kg/h",
+"max": "",
+"warn": "Non iniziare se K⁺ < 3,5 mEq/L. Usare una siringa da insulina: gli errori di 10 volte uccidono. Prima lavare il deflussore con 20 ml. Glicemia ogni ora."
+},
+{
+"id": "d101",
+"n": "Glucosio 50%",
+"alt": "Destrosio 50%",
+"c": "endo",
+"amp": "Fiala 50% (0,5 g/ml): 25 g = 50 ml",
+"use": "Ipoglicemia grave, iperkaliemia con insulina",
+"dose": [
+"Ipoglicemia: 25 g EV (50 ml al 50%, o 250 ml al 10%)",
+"Ripetere dopo 10-15 min se glicemia < 70 mg/dL (3,9 mmol/L)"
+],
+"dil": "In vena periferica preferire 10% o 20%; 50% in una grossa vena",
+"rate": "50 ml al 50% in 3-5 min; 250 ml al 10% in 10-15 min",
+"max": "",
+"warn": "Stravaso → necrosi. Dopo sulfaniluree o insulina a lunga durata l'ipoglicemia ritorna: infusione e ricovero."
+},
+{
+"id": "d102",
+"n": "Potassio cloruro",
+"alt": "",
+"c": "endo",
+"amp": "Fiale da 10 ml con 10-20 mEq: leggere l'etichetta",
+"use": "Ipokaliemia, chetoacidosi",
+"dose": [
+"Lieve: 40 mEq per os ogni 6-8 h",
+"Grave o alterazioni ECG: 10-20 mEq/h EV",
+"Chetoacidosi con K⁺ 3,5-5: 10-20 mEq per litro di fluidi"
+],
+"dil": "Periferica: 20-40 mEq in 1 litro di fisiologica 0,9%, ben miscelati",
+"rate": "10 mEq/h in periferica; 20 mEq/h con monitoraggio ECG",
+"max": "20 mEq/h (fino a 40 mEq/h solo in rianimazione, accesso centrale)",
+"warn": "Mai non diluito, mai in bolo: arresto cardiaco. In insufficienza renale o anuria può essere letale: dose più bassa, controllo precoce del K⁺. Correggere anche il Mg²⁺. All'inizio non diluire in glucosata."
+},
+{
+"id": "d103",
+"n": "Calcio gluconato",
+"alt": "",
+"c": "endo",
+"amp": "Fiala 10% 10 ml (1 g, 2,2 mmol Ca²⁺)",
+"use": "Iperkaliemia con alterazioni ECG, ipocalcemia, intossicazione da calcio-antagonisti",
+"dose": [
+"Iperkaliemia: 30 ml al 10% EV, ripetere dopo 5-10 min se l'ECG resta alterato",
+"Ipocalcemia: 10-20 ml al 10% EV, poi infusione"
+],
+"dil": "Non diluito, o in 50-100 ml di glucosata 5%. Infusione nell'ipocalcemia: 100 ml al 10% + 900 ml di glucosata 5%, volume finale 1 litro",
+"rate": "In 5-10 min; infusione 50 ml/h",
+"max": "",
+"warn": "Non abbassa il K⁺: protegge solo il cuore per 30-60 min. Mai con bicarbonato o ceftriaxone. Se in digossina, dare in 20-30 min."
+},
+{
+"id": "d104",
+"n": "Calcio cloruro",
+"alt": "",
+"c": "endo",
+"amp": "Fiala 10% 10 ml (1 g, 6,8 mmol Ca²⁺)",
+"use": "Iperkaliemia in arresto, trasfusione massiva, intossicazione da calcio-antagonisti",
+"dose": [
+"Iperkaliemia o arresto: 10 ml al 10% EV",
+"Trasfusione massiva: 10 ml al 10% EV dopo le prime sacche, poi in base al calcio ionizzato"
+],
+"dil": "Non diluito da accesso centrale; in periferica in 100 ml di fisiologica 0,9% solo se non c'è alternativa",
+"rate": "In 5-10 min; bolo in 2-5 min nell'arresto",
+"max": "",
+"warn": "Tre volte più calcio del gluconato: non scambiarli ml per ml. Stravaso → necrosi."
+},
+{
+"id": "d105",
+"n": "Fisiologica 0,9%",
+"alt": "Soluzione fisiologica",
+"c": "endo",
+"amp": "Sacca 500 ml e 1 litro (sodio 154 mEq/L)",
+"use": "Ipovolemia, chetoacidosi, ipercalcemia, diluizione di farmaci",
+"dose": [
+"Ipovolemia: 500 ml EV, rivalutare e ripetere",
+"Sepsi con ipotensione: 30 ml/kg nelle prime 3 h",
+"Chetoacidosi: 500-1000 ml/h per le prime 2-4 h"
+],
+"dil": "Pronto all'uso",
+"rate": "500 ml in 10-15 min nello shock",
+"max": "",
+"warn": "Grandi volumi → acidosi ipercloremica. In scompenso cardiaco o insufficienza renale usare boli da 250 ml e rivalutare."
+},
+{
+"id": "d106",
+"n": "Ringer lattato",
+"alt": "Soluzione di Hartmann",
+"c": "endo",
+"amp": "Sacca 500 ml e 1 litro (K⁺ 4-5 mEq/L)",
+"use": "Sepsi, pancreatite, ustioni, ipovolemia",
+"dose": [
+"Sepsi con ipotensione: 30 ml/kg nelle prime 3 h",
+"Pancreatite: 1,5 ml/kg/h, dopo 10 ml/kg se ipovolemico",
+"Ustioni: 2-4 ml/kg per % di superficie ustionata in 24 h, metà nelle prime 8 h"
+],
+"dil": "Pronto all'uso",
+"rate": "In base all'indicazione",
+"max": "",
+"warn": "Evitare nel trauma cranico grave: è ipotonico. Non nella stessa linea di sangue o ceftriaxone. Il suo potassio non lo controindica nell'iperkaliemia."
+},
+{
+"id": "d107",
+"n": "Salina ipertonica 3%",
+"alt": "Sodio cloruro 3%",
+"c": "endo",
+"amp": "Sacca 3% (513 mEq/L); o preparare da fiale al 20%",
+"use": "Iponatriemia sintomatica grave, erniazione cerebrale",
+"dose": [
+"Iponatriemia con convulsioni o coma: 150 ml EV, ripetere fino a 3 volte",
+"Ipertensione endocranica: 250 ml EV"
+],
+"dil": "Se manca la sacca al 3%: 55 ml di sodio cloruro 20% + 445 ml allo 0,9%, volume finale 500 ml",
+"rate": "150 ml in 10-20 min; 250 ml in 10-20 min",
+"max": "Aumento del Na⁺: 10 mEq/L in 24 h, 8 se alto rischio",
+"warn": "Correzione eccessiva → demielinizzazione osmotica. Sospendere quando i sintomi migliorano o il Na⁺ sale di 5 mEq/L. Mai il 20% non diluito."
+},
+{
+"id": "d108",
+"n": "Potassio fosfato",
+"alt": "",
+"c": "endo",
+"amp": "La concentrazione varia: 1 mmol/ml o 3 mmol/ml di fosfato",
+"use": "Ipofosfatemia grave",
+"dose": [
+"1-1,3 mg/dL (0,32-0,42 mmol/L): 0,08-0,24 mmol/kg EV in 6 h",
+"< 1 mg/dL (0,32 mmol/L): 0,25-0,5 mmol/kg EV in 8-12 h"
+],
+"dil": "Fisiologica 0,9% o glucosata 5%. Periferica: non oltre 6,8 mmol di fosfato per 100 ml (30 mmol in 500 ml). Accesso centrale: fino a 18 mmol per 100 ml",
+"rate": "In 6-12 h, non oltre 7 mmol/h di fosfato",
+"max": "30 mmol nella dose moderata, 80 mmol nella dose grave",
+"warn": "Prescrivere in mmol di fosfato e conteggiare il potassio. Ipocalcemia. Se K⁺ > 4 mEq/L usare sodio fosfato. Evitare se GFR < 30 ml/min. Mai non diluito, mai in bolo."
+},
+{
+"id": "d109",
+"n": "Acido zoledronico",
+"alt": "",
+"c": "endo",
+"amp": "Flaconcino 4 mg/5 ml",
+"use": "Ipercalcemia neoplastica",
+"dose": [
+"4 mg EV in dose singola, dopo reidratazione"
+],
+"dil": "4 mg in 100 ml di fisiologica 0,9%",
+"rate": "In almeno 15 min",
+"max": "4 mg",
+"warn": "Agisce dopo 2-4 giorni: iniziare subito fluidi e calcitonina. Evitare se ClCr < 30 ml/min. Non con soluzioni contenenti calcio."
+},
+{
+"id": "d110",
+"n": "Levotiroxina",
+"alt": "",
+"c": "endo",
+"amp": "Flaconcino in polvere 200 mcg o 500 mcg; compressa 100 mcg",
+"use": "Coma mixedematoso",
+"dose": [
+"Carico: 200-400 mcg EV; dose minima se anziano o cardiopatico",
+"Poi 1,6 mcg/kg/die, il 75% se EV"
+],
+"dil": "Ricostituire con fisiologica 0,9% a 100 mcg/ml",
+"rate": "Bolo EV lento in 2-3 min",
+"max": "Carico 400 mcg",
+"warn": "Dare prima idrocortisone 100 mg EV. Rischio di aritmia e infarto. Se manca la forma EV: da sondino nasogastrico, dose stabilita dall'endocrinologo."
+},
+{
+"id": "d111",
+"n": "Propiltiouracile",
+"alt": "PTU",
+"c": "endo",
+"amp": "Compressa 50 mg (100 mg in alcuni Paesi)",
+"use": "Tempesta tiroidea",
+"dose": [
+"500-1000 mg per os o da sondino, poi 250 mg ogni 4 h"
+],
+"dil": "Per os",
+"rate": "",
+"max": "1500 mg/die dopo il carico",
+"warn": "Dare lo iodio almeno 1 h dopo, mai prima. Epatotossicità grave, agranulocitosi. Se non disponibile: metimazolo 60-80 mg/die."
+},
+{
+"id": "d112",
+"n": "Ondansetron",
+"alt": "",
+"c": "gi",
+"amp": "Fiala 4 mg/2 ml (2 mg/ml); fiala 8 mg/4 ml",
+"use": "Nausea e vomito",
+"dose": [
+"4-8 mg EV, IM o per os ogni 8 h"
+],
+"dil": "Non diluito o in 50 ml di fisiologica 0,9%",
+"rate": "In 2-5 min; 15 min se anziano",
+"max": "16 mg per dose EV; 8 mg se > 75 anni",
+"warn": "Allungamento del QT: correggere K⁺ e Mg²⁺. Stipsi, cefalea. Sindrome serotoninergica in associazione."
+},
+{
+"id": "d113",
+"n": "Metoclopramide",
+"alt": "",
+"c": "gi",
+"amp": "Fiala 10 mg/2 ml (5 mg/ml)",
+"use": "Vomito, emicrania",
+"dose": [
+"10 mg EV o IM ogni 8 h; 5 mg se ClCr < 60 ml/min o fragile"
+],
+"dil": "Non diluito o in 50 ml di fisiologica 0,9%",
+"rate": "EV lento, in 3 min o più; 15 min evitano l'acatisia",
+"max": "30 mg/die o 0,5 mg/kg/die, fino a 5 giorni",
+"warn": "Distonia e acatisia, più nei giovani. Controindicata in occlusione intestinale, Parkinson e feocromocitoma."
+},
+{
+"id": "d114",
+"n": "Pantoprazolo",
+"alt": "",
+"c": "gi",
+"amp": "Flaconcino in polvere 40 mg",
+"use": "Emorragia digestiva alta, ulcera peptica",
+"dose": [
+"Emorragia: 80 mg EV, poi 40 mg EV ogni 12 h",
+"Dopo endoscopia ad alto rischio: 8 mg/h per 72 h è equivalente"
+],
+"dil": "Bolo: 80 mg in 100 ml di fisiologica 0,9%. Infusione: 80 mg in fisiologica 0,9%, volume finale 100 ml (0,8 mg/ml)",
+"rate": "Bolo in 15 min; infusione 8 mg/h (10 ml/h)",
+"max": "",
+"warn": "Non sostituisce la rianimazione volemica né l'endoscopia. Se non disponibile: omeprazolo o esomeprazolo EV alla stessa dose."
+},
+{
+"id": "d115",
+"n": "Octreotide",
+"alt": "",
+"c": "gi",
+"amp": "Fiala 0,1 mg/1 ml (100 mcg/ml)",
+"use": "Emorragia da varici, ipoglicemia da sulfaniluree",
+"dose": [
+"Varici: 50 mcg EV in bolo, poi 50 mcg/h per 2-5 giorni",
+"Sulfaniluree: 50 mcg SC ogni 6-8 h"
+],
+"dil": "Bolo: non diluita o in 10 ml di fisiologica 0,9%. Infusione: 500 mcg in fisiologica 0,9%, volume finale 250 ml (2 mcg/ml)",
+"rate": "25-50 mcg/h (0,025-0,05 mg/h)",
+"max": "50 mcg/h",
+"warn": "Iniziare al sospetto, prima dell'endoscopia. Bradicardia e alterazioni della glicemia. Nelle varici si associa ceftriaxone 1 g/die."
+},
+{
+"id": "d116",
+"n": "Terlipressina",
+"alt": "",
+"c": "gi",
+"amp": "Flaconcino in polvere 1 mg con 5 ml di solvente",
+"use": "Emorragia da varici, sindrome epatorenale",
+"dose": [
+"Varici: 2 mg EV ogni 4 h fino al controllo, poi 1 mg ogni 4 h, 2-5 giorni",
+"< 50 kg: 1 mg ogni 4 h",
+"Epatorenale: 1 mg EV ogni 4-6 h con albumina"
+],
+"dil": "Ricostituire 1 mg in 5 ml di fisiologica 0,9%",
+"rate": "Bolo EV lento in 2 min",
+"max": "12 mg/die nelle prime 48 h; alcune schede tecniche limitano a 120 mcg/kg/die",
+"warn": "Ischemia: controindicata in coronaropatia o arteriopatia periferica e se SpO2 < 90%. Iponatriemia. Se controindicata, octreotide."
+},
+{
+"id": "d117",
+"n": "Lattulosio",
+"alt": "",
+"c": "gi",
+"amp": "Soluzione orale 10 g/15 ml",
+"use": "Encefalopatia epatica, stipsi",
+"dose": [
+"Encefalopatia: 30 ml per os ogni 1-2 h fino all'evacuazione, poi 15-30 ml ogni 8-12 h",
+"Coma: 300 ml + 700 ml di acqua come clistere a ritenzione"
+],
+"dil": "Per os, da sondino o per clistere",
+"rate": "",
+"max": "Obiettivo: 2-3 evacuazioni molli al giorno",
+"warn": "Eccesso → disidratazione e ipernatriemia che peggiorano l'encefalopatia. Non per os se le vie aeree non sono protette."
+},
+{
+"id": "d118",
+"n": "Naloxone",
+"alt": "",
+"c": "antidote",
+"amp": "Fiala 0,4 mg/1 ml",
+"use": "Overdose da oppioidi",
+"dose": [
+"Se respira: 0,04-0,1 mg EV ogni 2-3 min fino a FR > 10/min",
+"Apnea: 0,4-2 mg EV, IM o intranasale, ripetere",
+"Infusione: due terzi della dose efficace ogni ora"
+],
+"dil": "Bolo: 0,4 mg in fisiologica 0,9%, volume finale 10 ml (0,04 mg/ml). Infusione: 4 mg in fisiologica 0,9%, volume finale 250 ml (16 mcg/ml)",
+"rate": "Titolare ogni 2-3 min; infusione in base alla risposta",
+"max": "10 mg: se nessuna risposta, cercare un'altra causa",
+"warn": "L'obiettivo è che respiri, non che si svegli. Dura meno della maggior parte degli oppioidi: osservare almeno 2 h, di più con metadone. Astinenza, edema polmonare."
+},
+{
+"id": "d119",
+"n": "Flumazenil",
+"alt": "",
+"c": "antidote",
+"amp": "Fiala 0,5 mg/5 ml (0,1 mg/ml)",
+"use": "Intossicazione da sole benzodiazepine, antagonizzazione della sedazione procedurale",
+"dose": [
+"0,2 mg EV in 15-30 s, poi 0,1-0,2 mg ogni 1 min"
+],
+"dil": "Non diluita",
+"rate": "15-30 s per dose",
+"max": "1 mg (3 mg in casi eccezionali)",
+"warn": "Convulsioni se uso cronico, epilessia o coingestione di triciclici: non usare nelle intossicazioni non note. Nuova sedazione dopo 45-60 min."
+},
+{
+"id": "d120",
+"n": "Acetilcisteina",
+"alt": "N-acetilcisteina, NAC",
+"c": "antidote",
+"amp": "Flaconcino 2 g/10 ml o 6 g/30 ml (200 mg/ml)",
+"use": "Intossicazione da paracetamolo, insufficienza epatica acuta",
+"dose": [
+"1ª: 150 mg/kg EV in 60 min",
+"2ª: 50 mg/kg EV in 4 h",
+"3ª: 100 mg/kg EV in 16 h"
+],
+"dil": "Glucosata 5%: 1ª in 200 ml, 2ª in 500 ml, 3ª in 1000 ml",
+"rate": "Totale 300 mg/kg in 21 h",
+"max": "Calcolare su un massimo di 110 kg",
+"warn": "Reazione anafilattoide nella 1ª sacca: sospendere, antistaminico, riprendere più lentamente. Controllare ALT e INR prima di interrompere."
+},
+{
+"id": "d121",
+"n": "Glucagone",
+"alt": "",
+"c": "antidote",
+"amp": "Flaconcino in polvere 1 mg",
+"use": "Ipoglicemia senza accesso EV, intossicazione da betabloccanti",
+"dose": [
+"Ipoglicemia: 1 mg IM o SC",
+"Betabloccanti: 5-10 mg EV, poi 2-5 mg/h in base alla risposta"
+],
+"dil": "Ricostituire ogni 1 mg in 1 ml del solvente fornito. Infusione in glucosata 5%",
+"rate": "Bolo in 3-5 min",
+"max": "10 mg/h",
+"warn": "Vomito: proteggere le vie aeree. Inefficace in caso di alcol, digiuno o epatopatia. La dose per betabloccanti esaurisce le scorte dell'ospedale: farne arrivare altro."
+},
+{
+"id": "d122",
+"n": "Anticorpi antidigossina",
+"alt": "Frammenti Fab antidigossina",
+"c": "antidote",
+"amp": "Flaconcino in polvere 40 mg (lega 0,5 mg di digossina)",
+"use": "Intossicazione digitalica con aritmia, K⁺ > 5 mEq/L nel sovradosaggio acuto, o arresto",
+"dose": [
+"Livello noto: flaconcini = livello (ng/ml) x peso (kg) / 100",
+"Acuta, quantità ignota: 10 flaconcini EV, ripetere se necessario",
+"Cronica, livello ignoto: 3-6 flaconcini EV"
+],
+"dil": "Ricostituire ogni flaconcino in 4 ml di acqua (10 mg/ml), poi in 100 ml di fisiologica 0,9%",
+"rate": "In 30 min; in bolo nell'arresto cardiaco",
+"max": "20 flaconcini",
+"warn": "Dopo, la digossinemia non serve più. Il K⁺ scende in fretta. Possono ricomparire scompenso cardiaco o FA rapida."
+},
+{
+"id": "d123",
+"n": "Pralidossima",
+"alt": "2-PAM",
+"c": "antidote",
+"amp": "Flaconcino in polvere 1 g (il dosaggio varia da Paese a Paese)",
+"use": "Intossicazione da organofosforici con ipostenia, sempre con atropina",
+"dose": [
+"Carico: 30 mg/kg EV",
+"Poi 8 mg/kg/h EV"
+],
+"dil": "Carico in 100 ml di fisiologica 0,9%. Infusione: 5 g in fisiologica 0,9%, volume finale 250 ml (20 mg/ml)",
+"rate": "Carico in 20-30 min; poi 8 mg/kg/h",
+"max": "Carico 2 g; infusione 650 mg/h",
+"warn": "Prima l'atropina. Iniezione rapida → arresto, laringospasmo. Ridurre la dose nell'insufficienza renale. Evidenze incerte: discutere con il centro antiveleni."
+},
+{
+"id": "d124",
+"n": "Idrossocobalamina",
+"alt": "",
+"c": "antidote",
+"amp": "Flaconcino in polvere 5 g",
+"use": "Intossicazione da cianuro, inalazione di fumo con coma, shock o lattati alti",
+"dose": [
+"5 g EV; ripetere 5 g se grave o in arresto"
+],
+"dil": "Ricostituire 5 g in 200 ml di fisiologica 0,9% (25 mg/ml)",
+"rate": "In 15 min; in bolo nell'arresto cardiaco",
+"max": "10 g",
+"warn": "Cute e urine rosse per giorni; interferisce con gli esami di laboratorio e la SpO2. Linea dedicata. La fiala di vitamina B12 da 1 mg qui è inutile."
+},
+{
+"id": "d125",
+"n": "Fomepizolo",
+"alt": "",
+"c": "antidote",
+"amp": "Flaconcino 1,5 g/1,5 ml (1 g/ml) o fiala 100 mg/20 ml (5 mg/ml)",
+"use": "Intossicazione da metanolo o glicole etilenico",
+"dose": [
+"Carico: 15 mg/kg EV",
+"Poi 10 mg/kg ogni 12 h, 4 dosi, poi 15 mg/kg ogni 12 h",
+"Durante l'emodialisi: ogni 4 h"
+],
+"dil": "Dose in almeno 100 ml di fisiologica 0,9% o glucosata 5%",
+"rate": "In 30 min",
+"max": "",
+"warn": "Non elimina gli acidi tossici già formati: chiamare la Nefrologia. Se non disponibile: etanolo secondo protocollo locale."
+},
+{
+"id": "d126",
+"n": "Carbone attivo",
+"alt": "",
+"c": "antidote",
+"amp": "50 g in polvere o sospensione",
+"use": "Intossicazione recente da sostanza adsorbibile",
+"dose": [
+"50 g per os (1 g/kg), idealmente nella prima ora"
+],
+"dil": "50 g in 250-400 ml di acqua. Per os",
+"rate": "",
+"max": "100 g",
+"warn": "Mai se sonnolento senza vie aeree protette: aspirazione. Inutile per alcoli, litio, ferro, acidi e alcali."
+},
+{
+"id": "d127",
+"n": "Emulsione lipidica 20%",
+"alt": "Intralipid 20%",
+"c": "antidote",
+"amp": "Sacca 20%, 250 ml o 500 ml",
+"use": "Tossicità sistemica da anestetici locali, arresto da farmaci lipofili",
+"dose": [
+"Bolo: 1,5 ml/kg EV (100 ml se > 70 kg)",
+"Poi 0,25 ml/kg/min; se instabile ripetere il bolo due volte e raddoppiare la velocità"
+],
+"dil": "Pronto all'uso",
+"rate": "Bolo in 2-3 min; infusione 0,25 ml/kg/min per almeno 10 min dopo la stabilizzazione",
+"max": "12 ml/kg",
+"warn": "Il propofol non la sostituisce. Nell'arresto da anestetico locale adrenalina ≤ 1 mcg/kg per dose. Pancreatite, interferenze di laboratorio."
+},
+{
+"id": "d128",
+"n": "Dantrolene",
+"alt": "",
+"c": "antidote",
+"amp": "Flaconcino in polvere 20 mg",
+"use": "Ipertermia maligna, sindrome neurolettica maligna grave",
+"dose": [
+"Ipertermia maligna: 2,5 mg/kg EV, ripetere ogni 5-10 min",
+"Sindrome neurolettica maligna: 1-2,5 mg/kg EV, poi 1 mg/kg ogni 6 h"
+],
+"dil": "Ricostituire ogni 20 mg in 60 ml di acqua per preparazioni iniettabili, mai fisiologica o glucosata",
+"rate": "Bolo EV rapido",
+"max": "10 mg/kg (di più nell'ipertermia maligna se necessario)",
+"warn": "A 70 kg servono 9 flaconcini per la prima dose: farsi aiutare a prepararli. Mai con verapamil o diltiazem. Ipostenia, flebite."
+},
+{
+"id": "d129",
+"n": "Aspirina",
+"alt": "Acido acetilsalicilico",
+"c": "blood",
+"amp": "Compressa 100 mg; compressa 300 mg o 325 mg",
+"use": "Sindrome coronarica acuta, ictus ischemico",
+"dose": [
+"Sindrome coronarica: 150-300 mg masticati, poi 75-100 mg/die",
+"Ictus: 160-300 mg dopo aver escluso l'emorragia"
+],
+"dil": "Per os, masticata",
+"rate": "",
+"max": "325 mg la prima dose",
+"warn": "Dopo trombolisi per ictus attendere 24 h e ripetere la TC. Controindicata in allergia vera ed emorragia attiva. Pensare prima alla dissezione."
+},
+{
+"id": "d130",
+"n": "Clopidogrel",
+"alt": "",
+"c": "blood",
+"amp": "Compressa 75 mg; compressa 300 mg",
+"use": "Sindrome coronarica acuta, ictus minore o TIA ad alto rischio",
+"dose": [
+"PCI: 600 mg per os",
+"Trombolisi: 300 mg; senza carico (75 mg) se > 75 anni",
+"Ictus minore o TIA: 300-600 mg, poi 75 mg/die con aspirina per 21 giorni"
+],
+"dil": "Per os",
+"rate": "",
+"max": "Carico 600 mg",
+"warn": "Evitare omeprazolo ed esomeprazolo. Sanguinamento. Ritarda la chirurgia di 5 giorni."
+},
+{
+"id": "d131",
+"n": "Ticagrelor",
+"alt": "",
+"c": "blood",
+"amp": "Compressa 90 mg",
+"use": "Sindrome coronarica acuta",
+"dose": [
+"Carico 180 mg per os, poi 90 mg ogni 12 h"
+],
+"dil": "Per os; si può frantumare",
+"rate": "",
+"max": "Carico 180 mg",
+"warn": "Controindicato in pregressa emorragia intracranica. Dispnea e bradicardia. Non con fibrinolisi nelle prime 24 h."
+},
+{
+"id": "d132",
+"n": "Eparina non frazionata",
+"alt": "Eparina sodica",
+"c": "blood",
+"amp": "Flaconcino 25.000 UI/5 ml (5000 UI/ml)",
+"use": "Embolia polmonare, sindrome coronarica acuta, ischemia d'arto, insufficienza renale grave",
+"dose": [
+"Embolia: 80 UI/kg EV, poi 18 UI/kg/h",
+"Sindrome coronarica: 60 UI/kg EV (max 4000), poi 12 UI/kg/h (max 1000 UI/h)"
+],
+"dil": "Bolo: non diluita. Infusione: 25.000 UI in fisiologica 0,9%, volume finale 250 ml (100 UI/ml)",
+"rate": "10-25 UI/kg/h",
+"max": "Sindrome coronarica: bolo 4000 UI, 1000 UI/h",
+"warn": "Flaconcini a diverse concentrazioni: leggere due volte. Controllare aPTT o anti-Xa a 6 h. Piastrine per la trombocitopenia da eparina. Antidoto: protamina."
+},
+{
+"id": "d133",
+"n": "Enoxaparina",
+"alt": "",
+"c": "blood",
+"amp": "Siringa 40 mg/0,4 ml, 60 mg/0,6 ml e 80 mg/0,8 ml (100 mg/ml)",
+"use": "Tromboembolismo venoso, sindrome coronarica acuta, profilassi",
+"dose": [
+"Terapia: 1 mg/kg SC ogni 12 h",
+"ClCr < 30 ml/min: 1 mg/kg ogni 24 h",
+"STEMI con lisi: prima 30 mg EV; se ≥ 75 anni senza bolo e 0,75 mg/kg ogni 12 h",
+"Profilassi: 40 mg/die SC; 20-30 mg se ClCr < 30 ml/min"
+],
+"dil": "Non diluito, SC",
+"rate": "",
+"max": "STEMI: prime due dosi 100 mg ciascuna (75 mg se ≥ 75 anni)",
+"warn": "Non passare avanti e indietro con l'eparina. Ematoma spinale con la puntura lombare: attendere 24 h dopo una dose terapeutica."
+},
+{
+"id": "d134",
+"n": "Apixaban",
+"alt": "",
+"c": "blood",
+"amp": "Compressa 5 mg; compressa 2,5 mg",
+"use": "Tromboembolismo venoso, fibrillazione atriale",
+"dose": [
+"Embolia o TVP: 10 mg per os ogni 12 h per 7 giorni, poi 5 mg ogni 12 h",
+"Fibrillazione atriale: 5 mg ogni 12 h; 2,5 mg se criteri di riduzione della dose"
+],
+"dil": "Per os",
+"rate": "",
+"max": "20 mg/die",
+"warn": "Non in protesi valvolari meccaniche, sindrome da anticorpi antifosfolipidi o gravidanza. Controllare carbamazepina, fenitoina, azoli."
+},
+{
+"id": "d135",
+"n": "Rivaroxaban",
+"alt": "",
+"c": "blood",
+"amp": "Compressa 15 mg; compressa 20 mg",
+"use": "Tromboembolismo venoso, fibrillazione atriale",
+"dose": [
+"Embolia o TVP: 15 mg per os ogni 12 h per 21 giorni, poi 20 mg/die",
+"Fibrillazione atriale: 20 mg/die; 15 mg se ClCr 15-49 ml/min"
+],
+"dil": "Per os, a stomaco pieno",
+"rate": "",
+"max": "30 mg/die",
+"warn": "A digiuno l'assorbimento si riduce. Non in protesi valvolari meccaniche, sindrome da anticorpi antifosfolipidi o gravidanza."
+},
+{
+"id": "d136",
+"n": "Alteplase",
+"alt": "rt-PA",
+"c": "blood",
+"amp": "Flaconcino in polvere 50 mg con 50 ml di solvente",
+"use": "Ictus ischemico, embolia polmonare ad alto rischio, STEMI senza PCI",
+"dose": [
+"Ictus: 0,9 mg/kg EV, 10% in bolo e il resto in 60 min",
+"Embolia con shock: 100 mg EV in 2 h; nell'arresto bolo di 50 mg",
+"STEMI: bolo 15 mg, 0,75 mg/kg in 30 min (max 50 mg), 0,5 mg/kg in 60 min (max 35 mg)"
+],
+"dil": "Ricostituire 50 mg in 50 ml dell'acqua fornita (1 mg/ml)",
+"rate": "Ictus: bolo in 1 min, il resto in 60 min",
+"max": "Ictus 90 mg; embolia 100 mg (1,5 mg/kg se < 65 kg); STEMI 100 mg",
+"warn": "La dose per l'ictus non è quella per l'embolia. Prima, pressione < 185/110 mmHg. Nell'ictus nessun anticoagulante o antiaggregante per 24 h."
+},
+{
+"id": "d137",
+"n": "Tenecteplase",
+"alt": "TNK",
+"c": "blood",
+"amp": "Flaconcino in polvere 40 mg o 50 mg (5 mg/ml); flaconcino 25 mg per ictus",
+"use": "STEMI senza PCI entro 120 min, ictus ischemico",
+"dose": [
+"STEMI in base al peso: < 60 kg 30 mg, 60-69 kg 35 mg, 70-79 kg 40 mg, 80-89 kg 45 mg, ≥ 90 kg 50 mg",
+"STEMI nei pazienti > 75 anni: metà dose",
+"Ictus: 0,25 mg/kg EV"
+],
+"dil": "Ricostituire con l'acqua fornita a 5 mg/ml",
+"rate": "Bolo EV unico in 5-10 s",
+"max": "STEMI 50 mg; ictus 25 mg",
+"warn": "Mai usare la dose da STEMI nell'ictus. Precipita in glucosata: lavare con fisiologica 0,9%. Se non disponibile, alteplase."
+},
+{
+"id": "d138",
+"n": "Acido tranexamico",
+"alt": "",
+"c": "blood",
+"amp": "Fiala 500 mg/5 ml (100 mg/ml)",
+"use": "Emorragia da trauma < 3 h, emorragia post-partum < 3 h, sanguinamento uterino abbondante",
+"dose": [
+"Trauma: 1 g EV in 10 min, poi 1 g in 8 h",
+"Post-partum: 1 g EV in 10 min, ripetere dopo 30 min se sanguina",
+"Mestruazioni abbondanti: 1 g per os ogni 8 h, fino a 5 giorni"
+],
+"dil": "1 g in 100 ml di fisiologica 0,9%; secondo grammo in 500 ml",
+"rate": "1 g in 10 min",
+"max": "2 g nel trauma",
+"warn": "Dopo 3 h può aumentare la mortalità. Bolo rapido → ipotensione; dosi alte → convulsioni. Non utile nell'emorragia digestiva."
+},
+{
+"id": "d139",
+"n": "Vitamina K",
+"alt": "Fitomenadione, fitonadione",
+"c": "blood",
+"amp": "Fiala 10 mg/1 ml",
+"use": "Emorragia maggiore in warfarin, INR molto alto",
+"dose": [
+"Emorragia maggiore: 10 mg EV con complesso protrombinico",
+"INR > 10 senza sanguinamento: 2,5-5 mg per os"
+],
+"dil": "10 mg in 50-100 ml di fisiologica 0,9% o glucosata 5%",
+"rate": "In 20-30 min, non oltre 1 mg/min",
+"max": "10 mg per dose",
+"warn": "Impiega 6-12 h: da sola non ferma un'emorragia. Reazione anafilattoide se rapida. Non IM."
+},
+{
+"id": "d140",
+"n": "Protamina",
+"alt": "Protamina solfato",
+"c": "blood",
+"amp": "Fiala 50 mg/5 ml (10 mg/ml)",
+"use": "Antagonizzazione dell'eparina",
+"dose": [
+"Eparina: 1 mg EV ogni 100 UI date nelle ultime 2-3 h",
+"Enoxaparina < 8 h: 1 mg per 1 mg; 8-12 h: 0,5 mg per 1 mg"
+],
+"dil": "Non diluito o in 50 ml di fisiologica 0,9%",
+"rate": "In 10 min, non oltre 5 mg/min",
+"max": "50 mg per dose",
+"warn": "Ipotensione, bradicardia, anafilassi (allergia al pesce, esposizione precedente). Antagonizza solo in parte l'enoxaparina. In eccesso è anticoagulante."
+},
+{
+"id": "d141",
+"n": "Concentrato di complesso protrombinico",
+"alt": "CCP 4F",
+"c": "blood",
+"amp": "Flaconcino in polvere 500 UI e 1000 UI",
+"use": "Emorragia maggiore in warfarin o inibitori del fattore Xa",
+"dose": [
+"Warfarin, INR 2-3,9: 25 UI/kg EV",
+"INR 4-6: 35 UI/kg; INR > 6: 50 UI/kg",
+"Inibitori del fattore Xa: 2000 UI o 25-50 UI/kg"
+],
+"dil": "Ricostituire con il solvente fornito, 25 UI/ml",
+"rate": "Fino a 8 ml/min (circa 200 UI/min)",
+"max": "2500, 3500 e 5000 UI rispettivamente",
+"warn": "Sempre con vitamina K se in warfarin. Trombosi. Alcuni prodotti contengono eparina. Se non disponibile: plasma fresco congelato 15 ml/kg."
+},
+{
+"id": "d142",
+"n": "Idarucizumab",
+"alt": "",
+"c": "blood",
+"amp": "Flaconcino 2,5 g/50 ml",
+"use": "Antagonizzazione del dabigatran in emorragia maggiore o chirurgia urgente",
+"dose": [
+"5 g EV (due flaconcini da 2,5 g)"
+],
+"dil": "Non diluita",
+"rate": "Ogni flaconcino in 5-10 min, uno dopo l'altro",
+"max": "5 g",
+"warn": "Solo per dabigatran, non per apixaban o rivaroxaban. Se non disponibile: complesso protrombinico 50 UI/kg e valutare la dialisi."
+},
+{
+"id": "d143",
+"n": "Fibrinogeno concentrato",
+"alt": "",
+"c": "blood",
+"amp": "Flaconcino in polvere 1 g",
+"use": "Emorragia maggiore con fibrinogeno < 1,5 g/L (< 2 g/L in ostetricia)",
+"dose": [
+"3-4 g EV, ripetere in base al livello"
+],
+"dil": "Ricostituire 1 g in 50 ml di acqua per preparazioni iniettabili, senza agitare",
+"rate": "Non oltre 5 ml/min; più veloce solo nell'emorragia massiva",
+"max": "",
+"warn": "Trombosi. Se non disponibile: crioprecipitato 10 unità (due pool). Nell'emorragia post-partum chiedere presto il fibrinogeno."
+},
+{
+"id": "d144",
+"n": "Ossitocina",
+"alt": "",
+"c": "ob",
+"amp": "Fiala 10 UI/1 ml (anche 5 UI/ml)",
+"use": "Prevenzione e trattamento dell'emorragia post-partum",
+"dose": [
+"Prevenzione: 10 UI IM dopo la nascita del bambino",
+"Emorragia: 5 UI EV lento, ripetibile una volta, poi 10 UI/h per 4 h"
+],
+"dil": "Bolo: non diluita o in 10 ml di fisiologica 0,9%. Infusione: 40 UI in fisiologica 0,9%, volume finale 500 ml (0,08 UI/ml)",
+"rate": "5 UI in 1-2 min o più; infusione 10 UI/h",
+"max": "40 UI nell'infusione",
+"warn": "Bolo EV rapido → ipotensione e arresto. Grandi volumi → iponatriemia. Conservare in frigorifero."
+},
+{
+"id": "d145",
+"n": "Misoprostolo",
+"alt": "",
+"c": "ob",
+"amp": "Compressa 200 mcg",
+"use": "Emorragia post-partum quando l'ossitocina non funziona o manca, aborto precoce",
+"dose": [
+"Emorragia: 800 mcg sublinguali in dose singola",
+"Aborto incompleto < 13 settimane: 600 mcg per os o 400 mcg sublinguali"
+],
+"dil": "Sublinguale, per os o vaginale",
+"rate": "",
+"max": "800 mcg per dose",
+"warn": "Febbre e brividi sono attesi. Controindicato in gravidanza in corso desiderata. Rottura d'utero se usato a fine gravidanza con utero cicatriziale."
+},
+{
+"id": "d146",
+"n": "Metilergometrina",
+"alt": "Metilergonovina",
+"c": "ob",
+"amp": "Fiala 0,2 mg/1 ml",
+"use": "Emorragia post-partum da atonia uterina",
+"dose": [
+"0,2 mg IM, ripetere ogni 2-4 h"
+],
+"dil": "Non diluito, IM",
+"rate": "",
+"max": "5 dosi (1 mg)",
+"warn": "Controindicata in ipertensione, preeclampsia e coronaropatia. Evitare EV. Se c'è solo ergometrina: 0,2-0,5 mg IM."
+},
+{
+"id": "d147",
+"n": "Carboprost",
+"alt": "",
+"c": "ob",
+"amp": "Fiala 0,25 mg/1 ml",
+"use": "Emorragia post-partum refrattaria all'ossitocina",
+"dose": [
+"0,25 mg IM profonda, ripetere ogni 15-90 min"
+],
+"dil": "Non diluito, IM",
+"rate": "",
+"max": "2 mg (8 dosi)",
+"warn": "Controindicato nell'asma. Mai EV. Diarrea, vomito, febbre. Conservare in frigorifero."
+},
+{
+"id": "d148",
+"n": "Magnesio solfato",
+"alt": "",
+"c": "ob",
+"amp": "Fiala 50% 10 ml (5 g); la concentrazione varia da Paese a Paese",
+"use": "Eclampsia, preeclampsia grave, torsione di punta, asma grave",
+"dose": [
+"Eclampsia: 4 g EV, poi 1 g/h per 24 h; se la crisi si ripete altri 2 g EV",
+"Torsione di punta: 2 g EV",
+"Asma: 2 g EV in dose singola"
+],
+"dil": "Carico: 4 g (8 ml al 50%) in 100 ml di fisiologica 0,9%. Infusione: 20 g (40 ml al 50%) + 460 ml di fisiologica 0,9%, volume finale 500 ml (40 mg/ml)",
+"rate": "Carico nell'eclampsia in 5-15 min; torsione di punta in 10 min, in bolo se senza polso; asma in 20 min; infusione 1-2 g/h",
+"max": "2 g/h",
+"warn": "Perdita dei riflessi → sospendere. Antidoto: calcio gluconato 10% 10 ml EV. Nell'insufficienza renale dimezzare o sospendere l'infusione. Mai il 50% EV non diluito."
+},
+{
+"id": "d149",
+"n": "Nifedipina",
+"alt": "",
+"c": "ob",
+"amp": "Capsula a rilascio immediato 10 mg; compressa 20 mg",
+"use": "Ipertensione grave in gravidanza, travaglio pretermine",
+"dose": [
+"Ipertensione: 10 mg per os, poi 20 mg ogni 20 min, altre 2 dosi",
+"Travaglio pretermine: 20 mg per os, poi 10-20 mg ogni 6-8 h"
+],
+"dil": "Per os, deglutita",
+"rate": "",
+"max": "50 mg nella prima ora per l'ipertensione",
+"warn": "Mai sublinguale o masticata: ipotensione improvvisa. Non nell'urgenza ipertensiva fuori dalla gravidanza. Evitare nel cardiopatico."
+},
+{
+"id": "d150",
+"n": "Betametasone",
+"alt": "",
+"c": "ob",
+"amp": "Sospensione 6 mg/ml o fiala 4 mg/ml: leggere l'etichetta",
+"use": "Maturazione polmonare fetale nella minaccia di parto pretermine",
+"dose": [
+"12 mg IM, 2 dosi a distanza di 24 h, da 24 a 34 settimane"
+],
+"dil": "Non diluito, IM",
+"rate": "",
+"max": "24 mg per ciclo",
+"warn": "Non ritardare il trasferimento per la seconda dose. Aumenta la glicemia materna per giorni. Se non disponibile: desametasone 6 mg IM ogni 12 h, 4 dosi."
+}
+]

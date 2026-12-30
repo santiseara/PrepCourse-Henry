@@ -1,0 +1,1202 @@
+[
+{
+"id": "d076",
+"n": "Cetirizin",
+"alt": "",
+"c": "resp",
+"amp": "Tableta 10 mg",
+"use": "Urtikarija, alergijski rinitis, kožni simptomi nakon anafilaksije",
+"dose": [
+"10 mg p.o. jednom dnevno; 5 mg kod oštećenja bubrega"
+],
+"dil": "Peroralno",
+"rate": "",
+"max": "10 mg/dan (specijalisti kod urtikarije daju više doze)",
+"warn": "Ne liječi dišni put, disanje ni šok: za to je adrenalin. Može izazvati pospanost."
+},
+{
+"id": "d077",
+"n": "Ceftriakson",
+"alt": "",
+"c": "infect",
+"amp": "Bočica s praškom 1 g",
+"use": "Pneumonija, pijelonefritis, meningitis, sepsa, abdominalna infekcija",
+"dose": [
+"Uobičajeno: 1-2 g i.v. svakih 24 h",
+"Meningitis: 2 g i.v. svakih 12 h",
+"Gonoreja: 500 mg-1 g i.m. jednokratno"
+],
+"dil": "1-2 g u 100 ml NaCl 0,9 %",
+"rate": "Kroz 30 min",
+"max": "4 g/dan",
+"warn": "Ne miješaj s otopinama koje sadrže kalcij, npr. Ringerovim laktatom. Ne pokriva Pseudomonas, enterokok ni Listeriju."
+},
+{
+"id": "d078",
+"n": "Cefazolin",
+"alt": "",
+"c": "infect",
+"amp": "Bočica s praškom 1 g",
+"use": "Celulitis, otvoreni prijelom, kirurška profilaksa",
+"dose": [
+"Celulitis: 1-2 g i.v. svakih 8 h",
+"Otvoreni prijelom ili profilaksa: 2 g i.v.; 3 g ako ≥ 120 kg"
+],
+"dil": "1-2 g u 50-100 ml NaCl 0,9 %",
+"rate": "Bolus kroz 3-5 min ili infuzija kroz 30 min",
+"max": "6 g/dan; 12 g/dan kod teške infekcije",
+"warn": "Ne pokriva MRSA-u. Prilagodi kod bubrežnog zatajenja. Ne prodire u likvor."
+},
+{
+"id": "d079",
+"n": "Cefepim",
+"alt": "",
+"c": "infect",
+"amp": "Bočica s praškom 1 g i 2 g",
+"use": "Febrilna neutropenija, rizik od Pseudomonasa, bolnička infekcija",
+"dose": [
+"2 g i.v. svakih 8 h",
+"Lakša infekcija: 1-2 g i.v. svakih 12 h"
+],
+"dil": "2 g u 100 ml NaCl 0,9 %",
+"rate": "Kroz 30 min",
+"max": "6 g/dan",
+"warn": "Encefalopatija i nekonvulzivni status ako se ne prilagodi kod bubrežnog zatajenja. Ne pokriva anaerobe ni ESBL."
+},
+{
+"id": "d080",
+"n": "Piperacilin-tazobaktam",
+"alt": "",
+"c": "infect",
+"amp": "Bočica s praškom 4,5 g (4 g + 0,5 g)",
+"use": "Teška abdominalna infekcija, febrilna neutropenija, bolnička sepsa",
+"dose": [
+"4,5 g i.v. svakih 6-8 h; prva doza bez odgode"
+],
+"dil": "4,5 g u 100 ml NaCl 0,9 %",
+"rate": "Kroz 30 min; sljedeće doze mogu teći 4 h",
+"max": "18 g/dan",
+"warn": "Kontraindiciran kod alergije na penicilin. Ne pokriva pouzdano MRSA-u ni ESBL. Prilagodi kod bubrežnog zatajenja."
+},
+{
+"id": "d081",
+"n": "Amoksicilin-klavulanat",
+"alt": "",
+"c": "infect",
+"amp": "Tableta 875/125 mg; bočica s praškom 1 g/200 mg",
+"use": "Ugrizi, sinusitis, pneumonija s komorbiditetima, divertikulitis",
+"dose": [
+"P.o.: 875/125 mg svakih 12 h",
+"I.v.: 1,2 g (1 g/200 mg) svakih 8 h"
+],
+"dil": "I.v.: 1,2 g u 100 ml NaCl 0,9 %",
+"rate": "I.v. kroz 30 min",
+"max": "I.v. 1,2 g svakih 6 h",
+"warn": "Kontraindiciran kod alergije na penicilin ili ranije žutice zbog lijeka. Proljev. I.v. oblik nije dostupan u svim zemljama."
+},
+{
+"id": "d082",
+"n": "Amoksicilin",
+"alt": "",
+"c": "infect",
+"amp": "Kapsula 500 mg; tableta 1 g",
+"use": "Pneumonija niskog rizika, streptokokni faringitis, dentalna infekcija",
+"dose": [
+"Pneumonija: 1 g p.o. svakih 8 h tijekom 5 dana",
+"Streptokokni faringitis: 500 mg p.o. svakih 12 h tijekom 10 dana"
+],
+"dil": "Peroralno",
+"rate": "",
+"max": "3 g/dan u ovim indikacijama",
+"warn": "Kontraindiciran kod alergije na penicilin. Osip kod infektivne mononukleoze. Ne pokriva atipične bakterije."
+},
+{
+"id": "d083",
+"n": "Ampicilin",
+"alt": "",
+"c": "infect",
+"amp": "Bočica s praškom 1 g",
+"use": "Meningitis uzrokovan Listerijom (> 50 godina, trudnoća, imunosupresija), enterokok",
+"dose": [
+"Meningitis: 2 g i.v. svaka 4 h, uz ceftriakson",
+"Ostale infekcije: 1-2 g i.v. svakih 6 h"
+],
+"dil": "2 g u 100 ml NaCl 0,9 %",
+"rate": "Kroz 15-30 min",
+"max": "12 g/dan",
+"warn": "Ako ga zaboraviš kod starijih, Listerija ostaje nepokrivena. Kontraindiciran kod alergije na penicilin."
+},
+{
+"id": "d084",
+"n": "Meropenem",
+"alt": "",
+"c": "infect",
+"amp": "Bočica s praškom 1 g",
+"use": "Teška sepsa s rizikom od ESBL-a, meningitis, nekrotizirajuća infekcija",
+"dose": [
+"1 g i.v. svakih 8 h",
+"Meningitis: 2 g i.v. svakih 8 h"
+],
+"dil": "1-2 g u 100 ml NaCl 0,9 %",
+"rate": "Kroz 15-30 min; nakon prve doze produljena infuzija kroz 3 h",
+"max": "6 g/dan",
+"warn": "Snižava valproat na nedjelotvornu razinu → konvulzije. Prilagodi kod bubrežnog zatajenja. Ne pokriva MRSA-u."
+},
+{
+"id": "d085",
+"n": "Vankomicin",
+"alt": "",
+"c": "infect",
+"amp": "Bočica s praškom 500 mg i 1 g",
+"use": "MRSA, teška sepsa, meningitis",
+"dose": [
+"Udarna doza: 25-30 mg/kg i.v.",
+"Zatim 15-20 mg/kg i.v. svakih 8-12 h prema koncentraciji"
+],
+"dil": "5 mg/ml ili manje: 1 g u 250 ml, 2 g u 500 ml NaCl 0,9 %",
+"rate": "Ne brže od 1 g/h",
+"max": "3 g udarna doza",
+"warn": "Brza infuzija → crvenilo i hipotenzija: uspori. Nefrotoksičan, više uz piperacilin-tazobaktam. Udarna doza ne smanjuje se kod bubrežnog zatajenja."
+},
+{
+"id": "d086",
+"n": "Linezolid",
+"alt": "",
+"c": "infect",
+"amp": "Vrećica 600 mg/300 ml; tableta 600 mg",
+"use": "MRSA pneumonija ili infekcija kože kad vankomicin nije moguć",
+"dose": [
+"600 mg i.v. ili p.o. svakih 12 h"
+],
+"dil": "Spremno za primjenu",
+"rate": "I.v. kroz 30-120 min",
+"max": "1200 mg/dan",
+"warn": "Serotoninski sindrom uz SSRI, tramadol ili MAO inhibitore. Trombocitopenija nakon 10-14 dana."
+},
+{
+"id": "d087",
+"n": "Klindamicin",
+"alt": "",
+"c": "infect",
+"amp": "Ampula 600 mg/4 ml (150 mg/ml); kapsula 300 mg",
+"use": "Nekrotizirajući fasciitis (supresija toksina), alergija na penicilin",
+"dose": [
+"Teška infekcija: 600-900 mg i.v. svakih 8 h",
+"P.o.: 300-450 mg svakih 6-8 h"
+],
+"dil": "600-900 mg u 100 ml NaCl 0,9 %",
+"rate": "Kroz 30 min, ne brže od 30 mg/min",
+"max": "2700 mg/dan",
+"warn": "Nikad kao i.v. bolus: srčani zastoj. Clostridioides difficile. Kod nekrotizirajuće infekcije se dodaje, ne daje se sam."
+},
+{
+"id": "d088",
+"n": "Metronidazol",
+"alt": "",
+"c": "infect",
+"amp": "Vrećica 500 mg/100 ml; tableta 500 mg",
+"use": "Anaerobi, abdominalna infekcija, zdjelična upalna bolest",
+"dose": [
+"500 mg i.v. svakih 8 h",
+"P.o.: 500 mg svakih 8-12 h"
+],
+"dil": "Spremno za primjenu",
+"rate": "Kroz 30-60 min",
+"max": "4 g/dan",
+"warn": "Bez alkohola tijekom terapije i 48-72 h nakon nje. Povisuje INR uz varfarin. Konvulzije i neuropatija kod dugotrajne primjene."
+},
+{
+"id": "d089",
+"n": "Azitromicin",
+"alt": "",
+"c": "infect",
+"amp": "Bočica s praškom 500 mg; tableta 500 mg",
+"use": "Pneumonija (pokrivanje atipičnih), klamidija kad doksiciklin nije moguć",
+"dose": [
+"Pneumonija: 500 mg i.v. ili p.o. dnevno tijekom 3-5 dana",
+"Klamidija: 1 g p.o. jednokratno"
+],
+"dil": "500 mg u 250 ml NaCl 0,9 % (2 mg/ml)",
+"rate": "Kroz 60 min ili dulje",
+"max": "500 mg/dan i.v.",
+"warn": "Nikad kao bolus. Produljenje QT-a: EKG ako uzima druge lijekove koji produljuju QT ili ima nizak K⁺."
+},
+{
+"id": "d090",
+"n": "Doksiciklin",
+"alt": "",
+"c": "infect",
+"amp": "Tableta 100 mg; bočica 100 mg",
+"use": "Pneumonija, zdjelična upalna bolest, MRSA kože, bolesti koje prenose krpelji",
+"dose": [
+"100 mg p.o. svakih 12 h",
+"I.v.: 100 mg svakih 12 h"
+],
+"dil": "P.o. I.v.: 100 mg u 250 ml NaCl 0,9 %",
+"rate": "I.v. kroz 1-2 h",
+"max": "200 mg/dan",
+"warn": "Izbjegavaj u trudnoći. Uzeti s vodom, sjedeći: ulkus jednjaka. Fotosenzitivnost."
+},
+{
+"id": "d091",
+"n": "Levofloksacin",
+"alt": "",
+"c": "infect",
+"amp": "Vrećica 500 mg/100 ml; vrećica 750 mg/150 ml; tableta 500 mg",
+"use": "Pneumonija uz alergiju na beta-laktame, pijelonefritis",
+"dose": [
+"750 mg i.v. ili p.o. svakih 24 h",
+"Ili 500 mg svakih 12-24 h gdje nema 750 mg"
+],
+"dil": "Spremno za primjenu",
+"rate": "500 mg kroz 60 min; 750 mg kroz 90 min",
+"max": "1000 mg/dan",
+"warn": "Produljenje QT-a, ruptura tetive, aneurizma aorte, hipoglikemija, konvulzije. Može prikriti tuberkulozu. Prilagodi kod bubrežnog zatajenja."
+},
+{
+"id": "d092",
+"n": "Ciprofloksacin",
+"alt": "",
+"c": "infect",
+"amp": "Vrećica 200 mg/100 ml ili 400 mg/200 ml; tableta 500 mg",
+"use": "Pijelonefritis, abdominalna infekcija uz metronidazol, teški putnički proljev",
+"dose": [
+"I.v.: 400 mg svakih 12 h; svakih 8 h za Pseudomonas",
+"P.o.: 500 mg svakih 12 h"
+],
+"dil": "Spremno za primjenu",
+"rate": "Kroz 60 min",
+"max": "1200 mg/dan i.v.",
+"warn": "Slabo pokriva pneumokok: nije za pneumoniju. Kontraindiciran s tizanidinom. Tetive, aorta, QT."
+},
+{
+"id": "d093",
+"n": "Gentamicin",
+"alt": "",
+"c": "infect",
+"amp": "Ampula 80 mg/2 ml (40 mg/ml)",
+"use": "Pijelonefritis, gram-negativna sepsa, kontaminirani otvoreni prijelom",
+"dose": [
+"5-7 mg/kg i.v. jednom dnevno"
+],
+"dil": "Doza u 100 ml NaCl 0,9 %",
+"rate": "Kroz 30-60 min",
+"max": "7 mg/kg/dan",
+"warn": "Nefrotoksičan i ototoksičan: ne ponavljaj doze ako kreatinin raste. Kontraindiciran kod miastenije gravis. Kod pretilosti računaj na prilagođenu masu."
+},
+{
+"id": "d094",
+"n": "Trimetoprim-sulfametoksazol",
+"alt": "Kotrimoksazol",
+"c": "infect",
+"amp": "Tableta 160/800 mg; ampula 80/400 mg na 5 ml",
+"use": "Cistitis, MRSA kože, pneumocistična pneumonija",
+"dose": [
+"Cistitis: 160/800 mg p.o. svakih 12 h tijekom 3 dana",
+"Pneumocystis: 15-20 mg/kg/dan trimetoprima i.v., podijeljeno svakih 6-8 h"
+],
+"dil": "P.o. I.v.: svaka ampula od 5 ml u 125 ml glukoze 5 %",
+"rate": "I.v. kroz 60-90 min",
+"max": "20 mg/kg/dan trimetoprima",
+"warn": "Hiperkalijemija uz ACE inhibitore ili spironolakton. Povisuje INR. Kontraindiciran kod alergije na sulfonamide. Izbjegavaj u kasnoj trudnoći."
+},
+{
+"id": "d095",
+"n": "Nitrofurantoin",
+"alt": "",
+"c": "infect",
+"amp": "Kapsula 100 mg s prilagođenim oslobađanjem",
+"use": "Nekomplicirani cistitis",
+"dose": [
+"100 mg p.o. svakih 12 h tijekom 5 dana",
+"Oblik s trenutnim oslobađanjem: 50-100 mg svakih 6 h"
+],
+"dil": "Peroralno",
+"rate": "",
+"max": "400 mg/dan",
+"warn": "Beskoristan kod pijelonefritisa i prostatitisa. Izbjegavaj ako CrCl < 30-45 ml/min, kod nedostatka G6PD i pred termin poroda."
+},
+{
+"id": "d096",
+"n": "Fosfomicin",
+"alt": "Fosfomicin-trometamol",
+"c": "infect",
+"amp": "Vrećica 3 g",
+"use": "Nekomplicirani cistitis, i u trudnoći",
+"dose": [
+"3 g p.o. jednokratno, navečer, s praznim mjehurom"
+],
+"dil": "Otopiti u čaši vode. P.o.",
+"rate": "",
+"max": "3 g",
+"warn": "Nije za pijelonefritis. Metoklopramid smanjuje apsorpciju. Blagi proljev."
+},
+{
+"id": "d097",
+"n": "Aciklovir",
+"alt": "Acyclovir",
+"c": "infect",
+"amp": "Bočica s praškom 250 mg; tableta 800 mg",
+"use": "Herpes encefalitis, herpes zoster",
+"dose": [
+"Encefalitis: 10 mg/kg i.v. svakih 8 h, 14-21 dan",
+"Zoster: 800 mg p.o. 5 puta na dan tijekom 7 dana"
+],
+"dil": "5 mg/ml ili manje: doza u 250 ml NaCl 0,9 %",
+"rate": "Kroz 60 min",
+"max": "",
+"warn": "Brza infuzija ili dehidracija → bubrežno zatajenje zbog kristala: hidriraj. Prilagodi kod bubrežnog zatajenja: neurotoksičnost. Ne čekaj PCR."
+},
+{
+"id": "d098",
+"n": "Oseltamivir",
+"alt": "",
+"c": "infect",
+"amp": "Kapsula 75 mg",
+"use": "Gripa kod rizičnih ili hospitaliziranih odraslih",
+"dose": [
+"Liječenje: 75 mg p.o. svakih 12 h tijekom 5 dana",
+"CrCl 30-60 ml/min: 30 mg svakih 12 h"
+],
+"dil": "Peroralno",
+"rate": "",
+"max": "150 mg/dan",
+"warn": "Najkorisniji u prvih 48 h, ali daj i kasnije ako je hospitaliziran ili teško bolestan. Povraćanje: uzeti s hranom."
+},
+{
+"id": "d099",
+"n": "Artesunat",
+"alt": "",
+"c": "infect",
+"amp": "Bočica s praškom 60 mg (i 30, 110 i 120 mg)",
+"use": "Teška malarija",
+"dose": [
+"2,4 mg/kg i.v. ili i.m. u 0, 12 i 24 h, zatim svakih 24 h",
+"Najmanje 3 doze, zatim puna p.o. kombinirana terapija"
+],
+"dil": "Bočica 60 mg: 1 ml natrijeva hidrogenkarbonata 5 % + 5 ml NaCl 0,9 % (10 mg/ml). Ostale bočice: prema uputi",
+"rate": "Spori i.v. bolus kroz 1-2 min",
+"max": "",
+"warn": "Primijeni unutar 1 h od pripreme. Nije za infuziju. Odgođena hemoliza: krvna slika jednom tjedno tijekom 4 tjedna."
+},
+{
+"id": "d100",
+"n": "Brzodjelujući inzulin",
+"alt": "Topljivi humani inzulin",
+"c": "endo",
+"amp": "100 IJ/ml, bočica 10 ml",
+"use": "Dijabetička ketoacidoza, hiperosmolarno stanje, hiperkalijemija",
+"dose": [
+"Ketoacidoza: 0,1 IJ/kg/h i.v.",
+"Hiperosmolarno stanje bez ketoze: 0,05 IJ/kg/h i.v.",
+"Hiperkalijemija: 10 IJ i.v. s 25 g glukoze"
+],
+"dil": "Infuzija: 50 IJ u NaCl 0,9 %, do ukupno 50 ml (1 IJ/ml)",
+"rate": "0,02-0,14 IJ/kg/h",
+"max": "",
+"warn": "Ne započinji ako K⁺ < 3,5 mEq/L. Koristi inzulinsku štrcaljku: 10-struke pogreške ubijaju. Prvo propusti 20 ml kroz sustav. Glukoza svakih sat vremena."
+},
+{
+"id": "d101",
+"n": "Glukoza 50 %",
+"alt": "Dekstroza 50 %",
+"c": "endo",
+"amp": "Ampula 50 % (0,5 g/ml): 25 g = 50 ml",
+"use": "Teška hipoglikemija, hiperkalijemija uz inzulin",
+"dose": [
+"Hipoglikemija: 25 g i.v. (50 ml otopine 50 % ili 250 ml otopine 10 %)",
+"Ponovi nakon 10-15 min ako je glukoza < 70 mg/dL (3,9 mmol/L)"
+],
+"dil": "Na perifernu venu radije 10 % ili 20 %; 50 % u veliku venu",
+"rate": "50 ml otopine 50 % kroz 3-5 min; 250 ml otopine 10 % kroz 10-15 min",
+"max": "",
+"warn": "Ekstravazacija → nekroza. Nakon sulfonilureje ili dugodjelujućeg inzulina hipoglikemija se vraća: infuzija i prijem."
+},
+{
+"id": "d102",
+"n": "Kalijev klorid",
+"alt": "",
+"c": "endo",
+"amp": "Ampule od 10 ml s 10-20 mEq: pročitaj oznaku",
+"use": "Hipokalijemija, ketoacidoza",
+"dose": [
+"Blaga: 40 mEq p.o. svakih 6-8 h",
+"Teška ili promjene na EKG-u: 10-20 mEq/h i.v.",
+"Ketoacidoza uz K⁺ 3,5-5: 10-20 mEq po litri tekućine"
+],
+"dil": "Periferno: 20-40 mEq u 1 litri NaCl 0,9 %, dobro promiješati",
+"rate": "10 mEq/h periferno; 20 mEq/h uz EKG monitoring",
+"max": "20 mEq/h (do 40 mEq/h samo u JIL-u, na CVK)",
+"warn": "Nikad nerazrijeđen, nikad kao bolus: srčani zastoj. Kod bubrežnog zatajenja ili anurije može biti smrtonosan: niža doza, rana kontrola K⁺. Korigiraj i Mg²⁺. Na početku ne razrjeđuj u glukozi."
+},
+{
+"id": "d103",
+"n": "Kalcijev glukonat",
+"alt": "",
+"c": "endo",
+"amp": "Ampula 10 % 10 ml (1 g, 2,2 mmol Ca²⁺)",
+"use": "Hiperkalijemija s promjenama na EKG-u, hipokalcijemija, predoziranje blokatorima kalcijskih kanala",
+"dose": [
+"Hiperkalijemija: 30 ml otopine 10 % i.v., ponovi nakon 5-10 min ako promjene na EKG-u potraju",
+"Hipokalcijemija: 10-20 ml otopine 10 % i.v., zatim infuzija"
+],
+"dil": "Nerazrijeđeno ili u 50-100 ml glukoze 5 %. Infuzija kod hipokalcijemije: 100 ml otopine 10 % + 900 ml glukoze 5 %, ukupno 1 litra",
+"rate": "Kroz 5-10 min; infuzija 50 ml/h",
+"max": "",
+"warn": "Ne snižava K⁺: samo štiti srce 30-60 min. Nikad s bikarbonatom ili ceftriaksonom. Ako uzima digoksin, daj kroz 20-30 min."
+},
+{
+"id": "d104",
+"n": "Kalcijev klorid",
+"alt": "",
+"c": "endo",
+"amp": "Ampula 10 % 10 ml (1 g, 6,8 mmol Ca²⁺)",
+"use": "Hiperkalijemija u srčanom zastoju, masivna transfuzija, predoziranje blokatorima kalcijskih kanala",
+"dose": [
+"Hiperkalijemija ili zastoj: 10 ml otopine 10 % i.v.",
+"Masivna transfuzija: 10 ml otopine 10 % i.v. nakon prvih doza krvi, zatim prema ioniziranom kalciju"
+],
+"dil": "Nerazrijeđeno na CVK; periferno u 100 ml NaCl 0,9 % samo ako nema druge mogućnosti",
+"rate": "Kroz 5-10 min; u zastoju bolus kroz 2-5 min",
+"max": "",
+"warn": "Tri puta više kalcija nego glukonat: ne mijenjaj ml za ml. Ekstravazacija → nekroza."
+},
+{
+"id": "d105",
+"n": "Natrijev klorid 0,9 %",
+"alt": "Fiziološka otopina",
+"c": "endo",
+"amp": "Vrećica 500 ml i 1 litra (natrij 154 mEq/L)",
+"use": "Hipovolemija, ketoacidoza, hiperkalcijemija, razrjeđivanje lijekova",
+"dose": [
+"Hipovolemija: 500 ml i.v., ponovno procijeni i ponovi",
+"Sepsa s hipotenzijom: 30 ml/kg u prva 3 h",
+"Ketoacidoza: 500-1000 ml/h prva 2-4 h"
+],
+"dil": "Spremno za primjenu",
+"rate": "500 ml kroz 10-15 min u šoku",
+"max": "",
+"warn": "Veliki volumeni → hiperkloremijska acidoza. Kod srčanog ili bubrežnog zatajenja bolusi od 250 ml uz ponovnu procjenu."
+},
+{
+"id": "d106",
+"n": "Ringerov laktat",
+"alt": "Hartmannova otopina",
+"c": "endo",
+"amp": "Vrećica 500 ml i 1 litra (K⁺ 4-5 mEq/L)",
+"use": "Sepsa, pankreatitis, opekline, hipovolemija",
+"dose": [
+"Sepsa s hipotenzijom: 30 ml/kg u prva 3 h",
+"Pankreatitis: 1,5 ml/kg/h, nakon 10 ml/kg ako je hipovolemičan",
+"Opekline: 2-4 ml/kg po % opečene površine u 24 h, polovica u prvih 8 h"
+],
+"dil": "Spremno za primjenu",
+"rate": "Prema indikaciji",
+"max": "",
+"warn": "Izbjegavaj kod teške ozljede glave: hipotoničan. Ne u istu liniju s krvlju ili ceftriaksonom. Njegov kalij nije kontraindikacija kod hiperkalijemije."
+},
+{
+"id": "d107",
+"n": "Hipertonična otopina NaCl 3 %",
+"alt": "Natrijev klorid 3 %",
+"c": "endo",
+"amp": "Vrećica 3 % (513 mEq/L); ili pripremi iz ampula 20 %",
+"use": "Teška simptomatska hiponatrijemija, hernijacija mozga",
+"dose": [
+"Hiponatrijemija s konvulzijama ili komom: 150 ml i.v., ponovi do 3 puta",
+"Povišen intrakranijski tlak: 250 ml i.v."
+],
+"dil": "Ako nema vrećice 3 %: 55 ml NaCl 20 % + 445 ml NaCl 0,9 %, ukupno 500 ml",
+"rate": "150 ml kroz 10-20 min; 250 ml kroz 10-20 min",
+"max": "Porast Na⁺: 10 mEq/L u 24 h, 8 kod visokog rizika",
+"warn": "Prebrza korekcija → osmotska demijelinizacija. Prekini kad se simptomi poprave ili Na⁺ poraste za 5 mEq/L. Otopinu 20 % nikad ne daj nerazrijeđenu."
+},
+{
+"id": "d108",
+"n": "Kalijev fosfat",
+"alt": "",
+"c": "endo",
+"amp": "Jačina varira: 1 mmol/ml ili 3 mmol/ml fosfata",
+"use": "Teška hipofosfatemija",
+"dose": [
+"1-1,3 mg/dL (0,32-0,42 mmol/L): 0,08-0,24 mmol/kg i.v. kroz 6 h",
+"< 1 mg/dL (0,32 mmol/L): 0,25-0,5 mmol/kg i.v. kroz 8-12 h"
+],
+"dil": "NaCl 0,9 % ili glukoza 5 %. Periferno: najviše 6,8 mmol fosfata na 100 ml (30 mmol u 500 ml). CVK: do 18 mmol na 100 ml",
+"rate": "Kroz 6-12 h, ne brže od 7 mmol/h fosfata",
+"max": "30 mmol kod umjerene doze, 80 mmol kod visoke doze",
+"warn": "Propisuj u mmol fosfata i uračunaj kalij. Hipokalcijemija. Ako K⁺ > 4 mEq/L, daj natrijev fosfat. Izbjegavaj ako GFR < 30 ml/min. Nikad nerazrijeđen, nikad kao bolus."
+},
+{
+"id": "d109",
+"n": "Zoledronatna kiselina",
+"alt": "",
+"c": "endo",
+"amp": "Bočica 4 mg/5 ml",
+"use": "Hiperkalcijemija kod maligne bolesti",
+"dose": [
+"4 mg i.v. jednokratno, nakon rehidracije"
+],
+"dil": "4 mg u 100 ml NaCl 0,9 %",
+"rate": "Kroz najmanje 15 min",
+"max": "4 mg",
+"warn": "Djeluje tek za 2-4 dana: odmah započni tekućinu i kalcitonin. Izbjegavaj ako CrCl < 30 ml/min. Ne s otopinama koje sadrže kalcij."
+},
+{
+"id": "d110",
+"n": "Levotiroksin",
+"alt": "",
+"c": "endo",
+"amp": "Bočica s praškom 200 mcg ili 500 mcg; tableta 100 mcg",
+"use": "Miksedemska koma",
+"dose": [
+"Udarna doza: 200-400 mcg i.v.; donja granica kod starijih ili bolesti srca",
+"Zatim 1,6 mcg/kg/dan, 75 % toga ako je i.v."
+],
+"dil": "Otopi s NaCl 0,9 % na 100 mcg/ml",
+"rate": "Spori i.v. bolus kroz 2-3 min",
+"max": "400 mcg udarna doza",
+"warn": "Prvo daj hidrokortizon 100 mg i.v. Rizik od aritmije i infarkta. Ako nema i.v. oblika: na nazogastričnu sondu, dozu određuje endokrinolog."
+},
+{
+"id": "d111",
+"n": "Propiltiouracil",
+"alt": "PTU",
+"c": "endo",
+"amp": "Tableta 50 mg (100 mg u nekim zemljama)",
+"use": "Tireotoksična kriza",
+"dose": [
+"500-1000 mg p.o. ili na sondu, zatim 250 mg svaka 4 h"
+],
+"dil": "Peroralno",
+"rate": "",
+"max": "1500 mg/dan nakon udarne doze",
+"warn": "Jod daj najmanje 1 h kasnije, nikad prije. Teška hepatotoksičnost, agranulocitoza. Ako ga nema: tiamazol 60-80 mg/dan."
+},
+{
+"id": "d112",
+"n": "Ondansetron",
+"alt": "",
+"c": "gi",
+"amp": "Ampula 4 mg/2 ml (2 mg/ml); ampula 8 mg/4 ml",
+"use": "Mučnina i povraćanje",
+"dose": [
+"4-8 mg i.v., i.m. ili p.o. svakih 8 h"
+],
+"dil": "Nerazrijeđeno ili u 50 ml NaCl 0,9 %",
+"rate": "Kroz 2-5 min; 15 min kod starijih",
+"max": "16 mg po i.v. dozi; 8 mg ako > 75 godina",
+"warn": "Produljenje QT-a: korigiraj K⁺ i Mg²⁺. Opstipacija, glavobolja. Serotoninski sindrom u kombinaciji."
+},
+{
+"id": "d113",
+"n": "Metoklopramid",
+"alt": "",
+"c": "gi",
+"amp": "Ampula 10 mg/2 ml (5 mg/ml)",
+"use": "Povraćanje, migrena",
+"dose": [
+"10 mg i.v. ili i.m. svakih 8 h; 5 mg ako CrCl < 60 ml/min ili kod krhkih"
+],
+"dil": "Nerazrijeđeno ili u 50 ml NaCl 0,9 %",
+"rate": "Sporo i.v., kroz 3 min ili dulje; 15 min sprječava akatiziju",
+"max": "30 mg/dan ili 0,5 mg/kg/dan, do 5 dana",
+"warn": "Distonija i akatizija, češće kod mladih. Kontraindiciran kod opstrukcije crijeva, Parkinsonove bolesti i feokromocitoma."
+},
+{
+"id": "d114",
+"n": "Pantoprazol",
+"alt": "",
+"c": "gi",
+"amp": "Bočica s praškom 40 mg",
+"use": "Krvarenje iz gornjeg GI trakta, peptički ulkus",
+"dose": [
+"Krvarenje: 80 mg i.v., zatim 40 mg i.v. svakih 12 h",
+"Nakon endoskopije kod visokog rizika: 8 mg/h tijekom 72 h jednako je učinkovito"
+],
+"dil": "Bolus: 80 mg u 100 ml NaCl 0,9 %. Infuzija: 80 mg u NaCl 0,9 %, do ukupno 100 ml (0,8 mg/ml)",
+"rate": "Bolus kroz 15 min; infuzija 8 mg/h (10 ml/h)",
+"max": "",
+"warn": "Ne zamjenjuje reanimaciju ni endoskopiju. Ako ga nema: omeprazol ili esomeprazol i.v. u istoj dozi."
+},
+{
+"id": "d115",
+"n": "Oktreotid",
+"alt": "",
+"c": "gi",
+"amp": "Ampula 0,1 mg/1 ml (100 mcg/ml)",
+"use": "Krvarenje iz varikoziteta, hipoglikemija zbog sulfonilureje",
+"dose": [
+"Varikoziteti: 50 mcg i.v. bolus, zatim 50 mcg/h tijekom 2-5 dana",
+"Sulfonilureja: 50 mcg s.c. svakih 6-8 h"
+],
+"dil": "Bolus: nerazrijeđeno ili u 10 ml NaCl 0,9 %. Infuzija: 500 mcg u NaCl 0,9 %, do ukupno 250 ml (2 mcg/ml)",
+"rate": "25-50 mcg/h (0,025-0,05 mg/h)",
+"max": "50 mcg/h",
+"warn": "Počni već kod sumnje, prije endoskopije. Bradikardija i promjene glukoze. Kod varikoziteta uz njega ide ceftriakson 1 g/dan."
+},
+{
+"id": "d116",
+"n": "Terlipresin",
+"alt": "",
+"c": "gi",
+"amp": "Bočica s praškom 1 mg s 5 ml otapala",
+"use": "Krvarenje iz varikoziteta, hepatorenalni sindrom",
+"dose": [
+"Varikoziteti: 2 mg i.v. svaka 4 h do kontrole krvarenja, zatim 1 mg svaka 4 h, 2-5 dana",
+"< 50 kg: 1 mg svaka 4 h",
+"Hepatorenalni: 1 mg i.v. svakih 4-6 h s albuminom"
+],
+"dil": "Otopi 1 mg u 5 ml NaCl 0,9 %",
+"rate": "Spori i.v. bolus kroz 2 min",
+"max": "12 mg/dan u prvih 48 h; neke upute ograničavaju na 120 mcg/kg/dan",
+"warn": "Ishemija: kontraindiciran kod koronarne ili periferne arterijske bolesti i ako je SpO2 < 90 %. Hiponatrijemija. Ako je kontraindiciran, daj oktreotid."
+},
+{
+"id": "d117",
+"n": "Laktuloza",
+"alt": "",
+"c": "gi",
+"amp": "Oralna otopina 10 g/15 ml",
+"use": "Hepatalna encefalopatija, opstipacija",
+"dose": [
+"Encefalopatija: 30 ml p.o. svakih 1-2 h do stolice, zatim 15-30 ml svakih 8-12 h",
+"Koma: 300 ml + 700 ml vode kao retencijska klizma"
+],
+"dil": "Peroralno, na sondu ili klizmom",
+"rate": "",
+"max": "Cilj su 2-3 meke stolice na dan",
+"warn": "Previše → dehidracija i hipernatrijemija, koje pogoršavaju encefalopatiju. Ne daj p.o. bez zaštićenog dišnog puta."
+},
+{
+"id": "d118",
+"n": "Nalokson",
+"alt": "",
+"c": "antidote",
+"amp": "Ampula 0,4 mg/1 ml",
+"use": "Predoziranje opioidima",
+"dose": [
+"Ako diše: 0,04-0,1 mg i.v. svakih 2-3 min do frekvencije disanja > 10/min",
+"Apneja: 0,4-2 mg i.v., i.m. ili intranazalno, ponovi",
+"Infuzija: dvije trećine učinkovite doze na sat"
+],
+"dil": "Bolus: 0,4 mg u NaCl 0,9 %, do ukupno 10 ml (0,04 mg/ml). Infuzija: 4 mg u NaCl 0,9 %, do ukupno 250 ml (16 mcg/ml)",
+"rate": "Titriraj svakih 2-3 min; infuzija prema odgovoru",
+"max": "10 mg: ako nema odgovora, traži drugi uzrok",
+"warn": "Cilj je disanje, ne buđenje. Djeluje kraće od većine opioida: promatraj najmanje 2 h, dulje kod metadona. Apstinencija, plućni edem."
+},
+{
+"id": "d119",
+"n": "Flumazenil",
+"alt": "",
+"c": "antidote",
+"amp": "Ampula 0,5 mg/5 ml (0,1 mg/ml)",
+"use": "Predoziranje samo benzodiazepinom, reverzija proceduralne sedacije",
+"dose": [
+"0,2 mg i.v. kroz 15-30 s, zatim 0,1-0,2 mg svaku 1 min"
+],
+"dil": "Nerazrijeđeno",
+"rate": "15-30 s po dozi",
+"max": "1 mg (3 mg iznimno)",
+"warn": "Konvulzije kod kronične uporabe, epilepsije ili istodobnog uzimanja tricikličkih: ne koristi kod nepoznatog predoziranja. Ponovna sedacija nakon 45-60 min."
+},
+{
+"id": "d120",
+"n": "Acetilcistein",
+"alt": "N-acetilcistein, NAC",
+"c": "antidote",
+"amp": "Bočica 2 g/10 ml ili 6 g/30 ml (200 mg/ml)",
+"use": "Predoziranje paracetamolom, akutno zatajenje jetre",
+"dose": [
+"1.: 150 mg/kg i.v. kroz 60 min",
+"2.: 50 mg/kg i.v. kroz 4 h",
+"3.: 100 mg/kg i.v. kroz 16 h"
+],
+"dil": "Glukoza 5 %: 1. u 200 ml, 2. u 500 ml, 3. u 1000 ml",
+"rate": "Ukupno 300 mg/kg kroz 21 h",
+"max": "Računaj s najviše 110 kg",
+"warn": "Anafilaktoidna reakcija kod 1. vrećice: prekini, antihistaminik, nastavi sporije. Prije prekida terapije provjeri ALT i INR."
+},
+{
+"id": "d121",
+"n": "Glukagon",
+"alt": "",
+"c": "antidote",
+"amp": "Bočica s praškom 1 mg",
+"use": "Hipoglikemija bez venskog puta, predoziranje beta-blokatorom",
+"dose": [
+"Hipoglikemija: 1 mg i.m. ili s.c.",
+"Beta-blokator: 5-10 mg i.v., zatim 2-5 mg/h prema odgovoru"
+],
+"dil": "Otopi svaki 1 mg u 1 ml priloženog otapala. Infuzija u glukozi 5 %",
+"rate": "Bolus kroz 3-5 min",
+"max": "10 mg/h",
+"warn": "Povraćanje: zaštiti dišni put. Ne djeluje kod alkohola, gladovanja ili bolesti jetre. Doza za beta-blokatore isprazni bolničke zalihe: traži još."
+},
+{
+"id": "d122",
+"n": "Protutijela na digoksin",
+"alt": "Digoksin imuni Fab",
+"c": "antidote",
+"amp": "Bočica s praškom 40 mg (veže 0,5 mg digoksina)",
+"use": "Otrovanje digoksinom s aritmijom, K⁺ > 5 mEq/L kod akutnog predoziranja ili srčani zastoj",
+"dose": [
+"Poznata koncentracija: bočice = koncentracija (ng/ml) x masa (kg) / 100",
+"Akutno, nepoznata količina: 10 bočica i.v., po potrebi ponovi",
+"Kronično, nepoznata koncentracija: 3-6 bočica i.v."
+],
+"dil": "Otopi svaku bočicu u 4 ml vode (10 mg/ml), zatim u 100 ml NaCl 0,9 %",
+"rate": "Kroz 30 min; bolus u srčanom zastoju",
+"max": "20 bočica",
+"warn": "Koncentracija digoksina nakon toga više nije mjerodavna. K⁺ brzo pada. Mogu se vratiti srčano zatajenje ili brza FA."
+},
+{
+"id": "d123",
+"n": "Pralidoksim",
+"alt": "2-PAM",
+"c": "antidote",
+"amp": "Bočica s praškom 1 g (jačina ovisi o zemlji)",
+"use": "Otrovanje organofosfatima sa slabošću, uvijek uz atropin",
+"dose": [
+"Udarna doza: 30 mg/kg i.v.",
+"Zatim 8 mg/kg/h i.v."
+],
+"dil": "Udarna doza u 100 ml NaCl 0,9 %. Infuzija: 5 g u NaCl 0,9 %, do ukupno 250 ml (20 mg/ml)",
+"rate": "Udarna doza kroz 20-30 min; zatim 8 mg/kg/h",
+"max": "2 g udarna doza; infuzija 650 mg/h",
+"warn": "Prvo atropin. Brzo davanje → zastoj, laringospazam. Smanji dozu kod bubrežnog zatajenja. Dokazi su nesigurni: posavjetuj se s Centrom za kontrolu otrovanja."
+},
+{
+"id": "d124",
+"n": "Hidroksokobalamin",
+"alt": "",
+"c": "antidote",
+"amp": "Bočica s praškom 5 g",
+"use": "Otrovanje cijanidom, inhalacija dima s komom, šokom ili visokim laktatom",
+"dose": [
+"5 g i.v.; ponovi 5 g ako je teško ili u zastoju"
+],
+"dil": "Otopi 5 g u 200 ml NaCl 0,9 % (25 mg/ml)",
+"rate": "Kroz 15 min; bolus u srčanom zastoju",
+"max": "10 g",
+"warn": "Crvena koža i urin danima; ometa laboratorijske nalaze i SpO2. Zasebna linija. Ampula vitamina B12 od 1 mg ovdje je beskorisna."
+},
+{
+"id": "d125",
+"n": "Fomepizol",
+"alt": "",
+"c": "antidote",
+"amp": "Bočica 1,5 g/1,5 ml (1 g/ml) ili ampula 100 mg/20 ml (5 mg/ml)",
+"use": "Otrovanje metanolom ili etilenglikolom",
+"dose": [
+"Udarna doza: 15 mg/kg i.v.",
+"Zatim 10 mg/kg svakih 12 h, 4 doze, zatim 15 mg/kg svakih 12 h",
+"Tijekom hemodijalize: svaka 4 h"
+],
+"dil": "Doza u najmanje 100 ml NaCl 0,9 % ili glukoze 5 %",
+"rate": "Kroz 30 min",
+"max": "",
+"warn": "Ne uklanja već nastale toksične kiseline: zovi nefrologa. Ako ga nema: etanol prema lokalnom protokolu."
+},
+{
+"id": "d126",
+"n": "Aktivni ugljen",
+"alt": "",
+"c": "antidote",
+"amp": "Prašak ili suspenzija 50 g",
+"use": "Nedavno otrovanje tvari koja se adsorbira",
+"dose": [
+"50 g p.o. (1 g/kg), najbolje u prvom satu"
+],
+"dil": "50 g u 250-400 ml vode. P.o.",
+"rate": "",
+"max": "100 g",
+"warn": "Nikad kod pospanog pacijenta bez zaštićenog dišnog puta: aspiracija. Beskoristan kod alkohola, litija, željeza, kiselina i lužina."
+},
+{
+"id": "d127",
+"n": "Lipidna emulzija 20 %",
+"alt": "Intralipid 20 %",
+"c": "antidote",
+"amp": "Vrećica 20 %, 250 ml ili 500 ml",
+"use": "Sistemska toksičnost lokalnog anestetika, zastoj zbog lipofilnog lijeka",
+"dose": [
+"Bolus: 1,5 ml/kg i.v. (100 ml ako > 70 kg)",
+"Zatim 0,25 ml/kg/min; ako je nestabilan, ponovi bolus dvaput i udvostruči brzinu"
+],
+"dil": "Spremno za primjenu",
+"rate": "Bolus kroz 2-3 min; infuzija 0,25 ml/kg/min još najmanje 10 min nakon stabilizacije",
+"max": "12 ml/kg",
+"warn": "Propofol nije zamjena. U zastoju zbog lokalnog anestetika adrenalin ≤ 1 mcg/kg po dozi. Pankreatitis, ometa laboratorijske nalaze."
+},
+{
+"id": "d128",
+"n": "Dantrolen",
+"alt": "",
+"c": "antidote",
+"amp": "Bočica s praškom 20 mg",
+"use": "Maligna hipertermija, teški neuroleptički maligni sindrom",
+"dose": [
+"Maligna hipertermija: 2,5 mg/kg i.v., ponovi svakih 5-10 min",
+"Neuroleptički maligni sindrom: 1-2,5 mg/kg i.v., zatim 1 mg/kg svakih 6 h"
+],
+"dil": "Otopi svakih 20 mg u 60 ml vode za injekcije, nikad u fiziološkoj ili glukozi",
+"rate": "Brzi i.v. bolus",
+"max": "10 mg/kg (po potrebi više kod maligne hipertermije)",
+"warn": "Za 70 kg prva doza traži 9 bočica: zovi pomoć za pripremu. Nikad s verapamilom ili diltiazemom. Slabost, flebitis."
+},
+{
+"id": "d129",
+"n": "Acetilsalicilna kiselina",
+"alt": "ASK, Aspirin",
+"c": "blood",
+"amp": "Tableta 100 mg; tableta 300 mg ili 325 mg",
+"use": "Akutni koronarni sindrom, ishemijski moždani udar",
+"dose": [
+"Koronarni sindrom: 150-300 mg sažvakati, zatim 75-100 mg/dan",
+"Moždani udar: 160-300 mg nakon isključenja krvarenja"
+],
+"dil": "P.o., sažvakati",
+"rate": "",
+"max": "325 mg prva doza",
+"warn": "Nakon trombolize moždanog udara čekaj 24 h i ponovi CT. Kontraindicirana kod prave alergije i aktivnog krvarenja. Prvo pomisli na disekciju."
+},
+{
+"id": "d130",
+"n": "Klopidogrel",
+"alt": "",
+"c": "blood",
+"amp": "Tableta 75 mg; tableta 300 mg",
+"use": "Akutni koronarni sindrom, manji moždani udar ili TIA visokog rizika",
+"dose": [
+"PCI: 600 mg p.o.",
+"Tromboliza: 300 mg; bez udarne doze (75 mg) ako > 75 godina",
+"Manji moždani udar ili TIA: 300-600 mg, zatim 75 mg/dan uz ASK tijekom 21 dana"
+],
+"dil": "Peroralno",
+"rate": "",
+"max": "600 mg udarna doza",
+"warn": "Izbjegavaj omeprazol i esomeprazol. Krvarenje. Odgađa operaciju 5 dana."
+},
+{
+"id": "d131",
+"n": "Tikagrelor",
+"alt": "",
+"c": "blood",
+"amp": "Tableta 90 mg",
+"use": "Akutni koronarni sindrom",
+"dose": [
+"180 mg p.o. udarna doza, zatim 90 mg svakih 12 h"
+],
+"dil": "P.o.; može se zdrobiti",
+"rate": "",
+"max": "180 mg udarna doza",
+"warn": "Kontraindiciran kod ranijeg intrakranijskog krvarenja. Dispneja i bradikardija. Ne uz fibrinolizu u prva 24 h."
+},
+{
+"id": "d132",
+"n": "Nefrakcionirani heparin",
+"alt": "Heparin natrij",
+"c": "blood",
+"amp": "Bočica 25.000 IJ/5 ml (5000 IJ/ml)",
+"use": "Plućna embolija, akutni koronarni sindrom, ishemija ekstremiteta, teško bubrežno zatajenje",
+"dose": [
+"Embolija: 80 IJ/kg i.v., zatim 18 IJ/kg/h",
+"Koronarni sindrom: 60 IJ/kg i.v. (maks. 4000), zatim 12 IJ/kg/h (maks. 1000 IJ/h)"
+],
+"dil": "Bolus: nerazrijeđeno. Infuzija: 25.000 IJ u NaCl 0,9 %, do ukupno 250 ml (100 IJ/ml)",
+"rate": "10-25 IJ/kg/h",
+"max": "Koronarni sindrom: 4000 IJ bolus, 1000 IJ/h",
+"warn": "Više jačina bočica: pročitaj dvaput. aPTV ili anti-Xa nakon 6 h. Trombociti zbog heparinom izazvane trombocitopenije. Antidot: protamin."
+},
+{
+"id": "d133",
+"n": "Enoksaparin",
+"alt": "",
+"c": "blood",
+"amp": "Štrcaljka 40 mg/0,4 ml, 60 mg/0,6 ml i 80 mg/0,8 ml (100 mg/ml)",
+"use": "Venska tromboembolija, akutni koronarni sindrom, profilaksa",
+"dose": [
+"Liječenje: 1 mg/kg s.c. svakih 12 h",
+"CrCl < 30 ml/min: 1 mg/kg svakih 24 h",
+"STEMI s lizom: prvo 30 mg i.v.; ako ≥ 75 godina bez bolusa i 0,75 mg/kg svakih 12 h",
+"Profilaksa: 40 mg s.c. dnevno; 20-30 mg ako CrCl < 30 ml/min"
+],
+"dil": "Nerazrijeđeno, s.c.",
+"rate": "",
+"max": "STEMI: prve dvije doze najviše 100 mg svaka (75 mg ako ≥ 75 godina)",
+"warn": "Ne prelazi naizmjence s heparina na enoksaparin. Spinalni hematom kod lumbalne punkcije: čekaj 24 h nakon terapijske doze."
+},
+{
+"id": "d134",
+"n": "Apiksaban",
+"alt": "",
+"c": "blood",
+"amp": "Tableta 5 mg; tableta 2,5 mg",
+"use": "Venska tromboembolija, fibrilacija atrija",
+"dose": [
+"Embolija ili DVT: 10 mg p.o. svakih 12 h tijekom 7 dana, zatim 5 mg svakih 12 h",
+"Fibrilacija atrija: 5 mg svakih 12 h; 2,5 mg ako ispunjava kriterije za smanjenje doze"
+],
+"dil": "Peroralno",
+"rate": "",
+"max": "20 mg/dan",
+"warn": "Ne kod mehaničkih valvula, antifosfolipidnog sindroma ni trudnoće. Provjeri karbamazepin, fenitoin, azole."
+},
+{
+"id": "d135",
+"n": "Rivaroksaban",
+"alt": "",
+"c": "blood",
+"amp": "Tableta 15 mg; tableta 20 mg",
+"use": "Venska tromboembolija, fibrilacija atrija",
+"dose": [
+"Embolija ili DVT: 15 mg p.o. svakih 12 h tijekom 21 dana, zatim 20 mg dnevno",
+"Fibrilacija atrija: 20 mg dnevno; 15 mg ako CrCl 15-49 ml/min"
+],
+"dil": "P.o., s hranom",
+"rate": "",
+"max": "30 mg/dan",
+"warn": "Bez hrane apsorpcija pada. Ne kod mehaničkih valvula, antifosfolipidnog sindroma ni trudnoće."
+},
+{
+"id": "d136",
+"n": "Alteplaza",
+"alt": "rt-PA",
+"c": "blood",
+"amp": "Bočica s praškom 50 mg s 50 ml otapala",
+"use": "Ishemijski moždani udar, plućna embolija visokog rizika, STEMI bez PCI-ja",
+"dose": [
+"Moždani udar: 0,9 mg/kg i.v., 10 % kao bolus, ostatak kroz 60 min",
+"Embolija sa šokom: 100 mg i.v. kroz 2 h; u zastoju bolus 50 mg",
+"STEMI: 15 mg bolus, 0,75 mg/kg kroz 30 min (maks. 50 mg), 0,5 mg/kg kroz 60 min (maks. 35 mg)"
+],
+"dil": "Otopi 50 mg u 50 ml priložene vode (1 mg/ml)",
+"rate": "Moždani udar: bolus kroz 1 min, ostatak kroz 60 min",
+"max": "Moždani udar 90 mg; embolija 100 mg (1,5 mg/kg ako < 65 kg); STEMI 100 mg",
+"warn": "Doza za moždani udar nije doza za emboliju. Prije toga tlak < 185/110 mmHg. Kod moždanog udara 24 h bez antikoagulansa i antiagregacijskih lijekova."
+},
+{
+"id": "d137",
+"n": "Tenekteplaza",
+"alt": "TNK",
+"c": "blood",
+"amp": "Bočica s praškom 40 mg ili 50 mg (5 mg/ml); bočica 25 mg za moždani udar",
+"use": "STEMI bez PCI-ja unutar 120 min, ishemijski moždani udar",
+"dose": [
+"STEMI prema masi: < 60 kg 30 mg, 60-69 kg 35 mg, 70-79 kg 40 mg, 80-89 kg 45 mg, ≥ 90 kg 50 mg",
+"STEMI kod pacijenata > 75 godina: pola doze",
+"Moždani udar: 0,25 mg/kg i.v."
+],
+"dil": "Otopi priloženom vodom na 5 mg/ml",
+"rate": "Jedan i.v. bolus kroz 5-10 s",
+"max": "STEMI 50 mg; moždani udar 25 mg",
+"warn": "Dozu za STEMI nikad ne koristi kod moždanog udara. U glukozi se taloži: isperi s NaCl 0,9 %. Ako je nema, daj alteplazu."
+},
+{
+"id": "d138",
+"n": "Traneksamična kiselina",
+"alt": "",
+"c": "blood",
+"amp": "Ampula 500 mg/5 ml (100 mg/ml)",
+"use": "Krvarenje kod traume < 3 h, postpartalno krvarenje < 3 h, obilno krvarenje iz maternice",
+"dose": [
+"Trauma: 1 g i.v. kroz 10 min, zatim 1 g kroz 8 h",
+"Postpartalno: 1 g i.v. kroz 10 min, ponovi nakon 30 min ako krvari",
+"Obilne menstruacije: 1 g p.o. svakih 8 h, do 5 dana"
+],
+"dil": "1 g u 100 ml NaCl 0,9 %; drugi gram u 500 ml",
+"rate": "1 g kroz 10 min",
+"max": "2 g kod traume",
+"warn": "Nakon 3 h može povećati smrtnost. Brzi bolus → hipotenzija; visoke doze → konvulzije. Ne koristi kod GI krvarenja."
+},
+{
+"id": "d139",
+"n": "Vitamin K",
+"alt": "Fitomenadion",
+"c": "blood",
+"amp": "Ampula 10 mg/1 ml",
+"use": "Veliko krvarenje uz varfarin, vrlo visok INR",
+"dose": [
+"Veliko krvarenje: 10 mg i.v. uz protrombinski kompleks",
+"INR > 10 bez krvarenja: 2,5-5 mg p.o."
+],
+"dil": "10 mg u 50-100 ml NaCl 0,9 % ili glukoze 5 %",
+"rate": "Kroz 20-30 min, ne brže od 1 mg/min",
+"max": "10 mg po dozi",
+"warn": "Djeluje tek za 6-12 h: sam ne zaustavlja krvarenje. Anafilaktoidna reakcija ako se daje brzo. Ne i.m."
+},
+{
+"id": "d140",
+"n": "Protamin",
+"alt": "Protaminsulfat",
+"c": "blood",
+"amp": "Ampula 50 mg/5 ml (10 mg/ml)",
+"use": "Reverzija heparina",
+"dose": [
+"Heparin: 1 mg i.v. na 100 IJ danih u zadnja 2-3 h",
+"Enoksaparin < 8 h: 1 mg na 1 mg; 8-12 h: 0,5 mg na 1 mg"
+],
+"dil": "Nerazrijeđeno ili u 50 ml NaCl 0,9 %",
+"rate": "Kroz 10 min, ne brže od 5 mg/min",
+"max": "50 mg po dozi",
+"warn": "Hipotenzija, bradikardija, anafilaksija (alergija na ribu, ranija izloženost). Enoksaparin poništava samo djelomično. Višak djeluje antikoagulantno."
+},
+{
+"id": "d141",
+"n": "Koncentrat protrombinskog kompleksa",
+"alt": "4F-PCC",
+"c": "blood",
+"amp": "Bočica s praškom 500 IJ i 1000 IJ",
+"use": "Veliko krvarenje uz varfarin ili inhibitore faktora Xa",
+"dose": [
+"Varfarin, INR 2-3,9: 25 IJ/kg i.v.",
+"INR 4-6: 35 IJ/kg; INR > 6: 50 IJ/kg",
+"Inhibitori faktora Xa: 2000 IJ ili 25-50 IJ/kg"
+],
+"dil": "Otopi u priloženom otapalu, 25 IJ/ml",
+"rate": "Do 8 ml/min (oko 200 IJ/min)",
+"max": "2500, 3500 odnosno 5000 IJ",
+"warn": "Uz varfarin uvijek s vitaminom K. Tromboza. Neki pripravci sadrže heparin. Ako ga nema: svježe smrznuta plazma 15 ml/kg."
+},
+{
+"id": "d142",
+"n": "Idarucizumab",
+"alt": "",
+"c": "blood",
+"amp": "Bočica 2,5 g/50 ml",
+"use": "Reverzija dabigatrana kod velikog krvarenja ili hitne operacije",
+"dose": [
+"5 g i.v. (dvije bočice od 2,5 g)"
+],
+"dil": "Nerazrijeđeno",
+"rate": "Svaka bočica kroz 5-10 min, jedna za drugom",
+"max": "5 g",
+"warn": "Samo za dabigatran, ne za apiksaban ni rivaroksaban. Ako ga nema: protrombinski kompleks 50 IJ/kg i razmotri dijalizu."
+},
+{
+"id": "d143",
+"n": "Koncentrat fibrinogena",
+"alt": "",
+"c": "blood",
+"amp": "Bočica s praškom 1 g",
+"use": "Veliko krvarenje s fibrinogenom < 1,5 g/L (< 2 g/L u opstetriciji)",
+"dose": [
+"3-4 g i.v., ponovi prema koncentraciji"
+],
+"dil": "Otopi 1 g u 50 ml vode za injekcije, bez mućkanja",
+"rate": "Ne brže od 5 ml/min; brže samo kod masivnog krvarenja",
+"max": "",
+"warn": "Tromboza. Ako ga nema: krioprecipitat 10 doza (dva poola). Kod postpartalnog krvarenja rano zatraži fibrinogen."
+},
+{
+"id": "d144",
+"n": "Oksitocin",
+"alt": "",
+"c": "ob",
+"amp": "Ampula 10 IJ/1 ml (i 5 IJ/ml)",
+"use": "Prevencija i liječenje postpartalnog krvarenja",
+"dose": [
+"Prevencija: 10 IJ i.m. nakon rođenja djeteta",
+"Krvarenje: 5 IJ sporo i.v., može se ponoviti jednom, zatim 10 IJ/h tijekom 4 h"
+],
+"dil": "Bolus: nerazrijeđeno ili u 10 ml NaCl 0,9 %. Infuzija: 40 IJ u NaCl 0,9 %, do ukupno 500 ml (0,08 IJ/ml)",
+"rate": "5 IJ kroz 1-2 min ili dulje; infuzija 10 IJ/h",
+"max": "40 IJ u infuziji",
+"warn": "Brzi i.v. bolus → hipotenzija i zastoj. Veliki volumeni → hiponatrijemija. Čuvaj u hladnjaku."
+},
+{
+"id": "d145",
+"n": "Mizoprostol",
+"alt": "",
+"c": "ob",
+"amp": "Tableta 200 mcg",
+"use": "Postpartalno krvarenje kad oksitocin ne djeluje ili ga nema, rani gubitak trudnoće",
+"dose": [
+"Krvarenje: 800 mcg sublingvalno jednokratno",
+"Nepotpuni pobačaj < 13 tjedana: 600 mcg p.o. ili 400 mcg sublingvalno"
+],
+"dil": "Sublingvalno, p.o. ili vaginalno",
+"rate": "",
+"max": "800 mcg po dozi",
+"warn": "Vrućica i zimica su očekivane. Kontraindiciran kod željene trudnoće u tijeku. Ruptura maternice ako se da u kasnoj trudnoći uz ožiljak na maternici."
+},
+{
+"id": "d146",
+"n": "Metilergometrin",
+"alt": "Metilergonovin",
+"c": "ob",
+"amp": "Ampula 0,2 mg/1 ml",
+"use": "Postpartalno krvarenje zbog atonije maternice",
+"dose": [
+"0,2 mg i.m., ponovi svaka 2-4 h"
+],
+"dil": "Nerazrijeđeno, i.m.",
+"rate": "",
+"max": "5 doza (1 mg)",
+"warn": "Kontraindiciran kod hipertenzije, preeklampsije i koronarne bolesti. Izbjegavaj i.v. Ako postoji samo ergometrin: 0,2-0,5 mg i.m."
+},
+{
+"id": "d147",
+"n": "Karboprost",
+"alt": "",
+"c": "ob",
+"amp": "Ampula 0,25 mg/1 ml",
+"use": "Postpartalno krvarenje refraktorno na oksitocin",
+"dose": [
+"0,25 mg duboko i.m., ponovi svakih 15-90 min"
+],
+"dil": "Nerazrijeđeno, i.m.",
+"rate": "",
+"max": "2 mg (8 doza)",
+"warn": "Kontraindiciran kod astme. Nikad i.v. Proljev, povraćanje, vrućica. Čuvaj u hladnjaku."
+},
+{
+"id": "d148",
+"n": "Magnezijev sulfat",
+"alt": "",
+"c": "ob",
+"amp": "Ampula 50 % 10 ml (5 g); jačina ovisi o zemlji",
+"use": "Eklampsija, teška preeklampsija, torsades de pointes, teška astma",
+"dose": [
+"Eklampsija: 4 g i.v., zatim 1 g/h tijekom 24 h; ako se konvulzije ponove, još 2 g i.v.",
+"Torsades: 2 g i.v.",
+"Astma: 2 g i.v. jednokratno"
+],
+"dil": "Udarna doza: 4 g (8 ml otopine 50 %) u 100 ml NaCl 0,9 %. Infuzija: 20 g (40 ml otopine 50 %) + 460 ml NaCl 0,9 %, ukupno 500 ml (40 mg/ml)",
+"rate": "Eklampsija: udarna doza kroz 5-15 min; torsades kroz 10 min, bolus ako nema pulsa; astma kroz 20 min; infuzija 1-2 g/h",
+"max": "2 g/h",
+"warn": "Gubitak refleksa → prekini. Antidot: kalcijev glukonat 10 % 10 ml i.v. Kod bubrežnog zatajenja prepolovi ili prekini infuziju. Otopinu 50 % nikad ne daj nerazrijeđenu i.v."
+},
+{
+"id": "d149",
+"n": "Nifedipin",
+"alt": "",
+"c": "ob",
+"amp": "Kapsula 10 mg s trenutnim oslobađanjem; tableta 20 mg",
+"use": "Teška hipertenzija u trudnoći, prijevremeni porod",
+"dose": [
+"Hipertenzija: 10 mg p.o., zatim 20 mg svakih 20 min, još 2 doze",
+"Prijevremeni porod: 20 mg p.o., zatim 10-20 mg svakih 6-8 h"
+],
+"dil": "P.o., progutati",
+"rate": "",
+"max": "50 mg u prvom satu kod hipertenzije",
+"warn": "Nikad sublingvalno ni zagristi: nagla hipotenzija. Ne kod hipertenzivne urgencije izvan trudnoće. Izbjegavaj kod bolesti srca."
+},
+{
+"id": "d150",
+"n": "Betametazon",
+"alt": "",
+"c": "ob",
+"amp": "Suspenzija 6 mg/ml ili ampula 4 mg/ml: pročitaj oznaku",
+"use": "Sazrijevanje fetalnih pluća kod prijetećeg prijevremenog poroda",
+"dose": [
+"12 mg i.m., 2 doze u razmaku od 24 h, od 24. do 34. tjedna"
+],
+"dil": "Nerazrijeđeno, i.m.",
+"rate": "",
+"max": "24 mg po ciklusu",
+"warn": "Ne odgađaj premještaj zbog druge doze. Danima povisuje glukozu majke. Ako ga nema: deksametazon 6 mg i.m. svakih 12 h, 4 doze."
+}
+]

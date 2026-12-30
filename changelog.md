@@ -1,3 +1,6 @@
+## 2026-12-30 — Emergency Medicine: app de las 180 tarjetas en 16 idiomas
+- App nueva publicada en las 16 tiendas activas, bonos en PDF reemplazados y link puesto en BG, TR, DE, SK y UK. Creada `WIKI/emergency-app-tarjetas.md`; index y páginas de la oferta actualizados. RAW: nada procesado.
+
 ## 2026-12-30 — Le Protocole Jéricho FR: descripción de ads
 - Título y descripción en francés en OUTPUTS; WIKI e index actualizados. RAW: nada procesado.
 

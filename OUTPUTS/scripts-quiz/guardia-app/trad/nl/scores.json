@@ -1,0 +1,5085 @@
+[
+{
+"id": "s01",
+"n": "Glasgow Coma Scale (EMV)",
+"cat": "neuro",
+"use": "Bewustzijnsniveau, elke oorzaak",
+"items": [
+{
+"t": "Openen van de ogen",
+"o": [
+[
+"Spontaan",
+4
+],
+[
+"Op geluid",
+3
+],
+[
+"Op druk",
+2
+],
+[
+"Geen",
+1
+]
+]
+},
+{
+"t": "Verbale reactie",
+"o": [
+[
+"Georiënteerd",
+5
+],
+[
+"Verward",
+4
+],
+[
+"Woorden",
+3
+],
+[
+"Geluiden",
+2
+],
+[
+"Geen",
+1
+]
+]
+},
+{
+"t": "Beste motorische reactie",
+"o": [
+[
+"Voert opdrachten uit",
+6
+],
+[
+"Lokaliseert",
+5
+],
+[
+"Normale flexie (terugtrekken)",
+4
+],
+[
+"Abnormale flexie",
+3
+],
+[
+"Extensie",
+2
+],
+[
+"Geen",
+1
+]
+]
+}
+],
+"res": [
+[
+3,
+8,
+"Ernstig",
+"Coma. Beoordeel nu de luchtweg: intuberen indien onbeschermd of bij dalende EMV. Glucose en spoed-CT."
+],
+[
+9,
+12,
+"Matig",
+"Spoed-CT bij trauma of zonder duidelijke oorzaak. EMV elke 15-30 min herhalen."
+],
+[
+13,
+14,
+"Lichte stoornis",
+"Zoek de oorzaak: glucose, medicatie/drugs, sepsis, hoofdtrauma. Pas bij trauma een CT-regel toe."
+],
+[
+15,
+15,
+"Normaal",
+"Sluit intracranieel letsel niet uit. Pas bij trauma een CT-regel toe."
+]
+],
+"note": "Noteer de drie componenten apart. Scoor de beste kant. Bij intubatie verbaal noteren als T: het totaal is dan niet geldig.",
+"ref": "Teasdale and Jennett 1974; Teasdale 2014"
+},
+{
+"id": "s02",
+"n": "CURB-65",
+"cat": "pneumo",
+"use": "Pneumonie: thuis of ziekenhuis",
+"items": [
+{
+"t": "Nieuwe verwardheid",
+"o": [
+[
+"Nee",
+0
+],
+[
+"Ja",
+1
+]
+]
+},
+{
+"t": "Ureum > 7 mmol/L (BUN > 19 mg/dL)",
+"o": [
+[
+"Nee",
+0
+],
+[
+"Ja",
+1
+]
+]
+},
+{
+"t": "Ademfrequentie ≥ 30/min",
+"o": [
+[
+"Nee",
+0
+],
+[
+"Ja",
+1
+]
+]
+},
+{
+"t": "Bloeddruk systolisch < 90 of diastolisch ≤ 60 mmHg",
+"o": [
+[
+"Nee",
+0
+],
+[
+"Ja",
+1
+]
+]
+},
+{
+"t": "Leeftijd ≥ 65 jaar",
+"o": [
+[
+"Nee",
+0
+],
+[
+"Ja",
+1
+]
+]
+}
+],
+"res": [
+[
+0,
+1,
+"Laag risico",
+"Thuis behandelen als SpO2 voldoende is, orale inname lukt en er steun is."
+],
+[
+2,
+2,
+"Intermediair risico",
+"Korte opname of poliklinische behandeling met nauwe controle."
+],
+[
+3,
+5,
+"Hoog risico",
+"Opnemen. Bij 4-5 punten IC-indicatie beoordelen."
+]
+],
+"note": "30-dagenmortaliteit in de oorspronkelijke studie: 0-1 punt 1,5%, 2 punten 9%, 3 of meer 22%. Hypoxemie telt niet mee: SpO2 < 92% is reden voor opname.",
+"ref": "Lim 2003"
+},
+{
+"id": "s03",
+"n": "Wells-score: longembolie",
+"cat": "pneumo",
+"use": "Voorafkans op LE vóór D-dimeer of CT",
+"items": [
+{
+"t": "Klinische tekenen van DVT",
+"o": [
+[
+"Nee",
+0
+],
+[
+"Ja",
+3
+]
+]
+},
+{
+"t": "LE is de meest waarschijnlijke diagnose",
+"o": [
+[
+"Nee",
+0
+],
+[
+"Ja",
+3
+]
+]
+},
+{
+"t": "Hartfrequentie > 100/min",
+"o": [
+[
+"Nee",
+0
+],
+[
+"Ja",
+1.5
+]
+]
+},
+{
+"t": "Immobilisatie ≥ 3 dagen of operatie in de laatste 4 weken",
+"o": [
+[
+"Nee",
+0
+],
+[
+"Ja",
+1.5
+]
+]
+},
+{
+"t": "Eerdere DVT of LE",
+"o": [
+[
+"Nee",
+0
+],
+[
+"Ja",
+1.5
+]
+]
+},
+{
+"t": "Hemoptoë",
+"o": [
+[
+"Nee",
+0
+],
+[
+"Ja",
+1
+]
+]
+},
+{
+"t": "Actieve maligniteit (behandeld in de laatste 6 maanden of palliatief)",
+"o": [
+[
+"Nee",
+0
+],
+[
+"Ja",
+1
+]
+]
+}
+],
+"res": [
+[
+0,
+4,
+"LE onwaarschijnlijk",
+"D-dimeer (leeftijdsgecorrigeerd boven 50 jaar). Negatief → LE uitgesloten. Positief → CT-angiografie."
+],
+[
+4.5,
+12.5,
+"LE waarschijnlijk",
+"Direct CT-angiografie, geen D-dimeer. Start antistolling in afwachting als het bloedingsrisico laag is."
+]
+],
+"note": "Versie met twee niveaus. Niet voor de patiënt in shock: echo aan bed en CT, verlies geen tijd met scoren.",
+"ref": "Wells 2000; van Belle 2006"
+},
+{
+"id": "s04",
+"n": "Wells-score: diepveneuze trombose",
+"cat": "pneumo",
+"use": "Voorafkans op DVT",
+"items": [
+{
+"t": "Actieve maligniteit (behandeling in de laatste 6 maanden of palliatief)",
+"o": [
+[
+"Nee",
+0
+],
+[
+"Ja",
+1
+]
+]
+},
+{
+"t": "Paralyse, parese of recent gips van het been",
+"o": [
+[
+"Nee",
+0
+],
+[
+"Ja",
+1
+]
+]
+},
+{
+"t": "Bedlegerig ≥ 3 dagen of grote operatie in de laatste 12 weken",
+"o": [
+[
+"Nee",
+0
+],
+[
+"Ja",
+1
+]
+]
+},
+{
+"t": "Drukpijn over het diepe veneuze systeem",
+"o": [
+[
+"Nee",
+0
+],
+[
+"Ja",
+1
+]
+]
+},
+{
+"t": "Zwelling van het hele been",
+"o": [
+[
+"Nee",
+0
+],
+[
+"Ja",
+1
+]
+]
+},
+{
+"t": "Kuitomvang > 3 cm groter dan andere zijde",
+"o": [
+[
+"Nee",
+0
+],
+[
+"Ja",
+1
+]
+]
+},
+{
+"t": "Pitting oedeem alleen in het symptomatische been",
+"o": [
+[
+"Nee",
+0
+],
+[
+"Ja",
+1
+]
+]
+},
+{
+"t": "Collaterale oppervlakkige venen (geen varices)",
+"o": [
+[
+"Nee",
+0
+],
+[
+"Ja",
+1
+]
+]
+},
+{
+"t": "Eerdere gedocumenteerde DVT",
+"o": [
+[
+"Nee",
+0
+],
+[
+"Ja",
+1
+]
+]
+},
+{
+"t": "Alternatieve diagnose minstens even waarschijnlijk als DVT",
+"o": [
+[
+"Nee",
+0
+],
+[
+"Ja",
+-2
+]
+]
+}
+],
+"res": [
+[
+-2,
+1,
+"DVT onwaarschijnlijk",
+"D-dimeer. Negatief → DVT uitgesloten. Positief → compressie-echografie."
+],
+[
+2,
+9,
+"DVT waarschijnlijk",
+"Compressie-echografie. Bij uitstel antistolling starten als het bloedingsrisico laag is. Negatieve echo met positieve D-dimeer → na circa 1 week herhalen."
+]
+],
+"note": "Meet de kuit 10 cm onder de tuberositas tibiae.",
+"ref": "Wells 2003"
+},
+{
+"id": "s05",
+"n": "PERC-regel",
+"cat": "pneumo",
+"use": "LE uitsluiten zonder D-dimeer als de verdenking al laag is",
+"items": [
+{
+"t": "Leeftijd ≥ 50 jaar",
+"o": [
+[
+"Nee",
+0
+],
+[
+"Ja",
+1
+]
+]
+},
+{
+"t": "Hartfrequentie ≥ 100/min",
+"o": [
+[
+"Nee",
+0
+],
+[
+"Ja",
+1
+]
+]
+},
+{
+"t": "SpO2 < 95% bij kamerlucht",
+"o": [
+[
+"Nee",
+0
+],
+[
+"Ja",
+1
+]
+]
+},
+{
+"t": "Hemoptoë",
+"o": [
+[
+"Nee",
+0
+],
+[
+"Ja",
+1
+]
+]
+},
+{
+"t": "Oestrogeengebruik",
+"o": [
+[
+"Nee",
+0
+],
+[
+"Ja",
+1
+]
+]
+},
+{
+"t": "Eerdere DVT of LE",
+"o": [
+[
+"Nee",
+0
+],
+[
+"Ja",
+1
+]
+]
+},
+{
+"t": "Eenzijdige beenzwelling",
+"o": [
+[
+"Nee",
+0
+],
+[
+"Ja",
+1
+]
+]
+},
+{
+"t": "Operatie of trauma met opname in de laatste 4 weken",
+"o": [
+[
+"Nee",
+0
+],
+[
+"Ja",
+1
+]
+]
+}
+],
+"res": [
+[
+0,
+0,
+"PERC negatief",
+"LE uitgesloten zonder verder onderzoek, alleen als je klinische verdenking laag is (< 15%)."
+],
+[
+1,
+8,
+"PERC positief",
+"LE is niet uitgesloten: bepaal D-dimeer of volg de Wells-score."
+]
+],
+"note": "Niet gebruiken bij intermediaire of hoge verdenking, of in de zwangerschap.",
+"ref": "Kline 2004, 2008"
+},
+{
+"id": "s06",
+"n": "HEART-score",
+"cat": "cardio",
+"use": "Pijn op de borst met mogelijk acuut coronair syndroom",
+"items": [
+{
+"t": "Anamnese",
+"o": [
+[
+"Weinig verdacht",
+0
+],
+[
+"Matig verdacht",
+1
+],
+[
+"Zeer verdacht",
+2
+]
+]
+},
+{
+"t": "ECG",
+"o": [
+[
+"Normaal",
+0
+],
+[
+"Aspecifieke repolarisatiestoornis, LBTB of pacemakerritme",
+1
+],
+[
+"Significante ST-deviatie",
+2
+]
+]
+},
+{
+"t": "Leeftijd",
+"o": [
+[
+"< 45 jaar",
+0
+],
+[
+"45-64 jaar",
+1
+],
+[
+"≥ 65 jaar",
+2
+]
+]
+},
+{
+"t": "Risicofactoren",
+"o": [
+[
+"Geen",
+0
+],
+[
+"1-2 factoren",
+1
+],
+[
+"≥ 3 factoren of bekende atherosclerotische ziekte",
+2
+]
+]
+},
+{
+"t": "Eerste troponine",
+"o": [
+[
+"≤ normaalgrens",
+0
+],
+[
+"1-3 maal de grens",
+1
+],
+[
+"> 3 maal de grens",
+2
+]
+]
+}
+],
+"res": [
+[
+0,
+3,
+"Laag risico",
+"Ontslag is verantwoord bij negatieve seriële troponines en onveranderd ECG. Vroege controle."
+],
+[
+4,
+6,
+"Intermediair risico",
+"Observeren: serieel ECG en troponine, beoordeling cardioloog, niet-invasieve diagnostiek."
+],
+[
+7,
+10,
+"Hoog risico",
+"Opnemen. Behandel als acuut coronair syndroom en bespreek vroege angiografie."
+]
+],
+"note": "Niet bij STEMI, instabiliteit of een duidelijk alternatief zoals dissectie. Ernstige events na 6 weken: circa 1,7%, 17% en 50%. Risicofactoren: hypertensie, hoog cholesterol, diabetes, obesitas, roken, familieanamnese.",
+"ref": "Six 2008; Backus 2013"
+},
+{
+"id": "s07",
+"n": "CHA2DS2-VASc",
+"cat": "cardio",
+"use": "CVA-risico bij atriumfibrilleren",
+"items": [
+{
+"t": "Hartfalen of LV-disfunctie",
+"o": [
+[
+"Nee",
+0
+],
+[
+"Ja",
+1
+]
+]
+},
+{
+"t": "Hypertensie",
+"o": [
+[
+"Nee",
+0
+],
+[
+"Ja",
+1
+]
+]
+},
+{
+"t": "Leeftijd",
+"o": [
+[
+"< 65 jaar",
+0
+],
+[
+"65-74 jaar",
+1
+],
+[
+"≥ 75 jaar",
+2
+]
+]
+},
+{
+"t": "Diabetes",
+"o": [
+[
+"Nee",
+0
+],
+[
+"Ja",
+1
+]
+]
+},
+{
+"t": "Eerder CVA, TIA of systemische embolie",
+"o": [
+[
+"Nee",
+0
+],
+[
+"Ja",
+2
+]
+]
+},
+{
+"t": "Vaatlijden (myocardinfarct, perifeer arterieel vaatlijden, aortaplaque)",
+"o": [
+[
+"Nee",
+0
+],
+[
+"Ja",
+1
+]
+]
+},
+{
+"t": "Vrouwelijk geslacht",
+"o": [
+[
+"Nee",
+0
+],
+[
+"Ja",
+1
+]
+]
+}
+],
+"res": [
+[
+0,
+0,
+"Laag risico",
+"Geen antistolling als CVA-preventie."
+],
+[
+1,
+1,
+"Laag tot intermediair",
+"Vrouwelijk geslacht als enige punt: geen antistolling. Man met 1 punt: overwegen."
+],
+[
+2,
+9,
+"Hoog risico",
+"Man ≥ 2 of vrouw ≥ 3: antistolling, bij voorkeur DOAC. Vrouw met 2: overwegen."
+]
+],
+"note": "Matige of ernstige mitralisstenose of mechanische klep: warfarine, ongeacht de score. ESC 2024 gebruikt de versie zonder geslacht (CHA2DS2-VA): overwegen vanaf 1, aanbevolen vanaf 2. Cardioversie vraagt een eigen antistollingsplan.",
+"ref": "Lip 2010; ACC/AHA 2023; ESC 2024"
+},
+{
+"id": "s08",
+"n": "HAS-BLED",
+"cat": "cardio",
+"use": "Bloedingsrisico bij antistolling",
+"items": [
+{
+"t": "Ongecontroleerde hypertensie (systolisch > 160 mmHg)",
+"o": [
+[
+"Nee",
+0
+],
+[
+"Ja",
+1
+]
+]
+},
+{
+"t": "Afwijkende nierfunctie (dialyse, transplantatie of creatinine > 2,26 mg/dL [200 micromol/L])",
+"o": [
+[
+"Nee",
+0
+],
+[
+"Ja",
+1
+]
+]
+},
+{
+"t": "Afwijkende leverfunctie (cirrose, bilirubine > 2 maal of transaminasen > 3 maal normaal)",
+"o": [
+[
+"Nee",
+0
+],
+[
+"Ja",
+1
+]
+]
+},
+{
+"t": "Eerder CVA",
+"o": [
+[
+"Nee",
+0
+],
+[
+"Ja",
+1
+]
+]
+},
+{
+"t": "Eerdere ernstige bloeding of predispositie",
+"o": [
+[
+"Nee",
+0
+],
+[
+"Ja",
+1
+]
+]
+},
+{
+"t": "Wisselende INR onder warfarine",
+"o": [
+[
+"Nee",
+0
+],
+[
+"Ja",
+1
+]
+]
+},
+{
+"t": "Leeftijd > 65 jaar",
+"o": [
+[
+"Nee",
+0
+],
+[
+"Ja",
+1
+]
+]
+},
+{
+"t": "Plaatjesremmers of NSAID's",
+"o": [
+[
+"Nee",
+0
+],
+[
+"Ja",
+1
+]
+]
+},
+{
+"t": "Alcohol ≥ 8 glazen per week",
+"o": [
+[
+"Nee",
+0
+],
+[
+"Ja",
+1
+]
+]
+}
+],
+"res": [
+[
+0,
+2,
+"Laag tot matig risico",
+"Antistolling indien geïndiceerd. Gebruikelijke controle."
+],
+[
+3,
+9,
+"Hoog risico",
+"Corrigeer beïnvloedbare factoren: bloeddruk, NSAID's, alcohol, INR. Vroege controle."
+]
+],
+"note": "Een hoge score is geen reden om antistolling te onthouden.",
+"ref": "Pisters 2010"
+},
+{
+"id": "s09",
+"n": "NIHSS",
+"cat": "neuro",
+"use": "Ernst van het CVA",
+"items": [
+{
+"t": "1a. Bewustzijnsniveau",
+"o": [
+[
+"Alert",
+0
+],
+[
+"Slaperig, wekbaar bij lichte prikkel",
+1
+],
+[
+"Herhaalde of pijnlijke prikkels nodig",
+2
+],
+[
+"Coma of alleen reflexmatige reacties",
+3
+]
+]
+},
+{
+"t": "1b. Vragen: maand en leeftijd",
+"o": [
+[
+"Beide goed",
+0
+],
+[
+"Eén goed",
+1
+],
+[
+"Geen goed",
+2
+]
+]
+},
+{
+"t": "1c. Opdrachten: ogen sluiten, vuist maken",
+"o": [
+[
+"Beide uitgevoerd",
+0
+],
+[
+"Eén uitgevoerd",
+1
+],
+[
+"Geen uitgevoerd",
+2
+]
+]
+},
+{
+"t": "2. Horizontale oogbewegingen",
+"o": [
+[
+"Normaal",
+0
+],
+[
+"Partiële blikparese",
+1
+],
+[
+"Dwangstand",
+2
+]
+]
+},
+{
+"t": "3. Gezichtsvelden",
+"o": [
+[
+"Normaal",
+0
+],
+[
+"Partiële hemianopsie",
+1
+],
+[
+"Complete hemianopsie",
+2
+],
+[
+"Bilateraal of blind",
+3
+]
+]
+},
+{
+"t": "4. Aangezichtsparese",
+"o": [
+[
+"Geen",
+0
+],
+[
+"Gering",
+1
+],
+[
+"Partieel (onderste gelaatshelft)",
+2
+],
+[
+"Compleet",
+3
+]
+]
+},
+{
+"t": "5a. Linkerarm, 10 seconden",
+"o": [
+[
+"Zakt niet uit",
+0
+],
+[
+"Zakt uit, raakt het bed niet",
+1
+],
+[
+"Enige kracht tegen zwaartekracht",
+2
+],
+[
+"Geen kracht tegen zwaartekracht",
+3
+],
+[
+"Geen beweging",
+4
+]
+]
+},
+{
+"t": "5b. Rechterarm, 10 seconden",
+"o": [
+[
+"Zakt niet uit",
+0
+],
+[
+"Zakt uit, raakt het bed niet",
+1
+],
+[
+"Enige kracht tegen zwaartekracht",
+2
+],
+[
+"Geen kracht tegen zwaartekracht",
+3
+],
+[
+"Geen beweging",
+4
+]
+]
+},
+{
+"t": "6a. Linkerbeen, 5 seconden",
+"o": [
+[
+"Zakt niet uit",
+0
+],
+[
+"Zakt uit, raakt het bed niet",
+1
+],
+[
+"Enige kracht tegen zwaartekracht",
+2
+],
+[
+"Geen kracht tegen zwaartekracht",
+3
+],
+[
+"Geen beweging",
+4
+]
+]
+},
+{
+"t": "6b. Rechterbeen, 5 seconden",
+"o": [
+[
+"Zakt niet uit",
+0
+],
+[
+"Zakt uit, raakt het bed niet",
+1
+],
+[
+"Enige kracht tegen zwaartekracht",
+2
+],
+[
+"Geen kracht tegen zwaartekracht",
+3
+],
+[
+"Geen beweging",
+4
+]
+]
+},
+{
+"t": "7. Ataxie van de ledematen",
+"o": [
+[
+"Afwezig",
+0
+],
+[
+"Eén ledemaat",
+1
+],
+[
+"Twee ledematen",
+2
+]
+]
+},
+{
+"t": "8. Sensibiliteit",
+"o": [
+[
+"Normaal",
+0
+],
+[
+"Licht tot matig verminderd",
+1
+],
+[
+"Ernstig verminderd of afwezig",
+2
+]
+]
+},
+{
+"t": "9. Taal",
+"o": [
+[
+"Normaal",
+0
+],
+[
+"Lichte tot matige afasie",
+1
+],
+[
+"Ernstige afasie",
+2
+],
+[
+"Mutisme of globale afasie",
+3
+]
+]
+},
+{
+"t": "10. Dysartrie",
+"o": [
+[
+"Normaal",
+0
+],
+[
+"Licht tot matig",
+1
+],
+[
+"Ernstig of onverstaanbaar",
+2
+]
+]
+},
+{
+"t": "11. Extinctie en neglect",
+"o": [
+[
+"Geen",
+0
+],
+[
+"Eén modaliteit",
+1
+],
+[
+"Ernstig of meer dan één modaliteit",
+2
+]
+]
+}
+],
+"res": [
+[
+0,
+0,
+"Geen gescoorde uitval",
+"Sluit een CVA niet uit: controleer looppatroon, balans en voorbijgaande symptomen."
+],
+[
+1,
+4,
+"Klein herseninfarct",
+"Invaliderende uitval: behandel als acuut herseninfarct en beoordeel trombolyse. Niet invaliderend: dubbele plaatjesremming zodra een bloeding is uitgesloten."
+],
+[
+5,
+15,
+"Matig herseninfarct",
+"Trombolyse binnen het tijdvenster en zonder contra-indicatie. CT-angiografie: vanaf 6 punten trombectomie beoordelen."
+],
+[
+16,
+20,
+"Matig tot ernstig herseninfarct",
+"Trombolyse indien geschikt en met spoed trombectomie beoordelen. Stroke-unit."
+],
+[
+21,
+42,
+"Ernstig herseninfarct",
+"Zelfde beoordeling voor reperfusie. Let op luchtweg en hersenoedeem. IC of stroke-unit."
+]
+],
+"note": "Scoor wat de patiënt doet, niet wat je denkt dat die kan. Onderschat infarcten in het achterste stroomgebied. Amputatie, artrodese of intubatie: noteer als niet te testen, 0 punten.",
+"ref": "Brott 1989; NINDS"
+},
+{
+"id": "s10",
+"n": "qSOFA",
+"cat": "infecto",
+"use": "Verdenking infectie: risico op slechte uitkomst",
+"items": [
+{
+"t": "Ademfrequentie ≥ 22/min",
+"o": [
+[
+"Nee",
+0
+],
+[
+"Ja",
+1
+]
+]
+},
+{
+"t": "Veranderd bewustzijn (EMV < 15)",
+"o": [
+[
+"Nee",
+0
+],
+[
+"Ja",
+1
+]
+]
+},
+{
+"t": "Systolische bloeddruk ≤ 100 mmHg",
+"o": [
+[
+"Nee",
+0
+],
+[
+"Ja",
+1
+]
+]
+}
+],
+"res": [
+[
+0,
+1,
+"Geen hoog risico volgens qSOFA",
+"Sluit sepsis niet uit. Bij verdenking: lactaat, NEWS2 en SOFA."
+],
+[
+2,
+3,
+"Hoog risico",
+"Behandel als mogelijke sepsis: lactaat, kweken, vroeg antibiotica, zoek orgaandisfunctie, nauwe bewaking."
+]
+],
+"note": "De Surviving Sepsis Campaign raadt qSOFA af als enig screeningsinstrument vanwege de lage sensitiviteit.",
+"ref": "Seymour 2016; Sepsis-3 2016; SSC 2021"
+},
+{
+"id": "s11",
+"n": "SOFA",
+"cat": "infecto",
+"use": "Orgaandisfunctie bij verdenking sepsis",
+"items": [
+{
+"t": "Respiratie: PaO2/FiO2 in mmHg",
+"o": [
+[
+"≥ 400",
+0
+],
+[
+"300-399",
+1
+],
+[
+"200-299, of < 200 zonder beademingsondersteuning",
+2
+],
+[
+"100-199 met beademingsondersteuning",
+3
+],
+[
+"< 100 met beademingsondersteuning",
+4
+]
+]
+},
+{
+"t": "Trombocyten × 1000/mm³",
+"o": [
+[
+"≥ 150",
+0
+],
+[
+"100-149",
+1
+],
+[
+"50-99",
+2
+],
+[
+"20-49",
+3
+],
+[
+"< 20",
+4
+]
+]
+},
+{
+"t": "Bilirubine in mg/dL [micromol/L]",
+"o": [
+[
+"< 1.2 [< 20]",
+0
+],
+[
+"1.2-1.9 [20-32]",
+1
+],
+[
+"2.0-5.9 [33-101]",
+2
+],
+[
+"6.0-11.9 [102-204]",
+3
+],
+[
+"≥ 12 [> 204]",
+4
+]
+]
+},
+{
+"t": "Cardiovasculair (doses in mcg/kg/min gedurende ≥ 1 uur)",
+"o": [
+[
+"MAP ≥ 70 mmHg",
+0
+],
+[
+"MAP < 70 mmHg",
+1
+],
+[
+"Dopamine ≤ 5 of dobutamine in elke dosis",
+2
+],
+[
+"Dopamine > 5, of adrenaline of noradrenaline ≤ 0,1",
+3
+],
+[
+"Dopamine > 15, of adrenaline of noradrenaline > 0,1",
+4
+]
+]
+},
+{
+"t": "Glasgow Coma Scale (EMV)",
+"o": [
+[
+"15",
+0
+],
+[
+"13-14",
+1
+],
+[
+"10-12",
+2
+],
+[
+"6-9",
+3
+],
+[
+"< 6",
+4
+]
+]
+},
+{
+"t": "Creatinine in mg/dL [micromol/L] of urineproductie",
+"o": [
+[
+"< 1.2 [< 110]",
+0
+],
+[
+"1.2-1.9 [110-170]",
+1
+],
+[
+"2.0-3.4 [171-299]",
+2
+],
+[
+"3,5-4,9 [300-440] of urine < 500 ml/dag",
+3
+],
+[
+"≥ 5,0 [> 440] of urine < 200 ml/dag",
+4
+]
+]
+}
+],
+"res": [
+[
+0,
+1,
+"Geen relevante disfunctie",
+"Sepsis per definitie onwaarschijnlijk, maar herbeoordeel bij verdenking op infectie."
+],
+[
+2,
+6,
+"Orgaandisfunctie",
+"Bij een acute stijging van ≥ 2 punten door infectie: sepsis. Antibiotica, lactaat, vocht, bronbestrijding."
+],
+[
+7,
+9,
+"Matige tot ernstige disfunctie",
+"Sepsis met meerdere aangedane organen: IC-beoordeling."
+],
+[
+10,
+24,
+"Ernstig multiorgaanfalen",
+"Nu naar de IC. Zeer hoge mortaliteit."
+]
+],
+"note": "Het gaat om de verandering ten opzichte van de uitgangswaarde (neem 0 aan zonder bekende voorgeschiedenis). Een stijging ≥ 2 punten geeft circa 10% ziekenhuismortaliteit. Een herziene SOFA-2 met andere afkapwaarden verscheen in 2025: dit is de oorspronkelijke, gebruikt in de Sepsis-3-definitie.",
+"ref": "Vincent 1996; Sepsis-3 2016"
+},
+{
+"id": "s12",
+"n": "NEWS2",
+"cat": "shock",
+"use": "Vroege herkenning van achteruitgang",
+"items": [
+{
+"t": "Ademfrequentie per min",
+"o": [
+[
+"12-20",
+0
+],
+[
+"9-11",
+1
+],
+[
+"21-24",
+2
+],
+[
+"≤ 8",
+3
+],
+[
+"≥ 25",
+3
+]
+]
+},
+{
+"t": "SpO2: schaal 1 voor de meeste patiënten, schaal 2 alleen bij bevestigd hypercapnisch falen (streefwaarde 88-92%)",
+"o": [
+[
+"Schaal 1: ≥ 96%",
+0
+],
+[
+"Schaal 1: 94-95%",
+1
+],
+[
+"Schaal 1: 92-93%",
+2
+],
+[
+"Schaal 1: ≤ 91%",
+3
+],
+[
+"Schaal 2: 88-92%, of ≥ 93% bij kamerlucht",
+0
+],
+[
+"Schaal 2: 86-87%, of 93-94% met zuurstof",
+1
+],
+[
+"Schaal 2: 84-85%, of 95-96% met zuurstof",
+2
+],
+[
+"Schaal 2: ≤ 83%, of ≥ 97% met zuurstof",
+3
+]
+]
+},
+{
+"t": "Lucht of zuurstof",
+"o": [
+[
+"Kamerlucht",
+0
+],
+[
+"Extra zuurstof",
+2
+]
+]
+},
+{
+"t": "Systolische bloeddruk in mmHg",
+"o": [
+[
+"111-219",
+0
+],
+[
+"101-110",
+1
+],
+[
+"91-100",
+2
+],
+[
+"≤ 90",
+3
+],
+[
+"≥ 220",
+3
+]
+]
+},
+{
+"t": "Pols per min",
+"o": [
+[
+"51-90",
+0
+],
+[
+"41-50",
+1
+],
+[
+"91-110",
+1
+],
+[
+"111-130",
+2
+],
+[
+"≤ 40",
+3
+],
+[
+"≥ 131",
+3
+]
+]
+},
+{
+"t": "Bewustzijn",
+"o": [
+[
+"Alert",
+0
+],
+[
+"Nieuwe verwardheid, of reageert alleen op stem of pijn, of reageert niet",
+3
+]
+]
+},
+{
+"t": "Temperatuur",
+"o": [
+[
+"36,1-38,0 °C",
+0
+],
+[
+"35,1-36,0 °C",
+1
+],
+[
+"38,1-39,0 °C",
+1
+],
+[
+"≥ 39,1 °C",
+2
+],
+[
+"≤ 35,0 °C",
+3
+]
+]
+}
+],
+"res": [
+[
+0,
+4,
+"Laag",
+"Controles op de afdeling: elke 12 uur bij 0 punten, elke 4-6 uur bij 1-4. Scoort één parameter 3: met spoed beoordelen en elk uur controleren."
+],
+[
+5,
+6,
+"Middel",
+"Met spoed beoordeling door arts. Controles minstens elk uur. Denk aan sepsis."
+],
+[
+7,
+20,
+"Hoog",
+"Spoedbeoordeling door het spoedinterventieteam (SIT). Continue bewaking."
+]
+],
+"note": "Niet voor patiënten jonger dan 16 jaar of in de zwangerschap.",
+"ref": "Royal College of Physicians 2017"
+},
+{
+"id": "s13",
+"n": "Glasgow-Blatchford-score",
+"cat": "gastro",
+"use": "Hoge GI-bloeding: wie kan naar huis",
+"items": [
+{
+"t": "BUN in mg/dL [ureum in mmol/L]",
+"o": [
+[
+"< 18.2 [< 6.5]",
+0
+],
+[
+"18.2-22.3 [6.5-7.9]",
+2
+],
+[
+"22.4-27.9 [8.0-9.9]",
+3
+],
+[
+"28-69.9 [10.0-24.9]",
+4
+],
+[
+"≥ 70 [≥ 25]",
+6
+]
+]
+},
+{
+"t": "Hemoglobine in g/dL",
+"o": [
+[
+"Man ≥ 13 of vrouw ≥ 12",
+0
+],
+[
+"Man 12,0-12,9",
+1
+],
+[
+"Man 10,0-11,9",
+3
+],
+[
+"Man < 10",
+6
+],
+[
+"Vrouw 10,0-11,9",
+1
+],
+[
+"Vrouw < 10",
+6
+]
+]
+},
+{
+"t": "Systolische bloeddruk in mmHg",
+"o": [
+[
+"≥ 110",
+0
+],
+[
+"100-109",
+1
+],
+[
+"90-99",
+2
+],
+[
+"< 90",
+3
+]
+]
+},
+{
+"t": "Pols ≥ 100/min",
+"o": [
+[
+"Nee",
+0
+],
+[
+"Ja",
+1
+]
+]
+},
+{
+"t": "Melaena",
+"o": [
+[
+"Nee",
+0
+],
+[
+"Ja",
+1
+]
+]
+},
+{
+"t": "Syncope",
+"o": [
+[
+"Nee",
+0
+],
+[
+"Ja",
+2
+]
+]
+},
+{
+"t": "Leverziekte",
+"o": [
+[
+"Nee",
+0
+],
+[
+"Ja",
+2
+]
+]
+},
+{
+"t": "Hartfalen",
+"o": [
+[
+"Nee",
+0
+],
+[
+"Ja",
+2
+]
+]
+}
+],
+"res": [
+[
+0,
+1,
+"Zeer laag risico",
+"Ontslag met vroege poliklinische endoscopie als er geen andere reden voor opname is."
+],
+[
+2,
+6,
+"Opname nodig",
+"Protonpompremmer, resuscitatie en endoscopie binnen 24 uur."
+],
+[
+7,
+23,
+"Hoog risico",
+"Grote kans op endoscopische behandeling of transfusie. Bewaakt bed, resuscitatie, endoscopie binnen 24 uur zodra stabiel."
+]
+],
+"note": "De enige gevalideerde grens voor ontslag is 0-1.",
+"ref": "Blatchford 2000; Stanley 2017; ESGE 2021; ACG 2021"
+},
+{
+"id": "s14",
+"n": "Canadian CT Head Rule",
+"cat": "trauma",
+"use": "Licht hoofdtrauma: wie heeft een CT nodig",
+"items": [
+{
+"t": "EMV < 15 op 2 uur na het letsel (hoog risico)",
+"o": [
+[
+"Nee",
+0
+],
+[
+"Ja",
+1
+]
+]
+},
+{
+"t": "Verdenking open of impressiefractuur van de schedel (hoog risico)",
+"o": [
+[
+"Nee",
+0
+],
+[
+"Ja",
+1
+]
+]
+},
+{
+"t": "Elk teken van schedelbasisfractuur (hoog risico)",
+"o": [
+[
+"Nee",
+0
+],
+[
+"Ja",
+1
+]
+]
+},
+{
+"t": "Braken ≥ 2 maal (hoog risico)",
+"o": [
+[
+"Nee",
+0
+],
+[
+"Ja",
+1
+]
+]
+},
+{
+"t": "Leeftijd ≥ 65 jaar (hoog risico)",
+"o": [
+[
+"Nee",
+0
+],
+[
+"Ja",
+1
+]
+]
+},
+{
+"t": "Amnesie van ≥ 30 min voor het trauma (matig risico)",
+"o": [
+[
+"Nee",
+0
+],
+[
+"Ja",
+1
+]
+]
+},
+{
+"t": "Gevaarlijk mechanisme: aangereden voetganger, uit voertuig geslingerd, val > 1 m of 5 treden (matig risico)",
+"o": [
+[
+"Nee",
+0
+],
+[
+"Ja",
+1
+]
+]
+}
+],
+"res": [
+[
+0,
+0,
+"Geen CT nodig",
+"Ontslag met schriftelijke alarmsignalen en begeleiding als het overige onderzoek normaal is."
+],
+[
+1,
+7,
+"CT geïndiceerd",
+"CT hersenen aanvragen. Hoogrisicocriteria voorspellen neurochirurgisch ingrijpen."
+]
+],
+"note": "Alleen bij EMV 13-15 met geobserveerd bewustzijnsverlies, amnesie of desoriëntatie. Niet toepassen bij antistolling, stollingsstoornis, insult, focale uitval, zwangerschap of leeftijd < 16: beslis direct over CT.",
+"ref": "Stiell 2001"
+},
+{
+"id": "s15",
+"n": "Canadian C-Spine Rule",
+"cat": "trauma",
+"use": "Beeldvorming CWK bij alert, stabiel trauma",
+"items": [
+{
+"t": "Leeftijd ≥ 65 jaar",
+"o": [
+[
+"Nee",
+0
+],
+[
+"Ja",
+1
+]
+]
+},
+{
+"t": "Gevaarlijk mechanisme: val ≥ 1 m of 5 treden, axiale belasting, botsing op hoge snelheid, over de kop slaan, uit voertuig geslingerd, gemotoriseerd recreatievoertuig, fietsongeval",
+"o": [
+[
+"Nee",
+0
+],
+[
+"Ja",
+1
+]
+]
+},
+{
+"t": "Paresthesieën in de ledematen",
+"o": [
+[
+"Nee",
+0
+],
+[
+"Ja",
+1
+]
+]
+},
+{
+"t": "GEEN laagrisicofactor aanwezig. Laagrisicofactoren: eenvoudige kop-staartbotsing, zit rechtop op de SEH, heeft op enig moment gelopen, nekpijn later ontstaan, geen drukpijn in de middenlijn",
+"o": [
+[
+"Nee",
+0
+],
+[
+"Ja",
+1
+]
+]
+},
+{
+"t": "Kan de nek niet actief 45° naar links en rechts draaien",
+"o": [
+[
+"Nee",
+0
+],
+[
+"Ja",
+1
+]
+]
+}
+],
+"res": [
+[
+0,
+0,
+"Geen beeldvorming nodig",
+"Verwijder de halskraag."
+],
+[
+1,
+5,
+"Beeldvorming van de CWK",
+"Immobilisatie handhaven en CT aanvragen."
+]
+],
+"note": "Alleen bij EMV 15 en stabiel. Test de rotatie niet bij een hoogrisicofactor of zonder laagrisicofactor: eerst beeldvorming. Niet bij bekende wervelziekte, eerdere cervicale chirurgie, acute verlamming, zwangerschap of leeftijd < 16.",
+"ref": "Stiell 2001"
+},
+{
+"id": "s16",
+"n": "NEXUS-criteria",
+"cat": "trauma",
+"use": "Beeldvorming CWK bij stomp trauma",
+"items": [
+{
+"t": "Drukpijn in de cervicale middenlijn",
+"o": [
+[
+"Nee",
+0
+],
+[
+"Ja",
+1
+]
+]
+},
+{
+"t": "Focale neurologische uitval",
+"o": [
+[
+"Nee",
+0
+],
+[
+"Ja",
+1
+]
+]
+},
+{
+"t": "Verminderde alertheid",
+"o": [
+[
+"Nee",
+0
+],
+[
+"Ja",
+1
+]
+]
+},
+{
+"t": "Intoxicatie",
+"o": [
+[
+"Nee",
+0
+],
+[
+"Ja",
+1
+]
+]
+},
+{
+"t": "Pijnlijk afleidend letsel",
+"o": [
+[
+"Nee",
+0
+],
+[
+"Ja",
+1
+]
+]
+}
+],
+"res": [
+[
+0,
+0,
+"Geen beeldvorming nodig",
+"CWK klinisch vrijgegeven."
+],
+[
+1,
+5,
+"Beeldvorming van de CWK",
+"Immobilisatie handhaven en CT aanvragen."
+]
+],
+"note": "Minder betrouwbaar boven 65 jaar: lage drempel voor CT.",
+"ref": "Hoffman 2000"
+},
+{
+"id": "s17",
+"n": "Ottawa-regels voor enkel en voet",
+"cat": "trauma",
+"use": "Enkel- of voetdistorsie: wie heeft een röntgenfoto nodig",
+"items": [
+{
+"t": "Botdrukpijn achterrand of punt van de laterale malleolus (distale 6 cm)",
+"o": [
+[
+"Nee",
+0
+],
+[
+"Ja",
+1
+]
+]
+},
+{
+"t": "Botdrukpijn achterrand of punt van de mediale malleolus (distale 6 cm)",
+"o": [
+[
+"Nee",
+0
+],
+[
+"Ja",
+1
+]
+]
+},
+{
+"t": "Botdrukpijn basis van het vijfde metatarsale",
+"o": [
+[
+"Nee",
+0
+],
+[
+"Ja",
+1
+]
+]
+},
+{
+"t": "Botdrukpijn os naviculare",
+"o": [
+[
+"Nee",
+0
+],
+[
+"Ja",
+1
+]
+]
+},
+{
+"t": "Kan geen 4 stappen zetten, direct na het letsel én op de SEH",
+"o": [
+[
+"Nee",
+0
+],
+[
+"Ja",
+1
+]
+]
+}
+],
+"res": [
+[
+0,
+0,
+"Geen röntgenfoto nodig",
+"Behandel als distorsie: compressie, vroeg belasten, analgesie. Controle als lopen na 5-7 dagen niet lukt."
+],
+[
+1,
+5,
+"Röntgenfoto geïndiceerd",
+"Drukpijn malleolus → enkelfoto. Drukpijn middenvoet → voetfoto. Kan niet belasten → foto van het pijnlijke gebied."
+]
+],
+"note": "Vereist pijn in malleolair gebied of middenvoet. Onbetrouwbaar bij intoxicatie, neuropathie, ander afleidend letsel of forse zwelling.",
+"ref": "Stiell 1992, 1994"
+},
+{
+"id": "s18",
+"n": "Ottawa-knieregel",
+"cat": "trauma",
+"use": "Knieletsel: wie heeft een röntgenfoto nodig",
+"items": [
+{
+"t": "Leeftijd ≥ 55 jaar",
+"o": [
+[
+"Nee",
+0
+],
+[
+"Ja",
+1
+]
+]
+},
+{
+"t": "Geïsoleerde drukpijn van de patella",
+"o": [
+[
+"Nee",
+0
+],
+[
+"Ja",
+1
+]
+]
+},
+{
+"t": "Drukpijn over het fibulakopje",
+"o": [
+[
+"Nee",
+0
+],
+[
+"Ja",
+1
+]
+]
+},
+{
+"t": "Kan niet tot 90° buigen",
+"o": [
+[
+"Nee",
+0
+],
+[
+"Ja",
+1
+]
+]
+},
+{
+"t": "Kan geen 4 stappen zetten, direct na het letsel én op de SEH",
+"o": [
+[
+"Nee",
+0
+],
+[
+"Ja",
+1
+]
+]
+}
+],
+"res": [
+[
+0,
+0,
+"Geen röntgenfoto nodig",
+"Wekedelenletsel: analgesie en controle over 5-7 dagen. Onderzoek ligamenten en strekapparaat."
+],
+[
+1,
+5,
+"Röntgenfoto geïndiceerd",
+"Kniefoto aanvragen."
+]
+],
+"note": "Voor acuut letsel < 7 dagen oud. Een normale foto sluit knieluxatie met vaatletsel niet uit: controleer de pulsaties.",
+"ref": "Stiell 1995"
+},
+{
+"id": "s19",
+"n": "Alvarado-score",
+"cat": "cirugia",
+"use": "Verdenking appendicitis",
+"items": [
+{
+"t": "Pijn verplaatst naar rechtsonder",
+"o": [
+[
+"Nee",
+0
+],
+[
+"Ja",
+1
+]
+]
+},
+{
+"t": "Anorexie (of ketonen in urine)",
+"o": [
+[
+"Nee",
+0
+],
+[
+"Ja",
+1
+]
+]
+},
+{
+"t": "Misselijkheid of braken",
+"o": [
+[
+"Nee",
+0
+],
+[
+"Ja",
+1
+]
+]
+},
+{
+"t": "Drukpijn rechtsonder",
+"o": [
+[
+"Nee",
+0
+],
+[
+"Ja",
+2
+]
+]
+},
+{
+"t": "Loslaatpijn",
+"o": [
+[
+"Nee",
+0
+],
+[
+"Ja",
+1
+]
+]
+},
+{
+"t": "Temperatuur ≥ 37,3 °C",
+"o": [
+[
+"Nee",
+0
+],
+[
+"Ja",
+1
+]
+]
+},
+{
+"t": "Leukocyten > 10.000/mm³",
+"o": [
+[
+"Nee",
+0
+],
+[
+"Ja",
+2
+]
+]
+},
+{
+"t": "Neutrofielen > 75% (linksverschuiving)",
+"o": [
+[
+"Nee",
+0
+],
+[
+"Ja",
+1
+]
+]
+}
+],
+"res": [
+[
+0,
+4,
+"Lage waarschijnlijkheid",
+"Zoek een andere diagnose. Ontslag alleen met herbeoordeling na 12-24 uur."
+],
+[
+5,
+6,
+"Intermediair",
+"Echo of CT en observatie."
+],
+[
+7,
+10,
+"Hoge waarschijnlijkheid",
+"Consult chirurgie, nuchter, analgesie, antibiotica. Beeldvorming bij de meeste volwassenen."
+]
+],
+"note": "Overschat bij vrouwen: altijd zwangerschapstest en denk aan gynaecologische oorzaken. Minder betrouwbaar bij ouderen: lage drempel voor CT.",
+"ref": "Alvarado 1986; WSES 2020"
+},
+{
+"id": "s20",
+"n": "BISAP",
+"cat": "gastro",
+"use": "Acute pancreatitis: vroege ernst",
+"items": [
+{
+"t": "BUN > 25 mg/dL (ureum > 8,9 mmol/L)",
+"o": [
+[
+"Nee",
+0
+],
+[
+"Ja",
+1
+]
+]
+},
+{
+"t": "Gestoord bewustzijn (EMV < 15)",
+"o": [
+[
+"Nee",
+0
+],
+[
+"Ja",
+1
+]
+]
+},
+{
+"t": "SIRS: 2 of meer criteria",
+"o": [
+[
+"Nee",
+0
+],
+[
+"Ja",
+1
+]
+]
+},
+{
+"t": "Leeftijd > 60 jaar",
+"o": [
+[
+"Nee",
+0
+],
+[
+"Ja",
+1
+]
+]
+},
+{
+"t": "Pleuravocht op beeldvorming",
+"o": [
+[
+"Nee",
+0
+],
+[
+"Ja",
+1
+]
+]
+}
+],
+"res": [
+[
+0,
+2,
+"Lager risico",
+"Afdeling: matig vocht, analgesie, vroeg orale voeding. Herhalen na 24-48 uur."
+],
+[
+3,
+5,
+"Hoog risico",
+"Hoger risico op orgaanfalen en overlijden: bewaakt bed en IC-beoordeling."
+]
+],
+"note": "Gebruikt gegevens van de eerste 24 uur. SIRS: temperatuur < 36 of > 38 °C, pols > 90, ademfrequentie > 20 of PaCO2 < 32 mmHg, leukocyten < 4.000 of > 12.000 of > 10% staven.",
+"ref": "Wu 2008"
+},
+{
+"id": "s21",
+"n": "CIWA-Ar",
+"cat": "toxi",
+"use": "Ernst van alcoholonthouding",
+"items": [
+{
+"t": "Misselijkheid en braken",
+"o": [
+[
+"Geen",
+0
+],
+[
+"Lichte misselijkheid, geen braken",
+1
+],
+[
+"Tussen lichte en intermitterende misselijkheid: 2",
+2
+],
+[
+"Tussen lichte en intermitterende misselijkheid: 3",
+3
+],
+[
+"Intermitterende misselijkheid met kokhalzen",
+4
+],
+[
+"Tussen intermitterend en constant: 5",
+5
+],
+[
+"Tussen intermitterend en constant: 6",
+6
+],
+[
+"Constante misselijkheid, vaak braken",
+7
+]
+]
+},
+{
+"t": "Tremor, armen gestrekt",
+"o": [
+[
+"Geen",
+0
+],
+[
+"Niet zichtbaar, voelbaar vingertop tegen vingertop",
+1
+],
+[
+"Tussen voelbaar en matig: 2",
+2
+],
+[
+"Tussen voelbaar en matig: 3",
+3
+],
+[
+"Matig bij gestrekte armen",
+4
+],
+[
+"Tussen matig en ernstig: 5",
+5
+],
+[
+"Tussen matig en ernstig: 6",
+6
+],
+[
+"Ernstig, ook zonder gestrekte armen",
+7
+]
+]
+},
+{
+"t": "Zweten",
+"o": [
+[
+"Niet zichtbaar",
+0
+],
+[
+"Nauwelijks merkbaar, klamme handpalmen",
+1
+],
+[
+"Tussen klamme handen en druppels: 2",
+2
+],
+[
+"Tussen klamme handen en druppels: 3",
+3
+],
+[
+"Zweetdruppels op het voorhoofd",
+4
+],
+[
+"Tussen druppels en doorweekt: 5",
+5
+],
+[
+"Tussen druppels en doorweekt: 6",
+6
+],
+[
+"Doorweekt van het zweet",
+7
+]
+]
+},
+{
+"t": "Angst",
+"o": [
+[
+"Geen, ontspannen",
+0
+],
+[
+"Licht angstig",
+1
+],
+[
+"Tussen licht en matig: 2",
+2
+],
+[
+"Tussen licht en matig: 3",
+3
+],
+[
+"Matig angstig of op de hoede",
+4
+],
+[
+"Tussen matig en paniek: 5",
+5
+],
+[
+"Tussen matig en paniek: 6",
+6
+],
+[
+"Acute paniek",
+7
+]
+]
+},
+{
+"t": "Agitatie",
+"o": [
+[
+"Normale activiteit",
+0
+],
+[
+"Iets meer dan normaal",
+1
+],
+[
+"Tussen iets en matig: 2",
+2
+],
+[
+"Tussen iets en matig: 3",
+3
+],
+[
+"Matig onrustig en friemelend",
+4
+],
+[
+"Tussen matig en ernstig: 5",
+5
+],
+[
+"Tussen matig en ernstig: 6",
+6
+],
+[
+"IJsbeert voortdurend of slaat om zich heen",
+7
+]
+]
+},
+{
+"t": "Tactiele stoornissen (jeuk, tintelingen, branderig gevoel)",
+"o": [
+[
+"Geen",
+0
+],
+[
+"Zeer licht",
+1
+],
+[
+"Licht",
+2
+],
+[
+"Matig",
+3
+],
+[
+"Matig ernstige hallucinaties",
+4
+],
+[
+"Ernstige hallucinaties",
+5
+],
+[
+"Zeer ernstige hallucinaties",
+6
+],
+[
+"Continue hallucinaties",
+7
+]
+]
+},
+{
+"t": "Auditieve stoornissen",
+"o": [
+[
+"Geen",
+0
+],
+[
+"Zeer licht",
+1
+],
+[
+"Licht",
+2
+],
+[
+"Matig",
+3
+],
+[
+"Matig ernstige hallucinaties",
+4
+],
+[
+"Ernstige hallucinaties",
+5
+],
+[
+"Zeer ernstige hallucinaties",
+6
+],
+[
+"Continue hallucinaties",
+7
+]
+]
+},
+{
+"t": "Visuele stoornissen",
+"o": [
+[
+"Geen",
+0
+],
+[
+"Zeer licht",
+1
+],
+[
+"Licht",
+2
+],
+[
+"Matig",
+3
+],
+[
+"Matig ernstige hallucinaties",
+4
+],
+[
+"Ernstige hallucinaties",
+5
+],
+[
+"Zeer ernstige hallucinaties",
+6
+],
+[
+"Continue hallucinaties",
+7
+]
+]
+},
+{
+"t": "Hoofdpijn of vol gevoel in het hoofd",
+"o": [
+[
+"Geen",
+0
+],
+[
+"Zeer licht",
+1
+],
+[
+"Licht",
+2
+],
+[
+"Matig",
+3
+],
+[
+"Matig ernstig",
+4
+],
+[
+"Ernstig",
+5
+],
+[
+"Zeer ernstig",
+6
+],
+[
+"Extreem ernstig",
+7
+]
+]
+},
+{
+"t": "Oriëntatie",
+"o": [
+[
+"Georiënteerd, kan reeksen optellen",
+0
+],
+[
+"Kan geen reeksen optellen of twijfelt over de datum",
+1
+],
+[
+"Datum tot 2 dagen fout",
+2
+],
+[
+"Datum meer dan 2 dagen fout",
+3
+],
+[
+"Gedesoriënteerd in plaats of persoon",
+4
+]
+]
+}
+],
+"res": [
+[
+0,
+9,
+"Licht",
+"Thiamine, hydratie, elke 4-6 uur herbeoordelen. Veel protocollen geven al vanaf 8 punten een benzodiazepine."
+],
+[
+10,
+18,
+"Matig",
+"Benzodiazepine op geleide van symptomen: diazepam 10 mg oraal, of lorazepam 2 mg bij leverziekte of hogere leeftijd. Herbeoordelen na 1 uur."
+],
+[
+19,
+67,
+"Ernstig",
+"Benzodiazepine in oplaadschema, bewaakt bed. Beoordeel IC-indicatie bij delier, insulten of geen reactie."
+]
+],
+"note": "Vereist een patiënt die kan communiceren. Stelt de diagnose onthouding niet: sluit eerst infectie, hoofdtrauma en hypoglykemie uit. Eerdere insulten of delirium tremens: ook bij lage score behandelen.",
+"ref": "Sullivan 1989; ASAM 2020"
+},
+{
+"id": "s22",
+"n": "ABCD2",
+"cat": "neuro",
+"use": "Vroeg CVA-risico na TIA",
+"items": [
+{
+"t": "Leeftijd ≥ 60 jaar",
+"o": [
+[
+"Nee",
+0
+],
+[
+"Ja",
+1
+]
+]
+},
+{
+"t": "Bloeddruk ≥ 140/90 mmHg bij presentatie",
+"o": [
+[
+"Nee",
+0
+],
+[
+"Ja",
+1
+]
+]
+},
+{
+"t": "Klinische kenmerken",
+"o": [
+[
+"Anders",
+0
+],
+[
+"Spraakstoornis zonder krachtsverlies",
+1
+],
+[
+"Eenzijdig krachtsverlies",
+2
+]
+]
+},
+{
+"t": "Duur",
+"o": [
+[
+"< 10 min",
+0
+],
+[
+"10-59 min",
+1
+],
+[
+"≥ 60 min",
+2
+]
+]
+},
+{
+"t": "Diabetes",
+"o": [
+[
+"Nee",
+0
+],
+[
+"Ja",
+1
+]
+]
+}
+],
+"res": [
+[
+0,
+3,
+"Lagere score",
+"Toch beeldvorming van hersenen en vaten en beoordeling door specialist binnen 24 uur bij recente TIA. Acetylsalicylzuur."
+],
+[
+4,
+5,
+"Matig risico",
+"Vandaag beeldvorming en vaatonderzoek. Dubbele plaatjesremming gedurende 21 dagen indien gestart binnen 24 uur en zonder bloedingsrisico."
+],
+[
+6,
+7,
+"Hoog risico",
+"Opnemen of observeren. Zelfde beeldvorming en dubbele plaatjesremming."
+]
+],
+"note": "CVA binnen 2 dagen: 1,0%, 4,1% en 8,1%. Gebruik hem niet als enige basis voor ontslag: carotisstenose en atriumfibrilleren tellen niet mee. Bij atriumfibrilleren in plaats daarvan antistolling.",
+"ref": "Johnston 2007; AHA/ASA 2021; NICE NG128"
+},
+{
+"id": "s23",
+"n": "Hunt en Hess-schaal",
+"cat": "neuro",
+"use": "Klinische ernst van subarachnoïdale bloeding",
+"items": [
+{
+"t": "Slechtste klinische toestand",
+"o": [
+[
+"Asymptomatisch, of lichte hoofdpijn en geringe nekstijfheid",
+1
+],
+[
+"Matige tot ernstige hoofdpijn, nekstijfheid, geen uitval behalve hersenzenuwparese",
+2
+],
+[
+"Suf, verward of lichte focale uitval",
+3
+],
+[
+"Stupor, matige tot ernstige hemiparese",
+4
+],
+[
+"Diep coma, decerebratiehouding",
+5
+]
+]
+}
+],
+"res": [
+[
+1,
+2,
+"Goede graad",
+"Bloeddruk en pijn onder controle, nimodipine, spoedconsult neurochirurgie en vroege behandeling van het aneurysma."
+],
+[
+3,
+3,
+"Intermediaire graad",
+"IC. CT herhalen bij verslechtering: zoek hydrocefalus en recidiefbloeding."
+],
+[
+4,
+5,
+"Slechte graad",
+"Zeker de luchtweg, IC, spoed-ventrikeldrain bij hydrocefalus. Onthoud behandeling niet op basis van de graad alleen."
+]
+],
+"note": "Graad bepalen na initiële stabilisatie.",
+"ref": "Hunt and Hess 1968; AHA/ASA 2023"
+},
+{
+"id": "s24",
+"n": "Canadian Syncope Risk Score",
+"cat": "cardio",
+"use": "30-dagenrisico na syncope",
+"items": [
+{
+"t": "Predispositie voor vasovagale syncope (warme omgeving, lang staan, angst, pijn of emotie)",
+"o": [
+[
+"Nee",
+0
+],
+[
+"Ja",
+-1
+]
+]
+},
+{
+"t": "Hartziekte in de voorgeschiedenis",
+"o": [
+[
+"Nee",
+0
+],
+[
+"Ja",
+1
+]
+]
+},
+{
+"t": "Systolische bloeddruk op enig moment < 90 of > 180 mmHg",
+"o": [
+[
+"Nee",
+0
+],
+[
+"Ja",
+2
+]
+]
+},
+{
+"t": "Troponine boven het 99e percentiel",
+"o": [
+[
+"Nee",
+0
+],
+[
+"Ja",
+2
+]
+]
+},
+{
+"t": "Afwijkende QRS-as (< -30° of > 100°)",
+"o": [
+[
+"Nee",
+0
+],
+[
+"Ja",
+1
+]
+]
+},
+{
+"t": "QRS > 130 ms",
+"o": [
+[
+"Nee",
+0
+],
+[
+"Ja",
+1
+]
+]
+},
+{
+"t": "Gecorrigeerd QT > 480 ms",
+"o": [
+[
+"Nee",
+0
+],
+[
+"Ja",
+2
+]
+]
+},
+{
+"t": "Diagnose aan het einde van het SEH-bezoek",
+"o": [
+[
+"Niet vasovagaal en niet cardiaal",
+0
+],
+[
+"Vasovagale syncope",
+-2
+],
+[
+"Cardiale syncope",
+2
+]
+]
+}
+],
+"res": [
+[
+-3,
+-2,
+"Zeer laag risico",
+"Ontslag met advies."
+],
+[
+-1,
+0,
+"Laag risico",
+"Ontslag met routinecontrole."
+],
+[
+1,
+3,
+"Gemiddeld risico",
+"Observeren of snel ambulante ritmebewaking regelen, samen beslissen."
+],
+[
+4,
+5,
+"Hoog risico",
+"Opnemen met ECG-bewaking en cardiologie."
+],
+[
+6,
+11,
+"Zeer hoog risico",
+"Opnemen met continue bewaking. Spoedconsult cardiologie."
+]
+],
+"note": "Alleen toepassen als op de SEH geen ernstige oorzaak is gevonden. Troponine alleen op klinische indicatie: niet bepaald, dan 0 punten. Hartziekte: coronair, kleplijden, cardiomyopathie, hartfalen of aritmie.",
+"ref": "Thiruganasambandamoorthy 2016, 2020"
+},
+{
+"id": "s25",
+"n": "Vereenvoudigde PESI",
+"cat": "pneumo",
+"use": "Bevestigde LE: vroege mortaliteit en thuisbehandeling",
+"items": [
+{
+"t": "Leeftijd > 80 jaar",
+"o": [
+[
+"Nee",
+0
+],
+[
+"Ja",
+1
+]
+]
+},
+{
+"t": "Maligniteit",
+"o": [
+[
+"Nee",
+0
+],
+[
+"Ja",
+1
+]
+]
+},
+{
+"t": "Chronisch hartfalen of chronische longziekte",
+"o": [
+[
+"Nee",
+0
+],
+[
+"Ja",
+1
+]
+]
+},
+{
+"t": "Hartfrequentie ≥ 110/min",
+"o": [
+[
+"Nee",
+0
+],
+[
+"Ja",
+1
+]
+]
+},
+{
+"t": "Systolische bloeddruk < 100 mmHg",
+"o": [
+[
+"Nee",
+0
+],
+[
+"Ja",
+1
+]
+]
+},
+{
+"t": "SpO2 < 90%",
+"o": [
+[
+"Nee",
+0
+],
+[
+"Ja",
+1
+]
+]
+}
+],
+"res": [
+[
+0,
+0,
+"Laag risico",
+"30-dagenmortaliteit circa 1%. Thuisbehandeling zonder rechterventrikeldisfunctie, zonder bloedingsrisico en met goede steun."
+],
+[
+1,
+6,
+"Geen laag risico",
+"30-dagenmortaliteit circa 11%. Opnemen. Troponine en beeldvorming van de rechterventrikel."
+]
+],
+"note": "Shock of aanhoudende hypotensie is hoogrisico-LE, ongeacht de score: beoordeel reperfusie.",
+"ref": "Jimenez 2010; ESC 2019"
+},
+{
+"id": "s26",
+"n": "TIMI-score voor UA/NSTEMI",
+"cat": "cardio",
+"use": "Risico bij acuut coronair syndroom zonder ST-elevatie",
+"items": [
+{
+"t": "Leeftijd ≥ 65 jaar",
+"o": [
+[
+"Nee",
+0
+],
+[
+"Ja",
+1
+]
+]
+},
+{
+"t": "≥ 3 coronaire risicofactoren",
+"o": [
+[
+"Nee",
+0
+],
+[
+"Ja",
+1
+]
+]
+},
+{
+"t": "Bekende coronaire stenose ≥ 50%",
+"o": [
+[
+"Nee",
+0
+],
+[
+"Ja",
+1
+]
+]
+},
+{
+"t": "Acetylsalicylzuur in de laatste 7 dagen",
+"o": [
+[
+"Nee",
+0
+],
+[
+"Ja",
+1
+]
+]
+},
+{
+"t": "≥ 2 angineuze episodes in de laatste 24 uur",
+"o": [
+[
+"Nee",
+0
+],
+[
+"Ja",
+1
+]
+]
+},
+{
+"t": "ST-deviatie ≥ 0,5 mm",
+"o": [
+[
+"Nee",
+0
+],
+[
+"Ja",
+1
+]
+]
+},
+{
+"t": "Verhoogde cardiale markers",
+"o": [
+[
+"Nee",
+0
+],
+[
+"Ja",
+1
+]
+]
+}
+],
+"res": [
+[
+0,
+2,
+"Laag risico",
+"Serieel ECG en troponine. Op zichzelf geen grond voor ontslag."
+],
+[
+3,
+4,
+"Intermediair risico",
+"Opnemen, antitrombotische behandeling, meestal voorkeur voor vroege invasieve strategie."
+],
+[
+5,
+7,
+"Hoog risico",
+"Opnemen op de hartbewaking. Vroege angiografie, binnen 24 uur."
+]
+],
+"note": "Events na 14 dagen: 0-1 punt 4,7%, 2 punten 8,3%, 3 punten 13,2%, 4 punten 19,9%, 5 punten 26,2%, 6-7 punten 40,9%. Instabiliteit of refractaire pijn: directe angiografie, ongeacht de score.",
+"ref": "Antman 2000"
+},
+{
+"id": "s27",
+"n": "Killip-classificatie",
+"cat": "cardio",
+"use": "Hartfalen bij myocardinfarct",
+"items": [
+{
+"t": "Klinische bevindingen",
+"o": [
+[
+"I: geen tekenen van hartfalen",
+1
+],
+[
+"II: crepitaties in de onderste longhelft, derde harttoon of verhoogde CVD",
+2
+],
+[
+"III: acuut longoedeem",
+3
+],
+[
+"IV: cardiogene shock",
+4
+]
+]
+}
+],
+"res": [
+[
+1,
+1,
+"Klasse I",
+"Standaardbehandeling infarct en reperfusie."
+],
+[
+2,
+2,
+"Klasse II",
+"Lisdiureticum bij overvulling. Vermijd vroege i.v. bètablokker."
+],
+[
+3,
+3,
+"Klasse III",
+"Non-invasieve beademing, nitraten als de bloeddruk het toelaat, diureticum. Spoedangiografie."
+],
+[
+4,
+4,
+"Klasse IV",
+"Spoedrevascularisatie, ongeacht de tijd sinds begin. Noradrenaline, echo, IC."
+]
+],
+"note": "Oorspronkelijke mortaliteit in 1967 was 6%, 17%, 38% en 81%. Nu veel lager, maar de volgorde geldt nog.",
+"ref": "Killip and Kimball 1967"
+},
+{
+"id": "s28",
+"n": "Child-Pugh",
+"cat": "gastro",
+"use": "Ernst van levercirrose",
+"items": [
+{
+"t": "Bilirubine in mg/dL [micromol/L]",
+"o": [
+[
+"< 2 [< 34]",
+1
+],
+[
+"2-3 [34-51]",
+2
+],
+[
+"> 3 [> 51]",
+3
+]
+]
+},
+{
+"t": "Albumine",
+"o": [
+[
+"> 3,5 g/dL",
+1
+],
+[
+"2,8-3,5 g/dL",
+2
+],
+[
+"< 2,8 g/dL",
+3
+]
+]
+},
+{
+"t": "INR",
+"o": [
+[
+"< 1.7",
+1
+],
+[
+"1.7-2.3",
+2
+],
+[
+"> 2.3",
+3
+]
+]
+},
+{
+"t": "Ascites",
+"o": [
+[
+"Geen",
+1
+],
+[
+"Licht of onder controle met medicatie",
+2
+],
+[
+"Matig tot ernstig of refractair",
+3
+]
+]
+},
+{
+"t": "Encefalopathie",
+"o": [
+[
+"Geen",
+1
+],
+[
+"Graad 1-2",
+2
+],
+[
+"Graad 3-4",
+3
+]
+]
+}
+],
+"res": [
+[
+5,
+6,
+"Klasse A",
+"Gecompenseerd. Gebruikelijke controle."
+],
+[
+7,
+9,
+"Klasse B",
+"Relevante functiestoornis. Pas middelen met levermetabolisme aan."
+],
+[
+10,
+15,
+"Klasse C",
+"Gedecompenseerd. Vermijd NSAID's en sedativa. Overleg met hepatologie en transplantatiecentrum."
+]
+],
+"note": "Bij varicesbloeding, klasse C (10-13) of klasse B > 7 met actieve bloeding bij endoscopie: overweeg vroege TIPS binnen 72 uur.",
+"ref": "Pugh 1973; Baveno VII 2022"
+},
+{
+"id": "s29",
+"n": "RASS",
+"cat": "shock",
+"use": "Sedatie en agitatie",
+"items": [
+{
+"t": "Observeer, spreek dan aan, stimuleer daarna",
+"o": [
+[
+"0: alert en kalm",
+0
+],
+[
+"+4: strijdlustig, gevaar voor personeel",
+4
+],
+[
+"+3: zeer geagiteerd, trekt aan lijnen en tubes",
+3
+],
+[
+"+2: geagiteerd, vecht tegen de beademing",
+2
+],
+[
+"+1: onrustig, angstig",
+1
+],
+[
+"-1: slaperig, oogcontact > 10 s op aanspreken",
+-1
+],
+[
+"-2: lichte sedatie, oogcontact < 10 s op aanspreken",
+-2
+],
+[
+"-3: beweegt of opent ogen op aanspreken, geen oogcontact",
+-3
+],
+[
+"-4: geen reactie op stem, beweegt op fysieke prikkel",
+-4
+],
+[
+"-5: geen enkele reactie",
+-5
+]
+]
+}
+],
+"res": [
+[
+-5,
+-3,
+"Diepe sedatie",
+"Sedatie verminderen tenzij diepe sedatie bedoeld is: spierverslapping, ernstig ARDS, status epilepticus, verhoogde intracraniële druk."
+],
+[
+-2,
+0,
+"Gebruikelijk streefdoel",
+"Lichte sedatie of kalm. Handhaven."
+],
+[
+1,
+1,
+"Onrustig",
+"Zoek pijn, hypoxemie, volle blaas, delier. Eerst analgesie."
+],
+[
+2,
+4,
+"Geagiteerd",
+"Bescherm luchtweg en personeel. Corrigeer hypoxemie, pijn en beademingsasynchronie, pas dan sedatie aan."
+]
+],
+"note": "Delier is niet te beoordelen bij -4 of -5.",
+"ref": "Sessler 2002; PADIS 2018"
+},
+{
+"id": "s30",
+"n": "4AT",
+"cat": "psiq",
+"use": "Delier in minder dan 2 minuten",
+"items": [
+{
+"t": "Alertheid",
+"o": [
+[
+"Normaal, of slaperig < 10 s na wekken en daarna normaal",
+0
+],
+[
+"Duidelijk afwijkend",
+4
+]
+]
+},
+{
+"t": "AMT4: leeftijd, geboortedatum, plaats, huidig jaar",
+"o": [
+[
+"Geen fouten",
+0
+],
+[
+"1 fout",
+1
+],
+[
+"2 of meer fouten of niet te testen",
+2
+]
+]
+},
+{
+"t": "Aandacht: maanden van het jaar achterstevoren",
+"o": [
+[
+"7 maanden of meer goed",
+0
+],
+[
+"Begint maar < 7 maanden, of weigert",
+1
+],
+[
+"Niet te testen: onwel, suf, onoplettend",
+2
+]
+]
+},
+{
+"t": "Acute verandering of wisselend beloop",
+"o": [
+[
+"Nee",
+0
+],
+[
+"Ja",
+4
+]
+]
+}
+],
+"res": [
+[
+0,
+0,
+"Delier onwaarschijnlijk",
+"Ernstige cognitieve stoornis ook onwaarschijnlijk. Herhalen bij onvolledige anamnese of verandering."
+],
+[
+1,
+3,
+"Mogelijke cognitieve stoornis",
+"Delier minder waarschijnlijk maar niet uitgesloten. Vraag de familie naar de uitgangssituatie."
+],
+[
+4,
+12,
+"Mogelijk delier",
+"Zoek nu de oorzaak: infectie, medicatie, urineretentie, pijn, hypoxemie, glucose, natrium, hoofdtrauma."
+]
+],
+"note": "Acute verandering: aanwijzing voor duidelijke verandering in alertheid, cognitie of mentaal functioneren in de laatste 2 weken, nog aanwezig in de laatste 24 uur.",
+"ref": "Bellelli 2014; SIGN 157 2019"
+},
+{
+"id": "s31",
+"n": "Shockindex",
+"cat": "shock",
+"use": "Verborgen hypovolemie bij trauma: pols gedeeld door systolische bloeddruk",
+"items": [
+{
+"t": "Pols gedeeld door systolische bloeddruk",
+"o": [
+[
+"< 0.6",
+0
+],
+[
+"0,6 tot < 1,0",
+1
+],
+[
+"1,0 tot < 1,4",
+2
+],
+[
+"≥ 1.4",
+3
+]
+]
+}
+],
+"res": [
+[
+0,
+0,
+"Geen shock",
+"Blijf herbeoordelen: de trend telt meer dan één waarde."
+],
+[
+1,
+1,
+"Lichte shock of normaal",
+"Waarden tot 0,7 zijn normaal in rust. Boven 0,9 actief naar een bloeding zoeken."
+],
+[
+2,
+2,
+"Matige shock",
+"Zoek en stop de bloeding. Bloedproducten klaar, tranexaminezuur bij < 3 uur na trauma."
+],
+[
+3,
+3,
+"Ernstige shock",
+"Activeer massaal transfusieprotocol en directe bloedingscontrole."
+]
+],
+"note": "De punten geven alleen de categorie aan. Voorbeeld: pols 110 en systolisch 100 = 1,1. Vals laag bij bètablokkers, pacemaker, hogere leeftijd of sporters. Bij fluxus postpartum is ≥ 0,9 al alarmerend.",
+"ref": "Mutschler 2013"
+},
+{
+"id": "s32",
+"n": "LRINEC",
+"cat": "infecto",
+"use": "Necrotiserende fasciitis: laboratoriumrisico",
+"items": [
+{
+"t": "CRP ≥ 150 mg/L",
+"o": [
+[
+"Nee",
+0
+],
+[
+"Ja",
+4
+]
+]
+},
+{
+"t": "Leukocyten per mm³",
+"o": [
+[
+"< 15,000",
+0
+],
+[
+"15,000-25,000",
+1
+],
+[
+"> 25,000",
+2
+]
+]
+},
+{
+"t": "Hemoglobine in g/dL",
+"o": [
+[
+"> 13.5",
+0
+],
+[
+"11.0-13.5",
+1
+],
+[
+"< 11.0",
+2
+]
+]
+},
+{
+"t": "Natrium < 135 mEq/L",
+"o": [
+[
+"Nee",
+0
+],
+[
+"Ja",
+2
+]
+]
+},
+{
+"t": "Creatinine > 1,6 mg/dL [141 micromol/L]",
+"o": [
+[
+"Nee",
+0
+],
+[
+"Ja",
+2
+]
+]
+},
+{
+"t": "Glucose > 180 mg/dL [10 mmol/L]",
+"o": [
+[
+"Nee",
+0
+],
+[
+"Ja",
+1
+]
+]
+}
+],
+"res": [
+[
+0,
+5,
+"Lage score",
+"Sluit het NIET uit. Bij disproportionele pijn toch de chirurg bellen."
+],
+[
+6,
+7,
+"Intermediair",
+"Sterke verdenking: nu consult chirurgie, breedspectrumantibiotica."
+],
+[
+8,
+13,
+"Hoog",
+"Zeer waarschijnlijk: chirurgische spoedexploratie, antibiotica inclusief clindamycine of linezolid."
+]
+],
+"note": "Lage sensitiviteit. De diagnose is klinisch en chirurgisch: stel exploratie nooit uit voor een score of beeldvorming.",
+"ref": "Wong 2004; WSES/SIS-E 2018"
+},
+{
+"id": "s33",
+"n": "LEMON",
+"cat": "shock",
+"use": "Moeilijke intubatie voorspellen",
+"items": [
+{
+"t": "Kijk: aangezichtstrauma",
+"o": [
+[
+"Nee",
+0
+],
+[
+"Ja",
+1
+]
+]
+},
+{
+"t": "Kijk: grote snijtanden",
+"o": [
+[
+"Nee",
+0
+],
+[
+"Ja",
+1
+]
+]
+},
+{
+"t": "Kijk: baard of snor",
+"o": [
+[
+"Nee",
+0
+],
+[
+"Ja",
+1
+]
+]
+},
+{
+"t": "Kijk: grote tong",
+"o": [
+[
+"Nee",
+0
+],
+[
+"Ja",
+1
+]
+]
+},
+{
+"t": "Meet: mondopening < 3 vingers",
+"o": [
+[
+"Nee",
+0
+],
+[
+"Ja",
+1
+]
+]
+},
+{
+"t": "Meet: kin tot hyoïd < 3 vingers",
+"o": [
+[
+"Nee",
+0
+],
+[
+"Ja",
+1
+]
+]
+},
+{
+"t": "Meet: hyoïd tot incisura thyroidea < 2 vingers",
+"o": [
+[
+"Nee",
+0
+],
+[
+"Ja",
+1
+]
+]
+},
+{
+"t": "Mallampati III of IV",
+"o": [
+[
+"Nee",
+0
+],
+[
+"Ja",
+1
+]
+]
+},
+{
+"t": "Obstructie: epiglottitis, abces, tumor, hematoom, stridor",
+"o": [
+[
+"Nee",
+0
+],
+[
+"Ja",
+1
+]
+]
+},
+{
+"t": "Verminderde nekmobiliteit of halskraag",
+"o": [
+[
+"Nee",
+0
+],
+[
+"Ja",
+1
+]
+]
+}
+],
+"res": [
+[
+0,
+0,
+"Geen voorspellers",
+"Moeilijke intubatie blijft mogelijk: altijd een plan B en een supraglottisch hulpmiddel klaar."
+],
+[
+1,
+10,
+"Mogelijk moeilijke luchtweg",
+"Meest ervaren intubator, videolaryngoscoop en bougie als eerste keus, optimale preoxygenatie, coniotomieset open. Overweeg wakkere techniek."
+]
+],
+"note": "Meer punten betekent moeilijker, maar er is geen gevalideerde afkapwaarde. Alleen obstructie is al genoeg om hulp te bellen.",
+"ref": "Reed 2005"
+},
+{
+"id": "s34",
+"n": "Centor-score, aangepast door McIsaac",
+"cat": "infecto",
+"use": "Keelpijn: wie testen op streptokokken",
+"items": [
+{
+"t": "Temperatuur > 38 °C",
+"o": [
+[
+"Nee",
+0
+],
+[
+"Ja",
+1
+]
+]
+},
+{
+"t": "Geen hoest",
+"o": [
+[
+"Nee",
+0
+],
+[
+"Ja",
+1
+]
+]
+},
+{
+"t": "Pijnlijke voorste halsklieren",
+"o": [
+[
+"Nee",
+0
+],
+[
+"Ja",
+1
+]
+]
+},
+{
+"t": "Gezwollen tonsillen of exsudaat",
+"o": [
+[
+"Nee",
+0
+],
+[
+"Ja",
+1
+]
+]
+},
+{
+"t": "Leeftijd",
+"o": [
+[
+"15-44 jaar",
+0
+],
+[
+"≥ 45 jaar",
+-1
+]
+]
+}
+],
+"res": [
+[
+-1,
+1,
+"Lage waarschijnlijkheid",
+"Geen test, geen antibioticum. Symptomatische behandeling."
+],
+[
+2,
+3,
+"Intermediair",
+"Sneltest of kweek. Antibioticum alleen bij positieve uitslag."
+],
+[
+4,
+4,
+"Hoge waarschijnlijkheid",
+"Testen en behandelen indien positief. Geen test beschikbaar: overweeg antibioticum."
+]
+],
+"note": "Sluit eerst gevaarlijke keelpijn uit: kwijlen, trismus, stridor, gesmoorde stem, halszwelling. Bij behandelen: penicilline V 500 mg oraal elke 12 uur gedurende 10 dagen.",
+"ref": "McIsaac 1998; IDSA 2012"
+},
+{
+"id": "s35",
+"n": "FOUR-score",
+"cat": "neuro",
+"use": "Coma, bruikbaar bij de geïntubeerde patiënt",
+"items": [
+{
+"t": "Oogreactie",
+"o": [
+[
+"Open of geopend, volgt of knippert op verzoek",
+4
+],
+[
+"Open maar volgt niet",
+3
+],
+[
+"Gesloten, opent op luide stem",
+2
+],
+[
+"Gesloten, opent op pijn",
+1
+],
+[
+"Blijft gesloten bij pijn",
+0
+]
+]
+},
+{
+"t": "Motorische reactie",
+"o": [
+[
+"Duim omhoog, vuist of V-teken",
+4
+],
+[
+"Lokaliseert pijn",
+3
+],
+[
+"Flexie op pijn",
+2
+],
+[
+"Extensie op pijn",
+1
+],
+[
+"Geen reactie of gegeneraliseerde myoclonische status",
+0
+]
+]
+},
+{
+"t": "Hersenstamreflexen",
+"o": [
+[
+"Pupil- en corneareflex aanwezig",
+4
+],
+[
+"Eén pupil wijd en lichtstijf",
+3
+],
+[
+"Pupil- of corneareflex afwezig",
+2
+],
+[
+"Pupil- en corneareflex afwezig",
+1
+],
+[
+"Pupil-, cornea- en hoestreflex afwezig",
+0
+]
+]
+},
+{
+"t": "Ademhaling",
+"o": [
+[
+"Niet geïntubeerd, regelmatig",
+4
+],
+[
+"Niet geïntubeerd, Cheyne-Stokes",
+3
+],
+[
+"Niet geïntubeerd, onregelmatig",
+2
+],
+[
+"Ademt boven de beademingsfrequentie",
+1
+],
+[
+"Ademt op de beademingsfrequentie of apneu",
+0
+]
+]
+}
+],
+"res": [
+[
+0,
+0,
+"Geen reacties",
+"Sluit sedatie, hypothermie, intoxicatie en spierverslapping uit. Overweeg dan formele hersendooddiagnostiek."
+],
+[
+1,
+8,
+"Ernstig gestoord",
+"Zeker de luchtweg, spoed-CT, behandel verhoogde intracraniële druk bij tekenen van inklemming."
+],
+[
+9,
+15,
+"Gestoord",
+"Zoek de oorzaak. Elk uur herhalen: een daling is een alarmsignaal."
+],
+[
+16,
+16,
+"Normaal",
+"Geen stoornis op deze schaal."
+]
+],
+"note": "De categorieën zijn beschrijvend: er is geen universele afkapwaarde. Hoe lager het totaal, hoe hoger de mortaliteit.",
+"ref": "Wijdicks 2005"
+},
+{
+"id": "s36",
+"n": "Revised Trauma Score (triage)",
+"cat": "trauma",
+"use": "Traumatriage bij eerste contact",
+"items": [
+{
+"t": "Glasgow Coma Scale (EMV)",
+"o": [
+[
+"13-15",
+4
+],
+[
+"9-12",
+3
+],
+[
+"6-8",
+2
+],
+[
+"4-5",
+1
+],
+[
+"3",
+0
+]
+]
+},
+{
+"t": "Systolische bloeddruk in mmHg",
+"o": [
+[
+"> 89",
+4
+],
+[
+"76-89",
+3
+],
+[
+"50-75",
+2
+],
+[
+"1-49",
+1
+],
+[
+"0",
+0
+]
+]
+},
+{
+"t": "Ademfrequentie per min",
+"o": [
+[
+"10-29",
+4
+],
+[
+"> 29",
+3
+],
+[
+"6-9",
+2
+],
+[
+"1-5",
+1
+],
+[
+"0",
+0
+]
+]
+}
+],
+"res": [
+[
+0,
+0,
+"Geen tekenen van leven",
+"Behandel als traumatische circulatiestilstand: eerst reversibele oorzaken, tenzij zinloos."
+],
+[
+1,
+10,
+"Kritiek",
+"Directe resuscitatie en traumateam. Overplaatsen naar een traumacentrum."
+],
+[
+11,
+11,
+"Spoed",
+"Beoordeling in traumacentrum of door traumateam."
+],
+[
+12,
+12,
+"Normale fysiologie",
+"Sluit ernstig letsel niet uit: weeg mechanisme, anatomie en leeftijd mee."
+]
+],
+"note": "Ongewogen triageversie (0-12), niet de gewogen versie voor overlevingsvoorspelling.",
+"ref": "Champion 1989"
+},
+{
+"id": "s37",
+"n": "Tokyo-ernst: acute cholecystitis",
+"cat": "cirugia",
+"use": "Ernstgraad zodra cholecystitis is vastgesteld",
+"items": [
+{
+"t": "Hypotensie met noodzaak tot dopamine ≥ 5 mcg/kg/min of noradrenaline in elke dosis (graad III)",
+"o": [
+[
+"Nee",
+0
+],
+[
+"Ja",
+10
+]
+]
+},
+{
+"t": "Verlaagd bewustzijn (graad III)",
+"o": [
+[
+"Nee",
+0
+],
+[
+"Ja",
+10
+]
+]
+},
+{
+"t": "PaO2/FiO2 < 300 (graad III)",
+"o": [
+[
+"Nee",
+0
+],
+[
+"Ja",
+10
+]
+]
+},
+{
+"t": "Oligurie of creatinine > 2,0 mg/dL [177 micromol/L] (graad III)",
+"o": [
+[
+"Nee",
+0
+],
+[
+"Ja",
+10
+]
+]
+},
+{
+"t": "INR > 1,5 (graad III)",
+"o": [
+[
+"Nee",
+0
+],
+[
+"Ja",
+10
+]
+]
+},
+{
+"t": "Trombocyten < 100.000/mm³ (graad III)",
+"o": [
+[
+"Nee",
+0
+],
+[
+"Ja",
+10
+]
+]
+},
+{
+"t": "Leukocyten > 18.000/mm³ (graad II)",
+"o": [
+[
+"Nee",
+0
+],
+[
+"Ja",
+1
+]
+]
+},
+{
+"t": "Palpabele pijnlijke massa rechtsboven (graad II)",
+"o": [
+[
+"Nee",
+0
+],
+[
+"Ja",
+1
+]
+]
+},
+{
+"t": "Klachten > 72 uur (graad II)",
+"o": [
+[
+"Nee",
+0
+],
+[
+"Ja",
+1
+]
+]
+},
+{
+"t": "Uitgesproken lokale ontsteking: gangreen, abces, gallige peritonitis, emfysemateus (graad II)",
+"o": [
+[
+"Nee",
+0
+],
+[
+"Ja",
+1
+]
+]
+}
+],
+"res": [
+[
+0,
+0,
+"Graad I: licht",
+"Antibiotica en vroege laparoscopische cholecystectomie."
+],
+[
+1,
+9,
+"Graad II: matig",
+"Antibiotica en vroege cholecystectomie in een ervaren centrum. Drainage als chirurgie niet mogelijk is."
+],
+[
+10,
+64,
+"Graad III: ernstig",
+"Orgaanondersteuning, IC, breedspectrumantibiotica. Spoeddrainage of -chirurgie afhankelijk van conditie."
+]
+],
+"note": "De punten zijn slechts een code: elke orgaandisfunctie = graad III, elk lokaal criterium zonder orgaandisfunctie = graad II.",
+"ref": "Tokyo Guidelines 2018"
+},
+{
+"id": "s38",
+"n": "MASCC",
+"cat": "infecto",
+"use": "Febriele neutropenie: laag of hoog risico",
+"items": [
+{
+"t": "Ernst van de klachten",
+"o": [
+[
+"Ernstige klachten of moribund",
+0
+],
+[
+"Matige klachten",
+3
+],
+[
+"Geen of lichte klachten",
+5
+]
+]
+},
+{
+"t": "Systolische bloeddruk boven 90 mmHg",
+"o": [
+[
+"Nee",
+0
+],
+[
+"Ja",
+5
+]
+]
+},
+{
+"t": "Geen COPD",
+"o": [
+[
+"Nee",
+0
+],
+[
+"Ja",
+4
+]
+]
+},
+{
+"t": "Solide tumor, of hematologische maligniteit zonder eerdere schimmelinfectie",
+"o": [
+[
+"Nee",
+0
+],
+[
+"Ja",
+4
+]
+]
+},
+{
+"t": "Geen dehydratie waarvoor i.v. vocht nodig is",
+"o": [
+[
+"Nee",
+0
+],
+[
+"Ja",
+3
+]
+]
+},
+{
+"t": "Was thuis toen de koorts begon",
+"o": [
+[
+"Nee",
+0
+],
+[
+"Ja",
+3
+]
+]
+},
+{
+"t": "Leeftijd < 60 jaar",
+"o": [
+[
+"Nee",
+0
+],
+[
+"Ja",
+2
+]
+]
+}
+],
+"res": [
+[
+0,
+20,
+"Hoog risico",
+"Opnemen. I.v. antipseudomonas-bètalactam binnen 60 min: wacht niet op uitslagen."
+],
+[
+21,
+26,
+"Laag risico",
+"Eerste dosis op de SEH, ≥ 4 uur observeren. Orale thuisbehandeling alleen indien stabiel, met steun, snelle toegang tot het ziekenhuis en akkoord van de oncoloog."
+]
+],
+"note": "Hier is Ja het gunstige antwoord. De score vervangt het klinisch oordeel niet: verwachte neutropenie > 7 dagen, acute leukemie, pneumonie of orgaandisfunctie is hoog risico, ongeacht het totaal.",
+"ref": "Klastersky 2000; ASCO/IDSA 2018"
+},
+{
+"id": "s39",
+"n": "Burch-Wartofsky-score",
+"cat": "endo",
+"use": "Kans op thyreotoxische storm",
+"items": [
+{
+"t": "Temperatuur",
+"o": [
+[
+"< 37,2 °C",
+0
+],
+[
+"37,2-37,7 °C",
+5
+],
+[
+"37,8-38,2 °C",
+10
+],
+[
+"38,3-38,8 °C",
+15
+],
+[
+"38,9-39,4 °C",
+20
+],
+[
+"39,5-39,9 °C",
+25
+],
+[
+"≥ 40 °C",
+30
+]
+]
+},
+{
+"t": "Centraal zenuwstelsel",
+"o": [
+[
+"Normaal",
+0
+],
+[
+"Licht: agitatie",
+10
+],
+[
+"Matig: delier, psychose, extreme lethargie",
+20
+],
+[
+"Ernstig: insult of coma",
+30
+]
+]
+},
+{
+"t": "Maag-darm en lever",
+"o": [
+[
+"Normaal",
+0
+],
+[
+"Diarree, misselijkheid, braken of buikpijn",
+10
+],
+[
+"Onverklaarde icterus",
+20
+]
+]
+},
+{
+"t": "Hartfrequentie per min",
+"o": [
+[
+"< 90",
+0
+],
+[
+"90-109",
+5
+],
+[
+"110-119",
+10
+],
+[
+"120-129",
+15
+],
+[
+"130-139",
+20
+],
+[
+"≥ 140",
+25
+]
+]
+},
+{
+"t": "Hartfalen",
+"o": [
+[
+"Geen",
+0
+],
+[
+"Licht: enkeloedeem",
+5
+],
+[
+"Matig: basale crepitaties beiderzijds",
+10
+],
+[
+"Ernstig: longoedeem",
+15
+]
+]
+},
+{
+"t": "Atriumfibrilleren",
+"o": [
+[
+"Nee",
+0
+],
+[
+"Ja",
+10
+]
+]
+},
+{
+"t": "Uitlokkende factor gevonden",
+"o": [
+[
+"Nee",
+0
+],
+[
+"Ja",
+10
+]
+]
+}
+],
+"res": [
+[
+0,
+24,
+"Storm onwaarschijnlijk",
+"Zoek een andere oorzaak. Behandel symptomatische thyreotoxicose wel."
+],
+[
+25,
+44,
+"Dreigende storm",
+"Opnemen en bewaken. Start behandeling bij hoge klinische verdenking."
+],
+[
+45,
+140,
+"Zeer verdacht voor storm",
+"Nu behandelen zonder op hormonen te wachten: bètablokker, thionamide, jodium ≥ 1 uur later, hydrocortison. IC."
+]
+],
+"note": "Sensitief maar niet specifiek: sepsis scoort ook hoog.",
+"ref": "Burch and Wartofsky 1993; ATA 2016"
+},
+{
+"id": "s40",
+"n": "KDIGO-stadium van acute nierschade",
+"cat": "renal",
+"use": "Ernst van acute nierschade",
+"items": [
+{
+"t": "Kies de slechtste: creatinine of urineproductie",
+"o": [
+[
+"Geen criterium aanwezig",
+0
+],
+[
+"Creatinine 1,5-1,9 maal uitgangswaarde, of stijging ≥ 0,3 mg/dL [26,5 micromol/L] in 48 uur, of urine < 0,5 ml/kg/h gedurende 6-12 uur",
+1
+],
+[
+"Creatinine 2,0-2,9 maal uitgangswaarde, of urine < 0,5 ml/kg/h gedurende ≥ 12 uur",
+2
+],
+[
+"Creatinine ≥ 3 maal uitgangswaarde of ≥ 4,0 mg/dL [353,6 micromol/L], of dialyse, of urine < 0,3 ml/kg/h gedurende ≥ 24 uur, of anurie ≥ 12 uur",
+3
+]
+]
+}
+],
+"res": [
+[
+0,
+0,
+"Geen acute nierschade",
+"Creatinine na 24-48 uur herhalen bij blootstelling of oligurie."
+],
+[
+1,
+1,
+"Stadium 1",
+"Zoek de oorzaak, corrigeer volume, stop nefrotoxische middelen, creatinine na 24 uur herhalen."
+],
+[
+2,
+2,
+"Stadium 2",
+"Idem plus opname, echo, urineproductie per uur, doseringen aanpassen."
+],
+[
+3,
+3,
+"Stadium 3",
+"Nu nefrologie. Controleer criteria voor spoeddialyse: kalium, acidose, overvulling, uremie."
+]
+],
+"note": "De stijging van 1,5 maal moet bekend of vermoedelijk in de laatste 7 dagen zijn ontstaan. Bij creatinine ≥ 4,0 mg/dL moet ook aan het criterium van acute stijging zijn voldaan.",
+"ref": "KDIGO 2012"
+}
+]

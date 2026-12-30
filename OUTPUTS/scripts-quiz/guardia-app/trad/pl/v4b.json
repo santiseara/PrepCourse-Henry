@@ -1,0 +1,2110 @@
+[
+{
+"id": "158",
+"sp": "cirugia",
+"t": "Ostry brzuch: czy chirurgiczny?",
+"s": "Silny ból brzucha < 7 dni: operacja czy nie",
+"sev": "high",
+"k": [
+[
+"Najpierw ból",
+"potem wymioty: chirurgiczny"
+],
+[
+"EKG",
+"przy każdym bólu nadbrzusza ≥ 40"
+],
+[
+"hCG",
+"u każdej kobiety w wieku rozrodczym"
+]
+],
+"ask": [
+"EKG, hCG, glikemia, mleczany",
+"Morfologia, kreatynina, próby wątrobowe, lipaza, mocz",
+"USG przyłóżkowe: aorta, wolny płyn, pęcherzyk",
+"TK z kontrastem i.v., jeśli > 65 lub wątpliwości"
+],
+"pearl": "Osoby starsze: miękki brzuch i prawidłowe leukocyty nie wykluczają katastrofy. Zrobić TK.",
+"steps": [
+{
+"h": "Chirurgiczny od razu",
+"d": [],
+"n": "Deskowaty brzuch, wstrząs z bólem, wolny gaz, tętniący guz, ból nieproporcjonalny, nieodprowadzalna przepuklina, skręt."
+},
+{
+"h": "Resuscytacja płynowa",
+"d": [
+"Płyn Ringera z mleczanami · 500 ml i.v. w 15 min, powtarzać według odpowiedzi"
+],
+"n": "Na czczo. Sonda żołądkowa przy wymiotach lub wzdęciu."
+},
+{
+"h": "Leczyć ból od razu",
+"d": [
+"Morfina · 0,05-0,1 mg/kg i.v. powoli",
+"Ondansetron · 4 mg i.v. w 2-5 min"
+],
+"n": "Nie zaciera rozpoznania."
+},
+{
+"h": "Zapalenie otrzewnej lub sepsa",
+"d": [
+"Piperacylina z tazobaktamem · 4,5 g i.v. w 100 ml soli fizj. w 30 min co 6 h"
+],
+"n": "Lub ceftriakson 2 g i.v. co 24 h z metronidazolem 500 mg i.v. co 8 h. We wstrząsie do 1 h."
+},
+{
+"h": "Niechirurgiczny, ale groźny",
+"d": [],
+"n": "Zawał ściany dolnej, kwasica ketonowa, zapalenie płuc u podstawy, zapalenie trzustki, przełom nadnerczowy, półpasiec."
+},
+{
+"h": "Niejasny i stabilny",
+"d": [],
+"n": "Obserwować, ten sam lekarz bada ponownie po 6-12 h."
+}
+],
+"warn": [
+"Rozpoznanie nieżytu żołądkowo-jelitowego bez biegunki",
+"Zaparcie jako rozpoznanie u osoby starszej",
+"Niezbadane pachwiny, jądra i blizny",
+"Czekanie na kreatyninę z TK przy podejrzeniu niedokrwienia lub tętniaka"
+],
+"call": [
+"Deskowaty brzuch, wolny gaz, wstrząs lub mleczany ≥ 4 mmol/l → chirurg od razu",
+"Brak chirurga lub TK i czerwone flagi → przekazać dzisiaj"
+],
+"out": [
+"Ból oceniony ponownie po analgezji",
+"Sprawdzono wrota przepuklin",
+"Powrót po 12-24 h przy wypisie bez rozpoznania"
+],
+"kw": [
+"ból brzucha",
+"zapalenie otrzewnej",
+"obrona mięśniowa",
+"objaw Blumberga",
+"brzuch chirurgiczny"
+],
+"ref": "WSES, ACEP, SSC 2021"
+},
+{
+"id": "159",
+"sp": "cirugia",
+"t": "Zapalenie wyrostka robaczkowego",
+"s": "Ból okołopępkowy, który przechodzi do prawego dołu biodrowego",
+"sev": "high",
+"k": [
+[
+"Alvarado ≥ 7",
+"prawdopodobne"
+],
+[
+"< 24 h",
+"operacja, jeśli niepowikłane"
+],
+[
+"Kamień kałowy",
+"same antybiotyki częściej zawodzą"
+]
+],
+"ask": [
+"Skala Alvarado lub AIR",
+"Morfologia, CRP, mocz, hCG",
+"Najpierw USG u młodych i w ciąży",
+"TK przy wątpliwościach, > 40 lat lub podejrzeniu ropnia"
+],
+"pearl": "W ciąży i u osób starszych ból może być gdzie indziej, a leukocyty mylące.",
+"steps": [
+{
+"h": "Przygotowanie",
+"d": [
+"Płyn Ringera z mleczanami · 500-1000 ml i.v. w 1 h",
+"Morfina · 0,05-0,1 mg/kg i.v. powoli",
+"Ondansetron · 4 mg i.v. w 2-5 min"
+],
+"n": "Na czczo."
+},
+{
+"h": "Antybiotyk od rozpoznania",
+"d": [
+"Ceftriakson · 2 g i.v. w 100 ml soli fizj. w 30 min co 24 h",
+"Metronidazol · 500 mg i.v. w 30 min co 8 h"
+],
+"n": "Ciężka alergia na beta-laktamy: cyprofloksacyna 400 mg i.v. w 60 min co 12 h z metronidazolem."
+},
+{
+"h": "Niepowikłane",
+"d": [],
+"n": "Appendektomia laparoskopowa do 24 h. Potem bez antybiotyków."
+},
+{
+"h": "Perforacja lub sepsa",
+"d": [
+"Piperacylina z tazobaktamem · 4,5 g i.v. w 100 ml soli fizj. w 30 min co 6 h"
+],
+"n": "Operacja od razu. 3-5 dni po opanowaniu źródła."
+},
+{
+"h": "Ropień, stabilny",
+"d": [],
+"n": "Drenaż przezskórny i antybiotyki; termin ustala chirurg."
+},
+{
+"h": "Wybrani: bez kamienia kałowego, woli bez operacji",
+"d": [
+"Potem Amoksycylina z klawulanianem · 875/125 mg p.o. co 12 h"
+],
+"n": "Po 1-3 dniach i.v., łącznie 7-10 dni. Ok. 30-40% wymaga operacji w ciągu kilku lat."
+}
+],
+"warn": [
+"Wykluczenie na podstawie prawidłowych leukocytów",
+"Zrzucanie ropomoczu na zakażenie układu moczowego: podrażniony moczowód",
+"Nagłe ustąpienie bólu: perforacja",
+"Wypis z wczesnym bólem bez kontroli po 12-24 h"
+],
+"call": [
+"Potwierdzone lub Alvarado ≥ 7 → chirurg",
+"Rozlane zapalenie otrzewnej lub sepsa → od razu sala operacyjna"
+],
+"out": [
+"Zapisano hCG",
+"Zapisano godzinę antybiotyku",
+"Zapisano ostatni posiłek"
+],
+"kw": [
+"ból w prawym dole biodrowym",
+"McBurney",
+"Rovsing",
+"wyrostek"
+],
+"ref": "WSES Jerusalem 2020, CODA 2020"
+},
+{
+"id": "160",
+"sp": "cirugia",
+"t": "Kolka żółciowa i ostre zapalenie pęcherzyka",
+"s": "Ból w prawym podżebrzu po posiłku",
+"sev": "high",
+"k": [
+[
+"< 6 h",
+"kolka; dłużej: zapalenie pęcherzyka"
+],
+[
+"Murphy",
+"najlepiej głowicą USG"
+],
+[
+"< 72 h",
+"optymalna cholecystektomia"
+]
+],
+"ask": [
+"USG: kamienie, ściana > 4 mm, płyn, drogi żółciowe",
+"Morfologia, CRP, bilirubina, próby wątrobowe, lipaza",
+"EKG w wieku ≥ 40",
+"hCG"
+],
+"pearl": "Żółtaczka nie pasuje do prostego zapalenia pęcherzyka: szukać kamicy przewodowej lub zapalenia dróg żółciowych.",
+"steps": [
+{
+"h": "Ból: najpierw NLPZ",
+"d": [
+"Ketorolak · 15-30 mg i.v. w 1 min",
+"lub Diklofenak · 75 mg i.m.",
+"W razie potrzeby: Morfina · 0,05-0,1 mg/kg i.v. powoli"
+],
+"n": "Unikać NLPZ w niewydolności nerek, chorobie wrzodowej lub przy leku przeciwkrzepliwym."
+},
+{
+"h": "Wymioty",
+"d": [
+"Ondansetron · 4 mg i.v. w 2-5 min"
+]
+},
+{
+"h": "Kolka: ból ustąpił, wyniki w normie, bez gorączki",
+"d": [],
+"n": "Wypis, dieta niskotłuszczowa, planowa operacja w ciągu tygodni."
+},
+{
+"h": "Zapalenie pęcherzyka: gorączka, Murphy lub CRP",
+"d": [
+"Ceftriakson · 2 g i.v. w 100 ml soli fizj. w 30 min co 24 h",
+"Metronidazol · 500 mg i.v. w 30 min co 8 h"
+],
+"n": "Na czczo, płyny. Metronidazol głównie w ciężkim przebiegu lub przy zespoleniu żółciowo-jelitowym."
+},
+{
+"h": "Sepsa lub zakażenie szpitalne",
+"d": [
+"Piperacylina z tazobaktamem · 4,5 g i.v. w 100 ml soli fizj. w 30 min co 6 h"
+]
+},
+{
+"h": "Opanowanie źródła",
+"d": [],
+"n": "Wczesna cholecystektomia laparoskopowa, ≤ 72 h i do 7-10 dni. Zbyt ciężki stan: drenaż przezskórny. Antybiotyki zakończyć ≤ 24 h po operacji."
+}
+],
+"warn": [
+"Ból nadbrzusza uznany za żółciowy bez EKG",
+"Chory na cukrzycę lub starszy: zgorzel z niewielkim bólem",
+"Wypis z gorączką lub bólem > 6 h",
+"Przeoczone zapalenie trzustki: zawsze zlecić lipazę"
+],
+"call": [
+"Zapalenie pęcherzyka → chirurg dzisiaj",
+"Niewydolność narządowa, gaz w ścianie lub perforacja → operacja od razu i OIT"
+],
+"out": [
+"Bez bólu i toleruje płyny",
+"Bilirubina w normie",
+"Termin operacji przy kolce"
+],
+"kw": [
+"kamienie żółciowe",
+"objaw Murphy’ego",
+"tłuste jedzenie",
+"pęcherzyk żółciowy"
+],
+"ref": "Tokyo Guidelines 2018, WSES 2020"
+},
+{
+"id": "161",
+"sp": "cirugia",
+"t": "Ostre zapalenie dróg żółciowych",
+"s": "Gorączka, żółtaczka i ból w prawym podżebrzu",
+"sev": "max",
+"k": [
+[
+"Charcot",
+"pełna u ok. 1 na 4"
+],
+[
+"< 24 h",
+"drenaż przy niewydolności narządowej"
+],
+[
+"< 48 h",
+"drenaż w postaci umiarkowanej"
+]
+],
+"ask": [
+"Posiewy krwi ×2 przed antybiotykiem",
+"Bilirubina, ALP, GGTP, AST, ALT, lipaza",
+"INR, płytki, kreatynina, mleczany",
+"USG; TK lub MRCP, jeśli niejasny obraz dróg żółciowych"
+],
+"pearl": "Antybiotyki dają kilka godzin. Leczeniem jest drenaż dróg żółciowych.",
+"steps": [
+{
+"h": "Antybiotyk do 1 h",
+"d": [
+"Piperacylina z tazobaktamem · 4,5 g i.v. w 100 ml soli fizj. w 30 min co 6 h"
+],
+"n": "Łagodne do umiarkowanego: ceftriakson 2 g i.v. co 24 h z metronidazolem 500 mg i.v. co 8 h."
+},
+{
+"h": "Zakażenie szpitalne, stent lub bakterie oporne",
+"d": [
+"Meropenem · 1 g i.v. w 100 ml soli fizj. w 30 min co 8 h"
+],
+"n": "W ciężkim przebiegu dodać wankomycynę według lokalnego protokołu."
+},
+{
+"h": "Hipotensja lub mleczany ≥ 4 mmol/l",
+"d": [
+"Płyn Ringera z mleczanami · 30 ml/kg i.v. w 3 h",
+"Noradrenalina · 0,05-0,5 mcg/kg/min i.v."
+],
+"n": "MAP ≥ 65 mmHg. Noradrenalina: 8 mg w 250 ml 5% glukozy (32 mcg/ml)."
+},
+{
+"h": "Wydłużone INR",
+"d": [
+"Witamina K · 10 mg i.v. w 100 ml soli fizj. w 30 min"
+],
+"n": "Wyrównuje niedobór z cholestazy przed ECPW."
+},
+{
+"h": "Drenaż",
+"d": [],
+"n": "ECPW. Niewydolność narządowa: zaraz po stabilizacji, < 24 h. Umiarkowane: 24-48 h. Brak ECPW: drenaż przezskórny."
+},
+{
+"h": "Po drenażu",
+"d": [],
+"n": "Antybiotyk jeszcze 4-7 dni. Przy kamicy cholecystektomia podczas tego samego pobytu."
+}
+],
+"warn": [
+"Czekanie na żółtaczkę: może jej nie być",
+"Prawidłowe USG uznane za wykluczenie",
+"Odkładanie drenażu, bo gorączka spadła",
+"Gentamycyna przy żółtaczce i hipotensji: niewydolność nerek"
+],
+"call": [
+"Wstrząs, splątanie, kreatynina > 2 mg/dl (177 mcmol/l), płytki < 100 000 → OIT i ECPW od razu",
+"Brak ECPW na miejscu → przekazać dzisiaj"
+],
+"out": [
+"Posiewy pobrano przed antybiotykiem",
+"Mleczany powtórzono po 2 h",
+"Diureza ≥ 0,5 ml/kg/h"
+],
+"kw": [
+"triada Charcota",
+"Reynolds",
+"kamica przewodowa",
+"żółtaczka",
+"sepsa żółciowa"
+],
+"ref": "Tokyo Guidelines 2018, ESGE 2019, SSC 2021"
+},
+{
+"id": "162",
+"sp": "cirugia",
+"t": "Niedrożność jelit",
+"s": "Wymioty, wzdęcie, ból kolkowy, brak gazów i stolca",
+"sev": "high",
+"k": [
+[
+"> 3 cm",
+"średnica jelita cienkiego"
+],
+[
+"≥ 12 cm",
+"kątnica: ryzyko perforacji"
+],
+[
+"100 ml",
+"kontrast wodny przez sondę"
+]
+],
+"ask": [
+"TK z kontrastem i.v.: poziom, przyczyna, niedokrwienie",
+"Mleczany, morfologia, kreatynina, K⁺",
+"Pachwiny, blizny, badanie per rectum",
+"EKG przy nieprawidłowym K⁺"
+],
+"pearl": "Bez przebytej operacji i bez przepukliny: to nie zrosty. Szukać guza.",
+"steps": [
+{
+"h": "Odbarczyć",
+"d": [],
+"n": "Na czczo, sonda żołądkowa na ssanie lub swobodny odpływ, cewnik moczowy."
+},
+{
+"h": "Wyrównać straty",
+"d": [
+"Płyn Ringera z mleczanami · 1000 ml i.v. w 1 h, potem według diurezy"
+],
+"n": "Wolniej w niewydolności serca. Uzupełniać straty z sondy."
+},
+{
+"h": "K⁺ < 3,5 mEq/l i oddaje mocz",
+"d": [
+"Chlorek potasu · 20-40 mEq w 1 l soli fizj. i.v., maks. 10 mEq/h"
+],
+"n": "Żyła obwodowa."
+},
+{
+"h": "Ból i nudności",
+"d": [
+"Morfina · 0,05-0,1 mg/kg i.v. powoli",
+"Ondansetron · 4 mg i.v. w 2-5 min"
+]
+},
+{
+"h": "Zrosty bez niedokrwienia",
+"d": [
+"Kontrast wodny · 100 ml przez sondę żołądkową"
+],
+"n": "Po 2 h odbarczania; zacisnąć na 2-4 h. RTG po 8-24 h: kontrast w okrężnicy zapowiada ustąpienie. Granica 72 h."
+},
+{
+"h": "Niedokrwienie, perforacja lub gorączka",
+"d": [
+"Piperacylina z tazobaktamem · 4,5 g i.v. w 100 ml soli fizj. w 30 min co 6 h"
+],
+"n": "Operacja od razu. Skręt esicy bez zapalenia otrzewnej: odbarczenie endoskopowe."
+}
+],
+"warn": [
+"Metoklopramid w całkowitej niedrożności: perforacja",
+"Baryt doustnie",
+"Opioid i do domu z „zaparciem” u osoby starszej",
+"Niezbadana przepuklina udowa"
+],
+"call": [
+"Ciągły ból, objawy otrzewnowe, rosnące mleczany lub pętla zamknięta → chirurg od razu",
+"Niedrożność jelita grubego lub kątnica ≥ 12 cm → chirurg od razu"
+],
+"out": [
+"Położenie sondy i ilość treści",
+"Diureza ≥ 0,5 ml/kg/h",
+"Mleczany i badanie co 4-6 h",
+"K⁺ wyrównany"
+],
+"kw": [
+"niedrożność porażenna",
+"zrosty",
+"przepuklina",
+"skręt jelita",
+"wzdęty brzuch"
+],
+"ref": "WSES Bologna 2017"
+},
+{
+"id": "163",
+"sp": "cirugia",
+"t": "Perforacja przewodu pokarmowego",
+"s": "Nagły gwałtowny ból z deskowatym brzuchem",
+"sev": "max",
+"k": [
+[
+"Nagły",
+"pacjent pamięta minutę"
+],
+[
+"Wolny gaz",
+"niewidoczny nawet w 1 na 3 RTG"
+],
+[
+"Każda godzina",
+"zwłoki zwiększa śmiertelność"
+]
+],
+"ask": [
+"RTG klatki na stojąco; TK, jeśli ujemne lub wątpliwe",
+"Mleczany, gazometria, kreatynina, próba krzyżowa",
+"EKG i lipaza",
+"NLPZ, steroidy, niedawna endoskopia?"
+],
+"pearl": "U osób starszych i na steroidach perforacja jest cicha: mały ból, brzuch nie deskowaty, tylko splątanie lub tachykardia.",
+"steps": [
+{
+"h": "Resuscytacja płynowa",
+"d": [
+"Płyn Ringera z mleczanami · 500-1000 ml i.v. w 30 min, do 30 ml/kg"
+],
+"n": "Na czczo, sonda żołądkowa, cewnik moczowy."
+},
+{
+"h": "Antybiotyk do 1 h",
+"d": [
+"Piperacylina z tazobaktamem · 4,5 g i.v. w 100 ml soli fizj. w 30 min co 6 h"
+],
+"n": "Alternatywa: ceftriakson 2 g i.v. co 24 h z metronidazolem 500 mg i.v. co 8 h."
+},
+{
+"h": "Podejrzenie wrzodu",
+"d": [
+"Pantoprazol · 80 mg i.v. w 100 ml soli fizj. w 15-30 min",
+"Potem pantoprazol · 40 mg i.v. co 12 h"
+],
+"n": "Później badanie w kierunku Helicobacter pylori."
+},
+{
+"h": "Ból",
+"d": [
+"Morfina · 0,05-0,1 mg/kg i.v. powoli",
+"lub Fentanyl · 0,5-1 mcg/kg i.v. przy hipotensji"
+]
+},
+{
+"h": "MAP < 65 mmHg po płynach",
+"d": [
+"Noradrenalina · 0,05-0,5 mcg/kg/min i.v."
+],
+"n": "Noradrenalina: 8 mg w 250 ml 5% glukozy (32 mcg/ml). Nie opóźniać operacji, żeby poprawić wyniki."
+},
+{
+"h": "Zamknąć",
+"d": [],
+"n": "Sala operacyjna, gdy tylko trwa resuscytacja, do 6 h; we wstrząsie natychmiast."
+}
+],
+"warn": [
+"Wykluczanie na podstawie prawidłowego RTG",
+"Baryt lub endoskopia przy podejrzeniu",
+"Ketorolak na ból: NLPZ przy wrzodzie",
+"Empiryczny lek przeciwgrzybiczy dla wszystkich: tylko w stanie krytycznym lub immunosupresji"
+],
+"call": [
+"Każdy wolny gaz lub deskowaty brzuch → chirurg od razu",
+"Wstrząs → chirurg, anestezjolog i OIT razem"
+],
+"out": [
+"Zapisano godzinę antybiotyku",
+"Mleczany po 2 h",
+"Dostępna krew po próbie krzyżowej"
+],
+"kw": [
+"pęknięty wrzód",
+"odma otrzewnowa",
+"deskowaty brzuch",
+"wolny gaz"
+],
+"ref": "WSES 2020 perforated peptic ulcer, SSC 2021"
+},
+{
+"id": "164",
+"sp": "cirugia",
+"t": "Ostre niedokrwienie krezki",
+"s": "Silny ból przy miękkim brzuchu, migotanie przedsionków lub choroba naczyń",
+"sev": "max",
+"k": [
+[
+"Ból >> badanie",
+"nieproporcjonalny"
+],
+[
+"Angio-TK",
+"od razu, nawet w niewydolności nerek"
+],
+[
+"< 6 h",
+"przed martwicą jelita"
+]
+],
+"ask": [
+"Angio-TK, faza tętnicza i żylna, bez kontrastu doustnego",
+"Mleczany: prawidłowe nie wykluczają",
+"Gazometria, kreatynina, INR, próba krzyżowa",
+"EKG: migotanie przedsionków, zawał"
+],
+"pearl": "Ból tak silny, że morfina nie pomaga, u pacjenta z arytmią to zator, dopóki TK nie wykaże inaczej.",
+"steps": [
+{
+"h": "Resuscytacja płynowa",
+"d": [
+"Płyn Ringera z mleczanami · 500-1000 ml i.v. w 30 min, powtarzać według odpowiedzi"
+],
+"n": "Tlen, na czczo, sonda żołądkowa."
+},
+{
+"h": "Lek przeciwkrzepliwy od rozpoznania",
+"d": [
+"Heparyna · 80 j./kg i.v. w bolusie, maks. 5000 j.",
+"Potem heparyna · 18 j./kg/h i.v."
+],
+"n": "25 000 j. w 250 ml soli fizj. (100 j./ml). APTT 1,5-2,5 razy kontrola po 6 h. Nie przy czynnym krwawieniu."
+},
+{
+"h": "Antybiotyk",
+"d": [
+"Piperacylina z tazobaktamem · 4,5 g i.v. w 100 ml soli fizj. w 30 min co 6 h"
+],
+"n": "Translokacja bakterii."
+},
+{
+"h": "Ból",
+"d": [
+"Fentanyl · 0,5-1 mcg/kg i.v. co 10-15 min"
+]
+},
+{
+"h": "Reperfuzja",
+"d": [],
+"n": "Zator lub zakrzepica: wewnątrznaczyniowo, jeśli bez zapalenia otrzewnej. Zapalenie otrzewnej: laparotomia. Żylne: najpierw heparyna."
+},
+{
+"h": "Wstrząs się utrzymuje",
+"d": [
+"Noradrenalina · najmniejsza skuteczna dawka, od 0,05 mcg/kg/min i.v."
+],
+"n": "Noradrenalina: 8 mg w 250 ml 5% glukozy (32 mcg/ml). Najpierw płyny; w miarę możliwości unikać wazopresyny."
+}
+],
+"warn": [
+"Czekanie na wzrost mleczanów: to już martwica",
+"Czekanie na kreatyninę przed TK",
+"Digoksyna lub duże dawki leków obkurczających naczynia: nasilają niedokrwienie",
+"Rozpoznanie nieżytu żołądkowo-jelitowego z powodu wczesnej biegunki"
+],
+"call": [
+"Każde podejrzenie → chirurg naczyniowy i ogólny razem ze zleceniem TK",
+"Brak chirurgii naczyniowej → przekazać na heparynie"
+],
+"out": [
+"Czas do TK < 1 h",
+"Mleczany co 2-4 h",
+"APTT po 6 h"
+],
+"kw": [
+"niedokrwienie jelit",
+"zator tętnicy krezkowej",
+"migotanie przedsionków",
+"ból po jedzeniu"
+],
+"ref": "WSES 2022, ESVS 2017"
+},
+{
+"id": "165",
+"sp": "cirugia",
+"t": "Pęknięty tętniak aorty brzusznej",
+"s": "Ból brzucha lub pleców, hipotensja, tętniący guz",
+"sev": "max",
+"k": [
+[
+"SBP 70-90",
+"jeśli przytomny i mówi"
+],
+[
+"USG",
+"aorta > 3 cm, przy łóżku"
+],
+[
+"> 50 lat",
+"pierwsza kolka nerkowa: USG aorty"
+]
+],
+"ask": [
+"USG przyłóżkowe: 1 minuta",
+"Angio-TK tylko, jeśli nie opóźnia operacji",
+"Próba krzyżowa 6-10 jednostek, INR, gazometria",
+"EKG"
+],
+"pearl": "USG pokazuje tętniaka, nie wyciek. Tętniak i wstrząs to pęknięcie.",
+"steps": [
+{
+"h": "Najpierw dzwonić",
+"d": [],
+"n": "Chirurg naczyniowy, anestezjolog, sala operacyjna i bank krwi jednocześnie."
+},
+{
+"h": "Permisywna hipotensja",
+"d": [],
+"n": "Dwa wkłucia 14-16G. Bez płynów, jeśli przytomny z SBP ≥ 70 mmHg."
+},
+{
+"h": "Nieprzytomny lub SBP < 70 mmHg",
+"d": [
+"KKCz i osocze · 1:1, ogrzane, i.v."
+],
+"n": "Masywne przetoczenie. Brak krwi: bolusy krystaloidu po 250 ml."
+},
+{
+"h": "Ból",
+"d": [
+"Fentanyl · 25-50 mcg i.v. co 5-10 min"
+],
+"n": "Unikać wahań ciśnienia w obie strony."
+},
+{
+"h": "Na leku przeciwkrzepliwym",
+"d": [
+"Warfaryna: 4F-PCC · 25-50 j./kg i.v. z witaminą K 10 mg i.v. w 30 min"
+],
+"n": "DOAC: patrz karta odwracania."
+},
+{
+"h": "Naprawa",
+"d": [],
+"n": "Najlepiej wewnątrznaczyniowo, jeśli pozwala anatomia; jeśli nie, otwarcie. Intubować dopiero na stole operacyjnym, po umyciu i obłożeniu pola."
+}
+],
+"warn": [
+"Podnoszenie SBP do normy: przerywa tamponadę",
+"Intubacja na SOR: zapaść przy indukcji",
+"Rozpoznanie kolki nerkowej u starszego palacza bez USG",
+"Wysyłanie niestabilnego pacjenta na TK"
+],
+"call": [
+"Wszyscy → chirurg naczyniowy od razu",
+"Brak chirurgii naczyniowej → przekazać natychmiast, nie czekać na TK ani wyniki"
+],
+"out": [
+"Zapisano godzinę wezwania chirurga",
+"Krew jedzie z pacjentem",
+"Stan świadomości co 5 min",
+"Omówiono z rodziną wolę pacjenta i rokowanie"
+],
+"kw": [
+"AAA",
+"pęknięty tętniak",
+"ból pleców i wstrząs",
+"omdlenie"
+],
+"ref": "ESVS 2024, SVS 2018, NICE NG156"
+},
+{
+"id": "166",
+"sp": "cirugia",
+"t": "Ostre zapalenie uchyłków",
+"s": "Ból w lewym dole biodrowym, gorączka, wysokie CRP",
+"sev": "mod",
+"k": [
+[
+"Bez antybiotyku",
+"łagodne, zdrowy, potwierdzone w TK"
+],
+[
+"≥ 3-4 cm",
+"ropień: drenaż"
+],
+[
+"6-8 tygodni",
+"kolonoskopia, jeśli nie była niedawno"
+]
+],
+"ask": [
+"TK z kontrastem i.v.: potwierdza i ocenia stopień",
+"Morfologia, CRP, kreatynina",
+"Mocz, hCG",
+"Immunosupresja, steroidy, przeszczep?"
+],
+"pearl": "CRP > 140 mg/l lub immunosupresja: do czasu TK traktować jako powikłane.",
+"steps": [
+{
+"h": "Niepowikłane, zdrowy, toleruje płyny",
+"d": [
+"Paracetamol · 1 g p.o. co 6-8 h, maks. 4 g/dobę"
+],
+"n": "Dom, dieta płynna i stopniowo rozszerzać. Bez antybiotyku. Kontrola po 48-72 h."
+},
+{
+"h": "Niepowikłane z ryzykiem",
+"d": [
+"Amoksycylina z klawulanianem · 875/125 mg p.o. co 12 h przez 4-7 dni"
+],
+"n": "Zespół kruchości, immunosupresja (10-14 dni), wymioty, CRP > 140 mg/l lub objawy > 5 dni. Alergia: cyprofloksacyna 500 mg co 12 h z metronidazolem 500 mg co 8 h."
+},
+{
+"h": "Przyjęty lub mały ropień",
+"d": [
+"Ceftriakson · 2 g i.v. w 100 ml soli fizj. w 30 min co 24 h",
+"Metronidazol · 500 mg i.v. w 30 min co 8 h"
+],
+"n": "Płyny, odciążenie jelit."
+},
+{
+"h": "Ropień ≥ 3-4 cm",
+"d": [],
+"n": "Drenaż przezskórny i antybiotyk i.v., 4 dni po drenażu."
+},
+{
+"h": "Zapalenie otrzewnej, wolny gaz lub sepsa",
+"d": [
+"Piperacylina z tazobaktamem · 4,5 g i.v. w 100 ml soli fizj. w 30 min co 6 h"
+],
+"n": "Operacja od razu. We wstrząsie płyny 30 ml/kg."
+}
+],
+"warn": [
+"NLPZ lub opioidy w domu: więcej perforacji",
+"Kolonoskopia w ostrej fazie",
+"Rozpoznanie bez TK przy pierwszym epizodzie",
+"Wykluczenie, bo ból jest po prawej: kątnica lub długa esica"
+],
+"call": [
+"Zapalenie otrzewnej lub odległy wolny gaz → chirurg od razu",
+"Ropień, niedrożność lub przetoka → chirurg dzisiaj"
+],
+"out": [
+"Toleruje płyny",
+"Ból opanowany bez opioidów",
+"Powrót przy gorączce, silniejszym bólu lub wymiotach",
+"Zlecono kolonoskopię"
+],
+"kw": [
+"ból w lewym dole biodrowym",
+"esica",
+"okrężnica",
+"ropień",
+"Hinchey"
+],
+"ref": "AGA 2021, WSES 2020, ASCRS 2020"
+},
+{
+"id": "167",
+"sp": "cirugia",
+"t": "Skręt jądra",
+"s": "Nagły ból jądra, każdy wiek, szczyt 12-18 lat",
+"sev": "max",
+"k": [
+[
+"< 6 h",
+"ponad 90% uratowanych"
+],
+[
+"TWIST ≥ 5",
+"od razu operacja"
+],
+[
+"Otwieranie książki",
+"kierunek ręcznej derotacji"
+]
+],
+"ask": [
+"TWIST: obrzęk 2, twarde 2, brak odruchu nosidłowego 1, nudności 1, wysokie położenie 1",
+"Doppler tylko przy TWIST 3-4 i bez opóźnienia",
+"Badanie ogólne moczu",
+"Dokładna godzina początku"
+],
+"pearl": "Ból podbrzusza u chłopca: zawsze rozebrać i zbadać jądra.",
+"steps": [
+{
+"h": "Najpierw wezwać urologa",
+"d": [],
+"n": "Silne podejrzenie: sala operacyjna bez USG. Na czczo."
+},
+{
+"h": "Ból i wymioty",
+"d": [
+"Morfina · 0,05-0,1 mg/kg i.v. powoli",
+"Ondansetron · 4 mg i.v. w 2-5 min"
+]
+},
+{
+"h": "Operacja niemożliwa w ciągu minut: derotacja",
+"d": [],
+"n": "Obracać na zewnątrz jak otwieranie książki, 1-3 półobroty. Sukces: nagła ulga, jądro opada. Jeśli ból rośnie, w drugą stronę."
+},
+{
+"h": "Po derotacji",
+"d": [],
+"n": "Operacja i tak tego samego dnia: resztkowy skręt i umocowanie obu stron."
+},
+{
+"h": "TWIST 0-2 i prawidłowy Doppler",
+"d": [
+"Ibuprofen · 400 mg p.o. co 8 h"
+],
+"n": "Rozważyć skręt przyczepka lub zapalenie najądrza: patrz karty urologiczne. Kontrola po 24 h."
+}
+],
+"warn": [
+"Czekanie na Dopplera przy jasnym obrazie",
+"Prawidłowy Doppler uznany za wykluczenie skrętu przerywanego lub częściowego",
+"Rozpoznanie zapalenia najądrza u nastolatka bez objawów z dróg moczowych",
+"Rezygnacja po 6 h: eksplorować do 24 h lub dłużej"
+],
+"call": [
+"Każde podejrzenie → urolog lub chirurg od razu",
+"Brak chirurga przez 1-2 h → derotacja i przekazanie"
+],
+"out": [
+"Zapisano godzinę początku i wezwania",
+"Zapisano odruch nosidłowy",
+"Zgoda: możliwa orchidektomia",
+"Przy wypisie: natychmiast wrócić, jeśli ból nawróci"
+],
+"kw": [
+"ból moszny",
+"ostra moszna",
+"jądro",
+"skala TWIST"
+],
+"ref": "EAU 2024, AUA"
+},
+{
+"id": "168",
+"sp": "gine",
+"t": "Ciąża pozamaciczna",
+"s": "Dodatnie hCG z bólem, krwawieniem lub omdleniem",
+"sev": "max",
+"k": [
+[
+"hCG + wolny płyn",
+"sala operacyjna"
+],
+[
+"50 mg/m² i.m.",
+"metotreksat, jeśli stabilna"
+],
+[
+"Brak pęcherzyka",
+"pozamaciczna, dopóki nie zlokalizowano"
+]
+],
+"ask": [
+"USG przezpochwowe, niezależnie od wartości hCG",
+"hCG ilościowo, powtórzyć po 48 h",
+"Grupa krwi i Rh, próba krzyżowa, morfologia",
+"Kreatynina, próby wątrobowe przed metotreksatem"
+],
+"pearl": "Niskie hCG nie wyklucza pęknięcia. Ból barku lub omdlenie to krew w jamie otrzewnej.",
+"steps": [
+{
+"h": "Niestabilna",
+"d": [
+"KKCz 0 Rh ujemny · i.v., szybko",
+"Kwas traneksamowy · 1 g i.v. w 100 ml soli fizj. w 10 min"
+],
+"n": "Dwa grube wkłucia, FAST, ginekolog przy łóżku, operacja. Do tego czasu SBP 80-90 mmHg."
+},
+{
+"h": "Stabilna, potwierdzona, niepęknięta",
+"d": [
+"Metotreksat · 50 mg/m² i.m., jednorazowo"
+],
+"n": "Tylko bez czynności serca, guz < 3,5-4 cm, hCG < 5000 j.m./l, wyniki w normie i pewna kontrola."
+},
+{
+"h": "Po metotreksacie",
+"d": [],
+"n": "hCG w dniach 4 i 7: musi spaść o ≥ 15%. Jeśli nie, druga dawka lub operacja. Potem co tydzień do ujemnego."
+},
+{
+"h": "Nie kwalifikuje się lub odmawia",
+"d": [],
+"n": "Laparoskopia."
+},
+{
+"h": "Nieznana lokalizacja, stabilna",
+"d": [],
+"n": "hCG i USG za 48 h. Nigdy metotreksat na podstawie jednej wartości."
+},
+{
+"h": "RhD ujemna",
+"d": [
+"Immunoglobulina anty-D · 50 mcg (250 j.m.) i.m. do 72 h"
+],
+"n": "300 mcg, jeśli to jedyna fiolka. < 12 tygodni według lokalnego protokołu."
+}
+],
+"warn": [
+"Wypis z bólem i dodatnim hCG bez USG",
+"Metotreksat przy możliwej żywej ciąży wewnątrzmacicznej",
+"NLPZ, alkohol lub kwas foliowy z metotreksatem",
+"Pominięcie ciąży heterotopowej po IVF"
+],
+"call": [
+"Wolny płyn, objawy otrzewnowe, SBP < 100 lub omdlenie → ginekolog i sala operacyjna",
+"Brak możliwości operacji na miejscu → przekazać z krwią"
+],
+"out": [
+"Zapisano Rh",
+"Wizyta za 48 h z datą",
+"Powrót przy bólu, omdleniu lub bólu barku",
+"Antykoncepcja 3 miesiące po metotreksacie"
+],
+"kw": [
+"ciąża jajowodowa",
+"ból barku",
+"krwawienie z dróg rodnych",
+"ciąża o nieznanej lokalizacji"
+],
+"ref": "ACOG PB 193 2018, NICE NG126, RCOG GTG 21"
+},
+{
+"id": "169",
+"sp": "gine",
+"t": "Krwawienie w pierwszej połowie ciąży",
+"s": "Krwawienie z dróg rodnych przed 20 tygodniem",
+"sev": "high",
+"k": [
+[
+"Pozamaciczna",
+"wykluczyć w pierwszej kolejności"
+],
+[
+"CRL ≥ 7 mm",
+"bez czynności serca: ciąża obumarła"
+],
+[
+"Pęcherzyk ≥ 25 mm",
+"bez zarodka: ciąża nieżywotna"
+]
+],
+"ask": [
+"USG przezpochwowe",
+"hCG, jeśli nie widać ciąży wewnątrzmacicznej",
+"Morfologia, grupa krwi i Rh",
+"Wziernik: szyjka otwarta, tkanki, ilość krwi"
+],
+"pearl": "Hipotensja z bradykardią: tkanki w szyjce. Usunąć je.",
+"steps": [
+{
+"h": "Wstrząs lub obfite krwawienie",
+"d": [
+"Płyn Ringera z mleczanami · 500 ml i.v. szybko, potem krew",
+"Kwas traneksamowy · 1 g i.v. w 100 ml soli fizj. w 10 min"
+],
+"n": "Usunąć tkanki z ujścia szyjki. Pilna aspiracja."
+},
+{
+"h": "Zagrażające: szyjka zamknięta, czynność serca",
+"d": [
+"Po przebytym poronieniu: Progesteron · 400 mg dopochwowo co 12 h"
+],
+"n": "Do 16 tygodnia. Bez leżenia w łóżku. USG za 1-2 tygodnie."
+},
+{
+"h": "Niezupełne, stabilna, < 13 tygodni",
+"d": [
+"Mizoprostol · 600 mcg p.o., jednorazowo"
+],
+"n": "Lub postępowanie wyczekujące, lub aspiracja."
+},
+{
+"h": "Zatrzymane, < 13 tygodni",
+"d": [
+"Mifepryston · 200 mg p.o.",
+"24-48 h później: Mizoprostol · 800 mcg dopochwowo"
+],
+"n": "Sam mizoprostol, jeśli brak mifeprystonu. Na ból ibuprofen 400 mg p.o."
+},
+{
+"h": "Septyczne: gorączka, cuchnąca wydzielina",
+"d": [
+"Klindamycyna · 900 mg i.v. w 30 min co 8 h",
+"Gentamycyna · 5 mg/kg i.v. w 30-60 min co 24 h",
+"Ampicylina · 2 g i.v. w 15 min co 6 h"
+],
+"n": "Opróżnić macicę w ciągu godzin."
+},
+{
+"h": "RhD ujemna",
+"d": [
+"Immunoglobulina anty-D · 50 mcg (250 j.m.) i.m. < 12 tygodni"
+],
+"n": "Od 12 tygodnia 300 mcg, do 72 h. < 12 tygodni często się pomija: lokalny protokół."
+}
+],
+"warn": [
+"Rozpoznanie poronienia bez uwidocznionej ciąży wewnątrzmacicznej",
+"Uznanie za nieżywotną poniżej progów: powtórzyć USG za 7-14 dni",
+"Te dawki mizoprostolu w zaawansowanej ciąży: pęknięcie macicy",
+"Obraz zamieci śnieżnej, bardzo wysokie hCG: zaśniad groniasty"
+],
+"call": [
+"Wstrząs, > 2 podpaski/h przez 2 h lub sepsa → ginekolog od razu",
+"Brak ciąży wewnątrzmacicznej i dodatnie hCG → ścieżka ciąży pozamacicznej"
+],
+"out": [
+"Zapisano Rh",
+"Data kontrolnego USG",
+"Powrót przy > 2 podpaskach/h, gorączce lub omdleniu"
+],
+"kw": [
+"poronienie",
+"poronienie zagrażające",
+"poronienie niezupełne",
+"poronienie septyczne"
+],
+"ref": "NICE NG126 2023, ACOG PB 200 2018, ACOG 2024 RhD"
+},
+{
+"id": "170",
+"sp": "gine",
+"t": "Krwawienie w drugiej połowie ciąży",
+"s": "Krwawienie z dróg rodnych od 20 tygodnia do porodu",
+"sev": "max",
+"k": [
+[
+"Bez badania palcem",
+"przed zlokalizowaniem łożyska"
+],
+[
+"Napięta macica",
+"odklejenie łożyska, nawet bez krwi"
+],
+[
+"Bezbolesne",
+"myśleć o łożysku przodującym"
+]
+],
+"ask": [
+"USG: lokalizacja łożyska, czynność serca",
+"Ciągłe KTG przy ≥ 23-24 tygodniach",
+"Morfologia, fibrynogen, INR, próba krzyżowa 4 jednostki",
+"Grupa krwi, Rh, test Kleihauera u RhD ujemnej"
+],
+"pearl": "USG przeocza większość odklejeń: wystarczą ból, skurcze i krwawienie.",
+"steps": [
+{
+"h": "Resuscytacja matki",
+"d": [
+"Płyn Ringera z mleczanami · 500-1000 ml i.v. szybko, potem krew",
+"Kwas traneksamowy · 1 g i.v. w 100 ml soli fizj. w 10 min"
+],
+"n": "Przechylenie na lewy bok, tlen przy SpO₂ < 94%, dwa grube wkłucia."
+},
+{
+"h": "Fibrynogen < 200 mg/dl (2 g/l)",
+"d": [
+"Koncentrat fibrynogenu · 2-4 g i.v. w 10-20 min",
+"lub Krioprecypitat · 10 j. i.v."
+],
+"n": "Podać wcześnie: poniżej 200 zapowiada ciężki krwotok."
+},
+{
+"h": "Rozwiązać ciążę",
+"d": [],
+"n": "Niestabilna, zagrożenie płodu lub masywne krwawienie: cięcie cesarskie od razu. Łożysko przodujące: zawsze cięcie."
+},
+{
+"h": "Płuca, 24-34 tygodnie",
+"d": [
+"Betametazon · 12 mg i.m., powtórzyć po 24 h"
+],
+"n": "Rozważyć do 36+6. Alternatywa: deksametazon 6 mg i.m. co 12 h, 4 dawki."
+},
+{
+"h": "Spodziewany poród < 32 tygodni",
+"d": [
+"Siarczan magnezu · 4 g i.v. w 100 ml soli fizj. w 20 min, potem 1 g/h"
+],
+"n": "Neuroprotekcja. Nigdy nie opóźniać dla niej nagłego porodu."
+},
+{
+"h": "RhD ujemna",
+"d": [
+"Immunoglobulina anty-D · 300 mcg (1500 j.m.) i.m. do 72 h"
+],
+"n": "Więcej według testu Kleihauera."
+}
+],
+"warn": [
+"Badanie palcem przy nierozpoznanym łożysku przodującym: katastrofalny krwotok",
+"Tokolityki przy odklejeniu lub obfitym krwawieniu",
+"Mało widocznej krwi uznane za łagodne: krwawienie może być ukryte",
+"Krwawienie przy pęknięciu błon z bradykardią płodu: naczynia przodujące"
+],
+"call": [
+"Każde krwawienie ≥ 20 tygodni → położnik od razu",
+"Wstrząs, napięta macica lub bradykardia płodu → sala operacyjna; obecny neonatolog"
+],
+"out": [
+"Napięcie macicy co 15 min",
+"Fibrynogen powtórzony po 1-2 h",
+"Zapisano Rh i anty-D"
+],
+"kw": [
+"odklejenie łożyska",
+"łożysko przodujące",
+"krwotok przedporodowy",
+"naczynia przodujące"
+],
+"ref": "RCOG GTG 63, ACOG, NICE NG25"
+},
+{
+"id": "171",
+"sp": "gine",
+"t": "Ciężki stan przedrzucawkowy",
+"s": "≥ 20 tygodni lub połóg: ciśnienie ≥ 160/110 lub uszkodzenie narządów",
+"sev": "max",
+"k": [
+[
+"≥ 160 / 110",
+"leczyć w 30-60 min"
+],
+[
+"4 g + 1 g/h",
+"siarczan magnezu i.v."
+],
+[
+"130-150 / 80-100",
+"docelowe ciśnienie, nie niżej"
+]
+],
+"ask": [
+"Płytki, AST, ALT, kreatynina, LDH",
+"Stosunek białko/kreatynina w moczu",
+"Ból głowy, zaburzenia widzenia, ból nadbrzusza, odruchy",
+"KTG i USG"
+],
+"pearl": "Magnez zapobiega drgawkom, nie nadciśnieniu. Potrzebuje obu leków teraz.",
+"steps": [
+{
+"h": "Obniżyć ciśnienie: wybrać jeden",
+"d": [
+"Labetalol · 20 mg i.v. w 2 min, potem 40, następnie 80 mg co 10 min",
+"Hydralazyna · 5 mg i.v. w 2 min, potem 5-10 mg co 20 min",
+"Nifedypina o natychmiastowym uwalnianiu · 10 mg p.o., potem 20 mg co 20 min"
+],
+"n": "Maks. labetalol 300 mg, hydralazyna 20 mg, nifedypina 50 mg w pierwszej godzinie. Bez dostępu i.v.: nifedypina."
+},
+{
+"h": "Magnez: dawka nasycająca",
+"d": [
+"Siarczan magnezu · 4 g i.v. w 20 min"
+],
+"n": "4 g = 8 ml 50% = 20 ml 20% = 40 ml 10%: sprawdzić ampułkę. Dopełnić solą fizj. do 100 ml: 300 ml/h. 6 g przy BMI > 35."
+},
+{
+"h": "Magnez: podtrzymanie",
+"d": [
+"Siarczan magnezu · 1 g/h i.v. (do 2 g/h)"
+],
+"n": "20 g (40 ml 50%) dopełnić solą fizj. do 500 ml = 40 mg/ml: 25 ml/h = 1 g/h. Do 24 h po porodzie."
+},
+{
+"h": "Bez dostępu i.v.",
+"d": [
+"Siarczan magnezu 50% · 5 g i.m. w każdy pośladek (10 g)"
+],
+"n": "Potem 5 g i.m. co 4 h, jeśli są odruchy i diureza."
+},
+{
+"h": "Ograniczyć płyny",
+"d": [],
+"n": "Łącznie 80 ml/h. Cewnik."
+},
+{
+"h": "Poród",
+"d": [
+"< 34 tygodni: Betametazon · 12 mg i.m., powtórzyć po 24 h"
+],
+"n": "≥ 34 tygodni lub jakakolwiek niestabilność: rozwiązać po stabilizacji."
+}
+],
+"warn": [
+"Labetalol w astmie, niewydolności serca, bradykardii",
+"Magnez w miastenii: przeciwwskazany",
+"Kreatynina > 1,1 mg/dl (97 mcmol/l) lub skąpomocz: nasycająco 4 g, potem 0,5-1 g/h i stężenia",
+"Bolusy lub furosemid z powodu samego skąpomoczu"
+],
+"call": [
+"Wszystkie → położnik od razu",
+"Obrzęk płuc, ciśnienie nieopanowane po 2 lekach lub płytki < 100 000 → OIT"
+],
+"out": [
+"Ciśnienie co 10 min",
+"Odruchy, oddech > 12/min, diureza > 25-30 ml/h co godzinę",
+"Zanik odruchów: odstawić magnez, glukonian wapnia 10% 10 ml i.v. w 3-5 min"
+],
+"kw": [
+"nadciśnienie w ciąży",
+"ból głowy",
+"zaburzenia widzenia",
+"zatrucie ciążowe",
+"nadciśnienie po porodzie"
+],
+"ref": "ACOG PB 222 2020, NICE NG133, WHO"
+},
+{
+"id": "172",
+"sp": "gine",
+"t": "Rzucawka",
+"s": "Drgawki od 20 tygodnia do 6 tygodni po porodzie",
+"sev": "max",
+"k": [
+[
+"4-6 g i.v.",
+"magnez w 20 min"
+],
+[
+"2 g i.v.",
+"przy kolejnych drgawkach"
+],
+[
+"10 ml 10%",
+"glukonian wapnia: odtrutka"
+]
+],
+"ask": [
+"Natychmiast glikemia",
+"Płytki, próby wątrobowe, kreatynina, INR",
+"Tętno płodu po drgawkach",
+"TK przy objawach ogniskowych, długich drgawkach lub braku przebudzenia"
+],
+"pearl": "Drgawki po 20 tygodniu to rzucawka, dopóki nie udowodniono inaczej, nawet przy prawidłowym ciśnieniu.",
+"steps": [
+{
+"h": "Podczas drgawek",
+"d": [
+"Tlen · 10-15 l/min przez maskę"
+],
+"n": "Lewy bok, ssak. Zwykle ustępują w 1-2 min."
+},
+{
+"h": "Magnez: dawka nasycająca",
+"d": [
+"Siarczan magnezu · 4 g i.v. w 5-20 min (do 6 g w 20 min)"
+],
+"n": "4 g = 8 ml 50% = 20 ml 20% = 40 ml 10%: sprawdzić ampułkę. Dopełnić solą fizj. do 100 ml. Brak dostępu i.v.: 10 g i.m., po 5 g w każdy pośladek."
+},
+{
+"h": "Podtrzymanie",
+"d": [
+"Siarczan magnezu · 1 g/h i.v. (do 2 g/h)"
+],
+"n": "20 g dopełnić solą fizj. do 500 ml (40 mg/ml): 25 ml/h = 1 g/h. Do 24 h po ostatnich drgawkach lub porodzie."
+},
+{
+"h": "Kolejne drgawki",
+"d": [
+"Siarczan magnezu · 2 g i.v. w 5 min (do 4 g przy > 70 kg)"
+],
+"n": "2 g = 4 ml 50%, dopełnić solą fizj. do 20 ml. Drgawki trwają: lorazepam 2-4 mg i.v. w 2 min, intubować, TK."
+},
+{
+"h": "Ciśnienie ≥ 160/110",
+"d": [
+"Labetalol · 20 mg i.v. w 2 min, potem 40, następnie 80 mg co 10 min",
+"lub Hydralazyna · 5 mg i.v. w 2 min, potem 5-10 mg co 20 min",
+"lub Nifedypina · 10 mg p.o. tylko przy pełnej przytomności"
+],
+"n": "Maks. labetalol 300 mg, hydralazyna 20 mg. Cel 130-150 / 80-100 mmHg."
+},
+{
+"h": "Poród",
+"d": [],
+"n": "Po stabilizacji. Bradykardia płodu zwykle ustępuje w 3-10 min."
+}
+],
+"warn": [
+"Diazepam lub fenytoina zamiast magnezu",
+"Zanik odruchów lub < 12 oddechów/min: odstawić, glukonian wapnia 10% 10 ml i.v. w 3-5 min",
+"Nierozcieńczony 50% magnez i.v.: rozcieńczyć do ≤ 20%, ryzyko NZK",
+"Cięcie cesarskie przed stabilizacją matki"
+],
+"call": [
+"Wszystkie → położnik, anestezjolog i OIT",
+"Deficyt ogniskowy lub drugie drgawki przy magnezie → TK i neurolog"
+],
+"out": [
+"Odruchy, oddech i diureza co godzinę",
+"Kreatynina: jeśli podwyższona, wlew o połowę mniejszy",
+"Ciśnienie co 10 min"
+],
+"kw": [
+"drgawki w ciąży",
+"konwulsje",
+"magnez",
+"drgawki po porodzie"
+],
+"ref": "ACOG PB 222 2020, NICE NG133, Collaborative Eclampsia Trial"
+},
+{
+"id": "173",
+"sp": "gine",
+"t": "Zespół HELLP",
+"s": "Hemoliza, wysokie aminotransferazy i mało płytek",
+"sev": "max",
+"k": [
+[
+"LDH ≥ 600",
+"j./l lub schistocyty"
+],
+[
+"AST/ALT ≥ 2×",
+"górna granica normy"
+],
+[
+"< 100,000",
+"płytek na mm³"
+]
+],
+"ask": [
+"Morfologia, rozmaz, LDH, bilirubina, haptoglobina",
+"AST, ALT, kreatynina, glikemia",
+"INR, fibrynogen, próba krzyżowa",
+"USG wątroby przy silnym bólu"
+],
+"pearl": "Ból nadbrzusza w późnej ciąży to nie zapalenie żołądka: zlecić płytki. U nawet 1 na 5 ciśnienie jest prawidłowe.",
+"steps": [
+{
+"h": "Zapobiec drgawkom",
+"d": [
+"Siarczan magnezu · 4 g i.v. w 100 ml soli fizj. w 20 min",
+"Potem siarczan magnezu · 1 g/h i.v."
+],
+"n": "20 g dopełnić solą fizj. do 500 ml (40 mg/ml): 25 ml/h. O połowę mniej przy podwyższonej kreatyninie."
+},
+{
+"h": "Ciśnienie ≥ 160/110",
+"d": [
+"Labetalol · 20 mg i.v. w 2 min, potem 40, następnie 80 mg co 10 min",
+"lub Nifedypina · 10 mg p.o., potem 20 mg co 20 min"
+],
+"n": "Maks. labetalol 300 mg, nifedypina 50 mg w pierwszej godzinie. Cel 130-150 / 80-100 mmHg."
+},
+{
+"h": "Płytki",
+"d": [
+"KKP · 1 dawka dla dorosłych i.v."
+],
+"n": "Przy krwawieniu, < 50 000 przed cięciem cesarskim lub < 20 000 przed porodem drogami natury."
+},
+{
+"h": "Koagulopatia lub krwawienie",
+"d": [
+"Koncentrat fibrynogenu · 2-4 g i.v. w 10-20 min",
+"Osocze · 15 ml/kg i.v."
+],
+"n": "Docelowy fibrynogen > 200 mg/dl (2 g/l)."
+},
+{
+"h": "Poród",
+"d": [
+"< 34 tygodni: Betametazon · 12 mg i.m., powtórzyć po 24 h"
+],
+"n": "Jedyne leczenie przyczynowe. ≥ 34 tygodni lub powikłania: teraz. < 34 tygodni i stabilna: 24-48 h na steroidy w ośrodku referencyjnym."
+}
+],
+"warn": [
+"Wypis z bólem nadbrzusza i lekiem zobojętniającym",
+"Zastrzyki i.m. lub znieczulenie podpajęczynówkowe przy małej liczbie płytek: najpierw sprawdzić",
+"Duże dawki deksametazonu na płytki: brak dowodów",
+"Mocne uciskanie wątroby: krwiak podtorebkowy"
+],
+"call": [
+"Wszystkie → położnik i OIT",
+"Ból barku, wstrząs lub spadek hemoglobiny → krwiak wątroby: USG i chirurg",
+"ADAMTS13 przy ciężkich objawach neurologicznych lub braku poprawy do 72 h → hematolog"
+],
+"out": [
+"Płytki, próby wątrobowe co 6 h",
+"Diureza > 30 ml/h",
+"Glikemia: hipoglikemia sugeruje stłuszczenie wątroby"
+],
+"kw": [
+"ból nadbrzusza w ciąży",
+"małopłytkowość",
+"hemoliza",
+"stłuszczenie wątroby"
+],
+"ref": "ACOG PB 222 2020, Tennessee criteria"
+},
+{
+"id": "174",
+"sp": "gine",
+"t": "Krwotok poporodowy",
+"s": "Utrata ≥ 500 ml po porodzie lub ≥ 300 ml z nieprawidłowymi parametrami życiowymi",
+"sev": "max",
+"k": [
+[
+"1 g i.v.",
+"kwas traneksamowy, < 3 h"
+],
+[
+"Tonus 70%",
+"atonia macicy, pierwsza przyczyna"
+],
+[
+"> 200 mg/dl",
+"docelowy fibrynogen"
+]
+],
+"ask": [
+"Ważyć krew: 1 g = 1 ml",
+"Morfologia, fibrynogen, INR, próba krzyżowa",
+"4T: tonus, trauma, tkanki, trombina",
+"Wskaźnik wstrząsu: ≥ 0,9 to alarm"
+],
+"pearl": "Wszystko naraz: masaż, oksytocyna, kwas traneksamowy, płyny, badanie.",
+"steps": [
+{
+"h": "Ręce",
+"d": [],
+"n": "Masować dno macicy, opróżnić pęcherz, sprawdzić łożysko i pęknięcia. Dwa grube wkłucia, tlen, ogrzewanie."
+},
+{
+"h": "Oksytocyna",
+"d": [
+"Oksytocyna · 5 j. i.v. w 3-5 min lub 10 j. i.m.",
+"Potem oksytocyna · 40 j. w 500 ml soli fizj. i.v. 125 ml/h (10 j./h)"
+]
+},
+{
+"h": "Jednocześnie",
+"d": [
+"Kwas traneksamowy · 1 g i.v. w 100 ml soli fizj. w 10 min"
+],
+"n": "Powtórzyć 1 g, jeśli krwawi po 30 min. Tylko do 3 h od porodu."
+},
+{
+"h": "Nadal krwawi: dodawać kolejno",
+"d": [
+"Metyloergometryna lub ergometryna · 0,2 mg i.m., powtórzyć raz po 15 min, potem co 4 h, maks. 1 mg/24 h",
+"Karboprost · 250 mcg i.m. co 15 min, maks. 8 dawek",
+"Mizoprostol · 800 mcg podjęzykowo, jednorazowo"
+]
+},
+{
+"h": "Uzupełnić",
+"d": [
+"KKCz, osocze i płytki · 1:1:1 i.v.",
+"Koncentrat fibrynogenu · 2-4 g i.v. w 10-20 min",
+"Glukonian wapnia 10% · 10-20 ml i.v. w 10 min"
+],
+"n": "Krystaloid ≤ 2 l, zanim dotrze krew."
+},
+{
+"h": "Nie ustaje",
+"d": [],
+"n": "Dwuręczny ucisk macicy, tamponada balonowa, potem operacja lub embolizacja."
+}
+],
+"warn": [
+"Oksytocyna 10 j. w szybkim bolusie i.v.: hipotensja, NZK",
+"Ergometryna przy nadciśnieniu lub stanie przedrzucawkowym",
+"Karboprost w astmie",
+"Zaufanie do prawidłowego ciśnienia: spada późno"
+],
+"call": [
+"> 1000 ml lub wstrząs → położnik, anestezjolog, bank krwi",
+"Balon nieskuteczny → sala operacyjna, histerektomia przed NZK"
+],
+"out": [
+"Dno macicy i podpaski co 15 min przez 2 h",
+"Temperatura ≥ 36 °C",
+"Powtórzono wapń zjonizowany, mleczany, fibrynogen"
+],
+"kw": [
+"krwawienie po porodzie",
+"atonia macicy",
+"zatrzymane łożysko",
+"E-MOTIVE"
+],
+"ref": "WHO/FIGO/ICM 2025, ACOG PB 183 2017, WOMAN 2017"
+},
+{
+"id": "175",
+"sp": "gine",
+"t": "Poród na SOR",
+"s": "Widoczna główka lub parcie: brak czasu na transport",
+"sev": "max",
+"k": [
+[
+"Nie transportować",
+"jeśli główka się wyrzyna"
+],
+[
+"10 j. i.m.",
+"oksytocyna po urodzeniu dziecka"
+],
+[
+"≥ 1 min",
+"do zaciśnięcia pępowiny"
+]
+],
+"ask": [
+"Tydzień ciąży, liczba porodów, liczba płodów",
+"Błony: kolor płynu, widoczna pępowina?",
+"Miednica czy główka? Przebyte cięcie cesarskie, krwawienie?",
+"Tętno płodu; gotowe dwa stanowiska resuscytacji"
+],
+"pearl": "Ręce spowalniają główkę, nigdy jej nie ciągną.",
+"steps": [
+{
+"h": "Przygotowanie",
+"d": [],
+"n": "Wezwać położnika i neonatologa. Rękawice, 2 zaciski, nożyczki, ciepłe ręczniki, worek i maska, włączony promiennik."
+},
+{
+"h": "Główka",
+"d": [],
+"n": "Ochrona krocza, kontrolowane rodzenie między skurczami. Pępowina na szyi: zsunąć; jeśli ciasna, urodzić przez pętlę."
+},
+{
+"h": "Barki i tułów",
+"d": [],
+"n": "Delikatnie pociągać w dół, potem w górę. Zapisać godzinę."
+},
+{
+"h": "Barki zaklinowane > 60 s",
+"d": [],
+"n": "McRoberts (kolana do klatki), ucisk nadłonowy, tylne ramię. Nigdy ucisk na dno macicy."
+},
+{
+"h": "Dziecko",
+"d": [
+"Witamina K · 1 mg i.m. noworodkowi"
+],
+"n": "Osuszyć, skóra do skóry. Nie oddycha lub tętno < 100: wentylować powietrzem 30-60/min w ciągu 60 s."
+},
+{
+"h": "Matka po porodzie",
+"d": [
+"Oksytocyna · 10 j. i.m. do 1 min"
+],
+"n": "Najpierw wykluczyć drugie dziecko. Kontrolowane pociąganie z przeciwuciskiem; łożysko do 30 min. Masaż."
+}
+],
+"warn": [
+"Ciągnięcie za główkę lub uciskanie dna macicy",
+"Ciągnięcie za pępowinę bez przeciwucisku: wynicowanie",
+"Rutynowe nacięcie krocza",
+"Nieokryty noworodek: hipotermia"
+],
+"call": [
+"Wypadnięcie pępowiny → pozycja kolankowo-łokciowa, unieść główkę ręką, cięcie cesarskie od razu",
+"Położenie miednicowe → nie dotykać do pępka, położnik od razu",
+"Utrata ≥ 500 ml → protokół krwotoku"
+],
+"out": [
+"Godzina porodu i Apgar w 1 i 5 min",
+"Łożysko kompletne",
+"Pęknięcia, krwawienie i napięcie macicy co 15 min"
+],
+"kw": [
+"poród uliczny",
+"wyrzynanie główki",
+"dystocja barkowa",
+"wypadnięcie pępowiny",
+"noworodek"
+],
+"ref": "WHO 2018, ACOG, ILCOR/ERC 2025"
+},
+{
+"id": "176",
+"sp": "gine",
+"t": "Zagrażający poród przedwczesny",
+"s": "Regularne skurcze od 24 do 36+6 tygodnia",
+"sev": "high",
+"k": [
+[
+"48 h",
+"tyle daje tokoliza"
+],
+[
+"≤ 15 mm",
+"szyjka: realne ryzyko"
+],
+[
+"2 × 12 mg",
+"betametazon, w odstępie 24 h"
+]
+],
+"ask": [
+"Wziernik: błony, rozwarcie, krwawienie",
+"Fibronektyna przed badaniem palcem; długość szyjki",
+"Posiew moczu, wymaz w kierunku GBS, CRP",
+"KTG, położenie płodu, masa"
+],
+"pearl": "Celem nie jest zatrzymanie porodu, lecz steroidy, magnez i ośrodek z neonatologią.",
+"steps": [
+{
+"h": "Płuca, 24-34 tygodnie",
+"d": [
+"Betametazon · 12 mg i.m., powtórzyć po 24 h"
+],
+"n": "Lub deksametazon 6 mg i.m. co 12 h, 4 dawki. Rozważyć do 36+6."
+},
+{
+"h": "Tokoliza, < 34 tygodni, maks. 48 h",
+"d": [
+"Nifedypina o natychmiastowym uwalnianiu · 20 mg p.o., potem 10-20 mg co 4-6 h"
+],
+"n": "Nie przy SBP < 100. Alternatywa: atozyban 6,75 mg i.v. w 1 min, 18 mg/h przez 3 h, potem 6 mg/h do 45 h."
+},
+{
+"h": "< 32 tygodni, nifedypina niemożliwa",
+"d": [
+"Indometacyna · 50-100 mg p.o. lub p.r., potem 25 mg p.o. co 6 h"
+],
+"n": "Maksymalnie 48 h."
+},
+{
+"h": "Poród spodziewany w ciągu 24 h, < 32 tygodni",
+"d": [
+"Siarczan magnezu · 4 g i.v. w 100 ml soli fizj. w 20 min, potem 1 g/h"
+],
+"n": "Neuroprotekcja do porodu, maks. 24 h."
+},
+{
+"h": "Czynny poród przedwczesny",
+"d": [
+"Penicylina G · 5 mln j. i.v. w 30-60 min, potem 2,5-3 mln co 4 h",
+"lub Ampicylina · 2 g i.v. w 15 min, potem 1 g co 4 h"
+],
+"n": "Do porodu. Alergia nieciężka: cefazolina 2 g i.v., potem 1 g co 8 h. Ciężka: klindamycyna 900 mg i.v. co 8 h, jeśli szczep wrażliwy, inaczej wankomycyna 20 mg/kg (maks. 2 g) i.v. co 8 h z szybkością ≤ 1 g/h."
+}
+],
+"warn": [
+"Tokoliza przy zakażeniu, odklejeniu łożyska, zagrożeniu płodu lub rzucawce",
+"Nifedypina z magnezem: hipotensja, osłabienie mięśni",
+"Antybiotyki przy zachowanych błonach i bez porodu",
+"Duże bolusy płynów: obrzęk płuc"
+],
+"call": [
+"Rozwarcie ≥ 3 cm, pęknięte błony lub krwawienie → położnik od razu",
+"Brak OIT noworodkowego → przekazać przed porodem, po pierwszej dawce steroidu"
+],
+"out": [
+"Zapisano godzinę steroidu",
+"Odruchy i oddech co godzinę przy magnezie",
+"Ciśnienie co 15 min przez pierwszą godzinę"
+],
+"kw": [
+"poród przedwczesny",
+"skurcze",
+"tokoliza",
+"dojrzewanie płuc płodu"
+],
+"ref": "NICE NG25, ACOG PB 171 2016, ACOG CO 797"
+},
+{
+"id": "177",
+"sp": "gine",
+"t": "Niepowściągliwe wymioty ciężarnych",
+"s": "Uporczywe wymioty, utrata masy ciała ≥ 5%, odwodnienie",
+"sev": "high",
+"k": [
+[
+"Najpierw tiamina",
+"przed jakąkolwiek glukozą"
+],
+[
+"≥ 5%",
+"utrata masy ciała"
+],
+[
+"PUQE ≥ 13",
+"ciężkie"
+]
+],
+"ask": [
+"Na⁺, K⁺, Mg²⁺, kreatynina, glikemia",
+"Mocz: zakażenie; ketony nie określają ciężkości",
+"USG: bliźnięta, zaśniad groniasty",
+"TSH, próby wątrobowe, lipaza w ciężkim przebiegu"
+],
+"pearl": "Początek po 10-12 tygodniu, gorączka, ból głowy, ból brzucha: inne rozpoznanie.",
+"steps": [
+{
+"h": "Nawodnić",
+"d": [
+"NaCl 0,9% · 1 l i.v. w 1-2 h, potem 1 l co 4-8 h"
+],
+"n": "Gdy oddaje mocz, dodać chlorek potasu 20-40 mEq do wolniejszych litrów według K⁺, maks. 10 mEq/h. Na początku bez glukozy."
+},
+{
+"h": "Chronić mózg",
+"d": [
+"Tiamina · 100 mg i.v. w 100 ml soli fizj. w 30 min raz na dobę"
+],
+"n": "200-500 mg i.v. co 8 h przy splątaniu, ataksji lub objawach ocznych."
+},
+{
+"h": "Pierwszy rzut",
+"d": [
+"Doksylamina z pirydoksyną · 20/20 mg p.o. na noc",
+"lub Prometazyna · 12,5-25 mg p.o. lub i.m. co 6-8 h",
+"lub Prochlorperazyna · 5-10 mg p.o. co 6-8 h lub 12,5 mg i.m. co 8 h"
+]
+},
+{
+"h": "Drugi rzut: dodać",
+"d": [
+"Metoklopramid · 10 mg i.v. w 3 min co 8 h",
+"Ondansetron · 8 mg i.v. w 50 ml soli fizj. w 15 min co 12 h"
+],
+"n": "Metoklopramid maks. 5 dni. Ondansetron przed 10 tygodniem: omówić małe ryzyko rozszczepu; EKG przy niskim K⁺."
+},
+{
+"h": "Oporne",
+"d": [
+"Hydrokortyzon · 100 mg i.v. co 12 h"
+],
+"n": "Razem z położnikiem. Potem prednizolon 40-50 mg p.o., stopniowo zmniejszać."
+},
+{
+"h": "Przyjęta do szpitala",
+"d": [
+"Enoksaparyna · 40 mg s.c. co 24 h"
+],
+"n": "Jeśli bez przeciwwskazań."
+}
+],
+"warn": [
+"Glukoza bez tiaminy: Wernicke",
+"Korekta Na⁺ > 8-10 mEq/l w 24 h",
+"Prometazyna i.v.: martwica tkanek",
+"Metoklopramid z prochlorperazyną: dystonia"
+],
+"call": [
+"K⁺ < 3, splątanie, brak podaży doustnej po 2 l lub utrata masy > 10% → przyjąć",
+"Objawy oczne lub ataksja → OIT lub neurolog, tiamina od razu"
+],
+"out": [
+"Toleruje płyny i tabletki",
+"Powtórzono K⁺",
+"Doustny lek przeciwwymiotny o stałych porach, nie doraźnie"
+],
+"kw": [
+"poranne mdłości",
+"wymioty w ciąży",
+"ketony",
+"Wernicke"
+],
+"ref": "RCOG GTG 69 2024, ACOG PB 189 2018"
+},
+{
+"id": "178",
+"sp": "gine",
+"t": "Zapalenie narządów miednicy mniejszej",
+"s": "Ból miednicy u kobiety aktywnej seksualnie z tkliwością szyjki",
+"sev": "high",
+"k": [
+[
+"1 objaw",
+"wystarcza, by leczyć"
+],
+[
+"14 dni",
+"zawsze ukończyć"
+],
+[
+"72 h",
+"obowiązkowa kontrola"
+]
+],
+"ask": [
+"Najpierw hCG",
+"PCR chlamydia i rzeżączka, HIV, kiła",
+"USG: ropień jajowodowo-jajnikowy",
+"Morfologia, CRP, mocz"
+],
+"pearl": "Wystarcza tkliwość przy ruchach szyjki, macicy lub przydatków. Czekanie na pewność kosztuje płodność.",
+"steps": [
+{
+"h": "Ambulatoryjnie",
+"d": [
+"Ceftriakson · 500 mg i.m., jednorazowo",
+"Doksycyklina · 100 mg p.o. co 12 h przez 14 dni",
+"Metronidazol · 500 mg p.o. co 12 h przez 14 dni"
+],
+"n": "Ceftriakson 1 g przy ≥ 150 kg oraz w regionach stosujących tę dawkę."
+},
+{
+"h": "Przyjęta do szpitala",
+"d": [
+"Ceftriakson · 1 g i.v. w 30 min co 24 h",
+"Doksycyklina · 100 mg p.o. lub i.v. w 1-2 h co 12 h",
+"Metronidazol · 500 mg p.o. lub i.v. w 30 min co 12 h"
+],
+"n": "Przejść na leki doustne 24-48 h po poprawie, łącznie 14 dni."
+},
+{
+"h": "Ciężka alergia na cefalosporyny",
+"d": [
+"Klindamycyna · 900 mg i.v. w 30 min co 8 h",
+"Gentamycyna · 5 mg/kg i.v. w 30-60 min co 24 h"
+],
+"n": "Potem doksycyklina z metronidazolem p.o."
+},
+{
+"h": "Ropień jajowodowo-jajnikowy",
+"d": [],
+"n": "Przyjąć. Drenaż przy ≥ 7-8 cm lub braku odpowiedzi w 48-72 h."
+},
+{
+"h": "Ból",
+"d": [
+"Ibuprofen · 400-600 mg p.o. co 8 h"
+],
+"n": "Z posiłkiem. Tylko przy ujemnym hCG."
+}
+],
+"warn": [
+"Doksycyklina w ciąży: przyjąć, zastosować inny schemat",
+"Natychmiastowe usuwanie wkładki: tylko przy braku odpowiedzi w 48-72 h",
+"Nieleczenie partnerów z ostatnich 60 dni",
+"Przeoczenie zapalenia wyrostka, skrętu lub ciąży pozamacicznej"
+],
+"call": [
+"Ciąża, ropień, wymioty, gorączka > 38,5 °C lub brak odpowiedzi → przyjąć",
+"Pęknięty ropień lub sepsa → operacja od razu"
+],
+"out": [
+"Zapisano hCG",
+"Zorganizowano leczenie partnera",
+"Bez współżycia, aż oboje ukończą leczenie"
+],
+"kw": [
+"PID",
+"zapalenie jajowodów",
+"tkliwość przy ruchach szyjki",
+"zapalenie przydatków",
+"wkładka domaciczna"
+],
+"ref": "CDC STI Guidelines 2021, IUSTI 2017"
+},
+{
+"id": "179",
+"sp": "gine",
+"t": "Skręt jajnika i pęknięta torbiel",
+"s": "Nagły jednostronny ból miednicy, często z wymiotami",
+"sev": "high",
+"k": [
+[
+"Przepływ w Dopplerze",
+"nie wyklucza skrętu"
+],
+[
+"≥ 5 cm",
+"jajnik lub torbiel: większe ryzyko"
+],
+[
+"< 6-8 h",
+"największa szansa uratowania jajnika"
+]
+],
+"ask": [
+"hCG przed wszystkim innym",
+"USG miednicy: wielkość, torbiel, wolny płyn",
+"Morfologia w 0 i 4-6 h, próba krzyżowa",
+"Lek przeciwkrzepliwy lub skaza krwotoczna?"
+],
+"pearl": "Ból, który pojawia się i znika, z wymiotami, to skręt przerywany. Przerwa nie uspokaja.",
+"steps": [
+{
+"h": "Ból i wymioty",
+"d": [
+"Ketorolak · 15-30 mg i.v. w 1 min",
+"Morfina · 0,05-0,1 mg/kg i.v. powoli",
+"Ondansetron · 4 mg i.v. w 2-5 min"
+],
+"n": "Bez ketorolaku w ciąży, przy krwawieniu lub hipotensji."
+},
+{
+"h": "Podejrzenie skrętu",
+"d": [],
+"n": "Na czczo, laparoskopowa derotacja od razu. Oszczędzić jajnik, nawet jeśli ciemny."
+},
+{
+"h": "Pęknięta torbiel, stabilna, mało płynu",
+"d": [
+"Ibuprofen · 400-600 mg p.o. co 8 h",
+"Paracetamol · 1 g p.o. co 6-8 h, maks. 4 g/dobę"
+],
+"n": "Powtórzyć hemoglobinę po 4-6 h. Wypis, jeśli stabilna."
+},
+{
+"h": "Pęknięta torbiel, krwawi",
+"d": [
+"Płyn Ringera z mleczanami · 500 ml i.v. szybko, potem krew",
+"Kwas traneksamowy · 1 g i.v. w 100 ml soli fizj. w 10 min"
+],
+"n": "Laparoskopia, jeśli niestabilna, spada hemoglobina lub dużo krwi w jamie otrzewnej."
+},
+{
+"h": "Przyjmuje warfarynę",
+"d": [
+"4F-PCC · 25-50 j./kg i.v. według INR",
+"Witamina K · 10 mg i.v. w 100 ml soli fizj. w 30 min"
+],
+"n": "DOAC: patrz karta odwracania."
+}
+],
+"warn": [
+"Wypis, bo Doppler pokazuje przepływ",
+"Rozpoznanie kolki lub zapalenia wyrostka bez USG miednicy",
+"Wolny płyn i dodatnie hCG: to ciąża pozamaciczna",
+"Zapominanie o skręcie w ciąży i po stymulacji jajników"
+],
+"call": [
+"Podejrzenie skrętu → ginekolog od razu, nawet przy prawidłowym USG",
+"Wstrząs lub spadek hemoglobiny ≥ 2 g/dl → sala operacyjna"
+],
+"out": [
+"Zapisano hCG",
+"Drugie badanie i hemoglobina",
+"Kontrolne USG za 6-12 tygodni przy torbieli"
+],
+"kw": [
+"skręt przydatków",
+"torbiel jajnika",
+"torbiel krwotoczna",
+"ból miednicy"
+],
+"ref": "ACOG CO 783 2019"
+},
+{
+"id": "180",
+"sp": "gine",
+"t": "Obfite krwawienie maciczne poza ciążą",
+"s": "Przesiąka ≥ 1 podpaska na godzinę, skrzepy lub niedokrwistość, hCG ujemne",
+"sev": "high",
+"k": [
+[
+"Najpierw hCG",
+"zawsze"
+],
+[
+"≥ 1 podpaska/h",
+"przez 2 h: obfite"
+],
+[
+"≥ 45 lat",
+"biopsja endometrium"
+]
+],
+"ask": [
+"hCG, morfologia, ferrytyna",
+"INR, APTT, TSH; von Willebrand, jeśli od pierwszej miesiączki",
+"Wziernik: pęknięcie, zmiana szyjki, ciało obce",
+"USG; grupa krwi przy obfitym krwawieniu"
+],
+"pearl": "Krwawienie po menopauzie to rak endometrium, dopóki nie ma biopsji.",
+"steps": [
+{
+"h": "Wstrząs",
+"d": [
+"Płyn Ringera z mleczanami · 500 ml i.v. szybko, potem KKCz"
+],
+"n": "Tamponada macicy: cewnik Foleya z 30 ml. Ginekolog od razu."
+},
+{
+"h": "Zatrzymać krwawienie, bez hormonów",
+"d": [
+"Kwas traneksamowy · 1-1,3 g p.o. co 8 h, maks. 5 dni",
+"lub 10 mg/kg i.v. (maks. 600 mg) w 100 ml soli fizj. w 10 min co 8 h"
+],
+"n": "Nie przy czynnej lub przebytej zakrzepicy."
+},
+{
+"h": "Ciężkie, bez przeciwwskazań do estrogenów",
+"d": [
+"Estrogeny skoniugowane · 25 mg i.v. w 5 min co 4-6 h, maks. 24 h"
+],
+"n": "Potem progestagen lub tabletka złożona. Dodać lek przeciwwymiotny."
+},
+{
+"h": "Stabilna, może przyjmować estrogeny",
+"d": [
+"Tabletka z etynyloestradiolem 30-35 mcg · 1 tabletka p.o. co 8 h przez 7 dni"
+],
+"n": "Potem 1 na dobę."
+},
+{
+"h": "Stabilna, nie może przyjmować estrogenów",
+"d": [
+"Medroksyprogesteron · 20 mg p.o. co 8 h przez 7 dni"
+],
+"n": "Lub noretysteron 5 mg p.o. co 8 h przez 10 dni."
+},
+{
+"h": "Niedokrwistość",
+"d": [
+"Żelazo elementarne · 60-100 mg p.o. codziennie lub co drugi dzień"
+],
+"n": "Przetoczyć przy hemoglobinie < 7 g/dl lub objawach."
+}
+],
+"warn": [
+"Estrogeny przy zakrzepicy, migrenie z aurą, raku piersi lub u palaczki ≥ 35",
+"Kwas traneksamowy z estrogenami: ryzyko zakrzepicy, decyzja specjalisty",
+"Hormony bez hCG",
+"Aspiryna na ból: więcej krwawienia"
+],
+"call": [
+"Niestabilna, hemoglobina < 7 g/dl lub krwawienie po 24 h leczenia → ginekolog, przyjąć",
+"Po menopauzie → biopsja do 2 tygodni"
+],
+"out": [
+"Krwawienie zmniejszyło się przed wypisem",
+"Powtórzono hemoglobinę",
+"Pisemny schemat dawkowania"
+],
+"kw": [
+"menorrhagia",
+"obfita miesiączka",
+"mięśniaki",
+"nieprawidłowe krwawienie maciczne",
+"anemia"
+],
+"ref": "ACOG CO 557 2013, NICE NG88, FIGO"
+}
+]

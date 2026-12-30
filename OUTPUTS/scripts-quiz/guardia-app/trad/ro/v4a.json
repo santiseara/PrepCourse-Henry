@@ -1,0 +1,1520 @@
+[
+{
+"id": "141",
+"sp": "trauma",
+"t": "Traumă majoră: ABCDE",
+"s": "Mecanism cu energie mare, șoc sau două ori mai multe regiuni lezate",
+"sev": "max",
+"k": [
+[
+"x-A-B-C-D-E",
+"tratează înainte să treci mai departe"
+],
+[
+"< 3 h",
+"fereastra pentru acid tranexamic"
+],
+[
+"1:1:1",
+"plasmă, trombocite, masă eritrocitară"
+]
+],
+"ask": [
+"eFAST, radiografie toracică și de bazin în camera de resuscitare",
+"Probă de compatibilitate, hemogramă, INR, fibrinogen",
+"Gazometrie: lactat, deficit de baze, calciu ionic",
+"hCG la femeia de vârstă fertilă"
+],
+"pearl": "Șocul în traumă e hemoragie până la proba contrarie: torace, abdomen, bazin, oase lungi, podea.",
+"steps": [
+{
+"h": "x · Hemoragie externă",
+"d": [],
+"n": "Compresie directă, meșare, garou cu ora notată."
+},
+{
+"h": "A · Cale aeriană cu control cervical",
+"d": [
+"Ketamină · 1 mg/kg i.v. (0,5 mg/kg în șoc)",
+"Rocuroniu · 1,2 mg/kg i.v."
+],
+"n": "Intubează dacă GCS ≤ 8 sau calea aeriană e în pericol. În șoc, întâi resuscitează."
+},
+{
+"h": "B · Respirație",
+"d": [],
+"n": "SpO₂ ≥ 94%. Pneumotorax sufocant: decomprimă acum, spațiul 4-5 intercostal, anterior de linia axilară medie, apoi dren toracic."
+},
+{
+"h": "C · Circulație",
+"d": [
+"Acid tranexamic · 1 g i.v. în 100 ml ser fiziologic în 10 min",
+"Apoi acid tranexamic · 1 g i.v. în 500 ml ser fiziologic în 8 h",
+"Calciu gluconic 10% · 30 ml i.v. în 10 min"
+],
+"n": "Două linii groase, sânge devreme, cristaloid ≤ 1 l. TAs 80-90 mmHg până la controlul hemoragiei."
+},
+{
+"h": "D · Neurologic",
+"d": [],
+"n": "GCS, pupile, glicemie. La traumatism cranian: TAs ≥ 110 mmHg."
+},
+{
+"h": "E · Expunere",
+"d": [],
+"n": "Dezbracă, întoarce în bloc, încălzește la ≥ 36 °C."
+}
+],
+"warn": [
+"CT la pacientul instabil",
+"Hipotensiune permisivă la traumatism cranian sau medular",
+"Litri de ser fiziologic: diluție, hipotermie",
+"Acid tranexamic după 3 h: poate crește decesele prin hemoragie"
+],
+"call": [
+"Șoc cu FAST pozitiv → sala de operație acum",
+"Fără chirurg, neurochirurg sau sânge → transferă devreme, fără să termini CT-ul"
+],
+"out": [
+"Reevaluat de la x la E",
+"Statusul antitetanic verificat",
+"Lactat și calciu ionic repetate"
+],
+"kw": [
+"politraumatism",
+"accident rutier",
+"cădere de la înălțime",
+"șoc hemoragic",
+"transfuzie masivă"
+],
+"ref": "ATLS 11th ed. 2025, European major bleeding guideline 2023, CRASH-2"
+},
+{
+"id": "142",
+"sp": "trauma",
+"t": "Traumatism cranian sever",
+"s": "Traumatism cranian cu GCS ≤ 8 după resuscitare",
+"sev": "max",
+"k": [
+[
+"GCS ≤ 8",
+"intubează"
+],
+[
+"TAs ≥ 110",
+"o singură valoare mică agravează prognosticul"
+],
+[
+"PaCO₂ 35-40",
+"mmHg, ținta de rutină"
+]
+],
+"ask": [
+"CT cranian și cervical imediat",
+"Glicemie, sodiu, gazometrie",
+"INR, trombocite, fibrinogen, probă de compatibilitate",
+"GCS și pupile înainte de sedare"
+],
+"pearl": "Hipoxia și hipotensiunea distrug mai mult creier decât primul impact. Corectează-le pe ambele înainte de CT.",
+"steps": [
+{
+"h": "Cale aeriană și oxigen",
+"d": [
+"Ketamină · 1-2 mg/kg i.v.",
+"Rocuroniu · 1,2 mg/kg i.v."
+],
+"n": "SpO₂ ≥ 94%. Control cervical. Jumătate de doză de ketamină în șoc."
+},
+{
+"h": "Protejează perfuzia",
+"d": [
+"Noradrenalină · 0,05-0,5 mcg/kg/min i.v."
+],
+"n": "Întâi soluție salină izotonă. Noradrenalină: 8 mg în 250 ml glucoză 5% (32 mcg/ml)."
+},
+{
+"h": "În primele 2-3 h de la traumatism",
+"d": [
+"Acid tranexamic · 1 g i.v. în 100 ml ser fiziologic în 10 min",
+"Apoi acid tranexamic · 1 g i.v. în 500 ml ser fiziologic în 8 h"
+],
+"n": "Beneficiu maxim la GCS 9-12 sau pupile reactive. Opțiunea NICE: doză unică de 2 g în primele 2 h."
+},
+{
+"h": "Midriază fixă sau Cushing: herniere",
+"d": [
+"NaCl 3% · 250 ml i.v. în 15-20 min",
+"sau Manitol 20% · 0,5-1 g/kg i.v. în 15-20 min"
+],
+"n": "Capul la 30°, gulerul slăbit. PaCO₂ 30-35 mmHg scurt timp, doar ca punte."
+},
+{
+"h": "Previne convulsiile precoce",
+"d": [
+"Levetiracetam · 1 g i.v. în 100 ml ser fiziologic în 15 min",
+"Apoi levetiracetam · 500-1000 mg la 12 h"
+],
+"n": "Maximum 7 zile dacă nu are convulsii."
+}
+],
+"warn": [
+"Corticoizi: cresc mortalitatea",
+"Manitol la hipotensiv: folosește ser hipertonic",
+"Hiperventilație prelungită: ischemie cerebrală",
+"Glucoză 5% sau soluții hipotone: mai mult edem"
+],
+"call": [
+"Orice GCS ≤ 8, leziune pe CT sau anizocorie → neurochirurg acum",
+"Fără neurochirurgie în spital → transferă intubat"
+],
+"out": [
+"GCS și pupile la 15 min",
+"Temperatură < 38 °C",
+"Glicemie 100-180 mg/dl (5,6-10 mmol/l)"
+],
+"kw": [
+"TCC",
+"comă",
+"anizocorie",
+"herniere cerebrală",
+"hipertensiune intracraniană"
+],
+"ref": "Brain Trauma Foundation 4th ed. 2016, NICE NG232 2023, CRASH-3"
+},
+{
+"id": "143",
+"sp": "trauma",
+"t": "Traumatism cranian minor: cine are nevoie de CT",
+"s": "GCS 13-15 după o lovitură la cap",
+"sev": "mod",
+"k": [
+[
+"≥ 65 de ani",
+"CT la pierdere de conștiență sau amnezie"
+],
+[
+"≥ 2 vărsături",
+"criteriu de risc mare"
+],
+[
+"GCS < 15",
+"la 2 h: CT"
+]
+],
+"ask": [
+"Ora exactă, mecanism, pierdere de conștiență, amnezie",
+"Anticoagulant, antiagregant, tulburare de coagulare, alcool",
+"GCS acum și la 2 h, examen neurologic",
+"Gât: are nevoie și el de CT?"
+],
+"pearl": "Regula canadiană se aplică doar la GCS 13-15 cu pierdere de conștiență, amnezie sau dezorientare, vârsta ≥ 16, fără anticoagulant și fără convulsii.",
+"steps": [
+{
+"h": "CT în 1 h",
+"d": [],
+"n": "GCS < 15 la 2 h, suspiciune de fractură deschisă, înfundată sau de bază de craniu, ≥ 2 vărsături, convulsii sau deficit focal."
+},
+{
+"h": "CT în 8 h",
+"d": [],
+"n": "Pierdere de conștiență sau amnezie plus: vârsta ≥ 65, amnezie ≥ 30 min înainte de impact sau mecanism periculos (pieton lovit, ejectare, cădere > 1 m sau 5 trepte)."
+},
+{
+"h": "Fără criterii",
+"d": [],
+"n": "Fără CT. GCS 15, examen normal și un adult responsabil acasă → externare."
+},
+{
+"h": "Simptome",
+"d": [
+"Paracetamol · 1 g p.o. la 6-8 h, max. 4 g/zi",
+"Ondansetron · 4 mg p.o. sau i.v. în 2-5 min"
+],
+"n": "Vărsăturile rămân criteriu de CT și după ondansetron."
+}
+],
+"warn": [
+"Să dai vina pe alcool pentru un GCS mic: CT dacă nu se ameliorează",
+"Aplicarea regulii la anticoagulați",
+"Radiografie de craniu ca să excluzi hemoragia",
+"Externare fără însoțitor acasă"
+],
+"call": [
+"Orice hemoragie sau fractură pe CT → neurochirurg",
+"Scade GCS, vărsături noi sau convulsii → repetă CT-ul acum"
+],
+"out": [
+"GCS 15 notat",
+"Semne de alarmă date în scris însoțitorului",
+"Repaus relativ 24-48 h, fără sport de contact până are acord medical",
+"Coloana cervicală eliberată"
+],
+"kw": [
+"comoție cerebrală",
+"TCC ușor",
+"lovitură la cap",
+"pierdere de conștiență",
+"Regula canadiană pentru CT cranian"
+],
+"ref": "Canadian CT Head Rule 2001, NICE NG232 2023, ACEP 2023"
+},
+{
+"id": "144",
+"sp": "trauma",
+"t": "Traumatism cranian la anticoagulat",
+"s": "Orice lovitură la cap sub warfarină, DOAC, heparină sau dublă antiagregare",
+"sev": "high",
+"k": [
+[
+"CT la toți",
+"chiar și cu GCS 15"
+],
+[
+"< 1 h",
+"CT dacă are orice simptom sau semn"
+],
+[
+"Circa 1%",
+"hemoragie tardivă după CT normal"
+]
+],
+"ask": [
+"Medicamentul, doza și ora ultimei administrări",
+"CT cranian; adaugă CT cervical dacă are vârsta ≥ 65",
+"INR, trombocite, creatinină",
+"Anti-Xa sau timp de trombină, dacă ai"
+],
+"pearl": "Ajunge o cădere de la propria înălțime. Un examen normal nu exclude hemoragia.",
+"steps": [
+{
+"h": "CT cranian",
+"d": [],
+"n": "În 1 h dacă are vreun semn de risc. Altfel, în 8 h de la traumatism."
+},
+{
+"h": "Deficit focal sau GCS mic sub warfarină",
+"d": [],
+"n": "Antagonizează fără să aștepți CT-ul sau INR-ul."
+},
+{
+"h": "Hemoragie sub warfarină",
+"d": [
+"4F-PCC · 25-50 UI/kg i.v. după INR",
+"Vitamina K · 10 mg i.v. în 100 ml ser fiziologic în 30 min"
+],
+"n": "INR 2-3,9: 25; 4-6: 35; > 6: 50 UI/kg; max. 2500 / 3500 / 5000 UI. Ritm după prospect, niciodată > 8 ml/min. INR din nou la 15-30 min."
+},
+{
+"h": "Hemoragie sub DOAC",
+"d": [
+"Dabigatran: idarucizumab · 5 g i.v.",
+"Apixaban, rivaroxaban, edoxaban: 4F-PCC · 2000 UI i.v."
+],
+"n": "Idarucizumab: două flacoane de 2,5 g, fiecare în 5-10 min."
+},
+{
+"h": "CT normal și GCS 15",
+"d": [],
+"n": "Externare cu însoțitor dacă INR-ul nu e supraterapeutic. Supraveghere până la 24 h dacă INR > 3, e fragil sau singur."
+}
+],
+"warn": [
+"Să aștepți INR-ul când hemoragia e vizibilă",
+"Să te bazezi pe un INR normal la un pacient cu DOAC",
+"Vitamina K singură: acționează în 6-12 h",
+"Transfuzie de trombocite pentru aspirină, fără operație: poate dăuna"
+],
+"call": [
+"Orice hemoragie intracraniană → neurochirurg și ATI",
+"Modificare neurologică după CT normal → repetă CT-ul imediat"
+],
+"out": [
+"TAs < 160 mmHg dacă sângerează, mereu ≥ 110",
+"Plan scris: continuă sau oprește anticoagulantul",
+"Semne de revenire explicate"
+],
+"kw": [
+"subțierea sângelui",
+"warfarină",
+"DOAC",
+"cădere la vârstnic",
+"hematom subdural"
+],
+"ref": "NICE NG232 2023, ACEP 2023, ACC 2020"
+},
+{
+"id": "145",
+"sp": "trauma",
+"t": "Antagonizarea anticoagulantului în hemoragie",
+"s": "Hemoragie amenințătoare de viață sau în zonă critică sub anticoagulant",
+"sev": "max",
+"k": [
+[
+"10 mg i.v.",
+"vitamina K, mereu cu PCC"
+],
+[
+"5 g i.v.",
+"idarucizumab pentru dabigatran"
+],
+[
+"50 mg",
+"protamină, doza unică maximă"
+]
+],
+"ask": [
+"Ce medicament, doza, ultima administrare",
+"INR, aPTT, trombocite, fibrinogen",
+"Creatinină: acumulare de DOAC",
+"Probă de compatibilitate, calciu ionic"
+],
+"pearl": "Sângerarea minoră se comprimă, nu se antagonizează. Antagonizează dacă e intracraniană, instabil sau incontrolabilă.",
+"steps": [
+{
+"h": "Warfarină",
+"d": [
+"4F-PCC · 25 / 35 / 50 UI/kg i.v.",
+"Vitamina K · 10 mg i.v. în 100 ml ser fiziologic în 30 min"
+],
+"n": "INR 2-3,9 / 4-6 / > 6. Max. 2500 / 3500 / 5000 UI. Ritm după prospect, niciodată > 8 ml/min. Intracraniană cu INR 1,3-1,9: ia în calcul 10-20 UI/kg. Fără PCC: plasmă 10-15 ml/kg."
+},
+{
+"h": "Dabigatran",
+"d": [
+"Idarucizumab · 5 g i.v. (2 × 2,5 g, fiecare în 5-10 min)"
+],
+"n": "Dacă nu ai: 4F-PCC 50 UI/kg sau hemodializă."
+},
+{
+"h": "Apixaban, rivaroxaban, edoxaban",
+"d": [
+"4F-PCC · 2000 UI i.v. sau 25-50 UI/kg"
+],
+"n": "Andexanet: doar unde mai e comercializat, după prospect."
+},
+{
+"h": "Heparină nefracționată",
+"d": [
+"Protamină · 1 mg la 100 UI date în ultimele 2-3 h, i.v. în 10 min"
+],
+"n": "Max. 50 mg, niciodată mai repede de 5 mg/min."
+},
+{
+"h": "Enoxaparină",
+"d": [
+"Protamină · 1 mg per mg dacă < 8 h; 0,5 mg per mg dacă 8-12 h, i.v. în 10 min"
+],
+"n": "Max. 50 mg. Antagonizează doar circa 60%."
+},
+{
+"h": "DOAC luat acum < 2-4 h",
+"d": [
+"Cărbune activat · 50 g p.o."
+],
+"n": "Doar dacă e treaz, cu cale aeriană protejată."
+}
+],
+"warn": [
+"PCC fără vitamina K: INR-ul crește din nou în 12-24 h",
+"Vitamina K intramuscular: hematom",
+"Protamină rapid: hipotensiune, anafilaxie",
+"PCC după trombocitopenie indusă de heparină, dacă preparatul conține heparină"
+],
+"call": [
+"Hemoragie intracraniană, retroperitoneală sau de cale aeriană → ATI și chirurg",
+"Fără PCC sau antidot în spital → transferă devreme"
+],
+"out": [
+"INR la 15-30 min și 6 h",
+"Sursă controlată",
+"Tromboză urmărită după PCC"
+],
+"kw": [
+"warfarină",
+"DOAC",
+"PCC",
+"antidot",
+"INR mare",
+"protamină"
+],
+"ref": "ACC Expert Consensus 2020, AHA/ASA ICH 2022"
+},
+{
+"id": "146",
+"sp": "trauma",
+"t": "Traumatism toracic: hemotorax și volet costal",
+"s": "Traumatism toracic închis sau penetrant cu hipoxie, durere sau șoc",
+"sev": "max",
+"k": [
+[
+"≥ 1500 ml",
+"drenaj inițial: toracotomie"
+],
+[
+"≥ 200 ml/h",
+"timp de 2-4 h: operație"
+],
+[
+"≥ 3 coaste",
+"în ≥ 2 locuri: volet"
+]
+],
+"ask": [
+"eFAST înainte de radiografie",
+"Radiografie toracică, apoi CT cu contrast dacă e stabil",
+"EKG și troponină: contuzie cardiacă",
+"Gazometrie, probă de compatibilitate, INR"
+],
+"pearl": "La voletul costal hipoxia vine din contuzie, nu din mișcare. Maximum la 24-48 h.",
+"steps": [
+{
+"h": "Sub tensiune: hipotensiune, murmur vezicular absent",
+"d": [],
+"n": "Decompresie digitală sau cu ac (14G, 8 cm) în spațiul 4-5, imediat anterior de linia axilară medie. Fără radiografie înainte."
+},
+{
+"h": "Hemotorax: drenaj",
+"d": [
+"Lidocaină 1% · până la 20 ml local, max. 4,5 mg/kg",
+"Cefazolină · 2 g i.v. în 3-5 min, doză unică"
+],
+"n": "Dren 28-32 Fr, spațiul 4-5. Sânge pregătit înainte să deschizi."
+},
+{
+"h": "Șoc hemoragic < 3 h",
+"d": [
+"Acid tranexamic · 1 g i.v. în 100 ml ser fiziologic în 10 min",
+"Apoi acid tranexamic · 1 g i.v. în 500 ml ser fiziologic în 8 h"
+],
+"n": "Produse de sânge, nu litri de cristaloid."
+},
+{
+"h": "Analgezie, volet sau fracturi costale",
+"d": [
+"Paracetamol · 1 g i.v. în 15 min la 6 h",
+"Morfină · 0,05-0,1 mg/kg i.v. lent",
+"Ketamină · 0,1-0,3 mg/kg i.v. în 15 min"
+],
+"n": "Cere devreme bloc epidural, paravertebral sau de serratus."
+},
+{
+"h": "Hipoxie în ciuda analgeziei",
+"d": [],
+"n": "Oxigen cu flux înalt sau CPAP, cu pneumotoraxul drenat. Intubează dacă e epuizat sau PaO₂ < 60 mmHg."
+}
+],
+"warn": [
+"Presiune pozitivă cu pneumotorax nedrenat: devine sufocant",
+"Clamparea drenului în hemotoraxul masiv",
+"Exces de lichide pe plămân contuzionat",
+"Externare la vârsta ≥ 65 cu ≥ 3 fracturi costale"
+],
+"call": [
+"Hemotorax masiv, tamponadă sau mediastin lărgit → chirurgie toracică acum",
+"Volet sau ≥ 3 coaste la vârsta ≥ 65 → ATI"
+],
+"out": [
+"Radiografie după dren",
+"Drenaj măsurat din oră în oră",
+"Tuse și spirometrie stimulativă"
+],
+"kw": [
+"fracturi costale",
+"dren toracic",
+"pneumotorax sufocant",
+"contuzie pulmonară",
+"toracotomie"
+],
+"ref": "ATLS 11th ed. 2025, EAST, WTA"
+},
+{
+"id": "147",
+"sp": "trauma",
+"t": "Traumatism abdominal",
+"s": "Traumatism abdominal închis sau penetrant",
+"sev": "max",
+"k": [
+[
+"FAST +",
+"plus șoc: laparotomie"
+],
+[
+"CT",
+"doar dacă e stabil hemodinamic"
+],
+[
+"Semnul centurii",
+"suspectează leziune intestinală"
+]
+],
+"ask": [
+"FAST, repetă dacă starea se schimbă",
+"CT cu contrast i.v. dacă e stabil",
+"Hemogramă, lactat, lipază, probe hepatice, probă de compatibilitate",
+"Sumar de urină și hCG"
+],
+"pearl": "Un FAST negativ nu exclude leziunea intestinală, retroperitoneală sau, precoce, de organ solid.",
+"steps": [
+{
+"h": "Instabil: șoc",
+"d": [
+"Acid tranexamic · 1 g i.v. în 100 ml ser fiziologic în 10 min",
+"Apoi acid tranexamic · 1 g i.v. în 500 ml ser fiziologic în 8 h"
+],
+"n": "Transfuzie masivă 1:1:1. TAs 80-90 mmHg dacă nu are traumatism cranian."
+},
+{
+"h": "Instabil și FAST pozitiv",
+"d": [],
+"n": "Sala de operație. Fără CT, fără alte investigații."
+},
+{
+"h": "Instabil și FAST negativ",
+"d": [],
+"n": "Caută în torace, bazin, oase lungi. Repetă FAST în câteva minute."
+},
+{
+"h": "Penetrant sau suspiciune de perforație",
+"d": [
+"Ceftriaxonă · 2 g i.v. în 30 min",
+"Metronidazol · 500 mg i.v. în 30 min"
+],
+"n": "Înainte de incizie. Oprește la 24 h după operație."
+},
+{
+"h": "Leziune de organ solid, stabil",
+"d": [
+"Morfină · 0,05-0,1 mg/kg i.v. lent"
+],
+"n": "Internează, examen seriat, hemoglobină la 6 h. Extravazare de contrast: angioembolizare."
+}
+],
+"warn": [
+"Extragerea unui obiect înfipt în afara sălii de operație",
+"Prima hemoglobină normală luată drept lipsa hemoragiei",
+"Să nu dai analgezie ca să nu maschezi examenul",
+"Externarea unui semn de centură după un CT normal, fără supraveghere"
+],
+"call": [
+"Peritonită, eviscerație sau împușcare transperitoneală → laparotomie",
+"Șoc fără chirurg → transferă acum, cu sângele curgând"
+],
+"out": [
+"Examen abdominal seriat",
+"Hemoglobină și lactat repetate",
+"Vaccin antitetanic la zi",
+"Culoarea urinei verificată"
+],
+"kw": [
+"ruptură de splină",
+"ruptură hepatică",
+"plagă înjunghiată",
+"plagă împușcată",
+"hemoperitoneu"
+],
+"ref": "ATLS 11th ed. 2025, WSES, EAST"
+},
+{
+"id": "148",
+"sp": "trauma",
+"t": "Fractură de bazin instabilă",
+"s": "Traumă cu energie mare, durere de bazin și șoc",
+"sev": "max",
+"k": [
+[
+"Trohantere",
+"nivelul centurii pelvine, nu crestele iliace"
+],
+[
+"Câțiva litri",
+"se pot ascunde în retroperitoneu"
+],
+[
+"1 examinare",
+"nu face niciodată manevra de deschidere a bazinului"
+]
+],
+"ask": [
+"Radiografie de bazin în camera de resuscitare",
+"FAST: sângerează și în abdomen?",
+"Gazometrie, INR, fibrinogen, probă de compatibilitate",
+"Perineu, rect, vagin, meat: sânge?"
+],
+"pearl": "Închide bazinul la suspiciune, înaintea radiografiei. Centura pelvină e primul hemostatic.",
+"steps": [
+{
+"h": "Închide-l",
+"d": [],
+"n": "Centură sau cearșaf la nivelul trohanterelor mari, genunchii lipiți, picioarele în rotație internă."
+},
+{
+"h": "Hemoragie < 3 h",
+"d": [
+"Acid tranexamic · 1 g i.v. în 100 ml ser fiziologic în 10 min",
+"Apoi acid tranexamic · 1 g i.v. în 500 ml ser fiziologic în 8 h",
+"Calciu gluconic 10% · 30 ml i.v. în 10 min"
+],
+"n": "Transfuzie masivă 1:1:1. TAs 80-90 mmHg dacă nu are traumatism cranian."
+},
+{
+"h": "FAST pozitiv și instabil",
+"d": [],
+"n": "Laparotomie cu meșaj preperitoneal și fixare externă."
+},
+{
+"h": "FAST negativ și instabil",
+"d": [],
+"n": "Meșaj preperitoneal sau angioembolizare, care e mai rapidă."
+},
+{
+"h": "Fractură deschisă: plagă perineală, rectală sau vaginală",
+"d": [
+"Ceftriaxonă · 2 g i.v. în 30 min",
+"Metronidazol · 500 mg i.v. în 30 min"
+],
+"n": "Antitetanic. Consult chirurgical precoce."
+},
+{
+"h": "Durere",
+"d": [
+"Ketamină · 0,1-0,3 mg/kg i.v. în 15 min",
+"Fentanil · 0,5-1 mcg/kg i.v. lent"
+]
+}
+],
+"warn": [
+"Centura pe crestele iliace: nu închide",
+"Compresii repetate pe bazin: mobilizează cheagul",
+"Sondă urinară cu sânge la meat: întâi uretrografie",
+"Întoarcerea în bloc înainte de centură"
+],
+"call": [
+"Orice bazin instabil → ortoped, chirurg și radiologie intervențională împreună",
+"Fără angiografie sau meșaj → transferă cu centura pusă"
+],
+"out": [
+"Pulsuri distale și sensibilitate",
+"Pielea de sub centură; scoate-o în 24 h",
+"Lactat și hemoglobină repetate",
+"Tușeu vaginal și rectal notate"
+],
+"kw": [
+"inel pelvin",
+"bazin în carte deschisă",
+"centură pelvină",
+"hematom retroperitoneal"
+],
+"ref": "ATLS 11th ed. 2025, WSES 2017"
+},
+{
+"id": "149",
+"sp": "trauma",
+"t": "Traumatism de coloană cervicală",
+"s": "Traumă cervicală cu durere, deficit sau conștiență alterată",
+"sev": "high",
+"k": [
+[
+"NEXUS 0/5",
+"fără imagistică dacă < 65 de ani"
+],
+[
+"CT",
+"prima investigație, nu radiografia"
+],
+[
+"C3-C5",
+"diafragm în pericol"
+]
+],
+"ask": [
+"CT cervical la orice criteriu NEXUS sau vârsta ≥ 65",
+"Nivel motor, nivel senzitiv, sensibilitate perianală",
+"Capacitate vitală și CO₂ dacă are deficit",
+"RMN dacă are deficit sau CT-ul nu îl explică"
+],
+"pearl": "Hipotensiunea cu bradicardie și piele caldă sugerează șoc neurogen, dar exclude întâi hemoragia.",
+"steps": [
+{
+"h": "NEXUS, toate cinci absente",
+"d": [],
+"n": "Durere pe linia mediană, deficit focal, vigilență alterată, intoxicație, leziune dureroasă care distrage. Toate absente și < 65 de ani: eliberezi clinic."
+},
+{
+"h": "Limitează mișcarea",
+"d": [],
+"n": "Guler, blocuri laterale, stabilizare manuală în ax. Jos de pe targa rigidă cât mai repede."
+},
+{
+"h": "Cale aeriană",
+"d": [
+"Ketamină · 1-2 mg/kg i.v.",
+"Rocuroniu · 1,2 mg/kg i.v."
+],
+"n": "Intubează la leziune completă deasupra C5, capacitate vitală < 15 ml/kg sau CO₂ în creștere. Videolaringoscop."
+},
+{
+"h": "Șoc neurogen",
+"d": [
+"Noradrenalină · 0,05-0,5 mcg/kg/min i.v.",
+"Atropină · 1 mg i.v. la 3-5 min, max. 3 mg"
+],
+"n": "Întâi lichide 500-1000 ml. TAM ≥ 75-80 mmHg timp de 3-7 zile, max. 90-95. Noradrenalină: 8 mg în 250 ml glucoză 5% (32 mcg/ml)."
+},
+{
+"h": "Durere",
+"d": [
+"Paracetamol · 1 g i.v. în 15 min la 6 h",
+"Morfină · 0,05-0,1 mg/kg i.v. lent"
+]
+}
+],
+"warn": [
+"Să pui șocul pe seama măduvei fără să excluzi hemoragia",
+"Guler forțat în spondilita anchilozantă: păstrează-i poziția",
+"Metilprednisolon în doze mari: nu de rutină",
+"Doar radiografie simplă ca să eliberezi un adult"
+],
+"call": [
+"Fractură, luxație sau deficit → chirurgie spinală acum; decompresie ideal < 24 h",
+"Nivel C5 sau mai sus → ATI"
+],
+"out": [
+"Examen neurologic repetat, cu ora notată",
+"Sondă urinară dacă are deficit",
+"Punctele de presiune protejate",
+"Restul coloanei investigat imagistic"
+],
+"kw": [
+"fractură cervicală",
+"tetraplegie",
+"guler cervical",
+"șoc neurogen",
+"NEXUS"
+],
+"ref": "NEXUS, Canadian C-Spine Rule, AO Spine 2024"
+},
+{
+"id": "150",
+"sp": "trauma",
+"t": "Fractură deschisă",
+"s": "Fractură care comunică cu o plagă",
+"sev": "high",
+"k": [
+[
+"< 1 h",
+"prima doză de antibiotic"
+],
+[
+"< 24 h",
+"debridare chirurgicală"
+],
+[
+"2 g i.v.",
+"cefazolină; 3 g dacă ≥ 120 kg"
+]
+],
+"ask": [
+"Pulsuri, sensibilitate și mișcare înainte și după reducere",
+"Radiografie în două incidențe, cu ambele articulații",
+"Fotografiază plaga, apoi acoper-o",
+"Angio-CT dacă pulsul e anormal după reducere"
+],
+"pearl": "O plagă mică peste o fractură e fractură deschisă până când chirurgul dovedește contrariul.",
+"steps": [
+{
+"h": "Antibiotic acum",
+"d": [
+"Cefazolină · 2 g i.v. în 3-5 min la 8 h"
+],
+"n": "Alergie severă la penicilină sau cefalosporine: clindamicină 900 mg i.v. în 30 min la 8 h."
+},
+{
+"h": "Mare, zdrobită sau foarte murdară: Gustilo III",
+"d": [
+"Ceftriaxonă · 2 g i.v. în 30 min la 24 h în loc de cefazolină",
+"sau adaugă Gentamicină · 5 mg/kg i.v. în 100 ml ser fiziologic în 30-60 min la 24 h"
+],
+"n": "Evită gentamicina în șoc sau insuficiență renală."
+},
+{
+"h": "Pământ, fermă sau fecale",
+"d": [
+"Adaugă Metronidazol · 500 mg i.v. în 30 min la 8 h"
+],
+"n": "Acoperă anaerobii, inclusiv Clostridium."
+},
+{
+"h": "Tetanos",
+"d": [
+"Vaccin antitetanic · 0,5 ml i.m. dacă ≥ 5 ani, < 3 doze sau necunoscut",
+"Imunoglobulină antitetanică · 250 UI i.m. dacă < 3 doze sau necunoscut"
+],
+"n": "În locuri diferite."
+},
+{
+"h": "Durere, reducere și acoperire",
+"d": [
+"Ketamină · 0,1-0,3 mg/kg i.v. în 15 min"
+],
+"n": "Scoate resturile mari, pansament umezit cu ser fiziologic, aliniază și pune atelă."
+}
+],
+"warn": [
+"Să amâni antibioticul pentru radiografie",
+"Explorarea sau irigarea cu presiune mare în UPU",
+"Descoperirea repetată a plăgii",
+"Sutura plăgii în UPU"
+],
+"call": [
+"Toate → ortoped acum",
+"Fără puls după realiniere sau sindrom de compartiment → sala de operație imediat"
+],
+"out": [
+"Puls notat după imobilizare",
+"Ora antibioticului notată",
+"Oprește la 24 h după închidere; tipul III max. 72 h"
+],
+"kw": [
+"fractură deschisă de gambă",
+"Gustilo",
+"os la vedere",
+"tibie"
+],
+"ref": "ACS TQIP Orthopaedic Trauma, AAOS 2022, BOAST 4"
+},
+{
+"id": "151",
+"sp": "trauma",
+"t": "Fractură de șold la vârstnic",
+"s": "Cădere, durere inghinală, picior scurtat și în rotație externă",
+"sev": "high",
+"k": [
+[
+"< 24-48 h",
+"operație"
+],
+[
+"Bloc nervos",
+"cel mai bun analgezic, scade opioidele"
+],
+[
+"2-10%",
+"nu se văd pe prima radiografie"
+]
+],
+"ask": [
+"Radiografie de bazin față și șold profil; RMN sau CT dacă e negativă și nu poate merge",
+"EKG, hemogramă, ionogramă, creatinină, INR",
+"CK dacă a stat mult la podea",
+"De ce a căzut? Sincopă, sepsis, AVC"
+],
+"pearl": "Fiecare oră la pat aduce delirium, pneumonie și escare. Corectează ce e rapid; nu aștepta perfecțiunea.",
+"steps": [
+{
+"h": "Durere la sosire",
+"d": [
+"Paracetamol · 1 g i.v. în 15 min la 6-8 h"
+],
+"n": "15 mg/kg dacă < 50 kg. Maximum 3 g/zi dacă e fragil."
+},
+{
+"h": "Bloc de fascia iliaca sau femural",
+"d": [
+"Bupivacaină 0,25% · 30 ml (75 mg), max. 2 mg/kg"
+],
+"n": "Ecoghidat, aspiră la fiecare 5 ml. Sub 40 kg redu volumul. Emulsie lipidică 20% la îndemână."
+},
+{
+"h": "Încă are durere",
+"d": [
+"Morfină · 1-2 mg i.v. la 5-10 min, titrat"
+],
+"n": "Insuficiență renală: fentanil 12,5-25 mcg i.v."
+},
+{
+"h": "Lichide",
+"d": [
+"Ringer lactat · 250-500 ml i.v. în 1-2 h"
+],
+"n": "Reascultă plămânii. Apoi după aport."
+},
+{
+"h": "Înainte de operație",
+"d": [
+"Cefazolină · 2 g i.v. în ultimele 60 min înainte de incizie",
+"Enoxaparină · 40 mg s.c. la 24 h"
+],
+"n": "Enoxaparina cu ≥ 12 h înainte de rahianestezie. 30 mg dacă clearance-ul < 30 ml/min."
+}
+],
+"warn": [
+"Să trimiți acasă, cu radiografie normală, un pacient care nu poate merge",
+"AINS la fragili sau renali",
+"Amânarea operației pentru o ecografie care nu schimbă nimic",
+"Benzodiazepine pentru agitație: mai mult delirium"
+],
+"call": [
+"Toți → ortoped și geriatru la internare",
+"Anticoagulat → stabilește azi cu ATI antagonizarea sau momentul operației"
+],
+"out": [
+"Saltea antiescare, călcâiele ridicate de pe pat",
+"Screening de delirium (4AT)",
+"Ultimul aport oral notat"
+],
+"kw": [
+"șold rupt",
+"col femural",
+"cădere la vârstnic",
+"fascia iliaca"
+],
+"ref": "AAOS 2021, NICE CG124"
+},
+{
+"id": "152",
+"sp": "trauma",
+"t": "Sindrom de compartiment",
+"s": "Durere severă de membru după fractură, strivire, gips sau reperfuzie",
+"sev": "max",
+"k": [
+[
+"≤ 30 mmHg",
+"diastolica minus compartimentul"
+],
+[
+"Întindere pasivă",
+"durere: cel mai precoce semn"
+],
+[
+"< 6 h",
+"până la fasciotomie"
+]
+],
+"ask": [
+"Diagnostic clinic: durere disproporționată",
+"Presiune compartimentală dacă e sedat sau ai dubii",
+"CK, potasiu, creatinină, urină",
+"Ora traumatismului și a debutului"
+],
+"pearl": "Pulsurile rămân prezente până foarte târziu. Dacă aștepți tabloul clasic complet, aștepți necroza.",
+"steps": [
+{
+"h": "Eliberează tot",
+"d": [],
+"n": "Despică gipsul și vata până la piele, scoate pansamentele. Membrul la nivelul inimii, nu ridicat."
+},
+{
+"h": "Reface perfuzia",
+"d": [
+"NaCl 0,9% · 500 ml i.v. în 15-30 min"
+],
+"n": "Corectează hipotensiunea: scade presiunea de perfuzie. Oxigen."
+},
+{
+"h": "Durere",
+"d": [
+"Morfină · 0,05-0,1 mg/kg i.v. lent"
+],
+"n": "Nevoia crescândă de opioid e un semn, nu un moft."
+},
+{
+"h": "Fără ameliorare în 30 min sau delta ≤ 30 mmHg",
+"d": [],
+"n": "Fasciotomia tuturor compartimentelor. Delta = presiunea diastolică minus presiunea compartimentală."
+},
+{
+"h": "CK > 5000 U/l sau urină închisă",
+"d": [
+"NaCl 0,9% · 500-1000 ml/h i.v. inițial"
+],
+"n": "Țintă diureză 200-300 ml/h. Redu dacă nu urinează."
+},
+{
+"h": "K⁺ ≥ 6,5 mEq/l sau modificări EKG",
+"d": [
+"Calciu gluconic 10% · 30 ml i.v. în 5-10 min"
+],
+"n": "Apoi tratează ca hiperpotasemie."
+}
+],
+"warn": [
+"Să îl excluzi pentru că are puls",
+"Bloc nervos fără să anunți chirurgul: maschează durerea",
+"Gheață sau ridicarea membrului: mai puțină perfuzie",
+"O singură presiune normală cu simptome persistente"
+],
+"call": [
+"Doar suspiciunea → ortoped sau chirurg vascular la pat, acum",
+"Prezentare > 24-48 h → decide chirurgul: fasciotomia poate dăuna"
+],
+"out": [
+"Durerea la întindere pasivă notată din oră în oră",
+"Sensibilitatea în primul spațiu interdigital",
+"CK și K⁺ la 6 h",
+"Nimic per os"
+],
+"kw": [
+"gips strâns",
+"fractură de tibie",
+"strivire",
+"fasciotomie",
+"rabdomioliză"
+],
+"ref": "BOAST 2016, AAOS 2018"
+},
+{
+"id": "153",
+"sp": "trauma",
+"t": "Luxație de umăr",
+"s": "Umăr deformat și dureros după cădere sau convulsii",
+"sev": "mod",
+"k": [
+[
+"95%",
+"sunt anterioare"
+],
+[
+"Nervul axilar",
+"testează înainte și după"
+],
+[
+"Semnul becului",
+"posterioară: convulsii, electrocutare"
+]
+],
+"ask": [
+"Radiografie de față plus axilară sau Y scapular",
+"Sensibilitate pe deltoid, puls radial",
+"Primul episod? Timpul de la traumatism",
+"Fractură de col humeral?"
+],
+"pearl": "Cea mai bună tehnică e cea lentă: pacient relaxat, tracțiune constantă, fără forță.",
+"steps": [
+{
+"h": "Analgezie",
+"d": [
+"Lidocaină 1% · 20 ml (200 mg) intraarticular, max. 4,5 mg/kg"
+],
+"n": "Lateral, la 2 cm sub acromion. Aspiră, injectează în 30 s, așteaptă 15 min."
+},
+{
+"h": "Dacă nu merge: sedare",
+"d": [
+"Propofol · 0,5-1 mg/kg i.v. în 1-2 min, apoi 0,25-0,5 mg/kg",
+"sau Ketamină · 1 mg/kg i.v. în 1-2 min"
+],
+"n": "Doză mai mică la vârstnici. Monitor, oxigen, capnografie, al doilea medic."
+},
+{
+"h": "Reducere anterioară",
+"d": [],
+"n": "Rotație externă, Cunningham, manipulare scapulară sau tracțiune-contratracțiune."
+},
+{
+"h": "Reducere posterioară",
+"d": [],
+"n": "Cu ortopedul: tracțiune axială și rotație externă blândă."
+},
+{
+"h": "După",
+"d": [
+"Ibuprofen · 400 mg p.o. la 8 h",
+"Paracetamol · 1 g p.o. la 6-8 h, max. 4 g/zi"
+],
+"n": "Eșarfă 1-3 săptămâni, apoi kinetoterapie."
+}
+],
+"warn": [
+"Reducere cu fractură de col humeral: o deplasează",
+"Metoda Hipocrate sau Kocher cu forță: fractură, leziune nervoasă",
+"Să ratezi o luxație posterioară doar pe radiografia de față",
+"Să nu notezi examenul nervului înainte de reducere"
+],
+"call": [
+"Fractură-luxație, > 3 săptămâni sau 2 încercări eșuate → ortoped",
+"Fără puls sau mână rece → chirurg vascular acum"
+],
+"out": [
+"Radiografie după reducere",
+"Sensibilitatea pe deltoid și pulsul reverificate",
+"Complet treaz după sedare",
+"Vârsta > 40: verifică coafa rotatorilor în 1-2 săptămâni"
+],
+"kw": [
+"umăr dislocat",
+"umăr sărit",
+"convulsii",
+"Hill-Sachs",
+"Bankart"
+],
+"ref": "ACEP procedural sedation 2014, BESS/BOA"
+},
+{
+"id": "154",
+"sp": "trauma",
+"t": "Plăgi: sutură, antibiotic și tetanos",
+"s": "Plăgi tăiate și înțepate",
+"sev": "mod",
+"k": [
+[
+"Fără antibiotic",
+"în plăgile simple și curate"
+],
+[
+"≥ 5 ani",
+"plagă murdară: vaccinează"
+],
+[
+"250 UI i.m.",
+"imunoglobulină antitetanică"
+]
+],
+"ask": [
+"Mecanism, timp, corp străin, ocupație, mâna dominantă",
+"Sensibilitate, tendoane și perfuzie înainte de anestezie",
+"Radiografie la sticlă, metal sau plagă peste articulație",
+"Doze antitetanice: câte, când"
+],
+"pearl": "Irigarea previne mai multe infecții decât orice antibiotic: 50-100 ml per cm. Merge și apa de la robinet.",
+"steps": [
+{
+"h": "Anesteziază",
+"d": [
+"Lidocaină 1% · max. 4,5 mg/kg (300 mg)",
+"Cu adrenalină · max. 7 mg/kg (500 mg)"
+],
+"n": "1% = 10 mg/ml. Infiltrează lent, prin marginile plăgii."
+},
+{
+"h": "Suturezi sau lași deschis",
+"d": [],
+"n": "Suturează dacă e curată și < 12-18 h; fața până la 24 h. Lasă deschisă dacă e infectată, devitalizată sau înțepată adânc."
+},
+{
+"h": "Antibiotic DA",
+"d": [
+"Cefalexină · 500 mg p.o. la 6 h timp de 3-5 zile"
+],
+"n": "Contaminare mare, strivire, tendon, articulație sau cartilaj expus, imunosupresie. Mușcături: vezi fișa de mușcături. În rest, NU."
+},
+{
+"h": "Tetanos, plagă minoră curată",
+"d": [
+"Vaccin antitetanic · 0,5 ml i.m. dacă ≥ 10 ani, < 3 doze sau necunoscut"
+],
+"n": "Fără imunoglobulină."
+},
+{
+"h": "Tetanos, plagă murdară sau profundă",
+"d": [
+"Vaccin antitetanic · 0,5 ml i.m. dacă ≥ 5 ani, < 3 doze sau necunoscut",
+"Imunoglobulină antitetanică · 250 UI i.m. dacă < 3 doze sau necunoscut"
+],
+"n": "În alt loc decât vaccinul."
+}
+],
+"warn": [
+"Testarea sensibilității după anestezie",
+"Sticlă ratată: mereu radiografie",
+"Sutură peste o articulație fără să excluzi plaga articulară",
+"Antibiotic în loc de irigare"
+],
+"call": [
+"Tendon, nerv, articulație, vas, marginea pleoapei → chirurg",
+"Injectare cu presiune mare, chiar minusculă → chirurgia mâinii acum"
+],
+"out": [
+"Funcția notată",
+"Scoaterea firelor: față 5, scalp 7-10, trunchi 10, membre 10-14 zile",
+"Semne de infecție explicate",
+"Carnet de vaccinări actualizat"
+],
+"kw": [
+"tăietură",
+"copci",
+"plagă tăiată",
+"vaccin tetanos",
+"călcat în cui"
+],
+"ref": "CDC tetanus guidance, ACEP, WHO"
+},
+{
+"id": "155",
+"sp": "trauma",
+"t": "Mușcături de animal și de om",
+"s": "Orice leziune a pielii făcută de dinți",
+"sev": "mod",
+"k": [
+[
+"875/125 mg",
+"amoxicilină-acid clavulanic"
+],
+[
+"20 UI/kg",
+"imunoglobulină antirabică"
+],
+[
+"15 min",
+"spălare cu apă și săpun"
+]
+],
+"ask": [
+"Animalul, stăpânul, vaccinarea, provocat sau nu",
+"Mână, articulație sau tendon afectat?",
+"Radiografie: mușcături la mână, de pisică, fragmente de dinte",
+"Tetanos, splină, imunosupresie, boală hepatică"
+],
+"pearl": "O plagă pe articulația degetului după o bătaie e mușcătură de om în articulație până la proba contrarie.",
+"steps": [
+{
+"h": "Spală",
+"d": [
+"Povidonă iodată · topic după spălare"
+],
+"n": "15 min, apoi irigă. Debridează țesutul mort."
+},
+{
+"h": "Suturezi?",
+"d": [],
+"n": "Fața: da, după irigare. Mână, plagă înțepată, pisică, om sau > 12 h: lasă deschis."
+},
+{
+"h": "Antibiotic DA: pisică, om, mână, față, plagă înțepată, suturată, imunosupresat",
+"d": [
+"Amoxicilină-acid clavulanic · 875/125 mg p.o. la 12 h timp de 3-5 zile"
+],
+"n": "Alergie: doxiciclină 100 mg la 12 h plus metronidazol 500 mg la 8 h p.o. Mușcătură superficială de câine: NU."
+},
+{
+"h": "Deja infectată sau profundă la mână",
+"d": [
+"Ampicilină-sulbactam · 3 g i.v. în 100 ml ser fiziologic în 30 min la 6 h"
+],
+"n": "Cultură și lavaj chirurgical."
+},
+{
+"h": "Risc de rabie",
+"d": [
+"Vaccin antirabic · 1 doză i.m. în deltoid zilele 0, 3, 7, 14",
+"Imunoglobulină antirabică · 20 UI/kg în plagă și în jurul ei"
+],
+"n": "Produs ecvin: 40 UI/kg. Nu după ziua 7 de vaccin. Imunosupresat: și ziua 28. Deja vaccinat: zilele 0 și 3, fără imunoglobulină."
+},
+{
+"h": "Tetanos",
+"d": [
+"Vaccin antitetanic · 0,5 ml i.m. dacă ≥ 5 ani, < 3 doze sau necunoscut"
+],
+"n": "< 3 doze sau necunoscut: adaugă imunoglobulină 250 UI i.m."
+}
+],
+"warn": [
+"Doar cefalexină: nu acoperă Pasteurella sau Eikenella",
+"Vaccin antirabic în fesă",
+"Lilieci: vaccinează chiar și fără plagă vizibilă",
+"Mușcătură de om: să nu evaluezi hepatita B și HIV"
+],
+"call": [
+"Articulație, tendon sau infecție extensivă la mână → chirurgia mâinii acum",
+"Febră sau șoc după mușcătură de câine, fără splină → ATI"
+],
+"out": [
+"Control la 24-48 h",
+"Animal observat 10 zile dacă e câine sau pisică",
+"Datele vaccinului notate"
+],
+"kw": [
+"mușcătură de câine",
+"mușcătură de pisică",
+"mușcătură în bătaie",
+"turbare",
+"lovitură cu pumnul"
+],
+"ref": "IDSA 2014, CDC rabies PEP, WHO 2018"
+},
+{
+"id": "156",
+"sp": "trauma",
+"t": "Arsuri majore",
+"s": "Arsuri de gradul doi sau trei ≥ 20% din suprafața corporală sau de cale aeriană",
+"sev": "max",
+"k": [
+[
+"2 ml/kg/%",
+"Ringer în 24 h"
+],
+[
+"8 h",
+"jumătate, socotit de la arsură"
+],
+[
+"0,5 ml/kg/h",
+"ținta de diureză"
+]
+],
+"ask": [
+"% ars: regula lui nouă, fără gradul unu",
+"Ora arsurii, greutatea, spațiu închis",
+"Gazometrie cu carboxihemoglobină, lactat",
+"CK, K⁺ și EKG dacă e electrică"
+],
+"pearl": "Formula dă doar ritmul de pornire. Din prima oră comandă diureza.",
+"steps": [
+{
+"h": "Cale aeriană și oxigen",
+"d": [
+"Oxigen · 100% pe mască cu rezervor"
+],
+"n": "Răgușeală, stridor, gură arsă sau arsură facială profundă: intubează devreme, sondă ≥ 8 mm."
+},
+{
+"h": "Lichide",
+"d": [
+"Ringer lactat · 2 ml × kg × % ars i.v. în 24 h"
+],
+"n": "80 kg, 30%: 4800 ml; 300 ml/h în primele 8 h. Electrică de înaltă tensiune: 4 ml."
+},
+{
+"h": "Ajustează în fiecare oră",
+"d": [],
+"n": "Diureză 0,5 ml/kg/h (75-100 ml/h la electrică cu urină închisă). Modifică ritmul cu 20-25%."
+},
+{
+"h": "Fum plus comă, șoc sau lactat ≥ 8-10 mmol/l",
+"d": [
+"Hidroxocobalamină · 5 g i.v. în 200 ml ser fiziologic în 15 min"
+],
+"n": "Cianuri. Se pot repeta 5 g."
+},
+{
+"h": "Durere",
+"d": [
+"Morfină · 0,05-0,1 mg/kg i.v. lent, titrat",
+"Ketamină · 0,1-0,3 mg/kg i.v. în 15 min"
+],
+"n": "Doar i.v., niciodată i.m."
+},
+{
+"h": "Plagă",
+"d": [
+"Vaccin antitetanic · 0,5 ml i.m. dacă ≥ 5 ani, < 3 doze sau necunoscut"
+],
+"n": "Răcește 20 min cu apă curentă în primele 3 h, apoi acoperă curat și uscat, ține-l cald. < 3 doze sau necunoscut: adaugă imunoglobulină 250 UI i.m."
+}
+],
+"warn": [
+"Antibiotic sistemic profilactic: nu",
+"Gheață: adâncește arsura, hipotermie",
+"Să socotești eritemul: exces de lichide",
+"SpO₂ normală luată drept lipsa monoxidului de carbon"
+],
+"call": [
+"≥ 10% grosime parțială, orice grosime totală, față, mâini, organe genitale, articulații, inhalare, electrică, chimică → centru de arși",
+"Circumferențială fără puls sau cu ventilație slabă → escarotomie acum"
+],
+"out": [
+"Diureză orară pe sondă",
+"Inele și haine scoase",
+"Pulsuri distale din oră în oră"
+],
+"kw": [
+"foc",
+"opărire",
+"Parkland",
+"inhalare de fum",
+"electrocutare"
+],
+"ref": "American Burn Association 2023, ABLS, ATLS 11th ed. 2025"
+},
+{
+"id": "157",
+"sp": "trauma",
+"t": "Șoc termic",
+"s": "Temperatură centrală > 40 °C cu stare mentală alterată",
+"sev": "max",
+"k": [
+[
+"> 40 °C",
+"rectal, plus confuzie"
+],
+[
+"< 30 min",
+"până sub 39 °C"
+],
+[
+"39 °C",
+"oprește răcirea activă"
+]
+],
+"ask": [
+"Temperatură rectală sau esofagiană",
+"Glicemie, Na⁺, K⁺, gazometrie, lactat",
+"CK, creatinină, probe hepatice, INR",
+"EKG; CT sau puncție lombară dacă nu își revine"
+],
+"pearl": "Întâi răcești, apoi transporți și investighezi. Transpirația nu îl exclude.",
+"steps": [
+{
+"h": "Cale aeriană, glicemie, dezbracă",
+"d": [
+"Dacă e mică: Glucoză 50% · 50 ml (25 g) i.v. în 3-5 min"
+],
+"n": "Intubează dacă nu își protejează calea aeriană: rocuroniu, nu succinilcolină, dacă K⁺ sau CK pot fi mari."
+},
+{
+"h": "Răcire: tânăr, la efort",
+"d": [],
+"n": "Imersie până la gât în apă cu gheață sau rece, cu apa agitată."
+},
+{
+"h": "Răcire: vârstnic sau fără cadă",
+"d": [],
+"n": "Pulverizează apă călduță plus ventilatoare, pungi cu gheață la gât, axile și inghinal, cearșafuri ude schimbate des."
+},
+{
+"h": "Lichide",
+"d": [
+"Ringer lactat sau ser fiziologic · 500 ml i.v. în 15 min"
+],
+"n": "Repetă după răspuns, de obicei 1-2 l în prima oră. Mai puțin la vârstnici."
+},
+{
+"h": "Frison, agitație sau convulsii",
+"d": [
+"Midazolam · 2-2,5 mg i.v. în 2 min, repetă la 5 min",
+"Convulsii: Lorazepam · 4 mg i.v. în 2 min"
+],
+"n": "Atenție la respirație."
+},
+{
+"h": "La 39 °C",
+"d": [],
+"n": "Oprește, usucă, monitorizează: pot apărea și hipotermie, și revenirea febrei."
+}
+],
+"warn": [
+"Paracetamol, aspirină sau AINS: aici inutile și toxice",
+"Dantrolen: nu se recomandă",
+"Termometru axilar sau auricular: subestimează",
+"Să presupui căldura la un febril: gândește-te la sepsis, sindrom serotoninergic"
+],
+"call": [
+"Toți → ATI sau pat monitorizat",
+"INR, transaminaze sau CK în creștere ori anurie → ATI și transfer precoce"
+],
+"out": [
+"Temperatură centrală la 5 min, apoi din oră în oră",
+"CK, probe hepatice și INR la 12-24 h",
+"Diureză > 0,5 ml/kg/h",
+"Lista de medicamente: anticolinergice, diuretice"
+],
+"kw": [
+"hipertermie",
+"leșin la căldură",
+"caniculă",
+"maraton",
+"la efort"
+],
+"ref": "SCCM 2025, Wilderness Medical Society 2024"
+}
+]

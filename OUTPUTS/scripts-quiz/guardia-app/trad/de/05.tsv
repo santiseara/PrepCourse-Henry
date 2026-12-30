@@ -1,0 +1,301 @@
+2174	INR > 1,5 (Grad III)
+2175	Thrombozyten < 100.000/mm³ (Grad III)
+2176	Leukozyten > 18.000/mm³ (Grad II)
+2177	Tastbare, druckschmerzhafte Resistenz im rechten Oberbauch (Grad II)
+2178	Symptome seit > 72 h (Grad II)
+2179	Ausgeprägte lokale Entzündung: Gangrän, Abszess, gallige Peritonitis, emphysematös (Grad II)
+2180	Grad I: leicht
+2181	Antibiotika und frühe laparoskopische Cholezystektomie.
+2182	Grad II: mittelschwer
+2183	Antibiotika und frühe Cholezystektomie in erfahrenem Zentrum. Drainage, wenn OP nicht möglich.
+2184	Grad III: schwer
+2185	Organunterstützung, Intensivstation, Breitspektrumantibiotika. Dringend Drainage oder OP je nach OP-Fähigkeit.
+2186	Die Punkte sind nur ein Code: jede Organdysfunktion = Grad III, jedes lokale Kriterium ohne Organdysfunktion = Grad II.
+2187	MASCC
+2188	Febrile Neutropenie: niedriges oder hohes Risiko
+2189	Symptomlast
+2190	Schwere Symptome oder moribund
+2191	Mäßige Symptome
+2192	Keine oder leichte Symptome
+2193	RR systolisch über 90 mmHg
+2194	Keine COPD
+2195	Solider Tumor oder hämatologische Neoplasie ohne frühere Pilzinfektion
+2196	Keine Dehydratation mit Bedarf an i.v. Flüssigkeit
+2197	War bei Fieberbeginn ambulant
+2198	Alter < 60 Jahre
+2199	Aufnehmen. Pseudomonaswirksames Betalaktam i.v. innerhalb von 60 min: nicht auf Befunde warten.
+2200	Erste Dosis in der Notaufnahme, ≥ 4 h beobachten. Orale ambulante Therapie nur, wenn stabil, versorgt, Krankenhaus schnell erreichbar und Onkologie einverstanden.
+2201	Hier ist Ja die gute Antwort. Der Score ersetzt nicht das klinische Urteil: erwartete Neutropenie > 7 Tage, akute Leukämie, Pneumonie oder Organdysfunktion bedeuten hohes Risiko, egal wie hoch die Summe ist.
+2202	Burch-Wartofsky-Score
+2203	Wahrscheinlichkeit einer thyreotoxischen Krise
+2204	< 37,2 °C
+2205	37,2-37,7 °C
+2206	37,8-38,2 °C
+2207	38,3-38,8 °C
+2208	38,9-39,4 °C
+2209	39,5-39,9 °C
+2210	≥ 40 °C
+2211	Zentrales Nervensystem
+2212	Leicht: Agitation
+2213	Mittelschwer: Delir, Psychose, extreme Lethargie
+2214	Schwer: Krampfanfall oder Koma
+2215	Magen-Darm und Leber
+2216	Diarrhö, Übelkeit, Erbrechen oder Bauchschmerzen
+2217	Ungeklärter Ikterus
+2218	Herzfrequenz pro min
+2219	Leicht: Knöchelödeme
+2220	Mittelschwer: bibasale Rasselgeräusche
+2221	Schwer: Lungenödem
+2222	Vorhofflimmern
+2223	Auslöser identifiziert
+2224	Krise unwahrscheinlich
+2225	Andere Ursache suchen. Symptomatische Thyreotoxikose trotzdem behandeln.
+2226	Drohende Krise
+2227	Aufnehmen und überwachen. Bei hohem klinischem Verdacht Therapie starten.
+2228	Hochverdächtig auf Krise
+2229	Sofort behandeln, nicht auf Hormone warten: Betablocker, Thionamid, Jod ≥ 1 h später, Hydrocortison. Intensivstation.
+2230	Sensitiv, aber nicht spezifisch: auch eine Sepsis erreicht hohe Werte.
+2231	KDIGO-Stadium der akuten Nierenschädigung
+2232	Schweregrad der akuten Nierenschädigung
+2233	Das schlechtere zählt: Kreatinin oder Urinausscheidung
+2234	Kein Kriterium erfüllt
+2235	Kreatinin 1,5-1,9-Faches des Ausgangswerts, oder Anstieg ≥ 0,3 mg/dL [26,5 µmol/L] in 48 h, oder Urin < 0,5 ml/kg/h für 6-12 h
+2236	Kreatinin 2,0-2,9-Faches des Ausgangswerts, oder Urin < 0,5 ml/kg/h für ≥ 12 h
+2237	Kreatinin ≥ 3-Faches des Ausgangswerts oder ≥ 4,0 mg/dL [353,6 µmol/L], oder Dialyse, oder Urin < 0,3 ml/kg/h für ≥ 24 h, oder Anurie ≥ 12 h
+2238	Keine akute Nierenschädigung
+2239	Kreatinin in 24-48 h wiederholen bei Exposition oder Oligurie.
+2240	Stadium 1
+2241	Ursache finden, Volumen korrigieren, nephrotoxische Medikamente absetzen, Kreatinin in 24 h wiederholen.
+2242	Stadium 2
+2243	Zusätzlich Aufnahme, Sonographie, stündliche Urinausscheidung, Medikamentendosen anpassen.
+2244	Stadium 3
+2245	Sofort Nephrologie. Kriterien für Notfalldialyse prüfen: Kalium, Azidose, Überwässerung, Urämie.
+2246	Der Anstieg auf das 1,5-Fache muss nachweislich oder vermutlich in den letzten 7 Tagen erfolgt sein. Für Kreatinin ≥ 4,0 mg/dL muss auch das Kriterium des akuten Anstiegs erfüllt sein.
+2247	Thoraxschmerz, niedriges Risiko
+2248	Kost: nüchtern bis zum zweiten Troponin, dann leichte Kost
+2249	Monitoring: kontinuierliches EKG, RR und SpO2. 12-Kanal-EKG nach 1 h, 3 h und bei jedem neuen Schmerz wiederholen
+2250	Zugang: Verweilkanüle, abgestöpselt
+2251	ASS · 300 mg gekaut · p.o. · Einzeldosis, außer bei Allergie oder aktiver Blutung
+2252	Paracetamol · 1 g · p.o. · alle 8 h bei Thoraxwandschmerz
+2253	Labor: hochsensitives Troponin bei 0 und 1-3 h, Blutbild, Kreatinin, Elektrolyte, Glukose
+2254	Bildgebung: Röntgen-Thorax
+2255	HEART-Score am Ende der Überwachung: ___ Punkte
+2256	Arzt rufen bei: neuem Schmerz, ST-Veränderung, positivem Troponin, RR syst. < 100 oder > 180 mmHg, Puls < 50 oder > 110/min
+2257	Diagnose: Thoraxschmerz, niedriges Risiko für akutes Koronarsyndrom. HEART-Score ___
+2258	Durchgeführt: ___ EKGs und ___ Troponine, kein Hinweis auf einen Herzinfarkt. Röntgen-Thorax: ___
+2259	Behandlung zu Hause: Paracetamol 1 g alle 8 h bei Schmerzen, für ___ Tage. Nehmen Sie Ihre gewohnten Medikamente weiter ein
+2260	Rauchen Sie nicht. Vermeiden Sie starke körperliche Belastung bis zum Kontrolltermin
+2261	Kommen Sie sofort wieder, wenn: der Schmerz zurückkehrt und länger als 10 Minuten anhält, in Arm, Kiefer oder Rücken ausstrahlt oder mit Schweißausbruch, Atemnot oder Ohnmacht einhergeht
+2262	Kontrolle: Hausarzt oder Kardiologie in ___ Tagen (möglichst innerhalb von 14). Bringen Sie diesen Brief und Ihre EKGs mit
+2263	Tachykardes Vorhofflimmern, stabil
+2264	Kost: leichte Kost, wenn keine Kardioversion geplant ist, sonst nüchtern
+2265	Monitoring: kontinuierliches EKG, RR alle 15 min für 1 h, dann stündlich. Ziel-Ruhefrequenz < 110/min
+2266	Zugang: ein peripherer Zugang
+2267	Metoprolol · 5 mg · langsam i.v. über 2 min · Wiederholung alle 5 min möglich, maximal 15 mg. Nicht bei akuter Herzinsuffizienz, aktivem Asthma oder Präexzitation
+2268	Bei Kontraindikation für Betablocker und EF > 40 %: Diltiazem · 0,25 mg/kg · i.v. über 2 min · einmalig, zweite Dosis 0,35 mg/kg nach 15 min. Niemals bei Präexzitation oder zusammen mit Betablocker i.v.
+2269	Dann, wenn Betablocker nicht kontraindiziert: Metoprololtartrat · 25-50 mg · p.o. · alle 12 h
+2270	Apixaban · 5 mg · p.o. · alle 12 h, wenn nach Schlaganfallrisiko indiziert. 2,5 mg bei zwei von: Alter ≥ 80, Gewicht ≤ 60 kg, Kreatinin ≥ 1,5 mg/dL [133 µmol/L]. Nicht bei mechanischer Klappe oder moderater bis schwerer Mitralstenose: Warfarin
+2271	Labor: Kalium, Magnesium, Kreatinin, Blutbild, Schilddrüsenwerte, INR. Troponin bei Thoraxschmerz oder Ischämie im EKG
+2272	Arzt rufen bei: RR syst. < 100 mmHg, Thoraxschmerz, Dyspnoe, Frequenz > 130 oder < 50/min, breitem QRS
+2273	Diagnose: Vorhofflimmern mit schnellem Herzschlag. Beginn: ___. CHA2DS2-VASc ___
+2274	Durchgeführt: EKG, Blutuntersuchung und Medikamente zur Verlangsamung des Herzschlags. Frequenz bei Entlassung: ___ pro Minute
+2275	Behandlung zu Hause: Metoprolol ___ mg alle 12 h
+2276	Gerinnungshemmer: ___, Dosis ___, alle ___ h. Lassen Sie keine Dosis aus und setzen Sie ihn nicht selbst ab. Vermeiden Sie Ibuprofen und ähnliche Mittel
+2277	Kommen Sie sofort wieder bei: Schwäche in Gesicht, Arm oder Bein, Sprachstörung, Brustschmerz, Ohnmacht, Atemnot, schwarzem Stuhl oder Blutung, die nicht aufhört
+2278	Kontrolle: Kardiologie in ___ Tagen (möglichst 7-10) mit Echokardiographie
+2279	Kost: salzarm
+2280	Aktivität: ruhiger Raum, sitzend, für 30 min. Dann RR an beiden Armen mit passender Manschette wiederholen
+2281	Monitoring: RR alle 30 min, 3-mal. Kein kontinuierliches Monitoring nötig
+2282	Zugang: nicht nötig
+2283	Zuerst: Schmerz, Angst, Harnverhalt oder Entzug behandeln
+2284	Bei vergessener Dauermedikation: übliche Dosis jetzt geben, p.o.
+2285	Ohne Vortherapie und bei unsicherer Nachsorge: Amlodipin · 5 mg · p.o. · einmal täglich. Keine schnell wirksamen i.v. Medikamente und kein Nifedipin sublingual
+2286	Diagnostik: EKG, Kreatinin, Kalium, Urinstatus, falls nicht kürzlich erfolgt. Schwangerschaftstest, falls möglich
+2287	Arzt rufen bei: Kopfschmerz mit Verwirrtheit, Sehverlust, Thoraxschmerz, Dyspnoe, neurologischem Defizit
+2288	Diagnose: Bluthochdruck ohne Organschaden. Erster RR ___ / ___, bei Entlassung ___ / ___
+2289	Durchgeführt: Untersuchung, EKG und ___. Es wurde kein Schaden an Gehirn, Herz oder Nieren gefunden
+2290	Behandlung zu Hause: ___ mg ___ einmal täglich, jeden Tag zur gleichen Zeit. Setzen Sie es nicht ab, wenn Sie sich gut fühlen
+2291	Messen Sie Ihren Blutdruck einmal täglich in Ruhe und notieren Sie ihn. Ein hoher Wert ohne Beschwerden ist kein Notfall
+2292	Kommen Sie sofort wieder bei: Brustschmerz, Atemnot, plötzlichem starkem Kopfschmerz, Sehverlust, Verwirrtheit oder Schwäche in Gesicht, Arm oder Bein
+2293	Kontrolle: Hausarzt in ___ Tagen (möglichst innerhalb von 7) zur Anpassung der Behandlung
+2294	Vasovagale Synkope, niedriges Risiko
+2295	Kost: normal, jetzt 500 ml trinken lassen
+2296	Monitoring: EKG-Monitor für 2 h, Vitalzeichen alle 30 min
+2297	RR und Puls im Liegen sowie nach 1 und 3 min Stehen: ___
+2298	Zugang: nur, wenn Trinken nicht möglich
+2299	Bei Dehydratation und wenn Trinken nicht möglich: NaCl 0,9 % · 500 ml · i.v. · über 30-60 min, einmalig
+2300	Diagnostik: 12-Kanal-EKG, kapillärer BZ, Schwangerschaftstest, falls möglich, Hb bei Blutungsverdacht
+2301	EKG prüfen auf: Long-QT, Block, Präexzitation, Brugada-Muster, Hypertrophie, Ischämie
+2302	Auf Sturzverletzungen untersuchen. Bei SHT CT-Regel anwenden
+2303	Arzt rufen bei: erneuter Synkope, Puls < 45 oder > 120/min, RR syst. < 90 mmHg, Thoraxschmerz, Dyspnoe, Bauch- oder Rückenschmerz
+2304	Diagnose: vasovagale Synkope (einfache Ohnmacht)
+2305	Durchgeführt: Untersuchung, EKG und Blutzucker. Es wurden keine Zeichen einer Herzerkrankung gefunden
+2306	Behandlung zu Hause: keine Medikamente. Trinken Sie etwa 2 Liter Flüssigkeit am Tag, außer Sie haben eine Herz- oder Nierenerkrankung. Stehen Sie langsam auf
+2307	Bei Schwindel, Hitzegefühl oder Schwitzen: Legen Sie sich sofort hin und die Beine hoch, oder setzen Sie sich, überkreuzen Sie die Beine und spannen Sie sie an
+2308	Kommen Sie sofort wieder, wenn: Sie beim Sport oder im Liegen, ohne Vorwarnung, mit Brustschmerz oder Herzrasen ohnmächtig werden oder sich verletzen
+2309	Fahren Sie nicht Auto, bis man Ihnen sagt, dass es sicher ist. Beachten Sie die geltenden Vorschriften
+2310	Kontrolle: Hausarzt in ___ Tagen
+2311	Akute Herzinsuffizienz, stabilisiert, stationär
+2312	Kost: salzarm. Trinkmenge: ___ L pro Tag
+2313	Lagerung: sitzend, 45°. Täglich wiegen und strenge Flüssigkeitsbilanz
+2314	Monitoring: kontinuierliches EKG und SpO2, RR stündlich für 6 h, dann alle 4 h. Ziel-SpO2 92-96 % (88-92 % bei Hyperkapnierisiko)
+2315	Zugang: Verweilkanüle, abgestöpselt, keine Erhaltungsinfusion
+2316	Furosemid · 40 mg ohne Diuretika-Vortherapie, sonst 1-2-Faches der üblichen oralen Tagesdosis · i.v. · alle 12 h. Bei Urin < 100 ml/h in den ersten 6 h Dosis verdoppeln
+2317	Enoxaparin · 40 mg · s.c. · alle 24 h (20-30 mg nach Hausstandard bei KrCl < 30 ml/min)
+2318	Gewohnten Betablocker weitergeben, außer bei Schock oder Bradykardie. Keine NSAR
+2319	Labor: BNP/NT-proBNP, Troponin, Kreatinin, Natrium, Kalium jetzt. Kreatinin und Elektrolyte alle 24 h wiederholen
+2320	Diagnostik: EKG, Röntgen-Thorax oder Lungensonographie, Echokardiographie innerhalb von 48 h
+2321	Arzt rufen bei: RR syst. < 90 mmHg, SpO2 < 90 %, AF > 25/min, Urin < 50 ml/h, Kalium < 3,5 oder > 5,5 mEq/L
+2322	Diagnose: akute Herzschwäche. Ursache: ___. Auswurffraktion ___ %
+2323	Durchgeführt: entwässernde Medikamente, Sauerstoff und ___. Gewicht bei Entlassung: ___ kg
+2324	Behandlung zu Hause: Furosemid ___ mg alle ___ h. Weitere Medikamente: ___
+2325	Wiegen Sie sich jeden Morgen. Essen Sie ohne zusätzliches Salz. Nehmen Sie kein Ibuprofen, Diclofenac oder Naproxen
+2326	Kommen Sie sofort wieder, wenn: Sie im Liegen keine Luft bekommen, mit Atemnot aufwachen, Brustschmerzen haben oder ohnmächtig werden
+2327	Rufen Sie Ihren Arzt an, wenn: Sie in 3 Tagen mehr als 2 kg zunehmen oder Ihre Beine anschwellen
+2328	Kontrolle: Kardiologie in ___ Tagen (möglichst innerhalb von 7) mit Kreatinin und Kalium
+2329	Asthmaanfall mit gutem Ansprechen
+2330	Kost: normal, trinken lassen
+2331	Lagerung: sitzend. Sauerstoff mit Ziel-SpO2 93-95 %
+2332	Monitoring: SpO2 kontinuierlich, Puls und AF alle 20 min in der ersten Stunde, Peak-Flow vor Therapie und nach 1 h
+2333	Zugang: nur, wenn schwer oder ohne Besserung
+2334	Salbutamol · 4-10 Hübe mit Spacer oder 2,5-5 mg vernebelt · inhalativ · alle 20 min für 1 h, dann alle 1-4 h
+2335	Ipratropium · 0,5 mg vernebelt · inhalativ · alle 20 min, 3 Dosen, wenn schwer
+2336	Prednison · 50 mg · p.o. · einmal täglich für 5-7 Tage, erste Dosis innerhalb von 1 h
+2337	Wenn schwer und nach 1 h kein Ansprechen: Magnesiumsulfat · 2 g in 100 ml NaCl 0,9 % · i.v. · über 20 min, einmalig
+2338	Röntgen-Thorax nur bei Fieber, einseitigem Befund oder schlechtem Ansprechen. Keine Sedativa. Keine routinemäßige Antibiose
+2339	Arzt rufen bei: Schläfrigkeit, stiller Lunge, SpO2 < 92 % unter Sauerstoff, AF > 30/min, normalem oder hohem PaCO2
+2340	Diagnose: Asthmaanfall. Peak-Flow bei Entlassung ___ % des Sollwerts. SpO2 ___ % unter Raumluft
+2341	Durchgeführt: bronchienerweiternde Inhalationen und Kortison, mit Besserung nach ___ h Beobachtung
+2342	Behandlung zu Hause: Prednison 50 mg jeden Morgen für weitere ___ Tage (5-7 insgesamt). Ausschleichen ist nicht nötig
+2343	Tägliches Spray: ___ (muss ein inhalatives Kortison enthalten), ___ Hübe alle ___ h, auch wenn es Ihnen gut geht. Inhalationstechnik geprüft: ___
+2344	Notfallspray: ___, nur bei Beschwerden
+2345	Kommen Sie sofort wieder, wenn: Sie das Notfallspray öfter als alle 4 Stunden brauchen, nicht in ganzen Sätzen sprechen können oder Ihre Lippen blau werden
+2346	Kontrolle: Hausarzt in 2-7 Tagen. Rauchen Sie nicht und meiden Sie ___
+2347	COPD-Exazerbation, mittelschwer
+2348	Kost: normal, kleine Mahlzeiten
+2349	Sauerstoff über Venturi-Maske 24-28 % oder Nasenbrille 1-2 L/min. Ziel-SpO2 88-92 %
+2350	Monitoring: SpO2 kontinuierlich, AF und Bewusstsein alle 30 min für 2 h, dann alle 4 h
+2351	Salbutamol · 2,5-5 mg mit Druckluft vernebelt · inhalativ · alle 4 h, anfangs bei Bedarf alle 20-30 min
+2352	Ipratropium · 0,5 mg vernebelt · inhalativ · alle 6 h
+2353	Prednison · 40 mg · p.o. · einmal täglich für 5 Tage
+2354	Bei eitrigerem Sputum: Amoxicillin/Clavulansäure · 875/125 mg · p.o. · alle 12 h für 5 Tage. Penicillinallergie: Doxycyclin · 100 mg · p.o. · alle 12 h für 5 Tage
+2355	Diagnostik: arterielle oder venöse BGA, Röntgen-Thorax, EKG, Blutbild, Kreatinin, Elektrolyte. BGA 30-60 min nach Änderung der Sauerstoffgabe wiederholen
+2356	Arzt rufen bei: Schläfrigkeit, pH < 7,35 mit PaCO2 > 45 mmHg, AF > 25/min nach Therapie, SpO2 < 88 %
+2357	Diagnose: COPD-Exazerbation. SpO2 bei Entlassung ___ % unter ___
+2358	Durchgeführt: bronchienerweiternde Inhalationen, Kortison und ___. Röntgen-Thorax: ___
+2359	Behandlung zu Hause: Prednison 40 mg jeden Morgen bis ___ (5 Tage insgesamt). Antibiotikum: ___ bis ___
+2360	Inhalatoren: ___, ___ Hübe alle ___ h. Notfallspray: ___ Hübe alle 4-6 h bei Atemnot. Technik geprüft: ___
+2361	Kommen Sie sofort wieder, wenn: die Atemnot zunimmt, Sie schläfrig oder verwirrt sind, blaue Lippen oder Brustschmerzen haben
+2362	Mit dem Rauchen aufzuhören hilft am meisten. Bitten Sie uns um Unterstützung. Ausstehende Impfungen: ___
+2363	Kontrolle: Hausarzt oder Pneumologie in ___ Tagen (möglichst innerhalb von 7-14)
+2364	Ambulant erworbene Pneumonie, Normalstation
+2365	Kost: normal nach Verträglichkeit, ausreichend trinken
+2366	Sauerstoff bei SpO2 < 92 %. Ziel 92-96 % (88-92 % bei Hyperkapnierisiko)
+2367	Monitoring: Vitalzeichen und SpO2 alle 4 h
+2368	Zugang: Verweilkanüle, abgestöpselt. i.v. Flüssigkeit nur bei Dehydratation
+2369	Ceftriaxon · 1-2 g in 100 ml NaCl 0,9 % · i.v. über 30 min · alle 24 h
+2370	Azithromycin · 500 mg · p.o. · alle 24 h für 3 Tage. Zuerst QT prüfen. Alternative: Doxycyclin · 100 mg · p.o. · alle 12 h
+2371	Paracetamol · 1 g · p.o. · alle 8 h bei Fieber oder Schmerzen
+2372	Enoxaparin · 40 mg · s.c. · alle 24 h bei eingeschränkter Mobilität und ohne Blutungsrisiko (anpassen bei KrCl < 30 ml/min)
+2373	Diagnostik: Röntgen-Thorax, Blutbild, Kreatinin, Elektrolyte, Glukose, Influenza- und COVID-19-Test. Blutkulturen, wenn schwer oder Risiko für resistente Erreger
+2374	Arzt rufen bei: SpO2 < 90 %, AF ≥ 30/min, RR syst. < 90 mmHg, Verwirrtheit
+2375	Diagnose: ambulant erworbene Lungenentzündung. CURB-65 ___. SpO2 bei Entlassung ___ % unter Raumluft
+2376	Durchgeführt: Röntgen-Thorax, Blutuntersuchung und Antibiotika für ___ Tage
+2377	Behandlung zu Hause: ___ mg ___ alle ___ h bis ___. Nehmen Sie es zu Ende, auch wenn es Ihnen besser geht. Insgesamt: mindestens 5 Tage
+2378	Paracetamol 1 g alle 8 h bei Fieber oder Schmerzen. Ruhen Sie sich aus und trinken Sie viel. Husten und Müdigkeit können mehrere Wochen anhalten
+2379	Kommen Sie sofort wieder bei: Atemnot, Verwirrtheit, Brustschmerz, wenn Sie nicht trinken können oder das Fieber nach 3 Tagen Antibiotikum anhält
+2380	Kontrolle: Hausarzt in ___ Tagen (möglichst 2-3 bei Behandlung zu Hause). Röntgen-Thorax in 6-8 Wochen, wenn Sie rauchen oder über 50 sind
+2381	Lungenembolie, niedriges Risiko, frühe Entlassung
+2382	Kost: normal
+2383	Monitoring: kontinuierliches EKG und SpO2, RR stündlich. Ziel-SpO2 ≥ 92 %
+2384	Apixaban · 10 mg · p.o. · alle 12 h für 7 Tage, dann 5 mg alle 12 h
+2385	Alternative: Rivaroxaban · 15 mg zum Essen · p.o. · alle 12 h für 21 Tage, dann 20 mg einmal täglich
+2386	Nicht bei Schwangerschaft, schwerer Niereninsuffizienz oder Antiphospholipid-Syndrom: Enoxaparin · 1 mg/kg · s.c. · alle 12 h (alle 24 h bei KrCl < 30 ml/min) und Rücksprache
+2387	Paracetamol · 1 g · p.o. · alle 8 h bei pleuritischem Schmerz. Keine NSAR
+2388	Labor: Blutbild, Kreatinin, Leberwerte, INR, Troponin. Schwangerschaftstest, falls möglich
+2389	Vor Entlassung: sPESI ___ (muss 0 sein), keine Rechtsherzdysfunktion, kein Blutungsrisiko, Tabletten mitgegeben
+2390	Arzt rufen bei: Puls > 110/min, RR syst. < 100 mmHg, SpO2 < 90 %, Synkope, jeder Blutung
+2391	Diagnose: Lungenembolie (Blutgerinnsel in der Lunge), niedriges Risiko. sPESI ___
+2392	Durchgeführt: CT und Blutuntersuchung. Gerinnungshemmer begonnen am ___ um ___
+2393	Behandlung zu Hause: Apixaban 10 mg alle 12 h bis ___ (7 Tage), dann 5 mg alle 12 h für mindestens 3 Monate
+2394	Lassen Sie nie eine Dosis aus. Nehmen Sie kein Aspirin, Ibuprofen oder ähnliche Mittel, außer Ihr Arzt ordnet es an
+2395	Kommen Sie sofort wieder bei: zunehmender Atemnot, Ohnmacht, Brustschmerz, Bluterbrechen oder Bluthusten, schwarzem Stuhl oder einem Schlag auf den Kopf
+2396	Sagen Sie jedem Arzt und Zahnarzt, dass Sie einen Gerinnungshemmer nehmen. Melden Sie sich sofort, wenn Sie schwanger sein könnten
+2397	Kontrolle: Anruf oder Termin in ___ Tagen (möglichst innerhalb von 7) und Facharzt nach 3 Monaten
+2398	Drohende Fehlgeburt, stabil
+2399	Kost: nüchtern, bis die Sonographie eine intrauterine Schwangerschaft bestätigt, dann normal
+2400	Monitoring: RR und Puls alle 30 min. Vorlagen zählen
+2401	Zugang: ein Zugang, wenn die Blutung stärker als eine Periode ist
+2402	Paracetamol · 1 g · p.o. · alle 8 h bei Schmerzen. Keine NSAR
+2403	Bei bestätigter intrauteriner Schwangerschaft, Blutung und früherer Fehlgeburt: mikronisiertes Progesteron · 400 mg · vaginal · alle 12 h, bis 16 vollendete Wochen, wenn Herzaktivität bestätigt
+2404	Diagnostik: transvaginale Sonographie, quantitatives hCG, Blutbild, Blutgruppe und Rh
+2405	Bei Rh-negativ: Anti-D-Immunglobulin nach Gestationsalter und Hausstandard. Leitlinien vor 12 Wochen uneinheitlich
+2406	Spekulumuntersuchung: Quelle und Stärke der Blutung, Zervix offen oder geschlossen: ___
+2407	Arzt rufen bei: mehr als 2 durchtränkten Vorlagen pro Stunde über 2 Stunden, RR syst. < 100 mmHg, Puls > 100/min, starkem oder einseitigem Schmerz, Synkope, keiner sichtbaren intrauterinen Schwangerschaft
+2408	Diagnose: drohende Fehlgeburt in Woche ___. Blutgruppe ___ Rh ___
+2409	Durchgeführt: Ultraschall zeigt eine Schwangerschaft in der Gebärmutter, Herzschlag: ___. hCG: ___. Anti-D gegeben: ___
+2410	Behandlung zu Hause: Paracetamol 1 g alle 8 h bei Schmerzen. Progesteron: ___. Folsäure 0,4 mg einmal täglich
+2411	Strenge Bettruhe verhindert keine Fehlgeburt. Sie haben nichts falsch gemacht, und normale Aktivität ist unbedenklich
+2412	Kommen Sie sofort wieder, wenn: Sie 2 Stunden lang mehr als 2 Vorlagen pro Stunde durchtränken, ohnmächtig werden, starke Bauch- oder Schulterschmerzen oder Fieber haben
+2413	Kontrolle: Gynäkologie und erneuter Ultraschall in ___ Tagen (7-14)
+2414	Anaphylaxie, abgeklungen, in Überwachung
+2415	Kost: nüchtern für 2 h, dann leicht. Auslöser meiden: ___
+2416	Lagerung: liegend, Beine hoch. Nicht aufstehen oder gehen, bis stabil
+2417	Monitoring: kontinuierliches EKG, SpO2 und RR alle 15 min für 1 h, dann alle 30 min. Überwachung ≥ 6 h (≥ 12 h, wenn schwer, 2 oder mehr Dosen Adrenalin, Asthma oder frühere biphasische Reaktion)
+2418	Zugang: ein großlumiger Zugang
+2419	Bei erneuten Symptomen: Adrenalin 1 mg/ml · 0,5 mg (0,5 ml) · i.m. in den seitlichen Oberschenkel · sofort, alle 5 min wiederholen. Am Bett bereithalten
+2420	Bei Hypotonie: NaCl 0,9 % oder balancierte Vollelektrolytlösung · 500-1000 ml · i.v. · schnell, einmalig und reevaluieren
+2421	Bei Juckreiz oder Urtikaria: Cetirizin · 10 mg · p.o. · einmal täglich. Niemals anstelle von Adrenalin
+2422	Bei Asthma: Salbutamol · 2,5-5 mg vernebelt · inhalativ, und Prednison · 50 mg · p.o. · einmalig
+2423	Labor: Tryptase so früh wie möglich, am besten innerhalb von 2 h und spätestens nach 4 h, falls verfügbar
+2424	Arzt rufen bei: Heiserkeit, Stridor, Giemen, Erbrechen, Schwindel, RR syst. < 90 mmHg
+2425	Diagnose: Anaphylaxie (schwere allergische Reaktion). Vermuteter Auslöser: ___
+2426	Durchgeführt: ___ Dosen Adrenalin und ___ Stunden Beobachtung ohne erneute Beschwerden
+2427	Behandlung zu Hause: Cetirizin 10 mg einmal täglich für ___ Tage bei Juckreiz
+2428	Adrenalin-Autoinjektor 0,3 mg: Tragen Sie immer 2 bei sich. Bei Atemnot, Schwellung im Hals, Schwindel oder wiederholtem Erbrechen: seitlich in den Oberschenkel spritzen, hinlegen und den Rettungsdienst rufen
+2429	Mit Übungspen trainiert: ___. ___ nie wieder essen, einnehmen oder berühren, bis Sie beim Facharzt waren
+2430	Kommen Sie sofort wieder, wenn: irgendein Symptom zurückkehrt, auch ein leichtes. Das kann innerhalb von 72 Stunden passieren
+2431	Kontrolle: Allergologie in ___ Wochen
+2432	Akute Perikarditis, niedriges Risiko
+2433	Aktivität: Ruhe. Kein Sport
+2434	Monitoring: kontinuierliches EKG für 4-6 h, RR stündlich
+2435	Ibuprofen · 600 mg zum Essen · p.o. · alle 8 h. Alternative: ASS · 750-1000 mg · p.o. · alle 8 h (nach Myokardinfarkt bevorzugt)
+2436	Colchicin · 0,5 mg alle 12 h bei ≥ 70 kg, 0,5 mg alle 24 h bei < 70 kg · p.o. · ohne Aufsättigung. Nicht bei schwerer Niereninsuffizienz und mit Clarithromycin
+2437	Omeprazol · 20 mg · p.o. · alle 24 h
+2438	Diagnostik: EKG, Troponin, CRP, Blutbild, Kreatinin, Röntgen-Thorax, Echokardiographie
+2439	Arzt rufen bei: Temperatur > 38 °C, RR syst. < 100 mmHg, gestauten Halsvenen, Dyspnoe, erhöhtem Troponin, Erguss > 20 mm
+2440	Diagnose: akute Perikarditis (Herzbeutelentzündung), niedriges Risiko
+2441	Durchgeführt: EKG, Blutuntersuchung und Herzultraschall. Erguss: ___
+2442	Behandlung zu Hause: Ibuprofen 600 mg alle 8 h zum Essen für 1-2 Wochen, dann die Dosis nach Anweisung Ihres Arztes verringern. Omeprazol 20 mg einmal täglich
+2443	Colchicin 0,5 mg alle ___ h für 3 Monate. Es beugt Rückfällen vor. Bei starkem Durchfall absetzen und anrufen
+2444	Kein Sport und keine starke Anstrengung, bis Ihr Arzt es erlaubt, meist mindestens 4 Wochen und bei normalen Befunden
+2445	Kommen Sie sofort wieder bei: Atemnot, Ohnmacht, Fieber über 38 °C oder Schmerzen, die nach 7 Tagen nicht besser werden
+2446	Kontrolle: Kardiologie in ___ Tagen (möglichst 7) mit CRP
+2447	Schwere Hypoglykämie, erholt
+2448	Kost: sobald wach und schluckfähig, 15-20 g schnelle Kohlenhydrate, dann vollständige stärkehaltige Mahlzeit
+2449	Monitoring: kapillärer BZ alle 15 min, bis zweimal > 100 mg/dL [5,6 mmol/L], dann stündlich für 4 h. Länger bei Langzeitinsulin
+2450	Zugang: ein sicherer Zugang. Vor Entlassung nicht entfernen
+2451	Bei BZ < 70 mg/dL [3,9 mmol/L] und nicht schluckfähig: Glukose · 25 g (250 ml mit 10 % oder 50 ml mit 50 %) · i.v. · über 10-15 min, bei Bedarf wiederholen
+2452	Ohne i.v. Zugang: Glukagon · 1 mg · i.m. · einmalig
+2453	Mangelernährung oder Alkohol: Thiamin · 200-300 mg · i.v. in 100 ml über 30 min · einmalig, Glukose nicht verzögern
+2454	Bei Sulfonylharnstoff als Ursache: Octreotid · 50 mcg · s.c. · alle 6-8 h, Glukose 10 % als Infusion und Aufnahme ≥ 24 h
+2455	Jetzt absetzen: ___ (verantwortliches Insulin oder Tablette). Vor Wiederbeginn neu dosieren
+2456	Labor: Kreatinin, Elektrolyte, Leberwerte, Blutbild. Suchen nach Infektion, Überdosis, ausgelassener Mahlzeit
+2457	Arzt rufen bei: BZ erneut < 70 mg/dL [3,9 mmol/L], Schläfrigkeit, Krampfanfall, neurologischem Defizit
+2458	Diagnose: schwere Hypoglykämie (Unterzuckerung). Niedrigster Wert ___ , bei Entlassung ___
+2459	Durchgeführt: Glukose über die Vene und ___ Stunden Beobachtung. Wahrscheinliche Ursache: ___
+2460	Behandlung zu Hause, neue Dosis: Insulin oder Tablette ___, Dosis ___. Abgesetzt: ___
+2461	Messen Sie Ihren Blutzucker in den nächsten ___ Tagen vor jeder Mahlzeit, vor dem Schlafen und vor dem Autofahren. Lassen Sie keine Mahlzeit aus und trinken Sie keinen Alkohol
+2462	Unter 70 mg/dL [3,9 mmol/L]: 3-4 Traubenzuckertabletten oder ein halbes Glas Saft, nach 15 Minuten erneut messen und wiederholen, falls noch zu niedrig. Danach essen
+2463	Kommen Sie sofort wieder, wenn: der Wert nach 3 Versuchen nicht steigt oder Verwirrtheit, Ohnmacht oder ein Krampfanfall auftreten. Ihre Angehörigen dürfen Ihnen nichts zu essen oder zu trinken geben, wenn Sie nicht wach sind
+2464	Kontrolle: Ihr Diabetologe in ___ Tagen (möglichst innerhalb von 7). Glukagon zu Hause: ___
+2465	Alkoholentzug, leicht bis mittelschwer
+2466	Kost: normal, trinken lassen. Nüchtern bei Schläfrigkeit
+2467	Umgebung: ruhiger, gut beleuchteter Raum. Sturzprophylaxe
+2468	Monitoring: Vitalzeichen, SpO2 und CIWA-Ar stündlich, bis zweimal < 10, dann alle 4 h
+2469	Zugang: ein Zugang
+2470	Diazepam · 10 mg · p.o. · stündlich, solange CIWA-Ar ≥ 10. Vor jeder Dosis reevaluieren, pausieren bei Schläfrigkeit
+2471	Höheres Alter, Zirrhose oder Atemwegserkrankung: Lorazepam · 1-2 mg · p.o. oder i.v. · statt Diazepam
+2472	Thiamin · 200-300 mg in 100 ml NaCl 0,9 % · i.v. über 30 min · einmal täglich. Bei Verwirrtheit, Ataxie oder Augenzeichen: 500 mg alle 8 h
+2473	Magnesiumsulfat · 2 g in 100 ml · i.v. über 1 h · wenn niedrig. Kalium ersetzen bei < 3,5 mEq/L
+2474	Labor: Glukose, Elektrolyte, Magnesium, Phosphat, Kreatinin, Leberwerte, Blutbild, INR. Schädel-CT bei Trauma, fokalen Zeichen oder erstem Krampfanfall

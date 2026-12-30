@@ -1,0 +1,2529 @@
+[
+{
+"id": "047",
+"sp": "electro",
+"t": "Hyperkalaemia",
+"s": "Kálium ≥ 6 mEq/l vagy EKG-eltérés",
+"sev": "high",
+"k": [
+[
+"≥ 6 mEq/l",
+"szérumkálium"
+],
+[
+"Csúcsos T-hullám",
+"első EKG-jel"
+],
+[
+"Széles QRS",
+"már sürgős"
+]
+],
+"ask": [
+"12 elvezetéses EKG most, a labor előtt",
+"Elektrolitok és vérgáz",
+"Karbamid, kreatinin, vércukor",
+"Digoxin?"
+],
+"pearl": "A kalcium nem csökkenti a káliumot: 30-60 percig védi a szívet.",
+"steps": [
+{
+"h": "EKG-eltérés: védd a szívet",
+"d": [
+"10%-os kalcium-glükonát · 10-30 ml iv."
+],
+"n": "10 ml 5-10 perc alatt, ismételd, ha az EKG-eltérés fennáll, vagy 30 ml 10 perc alatt (UKKA). Digoxin mellett: 20-30 perc alatt."
+},
+{
+"h": "Vidd a K⁺-t a sejtekbe",
+"d": [
+"Gyors hatású inzulin · 10 NE iv.",
+"Glükóz · 25 g iv. (50 ml 50%-os vagy 250 ml 10%-os)",
+"Szalbutamol porlasztva · 10-20 mg"
+],
+"n": "Inzulin glükózzal 15-30 perc alatt. Coronariabetegnél szalbutamol 10 mg."
+},
+{
+"h": "Kiindulási vércukor < 126 mg/dl (7 mmol/l)?",
+"d": [
+"10%-os glükóz · 50 ml/óra iv. 5 órán át"
+],
+"n": "Az inzulin-glükóz után."
+},
+{
+"h": "Metabolikus acidosis, pH < 7,2?",
+"d": [
+"Nátrium-bikarbonát · 50 mEq iv."
+],
+"n": "50 ml 8,4%-os 5-10 perc alatt. Nem rutin."
+},
+{
+"h": "Távolítsd el a K⁺-t",
+"d": [
+"Furoszemid · 40-80 mg lassan iv.",
+"Nátrium-cirkónium-cikloszilikát · 10 g po. 8 óránként"
+],
+"n": "Furoszemid csak megtartott diuresisnél. Kálium-kötő: legfeljebb 72 óráig."
+}
+],
+"warn": [
+"Kalcium és bikarbonát ugyanazon a szereléken: kicsapódik",
+"Inzulin óránkénti vércukormérés nélkül: késői hypoglykaemia, veseelégtelenségben rosszabb",
+"Bízni a normális EKG-ban"
+],
+"call": [
+"Az EKG nem normalizálódik, anuria, K⁺ ≥ 6,5 kezelés ellenére, vagy dializált beteg → ITO és nefrológia"
+],
+"out": [
+"EKG-ismétlés",
+"K⁺ 1, 2, 4 és 6 óra múlva",
+"Vércukor óránként 6 órán át",
+"ACE-gátló, spironolakton, K⁺-pótlás leállítva"
+],
+"kw": [
+"magas kálium",
+"gyengeség",
+"csúcsos T",
+"dialízis",
+"veseelégtelenség"
+],
+"ref": "UKKA 2023, ERC 2021",
+"ecg": [
+[
+"Csúcsos T",
+"peakedT"
+],
+[
+"Széles QRS",
+"wideQRS"
+]
+]
+},
+{
+"id": "048",
+"sp": "electro",
+"t": "Hypokalaemia",
+"s": "K⁺ < 3,5 mEq/l; súlyos, ha < 2,5 vagy EKG-eltérés van",
+"sev": "high",
+"k": [
+[
+"< 2,5 mEq/l",
+"súlyos"
+],
+[
+"U-hullám, hosszú QT",
+"EKG-jelek"
+],
+[
+"Alacsony Mg²⁺",
+"gyakori társa"
+]
+],
+"ask": [
+"12 elvezetéses EKG",
+"Elektrolitok magnéziummal",
+"Kreatinin és vérgáz",
+"Diuretikum, hányás, hasmenés, inzulin, béta-agonista?"
+],
+"pearl": "Ha a kálium nem emelkedik, alacsony a magnézium: mindkettőt pótold.",
+"steps": [
+{
+"h": "Enyhe, EKG-eltérés nélkül (3,0-3,4)",
+"d": [
+"Kálium-klorid · 20-40 mEq po., naponta 2-3-szor"
+],
+"n": "Étkezés közben."
+},
+{
+"h": "< 3,0, EKG-eltérés vagy nem tud nyelni",
+"d": [
+"Kálium-klorid · 40 mEq 1 l 0,9%-os NaCl-ban iv."
+],
+"n": "250 ml/óra = 10 mEq/óra. Perifériás vénán biztonságos."
+},
+{
+"h": "< 2,5 arrhythmiával vagy bénulással",
+"d": [
+"Kálium-klorid · legfeljebb 20 mEq/óra iv."
+],
+"n": "Infúziós pumpával, inkább centrális vénán, folyamatos EKG."
+},
+{
+"h": "Alacsony magnézium, hosszú QT vagy refrakter",
+"d": [
+"Magnézium-szulfát · 2 g iv."
+],
+"n": "100 ml 0,9%-os NaCl-ban 30-60 perc alatt. Torsades: 10 perc alatt."
+},
+{
+"h": "Keringésmegállás vagy annak küszöbe",
+"d": [
+"Kálium-klorid · 20 mEq iv. 10 perc alatt",
+"Majd 10 mEq iv. 5-10 perc alatt"
+],
+"n": "Hígítva, centrális vénán, reanimációs csapat jelenlétében."
+}
+],
+"warn": [
+"Hígítatlan kálium iv. lökésben: halálos",
+"Hígítás glükózban: a felszabaduló inzulin tovább csökkenti a K⁺-t",
+"Teljes adag veseelégtelenségben: felezd és korán ellenőrizd"
+],
+"call": [
+"K⁺ < 2,5, arrhythmia, légzőizom-gyengeség vagy > 10 mEq/óra igény → monitorozott ágy vagy ITO"
+],
+"out": [
+"K⁺ 2-4 óránként iv. pótlás alatt",
+"EKG-ismétlés",
+"Mg²⁺ rendezve",
+"Ok azonosítva, gyógyszer leállítva"
+],
+"kw": [
+"alacsony kálium",
+"gyengeség",
+"izomgörcs",
+"U-hullám",
+"diuretikumok",
+"bénulás"
+],
+"ref": "ERC 2021, AHA 2020",
+"ecg": [
+[
+"Torsades veszélye",
+"torsades"
+]
+]
+},
+{
+"id": "049",
+"sp": "electro",
+"t": "Súlyos, tünetes hyponatraemia",
+"s": "Alacsony nátrium görcsrohammal, comával, hányással vagy nehézlégzéssel",
+"sev": "max",
+"k": [
+[
+"Görcsroham vagy coma",
+"kezeld az ok előtt"
+],
+[
+"+5 mEq/l",
+"ennyi emelkedés visszafordítja az oedemát"
+],
+[
+"≤ 10 mEq/l",
+"maximum az első 24 órában"
+]
+],
+"ask": [
+"Nátrium, kálium, vércukor",
+"Szérumozmolalitás, vizeletozmolalitás és vizeletnátrium",
+"Kreatinin, vérgáz",
+"Koponya-CT gócjel, trauma vagy elmaradó javulás esetén"
+],
+"pearl": "A hipertóniás NaCl-ról a tünetek döntenek, nem a szám.",
+"steps": [
+{
+"h": "Biztosítsd a légutat, oxigén, monitor",
+"d": []
+},
+{
+"h": "Hipertóniás NaCl most",
+"d": [
+"3%-os NaCl · 150 ml iv. 20 perc alatt"
+],
+"n": "Perifériás véna megfelel. Nincs 3%-os zsák: végy ki 55 ml-t 500 ml 0,9%-os NaCl-ból, és adj hozzá 55 ml 20%-os NaCl-ot."
+},
+{
+"h": "Na⁺ 20 percnél; még tünetes?",
+"d": [
+"3%-os NaCl · 150 ml ismétlése 20 perc alatt"
+],
+"n": "A tünetek megszűnéséig vagy 5 mEq/l Na⁺-emelkedésig; általában legfeljebb 3 bolus."
+},
+{
+"h": "Javult: állítsd le a hipertóniásat",
+"d": [
+"0,9%-os NaCl · minimális térfogat a véna nyitva tartására"
+],
+"n": "Majd kezdd az oki kezelést."
+},
+{
+"h": "Túl gyorsan emelkedik (> 10 24 óra alatt)",
+"d": [
+"5%-os glükóz · 10 ml/kg iv. 1 óra alatt",
+"Dezmopresszin · 2 mcg iv."
+],
+"n": "Szakorvossal egyeztetve. Dezmopresszin legfeljebb 8 óránként."
+}
+],
+"warn": [
+"Normálisra korrigálni: ozmotikus demyelinisatio, irreverzibilis",
+"Alkoholizmus, malnutritio, májbetegség, alacsony K⁺ vagy Na⁺ ≤ 105: legfeljebb 8 mEq/l 24 óra alatt",
+"0,9%-os NaCl SIADH-ban: a nátrium tovább eshet",
+"A káliumpótlás a nátriumot is emeli"
+],
+"call": [
+"Minden eset → ITO",
+"+5 mEq/l után is fennálló coma → koponya-CT, más ok"
+],
+"out": [
+"Na⁺ 1, 6, 12 és 24 óra múlva",
+"Óradiuresis: > 100 ml/óra túlkorrekcióra figyelmeztet",
+"24 órás határ beírva a lázlapra"
+],
+"kw": [
+"alacsony nátrium",
+"görcsroham",
+"zavartság",
+"maraton",
+"ecstasy",
+"SIADH"
+],
+"ref": "ESE/ESICM/ERA-EDTA 2014"
+},
+{
+"id": "050",
+"sp": "electro",
+"t": "Hyponatraemia súlyos tünet nélkül",
+"s": "Na⁺ < 135 mEq/l görcsroham, coma vagy hányás nélkül",
+"sev": "mod",
+"k": [
+[
+"< 135 mEq/l",
+"definíció"
+],
+[
+"Volumenstátusz",
+"ez vezeti a kezelést"
+],
+[
+"≤ 10 mEq/l",
+"maximum az első 24 órában"
+]
+],
+"ask": [
+"Vércukor: a normális feletti minden 100 mg/dl (5,5 mmol/l) után adj hozzá 2,4 mEq/l-t",
+"Szérumozmolalitás",
+"Vizeletozmolalitás és vizeletnátrium",
+"Kálium, kreatinin, TSH, reggeli kortizol",
+"Tiazid, SSRI, karbamazepin?"
+],
+"pearl": "Vizelet Na⁺ ≤ 30 mEq/l: alacsony effektív volumen; > 30 euvolaemiával, diuretikum nélkül: SIADH.",
+"steps": [
+{
+"h": "Állítsd le a kiváltó gyógyszert és a hipotóniás folyadékot",
+"d": []
+},
+{
+"h": "Exsiccált beteg",
+"d": [
+"0,9%-os NaCl · 0,5-1 ml/kg/óra iv."
+],
+"n": "Hypotonia: az 500 ml-es bolus az első."
+},
+{
+"h": "Euvolaemiás (SIADH)",
+"d": [
+"Folyadékmegszorítás · < 1 l/nap",
+"Urea · 0,25-0,5 g/kg/nap po."
+],
+"n": "Az urea második vonalbeli, ha elérhető."
+},
+{
+"h": "Oedema: szívelégtelenség, cirrhosis",
+"d": [
+"Folyadékmegszorítás · < 1 l/nap",
+"Furoszemid · 40 mg iv."
+],
+"n": "Furoszemid, ha túltöltött."
+},
+{
+"h": "Mellékvese-elégtelenség gyanúja",
+"d": [
+"Hidrokortizon · 100 mg iv."
+],
+"n": "Előbb vegyél kortizolt, ha nem késleltet."
+},
+{
+"h": "Új zavartság vagy kifejezett hányinger",
+"d": [
+"3%-os NaCl · 150 ml iv. 20 perc alatt, egyszer"
+],
+"n": "Majd ellenőrizd újra a Na⁺-t."
+}
+],
+"warn": [
+"Sóoldat exsiccált betegnél: a volumen rendezése után a vízdiuresis túlkorrigál",
+"A határ 8 mEq/l 24 óránként alkoholizmusban, malnutritióban, májbetegségben vagy alacsony K⁺ mellett",
+"Tiazid újraindítása hazaadáskor",
+"SIADH-nak címkézni kortizol és pajzsmirigy ellenőrzése nélkül"
+],
+"call": [
+"Na⁺ < 125, új tünet vagy tisztázatlan ok → felvétel",
+"Görcsroham, coma, hányás → súlyos protokoll és ITO"
+],
+"out": [
+"Kezelés esetén Na⁺ 6 óránként az 1. napon",
+"Vizeletmennyiség",
+"Kiváltó gyógyszer leállítva",
+"Hazaadáskor a Na⁺-kontroll dátuma megadva"
+],
+"kw": [
+"alacsony nátrium",
+"SIADH",
+"tiazid",
+"idős beteg elesése",
+"zavartság"
+],
+"ref": "ESE/ESICM/ERA-EDTA 2014"
+},
+{
+"id": "051",
+"sp": "electro",
+"t": "Hypernatraemia",
+"s": "Na⁺ > 145 mEq/l; súlyos, ha > 160 vagy tudatzavar",
+"sev": "high",
+"k": [
+[
+"> 145 mEq/l",
+"definíció"
+],
+[
+"Vízhiány",
+"szinte mindig ez az ok"
+],
+[
+"≤ 10 mEq/l",
+"csökkentés 24 óra alatt, ha krónikus"
+]
+],
+"ask": [
+"Nátrium, kálium, vércukor, kalcium",
+"Kreatinin és karbamid",
+"Vizeletozmolalitás és vizeletmennyiség",
+"Kezdet: 48 órán belül vagy túl?"
+],
+"pearl": "Vízhiány literben = 0,6 × kg × (Na⁺/140 − 1). Nőknél és idős férfiaknál 0,5.",
+"steps": [
+{
+"h": "Előbb a sokk",
+"d": [
+"0,9%-os NaCl vagy balanszírozott krisztalloid · 500 ml iv. 15 perc alatt"
+],
+"n": "Ismételd a perfúzió helyreállásáig."
+},
+{
+"h": "Számold ki a vízhiányt",
+"d": [],
+"n": "70 kg-os férfi, Na⁺ 160: 0,6 × 70 × 0,14 = 6 l."
+},
+{
+"h": "Pótold a vizet, inkább enteralisan",
+"d": [
+"Víz szájon át vagy szondán · 200-300 ml 4 óránként",
+"5%-os glükóz · 100-150 ml/óra iv."
+],
+"n": "Cél a Na⁺ csökkentése 0,4 mEq/l/óra ütemben. Add hozzá a folyamatos veszteséget, és igazítsd minden Na⁺-hoz."
+},
+{
+"h": "Akut (< 48 óra, sóterhelés)",
+"d": [
+"5%-os glükóz iv. · gyorsabban"
+],
+"n": "Legfeljebb 1-2 mEq/l/óra, ITO-n."
+},
+{
+"h": "Polyuria híg vizelettel: diabetes insipidus",
+"d": [
+"Dezmopresszin · 1-2 mcg iv. vagy sc. 12 óránként"
+],
+"n": "A vizeletveszteséget vízzel pótold. Szorosan kövesd a Na⁺-t."
+}
+],
+"warn": [
+"Krónikus hypernatraemia gyors korrekciója: agyoedema és görcsroham",
+"Gyors 5%-os glükóz: hyperglykaemia és több vízvesztés",
+"0,9%-os NaCl egyetlen folyadékként a sokk rendezése után"
+],
+"call": [
+"Na⁺ > 160, coma, görcsroham vagy diabetes insipidus → ITO"
+],
+"out": [
+"Na⁺ 4-6 óránként",
+"Vércukor 4-6 óránként",
+"Folyadékegyensúly",
+"Hazaadáskor biztosított a vízhez jutás"
+],
+"kw": [
+"magas nátrium",
+"kiszáradás",
+"idős",
+"szomjúság",
+"diabetes insipidus",
+"idősotthon"
+],
+"ref": "NICE CG174, Adrogué-Madias 2000"
+},
+{
+"id": "052",
+"sp": "electro",
+"t": "Hypocalcaemia",
+"s": "Alacsony ionizált kalcium tetaniával, görcsrohammal vagy hosszú QT-vel",
+"sev": "high",
+"k": [
+[
+"< 7,6 mg/dl",
+"súlyos (1,9 mmol/l)"
+],
+[
+"Hosszú QT",
+"EKG-jel"
+],
+[
+"Tetania, stridor",
+"kezeld most"
+]
+],
+"ask": [
+"12 elvezetéses EKG",
+"Ionizált kalcium, vagy összkalcium albuminnal",
+"Magnézium, foszfát, kálium",
+"Kreatinin, PTH, D-vitamin",
+"Friss pajzsmirigy- vagy mellékpajzsmirigy-műtét?"
+],
+"pearl": "Korrigált Ca (mg/dl) = össz + 0,8 × (4 − albumin g/dl-ben). Az ionizált kalcium jobb.",
+"steps": [
+{
+"h": "Tünetek, hosszú QT vagy súlyos",
+"d": [
+"10%-os kalcium-glükonát · 10-20 ml iv."
+],
+"n": "50-100 ml 5%-os glükózban 10 perc alatt, EKG-monitorozással. Ismételd a tünetek megszűnéséig."
+},
+{
+"h": "Majd folyamatos infúzió",
+"d": [
+"10%-os kalcium-glükonát · 100 ml 1 l 0,9%-os NaCl-ban vagy 5%-os glükózban"
+],
+"n": "50-100 ml/óra, a kalciumhoz titrálva."
+},
+{
+"h": "Alacsony magnézium",
+"d": [
+"Magnézium-szulfát · 2 g iv."
+],
+"n": "100 ml 0,9%-os NaCl-ban 15-30 perc alatt. Veseelégtelenségben lassabban és kevesebbet."
+},
+{
+"h": "Enyhe, tünetmentes",
+"d": [
+"Kalcium-karbonát · 1-2 g elemi kalcium/nap po., elosztva",
+"Kalcitriol · 0,25-0,5 mcg po. 12 óránként"
+],
+"n": "Kalcitriol hypoparathyreosisban vagy veseelégtelenségben."
+}
+],
+"warn": [
+"Kalcium keverése bikarbonáttal vagy foszfáttal: kicsapódik",
+"Gyors beadás: bradycardia és keringésmegállás, főleg digoxin mellett",
+"A magnézium figyelmen kívül hagyása: a kalcium nem emelkedik",
+"Kalcium-klorid kis vénán: necrosis; ml-enként 3-szor több kalciumot tartalmaz"
+],
+"call": [
+"Görcsroham, laryngospasmus, arrhythmia vagy infúzióigény → monitorozott ágy vagy ITO",
+"Nyaki műtét után → sebész és endokrinológia",
+"Dializált beteg → nefrológia nagy infúzió előtt"
+],
+"out": [
+"Ca²⁺ 1 óra múlva, majd 4-6 óránként",
+"QT normalizálódott",
+"Mg²⁺ rendezve",
+"Po. kalcium elkezdve az infúzió leállítása előtt"
+],
+"kw": [
+"alacsony kalcium",
+"tetania",
+"izomgörcs",
+"zsibbadás",
+"Trousseau",
+"thyreoidectomia"
+],
+"ref": "Society for Endocrinology 2016"
+},
+{
+"id": "053",
+"sp": "electro",
+"t": "Hypercalcaemia",
+"s": "Kalcium ≥ 14 mg/dl vagy bármely szint tünetekkel",
+"sev": "high",
+"k": [
+[
+"≥ 14 mg/dl",
+"súlyos (3,5 mmol/l)"
+],
+[
+"Rövid QT",
+"EKG-jel"
+],
+[
+"Daganat vagy PTH",
+"10 esetből 9"
+]
+],
+"ask": [
+"12 elvezetéses EKG",
+"Kalcium albuminnal, vagy ionizált kalcium",
+"Kreatinin, kálium, magnézium, foszfát",
+"PTH kezelés előtt",
+"D-vitamin, lítium, tiazid?"
+],
+"pearl": "Mindenki kiszáradva érkezik: a folyadék az első gyógyszer. A biszfoszfonát 2-4 nap alatt hat, ezért kezdd korán.",
+"steps": [
+{
+"h": "Rehidrálás",
+"d": [
+"0,9%-os NaCl · 1 l iv. 1-2 óra alatt",
+"Majd 200 ml/óra"
+],
+"n": "4-6 l az első 24 órában; szív- vagy veseelégtelenségben kevesebb."
+},
+{
+"h": "Súlyos vagy tünetes: gyors áthidalás",
+"d": [
+"Kalcitonin · 4 NE/kg sc. vagy im. 12 óránként"
+],
+"n": "4-6 óra alatt hat, 48 óra után elveszti a hatását."
+},
+{
+"h": "Rehidrálás után",
+"d": [
+"Zoledronsav · 4 mg iv."
+],
+"n": "100 ml 0,9%-os NaCl-ban legalább 15 perc alatt. Alternatíva: pamidronát 60-90 mg 500 ml-ben 4 óra alatt."
+},
+{
+"h": "CrCl < 35 ml/perc vagy refrakter daganat",
+"d": [
+"Denoszumab · 120 mg sc."
+],
+"n": "Szakorvosi döntés. Elhúzódó hypocalcaemia veszélye: nézd meg a D-vitamint."
+},
+{
+"h": "Lymphoma, sarcoidosis, D-vitamin-túladagolás",
+"d": [
+"Prednizon · 40 mg po. naponta"
+],
+"n": "Előbb egyeztess, ha a lymphomából még nincs biopszia."
+}
+],
+"warn": [
+"Rutinszerű furoszemid: rontja az exsiccosist; csak túltöltésben",
+"Zoledronsav folyadék előtt: veseelégtelenség",
+"Digoxin: hypercalcaemiában toxikusabb"
+],
+"call": [
+"Ca ≥ 14 mg/dl, coma, arrhythmia → ITO",
+"Ca > 18 mg/dl, anuria vagy szívelégtelenség → nefrológia, dialízis"
+],
+"out": [
+"Ca²⁺ és kreatinin 6-12 óránként",
+"Vizelet > 100 ml/óra",
+"K⁺ és Mg²⁺ pótolva",
+"Daganat- és PTH-kivizsgálás kérve"
+],
+"kw": [
+"magas kalcium",
+"zavartság",
+"székrekedés",
+"polyuria",
+"daganat",
+"myeloma"
+],
+"ref": "Society for Endocrinology 2016, Endocrine Society 2023"
+},
+{
+"id": "054",
+"sp": "electro",
+"t": "Hypomagnesaemia",
+"s": "Mg²⁺ < 1,7 mg/dl; súlyos, ha < 1,2 vagy tünetes",
+"sev": "high",
+"k": [
+[
+"< 1,2 mg/dl",
+"súlyos (0,5 mmol/l)"
+],
+[
+"Torsades",
+"a legrettegettebb veszély"
+],
+[
+"Alacsony K⁺ és Ca²⁺",
+"gondolj a magnéziumra"
+]
+],
+"ask": [
+"12 elvezetéses EKG",
+"Magnézium, kálium, kalcium, foszfát",
+"Kreatinin az ismételt adagok előtt",
+"Alkohol, PPI, diuretikum, hasmenés, ciszplatin?"
+],
+"pearl": "A szérummagnézium üres raktárak mellett is lehet normális: kezeld, ha a K⁺ vagy a Ca²⁺ refrakter.",
+"steps": [
+{
+"h": "Torsades",
+"d": [
+"Magnézium-szulfát · 2 g iv. 10 perc alatt"
+],
+"n": "4 ml 50%-os 100 ml 0,9%-os NaCl-ban. Pulzus nélkül: defibrillálj, és 2 g bolusban."
+},
+{
+"h": "Görcsroham vagy súlyos tünetek",
+"d": [
+"Magnézium-szulfát · 2 g iv. 15 perc alatt"
+],
+"n": "100 ml-ben hígítva."
+},
+{
+"h": "Majd töltsd fel a raktárakat",
+"d": [
+"Magnézium-szulfát · 4-6 g iv. 24 óra alatt"
+],
+"n": "500-1000 ml 0,9%-os NaCl-ban vagy 5%-os glükózban. Felezd, ha CrCl < 30."
+},
+{
+"h": "Enyhe, tünetmentes",
+"d": [
+"Magnézium-oxid · 400 mg po., naponta 1-2-szer"
+],
+"n": "A hasmenés korlátozza az adagot."
+},
+{
+"h": "Rendezd a K⁺-t és a Ca²⁺-t",
+"d": [],
+"n": "Párhuzamosan; magnézium nélkül nem emelkednek."
+}
+],
+"warn": [
+"Gyors beadás pulzussal rendelkező betegnél: hypotonia és bradycardia",
+"Teljes adag veseelégtelenségben: légzésmegállás",
+"A gramm, ml és mEq összekeverése: 1 g = 8 mEq = 2 ml 50%-os",
+"Nincs kéznél antidotum: 10%-os kalcium-glükonát 10-20 ml iv. 5-10 perc alatt"
+],
+"call": [
+"Arrhythmia, görcsroham vagy Mg²⁺ < 1,2 mg/dl → monitorozott ágy",
+"CrCl < 30 → nefrológia"
+],
+"out": [
+"Patellareflex kiváltható",
+"Légzésszám > 12",
+"Mg²⁺ 6-12 órával az adag után",
+"PPI vagy diuretikum átnézve"
+],
+"kw": [
+"alacsony magnézium",
+"torsades",
+"alkohol",
+"tremor",
+"hosszú QT",
+"PPI"
+],
+"ref": "AHA 2020, ERC 2021",
+"ecg": [
+[
+"Torsades",
+"torsades"
+]
+]
+},
+{
+"id": "055",
+"sp": "electro",
+"t": "Hypophosphataemia",
+"s": "Foszfát < 2,5 mg/dl; súlyos, ha < 1 mg/dl",
+"sev": "mod",
+"k": [
+[
+"< 1 mg/dl",
+"súlyos (0,32 mmol/l)"
+],
+[
+"Gyenge légzés",
+"sikertelen leszoktatás, kimerülés"
+],
+[
+"Újratáplálás, DKA",
+"klasszikus helyzetek"
+]
+],
+"ask": [
+"Foszfát, kalcium, magnézium",
+"Kálium: ez dönti el, melyik só",
+"Kreatinin és CK",
+"Alkohol, malnutritio, újratáplálás, inzulin?"
+],
+"pearl": "Újratáplálás: a foszfát a táplálás első 72 órájában esik. Tiamint a kalória előtt adj.",
+"steps": [
+{
+"h": "Újratáplálási kockázat",
+"d": [
+"Tiamin · 200-300 mg iv. naponta"
+],
+"n": "Első adag glükóz vagy táplálás előtt. Kezdd a táplálást ≤ 10 kcal/kg/nap adaggal."
+},
+{
+"h": "Enyhe vagy közepes, tud nyelni",
+"d": [
+"Po. foszfát · 500 mg elemi foszfor, naponta 2-3-szor"
+],
+"n": "500 mg = 16 mmol. Hasmenést okozhat."
+},
+{
+"h": "< 1 mg/dl vagy tünetes",
+"d": [
+"Kálium- vagy nátrium-foszfát · 0,25-0,5 mmol/kg iv. (maximum 45 mmol)"
+],
+"n": "8-12 óra alatt, ≤ 7 mmol/óra. 0,9%-os NaCl-ban vagy 5%-os glükózban, ≤ 30 mmol 500 ml-enként. Előbb rendezd az alacsony Ca²⁺-t. Nátriumsó, ha K⁺ ≥ 4."
+},
+{
+"h": "Ellenőrizd és ismételd",
+"d": [],
+"n": "Foszfát 2-4 órával a vége után. Válts po.-ra, ha > 2 mg/dl (0,65 mmol/l)."
+}
+],
+"warn": [
+"Iv. lökés: halálos hypocalcaemia és arrhythmia",
+"Kalciummal egy szereléken: kicsapódik",
+"Ml-ben rendelni: mmol-ban rendeld; a 3 mmol/ml-es kálium-foszfát 4,4 mEq K⁺/ml-t tartalmaz",
+"Veseelégtelenség: felezd az adagot, vagy ne adj iv."
+],
+"call": [
+"Légzőizom-gyengeség, arrhythmia, rhabdomyolysis vagy haemolysis → ITO",
+"CrCl < 30 → nefrológia az iv. előtt"
+],
+"out": [
+"Foszfát, Ca²⁺, K⁺, Mg²⁺ 6-12 óránként",
+"Káliumsónál EKG-monitorozás",
+"Táplálási terv"
+],
+"kw": [
+"alacsony foszfát",
+"újratáplálás",
+"gyengeség",
+"anorexia",
+"alkohol"
+],
+"ref": "NICE CG32 (refeeding), product labeling"
+},
+{
+"id": "056",
+"sp": "electro",
+"t": "Metabolikus acidosis: az ok keresése",
+"s": "pH < 7,35, HCO₃⁻ < 22 mEq/l",
+"sev": "high",
+"k": [
+[
+"> 12 mEq/l",
+"magas anionrés"
+],
+[
+"Laktát, keton",
+"az első két válasz"
+],
+[
+"pH < 7,1",
+"életveszély"
+]
+],
+"ask": [
+"Vérgáz laktáttal",
+"Elektrolitok: rés = Na⁺ − (Cl⁻ + HCO₃⁻)",
+"Vércukor és keton",
+"Kreatinin, albumin, ozmolalitás",
+"Szalicilát és toxikus alkoholok, ha nincs magyarázat"
+],
+"pearl": "Adj a réshez 2,5-et minden 1 g/dl-ért, amennyivel az albumin 4 alatt van.",
+"steps": [
+{
+"h": "Kompenzál a légzés?",
+"d": [],
+"n": "Várt pCO₂ = 1,5 × HCO₃⁻ + 8 (± 2). Ha magasabb, a beteg fárad."
+},
+{
+"h": "Magas rés: kezeld az okot",
+"d": [],
+"n": "Laktát: sokk, ischaemia, metformin. Keton: diabetes, alkohol, SGLT2. Továbbá uraemia, szalicilát, metanol, etilénglikol."
+},
+{
+"h": "Sokk magas laktáttal",
+"d": [
+"Balanszírozott krisztalloid · 30 ml/kg iv. 3 óra alatt"
+],
+"n": "Plusz gócszanálás és vazopresszor."
+},
+{
+"h": "Alkoholos ketoacidosis",
+"d": [
+"Tiamin · 200 mg iv.",
+"5%-os glükóz 0,9%-os NaCl-ban · 150-250 ml/óra iv."
+]
+},
+{
+"h": "Toxikus alkohol gyanúja",
+"d": [
+"Fomepizol · 15 mg/kg iv. 30 perc alatt"
+],
+"n": "100 ml 0,9%-os NaCl-ban. Alternatíva: etanol a helyi protokoll szerint."
+},
+{
+"h": "pH ≤ 7,2 súlyos AKI-val, vagy normális résű vesztés",
+"d": [
+"Nátrium-bikarbonát · 1-2 mEq/kg iv. 1-2 óra alatt"
+],
+"n": "Előbb rendezd a K⁺-t; győződj meg a megfelelő ventilációról."
+}
+],
+"warn": [
+"A normális rés nem ártatlan: nézd meg a K⁺-t",
+"Intubálás a magas percventiláció fenntartása nélkül: keringésmegállás",
+"A pH-t kezelni, nem az okot"
+],
+"call": [
+"pH < 7,1, emelkedő laktát vagy toxikus alkohol → ITO és nefrológia",
+"Metformin-laktátacidosis gyanúja, laktát > 15 → dialízis"
+],
+"out": [
+"Vérgáz és laktát 2 óránként",
+"K⁺ 2-4 óránként",
+"Ok leírva",
+"Metformin vagy SGLT2 leállítva"
+],
+"kw": [
+"acidosis",
+"anionrés",
+"laktát",
+"Kussmaul",
+"metformin"
+],
+"ref": "BICAR-ICU 2018, EXTRIP, SSC 2026"
+},
+{
+"id": "057",
+"sp": "electro",
+"t": "Metabolikus alkalosis",
+"s": "pH > 7,45, HCO₃⁻ > 28 mEq/l",
+"sev": "mod",
+"k": [
+[
+"< 20 mEq/l",
+"vizelet Cl⁻: sóoldatra reagál"
+],
+[
+"Alacsony K⁺",
+"fenntartja"
+],
+[
+"pH > 7,55",
+"súlyos"
+]
+],
+"ask": [
+"Vérgáz",
+"Kálium, magnézium, klorid, kreatinin",
+"Vizeletklorid",
+"EKG",
+"Hányás, gyomorszívás, diuretikum, lúg?"
+],
+"pearl": "Az alkalosis nem rendeződik, amíg a kloridot, a káliumot és a volument nem pótolod.",
+"steps": [
+{
+"h": "Állítsd meg a vesztést",
+"d": [
+"Ondanszetron · 4 mg lassan iv.",
+"Pantoprazol · 40 mg iv."
+],
+"n": "Hányás vagy gyomorszívás esetén. Állítsd le a diuretikumot és a lúgot."
+},
+{
+"h": "Exsiccált, alacsony vizeletklorid",
+"d": [
+"0,9%-os NaCl · 1 l iv. 2 óra alatt",
+"Majd 150-250 ml/óra"
+],
+"n": "Óránként értékeld újra a volument."
+},
+{
+"h": "Alacsony kálium",
+"d": [
+"Kálium-klorid · 40 mEq 1 l 0,9%-os NaCl-ban iv."
+],
+"n": "250 ml/óra = 10 mEq/óra. Mindig a kloridsó."
+},
+{
+"h": "Oedemás, sóoldat nem adható",
+"d": [
+"Acetazolamid · 500 mg iv. vagy po., egyszeri adag"
+],
+"n": "Csak a K⁺ rendezése után."
+},
+{
+"h": "Hypertonia, vizeletklorid > 20",
+"d": [
+"Spironolakton · 25-50 mg po. naponta"
+],
+"n": "Gondolj mineralokortikoid-túlsúlyra; előbb vegyél renint és aldoszteront."
+}
+],
+"warn": [
+"Acetazolamid alacsony K⁺ mellett: súlyos hypokalaemia",
+"K⁺-korrekció magnézium nélkül",
+"Kálium-citrát vagy -bikarbonát: rontja az alkalosist",
+"Lélegeztetett COPD-s hiperventilálása: posthypercapniás alkalosis"
+],
+"call": [
+"pH > 7,55, arrhythmia, görcsroham vagy veseelégtelenség → ITO és nefrológia",
+"Epementes sugárhányás → sebészet, gyomorkimeneti szűkület"
+],
+"out": [
+"Vérgáz és K⁺ 4-6 óránként",
+"EKG",
+"Vizeletmennyiség",
+"Diuretikum adagja átnézve"
+],
+"kw": [
+"alkalosis",
+"hányás",
+"diuretikumok",
+"alacsony klorid",
+"izomgörcs"
+],
+"ref": "Standard nephrology practice (AJKD Core Curriculum 2022)"
+},
+{
+"id": "058",
+"sp": "endo",
+"t": "Diabeteses ketoacidosis",
+"s": "Magas vércukor, keton és acidosis",
+"sev": "max",
+"k": [
+[
+"≥ 3 mmol/l",
+"vérketon"
+],
+[
+"pH < 7,3",
+"vagy HCO₃⁻ < 18 mEq/l"
+],
+[
+"Előbb K⁺",
+"az inzulin előtt"
+]
+],
+"ask": [
+"Vércukor, vérketon, vénás vérgáz",
+"Kálium: nélküle ne kezdj inzulint",
+"Kreatinin, nátrium, vérkép, EKG",
+"Kiváltó: infekció, infarctus, kihagyott inzulin"
+],
+"pearl": "Az inzulin akkor áll le, ha a keton eltűnt, nem akkor, ha a vércukor normális.",
+"steps": [
+{
+"h": "Folyadék",
+"d": [
+"0,9%-os NaCl vagy balanszírozott krisztalloid · 500-1000 ml/óra iv. az első 2-4 órában"
+],
+"n": "Majd volumenstátusz és Na⁺ szerint. Szív- vagy veseelégtelenség: 250 ml-es bolusok."
+},
+{
+"h": "Kálium az inzulin előtt",
+"d": [
+"K⁺ < 3,5: kálium-klorid · 10-20 mEq/óra iv., inzulin nélkül",
+"K⁺ 3,5-5,0: 10-20 mEq minden literhez",
+"K⁺ > 5,0: ne adj, ellenőrzés 2 óra múlva"
+],
+"n": "10 mEq/óra felett EKG-monitorozás kell. Győződj meg a diuresisről."
+},
+{
+"h": "Inzulin",
+"d": [
+"Gyors hatású inzulin · 0,1 NE/kg/óra iv."
+],
+"n": "50 NE 50 ml 0,9%-os NaCl-ban (1 NE/ml)."
+},
+{
+"h": "Vércukor < 250 mg/dl (13,9 mmol/l)",
+"d": [
+"Mellé 5-10%-os glükóz · 125 ml/óra iv.",
+"Csökkentsd az inzulint 0,05 NE/kg/órára"
+],
+"n": "Tartsd a vércukrot 200 mg/dl körül a ketosis megszűnéséig."
+},
+{
+"h": "Csak ha pH < 7,0",
+"d": [
+"Nátrium-bikarbonát · 100 mEq 400 ml steril vízben iv."
+],
+"n": "2 óra alatt, a K⁺ ellenőrzésével."
+},
+{
+"h": "Rendeződött: keton < 0,6, pH ≥ 7,3 vagy HCO₃⁻ ≥ 18",
+"d": [
+"Bázisinzulin sc."
+],
+"n": "1-2 óra múlva állítsd le az infúziót."
+}
+],
+"warn": [
+"Inzulin K⁺ < 3,5 mellett: halálos arrhythmia",
+"Az infúzió leállítása beadott bázisinzulin nélkül",
+"Fejfájás vagy aluszékonyság kezelés alatt: agyoedema"
+],
+"call": [
+"pH < 7,0, K⁺ < 3,5, coma, terhesség vagy sokk → ITO"
+],
+"out": [
+"Vércukor óránként",
+"K⁺ és vénás vérgáz 2 óra múlva, majd 4 óránként",
+"Óradiuresis",
+"Kiváltó ok kezelve"
+],
+"kw": [
+"DKA",
+"keton",
+"hányás",
+"1-es típusú diabetes",
+"Kussmaul",
+"polyuria"
+],
+"ref": "ADA/EASD consensus 2024"
+},
+{
+"id": "059",
+"sp": "endo",
+"t": "Hyperosmolaris hyperglykaemiás állapot",
+"s": "Nagyon magas vércukor, súlyos exsiccosis, kevés vagy semmi ketosis",
+"sev": "max",
+"k": [
+[
+"≥ 600 mg/dl",
+"vércukor (33,3 mmol/l)"
+],
+[
+"> 300 mOsm/kg",
+"effektív ozmolalitás"
+],
+[
+"pH ≥ 7,3",
+"és HCO₃⁻ ≥ 15 mEq/l"
+]
+],
+"ask": [
+"Vércukor, keton, vénás vérgáz",
+"Nátrium, kálium, kreatinin",
+"Effektív ozmolalitás = 2 × Na⁺ + vércukor/18",
+"EKG és troponin",
+"Infekció, stroke, gyógyszer?"
+],
+"pearl": "Ezeknek a betegeknek 8-10 l víz hiányzik. A folyadék csökkenti a vércukrot; az inzulin a második, fél adagban.",
+"steps": [
+{
+"h": "Folyadék",
+"d": [
+"0,9%-os NaCl vagy balanszírozott krisztalloid · 500-1000 ml/óra iv. az első 2-4 órában"
+],
+"n": "Majd volumenstátusz és Na⁺ szerint. Idős, szív- vagy vesebeteg: 250 ml-es bolusok."
+},
+{
+"h": "Kálium az inzulin előtt",
+"d": [
+"K⁺ < 3,5: kálium-klorid · 10-20 mEq/óra iv., inzulin nélkül",
+"K⁺ 3,5-5,0: 10-20 mEq minden literhez"
+],
+"n": "EKG-monitorozás, ha > 10 mEq/óra."
+},
+{
+"h": "Inzulin",
+"d": [
+"Gyors hatású inzulin · 0,05 NE/kg/óra iv."
+],
+"n": "Jelentős ketosis vagy acidosis esetén 0,1 NE/kg/óra."
+},
+{
+"h": "Vércukor < 250 mg/dl (13,9 mmol/l)",
+"d": [
+"Mellé 5-10%-os glükóz · 125 ml/óra iv."
+],
+"n": "Tartsd a vércukrot 200-250 mg/dl között, amíg éber és az ozmolalitás < 300."
+},
+{
+"h": "Előzd meg a thrombosist",
+"d": [
+"Enoxaparin · 40 mg sc. naponta"
+],
+"n": "Ha nincs vérzés. CrCl < 30: 20-30 mg."
+}
+],
+"warn": [
+"Ozmolalitás csökkentése > 8 mOsm/kg/óra vagy Na⁺ > 10 mEq/l 24 óra alatt: agyoedema",
+"Teljes adag inzulin folyadék előtt: keringésösszeomlás",
+"Elnézni a mögötte álló infarctust, sepsist vagy stroke-ot"
+],
+"call": [
+"Minden eset → ITO vagy szubintenzív ágy"
+],
+"out": [
+"Vércukor óránként, csökkenés 90-120 mg/dl/óra",
+"Na⁺, K⁺, ozmolalitás 2-4 óránként",
+"Óradiuresis",
+"Nyomáspontok és lábak"
+],
+"kw": [
+"HHS",
+"hyperosmolaris",
+"coma",
+"2-es típusú diabetes",
+"idős",
+"kiszáradás"
+],
+"ref": "ADA/EASD consensus 2024, JBDS 2022"
+},
+{
+"id": "060",
+"sp": "endo",
+"t": "Euglykaemiás ketoacidosis (SGLT2)",
+"s": "SGLT2-gátló mellett rosszul van, a vércukor normálisnak tűnhet",
+"sev": "max",
+"k": [
+[
+"< 200 mg/dl",
+"vércukor (11,1 mmol/l)"
+],
+[
+"≥ 3 mmol/l",
+"vérketon"
+],
+[
+"Bármely gliflozin",
+"a kulcs"
+]
+],
+"ask": [
+"Vérketon, normális vércukornál is",
+"Vénás vérgáz és anionrés",
+"Kálium, kreatinin, vércukor",
+"EKG",
+"Műtét, éhezés, hányás, szénhidrátszegény diéta, csökkentett inzulin?"
+],
+"pearl": "Hányinger és gliflozin = vérketon. A vizeletketon tévesen alacsony lehet.",
+"steps": [
+{
+"h": "Állítsd le az SGLT2-gátlót",
+"d": []
+},
+{
+"h": "Folyadék",
+"d": [
+"Balanszírozott krisztalloid vagy 0,9%-os NaCl · 500-1000 ml/óra iv. az első 2-4 órában"
+],
+"n": "Majd volumenstátusz szerint. Szív- vagy veseelégtelenség: 250 ml-es bolusok."
+},
+{
+"h": "Kálium az inzulin előtt",
+"d": [
+"K⁺ < 3,5: kálium-klorid · 10-20 mEq/óra iv., inzulin nélkül",
+"K⁺ 3,5-5,0: 10-20 mEq minden literhez"
+],
+"n": "EKG-monitorozás, ha > 10 mEq/óra."
+},
+{
+"h": "Glükóz a kezdettől",
+"d": [
+"10%-os glükóz · 125 ml/óra iv."
+],
+"n": "Az inzulinnal együtt kezdd."
+},
+{
+"h": "Inzulin",
+"d": [
+"Gyors hatású inzulin · 0,1 NE/kg/óra iv."
+],
+"n": "50 NE 50 ml 0,9%-os NaCl-ban. Ha esik a vércukor: előbb több glükóz, majd 0,05 NE/kg/óra."
+},
+{
+"h": "Rendeződött: keton < 0,6, pH ≥ 7,3",
+"d": [
+"Bázisinzulin sc."
+],
+"n": "1-2 óra múlva állítsd le az infúziót."
+}
+],
+"warn": [
+"Hazaadás gastroenteritisként, mert a vércukor 160",
+"Inzulin visszatartása normális vércukor miatt: a ketosis folytatódik",
+"Korai leállítás: a szer napokig hat, a ketosis kiújul",
+"Gliflozin újraindítása hazaadáskor"
+],
+"call": [
+"pH < 7,0, K⁺ < 3,5, terhesség vagy műtét után → ITO"
+],
+"out": [
+"Vércukor óránként",
+"Keton, K⁺, vénás vérgáz 2-4 óránként",
+"Gliflozin ellenjavalltként dokumentálva",
+"Tájékoztatva: betegség alatt hagyja ki; műtét előtt 3-4 nappal"
+],
+"kw": [
+"empagliflozin",
+"dapagliflozin",
+"euglykaemiás DKA",
+"hányás",
+"keton"
+],
+"ref": "ADA/EASD consensus 2024, FDA 2020"
+},
+{
+"id": "061",
+"sp": "endo",
+"t": "Súlyos hypoglykaemia",
+"s": "Vércukor < 54 mg/dl, vagy segítségre szorul a rendezéséhez",
+"sev": "max",
+"k": [
+[
+"< 54 mg/dl",
+"vércukor (3,0 mmol/l)"
+],
+[
+"15 perc",
+"ellenőrzés minden adag után"
+],
+[
+"24 óra",
+"megfigyelés szulfonilureánál"
+]
+],
+"ask": [
+"Kapilláris vércukor most, CT előtt",
+"Melyik gyógyszer, adag és idő",
+"Kreatinin és májfunkció",
+"Nem diabeteses: inzulin, C-peptid, kortizol a glükóz előtt, ha nem késleltet"
+],
+"pearl": "Minden comában, görcsrohamban vagy gócjelnél első a vércukor.",
+"steps": [
+{
+"h": "Éber és nyel",
+"d": [
+"Gyors cukor · 15-20 g po."
+],
+"n": "150-200 ml gyümölcslé vagy 4 szőlőcukor-tabletta. 15 percenként ismételd, amíg > 70 mg/dl (3,9 mmol/l)."
+},
+{
+"h": "Aluszékony, van véna",
+"d": [
+"10%-os glükóz · 150-200 ml iv. 10-15 perc alatt",
+"vagy 50%-os glükóz · 50 ml iv. nagy vénába"
+],
+"n": "Ismételd, ha 10 percnél még alacsony."
+},
+{
+"h": "Nincs véna",
+"d": [
+"Glukagon · 1 mg im. vagy sc."
+],
+"n": "10-15 perc alatt hat; gyenge alkohol, májbetegség, éhezés és szulfonilurea esetén."
+},
+{
+"h": "Alkohol vagy malnutritio",
+"d": [
+"Tiamin · 200 mg iv."
+],
+"n": "A glükózzal együtt; a glükózt soha ne késleltesd miatta."
+},
+{
+"h": "Tartsd fenn",
+"d": [
+"10%-os glükóz · 100 ml/óra iv.",
+"Majd étkezés lassú szénhidráttal"
+]
+},
+{
+"h": "Szulfonilurea és kiújulás",
+"d": [
+"Oktreotid · 50 mcg sc. 6 óránként"
+],
+"n": "Glükózzal együtt. Általában 24 óráig."
+}
+],
+"warn": [
+"Szulfonilureát szedő hazaadása egyetlen normális érték után",
+"50%-os glükóz extravasatiója: szövetnecrosis",
+"Szájon át cukor aluszékony betegnek: aspiratio"
+],
+"call": [
+"Szulfonilurea, hosszú hatású inzulin túladagolása, veseelégtelenség vagy kiújulás → felvétel",
+"Normális vércukor után 30 perccel sem éber → koponya-CT, ITO"
+],
+"out": [
+"Vércukor 15 percenként, amíg stabil, majd óránként",
+"Teljes ételt evett",
+"Adag csökkentve, ok megtalálva",
+"Ma éjjel nincs egyedül"
+],
+"kw": [
+"alacsony vércukor",
+"verejtékezés",
+"coma",
+"inzulin",
+"glibenklamid",
+"zavartság"
+],
+"ref": "ADA Standards 2025, JBDS 2023"
+},
+{
+"id": "062",
+"sp": "endo",
+"t": "Magas vércukor krízis nélkül",
+"s": "Vércukor > 250 mg/dl, jól van, nincs ketosis",
+"sev": "mod",
+"k": [
+[
+"< 0,6 mmol/l",
+"normális vérketon"
+],
+[
+"Nem hány",
+"és éber"
+],
+[
+"Nem krízis",
+"nem kell gyorsan csökkenteni"
+]
+],
+"ask": [
+"Vérketon, ha > 250 mg/dl (13,9 mmol/l) és rosszul van",
+"Vénás vérgáz, ha a keton ≥ 1,5 mmol/l",
+"Kreatinin, nátrium, kálium",
+"HbA1c",
+"Infekció, szteroid, kihagyott adag, fogyás?"
+],
+"pearl": "Nincs biztonságos hazaadási szám: zárd ki a krízist, találd meg a kiváltót, javítsd a kezelést.",
+"steps": [
+{
+"h": "Zárd ki a ketoacidosist és a hyperosmolaris állapotot",
+"d": []
+},
+{
+"h": "Exsiccált",
+"d": [
+"Víz szájon át, vagy 0,9%-os NaCl · 1000 ml iv. 1-2 óra alatt"
+],
+"n": "A folyadék önmagában is csökkenti a vércukrot."
+},
+{
+"h": "Korrekció, ha még mindig > 300 mg/dl (16,7 mmol/l)",
+"d": [
+"Ultragyors inzulin · 0,05-0,1 NE/kg sc."
+],
+"n": "Ellenőrizd 2 óra múlva. 4 órán belül ne ismételd."
+},
+{
+"h": "Új 2-es típusú, stabil",
+"d": [
+"Metformin · 500 mg po. vacsorához"
+],
+"n": "Hetente emeld napi kétszer 1000 mg-ig. Kezdéshez eGFR ≥ 45 kell."
+},
+{
+"h": "HbA1c > 10%, fogyás vagy > 300 mg/dl",
+"d": [
+"Bázisinzulin · 0,1-0,2 NE/kg sc. naponta"
+],
+"n": "Szokásos kezdés 10 NE."
+},
+{
+"h": "Ismert diabeteses, kihagyott adagok",
+"d": [],
+"n": "Indítsd újra ma a szokásos kezelést."
+}
+],
+"warn": [
+"Iv. inzulin a szebb számért: hypoglykaemia otthon",
+"Sc. adagok halmozása",
+"Sovány vagy fiatal, fogyással: lehet 1-es típusú, ne küldd haza csak metforminnal",
+"Metformin eGFR < 30 vagy akut betegség mellett: laktátacidosis"
+],
+"call": [
+"Keton ≥ 1,5, hányás, 1-es típus gyanúja vagy terhesség → felvétel vagy endokrinológia még aznap"
+],
+"out": [
+"Vércukor csökken",
+"Vércukormérő és recept átadva",
+"Jöjjön vissza hányás, aluszékonyság vagy > 400 mg/dl (22,2 mmol/l) esetén",
+"Időpont 7 napon belül"
+],
+"kw": [
+"magas vércukor",
+"hyperglykaemia",
+"polyuria",
+"új diabetes",
+"szteroid"
+],
+"ref": "ADA Standards 2025"
+},
+{
+"id": "063",
+"sp": "endo",
+"t": "Thyreotoxicus krízis",
+"s": "Ismert vagy gyanított hyperthyreosis lázzal és szervelégtelenséggel",
+"sev": "max",
+"k": [
+[
+"≥ 45 pont",
+"Burch-Wartofsky: valószínű"
+],
+[
+"Láz, agitatio",
+"gyors PF, szívelégtelenség"
+],
+[
+"Jód utoljára",
+"≥ 1 órával a tionamid után"
+]
+],
+"ask": [
+"TSH, szabad T4, T3: ne várj vele a kezeléssel",
+"EKG, elektrolitok, vércukor, kalcium",
+"Májfunkció, vérkép",
+"Tenyésztések, mellkasröntgen",
+"Terhességi teszt"
+],
+"pearl": "A sorrend számít: béta-blokkoló, tionamid, majd egy órával később jód.",
+"steps": [
+{
+"h": "Kontrolláld a szívfrekvenciát",
+"d": [
+"Propranolol · 60-80 mg po. 4 óránként"
+],
+"n": "Szívelégtelen vagy instabil: eszmolol 250-500 mcg/kg iv. 1 perc alatt, majd 50-100 mcg/kg/perc, ITO-n."
+},
+{
+"h": "Gátold a szintézist",
+"d": [
+"Propiltiouracil · 500-1000 mg po., majd 250 mg 4 óránként",
+"vagy tiamazol · 20 mg po. 6-8 óránként"
+],
+"n": "Szükség esetén porítva, nasogastricus szondán."
+},
+{
+"h": "Glükokortikoid",
+"d": [
+"Hidrokortizon · 300 mg iv., majd 100 mg 8 óránként"
+]
+},
+{
+"h": "Legalább 1 órával a tionamid után",
+"d": [
+"Telített kálium-jodid · 5 csepp po. 6 óránként",
+"vagy Lugol · 4-8 csepp po. 6-8 óránként"
+]
+},
+{
+"h": "Hűts és támogass",
+"d": [
+"Paracetamol · 1 g po. vagy iv. 6 óránként",
+"Balanszírozott krisztalloid · 500 ml iv., értékeld újra"
+],
+"n": "Jégtömlő és ventilátor. Kezeld a kiváltót, gyakran infekció."
+}
+],
+"warn": [
+"Jód tionamid előtt: táplálja a krízist",
+"Aszpirin vagy NSAID lázra: szabad hormont szabadít fel",
+"Béta-blokkoló alacsony perctérfogatú szívelégtelenségben vagy asthmában: összeomlás",
+"Tionamid májelégtelenségben vagy agranulocytosisban: előbb hívd az endokrinológiát"
+],
+"call": [
+"Minden eset → ITO és endokrinológia",
+"24-48 óra alatt nincs válasz → plazmacsere vagy műtét"
+],
+"out": [
+"Szívfrekvencia < 110",
+"Testhőmérséklet",
+"Vércukor és K⁺",
+"Kiindulási májfunkció és vérkép dokumentálva"
+],
+"kw": [
+"hyperthyreosis",
+"láz",
+"tachycardia",
+"Graves-Basedow",
+"agitatio",
+"pitvarfibrilláció"
+],
+"ref": "ATA 2016",
+"ecg": [
+[
+"Gyors PF",
+"af"
+]
+]
+},
+{
+"id": "064",
+"sp": "endo",
+"t": "Myxoedemás coma",
+"s": "Hypothyreosis hypothermiával, bradycardiával és aluszékonysággal",
+"sev": "max",
+"k": [
+[
+"< 35 °C",
+"hypothermia"
+],
+[
+"Aluszékony, lassú",
+"duzzadt arc, alacsony Na⁺"
+],
+[
+"Előbb szteroid",
+"utána levotiroxin"
+]
+],
+"ask": [
+"TSH, szabad T4, kortizol: vedd le és kezelj",
+"Vércukor, nátrium, CK, kreatinin",
+"Vérgáz: keresd a magas CO₂-t",
+"EKG, mellkasröntgen, tenyésztések",
+"Thyreoidectomiás heg, amiodaron, lítium?"
+],
+"pearl": "A láz hiánya nem zárja ki az infekciót: ezek a betegek nem tudnak belázasodni.",
+"steps": [
+{
+"h": "Légút és lélegeztetés",
+"d": [],
+"n": "Magas CO₂ vagy coma: korán intubálj; a légúti oedema nehezíti."
+},
+{
+"h": "Először glükokortikoid",
+"d": [
+"Hidrokortizon · 100 mg iv., majd 100 mg 8 óránként"
+],
+"n": "Amíg a mellékvese-elégtelenség nincs kizárva."
+},
+{
+"h": "Pajzsmirigyhormon",
+"d": [
+"Levotiroxin · 200-400 mcg iv."
+],
+"n": "Idős, kis testű vagy szívbeteg: az alsó határ. Nincs iv. forma: nasogastricus szondán, adag endokrinológussal."
+},
+{
+"h": "A 2. naptól",
+"d": [
+"Levotiroxin · 1,6 mcg/kg/nap po."
+],
+"n": "Ha iv.: ennek 75%-a."
+},
+{
+"h": "Támogatás",
+"d": [
+"10%-os glükóz · 150-200 ml iv. hypoglykaemiában",
+"0,9%-os NaCl · 500 ml iv. hypotoniában"
+],
+"n": "Majd noradrenalin. Csak takaró."
+},
+{
+"h": "Fedd le az infekciót",
+"d": [
+"Ceftriaxon · 2 g iv. naponta"
+],
+"n": "Igazítsd a góchoz."
+}
+],
+"warn": [
+"Aktív külső melegítés: vazodilatáció és sokk",
+"Levotiroxin hidrokortizon nélkül: mellékvesekrízis",
+"Nagy adag coronariabetegségben: infarctus, arrhythmia",
+"Szedatívum vagy opioid: légzésmegállás"
+],
+"call": [
+"Minden eset → ITO és endokrinológia"
+],
+"out": [
+"Maghőmérséklet óránként",
+"Folyamatos EKG",
+"Na⁺ és vércukor 4-6 óránként",
+"CO₂ megismételve"
+],
+"kw": [
+"hypothyreosis",
+"coma",
+"hypothermia",
+"bradycardia",
+"duzzanat",
+"tél"
+],
+"ref": "ATA 2014",
+"ecg": [
+[
+"Bradycardia",
+"brady"
+]
+]
+},
+{
+"id": "065",
+"sp": "endo",
+"t": "Mellékvesekrízis",
+"s": "Sokk vagy hányás mellékvese-elégtelenségben vagy tartós szteroid mellett",
+"sev": "max",
+"k": [
+[
+"100 mg",
+"hidrokortizon, most azonnal"
+],
+[
+"Alacsony Na⁺, magas K⁺",
+"jellemző primer betegségben"
+],
+[
+"Refrakter sokk",
+"gondolj rá"
+]
+],
+"ask": [
+"Vércukor most",
+"Nátrium, kálium, kreatinin",
+"Kortizol és ACTH csak ha nem késleltet",
+"Tenyésztések, EKG",
+"Elhagyott, kihagyott vagy kihányt szteroid?"
+],
+"pearl": "Egy fölösleges adag hidrokortizon senkinek nem árt. Egy kihagyott adag öl.",
+"steps": [
+{
+"h": "Azonnal, bármilyen eredmény előtt",
+"d": [
+"Hidrokortizon · 100 mg iv. vagy im."
+],
+"n": "Iv. 2-3 perc alatt."
+},
+{
+"h": "Folyadék",
+"d": [
+"0,9%-os NaCl · 1000 ml iv. az első órában"
+],
+"n": "Majd a válasz szerint; általában 4-6 l 24 óra alatt. Szívbetegnél vagy idősnél 500 ml-enként értékeld újra."
+},
+{
+"h": "Hypoglykaemia",
+"d": [
+"10%-os glükóz · 150-200 ml iv."
+],
+"n": "10-15 perc alatt, majd ellenőrizd újra."
+},
+{
+"h": "Folytasd",
+"d": [
+"Hidrokortizon · 200 mg/24 óra iv. infúzióban",
+"vagy 50 mg iv. vagy im. 6 óránként"
+],
+"n": "Infúzió 5%-os glükózban vagy 0,9%-os NaCl-ban."
+},
+{
+"h": "Nincs hidrokortizon",
+"d": [
+"Metilprednizolon · 40 mg iv."
+],
+"n": "Mielőbb válts hidrokortizonra."
+},
+{
+"h": "Kezeld a kiváltót",
+"d": [],
+"n": "Infekció, műtét, hányás, infarctus."
+}
+],
+"warn": [
+"Kortizolra várni a kezeléssel",
+"K⁺ kezelése csak inzulinnal: hypoglykaemia; a szteroid és a folyadék rendezi",
+"Hipotóniás folyadék: rontja a hyponatraemiát",
+"Na⁺-korrekció > 10 mEq/l 24 óra alatt: demyelinisatio"
+],
+"call": [
+"1 óra után is sokk, coma vagy arrhythmia → ITO",
+"Minden eset → endokrinológia"
+],
+"out": [
+"Vérnyomás és vércukor óránként",
+"Na⁺ és K⁺ 4-6 óránként",
+"Hazaadáskor dupla vagy tripla po. adag, ha még beteg",
+"Szteroidkártya, injekciós készlet és betegségszabályok"
+],
+"kw": [
+"Addison",
+"hypotonia",
+"szteroid",
+"hányás",
+"hyperpigmentatio",
+"hyponatraemia"
+],
+"ref": "Endocrine Society 2016, ESE/ES 2024"
+},
+{
+"id": "066",
+"sp": "endo",
+"t": "Phaeochromocytoma-krízis",
+"s": "Súlyos, rohamszerű hypertonia fejfájással, verejtékezéssel, szívdobogással",
+"sev": "max",
+"k": [
+[
+"3 tünet",
+"fejfájás, verejték, szívdobogás"
+],
+[
+"Előbb alfa",
+"béta-blokkoló csak utána"
+],
+[
+"Alacsony volumen",
+"a magas vérnyomás ellenére"
+]
+],
+"ask": [
+"EKG, troponin, echokardiográfia",
+"Vércukor, kreatinin, laktát",
+"Plazma- vagy vizeletmetanefrinek",
+"Hasi CT, ha stabil",
+"Kiváltó: altatás, szteroid, metoklopramid, béta-blokkoló?"
+],
+"pearl": "Szélsőségek közt ingadozó vagy béta-blokkolóra paradox módon emelkedő vérnyomás phaeochromocytoma, amíg az ellenkezője be nem bizonyosodik.",
+"steps": [
+{
+"h": "Alfa-blokád",
+"d": [
+"Fentolamin · 2-5 mg iv. bolus"
+],
+"n": "Artériás kanül. 5-10 percenként ismételd a célig."
+},
+{
+"h": "Nincs fentolamin, vagy infúzió kell",
+"d": [
+"Nikardipin · 5 mg/óra iv.",
+"vagy nitroprusszid · 0,25-0,5 mcg/kg/perc iv."
+],
+"n": "Nikardipin: 5-15 percenként 2,5 mg/óra emelés, maximum 15 mg/óra."
+},
+{
+"h": "Add mellé, ha refrakter vagy arrhythmiás",
+"d": [
+"Magnézium-szulfát · 4 g iv. 15-20 perc alatt"
+],
+"n": "Majd 1-2 g/óra; ellenőrizd a reflexeket. Veseelégtelenségben kerüld."
+},
+{
+"h": "Pótold a volument",
+"d": [
+"Balanszírozott krisztalloid · 500 ml iv."
+],
+"n": "Értékeld újra; óvatosan tüdőödémában."
+},
+{
+"h": "Tachyarrhythmia, csak alfa-blokád után",
+"d": [
+"Eszmolol · 500 mcg/kg iv. 1 perc alatt, majd 50 mcg/kg/perc"
+]
+},
+{
+"h": "Stabil: po. alfa-blokád",
+"d": [
+"Doxazozin · 1-2 mg po. naponta"
+],
+"n": "Endokrinológussal titráld."
+}
+],
+"warn": [
+"Béta-blokkoló elsőként, a labetalol is: ellensúlyozatlan alfa-hatás, romlik a krízis",
+"Metoklopramid, glükokortikoid, glukagon: felszabadulást vált ki",
+"Mellékvese-terime biopsziája metanefrinek nélkül",
+"Sürgős műtét alfa-blokád előtt"
+],
+"call": [
+"Minden eset → ITO, endokrinológia, tapasztalt aneszteziológus",
+"Kardiogén sokk → mechanikus keringéstámogató centrum"
+],
+"out": [
+"Artériás nyomás 5 percenként",
+"EKG és troponin megismételve",
+"Vércukor: hypoglykaemia a blokád után",
+"Metanefrinek elküldve; po. alfa-blokkoló tervezve"
+],
+"kw": [
+"phaeochromocytoma",
+"rohamszerű magas vérnyomás",
+"verejtékezés",
+"fejfájás",
+"mellékvese-terime"
+],
+"ref": "Endocrine Society 2014, ESC 2024"
+},
+{
+"id": "067",
+"sp": "renal",
+"t": "Akut vesekárosodás",
+"s": "Kreatinin-emelkedés vagy vizeletcsökkenés órák-napok alatt",
+"sev": "high",
+"k": [
+[
+"+0,3 mg/dl",
+"48 óra alatt (26 mikromol/l)"
+],
+[
+"≥ 1.5 ×",
+"a kiindulásihoz képest 7 nap alatt"
+],
+[
+"< 0,5 ml/kg/óra",
+"vizelet 6 órán át"
+]
+],
+"ask": [
+"K⁺ és EKG először",
+"Kreatinin, karbamid, vérgáz",
+"Vizeletvizsgálat üledékkel",
+"Hólyagultrahang, majd veseultrahang",
+"NSAID, ACE-gátló, kontrasztanyag, diuretikum?"
+],
+"pearl": "Három kérdés: száraz, elzáródott, vagy a vese beteg? Az elzáródást kell még ma éjjel megoldanod.",
+"steps": [
+{
+"h": "Kezeld a hyperkalaemiát, ha van",
+"d": [],
+"n": "Lásd a hyperkalaemia-protokollt."
+},
+{
+"h": "Elzáródott? Katéterezz",
+"d": [],
+"n": "Hólyag > 300 ml. Hydronephrosis: ultrahang 24 órán belül; 6 órán belül, ha fertőzött."
+},
+{
+"h": "Exsiccált",
+"d": [
+"Balanszírozott krisztalloid · 500 ml iv. 15-30 perc alatt"
+],
+"n": "Ismételd, amíg reagál; túltöltés bármely jelénél állj le."
+},
+{
+"h": "Túltöltött",
+"d": [
+"Furoszemid · 40-80 mg iv."
+],
+"n": "Krónikus vesebetegségben legfeljebb 1-1,5 mg/kg. Csak túltöltésre, nem az AKI kezelésére."
+},
+{
+"h": "Állíts le és módosíts",
+"d": [],
+"n": "Állítsd le: NSAID, ACE-gátló/ARB, metformin, SGLT2, aminoglikozid. Minden adagot számolj újra."
+},
+{
+"h": "Vér és fehérje a vizeletben",
+"d": [],
+"n": "Glomerulonephritis gyanúja: nefrológia még aznap."
+}
+],
+"warn": [
+"Rutinszerű folyadék oliguriás, pangásos betegnek: tüdőödéma",
+"Furoszemid a vizelet kierőltetésére exsiccált betegnél",
+"Enoxaparin, digoxin vagy gabapentin teljes adagban: kumuláció",
+"Szükséges kontrasztos CT halasztása félelemből"
+],
+"call": [
+"K⁺ ≥ 6,5 vagy pH < 7,15 kezelés ellenére, refrakter túltöltés, uraemia → sürgős dialízis",
+"Kreatinin ≥ 3 × kiindulási vagy haematuria proteinuriával → nefrológia",
+"Fertőzött elzáródás → azonnal urológia"
+],
+"out": [
+"Óradiuresis",
+"K⁺ és kreatinin 6-12 óra múlva",
+"Folyadékegyensúly",
+"Nefrotoxikus szerek levéve a lázlapról"
+],
+"kw": [
+"veseelégtelenség",
+"oliguria",
+"kreatinin",
+"anuria",
+"vese"
+],
+"ref": "KDIGO 2012, NICE NG148"
+},
+{
+"id": "068",
+"sp": "renal",
+"t": "Mikor kell sürgősen dializálni",
+"s": "Életveszélyes veseszövődmény, amit gyógyszer nem rendez",
+"sev": "max",
+"k": [
+[
+"K⁺ ≥ 6,5",
+"kezelés ellenére"
+],
+[
+"pH < 7,15",
+"kezelés ellenére"
+],
+[
+"Tüdőödéma",
+"diuretikumra nem reagál"
+]
+],
+"ask": [
+"EKG és K⁺",
+"Vérgáz, karbamid, kreatinin",
+"Mellkasröntgen vagy tüdőultrahang",
+"Szintek: lítium, szalicilát, metanol",
+"Véralvadás és thrombocyta a kanül előtt"
+],
+"pearl": "A javallat a szövődmény, nem a kreatininérték.",
+"steps": [
+{
+"h": "Menj végig a listán: A E I O U",
+"d": [],
+"n": "Acidosis, elektrolitok, intoxikáció, túltöltés, uraemia (pericarditis, encephalopathia, vérzés)."
+},
+{
+"h": "Hívd a nefrológiát az áthidalás előtt",
+"d": [],
+"n": "A dialízis 1-2 óra alatt indul el."
+},
+{
+"h": "Áthidalás: hyperkalaemia",
+"d": [
+"10%-os kalcium-glükonát · 30 ml iv. 10 perc alatt",
+"Gyors hatású inzulin · 10 NE iv. + glükóz 25 g",
+"Szalbutamol porlasztva · 10-20 mg"
+],
+"n": "Ha az EKG-eltérés fennáll, ismételd a kalciumot."
+},
+{
+"h": "Áthidalás: tüdőödéma",
+"d": [
+"CPAP vagy BiPAP",
+"Nitroglicerin · 10-20 mcg/perc iv., titráld 200 mcg/percig"
+],
+"n": "Ha a szisztolés > 100 Hgmm. Furoszemid 80 mg iv., ha van vizelet."
+},
+{
+"h": "Áthidalás: acidosis, pH < 7,15",
+"d": [
+"Nátrium-bikarbonát · 50-100 mEq iv. 30-60 perc alatt"
+],
+"n": "Csak ha nincs túltöltve és jól ventilál."
+},
+{
+"h": "Uraemiás vérzés",
+"d": [
+"Dezmopresszin · 0,3 mcg/kg iv."
+],
+"n": "50 ml 0,9%-os NaCl-ban 30 perc alatt."
+}
+],
+"warn": [
+"Egy karbamidszámra várni, miközben a K⁺ 7",
+"Szukcinilkolin magas K⁺ mellett: használj rokuróniumot",
+"Pericarditis folyadékkal: zárd ki a tamponádot, kerüld a heparint"
+],
+"call": [
+"Bármely fenti kritérium → azonnal nefrológia és ITO",
+"Nincs helyben dialízis → áthelyezés futó áthidalással, monitorral, kéznél lévő kalciummal"
+],
+"out": [
+"EKG 30-60 percenként",
+"K⁺ 1-2 óránként",
+"Áthelyezés ideje és kapcsolattartó felírva"
+],
+"kw": [
+"dialízis",
+"anuria",
+"uraemia",
+"lítium",
+"folyadéktúlterhelés",
+"pericarditis"
+],
+"ref": "KDIGO 2012, UKKA 2023, EXTRIP"
+},
+{
+"id": "069",
+"sp": "renal",
+"t": "Vesekólika",
+"s": "Hirtelen, deréktájból lágyékba sugárzó fájdalom, nyugtalan beteg",
+"sev": "mod",
+"k": [
+[
+"Nyugtalan",
+"a peritonitises mozdulatlan"
+],
+[
+"Láz",
+"vészhelyzet: fertőzött kő"
+],
+[
+"> 60 év",
+"zárd ki az aortaaneurysmát"
+]
+],
+"ask": [
+"Vizeletvizsgálat",
+"Kreatinin, vérkép",
+"Terhességi teszt",
+"Ágy melletti ultrahang: hydronephrosis, aorta",
+"Alacsony dózisú natív CT első epizódnál, láznál vagy kétség esetén"
+],
+"pearl": "60 felett az első kólika aneurysma, amíg meg nem nézted az aortát.",
+"steps": [
+{
+"h": "Első vonal",
+"d": [
+"Ketorolak · 15 mg iv.",
+"vagy diklofenák · 75 mg im."
+],
+"n": "Kerüld veseelégtelenségben, terhességben, aktív fekélyben."
+},
+{
+"h": "Add mellé vagy helyette",
+"d": [
+"Paracetamol · 1 g iv. 15 perc alatt"
+],
+"n": "Terhességben első választás."
+},
+{
+"h": "30 perc múlva is fáj",
+"d": [
+"Morfin · 0,05-0,1 mg/kg lassan iv."
+],
+"n": "Titráld 2-3 mg-onként, 5 percenként."
+},
+{
+"h": "Hányás",
+"d": [
+"Ondanszetron · 4 mg iv. 2-5 perc alatt"
+],
+"n": "Folyadék csak exsiccosisban: az erőltetett hidrálás nem segít."
+},
+{
+"h": "Láz vagy sepsis elzáródással",
+"d": [
+"Ceftriaxon · 2 g iv."
+],
+"n": "Plusz sürgős drenázs stenttel vagy nephrostomiával."
+},
+{
+"h": "Otthon, distalis kő 5-10 mm",
+"d": [
+"Tamszulozin · 0,4 mg po. naponta, legfeljebb 4 hétig",
+"Ibuprofén · 400-600 mg po. 8 óránként, 3-5 napig"
+]
+}
+],
+"warn": [
+"A vér hiánya a vizeletben nem zárja ki a követ",
+"Csak antibiotikum fertőzött, elzáródott vesére: szeptikus sokk",
+"NSAID egyetlen vagy elégtelen vese mellett",
+"Elnézett torsio, méhen kívüli terhesség vagy aneurysma"
+],
+"call": [
+"Láz, egyetlen vese, anuria, emelkedő kreatinin → azonnal urológia",
+"Nem uralható fájdalom vagy kő > 10 mm → urológia, felvétel"
+],
+"out": [
+"Fájdalom po. szerrel uralt",
+"Kreatinin ismert",
+"Jöjjön vissza láz, vizelethiány vagy hányás esetén",
+"Urológia 1-2 héten belül"
+],
+"kw": [
+"vesekő",
+"deréktáji fájdalom",
+"haematuria",
+"görcs",
+"lágyék"
+],
+"ref": "EAU 2024, NICE NG118"
+},
+{
+"id": "070",
+"sp": "renal",
+"t": "Akut vizeletretentio",
+"s": "Fájdalmas vizelési képtelenség telt hólyaggal",
+"sev": "mod",
+"k": [
+[
+"> 300 ml",
+"hólyagultrahangon"
+],
+[
+"Katéter most",
+"ez a kezelés"
+],
+[
+"Gyenge lábak",
+"gondolj a gerincvelőre"
+]
+],
+"ask": [
+"Hólyagultrahang",
+"Vizeletvizsgálat és tenyésztés",
+"Kreatinin, K⁺",
+"Perianalis érzés, anustónus, lábak izomereje",
+"Antikolinerg, opioid, orrcsepp?"
+],
+"pearl": "Agitált, zavart idős beteg: nézd meg a hólyagot, mielőtt szedálsz.",
+"steps": [
+{
+"h": "Érzéstelenítő gél",
+"d": [
+"2%-os lidokaingél · 10-20 ml a húgycsőbe"
+],
+"n": "Várj 5 percet."
+},
+{
+"h": "Katéterezz",
+"d": [
+"Foley 14-16 Fr"
+],
+"n": "Nagy prosztata: 16-18 Fr, hajlított végű. Alvadék: 3-utas 22-24 Fr. A ballont csak vizeletürüléskor töltsd fel."
+},
+{
+"h": "Teljesen ürítsd le",
+"d": [],
+"n": "Nem kell lefogni. Jegyezd fel az első 15 perc mennyiségét."
+},
+{
+"h": "Férfi megnagyobbodott prosztatával",
+"d": [
+"Tamszulozin · 0,4 mg po. naponta"
+],
+"n": "Kezdd most; katéterkivételi próba 2-3 nap múlva."
+},
+{
+"h": "Vizelet > 200 ml/óra legalább 2 órán át",
+"d": [
+"0,9%-os NaCl · az óradiuresis felének pótlása iv."
+],
+"n": "Posztobstruktív diuresis: felvétel, K⁺ és Na⁺ 6 óránként."
+},
+{
+"h": "A katéter nem megy át",
+"d": [],
+"n": "Legfeljebb 2 óvatos kísérlet. Majd urológus vagy suprapubicus katéter ultrahanggal."
+}
+],
+"warn": [
+"Erőltetett katéter, vagy vér a húgycsőnyílásnál trauma után: húgycsősérülés, ne katéterezz",
+"Elnézett cauda equina: MR még ma",
+"Antibiotikum infekció nélkül",
+"Akut prostatitis: a suprapubicus biztonságosabb lehet, hívd az urológiát"
+],
+"call": [
+"Sikertelen katéter, alvadék, prostatitis vagy húgycsőtrauma → urológia",
+"Neurológiai deficit → azonnal MR és gerincsebészet"
+],
+"out": [
+"Leürített mennyiség dokumentálva",
+"Kreatinin ismert",
+"Kiváltó gyógyszer leállítva",
+"Lábzsák megtanítva; katéterkivétel dátuma megadva"
+],
+"kw": [
+"nem tud vizelni",
+"prosztata",
+"hólyag",
+"katéter",
+"alhasi fájdalom"
+],
+"ref": "EAU 2024, AUA 2023, NICE CG97"
+},
+{
+"id": "071",
+"sp": "renal",
+"t": "Rhabdomyolysis",
+"s": "Izomszétesés, a normális > 5-szörösét elérő CK-val",
+"sev": "high",
+"k": [
+[
+"> 1000 U/l",
+"CK: diagnózis"
+],
+[
+"> 5000 U/l",
+"a vese veszélyben"
+],
+[
+"Kólaszínű vizelet",
+"vér a csíkon, vörösvérsejt nélkül"
+]
+],
+"ask": [
+"K⁺ és EKG először",
+"CK, kreatinin, vérgáz",
+"Kalcium, foszfát, húgysav",
+"Vizeletvizsgálat",
+"Crush, hosszú fekvés, sztatin, drog, terhelés, hőség?"
+],
+"pearl": "A tesztcsíkon vér, mikroszkóp alatt nincs vörösvérsejt = myoglobin.",
+"steps": [
+{
+"h": "Hyperkalaemia",
+"d": [],
+"n": "Ezt kezeld először: az első órákban ez öl."
+},
+{
+"h": "Korai folyadék",
+"d": [
+"Balanszírozott krisztalloid vagy 0,9%-os NaCl · 1 l/óra iv. az első 2 órában"
+],
+"n": "Idős, szívbeteg vagy anuriás: csökkentsd, és óránként értékeld újra."
+},
+{
+"h": "Majd titráld a vizelethez",
+"d": [
+"Balanszírozott krisztalloid vagy 0,9%-os NaCl · 200-500 ml/óra iv."
+],
+"n": "Cél vizelet 200-300 ml/óra, amíg a CK 5000 U/l alá nem csökken. Hólyagkatéter."
+},
+{
+"h": "Feszes, fájdalmas végtag",
+"d": [],
+"n": "Compartment szindróma: azonnal sebész fasciotomiára."
+},
+{
+"h": "Alacsony kalcium",
+"d": [],
+"n": "Csak tetania, hosszú QT vagy hyperkalaemia esetén kezeld: visszacsap."
+},
+{
+"h": "Szüntesd meg az okot",
+"d": [],
+"n": "Sztatin, NSAID, stimuláns; hyperthermiában hűts."
+}
+],
+"warn": [
+"Folyadék öntése anuriás betegbe: tüdőödéma",
+"Rutinszerű bikarbonát, mannit vagy furoszemid: nincs igazolt haszna",
+"Egyetlen korai CK: 24-72 óránál tetőzik",
+"Hosszú fekvésnél megfeledkezni a compartment szindrómáról"
+],
+"call": [
+"Anuria, refrakter K⁺ vagy acidosis, túltöltés → nefrológia, dialízis",
+"CK > 5000, emelkedő kreatinin vagy crush → felvétel, ITO, ha instabil"
+],
+"out": [
+"Óradiuresis",
+"K⁺ 4-6 óránként",
+"CK és kreatinin 12-24 óránként",
+"Végtagok újravizsgálva"
+],
+"kw": [
+"CK",
+"sötét vizelet",
+"izomfájdalom",
+"crush",
+"hosszú fekvés",
+"sztatin"
+],
+"ref": "AAST 2022"
+},
+{
+"id": "072",
+"sp": "renal",
+"t": "Dializált beteg az SBO-n",
+"s": "Dializált beteg bármely akut panasza",
+"sev": "high",
+"k": [
+[
+"Előbb K⁺",
+"bármi a panasz"
+],
+[
+"Utolsó kezelés",
+"mennyi ideig, mennyi folyadék le"
+],
+[
+"Fisztulás kar",
+"se mandzsetta, se tű"
+]
+],
+"ask": [
+"EKG érkezéskor",
+"K⁺, vérgáz, vércukor, vérkép",
+"Utolsó kezelés, száraz súly, kihagyott kezelések",
+"Fisztula surranása vagy katéter kilépési helye"
+],
+"pearl": "Dializáltnál a dyspnoe volumen, amíg az ellenkezője be nem bizonyosodik. A gyengeség kálium.",
+"steps": [
+{
+"h": "EKG-eltérés vagy K⁺ ≥ 6",
+"d": [
+"10%-os kalcium-glükonát · 30 ml iv. 10 perc alatt",
+"Gyors hatású inzulin · 5-10 NE iv. + glükóz 25 g",
+"Szalbutamol porlasztva · 10-20 mg"
+],
+"n": "Szervezd a dialízist most."
+},
+{
+"h": "Tüdőödéma",
+"d": [
+"CPAP vagy BiPAP",
+"Nitroglicerin · 0,4 mg sl. 5 percenként, vagy 10-20 mcg/perc iv."
+],
+"n": "Ha a szisztolés > 100 Hgmm. Majd sürgős dialízis."
+},
+{
+"h": "Láz katéterrel",
+"d": [
+"Vankomicin · 25 mg/kg iv. (maximum 3 g)",
+"Cefepim · 2 g iv."
+],
+"n": "Katéterből és vénából vett tenyésztés után. Vankomicin ≤ 1 g/óra."
+},
+{
+"h": "Fisztulavérzés",
+"d": [
+"Protamin · 1 mg a friss heparin 100 NE-nként, lassan iv. (maximum 50 mg)"
+],
+"n": "Ujjbegynyomás 15-20 percig. Protamin, ha 2-3 órán belül kapott heparint."
+},
+{
+"h": "Hypotonia",
+"d": [
+"0,9%-os NaCl · 250 ml iv."
+],
+"n": "Értékeld újra. Gondolj sepsisre, tamponádra, vérzésre, infarctusra."
+},
+{
+"h": "Peritonealis dialízis, zavaros folyadék",
+"d": [],
+"n": "Sejtszám és tenyésztés. > 100 sejt/mm³, > 50% neutrophil: intraperitonealis antibiotikum."
+}
+],
+"warn": [
+"Liternyi folyadék reflexből",
+"Enoxaparin, morfin, gabapentin, magnézium szokásos adagban: kumulálódik",
+"Legyinteni a troponinra: a változást nézd"
+],
+"call": [
+"K⁺ ≥ 6,5, tüdőödéma, kihagyott kezelések → azonnal dialízis",
+"Fisztulavérzés > 20 perc, fekély vagy hiányzó surranás → érsebészet"
+],
+"out": [
+"K⁺ és vércukor kezelés után",
+"Surranás tapintható",
+"Következő kezelés megerősítve"
+],
+"kw": [
+"hemodialízis",
+"fisztula",
+"katéter",
+"kihagyott kezelés",
+"peritonealis dialízis"
+],
+"ref": "UKKA 2023, KDOQI 2019, ISPD 2022",
+"ecg": [
+[
+"Csúcsos T",
+"peakedT"
+]
+]
+},
+{
+"id": "073",
+"sp": "renal",
+"t": "Makroszkópos haematuria alvadékkal",
+"s": "Látható véres vizelet alvadékkal, retentio veszélye",
+"sev": "high",
+"k": [
+[
+"Alvadék",
+"hólyageredet, elzáródhat"
+],
+[
+"3-utas 22-24 Fr",
+"a megfelelő katéter"
+],
+[
+"Fájdalmatlan",
+"daganat, amíg ki nem zárod"
+]
+],
+"ask": [
+"Hemodinamika, vérkép, vércsoport",
+"Kreatinin, véralvadás",
+"Vizeletvizsgálat és tenyésztés",
+"Hólyag- és veseultrahang",
+"Antikoaguláns, trauma, friss urológiai műtét?"
+],
+"pearl": "A folyamatos öblítés nem távolítja el az alvadékot: előbb kézzel mosd ki.",
+"steps": [
+{
+"h": "Instabil",
+"d": [
+"Balanszírozott krisztalloid · 500 ml iv.",
+"Vörösvérsejt, ha Hb < 7 g/dl"
+],
+"n": "Szívbetegnél a határ 8 g/dl; erős vérzésnél ne várj rá."
+},
+{
+"h": "3-utas katéter",
+"d": [
+"2%-os lidokaingél · 10-20 ml",
+"3-utas Foley 22-24 Fr"
+]
+},
+{
+"h": "Kézi kimosás",
+"d": [
+"0,9%-os NaCl · 50-60 ml-es fecskendőkkel"
+],
+"n": "Fecskendezd be és szívd vissza, amíg jön alvadék."
+},
+{
+"h": "Majd folyamatos öblítés",
+"d": [
+"0,9%-os NaCl · 3 l-es zsákok, olyan sebességgel, hogy a vizelet halvány rózsaszín legyen"
+],
+"n": "Óránként mérd a befolyót és a kifolyót."
+},
+{
+"h": "Antikoagulált",
+"d": [],
+"n": "Hagyd ki az adagot. Ha instabil, függeszd fel: lásd az antikoaguláns-felfüggesztés protokollt."
+},
+{
+"h": "Infekció",
+"d": [
+"Ceftriaxon · 1-2 g iv. naponta"
+],
+"n": "Láz vagy pozitív vizeletlelet."
+}
+],
+"warn": [
+"Vékony katéter: percek alatt elzáródik",
+"Öblítés elzáródott kifolyással: hólyagruptura",
+"Az antikoagulánsra fogni: a tumor vérzik tőle, mindenképp vizsgáld ki",
+"Rutinszerű tranexámsav: az alvadék elzárhatja az uretereket"
+],
+"call": [
+"Nem tisztul az alvadék, sokk vagy újra retentio → azonnal urológia",
+"Trauma vagy friss részleges nephrectomia → CT-angiográfia"
+],
+"out": [
+"Kifolyó ≥ befolyó",
+"Halvány rózsaszín vizelet",
+"Hb 6 óra múlva",
+"Cystoscopia és CT-urographia előjegyezve"
+],
+"kw": [
+"véres vizelet",
+"alvadék",
+"hólyagrák",
+"retentio",
+"véralvadásgátlók"
+],
+"ref": "EAU 2024, AABB 2023"
+}
+]

@@ -2,6 +2,8 @@
 
 > Clon hebreo de la oferta de guardia (copia de la tienda danesa): tienda `refua-dhufa-efes-sfekot` con landing HE de derecha a izquierda, 8 ebooks regenerados por la IA de Impul, embudo 4 UP + 4 DS al 50 %, app de entrega sin login y 10 ads EM01-EM10 con voz Orus en hebreo. Palabra clave: **EMERGENCY HE**.
 
+> **Entregable desde el 30/12/2026:** app de las 180 tarjetas y bonos en PDF nuevos, ver [[emergency-app-tarjetas]].
+
 ## Ideas clave
 - **Pedido (24/12/2026):** «haceme la oferta de emergency para hebreo. Hacela completa… los mismos anuncios que venís haciendo siempre. No cambies absolutamente nada».
 - **Precio:** **69.90 ₪** en ads y landing (tachado 339 ₪). En Impul, en dólares (3,305524 ILS por US$, 24/12): principal **US$ 21,15** (tachado 102,55). Bonos tachados 16,64 / 11,80 / 8,77. UP 59,90 / 39,90 / 20,90 / 59,90 (tachados ×2), DS al 50 %.

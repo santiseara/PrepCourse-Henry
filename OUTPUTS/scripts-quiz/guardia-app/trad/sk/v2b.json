@@ -1,0 +1,2555 @@
+[
+{
+"id": "074",
+"sp": "infecto",
+"t": "Sepsa: prvá hodina",
+"s": "Infekcia s orgánovou dysfunkciou alebo hypotenziou",
+"sev": "max",
+"k": [
+[
+"60 min",
+"do antibiotika pri šoku"
+],
+[
+"30 ml/kg",
+"kryštaloidy za 3 h"
+],
+[
+"≥ 65 mmHg",
+"stredný arteriálny tlak"
+]
+],
+"ask": [
+"Laktát",
+"Dva páry hemokultúr pred antibiotikom",
+"Krvný obraz, kreatinín, bilirubín, koagulácia, ABR",
+"Moč a RTG hrudníka",
+"Hľadať zdroj: brucho, koža, katétre, perineum"
+],
+"pearl": "Normálna teplota alebo krvný tlak sepsu nevylučuje.",
+"steps": [
+{
+"h": "Kyslík pri SpO₂ < 92 %; dve i.v. kanyly",
+"d": []
+},
+{
+"h": "Antibiotikum podľa pravdepodobného zdroja",
+"d": [
+"Neznámy zdroj: piperacilín/tazobaktám · 4,5 g i.v. počas 30 min",
+"Riziko ESBL alebo ťažká alergia na penicilín: meropeném · 1 g i.v.",
+"Riziko MRSA: pridať vankomycín · 25-30 mg/kg i.v. (maximum 3 g)"
+],
+"n": "Vankomycín ≤ 1 g/h. Neodkladať kvôli kultúram."
+},
+{
+"h": "Hypotenzia alebo laktát ≥ 4 mmol/l",
+"d": [
+"Balansovaný kryštaloid · 30 ml/kg i.v. do 3 h"
+],
+"n": "V bolusoch po 500 ml, po každom prehodnotiť."
+},
+{
+"h": "MAP stále < 65: nečakať",
+"d": [
+"Noradrenalín · 0,05-0,1 mcg/kg/min i.v."
+],
+"n": "8 mg v 250 ml glukózy 5 % (32 mcg/ml). Začať do žily na predlaktí. ≥ 65 rokov: cieľ 60-65 mmHg."
+},
+{
+"h": "Noradrenalín ≥ 0,25 mcg/kg/min počas 4 h",
+"d": [
+"Hydrokortizón · 50 mg i.v. každých 6 h"
+],
+"n": "Pridať vazopresín 0,03 IU/min."
+},
+{
+"h": "Drenovať zdroj",
+"d": [],
+"n": "Do 6 h: absces, obštrukcia, infikovaný katéter, odumreté tkanivo."
+}
+],
+"warn": [
+"Vylučovať len podľa qSOFA",
+"Čakať s antibiotikom na CT",
+"Tekutiny bez prehodnotenia: pľúcny edém"
+],
+"call": [
+"Vazopresor, laktát ≥ 4 mmol/l alebo porucha vedomia → JIS",
+"Drenovateľný zdroj → ihneď chirurg, urológ alebo rádiológ"
+],
+"out": [
+"Laktát o 2-4 h",
+"Diuréza > 0,5 ml/kg/h",
+"Kapilárny návrat ≤ 3 s",
+"Naordinovaná ďalšia dávka antibiotika"
+],
+"kw": [
+"horúčka",
+"hypotenzia",
+"zmätenosť",
+"infekcia",
+"septický",
+"laktát"
+],
+"ref": "SSC 2026"
+},
+{
+"id": "075",
+"sp": "infecto",
+"t": "Akútna bakteriálna meningitída",
+"s": "Horúčka, bolesť hlavy, stuhnutá šija alebo porucha vedomia",
+"sev": "max",
+"k": [
+[
+"< 1 h",
+"do antibiotika"
+],
+[
+"Dexametazón",
+"pred prvou dávkou alebo s ňou"
+],
+[
+"≥ 50 rokov",
+"pridať ampicilín"
+]
+],
+"ask": [
+"Dva páry hemokultúr",
+"Lumbálna punkcia, ak nie je kontraindikovaná",
+"Krvný obraz, glykémia, koagulácia, laktát",
+"CT najprv len pri ložiskovom deficite, nových kŕčoch, GCS < 10-12, edéme papily alebo imunosupresii"
+],
+"pearl": "Ak punkciu čokoľvek zdrží: hemokultúry, dexametazón, antibiotikum, potom CT.",
+"steps": [
+{
+"h": "Glukokortikoid",
+"d": [
+"Dexametazón · 10 mg i.v., potom každých 6 h počas 4 dní"
+],
+"n": "Ukončiť, ak to nie je pneumokok ani H. influenzae."
+},
+{
+"h": "Cefalosporín",
+"d": [
+"Ceftriaxón · 2 g i.v. každých 12 h"
+],
+"n": "V 100 ml NaCl 0,9 % počas 30 min."
+},
+{
+"h": "Možný rezistentný pneumokok",
+"d": [
+"Vankomycín · 25-30 mg/kg i.v. (maximum 3 g)",
+"Potom 15-20 mg/kg každých 8-12 h"
+],
+"n": "≤ 1 g/h."
+},
+{
+"h": "≥ 50 rokov, gravidita, alkohol alebo imunosupresia",
+"d": [
+"Ampicilín · 2 g i.v. každé 4 h"
+],
+"n": "Pokrýva listériu."
+},
+{
+"h": "Zmätenosť, kŕče alebo ložiskové príznaky",
+"d": [
+"Aciklovir · 10 mg/kg i.v. každých 8 h"
+],
+"n": "Počas 1 h, kým nie je PCR HSV negatívna."
+},
+{
+"h": "Ťažká alergia na betalaktámy",
+"d": [
+"Meropeném · 2 g i.v. každých 8 h, po porade so špecialistom"
+],
+"n": "Nahrádza ceftriaxón a ampicilín."
+}
+],
+"warn": [
+"Odkladať antibiotikum pre CT alebo punkciu",
+"Ceftriaxón 1 g: pri meningitíde málo",
+"Klasická triáda u menej než polovice: nevyžadovať ju"
+],
+"call": [
+"GCS ≤ 12, šok, kŕče alebo rýchlo sa šíriaca vyrážka → JIS",
+"Všetky prípady → prijať; pri meningokoku hlásiť úradu verejného zdravotníctva"
+],
+"out": [
+"Naordinované ďalšie dávky vrátane dexametazónu",
+"Kvapôčková izolácia 24 h",
+"Blízke kontakty pri meningokoku: ciprofloxacín 500 mg p.o. raz",
+"GCS každú hodinu"
+],
+"kw": [
+"meningitída",
+"stuhnutý krk",
+"bolesť hlavy",
+"petechie",
+"svetloplachosť"
+],
+"ref": "ESCMID 2016, NICE NG240"
+},
+{
+"id": "076",
+"sp": "infecto",
+"t": "Vírusová encefalitída",
+"s": "Horúčka so zmätenosťou, zmenou správania, kŕčmi alebo ložiskovým deficitom",
+"sev": "max",
+"k": [
+[
+"Aciklovir hneď",
+"pred MR a PCR"
+],
+[
+"Temporálny lalok",
+"typické miesto HSV"
+],
+[
+"> 24 h zmätený",
+"myslieť na encefalitídu"
+]
+],
+"ask": [
+"Glykémia, elektrolyty, kreatinín, funkcia pečene",
+"CT, potom MR",
+"Lumbálna punkcia: bunky, proteín, glukóza, PCR na HSV, VZV a enterovírusy",
+"EEG pri kolísavom stave",
+"Test na HIV, cesty, zvieratá, vezikuly"
+],
+"pearl": "Horúčka plus zvláštne správanie nie je psychiatria, kým to nepovie likvor.",
+"steps": [
+{
+"h": "Antivirotikum ihneď",
+"d": [
+"Aciklovir · 10 mg/kg i.v. každých 8 h"
+],
+"n": "V 250 ml NaCl 0,9 % počas 1 h (≤ 5 mg/ml). Pri obezite ideálna hmotnosť. Pri HSV 14-21 dní."
+},
+{
+"h": "Chrániť obličky",
+"d": [
+"NaCl 0,9 % · 500 ml i.v."
+],
+"n": "Pred dávkou alebo s ňou. CLkr 25-50: každých 12 h. CLkr 10-24: každých 24 h."
+},
+{
+"h": "Kým sa nevylúči bakteriálna meningitída",
+"d": [
+"Ceftriaxón · 2 g i.v. každých 12 h",
+"Dexametazón · 10 mg i.v. každých 6 h"
+],
+"n": "Pridať ampicilín 2 g každé 4 h pri ≥ 50 rokoch alebo imunosupresii."
+},
+{
+"h": "Kŕče",
+"d": [
+"Lorazepam · 4 mg i.v. počas 2 min",
+"Levetiracetam · 60 mg/kg i.v. počas 10-15 min (maximum 4500 mg)"
+],
+"n": "Lorazepam možno raz opakovať o 5 min."
+},
+{
+"h": "GCS ≤ 8: intubovať",
+"d": [],
+"n": "Záhlavie postele 30°."
+}
+],
+"warn": [
+"Rýchly aciklovir u dehydratovaného: kryštálové poškodenie obličiek",
+"Ukončiť po jednej včasnej negatívnej PCR: ak podozrenie trvá, punkcia znova o 3-7 dní",
+"Normálne CT alebo likvor bez buniek HSV nevylučuje"
+],
+"call": [
+"Všetky prípady → prijať; GCS < 13, kŕče alebo edém → JIS",
+"PCR negatívna a zhoršuje sa → neurológ: autoimunitná encefalitída"
+],
+"out": [
+"Naordinovaná ďalšia dávka acikloviru",
+"Kreatinín denne",
+"GCS každú hodinu"
+],
+"kw": [
+"encefalitída",
+"herpes",
+"zmätenosť",
+"kŕče",
+"afázia",
+"horúčka"
+],
+"ref": "IDSA 2008, ABN/BIA 2012"
+},
+{
+"id": "077",
+"sp": "infecto",
+"t": "Nekomplikovaná cystitída",
+"s": "Dyzúria a časté močenie bez horúčky, bolesti v boku alebo gravidity",
+"sev": "mod",
+"k": [
+[
+"Bez horúčky",
+"bez bolesti v boku"
+],
+[
+"3-5 dní",
+"stačia"
+],
+[
+"Bez kultivácie",
+"pri typickej a prvej epizóde"
+]
+],
+"ask": [
+"Vaginálny výtok alebo svrbenie? Iná diagnóza",
+"Prúžok len pri nejasných príznakoch",
+"Tehotenský test",
+"Kultivácia u muža, v gravidite, pri recidíve alebo zlyhaní liečby",
+"Nedávne antibiotiká a alergie"
+],
+"pearl": "Dyzúria bez výtoku u mladej ženy je cystitída v 9 z 10 prípadov.",
+"steps": [
+{
+"h": "Prvá voľba",
+"d": [
+"Nitrofurantoín (s riadeným uvoľňovaním) · 100 mg p.o. každých 12 h, 5 dní",
+"alebo fosfomycín · 3 g p.o., jednorazovo"
+],
+"n": "Nitrofurantoín s jedlom; nie pri eGFR < 45."
+},
+{
+"h": "Ak je lokálna rezistencia < 20 %",
+"d": [
+"Trimetoprim/sulfametoxazol · 160/800 mg p.o. každých 12 h, 3 dni"
+],
+"n": "Alebo pivmecilinam 400 mg p.o. každých 8 h, 3 dni, kde je dostupný."
+},
+{
+"h": "Žiadny nie je možný",
+"d": [
+"Cefalexín · 500 mg p.o. každých 12 h, 5-7 dní"
+]
+},
+{
+"h": "Muži",
+"d": [
+"Trimetoprim/sulfametoxazol · 160/800 mg p.o. každých 12 h, 7 dní"
+],
+"n": "Odoslať kultiváciu. Nie nitrofurantoín, ak môže byť postihnutá prostata."
+},
+{
+"h": "Gravidná",
+"d": [
+"Cefalexín · 500 mg p.o. každých 12 h, 7 dní"
+],
+"n": "Vždy kultivácia pred liečbou a po nej."
+},
+{
+"h": "Bolesť",
+"d": [
+"Ibuprofén · 400 mg p.o. každých 8 h, 2-3 dni"
+],
+"n": "Nie v gravidite."
+}
+],
+"warn": [
+"Fluórchinolón pri jednoduchej cystitíde: poškodenie šliach, aorty, nervov",
+"Liečiť baktérie bez príznakov u starších alebo s katétrom",
+"Trimetoprim/sulfametoxazol s ACE inhibítorom, spironolaktónom alebo warfarínom: vysoké K⁺, krvácanie"
+],
+"call": [
+"Horúčka, bolesť v boku alebo vracanie → liečiť ako pyelonefritídu",
+"Recidivujúca alebo pretrvávajúca hematúria → urológ"
+],
+"out": [
+"Nie je gravidná",
+"Skontrolované interakcie",
+"Návrat pri horúčke, bolesti v boku alebo bez zlepšenia do 48 h"
+],
+"kw": [
+"dyzúria",
+"pálenie",
+"časté močenie",
+"IMC",
+"infekcia močových ciest"
+],
+"ref": "IDSA 2011, EAU 2024, NICE NG109"
+},
+{
+"id": "078",
+"sp": "infecto",
+"t": "Pyelonefritída",
+"s": "Horúčka a bolesť v boku, s močovými príznakmi alebo bez nich",
+"sev": "high",
+"k": [
+[
+"Horúčka + bok",
+"klinická diagnóza"
+],
+[
+"7 dní",
+"obvykle spolu"
+],
+[
+"Obštrukcia?",
+"drenovať do niekoľkých hodín"
+]
+],
+"ask": [
+"Vždy moč a kultivácia moču",
+"Krvný obraz, kreatinín",
+"Tehotenský test",
+"Hemokultúry a laktát pri sepse",
+"USG pri kameni, silnej bolesti, poškodení obličiek alebo bez odpovede do 48-72 h"
+],
+"pearl": "Pyelonefritída, ktorá vyzerá príliš ťažko, je obštrukcia obličky, kým ju zobrazenie nevylúči.",
+"steps": [
+{
+"h": "Prvá dávka tu, všetkým",
+"d": [
+"Ceftriaxón · 1-2 g i.v. počas 30 min"
+],
+"n": "Možno i.m. s lidokaínom 1 %: túto zmes nikdy nepodať i.v."
+},
+{
+"h": "Domov: stabilný, toleruje p.o.",
+"d": [
+"Ciprofloxacín · 500 mg p.o. každých 12 h, 7 dní",
+"alebo levofloxacín · 750 mg p.o. denne, 5 dní",
+"alebo trimetoprim/sulfametoxazol · 160/800 mg p.o. každých 12 h, 7 dní"
+],
+"n": "Posledný len pri citlivosti. Upraviť podľa kultivácie."
+},
+{
+"h": "Prijať: vracanie, gravidita, bez opory",
+"d": [
+"Ceftriaxón · 1-2 g i.v. každých 24 h"
+],
+"n": "Na p.o. bez horúčky a keď je."
+},
+{
+"h": "Sepsa",
+"d": [
+"Piperacilín/tazobaktám · 4,5 g i.v. každých 6 h",
+"Riziko ESBL: meropeném · 1 g i.v. každých 8 h"
+],
+"n": "Plus balík opatrení pri sepse."
+},
+{
+"h": "Bolesť, horúčka, vracanie",
+"d": [
+"Paracetamol · 1 g p.o. alebo i.v. každých 6 h",
+"Ondansetrón · 4 mg i.v."
+]
+}
+],
+"warn": [
+"Bez zobrazenia pri obštrukcii alebo kameni: pyonefróza zabíja",
+"Nitrofurantoín alebo fosfomycín: neprenikajú do tkaniva obličky",
+"Fluórchinolón v gravidite alebo užívaný za posledných 12 mesiacov"
+],
+"call": [
+"Obštrukcia alebo absces → ihneď urológ",
+"Septický šok → JIS",
+"Gravidná → prijať, pôrodník"
+],
+"out": [
+"Odoslaná kultivácia",
+"Tolerovaná p.o. dávka",
+"Niekto o 48-72 h skontroluje kultiváciu",
+"Návrat pri horúčke > 72 h"
+],
+"kw": [
+"bolesť v boku",
+"horúčka",
+"zápal obličky",
+"IMC",
+"triaška"
+],
+"ref": "IDSA 2025, EAU 2024"
+},
+{
+"id": "079",
+"sp": "infecto",
+"t": "Celulitída a absces",
+"s": "Červená, teplá, citlivá koža; o liečbe rozhoduje prítomnosť hnisu",
+"sev": "mod",
+"k": [
+[
+"Bez hnisu",
+"streptokok: betalaktám"
+],
+[
+"Hnis",
+"drenovať"
+],
+[
+"5 dní",
+"pri zlepšovaní"
+]
+],
+"ask": [
+"Okraj označiť perom",
+"USG: je tam tekutina?",
+"Glykémia; krvný obraz a kreatinín pri systémových príznakoch",
+"Neprimeraná bolesť, krepitus, buly?",
+"Kultivácia hnisu"
+],
+"pearl": "Obe nohy naraz červené takmer nikdy nie sú celulitída: myslieť na stázu, edém, dermatitídu.",
+"steps": [
+{
+"h": "Absces > 2 cm: incízia a drenáž",
+"d": [
+"Lidokaín 1 % · do 4,5 mg/kg infiltračne (maximum 300 mg)"
+],
+"n": "Infiltrovať okolo, nie dovnútra."
+},
+{
+"h": "Po drenáži pokryť MRSA",
+"d": [
+"Trimetoprim/sulfametoxazol · 160/800 mg p.o. každých 12 h, 5-7 dní",
+"alebo doxycyklín · 100 mg p.o. každých 12 h, 5-7 dní"
+]
+},
+{
+"h": "Celulitída, domov",
+"d": [
+"Cefalexín · 500 mg p.o. každých 6 h, 5 dní",
+"alebo flukloxacilín · 500-1000 mg p.o. každých 6 h, 5 dní"
+],
+"n": "Alergia na penicilín: klindamycín 300-450 mg p.o. každých 8 h."
+},
+{
+"h": "Celulitída, prijať",
+"d": [
+"Cefazolín · 2 g i.v. každých 8 h"
+],
+"n": "Pri zlepšovaní p.o."
+},
+{
+"h": "Ťažká alebo riziko MRSA",
+"d": [
+"Vankomycín · 25 mg/kg i.v. (maximum 3 g), potom 15-20 mg/kg každých 8-12 h"
+],
+"n": "≤ 1 g/h."
+},
+{
+"h": "Zdvihnúť končatinu; liečiť mykózu medzi prstami",
+"d": []
+}
+],
+"warn": [
+"Prehliadnuť nekrotizujúcu fasciitídu: silná bolesť, anestézia, fialová koža",
+"Prehliadnuť hĺbkovú venóznu trombózu, dnu alebo septický kĺb",
+"Samotné antibiotikum na absces"
+],
+"call": [
+"Sepsa, rýchle šírenie alebo zlyhanie po 48-72 h → prijať",
+"Absces na ruke, tvári, perianálny alebo hlboký → chirurg"
+],
+"out": [
+"Okraj označený s dátumom",
+"Platné očkovanie proti tetanu",
+"Kontrola o 48 h",
+"Upozornený: začervenanie sa môže prvých 24 h zväčšovať"
+],
+"kw": [
+"červená noha",
+"absces",
+"erysipel",
+"hnis",
+"MRSA",
+"infekcia kože"
+],
+"ref": "IDSA 2014, WHO AWaRe 2022, NICE NG141"
+},
+{
+"id": "080",
+"sp": "infecto",
+"t": "Nekrotizujúca fasciitída",
+"s": "Silná bolesť mäkkých tkanív s toxicitou: chirurgický urgentný stav",
+"sev": "max",
+"k": [
+[
+"Bolesť > nález",
+"najskoršia stopa"
+],
+[
+"Operácia < 6 h",
+"zachráni život aj končatinu"
+],
+[
+"Klindamycín",
+"vypína tvorbu toxínu"
+]
+],
+"ask": [
+"Laktát, krvný obraz, kreatinín, CK, sodík, glykémia",
+"Hemokultúry",
+"CT len u stabilného a pri pochybnostiach",
+"Diabetes, operácia, varicella, injekcia, morská voda?"
+],
+"pearl": "Skóre LRINEC < 6 alebo CT bez plynu ju nevylučuje.",
+"steps": [
+{
+"h": "Ihneď volať chirurga",
+"d": [],
+"n": "Pred výsledkami."
+},
+{
+"h": "Široké pokrytie",
+"d": [
+"Piperacilín/tazobaktám · 4,5 g i.v. každých 6 h",
+"alebo meropeném · 1 g i.v. každých 8 h"
+],
+"n": "Prvá dávka počas 30 min."
+},
+{
+"h": "Pokrytie MRSA",
+"d": [
+"Vankomycín · 25-30 mg/kg i.v. (maximum 3 g), potom 15-20 mg/kg každých 8-12 h"
+],
+"n": "≤ 1 g/h."
+},
+{
+"h": "Zastaviť tvorbu toxínu",
+"d": [
+"Klindamycín · 900 mg i.v. každých 8 h"
+],
+"n": "V 100 ml počas 30 min. Linezolid 600 mg i.v. každých 12 h môže nahradiť vankomycín aj klindamycín."
+},
+{
+"h": "Šok",
+"d": [
+"Balansovaný kryštaloid · 30 ml/kg i.v.",
+"Noradrenalín · 0,05-0,1 mcg/kg/min i.v."
+],
+"n": "Titrovať na MAP ≥ 65 mmHg."
+},
+{
+"h": "Morská voda alebo ochorenie pečene: Vibrio",
+"d": [
+"Pridať doxycyklín · 100 mg i.v. alebo p.o. každých 12 h",
+"Pridať ceftriaxón · 2 g i.v. denne"
+]
+}
+],
+"warn": [
+"Antibiotiká a pozorovanie: mortalita stúpa každú hodinu",
+"Upokojiť sa miernym nálezom na koži alebo neprítomnosťou horúčky",
+"Prehliadnuť Fournierovu gangrénu: vyšetriť perineum"
+],
+"call": [
+"Už podozrenie → chirurg a operačná sála, lôžko na JIS",
+"Bez chirurga na mieste → antibiotiká a okamžitý preklad"
+],
+"out": [
+"Zapísaný čas volania chirurga",
+"Okraj na koži označený, kontrola každých 30 min",
+"Pripravená krv",
+"Naplánovaná revízia do 24 h"
+],
+"kw": [
+"nekrotizujúca",
+"Fournier",
+"krepitus",
+"plynová gangréna",
+"buly",
+"silná bolesť"
+],
+"ref": "IDSA 2014, WSES 2022"
+},
+{
+"id": "081",
+"sp": "infecto",
+"t": "Febrilná neutropénia",
+"s": "Horúčka s neutrofilmi < 500, zvyčajne po chemoterapii",
+"sev": "max",
+"k": [
+[
+"≥ 38,3 °C",
+"raz, alebo ≥ 38,0 počas 1 h"
+],
+[
+"< 500/mm³",
+"neutrofily"
+],
+[
+"60 min",
+"do antibiotika"
+]
+],
+"ask": [
+"Krvný obraz s diferenciálom",
+"Dve hemokultúry: každý lúmen katétra a žila",
+"Laktát, kreatinín, funkcia pečene",
+"Moč, RTG hrudníka, PCR na vírusy",
+"Ústa, koža, katéter, perianálna oblasť"
+],
+"pearl": "Chemoterapia za posledných 6 týždňov plus horúčka: najprv antibiotikum, počet neskôr.",
+"steps": [
+{
+"h": "Jeden antipseudomonádový liek",
+"d": [
+"Cefepím · 2 g i.v. každých 8 h",
+"alebo piperacilín/tazobaktám · 4,5 g i.v. každých 6 h"
+],
+"n": "Prvá dávka počas 30 min."
+},
+{
+"h": "Šok, ESBL v anamnéze alebo brušné ložisko",
+"d": [
+"Meropeném · 1 g i.v. každých 8 h"
+],
+"n": "Šok: zvážiť jednu dávku amikacínu 15-20 mg/kg i.v. počas 30-60 min."
+},
+{
+"h": "Katéter, koža alebo pneumónia, MRSA, šok",
+"d": [
+"Pridať vankomycín · 25-30 mg/kg i.v. (maximum 3 g)"
+],
+"n": "≤ 1 g/h. Nie rutinne."
+},
+{
+"h": "Ťažká alergia na penicilín",
+"d": [
+"Aztreonam · 2 g i.v. každých 8 h + vankomycín"
+]
+},
+{
+"h": "Nízke riziko: MASCC ≥ 21, stabilný, bez ložiska",
+"d": [
+"Ciprofloxacín · 750 mg p.o. každých 12 h",
+"Amoxicilín/klavulanát · 875/125 mg p.o. každých 12 h"
+],
+"n": "Prvá dávka tu, pozorovať ≥ 4 h, dohodnúť s onkológom. Nie pri chinolónovej profylaxii."
+}
+],
+"warn": [
+"Rektálny teplomer, čapík alebo klyzma: bakteriémia",
+"Čakať na počet neutrofilov",
+"Bez hnisu a čistý RTG infekciu nevylučujú"
+],
+"call": [
+"MASCC < 21, hypotenzia, nová potreba kyslíka → prijať; šok → JIS",
+"Všetky prípady → onkológ alebo hematológ"
+],
+"out": [
+"Zapísaný čas do antibiotika",
+"Naordinovaná ďalšia dávka",
+"Nízke riziko: telefón, 1 h od nemocnice, kontrola do 24 h"
+],
+"kw": [
+"chemoterapia",
+"horúčka",
+"neutropénia",
+"nádor",
+"leukémia"
+],
+"ref": "IDSA 2010, ASCO/IDSA 2018, NICE CG151"
+},
+{
+"id": "082",
+"sp": "infecto",
+"t": "Podozrenie na infekčnú endokarditídu",
+"s": "Horúčka pri ochorení chlopne, protéze, prístroji, injekčnom užívaní drog alebo novom šeleste",
+"sev": "high",
+"k": [
+[
+"3 hemokultúry",
+"pred antibiotikom, ak je stabilný"
+],
+[
+"Horúčka + NCMP",
+"myslieť na ňu"
+],
+[
+"Dlhé PR",
+"absces koreňa aorty"
+]
+],
+"ask": [
+"Tri páry hemokultúr z rôznych žíl",
+"EKG: porovnať interval PR",
+"Echokardiogram: transtorakálny, potom transezofágový",
+"Krvný obraz, CRP, kreatinín, moč",
+"Dátum protézy, zákrok na zuboch, injekcie"
+],
+"pearl": "Stabilný: najprv hemokultúry, antibiotikum počká na tím. Septický alebo zlyhávajúci: hemokultúry a hneď liečiť.",
+"steps": [
+{
+"h": "Natívna chlopňa alebo protéza ≥ 12 mesiacov",
+"d": [
+"Ampicilín · 2 g i.v. každé 4 h",
+"Ceftriaxón · 2 g i.v. každých 12 h"
+],
+"n": "Pokryť S. aureus pri akútnej alebo injekčnom užívaní drog: ceftriaxón nahradiť flukloxacilínom 2 g i.v. každé 4 h + gentamicín 3 mg/kg i.v. denne."
+},
+{
+"h": "Protéza < 12 mesiacov alebo súvis so zdravotnou starostlivosťou",
+"d": [
+"Vankomycín · 15 mg/kg i.v. každých 12 h",
+"Gentamicín · 3 mg/kg i.v. denne",
+"Rifampicín · 300 mg p.o. alebo i.v. každých 8 h"
+],
+"n": "Rifampicín začať neskôr, podľa špecialistu."
+},
+{
+"h": "Alergia na penicilín, natívna chlopňa",
+"d": [
+"Vankomycín · 15 mg/kg i.v. každých 12 h",
+"Gentamicín · 3 mg/kg i.v. denne"
+],
+"n": "Vankomycín ≤ 1 g/h."
+},
+{
+"h": "Srdcové zlyhávanie",
+"d": [
+"Furosemid · 40 mg i.v."
+],
+"n": "Znamená to včasnú operáciu."
+},
+{
+"h": "NCMP",
+"d": [],
+"n": "CT angiografia. Bez trombolýzy; zvážiť trombektómiu."
+}
+],
+"warn": [
+"Perorálne antibiotikum na nevysvetlenú horúčku u pacienta s chlopňou: sterilné kultúry",
+"Začať antikoaguláciu",
+"Negatívne transtorakálne echo ju nevylučuje"
+],
+"call": [
+"Srdcové zlyhávanie, AV blokáda, absces, embólie alebo protéza → kardiochirurg a JIS",
+"Všetky prípady → prijať, endokarditický tím"
+],
+"out": [
+"Kultúry označené časom a miestom",
+"EKG denne",
+"Kreatinín a hladiny liekov"
+],
+"kw": [
+"endokarditída",
+"šelest",
+"umelá chlopňa",
+"embólia",
+"horúčka nejasného pôvodu"
+],
+"ref": "ESC 2023",
+"ecg": [
+[
+"AV blokáda",
+"avb3"
+]
+]
+},
+{
+"id": "083",
+"sp": "infecto",
+"t": "Septická artritída",
+"s": "Akútne horúci, opuchnutý kĺb so stratou pohybu",
+"sev": "high",
+"k": [
+[
+"Najprv punkcia",
+"potom antibiotikum"
+],
+[
+"> 50 000/mm³",
+"leukocyty: podozrivé"
+],
+[
+"Rozhodujú hodiny",
+"pre chrupku"
+]
+],
+"ask": [
+"Kĺbová tekutina: Gram, kultivácia, počet buniek, kryštály",
+"Dva páry hemokultúr",
+"Krvný obraz, CRP, kreatinín, kyselina močová",
+"RTG; pri bedre USG",
+"Sexuálna anamnéza: testy z hrdla, uretry, krčka, rekta"
+],
+"pearl": "Kryštály infekciu nevylučujú: dna a sepsa môžu byť v tom istom kĺbe.",
+"steps": [
+{
+"h": "Punkcia cez zdravú kožu",
+"d": [
+"Lidokaín 1 % · 2-5 ml len do kože"
+],
+"n": "Antikoagulanciá jej nebránia."
+},
+{
+"h": "Grampozitívne alebo nič nevidno",
+"d": [
+"Vankomycín · 25-30 mg/kg i.v. (maximum 3 g), potom 15-20 mg/kg každých 8-12 h"
+],
+"n": "≤ 1 g/h. Oblasť s malým výskytom MRSA: cefazolín 2 g i.v. každých 8 h alebo flukloxacilín 2 g i.v. každých 6 h."
+},
+{
+"h": "Starší, imunosuprimovaný alebo gramnegatívne",
+"d": [
+"Pridať ceftriaxón · 2 g i.v. denne"
+],
+"n": "Riziko Pseudomonas: namiesto toho cefepím 2 g i.v. každých 8 h."
+},
+{
+"h": "Mladý, šľachy a pustuly: gonokok",
+"d": [
+"Ceftriaxón · 1 g i.v. denne",
+"Doxycyklín · 100 mg p.o. každých 12 h, 7 dní"
+],
+"n": "Doxycyklín, ak nie sú vylúčené chlamýdie."
+},
+{
+"h": "Drenovať kĺb",
+"d": [],
+"n": "Ortopéd: opakované punkcie, artroskopia alebo otvorene. Bedro: operačná sála."
+},
+{
+"h": "Bolesť",
+"d": [
+"Paracetamol · 1 g p.o. alebo i.v. každých 6 h",
+"Morfín · 2-4 mg i.v., titrovať"
+]
+}
+],
+"warn": [
+"Antibiotikum pred punkciou u stabilného pacienta",
+"Nízky počet buniek ju nevylučuje",
+"Kĺbová náhrada: na urgente nepunktovať, volať ortopéda"
+],
+"call": [
+"Všetky prípady → ihneď ortopéd, prijať",
+"Sepsa → neodkladať antibiotikum, JIS"
+],
+"out": [
+"Tekutina v laboratóriu, vyžiadané aj kryštály",
+"Kĺb dlahovaný",
+"Naordinovaná ďalšia dávka"
+],
+"kw": [
+"horúci kĺb",
+"opuch kolena",
+"dna",
+"artritída",
+"gonokok"
+],
+"ref": "SANJO 2023 (EBJIS), BSR 2006"
+},
+{
+"id": "084",
+"sp": "infecto",
+"t": "Chrípka a COVID-19 u rizikových dospelých",
+"s": "Respiračná vírusová infekcia s rizikom pre vek, ochorenie alebo graviditu",
+"sev": "mod",
+"k": [
+[
+"< 48 h",
+"najlepšie pre lieky na chrípku"
+],
+[
+"≤ 5 dní",
+"antivirotikum p.o. na COVID"
+],
+[
+"SpO₂ < 94 %",
+"prijať a liečiť"
+]
+],
+"ask": [
+"SpO₂ v pokoji a pri chôdzi",
+"Test na chrípku a SARS-CoV-2",
+"Kreatinín/eGFR",
+"Všetky užívané lieky: interakcie ritonaviru",
+"RTG hrudníka pri hypoxii alebo krepitáciách"
+],
+"pearl": "Vysoké riziko alebo hospitalizovaný: oseltamivir už pri podozrení, aj po 48 h.",
+"steps": [
+{
+"h": "Chrípka",
+"d": [
+"Oseltamivir · 75 mg p.o. každých 12 h, 5 dní"
+],
+"n": "CLkr 31-60: 30 mg každých 12 h. CLkr 11-30: 30 mg denne."
+},
+{
+"h": "Chrípka, ambulantne, jednorazovo",
+"d": [
+"Baloxavir · 40 mg p.o.; 80 mg pri ≥ 80 kg"
+],
+"n": "Nie v gravidite. Nie s mliečnymi výrobkami alebo antacidami."
+},
+{
+"h": "COVID-19 vysoké riziko, bez hypoxie, ≤ 5 dní",
+"d": [
+"Nirmatrelvir/ritonavir · 300/100 mg p.o. každých 12 h, 5 dní"
+],
+"n": "eGFR 30-59: 150/100 mg každých 12 h. eGFR < 30: 300/100 mg raz v 1. deň, potom 150/100 mg denne počas 4 dní."
+},
+{
+"h": "Bránia mu interakcie, ≤ 7 dní",
+"d": [
+"Remdesivir · 200 mg i.v., potom 100 mg i.v. denne počas 2 dní"
+],
+"n": "Počas 30-120 min."
+},
+{
+"h": "COVID-19 s potrebou kyslíka",
+"d": [
+"Dexametazón · 6 mg p.o. alebo i.v. denne, do 10 dní",
+"Enoxaparín · 40 mg s.c. denne"
+],
+"n": "Cieľ SpO₂ 92-96 %."
+}
+],
+"warn": [
+"Dexametazón pri COVID-19 bez hypoxie: škodí",
+"Nirmatrelvir/ritonavir so simvastatínom, amiodarónom, rivaroxabánom, takrolimom: skontrolovať každý liek",
+"Antibiotikum bez známok bakteriálnej pneumónie",
+"Druhá horúčka po zlepšení: stafylokoková pneumónia"
+],
+"call": [
+"SpO₂ < 94 %, dychová frekvencia > 24, zmätenosť → prijať",
+"Stúpajúca potreba kyslíka → JIS"
+],
+"out": [
+"Zapísaná SpO₂ pri chôdzi",
+"Dávka upravená podľa obličiek",
+"Návrat pri dýchavici, bolesti na hrudníku, zmätenosti"
+],
+"kw": [
+"chrípka",
+"COVID",
+"kašeľ",
+"horúčka",
+"oseltamivir",
+"Paxlovid"
+],
+"ref": "WHO 2024, IDSA 2018, IDSA COVID-19 2024"
+},
+{
+"id": "085",
+"sp": "infecto",
+"t": "Ťažká malária",
+"s": "Malária s akýmkoľvek orgánovým zlyhaním alebo parazitémiou > 10 % (≥ 5 % u neimúnnych)",
+"sev": "max",
+"k": [
+[
+"2,4 mg/kg",
+"artesunát i.v."
+],
+[
+"0, 12, 24 h",
+"prvé tri dávky"
+],
+[
+"Glykémia",
+"zmerať hneď"
+]
+],
+"ask": [
+"Hrubá kvapka a tenký náter s % parazitémie, rýchly test",
+"Glykémia, ABR, laktát",
+"Krvný obraz, kreatinín, bilirubín",
+"Hemokultúry",
+"Tehotenský test, G6PD, hmotnosť, navštívené krajiny"
+],
+"pearl": "Každá horúčka po ceste do trópov je malária, kým nie sú tri negatívne nátery počas 48-72 h.",
+"steps": [
+{
+"h": "Bez odkladu",
+"d": [
+"Artesunát · 2,4 mg/kg i.v. o 0, 12 a 24 h, potom denne"
+],
+"n": "Pomalý bolus počas 1-2 min, čerstvo pripravený. Najmenej 24 h, najviac 7 dní."
+},
+{
+"h": "Bez artesunátu",
+"d": [
+"Artemeter · 3,2 mg/kg i.m., potom 1,6 mg/kg denne",
+"alebo chinín dihydrochlorid · 20 mg soli/kg i.v. počas 4 h, potom 10 mg soli/kg každých 8 h"
+],
+"n": "Chinín v glukóze 5 %, každá dávka počas 4 h, s EKG. Bez nasycovacej dávky po nedávnom chiníne alebo meflochíne."
+},
+{
+"h": "Hypoglykémia",
+"d": [
+"Glukóza 10 % · 150-200 ml i.v."
+],
+"n": "Potom infúzia glukózy."
+},
+{
+"h": "Kŕče",
+"d": [
+"Lorazepam · 4 mg i.v. počas 2 min"
+]
+},
+{
+"h": "Šok alebo možná sepsa",
+"d": [
+"Ceftriaxón · 2 g i.v. denne",
+"Balansovaný kryštaloid · 250-500 ml i.v."
+]
+},
+{
+"h": "Parazitémia ≤ 1 % a prijíma potravu",
+"d": [
+"Artemeter/lumefantrín · 80/480 mg p.o."
+],
+"n": "Začať 8-24 h po poslednom artesunáte: o 0 a 8 h, potom dvakrát denne. 3 dni (WHO); falciparum 5 dní, 10 dávok (CDC 2026)."
+}
+],
+"warn": [
+"Čakať s prvou dávkou na určenie druhu",
+"Štedré tekutiny: pľúcny edém",
+"Chinín i.v. bolusom: smrteľná hypotenzia a hypoglykémia"
+],
+"call": [
+"Všetky prípady → JIS a infektológ",
+"Anúria alebo refraktérna acidóza → dialýza"
+],
+"out": [
+"Glykémia každé 1-4 h",
+"Parazitémia každých 12 h",
+"Hb týždenne počas 4 týždňov: oneskorená hemolýza",
+"Primachín pri vivax alebo ovale, po G6PD"
+],
+"kw": [
+"malária",
+"cestovanie",
+"horúčka",
+"falciparum",
+"Afrika",
+"žltačka"
+],
+"ref": "WHO 2025, CDC 2026"
+},
+{
+"id": "086",
+"sp": "infecto",
+"t": "Tetanus",
+"s": "Trizmus, rigidita a bolestivé spazmy pri jasnom vedomí",
+"sev": "max",
+"k": [
+[
+"Klinická",
+"žiadny test ho nepotvrdí"
+],
+[
+"500 IU i.m.",
+"ľudský tetanový imunoglobulín"
+],
+[
+"Dýchacie cesty",
+"zabíja laryngospazmus"
+]
+],
+"ask": [
+"Rana alebo injekcia, očkovanie",
+"ABR, CK, kreatinín, K⁺",
+"Vápnik: vylúčiť tetániu",
+"EKG",
+"Antipsychotikum alebo metoklopramid? Dystónia. Strychnín?"
+],
+"pearl": "Jasné vedomie so spazmami vyvolanými hlukom alebo dotykom: tetanus, nie epilepsia.",
+"steps": [
+{
+"h": "Tichá tmavá miestnosť; pripravené zaistenie dýchacích ciest",
+"d": [],
+"n": "Ak spazmy ovplyvňujú dýchanie, včas intubovať; plánovať tracheostómiu."
+},
+{
+"h": "Neutralizovať toxín",
+"d": [
+"Ľudský tetanový imunoglobulín · 500 IU i.m., jednorazovo"
+],
+"n": "Pred ošetrením rany. Ak nie je dostupný: IVIG 200-400 mg/kg."
+},
+{
+"h": "Zvládnuť spazmy",
+"d": [
+"Diazepam · 5-10 mg i.v. pomaly, opakovať podľa účinku",
+"alebo infúzia midazolamu, titrovaná na JIS"
+],
+"n": "Veľké denné dávky sú bežné."
+},
+{
+"h": "Autonómna búrka alebo pretrvávajúce spazmy",
+"d": [
+"Síran horečnatý · 5 g i.v. počas 20 min, potom 2-3 g/h"
+],
+"n": "Znížiť pri vyhasnutom patelárnom reflexe alebo zlyhaní obličiek."
+},
+{
+"h": "Zničiť zdroj",
+"d": [
+"Metronidazol · 500 mg i.v. každých 6 h, 7-10 dní"
+],
+"n": "Každá dávka počas 20-30 min. Potom široký débridement."
+},
+{
+"h": "Očkovať",
+"d": [
+"Vakcína proti tetanu · 0,5 ml i.m."
+],
+"n": "Na iné miesto; choroba nezanecháva imunitu."
+}
+],
+"warn": [
+"Samotný propranolol na hypertenziu: náhla smrť",
+"Magnézium so sedatívami bez pripraveného zaistenia dýchacích ciest",
+"Débridement pred imunoglobulínom",
+"Prepustiť trizmus ako zubný problém"
+],
+"call": [
+"Všetky prípady → JIS",
+"Neúčinná ventilácia → intubovať, relaxovať nedepolarizujúcim relaxanciom"
+],
+"out": [
+"Reflexy a dychová frekvencia každú hodinu",
+"Kontinuálny krvný tlak",
+"CK a K⁺ denne",
+"Naplánovaná očkovacia schéma"
+],
+"kw": [
+"trizmus",
+"zaťaté čeľuste",
+"spazmy",
+"opistotonus",
+"rana"
+],
+"ref": "WHO 2010, CDC 2025"
+},
+{
+"id": "087",
+"sp": "infecto",
+"t": "Postexpozičná profylaxia HIV",
+"s": "Možná expozícia HIV pred menej než 72 hodinami",
+"sev": "high",
+"k": [
+[
+"< 72 h",
+"potom už bez prínosu"
+],
+[
+"28 dní",
+"celá kúra"
+],
+[
+"Prvá dávka hneď",
+"pred výsledkami laboratória"
+]
+],
+"ask": [
+"Typ expozície a čas",
+"Zdroj: status, vírusová nálož, liečba",
+"Rýchly test HIV antigén/protilátky",
+"Kreatinín, pečeňové enzýmy, hepatitída B a C",
+"Tehotenský test; pri sexuálnej syfilis, gonorea, chlamýdie"
+],
+"pearl": "Prvú dávku podať na triáži, papiere neskôr.",
+"steps": [
+{
+"h": "Umyť",
+"d": [
+"Voda a mydlo; oči alebo ústa vodou či fyziologickým roztokom"
+],
+"n": "Nestláčať, nepoužiť bielidlo."
+},
+{
+"h": "Je indikovaná?",
+"d": [],
+"n": "Áno: análny, vaginálny, ihlový alebo slizničný kontakt s krvou či genitálnym sekrétom pozitívneho alebo neznámeho vysokorizikového zdroja. Nie: moč, sliny, neporušená koža alebo sexuálny zdroj s nedetegovateľnou vírusovou náložou."
+},
+{
+"h": "Preferovaná, 28 dní",
+"d": [
+"Biktegravir/emtricitabín/tenofovir-alafenamid · 50/200/25 mg p.o. denne",
+"alebo dolutegravir · 50 mg p.o. denne + tenofovir-dizoproxil/emtricitabín · 300/200 mg p.o. denne (300 mg fumarátu = 245 mg dizoproxilu)"
+],
+"n": "CLkr < 50: nie plná dávka tenofovir-dizoproxilu. CLkr < 30: špecialista."
+},
+{
+"h": "Hepatitída B",
+"d": [
+"Vakcína · 1 dávka pre dospelých i.m."
+],
+"n": "Ak nie je imúnny. Pri pozitívnom zdroji pridať imunoglobulín proti hepatitíde B 0,06 ml/kg i.m."
+},
+{
+"h": "Sexuálne napadnutie",
+"d": [
+"Ceftriaxón · 500 mg i.m.",
+"Doxycyklín · 100 mg p.o. každých 12 h, 7 dní",
+"Metronidazol · 500 mg p.o. každých 12 h, 7 dní"
+],
+"n": "Plus núdzová antikoncepcia."
+}
+],
+"warn": [
+"Dvojkombinácia: použiť tri lieky",
+"Vápnik, železo, antacidá súčasne: blokujú vstrebávanie",
+"Náhle vysadenie pri hepatitíde B: vzplanutie"
+],
+"call": [
+"Gravidita, ochorenie obličiek alebo zdroj s rezistentným vírusom → ihneď špecialista na HIV"
+],
+"out": [
+"Prvá dávka prehltnutá",
+"Vydané na celých 28 dní",
+"Test na HIV o 4-6 a 12 týždňov",
+"Neskôr ponúknuť PrEP"
+],
+"kw": [
+"poranenie ihlou",
+"sexuálne napadnutie",
+"HIV",
+"PEP",
+"expozícia",
+"praskol kondóm"
+],
+"ref": "CDC 2025, WHO 2024"
+},
+{
+"id": "088",
+"sp": "gastro",
+"t": "Krvácanie do horného GIT, nevarikózne",
+"s": "Hemateméza alebo meléna bez podozrenia na portálnu hypertenziu",
+"sev": "high",
+"k": [
+[
+"Hb < 7 g/dl",
+"transfúzia"
+],
+[
+"≤ 24 h",
+"endoskopia"
+],
+[
+"Skóre 0-1",
+"Glasgow-Blatchford: domov"
+]
+],
+"ask": [
+"Pulz, krvný tlak, šokový index",
+"Krvný obraz, urea, kreatinín, koagulácia, laktát",
+"Krvná skupina a krížová skúška",
+"EKG vo veku nad 50 alebo u kardiaka",
+"NSA, aspirín, antikoagulancium, ochorenie pečene?"
+],
+"pearl": "Včasný hemoglobín môže byť pri masívnom krvácaní normálny. Veriť pulzu a laktátu.",
+"steps": [
+{
+"h": "Dve široké i.v. kanyly, nič per os",
+"d": [
+"Balansovaný kryštaloid · 500 ml i.v. pri hypotenzii"
+],
+"n": "Potom včas krv, nie litre tekutín."
+},
+{
+"h": "Transfúzia",
+"d": [
+"Erytrocyty · cieľový Hb 7-9 g/dl"
+],
+"n": "Ochorenie srdca: prah 8 g/dl. Vykrvácanie: masívna transfúzia."
+},
+{
+"h": "Potlačenie kyseliny",
+"d": [
+"Pantoprazol · 80 mg i.v. počas 5 min",
+"Potom 8 mg/h alebo 40 mg i.v. každých 12 h"
+],
+"n": "80 mg v 100 ml NaCl 0,9 % = 0,8 mg/ml, 10 ml/h."
+},
+{
+"h": "Vyprázdniť žalúdok",
+"d": [
+"Erytromycín · 250 mg i.v. počas 20-30 min"
+],
+"n": "30-120 min pred endoskopiou. Skontrolovať QT."
+},
+{
+"h": "Antikoagulovaný",
+"d": [],
+"n": "Vynechať. Rušiť účinok len pri ohrození života. Trombocyty < 50 000/mm³ a krvácanie: transfúzia."
+},
+{
+"h": "Endoskopia po resuscitácii",
+"d": [],
+"n": "Do 24 h; skôr pri nestabilite napriek resuscitácii."
+}
+],
+"warn": [
+"Kyselina tranexámová: bez prínosu, viac trombóz",
+"Prepustiť melénu, lebo Hb je normálny",
+"Odkladať endoskopiu pre INR < 2,5",
+"Vysadiť aspirín v sekundárnej prevencii na viac než 3-5 dní"
+],
+"call": [
+"Šok, pokračujúca hemateméza → JIS, ihneď endoskopia, intubovať pri ohrozených dýchacích cestách",
+"Endoskopia zlyhá → intervenčný rádiológ alebo chirurg",
+"Predchádzajúca protéza aorty → CT angiografia, cievny chirurg"
+],
+"out": [
+"Hb každých 4-6 h",
+"Dostupné skrížené jednotky",
+"Zapísaný plán pri opätovnom krvácaní",
+"Vyžiadaný test na H. pylori"
+],
+"kw": [
+"meléna",
+"hemateméza",
+"vred",
+"čierna stolica",
+"NSA"
+],
+"ref": "ESGE 2021, ACG 2021"
+},
+{
+"id": "089",
+"sp": "gastro",
+"t": "Varikózne krvácanie",
+"s": "Krvácanie do horného GIT pri známej alebo suspektnej cirhóze",
+"sev": "max",
+"k": [
+[
+"Najprv liek",
+"pred endoskopiou"
+],
+[
+"≤ 12 h",
+"endoskopia"
+],
+[
+"Hb 7-8 g/dl",
+"neprekročiť"
+]
+],
+"ask": [
+"Krvný obraz, koagulácia, kreatinín, Na⁺, bilirubín",
+"Krvná skupina a krížová skúška",
+"Laktát, hemokultúry",
+"Ascites? Diagnostická punkcia",
+"Stav vedomia, Child-Pughovo skóre"
+],
+"pearl": "Vazoaktívny liek a antibiotikum už pri podozrení: oba znižujú úmrtia.",
+"steps": [
+{
+"h": "Dýchacie cesty",
+"d": [],
+"n": "Intubovať pri masívnej hemateméze alebo ospalosti."
+},
+{
+"h": "Reštriktívna transfúzia",
+"d": [
+"Erytrocyty pri Hb < 7 g/dl"
+],
+"n": "Cieľ 7-8. Kryštaloid 250-500 ml len pri hypotenzii."
+},
+{
+"h": "Vazoaktívny liek, jeden z týchto",
+"d": [
+"Oktreotid · 50 mcg i.v. bolus, potom 50 mcg/h",
+"alebo terlipresín · 2 mg i.v. každé 4 h (1 mg pri < 50 kg)",
+"alebo somatostatín · 250 mcg i.v. bolus, potom 250 mcg/h"
+],
+"n": "2-5 dní. Oktreotid 500 mcg v 250 ml = 25 ml/h."
+},
+{
+"h": "Antibiotikum",
+"d": [
+"Ceftriaxón · 1 g i.v. každých 24 h, do 7 dní"
+]
+},
+{
+"h": "Pred endoskopiou",
+"d": [
+"Erytromycín · 250 mg i.v. počas 20-30 min"
+],
+"n": "30-120 min vopred. Skontrolovať QT."
+},
+{
+"h": "Predísť encefalopatii",
+"d": [
+"Laktulóza · 30 ml p.o. alebo sondou každých 6-8 h"
+],
+"n": "Cieľ 2-3 mäkké stolice denne."
+}
+],
+"warn": [
+"Nadmerná transfúzia: zvyšuje portálny tlak, znova krváca",
+"Plazma na úpravu INR: zbytočná a pridáva objem",
+"Terlipresín pri SpO₂ < 90 %, koronárnej alebo končatinovej ischémii: kontraindikovaný",
+"Betablokátor pri aktívnom krvácaní"
+],
+"call": [
+"Všetky prípady → JIS a endoskopia",
+"Nezvládnuté → balón ≤ 24 h alebo ezofágový stent, potom TIPS",
+"Child-Pugh C 10-13 alebo B > 7 s aktívnym krvácaním → preemptívny TIPS do 72 h"
+],
+"out": [
+"Hb každých 4-6 h",
+"SpO₂, EKG a Na⁺ pri terlipresíne",
+"Betablokátor naplánovaný po 2.-5. dni"
+],
+"kw": [
+"cirhóza",
+"hemateméza",
+"varixy",
+"portálna hypertenzia",
+"alkohol"
+],
+"ref": "Baveno VII 2022, AASLD 2024"
+},
+{
+"id": "090",
+"sp": "gastro",
+"t": "Krvácanie do dolného GIT",
+"s": "Čerstvá krv alebo zrazeniny z konečníka",
+"sev": "high",
+"k": [
+[
+"Šokový index ≥ 1",
+"ihneď CT angiografia"
+],
+[
+"Oakland ≤ 8",
+"bezpečne domov"
+],
+[
+"1 zo 7",
+"má zdroj v hornom GIT"
+]
+],
+"ask": [
+"Pulz, krvný tlak, šokový index",
+"Vyšetrenie per rectum a anoskopia",
+"Krvný obraz, kreatinín, koagulácia, laktát",
+"Krvná skupina a krížová skúška",
+"NSA, antiagregancium, antikoagulancium?"
+],
+"pearl": "Červená krv s hypotenziou: najprv myslieť na horný GIT a hľadať ho.",
+"steps": [
+{
+"h": "Nestabilná",
+"d": [
+"Balansovaný kryštaloid · 500 ml i.v.",
+"Erytrocyty včas"
+],
+"n": "Potom CT angiografia počas krvácania, pri pozitivite embolizácia."
+},
+{
+"h": "Transfúzia",
+"d": [
+"Erytrocyty pri Hb < 7 g/dl"
+],
+"n": "Ochorenie srdca: < 8 g/dl."
+},
+{
+"h": "Podozrenie na horný zdroj",
+"d": [
+"Pantoprazol · 80 mg i.v. počas 5 min"
+],
+"n": "Najprv horná endoskopia."
+},
+{
+"h": "Antikoagulovaný",
+"d": [],
+"n": "Vynechať. Ohrozenie života: zrušiť podľa protokolu zrušenia antikoagulácie."
+},
+{
+"h": "Stabilný, prijatý: kolonoskopia",
+"d": [
+"Polyetylénglykol · 4 l p.o. počas 3-4 h"
+],
+"n": "Nie urgentne: počas hospitalizácie. Riziko vracania: sondou, hlava zvýšene."
+},
+{
+"h": "Oakland ≤ 8, krvácanie ustalo",
+"d": [],
+"n": "Domov; ambulantná kolonoskopia do 2 týždňov vo veku nad 50 alebo pri varovných príznakoch."
+}
+],
+"warn": [
+"Zvaliť to na hemoroidy bez vyšetrenia",
+"Kyselina tranexámová: bez prínosu",
+"Znova nasadiť NSA po divertikulárnom krvácaní",
+"Neprimeraná bolesť plus krv: ischémia, ihneď CT"
+],
+"call": [
+"Šokový index ≥ 1 alebo > 4 jednotky → JIS a intervenčný rádiológ",
+"Protéza aorty → cievny chirurg",
+"Embolizácia zlyhá → chirurg"
+],
+"out": [
+"Hb každých 6 h",
+"Zapisované stolice",
+"Aspirín v sekundárnej prevencii pokračuje",
+"Dátum obnovenia antikoagulancia, zvyčajne do 7. dňa"
+],
+"kw": [
+"krv z konečníka",
+"hematochézia",
+"divertikuly",
+"hemoroidy",
+"kolitída"
+],
+"ref": "ACG 2023, BSG 2019, ESGE 2021"
+},
+{
+"id": "091",
+"sp": "gastro",
+"t": "Akútna pankreatitída",
+"s": "Bolesť v epigastriu s lipázou ≥ 3-násobok normy",
+"sev": "high",
+"k": [
+[
+"2 z 3",
+"bolesť, lipáza × 3, zobrazenie"
+],
+[
+"1,5 ml/kg/h",
+"tekutín, nie viac"
+],
+[
+"24-48 h",
+"začať jesť"
+]
+],
+"ask": [
+"Lipáza (raz: neopakovať)",
+"Pečeňové enzýmy, bilirubín, vápnik, triacylglyceroly",
+"Krvný obraz, urea, kreatinín, ABR s laktátom",
+"USG žlčových ciest",
+"EKG; RTG hrudníka"
+],
+"pearl": "Závažnosť určí 48 h, nie hodnota lipázy. Sledovať ureu, hematokrit a dýchanie.",
+"steps": [
+{
+"h": "Tekutiny, stredne",
+"d": [
+"Ringerov laktát · 10 ml/kg i.v. počas 2 h pri dehydratácii",
+"Potom 1,5 ml/kg/h i.v."
+],
+"n": "Prehodnotiť o 12, 24, 48 h. Pri preťažení ukončiť."
+},
+{
+"h": "Bolesť",
+"d": [
+"Paracetamol · 1 g i.v. každých 6 h",
+"Morfín · 2-4 mg i.v. každých 5-10 min, titrovať"
+],
+"n": "Opioidy sú tu bezpečné."
+},
+{
+"h": "Vracanie",
+"d": [
+"Ondansetrón · 4 mg i.v. každých 8 h"
+]
+},
+{
+"h": "Včas kŕmiť",
+"d": [],
+"n": "Nízkotučná tuhá strava podľa tolerancie. Ak do 3.-5. dňa nemožno: nazogastrická sonda, nie parenterálne."
+},
+{
+"h": "Cholangitída",
+"d": [
+"Piperacilín/tazobaktám · 4,5 g i.v. každých 6 h"
+],
+"n": "ERCP do 24 h."
+},
+{
+"h": "Triacylglyceroly > 1000 mg/dl (11,3 mmol/l)",
+"d": [
+"Humánny inzulín · 0,1 IU/kg/h i.v. + glukóza 5-10 %"
+],
+"n": "Pri hyperglykémii alebo ťažkej. K⁺ a glykémia každú hodinu."
+}
+],
+"warn": [
+"Agresívna hydratácia: respiračné zlyhanie bez prínosu",
+"Profylaktické antibiotiká, aj pri nekróze",
+"CT v 1. deň, ak je diagnóza jasná",
+"Prehliadnuť spodný infarkt, perforovaný vred, aneuryzmu"
+],
+"call": [
+"Orgánové zlyhanie > 48 h, SpO₂ < 90 %, šok → JIS",
+"Žlčové kamene → chirurg: cholecystektómia počas tej istej hospitalizácie"
+],
+"out": [
+"Diuréza > 0,5 ml/kg/h",
+"Urea, hematokrit, kreatinín o 12-24 h",
+"SpO₂ každé 4 h",
+"Začatá tromboprofylaxia"
+],
+"kw": [
+"bolesť v epigastriu",
+"lipáza",
+"žlčové kamene",
+"alkohol",
+"vracanie"
+],
+"ref": "ACG 2024, WSES 2019, AGA 2018"
+},
+{
+"id": "092",
+"sp": "gastro",
+"t": "Akútna gastroenteritída s dehydratáciou",
+"s": "Akútna hnačka a vracanie so stratou tekutín",
+"sev": "mod",
+"k": [
+[
+"Najprv p.o.",
+"ak prehĺta"
+],
+[
+"Krv alebo horúčka",
+"kultivácia, bez loperamidu"
+],
+[
+"Málo moču",
+"stredná dehydratácia"
+]
+],
+"ask": [
+"Vitálne funkcie, hmotnosť",
+"K⁺, Na⁺, kreatinín pri strednej alebo u starších",
+"Glykémia",
+"Kultivácia/PCR stolice pri krvi, horúčke, > 7 dní alebo epidémii",
+"Antibiotiká za posledné 3 mesiace? C. difficile"
+],
+"pearl": "Vracanie bez hnačky: obštrukcia, infarkt, ketoacidóza, gravidita?",
+"steps": [
+{
+"h": "Ľahká až stredná",
+"d": [
+"Perorálny rehydratačný roztok · 2-4 l počas 4 h po malých dúškoch"
+],
+"n": "Potom 200-400 ml po každej riedkej stolici."
+},
+{
+"h": "Vracanie",
+"d": [
+"Ondansetrón · 4-8 mg p.o. alebo 4 mg i.v. počas 2-5 min"
+],
+"n": "P.o. skúsiť znova o 20-30 min."
+},
+{
+"h": "Ťažká alebo šok",
+"d": [
+"Ringerov laktát · 30 ml/kg i.v. za 30 min",
+"Potom 70 ml/kg počas 2,5 h"
+],
+"n": "Straty ako pri cholere. Starší alebo kardiak: bolusy 500 ml a prehodnotiť."
+},
+{
+"h": "Nízke K⁺",
+"d": [
+"Chlorid draselný · 20-40 mEq p.o."
+],
+"n": "Pri < 3,0: i.v., ≤ 10 mEq/h."
+},
+{
+"h": "Vodnatá, bez horúčky a krvi",
+"d": [
+"Loperamid · 4 mg p.o., potom 2 mg po každej stolici"
+],
+"n": "Najviac 16 mg/deň, 2 dni."
+},
+{
+"h": "Dyzentéria alebo ťažká cestovateľská hnačka",
+"d": [
+"Azitromycín · 1 g p.o. jednorazovo alebo 500 mg denne počas 3 dní"
+]
+}
+],
+"warn": [
+"Antibiotiká alebo loperamid pri podozrení na STEC (E. coli O157): hemolyticko-uremický syndróm",
+"Označiť bolesť u staršieho za gastroenteritídu: ischémia",
+"ACE inhibítor, diuretikum, metformín, SGLT2 ponechané pri dehydratácii"
+],
+"call": [
+"Šok, zdvojnásobenie kreatinínu, Na⁺ < 125 alebo nedokáže piť → prijať",
+"Rigidné alebo veľmi bolestivé brucho → chirurg"
+],
+"out": [
+"Vypil ≥ 500 ml bez vracania",
+"Močil",
+"Návrat pri krvi, odpadnutí, bez moču 8 h"
+],
+"kw": [
+"hnačka",
+"vracanie",
+"dehydratácia",
+"otrava jedlom",
+"cholera"
+],
+"ref": "IDSA 2017, ACG 2016, WHO 2005"
+},
+{
+"id": "093",
+"sp": "gastro",
+"t": "Infekcia Clostridioides difficile",
+"s": "≥ 3 riedke stolice za 24 h s pozitívnym testom na C. difficile",
+"sev": "high",
+"k": [
+[
+"≥ 15 000/mm³",
+"leukocyty: ťažká"
+],
+[
+"> 1,5 mg/dl",
+"kreatinín: ťažká"
+],
+[
+"Ileus, šok",
+"fulminantná"
+]
+],
+"ask": [
+"Toxín/PCR v stolici: len neformovaná stolica, bez laxatív",
+"Krvný obraz, kreatinín, laktát, albumín",
+"CT brucha pri distenzii alebo bolesti",
+"Antibiotiká za posledné 3 mesiace, IPP"
+],
+"pearl": "Veľmi vysoké leukocyty na antibiotikách: myslieť na C. difficile, aj bez hnačky.",
+"steps": [
+{
+"h": "Ak možno, vysadiť vyvolávajúce antibiotikum",
+"d": [],
+"n": "Prehodnotiť IPP."
+},
+{
+"h": "Prvá epizóda, ťažká aj neťažká",
+"d": [
+"Fidaxomicín · 200 mg p.o. každých 12 h, 10 dní",
+"alebo vankomycín · 125 mg p.o. každých 6 h, 10 dní"
+]
+},
+{
+"h": "Ani jeden nie je dostupný, neťažká",
+"d": [
+"Metronidazol · 500 mg p.o. každých 8 h, 10-14 dní"
+]
+},
+{
+"h": "Fulminantná: hypotenzia, ileus, megakolón",
+"d": [
+"Vankomycín · 500 mg p.o. alebo sondou každých 6 h",
+"Metronidazol · 500 mg i.v. každých 8 h"
+],
+"n": "Ileus: pridať vankomycín 500 mg v 100 ml NaCl 0,9 % rektálne každých 6 h."
+},
+{
+"h": "Recidíva",
+"d": [
+"Fidaxomicín · 200 mg p.o. každých 12 h, 10 dní",
+"alebo vankomycín v znižujúcich sa dávkach"
+],
+"n": "Potom infektológ: mikrobiálna terapia."
+},
+{
+"h": "Dehydratácia",
+"d": [
+"Balansovaný kryštaloid · 500-1000 ml i.v."
+],
+"n": "Upraviť K⁺ a Mg²⁺."
+}
+],
+"warn": [
+"Vankomycín i.v.: nedostane sa do hrubého čreva",
+"Loperamid alebo opioidy pri ťažkej forme: megakolón",
+"Alkoholový gél spóry nezničí: mydlo a voda",
+"Opakovať test na potvrdenie vyliečenia"
+],
+"call": [
+"Fulminantná, laktát > 2,2 mmol/l alebo leukocyty > 50 000 → JIS a chirurg",
+"Hrubé črevo > 6 cm alebo peritonitída → ihneď chirurg"
+],
+"out": [
+"Samostatná izba, rukavice a plášť",
+"Počet stolíc a brucho denne",
+"Kreatinín o 24 h"
+],
+"kw": [
+"klostrídie",
+"hnačka",
+"antibiotiká",
+"megakolón",
+"nemocnica"
+],
+"ref": "IDSA/SHEA 2021, ACG 2021, ESCMID 2021"
+},
+{
+"id": "094",
+"sp": "gastro",
+"t": "Spontánna bakteriálna peritonitída",
+"s": "Cirhóza s ascitom a akékoľvek zhoršenie",
+"sev": "high",
+"k": [
+[
+"≥ 250/mm³",
+"neutrofily v ascite"
+],
+[
+"Albumín",
+"bráni zlyhaniu obličiek"
+],
+[
+"Punktovať každého",
+"prijatého s ascitom"
+]
+],
+"ask": [
+"Paracentéza hneď: počet buniek, kultivácia, albumín, proteín",
+"Tekutina do hemokultivačných fliaš pri lôžku",
+"Hemokultúry, kreatinín, Na⁺, bilirubín",
+"Krvný obraz, koagulácia"
+],
+"pearl": "Každý tretí nemá horúčku ani bolesť. Jediným príznakom môže byť zmätenosť alebo vyšší kreatinín.",
+"steps": [
+{
+"h": "Punkcia pred antibiotikom, v tej istej hodine",
+"d": [],
+"n": "Vysoké INR alebo nízke trombocyty jej nebránia; plazma netreba."
+},
+{
+"h": "Komunitná",
+"d": [
+"Ceftriaxón · 2 g i.v. každých 24 h",
+"alebo cefotaxím · 2 g i.v. každých 8 h"
+],
+"n": "5-7 dní."
+},
+{
+"h": "Nozokomiálna, nedávne antibiotiká alebo šok",
+"d": [
+"Piperacilín/tazobaktám · 4,5 g i.v. každých 6 h",
+"alebo meropeném · 1 g i.v. každých 8 h"
+],
+"n": "Pri riziku MRSA pridať vankomycín 25-30 mg/kg i.v."
+},
+{
+"h": "Albumín",
+"d": [
+"Albumín 20 % · 1,5 g/kg i.v. do 6 h",
+"3. deň: 1 g/kg i.v."
+],
+"n": "70 kg: 105 g = 525 ml, potom 70 g. Pomaly; sledovať pľúcny edém."
+},
+{
+"h": "Vysadiť",
+"d": [],
+"n": "Diuretiká, NSA, ACE inhibítor; betablokátor prerušiť pri systolickom < 90 mmHg."
+},
+{
+"h": "Potom: prevencia",
+"d": [
+"Ciprofloxacín · 500 mg p.o. denne"
+],
+"n": "Dlhodobo, vedie hepatológ."
+}
+],
+"warn": [
+"Nepunktovať, lebo INR je 2,5",
+"Aminoglykozid: zlyhanie obličiek",
+"Viac baktérií, glukóza < 50 mg/dl alebo proteín > 1 g/dl: perforácia, CT"
+],
+"call": [
+"Šok, stúpajúci kreatinín, encefalopatia ≥ stupeň 3 → JIS",
+"Podozrenie na sekundárnu peritonitídu → chirurg a CT",
+"Prvá epizóda → posúdenie na transplantáciu"
+],
+"out": [
+"Punkcia znova o 48 h: pokles neutrofilov ≥ 25 %",
+"Kreatinín denne",
+"Naordinovaný albumín na 3. deň",
+"Laktulóza pri encefalopatii"
+],
+"kw": [
+"ascites",
+"cirhóza",
+"peritonitída",
+"zmätenosť",
+"horúčka"
+],
+"ref": "AASLD 2021, EASL 2018"
+},
+{
+"id": "095",
+"sp": "gastro",
+"t": "Hepatálna encefalopatia",
+"s": "Cirhóza so zmätenosťou, asterixou alebo kómou",
+"sev": "high",
+"k": [
+[
+"Nájsť spúšťač",
+"9 z 10 ho má"
+],
+[
+"2-3 stolice/deň",
+"cieľ laktulózy"
+],
+[
+"Stupeň 3-4",
+"chrániť dýchacie cesty"
+]
+],
+"ask": [
+"Glykémia hneď",
+"Na⁺, K⁺, kreatinín, krvný obraz, koagulácia",
+"Paracentéza pri ascite",
+"Per rectum: krv, zápcha",
+"CT hlavy pri prvej epizóde, páde, ložiskovom príznaku alebo bez zlepšenia"
+],
+"pearl": "Amoniak diagnózu neurčí; normálna hodnota núti hľadať inú príčinu.",
+"steps": [
+{
+"h": "Dýchacie cesty",
+"d": [],
+"n": "Stupeň 3-4 alebo vracanie: hlava zvýšene, zvážiť intubáciu."
+},
+{
+"h": "Liečiť spúšťač",
+"d": [],
+"n": "Krvácanie, infekcia, zápcha, sedatíva, diuretiká, nízke K⁺ alebo Na⁺."
+},
+{
+"h": "Laktulóza",
+"d": [
+"Laktulóza · 30 ml (20 g) p.o. každé 1-2 h do stolice",
+"Potom 15-30 ml každých 8-12 h"
+],
+"n": "Cieľ 2-3 mäkké stolice denne."
+},
+{
+"h": "Nemôže prehĺtať",
+"d": [
+"Laktulózová klyzma · 300 ml v 700 ml vody, zadržať 30-60 min"
+],
+"n": "Opakovať každých 4-6 h. Alebo nazogastrickou sondou."
+},
+{
+"h": "Druhá epizóda alebo pomalá odpoveď",
+"d": [
+"Pridať rifaximín · 550 mg p.o. každých 12 h"
+],
+"n": "Alebo 400 mg každých 8 h, podľa dostupného prípravku."
+},
+{
+"h": "Upraviť",
+"d": [
+"Chlorid draselný · 40 mEq p.o.",
+"Tiamín · 200 mg i.v."
+],
+"n": "K⁺ pri < 3,5. Tiamín pri alkohole alebo malnutrícii."
+}
+],
+"warn": [
+"Benzodiazepín na agitovanosť: kóma; ak je nebezpečný, haloperidol 0,5-1 mg s kontrolou QT",
+"Nadbytok laktulózy: dehydratácia, hypernatriémia, zhoršenie",
+"Obmedzenie bielkovín: škodí",
+"Predpokladať len pečeň: subdurálny hematóm, hypoglykémia, Wernicke, abstinencia od alkoholu"
+],
+"call": [
+"Stupeň 3-4 → JIS",
+"Bez zlepšenia do 24-48 h → CT hlavy a prehodnotiť",
+"Recidivujúca → hepatológ, transplantácia"
+],
+"out": [
+"Počítané stolice",
+"Orientácia a asterixa každú zmenu",
+"Na⁺ a K⁺ denne",
+"Rodina pozná cieľ laktulózy; neviesť vozidlo"
+],
+"kw": [
+"cirhóza",
+"zmätenosť",
+"asterixa",
+"amoniak",
+"flapping tremor"
+],
+"ref": "AASLD/EASL 2014, EASL 2022"
+},
+{
+"id": "096",
+"sp": "gastro",
+"t": "Akútne zlyhanie pečene",
+"s": "Žltačka, INR ≥ 1,5 a encefalopatia bez predchádzajúcej cirhózy",
+"sev": "max",
+"k": [
+[
+"INR ≥ 1,5",
+"plus akákoľvek zmätenosť"
+],
+[
+"NAC včas",
+"aj pri neznámej príčine"
+],
+[
+"Transplantácia",
+"volať ešte dnes"
+]
+],
+"ask": [
+"INR, glykémia, ABR s laktátom, amoniak",
+"Pečeňové enzýmy, bilirubín, kreatinín, fosfát",
+"Hladina paracetamolu, toxikológia, tehotenský test",
+"Hepatitída A, B, E, HSV; autoprotilátky, ceruloplazmín",
+"Dopplerovské USG pečene"
+],
+"pearl": "INR je vaša prognóza: bez plazmy, ak nekrváca.",
+"steps": [
+{
+"h": "Acetylcysteín",
+"d": [
+"150 mg/kg i.v. počas 1 h",
+"Potom 50 mg/kg počas 4 h",
+"Potom 100 mg/kg počas 16 h"
+],
+"n": "V 200, 500 a 1000 ml glukózy 5 %. Hmotnosť najviac 110 kg. V poslednej rýchlosti pokračovať do INR < 2."
+},
+{
+"h": "Glykémia",
+"d": [
+"Glukóza 10 % · 100 ml/h i.v."
+],
+"n": "Cieľ 140-180 mg/dl (7,8-10 mmol/l). Kontrola každú hodinu."
+},
+{
+"h": "Encefalopatia stupňa 3-4: intubovať",
+"d": [
+"NaCl 3 % · na udržanie Na⁺ 145-150 mEq/l"
+],
+"n": "Hlava 30°, minimum podnetov."
+},
+{
+"h": "Rozšírená zrenica, patologické postúry",
+"d": [
+"Manitol 20 % · 0,5-1 g/kg i.v. počas 15-20 min"
+],
+"n": "Pri osmolalite < 320 mOsm/kg a zachovanej diuréze."
+},
+{
+"h": "Hypotenzia",
+"d": [
+"Balansovaný kryštaloid · 500 ml i.v.",
+"Noradrenalín · 0,05-0,1 mcg/kg/min i.v."
+],
+"n": "Potom pri refraktérnom hydrokortizón 50 mg každých 6 h."
+},
+{
+"h": "Amoniak > 150 µmol/l alebo anúria",
+"d": [],
+"n": "Včasná kontinuálna náhrada funkcie obličiek."
+}
+],
+"warn": [
+"Profylaktická plazma: zakryje prognózu",
+"Sedatíva na včasnú agitovanosť",
+"Prehliadnuť hypoglykémiu: vracia sa"
+],
+"call": [
+"Všetky prípady → JIS a transplantačné centrum ešte dnes",
+"Paracetamol: pH < 7,3 po tekutinách alebo INR > 6,5 + kreatinín > 3,4 mg/dl (300 µmol/l) + stupeň 3-4 → urgentné zaradenie na transplantáciu"
+],
+"out": [
+"Glykémia a neurologické vyšetrenie každú hodinu",
+"INR, laktát každých 6 h",
+"Doplnené fosfát, K⁺",
+"Preklad pred stupňom 3"
+],
+"kw": [
+"zlyhanie pečene",
+"žltačka",
+"paracetamol",
+"huby",
+"koagulopatia",
+"kóma"
+],
+"ref": "ACG 2023, EASL 2017"
+},
+{
+"id": "097",
+"sp": "gastro",
+"t": "Ťažká alkoholová hepatitída",
+"s": "Nedávna žltačka u ťažkého alkoholika, diskriminačná funkcia ≥ 32",
+"sev": "high",
+"k": [
+[
+"≥ 32",
+"diskriminačná funkcia: ťažká"
+],
+[
+"MELD > 20",
+"zvážiť prednizolón"
+],
+[
+"7. deň",
+"Lilleské skóre: ukončiť alebo pokračovať"
+]
+],
+"ask": [
+"Bilirubín, AST, ALT (AST/ALT > 1,5, obe < 400)",
+"INR/protrombínový čas, kreatinín, krvný obraz",
+"Hemokultúry a kultivácia moču, RTG hrudníka, punkcia ascitu",
+"USG; hepatitída B, C, HIV",
+"Posledný alkohol a príznaky abstinencie"
+],
+"pearl": "Horúčka a vysoké leukocyty môžu byť samotná hepatitída: pred kortikoidom kultivácie.",
+"steps": [
+{
+"h": "Diskriminačná funkcia",
+"d": [],
+"n": "4,6 × (protrombínový čas − kontrola, v s) + bilirubín v mg/dl."
+},
+{
+"h": "Vitamíny pred glukózou",
+"d": [
+"Tiamín · 200-500 mg i.v. denne",
+"Kyselina listová · 1 mg p.o. denne"
+],
+"n": "Príznaky Wernickeho encefalopatie: 500 mg i.v. každých 8 h."
+},
+{
+"h": "Abstinencia",
+"d": [
+"Lorazepam · 1-2 mg p.o. alebo i.v., podľa skóre CIWA-Ar"
+],
+"n": "Vhodnejší než diazepam."
+},
+{
+"h": "Ťažká a bez kontraindikácie",
+"d": [
+"Prednizolón · 40 mg p.o. denne, 28 dní",
+"alebo metylprednizolón · 32 mg i.v. denne"
+],
+"n": "Ukončiť na 7. deň pri Lille > 0,45. S hepatológom."
+},
+{
+"h": "Možno pridať k prednizolónu",
+"d": [
+"Acetylcysteín · i.v. počas 5 dní"
+],
+"n": "Podľa lokálneho protokolu."
+},
+{
+"h": "Výživa",
+"d": [],
+"n": "30-35 kcal/kg/deň a bielkoviny 1,2-1,5 g/kg/deň; sonda pri slabom príjme."
+}
+],
+"warn": [
+"Kortikoid pri nezvládnutej infekcii, aktívnom krvácaní do GIT, kreatiníne > 2,5 mg/dl alebo neliečenej hepatitíde B",
+"ALT > 400: hľadať inú príčinu",
+"NSA, aminoglykozidy, nadbytok diuretík: zlyhanie obličiek"
+],
+"call": [
+"Encefalopatia, poškodenie obličiek alebo MELD > 30 → JIS alebo hepatologické oddelenie",
+"Bez odpovede na 7. deň → včasná transplantácia alebo paliatívny tím"
+],
+"out": [
+"Kreatinín a Na⁺ denne",
+"Dátum Lilleského skóre v dokumentácii",
+"Liečba závislosti od alkoholu začatá pred prepustením"
+],
+"kw": [
+"alkohol",
+"žltačka",
+"hepatitída",
+"Maddrey",
+"pečeň"
+],
+"ref": "ACG 2024, AASLD 2019, EASL 2018"
+},
+{
+"id": "098",
+"sp": "gastro",
+"t": "Pretrvávajúce vracanie",
+"s": "Vracanie, ktoré neprestáva: liečiť a nájsť príčinu",
+"sev": "mod",
+"k": [
+[
+"Najprv QT",
+"pred druhým liekom"
+],
+[
+"Nie je to diagnóza",
+"nájsť príčinu"
+],
+[
+"Nízke K⁺, Mg²⁺",
+"doplniť oba"
+]
+],
+"ask": [
+"EKG: QT a ischémia",
+"Glykémia, ketóny, K⁺, Na⁺, kreatinín, ABR",
+"Tehotenský test",
+"Lipáza, pečeňové enzýmy, vápnik",
+"Brucho, herniové brány, bolesť hlavy, lieky, kanabis"
+],
+"pearl": "Skôr než napíšete gastroenteritída, vylúčiť infarkt, ketoacidózu, obštrukciu, graviditu, intrakraniálnu hypertenziu a otravu.",
+"steps": [
+{
+"h": "Rehydratovať",
+"d": [
+"Balansovaný kryštaloid alebo NaCl 0,9 % · 1 l i.v. počas 1 h"
+],
+"n": "Pri zlyhávaní srdca alebo obličiek pomalšie."
+},
+{
+"h": "Prvá línia",
+"d": [
+"Ondansetrón · 4 mg i.v. počas 2-5 min"
+],
+"n": "Možno raz opakovať o 15-30 min. P.o./ODT 4-8 mg."
+},
+{
+"h": "Druhá línia, iná skupina",
+"d": [
+"Metoklopramid · 10 mg i.v. počas 15 min"
+],
+"n": "Najviac 30 mg/deň. Nie pri nepriechodnosti čreva alebo Parkinsonovej chorobe."
+},
+{
+"h": "Refraktérna",
+"d": [
+"Droperidol · 1,25 mg i.v.",
+"alebo haloperidol · 1-2,5 mg i.v. alebo i.m."
+],
+"n": "QTc < 500 ms a upravené K⁺."
+},
+{
+"h": "Kanabis, úľava po horúcej sprche",
+"d": [
+"Haloperidol · 2,5-5 mg i.v. alebo i.m.",
+"Kapsaicínový krém 0,025-0,1 % na brucho"
+],
+"n": "Jedna dávka."
+},
+{
+"h": "Vracanie celé týždne, alkohol",
+"d": [
+"Tiamín · 200-500 mg i.v."
+],
+"n": "Pred glukózou."
+}
+],
+"warn": [
+"Rýchly metoklopramid: akatízia; dystónia: difenhydramín 25-50 mg i.v.",
+"Kombinovať lieky predlžujúce QT pri nízkom K⁺: torsades",
+"Prehliadnuť krvácanie do mozgu, glaukóm, digoxín",
+"Bolesť na hrudníku po vracaní: ruptúra pažeráka"
+],
+"call": [
+"Vracanie žlče alebo stolice s distenziou → chirurg, sonda, CT",
+"QTc > 500 ms, K⁺ < 2,5 alebo bez príjmu p.o. → prijať"
+],
+"out": [
+"1 h pil bez vracania",
+"Videné EKG a K⁺",
+"Príčina zapísaná",
+"Návrat pri krvi, bolesti hlavy, bolesti brucha"
+],
+"kw": [
+"nauzea",
+"vracanie",
+"kanabis",
+"hyperemesis",
+"antiemetikum"
+],
+"ref": "AGA 2024 (cannabinoid hyperemesis), standard ED practice"
+},
+{
+"id": "099",
+"sp": "gastro",
+"t": "Uviaznuté sústo a cudzie teleso v pažeráku",
+"s": "Nemôže prehĺtať po mäse, kosti, batérii alebo predmete",
+"sev": "high",
+"k": [
+[
+"≤ 2 h",
+"neprehltne ani sliny"
+],
+[
+"≤ 2 h",
+"batéria alebo ostrý predmet v pažeráku"
+],
+[
+"≤ 24 h",
+"všetky ostatné v pažeráku"
+]
+],
+"ask": [
+"Čo, kedy a dokáže prehltnúť sliny?",
+"Krepitus na krku, horúčka, bolesť na hrudníku",
+"RTG krku, hrudníka, brucha v dvoch projekciách",
+"CT pri kosti, ostrom predmete alebo podozrení na perforáciu",
+"Predchádzajúce epizódy, astma, alergia"
+],
+"pearl": "Slintanie = úplná obštrukcia = endoskopia do 2 hodín, najneskôr do 6.",
+"steps": [
+{
+"h": "Posadiť, nič per os, odsávačka poruke",
+"d": []
+},
+{
+"h": "Volať endoskopistu",
+"d": [],
+"n": "Nestrácať čas liekmi."
+},
+{
+"h": "Počas čakania, len ak to nezdrží",
+"d": [
+"Glukagón · 1 mg i.v. počas 1-2 min"
+],
+"n": "Malá úspešnosť; spôsobuje vracanie. Nie pri ostrých predmetoch."
+},
+{
+"h": "Nauzea",
+"d": [
+"Ondansetrón · 4 mg i.v. počas 2-5 min"
+]
+},
+{
+"h": "Bolesť",
+"d": [
+"Paracetamol · 1 g i.v. počas 15 min"
+]
+},
+{
+"h": "Horúčka, krepitus alebo vzduch v mediastíne",
+"d": [
+"Piperacilín/tazobaktám · 4,5 g i.v."
+],
+"n": "Nič per os, CT, chirurg."
+}
+],
+"warn": [
+"Báriová pasáž: aspirácia a endoskopista nič nevidí",
+"Zmäkčovač mäsa (papaín) alebo tlačenie naslepo: perforácia",
+"Normálny RTG nevylučuje rybiu kosť, plast, drevo ani hliník",
+"Dvojitý prstenec na RTG je batéria, nie minca: popáli za 2 h"
+],
+"call": [
+"Úplná obštrukcia, batéria, ostrý predmet → ihneď endoskopia",
+"Dva a viac magnetov → endoskopia aj bez príznakov",
+"Zvuky z dýchacích ciest alebo slintanie s tiesňou → anestéziológ"
+],
+"out": [
+"Pred prepustením prehltne vodu",
+"Bez horúčky, bolesti a krepitu",
+"Gastroenterológ s biopsiami: eozinofilná ezofagitída",
+"Jedlo krájať na malé kúsky, skontrolovaná zubná náhrada"
+],
+"kw": [
+"uviaznuté jedlo",
+"mäso",
+"rybia kosť",
+"batéria",
+"slintanie",
+"dysfágia"
+],
+"ref": "ESGE 2016, ASGE 2011"
+},
+{
+"id": "100",
+"sp": "gastro",
+"t": "Ťažké vzplanutie ulceróznej kolitídy",
+"s": "≥ 6 krvavých stolíc denne plus systémové príznaky",
+"sev": "high",
+"k": [
+[
+"≥ 6 stolíc",
+"krvavých, za deň"
+],
+[
+"> 90/min",
+"alebo > 37,8 °C, alebo Hb < 10,5"
+],
+[
+"≥ 6 cm",
+"hrubé črevo: megakolón"
+]
+],
+"ask": [
+"Krvný obraz, CRP, albumín, K⁺, Mg²⁺, kreatinín",
+"Stolica: C. difficile a kultivácia",
+"RTG brucha alebo CT pri citlivosti",
+"Flexibilná sigmoidoskopia do 24-48 h, biopsie na CMV",
+"Skríning hepatitídy B a tuberkulózy ešte dnes"
+],
+"pearl": "Prevencia trombózy je povinná aj počas krvácania.",
+"steps": [
+{
+"h": "Kortikoid i.v.",
+"d": [
+"Metylprednizolón · 60 mg i.v. denne",
+"alebo hydrokortizón · 100 mg i.v. každých 6-8 h"
+],
+"n": "Nečakať na výsledky stolice. Vyššie dávky nič nepridajú."
+},
+{
+"h": "Predísť trombóze",
+"d": [
+"Enoxaparín · 40 mg s.c. denne"
+],
+"n": "CLkr < 30: 20-30 mg."
+},
+{
+"h": "Tekutiny a draslík",
+"d": [
+"Balansovaný kryštaloid · 500-1000 ml i.v.",
+"Chlorid draselný · 20-40 mEq p.o. alebo i.v. ≤ 10 mEq/h"
+],
+"n": "Nízke K⁺ a Mg²⁺ podporujú megakolón."
+},
+{
+"h": "C. difficile pozitívne",
+"d": [
+"Vankomycín · 125 mg p.o. každých 6 h, 10 dní"
+],
+"n": "V kortikoide pokračovať, s gastroenterológom."
+},
+{
+"h": "3. deň bez odpovede: záchranná liečba",
+"d": [
+"Infliximab · 5 mg/kg i.v. počas 2 h",
+"alebo cyklosporín · 2 mg/kg/deň i.v."
+],
+"n": "Rozhodne špecialista, chirurg informovaný."
+},
+{
+"h": "Transfúzia",
+"d": [
+"Erytrocyty pri Hb < 7 g/dl"
+]
+}
+],
+"warn": [
+"Opioidy, loperamid, anticholinergiká: megakolón",
+"NSA vzplanutie zhoršujú",
+"Úplná kolonoskopia: perforácia",
+"Kortikoid maskuje peritonitídu: znova vyšetriť, zopakovať RTG"
+],
+"call": [
+"Megakolón, perforácia, masívne krvácanie alebo šok → chirurg a JIS",
+"Všetky prípady → prijať, gastroenterológ; chirurg vidí pacienta v 1. deň"
+],
+"out": [
+"Záznam stolíc",
+"CRP, K⁺ a Hb denne",
+"Zapísaný dátum rozhodnutia na 3. deň"
+],
+"kw": [
+"kolitída",
+"krvavá hnačka",
+"megakolón",
+"IBD",
+"vzplanutie"
+],
+"ref": "ACG 2025, ECCO 2022, BSG 2019"
+}
+]

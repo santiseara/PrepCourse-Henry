@@ -1,0 +1,2123 @@
+[
+{
+"id": "101",
+"sp": "neuro",
+"t": "Iskæmisk apopleksi: trombolyse",
+"s": "Invaliderende udfald, sidst set rask for under 4,5 timer siden",
+"sev": "max",
+"k": [
+[
+"4,5 timer",
+"fra sidst set rask"
+],
+[
+"≤ 25 min",
+"fra ankomst til CT af cerebrum"
+],
+[
+"≤ 60 min",
+"fra ankomst til nål, ideelt ≤ 30"
+]
+],
+"ask": [
+"Præcist tidspunkt for sidst set rask, NIHSS",
+"Blodsukker først: under 60 mg/dl (3,3 mmol/l), korrigér og undersøg igen",
+"CT, derefter CT-angiografi uden forsinkelse",
+"INR, trombocytter kun ved AK-behandling eller mistanke om koagulopati"
+],
+"pearl": "Tæl fra sidst set rask, ikke fra patienten blev fundet.",
+"steps": [
+{
+"h": "BT over 185/110? Sænk det først",
+"d": [
+"Labetalol · 10-20 mg i.v.",
+"Nicardipin · 5 mg/h i.v.",
+"Urapidil · 12,5-25 mg i.v."
+],
+"n": "Vælg ét. Labetalol over 1-2 min. Nicardipin: øg 2,5 mg/h hver 5.-15. min, maks. 15 mg/h."
+},
+{
+"h": "CT uden blod: trombolysér (vælg ét)",
+"d": [
+"Tenecteplase · 0,25 mg/kg i.v., maks. 25 mg",
+"Alteplase · 0,9 mg/kg i.v., maks. 90 mg"
+],
+"n": "Tenecteplase: én bolus over 5 s. Alteplase: 10 % over 1 min, resten over 60 min."
+},
+{
+"h": "Storkarsokklusion?",
+"d": [],
+"n": "Også trombektomi, uden at vente på effekt af trombolysen."
+},
+{
+"h": "Første 24 timer",
+"d": [],
+"n": "BT under 180/105. Mål hver 15. min i 2 timer, hver 30. min i 6 timer, derefter hver time."
+},
+{
+"h": "Hovedpine, opkastning eller forværring efter trombolyse?",
+"d": [
+"Kryopræcipitat · 10 enheder i.v.",
+"Tranexamsyre · 1 g i.v."
+],
+"n": "Stop alteplase, akut CT. Ved blod: kryopræcipitat over 10-30 min, tranexamsyre over 10 min."
+}
+],
+"warn": [
+"Kardiologisk tenecteplasedosis (0,5 mg/kg)",
+"Antitrombotika inden for 24 timer efter trombolyse",
+"INR over 1,7, trombocytter under 100.000/mm³, DOAK inden for 48 timer: ingen trombolyse uden specialist",
+"Ingen trombolyse: udbredt hypodensitet, endokarditis, aortadissektion, hjernetumor, hovedtraume eller neurokirurgi inden for 14 dage"
+],
+"call": [
+"Storkarsokklusion → trombektomicenter nu",
+"Ukendt debut eller 4,5-24 timer med reddeligt væv → apopleksiteam"
+],
+"out": [
+"Dosis og vægt dobbelttjekket",
+"Synketest før indtag p.o.",
+"CT efter 24 timer før antitrombotika"
+],
+"kw": [
+"apopleksi",
+"skæv mund",
+"afasi",
+"hemiparese",
+"trombolyse",
+"tenecteplase",
+"alteplase"
+],
+"ref": "AHA/ASA acute ischemic stroke 2026"
+},
+{
+"id": "102",
+"sp": "neuro",
+"t": "Iskæmisk apopleksi uden for tidsvinduet",
+"s": "Trombolyse ikke mulig, eller ikke-invaliderende udfald",
+"sev": "high",
+"k": [
+[
+"≤ 24 timer",
+"trombektomi stadig mulig"
+],
+[
+"220/120",
+"behandl kun BT over dette"
+],
+[
+"24-48 timer",
+"vindue til start af ASA"
+]
+],
+"ask": [
+"CT og CT-angiografi: okklusion?",
+"Bedside blodsukker",
+"EKG og troponin: atrieflimren"
+],
+"pearl": "Uden for trombolysevinduet betyder ikke uden for trombektomivinduet.",
+"steps": [
+{
+"h": "Okklusion inden for 24 timer?",
+"d": [],
+"n": "Ring først til trombektomicentret, også ved basilarisokklusion."
+},
+{
+"h": "Synketest, derefter trombocythæmmer",
+"d": [
+"ASA · 300 mg p.o."
+],
+"n": "Ved ikke-bestået synketest: 300 mg rektalt. Derefter 75-100 mg dagligt."
+},
+{
+"h": "Mindre apopleksi (NIHSS ≤ 3), ikke kardioembolisk, ingen trombolyse",
+"d": [
+"ASA · 300 mg p.o.",
+"Clopidogrel · 300 mg p.o."
+],
+"n": "I stedet for trin 2, inden for 24 timer. Derefter ASA 75-100 mg + clopidogrel 75 mg dagligt i 21 dage, derefter ét middel."
+},
+{
+"h": "BT over 220/120?",
+"d": [
+"Labetalol · 10 mg i.v.",
+"Nicardipin · 5 mg/h i.v."
+],
+"n": "Vælg ét. Labetalol over 1-2 min. Sænk kun ca. 15 % på 24 timer."
+},
+{
+"h": "Beskyt hjernen",
+"d": [
+"Paracetamol · 1 g p.o. eller i.v."
+],
+"n": "Ved over 38 °C: hver 6. time, maks. 4 g/døgn. Glukose 140-180 mg/dl (7,8-10 mmol/l). SpO2 ≥ 94 %."
+}
+],
+"warn": [
+"At sænke et BT på 180 eller 200: det forstørrer infarktet",
+"Medicin eller mad p.o. før synketesten",
+"Fuld dosis heparin som rutinebehandling",
+"Dobbelt trombocythæmning ved stort infarkt"
+],
+"call": [
+"Okklusion på CT-angiografi → trombektomicenter",
+"Døsighed ved stort eller cerebellart infarkt → neurokirurg og intensiv"
+],
+"out": [
+"Synketest dokumenteret",
+"Pneumatisk kompression ved immobilitet",
+"Atorvastatin 80 mg p.o. dagligt ved aterosklerose"
+],
+"kw": [
+"sen apopleksi",
+"wake-up-apopleksi",
+"mindre apopleksi",
+"trombektomi",
+"hemiparese"
+],
+"ref": "AHA/ASA acute ischemic stroke 2026, AHA/ASA secondary prevention 2021"
+},
+{
+"id": "103",
+"sp": "neuro",
+"t": "Transitorisk cerebral iskæmi",
+"s": "Udfald helt væk, billeddiagnostik uden infarkt",
+"sev": "high",
+"k": [
+[
+"48 timer",
+"højeste risiko for apopleksi"
+],
+[
+"ABCD2 ≥ 4",
+"høj risiko"
+],
+[
+"21 dage",
+"med dobbelt trombocythæmning"
+]
+],
+"ask": [
+"Bedside blodsukker",
+"EKG: atrieflimren",
+"CT eller, bedre, diffusions-MR",
+"CT-angiografi eller Doppler af halskar"
+],
+"pearl": "Risikoen falder markant, hvis behandlingen startes samme dag.",
+"steps": [
+{
+"h": "Bekræft, at der ingen udfald er tilbage",
+"d": [],
+"n": "Vedvarende udfald: aktivér apopleksikald."
+},
+{
+"h": "Udeluk blødning, derefter ABCD2 ≥ 4",
+"d": [
+"ASA · 300 mg p.o.",
+"Clopidogrel · 300 mg p.o."
+],
+"n": "Inden for 24 timer. Derefter ASA 75-100 mg + clopidogrel 75 mg dagligt i 21 dage, derefter ét middel."
+},
+{
+"h": "ABCD2 under 4",
+"d": [
+"ASA · 300 mg p.o."
+],
+"n": "Derefter 75-100 mg dagligt."
+},
+{
+"h": "Atrieflimren?",
+"d": [
+"Apixaban · 5 mg p.o. hver 12. time"
+],
+"n": "I stedet for trombocythæmmer, når blødning er udelukket. 2,5 mg ved 2 af: alder ≥ 80, vægt ≤ 60 kg, kreatinin ≥ 1,5 mg/dl (133 mikromol/l)."
+},
+{
+"h": "Sænk risikoen på lang sigt",
+"d": [
+"Atorvastatin · 80 mg p.o. dagligt"
+],
+"n": "Start BT-behandling før udskrivelse eller kort efter."
+}
+],
+"warn": [
+"At udskrive uden billeddiagnostik af carotiderne",
+"At kalde isoleret synkope, konfusion eller svimmelhed for TCI",
+"Dobbelt trombocythæmning i månedsvis: blødning uden gevinst",
+"At stole alene på en lav ABCD2: carotisstenose eller AFLI er høj risiko uanset"
+],
+"call": [
+"Gentagne eller tiltagende episoder → indlæg, apopleksiteam",
+"Symptomatisk carotisstenose ≥ 50 % → karkirurg, helst inden for 2 uger"
+],
+"out": [
+"Normal neurologisk undersøgelse",
+"EKG og karundersøgelse gennemgået",
+"Apopleksiambulatorium inden for 24-48 timer eller indlæggelse"
+],
+"kw": [
+"TCI",
+"mini-apopleksi",
+"forbigående kraftnedsættelse",
+"amaurosis fugax",
+"forbigående afasi"
+],
+"ref": "AHA/ASA secondary prevention 2021, AHA TIA in the ED 2023"
+},
+{
+"id": "104",
+"sp": "neuro",
+"t": "Intracerebral blødning",
+"s": "Blod på CT, intet traume",
+"sev": "max",
+"k": [
+[
+"130-140 mmHg",
+"systolisk mål"
+],
+[
+"≤ 60 min",
+"til første BT-middel og revertering"
+],
+[
+"≥ 15 ml",
+"cerebellar: operation"
+]
+],
+"ask": [
+"CT nu, CT-angiografi hvis muligt",
+"GCS, pupiller, NIHSS",
+"INR, trombocytter, kreatinin",
+"Hvilket antikoagulans, tidspunkt for sidste dosis"
+],
+"pearl": "Hæmatomet vokser tidligt: BT og revertering samtidig.",
+"steps": [
+{
+"h": "Luftvej",
+"d": [],
+"n": "Intubér ved GCS ≤ 8 eller usikret luftvej. Hovedgærde 30°."
+},
+{
+"h": "Systolisk 140-220: sænk til 130-140",
+"d": [
+"Labetalol · 10-20 mg i.v.",
+"Nicardipin · 5 mg/h i.v.",
+"Urapidil · 12,5-25 mg i.v."
+],
+"n": "Vælg ét. Labetalol over 1-2 min. Nicardipin: øg 2,5 mg/h hver 5.-15. min, maks. 15 mg/h. Mål inden for 30-60 min. Over 220: langsommere."
+},
+{
+"h": "Warfarin, INR ≥ 2",
+"d": [
+"4F-PCC · 25-50 IE/kg i.v.",
+"Vitamin K · 10 mg i.v."
+],
+"n": "INR 1,3-1,9: 10-20 IE/kg. Vitamin K i 50 ml NaCl over 20-30 min. Haves PCC ikke: plasma 10-15 ml/kg i.v."
+},
+{
+"h": "Direkte antikoagulans (DOAK)",
+"d": [
+"Dabigatran: idarucizumab · 5 g i.v.",
+"Apixaban eller rivaroxaban: 4F-PCC · 50 IE/kg i.v."
+],
+"n": "Idarucizumab: to hætteglas à 2,5 g, 5-10 min hver. Haves det ikke: PCC 50 IE/kg."
+},
+{
+"h": "Heparin",
+"d": [
+"Protamin · 1 mg pr. 100 IE i.v., maks. 50 mg"
+],
+"n": "Medregn de seneste 2-3 timer. Over 10 min."
+}
+],
+"warn": [
+"At gå under 130 mmHg systolisk",
+"At vente på INR før revertering",
+"Trombocytter pga. ASA uden operation: skadeligt",
+"Steroid eller forebyggende antiepileptika"
+],
+"call": [
+"Cerebellar ≥ 15 ml, hydrocephalus eller forværring → neurokirurg nu",
+"Alle andre → apopleksiafsnit eller intensiv"
+],
+"out": [
+"Systolisk 130-140 og stabilt",
+"Gentag INR efter PCC",
+"Gentag CT efter 6-24 timer"
+],
+"kw": [
+"hæmoragisk apopleksi",
+"hjerneblødning",
+"hovedpine",
+"opkastning",
+"hemiparese",
+"koma"
+],
+"ref": "AHA/ASA intracerebral hemorrhage 2026 and 2022"
+},
+{
+"id": "105",
+"sp": "neuro",
+"t": "Subaraknoidalblødning",
+"s": "Værste hovedpine nogensinde, pludselig debut",
+"sev": "max",
+"k": [
+[
+"< 6 timer",
+"CT udelukker den næsten"
+],
+[
+"< 160 mmHg",
+"systolisk før aflukning"
+],
+[
+"60 mg / 4 timer",
+"nimodipin i 21 dage"
+]
+],
+"ask": [
+"CT uden kontrast nu",
+"Negativ CT og over 6 timer: lumbalpunktur eller CT-angiografi",
+"CT-angiografi ved påvist blod",
+"EKG, troponin, natrium, koagulation"
+],
+"pearl": "Reblødning i de første 24 timer er det, der slår ihjel: afluk aneurismet tidligt.",
+"steps": [
+{
+"h": "Luftvej og gradering",
+"d": [],
+"n": "GCS, pupiller, Hunt-Hess. Hovedgærde 30°, roligt rum."
+},
+{
+"h": "Smerter og opkastning",
+"d": [
+"Paracetamol · 1 g i.v.",
+"Fentanyl · 25-50 mcg i.v.",
+"Ondansetron · 4 mg i.v."
+],
+"n": "Paracetamol over 15 min. Fentanyl og ondansetron langsomt, over 2 min eller mere."
+},
+{
+"h": "Systolisk over 160?",
+"d": [
+"Labetalol · 10-20 mg i.v.",
+"Nicardipin · 5 mg/h i.v."
+],
+"n": "Vælg ét. Labetalol over 1-2 min. Undgå udsving og hypotension: MAP over 65 mmHg."
+},
+{
+"h": "Forebyg sen iskæmi",
+"d": [
+"Nimodipin · 60 mg p.o. hver 4. time"
+],
+"n": "I 21 dage. Ved BT-fald: 30 mg hver 2. time. I sonde ved synkebesvær."
+},
+{
+"h": "I AK-behandling?",
+"d": [],
+"n": "Revertér straks, som ved intracerebral blødning."
+}
+],
+"warn": [
+"Nimodipinkapsler givet i.v.: dødeligt, kun p.o. eller i sonde",
+"At stoppe ved en negativ CT taget efter 6 timer",
+"At kalde det migræne, fordi smerten bedredes",
+"Væskerestriktion ved lavt natrium: det giver iskæmi"
+],
+"call": [
+"Ethvert subaraknoidalt blod → neurokirurg og endovaskulært center",
+"Døsighed eller hydrocephalus → eksternt ventrikeldræn nu"
+],
+"out": [
+"Aneurismebehandling planlagt inden for 24 timer",
+"Neurologisk kontrol hver time",
+"Natrium to gange dagligt",
+"BT under 160 og ingen hypotension"
+],
+"kw": [
+"SAH",
+"tordenskraldshovedpine",
+"nakkestivhed",
+"aneurisme",
+"værste hovedpine",
+"synkope"
+],
+"ref": "AHA/ASA aneurysmal SAH 2023"
+},
+{
+"id": "106",
+"sp": "neuro",
+"t": "Status epilepticus",
+"s": "Kramper ≥ 5 min, eller ingen opvågning mellem anfald",
+"sev": "max",
+"k": [
+[
+"5 min",
+"start behandling"
+],
+[
+"20 min",
+"andetvalg i gang"
+],
+[
+"40 min",
+"anæstesi og intubation"
+]
+],
+"ask": [
+"Blodsukker i det første minut",
+"Natrium, calcium, magnesium, blodgas",
+"Lægemiddelkoncentrationer, graviditetstest",
+"CT, når kramperne er ophørt"
+],
+"pearl": "Den hyppigste fejl: for lille første dosis.",
+"steps": [
+{
+"h": "0-5 min: ABC og blodsukker",
+"d": [
+"Glukose · 25 g i.v."
+],
+"n": "Kun ved under 60 mg/dl (3,3 mmol/l): 50 ml af 50 %. Alkohol eller underernæring: thiamin 100 mg i.v."
+},
+{
+"h": "Gravid over 20 uger eller postpartum: magnesium først",
+"d": [
+"Magnesiumsulfat · 4 g i.v."
+],
+"n": "I 100 ml over 15-20 min, derefter 1 g/h."
+},
+{
+"h": "5-20 min: førstevalg, vælg ét",
+"d": [
+"Midazolam · 10 mg i.m.",
+"Lorazepam · 0,1 mg/kg i.v., maks. 4 mg",
+"Diazepam · 0,15-0,2 mg/kg i.v., maks. 10 mg"
+],
+"n": "Midazolam ved manglende i.v.-adgang (over 40 kg, én gang). I.v. over 2-5 min, gentag én gang efter 5 min."
+},
+{
+"h": "20-40 min: andetvalg, vælg ét",
+"d": [
+"Levetiracetam · 60 mg/kg i.v., maks. 4500 mg",
+"Valproat · 40 mg/kg i.v., maks. 3000 mg",
+"Phenytoin · 20 mg/kg i.v., maks. 2000 mg"
+],
+"n": "De to første: 100 ml NaCl, 10-15 min. Phenytoin: kun NaCl, maks. 50 mg/min (25 ved ældre eller hjertesygdom), EKG- og BT-monitorering."
+},
+{
+"h": "Over 40 min: tredjevalg, intubér",
+"d": [
+"Midazolam · 0,2 mg/kg i.v.",
+"Propofol · 1-2 mg/kg i.v."
+],
+"n": "Derefter midazolam 0,05-2 mg/kg/h eller propofol 1-4 mg/kg/h, med EEG."
+}
+],
+"warn": [
+"At dele benzodiazepinet op i 1-2 mg",
+"Valproat ved graviditet eller leversygdom",
+"Phenytoin mod toksiske kramper",
+"At overse non-konvulsiv status"
+],
+"call": [
+"Ingen respons på andetvalg → intensiv",
+"Vågner ikke på 30-60 min → akut EEG"
+],
+"out": [
+"Årsag fundet",
+"Andetvalgsmiddel givet, også selv om kramperne er ophørt",
+"Sikker luftvej"
+],
+"kw": [
+"kramper",
+"krampeanfald",
+"epilepsi",
+"anfald",
+"postiktal",
+"status"
+],
+"ref": "AES 2016, ESETT 2019, Neurocritical Care Society 2012"
+},
+{
+"id": "107",
+"sp": "neuro",
+"t": "Første krampeanfald, allerede restitueret",
+"s": "Første krampeanfald, normal undersøgelse, tilbage til habitualtilstand",
+"sev": "mod",
+"k": [
+[
+"Glukose",
+"og natrium først"
+],
+[
+"CT",
+"før udskrivelse hos voksne"
+],
+[
+"Ingen medicin",
+"ved normal undersøgelse og normale prøver"
+]
+],
+"ask": [
+"Vidneberetning: hvad de så, hvor længe, hvordan opvågningen var",
+"Bedside blodsukker, natrium, calcium",
+"Graviditetstest og EKG",
+"CT uden kontrast",
+"Alkohol, tramadol, bupropion, abstinenser"
+],
+"pearl": "Et enkelt uprovokeret anfald er ikke epilepsi og kræver normalt ingen behandling i akutmodtagelsen.",
+"steps": [
+{
+"h": "Var det virkelig kramper?",
+"d": [],
+"n": "Lateralt tungebid og konfusion bagefter: kramper. Bleghed, hurtig restitution: synkope. Tjek QT."
+},
+{
+"h": "Korrigér den udløsende årsag",
+"d": [
+"Glukose · 25 g i.v."
+],
+"n": "Ved under 60 mg/dl (3,3 mmol/l). Natrium under 120 med kramper: se hyponatriæmikortet."
+},
+{
+"h": "Alkoholrelateret",
+"d": [
+"Lorazepam · 2 mg i.v."
+],
+"n": "Langsomt over 2 min. Mindsker recidiv. Tillæg thiamin 100 mg i.v."
+},
+{
+"h": "Læsion på CT eller tidligere anfald?",
+"d": [
+"Levetiracetam · 500 mg p.o. hver 12. time"
+],
+"n": "Start efter konference med neurolog. Halvér ved kreatininclearance under 30 ml/min."
+},
+{
+"h": "Kramper igen",
+"d": [
+"Lorazepam · 4 mg i.v."
+],
+"n": "Over 2 min. Følg statuskortet, hvis det varer ≥ 5 min."
+}
+],
+"warn": [
+"At kalde synkope med ryk for epilepsi",
+"At udskrive uden EKG eller graviditetstest",
+"At udskrive ved feber, hovedpine, hiv eller antikoagulantia uden relevant billeddiagnostik eller lumbalpunktur",
+"At glemme posterior skulderluksation"
+],
+"call": [
+"Fokale udfald, feber, andet anfald eller manglende fuld restitution → indlæg",
+"Læsion på CT → neurolog eller neurokirurg"
+],
+"out": [
+"Normal undersøgelse og habituel bevidsthed",
+"Ingen bilkørsel, højder eller svømning alene før kontrol",
+"Ambulant EEG og MR",
+"Udskrives ledsaget"
+],
+"kw": [
+"første krampeanfald",
+"krampeanfald",
+"tungebid",
+"epilepsi",
+"bevidsthedstab"
+],
+"ref": "ACEP seizure policy 2024, AAN/AES first seizure 2015"
+},
+{
+"id": "108",
+"sp": "neuro",
+"t": "Migræneanfald",
+"s": "Kendt mønster, normal neurologisk undersøgelse",
+"sev": "mod",
+"k": [
+[
+"10 mg i.v.",
+"prochlorperazin"
+],
+[
+"15 min",
+"infusionstid: mindre akatisi"
+],
+[
+"0 opioider",
+"de gør det værre"
+]
+],
+"ask": [
+"Er det den vanlige migræne? Ellers kortet for røde flag",
+"Fuld neurologisk undersøgelse, nakke og temperatur",
+"Graviditetstest",
+"Triptaner eller ergotaminer de seneste 24 timer"
+],
+"pearl": "Det kvalmestillende behandler smerten, ikke kun opkastningen.",
+"steps": [
+{
+"h": "Førstevalg, vælg ét",
+"d": [
+"Prochlorperazin · 10 mg i.v.",
+"Metoclopramid · 10 mg i.v."
+],
+"n": "I 50-100 ml NaCl over 15 min. Rastløshed: diphenhydramin 25 mg i.v. over 2 min."
+},
+{
+"h": "Tillæg et antiinflammatorisk middel",
+"d": [
+"Ketorolac · 15-30 mg i.v."
+],
+"n": "Over 1-2 min. Ikke ved nyresygdom, ulcus, AK-behandling eller graviditet."
+},
+{
+"h": "Ingen karsygdom og ingen triptan i 24 timer",
+"d": [
+"Sumatriptan · 6 mg s.c."
+],
+"n": "Kan gentages én gang efter 1 time, maks. 12 mg på 24 timer."
+},
+{
+"h": "Ingen bedring, eller førstevalg hvis oplært",
+"d": [
+"Occipitalisblokade: bupivacain 0,5 % · 2-3 ml pr. side"
+],
+"n": "N. occipitalis major, aspirér først."
+},
+{
+"h": "Sænk risikoen for recidiv",
+"d": [
+"Dexamethason · 10 mg i.v."
+],
+"n": "Enkeltdosis, over 2-5 min."
+}
+],
+"warn": [
+"Morfin, hydromorfon eller tramadol: mindre lindring og flere genhenvendelser",
+"Triptaner ved koronarsygdom, apopleksi eller ukontrolleret hypertension",
+"Triptan inden for 24 timer efter ergotamin",
+"At kalde enhver hovedpine, der bedres, migræne"
+],
+"call": [
+"Nye udfald, feber eller anderledes end vanligt → kortet for hovedpine med røde flag",
+"Over 72 timer eller ingen respons → neurolog"
+],
+"out": [
+"Smerter lindret og tåler væske",
+"Normal undersøgelse gentaget",
+"Anfaldsmedicin ≤ 2 dage om ugen",
+"Ved, hvornår patienten skal komme igen"
+],
+"kw": [
+"hovedpine",
+"lysskyhed",
+"aura",
+"opkastning",
+"halvsidig hovedpine"
+],
+"ref": "American Headache Society ED guideline 2025"
+},
+{
+"id": "109",
+"sp": "neuro",
+"t": "Tordenskraldshovedpine og røde flag",
+"s": "Maksimal smerte inden for 1 min, eller ethvert rødt flag",
+"sev": "high",
+"k": [
+[
+"< 1 min",
+"til maksimal smerte"
+],
+[
+"> 50 år",
+"ny hovedpine: tænk arteritis temporalis"
+],
+[
+"Normal CT",
+"afslutter ikke sagen"
+]
+],
+"ask": [
+"CT uden kontrast nu",
+"CT-angiografi af hoved og hals, venøs fase",
+"Lumbalpunktur ved negativ CT og over 6 timer",
+"SR og CRP ved alder over 50",
+"Kuliltehæmoglobin, hvis flere er syge"
+],
+"pearl": "Dissektion, venetrombose og vasokonstriktion har også normal CT.",
+"steps": [
+{
+"h": "Gennemgå de røde flag",
+"d": [],
+"n": "Feber, udfald, papilødem, cancer, hiv, graviditet eller postpartum, antikoagulantia, anstrengelse."
+},
+{
+"h": "Feber eller nakkestivhed: vent ikke",
+"d": [
+"Dexamethason · 10 mg i.v.",
+"Ceftriaxon · 2 g i.v.",
+"Vancomycin · 25-30 mg/kg i.v."
+],
+"n": "Dexamethason først eller samtidig. Ceftriaxon over 30 min, vancomycin med 15 mg/min eller langsommere. Over 50 eller immunsupprimeret: ampicillin 2 g i.v."
+},
+{
+"h": "Over 50 med kæbesmerter eller synstab",
+"d": [
+"Methylprednisolon · 1 g i.v.",
+"Prednison · 60 mg p.o."
+],
+"n": "Synstab: i.v. i 250 ml over ≥ 1 time, dagligt i 3 dage. Ellers p.o."
+},
+{
+"h": "Bekræftet venetrombose",
+"d": [
+"Enoxaparin · 1 mg/kg s.c. hver 12. time"
+],
+"n": "Også ved hæmoragisk infarkt. Hver 24. time ved clearance under 30 ml/min."
+},
+{
+"h": "Smerter",
+"d": [
+"Paracetamol · 1 g i.v."
+],
+"n": "Over 15 min. Ingen triptaner, før vasokonstriktion er udelukket."
+}
+],
+"warn": [
+"At udskrive, fordi analgetika virkede",
+"At vente på biopsi, før der gives steroid",
+"At overse akut glaukom: se på øjet",
+"At kalde hovedpine postpartum for spændingshovedpine"
+],
+"call": [
+"Blod, dissektion eller trombose → neurokirurg eller apopleksiteam",
+"Synstab → øjenlæge nu"
+],
+"out": [
+"Årsag fundet eller udelukket",
+"Øjenbaggrund og synsfelt",
+"Klar information om genhenvendelse"
+],
+"kw": [
+"pludselig hovedpine",
+"værste hovedpine",
+"arteritis temporalis",
+"dissektion",
+"venetrombose",
+"RCVS"
+],
+"ref": "ACEP headache policy 2019, ACR/VF GCA 2021, IDSA meningitis 2004"
+},
+{
+"id": "110",
+"sp": "neuro",
+"t": "Akut svimmelhed",
+"s": "Er det øret eller cerebellum?",
+"sev": "mod",
+"k": [
+[
+"HINTS",
+"kun ved aktuel nystagmus"
+],
+[
+"< 1 min",
+"positionel: Dix-Hallpike"
+],
+[
+"Kan ikke gå",
+"tænk apopleksi"
+]
+],
+"ask": [
+"Konstant eller i anfald? Hvad udløser det?",
+"Gang: kan patienten sidde og gå alene?",
+"Konstant med nystagmus: HINTS",
+"Anfald ved stillingsskift: Dix-Hallpike",
+"Blodsukker og EKG"
+],
+"pearl": "Ved konstant svimmelhed er en normal head impulse-test det dårlige tegn.",
+"steps": [
+{
+"h": "Centrale tegn?",
+"d": [],
+"n": "Normal head impulse, retningsskiftende nystagmus, vertikal skew, ny døvhed, udfald eller kan ikke gå: behandl som apopleksi."
+},
+{
+"h": "Positionel, bageste buegang",
+"d": [],
+"n": "Epleys manøvre på den syge side. Gentag ved fortsatte symptomer. Ingen medicin nødvendig."
+},
+{
+"h": "Opkastning og kvalme",
+"d": [
+"Ondansetron · 4 mg i.v.",
+"Metoclopramid · 10 mg i.v."
+],
+"n": "Vælg ét. Ondansetron over 2-5 min. Metoclopramid over 15 min."
+},
+{
+"h": "Konstant svimmelhed, kortvarig lindring",
+"d": [
+"Dimenhydrinat · 50 mg i.v. eller i.m.",
+"Diazepam · 5 mg p.o."
+],
+"n": "I.v. i 10 ml NaCl over 2 min. Højst 2-3 dage: det forsinker kompensationen."
+},
+{
+"h": "Vestibularisneuritis inden for 72 timer",
+"d": [
+"Prednison · 60 mg p.o. dagligt"
+],
+"n": "5 dage, derefter aftrapning over 5. Svag evidens: beslut sammen med patienten."
+}
+],
+"warn": [
+"CT uden kontrast for at udelukke apopleksi i fossa posterior: den overser de fleste",
+"HINTS hos en patient uden aktuel svimmelhed eller nystagmus",
+"Ugelang behandling med sedativa",
+"At udskrive en, der ikke kan gå"
+],
+"call": [
+"Ethvert centralt tegn → MR med diffusion og angiografi, neurolog",
+"Pludselig døvhed → apopleksi først, derefter ØNH"
+],
+"out": [
+"Går uden hjælp",
+"Tåler væske",
+"HINTS eller Dix-Hallpike noteret",
+"Ingen bilkørsel ved symptomer"
+],
+"kw": [
+"svimmelhed",
+"BPPV",
+"vestibularisneuritis",
+"nystagmus",
+"cerebellar apopleksi",
+"opkastning"
+],
+"ref": "SAEM GRACE-3 2023"
+},
+{
+"id": "111",
+"sp": "neuro",
+"t": "Guillain-Barrés syndrom",
+"s": "Opadstigende kraftnedsættelse med svage eller ophævede reflekser",
+"sev": "high",
+"k": [
+[
+"< 20 ml/kg",
+"vitalkapacitet: intubér"
+],
+[
+"0,4 g/kg",
+"IVIG dagligt i 5 dage"
+],
+[
+"4 uger",
+"maksimal kraftnedsættelse"
+]
+],
+"ask": [
+"Vitalkapacitet og inspiratorisk tryk nu, derefter hver 4.-6. time",
+"Reflekser, nakkefleksion, synkefunktion, gang",
+"Kalium, magnesium, fosfat, CK",
+"Lumbalpunktur: højt protein, få celler",
+"EKG og kontinuerlig monitorering"
+],
+"pearl": "Normal iltmætning er falsk tryghed: den falder til sidst.",
+"steps": [
+{
+"h": "Kan patienten trække vejret?",
+"d": [],
+"n": "Vitalkapacitet under 20 ml/kg, inspiratorisk tryk svagere end -30 cmH2O, eksspiratorisk under 40, eller fald på 30 %: elektiv intubation."
+},
+{
+"h": "Intubation",
+"d": [
+"Rocuronium · 1,2 mg/kg i.v.",
+"Ketamin · 1 mg/kg i.v."
+],
+"n": "Vær klar på store BT-udsving: sænk ketamindosis hvis ustabil."
+},
+{
+"h": "Kan ikke gå alene, første 2 uger",
+"d": [
+"Immunglobulin · 0,4 g/kg/døgn i.v."
+],
+"n": "I 5 dage, langsom start. Plasmaferese (4-5 behandlinger, op til 4 uger) er ligeværdig."
+},
+{
+"h": "Forebyg og lindre",
+"d": [
+"Enoxaparin · 40 mg s.c. dagligt",
+"Gabapentin · 300 mg p.o. hver 8. time"
+],
+"n": "Neuropatiske smerter er almindelige. Justér begge ved nyresvigt."
+},
+{
+"h": "Ustabilt BT eller ustabil rytme",
+"d": [],
+"n": "Små doser af korttidsvirkende midler. Bradykardi ved sugning: atropin 0,5-1 mg i.v."
+}
+],
+"warn": [
+"Suxamethonium: dødelig hyperkaliæmi",
+"Kortikosteroid: hjælper ikke",
+"At vente på lumbalpunkturen: protein kan være normalt den første uge",
+"At kombinere plasmaferese og derefter IVIG"
+],
+"call": [
+"Faldende vitalkapacitet, facial- eller synkeparese, dysautonomi → intensiv",
+"Enhver mistanke → neurolog og indlæggelse"
+],
+"out": [
+"Vitalkapacitet noteret hver 4.-6. time",
+"Synkefunktion vurderet",
+"Kontinuerligt EKG og BT",
+"Sensorisk niveau eller sfinkterpåvirkning → MR af columna"
+],
+"kw": [
+"opadstigende lammelse",
+"arefleksi",
+"kraftnedsættelse",
+"snurren",
+"postinfektiøs"
+],
+"ref": "EAN/PNS 2023"
+},
+{
+"id": "112",
+"sp": "neuro",
+"t": "Myasten krise",
+"s": "Myastenia gravis med respirations- eller synkesvigt",
+"sev": "max",
+"k": [
+[
+"< 20 ml/kg",
+"vitalkapacitet: intensiv"
+],
+[
+"< 15 ml/kg",
+"intubér"
+],
+[
+"2 g/kg",
+"IVIG i alt, over 2-5 dage"
+]
+],
+"ask": [
+"Vitalkapacitet og inspiratorisk tryk hver 2.-4. time",
+"Nakkefleksion, tæl til 20 på ét åndedrag, synkefunktion",
+"Blodgas: stigende CO2 er et sent tegn",
+"Udløser: infektion, nyt lægemiddel, operation",
+"Røntgen af thorax"
+],
+"pearl": "Patienten ser rolig ud, fordi ansigtsmusklerne ikke kan udtrykke nød.",
+"steps": [
+{
+"h": "Støt respirationen tidligt",
+"d": [],
+"n": "Sæt op, sug, NIV før CO2 overstiger 45 mmHg, hvis sekret er under kontrol. Intubér elektivt."
+},
+{
+"h": "Intubation",
+"d": [
+"Rocuronium · 0,6 mg/kg i.v.",
+"Ketamin · 1-2 mg/kg i.v."
+],
+"n": "Rocuronium i halv sædvanlig dosis: meget følsom og langvarig virkning. Revertering: sugammadex 2-4 mg/kg i.v."
+},
+{
+"h": "Pausér pyridostigmin",
+"d": [],
+"n": "Under intubation eller ved meget sekret. Genoptag ved bedring."
+},
+{
+"h": "Hurtig immunterapi, vælg ét",
+"d": [
+"Plasmaferese · 5 behandlinger",
+"Immunglobulin · 0,4 g/kg/døgn i.v., 5 dage"
+],
+"n": "Plasmaferese virker hurtigst. Langsom starthastighed for IVIG."
+},
+{
+"h": "Behandl infektionen",
+"d": [
+"Ceftriaxon · 2 g i.v. dagligt"
+],
+"n": "I 100 ml over 30 min. Vælg midler, der ikke blokerer den neuromuskulære endeplade."
+}
+],
+"warn": [
+"Fluorquinoloner, makrolider, aminoglykosider, magnesium i.v., betablokkere: respirationssvigt",
+"Højdosis steroid uden sikret luftvej",
+"At stole på SpO2 eller blodgas",
+"Suxamethonium i normal dosis: uforudsigelig respons"
+],
+"call": [
+"Vitalkapacitet under 20 ml/kg eller dårlig synkefunktion → intensiv",
+"Alle kriser → neurolog til plasmaferese eller IVIG"
+],
+"out": [
+"Tendens i vitalkapacitet",
+"Nye lægemidler gennemgået ét for ét",
+"Udløsende årsag behandlet",
+"Fastende ved dårlig synkefunktion"
+],
+"kw": [
+"ptose",
+"dobbeltsyn",
+"dysfagi",
+"myasthenia gravis",
+"respirationsinsufficiens"
+],
+"ref": "MGFA international consensus 2016 and 2020"
+},
+{
+"id": "113",
+"sp": "neuro",
+"t": "Akut medullær kompression",
+"s": "Svage ben, sensorisk niveau, retention eller ridebukseanæstesi",
+"sev": "max",
+"k": [
+[
+"16 mg",
+"dexamethason ved metastaser"
+],
+[
+"> 200 ml",
+"residualurin: mistænk cauda equina"
+],
+[
+"Hele columna",
+"MR, ikke kun det smertefulde niveau"
+]
+],
+"ask": [
+"Akut MR af hele columna",
+"Residualurin, perineal sensibilitet, sfinktertonus",
+"Præcist tidspunkt for krafttab i benene",
+"CRP, bloddyrkning ved feber, INR",
+"Cancer, injektionsmisbrug, antikoagulantia"
+],
+"pearl": "Den, der går ind til operationen, går ud igen. Den, der ankommer lam, genvinder sjældent funktionen.",
+"steps": [
+{
+"h": "Beskyt columna",
+"d": [],
+"n": "Fladt leje i neutral stilling ved instabilitet eller traume. Kateter ved retention."
+},
+{
+"h": "Metastase med udfald",
+"d": [
+"Dexamethason · 16 mg p.o. eller i.v."
+],
+"n": "I.v. over 5 min. Derefter 16 mg dagligt fordelt på 1-2 doser til operation eller strålebehandling."
+},
+{
+"h": "Epidural absces: dyrkning, derefter antibiotika",
+"d": [
+"Vancomycin · 25-30 mg/kg i.v.",
+"Ceftriaxon · 2 g i.v. hver 12. time"
+],
+"n": "Vancomycin med 15 mg/min eller langsommere. Ceftriaxon over 30 min. Ingen forsinkelse ved udfald eller sepsis."
+},
+{
+"h": "Epiduralt hæmatom",
+"d": [],
+"n": "Revertér antikoagulation straks, og operér."
+},
+{
+"h": "Smerter",
+"d": [
+"Morfin · 2-5 mg i.v.",
+"Paracetamol · 1 g i.v."
+],
+"n": "Morfin hver 5.-10. min til effekt. Paracetamol over 15 min."
+}
+],
+"warn": [
+"At vente på inkontinens: det er et sent tegn",
+"MR kun af columna lumbalis ved svage ben",
+"Rutinemæssig højdosis methylprednisolon ved traume",
+"Steroid før biopsi, hvis lymfom er sandsynligt og der ingen udfald er"
+],
+"call": [
+"Bekræftet kompression → rygkirurg nu",
+"Metastatisk → onkolog og strålebehandling samme dag"
+],
+"out": [
+"Kraft, niveau og sfinktere noteret med tidspunkt",
+"Blæren tømt",
+"MR udført eller overflytning accepteret"
+],
+"kw": [
+"cauda equina",
+"paraparese",
+"urinretention",
+"rygsmerter",
+"epidural absces",
+"metastase"
+],
+"ref": "NICE NG234 2023, IDSA vertebral osteomyelitis 2015"
+},
+{
+"id": "114",
+"sp": "neuro",
+"t": "Forhøjet intrakranielt tryk og inkarceration",
+"s": "Faldende bevidsthed, dilateret pupil, strækkekramper",
+"sev": "max",
+"k": [
+[
+"Hovedgærde 30°",
+"hals lige, første trin"
+],
+[
+"0,5-1 g/kg",
+"mannitol"
+],
+[
+"PaCO2 30-35",
+"kun som bro"
+]
+],
+"ask": [
+"GCS og pupiller hver 15. min",
+"CT, så snart luftvejen er sikker",
+"Natrium, osmolalitet, glukose, blodgas",
+"Koagulation og antikoagulantia"
+],
+"pearl": "Bradykardi med hypertension og uregelmæssig respiration: inkarcerationen er i gang.",
+"steps": [
+{
+"h": "Simple tiltag",
+"d": [],
+"n": "Hovedgærde 30°, hals i midtlinjen, løsn krave og tubebånd. SpO2 ≥ 94 %, systolisk ≥ 110 mmHg."
+},
+{
+"h": "Luftvej, GCS ≤ 8",
+"d": [
+"Propofol · 1-2 mg/kg i.v.",
+"Rocuronium · 1,2 mg/kg i.v."
+],
+"n": "Ved lavt BT: ketamin 1-2 mg/kg i.v. i stedet for propofol. Undgå hypotension."
+},
+{
+"h": "Osmotisk behandling, vælg ét",
+"d": [
+"Mannitol 20 % · 0,5-1 g/kg i.v.",
+"NaCl 3 % · 250 ml i.v.",
+"NaCl 23,4 % · 30 ml i.v."
+],
+"n": "Over 10-20 min. 23,4 % kun i CVK. Ved hypotension: brug hypertont saltvand."
+},
+{
+"h": "Pupil fortsat dilateret",
+"d": [],
+"n": "Hyperventilér til PaCO2 30-35 mmHg kun på vej til operation."
+},
+{
+"h": "Tumorødem",
+"d": [
+"Dexamethason · 10 mg i.v."
+],
+"n": "Derefter 4 mg hver 6. time. Ikke ved apopleksi, blødning eller traume."
+}
+],
+"warn": [
+"Lumbalpunktur før CT",
+"Hypotone væsker eller glukosevæsker",
+"Langvarig hyperventilation: det giver iskæmi",
+"Nitroprussid, eller at sænke BT ved Cushing-refleks"
+],
+"call": [
+"Ethvert tegn på inkarceration → neurokirurg nu, også før CT-svaret",
+"Hydrocephalus → ventrikeldræn"
+],
+"out": [
+"Pupiller tjekket efter hver dosis",
+"Natrium under 155-160 mEq/l",
+"MAP ≥ 80 mmHg",
+"Diurese på kateter efter mannitol"
+],
+"kw": [
+"inkarceration",
+"anisokori",
+"Cushing-refleks",
+"forhøjet intrakranielt tryk",
+"koma"
+],
+"ref": "Neurocritical Care Society ENLS, Brain Trauma Foundation 2016"
+},
+{
+"id": "115",
+"sp": "neuro",
+"t": "Koma af ukendt årsag",
+"s": "GCS ≤ 8 uden klar årsag",
+"sev": "max",
+"k": [
+[
+"Glukose",
+"i det første minut"
+],
+[
+"Pupiller",
+"strukturel eller toksisk?"
+],
+[
+"Basilaris",
+"den apopleksi, der overses"
+]
+],
+"ask": [
+"Bedside blodsukker",
+"Pupiller, øjenstilling, respons på hver side",
+"Blodgas med CO og laktat, natrium, calcium, ammoniak",
+"EKG: QRS og QT",
+"CT plus CT-angiografi"
+],
+"pearl": "Normal CT: a. basilaris, non-konvulsive kramper, forgiftning, infektion.",
+"steps": [
+{
+"h": "ABC og hals",
+"d": [],
+"n": "Ilt, temperatur, halskrave ved muligt traume."
+},
+{
+"h": "Det, der kan reverteres nu",
+"d": [
+"Glukose · 25 g i.v.",
+"Naloxon · 0,04-0,4 mg i.v.",
+"Thiamin · 200 mg i.v."
+],
+"n": "Glukose ved under 60 mg/dl (3,3 mmol/l). Naloxon hver 2.-3. min ved langsom respiration. Thiamin i 100 ml over 30 min."
+},
+{
+"h": "Beskytter ikke luftvejen",
+"d": [
+"Ketamin · 1-2 mg/kg i.v.",
+"Rocuronium · 1,2 mg/kg i.v."
+],
+"n": "Notér neurologisk status, før patienten relakseres."
+},
+{
+"h": "Feber eller ingen forklaring",
+"d": [
+"Ceftriaxon · 2 g i.v.",
+"Vancomycin · 25-30 mg/kg i.v.",
+"Aciclovir · 10 mg/kg i.v."
+],
+"n": "Dexamethason 10 mg i.v. først. Ceftriaxon over 30 min, aciclovir over 1 time, vancomycin med 15 mg/min eller langsommere. Over 50: tillæg ampicillin 2 g i.v."
+},
+{
+"h": "Øjendeviation eller diskrete trækninger",
+"d": [
+"Lorazepam · 4 mg i.v."
+],
+"n": "Over 2 min. Behandl som status, og bestil EEG."
+}
+],
+"warn": [
+"Flumazenil som test: kramper",
+"At give alkohol skylden uden CT eller blodsukker",
+"CT med usikret luftvej",
+"Ingen CT-angiografi ved hjernestammetegn"
+],
+"call": [
+"Basilarisokklusion → trombektomicenter",
+"Rumopfyldende proces eller inkarceration → neurokirurg",
+"Ingen årsag fundet → intensiv, lumbalpunktur, EEG"
+],
+"out": [
+"GCS og pupiller hver 15. min",
+"Anamnese: medicin, sidst set rask",
+"Årsag eller plan noteret"
+],
+"kw": [
+"bevidstløs",
+"reagerer ikke",
+"lav GCS",
+"stupor",
+"overdosis"
+],
+"ref": "Neurocritical Care Society ENLS coma, IDSA meningitis 2004"
+},
+{
+"id": "116",
+"sp": "neuro",
+"t": "Bells parese",
+"s": "Hele ansigtshalvdelen, også panden",
+"sev": "mod",
+"k": [
+[
+"Panden",
+"påvirket: perifer"
+],
+[
+"72 timer",
+"til start af steroid"
+],
+[
+"Øjet",
+"er det, man mister"
+]
+],
+"ask": [
+"Kan patienten rynke panden og lukke øjet?",
+"Resten af den neurologiske undersøgelse, inkl. gang",
+"Se efter vesikler i øret og ganen",
+"Blodsukker ved diabetes",
+"Debut: over timer, ikke måneder"
+],
+"pearl": "Hvis panden er skånet, er det apopleksi, indtil andet er bevist.",
+"steps": [
+{
+"h": "Bekræft, at den er perifer og isoleret",
+"d": [],
+"n": "Kraftnedsættelse i ekstremiteter, dobbeltsyn, svimmelhed eller dysartri: apopleksiprotokol."
+},
+{
+"h": "Steroid inden for 72 timer",
+"d": [
+"Prednison · 60 mg p.o. dagligt"
+],
+"n": "5 dage, reducér derefter 10 mg dagligt (10 dage i alt). Alternativ: prednisolon 50 mg p.o. dagligt i 10 dage."
+},
+{
+"h": "Svær eller komplet parese: tillæg antiviral behandling",
+"d": [
+"Valaciclovir · 1 g p.o. hver 8. time"
+],
+"n": "7 dage. Aldrig alene. Justér ved nyresvigt."
+},
+{
+"h": "Vesikler eller stærke øresmerter (Ramsay Hunt)",
+"d": [
+"Valaciclovir · 1 g p.o. hver 8. time",
+"Prednison · 60 mg p.o. dagligt"
+],
+"n": "7-10 dage, ØNH-tilsyn."
+},
+{
+"h": "Beskyt øjet",
+"d": [],
+"n": "Kunstig tårevæske hver 1.-2. time om dagen, salve og tape om natten, briller udendørs."
+}
+],
+"warn": [
+"At glemme øjenbeskyttelse: hornhindesår",
+"Antiviral behandling uden steroid",
+"At undlade blodsukkermåling hos diabetikere i steroidbehandling",
+"At kalde en langsomt progredierende eller bilateral lammelse for Bells parese"
+],
+"call": [
+"Rødt eller smertende øje → øjenlæge inden for 24 timer",
+"Bilateral, recidiverende eller med andre nerver → neurolog"
+],
+"out": [
+"Øvrig undersøgelse normal",
+"Øjeninstruktion givet og forstået",
+"Kontrol om 1-2 uger",
+"Ingen bedring efter 3 måneder → specialist"
+],
+"kw": [
+"facialisparese",
+"skæv mund",
+"kan ikke lukke øjet",
+"Ramsay Hunt",
+"skæv mund"
+],
+"ref": "AAO-HNS Bell's palsy 2013, AAN 2012"
+},
+{
+"id": "117",
+"sp": "psiq",
+"t": "Den agiterede patient",
+"s": "Fare for sig selv eller andre, falder ikke til ro med ord",
+"sev": "high",
+"k": [
+[
+"5 min",
+"prøv samtale først"
+],
+[
+"Glukose",
+"og SpO2: altid"
+],
+[
+"15 min",
+"revurdér efter hver dosis"
+]
+],
+"ask": [
+"Blodsukker, SpO2, temperatur, puls hurtigst muligt",
+"Somatisk? Feber, desorientering, abnorme værdier, over 45 uden forhistorie",
+"Alkohol, stimulantia, abstinenser",
+"EKG, når patienten er rolig: QTc"
+],
+"pearl": "Ingen psykiatrisk anamnese: somatisk, indtil andet er bevist.",
+"steps": [
+{
+"h": "Deeskalér",
+"d": [],
+"n": "Én person taler, to armslængders afstand, fri udgang, tilbyd valg. Vagter ude af syne."
+},
+{
+"h": "Accepterer medicin p.o.",
+"d": [
+"Lorazepam · 1-2 mg p.o.",
+"Olanzapin · 10 mg p.o."
+],
+"n": "Vælg ét. Lorazepam: abstinenser eller stimulantia. Olanzapin: psykose."
+},
+{
+"h": "Afviser: intramuskulært, vælg ét",
+"d": [
+"Droperidol · 5 mg i.m. + midazolam · 5 mg i.m.",
+"Haloperidol · 5 mg i.m. + midazolam · 5 mg i.m.",
+"Olanzapin · 10 mg i.m. alene"
+],
+"n": "Gentag én gang efter 15-20 min ved behov (olanzapin: efter 2 timer). Over 65 eller skrøbelig: halv dosis eller mindre."
+},
+{
+"h": "Umiddelbar livsfare",
+"d": [
+"Ketamin · 4 mg/kg i.m.",
+"Ketamin · 1 mg/kg i.v."
+],
+"n": "I.v. over 1-2 min. Kun hvis klar til at intubere."
+},
+{
+"h": "Efter enhver sedation",
+"d": [],
+"n": "Sideleje, SpO2 og kapnografi, BT hver 5.-15. min, fiksering af tidligt."
+}
+],
+"warn": [
+"Fiksering på maven eller tryk på brystet: det slår ihjel",
+"Olanzapin i.m. sammen med parenteralt benzodiazepin eller alkohol: hjerte- og respirationsstop",
+"Benzodiazepin til en beruset patient uden monitorering",
+"Aldrig at lede efter årsagen"
+],
+"call": [
+"Temperatur over 39 °C, rigiditet eller dyb sedation → intensiv",
+"Somatisk årsag udelukket → psykiater"
+],
+"out": [
+"Blodsukker, temperatur og EKG udført",
+"Tid og begrundelse for fiksering noteret",
+"Kontinuerlig monitorering under sedation"
+],
+"kw": [
+"aggressiv",
+"voldelig",
+"agitation",
+"ophidset",
+"fiksering",
+"sedation"
+],
+"ref": "ACEP severe agitation 2023, Project BETA 2012"
+},
+{
+"id": "118",
+"sp": "psiq",
+"t": "Delirium hos den ældre patient",
+"s": "Akut, fluktuerende konfusion med uopmærksomhed",
+"sev": "high",
+"k": [
+[
+"4AT ≥ 4",
+"sandsynligt delirium"
+],
+[
+"Timer-dage",
+"debut, og det fluktuerer"
+],
+[
+"Årsagen",
+"er behandlingen"
+]
+],
+"ask": [
+"Blodsukker, SpO2, temperatur, blære og rektum",
+"Medicinliste: antikolinergika, benzodiazepiner, opioider",
+"Natrium, calcium, kreatinin, hæmatologi, urin ved symptomer",
+"EKG, røntgen af thorax. CT ved fald, antikoagulantia eller udfald"
+],
+"pearl": "Den stille, søvnige patient har også delirium og har den dårligste prognose.",
+"steps": [
+{
+"h": "Find og behandl årsagen",
+"d": [],
+"n": "Infektion, retention, obstipation, smerter, hypoksi, infarkt, lægemidler, abstinenser."
+},
+{
+"h": "Behandl smerter først",
+"d": [
+"Paracetamol · 1 g p.o."
+],
+"n": "Hver 8. time, maks. 3 g/døgn. Under 50 kg: 15 mg/kg pr. dosis."
+},
+{
+"h": "Uden medicin",
+"d": [],
+"n": "Briller, høreapparat, pårørende, dagslys, gang, væske, fjern slanger og katetre."
+},
+{
+"h": "Kun ved fare eller svær lidelse",
+"d": [
+"Haloperidol · 0,5 mg p.o. eller i.m.",
+"Olanzapin · 2,5 mg p.o."
+],
+"n": "Vælg ét. Kan gentages efter 30-60 min. EKG først."
+},
+{
+"h": "Parkinson eller Lewy body-demens",
+"d": [
+"Quetiapin · 12,5-25 mg p.o."
+],
+"n": "Aldrig haloperidol."
+}
+],
+"warn": [
+"Haloperidol 5 mg til en ældre patient",
+"Benzodiazepiner, undtagen ved alkohol- eller sedativaabstinenser",
+"At behandle asymptomatisk bakteriuri som årsagen",
+"Fysisk fiksering eller kateter af bekvemmelighed"
+],
+"call": [
+"Sepsis, udfald eller faldende GCS → traume-/akutstue, CT",
+"Ukendt årsag → indlæg, geriatri eller intern medicin"
+],
+"out": [
+"Årsag noteret",
+"Blære tjekket og smerter behandlet",
+"QTc under 500 ms",
+"Pårørende informeret: det er ikke demens"
+],
+"kw": [
+"konfusion",
+"desorientering",
+"ældre",
+"aftenuro",
+"hypoaktiv",
+"agitation"
+],
+"ref": "NICE CG103, SIGN 157"
+},
+{
+"id": "119",
+"sp": "psiq",
+"t": "Akut psykose",
+"s": "Vrangforestillinger eller hallucinationer ved klar bevidsthed",
+"sev": "high",
+"k": [
+[
+"Organisk først",
+"ved første episode eller over 40"
+],
+[
+"Stemmer",
+"spørg: giver de ordrer?"
+],
+[
+"QTc",
+"før antipsykotikum"
+]
+],
+"ask": [
+"Værdier, temperatur, blodsukker",
+"Orientering og opmærksomhed: hvis påvirket, er det delirium",
+"Stoffer, steroid, dopaminerge midler, abstinenser",
+"Neurologisk undersøgelse. CT ved første episode med atypiske træk",
+"Graviditetstest, EKG, elektrolytter, TSH"
+],
+"pearl": "Synshallucinationer med fluktuerende opmærksomhed peger på somatisk årsag.",
+"steps": [
+{
+"h": "Sikkert rum",
+"d": [],
+"n": "Fjern genstande, to ansatte, korte sætninger, diskutér ikke vrangforestillingen."
+},
+{
+"h": "Accepterer behandling p.o., vælg ét",
+"d": [
+"Olanzapin · 10 mg p.o.",
+"Risperidon · 2 mg p.o."
+],
+"n": "Første episode: start med halv dosis. Lorazepam 1-2 mg p.o. ved svær angst."
+},
+{
+"h": "Afviser, og der er risiko",
+"d": [
+"Haloperidol · 5 mg i.m.",
+"Lorazepam · 2 mg i.m."
+],
+"n": "Begge sammen. Alternativ: olanzapin 10 mg i.m. alene. Revurdér efter 15-30 min."
+},
+{
+"h": "Mutistisk, rigid, fastholder stillinger: katatoni",
+"d": [
+"Lorazepam · 1-2 mg i.v."
+],
+"n": "Langsomt over 2 min. Bedring på 10-30 min støtter diagnosen. Stop antipsykotika."
+}
+],
+"warn": [
+"At kalde det psykiatrisk uden at have målt temperatur, blodsukker og opmærksomhed",
+"At overse autoimmun encefalitis: ung, kramper, abnorme bevægelser",
+"At udskrive uden at spørge til selvmord og ordrer om at skade",
+"Antipsykotikum ved katatoni: kan udløse malignt neuroleptikasyndrom"
+],
+"call": [
+"Fare for sig selv eller andre, eller første episode → psykiater før udskrivelse",
+"Feber, kramper eller fluktuerende bevidsthed → somatisk indlæggelse, lumbalpunktur"
+],
+"out": [
+"Selvmords- og voldsrisiko noteret",
+"EKG og blodsukker gennemgået",
+"Ansvarlig voksen til stede",
+"Undersøgt for dystoni efter haloperidol"
+],
+"kw": [
+"hallucinationer",
+"vrangforestillinger",
+"stemmer",
+"paranoia",
+"skizofreni",
+"mani"
+],
+"ref": "NICE CG178, ACEP adult psychiatric patient 2017"
+},
+{
+"id": "120",
+"sp": "psiq",
+"t": "Selvmordsrisiko",
+"s": "Forsøg, plan eller tanker om at dø",
+"sev": "high",
+"k": [
+[
+"Spørg direkte",
+"det planter ikke ideen"
+],
+[
+"Aldrig alene",
+"før vurdering"
+],
+[
+"Paracetamol",
+"måling ved enhver overdosis"
+]
+],
+"ask": [
+"Tanker, plan, midler, hensigt, tidligere forsøg",
+"Hvad er taget, hvor meget, hvornår",
+"Paracetamolkoncentration, EKG, blodsukker, graviditetstest",
+"Alkohol, psykose, hvem patienten bor med"
+],
+"pearl": "Metodens farlighed måler ikke hensigten: spørg, hvad patienten forventede ville ske.",
+"steps": [
+{
+"h": "Først kroppen",
+"d": [],
+"n": "Behandl overdosis, sår eller hængning. Se kortet om den forgiftede patient."
+},
+{
+"h": "Fast vagt",
+"d": [],
+"n": "Én person udpeget. Fjern medicin, bælter, knive og snore."
+},
+{
+"h": "Tal alene med patienten i ædru tilstand",
+"d": [],
+"n": "Brug et struktureret redskab (C-SSRS), tal derefter med de pårørende."
+},
+{
+"h": "Svær lidelse",
+"d": [
+"Lorazepam · 1 mg p.o."
+],
+"n": "Enkeltdosis. Ikke ved beruselse eller sedation."
+},
+{
+"h": "Hvis det er sikkert at tage hjem",
+"d": [],
+"n": "Skriftlig sikkerhedsplan, midler fjernet, ledsager, tid inden for 7 dage."
+}
+],
+"warn": [
+"At udskrive ud fra en skala eller en ikke-skade-aftale",
+"At vurdere, mens patienten stadig er beruset",
+"At udskrive med en hel pakke tricykliske, eller uden at spørge til skydevåben",
+"Opmærksomhedssøgende: ordet, der går forud for mange dødsfald"
+],
+"call": [
+"Plan med hensigt, voldelig metode, psykose eller ingen støtte → psykiater og indlæggelse",
+"Paracetamol, tricyklisk, calciumantagonist eller betablokker taget → toksikolog"
+],
+"out": [
+"Somatisk færdigbehandlet",
+"Risiko og begrundelse noteret",
+"Ledsager og midler afklaret",
+"Tid med dato og klokkeslæt"
+],
+"kw": [
+"selvmordstanker",
+"selvskade",
+"overdosis",
+"depression",
+"selvmordsforsøg"
+],
+"ref": "NICE NG225 2022, ACEP adult psychiatric patient 2017"
+},
+{
+"id": "121",
+"sp": "psiq",
+"t": "Panikanfald",
+"s": "Frygten topper inden for 10 min, med normal udredning",
+"sev": "mod",
+"k": [
+[
+"10 min",
+"til toppen"
+],
+[
+"EKG",
+"til alle patienter"
+],
+[
+"Udelukkelse",
+"sådan stilles diagnosen"
+]
+],
+"ask": [
+"EKG, SpO2, temperatur, respirationsfrekvens",
+"Glukose",
+"Risiko for lungeemboli, koronarsygdom, astma",
+"Stoffer, koffein, alkoholabstinenser, thyroidea",
+"Troponin ved brystsmerter og risikofaktorer"
+],
+"pearl": "SpO2 er normal ved panik: er den lav, så led efter noget andet.",
+"steps": [
+{
+"h": "Udeluk først det, der slår ihjel",
+"d": [],
+"n": "Emboli, infarkt, arytmi, astma, hypoglykæmi, abstinenser."
+},
+{
+"h": "Berolig, og sænk respirationen",
+"d": [],
+"n": "Roligt sted. Ind gennem næsen 4 s, ud gennem munden 6 s, sammen med lægen."
+},
+{
+"h": "Forklar, hvad der sker",
+"d": [],
+"n": "Symptomerne er reelle, de går over på 20-30 min, og de medfører hverken død eller sindssyge."
+},
+{
+"h": "Falder ikke til ro",
+"d": [
+"Lorazepam · 1 mg p.o."
+],
+"n": "Enkeltdosis, 0,5 mg til ældre. Alternativ: diazepam 5 mg p.o."
+},
+{
+"h": "Ved udskrivelse",
+"d": [],
+"n": "Henvisning til kognitiv adfærdsterapi og, ved recidiv, SSRI via egen læge."
+}
+],
+"warn": [
+"Vejrtrækning i papirspose: hypoksi",
+"At diagnosticere panik ved takykardi, der ikke falder",
+"At udskrive med en æske benzodiazepiner",
+"Første episode over 40: somatisk, indtil andet er vist"
+],
+"call": [
+"Abnormt EKG, SpO2 under 95 % eller synkope → somatisk udredning",
+"Selvmordstanker → psykiater"
+],
+"out": [
+"Værdier normaliseret",
+"EKG normalt og signeret",
+"Spurgt til selvmord og alkohol",
+"Kontrol aftalt"
+],
+"kw": [
+"angst",
+"hjertebanken",
+"hyperventilation",
+"snurren",
+"dødsangst",
+"trykken for brystet"
+],
+"ref": "NICE CG113"
+},
+{
+"id": "122",
+"sp": "psiq",
+"t": "Akut dystoni",
+"s": "Pludselig smertefuld spasme efter antipsykotikum eller kvalmestillende",
+"sev": "mod",
+"k": [
+[
+"< 5 dage",
+"efter lægemidlet, oftest timer"
+],
+[
+"10-20 min",
+"til effekt i.v."
+],
+[
+"Stridor",
+"laryngeal: akut"
+]
+],
+"ask": [
+"Haloperidol, metoclopramid, droperidol, prochlorperazin de seneste dage",
+"Vågen og orienteret? Ja ved dystoni",
+"Stridor, stemme, SpO2",
+"Temperatur og rigiditet: malignt neuroleptikasyndrom?"
+],
+"pearl": "Svinder det på et antikolinergikum, er diagnosen bekræftet.",
+"steps": [
+{
+"h": "Luftvej",
+"d": [],
+"n": "Stridor eller lav SpO2: ilt, i.v.-behandling nu og luftvejsteam."
+},
+{
+"h": "Antikolinergikum, vælg ét",
+"d": [
+"Diphenhydramin · 25-50 mg i.v.",
+"Benzatropin · 1-2 mg i.v.",
+"Biperiden · 2,5-5 mg i.v."
+],
+"n": "I.v. over 2-5 min, eller i.m. Gentag én gang efter 15-30 min ved utilstrækkelig effekt."
+},
+{
+"h": "Svinder ikke",
+"d": [
+"Diazepam · 5 mg i.v."
+],
+"n": "Langsomt over 2 min. Genovervej tetanus, kramper, lavt calcium, stryknin."
+},
+{
+"h": "Forebyg recidiv, vælg ét",
+"d": [
+"Biperiden · 2 mg p.o. hver 12. time",
+"Benzatropin · 1-2 mg p.o. hver 12. time"
+],
+"n": "I 2-3 dage: det udløsende lægemiddel virker længere end injektionen."
+},
+{
+"h": "Stop det udløsende lægemiddel",
+"d": [],
+"n": "Notér det i journalen, og fortæl patienten navnet."
+}
+],
+"warn": [
+"At diagnosticere hysteri, kramper eller tetanus uden at spørge til medicin",
+"At udskrive uden 2-3 dages behandling p.o.",
+"At give metoclopramid igen mod kvalmen",
+"Antikolinergikum ved snævervinklet glaukom eller urinretention uden forsigtighed"
+],
+"call": [
+"Laryngospasme → akutstue",
+"Feber, rigiditet eller konfusion → kortet for malignt neuroleptikasyndrom"
+],
+"out": [
+"Symptomfri i 1-2 timer",
+"Medicin p.o. udleveret",
+"Udløsende lægemiddel noteret som bivirkning",
+"Ingen bilkørsel: sedation"
+],
+"kw": [
+"torticollis",
+"okulogyr krise",
+"trismus",
+"stiv nakke",
+"tungeprotrusion",
+"metoclopramid"
+],
+"ref": "Goldfrank's Toxicologic Emergencies; StatPearls Dystonic Reactions"
+},
+{
+"id": "123",
+"sp": "psiq",
+"t": "Malignt neuroleptikasyndrom",
+"s": "Feber, blyrørsrigiditet og konfusion på antipsykotika",
+"sev": "max",
+"k": [
+[
+"Dage",
+"om at debutere, ikke timer"
+],
+[
+"CK > 1000",
+"U/l, typisk"
+],
+[
+"Stop",
+"antipsykotikum i dag"
+]
+],
+"ask": [
+"Kernetemperatur",
+"CK, kreatinin, kalium, calcium, blodgas",
+"Leukocytter, dyrkninger, lumbalpunktur ved mulig infektion",
+"Dosisændring, depotinjektion, seponeret levodopa?",
+"EKG"
+],
+"pearl": "Langsom, rigid, nedsatte reflekser: malignt. Hurtig, tremor, klonus: serotonin.",
+"steps": [
+{
+"h": "Stop den udløsende årsag",
+"d": [],
+"n": "Alle dopaminblokkere, inkl. metoclopramid. Er levodopa seponeret, genoptages det."
+},
+{
+"h": "Køl og hydrér",
+"d": [
+"NaCl 0,9 % · 1-2 l i.v."
+],
+"n": "De første timer, derefter diurese 1-2 ml/kg/h ved høj CK. Aktiv køling til under 38,5 °C."
+},
+{
+"h": "Rigiditet og agitation",
+"d": [
+"Lorazepam · 1-2 mg i.v."
+],
+"n": "Over 2 min, hver 4.-6. time."
+},
+{
+"h": "Moderat til svært",
+"d": [
+"Bromocriptin · 2,5 mg i sonde eller p.o. hver 8. time",
+"Dantrolen · 1-2,5 mg/kg i.v."
+],
+"n": "Dantrolen: hvert hætteglas à 20 mg i 60 ml sterilt vand, hurtig injektion. Derefter 1 mg/kg hver 6. time, maks. 10 mg/kg/døgn."
+},
+{
+"h": "Over 41 °C eller kan ikke trække vejret",
+"d": [
+"Rocuronium · 1,2 mg/kg i.v."
+],
+"n": "Intubér og relaksér. Undgå suxamethonium: hyperkaliæmi."
+}
+],
+"warn": [
+"Mere haloperidol på grund af agitationen",
+"Paracetamol i stedet for fysisk køling",
+"At undlade CK hos en rigid patient med feber",
+"Bromocriptin ved muligt serotoninsyndrom"
+],
+"call": [
+"Alle → intensiv",
+"Anuri, kalium ≥ 6 mEq/l eller refraktær acidose → dialyse"
+],
+"out": [
+"Temperatur hver 15.-30. min",
+"CK, kreatinin og kalium hver 6.-12. time",
+"Tromboseprofylakse",
+"Intet antipsykotikum i mindst 2 uger"
+],
+"kw": [
+"MNS",
+"rigiditet",
+"hypertermi",
+"høj CK",
+"haloperidol",
+"konfusion"
+],
+"ref": "Goldfrank's Toxicologic Emergencies, Berman 2011"
+},
+{
+"id": "124",
+"sp": "psiq",
+"t": "Serotoninsyndrom",
+"s": "Klonus, tremor og agitation efter et serotonergt lægemiddel",
+"sev": "high",
+"k": [
+[
+"Klonus",
+"nøgletegnet, tjek anklerne"
+],
+[
+"< 24 timer",
+"fra indtag eller dosisændring"
+],
+[
+"41 °C",
+"intubér og relaksér"
+]
+],
+"ask": [
+"Inducerbar, spontan eller okulær klonus (Hunter-kriterier)",
+"SSRI, MAO-hæmmer, tramadol, linezolid, MDMA, methylenblåt",
+"Kernetemperatur",
+"CK, kreatinin, kalium, blodgas",
+"EKG: QRS og QT"
+],
+"pearl": "Rigiditet i benene mere end i armene, med klonus og diarré: serotonin.",
+"steps": [
+{
+"h": "Stop alle serotonerge lægemidler",
+"d": [],
+"n": "De fleste lette tilfælde svinder på 24 timer alene med dette."
+},
+{
+"h": "Agitation, tremor, højt BT",
+"d": [
+"Diazepam · 5-10 mg i.v."
+],
+"n": "Over 2-5 min, gentag hver 10. min til effekt. Alternativ: lorazepam 2 mg i.v."
+},
+{
+"h": "Moderat eller ingen respons",
+"d": [
+"Cyproheptadin · 12 mg p.o. eller i sonde"
+],
+"n": "Derefter 2 mg hver 2. time til bedring, så 8 mg hver 6. time. Maks. 32 mg/døgn."
+},
+{
+"h": "Hypotension",
+"d": [
+"Noradrenalin · 0,05-0,1 mcg/kg/min i.v."
+],
+"n": "8 mg i 250 ml glukose 5 % (32 mcg/ml). På MAO-hæmmer: aldrig dopamin."
+},
+{
+"h": "Over 41 °C eller svær rigiditet",
+"d": [
+"Rocuronium · 1,2 mg/kg i.v."
+],
+"n": "Intubér, relaksér og køl aktivt. Varmen kommer fra musklerne."
+}
+],
+"warn": [
+"Fentanyl, tramadol eller pethidin mod smerter eller til sedation",
+"Fysisk fiksering: øger temperatur og laktat",
+"Paracetamol mod feberen: det virker ikke",
+"Suxamethonium ved hyperkaliæmi eller rabdomyolyse"
+],
+"call": [
+"Temperatur over 38,5 °C, rigiditet eller ustabil → intensiv",
+"Tvivl om malignt neuroleptikasyndrom → toksikolog"
+],
+"out": [
+"Klonus svinder",
+"Temperatur og CK gentaget",
+"Observér ≥ 6 timer hvis let, 24 timer hvis moderat",
+"Interaktion noteret"
+],
+"kw": [
+"serotonintoksicitet",
+"klonus",
+"tremor",
+"hyperrefleksi",
+"SSRI",
+"MDMA",
+"diarré"
+],
+"ref": "Hunter criteria 2003, Boyer NEJM 2005"
+}
+]

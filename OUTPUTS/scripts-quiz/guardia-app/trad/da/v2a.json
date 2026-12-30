@@ -1,0 +1,2529 @@
+[
+{
+"id": "047",
+"sp": "electro",
+"t": "Hyperkaliæmi",
+"s": "Kalium ≥ 6 mEq/l eller EKG-forandringer",
+"sev": "high",
+"k": [
+[
+"≥ 6 mEq/l",
+"serum-kalium"
+],
+[
+"Spidse T-takker",
+"første EKG-tegn"
+],
+[
+"Brede QRS",
+"allerede akut"
+]
+],
+"ask": [
+"12-aflednings-EKG nu, før laboratoriet",
+"Elektrolytter og blodgas",
+"Karbamid, kreatinin, glukose",
+"Digoxin?"
+],
+"pearl": "Calcium sænker ikke kalium: det beskytter hjertet i 30-60 min.",
+"steps": [
+{
+"h": "EKG-forandringer: beskyt hjertet",
+"d": [
+"Calciumgluconat 10 % · 10-30 ml i.v."
+],
+"n": "10 ml over 5-10 min, gentag ved fortsatte EKG-forandringer, eller 30 ml over 10 min (UKKA). Får digoxin: over 20-30 min."
+},
+{
+"h": "Flyt K⁺ ind i cellerne",
+"d": [
+"Hurtigtvirkende insulin · 10 IE i.v.",
+"Glukose · 25 g i.v. (50 ml af 50 % eller 250 ml af 10 %)",
+"Salbutamol på forstøver · 10-20 mg"
+],
+"n": "Insulin med glukose over 15-30 min. Salbutamol 10 mg ved koronarsygdom."
+},
+{
+"h": "Udgangsblodsukker < 126 mg/dl (7 mmol/l)?",
+"d": [
+"Glukose 10 % · 50 ml/h i.v. i 5 timer"
+],
+"n": "Efter insulin-glukose."
+},
+{
+"h": "Metabolisk acidose med pH < 7,2?",
+"d": [
+"Natriumbicarbonat · 50 mEq i.v."
+],
+"n": "50 ml af 8,4 % over 5-10 min. Ikke rutinemæssigt."
+},
+{
+"h": "Fjern K⁺",
+"d": [
+"Furosemid · 40-80 mg langsomt i.v.",
+"Natriumzirconiumcyclosilicat · 10 g p.o. hver 8. time"
+],
+"n": "Furosemid kun ved bevaret diurese. Kaliumbinder: op til 72 timer."
+}
+],
+"warn": [
+"Calcium og bicarbonat i samme slange: de udfælder",
+"Insulin uden blodsukker hver time: sen hypoglykæmi, værre ved nyresvigt",
+"At stole på et normalt EKG"
+],
+"call": [
+"EKG normaliseres ikke, anuri, K⁺ ≥ 6,5 trods behandling eller dialysepatient → intensiv og nefrolog"
+],
+"out": [
+"Gentag EKG",
+"K⁺ efter 1, 2, 4 og 6 timer",
+"Blodsukker hver time i 6 timer",
+"ACE-hæmmer, spironolacton, K⁺-tilskud stoppet"
+],
+"kw": [
+"højt kalium",
+"kraftnedsættelse",
+"spidse T-takker",
+"dialyse",
+"nyresvigt"
+],
+"ref": "UKKA 2023, ERC 2021",
+"ecg": [
+[
+"Spids T-tak",
+"peakedT"
+],
+[
+"Brede QRS",
+"wideQRS"
+]
+]
+},
+{
+"id": "048",
+"sp": "electro",
+"t": "Hypokaliæmi",
+"s": "K⁺ < 3,5 mEq/l; svær hvis < 2,5 eller EKG-forandringer",
+"sev": "high",
+"k": [
+[
+"< 2,5 mEq/l",
+"svær"
+],
+[
+"U-takker, langt QT",
+"EKG-tegn"
+],
+[
+"Lavt Mg²⁺",
+"følger ofte med"
+]
+],
+"ask": [
+"12-aflednings-EKG",
+"Elektrolytter inkl. magnesium",
+"Kreatinin og blodgas",
+"Diuretika, opkastning, diarré, insulin, beta-agonister?"
+],
+"pearl": "Stiger kalium ikke, er magnesium lavt: erstat begge.",
+"steps": [
+{
+"h": "Let, ingen EKG-forandringer (3,0-3,4)",
+"d": [
+"Kaliumchlorid · 20-40 mEq p.o., 2-3 gange dagligt"
+],
+"n": "Med mad."
+},
+{
+"h": "< 3,0, EKG-forandringer eller kan ikke synke",
+"d": [
+"Kaliumchlorid · 40 mEq i 1 l NaCl 0,9 % i.v."
+],
+"n": "Med 250 ml/h = 10 mEq/h. Sikkert i PVK."
+},
+{
+"h": "< 2,5 med arytmi eller lammelse",
+"d": [
+"Kaliumchlorid · op til 20 mEq/h i.v."
+],
+"n": "På infusionspumpe, helst CVK, kontinuerligt EKG."
+},
+{
+"h": "Lavt magnesium, langt QT eller refraktær",
+"d": [
+"Magnesiumsulfat · 2 g i.v."
+],
+"n": "I 100 ml NaCl 0,9 % over 30-60 min. Torsades: over 10 min."
+},
+{
+"h": "Hjertestop eller truende hjertestop",
+"d": [
+"Kaliumchlorid · 20 mEq i.v. over 10 min",
+"Derefter 10 mEq i.v. over 5-10 min"
+],
+"n": "Fortyndet, CVK, hjertestophold til stede."
+}
+],
+"warn": [
+"I.v. bolus af ufortyndet kalium: slår ihjel",
+"Fortynding i glukose: insulinfrigivelse sænker K⁺ yderligere",
+"Fuld dosis ved nyresvigt: halvér og kontrollér tidligt"
+],
+"call": [
+"K⁺ < 2,5, arytmi, svag respiration eller behov for > 10 mEq/h → monitoreret seng eller intensiv"
+],
+"out": [
+"K⁺ hver 2.-4. time under i.v.-substitution",
+"Gentag EKG",
+"Mg²⁺ korrigeret",
+"Årsag fundet og lægemiddel stoppet"
+],
+"kw": [
+"lavt kalium",
+"kraftnedsættelse",
+"muskelkramper",
+"U-tak",
+"diuretika",
+"lammelse"
+],
+"ref": "ERC 2021, AHA 2020",
+"ecg": [
+[
+"Risiko for torsades",
+"torsades"
+]
+]
+},
+{
+"id": "049",
+"sp": "electro",
+"t": "Svær symptomatisk hyponatriæmi",
+"s": "Lavt natrium med kramper, koma, opkastning eller respirationsbesvær",
+"sev": "max",
+"k": [
+[
+"Kramper eller koma",
+"behandl før årsagen"
+],
+[
+"+5 mEq/l",
+"stigning, der reverterer ødemet"
+],
+[
+"≤ 10 mEq/l",
+"maksimum de første 24 timer"
+]
+],
+"ask": [
+"Natrium, kalium, glukose",
+"Serumosmolalitet, urinosmolalitet og urin-natrium",
+"Kreatinin, blodgas",
+"CT af cerebrum ved fokale tegn, traume eller manglende bedring"
+],
+"pearl": "Symptomerne, ikke tallet, afgør hypertont saltvand.",
+"steps": [
+{
+"h": "Sikr luftvej, ilt, monitor",
+"d": []
+},
+{
+"h": "Hypertont saltvand nu",
+"d": [
+"NaCl 3 % · 150 ml i.v. over 20 min"
+],
+"n": "PVK er acceptabel. Ingen 3 %-pose: fjern 55 ml fra 500 ml NaCl 0,9 %, og tilsæt 55 ml NaCl 20 %."
+},
+{
+"h": "Tjek Na⁺ efter 20 min; fortsat symptomatisk?",
+"d": [
+"NaCl 3 % · gentag 150 ml over 20 min"
+],
+"n": "Til symptomerne svinder, eller Na⁺ stiger 5 mEq/l; normalt højst 3 boli."
+},
+{
+"h": "Bedring: stop hypertont saltvand",
+"d": [
+"NaCl 0,9 % · mindste volumen til at holde adgangen åben"
+],
+"n": "Start derefter behandling af årsagen."
+},
+{
+"h": "Stiger for hurtigt (> 10 på 24 timer)",
+"d": [
+"Glukose 5 % · 10 ml/kg i.v. over 1 time",
+"Desmopressin · 2 mcg i.v."
+],
+"n": "Efter specialistråd. Desmopressin højst hver 8. time."
+}
+],
+"warn": [
+"At korrigere til normalen: osmotisk demyelinisering, irreversibel",
+"Alkoholmisbrug, underernæring, leversygdom, lavt K⁺ eller Na⁺ ≤ 105: højst 8 mEq/l på 24 timer",
+"NaCl 0,9 % ved SIADH: natrium kan falde yderligere",
+"Kaliumsubstitution øger også natrium"
+],
+"call": [
+"Alle → intensiv",
+"Vedvarende koma efter +5 mEq/l → CT af cerebrum, anden årsag"
+],
+"out": [
+"Na⁺ efter 1, 6, 12 og 24 timer",
+"Timediurese: > 100 ml/h varsler overkorrektion",
+"24-timers grænse skrevet i journalen"
+],
+"kw": [
+"lavt natrium",
+"kramper",
+"konfusion",
+"maraton",
+"ecstasy",
+"SIADH"
+],
+"ref": "ESE/ESICM/ERA-EDTA 2014"
+},
+{
+"id": "050",
+"sp": "electro",
+"t": "Hyponatriæmi uden svære symptomer",
+"s": "Na⁺ < 135 mEq/l uden kramper, koma eller opkastning",
+"sev": "mod",
+"k": [
+[
+"< 135 mEq/l",
+"definition"
+],
+[
+"Volumenstatus",
+"styrer behandlingen"
+],
+[
+"≤ 10 mEq/l",
+"maksimum de første 24 timer"
+]
+],
+"ask": [
+"Glukose: læg 2,4 mEq/l til pr. 100 mg/dl (5,5 mmol/l) over normalen",
+"Serumosmolalitet",
+"Urinosmolalitet og urin-natrium",
+"Kalium, kreatinin, TSH, morgenkortisol",
+"Thiazid, SSRI, carbamazepin?"
+],
+"pearl": "Urin-Na⁺ ≤ 30 mEq/l tyder på lavt effektivt volumen; > 30 med euvolæmi og uden diuretikum tyder på SIADH.",
+"steps": [
+{
+"h": "Stop udløsende lægemiddel og hypotone væsker",
+"d": []
+},
+{
+"h": "Dehydreret patient",
+"d": [
+"NaCl 0,9 % · 0,5-1 ml/kg/h i.v."
+],
+"n": "Hypotension: boli à 500 ml har forrang."
+},
+{
+"h": "Euvolæmisk (SIADH)",
+"d": [
+"Væskerestriktion · < 1 l/døgn",
+"Urea · 0,25-0,5 g/kg/døgn p.o."
+],
+"n": "Urea er andetvalg, hvis det haves."
+},
+{
+"h": "Ødemer: hjerteinsufficiens, cirrose",
+"d": [
+"Væskerestriktion · < 1 l/døgn",
+"Furosemid · 40 mg i.v."
+],
+"n": "Furosemid ved overhydrering."
+},
+{
+"h": "Mistanke om binyrebarkinsufficiens",
+"d": [
+"Hydrocortison · 100 mg i.v."
+],
+"n": "Tag kortisol først, hvis det ikke forsinker."
+},
+{
+"h": "Nyopstået konfusion eller udtalt kvalme",
+"d": [
+"NaCl 3 % · 150 ml i.v. over 20 min, én gang"
+],
+"n": "Kontrollér derefter Na⁺."
+}
+],
+"warn": [
+"NaCl til en dehydreret patient: når volumen er genoprettet, giver vanddiurese overkorrektion",
+"Grænsen er 8 mEq/l pr. 24 timer ved alkoholmisbrug, underernæring, leversygdom eller lavt K⁺",
+"At genoptage thiazid ved udskrivelse",
+"At kalde det SIADH uden at tjekke kortisol og thyroidea"
+],
+"call": [
+"Na⁺ < 125, nye symptomer eller uklar årsag → indlæg",
+"Kramper, koma, opkastning → kortet for svær hyponatriæmi og intensiv"
+],
+"out": [
+"Na⁺ hver 6. time på dag 1 ved behandling",
+"Diurese",
+"Udløsende lægemiddel stoppet",
+"Dato for ny Na⁺ aftalt ved udskrivelse"
+],
+"kw": [
+"lavt natrium",
+"SIADH",
+"thiazid",
+"fald hos ældre",
+"konfusion"
+],
+"ref": "ESE/ESICM/ERA-EDTA 2014"
+},
+{
+"id": "051",
+"sp": "electro",
+"t": "Hypernatriæmi",
+"s": "Na⁺ > 145 mEq/l; svær hvis > 160 eller påvirket bevidsthed",
+"sev": "high",
+"k": [
+[
+"> 145 mEq/l",
+"definition"
+],
+[
+"Vanddeficit",
+"næsten altid årsagen"
+],
+[
+"≤ 10 mEq/l",
+"fald pr. 24 timer hvis kronisk"
+]
+],
+"ask": [
+"Natrium, kalium, glukose, calcium",
+"Kreatinin og karbamid",
+"Urinosmolalitet og diurese",
+"Debut: under eller over 48 timer?"
+],
+"pearl": "Vanddeficit i liter = 0,6 × kg × (Na⁺/140 − 1). Brug 0,5 til kvinder og ældre mænd.",
+"steps": [
+{
+"h": "Shock først",
+"d": [
+"NaCl 0,9 % eller balanceret krystalloid · 500 ml i.v. over 15 min"
+],
+"n": "Gentag, til perfusionen er genoprettet."
+},
+{
+"h": "Beregn vanddeficit",
+"d": [],
+"n": "Mand 70 kg, Na⁺ 160: 0,6 × 70 × 0,14 = 6 l."
+},
+{
+"h": "Erstat vand, helst enteralt",
+"d": [
+"Vand p.o. eller i sonde · 200-300 ml hver 4. time",
+"Glukose 5 % · 100-150 ml/h i.v."
+],
+"n": "Sigt efter et Na⁺-fald på 0,4 mEq/l/h. Tillæg fortsatte tab, og justér efter hver Na⁺."
+},
+{
+"h": "Akut (< 48 timer, saltbelastning)",
+"d": [
+"Glukose 5 % i.v. · hurtigere"
+],
+"n": "Op til 1-2 mEq/l/h, på intensiv."
+},
+{
+"h": "Polyuri med fortyndet urin: diabetes insipidus",
+"d": [
+"Desmopressin · 1-2 mcg i.v. eller s.c. hver 12. time"
+],
+"n": "Erstat urintab med vand. Følg Na⁺ tæt."
+}
+],
+"warn": [
+"Hurtig korrektion af kronisk hypernatriæmi: hjerneødem og kramper",
+"Hurtig glukose 5 %: hyperglykæmi og større vandtab",
+"NaCl 0,9 % som eneste væske, når shocket er behandlet"
+],
+"call": [
+"Na⁺ > 160, koma, kramper eller diabetes insipidus → intensiv"
+],
+"out": [
+"Na⁺ hver 4.-6. time",
+"Blodsukker hver 4.-6. time",
+"Væskebalance",
+"Adgang til vand sikret ved udskrivelse"
+],
+"kw": [
+"højt natrium",
+"dehydrering",
+"ældre",
+"tørst",
+"diabetes insipidus",
+"plejehjem"
+],
+"ref": "NICE CG174, Adrogué-Madias 2000"
+},
+{
+"id": "052",
+"sp": "electro",
+"t": "Hypokalcæmi",
+"s": "Lavt ioniseret calcium med tetani, kramper eller langt QT",
+"sev": "high",
+"k": [
+[
+"< 7,6 mg/dl",
+"svær (1,9 mmol/l)"
+],
+[
+"Langt QT",
+"EKG-tegn"
+],
+[
+"Tetani, stridor",
+"behandl nu"
+]
+],
+"ask": [
+"12-aflednings-EKG",
+"Ioniseret calcium, eller total calcium med albumin",
+"Magnesium, fosfat, kalium",
+"Kreatinin, PTH, D-vitamin",
+"Nylig thyroidea- eller parathyroideaoperation?"
+],
+"pearl": "Korrigeret Ca (mg/dl) = total + 0,8 × (4 − albumin i g/dl). Ioniseret calcium er bedre.",
+"steps": [
+{
+"h": "Symptomer, langt QT eller svær",
+"d": [
+"Calciumgluconat 10 % · 10-20 ml i.v."
+],
+"n": "I 50-100 ml glukose 5 % over 10 min med EKG-monitorering. Gentag, til symptomerne ophører."
+},
+{
+"h": "Derefter kontinuerlig infusion",
+"d": [
+"Calciumgluconat 10 % · 100 ml i 1 l NaCl 0,9 % eller glukose 5 %"
+],
+"n": "Med 50-100 ml/h, titreret efter calcium."
+},
+{
+"h": "Lavt magnesium",
+"d": [
+"Magnesiumsulfat · 2 g i.v."
+],
+"n": "I 100 ml NaCl 0,9 % over 15-30 min. Langsommere og mindre ved nyresvigt."
+},
+{
+"h": "Let, ingen symptomer",
+"d": [
+"Calciumcarbonat · 1-2 g elementært calcium/døgn p.o., fordelt",
+"Calcitriol · 0,25-0,5 mcg p.o. hver 12. time"
+],
+"n": "Calcitriol ved hypoparathyroidisme eller nyresvigt."
+}
+],
+"warn": [
+"At blande calcium med bicarbonat eller fosfat: udfælder",
+"Hurtig bolus: bradykardi og hjertestop, især med digoxin",
+"At ignorere magnesium: calcium stiger ikke",
+"Calciumchlorid i en lille vene: nekrose; det indeholder 3 gange mere calcium pr. ml"
+],
+"call": [
+"Kramper, laryngospasme, arytmi eller infusionsbehov → monitoreret seng eller intensiv",
+"Efter halskirurgi → kirurg og endokrinolog",
+"Dialysepatient → nefrolog før stor infusion"
+],
+"out": [
+"Ca²⁺ efter 1 time, derefter hver 4.-6. time",
+"QT normaliseret",
+"Mg²⁺ korrigeret",
+"Calcium p.o. startet, før infusionen stoppes"
+],
+"kw": [
+"lavt calcium",
+"tetani",
+"muskelkramper",
+"snurren",
+"Trousseau",
+"thyroidektomi"
+],
+"ref": "Society for Endocrinology 2016"
+},
+{
+"id": "053",
+"sp": "electro",
+"t": "Hyperkalcæmi",
+"s": "Calcium ≥ 14 mg/dl eller symptomer uanset værdi",
+"sev": "high",
+"k": [
+[
+"≥ 14 mg/dl",
+"svær (3,5 mmol/l)"
+],
+[
+"Kort QT",
+"EKG-tegn"
+],
+[
+"Cancer eller PTH",
+"9 af 10 tilfælde"
+]
+],
+"ask": [
+"12-aflednings-EKG",
+"Calcium med albumin, eller ioniseret calcium",
+"Kreatinin, kalium, magnesium, fosfat",
+"PTH før behandling",
+"D-vitamin, lithium, thiazider?"
+],
+"pearl": "Alle ankommer dehydrerede: væske er første lægemiddel. Bisfosfonat virker først efter 2-4 dage, så start det tidligt.",
+"steps": [
+{
+"h": "Rehydrér",
+"d": [
+"NaCl 0,9 % · 1 l i.v. over 1-2 timer",
+"Derefter 200 ml/h"
+],
+"n": "4-6 l de første 24 timer; mindre ved hjerte- eller nyreinsufficiens."
+},
+{
+"h": "Svær eller symptomatisk: hurtig bro",
+"d": [
+"Calcitonin · 4 IE/kg s.c. eller i.m. hver 12. time"
+],
+"n": "Virker efter 4-6 timer, holder op med at virke efter 48 timer."
+},
+{
+"h": "Efter rehydrering",
+"d": [
+"Zoledronsyre · 4 mg i.v."
+],
+"n": "I 100 ml NaCl 0,9 % over mindst 15 min. Alternativ: pamidronat 60-90 mg i 500 ml over 4 timer."
+},
+{
+"h": "CrCl < 35 ml/min eller refraktær ved cancer",
+"d": [
+"Denosumab · 120 mg s.c."
+],
+"n": "Specialistbeslutning. Risiko for langvarig hypokalcæmi: tjek D-vitamin."
+},
+{
+"h": "Lymfom, sarkoidose, D-vitaminoverdosering",
+"d": [
+"Prednison · 40 mg p.o. dagligt"
+],
+"n": "Konferér først, hvis lymfom endnu ikke er biopteret."
+}
+],
+"warn": [
+"Furosemid rutinemæssigt: forværrer dehydrering; kun ved overhydrering",
+"Zoledronsyre før væske: nyresvigt",
+"Digoxin: hyperkalcæmi øger toksiciteten"
+],
+"call": [
+"Ca ≥ 14 mg/dl, koma, arytmi → intensiv",
+"Ca > 18 mg/dl, anuri eller hjertesvigt → nefrolog til dialyse"
+],
+"out": [
+"Ca²⁺ og kreatinin hver 6.-12. time",
+"Diurese > 100 ml/h",
+"K⁺ og Mg²⁺ erstattet",
+"Udredning for cancer og PTH bestilt"
+],
+"kw": [
+"højt calcium",
+"konfusion",
+"obstipation",
+"polyuri",
+"cancer",
+"myelom"
+],
+"ref": "Society for Endocrinology 2016, Endocrine Society 2023"
+},
+{
+"id": "054",
+"sp": "electro",
+"t": "Hypomagnesiæmi",
+"s": "Mg²⁺ < 1,7 mg/dl; svær hvis < 1,2 eller symptomatisk",
+"sev": "high",
+"k": [
+[
+"< 1,2 mg/dl",
+"svær (0,5 mmol/l)"
+],
+[
+"Torsades",
+"den mest frygtede risiko"
+],
+[
+"Lavt K⁺ og Ca²⁺",
+"mistænk magnesium"
+]
+],
+"ask": [
+"12-aflednings-EKG",
+"Magnesium, kalium, calcium, fosfat",
+"Kreatinin før gentagne doser",
+"Alkohol, PPI, diuretika, diarré, cisplatin?"
+],
+"pearl": "Serum-magnesium kan være normalt med tomme depoter: behandl, hvis K⁺ eller Ca²⁺ er refraktært.",
+"steps": [
+{
+"h": "Torsades",
+"d": [
+"Magnesiumsulfat · 2 g i.v. over 10 min"
+],
+"n": "4 ml af 50 % i 100 ml NaCl 0,9 %. Pulsløs: defibrillér, og giv 2 g som bolus."
+},
+{
+"h": "Kramper eller svære symptomer",
+"d": [
+"Magnesiumsulfat · 2 g i.v. over 15 min"
+],
+"n": "Fortyndet i 100 ml."
+},
+{
+"h": "Genopret derefter depoterne",
+"d": [
+"Magnesiumsulfat · 4-6 g i.v. over 24 timer"
+],
+"n": "I 500-1000 ml NaCl 0,9 % eller glukose 5 %. Halvér ved CrCl < 30."
+},
+{
+"h": "Let, ingen symptomer",
+"d": [
+"Magnesiumoxid · 400 mg p.o., 1-2 gange dagligt"
+],
+"n": "Diarré begrænser dosis."
+},
+{
+"h": "Korrigér K⁺ og Ca²⁺",
+"d": [],
+"n": "Parallelt; de stiger ikke uden magnesium."
+}
+],
+"warn": [
+"Hurtig bolus til patient med puls: hypotension og bradykardi",
+"Fuld dosis ved nyresvigt: respirationsstop",
+"At forveksle gram, ml og mEq: 1 g = 8 mEq = 2 ml af 50 %",
+"Ingen antidot klar: calciumgluconat 10 % 10-20 ml i.v. over 5-10 min"
+],
+"call": [
+"Arytmi, kramper eller Mg²⁺ < 1,2 mg/dl → monitoreret seng",
+"CrCl < 30 → nefrolog"
+],
+"out": [
+"Patellarreflekser til stede",
+"Respirationsfrekvens > 12",
+"Mg²⁺ 6-12 timer efter dosis",
+"PPI eller diuretikum revurderet"
+],
+"kw": [
+"lavt magnesium",
+"torsades",
+"alkohol",
+"tremor",
+"langt QT",
+"PPI"
+],
+"ref": "AHA 2020, ERC 2021",
+"ecg": [
+[
+"Torsades",
+"torsades"
+]
+]
+},
+{
+"id": "055",
+"sp": "electro",
+"t": "Hypofosfatæmi",
+"s": "Fosfat < 2,5 mg/dl; svær hvis < 1 mg/dl",
+"sev": "mod",
+"k": [
+[
+"< 1 mg/dl",
+"svær (0,32 mmol/l)"
+],
+[
+"Svag respiration",
+"svær aftrapning af respirator, træthed"
+],
+[
+"Refeeding, DKA",
+"klassiske situationer"
+]
+],
+"ask": [
+"Fosfat, calcium, magnesium",
+"Kalium: afgør hvilket salt",
+"Kreatinin og CK",
+"Alkohol, underernæring, refeeding, insulin?"
+],
+"pearl": "Refeeding: fosfat falder de første 72 timers ernæring. Giv thiamin før kalorier.",
+"steps": [
+{
+"h": "Risiko for refeeding",
+"d": [
+"Thiamin · 200-300 mg i.v. dagligt"
+],
+"n": "Første dosis før glukose eller ernæring. Start ernæring med ≤ 10 kcal/kg/døgn."
+},
+{
+"h": "Let eller moderat, kan synke",
+"d": [
+"Fosfat p.o. · 500 mg elementært fosfor, 2-3 gange dagligt"
+],
+"n": "500 mg = 16 mmol. Kan give diarré."
+},
+{
+"h": "< 1 mg/dl eller symptomatisk",
+"d": [
+"Kalium- eller natriumfosfat · 0,25-0,5 mmol/kg i.v. (højst 45 mmol)"
+],
+"n": "Over 8-12 timer, ≤ 7 mmol/h. I NaCl 0,9 % eller glukose 5 %, ≤ 30 mmol pr. 500 ml. Korrigér lavt Ca²⁺ først. Natriumsalt ved K⁺ ≥ 4."
+},
+{
+"h": "Kontrollér og gentag",
+"d": [],
+"n": "Fosfat 2-4 timer efter afslutning. Skift til p.o. ved > 2 mg/dl (0,65 mmol/l)."
+}
+],
+"warn": [
+"I.v. bolus: dødelig hypokalcæmi og arytmi",
+"Samme slange som calcium: udfælder",
+"At ordinere i ml: ordinér i mmol; kaliumfosfat 3 mmol/ml indeholder 4,4 mEq K⁺/ml",
+"Nyresvigt: halvér dosis, eller giv det ikke i.v."
+],
+"call": [
+"Svag respiration, arytmi, rabdomyolyse eller hæmolyse → intensiv",
+"CrCl < 30 → nefrolog før i.v."
+],
+"out": [
+"Fosfat, Ca²⁺, K⁺, Mg²⁺ hver 6.-12. time",
+"EKG-monitorering ved kaliumsalt",
+"Ernæringsplan"
+],
+"kw": [
+"lavt fosfat",
+"refeeding",
+"kraftnedsættelse",
+"anoreksi",
+"alkohol"
+],
+"ref": "NICE CG32 (refeeding), product labeling"
+},
+{
+"id": "056",
+"sp": "electro",
+"t": "Metabolisk acidose: find årsagen",
+"s": "pH < 7,35 med HCO₃⁻ < 22 mEq/l",
+"sev": "high",
+"k": [
+[
+"> 12 mEq/l",
+"højt anion gap"
+],
+[
+"Laktat, ketonstoffer",
+"de to første svar"
+],
+[
+"pH < 7,1",
+"livstruende"
+]
+],
+"ask": [
+"Blodgas med laktat",
+"Elektrolytter: gap = Na⁺ − (Cl⁻ + HCO₃⁻)",
+"Glukose og ketonstoffer",
+"Kreatinin, albumin, osmolalitet",
+"Salicylat og toksiske alkoholer ved uforklaret acidose"
+],
+"pearl": "Læg 2,5 til gap for hver 1 g/dl albumin under 4.",
+"steps": [
+{
+"h": "Kompenserer respirationen?",
+"d": [],
+"n": "Forventet pCO₂ = 1,5 × HCO₃⁻ + 8 (± 2). Er den højere, er patienten ved at blive udtrættet."
+},
+{
+"h": "Højt gap: behandl årsagen",
+"d": [],
+"n": "Laktat: shock, iskæmi, metformin. Ketonstoffer: diabetes, alkohol, SGLT2. Også uræmi, salicylat, methanol, ethylenglykol."
+},
+{
+"h": "Shock med højt laktat",
+"d": [
+"Balanceret krystalloid · 30 ml/kg i.v. på 3 timer"
+],
+"n": "Plus fokussanering og vasopressorer."
+},
+{
+"h": "Alkoholisk ketoacidose",
+"d": [
+"Thiamin · 200 mg i.v.",
+"Glukose 5 % i NaCl 0,9 % · 150-250 ml/h i.v."
+]
+},
+{
+"h": "Mistanke om toksisk alkohol",
+"d": [
+"Fomepizol · 15 mg/kg i.v. over 30 min"
+],
+"n": "I 100 ml NaCl 0,9 %. Alternativ: ethanol efter lokal instruks."
+},
+{
+"h": "pH ≤ 7,2 med svær AKI, eller bicarbonattab med normalt gap",
+"d": [
+"Natriumbicarbonat · 1-2 mEq/kg i.v. over 1-2 timer"
+],
+"n": "Korrigér K⁺ først; sikr tilstrækkelig ventilation."
+}
+],
+"warn": [
+"Normalt gap er ikke ufarligt: tjek K⁺",
+"At intubere uden at matche det høje minutvolumen: hjertestop",
+"At behandle pH og ikke årsagen"
+],
+"call": [
+"pH < 7,1, stigende laktat eller toksisk alkohol → intensiv og nefrolog",
+"Mistanke om metforminudløst laktatacidose med laktat > 15 → dialyse"
+],
+"out": [
+"Blodgas og laktat hver 2. time",
+"K⁺ hver 2.-4. time",
+"Årsag noteret",
+"Metformin eller SGLT2-hæmmer stoppet"
+],
+"kw": [
+"acidose",
+"anion gap",
+"laktat",
+"Kussmaul",
+"metformin"
+],
+"ref": "BICAR-ICU 2018, EXTRIP, SSC 2026"
+},
+{
+"id": "057",
+"sp": "electro",
+"t": "Metabolisk alkalose",
+"s": "pH > 7,45 med HCO₃⁻ > 28 mEq/l",
+"sev": "mod",
+"k": [
+[
+"< 20 mEq/l",
+"urin-Cl⁻: responderer på NaCl"
+],
+[
+"Lavt K⁺",
+"holder den i gang"
+],
+[
+"pH > 7,55",
+"svær"
+]
+],
+"ask": [
+"Blodgas",
+"Kalium, magnesium, klorid, kreatinin",
+"Urin-klorid",
+"EKG",
+"Opkastning, ventrikeldrænage, diuretika, alkali?"
+],
+"pearl": "Alkalosen korrigeres ikke, før klorid, kalium og volumen er erstattet.",
+"steps": [
+{
+"h": "Stop tabet",
+"d": [
+"Ondansetron · 4 mg langsomt i.v.",
+"Pantoprazol · 40 mg i.v."
+],
+"n": "Ved opkastning eller ventrikeldrænage. Stop diuretika og alkali."
+},
+{
+"h": "Dehydreret, lav urin-klorid",
+"d": [
+"NaCl 0,9 % · 1 l i.v. over 2 timer",
+"Derefter 150-250 ml/h"
+],
+"n": "Revurdér volumen hver time."
+},
+{
+"h": "Lavt kalium",
+"d": [
+"Kaliumchlorid · 40 mEq i 1 l NaCl 0,9 % i.v."
+],
+"n": "Med 250 ml/h = 10 mEq/h. Altid kloridsaltet."
+},
+{
+"h": "Ødemer, NaCl ikke mulig",
+"d": [
+"Acetazolamid · 500 mg i.v. eller p.o., enkeltdosis"
+],
+"n": "Først efter korrektion af K⁺."
+},
+{
+"h": "Hypertension med urin-klorid > 20",
+"d": [
+"Spironolacton · 25-50 mg p.o. dagligt"
+],
+"n": "Mistænk mineralokortikoidoverskud; tag renin og aldosteron først."
+}
+],
+"warn": [
+"Acetazolamid ved lavt K⁺: svær hypokaliæmi",
+"At korrigere K⁺ uden magnesium",
+"Kaliumcitrat eller -bicarbonat: forværrer alkalosen",
+"At hyperventilere en KOL-patient i respirator: posthyperkapnisk alkalose"
+],
+"call": [
+"pH > 7,55, arytmi, kramper eller nyresvigt → intensiv og nefrolog",
+"Eksplosiv opkastning uden galde → kirurg, ventrikelretention"
+],
+"out": [
+"Blodgas og K⁺ hver 4.-6. time",
+"EKG",
+"Diurese",
+"Diuretikadosis revurderet"
+],
+"kw": [
+"alkalose",
+"opkastning",
+"diuretika",
+"lavt klorid",
+"muskelkramper"
+],
+"ref": "Standard nephrology practice (AJKD Core Curriculum 2022)"
+},
+{
+"id": "058",
+"sp": "endo",
+"t": "Diabetisk ketoacidose",
+"s": "Højt blodsukker, ketonstoffer og acidose",
+"sev": "max",
+"k": [
+[
+"≥ 3 mmol/l",
+"ketonstoffer i blodet"
+],
+[
+"pH < 7,3",
+"eller HCO₃⁻ < 18 mEq/l"
+],
+[
+"K⁺ først",
+"før insulin"
+]
+],
+"ask": [
+"Blodsukker, ketonstoffer i blodet, venøs blodgas",
+"Kalium: start ikke insulin uden",
+"Kreatinin, natrium, hæmatologi, EKG",
+"Udløser: infektion, infarkt, glemt insulin"
+],
+"pearl": "Insulin stoppes, når ketonstofferne er væk, ikke når blodsukkeret er normalt.",
+"steps": [
+{
+"h": "Væske",
+"d": [
+"NaCl 0,9 % eller balanceret krystalloid · 500-1000 ml/h i.v. de første 2-4 timer"
+],
+"n": "Derefter efter volumenstatus og Na⁺. Hjerte- eller nyreinsufficiens: boli à 250 ml."
+},
+{
+"h": "Kalium før insulin",
+"d": [
+"K⁺ < 3,5: kaliumchlorid · 10-20 mEq/h i.v., ingen insulin",
+"K⁺ 3,5-5,0: tilsæt 10-20 mEq til hver liter",
+"K⁺ > 5,0: intet, kontrol om 2 timer"
+],
+"n": "Mere end 10 mEq/h kræver EKG-monitorering. Bekræft diurese."
+},
+{
+"h": "Insulin",
+"d": [
+"Hurtigtvirkende insulin · 0,1 IE/kg/h i.v."
+],
+"n": "50 IE i 50 ml NaCl 0,9 % (1 IE/ml)."
+},
+{
+"h": "Blodsukker < 250 mg/dl (13,9 mmol/l)",
+"d": [
+"Tillæg glukose 5-10 % · 125 ml/h i.v.",
+"Reducér insulin til 0,05 IE/kg/h"
+],
+"n": "Hold blodsukker omkring 200 mg/dl, til ketosen er væk."
+},
+{
+"h": "Kun ved pH < 7,0",
+"d": [
+"Natriumbicarbonat · 100 mEq i 400 ml sterilt vand i.v."
+],
+"n": "Over 2 timer, med kontrol af K⁺."
+},
+{
+"h": "Ophørt: ketonstoffer < 0,6, pH ≥ 7,3 eller HCO₃⁻ ≥ 18",
+"d": [
+"Basalinsulin s.c."
+],
+"n": "Stop infusionen 1-2 timer senere."
+}
+],
+"warn": [
+"Insulin ved K⁺ < 3,5: dødelig arytmi",
+"At stoppe infusionen uden basalinsulin givet",
+"Hovedpine eller døsighed under behandling: hjerneødem"
+],
+"call": [
+"pH < 7,0, K⁺ < 3,5, koma, graviditet eller shock → intensiv"
+],
+"out": [
+"Blodsukker hver time",
+"K⁺ og venøs blodgas efter 2 timer, derefter hver 4. time",
+"Diurese hver time",
+"Udløsende årsag behandlet"
+],
+"kw": [
+"DKA",
+"ketonstoffer",
+"opkastning",
+"type 1-diabetes",
+"Kussmaul",
+"polyuri"
+],
+"ref": "ADA/EASD consensus 2024"
+},
+{
+"id": "059",
+"sp": "endo",
+"t": "Hyperosmolær hyperglykæmisk tilstand",
+"s": "Meget højt blodsukker, svær dehydrering, ringe eller ingen ketose",
+"sev": "max",
+"k": [
+[
+"≥ 600 mg/dl",
+"blodsukker (33,3 mmol/l)"
+],
+[
+"> 300 mOsm/kg",
+"effektiv osmolalitet"
+],
+[
+"pH ≥ 7,3",
+"og HCO₃⁻ ≥ 15 mEq/l"
+]
+],
+"ask": [
+"Blodsukker, ketonstoffer, venøs blodgas",
+"Natrium, kalium, kreatinin",
+"Effektiv osmolalitet = 2 × Na⁺ + glukose/18",
+"EKG og troponin",
+"Infektion, apopleksi, lægemidler?"
+],
+"pearl": "Disse patienter mangler 8-10 l vand. Væske sænker blodsukkeret; insulin kommer bagefter og i halv dosis.",
+"steps": [
+{
+"h": "Væske",
+"d": [
+"NaCl 0,9 % eller balanceret krystalloid · 500-1000 ml/h i.v. de første 2-4 timer"
+],
+"n": "Derefter efter volumenstatus og Na⁺. Ældre, hjerte- eller nyresyge: boli à 250 ml."
+},
+{
+"h": "Kalium før insulin",
+"d": [
+"K⁺ < 3,5: kaliumchlorid · 10-20 mEq/h i.v., ingen insulin",
+"K⁺ 3,5-5,0: tilsæt 10-20 mEq til hver liter"
+],
+"n": "EKG-monitorering ved > 10 mEq/h."
+},
+{
+"h": "Insulin",
+"d": [
+"Hurtigtvirkende insulin · 0,05 IE/kg/h i.v."
+],
+"n": "Brug 0,1 IE/kg/h ved betydelig ketose eller acidose."
+},
+{
+"h": "Blodsukker < 250 mg/dl (13,9 mmol/l)",
+"d": [
+"Tillæg glukose 5-10 % · 125 ml/h i.v."
+],
+"n": "Hold blodsukker 200-250 mg/dl, til patienten er vågen og osmolaliteten < 300."
+},
+{
+"h": "Forebyg trombose",
+"d": [
+"Enoxaparin · 40 mg s.c. dagligt"
+],
+"n": "Hvis ingen blødning. CrCl < 30: 20-30 mg."
+}
+],
+"warn": [
+"Fald i osmolalitet > 8 mOsm/kg/h eller Na⁺ > 10 mEq/l på 24 timer: hjerneødem",
+"Fuld dosis insulin før væske: kredsløbskollaps",
+"At overse infarkt, sepsis eller apopleksi bagved"
+],
+"call": [
+"Alle → intensiv eller intermediærafsnit"
+],
+"out": [
+"Blodsukker hver time, fald på 90-120 mg/dl/h",
+"Na⁺, K⁺, osmolalitet hver 2.-4. time",
+"Diurese hver time",
+"Trykpunkter og fødder"
+],
+"kw": [
+"HHS",
+"hyperosmolær",
+"koma",
+"type 2-diabetes",
+"ældre",
+"dehydrering"
+],
+"ref": "ADA/EASD consensus 2024, JBDS 2022"
+},
+{
+"id": "060",
+"sp": "endo",
+"t": "Euglykæmisk ketoacidose (SGLT2)",
+"s": "På SGLT2-hæmmer, utilpas, blodsukker kan se normalt ud",
+"sev": "max",
+"k": [
+[
+"< 200 mg/dl",
+"blodsukker (11,1 mmol/l)"
+],
+[
+"≥ 3 mmol/l",
+"ketonstoffer i blodet"
+],
+[
+"Enhver gliflozin",
+"ledetråden"
+]
+],
+"ask": [
+"Ketonstoffer i blodet, også ved normalt blodsukker",
+"Venøs blodgas og anion gap",
+"Kalium, kreatinin, glukose",
+"EKG",
+"Operation, faste, opkastning, lavkulhydratkost, nedsat insulin?"
+],
+"pearl": "Kvalme plus gliflozin = ketonstoffer i blodet. Urinketoner kan være falsk lave.",
+"steps": [
+{
+"h": "Stop SGLT2-hæmmeren",
+"d": []
+},
+{
+"h": "Væske",
+"d": [
+"Balanceret krystalloid eller NaCl 0,9 % · 500-1000 ml/h i.v. de første 2-4 timer"
+],
+"n": "Derefter efter volumenstatus. Hjerte- eller nyreinsufficiens: boli à 250 ml."
+},
+{
+"h": "Kalium før insulin",
+"d": [
+"K⁺ < 3,5: kaliumchlorid · 10-20 mEq/h i.v., ingen insulin",
+"K⁺ 3,5-5,0: tilsæt 10-20 mEq til hver liter"
+],
+"n": "EKG-monitorering ved > 10 mEq/h."
+},
+{
+"h": "Glukose fra starten",
+"d": [
+"Glukose 10 % · 125 ml/h i.v."
+],
+"n": "Start sammen med insulin."
+},
+{
+"h": "Insulin",
+"d": [
+"Hurtigtvirkende insulin · 0,1 IE/kg/h i.v."
+],
+"n": "50 IE i 50 ml NaCl 0,9 %. Falder blodsukkeret: mere glukose først, derefter 0,05 IE/kg/h."
+},
+{
+"h": "Ophørt: ketonstoffer < 0,6, pH ≥ 7,3",
+"d": [
+"Basalinsulin s.c."
+],
+"n": "Stop infusionen 1-2 timer senere."
+}
+],
+"warn": [
+"At udskrive som gastroenteritis, fordi blodsukker er 160",
+"At tilbageholde insulin, fordi blodsukker er normalt: ketosen fortsætter",
+"At stoppe for tidligt: lægemidlet virker i dagevis, og ketosen recidiverer",
+"At genoptage gliflozin ved udskrivelse"
+],
+"call": [
+"pH < 7,0, K⁺ < 3,5, graviditet eller efter operation → intensiv"
+],
+"out": [
+"Blodsukker hver time",
+"Ketonstoffer, K⁺, venøs blodgas hver 2.-4. time",
+"Gliflozin noteret som kontraindiceret",
+"Informeret om at pausere sådanne lægemidler ved sygdom; 3-4 dage før operation"
+],
+"kw": [
+"empagliflozin",
+"dapagliflozin",
+"euglykæmisk DKA",
+"opkastning",
+"ketonstoffer"
+],
+"ref": "ADA/EASD consensus 2024, FDA 2020"
+},
+{
+"id": "061",
+"sp": "endo",
+"t": "Svær hypoglykæmi",
+"s": "Blodsukker < 54 mg/dl, eller har brug for hjælp",
+"sev": "max",
+"k": [
+[
+"< 54 mg/dl",
+"blodsukker (3,0 mmol/l)"
+],
+[
+"15 min",
+"ny måling efter hver dosis"
+],
+[
+"24 timer",
+"observér ved sulfonylurinstof"
+]
+],
+"ask": [
+"Kapillært blodsukker nu, før CT",
+"Hvilket lægemiddel, dosis og tidspunkt",
+"Kreatinin og levertal",
+"Ikke diabetiker: insulin, C-peptid, kortisol før glukose, hvis det ikke forsinker"
+],
+"pearl": "Ved koma, kramper eller fokale udfald måles blodsukker først.",
+"steps": [
+{
+"h": "Vågen og kan synke",
+"d": [
+"Hurtigt sukker · 15-20 g p.o."
+],
+"n": "150-200 ml juice eller 4 druesukkertabletter. Gentag hver 15. min til > 70 mg/dl (3,9 mmol/l)."
+},
+{
+"h": "Døsig, med i.v.-adgang",
+"d": [
+"Glukose 10 % · 150-200 ml i.v. over 10-15 min",
+"eller glukose 50 % · 50 ml i.v. i en stor vene"
+],
+"n": "Gentag ved fortsat lavt efter 10 min."
+},
+{
+"h": "Ingen i.v.-adgang",
+"d": [
+"Glucagon · 1 mg i.m. eller s.c."
+],
+"n": "Virker efter 10-15 min; svag effekt ved alkohol, leversygdom, faste og sulfonylurinstof."
+},
+{
+"h": "Alkohol eller underernæring",
+"d": [
+"Thiamin · 200 mg i.v."
+],
+"n": "Sammen med glukosen; udsæt aldrig glukose for det."
+},
+{
+"h": "Hold det oppe",
+"d": [
+"Glukose 10 % · 100 ml/h i.v.",
+"Derefter et måltid med langsomme kulhydrater"
+]
+},
+{
+"h": "Sulfonylurinstof og recidiv",
+"d": [
+"Octreotid · 50 mcg s.c. hver 6. time"
+],
+"n": "Sammen med glukose. Normalt 24 timer."
+}
+],
+"warn": [
+"At udskrive en patient på sulfonylurinstof efter én normal værdi",
+"Ekstravasation af glukose 50 %: vævsnekrose",
+"Sukker p.o. til en døsig patient: aspiration"
+],
+"call": [
+"Sulfonylurinstof, overdosis af langtidsvirkende insulin, nyresvigt eller recidiv → indlæg",
+"Ikke vågen 30 min efter normalt blodsukker → CT af cerebrum, intensiv"
+],
+"out": [
+"Blodsukker hver 15. min til stabilt, derefter hver time",
+"Har spist et fuldt måltid",
+"Dosis reduceret og årsag fundet",
+"Ikke alene i nat"
+],
+"kw": [
+"lavt blodsukker",
+"svedtendens",
+"koma",
+"insulin",
+"glibenclamid",
+"konfusion"
+],
+"ref": "ADA Standards 2025, JBDS 2023"
+},
+{
+"id": "062",
+"sp": "endo",
+"t": "Højt blodsukker uden krise",
+"s": "Blodsukker > 250 mg/dl, velbefindende, ingen ketose",
+"sev": "mod",
+"k": [
+[
+"< 0,6 mmol/l",
+"normale ketonstoffer i blodet"
+],
+[
+"Ingen opkastning",
+"og vågen"
+],
+[
+"Ikke en krise",
+"hurtigt fald unødvendigt"
+]
+],
+"ask": [
+"Ketonstoffer i blodet ved > 250 mg/dl (13,9 mmol/l) og utilpashed",
+"Venøs blodgas ved ketonstoffer ≥ 1,5 mmol/l",
+"Kreatinin, natrium, kalium",
+"HbA1c",
+"Infektion, steroid, glemte doser, vægttab?"
+],
+"pearl": "Der findes intet sikkert tal for udskrivelse: udeluk krise, find udløseren, ret behandlingen.",
+"steps": [
+{
+"h": "Udeluk ketoacidose og hyperosmolær tilstand",
+"d": []
+},
+{
+"h": "Dehydreret",
+"d": [
+"Vand p.o., eller NaCl 0,9 % · 1000 ml i.v. over 1-2 timer"
+],
+"n": "Væske alene sænker blodsukkeret."
+},
+{
+"h": "Korrektion, hvis fortsat > 300 mg/dl (16,7 mmol/l)",
+"d": [
+"Hurtigtvirkende insulinanalog · 0,05-0,1 IE/kg s.c."
+],
+"n": "Ny måling efter 2 timer. Gentag ikke før 4 timer."
+},
+{
+"h": "Nyopdaget type 2, stabil",
+"d": [
+"Metformin · 500 mg p.o. til aftensmaden"
+],
+"n": "Øg ugentligt til 1000 mg to gange dagligt. Kræver eGFR ≥ 45 ved start."
+},
+{
+"h": "HbA1c > 10 %, vægttab eller > 300 mg/dl",
+"d": [
+"Basalinsulin · 0,1-0,2 IE/kg s.c. dagligt"
+],
+"n": "Sædvanlig start 10 IE."
+},
+{
+"h": "Kendt diabetiker, glemte doser",
+"d": [],
+"n": "Genoptag vanlig behandling i dag."
+}
+],
+"warn": [
+"Insulin i.v. for at pynte på tallet: hypoglykæmi derhjemme",
+"At stable s.c.-doser",
+"Tynd eller ung med vægttab: kan være type 1, send ikke hjem på metformin alene",
+"Metformin ved eGFR < 30 eller akut sygdom: laktatacidose"
+],
+"call": [
+"Ketonstoffer ≥ 1,5, opkastning, mistanke om type 1 eller graviditet → indlæg eller endokrinolog samme dag"
+],
+"out": [
+"Faldende blodsukker",
+"Blodsukkerapparat og recept udleveret",
+"Kom igen ved opkastning, døsighed eller > 400 mg/dl (22,2 mmol/l)",
+"Tid inden for 7 dage"
+],
+"kw": [
+"højt blodsukker",
+"hyperglykæmi",
+"polyuri",
+"nyopdaget diabetes",
+"steroid"
+],
+"ref": "ADA Standards 2025"
+},
+{
+"id": "063",
+"sp": "endo",
+"t": "Tyreotoksisk krise",
+"s": "Kendt eller mistænkt hypertyreose med feber og organsvigt",
+"sev": "max",
+"k": [
+[
+"≥ 45 point",
+"Burch-Wartofsky: sandsynlig"
+],
+[
+"Feber, agitation",
+"hurtig AFLI, hjertesvigt"
+],
+[
+"Jod til sidst",
+"≥ 1 time efter tyreostatikum"
+]
+],
+"ask": [
+"TSH, frit T4, T3: vent ikke med at behandle",
+"EKG, elektrolytter, glukose, calcium",
+"Levertal, hæmatologi",
+"Dyrkninger, røntgen af thorax",
+"Graviditetstest"
+],
+"pearl": "Rækkefølgen tæller: betablokker, tyreostatikum, derefter jod en time senere.",
+"steps": [
+{
+"h": "Kontrollér pulsen",
+"d": [
+"Propranolol · 60-80 mg p.o. hver 4. time"
+],
+"n": "Hjertesvigt eller ustabil: esmolol 250-500 mcg/kg i.v. over 1 min, derefter 50-100 mcg/kg/min, på intensiv."
+},
+{
+"h": "Blokér syntesen",
+"d": [
+"Propylthiouracil · 500-1000 mg p.o., derefter 250 mg hver 4. time",
+"eller thiamazol · 20 mg p.o. hver 6.-8. time"
+],
+"n": "Knuses og gives i ventrikelsonde ved behov."
+},
+{
+"h": "Glukokortikoid",
+"d": [
+"Hydrocortison · 300 mg i.v., derefter 100 mg hver 8. time"
+]
+},
+{
+"h": "Mindst 1 time efter tyreostatikum",
+"d": [
+"Mættet kaliumjodid · 5 dråber p.o. hver 6. time",
+"eller Lugol · 4-8 dråber p.o. hver 6.-8. time"
+]
+},
+{
+"h": "Køl og støt",
+"d": [
+"Paracetamol · 1 g p.o. eller i.v. hver 6. time",
+"Balanceret krystalloid · 500 ml i.v., revurdér"
+],
+"n": "Ispakninger og ventilatorer. Behandl udløseren, ofte infektion."
+}
+],
+"warn": [
+"Jod før tyreostatikum: giver krisen næring",
+"ASA eller NSAID mod feber: frigør frit hormon",
+"Betablokker ved lavt output eller astma: kollaps",
+"Tyreostatikum ved leversvigt eller agranulocytose: ring til endokrinolog først"
+],
+"call": [
+"Alle → intensiv og endokrinolog",
+"Ingen respons på 24-48 timer → plasmaferese eller operation"
+],
+"out": [
+"Puls < 110",
+"Temperatur",
+"Blodsukker og K⁺",
+"Udgangsværdier for levertal og hæmatologi noteret"
+],
+"kw": [
+"hypertyreose",
+"feber",
+"takykardi",
+"Graves",
+"agitation",
+"atrieflimren"
+],
+"ref": "ATA 2016",
+"ecg": [
+[
+"Hurtig AFLI",
+"af"
+]
+]
+},
+{
+"id": "064",
+"sp": "endo",
+"t": "Myksødemkoma",
+"s": "Hypotyreose med hypotermi, bradykardi og døsighed",
+"sev": "max",
+"k": [
+[
+"< 35 °C",
+"hypotermi"
+],
+[
+"Døsig, langsom",
+"hævet ansigt, lavt Na⁺"
+],
+[
+"Steroid først",
+"derefter levothyroxin"
+]
+],
+"ask": [
+"TSH, frit T4, kortisol: tag prøver og behandl",
+"Glukose, natrium, CK, kreatinin",
+"Blodgas: se efter højt CO₂",
+"EKG, røntgen af thorax, dyrkninger",
+"Ar efter thyroidektomi, amiodaron, lithium?"
+],
+"pearl": "Ingen feber betyder ikke ingen infektion: disse patienter kan ikke danne feber.",
+"steps": [
+{
+"h": "Luftvej og ventilation",
+"d": [],
+"n": "Højt CO₂ eller koma: intubér tidligt; luftvejsødem gør det vanskeligt."
+},
+{
+"h": "Glukokortikoid først",
+"d": [
+"Hydrocortison · 100 mg i.v., derefter 100 mg hver 8. time"
+],
+"n": "Til binyrebarkinsufficiens er udelukket."
+},
+{
+"h": "Thyroideahormon",
+"d": [
+"Levothyroxin · 200-400 mcg i.v."
+],
+"n": "Lav ende hvis ældre, lille eller hjertesyg. Haves i.v.-form ikke: i ventrikelsonde, dosis efter endokrinolog."
+},
+{
+"h": "Fra dag 2",
+"d": [
+"Levothyroxin · 1,6 mcg/kg/døgn p.o."
+],
+"n": "Ved i.v.: 75 % af den dosis."
+},
+{
+"h": "Støttende behandling",
+"d": [
+"Glukose 10 % · 150-200 ml i.v. ved hypoglykæmi",
+"NaCl 0,9 % · 500 ml i.v. ved hypotension"
+],
+"n": "Derefter noradrenalin. Kun tæpper."
+},
+{
+"h": "Dæk infektion",
+"d": [
+"Ceftriaxon · 2 g i.v. dagligt"
+],
+"n": "Justér efter fokus."
+}
+],
+"warn": [
+"Aktiv ekstern opvarmning: vasodilatation og shock",
+"Levothyroxin uden hydrocortison: binyrekrise",
+"Høje doser ved koronarsygdom: infarkt, arytmi",
+"Sedativa eller opioider: respirationsstop"
+],
+"call": [
+"Alle → intensiv og endokrinolog"
+],
+"out": [
+"Kernetemperatur hver time",
+"Kontinuerligt EKG",
+"Na⁺ og blodsukker hver 4.-6. time",
+"CO₂ gentaget"
+],
+"kw": [
+"hypotyreose",
+"koma",
+"hypotermi",
+"bradykardi",
+"hævelse",
+"vinter"
+],
+"ref": "ATA 2014",
+"ecg": [
+[
+"Bradykardi",
+"brady"
+]
+]
+},
+{
+"id": "065",
+"sp": "endo",
+"t": "Binyrekrise",
+"s": "Shock eller opkastning ved binyrebarkinsufficiens eller langvarig steroidbehandling",
+"sev": "max",
+"k": [
+[
+"100 mg",
+"hydrocortison, lige nu"
+],
+[
+"Lavt Na⁺, højt K⁺",
+"typisk ved primær sygdom"
+],
+[
+"Refraktært shock",
+"tænk på det"
+]
+],
+"ask": [
+"Blodsukker nu",
+"Natrium, kalium, kreatinin",
+"Kortisol og ACTH kun, hvis det ikke forsinker",
+"Dyrkninger, EKG",
+"Steroid stoppet, glemt eller kastet op?"
+],
+"pearl": "Én unødvendig dosis hydrocortison skader ingen. Én glemt dosis slår ihjel.",
+"steps": [
+{
+"h": "Straks, før noget svar",
+"d": [
+"Hydrocortison · 100 mg i.v. eller i.m."
+],
+"n": "I.v. injektion over 2-3 min."
+},
+{
+"h": "Væske",
+"d": [
+"NaCl 0,9 % · 1000 ml i.v. den første time"
+],
+"n": "Derefter efter respons; normalt 4-6 l på 24 timer. Revurdér for hver 500 ml hos hjertesyge eller ældre."
+},
+{
+"h": "Hypoglykæmi",
+"d": [
+"Glukose 10 % · 150-200 ml i.v."
+],
+"n": "Over 10-15 min, derefter ny måling."
+},
+{
+"h": "Fortsæt",
+"d": [
+"Hydrocortison · 200 mg/24 timer som i.v.-infusion",
+"eller 50 mg i.v. eller i.m. hver 6. time"
+],
+"n": "Infusion i glukose 5 % eller NaCl 0,9 %."
+},
+{
+"h": "Haves hydrocortison ikke",
+"d": [
+"Methylprednisolon · 40 mg i.v."
+],
+"n": "Skift til hydrocortison hurtigst muligt."
+},
+{
+"h": "Behandl udløseren",
+"d": [],
+"n": "Infektion, operation, opkastning, infarkt."
+}
+],
+"warn": [
+"At vente på kortisol før behandling",
+"At behandle K⁺ med insulin alene: hypoglykæmi; steroid og væske korrigerer det",
+"Hypotone væsker: forværrer hyponatriæmi",
+"At korrigere Na⁺ > 10 mEq/l på 24 timer: demyelinisering"
+],
+"call": [
+"Shock efter 1 time, koma eller arytmi → intensiv",
+"Alle → endokrinolog"
+],
+"out": [
+"Blodtryk og blodsukker hver time",
+"Na⁺ og K⁺ hver 4.-6. time",
+"P.o.-dosis fordoblet eller tredoblet ved udskrivelse, hvis fortsat syg",
+"Steroidkort, injektionssæt og regler for sygedage"
+],
+"kw": [
+"Addison",
+"hypotension",
+"steroid",
+"opkastning",
+"hyperpigmentering",
+"hyponatriæmi"
+],
+"ref": "Endocrine Society 2016, ESE/ES 2024"
+},
+{
+"id": "066",
+"sp": "endo",
+"t": "Fæokromocytomkrise",
+"s": "Svær paroksystisk hypertension med hovedpine, svedtendens, palpitationer",
+"sev": "max",
+"k": [
+[
+"3 symptomer",
+"hovedpine, sved, palpitationer"
+],
+[
+"Alfablokade først",
+"betablokker først bagefter"
+],
+[
+"Lavt volumen",
+"trods højt tryk"
+]
+],
+"ask": [
+"EKG, troponin, ekkokardiografi",
+"Glukose, kreatinin, laktat",
+"Metanefriner i plasma eller urin",
+"CT af abdomen, når patienten er stabil",
+"Udløser: anæstesi, steroid, metoclopramid, betablokker?"
+],
+"pearl": "Blodtryk, der svinger mellem ekstremer, eller paradoks stigning efter betablokker, er fæokromocytom, indtil andet er bevist.",
+"steps": [
+{
+"h": "Alfablokade",
+"d": [
+"Phentolamin · 2-5 mg i.v. bolus"
+],
+"n": "Arteriekanyle. Gentag hver 5.-10. min til målet."
+},
+{
+"h": "Haves phentolamin ikke, eller behov for infusion",
+"d": [
+"Nicardipin · 5 mg/h i.v.",
+"eller nitroprussid · 0,25-0,5 mcg/kg/min i.v."
+],
+"n": "Nicardipin: øg 2,5 mg/h hver 5.-15. min, højst 15 mg/h."
+},
+{
+"h": "Tillæg ved refraktær krise eller arytmi",
+"d": [
+"Magnesiumsulfat · 4 g i.v. over 15-20 min"
+],
+"n": "Derefter 1-2 g/h; tjek reflekser. Undgå ved nyresvigt."
+},
+{
+"h": "Genopret volumen",
+"d": [
+"Balanceret krystalloid · 500 ml i.v."
+],
+"n": "Revurdér; forsigtighed ved lungeødem."
+},
+{
+"h": "Takyarytmi, først efter alfablokade",
+"d": [
+"Esmolol · 500 mcg/kg i.v. over 1 min, derefter 50 mcg/kg/min"
+]
+},
+{
+"h": "Stabil: alfablokade p.o.",
+"d": [
+"Doxazosin · 1-2 mg p.o. dagligt"
+],
+"n": "Titrér sammen med endokrinolog."
+}
+],
+"warn": [
+"Betablokker først, også labetalol: uhæmmet alfaeffekt, krisen forværres",
+"Metoclopramid, glukokortikoid, glucagon: udløser frigivelse",
+"Biopsi af en binyreproces uden metanefriner",
+"Akut operation før alfablokade"
+],
+"call": [
+"Alle → intensiv, endokrinolog, erfaren anæstesiolog",
+"Kardiogent shock → center med mekanisk støtte"
+],
+"out": [
+"Arterielt tryk hver 5. min",
+"EKG og troponin gentaget",
+"Blodsukker: hypoglykæmi efter blokade",
+"Metanefriner sendt; alfablokker p.o. planlagt"
+],
+"kw": [
+"fæokromocytom",
+"paroksystisk hypertension",
+"svedtendens",
+"hovedpine",
+"binyretumor"
+],
+"ref": "Endocrine Society 2014, ESC 2024"
+},
+{
+"id": "067",
+"sp": "renal",
+"t": "Akut nyresvigt",
+"s": "Stigende kreatinin eller faldende diurese over timer til dage",
+"sev": "high",
+"k": [
+[
+"+0,3 mg/dl",
+"på 48 timer (26 mikromol/l)"
+],
+[
+"≥ 1.5 ×",
+"udgangsværdi på 7 dage"
+],
+[
+"< 0,5 ml/kg/h",
+"diurese i 6 timer"
+]
+],
+"ask": [
+"K⁺ og EKG først",
+"Kreatinin, karbamid, blodgas",
+"Urinstix med mikroskopi",
+"Blærescanning, derefter ultralyd af nyrer",
+"NSAID, ACE-hæmmer, kontrast, diuretika?"
+],
+"pearl": "Tre spørgsmål: er den tør, er den blokeret, er det nyren? Den blokerede er den, du løser i nat.",
+"steps": [
+{
+"h": "Behandl hyperkaliæmi, hvis til stede",
+"d": [],
+"n": "Se hyperkaliæmikortet."
+},
+{
+"h": "Blokeret? Anlæg kateter",
+"d": [],
+"n": "Blære > 300 ml. Hydronefrose: ultralyd inden for 24 timer; inden for 6 timer ved infektion."
+},
+{
+"h": "Dehydreret",
+"d": [
+"Balanceret krystalloid · 500 ml i.v. over 15-30 min"
+],
+"n": "Gentag, så længe patienten responderer; stop ved ethvert tegn på overhydrering."
+},
+{
+"h": "Overhydreret",
+"d": [
+"Furosemid · 40-80 mg i.v."
+],
+"n": "Op til 1-1,5 mg/kg ved kronisk nyresygdom. Kun mod overhydrering, ikke som behandling af AKI."
+},
+{
+"h": "Stop og justér",
+"d": [],
+"n": "Stop NSAID, ACE-hæmmer/ARB, metformin, SGLT2, aminoglykosider. Genberegn alle doser."
+},
+{
+"h": "Blod og protein i urinen",
+"d": [],
+"n": "Mistænk glomerulonefritis: nefrolog samme dag."
+}
+],
+"warn": [
+"Rutinemæssig væske til en oligurisk patient med stase: lungeødem",
+"Furosemid for at presse diurese hos en dehydreret patient",
+"Enoxaparin, digoxin eller gabapentin i fuld dosis: akkumulation",
+"At udsætte nødvendig kontrast-CT af frygt"
+],
+"call": [
+"K⁺ ≥ 6,5 eller pH < 7,15 trods behandling, refraktær overhydrering, uræmi → akut dialyse",
+"Kreatinin ≥ 3 × udgangsværdi eller hæmaturi med proteinuri → nefrolog",
+"Inficeret obstruktion → urolog nu"
+],
+"out": [
+"Diurese hver time",
+"K⁺ og kreatinin efter 6-12 timer",
+"Væskebalance",
+"Nefrotoksiske midler seponeret"
+],
+"kw": [
+"nyresvigt",
+"oliguri",
+"kreatinin",
+"anuri",
+"nyre"
+],
+"ref": "KDIGO 2012, NICE NG148"
+},
+{
+"id": "068",
+"sp": "renal",
+"t": "Hvornår der skal dialyseres akut",
+"s": "Livstruende nyrekomplikation, som medicin ikke løser",
+"sev": "max",
+"k": [
+[
+"K⁺ ≥ 6,5",
+"trods behandling"
+],
+[
+"pH < 7,15",
+"trods behandling"
+],
+[
+"Lungeødem",
+"ingen respons på diuretika"
+]
+],
+"ask": [
+"EKG og K⁺",
+"Blodgas, karbamid, kreatinin",
+"Røntgen af thorax eller ultralyd af lunger",
+"Koncentrationer: lithium, salicylat, methanol",
+"Koagulation og trombocytter før kateteret"
+],
+"pearl": "Indikationen er komplikationen, ikke kreatininværdien.",
+"steps": [
+{
+"h": "Gennemgå listen: A E I O U",
+"d": [],
+"n": "Acidose, elektrolytter, intoksikation, overhydrering, uræmi (perikarditis, encefalopati, blødning)."
+},
+{
+"h": "Ring til nefrolog før broen",
+"d": [],
+"n": "Dialyse tager 1-2 timer at starte."
+},
+{
+"h": "Bro: hyperkaliæmi",
+"d": [
+"Calciumgluconat 10 % · 30 ml i.v. over 10 min",
+"Hurtigtvirkende insulin · 10 IE i.v. + glukose 25 g",
+"Salbutamol på forstøver · 10-20 mg"
+],
+"n": "Gentag calcium ved fortsatte EKG-forandringer."
+},
+{
+"h": "Bro: lungeødem",
+"d": [
+"CPAP eller BiPAP",
+"Nitroglycerin · 10-20 mcg/min i.v., titrér til 200 mcg/min"
+],
+"n": "Ved systolisk > 100 mmHg. Furosemid 80 mg i.v. ved nogen diurese."
+},
+{
+"h": "Bro: acidose pH < 7,15",
+"d": [
+"Natriumbicarbonat · 50-100 mEq i.v. over 30-60 min"
+],
+"n": "Kun hvis ikke overhydreret og god ventilation."
+},
+{
+"h": "Uræmisk blødning",
+"d": [
+"Desmopressin · 0,3 mcg/kg i.v."
+],
+"n": "I 50 ml NaCl 0,9 % over 30 min."
+}
+],
+"warn": [
+"At vente på, at karbamid når et tal, mens K⁺ er 7",
+"Suxamethonium ved højt K⁺: brug rocuronium",
+"Perikarditis med ekssudat: udeluk tamponade, undgå heparin"
+],
+"call": [
+"Ethvert kriterium ovenfor → nefrolog og intensiv nu",
+"Ingen dialyse på stedet → overflyt med broen i gang, monitor og calcium klar"
+],
+"out": [
+"EKG hver 30.-60. min",
+"K⁺ hver 1.-2. time",
+"Overflytningstid og kontakt noteret"
+],
+"kw": [
+"dialyse",
+"anuri",
+"uræmi",
+"lithium",
+"overhydrering",
+"perikarditis"
+],
+"ref": "KDIGO 2012, UKKA 2023, EXTRIP"
+},
+{
+"id": "069",
+"sp": "renal",
+"t": "Nyrestensanfald",
+"s": "Pludselige flankesmerter mod lysken, urolig patient",
+"sev": "mod",
+"k": [
+[
+"Rastløs",
+"peritonitis ligger stille"
+],
+[
+"Feber",
+"akut: inficeret sten"
+],
+[
+"> 60 år",
+"udeluk aortaaneurisme"
+]
+],
+"ask": [
+"Urinstix",
+"Kreatinin, hæmatologi",
+"Graviditetstest",
+"Bedside ultralyd: hydronefrose, aorta",
+"Lavdosis-CT uden kontrast ved første episode, feber eller tvivl"
+],
+"pearl": "Første nyrestensanfald efter 60 er et aneurisme, til du har set aorta.",
+"steps": [
+{
+"h": "Førstevalg",
+"d": [
+"Ketorolac · 15 mg i.v.",
+"eller diclofenac · 75 mg i.m."
+],
+"n": "Undgå ved nyresvigt, graviditet, aktivt ulcus."
+},
+{
+"h": "Tillæg eller erstat",
+"d": [
+"Paracetamol · 1 g i.v. over 15 min"
+],
+"n": "Førstevalg ved graviditet."
+},
+{
+"h": "Fortsatte smerter efter 30 min",
+"d": [
+"Morfin · 0,05-0,1 mg/kg langsomt i.v."
+],
+"n": "Titrér 2-3 mg hver 5. min."
+},
+{
+"h": "Opkastning",
+"d": [
+"Ondansetron · 4 mg i.v. over 2-5 min"
+],
+"n": "Væske kun ved dehydrering: forceret hydrering hjælper ikke."
+},
+{
+"h": "Feber eller sepsis med obstruktion",
+"d": [
+"Ceftriaxon · 2 g i.v."
+],
+"n": "Plus akut aflastning med stent eller nefrostomi."
+},
+{
+"h": "Hjem, distal sten 5-10 mm",
+"d": [
+"Tamsulosin · 0,4 mg p.o. dagligt, op til 4 uger",
+"Ibuprofen · 400-600 mg p.o. hver 8. time, 3-5 dage"
+]
+}
+],
+"warn": [
+"Intet blod i urinen udelukker ikke sten",
+"Antibiotika alene ved inficeret obstrueret nyre: septisk shock",
+"NSAID ved én nyre eller svigtende nyre",
+"At overse torsion, ekstrauterin graviditet eller aneurisme"
+],
+"call": [
+"Feber, én nyre, anuri, stigende kreatinin → urolog nu",
+"Ukontrollerede smerter eller sten > 10 mm → urolog, indlæg"
+],
+"out": [
+"Smerter kontrolleret med medicin p.o.",
+"Kreatinin kendt",
+"Kom igen ved feber, manglende vandladning, opkastning",
+"Urolog om 1-2 uger"
+],
+"kw": [
+"nyresten",
+"flankesmerter",
+"hæmaturi",
+"kolik",
+"lyske"
+],
+"ref": "EAU 2024, NICE NG118"
+},
+{
+"id": "070",
+"sp": "renal",
+"t": "Akut urinretention",
+"s": "Smertefuld manglende evne til at lade vandet med fuld blære",
+"sev": "mod",
+"k": [
+[
+"> 300 ml",
+"på blærescanning"
+],
+[
+"Kateter nu",
+"er behandlingen"
+],
+[
+"Svage ben",
+"tænk rygmarv"
+]
+],
+"ask": [
+"Ultralyd af blæren",
+"Urinstix og dyrkning",
+"Kreatinin, K⁺",
+"Perineal sensibilitet, sfinktertonus, kraft i benene",
+"Antikolinergikum, opioid, næsedråber?"
+],
+"pearl": "Agiteret konfus ældre: skan blæren, før du sederer.",
+"steps": [
+{
+"h": "Bedøvende gel",
+"d": [
+"Lidocaingel 2 % · 10-20 ml intrauretralt"
+],
+"n": "Vent 5 min."
+},
+{
+"h": "Anlæg kateter",
+"d": [
+"Foley 14-16 Fr"
+],
+"n": "Stor prostata: 16-18 Fr med Tiemann-spids. Koagler: 3-vejs 22-24 Fr. Fyld først ballonen, når urinen løber."
+},
+{
+"h": "Tøm helt",
+"d": [],
+"n": "Afklemning unødvendig. Notér volumen de første 15 min."
+},
+{
+"h": "Mand med forstørret prostata",
+"d": [
+"Tamsulosin · 0,4 mg p.o. dagligt"
+],
+"n": "Start nu; forsøg uden kateter om 2-3 dage."
+},
+{
+"h": "Diurese > 200 ml/h i 2 timer eller mere",
+"d": [
+"NaCl 0,9 % · erstat halvdelen af timediuresen i.v."
+],
+"n": "Postobstruktiv diurese: indlæg, K⁺ og Na⁺ hver 6. time."
+},
+{
+"h": "Kateteret kan ikke passere",
+"d": [],
+"n": "Højst 2 skånsomme forsøg. Derefter urolog eller ultralydsvejledt suprapubisk."
+}
+],
+"warn": [
+"At forcere kateteret, eller blod ved meatus efter traume: uretralæsion, anlæg ikke kateter",
+"At overse cauda equina: MR i dag",
+"Antibiotika uden infektion",
+"Akut prostatitis: suprapubisk kan være sikrere, ring til urolog"
+],
+"call": [
+"Mislykket kateter, koagler, prostatitis eller uretratraume → urolog",
+"Neurologiske udfald → MR og rygkirurg nu"
+],
+"out": [
+"Tømt volumen noteret",
+"Kreatinin kendt",
+"Udløsende lægemiddel stoppet",
+"Benpose gennemgået; dato for fjernelse af kateter aftalt"
+],
+"kw": [
+"kan ikke tisse",
+"prostata",
+"blære",
+"kateter",
+"suprapubiske smerter"
+],
+"ref": "EAU 2024, AUA 2023, NICE CG97"
+},
+{
+"id": "071",
+"sp": "renal",
+"t": "Rabdomyolyse",
+"s": "Muskelnedbrydning med CK > 5 gange normalen",
+"sev": "high",
+"k": [
+[
+"> 1000 U/l",
+"CK: diagnose"
+],
+[
+"> 5000 U/l",
+"nyren i fare"
+],
+[
+"Colafarvet urin",
+"blod på stix, ingen erytrocytter"
+]
+],
+"ask": [
+"K⁺ og EKG først",
+"CK, kreatinin, blodgas",
+"Calcium, fosfat, urat",
+"Urinstix",
+"Crush, længere tid på gulvet, statin, stoffer, anstrengelse, varme?"
+],
+"pearl": "Stix positiv for blod uden erytrocytter ved mikroskopi = myoglobin.",
+"steps": [
+{
+"h": "Hyperkaliæmi",
+"d": [],
+"n": "Behandl først: det er det, der slår ihjel de første timer."
+},
+{
+"h": "Væske tidligt",
+"d": [
+"Balanceret krystalloid eller NaCl 0,9 % · 1 l/h i.v. de første 2 timer"
+],
+"n": "Reducér, og revurdér hver time hos ældre, hjertesyge eller anuriske."
+},
+{
+"h": "Titrér derefter efter diurese",
+"d": [
+"Balanceret krystalloid eller NaCl 0,9 % · 200-500 ml/h i.v."
+],
+"n": "Mål for diurese 200-300 ml/h, til CK er under 5000 U/l. Blærekateter."
+},
+{
+"h": "Spændt, smertefuld ekstremitet",
+"d": [],
+"n": "Kompartmentsyndrom: kirurg nu til fasciotomi."
+},
+{
+"h": "Lavt calcium",
+"d": [],
+"n": "Behandl kun ved tetani, langt QT eller hyperkaliæmi: det stiger igen af sig selv."
+},
+{
+"h": "Stop årsagen",
+"d": [],
+"n": "Statin, NSAID, stimulantia; køl ved hypertermi."
+}
+],
+"warn": [
+"At hælde væske i en anurisk patient: lungeødem",
+"Bicarbonat, mannitol eller furosemid rutinemæssigt: ingen dokumenteret effekt",
+"En enkelt tidlig CK: den topper efter 24-72 timer",
+"At glemme kompartmentsyndrom efter længere tid på gulvet"
+],
+"call": [
+"Anuri, refraktært K⁺ eller refraktær acidose, overhydrering → nefrolog til dialyse",
+"CK > 5000, stigende kreatinin eller crush → indlæg, intensiv hvis ustabil"
+],
+"out": [
+"Diurese hver time",
+"K⁺ hver 4.-6. time",
+"CK og kreatinin hver 12.-24. time",
+"Ekstremiteter undersøgt igen"
+],
+"kw": [
+"CK",
+"mørk urin",
+"muskelsmerter",
+"crush",
+"fundet på gulvet",
+"statin"
+],
+"ref": "AAST 2022"
+},
+{
+"id": "072",
+"sp": "renal",
+"t": "Dialysepatienten i akutmodtagelsen",
+"s": "Ethvert akut problem hos en patient i dialyse",
+"sev": "high",
+"k": [
+[
+"K⁺ først",
+"uanset klagen"
+],
+[
+"Seneste dialyse",
+"hvor længe, fjernet vægt"
+],
+[
+"Fistelarm",
+"ingen manchet, ingen nåle"
+]
+],
+"ask": [
+"EKG ved ankomst",
+"K⁺, blodgas, glukose, hæmatologi",
+"Seneste dialyse, tørvægt, udeblevne behandlinger",
+"Fistelsvirren eller kateterets indstikssted"
+],
+"pearl": "Dyspnø hos dialysepatient er volumen, indtil andet er bevist. Kraftnedsættelse er kalium.",
+"steps": [
+{
+"h": "EKG-forandringer eller K⁺ ≥ 6",
+"d": [
+"Calciumgluconat 10 % · 30 ml i.v. over 10 min",
+"Hurtigtvirkende insulin · 5-10 IE i.v. + glukose 25 g",
+"Salbutamol på forstøver · 10-20 mg"
+],
+"n": "Arrangér dialyse nu."
+},
+{
+"h": "Lungeødem",
+"d": [
+"CPAP eller BiPAP",
+"Nitroglycerin · 0,4 mg sublingualt hver 5. min, eller 10-20 mcg/min i.v."
+],
+"n": "Ved systolisk > 100 mmHg. Derefter akut dialyse."
+},
+{
+"h": "Feber med dialysekateter",
+"d": [
+"Vancomycin · 25 mg/kg i.v. (højst 3 g)",
+"Cefepim · 2 g i.v."
+],
+"n": "Efter dyrkning fra kateter og vene. Vancomycin ≤ 1 g/h."
+},
+{
+"h": "Blødende fistel",
+"d": [
+"Protamin · 1 mg pr. 100 IE nylig heparin langsomt i.v. (højst 50 mg)"
+],
+"n": "Tryk med fingerspids 15-20 min. Protamin ved heparin inden for de seneste 2-3 timer."
+},
+{
+"h": "Hypotension",
+"d": [
+"NaCl 0,9 % · 250 ml i.v."
+],
+"n": "Revurdér. Tænk sepsis, tamponade, blødning, infarkt."
+},
+{
+"h": "Peritonealdialyse, uklar væske",
+"d": [],
+"n": "Celletælling og dyrkning. > 100 celler/mm³ med > 50 % neutrofile: intraperitoneal antibiotika."
+}
+],
+"warn": [
+"Litervis af væske pr. refleks",
+"Enoxaparin, morfin, gabapentin, magnesium i vanlige doser: akkumulerer",
+"At afvise troponin: se på ændringen"
+],
+"call": [
+"K⁺ ≥ 6,5, lungeødem, udeblevne behandlinger → dialyse nu",
+"Fistelblødning > 20 min, sår eller manglende svirren → karkirurg"
+],
+"out": [
+"K⁺ og blodsukker efter behandling",
+"Svirren til stede",
+"Næste dialyse bekræftet"
+],
+"kw": [
+"hæmodialyse",
+"fistel",
+"kateter",
+"udebleven dialyse",
+"peritonealdialyse"
+],
+"ref": "UKKA 2023, KDOQI 2019, ISPD 2022",
+"ecg": [
+[
+"Spids T-tak",
+"peakedT"
+]
+]
+},
+{
+"id": "073",
+"sp": "renal",
+"t": "Makroskopisk hæmaturi med koagler",
+"s": "Synligt blod i urinen med koagler, risiko for retention",
+"sev": "high",
+"k": [
+[
+"Koagler",
+"stammer fra blæren, kan blokere"
+],
+[
+"3-vejs 22-24 Fr",
+"det rigtige kateter"
+],
+[
+"Smertefri",
+"cancer, til den er udelukket"
+]
+],
+"ask": [
+"Hæmodynamik, hæmatologi, blodtype",
+"Kreatinin, koagulation",
+"Urinstix og dyrkning",
+"Ultralyd af blære og nyrer",
+"Antikoagulantia, traume, nylig urologisk operation?"
+],
+"pearl": "Kontinuerlig skylning fjerner ikke koagler: skyl dem ud manuelt først.",
+"steps": [
+{
+"h": "Ustabil",
+"d": [
+"Balanceret krystalloid · 500 ml i.v.",
+"Erytrocytter ved Hb < 7 g/dl"
+],
+"n": "Grænse 8 g/dl ved hjertesygdom; vent ikke på den ved kraftig blødning."
+},
+{
+"h": "3-vejs-kateter",
+"d": [
+"Lidocaingel 2 % · 10-20 ml",
+"Foley 3-vejs 22-24 Fr"
+]
+},
+{
+"h": "Manuel skylning",
+"d": [
+"NaCl 0,9 % · sprøjter à 50-60 ml"
+],
+"n": "Skyl og aspirér, til der ikke kommer flere koagler."
+},
+{
+"h": "Derefter kontinuerlig skylning",
+"d": [
+"NaCl 0,9 % · 3 l-poser, hastighed til lyserød urin"
+],
+"n": "Mål ind og ud hver time."
+},
+{
+"h": "I AK-behandling",
+"d": [],
+"n": "Pausér dosis. Revertér hvis ustabil: se kortet om revertering af antikoagulantia."
+},
+{
+"h": "Infektion",
+"d": [
+"Ceftriaxon · 1-2 g i.v. dagligt"
+],
+"n": "Feber eller positiv urinstix."
+}
+],
+"warn": [
+"Tyndt kateter: stopper til på minutter",
+"At skylle med blokeret afløb: blæreruptur",
+"At give antikoagulantia skylden: tumorer bløder under AK-behandling, udred alligevel",
+"Tranexamsyre rutinemæssigt: koagler kan blokere ureterne"
+],
+"call": [
+"Koagler ikke fjernet, shock eller ny retention → urolog nu",
+"Traume eller nylig partiel nefrektomi → CT-angiografi"
+],
+"out": [
+"Afløb ≥ indløb",
+"Lyserød urin",
+"Hb efter 6 timer",
+"Cystoskopi og CT-urografi bestilt"
+],
+"kw": [
+"blod i urinen",
+"koagler",
+"blærekræft",
+"retention",
+"antikoagulantia"
+],
+"ref": "EAU 2024, AABB 2023"
+}
+]

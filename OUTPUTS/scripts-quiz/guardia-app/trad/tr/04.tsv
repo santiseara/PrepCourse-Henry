@@ -1,0 +1,596 @@
+1578	Gözle: seri EKG ve troponin, kardiyoloji değerlendirmesi, noninvaziv test.
+1579	Yatır. Akut koroner sendrom olarak tedavi et ve erken anjiyografiyi görüş.
+1580	STEMI, instabilite veya diseksiyon gibi belirgin bir alternatif varsa kullanılmaz. 6 haftada majör olay: yaklaşık %1,7, %17 ve %50. Risk faktörleri: hipertansiyon, yüksek kolesterol, diyabet, obezite, sigara, aile öyküsü.
+1581	CHA2DS2-VASc
+1582	Atriyal fibrilasyonda inme riski
+1583	Kalp yetmezliği veya LV disfonksiyonu
+1584	Hipertansiyon
+1585	< 65 yaş
+1586	65-74 yaş
+1587	≥ 75 yaş
+1588	Diyabet
+1589	Geçirilmiş inme, TİA veya sistemik emboli
+1590	Vasküler hastalık (miyokard infarktüsü, periferik arter hastalığı, aort plağı)
+1591	Kadın cinsiyet
+1592	İnmeyi önlemek için antikoagülasyon gerekmez.
+1593	Düşük-orta
+1594	Tek puan kadın cinsiyetten geliyorsa: antikoagülasyon yok. 1 puanlı erkek: düşün.
+1595	Erkek ≥ 2 veya kadın ≥ 3: antikoagüle et, tercihen DOAK. 2 puanlı kadın: düşün.
+1596	Orta veya ağır mitral darlığı ya da mekanik kapak: skordan bağımsız varfarin. ESC 2024 cinsiyetsiz sürümü kullanır (CHA2DS2-VA): 1'den itibaren düşün, 2'den itibaren öner. Kardiyoversiyon ayrı bir antikoagülasyon planı gerektirir.
+1597	HAS-BLED
+1598	Antikoagülan altında kanama riski
+1599	Kontrolsüz hipertansiyon (sistolik > 160 mmHg)
+1600	Bozuk böbrek fonksiyonu (diyaliz, nakil veya kreatinin > 2,26 mg/dL [200 mcmol/L])
+1601	Bozuk karaciğer fonksiyonu (siroz, bilirubin normalin > 2 katı veya transaminazlar > 3 katı)
+1602	Geçirilmiş inme
+1603	Geçirilmiş majör kanama veya yatkınlık
+1604	Varfarin altında labil INR
+1605	Yaş > 65
+1606	Antiagregan veya NSAİİ
+1607	Haftada ≥ 8 kadeh alkol
+1608	Düşük-orta risk
+1609	Endikasyon varsa antikoagüle et. Olağan takip.
+1610	Değiştirilebilir faktörleri düzelt: TA, NSAİİ, alkol, INR. Erken kontrol.
+1611	Yüksek skor antikoagülanı vermemek için gerekçe değildir.
+1612	NIHSS
+1613	İnme şiddeti
+1614	1a. Bilinç düzeyi
+1615	Uyanık
+1616	Uykuya eğilimli, hafif uyaranla uyanır
+1617	Tekrarlayan veya ağrılı uyaran gerekir
+1618	Koma veya yalnızca refleks yanıt
+1619	1b. Sorular: ay ve yaş
+1620	İkisi de doğru
+1621	Biri doğru
+1622	Hiçbiri doğru değil
+1623	1c. Emirler: gözünü kapat, yumruk yap
+1624	İkisini de yapar
+1625	Birini yapar
+1626	Hiçbirini yapmaz
+1627	2. Yatay bakış
+1628	Kısmi bakış felci
+1629	Zorlu deviasyon
+1630	3. Görme alanı
+1631	Parsiyel hemianopsi
+1632	Komplet hemianopsi
+1633	Bilateral veya kör
+1634	4. Fasiyal paralizi
+1635	Minör
+1636	Parsiyel (alt yüz)
+1637	Komplet
+1638	5a. Sol kol, 10 saniye
+1639	Düşme yok
+1640	Düşer, yatağa değmez
+1641	Yerçekimine karşı biraz çaba
+1642	Yerçekimine karşı çaba yok
+1643	Hareket yok
+1644	5b. Sağ kol, 10 saniye
+1645	6a. Sol bacak, 5 saniye
+1646	6b. Sağ bacak, 5 saniye
+1647	7. Ekstremite ataksisi
+1648	Yok
+1649	Bir ekstremite
+1650	İki ekstremite
+1651	8. Duyu
+1652	Hafif-orta kayıp
+1653	Ağır veya tam kayıp
+1654	9. Dil
+1655	Hafif-orta afazi
+1656	Ağır afazi
+1657	Mutizm veya global afazi
+1658	10. Dizartri
+1659	Hafif-orta
+1660	Ağır veya anlaşılmaz
+1661	11. Sönme ve ihmal
+1662	Tek modalite
+1663	Ağır veya birden fazla modalite
+1664	Puanlanan defisit yok
+1665	İnmeyi dışlamaz: yürüyüş, denge ve geçici semptomları değerlendir.
+1666	Minör inme
+1667	Defisit özürlülük yaratıyorsa akut inme olarak tedavi et: trombolizi değerlendir. Yaratmıyorsa kanama dışlanınca ikili antiagregan.
+1668	Orta şiddette inme
+1669	Zaman penceresindeyse ve kontrendikasyon yoksa tromboliz. BT anjiyografi: 6 puandan itibaren trombektomiyi değerlendir.
+1670	Orta-ağır inme
+1671	Uygunsa tromboliz ve acil trombektomi değerlendirmesi. İnme ünitesi.
+1672	Ağır inme
+1673	Aynı reperfüzyon değerlendirmesi. Hava yolunu ve beyin ödemini izle. YBÜ veya inme ünitesi.
+1674	Yapabileceğini düşündüğünü değil, yaptığını puanla. Posterior dolaşım inmesini olduğundan hafif gösterir. Ampütasyon, eklem füzyonu veya entübasyon: test edilemez yaz, 0 puan.
+1675	qSOFA
+1676	Enfeksiyon şüphesi: kötü sonlanım riski
+1677	Solunum sayısı ≥ 22/dk
+1678	Bilinç değişikliği (GKS < 15)
+1679	Sistolik ≤ 100 mmHg
+1680	qSOFA'ya göre yüksek risk değil
+1681	Sepsisi dışlamaz. Şüphen varsa: laktat, NEWS2 ve SOFA.
+1682	Olası sepsis olarak tedavi et: laktat, kültürler, erken antibiyotik, organ disfonksiyonu ara, yakın monitörizasyon.
+1683	Surviving Sepsis Campaign, düşük duyarlılığı nedeniyle qSOFA'nın tek tarama aracı olarak kullanılmasını önermez.
+1684	SOFA
+1685	Sepsis şüphesinde organ disfonksiyonu
+1686	Solunum: PaO2/FiO2, mmHg
+1687	200-299 veya solunum desteği olmadan < 200
+1688	Solunum desteğiyle 100-199
+1689	Solunum desteğiyle < 100
+1690	Trombosit × 1000/mm³
+1691	Bilirubin, mg/dL [mcmol/L]
+1692	Kardiyovasküler (dozlar mcg/kg/dk, ≥ 1 saat)
+1693	OAB ≥ 70 mmHg
+1694	OAB < 70 mmHg
+1695	Dopamin ≤ 5 veya herhangi bir dozda dobutamin
+1696	Dopamin > 5 veya adrenalin ya da noradrenalin ≤ 0,1
+1697	Dopamin > 15 veya adrenalin ya da noradrenalin > 0,1
+1698	Kreatinin, mg/dL [mcmol/L] veya idrar çıkışı
+1699	3,5-4,9 [300-440] veya idrar < 500 ml/gün
+1700	≥ 5,0 [> 440] veya idrar < 200 ml/gün
+1701	Belirgin disfonksiyon yok
+1702	Tanım gereği sepsis olası değil, ancak enfeksiyon şüphesi varsa yeniden değerlendir.
+1703	Organ disfonksiyonu
+1704	Enfeksiyona bağlı ≥ 2 puanlık akut artışsa: sepsis. Antibiyotik, laktat, sıvı, kaynak kontrolü.
+1705	Orta-ağır disfonksiyon
+1706	Birden fazla organ tutulumlu sepsis: YBÜ değerlendirmesi.
+1707	Ağır çoklu organ disfonksiyonu
+1708	Hemen YBÜ. Mortalite çok yüksek.
+1709	Önemli olan bazale göre değişimdir (bilinen hastalık yoksa 0 kabul et). ≥ 2 puanlık artışta hastane mortalitesi yaklaşık %10'dur. Farklı eşikli güncel SOFA-2 sürümü 2025'te yayımlandı: bu, Sepsis-3 tanımında kullanılan özgün sürümdür.
+1710	NEWS2
+1711	Kötüleşmenin erken saptanması
+1712	Solunum sayısı (/dk)
+1713	SpO2: çoğu hastada skala 1; skala 2 yalnızca doğrulanmış hiperkapnik yetmezlikte (hedef %88-92)
+1714	Skala 1: ≥ %96
+1715	Skala 1: %94-95
+1716	Skala 1: %92-93
+1717	Skala 1: ≤ %91
+1718	Skala 2: %88-92 veya oda havasında ≥ %93
+1719	Skala 2: %86-87 veya oksijenle %93-94
+1720	Skala 2: %84-85 veya oksijenle %95-96
+1721	Skala 2: ≤ %83 veya oksijenle ≥ %97
+1722	Oda havası veya oksijen
+1723	Oda havası
+1724	Oksijen desteği
+1725	Sistolik TA (mmHg)
+1726	Nabız (/dk)
+1727	Bilinç
+1728	Yeni konfüzyon veya yalnızca sese ya da ağrıya yanıt veya yanıtsız
+1729	Vücut ısısı
+1730	36,1-38,0 °C
+1731	35,1-36,0 °C
+1732	38,1-39,0 °C
+1733	≥ 39,1 °C
+1734	≤ 35,0 °C
+1735	Düşük
+1736	Serviste izlem: 0 puanda 12 saatte bir, 1-4 puanda 4-6 saatte bir. Tek parametre 3 puansa: acil değerlendirme ve saatlik izlem.
+1737	Orta
+1738	Acil hekim değerlendirmesi. En az saatlik izlem. Sepsisi düşün.
+1739	Yüksek
+1740	Yoğun bakım ekibince ivedi değerlendirme. Sürekli monitörizasyon.
+1741	16 yaş altında ve gebelikte kullanılmaz.
+1742	Glasgow-Blatchford skoru
+1743	Üst GİS kanaması: kim eve gidebilir
+1744	BUN, mg/dL [üre, mmol/L]
+1745	Hemoglobin, g/dL
+1746	Erkek ≥ 13 veya kadın ≥ 12
+1747	Erkek 12,0-12,9
+1748	Erkek 10,0-11,9
+1749	Erkek < 10
+1750	Kadın 10,0-11,9
+1751	Kadın < 10
+1752	Nabız ≥ 100/dk
+1753	Melena
+1754	Senkop
+1755	Karaciğer hastalığı
+1756	Kalp yetmezliği
+1757	Çok düşük risk
+1758	Başka yatış nedeni yoksa erken ayaktan endoskopiyle taburcu et.
+1759	Yatış gerekir
+1760	Proton pompa inhibitörü, resüsitasyon ve 24 saat içinde endoskopi.
+1761	Endoskopik tedavi veya transfüzyon ihtimali yüksek. Monitörlü yatak, resüsitasyon, stabil olunca 24 saat içinde endoskopi.
+1762	Valide edilmiş tek taburculuk eşiği 0-1'dir.
+1763	Kanada kafa BT kuralı
+1764	Minör kafa travması: kime BT
+1765	Travmadan 2 saat sonra GKS < 15 (yüksek risk)
+1766	Açık veya çökme kırığı şüphesi (yüksek risk)
+1767	Herhangi bir kafa tabanı kırığı bulgusu (yüksek risk)
+1768	Kusma ≥ 2 kez (yüksek risk)
+1769	Yaş ≥ 65 (yüksek risk)
+1770	Darbeden önceki ≥ 30 dk için amnezi (orta risk)
+1771	Tehlikeli mekanizma: araç çarpan yaya, araçtan fırlama, > 1 m veya 5 basamaktan düşme (orta risk)
+1772	BT gerekmez
+1773	Muayenenin kalanı normalse yazılı uyarı bulguları ve refakatçiyle taburcu et.
+1774	BT endikasyonu var
+1775	Beyin BT iste. Yüksek risk kriterleri nöroşirürjik girişimi öngörür.
+1776	Yalnızca GKS 13-15 ve tanıklı bilinç kaybı, amnezi veya dezoryantasyon varsa. Antikoagülan, kanama bozukluğu, nöbet, fokal defisit, gebelik veya < 16 yaşta uygulama: doğrudan BT kararı ver.
+1777	Kanada C-omurga kuralı
+1778	Uyanık, stabil travmada servikal görüntüleme
+1779	Tehlikeli mekanizma: ≥ 1 m veya 5 basamaktan düşme, aksiyel yüklenme, yüksek hızlı kaza, takla, araçtan fırlama, motorlu eğlence aracı, bisiklet çarpışması
+1780	Ekstremitelerde parestezi
+1781	Düşük risk faktörü YOK. Düşük risk faktörleri: basit arkadan çarpma, acilde oturabilme, herhangi bir anda yürümüş olma, geç başlayan boyun ağrısı, orta hat hassasiyeti olmaması
+1782	Boynunu aktif olarak sağa ve sola 45° çeviremiyor
+1783	Görüntüleme gerekmez
+1784	Boyunluğu çıkar.
+1785	Servikal omurgayı görüntüle
+1786	İmmobilizasyonu sürdür ve BT iste.
+1787	Yalnızca GKS 15 ve stabil hastada. Yüksek risk faktörü varsa veya düşük risk faktörü yoksa rotasyonu test etme: önce görüntüle. Bilinen omurga hastalığı, servikal cerrahi öyküsü, akut paralizi, gebelik veya < 16 yaşta kullanılmaz.
+1788	NEXUS kriterleri
+1789	Künt travmada servikal görüntüleme
+1790	Servikal orta hat hassasiyeti
+1791	Fokal nörolojik defisit
+1792	Uyanıklık düzeyinde değişiklik
+1793	İntoksikasyon
+1794	Dikkat dağıtan ağrılı yaralanma
+1795	Servikal omurga klinik olarak temiz.
+1796	65 yaş üstünde güvenilirliği düşük: BT eşiğini düşük tut.
+1797	Ottawa ayak bileği ve ayak kuralları
+1798	Ayak bileği veya ayak burkulması: kime grafi
+1799	Lateral malleolün arka kenarında veya ucunda kemik hassasiyeti (distal 6 cm)
+1800	Medial malleolün arka kenarında veya ucunda kemik hassasiyeti (distal 6 cm)
+1801	Beşinci metatars tabanında kemik hassasiyeti
+1802	Naviküler kemikte hassasiyet
+1803	Hem olay anında hem acilde 4 adım atamama
+1804	Grafi gerekmez
+1805	Burkulma gibi tedavi et: kompresyon, erken yük verme, analjezi. 5-7 günde yürüyemiyorsa kontrol.
+1806	Grafi endikasyonu var
+1807	Malleol hassasiyeti → ayak bileği grafisi. Orta ayak hassasiyeti → ayak grafisi. Yük veremiyor → ağrılı bölgenin grafisi.
+1808	Malleol bölgesinde veya orta ayakta ağrı şarttır. İntoksikasyon, nöropati, dikkat dağıtan başka yaralanma veya belirgin şişlikte güvenilir değildir.
+1809	Ottawa diz kuralı
+1810	Diz travması: kime grafi
+1811	Yaş ≥ 55
+1812	İzole patella hassasiyeti
+1813	Fibula başında hassasiyet
+1814	90° fleksiyon yapamama
+1815	Yumuşak doku yaralanması: analjezi ve 5-7 günde kontrol. Bağları ve ekstansör mekanizmayı muayene et.
+1816	Diz grafisi iste.
+1817	< 7 günlük akut yaralanmalar için. Normal grafi, damar yaralanmalı diz çıkığını dışlamaz: nabızları kontrol et.
+1818	Alvarado skoru
+1819	Apandisit şüphesi
+1820	Sağ alt kadrana göç eden ağrı
+1821	İştahsızlık (veya idrarda keton)
+1822	Bulantı veya kusma
+1823	Sağ alt kadran hassasiyeti
+1824	Rebound hassasiyet
+1825	Vücut ısısı ≥ 37,3 °C
+1826	Lökosit > 10.000/mm³
+1827	Nötrofil > %75 (sola kayma)
+1828	Düşük olasılık
+1829	Başka tanı ara. Yalnızca 12-24 saatte yeniden değerlendirmek üzere taburcu et.
+1830	Orta
+1831	USG veya BT ve gözlem.
+1832	Yüksek olasılık
+1833	Cerrahi konsültasyon, oral kapalı, analjezi, antibiyotik. Erişkinlerin çoğunda görüntüleme.
+1834	Kadınlarda olduğundan yüksek çıkar: her zaman gebelik testi iste ve jinekolojik nedenleri düşün. Yaşlıda güvenilirliği düşük: BT eşiğini düşük tut.
+1835	BISAP
+1836	Akut pankreatit: erken şiddet
+1837	BUN > 25 mg/dL (üre > 8,9 mmol/L)
+1838	Bilinç bozukluğu (GKS < 15)
+1839	SIRS: 2 veya daha fazla kriter
+1840	Yaş > 60
+1841	Görüntülemede plevral efüzyon
+1842	Daha düşük risk
+1843	Servis: ölçülü sıvı, analjezi, erken oral beslenme. 24-48 saatte tekrarla.
+1844	Organ yetmezliği ve ölüm riski daha yüksek: monitörlü yatak ve YBÜ değerlendirmesi.
+1845	İlk 24 saatin verileri kullanılır. SIRS: vücut ısısı < 36 veya > 38 °C, nabız > 90, solunum sayısı > 20 veya PaCO2 < 32 mmHg, lökosit < 4.000 veya > 12.000 veya çomak > %10.
+1846	CIWA-Ar
+1847	Alkol yoksunluğunun şiddeti
+1848	Hafif bulantı, kusma yok
+1849	Hafif ile aralıklı bulantı arası: 2
+1850	Hafif ile aralıklı bulantı arası: 3
+1851	Öğürmeyle aralıklı bulantı
+1852	Aralıklı ile sürekli arası: 5
+1853	Aralıklı ile sürekli arası: 6
+1854	Sürekli bulantı, sık kusma
+1855	Tremor, kollar uzatılmış
+1856	Görülmez, parmak ucundan hissedilir
+1857	Hissedilen ile orta arası: 2
+1858	Hissedilen ile orta arası: 3
+1859	Kollar uzatılınca orta şiddette
+1860	Orta ile ağır arası: 5
+1861	Orta ile ağır arası: 6
+1862	Kollar uzatılmadan da ağır
+1863	Terleme
+1864	Görünür terleme yok
+1865	Zor fark edilir, avuç içi nemli
+1866	Nemli avuç ile ter damlası arası: 2
+1867	Nemli avuç ile ter damlası arası: 3
+1868	Alında ter damlaları
+1869	Damla ile sırılsıklam arası: 5
+1870	Damla ile sırılsıklam arası: 6
+1871	Sırılsıklam terleme
+1872	Anksiyete
+1873	Yok, rahat
+1874	Hafif anksiyöz
+1875	Hafif ile orta arası: 2
+1876	Hafif ile orta arası: 3
+1877	Orta derecede anksiyöz veya tedirgin
+1878	Orta ile panik arası: 5
+1879	Orta ile panik arası: 6
+1880	Akut panik
+1881	Ajitasyon
+1882	Normal aktivite
+1883	Normalden biraz fazla
+1884	Hafif ile orta arası: 2
+1885	Hafif ile orta arası: 3
+1886	Orta derecede kıpır kıpır ve huzursuz
+1887	Sürekli dolaşır veya çırpınır
+1888	Dokunsal bozukluklar (kaşıntı, karıncalanma, yanma)
+1889	Çok hafif
+1890	Hafif
+1891	Orta-ağır halüsinasyonlar
+1892	Ağır halüsinasyonlar
+1893	Aşırı ağır halüsinasyonlar
+1894	Sürekli halüsinasyonlar
+1895	İşitsel bozukluklar
+1896	Görsel bozukluklar
+1897	Baş ağrısı veya başta dolgunluk
+1898	Orta-ağır
+1899	Çok ağır
+1900	Aşırı ağır
+1901	Oryantasyon
+1902	Oryante, ardışık toplama yapar
+1903	Ardışık toplama yapamaz veya tarihten emin değil
+1904	Tarihte en fazla 2 gün yanılır
+1905	Tarihte 2 günden fazla yanılır
+1906	Yer veya kişiye dezoryante
+1907	Tiamin, hidrasyon, 4-6 saatte bir yeniden değerlendir. Birçok protokol 8 puandan itibaren benzodiazepin verir.
+1908	Semptoma göre benzodiazepin: diazepam 10 mg PO veya karaciğer hastalığında ya da yaşlıda lorazepam 2 mg. 1 saat sonra yeniden değerlendir.
+1909	Yüklemeli benzodiazepin, monitörlü yatak. Deliryum, nöbet veya yanıtsızlıkta YBÜ'yü değerlendir.
+1910	İletişim kurabilen hasta gerekir. Yoksunluk tanısı koydurmaz: önce enfeksiyon, kafa travması ve hipoglisemiyi dışla. Nöbet veya deliryum tremens öyküsü: düşük skorda bile tedavi et.
+1911	ABCD2
+1912	TİA sonrası erken inme riski
+1913	Yaş ≥ 60
+1914	Başvuruda TA ≥ 140/90 mmHg
+1915	Klinik özellikler
+1916	Diğer
+1917	Güçsüzlük olmadan konuşma bozukluğu
+1918	Tek taraflı güçsüzlük
+1919	Süre
+1920	< 10 dk
+1921	10-59 dk
+1922	≥ 60 dk
+1923	Düşük skor
+1924	TİA yeniyse yine de 24 saat içinde beyin ve damar görüntülemesi ve uzman değerlendirmesi gerekir. Aspirin.
+1925	Orta risk
+1926	Bugün beyin ve damar görüntülemesi. 24 saat içinde başlanırsa ve kanama riski yoksa 21 gün ikili antiagregan.
+1927	Yatır veya gözle. Aynı görüntüleme ve ikili antiagregan tedavi.
+1928	2 günde inme: %1,0, %4,1 ve %8,1. Taburculuk için tek başına kullanma: karotis darlığı ve atriyal fibrilasyon puanlanmaz. Atriyal fibrilasyonda bunun yerine antikoagüle et.
+1929	Hunt-Hess skalası
+1930	Subaraknoid kanamanın klinik şiddeti
+1931	En kötü klinik durum
+1932	Asemptomatik veya hafif baş ağrısı ve hafif ense sertliği
+1933	Orta-ağır baş ağrısı, ense sertliği, kraniyal sinir felci dışında defisit yok
+1934	Uykuya eğilimli, konfüze veya hafif fokal defisit
+1935	Stupor, orta-ağır hemiparezi
+1936	Derin koma, deserebre postür
+1937	İyi derece
+1938	TA ve ağrı kontrolü, nimodipin, acil nöroşirürji ve erken anevrizma tedavisi.
+1939	Ara derece
+1940	YBÜ. Kötüleşirse BT'yi tekrarla: hidrosefali ve yeniden kanama ara.
+1941	Kötü derece
+1942	Hava yolunu güvenceye al, YBÜ, hidrosefali varsa acil ventriküler drenaj. Yalnızca dereceye bakarak tedaviden vazgeçme.
+1943	Dereceyi ilk resüsitasyondan sonra belirle.
+1944	Kanada senkop risk skoru
+1945	Senkop sonrası 30 günlük risk
+1946	Vazovagal senkopa yatkınlık (sıcak ortam, uzun süre ayakta kalma, korku, ağrı veya heyecan)
+1947	Kalp hastalığı öyküsü
+1948	Herhangi bir sistolik TA < 90 veya > 180 mmHg
+1949	99. persentil üzerinde troponin
+1950	Anormal QRS aksı (< -30° veya > 100°)
+1951	QRS > 130 ms
+1952	Düzeltilmiş QT > 480 ms
+1953	Acil değerlendirmesi sonundaki tanı
+1954	Ne vazovagal ne kardiyak
+1955	Vazovagal senkop
+1956	Kardiyak senkop
+1957	Önerilerle taburcu et.
+1958	Rutin kontrolle taburcu et.
+1959	Orta risk
+1960	Gözle veya kısa sürede ayaktan ritim takibi ayarla, ortak karar.
+1961	EKG monitörizasyonu ve kardiyolojiyle yatır.
+1962	Çok yüksek risk
+1963	Sürekli monitörizasyonla yatır. Acil kardiyoloji.
+1964	Yalnızca acilde ciddi neden bulunmadıysa uygula. Troponin yalnızca klinik endikasyonla: istenmediyse 0 puan. Kalp hastalığı: koroner, kapak, kardiyomiyopati, kalp yetmezliği veya aritmi.
+1965	Basitleştirilmiş PESI
+1966	Doğrulanmış PE: erken mortalite ve ayaktan tedavi
+1967	Yaş > 80
+1968	Kanser
+1969	Kronik kalp yetmezliği veya kronik akciğer hastalığı
+1970	Kalp hızı ≥ 110/dk
+1971	Sistolik < 100 mmHg
+1972	SpO2 < %90
+1973	30 günlük mortalite yaklaşık %1. Sağ ventrikül disfonksiyonu ve kanama riski yoksa, desteği iyiyse evde tedavi.
+1974	Düşük risk değil
+1975	30 günlük mortalite yaklaşık %11. Yatır. Troponin ve sağ ventrikül görüntülemesi.
+1976	Şok veya kalıcı hipotansiyon, skor ne olursa olsun yüksek riskli PE'dir: reperfüzyonu değerlendir.
+1977	UA/NSTEMI için TIMI skoru
+1978	ST yükselmesiz akut koroner sendromda risk
+1979	≥ 3 koroner risk faktörü
+1980	Bilinen koroner darlık ≥ %50
+1981	Son 7 günde aspirin kullanımı
+1982	Son 24 saatte ≥ 2 anjina atağı
+1983	ST deviasyonu ≥ 0,5 mm
+1984	Yükselmiş kardiyak belirteçler
+1985	Seri EKG ve troponin. Tek başına taburculuğa izin vermez.
+1986	Yatır, antitrombotik tedavi, genelde erken invaziv strateji tercih edilir.
+1987	Koroner yoğun bakıma yatır. Erken anjiyografi, 24 saat içinde.
+1988	14 günlük olay: 0-1 puan %4,7, 2 puan %8,3, 3 puan %13,2, 4 puan %19,9, 5 puan %26,2, 6-7 puan %40,9. İnstabilite veya dirençli ağrı: skor ne olursa olsun hemen anjiyografi.
+1989	Killip sınıflaması
+1990	Miyokard infarktüsünde kalp yetmezliği
+1991	Klinik bulgular
+1992	I: kalp yetmezliği bulgusu yok
+1993	II: akciğerlerin alt yarısında raller, üçüncü kalp sesi veya juguler venöz dolgunluk
+1994	III: akut akciğer ödemi
+1995	IV: kardiyojenik şok
+1996	Sınıf I
+1997	Standart infarktüs tedavisi ve reperfüzyon.
+1998	Sınıf II
+1999	Konjesyon varsa loop diüretik. Erken IV beta blokerden kaçın.
+2000	Sınıf III
+2001	Noninvaziv ventilasyon, TA izin verirse nitrat, diüretik. Acil anjiyografi.
+2002	Sınıf IV
+2003	Başlangıçtan geçen süreye bakmadan acil revaskülarizasyon. Noradrenalin, EKO, YBÜ.
+2004	1967'deki özgün mortalite %6, %17, %38 ve %81 idi. Bugün çok daha düşük, ama sıralama hâlâ geçerli.
+2005	Child-Pugh
+2006	Sirozun şiddeti
+2007	Albümin
+2008	> 3,5 g/dL
+2009	2,8-3,5 g/dL
+2010	< 2,8 g/dL
+2011	INR
+2012	Asit
+2013	Hafif veya ilaçla kontrollü
+2014	Orta-ağır veya refrakter
+2015	Ensefalopati
+2016	Evre 1-2
+2017	Evre 3-4
+2018	Sınıf A
+2019	Kompanse. Olağan takip.
+2020	Sınıf B
+2021	Belirgin bozulma. Karaciğerde metabolize olan ilaçları ayarla.
+2022	Sınıf C
+2023	Dekompanse. NSAİİ ve sedatiflerden kaçın. Hepatoloji ve nakil merkeziyle görüş.
+2024	Varis kanamasında sınıf C (10-13) veya endoskopide aktif kanamalı sınıf B > 7: 72 saat içinde erken TIPS düşün.
+2025	RASS
+2026	Sedasyon ve ajitasyon
+2027	Önce gözle, sonra konuş, sonra uyar
+2028	0: uyanık ve sakin
+2029	+4: saldırgan, personel için tehlikeli
+2030	+3: çok ajite, tüpleri çeker
+2031	+2: ajite, ventilatörle uyumsuz
+2032	+1: huzursuz, anksiyöz
+2033	-1: uykuya eğilimli, sese göz teması > 10 sn
+2034	-2: hafif sedasyon, sese göz teması < 10 sn
+2035	-3: sese hareket eder veya göz açar, göz teması yok
+2036	-4: sese yanıt yok, fiziksel uyaranla hareket eder
+2037	-5: hiç yanıt yok
+2038	Derin sedasyon
+2039	Derin sedasyon hedeflenmiyorsa sedasyonu azalt: nöromüsküler blok, ağır ARDS, status epileptikus, kafa içi basınç artışı.
+2040	Olağan hedef
+2041	Hafif sedasyon veya sakin. Sürdür.
+2042	Huzursuz
+2043	Ağrı, hipoksemi, dolu mesane, deliryum ara. Önce analjezi.
+2044	Ajite
+2045	Hava yolunu ve personeli koru. Hipoksemi, ağrı ve ventilatör uyumsuzluğunu düzelt, sonra sedasyonu ayarla.
+2046	-4 veya -5'te deliryum değerlendirilemez.
+2047	4AT
+2048	2 dakikadan kısa sürede deliryum
+2049	Uyanıklık
+2050	Normal veya uyandırılınca < 10 sn uykulu, sonra normal
+2051	Belirgin anormal
+2052	AMT4: yaş, doğum tarihi, yer, içinde bulunulan yıl
+2053	Hata yok
+2054	1 hata
+2055	2 veya daha fazla hata ya da test edilemez
+2056	Dikkat: ayları geriye doğru sayma
+2057	7 ay veya daha fazlası doğru
+2058	Başlar ama < 7 ay veya reddeder
+2059	Test edilemez: halsiz, uykulu, dikkatsiz
+2060	Akut değişim veya dalgalı seyir
+2061	Deliryum olası değil
+2062	Ağır kognitif bozukluk da olası değil. Öykü eksikse veya hasta değişirse tekrarla.
+2063	Olası kognitif bozukluk
+2064	Deliryum daha az olası ama dışlanmadı. Aileye bazal durumu sor.
+2065	Olası deliryum
+2066	Nedeni hemen ara: enfeksiyon, ilaçlar, idrar retansiyonu, ağrı, hipoksemi, kan şekeri, sodyum, kafa travması.
+2067	Akut değişim: uyanıklık, kognisyon veya mental fonksiyonda son 2 haftada gelişen ve son 24 saatte süren belirgin değişiklik.
+2068	Şok indeksi
+2069	Travmada gizli hipovolemi: nabız / sistolik TA
+2070	Nabız / sistolik TA
+2071	0,6 - < 1,0
+2072	1,0 - < 1,4
+2073	Şok yok
+2074	Yeniden değerlendirmeyi sürdür: eğilim tek değerden önemlidir.
+2075	Hafif şok veya normal
+2076	İstirahatte 0,7'ye kadar olağandır. 0,9 üstünde aktif olarak kanama ara.
+2077	Orta derecede şok
+2078	Kanamayı bul ve durdur. Kan ürünleri hazır, travmadan < 3 saat geçtiyse traneksamik asit.
+2079	Ağır şok
+2080	Masif transfüzyonu ve acil kanama kontrolünü başlat.
+2081	Puan yalnızca aralığı gösterir. Örnek: nabız 110, sistolik 100 = 1,1. Beta bloker, pacemaker, ileri yaş veya sporcularda yalancı düşük. Postpartum kanamada ≥ 0,9 zaten alarmdır.
+2082	LRINEC
+2083	Nekrotizan fasiit: laboratuvar riski
+2084	CRP ≥ 150 mg/L
+2085	Lökosit (/mm³)
+2086	Sodyum < 135 mEq/L
+2087	Kreatinin > 1,6 mg/dL [141 mcmol/L]
+2088	Kan şekeri > 180 mg/dL [10 mmol/L]
+2089	Düşük skor
+2090	Dışlamaz. Ağrı muayeneyle orantısızsa yine de cerrahiyi ara.
+2091	Kuvvetli şüphe: hemen cerrahi konsültasyon, geniş spektrumlu antibiyotik.
+2092	Çok olası: acil cerrahi eksplorasyon, klindamisin veya linezolid içeren antibiyotik.
+2093	Duyarlılığı düşük. Tanı klinik ve cerrahidir: skor veya görüntüleme için eksplorasyonu asla geciktirme.
+2094	LEMON
+2095	Zor entübasyonu öngörme
+2096	Bak: yüz travması
+2097	Bak: büyük kesici dişler
+2098	Bak: sakal veya bıyık
+2099	Bak: büyük dil
+2100	Ölç: ağız açıklığı < 3 parmak
+2101	Ölç: çene-hiyoid < 3 parmak
+2102	Ölç: hiyoid-tiroid çentiği < 2 parmak
+2103	Mallampati III veya IV
+2104	Obstrüksiyon: epiglottit, apse, tümör, hematom, stridor
+2105	Boyun hareketi kısıtlı veya boyunluk
+2106	Öngördürücü yok
+2107	Yine de zor olabilir: her zaman B planı ve supraglottik araç hazır olsun.
+2108	Olası zor hava yolu
+2109	En deneyimli uygulayıcı, ilk seçenek videolaringoskop ve buji, optimal preoksijenasyon, krikotirotomi seti açık. Uyanık tekniği düşün.
+2110	Puan arttıkça zorluk artar ama valide bir eşik yoktur. Tek başına obstrüksiyon yardım çağırmak için yeterlidir.
+2111	McIsaac modifiye Centor skoru
+2112	Boğaz ağrısı: kime streptokok testi
+2113	Vücut ısısı > 38 °C
+2114	Öksürük yok
+2115	Hassas ön servikal lenf nodları
+2116	Tonsillerde şişlik veya eksüda
+2117	15-44 yaş
+2118	≥ 45 yaş
+2119	Test yok, antibiyotik yok. Semptomatik tedavi.
+2120	Hızlı test veya kültür. Yalnızca pozitifse antibiyotik.
+2121	Test yap, pozitifse tedavi et. Test yoksa antibiyotik düşün.
+2122	Önce tehlikeli boğaz ağrısını dışla: salya akması, trismus, stridor, boğuk ses, boyunda şişlik. Tedavi edilecekse: penisilin V 10 gün 12 saatte bir 500 mg PO.
+2123	FOUR skoru
+2124	Koma, entübe hastada geçerli
+2125	Göz yanıtı
+2126	Açık veya açılır, takip eder ya da emirle kırpar
+2127	Açık ama takip etmez
+2128	Kapalı, yüksek sese açar
+2129	Kapalı, ağrıya açar
+2130	Ağrıyla da kapalı
+2131	Motor yanıt
+2132	Başparmak kaldırma, yumruk veya zafer işareti
+2133	Ağrıyı lokalize eder
+2134	Ağrıya fleksiyon
+2135	Ağrıya ekstansiyon
+2136	Yanıt yok veya jeneralize miyoklonik status
+2137	Beyin sapı refleksleri
+2138	Pupil ve kornea refleksleri var
+2139	Bir pupil dilate ve fikse
+2140	Pupil veya kornea refleksi yok
+2141	Pupil ve kornea refleksleri yok
+2142	Pupil, kornea ve öksürük refleksleri yok
+2143	Solunum
+2144	Entübe değil, düzenli solunum
+2145	Entübe değil, Cheyne-Stokes
+2146	Entübe değil, düzensiz
+2147	Ventilatör hızının üstünde soluyor
+2148	Ventilatör hızında soluyor veya apne
+2149	Hiç yanıt yok
+2150	Sedasyon, hipotermi, intoksikasyon ve nöromüsküler bloğu dışla. Sonra resmî beyin ölümü değerlendirmesini düşün.
+2151	Ağır bozukluk
+2152	Hava yolunu güvenceye al, acil BT, herniasyon bulgusu varsa kafa içi basınç artışını tedavi et.
+2153	Bozuk
+2154	Nedeni bul. Saat başı tekrarla: düşüş alarmdır.
+2155	Bu skalada bozukluk yok.
+2156	Aralıklar tanımlayıcıdır: evrensel bir eşik yoktur. Toplam düştükçe mortalite artar.
+2157	Revize travma skoru (triyaj)
+2158	İlk temasta travma triyajı
+2159	Yaşam bulgusu yok
+2160	Travmatik kardiyak arrest olarak tedavi et: yararsız değilse önce geri döndürülebilir nedenler.
+2161	Kritik
+2162	Hemen resüsitasyon ve travma ekibi. Travma merkezine sevk et.
+2163	Acil
+2164	Travma merkezi veya travma ekibi değerlendirmesi.
+2165	Normal fizyoloji
+2166	Ciddi yaralanmayı dışlamaz: mekanizma, anatomi ve yaşı dikkate al.
+2167	Ağırlıklandırılmamış triyaj sürümü (0-12), sağkalım tahmininde kullanılan ağırlıklı sürüm değildir.
+2168	Tokyo şiddeti: akut kolesistit
+2169	Kolesistit tanısı konduktan sonra şiddet derecesi
+2170	Dopamin ≥ 5 mcg/kg/dk veya herhangi bir dozda noradrenalin gerektiren hipotansiyon (derece III)
+2171	Bilinç düzeyinde azalma (derece III)
+2172	PaO2/FiO2 < 300 (derece III)
+2173	Oligüri veya kreatinin > 2,0 mg/dL [177 mcmol/L] (derece III)

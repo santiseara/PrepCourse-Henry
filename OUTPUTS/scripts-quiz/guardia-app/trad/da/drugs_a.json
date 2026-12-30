@@ -1,0 +1,1195 @@
+[
+{
+"id": "d001",
+"n": "Adrenalin",
+"alt": "Epinefrin",
+"c": "resus",
+"amp": "1 mg/1 ml (1 mg/ml) ampul",
+"use": "Hjertestop, anafylaksi, shock",
+"dose": [
+"Hjertestop: 1 mg i.v. hver 3.-5. min",
+"Anafylaksi: 0,5 mg i.m. midt på lårets yderside, gentag hver 5. min",
+"Shock eller refraktær anafylaksi: 0,05-1 mcg/kg/min i.v. infusion"
+],
+"dil": "Infusion: 4 mg i glukose 5 %, slutvolumen 250 ml (16 mcg/ml)",
+"rate": "0,05-1 mcg/kg/min",
+"max": "Titreres efter effekt",
+"warn": "Ved anafylaksi med puls er første dosis i.m. En i.v. bolus på 1 mg til en patient med puls kan slå ihjel."
+},
+{
+"id": "d002",
+"n": "Noradrenalin",
+"alt": "Norepinefrin",
+"c": "resus",
+"amp": "4 mg/4 ml (1 mg/ml) ampul",
+"use": "Septisk shock, vasodilatorisk og kardiogent shock",
+"dose": [
+"Start 0,05-0,1 mcg/kg/min i.v.",
+"Titrér hver 2.-5. min til MAP ≥ 65 mmHg"
+],
+"dil": "Infusion: 8 mg i glukose 5 %, slutvolumen 250 ml (32 mcg/ml)",
+"rate": "0,05-1 mcg/kg/min",
+"max": "Titreres efter effekt",
+"warn": "Tjek, om etiketten angiver base eller tartrat: 2 mg tartrat = 1 mg base. Perifer opstart er acceptabel i en god vene med observation for ekstravasation."
+},
+{
+"id": "d003",
+"n": "Vasopressin",
+"alt": "Argipressin",
+"c": "resus",
+"amp": "20 IE/1 ml ampul",
+"use": "Septisk shock, der ikke kontrolleres med noradrenalin",
+"dose": [
+"Tillæg 0,03 IE/min i.v., når noradrenalin når 0,25-0,5 mcg/kg/min"
+],
+"dil": "Infusion: 20 IE i NaCl 0,9 %, slutvolumen 100 ml (0,2 IE/ml)",
+"rate": "0,01-0,04 IE/min, fast dosis",
+"max": "0,04 IE/min",
+"warn": "Ikke pr. kg. Højere doser giver koronar, digital og mesenteriel iskæmi."
+},
+{
+"id": "d004",
+"n": "Dopamin",
+"alt": "",
+"c": "resus",
+"amp": "200 mg/5 ml (40 mg/ml) ampul",
+"use": "Bradykardi med hypotension; andetvalgs-vasopressor",
+"dose": [
+"Bradykardi eller shock: 5-20 mcg/kg/min i.v., titrér"
+],
+"dil": "Infusion: 400 mg i glukose 5 %, slutvolumen 250 ml (1,6 mg/ml)",
+"rate": "5-20 mcg/kg/min",
+"max": "20 mcg/kg/min",
+"warn": "Flere arytmier end noradrenalin. Lav dosis beskytter ikke nyrerne."
+},
+{
+"id": "d005",
+"n": "Dobutamin",
+"alt": "",
+"c": "resus",
+"amp": "250 mg/20 ml (12,5 mg/ml) hætteglas",
+"use": "Kardiogent shock, lavt minutvolumen",
+"dose": [
+"Start 2-5 mcg/kg/min i.v., titrér hver 10. min"
+],
+"dil": "Infusion: 250 mg i glukose 5 %, slutvolumen 250 ml (1 mg/ml)",
+"rate": "2-20 mcg/kg/min",
+"max": "20 mcg/kg/min",
+"warn": "Vasodilaterer: ved systolisk < 90 mmHg startes noradrenalin først. Takykardi og arytmier."
+},
+{
+"id": "d006",
+"n": "Milrinon",
+"alt": "",
+"c": "resus",
+"amp": "10 mg/10 ml (1 mg/ml) ampul",
+"use": "Lavt minutvolumen, især ved betablokkerbehandling",
+"dose": [
+"0,375-0,75 mcg/kg/min i.v., normalt uden bolus",
+"Svær nyreinsufficiens: start 0,2 mcg/kg/min"
+],
+"dil": "Infusion: 20 mg (20 ml) + 80 ml glukose 5 %, slutvolumen 100 ml (0,2 mg/ml)",
+"rate": "0,375-0,75 mcg/kg/min",
+"max": "0,75 mcg/kg/min",
+"warn": "Hypotension og arytmier. Akkumuleres ved nyreinsufficiens, og effekten varer i timer."
+},
+{
+"id": "d007",
+"n": "Levosimendan",
+"alt": "",
+"c": "resus",
+"amp": "12,5 mg/5 ml (2,5 mg/ml) hætteglas",
+"use": "Akut dekompenseret hjerteinsufficiens med lavt minutvolumen",
+"dose": [
+"0,1 mcg/kg/min i.v. i 24 timer",
+"Ved hypotension: 0,05 mcg/kg/min"
+],
+"dil": "Infusion: 12,5 mg i glukose 5 %, slutvolumen 250 ml (50 mcg/ml)",
+"rate": "0,05-0,2 mcg/kg/min",
+"max": "0,2 mcg/kg/min i 24 timer",
+"warn": "Undgå ved svær hypotension eller CrCl < 30 ml/min. Udelad bolus i akutmodtagelsen. Effekten varer i dage."
+},
+{
+"id": "d008",
+"n": "Isoprenalin",
+"alt": "Isoproterenol",
+"c": "resus",
+"amp": "0,2 mg/1 ml ampul",
+"use": "Bradykardi eller AV-blok refraktær for atropin; pauseudløst torsades",
+"dose": [
+"2-10 mcg/min i.v., titrér efter hjertefrekvens"
+],
+"dil": "Infusion: 1 mg i glukose 5 %, slutvolumen 250 ml (4 mcg/ml)",
+"rate": "2-10 mcg/min",
+"max": "10 mcg/min (specialistbrug op til 20 mcg/min)",
+"warn": "Øger myokardiets iltforbrug: undgå ved akut iskæmi. Kontraindiceret ved medfødt langt QT."
+},
+{
+"id": "d009",
+"n": "Phenylephrin",
+"alt": "",
+"c": "resus",
+"amp": "10 mg/1 ml ampul",
+"use": "Hypotension ved anæstesi eller vasodilatation, bro til noradrenalin",
+"dose": [
+"Bolus: 50-200 mcg i.v. hver 2.-5. min",
+"Infusion: 10-200 mcg/min i.v."
+],
+"dil": "10 mg i NaCl 0,9 %, slutvolumen 100 ml (100 mcg/ml), til bolus eller infusion",
+"rate": "Bolus over 20-30 s. Infusion 10-200 mcg/min",
+"max": "200 mcg/min",
+"warn": "Ampullen er 100 gange bolusdosis: giv den aldrig ufortyndet. Refleksbradykardi."
+},
+{
+"id": "d010",
+"n": "Atropin",
+"alt": "",
+"c": "resus",
+"amp": "1 mg/1 ml ampul (også 0,5 mg/1 ml)",
+"use": "Symptomatisk bradykardi, organofosfatforgiftning",
+"dose": [
+"Bradykardi: 1 mg i.v. hver 3.-5. min",
+"Organofosfater: 1-3 mg i.v., fordobl dosis hver 5. min, til lungerne er klare"
+],
+"dil": "Ufortyndet",
+"rate": "Hurtig i.v. bolus",
+"max": "3 mg ved bradykardi; intet maksimum ved organofosfater",
+"warn": "Virkningsløst ved infranodalt blok og efter hjertetransplantation: gå til pacing. Doser < 0,5 mg kan sænke frekvensen yderligere."
+},
+{
+"id": "d011",
+"n": "Natriumbicarbonat",
+"alt": "",
+"c": "resus",
+"amp": "8,4 % 50 ml (50 mEq, 1 mEq/ml) hætteglas",
+"use": "TCA-forgiftning med bredt QRS, hyperkaliæmi med acidose, svær metabolisk acidose",
+"dose": [
+"TCA-forgiftning: 1-2 mEq/kg i.v. bolus, gentag til QRS < 100 ms eller pH 7,50-7,55",
+"pH ≤ 7,20 med akut nyreskade: 60-125 mEq i.v. over 30 min, gentag efter blodgas"
+],
+"dil": "Bolus: ufortyndet. Ved acidose: fortynd 1:1 med sterilt vand (4,2 %). Infusion: 150 mEq (150 ml) + 850 ml glukose 5 %, slutvolumen 1 liter (150 mEq/l)",
+"rate": "Bolus over 1-5 min. Infusion 150-250 ml/h",
+"max": "Stop ved pH 7,55",
+"warn": "Hypokaliæmi, hypocalcæmi, natriumoverbelastning. Aldrig i samme slange som calcium eller katekolaminer. Kræver sufficient ventilation."
+},
+{
+"id": "d012",
+"n": "Amiodaron",
+"alt": "",
+"c": "cardio",
+"amp": "150 mg/3 ml (50 mg/ml) ampul",
+"use": "VF eller pulsløs VT, stabil VT, AFLI ved hjerteinsufficiens",
+"dose": [
+"Hjertestop: 300 mg i.v. bolus efter 3. stød, derefter 150 mg efter 5.",
+"Stabil arytmi: 150 mg i.v. over 10 min, kan gentages, derefter 1 mg/min i 6 timer, så 0,5 mg/min i 18 timer"
+],
+"dil": "Bolus: 150 mg i 100 ml glukose 5 %. Infusion: 900 mg i glukose 5 %, slutvolumen 500 ml (1,8 mg/ml)",
+"rate": "Bolus over 10 min eller mere. Derefter 1 mg/min, så 0,5 mg/min",
+"max": "2,2 g på 24 timer",
+"warn": "Kun glukose 5 %. Kontraindiceret ved præexciteret AFLI og torsades. Hypotension ved hurtig indgift. Flebitis: CVK ved længere tids infusion."
+},
+{
+"id": "d013",
+"n": "Adenosin",
+"alt": "",
+"c": "cardio",
+"amp": "6 mg/2 ml (3 mg/ml) hætteglas",
+"use": "Regelmæssig smalkomplekset supraventrikulær takykardi",
+"dose": [
+"6 mg i.v. som hurtig bolus",
+"Ingen respons efter 1-2 min: 12 mg, kan gentages med 12 mg én gang"
+],
+"dil": "Ufortyndet, straks fulgt af 20 ml NaCl 0,9 % som skyl",
+"rate": "Bolus over 1-2 s i en stor proksimal vene",
+"max": "12 mg pr. dosis (18 mg i visse guidelines)",
+"warn": "Kontraindiceret ved svær astma og ved irregulær bredkomplekset takykardi. Start med 3 mg ved dipyridamol, carbamazepin, hjertetransplantation eller CVK."
+},
+{
+"id": "d014",
+"n": "Lidocain",
+"alt": "Lignocain",
+"c": "cardio",
+"amp": "2 % (20 mg/ml) ampul, uden konserveringsmiddel",
+"use": "VF eller pulsløs VT, stabil ventrikulær takykardi, lokalanæstesi",
+"dose": [
+"Hjertestop: 1-1,5 mg/kg i.v., derefter 0,5-0,75 mg/kg hver 5.-10. min",
+"Stabil VT: 1-1,5 mg/kg i.v. over 2-3 min, derefter 1-4 mg/min",
+"Lokalt: op til 4,5 mg/kg uden adrenalin, 7 mg/kg med adrenalin"
+],
+"dil": "Bolus: ufortyndet. Infusion: 1 g i glukose 5 %, slutvolumen 250 ml (4 mg/ml)",
+"rate": "1-4 mg/min",
+"max": "3 mg/kg i.v. i samlede boli; lokalt 300 mg uden adrenalin, 500 mg med adrenalin",
+"warn": "Giv aldrig præparatet med adrenalin i.v. Prikken om munden, døsighed eller kramper → stop: toksicitet."
+},
+{
+"id": "d015",
+"n": "Procainamid",
+"alt": "",
+"c": "cardio",
+"amp": "1 g/10 ml (100 mg/ml) hætteglas",
+"use": "Stabil monomorf VT, præexciteret AFLI",
+"dose": [
+"10-17 mg/kg i.v. med 20-50 mg/min",
+"Derefter 1-4 mg/min"
+],
+"dil": "1 g i NaCl 0,9 %, slutvolumen 100 ml (10 mg/ml)",
+"rate": "20-50 mg/min (2-5 ml/min)",
+"max": "17 mg/kg",
+"warn": "Stop, hvis QRS øges > 50 %, ved hypotension, eller når arytmien ophører. Undgå ved langt QT og hjerteinsufficiens."
+},
+{
+"id": "d016",
+"n": "Digoxin",
+"alt": "",
+"c": "cardio",
+"amp": "0,5 mg/2 ml (0,25 mg/ml) ampul",
+"use": "AFLI med hurtig ventrikelfrekvens og hjerteinsufficiens eller lavt blodtryk",
+"dose": [
+"0,5 mg i.v., derefter 0,25 mg i.v. hver 6. time",
+"Ældre eller nyreinsufficiens: halvér dosis"
+],
+"dil": "0,5 mg i 50 ml NaCl 0,9 %",
+"rate": "Over 15-30 min",
+"max": "1,5 mg på 24 timer",
+"warn": "Korrigér K⁺ og Mg²⁺ først. Virker først efter timer. Kontraindiceret ved præexciteret AFLI."
+},
+{
+"id": "d017",
+"n": "Metoprolol",
+"alt": "",
+"c": "cardio",
+"amp": "5 mg/5 ml (1 mg/ml) ampul",
+"use": "AFLI eller atrieflagren, supraventrikulær takykardi",
+"dose": [
+"2,5-5 mg i.v. over 2 min, gentag hver 5. min"
+],
+"dil": "Ufortyndet",
+"rate": "Hver 5 mg over 2-5 min",
+"max": "15 mg i.v.",
+"warn": "Undgå ved dekompenseret hjerteinsufficiens, astma, AV-blok, shock eller præexciteret AFLI. Må ikke kombineres med i.v. verapamil eller diltiazem."
+},
+{
+"id": "d018",
+"n": "Esmolol",
+"alt": "",
+"c": "cardio",
+"amp": "100 mg/10 ml (10 mg/ml) hætteglas; 2500 mg/250 ml pose",
+"use": "Aortadissektion, supraventrikulær takykardi, hypertensiv krise",
+"dose": [
+"Bolus: 500 mcg/kg i.v. over 1 min",
+"Derefter 50 mcg/kg/min, øg med 50 hver 4.-5. min"
+],
+"dil": "Infusion: 2500 mg i 250 ml, brugsklar pose (10 mg/ml)",
+"rate": "50-300 mcg/kg/min",
+"max": "200 mcg/kg/min til frekvenskontrol, 300 mcg/kg/min ved hypertension",
+"warn": "Gives ved dissektion før enhver vasodilatator. Hypotension svinder 10-30 min efter stop. Haves det ikke: labetalol."
+},
+{
+"id": "d019",
+"n": "Propranolol",
+"alt": "",
+"c": "cardio",
+"amp": "1 mg/1 ml ampul; 40 mg tablet",
+"use": "Tyreotoksisk krise, tyreotoksisk takykardi",
+"dose": [
+"Tyreotoksisk krise: 60-80 mg p.o. hver 4.-6. time",
+"Hvis p.o. er umuligt: 0,5-1 mg langsomt i.v., gentag hver 5. min ved behov"
+],
+"dil": "Ufortyndet",
+"rate": "I.v. højst 1 mg/min",
+"max": "I.v. 3 mg initialt, med EKG-monitorering",
+"warn": "Kontraindiceret ved astma. Ved hjerteinsufficiens med lavt minutvolumen bruges i stedet esmolol på intensiv."
+},
+{
+"id": "d020",
+"n": "Diltiazem",
+"alt": "",
+"c": "cardio",
+"amp": "25 mg/5 ml (5 mg/ml) hætteglas",
+"use": "AFLI eller atrieflagren, supraventrikulær takykardi",
+"dose": [
+"0,25 mg/kg i.v. over 2 min",
+"Efter 15 min ved behov: 0,35 mg/kg i.v. over 2 min",
+"Derefter 5-15 mg/h"
+],
+"dil": "Bolus: ufortyndet. Infusion: 125 mg (25 ml) + 100 ml glukose 5 %, slutvolumen 125 ml (1 mg/ml)",
+"rate": "5-15 mg/h",
+"max": "15 mg/h, op til 24 timer",
+"warn": "Kontraindiceret ved nedsat EF, præexciteret AFLI og bredkomplekset takykardi. Haves det ikke i.v.: verapamil eller metoprolol."
+},
+{
+"id": "d021",
+"n": "Verapamil",
+"alt": "",
+"c": "cardio",
+"amp": "5 mg/2 ml (2,5 mg/ml) ampul",
+"use": "Supraventrikulær takykardi, AFLI uden hjerteinsufficiens",
+"dose": [
+"2,5-5 mg i.v. over 2 min",
+"Gentag 5-10 mg efter 15-30 min"
+],
+"dil": "Ufortyndet",
+"rate": "Over 2 min; 3 min hos ældre",
+"max": "20 mg",
+"warn": "Aldrig ved bredkomplekset takykardi, nedsat EF, præexciteret AFLI eller efter i.v. betablokker: hjertestop."
+},
+{
+"id": "d022",
+"n": "Nitroglycerin",
+"alt": "Glyceryltrinitrat",
+"c": "cardio",
+"amp": "50 mg/10 ml (5 mg/ml) ampul; 0,4 mg sublingualt",
+"use": "Akut lungeødem, iskæmiske brystsmerter, hypertensiv krise",
+"dose": [
+"Sublingualt: 0,4 mg hver 5. min, op til 3 doser",
+"I.v.: start 10 mcg/min, øg med 5-20 mcg/min hver 5. min"
+],
+"dil": "Infusion: 50 mg i glukose 5 %, slutvolumen 250 ml (200 mcg/ml)",
+"rate": "5-200 mcg/min",
+"max": "200 mcg/min",
+"warn": "Kontraindiceret ved højresidigt infarkt, systolisk < 90 mmHg, svær aortastenose, sildenafil inden for 24 timer eller tadalafil inden for 48 timer."
+},
+{
+"id": "d023",
+"n": "Nitroprussidnatrium",
+"alt": "",
+"c": "cardio",
+"amp": "50 mg/2 ml hætteglas",
+"use": "Hypertensiv krise, når intet andet haves",
+"dose": [
+"Start 0,3 mcg/kg/min i.v., øg med 0,5 mcg/kg/min hver 5. min"
+],
+"dil": "Infusion: 50 mg i glukose 5 %, slutvolumen 250 ml (200 mcg/ml), beskyttet mod lys",
+"rate": "0,3-5 mcg/kg/min",
+"max": "10 mcg/kg/min i højst 10 min",
+"warn": "Beskyt mod lys. Cyanidforgiftning ved høj dosis, nyre- eller leversvigt. Undgå ved forhøjet intrakranielt tryk, koronar iskæmi og graviditet."
+},
+{
+"id": "d024",
+"n": "Labetalol",
+"alt": "",
+"c": "cardio",
+"amp": "100 mg/20 ml (5 mg/ml) ampul",
+"use": "Hypertensiv krise, apopleksi, præeklampsi, aortadissektion",
+"dose": [
+"10-20 mg i.v. over 2 min, derefter 20-80 mg hver 10. min",
+"Eller infusion 2 mg/min, titrér 0,5-8 mg/min"
+],
+"dil": "Bolus: ufortyndet. Infusion: 200 mg (40 ml) + 160 ml glukose 5 %, slutvolumen 200 ml (1 mg/ml)",
+"rate": "0,5-8 mg/min",
+"max": "300 mg kumuleret",
+"warn": "Kontraindiceret ved astma, AV-blok, bradykardi, akut hjerteinsufficiens og kokainforgiftning. Haves det ikke: urapidil eller nicardipin."
+},
+{
+"id": "d025",
+"n": "Nicardipin",
+"alt": "",
+"c": "cardio",
+"amp": "25 mg/10 ml (2,5 mg/ml) ampul",
+"use": "Hypertensiv krise, apopleksi, præeklampsi",
+"dose": [
+"Start 5 mg/h i.v., øg med 2,5 mg/h hver 5.-15. min"
+],
+"dil": "Infusion: 25 mg i glukose 5 %, slutvolumen 250 ml (0,1 mg/ml)",
+"rate": "3-15 mg/h",
+"max": "15 mg/h",
+"warn": "Kontraindiceret ved svær aortastenose. Reflekstakykardi: ved dissektion gives betablokker først. Flebitis."
+},
+{
+"id": "d026",
+"n": "Urapidil",
+"alt": "",
+"c": "cardio",
+"amp": "50 mg/10 ml (5 mg/ml) ampul",
+"use": "Hypertensiv krise, apopleksi",
+"dose": [
+"12,5-25 mg i.v. over 20 s, gentag efter 5 min ved behov",
+"Derefter vedligeholdelse 9 mg/h (interval 5-40 mg/h)"
+],
+"dil": "Bolus: ufortyndet. Infusion: 100 mg (20 ml) + 30 ml NaCl 0,9 %, slutvolumen 50 ml (2 mg/ml)",
+"rate": "5-40 mg/h",
+"max": "Koncentration højst 4 mg/ml",
+"warn": "Vent 5 min mellem boli: sen hypotension. Kontraindiceret ved coarctatio aortae. Markedsføres ikke overalt: brug labetalol."
+},
+{
+"id": "d027",
+"n": "Hydralazin",
+"alt": "",
+"c": "cardio",
+"amp": "20 mg/1 ml ampul",
+"use": "Svær hypertension i graviditeten",
+"dose": [
+"5 mg i.v. over 2 min, derefter 5-10 mg hver 20. min"
+],
+"dil": "20 mg i NaCl 0,9 %, slutvolumen 20 ml (1 mg/ml)",
+"rate": "Over 2 min eller mere",
+"max": "20 mg, skift derefter præparat",
+"warn": "Uforudsigelig og forsinket hypotension. Reflekstakykardi: undgå ved koronarsygdom og aortadissektion."
+},
+{
+"id": "d028",
+"n": "Phentolamin",
+"alt": "",
+"c": "cardio",
+"amp": "5 mg hætteglas med pulver eller 10 mg/1 ml ampul",
+"use": "Fæokromocytomkrise, kokainudløst hypertension, ekstravasation af vasopressor",
+"dose": [
+"Krise: 1-5 mg i.v., gentag hver 5.-15. min",
+"Ekstravasation: 5-10 mg infiltreres i området inden for 12 timer"
+],
+"dil": "Krise: fortynd til 1 mg/ml med NaCl 0,9 %. Ekstravasation: 5-10 mg i 10 ml NaCl 0,9 %",
+"rate": "I.v. bolus over 1 min",
+"max": "15 mg pr. dosis",
+"warn": "Takykardi og hypotension. Ved fæokromocytom gives aldrig betablokker før alfablokade."
+},
+{
+"id": "d029",
+"n": "Captopril",
+"alt": "",
+"c": "cardio",
+"amp": "25 mg tablet",
+"use": "Svært forhøjet blodtryk uden organpåvirkning",
+"dose": [
+"25 mg p.o., gentag efter 1-2 timer ved behov"
+],
+"dil": "P.o.",
+"rate": "",
+"max": "50 mg de første timer",
+"warn": "Kontraindiceret ved graviditet, tidligere angioødem og bilateral nyrearteriestenose. Gå ikke efter normalt blodtryk i akutmodtagelsen."
+},
+{
+"id": "d030",
+"n": "Amlodipin",
+"alt": "",
+"c": "cardio",
+"amp": "5 mg tablet; 10 mg tablet",
+"use": "Svært forhøjet blodtryk uden organpåvirkning, opstart eller genoptagelse af behandling",
+"dose": [
+"5 mg p.o. én gang dagligt; 2,5 mg til skrøbelige ældre"
+],
+"dil": "P.o.",
+"rate": "",
+"max": "10 mg/døgn",
+"warn": "Effekten kommer først efter timer: gentag ikke i akutmodtagelsen i håb om hurtig effekt. Ankelødemer."
+},
+{
+"id": "d031",
+"n": "Furosemid",
+"alt": "",
+"c": "cardio",
+"amp": "20 mg/2 ml (10 mg/ml) ampul",
+"use": "Akut lungeødem, volumenoverbelastning",
+"dose": [
+"Ikke i diuretikabehandling: 20-40 mg i.v.",
+"I p.o. loop-diuretikum: samme samlede døgndosis i.v. eller op til 2,5 gange",
+"Ved dårligt respons: fordobl dosis eller 5-40 mg/h"
+],
+"dil": "Bolus: ufortyndet. Infusion: 200 mg (20 ml) + 180 ml NaCl 0,9 %, slutvolumen 200 ml (1 mg/ml)",
+"rate": "I.v. højst 4 mg/min ved høje doser; infusion 5-40 mg/h",
+"max": "600 mg/døgn",
+"warn": "Hurtige høje doser → ototoksicitet. Ved hypertensivt lungeødem gives nitrater først. Kontrollér K⁺ og Mg²⁺."
+},
+{
+"id": "d032",
+"n": "Ketamin",
+"alt": "",
+"c": "airway",
+"amp": "500 mg/10 ml (50 mg/ml) hætteglas",
+"use": "Intubation ved shock eller astma, procedursedation, analgesi, svær agitation",
+"dose": [
+"Intubation: 1-2 mg/kg i.v.; ved shock 0,5-1 mg/kg",
+"Procedursedation: 1 mg/kg i.v., derefter 0,25-0,5 mg/kg",
+"Analgesi: 0,1-0,3 mg/kg i.v. over 10-15 min",
+"Agitation: 4 mg/kg i.m."
+],
+"dil": "Bolus: fortynd til 10 mg/ml med NaCl 0,9 %. Infusion: 500 mg i NaCl 0,9 %, slutvolumen 250 ml (2 mg/ml)",
+"rate": "Sedationsbolus over 1 min; analgesi over 10-15 min; infusion 0,1-2 mg/kg/h",
+"max": "I.m. 5 mg/kg",
+"warn": "Tjek hætteglasset: 10, 50 og 100 mg/ml findes. Hurtig bolus → apnø. Laryngospasme, opvågningsreaktioner, opkastning."
+},
+{
+"id": "d033",
+"n": "Etomidat",
+"alt": "",
+"c": "airway",
+"amp": "20 mg/10 ml (2 mg/ml) ampul",
+"use": "Intubation af den ustabile patient",
+"dose": [
+"Intubation: 0,3 mg/kg i.v.",
+"Shock: 0,15-0,2 mg/kg i.v."
+],
+"dil": "Ufortyndet",
+"rate": "Over 30-60 s",
+"max": "",
+"warn": "Kun enkeltdosis: binyrebarksuppression. Myoklonier. Ingen analgetisk effekt. Haves det ikke: ketamin."
+},
+{
+"id": "d034",
+"n": "Propofol",
+"alt": "",
+"c": "airway",
+"amp": "200 mg/20 ml (10 mg/ml) ampul; 1000 mg/100 ml hætteglas",
+"use": "Procedursedation, sedation efter intubation, refraktær status epilepticus",
+"dose": [
+"Procedursedation: 0,5-1 mg/kg i.v., derefter 0,25-0,5 mg/kg hver 1.-3. min",
+"Intubation, hvis stabil: 1,5-2 mg/kg i.v.",
+"Respiratorpatient: 0,3-4 mg/kg/h"
+],
+"dil": "Infusion: 1000 mg i 100 ml, ufortyndet 1 % emulsion (10 mg/ml)",
+"rate": "0,3-4 mg/kg/h",
+"max": "4 mg/kg/h ved længerevarende infusion",
+"warn": "Hypotension og apnø: halvér dosis hos ældre eller ved shock. Ingen analgetisk effekt. Kassér åbnet hætteglas efter 12 timer."
+},
+{
+"id": "d035",
+"n": "Midazolam",
+"alt": "",
+"c": "airway",
+"amp": "15 mg/3 ml (5 mg/ml) ampul; 5 mg/5 ml (1 mg/ml) ampul",
+"use": "Status epilepticus, sedation, agitation",
+"dose": [
+"Kramper uden i.v.-adgang: 10 mg i.m. (> 40 kg)",
+"Procedursedation: 1-2 mg i.v. hver 2.-3. min",
+"Respiratorpatient: 0,02-0,1 mg/kg/h"
+],
+"dil": "Bolus: fortynd til 1 mg/ml. Infusion: 50 mg i NaCl 0,9 %, slutvolumen 50 ml (1 mg/ml)",
+"rate": "Bolus over 2 min; infusion 0,02-0,1 mg/kg/h",
+"max": "Ca. 5 mg i alt til sedation; 2,5-3,5 mg hvis > 60 år",
+"warn": "To styrker ligner hinanden: 1 og 5 mg/ml. Respirationsdepression, værre med opioider. Halvér dosis hos ældre."
+},
+{
+"id": "d036",
+"n": "Fentanyl",
+"alt": "",
+"c": "airway",
+"amp": "500 mcg/10 ml (50 mcg/ml) ampul; 100 mcg/2 ml ampul",
+"use": "Stærke smerter, procedursedation, sedation efter intubation",
+"dose": [
+"Smerter: 0,5-1 mcg/kg i.v. hver 5.-10. min",
+"Intubation: 1-3 mcg/kg i.v., 3 min før",
+"Respiratorpatient: 0,5-5 mcg/kg/h"
+],
+"dil": "Bolus: ufortyndet. Infusion: 500 mcg (10 ml) + 40 ml NaCl 0,9 %, slutvolumen 50 ml (10 mcg/ml)",
+"rate": "Bolus over 1-2 min; infusion 0,5-5 mcg/kg/h",
+"max": "Titreres efter effekt",
+"warn": "Mikrogram, ikke milligram. Hurtig høj dosis → thoraxrigiditet. Hav naloxon og ventilationspose klar."
+},
+{
+"id": "d037",
+"n": "Suxamethonium",
+"alt": "Succinylcholin",
+"c": "airway",
+"amp": "100 mg/2 ml (50 mg/ml) ampul; 200 mg/10 ml hætteglas",
+"use": "Akut indledning (RSI)",
+"dose": [
+"1-1,5 mg/kg i.v.",
+"Uden i.v.-adgang: 3-4 mg/kg i.m."
+],
+"dil": "Ufortyndet",
+"rate": "Hurtig i.v. bolus",
+"max": "150 mg i.m.",
+"warn": "Kontraindiceret: hyperkaliæmi, forbrænding eller knusningslæsion > 24-72 timer, denervering, myopati, malign hypertermi. Brug da rocuronium."
+},
+{
+"id": "d038",
+"n": "Rocuronium",
+"alt": "",
+"c": "airway",
+"amp": "50 mg/5 ml (10 mg/ml) hætteglas",
+"use": "Akut indledning (RSI), relaksation af respiratorpatienter",
+"dose": [
+"Intubation: 1,2 mg/kg i.v. (ideal kropsvægt)",
+"Gentag: 0,1-0,2 mg/kg i.v."
+],
+"dil": "Ufortyndet",
+"rate": "Hurtig i.v. bolus",
+"max": "",
+"warn": "Relakserer i 45-90 min: start sedation og analgesi med det samme. En relakseret patient kan være vågen."
+},
+{
+"id": "d039",
+"n": "Sugammadex",
+"alt": "",
+"c": "airway",
+"amp": "200 mg/2 ml (100 mg/ml) hætteglas",
+"use": "Revertering af rocuronium eller vecuronium",
+"dose": [
+"Umiddelbar revertering efter 1,2 mg/kg rocuronium: 16 mg/kg i.v.",
+"Dyb blokade: 4 mg/kg i.v.",
+"Moderat blokade: 2 mg/kg i.v."
+],
+"dil": "Ufortyndet",
+"rate": "I.v. bolus over 10 s",
+"max": "16 mg/kg",
+"warn": "Bradykardi og anafylaksi. Løser ikke en mislykket luftvej. Nedsætter effekten af hormonel prævention i 7 dage."
+},
+{
+"id": "d040",
+"n": "Dexmedetomidin",
+"alt": "",
+"c": "airway",
+"amp": "200 mcg/2 ml (100 mcg/ml) hætteglas",
+"use": "Let sedation, agitation under NIV",
+"dose": [
+"0,2-1,4 mcg/kg/h i.v., normalt uden bolus"
+],
+"dil": "Infusion: 400 mcg i NaCl 0,9 %, slutvolumen 100 ml (4 mcg/ml)",
+"rate": "0,2-1,4 mcg/kg/h",
+"max": "1,4 mcg/kg/h",
+"warn": "Bradykardi og hypotension. Ikke nok som eneste sedativum hos en relakseret patient."
+},
+{
+"id": "d041",
+"n": "Paracetamol",
+"alt": "Acetaminophen",
+"c": "pain",
+"amp": "1 g/100 ml (10 mg/ml) hætteglas; 500 mg tablet",
+"use": "Smerter, feber",
+"dose": [
+"1 g i.v. eller p.o. hver 6.-8. time",
+"Hvis < 50 kg: 15 mg/kg i.v. hver 6. time"
+],
+"dil": "Brugsklar",
+"rate": "I.v. over 15 min",
+"max": "4 g/døgn; 3 g/døgn eller mindre ved underernæring, alkoholforbrug eller leversygdom",
+"warn": "Læg alle kilder sammen, også forkølelsesmidler og kombinationspræparater. 10-foldsfejl sker mellem mg og ml."
+},
+{
+"id": "d042",
+"n": "Metamizol",
+"alt": "Dipyron",
+"c": "pain",
+"amp": "2 g/5 ml (400 mg/ml) ampul",
+"use": "Stærke smerter, nyresten, feber uden effekt af andre midler",
+"dose": [
+"1-2 g i.v. eller i.m. hver 8. time"
+],
+"dil": "1-2 g i 100 ml NaCl 0,9 %",
+"rate": "Over 15-20 min",
+"max": "4 g/døgn",
+"warn": "Forbudt eller ikke markedsført i flere lande: agranulocytose. Undgå ved tidligere bloddyskrasi og i graviditeten. Hurtig injektion → hypotension."
+},
+{
+"id": "d043",
+"n": "Ibuprofen",
+"alt": "",
+"c": "pain",
+"amp": "400 mg tablet; 600 mg tablet",
+"use": "Lette til moderate smerter, perikarditis",
+"dose": [
+"Smerter: 400 mg p.o. hver 6.-8. time",
+"Perikarditis: 600 mg p.o. hver 8. time"
+],
+"dil": "P.o.",
+"rate": "",
+"max": "2,4 g/døgn",
+"warn": "Undgå ved nyresvigt, GI-blødning, AK-behandling, hjerteinsufficiens og graviditet fra uge 20. Ved perikarditis tillægges PPI."
+},
+{
+"id": "d044",
+"n": "Ketorolac",
+"alt": "",
+"c": "pain",
+"amp": "30 mg/1 ml ampul",
+"use": "Nyresten, moderate til stærke smerter",
+"dose": [
+"10-15 mg i.v. hver 6. time",
+"Eller 30 mg i.m. som enkeltdosis; 15 mg hvis ≥ 65 år eller < 50 kg"
+],
+"dil": "Ufortyndet eller i 50 ml NaCl 0,9 %",
+"rate": "I.v. over mindst 15 s",
+"max": "90 mg/døgn; 60 mg/døgn hvis ≥ 65 år eller < 50 kg. Højst 5 dage",
+"warn": "Mere end 15 mg i.v. lindrer ikke mere. Kontraindiceret ved nyresvigt, blødningsrisiko, ulcus og graviditet."
+},
+{
+"id": "d045",
+"n": "Diclofenac",
+"alt": "",
+"c": "pain",
+"amp": "75 mg/3 ml ampul; 50 mg tablet",
+"use": "Nyresten, muskuloskeletale smerter",
+"dose": [
+"75 mg dybt i.m. én gang, kan gentages efter 6 timer",
+"50 mg p.o. hver 8.-12. time"
+],
+"dil": "Ufortyndet, i.m.",
+"rate": "",
+"max": "150 mg/døgn",
+"warn": "Kontraindiceret ved iskæmisk hjertesygdom, hjerteinsufficiens, apopleksi, nyresvigt, aktivt ulcus og graviditet fra uge 20. Kun dyb gluteal injektion."
+},
+{
+"id": "d046",
+"n": "Morfin",
+"alt": "",
+"c": "pain",
+"amp": "10 mg/1 ml ampul",
+"use": "Stærke smerter",
+"dose": [
+"0,05-0,1 mg/kg i.v., derefter 2-3 mg hver 5.-10. min til smertelindring",
+"Ældre eller skrøbelige: 1-2 mg i.v. pr. dosis"
+],
+"dil": "10 mg i NaCl 0,9 %, slutvolumen 10 ml (1 mg/ml)",
+"rate": "Over 2-5 min",
+"max": "Titreres efter effekt",
+"warn": "Akkumuleres ved nyresvigt: brug fentanyl. Hypotension, opkastning. Hav naloxon klar."
+},
+{
+"id": "d047",
+"n": "Tramadol",
+"alt": "",
+"c": "pain",
+"amp": "100 mg/2 ml (50 mg/ml) ampul; 50 mg kapsel",
+"use": "Moderate smerter",
+"dose": [
+"50-100 mg i.v. eller p.o. hver 6.-8. time"
+],
+"dil": "100 mg i 100 ml NaCl 0,9 %",
+"rate": "Over 20-30 min",
+"max": "400 mg/døgn; 300 mg/døgn hvis > 75 år",
+"warn": "Sænker krampetærsklen. Serotoninsyndrom med SSRI eller MAO-hæmmere. Hypoglykæmi. Opkastning ved hurtig indgift."
+},
+{
+"id": "d048",
+"n": "Butylscopolamin",
+"alt": "Hyoscinbutylbromid",
+"c": "pain",
+"amp": "20 mg/1 ml ampul",
+"use": "Spasmer i galdeveje, tarm eller blære",
+"dose": [
+"20 mg i.v. eller i.m., gentag efter 30 min ved behov"
+],
+"dil": "Ufortyndet eller i 50 ml NaCl 0,9 %",
+"rate": "Langsomt i.v., over 2-5 min",
+"max": "100 mg/døgn",
+"warn": "Takykardi, urinretention, glaukom. Forsigtighed ved hjertesygdom. Må ikke forveksles med scopolaminhydrobromid."
+},
+{
+"id": "d049",
+"n": "Bupivacain",
+"alt": "",
+"c": "pain",
+"amp": "0,5 % (5 mg/ml) hætteglas",
+"use": "Nerveblokader, langtidsvirkende lokalanæstesi",
+"dose": [
+"Infiltration eller blokade: op til 2 mg/kg"
+],
+"dil": "Ufortyndet, eller fortynd til 0,25 % med NaCl 0,9 %",
+"rate": "Langsom injektion, aspirér for hver 3-5 ml",
+"max": "2 mg/kg, højst 150 mg",
+"warn": "Aldrig i.v.: refraktært hjertestop. Hav lipidemulsion 20 % klar. 0,5 % = 5 mg/ml."
+},
+{
+"id": "d050",
+"n": "Colchicin",
+"alt": "",
+"c": "pain",
+"amp": "0,5 mg eller 0,6 mg tablet",
+"use": "Akut perikarditis, urinsyregigt-anfald",
+"dose": [
+"Perikarditis: 0,5 mg p.o. hver 12. time i 3 måneder; én gang dagligt hvis < 70 kg",
+"Urinsyregigt: 1 mg p.o., derefter 0,5 mg efter 1 time"
+],
+"dil": "P.o.",
+"rate": "",
+"max": "1,5 mg første dag ved urinsyregigt (1,8 mg med 0,6 mg tabletter)",
+"warn": "Overdosis er dødelig. Farligt med clarithromycin, azoler eller ciclosporin. Undgå ved CrCl < 30 ml/min."
+},
+{
+"id": "d051",
+"n": "Lorazepam",
+"alt": "",
+"c": "neuro",
+"amp": "4 mg/1 ml ampul (også 2 mg/ml)",
+"use": "Status epilepticus, alkoholabstinenser, agitation",
+"dose": [
+"Status epilepticus: 4 mg i.v. (0,1 mg/kg), gentag én gang efter 5-10 min",
+"Agitation eller abstinenser: 1-2 mg i.v. eller p.o."
+],
+"dil": "Fortynd 1:1 med NaCl 0,9 %",
+"rate": "Højst 2 mg/min",
+"max": "4 mg pr. dosis, 8 mg ved status epilepticus",
+"warn": "Den hyppigste fejl er underdosering ved status epilepticus. Haves injektionsformen ikke: diazepam i.v. eller midazolam i.m."
+},
+{
+"id": "d052",
+"n": "Diazepam",
+"alt": "",
+"c": "neuro",
+"amp": "10 mg/2 ml (5 mg/ml) ampul",
+"use": "Status epilepticus, alkoholabstinenser",
+"dose": [
+"Status epilepticus: 10 mg i.v. (0,15-0,2 mg/kg), gentag én gang efter 5 min",
+"Alkoholabstinenser: 10 mg i.v. eller p.o., gentag efter symptomer"
+],
+"dil": "Ufortyndet; må ikke blandes med andre præparater",
+"rate": "Højst 5 mg/min",
+"max": "10 mg pr. dosis; 20 mg ved status epilepticus",
+"warn": "Ikke i.m. ved kramper: uforudsigelig absorption. Kort krampestillende effekt: giv et andet præparat som mætningsdosis. Ved cirrose foretrækkes lorazepam."
+},
+{
+"id": "d053",
+"n": "Levetiracetam",
+"alt": "",
+"c": "neuro",
+"amp": "500 mg/5 ml (100 mg/ml) hætteglas",
+"use": "Status epilepticus efter benzodiazepin",
+"dose": [
+"Status epilepticus: 60 mg/kg i.v. én gang",
+"Vedligeholdelse: 500-1500 mg i.v. eller p.o. hver 12. time"
+],
+"dil": "Dosis i 100 ml NaCl 0,9 %",
+"rate": "Mætningsdosis ved status over 10 min; vedligeholdelse over 15 min",
+"max": "4500 mg",
+"warn": "Giv ikke 1 g til alle: det er underdosering. Reducér vedligeholdelsesdosis ved nyresvigt."
+},
+{
+"id": "d054",
+"n": "Valproat",
+"alt": "Valproinsyre",
+"c": "neuro",
+"amp": "400 mg/4 ml eller 500 mg/5 ml (100 mg/ml) hætteglas",
+"use": "Status epilepticus efter benzodiazepin",
+"dose": [
+"Status epilepticus: 40 mg/kg i.v. én gang"
+],
+"dil": "Dosis i 100 ml NaCl 0,9 %",
+"rate": "Over 10 min",
+"max": "3000 mg",
+"warn": "Kontraindiceret ved graviditet, leversygdom, urinstofcyklusdefekter og mitokondriesygdom. Meropenem ophæver effekten."
+},
+{
+"id": "d055",
+"n": "Phenytoin",
+"alt": "",
+"c": "neuro",
+"amp": "250 mg/5 ml (50 mg/ml) ampul",
+"use": "Status epilepticus efter benzodiazepin",
+"dose": [
+"20 mg/kg i.v. én gang"
+],
+"dil": "Dosis kun i NaCl 0,9 %, 5-10 mg/ml (1 g i 100-200 ml), med in-line-filter",
+"rate": "Højst 50 mg/min; 25 mg/min hos ældre eller ved hjertesygdom",
+"max": "2000 mg",
+"warn": "Udfælder i glukose. Hypotension og arytmi: EKG-monitorering. Vævsnekrose ved ekstravasation. Undgå ved toksisk udløste kramper."
+},
+{
+"id": "d056",
+"n": "Phenobarbital",
+"alt": "",
+"c": "neuro",
+"amp": "200 mg/1 ml ampul (styrken varierer fra land til land)",
+"use": "Status epilepticus, når andre præparater ikke haves",
+"dose": [
+"15 mg/kg i.v. én gang"
+],
+"dil": "Dosis i 100 ml NaCl 0,9 %",
+"rate": "Højst 100 mg/min",
+"max": "15 mg/kg første dosis; op til 20 mg/kg i alt",
+"warn": "Respirationsdepression, især efter benzodiazepiner: vær klar til at intubere. Hypotension."
+},
+{
+"id": "d057",
+"n": "Haloperidol",
+"alt": "",
+"c": "neuro",
+"amp": "5 mg/1 ml ampul",
+"use": "Agitation, psykose",
+"dose": [
+"Agitation: 5 mg i.m., gentag efter 30-60 min",
+"Ældre eller delirium: 0,5-1 mg p.o. eller i.m."
+],
+"dil": "Ufortyndet, i.m.",
+"rate": "",
+"max": "20 mg/døgn; 5 mg/døgn hos ældre",
+"warn": "QT-forlængelse, større risiko i.v.: tag EKG. Akut dystoni. Kontraindiceret ved Parkinsons sygdom og Lewy body-demens."
+},
+{
+"id": "d058",
+"n": "Droperidol",
+"alt": "",
+"c": "neuro",
+"amp": "2,5 mg/1 ml ampul",
+"use": "Svær agitation, refraktær opkastning",
+"dose": [
+"Agitation: 5-10 mg i.m.",
+"Opkastning: 0,625-1,25 mg i.v."
+],
+"dil": "Ufortyndet",
+"rate": "I.v. over 1-2 min",
+"max": "10 mg pr. dosis",
+"warn": "QT-forlængelse: EKG før eller hurtigst muligt. Undgå ved lavt K⁺ eller Mg²⁺. Dystoni og akatisi."
+},
+{
+"id": "d059",
+"n": "Olanzapin",
+"alt": "",
+"c": "neuro",
+"amp": "10 mg hætteglas med pulver; 5 mg og 10 mg smeltetablet",
+"use": "Agitation, akut psykose",
+"dose": [
+"10 mg i.m.; 2,5-5 mg til ældre",
+"10 mg p.o., hvis patienten samarbejder",
+"Anden i.m.-dosis tidligst efter 2 timer"
+],
+"dil": "Opløs 10 mg i 2,1 ml sterilt vand (5 mg/ml), i.m.",
+"rate": "",
+"max": "20 mg/døgn",
+"warn": "Må ikke gives i.m. sammen med parenterale benzodiazepiner: hjerte- og respirationsstop. Undgå i.m. ved alkoholpåvirkning."
+},
+{
+"id": "d060",
+"n": "Quetiapin",
+"alt": "",
+"c": "neuro",
+"amp": "25 mg tablet",
+"use": "Forpint delirøs patient, psykose ved Parkinsons sygdom",
+"dose": [
+"12,5-25 mg p.o., kan gentages hver 12. time"
+],
+"dil": "P.o.",
+"rate": "",
+"max": "100 mg/døgn hos ældre i akutmodtagelsen",
+"warn": "Sedation, ortostatisk hypotension og fald. QT-forlængelse. Behandl årsagen til delirium først."
+},
+{
+"id": "d061",
+"n": "Sumatriptan",
+"alt": "",
+"c": "neuro",
+"amp": "6 mg/0,5 ml fyldt injektionssprøjte; 50 mg tablet",
+"use": "Migræneanfald, klyngehovedpine",
+"dose": [
+"6 mg s.c., kan gentages én gang efter 1 time",
+"50-100 mg p.o., kan gentages efter 2 timer"
+],
+"dil": "Ufortyndet, s.c.",
+"rate": "",
+"max": "12 mg/døgn s.c.; 200 mg/døgn p.o. (300 mg i visse lande)",
+"warn": "Kontraindiceret ved koronarsygdom, apopleksi, ukontrolleret hypertension og inden for 24 timer efter ergotamin. Aldrig i.v."
+},
+{
+"id": "d062",
+"n": "Mannitol",
+"alt": "",
+"c": "neuro",
+"amp": "20 % pose (200 mg/ml), 250 ml eller 500 ml",
+"use": "Forhøjet intrakranielt tryk, inkarceration",
+"dose": [
+"0,5-1 g/kg i.v. (2,5-5 ml/kg af 20 %)"
+],
+"dil": "Brugsklar, med in-line-filter",
+"rate": "Over 15-20 min",
+"max": "Stop ved osmolalitet > 320 mOsm/kg",
+"warn": "Kontraindiceret ved hypotension og anuri: brug hypertont saltvand. Krystaller: varm posen. Blærekateter."
+},
+{
+"id": "d063",
+"n": "Nimodipin",
+"alt": "",
+"c": "neuro",
+"amp": "30 mg tablet",
+"use": "Aneurysmal subaraknoidalblødning",
+"dose": [
+"60 mg p.o. eller i sonde hver 4. time i 21 dage",
+"Ved hypotension: 30 mg hver 2. time"
+],
+"dil": "P.o.",
+"rate": "",
+"max": "360 mg/døgn",
+"warn": "Injicér aldrig den orale form: dødeligt. Mål blodtryk efter hver dosis. Undgå clarithromycin og azoler."
+},
+{
+"id": "d064",
+"n": "Biperiden",
+"alt": "",
+"c": "neuro",
+"amp": "5 mg/1 ml ampul",
+"use": "Akut dystoni efter antipsykotika eller metoclopramid",
+"dose": [
+"2,5-5 mg i.m. eller langsomt i.v., gentag én gang efter 30 min"
+],
+"dil": "Ufortyndet",
+"rate": "Langsomt i.v., over 3-5 min",
+"max": "10 mg i akutmodtagelsen",
+"warn": "Konfusion hos ældre, urinretention, glaukom. Haves det ikke: diphenhydramin 50 mg i.v. Fortsæt p.o. i 2-3 dage."
+},
+{
+"id": "d065",
+"n": "Thiamin",
+"alt": "Vitamin B1",
+"c": "neuro",
+"amp": "100 mg/1 ml ampul (styrken varierer fra land til land)",
+"use": "Wernickes encefalopati, alkoholafhængighed, underernæring",
+"dose": [
+"Mistanke om Wernicke: 500 mg i.v. hver 8. time i 2-3 dage",
+"Forebyggelse: 100-250 mg i.v. eller i.m. dagligt"
+],
+"dil": "Dosis i 100 ml NaCl 0,9 %",
+"rate": "Over 30 min",
+"max": "1500 mg/døgn",
+"warn": "Giv før eller sammen med glukose, men forsink aldrig glukose ved hypoglykæmi. Sjælden anafylaksi."
+},
+{
+"id": "d066",
+"n": "Neostigmin",
+"alt": "",
+"c": "neuro",
+"amp": "0,5 mg/1 ml ampul (også 2,5 mg/ml)",
+"use": "Revertering af neuromuskulær blokade, akut kolon-pseudoobstruktion",
+"dose": [
+"Revertering: 0,03-0,07 mg/kg i.v. med atropin 0,02 mg/kg",
+"Pseudoobstruktion: 2 mg i.v. med EKG-monitorering"
+],
+"dil": "Ufortyndet",
+"rate": "Revertering over 1 min; pseudoobstruktion over 3-5 min",
+"max": "5 mg",
+"warn": "Bradykardi og bronkospasme: hav atropin klar. Kontraindiceret ved mekanisk obstruktion. Reverterer ikke dyb blokade."
+},
+{
+"id": "d067",
+"n": "Salbutamol",
+"alt": "Albuterol",
+"c": "resp",
+"amp": "2,5 mg/2,5 ml eller 5 mg/2,5 ml inhalationsvæske; 100 mcg/pust spray",
+"use": "Astma, KOL, hyperkaliæmi",
+"dose": [
+"På forstøver: 2,5-5 mg hver 20. min, 3 doser",
+"Spray med spacer: 4-10 pust hver 20. min den første time",
+"Hyperkaliæmi: 10-20 mg på forstøver"
+],
+"dil": "Inhalationsvæske, brugsklar; 5 mg/ml-opløsning fyldes op med NaCl 0,9 % til 4 ml",
+"rate": "Forstøves over 10 min, 6-8 l/min",
+"max": "",
+"warn": "Takykardi, hypokaliæmi, forhøjet laktat. Ved KOL drives forstøveren med luft, og ilt gives på næsekateter."
+},
+{
+"id": "d068",
+"n": "Ipratropium",
+"alt": "",
+"c": "resp",
+"amp": "0,5 mg/2 ml inhalationsvæske",
+"use": "Svær astma, KOL-exacerbation",
+"dose": [
+"0,5 mg på forstøver hver 20. min, 3 doser, sammen med salbutamol",
+"Derefter hver 4.-6. time"
+],
+"dil": "Blandes med salbutamol i samme forstøver",
+"rate": "Forstøves over 10 min",
+"max": "",
+"warn": "Aldrig som eneste bronkodilatator. Beskyt øjnene: akut glaukom. Urinretention."
+},
+{
+"id": "d069",
+"n": "Budesonid",
+"alt": "",
+"c": "resp",
+"amp": "0,5 mg/2 ml eller 1 mg/2 ml inhalationsvæske",
+"use": "KOL-exacerbation som alternativ til systemisk steroid, astma som tillæg",
+"dose": [
+"KOL: 4-8 mg/døgn på forstøver fordelt på flere doser",
+"Astma: 0,5-1 mg på forstøver hver 12. time, som tillæg til systemisk steroid"
+],
+"dil": "Brugsklar; kan blandes med salbutamol og ipratropium",
+"rate": "Forstøves over 10-15 min",
+"max": "8 mg/døgn",
+"warn": "Erstatter ikke systemisk steroid ved svær astma. Jetforstøver, ikke ultralyd. Skyl munden."
+},
+{
+"id": "d070",
+"n": "Methylprednisolon",
+"alt": "",
+"c": "resp",
+"amp": "40 mg hætteglas; 125 mg hætteglas; 500 mg hætteglas",
+"use": "Svær astma, KOL, svær allergisk reaktion",
+"dose": [
+"Astma eller KOL: 40 mg i.v. hver 12.-24. time",
+"Livstruende astma: 40-125 mg i.v. som første dosis"
+],
+"dil": "Dosis i 50-100 ml NaCl 0,9 %",
+"rate": "Op til 125 mg over 5 min eller mere; ≥ 500 mg over 60 min",
+"max": "",
+"warn": "Hurtige høje doser → arytmi og hjertestop. Mål blodsukker. Kan patienten synke, virker prednison p.o. lige så godt."
+},
+{
+"id": "d071",
+"n": "Prednison",
+"alt": "Prednisolon",
+"c": "resp",
+"amp": "5 mg, 20 mg og 50 mg tabletter",
+"use": "Astma, KOL, Bells parese",
+"dose": [
+"Astma: 50 mg p.o. dagligt i 5-7 dage",
+"KOL: 40 mg p.o. dagligt i 5 dage",
+"Bells parese: 60 mg p.o. dagligt i 5 dage, derefter aftrapning over 5 dage"
+],
+"dil": "P.o.",
+"rate": "",
+"max": "60 mg/døgn ved disse indikationer",
+"warn": "Højt blodsukker hos diabetikere. Giv inden for den første time ved astma. Korte kure kræver ingen aftrapning."
+},
+{
+"id": "d072",
+"n": "Hydrocortison",
+"alt": "",
+"c": "resp",
+"amp": "100 mg hætteglas med pulver; 500 mg hætteglas med pulver",
+"use": "Binyrekrise, refraktært septisk shock, tyreotoksisk krise, svær astma",
+"dose": [
+"Binyrekrise: 100 mg i.v. eller i.m., derefter 200 mg/24 timer",
+"Septisk shock: 50 mg i.v. hver 6. time",
+"Astma: 100 mg i.v. hver 6.-8. time"
+],
+"dil": "Opløs 100 mg i 2 ml sterilt vand; derefter i 100 ml NaCl 0,9 % ved infusion",
+"rate": "100 mg over 1-2 min; 500 mg over 10 min",
+"max": "",
+"warn": "Vent ikke på kortisolsvar ved binyrekrise. Hyperglykæmi, hypokaliæmi."
+},
+{
+"id": "d073",
+"n": "Dexamethason",
+"alt": "",
+"c": "resp",
+"amp": "4 mg/1 ml ampul; 8 mg/2 ml ampul",
+"use": "Bakteriel meningitis, hjerneødem ved tumor, COVID-19 med iltbehov",
+"dose": [
+"Meningitis: 10 mg i.v. hver 6. time i 4 dage, sammen med eller før første antibiotikadosis",
+"Tumor eller medullært tværsnit: 10 mg i.v., derefter 4 mg hver 6. time",
+"COVID-19 med iltbehov: 6 mg dagligt, op til 10 dage"
+],
+"dil": "Ufortyndet eller i 50 ml NaCl 0,9 %",
+"rate": "Over 2-5 min",
+"max": "40 mg/døgn ved meningitis",
+"warn": "Hurtig bolus → perineal brænden. Ingen gevinst ved hovedtraume eller apopleksi. Hyperglykæmi."
+},
+{
+"id": "d074",
+"n": "Aminophyllin",
+"alt": "",
+"c": "resp",
+"amp": "250 mg/10 ml (25 mg/ml) ampul",
+"use": "Svær astma refraktær for alt andet, på intensiv",
+"dose": [
+"Mætningsdosis: 5 mg/kg i.v. over 20-30 min, kun hvis patienten ikke får theophyllin",
+"Vedligeholdelse: 0,5 mg/kg/h; 0,3 mg/kg/h hos ældre og ved hjerte- eller leversvigt"
+],
+"dil": "Mætningsdosis: i 100 ml NaCl 0,9 %. Vedligeholdelse: 500 mg i NaCl 0,9 %, slutvolumen 500 ml (1 mg/ml)",
+"rate": "0,3-0,5 mg/kg/h",
+"max": "Mætningsdosis 500 mg",
+"warn": "Smalt terapeutisk vindue: arytmier og kramper. Mål serumkoncentration. Interagerer med ciprofloxacin og makrolider. Anbefales ikke af GINA."
+},
+{
+"id": "d075",
+"n": "Diphenhydramin",
+"alt": "",
+"c": "resp",
+"amp": "50 mg/1 ml ampul",
+"use": "Urticaria, akut dystoni, andetvalg ved anafylaksi",
+"dose": [
+"25-50 mg i.v. eller i.m. hver 6. time"
+],
+"dil": "Ufortyndet eller i 50 ml NaCl 0,9 %",
+"rate": "Højst 25 mg/min",
+"max": "100 mg pr. dosis; 400 mg/døgn",
+"warn": "Aldrig i stedet for adrenalin ved anafylaksi. Delirium og fald hos ældre. Haves det ikke: chlorphenamin 10 mg i.v."
+}
+]

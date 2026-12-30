@@ -1,0 +1,2529 @@
+[
+{
+"id": "047",
+"sp": "electro",
+"t": "Hiperkalemi",
+"s": "Potasyum ≥ 6 mEq/L veya EKG değişikliği",
+"sev": "high",
+"k": [
+[
+"≥ 6 mEq/L",
+"serum potasyumu"
+],
+[
+"Sivri T dalgası",
+"ilk EKG bulgusu"
+],
+[
+"Geniş QRS",
+"artık acil"
+]
+],
+"ask": [
+"Laboratuvardan önce hemen 12 derivasyonlu EKG",
+"Elektrolitler ve kan gazı",
+"Üre, kreatinin, kan şekeri",
+"Digoksin?"
+],
+"pearl": "Kalsiyum potasyumu düşürmez: kalbi 30-60 dk korur.",
+"steps": [
+{
+"h": "EKG değişikliği: kalbi koru",
+"d": [
+"%10 kalsiyum glukonat · 10-30 ml IV"
+],
+"n": "5-10 dk'da 10 ml, EKG değişikliği sürerse tekrarla, veya 10 dk'da 30 ml (UKKA). Digoksin alıyorsa: 20-30 dk'da."
+},
+{
+"h": "K⁺'u hücre içine sok",
+"d": [
+"Regüler insülin · 10 ünite IV",
+"Dekstroz · 25 g IV (%50'likten 50 ml veya %10'luktan 250 ml)",
+"Nebülize salbutamol · 10-20 mg"
+],
+"n": "İnsülin dekstrozla birlikte 15-30 dk'da. Koroner hastalıkta salbutamol 10 mg."
+},
+{
+"h": "Başlangıç kan şekeri < 126 mg/dL (7 mmol/L)?",
+"d": [
+"%10 dekstroz · 5 saat 50 ml/sa IV"
+],
+"n": "İnsülin-dekstrozdan sonra."
+},
+{
+"h": "pH < 7,2 ile metabolik asidoz?",
+"d": [
+"Sodyum bikarbonat · 50 mEq IV"
+],
+"n": "%8,4'lükten 50 ml, 5-10 dk'da. Rutin değil."
+},
+{
+"h": "K⁺'u uzaklaştır",
+"d": [
+"Furosemid · 40-80 mg yavaş IV",
+"Sodyum zirkonyum siklosilikat · 8 saatte bir 10 g PO"
+],
+"n": "Furosemid yalnızca idrar çıkışı korunmuşsa. Bağlayıcı: en fazla 72 saat."
+}
+],
+"warn": [
+"Kalsiyum ve bikarbonat aynı hattan: çöker",
+"Saatlik kan şekeri bakmadan insülin: geç hipoglisemi, böbrek yetmezliğinde daha kötü",
+"Normal EKG'ye güvenmek"
+],
+"call": [
+"EKG normalleşmiyor, anüri, tedaviye rağmen K⁺ ≥ 6,5 veya diyaliz hastası → YBÜ ve nefroloji"
+],
+"out": [
+"EKG'yi tekrarla",
+"1, 2, 4 ve 6. saatte K⁺",
+"6 saat boyunca saatlik kan şekeri",
+"ADE inhibitörü, spironolakton, K⁺ takviyesi kesildi"
+],
+"kw": [
+"yüksek potasyum",
+"güçsüzlük",
+"sivri T",
+"diyaliz",
+"böbrek yetmezliği"
+],
+"ref": "UKKA 2023, ERC 2021",
+"ecg": [
+[
+"Sivri T",
+"peakedT"
+],
+[
+"Geniş QRS",
+"wideQRS"
+]
+]
+},
+{
+"id": "048",
+"sp": "electro",
+"t": "Hipokalemi",
+"s": "K⁺ < 3,5 mEq/L; < 2,5 veya EKG değişikliği varsa ağır",
+"sev": "high",
+"k": [
+[
+"< 2,5 mEq/L",
+"ağır"
+],
+[
+"U dalgası, uzun QT",
+"EKG bulguları"
+],
+[
+"Düşük Mg²⁺",
+"olağan eşlikçi"
+]
+],
+"ask": [
+"12 derivasyonlu EKG",
+"Magnezyumla birlikte elektrolitler",
+"Kreatinin ve kan gazı",
+"Diüretik, kusma, ishal, insülin, beta agonist?"
+],
+"pearl": "Potasyum yükselmiyorsa magnezyum düşüktür: ikisini de yerine koy.",
+"steps": [
+{
+"h": "Hafif, EKG değişikliği yok (3,0-3,4)",
+"d": [
+"Potasyum klorür · günde 2-3 kez 20-40 mEq PO"
+],
+"n": "Yemekle."
+},
+{
+"h": "< 3,0, EKG değişikliği veya yutamıyor",
+"d": [
+"Potasyum klorür · 1 L %0,9 NaCl içinde 40 mEq IV"
+],
+"n": "250 ml/sa hızda = 10 mEq/sa. Periferik yoldan güvenli."
+},
+{
+"h": "Aritmi veya paraliziyle < 2,5",
+"d": [
+"Potasyum klorür · en fazla 20 mEq/sa IV"
+],
+"n": "İnfüzyon pompasıyla, tercihen santral yol, sürekli EKG."
+},
+{
+"h": "Düşük magnezyum, uzun QT veya dirençli",
+"d": [
+"Magnezyum sülfat · 2 g IV"
+],
+"n": "100 ml %0,9 NaCl içinde 30-60 dk'da. Torsades: 10 dk'da."
+},
+{
+"h": "Arrest veya yaklaşan arrest",
+"d": [
+"Potasyum klorür · 20 mEq IV, 10 dk'da",
+"Sonra 10 mEq IV, 5-10 dk'da"
+],
+"n": "Dilüe, santral yol, resüsitasyon ekibi hazır."
+}
+],
+"warn": [
+"Dilüe edilmemiş potasyumu IV puşe: öldürür",
+"Dekstrozla dilüe etmek: insülin salınımı K⁺'u daha da düşürür",
+"Böbrek yetmezliğinde tam doz: yarıya indir, erken kontrol et"
+],
+"call": [
+"K⁺ < 2,5, aritmi, solunum güçsüzlüğü veya > 10 mEq/sa gereksinimi → monitörlü yatak veya YBÜ"
+],
+"out": [
+"IV replasman sırasında 2-4 saatte bir K⁺",
+"EKG'yi tekrarla",
+"Mg²⁺ düzeltildi",
+"Neden bulundu ve ilaç kesildi"
+],
+"kw": [
+"düşük potasyum",
+"güçsüzlük",
+"kramp",
+"U dalgası",
+"diüretik, idrar söktürücü",
+"paralizi, felç"
+],
+"ref": "ERC 2021, AHA 2020",
+"ecg": [
+[
+"Torsades riski",
+"torsades"
+]
+]
+},
+{
+"id": "049",
+"sp": "electro",
+"t": "Ağır semptomatik hiponatremi",
+"s": "Nöbet, koma, kusma veya solunum sıkıntısıyla düşük sodyum",
+"sev": "max",
+"k": [
+[
+"Nöbet veya koma",
+"nedenden önce tedavi et"
+],
+[
+"+5 mEq/L",
+"ödemi geri çeviren artış"
+],
+[
+"≤ 10 mEq/L",
+"ilk 24 saatte maksimum"
+]
+],
+"ask": [
+"Sodyum, potasyum, kan şekeri",
+"Serum osmolalitesi, idrar osmolalitesi ve idrar sodyumu",
+"Kreatinin, kan gazı",
+"Fokal bulgu, travma varsa veya düzelmiyorsa beyin BT"
+],
+"pearl": "Hipertonik salin kararını rakam değil semptom verir.",
+"steps": [
+{
+"h": "Hava yolunu güvene al, oksijen, monitör",
+"d": []
+},
+{
+"h": "Hemen hipertonik salin",
+"d": [
+"%3 NaCl · 150 ml IV, 20 dk'da"
+],
+"n": "Periferik yol olur. %3'lük torba yoksa: 500 ml %0,9 NaCl'den 55 ml çek, 55 ml %20 NaCl ekle."
+},
+{
+"h": "20. dk'da Na⁺'a bak; hâlâ semptomatik mi?",
+"d": [
+"%3 NaCl · 150 ml'yi tekrarla, 20 dk'da"
+],
+"n": "Semptomlar geçene veya Na⁺ 5 mEq/L yükselene kadar; genelde maksimum 3 bolus."
+},
+{
+"h": "Düzeldi: hipertoniği kes",
+"d": [
+"%0,9 NaCl · yolu açık tutacak en az hacim"
+],
+"n": "Sonra nedene yönelik tedaviye başla."
+},
+{
+"h": "Çok hızlı yükseliyor (24 saatte > 10)",
+"d": [
+"%5 dekstroz · 10 ml/kg IV, 1 saatte",
+"Desmopressin · 2 mcg IV"
+],
+"n": "Uzman önerisiyle. Desmopressin en sık 8 saatte bir."
+}
+],
+"warn": [
+"Normale kadar düzeltmek: osmotik demiyelinizasyon, geri dönüşsüz",
+"Alkolizm, malnütrisyon, karaciğer hastalığı, düşük K⁺ veya Na⁺ ≤ 105: sınır 24 saatte 8 mEq/L",
+"SIADH'de %0,9 NaCl: sodyum daha da düşebilir",
+"Potasyum replasmanı sodyumu da yükseltir"
+],
+"call": [
+"Tüm vakalar → YBÜ",
+"+5 mEq/L sonrası koma sürüyor → beyin BT, başka neden"
+],
+"out": [
+"1, 6, 12 ve 24. saatte Na⁺",
+"Saatlik idrar: > 100 ml/sa aşırı düzeltmenin habercisidir",
+"24 saatlik sınır dosyaya yazıldı"
+],
+"kw": [
+"düşük sodyum",
+"nöbet",
+"konfüzyon, kafa karışıklığı",
+"maraton",
+"ekstazi",
+"uygunsuz ADH, SIADH"
+],
+"ref": "ESE/ESICM/ERA-EDTA 2014"
+},
+{
+"id": "050",
+"sp": "electro",
+"t": "Ağır semptomsuz hiponatremi",
+"s": "Nöbet, koma veya kusma olmadan Na⁺ < 135 mEq/L",
+"sev": "mod",
+"k": [
+[
+"< 135 mEq/L",
+"tanım"
+],
+[
+"Volüm durumu",
+"tedaviyi belirler"
+],
+[
+"≤ 10 mEq/L",
+"ilk 24 saatte maksimum"
+]
+],
+"ask": [
+"Kan şekeri: normalin üstündeki her 100 mg/dL (5,5 mmol/L) için 2,4 mEq/L ekle",
+"Serum osmolalitesi",
+"İdrar osmolalitesi ve idrar sodyumu",
+"Potasyum, kreatinin, TSH, sabah kortizolü",
+"Tiyazid, SSRI, karbamazepin?"
+],
+"pearl": "İdrar Na⁺ ≤ 30 mEq/L düşük efektif volümü; övolemide diüretiksiz > 30 SIADH'yi düşündürür.",
+"steps": [
+{
+"h": "Sorumlu ilacı ve hipotonik sıvıları kes",
+"d": []
+},
+{
+"h": "Kuru hasta",
+"d": [
+"%0,9 NaCl · 0,5-1 ml/kg/sa IV"
+],
+"n": "Hipotansiyon: öncelik 500 ml boluslarda."
+},
+{
+"h": "Övolemik (SIADH)",
+"d": [
+"Sıvı kısıtlaması · < 1 L/gün",
+"Üre · 0,25-0,5 g/kg/gün PO"
+],
+"n": "Üre, varsa ikinci basamaktır."
+},
+{
+"h": "Ödem: kalp yetmezliği, siroz",
+"d": [
+"Sıvı kısıtlaması · < 1 L/gün",
+"Furosemid · 40 mg IV"
+],
+"n": "Yüklenmişse furosemid."
+},
+{
+"h": "Adrenal yetmezlik şüphesi",
+"d": [
+"Hidrokortizon · 100 mg IV"
+],
+"n": "Geciktirmeyecekse önce kortizol al."
+},
+{
+"h": "Yeni konfüzyon veya belirgin bulantı",
+"d": [
+"%3 NaCl · 150 ml IV, 20 dk'da, bir kez"
+],
+"n": "Sonra Na⁺'a yeniden bak."
+}
+],
+"warn": [
+"Kuru hastada SF: volüm yerine gelince su diürezi aşırı düzeltir",
+"Alkolizm, malnütrisyon, karaciğer hastalığı veya düşük K⁺'ta sınır 24 saatte 8 mEq/L",
+"Taburcu ederken tiyazide yeniden başlamak",
+"Kortizol ve tiroide bakmadan SIADH demek"
+],
+"call": [
+"Na⁺ < 125, yeni semptom veya belirsiz neden → yatır",
+"Nöbet, koma, kusma → ağır protokol ve YBÜ"
+],
+"out": [
+"Tedavi alıyorsa 1. gün 6 saatte bir Na⁺",
+"İdrar çıkışı",
+"Sorumlu ilaç kesildi",
+"Taburcu edildiyse Na⁺ tekrar tarihi belirlendi"
+],
+"kw": [
+"düşük sodyum",
+"uygunsuz ADH, SIADH",
+"tiyazid",
+"yaşlıda düşme",
+"konfüzyon, kafa karışıklığı"
+],
+"ref": "ESE/ESICM/ERA-EDTA 2014"
+},
+{
+"id": "051",
+"sp": "electro",
+"t": "Hipernatremi",
+"s": "Na⁺ > 145 mEq/L; > 160 veya bilinç değişikliği varsa ağır",
+"sev": "high",
+"k": [
+[
+"> 145 mEq/L",
+"tanım"
+],
+[
+"Su açığı",
+"neredeyse her zaman neden"
+],
+[
+"≤ 10 mEq/L",
+"kronikse 24 saatteki düşüş"
+]
+],
+"ask": [
+"Sodyum, potasyum, kan şekeri, kalsiyum",
+"Kreatinin ve üre",
+"İdrar osmolalitesi ve idrar çıkışı",
+"Başlangıç: 48 saatten az mı çok mu?"
+],
+"pearl": "Litre olarak su açığı = 0,6 × kg × (Na⁺/140 − 1). Kadında ve yaşlı erkekte 0,5 kullan.",
+"steps": [
+{
+"h": "Önce şok",
+"d": [
+"%0,9 NaCl veya dengeli kristaloid · 500 ml IV, 15 dk'da"
+],
+"n": "Perfüzyon düzelene kadar tekrarla."
+},
+{
+"h": "Su açığını hesapla",
+"d": [],
+"n": "70 kg erkek, Na⁺ 160: 0,6 × 70 × 0,14 = 6 L."
+},
+{
+"h": "Suyu yerine koy, tercihen enteral",
+"d": [
+"Ağızdan veya sondadan su · 4 saatte bir 200-300 ml",
+"%5 dekstroz · 100-150 ml/sa IV"
+],
+"n": "Na⁺'u 0,4 mEq/L/sa düşürmeyi hedefle. Süren kayıpları ekle, her Na⁺'a göre ayarla."
+},
+{
+"h": "Akut (< 48 saat, tuz yükü)",
+"d": [
+"%5 dekstroz IV · daha hızlı"
+],
+"n": "En fazla 1-2 mEq/L/sa, YBÜ'de."
+},
+{
+"h": "Dilüe idrarla poliüri: diabetes insipidus",
+"d": [
+"Desmopressin · 12 saatte bir 1-2 mcg IV veya SC"
+],
+"n": "İdrar kaybını suyla yerine koy. Na⁺'u yakından izle."
+}
+],
+"warn": [
+"Kronik hipernatremiyi hızlı düzeltmek: beyin ödemi ve nöbet",
+"Hızlı %5 dekstroz: hiperglisemi ve daha çok su kaybı",
+"Şok geçtikten sonra tek sıvı olarak %0,9 NaCl"
+],
+"call": [
+"Na⁺ > 160, koma, nöbet veya diabetes insipidus → YBÜ"
+],
+"out": [
+"4-6 saatte bir Na⁺",
+"4-6 saatte bir kan şekeri",
+"Sıvı dengesi",
+"Taburculukta suya erişimi güvence altında"
+],
+"kw": [
+"yüksek sodyum",
+"dehidratasyon",
+"yaşlı",
+"susuzluk",
+"diabetes insipidus, şekersiz diyabet",
+"huzurevi"
+],
+"ref": "NICE CG174, Adrogué-Madias 2000"
+},
+{
+"id": "052",
+"sp": "electro",
+"t": "Hipokalsemi",
+"s": "Tetani, nöbet veya uzun QT ile düşük iyonize kalsiyum",
+"sev": "high",
+"k": [
+[
+"< 7,6 mg/dL",
+"ağır (1,9 mmol/L)"
+],
+[
+"Uzun QT",
+"EKG bulgusu"
+],
+[
+"Tetani, stridor",
+"hemen tedavi et"
+]
+],
+"ask": [
+"12 derivasyonlu EKG",
+"İyonize kalsiyum veya albüminle total kalsiyum",
+"Magnezyum, fosfat, potasyum",
+"Kreatinin, PTH, D vitamini",
+"Yakında tiroid veya paratiroid cerrahisi?"
+],
+"pearl": "Düzeltilmiş Ca (mg/dL) = total + 0,8 × (4 − albümin, g/dL). İyonize kalsiyum daha iyidir.",
+"steps": [
+{
+"h": "Semptom, uzun QT veya ağır",
+"d": [
+"%10 kalsiyum glukonat · 10-20 ml IV"
+],
+"n": "50-100 ml %5 dekstroz içinde 10 dk'da, EKG monitörizasyonuyla. Semptomlar durana kadar tekrarla."
+},
+{
+"h": "Sonra sürekli infüzyon",
+"d": [
+"%10 kalsiyum glukonat · 1 L %0,9 NaCl veya %5 dekstroz içinde 100 ml"
+],
+"n": "50-100 ml/sa, kalsiyuma göre titre et."
+},
+{
+"h": "Düşük magnezyum",
+"d": [
+"Magnezyum sülfat · 2 g IV"
+],
+"n": "100 ml %0,9 NaCl içinde 15-30 dk'da. Böbrek yetmezliğinde daha yavaş ve daha az."
+},
+{
+"h": "Hafif, semptomsuz",
+"d": [
+"Kalsiyum karbonat · 1-2 g elementer kalsiyum/gün PO, bölünmüş",
+"Kalsitriol · 12 saatte bir 0,25-0,5 mcg PO"
+],
+"n": "Hipoparatiroidi veya böbrek yetmezliğinde kalsitriol."
+}
+],
+"warn": [
+"Kalsiyumu bikarbonat veya fosfatla karıştırmak: çöker",
+"Hızlı puşe: bradikardi ve arrest, özellikle digoksinle",
+"Magnezyumu göz ardı etmek: kalsiyum yükselmez",
+"İnce venden kalsiyum klorür: nekroz; ml başına 3 kat fazla kalsiyum içerir"
+],
+"call": [
+"Nöbet, laringospazm, aritmi veya infüzyon ihtiyacı → monitörlü yatak veya YBÜ",
+"Boyun cerrahisi sonrası → cerrah ve endokrinoloji",
+"Diyaliz hastası → büyük infüzyondan önce nefroloji"
+],
+"out": [
+"1. saatte Ca²⁺, sonra 4-6 saatte bir",
+"QT normale döndü",
+"Mg²⁺ düzeltildi",
+"İnfüzyon kesilmeden oral kalsiyum başlandı"
+],
+"kw": [
+"düşük kalsiyum",
+"tetani",
+"kramp",
+"karıncalanma",
+"Trousseau",
+"tiroidektomi"
+],
+"ref": "Society for Endocrinology 2016"
+},
+{
+"id": "053",
+"sp": "electro",
+"t": "Hiperkalsemi",
+"s": "Kalsiyum ≥ 14 mg/dL veya her düzeyde semptomatik",
+"sev": "high",
+"k": [
+[
+"≥ 14 mg/dL",
+"ağır (3,5 mmol/L)"
+],
+[
+"Kısa QT",
+"EKG bulgusu"
+],
+[
+"Kanser veya PTH",
+"10 vakanın 9'u"
+]
+],
+"ask": [
+"12 derivasyonlu EKG",
+"Albüminle kalsiyum veya iyonize kalsiyum",
+"Kreatinin, potasyum, magnezyum, fosfat",
+"Tedaviden önce PTH",
+"D vitamini, lityum, tiyazid?"
+],
+"pearl": "Hepsi kuru gelir: ilk ilaç sıvıdır. Bifosfonat 2-4 gün sürer, erken başla.",
+"steps": [
+{
+"h": "Rehidrate et",
+"d": [
+"%0,9 NaCl · 1 L IV, 1-2 saatte",
+"Sonra 200 ml/sa"
+],
+"n": "İlk 24 saatte 4-6 L; kalp veya böbrek yetmezliğinde daha az."
+},
+{
+"h": "Ağır veya semptomatik: hızlı köprü",
+"d": [
+"Kalsitonin · 12 saatte bir 4 ünite/kg SC veya IM"
+],
+"n": "4-6 saatte etki eder, 48 saatten sonra etkisi biter."
+},
+{
+"h": "Rehidratasyondan sonra",
+"d": [
+"Zoledronik asit · 4 mg IV"
+],
+"n": "100 ml %0,9 NaCl içinde en az 15 dk'da. Alternatif: pamidronat 500 ml içinde 60-90 mg, 4 saatte."
+},
+{
+"h": "KrKl < 35 ml/dk veya dirençli kanser",
+"d": [
+"Denosumab · 120 mg SC"
+],
+"n": "Uzman kararı. Uzun süreli hipokalsemi riski: D vitaminine bak."
+},
+{
+"h": "Lenfoma, sarkoidoz, D vitamini fazlalığı",
+"d": [
+"Prednizolon · günde 40 mg PO"
+],
+"n": "Lenfoma henüz biyopsi almadıysa önce danış."
+}
+],
+"warn": [
+"Rutin furosemid: dehidratasyonu artırır; yalnızca yüklenmede",
+"Sıvıdan önce zoledronik asit: böbrek yetmezliği",
+"Digoksin: hiperkalsemi toksisiteyi artırır"
+],
+"call": [
+"Ca ≥ 14 mg/dL, koma, aritmi → YBÜ",
+"Ca > 18 mg/dL, anüri veya kalp yetmezliği → diyaliz için nefroloji"
+],
+"out": [
+"6-12 saatte bir Ca²⁺ ve kreatinin",
+"İdrar > 100 ml/sa",
+"K⁺ ve Mg²⁺ yerine kondu",
+"Kanser ve PTH tetkikleri istendi"
+],
+"kw": [
+"yüksek kalsiyum",
+"konfüzyon, kafa karışıklığı",
+"kabızlık",
+"poliüri",
+"kanser",
+"miyelom"
+],
+"ref": "Society for Endocrinology 2016, Endocrine Society 2023"
+},
+{
+"id": "054",
+"sp": "electro",
+"t": "Hipomagnezemi",
+"s": "Mg²⁺ < 1,7 mg/dL; < 1,2 veya semptomatikse ağır",
+"sev": "high",
+"k": [
+[
+"< 1,2 mg/dL",
+"ağır (0,5 mmol/L)"
+],
+[
+"Torsades",
+"en korkulan risk"
+],
+[
+"Düşük K⁺ ve Ca²⁺",
+"magnezyumdan şüphelen"
+]
+],
+"ask": [
+"12 derivasyonlu EKG",
+"Magnezyum, potasyum, kalsiyum, fosfat",
+"Doz tekrarından önce kreatinin",
+"Alkol, PPİ, diüretik, ishal, sisplatin?"
+],
+"pearl": "Depolar boşken serum magnezyumu normal olabilir: K⁺ veya Ca²⁺ dirençliyse tedavi et.",
+"steps": [
+{
+"h": "Torsades",
+"d": [
+"Magnezyum sülfat · 2 g IV, 10 dk'da"
+],
+"n": "100 ml %0,9 NaCl içinde %50'likten 4 ml. Nabızsız: defibrile et ve 2 g bolus ver."
+},
+{
+"h": "Nöbet veya ağır semptom",
+"d": [
+"Magnezyum sülfat · 2 g IV, 15 dk'da"
+],
+"n": "100 ml içinde dilüe."
+},
+{
+"h": "Sonra depoları doldur",
+"d": [
+"Magnezyum sülfat · 4-6 g IV, 24 saatte"
+],
+"n": "500-1000 ml %0,9 NaCl veya %5 dekstroz içinde. KrKl < 30 ise yarıya indir."
+},
+{
+"h": "Hafif, semptomsuz",
+"d": [
+"Magnezyum oksit · günde 1-2 kez 400 mg PO"
+],
+"n": "İshal dozu sınırlar."
+},
+{
+"h": "K⁺ ve Ca²⁺'u düzelt",
+"d": [],
+"n": "Eş zamanlı; magnezyum olmadan yükselmezler."
+}
+],
+"warn": [
+"Nabzı olan hastada hızlı puşe: hipotansiyon ve bradikardi",
+"Böbrek yetmezliğinde tam doz: solunum arresti",
+"Gram, ml ve mEq'yi karıştırmak: 1 g = 8 mEq = %50'likten 2 ml",
+"Antidot hazır değil: %10 kalsiyum glukonat 10-20 ml IV, 5-10 dk'da"
+],
+"call": [
+"Aritmi, nöbet veya Mg²⁺ < 1,2 mg/dL → monitörlü yatak",
+"KrKl < 30 → nefroloji"
+],
+"out": [
+"Patella refleksi var",
+"Solunum sayısı > 12",
+"Dozdan 6-12 saat sonra Mg²⁺",
+"PPİ veya diüretik gözden geçirildi"
+],
+"kw": [
+"düşük magnezyum",
+"torsades",
+"alkol",
+"tremor, titreme",
+"uzun QT",
+"PPİ, mide koruyucu"
+],
+"ref": "AHA 2020, ERC 2021",
+"ecg": [
+[
+"Torsades",
+"torsades"
+]
+]
+},
+{
+"id": "055",
+"sp": "electro",
+"t": "Hipofosfatemi",
+"s": "Fosfat < 2,5 mg/dL; < 1 mg/dL ise ağır",
+"sev": "mod",
+"k": [
+[
+"< 1 mg/dL",
+"ağır (0,32 mmol/L)"
+],
+[
+"Zayıf solunum",
+"ventilatörden ayrılamama, yorgunluk"
+],
+[
+"Yeniden beslenme, DKA",
+"klasik durumlar"
+]
+],
+"ask": [
+"Fosfat, kalsiyum, magnezyum",
+"Potasyum: hangi tuz olacağını belirler",
+"Kreatinin ve CK",
+"Alkol, malnütrisyon, yeniden beslenme, insülin?"
+],
+"pearl": "Yeniden beslenme: fosfat beslenmenin ilk 72 saatinde düşer. Kaloriden önce tiamin ver.",
+"steps": [
+{
+"h": "Yeniden beslenme riski var",
+"d": [
+"Tiamin · günde 200-300 mg IV"
+],
+"n": "İlk doz dekstroz veya beslenmeden önce. Beslenmeye ≤ 10 kcal/kg/gün ile başla."
+},
+{
+"h": "Hafif veya orta, yutabiliyor",
+"d": [
+"Oral fosfat · günde 2-3 kez 500 mg elementer fosfor"
+],
+"n": "500 mg = 16 mmol. İshal yapabilir."
+},
+{
+"h": "< 1 mg/dL veya semptomatik",
+"d": [
+"Potasyum veya sodyum fosfat · 0,25-0,5 mmol/kg IV (maksimum 45 mmol)"
+],
+"n": "8-12 saatte, ≤ 7 mmol/sa. %0,9 NaCl veya %5 dekstroz içinde, 500 ml başına ≤ 30 mmol. Önce düşük Ca²⁺'u düzelt. K⁺ ≥ 4 ise sodyum tuzu."
+},
+{
+"h": "Yeniden bak ve tekrarla",
+"d": [],
+"n": "Bittikten 2-4 saat sonra fosfat. > 2 mg/dL (0,65 mmol/L) olunca PO'ya geç."
+}
+],
+"warn": [
+"IV puşe: ölümcül hipokalsemi ve aritmi",
+"Kalsiyumla aynı hat: çöker",
+"ml ile order vermek: mmol ile ver; potasyum fosfat 3 mmol/ml, 4,4 mEq K⁺/ml içerir",
+"Böbrek yetmezliği: dozu yarıya indir veya IV verme"
+],
+"call": [
+"Solunum güçsüzlüğü, aritmi, rabdomiyoliz veya hemoliz → YBÜ",
+"KrKl < 30 → IV'den önce nefroloji"
+],
+"out": [
+"6-12 saatte bir fosfat, Ca²⁺, K⁺, Mg²⁺",
+"Potasyum tuzuysa EKG monitörizasyonu",
+"Beslenme planı"
+],
+"kw": [
+"düşük fosfat",
+"yeniden beslenme sendromu",
+"güçsüzlük",
+"anoreksi",
+"alkol"
+],
+"ref": "NICE CG32 (refeeding), product labeling"
+},
+{
+"id": "056",
+"sp": "electro",
+"t": "Metabolik asidoz: nedeni bulmak",
+"s": "HCO₃⁻ < 22 mEq/L ile pH < 7,35",
+"sev": "high",
+"k": [
+[
+"> 12 mEq/L",
+"yüksek anyon açığı"
+],
+[
+"Laktat, keton",
+"ilk iki yanıt"
+],
+[
+"pH < 7,1",
+"yaşam tehlikesi"
+]
+],
+"ask": [
+"Laktatlı kan gazı",
+"Elektrolitler: açık = Na⁺ − (Cl⁻ + HCO₃⁻)",
+"Kan şekeri ve keton",
+"Kreatinin, albümin, osmolalite",
+"Açıklanamıyorsa salisilat ve toksik alkoller"
+],
+"pearl": "4'ün altındaki her 1 g/dL albümin için açığa 2,5 ekle.",
+"steps": [
+{
+"h": "Solunum kompanse ediyor mu?",
+"d": [],
+"n": "Beklenen pCO₂ = 1,5 × HCO₃⁻ + 8 (± 2). Daha yüksekse hasta yoruluyor."
+},
+{
+"h": "Yüksek açık: nedeni tedavi et",
+"d": [],
+"n": "Laktat: şok, iskemi, metformin. Keton: diyabet, alkol, SGLT2. Ayrıca üremi, salisilat, metanol, etilen glikol."
+},
+{
+"h": "Yüksek laktatla şok",
+"d": [
+"Dengeli kristaloid · 3 saatte 30 ml/kg IV"
+],
+"n": "Ayrıca kaynak kontrolü ve vazopressör."
+},
+{
+"h": "Alkolik ketoasidoz",
+"d": [
+"Tiamin · 200 mg IV",
+"%0,9 NaCl içinde %5 dekstroz · 150-250 ml/sa IV"
+]
+},
+{
+"h": "Toksik alkol şüphesi",
+"d": [
+"Fomepizol · 15 mg/kg IV, 30 dk'da"
+],
+"n": "100 ml %0,9 NaCl içinde. Alternatif: yerel protokole göre etanol."
+},
+{
+"h": "Ağır ABH ile pH ≤ 7,2 veya normal açıklı kayıp",
+"d": [
+"Sodyum bikarbonat · 1-2 mEq/kg IV, 1-2 saatte"
+],
+"n": "Önce K⁺'u düzelt; ventilasyonun yeterli olduğunu doğrula."
+}
+],
+"warn": [
+"Normal açık masum değildir: K⁺'a bak",
+"Yüksek dakika ventilasyonunu sağlamadan entübasyon: arrest",
+"Nedeni değil pH'yi tedavi etmek"
+],
+"call": [
+"pH < 7,1, yükselen laktat veya toksik alkol → YBÜ ve nefroloji",
+"Laktat > 15 ile metformine bağlı laktik asidoz şüphesi → diyaliz"
+],
+"out": [
+"2 saatte bir gaz ve laktat",
+"2-4 saatte bir K⁺",
+"Neden yazıldı",
+"Metformin veya SGLT2 kesildi"
+],
+"kw": [
+"asidoz",
+"anyon açığı",
+"laktat",
+"Kussmaul",
+"metformin"
+],
+"ref": "BICAR-ICU 2018, EXTRIP, SSC 2026"
+},
+{
+"id": "057",
+"sp": "electro",
+"t": "Metabolik alkaloz",
+"s": "HCO₃⁻ > 28 mEq/L ile pH > 7,45",
+"sev": "mod",
+"k": [
+[
+"< 20 mEq/L",
+"idrar Cl⁻: salin yanıtlı"
+],
+[
+"Düşük K⁺",
+"alkalozu sürdürür"
+],
+[
+"pH > 7,55",
+"ağır"
+]
+],
+"ask": [
+"Kan gazı",
+"Potasyum, magnezyum, klorür, kreatinin",
+"İdrar klorürü",
+"EKG",
+"Kusma, gastrik drenaj, diüretik, alkali?"
+],
+"pearl": "Klorür, potasyum ve volüm yerine konmadan alkaloz düzelmez.",
+"steps": [
+{
+"h": "Kaybı durdur",
+"d": [
+"Ondansetron · 4 mg yavaş IV",
+"Pantoprazol · 40 mg IV"
+],
+"n": "Kusma veya gastrik drenaj varsa. Diüretik ve alkaliyi kes."
+},
+{
+"h": "Kuru, idrar klorürü düşük",
+"d": [
+"%0,9 NaCl · 1 L IV, 2 saatte",
+"Sonra 150-250 ml/sa"
+],
+"n": "Volümü saatte bir yeniden değerlendir."
+},
+{
+"h": "Düşük potasyum",
+"d": [
+"Potasyum klorür · 1 L %0,9 NaCl içinde 40 mEq IV"
+],
+"n": "250 ml/sa hızda = 10 mEq/sa. Her zaman klorür tuzu."
+},
+{
+"h": "Ödemli, salin verilemiyor",
+"d": [
+"Asetazolamid · 500 mg IV veya PO, tek doz"
+],
+"n": "Yalnızca K⁺ düzeltildikten sonra."
+},
+{
+"h": "İdrar klorürü > 20 ile hipertansiyon",
+"d": [
+"Spironolakton · günde 25-50 mg PO"
+],
+"n": "Mineralokortikoid fazlalığından şüphelen; önce renin ve aldosteron al."
+}
+],
+"warn": [
+"Düşük K⁺'ta asetazolamid: ağır hipokalemi",
+"Magnezyumsuz K⁺ düzeltmek",
+"Potasyum sitrat veya bikarbonat: alkalozu artırır",
+"Ventilatördeki KOAH'lıyı hiperventile etmek: posthiperkapnik alkaloz"
+],
+"call": [
+"pH > 7,55, aritmi, nöbet veya böbrek yetmezliği → YBÜ ve nefroloji",
+"Safrasız fışkırır kusma → cerrahi, mide çıkış obstrüksiyonu"
+],
+"out": [
+"4-6 saatte bir gaz ve K⁺",
+"EKG",
+"İdrar çıkışı",
+"Diüretik dozu gözden geçirildi"
+],
+"kw": [
+"alkaloz",
+"kusma",
+"diüretik, idrar söktürücü",
+"düşük klorür",
+"kramp"
+],
+"ref": "Standard nephrology practice (AJKD Core Curriculum 2022)"
+},
+{
+"id": "058",
+"sp": "endo",
+"t": "Diyabetik ketoasidoz",
+"s": "Yüksek kan şekeri, keton ve asidoz",
+"sev": "max",
+"k": [
+[
+"≥ 3 mmol/L",
+"kan ketonu"
+],
+[
+"pH < 7,3",
+"veya HCO₃⁻ < 18 mEq/L"
+],
+[
+"Önce K⁺",
+"insülinden önce"
+]
+],
+"ask": [
+"Kan şekeri, kan ketonu, venöz gaz",
+"Potasyum: bilmeden insüline başlama",
+"Kreatinin, sodyum, hemogram, EKG",
+"Tetikleyici: enfeksiyon, infarktüs, atlanan insülin"
+],
+"pearl": "İnsülin kan şekeri normalleşince değil, keton temizlenince kesilir.",
+"steps": [
+{
+"h": "Sıvılar",
+"d": [
+"%0,9 NaCl veya dengeli kristaloid · ilk 2-4 saat 500-1000 ml/sa IV"
+],
+"n": "Sonra volüm durumu ve Na⁺'a göre. Kalp veya böbrek yetmezliği: 250 ml boluslar."
+},
+{
+"h": "İnsülinden önce potasyum",
+"d": [
+"K⁺ < 3,5: potasyum klorür · 10-20 mEq/sa IV, insülin yok",
+"K⁺ 3,5-5,0: her litreye 10-20 mEq ekle",
+"K⁺ > 5,0: verme, 2 saatte yeniden bak"
+],
+"n": "10 mEq/sa üstü EKG monitörizasyonu gerektirir. İdrar çıkışını doğrula."
+},
+{
+"h": "İnsülin",
+"d": [
+"Regüler insülin · 0,1 ünite/kg/sa IV"
+],
+"n": "50 ml %0,9 NaCl içinde 50 ünite (1 ünite/ml)."
+},
+{
+"h": "Kan şekeri < 250 mg/dL (13,9 mmol/L)",
+"d": [
+"%5-10 dekstroz ekle · 125 ml/sa IV",
+"İnsülini 0,05 ünite/kg/sa hıza düşür"
+],
+"n": "Ketoz temizlenene kadar kan şekerini 200 mg/dL civarında tut."
+},
+{
+"h": "Yalnızca pH < 7,0 ise",
+"d": [
+"Sodyum bikarbonat · 400 ml steril su içinde 100 mEq IV"
+],
+"n": "2 saatte, K⁺'a bakarak."
+},
+{
+"h": "Düzeldi: keton < 0,6, pH ≥ 7,3 veya HCO₃⁻ ≥ 18",
+"d": [
+"Bazal insülin SC"
+],
+"n": "İnfüzyonu 1-2 saat sonra kes."
+}
+],
+"warn": [
+"K⁺ < 3,5 iken insülin: ölümcül aritmi",
+"Bazal insülin yapmadan infüzyonu kesmek",
+"Tedavi sırasında baş ağrısı veya uykuya eğilim: beyin ödemi"
+],
+"call": [
+"pH < 7,0, K⁺ < 3,5, koma, gebelik veya şok → YBÜ"
+],
+"out": [
+"Saatlik kan şekeri",
+"2. saatte K⁺ ve venöz gaz, sonra 4 saatte bir",
+"Saatlik idrar çıkışı",
+"Tetikleyici tedavi edildi"
+],
+"kw": [
+"DKA",
+"keton",
+"kusma",
+"tip 1 diyabet",
+"Kussmaul",
+"poliüri"
+],
+"ref": "ADA/EASD consensus 2024"
+},
+{
+"id": "059",
+"sp": "endo",
+"t": "Hiperosmolar hiperglisemik durum",
+"s": "Çok yüksek kan şekeri, ağır dehidratasyon, ketoz az veya yok",
+"sev": "max",
+"k": [
+[
+"≥ 600 mg/dL",
+"kan şekeri (33,3 mmol/L)"
+],
+[
+"> 300 mOsm/kg",
+"efektif osmolalite"
+],
+[
+"pH ≥ 7,3",
+"ve HCO₃⁻ ≥ 15 mEq/L"
+]
+],
+"ask": [
+"Kan şekeri, keton, venöz gaz",
+"Sodyum, potasyum, kreatinin",
+"Efektif osmolalite = 2 × Na⁺ + kan şekeri/18",
+"EKG ve troponin",
+"Enfeksiyon, inme, ilaç?"
+],
+"pearl": "Bu hastalarda 8-10 L su eksiktir. Kan şekerini sıvı düşürür; insülin ikinci sıradadır ve yarı dozdur.",
+"steps": [
+{
+"h": "Sıvılar",
+"d": [
+"%0,9 NaCl veya dengeli kristaloid · ilk 2-4 saat 500-1000 ml/sa IV"
+],
+"n": "Sonra volüm durumu ve Na⁺'a göre. Yaşlı, kalp veya böbrek hastası: 250 ml boluslar."
+},
+{
+"h": "İnsülinden önce potasyum",
+"d": [
+"K⁺ < 3,5: potasyum klorür · 10-20 mEq/sa IV, insülin yok",
+"K⁺ 3,5-5,0: her litreye 10-20 mEq ekle"
+],
+"n": "> 10 mEq/sa ise EKG monitörizasyonu."
+},
+{
+"h": "İnsülin",
+"d": [
+"Regüler insülin · 0,05 ünite/kg/sa IV"
+],
+"n": "Belirgin ketoz veya asidoz varsa 0,1 ünite/kg/sa kullan."
+},
+{
+"h": "Kan şekeri < 250 mg/dL (13,9 mmol/L)",
+"d": [
+"%5-10 dekstroz ekle · 125 ml/sa IV"
+],
+"n": "Uyanık ve osmolalite < 300 olana kadar kan şekerini 200-250 mg/dL tut."
+},
+{
+"h": "Trombozu önle",
+"d": [
+"Enoksaparin · günde 40 mg SC"
+],
+"n": "Kanama yoksa. KrKl < 30: 20-30 mg."
+}
+],
+"warn": [
+"24 saatte Na⁺'u > 10 mEq/L veya osmolaliteyi > 8 mOsm/kg/sa düşürmek: beyin ödemi",
+"Sıvıdan önce tam doz insülin: vasküler kollaps",
+"Arkasındaki infarktüs, sepsis veya inmeyi atlamak"
+],
+"call": [
+"Tüm vakalar → YBÜ veya ara yoğun bakım"
+],
+"out": [
+"Saatlik kan şekeri, düşüş 90-120 mg/dL/sa",
+"2-4 saatte bir Na⁺, K⁺, osmolalite",
+"Saatlik idrar çıkışı",
+"Bası bölgeleri ve ayaklar"
+],
+"kw": [
+"HHD",
+"hiperosmolar",
+"koma",
+"tip 2 diyabet",
+"yaşlı",
+"dehidratasyon"
+],
+"ref": "ADA/EASD consensus 2024, JBDS 2022"
+},
+{
+"id": "060",
+"sp": "endo",
+"t": "Öglisemik ketoasidoz (SGLT2)",
+"s": "SGLT2 inhibitörü alıyor, durumu kötü, kan şekeri normal görünebilir",
+"sev": "max",
+"k": [
+[
+"< 200 mg/dL",
+"kan şekeri (11,1 mmol/L)"
+],
+[
+"≥ 3 mmol/L",
+"kan ketonu"
+],
+[
+"Herhangi bir gliflozin",
+"ipucu"
+]
+],
+"ask": [
+"Kan şekeri normal olsa bile kan ketonu",
+"Venöz gaz ve anyon açığı",
+"Potasyum, kreatinin, kan şekeri",
+"EKG",
+"Cerrahi, açlık, kusma, düşük karbonhidratlı diyet, azaltılan insülin?"
+],
+"pearl": "Bulantı ile gliflozin = kan ketonu. İdrar ketonu yalancı düşük olabilir.",
+"steps": [
+{
+"h": "SGLT2 inhibitörünü kes",
+"d": []
+},
+{
+"h": "Sıvılar",
+"d": [
+"Dengeli kristaloid veya %0,9 NaCl · ilk 2-4 saat 500-1000 ml/sa IV"
+],
+"n": "Sonra volüm durumuna göre. Kalp veya böbrek yetmezliği: 250 ml boluslar."
+},
+{
+"h": "İnsülinden önce potasyum",
+"d": [
+"K⁺ < 3,5: potasyum klorür · 10-20 mEq/sa IV, insülin yok",
+"K⁺ 3,5-5,0: her litreye 10-20 mEq ekle"
+],
+"n": "> 10 mEq/sa ise EKG monitörizasyonu."
+},
+{
+"h": "Baştan itibaren dekstroz",
+"d": [
+"%10 dekstroz · 125 ml/sa IV"
+],
+"n": "İnsülinle birlikte başla."
+},
+{
+"h": "İnsülin",
+"d": [
+"Regüler insülin · 0,1 ünite/kg/sa IV"
+],
+"n": "50 ml %0,9 NaCl içinde 50 ünite. Kan şekeri düşerse: önce daha çok dekstroz, sonra 0,05 ünite/kg/sa."
+},
+{
+"h": "Düzeldi: keton < 0,6, pH ≥ 7,3",
+"d": [
+"Bazal insülin SC"
+],
+"n": "İnfüzyonu 1-2 saat sonra kes."
+}
+],
+"warn": [
+"Kan şekeri 160 diye gastroenterit deyip taburcu etmek",
+"Kan şekeri normal diye insülin vermemek: ketoz sürer",
+"Erken kesmek: ilaç günlerce etki eder, ketoz tekrarlar",
+"Taburcu ederken gliflozine yeniden başlamak"
+],
+"call": [
+"pH < 7,0, K⁺ < 3,5, gebelik veya cerrahi sonrası → YBÜ"
+],
+"out": [
+"Saatlik kan şekeri",
+"2-4 saatte bir keton, K⁺, venöz gaz",
+"Gliflozin kontrendike olarak kaydedildi",
+"Hastalanınca bu ilaçları kesmesi söylendi; cerrahiden 3-4 gün önce"
+],
+"kw": [
+"empagliflozin",
+"dapagliflozin",
+"öglisemik DKA",
+"kusma",
+"keton"
+],
+"ref": "ADA/EASD consensus 2024, FDA 2020"
+},
+{
+"id": "061",
+"sp": "endo",
+"t": "Ağır hipoglisemi",
+"s": "Kan şekeri < 54 mg/dL veya düzelmek için yardım gerekiyor",
+"sev": "max",
+"k": [
+[
+"< 54 mg/dL",
+"kan şekeri (3,0 mmol/L)"
+],
+[
+"15 dk",
+"her dozdan sonra yeniden bak"
+],
+[
+"24 saat",
+"sülfonilüreyse gözle"
+]
+],
+"ask": [
+"BT'den önce hemen kapiller kan şekeri",
+"Hangi ilaç, doz ve saat",
+"Kreatinin ve karaciğer fonksiyonu",
+"Diyabetik değil: geciktirmeyecekse dekstrozdan önce insülin, C-peptid, kortizol"
+],
+"pearl": "Her koma, nöbet veya fokal defisitte önce kan şekerine bakılır.",
+"steps": [
+{
+"h": "Uyanık ve yutabiliyor",
+"d": [
+"Hızlı şeker · 15-20 g PO"
+],
+"n": "150-200 ml meyve suyu veya 4 glukoz tableti. > 70 mg/dL (3,9 mmol/L) olana kadar 15 dk'da bir tekrarla."
+},
+{
+"h": "Uykuya eğilimli, damar yolu var",
+"d": [
+"%10 dekstroz · 150-200 ml IV, 10-15 dk'da",
+"veya %50 dekstroz · geniş venden 50 ml IV"
+],
+"n": "10. dk'da hâlâ düşükse tekrarla."
+},
+{
+"h": "Damar yolu yok",
+"d": [
+"Glukagon · 1 mg IM veya SC"
+],
+"n": "10-15 dk'da etki eder; alkol, karaciğer hastalığı, açlık ve sülfonilürede zayıf."
+},
+{
+"h": "Alkol veya malnütrisyon",
+"d": [
+"Tiamin · 200 mg IV"
+],
+"n": "Dekstrozla birlikte; bunun için dekstrozu asla geciktirme."
+},
+{
+"h": "Düşmesini önle",
+"d": [
+"%10 dekstroz · 100 ml/sa IV",
+"Sonra yavaş karbonhidratlı öğün"
+]
+},
+{
+"h": "Sülfonilüre ve tekrarlama",
+"d": [
+"Oktreotid · 6 saatte bir 50 mcg SC"
+],
+"n": "Dekstrozla birlikte. Genelde 24 saat."
+}
+],
+"warn": [
+"Tek normal değerden sonra sülfonilüre alan hastayı taburcu etmek",
+"%50 dekstroz ekstravazasyonu: doku nekrozu",
+"Uykulu hastaya ağızdan şeker: aspirasyon"
+],
+"call": [
+"Sülfonilüre, uzun etkili insülin zehirlenmesi, böbrek yetmezliği veya tekrarlama → yatır",
+"Kan şekeri normalleştikten 30 dk sonra uyanmıyor → beyin BT, YBÜ"
+],
+"out": [
+"Stabil olana kadar 15 dk'da bir, sonra saatlik kan şekeri",
+"Tam öğün yedi",
+"Doz azaltıldı ve neden bulundu",
+"Bu gece yalnız değil"
+],
+"kw": [
+"düşük şeker, şeker düşmesi",
+"terleme",
+"koma",
+"insülin",
+"glibenklamid",
+"konfüzyon, kafa karışıklığı"
+],
+"ref": "ADA Standards 2025, JBDS 2023"
+},
+{
+"id": "062",
+"sp": "endo",
+"t": "Krizsiz yüksek kan şekeri",
+"s": "Kan şekeri > 250 mg/dL, durumu iyi, ketoz yok",
+"sev": "mod",
+"k": [
+[
+"< 0,6 mmol/L",
+"normal kan ketonu"
+],
+[
+"Kusma yok",
+"ve uyanık"
+],
+[
+"Kriz değil",
+"hızlı düşüş gerekmez"
+]
+],
+"ask": [
+"> 250 mg/dL (13,9 mmol/L) ve durumu kötüyse kan ketonu",
+"Keton ≥ 1,5 mmol/L ise venöz gaz",
+"Kreatinin, sodyum, potasyum",
+"HbA1c",
+"Enfeksiyon, steroid, atlanan doz, kilo kaybı?"
+],
+"pearl": "Güvenli bir taburculuk rakamı yoktur: krizi dışla, tetikleyiciyi bul, tedaviyi düzelt.",
+"steps": [
+{
+"h": "Ketoasidoz ve hiperosmolar durumu dışla",
+"d": []
+},
+{
+"h": "Kuru",
+"d": [
+"Ağızdan su veya %0,9 NaCl · 1000 ml IV, 1-2 saatte"
+],
+"n": "Tek başına sıvı kan şekerini düşürür."
+},
+{
+"h": "Hâlâ > 300 mg/dL (16,7 mmol/L) ise düzeltme",
+"d": [
+"Hızlı etkili insülin · 0,05-0,1 ünite/kg SC"
+],
+"n": "2. saatte yeniden bak. 4 saatten önce tekrarlama."
+},
+{
+"h": "Yeni tip 2, stabil",
+"d": [
+"Metformin · akşam yemeğiyle 500 mg PO"
+],
+"n": "Haftalık artırarak günde iki kez 1000 mg'a çık. Başlamak için eGFR ≥ 45 gerekir."
+},
+{
+"h": "HbA1c > %10, kilo kaybı veya > 300 mg/dL",
+"d": [
+"Bazal insülin · günde 0,1-0,2 ünite/kg SC"
+],
+"n": "Olağan başlangıç 10 ünite."
+},
+{
+"h": "Bilinen diyabetik, atlanan dozlar",
+"d": [],
+"n": "Her zamanki tedaviye bugün yeniden başla."
+}
+],
+"warn": [
+"Rakam güzel görünsün diye IV insülin: evde hipoglisemi",
+"SC dozları üst üste yığmak",
+"Zayıf veya genç, kilo kaybı var: tip 1 olabilir, yalnızca metforminle eve gönderme",
+"eGFR < 30 veya akut hastalıkta metformin: laktik asidoz"
+],
+"call": [
+"Keton ≥ 1,5, kusma, tip 1 şüphesi veya gebelik → yatır veya aynı gün endokrinoloji"
+],
+"out": [
+"Kan şekeri düşüyor",
+"Ölçüm cihazı ve reçete elinde",
+"Kusma, uykuya eğilim veya > 400 mg/dL (22,2 mmol/L) olursa geri gelsin",
+"7 gün içinde randevu"
+],
+"kw": [
+"yüksek şeker",
+"hiperglisemi",
+"poliüri",
+"yeni tanı diyabet",
+"steroid"
+],
+"ref": "ADA Standards 2025"
+},
+{
+"id": "063",
+"sp": "endo",
+"t": "Tiroid fırtınası",
+"s": "Ateş ve organ yetmezliğiyle bilinen veya şüpheli hipertiroidi",
+"sev": "max",
+"k": [
+[
+"≥ 45 puan",
+"Burch-Wartofsky: olası"
+],
+[
+"Ateş, ajitasyon",
+"hızlı AF, kalp yetmezliği"
+],
+[
+"İyot en son",
+"tiyonamidden ≥ 1 saat sonra"
+]
+],
+"ask": [
+"TSH, sT4, T3: tedavi için bekleme",
+"EKG, elektrolitler, kan şekeri, kalsiyum",
+"Karaciğer fonksiyonu, hemogram",
+"Kültürler, akciğer grafisi",
+"Gebelik testi"
+],
+"pearl": "Sıra önemlidir: beta bloker, tiyonamid, bir saat sonra iyot.",
+"steps": [
+{
+"h": "Kalp hızını kontrol et",
+"d": [
+"Propranolol · 4 saatte bir 60-80 mg PO"
+],
+"n": "Yetmezlik veya anstabil: YBÜ'de esmolol 250-500 mcg/kg IV, 1 dk'da, sonra 50-100 mcg/kg/dk."
+},
+{
+"h": "Sentezi bloke et",
+"d": [
+"Propiltiourasil · 500-1000 mg PO, sonra 4 saatte bir 250 mg",
+"veya metimazol · 6-8 saatte bir 20 mg PO"
+],
+"n": "Gerekirse ezip nazogastrik sondadan ver."
+},
+{
+"h": "Glukokortikoid",
+"d": [
+"Hidrokortizon · 300 mg IV, sonra 8 saatte bir 100 mg"
+]
+},
+{
+"h": "Tiyonamidden en az 1 saat sonra",
+"d": [
+"Doymuş potasyum iyodür · 6 saatte bir 5 damla PO",
+"veya Lugol · 6-8 saatte bir 4-8 damla PO"
+]
+},
+{
+"h": "Soğut ve destekle",
+"d": [
+"Parasetamol · 6 saatte bir 1 g PO veya IV",
+"Dengeli kristaloid · 500 ml IV, yeniden değerlendir"
+],
+"n": "Buz torbası ve vantilatör. Tetikleyiciyi tedavi et, sıklıkla enfeksiyon."
+}
+],
+"warn": [
+"Tiyonamidden önce iyot: fırtınayı besler",
+"Ateşe aspirin veya NSAİİ: serbest hormonu artırır",
+"Düşük debili kalp yetmezliği veya astımda beta bloker: kollaps",
+"Karaciğer yetmezliği veya agranülositozda tiyonamid: önce endokrinolojiyi ara"
+],
+"call": [
+"Tüm vakalar → YBÜ ve endokrinoloji",
+"24-48 saatte yanıt yok → plazmaferez veya cerrahi"
+],
+"out": [
+"Kalp hızı < 110",
+"Vücut ısısı",
+"Kan şekeri ve K⁺",
+"Bazal karaciğer fonksiyonu ve hemogram kaydedildi"
+],
+"kw": [
+"hipertiroidi",
+"ateş",
+"taşikardi",
+"Graves",
+"ajitasyon",
+"atriyal fibrilasyon"
+],
+"ref": "ATA 2016",
+"ecg": [
+[
+"Hızlı AF",
+"af"
+]
+]
+},
+{
+"id": "064",
+"sp": "endo",
+"t": "Miksödem koması",
+"s": "Hipotermi, bradikardi ve uykuya eğilimle hipotiroidi",
+"sev": "max",
+"k": [
+[
+"< 35 °C",
+"hipotermi"
+],
+[
+"Uykulu, yavaş",
+"şiş yüz, düşük Na⁺"
+],
+[
+"Önce steroid",
+"sonra levotiroksin"
+]
+],
+"ask": [
+"TSH, sT4, kortizol: kanı al ve tedavi et",
+"Kan şekeri, sodyum, CK, kreatinin",
+"Kan gazı: yüksek CO₂ ara",
+"EKG, akciğer grafisi, kültürler",
+"Tiroidektomi skarı, amiodaron, lityum?"
+],
+"pearl": "Ateş olmaması enfeksiyon yok demek değildir: bu hastalar ateş çıkaramaz.",
+"steps": [
+{
+"h": "Hava yolu ve ventilasyon",
+"d": [],
+"n": "Yüksek CO₂ veya koma: erken entübe et; hava yolu ödemi zorlaştırır."
+},
+{
+"h": "Önce glukokortikoid",
+"d": [
+"Hidrokortizon · 100 mg IV, sonra 8 saatte bir 100 mg"
+],
+"n": "Adrenal yetmezlik dışlanana kadar."
+},
+{
+"h": "Tiroid hormonu",
+"d": [
+"Levotiroksin · 200-400 mcg IV"
+],
+"n": "Yaşlı, ufak tefek veya kalp hastasında alt sınır. IV formu yok: nazogastrik sondadan, dozu endokrinolojiyle."
+},
+{
+"h": "2. günden itibaren",
+"d": [
+"Levotiroksin · 1,6 mcg/kg/gün PO"
+],
+"n": "IV ise: bu dozun %75'i."
+},
+{
+"h": "Destek",
+"d": [
+"Hipoglisemide %10 dekstroz · 150-200 ml IV",
+"Hipotansiyonda %0,9 NaCl · 500 ml IV"
+],
+"n": "Sonra noradrenalin. Yalnızca battaniye."
+},
+{
+"h": "Enfeksiyonu kapsa",
+"d": [
+"Seftriakson · günde 2 g IV"
+],
+"n": "Kaynağa göre ayarla."
+}
+],
+"warn": [
+"Aktif eksternal ısıtma: vazodilatasyon ve şok",
+"Hidrokortizonsuz levotiroksin: adrenal kriz",
+"Koroner hastalıkta yüksek doz: infarktüs, aritmi",
+"Sedatif veya opioid: solunum arresti"
+],
+"call": [
+"Tüm vakalar → YBÜ ve endokrinoloji"
+],
+"out": [
+"Saatlik kor ısı",
+"Sürekli EKG",
+"4-6 saatte bir Na⁺ ve kan şekeri",
+"CO₂ tekrarlandı"
+],
+"kw": [
+"hipotiroidi",
+"koma",
+"hipotermi",
+"bradikardi",
+"şişlik, ödem",
+"kış"
+],
+"ref": "ATA 2014",
+"ecg": [
+[
+"Bradikardi",
+"brady"
+]
+]
+},
+{
+"id": "065",
+"sp": "endo",
+"t": "Adrenal kriz",
+"s": "Adrenal yetmezlikte veya uzun süreli steroid kullanımında şok ya da kusma",
+"sev": "max",
+"k": [
+[
+"100 mg",
+"hidrokortizon, hemen şimdi"
+],
+[
+"Düşük Na⁺, yüksek K⁺",
+"primer hastalıkta tipik"
+],
+[
+"Dirençli şok",
+"aklına getir"
+]
+],
+"ask": [
+"Hemen kan şekeri",
+"Sodyum, potasyum, kreatinin",
+"Kortizol ve ACTH yalnızca geciktirmiyorsa",
+"Kültürler, EKG",
+"Steroid kesildi, atlandı veya kusuldu mu?"
+],
+"pearl": "Gereksiz bir doz hidrokortizon kimseye zarar vermez. Atlanan bir doz öldürür.",
+"steps": [
+{
+"h": "Hemen, hiçbir sonucu beklemeden",
+"d": [
+"Hidrokortizon · 100 mg IV veya IM"
+],
+"n": "2-3 dk'da IV puşe."
+},
+{
+"h": "Sıvılar",
+"d": [
+"%0,9 NaCl · ilk saatte 1000 ml IV"
+],
+"n": "Sonra yanıta göre; genelde 24 saatte 4-6 L. Kalp hastası veya yaşlıda her 500 ml'de yeniden değerlendir."
+},
+{
+"h": "Hipoglisemi",
+"d": [
+"%10 dekstroz · 150-200 ml IV"
+],
+"n": "10-15 dk'da, sonra yeniden bak."
+},
+{
+"h": "Sürdür",
+"d": [
+"Hidrokortizon · 200 mg/24 saat IV infüzyon",
+"veya 6 saatte bir 50 mg IV veya IM"
+],
+"n": "İnfüzyon %5 dekstroz veya %0,9 NaCl içinde."
+},
+{
+"h": "Hidrokortizon yok",
+"d": [
+"Metilprednizolon · 40 mg IV"
+],
+"n": "En kısa sürede hidrokortizona geç."
+},
+{
+"h": "Tetikleyiciyi tedavi et",
+"d": [],
+"n": "Enfeksiyon, cerrahi, kusma, infarktüs."
+}
+],
+"warn": [
+"Tedavi için kortizol sonucunu beklemek",
+"K⁺'u yalnızca insülinle tedavi etmek: hipoglisemi; steroid ve sıvı düzeltir",
+"Hipotonik sıvı: hiponatremiyi artırır",
+"24 saatte Na⁺'u > 10 mEq/L düzeltmek: demiyelinizasyon"
+],
+"call": [
+"1 saat sonra şok, koma veya aritmi → YBÜ",
+"Tüm vakalar → endokrinoloji"
+],
+"out": [
+"Saatlik kan basıncı ve kan şekeri",
+"4-6 saatte bir Na⁺ ve K⁺",
+"Hâlâ hastaysa taburculukta oral doz iki veya üç katına çıkarıldı",
+"Steroid kartı, enjeksiyon seti ve hastalık günü kuralları"
+],
+"kw": [
+"Addison",
+"hipotansiyon",
+"steroid",
+"kusma",
+"hiperpigmentasyon",
+"hiponatremi"
+],
+"ref": "Endocrine Society 2016, ESE/ES 2024"
+},
+{
+"id": "066",
+"sp": "endo",
+"t": "Feokromositoma krizi",
+"s": "Baş ağrısı, terleme, çarpıntıyla ağır paroksismal hipertansiyon",
+"sev": "max",
+"k": [
+[
+"3 semptom",
+"baş ağrısı, terleme, çarpıntı"
+],
+[
+"Önce alfa",
+"beta bloker ancak ondan sonra"
+],
+[
+"Volüm düşük",
+"yüksek tansiyona rağmen"
+]
+],
+"ask": [
+"EKG, troponin, ekokardiyografi",
+"Kan şekeri, kreatinin, laktat",
+"Plazma veya idrar metanefrinleri",
+"Stabil olunca batın BT",
+"Tetikleyici: anestezi, steroid, metoklopramid, beta bloker?"
+],
+"pearl": "Uçlar arasında gidip gelen tansiyon veya beta blokerden sonra paradoksal yükselme aksi kanıtlanana kadar feokromositomadır.",
+"steps": [
+{
+"h": "Alfa blokajı",
+"d": [
+"Fentolamin · 2-5 mg IV bolus"
+],
+"n": "Arter kanülü. Hedefe kadar 5-10 dk'da bir tekrarla."
+},
+{
+"h": "Fentolamin yok veya infüzyon gerekiyor",
+"d": [
+"Nikardipin · 5 mg/sa IV",
+"veya nitroprussid · 0,25-0,5 mcg/kg/dk IV"
+],
+"n": "Nikardipin: 5-15 dk'da bir 2,5 mg/sa artır, maksimum 15 mg/sa."
+},
+{
+"h": "Dirençli veya aritmi varsa ekle",
+"d": [
+"Magnezyum sülfat · 4 g IV, 15-20 dk'da"
+],
+"n": "Sonra 1-2 g/sa; refleksleri kontrol et. Böbrek yetmezliğinde kaçın."
+},
+{
+"h": "Hacmi yerine koy",
+"d": [
+"Dengeli kristaloid · 500 ml IV"
+],
+"n": "Yeniden değerlendir; akciğer ödeminde dikkat."
+},
+{
+"h": "Taşiaritmi, yalnızca alfa blokajından sonra",
+"d": [
+"Esmolol · 500 mcg/kg IV, 1 dk'da, sonra 50 mcg/kg/dk"
+]
+},
+{
+"h": "Stabil: oral alfa blokajı",
+"d": [
+"Doksazosin · günde 1-2 mg PO"
+],
+"n": "Endokrinolojiyle titre et."
+}
+],
+"warn": [
+"Önce beta bloker, labetalol dahil: karşılanmamış alfa etki, kriz ağırlaşır",
+"Metoklopramid, glukokortikoid, glukagon: salınımı tetikler",
+"Metanefrin bakmadan adrenal kitle biyopsisi",
+"Alfa blokajından önce acil cerrahi"
+],
+"call": [
+"Tüm vakalar → YBÜ, endokrinoloji, deneyimli anestezist",
+"Kardiyojenik şok → mekanik destek merkezi"
+],
+"out": [
+"5 dk'da bir arteriyel basınç",
+"EKG ve troponin tekrarlandı",
+"Kan şekeri: blokaj sonrası hipoglisemi",
+"Metanefrinler gönderildi; oral alfa bloker planlandı"
+],
+"kw": [
+"feokromositoma",
+"paroksismal hipertansiyon",
+"terleme",
+"baş ağrısı",
+"adrenal kitle"
+],
+"ref": "Endocrine Society 2014, ESC 2024"
+},
+{
+"id": "067",
+"sp": "renal",
+"t": "Akut böbrek hasarı",
+"s": "Saatler-günler içinde kreatinin artışı veya idrar azalması",
+"sev": "high",
+"k": [
+[
+"+0,3 mg/dL",
+"48 saatte (26 mikromol/L)"
+],
+[
+"≥ 1.5 ×",
+"bazale göre, 7 günde"
+],
+[
+"< 0,5 ml/kg/sa",
+"6 saat idrar"
+]
+],
+"ask": [
+"Önce K⁺ ve EKG",
+"Kreatinin, üre, kan gazı",
+"Sedimentli tam idrar tahlili",
+"Mesane USG, sonra böbrek USG",
+"NSAİİ, ADE inhibitörü, kontrast, diüretik?"
+],
+"pearl": "Üç soru: kuru mu, tıkalı mı, böbreğin kendisi mi? Bu gece düzelteceğin, tıkalı olandır.",
+"steps": [
+{
+"h": "Varsa hiperkalemiyi tedavi et",
+"d": [],
+"n": "Hiperkalemi protokolüne bak."
+},
+{
+"h": "Tıkalı mı? Sonda tak",
+"d": [],
+"n": "Mesane > 300 ml. Hidronefroz: 24 saat içinde USG; enfekteyse 6 saat içinde."
+},
+{
+"h": "Kuru",
+"d": [
+"Dengeli kristaloid · 500 ml IV, 15-30 dk'da"
+],
+"n": "Hasta yanıt verdikçe tekrarla; ilk yüklenme bulgusunda kes."
+},
+{
+"h": "Yüklenmiş",
+"d": [
+"Furosemid · 40-80 mg IV"
+],
+"n": "Kronik böbrek hastalığında en fazla 1-1,5 mg/kg. Yalnızca yüklenme için, ABH tedavisi için değil."
+},
+{
+"h": "Kes ve ayarla",
+"d": [],
+"n": "NSAİİ, ADE inhibitörü/ARB, metformin, SGLT2, aminoglikozidleri kes. Her dozu yeniden hesapla."
+},
+{
+"h": "İdrarda kan ve protein",
+"d": [],
+"n": "Glomerülonefritten şüphelen: aynı gün nefroloji."
+}
+],
+"warn": [
+"Oligürik, konjesyonlu hastaya rutin sıvı: akciğer ödemi",
+"Kuru hastada idrarı zorlamak için furosemid",
+"Tam doz enoksaparin, digoksin veya gabapentin: birikim",
+"Gerekli kontrastlı BT'yi korkudan geciktirmek"
+],
+"call": [
+"Tedaviye rağmen K⁺ ≥ 6,5 veya pH < 7,15, dirençli yüklenme, üremi → acil diyaliz",
+"Kreatinin bazalin ≥ 3 katı veya proteinüriyle hematüri → nefroloji",
+"Enfekte obstrüksiyon → hemen üroloji"
+],
+"out": [
+"Saatlik idrar çıkışı",
+"6-12. saatte K⁺ ve kreatinin",
+"Sıvı dengesi",
+"Nefrotoksik ilaçlar orderdan çıkarıldı"
+],
+"kw": [
+"böbrek yetmezliği",
+"oligüri",
+"kreatinin",
+"anüri",
+"böbrek"
+],
+"ref": "KDIGO 2012, NICE NG148"
+},
+{
+"id": "068",
+"sp": "renal",
+"t": "Ne zaman acil diyaliz",
+"s": "İlaçla düzelmeyen, hayatı tehdit eden renal komplikasyon",
+"sev": "max",
+"k": [
+[
+"K⁺ ≥ 6,5",
+"tedaviye rağmen"
+],
+[
+"pH < 7,15",
+"tedaviye rağmen"
+],
+[
+"Akciğer ödemi",
+"diüretiğe yanıt yok"
+]
+],
+"ask": [
+"EKG ve K⁺",
+"Kan gazı, üre, kreatinin",
+"Akciğer grafisi veya akciğer USG",
+"Düzeyler: lityum, salisilat, metanol",
+"Kateterden önce koagülasyon ve trombosit"
+],
+"pearl": "Endikasyon kreatinin değeri değil, komplikasyondur.",
+"steps": [
+{
+"h": "Listeyi tara: A E I O U",
+"d": [],
+"n": "Asidoz, elektrolit, intoksikasyon, yüklenme, üremi (perikardit, ensefalopati, kanama)."
+},
+{
+"h": "Köprüden önce nefrolojiyi ara",
+"d": [],
+"n": "Diyalizin başlaması 1-2 saat alır."
+},
+{
+"h": "Köprü: hiperkalemi",
+"d": [
+"%10 kalsiyum glukonat · 30 ml IV, 10 dk'da",
+"Regüler insülin · 10 ünite IV + dekstroz 25 g",
+"Nebülize salbutamol · 10-20 mg"
+],
+"n": "EKG değişikliği sürerse kalsiyumu tekrarla."
+},
+{
+"h": "Köprü: akciğer ödemi",
+"d": [
+"CPAP veya BiPAP",
+"Nitrogliserin · 10-20 mcg/dk IV, 200 mcg/dk'ya kadar titre et"
+],
+"n": "Sistolik > 100 mmHg ise. İdrarı varsa furosemid 80 mg IV."
+},
+{
+"h": "Köprü: asidoz pH < 7,15",
+"d": [
+"Sodyum bikarbonat · 50-100 mEq IV, 30-60 dk'da"
+],
+"n": "Yalnızca yüklenmemişse ve iyi ventile oluyorsa."
+},
+{
+"h": "Üremik kanama",
+"d": [
+"Desmopressin · 0,3 mcg/kg IV"
+],
+"n": "50 ml %0,9 NaCl içinde 30 dk'da."
+}
+],
+"warn": [
+"K⁺ 7 iken ürenin bir rakama ulaşmasını beklemek",
+"Yüksek K⁺'ta süksinilkolin: roküronyum kullan",
+"Efüzyonlu perikardit: tamponadı dışla, heparinden kaçın"
+],
+"call": [
+"Yukarıdaki kriterlerden biri → hemen nefroloji ve YBÜ",
+"Merkezde diyaliz yok → köprü tedavisi sürerken, monitör ve kalsiyum el altında sevk"
+],
+"out": [
+"30-60 dk'da bir EKG",
+"1-2 saatte bir K⁺",
+"Sevk saati ve irtibat yazıldı"
+],
+"kw": [
+"diyaliz",
+"anüri",
+"üremi",
+"lityum",
+"sıvı yüklenmesi",
+"perikardit"
+],
+"ref": "KDIGO 2012, UKKA 2023, EXTRIP"
+},
+{
+"id": "069",
+"sp": "renal",
+"t": "Renal kolik",
+"s": "Ani yan ağrısı, kasığa yayılır, hasta yerinde duramaz",
+"sev": "mod",
+"k": [
+[
+"Huzursuz",
+"peritonitli hareketsiz yatar"
+],
+[
+"Ateş",
+"acil: enfekte taş"
+],
+[
+"> 60 yaş",
+"aort anevrizmasını dışla"
+]
+],
+"ask": [
+"Tam idrar tahlili",
+"Kreatinin, hemogram",
+"Gebelik testi",
+"Yatak başı USG: hidronefroz, aort",
+"İlk atak, ateş veya şüphede kontrastsız düşük doz BT"
+],
+"pearl": "60 yaş sonrası ilk kolik, aortu görene kadar anevrizmadır.",
+"steps": [
+{
+"h": "İlk basamak",
+"d": [
+"Ketorolak · 15 mg IV",
+"veya diklofenak · 75 mg IM"
+],
+"n": "Böbrek yetmezliği, gebelik, aktif ülserde kaçın."
+},
+{
+"h": "Ekle veya yerine geç",
+"d": [
+"Parasetamol · 1 g IV, 15 dk'da"
+],
+"n": "Gebelikte ilk seçenek."
+},
+{
+"h": "30. dk'da hâlâ ağrılı",
+"d": [
+"Morfin · 0,05-0,1 mg/kg yavaş IV"
+],
+"n": "5 dk'da bir 2-3 mg titre et."
+},
+{
+"h": "Kusma",
+"d": [
+"Ondansetron · 4 mg IV, 2-5 dk'da"
+],
+"n": "Sıvı yalnızca kuruysa: zorlu hidrasyon işe yaramaz."
+},
+{
+"h": "Obstrüksiyonla ateş veya sepsis",
+"d": [
+"Seftriakson · 2 g IV"
+],
+"n": "Ayrıca stent veya nefrostomiyle acil drenaj."
+},
+{
+"h": "Ev, distal taş 5-10 mm",
+"d": [
+"Tamsulosin · günde 0,4 mg PO, en fazla 4 hafta",
+"İbuprofen · 3-5 gün 8 saatte bir 400-600 mg PO"
+]
+}
+],
+"warn": [
+"İdrarda kan olmaması taşı dışlamaz",
+"Enfekte tıkalı böbrekte tek başına antibiyotik: septik şok",
+"Tek böbrek veya böbrek yetmezliğinde NSAİİ",
+"Torsiyon, ektopik gebelik veya anevrizmayı atlamak"
+],
+"call": [
+"Ateş, tek böbrek, anüri, yükselen kreatinin → hemen üroloji",
+"Kontrolsüz ağrı veya taş > 10 mm → üroloji, yatır"
+],
+"out": [
+"Ağrı oral ilaçla kontrol altında",
+"Kreatinin biliniyor",
+"Ateş, idrar yapamama, kusmada geri gelsin",
+"1-2 haftada üroloji"
+],
+"kw": [
+"böbrek taşı",
+"yan ağrısı, böğür ağrısı",
+"hematüri",
+"kolik",
+"kasık"
+],
+"ref": "EAU 2024, NICE NG118"
+},
+{
+"id": "070",
+"sp": "renal",
+"t": "Akut idrar retansiyonu",
+"s": "Dolu mesaneyle ağrılı idrar yapamama",
+"sev": "mod",
+"k": [
+[
+"> 300 ml",
+"mesane USG'sinde"
+],
+[
+"Hemen sonda",
+"tedavi budur"
+],
+[
+"Güçsüz bacaklar",
+"spinal kordu düşün"
+]
+],
+"ask": [
+"Mesane USG",
+"Tam idrar tahlili ve kültür",
+"Kreatinin, K⁺",
+"Perineal duyu, anal tonus, bacak gücü",
+"Antikolinerjik, opioid, dekonjestan?"
+],
+"pearl": "Ajite, konfüze yaşlı: sedasyondan önce mesaneye USG ile bak.",
+"steps": [
+{
+"h": "Anestezik jel",
+"d": [
+"%2 lidokain jel · 10-20 ml intraüretral"
+],
+"n": "5 dk bekle."
+},
+{
+"h": "Sonda tak",
+"d": [
+"Foley 14-16 Fr"
+],
+"n": "Büyük prostat: 16-18 Fr coudé uçlu. Pıhtı: 3 yollu 22-24 Fr. Balonu yalnızca idrar gelince şişir."
+},
+{
+"h": "Tamamen boşalt",
+"d": [],
+"n": "Klemplemek gerekmez. İlk 15 dk'daki hacmi kaydet."
+},
+{
+"h": "Prostatı büyük erkek",
+"d": [
+"Tamsulosin · günde 0,4 mg PO"
+],
+"n": "Hemen başla; 2-3 günde sondasız deneme."
+},
+{
+"h": "2 saat veya daha uzun süre idrar > 200 ml/sa",
+"d": [
+"%0,9 NaCl · saatlik idrarın yarısını IV yerine koy"
+],
+"n": "Postobstrüktif diürez: yatır, 6 saatte bir K⁺ ve Na⁺."
+},
+{
+"h": "Sonda geçmiyor",
+"d": [],
+"n": "Maksimum 2 nazik deneme. Sonra üroloji veya USG eşliğinde suprapubik."
+}
+],
+"warn": [
+"Sondayı zorlamak veya travma sonrası meatusta kan: üretra yaralanması, sonda takma",
+"Kauda ekuinayı atlamak: bugün MR",
+"Enfeksiyon yokken antibiyotik",
+"Akut prostatit: suprapubik daha güvenli olabilir, ürolojiyi ara"
+],
+"call": [
+"Başarısız sonda, pıhtı, prostatit veya üretra travması → üroloji",
+"Nörolojik defisit → hemen MR ve omurga cerrahisi"
+],
+"out": [
+"Boşaltılan hacim kaydedildi",
+"Kreatinin biliniyor",
+"Sorumlu ilaç kesildi",
+"Bacak torbası öğretildi; sonda çıkarma tarihi belirlendi"
+],
+"kw": [
+"idrar yapamıyor",
+"prostat",
+"mesane",
+"sonda",
+"suprapubik ağrı"
+],
+"ref": "EAU 2024, AUA 2023, NICE CG97"
+},
+{
+"id": "071",
+"sp": "renal",
+"t": "Rabdomiyoliz",
+"s": "CK normalin > 5 katı olan kas yıkımı",
+"sev": "high",
+"k": [
+[
+"> 1000 ünite/L",
+"CK: tanı"
+],
+[
+"> 5000 ünite/L",
+"böbrek risk altında"
+],
+[
+"Kola rengi idrar",
+"stripte kan, eritrosit yok"
+]
+],
+"ask": [
+"Önce K⁺ ve EKG",
+"CK, kreatinin, kan gazı",
+"Kalsiyum, fosfat, ürik asit",
+"Tam idrar tahlili",
+"Ezilme, uzun süre yerde kalma, statin, madde, efor, sıcak?"
+],
+"pearl": "Stripte kan pozitif, mikroskopide eritrosit yok = miyoglobin.",
+"steps": [
+{
+"h": "Hiperkalemi",
+"d": [],
+"n": "Önce bunu tedavi et: ilk saatlerde öldüren budur."
+},
+{
+"h": "Erken sıvı",
+"d": [
+"Dengeli kristaloid veya %0,9 NaCl · ilk 2 saat 1 L/sa IV"
+],
+"n": "Yaşlı, kalp hastası veya anürikse azalt ve saatte bir yeniden değerlendir."
+},
+{
+"h": "Sonra idrara göre titre et",
+"d": [
+"Dengeli kristaloid veya %0,9 NaCl · 200-500 ml/sa IV"
+],
+"n": "CK 5000 ünite/L altına inene kadar hedef idrar 200-300 ml/sa. İdrar sondası."
+},
+{
+"h": "Gergin, ağrılı ekstremite",
+"d": [],
+"n": "Kompartman sendromu: fasyotomi için hemen cerrah."
+},
+{
+"h": "Düşük kalsiyum",
+"d": [],
+"n": "Yalnızca tetani, uzun QT veya hiperkalemide tedavi et: sonra geri yükselir."
+},
+{
+"h": "Nedeni durdur",
+"d": [],
+"n": "Statin, NSAİİ, uyarıcı; hipertermikse soğut."
+}
+],
+"warn": [
+"Anürik hastaya bol sıvı: akciğer ödemi",
+"Rutin bikarbonat, mannitol veya furosemid: kanıtlanmış yararı yok",
+"Tek erken CK: 24-72. saatte tepe yapar",
+"Uzun süre yerde kalanda kompartman sendromunu unutmak"
+],
+"call": [
+"Anüri, dirençli K⁺ veya asidoz, yüklenme → diyaliz için nefroloji",
+"CK > 5000, yükselen kreatinin veya ezilme → yatır, anstabilse YBÜ"
+],
+"out": [
+"Saatlik idrar çıkışı",
+"4-6 saatte bir K⁺",
+"12-24 saatte bir CK ve kreatinin",
+"Ekstremiteler yeniden muayene edildi"
+],
+"kw": [
+"CK",
+"koyu idrar",
+"kas ağrısı",
+"ezilme",
+"uzun süre yerde kalma",
+"statin"
+],
+"ref": "AAST 2022"
+},
+{
+"id": "072",
+"sp": "renal",
+"t": "Acilde diyaliz hastası",
+"s": "Diyalize giren hastada her akut sorun",
+"sev": "high",
+"k": [
+[
+"Önce K⁺",
+"yakınma ne olursa olsun"
+],
+[
+"Son seans",
+"ne kadar sürdü, kaç kilo çekildi"
+],
+[
+"Fistül kolu",
+"manşon yok, iğne yok"
+]
+],
+"ask": [
+"Gelişte EKG",
+"K⁺, kan gazı, kan şekeri, hemogram",
+"Son seans, kuru ağırlık, kaçırılan seanslar",
+"Fistül trili veya kateter çıkış yeri"
+],
+"pearl": "Diyaliz hastasında dispne aksi kanıtlanana kadar volümdür. Güçsüzlük potasyumdur.",
+"steps": [
+{
+"h": "EKG değişikliği veya K⁺ ≥ 6",
+"d": [
+"%10 kalsiyum glukonat · 30 ml IV, 10 dk'da",
+"Regüler insülin · 5-10 ünite IV + dekstroz 25 g",
+"Nebülize salbutamol · 10-20 mg"
+],
+"n": "Hemen diyaliz ayarla."
+},
+{
+"h": "Akciğer ödemi",
+"d": [
+"CPAP veya BiPAP",
+"Nitrogliserin · 5 dk'da bir 0,4 mg dilaltı veya 10-20 mcg/dk IV"
+],
+"n": "Sistolik > 100 mmHg ise. Sonra acil diyaliz."
+},
+{
+"h": "Kateterli hastada ateş",
+"d": [
+"Vankomisin · 25 mg/kg IV (maksimum 3 g)",
+"Sefepim · 2 g IV"
+],
+"n": "Kateter ve venden kültür aldıktan sonra. Vankomisin ≤ 1 g/sa."
+},
+{
+"h": "Fistül kanaması",
+"d": [
+"Protamin · yakında verilen 100 ünite heparin başına 1 mg yavaş IV (maksimum 50 mg)"
+],
+"n": "Parmak ucuyla 15-20 dk bası. Son 2-3 saatte heparin aldıysa protamin."
+},
+{
+"h": "Hipotansiyon",
+"d": [
+"%0,9 NaCl · 250 ml IV"
+],
+"n": "Yeniden değerlendir. Sepsis, tamponad, kanama, infarktüs düşün."
+},
+{
+"h": "Periton diyalizi, bulanık sıvı",
+"d": [],
+"n": "Sayım ve kültür. > 100 hücre/mm³ ve > %50 nötrofil: intraperitoneal antibiyotik."
+}
+],
+"warn": [
+"Refleks olarak litrelerce sıvı",
+"Olağan dozda enoksaparin, morfin, gabapentin, magnezyum: birikir",
+"Troponini önemsememek: değişime bak"
+],
+"call": [
+"K⁺ ≥ 6,5, akciğer ödemi, kaçırılan seanslar → hemen diyaliz",
+"Fistül kanaması > 20 dk, ülser veya tril yokluğu → damar cerrahisi"
+],
+"out": [
+"Tedaviden sonra K⁺ ve kan şekeri",
+"Tril var",
+"Sonraki seans doğrulandı"
+],
+"kw": [
+"hemodiyaliz",
+"fistül",
+"sonda",
+"kaçırılan seans",
+"periton diyalizi"
+],
+"ref": "UKKA 2023, KDOQI 2019, ISPD 2022",
+"ecg": [
+[
+"Sivri T",
+"peakedT"
+]
+]
+},
+{
+"id": "073",
+"sp": "renal",
+"t": "Pıhtılı makroskopik hematüri",
+"s": "İdrarda pıhtılı görünür kan, retansiyon riski",
+"sev": "high",
+"k": [
+[
+"Pıhtılar",
+"mesane kaynaklı, tıkayabilir"
+],
+[
+"3 yollu 22-24 Fr",
+"doğru sonda"
+],
+[
+"Ağrısız",
+"dışlanana kadar kanser"
+]
+],
+"ask": [
+"Hemodinami, hemogram, kan grubu",
+"Kreatinin, koagülasyon",
+"Tam idrar tahlili ve kültür",
+"Mesane ve böbrek USG",
+"Antikoagülan, travma, yakında ürolojik cerrahi?"
+],
+"pearl": "Sürekli irrigasyon pıhtıyı çıkarmaz: önce elle yıkayıp boşalt.",
+"steps": [
+{
+"h": "Anstabil",
+"d": [
+"Dengeli kristaloid · 500 ml IV",
+"Hb < 7 g/dL ise eritrosit"
+],
+"n": "Kalp hastasında eşik 8 g/dL; ağır kanamada bunu bekleme."
+},
+{
+"h": "3 yollu sonda",
+"d": [
+"%2 lidokain jel · 10-20 ml",
+"3 yollu Foley 22-24 Fr"
+]
+},
+{
+"h": "Elle yıkama",
+"d": [
+"%0,9 NaCl · 50-60 ml enjektörlerle"
+],
+"n": "Pıhtı gelmeyene kadar ver ve aspire et."
+},
+{
+"h": "Sonra sürekli irrigasyon",
+"d": [
+"%0,9 NaCl · 3 L torbalar, idrarı açık pembe tutacak hızda"
+],
+"n": "Gireni ve çıkanı saatte bir ölç."
+},
+{
+"h": "Antikoagülan altında",
+"d": [],
+"n": "Dozu atla. Anstabilse geri çevir: antikoagülan geri çevirme protokolüne bak."
+},
+{
+"h": "Enfeksiyon",
+"d": [
+"Seftriakson · günde 1-2 g IV"
+],
+"n": "Ateş veya pozitif idrar tahlili."
+}
+],
+"warn": [
+"İnce sonda: dakikalar içinde tıkanır",
+"Çıkış tıkalıyken irrigasyon: mesane rüptürü",
+"Antikoagülanı suçlamak: tümörler de onunla kanar, yine de araştır",
+"Rutin traneksamik asit: pıhtı üreterleri tıkayabilir"
+],
+"call": [
+"Temizlenmeyen pıhtı, şok veya yeniden retansiyon → hemen üroloji",
+"Travma veya yakında parsiyel nefrektomi → BT anjiyografi"
+],
+"out": [
+"Çıkan ≥ giren",
+"İdrar açık pembe",
+"6. saatte Hb",
+"Sistoskopi ve BT ürografi randevusu alındı"
+],
+"kw": [
+"idrarda kan",
+"pıhtılar",
+"mesane kanseri",
+"retansiyon",
+"antikoagülanlar"
+],
+"ref": "EAU 2024, AABB 2023"
+}
+]

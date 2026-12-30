@@ -1,0 +1,301 @@
+2174	INR > 1,5 (stupeň III)
+2175	Trombocyty < 100000/mm³ (stupeň III)
+2176	Leukocyty > 18000/mm³ (stupeň II)
+2177	Hmatná citlivá rezistencia v pravom hornom kvadrante (stupeň II)
+2178	Príznaky > 72 h (stupeň II)
+2179	Výrazný lokálny zápal: gangréna, absces, biliárna peritonitída, emfyzematózna forma (stupeň II)
+2180	Stupeň I: ľahká
+2181	Antibiotiká a skorá laparoskopická cholecystektómia.
+2182	Stupeň II: stredne ťažká
+2183	Antibiotiká a skorá cholecystektómia v skúsenom centre. Drenáž, ak operácia nie je možná.
+2184	Stupeň III: ťažká
+2185	Orgánová podpora, JIS, širokospektrálne antibiotiká. Urgentná drenáž alebo operácia podľa celkového stavu.
+2186	Body sú len kód: akákoľvek orgánová dysfunkcia = stupeň III, akékoľvek lokálne kritérium bez orgánovej dysfunkcie = stupeň II.
+2187	MASCC
+2188	Febrilná neutropénia: nízke alebo vysoké riziko
+2189	Záťaž príznakmi
+2190	Ťažké príznaky alebo moribundný
+2191	Stredné príznaky
+2192	Žiadne alebo mierne príznaky
+2193	Systolický TK nad 90 mmHg
+2194	Bez CHOCHP
+2195	Solídny nádor alebo hematologická malignita bez predchádzajúcej mykotickej infekcie
+2196	Bez dehydratácie vyžadujúcej i.v. tekutiny
+2197	Pri začiatku horúčky bol ambulantný
+2198	Vek < 60 rokov
+2199	Hospitalizovať. I.v. antipseudomonádový betalaktám do 60 min: nečakať na výsledky.
+2200	Prvá dávka na urgente, pozorovať ≥ 4 h. Ambulantná p.o. liečba len u stabilného, so zázemím, rýchlou dostupnosťou nemocnice a súhlasom onkológa.
+2201	Tu je Áno priaznivá odpoveď. Skóre nenahrádza úsudok: očakávaná neutropénia > 7 dní, akútna leukémia, pneumónia alebo orgánová dysfunkcia sú vysoké riziko pri akomkoľvek súčte.
+2202	Burchovo-Wartofského skóre
+2203	Pravdepodobnosť tyreotoxickej krízy
+2204	< 37,2 °C
+2205	37,2-37,7 °C
+2206	37,8-38,2 °C
+2207	38,3-38,8 °C
+2208	38,9-39,4 °C
+2209	39,5-39,9 °C
+2210	≥ 40 °C
+2211	Centrálny nervový systém
+2212	Ľahké: agitovanosť
+2213	Stredné: delírium, psychóza, extrémna letargia
+2214	Ťažké: kŕče alebo kóma
+2215	GIT a pečeň
+2216	Hnačka, nauzea, vracanie alebo bolesť brucha
+2217	Nevysvetlená žltačka
+2218	Srdcová frekvencia za min
+2219	Ľahké: edémy nôh
+2220	Stredné: krepitácie obojstranne bazálne
+2221	Ťažké: pľúcny edém
+2222	Fibrilácia predsiení
+2223	Zistený vyvolávajúci faktor
+2224	Kríza nepravdepodobná
+2225	Hľadať inú príčinu. Symptomatickú tyreotoxikózu aj tak liečiť.
+2226	Hroziaca kríza
+2227	Hospitalizovať a monitorovať. Pri silnom klinickom podozrení začať liečbu.
+2228	Vysoko suspektná kríza
+2229	Liečiť hneď, nečakať na hormóny: betablokátor, tyreostatikum, jód o ≥ 1 h neskôr, hydrokortizón. JIS.
+2230	Je senzitívne, nie špecifické: vysoko boduje aj sepsa.
+2231	Štádium akútneho poškodenia obličiek podľa KDIGO
+2232	Závažnosť akútneho poškodenia obličiek
+2233	Vybrať horšie: kreatinín alebo diuréza
+2234	Žiadne kritérium
+2235	Kreatinín 1,5-1,9-násobok východiskového, alebo vzostup ≥ 0,3 mg/dl [26,5 µmol/l] za 48 h, alebo diuréza < 0,5 ml/kg/h počas 6-12 h
+2236	Kreatinín 2,0-2,9-násobok východiskového alebo diuréza < 0,5 ml/kg/h počas ≥ 12 h
+2237	Kreatinín ≥ 3-násobok východiskového alebo ≥ 4,0 mg/dl [353,6 µmol/l], alebo dialýza, alebo diuréza < 0,3 ml/kg/h počas ≥ 24 h, alebo anúria ≥ 12 h
+2238	Bez akútneho poškodenia obličiek
+2239	Pri expozícii alebo oligúrii zopakovať kreatinín o 24-48 h.
+2240	Štádium 1
+2241	Nájsť príčinu, upraviť objem, vysadiť nefrotoxické lieky, zopakovať kreatinín o 24 h.
+2242	Štádium 2
+2243	To isté plus hospitalizácia, USG, hodinová diuréza, úprava dávok liekov.
+2244	Štádium 3
+2245	Ihneď nefrológ. Overiť kritériá urgentnej dialýzy: draslík, acidóza, objemové preťaženie, urémia.
+2246	Vzostup na 1,5-násobok musí byť známy alebo predpokladaný za posledných 7 dní. Pri kreatiníne ≥ 4,0 mg/dl musí byť splnené aj kritérium akútneho vzostupu.
+2247	Bolesť na hrudníku, nízke riziko
+2248	Diéta: nič per os do druhého troponínu, potom ľahká strava
+2249	Monitorovanie: kontinuálne EKG, TK a SpO2. 12-zvodové EKG zopakovať o 1 h, 3 h a pri každej novej bolesti
+2250	I.v. prístup: kanyla s uzáverom
+2251	Aspirín · 300 mg rozhrýzť · p.o. · jednorazovo, ak nie je alergia alebo aktívne krvácanie
+2252	Paracetamol · 1 g · p.o. · každých 8 h pri bolesti hrudnej steny
+2253	Laboratórium: vysokosenzitívny troponín v čase 0 a o 1-3 h, krvný obraz, kreatinín, elektrolyty, glykémia
+2254	Zobrazenie: RTG hrudníka
+2255	Skóre HEART na konci pozorovania: ___ bodov
+2256	Volať lekára, ak: nová bolesť, zmena ST, pozitívny troponín, systolický TK < 100 alebo > 180 mmHg, pulz < 50 alebo > 110/min
+2257	Diagnóza: bolesť na hrudníku, nízke riziko akútneho koronárneho syndrómu. Skóre HEART ___
+2258	Čo sa urobilo: ___ EKG a ___ troponínov, bez známok infarktu. RTG hrudníka: ___
+2259	Liečba doma: paracetamol 1 g každých 8 h pri bolesti, ___ dní. Svoje obvyklé lieky užívajte ďalej
+2260	Nefajčite. Do kontroly sa vyhýbajte intenzívnej námahe
+2261	Okamžite sa vráťte, ak: sa bolesť vráti a trvá viac než 10 minút, šíri sa do ruky, čeľuste alebo chrbta, alebo ju sprevádza potenie, dýchavica či odpadnutie
+2262	Kontrola: všeobecný lekár alebo kardiológ o ___ dní (ideálne do 14). Vezmite si túto správu a svoje EKG
+2263	Fibrilácia predsiení s rýchlou odpoveďou komôr, stabilná
+2264	Diéta: ľahká strava, ak sa neplánuje kardioverzia, inak nič per os
+2265	Monitorovanie: kontinuálne EKG, TK každých 15 min počas 1 h, potom každú hodinu. Cieľová pokojová frekvencia < 110/min
+2266	I.v. prístup: jedna periférna kanyla
+2267	Metoprolol · 5 mg · pomaly i.v. počas 2 min · možno opakovať každých 5 min, maximum 15 mg. Nie pri akútnom srdcovom zlyhávaní, aktívnej astme alebo preexcitácii
+2268	Ak je betablokátor KI a ejekčná frakcia > 40 %: diltiazem · 0,25 mg/kg · i.v. počas 2 min · raz, druhá dávka 0,35 mg/kg po 15 min. Nikdy pri preexcitácii ani spolu s i.v. betablokátorom
+2269	Potom, ak betablokátor nie je KI: metoprolol tartarát · 25-50 mg · p.o. · každých 12 h
+2270	Apixabán · 5 mg · p.o. · každých 12 h, ak je indikovaný podľa rizika NCMP. 2,5 mg pri dvoch z: vek ≥ 80, hmotnosť ≤ 60 kg, kreatinín ≥ 1,5 mg/dl [133 µmol/l]. Nie pri mechanickej chlopni alebo strednej až ťažkej mitrálnej stenóze: warfarín
+2271	Laboratórium: draslík, horčík, kreatinín, krvný obraz, hormóny štítnej žľazy, INR. Troponín pri bolesti na hrudníku alebo ischémii na EKG
+2272	Volať lekára, ak: systolický TK < 100 mmHg, bolesť na hrudníku, dýchavica, frekvencia > 130 alebo < 50/min, široké QRS
+2273	Diagnóza: fibrilácia predsiení s rýchlou srdcovou frekvenciou. Začiatok: ___. CHA2DS2-VASc ___
+2274	Čo sa urobilo: EKG, krvné testy a lieky na spomalenie srdca. Frekvencia pri prepustení: ___ za minútu
+2275	Liečba doma: metoprolol ___ mg každých 12 h
+2276	Antikoagulancium: ___, dávka ___, každých ___ h. Dávky nevynechávajte a sami ho nevysadzujte. Vyhýbajte sa ibuprofénu a podobným liekom
+2277	Okamžite sa vráťte, ak: slabosť tváre, ruky alebo nohy, ťažkosti s rečou, bolesť na hrudníku, odpadnutie, dýchavica, čierna stolica alebo krvácanie, ktoré neprestáva
+2278	Kontrola: kardiológ o ___ dní (ideálne 7-10) s echokardiografiou
+2279	Diéta: s obmedzením soli
+2280	Aktivita: tichá miestnosť, v sede, 30 min. Potom zopakovať TK na oboch ramenách so správnou manžetou
+2281	Monitorovanie: TK každých 30 min, 3-krát. Kontinuálne monitorovanie netreba
+2282	I.v. prístup: netreba
+2283	Najprv: liečiť bolesť, úzkosť, retenciu moču alebo abstinenčný stav
+2284	Ak vynechal obvyklé lieky: podať teraz obvyklú dávku p.o.
+2285	Ak nemá liečbu a kontrola je neistá: amlodipín · 5 mg · p.o. · raz denne. Nepoužiť rýchle i.v. lieky ani sublingválny nifedipín
+2286	Vyšetrenia: EKG, kreatinín, draslík, moč, ak neboli nedávno. Tehotenský test, ak prichádza do úvahy
+2287	Volať lekára, ak: bolesť hlavy so zmätenosťou, strata zraku, bolesť na hrudníku, dýchavica, neurologický deficit
+2288	Diagnóza: vysoký krvný tlak bez poškodenia orgánov. Prvý TK ___ / ___, pri prepustení ___ / ___
+2289	Čo sa urobilo: vyšetrenie, EKG a ___. Nezistilo sa poškodenie mozgu, srdca ani obličiek
+2290	Liečba doma: ___ mg lieku ___ raz denne, každý deň v rovnakom čase. Neprestávajte ho užívať, keď sa cítite dobre
+2291	Tlak si merajte v pokoji raz denne a zapisujte. Vysoké číslo bez ťažkostí nie je urgentný stav
+2292	Okamžite sa vráťte, ak: bolesť na hrudníku, dýchavica, náhla silná bolesť hlavy, strata zraku, zmätenosť alebo slabosť tváre, ruky či nohy
+2293	Kontrola: všeobecný lekár o ___ dní (ideálne do 7) na úpravu liečby
+2294	Vazovagálna synkopa, nízke riziko
+2295	Diéta: normálna, teraz vypiť 500 ml tekutín
+2296	Monitorovanie: EKG monitor 2 h, vitálne funkcie každých 30 min
+2297	TK a pulz poležiačky a po 1 a 3 min státia: ___
+2298	I.v. prístup: len ak nemôže piť
+2299	Ak je dehydratovaný a nemôže piť: NaCl 0,9 % · 500 ml · i.v. · počas 30-60 min, jednorazovo
+2300	Vyšetrenia: 12-zvodové EKG, kapilárna glykémia, tehotenský test, ak prichádza do úvahy, hemoglobín pri podozrení na krvácanie
+2301	Na EKG hľadať: dlhé QT, blok, preexcitáciu, Brugadov obraz, hypertrofiu, ischémiu
+2302	Hľadať poranenia z pádu. Pri úraze hlavy použiť pravidlo na CT
+2303	Volať lekára, ak: nová synkopa, pulz < 45 alebo > 120/min, systolický TK < 90 mmHg, bolesť na hrudníku, dýchavica, bolesť brucha alebo chrbta
+2304	Diagnóza: vazovagálna synkopa (obyčajné odpadnutie)
+2305	Čo sa urobilo: vyšetrenie, EKG a glykémia. Nezistili sa známky ochorenia srdca
+2306	Liečba doma: bez liekov. Pite asi 2 litre tekutín denne, ak nemáte ochorenie srdca alebo obličiek. Vstávajte pomaly
+2307	Ak pocítite závrat, horúčavu alebo potenie: hneď si ľahnite a zdvihnite nohy, alebo si sadnite, prekrížte nohy a napnite ich
+2308	Okamžite sa vráťte, ak: odpadnete pri námahe alebo poležiačky, bez varovania, s bolesťou na hrudníku alebo búšením srdca, alebo sa pri tom zraníte
+2309	Neveďte vozidlo, kým vám nepovedia, že je to bezpečné. Dodržte miestne predpisy
+2310	Kontrola: všeobecný lekár o ___ dní
+2311	Akútne srdcové zlyhávanie, stabilizované, prijaté
+2312	Diéta: s obmedzením soli. Tekutiny p.o.: ___ l denne
+2313	Poloha: v sede pod uhlom 45°. Denne hmotnosť a presná bilancia tekutín
+2314	Monitorovanie: kontinuálne EKG a SpO2, TK každú hodinu počas 6 h, potom každé 4 h. Cieľ SpO2 92-96 % (88-92 % pri riziku hyperkapnie)
+2315	I.v. prístup: kanyla s uzáverom, bez udržiavacích tekutín
+2316	Furosemid · 40 mg bez predchádzajúcich diuretík alebo 1-2-násobok obvyklej dennej p.o. dávky · i.v. · každých 12 h. Ak je diuréza < 100 ml/h v prvých 6 h, dávku zdvojnásobiť
+2317	Enoxaparín · 40 mg · s.c. · každých 24 h (20-30 mg podľa lokálneho protokolu pri klírense kreatinínu < 30 ml/min)
+2318	Pokračovať v obvyklom betablokátore, ak nie je šok alebo bradykardia. Bez NSA
+2319	Laboratórium: natriuretický peptid, troponín, kreatinín, sodík, draslík teraz. Kreatinín a elektrolyty opakovať každých 24 h
+2320	Vyšetrenia: EKG, RTG hrudníka alebo USG pľúc, echokardiografia do 48 h
+2321	Volať lekára, ak: systolický TK < 90 mmHg, SpO2 < 90 %, dychová frekvencia > 25/min, diuréza < 50 ml/h, draslík < 3,5 alebo > 5,5 mEq/l
+2322	Diagnóza: akútne srdcové zlyhávanie. Príčina: ___. Ejekčná frakcia ___ %
+2323	Čo sa urobilo: diuretiká, kyslík a ___. Hmotnosť pri prepustení: ___ kg
+2324	Liečba doma: furosemid ___ mg každých ___ h. Ďalšie lieky: ___
+2325	Vážte sa každé ráno. Jedlo nesoľte. Neužívajte ibuprofén, diklofenak ani naproxén
+2326	Okamžite sa vráťte, ak: nemôžete dýchať poležiačky, budíte sa na dýchavicu, máte bolesť na hrudníku alebo odpadnete
+2327	Zavolajte svojmu lekárovi, ak: priberiete viac než 2 kg za 3 dni alebo vám opúchajú nohy
+2328	Kontrola: kardiológ o ___ dní (ideálne do 7) s kreatinínom a draslíkom
+2329	Astmatický záchvat s dobrou odpoveďou
+2330	Diéta: normálna, tekutiny p.o.
+2331	Poloha: v sede. Kyslík na udržanie SpO2 93-95 %
+2332	Monitorovanie: SpO2 kontinuálne, pulz a dychová frekvencia každých 20 min v prvej hodine, PEF pred liečbou a o 1 h
+2333	I.v. prístup: len pri ťažkom stave alebo bez zlepšenia
+2334	Salbutamol · 4-10 vdychov cez nadstavec alebo 2,5-5 mg nebulizáciou · inhalačne · každých 20 min počas 1 h, potom každé 1-4 h
+2335	Ipratropium · 0,5 mg nebulizáciou · inhalačne · každých 20 min, 3 dávky, pri ťažkom stave
+2336	Prednizón · 50 mg · p.o. · raz denne počas 5-7 dní, prvá dávka do 1 h
+2337	Pri ťažkom stave bez odpovede o 1 h: síran horečnatý · 2 g v 100 ml NaCl 0,9 % · i.v. · počas 20 min, jednorazovo
+2338	RTG hrudníka len pri horúčke, jednostrannom náleze alebo slabej odpovedi. Žiadne sedatíva. Antibiotiká nie rutinne
+2339	Volať lekára, ak: ospalosť, tichý hrudník, SpO2 < 92 % na kyslíku, dychová frekvencia > 30/min, normálny alebo vysoký PaCO2
+2340	Diagnóza: astmatický záchvat. PEF pri prepustení ___ % náležitej hodnoty. SpO2 ___ % na vzduchu
+2341	Čo sa urobilo: inhalačné bronchodilatanciá a kortikoidy, zlepšenie po ___ h pozorovania
+2342	Liečba doma: prednizón 50 mg každé ráno ešte ___ dní (spolu 5-7). Netreba znižovať postupne
+2343	Denný inhalátor: ___ (musí obsahovať inhalačný kortikoid), ___ vdychov každých ___ h, aj keď sa cítite dobre. Technika inhalácie skontrolovaná: ___
+2344	Úľavový inhalátor: ___, len keď máte ťažkosti
+2345	Okamžite sa vráťte, ak: potrebujete úľavový inhalátor častejšie než každé 4 hodiny, nedokážete hovoriť v celých vetách alebo vám zmodrejú pery
+2346	Kontrola: všeobecný lekár o 2-7 dní. Nefajčite a vyhýbajte sa ___
+2347	Exacerbácia CHOCHP, stredne ťažká
+2348	Diéta: normálna, malé porcie
+2349	Kyslík Venturiho maskou 24-28 % alebo nosovými okuliarmi 1-2 l/min. Cieľ SpO2 88-92 %
+2350	Monitorovanie: SpO2 kontinuálne, dychová frekvencia a vedomie každých 30 min počas 2 h, potom každé 4 h
+2351	Salbutamol · 2,5-5 mg nebulizovať vzduchom · inhalačne · každé 4 h, na začiatku podľa potreby každých 20-30 min
+2352	Ipratropium · 0,5 mg nebulizáciou · inhalačne · každých 6 h
+2353	Prednizón · 40 mg · p.o. · raz denne počas 5 dní
+2354	Ak je spútum hnisavejšie: amoxicilín/klavulanát · 875/125 mg · p.o. · každých 12 h počas 5 dní. Alergia na penicilín: doxycyklín · 100 mg · p.o. · každých 12 h počas 5 dní
+2355	Vyšetrenia: artériový alebo venózny ABR, RTG hrudníka, EKG, krvný obraz, kreatinín, elektrolyty. ABR zopakovať 30-60 min po zmene kyslíka
+2356	Volať lekára, ak: ospalosť, pH < 7,35 s PaCO2 > 45 mmHg, dychová frekvencia > 25/min po liečbe, SpO2 < 88 %
+2357	Diagnóza: exacerbácia CHOCHP. SpO2 pri prepustení ___ % na ___
+2358	Čo sa urobilo: inhalačné bronchodilatanciá, kortikoidy a ___. RTG hrudníka: ___
+2359	Liečba doma: prednizón 40 mg každé ráno do ___ (spolu 5 dní). Antibiotikum: ___ do ___
+2360	Inhalátory: ___, ___ vdychov každých ___ h. Úľavový inhalátor: ___ vdychov každých 4-6 h pri dýchavici. Technika skontrolovaná: ___
+2361	Okamžite sa vráťte, ak: sa vám horšie dýcha, ste ospalý/á alebo zmätený/á, máte modré pery alebo bolesť na hrudníku
+2362	Najviac pomôže prestať fajčiť. Požiadajte nás o pomoc. Chýbajúce očkovania: ___
+2363	Kontrola: všeobecný lekár alebo pneumológ o ___ dní (ideálne do 7-14)
+2364	Komunitná pneumónia, oddelenie
+2365	Diéta: normálna podľa tolerancie, dostatok tekutín
+2366	Kyslík pri SpO2 < 92 %. Cieľ 92-96 % (88-92 % pri riziku hyperkapnie)
+2367	Monitorovanie: vitálne funkcie a SpO2 každé 4 h
+2368	I.v. prístup: kanyla s uzáverom. I.v. tekutiny len pri dehydratácii
+2369	Ceftriaxón · 1-2 g v 100 ml NaCl 0,9 % · i.v. počas 30 min · každých 24 h
+2370	Azitromycín · 500 mg · p.o. · každých 24 h počas 3 dní. Najprv overiť QT. Alternatíva: doxycyklín · 100 mg · p.o. · každých 12 h
+2371	Paracetamol · 1 g · p.o. · každých 8 h pri horúčke alebo bolesti
+2372	Enoxaparín · 40 mg · s.c. · každých 24 h pri obmedzenej pohyblivosti bez rizika krvácania (upraviť pri klírense kreatinínu < 30 ml/min)
+2373	Vyšetrenia: RTG hrudníka, krvný obraz, kreatinín, elektrolyty, glykémia, test na chrípku a COVID-19. Hemokultúry pri ťažkom stave alebo riziku rezistentných baktérií
+2374	Volať lekára, ak: SpO2 < 90 %, dychová frekvencia ≥ 30/min, systolický TK < 90 mmHg, zmätenosť
+2375	Diagnóza: komunitná pneumónia. CURB-65 ___. SpO2 pri prepustení ___ % na vzduchu
+2376	Čo sa urobilo: RTG hrudníka, krvné testy a antibiotiká ___ dní
+2377	Liečba doma: ___ mg lieku ___ každých ___ h do ___. Doberte ho, aj keď sa cítite lepšie. Spolu najmenej 5 dní
+2378	Paracetamol 1 g každých 8 h pri horúčke alebo bolesti. Odpočívajte a pite. Kašeľ a únava môžu trvať niekoľko týždňov
+2379	Okamžite sa vráťte, ak: dýchavica, zmätenosť, bolesť na hrudníku, nemôžete piť alebo horúčka trvá aj po 3 dňoch antibiotika
+2380	Kontrola: všeobecný lekár o ___ dní (pri domácej liečbe ideálne 2-3). RTG hrudníka o 6-8 týždňov, ak fajčíte alebo máte nad 50
+2381	Pľúcna embólia, nízke riziko, skoré prepustenie
+2382	Diéta: normálna
+2383	Monitorovanie: kontinuálne EKG a SpO2, TK každú hodinu. Cieľ SpO2 ≥ 92 %
+2384	Apixabán · 10 mg · p.o. · každých 12 h počas 7 dní, potom 5 mg každých 12 h
+2385	Alternatíva: rivaroxabán · 15 mg s jedlom · p.o. · každých 12 h počas 21 dní, potom 20 mg raz denne
+2386	Nie v gravidite, pri ťažkom zlyhaní obličiek alebo antifosfolipidovom syndróme: enoxaparín · 1 mg/kg · s.c. · každých 12 h (každých 24 h pri klírense kreatinínu < 30 ml/min) a konzultovať
+2387	Paracetamol · 1 g · p.o. · každých 8 h pri pleurálnej bolesti. Bez NSA
+2388	Laboratórium: krvný obraz, kreatinín, pečeňové testy, INR, troponín. Tehotenský test, ak prichádza do úvahy
+2389	Pred prepustením: sPESI ___ (musí byť 0), bez dysfunkcie pravej komory, bez rizika krvácania, tablety má v ruke
+2390	Volať lekára, ak: pulz > 110/min, systolický TK < 100 mmHg, SpO2 < 90 %, synkopa, akékoľvek krvácanie
+2391	Diagnóza: pľúcna embólia (krvná zrazenina v pľúcach), nízke riziko. sPESI ___
+2392	Čo sa urobilo: CT a krvné testy. Antikoagulancium začaté ___ o ___
+2393	Liečba doma: apixabán 10 mg každých 12 h do ___ (7 dní), potom 5 mg každých 12 h najmenej 3 mesiace
+2394	Nikdy nevynechajte dávku. Neužívajte aspirín, ibuprofén ani podobné lieky, ak vám to nepovie lekár
+2395	Okamžite sa vráťte, ak: horšia dýchavica, odpadnutie, bolesť na hrudníku, vracanie alebo vykašliavanie krvi, čierna stolica alebo úder do hlavy
+2396	Každému lekárovi a zubárovi povedzte, že užívate antikoagulancium. Hneď nám povedzte, ak môžete byť tehotná
+2397	Kontrola: telefonát alebo návšteva o ___ dní (ideálne do 7) a špecialista o 3 mesiace
+2398	Hroziaci potrat, stabilná
+2399	Diéta: nič per os, kým USG nepotvrdí graviditu v maternici, potom normálna
+2400	Monitorovanie: TK a pulz každých 30 min. Počítať vložky
+2401	I.v. prístup: jedna kanyla, ak krváca viac než pri menštruácii
+2402	Paracetamol · 1 g · p.o. · každých 8 h pri bolesti. Bez NSA
+2403	Potvrdená intrauterinná gravidita, krvácanie a predchádzajúci potrat: mikronizovaný progesterón · 400 mg · vaginálne · každých 12 h, do ukončeného 16. týždňa, ak je potvrdená akcia srdca
+2404	Vyšetrenia: transvaginálne USG, kvantitatívne hCG, krvný obraz, krvná skupina a Rh
+2405	Ak je Rh negatívna: anti-D imunoglobulín podľa gestačného veku a lokálneho protokolu. Do 12 týždňov sa odporúčania líšia
+2406	Vyšetrenie v zrkadlách: zdroj a množstvo krvácania, krčok otvorený alebo zatvorený: ___
+2407	Volať lekára, ak: viac než 2 presiaknuté vložky za hodinu počas 2 hodín, systolický TK < 100 mmHg, pulz > 100/min, silná alebo jednostranná bolesť, synkopa, v maternici nevidno graviditu
+2408	Diagnóza: hroziaci potrat v ___ týždni. Krvná skupina ___ Rh ___
+2409	Čo sa urobilo: ultrazvuk ukázal tehotenstvo v maternici, akcia srdca: ___. hCG: ___. Anti-D podané: ___
+2410	Liečba doma: paracetamol 1 g každých 8 h pri bolesti. Progesterón: ___. Kyselina listová 0,4 mg raz denne
+2411	Prísny pokoj na lôžku potratu nezabráni. Nič ste neurobili zle a bežná aktivita je bezpečná
+2412	Okamžite sa vráťte, ak: presiaknete viac než 2 vložky za hodinu počas 2 hodín, odpadnete, máte silnú bolesť brucha alebo ramena, alebo horúčku
+2413	Kontrola: gynekológ a opakovaný ultrazvuk o ___ dní (7-14)
+2414	Anafylaxia, ustúpila, v pozorovaní
+2415	Diéta: nič per os 2 h, potom ľahká. Vyhnúť sa spúšťaču: ___
+2416	Poloha: ležať so zdvihnutými nohami. Do stabilizácie nestáť a nechodiť
+2417	Monitorovanie: kontinuálne EKG, SpO2 a TK každých 15 min počas 1 h, potom každých 30 min. Pozorovať ≥ 6 h (≥ 12 h pri ťažkej, 2 a viac dávkach adrenalínu, astme alebo bifázickej reakcii v anamnéze)
+2418	I.v. prístup: jedna široká kanyla
+2419	Ak sa príznaky vrátia: adrenalín 1 mg/ml · 0,5 mg (0,5 ml) · i.m. do vonkajšej strany stehna · ihneď, opakovať každých 5 min. Mať pripravený pri lôžku
+2420	Pri hypotenzii: NaCl 0,9 % alebo balansovaný kryštaloid · 500-1000 ml · i.v. · rýchlo, jednorazovo a prehodnotiť
+2421	Pri svrbení alebo urtikárii: cetirizín · 10 mg · p.o. · raz denne. Nikdy namiesto adrenalínu
+2422	Pri astme: salbutamol · 2,5-5 mg nebulizáciou · inhalačne, a prednizón · 50 mg · p.o. · jednorazovo
+2423	Laboratórium: tryptáza čo najskôr, ideálne do 2 h a najneskôr do 4 h, ak je dostupná
+2424	Volať lekára, ak: zachrípnutie, stridor, piskoty, vracanie, závrat, systolický TK < 90 mmHg
+2425	Diagnóza: anafylaxia. Pravdepodobný spúšťač: ___
+2426	Čo sa urobilo: adrenalín ___ dávok a pozorovanie ___ hodín bez návratu príznakov
+2427	Liečba doma: cetirizín 10 mg raz denne ___ dní pri svrbení
+2428	Adrenalínové autoinjekčné pero 0,3 mg: vždy noste 2. Pri ťažkom dýchaní, opuchu hrdla, závrate alebo opakovanom vracaní: pichnite do vonkajšej strany stehna, ľahnite si a volajte záchranku
+2429	Nácvik s cvičným perom: ___. Do kontroly u špecialistu nikdy nejedzte, neužívajte ani sa nedotýkajte ___
+2430	Okamžite sa vráťte, ak: sa vráti akýkoľvek príznak, aj mierny. Môže sa to stať do 72 hodín
+2431	Kontrola: alergológ o ___ týždňov
+2432	Akútna perikarditída, nízke riziko
+2433	Aktivita: pokoj. Bez námahy
+2434	Monitorovanie: kontinuálne EKG 4-6 h, TK každú hodinu
+2435	Ibuprofén · 600 mg s jedlom · p.o. · každých 8 h. Alternatíva: aspirín · 750-1000 mg · p.o. · každých 8 h (prednostne po infarkte myokardu)
+2436	Kolchicín · 0,5 mg každých 12 h pri ≥ 70 kg, 0,5 mg každých 24 h pri < 70 kg · p.o. · bez nasycovacej dávky. Nepodávať pri ťažkom zlyhaní obličiek a s klaritromycínom
+2437	Omeprazol · 20 mg · p.o. · každých 24 h
+2438	Vyšetrenia: EKG, troponín, C-reaktívny proteín, krvný obraz, kreatinín, RTG hrudníka, echokardiografia
+2439	Volať lekára, ak: teplota > 38 °C, systolický TK < 100 mmHg, zvýšená náplň krčných žíl, dýchavica, zvýšený troponín, výpotok > 20 mm
+2440	Diagnóza: akútna perikarditída (zápal obalu srdca), nízke riziko
+2441	Čo sa urobilo: EKG, krvné testy a echokardiografia. Výpotok: ___
+2442	Liečba doma: ibuprofén 600 mg každých 8 h s jedlom počas 1-2 týždňov, potom dávku znižujte podľa pokynov lekára. Omeprazol 20 mg raz denne
+2443	Kolchicín 0,5 mg každých ___ h počas 3 mesiacov. Zabraňuje návratu ochorenia. Pri silnej hnačke ho prestaňte užívať a zavolajte
+2444	Žiadny šport ani intenzívna námaha, kým vám to lekár nedovolí, zvyčajne najmenej 4 týždne a s normálnymi výsledkami
+2445	Okamžite sa vráťte, ak: dýchavica, odpadnutie, horúčka nad 38 °C alebo bolesť, ktorá sa do 7 dní nezlepší
+2446	Kontrola: kardiológ o ___ dní (ideálne 7) s C-reaktívnym proteínom
+2447	Ťažká hypoglykémia, zvládnutá
+2448	Diéta: hneď ako je pri vedomí a prehĺta, 15-20 g rýchleho cukru, potom plnohodnotné jedlo so škrobom
+2449	Monitorovanie: kapilárna glykémia každých 15 min, kým nie je dvakrát > 100 mg/dl [5,6 mmol/l], potom každú hodinu počas 4 h. Dlhšie pri dlhodobo pôsobiacom inzulíne
+2450	I.v. prístup: jedna dobrá kanyla. Neodstraňovať pred prepustením
+2451	Pri glykémii < 70 mg/dl [3,9 mmol/l] a neschopnosti prehĺtať: glukóza · 25 g (250 ml 10 % alebo 50 ml 50 %) · i.v. · počas 10-15 min, podľa potreby opakovať
+2452	Bez i.v. prístupu: glukagón · 1 mg · i.m. · jednorazovo
+2453	Malnutrícia alebo alkohol: tiamín · 200-300 mg · i.v. v 100 ml počas 30 min · jednorazovo, neodkladať glukózu
+2454	Ak ju spôsobila sulfonylurea: oktreotid · 50 mcg · s.c. · každých 6-8 h, infúzia glukózy 10 % a hospitalizovať ≥ 24 h
+2455	Ihneď vysadiť: ___ (zodpovedný inzulín alebo tableta). Pred opätovným nasadením upraviť dávku
+2456	Laboratórium: kreatinín, elektrolyty, pečeňové testy, krvný obraz. Hľadať infekciu, predávkovanie, vynechané jedlo
+2457	Volať lekára, ak: glykémia opäť < 70 mg/dl [3,9 mmol/l], ospalosť, kŕče, neurologický deficit
+2458	Diagnóza: ťažká hypoglykémia (nízky cukor v krvi). Najnižšia hodnota ___ , pri prepustení ___
+2459	Čo sa urobilo: glukóza i.v. a pozorovanie ___ hodín. Pravdepodobná príčina: ___
+2460	Liečba doma, nová dávka: inzulín alebo tableta ___, dávka ___. Vysadené: ___
+2461	Najbližších ___ dní si merajte cukor pred každým jedlom, pred spaním a pred jazdou autom. Nevynechávajte jedlo a nepite alkohol
+2462	Pri hodnote pod 70 mg/dl [3,9 mmol/l]: 3-4 tablety glukózy alebo pol pohára džúsu, o 15 minút znova zmerajte a zopakujte, ak je stále nízka. Potom jedzte
+2463	Okamžite sa vráťte, ak: cukor po 3 pokusoch nestúpne alebo nastane zmätenosť, bezvedomie či kŕče. Ak nie ste pri vedomí, rodina vám nesmie dávať jesť ani piť
+2464	Kontrola: váš diabetológ o ___ dní (ideálne do 7). Glukagón doma: ___
+2465	Abstinenčný syndróm od alkoholu, ľahký až stredne ťažký
+2466	Diéta: normálna, tekutiny p.o. Pri ospalosti nič per os
+2467	Prostredie: tichá, dobre osvetlená izba. Prevencia pádov
+2468	Monitorovanie: vitálne funkcie, SpO2 a CIWA-Ar každú hodinu, kým nie je dvakrát < 10, potom každé 4 h
+2469	I.v. prístup: jedna kanyla
+2470	Diazepam · 10 mg · p.o. · každú hodinu, kým je CIWA-Ar ≥ 10. Prehodnotiť pred každou dávkou, pri ospalosti nepodať
+2471	Vyšší vek, cirhóza alebo respiračné ochorenie: lorazepam · 1-2 mg · p.o. alebo i.v. · namiesto diazepamu
+2472	Tiamín · 200-300 mg v 100 ml NaCl 0,9 % · i.v. počas 30 min · raz denne. Pri zmätenosti, ataxii alebo očných príznakoch: 500 mg každých 8 h
+2473	Síran horečnatý · 2 g v 100 ml · i.v. počas 1 h · pri nízkej hladine. Doplniť draslík pri < 3,5 mEq/l
+2474	Laboratórium: glykémia, elektrolyty, horčík, fosfát, kreatinín, pečeňové testy, krvný obraz, INR. CT hlavy pri traume, ložiskových príznakoch alebo prvých kŕčoch

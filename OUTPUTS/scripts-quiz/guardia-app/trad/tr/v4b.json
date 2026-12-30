@@ -1,0 +1,2110 @@
+[
+{
+"id": "158",
+"sp": "cirugia",
+"t": "Akut batın: cerrahi mi?",
+"s": "Şiddetli karın ağrısı < 7 gün: cerrahi mi değil mi karar ver",
+"sev": "high",
+"k": [
+[
+"Önce ağrı",
+"sonra kusma: cerrahi"
+],
+[
+"EKG",
+"≥ 40 yaş her epigastrik ağrıda"
+],
+[
+"hCG",
+"doğurgan her kadında"
+]
+],
+"ask": [
+"EKG, hCG, kan şekeri, laktat",
+"Hemogram, kreatinin, karaciğer testleri, lipaz, idrar",
+"Yatak başı USG: aort, serbest sıvı, safra kesesi",
+"> 65 yaş veya şüphede IV kontrastlı BT"
+],
+"pearl": "Yaşlı: yumuşak batın ve normal lökosit felaketi dışlamaz. BT çek.",
+"steps": [
+{
+"h": "Hemen cerrahi",
+"d": [],
+"n": "Tahta karın, ağrıyla şok, serbest hava, pulsatil kitle, orantısız ağrı, redükte olmayan herni, torsiyon."
+},
+{
+"h": "Resüsitasyon",
+"d": [
+"Ringer laktat · 500 ml IV, 15 dk'da, yanıta göre tekrarla"
+],
+"n": "Oral kapalı. Kusma veya distansiyon varsa nazogastrik sonda."
+},
+{
+"h": "Ağrıyı hemen tedavi et",
+"d": [
+"Morfin · 0,05-0,1 mg/kg yavaş IV",
+"Ondansetron · 4 mg IV, 2-5 dk'da"
+],
+"n": "Tanıyı gizlemez."
+},
+{
+"h": "Peritonit veya sepsis",
+"d": [
+"Piperasilin-tazobaktam · 6 saatte bir 100 ml SF içinde 4,5 g IV, 30 dk'da"
+],
+"n": "Veya seftriakson 24 saatte bir 2 g IV ve metronidazol 8 saatte bir 500 mg IV. Şok varsa 1 saat içinde."
+},
+{
+"h": "Cerrahi değil ama tehlikeli",
+"d": [],
+"n": "İnferior infarktüs, ketoasidoz, bazal pnömoni, pankreatit, adrenal kriz, zona."
+},
+{
+"h": "Belirsiz ve stabil",
+"d": [],
+"n": "Gözle, aynı hekim 6-12 saatte yeniden muayene etsin."
+}
+],
+"warn": [
+"İshalsiz gastroenterit tanısı koymak",
+"Yaşlıda kabızlık tanısı koymak",
+"Kasıkları, testisleri ve skarları muayene etmemek",
+"İskemi veya anevrizma şüphesinde BT için kreatinin beklemek"
+],
+"call": [
+"Tahta karın, serbest hava, şok veya laktat ≥ 4 mmol/L → hemen cerrah",
+"Cerrah veya BT yok ve alarm bulgusu var → bugün sevk"
+],
+"out": [
+"Analjeziden sonra ağrı yeniden muayene edildi",
+"Herni bölgeleri kontrol edildi",
+"Tanısız taburcu edilirse 12-24 saatte kontrol"
+],
+"kw": [
+"karın ağrısı",
+"peritonit",
+"defans",
+"rebound",
+"cerrahi batın"
+],
+"ref": "WSES, ACEP, SSC 2021"
+},
+{
+"id": "159",
+"sp": "cirugia",
+"t": "Apandisit",
+"s": "Göbek çevresinden sağ iliak fossaya göç eden ağrı",
+"sev": "high",
+"k": [
+[
+"Alvarado ≥ 7",
+"olası"
+],
+[
+"< 24 saat",
+"komplike değilse cerrahi"
+],
+[
+"Apendikolit",
+"tek başına antibiyotik daha çok başarısız olur"
+]
+],
+"ask": [
+"Alvarado veya AIR skoru",
+"Hemogram, CRP, idrar, hCG",
+"Genç veya gebeyse önce USG",
+"Şüphede, > 40 yaşta veya apse şüphesinde BT"
+],
+"pearl": "Gebede ve yaşlıda ağrı başka yerde, lökosit yanıltıcı olabilir.",
+"steps": [
+{
+"h": "Hazırlık",
+"d": [
+"Ringer laktat · 500-1000 ml IV, 1 saatte",
+"Morfin · 0,05-0,1 mg/kg yavaş IV",
+"Ondansetron · 4 mg IV, 2-5 dk'da"
+],
+"n": "Oral kapalı."
+},
+{
+"h": "Tanı konunca antibiyotik",
+"d": [
+"Seftriakson · 24 saatte bir 100 ml SF içinde 2 g IV, 30 dk'da",
+"Metronidazol · 8 saatte bir 500 mg IV, 30 dk'da"
+],
+"n": "Ağır beta-laktam alerjisi: siprofloksasin 12 saatte bir 400 mg IV, 60 dk'da, ve metronidazol."
+},
+{
+"h": "Komplike olmayan",
+"d": [],
+"n": "24 saat içinde laparoskopik apendektomi. Sonrasında antibiyotik yok."
+},
+{
+"h": "Perfore veya septik",
+"d": [
+"Piperasilin-tazobaktam · 6 saatte bir 100 ml SF içinde 4,5 g IV, 30 dk'da"
+],
+"n": "Hemen cerrahi. Kaynak kontrolünden sonra 3-5 gün."
+},
+{
+"h": "Apse, stabil",
+"d": [],
+"n": "Perkütan drenaj ve antibiyotik; zamanlamaya cerrah karar verir."
+},
+{
+"h": "Seçilmiş hasta: apendikolit yok, cerrahi istemiyor",
+"d": [
+"Sonra amoksisilin-klavulanat · 12 saatte bir 875/125 mg PO"
+],
+"n": "1-3 gün IV sonrası, toplam 7-10 gün. Yaklaşık %30-40'ı yıllar içinde cerrahi gerektirir."
+}
+],
+"warn": [
+"Normal lökositle dışlamak",
+"Piyüriyi idrar yolu enfeksiyonuna bağlamak: irrite üreter",
+"Ağrının aniden geçmesi: perforasyon",
+"Erken ağrıyı 12-24 saatte kontrolsüz taburcu etmek"
+],
+"call": [
+"Doğrulanmış veya Alvarado ≥ 7 → cerrah",
+"Yaygın peritonit veya sepsis → hemen ameliyathane"
+],
+"out": [
+"hCG kaydedildi",
+"Antibiyotik saati yazıldı",
+"Son öğün kaydedildi"
+],
+"kw": [
+"sağ alt kadran ağrısı",
+"McBurney",
+"Rovsing",
+"apendiks"
+],
+"ref": "WSES Jerusalem 2020, CODA 2020"
+},
+{
+"id": "160",
+"sp": "cirugia",
+"t": "Biliyer kolik ve akut kolesistit",
+"s": "Yemek sonrası sağ üst kadran ağrısı",
+"sev": "high",
+"k": [
+[
+"< 6 saat",
+"kolik; daha uzunsa: kolesistit"
+],
+[
+"Murphy",
+"en iyisi USG probuyla"
+],
+[
+"< 72 saat",
+"ideal kolesistektomi"
+]
+],
+"ask": [
+"USG: taş, duvar > 4 mm, sıvı, koledok",
+"Hemogram, CRP, bilirubin, karaciğer testleri, lipaz",
+"Yaş ≥ 40 ise EKG",
+"hCG"
+],
+"pearl": "Sarılık basit kolesistite ait değildir: koledok taşı veya kolanjit ara.",
+"steps": [
+{
+"h": "Ağrı: önce NSAİİ",
+"d": [
+"Ketorolak · 15-30 mg IV, 1 dk'da",
+"veya diklofenak · 75 mg IM",
+"Gerekirse: morfin · 0,05-0,1 mg/kg yavaş IV"
+],
+"n": "Böbrek yetmezliği, ülser veya antikoagülan varsa NSAİİ'den kaçın."
+},
+{
+"h": "Kusma",
+"d": [
+"Ondansetron · 4 mg IV, 2-5 dk'da"
+]
+},
+{
+"h": "Kolik: ağrı geçti, lab normal, ateş yok",
+"d": [],
+"n": "Taburcu et, az yağlı diyet, haftalar içinde elektif cerrahi."
+},
+{
+"h": "Kolesistit: ateş, Murphy veya CRP",
+"d": [
+"Seftriakson · 24 saatte bir 100 ml SF içinde 2 g IV, 30 dk'da",
+"Metronidazol · 8 saatte bir 500 mg IV, 30 dk'da"
+],
+"n": "Oral kapalı, sıvı. Metronidazol esas olarak ağırsa veya biliyoenterik anastomoz varsa."
+},
+{
+"h": "Sepsis veya hastane kaynaklı",
+"d": [
+"Piperasilin-tazobaktam · 6 saatte bir 100 ml SF içinde 4,5 g IV, 30 dk'da"
+]
+},
+{
+"h": "Kaynak kontrolü",
+"d": [],
+"n": "Erken laparoskopik kolesistektomi, ≤ 72 saat ve en geç 7-10 gün. Çok ağırsa: perkütan drenaj. Cerrahiden sonra ≤ 24 saatte antibiyotiği kes."
+}
+],
+"warn": [
+"EKG çekmeden epigastrik ağrıya biliyer demek",
+"Diyabetik veya yaşlı: az ağrıyla gangren",
+"Ateş veya > 6 saat ağrıyla taburcu etmek",
+"Pankreatiti atlamak: her zaman lipaz iste"
+],
+"call": [
+"Kolesistit → bugün cerrah",
+"Organ yetmezliği, duvarda gaz veya perforasyon → hemen cerrahi ve YBÜ"
+],
+"out": [
+"Ağrısız ve sıvı tolere ediyor",
+"Bilirubin normal",
+"Kolikse cerrahi tarihi"
+],
+"kw": [
+"safra taşı",
+"Murphy bulgusu",
+"yağlı yemek",
+"safra kesesi"
+],
+"ref": "Tokyo Guidelines 2018, WSES 2020"
+},
+{
+"id": "161",
+"sp": "cirugia",
+"t": "Akut kolanjit",
+"s": "Ateş, sarılık ve sağ üst kadran ağrısı",
+"sev": "max",
+"k": [
+[
+"Charcot",
+"yaklaşık 4 hastanın 1'inde tam"
+],
+[
+"< 24 saat",
+"organ yetmezliğinde drene et"
+],
+[
+"< 48 saat",
+"orta şiddetteyse drene et"
+]
+],
+"ask": [
+"Antibiyotikten önce kan kültürü ×2",
+"Bilirubin, ALP, GGT, AST, ALT, lipaz",
+"INR, trombosit, kreatinin, laktat",
+"USG; koledok açıklanamıyorsa BT veya MRKP"
+],
+"pearl": "Antibiyotik saat kazandırır. Tedavi safra yolunun drenajıdır.",
+"steps": [
+{
+"h": "1 saat içinde antibiyotik",
+"d": [
+"Piperasilin-tazobaktam · 6 saatte bir 100 ml SF içinde 4,5 g IV, 30 dk'da"
+],
+"n": "Hafif-orta: seftriakson 24 saatte bir 2 g IV ve metronidazol 8 saatte bir 500 mg IV."
+},
+{
+"h": "Hastane kaynaklı, stent veya dirençli mikroorganizma",
+"d": [
+"Meropenem · 8 saatte bir 100 ml SF içinde 1 g IV, 30 dk'da"
+],
+"n": "Ağırsa yerel protokole göre vankomisin ekle."
+},
+{
+"h": "Hipotansiyon veya laktat ≥ 4 mmol/L",
+"d": [
+"Ringer laktat · 3 saatte 30 ml/kg IV",
+"Noradrenalin · 0,05-0,5 mcg/kg/dk IV"
+],
+"n": "OAB ≥ 65 mmHg. Noradrenalin: 250 ml %5 dekstroz içinde 8 mg (32 mcg/ml)."
+},
+{
+"h": "INR uzamış",
+"d": [
+"K vitamini · 100 ml SF içinde 10 mg IV, 30 dk'da"
+],
+"n": "Obstrüksiyona bağlı eksikliği ERCP'den önce düzeltir."
+},
+{
+"h": "Drene et",
+"d": [],
+"n": "ERCP. Organ yetmezliği: stabilize olur olmaz, < 24 saat. Orta: 24-48 saat. ERCP yok: perkütan."
+},
+{
+"h": "Drenajdan sonra",
+"d": [],
+"n": "Antibiyotik 4-7 gün daha. Taş varsa aynı yatışta kolesistektomi."
+}
+],
+"warn": [
+"Sarılığı beklemek: olmayabilir",
+"Normal USG ile dışlamak",
+"Ateş düştü diye drenajı ertelemek",
+"Sarılıklı, hipotansif hastada gentamisin: böbrek yetmezliği"
+],
+"call": [
+"Şok, konfüzyon, kreatinin > 2 mg/dL (177 mcmol/L), trombosit < 100.000 → hemen YBÜ ve ERCP",
+"Merkezde ERCP yok → bugün sevk"
+],
+"out": [
+"Kültürler antibiyotikten önce alındı",
+"Laktat 2. saatte tekrarlandı",
+"İdrar ≥ 0,5 ml/kg/sa"
+],
+"kw": [
+"Charcot triadı",
+"Reynolds",
+"koledok taşı",
+"sarılık",
+"biliyer sepsis"
+],
+"ref": "Tokyo Guidelines 2018, ESGE 2019, SSC 2021"
+},
+{
+"id": "162",
+"sp": "cirugia",
+"t": "Barsak obstrüksiyonu",
+"s": "Kusma, distansiyon, kolik ağrı, gaz veya gaita yok",
+"sev": "high",
+"k": [
+[
+"> 3 cm",
+"ince barsak çapı"
+],
+[
+"≥ 12 cm",
+"çekum: perforasyon riski"
+],
+[
+"100 ml",
+"sondadan suda çözünen kontrast"
+]
+],
+"ask": [
+"IV kontrastlı BT: seviye, neden, iskemi",
+"Laktat, hemogram, kreatinin, K⁺",
+"Kasıklar, skarlar, rektal tuşe",
+"K⁺ anormalse EKG"
+],
+"pearl": "Geçirilmiş cerrahi ve herni yok: adezyon değildir. Tümör ara.",
+"steps": [
+{
+"h": "Dekomprese et",
+"d": [],
+"n": "Oral kapalı, nazogastrik sonda aspirasyona veya serbest drenaja, idrar sondası."
+},
+{
+"h": "Kayıpları yerine koy",
+"d": [
+"Ringer laktat · 1000 ml IV, 1 saatte, sonra idrar çıkışına göre"
+],
+"n": "Kalp yetmezliğinde daha yavaş. Sonda kayıplarını yerine koy."
+},
+{
+"h": "K⁺ < 3,5 mEq/L ve idrar yapıyor",
+"d": [
+"Potasyum klorür · 1 L SF içinde 20-40 mEq IV, maks 10 mEq/sa"
+],
+"n": "Periferik damar yolu."
+},
+{
+"h": "Ağrı ve bulantı",
+"d": [
+"Morfin · 0,05-0,1 mg/kg yavaş IV",
+"Ondansetron · 4 mg IV, 2-5 dk'da"
+]
+},
+{
+"h": "İskemisiz adezyon",
+"d": [
+"Suda çözünen kontrast · nazogastrik sondadan 100 ml"
+],
+"n": "2 saat drenajdan sonra; 2-4 saat klemple. 8-24. saatte grafi: kolonda kontrast düzelmeyi öngörür. Sınır 72 saat."
+},
+{
+"h": "İskemi, perforasyon veya ateş",
+"d": [
+"Piperasilin-tazobaktam · 6 saatte bir 100 ml SF içinde 4,5 g IV, 30 dk'da"
+],
+"n": "Hemen cerrahi. Peritonitsiz sigmoid volvulus: endoskopik dekompresyon."
+}
+],
+"warn": [
+"Tam obstrüksiyonda metoklopramid: perforasyon",
+"Ağızdan baryum",
+"Yaşlıda kabızlık diye opioid verip eve göndermek",
+"Muayene edilmemiş femoral herni"
+],
+"call": [
+"Sürekli ağrı, peritonizm, yükselen laktat veya kapalı ans → hemen cerrah",
+"Kalın barsak obstrüksiyonu veya çekum ≥ 12 cm → hemen cerrah"
+],
+"out": [
+"Sonda yeri ve drenajı",
+"İdrar ≥ 0,5 ml/kg/sa",
+"4-6 saatte bir laktat ve muayene",
+"K⁺ düzeltildi"
+],
+"kw": [
+"ileus",
+"adezyon, yapışıklık",
+"fıtık",
+"volvulus",
+"karın şişliği"
+],
+"ref": "WSES Bologna 2017"
+},
+{
+"id": "163",
+"sp": "cirugia",
+"t": "İçi boş organ perforasyonu",
+"s": "Tahta karınla ani şiddetli ağrı",
+"sev": "max",
+"k": [
+[
+"Ani",
+"hasta dakikasını hatırlar"
+],
+[
+"Serbest hava",
+"en fazla 3 grafiden 1'inde görülmez"
+],
+[
+"Her saat",
+"gecikme mortaliteyi artırır"
+]
+],
+"ask": [
+"Ayakta akciğer grafisi; negatif veya şüpheliyse BT",
+"Laktat, kan gazı, kreatinin, cross-match",
+"EKG ve lipaz",
+"NSAİİ, steroid, yakında endoskopi?"
+],
+"pearl": "Yaşlılar ve steroid kullananlar sessiz perfore olur: az ağrı, defans yok, yalnızca konfüzyon veya taşikardi.",
+"steps": [
+{
+"h": "Resüsitasyon",
+"d": [
+"Ringer laktat · 500-1000 ml IV, 30 dk'da, en fazla 30 ml/kg"
+],
+"n": "Oral kapalı, nazogastrik sonda, idrar sondası."
+},
+{
+"h": "1 saat içinde antibiyotik",
+"d": [
+"Piperasilin-tazobaktam · 6 saatte bir 100 ml SF içinde 4,5 g IV, 30 dk'da"
+],
+"n": "Alternatif: seftriakson 24 saatte bir 2 g IV ve metronidazol 8 saatte bir 500 mg IV."
+},
+{
+"h": "Ülser şüphesi",
+"d": [
+"Pantoprazol · 100 ml SF içinde 80 mg IV, 15-30 dk'da",
+"Sonra pantoprazol · 12 saatte bir 40 mg IV"
+],
+"n": "Helicobacter pylori'yi daha sonra test et."
+},
+{
+"h": "Ağrı",
+"d": [
+"Morfin · 0,05-0,1 mg/kg yavaş IV",
+"veya hipotansifse fentanil · 0,5-1 mcg/kg IV"
+]
+},
+{
+"h": "Sıvıdan sonra OAB < 65 mmHg",
+"d": [
+"Noradrenalin · 0,05-0,5 mcg/kg/dk IV"
+],
+"n": "Noradrenalin: 250 ml %5 dekstroz içinde 8 mg (32 mcg/ml). Değerleri normalleştirmek için cerrahiyi geciktirme."
+},
+{
+"h": "Kapat",
+"d": [],
+"n": "Resüsitasyon başlar başlamaz ameliyathane, 6 saat içinde; şoktaysa hemen."
+}
+],
+"warn": [
+"Normal grafiyle dışlamak",
+"Şüphede baryum veya endoskopi",
+"Ağrıya ketorolak: ülserde NSAİİ",
+"Herkese ampirik antifungal: yalnızca kritik hasta veya immünsüprese ise"
+],
+"call": [
+"Herhangi bir serbest hava veya tahta karın → hemen cerrah",
+"Şok → cerrah, anestezi ve YBÜ birlikte"
+],
+"out": [
+"Antibiyotik saati yazıldı",
+"2. saatte laktat",
+"Cross-match yapılmış kan hazır"
+],
+"kw": [
+"peptik ülser perforasyonu",
+"pnömoperitoneum",
+"tahta karın",
+"serbest hava"
+],
+"ref": "WSES 2020 perforated peptic ulcer, SSC 2021"
+},
+{
+"id": "164",
+"sp": "cirugia",
+"t": "Akut mezenter iskemi",
+"s": "Yumuşak batınla şiddetli ağrı, atriyal fibrilasyon veya damar hastalığı",
+"sev": "max",
+"k": [
+[
+"Ağrı >> muayene",
+"orantısız"
+],
+[
+"BT anjiyografi",
+"hemen, böbrek yetmezliğinde bile"
+],
+[
+"< 6 saat",
+"barsak nekrozundan önce"
+]
+],
+"ask": [
+"BT anjiyografi, arteriyel ve venöz faz, oral kontrast yok",
+"Laktat: normali dışlamaz",
+"Kan gazı, kreatinin, INR, cross-match",
+"EKG: atriyal fibrilasyon, infarktüs"
+],
+"pearl": "Aritmili hastada morfinle geçmeyecek kadar şiddetli ağrı, BT'ye kadar embolidir.",
+"steps": [
+{
+"h": "Resüsitasyon",
+"d": [
+"Ringer laktat · 500-1000 ml IV, 30 dk'da, yanıta göre tekrarla"
+],
+"n": "Oksijen, oral kapalı, nazogastrik sonda."
+},
+{
+"h": "Tanı konunca antikoagüle et",
+"d": [
+"Heparin · 80 ünite/kg IV bolus, maks 5000 ünite",
+"Sonra heparin · 18 ünite/kg/sa IV"
+],
+"n": "250 ml SF içinde 25.000 ünite (100 ünite/ml). 6. saatte aPTT kontrolün 1,5-2,5 katı. Aktif kanamada verme."
+},
+{
+"h": "Antibiyotik",
+"d": [
+"Piperasilin-tazobaktam · 6 saatte bir 100 ml SF içinde 4,5 g IV, 30 dk'da"
+],
+"n": "Bakteriyel translokasyon."
+},
+{
+"h": "Ağrı",
+"d": [
+"Fentanil · 10-15 dk'da bir 0,5-1 mcg/kg IV"
+]
+},
+{
+"h": "Reperfüzyon",
+"d": [],
+"n": "Emboli veya tromboz: peritonit yoksa endovasküler. Peritonit: laparotomi. Venöz: önce heparin."
+},
+{
+"h": "Şok sürüyor",
+"d": [
+"Noradrenalin · etkili en düşük doz, 0,05 mcg/kg/dk IV'den başla"
+],
+"n": "Noradrenalin: 250 ml %5 dekstroz içinde 8 mg (32 mcg/ml). Önce sıvı; mümkünse vazopressinden kaçın."
+}
+],
+"warn": [
+"Laktatın yükselmesini beklemek: o artık nekrozdur",
+"BT'den önce kreatinin beklemek",
+"Digoksin veya yüksek doz vazokonstriktör: iskemiyi artırır",
+"Erken ishal nedeniyle gastroenterit demek"
+],
+"call": [
+"Herhangi bir şüphe → BT istemiyle birlikte damar ve genel cerrah",
+"Damar cerrahisi yok → heparinle sevk"
+],
+"out": [
+"BT süresi < 1 saat",
+"2-4 saatte bir laktat",
+"6. saatte aPTT"
+],
+"kw": [
+"barsak iskemisi",
+"mezenter emboli",
+"atriyal fibrilasyon",
+"yemek sonrası ağrı"
+],
+"ref": "WSES 2022, ESVS 2017"
+},
+{
+"id": "165",
+"sp": "cirugia",
+"t": "Rüptüre abdominal aort anevrizması",
+"s": "Karın veya sırt ağrısı, hipotansiyon, pulsatil kitle",
+"sev": "max",
+"k": [
+[
+"Sistolik 70-90",
+"uyanık ve konuşuyorsa"
+],
+[
+"USG",
+"aort > 3 cm, yatak başı"
+],
+[
+"> 50 yaş",
+"ilk renal kolik: aorta bak"
+]
+],
+"ask": [
+"Yatak başı USG: 1 dakika",
+"BT anjiyografi yalnızca cerrahiyi geciktirmiyorsa",
+"Cross-match 6-10 ünite, INR, kan gazı",
+"EKG"
+],
+"pearl": "USG anevrizmayı görür, sızıntıyı değil. Anevrizma + şok rüptürdür.",
+"steps": [
+{
+"h": "Önce ara",
+"d": [],
+"n": "Damar cerrahı, anestezi, ameliyathane ve kan bankası aynı anda."
+},
+{
+"h": "Permisif hipotansiyon",
+"d": [],
+"n": "İki adet 14-16G yol. Bilinci açık ve sistolik ≥ 70 mmHg ise sıvı yok."
+},
+{
+"h": "Bilinçsiz veya sistolik < 70 mmHg",
+"d": [
+"Eritrosit ve plazma · 1:1, ısıtılmış, IV"
+],
+"n": "Masif transfüzyon. Kan yoksa: 250 ml kristaloid bolusları."
+},
+{
+"h": "Ağrı",
+"d": [
+"Fentanil · 5-10 dk'da bir 25-50 mcg IV"
+],
+"n": "Tansiyonu iki yöne de zorlamaktan kaçın."
+},
+{
+"h": "Antikoagülan alıyor",
+"d": [
+"Varfarin: 4F-PCC · 25-50 ünite/kg IV ve K vitamini 10 mg IV, 30 dk'da"
+],
+"n": "DOAK: geri çevirme kartına bak."
+},
+{
+"h": "Onarım",
+"d": [],
+"n": "Anatomi uygunsa endovasküler tercih edilir; değilse açık. Yalnızca ameliyat masasında, boyanmış ve örtülmüşken entübe et."
+}
+],
+"warn": [
+"Sistoliği normale yükseltmek: tamponadı bozar",
+"Acilde entübe etmek: indüksiyonda kollaps",
+"Yaşlı sigara içicisinde USG yapmadan renal kolik tanısı koymak",
+"Anstabil hastayı BT'ye göndermek"
+],
+"call": [
+"Hepsi → hemen damar cerrahisi",
+"Damar cerrahisi yok → hemen sevk, BT veya sonuç bekleme"
+],
+"out": [
+"Cerrahın arandığı saat yazıldı",
+"Kan hastayla birlikte gider",
+"5 dk'da bir bilinç durumu",
+"İstekleri ve prognoz aileyle konuşuldu"
+],
+"kw": [
+"AAA",
+"rüptüre anevrizma",
+"sırt ağrısı ve şok",
+"senkop"
+],
+"ref": "ESVS 2024, SVS 2018, NICE NG156"
+},
+{
+"id": "166",
+"sp": "cirugia",
+"t": "Akut divertikülit",
+"s": "Sol alt kadran ağrısı, ateş, yüksek CRP",
+"sev": "mod",
+"k": [
+[
+"Antibiyotik yok",
+"hafif, sağlıklı, BT ile"
+],
+[
+"≥ 3-4 cm",
+"apse: drene et"
+],
+[
+"6-8 hafta",
+"yakında yapılmadıysa kolonoskopi"
+]
+],
+"ask": [
+"IV kontrastlı BT: doğrular ve evreler",
+"Hemogram, CRP, kreatinin",
+"İdrar, hCG",
+"İmmünsüpresyon, steroid, transplant?"
+],
+"pearl": "CRP > 140 mg/L veya immünsüpresyon: BT'ye kadar komplike gibi tedavi et.",
+"steps": [
+{
+"h": "Komplike değil, sağlıklı, sıvı tolere ediyor",
+"d": [
+"Parasetamol · 6-8 saatte bir 1 g PO, maks 4 g/gün"
+],
+"n": "Ev, sıvı diyet ve artır. Antibiyotik yok. 48-72 saatte kontrol."
+},
+{
+"h": "Riskli, komplike olmayan",
+"d": [
+"Amoksisilin-klavulanat · 4-7 gün 12 saatte bir 875/125 mg PO"
+],
+"n": "Kırılgan, immünsüprese (10-14 gün), kusma, CRP > 140 mg/L veya semptom > 5 gün. Alerji: siprofloksasin 12 saatte bir 500 mg ve metronidazol 8 saatte bir 500 mg."
+},
+{
+"h": "Yatan hasta veya küçük apse",
+"d": [
+"Seftriakson · 24 saatte bir 100 ml SF içinde 2 g IV, 30 dk'da",
+"Metronidazol · 8 saatte bir 500 mg IV, 30 dk'da"
+],
+"n": "Sıvı, barsak istirahati."
+},
+{
+"h": "Apse ≥ 3-4 cm",
+"d": [],
+"n": "Perkütan drenaj ve IV antibiyotik, drenajdan sonra 4 gün."
+},
+{
+"h": "Peritonit, serbest hava veya sepsis",
+"d": [
+"Piperasilin-tazobaktam · 6 saatte bir 100 ml SF içinde 4,5 g IV, 30 dk'da"
+],
+"n": "Hemen cerrahi. Şok varsa sıvı 30 ml/kg."
+}
+],
+"warn": [
+"Evde NSAİİ veya opioid: daha çok perforasyon",
+"Akut dönemde kolonoskopi",
+"İlk atakta BT'siz tanı koymak",
+"Sağ taraf ağrısında dışlamak: çekal veya uzun sigmoid"
+],
+"call": [
+"Peritonit veya uzak serbest hava → hemen cerrah",
+"Apse, obstrüksiyon veya fistül → bugün cerrah"
+],
+"out": [
+"Sıvı tolere ediyor",
+"Ağrı opioidsiz kontrol altında",
+"Ateş, artan ağrı veya kusmada geri gelsin",
+"Kolonoskopi istendi"
+],
+"kw": [
+"sol iliak fossa ağrısı",
+"sigmoid",
+"kolon",
+"apse",
+"Hinchey"
+],
+"ref": "AGA 2021, WSES 2020, ASCRS 2020"
+},
+{
+"id": "167",
+"sp": "cirugia",
+"t": "Testis torsiyonu",
+"s": "Ani testis ağrısı, her yaşta, en sık 12-18 yaş",
+"sev": "max",
+"k": [
+[
+"< 6 saat",
+"%90'dan fazla kurtarma"
+],
+[
+"TWIST ≥ 5",
+"doğrudan cerrahi"
+],
+[
+"Kitap açar gibi",
+"manuel detorsiyon yönü"
+]
+],
+"ask": [
+"TWIST: şişlik 2, sertlik 2, kremaster refleksi yok 1, bulantı 1, yukarıda testis 1",
+"Doppler yalnızca TWIST 3-4 ise ve gecikme yoksa",
+"Tam idrar tahlili",
+"Kesin başlangıç saati"
+],
+"pearl": "Erkek çocukta alt karın ağrısı: her zaman soy ve testisleri muayene et.",
+"steps": [
+{
+"h": "Önce üroloji",
+"d": [],
+"n": "Yüksek şüphe: USG'siz ameliyathane. Oral kapalı."
+},
+{
+"h": "Ağrı ve kusma",
+"d": [
+"Morfin · 0,05-0,1 mg/kg yavaş IV",
+"Ondansetron · 4 mg IV, 2-5 dk'da"
+]
+},
+{
+"h": "Dakikalar içinde cerrahi yoksa: detorsiyon",
+"d": [],
+"n": "Kitap açar gibi dışa doğru 1-3 yarım tur çevir. Başarı: ani rahatlama, testis iner. Ağrı artarsa ters yöne çevir."
+},
+{
+"h": "Detorsiyondan sonra",
+"d": [],
+"n": "Yine de aynı gün cerrahi: rezidüel torsiyon ve her iki tarafın fiksasyonu."
+},
+{
+"h": "TWIST 0-2 ve normal Doppler",
+"d": [
+"İbuprofen · 8 saatte bir 400 mg PO"
+],
+"n": "Apendiks torsiyonu veya epididimit düşün: üroloji kartlarına bak. 24 saatte kontrol."
+}
+],
+"warn": [
+"Tablo netken Doppler beklemek",
+"Aralıklı veya kısmi torsiyonu normal Doppler ile dışlamak",
+"Üriner semptomu olmayan ergende epididimit demek",
+"6 saatten sonra vazgeçmek: 24 saate kadar ve sonrasında da eksplore et"
+],
+"call": [
+"Herhangi bir şüphe → hemen üroloji veya cerrahi",
+"1-2 saat içinde cerrah yok → detorsiyon yap ve sevk et"
+],
+"out": [
+"Başlangıç ve arama saati yazıldı",
+"Kremaster refleksi kaydedildi",
+"Onam: olası orşiektomi",
+"Taburcu edilirse: ağrı tekrarlarsa hemen gelsin"
+],
+"kw": [
+"skrotal ağrı",
+"akut skrotum",
+"testis",
+"TWIST skoru"
+],
+"ref": "EAU 2024, AUA"
+},
+{
+"id": "168",
+"sp": "gine",
+"t": "Ektopik gebelik",
+"s": "Ağrı, kanama veya senkopla pozitif hCG",
+"sev": "max",
+"k": [
+[
+"hCG + serbest sıvı",
+"ameliyathane"
+],
+[
+"50 mg/m² IM",
+"stabilse metotreksat"
+],
+[
+"Kese yok",
+"yeri bulunana kadar ektopik"
+]
+],
+"ask": [
+"hCG değeri ne olursa olsun transvajinal USG",
+"Kantitatif hCG, 48. saatte tekrar",
+"Kan grubu ve Rh, cross-match, hemogram",
+"Metotreksattan önce kreatinin, karaciğer testleri"
+],
+"pearl": "Düşük hCG rüptürü dışlamaz. Omuz ağrısı veya senkop hemoperitoneumdur.",
+"steps": [
+{
+"h": "Anstabil",
+"d": [
+"O Rh negatif eritrosit · IV, hızlı",
+"Traneksamik asit · 100 ml SF içinde 1 g IV, 10 dk'da"
+],
+"n": "İki geniş damar yolu, FAST, hasta başında jinekolog, cerrahi. Bu arada sistolik 80-90 mmHg."
+},
+{
+"h": "Stabil, doğrulanmış, rüptüre olmamış",
+"d": [
+"Metotreksat · 50 mg/m² IM, tek doz"
+],
+"n": "Yalnızca kalp atımı yok, kitle < 3,5-4 cm, hCG < 5000 IU/L, lab normal ve takip garantiyse."
+},
+{
+"h": "Metotreksattan sonra",
+"d": [],
+"n": "4. ve 7. gün hCG: ≥ %15 düşmeli. Düşmezse ikinci doz veya cerrahi. Sonra negatifleşene kadar haftalık."
+},
+{
+"h": "Uygun değil veya istemiyor",
+"d": [],
+"n": "Laparoskopi."
+},
+{
+"h": "Yeri bilinmeyen, stabil",
+"d": [],
+"n": "48 saatte hCG ve USG. Tek değerle asla metotreksat verme."
+},
+{
+"h": "RhD negatif",
+"d": [
+"Anti-D immünoglobulin · 72 saat içinde 50 mcg (250 IU) IM"
+],
+"n": "Tek flakon oysa 300 mcg. < 12 haftada yerel protokole uy."
+}
+],
+"warn": [
+"Ağrı ve hCG pozitifliğini USG'siz taburcu etmek",
+"Olası canlı intrauterin gebelikte metotreksat",
+"Metotreksatla NSAİİ, alkol veya folik asit",
+"IVF sonrası heterotopik gebeliği göz ardı etmek"
+],
+"call": [
+"Serbest sıvı, peritonizm, sistolik < 100 veya senkop → jinekoloji ve ameliyathane",
+"Merkezde cerrahi yok → kanla sevk"
+],
+"out": [
+"Rh kaydedildi",
+"Tarihi belli 48 saat kontrolü",
+"Ağrı, bayılma veya omuz ağrısında geri gelsin",
+"Metotreksattan sonra 3 ay kontrasepsiyon"
+],
+"kw": [
+"tubal gebelik, dış gebelik",
+"omuz ağrısı",
+"vajinal kanama",
+"yeri bilinmeyen gebelik"
+],
+"ref": "ACOG PB 193 2018, NICE NG126, RCOG GTG 21"
+},
+{
+"id": "169",
+"sp": "gine",
+"t": "Gebeliğin ilk yarısında kanama",
+"s": "20 haftadan önce vajinal kanama",
+"sev": "high",
+"k": [
+[
+"Ektopik",
+"ilk dışlanacak tanı"
+],
+[
+"CRL ≥ 7 mm",
+"kalp atımı yok: canlı değil"
+],
+[
+"Kese ≥ 25 mm",
+"embriyo yok: canlı değil"
+]
+],
+"ask": [
+"Transvajinal USG",
+"İntrauterin gebelik görülmüyorsa hCG",
+"Hemogram, kan grubu ve Rh",
+"Spekulum: serviks açık mı, doku, miktar"
+],
+"pearl": "Bradikardiyle hipotansiyon: servikste doku. Çıkar.",
+"steps": [
+{
+"h": "Şok veya ağır kanama",
+"d": [
+"Ringer laktat · 500 ml IV hızlı, sonra kan",
+"Traneksamik asit · 100 ml SF içinde 1 g IV, 10 dk'da"
+],
+"n": "Osta görülen dokuyu çıkar. Acil aspirasyon."
+},
+{
+"h": "Tehdit: serviks kapalı, kalp atımı var",
+"d": [
+"Düşük öyküsü varsa: progesteron · 12 saatte bir 400 mg vajinal"
+],
+"n": "16. haftaya kadar. Yatak istirahati yok. 1-2 haftada USG."
+},
+{
+"h": "İnkomplet, stabil, < 13 hafta",
+"d": [
+"Misoprostol · 600 mcg PO, tek doz"
+],
+"n": "Veya bekleme ya da aspirasyon."
+},
+{
+"h": "Missed abortus, < 13 hafta",
+"d": [
+"Mifepriston · 200 mg PO",
+"24-48 saat sonra: misoprostol · 800 mcg vajinal"
+],
+"n": "Mifepriston yoksa tek başına misoprostol. Ağrı için ibuprofen 400 mg PO."
+},
+{
+"h": "Septik: ateş, kötü kokulu akıntı",
+"d": [
+"Klindamisin · 8 saatte bir 900 mg IV, 30 dk'da",
+"Gentamisin · 24 saatte bir 5 mg/kg IV, 30-60 dk'da",
+"Ampisilin · 6 saatte bir 2 g IV, 15 dk'da"
+],
+"n": "Saatler içinde boşalt."
+},
+{
+"h": "RhD negatif",
+"d": [
+"Anti-D immünoglobulin · < 12 haftada 50 mcg (250 IU) IM"
+],
+"n": "12 haftadan itibaren 300 mcg, 72 saat içinde. < 12 haftada çoğu kez verilmez: yerel protokol."
+}
+],
+"warn": [
+"İntrauterin gebelik görülmeden düşük varsaymak",
+"Eşiklerin altında cansız demek: 7-14 günde USG tekrarı",
+"İleri gebelikte bu misoprostol dozları: uterus rüptürü",
+"Kar fırtınası görünümü, çok yüksek hCG: mol gebelik"
+],
+"call": [
+"Şok, 2 saat boyunca > 2 ped/sa veya sepsis → hemen jinekoloji",
+"İntrauterin gebelik yok ve hCG pozitif → ektopik protokolü"
+],
+"out": [
+"Rh kaydedildi",
+"Kontrol USG tarihi",
+"> 2 ped/sa, ateş veya bayılmada geri gelsin"
+],
+"kw": [
+"düşük",
+"düşük tehdidi, abortus imminens",
+"inkomplet abortus",
+"septik abortus"
+],
+"ref": "NICE NG126 2023, ACOG PB 200 2018, ACOG 2024 RhD"
+},
+{
+"id": "170",
+"sp": "gine",
+"t": "Gebeliğin ikinci yarısında kanama",
+"s": "20. haftadan doğuma kadar vajinal kanama",
+"sev": "max",
+"k": [
+[
+"Vajinal tuşe yok",
+"plasenta yeri belirlenmeden"
+],
+[
+"Sert uterus",
+"dekolman, kan olmasa bile"
+],
+[
+"Ağrısız",
+"plasenta previa düşün"
+]
+],
+"ask": [
+"USG: plasenta yeri, kalp atımı",
+"≥ 23-24 haftada sürekli fetal monitörizasyon",
+"Hemogram, fibrinojen, INR, 4 ünite cross-match",
+"Kan grubu, Rh, RhD negatifse Kleihauer"
+],
+"pearl": "USG dekolmanların çoğunu kaçırır: ağrı, kontraksiyon ve kanama yeterlidir.",
+"steps": [
+{
+"h": "Anneyi resüsite et",
+"d": [
+"Ringer laktat · 500-1000 ml IV hızlı, sonra kan",
+"Traneksamik asit · 100 ml SF içinde 1 g IV, 10 dk'da"
+],
+"n": "Sola yatır, SpO₂ < %94 ise oksijen, iki geniş damar yolu."
+},
+{
+"h": "Fibrinojen < 200 mg/dL (2 g/L)",
+"d": [
+"Fibrinojen konsantresi · 2-4 g IV, 10-20 dk'da",
+"veya kriyopresipitat · 10 ünite IV"
+],
+"n": "Erken ver: 200 altı ağır kanamayı öngörür."
+},
+{
+"h": "Doğurt",
+"d": [],
+"n": "Anstabil, fetal distres veya masif kanama: hemen sezaryen. Previa: her zaman sezaryen."
+},
+{
+"h": "Akciğer, 24-34 hafta",
+"d": [
+"Betametazon · 12 mg IM, 24. saatte tekrarla"
+],
+"n": "36+6'ya kadar düşün. Alternatif: deksametazon 12 saatte bir 6 mg IM, 4 doz."
+},
+{
+"h": "Beklenen doğum < 32 hafta",
+"d": [
+"Magnezyum sülfat · 100 ml SF içinde 4 g IV, 20 dk'da, sonra 1 g/sa"
+],
+"n": "Nöroproteksiyon. Bunun için acil doğumu asla geciktirme."
+},
+{
+"h": "RhD negatif",
+"d": [
+"Anti-D immünoglobulin · 72 saat içinde 300 mcg (1500 IU) IM"
+],
+"n": "Kleihauer'e göre daha fazla."
+}
+],
+"warn": [
+"Tanı konmamış previada tuşe: felaket kanama",
+"Dekolmanda veya ağır kanamada tokolitik",
+"Az görünen kanı hafif saymak: gizli olabilir",
+"Membran rüptüründe kanama ve fetal bradikardi: vaza previa"
+],
+"call": [
+"≥ 20 haftada her kanama → hemen kadın doğum",
+"Şok, sert uterus veya fetal bradikardi → ameliyathane; yenidoğan ekibi hazır"
+],
+"out": [
+"15 dk'da bir uterus tonusu",
+"Fibrinojen 1-2 saatte tekrarlandı",
+"Rh ve anti-D kaydedildi"
+],
+"kw": [
+"plasenta dekolmanı",
+"plasenta previa",
+"antepartum kanama",
+"vaza previa"
+],
+"ref": "RCOG GTG 63, ACOG, NICE NG25"
+},
+{
+"id": "171",
+"sp": "gine",
+"t": "Ağır preeklampsi",
+"s": "≥ 20 hafta veya postpartum: TA ≥ 160/110 veya organ hasarı",
+"sev": "max",
+"k": [
+[
+"≥ 160 / 110",
+"30-60 dk içinde tedavi et"
+],
+[
+"4 g + 1 g/sa",
+"magnezyum sülfat IV"
+],
+[
+"130-150 / 80-100",
+"TA hedefi, daha düşük değil"
+]
+],
+"ask": [
+"Trombosit, AST, ALT, kreatinin, LDH",
+"İdrar protein/kreatinin oranı",
+"Baş ağrısı, görme semptomları, epigastrik ağrı, refleksler",
+"Fetal monitörizasyon ve USG"
+],
+"pearl": "Magnezyum nöbeti önler, hipertansiyonu değil. İki ilaca da şimdi ihtiyacı var.",
+"steps": [
+{
+"h": "TA'yı düşür: birini seç",
+"d": [
+"Labetalol · 2 dk'da 20 mg IV, sonra 40, ardından 10 dk'da bir 80 mg",
+"Hidralazin · 2 dk'da 5 mg IV, sonra 20 dk'da bir 5-10 mg",
+"Hızlı salımlı nifedipin · 10 mg PO, sonra 20 dk'da bir 20 mg"
+],
+"n": "Maks labetalol 300 mg, hidralazin 20 mg, nifedipin ilk saatte 50 mg. Damar yolu yok: nifedipin."
+},
+{
+"h": "Magnezyum yüklemesi",
+"d": [
+"Magnezyum sülfat · 4 g IV, 20 dk'da"
+],
+"n": "4 g = %50'likten 8 ml = %20'likten 20 ml = %10'luktan 40 ml: ampulünü kontrol et. SF ile 100 ml'ye tamamla: 300 ml/sa. VKİ > 35 ise 6 g."
+},
+{
+"h": "Magnezyum idamesi",
+"d": [
+"Magnezyum sülfat · 1 g/sa IV (en fazla 2 g/sa)"
+],
+"n": "20 g (%50'likten 40 ml), SF ile 500 ml'ye tamamla = 40 mg/ml: 25 ml/sa = 1 g/sa. Doğumdan 24 saat sonrasına kadar."
+},
+{
+"h": "Damar yolu yok",
+"d": [
+"%50 magnezyum sülfat · her kalçaya 5 g IM (10 g)"
+],
+"n": "Sonra refleks ve idrar varsa 4 saatte bir 5 g IM."
+},
+{
+"h": "Sıvıyı kısıtla",
+"d": [],
+"n": "Toplam 80 ml/sa. Sonda."
+},
+{
+"h": "Doğum",
+"d": [
+"< 34 hafta: betametazon · 12 mg IM, 24. saatte tekrarla"
+],
+"n": "≥ 34 hafta veya herhangi bir instabilite: stabilize ettikten sonra doğurt."
+}
+],
+"warn": [
+"Astım, kalp yetmezliği, bradikardide labetalol",
+"Miyastenia graviste magnezyum: kontrendike",
+"Kreatinin > 1,1 mg/dL (97 mcmol/L) veya oligüri: 4 g yükle, sonra 0,5-1 g/sa ve düzey",
+"Yalnızca oligüri için bolus veya furosemid"
+],
+"call": [
+"Hepsi → hemen kadın doğum",
+"Akciğer ödemi, 2 ilaca rağmen kontrolsüz TA veya trombosit < 100.000 → YBÜ"
+],
+"out": [
+"10 dk'da bir TA",
+"Saatlik refleks, solunum > 12/dk, idrar > 25-30 ml/sa",
+"Refleks kaybı: magnezyumu kes, %10 kalsiyum glukonat 10 ml IV, 3-5 dk'da"
+],
+"kw": [
+"gebelikte yüksek tansiyon",
+"baş ağrısı",
+"görme semptomları",
+"gebelik zehirlenmesi",
+"postpartum hipertansiyon"
+],
+"ref": "ACOG PB 222 2020, NICE NG133, WHO"
+},
+{
+"id": "172",
+"sp": "gine",
+"t": "Eklampsi",
+"s": "20. haftadan postpartum 6. haftaya kadar nöbet",
+"sev": "max",
+"k": [
+[
+"4-6 g IV",
+"magnezyum, 20 dk'da"
+],
+[
+"2 g IV",
+"yeniden nöbet geçirirse"
+],
+[
+"%10'luktan 10 ml",
+"kalsiyum glukonat: antidot"
+]
+],
+"ask": [
+"Hemen kan şekeri",
+"Trombosit, karaciğer testleri, kreatinin, INR",
+"Nöbetten sonra fetal kalp atımı",
+"Fokal, uzamış veya uyanmıyorsa BT"
+],
+"pearl": "20. haftadan sonra nöbet, tansiyon normal bile olsa aksi kanıtlanana kadar eklampsidir.",
+"steps": [
+{
+"h": "Nöbet sırasında",
+"d": [
+"Oksijen · maskeyle 10-15 L/dk"
+],
+"n": "Sol yan, aspirasyon. Genelde 1-2 dk'da durur."
+},
+{
+"h": "Magnezyum yüklemesi",
+"d": [
+"Magnezyum sülfat · 4 g IV, 5-20 dk'da (en fazla 6 g, 20 dk'da)"
+],
+"n": "4 g = %50'likten 8 ml = %20'likten 20 ml = %10'luktan 40 ml: ampulünü kontrol et. SF ile 100 ml'ye tamamla. Damar yolu yok: 10 g IM, her kalçaya 5 g."
+},
+{
+"h": "İdame",
+"d": [
+"Magnezyum sülfat · 1 g/sa IV (en fazla 2 g/sa)"
+],
+"n": "20 g, SF ile 500 ml'ye tamamla (40 mg/ml): 25 ml/sa = 1 g/sa. Son nöbetten veya doğumdan 24 saat sonrasına kadar."
+},
+{
+"h": "Yeniden nöbet",
+"d": [
+"Magnezyum sülfat · 2 g IV, 5 dk'da (> 70 kg ise en fazla 4 g)"
+],
+"n": "2 g = %50'likten 4 ml, SF ile 20 ml'ye tamamla. Nöbet sürüyorsa: lorazepam 2-4 mg IV, 2 dk'da, entübe et, BT."
+},
+{
+"h": "TA ≥ 160/110",
+"d": [
+"Labetalol · 2 dk'da 20 mg IV, sonra 40, ardından 10 dk'da bir 80 mg",
+"veya hidralazin · 2 dk'da 5 mg IV, sonra 20 dk'da bir 5-10 mg",
+"veya yalnızca tam uyanıksa nifedipin · 10 mg PO"
+],
+"n": "Maks labetalol 300 mg, hidralazin 20 mg. Hedef 130-150 / 80-100 mmHg."
+},
+{
+"h": "Doğum",
+"d": [],
+"n": "Stabil olunca. Fetal bradikardi genelde 3-10 dk'da düzelir."
+}
+],
+"warn": [
+"Magnezyum yerine diazepam veya fenitoin",
+"Refleks kaybı veya solunum < 12/dk: kes, %10 kalsiyum glukonat 10 ml IV, 3-5 dk'da",
+"Dilüe edilmemiş %50 magnezyum IV: ≤ %20'ye dilüe et, arrest riski",
+"Anneyi stabilize etmeden sezaryen"
+],
+"call": [
+"Hepsi → kadın doğum, anestezi ve YBÜ",
+"Magnezyum altında fokal defisit veya ikinci nöbet → BT ve nöroloji"
+],
+"out": [
+"Saatlik refleks, solunum ve idrar",
+"Kreatinin: yüksekse infüzyonu yarıya indir",
+"10 dk'da bir TA"
+],
+"kw": [
+"gebelikte nöbet",
+"konvülsiyon",
+"magnezyum",
+"postpartum nöbet"
+],
+"ref": "ACOG PB 222 2020, NICE NG133, Collaborative Eclampsia Trial"
+},
+{
+"id": "173",
+"sp": "gine",
+"t": "HELLP sendromu",
+"s": "Hemoliz, yüksek transaminaz ve düşük trombosit",
+"sev": "max",
+"k": [
+[
+"LDH ≥ 600",
+"U/L veya şistosit"
+],
+[
+"AST/ALT ≥ 2×",
+"normalin üst sınırı"
+],
+[
+"< 100,000",
+"trombosit/mm³"
+]
+],
+"ask": [
+"Hemogram, yayma, LDH, bilirubin, haptoglobin",
+"AST, ALT, kreatinin, kan şekeri",
+"INR, fibrinojen, cross-match",
+"Ağrı şiddetliyse karaciğer USG"
+],
+"pearl": "Geç gebelikte epigastrik ağrı gastrit değildir: trombosit iste. En fazla 5 hastanın 1'inde TA normaldir.",
+"steps": [
+{
+"h": "Nöbeti önle",
+"d": [
+"Magnezyum sülfat · 100 ml SF içinde 4 g IV, 20 dk'da",
+"Sonra magnezyum sülfat · 1 g/sa IV"
+],
+"n": "20 g, SF ile 500 ml'ye tamamla (40 mg/ml): 25 ml/sa. Kreatinin yüksekse yarıya indir."
+},
+{
+"h": "TA ≥ 160/110",
+"d": [
+"Labetalol · 2 dk'da 20 mg IV, sonra 40, ardından 10 dk'da bir 80 mg",
+"veya nifedipin · 10 mg PO, sonra 20 dk'da bir 20 mg"
+],
+"n": "Maks labetalol 300 mg, nifedipin ilk saatte 50 mg. Hedef 130-150 / 80-100 mmHg."
+},
+{
+"h": "Trombosit",
+"d": [
+"Trombosit · 1 erişkin dozu IV"
+],
+"n": "Kanama varsa, sezaryen öncesi < 50.000 veya vajinal doğum öncesi < 20.000 ise."
+},
+{
+"h": "Koagülopati veya kanama",
+"d": [
+"Fibrinojen konsantresi · 2-4 g IV, 10-20 dk'da",
+"Plazma · 15 ml/kg IV"
+],
+"n": "Fibrinojen hedefi > 200 mg/dL (2 g/L)."
+},
+{
+"h": "Doğum",
+"d": [
+"< 34 hafta: betametazon · 12 mg IM, 24. saatte tekrarla"
+],
+"n": "Tek kesin tedavi. ≥ 34 hafta veya komplikasyon: hemen. < 34 hafta ve stabil: referans merkezde steroid için 24-48 saat."
+}
+],
+"warn": [
+"Epigastrik ağrıyı antiasitle taburcu etmek",
+"Trombosit düşükken IM enjeksiyon veya spinal: önce bak",
+"Trombositi yükseltmek için yüksek doz deksametazon: kanıtlanmamış",
+"Karaciğeri sert palpe etmek: subkapsüler hematom"
+],
+"call": [
+"Hepsi → kadın doğum ve YBÜ",
+"Omuz ağrısı, şok veya düşen hemoglobin → karaciğer hematomu: USG ve cerrah",
+"Ağır nörolojik bulgu varsa veya 72 saatte düzelme yoksa ADAMTS13 → hematoloji"
+],
+"out": [
+"6 saatte bir trombosit, karaciğer testleri",
+"İdrar > 30 ml/sa",
+"Kan şekeri: hipoglisemi yağlı karaciğeri düşündürür"
+],
+"kw": [
+"gebelikte epigastrik ağrı",
+"düşük trombosit",
+"hemoliz",
+"yağlı karaciğer"
+],
+"ref": "ACOG PB 222 2020, Tennessee criteria"
+},
+{
+"id": "174",
+"sp": "gine",
+"t": "Postpartum kanama",
+"s": "Doğumdan sonra ≥ 500 ml veya anormal vital bulgularla ≥ 300 ml kayıp",
+"sev": "max",
+"k": [
+[
+"1 g IV",
+"traneksamik asit, < 3 saat"
+],
+[
+"Tonus %70",
+"uterus atonisi, ilk neden"
+],
+[
+"> 200 mg/dL",
+"fibrinojen hedefi"
+]
+],
+"ask": [
+"Kanı tart: 1 g = 1 ml",
+"Hemogram, fibrinojen, INR, cross-match",
+"Tonus, travma, doku, trombin",
+"Şok indeksi: ≥ 0,9 alarmdır"
+],
+"pearl": "Hepsini aynı anda yap: masaj, oksitosin, traneksamik asit, sıvı, muayene.",
+"steps": [
+{
+"h": "Eller",
+"d": [],
+"n": "Fundusa masaj, mesaneyi boşalt, plasenta ve yırtıkları kontrol et. İki geniş damar yolu, oksijen, ısıtma."
+},
+{
+"h": "Oksitosin",
+"d": [
+"Oksitosin · 5 ünite IV, 3-5 dk'da, veya 10 ünite IM",
+"Sonra oksitosin · 500 ml SF içinde 40 ünite IV, 125 ml/sa (10 ünite/sa)"
+]
+},
+{
+"h": "Aynı anda",
+"d": [
+"Traneksamik asit · 100 ml SF içinde 1 g IV, 10 dk'da"
+],
+"n": "30 dk sonra kanama sürüyorsa 1 g tekrarla. Yalnızca doğumdan sonraki 3 saat içinde."
+},
+{
+"h": "Hâlâ kanıyor: sırayla ekle",
+"d": [
+"Metilergometrin veya ergometrin · 0,2 mg IM, 15 dk sonra bir kez tekrarla, sonra 4 saatte bir, maks 1 mg/24 saat",
+"Karboprost · 15 dk'da bir 250 mcg IM, maks 8 doz",
+"Misoprostol · 800 mcg dilaltı, bir kez"
+]
+},
+{
+"h": "Yerine koy",
+"d": [
+"Eritrosit, plazma ve trombosit · 1:1:1 IV",
+"Fibrinojen konsantresi · 2-4 g IV, 10-20 dk'da",
+"%10 kalsiyum glukonat · 10-20 ml IV, 10 dk'da"
+],
+"n": "Kan gelene kadar kristaloid ≤ 2 L."
+},
+{
+"h": "Durmuyor",
+"d": [],
+"n": "Bimanuel kompresyon, balon tamponad, sonra cerrahi veya embolizasyon."
+}
+],
+"warn": [
+"10 ünite oksitosin hızlı IV bolus: hipotansiyon, arrest",
+"Hipertansiyon veya preeklampside ergometrin",
+"Astımda karboprost",
+"Normal TA'ya güvenmek: geç düşer"
+],
+"call": [
+"> 1000 ml veya şok → kadın doğum, anestezi, kan bankası",
+"Balon başarısız → ameliyathane, arrestten önce histerektomi"
+],
+"out": [
+"2 saat boyunca 15 dk'da bir fundus ve ped",
+"Vücut ısısı ≥ 36 °C",
+"İyonize kalsiyum, laktat, fibrinojen tekrarlandı"
+],
+"kw": [
+"doğum sonrası kanama",
+"uterus atonisi",
+"plasenta retansiyonu",
+"E-MOTIVE"
+],
+"ref": "WHO/FIGO/ICM 2025, ACOG PB 183 2017, WOMAN 2017"
+},
+{
+"id": "175",
+"sp": "gine",
+"t": "Acilde yaklaşan doğum",
+"s": "Baş görünüyor veya ıkınma hissi: sevk için zaman yok",
+"sev": "max",
+"k": [
+[
+"Taşıma",
+"baş taçlanıyorsa"
+],
+[
+"10 ünite IM",
+"bebekten sonra oksitosin"
+],
+[
+"≥ 1 dk",
+"kordonu klemplemeden önce"
+]
+],
+"ask": [
+"Hafta, doğum sayısı, bebek sayısı",
+"Membranlar: sıvı rengi, kordon görünüyor mu?",
+"Makat mı baş mı? Sezaryen öyküsü, kanama?",
+"Fetal kalp hızı; iki resüsitasyon alanı hazır"
+],
+"pearl": "Ellerin başı yavaşlatır, asla çekmez.",
+"steps": [
+{
+"h": "Hazırlık",
+"d": [],
+"n": "Kadın doğum ve yenidoğanı ara. Eldiven, 2 klemp, makas, sıcak havlu, balon-maske, ısıtıcı açık."
+},
+{
+"h": "Baş",
+"d": [],
+"n": "Perineyi destekle, kontraksiyonlar arasında kontrollü çıkış. Boyunda kordon: baştan kaydır; sıkıysa halkanın içinden doğurt."
+},
+{
+"h": "Omuzlar ve gövde",
+"d": [],
+"n": "Önce aşağı, sonra yukarı nazik traksiyon. Saati not et."
+},
+{
+"h": "Omuzlar > 60 sn takılı",
+"d": [],
+"n": "McRoberts (dizler göğse), suprapubik bası, arka kol. Asla fundal bası yok."
+},
+{
+"h": "Bebek",
+"d": [
+"K vitamini · yenidoğana 1 mg IM"
+],
+"n": "Kurula, ten tene. Solumuyor veya kalp hızı < 100: 60 sn içinde oda havasıyla 30-60/dk ventile et."
+},
+{
+"h": "Doğumdan sonra anne",
+"d": [
+"Oksitosin · 1 dk içinde 10 ünite IM"
+],
+"n": "Önce ikinci bebeği dışla. Karşı basıyla kontrollü traksiyon; plasenta 30 dk içinde. Masaj."
+}
+],
+"warn": [
+"Başı çekmek veya fundusa bastırmak",
+"Karşı bası olmadan kordonu çekmek: inversiyon",
+"Rutin epizyotomi",
+"Üstü açık yenidoğan: hipotermi"
+],
+"call": [
+"Kordon sarkması → diz-göğüs pozisyonu, başı elinle yukarı it, hemen sezaryen",
+"Makat → göbeğe kadar elleme, hemen kadın doğum",
+"Kayıp ≥ 500 ml → kanama protokolü"
+],
+"out": [
+"Doğum saati, 1. ve 5. dk Apgar",
+"Plasenta tam",
+"15 dk'da bir yırtık, kanama ve uterus tonusu"
+],
+"kw": [
+"hızlı doğum",
+"taçlanma",
+"omuz distosisi",
+"kordon sarkması",
+"yenidoğan"
+],
+"ref": "WHO 2018, ACOG, ILCOR/ERC 2025"
+},
+{
+"id": "176",
+"sp": "gine",
+"t": "Preterm eylem tehdidi",
+"s": "24 ile 36+6 hafta arasında düzenli kontraksiyon",
+"sev": "high",
+"k": [
+[
+"48 saat",
+"tokolizin kazandırdığı süre"
+],
+[
+"≤ 15 mm",
+"serviks: gerçek risk"
+],
+[
+"2 × 12 mg",
+"betametazon, 24 saat arayla"
+]
+],
+"ask": [
+"Spekulum: membranlar, dilatasyon, kanama",
+"Tuşeden önce fibronektin; servikal uzunluk",
+"İdrar kültürü, B grubu streptokok sürüntüsü, CRP",
+"Fetal monitörizasyon, prezentasyon, kilo"
+],
+"pearl": "Amaç doğumu durdurmak değil: steroid, magnezyum ve yenidoğan ünitesi olan merkez.",
+"steps": [
+{
+"h": "Akciğer, 24-34 hafta",
+"d": [
+"Betametazon · 12 mg IM, 24. saatte tekrarla"
+],
+"n": "Veya deksametazon 12 saatte bir 6 mg IM, 4 doz. 36+6'ya kadar düşün."
+},
+{
+"h": "Tokoliz, < 34 hafta, maks 48 saat",
+"d": [
+"Hızlı salımlı nifedipin · 20 mg PO, sonra 4-6 saatte bir 10-20 mg"
+],
+"n": "Sistolik < 100 ise verme. Alternatif: atosiban 1 dk'da 6,75 mg IV, 3 saat 18 mg/sa, sonra 45 saate kadar 6 mg/sa."
+},
+{
+"h": "< 32 hafta, nifedipin verilemiyor",
+"d": [
+"İndometazin · 50-100 mg PO veya rektal, sonra 6 saatte bir 25 mg PO"
+],
+"n": "En fazla 48 saat."
+},
+{
+"h": "24 saatte doğum bekleniyor, < 32 hafta",
+"d": [
+"Magnezyum sülfat · 100 ml SF içinde 4 g IV, 20 dk'da, sonra 1 g/sa"
+],
+"n": "Doğuma kadar nöroproteksiyon, maks 24 saat."
+},
+{
+"h": "Aktif preterm eylem",
+"d": [
+"Penisilin G · 5 milyon ünite IV, 30-60 dk'da, sonra 4 saatte bir 2,5-3 milyon",
+"veya ampisilin · 2 g IV, 15 dk'da, sonra 4 saatte bir 1 g"
+],
+"n": "Doğuma kadar. Hafif alerji: sefazolin 2 g IV, sonra 8 saatte bir 1 g. Ağır: duyarlıysa klindamisin 8 saatte bir 900 mg IV, değilse vankomisin 8 saatte bir 20 mg/kg (maks 2 g) IV, ≤ 1 g/sa hızla."
+}
+],
+"warn": [
+"Enfeksiyon, dekolman, fetal distres veya eklampside tokoliz",
+"Magnezyumla nifedipin: hipotansiyon, kas güçsüzlüğü",
+"Membranlar sağlam ve eylem yokken antibiyotik",
+"Yüksek hacimli sıvı bolusu: akciğer ödemi"
+],
+"call": [
+"Dilatasyon ≥ 3 cm, membran rüptürü veya kanama → hemen kadın doğum",
+"Yenidoğan yoğun bakım yok → ilk steroid dozu verilmiş hâlde doğumdan önce sevk"
+],
+"out": [
+"Steroid saati yazıldı",
+"Magnezyumda saatlik refleks ve solunum",
+"İlk saat 15 dk'da bir TA"
+],
+"kw": [
+"erken doğum",
+"kasılmalar",
+"tokoliz",
+"fetal akciğer matürasyonu"
+],
+"ref": "NICE NG25, ACOG PB 171 2016, ACOG CO 797"
+},
+{
+"id": "177",
+"sp": "gine",
+"t": "Hiperemezis gravidarum",
+"s": "Sürekli kusma, ≥ %5 kilo kaybı, dehidratasyon",
+"sev": "high",
+"k": [
+[
+"Önce tiamin",
+"her dekstrozdan önce"
+],
+[
+"≥ 5%",
+"kilo kaybı"
+],
+[
+"PUQE ≥ 13",
+"ağır"
+]
+],
+"ask": [
+"Na⁺, K⁺, Mg²⁺, kreatinin, kan şekeri",
+"İdrar: enfeksiyon; keton ağırlığı göstermez",
+"USG: ikiz, mol gebelik",
+"TSH, karaciğer testleri, ağırsa lipaz"
+],
+"pearl": "10-12 haftadan sonra başlangıç, ateş, baş ağrısı, karın ağrısı: başka tanı.",
+"steps": [
+{
+"h": "Rehidrate et",
+"d": [
+"%0,9 NaCl · 1 L IV, 1-2 saatte, sonra 4-8 saatte bir 1 L"
+],
+"n": "İdrar çıkışı olunca yavaş giden litrelere K⁺'a göre 20-40 mEq potasyum klorür ekle, maks 10 mEq/sa. Başta dekstroz yok."
+},
+{
+"h": "Beyni koru",
+"d": [
+"Tiamin · günde bir 100 ml SF içinde 100 mg IV, 30 dk'da"
+],
+"n": "Konfüzyon, ataksi veya göz bulgusu varsa 8 saatte bir 200-500 mg IV."
+},
+{
+"h": "İlk basamak",
+"d": [
+"Doksilamin-piridoksin · gece 20/20 mg PO",
+"veya prometazin · 6-8 saatte bir 12,5-25 mg PO veya IM",
+"veya proklorperazin · 6-8 saatte bir 5-10 mg PO veya 8 saatte bir 12,5 mg IM"
+]
+},
+{
+"h": "İkinci basamak: ekle",
+"d": [
+"Metoklopramid · 8 saatte bir 10 mg IV, 3 dk'da",
+"Ondansetron · 12 saatte bir 50 ml SF içinde 8 mg IV, 15 dk'da"
+],
+"n": "Metoklopramid maks 5 gün. 10 haftadan önce ondansetron: küçük yarık damak-dudak riskini açıkla; K⁺ düşükse EKG."
+},
+{
+"h": "Refrakter",
+"d": [
+"Hidrokortizon · 12 saatte bir 100 mg IV"
+],
+"n": "Kadın doğumla birlikte. Sonra prednizolon 40-50 mg PO, azaltarak."
+},
+{
+"h": "Yatan hasta",
+"d": [
+"Enoksaparin · 24 saatte bir 40 mg SC"
+],
+"n": "Kontrendike değilse."
+}
+],
+"warn": [
+"Tiaminsiz dekstroz: Wernicke",
+"Na⁺'u 24 saatte > 8-10 mEq/L düzeltmek",
+"Prometazin IV: doku nekrozu",
+"Metoklopramid ile proklorperazin: distoni"
+],
+"call": [
+"K⁺ < 3, konfüzyon, 2 L sonrası oral alamama veya kilo kaybı > %10 → yatır",
+"Göz bulgusu veya ataksi → YBÜ veya nöroloji, hemen tiamin"
+],
+"out": [
+"Sıvı ve tablet tolere ediyor",
+"K⁺ tekrarlandı",
+"Oral antiemetik düzenli saatlerde, gerektikçe değil"
+],
+"kw": [
+"sabah bulantısı",
+"gebelikte kusma",
+"keton",
+"Wernicke"
+],
+"ref": "RCOG GTG 69 2024, ACOG PB 189 2018"
+},
+{
+"id": "178",
+"sp": "gine",
+"t": "Pelvik inflamatuvar hastalık",
+"s": "Cinsel aktif kadında servikal hassasiyetle pelvik ağrı",
+"sev": "high",
+"k": [
+[
+"1 bulgu",
+"tedavi için yeterli"
+],
+[
+"14 gün",
+"her zaman tamamla"
+],
+[
+"72 saat",
+"zorunlu kontrol"
+]
+],
+"ask": [
+"Önce hCG",
+"Klamidya ve gonore PCR, HIV, sifiliz",
+"USG: tubo-ovaryan apse",
+"Hemogram, CRP, idrar"
+],
+"pearl": "Serviks hareketi, uterus veya adneks hassasiyeti yeterlidir. Kesinlik beklemek fertiliteye mal olur.",
+"steps": [
+{
+"h": "Ayaktan",
+"d": [
+"Seftriakson · 500 mg IM, tek doz",
+"Doksisiklin · 14 gün 12 saatte bir 100 mg PO",
+"Metronidazol · 14 gün 12 saatte bir 500 mg PO"
+],
+"n": "≥ 150 kg ise ve bu dozun kullanıldığı bölgelerde seftriakson 1 g."
+},
+{
+"h": "Yatan hasta",
+"d": [
+"Seftriakson · 24 saatte bir 1 g IV, 30 dk'da",
+"Doksisiklin · 12 saatte bir 100 mg PO veya IV, 1-2 saatte",
+"Metronidazol · 12 saatte bir 500 mg PO veya IV, 30 dk'da"
+],
+"n": "Düzelmeden 24-48 saat sonra PO'ya geç, toplam 14 gün."
+},
+{
+"h": "Ağır sefalosporin alerjisi",
+"d": [
+"Klindamisin · 8 saatte bir 900 mg IV, 30 dk'da",
+"Gentamisin · 24 saatte bir 5 mg/kg IV, 30-60 dk'da"
+],
+"n": "Sonra doksisiklin ve metronidazol PO."
+},
+{
+"h": "Tubo-ovaryan apse",
+"d": [],
+"n": "Yatır. ≥ 7-8 cm ise veya 48-72 saatte yanıt yoksa drene et."
+},
+{
+"h": "Ağrı",
+"d": [
+"İbuprofen · 8 saatte bir 400-600 mg PO"
+],
+"n": "Yemekle. Yalnızca hCG negatifse."
+}
+],
+"warn": [
+"Gebelikte doksisiklin: yatır, başka rejim kullan",
+"RİA'yı hemen çıkarmak: yalnızca 48-72 saatte yanıt yoksa",
+"Son 60 gündeki partnerleri tedavi etmemek",
+"Apandisit, torsiyon veya ektopiği atlamak"
+],
+"call": [
+"Gebelik, apse, kusma, ateş > 38,5 °C veya yanıtsızlık → yatır",
+"Rüptüre apse veya sepsis → hemen cerrahi"
+],
+"out": [
+"hCG kaydedildi",
+"Partner tedavisi ayarlandı",
+"İkisi de tedaviyi tamamlayana kadar cinsel ilişki yok"
+],
+"kw": [
+"PID",
+"salpenjit",
+"serviks hareket hassasiyeti",
+"pelvik enfeksiyon",
+"RİA, spiral"
+],
+"ref": "CDC STI Guidelines 2021, IUSTI 2017"
+},
+{
+"id": "179",
+"sp": "gine",
+"t": "Over torsiyonu ve kist rüptürü",
+"s": "Ani tek taraflı pelvik ağrı, sıklıkla kusmayla",
+"sev": "high",
+"k": [
+[
+"Doppler akımı",
+"torsiyonu dışlamaz"
+],
+[
+"≥ 5 cm",
+"over veya kist: risk daha yüksek"
+],
+[
+"< 6-8 saat",
+"overi kurtarmak için en iyi şans"
+]
+],
+"ask": [
+"Her şeyden önce hCG",
+"Pelvik USG: boyut, kist, serbest sıvı",
+"0. ve 4-6. saatte hemogram, cross-match",
+"Antikoagülan veya kanama bozukluğu?"
+],
+"pearl": "Kusmayla gelip geçen ağrı aralıklı torsiyondur. Ara vermesi güven vermez.",
+"steps": [
+{
+"h": "Ağrı ve kusma",
+"d": [
+"Ketorolak · 15-30 mg IV, 1 dk'da",
+"Morfin · 0,05-0,1 mg/kg yavaş IV",
+"Ondansetron · 4 mg IV, 2-5 dk'da"
+],
+"n": "Gebelik, kanama veya hipotansiyonda ketorolak yok."
+},
+{
+"h": "Torsiyon şüphesi",
+"d": [],
+"n": "Oral kapalı, hemen laparoskopik detorsiyon. Koyu renkli olsa bile overi koru."
+},
+{
+"h": "Rüptüre kist, stabil, az sıvı",
+"d": [
+"İbuprofen · 8 saatte bir 400-600 mg PO",
+"Parasetamol · 6-8 saatte bir 1 g PO, maks 4 g/gün"
+],
+"n": "Hemoglobini 4-6 saatte tekrarla. Stabilse taburcu et."
+},
+{
+"h": "Rüptüre kist, kanıyor",
+"d": [
+"Ringer laktat · 500 ml IV hızlı, sonra kan",
+"Traneksamik asit · 100 ml SF içinde 1 g IV, 10 dk'da"
+],
+"n": "Anstabilse, hemoglobin düşüyorsa veya hemoperitoneum büyükse laparoskopi."
+},
+{
+"h": "Varfarin alıyor",
+"d": [
+"4F-PCC · INR'ye göre 25-50 ünite/kg IV",
+"K vitamini · 100 ml SF içinde 10 mg IV, 30 dk'da"
+],
+"n": "DOAK: geri çevirme kartına bak."
+}
+],
+"warn": [
+"Doppler akım gösteriyor diye taburcu etmek",
+"Pelvik USG'siz kolik veya apandisit demek",
+"Serbest sıvı ve pozitif hCG: ektopiktir",
+"Gebelikte ve over stimülasyonundan sonra torsiyonu unutmak"
+],
+"call": [
+"Torsiyon şüphesi → USG normal olsa bile hemen jinekoloji",
+"Şok veya hemoglobinde ≥ 2 g/dL düşüş → ameliyathane"
+],
+"out": [
+"hCG kaydedildi",
+"İkinci muayene ve hemoglobin",
+"Kist varsa 6-12 haftada USG kontrolü"
+],
+"kw": [
+"adneks torsiyonu",
+"over kisti",
+"hemorajik kist",
+"pelvik ağrı"
+],
+"ref": "ACOG CO 783 2019"
+},
+{
+"id": "180",
+"sp": "gine",
+"t": "Ağır uterin kanama, gebe değil",
+"s": "Saatte ≥ 1 ped doluyor, pıhtı veya anemi, hCG negatif",
+"sev": "high",
+"k": [
+[
+"Önce hCG",
+"her zaman"
+],
+[
+"≥ 1 ped/sa",
+"2 saat boyunca: ağır"
+],
+[
+"≥ 45 yaş",
+"endometrial biyopsi"
+]
+],
+"ask": [
+"hCG, hemogram, ferritin",
+"INR, aPTT, TSH; menarştan beri varsa von Willebrand",
+"Spekulum: yırtık, servikal lezyon, yabancı cisim",
+"USG; ağırsa kan grubu"
+],
+"pearl": "Menopoz sonrası kanama, biyopsiye kadar endometrium kanseridir.",
+"steps": [
+{
+"h": "Şok",
+"d": [
+"Ringer laktat · 500 ml IV hızlı, sonra eritrosit"
+],
+"n": "Uterin tamponad: 30 ml şişirilmiş Foley sonda. Hemen jinekoloji."
+},
+{
+"h": "Kanamayı durdur, hormonsuz",
+"d": [
+"Traneksamik asit · 8 saatte bir 1-1,3 g PO, maks 5 gün",
+"veya 8 saatte bir 100 ml SF içinde 10 mg/kg IV (maks 600 mg), 10 dk'da"
+],
+"n": "Aktif veya geçirilmiş trombozda verme."
+},
+{
+"h": "Ağır, östrojen kontrendikasyonu yok",
+"d": [
+"Konjuge östrojen · 4-6 saatte bir 25 mg IV, 5 dk'da, maks 24 saat"
+],
+"n": "Sonra progestin veya kombine hap. Antiemetik ver."
+},
+{
+"h": "Stabil, östrojen alabilir",
+"d": [
+"Etinilestradiol 30-35 mcg içeren hap · 7 gün 8 saatte bir 1 tablet PO"
+],
+"n": "Sonra günde 1."
+},
+{
+"h": "Stabil, östrojen alamaz",
+"d": [
+"Medroksiprogesteron · 7 gün 8 saatte bir 20 mg PO"
+],
+"n": "Veya noretisteron 10 gün 8 saatte bir 5 mg PO."
+},
+{
+"h": "Anemi",
+"d": [
+"Elementer demir · her gün veya gün aşırı 60-100 mg PO"
+],
+"n": "Hemoglobin < 7 g/dL veya semptomatikse transfüze et."
+}
+],
+"warn": [
+"Tromboz, auralı migren, meme kanseri veya ≥ 35 yaş sigara içende östrojen",
+"Traneksamik asit ile östrojen: tromboz riski, uzman kararı",
+"hCG bakmadan hormon",
+"Ağrıya aspirin: daha çok kanama"
+],
+"call": [
+"Anstabil, hemoglobin < 7 g/dL veya 24 saat tedaviden sonra kanama → jinekoloji, yatır",
+"Postmenopozal → 2 hafta içinde biyopsi"
+],
+"out": [
+"Taburculuktan önce kanama azaldı",
+"Hemoglobin tekrarlandı",
+"Yazılı doz şeması"
+],
+"kw": [
+"menoraji",
+"yoğun adet",
+"miyom",
+"anormal uterin kanama",
+"anemi"
+],
+"ref": "ACOG CO 557 2013, NICE NG88, FIGO"
+}
+]

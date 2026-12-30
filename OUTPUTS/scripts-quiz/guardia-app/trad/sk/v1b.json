@@ -1,0 +1,2444 @@
+[
+{
+"id": "021",
+"sp": "pneumo",
+"t": "Astmatický záchvat, stredne ťažký až ťažký",
+"s": "Piskoty a dýchavica, ešte hovorí a je bdelý",
+"sev": "high",
+"k": [
+[
+"PEF ≤ 50 %",
+"ťažký záchvat"
+],
+[
+"93-95%",
+"cieľová SpO₂"
+],
+[
+"Do 1 h",
+"systémový kortikoid"
+]
+],
+"ask": [
+"Vrcholový výdychový prietok pred liečbou a po nej",
+"SpO₂, dychová frekvencia, frekvencia srdca, pomocné svaly",
+"ABR pri PEF < 50 % alebo bez odpovede",
+"RTG hrudníka len pri horúčke, asymetrii alebo slabej odpovedi",
+"K⁺ pri opakovanom salbutamole"
+],
+"pearl": "Normálny PaCO₂ u dýchavičného astmatika neupokojuje: znamená vyčerpanie.",
+"steps": [
+{
+"h": "Kyslík",
+"d": [
+"Titrovať na SpO₂ 93-95 %"
+]
+},
+{
+"h": "Bronchodilatancium každých 20 min, 3 kolá",
+"d": [
+"Salbutamol · 4-10 vdychov s nadstavcom",
+"alebo Salbutamol nebulizáciou · 2,5-5 mg"
+],
+"n": "Potom každé 1-4 h podľa odpovede."
+},
+{
+"h": "Ťažký: pridať ku každému kolu",
+"d": [
+"Ipratropium nebulizáciou · 0,5 mg"
+],
+"n": "Alebo 4-8 vdychov po 20 mcg. Prvé 3 kolá."
+},
+{
+"h": "Kortikoid v prvej hodine",
+"d": [
+"Prednizón · 40-50 mg p.o."
+],
+"n": "Nemôže prehĺtať: hydrokortizón 100 mg i.v. každých 6 h alebo metylprednizolón 40 mg i.v."
+},
+{
+"h": "Po 1 h stále ťažký",
+"d": [
+"Síran horečnatý · 2 g i.v. počas 20 min"
+],
+"n": "V 100 ml NaCl 0,9 %. Sledovať TK."
+},
+{
+"h": "Domov pri PEF > 60-80 %, SpO₂ > 94 % na vzduchu",
+"d": [
+"Prednizón · 40-50 mg p.o. denne počas 5-7 dní",
+"Inhalačný kortikosteroid/formoterol"
+]
+}
+],
+"warn": [
+"Prepustiť len so salbutamolom, bez inhalačného kortikosteroidu",
+"Sedovať agitovaného astmatika: agitovanosť je hypoxia",
+"Rutinné antibiotiká alebo i.v. aminofylín",
+"Veriť tichému hrudníku"
+],
+"call": [
+"Ospalosť, tichý hrudník, SpO₂ < 92 % na kyslíku alebo stúpajúci PaCO₂ → život ohrozujúca astma, JIS"
+],
+"out": [
+"Vrcholový prietok 1 h po poslednej dávke",
+"Skontrolovaná inhalačná technika",
+"Písomný akčný plán",
+"Kontrola do 2-7 dní"
+],
+"kw": [
+"piskoty",
+"bronchospazmus",
+"dýchavičnosť",
+"PEF"
+],
+"ref": "GINA 2025, BTS/SIGN 2019"
+},
+{
+"id": "022",
+"sp": "pneumo",
+"t": "Život ohrozujúca astma",
+"s": "Tichý hrudník, vyčerpanie, ospalosť, SpO₂ < 92 %",
+"sev": "max",
+"k": [
+[
+"PEF < 33 %",
+"alebo nedokáže fúknuť"
+],
+[
+"PaCO₂ ≥ 45",
+"mmHg: blízko k zastaveniu obehu"
+],
+[
+"6-10/min",
+"frekvencia ventilátora"
+]
+],
+"ask": [
+"Arteriálne krvné plyny",
+"RTG hrudníka pri lôžku alebo USG: pneumotorax",
+"K⁺, glykémia, laktát",
+"EKG a kontinuálne monitorovanie"
+],
+"pearl": "Hypotenzia po intubácii je air trapping, kým sa nedokáže opak: odpojiť a nechať hrudník vydýchnuť.",
+"steps": [
+{
+"h": "Vysokoprietokový kyslík + kontinuálna nebulizácia",
+"d": [
+"Salbutamol nebulizáciou · 10-15 mg počas 1 h",
+"Ipratropium nebulizáciou · 0,5 mg každých 20 min x 3"
+],
+"n": "Potom ipratropium každých 4-6 h."
+},
+{
+"h": "Kortikoid a magnézium",
+"d": [
+"Hydrokortizón · 100 mg i.v. každých 6 h",
+"Síran horečnatý · 2 g i.v. počas 20 min"
+],
+"n": "Magnézium v 100 ml NaCl 0,9 %, jednorazovo."
+},
+{
+"h": "Vzduch neprúdi alebo možná anafylaxia",
+"d": [
+"Adrenalín · 0,5 mg i.m. do stehna"
+],
+"n": "0,5 ml 1 mg/ml. Podľa potreby opakovať po 5-15 min."
+},
+{
+"h": "Tekutiny",
+"d": [
+"Balansovaný kryštaloid · 500 ml i.v."
+],
+"n": "Pred intubáciou: PEEP a sedatíva znížia TK."
+},
+{
+"h": "Vyčerpaný alebo klesá vedomie: intubovať",
+"d": [
+"Ketamín · 1-2 mg/kg i.v.",
+"Rokurónium · 1,2 mg/kg i.v."
+],
+"n": "Najväčšia kanyla, najskúsenejší lekár."
+},
+{
+"h": "Ventilovať pomaly",
+"d": [],
+"n": "VT 6-8 ml/kg predikovanej hmotnosti, frekvencia 6-10, I:E 1:4 alebo dlhšie, PEEP 0-5, plateau < 30 cmH₂O. Tolerovať vysoký PaCO₂ pri pH > 7,15-7,2."
+}
+],
+"warn": [
+"Rýchle predýchavanie vakom po intubácii: pneumotorax a zastavenie obehu",
+"Sedácia bez zaistených dýchacích ciest",
+"NIV odkladajúca potrebnú intubáciu",
+"Zabudnúť pri náhlom kolapse na tenzný pneumotorax"
+],
+"call": [
+"Každý prípad → okamžite JIS a anestéziológ",
+"Refraktérna hyperkapnia alebo hypoxémia → ECMO centrum"
+],
+"out": [
+"Plateau tlak a auto-PEEP",
+"ABR o 30 min",
+"Skontrolované K⁺",
+"RTG hrudníka po intubácii"
+],
+"kw": [
+"status asthmaticus",
+"tichý hrudník",
+"takmer smrteľná astma",
+"vyčerpanie"
+],
+"ref": "GINA 2025, BTS/SIGN 2019"
+},
+{
+"id": "023",
+"sp": "pneumo",
+"t": "Exacerbácia CHOCHP",
+"s": "Zhoršenie dýchavice, kašľa alebo spúta za < 14 dní",
+"sev": "high",
+"k": [
+[
+"88-92%",
+"cieľová SpO₂"
+],
+[
+"pH ≤ 7,35",
+"s vysokým PaCO₂: NIV"
+],
+[
+"5 dní",
+"prednizón 40 mg"
+]
+],
+"ask": [
+"ABR (na skríning stačí venózna)",
+"RTG hrudníka: pneumónia, pneumotorax, edém",
+"EKG, krvný obraz, K⁺, kreatinín",
+"Pri atypickom obraze myslieť na PE a srdcové zlyhávanie"
+],
+"pearl": "Pri retencii CO₂ poháňať nebulizáciu vzduchom, nie kyslíkom; kyslík podávať nosovými okuliarmi.",
+"steps": [
+{
+"h": "Kontrolovaný kyslík",
+"d": [
+"Venturi 24-28 %",
+"alebo Nosové okuliare · 1-2 l/min"
+],
+"n": "ABR znova o 30-60 min."
+},
+{
+"h": "Bronchodilatanciá",
+"d": [
+"Salbutamol nebulizáciou · 2,5-5 mg",
+"Ipratropium nebulizáciou · 0,5 mg"
+],
+"n": "Každých 20 min najviac 3-krát, potom každých 4-6 h."
+},
+{
+"h": "Kortikoid",
+"d": [
+"Prednizón · 40 mg p.o. denne počas 5 dní"
+],
+"n": "Nemôže prehĺtať: metylprednizolón 40 mg i.v. denne."
+},
+{
+"h": "Hnisavé spútum alebo na NIV: antibiotikum",
+"d": [
+"Amoxicilín/klavulanát · 875/125 mg p.o. každých 12 h",
+"alebo Doxycyklín · 100 mg p.o. každých 12 h"
+],
+"n": "≤ 5 dní. Alternatíva: azitromycín 500 mg p.o. denne počas 3 dní."
+},
+{
+"h": "pH ≤ 7,35 a PaCO₂ > 45 mmHg: NIV",
+"d": [
+"BiPAP · IPAP 10-12 / EPAP 4-5 cmH₂O"
+],
+"n": "IPAP rýchlo zvýšiť na 15-20 podľa tolerancie. ABR o 1 h."
+}
+],
+"warn": [
+"Vysokoprietokový kyslík s cieľom 98 %: CO₂ narkóza",
+"Náhle odobrať kyslík pri hyperkapnii: ťažká hypoxémia",
+"Benzodiazepíny na nepokoj",
+"Kortikoidy dlhšie než 5-7 dní"
+],
+"call": [
+"pH < 7,25, kóma alebo bez zlepšenia po 1-2 h NIV → JIS, intubácia"
+],
+"out": [
+"Cieľová SpO₂ zapísaná v dokumentácii",
+"Zopakovaná ABR",
+"Skontrolované inhalátory a technika",
+"Kontrola do 1-4 týždňov"
+],
+"kw": [
+"chronická bronchitída",
+"emfyzém",
+"hyperkapnia",
+"dýchavica",
+"fajčiar"
+],
+"ref": "GOLD 2025, ERS/ATS 2017 NIV, BTS 2017 Oxygen"
+},
+{
+"id": "024",
+"sp": "pneumo",
+"t": "Pľúcna embólia, stabilný pacient",
+"s": "Potvrdená alebo pravdepodobná PE so STK ≥ 90",
+"sev": "high",
+"k": [
+[
+"sPESI 0",
+"zvážiť domácu liečbu"
+],
+[
+"Vek × 10",
+"ng/ml FEU, hranica D-diméru pri > 50 r."
+],
+[
+"< 90 mmHg",
+"STK: protokol vysokého rizika"
+]
+],
+"ask": [
+"Wellsovo skóre; PERC pri veľmi nízkom podozrení",
+"D-dimér, ak je PE nepravdepodobná; CT angiografia, ak pravdepodobná",
+"Troponín, BNP, kreatinín, krvný obraz",
+"Echo alebo CT: pomer PK/ĽK",
+"USG nôh, ak CT nie je možné"
+],
+"pearl": "Vysoké podozrenie, nízke riziko krvácania: antikoagulovať pred CT.",
+"steps": [
+{
+"h": "Kyslík pri SpO₂ < 90 %",
+"d": []
+},
+{
+"h": "Antikoagulovať hneď: vybrať jeden",
+"d": [
+"Enoxaparín · 1 mg/kg s.c. každých 12 h",
+"alebo Apixabán · 10 mg p.o. každých 12 h počas 7 dní",
+"alebo Rivaroxabán · 15 mg p.o. každých 12 h počas 21 dní"
+],
+"n": "Potom apixabán 5 mg každých 12 h alebo rivaroxabán 20 mg denne. Rivaroxabán s jedlom. Enoxaparín raz denne pri CLkr < 30."
+},
+{
+"h": "Zlyhanie obličiek alebo možná trombolýza",
+"d": [
+"Heparín · 80 IU/kg i.v., potom 18 IU/kg/h"
+],
+"n": "25 000 IU v 250 ml (100 IU/ml). aPTT alebo anti-Xa o 6 h."
+},
+{
+"h": "Klasifikovať",
+"d": [],
+"n": "sPESI 0, normálna PK a troponín → domov, ak má podporu. Dysfunkcia PK + troponín → monitorované lôžko; trombolýza len pri zhoršení."
+},
+{
+"h": "Trvanie",
+"d": [],
+"n": "Najmenej 3 mesiace."
+}
+],
+"warn": [
+"Rutinná trombolýza u stabilného pacienta: veľké krvácanie",
+"D-dimér pri vysokej pravdepodobnosti",
+"DOAK v gravidite (použiť LMWH) alebo pri antifosfolipidovom syndróme (použiť warfarín)",
+"Veľké bolusy tekutín pri dilatovanej PK"
+],
+"call": [
+"Dysfunkcia PK plus troponín → tím pre PE",
+"STK < 90 alebo stúpajúci laktát → vysokoriziková PE"
+],
+"out": [
+"Prvá dávka podaná a zapísaný čas",
+"Zapísané sPESI",
+"Funkcia obličiek a trombocyty",
+"Kontrola o 1 týždeň a 3 mesiace"
+],
+"kw": [
+"PE",
+"pleurálna bolesť",
+"dýchavica",
+"D-dimér",
+"HVT"
+],
+"ref": "AHA/ACC 2026 PE, ESC 2019 PE"
+},
+{
+"id": "025",
+"sp": "pneumo",
+"t": "Vysokoriziková pľúcna embólia (šok)",
+"s": "PE so STK < 90, vazopresormi alebo zastavením obehu",
+"sev": "max",
+"k": [
+[
+"100 mg / 2 h",
+"altepláza i.v."
+],
+[
+"50 mg bolus",
+"altepláza pri zastavení obehu"
+],
+[
+"≤ 500 ml",
+"tekutín, nie viac"
+]
+],
+"ask": [
+"Echo pri lôžku: dilatovaná PK, trombus v žilách nôh",
+"CT angiografia, len ak je dosť stabilný",
+"Laktát, ABR, troponín, krvný obraz, koagulácia, krížová skúška",
+"Kontraindikácie trombolýzy"
+],
+"pearl": "Šok + dilatovaná PK + CT nie je možné: liečiť ako PE.",
+"steps": [
+{
+"h": "Kyslík, podľa potreby vysokoprietokový",
+"d": [],
+"n": "Vyhnúť sa intubácii: môže spôsobiť zastavenie obehu."
+},
+{
+"h": "Antikoagulovať",
+"d": [
+"Heparín · 80 IU/kg i.v. bolus"
+],
+"n": "Potom 18 IU/kg/h."
+},
+{
+"h": "Podporiť PK",
+"d": [
+"Noradrenalín · 0,05-0,1 mcg/kg/min i.v.",
+"NaCl 0,9 % · 250 ml i.v., ak je dolná dutá žila úzka"
+],
+"n": "Noradrenalín 8 mg v 250 ml glukózy 5 % (32 mcg/ml). Nízky výdaj trvá: dobutamín 2,5-10 mcg/kg/min."
+},
+{
+"h": "Trombolýza",
+"d": [
+"Altepláza · 10 mg i.v. bolus, potom 90 mg počas 2 h"
+],
+"n": "< 65 kg: max. spolu 1,5 mg/kg. Alternatíva: streptokináza 1,5 milióna IU i.v. počas 2 h (zastaviť heparín). Prerušenie heparínu počas alteplázy: podľa lokálneho protokolu."
+},
+{
+"h": "Zastavenie obehu",
+"d": [
+"Altepláza · 50 mg i.v. bolus"
+],
+"n": "Možno opakovať o 15 min. V KPR pokračovať 60-90 min."
+},
+{
+"h": "Trombolýza kontraindikovaná alebo neúspešná",
+"d": [
+"Katétrová alebo chirurgická embolektómia"
+],
+"n": "ECMO ako premostenie."
+}
+],
+"warn": [
+"Litre tekutín: zhoršia zlyhanie PK",
+"Poslať nestabilného pacienta na CT bez sprievodu",
+"Intubovať bez bežiaceho vazopresora",
+"Odoprieť trombolýzu pri zastavení obehu"
+],
+"call": [
+"Každý prípad → JIS, tím pre PE, intervenčný rádiológ alebo kardiochirurg"
+],
+"out": [
+"TK, laktát a echo po trombolýze",
+"Neurologická kontrola každých 15-30 min",
+"Bez arteriálnych a i.m. vpichov",
+"Heparín znova pri aPTT < 2 × norma"
+],
+"kw": [
+"masívna PE",
+"šok",
+"obštrukčný šok",
+"trombolýza",
+"zlyhanie PK"
+],
+"ref": "AHA/ACC 2026 PE, ESC 2019 PE, ERC 2025"
+},
+{
+"id": "026",
+"sp": "pneumo",
+"t": "Komunitná pneumónia, oddelenie alebo domov",
+"s": "Horúčka, kašeľ, nový infiltrát, bez kritérií závažnosti",
+"sev": "mod",
+"k": [
+[
+"CURB-65 0-1",
+"domov pri SpO₂ ≥ 92 %"
+],
+[
+"CURB-65 ≥ 2",
+"prijať"
+],
+[
+"3-5 dní",
+"pri klinickej stabilite"
+]
+],
+"ask": [
+"RTG hrudníka alebo USG pľúc",
+"SpO₂, dychová frekvencia, stav vedomia",
+"Krvný obraz, urea, kreatinín, elektrolyty, glykémia",
+"Chrípka, COVID-19 v sezóne",
+"Hemokultúry a kultivácia spúta pri riziku MRSA alebo Pseudomonas"
+],
+"pearl": "U starších môže byť jediným príznakom zmätenosť alebo pád.",
+"steps": [
+{
+"h": "Domov, zdravý",
+"d": [
+"Amoxicilín · 1 g p.o. každých 8 h",
+"alebo Doxycyklín · 100 mg p.o. každých 12 h"
+]
+},
+{
+"h": "Domov, s komorbiditami",
+"d": [
+"Amoxicilín/klavulanát · 875/125 mg p.o. každých 12 h",
+"+ Azitromycín · 500 mg p.o. 1. deň, potom 250 mg denne"
+],
+"n": "Azitromycín spolu 5 dní. Alternatíva k obom: levofloxacín 750 mg p.o. denne."
+},
+{
+"h": "Oddelenie",
+"d": [
+"Ceftriaxón · 1-2 g i.v. denne počas 30 min",
+"+ Azitromycín · 500 mg i.v. alebo p.o. denne"
+],
+"n": "Azitromycín i.v. v 250 ml počas 1 h. Ťažká alergia na betalaktámy: levofloxacín 750 mg i.v. denne počas 90 min."
+},
+{
+"h": "Chrípka pozitívna",
+"d": [
+"Oseltamivir · 75 mg p.o. každých 12 h počas 5 dní"
+],
+"n": "Upraviť podľa funkcie obličiek."
+},
+{
+"h": "Podpora",
+"d": [
+"Kyslík na SpO₂ 92-96 %",
+"Paracetamol · 1 g p.o. každých 6-8 h"
+],
+"n": "CHOCHP: 88-92 %. Paracetamol max. 4 g/deň."
+}
+],
+"warn": [
+"Kortikoidy pri neťažkej pneumónii",
+"Makrolid alebo chinolón pri dlhom QT",
+"Chinolón pri možnej TBC",
+"Poslať domov len podľa CURB-65 pri SpO₂ < 92 %"
+],
+"call": [
+"Šok, ventilácia alebo ≥ 3 malé kritériá → ťažká pneumónia, JIS",
+"Výpotok → USG a punkcia"
+],
+"out": [
+"Podaná prvá dávka antibiotika",
+"Zapísané CURB-65 a SpO₂",
+"Toleruje p.o. lieky",
+"Kontrola o 48-72 h"
+],
+"kw": [
+"zápal pľúc",
+"kašeľ",
+"horúčka",
+"infiltrát",
+"spútum"
+],
+"ref": "ATS 2025 CAP, ATS/IDSA 2019 CAP, BTS 2009"
+},
+{
+"id": "027",
+"sp": "pneumo",
+"t": "Ťažká pneumónia",
+"s": "Šok, ventilácia alebo ≥ 3 malé kritériá",
+"sev": "max",
+"k": [
+[
+"1 veľké",
+"alebo ≥ 3 malé kritériá: JIS"
+],
+[
+"< 1 h",
+"antibiotikum pri šoku"
+],
+[
+"200 mg/deň",
+"hydrokortizón"
+]
+],
+"ask": [
+"ABR, laktát, krvný obraz, kreatinín, bilirubín",
+"Hemokultúry x 2, spútum alebo tracheálny aspirát",
+"Antigény legionely a pneumokoka v moči",
+"Chrípka, COVID-19; PCR na MRSA z nosa",
+"USG pľúc: výpotok"
+],
+"pearl": "Malé kritériá: DF ≥ 30, PaO₂/FiO₂ ≤ 250, multilobárna, zmätenosť, vysoká urea, nízke leukocyty, nízke trombocyty, < 36 °C, hypotenzia.",
+"steps": [
+{
+"h": "Oxygenovať",
+"d": [
+"Vysokoprietokový nosový kyslík · 40-60 l/min"
+],
+"n": "SpO₂ 92-96 %. Vyčerpaný: intubovať."
+},
+{
+"h": "Antibiotiká hneď",
+"d": [
+"Ceftriaxón · 2 g i.v. denne počas 30 min",
+"+ Azitromycín · 500 mg i.v. denne počas 1 h"
+],
+"n": "Azitromycín v 250 ml; alebo levofloxacín 750 mg i.v. počas 90 min."
+},
+{
+"h": "Riziko MRSA",
+"d": [
+"Vankomycín · 25-30 mg/kg i.v. raz, max. 3 g",
+"alebo Linezolid · 600 mg i.v. každých 12 h"
+],
+"n": "Vankomycín ≤ 1 g/h, potom 15-20 mg/kg každých 8-12 h podľa hladín."
+},
+{
+"h": "Riziko Pseudomonas: nahradiť ceftriaxón",
+"d": [
+"Piperacilín/tazobaktám · 4,5 g i.v. každých 6 h",
+"alebo Cefepím · 2 g i.v. každých 8 h"
+]
+},
+{
+"h": "Kortikoid, ak to nie je chrípka",
+"d": [
+"Hydrokortizón · 50 mg i.v. každých 6 h"
+],
+"n": "Pri zlepšení 4-7 dní, potom znižovať."
+},
+{
+"h": "Šok",
+"d": [
+"Balansovaný kryštaloid · 30 ml/kg i.v. do 3 h",
+"Noradrenalín · 0,05-0,1 mcg/kg/min i.v."
+],
+"n": "Prehodnotiť po každých 500 ml. 8 mg v 250 ml glukózy 5 % (32 mcg/ml)."
+}
+],
+"warn": [
+"Hodiny na zlyhávajúcom vysokoprietokovom kyslíku",
+"Betalaktám bez pokrytia atypických",
+"Kortikoid pri chrípkovej pneumónii",
+"Prehliadnuť empyém"
+],
+"call": [
+"Akékoľvek veľké alebo ≥ 3 malé kritériá → JIS",
+"PaO₂/FiO₂ < 150 u intubovaného → pronačná poloha"
+],
+"out": [
+"Kultúry, čas antibiotika",
+"Laktát zopakovaný o 2 h",
+"ROX index o 2, 6 a 12 h",
+"Skontrolované renálne dávky"
+],
+"kw": [
+"pneumónia na JIS",
+"respiračné zlyhanie",
+"septický šok",
+"Legionella"
+],
+"ref": "ATS/IDSA 2019, ERS/ESICM/ESCMID/ALAT 2023, ATS 2025"
+},
+{
+"id": "028",
+"sp": "pneumo",
+"t": "Akútne respiračné zlyhanie: kyslík, vysoký prietok alebo NIV",
+"s": "SpO₂ < 90 % alebo stúpajúce CO₂: vybrať spôsob",
+"sev": "max",
+"k": [
+[
+"92-96%",
+"bežná cieľová SpO₂"
+],
+[
+"88-92%",
+"pri riziku retencie CO₂"
+],
+[
+"ROX ≥ 4,88",
+"vysoký prietok pravdepodobne uspeje"
+]
+],
+"ask": [
+"ABR: hypoxemické alebo hyperkapnické?",
+"USG pľúc alebo RTG hrudníka",
+"EKG, BNP, krvný obraz, kreatinín",
+"Východiskový stav a limity liečby"
+],
+"pearl": "ROX = (SpO₂/FiO₂) ÷ dychová frekvencia. Pod 2,85 o 2 h, 3,47 o 6 h alebo 3,85 o 12 h: zlyháva.",
+"steps": [
+{
+"h": "Začať",
+"d": [
+"Nosové okuliare · 1-6 l/min",
+"Maska s rezervoárom · 15 l/min pri SpO₂ < 85 %"
+],
+"n": "Potom znižovať na cieľ."
+},
+{
+"h": "Hyperkapnické, pH ≤ 7,35: NIV",
+"d": [
+"BiPAP · IPAP 10-12 / EPAP 4-5 cmH₂O"
+],
+"n": "CHOCHP, hypoventilácia pri obezite. IPAP do 15-20 (pri obezite vyššie)."
+},
+{
+"h": "Pľúcny edém",
+"d": [
+"CPAP · 5-10 cmH₂O",
+"alebo BiPAP · 10-15 / 5 cmH₂O"
+]
+},
+{
+"h": "Hypoxemické: pneumónia, ARDS",
+"d": [
+"Vysokoprietokový nosový kyslík · 40-60 l/min, 37 °C"
+],
+"n": "Začať FiO₂ 0,6-1,0, znižovať na cieľ."
+},
+{
+"h": "Prehodnotiť o 1 h",
+"d": [],
+"n": "Frekvencia, námaha, pH, komfort. Zlepšuje sa → pokračovať."
+},
+{
+"h": "Nezlepšuje sa: intubovať",
+"d": [],
+"n": "VT 6 ml/kg predikovanej hmotnosti, plateau ≤ 30 cmH₂O."
+}
+],
+"warn": [
+"NIV pri kóme (okrem CO₂ narkózy), vracaní, úraze tváre alebo nedrenovanom pneumotoraxe",
+"Stúpajúce FiO₂ zakrývajúce zhoršenie",
+"SpO₂ 100 % pri CHOCHP",
+"Sedovať pacienta, ktorý bojuje s maskou, bez hľadania príčiny"
+],
+"call": [
+"Vyčerpanie, GCS < 10, šok, pH < 7,25 alebo FiO₂ > 0,6 → JIS"
+],
+"out": [
+"Predpísaná cieľová SpO₂",
+"ABR 1 h po každej zmene",
+"Zapísaný plán B a časový limit",
+"Lieči sa príčina"
+],
+"kw": [
+"hypoxémia",
+"hyperkapnia",
+"CPAP",
+"BiPAP",
+"HFNO",
+"dychová tieseň"
+],
+"ref": "BTS 2017 Oxygen, ERS/ATS 2017 NIV, ERS 2022 HFNC"
+},
+{
+"id": "029",
+"sp": "pneumo",
+"t": "Spontánny pneumotorax",
+"s": "Náhla pleurálna bolesť a dýchavica, stabilný",
+"sev": "high",
+"k": [
+[
+"Príznaky",
+"rozhodujú viac než veľkosť"
+],
+[
+"2,5 l",
+"pri tomto objeme ukončiť aspiráciu"
+],
+[
+"7 dní",
+"nelietať po vymiznutí"
+]
+],
+"ask": [
+"RTG hrudníka postojačky; USG: chýba kĺzanie pleury",
+"CT pri bulách alebo pochybnostiach",
+"SpO₂ a ABR pri ochorení pľúc",
+"Primárny alebo sekundárny? Vek > 50 a fajčiar = liečiť ako sekundárny"
+],
+"pearl": "Veľký, ale bezbolestný, stabilný a primárny možno sledovať: mnohé sa rozvinú bez drénu.",
+"steps": [
+{
+"h": "Nestabilný?",
+"d": [
+"Dekompresia ihlou alebo prstom"
+],
+"n": "Prejsť na tenzný pneumotorax, bez RTG."
+},
+{
+"h": "Kyslík a analgézia",
+"d": [
+"Kyslík na SpO₂ 92-96 %",
+"Paracetamol · 1 g p.o. alebo i.v."
+],
+"n": "CHOCHP: 88-92 %."
+},
+{
+"h": "Primárny, minimálne príznaky",
+"d": [
+"Pozorovať"
+],
+"n": "RTG znova o 4-6 h; stabilný domov, kontrola o 2-4 dni."
+},
+{
+"h": "Primárny, symptomatický",
+"d": [
+"Lidokaín 1 % · do 3 mg/kg lokálne",
+"Aspirácia ihlou · 16-18 G"
+],
+"n": "Alebo ambulantný systém. Bezpečný trojuholník alebo 2. medzirebrie v medioklavikulárnej čiare."
+},
+{
+"h": "Aspirácia zlyhá, sekundárny, obojstranný alebo hemopneumotorax",
+"d": [
+"Hrudný drén · 8-14 Fr"
+],
+"n": "Vodný zámok, spočiatku bez sania. Prijať."
+}
+],
+"warn": [
+"Zameniť bulu za pneumotorax: najprv CT",
+"Zaklemovať bublajúci drén",
+"NIV bez hrudného drénu",
+"Okamžité sanie: reexpanzný edém"
+],
+"call": [
+"Únik vzduchu > 3-5 dní, recidíva, obojstranný alebo hemotorax → hrudný chirurg",
+"Sekundárny → prijať, pneumológ"
+],
+"out": [
+"RTG po výkone",
+"Poučený o návrate pri dýchavici",
+"Bez potápania, ak nebol operovaný",
+"Odporučené prestať fajčiť"
+],
+"kw": [
+"skolabované pľúca",
+"pleurálna bolesť",
+"náhla dýchavica",
+"vysoký fajčiar"
+],
+"ref": "BTS 2023 Pleural Disease, ERS/EACTS/ESTS 2024"
+},
+{
+"id": "030",
+"sp": "pneumo",
+"t": "Tenzný pneumotorax",
+"s": "Šok, chýba dýchanie, naplnené krčné žily",
+"sev": "max",
+"k": [
+[
+"Bez RTG",
+"klinická diagnóza"
+],
+[
+"≥ 8 cm",
+"dĺžka ihly, 14-16 G"
+],
+[
+"4.-5. medzirebrie",
+"tesne pred strednou axilárnou čiarou"
+]
+],
+"ask": [
+"Klinicky: hypotenzia, hypoxia, jednostranne chýba dýchanie",
+"USG, len ak trvá sekundy",
+"Ventilovaný: náhle vysoký tlak v dýchacích cestách",
+"RTG hrudníka až po dekompresii"
+],
+"pearl": "Odchýlenie trachey je neskoré a často chýba. Nečakať naň.",
+"steps": [
+{
+"h": "Vysokoprietokový kyslík",
+"d": [
+"Kyslík · 15 l/min maskou s rezervoárom"
+]
+},
+{
+"h": "Okamžitá dekompresia",
+"d": [
+"Ihla · 14-16 G, ≥ 8 cm"
+],
+"n": "4.-5. medzirebrie tesne pred strednou axilárnou čiarou alebo 2. medzirebrie v medioklavikulárnej čiare. Nad horným okrajom rebra."
+},
+{
+"h": "Ventilovaný, zastavenie obehu alebo ihla zlyhá",
+"d": [
+"Digitálna torakostómia"
+],
+"n": "4.-5. medzirebrie: incízia, tupá preparácia, kontrola prstom."
+},
+{
+"h": "Potom vždy drén",
+"d": [
+"Hrudný drén · 28-32 Fr pri traume",
+"alebo 14 Fr či väčší pri spontánnom"
+],
+"n": "Lidokaín 1 % do 3 mg/kg pri vedomí. Vodný zámok."
+},
+{
+"h": "Bolesť",
+"d": [
+"Fentanyl · 25-50 mcg i.v. pomaly"
+],
+"n": "Po úprave TK."
+}
+],
+"warn": [
+"Čakať na RTG",
+"Krátka bežná kanyla: nedosiahne pleuru",
+"Považovať ihlu za definitívnu liečbu: do pár minút sa zalomí",
+"Ventilácia pozitívnym tlakom pred dekompresiou"
+],
+"call": [
+"Každý prípad → po dekompresii chirurg alebo JIS",
+"Trvalý masívny únik vzduchu → poranenie bronchu, hrudný chirurg"
+],
+"out": [
+"TK a SpO₂ sa do pár minút upravia",
+"Drén kolíše alebo bublá",
+"RTG hrudníka: poloha",
+"Pri zhoršení skontrolovať: zalomený drén?"
+],
+"kw": [
+"šok",
+"chýba dýchanie",
+"dekompresia ihlou",
+"trauma",
+"ventilovaný pacient"
+],
+"ref": "ATLS 10th edition, BTS 2023 Pleural Disease, ERC 2025"
+},
+{
+"id": "031",
+"sp": "pneumo",
+"t": "Hemoptýza",
+"s": "Vykašliavanie krvi: zabíja asfyxia, nie objem",
+"sev": "high",
+"k": [
+[
+"> 200 ml/24 h",
+"alebo akákoľvek tieseň = masívna"
+],
+[
+"Krvácajúca strana",
+"dole"
+],
+[
+"≥ 8.0",
+"veľkosť kanyly pri intubácii"
+]
+],
+"ask": [
+"Krvný obraz, koagulácia, kreatinín, krížová skúška, moč",
+"RTG hrudníka, potom CT angiografia",
+"SpO₂, ABR",
+"Spútum na TBC a kultiváciu",
+"Antikoagulanciá? Zdroj v nose alebo žalúdku?"
+],
+"pearl": "Smrť nastáva asfyxiou: 150 ml zrazenín môže vyplniť dýchacie cesty.",
+"steps": [
+{
+"h": "Chrániť zdravé pľúca",
+"d": [
+"Uložiť na krvácajúcu stranu"
+],
+"n": "Kyslík, odsávanie, dve široké i.v. kanyly. Izolovať pri možnej TBC."
+},
+{
+"h": "Kyselina tranexámová",
+"d": [
+"Kyselina tranexámová nebulizáciou · 500 mg každých 8 h"
+],
+"n": "5 ml 100 mg/ml, neriedená. Najlepšie dôkazy sú pri nemasívnom krvácaní. Alternatíva: 1 g i.v. počas 10 min."
+},
+{
+"h": "Zrušiť antikoaguláciu",
+"d": [
+"Warfarín: vitamín K · 10 mg i.v. počas 20-30 min + 4F-PCC · 25-50 IU/kg i.v."
+],
+"n": "Bez PCC: plazma 15 ml/kg. DOAK a ohrozenie života: špecifické antidotum alebo 4F-PCC 50 IU/kg."
+},
+{
+"h": "Masívna: intubovať",
+"d": [
+"Ketamín · 1 mg/kg i.v.",
+"Rokurónium · 1,2 mg/kg i.v."
+],
+"n": "Kanyla ≥ 8,0 pre bronchoskopiu. Krvácanie vľavo: pravý hlavný bronchus; vpravo: ľavý."
+},
+{
+"h": "Zastaviť krvácanie",
+"d": [
+"Embolizácia bronchiálnych artérií",
+"Bronchoskopia"
+]
+}
+],
+"warn": [
+"Ležať s krvácajúcimi pľúcami hore",
+"Hlboká sedácia alebo tlmenie kašľa bez zaistenia dýchacích ciest",
+"Malá kanyla, ktorú upchá zrazenina",
+"Prepustiť fajčiara so spútom s prímesou krvi bez zobrazenia a kontroly"
+],
+"call": [
+"Masívna alebo dychová tieseň → JIS, intervenčný rádiológ, hrudný chirurg"
+],
+"out": [
+"Zmeraný objem krvácania",
+"Hemoglobín znova o 4-6 h",
+"Zapísaná strana krvácania",
+"Malá: objednané CT a pneumológ"
+],
+"kw": [
+"vykašliavanie krvi",
+"TBC",
+"bronchiektázie",
+"karcinóm pľúc"
+],
+"ref": "Wand 2018 (CHEST, nebulized tranexamic acid); local protocol"
+},
+{
+"id": "032",
+"sp": "pneumo",
+"t": "Pleurálny výpotok a empyém",
+"s": "Nový výpotok: punktovať; infikovaný: drenovať",
+"sev": "high",
+"k": [
+[
+"pH ≤ 7,2",
+"drenovať"
+],
+[
+"Hnis",
+"drenovať, pH netreba"
+],
+[
+"≤ 1,5 l",
+"na jednu drenáž"
+]
+],
+"ask": [
+"USG hrudníka na označenie miesta",
+"Tekutina: pH (striekačka na ABR), proteín, LDH, glukóza, bunky, Gram, kultivácia, cytológia",
+"Proteín a LDH v sére pre Lightove kritériá",
+"Hemokultúry pri horúčke",
+"CT s kontrastom pri septovanom výpotku"
+],
+"pearl": "Obojstranné výpotky, srdcové zlyhávanie, bez horúčky: najprv diuretiká.",
+"steps": [
+{
+"h": "Diagnostická punkcia",
+"d": [
+"Lidokaín 1 % · do 3 mg/kg lokálne",
+"Ihla 21 G, 50 ml"
+],
+"n": "Pod USG, nad horným okrajom rebra."
+},
+{
+"h": "Exsudát + infekcia: antibiotiká",
+"d": [
+"Ceftriaxón · 2 g i.v. denne",
+"+ Metronidazol · 500 mg i.v. každých 8 h"
+],
+"n": "Alternatíva: ampicilín/sulbaktám 3 g i.v. každých 6 h. Bez aminoglykozidov."
+},
+{
+"h": "Nozokomiálny",
+"d": [
+"Piperacilín/tazobaktám · 4,5 g i.v. každých 6 h",
+"+ Vankomycín · 25-30 mg/kg i.v. raz, max. 3 g"
+],
+"n": "Vankomycín ≤ 1 g/h."
+},
+{
+"h": "Hnis, pH ≤ 7,2 alebo glukóza < 60 mg/dl (3,3 mmol/l)",
+"d": [
+"Hrudný drén · 12-14 Fr"
+],
+"n": "Preplachovať fyziologickým roztokom 20-30 ml každých 6 h."
+},
+{
+"h": "Nedrénuje, septický",
+"d": [
+"Altepláza · 10 mg + dornáza alfa · 5 mg intrapleurálne"
+],
+"n": "Každá v 30 ml fyziologického roztoku, zaklemovať na 1 h, dvakrát denne počas 3 dní. Len špecialista."
+}
+],
+"warn": [
+"Liečiť empyém len antibiotikami",
+"Rýchlo odsať > 1,5 l: reexpanzný edém",
+"Vzduch alebo lidokaín v striekačke na pH: falošný výsledok",
+"Punkcia naslepo bez USG"
+],
+"call": [
+"Empyém alebo komplikovaný výpotok → pneumológ",
+"Pretrvávajúca sepsa alebo kolekcia na 5.-7. deň → hrudný chirurg",
+"Náhly krvavý výpotok → hemotorax, chirurg"
+],
+"out": [
+"Potom RTG alebo USG",
+"Zapísaný odpad z drénu",
+"Overené výsledky tekutiny",
+"Tromboprofylaxia"
+],
+"kw": [
+"tekutina na pľúcach",
+"parapneumonický",
+"torakocentéza",
+"skrátený poklop",
+"hnis"
+],
+"ref": "BTS 2023 Pleural Disease"
+},
+{
+"id": "033",
+"sp": "pneumo",
+"t": "Obštrukcia horných dýchacích ciest a dusenie",
+"s": "Nemôže hovoriť, stridor, tichý kašeľ",
+"sev": "max",
+"k": [
+[
+"5 + 5",
+"údery medzi lopatky, stlačenia brucha"
+],
+[
+"Tichý kašeľ",
+"úplná obštrukcia"
+],
+[
+"kanyla 6,0",
+"prístup skalpel-bužia"
+]
+],
+"ask": [
+"Vdýchnutie telesa, alergia, infekcia, popálenie, nádor alebo trauma?",
+"Hovorí? Kašle? Slintá?",
+"SpO₂ (neskorý príznak)",
+"RTG alebo CT krku len u stabilného a so sprievodom"
+],
+"pearl": "Slintanie, sed v predklone a tlmený hlas je epiglotitída: neukladať a hrdlo nevyšetrovať nasilu.",
+"steps": [
+{
+"h": "Dusenie, účinný kašeľ",
+"d": [],
+"n": "Povzbudzovať ku kašľu. Nezasahovať."
+},
+{
+"h": "Neúčinný kašeľ, pri vedomí",
+"d": [
+"5 úderov medzi lopatky, potom 5 stlačení brucha"
+],
+"n": "Opakovať. Gravidné alebo veľmi obézne: stlačenia hrudníka."
+},
+{
+"h": "V bezvedomí",
+"d": [
+"KPR"
+],
+"n": "Pred každým vdychom pozrieť, odstrániť len viditeľné predmety. Laryngoskop + Magillove kliešte."
+},
+{
+"h": "Opuch: alergický, infekčný, popálenie",
+"d": [
+"Adrenalín nebulizáciou · 5 mg",
+"Dexametazón · 10 mg i.v."
+],
+"n": "Adrenalín: 5 ml 1 mg/ml, neriedený. Anafylaxia: najprv 0,5 mg i.m."
+},
+{
+"h": "Epiglotitída",
+"d": [
+"Ceftriaxón · 2 g i.v. počas 30 min"
+],
+"n": "Intubácia pri vedomí, pripravený krk."
+},
+{
+"h": "Nemožno intubovať, nemožno oxygenovať",
+"d": [
+"Skalpelová krikotyrotómia"
+],
+"n": "Čepeľ č. 10, bužia, kanyla 6,0 s manžetou."
+}
+],
+"warn": [
+"Slepé vyberanie prstom: zatlačí predmet hlbšie",
+"Sedovať alebo relaxovať bez pripraveného krku",
+"Opakované pokusy o intubáciu namiesto krikotyrotómie",
+"Prepustiť po stlačeniach brucha bez vyšetrenia"
+],
+"call": [
+"Stridor → anestéziológ a ORL k lôžku, operačná sála",
+"Pretrvávajúci kašeľ alebo piskoty po vdýchnutí telesa → bronchoskopia"
+],
+"out": [
+"SpO₂ a hlas v norme",
+"Pľúca symetrické",
+"Brucho vyšetrené po stlačeniach",
+"Súprava na prístup cez krk pri lôžku"
+],
+"kw": [
+"cudzie teleso",
+"stridor",
+"Heimlich",
+"epiglotitída",
+"krikotyrotómia"
+],
+"ref": "AHA 2025, ERC 2025, DAS 2015"
+},
+{
+"id": "034",
+"sp": "shock",
+"t": "Zastavenie obehu: KF alebo KT bez pulzu",
+"s": "Defibrilovateľný rytmus: zachraňuje defibrilácia",
+"sev": "max",
+"k": [
+[
+"120-200 J",
+"bifázicky (monofázicky 360)"
+],
+[
+"1 mg",
+"adrenalín každých 3-5 min"
+],
+[
+"300 mg",
+"amiodarón, potom 150 mg"
+]
+],
+"ask": [
+"Kontrola rytmu každé 2 min, pauza < 10 s",
+"Kapnografia",
+"K⁺ a glykémia z prvej vzorky",
+"Echo len počas páuz",
+"Pred svedkami? Ako dlho bez KPR?"
+],
+"pearl": "Nabíjať počas stláčania. Každá pauza pred výbojom znižuje prežívanie.",
+"steps": [
+{
+"h": "KPR a výboj",
+"d": [
+"Defibrilácia · 120-200 J bifázicky"
+],
+"n": "Použiť dávku podľa prístroja; ak nie je známa, maximum. Ihneď pokračovať v KPR: 100-120/min, hĺbka 5-6 cm, 30:2 až do intubácie."
+},
+{
+"h": "2 min KPR, výboj 2, i.v./i.o. prístup",
+"d": [
+"Adrenalín · 1 mg i.v."
+],
+"n": "Po výboji 2 (AHA) alebo 3 (ERC). Každých 3-5 min. Preplach 20 ml."
+},
+{
+"h": "Po výboji 3",
+"d": [
+"Amiodarón · 300 mg i.v. bolus",
+"alebo Lidokaín · 1-1,5 mg/kg i.v."
+],
+"n": "Druhá dávka po výboji 5: amiodarón 150 mg alebo lidokaín 0,5-0,75 mg/kg."
+},
+{
+"h": "Torsades",
+"d": [
+"Síran horečnatý · 2 g i.v. bolus"
+]
+},
+{
+"h": "Refraktérna po 3 výbojoch",
+"d": [],
+"n": "Elektródy preložiť predozadne. Zvážiť dvojitý sekvenčný výboj, ECPR."
+},
+{
+"h": "Reverzibilné príčiny",
+"d": [],
+"n": "Najprv koronárna trombóza; potom hypoxia, K⁺, hypotermia, PE, toxíny."
+}
+],
+"warn": [
+"Kontrolovať pulz hneď po výboji",
+"Adrenalín pred prvým výbojom pri KF",
+"Prerušiť stláčanie kvôli intubácii",
+"Hyperventilácia: s kanylou 10 dychov/min"
+],
+"call": [
+"Refraktérna KF → včas ECMO alebo katetrizačná sála",
+"ROSC s eleváciou ST → katetrizačná sála"
+],
+"out": [
+"Zapísané časy výbojov a liekov",
+"ETCO₂ ≥ 10 mmHg, ideálne > 20",
+"Výmena stláčajúceho každé 2 min",
+"Pripravený protokol po ROSC"
+],
+"kw": [
+"fibrilácia komôr",
+"defibrilácia",
+"KPR",
+"resuscitácia",
+"ACLS"
+],
+"ref": "AHA 2025, ERC 2025",
+"ecg": [
+[
+"KF",
+"vf"
+],
+[
+"KT bez pulzu",
+"vt"
+]
+]
+},
+{
+"id": "035",
+"sp": "shock",
+"t": "Zastavenie obehu: asystólia alebo PEA",
+"s": "Nedefibrilovateľný rytmus: nájsť príčinu",
+"sev": "max",
+"k": [
+[
+"1 mg",
+"adrenalín čo najskôr"
+],
+[
+"4 H, 4 T",
+"nájsť príčinu"
+],
+[
+"< 10 mmHg",
+"ETCO₂ o 20 min: zlá prognóza"
+]
+],
+"ask": [
+"Potvrdiť v dvoch zvodoch, zvýšiť zosilnenie, skontrolovať káble",
+"ABR: K⁺, glykémia, hemoglobín, pH",
+"Echo počas páuz: tamponáda, PK, pohyb",
+"ETCO₂",
+"Anamnéza: dialýza, trauma, lieky, trombóza"
+],
+"pearl": "PEA s úzkym QRS svedčí pre mechanickú príčinu (krvácanie, tamponáda, PNO, PE); široký QRS pre K⁺ alebo toxíny.",
+"steps": [
+{
+"h": "KPR",
+"d": [],
+"n": "100-120/min, 5-6 cm, 30:2 alebo po intubácii 10 dychov/min. Rytmus každé 2 min."
+},
+{
+"h": "Adrenalín okamžite",
+"d": [
+"Adrenalín · 1 mg i.v. alebo i.o."
+],
+"n": "Každých 3-5 min. Preplach 20 ml."
+},
+{
+"h": "Hypovolémia, hypoxia",
+"d": [
+"Balansovaný kryštaloid · 1000 ml i.v. rýchlo alebo krv",
+"Kyslík 100 %"
+]
+},
+{
+"h": "Hyperkaliémia",
+"d": [
+"Chlorid vápenatý 10 % · 10 ml i.v. bolus",
+"alebo Kalciumglukonát 10 % · 30 ml i.v. bolus",
+"Hydrogénuhličitan sodný · 50 mEq i.v."
+],
+"n": "Medzi kalciom a hydrogénuhličitanom prepláchnuť. Potom humánny inzulín 10 IU + glukóza 25 g i.v."
+},
+{
+"h": "Tenzný PNO, tamponáda",
+"d": [
+"Digitálna torakostómia",
+"Perikardiocentéza"
+]
+},
+{
+"h": "Trombóza, toxíny",
+"d": [
+"PE: altepláza · 50 mg i.v. bolus"
+],
+"n": "Možno opakovať o 15 min; KPR 60-90 min. Toxíny: antidotum."
+}
+],
+"warn": [
+"Defibrilovať asystóliu",
+"Atropín: už sa neodporúča",
+"Rutinný hydrogénuhličitan alebo kalcium bez dôvodu",
+"Predčasne ukončiť pri hypotermii, predávkovaní alebo PE"
+],
+"call": [
+"Reverzibilná príčina, ktorú neviete liečiť → ihneď špecialista alebo ECMO",
+"Gravidná ≥ 20 týždňov → odsunúť maternicu, cisársky rez do 5 min"
+],
+"out": [
+"Každé H a T skontrolované nahlas",
+"Na ukončení sa dohodol tím",
+"Rodina informovaná",
+"Zapísané časy"
+],
+"kw": [
+"asystólia",
+"PEA",
+"KPR",
+"reverzibilné príčiny",
+"resuscitácia"
+],
+"ref": "AHA 2025, ERC 2025"
+},
+{
+"id": "036",
+"sp": "shock",
+"t": "Po obnovení obehu (ROSC)",
+"s": "Pulz je späť: prvá hodina chráni mozog",
+"sev": "max",
+"k": [
+[
+"MAP ≥ 65",
+"mmHg, STK > 90"
+],
+[
+"32-37,5 °C",
+"a bez horúčky"
+],
+[
+"PaCO₂ 35-45",
+"mmHg"
+]
+],
+"ask": [
+"12-zvodové EKG, ideálne ≥ 8 min po ROSC",
+"ABR, K⁺, glykémia, laktát, troponín",
+"Echo a RTG hrudníka",
+"CT hlavy, pri nejasnej príčine aj od hrudníka po panvu",
+"EEG pri kóme"
+],
+"pearl": "Prognózu neurčovať z prvých hodín: počkať aspoň 72 h po normotermii, bez sedácie.",
+"steps": [
+{
+"h": "Dýchacie cesty a ventilácia",
+"d": [
+"Kyslík 100 %, potom SpO₂ 94-98 %"
+],
+"n": "AHA 2025 pripúšťa 90-98 %. Frekvencia 10/min, upraviť podľa PaCO₂."
+},
+{
+"h": "Krvný tlak",
+"d": [
+"Noradrenalín · 0,05-0,1 mcg/kg/min i.v.",
+"Balansovaný kryštaloid · 250-500 ml i.v."
+],
+"n": "Noradrenalín 8 mg v 250 ml glukózy 5 % (32 mcg/ml)."
+},
+{
+"h": "Koronárna príčina",
+"d": [],
+"n": "Elevácia ST → ihneď koronarografia. Bez nej a stabilný: možno počkať."
+},
+{
+"h": "V kóme: riadiť teplotu",
+"d": [
+"Cieľ 32-37,5 °C"
+],
+"n": "Stály cieľ počas ≥ 36 h. Nepodávať rýchle infúzie studeného fyziologického roztoku."
+},
+{
+"h": "Sedovať, sledovať kŕče",
+"d": [
+"Propofol · 5-50 mcg/kg/min i.v.",
+"Kŕče: levetiracetam · 60 mg/kg i.v. počas 15 min"
+],
+"n": "Levetiracetam max. 4500 mg, v 100 ml. Bez profylaxie."
+},
+{
+"h": "Zastavenie z arytmie",
+"d": [
+"Amiodarón · 1 mg/min i.v. počas 6 h"
+],
+"n": "Len pri recidíve KT/KF; potom 0,5 mg/min."
+}
+],
+"warn": [
+"Hyperventilácia: ischémia mozgu",
+"Držať FiO₂ hodiny na 100 %",
+"Neliečená horúčka",
+"Ukončiť liečbu v prvých hodinách"
+],
+"call": [
+"Každý prípad → JIS",
+"Elevácia ST, šok alebo recidíva KT/KF → katetrizačná sála"
+],
+"out": [
+"Glykémia 70-180 mg/dl (4-10 mmol/l)",
+"Poloha kanyly a ETCO₂",
+"Kontinuálna teplota",
+"Hlava zvýšene 30°"
+],
+"kw": [
+"po zastavení obehu",
+"riadená teplota",
+"kóma",
+"návrat pulzu"
+],
+"ref": "AHA 2025, ERC/ESICM 2025"
+},
+{
+"id": "037",
+"sp": "shock",
+"t": "Anafylaxia",
+"s": "Koža plus dýchacie cesty, dýchanie alebo obeh, prípadne hypotenzia",
+"sev": "max",
+"k": [
+[
+"0,5 mg i.m.",
+"adrenalín, vonkajšia strana stehna"
+],
+[
+"5-15 min",
+"opakovať bez odpovede"
+],
+[
+"Bez kožných prejavov",
+"až v 20 %"
+]
+],
+"ask": [
+"Klinická diagnóza: testy netreba",
+"Monitorovať SpO₂, TK, EKG",
+"Spúšťač: potravina, liek, bodnutie, latex",
+"Tryptáza o 1-2 h (do 4 h), ak je dostupná"
+],
+"pearl": "Umiera sa na neskorý adrenalín, nie na adrenalín.",
+"steps": [
+{
+"h": "Najprv adrenalín",
+"d": [
+"Adrenalín · 0,5 mg i.m., vonkajšia strana stehna"
+],
+"n": "0,5 ml 1 mg/ml. Opakovať každých 5-15 min."
+},
+{
+"h": "Poloha, odstrániť spúšťač",
+"d": [
+"Kyslík · 10-15 l/min"
+],
+"n": "Na chrbte so zdvihnutými nohami; pri dýchavici posediačky; gravidná na ľavom boku."
+},
+{
+"h": "Hypotenzný",
+"d": [
+"NaCl 0,9 % · 1000 ml i.v. rýchlo"
+],
+"n": "Opakovať podľa odpovede."
+},
+{
+"h": "Bronchospazmus alebo stridor",
+"d": [
+"Salbutamol nebulizáciou · 2,5-5 mg",
+"Stridor: adrenalín nebulizáciou · 5 mg"
+],
+"n": "Navyše k i.m. adrenalínu."
+},
+{
+"h": "Bez odpovede po 2 i.m. dávkach",
+"d": [
+"Adrenalín · 0,05-0,1 mcg/kg/min i.v."
+],
+"n": "4 mg v 250 ml glukózy 5 % (16 mcg/ml): 70 kg = 13-26 ml/h. Titrovať. Na betablokátore: glukagón 1-2 mg i.v. počas 5 min, potom 5-15 mcg/min."
+},
+{
+"h": "Až potom",
+"d": [
+"Cetirizín · 10 mg p.o.",
+"Hydrokortizón · 200 mg i.v."
+],
+"n": "Voliteľné. Šok neliečia."
+}
+],
+"warn": [
+"Antihistaminikum alebo kortikoid namiesto adrenalínu",
+"I.v. bolus 1 mg adrenalínu pri zachovanom pulze",
+"Náhle postaviť alebo posadiť pacienta: zastavenie obehu",
+"S.c. alebo do deltového svalu: pomalé vstrebávanie"
+],
+"call": [
+"> 2 dávky adrenalínu, stridor alebo pretrvávajúca hypotenzia → JIS, infúzia, dýchacie cesty"
+],
+"out": [
+"Pozorovaný ≥ 6 h, ≥ 12 h pri ťažkej alebo > 2 dávkach",
+"Predpísané autoinjektory adrenalínu",
+"Zapísaný spúšťač",
+"Odoslaný k alergológovi"
+],
+"kw": [
+"alergická reakcia",
+"žihľavka",
+"angioedém",
+"bodnutie včelou",
+"hypotenzia"
+],
+"ref": "WAO 2020, Resuscitation Council UK 2021, ERC 2025"
+},
+{
+"id": "038",
+"sp": "shock",
+"t": "Šok nejasnej príčiny",
+"s": "Hypotenzia alebo hypoperfúzia, príčina neznáma",
+"sev": "max",
+"k": [
+[
+"MAP ≥ 65",
+"mmHg, prvý cieľ"
+],
+[
+"Laktát > 2",
+"mmol/l alebo studená koža"
+],
+[
+"4 typy",
+"prázdny, pumpa, prekážka, únik"
+]
+],
+"ask": [
+"USG: srdce, dolná dutá žila, pľúca, brucho, aorta",
+"12-zvodové EKG",
+"ABR, laktát, K⁺, glykémia, krvný obraz, kreatinín, troponín, koagulácia",
+"Tehotenský test, krížová skúška, kultivácie"
+],
+"pearl": "Šokový index (frekvencia ÷ STK) ≥ 0,9 odhalí šok, kým TK ešte vyzerá normálne.",
+"steps": [
+{
+"h": "Kyslík, 2 široké i.v. kanyly, monitor",
+"d": [
+"Balansovaný kryštaloid · 250-500 ml i.v. počas 10-15 min"
+],
+"n": "Prehodnotiť po každom boluse. Nie pri vlhkých pľúcach."
+},
+{
+"h": "MAP < 65: nečakať",
+"d": [
+"Noradrenalín · 0,05-0,1 mcg/kg/min i.v."
+],
+"n": "8 mg v 250 ml glukózy 5 % (32 mcg/ml). Na začiatok stačí dobrá periférna žila."
+},
+{
+"h": "Prázdne srdce, plochá dolná dutá žila",
+"d": [],
+"n": "Krvácanie alebo dehydratácia: krv alebo tekutiny; hľadať ektopickú graviditu, aneuryzmu, krvácanie do GIT."
+},
+{
+"h": "Slabá kontraktilita, B línie",
+"d": [
+"Dobutamín · 2,5-5 mcg/kg/min i.v."
+],
+"n": "Kardiogénny: EKG, katetrizačná sála."
+},
+{
+"h": "Plná dolná dutá žila, čisté pľúca",
+"d": [],
+"n": "Obštrukčný: tenzný PNO → dekompresia; tamponáda → drenáž; PE → trombolýza."
+},
+{
+"h": "Teplý, hyperdynamický",
+"d": [
+"Adrenalín · 0,5 mg i.m. pri anafylaxii",
+"Piperacilín/tazobaktám · 4,5 g i.v. pri sepse"
+],
+"n": "Aj adrenálna kríza: hydrokortizón 100 mg i.v."
+}
+],
+"warn": [
+"Litre tekutín pred pohľadom na srdce",
+"Poslať nestabilného pacienta na CT bez plánu",
+"Zabudnúť na graviditu, krvácanie do GIT a adrenálnu krízu",
+"Normálny TK u hypertonika alebo na betablokátore"
+],
+"call": [
+"Potrebný vazopresor alebo laktát ≥ 4 → JIS",
+"Krvácanie, tamponáda alebo STEMI → operácia alebo katetrizačná sála"
+],
+"out": [
+"Zapísaný typ šoku",
+"Laktát o 2 h",
+"Diuréza ≥ 0,5 ml/kg/h",
+"Kapilárny návrat ≤ 3 s"
+],
+"kw": [
+"hypotenzia",
+"RUSH",
+"laktát",
+"hypoperfúzia",
+"studené končatiny"
+],
+"ref": "ESICM 2025 Shock and Hemodynamic Monitoring, SSC 2026"
+},
+{
+"id": "039",
+"sp": "shock",
+"t": "Septický šok: vazopresory",
+"s": "Sepsa s MAP < 65 napriek úvodným tekutinám",
+"sev": "max",
+"k": [
+[
+"MAP 65",
+"60-65 vo veku ≥ 65"
+],
+[
+"30 ml/kg",
+"kryštaloidy v prvých 3 h"
+],
+[
+"0,03 IU/min",
+"vazopresín, fixná dávka"
+]
+],
+"ask": [
+"Laktát hneď a o 2 h",
+"Hemokultúry pred antibiotikom, ak nezdržia",
+"Kreatinín, bilirubín, trombocyty, koagulácia",
+"Echo: funkcia ĽK, dolná dutá žila",
+"Zobrazenie zdroja"
+],
+"pearl": "Noradrenalín začať hneď do periférnej žily: čakanie na centrálny katéter stojí orgány.",
+"steps": [
+{
+"h": "Antibiotikum do 1 h, tekutiny bežia",
+"d": [
+"Balansovaný kryštaloid · 30 ml/kg i.v."
+],
+"n": "Po bolusoch 500 ml, zakaždým prehodnotiť."
+},
+{
+"h": "Prvý",
+"d": [
+"Noradrenalín · 0,05-0,1 mcg/kg/min i.v."
+],
+"n": "8 mg v 250 ml glukózy 5 % (32 mcg/ml): 70 kg = 7-13 ml/h. Zvyšovať každých 2-5 min."
+},
+{
+"h": "Noradrenalín ≥ 0,25 mcg/kg/min: pridať",
+"d": [
+"Vazopresín · 0,03 IU/min i.v."
+],
+"n": "20 IU v 100 ml NaCl 0,9 % (0,2 IU/ml): 9 ml/h. Netitrovať."
+},
+{
+"h": "Rovnaký prah počas ≥ 4 h: kortikoid",
+"d": [
+"Hydrokortizón · 50 mg i.v. každých 6 h"
+]
+},
+{
+"h": "MAP stále < 65",
+"d": [
+"Adrenalín · 0,05-0,5 mcg/kg/min i.v."
+],
+"n": "4 mg v 250 ml glukózy 5 % (16 mcg/ml): 70 kg od 13 ml/h. Zvyšuje laktát."
+},
+{
+"h": "Slabá funkcia ĽK, studená koža",
+"d": [
+"Dobutamín · 2,5-10 mcg/kg/min i.v."
+],
+"n": "250 mg v 250 ml glukózy 5 % (1 mg/ml). Alebo samotný adrenalín."
+}
+],
+"warn": [
+"Dopamín: viac arytmií",
+"Pokračovať v tekutinách bez kontroly odpovede",
+"Vazopresory bez drenáže zdroja",
+"Periférna kanyla na ruke: extravazácia"
+],
+"call": [
+"Každý prípad → JIS",
+"Absces, obštrukcia alebo nekróza → čo najskôr sanácia zdroja"
+],
+"out": [
+"I.v. vstup kontrolovaný každú hodinu",
+"Kapilárny návrat ≤ 3 s",
+"Diuréza ≥ 0,5 ml/kg/h",
+"Arteriálna kanyla a centrálny katéter, keď je to možné"
+],
+"kw": [
+"sepsa",
+"noradrenalín",
+"vazopresín",
+"hypotenzia",
+"laktát"
+],
+"ref": "SSC 2026, SSC 2021"
+},
+{
+"id": "040",
+"sp": "shock",
+"t": "Kardiogénny šok",
+"s": "STK < 90 so zlyhaním pumpy a hypoperfúziou",
+"sev": "max",
+"k": [
+[
+"STK < 90",
+"počas 30 min alebo vazopresor"
+],
+[
+"Katetrizačná sála",
+"pri infarkte ihneď"
+],
+[
+"MAP ≥ 65",
+"mmHg, cieľ"
+]
+],
+"ask": [
+"12-zvodové EKG: STEMI?",
+"Echo: ĽK, PK, chlopne, tamponáda, ruptúra septa",
+"Laktát, ABR, troponín, kreatinín, K⁺",
+"RTG hrudníka alebo USG pľúc"
+],
+"pearl": "Typický je studený a vlhký, ale každý tretí má čisté pľúca: pozrieť kožu a laktát.",
+"steps": [
+{
+"h": "Infarkt: reperfúzia",
+"d": [
+"Aspirín · 162-325 mg rozhrýzť",
+"Heparín · 70-100 IU/kg i.v."
+],
+"n": "Urgentná PCI vinnej tepny bez ohľadu na časový odstup."
+},
+{
+"h": "Bez kongescie",
+"d": [
+"NaCl 0,9 % · 250 ml i.v. počas 10-15 min"
+],
+"n": "Len raz, potom prehodnotiť."
+},
+{
+"h": "MAP < 65",
+"d": [
+"Noradrenalín · 0,05-0,1 mcg/kg/min i.v."
+],
+"n": "8 mg v 250 ml glukózy 5 % (32 mcg/ml)."
+},
+{
+"h": "Nízky výdaj trvá",
+"d": [
+"Dobutamín · 2,5 mcg/kg/min i.v.",
+"alebo Milrinón · 0,125-0,5 mcg/kg/min i.v."
+],
+"n": "Dobutamín 250 mg v 250 ml (1 mg/ml), do 20. Milrinón 20 mg v 100 ml (0,2 mg/ml), bez bolusu; pri zlyhaní obličiek znížiť."
+},
+{
+"h": "Kongescia, po obnovení perfúzie",
+"d": [
+"Furosemid · 40-80 mg i.v."
+],
+"n": "NIV pri vedomí; pri vyčerpaní intubovať."
+},
+{
+"h": "Rytmus",
+"d": [
+"Synchronizovaná kardioverzia alebo stimulácia"
+],
+"n": "Ak šok spôsobuje rýchla FP, KT alebo blokáda."
+}
+],
+"warn": [
+"Betablokátory alebo blokátory kalciových kanálov v šoku",
+"Samotný dobutamín pri STK < 80",
+"Prehliadnuť tamponádu, akútne zlyhanie chlopne alebo ruptúru septa",
+"Úvod plnou dávkou propofolu"
+],
+"call": [
+"Každý prípad → JIS, katetrizačná sála, šokový tím",
+"Stúpajúci laktát alebo potreba druhého lieku → včas centrum mechanickej podpory"
+],
+"out": [
+"Laktát každé 2 h",
+"Diuréza každú hodinu",
+"Zopakované echo",
+"Perfúzia končatín"
+],
+"kw": [
+"zlyhanie pumpy",
+"infarkt",
+"nízky výdaj",
+"studený a vlhký",
+"inotropiká"
+],
+"ref": "ACC/AHA 2025 ACS, ESC 2021 Heart Failure"
+},
+{
+"id": "041",
+"sp": "shock",
+"t": "Hemoragický šok a masívna transfúzia",
+"s": "Krvácanie s hypotenziou alebo šokovým indexom ≥ 1",
+"sev": "max",
+"k": [
+[
+"1:1:1",
+"plazma, trombocyty, erytrocyty"
+],
+[
+"< 3 h",
+"kyselina tranexámová od úrazu"
+],
+[
+"STK 80-90",
+"kým nie je krvácanie pod kontrolou, bez úrazu hlavy"
+]
+],
+"ask": [
+"Krížová skúška, krvný obraz, INR, fibrinogén, TEG alebo ROTEM",
+"ABR, laktát, ionizovaný vápnik, K⁺",
+"FAST, RTG hrudníka a panvy",
+"Tehotenský test",
+"Antikoagulancium alebo antiagregancium?"
+],
+"pearl": "Prvý hemoglobín môže byť normálny: veriť laktátu a šokovému indexu.",
+"steps": [
+{
+"h": "Zastaviť krvácanie",
+"d": [
+"Priamy tlak, turniket, panvový pás"
+],
+"n": "Potom operácia, endoskopia alebo embolizácia."
+},
+{
+"h": "Aktivovať masívnu transfúziu",
+"d": [
+"Erytrocyty 0 · 2-4 jednotky i.v.",
+"Plazma a trombocyty · 1:1:1"
+],
+"n": "Vo fertilnom veku 0 Rh negatívne. Použiť ohrievač. Minimum kryštaloidov."
+},
+{
+"h": "Trauma alebo po pôrode < 3 h",
+"d": [
+"Kyselina tranexámová · 1 g i.v. počas 10 min"
+],
+"n": "V 100 ml fyziologického roztoku. Trauma: potom 1 g počas 8 h. Nie pri krvácaní do GIT."
+},
+{
+"h": "Kalcium ku každým 4 jednotkám",
+"d": [
+"Kalciumglukonát 10 % · 30 ml i.v.",
+"alebo Chlorid vápenatý 10 % · 10 ml i.v."
+],
+"n": "Počas 5-10 min. Ionizovaný Ca²⁺ ≥ 1,1 mmol/l."
+},
+{
+"h": "Fibrinogén < 150 mg/dl (1,5 g/l)",
+"d": [
+"Koncentrát fibrinogénu · 3-4 g i.v.",
+"alebo Kryoprecipitát · 10 jednotiek i.v."
+],
+"n": "Po pôrode: < 200 mg/dl."
+},
+{
+"h": "Na antikoagulanciách",
+"d": [
+"Warfarín: 4F-PCC · 25-50 IU/kg + vitamín K · 10 mg i.v."
+],
+"n": "Bez PCC: plazma 15 ml/kg. DOAK: antidotum alebo PCC 50 IU/kg."
+}
+],
+"warn": [
+"Litre fyziologického roztoku: diluácia, acidóza, hypotermia",
+"Permisívna hypotenzia pri úraze hlavy: udržať STK ≥ 110",
+"CT s nestabilným pacientom",
+"Zabudnúť na kalcium"
+],
+"call": [
+"Pri aktivácii → chirurg, krvná banka, JIS, intervenčný rádiológ"
+],
+"out": [
+"Teplota > 36 °C",
+"Hemoglobín 7-9 g/dl, trombocyty > 50 000",
+"Ca²⁺ a K⁺ každých 30-60 min",
+"Laktát klesá"
+],
+"kw": [
+"krvácanie",
+"trauma",
+"transfúzia krvi",
+"kyselina tranexámová",
+"šokový index"
+],
+"ref": "European Trauma Bleeding Guideline 2023, ATLS 10th edition, WHO 2017 PPH"
+},
+{
+"id": "042",
+"sp": "shock",
+"t": "Hypovolemický šok bez krvácania",
+"s": "Vracanie, hnačka, popáleniny, polyúria, tretí priestor",
+"sev": "high",
+"k": [
+[
+"500-1000 ml",
+"prvý bolus"
+],
+[
+"≥ 0,5 ml/kg/h",
+"cieľová diuréza"
+],
+[
+"100 ml/kg",
+"ťažká dehydratácia, prvé 3 h"
+]
+],
+"ask": [
+"Elektrolyty, kreatinín, urea, glykémia, ketóny",
+"ABR, laktát",
+"Krvný obraz: vysoký hematokrit",
+"EKG: zmeny pri K⁺",
+"USG: kolabovaná dolná dutá žila, bez voľnej tekutiny"
+],
+"pearl": "Zdanlivá dehydratácia s bolesťou brucha môže byť pankreatitída, obštrukcia alebo ketoacidóza: nájsť príčinu.",
+"steps": [
+{
+"h": "Dve široké i.v. kanyly",
+"d": [
+"Balansovaný kryštaloid · 500-1000 ml i.v. počas 15-30 min"
+],
+"n": "Opakovať, kým sa neupraví pulz, TK a kapilárny návrat. Starší, zlyhávanie srdca alebo obličiek: po 250 ml."
+},
+{
+"h": "Hnačka ako pri cholere so šokom",
+"d": [
+"Ringerov laktát · 30 ml/kg i.v. počas 30 min",
+"potom 70 ml/kg počas 2,5 h"
+],
+"n": "Perorálnu rehydratáciu začať, len čo pacient pije."
+},
+{
+"h": "Draslík, keď močí",
+"d": [
+"Chlorid draselný · 10 mEq/h i.v."
+],
+"n": "20 mEq v 500 ml. Nikdy nie ako bolus."
+},
+{
+"h": "Zastaviť straty",
+"d": [
+"Ondansetrón · 4 mg i.v. počas 2-5 min"
+],
+"n": "Skontrolovať QTc. Pri ketoacidóze inzulín."
+},
+{
+"h": "MAP < 65 napriek 30 ml/kg",
+"d": [
+"Noradrenalín · 0,05-0,1 mcg/kg/min i.v."
+],
+"n": "8 mg v 250 ml glukózy 5 %. Znova zvážiť: sepsa, krvácanie, adrenálna kríza (hydrokortizón 100 mg i.v.)."
+}
+],
+"warn": [
+"Glukóza 5 % na resuscitáciu: nezostáva v cievach",
+"Upravovať Na⁺ rýchlejšie než 8-10 mEq/l za 24 h",
+"Draslík pred diurézou alebo výsledkom K⁺",
+"Predpokladať gastroenteritídu u staršieho s bolesťou brucha"
+],
+"call": [
+"Šok po 30 ml/kg, K⁺ < 2,5 alebo > 6 mEq/l, alebo anúria → JIS"
+],
+"out": [
+"Normálny ortostatický TK",
+"Vymočil sa",
+"Elektrolyty znova o 4-6 h",
+"Toleruje tekutiny p.o."
+],
+"kw": [
+"dehydratácia",
+"hnačka",
+"vracanie",
+"suché sliznice",
+"cholera"
+],
+"ref": "WHO Treatment of Diarrhoea 2005, ESICM 2025 Shock"
+},
+{
+"id": "043",
+"sp": "shock",
+"t": "Bleskový úvod do intubácie (RSI)",
+"s": "Urgentné zaistenie dýchacích ciest pri plnom žalúdku",
+"sev": "max",
+"k": [
+[
+"3-5 min",
+"preoxygenácia"
+],
+[
+"1,2 mg/kg",
+"rokurónium"
+],
+[
+"2 pokusy",
+"potom supraglotická pomôcka alebo krk"
+]
+],
+"ask": [
+"Ťažké dýchacie cesty? LEMON, označený krk",
+"TK: resuscitovať pred úvodom",
+"K⁺, dialýza, popáleniny, ochrnutie: bez suxametónia",
+"Odsávačka, bužia, dva laryngoskopy, kapnograf"
+],
+"pearl": "Vazopresor pripravený pred hypnotikom. Šok: polovica hypnotika, plná dávka relaxancia.",
+"steps": [
+{
+"h": "Preoxygenovať, hlava zvýšene 20-30°",
+"d": [
+"Maska s rezervoárom na maximálnom prietoku + nosové okuliare 15 l/min"
+],
+"n": "SpO₂ < 93 %: NIV alebo samorozpínací vak s PEEP."
+},
+{
+"h": "TK nízky alebo hraničný",
+"d": [
+"Noradrenalín · 0,05-0,1 mcg/kg/min i.v.",
+"alebo Fenylefrín · 100 mcg i.v."
+],
+"n": "Fenylefrín 100 mcg/ml, každých 2-5 min."
+},
+{
+"h": "Hypnotikum: vybrať jedno",
+"d": [
+"Ketamín · 1-2 mg/kg i.v.",
+"alebo Etomidát · 0,3 mg/kg i.v.",
+"alebo Propofol · 1,5-2 mg/kg i.v."
+],
+"n": "Šok: ketamín 0,5-1 alebo etomidát 0,15 mg/kg; bez propofolu."
+},
+{
+"h": "Hneď potom: relaxancium",
+"d": [
+"Rokurónium · 1,2 mg/kg i.v.",
+"alebo Suxametónium · 1-1,5 mg/kg i.v."
+],
+"n": "Čakať 60 s. Šok: rokurónium 1,2-1,6 mg/kg."
+},
+{
+"h": "Intubovať, potvrdiť",
+"d": [],
+"n": "Kapnografická krivka. Hĺbka 21 cm ženy, 23 cm muži."
+},
+{
+"h": "Neúspech",
+"d": [
+"Supraglotická pomôcka, potom skalpelová krikotyrotómia"
+],
+"n": "Ak nemožno udržať oxygenáciu."
+}
+],
+"warn": [
+"Suxametónium pri hyperkaliémii, myopatii, malígnej hypertermii alebo pri popáleninách, pomliaždení či denervácii > 24-72 h",
+"Bez krivky = nie je v trachei",
+"Tretí a štvrtý pokus toho istého lekára",
+"Pri vedomí, ale relaxovaný: rokurónium účinkuje dlhšie než ketamín"
+],
+"call": [
+"Predpokladané ťažké dýchacie cesty → anestéziológ pred prvým liekom",
+"Nemožno oxygenovať → krikotyrotómia, nečakať"
+],
+"out": [
+"Kapnografická krivka",
+"TK každé 2 min",
+"Sedácia začatá do 10 min",
+"RTG: kanyla a pľúca"
+],
+"kw": [
+"RSI",
+"dýchacie cesty",
+"intubácia",
+"ketamín",
+"rokurónium"
+],
+"ref": "SCCM 2023 RSI, DAS 2015"
+},
+{
+"id": "044",
+"sp": "shock",
+"t": "Sedácia a nastavenie po intubácii",
+"s": "Kanyla je zavedená: nasledujúcich 30 minút",
+"sev": "high",
+"k": [
+[
+"6-8 ml/kg",
+"predikovanej telesnej hmotnosti"
+],
+[
+"≤ 30 cmH₂O",
+"plateau tlak"
+],
+[
+"Najprv bolesť",
+"potom sedácia"
+]
+],
+"ask": [
+"Kapnografická krivka, kontinuálne",
+"ABR o 20-30 min",
+"RTG hrudníka: koniec 3-5 cm nad karinou",
+"Plateau tlak, auto-PEEP",
+"Manžeta 20-30 cmH₂O"
+],
+"pearl": "Predikovaná hmotnosť (kg) = 50 (muži) alebo 45,5 (ženy) + 0,91 × (výška v cm - 152,4).",
+"steps": [
+{
+"h": "Najprv analgézia",
+"d": [
+"Fentanyl · 50-100 mcg i.v., potom 25-200 mcg/h"
+],
+"n": "1000 mcg v 100 ml NaCl 0,9 % (10 mcg/ml): 2,5-20 ml/h."
+},
+{
+"h": "Sedácia, TK stabilný",
+"d": [
+"Propofol · 5-50 mcg/kg/min i.v."
+],
+"n": "10 mg/ml, pripravený na použitie. 0,3-3 mg/kg/h."
+},
+{
+"h": "Hypotenzia",
+"d": [
+"Ketamín · 0,5-1 mg/kg/h i.v.",
+"alebo Midazolam · 1-2 mg i.v., potom 0,02-0,1 mg/kg/h"
+],
+"n": "Ketamín 500 mg v 250 ml (2 mg/ml). Midazolam 50 mg v 50 ml (1 mg/ml)."
+},
+{
+"h": "Štandardné nastavenie",
+"d": [],
+"n": "VT 6-8 ml/kg, frekvencia 14-18, PEEP 5, FiO₂ 1,0, potom znižovať na SpO₂ 92-96 %."
+},
+{
+"h": "Astma alebo CHOCHP",
+"d": [],
+"n": "Frekvencia 6-10, dlhý výdych, PEEP 0-5."
+},
+{
+"h": "Metabolická acidóza",
+"d": [],
+"n": "Frekvencia 24-30: zachovať predchádzajúcu ventiláciu. ARDS: VT 6 ml/kg, vyšší PEEP."
+}
+],
+"warn": [
+"Relaxovaný bez sedácie",
+"Dychový objem podľa skutočnej hmotnosti pri obezite",
+"Normálna frekvencia pri ťažkej acidóze: zastavenie obehu",
+"Náhla desaturácia: DOPE = dislokácia, obštrukcia, pneumotorax, prístroj"
+],
+"call": [
+"Každý prípad → JIS",
+"Plateau > 30 alebo PaO₂/FiO₂ < 150 → intenzivista, pronačná poloha"
+],
+"out": [
+"Zapísaný cieľ RASS",
+"Hlava zvýšene 30°, žalúdočná sonda",
+"Zapísaná hĺbka kanyly",
+"Zopakovaná ABR"
+],
+"kw": [
+"umelá ventilácia pľúc",
+"ventilátor",
+"sedácia",
+"propofol",
+"fentanyl"
+],
+"ref": "SCCM PADIS 2018, ATS/ESICM/SCCM 2017 ARDS"
+},
+{
+"id": "045",
+"sp": "shock",
+"t": "Procedurálna sedácia",
+"s": "Bolestivý výkon na urgente, spontánne dýchajúci",
+"sev": "mod",
+"k": [
+[
+"2 osoby",
+"výkon + dohľad nad sedáciou"
+],
+[
+"Kapnografia",
+"odhalí apnoe ako prvé"
+],
+[
+"Polovičná dávka",
+"u starších alebo krehkých"
+]
+],
+"ask": [
+"Dýchacie cesty, alergie, posledné jedlo, predchádzajúca anestézia",
+"Trieda ASA, ochorenie srdca a pľúc, spánkové apnoe",
+"Súhlas",
+"Pripravený samorozpínací vak s maskou, odsávačka, antidotá"
+],
+"pearl": "Neodkladať urgentné výkony kvôli lačneniu: zvážiť riziko aspirácie.",
+"steps": [
+{
+"h": "Pripraviť",
+"d": [
+"Kyslík · 2-4 l/min nosovými okuliarmi"
+],
+"n": "EKG, SpO₂, ETCO₂, TK každých 5 min."
+},
+{
+"h": "Bolestivý: zlomenina, luxácia",
+"d": [
+"Ketamín · 1 mg/kg i.v. počas 1-2 min"
+],
+"n": "Opakovať 0,5 mg/kg po 5-10 min. I.m.: 4 mg/kg. Vracanie: ondansetrón 4 mg i.v."
+},
+{
+"h": "Krátky, svalová relaxácia",
+"d": [
+"Fentanyl · 0,5-1 mcg/kg i.v. pomaly",
+"potom Propofol · 0,5-1 mg/kg i.v."
+],
+"n": "Propofol 0,5 mg/kg každé 3 min podľa potreby."
+},
+{
+"h": "Kardioverzia",
+"d": [
+"Etomidát · 0,1-0,15 mg/kg i.v.",
+"alebo Midazolam · 1-2 mg i.v."
+],
+"n": "Midazolam: každé 2-3 min, zvyčajne max. 5 mg; plný účinok nastúpi za 3-5 min."
+},
+{
+"h": "Apnoe",
+"d": [
+"Naloxón · 0,1 mg i.v. každé 2-3 min",
+"Flumazenil · 0,2 mg i.v. počas 15 s"
+],
+"n": "Najprv predsunúť sánku, stimulovať, vak s maskou. Flumazenil každú 1 min, max. 1 mg; nie pri chronickom užívaní benzodiazepínov."
+}
+],
+"warn": [
+"Lekár robiaci výkon zároveň sleduje sedáciu",
+"Pridávať dávky pred vrcholom účinku prvej",
+"Propofol pri hypotenzii",
+"Odísť, keď bolesť skončí: apnoe prichádza po výkone"
+],
+"call": [
+"ASA ≥ III, ťažké dýchacie cesty alebo ťažké spánkové apnoe → anestéziológ",
+"Laryngospazmus neustupujúci po CPAP a predsunutí sánky → ihneď pomoc s dýchacími cestami"
+],
+"out": [
+"Bdelý, východisková reč a vitálne funkcie",
+"SpO₂ na vzduchu ako predtým",
+"Bezpečne chodí, má sprievod",
+"24 h neviesť vozidlo"
+],
+"kw": [
+"analgosedácia",
+"repozícia",
+"kardioverzia",
+"ketamín",
+"propofol"
+],
+"ref": "ACEP 2018 Unscheduled Procedural Sedation, ASA 2018"
+},
+{
+"id": "046",
+"sp": "shock",
+"t": "Angioedém bez urtikárie",
+"s": "Opuch pier, jazyka alebo hrtana, bez svrbenia a pľuzgierov",
+"sev": "max",
+"k": [
+[
+"Bez pľuzgierov",
+"myslieť na bradykinín"
+],
+[
+"ACE inhibítor",
+"najčastejšia lieková príčina"
+],
+[
+"30 mg s.c.",
+"ikatibant pri hereditárnom záchvate"
+]
+],
+"ask": [
+"ACE inhibítor, sakubitril, gliptín, altepláza?",
+"Rodinná anamnéza, predchádzajúce záchvaty, bolesť brucha",
+"Hlas, slintanie, stridor, jazyk: flexibilná laryngoskopia",
+"C4 (nízky pri hereditárnom); pri pochybnosti tryptáza"
+],
+"pearl": "Chýbajúca odpoveď na adrenalín, antihistaminikum a kortikoid sama svedčí pre bradykinín.",
+"steps": [
+{
+"h": "Najprv dýchacie cesty",
+"d": [],
+"n": "Zmena hlasu, slintanie alebo stridor: fibrooptická intubácia pri vedomí, krk pripravený na krikotyrotómiu."
+},
+{
+"h": "Anafylaxia nie je vylúčená",
+"d": [
+"Adrenalín · 0,5 mg i.m. do stehna"
+],
+"n": "0,5 ml 1 mg/ml. Pri pochybnosti nikdy neodoprieť."
+},
+{
+"h": "Hereditárny: vybrať jeden",
+"d": [
+"Koncentrát C1-inhibítora · 20 IU/kg i.v. pomaly",
+"alebo Ikatibant · 30 mg s.c. do brucha"
+],
+"n": "Ikatibant: opakovať každých 6 h, max. 3 dávky/24 h. Gravidita: C1-inhibítor."
+},
+{
+"h": "Ani jeden nie je dostupný",
+"d": [
+"Čerstvo zmrazená plazma · 2 jednotky i.v."
+],
+"n": "Asi 10-15 ml/kg. Zriedka môže opuch zhoršiť: pripravené zaistenie dýchacích ciest."
+},
+{
+"h": "ACE inhibítor",
+"d": [
+"Vysadiť ho natrvalo"
+],
+"n": "Podporná liečba. Ikatibant nepreukázal konzistentný prínos. Slabé dôkazy: kyselina tranexámová 1 g i.v. počas 10 min."
+}
+],
+"warn": [
+"Spoliehať sa na antihistaminiká a kortikoidy: tu neúčinkujú",
+"Poslať domov s opuchom jazyka alebo hrtana",
+"Zameniť za iný ACE inhibítor alebo sakubitril/valsartan",
+"Opakované pokusy o intubáciu naslepo"
+],
+"call": [
+"Jazyk, spodina úst alebo hrtan → anestéziológ, ORL, JIS",
+"Hereditárny → alergológ alebo imunológ"
+],
+"out": [
+"Pozorovať, kým jasne neustupuje, ≥ 6-12 h",
+"ACE inhibítor zapísaný ako alergia",
+"Odoslaný C4",
+"Laryngoskopia zopakovaná pri zmene hlasu"
+],
+"kw": [
+"opuch jazyka",
+"opuch pier",
+"bradykinín",
+"hereditárny angioedém",
+"enalapril"
+],
+"ref": "WAO/EAACI 2021 Hereditary Angioedema"
+}
+]

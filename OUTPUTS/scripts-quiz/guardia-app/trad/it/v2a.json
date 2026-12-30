@@ -1,0 +1,2529 @@
+[
+{
+"id": "047",
+"sp": "electro",
+"t": "Iperkaliemia",
+"s": "Potassio ≥ 6 mEq/L o alterazioni ECG",
+"sev": "high",
+"k": [
+[
+"≥ 6 mEq/L",
+"potassio sierico"
+],
+[
+"Onde T appuntite",
+"primo segno ECG"
+],
+[
+"QRS largo",
+"già urgente"
+]
+],
+"ask": [
+"ECG 12 derivazioni subito, prima del laboratorio",
+"Elettroliti ed EGA",
+"Urea, creatinina, glicemia",
+"Digossina?"
+],
+"pearl": "Il calcio non abbassa il potassio: protegge il cuore per 30-60 min.",
+"steps": [
+{
+"h": "Alterazioni ECG: proteggere il cuore",
+"d": [
+"Calcio gluconato 10% · 10-30 ml EV"
+],
+"n": "10 ml in 5-10 min, ripetere se le alterazioni ECG persistono, o 30 ml in 10 min (UKKA). In digossina: in 20-30 min."
+},
+{
+"h": "Spostare il K⁺ nelle cellule",
+"d": [
+"Insulina rapida · 10 UI EV",
+"Glucosio · 25 g EV (50 ml al 50% o 250 ml al 10%)",
+"Salbutamolo per aerosol · 10-20 mg"
+],
+"n": "Insulina con glucosio in 15-30 min. Salbutamolo 10 mg se coronaropatia."
+},
+{
+"h": "Glicemia iniziale < 126 mg/dL (7 mmol/L)?",
+"d": [
+"Glucosata 10% · 50 ml/h EV per 5 h"
+],
+"n": "Dopo insulina-glucosio."
+},
+{
+"h": "Acidosi metabolica con pH < 7,2?",
+"d": [
+"Sodio bicarbonato · 50 mEq EV"
+],
+"n": "50 ml all'8,4% in 5-10 min. Non di routine."
+},
+{
+"h": "Eliminare il K⁺",
+"d": [
+"Furosemide · 40-80 mg EV lento",
+"Sodio zirconio ciclosilicato · 10 g per os ogni 8 h"
+],
+"n": "Furosemide solo se diuresi conservata. Chelante: fino a 72 h."
+}
+],
+"warn": [
+"Calcio e bicarbonato nella stessa via: precipitano",
+"Insulina senza glicemia oraria: ipoglicemia tardiva, peggiore nell'insufficienza renale",
+"Fidarsi di un ECG normale"
+],
+"call": [
+"ECG che non si normalizza, anuria, K⁺ ≥ 6,5 nonostante la terapia o dializzato → rianimazione e nefrologo"
+],
+"out": [
+"Ripetere l'ECG",
+"K⁺ a 1, 2, 4 e 6 h",
+"Glicemia oraria per 6 h",
+"ACE-inibitore, spironolattone, supplementi di K⁺ sospesi"
+],
+"kw": [
+"potassio alto",
+"debolezza",
+"T appuntite",
+"dialisi",
+"insufficienza renale"
+],
+"ref": "UKKA 2023, ERC 2021",
+"ecg": [
+[
+"T appuntite",
+"peakedT"
+],
+[
+"QRS largo",
+"wideQRS"
+]
+]
+},
+{
+"id": "048",
+"sp": "electro",
+"t": "Ipokaliemia",
+"s": "K⁺ < 3,5 mEq/L; grave se < 2,5 o alterazioni ECG",
+"sev": "high",
+"k": [
+[
+"< 2,5 mEq/L",
+"grave"
+],
+[
+"Onde U, QT lungo",
+"segni ECG"
+],
+[
+"Mg²⁺ basso",
+"compagno abituale"
+]
+],
+"ask": [
+"ECG 12 derivazioni",
+"Elettroliti con magnesio",
+"Creatinina ed EGA",
+"Diuretici, vomito, diarrea, insulina, beta-agonisti?"
+],
+"pearl": "Se il potassio non sale, il magnesio è basso: reintegrare entrambi.",
+"steps": [
+{
+"h": "Lieve, senza alterazioni ECG (3,0-3,4)",
+"d": [
+"Potassio cloruro · 20-40 mEq per os, 2-3 volte al giorno"
+],
+"n": "Con il cibo."
+},
+{
+"h": "< 3,0, alterazioni ECG o non riesce a deglutire",
+"d": [
+"Potassio cloruro · 40 mEq in 1 L di NaCl 0,9% EV"
+],
+"n": "A 250 ml/h = 10 mEq/h. Sicuro in via periferica."
+},
+{
+"h": "< 2,5 con aritmia o paralisi",
+"d": [
+"Potassio cloruro · fino a 20 mEq/h EV"
+],
+"n": "Con pompa infusionale, meglio via centrale, ECG continuo."
+},
+{
+"h": "Magnesio basso, QT lungo o refrattaria",
+"d": [
+"Magnesio solfato · 2 g EV"
+],
+"n": "In 100 ml di NaCl 0,9% in 30-60 min. Torsione di punta: in 10 min."
+},
+{
+"h": "Arresto o arresto imminente",
+"d": [
+"Potassio cloruro · 20 mEq EV in 10 min",
+"Poi 10 mEq EV in 5-10 min"
+],
+"n": "Diluito, via centrale, team di rianimazione presente."
+}
+],
+"warn": [
+"Potassio non diluito in bolo EV: uccide",
+"Diluire in glucosata: l'insulina rilasciata abbassa ancora il K⁺",
+"Dosi piene nell'insufficienza renale: dimezzare e ricontrollare presto"
+],
+"call": [
+"K⁺ < 2,5, aritmia, debolezza respiratoria o necessità di > 10 mEq/h → letto monitorato o rianimazione"
+],
+"out": [
+"K⁺ ogni 2-4 h durante il reintegro EV",
+"Ripetere l'ECG",
+"Mg²⁺ corretto",
+"Causa identificata e farmaco sospeso"
+],
+"kw": [
+"potassio basso",
+"debolezza",
+"crampi",
+"onda U",
+"diuretici",
+"paralisi"
+],
+"ref": "ERC 2021, AHA 2020",
+"ecg": [
+[
+"Rischio torsione di punta",
+"torsades"
+]
+]
+},
+{
+"id": "049",
+"sp": "electro",
+"t": "Iponatriemia grave sintomatica",
+"s": "Sodio basso con convulsioni, coma, vomito o distress respiratorio",
+"sev": "max",
+"k": [
+[
+"Convulsioni o coma",
+"trattare prima della causa"
+],
+[
+"+5 mEq/L",
+"aumento che risolve l'edema"
+],
+[
+"≤ 10 mEq/L",
+"massimo nelle prime 24 h"
+]
+],
+"ask": [
+"Sodio, potassio, glicemia",
+"Osmolalità sierica, osmolalità urinaria e sodio urinario",
+"Creatinina, EGA",
+"TC cranio se segni focali, trauma o nessun miglioramento"
+],
+"pearl": "Sono i sintomi, non il numero, a decidere la salina ipertonica.",
+"steps": [
+{
+"h": "Vie aeree sicure, ossigeno, monitor",
+"d": []
+},
+{
+"h": "Salina ipertonica subito",
+"d": [
+"NaCl 3% · 150 ml EV in 20 min"
+],
+"n": "Accettabile la via periferica. Senza sacca al 3%: togliere 55 ml da 500 ml di NaCl 0,9% e aggiungere 55 ml di NaCl 20%."
+},
+{
+"h": "Controllare il Na⁺ a 20 min; ancora sintomatico?",
+"d": [
+"NaCl 3% · ripetere 150 ml in 20 min"
+],
+"n": "Fino a risoluzione dei sintomi o aumento del Na⁺ di 5 mEq/L; di solito massimo 3 boli."
+},
+{
+"h": "Migliorato: fermare l'ipertonica",
+"d": [
+"NaCl 0,9% · volume minimo per tenere aperta la via"
+],
+"n": "Poi iniziare la terapia della causa."
+},
+{
+"h": "Sale troppo in fretta (> 10 in 24 h)",
+"d": [
+"Glucosata 5% · 10 ml/kg EV in 1 h",
+"Desmopressina · 2 mcg EV"
+],
+"n": "Con parere esperto. Desmopressina al massimo ogni 8 h."
+}
+],
+"warn": [
+"Correggere fino al normale: demielinizzazione osmotica, irreversibile",
+"Alcolismo, malnutrizione, epatopatia, K⁺ basso o Na⁺ ≤ 105: limite di 8 mEq/L in 24 h",
+"NaCl 0,9% nella SIADH: il sodio può scendere ancora",
+"Anche il reintegro di potassio alza il sodio"
+],
+"call": [
+"Tutti → rianimazione",
+"Coma persistente dopo +5 mEq/L → TC cranio, altra causa"
+],
+"out": [
+"Na⁺ a 1, 6, 12 e 24 h",
+"Diuresi oraria: > 100 ml/h avvisa di ipercorrezione",
+"Limite delle 24 h scritto in cartella"
+],
+"kw": [
+"sodio basso",
+"convulsioni",
+"confusione",
+"maratona",
+"ecstasy",
+"SIADH"
+],
+"ref": "ESE/ESICM/ERA-EDTA 2014"
+},
+{
+"id": "050",
+"sp": "electro",
+"t": "Iponatriemia senza sintomi gravi",
+"s": "Na⁺ < 135 mEq/L senza convulsioni, coma o vomito",
+"sev": "mod",
+"k": [
+[
+"< 135 mEq/L",
+"definizione"
+],
+[
+"Volemia",
+"guida la terapia"
+],
+[
+"≤ 10 mEq/L",
+"massimo nelle prime 24 h"
+]
+],
+"ask": [
+"Glicemia: aggiungere 2,4 mEq/L ogni 100 mg/dL (5,5 mmol/L) sopra il normale",
+"Osmolalità sierica",
+"Osmolalità urinaria e sodio urinario",
+"Potassio, creatinina, TSH, cortisolo mattutino",
+"Tiazidico, SSRI, carbamazepina?"
+],
+"pearl": "Na⁺ urinario ≤ 30 mEq/L suggerisce basso volume efficace; > 30 con euvolemia e senza diuretico suggerisce SIADH.",
+"steps": [
+{
+"h": "Sospendere il farmaco responsabile e i fluidi ipotonici",
+"d": []
+},
+{
+"h": "Paziente disidratato",
+"d": [
+"NaCl 0,9% · 0,5-1 ml/kg/h EV"
+],
+"n": "Ipotensione: priorità ai boli da 500 ml."
+},
+{
+"h": "Euvolemico (SIADH)",
+"d": [
+"Restrizione idrica · < 1 L/die",
+"Urea · 0,25-0,5 g/kg/die per os"
+],
+"n": "L'urea è seconda linea, se disponibile."
+},
+{
+"h": "Edemi: scompenso cardiaco, cirrosi",
+"d": [
+"Restrizione idrica · < 1 L/die",
+"Furosemide · 40 mg EV"
+],
+"n": "Furosemide se sovraccarico."
+},
+{
+"h": "Sospetta insufficienza surrenalica",
+"d": [
+"Idrocortisone · 100 mg EV"
+],
+"n": "Prima prelevare il cortisolo se non causa ritardi."
+},
+{
+"h": "Confusione nuova o nausea marcata",
+"d": [
+"NaCl 3% · 150 ml EV in 20 min, una volta"
+],
+"n": "Poi ricontrollare il Na⁺."
+}
+],
+"warn": [
+"Fisiologica nel disidratato: ripristinato il volume, la diuresi acquosa ipercorregge",
+"Il limite è 8 mEq/L in 24 h in alcolismo, malnutrizione, epatopatia o K⁺ basso",
+"Riprendere il tiazidico alla dimissione",
+"Etichettare SIADH senza controllare cortisolo e tiroide"
+],
+"call": [
+"Na⁺ < 125, sintomi nuovi o causa non chiara → ricovero",
+"Convulsioni, coma, vomito → protocollo grave e rianimazione"
+],
+"out": [
+"Na⁺ ogni 6 h il giorno 1 se trattato",
+"Diuresi",
+"Farmaco responsabile sospeso",
+"Data del Na⁺ di controllo fissata se dimesso"
+],
+"kw": [
+"sodio basso",
+"SIADH",
+"tiazidico",
+"cadute nell'anziano",
+"confusione"
+],
+"ref": "ESE/ESICM/ERA-EDTA 2014"
+},
+{
+"id": "051",
+"sp": "electro",
+"t": "Ipernatriemia",
+"s": "Na⁺ > 145 mEq/L; grave se > 160 o stato mentale alterato",
+"sev": "high",
+"k": [
+[
+"> 145 mEq/L",
+"definizione"
+],
+[
+"Deficit di acqua",
+"quasi sempre la causa"
+],
+[
+"≤ 10 mEq/L",
+"calo in 24 h se cronica"
+]
+],
+"ask": [
+"Sodio, potassio, glicemia, calcio",
+"Creatinina e urea",
+"Osmolalità urinaria e diuresi",
+"Esordio: meno o più di 48 h?"
+],
+"pearl": "Deficit di acqua in litri = 0,6 × kg × (Na⁺/140 − 1). Usare 0,5 nelle donne e negli uomini anziani.",
+"steps": [
+{
+"h": "Prima lo shock",
+"d": [
+"NaCl 0,9% o cristalloide bilanciato · 500 ml EV in 15 min"
+],
+"n": "Ripetere fino a ripristinare la perfusione."
+},
+{
+"h": "Calcolare il deficit di acqua",
+"d": [],
+"n": "Uomo di 70 kg, Na⁺ 160: 0,6 × 70 × 0,14 = 6 L."
+},
+{
+"h": "Reintegrare l'acqua, meglio per via enterale",
+"d": [
+"Acqua per bocca o sondino · 200-300 ml ogni 4 h",
+"Glucosata 5% · 100-150 ml/h EV"
+],
+"n": "Puntare a ridurre il Na⁺ di 0,4 mEq/L/h. Aggiungere le perdite in corso e regolare a ogni Na⁺."
+},
+{
+"h": "Acuta (< 48 h, carico di sale)",
+"d": [
+"Glucosata 5% EV · più rapida"
+],
+"n": "Fino a 1-2 mEq/L/h, in rianimazione."
+},
+{
+"h": "Poliuria con urine diluite: diabete insipido",
+"d": [
+"Desmopressina · 1-2 mcg EV o SC ogni 12 h"
+],
+"n": "Reintegrare le perdite urinarie con acqua. Controllare spesso il Na⁺."
+}
+],
+"warn": [
+"Correzione rapida dell'ipernatriemia cronica: edema cerebrale e convulsioni",
+"Glucosata 5% rapida: iperglicemia e più perdita di acqua",
+"NaCl 0,9% come unico fluido una volta risolto lo shock"
+],
+"call": [
+"Na⁺ > 160, coma, convulsioni o diabete insipido → rianimazione"
+],
+"out": [
+"Na⁺ ogni 4-6 h",
+"Glicemia ogni 4-6 h",
+"Bilancio idrico",
+"Accesso all'acqua garantito alla dimissione"
+],
+"kw": [
+"sodio alto",
+"disidratazione",
+"anziano",
+"sete",
+"diabete insipido",
+"casa di riposo"
+],
+"ref": "NICE CG174, Adrogué-Madias 2000"
+},
+{
+"id": "052",
+"sp": "electro",
+"t": "Ipocalcemia",
+"s": "Calcio ionizzato basso con tetania, convulsioni o QT lungo",
+"sev": "high",
+"k": [
+[
+"< 7,6 mg/dL",
+"grave (1,9 mmol/L)"
+],
+[
+"QT lungo",
+"segno ECG"
+],
+[
+"Tetania, stridore",
+"trattare subito"
+]
+],
+"ask": [
+"ECG 12 derivazioni",
+"Calcio ionizzato, o calcio totale con albumina",
+"Magnesio, fosfato, potassio",
+"Creatinina, PTH, vitamina D",
+"Chirurgia recente di tiroide o paratiroidi?"
+],
+"pearl": "Ca corretto (mg/dL) = totale + 0,8 × (4 − albumina in g/dL). Meglio il calcio ionizzato.",
+"steps": [
+{
+"h": "Sintomi, QT lungo o grave",
+"d": [
+"Calcio gluconato 10% · 10-20 ml EV"
+],
+"n": "In 50-100 ml di glucosata 5% in 10 min con monitoraggio ECG. Ripetere finché cessano i sintomi."
+},
+{
+"h": "Poi infusione continua",
+"d": [
+"Calcio gluconato 10% · 100 ml in 1 L di NaCl 0,9% o glucosata 5%"
+],
+"n": "A 50-100 ml/h, titolando sul calcio."
+},
+{
+"h": "Magnesio basso",
+"d": [
+"Magnesio solfato · 2 g EV"
+],
+"n": "In 100 ml di NaCl 0,9% in 15-30 min. Più lento e meno se insufficienza renale."
+},
+{
+"h": "Lieve, senza sintomi",
+"d": [
+"Calcio carbonato · 1-2 g di calcio elementare/die per os, in dosi divise",
+"Calcitriolo · 0,25-0,5 mcg per os ogni 12 h"
+],
+"n": "Calcitriolo se ipoparatiroidismo o insufficienza renale."
+}
+],
+"warn": [
+"Mescolare calcio con bicarbonato o fosfato: precipita",
+"Bolo rapido: bradicardia e arresto, soprattutto con digossina",
+"Ignorare il magnesio: il calcio non salirà",
+"Calcio cloruro in una vena piccola: necrosi; ha 3 volte più calcio per ml"
+],
+"call": [
+"Convulsioni, laringospasmo, aritmia o necessità di infusione → letto monitorato o rianimazione",
+"Dopo chirurgia del collo → chirurgo ed endocrinologo",
+"Dializzato → nefrologo prima di un'infusione abbondante"
+],
+"out": [
+"Ca²⁺ a 1 h, poi ogni 4-6 h",
+"QT normalizzato",
+"Mg²⁺ corretto",
+"Calcio orale iniziato prima di fermare l'infusione"
+],
+"kw": [
+"calcio basso",
+"tetania",
+"crampi",
+"formicolio",
+"Trousseau",
+"tiroidectomia"
+],
+"ref": "Society for Endocrinology 2016"
+},
+{
+"id": "053",
+"sp": "electro",
+"t": "Ipercalcemia",
+"s": "Calcio ≥ 14 mg/dL o sintomatica a qualsiasi valore",
+"sev": "high",
+"k": [
+[
+"≥ 14 mg/dL",
+"grave (3,5 mmol/L)"
+],
+[
+"QT corto",
+"segno ECG"
+],
+[
+"Tumore o PTH",
+"9 casi su 10"
+]
+],
+"ask": [
+"ECG 12 derivazioni",
+"Calcio con albumina, o calcio ionizzato",
+"Creatinina, potassio, magnesio, fosfato",
+"PTH prima della terapia",
+"Vitamina D, litio, tiazidici?"
+],
+"pearl": "Arrivano tutti disidratati: i fluidi sono il primo farmaco. Il bifosfonato impiega 2-4 giorni, quindi iniziarlo presto.",
+"steps": [
+{
+"h": "Reidratare",
+"d": [
+"NaCl 0,9% · 1 L EV in 1-2 h",
+"Poi 200 ml/h"
+],
+"n": "4-6 L nelle prime 24 h; meno se scompenso cardiaco o insufficienza renale."
+},
+{
+"h": "Grave o sintomatica: ponte rapido",
+"d": [
+"Calcitonina · 4 UI/kg SC o IM ogni 12 h"
+],
+"n": "Agisce in 4-6 h, smette di funzionare dopo 48 h."
+},
+{
+"h": "Dopo la reidratazione",
+"d": [
+"Acido zoledronico · 4 mg EV"
+],
+"n": "In 100 ml di NaCl 0,9% in almeno 15 min. Alternativa: pamidronato 60-90 mg in 500 ml in 4 h."
+},
+{
+"h": "ClCr < 35 ml/min o tumore refrattario",
+"d": [
+"Denosumab · 120 mg SC"
+],
+"n": "Decisione dello specialista. Rischio di ipocalcemia prolungata: controllare la vitamina D."
+},
+{
+"h": "Linfoma, sarcoidosi, eccesso di vitamina D",
+"d": [
+"Prednisone · 40 mg per os al giorno"
+],
+"n": "Discuterne prima se il linfoma non è ancora stato biopsiato."
+}
+],
+"warn": [
+"Furosemide di routine: peggiora la disidratazione; solo se sovraccarico",
+"Acido zoledronico prima dei fluidi: insufficienza renale",
+"Digossina: l'ipercalcemia ne aumenta la tossicità"
+],
+"call": [
+"Ca ≥ 14 mg/dL, coma, aritmia → rianimazione",
+"Ca > 18 mg/dL, anuria o scompenso cardiaco → nefrologo per dialisi"
+],
+"out": [
+"Ca²⁺ e creatinina ogni 6-12 h",
+"Diuresi > 100 ml/h",
+"K⁺ e Mg²⁺ reintegrati",
+"Accertamenti per tumore e PTH richiesti"
+],
+"kw": [
+"calcio alto",
+"confusione",
+"stipsi",
+"poliuria",
+"tumore",
+"mieloma"
+],
+"ref": "Society for Endocrinology 2016, Endocrine Society 2023"
+},
+{
+"id": "054",
+"sp": "electro",
+"t": "Ipomagnesiemia",
+"s": "Mg²⁺ < 1,7 mg/dL; grave se < 1,2 o sintomatica",
+"sev": "high",
+"k": [
+[
+"< 1,2 mg/dL",
+"grave (0,5 mmol/L)"
+],
+[
+"Torsione",
+"rischio più temuto"
+],
+[
+"K⁺ e Ca²⁺ bassi",
+"sospettare il magnesio"
+]
+],
+"ask": [
+"ECG 12 derivazioni",
+"Magnesio, potassio, calcio, fosfato",
+"Creatinina prima di ripetere le dosi",
+"Alcol, IPP, diuretici, diarrea, cisplatino?"
+],
+"pearl": "Il magnesio sierico può essere normale con depositi vuoti: trattare se K⁺ o Ca²⁺ sono refrattari.",
+"steps": [
+{
+"h": "Torsione",
+"d": [
+"Magnesio solfato · 2 g EV in 10 min"
+],
+"n": "4 ml al 50% in 100 ml di NaCl 0,9%. Senza polso: defibrillare e dare 2 g in bolo."
+},
+{
+"h": "Convulsioni o sintomi gravi",
+"d": [
+"Magnesio solfato · 2 g EV in 15 min"
+],
+"n": "Diluito in 100 ml."
+},
+{
+"h": "Poi ripristinare i depositi",
+"d": [
+"Magnesio solfato · 4-6 g EV in 24 h"
+],
+"n": "In 500-1000 ml di NaCl 0,9% o glucosata 5%. Dimezzare se ClCr < 30."
+},
+{
+"h": "Lieve, senza sintomi",
+"d": [
+"Magnesio ossido · 400 mg per os, 1-2 volte al giorno"
+],
+"n": "La diarrea limita la dose."
+},
+{
+"h": "Correggere K⁺ e Ca²⁺",
+"d": [],
+"n": "In parallelo; senza magnesio non saliranno."
+}
+],
+"warn": [
+"Bolo rapido in un paziente con polso: ipotensione e bradicardia",
+"Dosi piene nell'insufficienza renale: arresto respiratorio",
+"Confondere grammi, ml e mEq: 1 g = 8 mEq = 2 ml al 50%",
+"Antidoto non pronto: calcio gluconato 10% 10-20 ml EV in 5-10 min"
+],
+"call": [
+"Aritmia, convulsioni o Mg²⁺ < 1,2 mg/dL → letto monitorato",
+"ClCr < 30 → nefrologo"
+],
+"out": [
+"Riflessi rotulei presenti",
+"Frequenza respiratoria > 12",
+"Mg²⁺ 6-12 h dopo la dose",
+"IPP o diuretico rivisti"
+],
+"kw": [
+"magnesio basso",
+"torsione di punta",
+"alcol",
+"tremore",
+"QT lungo",
+"IPP"
+],
+"ref": "AHA 2020, ERC 2021",
+"ecg": [
+[
+"Torsione",
+"torsades"
+]
+]
+},
+{
+"id": "055",
+"sp": "electro",
+"t": "Ipofosfatemia",
+"s": "Fosfato < 2,5 mg/dL; grave se < 1 mg/dL",
+"sev": "mod",
+"k": [
+[
+"< 1 mg/dL",
+"grave (0,32 mmol/L)"
+],
+[
+"Respiro debole",
+"svezzamento fallito, affaticamento"
+],
+[
+"Refeeding, chetoacidosi",
+"contesti classici"
+]
+],
+"ask": [
+"Fosfato, calcio, magnesio",
+"Potassio: decide quale sale",
+"Creatinina e CK",
+"Alcol, malnutrizione, refeeding, insulina?"
+],
+"pearl": "Refeeding: il fosfato scende nelle prime 72 h di nutrizione. Dare la tiamina prima delle calorie.",
+"steps": [
+{
+"h": "A rischio di refeeding",
+"d": [
+"Tiamina · 200-300 mg EV al giorno"
+],
+"n": "Prima dose prima di glucosio o nutrizione. Iniziare la nutrizione a ≤ 10 kcal/kg/die."
+},
+{
+"h": "Lieve o moderata, deglutisce",
+"d": [
+"Fosfato orale · 500 mg di fosforo elementare, 2-3 volte al giorno"
+],
+"n": "500 mg = 16 mmol. Può causare diarrea."
+},
+{
+"h": "< 1 mg/dL o sintomatica",
+"d": [
+"Fosfato di potassio o di sodio · 0,25-0,5 mmol/kg EV (massimo 45 mmol)"
+],
+"n": "In 8-12 h, ≤ 7 mmol/h. In NaCl 0,9% o glucosata 5%, ≤ 30 mmol per 500 ml. Prima correggere il Ca²⁺ basso. Sale di sodio se K⁺ ≥ 4."
+},
+{
+"h": "Ricontrollare e ripetere",
+"d": [],
+"n": "Fosfato 2-4 h dopo la fine. Passare alla via orale quando > 2 mg/dL (0,65 mmol/L)."
+}
+],
+"warn": [
+"Bolo EV: ipocalcemia fatale e aritmia",
+"Stessa via del calcio: precipita",
+"Prescrivere in ml: prescrivere in mmol; il fosfato di potassio 3 mmol/ml contiene 4,4 mEq di K⁺/ml",
+"Insufficienza renale: dimezzare la dose o non dare EV"
+],
+"call": [
+"Debolezza respiratoria, aritmia, rabdomiolisi o emolisi → rianimazione",
+"ClCr < 30 → nefrologo prima della via EV"
+],
+"out": [
+"Fosfato, Ca²⁺, K⁺, Mg²⁺ ogni 6-12 h",
+"Monitoraggio ECG se sale di potassio",
+"Piano nutrizionale"
+],
+"kw": [
+"fosfato basso",
+"refeeding",
+"debolezza",
+"anoressia",
+"alcol"
+],
+"ref": "NICE CG32 (refeeding), product labeling"
+},
+{
+"id": "056",
+"sp": "electro",
+"t": "Acidosi metabolica: trovare la causa",
+"s": "pH < 7,35 con HCO₃⁻ < 22 mEq/L",
+"sev": "high",
+"k": [
+[
+"> 12 mEq/L",
+"gap anionico alto"
+],
+[
+"Lattati, chetoni",
+"le prime due risposte"
+],
+[
+"pH < 7,1",
+"pericolo di vita"
+]
+],
+"ask": [
+"EGA con lattati",
+"Elettroliti: gap = Na⁺ − (Cl⁻ + HCO₃⁻)",
+"Glicemia e chetoni",
+"Creatinina, albumina, osmolalità",
+"Salicilati e alcoli tossici se non spiegata"
+],
+"pearl": "Aggiungere 2,5 al gap per ogni 1 g/dL di albumina sotto 4.",
+"steps": [
+{
+"h": "Il respiro compensa?",
+"d": [],
+"n": "pCO₂ attesa = 1,5 × HCO₃⁻ + 8 (± 2). Se più alta, il paziente si sta stancando."
+},
+{
+"h": "Gap alto: trattare la causa",
+"d": [],
+"n": "Lattati: shock, ischemia, metformina. Chetoni: diabete, alcol, SGLT2. Anche uremia, salicilati, metanolo, glicole etilenico."
+},
+{
+"h": "Shock con lattati alti",
+"d": [
+"Cristalloide bilanciato · 30 ml/kg EV in 3 h"
+],
+"n": "Più controllo del focolaio e vasopressori."
+},
+{
+"h": "Chetoacidosi alcolica",
+"d": [
+"Tiamina · 200 mg EV",
+"Glucosata 5% in NaCl 0,9% · 150-250 ml/h EV"
+]
+},
+{
+"h": "Sospetto alcol tossico",
+"d": [
+"Fomepizolo · 15 mg/kg EV in 30 min"
+],
+"n": "In 100 ml di NaCl 0,9%. Alternativa: etanolo secondo protocollo locale."
+},
+{
+"h": "pH ≤ 7,2 con danno renale acuto grave, o perdita a gap normale",
+"d": [
+"Sodio bicarbonato · 1-2 mEq/kg EV in 1-2 h"
+],
+"n": "Prima correggere il K⁺; confermare una ventilazione adeguata."
+}
+],
+"warn": [
+"Un gap normale non è benigno: controllare il K⁺",
+"Intubare senza eguagliare l'alta ventilazione minuto: arresto",
+"Trattare il pH e non la causa"
+],
+"call": [
+"pH < 7,1, lattati in aumento o alcol tossico → rianimazione e nefrologo",
+"Sospetta acidosi lattica da metformina con lattati > 15 → dialisi"
+],
+"out": [
+"EGA e lattati ogni 2 h",
+"K⁺ ogni 2-4 h",
+"Causa scritta",
+"Metformina o SGLT2 sospesi"
+],
+"kw": [
+"acidosi",
+"gap anionico",
+"lattati",
+"Kussmaul",
+"metformina"
+],
+"ref": "BICAR-ICU 2018, EXTRIP, SSC 2026"
+},
+{
+"id": "057",
+"sp": "electro",
+"t": "Alcalosi metabolica",
+"s": "pH > 7,45 con HCO₃⁻ > 28 mEq/L",
+"sev": "mod",
+"k": [
+[
+"< 20 mEq/L",
+"Cl⁻ urinario: risponde alla fisiologica"
+],
+[
+"K⁺ basso",
+"la mantiene"
+],
+[
+"pH > 7,55",
+"grave"
+]
+],
+"ask": [
+"EGA",
+"Potassio, magnesio, cloro, creatinina",
+"Cloro urinario",
+"ECG",
+"Vomito, drenaggio gastrico, diuretici, alcali?"
+],
+"pearl": "L'alcalosi non si corregge finché non si reintegrano cloro, potassio e volume.",
+"steps": [
+{
+"h": "Fermare la perdita",
+"d": [
+"Ondansetron · 4 mg EV lento",
+"Pantoprazolo · 40 mg EV"
+],
+"n": "Se vomito o drenaggio gastrico. Sospendere diuretici e alcali."
+},
+{
+"h": "Disidratato, cloro urinario basso",
+"d": [
+"NaCl 0,9% · 1 L EV in 2 h",
+"Poi 150-250 ml/h"
+],
+"n": "Rivalutare la volemia ogni ora."
+},
+{
+"h": "Potassio basso",
+"d": [
+"Potassio cloruro · 40 mEq in 1 L di NaCl 0,9% EV"
+],
+"n": "A 250 ml/h = 10 mEq/h. Sempre il sale cloruro."
+},
+{
+"h": "Edematoso, fisiologica non possibile",
+"d": [
+"Acetazolamide · 500 mg EV o per os, dose singola"
+],
+"n": "Solo dopo aver corretto il K⁺."
+},
+{
+"h": "Ipertensione con cloro urinario > 20",
+"d": [
+"Spironolattone · 25-50 mg per os al giorno"
+],
+"n": "Sospettare un eccesso di mineralcorticoidi; prima prelevare renina e aldosterone."
+}
+],
+"warn": [
+"Acetazolamide con K⁺ basso: ipokaliemia grave",
+"Correggere il K⁺ senza magnesio",
+"Citrato o bicarbonato di potassio: peggiora l'alcalosi",
+"Iperventilare un BPCO ventilato: alcalosi post-ipercapnica"
+],
+"call": [
+"pH > 7,55, aritmia, convulsioni o insufficienza renale → rianimazione e nefrologo",
+"Vomito a getto senza bile → chirurgo, stenosi pilorica"
+],
+"out": [
+"EGA e K⁺ ogni 4-6 h",
+"ECG",
+"Diuresi",
+"Dose del diuretico rivista"
+],
+"kw": [
+"alcalosi",
+"vomito",
+"diuretici",
+"cloro basso",
+"crampi"
+],
+"ref": "Standard nephrology practice (AJKD Core Curriculum 2022)"
+},
+{
+"id": "058",
+"sp": "endo",
+"t": "Chetoacidosi diabetica",
+"s": "Glicemia alta, chetoni e acidosi",
+"sev": "max",
+"k": [
+[
+"≥ 3 mmol/L",
+"chetoni ematici"
+],
+[
+"pH < 7,3",
+"o HCO₃⁻ < 18 mEq/L"
+],
+[
+"Prima il K⁺",
+"dell'insulina"
+]
+],
+"ask": [
+"Glicemia, chetoni ematici, EGA venoso",
+"Potassio: non iniziare l'insulina senza",
+"Creatinina, sodio, emocromo, ECG",
+"Fattore scatenante: infezione, infarto, insulina saltata"
+],
+"pearl": "L'insulina si ferma quando spariscono i chetoni, non quando la glicemia è normale.",
+"steps": [
+{
+"h": "Fluidi",
+"d": [
+"NaCl 0,9% o cristalloide bilanciato · 500-1000 ml/h EV per le prime 2-4 h"
+],
+"n": "Poi in base a volemia e Na⁺. Scompenso cardiaco o insufficienza renale: boli da 250 ml."
+},
+{
+"h": "Potassio prima dell'insulina",
+"d": [
+"K⁺ < 3,5: potassio cloruro · 10-20 mEq/h EV, niente insulina",
+"K⁺ 3,5-5,0: aggiungere 10-20 mEq a ogni litro",
+"K⁺ > 5,0: niente, ricontrollare tra 2 h"
+],
+"n": "Oltre 10 mEq/h serve il monitoraggio ECG. Confermare la diuresi."
+},
+{
+"h": "Insulina",
+"d": [
+"Insulina rapida · 0,1 UI/kg/h EV"
+],
+"n": "50 UI in 50 ml di NaCl 0,9% (1 UI/ml)."
+},
+{
+"h": "Glicemia < 250 mg/dL (13,9 mmol/L)",
+"d": [
+"Aggiungere glucosata 5-10% · 125 ml/h EV",
+"Ridurre l'insulina a 0,05 UI/kg/h"
+],
+"n": "Mantenere la glicemia intorno a 200 mg/dL finché si risolve la chetosi."
+},
+{
+"h": "Solo se pH < 7,0",
+"d": [
+"Sodio bicarbonato · 100 mEq in 400 ml di acqua sterile EV"
+],
+"n": "In 2 h, con K⁺ controllato."
+},
+{
+"h": "Risolta: chetoni < 0,6, pH ≥ 7,3 o HCO₃⁻ ≥ 18",
+"d": [
+"Insulina basale SC"
+],
+"n": "Fermare l'infusione 1-2 h dopo."
+}
+],
+"warn": [
+"Insulina con K⁺ < 3,5: aritmia fatale",
+"Fermare l'infusione senza insulina basale già data",
+"Cefalea o sonnolenza durante la terapia: edema cerebrale"
+],
+"call": [
+"pH < 7,0, K⁺ < 3,5, coma, gravidanza o shock → rianimazione"
+],
+"out": [
+"Glicemia oraria",
+"K⁺ ed EGA venoso a 2 h, poi ogni 4 h",
+"Diuresi oraria",
+"Fattore scatenante trattato"
+],
+"kw": [
+"chetoacidosi",
+"chetoni",
+"vomito",
+"diabete tipo 1",
+"Kussmaul",
+"poliuria"
+],
+"ref": "ADA/EASD consensus 2024"
+},
+{
+"id": "059",
+"sp": "endo",
+"t": "Stato iperglicemico iperosmolare",
+"s": "Glicemia molto alta, disidratazione grave, chetosi scarsa o assente",
+"sev": "max",
+"k": [
+[
+"≥ 600 mg/dL",
+"glicemia (33,3 mmol/L)"
+],
+[
+"> 300 mOsm/kg",
+"osmolalità efficace"
+],
+[
+"pH ≥ 7,3",
+"e HCO₃⁻ ≥ 15 mEq/L"
+]
+],
+"ask": [
+"Glicemia, chetoni, EGA venoso",
+"Sodio, potassio, creatinina",
+"Osmolalità efficace = 2 × Na⁺ + glicemia/18",
+"ECG e troponina",
+"Infezione, ictus, farmaci?"
+],
+"pearl": "A questi pazienti mancano 8-10 L di acqua. I fluidi abbassano la glicemia; l'insulina viene dopo e a metà dose.",
+"steps": [
+{
+"h": "Fluidi",
+"d": [
+"NaCl 0,9% o cristalloide bilanciato · 500-1000 ml/h EV per le prime 2-4 h"
+],
+"n": "Poi in base a volemia e Na⁺. Anziano, cardiopatico o nefropatico: boli da 250 ml."
+},
+{
+"h": "Potassio prima dell'insulina",
+"d": [
+"K⁺ < 3,5: potassio cloruro · 10-20 mEq/h EV, niente insulina",
+"K⁺ 3,5-5,0: aggiungere 10-20 mEq a ogni litro"
+],
+"n": "Monitorare l'ECG se > 10 mEq/h."
+},
+{
+"h": "Insulina",
+"d": [
+"Insulina rapida · 0,05 UI/kg/h EV"
+],
+"n": "Usare 0,1 UI/kg/h se chetosi o acidosi significativa."
+},
+{
+"h": "Glicemia < 250 mg/dL (13,9 mmol/L)",
+"d": [
+"Aggiungere glucosata 5-10% · 125 ml/h EV"
+],
+"n": "Mantenere la glicemia 200-250 mg/dL fino a paziente vigile e osmolalità < 300."
+},
+{
+"h": "Prevenire la trombosi",
+"d": [
+"Enoxaparina · 40 mg SC al giorno"
+],
+"n": "Se nessuna emorragia. ClCr < 30: 20-30 mg."
+}
+],
+"warn": [
+"Ridurre l'osmolalità > 8 mOsm/kg/h o il Na⁺ > 10 mEq/L in 24 h: edema cerebrale",
+"Insulina a dose piena prima dei fluidi: collasso vascolare",
+"Non vedere l'infarto, la sepsi o l'ictus che c'è dietro"
+],
+"call": [
+"Tutti → rianimazione o subintensiva"
+],
+"out": [
+"Glicemia oraria, calo di 90-120 mg/dL/h",
+"Na⁺, K⁺, osmolalità ogni 2-4 h",
+"Diuresi oraria",
+"Punti di pressione e piedi"
+],
+"kw": [
+"HHS",
+"iperosmolare",
+"coma",
+"diabete tipo 2",
+"anziano",
+"disidratazione"
+],
+"ref": "ADA/EASD consensus 2024, JBDS 2022"
+},
+{
+"id": "060",
+"sp": "endo",
+"t": "Chetoacidosi euglicemica (SGLT2)",
+"s": "In terapia con SGLT2-inibitore, sta male, la glicemia può sembrare normale",
+"sev": "max",
+"k": [
+[
+"< 200 mg/dL",
+"glicemia (11,1 mmol/L)"
+],
+[
+"≥ 3 mmol/L",
+"chetoni ematici"
+],
+[
+"Qualsiasi gliflozina",
+"l'indizio"
+]
+],
+"ask": [
+"Chetoni ematici, anche se la glicemia è normale",
+"EGA venoso e gap anionico",
+"Potassio, creatinina, glicemia",
+"ECG",
+"Chirurgia, digiuno, vomito, dieta low-carb, insulina ridotta?"
+],
+"pearl": "Nausea più gliflozina = chetoni ematici. I chetoni urinari possono essere falsamente bassi.",
+"steps": [
+{
+"h": "Sospendere l'SGLT2-inibitore",
+"d": []
+},
+{
+"h": "Fluidi",
+"d": [
+"Cristalloide bilanciato o NaCl 0,9% · 500-1000 ml/h EV per le prime 2-4 h"
+],
+"n": "Poi in base alla volemia. Scompenso cardiaco o insufficienza renale: boli da 250 ml."
+},
+{
+"h": "Potassio prima dell'insulina",
+"d": [
+"K⁺ < 3,5: potassio cloruro · 10-20 mEq/h EV, niente insulina",
+"K⁺ 3,5-5,0: aggiungere 10-20 mEq a ogni litro"
+],
+"n": "Monitorare l'ECG se > 10 mEq/h."
+},
+{
+"h": "Glucosio fin dall'inizio",
+"d": [
+"Glucosata 10% · 125 ml/h EV"
+],
+"n": "Iniziare insieme all'insulina."
+},
+{
+"h": "Insulina",
+"d": [
+"Insulina rapida · 0,1 UI/kg/h EV"
+],
+"n": "50 UI in 50 ml di NaCl 0,9%. Se la glicemia scende: prima più glucosio, poi 0,05 UI/kg/h."
+},
+{
+"h": "Risolta: chetoni < 0,6, pH ≥ 7,3",
+"d": [
+"Insulina basale SC"
+],
+"n": "Fermare l'infusione 1-2 h dopo."
+}
+],
+"warn": [
+"Dimettere come gastroenterite perché la glicemia è 160",
+"Non dare insulina perché la glicemia è normale: la chetosi continua",
+"Fermarsi presto: il farmaco agisce per giorni e la chetosi recidiva",
+"Riprendere la gliflozina alla dimissione"
+],
+"call": [
+"pH < 7,0, K⁺ < 3,5, gravidanza o post-operatorio → rianimazione"
+],
+"out": [
+"Glicemia oraria",
+"Chetoni, K⁺, EGA venoso ogni 2-4 h",
+"Gliflozina registrata come controindicata",
+"Avvisato di sospendere questi farmaci se malato; 3-4 giorni prima di un intervento"
+],
+"kw": [
+"empagliflozin",
+"dapagliflozin",
+"chetoacidosi euglicemica",
+"vomito",
+"chetoni"
+],
+"ref": "ADA/EASD consensus 2024, FDA 2020"
+},
+{
+"id": "061",
+"sp": "endo",
+"t": "Ipoglicemia grave",
+"s": "Glicemia < 54 mg/dL, o serve aiuto per riprendersi",
+"sev": "max",
+"k": [
+[
+"< 54 mg/dL",
+"glicemia (3,0 mmol/L)"
+],
+[
+"15 min",
+"ricontrollare dopo ogni dose"
+],
+[
+"24 h",
+"osservare se sulfonilurea"
+]
+],
+"ask": [
+"Glicemia capillare subito, prima della TC",
+"Quale farmaco, dose e ora",
+"Creatinina e funzione epatica",
+"Non diabetico: insulina, peptide C, cortisolo prima del glucosio se nessun ritardo"
+],
+"pearl": "In ogni coma, crisi convulsiva o deficit focale prima si misura la glicemia.",
+"steps": [
+{
+"h": "Sveglio e deglutisce",
+"d": [
+"Zucchero rapido · 15-20 g per os"
+],
+"n": "150-200 ml di succo o 4 compresse di glucosio. Ripetere ogni 15 min fino a > 70 mg/dL (3,9 mmol/L)."
+},
+{
+"h": "Soporoso, con via EV",
+"d": [
+"Glucosata 10% · 150-200 ml EV in 10-15 min",
+"o glucosata 50% · 50 ml EV in una vena grossa"
+],
+"n": "Ripetere se ancora bassa a 10 min."
+},
+{
+"h": "Nessuna via EV",
+"d": [
+"Glucagone · 1 mg IM o SC"
+],
+"n": "Agisce in 10-15 min; debole con alcol, epatopatia, digiuno e sulfonilurea."
+},
+{
+"h": "Alcol o malnutrizione",
+"d": [
+"Tiamina · 200 mg EV"
+],
+"n": "Insieme al glucosio; mai ritardare il glucosio per questo."
+},
+{
+"h": "Mantenerla",
+"d": [
+"Glucosata 10% · 100 ml/h EV",
+"Poi un pasto con carboidrati lenti"
+]
+},
+{
+"h": "Sulfonilurea e recidiva",
+"d": [
+"Octreotide · 50 mcg SC ogni 6 h"
+],
+"n": "Con glucosio. Di solito 24 h."
+}
+],
+"warn": [
+"Dimettere un paziente in sulfonilurea dopo un solo valore normale",
+"Stravaso di glucosata 50%: necrosi tissutale",
+"Zucchero per bocca in un soporoso: aspirazione"
+],
+"call": [
+"Sulfonilurea, overdose di insulina a lunga durata, insufficienza renale o recidiva → ricovero",
+"Non sveglio 30 min dopo glicemia normale → TC cranio, rianimazione"
+],
+"out": [
+"Glicemia ogni 15 min fino a stabilità, poi ogni ora",
+"Ha mangiato un pasto completo",
+"Dose ridotta e causa trovata",
+"Non solo stanotte"
+],
+"kw": [
+"zucchero basso",
+"sudorazione",
+"coma",
+"insulina",
+"glibenclamide",
+"confusione"
+],
+"ref": "ADA Standards 2025, JBDS 2023"
+},
+{
+"id": "062",
+"sp": "endo",
+"t": "Glicemia alta senza crisi",
+"s": "Glicemia > 250 mg/dL, sta bene, nessuna chetosi",
+"sev": "mod",
+"k": [
+[
+"< 0,6 mmol/L",
+"chetoni ematici normali"
+],
+[
+"Niente vomito",
+"e vigile"
+],
+[
+"Non è una crisi",
+"non serve abbassarla in fretta"
+]
+],
+"ask": [
+"Chetoni ematici se > 250 mg/dL (13,9 mmol/L) e sta male",
+"EGA venoso se chetoni ≥ 1,5 mmol/L",
+"Creatinina, sodio, potassio",
+"HbA1c",
+"Infezione, steroidi, dosi saltate, calo di peso?"
+],
+"pearl": "Non esiste un numero sicuro per dimettere: escludere la crisi, trovare il fattore scatenante, sistemare la terapia.",
+"steps": [
+{
+"h": "Escludere chetoacidosi e stato iperosmolare",
+"d": []
+},
+{
+"h": "Disidratato",
+"d": [
+"Acqua per bocca, o NaCl 0,9% · 1000 ml EV in 1-2 h"
+],
+"n": "I soli fluidi abbassano la glicemia."
+},
+{
+"h": "Correzione, se ancora > 300 mg/dL (16,7 mmol/L)",
+"d": [
+"Insulina ad azione rapida · 0,05-0,1 UI/kg SC"
+],
+"n": "Ricontrollare a 2 h. Non ripetere prima di 4 h."
+},
+{
+"h": "Tipo 2 nuovo, stabile",
+"d": [
+"Metformina · 500 mg per os a cena"
+],
+"n": "Aumentare ogni settimana fino a 1000 mg due volte al giorno. Per iniziare serve eGFR ≥ 45."
+},
+{
+"h": "HbA1c > 10%, calo di peso o > 300 mg/dL",
+"d": [
+"Insulina basale · 0,1-0,2 UI/kg SC al giorno"
+],
+"n": "Inizio abituale 10 UI."
+},
+{
+"h": "Diabetico noto, dosi saltate",
+"d": [],
+"n": "Riprendere oggi la terapia abituale."
+}
+],
+"warn": [
+"Insulina EV per abbellire il numero: ipoglicemia a casa",
+"Sommare dosi SC",
+"Magro o giovane con calo di peso: può essere tipo 1, non mandarlo a casa con sola metformina",
+"Metformina con eGFR < 30 o malattia acuta: acidosi lattica"
+],
+"call": [
+"Chetoni ≥ 1,5, vomito, sospetto tipo 1 o gravidanza → ricovero o endocrinologo in giornata"
+],
+"out": [
+"Glicemia in calo",
+"Glucometro e ricetta in mano",
+"Tornare se vomito, sonnolenza o > 400 mg/dL (22,2 mmol/L)",
+"Appuntamento entro 7 giorni"
+],
+"kw": [
+"zucchero alto",
+"iperglicemia",
+"poliuria",
+"diabete nuovo",
+"steroidi"
+],
+"ref": "ADA Standards 2025"
+},
+{
+"id": "063",
+"sp": "endo",
+"t": "Tempesta tiroidea",
+"s": "Ipertiroidismo noto o sospetto con febbre e insufficienza d'organo",
+"sev": "max",
+"k": [
+[
+"≥ 45 punti",
+"Burch-Wartofsky: probabile"
+],
+[
+"Febbre, agitazione",
+"FA rapida, scompenso cardiaco"
+],
+[
+"Iodio per ultimo",
+"≥ 1 h dopo il tionamide"
+]
+],
+"ask": [
+"TSH, fT4, T3: non aspettarli per trattare",
+"ECG, elettroliti, glicemia, calcio",
+"Funzione epatica, emocromo",
+"Colture, RX torace",
+"Test di gravidanza"
+],
+"pearl": "L'ordine conta: betabloccante, tionamide, poi iodio un'ora dopo.",
+"steps": [
+{
+"h": "Controllare la frequenza cardiaca",
+"d": [
+"Propranololo · 60-80 mg per os ogni 4 h"
+],
+"n": "Scompenso o instabile: esmololo 250-500 mcg/kg EV in 1 min, poi 50-100 mcg/kg/min, in rianimazione."
+},
+{
+"h": "Bloccare la sintesi",
+"d": [
+"Propiltiouracile · 500-1000 mg per os, poi 250 mg ogni 4 h",
+"o metimazolo · 20 mg per os ogni 6-8 h"
+],
+"n": "Tritare e dare da sondino nasogastrico se serve."
+},
+{
+"h": "Glucocorticoide",
+"d": [
+"Idrocortisone · 300 mg EV, poi 100 mg ogni 8 h"
+]
+},
+{
+"h": "Almeno 1 h dopo il tionamide",
+"d": [
+"Ioduro di potassio saturo · 5 gocce per os ogni 6 h",
+"o Lugol · 4-8 gocce per os ogni 6-8 h"
+]
+},
+{
+"h": "Raffreddare e sostenere",
+"d": [
+"Paracetamolo · 1 g per os o EV ogni 6 h",
+"Cristalloide bilanciato · 500 ml EV, rivalutare"
+],
+"n": "Ghiaccio e ventilatori. Trattare il fattore scatenante, spesso un'infezione."
+}
+],
+"warn": [
+"Iodio prima del tionamide: alimenta la tempesta",
+"Aspirina o FANS per la febbre: liberano ormone",
+"Betabloccante nello scompenso a bassa portata o nell'asma: collasso",
+"Tionamide nell'insufficienza epatica o agranulocitosi: prima chiamare l'endocrinologo"
+],
+"call": [
+"Tutti → rianimazione ed endocrinologo",
+"Nessuna risposta in 24-48 h → plasmaferesi o chirurgia"
+],
+"out": [
+"Frequenza cardiaca < 110",
+"Temperatura",
+"Glicemia e K⁺",
+"Funzione epatica ed emocromo di base registrati"
+],
+"kw": [
+"ipertiroidismo",
+"febbre",
+"tachicardia",
+"Basedow",
+"agitazione",
+"fibrillazione atriale"
+],
+"ref": "ATA 2016",
+"ecg": [
+[
+"FA rapida",
+"af"
+]
+]
+},
+{
+"id": "064",
+"sp": "endo",
+"t": "Coma mixedematoso",
+"s": "Ipotiroideo con ipotermia, bradicardia e sonnolenza",
+"sev": "max",
+"k": [
+[
+"< 35 °C",
+"ipotermia"
+],
+[
+"Assonnato, lento",
+"viso gonfio, Na⁺ basso"
+],
+[
+"Prima lo steroide",
+"poi la levotiroxina"
+]
+],
+"ask": [
+"TSH, fT4, cortisolo: prelevare e trattare",
+"Glicemia, sodio, CK, creatinina",
+"EGA: cercare una CO₂ alta",
+"ECG, RX torace, colture",
+"Cicatrice da tiroidectomia, amiodarone, litio?"
+],
+"pearl": "Niente febbre non vuol dire niente infezione: questi pazienti non riescono ad averla.",
+"steps": [
+{
+"h": "Vie aeree e ventilazione",
+"d": [],
+"n": "CO₂ alta o coma: intubare presto; l'edema delle vie aeree la rende difficile."
+},
+{
+"h": "Prima il glucocorticoide",
+"d": [
+"Idrocortisone · 100 mg EV, poi 100 mg ogni 8 h"
+],
+"n": "Finché non è esclusa l'insufficienza surrenalica."
+},
+{
+"h": "Ormone tiroideo",
+"d": [
+"Levotiroxina · 200-400 mcg EV"
+],
+"n": "Dose bassa se anziano, minuto o cardiopatico. Se manca la forma EV: da sondino nasogastrico, dose con l'endocrinologo."
+},
+{
+"h": "Dal giorno 2",
+"d": [
+"Levotiroxina · 1,6 mcg/kg/die per os"
+],
+"n": "Se EV: 75% di quella dose."
+},
+{
+"h": "Supporto",
+"d": [
+"Glucosata 10% · 150-200 ml EV se ipoglicemia",
+"NaCl 0,9% · 500 ml EV se ipotensione"
+],
+"n": "Poi noradrenalina. Solo coperte."
+},
+{
+"h": "Coprire l'infezione",
+"d": [
+"Ceftriaxone · 2 g EV al giorno"
+],
+"n": "Adeguare al focolaio."
+}
+],
+"warn": [
+"Riscaldamento esterno attivo: vasodilatazione e shock",
+"Levotiroxina senza idrocortisone: crisi surrenalica",
+"Dosi alte nella coronaropatia: infarto, aritmia",
+"Sedativi od oppioidi: arresto respiratorio"
+],
+"call": [
+"Tutti → rianimazione ed endocrinologo"
+],
+"out": [
+"Temperatura interna ogni ora",
+"ECG continuo",
+"Na⁺ e glicemia ogni 4-6 h",
+"CO₂ ripetuta"
+],
+"kw": [
+"ipotiroidismo",
+"coma",
+"ipotermia",
+"bradicardia",
+"gonfiore",
+"inverno"
+],
+"ref": "ATA 2014",
+"ecg": [
+[
+"Bradicardia",
+"brady"
+]
+]
+},
+{
+"id": "065",
+"sp": "endo",
+"t": "Crisi surrenalica",
+"s": "Shock o vomito nell'insufficienza surrenalica o in terapia steroidea cronica",
+"sev": "max",
+"k": [
+[
+"100 mg",
+"idrocortisone, adesso"
+],
+[
+"Na⁺ basso, K⁺ alto",
+"tipico nella forma primaria"
+],
+[
+"Shock refrattario",
+"pensarci"
+]
+],
+"ask": [
+"Glicemia subito",
+"Sodio, potassio, creatinina",
+"Cortisolo e ACTH solo se nessun ritardo",
+"Colture, ECG",
+"Steroidi sospesi, saltati o vomitati?"
+],
+"pearl": "Una dose inutile di idrocortisone non danneggia nessuno. Una dose mancata uccide.",
+"steps": [
+{
+"h": "Immediatamente, prima di ogni risultato",
+"d": [
+"Idrocortisone · 100 mg EV o IM"
+],
+"n": "Bolo EV in 2-3 min."
+},
+{
+"h": "Fluidi",
+"d": [
+"NaCl 0,9% · 1000 ml EV nella prima ora"
+],
+"n": "Poi in base alla risposta; di solito 4-6 L in 24 h. Rivalutare ogni 500 ml se cardiopatico o anziano."
+},
+{
+"h": "Ipoglicemia",
+"d": [
+"Glucosata 10% · 150-200 ml EV"
+],
+"n": "In 10-15 min, poi ricontrollare."
+},
+{
+"h": "Continuare",
+"d": [
+"Idrocortisone · 200 mg/24 h in infusione EV",
+"o 50 mg EV o IM ogni 6 h"
+],
+"n": "Infusione in glucosata 5% o NaCl 0,9%."
+},
+{
+"h": "Idrocortisone non disponibile",
+"d": [
+"Metilprednisolone · 40 mg EV"
+],
+"n": "Passare a idrocortisone appena possibile."
+},
+{
+"h": "Trattare il fattore scatenante",
+"d": [],
+"n": "Infezione, chirurgia, vomito, infarto."
+}
+],
+"warn": [
+"Aspettare il cortisolo prima di trattare",
+"Trattare il K⁺ con la sola insulina: ipoglicemia; lo correggono steroide e fluidi",
+"Fluidi ipotonici: peggiorano l'iponatriemia",
+"Correggere il Na⁺ > 10 mEq/L in 24 h: demielinizzazione"
+],
+"call": [
+"Shock dopo 1 h, coma o aritmia → rianimazione",
+"Tutti → endocrinologo"
+],
+"out": [
+"Pressione arteriosa e glicemia ogni ora",
+"Na⁺ e K⁺ ogni 4-6 h",
+"Dose orale raddoppiata o triplicata alla dimissione se ancora malato",
+"Tessera steroidi, kit di iniezione e regole per i giorni di malattia"
+],
+"kw": [
+"Addison",
+"ipotensione",
+"steroidi",
+"vomito",
+"iperpigmentazione",
+"iponatriemia"
+],
+"ref": "Endocrine Society 2016, ESE/ES 2024"
+},
+{
+"id": "066",
+"sp": "endo",
+"t": "Crisi da feocromocitoma",
+"s": "Ipertensione parossistica grave con cefalea, sudorazione, palpitazioni",
+"sev": "max",
+"k": [
+[
+"3 sintomi",
+"cefalea, sudore, palpitazioni"
+],
+[
+"Prima l'alfa",
+"il betabloccante solo dopo"
+],
+[
+"Volume basso",
+"nonostante la pressione alta"
+]
+],
+"ask": [
+"ECG, troponina, ecocardiogramma",
+"Glicemia, creatinina, lattati",
+"Metanefrine plasmatiche o urinarie",
+"TC addome una volta stabile",
+"Fattore scatenante: anestesia, steroide, metoclopramide, betabloccante?"
+],
+"pearl": "Una pressione che oscilla tra estremi, o un aumento paradosso dopo un betabloccante, è feocromocitoma fino a prova contraria.",
+"steps": [
+{
+"h": "Blocco alfa",
+"d": [
+"Fentolamina · 2-5 mg EV in bolo"
+],
+"n": "Linea arteriosa. Ripetere ogni 5-10 min fino all'obiettivo."
+},
+{
+"h": "Senza fentolamina, o serve un'infusione",
+"d": [
+"Nicardipina · 5 mg/h EV",
+"o nitroprussiato · 0,25-0,5 mcg/kg/min EV"
+],
+"n": "Nicardipina: aumentare di 2,5 mg/h ogni 5-15 min, massimo 15 mg/h."
+},
+{
+"h": "Aggiungere se refrattaria o aritmia",
+"d": [
+"Magnesio solfato · 4 g EV in 15-20 min"
+],
+"n": "Poi 1-2 g/h; controllare i riflessi. Evitare se insufficienza renale."
+},
+{
+"h": "Ripristinare il volume",
+"d": [
+"Cristalloide bilanciato · 500 ml EV"
+],
+"n": "Rivalutare; cautela nell'edema polmonare."
+},
+{
+"h": "Tachiaritmia, solo dopo il blocco alfa",
+"d": [
+"Esmololo · 500 mcg/kg EV in 1 min, poi 50 mcg/kg/min"
+]
+},
+{
+"h": "Stabile: blocco alfa orale",
+"d": [
+"Doxazosina · 1-2 mg per os al giorno"
+],
+"n": "Titolare con l'endocrinologo."
+}
+],
+"warn": [
+"Prima il betabloccante, labetalolo compreso: alfa senza opposizione, la crisi peggiora",
+"Metoclopramide, glucocorticoidi, glucagone: scatenano il rilascio",
+"Biopsia di una massa surrenalica senza metanefrine",
+"Chirurgia d'urgenza prima del blocco alfa"
+],
+"call": [
+"Tutti → rianimazione, endocrinologo, anestesista esperto",
+"Shock cardiogeno → centro con supporto meccanico"
+],
+"out": [
+"Pressione arteriosa ogni 5 min",
+"ECG e troponina ripetuti",
+"Glicemia: ipoglicemia dopo il blocco",
+"Metanefrine inviate; alfabloccante orale pianificato"
+],
+"kw": [
+"feocromocitoma",
+"ipertensione parossistica",
+"sudorazione",
+"cefalea",
+"massa surrenalica"
+],
+"ref": "Endocrine Society 2014, ESC 2024"
+},
+{
+"id": "067",
+"sp": "renal",
+"t": "Danno renale acuto",
+"s": "Aumento della creatinina o calo della diuresi in ore o giorni",
+"sev": "high",
+"k": [
+[
+"+0,3 mg/dL",
+"in 48 h (26 micromol/L)"
+],
+[
+"≥ 1.5 ×",
+"il basale in 7 giorni"
+],
+[
+"< 0,5 ml/kg/h",
+"diuresi per 6 h"
+]
+],
+"ask": [
+"Prima K⁺ ed ECG",
+"Creatinina, urea, EGA",
+"Esame urine con sedimento",
+"Bladder scan, poi ecografia renale",
+"FANS, ACE-inibitore, mdc, diuretici?"
+],
+"pearl": "Tre domande: è disidratato, è ostruito, è il rene? L'ostruito è quello che risolvi stanotte.",
+"steps": [
+{
+"h": "Trattare l'iperkaliemia se presente",
+"d": [],
+"n": "Vedi protocollo iperkaliemia."
+},
+{
+"h": "Ostruito? Cateterizzare",
+"d": [],
+"n": "Vescica > 300 ml. Idronefrosi: ecografia entro 24 h; entro 6 h se infetto."
+},
+{
+"h": "Disidratato",
+"d": [
+"Cristalloide bilanciato · 500 ml EV in 15-30 min"
+],
+"n": "Ripetere finché il paziente risponde; fermarsi a ogni segno di sovraccarico."
+},
+{
+"h": "Sovraccarico",
+"d": [
+"Furosemide · 40-80 mg EV"
+],
+"n": "Fino a 1-1,5 mg/kg se malattia renale cronica. Solo per il sovraccarico, non per trattare il danno renale."
+},
+{
+"h": "Sospendere e adeguare",
+"d": [],
+"n": "Sospendere FANS, ACE-inibitore/sartano, metformina, SGLT2, aminoglicosidi. Ricalcolare ogni dose."
+},
+{
+"h": "Sangue e proteine nelle urine",
+"d": [],
+"n": "Sospettare glomerulonefrite: nefrologo in giornata."
+}
+],
+"warn": [
+"Fluidi di routine in un oligurico congesto: edema polmonare",
+"Furosemide per forzare la diuresi in un disidratato",
+"Enoxaparina, digossina o gabapentin a dose piena: accumulo",
+"Ritardare per paura una TC con mdc indispensabile"
+],
+"call": [
+"K⁺ ≥ 6,5 o pH < 7,15 nonostante la terapia, sovraccarico refrattario, uremia → dialisi urgente",
+"Creatinina ≥ 3 × il basale o ematuria con proteinuria → nefrologo",
+"Ostruzione infetta → urologo subito"
+],
+"out": [
+"Diuresi oraria",
+"K⁺ e creatinina a 6-12 h",
+"Bilancio idrico",
+"Nefrotossici tolti dalla terapia"
+],
+"kw": [
+"insufficienza renale",
+"oliguria",
+"creatinina",
+"anuria",
+"rene"
+],
+"ref": "KDIGO 2012, NICE NG148"
+},
+{
+"id": "068",
+"sp": "renal",
+"t": "Quando dializzare d'urgenza",
+"s": "Complicanza renale potenzialmente letale che i farmaci non risolvono",
+"sev": "max",
+"k": [
+[
+"K⁺ ≥ 6,5",
+"nonostante la terapia"
+],
+[
+"pH < 7,15",
+"nonostante la terapia"
+],
+[
+"Edema polmonare",
+"nessuna risposta al diuretico"
+]
+],
+"ask": [
+"ECG e K⁺",
+"EGA, urea, creatinina",
+"RX torace o ecografia polmonare",
+"Dosaggi: litio, salicilati, metanolo",
+"Coagulazione e piastrine prima del catetere"
+],
+"pearl": "L'indicazione è la complicanza, non il valore di creatinina.",
+"steps": [
+{
+"h": "Ripassare l'elenco: A E I O U",
+"d": [],
+"n": "Acidosi, elettroliti, intossicazione, sovraccarico (overload), uremia (pericardite, encefalopatia, emorragia)."
+},
+{
+"h": "Chiamare il nefrologo prima del ponte",
+"d": [],
+"n": "La dialisi richiede 1-2 h per partire."
+},
+{
+"h": "Ponte: iperkaliemia",
+"d": [
+"Calcio gluconato 10% · 30 ml EV in 10 min",
+"Insulina rapida · 10 UI EV + glucosio 25 g",
+"Salbutamolo per aerosol · 10-20 mg"
+],
+"n": "Ripetere il calcio se le alterazioni ECG persistono."
+},
+{
+"h": "Ponte: edema polmonare",
+"d": [
+"CPAP o BiPAP",
+"Nitroglicerina · 10-20 mcg/min EV, titolare fino a 200 mcg/min"
+],
+"n": "Se sistolica > 100 mmHg. Furosemide 80 mg EV se c'è diuresi residua."
+},
+{
+"h": "Ponte: acidosi pH < 7,15",
+"d": [
+"Sodio bicarbonato · 50-100 mEq EV in 30-60 min"
+],
+"n": "Solo se non sovraccarico e ventila bene."
+},
+{
+"h": "Emorragia uremica",
+"d": [
+"Desmopressina · 0,3 mcg/kg EV"
+],
+"n": "In 50 ml di NaCl 0,9% in 30 min."
+}
+],
+"warn": [
+"Aspettare che l'urea raggiunga un numero mentre il K⁺ è 7",
+"Succinilcolina con K⁺ alto: usare rocuronio",
+"Pericardite con versamento: escludere il tamponamento, evitare l'eparina"
+],
+"call": [
+"Uno qualsiasi dei criteri sopra → nefrologo e rianimazione subito",
+"Niente dialisi in sede → trasferire con il ponte in corso, monitor e calcio a portata di mano"
+],
+"out": [
+"ECG ogni 30-60 min",
+"K⁺ ogni 1-2 h",
+"Ora e contatto del trasferimento scritti"
+],
+"kw": [
+"dialisi",
+"anuria",
+"uremia",
+"litio",
+"sovraccarico di fluidi",
+"pericardite"
+],
+"ref": "KDIGO 2012, UKKA 2023, EXTRIP"
+},
+{
+"id": "069",
+"sp": "renal",
+"t": "Colica renale",
+"s": "Dolore improvviso dal fianco all'inguine, paziente irrequieto",
+"sev": "mod",
+"k": [
+[
+"Irrequieto",
+"chi ha peritonite sta immobile"
+],
+[
+"Febbre",
+"emergenza: calcolo infetto"
+],
+[
+"> 60 anni",
+"escludere un aneurisma aortico"
+]
+],
+"ask": [
+"Esame urine",
+"Creatinina, emocromo",
+"Test di gravidanza",
+"Ecografia al letto: idronefrosi, aorta",
+"TC a bassa dose senza mdc se primo episodio, febbre o dubbio"
+],
+"pearl": "Una prima colica dopo i 60 è un aneurisma finché non hai visto l'aorta.",
+"steps": [
+{
+"h": "Prima linea",
+"d": [
+"Ketorolac · 15 mg EV",
+"o diclofenac · 75 mg IM"
+],
+"n": "Evitare se insufficienza renale, gravidanza, ulcera attiva."
+},
+{
+"h": "Aggiungere o sostituire",
+"d": [
+"Paracetamolo · 1 g EV in 15 min"
+],
+"n": "Prima scelta in gravidanza."
+},
+{
+"h": "Ancora dolore a 30 min",
+"d": [
+"Morfina · 0,05-0,1 mg/kg EV lento"
+],
+"n": "Titolare 2-3 mg ogni 5 min."
+},
+{
+"h": "Vomito",
+"d": [
+"Ondansetron · 4 mg EV in 2-5 min"
+],
+"n": "Fluidi solo se disidratato: l'idratazione forzata non aiuta."
+},
+{
+"h": "Febbre o sepsi con ostruzione",
+"d": [
+"Ceftriaxone · 2 g EV"
+],
+"n": "Più drenaggio urgente con stent o nefrostomia."
+},
+{
+"h": "A casa, calcolo distale 5-10 mm",
+"d": [
+"Tamsulosina · 0,4 mg per os al giorno, fino a 4 settimane",
+"Ibuprofene · 400-600 mg per os ogni 8 h, 3-5 giorni"
+]
+}
+],
+"warn": [
+"L'assenza di sangue nelle urine non esclude un calcolo",
+"Soli antibiotici in un rene ostruito infetto: shock settico",
+"FANS con rene unico o insufficiente",
+"Non vedere torsione, gravidanza ectopica o aneurisma"
+],
+"call": [
+"Febbre, rene unico, anuria, creatinina in aumento → urologo subito",
+"Dolore non controllato o calcolo > 10 mm → urologo, ricovero"
+],
+"out": [
+"Dolore controllato con farmaci orali",
+"Creatinina nota",
+"Tornare se febbre, niente urina, vomito",
+"Urologo tra 1-2 settimane"
+],
+"kw": [
+"calcolo renale",
+"dolore al fianco",
+"ematuria",
+"colica",
+"inguine"
+],
+"ref": "EAU 2024, NICE NG118"
+},
+{
+"id": "070",
+"sp": "renal",
+"t": "Ritenzione urinaria acuta",
+"s": "Impossibilità dolorosa di urinare con vescica piena",
+"sev": "mod",
+"k": [
+[
+"> 300 ml",
+"al bladder scan"
+],
+[
+"Catetere subito",
+"la terapia"
+],
+[
+"Gambe deboli",
+"pensare al midollo"
+]
+],
+"ask": [
+"Ecografia vescicale",
+"Esame urine e urinocoltura",
+"Creatinina, K⁺",
+"Sensibilità perineale, tono anale, forza delle gambe",
+"Anticolinergico, oppioide, decongestionante?"
+],
+"pearl": "Anziano agitato e confuso: ecografia della vescica prima di sedare.",
+"steps": [
+{
+"h": "Gel anestetico",
+"d": [
+"Lidocaina gel 2% · 10-20 ml intrauretrale"
+],
+"n": "Attendere 5 min."
+},
+{
+"h": "Cateterizzare",
+"d": [
+"Foley 14-16 Fr"
+],
+"n": "Prostata grossa: 16-18 Fr punta Tiemann. Coaguli: 3 vie 22-24 Fr. Gonfiare il palloncino solo quando esce urina."
+},
+{
+"h": "Svuotare completamente",
+"d": [],
+"n": "Non serve clampare. Registrare il volume nei primi 15 min."
+},
+{
+"h": "Uomo con prostata ingrossata",
+"d": [
+"Tamsulosina · 0,4 mg per os al giorno"
+],
+"n": "Iniziare subito; prova senza catetere tra 2-3 giorni."
+},
+{
+"h": "Diuresi > 200 ml/h per 2 h o più",
+"d": [
+"NaCl 0,9% · reintegrare EV metà della diuresi oraria"
+],
+"n": "Diuresi post-ostruttiva: ricoverare, K⁺ e Na⁺ ogni 6 h."
+},
+{
+"h": "Il catetere non passa",
+"d": [],
+"n": "Massimo 2 tentativi delicati. Poi urologo o sovrapubico ecoguidato."
+}
+],
+"warn": [
+"Forzare il catetere o sangue al meato dopo trauma: lesione uretrale, non cateterizzare",
+"Non vedere una cauda equina: RM oggi",
+"Antibiotici senza infezione",
+"Prostatite acuta: il sovrapubico può essere più sicuro, chiamare l'urologo"
+],
+"call": [
+"Catetere fallito, coaguli, prostatite o trauma uretrale → urologo",
+"Deficit neurologico → RM e chirurgia spinale subito"
+],
+"out": [
+"Volume drenato registrato",
+"Creatinina nota",
+"Farmaco responsabile sospeso",
+"Sacca da gamba spiegata; data di rimozione del catetere fissata"
+],
+"kw": [
+"non riesce a urinare",
+"prostata",
+"vescica",
+"catetere",
+"dolore sovrapubico"
+],
+"ref": "EAU 2024, AUA 2023, NICE CG97"
+},
+{
+"id": "071",
+"sp": "renal",
+"t": "Rabdomiolisi",
+"s": "Distruzione muscolare con CK > 5 volte il normale",
+"sev": "high",
+"k": [
+[
+"> 1000 U/L",
+"CK: diagnosi"
+],
+[
+"> 5000 U/L",
+"rene a rischio"
+],
+[
+"Urine color cola",
+"sangue allo stick, niente emazie"
+]
+],
+"ask": [
+"Prima K⁺ ed ECG",
+"CK, creatinina, EGA",
+"Calcio, fosfato, acido urico",
+"Esame urine",
+"Schiacciamento, a terra a lungo, statina, droghe, sforzo, calore?"
+],
+"pearl": "Stick positivo per sangue senza emazie al microscopio = mioglobina.",
+"steps": [
+{
+"h": "Iperkaliemia",
+"d": [],
+"n": "Trattarla per prima: è ciò che uccide nelle prime ore."
+},
+{
+"h": "Fluidi presto",
+"d": [
+"Cristalloide bilanciato o NaCl 0,9% · 1 L/h EV per le prime 2 h"
+],
+"n": "Ridurre e rivalutare ogni ora se anziano, cardiopatico o anurico."
+},
+{
+"h": "Poi titolare sulla diuresi",
+"d": [
+"Cristalloide bilanciato o NaCl 0,9% · 200-500 ml/h EV"
+],
+"n": "Diuresi obiettivo 200-300 ml/h finché la CK scende sotto 5000 U/L. Catetere vescicale."
+},
+{
+"h": "Arto teso e dolente",
+"d": [],
+"n": "Sindrome compartimentale: chirurgo subito per fasciotomia."
+},
+{
+"h": "Calcio basso",
+"d": [],
+"n": "Trattare solo se tetania, QT lungo o iperkaliemia: poi rimbalza."
+},
+{
+"h": "Fermare la causa",
+"d": [],
+"n": "Statina, FANS, stimolante; raffreddare se ipertermico."
+}
+],
+"warn": [
+"Riempire di fluidi un anurico: edema polmonare",
+"Bicarbonato, mannitolo o furosemide di routine: nessun beneficio dimostrato",
+"Una sola CK precoce: il picco è a 24-72 h",
+"Dimenticare la sindrome compartimentale in chi è rimasto a terra a lungo"
+],
+"call": [
+"Anuria, K⁺ o acidosi refrattari, sovraccarico → nefrologo per dialisi",
+"CK > 5000, creatinina in aumento o schiacciamento → ricovero, rianimazione se instabile"
+],
+"out": [
+"Diuresi oraria",
+"K⁺ ogni 4-6 h",
+"CK e creatinina ogni 12-24 h",
+"Arti riesaminati"
+],
+"kw": [
+"CK",
+"urine scure",
+"dolore muscolare",
+"schiacciamento",
+"a terra a lungo",
+"statina"
+],
+"ref": "AAST 2022"
+},
+{
+"id": "072",
+"sp": "renal",
+"t": "Dializzato in PS",
+"s": "Qualsiasi problema acuto in un paziente in dialisi",
+"sev": "high",
+"k": [
+[
+"Prima il K⁺",
+"qualunque sia il disturbo"
+],
+[
+"Ultima seduta",
+"quanto è durata, peso tolto"
+],
+[
+"Braccio della fistola",
+"niente bracciale, niente aghi"
+]
+],
+"ask": [
+"ECG all'arrivo",
+"K⁺, EGA, glicemia, emocromo",
+"Ultima seduta, peso secco, sedute saltate",
+"Thrill della fistola o emergenza del catetere"
+],
+"pearl": "Dispnea in dialisi è volume fino a prova contraria. Debolezza è potassio.",
+"steps": [
+{
+"h": "Alterazioni ECG o K⁺ ≥ 6",
+"d": [
+"Calcio gluconato 10% · 30 ml EV in 10 min",
+"Insulina rapida · 5-10 UI EV + glucosio 25 g",
+"Salbutamolo per aerosol · 10-20 mg"
+],
+"n": "Organizzare subito la dialisi."
+},
+{
+"h": "Edema polmonare",
+"d": [
+"CPAP o BiPAP",
+"Nitroglicerina · 0,4 mg sublinguali ogni 5 min, o 10-20 mcg/min EV"
+],
+"n": "Se sistolica > 100 mmHg. Poi dialisi urgente."
+},
+{
+"h": "Febbre con catetere",
+"d": [
+"Vancomicina · 25 mg/kg EV (massimo 3 g)",
+"Cefepime · 2 g EV"
+],
+"n": "Dopo emocolture da catetere e vena. Vancomicina ≤ 1 g/h."
+},
+{
+"h": "Emorragia della fistola",
+"d": [
+"Protamina · 1 mg ogni 100 UI di eparina recente EV lento (massimo 50 mg)"
+],
+"n": "Pressione con la punta delle dita 15-20 min. Protamina se eparina nelle ultime 2-3 h."
+},
+{
+"h": "Ipotensione",
+"d": [
+"NaCl 0,9% · 250 ml EV"
+],
+"n": "Rivalutare. Pensare a sepsi, tamponamento, emorragia, infarto."
+},
+{
+"h": "Dialisi peritoneale, liquido torbido",
+"d": [],
+"n": "Conta e coltura. > 100 cellule/mm³ con > 50% neutrofili: antibiotici intraperitoneali."
+}
+],
+"warn": [
+"Litri di fluidi per riflesso",
+"Enoxaparina, morfina, gabapentin, magnesio a dosi abituali: si accumulano",
+"Ignorare la troponina: guardare la variazione"
+],
+"call": [
+"K⁺ ≥ 6,5, edema polmonare, sedute saltate → dialisi subito",
+"Emorragia della fistola > 20 min, ulcera o thrill assente → chirurgo vascolare"
+],
+"out": [
+"K⁺ e glicemia dopo la terapia",
+"Thrill presente",
+"Prossima seduta confermata"
+],
+"kw": [
+"emodialisi",
+"fistola",
+"catetere",
+"seduta saltata",
+"dialisi peritoneale"
+],
+"ref": "UKKA 2023, KDOQI 2019, ISPD 2022",
+"ecg": [
+[
+"T appuntite",
+"peakedT"
+]
+]
+},
+{
+"id": "073",
+"sp": "renal",
+"t": "Macroematuria con coaguli",
+"s": "Sangue visibile nelle urine con coaguli, rischio di ritenzione",
+"sev": "high",
+"k": [
+[
+"Coaguli",
+"origine vescicale, possono ostruire"
+],
+[
+"3 vie 22-24 Fr",
+"il catetere giusto"
+],
+[
+"Indolore",
+"tumore finché non escluso"
+]
+],
+"ask": [
+"Emodinamica, emocromo, gruppo sanguigno",
+"Creatinina, coagulazione",
+"Esame urine e urinocoltura",
+"Ecografia di vescica e reni",
+"Anticoagulanti, trauma, chirurgia urologica recente?"
+],
+"pearl": "L'irrigazione continua non toglie i coaguli: prima lavarli a mano.",
+"steps": [
+{
+"h": "Instabile",
+"d": [
+"Cristalloide bilanciato · 500 ml EV",
+"Emazie se Hb < 7 g/dL"
+],
+"n": "Soglia 8 g/dL se cardiopatico; non aspettarla se sanguina molto."
+},
+{
+"h": "Catetere a 3 vie",
+"d": [
+"Lidocaina gel 2% · 10-20 ml",
+"Foley a 3 vie 22-24 Fr"
+]
+},
+{
+"h": "Lavaggio manuale",
+"d": [
+"NaCl 0,9% · siringhe da 50-60 ml"
+],
+"n": "Iniettare e aspirare finché non escono più coaguli."
+},
+{
+"h": "Poi irrigazione continua",
+"d": [
+"NaCl 0,9% · sacche da 3 L, velocità per urine rosa chiaro"
+],
+"n": "Misurare entrate e uscite ogni ora."
+},
+{
+"h": "In anticoagulante",
+"d": [],
+"n": "Sospendere la dose. Antagonizzare se instabile: vedi protocollo antagonizzazione degli anticoagulanti."
+},
+{
+"h": "Infezione",
+"d": [
+"Ceftriaxone · 1-2 g EV al giorno"
+],
+"n": "Febbre o esame urine positivo."
+}
+],
+"warn": [
+"Catetere sottile: si ostruisce in pochi minuti",
+"Irrigare con il deflusso ostruito: rottura della vescica",
+"Dare la colpa all'anticoagulante: fa sanguinare i tumori, indagare comunque",
+"Acido tranexamico di routine: i coaguli possono ostruire gli ureteri"
+],
+"call": [
+"Coaguli non rimossi, shock o nuova ritenzione → urologo subito",
+"Trauma o nefrectomia parziale recente → angio-TC"
+],
+"out": [
+"Uscite ≥ entrate",
+"Urine rosa chiaro",
+"Hb a 6 h",
+"Cistoscopia e uro-TC prenotate"
+],
+"kw": [
+"sangue nelle urine",
+"coaguli",
+"tumore della vescica",
+"ritenzione",
+"anticoagulanti"
+],
+"ref": "EAU 2024, AABB 2023"
+}
+]

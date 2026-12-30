@@ -1,0 +1,636 @@
+6610	Ischemická NCMP: trombolýza
+6611	Invalidizujúci deficit, naposledy v poriadku pred menej než 4,5 h
+6612	4,5 h
+6613	od posledného videnia v poriadku
+6614	≤ 25 min
+6615	od príchodu po CT mozgu
+6616	≤ 60 min
+6617	od príchodu po ihlu, ideálne ≤ 30
+6618	Presný čas posledného videnia v poriadku, NIHSS
+6619	Najprv glykémia: pod 60 mg/dl (3,3 mmol/l) upraviť a znova vyšetriť
+6620	CT, potom bez odkladu CT angiografia
+6621	INR, trombocyty len pri antikoagulácii alebo podozrení na poruchu
+6622	Rátať od posledného videnia v poriadku, nie od nájdenia.
+6623	TK nad 185/110? Najprv znížiť
+6624	Labetalol · 10-20 mg i.v.
+6625	Urapidil · 12,5-25 mg i.v.
+6626	Vybrať jeden. Labetalol počas 1-2 min. Nikardipín: zvyšovať o 2,5 mg/h každých 5-15 min, max. 15 mg/h.
+6627	CT bez krvi: trombolýza (vybrať jeden)
+6628	Tenektepláza · 0,25 mg/kg i.v., max. 25 mg
+6629	Altepláza · 0,9 mg/kg i.v., max. 90 mg
+6630	Tenektepláza: jeden bolus počas 5 s. Altepláza: 10 % počas 1 min, zvyšok počas 60 min.
+6631	Uzáver veľkej tepny?
+6632	Aj trombektómia, bez čakania na trombolytikum.
+6633	Prvých 24 h
+6634	TK pod 180/105. Kontrola každých 15 min počas 2 h, každých 30 min počas 6 h, potom každú hodinu.
+6635	Bolesť hlavy, vracanie alebo zhoršenie po trombolytiku?
+6636	Kryoprecipitát · 10 jednotiek i.v.
+6637	Kyselina tranexámová · 1 g i.v.
+6638	Zastaviť alteplázu, urgentné CT. Pri krvi: kryoprecipitát počas 10-30 min, kyselina tranexámová počas 10 min.
+6639	Kardiologická dávka tenekteplázy (0,5 mg/kg)
+6640	Antitrombotiká do 24 h po trombolytiku
+6641	INR nad 1,7, trombocyty pod 100000/mm³, DOAK za posledných 48 h: bez trombolytika bez špecialistu
+6642	Bez trombolytika: rozsiahla hypodenzita, endokarditída, disekcia aorty, nádor mozgu, úraz hlavy alebo neurochirurgický výkon za posledných 14 dní
+6643	Uzáver veľkej tepny → ihneď trombektomické centrum
+6644	Neznámy začiatok alebo 4,5-24 h so zachrániteľným tkanivom → iktový tím
+6645	Dávka a hmotnosť dvakrát skontrolované
+6646	Test prehĺtania pred príjmom p.o.
+6647	CT o 24 h pred antitrombotikami
+6648	mŕtvica
+6649	pokles kútika
+6650	afázia
+6651	hemiparéza
+6652	tenektepláza
+6653	altepláza
+6654	Ischemická NCMP mimo časového okna
+6655	Trombolýza nie je možná alebo neinvalidizujúci deficit
+6656	≤ 24 h
+6657	trombektómia je ešte možná
+6658	TK liečiť len nad touto hodnotou
+6659	okno na nasadenie aspirínu
+6660	CT a CT angiografia: uzáver?
+6661	Glykémia pri lôžku
+6662	EKG a troponín: fibrilácia predsiení
+6663	Mimo okna na trombolýzu neznamená mimo okna na trombektómiu.
+6664	Uzáver do 24 h?
+6665	Najprv volať trombektomické centrum, aj pri uzávere a. basilaris.
+6666	Test prehĺtania, potom antiagregancium
+6667	Aspirín · 300 mg p.o.
+6668	Ak prehĺtanie zlyhá: 300 mg rektálne. Potom 75-100 mg denne.
+6669	Ľahká NCMP (NIHSS ≤ 3), nie kardioembolická, bez trombolýzy
+6670	Namiesto kroku 2, do 24 h. Potom aspirín 75-100 mg + klopidogrel 75 mg denne počas 21 dní, potom jeden liek.
+6671	TK nad 220/120?
+6672	Labetalol · 10 mg i.v.
+6673	Vybrať jeden. Labetalol počas 1-2 min. Znížiť len asi o 15 % za 24 h.
+6674	Nad 38 °C: každých 6 h, max. 4 g/deň. Glykémia 140-180 mg/dl (7,8-10 mmol/l). SpO2 ≥ 94 %.
+6675	Znižovať TK 180 alebo 200: zväčší infarkt
+6676	P.o. lieky alebo jedlo pred testom prehĺtania
+6677	Plná dávka heparínu ako rutinná liečba
+6678	Duálna antiagregácia pri veľkom infarkte
+6679	Uzáver na CT angiografii → trombektomické centrum
+6680	Ospalosť pri veľkom alebo mozočkovom infarkte → neurochirurg a JIS
+6681	Test prehĺtania zdokumentovaný
+6682	Pneumatická kompresia pri imobilite
+6683	Atorvastatín 80 mg p.o. denne pri ateroskleróze
+6684	neskorá mŕtvica
+6685	mŕtvica po prebudení
+6686	ľahká mŕtvica
+6687	trombektómia
+6688	Tranzitórny ischemický atak
+6689	Deficit úplne ustúpil, zobrazenie mozgu bez infarktu
+6690	najvyššie riziko NCMP
+6691	ABCD2 ≥ 4
+6692	21 dní
+6693	duálnej antiagregácie
+6694	EKG: fibrilácia predsiení
+6695	CT alebo lepšie difúzna MR
+6696	CT angiografia alebo Doppler krčných tepien
+6697	Riziko prudko klesne, ak sa liečba začne v ten istý deň.
+6698	Potvrdiť, že nezostal deficit
+6699	Pretrvávajúci deficit: aktivovať iktový protokol.
+6700	Vylúčiť krvácanie, potom ABCD2 ≥ 4
+6701	Do 24 h. Potom aspirín 75-100 mg + klopidogrel 75 mg denne počas 21 dní, potom jeden liek.
+6702	ABCD2 pod 4
+6703	Fibrilácia predsiení?
+6704	Namiesto antiagregancií, po vylúčení krvácania. 2,5 mg pri 2 z: vek ≥ 80, hmotnosť ≤ 60 kg, kreatinín ≥ 1,5 mg/dl (133 µmol/l).
+6705	Znížiť dlhodobé riziko
+6706	Atorvastatín · 80 mg p.o. denne
+6707	Liečbu TK začať pred prepustením alebo skoro po ňom.
+6708	Prepustiť bez zobrazenia karotíd
+6709	Označiť za TIA izolovanú synkopu, zmätenosť alebo závrat
+6710	Duálna antiagregácia celé mesiace: krvácanie bez prínosu
+6711	Spoliehať sa len na nízke ABCD2: stenóza karotídy alebo FP je aj tak vysoké riziko
+6712	Opakované alebo pribúdajúce epizódy → prijať, iktový tím
+6713	Symptomatická stenóza karotídy ≥ 50 % → cievny chirurg, ideálne do 2 týždňov
+6714	Normálne neurologické vyšetrenie
+6715	Skontrolované EKG a zobrazenie ciev
+6716	Iktová ambulancia do 24-48 h alebo prijatie
+6717	TIA
+6718	malá mŕtvica
+6719	prechodná slabosť
+6720	amaurosis fugax
+6721	prechodná afázia
+6722	Intracerebrálne krvácanie
+6723	Krv na CT, bez úrazu
+6724	130-140 mmHg
+6725	cieľový systolický TK
+6726	po prvý liek na TK a zrušenie antikoagulácie
+6727	≥ 15 ml
+6728	mozoček: operácia
+6729	Ihneď CT, CT angiografia, ak je dostupná
+6730	GCS, zrenice, NIHSS
+6731	Ktoré antikoagulancium, čas poslednej dávky
+6732	Hematóm rastie skoro: TK a zrušenie antikoagulácie naraz.
+6733	Intubovať pri GCS ≤ 8 alebo nechránených dýchacích cestách. Hlava 30°.
+6734	Systolický 140-220: znížiť na 130-140
+6735	Vybrať jeden. Labetalol počas 1-2 min. Nikardipín: zvyšovať o 2,5 mg/h každých 5-15 min, max. 15 mg/h. Cieľ do 30-60 min. Nad 220: pomalšie.
+6736	Warfarín, INR ≥ 2
+6737	4-faktorový PCC · 25-50 IU/kg i.v.
+6738	Vitamín K · 10 mg i.v.
+6739	INR 1,3-1,9: 10-20 IU/kg. Vitamín K v 50 ml fyziologického roztoku počas 20-30 min. Bez PCC: plazma 10-15 ml/kg i.v.
+6740	Priame antikoagulancium
+6741	Apixabán alebo rivaroxabán: 4-faktorový PCC · 50 IU/kg i.v.
+6742	Idarucizumab: dve liekovky 2,5 g, každá 5-10 min. Ak nie je dostupný: PCC 50 IU/kg.
+6743	Heparín
+6744	Protamín · 1 mg na 100 IU i.v., max. 50 mg
+6745	Rátať posledné 2-3 h. Počas 10 min.
+6746	Klesnúť pod 130 mmHg systolického TK
+6747	Čakať so zrušením antikoagulácie na INR
+6748	Trombocyty pre aspirín bez operácie: škodia
+6749	Kortikoidy alebo preventívne antiepileptiká
+6750	Mozoček ≥ 15 ml, hydrocefalus alebo zhoršenie → ihneď neurochirurg
+6751	Všetky ostatné → iktová jednotka alebo JIS
+6752	Systolický 130-140 a stabilný
+6753	INR znova po PCC
+6754	CT znova o 6-24 h
+6755	hemoragická mŕtvica
+6756	krvácanie do mozgu
+6757	Najhoršia bolesť hlavy v živote, náhly začiatok
+6758	CT ho takmer vylúči
+6759	< 160 mmHg
+6760	systolický TK pred ošetrením aneuryzmy
+6761	60 mg / 4 h
+6762	nimodipín počas 21 dní
+6763	Ihneď natívne CT
+6764	CT negatívne a viac než 6 h: lumbálna punkcia alebo CT angiografia
+6765	CT angiografia, ak sa potvrdí krv
+6766	EKG, troponín, sodík, koagulácia
+6767	Zabíja opätovné krvácanie v prvých 24 h: aneuryzmu ošetriť včas.
+6768	Dýchacie cesty a stupeň
+6769	GCS, zrenice, Hunt-Hess. Hlava 30°, tichá miestnosť.
+6770	Paracetamol · 1 g i.v.
+6771	Ondansetrón · 4 mg i.v.
+6772	Paracetamol počas 15 min. Fentanyl a ondansetrón pomaly, aspoň 2 min.
+6773	Systolický nad 160?
+6774	Vybrať jeden. Labetalol počas 1-2 min. Vyhnúť sa výkyvom a hypotenzii: MAP nad 65 mmHg.
+6775	Predísť oneskorenej ischémii
+6776	Nimodipín · 60 mg p.o. každé 4 h
+6777	Počas 21 dní. Ak TK klesne: 30 mg každé 2 h. Sondou, ak neprehĺta.
+6778	Antikoagulovaný?
+6779	Okamžite zrušiť účinok ako pri intracerebrálnom krvácaní.
+6780	Nimodipínové kapsuly podané i.v.: smrteľné, len p.o. alebo sondou
+6781	Skončiť pri negatívnom CT urobenom po 6 h
+6782	Označiť ju za migrénu, lebo bolesť ustúpila
+6783	Obmedziť tekutiny pri nízkom sodíku: spôsobí ischémiu
+6784	Akákoľvek subarachnoidálna krv → neurochirurg a endovaskulárne centrum
+6785	Ospalosť alebo hydrocefalus → ihneď vonkajšia komorová drenáž
+6786	Ošetrenie aneuryzmy naplánované do 24 h
+6787	Neurologická kontrola každú hodinu
+6788	Sodík dvakrát denne
+6789	TK pod 160 a bez hypotenzie
+6790	SAK
+6791	blesková bolesť hlavy
+6792	stuhnutá šija
+6793	aneuryzma
+6794	najhoršia bolesť hlavy
+6795	Status epilepticus
+6796	Záchvat ≥ 5 min alebo bez úpravy medzi záchvatmi
+6797	5 min
+6798	začať liečbu
+6799	20 min
+6800	beží druhá línia
+6801	40 min
+6802	anestézia a intubácia
+6803	Glykémia v prvej minúte
+6804	Sodík, vápnik, horčík, ABR
+6805	Hladiny liekov, tehotenský test
+6806	CT po zvládnutí
+6807	Obvyklá chyba: príliš malá prvá dávka.
+6808	0-5 min: ABC a glykémia
+6809	Glukóza · 25 g i.v.
+6810	Len pod 60 mg/dl (3,3 mmol/l): 50 ml 50 %. Alkohol alebo malnutrícia: tiamín 100 mg i.v.
+6811	Nad 20 týždňov gravidity alebo po pôrode: najprv magnézium
+6812	Síran horečnatý · 4 g i.v.
+6813	V 100 ml počas 15-20 min, potom 1 g/h.
+6814	5-20 min: prvá línia, vybrať jeden
+6815	Midazolam · 10 mg i.m.
+6816	Lorazepam · 0,1 mg/kg i.v., max. 4 mg
+6817	Diazepam · 0,15-0,2 mg/kg i.v., max. 10 mg
+6818	Midazolam, ak nie je i.v. prístup (nad 40 kg, raz). I.v. počas 2-5 min, raz opakovať po 5 min.
+6819	20-40 min: druhá línia, vybrať jeden
+6820	Levetiracetam · 60 mg/kg i.v., max. 4500 mg
+6821	Valproát · 40 mg/kg i.v., max. 3000 mg
+6822	Fenytoín · 20 mg/kg i.v., max. 2000 mg
+6823	Prvé dva: 100 ml fyziologického roztoku, 10-15 min. Fenytoín: len vo fyziologickom roztoku, max. 50 mg/min (25 u starších alebo pri ochorení srdca), monitorovať EKG a TK.
+6824	Nad 40 min: tretia línia, intubovať
+6825	Midazolam · 0,2 mg/kg i.v.
+6826	Propofol · 1-2 mg/kg i.v.
+6827	Potom midazolam 0,05-2 mg/kg/h alebo propofol 1-4 mg/kg/h, s EEG.
+6828	Deliť benzodiazepín po 1-2 mg
+6829	Valproát v gravidite alebo pri ochorení pečene
+6830	Fenytoín pri toxických kŕčoch
+6831	Prehliadnuť nekonvulzívny status
+6832	Bez odpovede na druhú líniu → JIS
+6833	Nepreberá sa do 30-60 min → urgentné EEG
+6834	Zistená príčina
+6835	Liek druhej línie podaný, aj keď záchvat ustal
+6836	Dýchacie cesty bezpečné
+6837	konvulzia
+6838	epilepsia
+6839	záchvat
+6840	postiktálny stav
+6841	status
+6842	Prvý záchvat, už upravený
+6843	Prvý záchvat, normálne vyšetrenie, východiskový stav
+6844	Glykémia
+6845	a sodík ako prvé
+6846	pred prepustením u dospelých
+6847	Bez liekov
+6848	pri normálnom vyšetrení a testoch
+6849	Výpoveď svedka: čo videl, ako dlho, ako sa prebral
+6850	Glykémia pri lôžku, sodík, vápnik
+6851	Tehotenský test a EKG
+6852	Natívne CT
+6853	Alkohol, tramadol, bupropión, abstinencia
+6854	Jeden neprovokovaný záchvat nie je epilepsia a na urgente zvyčajne nepotrebuje liečbu.
+6855	Bol to naozaj záchvat?
+6856	Pohryznutie jazyka zboku a následná zmätenosť: záchvat. Bledosť, rýchla úprava: synkopa. Skontrolovať QT.
+6857	Upraviť spúšťač
+6858	Pod 60 mg/dl (3,3 mmol/l). Sodík pod 120 so záchvatom: pozri protokol hyponatriémie.
+6859	Súvisí s alkoholom
+6860	Lorazepam · 2 mg i.v.
+6861	Pomaly počas 2 min. Znižuje recidívu. Pridať tiamín 100 mg i.v.
+6862	Lézia na CT alebo predchádzajúce záchvaty?
+6863	Levetiracetam · 500 mg p.o. každých 12 h
+6864	Začať po porade s neurológom. Pri klírense kreatinínu pod 30 ml/min polovica.
+6865	Lorazepam · 4 mg i.v.
+6866	Počas 2 min. Ak trvá ≥ 5 min, protokol status epilepticus.
+6867	Označiť synkopu so zášklbmi za epilepsiu
+6868	Prepustiť bez EKG alebo tehotenského testu
+6869	Prepustiť s horúčkou, bolesťou hlavy, HIV alebo na antikoagulanciách bez indikovaného zobrazenia alebo lumbálnej punkcie
+6870	Zabudnúť na zadnú luxáciu ramena
+6871	Ložiskový deficit, horúčka, druhý záchvat alebo neúplná úprava → prijať
+6872	Lézia na CT → neurológ alebo neurochirurg
+6873	Normálne vyšetrenie a východiskový duševný stav
+6874	Neviesť vozidlo, vyhýbať sa výškam a plávaniu osamote až do kontroly
+6875	Ambulantné EEG a MR
+6876	Prepustenie so sprievodom
+6877	prvý záchvat
+6878	pohryznutý jazyk
+6879	Známy priebeh, normálne neurologické vyšetrenie
+6880	prochlórperazín
+6881	trvanie infúzie: menej akatízie
+6882	0 opioidov
+6883	zhoršujú ju
+6884	Je to obvyklá migréna? Ak nie, protokol varovných príznakov
+6885	Úplné neurologické vyšetrenie, šija a teplota
+6886	Triptány alebo ergotamíny za posledných 24 h
+6887	Antiemetikum lieči bolesť, nielen vracanie.
+6888	Prvá línia, vybrať jeden
+6889	Prochlórperazín · 10 mg i.v.
+6890	Metoklopramid · 10 mg i.v.
+6891	V 50-100 ml fyziologického roztoku počas 15 min. Nepokoj: difenhydramín 25 mg i.v. počas 2 min.
+6892	Pridať protizápalový liek
+6893	Ketorolak · 15-30 mg i.v.
+6894	Počas 1-2 min. Nie pri ochorení obličiek, vrede, antikoagulácii alebo gravidite.
+6895	Bez cievneho ochorenia a bez triptánu za 24 h
+6896	Sumatriptán · 6 mg s.c.
+6897	Možno raz opakovať po 1 h, max. 12 mg za 24 h.
+6898	Nezlepšuje sa, alebo prvá línia, ak ju ovládate
+6899	Blokáda okcipitálneho nervu: bupivakaín 0,5 % · 2-3 ml na každú stranu
+6900	N. occipitalis major, najprv aspirovať.
+6901	Znížiť riziko recidívy
+6902	Jednorazovo, počas 2-5 min.
+6903	Morfín, hydromorfón alebo tramadol: menšia úľava a viac návratov
+6904	Triptány pri koronárnej chorobe, NCMP alebo nekontrolovanej hypertenzii
+6905	Triptán do 24 h od ergotamínu
+6906	Označiť za migrénu každú bolesť hlavy, ktorá ustúpi
+6907	Nový deficit, horúčka alebo iná než obvykle → protokol varovných príznakov
+6908	Nad 72 h alebo bez odpovede → neurológ
+6909	Bolesť zmiernená a toleruje tekutiny
+6910	Zopakované normálne vyšetrenie
+6911	Akútne lieky ≤ 2 dni v týždni
+6912	Vie, kedy sa vrátiť
+6913	svetloplachosť
+6914	aura
+6915	hemikránia
+6916	Blesková bolesť hlavy a varovné príznaky
+6917	Bolesť vrcholí do 1 min alebo akýkoľvek varovný príznak
+6918	< 1 min
+6919	do maxima bolesti
+6920	nová bolesť hlavy: myslieť na temporálnu arteritídu
+6921	Normálne CT
+6922	prípad neuzatvára
+6923	CT angiografia hlavy a krku, venózna fáza
+6924	Lumbálna punkcia, ak je CT negatívne a viac než 6 h
+6925	FW a CRP vo veku nad 50
+6926	Karboxyhemoglobín, ak je chorých viac ľudí
+6927	Aj disekcia, venózna trombóza a vazokonstrikcia majú normálne CT.
+6928	Prejsť varovné príznaky
+6929	Horúčka, deficit, edém papily, nádor, HIV, gravidita alebo šestonedelie, antikoagulanciá, námaha.
+6930	Horúčka alebo stuhnutá šija: nečakať
+6931	Ceftriaxón · 2 g i.v.
+6932	Vankomycín · 25-30 mg/kg i.v.
+6933	Dexametazón najprv alebo súčasne. Ceftriaxón počas 30 min, vankomycín 15 mg/min alebo pomalšie. Nad 50 alebo imunosupresia: ampicilín 2 g i.v.
+6934	Nad 50 s bolesťou čeľuste alebo stratou zraku
+6935	Metylprednizolón · 1 g i.v.
+6936	Prednizón · 60 mg p.o.
+6937	Strata zraku: i.v. v 250 ml počas ≥ 1 h, denne 3 dni. Inak p.o.
+6938	Potvrdená venózna trombóza
+6939	Aj pri hemoragickom infarkte. Pri klírense pod 30 ml/min každých 24 h.
+6940	Počas 15 min. Bez triptánov, kým sa nevylúči vazokonstrikcia.
+6941	Prepustiť, lebo analgetikum zabralo
+6942	Čakať s kortikoidmi na biopsiu
+6943	Prehliadnuť akútny glaukóm: pozrieť oko
+6944	Popôrodná bolesť hlavy označená za tenznú
+6945	Krv, disekcia alebo trombóza → neurochirurg alebo iktový tím
+6946	Strata zraku → ihneď oftalmológ
+6947	Príčina určená alebo vylúčená
+6948	Očné pozadie a zorné pole
+6949	Jasné pokyny na návrat
+6950	náhla bolesť hlavy
+6951	temporálna arteritída
+6952	disekcia
+6953	venózna trombóza
+6954	RCVS
+6955	Akútne vertigo
+6956	Je to ucho alebo mozoček?
+6957	HINTS
+6958	len pri práve prítomnom nystagme
+6959	polohové: Dix-Hallpike
+6960	Nedokáže chodiť
+6961	myslieť na NCMP
+6962	Trvalé alebo v záchvatoch? Čo ho spúšťa?
+6963	Chôdza: dokáže sám sedieť a chodiť?
+6964	Trvalé s nystagmom: HINTS
+6965	Záchvaty pri zmene polohy: Dix-Hallpike
+6966	Pri trvalom vertigu je zlým znamením normálny head impulse test.
+6967	Nejaký centrálny príznak?
+6968	Normálny head impulse test, nystagmus meniaci smer, vertikálna odchýlka očí, nová hluchota, deficit alebo nechodí: liečiť ako NCMP.
+6969	Polohové, zadný kanálik
+6970	Epleyho manéver na postihnutej strane. Ak pretrváva, opakovať. Lieky netreba.
+6971	Vracanie a nauzea
+6972	Vybrať jeden. Ondansetrón počas 2-5 min. Metoklopramid počas 15 min.
+6973	Trvalé vertigo, krátkodobá úľava
+6974	Dimenhydrinát · 50 mg i.v. alebo i.m.
+6975	Diazepam · 5 mg p.o.
+6976	I.v. v 10 ml fyziologického roztoku počas 2 min. Najviac 2-3 dni: spomaľuje kompenzáciu.
+6977	Vestibulárna neuritída do 72 h
+6978	Prednizón · 60 mg p.o. denne
+6979	5 dní, potom počas 5 znižovať. Slabé dôkazy: rozhodnúť s pacientom.
+6980	Natívne CT na vylúčenie NCMP v zadnej jame: väčšinu prehliadne
+6981	HINTS u pacienta bez aktuálneho vertiga alebo nystagmu
+6982	Týždne sedatív
+6983	Prepustiť niekoho, kto nedokáže chodiť
+6984	Akýkoľvek centrálny príznak → MR s difúziou a angiografiou, neurológ
+6985	Náhla hluchota → najprv NCMP, potom ORL
+6986	Chodí bez pomoci
+6987	Zapísaný HINTS alebo Dix-Hallpike
+6988	Neviesť vozidlo, kým trvajú príznaky
+6989	závrat
+6990	BPPV
+6991	vestibulárna neuritída
+6992	nystagmus
+6993	mŕtvica v mozočku
+6994	Vzostupná slabosť so slabými alebo chýbajúcimi reflexmi
+6995	< 20 ml/kg
+6996	vitálna kapacita: intubovať
+6997	0,4 g/kg
+6998	IVIG denne počas 5 dní
+6999	4 týždne
+7000	vrchol slabosti
+7001	Vitálna kapacita a inspiračný tlak hneď, potom každých 4-6 h
+7002	Reflexy, flexia krku, prehĺtanie, chôdza
+7003	Draslík, horčík, fosfát, CK
+7004	Lumbálna punkcia: vysoký proteín, málo buniek
+7005	Normálna saturácia kyslíka je falošné upokojenie: klesá posledná.
+7006	Dokáže dýchať?
+7007	Vitálna kapacita pod 20 ml/kg, inspiračný tlak slabší než -30 cmH2O, exspiračný pod 40 alebo pokles o 30 %: elektívna intubácia.
+7008	Intubácia
+7009	Rátať s veľkými výkyvmi TK: pri nestabilite znížiť dávku ketamínu.
+7010	Nedokáže sám chodiť, prvé 2 týždne
+7011	Imunoglobulín · 0,4 g/kg/deň i.v.
+7012	Počas 5 dní, pomalý začiatok. Plazmaferéza (4-5 sedení, do 4 týždňov) je rovnocenná.
+7013	Predchádzať a zmierniť
+7014	Enoxaparín · 40 mg s.c. denne
+7015	Gabapentín · 300 mg p.o. každých 8 h
+7016	Neuropatická bolesť je častá. Pri zlyhaní obličiek oba upraviť.
+7017	Nestabilný TK alebo rytmus
+7018	Malé dávky krátkodobo pôsobiacich liekov. Bradykardia pri odsávaní: atropín 0,5-1 mg i.v.
+7019	Suxametónium: smrteľná hyperkaliémia
+7020	Kortikosteroidy: nepomáhajú
+7021	Čakať na lumbálnu punkciu: proteín môže byť v prvom týždni normálny
+7022	Kombinovať plazmaferézu a potom IVIG
+7023	Klesajúca vitálna kapacita, slabosť tváre alebo prehĺtania, dysautonómia → JIS
+7024	Každé podozrenie → neurológ a prijatie
+7025	Vitálna kapacita zapisovaná každých 4-6 h
+7026	Posúdené prehĺtanie
+7027	Kontinuálne EKG a TK
+7028	Senzitívna úroveň alebo zvierače → MR miechy
+7029	vzostupná obrna
+7030	areflexia
+7031	slabosť
+7032	mravčenie
+7033	postinfekčná
+7034	Myastenická kríza
+7035	Myasténia so zlyhaním dýchania alebo prehĺtania
+7036	vitálna kapacita: JIS
+7037	< 15 ml/kg
+7038	2 g/kg
+7039	IVIG spolu, počas 2-5 dní
+7040	Vitálna kapacita a inspiračný tlak každé 2-4 h
+7041	Flexia krku, narátať do 20 na jeden nádych, prehĺtanie
+7042	ABR: vzostup CO2 je neskorý
+7043	Spúšťač: infekcia, nový liek, operácia
+7044	Pacient vyzerá pokojne, lebo tvárové svaly nedokážu vyjadriť tieseň.
+7045	Včas podporiť dýchanie
+7046	Posadiť, odsávať, NIV skôr, než CO2 prekročí 45 mmHg, ak sú sekréty zvládnuté. Intubovať elektívne.
+7047	Rokurónium · 0,6 mg/kg i.v.
+7048	Rokurónium v polovičnej dávke: veľmi citliví, dlhý účinok. Zrušenie: sugamadex 2-4 mg/kg i.v.
+7049	Prerušiť pyridostigmín
+7050	Počas intubácie alebo pri množstve sekrétov. Pri zlepšení znova nasadiť.
+7051	Rýchla imunoterapia, vybrať jednu
+7052	Plazmaferéza · 5 sedení
+7053	Imunoglobulín · 0,4 g/kg/deň i.v., 5 dní
+7054	Plazmaferéza účinkuje rýchlejšie. IVIG začať pomaly.
+7055	Liečiť infekciu
+7056	V 100 ml počas 30 min. Voliť lieky, ktoré neblokujú nervovosvalové spojenie.
+7057	Fluórchinolóny, makrolidy, aminoglykozidy, i.v. magnézium, betablokátory: respiračné zlyhanie
+7058	Vysoké dávky kortikoidov bez zaistených dýchacích ciest
+7059	Spoliehať sa na SpO2 alebo ABR
+7060	Suxametónium v bežnej dávke: nepredvídateľná odpoveď
+7061	Vitálna kapacita pod 20 ml/kg alebo zlé prehĺtanie → JIS
+7062	Každá kríza → neurológ kvôli plazmaferéze alebo IVIG
+7063	Vývoj vitálnej kapacity
+7064	Nové lieky skontrolované po jednom
+7065	Nič per os pri zlom prehĺtaní
+7066	ptóza
+7067	diplopia
+7068	dysfágia
+7069	myasthenia gravis
+7070	Akútna kompresia miechy
+7071	Slabé nohy, senzitívna úroveň, retencia alebo sedlovitá anestézia
+7072	16 mg
+7073	dexametazón pri metastáze
+7074	> 200 ml
+7075	reziduum: podozrenie na cauda equina
+7076	Celá chrbtica
+7077	MR, nielen bolestivá úroveň
+7078	Urgentná MR celej chrbtice
+7079	Močové reziduum, perineálna citlivosť, tonus zvierača
+7080	Presný čas straty sily v nohách
+7081	CRP, hemokultúry pri horúčke, INR
+7082	Nádor, injekčné užívanie drog, antikoagulanciá
+7083	Kto príde na operáciu po vlastných, po vlastných aj odíde. Kto príde ochrnutý, zriedka sa upraví.
+7084	Chrániť chrbticu
+7085	Pri nestabilite alebo úraze ležať rovno v osi. Pri retencii močový katéter.
+7086	Metastáza s deficitom
+7087	Dexametazón · 16 mg p.o. alebo i.v.
+7088	I.v. počas 5 min. Potom 16 mg denne v 1-2 dávkach až do operácie alebo rádioterapie.
+7089	Epidurálny absces: kultivácie, potom antibiotiká
+7090	Ceftriaxón · 2 g i.v. každých 12 h
+7091	Vankomycín 15 mg/min alebo pomalšie. Ceftriaxón počas 30 min. Pri deficite alebo sepse neodkladať.
+7092	Epidurálny hematóm
+7093	Okamžite zrušiť účinok antikoagulancia a operovať.
+7094	Morfín · 2-5 mg i.v.
+7095	Morfín každých 5-10 min podľa účinku. Paracetamol počas 15 min.
+7096	Čakať na inkontinenciu: je to neskorý príznak
+7097	MR len drieku pri slabosti nôh
+7098	Rutinné vysoké dávky metylprednizolónu pri úraze
+7099	Kortikoidy pred biopsiou pri pravdepodobnom lymfóme bez deficitu
+7100	Potvrdená kompresia → ihneď spinálny chirurg
+7101	Metastatická → onkológ a rádioterapia v ten istý deň
+7102	Sila, úroveň a zvierače zapísané s časom
+7103	Mechúr vyprázdnený
+7104	MR hotová alebo preklad prijatý
+7105	cauda equina
+7106	paraparéza
+7107	retencia moču
+7108	epidurálny absces
+7109	metastáza
+7110	Intrakraniálna hypertenzia a herniácia
+7111	Klesajúce vedomie, rozšírená zrenica, patologické postúry
+7112	Hlava 30°
+7113	krk rovno, prvý krok
+7114	0,5-1 g/kg
+7115	manitol
+7116	PaCO2 30-35
+7117	len ako premostenie
+7118	GCS a zrenice každých 15 min
+7119	CT hneď po zaistení dýchacích ciest
+7120	Sodík, osmolalita, glykémia, ABR
+7121	Koagulácia a antikoagulanciá
+7122	Bradykardia s hypertenziou a nepravidelným dýchaním: už herniuje.
+7123	Jednoduché opatrenia
+7124	Hlava 30°, krk v strednej čiare, uvoľniť golier a fixáciu kanyly. SpO2 ≥ 94 %, systolický ≥ 110 mmHg.
+7125	Dýchacie cesty, GCS ≤ 8
+7126	Pri nízkom TK: ketamín 1-2 mg/kg i.v. namiesto propofolu. Vyhnúť sa hypotenzii.
+7127	Osmoterapia, vybrať jednu
+7128	Manitol 20 % · 0,5-1 g/kg i.v.
+7129	NaCl 3 % · 250 ml i.v.
+7130	NaCl 23,4 % · 30 ml i.v.
+7131	Počas 10-20 min. 23,4 % len centrálnym katétrom. Pri hypotenzii hypertonický NaCl.
+7132	Zrenica stále rozšírená
+7133	Hyperventilovať na PaCO2 30-35 mmHg len cestou na operáciu.
+7134	Edém pri nádore
+7135	Potom 4 mg každých 6 h. Nie pri NCMP, krvácaní alebo úraze.
+7136	Lumbálna punkcia pred CT
+7137	Hypotonické alebo glukózové roztoky
+7138	Dlhá hyperventilácia: spôsobuje ischémiu
+7139	Nitroprusid alebo znižovanie TK pri Cushingovom reflexe
+7140	Akýkoľvek príznak herniácie → ihneď neurochirurg, aj pred popisom CT
+7141	Hydrocefalus → komorová drenáž
+7142	Zrenice skontrolované po každej dávke
+7143	Sodík pod 155-160 mEq/l
+7144	MAP ≥ 80 mmHg
+7145	Diuréza katétrom po manitole
+7146	herniácia
+7147	Cushingov reflex
+7148	Kóma neznámej príčiny
+7149	GCS ≤ 8 bez jasnej príčiny
+7150	v prvej minúte
+7151	Zrenice
+7152	štrukturálna či toxická?
+7153	A. basilaris
+7154	NCMP, ktorá sa prehliada
+7155	Zrenice, postavenie očí, odpoveď na každej strane
+7156	ABR s CO a laktátom, sodík, vápnik, amoniak
+7157	EKG: QRS a QT
+7158	CT plus CT angiografia
+7159	Normálne CT: a. basilaris, nekonvulzívny záchvat, otrava, infekcia.
+7160	ABC a krk
+7161	Kyslík, teplota, golier pri možnom úraze.
+7162	Čo sa dá zvrátiť hneď
+7163	Naloxón · 0,04-0,4 mg i.v.
+7164	Tiamín · 200 mg i.v.
+7165	Glukóza pod 60 mg/dl (3,3 mmol/l). Naloxón každé 2-3 min pri pomalom dýchaní. Tiamín v 100 ml počas 30 min.
+7166	Nechráni si dýchacie cesty
+7167	Pred relaxáciou zapísať neurologické vyšetrenie.
+7168	Horúčka alebo bez vysvetlenia
+7169	Aciklovir · 10 mg/kg i.v.
+7170	Najprv dexametazón 10 mg i.v. Ceftriaxón počas 30 min, aciklovir počas 1 h, vankomycín 15 mg/min alebo pomalšie. Nad 50: pridať ampicilín 2 g i.v.
+7171	Deviácia očí alebo jemné zášklby
+7172	Počas 2 min. Liečiť ako status a žiadať EEG.
+7173	Flumazenil ako test: kŕče
+7174	Zvaliť to na alkohol bez CT alebo glykémie
+7175	CT s nechránenými dýchacími cestami
+7176	Bez CT angiografie pri kmeňových príznakoch
+7177	Uzáver a. basilaris → trombektomické centrum
+7178	Expanzia alebo herniácia → neurochirurg
+7179	Príčina nezistená → JIS, punkcia, EEG
+7180	Anamnéza: lieky, kedy bol naposledy v poriadku
+7181	Zapísaná príčina alebo plán
+7182	v bezvedomí
+7183	nereaguje
+7184	nízke GCS
+7185	sopor
+7186	predávkovanie
+7187	Bellova obrna
+7188	Celá polovica tváre vrátane čela
+7189	Čelo
+7190	postihnuté: periférna
+7191	na začatie kortikoidov
+7192	Oko
+7193	je to, čo sa stratí
+7194	Vie zvraštiť čelo a zavrieť oko?
+7195	Zvyšok neurologického vyšetrenia vrátane chôdze
+7196	Pozrieť ucho a podnebie, či sú vezikuly
+7197	Glykémia u diabetika
+7198	Začiatok: hodiny, nie mesiace
+7199	Ak je čelo ušetrené, je to NCMP, kým sa nedokáže opak.
+7200	Potvrdiť, že je periférna a izolovaná
+7201	Akákoľvek slabosť končatiny, diplopia, vertigo alebo dyzartria: protokol NCMP.
+7202	Kortikoid do 72 h
+7203	5 dní, potom znižovať o 10 mg za deň (spolu 10 dní). Alternatíva: prednizolón 50 mg p.o. denne počas 10 dní.
+7204	Ťažká alebo úplná obrna: pridať antivirotikum
+7205	Valaciklovir · 1 g p.o. každých 8 h
+7206	7 dní. Nikdy samotný. Pri zlyhaní obličiek upraviť.
+7207	Vezikuly alebo silná bolesť ucha (Ramsay Hunt)
+7208	7-10 dní, kontrola ORL.
+7209	Chrániť oko
+7210	Cez deň umelé slzy každé 1-2 h, na noc masť a prelepenie, vonku okuliare.
+7211	Zabudnúť na ochranu oka: vred rohovky
+7212	Antivirotikum bez kortikoidu
+7213	Nekontrolovať glykémiu diabetika na kortikoidoch
+7214	Označiť za Bellovu obrnu pomaly postupujúcu alebo obojstrannú obrnu
+7215	Červené alebo bolestivé oko → oftalmológ do 24 h
+7216	Obojstranná, recidivujúca alebo s inými nervami → neurológ
+7217	Zvyšok vyšetrenia normálny
+7218	Pokyny k oku odovzdané a pochopené
+7219	Kontrola o 1-2 týždne
+7220	Bez úpravy o 3 mesiace → špecialista
+7221	obrna tváre
+7222	nezavrie oko
+7223	Ramsay Hunt
+7224	krivé ústa
+7225	Agitovaný pacient
+7226	Nebezpečný sebe alebo iným, slová ho neupokoja
+7227	najprv skúsiť rozhovor
+7228	a SpO2: vždy
+7229	prehodnotiť po každej dávke
+7230	Glykémia, SpO2, teplota, pulz čo najskôr
+7231	Somatická príčina? Horúčka, dezorientácia, abnormálne vitálne funkcie, nad 45 bez anamnézy
+7232	Alkohol, stimulanciá, abstinencia
+7233	Po upokojení EKG: QTc
+7234	Bez psychiatrickej anamnézy: somatická príčina, kým sa nedokáže opak.
+7235	Deeskalácia
+7236	Hovorí jeden, odstup dvoch natiahnutých rúk, voľný východ, ponúknuť možnosti. Ochranka mimo dohľadu.
+7237	Prijíma lieky p.o.
+7238	Lorazepam · 1-2 mg p.o.
+7239	Olanzapín · 10 mg p.o.
+7240	Vybrať jeden. Lorazepam: abstinencia alebo stimulanciá. Olanzapín: psychóza.
+7241	Odmieta: intramuskulárne, vybrať jednu možnosť
+7242	Droperidol · 5 mg i.m. + midazolam · 5 mg i.m.
+7243	Haloperidol · 5 mg i.m. + midazolam · 5 mg i.m.
+7244	Olanzapín · 10 mg i.m. samotný
+7245	Podľa potreby raz opakovať po 15-20 min (olanzapín: po 2 h). Nad 65 alebo krehký: polovica dávky alebo menej.

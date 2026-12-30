@@ -1,0 +1,2444 @@
+[
+{
+"id": "021",
+"sp": "pneumo",
+"t": "Astma-aanval, matig tot ernstig",
+"s": "Piepen en dyspneu, praat nog en is alert",
+"sev": "high",
+"k": [
+[
+"Piekstroom ≤ 50%",
+"ernstige aanval"
+],
+[
+"93-95%",
+"streef-SpO₂"
+],
+[
+"Binnen 1 uur",
+"systemische steroïden"
+]
+],
+"ask": [
+"Piekstroom voor en na behandeling",
+"SpO₂, ademfrequentie, hartfrequentie, hulpademhalingsspieren",
+"Bloedgas bij piekstroom < 50% of geen respons",
+"X-thorax alleen bij koorts, asymmetrie of slechte respons",
+"K⁺ bij herhaald salbutamol"
+],
+"pearl": "Een normaal PaCO₂ bij een benauwde astmapatiënt is niet geruststellend: het betekent uitputting.",
+"steps": [
+{
+"h": "Zuurstof",
+"d": [
+"Titreren tot SpO₂ 93-95%"
+]
+},
+{
+"h": "Bronchusverwijder elke 20 min, 3 rondes",
+"d": [
+"Salbutamol · 4-10 pufs met voorzetkamer",
+"of Salbutamol verneveld · 2,5-5 mg"
+],
+"n": "Daarna elke 1-4 uur op geleide van respons."
+},
+{
+"h": "Ernstig: aan elke ronde toevoegen",
+"d": [
+"Ipratropium verneveld · 0,5 mg"
+],
+"n": "Of 4-8 pufs van 20 mcg. Eerste 3 rondes."
+},
+{
+"h": "Steroïden binnen het eerste uur",
+"d": [
+"Prednison · 40-50 mg oraal"
+],
+"n": "Kan niet slikken: hydrocortison 100 mg i.v. elke 6 uur of methylprednisolon 40 mg i.v."
+},
+{
+"h": "Na 1 uur nog ernstig",
+"d": [
+"Magnesiumsulfaat · 2 g i.v. in 20 min"
+],
+"n": "In 100 ml NaCl 0,9%. RR bewaken."
+},
+{
+"h": "Naar huis bij piekstroom > 60-80%, SpO₂ > 94% zonder zuurstof",
+"d": [
+"Prednison · 40-50 mg oraal per dag gedurende 5-7 dagen",
+"Inhalatiecorticosteroïd-formoterol"
+]
+}
+],
+"warn": [
+"Ontslag met alleen salbutamol, zonder inhalatiecorticosteroïd",
+"Een onrustige astmapatiënt sederen: onrust is hypoxie",
+"Routinematig antibiotica of aminofylline i.v.",
+"Vertrouwen op een stille thorax"
+],
+"call": [
+"Sufheid, stille thorax, SpO₂ < 92% met zuurstof of stijgend PaCO₂ → levensbedreigend astma, IC"
+],
+"out": [
+"Piekstroom 1 uur na de laatste dosis",
+"Inhalatietechniek gecontroleerd",
+"Schriftelijk actieplan",
+"Controle over 2-7 dagen"
+],
+"kw": [
+"piepende ademhaling",
+"bronchospasme",
+"kortademigheid",
+"piekstroom"
+],
+"ref": "GINA 2025, BTS/SIGN 2019"
+},
+{
+"id": "022",
+"sp": "pneumo",
+"t": "Levensbedreigend astma",
+"s": "Stille thorax, uitputting, sufheid, SpO₂ < 92%",
+"sev": "max",
+"k": [
+[
+"Piekstroom < 33%",
+"of niet kunnen blazen"
+],
+[
+"PaCO₂ ≥ 45",
+"mmHg: stilstand is nabij"
+],
+[
+"6-10/min",
+"beademingsfrequentie"
+]
+],
+"ask": [
+"Arterieel bloedgas",
+"X-thorax op bed of echo: pneumothorax",
+"K⁺, glucose, lactaat",
+"ECG en continue bewaking"
+],
+"pearl": "Na intubatie is hypotensie airtrapping tot het tegendeel bewezen is: ontkoppel en laat de thorax leeglopen.",
+"steps": [
+{
+"h": "High-flow zuurstof + continu vernevelen",
+"d": [
+"Salbutamol verneveld · 10-15 mg in 1 uur",
+"Ipratropium verneveld · 0,5 mg elke 20 min x 3"
+],
+"n": "Dan ipratropium elke 4-6 uur."
+},
+{
+"h": "Steroïden en magnesium",
+"d": [
+"Hydrocortison · 100 mg i.v. elke 6 uur",
+"Magnesiumsulfaat · 2 g i.v. in 20 min"
+],
+"n": "Magnesium in 100 ml NaCl 0,9%, eenmalig."
+},
+{
+"h": "Geen luchtverplaatsing of mogelijk anafylaxie",
+"d": [
+"Adrenaline · 0,5 mg i.m. bovenbeen"
+],
+"n": "0,5 ml van 1 mg/ml. Zo nodig herhalen na 5-15 min."
+},
+{
+"h": "Vocht",
+"d": [
+"Gebalanceerd kristalloïd · 500 ml i.v."
+],
+"n": "Vóór intubatie: PEEP en sedativa verlagen de RR."
+},
+{
+"h": "Uitgeput of dalend bewustzijn: intuberen",
+"d": [
+"Ketamine · 1-2 mg/kg i.v.",
+"Rocuronium · 1,2 mg/kg i.v."
+],
+"n": "Grootste tube, meest ervaren arts."
+},
+{
+"h": "Langzaam beademen",
+"d": [],
+"n": "Teugvolume 6-8 ml/kg voorspeld gewicht, frequentie 6-10, I:E 1:4 of langer, PEEP 0-5, plateau < 30 cmH₂O. Hoog PaCO₂ accepteren bij pH > 7,15-7,2."
+}
+],
+"warn": [
+"Snel ballonneren na intubatie: pneumothorax en stilstand",
+"Sedatie zonder beschermde luchtweg",
+"NIV die een noodzakelijke intubatie vertraagt",
+"Spanningspneumothorax vergeten bij plotse collaps"
+],
+"call": [
+"Allen → direct IC en anesthesist",
+"Refractaire hypercapnie of hypoxemie → ECMO-centrum"
+],
+"out": [
+"Plateaudruk en auto-PEEP",
+"Bloedgas na 30 min",
+"K⁺ gecontroleerd",
+"X-thorax na intubatie"
+],
+"kw": [
+"status asthmaticus",
+"stille thorax",
+"bijna-fataal astma",
+"uitputting"
+],
+"ref": "GINA 2025, BTS/SIGN 2019"
+},
+{
+"id": "023",
+"sp": "pneumo",
+"t": "COPD-exacerbatie",
+"s": "Toename van dyspneu, hoest of sputum in < 14 dagen",
+"sev": "high",
+"k": [
+[
+"88-92%",
+"streef-SpO₂"
+],
+[
+"pH ≤ 7,35",
+"met hoog PaCO₂: NIV"
+],
+[
+"5 dagen",
+"prednison 40 mg"
+]
+],
+"ask": [
+"Bloedgas (veneus volstaat als screening)",
+"X-thorax: pneumonie, pneumothorax, oedeem",
+"ECG, bloedbeeld, K⁺, creatinine",
+"Denk aan LE en hartfalen bij atypisch beeld"
+],
+"pearl": "Vernevel op lucht, niet op zuurstof, bij CO₂-retentie; geef zuurstof via neusbril.",
+"steps": [
+{
+"h": "Gecontroleerde zuurstof",
+"d": [
+"Venturi 24-28%",
+"of Neusbril · 1-2 L/min"
+],
+"n": "Bloedgas herhalen na 30-60 min."
+},
+{
+"h": "Bronchusverwijders",
+"d": [
+"Salbutamol verneveld · 2,5-5 mg",
+"Ipratropium verneveld · 0,5 mg"
+],
+"n": "Elke 20 min tot 3 maal, dan elke 4-6 uur."
+},
+{
+"h": "Steroïden",
+"d": [
+"Prednison · 40 mg oraal per dag gedurende 5 dagen"
+],
+"n": "Kan niet slikken: methylprednisolon 40 mg i.v. per dag."
+},
+{
+"h": "Purulent sputum of aan NIV: antibioticum",
+"d": [
+"Amoxicilline-clavulaanzuur · 875/125 mg oraal elke 12 uur",
+"of Doxycycline · 100 mg oraal elke 12 uur"
+],
+"n": "≤ 5 dagen. Alternatief: azitromycine 500 mg oraal per dag gedurende 3 dagen."
+},
+{
+"h": "pH ≤ 7,35 en PaCO₂ > 45 mmHg: NIV",
+"d": [
+"BiPAP · IPAP 10-12 / EPAP 4-5 cmH₂O"
+],
+"n": "IPAP snel ophogen naar 15-20 op geleide van tolerantie. Bloedgas na 1 uur."
+}
+],
+"warn": [
+"High-flow zuurstof met streef 98%: CO₂-narcose",
+"Zuurstof plots stoppen bij hypercapnie: ernstige hypoxemie",
+"Benzodiazepines tegen onrust",
+"Steroïdkuren langer dan 5-7 dagen"
+],
+"call": [
+"pH < 7,25, coma of geen verbetering na 1-2 uur NIV → IC, intubatie"
+],
+"out": [
+"Streef-SpO₂ op de lijst genoteerd",
+"Bloedgas herhaald",
+"Inhalatoren en techniek doorgenomen",
+"Controle binnen 1-4 weken"
+],
+"kw": [
+"chronische bronchitis",
+"emfyseem",
+"hypercapnie",
+"kortademigheid",
+"roker"
+],
+"ref": "GOLD 2025, ERS/ATS 2017 NIV, BTS 2017 Oxygen"
+},
+{
+"id": "024",
+"sp": "pneumo",
+"t": "Longembolie, stabiele patiënt",
+"s": "Bevestigde of waarschijnlijke LE met RR syst. ≥ 90",
+"sev": "high",
+"k": [
+[
+"sPESI 0",
+"overweeg thuisbehandeling"
+],
+[
+"Leeftijd × 10",
+"ng/ml FEU afkapwaarde D-dimeer > 50 jaar"
+],
+[
+"< 90 mmHg",
+"RR syst.: hoogrisicoprotocol"
+]
+],
+"ask": [
+"Wells-score; PERC bij zeer lage verdenking",
+"D-dimeer als LE onwaarschijnlijk is; CT-angiografie als waarschijnlijk",
+"Troponine, BNP, creatinine, bloedbeeld",
+"Echo of CT: RV/LV-ratio",
+"Echo benen als CT niet mogelijk is"
+],
+"pearl": "Hoge verdenking, laag bloedingsrisico: antistolling vóór CT.",
+"steps": [
+{
+"h": "Zuurstof bij SpO₂ < 90%",
+"d": []
+},
+{
+"h": "Nu antistolling: kies er één",
+"d": [
+"Enoxaparine · 1 mg/kg s.c. elke 12 uur",
+"of Apixaban · 10 mg oraal elke 12 uur gedurende 7 dagen",
+"of Rivaroxaban · 15 mg oraal elke 12 uur gedurende 21 dagen"
+],
+"n": "Dan apixaban 5 mg elke 12 uur of rivaroxaban 20 mg per dag. Rivaroxaban met voedsel. Enoxaparine eenmaal daags bij klaring < 30."
+},
+{
+"h": "Nierfalen of mogelijk trombolyse nodig",
+"d": [
+"Heparine · 80 IE/kg i.v., dan 18 IE/kg/h"
+],
+"n": "25.000 IE in 250 ml (100 IE/ml). aPTT of anti-Xa na 6 uur."
+},
+{
+"h": "Classificeer",
+"d": [],
+"n": "sPESI 0, normaal RV en troponine → naar huis met steun. RV-disfunctie + troponine → bewaakt bed; trombolyse alleen bij verslechtering."
+},
+{
+"h": "Duur",
+"d": [],
+"n": "Minstens 3 maanden."
+}
+],
+"warn": [
+"Routinematig trombolyse bij stabiele patiënt: ernstige bloeding",
+"D-dimeer bij hoge waarschijnlijkheid",
+"DOAC in de zwangerschap (gebruik LMWH) of bij antifosfolipidensyndroom (gebruik warfarine)",
+"Grote vochtbolussen bij gedilateerd RV"
+],
+"call": [
+"RV-disfunctie plus troponine → LE-team",
+"RR syst. < 90 of stijgend lactaat → hoogrisico-LE"
+],
+"out": [
+"Eerste dosis gegeven, tijd genoteerd",
+"sPESI vastgelegd",
+"Nierfunctie en trombocyten",
+"Controle na 1 week en 3 maanden"
+],
+"kw": [
+"LE",
+"pleuritische pijn",
+"kortademigheid",
+"D-dimeer",
+"DVT"
+],
+"ref": "AHA/ACC 2026 PE, ESC 2019 PE"
+},
+{
+"id": "025",
+"sp": "pneumo",
+"t": "Hoogrisico-longembolie (shock)",
+"s": "LE met RR syst. < 90, vasopressoren of circulatiestilstand",
+"sev": "max",
+"k": [
+[
+"100 mg / 2 uur",
+"alteplase i.v."
+],
+[
+"50 mg bolus",
+"alteplase bij circulatiestilstand"
+],
+[
+"≤ 500 ml",
+"vocht, niet meer"
+]
+],
+"ask": [
+"Echo aan bed: gedilateerd RV, trombus in beenvene",
+"CT-angiografie alleen indien stabiel genoeg",
+"Lactaat, bloedgas, troponine, bloedbeeld, stolling, kruisproef",
+"Contra-indicaties trombolyse"
+],
+"pearl": "Shock + gedilateerd RV + geen CT mogelijk: behandel als LE.",
+"steps": [
+{
+"h": "Zuurstof, zo nodig high-flow",
+"d": [],
+"n": "Vermijd intubatie: kan circulatiestilstand geven."
+},
+{
+"h": "Antistolling",
+"d": [
+"Heparine · 80 IE/kg i.v. bolus"
+],
+"n": "Dan 18 IE/kg/h."
+},
+{
+"h": "Ondersteun het RV",
+"d": [
+"Noradrenaline · 0,05-0,1 mcg/kg/min i.v.",
+"NaCl 0,9% · 250 ml i.v. bij smalle VCI"
+],
+"n": "Noradrenaline 8 mg in 250 ml glucose 5% (32 mcg/ml). Lage output houdt aan: dobutamine 2,5-10 mcg/kg/min."
+},
+{
+"h": "Trombolyse",
+"d": [
+"Alteplase · 10 mg i.v. bolus, dan 90 mg in 2 uur"
+],
+"n": "< 65 kg: max totaal 1,5 mg/kg. Alternatief: streptokinase 1,5 miljoen IE i.v. in 2 uur (stop heparine). Heparine pauzeren tijdens alteplase: volgens lokaal protocol."
+},
+{
+"h": "Circulatiestilstand",
+"d": [
+"Alteplase · 50 mg i.v. bolus"
+],
+"n": "Eventueel herhalen na 15 min. Reanimatie 60-90 min voortzetten."
+},
+{
+"h": "Trombolyse gecontra-indiceerd of mislukt",
+"d": [
+"Katheter- of chirurgische embolectomie"
+],
+"n": "ECMO als overbrugging."
+}
+],
+"warn": [
+"Liters vocht: verergeren RV-falen",
+"Een instabiele patiënt zonder begeleiding naar CT",
+"Intuberen zonder lopende vasopressor",
+"Trombolyse onthouden bij circulatiestilstand"
+],
+"call": [
+"Allen → IC, LE-team, interventie of cardiothoracale chirurgie"
+],
+"out": [
+"RR, lactaat en echo na trombolyse",
+"Neurologische controle elke 15-30 min",
+"Geen arteriepuncties of i.m. injecties",
+"Heparine herstart bij aPTT < 2 × normaal"
+],
+"kw": [
+"massale LE",
+"shock",
+"obstructieve shock",
+"trombolyse",
+"RV-falen"
+],
+"ref": "AHA/ACC 2026 PE, ESC 2019 PE, ERC 2025"
+},
+{
+"id": "026",
+"sp": "pneumo",
+"t": "Buiten het ziekenhuis opgelopen pneumonie, afdeling of thuis",
+"s": "Koorts, hoest, nieuw infiltraat, geen ernstcriteria",
+"sev": "mod",
+"k": [
+[
+"CURB-65 0-1",
+"naar huis bij SpO₂ ≥ 92%"
+],
+[
+"CURB-65 ≥ 2",
+"opnemen"
+],
+[
+"3-5 dagen",
+"indien klinisch stabiel"
+]
+],
+"ask": [
+"X-thorax of longecho",
+"SpO₂, ademfrequentie, bewustzijn",
+"Bloedbeeld, ureum, creatinine, elektrolyten, glucose",
+"Influenza, COVID-19 in het seizoen",
+"Bloed- en sputumkweek bij risico op MRSA of Pseudomonas"
+],
+"pearl": "Bij ouderen kan verwardheid of een val het enige teken zijn.",
+"steps": [
+{
+"h": "Thuis, gezond",
+"d": [
+"Amoxicilline · 1 g oraal elke 8 uur",
+"of Doxycycline · 100 mg oraal elke 12 uur"
+]
+},
+{
+"h": "Thuis, met comorbiditeit",
+"d": [
+"Amoxicilline-clavulaanzuur · 875/125 mg oraal elke 12 uur",
+"+ Azitromycine · 500 mg oraal dag 1, dan 250 mg per dag"
+],
+"n": "Azitromycine 5 dagen in totaal. Alternatief voor beide: levofloxacine 750 mg oraal per dag."
+},
+{
+"h": "Afdeling",
+"d": [
+"Ceftriaxon · 1-2 g i.v. per dag in 30 min",
+"+ Azitromycine · 500 mg i.v. of oraal per dag"
+],
+"n": "Azitromycine i.v. in 250 ml in 1 uur. Ernstige bètalactamallergie: levofloxacine 750 mg i.v. per dag in 90 min."
+},
+{
+"h": "Influenza positief",
+"d": [
+"Oseltamivir · 75 mg oraal elke 12 uur gedurende 5 dagen"
+],
+"n": "Aanpassen aan nierfunctie."
+},
+{
+"h": "Ondersteuning",
+"d": [
+"Zuurstof tot SpO₂ 92-96%",
+"Paracetamol · 1 g oraal elke 6-8 uur"
+],
+"n": "COPD: 88-92%. Paracetamol max 4 g/dag."
+}
+],
+"warn": [
+"Steroïden bij niet-ernstige pneumonie",
+"Macrolide of chinolon bij lang QT",
+"Chinolon bij mogelijke tbc",
+"Naar huis op alleen CURB-65 met SpO₂ < 92%"
+],
+"call": [
+"Shock, beademing of ≥ 3 minorcriteria → ernstige pneumonie, IC",
+"Pleuravocht → echo en punctie"
+],
+"out": [
+"Eerste dosis antibioticum gegeven",
+"CURB-65 en SpO₂ vastgelegd",
+"Verdraagt orale medicatie",
+"Controle na 48-72 uur"
+],
+"kw": [
+"CAP",
+"hoesten",
+"koorts",
+"infiltraat",
+"sputum"
+],
+"ref": "ATS 2025 CAP, ATS/IDSA 2019 CAP, BTS 2009"
+},
+{
+"id": "027",
+"sp": "pneumo",
+"t": "Ernstige pneumonie",
+"s": "Shock, beademing, of ≥ 3 minorcriteria",
+"sev": "max",
+"k": [
+[
+"1 majorcriterium",
+"of ≥ 3 minorcriteria: IC"
+],
+[
+"< 1 uur",
+"antibioticum bij shock"
+],
+[
+"200 mg/dag",
+"hydrocortison"
+]
+],
+"ask": [
+"Bloedgas, lactaat, bloedbeeld, creatinine, bilirubine",
+"Bloedkweken x 2, sputum of tracheaspiraat",
+"Urineantigeen Legionella en pneumokok",
+"Influenza, COVID-19; MRSA-PCR neus",
+"Longecho: pleuravocht"
+],
+"pearl": "Minorcriteria: AF ≥ 30, PaO₂/FiO₂ ≤ 250, multilobair, verwardheid, hoog ureum, lage leukocyten, lage trombocyten, < 36 °C, hypotensie.",
+"steps": [
+{
+"h": "Oxygeneren",
+"d": [
+"High-flow nasale zuurstof · 40-60 L/min"
+],
+"n": "SpO₂ 92-96%. Uitgeput: intuberen."
+},
+{
+"h": "Nu antibiotica",
+"d": [
+"Ceftriaxon · 2 g i.v. per dag in 30 min",
+"+ Azitromycine · 500 mg i.v. per dag in 1 uur"
+],
+"n": "Azitromycine in 250 ml; of levofloxacine 750 mg i.v. in 90 min."
+},
+{
+"h": "Risico op MRSA",
+"d": [
+"Vancomycine · 25-30 mg/kg i.v. eenmalig, max 3 g",
+"of Linezolid · 600 mg i.v. elke 12 uur"
+],
+"n": "Vancomycine ≤ 1 g/h, dan 15-20 mg/kg elke 8-12 uur op geleide van spiegels."
+},
+{
+"h": "Risico op Pseudomonas: vervang ceftriaxon",
+"d": [
+"Piperacilline-tazobactam · 4,5 g i.v. elke 6 uur",
+"of Cefepim · 2 g i.v. elke 8 uur"
+]
+},
+{
+"h": "Steroïden, behalve bij influenza",
+"d": [
+"Hydrocortison · 50 mg i.v. elke 6 uur"
+],
+"n": "4-7 dagen bij verbetering, dan afbouwen."
+},
+{
+"h": "Shock",
+"d": [
+"Gebalanceerd kristalloïd · 30 ml/kg i.v. binnen 3 uur",
+"Noradrenaline · 0,05-0,1 mcg/kg/min i.v."
+],
+"n": "Herbeoordelen per 500 ml. 8 mg in 250 ml glucose 5% (32 mcg/ml)."
+}
+],
+"warn": [
+"Urenlang falende high-flow zuurstof",
+"Bètalactam zonder dekking van atypische verwekkers",
+"Steroïden bij influenzapneumonie",
+"Een empyeem missen"
+],
+"call": [
+"Elk majorcriterium of ≥ 3 minorcriteria → IC",
+"PaO₂/FiO₂ < 150 geïntubeerd → buikligging"
+],
+"out": [
+"Kweken, tijdstip antibioticum",
+"Lactaat herhaald na 2 uur",
+"ROX-index na 2, 6 en 12 uur",
+"Dosering aan nierfunctie getoetst"
+],
+"kw": [
+"IC-pneumonie",
+"respiratoire insufficiëntie",
+"septische shock",
+"Legionella"
+],
+"ref": "ATS/IDSA 2019, ERS/ESICM/ESCMID/ALAT 2023, ATS 2025"
+},
+{
+"id": "028",
+"sp": "pneumo",
+"t": "Acute respiratoire insufficiëntie: zuurstof, high-flow of NIV",
+"s": "SpO₂ < 90% of stijgend CO₂: kies het hulpmiddel",
+"sev": "max",
+"k": [
+[
+"92-96%",
+"gebruikelijke streef-SpO₂"
+],
+[
+"88-92%",
+"bij risico op CO₂-retentie"
+],
+[
+"ROX ≥ 4,88",
+"high-flow slaagt waarschijnlijk"
+]
+],
+"ask": [
+"Bloedgas: hypoxemisch of hypercapnisch?",
+"Longecho of X-thorax",
+"ECG, BNP, bloedbeeld, creatinine",
+"Uitgangssituatie en behandelgrenzen"
+],
+"pearl": "ROX = (SpO₂/FiO₂) ÷ ademfrequentie. Onder 2,85 na 2 uur, 3,47 na 6 uur of 3,85 na 12 uur: het faalt.",
+"steps": [
+{
+"h": "Start",
+"d": [
+"Neusbril · 1-6 L/min",
+"Non-rebreathing masker · 15 L/min bij SpO₂ < 85%"
+],
+"n": "Dan afbouwen tot streefwaarde."
+},
+{
+"h": "Hypercapnisch, pH ≤ 7,35: NIV",
+"d": [
+"BiPAP · IPAP 10-12 / EPAP 4-5 cmH₂O"
+],
+"n": "COPD, obesitas-hypoventilatie. IPAP tot 15-20 (hoger bij obesitas)."
+},
+{
+"h": "Longoedeem",
+"d": [
+"CPAP · 5-10 cmH₂O",
+"of BiPAP · 10-15 / 5 cmH₂O"
+]
+},
+{
+"h": "Hypoxemisch: pneumonie, ARDS",
+"d": [
+"High-flow nasale zuurstof · 40-60 L/min, 37 °C"
+],
+"n": "Start FiO₂ 0,6-1,0, verlagen tot streefwaarde."
+},
+{
+"h": "Herbeoordelen na 1 uur",
+"d": [],
+"n": "Frequentie, ademarbeid, pH, comfort. Verbetert → doorgaan."
+},
+{
+"h": "Verbetert niet: intuberen",
+"d": [],
+"n": "Teugvolume 6 ml/kg voorspeld gewicht, plateau ≤ 30 cmH₂O."
+}
+],
+"warn": [
+"NIV bij coma (behalve CO₂-narcose), braken, aangezichtstrauma of niet-gedraineerde pneumothorax",
+"Stijgende FiO₂ die verslechtering verhult",
+"SpO₂ 100% bij COPD",
+"Een patiënt sederen die tegen het masker vecht zonder de oorzaak te zoeken"
+],
+"call": [
+"Uitputting, EMV < 10, shock, pH < 7,25 of FiO₂ > 0,6 → IC"
+],
+"out": [
+"Streef-SpO₂ voorgeschreven",
+"Bloedgas 1 uur na elke wijziging",
+"Plan B en tijdslimiet genoteerd",
+"Oorzaak in behandeling"
+],
+"kw": [
+"hypoxemie",
+"hypercapnie",
+"CPAP",
+"BiPAP",
+"HFNC",
+"ademnood"
+],
+"ref": "BTS 2017 Oxygen, ERS/ATS 2017 NIV, ERS 2022 HFNC"
+},
+{
+"id": "029",
+"sp": "pneumo",
+"t": "Spontane pneumothorax",
+"s": "Plotse pleuritische pijn en dyspneu, stabiel",
+"sev": "high",
+"k": [
+[
+"Klachten",
+"wegen zwaarder dan grootte"
+],
+[
+"2,5 L",
+"stop aspiratie bij dit volume"
+],
+[
+"7 dagen",
+"niet vliegen na herstel"
+]
+],
+"ask": [
+"X-thorax staand; echo: geen lung sliding",
+"CT bij bullae of twijfel",
+"SpO₂ en bloedgas bij longziekte",
+"Primair of secundair? Leeftijd > 50 en roker = behandel als secundair"
+],
+"pearl": "Groot maar pijnloos, stabiel en primair mag je observeren: veel ontplooien zonder drain.",
+"steps": [
+{
+"h": "Instabiel?",
+"d": [
+"Ontlasten met naald of vinger"
+],
+"n": "Ga naar spanningspneumothorax, geen foto."
+},
+{
+"h": "Zuurstof en analgesie",
+"d": [
+"Zuurstof tot SpO₂ 92-96%",
+"Paracetamol · 1 g oraal of i.v."
+],
+"n": "COPD: 88-92%."
+},
+{
+"h": "Primair, minimale klachten",
+"d": [
+"Observeren"
+],
+"n": "Foto herhalen na 4-6 uur; naar huis indien stabiel, controle over 2-4 dagen."
+},
+{
+"h": "Primair, met klachten",
+"d": [
+"Lidocaïne 1% · tot 3 mg/kg lokaal",
+"Naaldaspiratie · 16-18 G"
+],
+"n": "Of ambulant device. Veilige driehoek of 2e intercostaalruimte, midclaviculaire lijn."
+},
+{
+"h": "Aspiratie mislukt, secundair, bilateraal of hemopneumothorax",
+"d": [
+"Thoraxdrain · 8-14 Fr"
+],
+"n": "Waterslot, in het begin geen zuig. Opnemen."
+}
+],
+"warn": [
+"Een bulla voor pneumothorax aanzien: eerst CT",
+"Een bubbelende drain afklemmen",
+"NIV zonder thoraxdrain",
+"Direct zuig: re-expansieoedeem"
+],
+"call": [
+"Luchtlek > 3-5 dagen, recidief, bilateraal of hematothorax → thoraxchirurg",
+"Secundair → opnemen, longarts"
+],
+"out": [
+"Foto na de ingreep",
+"Terugkomen bij kortademigheid besproken",
+"Niet duiken tenzij chirurgisch behandeld",
+"Stoppen met roken geadviseerd"
+],
+"kw": [
+"klaplong",
+"pleuritische pijn",
+"plotse kortademigheid",
+"lange roker"
+],
+"ref": "BTS 2023 Pleural Disease, ERS/EACTS/ESTS 2024"
+},
+{
+"id": "030",
+"sp": "pneumo",
+"t": "Spanningspneumothorax",
+"s": "Shock, afwezig ademgeruis, gestuwde halsvenen",
+"sev": "max",
+"k": [
+[
+"Geen foto",
+"klinische diagnose"
+],
+[
+"≥ 8 cm",
+"naaldlengte, 14-16 G"
+],
+[
+"4e-5e ruimte",
+"net vóór de midaxillaire lijn"
+]
+],
+"ask": [
+"Klinisch: hypotensie, hypoxie, eenzijdig afwezig ademgeruis",
+"Echo alleen als het seconden kost",
+"Beademd: plots hoge luchtwegdruk",
+"X-thorax pas na ontlasting"
+],
+"pearl": "Tracheadeviatie is laat en ontbreekt vaak. Wacht er niet op.",
+"steps": [
+{
+"h": "High-flow zuurstof",
+"d": [
+"Zuurstof · 15 L/min via non-rebreathing masker"
+]
+},
+{
+"h": "Direct ontlasten",
+"d": [
+"Naald · 14-16 G, ≥ 8 cm"
+],
+"n": "4e-5e intercostaalruimte net vóór de midaxillaire lijn, of 2e ruimte midclaviculair. Over de bovenrand van de rib."
+},
+{
+"h": "Beademd, circulatiestilstand of naald faalt",
+"d": [
+"Vingerthoracostomie"
+],
+"n": "4e-5e ruimte: incisie, stomp prepareren, met de vinger rond."
+},
+{
+"h": "Altijd gevolgd door een drain",
+"d": [
+"Thoraxdrain · 28-32 Fr bij trauma",
+"of 14 Fr of groter indien spontaan"
+],
+"n": "Lidocaïne 1% tot 3 mg/kg indien bij bewustzijn. Waterslot."
+},
+{
+"h": "Pijn",
+"d": [
+"Fentanyl · 25-50 mcg langzaam i.v."
+],
+"n": "Zodra de RR herstelt."
+}
+],
+"warn": [
+"Wachten op de foto",
+"Korte standaardcanule: bereikt de pleura niet",
+"Denken dat de naald de eindbehandeling is: die knikt binnen minuten",
+"Positieve-drukbeademing vóór ontlasting"
+],
+"call": [
+"Allen → chirurg of IC na ontlasting",
+"Continu massaal luchtlek → bronchusletsel, thoraxchirurg"
+],
+"out": [
+"RR en SpO₂ herstellen binnen minuten",
+"Drain speelt of bubbelt",
+"X-thorax: positie",
+"Bij verslechtering opnieuw kijken: drain geknikt?"
+],
+"kw": [
+"shock",
+"afwezig ademgeruis",
+"naalddecompressie",
+"trauma",
+"beademde patiënt"
+],
+"ref": "ATLS 10th edition, BTS 2023 Pleural Disease, ERC 2025"
+},
+{
+"id": "031",
+"sp": "pneumo",
+"t": "Hemoptoë",
+"s": "Opgehoest bloed: de luchtweg is dodelijk, niet het volume",
+"sev": "high",
+"k": [
+[
+"> 200 ml/24 uur",
+"of elke ademnood = massaal"
+],
+[
+"Bloedende zijde",
+"onder"
+],
+[
+"≥ 8.0",
+"tubemaat bij intubatie"
+]
+],
+"ask": [
+"Bloedbeeld, stolling, creatinine, kruisproef, urineonderzoek",
+"X-thorax, dan CT-angiografie",
+"SpO₂, bloedgas",
+"Sputum op tbc en kweek",
+"Antistolling? Neus of maag als bron?"
+],
+"pearl": "De dood komt door verstikking: 150 ml stolsel kan de luchtwegen vullen.",
+"steps": [
+{
+"h": "Bescherm de goede long",
+"d": [
+"Leg de bloedende zijde onder"
+],
+"n": "Zuurstof, uitzuigen, twee grote infusen. Isoleren bij mogelijke tbc."
+},
+{
+"h": "Tranexaminezuur",
+"d": [
+"Tranexaminezuur verneveld · 500 mg elke 8 uur"
+],
+"n": "5 ml van 100 mg/ml, onverdund. Beste bewijs bij niet-massale bloeding. Alternatief: 1 g i.v. in 10 min."
+},
+{
+"h": "Antistolling antagoneren",
+"d": [
+"Warfarine: vitamine K · 10 mg i.v. in 20-30 min + 4F-PCC · 25-50 IE/kg i.v."
+],
+"n": "Geen PCC: plasma 15 ml/kg. DOAC en levensbedreigend: specifiek antidotum of 4F-PCC 50 IE/kg."
+},
+{
+"h": "Massaal: intuberen",
+"d": [
+"Ketamine · 1 mg/kg i.v.",
+"Rocuronium · 1,2 mg/kg i.v."
+],
+"n": "Tube ≥ 8,0 voor bronchoscopie. Bloeding links: rechter hoofdbronchus; bloeding rechts: linker."
+},
+{
+"h": "Stop de bloeding",
+"d": [
+"Embolisatie van de bronchiale arterie",
+"Bronchoscopie"
+]
+}
+],
+"warn": [
+"Plat liggen met de bloedende long boven",
+"Diepe sedatie of hoestdemping zonder beveiligde luchtweg",
+"Kleine tube die verstopt met stolsel",
+"Ontslag van een roker met bloederig sputum zonder beeldvorming en controle"
+],
+"call": [
+"Massaal of ademnood → IC, interventieradioloog, thoraxchirurg"
+],
+"out": [
+"Bloedvolume gemeten",
+"Hemoglobine herhaald na 4-6 uur",
+"Zijde van de bloeding vastgelegd",
+"Gering: CT en longarts gepland"
+],
+"kw": [
+"bloed ophoesten",
+"tbc",
+"bronchiëctasieën",
+"longkanker"
+],
+"ref": "Wand 2018 (CHEST, nebulized tranexamic acid); local protocol"
+},
+{
+"id": "032",
+"sp": "pneumo",
+"t": "Pleuravocht en empyeem",
+"s": "Nieuw pleuravocht: puncteren; geïnfecteerd: draineren",
+"sev": "high",
+"k": [
+[
+"pH ≤ 7,2",
+"draineren"
+],
+[
+"Pus",
+"draineren, pH niet nodig"
+],
+[
+"≤ 1,5 L",
+"per drainagesessie"
+]
+],
+"ask": [
+"Echo thorax om de plaats te markeren",
+"Vocht: pH (bloedgasspuit), eiwit, LDH, glucose, cellen, Gram, kweek, cytologie",
+"Serumeiwit en LDH voor de criteria van Light",
+"Bloedkweken bij koorts",
+"CT met contrast bij loculatie"
+],
+"pearl": "Beiderzijds vocht, hartfalen, geen koorts: eerst ontwateren.",
+"steps": [
+{
+"h": "Diagnostische punctie",
+"d": [
+"Lidocaïne 1% · tot 3 mg/kg lokaal",
+"21 G-naald, 50 ml"
+],
+"n": "Echogeleid, bovenrand van de rib."
+},
+{
+"h": "Exsudaat + infectie: antibiotica",
+"d": [
+"Ceftriaxon · 2 g i.v. per dag",
+"+ Metronidazol · 500 mg i.v. elke 8 uur"
+],
+"n": "Alternatief: ampicilline-sulbactam 3 g i.v. elke 6 uur. Geen aminoglycosiden."
+},
+{
+"h": "Nosocomiaal",
+"d": [
+"Piperacilline-tazobactam · 4,5 g i.v. elke 6 uur",
+"+ Vancomycine · 25-30 mg/kg i.v. eenmalig, max 3 g"
+],
+"n": "Vancomycine ≤ 1 g/h."
+},
+{
+"h": "Pus, pH ≤ 7,2, of glucose < 60 mg/dL (3,3 mmol/L)",
+"d": [
+"Thoraxdrain · 12-14 Fr"
+],
+"n": "Spoelen met fys. zout 20-30 ml elke 6 uur."
+},
+{
+"h": "Draineert niet, septisch",
+"d": [
+"Alteplase · 10 mg + dornase alfa · 5 mg intrapleuraal"
+],
+"n": "Elk in 30 ml fys. zout, 1 uur afklemmen, tweemaal daags gedurende 3 dagen. Alleen door specialist."
+}
+],
+"warn": [
+"Empyeem behandelen met alleen antibiotica",
+"> 1,5 L snel draineren: re-expansieoedeem",
+"Lucht of lidocaïne in de pH-spuit: foute uitslag",
+"Blind puncteren zonder echo"
+],
+"call": [
+"Empyeem of gecompliceerd pleuravocht → longarts",
+"Aanhoudende sepsis of collectie na 5-7 dagen → thoraxchirurg",
+"Plots bloederig vocht → hematothorax, chirurg"
+],
+"out": [
+"Foto of echo achteraf",
+"Drainproductie vastgelegd",
+"Uitslagen van het vocht nagevraagd",
+"Tromboseprofylaxe"
+],
+"kw": [
+"pleuravocht",
+"parapneumonisch",
+"thoracocentese",
+"gedempte percussie",
+"pus"
+],
+"ref": "BTS 2023 Pleural Disease"
+},
+{
+"id": "033",
+"sp": "pneumo",
+"t": "Bovenste-luchtwegobstructie en verslikking",
+"s": "Kan niet praten, stridor, stille hoest",
+"sev": "max",
+"k": [
+[
+"5 + 5",
+"slagen op de rug, buikstoten"
+],
+[
+"Stille hoest",
+"volledige obstructie"
+],
+[
+"tube 6,0",
+"toegang met scalpel en bougie"
+]
+],
+"ask": [
+"Verslikking, allergie, infectie, verbranding, tumor of trauma?",
+"Praat? Hoest? Kwijlt?",
+"SpO₂ (een laat teken)",
+"Foto of CT hals alleen indien stabiel en begeleid"
+],
+"pearl": "Kwijlen, voorover zitten en een gesmoorde stem is epiglottitis: niet neerleggen en de keel niet met kracht inspecteren.",
+"steps": [
+{
+"h": "Verslikking, effectieve hoest",
+"d": [],
+"n": "Aanmoedigen te hoesten. Niet ingrijpen."
+},
+{
+"h": "Ineffectieve hoest, bij bewustzijn",
+"d": [
+"5 slagen op de rug, dan 5 buikstoten"
+],
+"n": "Herhalen. Zwanger of zeer obees: borststoten."
+},
+{
+"h": "Bewusteloos",
+"d": [
+"Reanimatie"
+],
+"n": "Kijk vóór elke beademing, verwijder alleen zichtbare voorwerpen. Laryngoscoop + magilltang."
+},
+{
+"h": "Zwelling: allergisch, infectieus, verbranding",
+"d": [
+"Adrenaline verneveld · 5 mg",
+"Dexamethason · 10 mg i.v."
+],
+"n": "Adrenaline: 5 ml van 1 mg/ml, onverdund. Anafylaxie: eerst 0,5 mg i.m."
+},
+{
+"h": "Epiglottitis",
+"d": [
+"Ceftriaxon · 2 g i.v. in 30 min"
+],
+"n": "Wakkere intubatie, hals voorbereid."
+},
+{
+"h": "Cannot intubate, cannot oxygenate",
+"d": [
+"Cricothyrotomie met scalpel"
+],
+"n": "Mesje nr. 10, bougie, tube 6,0 met cuff."
+}
+],
+"warn": [
+"Blind met de vinger vegen: duwt het voorwerp dieper",
+"Sederen of verslappen zonder dat de hals is voorbereid",
+"Herhaalde intubatiepogingen in plaats van cricothyrotomie",
+"Ontslag na buikstoten zonder onderzoek"
+],
+"call": [
+"Stridor → anesthesist en kno-arts aan bed, OK",
+"Aanhoudend hoesten of piepen na verslikking → bronchoscopie"
+],
+"out": [
+"SpO₂ en stem normaal",
+"Longen symmetrisch",
+"Buik onderzocht na buikstoten",
+"Cricothyrotomieset aan bed"
+],
+"kw": [
+"corpus alienum",
+"stridor",
+"Heimlich",
+"epiglottitis",
+"cricothyrotomie"
+],
+"ref": "AHA 2025, ERC 2025, DAS 2015"
+},
+{
+"id": "034",
+"sp": "shock",
+"t": "Circulatiestilstand: VF of polsloze VT",
+"s": "Schokbaar ritme: defibrillatie redt",
+"sev": "max",
+"k": [
+[
+"120-200 J",
+"bifasisch (monofasisch 360)"
+],
+[
+"1 mg",
+"adrenaline elke 3-5 min"
+],
+[
+"300 mg",
+"amiodaron, dan 150 mg"
+]
+],
+"ask": [
+"Ritmecontrole elke 2 min, pauze < 10 s",
+"Capnografie",
+"K⁺ en glucose uit het eerste monster",
+"Echo alleen tijdens pauzes",
+"Waargenomen? Tijd zonder circulatie?"
+],
+"pearl": "Laad op tijdens de compressies. Elke pauze voor de schok verlaagt de overleving.",
+"steps": [
+{
+"h": "Reanimatie en schok",
+"d": [
+"Defibrillatie · 120-200 J bifasisch"
+],
+"n": "Gebruik de dosis van het apparaat; onbekend: maximum. Direct verder reanimeren: 100-120/min, 5-6 cm diep, 30:2 tot intubatie."
+},
+{
+"h": "2 min reanimatie, schok 2, i.v./i.o. toegang",
+"d": [
+"Adrenaline · 1 mg i.v."
+],
+"n": "Na schok 2 (AHA) of 3 (ERC). Elke 3-5 min. Naspoelen met 20 ml."
+},
+{
+"h": "Na schok 3",
+"d": [
+"Amiodaron · 300 mg i.v. bolus",
+"of Lidocaïne · 1-1,5 mg/kg i.v."
+],
+"n": "Tweede dosis na schok 5: amiodaron 150 mg of lidocaïne 0,5-0,75 mg/kg."
+},
+{
+"h": "Torsade",
+"d": [
+"Magnesiumsulfaat · 2 g i.v. bolus"
+]
+},
+{
+"h": "Refractair na 3 schokken",
+"d": [],
+"n": "Pads naar anteroposterieur. Overweeg dubbele sequentiële defibrillatie, ECPR."
+},
+{
+"h": "Reversibele oorzaken",
+"d": [],
+"n": "Eerst coronaire trombose; dan hypoxie, K⁺, hypothermie, LE, intoxicatie."
+}
+],
+"warn": [
+"Pols voelen direct na de schok",
+"Adrenaline vóór de eerste schok bij VF",
+"Compressies stoppen om te intuberen",
+"Hyperventileren: 10 beademingen/min met tube"
+],
+"call": [
+"Refractair VF → ECMO of hartkatheterisatie, vroeg",
+"ROSC met ST-elevatie → hartkatheterisatie"
+],
+"out": [
+"Tijden van schokken en medicatie vastgelegd",
+"ETCO₂ ≥ 10 mmHg, ideaal > 20",
+"Elke 2 min wisselen van masseur",
+"ROSC-protocol klaar"
+],
+"kw": [
+"ventrikelfibrilleren",
+"defibrillatie",
+"Reanimatie",
+"reanimatieoproep",
+"ALS"
+],
+"ref": "AHA 2025, ERC 2025",
+"ecg": [
+[
+"VF",
+"vf"
+],
+[
+"Polsloze VT",
+"vt"
+]
+]
+},
+{
+"id": "035",
+"sp": "shock",
+"t": "Circulatiestilstand: asystolie of PEA",
+"s": "Niet-schokbaar ritme: zoek de oorzaak",
+"sev": "max",
+"k": [
+[
+"1 mg",
+"adrenaline zo snel mogelijk"
+],
+[
+"4 H's, 4 T's",
+"zoek de oorzaak"
+],
+[
+"< 10 mmHg",
+"ETCO₂ na 20 min: slechte uitkomst"
+]
+],
+"ask": [
+"Bevestig in twee afleidingen, gain omhoog, kabels aangesloten",
+"Bloedgas: K⁺, glucose, hemoglobine, pH",
+"Echo tijdens pauzes: tamponade, RV, beweging",
+"ETCO₂",
+"Anamnese: dialyse, trauma, medicatie, trombose"
+],
+"pearl": "PEA met smal QRS wijst op een mechanische oorzaak (bloedverlies, tamponade, pneumothorax, LE); breed QRS op K⁺ of intoxicatie.",
+"steps": [
+{
+"h": "Reanimatie",
+"d": [],
+"n": "100-120/min, 5-6 cm, 30:2, of 10 beademingen/min na intubatie. Ritme elke 2 min."
+},
+{
+"h": "Direct adrenaline",
+"d": [
+"Adrenaline · 1 mg i.v. of i.o."
+],
+"n": "Elke 3-5 min. Naspoelen met 20 ml."
+},
+{
+"h": "Hypovolemie, hypoxie",
+"d": [
+"Gebalanceerd kristalloïd · 1000 ml snel i.v., of bloed",
+"Zuurstof 100%"
+]
+},
+{
+"h": "Hyperkaliëmie",
+"d": [
+"Calciumchloride 10% · 10 ml i.v. bolus",
+"of Calciumgluconaat 10% · 30 ml i.v. bolus",
+"Natriumbicarbonaat · 50 mEq i.v."
+],
+"n": "Spoelen tussen calcium en bicarbonaat. Dan kortwerkende insuline 10 IE + glucose 25 g i.v."
+},
+{
+"h": "Spanningspneumothorax, tamponade",
+"d": [
+"Vingerthoracostomie",
+"Pericardiocentese"
+]
+},
+{
+"h": "Trombose, intoxicatie",
+"d": [
+"LE: alteplase · 50 mg i.v. bolus"
+],
+"n": "Eventueel herhalen na 15 min; reanimatie 60-90 min. Intoxicatie: antidotum."
+}
+],
+"warn": [
+"Asystolie schokken",
+"Atropine: niet meer aanbevolen",
+"Routinematig bicarbonaat of calcium zonder reden",
+"Te vroeg stoppen bij hypothermie, overdosis of LE"
+],
+"call": [
+"Reversibele oorzaak die je niet kunt behandelen → nu specialist of ECMO",
+"Zwanger ≥ 20 weken → uterus naar links duwen, sectio uiterlijk na 5 min"
+],
+"out": [
+"Elke H en T hardop nagelopen",
+"Stopbesluit door het team gedeeld",
+"Familie geïnformeerd",
+"Tijden vastgelegd"
+],
+"kw": [
+"asystolie",
+"PEA",
+"Reanimatie",
+"reversibele oorzaken",
+"reanimatieoproep"
+],
+"ref": "AHA 2025, ERC 2025"
+},
+{
+"id": "036",
+"sp": "shock",
+"t": "Na herstel van circulatie (ROSC)",
+"s": "De pols is terug: het eerste uur beschermt de hersenen",
+"sev": "max",
+"k": [
+[
+"MAP ≥ 65",
+"mmHg, RR syst. > 90"
+],
+[
+"32-37,5 °C",
+"en geen koorts"
+],
+[
+"PaCO₂ 35-45",
+"mmHg"
+]
+],
+"ask": [
+"12-afleidingen-ECG, ideaal ≥ 8 min na ROSC",
+"Bloedgas, K⁺, glucose, lactaat, troponine",
+"Echo en X-thorax",
+"CT hersenen, en thorax tot bekken bij onduidelijke oorzaak",
+"EEG bij coma"
+],
+"pearl": "Geen prognose in de eerste uren: wacht minstens 72 uur na normothermie, zonder sedatie.",
+"steps": [
+{
+"h": "Luchtweg en beademing",
+"d": [
+"Zuurstof 100%, dan SpO₂ 94-98%"
+],
+"n": "AHA 2025 accepteert 90-98%. Frequentie 10/min, aanpassen aan PaCO₂."
+},
+{
+"h": "Bloeddruk",
+"d": [
+"Noradrenaline · 0,05-0,1 mcg/kg/min i.v.",
+"Gebalanceerd kristalloïd · 250-500 ml i.v."
+],
+"n": "Noradrenaline 8 mg in 250 ml glucose 5% (32 mcg/ml)."
+},
+{
+"h": "Coronaire oorzaak",
+"d": [],
+"n": "ST-elevatie → nu angiografie. Zonder en stabiel: kan wachten."
+},
+{
+"h": "Comateus: temperatuur controleren",
+"d": [
+"Streef 32-37,5 °C"
+],
+"n": "Constante streefwaarde gedurende ≥ 36 uur. Vermijd snelle infusie van koud zout."
+},
+{
+"h": "Sederen, let op insulten",
+"d": [
+"Propofol · 5-50 mcg/kg/min i.v.",
+"Insult: levetiracetam · 60 mg/kg i.v. in 15 min"
+],
+"n": "Levetiracetam max 4500 mg, in 100 ml. Geen profylaxe."
+},
+{
+"h": "Stilstand door aritmie",
+"d": [
+"Amiodaron · 1 mg/min i.v. gedurende 6 uur"
+],
+"n": "Alleen als VT/VF terugkeert; dan 0,5 mg/min."
+}
+],
+"warn": [
+"Hyperventilatie: cerebrale ischemie",
+"FiO₂ urenlang op 100% houden",
+"Koorts niet behandelen",
+"Behandeling staken in de eerste uren"
+],
+"call": [
+"Allen → IC",
+"ST-elevatie, shock of recidiverende VT/VF → hartkatheterisatie"
+],
+"out": [
+"Glucose 70-180 mg/dL (4-10 mmol/L)",
+"Tubepositie en ETCO₂",
+"Temperatuur continu",
+"Hoofdeinde 30° omhoog"
+],
+"kw": [
+"na circulatiestilstand",
+"temperatuurregulatie",
+"coma",
+"herstel van circulatie"
+],
+"ref": "AHA 2025, ERC/ESICM 2025"
+},
+{
+"id": "037",
+"sp": "shock",
+"t": "Anafylaxie",
+"s": "Huid plus luchtweg, ademhaling of circulatie, of hypotensie",
+"sev": "max",
+"k": [
+[
+"0,5 mg i.m.",
+"adrenaline, buitenzijde bovenbeen"
+],
+[
+"5-15 min",
+"herhalen bij geen respons"
+],
+[
+"Geen huidverschijnselen",
+"bij tot 20%"
+]
+],
+"ask": [
+"Klinische diagnose: geen onderzoek nodig",
+"SpO₂-, RR- en ECG-bewaking",
+"Uitlokker: voedsel, medicijn, steek, latex",
+"Tryptase na 1-2 uur (tot 4 uur) indien beschikbaar"
+],
+"pearl": "Mensen sterven door late adrenaline, niet door adrenaline.",
+"steps": [
+{
+"h": "Eerst adrenaline",
+"d": [
+"Adrenaline · 0,5 mg i.m., buitenzijde bovenbeen"
+],
+"n": "0,5 ml van 1 mg/ml. Herhalen elke 5-15 min."
+},
+{
+"h": "Houding, uitlokker verwijderen",
+"d": [
+"Zuurstof · 10-15 L/min"
+],
+"n": "Plat met benen omhoog; zittend bij benauwdheid; op de linkerzij bij zwangerschap."
+},
+{
+"h": "Hypotensief",
+"d": [
+"NaCl 0,9% · 1000 ml snel i.v."
+],
+"n": "Herhalen op geleide van respons."
+},
+{
+"h": "Bronchospasme of stridor",
+"d": [
+"Salbutamol verneveld · 2,5-5 mg",
+"Stridor: adrenaline verneveld · 5 mg"
+],
+"n": "Naast adrenaline i.m."
+},
+{
+"h": "Geen respons na 2 i.m. doses",
+"d": [
+"Adrenaline · 0,05-0,1 mcg/kg/min i.v."
+],
+"n": "4 mg in 250 ml glucose 5% (16 mcg/ml): 70 kg = 13-26 ml/h. Titreren. Bij bètablokker: glucagon 1-2 mg i.v. in 5 min, dan 5-15 mcg/min."
+},
+{
+"h": "Pas daarna",
+"d": [
+"Cetirizine · 10 mg oraal",
+"Hydrocortison · 200 mg i.v."
+],
+"n": "Optioneel. Ze behandelen de shock niet."
+}
+],
+"warn": [
+"Antihistaminicum of steroïden in plaats van adrenaline",
+"I.v. bolus van 1 mg adrenaline bij aanwezige pols",
+"De patiënt plots laten staan of zitten: circulatiestilstand",
+"Injectie s.c. of in de deltoideus: trage opname"
+],
+"call": [
+"> 2 doses adrenaline, stridor of aanhoudende hypotensie → IC, continu infuus, luchtweg"
+],
+"out": [
+"≥ 6 uur geobserveerd, ≥ 12 uur indien ernstig of > 2 doses",
+"Adrenaline-auto-injectoren voorgeschreven",
+"Uitlokker vastgelegd",
+"Verwijzing allergoloog"
+],
+"kw": [
+"allergische reactie",
+"urticaria",
+"angio-oedeem",
+"bijensteek",
+"hypotensie"
+],
+"ref": "WAO 2020, Resuscitation Council UK 2021, ERC 2025"
+},
+{
+"id": "038",
+"sp": "shock",
+"t": "Ongedifferentieerde shock",
+"s": "Hypotensie of hypoperfusie, oorzaak onbekend",
+"sev": "max",
+"k": [
+[
+"MAP ≥ 65",
+"mmHg, eerste streefwaarde"
+],
+[
+"Lactaat > 2",
+"mmol/L, of koude huid"
+],
+[
+"4 types",
+"leeg, pomp, blokkade, lek"
+]
+],
+"ask": [
+"Echo: hart, VCI, longen, buik, aorta",
+"12-afleidingen-ECG",
+"Bloedgas, lactaat, K⁺, glucose, bloedbeeld, creatinine, troponine, stolling",
+"Zwangerschapstest, kruisproef, kweken"
+],
+"pearl": "Shockindex (HF ÷ RR syst.) ≥ 0,9 herkent shock terwijl de RR nog normaal lijkt.",
+"steps": [
+{
+"h": "Zuurstof, 2 grote infusen, monitor",
+"d": [
+"Gebalanceerd kristalloïd · 250-500 ml i.v. in 10-15 min"
+],
+"n": "Herbeoordelen na elke bolus. Niet bij natte longen."
+},
+{
+"h": "MAP < 65: niet wachten",
+"d": [
+"Noradrenaline · 0,05-0,1 mcg/kg/min i.v."
+],
+"n": "8 mg in 250 ml glucose 5% (32 mcg/ml). Een goede perifere vene volstaat om te starten."
+},
+{
+"h": "Leeg hart, platte VCI",
+"d": [],
+"n": "Bloedverlies of dehydratie: bloed of vocht; zoek EUG, aneurysma, GI-bloeding."
+},
+{
+"h": "Slechte contractiliteit, B-lijnen",
+"d": [
+"Dobutamine · 2,5-5 mcg/kg/min i.v."
+],
+"n": "Cardiogeen: ECG, hartkatheterisatie."
+},
+{
+"h": "Volle VCI, schone longen",
+"d": [],
+"n": "Obstructief: spanningspneumothorax → ontlasten; tamponade → draineren; LE → trombolyse."
+},
+{
+"h": "Warm, hyperdynamisch",
+"d": [
+"Adrenaline · 0,5 mg i.m. bij anafylaxie",
+"Piperacilline-tazobactam · 4,5 g i.v. bij sepsis"
+],
+"n": "Ook bijniercrisis: hydrocortison 100 mg i.v."
+}
+],
+"warn": [
+"Liters vocht geven zonder naar het hart te kijken",
+"Een instabiele patiënt zonder plan naar CT",
+"Zwangerschap, GI-bloeding en bijniercrisis vergeten",
+"Normale RR bij een patiënt met hypertensie of bètablokker"
+],
+"call": [
+"Vasopressor nodig of lactaat ≥ 4 → IC",
+"Bloeding, tamponade of STEMI → operatie of hartkatheterisatie"
+],
+"out": [
+"Type shock opgeschreven",
+"Lactaat na 2 uur",
+"Urine ≥ 0,5 ml/kg/h",
+"Capillaire refill ≤ 3 s"
+],
+"kw": [
+"hypotensie",
+"RUSH",
+"lactaat",
+"hypoperfusie",
+"koude extremiteiten"
+],
+"ref": "ESICM 2025 Shock and Hemodynamic Monitoring, SSC 2026"
+},
+{
+"id": "039",
+"sp": "shock",
+"t": "Septische shock: vasopressoren",
+"s": "Sepsis met MAP < 65 ondanks initieel vocht",
+"sev": "max",
+"k": [
+[
+"MAP 65",
+"60-65 bij leeftijd ≥ 65"
+],
+[
+"30 ml/kg",
+"kristalloïd in de eerste 3 uur"
+],
+[
+"0,03 IE/min",
+"vasopressine, vaste dosis"
+]
+],
+"ask": [
+"Lactaat nu en na 2 uur",
+"Bloedkweken vóór antibioticum, indien zonder vertraging",
+"Creatinine, bilirubine, trombocyten, stolling",
+"Echo: LV-functie, VCI",
+"Beeldvorming van de bron"
+],
+"pearl": "Start noradrenaline nu via een perifere vene: wachten op een centrale lijn kost organen.",
+"steps": [
+{
+"h": "Antibioticum binnen 1 uur, vocht loopt",
+"d": [
+"Gebalanceerd kristalloïd · 30 ml/kg i.v."
+],
+"n": "In bolussen van 500 ml, telkens herbeoordelen."
+},
+{
+"h": "Eerst",
+"d": [
+"Noradrenaline · 0,05-0,1 mcg/kg/min i.v."
+],
+"n": "8 mg in 250 ml glucose 5% (32 mcg/ml): 70 kg = 7-13 ml/h. Ophogen elke 2-5 min."
+},
+{
+"h": "Noradrenaline ≥ 0,25 mcg/kg/min: toevoegen",
+"d": [
+"Vasopressine · 0,03 IE/min i.v."
+],
+"n": "20 IE in 100 ml NaCl 0,9% (0,2 IE/ml): 9 ml/h. Niet titreren."
+},
+{
+"h": "Zelfde grens gedurende ≥ 4 uur: steroïden",
+"d": [
+"Hydrocortison · 50 mg i.v. elke 6 uur"
+]
+},
+{
+"h": "Nog steeds MAP < 65",
+"d": [
+"Adrenaline · 0,05-0,5 mcg/kg/min i.v."
+],
+"n": "4 mg in 250 ml glucose 5% (16 mcg/ml): 70 kg vanaf 13 ml/h. Verhoogt lactaat."
+},
+{
+"h": "Slechte LV-functie, koude huid",
+"d": [
+"Dobutamine · 2,5-10 mcg/kg/min i.v."
+],
+"n": "250 mg in 250 ml glucose 5% (1 mg/ml). Of alleen adrenaline."
+}
+],
+"warn": [
+"Dopamine: meer aritmieën",
+"Vocht blijven geven zonder respons te controleren",
+"Vasopressoren zonder de bron te draineren",
+"Perifeer infuus in de hand: extravasatie"
+],
+"call": [
+"Allen → IC",
+"Abces, obstructie of necrose → zo snel mogelijk bronbestrijding"
+],
+"out": [
+"Infuusplaats elk uur gecontroleerd",
+"Capillaire refill ≤ 3 s",
+"Urine ≥ 0,5 ml/kg/h",
+"Arterielijn en centrale lijn zodra mogelijk"
+],
+"kw": [
+"sepsis",
+"noradrenaline",
+"vasopressine",
+"hypotensie",
+"lactaat"
+],
+"ref": "SSC 2026, SSC 2021"
+},
+{
+"id": "040",
+"sp": "shock",
+"t": "Cardiogene shock",
+"s": "RR syst. < 90 met pompfalen en hypoperfusie",
+"sev": "max",
+"k": [
+[
+"RR syst. < 90",
+"gedurende 30 min, of vasopressor"
+],
+[
+"Hartkatheterisatie",
+"bij infarct, direct"
+],
+[
+"MAP ≥ 65",
+"mmHg streefwaarde"
+]
+],
+"ask": [
+"12-afleidingen-ECG: STEMI?",
+"Echo: LV, RV, kleppen, tamponade, septumruptuur",
+"Lactaat, bloedgas, troponine, creatinine, K⁺",
+"X-thorax of longecho"
+],
+"pearl": "Koud en nat is typisch, maar één op drie heeft schone longen: kijk naar huid en lactaat.",
+"steps": [
+{
+"h": "Infarct: reperfusie",
+"d": [
+"Acetylsalicylzuur · 162-325 mg kauwen",
+"Heparine · 70-100 IE/kg i.v."
+],
+"n": "Spoed-PCI van de culprit-arterie, ongeacht de vertraging."
+},
+{
+"h": "Geen stuwing",
+"d": [
+"NaCl 0,9% · 250 ml i.v. in 10-15 min"
+],
+"n": "Slechts eenmaal, dan herbeoordelen."
+},
+{
+"h": "MAP < 65",
+"d": [
+"Noradrenaline · 0,05-0,1 mcg/kg/min i.v."
+],
+"n": "8 mg in 250 ml glucose 5% (32 mcg/ml)."
+},
+{
+"h": "Lage output houdt aan",
+"d": [
+"Dobutamine · 2,5 mcg/kg/min i.v.",
+"of Milrinon · 0,125-0,5 mcg/kg/min i.v."
+],
+"n": "Dobutamine 250 mg in 250 ml (1 mg/ml), tot 20. Milrinon 20 mg in 100 ml (0,2 mg/ml), geen bolus; minder bij nierfalen."
+},
+{
+"h": "Gestuwd, zodra perfusie hersteld is",
+"d": [
+"Furosemide · 40-80 mg i.v."
+],
+"n": "NIV indien wakker; intuberen indien uitgeput."
+},
+{
+"h": "Ritme",
+"d": [
+"Gesynchroniseerde cardioversie of pacen"
+],
+"n": "Als snel AF, VT of blok de shock veroorzaakt."
+}
+],
+"warn": [
+"Bètablokkers of calciumantagonisten bij shock",
+"Alleen dobutamine bij RR syst. < 80",
+"Tamponade, acuut klepfalen of septumruptuur missen",
+"Inductie met volle dosis propofol"
+],
+"call": [
+"Allen → IC, hartkatheterisatie, shockteam",
+"Stijgend lactaat of tweede middel nodig → vroeg naar centrum met mechanische ondersteuning"
+],
+"out": [
+"Lactaat elke 2 uur",
+"Urine elk uur",
+"Echo herhaald",
+"Perfusie van de ledematen"
+],
+"kw": [
+"pompfalen",
+"infarct",
+"lage output",
+"koud en nat",
+"inotropica"
+],
+"ref": "ACC/AHA 2025 ACS, ESC 2021 Heart Failure"
+},
+{
+"id": "041",
+"sp": "shock",
+"t": "Hemorragische shock en massale transfusie",
+"s": "Bloeding met hypotensie of shockindex ≥ 1",
+"sev": "max",
+"k": [
+[
+"1:1:1",
+"plasma, trombocyten, erytrocyten"
+],
+[
+"< 3 uur",
+"tranexaminezuur vanaf het letsel"
+],
+[
+"RR syst. 80-90",
+"tot bloeding onder controle, zonder hoofdtrauma"
+]
+],
+"ask": [
+"Kruisproef, bloedbeeld, INR, fibrinogeen, TEG of ROTEM",
+"Bloedgas, lactaat, geïoniseerd calcium, K⁺",
+"FAST, X-thorax en bekkenfoto",
+"Zwangerschapstest",
+"Antistolling of plaatjesremmer?"
+],
+"pearl": "Eerste hemoglobine kan normaal zijn: vertrouw op lactaat en shockindex.",
+"steps": [
+{
+"h": "Stop de bloeding",
+"d": [
+"Directe druk, tourniquet, bekkenband"
+],
+"n": "Dan operatie, endoscopie of embolisatie."
+},
+{
+"h": "Activeer massale transfusie",
+"d": [
+"Erytrocyten O · 2-4 eenheden i.v.",
+"Plasma en trombocyten · 1:1:1"
+],
+"n": "O-negatief bij vruchtbare vrouwen. Gebruik een bloedverwarmer. Minimaal kristalloïd."
+},
+{
+"h": "Trauma of postpartum < 3 uur",
+"d": [
+"Tranexaminezuur · 1 g i.v. in 10 min"
+],
+"n": "In 100 ml fys. zout. Trauma: dan 1 g in 8 uur. Niet bij GI-bloeding."
+},
+{
+"h": "Calcium bij elke 4 eenheden",
+"d": [
+"Calciumgluconaat 10% · 30 ml i.v.",
+"of Calciumchloride 10% · 10 ml i.v."
+],
+"n": "In 5-10 min. Geïoniseerd Ca²⁺ ≥ 1,1 mmol/L."
+},
+{
+"h": "Fibrinogeen < 150 mg/dL (1,5 g/L)",
+"d": [
+"Fibrinogeenconcentraat · 3-4 g i.v.",
+"of Cryoprecipitaat · 10 eenheden i.v."
+],
+"n": "Postpartum: < 200 mg/dL."
+},
+{
+"h": "Bij antistolling",
+"d": [
+"Warfarine: 4F-PCC · 25-50 IE/kg + vitamine K · 10 mg i.v."
+],
+"n": "Geen PCC: plasma 15 ml/kg. DOAC: antidotum of PCC 50 IE/kg."
+}
+],
+"warn": [
+"Liters zout: verdunning, acidose, hypothermie",
+"Permissieve hypotensie bij hoofdtrauma: RR syst. ≥ 110 houden",
+"CT bij een instabiele patiënt",
+"Calcium vergeten"
+],
+"call": [
+"Bij activatie → chirurg, bloedbank, IC, interventieradioloog"
+],
+"out": [
+"Temperatuur > 36 °C",
+"Hemoglobine 7-9 g/dL, trombocyten > 50.000",
+"Ca²⁺ en K⁺ elke 30-60 min",
+"Lactaat daalt"
+],
+"kw": [
+"bloeding",
+"trauma",
+"bloedtransfusie",
+"tranexaminezuur",
+"shockindex"
+],
+"ref": "European Trauma Bleeding Guideline 2023, ATLS 10th edition, WHO 2017 PPH"
+},
+{
+"id": "042",
+"sp": "shock",
+"t": "Hypovolemische shock, niet-hemorragisch",
+"s": "Braken, diarree, brandwonden, polyurie, derde ruimte",
+"sev": "high",
+"k": [
+[
+"500-1000 ml",
+"eerste bolus"
+],
+[
+"≥ 0,5 ml/kg/h",
+"streefwaarde urine"
+],
+[
+"100 ml/kg",
+"ernstige dehydratie, eerste 3 uur"
+]
+],
+"ask": [
+"Elektrolyten, creatinine, ureum, glucose, ketonen",
+"Bloedgas, lactaat",
+"Bloedbeeld: hoog hematocriet",
+"ECG: K⁺-veranderingen",
+"Echo: gecollabeerde VCI, geen vrij vocht"
+],
+"pearl": "Schijnbare dehydratie met buikpijn kan pancreatitis, obstructie of ketoacidose zijn: zoek de oorzaak.",
+"steps": [
+{
+"h": "Twee grote infusen",
+"d": [
+"Gebalanceerd kristalloïd · 500-1000 ml i.v. in 15-30 min"
+],
+"n": "Herhalen tot pols, RR en capillaire refill herstellen. Ouderen, hart- of nierfalen: 250 ml per keer."
+},
+{
+"h": "Choleraachtige diarree met shock",
+"d": [
+"Ringerlactaat · 30 ml/kg i.v. in 30 min",
+"dan 70 ml/kg in 2,5 uur"
+],
+"n": "Start orale rehydratie zodra de patiënt drinkt."
+},
+{
+"h": "Kalium zodra er urine is",
+"d": [
+"Kaliumchloride · 10 mEq/h i.v."
+],
+"n": "20 mEq in 500 ml. Nooit als bolus."
+},
+{
+"h": "Stop de verliezen",
+"d": [
+"Ondansetron · 4 mg i.v. in 2-5 min"
+],
+"n": "Check QTc. Insuline bij ketoacidose."
+},
+{
+"h": "MAP < 65 ondanks 30 ml/kg",
+"d": [
+"Noradrenaline · 0,05-0,1 mcg/kg/min i.v."
+],
+"n": "8 mg in 250 ml glucose 5%. Heroverweeg: sepsis, bloeding, bijniercrisis (hydrocortison 100 mg i.v.)."
+}
+],
+"warn": [
+"Glucose 5% als resuscitatievloeistof: blijft niet in de vaten",
+"Na⁺ sneller corrigeren dan 8-10 mEq/L per 24 uur",
+"Kalium vóór urineproductie of K⁺-uitslag",
+"Gastro-enteritis aannemen bij een oudere met buikpijn"
+],
+"call": [
+"Shock na 30 ml/kg, K⁺ < 2,5 of > 6 mEq/L, of anurie → IC"
+],
+"out": [
+"Orthostatische RR normaal",
+"Urineproductie op gang",
+"Elektrolyten herhaald na 4-6 uur",
+"Verdraagt orale vloeistof"
+],
+"kw": [
+"dehydratie",
+"diarree",
+"braken",
+"droge slijmvliezen",
+"cholera"
+],
+"ref": "WHO Treatment of Diarrhoea 2005, ESICM 2025 Shock"
+},
+{
+"id": "043",
+"sp": "shock",
+"t": "Rapid sequence intubatie",
+"s": "Spoedluchtweg bij volle maag",
+"sev": "max",
+"k": [
+[
+"3-5 min",
+"preoxygenatie"
+],
+[
+"1,2 mg/kg",
+"rocuronium"
+],
+[
+"2 pogingen",
+"dan supraglottisch of hals"
+]
+],
+"ask": [
+"Moeilijke luchtweg? LEMON, hals gemarkeerd",
+"RR: eerst resusciteren, dan inductie",
+"K⁺, dialyse, brandwonden, verlamming: geen suxamethonium",
+"Zuiger, bougie, twee laryngoscopen, capnograaf"
+],
+"pearl": "Vasopressor klaar vóór het hypnoticum. Shock: half hypnoticum, volle dosis spierverslapper.",
+"steps": [
+{
+"h": "Preoxygeneren, hoofdeinde 20-30° omhoog",
+"d": [
+"Non-rebreathing masker op maximale flow + neusbril 15 L/min"
+],
+"n": "SpO₂ < 93%: NIV of masker-ballon met PEEP."
+},
+{
+"h": "RR laag of grenswaarde",
+"d": [
+"Noradrenaline · 0,05-0,1 mcg/kg/min i.v.",
+"of Fenylefrine · 100 mcg i.v."
+],
+"n": "Fenylefrine 100 mcg/ml, elke 2-5 min."
+},
+{
+"h": "Hypnoticum: kies er één",
+"d": [
+"Ketamine · 1-2 mg/kg i.v.",
+"of Etomidaat · 0,3 mg/kg i.v.",
+"of Propofol · 1,5-2 mg/kg i.v."
+],
+"n": "Shock: ketamine 0,5-1 of etomidaat 0,15 mg/kg; geen propofol."
+},
+{
+"h": "Direct daarna: spierverslapper",
+"d": [
+"Rocuronium · 1,2 mg/kg i.v.",
+"of Suxamethonium · 1-1,5 mg/kg i.v."
+],
+"n": "Wacht 60 s. Shock: rocuronium 1,2-1,6 mg/kg."
+},
+{
+"h": "Intuberen, bevestigen",
+"d": [],
+"n": "Capnografiecurve. Diepte 21 cm vrouwen, 23 cm mannen."
+},
+{
+"h": "Mislukt",
+"d": [
+"Supraglottisch hulpmiddel, dan cricothyrotomie met scalpel"
+],
+"n": "Als oxygenatie niet lukt."
+}
+],
+"warn": [
+"Suxamethonium bij hyperkaliëmie, myopathie, maligne hyperthermie, of brandwonden, crush of denervatie > 24-72 uur",
+"Geen curve = niet in de trachea",
+"Derde en vierde poging door dezelfde arts",
+"Wakker maar verslapt: rocuronium werkt langer dan ketamine"
+],
+"call": [
+"Verwacht moeilijke luchtweg → anesthesist vóór het eerste middel",
+"Oxygeneren lukt niet → cricothyrotomie, niet wachten"
+],
+"out": [
+"Capnografiecurve",
+"RR elke 2 min",
+"Sedatie gestart binnen 10 min",
+"Foto: tube en longen"
+],
+"kw": [
+"RSI",
+"luchtweg",
+"intubatie",
+"ketamine",
+"rocuronium"
+],
+"ref": "SCCM 2023 RSI, DAS 2015"
+},
+{
+"id": "044",
+"sp": "shock",
+"t": "Sedatie en instellingen na intubatie",
+"s": "De tube zit: de volgende 30 minuten",
+"sev": "high",
+"k": [
+[
+"6-8 ml/kg",
+"voorspeld lichaamsgewicht"
+],
+[
+"≤ 30 cmH₂O",
+"plateaudruk"
+],
+[
+"Eerst pijn",
+"dan sedatie"
+]
+],
+"ask": [
+"Capnografiecurve, continu",
+"Bloedgas 20-30 min later",
+"X-thorax: tip 3-5 cm boven de carina",
+"Plateaudruk, auto-PEEP",
+"Cuff 20-30 cmH₂O"
+],
+"pearl": "Voorspeld gewicht (kg) = 50 (man) of 45,5 (vrouw) + 0,91 × (lengte in cm - 152,4).",
+"steps": [
+{
+"h": "Eerst analgesie",
+"d": [
+"Fentanyl · 50-100 mcg i.v., dan 25-200 mcg/h"
+],
+"n": "1000 mcg in 100 ml NaCl 0,9% (10 mcg/ml): 2,5-20 ml/h."
+},
+{
+"h": "Sedatie, RR stabiel",
+"d": [
+"Propofol · 5-50 mcg/kg/min i.v."
+],
+"n": "10 mg/ml, gebruiksklaar. 0,3-3 mg/kg/h."
+},
+{
+"h": "Hypotensie",
+"d": [
+"Ketamine · 0,5-1 mg/kg/h i.v.",
+"of Midazolam · 1-2 mg i.v., dan 0,02-0,1 mg/kg/h"
+],
+"n": "Ketamine 500 mg in 250 ml (2 mg/ml). Midazolam 50 mg in 50 ml (1 mg/ml)."
+},
+{
+"h": "Standaardinstellingen",
+"d": [],
+"n": "Teugvolume 6-8 ml/kg, frequentie 14-18, PEEP 5, FiO₂ 1,0 dan afbouwen tot SpO₂ 92-96%."
+},
+{
+"h": "Astma of COPD",
+"d": [],
+"n": "Frequentie 6-10, lange expiratie, PEEP 0-5."
+},
+{
+"h": "Metabole acidose",
+"d": [],
+"n": "Frequentie 24-30: evenaar de eerdere ventilatie. ARDS: teugvolume 6 ml/kg, hogere PEEP."
+}
+],
+"warn": [
+"Verslapt zonder sedatie",
+"Teugvolume op werkelijk gewicht bij obesitas",
+"Normale frequentie bij ernstige acidose: circulatiestilstand",
+"Plotse desaturatie: DOPE = dislocatie, obstructie, pneumothorax, apparatuur (equipment)"
+],
+"call": [
+"Allen → IC",
+"Plateau > 30 of PaO₂/FiO₂ < 150 → intensivist, buikligging"
+],
+"out": [
+"Streef-RASS genoteerd",
+"Hoofdeinde 30° omhoog, maagsonde",
+"Tubediepte vastgelegd",
+"Bloedgas herhaald"
+],
+"kw": [
+"mechanische beademing",
+"beademingsapparaat",
+"sedatie",
+"propofol",
+"fentanyl"
+],
+"ref": "SCCM PADIS 2018, ATS/ESICM/SCCM 2017 ARDS"
+},
+{
+"id": "045",
+"sp": "shock",
+"t": "Procedurele sedatie",
+"s": "Pijnlijke ingreep op de SEH, patiënt ademt zelf",
+"sev": "mod",
+"k": [
+[
+"2 personen",
+"uitvoerder + sedatiebewaker"
+],
+[
+"Capnografie",
+"ziet apneu als eerste"
+],
+[
+"Halve dosis",
+"bij ouderen of kwetsbaren"
+]
+],
+"ask": [
+"Luchtweg, allergieën, laatste maaltijd, eerdere anesthesie",
+"ASA-klasse, hart- en longziekte, slaapapneu",
+"Toestemming",
+"Masker-ballon, zuiger, antagonisten klaar"
+],
+"pearl": "Stel spoedingrepen niet uit om nuchter te zijn: weeg het aspiratierisico.",
+"steps": [
+{
+"h": "Voorbereiden",
+"d": [
+"Zuurstof · 2-4 L/min via neusbril"
+],
+"n": "ECG, SpO₂, ETCO₂, RR elke 5 min."
+},
+{
+"h": "Pijnlijk: fractuur, luxatie",
+"d": [
+"Ketamine · 1 mg/kg i.v. in 1-2 min"
+],
+"n": "0,5 mg/kg herhalen na 5-10 min. I.m.: 4 mg/kg. Braken: ondansetron 4 mg i.v."
+},
+{
+"h": "Kort, spierverslapping",
+"d": [
+"Fentanyl · 0,5-1 mcg/kg langzaam i.v.",
+"dan Propofol · 0,5-1 mg/kg i.v."
+],
+"n": "Propofol 0,5 mg/kg zo nodig elke 3 min."
+},
+{
+"h": "Cardioversie",
+"d": [
+"Etomidaat · 0,1-0,15 mg/kg i.v.",
+"of Midazolam · 1-2 mg i.v."
+],
+"n": "Midazolam: elke 2-3 min, gebruikelijk max 5 mg; volledig effect na 3-5 min."
+},
+{
+"h": "Apneu",
+"d": [
+"Naloxon · 0,1 mg i.v. elke 2-3 min",
+"Flumazenil · 0,2 mg i.v. in 15 s"
+],
+"n": "Eerst jaw thrust, stimuleren, masker-ballon. Flumazenil elke 1 min, max 1 mg; niet bij chronisch benzodiazepinegebruik."
+}
+],
+"warn": [
+"De uitvoerder die ook de sedatie bewaakt",
+"Doses stapelen vóór de piek van de eerste",
+"Propofol bij hypotensie",
+"Weggaan als de pijn stopt: apneu komt na de ingreep"
+],
+"call": [
+"ASA ≥ III, moeilijke luchtweg of ernstige slaapapneu → anesthesist",
+"Laryngospasme dat niet wijkt voor CPAP en jaw thrust → nu luchtweghulp"
+],
+"out": [
+"Wakker, spraak en vitale functies als voorheen",
+"SpO₂ zonder zuurstof als voorheen",
+"Loopt veilig, met begeleiding",
+"24 uur niet autorijden"
+],
+"kw": [
+"sedatie",
+"repositie",
+"cardioversie",
+"ketamine",
+"propofol"
+],
+"ref": "ACEP 2018 Unscheduled Procedural Sedation, ASA 2018"
+},
+{
+"id": "046",
+"sp": "shock",
+"t": "Angio-oedeem zonder urticaria",
+"s": "Zwelling van lippen, tong of larynx, geen jeuk of kwaddels",
+"sev": "max",
+"k": [
+[
+"Geen kwaddels",
+"denk aan bradykinine"
+],
+[
+"ACE-remmer",
+"meest voorkomende medicamenteuze oorzaak"
+],
+[
+"30 mg s.c.",
+"icatibant bij hereditaire aanval"
+]
+],
+"ask": [
+"ACE-remmer, sacubitril, gliptine, alteplase?",
+"Familieanamnese, eerdere aanvallen, buikpijn",
+"Stem, kwijlen, stridor, tong: flexibele laryngoscopie",
+"C4 (laag bij hereditaire vorm); tryptase bij twijfel"
+],
+"pearl": "Geen respons op adrenaline, antihistaminicum en steroïden is zelf een aanwijzing voor bradykinine.",
+"steps": [
+{
+"h": "Eerst de luchtweg",
+"d": [],
+"n": "Stemverandering, kwijlen of stridor: wakkere fiberoptische intubatie, hals voorbereid op cricothyrotomie."
+},
+{
+"h": "Anafylaxie niet uitgesloten",
+"d": [
+"Adrenaline · 0,5 mg i.m. bovenbeen"
+],
+"n": "0,5 ml van 1 mg/ml. Bij twijfel nooit onthouden."
+},
+{
+"h": "Hereditair: kies er één",
+"d": [
+"C1-remmerconcentraat · 20 IE/kg langzaam i.v.",
+"of Icatibant · 30 mg s.c. buik"
+],
+"n": "Icatibant: herhalen elke 6 uur, max 3 doses/24 uur. Zwangerschap: C1-remmer."
+},
+{
+"h": "Geen van beide beschikbaar",
+"d": [
+"Vers bevroren plasma · 2 eenheden i.v."
+],
+"n": "Circa 10-15 ml/kg. Kan zelden de zwelling verergeren: luchtweg paraat."
+},
+{
+"h": "ACE-remmer",
+"d": [
+"Levenslang stoppen"
+],
+"n": "Ondersteunend. Icatibant heeft geen consistent voordeel laten zien. Zwak bewijs: tranexaminezuur 1 g i.v. in 10 min."
+}
+],
+"warn": [
+"Vertrouwen op antihistaminica en steroïden: die werken hier niet",
+"Naar huis sturen met zwelling van tong of larynx",
+"Overstappen op een andere ACE-remmer of sacubitril-valsartan",
+"Herhaalde blinde intubatiepogingen"
+],
+"call": [
+"Tong, mondbodem of larynx → anesthesist, kno-arts, IC",
+"Hereditair → allergoloog of immunoloog"
+],
+"out": [
+"Observeren tot duidelijke afname, ≥ 6-12 uur",
+"ACE-remmer als allergie vastgelegd",
+"C4 ingestuurd",
+"Laryngoscopie herhaald bij stemverandering"
+],
+"kw": [
+"tongzwelling",
+"lipzwelling",
+"bradykinine",
+"hereditair angio-oedeem",
+"enalapril"
+],
+"ref": "WAO/EAACI 2021 Hereditary Angioedema"
+}
+]

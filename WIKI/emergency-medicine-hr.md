@@ -2,6 +2,8 @@
 
 > Clon croata de la oferta de guardia (copia de la tienda RO): tienda `hitna-medicina-bez-nagadanja` con landing HR, 8 ebooks de la IA de Impul, embudo 4 UP + 4 DS al 50 %, app de entrega sin login y 10 ads EM01-EM10 con voz Orus en croata. Palabra clave: **EMERGENCY HR**.
 
+> **Entregable desde el 30/12/2026:** app de las 180 tarjetas y bonos en PDF nuevos, ver [[emergency-app-tarjetas]].
+
 ## Ideas clave
 - **Pedido (26/12/2026):** «Ahora haceme emergency pero para croata».
 - **Precio:** **19,90 €** en ads y landing (tachado 97 €). En Impul: principal **US$ 21,29** (tachado 103,79). Bonos tachados 15,94 / 10,59 / 8,45. UP 59,90 / 39,90 / 20,90 / 59,90 (tachados ×2), DS al 50 %.

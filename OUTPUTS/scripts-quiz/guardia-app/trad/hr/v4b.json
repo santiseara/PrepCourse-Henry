@@ -1,0 +1,2110 @@
+[
+{
+"id": "158",
+"sp": "cirugia",
+"t": "Akutni abdomen: je li kirurški?",
+"s": "Jaka bol u trbuhu < 7 dana: odluči je li za operaciju",
+"sev": "high",
+"k": [
+[
+"Prvo bol",
+"zatim povraćanje: kirurški"
+],
+[
+"EKG",
+"kod svake epigastrične boli ≥ 40"
+],
+[
+"hCG",
+"kod svake žene u generativnoj dobi"
+]
+],
+"ask": [
+"EKG, hCG, glukoza, laktat",
+"KKS, kreatinin, jetreni nalazi, lipaza, urin",
+"UZV uz krevet: aorta, slobodna tekućina, žučni mjehur",
+"CT s i.v. kontrastom ako je > 65 ili postoji dvojba"
+],
+"pearl": "Stariji: mekan trbuh i normalni leukociti ne isključuju katastrofu. Snimi CT.",
+"steps": [
+{
+"h": "Odmah kirurški",
+"d": [],
+"n": "Tvrd trbuh, šok s boli, slobodan zrak, pulsirajuća masa, bol nerazmjerna nalazu, ireponibilna hernija, torzija."
+},
+{
+"h": "Nadoknada",
+"d": [
+"Ringerov laktat · 500 ml i.v. kroz 15 min, ponovi prema odgovoru"
+],
+"n": "Ništa na usta. Nazogastrična sonda kod povraćanja ili distenzije."
+},
+{
+"h": "Odmah liječi bol",
+"d": [
+"Morfin · 0,05-0,1 mg/kg sporo i.v.",
+"Ondansetron · 4 mg i.v. kroz 2-5 min"
+],
+"n": "Ne prikriva dijagnozu."
+},
+{
+"h": "Peritonitis ili sepsa",
+"d": [
+"Piperacilin-tazobaktam · 4,5 g i.v. u 100 ml fiziološke kroz 30 min svakih 6 h"
+],
+"n": "Ili ceftriakson 2 g i.v. svakih 24 h uz metronidazol 500 mg i.v. svakih 8 h. Unutar 1 h kod šoka."
+},
+{
+"h": "Nije kirurški, ali je opasno",
+"d": [],
+"n": "Infarkt donje stijenke, ketoacidoza, bazalna pneumonija, pankreatitis, adrenalna kriza, zoster."
+},
+{
+"h": "Nejasno i stabilno",
+"d": [],
+"n": "Promatraj, isti liječnik ponovno pregledava za 6-12 h."
+}
+],
+"warn": [
+"Dijagnoza gastroenteritisa bez proljeva",
+"Opstipacija kao dijagnoza kod starijih",
+"Ne pregledati prepone, testise i ožiljke",
+"Čekati kreatinin za CT kod sumnje na ishemiju ili aneurizmu"
+],
+"call": [
+"Tvrd trbuh, slobodan zrak, šok ili laktat ≥ 4 mmol/L → odmah kirurg",
+"Nema kirurga ili CT-a uz znakove za uzbunu → premjesti danas"
+],
+"out": [
+"Bol ponovno procijenjena nakon analgezije",
+"Provjereni kilni otvori",
+"Povratak za 12-24 h ako je otpušten bez dijagnoze"
+],
+"kw": [
+"bol u trbuhu",
+"peritonitis",
+"defans",
+"Blumberg",
+"kirurški abdomen"
+],
+"ref": "WSES, ACEP, SSC 2021"
+},
+{
+"id": "159",
+"sp": "cirugia",
+"t": "Apendicitis",
+"s": "Periumbilikalna bol koja se seli u desnu ilijačnu fosu",
+"sev": "high",
+"k": [
+[
+"Alvarado ≥ 7",
+"vjerojatan"
+],
+[
+"< 24 h",
+"operacija ako je nekompliciran"
+],
+[
+"Apendikolit",
+"samo antibiotici češće zakažu"
+]
+],
+"ask": [
+"Alvarado ili AIR zbroj",
+"KKS, CRP, urin, hCG",
+"Prvo UZV kod mladih ili trudnica",
+"CT kod dvojbe, > 40 godina ili sumnje na apsces"
+],
+"pearl": "U trudnoći i kod starijih bol može biti drugdje, a leukociti zavaravaju.",
+"steps": [
+{
+"h": "Priprema",
+"d": [
+"Ringerov laktat · 500-1000 ml i.v. kroz 1 h",
+"Morfin · 0,05-0,1 mg/kg sporo i.v.",
+"Ondansetron · 4 mg i.v. kroz 2-5 min"
+],
+"n": "Ništa na usta."
+},
+{
+"h": "Antibiotik kod postavljanja dijagnoze",
+"d": [
+"Ceftriakson · 2 g i.v. u 100 ml fiziološke kroz 30 min svakih 24 h",
+"Metronidazol · 500 mg i.v. kroz 30 min svakih 8 h"
+],
+"n": "Teška alergija na beta-laktame: ciprofloksacin 400 mg i.v. kroz 60 min svakih 12 h uz metronidazol."
+},
+{
+"h": "Nekomplicirani",
+"d": [],
+"n": "Laparoskopska apendektomija unutar 24 h. Poslije bez antibiotika."
+},
+{
+"h": "Perforiran ili sepsa",
+"d": [
+"Piperacilin-tazobaktam · 4,5 g i.v. u 100 ml fiziološke kroz 30 min svakih 6 h"
+],
+"n": "Odmah operacija. 3-5 dana nakon kontrole izvora."
+},
+{
+"h": "Apsces, stabilan",
+"d": [],
+"n": "Perkutana drenaža uz antibiotike; termin određuje kirurg."
+},
+{
+"h": "Odabrani: bez apendikolita, ne želi operaciju",
+"d": [
+"Zatim Amoksicilin-klavulanat · 875/125 mg p.o. svakih 12 h"
+],
+"n": "Nakon 1-3 dana i.v., ukupno 7-10 dana. Oko 30-40 % treba operaciju u sljedećim godinama."
+}
+],
+"warn": [
+"Isključiti ga zbog normalnih leukocita",
+"Pripisati piuriju uroinfekciji: nadražen ureter",
+"Naglo popuštanje boli: perforacija",
+"Otpustiti ranu bol bez kontrole za 12-24 h"
+],
+"call": [
+"Potvrđen ili Alvarado ≥ 7 → kirurg",
+"Difuzni peritonitis ili sepsa → odmah operacijska dvorana"
+],
+"out": [
+"Upisan hCG",
+"Upisano vrijeme antibiotika",
+"Upisan zadnji obrok"
+],
+"kw": [
+"bol dolje desno",
+"McBurney",
+"Rovsing",
+"slijepo crijevo"
+],
+"ref": "WSES Jerusalem 2020, CODA 2020"
+},
+{
+"id": "160",
+"sp": "cirugia",
+"t": "Žučna kolika i akutni kolecistitis",
+"s": "Bol ispod desnog rebrenog luka nakon jela",
+"sev": "high",
+"k": [
+[
+"< 6 h",
+"kolika; dulje: kolecistitis"
+],
+[
+"Murphy",
+"najbolje UZV sondom"
+],
+[
+"< 72 h",
+"idealna kolecistektomija"
+]
+],
+"ask": [
+"UZV: kamenci, stijenka > 4 mm, tekućina, žučovod",
+"KKS, CRP, bilirubin, jetreni nalazi, lipaza",
+"EKG ako je dob ≥ 40",
+"hCG"
+],
+"pearl": "Žutica ne ide uz obični kolecistitis: traži kamenac u žučovodu ili kolangitis.",
+"steps": [
+{
+"h": "Bol: prvo NSAR",
+"d": [
+"Ketorolak · 15-30 mg i.v. kroz 1 min",
+"ili Diklofenak · 75 mg i.m.",
+"Po potrebi: Morfin · 0,05-0,1 mg/kg sporo i.v."
+],
+"n": "Izbjegavaj NSAR kod bubrežnog zatajenja, ulkusa ili antikoagulansa."
+},
+{
+"h": "Povraćanje",
+"d": [
+"Ondansetron · 4 mg i.v. kroz 2-5 min"
+]
+},
+{
+"h": "Kolika: bol prošla, uredni nalazi, bez vrućice",
+"d": [],
+"n": "Otpust, prehrana s malo masti, elektivna operacija za nekoliko tjedana."
+},
+{
+"h": "Kolecistitis: vrućica, Murphy ili CRP",
+"d": [
+"Ceftriakson · 2 g i.v. u 100 ml fiziološke kroz 30 min svakih 24 h",
+"Metronidazol · 500 mg i.v. kroz 30 min svakih 8 h"
+],
+"n": "Ništa na usta, tekućina. Metronidazol uglavnom kod teškog ili bilioenterične anastomoze."
+},
+{
+"h": "Sepsa ili bolnička infekcija",
+"d": [
+"Piperacilin-tazobaktam · 4,5 g i.v. u 100 ml fiziološke kroz 30 min svakih 6 h"
+]
+},
+{
+"h": "Kontrola izvora",
+"d": [],
+"n": "Rana laparoskopska kolecistektomija, ≤ 72 h i do 7-10 dana. Preteško bolestan: perkutana drenaža. Prekini antibiotike ≤ 24 h nakon operacije."
+}
+],
+"warn": [
+"Epigastričnu bol proglasiti žučnom bez EKG-a",
+"Dijabetičar ili starija osoba: gangrena uz malo boli",
+"Otpustiti s vrućicom ili boli > 6 h",
+"Previdjeti pankreatitis: uvijek traži lipazu"
+],
+"call": [
+"Kolecistitis → kirurg danas",
+"Zatajenje organa, plin u stijenci ili perforacija → odmah operacija i JIL"
+],
+"out": [
+"Bez boli i podnosi tekućinu",
+"Normalan bilirubin",
+"Termin operacije kod kolike"
+],
+"kw": [
+"žučni kamenci",
+"Murphyjev znak",
+"masna hrana",
+"žučni mjehur"
+],
+"ref": "Tokyo Guidelines 2018, WSES 2020"
+},
+{
+"id": "161",
+"sp": "cirugia",
+"t": "Akutni kolangitis",
+"s": "Vrućica, žutica i bol ispod desnog rebrenog luka",
+"sev": "max",
+"k": [
+[
+"Charcot",
+"potpun kod oko 1 od 4"
+],
+[
+"< 24 h",
+"drenaža kod zatajenja organa"
+],
+[
+"< 48 h",
+"drenaža kod umjerenog"
+]
+],
+"ask": [
+"Hemokulture ×2 prije antibiotika",
+"Bilirubin, ALP, GGT, AST, ALT, lipaza",
+"INR, trombociti, kreatinin, laktat",
+"UZV; CT ili MRCP ako žučovod nije razjašnjen"
+],
+"pearl": "Antibiotici kupuju sate. Liječenje je drenaža žučovoda.",
+"steps": [
+{
+"h": "Antibiotik unutar 1 h",
+"d": [
+"Piperacilin-tazobaktam · 4,5 g i.v. u 100 ml fiziološke kroz 30 min svakih 6 h"
+],
+"n": "Blagi do umjereni: ceftriakson 2 g i.v. svakih 24 h uz metronidazol 500 mg i.v. svakih 8 h."
+},
+{
+"h": "Bolnička infekcija, stent ili rezistentni uzročnici",
+"d": [
+"Meropenem · 1 g i.v. u 100 ml fiziološke kroz 30 min svakih 8 h"
+],
+"n": "Dodaj vankomicin prema lokalnom protokolu ako je teško."
+},
+{
+"h": "Hipotenzija ili laktat ≥ 4 mmol/L",
+"d": [
+"Ringerov laktat · 30 ml/kg i.v. u 3 h",
+"Noradrenalin · 0,05-0,5 mcg/kg/min i.v."
+],
+"n": "MAP ≥ 65 mmHg. Noradrenalin: 8 mg u 250 ml glukoze 5 % (32 mcg/ml)."
+},
+{
+"h": "Produljen INR",
+"d": [
+"Vitamin K · 10 mg i.v. u 100 ml fiziološke kroz 30 min"
+],
+"n": "Korigira manjak zbog opstrukcije prije ERCP-a."
+},
+{
+"h": "Dreniraj",
+"d": [],
+"n": "ERCP. Zatajenje organa: čim se stabilizira, < 24 h. Umjereni: 24-48 h. Nema ERCP-a: perkutano."
+},
+{
+"h": "Nakon drenaže",
+"d": [],
+"n": "Antibiotik još 4-7 dana. Kolecistektomija u istoj hospitalizaciji ako ima kamenaca."
+}
+],
+"warn": [
+"Čekati žuticu: može je ne biti",
+"Uredan UZV shvatiti kao isključenje",
+"Odgoditi drenažu jer je vrućica pala",
+"Gentamicin kod ikteričnog pacijenta s hipotenzijom: bubrežno zatajenje"
+],
+"call": [
+"Šok, smetenost, kreatinin > 2 mg/dL (177 µmol/L), trombociti < 100.000 → odmah JIL i ERCP",
+"Nema ERCP-a → premjesti danas"
+],
+"out": [
+"Kulture uzete prije antibiotika",
+"Laktat ponovljen za 2 h",
+"Diureza ≥ 0,5 ml/kg/h"
+],
+"kw": [
+"Charcotova trijada",
+"Reynolds",
+"kamenac u žučovodu, koledokolitijaza",
+"žutica",
+"bilijarna sepsa"
+],
+"ref": "Tokyo Guidelines 2018, ESGE 2019, SSC 2021"
+},
+{
+"id": "162",
+"sp": "cirugia",
+"t": "Opstrukcija crijeva",
+"s": "Povraćanje, distenzija, grčevita bol, bez vjetrova i stolice",
+"sev": "high",
+"k": [
+[
+"> 3 cm",
+"promjer tankog crijeva"
+],
+[
+"≥ 12 cm",
+"cekum: rizik od perforacije"
+],
+[
+"100 ml",
+"vodotopljivi kontrast na sondu"
+]
+],
+"ask": [
+"CT s i.v. kontrastom: razina, uzrok, ishemija",
+"Laktat, KKS, kreatinin, K⁺",
+"Prepone, ožiljci, digitorektalni pregled",
+"EKG ako je K⁺ abnormalan"
+],
+"pearl": "Bez ranije operacije i hernije: nisu priraslice. Traži tumor.",
+"steps": [
+{
+"h": "Dekompresija",
+"d": [],
+"n": "Ništa na usta, nazogastrična sonda na sukciju ili slobodnu drenažu, urinarni kateter."
+},
+{
+"h": "Nadoknadi gubitke",
+"d": [
+"Ringerov laktat · 1000 ml i.v. kroz 1 h, zatim prema diurezi"
+],
+"n": "Sporije kod srčanog zatajenja. Nadoknadi gubitke na sondu."
+},
+{
+"h": "K⁺ < 3,5 mEq/L i mokri",
+"d": [
+"Kalijev klorid · 20-40 mEq u 1 L fiziološke i.v., maks. 10 mEq/h"
+],
+"n": "Periferna vena."
+},
+{
+"h": "Bol i mučnina",
+"d": [
+"Morfin · 0,05-0,1 mg/kg sporo i.v.",
+"Ondansetron · 4 mg i.v. kroz 2-5 min"
+]
+},
+{
+"h": "Priraslice bez ishemije",
+"d": [
+"Vodotopljivi kontrast · 100 ml na nazogastričnu sondu"
+],
+"n": "Nakon 2 h drenaže; klemaj 2-4 h. RTG za 8-24 h: kontrast u kolonu predviđa razrješenje. Granica 72 h."
+},
+{
+"h": "Ishemija, perforacija ili vrućica",
+"d": [
+"Piperacilin-tazobaktam · 4,5 g i.v. u 100 ml fiziološke kroz 30 min svakih 6 h"
+],
+"n": "Odmah operacija. Volvulus sigme bez peritonitisa: endoskopska dekompresija."
+}
+],
+"warn": [
+"Metoklopramid kod potpune opstrukcije: perforacija",
+"Barij na usta",
+"Opioid i kući zbog opstipacije kod starijih",
+"Nepregledana femoralna hernija"
+],
+"call": [
+"Stalna bol, peritonizam, porast laktata ili zatvorena vijuga → odmah kirurg",
+"Opstrukcija debelog crijeva ili cekum ≥ 12 cm → odmah kirurg"
+],
+"out": [
+"Položaj i izdašnost sonde",
+"Diureza ≥ 0,5 ml/kg/h",
+"Laktat i pregled svakih 4-6 h",
+"Korigiran K⁺"
+],
+"kw": [
+"ileus",
+"priraslice, adhezije",
+"hernija, kila",
+"volvulus",
+"distendiran trbuh"
+],
+"ref": "WSES Bologna 2017"
+},
+{
+"id": "163",
+"sp": "cirugia",
+"t": "Perforacija šupljeg organa",
+"s": "Nagla, žestoka bol s tvrdim trbuhom",
+"sev": "max",
+"k": [
+[
+"Naglo",
+"pacijent pamti minutu"
+],
+[
+"Slobodan zrak",
+"ne vidi se na do 1 od 3 RTG-a"
+],
+[
+"Svaki sat",
+"odgode povećava smrtnost"
+]
+],
+"ask": [
+"RTG toraksa stojeći; CT ako je negativan ili dvojben",
+"Laktat, ABS, kreatinin, križna proba",
+"EKG i lipaza",
+"NSAR, kortikosteroidi, nedavna endoskopija?"
+],
+"pearl": "Stariji i oni na kortikosteroidima perforiraju tiho: malo boli, bez tvrdog trbuha, samo smetenost ili tahikardija.",
+"steps": [
+{
+"h": "Nadoknada",
+"d": [
+"Ringerov laktat · 500-1000 ml i.v. kroz 30 min, do 30 ml/kg"
+],
+"n": "Ništa na usta, nazogastrična sonda, urinarni kateter."
+},
+{
+"h": "Antibiotik unutar 1 h",
+"d": [
+"Piperacilin-tazobaktam · 4,5 g i.v. u 100 ml fiziološke kroz 30 min svakih 6 h"
+],
+"n": "Alternativa: ceftriakson 2 g i.v. svakih 24 h uz metronidazol 500 mg i.v. svakih 8 h."
+},
+{
+"h": "Sumnja na ulkus",
+"d": [
+"Pantoprazol · 80 mg i.v. u 100 ml fiziološke kroz 15-30 min",
+"Zatim pantoprazol · 40 mg i.v. svakih 12 h"
+],
+"n": "Kasnije testiraj na Helicobacter pylori."
+},
+{
+"h": "Bol",
+"d": [
+"Morfin · 0,05-0,1 mg/kg sporo i.v.",
+"ili Fentanil · 0,5-1 mcg/kg i.v. kod hipotenzije"
+]
+},
+{
+"h": "MAP < 65 mmHg nakon tekućine",
+"d": [
+"Noradrenalin · 0,05-0,5 mcg/kg/min i.v."
+],
+"n": "Noradrenalin: 8 mg u 250 ml glukoze 5 % (32 mcg/ml). Ne odgađaj operaciju zbog popravljanja brojki."
+},
+{
+"h": "Zatvori je",
+"d": [],
+"n": "Operacijska dvorana čim nadoknada krene, unutar 6 h; odmah kod šoka."
+}
+],
+"warn": [
+"Isključiti je zbog urednog RTG-a",
+"Barij ili endoskopija kod sumnje",
+"Ketorolak za bol: NSAR kod ulkusa",
+"Empirijski antimikotik svima: samo kritično bolesnima ili imunosuprimiranima"
+],
+"call": [
+"Slobodan zrak ili tvrd trbuh → odmah kirurg",
+"Šok → kirurg, anesteziolog i JIL zajedno"
+],
+"out": [
+"Upisano vrijeme antibiotika",
+"Laktat za 2 h",
+"Dostupna križana krv"
+],
+"kw": [
+"perforirani ulkus",
+"pneumoperitoneum",
+"tvrd trbuh",
+"slobodan zrak"
+],
+"ref": "WSES 2020 perforated peptic ulcer, SSC 2021"
+},
+{
+"id": "164",
+"sp": "cirugia",
+"t": "Akutna mezenterijska ishemija",
+"s": "Jaka bol uz mekan trbuh, fibrilacija atrija ili vaskularna bolest",
+"sev": "max",
+"k": [
+[
+"Bol >> nalaz",
+"nerazmjerno"
+],
+[
+"CT angiografija",
+"odmah, i uz bubrežno zatajenje"
+],
+[
+"< 6 h",
+"prije nekroze crijeva"
+]
+],
+"ask": [
+"CT angiografija, arterijska i venska faza, bez oralnog kontrasta",
+"Laktat: normalan je ne isključuje",
+"ABS, kreatinin, INR, križna proba",
+"EKG: fibrilacija atrija, infarkt"
+],
+"pearl": "Bol toliko jaka da je morfin ne smiruje, kod pacijenta s aritmijom, je embolus do CT-a.",
+"steps": [
+{
+"h": "Nadoknada",
+"d": [
+"Ringerov laktat · 500-1000 ml i.v. kroz 30 min, ponovi prema odgovoru"
+],
+"n": "Kisik, ništa na usta, nazogastrična sonda."
+},
+{
+"h": "Antikoaguliraj čim postaviš dijagnozu",
+"d": [
+"Heparin · 80 IJ/kg i.v. bolus, maks. 5000 IJ",
+"Zatim heparin · 18 IJ/kg/h i.v."
+],
+"n": "25.000 IJ u 250 ml fiziološke (100 IJ/ml). aPTV 1,5-2,5 puta iznad kontrole nakon 6 h. Ne kod aktivnog krvarenja."
+},
+{
+"h": "Antibiotik",
+"d": [
+"Piperacilin-tazobaktam · 4,5 g i.v. u 100 ml fiziološke kroz 30 min svakih 6 h"
+],
+"n": "Bakterijska translokacija."
+},
+{
+"h": "Bol",
+"d": [
+"Fentanil · 0,5-1 mcg/kg i.v. svakih 10-15 min"
+]
+},
+{
+"h": "Reperfuzija",
+"d": [],
+"n": "Embolija ili tromboza: endovaskularno ako nema peritonitisa. Peritonitis: laparotomija. Venska: prvo heparin."
+},
+{
+"h": "Šok traje",
+"d": [
+"Noradrenalin · najniža učinkovita doza, od 0,05 mcg/kg/min i.v."
+],
+"n": "Noradrenalin: 8 mg u 250 ml glukoze 5 % (32 mcg/ml). Prvo tekućina; izbjegavaj vazopresin ako možeš."
+}
+],
+"warn": [
+"Čekati porast laktata: to je već nekroza",
+"Čekati kreatinin prije CT-a",
+"Digoksin ili visoke doze vazokonstriktora: pogoršavaju ishemiju",
+"Proglasiti gastroenteritisom zbog ranog proljeva"
+],
+"call": [
+"Bilo koja sumnja → vaskularni i abdominalni kirurg uz uputnicu za CT",
+"Nema vaskularne kirurgije → premjesti na heparinu"
+],
+"out": [
+"Vrijeme do CT-a < 1 h",
+"Laktat svaka 2-4 h",
+"aPTV nakon 6 h"
+],
+"kw": [
+"ishemija crijeva",
+"mezenterijska embolija",
+"fibrilacija atrija",
+"bol nakon jela"
+],
+"ref": "WSES 2022, ESVS 2017"
+},
+{
+"id": "165",
+"sp": "cirugia",
+"t": "Ruptura aneurizme abdominalne aorte",
+"s": "Bol u trbuhu ili leđima, hipotenzija, pulsirajuća masa",
+"sev": "max",
+"k": [
+[
+"Sistolički 70-90",
+"ako je budan i govori"
+],
+[
+"UZV",
+"aorta > 3 cm, uz krevet"
+],
+[
+"> 50 godina",
+"prva bubrežna kolika: UZV aorte"
+]
+],
+"ask": [
+"UZV uz krevet: 1 minuta",
+"CT angiografija samo ako ne odgađa operaciju",
+"Križna proba za 6-10 doza, INR, ABS",
+"EKG"
+],
+"pearl": "UZV vidi aneurizmu, ne i istjecanje. Aneurizma uz šok je ruptura.",
+"steps": [
+{
+"h": "Prvo zovi",
+"d": [],
+"n": "Vaskularni kirurg, anesteziolog, operacijska dvorana i transfuzija istodobno."
+},
+{
+"h": "Permisivna hipotenzija",
+"d": [],
+"n": "Dva venska puta 14-16G. Bez tekućine ako je pri svijesti i sistolički ≥ 70 mmHg."
+},
+{
+"h": "Bez svijesti ili sistolički < 70 mmHg",
+"d": [
+"Eritrociti i plazma · 1:1, zagrijano, i.v."
+],
+"n": "Masivna transfuzija. Ako nema krvi: bolusi kristaloida od 250 ml."
+},
+{
+"h": "Bol",
+"d": [
+"Fentanil · 25-50 mcg i.v. svakih 5-10 min"
+],
+"n": "Ne guraj tlak ni gore ni dolje."
+},
+{
+"h": "Uzima antikoagulans",
+"d": [
+"Varfarin: 4F-PCC · 25-50 IJ/kg i.v. uz vitamin K 10 mg i.v. kroz 30 min"
+],
+"n": "DOAK: vidi protokol za reverziju."
+},
+{
+"h": "Zbrinjavanje",
+"d": [],
+"n": "Prednost ima endovaskularno ako anatomija dopušta; inače otvoreno. Intubiraj tek na operacijskom stolu, opran i pokriven."
+}
+],
+"warn": [
+"Podići sistolički na normalu: ruši tamponadu",
+"Intubirati na hitnoj: kolaps pri indukciji",
+"Dijagnoza bubrežne kolike kod starijeg pušača bez UZV-a",
+"Poslati nestabilnog pacijenta na CT"
+],
+"call": [
+"Svi → odmah vaskularni kirurg",
+"Nema vaskularne kirurgije → odmah premjesti, ne čekaj CT ni nalaze"
+],
+"out": [
+"Upisano vrijeme poziva kirurgu",
+"Krv putuje s pacijentom",
+"Stanje svijesti svakih 5 min",
+"Želje i prognoza raspravljene s obitelji"
+],
+"kw": [
+"AAA",
+"rupturirana aneurizma",
+"bol u leđima i šok",
+"sinkopa"
+],
+"ref": "ESVS 2024, SVS 2018, NICE NG156"
+},
+{
+"id": "166",
+"sp": "cirugia",
+"t": "Akutni divertikulitis",
+"s": "Bol dolje lijevo, vrućica, povišen CRP",
+"sev": "mod",
+"k": [
+[
+"Bez antibiotika",
+"blag, inače zdrav, na CT-u"
+],
+[
+"≥ 3-4 cm",
+"apsces: dreniraj"
+],
+[
+"6-8 tjedana",
+"kolonoskopija ako nije nedavno rađena"
+]
+],
+"ask": [
+"CT s i.v. kontrastom: potvrđuje i stupnjuje",
+"KKS, CRP, kreatinin",
+"Urin, hCG",
+"Imunosupresija, kortikosteroidi, transplantacija?"
+],
+"pearl": "CRP > 140 mg/L ili imunosupresija: liječi kao komplicirani do CT-a.",
+"steps": [
+{
+"h": "Nekomplicirani, inače zdrav, podnosi tekućinu",
+"d": [
+"Paracetamol · 1 g p.o. svakih 6-8 h, maks. 4 g/dan"
+],
+"n": "Kući, tekuća prehrana pa proširivati. Bez antibiotika. Kontrola za 48-72 h."
+},
+{
+"h": "Nekomplicirani uz rizik",
+"d": [
+"Amoksicilin-klavulanat · 875/125 mg p.o. svakih 12 h tijekom 4-7 dana"
+],
+"n": "Krhak, imunosuprimiran (10-14 dana), povraćanje, CRP > 140 mg/L ili simptomi > 5 dana. Alergija: ciprofloksacin 500 mg svakih 12 h uz metronidazol 500 mg svakih 8 h."
+},
+{
+"h": "Hospitaliziran ili mali apsces",
+"d": [
+"Ceftriakson · 2 g i.v. u 100 ml fiziološke kroz 30 min svakih 24 h",
+"Metronidazol · 500 mg i.v. kroz 30 min svakih 8 h"
+],
+"n": "Tekućina, mirovanje crijeva."
+},
+{
+"h": "Apsces ≥ 3-4 cm",
+"d": [],
+"n": "Perkutana drenaža uz i.v. antibiotik, 4 dana nakon drenaže."
+},
+{
+"h": "Peritonitis, slobodan zrak ili sepsa",
+"d": [
+"Piperacilin-tazobaktam · 4,5 g i.v. u 100 ml fiziološke kroz 30 min svakih 6 h"
+],
+"n": "Odmah operacija. Tekućina 30 ml/kg kod šoka."
+}
+],
+"warn": [
+"NSAR ili opioidi kod kuće: više perforacija",
+"Kolonoskopija u akutnoj fazi",
+"Dijagnoza bez CT-a kod prve epizode",
+"Isključiti ga zbog boli desno: cekalni ili duga sigma"
+],
+"call": [
+"Peritonitis ili udaljeni slobodan zrak → odmah kirurg",
+"Apsces, opstrukcija ili fistula → kirurg danas"
+],
+"out": [
+"Podnosi tekućinu",
+"Bol pod kontrolom bez opioida",
+"Povratak kod vrućice, jače boli ili povraćanja",
+"Zatražena kolonoskopija"
+],
+"kw": [
+"bol u lijevoj ilijačnoj fosi",
+"sigma",
+"kolon, debelo crijevo",
+"apsces",
+"Hinchey"
+],
+"ref": "AGA 2021, WSES 2020, ASCRS 2020"
+},
+{
+"id": "167",
+"sp": "cirugia",
+"t": "Torzija testisa",
+"s": "Nagla bol u testisu, bilo koja dob, vrhunac 12-18 godina",
+"sev": "max",
+"k": [
+[
+"< 6 h",
+"spašen u više od 90 %"
+],
+[
+"TWIST ≥ 5",
+"ravno na operaciju"
+],
+[
+"Otvori knjigu",
+"smjer ručne detorzije"
+]
+],
+"ask": [
+"TWIST: oteklina 2, tvrdoća 2, bez kremasteričnog refleksa 1, mučnina 1, visoko položen 1",
+"Dopler samo ako je TWIST 3-4 i nema odgode",
+"Urin",
+"Točan sat početka"
+],
+"pearl": "Bol u donjem dijelu trbuha kod dječaka: uvijek ga razodjeni i pregledaj testise.",
+"steps": [
+{
+"h": "Prvo zovi urologa",
+"d": [],
+"n": "Visoka sumnja: operacijska dvorana bez UZV-a. Ništa na usta."
+},
+{
+"h": "Bol i povraćanje",
+"d": [
+"Morfin · 0,05-0,1 mg/kg sporo i.v.",
+"Ondansetron · 4 mg i.v. kroz 2-5 min"
+]
+},
+{
+"h": "Operacija nije dostupna za nekoliko minuta: detorzija",
+"d": [],
+"n": "Okreći prema van kao da otvaraš knjigu, 1-3 poluokreta. Uspjeh: naglo olakšanje, testis se spušta. Ako bol raste, okreni u drugu stranu."
+},
+{
+"h": "Nakon detorzije",
+"d": [],
+"n": "Svejedno operacija isti dan: ostatna torzija i fiksacija obje strane."
+},
+{
+"h": "TWIST 0-2 i uredan dopler",
+"d": [
+"Ibuprofen · 400 mg p.o. svakih 8 h"
+],
+"n": "Pomisli na torziju privjeska ili epididimitis: vidi urološke protokole. Kontrola za 24 h."
+}
+],
+"warn": [
+"Čekati dopler uz jasnu sliku",
+"Uredan dopler shvatiti kao isključenje kod intermitentne ili djelomične torzije",
+"Proglasiti epididimitisom kod adolescenta bez urinarnih simptoma",
+"Odustati nakon 6 h: eksploriraj do 24 h i dulje"
+],
+"call": [
+"Bilo koja sumnja → odmah urolog ili kirurg",
+"Nema kirurga unutar 1-2 h → detorzija i premještaj"
+],
+"out": [
+"Upisano vrijeme početka i poziva",
+"Upisan kremasterični refleks",
+"Pristanak: moguća orhidektomija",
+"Ako je otpušten: odmah natrag ako se bol vrati"
+],
+"kw": [
+"bol u skrotumu",
+"akutni skrotum",
+"testis",
+"TWIST zbroj"
+],
+"ref": "EAU 2024, AUA"
+},
+{
+"id": "168",
+"sp": "gine",
+"t": "Ektopična trudnoća",
+"s": "Pozitivan hCG uz bol, krvarenje ili sinkopu",
+"sev": "max",
+"k": [
+[
+"hCG + slobodna tekućina",
+"operacijska dvorana"
+],
+[
+"50 mg/m² i.m.",
+"metotreksat ako je stabilna"
+],
+[
+"Nema gestacijske vreće",
+"ektopična dok se ne nađe"
+]
+],
+"ask": [
+"Transvaginalni UZV, bez obzira na hCG",
+"Kvantitativni hCG, ponovi za 48 h",
+"Krvna grupa i Rh, križna proba, KKS",
+"Kreatinin, jetreni nalazi prije metotreksata"
+],
+"pearl": "Nizak hCG ne isključuje rupturu. Bol u ramenu ili sinkopa je hemoperitoneum.",
+"steps": [
+{
+"h": "Nestabilna",
+"d": [
+"O-negativni eritrociti · i.v., brzo",
+"Traneksamična kiselina · 1 g i.v. u 100 ml fiziološke kroz 10 min"
+],
+"n": "Dva široka venska puta, FAST, ginekolog uz krevet, operacija. Dotad sistolički 80-90 mmHg."
+},
+{
+"h": "Stabilna, potvrđena, bez rupture",
+"d": [
+"Metotreksat · 50 mg/m² i.m., jednokratno"
+],
+"n": "Samo ako nema srčane akcije, masa < 3,5-4 cm, hCG < 5000 IU/L, uredni nalazi i osigurano praćenje."
+},
+{
+"h": "Nakon metotreksata",
+"d": [],
+"n": "hCG dana 4 i 7: mora pasti ≥ 15 %. Ako ne, druga doza ili operacija. Zatim tjedno do negativnog."
+},
+{
+"h": "Nije kandidatkinja ili odbija",
+"d": [],
+"n": "Laparoskopija."
+},
+{
+"h": "Nepoznata lokacija, stabilna",
+"d": [],
+"n": "hCG i UZV za 48 h. Nikad metotreksat na temelju jedne vrijednosti."
+},
+{
+"h": "RhD negativna",
+"d": [
+"Anti-D imunoglobulin · 50 mcg (250 IJ) i.m. unutar 72 h"
+],
+"n": "300 mcg ako je to jedina bočica. < 12 tjedana prema lokalnom protokolu."
+}
+],
+"warn": [
+"Otpustiti bol i hCG bez UZV-a",
+"Metotreksat uz moguću vijabilnu intrauterinu trudnoću",
+"NSAR, alkohol ili folna kiselina uz metotreksat",
+"Zanemariti heterotopičnu trudnoću nakon IVF-a"
+],
+"call": [
+"Slobodna tekućina, peritonizam, sistolički < 100 ili sinkopa → ginekolog i operacijska dvorana",
+"Nema operacije → premjesti s krvlju"
+],
+"out": [
+"Upisan Rh",
+"Kontrola za 48 h s datumom",
+"Povratak kod boli, sinkope ili boli u ramenu",
+"Kontracepcija 3 mjeseca nakon metotreksata"
+],
+"kw": [
+"tubarna trudnoća",
+"bol u ramenu",
+"vaginalno krvarenje",
+"trudnoća nepoznate lokacije"
+],
+"ref": "ACOG PB 193 2018, NICE NG126, RCOG GTG 21"
+},
+{
+"id": "169",
+"sp": "gine",
+"t": "Krvarenje u prvoj polovici trudnoće",
+"s": "Vaginalno krvarenje prije 20. tjedna",
+"sev": "high",
+"k": [
+[
+"Ektopična",
+"prvo je isključi"
+],
+[
+"CRL ≥ 7 mm",
+"bez srčane akcije: nije vijabilna"
+],
+[
+"Vreća ≥ 25 mm",
+"bez embrija: nije vijabilna"
+]
+],
+"ask": [
+"Transvaginalni UZV",
+"hCG ako se ne vidi intrauterina trudnoća",
+"KKS, krvna grupa i Rh",
+"Spekula: otvoren cerviks, tkivo, količina"
+],
+"pearl": "Hipotenzija s bradikardijom: tkivo u cerviksu. Izvadi ga.",
+"steps": [
+{
+"h": "Šok ili obilno krvarenje",
+"d": [
+"Ringerov laktat · 500 ml i.v. brzo, zatim krv",
+"Traneksamična kiselina · 1 g i.v. u 100 ml fiziološke kroz 10 min"
+],
+"n": "Izvadi tkivo iz ušća. Hitna aspiracija."
+},
+{
+"h": "Prijeteći: zatvoren cerviks, srčana akcija",
+"d": [
+"Ako je bio raniji pobačaj: Progesteron · 400 mg vaginalno svakih 12 h"
+],
+"n": "Do 16 tjedana. Bez ležanja. UZV za 1-2 tjedna."
+},
+{
+"h": "Nepotpuni, stabilna, < 13 tjedana",
+"d": [
+"Mizoprostol · 600 mcg p.o., jednokratno"
+],
+"n": "Ili čekanje, ili aspiracija."
+},
+{
+"h": "Zadržani, < 13 tjedana",
+"d": [
+"Mifepriston · 200 mg p.o.",
+"Nakon 24-48 h: Mizoprostol · 800 mcg vaginalno"
+],
+"n": "Samo mizoprostol ako nema mifepristona. Ibuprofen 400 mg p.o. za bol."
+},
+{
+"h": "Septički: vrućica, smrdljiv iscjedak",
+"d": [
+"Klindamicin · 900 mg i.v. kroz 30 min svakih 8 h",
+"Gentamicin · 5 mg/kg i.v. kroz 30-60 min svakih 24 h",
+"Ampicilin · 2 g i.v. kroz 15 min svakih 6 h"
+],
+"n": "Evakuacija unutar nekoliko sati."
+},
+{
+"h": "RhD negativna",
+"d": [
+"Anti-D imunoglobulin · 50 mcg (250 IJ) i.m. < 12 tjedana"
+],
+"n": "Od 12. tjedna 300 mcg, unutar 72 h. < 12 tjedana se često izostavlja: lokalni protokol."
+}
+],
+"warn": [
+"Pretpostaviti pobačaj ako intrauterina trudnoća nije viđena",
+"Proglasiti nevijabilnom ispod granica: ponovi UZV za 7-14 dana",
+"Ove doze mizoprostola u uznapredovaloj trudnoći: ruptura maternice",
+"Slika snježne mećave, vrlo visok hCG: molarna trudnoća"
+],
+"call": [
+"Šok, > 2 uloška/h tijekom 2 h ili sepsa → odmah ginekolog",
+"Nema intrauterine trudnoće uz pozitivan hCG → protokol za ektopičnu"
+],
+"out": [
+"Upisan Rh",
+"Datum kontrolnog UZV-a",
+"Povratak ako > 2 uloška/h, vrućica ili sinkopa"
+],
+"kw": [
+"pobačaj",
+"prijeteći pobačaj",
+"nepotpuni pobačaj",
+"septički pobačaj"
+],
+"ref": "NICE NG126 2023, ACOG PB 200 2018, ACOG 2024 RhD"
+},
+{
+"id": "170",
+"sp": "gine",
+"t": "Krvarenje u drugoj polovici trudnoće",
+"s": "Vaginalno krvarenje od 20. tjedna do poroda",
+"sev": "max",
+"k": [
+[
+"Bez prstiju",
+"dok se ne nađe posteljica"
+],
+[
+"Tvrda maternica",
+"abrupcija, i bez vidljive krvi"
+],
+[
+"Bezbolno",
+"pomisli na placentu previju"
+]
+],
+"ask": [
+"UZV: položaj posteljice, srčana akcija",
+"Kontinuirani CTG ako je ≥ 23-24 tjedna",
+"KKS, fibrinogen, INR, križna proba za 4 doze",
+"Krvna grupa, Rh, Kleihauer ako je RhD negativna"
+],
+"pearl": "UZV previdi većinu abrupcija: dovoljni su bol, trudovi i krvarenje.",
+"steps": [
+{
+"h": "Stabiliziraj majku",
+"d": [
+"Ringerov laktat · 500-1000 ml i.v. brzo, zatim krv",
+"Traneksamična kiselina · 1 g i.v. u 100 ml fiziološke kroz 10 min"
+],
+"n": "Nagib na lijevi bok, kisik ako je SpO₂ < 94 %, dva široka venska puta."
+},
+{
+"h": "Fibrinogen < 200 mg/dL (2 g/L)",
+"d": [
+"Koncentrat fibrinogena · 2-4 g i.v. kroz 10-20 min",
+"ili Krioprecipitat · 10 doza i.v."
+],
+"n": "Daj rano: ispod 200 predviđa teško krvarenje."
+},
+{
+"h": "Porod",
+"d": [],
+"n": "Nestabilna, fetalni distres ili masivno krvarenje: odmah carski rez. Previja: uvijek carski rez."
+},
+{
+"h": "Pluća, 24-34 tjedna",
+"d": [
+"Betametazon · 12 mg i.m., ponovi za 24 h"
+],
+"n": "Razmotri do 36+6. Alternativa: deksametazon 6 mg i.m. svakih 12 h, 4 doze."
+},
+{
+"h": "Očekivan porod < 32 tjedna",
+"d": [
+"Magnezijev sulfat · 4 g i.v. u 100 ml fiziološke kroz 20 min, zatim 1 g/h"
+],
+"n": "Neuroprotekcija. Nikad zbog toga ne odgađaj hitni porod."
+},
+{
+"h": "RhD negativna",
+"d": [
+"Anti-D imunoglobulin · 300 mcg (1500 IJ) i.m. unutar 72 h"
+],
+"n": "Više prema Kleihaueru."
+}
+],
+"warn": [
+"Digitalni pregled kod neprepoznate previje: katastrofalno krvarenje",
+"Tokolitici kod abrupcije ili obilnog krvarenja",
+"Malo vidljive krvi shvatiti kao blago: može biti skriveno",
+"Krvarenje pri prsnuću plodovih ovoja uz fetalnu bradikardiju: vasa previa"
+],
+"call": [
+"Svako krvarenje ≥ 20 tjedana → odmah opstetričar",
+"Šok, tvrda maternica ili fetalna bradikardija → operacijska dvorana; neonatolog prisutan"
+],
+"out": [
+"Tonus maternice svakih 15 min",
+"Fibrinogen ponovljen za 1-2 h",
+"Upisani Rh i anti-D"
+],
+"kw": [
+"abrupcija posteljice",
+"placenta previja",
+"antepartalno krvarenje",
+"vasa previa"
+],
+"ref": "RCOG GTG 63, ACOG, NICE NG25"
+},
+{
+"id": "171",
+"sp": "gine",
+"t": "Teška preeklampsija",
+"s": "≥ 20 tjedana ili nakon poroda: tlak ≥ 160/110 ili oštećenje organa",
+"sev": "max",
+"k": [
+[
+"≥ 160 / 110",
+"liječi unutar 30-60 min"
+],
+[
+"4 g + 1 g/h",
+"magnezijev sulfat i.v."
+],
+[
+"130-150 / 80-100",
+"ciljni tlak, ne niže"
+]
+],
+"ask": [
+"Trombociti, AST, ALT, kreatinin, LDH",
+"Omjer proteina i kreatinina u urinu",
+"Glavobolja, smetnje vida, epigastrična bol, refleksi",
+"CTG i UZV ploda"
+],
+"pearl": "Magnezij sprječava konvulzije, ne hipertenziju. Odmah joj trebaju oba lijeka.",
+"steps": [
+{
+"h": "Snizi tlak: odaberi jedan",
+"d": [
+"Labetalol · 20 mg i.v. kroz 2 min, zatim 40, zatim 80 mg svakih 10 min",
+"Hidralazin · 5 mg i.v. kroz 2 min, zatim 5-10 mg svakih 20 min",
+"Nifedipin s trenutnim oslobađanjem · 10 mg p.o., zatim 20 mg svakih 20 min"
+],
+"n": "Maks. labetalol 300 mg, hidralazin 20 mg, nifedipin 50 mg u prvom satu. Nema venskog puta: nifedipin."
+},
+{
+"h": "Magnezij, udarna doza",
+"d": [
+"Magnezijev sulfat · 4 g i.v. kroz 20 min"
+],
+"n": "4 g = 8 ml otopine 50 % = 20 ml otopine 20 % = 40 ml otopine 10 %: provjeri ampulu. Do 100 ml fiziološke: 300 ml/h. 6 g ako je BMI > 35."
+},
+{
+"h": "Magnezij, održavanje",
+"d": [
+"Magnezijev sulfat · 1 g/h i.v. (do 2 g/h)"
+],
+"n": "20 g (40 ml otopine 50 %) do 500 ml fiziološke = 40 mg/ml: 25 ml/h = 1 g/h. Do 24 h nakon poroda."
+},
+{
+"h": "Nema venskog puta",
+"d": [
+"Magnezijev sulfat 50 % · 5 g i.m. u svaki gluteus (10 g)"
+],
+"n": "Zatim 5 g i.m. svaka 4 h ako su refleksi i diureza prisutni."
+},
+{
+"h": "Ograniči tekućinu",
+"d": [],
+"n": "Ukupno 80 ml/h. Kateter."
+},
+{
+"h": "Porod",
+"d": [
+"< 34 tjedna: Betametazon · 12 mg i.m., ponovi za 24 h"
+],
+"n": "≥ 34 tjedna ili bilo kakva nestabilnost: porod nakon stabilizacije."
+}
+],
+"warn": [
+"Labetalol kod astme, srčanog zatajenja, bradikardije",
+"Magnezij kod miastenije gravis: kontraindiciran",
+"Kreatinin > 1,1 mg/dL (97 µmol/L) ili oligurija: udarna doza 4 g, zatim 0,5-1 g/h i koncentracije",
+"Bolusi ili furosemid samo zbog oligurije"
+],
+"call": [
+"Sve → odmah opstetričar",
+"Plućni edem, tlak nekontroliran nakon 2 lijeka ili trombociti < 100.000 → JIL"
+],
+"out": [
+"Tlak svakih 10 min",
+"Refleksi, disanje > 12/min, diureza > 25-30 ml/h svakih sat vremena",
+"Ugašeni refleksi: prekini magnezij, kalcijev glukonat 10 % 10 ml i.v. kroz 3-5 min"
+],
+"kw": [
+"visok tlak u trudnoći",
+"glavobolja",
+"smetnje vida",
+"EPH gestoza",
+"postpartalna hipertenzija"
+],
+"ref": "ACOG PB 222 2020, NICE NG133, WHO"
+},
+{
+"id": "172",
+"sp": "gine",
+"t": "Eklampsija",
+"s": "Konvulzije od 20. tjedna do 6 tjedana nakon poroda",
+"sev": "max",
+"k": [
+[
+"4-6 g i.v.",
+"magnezij kroz 20 min"
+],
+[
+"2 g i.v.",
+"ako se konvulzije ponove"
+],
+[
+"10 ml otopine 10 %",
+"kalcijev glukonat: antidot"
+]
+],
+"ask": [
+"Odmah glukoza",
+"Trombociti, jetreni nalazi, kreatinin, INR",
+"Srčana akcija ploda nakon konvulzija",
+"CT ako su žarišne, dugotrajne ili se ne budi"
+],
+"pearl": "Konvulzije nakon 20. tjedna su eklampsija dok se ne dokaže suprotno, i uz normalan tlak.",
+"steps": [
+{
+"h": "Tijekom konvulzija",
+"d": [
+"Kisik · 10-15 L/min maskom"
+],
+"n": "Lijevi bok, aspiracija. Obično prestaju za 1-2 min."
+},
+{
+"h": "Magnezij, udarna doza",
+"d": [
+"Magnezijev sulfat · 4 g i.v. kroz 5-20 min (do 6 g kroz 20 min)"
+],
+"n": "4 g = 8 ml otopine 50 % = 20 ml otopine 20 % = 40 ml otopine 10 %: provjeri ampulu. Do 100 ml fiziološke. Nema vene: 10 g i.m., 5 g u svaki gluteus."
+},
+{
+"h": "Održavanje",
+"d": [
+"Magnezijev sulfat · 1 g/h i.v. (do 2 g/h)"
+],
+"n": "20 g do 500 ml fiziološke (40 mg/ml): 25 ml/h = 1 g/h. Do 24 h nakon zadnjih konvulzija ili poroda."
+},
+{
+"h": "Ponovne konvulzije",
+"d": [
+"Magnezijev sulfat · 2 g i.v. kroz 5 min (do 4 g ako > 70 kg)"
+],
+"n": "2 g = 4 ml otopine 50 %, fiziološkom do 20 ml. Konvulzije traju: lorazepam 2-4 mg i.v. kroz 2 min, intubiraj, CT."
+},
+{
+"h": "Tlak ≥ 160/110",
+"d": [
+"Labetalol · 20 mg i.v. kroz 2 min, zatim 40, zatim 80 mg svakih 10 min",
+"ili Hidralazin · 5 mg i.v. kroz 2 min, zatim 5-10 mg svakih 20 min",
+"ili Nifedipin · 10 mg p.o. samo ako je potpuno budna"
+],
+"n": "Maks. labetalol 300 mg, hidralazin 20 mg. Cilj 130-150 / 80-100 mmHg."
+},
+{
+"h": "Porod",
+"d": [],
+"n": "Nakon stabilizacije. Fetalna bradikardija obično prođe za 3-10 min."
+}
+],
+"warn": [
+"Diazepam ili fenitoin umjesto magnezija",
+"Ugašeni refleksi ili < 12 udisaja/min: prekini, kalcijev glukonat 10 % 10 ml i.v. kroz 3-5 min",
+"Nerazrijeđeni 50 % magnezij i.v.: razrijedi na ≤ 20 %, rizik od zastoja",
+"Carski rez prije stabilizacije majke"
+],
+"call": [
+"Sve → opstetričar, anesteziolog i JIL",
+"Žarišni deficit ili druge konvulzije uz magnezij → CT i neurolog"
+],
+"out": [
+"Refleksi, disanje i diureza svakih sat vremena",
+"Kreatinin: ako je povišen, prepolovi infuziju",
+"Tlak svakih 10 min"
+],
+"kw": [
+"konvulzije u trudnoći",
+"grčevi, napadaj",
+"magnezij",
+"konvulzije nakon poroda"
+],
+"ref": "ACOG PB 222 2020, NICE NG133, Collaborative Eclampsia Trial"
+},
+{
+"id": "173",
+"sp": "gine",
+"t": "HELLP sindrom",
+"s": "Hemoliza, visoke transaminaze i niski trombociti",
+"sev": "max",
+"k": [
+[
+"LDH ≥ 600",
+"U/L, ili shistociti"
+],
+[
+"AST/ALT ≥ 2×",
+"gornja granica normale"
+],
+[
+"< 100,000",
+"trombocita po mm³"
+]
+],
+"ask": [
+"KKS, razmaz, LDH, bilirubin, haptoglobin",
+"AST, ALT, kreatinin, glukoza",
+"INR, fibrinogen, križna proba",
+"UZV jetre kod jake boli"
+],
+"pearl": "Epigastrična bol u kasnoj trudnoći nije gastritis: traži trombocite. Tlak je normalan kod do 1 od 5.",
+"steps": [
+{
+"h": "Spriječi konvulzije",
+"d": [
+"Magnezijev sulfat · 4 g i.v. u 100 ml fiziološke kroz 20 min",
+"Zatim magnezijev sulfat · 1 g/h i.v."
+],
+"n": "20 g do 500 ml fiziološke (40 mg/ml): 25 ml/h. Prepolovi ako je kreatinin povišen."
+},
+{
+"h": "Tlak ≥ 160/110",
+"d": [
+"Labetalol · 20 mg i.v. kroz 2 min, zatim 40, zatim 80 mg svakih 10 min",
+"ili Nifedipin · 10 mg p.o., zatim 20 mg svakih 20 min"
+],
+"n": "Maks. labetalol 300 mg, nifedipin 50 mg u prvom satu. Cilj 130-150 / 80-100 mmHg."
+},
+{
+"h": "Trombociti",
+"d": [
+"Trombociti · 1 doza za odrasle i.v."
+],
+"n": "Ako krvari, < 50.000 prije carskog reza ili < 20.000 prije vaginalnog poroda."
+},
+{
+"h": "Koagulopatija ili krvarenje",
+"d": [
+"Koncentrat fibrinogena · 2-4 g i.v. kroz 10-20 min",
+"Plazma · 15 ml/kg i.v."
+],
+"n": "Ciljni fibrinogen > 200 mg/dL (2 g/L)."
+},
+{
+"h": "Porod",
+"d": [
+"< 34 tjedna: Betametazon · 12 mg i.m., ponovi za 24 h"
+],
+"n": "Jedino izlječenje. ≥ 34 tjedna ili komplikacije: odmah. < 34 tjedna i stabilna: 24-48 h za kortikosteroide u referentnom centru."
+}
+],
+"warn": [
+"Otpustiti epigastričnu bol s antacidom",
+"I.m. injekcije ili spinalna uz niske trombocite: prvo provjeri",
+"Visoke doze deksametazona za porast trombocita: nedokazano",
+"Snažno palpirati jetru: subkapsularni hematom"
+],
+"call": [
+"Sve → opstetričar i JIL",
+"Bol u ramenu, šok ili pad hemoglobina → hematom jetre: UZV i kirurg",
+"ADAMTS13 kod teških neuroloških znakova ili bez oporavka do 72 h → hematolog"
+],
+"out": [
+"Trombociti, jetreni nalazi svakih 6 h",
+"Diureza > 30 ml/h",
+"Glukoza: hipoglikemija upućuje na masnu jetru"
+],
+"kw": [
+"epigastrična bol u trudnoći",
+"niski trombociti",
+"hemoliza",
+"akutna masna jetra"
+],
+"ref": "ACOG PB 222 2020, Tennessee criteria"
+},
+{
+"id": "174",
+"sp": "gine",
+"t": "Postpartalno krvarenje",
+"s": "Gubitak ≥ 500 ml nakon poroda, ili ≥ 300 ml uz abnormalne vitalne znakove",
+"sev": "max",
+"k": [
+[
+"1 g i.v.",
+"traneksamična kiselina, < 3 h"
+],
+[
+"Tonus 70 %",
+"atonija maternice, prvi uzrok"
+],
+[
+"> 200 mg/dL",
+"ciljni fibrinogen"
+]
+],
+"ask": [
+"Važi krv: 1 g = 1 ml",
+"KKS, fibrinogen, INR, križna proba",
+"Tonus, trauma, tkivo, trombin",
+"Indeks šoka: ≥ 0,9 je alarm"
+],
+"pearl": "Sve odjednom: masaža, oksitocin, traneksamična kiselina, tekućina, pregled.",
+"steps": [
+{
+"h": "Ruke",
+"d": [],
+"n": "Masiraj fundus, isprazni mjehur, provjeri posteljicu i razdore. Dva široka venska puta, kisik, zagrijavanje."
+},
+{
+"h": "Oksitocin",
+"d": [
+"Oksitocin · 5 IJ i.v. kroz 3-5 min, ili 10 IJ i.m.",
+"Zatim oksitocin · 40 IJ u 500 ml fiziološke i.v. 125 ml/h (10 IJ/h)"
+]
+},
+{
+"h": "Istodobno",
+"d": [
+"Traneksamična kiselina · 1 g i.v. u 100 ml fiziološke kroz 10 min"
+],
+"n": "Ponovi 1 g ako krvarenje traje nakon 30 min. Samo unutar 3 h od poroda."
+},
+{
+"h": "I dalje krvari: dodaj jedan za drugim",
+"d": [
+"Metilergometrin ili ergometrin · 0,2 mg i.m., ponovi jednom za 15 min, zatim svaka 4 h, maks. 1 mg/24 h",
+"Karboprost · 250 mcg i.m. svakih 15 min, maks. 8 doza",
+"Mizoprostol · 800 mcg sublingvalno, jednom"
+]
+},
+{
+"h": "Nadoknadi",
+"d": [
+"Eritrociti, plazma i trombociti · 1:1:1 i.v.",
+"Koncentrat fibrinogena · 2-4 g i.v. kroz 10-20 min",
+"Kalcijev glukonat 10 % · 10-20 ml i.v. kroz 10 min"
+],
+"n": "Kristaloidi ≤ 2 L dok krv ne stigne."
+},
+{
+"h": "Ne staje",
+"d": [],
+"n": "Bimanualna kompresija, balonska tamponada, zatim operacija ili embolizacija."
+}
+],
+"warn": [
+"Oksitocin 10 IJ kao brzi i.v. bolus: hipotenzija, zastoj",
+"Ergometrin kod hipertenzije ili preeklampsije",
+"Karboprost kod astme",
+"Vjerovati normalnom tlaku: pada kasno"
+],
+"call": [
+"> 1000 ml ili šok → opstetričar, anesteziolog, transfuzija",
+"Balon ne uspije → operacijska dvorana, histerektomija prije zastoja"
+],
+"out": [
+"Fundus i ulošci svakih 15 min tijekom 2 h",
+"Temperatura ≥ 36 °C",
+"Ponovljeni ionizirani kalcij, laktat, fibrinogen"
+],
+"kw": [
+"krvarenje nakon poroda",
+"atonija maternice",
+"zaostala posteljica",
+"E-MOTIVE"
+],
+"ref": "WHO/FIGO/ICM 2025, ACOG PB 183 2017, WOMAN 2017"
+},
+{
+"id": "175",
+"sp": "gine",
+"t": "Neposredan porod na hitnoj",
+"s": "Glavica vidljiva ili nagon na tiskanje: nema vremena za premještaj",
+"sev": "max",
+"k": [
+[
+"Ne premještaj",
+"ako se glavica krunjuje"
+],
+[
+"10 IJ i.m.",
+"oksitocin nakon djeteta"
+],
+[
+"≥ 1 min",
+"prije klemanja pupkovine"
+]
+],
+"ask": [
+"Tjedni, broj poroda, broj djece",
+"Plodovi ovoji: boja plodove vode, vidi li se pupkovina?",
+"Zadak ili glavica? Raniji carski rez, krvarenje?",
+"Srčana akcija ploda; spremna dva mjesta za reanimaciju"
+],
+"pearl": "Ruke usporavaju glavicu, nikad je ne vuku.",
+"steps": [
+{
+"h": "Priprema",
+"d": [],
+"n": "Zovi opstetričara i neonatologa. Rukavice, 2 hvataljke, škare, topli ručnici, balon i maska, grijač uključen."
+},
+{
+"h": "Glavica",
+"d": [],
+"n": "Štiti međicu, kontroliran izlazak između trudova. Pupkovina oko vrata: prebaci preko glave; ako je zategnuta, porodi kroz omču."
+},
+{
+"h": "Ramena i tijelo",
+"d": [],
+"n": "Nježna trakcija prema dolje, zatim prema gore. Zabilježi vrijeme."
+},
+{
+"h": "Ramena zapela > 60 s",
+"d": [],
+"n": "McRoberts (koljena na prsa), suprapubični pritisak, stražnja ruka. Nikad pritisak na fundus."
+},
+{
+"h": "Dijete",
+"d": [
+"Vitamin K · 1 mg i.m. novorođenčetu"
+],
+"n": "Osuši, koža na kožu. Ne diše ili puls < 100: ventiliraj zrakom 30-60/min unutar 60 s."
+},
+{
+"h": "Majka nakon poroda",
+"d": [
+"Oksitocin · 10 IJ i.m. unutar 1 min"
+],
+"n": "Prvo isključi drugo dijete. Kontrolirana trakcija uz protupritisak; posteljica unutar 30 min. Masaža."
+}
+],
+"warn": [
+"Vući glavicu ili pritiskati fundus",
+"Vući pupkovinu bez protupritiska: inverzija",
+"Rutinska epiziotomija",
+"Nepokriveno novorođenče: hipotermija"
+],
+"call": [
+"Prolaps pupkovine → položaj koljena-prsa, rukom odigni glavicu, odmah carski rez",
+"Zadak → ne diraj do pupka, odmah opstetričar",
+"Gubitak ≥ 500 ml → protokol za krvarenje"
+],
+"out": [
+"Vrijeme rođenja i Apgar u 1. i 5. min",
+"Posteljica cjelovita",
+"Razdori, krvarenje i tonus maternice svakih 15 min"
+],
+"kw": [
+"nagli porod",
+"krunjenje glavice",
+"distocija ramena",
+"prolaps pupkovine",
+"novorođenče"
+],
+"ref": "WHO 2018, ACOG, ILCOR/ERC 2025"
+},
+{
+"id": "176",
+"sp": "gine",
+"t": "Prijeteći prijevremeni porod",
+"s": "Pravilni trudovi od 24 do 36+6 tjedana",
+"sev": "high",
+"k": [
+[
+"48 h",
+"koliko dobivaš tokolizom"
+],
+[
+"≤ 15 mm",
+"cerviks: stvaran rizik"
+],
+[
+"2 × 12 mg",
+"betametazon, razmak 24 h"
+]
+],
+"ask": [
+"Spekula: plodovi ovoji, dilatacija, krvarenje",
+"Fibronektin prije digitalnog pregleda; duljina cerviksa",
+"Urinokultura, bris na streptokok grupe B, CRP",
+"CTG, prezentacija, masa ploda"
+],
+"pearl": "Cilj nije zaustaviti porod: to su kortikosteroidi, magnezij i centar s neonatologijom.",
+"steps": [
+{
+"h": "Pluća, 24-34 tjedna",
+"d": [
+"Betametazon · 12 mg i.m., ponovi za 24 h"
+],
+"n": "Ili deksametazon 6 mg i.m. svakih 12 h, 4 doze. Razmotri do 36+6."
+},
+{
+"h": "Tokoliza, < 34 tjedna, maks. 48 h",
+"d": [
+"Nifedipin s trenutnim oslobađanjem · 20 mg p.o., zatim 10-20 mg svakih 4-6 h"
+],
+"n": "Ne ako je sistolički < 100. Alternativa: atosiban 6,75 mg i.v. kroz 1 min, 18 mg/h tijekom 3 h, zatim 6 mg/h do 45 h."
+},
+{
+"h": "< 32 tjedna, nifedipin nije moguć",
+"d": [
+"Indometacin · 50-100 mg p.o. ili rektalno, zatim 25 mg p.o. svakih 6 h"
+],
+"n": "Najdulje 48 h."
+},
+{
+"h": "Porod očekivan za 24 h, < 32 tjedna",
+"d": [
+"Magnezijev sulfat · 4 g i.v. u 100 ml fiziološke kroz 20 min, zatim 1 g/h"
+],
+"n": "Neuroprotekcija do poroda, maks. 24 h."
+},
+{
+"h": "Aktivan prijevremeni porod",
+"d": [
+"Penicilin G · 5 milijuna IJ i.v. kroz 30-60 min, zatim 2,5-3 milijuna svaka 4 h",
+"ili Ampicilin · 2 g i.v. kroz 15 min, zatim 1 g svaka 4 h"
+],
+"n": "Do poroda. Blaža alergija: cefazolin 2 g i.v., zatim 1 g svakih 8 h. Teška: klindamicin 900 mg i.v. svakih 8 h ako je osjetljiv, inače vankomicin 20 mg/kg (maks. 2 g) i.v. svakih 8 h brzinom ≤ 1 g/h."
+}
+],
+"warn": [
+"Tokoliza kod infekcije, abrupcije, fetalnog distresa ili eklampsije",
+"Nifedipin s magnezijem: hipotenzija, slabost",
+"Antibiotici uz očuvane plodove ovoje i bez poroda",
+"Veliki bolusi tekućine: plućni edem"
+],
+"call": [
+"Dilatacija ≥ 3 cm, prsnuće plodovih ovoja ili krvarenje → odmah opstetričar",
+"Nema neonatalnog JIL-a → premještaj prije poroda, uz danu prvu dozu kortikosteroida"
+],
+"out": [
+"Upisano vrijeme kortikosteroida",
+"Refleksi i disanje svakih sat vremena uz magnezij",
+"Tlak svakih 15 min u prvom satu"
+],
+"kw": [
+"prijevremeni porod",
+"trudovi",
+"tokoliza",
+"sazrijevanje pluća ploda"
+],
+"ref": "NICE NG25, ACOG PB 171 2016, ACOG CO 797"
+},
+{
+"id": "177",
+"sp": "gine",
+"t": "Hyperemesis gravidarum",
+"s": "Uporno povraćanje, gubitak mase ≥ 5 %, dehidracija",
+"sev": "high",
+"k": [
+[
+"Prvo tiamin",
+"prije ikakve glukoze"
+],
+[
+"≥ 5%",
+"gubitak mase"
+],
+[
+"PUQE ≥ 13",
+"teško"
+]
+],
+"ask": [
+"Na⁺, K⁺, Mg²⁺, kreatinin, glukoza",
+"Urin: infekcija; ketoni ne određuju težinu",
+"UZV: blizanci, molarna trudnoća",
+"TSH, jetreni nalazi, lipaza ako je teško"
+],
+"pearl": "Početak nakon 10.-12. tjedna, vrućica, glavobolja, bol u trbuhu: druga dijagnoza.",
+"steps": [
+{
+"h": "Rehidriraj",
+"d": [
+"NaCl 0,9 % · 1 L i.v. kroz 1-2 h, zatim 1 L svakih 4-8 h"
+],
+"n": "Kad mokri, u sporije litre dodaj kalijev klorid 20-40 mEq prema K⁺, maks. 10 mEq/h. U početku bez glukoze."
+},
+{
+"h": "Zaštiti mozak",
+"d": [
+"Tiamin · 100 mg i.v. u 100 ml fiziološke kroz 30 min dnevno"
+],
+"n": "200-500 mg i.v. svakih 8 h kod smetenosti, ataksije ili očnih znakova."
+},
+{
+"h": "Prva linija",
+"d": [
+"Doksilamin-piridoksin · 20/20 mg p.o. navečer",
+"ili Prometazin · 12,5-25 mg p.o. ili i.m. svakih 6-8 h",
+"ili Proklorperazin · 5-10 mg p.o. svakih 6-8 h ili 12,5 mg i.m. svakih 8 h"
+]
+},
+{
+"h": "Druga linija: dodaj",
+"d": [
+"Metoklopramid · 10 mg i.v. kroz 3 min svakih 8 h",
+"Ondansetron · 8 mg i.v. u 50 ml fiziološke kroz 15 min svakih 12 h"
+],
+"n": "Metoklopramid maks. 5 dana. Ondansetron prije 10. tjedna: objasni mali rizik rascjepa usne i nepca; EKG ako je K⁺ nizak."
+},
+{
+"h": "Refraktorno",
+"d": [
+"Hidrokortizon · 100 mg i.v. svakih 12 h"
+],
+"n": "S opstetričarom. Zatim prednizolon 40-50 mg p.o., postupno smanjivati."
+},
+{
+"h": "Hospitalizirana",
+"d": [
+"Enoksaparin · 40 mg s.c. svakih 24 h"
+],
+"n": "Osim ako je kontraindicirano."
+}
+],
+"warn": [
+"Glukoza bez tiamina: Wernicke",
+"Korigirati Na⁺ > 8-10 mEq/L u 24 h",
+"Prometazin i.v.: nekroza tkiva",
+"Metoklopramid uz proklorperazin: distonija"
+],
+"call": [
+"K⁺ < 3, smetenost, bez unosa na usta nakon 2 L ili gubitak mase > 10 % → prijem",
+"Očni znakovi ili ataksija → JIL ili neurolog, odmah tiamin"
+],
+"out": [
+"Podnosi tekućinu i tablete",
+"Ponovljen K⁺",
+"Oralni antiemetik po rasporedu, ne po potrebi"
+],
+"kw": [
+"jutarnja mučnina",
+"povraćanje u trudnoći",
+"ketoni",
+"Wernicke"
+],
+"ref": "RCOG GTG 69 2024, ACOG PB 189 2018"
+},
+{
+"id": "178",
+"sp": "gine",
+"t": "Zdjelična upalna bolest",
+"s": "Bol u zdjelici kod spolno aktivne žene s bolnošću cerviksa",
+"sev": "high",
+"k": [
+[
+"1 znak",
+"dovoljan je za liječenje"
+],
+[
+"14 dana",
+"uvijek ih dovrši"
+],
+[
+"72 h",
+"obavezna kontrola"
+]
+],
+"ask": [
+"Prvo hCG",
+"PCR na klamidiju i gonoreju, HIV, sifilis",
+"UZV: tuboovarijski apsces",
+"KKS, CRP, urin"
+],
+"pearl": "Dovoljna je bolnost pri pomicanju cerviksa, maternice ili adneksa. Čekanje sigurnosti košta plodnosti.",
+"steps": [
+{
+"h": "Ambulantno",
+"d": [
+"Ceftriakson · 500 mg i.m., jednokratno",
+"Doksiciklin · 100 mg p.o. svakih 12 h tijekom 14 dana",
+"Metronidazol · 500 mg p.o. svakih 12 h tijekom 14 dana"
+],
+"n": "Ceftriakson 1 g ako ≥ 150 kg i u regijama gdje se koristi ta doza."
+},
+{
+"h": "Hospitalizirana",
+"d": [
+"Ceftriakson · 1 g i.v. kroz 30 min svakih 24 h",
+"Doksiciklin · 100 mg p.o. ili i.v. kroz 1-2 h svakih 12 h",
+"Metronidazol · 500 mg p.o. ili i.v. kroz 30 min svakih 12 h"
+],
+"n": "Prijeđi na p.o. 24-48 h nakon poboljšanja, ukupno 14 dana."
+},
+{
+"h": "Teška alergija na cefalosporine",
+"d": [
+"Klindamicin · 900 mg i.v. kroz 30 min svakih 8 h",
+"Gentamicin · 5 mg/kg i.v. kroz 30-60 min svakih 24 h"
+],
+"n": "Zatim doksiciklin uz metronidazol p.o."
+},
+{
+"h": "Tuboovarijski apsces",
+"d": [],
+"n": "Hospitaliziraj. Dreniraj ako ≥ 7-8 cm ili nema odgovora za 48-72 h."
+},
+{
+"h": "Bol",
+"d": [
+"Ibuprofen · 400-600 mg p.o. svakih 8 h"
+],
+"n": "Uz hranu. Samo ako je hCG negativan."
+}
+],
+"warn": [
+"Doksiciklin u trudnoći: hospitaliziraj, drugi režim",
+"Odmah vaditi spiralu: samo ako nema odgovora za 48-72 h",
+"Ne liječiti partnere iz zadnjih 60 dana",
+"Previdjeti apendicitis, torziju ili ektopičnu trudnoću"
+],
+"call": [
+"Trudnoća, apsces, povraćanje, vrućica > 38,5 °C ili bez odgovora → prijem",
+"Rupturiran apsces ili sepsa → odmah operacija"
+],
+"out": [
+"Upisan hCG",
+"Organizirano liječenje partnera",
+"Bez spolnih odnosa dok oboje ne završe liječenje"
+],
+"kw": [
+"PID, zdjelična upala",
+"salpingitis, adneksitis",
+"bolnost pri pomicanju cerviksa",
+"infekcija zdjelice",
+"spirala, intrauterini uložak"
+],
+"ref": "CDC STI Guidelines 2021, IUSTI 2017"
+},
+{
+"id": "179",
+"sp": "gine",
+"t": "Torzija jajnika i ruptura ciste",
+"s": "Nagla jednostrana bol u zdjelici, često s povraćanjem",
+"sev": "high",
+"k": [
+[
+"Protok na dopleru",
+"ne isključuje torziju"
+],
+[
+"≥ 5 cm",
+"jajnik ili cista: veći rizik"
+],
+[
+"< 6-8 h",
+"najbolja šansa za spas jajnika"
+]
+],
+"ask": [
+"hCG prije svega ostalog",
+"UZV zdjelice: veličina, cista, slobodna tekućina",
+"KKS u 0 i 4-6 h, križna proba",
+"Antikoagulans ili poremećaj zgrušavanja?"
+],
+"pearl": "Bol koja dolazi i prolazi uz povraćanje je intermitentna torzija. Stanka ne umiruje.",
+"steps": [
+{
+"h": "Bol i povraćanje",
+"d": [
+"Ketorolak · 15-30 mg i.v. kroz 1 min",
+"Morfin · 0,05-0,1 mg/kg sporo i.v.",
+"Ondansetron · 4 mg i.v. kroz 2-5 min"
+],
+"n": "Bez ketorolaka u trudnoći, kod krvarenja ili hipotenzije."
+},
+{
+"h": "Sumnja na torziju",
+"d": [],
+"n": "Ništa na usta, odmah laparoskopska detorzija. Sačuvaj jajnik i ako je taman."
+},
+{
+"h": "Ruptura ciste, stabilna, malo tekućine",
+"d": [
+"Ibuprofen · 400-600 mg p.o. svakih 8 h",
+"Paracetamol · 1 g p.o. svakih 6-8 h, maks. 4 g/dan"
+],
+"n": "Ponovi hemoglobin za 4-6 h. Otpust ako je stabilna."
+},
+{
+"h": "Ruptura ciste, krvari",
+"d": [
+"Ringerov laktat · 500 ml i.v. brzo, zatim krv",
+"Traneksamična kiselina · 1 g i.v. u 100 ml fiziološke kroz 10 min"
+],
+"n": "Laparoskopija ako je nestabilna, hemoglobin pada ili je hemoperitoneum velik."
+},
+{
+"h": "Uzima varfarin",
+"d": [
+"4F-PCC · 25-50 IJ/kg i.v. prema INR-u",
+"Vitamin K · 10 mg i.v. u 100 ml fiziološke kroz 30 min"
+],
+"n": "DOAK: vidi protokol za reverziju."
+}
+],
+"warn": [
+"Otpustiti jer dopler pokazuje protok",
+"Proglasiti kolikom ili apendicitisom bez UZV-a zdjelice",
+"Slobodna tekućina i pozitivan hCG: ektopična je",
+"Zaboraviti torziju u trudnoći i nakon stimulacije jajnika"
+],
+"call": [
+"Sumnja na torziju → odmah ginekolog, i uz uredan UZV",
+"Šok ili pad hemoglobina ≥ 2 g/dL → operacijska dvorana"
+],
+"out": [
+"Upisan hCG",
+"Drugi pregled i hemoglobin",
+"Kontrolni UZV za 6-12 tjedana ako je cista"
+],
+"kw": [
+"torzija adneksa",
+"cista jajnika",
+"hemoragična cista",
+"bol u zdjelici"
+],
+"ref": "ACOG CO 783 2019"
+},
+{
+"id": "180",
+"sp": "gine",
+"t": "Obilno krvarenje iz maternice, nije trudna",
+"s": "Natopi ≥ 1 uložak na sat, ugrušci ili anemija, hCG negativan",
+"sev": "high",
+"k": [
+[
+"Prvo hCG",
+"uvijek"
+],
+[
+"≥ 1 uložak/h",
+"tijekom 2 h: obilno"
+],
+[
+"≥ 45 godina",
+"biopsija endometrija"
+]
+],
+"ask": [
+"hCG, KKS, feritin",
+"INR, aPTV, TSH; von Willebrand ako je od menarhe",
+"Spekula: razdor, lezija cerviksa, strano tijelo",
+"UZV; krvna grupa ako je obilno"
+],
+"pearl": "Krvarenje nakon menopauze je karcinom endometrija do biopsije.",
+"steps": [
+{
+"h": "Šok",
+"d": [
+"Ringerov laktat · 500 ml i.v. brzo, zatim eritrociti"
+],
+"n": "Tamponada maternice: Foleyjev kateter s 30 ml. Odmah ginekolog."
+},
+{
+"h": "Zaustavi krvarenje, bez hormona",
+"d": [
+"Traneksamična kiselina · 1-1,3 g p.o. svakih 8 h, maks. 5 dana",
+"ili 10 mg/kg i.v. (maks. 600 mg) u 100 ml fiziološke kroz 10 min svakih 8 h"
+],
+"n": "Ne kod aktivne ili ranije tromboze."
+},
+{
+"h": "Teško, bez kontraindikacija za estrogen",
+"d": [
+"Konjugirani estrogeni · 25 mg i.v. kroz 5 min svakih 4-6 h, maks. 24 h"
+],
+"n": "Zatim progestagen ili kombinirana tableta. Daj antiemetik."
+},
+{
+"h": "Stabilna, smije estrogen",
+"d": [
+"Tableta s etinilestradiolom 30-35 mcg · 1 tableta p.o. svakih 8 h tijekom 7 dana"
+],
+"n": "Zatim 1 dnevno."
+},
+{
+"h": "Stabilna, ne smije estrogen",
+"d": [
+"Medroksiprogesteron · 20 mg p.o. svakih 8 h tijekom 7 dana"
+],
+"n": "Ili noretisteron 5 mg p.o. svakih 8 h tijekom 10 dana."
+},
+{
+"h": "Anemija",
+"d": [
+"Elementarno željezo · 60-100 mg p.o. dnevno ili svaki drugi dan"
+],
+"n": "Transfuzija ako je hemoglobin < 7 g/dL ili ima simptome."
+}
+],
+"warn": [
+"Estrogen kod tromboze, migrene s aurom, raka dojke ili pušačice ≥ 35",
+"Traneksamična kiselina uz estrogen: rizik od tromboze, odluka specijalista",
+"Hormoni bez hCG-a",
+"ASK za bol: jače krvarenje"
+],
+"call": [
+"Nestabilna, hemoglobin < 7 g/dL ili krvari nakon 24 h liječenja → ginekolog, prijem",
+"Postmenopauza → biopsija unutar 2 tjedna"
+],
+"out": [
+"Krvarenje slabije prije otpusta",
+"Ponovljen hemoglobin",
+"Pisani raspored doza"
+],
+"kw": [
+"menoragija",
+"obilna menstruacija",
+"miomi",
+"abnormalno krvarenje iz maternice",
+"anemija"
+],
+"ref": "ACOG CO 557 2013, NICE NG88, FIGO"
+}
+]

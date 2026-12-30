@@ -1,0 +1,2444 @@
+[
+{
+"id": "021",
+"sp": "pneumo",
+"t": "Asthmaanfall, mittelschwer bis schwer",
+"s": "Giemen und Dyspnoe, spricht noch und ist wach",
+"sev": "high",
+"k": [
+[
+"PEF ≤ 50 %",
+"schwerer Anfall"
+],
+[
+"93-95%",
+"SpO₂-Ziel"
+],
+[
+"Innerhalb von 1 h",
+"systemisches Steroid"
+]
+],
+"ask": [
+"Peak-Flow vor und nach Therapie",
+"SpO₂, Atemfrequenz, Herzfrequenz, Atemhilfsmuskulatur",
+"BGA bei PEF < 50 % oder fehlendem Ansprechen",
+"Röntgen-Thorax nur bei Fieber, Asymmetrie oder schlechtem Ansprechen",
+"K⁺ bei wiederholtem Salbutamol"
+],
+"pearl": "Ein normaler PaCO₂ bei Asthma mit Atemnot beruhigt nicht: er bedeutet Erschöpfung.",
+"steps": [
+{
+"h": "Sauerstoff",
+"d": [
+"Titrieren auf SpO₂ 93-95 %"
+]
+},
+{
+"h": "Bronchodilatator alle 20 min, 3 Runden",
+"d": [
+"Salbutamol · 4-10 Hübe mit Spacer",
+"oder Salbutamol vernebelt · 2,5-5 mg"
+],
+"n": "Dann alle 1-4 h je nach Ansprechen."
+},
+{
+"h": "Schwer: zu jeder Runde dazugeben",
+"d": [
+"Ipratropium vernebelt · 0,5 mg"
+],
+"n": "Oder 4-8 Hübe zu 20 mcg. Die ersten 3 Runden."
+},
+{
+"h": "Steroid in der ersten Stunde",
+"d": [
+"Prednison · 40-50 mg p.o."
+],
+"n": "Kann nicht schlucken: Hydrocortison 100 mg i.v. alle 6 h oder Methylprednisolon 40 mg i.v."
+},
+{
+"h": "Nach 1 h noch schwer",
+"d": [
+"Magnesiumsulfat · 2 g i.v. über 20 min"
+],
+"n": "In 100 ml NaCl 0,9 %. RR überwachen."
+},
+{
+"h": "Nach Hause bei PEF > 60-80 %, SpO₂ > 94 % bei Raumluft",
+"d": [
+"Prednison · 40-50 mg p.o. täglich für 5-7 Tage",
+"Inhalatives Kortikosteroid-Formoterol"
+]
+}
+],
+"warn": [
+"Nur mit Salbutamol entlassen, ohne inhalatives Kortikosteroid",
+"Agitierten Asthmatiker sedieren: Agitation ist Hypoxie",
+"Antibiotika als Routine oder Aminophyllin i.v.",
+"Einer stillen Lunge trauen"
+],
+"call": [
+"Somnolenz, stille Lunge, SpO₂ < 92 % unter Sauerstoff oder steigender PaCO₂ → lebensbedrohliches Asthma, Intensivstation"
+],
+"out": [
+"Peak-Flow 1 h nach der letzten Dosis",
+"Inhalationstechnik geprüft",
+"Schriftlicher Notfallplan",
+"Kontrolle in 2-7 Tagen"
+],
+"kw": [
+"Giemen",
+"Bronchospasmus",
+"Atemnot",
+"Peak-Flow"
+],
+"ref": "GINA 2025, BTS/SIGN 2019"
+},
+{
+"id": "022",
+"sp": "pneumo",
+"t": "Lebensbedrohliches Asthma",
+"s": "Stille Lunge, Erschöpfung, Somnolenz, SpO₂ < 92 %",
+"sev": "max",
+"k": [
+[
+"PEF < 33 %",
+"oder kann nicht pusten"
+],
+[
+"PaCO₂ ≥ 45",
+"mmHg: Kreislaufstillstand droht"
+],
+[
+"6-10/min",
+"Beatmungsfrequenz"
+]
+],
+"ask": [
+"Arterielle BGA",
+"Röntgen-Thorax am Bett oder Sono: Pneumothorax",
+"K⁺, Glukose, Laktat",
+"EKG und Dauerüberwachung"
+],
+"pearl": "Nach Intubation ist Hypotonie Air-Trapping bis zum Beweis des Gegenteils: diskonnektieren und die Lunge entleeren lassen.",
+"steps": [
+{
+"h": "High-Flow-Sauerstoff + Dauervernebelung",
+"d": [
+"Salbutamol vernebelt · 10-15 mg über 1 h",
+"Ipratropium vernebelt · 0,5 mg alle 20 min x 3"
+],
+"n": "Dann Ipratropium alle 4-6 h."
+},
+{
+"h": "Steroid und Magnesium",
+"d": [
+"Hydrocortison · 100 mg i.v. alle 6 h",
+"Magnesiumsulfat · 2 g i.v. über 20 min"
+],
+"n": "Magnesium in 100 ml NaCl 0,9 %, Einzeldosis."
+},
+{
+"h": "Kein Atemgeräusch oder Anaphylaxie möglich",
+"d": [
+"Adrenalin · 0,5 mg i.m. Oberschenkel"
+],
+"n": "0,5 ml mit 1 mg/ml. Bei Bedarf nach 5-15 min wiederholen."
+},
+{
+"h": "Flüssigkeit",
+"d": [
+"Balancierte Vollelektrolytlösung · 500 ml i.v."
+],
+"n": "Vor der Intubation: PEEP und Sedativa senken den RR."
+},
+{
+"h": "Erschöpft oder eintrübend: intubieren",
+"d": [
+"Ketamin · 1-2 mg/kg i.v.",
+"Rocuronium · 1,2 mg/kg i.v."
+],
+"n": "Größter Tubus, erfahrenste Hand."
+},
+{
+"h": "Langsam beatmen",
+"d": [],
+"n": "VT 6-8 ml/kg ideales KG, Frequenz 6-10, I:E 1:4 oder länger, PEEP 0-5, Plateau < 30 cmH₂O. Hohen PaCO₂ tolerieren, wenn pH > 7,15-7,2."
+}
+],
+"warn": [
+"Nach Intubation schnell beuteln: Pneumothorax und Kreislaufstillstand",
+"Sedierung ohne gesicherten Atemweg",
+"NIV, die eine nötige Intubation verzögert",
+"Spannungspneumothorax bei plötzlichem Kollaps vergessen"
+],
+"call": [
+"Alle → sofort Intensivstation und Anästhesie",
+"Therapierefraktäre Hyperkapnie oder Hypoxämie → ECMO-Zentrum"
+],
+"out": [
+"Plateaudruck und Auto-PEEP",
+"BGA nach 30 min",
+"K⁺ kontrolliert",
+"Röntgen-Thorax nach Intubation"
+],
+"kw": [
+"Status asthmaticus",
+"stille Lunge",
+"fast tödliches Asthma",
+"Erschöpfung"
+],
+"ref": "GINA 2025, BTS/SIGN 2019"
+},
+{
+"id": "023",
+"sp": "pneumo",
+"t": "COPD-Exazerbation",
+"s": "Zunahme von Dyspnoe, Husten oder Sputum in < 14 Tagen",
+"sev": "high",
+"k": [
+[
+"88-92%",
+"SpO₂-Ziel"
+],
+[
+"pH ≤ 7,35",
+"mit hohem PaCO₂: NIV"
+],
+[
+"5 Tage",
+"Prednison 40 mg"
+]
+],
+"ask": [
+"BGA (venös reicht zum Screening)",
+"Röntgen-Thorax: Pneumonie, Pneumothorax, Ödem",
+"EKG, Blutbild, K⁺, Kreatinin",
+"Bei atypischem Bild an LAE und Herzinsuffizienz denken"
+],
+"pearl": "Bei CO₂-Retention Vernebler mit Druckluft betreiben, nicht mit Sauerstoff; Sauerstoff über Nasenbrille geben.",
+"steps": [
+{
+"h": "Kontrollierter Sauerstoff",
+"d": [
+"Venturi 24-28 %",
+"oder Nasenbrille · 1-2 L/min"
+],
+"n": "BGA nach 30-60 min wiederholen."
+},
+{
+"h": "Bronchodilatatoren",
+"d": [
+"Salbutamol vernebelt · 2,5-5 mg",
+"Ipratropium vernebelt · 0,5 mg"
+],
+"n": "Alle 20 min bis zu 3-mal, dann alle 4-6 h."
+},
+{
+"h": "Steroid",
+"d": [
+"Prednison · 40 mg p.o. täglich für 5 Tage"
+],
+"n": "Kann nicht schlucken: Methylprednisolon 40 mg i.v. täglich."
+},
+{
+"h": "Eitriges Sputum oder unter NIV: Antibiotikum",
+"d": [
+"Amoxicillin/Clavulansäure · 875/125 mg p.o. alle 12 h",
+"oder Doxycyclin · 100 mg p.o. alle 12 h"
+],
+"n": "≤ 5 Tage. Alternative: Azithromycin 500 mg p.o. täglich für 3 Tage."
+},
+{
+"h": "pH ≤ 7,35 und PaCO₂ > 45 mmHg: NIV",
+"d": [
+"BiPAP · IPAP 10-12 / EPAP 4-5 cmH₂O"
+],
+"n": "IPAP zügig auf 15-20 steigern, je nach Toleranz. BGA nach 1 h."
+}
+],
+"warn": [
+"High-Flow-Sauerstoff mit Ziel 98 %: CO₂-Narkose",
+"Sauerstoff bei Hyperkapnie abrupt wegnehmen: schwere Hypoxämie",
+"Benzodiazepine gegen Unruhe",
+"Steroide länger als 5-7 Tage"
+],
+"call": [
+"pH < 7,25, Koma oder keine Besserung nach 1-2 h NIV → Intensivstation, Intubation"
+],
+"out": [
+"SpO₂-Ziel in der Kurve notiert",
+"Kontroll-BGA erfolgt",
+"Inhalatoren und Technik überprüft",
+"Kontrolle innerhalb von 1-4 Wochen"
+],
+"kw": [
+"chronische Bronchitis",
+"Emphysem",
+"Hyperkapnie",
+"Atemnot",
+"Raucher"
+],
+"ref": "GOLD 2025, ERS/ATS 2017 NIV, BTS 2017 Oxygen"
+},
+{
+"id": "024",
+"sp": "pneumo",
+"t": "Lungenarterienembolie, stabiler Patient",
+"s": "Gesicherte oder wahrscheinliche LAE mit RR syst. ≥ 90",
+"sev": "high",
+"k": [
+[
+"sPESI 0",
+"ambulante Therapie erwägen"
+],
+[
+"Alter × 10",
+"ng/ml FEU, D-Dimer-Grenzwert > 50 J."
+],
+[
+"< 90 mmHg",
+"RR syst.: Hochrisiko-Protokoll"
+]
+],
+"ask": [
+"Wells-Score; PERC bei sehr geringem Verdacht",
+"D-Dimer, wenn LAE unwahrscheinlich; CT-Angiographie, wenn wahrscheinlich",
+"Troponin, BNP, Kreatinin, Blutbild",
+"Echo oder CT: RV/LV-Quotient",
+"Beinvenen-Sono, wenn CT nicht möglich"
+],
+"pearl": "Hoher Verdacht, geringes Blutungsrisiko: vor dem CT antikoagulieren.",
+"steps": [
+{
+"h": "Sauerstoff bei SpO₂ < 90 %",
+"d": []
+},
+{
+"h": "Jetzt antikoagulieren: eines wählen",
+"d": [
+"Enoxaparin · 1 mg/kg s.c. alle 12 h",
+"oder Apixaban · 10 mg p.o. alle 12 h für 7 Tage",
+"oder Rivaroxaban · 15 mg p.o. alle 12 h für 21 Tage"
+],
+"n": "Dann Apixaban 5 mg alle 12 h oder Rivaroxaban 20 mg täglich. Rivaroxaban zum Essen. Enoxaparin einmal täglich bei KrCl < 30."
+},
+{
+"h": "Niereninsuffizienz oder evtl. Lyse nötig",
+"d": [
+"Heparin · 80 I.E./kg i.v., dann 18 I.E./kg/h"
+],
+"n": "25.000 I.E. in 250 ml (100 I.E./ml). aPTT oder Anti-Xa nach 6 h."
+},
+{
+"h": "Klassifizieren",
+"d": [],
+"n": "sPESI 0, RV und Troponin normal → nach Hause, wenn versorgt. RV-Dysfunktion + Troponin → Monitorplatz; Lyse nur bei Verschlechterung."
+},
+{
+"h": "Dauer",
+"d": [],
+"n": "Mindestens 3 Monate."
+}
+],
+"warn": [
+"Routinelyse beim stabilen Patienten: schwere Blutung",
+"D-Dimer bei hoher Wahrscheinlichkeit",
+"DOAK in der Schwangerschaft (NMH nehmen) oder bei Antiphospholipid-Syndrom (Warfarin nehmen)",
+"Große Volumenboli bei dilatiertem RV"
+],
+"call": [
+"RV-Dysfunktion plus Troponin → LAE-Team",
+"RR syst. < 90 oder steigendes Laktat → Hochrisiko-LAE"
+],
+"out": [
+"Erste Dosis gegeben, Uhrzeit notiert",
+"sPESI dokumentiert",
+"Nierenfunktion und Thrombozyten",
+"Kontrolle nach 1 Woche und 3 Monaten"
+],
+"kw": [
+"Lungenembolie",
+"pleuritischer Schmerz",
+"Atemnot",
+"D-Dimer",
+"Thrombose"
+],
+"ref": "AHA/ACC 2026 PE, ESC 2019 PE"
+},
+{
+"id": "025",
+"sp": "pneumo",
+"t": "Hochrisiko-Lungenarterienembolie (Schock)",
+"s": "LAE mit RR syst. < 90, Vasopressoren oder Kreislaufstillstand",
+"sev": "max",
+"k": [
+[
+"100 mg / 2 h",
+"Alteplase i.v."
+],
+[
+"50 mg Bolus",
+"Alteplase im Kreislaufstillstand"
+],
+[
+"≤ 500 ml",
+"Volumen, nicht mehr"
+]
+],
+"ask": [
+"Echo am Bett: dilatierter RV, Beinvenenthrombus",
+"CT-Angiographie nur, wenn stabil genug",
+"Laktat, BGA, Troponin, Blutbild, Gerinnung, Kreuzprobe",
+"Lyse-Kontraindikationen"
+],
+"pearl": "Schock + dilatierter RV + kein CT möglich: als LAE behandeln.",
+"steps": [
+{
+"h": "Sauerstoff, bei Bedarf High-Flow",
+"d": [],
+"n": "Intubation vermeiden: sie kann zum Kreislaufstillstand führen."
+},
+{
+"h": "Antikoagulieren",
+"d": [
+"Heparin · 80 I.E./kg i.v. als Bolus"
+],
+"n": "Dann 18 I.E./kg/h."
+},
+{
+"h": "RV unterstützen",
+"d": [
+"Noradrenalin · 0,05-0,1 mcg/kg/min i.v.",
+"NaCl 0,9 % · 250 ml i.v. bei schmaler VCI"
+],
+"n": "Noradrenalin 8 mg in 250 ml Glukose 5 % (32 mcg/ml). Low Output hält an: Dobutamin 2,5-10 mcg/kg/min."
+},
+{
+"h": "Thrombolyse",
+"d": [
+"Alteplase · 10 mg i.v. als Bolus, dann 90 mg über 2 h"
+],
+"n": "< 65 kg: Gesamtdosis max. 1,5 mg/kg. Alternative: Streptokinase 1,5 Mio. I.E. i.v. über 2 h (Heparin stoppen). Heparinpause unter Alteplase: nach Hausstandard."
+},
+{
+"h": "Kreislaufstillstand",
+"d": [
+"Alteplase · 50 mg i.v. als Bolus"
+],
+"n": "Wiederholung nach 15 min möglich. Reanimation 60-90 min fortsetzen."
+},
+{
+"h": "Lyse kontraindiziert oder erfolglos",
+"d": [
+"Kathetergestützte oder chirurgische Embolektomie"
+],
+"n": "ECMO als Überbrückung."
+}
+],
+"warn": [
+"Literweise Volumen: verschlechtert das RV-Versagen",
+"Instabilen Patienten unbegleitet ins CT schicken",
+"Intubieren ohne laufenden Vasopressor",
+"Im Kreislaufstillstand auf die Lyse verzichten"
+],
+"call": [
+"Alle → Intensivstation, LAE-Team, Intervention oder Herzchirurgie"
+],
+"out": [
+"RR, Laktat und Echo nach Lyse",
+"Neurologische Kontrollen alle 15-30 min",
+"Keine arteriellen Punktionen, nichts i.m.",
+"Heparin wieder an, wenn aPTT < 2 × Norm"
+],
+"kw": [
+"massive LAE",
+"Schock",
+"obstruktiver Schock",
+"Thrombolyse",
+"Rechtsherzversagen"
+],
+"ref": "AHA/ACC 2026 PE, ESC 2019 PE, ERC 2025"
+},
+{
+"id": "026",
+"sp": "pneumo",
+"t": "Ambulant erworbene Pneumonie, Station oder zu Hause",
+"s": "Fieber, Husten, neues Infiltrat, keine Schweregradkriterien",
+"sev": "mod",
+"k": [
+[
+"CURB-65 0-1",
+"nach Hause, wenn SpO₂ ≥ 92 %"
+],
+[
+"CURB-65 ≥ 2",
+"aufnehmen"
+],
+[
+"3-5 Tage",
+"wenn klinisch stabil"
+]
+],
+"ask": [
+"Röntgen-Thorax oder Lungensonographie",
+"SpO₂, Atemfrequenz, Bewusstseinslage",
+"Blutbild, Harnstoff, Kreatinin, Elektrolyte, Glukose",
+"Influenza, COVID-19 in der Saison",
+"Blut- und Sputumkultur bei Risiko für MRSA oder Pseudomonas"
+],
+"pearl": "Bei Älteren können Verwirrtheit oder ein Sturz das einzige Zeichen sein.",
+"steps": [
+{
+"h": "Zu Hause, gesund",
+"d": [
+"Amoxicillin · 1 g p.o. alle 8 h",
+"oder Doxycyclin · 100 mg p.o. alle 12 h"
+]
+},
+{
+"h": "Zu Hause, mit Komorbiditäten",
+"d": [
+"Amoxicillin/Clavulansäure · 875/125 mg p.o. alle 12 h",
+"+ Azithromycin · 500 mg p.o. Tag 1, dann 250 mg täglich"
+],
+"n": "Azithromycin insgesamt 5 Tage. Alternative zu beiden: Levofloxacin 750 mg p.o. täglich."
+},
+{
+"h": "Station",
+"d": [
+"Ceftriaxon · 1-2 g i.v. täglich über 30 min",
+"+ Azithromycin · 500 mg i.v. oder p.o. täglich"
+],
+"n": "Azithromycin i.v. in 250 ml über 1 h. Schwere Betalaktamallergie: Levofloxacin 750 mg i.v. täglich über 90 min."
+},
+{
+"h": "Influenza positiv",
+"d": [
+"Oseltamivir · 75 mg p.o. alle 12 h für 5 Tage"
+],
+"n": "An die Nierenfunktion anpassen."
+},
+{
+"h": "Supportiv",
+"d": [
+"Sauerstoff bis SpO₂ 92-96 %",
+"Paracetamol · 1 g p.o. alle 6-8 h"
+],
+"n": "COPD: 88-92 %. Paracetamol max. 4 g/Tag."
+}
+],
+"warn": [
+"Steroide bei nicht schwerer Pneumonie",
+"Makrolid oder Chinolon bei langem QT",
+"Chinolon, wenn Tbc möglich",
+"Allein nach CURB-65 entlassen bei SpO₂ < 92 %"
+],
+"call": [
+"Schock, Beatmung oder ≥ 3 Minorkriterien → schwere Pneumonie, Intensivstation",
+"Erguss → Sono und Punktion"
+],
+"out": [
+"Erste Antibiotikadosis gegeben",
+"CURB-65 und SpO₂ dokumentiert",
+"Verträgt orale Medikation",
+"Kontrolle nach 48-72 h"
+],
+"kw": [
+"Lungenentzündung",
+"Husten",
+"Fieber",
+"Infiltrat",
+"Sputum"
+],
+"ref": "ATS 2025 CAP, ATS/IDSA 2019 CAP, BTS 2009"
+},
+{
+"id": "027",
+"sp": "pneumo",
+"t": "Schwere Pneumonie",
+"s": "Schock, Beatmung oder ≥ 3 Minorkriterien",
+"sev": "max",
+"k": [
+[
+"1 Majorkriterium",
+"oder ≥ 3 Minorkriterien: Intensivstation"
+],
+[
+"< 1 h",
+"Antibiotikum im Schock"
+],
+[
+"200 mg/Tag",
+"Hydrocortison"
+]
+],
+"ask": [
+"BGA, Laktat, Blutbild, Kreatinin, Bilirubin",
+"Blutkulturen x 2, Sputum oder Trachealsekret",
+"Legionellen- und Pneumokokken-Antigen im Urin",
+"Influenza, COVID-19; MRSA-PCR nasal",
+"Lungensonographie: Erguss"
+],
+"pearl": "Minorkriterien: AF ≥ 30, PaO₂/FiO₂ ≤ 250, multilobär, Verwirrtheit, Harnstoff hoch, Leukopenie, Thrombopenie, < 36 °C, Hypotonie.",
+"steps": [
+{
+"h": "Oxygenieren",
+"d": [
+"Nasaler High-Flow-Sauerstoff · 40-60 L/min"
+],
+"n": "SpO₂ 92-96 %. Erschöpft: intubieren."
+},
+{
+"h": "Antibiotika sofort",
+"d": [
+"Ceftriaxon · 2 g i.v. täglich über 30 min",
+"+ Azithromycin · 500 mg i.v. täglich über 1 h"
+],
+"n": "Azithromycin in 250 ml; oder Levofloxacin 750 mg i.v. über 90 min."
+},
+{
+"h": "MRSA-Risiko",
+"d": [
+"Vancomycin · 25-30 mg/kg i.v. einmalig, max. 3 g",
+"oder Linezolid · 600 mg i.v. alle 12 h"
+],
+"n": "Vancomycin ≤ 1 g/h, dann 15-20 mg/kg alle 8-12 h nach Spiegel."
+},
+{
+"h": "Pseudomonas-Risiko: Ceftriaxon ersetzen",
+"d": [
+"Piperacillin/Tazobactam · 4,5 g i.v. alle 6 h",
+"oder Cefepim · 2 g i.v. alle 8 h"
+]
+},
+{
+"h": "Steroid, außer bei Influenza",
+"d": [
+"Hydrocortison · 50 mg i.v. alle 6 h"
+],
+"n": "4-7 Tage bei Besserung, dann ausschleichen."
+},
+{
+"h": "Schock",
+"d": [
+"Balancierte Vollelektrolytlösung · 30 ml/kg i.v. in 3 h",
+"Noradrenalin · 0,05-0,1 mcg/kg/min i.v."
+],
+"n": "Alle 500 ml reevaluieren. 8 mg in 250 ml Glukose 5 % (32 mcg/ml)."
+}
+],
+"warn": [
+"Stundenlang High-Flow-Sauerstoff trotz Versagen",
+"Betalaktam ohne atypische Abdeckung",
+"Steroid bei Influenza-Pneumonie",
+"Empyem übersehen"
+],
+"call": [
+"Ein Majorkriterium oder ≥ 3 Minorkriterien → Intensivstation",
+"PaO₂/FiO₂ < 150 intubiert → Bauchlage"
+],
+"out": [
+"Kulturen, Uhrzeit des Antibiotikums",
+"Laktat nach 2 h wiederholt",
+"ROX-Index nach 2, 6 und 12 h",
+"Dosisanpassung an die Niere geprüft"
+],
+"kw": [
+"Pneumonie Intensivstation",
+"respiratorische Insuffizienz",
+"septischer Schock",
+"Legionellen"
+],
+"ref": "ATS/IDSA 2019, ERS/ESICM/ESCMID/ALAT 2023, ATS 2025"
+},
+{
+"id": "028",
+"sp": "pneumo",
+"t": "Akute respiratorische Insuffizienz: Sauerstoff, High-Flow oder NIV",
+"s": "SpO₂ < 90 % oder steigendes CO₂: das passende Gerät wählen",
+"sev": "max",
+"k": [
+[
+"92-96%",
+"übliches SpO₂-Ziel"
+],
+[
+"88-92%",
+"bei Risiko für CO₂-Retention"
+],
+[
+"ROX ≥ 4,88",
+"High-Flow hat gute Erfolgschancen"
+]
+],
+"ask": [
+"BGA: hypoxämisch oder hyperkapnisch?",
+"Lungensonographie oder Röntgen-Thorax",
+"EKG, BNP, Blutbild, Kreatinin",
+"Ausgangszustand und Therapiegrenzen"
+],
+"pearl": "ROX = (SpO₂/FiO₂) ÷ Atemfrequenz. Unter 2,85 nach 2 h, 3,47 nach 6 h oder 3,85 nach 12 h: Versagen.",
+"steps": [
+{
+"h": "Beginn",
+"d": [
+"Nasenbrille · 1-6 L/min",
+"Reservoirmaske · 15 L/min bei SpO₂ < 85 %"
+],
+"n": "Dann auf das Ziel heruntertitrieren."
+},
+{
+"h": "Hyperkapnisch, pH ≤ 7,35: NIV",
+"d": [
+"BiPAP · IPAP 10-12 / EPAP 4-5 cmH₂O"
+],
+"n": "COPD, Obesitas-Hypoventilation. IPAP bis 15-20 (bei Adipositas höher)."
+},
+{
+"h": "Lungenödem",
+"d": [
+"CPAP · 5-10 cmH₂O",
+"oder BiPAP · 10-15 / 5 cmH₂O"
+]
+},
+{
+"h": "Hypoxämisch: Pneumonie, ARDS",
+"d": [
+"Nasaler High-Flow-Sauerstoff · 40-60 L/min, 37 °C"
+],
+"n": "Start mit FiO₂ 0,6-1,0, dann auf das Ziel senken."
+},
+{
+"h": "Nach 1 h reevaluieren",
+"d": [],
+"n": "Frequenz, Atemarbeit, pH, Komfort. Besserung → fortsetzen."
+},
+{
+"h": "Keine Besserung: intubieren",
+"d": [],
+"n": "VT 6 ml/kg ideales KG, Plateau ≤ 30 cmH₂O."
+}
+],
+"warn": [
+"NIV bei Koma (außer CO₂-Narkose), Erbrechen, Gesichtstrauma oder nicht drainiertem Pneumothorax",
+"Steigende FiO₂ verdeckt die Verschlechterung",
+"SpO₂ 100 % bei COPD",
+"Patienten sedieren, der gegen die Maske kämpft, ohne den Grund zu suchen"
+],
+"call": [
+"Erschöpfung, GCS < 10, Schock, pH < 7,25 oder FiO₂ > 0,6 → Intensivstation"
+],
+"out": [
+"SpO₂-Ziel angeordnet",
+"BGA 1 h nach jeder Änderung",
+"Plan B und Zeitlimit notiert",
+"Ursache wird behandelt"
+],
+"kw": [
+"Hypoxämie",
+"Hyperkapnie",
+"CPAP",
+"BiPAP",
+"HFNC",
+"Atemnot"
+],
+"ref": "BTS 2017 Oxygen, ERS/ATS 2017 NIV, ERS 2022 HFNC"
+},
+{
+"id": "029",
+"sp": "pneumo",
+"t": "Spontanpneumothorax",
+"s": "Plötzlicher pleuritischer Schmerz und Dyspnoe, stabil",
+"sev": "high",
+"k": [
+[
+"Symptome",
+"entscheiden mehr als die Größe"
+],
+[
+"2,5 L",
+"bei diesem Volumen Aspiration beenden"
+],
+[
+"7 Tage",
+"nach Abheilung nicht fliegen"
+]
+],
+"ask": [
+"Röntgen-Thorax im Stehen; Sono: fehlendes Lungengleiten",
+"CT bei Bullae oder Zweifel",
+"SpO₂ und BGA bei Lungenerkrankung",
+"Primär oder sekundär? Alter > 50 und Raucher = wie sekundär behandeln"
+],
+"pearl": "Groß, aber schmerzfrei, stabil und primär kann beobachtet werden: viele entfalten sich ohne Drainage.",
+"steps": [
+{
+"h": "Instabil?",
+"d": [
+"Nadel- oder Fingerdekompression"
+],
+"n": "Weiter zu Spannungspneumothorax, kein Röntgen."
+},
+{
+"h": "Sauerstoff und Analgesie",
+"d": [
+"Sauerstoff bis SpO₂ 92-96 %",
+"Paracetamol · 1 g p.o. oder i.v."
+],
+"n": "COPD: 88-92 %."
+},
+{
+"h": "Primär, kaum Symptome",
+"d": [
+"Beobachten"
+],
+"n": "Röntgen nach 4-6 h wiederholen; wenn stabil nach Hause, Kontrolle in 2-4 Tagen."
+},
+{
+"h": "Primär, symptomatisch",
+"d": [
+"Lidocain 1 % · bis 3 mg/kg lokal",
+"Nadelaspiration · 16-18 G"
+],
+"n": "Oder ambulantes System. Sicherheitsdreieck oder 2. ICR medioklavikular."
+},
+{
+"h": "Aspiration erfolglos, sekundär, beidseitig oder Hämatopneumothorax",
+"d": [
+"Thoraxdrainage · 8-14 Fr"
+],
+"n": "Wasserschloss, anfangs kein Sog. Aufnehmen."
+}
+],
+"warn": [
+"Bulla mit Pneumothorax verwechseln: zuerst CT",
+"Fistelnde Drainage abklemmen",
+"NIV ohne Thoraxdrainage",
+"Sofortiger Sog: Reexpansionsödem"
+],
+"call": [
+"Luftfistel > 3-5 Tage, Rezidiv, beidseitig oder Hämatothorax → Thoraxchirurgie",
+"Sekundär → aufnehmen, Pneumologie"
+],
+"out": [
+"Röntgen nach dem Eingriff",
+"Aufgeklärt: Wiederkommen bei Atemnot",
+"Kein Tauchen, außer nach operativer Versorgung",
+"Rauchstopp empfohlen"
+],
+"kw": [
+"Lungenkollaps",
+"pleuritischer Schmerz",
+"plötzliche Atemnot",
+"großer schlanker Raucher"
+],
+"ref": "BTS 2023 Pleural Disease, ERS/EACTS/ESTS 2024"
+},
+{
+"id": "030",
+"sp": "pneumo",
+"t": "Spannungspneumothorax",
+"s": "Schock, fehlendes Atemgeräusch, gestaute Halsvenen",
+"sev": "max",
+"k": [
+[
+"Kein Röntgen",
+"klinische Diagnose"
+],
+[
+"≥ 8 cm",
+"Nadellänge, 14-16 G"
+],
+[
+"4.-5. ICR",
+"knapp vor der mittleren Axillarlinie"
+]
+],
+"ask": [
+"Klinisch: Hypotonie, Hypoxie, einseitig fehlendes Atemgeräusch",
+"Sono nur, wenn es Sekunden dauert",
+"Beatmet: plötzlich hoher Atemwegsdruck",
+"Röntgen-Thorax erst nach Dekompression"
+],
+"pearl": "Die Trachealverlagerung kommt spät und fehlt oft. Nicht darauf warten.",
+"steps": [
+{
+"h": "High-Flow-Sauerstoff",
+"d": [
+"Sauerstoff · 15 L/min über Reservoirmaske"
+]
+},
+{
+"h": "Sofort dekomprimieren",
+"d": [
+"Nadel · 14-16 G, ≥ 8 cm"
+],
+"n": "4.-5. ICR knapp vor der mittleren Axillarlinie oder 2. ICR medioklavikular. Am Oberrand der Rippe."
+},
+{
+"h": "Beatmet, im Kreislaufstillstand oder Nadel erfolglos",
+"d": [
+"Fingerthorakostomie"
+],
+"n": "4.-5. ICR: Inzision, stumpf präparieren, mit dem Finger austasten."
+},
+{
+"h": "Danach immer Drainage",
+"d": [
+"Thoraxdrainage · 28-32 Fr bei Trauma",
+"oder 14 Fr oder größer bei Spontanpneumothorax"
+],
+"n": "Lidocain 1 % bis 3 mg/kg, wenn wach. Wasserschloss."
+},
+{
+"h": "Schmerz",
+"d": [
+"Fentanyl · 25-50 mcg langsam i.v."
+],
+"n": "Sobald sich der RR erholt."
+}
+],
+"warn": [
+"Auf das Röntgen warten",
+"Kurze Standardkanüle: erreicht die Pleura nicht",
+"Die Nadel für die endgültige Therapie halten: sie knickt in Minuten ab",
+"Überdruckbeatmung vor der Dekompression"
+],
+"call": [
+"Alle → nach Dekompression Chirurgie oder Intensivstation",
+"Anhaltend massive Luftfistel → Bronchusverletzung, Thoraxchirurgie"
+],
+"out": [
+"RR und SpO₂ erholen sich in Minuten",
+"Drainage spielt oder fistelt",
+"Röntgen-Thorax: Lage",
+"Bei Verschlechterung prüfen: Drainage abgeknickt?"
+],
+"kw": [
+"Schock",
+"fehlendes Atemgeräusch",
+"Nadeldekompression",
+"Trauma",
+"beatmeter Patient"
+],
+"ref": "ATLS 10th edition, BTS 2023 Pleural Disease, ERC 2025"
+},
+{
+"id": "031",
+"sp": "pneumo",
+"t": "Hämoptysen",
+"s": "Bluthusten: der Atemweg tötet, nicht die Menge",
+"sev": "high",
+"k": [
+[
+"> 200 ml/24 h",
+"oder jede Atemnot = massiv"
+],
+[
+"Blutende Seite",
+"nach unten"
+],
+[
+"≥ 8.0",
+"Tubusgröße bei Intubation"
+]
+],
+"ask": [
+"Blutbild, Gerinnung, Kreatinin, Kreuzprobe, Urinstatus",
+"Röntgen-Thorax, dann CT-Angiographie",
+"SpO₂, BGA",
+"Sputum auf Tbc und Kultur",
+"Antikoagulanzien? Nase oder Magen als Quelle?"
+],
+"pearl": "Der Tod kommt durch Ersticken: 150 ml Koagel können die Atemwege füllen.",
+"steps": [
+{
+"h": "Gesunde Lunge schützen",
+"d": [
+"Auf die blutende Seite lagern"
+],
+"n": "Sauerstoff, Absaugung, zwei großlumige Zugänge. Isolieren, wenn Tbc möglich."
+},
+{
+"h": "Tranexamsäure",
+"d": [
+"Tranexamsäure vernebelt · 500 mg alle 8 h"
+],
+"n": "5 ml mit 100 mg/ml, unverdünnt. Beste Evidenz bei nicht massiver Blutung. Alternative: 1 g i.v. über 10 min."
+},
+{
+"h": "Antikoagulation antagonisieren",
+"d": [
+"Warfarin: Vitamin K · 10 mg i.v. über 20-30 min + PPSB (4F) · 25-50 I.E./kg i.v."
+],
+"n": "Kein PPSB: Plasma 15 ml/kg. DOAK und lebensbedrohlich: spezifisches Antidot oder PPSB (4F) 50 I.E./kg."
+},
+{
+"h": "Massiv: intubieren",
+"d": [
+"Ketamin · 1 mg/kg i.v.",
+"Rocuronium · 1,2 mg/kg i.v."
+],
+"n": "Tubus ≥ 8,0 für die Bronchoskopie. Blutung links: rechter Hauptbronchus; Blutung rechts: linker."
+},
+{
+"h": "Blutung stoppen",
+"d": [
+"Bronchialarterienembolisation",
+"Bronchoskopie"
+]
+}
+],
+"warn": [
+"Flach lagern mit der blutenden Lunge oben",
+"Tiefe Sedierung oder Hustenstiller ohne gesicherten Atemweg",
+"Kleiner Tubus, der durch Koagel verstopft",
+"Raucher mit blutigem Sputum ohne Bildgebung und Nachsorge entlassen"
+],
+"call": [
+"Massiv oder Atemnot → Intensivstation, interventionelle Radiologie, Thoraxchirurgie"
+],
+"out": [
+"Blutmenge gemessen",
+"Hb nach 4-6 h wiederholt",
+"Blutende Seite dokumentiert",
+"Leicht: CT und Pneumologie-Termin gebucht"
+],
+"kw": [
+"Bluthusten",
+"Tuberkulose",
+"Bronchiektasen",
+"Lungenkrebs"
+],
+"ref": "Wand 2018 (CHEST, nebulized tranexamic acid); local protocol"
+},
+{
+"id": "032",
+"sp": "pneumo",
+"t": "Pleuraerguss und Empyem",
+"s": "Neuer Erguss: punktieren; infiziert: drainieren",
+"sev": "high",
+"k": [
+[
+"pH ≤ 7,2",
+"drainieren"
+],
+[
+"Eiter",
+"drainieren, pH unnötig"
+],
+[
+"≤ 1,5 L",
+"pro Drainagesitzung"
+]
+],
+"ask": [
+"Thorax-Sono zum Markieren der Stelle",
+"Punktat: pH (BGA-Spritze), Protein, LDH, Glukose, Zellen, Gram, Kultur, Zytologie",
+"Protein und LDH im Serum für die Light-Kriterien",
+"Blutkulturen bei Fieber",
+"CT mit KM, wenn gekammert"
+],
+"pearl": "Beidseitige Ergüsse, Herzinsuffizienz, kein Fieber: zuerst Diuretika.",
+"steps": [
+{
+"h": "Diagnostische Punktion",
+"d": [
+"Lidocain 1 % · bis 3 mg/kg lokal",
+"21-G-Nadel, 50 ml"
+],
+"n": "Sonographisch gesteuert, Oberrand der Rippe."
+},
+{
+"h": "Exsudat + Infektion: Antibiotika",
+"d": [
+"Ceftriaxon · 2 g i.v. täglich",
+"+ Metronidazol · 500 mg i.v. alle 8 h"
+],
+"n": "Alternative: Ampicillin/Sulbactam 3 g i.v. alle 6 h. Keine Aminoglykoside."
+},
+{
+"h": "Nosokomial",
+"d": [
+"Piperacillin/Tazobactam · 4,5 g i.v. alle 6 h",
+"+ Vancomycin · 25-30 mg/kg i.v. einmalig, max. 3 g"
+],
+"n": "Vancomycin ≤ 1 g/h."
+},
+{
+"h": "Eiter, pH ≤ 7,2 oder Glukose < 60 mg/dL (3,3 mmol/L)",
+"d": [
+"Thoraxdrainage · 12-14 Fr"
+],
+"n": "Alle 6 h mit 20-30 ml NaCl spülen."
+},
+{
+"h": "Fördert nicht, septisch",
+"d": [
+"Alteplase · 10 mg + Dornase alfa · 5 mg intrapleural"
+],
+"n": "Jeweils in 30 ml NaCl, 1 h abklemmen, zweimal täglich für 3 Tage. Nur Spezialisten."
+}
+],
+"warn": [
+"Empyem nur mit Antibiotika behandeln",
+"> 1,5 L schnell ablassen: Reexpansionsödem",
+"Luft oder Lidocain in der pH-Spritze: falscher Wert",
+"Blind punktieren ohne Sono"
+],
+"call": [
+"Empyem oder komplizierter Erguss → Pneumologie",
+"Anhaltende Sepsis oder Verhalt nach 5-7 Tagen → Thoraxchirurgie",
+"Plötzlicher blutiger Erguss → Hämatothorax, Chirurgie"
+],
+"out": [
+"Danach Röntgen oder Sono",
+"Fördermenge dokumentiert",
+"Punktatbefunde nachverfolgt",
+"Thromboseprophylaxe"
+],
+"kw": [
+"Pleurapunktat",
+"parapneumonisch",
+"Pleurapunktion",
+"Klopfschalldämpfung",
+"Eiter"
+],
+"ref": "BTS 2023 Pleural Disease"
+},
+{
+"id": "033",
+"sp": "pneumo",
+"t": "Obere Atemwegsobstruktion und Fremdkörperaspiration",
+"s": "Kann nicht sprechen, Stridor, stummer Husten",
+"sev": "max",
+"k": [
+[
+"5 + 5",
+"Rückenschläge, Oberbauchkompressionen"
+],
+[
+"Stummer Husten",
+"komplette Verlegung"
+],
+[
+"6,0-Tubus",
+"Zugang mit Skalpell und Bougie"
+]
+],
+"ask": [
+"Verschlucken, Allergie, Infektion, Verbrennung, Tumor oder Trauma?",
+"Spricht? Hustet? Speichelt?",
+"SpO₂ (spätes Zeichen)",
+"Röntgen oder CT des Halses nur, wenn stabil und begleitet"
+],
+"pearl": "Speichelfluss, vornübergebeugter Sitz und kloßige Stimme sind Epiglottitis: nicht hinlegen, Rachen nicht mit Gewalt untersuchen.",
+"steps": [
+{
+"h": "Aspiration, effektiver Husten",
+"d": [],
+"n": "Zum Husten auffordern. Nicht eingreifen."
+},
+{
+"h": "Ineffektiver Husten, bei Bewusstsein",
+"d": [
+"5 Rückenschläge, dann 5 Oberbauchkompressionen"
+],
+"n": "Wiederholen. Schwangere oder stark Adipöse: Thoraxkompressionen."
+},
+{
+"h": "Bewusstlos",
+"d": [
+"Reanimation"
+],
+"n": "Vor jeder Beatmung nachsehen, nur sichtbare Fremdkörper entfernen. Laryngoskop + Magill-Zange."
+},
+{
+"h": "Schwellung: allergisch, infektiös, Verbrennung",
+"d": [
+"Adrenalin vernebelt · 5 mg",
+"Dexamethason · 10 mg i.v."
+],
+"n": "Adrenalin: 5 ml mit 1 mg/ml, unverdünnt. Anaphylaxie: zuerst 0,5 mg i.m."
+},
+{
+"h": "Epiglottitis",
+"d": [
+"Ceftriaxon · 2 g i.v. über 30 min"
+],
+"n": "Wachintubation, Hals vorbereitet."
+},
+{
+"h": "Nicht intubierbar, nicht oxygenierbar",
+"d": [
+"Skalpell-Koniotomie"
+],
+"n": "Klinge Nr. 10, Bougie, 6,0-Tubus mit Cuff."
+}
+],
+"warn": [
+"Blindes Auswischen mit dem Finger: schiebt den Fremdkörper tiefer",
+"Sedieren oder relaxieren, ohne dass der Hals vorbereitet ist",
+"Wiederholte Intubationsversuche statt Koniotomie",
+"Nach Oberbauchkompressionen ohne Untersuchung entlassen"
+],
+"call": [
+"Stridor → Anästhesie und HNO ans Bett, OP",
+"Anhaltender Husten oder Giemen nach Aspiration → Bronchoskopie"
+],
+"out": [
+"SpO₂ und Stimme normal",
+"Lunge seitengleich",
+"Abdomen nach Kompressionen untersucht",
+"Koniotomie-Set am Bett"
+],
+"kw": [
+"Fremdkörper",
+"Stridor",
+"Heimlich-Manöver",
+"Epiglottitis",
+"Koniotomie"
+],
+"ref": "AHA 2025, ERC 2025, DAS 2015"
+},
+{
+"id": "034",
+"sp": "shock",
+"t": "Kreislaufstillstand: VF oder pulslose VT",
+"s": "Schockbarer Rhythmus: Defibrillation rettet",
+"sev": "max",
+"k": [
+[
+"120-200 J",
+"biphasisch (monophasisch 360)"
+],
+[
+"1 mg",
+"Adrenalin alle 3-5 min"
+],
+[
+"300 mg",
+"Amiodaron, dann 150 mg"
+]
+],
+"ask": [
+"Rhythmuskontrolle alle 2 min, Pause < 10 s",
+"Kapnographie",
+"K⁺ und Glukose aus der ersten Probe",
+"Echo nur in den Pausen",
+"Beobachtet? Zeit ohne Kreislauf?"
+],
+"pearl": "Unter Kompression laden. Jede Pause vor dem Schock senkt das Überleben.",
+"steps": [
+{
+"h": "Reanimation und Schock",
+"d": [
+"Defibrillation · 120-200 J biphasisch"
+],
+"n": "Geräteempfehlung; wenn unbekannt, Maximum. Sofort weiter reanimieren: 100-120/min, 5-6 cm tief, 30:2 bis zur Intubation."
+},
+{
+"h": "2 min Reanimation, Schock 2, i.v./i.o. Zugang",
+"d": [
+"Adrenalin · 1 mg i.v."
+],
+"n": "Nach Schock 2 (AHA) oder 3 (ERC). Alle 3-5 min. Mit 20 ml nachspülen."
+},
+{
+"h": "Nach Schock 3",
+"d": [
+"Amiodaron · 300 mg i.v. als Bolus",
+"oder Lidocain · 1-1,5 mg/kg i.v."
+],
+"n": "Zweite Dosis nach Schock 5: Amiodaron 150 mg oder Lidocain 0,5-0,75 mg/kg."
+},
+{
+"h": "Torsade",
+"d": [
+"Magnesiumsulfat · 2 g i.v. als Bolus"
+]
+},
+{
+"h": "Refraktär nach 3 Schocks",
+"d": [],
+"n": "Elektroden auf anterior-posterior umkleben. Doppelt sequenziellen Schock, ECPR erwägen."
+},
+{
+"h": "Reversible Ursachen",
+"d": [],
+"n": "Zuerst Koronarthrombose; dann Hypoxie, K⁺, Hypothermie, LAE, Toxine."
+}
+],
+"warn": [
+"Direkt nach dem Schock den Puls tasten",
+"Adrenalin vor dem ersten Schock bei VF",
+"Kompressionen zum Intubieren unterbrechen",
+"Hyperventilieren: mit Tubus 10 Atemzüge/min"
+],
+"call": [
+"Refraktäres VF → früh ECMO oder Herzkatheter",
+"ROSC mit ST-Hebung → Herzkatheter"
+],
+"out": [
+"Zeiten von Schocks und Medikamenten dokumentiert",
+"ETCO₂ ≥ 10 mmHg, ideal > 20",
+"Wechsel bei der Kompression alle 2 min",
+"ROSC-Protokoll bereit"
+],
+"kw": [
+"Kammerflimmern",
+"Defibrillation",
+"Reanimation",
+"Rea-Alarm",
+"ALS"
+],
+"ref": "AHA 2025, ERC 2025",
+"ecg": [
+[
+"VF",
+"vf"
+],
+[
+"Pulslose VT",
+"vt"
+]
+]
+},
+{
+"id": "035",
+"sp": "shock",
+"t": "Kreislaufstillstand: Asystolie oder PEA",
+"s": "Nicht schockbarer Rhythmus: Ursache finden",
+"sev": "max",
+"k": [
+[
+"1 mg",
+"Adrenalin so früh wie möglich"
+],
+[
+"4 H, 4 T",
+"Ursache finden"
+],
+[
+"< 10 mmHg",
+"ETCO₂ nach 20 min: schlechte Prognose"
+]
+],
+"ask": [
+"In zwei Ableitungen bestätigen, Verstärkung hoch, Kabel verbunden",
+"BGA: K⁺, Glukose, Hb, pH",
+"Echo in den Pausen: Tamponade, RV, Wandbewegung",
+"ETCO₂",
+"Anamnese: Dialyse, Trauma, Medikamente, Thrombose"
+],
+"pearl": "PEA mit schmalem QRS spricht für mechanische Ursache (Blutverlust, Tamponade, Pneumothorax, LAE); breiter QRS für K⁺ oder Toxine.",
+"steps": [
+{
+"h": "Reanimation",
+"d": [],
+"n": "100-120/min, 5-6 cm, 30:2 oder 10 Atemzüge/min nach Intubation. Rhythmus alle 2 min."
+},
+{
+"h": "Sofort Adrenalin",
+"d": [
+"Adrenalin · 1 mg i.v. oder i.o."
+],
+"n": "Alle 3-5 min. Mit 20 ml nachspülen."
+},
+{
+"h": "Hypovolämie, Hypoxie",
+"d": [
+"Balancierte Vollelektrolytlösung · 1000 ml schnell i.v., oder Blut",
+"Sauerstoff 100 %"
+]
+},
+{
+"h": "Hyperkaliämie",
+"d": [
+"Kalziumchlorid 10 % · 10 ml i.v. als Bolus",
+"oder Kalziumglukonat 10 % · 30 ml i.v. als Bolus",
+"Natriumbikarbonat · 50 mEq i.v."
+],
+"n": "Zwischen Kalzium und Bikarbonat spülen. Dann Normalinsulin 10 I.E. + Glukose 25 g i.v."
+},
+{
+"h": "Spannungspneumothorax, Tamponade",
+"d": [
+"Fingerthorakostomie",
+"Perikardpunktion"
+]
+},
+{
+"h": "Thrombose, Toxine",
+"d": [
+"LAE: Alteplase · 50 mg i.v. als Bolus"
+],
+"n": "Wiederholung nach 15 min möglich; Reanimation 60-90 min. Toxine: Antidot."
+}
+],
+"warn": [
+"Asystolie schocken",
+"Atropin: nicht mehr empfohlen",
+"Bikarbonat oder Kalzium als Routine ohne Grund",
+"Bei Hypothermie, Intoxikation oder LAE zu früh aufhören"
+],
+"call": [
+"Reversible Ursache, die du nicht behandeln kannst → sofort Spezialist oder ECMO",
+"Schwanger ≥ 20 Wochen → Uterus verlagern, Sectio bis 5 min"
+],
+"out": [
+"Jedes H und T laut geprüft",
+"Abbruch im Team gemeinsam entschieden",
+"Angehörige informiert",
+"Zeiten dokumentiert"
+],
+"kw": [
+"Asystolie",
+"PEA",
+"Reanimation",
+"reversible Ursachen",
+"Rea-Alarm"
+],
+"ref": "AHA 2025, ERC 2025"
+},
+{
+"id": "036",
+"sp": "shock",
+"t": "Nach Rückkehr des Kreislaufs (ROSC)",
+"s": "Der Puls ist zurück: die erste Stunde schützt das Gehirn",
+"sev": "max",
+"k": [
+[
+"MAP ≥ 65",
+"mmHg, RR syst. > 90"
+],
+[
+"32-37,5 °C",
+"und kein Fieber"
+],
+[
+"PaCO₂ 35-45",
+"mmHg"
+]
+],
+"ask": [
+"12-Kanal-EKG, ideal ≥ 8 min nach ROSC",
+"BGA, K⁺, Glukose, Laktat, Troponin",
+"Echo und Röntgen-Thorax",
+"CCT und CT Thorax bis Becken bei unklarer Ursache",
+"EEG bei Koma"
+],
+"pearl": "Keine Prognose aus den ersten Stunden: mindestens 72 h nach Normothermie abwarten, ohne Sedierung.",
+"steps": [
+{
+"h": "Atemweg und Beatmung",
+"d": [
+"Sauerstoff 100 %, dann SpO₂ 94-98 %"
+],
+"n": "AHA 2025 akzeptiert 90-98 %. Frequenz 10/min, nach PaCO₂ anpassen."
+},
+{
+"h": "Blutdruck",
+"d": [
+"Noradrenalin · 0,05-0,1 mcg/kg/min i.v.",
+"Balancierte Vollelektrolytlösung · 250-500 ml i.v."
+],
+"n": "Noradrenalin 8 mg in 250 ml Glukose 5 % (32 mcg/ml)."
+},
+{
+"h": "Koronare Ursache",
+"d": [],
+"n": "ST-Hebung → sofort Angiographie. Ohne ST-Hebung und stabil: kann warten."
+},
+{
+"h": "Komatös: Temperatur kontrollieren",
+"d": [
+"Ziel 32-37,5 °C"
+],
+"n": "Zielwert ≥ 36 h konstant halten. Keine schnellen Infusionen mit kaltem NaCl."
+},
+{
+"h": "Sedieren, auf Krampfanfälle achten",
+"d": [
+"Propofol · 5-50 mcg/kg/min i.v.",
+"Krampfanfall: Levetiracetam · 60 mg/kg i.v. über 15 min"
+],
+"n": "Levetiracetam max. 4500 mg, in 100 ml. Keine Prophylaxe."
+},
+{
+"h": "Rhythmogener Kreislaufstillstand",
+"d": [
+"Amiodaron · 1 mg/min i.v. für 6 h"
+],
+"n": "Nur bei erneuter VT/VF; dann 0,5 mg/min."
+}
+],
+"warn": [
+"Hyperventilation: zerebrale Ischämie",
+"FiO₂ stundenlang bei 100 % lassen",
+"Fieber nicht behandelt",
+"Therapieabbruch in den ersten Stunden"
+],
+"call": [
+"Alle → Intensivstation",
+"ST-Hebung, Schock oder erneute VT/VF → Herzkatheter"
+],
+"out": [
+"Glukose 70-180 mg/dL (4-10 mmol/L)",
+"Tubuslage und ETCO₂",
+"Temperatur kontinuierlich",
+"Oberkörper 30° hoch"
+],
+"kw": [
+"Postreanimationsphase",
+"Temperaturmanagement",
+"Koma",
+"Puls wieder da"
+],
+"ref": "AHA 2025, ERC/ESICM 2025"
+},
+{
+"id": "037",
+"sp": "shock",
+"t": "Anaphylaxie",
+"s": "Haut plus Atemweg, Atmung oder Kreislauf, oder Hypotonie",
+"sev": "max",
+"k": [
+[
+"0,5 mg i.m.",
+"Adrenalin, Oberschenkel außen"
+],
+[
+"5-15 min",
+"wiederholen, wenn kein Ansprechen"
+],
+[
+"Keine Hautzeichen",
+"bei bis zu 20 %"
+]
+],
+"ask": [
+"Klinische Diagnose: keine Tests nötig",
+"SpO₂, RR, EKG-Überwachung",
+"Auslöser: Nahrungsmittel, Medikament, Insektenstich, Latex",
+"Tryptase nach 1-2 h (bis 4 h), wenn verfügbar"
+],
+"pearl": "Menschen sterben an zu spätem Adrenalin, nicht an Adrenalin.",
+"steps": [
+{
+"h": "Zuerst Adrenalin",
+"d": [
+"Adrenalin · 0,5 mg i.m., Oberschenkel außen"
+],
+"n": "0,5 ml mit 1 mg/ml. Alle 5-15 min wiederholen."
+},
+{
+"h": "Lagern, Auslöser entfernen",
+"d": [
+"Sauerstoff · 10-15 L/min"
+],
+"n": "Flach mit erhöhten Beinen; bei Atemnot sitzend; Schwangere in Linksseitenlage."
+},
+{
+"h": "Hypoton",
+"d": [
+"NaCl 0,9 % · 1000 ml schnell i.v."
+],
+"n": "Nach Ansprechen wiederholen."
+},
+{
+"h": "Bronchospasmus oder Stridor",
+"d": [
+"Salbutamol vernebelt · 2,5-5 mg",
+"Stridor: Adrenalin vernebelt · 5 mg"
+],
+"n": "Zusätzlich zu Adrenalin i.m."
+},
+{
+"h": "Kein Ansprechen nach 2 i.m. Dosen",
+"d": [
+"Adrenalin · 0,05-0,1 mcg/kg/min i.v."
+],
+"n": "4 mg in 250 ml Glukose 5 % (16 mcg/ml): 70 kg = 13-26 ml/h. Titrieren. Unter Betablocker: Glukagon 1-2 mg i.v. über 5 min, dann 5-15 mcg/min."
+},
+{
+"h": "Erst danach",
+"d": [
+"Cetirizin · 10 mg p.o.",
+"Hydrocortison · 200 mg i.v."
+],
+"n": "Optional. Sie behandeln den Schock nicht."
+}
+],
+"warn": [
+"Antihistaminikum oder Steroid statt Adrenalin",
+"i.v. Bolus von 1 mg Adrenalin bei vorhandenem Puls",
+"Patienten abrupt aufsetzen oder aufstellen: Kreislaufstillstand",
+"Injektion s.c. oder in den Deltamuskel: langsame Resorption"
+],
+"call": [
+"> 2 Dosen Adrenalin, Stridor oder anhaltende Hypotonie → Intensivstation, Infusion, Atemweg"
+],
+"out": [
+"Überwacht ≥ 6 h, ≥ 12 h bei schwerem Verlauf oder > 2 Dosen",
+"Adrenalin-Autoinjektoren verordnet",
+"Auslöser dokumentiert",
+"Überweisung Allergologie"
+],
+"kw": [
+"allergische Reaktion",
+"Urtikaria",
+"Angioödem",
+"Bienenstich",
+"Hypotonie"
+],
+"ref": "WAO 2020, Resuscitation Council UK 2021, ERC 2025"
+},
+{
+"id": "038",
+"sp": "shock",
+"t": "Schock unklarer Ursache",
+"s": "Hypotonie oder Minderperfusion, Ursache unbekannt",
+"sev": "max",
+"k": [
+[
+"MAP ≥ 65",
+"mmHg, erstes Ziel"
+],
+[
+"Laktat > 2",
+"mmol/L, oder kalte Haut"
+],
+[
+"4 Typen",
+"leer, Pumpe, Block, Leck"
+]
+],
+"ask": [
+"Sono: Herz, VCI, Lunge, Abdomen, Aorta",
+"12-Kanal-EKG",
+"BGA, Laktat, K⁺, Glukose, Blutbild, Kreatinin, Troponin, Gerinnung",
+"Schwangerschaftstest, Kreuzprobe, Kulturen"
+],
+"pearl": "Ein Schockindex (HF ÷ RR syst.) ≥ 0,9 erkennt den Schock, wenn der RR noch normal aussieht.",
+"steps": [
+{
+"h": "Sauerstoff, 2 großlumige Zugänge, Monitor",
+"d": [
+"Balancierte Vollelektrolytlösung · 250-500 ml i.v. über 10-15 min"
+],
+"n": "Nach jedem Bolus reevaluieren. Nicht bei feuchter Lunge."
+},
+{
+"h": "MAP < 65: nicht warten",
+"d": [
+"Noradrenalin · 0,05-0,1 mcg/kg/min i.v."
+],
+"n": "8 mg in 250 ml Glukose 5 % (32 mcg/ml). Zum Start reicht eine gute periphere Vene."
+},
+{
+"h": "Leeres Herz, kollabierte VCI",
+"d": [],
+"n": "Blutverlust oder Dehydratation: Blut oder Volumen; EUG, Aneurysma, GI-Blutung suchen."
+},
+{
+"h": "Schlechte Kontraktilität, B-Linien",
+"d": [
+"Dobutamin · 2,5-5 mcg/kg/min i.v."
+],
+"n": "Kardiogen: EKG, Herzkatheter."
+},
+{
+"h": "Volle VCI, freie Lunge",
+"d": [],
+"n": "Obstruktiv: Spannungspneumothorax → dekomprimieren; Tamponade → drainieren; LAE → lysieren."
+},
+{
+"h": "Warm, hyperdynam",
+"d": [
+"Adrenalin · 0,5 mg i.m. bei Anaphylaxie",
+"Piperacillin/Tazobactam · 4,5 g i.v. bei Sepsis"
+],
+"n": "Auch Addison-Krise: Hydrocortison 100 mg i.v."
+}
+],
+"warn": [
+"Literweise Volumen, bevor das Herz geschallt ist",
+"Instabilen Patienten ohne Plan ins CT schicken",
+"Schwangerschaft, GI-Blutung und Addison-Krise vergessen",
+"Normaler RR bei Hypertonikern oder unter Betablocker"
+],
+"call": [
+"Vasopressor nötig oder Laktat ≥ 4 → Intensivstation",
+"Blutung, Tamponade oder STEMI → OP oder Herzkatheter"
+],
+"out": [
+"Schockform notiert",
+"Laktat nach 2 h",
+"Urin ≥ 0,5 ml/kg/h",
+"Rekapillarisierungszeit ≤ 3 s"
+],
+"kw": [
+"Hypotonie",
+"RUSH-Protokoll",
+"Laktat",
+"Minderperfusion",
+"kalte Extremitäten"
+],
+"ref": "ESICM 2025 Shock and Hemodynamic Monitoring, SSC 2026"
+},
+{
+"id": "039",
+"sp": "shock",
+"t": "Septischer Schock: Vasopressoren",
+"s": "Sepsis mit MAP < 65 trotz initialem Volumen",
+"sev": "max",
+"k": [
+[
+"MAP 65",
+"60-65 bei Alter ≥ 65"
+],
+[
+"30 ml/kg",
+"Kristalloid in den ersten 3 h"
+],
+[
+"0,03 I.E./min",
+"Vasopressin, feste Dosis"
+]
+],
+"ask": [
+"Laktat jetzt und nach 2 h",
+"Blutkulturen vor dem Antibiotikum, wenn ohne Verzögerung",
+"Kreatinin, Bilirubin, Thrombozyten, Gerinnung",
+"Echo: LV-Funktion, VCI",
+"Bildgebung des Fokus"
+],
+"pearl": "Noradrenalin jetzt peripher starten: auf den ZVK zu warten kostet Organe.",
+"steps": [
+{
+"h": "Antibiotikum innerhalb von 1 h, Volumen läuft",
+"d": [
+"Balancierte Vollelektrolytlösung · 30 ml/kg i.v."
+],
+"n": "In Boli zu 500 ml, jedes Mal reevaluieren."
+},
+{
+"h": "Erste Wahl",
+"d": [
+"Noradrenalin · 0,05-0,1 mcg/kg/min i.v."
+],
+"n": "8 mg in 250 ml Glukose 5 % (32 mcg/ml): 70 kg = 7-13 ml/h. Alle 2-5 min steigern."
+},
+{
+"h": "Noradrenalin ≥ 0,25 mcg/kg/min: dazugeben",
+"d": [
+"Vasopressin · 0,03 I.E./min i.v."
+],
+"n": "20 I.E. in 100 ml NaCl 0,9 % (0,2 I.E./ml): 9 ml/h. Nicht titrieren."
+},
+{
+"h": "Gleiche Schwelle seit ≥ 4 h: Steroid",
+"d": [
+"Hydrocortison · 50 mg i.v. alle 6 h"
+]
+},
+{
+"h": "Weiter MAP < 65",
+"d": [
+"Adrenalin · 0,05-0,5 mcg/kg/min i.v."
+],
+"n": "4 mg in 250 ml Glukose 5 % (16 mcg/ml): 70 kg ab 13 ml/h. Erhöht das Laktat."
+},
+{
+"h": "Schlechte LV-Funktion, kalte Haut",
+"d": [
+"Dobutamin · 2,5-10 mcg/kg/min i.v."
+],
+"n": "250 mg in 250 ml Glukose 5 % (1 mg/ml). Oder Adrenalin allein."
+}
+],
+"warn": [
+"Dopamin: mehr Arrhythmien",
+"Volumen weitergeben, ohne das Ansprechen zu prüfen",
+"Vasopressoren ohne Fokussanierung",
+"Peripherer Zugang an der Hand: Paravasat"
+],
+"call": [
+"Alle → Intensivstation",
+"Abszess, Obstruktion oder Nekrose → Fokussanierung so früh wie möglich"
+],
+"out": [
+"i.v. Einstichstelle stündlich geprüft",
+"Rekapillarisierungszeit ≤ 3 s",
+"Urin ≥ 0,5 ml/kg/h",
+"Arterielle Kanüle und ZVK, sobald möglich"
+],
+"kw": [
+"Sepsis",
+"Noradrenalin",
+"Vasopressin",
+"Hypotonie",
+"Laktat"
+],
+"ref": "SSC 2026, SSC 2021"
+},
+{
+"id": "040",
+"sp": "shock",
+"t": "Kardiogener Schock",
+"s": "RR syst. < 90 mit Pumpversagen und Minderperfusion",
+"sev": "max",
+"k": [
+[
+"RR syst. < 90",
+"für 30 min, oder Vasopressor"
+],
+[
+"Herzkatheter",
+"bei Infarkt sofort"
+],
+[
+"MAP ≥ 65",
+"mmHg als Ziel"
+]
+],
+"ask": [
+"12-Kanal-EKG: STEMI?",
+"Echo: LV, RV, Klappen, Tamponade, Septumruptur",
+"Laktat, BGA, Troponin, Kreatinin, K⁺",
+"Röntgen-Thorax oder Lungensonographie"
+],
+"pearl": "Kalt und feucht ist typisch, aber jeder Dritte hat eine freie Lunge: auf Haut und Laktat achten.",
+"steps": [
+{
+"h": "Infarkt: reperfundieren",
+"d": [
+"ASS · 162-325 mg gekaut",
+"Heparin · 70-100 I.E./kg i.v."
+],
+"n": "Notfall-PCI des Infarktgefäßes, egal wie spät."
+},
+{
+"h": "Keine Stauung",
+"d": [
+"NaCl 0,9 % · 250 ml i.v. über 10-15 min"
+],
+"n": "Nur einmal, dann reevaluieren."
+},
+{
+"h": "MAP < 65",
+"d": [
+"Noradrenalin · 0,05-0,1 mcg/kg/min i.v."
+],
+"n": "8 mg in 250 ml Glukose 5 % (32 mcg/ml)."
+},
+{
+"h": "Low Output hält an",
+"d": [
+"Dobutamin · 2,5 mcg/kg/min i.v.",
+"oder Milrinon · 0,125-0,5 mcg/kg/min i.v."
+],
+"n": "Dobutamin 250 mg in 250 ml (1 mg/ml), bis 20. Milrinon 20 mg in 100 ml (0,2 mg/ml), kein Bolus; bei Niereninsuffizienz reduzieren."
+},
+{
+"h": "Gestaut, sobald perfundiert",
+"d": [
+"Furosemid · 40-80 mg i.v."
+],
+"n": "NIV, wenn wach; intubieren, wenn erschöpft."
+},
+{
+"h": "Rhythmus",
+"d": [
+"Synchronisierte Kardioversion oder Pacing"
+],
+"n": "Wenn schnelles VHF, VT oder Block den Schock verursacht."
+}
+],
+"warn": [
+"Betablocker oder Kalziumantagonisten im Schock",
+"Dobutamin allein bei RR syst. < 80",
+"Tamponade, akutes Klappenversagen oder Septumruptur übersehen",
+"Einleitung mit voller Propofoldosis"
+],
+"call": [
+"Alle → Intensivstation, Herzkatheter, Schockteam",
+"Steigendes Laktat oder zweites Medikament nötig → früh Zentrum für mechanische Kreislaufunterstützung"
+],
+"out": [
+"Laktat alle 2 h",
+"Urin stündlich",
+"Echo wiederholt",
+"Perfusion der Extremitäten"
+],
+"kw": [
+"Pumpversagen",
+"Infarkt",
+"Low Output",
+"kalt und feucht",
+"Inotropika"
+],
+"ref": "ACC/AHA 2025 ACS, ESC 2021 Heart Failure"
+},
+{
+"id": "041",
+"sp": "shock",
+"t": "Hämorrhagischer Schock und Massivtransfusion",
+"s": "Blutung mit Hypotonie oder Schockindex ≥ 1",
+"sev": "max",
+"k": [
+[
+"1:1:1",
+"Plasma, Thrombozyten, EK"
+],
+[
+"< 3 h",
+"Tranexamsäure ab Verletzung"
+],
+[
+"RR syst. 80-90",
+"bis zur Blutstillung, wenn kein SHT"
+]
+],
+"ask": [
+"Kreuzprobe, Blutbild, INR, Fibrinogen, TEG oder ROTEM",
+"BGA, Laktat, ionisiertes Kalzium, K⁺",
+"FAST, Röntgen Thorax und Becken",
+"Schwangerschaftstest",
+"Antikoagulans oder Plättchenhemmer?"
+],
+"pearl": "Der erste Hb kann normal sein: Laktat und Schockindex vertrauen.",
+"steps": [
+{
+"h": "Blutung stoppen",
+"d": [
+"Direkter Druck, Tourniquet, Beckengurt"
+],
+"n": "Dann OP, Endoskopie oder Embolisation."
+},
+{
+"h": "Massivtransfusion aktivieren",
+"d": [
+"EK Blutgruppe O · 2-4 Konserven i.v.",
+"Plasma und Thrombozyten · 1:1:1"
+],
+"n": "O-negativ bei Frauen im gebärfähigen Alter. Blutwärmer nutzen. Minimal Kristalloide."
+},
+{
+"h": "Trauma oder postpartal < 3 h",
+"d": [
+"Tranexamsäure · 1 g i.v. über 10 min"
+],
+"n": "In 100 ml NaCl. Trauma: dann 1 g über 8 h. Nicht bei GI-Blutung."
+},
+{
+"h": "Kalzium alle 4 Konserven",
+"d": [
+"Kalziumglukonat 10 % · 30 ml i.v.",
+"oder Kalziumchlorid 10 % · 10 ml i.v."
+],
+"n": "Über 5-10 min. Ionisiertes Ca²⁺ ≥ 1,1 mmol/L."
+},
+{
+"h": "Fibrinogen < 150 mg/dL (1,5 g/L)",
+"d": [
+"Fibrinogenkonzentrat · 3-4 g i.v.",
+"oder Kryopräzipitat · 10 Einheiten i.v."
+],
+"n": "Postpartal: < 200 mg/dL."
+},
+{
+"h": "Unter Antikoagulation",
+"d": [
+"Warfarin: PPSB (4F) · 25-50 I.E./kg + Vitamin K · 10 mg i.v."
+],
+"n": "Kein PPSB: Plasma 15 ml/kg. DOAK: Antidot oder PPSB 50 I.E./kg."
+}
+],
+"warn": [
+"Literweise NaCl: Verdünnung, Azidose, Hypothermie",
+"Permissive Hypotonie bei SHT: RR syst. ≥ 110 halten",
+"CT bei instabilem Patienten",
+"Kalzium vergessen"
+],
+"call": [
+"Bei Aktivierung → Chirurgie, Blutbank, Intensivstation, interventionelle Radiologie"
+],
+"out": [
+"Temperatur > 36 °C",
+"Hb 7-9 g/dL, Thrombozyten > 50.000",
+"Ca²⁺ und K⁺ alle 30-60 min",
+"Laktat fällt"
+],
+"kw": [
+"Blutung",
+"Trauma",
+"Bluttransfusion",
+"Tranexamsäure",
+"Schockindex"
+],
+"ref": "European Trauma Bleeding Guideline 2023, ATLS 10th edition, WHO 2017 PPH"
+},
+{
+"id": "042",
+"sp": "shock",
+"t": "Hypovolämischer Schock, nicht hämorrhagisch",
+"s": "Erbrechen, Diarrhö, Verbrennungen, Polyurie, dritter Raum",
+"sev": "high",
+"k": [
+[
+"500-1000 ml",
+"erster Bolus"
+],
+[
+"≥ 0,5 ml/kg/h",
+"Urinziel"
+],
+[
+"100 ml/kg",
+"schwere Dehydratation, erste 3 h"
+]
+],
+"ask": [
+"Elektrolyte, Kreatinin, Harnstoff, Glukose, Ketone",
+"BGA, Laktat",
+"Blutbild: hoher Hämatokrit",
+"EKG: K⁺-Veränderungen",
+"Sono: kollabierte VCI, keine freie Flüssigkeit"
+],
+"pearl": "Scheinbare Dehydratation mit Bauchschmerz kann Pankreatitis, Ileus oder Ketoazidose sein: Ursache finden.",
+"steps": [
+{
+"h": "Zwei großlumige Zugänge",
+"d": [
+"Balancierte Vollelektrolytlösung · 500-1000 ml i.v. über 15-30 min"
+],
+"n": "Wiederholen, bis Puls, RR und Rekapillarisierung sich erholen. Ältere, Herz- oder Niereninsuffizienz: jeweils 250 ml."
+},
+{
+"h": "Choleraartige Diarrhö mit Schock",
+"d": [
+"Ringer-Laktat · 30 ml/kg i.v. über 30 min",
+"dann 70 ml/kg über 2,5 h"
+],
+"n": "Orale Rehydratation beginnen, sobald der Patient trinkt."
+},
+{
+"h": "Kalium, sobald Diurese da ist",
+"d": [
+"Kaliumchlorid · 10 mEq/h i.v."
+],
+"n": "20 mEq in 500 ml. Nie als Bolus."
+},
+{
+"h": "Verluste stoppen",
+"d": [
+"Ondansetron · 4 mg i.v. über 2-5 min"
+],
+"n": "QTc prüfen. Insulin bei Ketoazidose."
+},
+{
+"h": "MAP < 65 trotz 30 ml/kg",
+"d": [
+"Noradrenalin · 0,05-0,1 mcg/kg/min i.v."
+],
+"n": "8 mg in 250 ml Glukose 5 %. Neu denken: Sepsis, Blutung, Addison-Krise (Hydrocortison 100 mg i.v.)."
+}
+],
+"warn": [
+"Glukose 5 % zur Volumentherapie: bleibt nicht intravasal",
+"Na⁺ schneller als 8-10 mEq/L pro 24 h korrigieren",
+"Kalium vor Diurese oder K⁺-Befund",
+"Bei Älteren mit Bauchschmerz Gastroenteritis annehmen"
+],
+"call": [
+"Schock nach 30 ml/kg, K⁺ < 2,5 oder > 6 mEq/L oder Anurie → Intensivstation"
+],
+"out": [
+"RR im Stehen normal",
+"Urin vorhanden",
+"Elektrolyte nach 4-6 h wiederholt",
+"Verträgt orale Flüssigkeit"
+],
+"kw": [
+"Dehydratation",
+"Durchfall",
+"Erbrechen",
+"trockene Schleimhäute",
+"Cholera"
+],
+"ref": "WHO Treatment of Diarrhoea 2005, ESICM 2025 Shock"
+},
+{
+"id": "043",
+"sp": "shock",
+"t": "Rapid Sequence Induction (RSI)",
+"s": "Notfallatemweg bei vollem Magen",
+"sev": "max",
+"k": [
+[
+"3-5 min",
+"Präoxygenierung"
+],
+[
+"1,2 mg/kg",
+"Rocuronium"
+],
+[
+"2 Versuche",
+"dann supraglottisch oder Hals"
+]
+],
+"ask": [
+"Schwieriger Atemweg? LEMON, Hals markiert",
+"RR: vor der Einleitung stabilisieren",
+"K⁺, Dialyse, Verbrennung, Lähmung: kein Succinylcholin",
+"Absaugung, Bougie, zwei Laryngoskope, Kapnograph"
+],
+"pearl": "Vasopressor bereit vor dem Hypnotikum. Schock: halbes Hypnotikum, volles Relaxans.",
+"steps": [
+{
+"h": "Präoxygenieren, Oberkörper 20-30° hoch",
+"d": [
+"Reservoirmaske mit maximalem Flow + Nasenbrille 15 L/min"
+],
+"n": "SpO₂ < 93 %: NIV oder Beutel mit PEEP."
+},
+{
+"h": "RR niedrig oder grenzwertig",
+"d": [
+"Noradrenalin · 0,05-0,1 mcg/kg/min i.v.",
+"oder Phenylephrin · 100 mcg i.v."
+],
+"n": "Phenylephrin 100 mcg/ml, alle 2-5 min."
+},
+{
+"h": "Hypnotikum: eines wählen",
+"d": [
+"Ketamin · 1-2 mg/kg i.v.",
+"oder Etomidat · 0,3 mg/kg i.v.",
+"oder Propofol · 1,5-2 mg/kg i.v."
+],
+"n": "Schock: Ketamin 0,5-1 oder Etomidat 0,15 mg/kg; kein Propofol."
+},
+{
+"h": "Direkt danach: Relaxans",
+"d": [
+"Rocuronium · 1,2 mg/kg i.v.",
+"oder Succinylcholin · 1-1,5 mg/kg i.v."
+],
+"n": "60 s warten. Schock: Rocuronium 1,2-1,6 mg/kg."
+},
+{
+"h": "Intubieren, bestätigen",
+"d": [],
+"n": "Kapnographiekurve. Tiefe 21 cm Frauen, 23 cm Männer."
+},
+{
+"h": "Misslingt",
+"d": [
+"Supraglottischer Atemweg, dann Skalpell-Koniotomie"
+],
+"n": "Wenn die Oxygenierung nicht zu halten ist."
+}
+],
+"warn": [
+"Succinylcholin bei Hyperkaliämie, Myopathie, maligner Hyperthermie oder Verbrennung, Crush oder Denervierung > 24-72 h",
+"Keine Kurve = nicht in der Trachea",
+"Dritter und vierter Versuch durch dieselbe Person",
+"Wach, aber relaxiert: Rocuronium wirkt länger als Ketamin"
+],
+"call": [
+"Schwieriger Atemweg erwartet → Anästhesie vor dem ersten Medikament",
+"Oxygenierung unmöglich → Koniotomie, nicht warten"
+],
+"out": [
+"Kapnographiekurve",
+"RR alle 2 min",
+"Sedierung innerhalb von 10 min begonnen",
+"Röntgen: Tubus und Lunge"
+],
+"kw": [
+"RSI",
+"Atemweg",
+"Intubation",
+"Ketamin",
+"Rocuronium"
+],
+"ref": "SCCM 2023 RSI, DAS 2015"
+},
+{
+"id": "044",
+"sp": "shock",
+"t": "Sedierung und Einstellungen nach Intubation",
+"s": "Der Tubus liegt: die nächsten 30 Minuten",
+"sev": "high",
+"k": [
+[
+"6-8 ml/kg",
+"ideales Körpergewicht"
+],
+[
+"≤ 30 cmH₂O",
+"Plateaudruck"
+],
+[
+"Erst Schmerz",
+"dann Sedierung"
+]
+],
+"ask": [
+"Kapnographiekurve, kontinuierlich",
+"BGA 20-30 min später",
+"Röntgen-Thorax: Spitze 3-5 cm über der Carina",
+"Plateaudruck, Auto-PEEP",
+"Cuff 20-30 cmH₂O"
+],
+"pearl": "Ideales Gewicht (kg) = 50 (Männer) oder 45,5 (Frauen) + 0,91 × (Größe in cm - 152,4).",
+"steps": [
+{
+"h": "Zuerst Analgesie",
+"d": [
+"Fentanyl · 50-100 mcg i.v., dann 25-200 mcg/h"
+],
+"n": "1000 mcg in 100 ml NaCl 0,9 % (10 mcg/ml): 2,5-20 ml/h."
+},
+{
+"h": "Sedierung, RR stabil",
+"d": [
+"Propofol · 5-50 mcg/kg/min i.v."
+],
+"n": "10 mg/ml, gebrauchsfertig. 0,3-3 mg/kg/h."
+},
+{
+"h": "Hypotonie",
+"d": [
+"Ketamin · 0,5-1 mg/kg/h i.v.",
+"oder Midazolam · 1-2 mg i.v., dann 0,02-0,1 mg/kg/h"
+],
+"n": "Ketamin 500 mg in 250 ml (2 mg/ml). Midazolam 50 mg in 50 ml (1 mg/ml)."
+},
+{
+"h": "Standardeinstellung",
+"d": [],
+"n": "VT 6-8 ml/kg, Frequenz 14-18, PEEP 5, FiO₂ 1,0, dann senken auf SpO₂ 92-96 %."
+},
+{
+"h": "Asthma oder COPD",
+"d": [],
+"n": "Frequenz 6-10, lange Exspiration, PEEP 0-5."
+},
+{
+"h": "Metabolische Azidose",
+"d": [],
+"n": "Frequenz 24-30: an die vorherige Ventilation angleichen. ARDS: VT 6 ml/kg, höherer PEEP."
+}
+],
+"warn": [
+"Relaxiert ohne Sedierung",
+"Tidalvolumen nach Istgewicht bei Adipositas",
+"Normale Frequenz bei schwerer Azidose: Kreislaufstillstand",
+"Plötzlicher Sättigungsabfall: DOPE = Dislokation, Obstruktion, Pneumothorax, Equipment"
+],
+"call": [
+"Alle → Intensivstation",
+"Plateau > 30 oder PaO₂/FiO₂ < 150 → Intensivmedizin, Bauchlage"
+],
+"out": [
+"RASS-Ziel notiert",
+"Oberkörper 30° hoch, Magensonde",
+"Tubustiefe dokumentiert",
+"BGA wiederholt"
+],
+"kw": [
+"maschinelle Beatmung",
+"Beatmungsgerät",
+"Sedierung",
+"Propofol",
+"Fentanyl"
+],
+"ref": "SCCM PADIS 2018, ATS/ESICM/SCCM 2017 ARDS"
+},
+{
+"id": "045",
+"sp": "shock",
+"t": "Analgosedierung für Eingriffe",
+"s": "Schmerzhafter Eingriff in der Notaufnahme bei Spontanatmung",
+"sev": "mod",
+"k": [
+[
+"2 Personen",
+"Durchführende + Sedierungsüberwachung"
+],
+[
+"Kapnographie",
+"erkennt Apnoe zuerst"
+],
+[
+"Halbe Dosis",
+"bei älteren oder gebrechlichen Patienten"
+]
+],
+"ask": [
+"Atemweg, Allergien, letzte Mahlzeit, frühere Narkosen",
+"ASA-Klasse, Herz- und Lungenerkrankung, Schlafapnoe",
+"Einwilligung",
+"Beatmungsbeutel, Absaugung, Antagonisten bereit"
+],
+"pearl": "Dringende Eingriffe nicht wegen Nüchternheit verzögern: Aspirationsrisiko abwägen.",
+"steps": [
+{
+"h": "Vorbereiten",
+"d": [
+"Sauerstoff · 2-4 L/min über Nasenbrille"
+],
+"n": "EKG, SpO₂, ETCO₂, RR alle 5 min."
+},
+{
+"h": "Schmerzhaft: Fraktur, Luxation",
+"d": [
+"Ketamin · 1 mg/kg i.v. über 1-2 min"
+],
+"n": "0,5 mg/kg nach 5-10 min wiederholen. i.m.: 4 mg/kg. Erbrechen: Ondansetron 4 mg i.v."
+},
+{
+"h": "Kurz, Muskelrelaxation",
+"d": [
+"Fentanyl · 0,5-1 mcg/kg langsam i.v.",
+"dann Propofol · 0,5-1 mg/kg i.v."
+],
+"n": "Propofol 0,5 mg/kg alle 3 min nach Bedarf."
+},
+{
+"h": "Kardioversion",
+"d": [
+"Etomidat · 0,1-0,15 mg/kg i.v.",
+"oder Midazolam · 1-2 mg i.v."
+],
+"n": "Midazolam: alle 2-3 min, übliches Maximum 5 mg; volle Wirkung erst nach 3-5 min."
+},
+{
+"h": "Apnoe",
+"d": [
+"Naloxon · 0,1 mg i.v. alle 2-3 min",
+"Flumazenil · 0,2 mg i.v. über 15 s"
+],
+"n": "Zuerst Esmarch-Handgriff, Stimulation, Beatmungsbeutel. Flumazenil alle 1 min, max. 1 mg; nicht bei chronischer Benzodiazepineinnahme."
+}
+],
+"warn": [
+"Der Durchführende überwacht auch die Sedierung",
+"Nachdosieren, bevor die erste Dosis voll wirkt",
+"Propofol bei Hypotonie",
+"Weggehen, sobald der Schmerz aufhört: die Apnoe kommt nach dem Eingriff"
+],
+"call": [
+"ASA ≥ III, schwieriger Atemweg oder schwere Schlafapnoe → Anästhesie",
+"Laryngospasmus trotz CPAP und Esmarch-Handgriff → sofort Hilfe für den Atemweg"
+],
+"out": [
+"Wach, Sprache und Vitalzeichen wie zuvor",
+"SpO₂ bei Raumluft wie zuvor",
+"Geht sicher, in Begleitung",
+"Kein Autofahren für 24 h"
+],
+"kw": [
+"Analgosedierung",
+"Reposition",
+"Kardioversion",
+"Ketamin",
+"Propofol"
+],
+"ref": "ACEP 2018 Unscheduled Procedural Sedation, ASA 2018"
+},
+{
+"id": "046",
+"sp": "shock",
+"t": "Angioödem ohne Urtikaria",
+"s": "Schwellung von Lippen, Zunge oder Larynx, kein Juckreiz, keine Quaddeln",
+"sev": "max",
+"k": [
+[
+"Keine Quaddeln",
+"an Bradykinin denken"
+],
+[
+"ACE-Hemmer",
+"häufigster medikamentöser Auslöser"
+],
+[
+"30 mg s.c.",
+"Icatibant bei hereditärer Attacke"
+]
+],
+"ask": [
+"ACE-Hemmer, Sacubitril, Gliptin, Alteplase?",
+"Familienanamnese, frühere Attacken, Bauchschmerz",
+"Stimme, Speichelfluss, Stridor, Zunge: flexible Laryngoskopie",
+"C4 (bei hereditärer Form niedrig); Tryptase im Zweifel"
+],
+"pearl": "Kein Ansprechen auf Adrenalin, Antihistaminikum und Steroid ist selbst ein Hinweis auf Bradykinin.",
+"steps": [
+{
+"h": "Zuerst der Atemweg",
+"d": [],
+"n": "Stimmveränderung, Speichelfluss oder Stridor: fiberoptische Wachintubation, Hals für die Koniotomie vorbereitet."
+},
+{
+"h": "Anaphylaxie nicht ausgeschlossen",
+"d": [
+"Adrenalin · 0,5 mg i.m. Oberschenkel"
+],
+"n": "0,5 ml mit 1 mg/ml. Im Zweifel nie vorenthalten."
+},
+{
+"h": "Hereditär: eines wählen",
+"d": [
+"C1-Inhibitor-Konzentrat · 20 I.E./kg langsam i.v.",
+"oder Icatibant · 30 mg s.c. Bauch"
+],
+"n": "Icatibant: alle 6 h wiederholen, max. 3 Dosen/24 h. Schwangerschaft: C1-Inhibitor."
+},
+{
+"h": "Keines verfügbar",
+"d": [
+"FFP · 2 Einheiten i.v."
+],
+"n": "Etwa 10-15 ml/kg. Kann die Schwellung selten verstärken: Atemweg bereit."
+},
+{
+"h": "ACE-Hemmer",
+"d": [
+"Lebenslang absetzen"
+],
+"n": "Supportiv. Icatibant ohne konsistenten Nutzen. Schwache Evidenz: Tranexamsäure 1 g i.v. über 10 min."
+}
+],
+"warn": [
+"Antihistaminika und Steroiden vertrauen: sie wirken hier nicht",
+"Mit Zungen- oder Larynxschwellung nach Hause schicken",
+"Auf anderen ACE-Hemmer oder Sacubitril/Valsartan wechseln",
+"Wiederholte blinde Intubationsversuche"
+],
+"call": [
+"Zunge, Mundboden oder Larynx → Anästhesie, HNO, Intensivstation",
+"Hereditär → Allergologie oder Immunologie"
+],
+"out": [
+"Beobachten bis zur klaren Rückbildung, ≥ 6-12 h",
+"ACE-Hemmer als Allergie dokumentiert",
+"C4 abgenommen",
+"Laryngoskopie bei Stimmveränderung wiederholt"
+],
+"kw": [
+"Zungenschwellung",
+"Lippenschwellung",
+"Bradykinin",
+"hereditäres Angioödem",
+"Enalapril"
+],
+"ref": "WAO/EAACI 2021 Hereditary Angioedema"
+}
+]

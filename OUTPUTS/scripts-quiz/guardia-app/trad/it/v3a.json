@@ -1,0 +1,2123 @@
+[
+{
+"id": "101",
+"sp": "neuro",
+"t": "Ictus ischemico: trombolisi",
+"s": "Deficit invalidante, visto bene l'ultima volta da meno di 4,5 h",
+"sev": "max",
+"k": [
+[
+"4,5 h",
+"da quando visto bene l'ultima volta"
+],
+[
+"≤ 25 min",
+"dall'arrivo alla TC cranio"
+],
+[
+"≤ 60 min",
+"dall'arrivo al farmaco, idealmente ≤ 30"
+]
+],
+"ask": [
+"Ora esatta in cui è stato visto bene l'ultima volta, NIHSS",
+"Prima la glicemia: sotto 60 mg/dL (3,3 mmol/L), correggere e rivisitare",
+"TC, poi angio-TC senza ritardi",
+"INR e piastrine solo se in anticoagulante o sospetto disturbo"
+],
+"pearl": "Contare da quando visto bene l'ultima volta, non da quando trovato.",
+"steps": [
+{
+"h": "PA sopra 185/110? Prima abbassarla",
+"d": [
+"Labetalolo · 10-20 mg EV",
+"Nicardipina · 5 mg/h EV",
+"Urapidil · 12,5-25 mg EV"
+],
+"n": "Sceglierne uno. Labetalolo in 1-2 min. Nicardipina: aumentare di 2,5 mg/h ogni 5-15 min, max 15 mg/h."
+},
+{
+"h": "TC senza sangue: trombolisi (sceglierne uno)",
+"d": [
+"Tenecteplase · 0,25 mg/kg EV, max 25 mg",
+"Alteplase · 0,9 mg/kg EV, max 90 mg"
+],
+"n": "Tenecteplase: bolo unico in 5 s. Alteplase: 10% in 1 min, il resto in 60 min."
+},
+{
+"h": "Occlusione di grosso vaso?",
+"d": [],
+"n": "Anche trombectomia, senza aspettare il trombolitico."
+},
+{
+"h": "Prime 24 h",
+"d": [],
+"n": "PA sotto 180/105. Controllare ogni 15 min per 2 h, ogni 30 min per 6 h, poi ogni ora."
+},
+{
+"h": "Cefalea, vomito o peggioramento dopo il trombolitico?",
+"d": [
+"Crioprecipitato · 10 unità EV",
+"Acido tranexamico · 1 g EV"
+],
+"n": "Fermare l'alteplase, TC urgente. Se sangue: crioprecipitato in 10-30 min, acido tranexamico in 10 min."
+}
+],
+"warn": [
+"Dose cardiaca di tenecteplase (0,5 mg/kg)",
+"Antitrombotici nelle 24 h dopo il trombolitico",
+"INR sopra 1,7, piastrine sotto 100.000/mm³, DOAC nelle ultime 48 h: niente trombolitico senza specialista",
+"Niente trombolitico: ipodensità estesa, endocardite, dissezione aortica, tumore cerebrale, trauma cranico o neurochirurgia negli ultimi 14 giorni"
+],
+"call": [
+"Occlusione di grosso vaso → centro per trombectomia subito",
+"Esordio ignoto o 4,5-24 h con tessuto salvabile → stroke team"
+],
+"out": [
+"Dose e peso con doppio controllo",
+"Test di deglutizione prima di assumere per bocca",
+"TC a 24 h prima degli antitrombotici"
+],
+"kw": [
+"ictus",
+"bocca storta",
+"afasia",
+"emiparesi",
+"trombolisi",
+"tenecteplase",
+"alteplase"
+],
+"ref": "AHA/ASA acute ischemic stroke 2026"
+},
+{
+"id": "102",
+"sp": "neuro",
+"t": "Ictus ischemico fuori finestra",
+"s": "Trombolisi non possibile, o deficit non invalidante",
+"sev": "high",
+"k": [
+[
+"≤ 24 h",
+"trombectomia ancora possibile"
+],
+[
+"220/120",
+"trattare la PA solo sopra questo valore"
+],
+[
+"24-48 h",
+"finestra per iniziare l'aspirina"
+]
+],
+"ask": [
+"TC e angio-TC: occlusione?",
+"Glicemia al letto",
+"ECG e troponina: fibrillazione atriale"
+],
+"pearl": "Fuori dalla finestra della trombolisi non vuol dire fuori da quella della trombectomia.",
+"steps": [
+{
+"h": "Occlusione entro 24 h?",
+"d": [],
+"n": "Prima chiamare il centro per trombectomia, anche per l'occlusione basilare."
+},
+{
+"h": "Test di deglutizione, poi antiaggregante",
+"d": [
+"Aspirina · 300 mg per os"
+],
+"n": "Se il test fallisce: 300 mg rettale. Poi 75-100 mg al giorno."
+},
+{
+"h": "Ictus minore (NIHSS ≤ 3), non cardioembolico, senza trombolisi",
+"d": [
+"Aspirina · 300 mg per os",
+"Clopidogrel · 300 mg per os"
+],
+"n": "Al posto del passo 2, entro 24 h. Poi aspirina 75-100 mg + clopidogrel 75 mg al giorno per 21 giorni, poi un solo farmaco."
+},
+{
+"h": "PA sopra 220/120?",
+"d": [
+"Labetalolo · 10 mg EV",
+"Nicardipina · 5 mg/h EV"
+],
+"n": "Sceglierne uno. Labetalolo in 1-2 min. Abbassare solo di circa il 15% in 24 h."
+},
+{
+"h": "Proteggere il cervello",
+"d": [
+"Paracetamolo · 1 g per os o EV"
+],
+"n": "Se sopra 38 °C: ogni 6 h, max 4 g/die. Glicemia 140-180 mg/dL (7,8-10 mmol/L). SpO2 ≥ 94%."
+}
+],
+"warn": [
+"Abbassare una PA di 180 o 200: estende l'infarto",
+"Farmaci orali o cibo prima del test di deglutizione",
+"Eparina a dose piena come terapia di routine",
+"Doppia antiaggregazione in un infarto esteso"
+],
+"call": [
+"Occlusione all'angio-TC → centro per trombectomia",
+"Sonnolenza in un infarto esteso o cerebellare → neurochirurgo e rianimazione"
+],
+"out": [
+"Test di deglutizione documentato",
+"Compressione pneumatica se immobile",
+"Atorvastatina 80 mg per os al giorno se aterosclerotico"
+],
+"kw": [
+"ictus tardivo",
+"ictus al risveglio",
+"ictus minore",
+"trombectomia",
+"emiparesi"
+],
+"ref": "AHA/ASA acute ischemic stroke 2026, AHA/ASA secondary prevention 2021"
+},
+{
+"id": "103",
+"sp": "neuro",
+"t": "Attacco ischemico transitorio",
+"s": "Deficit del tutto scomparso, imaging cerebrale senza infarto",
+"sev": "high",
+"k": [
+[
+"48 h",
+"rischio più alto di ictus"
+],
+[
+"ABCD2 ≥ 4",
+"rischio alto"
+],
+[
+"21 giorni",
+"di doppia antiaggregazione"
+]
+],
+"ask": [
+"Glicemia al letto",
+"ECG: fibrillazione atriale",
+"TC o, meglio, RM in diffusione",
+"Angio-TC o Doppler dei vasi del collo"
+],
+"pearl": "Il rischio crolla se la terapia inizia lo stesso giorno.",
+"steps": [
+{
+"h": "Confermare che non resti alcun deficit",
+"d": [],
+"n": "Deficit persistente: attivare il codice ictus."
+},
+{
+"h": "Escludere l'emorragia, poi ABCD2 ≥ 4",
+"d": [
+"Aspirina · 300 mg per os",
+"Clopidogrel · 300 mg per os"
+],
+"n": "Entro 24 h. Poi aspirina 75-100 mg + clopidogrel 75 mg al giorno per 21 giorni, poi un solo farmaco."
+},
+{
+"h": "ABCD2 sotto 4",
+"d": [
+"Aspirina · 300 mg per os"
+],
+"n": "Poi 75-100 mg al giorno."
+},
+{
+"h": "Fibrillazione atriale?",
+"d": [
+"Apixaban · 5 mg per os ogni 12 h"
+],
+"n": "Al posto degli antiaggreganti, una volta esclusa l'emorragia. 2,5 mg se 2 tra: età ≥ 80, peso ≤ 60 kg, creatinina ≥ 1,5 mg/dL (133 micromol/L)."
+},
+{
+"h": "Ridurre il rischio a lungo termine",
+"d": [
+"Atorvastatina · 80 mg per os al giorno"
+],
+"n": "Iniziare la terapia della PA prima della dimissione o subito dopo."
+}
+],
+"warn": [
+"Dimettere senza imaging delle carotidi",
+"Chiamare TIA una sincope, confusione o vertigine isolata",
+"Doppia antiaggregazione per mesi: emorragie senza beneficio",
+"Affidarsi solo a un ABCD2 basso: stenosi carotidea o FA sono comunque ad alto rischio"
+],
+"call": [
+"Episodi ripetuti o in aumento → ricovero, stroke team",
+"Stenosi carotidea sintomatica ≥ 50% → chirurgo vascolare, idealmente entro 2 settimane"
+],
+"out": [
+"Esame neurologico normale",
+"ECG e imaging dei vasi rivisti",
+"Ambulatorio ictus entro 24-48 h o ricovero"
+],
+"kw": [
+"TIA",
+"mini-ictus",
+"debolezza transitoria",
+"amaurosi fugace",
+"afasia transitoria"
+],
+"ref": "AHA/ASA secondary prevention 2021, AHA TIA in the ED 2023"
+},
+{
+"id": "104",
+"sp": "neuro",
+"t": "Emorragia intracerebrale",
+"s": "Sangue alla TC, senza trauma",
+"sev": "max",
+"k": [
+[
+"130-140 mmHg",
+"obiettivo di sistolica"
+],
+[
+"≤ 60 min",
+"al primo farmaco per la PA e all'antagonista"
+],
+[
+"≥ 15 ml",
+"cerebellare: chirurgia"
+]
+],
+"ask": [
+"TC subito, angio-TC se disponibile",
+"Glasgow, pupille, NIHSS",
+"INR, piastrine, creatinina",
+"Quale anticoagulante, ora dell'ultima dose"
+],
+"pearl": "L'ematoma cresce presto: PA e antagonizzazione insieme.",
+"steps": [
+{
+"h": "Vie aeree",
+"d": [],
+"n": "Intubare se Glasgow ≤ 8 o vie aeree non protette. Testa a 30°."
+},
+{
+"h": "Sistolica 140-220: portarla a 130-140",
+"d": [
+"Labetalolo · 10-20 mg EV",
+"Nicardipina · 5 mg/h EV",
+"Urapidil · 12,5-25 mg EV"
+],
+"n": "Sceglierne uno. Labetalolo in 1-2 min. Nicardipina: aumentare di 2,5 mg/h ogni 5-15 min, max 15 mg/h. Obiettivo entro 30-60 min. Sopra 220: più lentamente."
+},
+{
+"h": "Warfarin, INR ≥ 2",
+"d": [
+"CCP a 4 fattori · 25-50 UI/kg EV",
+"Vitamina K · 10 mg EV"
+],
+"n": "INR 1,3-1,9: 10-20 UI/kg. Vitamina K in 50 ml di fisiologica in 20-30 min. Senza CCP: plasma 10-15 ml/kg EV."
+},
+{
+"h": "Anticoagulante diretto",
+"d": [
+"Dabigatran: idarucizumab · 5 g EV",
+"Apixaban o rivaroxaban: CCP a 4 fattori · 50 UI/kg EV"
+],
+"n": "Idarucizumab: due flaconcini da 2,5 g, 5-10 min ciascuno. Non disponibile: CCP 50 UI/kg."
+},
+{
+"h": "Eparina",
+"d": [
+"Protamina · 1 mg ogni 100 UI EV, max 50 mg"
+],
+"n": "Contare le ultime 2-3 h. In 10 min."
+}
+],
+"warn": [
+"Scendere sotto 130 mmHg di sistolica",
+"Aspettare l'INR prima di antagonizzare",
+"Piastrine per l'aspirina senza chirurgia: dannose",
+"Steroidi o antiepilettici preventivi"
+],
+"call": [
+"Cerebellare ≥ 15 ml, idrocefalo o peggioramento → neurochirurgo subito",
+"Tutti gli altri → stroke unit o rianimazione"
+],
+"out": [
+"Sistolica 130-140 e stabile",
+"Ripetere l'INR dopo il CCP",
+"Ripetere la TC a 6-24 h"
+],
+"kw": [
+"ictus emorragico",
+"emorragia cerebrale",
+"cefalea",
+"vomito",
+"emiparesi",
+"coma"
+],
+"ref": "AHA/ASA intracerebral hemorrhage 2026 and 2022"
+},
+{
+"id": "105",
+"sp": "neuro",
+"t": "Emorragia subaracnoidea",
+"s": "La peggiore cefalea della vita, a esordio improvviso",
+"sev": "max",
+"k": [
+[
+"< 6 h",
+"la TC quasi la esclude"
+],
+[
+"< 160 mmHg",
+"sistolica prima del trattamento dell'aneurisma"
+],
+[
+"60 mg / 4 h",
+"nimodipina per 21 giorni"
+]
+],
+"ask": [
+"TC senza mdc subito",
+"TC negativa e oltre 6 h: puntura lombare o angio-TC",
+"Angio-TC se il sangue è confermato",
+"ECG, troponina, sodio, coagulazione"
+],
+"pearl": "A uccidere è il risanguinamento nelle prime 24 h: chiudere presto l'aneurisma.",
+"steps": [
+{
+"h": "Vie aeree e grado",
+"d": [],
+"n": "Glasgow, pupille, Hunt-Hess. Testa a 30°, stanza tranquilla."
+},
+{
+"h": "Dolore e vomito",
+"d": [
+"Paracetamolo · 1 g EV",
+"Fentanil · 25-50 mcg EV",
+"Ondansetron · 4 mg EV"
+],
+"n": "Paracetamolo in 15 min. Fentanil e ondansetron lentamente, in 2 min o più."
+},
+{
+"h": "Sistolica sopra 160?",
+"d": [
+"Labetalolo · 10-20 mg EV",
+"Nicardipina · 5 mg/h EV"
+],
+"n": "Sceglierne uno. Labetalolo in 1-2 min. Evitare oscillazioni e ipotensione: PAM sopra 65 mmHg."
+},
+{
+"h": "Prevenire l'ischemia tardiva",
+"d": [
+"Nimodipina · 60 mg per os ogni 4 h"
+],
+"n": "Per 21 giorni. Se la PA scende: 30 mg ogni 2 h. Da sondino se non deglutisce."
+},
+{
+"h": "In anticoagulante?",
+"d": [],
+"n": "Antagonizzare immediatamente, come nell'emorragia intracerebrale."
+}
+],
+"warn": [
+"Capsule di nimodipina date EV: fatali, solo per os o sondino",
+"Fermarsi a una TC negativa fatta dopo 6 h",
+"Chiamarla emicrania perché il dolore è migliorato",
+"Restrizione idrica per il sodio basso: causa ischemia"
+],
+"call": [
+"Qualsiasi sangue subaracnoideo → neurochirurgo e centro endovascolare",
+"Sonnolenza o idrocefalo → derivazione ventricolare esterna subito"
+],
+"out": [
+"Trattamento dell'aneurisma previsto entro 24 h",
+"Controlli neurologici ogni ora",
+"Sodio due volte al giorno",
+"PA sotto 160 e senza ipotensione"
+],
+"kw": [
+"ESA",
+"cefalea a rombo di tuono",
+"rigidità nucale",
+"aneurisma",
+"peggiore mal di testa",
+"sincope"
+],
+"ref": "AHA/ASA aneurysmal SAH 2023"
+},
+{
+"id": "106",
+"sp": "neuro",
+"t": "Stato epilettico",
+"s": "Crisi convulsiva ≥ 5 min, o nessun recupero tra le crisi",
+"sev": "max",
+"k": [
+[
+"5 min",
+"iniziare la terapia"
+],
+[
+"20 min",
+"seconda linea in corso"
+],
+[
+"40 min",
+"anestesia e intubazione"
+]
+],
+"ask": [
+"Glicemia nel primo minuto",
+"Sodio, calcio, magnesio, EGA",
+"Livelli dei farmaci, test di gravidanza",
+"TC una volta controllato"
+],
+"pearl": "L'errore abituale: prima dose troppo bassa.",
+"steps": [
+{
+"h": "0-5 min: ABC e glicemia",
+"d": [
+"Glucosio · 25 g EV"
+],
+"n": "Solo se sotto 60 mg/dL (3,3 mmol/L): 50 ml al 50%. Alcol o malnutrizione: tiamina 100 mg EV."
+},
+{
+"h": "Oltre 20 settimane di gravidanza o post-partum: prima il magnesio",
+"d": [
+"Magnesio solfato · 4 g EV"
+],
+"n": "In 100 ml in 15-20 min, poi 1 g/h."
+},
+{
+"h": "5-20 min: prima linea, sceglierne uno",
+"d": [
+"Midazolam · 10 mg IM",
+"Lorazepam · 0,1 mg/kg EV, max 4 mg",
+"Diazepam · 0,15-0,2 mg/kg EV, max 10 mg"
+],
+"n": "Midazolam se manca la via EV (sopra 40 kg, una volta). EV in 2-5 min, ripetere una volta dopo 5 min."
+},
+{
+"h": "20-40 min: seconda linea, sceglierne uno",
+"d": [
+"Levetiracetam · 60 mg/kg EV, max 4500 mg",
+"Valproato · 40 mg/kg EV, max 3000 mg",
+"Fenitoina · 20 mg/kg EV, max 2000 mg"
+],
+"n": "Primi due: 100 ml di fisiologica, 10-15 min. Fenitoina: solo fisiologica, max 50 mg/min (25 se anziano o cardiopatico), monitoraggio di ECG e PA."
+},
+{
+"h": "Oltre 40 min: terza linea, intubare",
+"d": [
+"Midazolam · 0,2 mg/kg EV",
+"Propofol · 1-2 mg/kg EV"
+],
+"n": "Poi midazolam 0,05-2 mg/kg/h o propofol 1-4 mg/kg/h, con EEG."
+}
+],
+"warn": [
+"Frazionare la benzodiazepina in 1-2 mg",
+"Valproato in gravidanza o epatopatia",
+"Fenitoina per convulsioni da tossici",
+"Non vedere uno stato non convulsivo"
+],
+"call": [
+"Nessuna risposta alla seconda linea → rianimazione",
+"Non si sveglia in 30-60 min → EEG urgente"
+],
+"out": [
+"Causa identificata",
+"Farmaco di seconda linea dato anche se la crisi è cessata",
+"Vie aeree sicure"
+],
+"kw": [
+"convulsioni",
+"convulsione",
+"epilessia",
+"attacco epilettico",
+"post-critico",
+"stato di male"
+],
+"ref": "AES 2016, ESETT 2019, Neurocritical Care Society 2012"
+},
+{
+"id": "107",
+"sp": "neuro",
+"t": "Prima crisi convulsiva, già recuperata",
+"s": "Prima crisi, esame normale, tornato alla condizione di base",
+"sev": "mod",
+"k": [
+[
+"Glicemia",
+"e sodio per primi"
+],
+[
+"TC",
+"prima della dimissione nell'adulto"
+],
+[
+"Nessun farmaco",
+"se esame obiettivo ed esami sono normali"
+]
+],
+"ask": [
+"Racconto dei testimoni: cosa hanno visto, quanto è durata, come si è ripreso",
+"Glicemia al letto, sodio, calcio",
+"Test di gravidanza ed ECG",
+"TC senza mdc",
+"Alcol, tramadolo, bupropione, astinenza"
+],
+"pearl": "Una singola crisi non provocata non è epilessia e di solito non richiede terapia in PS.",
+"steps": [
+{
+"h": "Era davvero una crisi convulsiva?",
+"d": [],
+"n": "Morso laterale della lingua e confusione dopo: crisi. Pallore, recupero rapido: sincope. Controllare il QT."
+},
+{
+"h": "Correggere il fattore scatenante",
+"d": [
+"Glucosio · 25 g EV"
+],
+"n": "Se sotto 60 mg/dL (3,3 mmol/L). Sodio sotto 120 con crisi: vedi protocollo iponatriemia."
+},
+{
+"h": "Correlata all'alcol",
+"d": [
+"Lorazepam · 2 mg EV"
+],
+"n": "Lentamente in 2 min. Riduce le recidive. Aggiungere tiamina 100 mg EV."
+},
+{
+"h": "Lesione alla TC o crisi precedenti?",
+"d": [
+"Levetiracetam · 500 mg per os ogni 12 h"
+],
+"n": "Iniziare con il parere del neurologo. Dimezzare se clearance della creatinina sotto 30 ml/min."
+},
+{
+"h": "Convulsiona di nuovo",
+"d": [
+"Lorazepam · 4 mg EV"
+],
+"n": "In 2 min. Seguire il protocollo dello stato epilettico se dura ≥ 5 min."
+}
+],
+"warn": [
+"Etichettare come epilessia una sincope con scosse",
+"Dimettere senza ECG o test di gravidanza",
+"Dimettere con febbre, cefalea, HIV o anticoagulanti senza imaging o puntura lombare se indicati",
+"Dimenticare una lussazione posteriore di spalla"
+],
+"call": [
+"Deficit focale, febbre, seconda crisi o recupero incompleto → ricovero",
+"Lesione alla TC → neurologo o neurochirurgo"
+],
+"out": [
+"Esame normale e stato mentale di base",
+"Non guidare, salire in altezza o nuotare da solo fino al controllo",
+"EEG e RM ambulatoriali",
+"Dimissione accompagnata"
+],
+"kw": [
+"prima crisi",
+"convulsione",
+"morso della lingua",
+"epilessia",
+"perdita di coscienza"
+],
+"ref": "ACEP seizure policy 2024, AAN/AES first seizure 2015"
+},
+{
+"id": "108",
+"sp": "neuro",
+"t": "Attacco di emicrania",
+"s": "Quadro noto, esame neurologico normale",
+"sev": "mod",
+"k": [
+[
+"10 mg EV",
+"proclorperazina"
+],
+[
+"15 min",
+"tempo di infusione: meno acatisia"
+],
+[
+"0 oppioidi",
+"la peggiorano"
+]
+],
+"ask": [
+"È la solita emicrania? Se no, protocollo red flag",
+"Esame neurologico completo, nuca e temperatura",
+"Test di gravidanza",
+"Triptani o ergotaminici nelle ultime 24 h"
+],
+"pearl": "L'antiemetico tratta il dolore, non solo il vomito.",
+"steps": [
+{
+"h": "Prima linea, sceglierne uno",
+"d": [
+"Proclorperazina · 10 mg EV",
+"Metoclopramide · 10 mg EV"
+],
+"n": "In 50-100 ml di fisiologica in 15 min. Irrequietezza: difenidramina 25 mg EV in 2 min."
+},
+{
+"h": "Aggiungere un antinfiammatorio",
+"d": [
+"Ketorolac · 15-30 mg EV"
+],
+"n": "In 1-2 min. Non se malattia renale, ulcera, anticoagulazione o gravidanza."
+},
+{
+"h": "Nessuna malattia vascolare e nessun triptano da 24 h",
+"d": [
+"Sumatriptan · 6 mg SC"
+],
+"n": "Ripetibile una volta dopo 1 h, max 12 mg in 24 h."
+},
+{
+"h": "Non migliora, o prima linea se formati",
+"d": [
+"Blocco del nervo occipitale: bupivacaina 0,5% · 2-3 ml per lato"
+],
+"n": "Nervo grande occipitale, prima aspirare."
+},
+{
+"h": "Ridurre il rischio di recidiva",
+"d": [
+"Desametasone · 10 mg EV"
+],
+"n": "Dose singola, in 2-5 min."
+}
+],
+"warn": [
+"Morfina, idromorfone o tramadolo: meno sollievo e più ritorni",
+"Triptani in coronaropatia, ictus o ipertensione non controllata",
+"Triptano entro 24 h da un ergotaminico",
+"Chiamare emicrania ogni cefalea che migliora"
+],
+"call": [
+"Deficit nuovo, febbre o diversa dal solito → protocollo cefalea con red flag",
+"Oltre 72 h o nessuna risposta → neurologo"
+],
+"out": [
+"Dolore ridotto e tollera i liquidi",
+"Esame normale ripetuto",
+"Farmaci per l'attacco ≤ 2 giorni a settimana",
+"Sa quando tornare"
+],
+"kw": [
+"cefalea",
+"fotofobia",
+"aura",
+"vomito",
+"emicrania"
+],
+"ref": "American Headache Society ED guideline 2025"
+},
+{
+"id": "109",
+"sp": "neuro",
+"t": "Cefalea a rombo di tuono e con red flag",
+"s": "Dolore al picco entro 1 min, o qualsiasi red flag",
+"sev": "high",
+"k": [
+[
+"< 1 min",
+"al dolore massimo"
+],
+[
+"> 50 anni",
+"cefalea nuova: pensare ad arterite di Horton"
+],
+[
+"TC normale",
+"non chiude il caso"
+]
+],
+"ask": [
+"TC senza mdc subito",
+"Angio-TC di testa e collo, fase venosa",
+"Puntura lombare se TC negativa e oltre 6 h",
+"VES e PCR se oltre 50",
+"Carbossiemoglobina se più persone stanno male"
+],
+"pearl": "Anche dissezione, trombosi venosa e vasocostrizione hanno TC normale.",
+"steps": [
+{
+"h": "Ripassare le red flag",
+"d": [],
+"n": "Febbre, deficit, papilledema, tumore, HIV, gravidanza o post-partum, anticoagulanti, sforzo."
+},
+{
+"h": "Febbre o rigidità nucale: non aspettare",
+"d": [
+"Desametasone · 10 mg EV",
+"Ceftriaxone · 2 g EV",
+"Vancomicina · 25-30 mg/kg EV"
+],
+"n": "Desametasone prima o insieme. Ceftriaxone in 30 min, vancomicina a 15 mg/min o più lenta. Oltre 50 o immunodepresso: ampicillina 2 g EV."
+},
+{
+"h": "Oltre 50 con dolore mandibolare o perdita della vista",
+"d": [
+"Metilprednisolone · 1 g EV",
+"Prednisone · 60 mg per os"
+],
+"n": "Perdita della vista: EV in 250 ml in ≥ 1 h, al giorno per 3 giorni. Altrimenti per os."
+},
+{
+"h": "Trombosi venosa confermata",
+"d": [
+"Enoxaparina · 1 mg/kg SC ogni 12 h"
+],
+"n": "Anche se infarto emorragico. Ogni 24 h se clearance sotto 30 ml/min."
+},
+{
+"h": "Dolore",
+"d": [
+"Paracetamolo · 1 g EV"
+],
+"n": "In 15 min. Niente triptani finché la vasocostrizione non è esclusa."
+}
+],
+"warn": [
+"Dimettere perché l'analgesia ha funzionato",
+"Aspettare la biopsia per dare steroidi",
+"Non vedere un glaucoma acuto: guardare l'occhio",
+"Cefalea post-partum chiamata cefalea tensiva"
+],
+"call": [
+"Sangue, dissezione o trombosi → neurochirurgo o stroke team",
+"Perdita della vista → oculista subito"
+],
+"out": [
+"Causa definita o esclusa",
+"Fondo oculare e campo visivo",
+"Istruzioni chiare per tornare"
+],
+"kw": [
+"cefalea improvvisa",
+"peggiore mal di testa",
+"arterite temporale",
+"dissezione",
+"trombosi venosa",
+"RCVS"
+],
+"ref": "ACEP headache policy 2019, ACR/VF GCA 2021, IDSA meningitis 2004"
+},
+{
+"id": "110",
+"sp": "neuro",
+"t": "Vertigine acuta",
+"s": "È l'orecchio o il cervelletto?",
+"sev": "mod",
+"k": [
+[
+"HINTS",
+"solo se il nistagmo c'è ora"
+],
+[
+"< 1 min",
+"posizionale: Dix-Hallpike"
+],
+[
+"Non cammina",
+"pensare all'ictus"
+]
+],
+"ask": [
+"Continua o ad attacchi? Cosa la scatena?",
+"Andatura: riesce a sedersi e camminare da solo?",
+"Continua con nistagmo: HINTS",
+"Attacchi posizionali: Dix-Hallpike",
+"Glicemia ed ECG"
+],
+"pearl": "Nella vertigine continua il segno cattivo è un head impulse test normale.",
+"steps": [
+{
+"h": "Qualche segno centrale?",
+"d": [],
+"n": "Head impulse normale, nistagmo che cambia direzione, skew verticale, sordità nuova, deficit o non cammina: trattare come ictus."
+},
+{
+"h": "Posizionale, canale posteriore",
+"d": [],
+"n": "Manovra di Epley dal lato colpito. Ripetere se persiste. Nessun farmaco necessario."
+},
+{
+"h": "Vomito e nausea",
+"d": [
+"Ondansetron · 4 mg EV",
+"Metoclopramide · 10 mg EV"
+],
+"n": "Sceglierne uno. Ondansetron in 2-5 min. Metoclopramide in 15 min."
+},
+{
+"h": "Vertigine continua, sollievo breve",
+"d": [
+"Dimenidrinato · 50 mg EV o IM",
+"Diazepam · 5 mg per os"
+],
+"n": "EV in 10 ml di fisiologica in 2 min. Massimo 2-3 giorni: ritarda il compenso."
+},
+{
+"h": "Neurite vestibolare entro 72 h",
+"d": [
+"Prednisone · 60 mg per os al giorno"
+],
+"n": "5 giorni, poi scalare in 5. Prove deboli: decidere con il paziente."
+}
+],
+"warn": [
+"TC senza mdc per escludere un ictus posteriore: ne perde la maggior parte",
+"HINTS in un paziente senza vertigine né nistagmo in quel momento",
+"Settimane di sedativi",
+"Dimettere chi non riesce a camminare"
+],
+"call": [
+"Qualsiasi segno centrale → RM con diffusione e angiografia, neurologo",
+"Sordità improvvisa → prima l'ictus, poi l'ORL"
+],
+"out": [
+"Cammina senza aiuto",
+"Tollera i liquidi",
+"HINTS o Dix-Hallpike scritti",
+"Non guidare finché sintomatico"
+],
+"kw": [
+"capogiro",
+"VPPB",
+"neurite vestibolare",
+"nistagmo",
+"ictus cerebellare",
+"vomito"
+],
+"ref": "SAEM GRACE-3 2023"
+},
+{
+"id": "111",
+"sp": "neuro",
+"t": "Sindrome di Guillain-Barré",
+"s": "Debolezza ascendente con riflessi deboli o assenti",
+"sev": "high",
+"k": [
+[
+"< 20 ml/kg",
+"capacità vitale: intubare"
+],
+[
+"0,4 g/kg",
+"IVIG al giorno per 5 giorni"
+],
+[
+"4 settimane",
+"picco della debolezza"
+]
+],
+"ask": [
+"Capacità vitale e pressione inspiratoria subito, poi ogni 4-6 h",
+"Riflessi, flessione del collo, deglutizione, andatura",
+"Potassio, magnesio, fosfato, CK",
+"Puntura lombare: proteine alte, poche cellule",
+"ECG e monitoraggio continuo"
+],
+"pearl": "Una saturazione normale è una falsa rassicurazione: scende per ultima.",
+"steps": [
+{
+"h": "Riesce a respirare?",
+"d": [],
+"n": "Capacità vitale sotto 20 ml/kg, pressione inspiratoria più debole di -30 cmH2O, espiratoria sotto 40, o calo del 30%: intubazione elettiva."
+},
+{
+"h": "Intubazione",
+"d": [
+"Rocuronio · 1,2 mg/kg EV",
+"Ketamina · 1 mg/kg EV"
+],
+"n": "Pronti a forti oscillazioni della PA: ridurre la ketamina se instabile."
+},
+{
+"h": "Non cammina da solo, prime 2 settimane",
+"d": [
+"Immunoglobuline · 0,4 g/kg/die EV"
+],
+"n": "Per 5 giorni, inizio lento. La plasmaferesi (4-5 sedute, fino a 4 settimane) è equivalente."
+},
+{
+"h": "Prevenire e alleviare",
+"d": [
+"Enoxaparina · 40 mg SC al giorno",
+"Gabapentin · 300 mg per os ogni 8 h"
+],
+"n": "Il dolore neuropatico è comune. Adeguare entrambi se insufficienza renale."
+},
+{
+"h": "PA o ritmo instabili",
+"d": [],
+"n": "Piccole dosi di farmaci a breve durata. Bradicardia con l'aspirazione: atropina 0,5-1 mg EV."
+}
+],
+"warn": [
+"Succinilcolina: iperkaliemia fatale",
+"Corticosteroidi: non aiutano",
+"Aspettare la puntura lombare: le proteine possono essere normali nella prima settimana",
+"Combinare plasmaferesi e poi IVIG"
+],
+"call": [
+"Capacità vitale in calo, debolezza facciale o della deglutizione, disautonomia → rianimazione",
+"Ogni caso sospetto → neurologo e ricovero"
+],
+"out": [
+"Capacità vitale registrata ogni 4-6 h",
+"Deglutizione valutata",
+"ECG e PA in continuo",
+"Livello sensitivo o sfinteri → RM spinale"
+],
+"kw": [
+"paralisi ascendente",
+"areflessia",
+"debolezza",
+"formicolio",
+"post-infettivo"
+],
+"ref": "EAN/PNS 2023"
+},
+{
+"id": "112",
+"sp": "neuro",
+"t": "Crisi miastenica",
+"s": "Miastenia con insufficienza respiratoria o della deglutizione",
+"sev": "max",
+"k": [
+[
+"< 20 ml/kg",
+"capacità vitale: rianimazione"
+],
+[
+"< 15 ml/kg",
+"intubare"
+],
+[
+"2 g/kg",
+"IVIG totali, in 2-5 giorni"
+]
+],
+"ask": [
+"Capacità vitale e pressione inspiratoria ogni 2-4 h",
+"Flessione del collo, contare fino a 20 in un respiro, deglutizione",
+"EGA: l'aumento della CO2 è tardivo",
+"Fattore scatenante: infezione, farmaco nuovo, chirurgia",
+"RX torace"
+],
+"pearl": "Il paziente sembra calmo perché i muscoli facciali non esprimono la sofferenza.",
+"steps": [
+{
+"h": "Sostenere presto il respiro",
+"d": [],
+"n": "Seduto, aspirazione, NIV prima che la CO2 superi 45 mmHg se le secrezioni sono controllate. Intubare in elezione."
+},
+{
+"h": "Intubazione",
+"d": [
+"Rocuronio · 0,6 mg/kg EV",
+"Ketamina · 1-2 mg/kg EV"
+],
+"n": "Rocuronio a metà della dose abituale: molto sensibile e prolungato. Antagonista: sugammadex 2-4 mg/kg EV."
+},
+{
+"h": "Sospendere la piridostigmina",
+"d": [],
+"n": "Finché intubato o pieno di secrezioni. Riprendere quando migliora."
+},
+{
+"h": "Immunoterapia rapida, sceglierne una",
+"d": [
+"Plasmaferesi · 5 sedute",
+"Immunoglobuline · 0,4 g/kg/die EV, 5 giorni"
+],
+"n": "La plasmaferesi agisce più in fretta. IVIG: velocità iniziale lenta."
+},
+{
+"h": "Trattare l'infezione",
+"d": [
+"Ceftriaxone · 2 g EV al giorno"
+],
+"n": "In 100 ml in 30 min. Scegliere farmaci che non bloccano la giunzione neuromuscolare."
+}
+],
+"warn": [
+"Fluorochinoloni, macrolidi, aminoglicosidi, magnesio EV, betabloccanti: insufficienza respiratoria",
+"Steroidi ad alte dosi senza vie aeree sicure",
+"Affidarsi a SpO2 o EGA",
+"Succinilcolina a dose normale: risposta imprevedibile"
+],
+"call": [
+"Capacità vitale sotto 20 ml/kg o deglutizione scarsa → rianimazione",
+"Ogni crisi → neurologo per plasmaferesi o IVIG"
+],
+"out": [
+"Andamento della capacità vitale",
+"Farmaci nuovi rivisti uno per uno",
+"Fattore scatenante trattato",
+"Niente per bocca se deglutisce male"
+],
+"kw": [
+"ptosi",
+"diplopia",
+"disfagia",
+"miastenia gravis",
+"insufficienza respiratoria"
+],
+"ref": "MGFA international consensus 2016 and 2020"
+},
+{
+"id": "113",
+"sp": "neuro",
+"t": "Compressione midollare acuta",
+"s": "Gambe deboli, livello sensitivo, ritenzione o anestesia a sella",
+"sev": "max",
+"k": [
+[
+"16 mg",
+"desametasone se metastasi"
+],
+[
+"> 200 ml",
+"residuo: sospettare cauda equina"
+],
+[
+"Rachide in toto",
+"RM, non solo il livello dolente"
+]
+],
+"ask": [
+"RM di tutto il rachide in emergenza",
+"Residuo vescicale, sensibilità perineale, tono anale",
+"Ora esatta in cui le gambe hanno perso forza",
+"PCR, emocolture se febbre, INR",
+"Tumore, droghe per via iniettiva, anticoagulanti"
+],
+"pearl": "Chi entra in sala camminando ne esce camminando. Chi arriva paralizzato raramente recupera.",
+"steps": [
+{
+"h": "Proteggere il rachide",
+"d": [],
+"n": "Supino e allineato se instabile o trauma. Catetere vescicale se ritenzione."
+},
+{
+"h": "Metastasi con deficit",
+"d": [
+"Desametasone · 16 mg per os o EV"
+],
+"n": "EV in 5 min. Poi 16 mg al giorno in 1-2 dosi fino a chirurgia o radioterapia."
+},
+{
+"h": "Ascesso epidurale: colture, poi antibiotici",
+"d": [
+"Vancomicina · 25-30 mg/kg EV",
+"Ceftriaxone · 2 g EV ogni 12 h"
+],
+"n": "Vancomicina a 15 mg/min o più lenta. Ceftriaxone in 30 min. Nessun ritardo se deficit o sepsi."
+},
+{
+"h": "Ematoma epidurale",
+"d": [],
+"n": "Antagonizzare immediatamente l'anticoagulante e operare."
+},
+{
+"h": "Dolore",
+"d": [
+"Morfina · 2-5 mg EV",
+"Paracetamolo · 1 g EV"
+],
+"n": "Morfina ogni 5-10 min fino all'effetto. Paracetamolo in 15 min."
+}
+],
+"warn": [
+"Aspettare l'incontinenza: è un segno tardivo",
+"RM limitata al rachide lombare con debolezza delle gambe",
+"Metilprednisolone ad alte dosi di routine nel trauma",
+"Steroidi prima della biopsia se linfoma probabile e nessun deficit"
+],
+"call": [
+"Compressione confermata → chirurgia spinale subito",
+"Metastatica → oncologo e radioterapia lo stesso giorno"
+],
+"out": [
+"Forza, livello e sfinteri scritti con l'ora",
+"Vescica drenata",
+"RM eseguita o trasferimento accettato"
+],
+"kw": [
+"cauda equina",
+"paraparesi",
+"ritenzione urinaria",
+"mal di schiena",
+"ascesso epidurale",
+"metastasi"
+],
+"ref": "NICE NG234 2023, IDSA vertebral osteomyelitis 2015"
+},
+{
+"id": "114",
+"sp": "neuro",
+"t": "Ipertensione endocranica ed erniazione",
+"s": "Coscienza in calo, pupilla dilatata, postura patologica",
+"sev": "max",
+"k": [
+[
+"Testa a 30°",
+"collo dritto, primo passo"
+],
+[
+"0,5-1 g/kg",
+"mannitolo"
+],
+[
+"PaCO2 30-35",
+"solo come ponte"
+]
+],
+"ask": [
+"Glasgow e pupille ogni 15 min",
+"TC appena le vie aeree sono sicure",
+"Sodio, osmolalità, glicemia, EGA",
+"Coagulazione e anticoagulanti"
+],
+"pearl": "Bradicardia con ipertensione e respiro irregolare: sta già erniando.",
+"steps": [
+{
+"h": "Misure semplici",
+"d": [],
+"n": "Testa a 30°, collo in asse, allentare collare e fissaggio del tubo. SpO2 ≥ 94%, sistolica ≥ 110 mmHg."
+},
+{
+"h": "Vie aeree, Glasgow ≤ 8",
+"d": [
+"Propofol · 1-2 mg/kg EV",
+"Rocuronio · 1,2 mg/kg EV"
+],
+"n": "Se PA bassa: ketamina 1-2 mg/kg EV al posto del propofol. Evitare l'ipotensione."
+},
+{
+"h": "Terapia osmotica, sceglierne uno",
+"d": [
+"Mannitolo 20% · 0,5-1 g/kg EV",
+"Salina 3% · 250 ml EV",
+"Salina 23,4% · 30 ml EV"
+],
+"n": "In 10-20 min. 23,4% solo da catetere centrale. Se ipoteso, usare salina ipertonica."
+},
+{
+"h": "Pupilla ancora dilatata",
+"d": [],
+"n": "Iperventilare a PaCO2 30-35 mmHg solo mentre si va in sala operatoria."
+},
+{
+"h": "Edema tumorale",
+"d": [
+"Desametasone · 10 mg EV"
+],
+"n": "Poi 4 mg ogni 6 h. Non in ictus, emorragia o trauma."
+}
+],
+"warn": [
+"Puntura lombare prima della TC",
+"Fluidi ipotonici o glucosati",
+"Iperventilazione prolungata: causa ischemia",
+"Nitroprussiato, o abbassare la PA di un riflesso di Cushing"
+],
+"call": [
+"Qualsiasi segno di erniazione → neurochirurgo subito, anche prima del referto TC",
+"Idrocefalo → derivazione ventricolare"
+],
+"out": [
+"Pupille ricontrollate dopo ogni dose",
+"Sodio sotto 155-160 mEq/L",
+"PAM ≥ 80 mmHg",
+"Diuresi con catetere dopo mannitolo"
+],
+"kw": [
+"erniazione",
+"anisocoria",
+"riflesso di Cushing",
+"ipertensione endocranica",
+"coma"
+],
+"ref": "Neurocritical Care Society ENLS, Brain Trauma Foundation 2016"
+},
+{
+"id": "115",
+"sp": "neuro",
+"t": "Coma di causa ignota",
+"s": "Glasgow ≤ 8 senza causa chiara",
+"sev": "max",
+"k": [
+[
+"Glicemia",
+"nel primo minuto"
+],
+[
+"Pupille",
+"strutturale o tossico?"
+],
+[
+"Basilare",
+"l'ictus che sfugge"
+]
+],
+"ask": [
+"Glicemia al letto",
+"Pupille, posizione degli occhi, risposta per lato",
+"EGA con CO e lattati, sodio, calcio, ammoniemia",
+"ECG: QRS e QT",
+"TC più angio-TC"
+],
+"pearl": "TC normale: arteria basilare, crisi non convulsiva, tossico, infezione.",
+"steps": [
+{
+"h": "ABC e collo",
+"d": [],
+"n": "Ossigeno, temperatura, collare se possibile trauma."
+},
+{
+"h": "Ciò che si può risolvere subito",
+"d": [
+"Glucosio · 25 g EV",
+"Naloxone · 0,04-0,4 mg EV",
+"Tiamina · 200 mg EV"
+],
+"n": "Glucosio se glicemia sotto 60 mg/dL (3,3 mmol/L). Naloxone ogni 2-3 min se respiro lento. Tiamina in 100 ml in 30 min."
+},
+{
+"h": "Non protegge le vie aeree",
+"d": [
+"Ketamina · 1-2 mg/kg EV",
+"Rocuronio · 1,2 mg/kg EV"
+],
+"n": "Registrare l'esame neurologico prima di curarizzare."
+},
+{
+"h": "Febbre o nessuna spiegazione",
+"d": [
+"Ceftriaxone · 2 g EV",
+"Vancomicina · 25-30 mg/kg EV",
+"Aciclovir · 10 mg/kg EV"
+],
+"n": "Prima desametasone 10 mg EV. Ceftriaxone in 30 min, aciclovir in 1 h, vancomicina a 15 mg/min o più lenta. Oltre 50: aggiungere ampicillina 2 g EV."
+},
+{
+"h": "Deviazione degli occhi o piccole scosse",
+"d": [
+"Lorazepam · 4 mg EV"
+],
+"n": "In 2 min. Trattare come stato epilettico e richiedere EEG."
+}
+],
+"warn": [
+"Flumazenil come test: convulsioni",
+"Dare la colpa all'alcol senza TC né glicemia",
+"TC con vie aeree non protette",
+"Niente angio-TC con segni di tronco encefalico"
+],
+"call": [
+"Occlusione basilare → centro per trombectomia",
+"Massa o erniazione → neurochirurgo",
+"Nessuna causa trovata → rianimazione, puntura lombare, EEG"
+],
+"out": [
+"Glasgow e pupille ogni 15 min",
+"Anamnesi: farmaci, visto bene l'ultima volta",
+"Causa o piano scritti"
+],
+"kw": [
+"incosciente",
+"non risponde",
+"Glasgow basso",
+"stupor",
+"overdose"
+],
+"ref": "Neurocritical Care Society ENLS coma, IDSA meningitis 2004"
+},
+{
+"id": "116",
+"sp": "neuro",
+"t": "Paralisi di Bell",
+"s": "Tutta la metà del viso, fronte compresa",
+"sev": "mod",
+"k": [
+[
+"Fronte",
+"colpita: periferica"
+],
+[
+"72 h",
+"per iniziare gli steroidi"
+],
+[
+"L'occhio",
+"è ciò che si perde"
+]
+],
+"ask": [
+"Riesce a corrugare la fronte e chiudere l'occhio?",
+"Resto dell'esame neurologico, compresa l'andatura",
+"Cercare vescicole in orecchio e palato",
+"Glicemia se diabetico",
+"Esordio: in ore, non in mesi"
+],
+"pearl": "Se la fronte è risparmiata, è un ictus fino a prova contraria.",
+"steps": [
+{
+"h": "Confermare che è periferica e isolata",
+"d": [],
+"n": "Debolezza di un arto, diplopia, vertigine o disartria: protocollo ictus."
+},
+{
+"h": "Steroide entro 72 h",
+"d": [
+"Prednisone · 60 mg per os al giorno"
+],
+"n": "5 giorni, poi ridurre di 10 mg al giorno (10 giorni in totale). Alternativa: prednisolone 50 mg per os al giorno per 10 giorni."
+},
+{
+"h": "Paralisi grave o completa: aggiungere antivirale",
+"d": [
+"Valaciclovir · 1 g per os ogni 8 h"
+],
+"n": "7 giorni. Mai da solo. Adeguare se insufficienza renale."
+},
+{
+"h": "Vescicole o otalgia intensa (Ramsay Hunt)",
+"d": [
+"Valaciclovir · 1 g per os ogni 8 h",
+"Prednisone · 60 mg per os al giorno"
+],
+"n": "7-10 giorni, visita ORL."
+},
+{
+"h": "Proteggere l'occhio",
+"d": [],
+"n": "Lacrime artificiali ogni 1-2 h di giorno, pomata e cerotto di notte, occhiali all'aperto."
+}
+],
+"warn": [
+"Non proteggere l'occhio: ulcera corneale",
+"Antivirale senza steroide",
+"Non controllare la glicemia nel diabetico in steroide",
+"Chiamare paralisi di Bell una paralisi lentamente progressiva o bilaterale"
+],
+"call": [
+"Occhio rosso o dolente → oculista entro 24 h",
+"Bilaterale, recidivante o con altri nervi → neurologo"
+],
+"out": [
+"Resto dell'esame normale",
+"Istruzioni per l'occhio date e comprese",
+"Controllo a 1-2 settimane",
+"Nessun recupero a 3 mesi → specialista"
+],
+"kw": [
+"paralisi facciale",
+"bocca storta",
+"non chiude l'occhio",
+"Ramsay Hunt",
+"bocca storta"
+],
+"ref": "AAO-HNS Bell's palsy 2013, AAN 2012"
+},
+{
+"id": "117",
+"sp": "psiq",
+"t": "Il paziente agitato",
+"s": "Pericolo per sé o per gli altri, non si calma con le parole",
+"sev": "high",
+"k": [
+[
+"5 min",
+"prima provare a parlare"
+],
+[
+"Glicemia",
+"e SpO2: sempre"
+],
+[
+"15 min",
+"rivalutare a ogni dose"
+]
+],
+"ask": [
+"Glicemia, SpO2, temperatura, polso appena possibile",
+"Organico? Febbre, disorientamento, parametri anormali, oltre 45 senza precedenti",
+"Alcol, stimolanti, astinenza",
+"ECG una volta calmo: QTc"
+],
+"pearl": "Nessuna storia psichiatrica: organico fino a prova contraria.",
+"steps": [
+{
+"h": "De-escalation",
+"d": [],
+"n": "Parla una sola persona, a due braccia di distanza, uscita libera, offrire scelte. Sicurezza fuori vista."
+},
+{
+"h": "Accetta la terapia orale",
+"d": [
+"Lorazepam · 1-2 mg per os",
+"Olanzapina · 10 mg per os"
+],
+"n": "Sceglierne uno. Lorazepam: astinenza o stimolanti. Olanzapina: psicosi."
+},
+{
+"h": "Rifiuta: intramuscolo, sceglierne uno",
+"d": [
+"Droperidolo · 5 mg IM + midazolam · 5 mg IM",
+"Aloperidolo · 5 mg IM + midazolam · 5 mg IM",
+"Olanzapina · 10 mg IM da sola"
+],
+"n": "Ripetere una volta dopo 15-20 min se serve (olanzapina: dopo 2 h). Oltre 65 o fragile: metà dose o meno."
+},
+{
+"h": "Pericolo di vita immediato",
+"d": [
+"Ketamina · 4 mg/kg IM",
+"Ketamina · 1 mg/kg EV"
+],
+"n": "EV in 1-2 min. Solo se pronti a intubare."
+},
+{
+"h": "Dopo ogni sedazione",
+"d": [],
+"n": "Sul fianco, SpO2 e capnografia, PA ogni 5-15 min, togliere presto la contenzione."
+}
+],
+"warn": [
+"Contenzione a faccia in giù o pressione sul torace: uccide",
+"Olanzapina IM con benzodiazepina parenterale o alcol: arresto cardiorespiratorio",
+"Benzodiazepina in un paziente ubriaco, senza monitoraggio",
+"Non cercare mai la causa"
+],
+"call": [
+"Temperatura sopra 39 °C, rigidità o sedazione profonda → rianimazione",
+"Causa organica esclusa → psichiatra"
+],
+"out": [
+"Glicemia, temperatura ed ECG eseguiti",
+"Durata e motivo della contenzione registrati",
+"Monitoraggio continuo finché sedato"
+],
+"kw": [
+"aggressivo",
+"violento",
+"agitazione",
+"eccitato",
+"contenzione",
+"sedazione"
+],
+"ref": "ACEP severe agitation 2023, Project BETA 2012"
+},
+{
+"id": "118",
+"sp": "psiq",
+"t": "Delirium nell'anziano",
+"s": "Confusione acuta e fluttuante con disattenzione",
+"sev": "high",
+"k": [
+[
+"4AT ≥ 4",
+"delirium probabile"
+],
+[
+"Ore-giorni",
+"esordio, ed è fluttuante"
+],
+[
+"La causa",
+"è la terapia"
+]
+],
+"ask": [
+"Glicemia, SpO2, temperatura, vescica e retto",
+"Elenco farmaci: anticolinergici, benzodiazepine, oppioidi",
+"Sodio, calcio, creatinina, emocromo, urine se sintomi",
+"ECG, RX torace. TC se caduta, anticoagulante o deficit"
+],
+"pearl": "Anche il paziente quieto e assonnato ha un delirium, e ha la prognosi peggiore.",
+"steps": [
+{
+"h": "Cercare e trattare la causa",
+"d": [],
+"n": "Infezione, ritenzione, stipsi, dolore, ipossia, infarto, farmaci, astinenza."
+},
+{
+"h": "Prima trattare il dolore",
+"d": [
+"Paracetamolo · 1 g per os"
+],
+"n": "Ogni 8 h, max 3 g/die. Se sotto 50 kg: 15 mg/kg per dose."
+},
+{
+"h": "Senza farmaci",
+"d": [],
+"n": "Occhiali, apparecchi acustici, familiari, luce di giorno, camminare, acqua, togliere vie e cateteri."
+},
+{
+"h": "Solo se pericoloso o sofferente",
+"d": [
+"Aloperidolo · 0,5 mg per os o IM",
+"Olanzapina · 2,5 mg per os"
+],
+"n": "Sceglierne uno. Ripetibile dopo 30-60 min. Prima l'ECG."
+},
+{
+"h": "Parkinson o demenza a corpi di Lewy",
+"d": [
+"Quetiapina · 12,5-25 mg per os"
+],
+"n": "Mai aloperidolo."
+}
+],
+"warn": [
+"Aloperidolo 5 mg nell'anziano",
+"Benzodiazepine, salvo astinenza da alcol o sedativi",
+"Trattare una batteriuria asintomatica come causa",
+"Contenzione fisica o catetere per comodità"
+],
+"call": [
+"Sepsi, deficit o Glasgow in calo → sala rossa, TC",
+"Causa ignota → ricovero, geriatra o internista"
+],
+"out": [
+"Causa scritta",
+"Vescica controllata e dolore trattato",
+"QTc sotto 500 ms",
+"Familiari informati: non è demenza"
+],
+"kw": [
+"confusione",
+"disorientamento",
+"anziano",
+"sindrome del tramonto",
+"ipoattivo",
+"agitazione"
+],
+"ref": "NICE CG103, SIGN 157"
+},
+{
+"id": "119",
+"sp": "psiq",
+"t": "Psicosi acuta",
+"s": "Deliri o allucinazioni con coscienza lucida",
+"sev": "high",
+"k": [
+[
+"Prima l'organico",
+"se primo episodio o oltre 40"
+],
+[
+"Voci",
+"chiedere: danno ordini?"
+],
+[
+"QTc",
+"prima dell'antipsicotico"
+]
+],
+"ask": [
+"Parametri vitali, temperatura, glicemia",
+"Orientamento e attenzione: se alterati, è delirium",
+"Droghe, steroidi, dopaminergici, astinenza",
+"Esame neurologico. TC se primo episodio atipico",
+"Test di gravidanza, ECG, elettroliti, TSH"
+],
+"pearl": "Allucinazioni visive con attenzione fluttuante indicano una causa organica.",
+"steps": [
+{
+"h": "Stanza sicura",
+"d": [],
+"n": "Togliere gli oggetti, due operatori, frasi brevi, non contestare il delirio."
+},
+{
+"h": "Accetta la terapia orale, sceglierne uno",
+"d": [
+"Olanzapina · 10 mg per os",
+"Risperidone · 2 mg per os"
+],
+"n": "Primo episodio: iniziare con metà dose. Lorazepam 1-2 mg per os se molto ansioso."
+},
+{
+"h": "Rifiuta e c'è rischio",
+"d": [
+"Aloperidolo · 5 mg IM",
+"Lorazepam · 2 mg IM"
+],
+"n": "Entrambi insieme. Alternativa: olanzapina 10 mg IM da sola. Rivalutare a 15-30 min."
+},
+{
+"h": "Muto, rigido, mantiene le posture: catatonia",
+"d": [
+"Lorazepam · 1-2 mg EV"
+],
+"n": "Lentamente in 2 min. Un miglioramento in 10-30 min la conferma. Sospendere gli antipsicotici."
+}
+],
+"warn": [
+"Chiamarla psichiatrica senza aver valutato temperatura, glicemia e attenzione",
+"Non vedere un'encefalite autoimmune: giovane, convulsioni, movimenti anormali",
+"Dimettere senza chiedere di suicidio e di ordini di fare del male",
+"Antipsicotico nella catatonia: può scatenare la sindrome maligna"
+],
+"call": [
+"Rischio per sé o per gli altri, o primo episodio → psichiatra prima della dimissione",
+"Febbre, crisi convulsiva o coscienza fluttuante → ricovero in medicina, puntura lombare"
+],
+"out": [
+"Rischio di suicidio e violenza scritto",
+"ECG e glicemia rivisti",
+"Adulto responsabile presente",
+"Distonia cercata dopo aloperidolo"
+],
+"kw": [
+"allucinazioni",
+"deliri",
+"voci",
+"paranoia",
+"schizofrenia",
+"mania"
+],
+"ref": "NICE CG178, ACEP adult psychiatric patient 2017"
+},
+{
+"id": "120",
+"sp": "psiq",
+"t": "Rischio suicidario",
+"s": "Tentativo, piano o pensieri di morte",
+"sev": "high",
+"k": [
+[
+"Chiedere direttamente",
+"non mette in testa l'idea"
+],
+[
+"Mai solo",
+"finché non è valutato"
+],
+[
+"Paracetamolo",
+"dosaggio in ogni overdose"
+]
+],
+"ask": [
+"Idee, piano, mezzi, intenzione, tentativi precedenti",
+"Cosa ha preso, quanto, a che ora",
+"Dosaggio del paracetamolo, ECG, glicemia, test di gravidanza",
+"Alcol, psicosi, con chi vive"
+],
+"pearl": "La letalità del metodo non misura l'intenzione: chiedere cosa si aspettava che succedesse.",
+"steps": [
+{
+"h": "Prima il corpo",
+"d": [],
+"n": "Trattare l'overdose, la ferita o l'impiccagione. Vedi protocollo del paziente intossicato."
+},
+{
+"h": "Osservazione continua",
+"d": [],
+"n": "Una persona dedicata. Togliere farmaci, cinture, lame e lacci."
+},
+{
+"h": "Parlargli da solo e sobrio",
+"d": [],
+"n": "Usare uno strumento strutturato (C-SSRS), poi parlare con i familiari."
+},
+{
+"h": "Angoscia intensa",
+"d": [
+"Lorazepam · 1 mg per os"
+],
+"n": "Dose singola. Non se intossicato o sedato."
+},
+{
+"h": "Se è sicuro mandarlo a casa",
+"d": [],
+"n": "Piano di sicurezza scritto, mezzi rimossi, qualcuno con lui, appuntamento entro 7 giorni."
+}
+],
+"warn": [
+"Affidarsi a una scala o a un patto di non farsi del male per dimettere",
+"Valutarlo mentre è ancora intossicato",
+"Dimettere con una confezione intera di triciclici, o senza chiedere delle armi da fuoco",
+"«Vuole attirare l'attenzione»: la frase che precede molte morti"
+],
+"call": [
+"Piano con intenzione, metodo violento, psicosi o nessun supporto → psichiatra e ricovero",
+"Assunti paracetamolo, triciclici, calcioantagonista o betabloccante → tossicologo"
+],
+"out": [
+"Problemi organici esclusi",
+"Rischio e ragionamento scritti",
+"Accompagnatore e mezzi affrontati",
+"Appuntamento con data e ora"
+],
+"kw": [
+"ideazione suicidaria",
+"autolesionismo",
+"overdose",
+"depressione",
+"tentativo"
+],
+"ref": "NICE NG225 2022, ACEP adult psychiatric patient 2017"
+},
+{
+"id": "121",
+"sp": "psiq",
+"t": "Attacco di panico",
+"s": "Picco di paura entro 10 min, con esami normali",
+"sev": "mod",
+"k": [
+[
+"10 min",
+"al picco"
+],
+[
+"ECG",
+"in ogni paziente"
+],
+[
+"Esclusione",
+"è così che si diagnostica"
+]
+],
+"ask": [
+"ECG, SpO2, temperatura, frequenza respiratoria",
+"Glicemia",
+"Rischio di embolia polmonare, coronaropatia, asma",
+"Droghe, caffeina, astinenza da alcol, tiroide",
+"Troponina se dolore toracico e fattori di rischio"
+],
+"pearl": "Nel panico la SpO2 è normale: se è bassa, cercare altro.",
+"steps": [
+{
+"h": "Prima escludere ciò che uccide",
+"d": [],
+"n": "Embolia, infarto, aritmia, asma, ipoglicemia, astinenza."
+},
+{
+"h": "Calmare e rallentare il respiro",
+"d": [],
+"n": "Luogo tranquillo. Inspirare dal naso 4 s, espirare dalla bocca 6 s, insieme al medico."
+},
+{
+"h": "Spiegare cosa sta succedendo",
+"d": [],
+"n": "I sintomi sono reali, passano in 20-30 min e non causano morte né follia."
+},
+{
+"h": "Non si calma",
+"d": [
+"Lorazepam · 1 mg per os"
+],
+"n": "Dose singola, 0,5 mg nell'anziano. Alternativa: diazepam 5 mg per os."
+},
+{
+"h": "Alla dimissione",
+"d": [],
+"n": "Invio per terapia cognitivo-comportamentale e, se recidivante, un SSRI dal medico di base."
+}
+],
+"warn": [
+"Respirare in un sacchetto di carta: ipossia",
+"Diagnosticare panico con una tachicardia che non si risolve",
+"Dimettere con una scatola di benzodiazepine",
+"Primo episodio oltre 40: organico fino a prova contraria"
+],
+"call": [
+"ECG anormale, SpO2 sotto 95% o sincope → approfondimento medico",
+"Idee di suicidio → psichiatra"
+],
+"out": [
+"Parametri vitali tornati normali",
+"ECG normale e firmato",
+"Chiesto di suicidio e alcol",
+"Controllo organizzato"
+],
+"kw": [
+"ansia",
+"palpitazioni",
+"iperventilazione",
+"formicolio",
+"paura di morire",
+"oppressione al petto"
+],
+"ref": "NICE CG113"
+},
+{
+"id": "122",
+"sp": "psiq",
+"t": "Distonia acuta",
+"s": "Spasmo doloroso improvviso dopo un antipsicotico o antiemetico",
+"sev": "mod",
+"k": [
+[
+"< 5 giorni",
+"dal farmaco, di solito ore"
+],
+[
+"10-20 min",
+"per rispondere EV"
+],
+[
+"Stridore",
+"laringea: emergenza"
+]
+],
+"ask": [
+"Aloperidolo, metoclopramide, droperidolo, proclorperazina negli ultimi giorni",
+"Cosciente e orientato? Sì nella distonia",
+"Stridore, voce, SpO2",
+"Temperatura e rigidità: sindrome maligna?"
+],
+"pearl": "Se si risolve con un anticolinergico, la diagnosi è confermata.",
+"steps": [
+{
+"h": "Vie aeree",
+"d": [],
+"n": "Stridore o SpO2 bassa: ossigeno, terapia EV subito e team vie aeree."
+},
+{
+"h": "Anticolinergico, sceglierne uno",
+"d": [
+"Difenidramina · 25-50 mg EV",
+"Benzatropina · 1-2 mg EV",
+"Biperidene · 2,5-5 mg EV"
+],
+"n": "EV in 2-5 min, o IM. Ripetere una volta dopo 15-30 min se incompleto."
+},
+{
+"h": "Non si risolve",
+"d": [
+"Diazepam · 5 mg EV"
+],
+"n": "Lentamente in 2 min. Ripensare a tetano, crisi convulsiva, calcio basso, stricnina."
+},
+{
+"h": "Prevenire le recidive, sceglierne uno",
+"d": [
+"Biperidene · 2 mg per os ogni 12 h",
+"Benzatropina · 1-2 mg per os ogni 12 h"
+],
+"n": "Per 2-3 giorni: il farmaco responsabile dura più dell'iniezione."
+},
+{
+"h": "Sospendere il responsabile",
+"d": [],
+"n": "Scriverlo in cartella e dirne il nome al paziente."
+}
+],
+"warn": [
+"Diagnosticare isteria, convulsioni o tetano senza chiedere dei farmaci",
+"Dimettere senza 2-3 giorni di terapia orale",
+"Ridare metoclopramide per la nausea",
+"Anticolinergico senza cautela nel glaucoma ad angolo chiuso o nella ritenzione urinaria"
+],
+"call": [
+"Spasmo laringeo → sala rossa",
+"Febbre, rigidità o confusione → protocollo sindrome maligna"
+],
+"out": [
+"Senza sintomi per 1-2 h",
+"Farmaco orale consegnato",
+"Responsabile registrato come reazione avversa",
+"Non guida: sedazione"
+],
+"kw": [
+"torcicollo",
+"crisi oculogira",
+"trisma",
+"collo rigido",
+"protrusione della lingua",
+"metoclopramide"
+],
+"ref": "Goldfrank's Toxicologic Emergencies; StatPearls Dystonic Reactions"
+},
+{
+"id": "123",
+"sp": "psiq",
+"t": "Sindrome neurolettica maligna",
+"s": "Febbre, rigidità a tubo di piombo e confusione in terapia antipsicotica",
+"sev": "max",
+"k": [
+[
+"Giorni",
+"di esordio, non ore"
+],
+[
+"CK > 1000",
+"U/L, tipico"
+],
+[
+"Sospendere",
+"l'antipsicotico oggi"
+]
+],
+"ask": [
+"Temperatura interna",
+"CK, creatinina, potassio, calcio, EGA",
+"Leucociti, colture, puntura lombare se possibile infezione",
+"Cambio di dose, iniezione depot, levodopa sospesa?",
+"ECG"
+],
+"pearl": "Lento, rigido, riflessi ridotti: maligna. Veloce, tremore, clono: serotonina.",
+"steps": [
+{
+"h": "Sospendere il fattore scatenante",
+"d": [],
+"n": "Tutti i bloccanti della dopamina, compresa la metoclopramide. Se è stata sospesa la levodopa, riprenderla."
+},
+{
+"h": "Raffreddare e idratare",
+"d": [
+"Fisiologica 0,9% · 1-2 L EV"
+],
+"n": "Nelle prime ore, poi diuresi 1-2 ml/kg/h se CK alta. Raffreddamento attivo fino a sotto 38,5 °C."
+},
+{
+"h": "Rigidità e agitazione",
+"d": [
+"Lorazepam · 1-2 mg EV"
+],
+"n": "In 2 min, ogni 4-6 h."
+},
+{
+"h": "Da moderata a grave",
+"d": [
+"Bromocriptina · 2,5 mg da sondino o per os ogni 8 h",
+"Dantrolene · 1-2,5 mg/kg EV"
+],
+"n": "Dantrolene: ogni flaconcino da 20 mg in 60 ml di acqua sterile, bolo rapido. Poi 1 mg/kg ogni 6 h, max 10 mg/kg/die."
+},
+{
+"h": "Sopra 41 °C o non respira",
+"d": [
+"Rocuronio · 1,2 mg/kg EV"
+],
+"n": "Intubare e curarizzare. Evitare la succinilcolina: iperkaliemia."
+}
+],
+"warn": [
+"Altro aloperidolo per l'agitazione",
+"Paracetamolo al posto del raffreddamento fisico",
+"Non misurare la CK in un paziente rigido con febbre",
+"Bromocriptina se possibile sindrome serotoninergica"
+],
+"call": [
+"Tutti → rianimazione",
+"Anuria, potassio ≥ 6 mEq/L o acidosi refrattaria → dialisi"
+],
+"out": [
+"Temperatura ogni 15-30 min",
+"CK, creatinina e potassio ogni 6-12 h",
+"Tromboprofilassi",
+"Nessun antipsicotico per almeno 2 settimane"
+],
+"kw": [
+"SNM",
+"rigidità",
+"ipertermia",
+"CK alta",
+"aloperidolo",
+"confusione"
+],
+"ref": "Goldfrank's Toxicologic Emergencies, Berman 2011"
+},
+{
+"id": "124",
+"sp": "psiq",
+"t": "Sindrome serotoninergica",
+"s": "Clono, tremore e agitazione dopo un farmaco serotoninergico",
+"sev": "high",
+"k": [
+[
+"Clono",
+"il segno chiave, controllare le caviglie"
+],
+[
+"< 24 h",
+"dal farmaco o dal cambio di dose"
+],
+[
+"41 °C",
+"intubare e curarizzare"
+]
+],
+"ask": [
+"Clono inducibile, spontaneo o oculare (criteri di Hunter)",
+"SSRI, IMAO, tramadolo, linezolid, MDMA, blu di metilene",
+"Temperatura interna",
+"CK, creatinina, potassio, EGA",
+"ECG: QRS e QT"
+],
+"pearl": "Rigidità più nelle gambe che nelle braccia, con clono e diarrea: serotonina.",
+"steps": [
+{
+"h": "Sospendere ogni farmaco serotoninergico",
+"d": [],
+"n": "La maggior parte dei casi lievi si risolve in 24 h solo così."
+},
+{
+"h": "Agitazione, tremore, PA alta",
+"d": [
+"Diazepam · 5-10 mg EV"
+],
+"n": "In 2-5 min, ripetere ogni 10 min fino all'effetto. Alternativa: lorazepam 2 mg EV."
+},
+{
+"h": "Moderata o nessuna risposta",
+"d": [
+"Ciproeptadina · 12 mg per os o da sondino"
+],
+"n": "Poi 2 mg ogni 2 h fino al miglioramento, poi 8 mg ogni 6 h. Max 32 mg/die."
+},
+{
+"h": "Ipotensione",
+"d": [
+"Noradrenalina · 0,05-0,1 mcg/kg/min EV"
+],
+"n": "8 mg in 250 ml di glucosata 5% (32 mcg/ml). In terapia con IMAO: mai dopamina."
+},
+{
+"h": "Sopra 41 °C o rigidità grave",
+"d": [
+"Rocuronio · 1,2 mg/kg EV"
+],
+"n": "Intubare, curarizzare e raffreddare attivamente. Il calore viene dal muscolo."
+}
+],
+"warn": [
+"Fentanil, tramadolo o petidina per dolore o sedazione",
+"Contenzione fisica: aumenta temperatura e lattati",
+"Paracetamolo per la febbre: non funziona",
+"Succinilcolina se iperkaliemia o rabdomiolisi"
+],
+"call": [
+"Temperatura sopra 38,5 °C, rigidità o instabile → rianimazione",
+"Dubbio con sindrome maligna → tossicologo"
+],
+"out": [
+"Clono in scomparsa",
+"Temperatura e CK ripetute",
+"Osservare ≥ 6 h se lieve, 24 h se moderata",
+"Interazione registrata"
+],
+"kw": [
+"tossicità da serotonina",
+"clono",
+"tremore",
+"iperreflessia",
+"SSRI",
+"MDMA",
+"diarrea"
+],
+"ref": "Hunter criteria 2003, Boyer NEJM 2005"
+}
+]

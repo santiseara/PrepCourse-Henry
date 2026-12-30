@@ -1,0 +1,662 @@
+9500	Nötrofil sayımını beklemek
+9501	Pü olmaması ve temiz grafi enfeksiyonu dışlamaz
+9502	MASCC < 21, hipotansiyon, yeni oksijen ihtiyacı → yatır; şok → YBÜ
+9503	Tüm vakalar → onkoloji veya hematoloji
+9504	Antibiyotiğe kadar geçen süre yazıldı
+9505	Sonraki doz order edildi
+9506	Düşük risk: telefon, hastaneye 1 saat mesafe, 24 saatte kontrol
+9507	kemoterapi
+9508	nötropeni
+9509	lösemi
+9510	Enfektif endokardit şüphesi
+9511	Kapak hastalığı, protez, cihaz, damar içi madde kullanımı veya yeni üfürümle ateş
+9512	3 kültür
+9513	stabilse antibiyotikten önce
+9514	Ateş + inme
+9515	Uzun PR
+9516	aort kökü apsesi
+9517	Ayrı venlerden üç set kan kültürü
+9518	EKG: PR aralığını karşılaştır
+9519	Ekokardiyografi: transtorasik, sonra transözofageal
+9520	Hemogram, CRP, kreatinin, tam idrar tahlili
+9521	Protez tarihi, diş işlemi, enjeksiyon
+9522	Stabil: önce kültür, antibiyotik ekibi bekleyebilir. Septik veya yetmezlikte: kültür al, hemen tedavi et.
+9523	Doğal kapak veya ≥ 12 aylık protez
+9524	Akut veya damar içi madde kullanımında S. aureus'u kapsa: seftriakson yerine flukloksasilin 4 saatte bir 2 g IV + gentamisin günde 3 mg/kg IV.
+9525	Protez < 12 ay veya sağlık bakımıyla ilişkili
+9526	Vankomisin · 12 saatte bir 15 mg/kg IV
+9527	Gentamisin · günde 3 mg/kg IV
+9528	Rifampisin · 8 saatte bir 300 mg PO veya IV
+9529	Rifampisine daha sonra, uzman önerisiyle başla.
+9530	Penisilin alerjisi, doğal kapak
+9531	Bu erken cerrahi demektir.
+9532	İnme
+9533	BT anjiyografi. Tromboliz yok; trombektomiyi düşün.
+9534	Kapak hastasında açıklanamayan ateşe oral antibiyotik: kültürler steril çıkar
+9535	Antikoagülan başlamak
+9536	Negatif transtorasik EKO dışlamaz
+9537	Kalp yetmezliği, AV blok, apse, emboli veya protez → kalp cerrahisi ve YBÜ
+9538	Tüm vakalar → yatır, endokardit ekibi
+9539	Kültürler saat ve bölgeyle etiketlendi
+9540	Günlük EKG
+9541	Kreatinin ve ilaç düzeyleri
+9542	endokardit
+9543	üfürüm
+9544	protez kapak
+9545	emboli
+9546	nedeni bilinmeyen ateş
+9547	Septik artrit
+9548	Hareket kaybıyla akut sıcak, şiş eklem
+9549	Önce aspire et
+9550	sonra antibiyotik
+9551	> 50.000/mm³
+9552	lökosit: şüpheli
+9553	Saatler önemli
+9554	kıkırdak için
+9555	Eklem sıvısı: Gram, kültür, hücre sayımı, kristal
+9556	Hemogram, CRP, kreatinin, ürik asit
+9557	Grafi; kalça için USG
+9558	Cinsel öykü: boğaz, üretra, serviks, rektum testleri
+9559	Kristal enfeksiyonu dışlamaz: gut ve sepsis aynı eklemde olabilir.
+9560	Temiz ciltten aspire et
+9561	%1 lidokain · yalnızca cilde 2-5 ml
+9562	Antikoagülan buna engel değildir.
+9563	Gram pozitif veya bir şey görülmedi
+9564	≤ 1 g/sa. MRSA'nın az olduğu bölge: sefazolin 8 saatte bir 2 g IV veya flukloksasilin 6 saatte bir 2 g IV.
+9565	Yaşlı, immünsüprese veya Gram negatif
+9566	Pseudomonas riski: yerine sefepim 8 saatte bir 2 g IV.
+9567	Genç, tendon tutulumu ve püstül: gonokok
+9568	Seftriakson · günde 1 g IV
+9569	Doksisiklin · 7 gün 12 saatte bir 100 mg PO
+9570	Klamidya dışlanmadıysa doksisiklin.
+9571	Eklemi drene et
+9572	Ortopedi: tekrarlayan aspirasyon, artroskopi veya açık. Kalça: ameliyathane.
+9573	Morfin · 2-4 mg IV, titre et
+9574	Stabil hastada aspirasyondan önce antibiyotik
+9575	Düşük hücre sayısı dışlamaz
+9576	Protez eklem: acilde aspire etme, ortopediyi ara
+9577	Tüm vakalar → hemen ortopedi, yatır
+9578	Sepsis → antibiyotiği geciktirme, YBÜ
+9579	Sıvı laboratuvarda, kristal istendi
+9580	Eklem atellendi
+9581	sıcak eklem
+9582	diz şişmesi
+9583	gut
+9584	artrit
+9585	gonokok, bel soğukluğu
+9586	Riskli erişkinde influenza ve COVID-19
+9587	Yaş, hastalık veya gebelik riskiyle viral solunum yolu enfeksiyonu
+9588	influenza ilaçları için en iyi dönem
+9589	≤ 5 gün
+9590	COVID oral antivirali
+9591	SpO₂ < %94
+9592	yatır ve tedavi et
+9593	İstirahatte ve yürürken SpO₂
+9594	İnfluenza ve SARS-CoV-2 testi
+9595	Kreatinin/eGFR
+9596	Kullandığı tüm ilaçlar: ritonavir etkileşimleri
+9597	Hipoksi veya ral varsa akciğer grafisi
+9598	Yüksek riskli veya yatan hasta: 48 saatten sonra bile, şüphede oseltamivir.
+9599	Oseltamivir · 5 gün 12 saatte bir 75 mg PO
+9600	KrKl 31-60: 12 saatte bir 30 mg. KrKl 11-30: günde 30 mg.
+9601	İnfluenza, ayaktan, tek doz
+9602	Baloksavir · 40 mg PO; ≥ 80 kg ise 80 mg
+9603	Gebelikte verme. Süt ürünü veya antiasitle birlikte alınmasın.
+9604	Yüksek riskli COVID-19, hipoksi yok, ≤ 5 gün
+9605	Nirmatrelvir/ritonavir · 5 gün 12 saatte bir 300/100 mg PO
+9606	eGFR 30-59: 12 saatte bir 150/100 mg. eGFR < 30: 1. gün bir kez 300/100 mg, sonra 4 gün günde 150/100 mg.
+9607	Etkileşim engelliyor, ≤ 7 gün
+9608	Remdesivir · 200 mg IV, sonra 2 gün günde 100 mg IV
+9609	30-120 dk'da.
+9610	Oksijen gereken COVID-19
+9611	Deksametazon · günde 6 mg PO veya IV, en fazla 10 gün
+9612	Hedef SpO₂ %92-96.
+9613	Hipoksisiz COVID-19'da deksametazon: zararlı
+9614	Simvastatin, amiodaron, rivaroksaban, takrolimusla nirmatrelvir/ritonavir: her ilacı kontrol et
+9615	Bakteriyel pnömoni bulgusu yokken antibiyotik
+9616	Düzeldikten sonra ikinci ateş: stafilokok pnömonisi
+9617	SpO₂ < %94, solunum sayısı > 24, konfüzyon → yatır
+9618	Artan oksijen ihtiyacı → YBÜ
+9619	Yürürken SpO₂ kaydedildi
+9620	Doz böbreğe göre ayarlandı
+9621	Nefes darlığı, göğüs ağrısı, konfüzyonda geri gelsin
+9622	grip
+9623	COVID, korona
+9624	oseltamivir
+9625	Paxlovid
+9626	Herhangi bir organ yetmezliği veya parazitemi > %10 (bağışık olmayanda ≥ %5) ile sıtma
+9627	2,4 mg/kg
+9628	artesunat IV
+9629	0, 12, 24 saat
+9630	ilk üç doz
+9631	hemen bak
+9632	Parazitemi %'siyle kalın damla ve ince yayma, hızlı test
+9633	Kan şekeri, kan gazı, laktat
+9634	Hemogram, kreatinin, bilirubin
+9635	Gebelik testi, G6PD, kilo, gidilen ülkeler
+9636	Tropik seyahat sonrası her ateş, 48-72 saatte üç negatif yaymaya kadar sıtmadır.
+9637	Gecikmeden
+9638	Artesunat · 0, 12 ve 24. saatte 2,4 mg/kg IV, sonra günde bir
+9639	1-2 dk'da yavaş bolus, taze hazırlanmış. En az 24 saat, maksimum 7 gün.
+9640	Artesunat yok
+9641	Artemeter · 3,2 mg/kg IM, sonra günde 1,6 mg/kg
+9642	veya kinin dihidroklorür · 20 mg tuz/kg IV, 4 saatte, sonra 8 saatte bir 10 mg tuz/kg
+9643	Kinin %5 dekstroz içinde, her doz 4 saatte, EKG ile. Yakında kinin veya meflokin aldıysa yükleme yok.
+9644	Sonra dekstroz infüzyonu.
+9645	Şok veya olası sepsis
+9646	Parazitemi ≤ %1 ve yiyebiliyor
+9647	Artemeter-lumefantrin · 80/480 mg PO
+9648	Son artesunattan 8-24 saat sonra başla: 0 ve 8. saat, sonra günde iki kez. 3 gün (DSÖ); falciparum 5 gün, 10 doz (CDC 2026).
+9649	İlk doz için tür tayinini beklemek
+9650	Bol sıvı: akciğer ödemi
+9651	Kinin IV puşe: ölümcül hipotansiyon ve hipoglisemi
+9652	Tüm vakalar → YBÜ ve enfeksiyon hastalıkları
+9653	Anüri veya dirençli asidoz → diyaliz
+9654	1-4 saatte bir kan şekeri
+9655	12 saatte bir parazitemi
+9656	4 hafta haftalık Hb: geç hemoliz
+9657	Vivax veya ovale ise G6PD sonrası primakin
+9658	sıtma, malarya
+9659	seyahat
+9660	falciparum
+9661	Afrika
+9662	Bilinç açıkken trismus, rijidite ve ağrılı spazmlar
+9663	Klinik
+9664	doğrulayan test yok
+9665	500 IU IM
+9666	insan immünoglobulini
+9667	laringospazm öldürür
+9668	Yara veya enjeksiyon, aşı öyküsü
+9669	Kan gazı, CK, kreatinin, K⁺
+9670	Kalsiyum: tetaniyi dışla
+9671	Antipsikotik veya metoklopramid? Distoni. Striknin?
+9672	Bilinç açık, ses veya dokunmayla tetiklenen spazm: epilepsi değil tetanoz.
+9673	Sessiz karanlık oda; hava yolu hazır
+9674	Spazm solunumu etkiliyorsa erken entübe et; trakeostomi planla.
+9675	Toksini nötralize et
+9676	İnsan tetanoz immünoglobulini · 500 IU IM, tek doz
+9677	Yaraya dokunmadan önce. Yoksa: IVIG 200-400 mg/kg.
+9678	Spazmı kontrol et
+9679	Diazepam · 5-10 mg yavaş IV, etkiye göre tekrarla
+9680	veya YBÜ'de titre edilen midazolam infüzyonu
+9681	Yüksek günlük dozlar olağandır.
+9682	Otonom fırtına veya süren spazm
+9683	Magnezyum sülfat · 5 g IV, 20 dk'da, sonra 2-3 g/sa
+9684	Patella refleksi kaybolursa veya böbrek yetmezliğinde azalt.
+9685	Kaynağı yok et
+9686	Metronidazol · 7-10 gün 6 saatte bir 500 mg IV
+9687	Her biri 20-30 dk'da. Sonra geniş debridman.
+9688	Aşıla
+9689	Tetanoz toksoid aşısı · 0,5 ml IM
+9690	Farklı bölgeye; hastalık bağışıklık bırakmaz.
+9691	Hipertansiyona tek başına propranolol: ani ölüm
+9692	Hava yolu desteği olmadan sedatifle magnezyum
+9693	İmmünoglobulinden önce debridman
+9694	Trismusu diş sorunu diye taburcu etmek
+9695	Yetersiz ventilasyon → entübe et, nondepolarizan ajanla paralize et
+9696	Saatlik refleks ve solunum sayısı
+9697	Sürekli kan basıncı
+9698	Günlük CK ve K⁺
+9699	Aşı serisi planlandı
+9700	çene kilitlenmesi
+9701	spazm, kasılma
+9702	opistotonus
+9703	yara
+9704	HIV temas sonrası profilaksi
+9705	72 saatten yakın olası HIV teması
+9706	sonrasında yarar yok
+9707	28 gün
+9708	tam kür
+9709	İlk doz hemen
+9710	laboratuvar sonucundan önce
+9711	Temas türü ve saati
+9712	Kaynak: durum, viral yük, tedavi
+9713	HIV antijen/antikor hızlı testi
+9714	Kreatinin, karaciğer enzimleri, hepatit B ve C
+9715	Gebelik testi; cinsel temassa sifiliz, gonore, klamidya
+9716	İlk dozu triyajda ver, evrak sonra.
+9717	Su ve sabun; göz veya ağız su veya SF ile
+9718	Sıkma, çamaşır suyu kullanma.
+9719	Endike mi?
+9720	Evet: pozitif veya durumu bilinmeyen yüksek riskli kaynağın kanı ya da genital sıvısıyla anal, vajinal, iğne veya mukoza teması. Hayır: idrar, tükürük, sağlam cilt veya viral yükü saptanamayan cinsel kaynak.
+9721	Tercih edilen, 28 gün
+9722	Biktegravir/emtrisitabin/tenofovir alafenamid · günde 50/200/25 mg PO
+9723	veya dolutegravir · günde 50 mg PO + tenofovir disoproksil/emtrisitabin · günde 300/200 mg PO (300 mg fumarat = 245 mg disoproksil)
+9724	KrKl < 50: tam doz tenofovir disoproksilden kaçın. KrKl < 30: uzman.
+9725	Hepatit B
+9726	Aşı · 1 erişkin dozu IM
+9727	Bağışık değilse. Kaynak pozitifse hepatit B immünoglobulini 0,06 ml/kg IM ekle.
+9728	Cinsel saldırı
+9729	Seftriakson · 500 mg IM
+9730	Metronidazol · 7 gün 12 saatte bir 500 mg PO
+9731	Ayrıca acil kontrasepsiyon.
+9732	İki ilaçlı rejim: üç ilaç kullan
+9733	Kalsiyum, demir, antiasit birlikte: emilimi engeller
+9734	Hepatit B'de aniden kesmek: alevlenme
+9735	Gebelik, böbrek hastalığı veya dirençli virüslü kaynak → hemen HIV uzmanı
+9736	İlk doz yutuldu
+9737	Tam 28 günlük ilaç verildi
+9738	4-6 ve 12. haftada HIV testi
+9739	Sonrasında PrEP öner
+9740	iğne batması
+9741	cinsel saldırı, tecavüz
+9742	HIV, AIDS
+9743	PEP, TSP
+9744	temas, maruziyet
+9745	prezervatif yırtıldı
+9746	Üst GİS kanaması, varis dışı
+9747	Portal hipertansiyon şüphesi olmadan hematemez veya melena
+9748	Hb < 7 g/dL
+9749	transfüze et
+9750	endoskopi
+9751	Skor 0-1
+9752	Glasgow-Blatchford: ev
+9753	Nabız, kan basıncı, şok indeksi
+9754	Hemogram, üre, kreatinin, koagülasyon, laktat
+9755	Kan grubu ve cross-match
+9756	50 yaş üstü veya kalp hastasıysa EKG
+9757	NSAİİ, aspirin, antikoagülan, karaciğer hastalığı?
+9758	Masif kanamada erken hemoglobin normal olabilir. Nabza ve laktata güven.
+9759	İki geniş damar yolu, oral kapalı
+9760	Hipotansifse dengeli kristaloid · 500 ml IV
+9761	Sonra litrelerce sıvı değil, erken kan.
+9762	Transfüze et
+9763	Eritrosit · hedef Hb 7-9 g/dL
+9764	Kalp hastalığı: eşik 8 g/dL. Kan kaybından ölmek üzere: masif transfüzyon.
+9765	Asit baskılama
+9766	Pantoprazol · 80 mg IV, 5 dk'da
+9767	Sonra 8 mg/sa veya 12 saatte bir 40 mg IV
+9768	100 ml %0,9 NaCl içinde 80 mg = 0,8 mg/ml, 10 ml/sa.
+9769	Mideyi temizle
+9770	Eritromisin · 250 mg IV, 20-30 dk'da
+9771	Endoskopiden 30-120 dk önce. QT'ye bak.
+9772	Ara ver. Yalnızca hayatı tehdit ediyorsa geri çevir. Trombosit < 50.000/mm³ ve kanıyorsa: transfüze et.
+9773	Resüsitasyondan sonra endoskopi
+9774	24 saat içinde; resüsitasyona rağmen anstabilse daha erken.
+9775	Traneksamik asit: yararı yok, daha çok tromboz
+9776	Hb normal diye melenayı taburcu etmek
+9777	INR < 2,5 için endoskopiyi geciktirmek
+9778	Sekonder koruma aspirinini 3-5 günden uzun kesmek
+9779	Şok, süren hematemez → YBÜ, hemen endoskopi, hava yolu risk altındaysa entübe et
+9780	Endoskopi başarısız → girişimsel radyoloji veya cerrahi
+9781	Önceden aort grefti → BT anjiyografi, damar cerrahisi
+9782	4-6 saatte bir Hb
+9783	Cross-match yapılmış üniteler hazır
+9784	Yeniden kanama planı yazıldı
+9785	H. pylori testi istendi
+9786	melena
+9787	hematemez, kan kusma
+9788	ülser
+9789	siyah dışkı
+9790	NSAİİ
+9791	Varis kanaması
+9792	Bilinen veya şüpheli sirozda üst GİS kanaması
+9793	Önce ilaç
+9794	endoskopiden önce
+9795	≤ 12 saat
+9796	Hb 7-8 g/dL
+9797	aşma
+9798	Hemogram, koagülasyon, kreatinin, Na⁺, bilirubin
+9799	Laktat, kan kültürü
+9800	Asit var mı? Tanısal parasentez
+9801	Bilinç durumu, Child-Pugh skoru
+9802	Şüphede vazoaktif ilaç ve antibiyotik: ikisi de ölümü azaltır.
+9803	Masif hematemez veya uykuya eğilim varsa entübe et.
+9804	Kısıtlı transfüzyon
+9805	Hedef 7-8. Kristaloid 250-500 ml yalnızca hipotansifse.
+9806	Vazoaktif ilaç, bunlardan biri
+9807	Oktreotid · 50 mcg IV bolus, sonra 50 mcg/sa
+9808	veya terlipressin · 4 saatte bir 2 mg IV (< 50 kg ise 1 mg)
+9809	veya somatostatin · 250 mcg IV bolus, sonra 250 mcg/sa
+9810	2-5 gün. Oktreotid 250 ml'de 500 mcg = 25 ml/sa.
+9811	Seftriakson · 24 saatte bir 1 g IV, en fazla 7 gün
+9812	Endoskopiden önce
+9813	30-120 dk önce. QT'ye bak.
+9814	Ensefalopatiyi önle
+9815	Laktuloz · 6-8 saatte bir 30 ml PO veya sondadan
+9816	Hedef günde 2-3 yumuşak dışkı.
+9817	Fazla transfüzyon: portal basıncı artırır, yeniden kanatır
+9818	INR düzeltmek için plazma: yararsız, hacim yükler
+9819	SpO₂ < %90, koroner veya ekstremite iskemisinde terlipressin: kontrendike
+9820	Aktif kanamada beta bloker
+9821	Tüm vakalar → YBÜ ve endoskopi
+9822	Kontrolsüz → balon ≤ 24 saat veya özofagus stenti, sonra TIPS
+9823	Child-Pugh C 10-13 veya aktif kanamalı B > 7 → 72 saat içinde preemptif TIPS
+9824	Terlipressinde SpO₂, EKG ve Na⁺
+9825	2-5. günden sonra beta bloker planlandı
+9826	siroz
+9827	varis
+9828	portal hipertansiyon
+9829	Alt GİS kanaması
+9830	Rektumdan taze kan veya pıhtı
+9831	Şok indeksi ≥ 1
+9832	hemen BT anjiyografi
+9833	Oakland ≤ 8
+9834	eve gitmesi güvenli
+9835	7'de 1
+9836	kaynak üst GİS
+9837	Rektal tuşe ve anoskopi
+9838	Hemogram, kreatinin, koagülasyon, laktat
+9839	NSAİİ, antiagregan, antikoagülan?
+9840	Hipotansiyonla kırmızı kan: önce üst GİS'i düşün ve ara.
+9841	Erken eritrosit
+9842	Sonra kanarken BT anjiyografi, pozitifse embolizasyon.
+9843	Kalp hastalığı: < 8 g/dL.
+9844	Üst kaynak şüphesi
+9845	Önce üst endoskopi.
+9846	Ara ver. Hayatı tehdit ediyorsa: antikoagülan geri çevirme protokolüne göre geri çevir.
+9847	Stabil, yatan hasta: kolonoskopi
+9848	Polietilen glikol · 4 L PO, 3-4 saatte
+9849	Acil değil: yatış sırasında. Kusma riski: sondadan, baş yukarıda.
+9850	Oakland ≤ 8, kanama durdu
+9851	Ev; 50 yaş üstü veya alarm bulgusu varsa 2 hafta içinde ayaktan kolonoskopi.
+9852	Muayene etmeden hemoroide bağlamak
+9853	Traneksamik asit: yararı yok
+9854	Divertikül kanamasından sonra NSAİİ'ye yeniden başlamak
+9855	Orantısız ağrı ve kan: iskemi, hemen BT
+9856	Şok indeksi ≥ 1 veya > 4 ünite → YBÜ ve girişimsel radyoloji
+9857	Aort grefti → damar cerrahisi
+9858	Embolizasyon başarısız → cerrahi
+9859	6 saatte bir Hb
+9860	Dışkı takibi yapıldı
+9861	Sekonder koruma aspirini sürdürüldü
+9862	Antikoagülana yeniden başlama tarihi, genelde 7. güne kadar
+9863	rektal kanama, makattan kan
+9864	hematokezya
+9865	divertikül
+9866	hemoroid, basur
+9867	kolit
+9868	Akut pankreatit
+9869	Lipaz normalin ≥ 3 katıyla epigastrik ağrı
+9870	3'ten 2'si
+9871	ağrı, lipaz × 3, görüntüleme
+9872	1,5 ml/kg/sa
+9873	sıvı, daha fazla değil
+9874	yemeye başla
+9875	Lipaz (bir kez: tekrarlama)
+9876	Karaciğer enzimleri, bilirubin, kalsiyum, trigliserid
+9877	Hemogram, üre, kreatinin, laktatlı gaz
+9878	Biliyer USG
+9879	EKG; akciğer grafisi
+9880	Ağırlığı lipaz değeri değil, 48 saat belirler. Üre, hematokrit ve solunumu izle.
+9881	Sıvı, ölçülü
+9882	Kuruysa Ringer laktat · 10 ml/kg IV, 2 saatte
+9883	Sonra 1,5 ml/kg/sa IV
+9884	12, 24, 48. saatte yeniden değerlendir. Yüklenmişse kes.
+9885	Parasetamol · 6 saatte bir 1 g IV
+9886	Morfin · 5-10 dk'da bir 2-4 mg IV, titre et
+9887	Opioidler burada güvenlidir.
+9888	Ondansetron · 8 saatte bir 4 mg IV
+9889	Erken besle
+9890	Tolere ettikçe az yağlı katı diyet. 3-5. güne kadar olmuyorsa: parenteral değil, nazogastrik sonda.
+9891	Kolanjit
+9892	24 saat içinde ERCP.
+9893	Trigliserid > 1000 mg/dL (11,3 mmol/L)
+9894	Regüler insülin · 0,1 ünite/kg/sa IV + %5-10 dekstroz
+9895	Hiperglisemi varsa veya ağırsa. Saatlik K⁺ ve kan şekeri.
+9896	Agresif hidrasyon: yararsız, solunum yetmezliği yapar
+9897	Nekroz olsa bile profilaktik antibiyotik
+9898	Tanı netken 1. gün BT
+9899	İnferior infarktüs, perfore ülser, anevrizmayı atlamak
+9900	Organ yetmezliği > 48 saat, SpO₂ < %90, şok → YBÜ
+9901	Safra taşı → cerrahi: aynı yatışta kolesistektomi
+9902	12-24. saatte üre, hematokrit, kreatinin
+9903	4 saatte bir SpO₂
+9904	Tromboprofilaksi başlandı
+9905	epigastrik ağrı, mide ağrısı
+9906	lipaz
+9907	Dehidratasyonlu akut gastroenterit
+9908	Sıvı kaybıyla akut ishal ve kusma
+9909	Önce oral
+9910	yutabiliyorsa
+9911	Kan veya ateş
+9912	kültür, loperamid yok
+9913	Az idrar
+9914	orta dehidratasyon
+9915	Vital bulgular, kilo
+9916	Orta dehidratasyon veya yaşlıysa K⁺, Na⁺, kreatinin
+9917	Kan, ateş, > 7 gün veya salgın varsa dışkı kültürü/PCR
+9918	Son 3 ayda antibiyotik? C. difficile
+9919	İshalsiz kusma: obstrüksiyon, infarktüs, ketoasidoz, gebelik?
+9920	Oral rehidratasyon sıvısı · 4 saatte 2-4 L, küçük yudumlarla
+9921	Sonra her sulu dışkıdan sonra 200-400 ml.
+9922	Ondansetron · 4-8 mg PO veya 4 mg IV, 2-5 dk'da
+9923	20-30 dk'da oral yeniden dene.
+9924	Ağır veya şok
+9925	Ringer laktat · 30 dk'da 30 ml/kg IV
+9926	Sonra 70 ml/kg, 2,5 saatte
+9927	Kolera tipi kayıp. Yaşlı veya kalp hastası: 500 ml boluslar ve yeniden değerlendir.
+9928	Potasyum klorür · 20-40 mEq PO
+9929	< 3,0 ise: IV, ≤ 10 mEq/sa.
+9930	Sulu, ateş veya kan yok
+9931	Loperamid · 4 mg PO, sonra her dışkıdan sonra 2 mg
+9932	Maksimum 16 mg/gün, 2 gün.
+9933	Dizanteri veya ağır turist ishali
+9934	Azitromisin · 1 g PO tek doz veya 3 gün günde 500 mg
+9935	STEC (E. coli O157) şüphesinde antibiyotik veya loperamid: hemolitik üremik sendrom
+9936	Yaşlıda ağrıya gastroenterit demek: iskemi
+9937	Dehidrateyken ADE inhibitörü, diüretik, metformin, SGLT2'ye devam etmek
+9938	Şok, kreatininde ikiye katlanma, Na⁺ < 125 veya içemiyor → yatır
+9939	Sert veya çok ağrılı batın → cerrah
+9940	Kusmadan ≥ 500 ml içti
+9941	İdrar yaptı
+9942	Kan, bayılma, 8 saat idrar yapamamada geri gelsin
+9943	gıda zehirlenmesi
+9944	Clostridioides difficile enfeksiyonu
+9945	Pozitif C. difficile testiyle 24 saatte ≥ 3 sulu dışkı
+9946	≥ 15.000/mm³
+9947	lökosit: ağır
+9948	> 1,5 mg/dL
+9949	kreatinin: ağır
+9950	İleus, şok
+9951	fulminan
+9952	Dışkıda toksin/PCR: yalnızca şekilsiz dışkı, laksatif almamış
+9953	Hemogram, kreatinin, laktat, albümin
+9954	Distandü veya ağrılıysa batın BT
+9955	Son 3 ayda antibiyotik, PPİ
+9956	Antibiyotik altında çok yüksek lökosit: ishal olmasa da C. difficile düşün.
+9957	Mümkünse sorumlu antibiyotiği kes
+9958	PPİ'yi gözden geçir.
+9959	İlk atak, ağır olsun olmasın
+9960	Fidaksomisin · 10 gün 12 saatte bir 200 mg PO
+9961	veya vankomisin · 10 gün 6 saatte bir 125 mg PO
+9962	İkisi de yok, ağır değil
+9963	Metronidazol · 10-14 gün 8 saatte bir 500 mg PO
+9964	Fulminan: hipotansiyon, ileus, megakolon
+9965	Vankomisin · 6 saatte bir 500 mg PO veya sondadan
+9966	Metronidazol · 8 saatte bir 500 mg IV
+9967	İleus: 6 saatte bir 100 ml %0,9 NaCl içinde rektal vankomisin 500 mg ekle.
+9968	Nüks
+9969	veya azalan dozlarda vankomisin
+9970	Sonra enfeksiyon hastalıkları: mikrobiyota tedavisi.
+9971	Dehidratasyon
+9972	Dengeli kristaloid · 500-1000 ml IV
+9973	K⁺ ve Mg²⁺'u düzelt.
+9974	Vankomisin IV: kolona ulaşmaz
+9975	Ağır hastalıkta loperamid veya opioid: megakolon
+9976	Alkollü jel sporu öldürmez: su ve sabun
+9977	İyileşme için testi tekrarlamak
+9978	Fulminan, laktat > 2,2 mmol/L veya lökosit > 50.000 → YBÜ ve cerrah
+9979	Kolon > 6 cm veya peritonit → hemen cerrah
+9980	Tek kişilik oda, eldiven ve önlük
+9981	Günlük dışkı sayısı ve batın muayenesi
+9982	24. saatte kreatinin
+9983	C. diff, klostridyum
+9984	antibiyotikler
+9985	megakolon
+9986	hastane
+9987	Spontan bakteriyel peritonit
+9988	Asitli siroz ve herhangi bir kötüleşme
+9989	≥ 250/mm³
+9990	asitte nötrofil
+9991	böbrek yetmezliğini önler
+9992	Herkese ponksiyon
+9993	asitle yatan
+9994	Hemen parasentez: hücre sayımı, kültür, albümin, protein
+9995	Sıvıyı yatak başında kan kültürü şişesine ek
+9996	Kan kültürü, kreatinin, Na⁺, bilirubin
+9997	Hemogram, koagülasyon
+9998	Üçte birinde ateş veya ağrı yoktur. Tek bulgu konfüzyon veya kreatinin artışı olabilir.
+9999	Antibiyotikten önce ponksiyon, aynı saatte
+10000	Yüksek INR veya düşük trombosit engel değildir; plazma gerekmez.
+10001	Toplum kökenli
+10002	Seftriakson · 24 saatte bir 2 g IV
+10003	veya sefotaksim · 8 saatte bir 2 g IV
+10004	5-7 gün.
+10005	Nozokomiyal, yakında antibiyotik veya şok
+10006	MRSA riski varsa vankomisin 25-30 mg/kg IV ekle.
+10007	%20 albümin · 6 saat içinde 1,5 g/kg IV
+10008	3. gün: 1 g/kg IV
+10009	70 kg: 105 g = 525 ml, sonra 70 g. Yavaş; akciğer ödemine dikkat.
+10010	Diüretik, NSAİİ, ADE inhibitörü; sistolik < 90 mmHg ise beta blokere ara ver.
+10011	Sonrasında: korunma
+10012	Siprofloksasin · günde 500 mg PO
+10013	Uzun süreli, hepatoloji kararıyla.
+10014	INR 2,5 diye ponksiyon yapmamak
+10015	Aminoglikozid: böbrek yetmezliği
+10016	Birden çok bakteri, glukoz < 50 mg/dL veya protein > 1 g/dL: perforasyon, BT
+10017	Şok, yükselen kreatinin, ensefalopati ≥ evre 3 → YBÜ
+10018	Sekonder peritonit şüphesi → cerrah ve BT
+10019	İlk atak → nakil değerlendirmesi
+10020	48. saatte ponksiyon tekrarı: nötrofil ≥ %25 düşmüş
+10021	3. gün albümini order edildi
+10022	Ensefalopati varsa laktuloz
+10023	asit, karında su
+10024	Hepatik ensefalopati
+10025	Konfüzyon, asteriksis veya komayla siroz
+10026	Tetikleyiciyi bul
+10027	10'da 9'unda vardır
+10028	2-3 dışkı/gün
+10029	laktuloz hedefi
+10030	hava yolunu koru
+10031	Na⁺, K⁺, kreatinin, hemogram, koagülasyon
+10032	Asit varsa parasentez
+10033	Rektal tuşe: kan, kabızlık
+10034	İlk atak, düşme, fokal bulgu veya düzelmeme varsa beyin BT
+10035	Amonyak tanı koydurmaz; normal değer başka neden aratır.
+10036	Evre 3-4 veya kusma: baş yukarıda, entübasyonu düşün.
+10037	Kanama, enfeksiyon, kabızlık, sedatif, diüretik, düşük K⁺ veya Na⁺.
+10038	Laktuloz · dışkılayana kadar 1-2 saatte bir 30 ml (20 g) PO
+10039	Sonra 8-12 saatte bir 15-30 ml
+10040	Yutamıyor
+10041	Laktuloz lavmanı · 700 ml suda 300 ml, 30-60 dk tut
+10042	4-6 saatte bir tekrarla. Veya nazogastrik sondadan.
+10043	İkinci atak veya yavaş yanıt
+10044	Rifaksimin ekle · 12 saatte bir 550 mg PO
+10045	Veya yerel ürüne göre 8 saatte bir 400 mg.
+10046	Potasyum klorür · 40 mEq PO
+10047	< 3,5 ise K⁺. Alkol veya malnütrisyon varsa tiamin.
+10048	Ajitasyona benzodiazepin: koma; tehlikeliyse QT kontrolüyle haloperidol 0,5-1 mg
+10049	Fazla laktuloz: dehidratasyon, hipernatremi, kötüleştirir
+10050	Protein kısıtlaması: zararlı
+10051	Karaciğere bağlamak: subdural, hipoglisemi, Wernicke, alkol yoksunluğu
+10052	Evre 3-4 → YBÜ
+10053	24-48 saatte düzelme yok → beyin BT ve yeniden düşün
+10054	Tekrarlayan → hepatoloji, nakil
+10055	Dışkı sayıldı
+10056	Her nöbette yönelim ve asteriksis
+10057	Günlük Na⁺ ve K⁺
+10058	Aile laktuloz hedefini biliyor; araç kullanmak yok
+10059	asteriksis
+10060	amonyak
+10061	flapping tremor
+10062	Akut karaciğer yetmezliği
+10063	Önceden siroz olmadan sarılık, INR ≥ 1,5 ve ensefalopati
+10064	INR ≥ 1,5
+10065	ve herhangi bir konfüzyon
+10066	Erken NAC
+10067	neden bilinmese bile
+10068	Nakil
+10069	bugün ara
+10070	INR, kan şekeri, laktatlı gaz, amonyak
+10071	Karaciğer enzimleri, bilirubin, kreatinin, fosfat
+10072	Parasetamol düzeyi, toksikoloji, gebelik testi
+10073	Hepatit A, B, E, HSV; otoantikorlar, seruloplazmin
+10074	Karaciğer Doppler USG
+10075	Prognozun INR'dir: kanama yoksa plazma yok.
+10076	150 mg/kg IV, 1 saatte
+10077	Sonra 50 mg/kg, 4 saatte
+10078	Sonra 100 mg/kg, 16 saatte
+10079	200, 500 ve 1000 ml %5 dekstroz içinde. Kilo üst sınırı 110 kg. INR < 2 olana kadar son hızla sürdür.
+10080	Hedef 140-180 mg/dL (7,8-10 mmol/L). Saatte bir bak.
+10081	Ensefalopati evre 3-4: entübe et
+10082	%3 NaCl · Na⁺ 145-150 mEq/L kalacak şekilde
+10083	Baş 30°, en az uyaran.
+10084	Dilate pupil, postür alma
+10085	%20 mannitol · 0,5-1 g/kg IV, 15-20 dk'da
+10086	Osmolalite < 320 mOsm/kg ve idrar varsa.
+10087	Dirençliyse sonra hidrokortizon 6 saatte bir 50 mg.
+10088	Amonyak > 150 mikromol/L veya anüri
+10089	Erken sürekli renal replasman.
+10090	Profilaktik plazma: prognozu gizler
+10091	Erken ajitasyona sedatif
+10092	Hipoglisemiyi atlamak: tekrarlar
+10093	Tüm vakalar → bugün YBÜ ve nakil merkezi
+10094	Parasetamol: sıvıdan sonra pH < 7,3 veya INR > 6,5 + kreatinin > 3,4 mg/dL (300 mikromol/L) + evre 3-4 → acil nakil listesi
+10095	Saatlik kan şekeri ve nörolojik muayene
+10096	6 saatte bir INR, laktat
+10097	Fosfat, K⁺ yerine kondu
+10098	Evre 3'ten önce sevk
+10099	parasetamol
+10100	mantar
+10101	koagülopati
+10102	Ağır alkolik hepatit
+10103	Ağır içicide yeni sarılık, diskriminant fonksiyon ≥ 32
+10104	diskriminant fonksiyon: ağır
+10105	MELD > 20
+10106	prednizolonu düşün
+10107	7. gün
+10108	Lille skoru: kes veya devam et
+10109	Bilirubin, AST, ALT (AST/ALT > 1,5, ikisi de < 400)
+10110	INR/protrombin zamanı, kreatinin, hemogram
+10111	Kan ve idrar kültürü, akciğer grafisi, asit ponksiyonu
+10112	USG; hepatit B, C, HIV
+10113	Son içki ve yoksunluk bulguları
+10114	Ateş ve yüksek lökosit hepatitin kendisi olabilir: steroidden önce kültür al.
+10115	Diskriminant fonksiyon
+10116	4,6 × (protrombin zamanı − kontrol, sn) + bilirubin, mg/dL.
+10117	Dekstrozdan önce vitaminler
+10118	Tiamin · günde 200-500 mg IV
+10119	Folik asit · günde 1 mg PO
+10120	Wernicke bulguları: 8 saatte bir 500 mg IV.
+10121	Yoksunluk
+10122	Lorazepam · 1-2 mg PO veya IV, CIWA-Ar skoruna göre
+10123	Diazepama tercih edilir.
+10124	Ağır ve kontrendikasyon yok
+10125	Prednizolon · 28 gün günde 40 mg PO
+10126	veya metilprednizolon · günde 32 mg IV
+10127	Lille > 0,45 ise 7. gün kes. Hepatolojiyle.
+10128	Prednizolona eklenebilir
+10129	Asetilsistein · 5 gün IV
+10130	Yerel protokole göre.
+10131	Besle
+10132	30-35 kcal/kg/gün ve protein 1,2-1,5 g/kg/gün; alım kötüyse sonda.
+10133	Kontrolsüz enfeksiyon, aktif GİS kanaması, kreatinin > 2,5 mg/dL veya tedavisiz hepatit B varken steroid
+10134	ALT > 400: başka neden ara
+10135	NSAİİ, aminoglikozid, fazla diüretik: böbrek yetmezliği
+10136	Ensefalopati, böbrek hasarı veya MELD > 30 → YBÜ veya karaciğer ünitesi
+10137	7. gün yanıt yok → erken nakil veya palyatif ekip
+10138	Günlük kreatinin ve Na⁺
+10139	Lille tarihi dosyada
+10140	Taburculuktan önce alkol tedavisi başlandı
+10141	hepatit
+10142	Maddrey
+10143	karaciğer
+10144	Dirençli kusma
+10145	Durmayan kusma: tedavi et ve nedeni bul
+10146	Önce QT
+10147	ikinci ilaçtan önce
+10148	Tanı değildir
+10149	Düşük K⁺, Mg²⁺
+10150	ikisini de yerine koy
+10151	EKG: QT ve iskemi
+10152	Kan şekeri, keton, K⁺, Na⁺, kreatinin, gaz
+10153	Lipaz, karaciğer enzimleri, kalsiyum
+10154	Karın, herni bölgeleri, baş ağrısı, ilaçlar, esrar
+10155	Gastroenterit yazmadan önce infarktüs, ketoasidoz, obstrüksiyon, gebelik, kafa içi basınç artışı ve zehirlenmeyi dışla.
+10156	Dengeli kristaloid veya %0,9 NaCl · 1 L IV, 1 saatte
+10157	Kalp veya böbrek yetmezliğinde daha yavaş.
+10158	15-30. dk'da bir kez tekrarlanabilir. PO/ağızda dağılan 4-8 mg.
+10159	İkinci basamak, farklı sınıf
+10160	Metoklopramid · 10 mg IV, 15 dk'da
+10161	Maksimum 30 mg/gün. Barsak obstrüksiyonu veya Parkinson'da verme.

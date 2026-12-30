@@ -1,0 +1,1520 @@
+[
+{
+"id": "141",
+"sp": "trauma",
+"t": "Traumatisé grave : ABCDE",
+"s": "Mécanisme à haute énergie, choc, ou deux régions lésées ou plus",
+"sev": "max",
+"k": [
+[
+"x-A-B-C-D-E",
+"traiter avant de passer à la suite"
+],
+[
+"< 3 h",
+"fenêtre de l'acide tranexamique"
+],
+[
+"1:1:1",
+"plasma, plaquettes, CGR"
+]
+],
+"ask": [
+"eFAST, radio de thorax et bassin au déchocage",
+"Groupe et RAI, NFS, INR, fibrinogène",
+"Gaz du sang : lactate, déficit de base, calcium ionisé",
+"hCG si femme en âge de procréer"
+],
+"pearl": "Le choc du traumatisé est hémorragique jusqu'à preuve du contraire : thorax, abdomen, bassin, os longs, sol.",
+"steps": [
+{
+"h": "x · Hémorragie externe",
+"d": [],
+"n": "Compression directe, méchage, garrot avec heure notée."
+},
+{
+"h": "A · Voies aériennes et rachis cervical",
+"d": [
+"Kétamine · 1 mg/kg IV (0,5 mg/kg si choc)",
+"Rocuronium · 1,2 mg/kg IV"
+],
+"n": "Intuber si Glasgow ≤ 8 ou voies aériennes menacées. Si choc, réanimer d'abord."
+},
+{
+"h": "B · Respiration",
+"d": [],
+"n": "SpO₂ ≥ 94 %. Pneumothorax compressif : décomprimer maintenant, 4e-5e espace intercostal en avant de la ligne axillaire moyenne, puis drain thoracique."
+},
+{
+"h": "C · Circulation",
+"d": [
+"Acide tranexamique · 1 g IV dans 100 ml de NaCl isotonique en 10 min",
+"Puis acide tranexamique · 1 g IV dans 500 ml de NaCl isotonique en 8 h",
+"Gluconate de calcium 10 % · 30 ml IV en 10 min"
+],
+"n": "Deux VVP de gros calibre, sang tôt, cristalloïdes ≤ 1 L. PAS 80-90 mmHg jusqu'au contrôle du saignement."
+},
+{
+"h": "D · Neurologique",
+"d": [],
+"n": "Glasgow, pupilles, glycémie. Si traumatisme crânien : PAS ≥ 110 mmHg."
+},
+{
+"h": "E · Exposition",
+"d": [],
+"n": "Déshabiller, retourner en bloc, réchauffer à ≥ 36 °C."
+}
+],
+"warn": [
+"Scanner chez un patient instable",
+"Hypotension permissive en cas de traumatisme crânien ou médullaire",
+"Litres de NaCl : dilution, hypothermie",
+"Acide tranexamique après 3 h : peut augmenter les décès par hémorragie"
+],
+"call": [
+"Choc avec FAST positive → bloc opératoire maintenant",
+"Ni chirurgien, ni neurochirurgien, ni sang → transférer tôt, sans finir le scanner"
+],
+"out": [
+"Réévalué de x à E",
+"Statut antitétanique vérifié",
+"Lactate et calcium ionisé recontrôlés"
+],
+"kw": [
+"polytraumatisé",
+"accident de voiture",
+"chute de grande hauteur",
+"choc hémorragique",
+"transfusion massive"
+],
+"ref": "ATLS 11th ed. 2025, European major bleeding guideline 2023, CRASH-2"
+},
+{
+"id": "142",
+"sp": "trauma",
+"t": "Traumatisme crânien grave",
+"s": "Traumatisme crânien avec Glasgow ≤ 8 après réanimation",
+"sev": "max",
+"k": [
+[
+"Glasgow ≤ 8",
+"intuber"
+],
+[
+"PAS ≥ 110",
+"un seul épisode d'hypotension aggrave le pronostic"
+],
+[
+"PaCO₂ 35-40",
+"mmHg, objectif habituel"
+]
+],
+"ask": [
+"Scanner cérébral et cervical immédiat",
+"Glycémie, sodium, gaz du sang",
+"INR, plaquettes, fibrinogène, groupe et RAI",
+"Glasgow et pupilles avant sédation"
+],
+"pearl": "L'hypoxie et l'hypotension tuent plus de cerveau que l'impact initial. Corriger les deux avant le scanner.",
+"steps": [
+{
+"h": "Voies aériennes et oxygène",
+"d": [
+"Kétamine · 1-2 mg/kg IV",
+"Rocuronium · 1,2 mg/kg IV"
+],
+"n": "SpO₂ ≥ 94 %. Maintien cervical. Kétamine à demi-dose si choc."
+},
+{
+"h": "Protéger la perfusion",
+"d": [
+"Noradrénaline · 0,05-0,5 mcg/kg/min IV"
+],
+"n": "NaCl isotonique d'abord. Noradrénaline : 8 mg dans 250 ml de glucosé 5 % (32 mcg/ml)."
+},
+{
+"h": "Dans les 2-3 h du traumatisme",
+"d": [
+"Acide tranexamique · 1 g IV dans 100 ml de NaCl isotonique en 10 min",
+"Puis acide tranexamique · 1 g IV dans 500 ml de NaCl isotonique en 8 h"
+],
+"n": "Bénéfice maximal si Glasgow 9-12 ou pupilles réactives. Option NICE : dose unique de 2 g dans les 2 h."
+},
+{
+"h": "Mydriase ou Cushing : engagement",
+"d": [
+"NaCl 3 % · 250 ml IV en 15-20 min",
+"ou Mannitol 20 % · 0,5-1 g/kg IV en 15-20 min"
+],
+"n": "Tête à 30°, collier desserré. PaCO₂ 30-35 mmHg brièvement, en attente seulement."
+},
+{
+"h": "Prévenir les crises précoces",
+"d": [
+"Lévétiracétam · 1 g IV dans 100 ml de NaCl isotonique en 15 min",
+"Puis lévétiracétam · 500-1000 mg toutes les 12 h"
+],
+"n": "Maximum 7 jours si pas de crise."
+}
+],
+"warn": [
+"Corticoïdes : augmentent la mortalité",
+"Mannitol si hypotension : préférer le sérum salé hypertonique",
+"Hyperventilation prolongée : ischémie cérébrale",
+"Glucosé 5 % ou solutés hypotoniques : plus d'œdème"
+],
+"call": [
+"Tout Glasgow ≤ 8, lésion au scanner ou anisocorie → neurochirurgie maintenant",
+"Pas de neurochirurgie sur place → transférer intubé"
+],
+"out": [
+"Glasgow et pupilles toutes les 15 min",
+"Température < 38 °C",
+"Glycémie 100-180 mg/dL (5,6-10 mmol/L)"
+],
+"kw": [
+"TCG",
+"coma",
+"anisocorie",
+"engagement cérébral",
+"hypertension intracrânienne"
+],
+"ref": "Brain Trauma Foundation 4th ed. 2016, NICE NG232 2023, CRASH-3"
+},
+{
+"id": "143",
+"sp": "trauma",
+"t": "Traumatisme crânien léger : qui scanner",
+"s": "Glasgow 13-15 après un choc à la tête",
+"sev": "mod",
+"k": [
+[
+"≥ 65 ans",
+"Scanner si PC ou amnésie"
+],
+[
+"≥ 2 vomissements",
+"critère de haut risque"
+],
+[
+"Glasgow < 15",
+"à 2 h : scanner"
+]
+],
+"ask": [
+"Heure exacte, mécanisme, perte de connaissance, amnésie",
+"Anticoagulant, antiagrégant, trouble de l'hémostase, alcool",
+"Glasgow maintenant et à 2 h, examen neurologique",
+"Cou : faut-il aussi un scanner ?"
+],
+"pearl": "La règle canadienne ne vaut que pour Glasgow 13-15 avec perte de connaissance, amnésie ou désorientation, âge ≥ 16, sans anticoagulant ni convulsions.",
+"steps": [
+{
+"h": "Scanner dans 1 h",
+"d": [],
+"n": "Glasgow < 15 à 2 h, suspicion de fracture ouverte, d'embarrure ou de la base du crâne, ≥ 2 vomissements, convulsions ou déficit focal."
+},
+{
+"h": "Scanner dans les 8 h",
+"d": [],
+"n": "Perte de connaissance ou amnésie plus : âge ≥ 65, amnésie ≥ 30 min avant l'impact, ou mécanisme dangereux (piéton renversé, éjection, chute > 1 m ou 5 marches)."
+},
+{
+"h": "Aucun critère",
+"d": [],
+"n": "Pas de scanner. Glasgow 15, examen normal et adulte responsable à domicile → sortie."
+},
+{
+"h": "Symptômes",
+"d": [
+"Paracétamol · 1 g PO toutes les 6-8 h, max 4 g/jour",
+"Ondansétron · 4 mg PO ou IV en 2-5 min"
+],
+"n": "Les vomissements restent un critère de scanner après l'ondansétron."
+}
+],
+"warn": [
+"Attribuer un Glasgow bas à l'alcool : scanner si pas d'amélioration",
+"Appliquer la règle aux patients anticoagulés",
+"Radio de crâne pour exclure un saignement",
+"Laisser rentrer un patient seul à domicile"
+],
+"call": [
+"Tout saignement ou fracture au scanner → neurochirurgie",
+"Baisse du Glasgow, nouveaux vomissements ou convulsions → refaire le scanner maintenant"
+],
+"out": [
+"Glasgow 15 noté",
+"Consignes de surveillance écrites remises à un accompagnant",
+"Repos relatif 24-48 h, pas de sport de contact avant accord",
+"Rachis cervical libéré"
+],
+"kw": [
+"commotion cérébrale",
+"TC léger",
+"coup sur la tête",
+"perte de connaissance",
+"Règle canadienne du scanner cérébral"
+],
+"ref": "Canadian CT Head Rule 2001, NICE NG232 2023, ACEP 2023"
+},
+{
+"id": "144",
+"sp": "trauma",
+"t": "Traumatisme crânien sous anticoagulants",
+"s": "Tout choc à la tête sous warfarine, AOD, héparine ou double antiagrégation",
+"sev": "high",
+"k": [
+[
+"Scanner pour tous",
+"même si Glasgow 15"
+],
+[
+"< 1 h",
+"scanner si symptôme ou signe"
+],
+[
+"Environ 1 %",
+"saignement retardé après scanner normal"
+]
+],
+"ask": [
+"Médicament, dose et heure de la dernière prise",
+"Scanner cérébral ; ajouter le rachis cervical si âge ≥ 65",
+"INR, plaquettes, créatinine",
+"Anti-Xa ou temps de thrombine si disponible"
+],
+"pearl": "Une chute de sa hauteur suffit. Un examen normal n'exclut pas un saignement.",
+"steps": [
+{
+"h": "Scanner cérébral",
+"d": [],
+"n": "Dans 1 h si signe de risque. Sinon dans les 8 h du traumatisme."
+},
+{
+"h": "Déficit focal ou Glasgow bas sous warfarine",
+"d": [],
+"n": "Antagoniser sans attendre ni scanner ni INR."
+},
+{
+"h": "Saignement sous warfarine",
+"d": [
+"CCP 4 facteurs · 25-50 UI/kg IV selon l'INR",
+"Vitamine K · 10 mg IV dans 100 ml de NaCl isotonique en 30 min"
+],
+"n": "INR 2-3,9 : 25 ; 4-6 : 35 ; > 6 : 50 UI/kg ; max 2500 / 3500 / 5000 UI. Débit selon le RCP, jamais > 8 ml/min. Recontrôler l'INR à 15-30 min."
+},
+{
+"h": "Saignement sous AOD",
+"d": [
+"Dabigatran : idarucizumab · 5 g IV",
+"Apixaban, rivaroxaban, édoxaban : CCP 4 facteurs · 2000 UI IV"
+],
+"n": "Idarucizumab : deux flacons de 2,5 g, chacun en 5-10 min."
+},
+{
+"h": "Scanner normal et Glasgow 15",
+"d": [],
+"n": "Sortie avec accompagnant si INR non supra-thérapeutique. Observer jusqu'à 24 h si INR > 3, patient fragile ou seul."
+}
+],
+"warn": [
+"Attendre l'INR devant un saignement visible",
+"Se fier à un INR normal chez un patient sous AOD",
+"Vitamine K seule : agit en 6-12 h",
+"Transfusion plaquettaire sous aspirine sans chirurgie : peut nuire"
+],
+"call": [
+"Tout saignement intracrânien → neurochirurgie et réanimation",
+"Changement neurologique après scanner normal → refaire le scanner immédiatement"
+],
+"out": [
+"PAS < 160 mmHg si saignement, ≥ 110 toujours",
+"Plan écrit : poursuivre ou suspendre l'anticoagulant",
+"Signes de retour expliqués"
+],
+"kw": [
+"anticoagulant",
+"warfarine",
+"AOD",
+"chute du sujet âgé",
+"hématome sous-dural"
+],
+"ref": "NICE NG232 2023, ACEP 2023, ACC 2020"
+},
+{
+"id": "145",
+"sp": "trauma",
+"t": "Antagoniser l'anticoagulation en cas d'hémorragie",
+"s": "Hémorragie vitale ou de site critique sous anticoagulant",
+"sev": "max",
+"k": [
+[
+"10 mg IV",
+"vitamine K, toujours avec CCP"
+],
+[
+"5 g IV",
+"idarucizumab si dabigatran"
+],
+[
+"50 mg",
+"protamine, dose unique max"
+]
+],
+"ask": [
+"Quel médicament, dose, dernière prise",
+"INR, TCA, plaquettes, fibrinogène",
+"Créatinine : accumulation des AOD",
+"Groupe et RAI, calcium ionisé"
+],
+"pearl": "Un saignement mineur se comprime, ne s'antagonise pas. Antagoniser si intracrânien, instable ou incontrôlable.",
+"steps": [
+{
+"h": "Warfarine",
+"d": [
+"CCP 4 facteurs · 25 / 35 / 50 UI/kg IV",
+"Vitamine K · 10 mg IV dans 100 ml de NaCl isotonique en 30 min"
+],
+"n": "INR 2-3,9 / 4-6 / > 6. Max 2500 / 3500 / 5000 UI. Débit selon le RCP, jamais > 8 ml/min. Intracrânien avec INR 1,3-1,9 : discuter 10-20 UI/kg. Sans CCP : plasma 10-15 ml/kg."
+},
+{
+"h": "Dabigatran",
+"d": [
+"Idarucizumab · 5 g IV (2 × 2,5 g, chacun en 5-10 min)"
+],
+"n": "Indisponible : CCP 4 facteurs 50 UI/kg ou hémodialyse."
+},
+{
+"h": "Apixaban, rivaroxaban, édoxaban",
+"d": [
+"CCP 4 facteurs · 2000 UI IV ou 25-50 UI/kg"
+],
+"n": "Andexanet : seulement là où il est encore commercialisé, selon le RCP."
+},
+{
+"h": "Héparine non fractionnée",
+"d": [
+"Protamine · 1 mg pour 100 UI données dans les 2-3 dernières h, IV en 10 min"
+],
+"n": "Max 50 mg, jamais plus de 5 mg/min."
+},
+{
+"h": "Énoxaparine",
+"d": [
+"Protamine · 1 mg par mg si < 8 h ; 0,5 mg par mg si 8-12 h, IV en 10 min"
+],
+"n": "Max 50 mg. N'antagonise qu'environ 60 %."
+},
+{
+"h": "AOD pris il y a < 2-4 h",
+"d": [
+"Charbon activé · 50 g PO"
+],
+"n": "Seulement si conscient avec voies aériennes protégées."
+}
+],
+"warn": [
+"CCP sans vitamine K : l'INR remonte en 12-24 h",
+"Vitamine K intramusculaire : hématome",
+"Protamine rapide : hypotension, anaphylaxie",
+"CCP si antécédent de TIH, s'il contient de l'héparine"
+],
+"call": [
+"Hémorragie intracrânienne, rétropéritonéale ou des voies aériennes → réanimation et chirurgien",
+"Ni CCP ni antidote sur place → transférer tôt"
+],
+"out": [
+"INR à 15-30 min et 6 h",
+"Source contrôlée",
+"Thrombose surveillée après CCP"
+],
+"kw": [
+"warfarine",
+"AOD",
+"CCP PPSB",
+"antidote",
+"INR élevé surdosage AVK",
+"protamine"
+],
+"ref": "ACC Expert Consensus 2020, AHA/ASA ICH 2022"
+},
+{
+"id": "146",
+"sp": "trauma",
+"t": "Traumatisme thoracique : hémothorax et volet costal",
+"s": "Traumatisme thoracique fermé ou pénétrant avec hypoxie, douleur ou choc",
+"sev": "max",
+"k": [
+[
+"≥ 1500 ml",
+"drainage initial : thoracotomie"
+],
+[
+"≥ 200 ml/h",
+"pendant 2-4 h : chirurgie"
+],
+[
+"≥ 3 côtes",
+"en ≥ 2 endroits : volet"
+]
+],
+"ask": [
+"eFAST avant la radio",
+"Radio de thorax, puis scanner injecté si stable",
+"ECG et troponine : contusion myocardique",
+"Gaz du sang, groupe et RAI, INR"
+],
+"pearl": "Dans le volet costal, c'est la contusion qui cause l'hypoxie, pas le mouvement. Pic à 24-48 h.",
+"steps": [
+{
+"h": "Compressif : hypotension, silence auscultatoire",
+"d": [],
+"n": "Décompression au doigt ou à l'aiguille (14G, 8 cm) au 4e-5e espace, juste en avant de la ligne axillaire moyenne. Pas de radio avant."
+},
+{
+"h": "Hémothorax : drainer",
+"d": [
+"Lidocaïne 1 % · jusqu'à 20 ml en local, max 4,5 mg/kg",
+"Céfazoline · 2 g IV en 3-5 min, dose unique"
+],
+"n": "Drain 28-32 Fr, 4e-5e espace. Sang prêt avant d'ouvrir."
+},
+{
+"h": "Choc hémorragique < 3 h",
+"d": [
+"Acide tranexamique · 1 g IV dans 100 ml de NaCl isotonique en 10 min",
+"Puis acide tranexamique · 1 g IV dans 500 ml de NaCl isotonique en 8 h"
+],
+"n": "Produits sanguins, pas des litres de cristalloïdes."
+},
+{
+"h": "Antalgie, volet ou fractures de côtes",
+"d": [
+"Paracétamol · 1 g IV en 15 min toutes les 6 h",
+"Morphine · 0,05-0,1 mg/kg IV lent",
+"Kétamine · 0,1-0,3 mg/kg IV en 15 min"
+],
+"n": "Demander tôt une péridurale, un bloc paravertébral ou du serratus."
+},
+{
+"h": "Hypoxie malgré l'antalgie",
+"d": [],
+"n": "OHD ou CPAP, pneumothorax drainé. Intuber si épuisement ou PaO₂ < 60 mmHg."
+}
+],
+"warn": [
+"Pression positive avec pneumothorax non drainé : compressif",
+"Clamper le drain dans un hémothorax massif",
+"Surcharge hydrique sur poumon contus",
+"Sortie d'un patient de ≥ 65 ans avec ≥ 3 fractures de côtes"
+],
+"call": [
+"Hémothorax massif, tamponnade ou élargissement du médiastin → chirurgie thoracique maintenant",
+"Volet costal ou ≥ 3 côtes avec âge ≥ 65 → réanimation"
+],
+"out": [
+"Radio après drainage",
+"Débit du drain toutes les heures",
+"Toux et spirométrie incitative"
+],
+"kw": [
+"fractures de côtes",
+"drain thoracique",
+"pneumothorax compressif suffocant",
+"contusion pulmonaire",
+"thoracotomie"
+],
+"ref": "ATLS 11th ed. 2025, EAST, WTA"
+},
+{
+"id": "147",
+"sp": "trauma",
+"t": "Traumatisme abdominal",
+"s": "Traumatisme abdominal fermé ou pénétrant",
+"sev": "max",
+"k": [
+[
+"FAST +",
+"et choc : laparotomie"
+],
+[
+"Scanner",
+"seulement si hémodynamique stable"
+],
+[
+"Marque de ceinture",
+"suspecter une lésion digestive"
+]
+],
+"ask": [
+"FAST, à répéter si l'état change",
+"Scanner injecté si stable",
+"NFS, lactate, lipase, bilan hépatique, groupe et RAI",
+"BU et hCG"
+],
+"pearl": "Une FAST négative n'exclut pas une lésion digestive, rétropéritonéale ou précoce d'organe plein.",
+"steps": [
+{
+"h": "Instable : choc",
+"d": [
+"Acide tranexamique · 1 g IV dans 100 ml de NaCl isotonique en 10 min",
+"Puis acide tranexamique · 1 g IV dans 500 ml de NaCl isotonique en 8 h"
+],
+"n": "Transfusion massive 1:1:1. PAS 80-90 mmHg si pas de traumatisme crânien."
+},
+{
+"h": "Instable et FAST positive",
+"d": [],
+"n": "Bloc opératoire. Ni scanner, ni autre examen."
+},
+{
+"h": "Instable et FAST négative",
+"d": [],
+"n": "Chercher thorax, bassin, os longs. Refaire la FAST en quelques minutes."
+},
+{
+"h": "Pénétrant ou suspicion de perforation",
+"d": [
+"Ceftriaxone · 2 g IV en 30 min",
+"Métronidazole · 500 mg IV en 30 min"
+],
+"n": "Avant l'incision. Arrêt 24 h après la chirurgie."
+},
+{
+"h": "Lésion stable d'organe plein",
+"d": [
+"Morphine · 0,05-0,1 mg/kg IV lent"
+],
+"n": "Hospitaliser, examens répétés, hémoglobine toutes les 6 h. Fuite de contraste : embolisation."
+}
+],
+"warn": [
+"Retirer un objet empalé hors du bloc",
+"Première hémoglobine normale prise pour une absence de saignement",
+"Priver d'antalgique pour ne pas masquer l'examen",
+"Sortie avec marque de ceinture après un seul scanner normal, sans observation"
+],
+"call": [
+"Péritonite, éviscération ou balle transpéritonéale → laparotomie",
+"Choc sans chirurgien → transférer maintenant, sang en cours"
+],
+"out": [
+"Examen abdominal répété",
+"Hémoglobine et lactate recontrôlés",
+"Tétanos à jour",
+"Couleur des urines vérifiée"
+],
+"kw": [
+"rupture de rate",
+"fracture du foie",
+"plaie par arme blanche",
+"plaie par arme à feu",
+"hémopéritoine"
+],
+"ref": "ATLS 11th ed. 2025, WSES, EAST"
+},
+{
+"id": "148",
+"sp": "trauma",
+"t": "Fracture instable du bassin",
+"s": "Traumatisme à haute énergie, douleur du bassin et choc",
+"sev": "max",
+"k": [
+[
+"Trochanters",
+"niveau de la ceinture, pas les crêtes iliaques"
+],
+[
+"Plusieurs litres",
+"peuvent se cacher dans le rétropéritoine"
+],
+[
+"1 examen",
+"ne jamais mobiliser le bassin"
+]
+],
+"ask": [
+"Radio de bassin au déchocage",
+"FAST : saignement abdominal aussi ?",
+"Gaz du sang, INR, fibrinogène, groupe et RAI",
+"Périnée, rectum, vagin, méat : sang ?"
+],
+"pearl": "Fermer le bassin sur la suspicion, avant la radio. La ceinture pelvienne est le premier hémostatique.",
+"steps": [
+{
+"h": "Le fermer",
+"d": [],
+"n": "Ceinture ou drap sur les grands trochanters, genoux joints, pieds en rotation interne."
+},
+{
+"h": "Hémorragie < 3 h",
+"d": [
+"Acide tranexamique · 1 g IV dans 100 ml de NaCl isotonique en 10 min",
+"Puis acide tranexamique · 1 g IV dans 500 ml de NaCl isotonique en 8 h",
+"Gluconate de calcium 10 % · 30 ml IV en 10 min"
+],
+"n": "Transfusion massive 1:1:1. PAS 80-90 mmHg si pas de traumatisme crânien."
+},
+{
+"h": "FAST positive et instable",
+"d": [],
+"n": "Laparotomie avec packing prépéritonéal et fixateur externe."
+},
+{
+"h": "FAST négative et instable",
+"d": [],
+"n": "Packing prépéritonéal ou embolisation, au plus rapide."
+},
+{
+"h": "Fracture ouverte : plaie périnéale, rectale ou vaginale",
+"d": [
+"Ceftriaxone · 2 g IV en 30 min",
+"Métronidazole · 500 mg IV en 30 min"
+],
+"n": "Tétanos. Avis chirurgical précoce."
+},
+{
+"h": "Douleur",
+"d": [
+"Kétamine · 0,1-0,3 mg/kg IV en 15 min",
+"Fentanyl · 0,5-1 mcg/kg IV lent"
+]
+}
+],
+"warn": [
+"Ceinture sur les crêtes iliaques : ne ferme pas",
+"Compressions répétées du bassin : délogent le caillot",
+"Sonde urinaire avec sang au méat : urétrographie d'abord",
+"Retourner le patient avant la pose de la ceinture"
+],
+"call": [
+"Tout bassin instable → orthopédie, chirurgie et radiologie interventionnelle ensemble",
+"Ni artériographie ni packing → transférer ceinture en place"
+],
+"out": [
+"Pouls distaux et sensibilité",
+"Peau sous la ceinture ; retrait dans les 24 h",
+"Lactate et hémoglobine recontrôlés",
+"Touchers vaginal et rectal notés"
+],
+"kw": [
+"anneau pelvien",
+"open book",
+"ceinture pelvienne",
+"hématome rétropéritonéal"
+],
+"ref": "ATLS 11th ed. 2025, WSES 2017"
+},
+{
+"id": "149",
+"sp": "trauma",
+"t": "Traumatisme du rachis cervical",
+"s": "Traumatisme du cou avec douleur, déficit ou trouble de la conscience",
+"sev": "high",
+"k": [
+[
+"NEXUS 0/5",
+"pas d'imagerie si < 65 ans"
+],
+[
+"Scanner",
+"premier examen, pas la radio"
+],
+[
+"C3-C5",
+"diaphragme menacé"
+]
+],
+"ask": [
+"Scanner cervical si un critère NEXUS ou âge ≥ 65",
+"Niveau moteur, niveau sensitif, sensibilité périanale",
+"Capacité vitale et CO₂ si déficit",
+"IRM si déficit ou si non expliqué par le scanner"
+],
+"pearl": "Hypotension, bradycardie et peau chaude évoquent un choc neurogénique, mais exclure d'abord un saignement.",
+"steps": [
+{
+"h": "NEXUS, les cinq absents",
+"d": [],
+"n": "Douleur médiane, déficit focal, altération de la vigilance, intoxication, lésion douloureuse distrayante. Tous absents et < 65 ans : libérer cliniquement."
+},
+{
+"h": "Restreindre la mobilité",
+"d": [],
+"n": "Collier, blocs, maintien manuel en ligne. Retirer le plan dur dès que possible."
+},
+{
+"h": "Voies aériennes",
+"d": [
+"Kétamine · 1-2 mg/kg IV",
+"Rocuronium · 1,2 mg/kg IV"
+],
+"n": "Intuber si lésion complète au-dessus de C5, capacité vitale < 15 ml/kg ou CO₂ en hausse. Vidéolaryngoscope."
+},
+{
+"h": "Choc neurogénique",
+"d": [
+"Noradrénaline · 0,05-0,5 mcg/kg/min IV",
+"Atropine · 1 mg IV toutes les 3-5 min, max 3 mg"
+],
+"n": "Remplissage 500-1000 ml d'abord. PAM ≥ 75-80 mmHg pendant 3-7 jours, max 90-95. Noradrénaline : 8 mg dans 250 ml de glucosé 5 % (32 mcg/ml)."
+},
+{
+"h": "Douleur",
+"d": [
+"Paracétamol · 1 g IV en 15 min toutes les 6 h",
+"Morphine · 0,05-0,1 mg/kg IV lent"
+]
+}
+],
+"warn": [
+"Attribuer le choc à la moelle sans avoir exclu un saignement",
+"Forcer un collier sur une spondylarthrite ankylosante : garder leur position",
+"Méthylprednisolone à forte dose : pas en routine",
+"Radio standard seule pour libérer un adulte"
+],
+"call": [
+"Fracture, luxation ou déficit → chirurgie du rachis maintenant ; décompression idéalement < 24 h",
+"Niveau C5 ou au-dessus → réanimation"
+],
+"out": [
+"Examen neurologique répété avec heure",
+"Sonde urinaire si déficit",
+"Points d'appui protégés",
+"Reste du rachis imagé"
+],
+"kw": [
+"fracture du cou",
+"tétraplégie",
+"collier cervical minerve",
+"choc neurogénique",
+"NEXUS"
+],
+"ref": "NEXUS, Canadian C-Spine Rule, AO Spine 2024"
+},
+{
+"id": "150",
+"sp": "trauma",
+"t": "Fracture ouverte",
+"s": "Fracture communiquant avec une plaie",
+"sev": "high",
+"k": [
+[
+"< 1 h",
+"première dose d'antibiotique"
+],
+[
+"< 24 h",
+"parage chirurgical"
+],
+[
+"2 g IV",
+"céfazoline ; 3 g si ≥ 120 kg"
+]
+],
+"ask": [
+"Pouls, sensibilité et motricité avant et après réduction",
+"Radio de deux incidences prenant les deux articulations",
+"Photographier la plaie, puis la couvrir",
+"Angioscanner si pouls anormal après réduction"
+],
+"pearl": "Petite plaie en regard d'une fracture = fracture ouverte jusqu'à preuve du contraire par le chirurgien.",
+"steps": [
+{
+"h": "Antibiotique maintenant",
+"d": [
+"Céfazoline · 2 g IV en 3-5 min toutes les 8 h"
+],
+"n": "Allergie sévère à la pénicilline ou aux céphalosporines : clindamycine 900 mg IV en 30 min toutes les 8 h."
+},
+{
+"h": "Étendue, écrasée ou très souillée : Gustilo III",
+"d": [
+"Ceftriaxone · 2 g IV en 30 min toutes les 24 h à la place de la céfazoline",
+"ou ajouter Gentamicine · 5 mg/kg IV dans 100 ml de NaCl isotonique en 30-60 min toutes les 24 h"
+],
+"n": "Éviter la gentamicine si choc ou insuffisance rénale."
+},
+{
+"h": "Terre, ferme ou selles",
+"d": [
+"Ajouter Métronidazole · 500 mg IV en 30 min toutes les 8 h"
+],
+"n": "Couvre les anaérobies, dont Clostridium."
+},
+{
+"h": "Tétanos",
+"d": [
+"Vaccin antitétanique · 0,5 ml IM si ≥ 5 ans, < 3 doses ou inconnu",
+"Immunoglobulines antitétaniques · 250 UI IM si < 3 doses ou inconnu"
+],
+"n": "Sites différents."
+},
+{
+"h": "Antalgie, réduire et couvrir",
+"d": [
+"Kétamine · 0,1-0,3 mg/kg IV en 15 min"
+],
+"n": "Retirer les gros débris, pansement humide au NaCl, réaligner et immobiliser."
+}
+],
+"warn": [
+"Retarder l'antibiotique pour la radio",
+"Explorer ou irriguer à haute pression aux urgences",
+"Découvrir la plaie à répétition",
+"Fermer la plaie aux urgences"
+],
+"call": [
+"Tous → orthopédie maintenant",
+"Pas de pouls après réalignement ou syndrome des loges → bloc opératoire immédiatement"
+],
+"out": [
+"Pouls noté après immobilisation",
+"Heure de l'antibiotique notée",
+"Arrêt 24 h après la fermeture ; type III max 72 h"
+],
+"kw": [
+"fracture exposée",
+"Gustilo",
+"os à nu",
+"tibia"
+],
+"ref": "ACS TQIP Orthopaedic Trauma, AAOS 2022, BOAST 4"
+},
+{
+"id": "151",
+"sp": "trauma",
+"t": "Fracture de hanche du sujet âgé",
+"s": "Chute, douleur inguinale, membre raccourci en rotation externe",
+"sev": "high",
+"k": [
+[
+"< 24-48 h",
+"chirurgie"
+],
+[
+"Bloc nerveux",
+"meilleur antalgique, épargne morphinique"
+],
+[
+"2-10%",
+"invisible sur la première radio"
+]
+],
+"ask": [
+"Radio de bassin face et hanche profil ; IRM ou scanner si négative et marche impossible",
+"ECG, NFS, ionogramme, créatinine, INR",
+"CPK si station au sol prolongée",
+"Pourquoi la chute ? Syncope, sepsis, AVC"
+],
+"pearl": "Chaque heure au lit ajoute confusion, pneumonie et escarres. Corriger ce qui est rapide ; ne pas attendre la perfection.",
+"steps": [
+{
+"h": "Douleur à l'arrivée",
+"d": [
+"Paracétamol · 1 g IV en 15 min toutes les 6-8 h"
+],
+"n": "15 mg/kg si < 50 kg. Maximum 3 g/jour si fragile."
+},
+{
+"h": "Bloc ilio-fascial ou fémoral",
+"d": [
+"Bupivacaïne 0,25 % · 30 ml (75 mg), max 2 mg/kg"
+],
+"n": "Échoguidé, aspirer tous les 5 ml. En dessous de 40 kg, réduire le volume. Émulsion lipidique 20 % à portée de main."
+},
+{
+"h": "Douleur persistante",
+"d": [
+"Morphine · 1-2 mg IV toutes les 5-10 min, en titration"
+],
+"n": "Insuffisance rénale : fentanyl 12,5-25 mcg IV."
+},
+{
+"h": "Solutés",
+"d": [
+"Ringer lactate · 250-500 ml IV en 1-2 h"
+],
+"n": "Réévaluer les poumons. Ensuite selon les apports."
+},
+{
+"h": "Avant la chirurgie",
+"d": [
+"Céfazoline · 2 g IV dans les 60 min avant l'incision",
+"Énoxaparine · 40 mg SC toutes les 24 h"
+],
+"n": "Énoxaparine ≥ 12 h avant la rachianesthésie. 30 mg si ClCr < 30 ml/min."
+}
+],
+"warn": [
+"Renvoyer un patient qui ne marche pas avec une radio normale",
+"AINS chez le patient fragile ou insuffisant rénal",
+"Retarder la chirurgie pour une échographie cardiaque qui ne change rien",
+"Benzodiazépines contre l'agitation : plus de confusion"
+],
+"call": [
+"Tous → orthopédie et gériatrie dès l'admission",
+"Sous anticoagulant → antagonisation ou délai à prévoir aujourd'hui avec l'anesthésie"
+],
+"out": [
+"Matelas anti-escarres, talons décollés du lit",
+"Dépistage du delirium (4AT)",
+"Heure du dernier repas notée"
+],
+"kw": [
+"hanche cassée",
+"col du fémur FESF",
+"chute du sujet âgé",
+"bloc ilio-fascial"
+],
+"ref": "AAOS 2021, NICE CG124"
+},
+{
+"id": "152",
+"sp": "trauma",
+"t": "Syndrome des loges",
+"s": "Douleur intense d'un membre après fracture, écrasement, plâtre ou reperfusion",
+"sev": "max",
+"k": [
+[
+"≤ 30 mmHg",
+"PAD moins pression de loge"
+],
+[
+"Étirement passif",
+"douloureux : signe le plus précoce"
+],
+[
+"< 6 h",
+"jusqu'à la fasciotomie"
+]
+],
+"ask": [
+"Diagnostic clinique : douleur disproportionnée",
+"Pression des loges si sédaté ou doute",
+"CPK, potassium, créatinine, urines",
+"Heure du traumatisme et du début"
+],
+"pearl": "Les pouls persistent très tard. Attendre les cinq P, c'est attendre la nécrose.",
+"steps": [
+{
+"h": "Tout libérer",
+"d": [],
+"n": "Fendre plâtre et coton jusqu'à la peau, retirer les pansements. Membre au niveau du cœur, pas surélevé."
+},
+{
+"h": "Rétablir la perfusion",
+"d": [
+"NaCl 0,9 % · 500 ml IV en 15-30 min"
+],
+"n": "Corriger l'hypotension : elle abaisse la pression de perfusion. Oxygène."
+},
+{
+"h": "Douleur",
+"d": [
+"Morphine · 0,05-0,1 mg/kg IV lent"
+],
+"n": "Des besoins croissants en opioïdes sont un signe, pas un caprice."
+},
+{
+"h": "Pas mieux en 30 min ou delta ≤ 30 mmHg",
+"d": [],
+"n": "Fasciotomie de toutes les loges. Delta = PA diastolique moins pression de loge."
+},
+{
+"h": "CPK > 5000 U/L ou urines foncées",
+"d": [
+"NaCl 0,9 % · 500-1000 ml/h IV au début"
+],
+"n": "Viser une diurèse de 200-300 ml/h. Réduire si anurie."
+},
+{
+"h": "K⁺ ≥ 6,5 mEq/L ou signes ECG",
+"d": [
+"Gluconate de calcium 10 % · 30 ml IV en 5-10 min"
+],
+"n": "Puis traiter comme une hyperkaliémie."
+}
+],
+"warn": [
+"L'écarter parce que le pouls est présent",
+"Bloc nerveux sans prévenir le chirurgien : masque la douleur",
+"Glace ou surélévation : moins de perfusion",
+"Une seule pression normale avec symptômes persistants"
+],
+"call": [
+"Simple suspicion → chirurgien orthopédiste ou vasculaire au lit maintenant",
+"Arrivée > 24-48 h → le chirurgien décide : la fasciotomie peut nuire"
+],
+"out": [
+"Douleur à l'étirement passif notée toutes les heures",
+"Sensibilité de la première commissure",
+"CPK et K⁺ toutes les 6 h",
+"À jeun"
+],
+"kw": [
+"plâtre trop serré",
+"fracture du tibia",
+"écrasement crush syndrome",
+"aponévrotomie",
+"rhabdomyolyse"
+],
+"ref": "BOAST 2016, AAOS 2018"
+},
+{
+"id": "153",
+"sp": "trauma",
+"t": "Luxation d'épaule",
+"s": "Épaule déformée et douloureuse après chute ou convulsions",
+"sev": "mod",
+"k": [
+[
+"95%",
+"sont antérieures"
+],
+[
+"Nerf axillaire",
+"tester avant et après"
+],
+[
+"Signe de l'ampoule",
+"postérieure : convulsions, électrisation"
+]
+],
+"ask": [
+"Radio face plus profil axillaire ou de Lamy",
+"Sensibilité du deltoïde, pouls radial",
+"Premier épisode ? Délai depuis le traumatisme",
+"Fracture du col huméral ?"
+],
+"pearl": "La meilleure technique est la lente : patient détendu, traction continue, sans force.",
+"steps": [
+{
+"h": "Antalgie",
+"d": [
+"Lidocaïne 1 % · 20 ml (200 mg) intra-articulaire, max 4,5 mg/kg"
+],
+"n": "Voie latérale, 2 cm sous l'acromion. Aspirer, injecter en 30 s, attendre 15 min."
+},
+{
+"h": "En cas d'échec : sédation",
+"d": [
+"Propofol · 0,5-1 mg/kg IV en 1-2 min, puis 0,25-0,5 mg/kg",
+"ou Kétamine · 1 mg/kg IV en 1-2 min"
+],
+"n": "Dose réduite chez le sujet âgé. Scope, oxygène, capnographie, deuxième médecin."
+},
+{
+"h": "Réduire une antérieure",
+"d": [],
+"n": "Rotation externe, Cunningham, manipulation scapulaire ou traction-contre-traction."
+},
+{
+"h": "Réduire une postérieure",
+"d": [],
+"n": "Avec l'orthopédiste : traction axiale et rotation externe douce."
+},
+{
+"h": "Après",
+"d": [
+"Ibuprofène · 400 mg PO toutes les 8 h",
+"Paracétamol · 1 g PO toutes les 6-8 h, max 4 g/jour"
+],
+"n": "Écharpe 1-3 semaines, puis kinésithérapie."
+}
+],
+"warn": [
+"Réduire avec fracture du col huméral : la déplace",
+"Hippocrate ou Kocher en force : fracture, lésion nerveuse",
+"Manquer une luxation postérieure sur la face seule",
+"Oublier de noter l'examen nerveux avant la réduction"
+],
+"call": [
+"Fracture-luxation, > 3 semaines ou 2 échecs → orthopédie",
+"Pas de pouls ou main froide → chirurgie vasculaire maintenant"
+],
+"out": [
+"Radio après réduction",
+"Sensibilité du deltoïde et pouls revérifiés",
+"Bien réveillé après la sédation",
+"Âge > 40 : contrôler la coiffe des rotateurs à 1-2 semaines"
+],
+"kw": [
+"épaule déboîtée",
+"luxation",
+"convulsions crise",
+"Hill-Sachs",
+"Bankart"
+],
+"ref": "ACEP procedural sedation 2014, BESS/BOA"
+},
+{
+"id": "154",
+"sp": "trauma",
+"t": "Plaies : suture, antibiotique et tétanos",
+"s": "Lacérations et plaies punctiformes",
+"sev": "mod",
+"k": [
+[
+"Pas d'antibiotique",
+"pour une plaie simple et propre"
+],
+[
+"≥ 5 ans",
+"plaie souillée : vacciner"
+],
+[
+"250 UI IM",
+"immunoglobulines antitétaniques"
+]
+],
+"ask": [
+"Mécanisme, heure, corps étranger, métier, main dominante",
+"Sensibilité, tendons et perfusion avant l'anesthésie",
+"Radio si verre, métal ou en regard d'une articulation",
+"Vaccins antitétaniques : combien de doses, quand"
+],
+"pearl": "L'irrigation prévient plus d'infections que tout antibiotique : 50-100 ml par cm. L'eau du robinet convient.",
+"steps": [
+{
+"h": "Anesthésier",
+"d": [
+"Lidocaïne 1 % · max 4,5 mg/kg (300 mg)",
+"Adrénalinée · max 7 mg/kg (500 mg)"
+],
+"n": "1 % = 10 mg/ml. Infiltrer lentement, par les berges de la plaie."
+},
+{
+"h": "Fermer ou laisser ouvert",
+"d": [],
+"n": "Fermer si propre et < 12-18 h ; visage jusqu'à 24 h. Laisser ouvert si infectée, dévitalisée ou punctiforme profonde."
+},
+{
+"h": "Antibiotique OUI",
+"d": [
+"Céfalexine · 500 mg PO toutes les 6 h pendant 3-5 jours"
+],
+"n": "Forte contamination, écrasement, tendon, articulation ou cartilage exposés, immunodépression. Morsures : voir la fiche morsures. Sinon NON."
+},
+{
+"h": "Tétanos, plaie mineure propre",
+"d": [
+"Vaccin antitétanique · 0,5 ml IM si ≥ 10 ans, < 3 doses ou inconnu"
+],
+"n": "Pas d'immunoglobulines."
+},
+{
+"h": "Tétanos, plaie souillée ou profonde",
+"d": [
+"Vaccin antitétanique · 0,5 ml IM si ≥ 5 ans, < 3 doses ou inconnu",
+"Immunoglobulines antitétaniques · 250 UI IM si < 3 doses ou inconnu"
+],
+"n": "Dans un site différent du vaccin."
+}
+],
+"warn": [
+"Tester la sensibilité après l'anesthésie",
+"Oublier du verre : toujours une radio",
+"Suturer sur une articulation sans avoir exclu l'atteinte articulaire",
+"Antibiotique à la place de l'irrigation"
+],
+"call": [
+"Tendon, nerf, articulation, vaisseau, bord de la paupière → chirurgien",
+"Injection sous haute pression, même minuscule → chirurgie de la main maintenant"
+],
+"out": [
+"Fonction notée",
+"Ablation des fils : visage 5, cuir chevelu 7-10, tronc 10, membres 10-14 jours",
+"Signes d'infection expliqués",
+"Carnet de vaccination à jour"
+],
+"kw": [
+"coupure",
+"points de suture",
+"lacération",
+"rappel tétanos",
+"piqûre par un clou"
+],
+"ref": "CDC tetanus guidance, ACEP, WHO"
+},
+{
+"id": "155",
+"sp": "trauma",
+"t": "Morsures animales et humaines",
+"s": "Toute effraction cutanée par des dents",
+"sev": "mod",
+"k": [
+[
+"875/125 mg",
+"amoxicilline-acide clavulanique"
+],
+[
+"20 UI/kg",
+"immunoglobulines antirabiques"
+],
+[
+"15 min",
+"lavage eau et savon"
+]
+],
+"ask": [
+"Animal, propriétaire, vaccination, provoquée ou non",
+"Main, articulation ou tendon atteints ?",
+"Radio : morsures de la main, de chat, fragments de dent",
+"Tétanos, rate, immunodépression, hépatopathie"
+],
+"pearl": "Une plaie du poing après une bagarre est une morsure humaine articulaire jusqu'à preuve du contraire.",
+"steps": [
+{
+"h": "Laver",
+"d": [
+"Povidone iodée · locale après lavage"
+],
+"n": "15 min, puis irriguer. Parer les tissus morts."
+},
+{
+"h": "Fermer ?",
+"d": [],
+"n": "Visage : oui, après irrigation. Main, punctiforme, chat, humain ou > 12 h : laisser ouvert."
+},
+{
+"h": "Antibiotique OUI : chat, humain, main, visage, punctiforme, suturée, immunodéprimé",
+"d": [
+"Amoxicilline-acide clavulanique · 875/125 mg PO toutes les 12 h pendant 3-5 jours"
+],
+"n": "Allergie : doxycycline 100 mg toutes les 12 h plus métronidazole 500 mg toutes les 8 h PO. Morsure de chien superficielle : NON."
+},
+{
+"h": "Déjà infectée ou main profonde",
+"d": [
+"Ampicilline-sulbactam · 3 g IV dans 100 ml de NaCl isotonique en 30 min toutes les 6 h"
+],
+"n": "Prélèvement et lavage chirurgical."
+},
+{
+"h": "Risque de rage",
+"d": [
+"Vaccin antirabique · 1 dose IM deltoïde J 0, 3, 7, 14",
+"Immunoglobulines antirabiques · 20 UI/kg dans et autour de la plaie"
+],
+"n": "Produit équin : 40 UI/kg. Pas après J 7 du vaccin. Immunodéprimé : aussi J 28. Déjà vacciné : J 0 et 3, sans immunoglobulines."
+},
+{
+"h": "Tétanos",
+"d": [
+"Vaccin antitétanique · 0,5 ml IM si ≥ 5 ans, < 3 doses ou inconnu"
+],
+"n": "< 3 doses ou inconnu : ajouter immunoglobulines 250 UI IM."
+}
+],
+"warn": [
+"Céfalexine seule : ne couvre ni Pasteurella ni Eikenella",
+"Vaccin antirabique dans la fesse",
+"Chauves-souris : vacciner même sans plaie visible",
+"Morsure humaine : oublier hépatite B et VIH"
+],
+"call": [
+"Infection articulaire, tendineuse ou extensive de la main → chirurgie de la main maintenant",
+"Fièvre ou choc après morsure de chien, splénectomisé → réanimation"
+],
+"out": [
+"Contrôle à 24-48 h",
+"Animal observé 10 jours si chien ou chat",
+"Dates des vaccins notées"
+],
+"kw": [
+"morsure de chien",
+"morsure de chat",
+"morsure humaine bagarre",
+"rage",
+"coup de poing"
+],
+"ref": "IDSA 2014, CDC rabies PEP, WHO 2018"
+},
+{
+"id": "156",
+"sp": "trauma",
+"t": "Brûlures graves",
+"s": "Brûlures du deuxième ou troisième degré ≥ 20 % de la surface corporelle, ou voies aériennes",
+"sev": "max",
+"k": [
+[
+"2 ml/kg/%",
+"Ringer en 24 h"
+],
+[
+"8 h",
+"la moitié, à compter de la brûlure"
+],
+[
+"0,5 ml/kg/h",
+"objectif de diurèse"
+]
+],
+"ask": [
+"% brûlé : règle des neuf, sans le premier degré",
+"Heure de la brûlure, poids, espace clos",
+"Gaz du sang avec carboxyhémoglobine, lactate",
+"CPK, K⁺ et ECG si électrique"
+],
+"pearl": "La formule ne fixe que le débit initial. La diurèse commande dès la première heure.",
+"steps": [
+{
+"h": "Voies aériennes et oxygène",
+"d": [
+"Oxygène · 100 % au masque haute concentration"
+],
+"n": "Voix rauque, stridor, bouche brûlée ou brûlure profonde du visage : intuber tôt, sonde ≥ 8 mm."
+},
+{
+"h": "Solutés",
+"d": [
+"Ringer lactate · 2 ml × kg × % brûlé IV en 24 h"
+],
+"n": "80 kg, 30 % : 4800 ml ; 300 ml/h les 8 premières h. Électrique haute tension : 4 ml."
+},
+{
+"h": "Ajuster toutes les heures",
+"d": [],
+"n": "Diurèse 0,5 ml/kg/h (75-100 ml/h si électrique avec urines foncées). Modifier le débit de 20-25 %."
+},
+{
+"h": "Fumées plus coma, choc ou lactate ≥ 8-10 mmol/L",
+"d": [
+"Hydroxocobalamine · 5 g IV dans 200 ml de NaCl isotonique en 15 min"
+],
+"n": "Cyanure. Répéter 5 g si besoin."
+},
+{
+"h": "Douleur",
+"d": [
+"Morphine · 0,05-0,1 mg/kg IV lent, en titration",
+"Kétamine · 0,1-0,3 mg/kg IV en 15 min"
+],
+"n": "IV seulement, jamais IM."
+},
+{
+"h": "Plaie",
+"d": [
+"Vaccin antitétanique · 0,5 ml IM si ≥ 5 ans, < 3 doses ou inconnu"
+],
+"n": "Refroidir 20 min à l'eau courante dans les 3 h, puis couvrir propre et sec, garder au chaud. < 3 doses ou inconnu : ajouter immunoglobulines 250 UI IM."
+}
+],
+"warn": [
+"Antibioprophylaxie systémique : non",
+"Glace : approfondit la brûlure, hypothermie",
+"Compter l'érythème : surcharge hydrique",
+"SpO₂ normale prise pour une absence de monoxyde de carbone"
+],
+"call": [
+"≥ 10 % de deuxième degré, tout troisième degré, visage, mains, organes génitaux, articulations, inhalation, électrique, chimique → centre de brûlés",
+"Circulaire sans pouls ou ventilation difficile → escarrotomie maintenant"
+],
+"out": [
+"Diurèse horaire sur sonde",
+"Bagues et vêtements retirés",
+"Pouls distaux toutes les heures"
+],
+"kw": [
+"incendie feu",
+"ébouillantement",
+"Parkland",
+"inhalation de fumées",
+"brûlure électrique"
+],
+"ref": "American Burn Association 2023, ABLS, ATLS 11th ed. 2025"
+},
+{
+"id": "157",
+"sp": "trauma",
+"t": "Coup de chaleur",
+"s": "Température centrale > 40 °C avec trouble de la conscience",
+"sev": "max",
+"k": [
+[
+"> 40 °C",
+"rectale, plus confusion"
+],
+[
+"< 30 min",
+"pour passer sous 39 °C"
+],
+[
+"39 °C",
+"arrêter le refroidissement actif"
+]
+],
+"ask": [
+"Température rectale ou œsophagienne",
+"Glycémie, Na⁺, K⁺, gaz du sang, lactate",
+"CPK, créatinine, bilan hépatique, INR",
+"ECG ; scanner ou ponction lombaire si pas de récupération"
+],
+"pearl": "Refroidir d'abord, transporter et explorer ensuite. La transpiration ne l'exclut pas.",
+"steps": [
+{
+"h": "Voies aériennes, glycémie, déshabiller",
+"d": [
+"Si basse : Glucosé 50 % · 50 ml (25 g) IV en 3-5 min"
+],
+"n": "Intuber si voies aériennes non protégées : rocuronium, pas suxaméthonium, si K⁺ ou CPK peuvent être élevés."
+},
+{
+"h": "Refroidir : jeune, à l'effort",
+"d": [],
+"n": "Immersion en eau glacée ou froide jusqu'au cou, eau brassée."
+},
+{
+"h": "Refroidir : sujet âgé ou pas de baignoire",
+"d": [],
+"n": "Brumiser de l'eau tiède et ventiler, glace au cou, aux aisselles et à l'aine, draps mouillés changés souvent."
+},
+{
+"h": "Solutés",
+"d": [
+"Ringer lactate ou NaCl isotonique · 500 ml IV en 15 min"
+],
+"n": "Répéter selon la réponse, en général 1-2 L la première heure. Moins chez le sujet âgé."
+},
+{
+"h": "Frissons, agitation ou convulsions",
+"d": [
+"Midazolam · 2-2,5 mg IV en 2 min, à répéter toutes les 5 min",
+"Convulsions : Lorazépam · 4 mg IV en 2 min"
+],
+"n": "Surveiller la respiration."
+},
+{
+"h": "À 39 °C",
+"d": [],
+"n": "Arrêter, sécher, surveiller : hypothermie et rebond sont tous deux possibles."
+}
+],
+"warn": [
+"Paracétamol, aspirine ou AINS : inutiles et toxiques ici",
+"Dantrolène : non recommandé",
+"Thermomètre axillaire ou auriculaire : sous-estime",
+"Conclure à la chaleur chez un fébrile : penser sepsis, syndrome sérotoninergique"
+],
+"call": [
+"Tous → réanimation ou lit scopé",
+"INR, transaminases ou CPK en hausse, ou anurie → réanimation et transfert précoce"
+],
+"out": [
+"Température centrale toutes les 5 min, puis toutes les heures",
+"CPK, bilan hépatique et INR à 12-24 h",
+"Diurèse > 0,5 ml/kg/h",
+"Ordonnance revue : anticholinergiques, diurétiques"
+],
+"kw": [
+"hyperthermie",
+"malaise à la chaleur",
+"canicule",
+"marathon",
+"effort"
+],
+"ref": "SCCM 2025, Wilderness Medical Society 2024"
+}
+]

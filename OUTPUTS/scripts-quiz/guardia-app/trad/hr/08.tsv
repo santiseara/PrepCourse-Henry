@@ -1,0 +1,628 @@
+3087	Politrauma: ABCDE
+3088	Visokoenergetski mehanizam, šok ili dvije ili više ozlijeđenih regija
+3089	x-A-B-C-D-E
+3090	zbrini prije sljedećeg koraka
+3091	< 3 h
+3092	prozor za traneksamičnu kiselinu
+3093	plazma, trombociti, eritrociti
+3094	eFAST, RTG toraksa i zdjelice u reanimaciji
+3095	Križna proba, KKS, INR, fibrinogen
+3096	ABS: laktat, manjak baza, ionizirani kalcij
+3097	hCG kod žena u generativnoj dobi
+3098	Šok u traumi je krvarenje dok se ne dokaže suprotno: toraks, abdomen, zdjelica, duge kosti, pod.
+3099	x · Vanjsko krvarenje
+3100	Izravan pritisak, tamponada, podvez s upisanim vremenom.
+3101	A · Dišni put uz zaštitu vrata
+3102	Ketamin · 1 mg/kg i.v. (0,5 mg/kg u šoku)
+3103	Rokuronij · 1,2 mg/kg i.v.
+3104	Intubiraj ako je GCS ≤ 8 ili je dišni put ugrožen. U šoku prvo nadoknada.
+3105	B · Disanje
+3106	SpO₂ ≥ 94 %. Tenzijski pneumotoraks: odmah dekomprimiraj, 4.-5. međurebreni prostor ispred srednje aksilarne linije, zatim torakalni dren.
+3107	C · Cirkulacija
+3108	Traneksamična kiselina · 1 g i.v. u 100 ml fiziološke kroz 10 min
+3109	Zatim traneksamična kiselina · 1 g i.v. u 500 ml fiziološke kroz 8 h
+3110	Kalcijev glukonat 10 % · 30 ml i.v. kroz 10 min
+3111	Dva široka venska puta, rano krv, kristaloidi ≤ 1 L. Sistolički 80-90 mmHg do kontrole krvarenja.
+3112	D · Neurološki status
+3113	GCS, zjenice, glukoza. Kod ozljede glave: sistolički ≥ 110 mmHg.
+3114	E · Izloženost
+3115	Razodjeni, okreni u osovini, grij do ≥ 36 °C.
+3116	CT kod nestabilnog pacijenta
+3117	Permisivna hipotenzija kod ozljede glave ili leđne moždine
+3118	Litre fiziološke: dilucija, hipotermija
+3119	Traneksamična kiselina nakon 3 h: može povećati smrtnost od krvarenja
+3120	Šok s pozitivnim FAST-om → odmah operacijska dvorana
+3121	Nema kirurga, neurokirurga ili krvi → rani premještaj, bez dovršavanja CT-a
+3122	Ponovno procijenjen od x do E
+3123	Provjeren tetanus
+3124	Ponovljeni laktat i ionizirani kalcij
+3125	politrauma
+3126	prometna nesreća
+3127	pad s visine
+3128	hemoragijski šok
+3129	masivna transfuzija
+3130	Teška ozljeda glave
+3131	Ozljeda glave s GCS ≤ 8 nakon stabilizacije
+3132	GCS ≤ 8
+3133	intubiraj
+3134	Sistolički ≥ 110
+3135	i jedna niska vrijednost pogoršava ishod
+3136	PaCO₂ 35-40
+3137	mmHg, uobičajeni cilj
+3138	Odmah CT glave i vratne kralježnice
+3139	Glukoza, natrij, ABS
+3140	INR, trombociti, fibrinogen, križna proba
+3141	GCS i zjenice prije sedacije
+3142	Hipoksija i hipotenzija unište više mozga nego prvi udarac. Korigiraj oboje prije CT-a.
+3143	Dišni put i kisik
+3144	Ketamin · 1-2 mg/kg i.v.
+3145	SpO₂ ≥ 94 %. Zaštita vrata. U šoku prepolovi ketamin.
+3146	Održi perfuziju
+3147	Noradrenalin · 0,05-0,5 mcg/kg/min i.v.
+3148	Prvo fiziološka. Noradrenalin: 8 mg u 250 ml glukoze 5 % (32 mcg/ml).
+3149	Unutar 2-3 h od ozljede
+3150	Najveća korist ako je GCS 9-12 ili zjenice reagiraju. NICE: jedna doza od 2 g unutar 2 h.
+3151	Široka zjenica ili Cushing: hernijacija
+3152	NaCl 3 % · 250 ml i.v. kroz 15-20 min
+3153	ili Manitol 20 % · 0,5-1 g/kg i.v. kroz 15-20 min
+3154	Uzglavlje 30°, labav ovratnik. Kratkotrajno PaCO₂ 30-35 mmHg samo kao most.
+3155	Spriječi rane konvulzije
+3156	Levetiracetam · 1 g i.v. u 100 ml fiziološke kroz 15 min
+3157	Zatim levetiracetam · 500-1000 mg svakih 12 h
+3158	Najdulje 7 dana ako nema konvulzija.
+3159	Kortikosteroidi: povećavaju smrtnost
+3160	Manitol kod hipotenzije: daj hipertonični NaCl
+3161	Dugotrajna hiperventilacija: ishemija mozga
+3162	Glukoza 5 % ili hipotonične otopine: veći edem
+3163	Svaki GCS ≤ 8, lezija na CT-u ili nejednake zjenice → odmah neurokirurg
+3164	Nema neurokirurgije → premjesti intubiranog
+3165	GCS i zjenice svakih 15 min
+3166	Temperatura < 38 °C
+3167	Glukoza 100-180 mg/dL (5,6-10 mmol/L)
+3168	TBI, kraniocerebralna ozljeda
+3169	koma
+3170	anizokorija
+3171	hernijacija mozga
+3172	intrakranijska hipertenzija
+3173	GCS 13-15 nakon udarca u glavu
+3174	CT kod gubitka svijesti ili amnezije
+3175	≥ 2 povraćanja
+3176	kriterij visokog rizika
+3177	GCS < 15
+3178	nakon 2 h: CT
+3179	Točno vrijeme, mehanizam, gubitak svijesti, amnezija
+3180	Antikoagulans, antiagregacijski lijek, poremećaj zgrušavanja, alkohol
+3181	GCS sada i nakon 2 h, neurološki pregled
+3182	Vrat: treba li i njemu CT?
+3183	Kanadsko pravilo vrijedi samo za GCS 13-15 s gubitkom svijesti, amnezijom ili dezorijentacijom, dob ≥ 16, bez antikoagulansa i bez konvulzija.
+3184	CT unutar 1 h
+3185	GCS < 15 nakon 2 h, sumnja na otvoreni, impresijski ili prijelom baze lubanje, ≥ 2 povraćanja, konvulzije ili žarišni deficit.
+3186	CT unutar 8 h
+3187	Gubitak svijesti ili amnezija uz: dob ≥ 65, amneziju ≥ 30 min prije udarca ili opasan mehanizam (udaren pješak, izbacivanje iz vozila, pad > 1 m ili 5 stuba).
+3188	Bez kriterija
+3189	Bez CT-a. GCS 15, uredan pregled i odgovorna odrasla osoba kod kuće → otpust.
+3190	Simptomi
+3191	Paracetamol · 1 g p.o. svakih 6-8 h, maks. 4 g/dan
+3192	Ondansetron · 4 mg p.o. ili i.v. kroz 2-5 min
+3193	Povraćanje ostaje kriterij za CT i nakon ondansetrona.
+3194	Pripisati nizak GCS alkoholu: CT ako se ne popravlja
+3195	Primijeniti pravilo na antikoagulirane pacijente
+3196	RTG lubanje za isključenje krvarenja
+3197	Otpustiti kući osobu koja je sama
+3198	Bilo kakvo krvarenje ili prijelom na CT-u → neurokirurg
+3199	Pad GCS-a, novo povraćanje ili konvulzije → odmah ponovi CT
+3200	Upisan GCS 15
+3201	Pisani znakovi za uzbunu dani pratnji
+3202	Relativno mirovanje 24-48 h, bez kontaktnih sportova do dopuštenja
+3203	Isključena ozljeda vratne kralježnice
+3204	potres mozga
+3205	blaga ozljeda mozga
+3206	udarac u glavu
+3207	gubitak svijesti
+3208	Ozljeda glave uz antikoagulanse
+3209	Svaki udarac u glavu uz varfarin, DOAK, heparin ili dvojnu antiagregacijsku terapiju
+3210	CT svima
+3211	i uz GCS 15
+3212	< 1 h
+3213	CT kod bilo kojeg simptoma ili znaka
+3214	Oko 1 %
+3215	odgođeno krvarenje nakon urednog CT-a
+3216	Lijek, doza i vrijeme zadnjeg uzimanja
+3217	CT glave; dodaj CT vrata ako je dob ≥ 65
+3218	INR, trombociti, kreatinin
+3219	Anti-Xa ili trombinsko vrijeme ako je dostupno
+3220	Dovoljan je pad iz stojećeg stava. Uredan pregled ne isključuje krvarenje.
+3221	CT glave
+3222	Unutar 1 h kod bilo kojeg znaka rizika. Inače unutar 8 h od ozljede.
+3223	Žarišni deficit ili nizak GCS uz varfarin
+3224	Reverzija bez čekanja CT-a ili INR-a.
+3225	Krvarenje uz varfarin
+3226	4F-PCC · 25-50 IJ/kg i.v. prema INR-u
+3227	Vitamin K · 10 mg i.v. u 100 ml fiziološke kroz 30 min
+3228	INR 2-3,9: 25; 4-6: 35; > 6: 50 IJ/kg; maks. 2500 / 3500 / 5000 IJ. Brzina prema uputi, nikad > 8 ml/min. Ponovi INR za 15-30 min.
+3229	Krvarenje uz DOAK
+3230	Dabigatran: idarucizumab · 5 g i.v.
+3231	Apiksaban, rivaroksaban, edoksaban: 4F-PCC · 2000 IJ i.v.
+3232	Idarucizumab: dvije bočice od 2,5 g, svaka kroz 5-10 min.
+3233	Uredan CT i GCS 15
+3234	Otpust uz pratnju ako INR nije iznad terapijskog. Promatraj do 24 h ako je INR > 3, krhak ili živi sam.
+3235	Čekati INR uz vidljivo krvarenje
+3236	Vjerovati normalnom INR-u kod pacijenta na DOAK-u
+3237	Samo vitamin K: djeluje tek za 6-12 h
+3238	Transfuzija trombocita zbog ASK-a bez operacije: može štetiti
+3239	Bilo kakvo intrakranijsko krvarenje → neurokirurg i JIL
+3240	Neurološka promjena nakon urednog CT-a → odmah ponovi CT
+3241	Sistolički < 160 mmHg kod krvarenja, uvijek ≥ 110
+3242	Pisani plan: nastaviti ili pauzirati antikoagulans
+3243	Objašnjeni znakovi za povratak
+3244	lijek za razrjeđivanje krvi
+3245	varfarin, Martefarin
+3246	DOAK
+3247	pad starije osobe
+3248	subduralni hematom
+3249	Reverzija antikoagulacije kod krvarenja
+3250	Po život opasno krvarenje ili krvarenje na kritičnom mjestu uz antikoagulans
+3251	10 mg i.v.
+3252	vitamin K, uvijek uz PCC
+3253	5 g i.v.
+3254	idarucizumab za dabigatran
+3255	50 mg
+3256	protamin, maks. jednokratna doza
+3257	Koji lijek, doza, zadnje uzimanje
+3258	INR, aPTV, trombociti, fibrinogen
+3259	Kreatinin: nakupljanje DOAK-a
+3260	Križna proba, ionizirani kalcij
+3261	Manje krvarenje se komprimira, ne radi se reverzija. Reverzija kod intrakranijskog, nestabilnosti ili nekontroliranog krvarenja.
+3262	Varfarin
+3263	4F-PCC · 25 / 35 / 50 IJ/kg i.v.
+3264	INR 2-3,9 / 4-6 / > 6. Maks. 2500 / 3500 / 5000 IJ. Brzina prema uputi, nikad > 8 ml/min. Intrakranijsko uz INR 1,3-1,9: razmotri 10-20 IJ/kg. Nema PCC-a: plazma 10-15 ml/kg.
+3265	Dabigatran
+3266	Idarucizumab · 5 g i.v. (2 × 2,5 g, svaka kroz 5-10 min)
+3267	Ako ga nema: 4F-PCC 50 IJ/kg ili hemodijaliza.
+3268	Apiksaban, rivaroksaban, edoksaban
+3269	4F-PCC · 2000 IJ i.v. ili 25-50 IJ/kg
+3270	Andeksanet: samo gdje je još u prodaji, prema uputi.
+3271	Protamin · 1 mg na 100 IJ danih u zadnja 2-3 h, i.v. kroz 10 min
+3272	Maks. 50 mg, nikad brže od 5 mg/min.
+3273	Protamin · 1 mg po mg ako je < 8 h; 0,5 mg po mg ako je 8-12 h, i.v. kroz 10 min
+3274	Maks. 50 mg. Poništava samo oko 60 %.
+3275	DOAK uzet prije < 2-4 h
+3276	Aktivni ugljen · 50 g p.o.
+3277	Samo ako je budan i štiti dišni put.
+3278	PCC bez vitamina K: INR ponovno raste za 12-24 h
+3279	Vitamin K i.m.: hematom
+3280	Protamin brzo: hipotenzija, anafilaksija
+3281	PCC koji sadrži heparin kod ranije heparinom izazvane trombocitopenije
+3282	Intrakranijsko, retroperitonealno ili krvarenje u dišnom putu → JIL i kirurg
+3283	Nema PCC-a ili antidota → rani premještaj
+3284	INR nakon 15-30 min i 6 h
+3285	Izvor pod kontrolom
+3286	Praćenje tromboze nakon PCC-a
+3287	PCC, protrombinski kompleks
+3288	antidot
+3289	visok INR
+3290	protamin
+3291	Trauma toraksa: hematotoraks i nestabilni prsni koš
+3292	Tupa ili penetrantna ozljeda toraksa s hipoksijom, boli ili šokom
+3293	≥ 1500 ml
+3294	početna drenaža: torakotomija
+3295	≥ 200 ml/h
+3296	tijekom 2-4 h: operacija
+3297	≥ 3 rebra
+3298	na ≥ 2 mjesta: nestabilni prsni koš
+3299	eFAST prije RTG-a
+3300	RTG toraksa, zatim CT s kontrastom ako je stabilan
+3301	EKG i troponin: kontuzija srca
+3302	ABS, križna proba, INR
+3303	Kod nestabilnog prsnog koša hipoksiju uzrokuje kontuzija, ne gibanje. Najgora je nakon 24-48 h.
+3304	Tenzijski: hipotenzija, odsutan šum disanja
+3305	Dekompresija prstom ili iglom (14G, 8 cm) u 4.-5. međurebrenom prostoru, odmah ispred srednje aksilarne linije. Bez prethodnog RTG-a.
+3306	Hematotoraks: drenaža
+3307	Lidokain 1 % · do 20 ml lokalno, maks. 4,5 mg/kg
+3308	Cefazolin · 2 g i.v. kroz 3-5 min, jednokratno
+3309	Dren 28-32 Fr, 4.-5. međurebreni prostor. Krv spremna prije otvaranja.
+3310	Šok zbog krvarenja < 3 h
+3311	Krvni pripravci, ne litre kristaloida.
+3312	Analgezija, nestabilni prsni koš ili prijelomi rebara
+3313	Paracetamol · 1 g i.v. kroz 15 min svakih 6 h
+3314	Morfin · 0,05-0,1 mg/kg sporo i.v.
+3315	Ketamin · 0,1-0,3 mg/kg i.v. kroz 15 min
+3316	Rano zatraži epiduralni, paravertebralni ili serratus blok.
+3317	Hipoksija unatoč analgeziji
+3318	Visokoprotočni kisik ili CPAP nakon drenaže pneumotoraksa. Intubiraj kod iscrpljenosti ili PaO₂ < 60 mmHg.
+3319	Pozitivni tlak uz nedreniran pneumotoraks: tenzijski
+3320	Klemanje drena kod masivnog hematotoraksa
+3321	Previše tekućine uz kontuziju pluća
+3322	Otpustiti dob ≥ 65 s ≥ 3 prijeloma rebara
+3323	Masivni hematotoraks, tamponada ili proširen medijastinum → odmah torakalni kirurg
+3324	Nestabilni prsni koš ili ≥ 3 rebra uz dob ≥ 65 → JIL
+3325	RTG nakon drenaže
+3326	Izdašnost drena svakih sat vremena
+3327	Iskašljavanje i poticajna spirometrija
+3328	prijelom rebara
+3329	torakalni dren
+3330	tenzijski pneumotoraks
+3331	kontuzija pluća
+3332	torakotomija
+3333	Trauma abdomena
+3334	Tupa ili penetrantna ozljeda abdomena
+3335	FAST +
+3336	uz šok: laparotomija
+3337	CT
+3338	samo ako je hemodinamski stabilan
+3339	Znak sigurnosnog pojasa
+3340	sumnjaj na ozljedu crijeva
+3341	FAST, ponovi ako se stanje promijeni
+3342	CT s i.v. kontrastom ako je stabilan
+3343	KKS, laktat, lipaza, jetreni nalazi, križna proba
+3344	Urin i hCG
+3345	Negativan FAST ne isključuje ozljedu crijeva, retroperitoneja ni ranu ozljedu parenhimnih organa.
+3346	Nestabilan: šok
+3347	Masivna transfuzija 1:1:1. Sistolički 80-90 mmHg ako nema ozljede glave.
+3348	Nestabilan i FAST pozitivan
+3349	Operacijska dvorana. Bez CT-a, bez daljnjih pretraga.
+3350	Nestabilan i FAST negativan
+3351	Traži u toraksu, zdjelici, dugim kostima. Ponovi FAST za nekoliko minuta.
+3352	Penetrantna ozljeda ili sumnja na perforaciju
+3353	Ceftriakson · 2 g i.v. kroz 30 min
+3354	Metronidazol · 500 mg i.v. kroz 30 min
+3355	Prije incizije. Prekini 24 h nakon operacije.
+3356	Stabilna ozljeda parenhimnog organa
+3357	Prijem, ponavljani pregledi, hemoglobin svakih 6 h. Ekstravazacija kontrasta: angioembolizacija.
+3358	Vaditi zabodeni predmet izvan operacijske dvorane
+3359	Normalan prvi hemoglobin shvatiti kao da nema krvarenja
+3360	Uskratiti analgeziju da se ne prikrije nalaz
+3361	Otpustiti znak pojasa nakon jednog urednog CT-a bez promatranja
+3362	Peritonitis, evisceracija ili prostrijel kroz peritoneum → laparotomija
+3363	Šok, a nema kirurga → odmah premjesti uz transfuziju
+3364	Ponavljani pregledi abdomena
+3365	Ponovljeni hemoglobin i laktat
+3366	Tetanus zaštićen
+3367	Provjerena boja urina
+3368	ruptura slezene
+3369	laceracija jetre
+3370	ubodna rana
+3371	strijelna rana
+3372	hemoperitoneum
+3373	Nestabilni prijelom zdjelice
+3374	Visokoenergetska trauma, bol u zdjelici i šok
+3375	Trohanteri
+3376	visina pojasa, ne ilijačni grebeni
+3377	Nekoliko litara
+3378	može se skriti u retroperitoneju
+3379	1 pregled
+3380	nikad ne ljuljaj zdjelicu
+3381	RTG zdjelice u reanimaciji
+3382	FAST: krvari li i abdomen?
+3383	ABS, INR, fibrinogen, križna proba
+3384	Perineum, rektum, rodnica, meatus: krv?
+3385	Zatvori zdjelicu već na sumnju, prije RTG-a. Zdjelični pojas je prvi hemostatik.
+3386	Zatvori je
+3387	Zdjelični pojas ili plahta preko velikih trohantera, koljena skupljena, stopala rotirana prema unutra.
+3388	Krvarenje < 3 h
+3389	FAST pozitivan i nestabilan
+3390	Laparotomija s preperitonealnom tamponadom i vanjskom fiksacijom.
+3391	FAST negativan i nestabilan
+3392	Preperitonealna tamponada ili angioembolizacija, što je brže.
+3393	Otvoreni prijelom: rana perineuma, rektuma ili rodnice
+3394	Tetanus. Rani pregled kirurga.
+3395	Fentanil · 0,5-1 mcg/kg sporo i.v.
+3396	Pojas preko ilijačnih grebena: ne zatvara
+3397	Ponavljana kompresija zdjelice: pokreće ugrušak
+3398	Uretralni kateter uz krv na meatusu: prvo uretrografija
+3399	Okretanje u osovini prije postavljanja pojasa
+3400	Svaka nestabilna zdjelica → ortoped, kirurg i intervencijski radiolog zajedno
+3401	Nema angiografije ni tamponade → premjesti s postavljenim pojasom
+3402	Distalni pulsevi i osjet
+3403	Koža ispod pojasa; skini unutar 24 h
+3404	Ponovljeni laktat i hemoglobin
+3405	Upisan vaginalni i rektalni pregled
+3406	zdjelični prsten
+3407	open book, otvorena knjiga
+3408	zdjelični pojas
+3409	retroperitonealni hematom
+3410	Ozljeda vratne kralježnice
+3411	Trauma vrata s boli, deficitom ili promijenjenom svijesti
+3412	NEXUS 0/5
+3413	bez snimanja ako je < 65 godina
+3414	prva pretraga, ne RTG
+3415	C3-C5
+3416	ugrožena dijafragma
+3417	CT vrata kod bilo kojeg NEXUS kriterija ili dobi ≥ 65
+3418	Motorička razina, senzorna razina, perianalni osjet
+3419	Vitalni kapacitet i CO₂ kod deficita
+3420	MR kod deficita ili ako ga CT ne objašnjava
+3421	Hipotenzija s bradikardijom i toplom kožom upućuje na neurogeni šok, ali prvo isključi krvarenje.
+3422	NEXUS, svih pet odsutno
+3423	Bolnost u medijalnoj liniji, žarišni deficit, promijenjena budnost, intoksikacija, bolna ozljeda koja odvlači pažnju. Sve odsutno i < 65 godina: isključi klinički.
+3424	Ograniči pokrete
+3425	Ovratnik, blokovi, ručna stabilizacija u osovini. Što prije s tvrde daske.
+3426	Dišni put
+3427	Intubiraj kod potpune ozljede iznad C5, vitalnog kapaciteta < 15 ml/kg ili porasta CO₂. Videolaringoskop.
+3428	Neurogeni šok
+3429	Atropin · 1 mg i.v. svakih 3-5 min, maks. 3 mg
+3430	Prvo tekućina 500-1000 ml. MAP ≥ 75-80 mmHg tijekom 3-7 dana, maks. 90-95. Noradrenalin: 8 mg u 250 ml glukoze 5 % (32 mcg/ml).
+3431	Pripisati šok leđnoj moždini bez isključenja krvarenja
+3432	Nasilno staviti ovratnik kod ankilozantnog spondilitisa: zadrži njihov položaj
+3433	Visoke doze metilprednizolona: nisu rutina
+3434	Samo RTG za isključenje ozljede kod odraslih
+3435	Prijelom, luksacija ili deficit → odmah spinalni kirurg; dekompresija najbolje < 24 h
+3436	Razina C5 ili više → JIL
+3437	Ponovljen neurološki pregled s upisanim vremenom
+3438	Urinarni kateter kod deficita
+3439	Zaštićena mjesta pritiska
+3440	Snimljen ostatak kralježnice
+3441	prijelom vrata
+3442	tetraplegija
+3443	ovratnik
+3444	neurogeni šok
+3445	NEXUS
+3446	Otvoreni prijelom
+3447	Prijelom koji komunicira s ranom
+3448	prva doza antibiotika
+3449	< 24 h
+3450	kirurški debridman
+3451	2 g i.v.
+3452	cefazolin; 3 g ako ≥ 120 kg
+3453	Pulsevi, osjet i pokreti prije i nakon repozicije
+3454	RTG u dvije projekcije s oba zgloba
+3455	Fotografiraj ranu, zatim je pokrij
+3456	CT angiografija ako je puls nakon repozicije abnormalan
+3457	Mala rana iznad prijeloma je otvoreni prijelom dok kirurg ne dokaže suprotno.
+3458	Odmah antibiotik
+3459	Cefazolin · 2 g i.v. kroz 3-5 min svakih 8 h
+3460	Teška alergija na penicilin ili cefalosporine: klindamicin 900 mg i.v. kroz 30 min svakih 8 h.
+3461	Velika, zgnječena ili jako prljava: Gustilo III
+3462	Ceftriakson · 2 g i.v. kroz 30 min svakih 24 h umjesto cefazolina
+3463	ili dodaj Gentamicin · 5 mg/kg i.v. u 100 ml fiziološke kroz 30-60 min svakih 24 h
+3464	Izbjegavaj gentamicin u šoku ili bubrežnom zatajenju.
+3465	Zemlja, farma ili feces
+3466	Dodaj Metronidazol · 500 mg i.v. kroz 30 min svakih 8 h
+3467	Pokriva anaerobe uključujući Clostridium.
+3468	Tetanus
+3469	Cjepivo protiv tetanusa · 0,5 ml i.m. ako je ≥ 5 godina, < 3 doze ili nepoznato
+3470	Imunoglobulin protiv tetanusa · 250 IJ i.m. ako je < 3 doze ili nepoznato
+3471	Na različita mjesta.
+3472	Analgezija, repozicija i pokrivanje
+3473	Ukloni grubu nečistoću, gaza natopljena fiziološkom, namjesti i imobiliziraj.
+3474	Odgađati antibiotik zbog RTG-a
+3475	Sondiranje ili ispiranje pod visokim tlakom na hitnoj
+3476	Ponavljano otkrivanje rane
+3477	Zatvoriti ranu na hitnoj
+3478	Svi → odmah ortoped
+3479	Nema pulsa nakon namještanja ili kompartment sindrom → odmah operacijska dvorana
+3480	Upisan puls nakon imobilizacije
+3481	Upisano vrijeme antibiotika
+3482	Prekini 24 h nakon zatvaranja; tip III najdulje 72 h
+3483	komplicirani prijelom
+3484	Gustilo
+3485	izložena kost
+3486	tibija, potkoljenica
+3487	Prijelom kuka kod starije osobe
+3488	Pad, bol u preponi, noga skraćena i rotirana prema van
+3489	< 24-48 h
+3490	operacija
+3491	Živčani blok
+3492	najbolji analgetik, štedi opioide
+3493	ne vidi se na prvom RTG-u
+3494	RTG zdjelice AP i kuka u profilu; MR ili CT ako je negativan, a ne može hodati
+3495	EKG, KKS, elektroliti, kreatinin, INR
+3496	CK ako je dugo ležao na podu
+3497	Zašto je pao? Sinkopa, sepsa, moždani udar
+3498	Svaki sat u krevetu donosi delirij, pneumoniju i dekubitus. Korigiraj ono što je brzo; ne čekaj savršeno.
+3499	Bol pri dolasku
+3500	Paracetamol · 1 g i.v. kroz 15 min svakih 6-8 h
+3501	15 mg/kg ako < 50 kg. Maksimalno 3 g/dan kod krhkih.
+3502	Blok fasciae iliacae ili femoralni blok
+3503	Bupivakain 0,25 % · 30 ml (75 mg), maks. 2 mg/kg
+3504	Pod UZV-om, aspiriraj svakih 5 ml. Ispod 40 kg smanji volumen. Lipidna emulzija 20 % pri ruci.
+3505	I dalje boli
+3506	Morfin · 1-2 mg i.v. svakih 5-10 min, titriraj
+3507	Bubrežno zatajenje: fentanil 12,5-25 mcg i.v.
+3508	Tekućina
+3509	Ringerov laktat · 250-500 ml i.v. kroz 1-2 h
+3510	Ponovno poslušaj pluća. Dalje prema unosu.
+3511	Prije operacije
+3512	Cefazolin · 2 g i.v. unutar 60 min prije incizije
+3513	Enoksaparin · 40 mg s.c. svakih 24 h
+3514	Enoksaparin ≥ 12 h prije spinalne. 30 mg ako je klirens < 30 ml/min.
+3515	Poslati kući pacijenta koji ne može hodati uz uredan RTG
+3516	NSAR kod krhkih ili bubrežnih pacijenata
+3517	Odgađati operaciju zbog UZV-a srca koji ništa ne mijenja
+3518	Benzodiazepini za agitaciju: više delirija
+3519	Svi → ortoped i gerijatar pri prijemu
+3520	Uzima antikoagulans → danas dogovori reverziju ili termin s anesteziologom
+3521	Antidekubitalni madrac, pete odignute od kreveta
+3522	Probir na delirij (4AT)
+3523	Upisan zadnji unos na usta
+3524	slomljen kuk
+3525	vrat femura
+3526	fascia iliaca
+3527	Jaka bol u ekstremitetu nakon prijeloma, nagnječenja, gipsa ili reperfuzije
+3528	≤ 30 mmHg
+3529	dijastolički minus tlak u odjeljku
+3530	Pasivno istezanje
+3531	bol: najraniji znak
+3532	< 6 h
+3533	do fasciotomije
+3534	Klinička dijagnoza: bol nerazmjerna nalazu
+3535	Tlak u odjeljku ako je sediran ili postoji dvojba
+3536	CK, kalij, kreatinin, urin
+3537	Vrijeme ozljede i početka
+3538	Pulsevi su prisutni do vrlo kasno. Čekati svih pet P znači čekati nekrozu.
+3539	Oslobodi sve
+3540	Raspori gips i podlogu do kože, skini zavoje. Ekstremitet u visini srca, ne povišen.
+3541	Vrati perfuziju
+3542	NaCl 0,9 % · 500 ml i.v. kroz 15-30 min
+3543	Korigiraj hipotenziju: snižava perfuzijski tlak. Kisik.
+3544	Sve veća potreba za opioidima je znak, ne smetnja.
+3545	Nije bolje za 30 min ili delta ≤ 30 mmHg
+3546	Fasciotomija svih odjeljaka. Delta = dijastolički tlak minus tlak u odjeljku.
+3547	CK > 5000 U/L ili taman urin
+3548	NaCl 0,9 % · početno 500-1000 ml/h i.v.
+3549	Cilj diureza 200-300 ml/h. Smanji ako nema diureze.
+3550	K⁺ ≥ 6,5 mEq/L ili promjene na EKG-u
+3551	Kalcijev glukonat 10 % · 30 ml i.v. kroz 5-10 min
+3552	Zatim liječi kao hiperkalijemiju.
+3553	Isključiti ga jer je puls prisutan
+3554	Živčani blok bez upozorenja kirurgu: prikriva bol
+3555	Led ili povišen položaj: slabija perfuzija
+3556	Jedan normalan tlak uz trajne simptome
+3557	Već sama sumnja → odmah ortoped ili vaskularni kirurg uz krevet
+3558	Dolazak > 24-48 h → odlučuje kirurg: fasciotomija može štetiti
+3559	Bol pri pasivnom istezanju upisana svakih sat vremena
+3560	Osjet u prvom interdigitalnom prostoru
+3561	CK i K⁺ svakih 6 h
+3562	Natašte
+3563	tijesan gips
+3564	prijelom tibije
+3565	crush ozljeda, nagnječenje
+3566	fasciotomija
+3567	rabdomioliza
+3568	Luksacija ramena
+3569	Deformirano, bolno rame nakon pada ili konvulzija
+3570	su prednje
+3571	N. axillaris
+3572	ispitaj prije i poslije
+3573	Znak žarulje
+3574	stražnja: konvulzije, struja
+3575	RTG AP uz aksilarnu ili Y projekciju skapule
+3576	Osjet iznad deltoida, radijalni puls
+3577	Prva epizoda? Vrijeme od ozljede
+3578	Prijelom vrata humerusa?
+3579	Najbolja je tehnika ona spora: opušten pacijent, stalna trakcija, bez sile.
+3580	Analgezija
+3581	Lidokain 1 % · 20 ml (200 mg) intraartikularno, maks. 4,5 mg/kg
+3582	Lateralno, 2 cm ispod akromiona. Aspiriraj, injiciraj kroz 30 s, čekaj 15 min.
+3583	Ako ne uspije: sedacija
+3584	Propofol · 0,5-1 mg/kg i.v. kroz 1-2 min, zatim 0,25-0,5 mg/kg
+3585	ili Ketamin · 1 mg/kg i.v. kroz 1-2 min
+3586	Niža doza kod starijih. Monitor, kisik, kapnografija, drugi liječnik.
+3587	Repozicija prednje
+3588	Vanjska rotacija, Cunningham, manipulacija skapule ili trakcija-kontratrakcija.
+3589	Repozicija stražnje
+3590	S ortopedom: aksijalna trakcija i nježna vanjska rotacija.
+3591	Poslije
+3592	Ibuprofen · 400 mg p.o. svakih 8 h
+3593	Ortoza 1-3 tjedna, zatim fizikalna terapija.
+3594	Repozicija uz prijelom vrata humerusa: pomiče ga
+3595	Hipokratova ili Kocherova metoda na silu: prijelom, ozljeda živca
+3596	Previdjeti stražnju luksaciju samo na AP snimci
+3597	Ne upisati neurološki nalaz prije repozicije
+3598	Luksacijski prijelom, > 3 tjedna ili 2 neuspjela pokušaja → ortoped
+3599	Nema pulsa ili hladna šaka → odmah vaskularni kirurg
+3600	RTG nakon repozicije
+3601	Ponovljen osjet deltoida i puls
+3602	Potpuno budan nakon sedacije
+3603	Dob > 40: provjeri rotatornu manžetu za 1-2 tjedna
+3604	iščašeno rame
+3605	luksacija
+3606	konvulzije
+3607	Hill-Sachs
+3608	Bankart
+3609	Rane: šivanje, antibiotik i tetanus
+3610	Laceracije i ubodne rane
+3611	Bez antibiotika
+3612	za jednostavne čiste rane
+3613	≥ 5 godina
+3614	prljava rana: cijepi
+3615	250 IJ i.m.
+3616	imunoglobulin protiv tetanusa
+3617	Mehanizam, vrijeme, strano tijelo, zanimanje, dominantna ruka
+3618	Osjet, tetive i perfuzija prije anestezije
+3619	RTG kod stakla, metala ili rane iznad zgloba
+3620	Doze protiv tetanusa: koliko, kada
+3621	Ispiranje sprječava više infekcija nego bilo koji antibiotik: 50-100 ml po cm. Može i voda iz slavine.
+3622	Anesteziraj
+3623	Lidokain 1 % · maks. 4,5 mg/kg (300 mg)
+3624	S adrenalinom · maks. 7 mg/kg (500 mg)
+3625	1 % = 10 mg/ml. Infiltriraj polako, kroz rubove rane.
+3626	Zatvori ili ostavi otvorenu
+3627	Zatvori ako je čista i < 12-18 h; lice do 24 h. Ostavi otvorenu ako je inficirana, devitalizirana ili duboka ubodna.
+3628	Antibiotik DA
+3629	Cefaleksin · 500 mg p.o. svakih 6 h tijekom 3-5 dana
+3630	Jaka kontaminacija, nagnječenje, izložena tetiva, zglob ili hrskavica, imunosupresija. Ugrizi: vidi protokol za ugrize. Inače NE.
+3631	Tetanus, čista manja rana
+3632	Cjepivo protiv tetanusa · 0,5 ml i.m. ako je ≥ 10 godina, < 3 doze ili nepoznato
+3633	Bez imunoglobulina.
+3634	Tetanus, prljava ili duboka rana
+3635	Na drugo mjesto od cjepiva.
+3636	Ispitivati osjet nakon anestezije
+3637	Previdjeti staklo: uvijek RTG
+3638	Šivati iznad zgloba bez isključenja ulaska u zglob
+3639	Antibiotik umjesto ispiranja
+3640	Tetiva, živac, zglob, žila, rub vjeđe → kirurg
+3641	Ozljeda ubrizgavanjem pod visokim tlakom, i sasvim mala → odmah kirurg za šaku
+3642	Upisana funkcija
+3643	Vađenje šavova: lice 5, vlasište 7-10, trup 10, udovi 10-14 dana
+3644	Objašnjeni znakovi infekcije
+3645	Ažurirana iskaznica cijepljenja
+3646	posjekotina
+3647	šavovi
+3648	laceracija, razderotina
+3649	cjepivo protiv tetanusa, Ana-Te
+3650	ubod na čavao
+3651	Ugrizi životinja i ljudi
+3652	Svako oštećenje kože zubima
+3653	875/125 mg
+3654	amoksicilin-klavulanat
+3655	20 IJ/kg
+3656	imunoglobulin protiv bjesnoće
+3657	15 min
+3658	pranje vodom i sapunom
+3659	Životinja, vlasnik, cijepljenje, izazvan ili ne
+3660	Zahvaćena šaka, zglob ili tetiva?
+3661	RTG: ugrizi šake, mačji ugrizi, ostaci zuba
+3662	Tetanus, slezena, imunosupresija, bolest jetre
+3663	Posjekotina na zglobu šake nakon tučnjave je ljudski ugriz u zglob dok se ne dokaže suprotno.
+3664	Operi
+3665	Povidon-jod · lokalno nakon pranja
+3666	15 min, zatim ispiraj. Ukloni devitalizirano tkivo.
+3667	Zatvoriti?
+3668	Lice: da, nakon ispiranja. Šaka, ubodna, mačka, čovjek ili > 12 h: ostavi otvoreno.
+3669	Antibiotik DA: mačka, čovjek, šaka, lice, ubodna, šivana, imunosupresija
+3670	Amoksicilin-klavulanat · 875/125 mg p.o. svakih 12 h tijekom 3-5 dana
+3671	Alergija: doksiciklin 100 mg svakih 12 h uz metronidazol 500 mg svakih 8 h p.o. Površinski ugriz psa: NE.
+3672	Već inficirano ili duboko na šaci
+3673	Ampicilin-sulbaktam · 3 g i.v. u 100 ml fiziološke kroz 30 min svakih 6 h
+3674	Kultura i kirurško ispiranje.
+3675	Rizik od bjesnoće
+3676	Cjepivo protiv bjesnoće · 1 doza i.m. u deltoid dana 0, 3, 7, 14
+3677	Imunoglobulin protiv bjesnoće · 20 IJ/kg u ranu i oko nje
+3678	Konjski pripravak: 40 IJ/kg. Ne nakon 7. dana cijepljenja. Imunosuprimirani: i dan 28. Već cijepljen: dani 0 i 3, bez imunoglobulina.
+3679	< 3 doze ili nepoznato: dodaj imunoglobulin 250 IJ i.m.
+3680	Samo cefaleksin: ne pokriva Pasteurellu ni Eikenellu
+3681	Cjepivo protiv bjesnoće u stražnjicu
+3682	Šišmiši: cijepi i bez vidljive rane
+3683	Ljudski ugriz: ne procijeniti hepatitis B i HIV
+3684	Zglob, tetiva ili infekcija šake koja se širi → odmah kirurg za šaku
+3685	Vrućica ili šok nakon ugriza psa, bez slezene → JIL
+3686	Kontrola za 24-48 h
+3687	Životinja pod nadzorom 10 dana ako je pas ili mačka
+3688	Upisani datumi cijepljenja
+3689	ugriz psa
+3690	ugriz mačke
+3691	ugriz u tučnjavi
+3692	bjesnoća
+3693	udarac šakom u zube
+3694	Teške opekline
+3695	Opekline drugog ili trećeg stupnja ≥ 20 % površine tijela, ili dišnog puta
+3696	2 ml/kg/%
+3697	Ringer u 24 h
+3698	8 h
+3699	polovica, računa se od opekline
+3700	0,5 ml/kg/h
+3701	ciljna diureza
+3702	% opečeno: pravilo devetki, bez prvog stupnja
+3703	Sat opekline, masa, zatvoren prostor
+3704	ABS s karboksihemoglobinom, laktat
+3705	CK, K⁺ i EKG kod strujnog udara
+3706	Formula određuje samo početnu brzinu. Od prvog sata odlučuje diureza.
+3707	Kisik · 100 % maskom s rezervoarom bez povratnog disanja
+3708	Promuklost, stridor, opečena usta ili duboka opeklina lica: rano intubiraj, tubus ≥ 8 mm.
+3709	Ringerov laktat · 2 ml × kg × % opečeno i.v. u 24 h
+3710	80 kg, 30 %: 4800 ml; 300 ml/h prvih 8 h. Struja visokog napona: 4 ml.
+3711	Prilagođavaj svakih sat vremena
+3712	Diureza 0,5 ml/kg/h (75-100 ml/h kod strujnog udara s tamnim urinom). Mijenjaj brzinu za 20-25 %.
+3713	Dim uz komu, šok ili laktat ≥ 8-10 mmol/L
+3714	Hidroksokobalamin · 5 g i.v. u 200 ml fiziološke kroz 15 min

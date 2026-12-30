@@ -1,0 +1,301 @@
+2174	INR > 1,5 (derece III)
+2175	Trombosit < 100.000/mm³ (derece III)
+2176	Lökosit > 18.000/mm³ (derece II)
+2177	Sağ üst kadranda palpe edilen hassas kitle (derece II)
+2178	> 72 saattir semptom (derece II)
+2179	Belirgin lokal inflamasyon: gangren, apse, biliyer peritonit, amfizematöz (derece II)
+2180	Derece I: hafif
+2181	Antibiyotik ve erken laparoskopik kolesistektomi.
+2182	Derece II: orta
+2183	Antibiyotik ve deneyimli merkezde erken kolesistektomi. Cerrahi mümkün değilse drenaj.
+2184	Derece III: ağır
+2185	Organ desteği, YBÜ, geniş spektrumlu antibiyotik. Hastanın durumuna göre acil drenaj veya cerrahi.
+2186	Puanlar yalnızca koddur: herhangi bir organ disfonksiyonu = derece III, organ disfonksiyonu olmadan herhangi bir lokal kriter = derece II.
+2187	MASCC
+2188	Febril nötropeni: düşük veya yüksek risk
+2189	Semptom yükü
+2190	Ağır semptomlar veya moribund
+2191	Orta şiddette semptomlar
+2192	Semptom yok veya hafif
+2193	Sistolik TA 90 mmHg üzerinde
+2194	KOAH yok
+2195	Solid tümör veya fungal enfeksiyon öyküsü olmayan hematolojik kanser
+2196	IV sıvı gerektiren dehidratasyon yok
+2197	Ateş başladığında ayaktan hastaydı
+2198	Yaş < 60
+2199	Yatır. 60 dk içinde IV antipsödomonal beta-laktam: sonuçları bekleme.
+2200	İlk doz acilde, ≥ 4 saat gözle. Ayaktan oral tedavi yalnızca stabilse, desteği varsa, hastaneye hızlı ulaşabiliyorsa ve onkoloji onaylarsa.
+2201	Burada iyi yanıt Evet'tir. Skor klinik muhakemenin yerini tutmaz: beklenen nötropeni > 7 gün, akut lösemi, pnömoni veya organ disfonksiyonu toplam ne olursa olsun yüksek risktir.
+2202	Burch-Wartofsky skoru
+2203	Tiroid fırtınası olasılığı
+2204	< 37,2 °C
+2205	37,2-37,7 °C
+2206	37,8-38,2 °C
+2207	38,3-38,8 °C
+2208	38,9-39,4 °C
+2209	39,5-39,9 °C
+2210	≥ 40 °C
+2211	Santral sinir sistemi
+2212	Hafif: ajitasyon
+2213	Orta: deliryum, psikoz, aşırı letarji
+2214	Ağır: nöbet veya koma
+2215	Gastrointestinal ve karaciğer
+2216	İshal, bulantı, kusma veya karın ağrısı
+2217	Açıklanamayan sarılık
+2218	Kalp hızı (/dk)
+2219	Hafif: ayak ödemi
+2220	Orta: bibaziler raller
+2221	Ağır: akciğer ödemi
+2222	Atriyal fibrilasyon
+2223	Tetikleyici olay saptandı
+2224	Fırtına olası değil
+2225	Başka neden ara. Semptomatik tirotoksikozu yine de tedavi et.
+2226	Fırtına eşiğinde
+2227	Yatır ve monitörize et. Klinik şüphe yüksekse tedaviye başla.
+2228	Tiroid fırtınası kuvvetle olası
+2229	Hormonları beklemeden hemen tedavi et: beta bloker, tiyonamid, ≥ 1 saat sonra iyot, hidrokortizon. YBÜ.
+2230	Duyarlı ama özgül değil: sepsis de yüksek puan alır.
+2231	Akut böbrek hasarında KDIGO evresi
+2232	Akut böbrek hasarının şiddeti
+2233	Kötü olanı seç: kreatinin veya idrar çıkışı
+2234	Hiçbir kriter yok
+2235	Kreatinin bazalin 1,5-1,9 katı veya 48 saatte ≥ 0,3 mg/dL [26,5 mcmol/L] artış veya 6-12 saat idrar < 0,5 ml/kg/sa
+2236	Kreatinin bazalin 2,0-2,9 katı veya ≥ 12 saat idrar < 0,5 ml/kg/sa
+2237	Kreatinin bazalin ≥ 3 katı veya ≥ 4,0 mg/dL [353,6 mcmol/L] veya diyaliz veya ≥ 24 saat idrar < 0,3 ml/kg/sa veya ≥ 12 saat anüri
+2238	Akut böbrek hasarı yok
+2239	Maruziyet veya oligüri varsa kreatinini 24-48 saatte tekrarla.
+2240	Evre 1
+2241	Nedeni bul, volümü düzelt, nefrotoksik ilaçları kes, kreatinini 24 saatte tekrarla.
+2242	Evre 2
+2243	Aynısı; ek olarak yatış, USG, saatlik idrar takibi, ilaç dozlarını ayarla.
+2244	Evre 3
+2245	Hemen nefroloji. Acil diyaliz kriterlerini kontrol et: potasyum, asidoz, sıvı yüklenmesi, üremi.
+2246	1,5 katlık artışın son 7 günde geliştiği bilinmeli veya varsayılmalı. Kreatinin ≥ 4,0 mg/dL için akut artış kriteri de karşılanmalı.
+2247	Göğüs ağrısı, düşük risk
+2248	Diyet: ikinci troponine kadar oral kapalı, sonra hafif diyet
+2249	Monitörizasyon: sürekli EKG, TA ve SpO2. 12 derivasyonlu EKG'yi 1. saatte, 3. saatte ve her yeni ağrıda tekrarla
+2250	Damar yolu: SF ile kilitli
+2251	Aspirin · 300 mg çiğnetilerek · PO · tek doz, alerji veya aktif kanama yoksa
+2252	Parasetamol · 1 g · PO · göğüs duvarı ağrısı varsa 8 saatte bir
+2253	Lab: 0. ve 1-3. saatte yüksek duyarlıklı troponin, hemogram, kreatinin, elektrolitler, kan şekeri
+2254	Görüntüleme: akciğer grafisi
+2255	Gözlem sonunda HEART skoru: ___ puan
+2256	Haber ver: yeni ağrı, ST değişikliği, pozitif troponin, sistolik TA < 100 veya > 180 mmHg, nabız < 50 veya > 110/dk
+2257	Tanı: göğüs ağrısı, akut koroner sendrom açısından düşük risk. HEART skoru ___
+2258	Yapılanlar: ___ EKG ve ___ troponin, kalp krizi bulgusu yok. Akciğer grafisi: ___
+2259	Evde tedavi: ağrı olursa ___ gün boyunca 8 saatte bir parasetamol 1 g. Her zamanki ilaçlarınıza devam edin
+2260	Sigara içmeyin. Kontrol muayenenize kadar ağır egzersizden kaçının
+2261	Şu durumlarda hemen acile başvurun: ağrı geri gelir ve 10 dakikadan uzun sürerse; kola, çeneye veya sırta yayılırsa; terleme, nefes darlığı veya bayılma eşlik ederse
+2262	Kontrol: ___ gün içinde aile hekimi veya kardiyoloji (tercihen 14 gün içinde). Bu notu ve EKG'lerinizi yanınızda götürün
+2263	Hızlı yanıtlı atriyal fibrilasyon, stabil
+2264	Diyet: kardiyoversiyon planlanmıyorsa hafif diyet, planlanıyorsa oral kapalı
+2265	Monitörizasyon: sürekli EKG, TA 1 saat 15 dk'da bir, sonra saatlik. Hedef istirahat hızı < 110/dk
+2266	Damar yolu: bir periferik yol
+2267	Metoprolol · 5 mg · 2 dk'da yavaş IV · 5 dk'da bir tekrarlanabilir, maksimum 15 mg. Akut kalp yetmezliği, aktif astım veya preeksitasyonda verme
+2268	Beta bloker kontrendike ve ejeksiyon fraksiyonu > %40 ise: diltiazem · 0,25 mg/kg · 2 dk'da IV · bir kez, 15 dk sonra ikinci doz 0,35 mg/kg. Preeksitasyonda veya IV beta blokerle birlikte asla verme
+2269	Sonra beta bloker kontrendike değilse: metoprolol tartarat · 25-50 mg · PO · 12 saatte bir
+2270	Apiksaban · 5 mg · PO · inme riskine göre endikeyse 12 saatte bir. Şunlardan ikisi varsa 2,5 mg: yaş ≥ 80, kilo ≤ 60 kg, kreatinin ≥ 1,5 mg/dL [133 mcmol/L]. Mekanik kapakta veya orta-ağır mitral darlığında verme: varfarin
+2271	Lab: potasyum, magnezyum, kreatinin, hemogram, tiroid fonksiyonları, INR. Göğüs ağrısı veya EKG'de iskemi varsa troponin
+2272	Haber ver: sistolik TA < 100 mmHg, göğüs ağrısı, dispne, hız > 130 veya < 50/dk, geniş QRS
+2273	Tanı: hızlı kalp atımlı atriyal fibrilasyon. Başlangıç: ___. CHA2DS2-VASc ___
+2274	Yapılanlar: EKG, kan tahlilleri ve kalbi yavaşlatan ilaçlar. Taburculukta kalp hızı: dakikada ___
+2275	Evde tedavi: 12 saatte bir metoprolol ___ mg
+2276	Kan sulandırıcı: ___, doz ___, ___ saatte bir. Doz atlamayın ve kendiliğinizden kesmeyin. İbuprofen ve benzeri ilaçlardan kaçının
+2277	Şu durumlarda hemen acile başvurun: yüz, kol veya bacakta güçsüzlük, konuşma güçlüğü, göğüs ağrısı, bayılma, nefes darlığı, siyah dışkı veya durmayan kanama
+2278	Kontrol: ___ gün içinde ekokardiyografi ile kardiyoloji (tercihen 7-10)
+2279	Diyet: tuzsuz
+2280	Aktivite: sessiz odada 30 dk oturarak dinlenme. Sonra uygun manşonla her iki koldan TA tekrarı
+2281	Monitörizasyon: 30 dk'da bir TA, 3 kez. Sürekli monitörizasyon gerekmez
+2282	Damar yolu: gerekmez
+2283	Önce: ağrı, anksiyete, idrar retansiyonu veya yoksunluğu tedavi et
+2284	Her zamanki ilacını atladıysa: olağan dozunu şimdi PO ver
+2285	Tedavi almıyorsa ve takibi belirsizse: amlodipin · 5 mg · PO · günde bir kez. Hızlı etkili IV ilaç veya dilaltı nifedipin kullanma
+2286	Tetkik: EKG, kreatinin, potasyum, yakında yapılmadıysa tam idrar tahlili. Gebelik olasılığı varsa gebelik testi
+2287	Haber ver: konfüzyonla baş ağrısı, görme kaybı, göğüs ağrısı, dispne, nörolojik defisit
+2288	Tanı: organ hasarı olmayan yüksek tansiyon. İlk TA ___ / ___, taburculukta ___ / ___
+2289	Yapılanlar: muayene, EKG ve ___. Beyin, kalp veya böbreklerde hasar saptanmadı
+2290	Evde tedavi: günde bir kez, her gün aynı saatte ___ mg ___. Kendinizi iyi hissedince ilacı kesmeyin
+2291	Tansiyonunuzu günde bir kez dinlenmiş hâlde ölçün ve yazın. Belirti olmadan yüksek bir değer acil durum değildir
+2292	Şu durumlarda hemen acile başvurun: göğüs ağrısı, nefes darlığı, ani şiddetli baş ağrısı, görme kaybı, bilinç bulanıklığı veya yüz, kol ya da bacakta güçsüzlük
+2293	Kontrol: tedaviyi ayarlamak için ___ gün içinde aile hekimi (tercihen 7 gün içinde)
+2294	Vazovagal senkop, düşük risk
+2295	Diyet: normal, şimdi ağızdan 500 ml sıvı
+2296	Monitörizasyon: 2 saat EKG monitörü, 30 dk'da bir vital bulgular
+2297	Yatarken ve ayakta 1. ve 3. dk'da TA ve nabız: ___
+2298	Damar yolu: yalnızca içemiyorsa
+2299	Dehidrateyse ve içemiyorsa: %0,9 NaCl · 500 ml · IV · 30-60 dk'da, bir kez
+2300	Tetkik: 12 derivasyonlu EKG, parmak ucu kan şekeri, gebelik olasılığı varsa gebelik testi, kanama şüphesinde hemoglobin
+2301	EKG'de ara: uzun QT, blok, preeksitasyon, Brugada paterni, hipertrofi, iskemi
+2302	Düşmeye bağlı yaralanma ara. Kafa travması varsa BT kuralını uygula
+2303	Haber ver: yeni senkop, nabız < 45 veya > 120/dk, sistolik TA < 90 mmHg, göğüs ağrısı, dispne, karın veya sırt ağrısı
+2304	Tanı: vazovagal senkop (basit bayılma)
+2305	Yapılanlar: muayene, EKG ve kan şekeri. Kalp sorunu bulgusu saptanmadı
+2306	Evde tedavi: ilaç gerekmez. Kalp veya böbrek hastalığınız yoksa günde yaklaşık 2 litre sıvı için. Yavaşça ayağa kalkın
+2307	Baş dönmesi, sıcaklık basması veya terleme hissederseniz: hemen uzanın ve bacaklarınızı yükseltin ya da oturup bacaklarınızı çaprazlayarak sıkın
+2308	Şu durumlarda hemen acile başvurun: egzersiz sırasında veya yatarken, habersizce, göğüs ağrısı veya çarpıntıyla bayılırsanız ya da yaralanırsanız
+2309	Güvenli olduğu söylenene kadar araç kullanmayın. Yerel kurallara uyun
+2310	Kontrol: ___ gün içinde aile hekimi
+2311	Akut kalp yetmezliği, stabilize, yatış
+2312	Diyet: tuzsuz. Ağızdan sıvı: günde ___ L
+2313	Pozisyon: 45° oturur. Günlük kilo ve sıkı sıvı dengesi
+2314	Monitörizasyon: sürekli EKG ve SpO2, TA 6 saat saatlik, sonra 4 saatte bir. Hedef SpO2 %92-96 (hiperkapni riskinde %88-92)
+2315	Damar yolu: SF ile kilitli, idame sıvısı yok
+2316	Furosemid · diüretik kullanmıyorsa 40 mg veya günlük oral dozun 1-2 katı · IV · 12 saatte bir. İlk 6 saatte idrar < 100 ml/sa ise dozu ikiye katla
+2317	Enoksaparin · 40 mg · SC · 24 saatte bir (KrKl < 30 ml/dk ise yerel protokole göre 20-30 mg)
+2318	Şok veya bradikardi yoksa kullandığı beta blokere devam. NSAİİ yok
+2319	Lab: natriüretik peptid, troponin, kreatinin, sodyum, potasyum şimdi. Kreatinin ve elektrolitleri 24 saatte bir tekrarla
+2320	Tetkik: EKG, akciğer grafisi veya akciğer USG, 48 saat içinde ekokardiyografi
+2321	Haber ver: sistolik TA < 90 mmHg, SpO2 < %90, solunum sayısı > 25/dk, idrar < 50 ml/sa, potasyum < 3,5 veya > 5,5 mEq/L
+2322	Tanı: akut kalp yetmezliği. Neden: ___. Ejeksiyon fraksiyonu % ___
+2323	Yapılanlar: idrar söktürücü, oksijen ve ___. Taburculuk kilosu: ___ kg
+2324	Evde tedavi: ___ mg furosemid, ___ saatte bir. Diğer ilaçlar: ___
+2325	Her sabah tartılın. Tuz eklemeden yiyin. İbuprofen, diklofenak veya naproksen almayın
+2326	Şu durumlarda hemen acile başvurun: yatarken nefes alamıyorsanız, nefes darlığıyla uyanıyorsanız, göğüs ağrısı veya bayılma olursa
+2327	Şu durumlarda doktorunuzu arayın: 3 günde 2 kg'dan fazla alırsanız veya bacaklarınız şişerse
+2328	Kontrol: kreatinin ve potasyum ile ___ gün içinde kardiyoloji (tercihen 7 gün içinde)
+2329	Astım atağı, iyi yanıt
+2330	Diyet: normal, ağızdan sıvı
+2331	Pozisyon: oturur. SpO2 %93-95 olacak şekilde oksijen
+2332	Monitörizasyon: sürekli SpO2, ilk saatte 20 dk'da bir nabız ve solunum sayısı, tedaviden önce ve 1. saatte PEF
+2333	Damar yolu: yalnızca ağırsa veya düzelmiyorsa
+2334	Salbutamol · ara hazneyle 4-10 puf veya 2,5-5 mg nebülize · inhale · 1 saat 20 dk'da bir, sonra 1-4 saatte bir
+2335	İpratropium · 0,5 mg nebülize · inhale · ağırsa 20 dk'da bir, 3 doz
+2336	Prednizolon · 50 mg · PO · 5-7 gün günde bir kez, ilk doz 1 saat içinde
+2337	Ağırsa ve 1. saatte yanıt yoksa: magnezyum sülfat · 100 ml %0,9 NaCl içinde 2 g · IV · 20 dk'da, bir kez
+2338	Akciğer grafisi yalnızca ateş, tek taraflı bulgu veya kötü yanıtta. Sedatif yok. Rutin antibiyotik yok
+2339	Haber ver: uykuya eğilim, sessiz akciğer, oksijenle SpO2 < %92, solunum sayısı > 30/dk, normal veya yüksek PaCO2
+2340	Tanı: astım atağı. Taburculukta PEF beklenenin % ___. Oda havasında SpO2 % ___
+2341	Yapılanlar: inhale bronkodilatör ve kortikosteroid, ___ saat gözlem sonunda düzelme
+2342	Evde tedavi: ___ gün daha her sabah prednizolon 50 mg (toplam 5-7). Azaltarak kesmek gerekmez
+2343	Günlük inhaler: ___ (inhale kortikosteroid içermeli), kendinizi iyi hissetseniz bile ___ puf, ___ saatte bir. İnhaler tekniği kontrol edildi: ___
+2344	Rahatlatıcı inhaler: ___, yalnızca belirti olduğunda
+2345	Şu durumlarda hemen acile başvurun: rahatlatıcı inhalere 4 saatten daha sık ihtiyaç duyarsanız, tam cümle kuramazsanız veya dudaklarınız morarırsa
+2346	Kontrol: 2-7 gün içinde aile hekimi. Sigara içmeyin. Kaçınılacaklar: ___
+2347	KOAH alevlenmesi, orta
+2348	Diyet: normal, az az sık sık
+2349	Venturi maskeyle %24-28 veya nazal kanülle 1-2 L/dk oksijen. Hedef SpO2 %88-92
+2350	Monitörizasyon: sürekli SpO2, 2 saat 30 dk'da bir solunum sayısı ve bilinç, sonra 4 saatte bir
+2351	Salbutamol · havayla 2,5-5 mg nebülize · inhale · 4 saatte bir, başlangıçta gerekirse 20-30 dk'da bir
+2352	İpratropium · 0,5 mg nebülize · inhale · 6 saatte bir
+2353	Prednizolon · 40 mg · PO · 5 gün günde bir kez
+2354	Balgam daha pürülansa: amoksisilin-klavulanat · 875/125 mg · PO · 5 gün 12 saatte bir. Penisilin alerjisi: doksisiklin · 100 mg · PO · 5 gün 12 saatte bir
+2355	Tetkik: arteriyel veya venöz kan gazı, akciğer grafisi, EKG, hemogram, kreatinin, elektrolitler. Oksijen değişikliğinden 30-60 dk sonra gazı tekrarla
+2356	Haber ver: uykuya eğilim, pH < 7,35 ve PaCO2 > 45 mmHg, tedaviden sonra solunum sayısı > 25/dk, SpO2 < %88
+2357	Tanı: KOAH alevlenmesi. Taburculukta SpO2 % ___, ___ ile
+2358	Yapılanlar: inhale bronkodilatör, kortikosteroid ve ___. Akciğer grafisi: ___
+2359	Evde tedavi: ___ tarihine kadar her sabah prednizolon 40 mg (toplam 5 gün). Antibiyotik: ___, ___ tarihine kadar
+2360	İnhalerler: ___, ___ puf, ___ saatte bir. Rahatlatıcı inhaler: nefes darlığında 4-6 saatte bir ___ puf. Teknik kontrol edildi: ___
+2361	Şu durumlarda hemen acile başvurun: nefes darlığınız artarsa, uykulu olursanız veya bilinciniz bulanırsa, dudaklarınız morarırsa veya göğüs ağrınız olursa
+2362	En çok yarar sağlayan tedavi sigarayı bırakmaktır. Bizden yardım isteyin. Eksik aşılar: ___
+2363	Kontrol: ___ gün içinde aile hekimi veya göğüs hastalıkları (tercihen 7-14 gün içinde)
+2364	Toplum kökenli pnömoni, servis
+2365	Diyet: tolere ettiği kadar normal, bol ağızdan sıvı
+2366	SpO2 < %92 ise oksijen. Hedef %92-96 (hiperkapni riskinde %88-92)
+2367	Monitörizasyon: 4 saatte bir vital bulgular ve SpO2
+2368	Damar yolu: SF ile kilitli. IV sıvı yalnızca dehidrateyse
+2369	Seftriakson · 100 ml %0,9 NaCl içinde 1-2 g · 30 dk'da IV · 24 saatte bir
+2370	Azitromisin · 500 mg · PO · 3 gün 24 saatte bir. Önce QT'ye bak. Alternatif: doksisiklin · 100 mg · PO · 12 saatte bir
+2371	Parasetamol · 1 g · PO · ateş veya ağrı varsa 8 saatte bir
+2372	Enoksaparin · 40 mg · SC · hareketliliği azalmış ve kanama riski yoksa 24 saatte bir (KrKl < 30 ml/dk ise ayarla)
+2373	Tetkik: akciğer grafisi, hemogram, kreatinin, elektrolitler, kan şekeri, influenza ve COVID-19 testi. Ağırsa veya dirençli bakteri riski varsa kan kültürü
+2374	Haber ver: SpO2 < %90, solunum sayısı ≥ 30/dk, sistolik TA < 90 mmHg, konfüzyon
+2375	Tanı: toplum kökenli pnömoni (zatürre). CURB-65 ___. Taburculukta oda havasında SpO2 % ___
+2376	Yapılanlar: akciğer grafisi, kan tahlilleri ve ___ gün antibiyotik
+2377	Evde tedavi: ___ mg ___, ___ saatte bir, ___ tarihine kadar. Kendinizi iyi hissetseniz de bitirin. Toplam: en az 5 gün
+2378	Ateş veya ağrı olursa 8 saatte bir parasetamol 1 g. Dinlenin ve sıvı için. Öksürük ve yorgunluk birkaç hafta sürebilir
+2379	Şu durumlarda hemen acile başvurun: nefes darlığı, bilinç bulanıklığı, göğüs ağrısı, sıvı içememe veya 3 günlük antibiyotiğe rağmen süren ateş
+2380	Kontrol: ___ gün içinde aile hekimi (evde tedavide tercihen 2-3). Sigara içiyorsanız veya 50 yaşın üzerindeyseniz 6-8 haftada akciğer grafisi
+2381	Pulmoner emboli, düşük risk, erken taburculuk
+2382	Diyet: normal
+2383	Monitörizasyon: sürekli EKG ve SpO2, saatlik TA. Hedef SpO2 ≥ %92
+2384	Apiksaban · 10 mg · PO · 7 gün 12 saatte bir, sonra 12 saatte bir 5 mg
+2385	Alternatif: rivaroksaban · yemekle 15 mg · PO · 21 gün 12 saatte bir, sonra günde bir kez 20 mg
+2386	Gebelik, ağır böbrek yetmezliği veya antifosfolipid sendromunda DOAK yerine: enoksaparin · 1 mg/kg · SC · 12 saatte bir (KrKl < 30 ml/dk ise 24 saatte bir) ve konsülte et
+2387	Parasetamol · 1 g · PO · plöritik ağrı varsa 8 saatte bir. NSAİİ yok
+2388	Lab: hemogram, kreatinin, karaciğer testleri, INR, troponin. Gebelik olasılığı varsa gebelik testi
+2389	Taburculuktan önce: sPESI ___ (0 olmalı), sağ ventrikül disfonksiyonu yok, kanama riski yok, ilaçları elinde
+2390	Haber ver: nabız > 110/dk, sistolik TA < 100 mmHg, SpO2 < %90, senkop, herhangi bir kanama
+2391	Tanı: pulmoner emboli (akciğerde pıhtı), düşük risk. sPESI ___
+2392	Yapılanlar: BT ve kan tahlilleri. Kan sulandırıcıya başlandı: tarih ___, saat ___
+2393	Evde tedavi: ___ tarihine kadar (7 gün) 12 saatte bir apiksaban 10 mg, sonra en az 3 ay 12 saatte bir 5 mg
+2394	Asla doz atlamayın. Doktorunuz söylemedikçe aspirin, ibuprofen veya benzeri ilaçlar almayın
+2395	Şu durumlarda hemen acile başvurun: artan nefes darlığı, bayılma, göğüs ağrısı, kan kusma veya kanlı öksürük, siyah dışkı ya da başınıza darbe alma
+2396	Kan sulandırıcı kullandığınızı her doktora ve diş hekimine söyleyin. Gebelik ihtimaliniz varsa bize hemen bildirin
+2397	Kontrol: ___ gün içinde telefon veya muayene (tercihen 7 gün içinde) ve 3. ayda uzman
+2398	Düşük tehdidi, stabil
+2399	Diyet: USG gebeliğin rahim içinde olduğunu doğrulayana kadar oral kapalı, sonra normal
+2400	Monitörizasyon: 30 dk'da bir TA ve nabız. Ped say
+2401	Damar yolu: kanama adetten fazlaysa bir yol
+2402	Parasetamol · 1 g · PO · ağrı varsa 8 saatte bir. NSAİİ yok
+2403	İntrauterin gebelik doğrulandıysa, kanama ve düşük öyküsü varsa: mikronize progesteron · 400 mg · vajinal · 12 saatte bir, kalp atımı doğrulanırsa 16. hafta tamamlanana kadar
+2404	Tetkik: transvajinal USG, kantitatif hCG, hemogram, kan grubu ve Rh
+2405	Rh negatifse: gebelik haftasına ve yerel protokole göre anti-D immünoglobulin. 12 haftadan önce kılavuzlar farklıdır
+2406	Spekulum muayenesi: kanamanın kaynağı ve miktarı, serviks açık veya kapalı: ___
+2407	Haber ver: 2 saat boyunca saatte 2'den fazla ped dolması, sistolik TA < 100 mmHg, nabız > 100/dk, şiddetli veya tek taraflı ağrı, senkop, rahim içinde gebelik görülmemesi
+2408	Tanı: ___ haftalık gebelikte düşük tehdidi. Kan grubu ___ Rh ___
+2409	Yapılanlar: USG'de rahim içinde gebelik görüldü, kalp atımı: ___. hCG: ___. Anti-D yapıldı: ___
+2410	Evde tedavi: ağrı olursa 8 saatte bir parasetamol 1 g. Progesteron: ___. Günde bir kez folik asit 0,4 mg
+2411	Kesin yatak istirahati düşüğü önlemez. Yanlış bir şey yapmadınız, normal aktivite güvenlidir
+2412	Şu durumlarda hemen acile başvurun: 2 saat boyunca saatte 2'den fazla ped doluyorsa, bayılırsanız, şiddetli karın veya omuz ağrınız ya da ateşiniz olursa
+2413	Kontrol: ___ gün içinde kadın doğum ve USG tekrarı (7-14)
+2414	Anafilaksi, düzelmiş, gözlemde
+2415	Diyet: 2 saat oral kapalı, sonra hafif. Tetikleyiciden kaçın: ___
+2416	Pozisyon: sırtüstü, bacaklar yukarıda. Stabil olana kadar ayağa kaldırma, yürütme
+2417	Monitörizasyon: sürekli EKG, SpO2 ve TA 1 saat 15 dk'da bir, sonra 30 dk'da bir. ≥ 6 saat gözle (ağırsa, 2 veya daha fazla doz adrenalin aldıysa, astım veya bifazik reaksiyon öyküsü varsa ≥ 12 saat)
+2418	Damar yolu: bir geniş yol
+2419	Semptomlar dönerse: adrenalin 1 mg/ml · 0,5 mg (0,5 ml) · uyluk dış yüzüne IM · hemen, 5 dk'da bir tekrarla. Hasta başında bulundur
+2420	Hipotansiyon varsa: %0,9 NaCl veya dengeli kristaloid · 500-1000 ml · IV · hızlı, bir kez ve yeniden değerlendir
+2421	Kaşıntı veya ürtiker varsa: setirizin · 10 mg · PO · günde bir kez. Asla adrenalinin yerine değil
+2422	Astım varsa: salbutamol · 2,5-5 mg nebülize · inhale ve prednizolon · 50 mg · PO · bir kez
+2423	Lab: varsa triptaz, en kısa sürede, ideali 2 saat içinde, en geç 4. saatte
+2424	Haber ver: ses kısıklığı, stridor, wheezing, kusma, baş dönmesi, sistolik TA < 90 mmHg
+2425	Tanı: anafilaksi. Şüpheli tetikleyici: ___
+2426	Yapılanlar: ___ doz adrenalin ve belirtiler geri dönmeden ___ saat gözlem
+2427	Evde tedavi: kaşıntı olursa ___ gün günde bir kez setirizin 10 mg
+2428	Adrenalin otoenjektörü 0,3 mg: yanınızda her zaman 2 adet taşıyın. Nefes darlığı, boğazda şişme, baş dönmesi veya tekrarlayan kusma olursa: uyluğunuzun dış yüzüne uygulayın, uzanın ve ambulans çağırın
+2429	Eğitim cihazıyla uygulama yapıldı: ___. Uzmana görünene kadar bir daha asla ___ yemeyin, almayın, dokunmayın
+2430	Şu durumlarda hemen acile başvurun: hafif bile olsa herhangi bir belirti geri dönerse. 72 saat içinde olabilir
+2431	Kontrol: ___ hafta içinde alerji uzmanı
+2432	Akut perikardit, düşük risk
+2433	Aktivite: istirahat. Egzersiz yok
+2434	Monitörizasyon: 4-6 saat sürekli EKG, saatlik TA
+2435	İbuprofen · yemekle 600 mg · PO · 8 saatte bir. Alternatif: aspirin · 750-1000 mg · PO · 8 saatte bir (miyokard infarktüsü sonrasında tercih edilir)
+2436	Kolşisin · ≥ 70 kg ise 12 saatte bir 0,5 mg, < 70 kg ise 24 saatte bir 0,5 mg · PO · yükleme dozu yok. Ağır böbrek yetmezliğinde ve klaritromisinle kaçın
+2437	Omeprazol · 20 mg · PO · 24 saatte bir
+2438	Tetkik: EKG, troponin, CRP, hemogram, kreatinin, akciğer grafisi, ekokardiyografi
+2439	Haber ver: ateş > 38 °C, sistolik TA < 100 mmHg, juguler venöz dolgunluk, dispne, troponin yüksekliği, efüzyon > 20 mm
+2440	Tanı: akut perikardit (kalp zarı iltihabı), düşük risk
+2441	Yapılanlar: EKG, kan tahlilleri ve ekokardiyografi. Efüzyon: ___
+2442	Evde tedavi: 1-2 hafta 8 saatte bir yemekle ibuprofen 600 mg, sonra dozu doktorunuzun söylediği gibi azaltın. Günde bir kez omeprazol 20 mg
+2443	3 ay boyunca ___ saatte bir kolşisin 0,5 mg. Tekrarlamayı önler. Şiddetli ishal olursa kesin ve arayın
+2444	Doktorunuz izin verene kadar spor veya ağır efor yapmayın; genellikle en az 4 hafta ve tetkikler normalken
+2445	Şu durumlarda hemen acile başvurun: nefes darlığı, bayılma, 38 °C üzerinde ateş veya 7 günde düzelmeyen ağrı
+2446	Kontrol: CRP ile ___ gün içinde kardiyoloji (tercihen 7)
+2447	Ağır hipoglisemi, düzelmiş
+2448	Diyet: uyanık olup yutabildiği anda 15-20 g hızlı şeker, sonra nişastalı tam öğün
+2449	Monitörizasyon: iki kez > 100 mg/dL [5,6 mmol/L] olana dek 15 dk'da bir parmak ucu kan şekeri, sonra 4 saat saatlik. Uzun etkili insülinde daha uzun
+2450	Damar yolu: sağlam bir yol. Taburculuktan önce çıkarma
+2451	Kan şekeri < 70 mg/dL [3,9 mmol/L] ve yutamıyorsa: dekstroz · 25 g (%10'luktan 250 ml veya %50'likten 50 ml) · IV · 10-15 dk'da, gerekirse tekrarla
+2452	Damar yolu yoksa: glukagon · 1 mg · IM · bir kez
+2453	Malnütrisyon veya alkol: tiamin · 200-300 mg · 100 ml içinde 30 dk'da IV · bir kez, dekstrozu geciktirme
+2454	Neden sülfonilüre ise: oktreotid · 50 mcg · SC · 6-8 saatte bir, %10 dekstroz infüzyonu ve ≥ 24 saat yatış
+2455	Şimdi kes: ___ (sorumlu insülin veya tablet). Yeniden başlamadan dozu ayarla
+2456	Lab: kreatinin, elektrolitler, karaciğer testleri, hemogram. Enfeksiyon, doz aşımı, atlanan öğün ara
+2457	Haber ver: yeniden kan şekeri < 70 mg/dL [3,9 mmol/L], uykuya eğilim, nöbet, nörolojik defisit
+2458	Tanı: ağır hipoglisemi (düşük kan şekeri). En düşük değer ___ , taburculukta ___
+2459	Yapılanlar: damardan şeker ve ___ saat gözlem. Olası neden: ___
+2460	Evde tedavi, yeni doz: insülin veya tablet ___, doz ___. Kesilen: ___
+2461	Önümüzdeki ___ gün kan şekerinizi her öğünden önce, yatarken ve araç kullanmadan önce ölçün. Öğün atlamayın, alkol almayın
+2462	70 mg/dL [3,9 mmol/L] altındaysa: 3-4 glukoz tableti veya yarım bardak meyve suyu, 15 dakika sonra yeniden ölçün, hâlâ düşükse tekrarlayın. Sonra yemek yiyin
+2463	Şu durumlarda hemen acile başvurun: 3 denemeden sonra yükselmezse veya bilinç bulanıklığı, bayılma ya da nöbet olursa. Uyanık değilseniz yakınlarınız ağzınızdan yiyecek veya içecek vermemelidir
+2464	Kontrol: ___ gün içinde diyabet doktorunuz (tercihen 7 gün içinde). Evde glukagon: ___
+2465	Alkol yoksunluğu, hafif-orta
+2466	Diyet: normal, ağızdan sıvı. Uykuya eğilimliyse oral kapalı
+2467	Ortam: sessiz, iyi aydınlatılmış oda. Düşme önlemleri
+2468	Monitörizasyon: iki kez < 10 olana dek saatlik vital bulgular, SpO2 ve CIWA-Ar, sonra 4 saatte bir
+2469	Damar yolu: bir yol
+2470	Diazepam · 10 mg · PO · CIWA-Ar ≥ 10 oldukça saatte bir. Her dozdan önce yeniden değerlendir, uykuya eğilimliyse verme
+2471	İleri yaş, siroz veya solunum hastalığı: lorazepam · 1-2 mg · PO veya IV · diazepam yerine
+2472	Tiamin · 100 ml %0,9 NaCl içinde 200-300 mg · 30 dk'da IV · günde bir kez. Konfüzyon, ataksi veya göz bulgusu varsa: 8 saatte bir 500 mg
+2473	Magnezyum sülfat · 100 ml içinde 2 g · 1 saatte IV · düşükse. Potasyum < 3,5 mEq/L ise yerine koy
+2474	Lab: kan şekeri, elektrolitler, magnezyum, fosfat, kreatinin, karaciğer testleri, hemogram, INR. Travma, fokal bulgu veya ilk nöbette beyin BT

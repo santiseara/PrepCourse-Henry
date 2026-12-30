@@ -1,0 +1,1443 @@
+[
+{
+"id": "125",
+"sp": "toxi",
+"t": "Der vergiftete Patient: erste Schritte",
+"s": "Unbekannte oder gemischte Intoxikation",
+"sev": "high",
+"k": [
+[
+"QRS > 100 ms",
+"Natriumkanal: Bikarbonat"
+],
+[
+"QTc > 500 ms",
+"Torsade-Risiko: Magnesium"
+],
+[
+"1 h",
+"Zeitfenster für Aktivkohle"
+]
+],
+"ask": [
+"Was, wie viel, wann",
+"Sofort EKG, nach 2-4 h wiederholen: QRS, QTc und R in aVR über 3 mm",
+"BZ, Temperatur, Pupillen, Haut, Klonus",
+"Paracetamolspiegel, BGA, Osmolalität, Elektrolyte"
+],
+"pearl": "Das EKG findet das gefährliche Psychopharmakon vor dem Labor.",
+"steps": [
+{
+"h": "ABC und was sich beheben lässt",
+"d": [
+"Naloxon · 0,04-0,4 mg i.v.",
+"Glukose · 25 g i.v."
+],
+"n": "Naloxon bei langsamer Atmung. Glukose bei unter 60 mg/dL (3,3 mmol/L)."
+},
+{
+"h": "QRS über 100 ms oder R in aVR über 3 mm",
+"d": [
+"Natriumbikarbonat 8,4 % · 1-2 mEq/kg i.v."
+],
+"n": "Als Bolus über 1-5 min. Wiederholen, bis der QRS schmal wird. pH-Ziel 7,45-7,55."
+},
+{
+"h": "QTc über 500 ms",
+"d": [
+"Magnesiumsulfat · 2 g i.v."
+],
+"n": "In 100 ml über 10-15 min, bei Torsade schneller. Kalium 4,5-5 mEq/L. QT-verlängernde Medikamente absetzen."
+},
+{
+"h": "Krampfanfall oder Agitation",
+"d": [
+"Diazepam · 5-10 mg i.v."
+],
+"n": "Über 2-5 min, nach 5-10 min wiederholen."
+},
+{
+"h": "Innerhalb von 1 h, wach und Atemweg sicher",
+"d": [
+"Aktivkohle · 50 g p.o."
+],
+"n": "Nicht bei Alkoholen, Metallen, Lithium, Ätzstoffen oder Kohlenwasserstoffen."
+}
+],
+"warn": [
+"Kohle oder Magenspülung bei schläfrigem Patienten",
+"Phenytoin bei toxischen Krampfanfällen",
+"Ohne Paracetamolspiegel entlassen",
+"Flumazenil bei Mischintoxikation"
+],
+"call": [
+"Breiter QRS, QTc über 500 ms, Krampfanfall, Koma oder Hypotonie → Intensivstation",
+"Jeder Zweifel → Giftnotruf"
+],
+"out": [
+"Zweites EKG erfolgt",
+"Beobachten ≥ 6 h, 24 h bei Retardpräparaten",
+"Paracetamolbefund gesehen",
+"Suizidrisiko beurteilt"
+],
+"kw": [
+"Vergiftung",
+"Überdosis",
+"Tabletten",
+"Ingestion",
+"Psychopharmaka",
+"Toxidrom"
+],
+"ref": "AHA toxicology focused update 2023, AACT/EAPCCT charcoal 2005"
+},
+{
+"id": "126",
+"sp": "toxi",
+"t": "Paracetamol-Intoxikation",
+"s": "≥ 10 g oder ≥ 200 mg/kg auf einmal, oder wiederholt hohe Dosen",
+"sev": "high",
+"k": [
+[
+"150 mcg/ml",
+"nach 4 h: behandeln"
+],
+[
+"8 h",
+"Antidot fast 100 % wirksam"
+],
+[
+"300 mg/kg",
+"Acetylcystein i.v. gesamt"
+]
+],
+"ask": [
+"Uhrzeit, Dosis, Retardpräparat?",
+"Spiegel nach ≥ 4 h, nicht früher",
+"ALT, INR, Kreatinin, BGA, Laktat",
+"Wiederholte Einnahme oder Zeit unbekannt: kein Nomogramm"
+],
+"pearl": "Am Tag 1 wohlauf. Die Leber versagt am Tag 3.",
+"steps": [
+{
+"h": "Innerhalb von 4 h, wach",
+"d": [
+"Aktivkohle · 50 g p.o."
+],
+"n": "Später bei massiver Menge oder Retardpräparat."
+},
+{
+"h": "Acetylcystein: Beutel 1",
+"d": [
+"Acetylcystein · 150 mg/kg i.v."
+],
+"n": "In 200 ml Glukose 5 % über 60 min. Alle Beutel: Gewichtsgrenze 100 kg (UK 110 kg)."
+},
+{
+"h": "Beutel 2",
+"d": [
+"Acetylcystein · 50 mg/kg i.v."
+],
+"n": "In 500 ml Glukose 5 % über 4 h."
+},
+{
+"h": "Beutel 3",
+"d": [
+"Acetylcystein · 100 mg/kg i.v."
+],
+"n": "In 1000 ml Glukose 5 % über 16 h. Wiederholen, bis die Abbruchkriterien erfüllt sind."
+},
+{
+"h": "Wann beginnen, ohne zu warten",
+"d": [],
+"n": "Über 8 h, abnorme ALT, Zeit unbekannt mit Spiegel über 20 mcg/ml, oder kein Spiegel bis 8 h."
+}
+],
+"warn": [
+"Nach 21 h stoppen ohne Spiegel, ALT und INR",
+"Nach Flush endgültig abbrechen: pausieren, Antihistaminikum, langsamer weiter",
+"mg und ml verwechseln: Flasche prüfen"
+],
+"call": [
+"pH unter 7,30, INR über 6,5, Kreatinin über 3,4 mg/dL (300 µmol/L) oder Enzephalopathie → Lebertransplantationszentrum",
+"≥ 30 g oder über 300 mcg/ml nach 4 h → Toxikologie: höhere Dosis",
+"Über 900 mcg/ml mit Koma oder Azidose → Dialyse"
+],
+"out": [
+"Erst stoppen, wenn Spiegel < 10 mcg/ml, INR < 2, ALT normal oder fallend, wohlauf",
+"Beutel von zwei Personen berechnet",
+"Psychiatrische Beurteilung"
+],
+"kw": [
+"Paracetamol",
+"Leberversagen",
+"Hepatotoxizität",
+"Überdosis",
+"Acetylcystein"
+],
+"ref": "US and Canada consensus 2023 (Dart), EXTRIP 2014, King's College criteria"
+},
+{
+"id": "127",
+"sp": "toxi",
+"t": "Opioidintoxikation",
+"s": "Langsame Atmung, stecknadelkopfgroße Pupillen, Bewusstseinstrübung",
+"sev": "max",
+"k": [
+[
+"< 12/min",
+"Atemfrequenz: handeln"
+],
+[
+"Atmung",
+"ist das Ziel, nicht das Aufwachen"
+],
+[
+"2-3 min",
+"zwischen den Dosen"
+]
+],
+"ask": [
+"Atemfrequenz, SpO2, Kapnographie",
+"BZ",
+"Pflaster auf der Haut, Methadon, Retardpräparate",
+"EKG: QT bei Methadon",
+"Paracetamolspiegel bei Kombinationstabletten"
+],
+"pearl": "Naloxon wirkt 30-90 min: viele Opioide wirken länger.",
+"steps": [
+{
+"h": "Zuerst beatmen",
+"d": [],
+"n": "Atemweg öffnen, Maskenbeatmung mit Sauerstoff."
+},
+{
+"h": "Atmet, aber langsam",
+"d": [
+"Naloxon · 0,04-0,1 mg i.v."
+],
+"n": "0,4 mg in 10 ml NaCl = 0,04 mg/ml. Alle 2-3 min bis ≥ 12 Atemzüge/min."
+},
+{
+"h": "Apnoe oder drohender Kreislaufstillstand",
+"d": [
+"Naloxon · 0,4-2 mg i.v."
+],
+"n": "Alle 2-3 min. Kein Ansprechen nach 10 mg: andere Ursache suchen."
+},
+{
+"h": "Kein i.v. Zugang",
+"d": [
+"Naloxon · 4 mg intranasal",
+"Naloxon · 0,4 mg i.m."
+],
+"n": "Nach 2-3 min im anderen Nasenloch oder Muskel wiederholen."
+},
+{
+"h": "Trübt wieder ein",
+"d": [
+"Naloxon · 2/3 der wirksamen Dosis pro Stunde i.v."
+],
+"n": "4 mg in NaCl, Endvolumen 250 ml = 16 mcg/ml. Nach Atmung anpassen."
+}
+],
+"warn": [
+"2 mg auf einmal bei Abhängigen: Erbrechen, Agitation, Lungenödem",
+"Entlassen, sobald sie aufwachen",
+"Auf enge Pupillen warten: fehlen bei Tramadol, Pethidin oder Hypoxie",
+"Nicht nach Pflastern suchen"
+],
+"call": [
+"Zweite Dosis oder Infusion nötig, Methadon oder Retardpräparat → Intensivstation oder Monitorplatz",
+"SpO2 nach Antagonisierung niedrig → Lungenödem oder Aspiration, Röntgen"
+],
+"out": [
+"Beobachten ≥ 2 h nach dem letzten Naloxon, ≥ 24 h bei Methadon oder Retardpräparat",
+"Atemfrequenz ≥ 12 ohne Reiz",
+"Take-Home-Naloxon",
+"Nach der Absicht gefragt"
+],
+"kw": [
+"Heroin",
+"Fentanyl",
+"Morphin",
+"Methadon",
+"Atemdepression",
+"Miosis"
+],
+"ref": "AHA toxicology focused update 2023, AHA 2025 special circumstances"
+},
+{
+"id": "128",
+"sp": "toxi",
+"t": "Benzodiazepin-Intoxikation",
+"s": "Schläfrig, Vitalzeichen normal, verwaschene Sprache",
+"sev": "mod",
+"k": [
+[
+"Supportiv",
+"ist die Therapie"
+],
+[
+"0,2 mg",
+"Flumazenil, erste Dosis"
+],
+[
+"1 mg",
+"Flumazenil, gesamt"
+]
+],
+"ask": [
+"GCS, SpO2, Kapnographie",
+"BZ und EKG: bei breitem QRS ist es nicht nur das",
+"Paracetamolspiegel",
+"Auch Opioide, Alkohol oder Trizyklika?",
+"Dauergebrauch oder Epilepsie"
+],
+"pearl": "Allein töten sie selten. Bei tiefem Koma etwas anderes suchen.",
+"steps": [
+{
+"h": "Atemweg und Lagerung",
+"d": [],
+"n": "Seitenlage, bei Bedarf Sauerstoff. Intubieren, wenn der Atemweg nicht geschützt ist."
+},
+{
+"h": "Langsame Atmung",
+"d": [
+"Naloxon · 0,04-0,4 mg i.v."
+],
+"n": "Zuerst, falls ein Opioid beteiligt ist. Alle 2-3 min."
+},
+{
+"h": "Hypotonie",
+"d": [
+"NaCl 0,9 % · 500 ml i.v."
+],
+"n": "Über 15-30 min. Hält sie an, andere Substanz suchen."
+},
+{
+"h": "Flumazenil: selten, nur wenn alles erfüllt ist",
+"d": [
+"Flumazenil · 0,2 mg i.v."
+],
+"n": "Über 30 s, 0,1-0,2 mg alle 1 min wiederholen, max. 1 mg. Reine Intoxikation oder iatrogen, kein Dauergebrauch, keine Epilepsie, EKG normal."
+},
+{
+"h": "Innerhalb von 1 h und wach",
+"d": [],
+"n": "Kohle nur, wenn zusätzlich etwas Gefährlicheres eingenommen wurde."
+}
+],
+"warn": [
+"Flumazenil bei Dauergebrauch oder mit Trizyklika: therapierefraktäre Krampfanfälle",
+"Flumazenil im Kreislaufstillstand: kein Stellenwert",
+"Entlassen, wenn es nachlässt: es wirkt 1 h, das Benzodiazepin länger",
+"Per Urintest diagnostizieren: er übersieht viele"
+],
+"call": [
+"GCS ≤ 8 oder steigendes CO2 → Intensivstation",
+"Älter, gebrechlich oder lang wirksame Substanz → Aufnahme für 24 h"
+],
+"out": [
+"Geht und spricht normal",
+"EKG normal und wiederholt",
+"Paracetamol ausgeschlossen",
+"Suizidrisiko beurteilt"
+],
+"kw": [
+"Diazepam",
+"Clonazepam",
+"Alprazolam",
+"Beruhigungsmittel",
+"Schläfrigkeit",
+"Tabletten"
+],
+"ref": "AHA toxicology focused update 2023"
+},
+{
+"id": "129",
+"sp": "toxi",
+"t": "Intoxikation mit trizyklischen Antidepressiva",
+"s": "Trizyklikum eingenommen, schläfrig, Tachykardie oder breiter QRS",
+"sev": "max",
+"k": [
+[
+"QRS > 100 ms",
+"Krampfanfälle: Bikarbonat"
+],
+[
+"QRS > 160 ms",
+"ventrikuläre Arrhythmie"
+],
+[
+"6 h",
+"vorher verschlechtern sie sich"
+]
+],
+"ask": [
+"Sofort EKG, dann alle 30-60 min, bis stabil",
+"QRS in II, R in aVR über 3 mm, R/S in aVR über 0,7",
+"BGA, Natrium, Kalium",
+"Paracetamolspiegel"
+],
+"pearl": "Jetzt wach, in 30 min im Koma: ab der Tür überwachen.",
+"steps": [
+{
+"h": "QRS über 100 ms, Arrhythmie oder Hypotonie",
+"d": [
+"Natriumbikarbonat 8,4 % · 1-2 mEq/kg i.v."
+],
+"n": "Über 1-5 min (1 ml = 1 mEq). Alle 5 min wiederholen, bis QRS unter 100 ms."
+},
+{
+"h": "Erhaltung",
+"d": [
+"Natriumbikarbonat · 150 mEq/L i.v."
+],
+"n": "150 ml mit 8,4 % in 850 ml Glukose 5 %, mit 1-3 ml/kg/h. pH 7,45-7,55, Natrium unter 155, Kalium überwachen."
+},
+{
+"h": "Krampfanfall",
+"d": [
+"Diazepam · 10 mg i.v.",
+"Lorazepam · 4 mg i.v."
+],
+"n": "Eines wählen, über 2-5 min."
+},
+{
+"h": "Hypotonie hält an",
+"d": [
+"Noradrenalin · 0,1 mcg/kg/min i.v."
+],
+"n": "8 mg in 250 ml Glukose 5 % (32 mcg/ml). Nach NaCl 500-1000 ml und Bikarbonat."
+},
+{
+"h": "Arrhythmie trotz pH 7,55",
+"d": [
+"Lidocain · 1-1,5 mg/kg i.v.",
+"Lipidemulsion 20 % · 1,5 ml/kg i.v."
+],
+"n": "Lidocain über 2-3 min. Lipid max. 100 ml über 2-3 min, letzte Option."
+}
+],
+"warn": [
+"Phenytoin, Amiodaron oder Procainamid",
+"Flumazenil oder Physostigmin",
+"CO2-Anstieg bei der Intubation zulassen: Kreislaufstillstand",
+"Reanimation zu früh beenden"
+],
+"call": [
+"QRS über 100 ms, Krampfanfall oder GCS unter 15 → Intensivstation",
+"Therapierefraktärer Schock → ECMO-Zentrum"
+],
+"out": [
+"QRS normal ohne Bikarbonat",
+"6 h ohne Symptome und EKG normal: somatisch sicher",
+"Suizidrisiko beurteilt"
+],
+"kw": [
+"Amitriptylin",
+"TCA",
+"breiter QRS",
+"anticholinerg",
+"Psychopharmaka-Überdosis",
+"Koma"
+],
+"ref": "AHA toxicology focused update 2023"
+},
+{
+"id": "130",
+"sp": "toxi",
+"t": "Betablocker-Intoxikation",
+"s": "Bradykardie und Hypotonie nach Betablocker",
+"sev": "max",
+"k": [
+[
+"2-10 mg i.v.",
+"Glukagon"
+],
+[
+"1 I.E./kg",
+"Insulinbolus"
+],
+[
+"Propranolol",
+"breiter QRS und Krampfanfälle"
+]
+],
+"ask": [
+"Welcher, wie viel, Retardpräparat?",
+"EKG: PQ, QRS (Propranolol), QT (Sotalol)",
+"BZ, Kalium, BGA, Laktat",
+"Echo am Bett: Kontraktion?"
+],
+"pearl": "BZ niedrig oder normal: Betablocker. Hoch: Kalziumantagonist.",
+"steps": [
+{
+"h": "Erste Maßnahmen",
+"d": [
+"Atropin · 1 mg i.v.",
+"NaCl 0,9 % · 500 ml i.v."
+],
+"n": "Atropin alle 3-5 min, max. 3 mg. Innerhalb von 1 h und wach: Kohle 50 g p.o."
+},
+{
+"h": "Glukagon",
+"d": [
+"Glukagon · 5 mg i.v."
+],
+"n": "Über 5-10 min (Bereich 2-10 mg), einmal wiederholen. Wenn wirksam: 1-15 mg/h. Erbrechen: Ondansetron 4 mg i.v."
+},
+{
+"h": "Gleichzeitig Vasopressor",
+"d": [
+"Adrenalin · 0,05-0,5 mcg/kg/min i.v."
+],
+"n": "4 mg in 250 ml Glukose 5 % (16 mcg/ml). Noradrenalin bei Vasodilatation."
+},
+{
+"h": "Hochdosis-Insulin, früh",
+"d": [
+"Normalinsulin · 1 I.E./kg i.v.",
+"Glukose · 25 g i.v."
+],
+"n": "Glukose bei unter 200 mg/dL (11 mmol/L). Dann Insulin 1 I.E./kg/h (1 I.E./ml; bei mehr konzentrieren), bis 10, mit Glukose 10 % 5 ml/kg/h."
+},
+{
+"h": "Spezifisch",
+"d": [
+"Propranolol: Natriumbikarbonat · 1-2 mEq/kg i.v.",
+"Sotalol: Magnesiumsulfat · 2 g i.v."
+],
+"n": "Bikarbonat über 1-5 min, wenn QRS über 100 ms. Magnesium über 10-15 min, wenn QT lang."
+}
+],
+"warn": [
+"Insulin zu spät beginnen: braucht 15-45 min bis zur Wirkung",
+"Insulin bei Kalium unter 2,8-3 mEq/L: zuerst ersetzen",
+"Einer normalen ersten Stunde trauen"
+],
+"call": [
+"Hypotonie oder Bradykardie → Intensivstation",
+"Kein Ansprechen → Pacing und ECMO-Zentrum"
+],
+"out": [
+"BZ alle 15-30 min, Kalium alle 1 h",
+"EKG alle 1-2 h",
+"Beobachten ≥ 6 h, Sotalol ≥ 12 h, Retardpräparat 24 h"
+],
+"kw": [
+"Propranolol",
+"Atenolol",
+"Bradykardie",
+"Hypotonie",
+"kardiogener Schock"
+],
+"ref": "AHA toxicology focused update 2023"
+},
+{
+"id": "131",
+"sp": "toxi",
+"t": "Kalziumantagonisten-Intoxikation",
+"s": "Hypotonie mit hohem BZ nach Kalziumantagonist",
+"sev": "max",
+"k": [
+[
+"30-60 ml",
+"Kalziumglukonat 10 %"
+],
+[
+"1 I.E./kg",
+"Insulinbolus"
+],
+[
+"24 h",
+"Retardpräparate beobachten"
+]
+],
+"ask": [
+"Verapamil, Diltiazem (Herz) oder Amlodipin (Gefäße)?",
+"EKG: Bradykardie, AV-Block",
+"BZ, ionisiertes Kalzium, Kalium, Laktat",
+"Echo am Bett: Pumpe oder Gefäße?"
+],
+"pearl": "Wach, sogar im Schock: das ist nicht leicht.",
+"steps": [
+{
+"h": "Dekontaminieren",
+"d": [
+"Aktivkohle · 50 g p.o."
+],
+"n": "Wach, innerhalb von 1 h (4 h bei Retardpräparat). Darmspülung, wenn stabil."
+},
+{
+"h": "Kalzium",
+"d": [
+"Kalziumglukonat 10 % · 30-60 ml i.v.",
+"Kalziumchlorid 10 % · 10-20 ml i.v."
+],
+"n": "Eines wählen, über 10 min. Chlorid über ZVK. Alle 10-20 min wiederholen, bis zu 3-4 Dosen."
+},
+{
+"h": "Sofort Vasopressor",
+"d": [
+"Noradrenalin · 0,1 mcg/kg/min i.v.",
+"Adrenalin · 0,1 mcg/kg/min i.v."
+],
+"n": "Noradrenalin bei Vasodilatation: 8 mg in 250 ml Glukose 5 % (32 mcg/ml). Adrenalin bei schwacher Pumpe: 4 mg in 250 ml (16 mcg/ml)."
+},
+{
+"h": "Hochdosis-Insulin",
+"d": [
+"Normalinsulin · 1 I.E./kg i.v.",
+"Glukose · 25 g i.v."
+],
+"n": "Glukose bei unter 200 mg/dL (11 mmol/L). Dann Insulin 1 I.E./kg/h (1 I.E./ml; bei mehr konzentrieren), bis 10, mit Glukose 10 % 5 ml/kg/h."
+},
+{
+"h": "Bradykardie",
+"d": [
+"Atropin · 1 mg i.v."
+],
+"n": "Alle 3-5 min, max. 3 mg. Dann Pacing."
+}
+],
+"warn": [
+"Früh entlassen: später Schock nach 12-24 h",
+"Literweise Volumen: Lungenödem",
+"Insulin bei Kalium unter 2,8-3 mEq/L: zuerst ersetzen"
+],
+"call": [
+"Jedes Symptom oder Retardpräparat → Intensivstation",
+"Therapierefraktärer Schock → ECMO-Zentrum",
+"Therapierefraktäre Vasoplegie → Toxikologie: Methylenblau 1-2 mg/kg i.v. über 5 min (nicht bei G6PD-Mangel oder SSRI)"
+],
+"out": [
+"BZ alle 15-30 min",
+"Kalium alle 1 h",
+"Ionisiertes Kalzium unter dem Doppelten der Norm"
+],
+"kw": [
+"Verapamil",
+"Diltiazem",
+"Amlodipin",
+"Schock",
+"AV-Block",
+"Hyperglykämie"
+],
+"ref": "AHA toxicology focused update 2023, expert consensus 2017 (St-Onge)"
+},
+{
+"id": "132",
+"sp": "toxi",
+"t": "Digoxin-Intoxikation",
+"s": "Jede Arrhythmie, Übelkeit oder Gelbsehen unter Digoxin",
+"sev": "high",
+"k": [
+[
+"K⁺ > 5 mEq/L",
+"akut: Antikörper geben"
+],
+[
+"0,5 mg",
+"Digoxinbindung pro Flasche"
+],
+[
+"6 h",
+"Spiegel erst danach verwertbar"
+]
+],
+"ask": [
+"EKG: Extrasystolen mit Block, langsames VHF, bidirektionale VT",
+"Kalium, Magnesium, Kreatinin",
+"Spiegel ≥ 6 h nach der letzten Dosis",
+"Akut oder chronisch? Amiodaron, Verapamil, Makrolide?"
+],
+"pearl": "Chronisch: der Spiegel kann kaum erhöht sein.",
+"steps": [
+{
+"h": "Indikationen für den Antikörper",
+"d": [],
+"n": "Gefährliche Arrhythmie, Schock, Kalium über 5 mEq/L bei akuter Intoxikation, ≥ 10 mg eingenommen oder Spiegel ≥ 10 ng/ml nach 6 h."
+},
+{
+"h": "Digoxin-Antikörper (Fab)",
+"d": [
+"Akut, Dosis unbekannt · 10-20 Flaschen i.v.",
+"Chronisch · Spiegel (ng/ml) x kg / 100 = Flaschen i.v."
+],
+"n": "Akut, Dosis bekannt: eingenommene mg x 0,8 / 0,5. Chronisch, Spiegel unbekannt: 3-6 Flaschen. In 100 ml NaCl über 30 min, im Kreislaufstillstand als Bolus."
+},
+{
+"h": "Bradykardie, bis er da ist",
+"d": [
+"Atropin · 0,5-1 mg i.v."
+],
+"n": "Alle 3-5 min, max. 3 mg. Externes Pacing."
+},
+{
+"h": "Ventrikuläre Arrhythmie, bis er da ist",
+"d": [
+"Lidocain · 1-1,5 mg/kg i.v.",
+"Magnesiumsulfat · 2 g i.v."
+],
+"n": "Lidocain über 2-3 min. Magnesium über 10-15 min, nicht bei Niereninsuffizienz oder Block."
+},
+{
+"h": "Kalium",
+"d": [
+"Kaliumchlorid · 10 mEq/h i.v."
+],
+"n": "10 mEq in 100 ml NaCl über 1 h. Nur chronisch, unter 4 mEq/L. Hohes Kalium: das korrigiert der Antikörper."
+}
+],
+"warn": [
+"Kalzium bei hohem Kalium geben und den Antikörper verzögern",
+"Unnötige Kardioversion: VF. Wenn unvermeidbar, niedrigste Energie",
+"Digoxinspiegel nach dem Antikörper: falsch hoch",
+"Kalium bei Block oder Niereninsuffizienz"
+],
+"call": [
+"Antikörper indiziert → vor der Verlegung geben, Intensivstation",
+"Nicht verfügbar → Pacing, dringend verlegen"
+],
+"out": [
+"EKG-Dauerüberwachung ≥ 6 h",
+"Kalium alle 1-2 h: es fällt",
+"Kreatinin, Ursache der Kumulation"
+],
+"kw": [
+"Digitalis",
+"Bradykardie",
+"Gelbsehen",
+"Übelkeit",
+"VHF",
+"Hyperkaliämie"
+],
+"ref": "AHA toxicology focused update 2023, DigiFab label"
+},
+{
+"id": "133",
+"sp": "toxi",
+"t": "Salicylat-Intoxikation",
+"s": "Tinnitus, schnelle Atmung, gemischte Säure-Basen-Störung",
+"sev": "high",
+"k": [
+[
+"150 mg/kg",
+"toxische Dosis"
+],
+[
+"Tinnitus",
+"Frühzeichen"
+],
+[
+"100 mg/dL",
+"Dialyse (7,2 mmol/L)"
+]
+],
+"ask": [
+"Spiegel jetzt, alle 2 h, bis er zweimal fällt",
+"BGA: respiratorische Alkalose + metabolische Azidose",
+"Kalium, Glukose, Kreatinin, INR",
+"Methylsalicylat, Retardpräparat, Dauergebrauch?"
+],
+"pearl": "Normaler pH bei CO2 von 20 ist schon schwer. Wenn die Atmung ermüdet, sterben sie.",
+"steps": [
+{
+"h": "Kohle, wach",
+"d": [
+"Aktivkohle · 50 g p.o."
+],
+"n": "Bis 4 h oder später. 25-50 g alle 4 h wiederholen, wenn der Spiegel steigt."
+},
+{
+"h": "Volumen ersetzen",
+"d": [
+"NaCl 0,9 % · 1-2 L i.v."
+],
+"n": "Über 1-2 h. Sehr trocken, aber auf Lungenödem achten."
+},
+{
+"h": "Alkalisieren",
+"d": [
+"Natriumbikarbonat 8,4 % · 1-2 mEq/kg i.v.",
+"Bikarbonat · 150 mEq in 1 L Glukose 5 % i.v."
+],
+"n": "Bolus über 5 min, dann 150-250 ml/h. Urin-pH 7,5-8, Blut-pH bis 7,55."
+},
+{
+"h": "Kalium",
+"d": [
+"Kaliumchlorid · 40 mEq zu jedem 1 L Infusion"
+],
+"n": "Bei Diurese und nicht erhöhtem Kalium: ohne Kalium wird der Urin nicht alkalisch. Ziel 4-5 mEq/L."
+},
+{
+"h": "Verwirrt",
+"d": [
+"Glukose · 25 g i.v."
+],
+"n": "Auch bei normalem BZ."
+}
+],
+"warn": [
+"Intubieren ohne kräftig zu ventilieren: Azidose und Kreislaufstillstand",
+"Sedierung: bremst die lebensrettende Atmung",
+"Ein einzelner normaler Spiegel: die Resorption ist langsam",
+"mg/dL mit mg/L verwechseln"
+],
+"call": [
+"Spiegel über 100 mg/dL (90 bei Niereninsuffizienz), Verwirrtheit, Hypoxämie oder pH ≤ 7,20 → sofort Dialyse",
+"Jede Bewusstseinsveränderung → Intensivstation"
+],
+"out": [
+"Spiegel in zwei Proben fallend",
+"Urin-pH stündlich",
+"Kalium alle 2 h",
+"Entlassung nur bei Spiegel < 30 mg/dL und Wohlbefinden"
+],
+"kw": [
+"ASS",
+"Ohrgeräusche",
+"Hyperventilation",
+"Azidose",
+"Fieber"
+],
+"ref": "EXTRIP 2015, ACMT salicylate guidance 2015"
+},
+{
+"id": "134",
+"sp": "toxi",
+"t": "Organophosphat-Vergiftung",
+"s": "Enge Pupillen, Sekretion, langsamer Puls, Schwäche",
+"sev": "max",
+"k": [
+[
+"Trockene Lunge",
+"ist das Atropin-Ziel"
+],
+[
+"Verdoppeln",
+"Atropin alle 5 min"
+],
+[
+"PSA",
+"bevor du den Patienten berührst"
+]
+],
+"ask": [
+"Sekretion, Giemen, Pupillen, Schwitzen, Faszikulationen",
+"Herzfrequenz, RR, SpO2",
+"Cholinesterase, wenn verfügbar, nicht darauf warten",
+"EKG: QT",
+"Name des Pestizids und Uhrzeit"
+],
+"pearl": "Sie ertrinken im eigenen Sekret: das muss Atropin trocknen.",
+"steps": [
+{
+"h": "Schützen und dekontaminieren",
+"d": [],
+"n": "Handschuhe, Maske, Kittel. Alle Kleidung ausziehen, mit Wasser und Seife waschen."
+},
+{
+"h": "Atemweg",
+"d": [
+"Rocuronium · 1,2 mg/kg i.v."
+],
+"n": "Absaugen, Sauerstoff, frühe Intubation. Nie Succinylcholin."
+},
+{
+"h": "Atropin, bis die Lunge trocken ist",
+"d": [
+"Atropin · 1-2 mg i.v."
+],
+"n": "Alle 5 min verdoppeln: 2, 4, 8, 16 mg. Ziel: freie Lunge, Puls über 80, systolisch über 80 mmHg."
+},
+{
+"h": "Atropin weiterlaufen lassen",
+"d": [
+"Atropin-Infusion · 10-20 % der Gesamtdosis pro Stunde i.v."
+],
+"n": "Bei erneutem Giemen wieder Boli."
+},
+{
+"h": "Oxim und Benzodiazepin",
+"d": [
+"Pralidoxim · 30 mg/kg i.v., max. 2 g",
+"Diazepam · 10 mg i.v."
+],
+"n": "Pralidoxim in 100 ml über 30 min, dann 8 mg/kg/h (max. 650 mg/h). Alternative: Obidoxim 250 mg i.v., dann 750 mg/24 h. Diazepam bei Krampfanfällen oder Agitation."
+}
+],
+"warn": [
+"Atropin wegen des schnellen Pulses stoppen",
+"Nach den Pupillen urteilen",
+"Oxim ohne vorheriges Atropin",
+"Späte Schwäche nach 24-96 h vergessen: Kopfbeugung"
+],
+"call": [
+"Jeder symptomatische Fall → Intensivstation",
+"Nacken- oder Atemschwäche → intubieren"
+],
+"out": [
+"Lunge frei, alle 15 min geprüft",
+"Kopfbeugung und Vitalkapazität",
+"Zu viel Atropin: Fieber, Delir, keine Darmgeräusche",
+"Beobachten ≥ 24 h"
+],
+"kw": [
+"Pestizid",
+"Insektizid",
+"Carbamat",
+"Miosis",
+"Speichelfluss",
+"Bradykardie",
+"Nervenkampfstoff"
+],
+"ref": "AHA toxicology focused update 2023, Eddleston Lancet 2008"
+},
+{
+"id": "135",
+"sp": "toxi",
+"t": "Kohlenmonoxidvergiftung",
+"s": "Kopfschmerz bei mehreren Personen, oder Brandopfer",
+"sev": "high",
+"k": [
+[
+"SpO2",
+"normal: sie lügt"
+],
+[
+"≥ 25%",
+"CO-Hb: hyperbar"
+],
+[
+"60-90 min",
+"Halbwertszeit unter 100 % Sauerstoff"
+]
+],
+"ask": [
+"CO-Hb per CO-Oxymetrie, venös genügt",
+"EKG und Troponin",
+"Laktat, BGA",
+"Schwangerschaftstest, neurologische Untersuchung",
+"Wer war noch dabei? Wo? Wie lange?"
+],
+"pearl": "Das Pulsoxymeter liest CO als Sauerstoff: 100 % bei jemandem, der erstickt.",
+"steps": [
+{
+"h": "Sofort Sauerstoff",
+"d": [
+"Sauerstoff 100 % · 15 L/min über Reservoirmaske"
+],
+"n": "Vor dem Befund, bis CO-Hb unter 5 % und symptomfrei, meist ≥ 6 h."
+},
+{
+"h": "Koma oder Atemwegsverbrennung",
+"d": [],
+"n": "Intubieren, FiO2 100 %."
+},
+{
+"h": "Brand mit Koma, Schock oder Laktat ≥ 8 mmol/L: zusätzlich an Zyanid denken",
+"d": [
+"Hydroxocobalamin · 5 g i.v."
+],
+"n": "In 200 ml NaCl über 15 min. 5 g können wiederholt werden. Vorher Blut abnehmen: verfälscht die CO-Oxymetrie."
+},
+{
+"h": "Hyperbare Oxygenierung erwägen",
+"d": [],
+"n": "Bewusstlosigkeit, Defizit, Ischämie, CO-Hb ≥ 25 %, oder schwanger mit CO-Hb ≥ 15 %. Ideal innerhalb von 6 h."
+},
+{
+"h": "Krampfanfall",
+"d": [
+"Diazepam · 5-10 mg i.v."
+],
+"n": "Über 2-5 min."
+}
+],
+"warn": [
+"Entlassen, weil die SpO2 99 % beträgt",
+"Grippe, Migräne oder Lebensmittelvergiftung bei einer ganzen Familie diagnostizieren",
+"Ausschließen, weil CO-Hb nach Stunden mit Sauerstoff niedrig ist",
+"Zurück nach Hause zur selben Quelle schicken"
+],
+"call": [
+"Kriterien erfüllt → Druckkammerzentrum",
+"Troponin erhöht oder EKG-Veränderungen → Kardiologie"
+],
+"out": [
+"CO-Hb unter 5 % und Untersuchung normal",
+"Andere Exponierte einbestellt",
+"Quelle abgestellt vor der Rückkehr nach Hause",
+"Auf Gedächtnis- oder Stimmungsänderung in 2-40 Tagen hingewiesen"
+],
+"kw": [
+"CO",
+"Ofen",
+"Heizung",
+"Rauch",
+"Kopfschmerz",
+"Carboxyhämoglobin"
+],
+"ref": "UHMS 2020, ACEP carbon monoxide 2017, AHA toxicology focused update 2023"
+},
+{
+"id": "136",
+"sp": "toxi",
+"t": "Kokain- und Amphetamin-Intoxikation",
+"s": "Agitation, Tachykardie, hoher RR, weite Pupillen",
+"sev": "high",
+"k": [
+[
+"Benzos",
+"Erstlinie für alles"
+],
+[
+"≥ 40 °C",
+"jetzt kühlen, sonst tödlich"
+],
+[
+"QRS > 120 ms",
+"Bikarbonat"
+]
+],
+"ask": [
+"Kerntemperatur",
+"EKG und Troponin: Ischämie, QRS",
+"Natrium, CK, Kalium, Kreatinin, Glukose",
+"MDMA: niedriges Natrium",
+"Bodypacking?"
+],
+"pearl": "Das Fieber tötet mehr als der Blutdruck.",
+"steps": [
+{
+"h": "Beruhigen: bessert Herz, RR und Temperatur",
+"d": [
+"Diazepam · 5-10 mg i.v.",
+"Midazolam · 5 mg i.m."
+],
+"n": "Eines wählen. Diazepam über 2 min, alle 5-10 min, bis ruhig. i.m., wenn kein Zugang."
+},
+{
+"h": "Über 40 °C",
+"d": [
+"Rocuronium · 1,2 mg/kg i.v."
+],
+"n": "Eiswasser oder nasse Tücher mit Ventilatoren, auf unter 39 °C in 30 min. Fällt nicht: intubieren und relaxieren."
+},
+{
+"h": "Thoraxschmerz oder RR weiter hoch",
+"d": [
+"Nitroglycerin · 0,4 mg s.l.",
+"ASS · 300 mg p.o.",
+"Phentolamin · 1-2,5 mg i.v."
+],
+"n": "Nitroglycerin alle 5 min, max. 3. Phentolamin über 2 min, nach 5-10 min wiederholen."
+},
+{
+"h": "Breiter QRS oder ventrikuläre Arrhythmie",
+"d": [
+"Natriumbikarbonat 8,4 % · 1-2 mEq/kg i.v.",
+"Lidocain · 1-1,5 mg/kg i.v."
+],
+"n": "Bikarbonat über 1-5 min. Lidocain über 2-3 min, wenn es anhält."
+},
+{
+"h": "MDMA mit Krampfanfall und niedrigem Natrium",
+"d": [
+"NaCl 3 % · 150 ml i.v."
+],
+"n": "Über 10-20 min."
+}
+],
+"warn": [
+"Betablocker allein bei akutem Kokain: Vasospasmus",
+"Fixierung ohne Sedierung",
+"Haloperidol zuerst: Krampfanfälle und Hitze",
+"Succinylcholin bei hoher CK oder hohem Kalium"
+],
+"call": [
+"Temperatur ≥ 40 °C, Krampfanfall oder Arrhythmie → Intensivstation",
+"ST-Hebung → Herzkatheter",
+"Bodypacker mit Symptomen → OP"
+],
+"out": [
+"Temperatur unter 38,5 °C",
+"EKG und Troponin wiederholen",
+"CK und Kreatinin fallend",
+"Nach Thoraxschmerz 6-9 h beobachten"
+],
+"kw": [
+"Stimulanzien",
+"MDMA",
+"Methamphetamin",
+"Brustschmerz",
+"Hyperthermie",
+"Sympathomimetikum"
+],
+"ref": "AHA toxicology focused update 2023, AHA cocaine chest pain 2008"
+},
+{
+"id": "137",
+"sp": "toxi",
+"t": "Methanol und Ethylenglykol",
+"s": "Azidose mit hoher Anionenlücke, betrunken ohne Alkohol",
+"sev": "max",
+"k": [
+[
+"15 mg/kg",
+"Fomepizol, erste Dosis"
+],
+[
+"pH ≤ 7,15",
+"Dialyse"
+],
+[
+"Verschwommenes Sehen",
+"Methanol"
+]
+],
+"ask": [
+"BGA, Laktat, Natrium, Harnstoff, Glukose, Chlorid",
+"Gemessene Osmolalität: Lücke über 10",
+"Methanol-, Ethylenglykol-, Ethanolspiegel: nicht warten",
+"Kalzium und Kreatinin (Ethylenglykol)",
+"Fundus und Visus"
+],
+"pearl": "Früh: osmotische Lücke, keine Azidose. Spät: umgekehrt.",
+"steps": [
+{
+"h": "Metabolismus blockieren, eines wählen",
+"d": [
+"Fomepizol · 15 mg/kg i.v.",
+"Ethanol 10 % v/v · 8 ml/kg i.v."
+],
+"n": "Fomepizol in 100 ml über 30 min, dann 10 mg/kg alle 12 h (4 Dosen), dann 15 mg/kg alle 12 h. Ethanol: über 30-60 min, dann 1-2 ml/kg/h, Blutspiegel 100-150 mg/dL."
+},
+{
+"h": "pH unter 7,30",
+"d": [
+"Natriumbikarbonat 8,4 % · 1-2 mEq/kg i.v."
+],
+"n": "Über 5-10 min, wiederholen bis pH über 7,35."
+},
+{
+"h": "Methanol: Kofaktor",
+"d": [
+"Folinsäure · 50 mg i.v. alle 6 h"
+],
+"n": "In 100 ml über 30 min. Oder Folsäure, gleiche Dosis."
+},
+{
+"h": "Ethylenglykol: Kofaktoren",
+"d": [
+"Thiamin · 100 mg i.v. täglich",
+"Pyridoxin · 50 mg i.v. alle 6 h"
+],
+"n": "Thiamin über 30 min. Kalzium nur bei Symptomen: es fällt aus."
+},
+{
+"h": "Dialyse",
+"d": [],
+"n": "Währenddessen: Fomepizol alle 4 h oder Ethanol 2-3,5 ml/kg/h."
+}
+],
+"warn": [
+"Auf Spiegel oder Symptome warten: die Erblindung bleibt",
+"Sich durch eine normale osmotische Lücke beruhigen lassen",
+"Ethanol und Fomepizol zusammen geben",
+"Ethanol ohne BZ-Kontrolle alle 1-2 h"
+],
+"call": [
+"pH ≤ 7,15, Visusverlust, Koma, Krampfanfall, Nierenversagen, Anionenlücke über 24 (Methanol) oder 27 (Ethylenglykol) → sofort Dialyse"
+],
+"out": [
+"BGA alle 2 h",
+"Visus dokumentiert",
+"Andere einbestellen, die davon getrunken haben"
+],
+"kw": [
+"Frostschutzmittel",
+"Selbstgebrannter",
+"Erblindung",
+"Anionenlücke",
+"osmotische Lücke",
+"toxische Alkohole"
+],
+"ref": "EXTRIP 2015 (methanol) and 2023 (ethylene glycol)"
+},
+{
+"id": "138",
+"sp": "toxi",
+"t": "Akute Alkoholintoxikation",
+"s": "Betrunken: kann man ausschlafen lassen?",
+"sev": "mod",
+"k": [
+[
+"BZ",
+"immer, in der ersten Minute"
+],
+[
+"Stündlich besser",
+"oder es ist etwas anderes"
+],
+[
+"Thiamin",
+"vor dem Gehen"
+]
+],
+"ask": [
+"BZ, Temperatur, SpO2",
+"GCS, Pupillen, SHT",
+"CT bei Trauma, Antikoagulanzien, Defizit oder fehlender Besserung",
+"Andere Drogen. Paracetamolspiegel bei Selbstverletzung",
+"BGA bei schneller Atmung oder schwerkrankem Eindruck"
+],
+"pearl": "Alkohol erklärt es nur, wenn es Stunde um Stunde besser wird.",
+"steps": [
+{
+"h": "Atemweg",
+"d": [],
+"n": "Seitenlage, überwacht, Kopf erhöht. Intubieren, wenn Würgereflex fehlt und Erbrechen."
+},
+{
+"h": "BZ unter 60 mg/dL (3,3 mmol/L)",
+"d": [
+"Glukose · 25 g i.v."
+],
+"n": "50 ml mit 50 %. Nicht wegen Thiamin verzögern."
+},
+{
+"h": "Chronischer Alkoholkonsum oder Mangelernährung: Thiamin",
+"d": [
+"Thiamin · 100-200 mg i.v."
+],
+"n": "In 100 ml über 30 min. Verwirrtheit, Augenzeichen oder unsicherer Gang: 500 mg alle 8 h, als Wernicke behandeln."
+},
+{
+"h": "Erbrechen",
+"d": [
+"Ondansetron · 4 mg i.v."
+],
+"n": "Über 2-5 min. NaCl 500-1000 ml nur bei Dehydratation: es ernüchtert nicht."
+},
+{
+"h": "Gefährliche Agitation",
+"d": [
+"Haloperidol · 5 mg i.m."
+],
+"n": "Oder Droperidol 5 mg i.m. Benzodiazepin nur bei Entzug: Atemdepression."
+}
+],
+"warn": [
+"Benzodiazepin, weil jemand nach Alkohol riecht",
+"Die Decke nicht wegnehmen: Hypothermie, Verletzungen",
+"SHT-Zeichen dem Alkohol zuschreiben",
+"Allein entlassen, oder wenn noch nicht gehfähig"
+],
+"call": [
+"GCS ≤ 8 oder keine Besserung in 3-4 h → CT und Intensivstation",
+"Azidose → toxische Alkohole oder Ketoazidose"
+],
+"out": [
+"Geht, spricht und isst",
+"Neurologische Untersuchung wiederholen",
+"Entzugsrisiko erfragt: letzter Alkohol, frühere Krampfanfälle",
+"Geht in Begleitung nach Hause"
+],
+"kw": [
+"betrunken",
+"Ethanol",
+"alkoholisiert",
+"Hypoglykämie",
+"Rauschtrinken"
+],
+"ref": "Standard ED practice; EFNS Wernicke 2010"
+},
+{
+"id": "139",
+"sp": "toxi",
+"t": "Alkoholentzug und Delirium tremens",
+"s": "Tremor, Schwitzen, Angst 6-72 h nach dem letzten Alkohol",
+"sev": "high",
+"k": [
+[
+"CIWA-Ar ≥ 10",
+"Benzodiazepin beginnen"
+],
+[
+"6-48 h",
+"Krampfanfälle"
+],
+[
+"48-96 h",
+"Delirium tremens"
+]
+],
+"ask": [
+"Letzter Alkohol, früheres Delir oder Krampfanfälle",
+"CIWA-Ar alle 1-2 h",
+"Glukose, Kalium, Magnesium, Phosphat",
+"Infektion, SHT, Pankreatitis, Blutung"
+],
+"pearl": "Benzodiazepin für den Tremor, Thiamin für das Gehirn: beides in der ersten Stunde.",
+"steps": [
+{
+"h": "Thiamin für alle, vor oder mit Glukose",
+"d": [
+"Prophylaxe: Thiamin · 100-200 mg i.v. täglich",
+"V. a. Wernicke: Thiamin · 500 mg i.v. alle 8 h"
+],
+"n": "In 100 ml über 30 min. Wernicke: 3-5 Tage. Bei Hypoglykämie nie die Glukose verzögern."
+},
+{
+"h": "CIWA-Ar 10-18",
+"d": [
+"Diazepam · 10-20 mg p.o.",
+"Lorazepam · 2-4 mg p.o."
+],
+"n": "Eines wählen, alle 1-2 h, bis unter 10. Lorazepam bei Lebererkrankung oder Älteren."
+},
+{
+"h": "CIWA-Ar ≥ 19, Krampfanfall oder Delir",
+"d": [
+"Diazepam · 10 mg i.v.",
+"Lorazepam · 2-4 mg i.v."
+],
+"n": "Eines wählen. Diazepam über 2 min, alle 5-10 min. Lorazepam über 2 min, alle 15-20 min. Ziel: ruhig, aber erweckbar."
+},
+{
+"h": "Therapierefraktär, überwacht",
+"d": [
+"Phenobarbital · 10 mg/kg i.v."
+],
+"n": "Idealgewicht, in 100 ml über 30 min. Intensivstation, Atemweg bereit."
+},
+{
+"h": "Elektrolyte",
+"d": [
+"Magnesiumsulfat · 2 g i.v."
+],
+"n": "Über 1 h, wenn niedrig. Kalium und Phosphat nach Bedarf."
+}
+],
+"warn": [
+"Haloperidol allein: Krampfanfälle und langes QT",
+"Phenytoin: kein Nutzen",
+"Kleine feste Dosen trotz Verschlechterung",
+"Benzodiazepin bei Betrunkenen ohne Entzug"
+],
+"call": [
+"Delir, wiederholte Krampfanfälle oder über 50 mg Diazepam in 1 h → Intensivstation",
+"Erster Krampfanfall oder fokale Zeichen → CT"
+],
+"out": [
+"CIWA-Ar zweimal unter 10",
+"Thiamin p.o. fortgeführt",
+"Glukose und Magnesium ausgeglichen",
+"Andere Ursachen ausgeschlossen"
+],
+"kw": [
+"Alkoholentzugsdelir",
+"Tremor",
+"Halluzinationen",
+"Entzugskrampfanfall",
+"Wernicke",
+"Delir"
+],
+"ref": "ASAM 2020, EFNS Wernicke 2010, RCP 2002"
+},
+{
+"id": "140",
+"sp": "toxi",
+"t": "Systemische Lokalanästhetika-Intoxikation",
+"s": "Metallischer Geschmack, Krampfanfall oder Arrhythmie nach Lokalanästhetikum",
+"sev": "max",
+"k": [
+[
+"100 ml",
+"Lipid 20 % als Bolus, wenn > 70 kg"
+],
+[
+"≤ 1 mcg/kg",
+"Adrenalin, kleine Dosen"
+],
+[
+"12 ml/kg",
+"Lipid-Maximum"
+]
+],
+"ask": [
+"Injektion stoppen",
+"EKG: QRS, Bradykardie, Asystolie",
+"Uhrzeit, Medikament und Gesamtdosis",
+"BGA: Azidose verschlimmert es"
+],
+"pearl": "Ruf das Lipid beim ersten Zeichen, nicht nach dem Kreislaufstillstand.",
+"steps": [
+{
+"h": "Hilfe, Sauerstoff, Atemweg",
+"d": [],
+"n": "100 % Sauerstoff, hohes CO2 und Azidose vermeiden."
+},
+{
+"h": "Lipidemulsion 20 %: Bolus",
+"d": [
+"Über 70 kg: Lipid · 100 ml i.v.",
+"Unter 70 kg: Lipid · 1,5 ml/kg i.v."
+],
+"n": "Über 2-3 min. 1-2-mal wiederholen, wenn instabil."
+},
+{
+"h": "Lipidemulsion 20 %: Infusion",
+"d": [
+"Über 70 kg: Lipid · 200-250 ml i.v.",
+"Unter 70 kg: Lipid · 0,25 ml/kg/min i.v."
+],
+"n": "200-250 ml über 15-20 min. Nach Stabilisierung ≥ 15 min fortsetzen. Gesamt max. 12 ml/kg."
+},
+{
+"h": "Krampfanfall",
+"d": [
+"Midazolam · 2-5 mg i.v."
+],
+"n": "Über 1-2 min. Kein Propofol, wenn instabil."
+},
+{
+"h": "Kreislaufstillstand",
+"d": [
+"Adrenalin · ≤ 1 mcg/kg i.v.",
+"Amiodaron · 300 mg i.v."
+],
+"n": "Reanimation so lange wie nötig: es kann über 1 h dauern."
+}
+],
+"warn": [
+"Adrenalin 1 mg: verschlechtert Arrhythmie und Lipidwirkung",
+"Lidocain oder Procainamid als Antiarrhythmikum",
+"Propofol anstelle von Lipid",
+"Vasopressin, Betablocker oder Kalziumantagonisten"
+],
+"call": [
+"Kreislaufstillstand oder refraktäre Arrhythmie → sofort ECMO- oder Bypass-Team",
+"Jedes kardiovaskuläre Zeichen → Intensivstation"
+],
+"out": [
+"2 h nach Krampfanfall beobachten, 4-6 h nach Herzzeichen",
+"Lipase und Triglyzeride",
+"Gesamtdosis dokumentiert",
+"Lipid-Set aufgefüllt"
+],
+"kw": [
+"LAST",
+"Bupivacain",
+"Lidocain",
+"Nervenblockade",
+"Tinnitus",
+"metallischer Geschmack"
+],
+"ref": "ASRA checklist 2020, AHA toxicology focused update 2023"
+}
+]

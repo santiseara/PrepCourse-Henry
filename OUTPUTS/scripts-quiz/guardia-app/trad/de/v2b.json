@@ -1,0 +1,2555 @@
+[
+{
+"id": "074",
+"sp": "infecto",
+"t": "Sepsis: die erste Stunde",
+"s": "Infektion mit Organdysfunktion oder Hypotonie",
+"sev": "max",
+"k": [
+[
+"60 min",
+"bis zum Antibiotikum im Schock"
+],
+[
+"30 ml/kg",
+"Kristalloid in 3 h"
+],
+[
+"≥ 65 mmHg",
+"mittlerer arterieller Druck"
+]
+],
+"ask": [
+"Laktat",
+"Zwei Blutkultursets vor dem Antibiotikum",
+"Blutbild, Kreatinin, Bilirubin, Gerinnung, BGA",
+"Urinstatus und Röntgen-Thorax",
+"Fokus suchen: Abdomen, Haut, Katheter, Perineum"
+],
+"pearl": "Normale Temperatur oder normaler RR schließen eine Sepsis nicht aus.",
+"steps": [
+{
+"h": "Sauerstoff bei SpO₂ < 92 %; zwei i.v. Zugänge",
+"d": []
+},
+{
+"h": "Antibiotikum nach wahrscheinlichem Fokus",
+"d": [
+"Fokus unbekannt: Piperacillin/Tazobactam · 4,5 g i.v. über 30 min",
+"ESBL-Risiko oder schwere Penicillinallergie: Meropenem · 1 g i.v.",
+"MRSA-Risiko: zusätzlich Vancomycin · 25-30 mg/kg i.v. (maximal 3 g)"
+],
+"n": "Vancomycin ≤ 1 g/h. Nicht wegen der Kulturen verzögern."
+},
+{
+"h": "Hypotonie oder Laktat ≥ 4 mmol/L",
+"d": [
+"Balancierte Vollelektrolytlösung · 30 ml/kg i.v. in 3 h"
+],
+"n": "In Boli zu 500 ml, nach jedem reevaluieren."
+},
+{
+"h": "Weiter MAP < 65: nicht warten",
+"d": [
+"Noradrenalin · 0,05-0,1 mcg/kg/min i.v."
+],
+"n": "8 mg in 250 ml Glukose 5 % (32 mcg/ml). Über Unterarmvene beginnen. ≥ 65 Jahre: Ziel 60-65 mmHg."
+},
+{
+"h": "Noradrenalin ≥ 0,25 mcg/kg/min seit 4 h",
+"d": [
+"Hydrocortison · 50 mg i.v. alle 6 h"
+],
+"n": "Zusätzlich Vasopressin 0,03 I.E./min."
+},
+{
+"h": "Fokus sanieren",
+"d": [],
+"n": "Innerhalb von 6 h: Abszess, Obstruktion, infizierter Zugang, nekrotisches Gewebe."
+}
+],
+"warn": [
+"qSOFA allein zum Ausschluss nutzen",
+"Mit dem Antibiotikum auf das CT warten",
+"Volumen ohne Reevaluation: Lungenödem"
+],
+"call": [
+"Vasopressor, Laktat ≥ 4 mmol/L oder Bewusstseinsveränderung → Intensivstation",
+"Drainierbarer Fokus → sofort Chirurgie, Urologie oder Radiologie"
+],
+"out": [
+"Laktat nach 2-4 h",
+"Urin > 0,5 ml/kg/h",
+"Rekapillarisierungszeit ≤ 3 s",
+"Nächste Antibiotikadosis angeordnet"
+],
+"kw": [
+"Fieber",
+"Hypotonie",
+"Verwirrtheit",
+"Infektion",
+"septisch",
+"Laktat"
+],
+"ref": "SSC 2026"
+},
+{
+"id": "075",
+"sp": "infecto",
+"t": "Akute bakterielle Meningitis",
+"s": "Fieber, Kopfschmerz, Nackensteifigkeit oder Bewusstseinsveränderung",
+"sev": "max",
+"k": [
+[
+"< 1 h",
+"bis zum Antibiotikum"
+],
+[
+"Dexamethason",
+"vor oder mit der ersten Dosis"
+],
+[
+"≥ 50 Jahre",
+"zusätzlich Ampicillin"
+]
+],
+"ask": [
+"Zwei Blutkultursets",
+"Lumbalpunktion, wenn keine Kontraindikation",
+"Blutbild, Glukose, Gerinnung, Laktat",
+"CT zuerst nur bei fokalem Defizit, neuem Krampfanfall, GCS < 10-12, Papillenödem oder Immunsuppression"
+],
+"pearl": "Verzögert irgendetwas die Punktion: Kulturen, Dexamethason, Antibiotikum, dann CT.",
+"steps": [
+{
+"h": "Glukokortikoid",
+"d": [
+"Dexamethason · 10 mg i.v., dann alle 6 h für 4 Tage"
+],
+"n": "Stopp, wenn weder Pneumokokken noch H. influenzae."
+},
+{
+"h": "Cephalosporin",
+"d": [
+"Ceftriaxon · 2 g i.v. alle 12 h"
+],
+"n": "In 100 ml NaCl 0,9 % über 30 min."
+},
+{
+"h": "Resistente Pneumokokken möglich",
+"d": [
+"Vancomycin · 25-30 mg/kg i.v. (maximal 3 g)",
+"Dann 15-20 mg/kg alle 8-12 h"
+],
+"n": "≤ 1 g/h."
+},
+{
+"h": "≥ 50 Jahre, schwanger, Alkohol oder immunsupprimiert",
+"d": [
+"Ampicillin · 2 g i.v. alle 4 h"
+],
+"n": "Deckt Listerien ab."
+},
+{
+"h": "Verwirrtheit, Krampfanfall oder fokale Zeichen",
+"d": [
+"Aciclovir · 10 mg/kg i.v. alle 8 h"
+],
+"n": "Über 1 h, bis die HSV-PCR negativ ist."
+},
+{
+"h": "Schwere Betalaktamallergie",
+"d": [
+"Meropenem · 2 g i.v. alle 8 h, mit fachärztlicher Beratung"
+],
+"n": "Ersetzt Ceftriaxon und Ampicillin."
+}
+],
+"warn": [
+"Antibiotikum wegen CT oder Punktion verzögern",
+"Ceftriaxon 1 g: zu wenig bei Meningitis",
+"Die klassische Trias hat weniger als die Hälfte: nicht darauf bestehen"
+],
+"call": [
+"GCS ≤ 12, Schock, Krampfanfall oder schnell fortschreitendes Exanthem → Intensivstation",
+"Alle → aufnehmen; bei Meningokokken Gesundheitsamt melden"
+],
+"out": [
+"Nächste Dosen angeordnet, auch Dexamethason",
+"Tröpfchenisolierung 24 h",
+"Enge Kontaktpersonen bei Meningokokken: Ciprofloxacin 500 mg p.o. einmalig",
+"GCS stündlich"
+],
+"kw": [
+"Meningitis",
+"steifer Hals",
+"Kopfschmerz",
+"Petechien",
+"Lichtscheu"
+],
+"ref": "ESCMID 2016, NICE NG240"
+},
+{
+"id": "076",
+"sp": "infecto",
+"t": "Virale Enzephalitis",
+"s": "Fieber mit Verwirrtheit, Verhaltensänderung, Krampfanfall oder fokalem Defizit",
+"sev": "max",
+"k": [
+[
+"Sofort Aciclovir",
+"vor MRT und PCR"
+],
+[
+"Temporallappen",
+"typische HSV-Lokalisation"
+],
+[
+"> 24 h verwirrt",
+"an Enzephalitis denken"
+]
+],
+"ask": [
+"Glukose, Elektrolyte, Kreatinin, Leberwerte",
+"CT, dann MRT",
+"Lumbalpunktion: Zellen, Protein, Glukose, PCR auf HSV, VZV und Enteroviren",
+"EEG bei fluktuierendem Verlauf",
+"HIV-Test, Reisen, Tiere, Bläschen"
+],
+"pearl": "Fieber plus auffälliges Verhalten ist nicht psychiatrisch, bis der Liquor es sagt.",
+"steps": [
+{
+"h": "Sofort Virostatikum",
+"d": [
+"Aciclovir · 10 mg/kg i.v. alle 8 h"
+],
+"n": "In 250 ml NaCl 0,9 % über 1 h (≤ 5 mg/ml). Bei Adipositas Idealgewicht. 14-21 Tage bei HSV."
+},
+{
+"h": "Niere schützen",
+"d": [
+"NaCl 0,9 % · 500 ml i.v."
+],
+"n": "Vor oder mit der Dosis. KrCl 25-50: alle 12 h. KrCl 10-24: alle 24 h."
+},
+{
+"h": "Bis eine bakterielle Meningitis ausgeschlossen ist",
+"d": [
+"Ceftriaxon · 2 g i.v. alle 12 h",
+"Dexamethason · 10 mg i.v. alle 6 h"
+],
+"n": "Zusätzlich Ampicillin 2 g alle 4 h bei ≥ 50 Jahren oder Immunsuppression."
+},
+{
+"h": "Krampfanfall",
+"d": [
+"Lorazepam · 4 mg i.v. über 2 min",
+"Levetiracetam · 60 mg/kg i.v. über 10-15 min (maximal 4500 mg)"
+],
+"n": "Lorazepam kann nach 5 min einmal wiederholt werden."
+},
+{
+"h": "GCS ≤ 8: intubieren",
+"d": [],
+"n": "Oberkörper 30° hoch."
+}
+],
+"warn": [
+"Aciclovir schnell bei trockenem Patienten: Nierenschaden durch Kristalle",
+"Nach einer frühen negativen PCR absetzen: bei anhaltendem Verdacht Punktion in 3-7 Tagen wiederholen",
+"Normales CT oder Liquor ohne Zellen schließt HSV nicht aus"
+],
+"call": [
+"Alle → aufnehmen; GCS < 13, Krampfanfälle oder Ödem → Intensivstation",
+"PCR negativ und Verschlechterung → Neurologie: Autoimmunenzephalitis"
+],
+"out": [
+"Nächste Aciclovirdosis angeordnet",
+"Kreatinin täglich",
+"GCS stündlich"
+],
+"kw": [
+"Enzephalitis",
+"Herpes",
+"Verwirrtheit",
+"Krampfanfall",
+"Aphasie",
+"Fieber"
+],
+"ref": "IDSA 2008, ABN/BIA 2012"
+},
+{
+"id": "077",
+"sp": "infecto",
+"t": "Unkomplizierte Zystitis",
+"s": "Dysurie und Pollakisurie ohne Fieber, Flankenschmerz oder Schwangerschaft",
+"sev": "mod",
+"k": [
+[
+"Kein Fieber",
+"kein Flankenschmerz"
+],
+[
+"3-5 Tage",
+"reichen"
+],
+[
+"Keine Kultur",
+"wenn typisch und erste Episode"
+]
+],
+"ask": [
+"Vaginaler Ausfluss oder Juckreiz? Andere Diagnose",
+"Stix nur bei unklaren Symptomen",
+"Schwangerschaftstest",
+"Kultur bei Männern, Schwangeren, Rezidiv oder Therapieversagen",
+"Kürzliche Antibiotika und Allergien"
+],
+"pearl": "Dysurie ohne Ausfluss bei einer jungen Frau ist in 9 von 10 Fällen eine Zystitis.",
+"steps": [
+{
+"h": "Erste Wahl",
+"d": [
+"Nitrofurantoin (retardiert) · 100 mg p.o. alle 12 h, 5 Tage",
+"oder Fosfomycin · 3 g p.o., Einzeldosis"
+],
+"n": "Nitrofurantoin zum Essen; nicht bei eGFR < 45."
+},
+{
+"h": "Bei lokaler Resistenz < 20 %",
+"d": [
+"Cotrimoxazol · 160/800 mg p.o. alle 12 h, 3 Tage"
+],
+"n": "Oder Pivmecillinam 400 mg p.o. alle 8 h, 3 Tage, wo erhältlich."
+},
+{
+"h": "Nichts davon möglich",
+"d": [
+"Cefalexin · 500 mg p.o. alle 12 h, 5-7 Tage"
+]
+},
+{
+"h": "Männer",
+"d": [
+"Cotrimoxazol · 160/800 mg p.o. alle 12 h, 7 Tage"
+],
+"n": "Kultur einsenden. Kein Nitrofurantoin bei möglicher Prostatabeteiligung."
+},
+{
+"h": "Schwangere",
+"d": [
+"Cefalexin · 500 mg p.o. alle 12 h, 7 Tage"
+],
+"n": "Immer Kultur vorher und nachher."
+},
+{
+"h": "Schmerz",
+"d": [
+"Ibuprofen · 400 mg p.o. alle 8 h, 2-3 Tage"
+],
+"n": "Nicht in der Schwangerschaft."
+}
+],
+"warn": [
+"Fluorchinolon bei einfacher Zystitis: Schäden an Sehnen, Aorta, Nerven",
+"Bakterien ohne Symptome bei Älteren oder Katheterträgern behandeln",
+"Cotrimoxazol mit ACE-Hemmer, Spironolacton oder Warfarin: hohes K⁺, Blutung"
+],
+"call": [
+"Fieber, Flankenschmerz oder Erbrechen → als Pyelonephritis behandeln",
+"Rezidive oder anhaltende Hämaturie → Urologie"
+],
+"out": [
+"Nicht schwanger",
+"Interaktionen geprüft",
+"Wiederkommen bei Fieber, Flankenschmerz oder ohne Besserung nach 48 h"
+],
+"kw": [
+"Dysurie",
+"Brennen",
+"häufiges Wasserlassen",
+"HWI",
+"Blasenentzündung"
+],
+"ref": "IDSA 2011, EAU 2024, NICE NG109"
+},
+{
+"id": "078",
+"sp": "infecto",
+"t": "Pyelonephritis",
+"s": "Fieber und Flankenschmerz, mit oder ohne Harnwegssymptome",
+"sev": "high",
+"k": [
+[
+"Fieber + Flanke",
+"klinische Diagnose"
+],
+[
+"7 Tage",
+"übliche Gesamtdauer"
+],
+[
+"Gestaut?",
+"in Stunden entlasten"
+]
+],
+"ask": [
+"Immer Urinstatus und Urinkultur",
+"Blutbild, Kreatinin",
+"Schwangerschaftstest",
+"Blutkulturen und Laktat bei Sepsis",
+"Sono bei Stein, starkem Schmerz, Nierenschädigung oder fehlendem Ansprechen nach 48-72 h"
+],
+"pearl": "Eine Pyelonephritis, die zu krank aussieht, hat bis zur Bildgebung eine gestaute Niere.",
+"steps": [
+{
+"h": "Erste Dosis hier, alle Patienten",
+"d": [
+"Ceftriaxon · 1-2 g i.v. über 30 min"
+],
+"n": "i.m. möglich mit Lidocain 1 %: diese Mischung nie i.v. geben."
+},
+{
+"h": "Zu Hause: stabil, oral möglich",
+"d": [
+"Ciprofloxacin · 500 mg p.o. alle 12 h, 7 Tage",
+"oder Levofloxacin · 750 mg p.o. täglich, 5 Tage",
+"oder Cotrimoxazol · 160/800 mg p.o. alle 12 h, 7 Tage"
+],
+"n": "Letzteres nur, wenn sensibel. Nach Kultur anpassen."
+},
+{
+"h": "Aufnahme: Erbrechen, schwanger, keine Versorgung",
+"d": [
+"Ceftriaxon · 1-2 g i.v. alle 24 h"
+],
+"n": "Oral, sobald fieberfrei und isst."
+},
+{
+"h": "Sepsis",
+"d": [
+"Piperacillin/Tazobactam · 4,5 g i.v. alle 6 h",
+"ESBL-Risiko: Meropenem · 1 g i.v. alle 8 h"
+],
+"n": "Plus Sepsis-Bündel."
+},
+{
+"h": "Schmerz, Fieber, Erbrechen",
+"d": [
+"Paracetamol · 1 g p.o. oder i.v. alle 6 h",
+"Ondansetron · 4 mg i.v."
+]
+}
+],
+"warn": [
+"Keine Bildgebung bei Obstruktion oder Stein: Pyonephrose tötet",
+"Nitrofurantoin oder Fosfomycin: erreichen das Nierengewebe nicht",
+"Fluorchinolon in der Schwangerschaft oder bei Gebrauch in den letzten 12 Monaten"
+],
+"call": [
+"Obstruktion oder Abszess → sofort Urologie",
+"Septischer Schock → Intensivstation",
+"Schwanger → aufnehmen, Geburtshilfe"
+],
+"out": [
+"Kultur eingesandt",
+"Orale Dosis vertragen",
+"Jemand liest die Kultur nach 48-72 h",
+"Wiederkommen bei Fieber > 72 h"
+],
+"kw": [
+"Flankenschmerz",
+"Fieber",
+"Nierenbeckenentzündung",
+"HWI",
+"Schüttelfrost"
+],
+"ref": "IDSA 2025, EAU 2024"
+},
+{
+"id": "079",
+"sp": "infecto",
+"t": "Phlegmone und Abszess",
+"s": "Rote, warme, schmerzhafte Haut; ob Eiter oder nicht, entscheidet die Therapie",
+"sev": "mod",
+"k": [
+[
+"Kein Eiter",
+"Streptokokken: Betalaktam"
+],
+[
+"Eiter",
+"drainieren"
+],
+[
+"5 Tage",
+"bei Besserung"
+]
+],
+"ask": [
+"Rand mit einem Stift markieren",
+"Sono: ist Flüssigkeit da?",
+"BZ; Blutbild und Kreatinin bei systemischen Zeichen",
+"Unverhältnismäßiger Schmerz, Krepitation, Blasen?",
+"Eiter in die Kultur"
+],
+"pearl": "Beide Beine gleichzeitig rot ist fast nie eine Phlegmone: an Stauung, Ödem, Dermatitis denken.",
+"steps": [
+{
+"h": "Abszess > 2 cm: inzidieren und drainieren",
+"d": [
+"Lidocain 1 % · bis 4,5 mg/kg infiltriert (maximal 300 mg)"
+],
+"n": "Feldblock rundherum, nicht hinein."
+},
+{
+"h": "Nach der Drainage MRSA abdecken",
+"d": [
+"Cotrimoxazol · 160/800 mg p.o. alle 12 h, 5-7 Tage",
+"oder Doxycyclin · 100 mg p.o. alle 12 h, 5-7 Tage"
+]
+},
+{
+"h": "Phlegmone, zu Hause",
+"d": [
+"Cefalexin · 500 mg p.o. alle 6 h, 5 Tage",
+"oder Flucloxacillin · 500-1000 mg p.o. alle 6 h, 5 Tage"
+],
+"n": "Penicillinallergie: Clindamycin 300-450 mg p.o. alle 8 h."
+},
+{
+"h": "Phlegmone, stationär",
+"d": [
+"Cefazolin · 2 g i.v. alle 8 h"
+],
+"n": "Oral bei Besserung."
+},
+{
+"h": "Schwer oder MRSA-Risiko",
+"d": [
+"Vancomycin · 25 mg/kg i.v. (maximal 3 g), dann 15-20 mg/kg alle 8-12 h"
+],
+"n": "≤ 1 g/h."
+},
+{
+"h": "Extremität hochlagern; Tinea zwischen den Zehen behandeln",
+"d": []
+}
+],
+"warn": [
+"Nekrotisierende Fasziitis übersehen: starker Schmerz, Anästhesie, livide Haut",
+"TVT, Gicht oder septisches Gelenk übersehen",
+"Nur Antibiotikum bei einem Abszess"
+],
+"call": [
+"Sepsis, rasche Ausbreitung oder Versagen nach 48-72 h → aufnehmen",
+"Abszess an Hand, Gesicht, perianal oder tief → Chirurgie"
+],
+"out": [
+"Rand markiert und datiert",
+"Tetanusschutz aktuell",
+"Kontrolle nach 48 h",
+"Hingewiesen: Rötung kann in den ersten 24 h zunehmen"
+],
+"kw": [
+"rotes Bein",
+"Abszess",
+"Erysipel",
+"Eiter",
+"MRSA",
+"Hautinfektion"
+],
+"ref": "IDSA 2014, WHO AWaRe 2022, NICE NG141"
+},
+{
+"id": "080",
+"sp": "infecto",
+"t": "Nekrotisierende Fasziitis",
+"s": "Starker Weichteilschmerz mit Toxizität: ein chirurgischer Notfall",
+"sev": "max",
+"k": [
+[
+"Schmerz > Befund",
+"frühester Hinweis"
+],
+[
+"OP < 6 h",
+"rettet Leben und Extremität"
+],
+[
+"Clindamycin",
+"schaltet das Toxin ab"
+]
+],
+"ask": [
+"Laktat, Blutbild, Kreatinin, CK, Natrium, Glukose",
+"Blutkulturen",
+"CT nur, wenn stabil und unklar",
+"Diabetes, OP, Varizellen, Injektion, Meerwasser?"
+],
+"pearl": "Ein LRINEC-Score < 6 oder ein CT ohne Gas schließt sie nicht aus.",
+"steps": [
+{
+"h": "Sofort Chirurgie anrufen",
+"d": [],
+"n": "Vor den Befunden."
+},
+{
+"h": "Breit abdecken",
+"d": [
+"Piperacillin/Tazobactam · 4,5 g i.v. alle 6 h",
+"oder Meropenem · 1 g i.v. alle 8 h"
+],
+"n": "Erste Dosis über 30 min."
+},
+{
+"h": "MRSA abdecken",
+"d": [
+"Vancomycin · 25-30 mg/kg i.v. (maximal 3 g), dann 15-20 mg/kg alle 8-12 h"
+],
+"n": "≤ 1 g/h."
+},
+{
+"h": "Toxinproduktion stoppen",
+"d": [
+"Clindamycin · 900 mg i.v. alle 8 h"
+],
+"n": "In 100 ml über 30 min. Linezolid 600 mg i.v. alle 12 h kann Vancomycin und Clindamycin ersetzen."
+},
+{
+"h": "Schock",
+"d": [
+"Balancierte Vollelektrolytlösung · 30 ml/kg i.v.",
+"Noradrenalin · 0,05-0,1 mcg/kg/min i.v."
+],
+"n": "Titrieren auf MAP ≥ 65 mmHg."
+},
+{
+"h": "Meerwasser oder Lebererkrankung: Vibrio",
+"d": [
+"Zusätzlich Doxycyclin · 100 mg i.v. oder p.o. alle 12 h",
+"Zusätzlich Ceftriaxon · 2 g i.v. täglich"
+]
+}
+],
+"warn": [
+"Antibiotika und abwarten: die Letalität steigt stündlich",
+"Sich durch milden Hautbefund oder fehlendes Fieber beruhigen lassen",
+"Fournier übersehen: Perineum untersuchen"
+],
+"call": [
+"Schon bei Verdacht → Chirurgie und OP, Intensivbett",
+"Keine Chirurgie vor Ort → Antibiotika und sofortige Verlegung"
+],
+"out": [
+"Uhrzeit des Anrufs bei der Chirurgie notiert",
+"Hautrand markiert, alle 30 min kontrolliert",
+"Blut bereit",
+"Second Look in 24 h geplant"
+],
+"kw": [
+"nekrotisierend",
+"Fournier-Gangrän",
+"Krepitation",
+"Gasbrand",
+"Blasen",
+"starke Schmerzen"
+],
+"ref": "IDSA 2014, WSES 2022"
+},
+{
+"id": "081",
+"sp": "infecto",
+"t": "Febrile Neutropenie",
+"s": "Fieber bei Neutrophilen < 500, meist nach Chemotherapie",
+"sev": "max",
+"k": [
+[
+"≥ 38,3 °C",
+"einmalig, oder ≥ 38,0 über 1 h"
+],
+[
+"< 500/mm³",
+"Neutrophile"
+],
+[
+"60 min",
+"bis zum Antibiotikum"
+]
+],
+"ask": [
+"Differenzialblutbild",
+"Zwei Blutkulturen: aus jedem Katheterlumen und einer Vene",
+"Laktat, Kreatinin, Leberwerte",
+"Urinstatus, Röntgen-Thorax, virale PCR",
+"Mund, Haut, Katheter, Perianalregion"
+],
+"pearl": "Chemotherapie in den letzten 6 Wochen plus Fieber: zuerst Antibiotikum, dann das Blutbild.",
+"steps": [
+{
+"h": "Ein pseudomonaswirksames Mittel",
+"d": [
+"Cefepim · 2 g i.v. alle 8 h",
+"oder Piperacillin/Tazobactam · 4,5 g i.v. alle 6 h"
+],
+"n": "Erste Dosis über 30 min."
+},
+{
+"h": "Schock, ESBL-Anamnese oder abdomineller Fokus",
+"d": [
+"Meropenem · 1 g i.v. alle 8 h"
+],
+"n": "Schock: eine Dosis Amikacin 15-20 mg/kg i.v. über 30-60 min erwägen."
+},
+{
+"h": "Katheter, Haut oder Pneumonie, MRSA, Schock",
+"d": [
+"Zusätzlich Vancomycin · 25-30 mg/kg i.v. (maximal 3 g)"
+],
+"n": "≤ 1 g/h. Nicht als Routine."
+},
+{
+"h": "Schwere Penicillinallergie",
+"d": [
+"Aztreonam · 2 g i.v. alle 8 h + Vancomycin"
+]
+},
+{
+"h": "Geringes Risiko: MASCC ≥ 21, stabil, kein Fokus",
+"d": [
+"Ciprofloxacin · 750 mg p.o. alle 12 h",
+"Amoxicillin/Clavulansäure · 875/125 mg p.o. alle 12 h"
+],
+"n": "Erste Dosis hier, ≥ 4 h beobachten, mit der Onkologie abstimmen. Nicht unter Chinolonprophylaxe."
+}
+],
+"warn": [
+"Rektales Thermometer, Zäpfchen oder Einlauf: Bakteriämie",
+"Auf die Neutrophilenzahl warten",
+"Kein Eiter und ein unauffälliges Röntgen schließen eine Infektion nicht aus"
+],
+"call": [
+"MASCC < 21, Hypotonie, neuer Sauerstoffbedarf → aufnehmen; Schock → Intensivstation",
+"Alle → Onkologie oder Hämatologie"
+],
+"out": [
+"Zeit bis zum Antibiotikum notiert",
+"Nächste Dosis angeordnet",
+"Geringes Risiko: Telefon, 1 h bis zur Klinik, Kontrolle in 24 h"
+],
+"kw": [
+"Chemotherapie",
+"Fieber",
+"Neutropenie",
+"Krebs",
+"Leukämie"
+],
+"ref": "IDSA 2010, ASCO/IDSA 2018, NICE CG151"
+},
+{
+"id": "082",
+"sp": "infecto",
+"t": "V. a. infektiöse Endokarditis",
+"s": "Fieber bei Klappenerkrankung, Prothese, Device, i.v. Drogenkonsum oder neuem Herzgeräusch",
+"sev": "high",
+"k": [
+[
+"3 Kulturen",
+"vor dem Antibiotikum, wenn stabil"
+],
+[
+"Fieber + Schlaganfall",
+"daran denken"
+],
+[
+"Lange PQ-Zeit",
+"Aortenwurzelabszess"
+]
+],
+"ask": [
+"Drei Blutkultursets aus getrennten Venen",
+"EKG: PQ-Zeit vergleichen",
+"Echokardiographie: transthorakal, dann transösophageal",
+"Blutbild, CRP, Kreatinin, Urinstatus",
+"Datum der Prothese, Zahnbehandlung, Injektion"
+],
+"pearl": "Stabil: zuerst Kulturen, das Antibiotikum kann auf das Team warten. Septisch oder dekompensiert: Kulturen, dann sofort behandeln.",
+"steps": [
+{
+"h": "Nativklappe, oder Prothese ≥ 12 Monate",
+"d": [
+"Ampicillin · 2 g i.v. alle 4 h",
+"Ceftriaxon · 2 g i.v. alle 12 h"
+],
+"n": "S. aureus abdecken bei akutem Verlauf oder i.v. Drogenkonsum: Ceftriaxon ersetzen durch Flucloxacillin 2 g i.v. alle 4 h + Gentamicin 3 mg/kg i.v. täglich."
+},
+{
+"h": "Prothese < 12 Monate oder nosokomial",
+"d": [
+"Vancomycin · 15 mg/kg i.v. alle 12 h",
+"Gentamicin · 3 mg/kg i.v. täglich",
+"Rifampicin · 300 mg p.o. oder i.v. alle 8 h"
+],
+"n": "Rifampicin später beginnen, nach fachärztlichem Rat."
+},
+{
+"h": "Penicillinallergie, Nativklappe",
+"d": [
+"Vancomycin · 15 mg/kg i.v. alle 12 h",
+"Gentamicin · 3 mg/kg i.v. täglich"
+],
+"n": "Vancomycin ≤ 1 g/h."
+},
+{
+"h": "Herzinsuffizienz",
+"d": [
+"Furosemid · 40 mg i.v."
+],
+"n": "Das bedeutet frühe OP."
+},
+{
+"h": "Schlaganfall",
+"d": [],
+"n": "CT-Angiographie. Keine Thrombolyse; Thrombektomie erwägen."
+}
+],
+"warn": [
+"Orales Antibiotikum bei unklarem Fieber und Klappenerkrankung: sterile Kulturen",
+"Antikoagulation beginnen",
+"Ein negatives transthorakales Echo schließt sie nicht aus"
+],
+"call": [
+"Herzinsuffizienz, AV-Block, Abszess, Embolien oder Prothese → Herzchirurgie und Intensivstation",
+"Alle → aufnehmen, Endokarditis-Team"
+],
+"out": [
+"Kulturen mit Uhrzeit und Entnahmestelle beschriftet",
+"EKG täglich",
+"Kreatinin und Medikamentenspiegel"
+],
+"kw": [
+"Endokarditis",
+"Herzgeräusch",
+"Klappenprothese",
+"Embolie",
+"Fieber unklarer Ursache"
+],
+"ref": "ESC 2023",
+"ecg": [
+[
+"AV-Block",
+"avb3"
+]
+]
+},
+{
+"id": "083",
+"sp": "infecto",
+"t": "Septische Arthritis",
+"s": "Akut überwärmtes, geschwollenes Gelenk mit Bewegungseinschränkung",
+"sev": "high",
+"k": [
+[
+"Zuerst punktieren",
+"dann Antibiotikum"
+],
+[
+"> 50.000/mm³",
+"Leukozyten: verdächtig"
+],
+[
+"Stunden zählen",
+"für den Knorpel"
+]
+],
+"ask": [
+"Gelenkpunktat: Gram, Kultur, Zellzahl, Kristalle",
+"Zwei Blutkultursets",
+"Blutbild, CRP, Kreatinin, Harnsäure",
+"Röntgen; Sono bei der Hüfte",
+"Sexualanamnese: Abstriche Rachen, Urethra, Zervix, Rektum"
+],
+"pearl": "Kristalle schließen eine Infektion nicht aus: Gicht und Sepsis können sich ein Gelenk teilen.",
+"steps": [
+{
+"h": "Durch gesunde Haut punktieren",
+"d": [
+"Lidocain 1 % · 2-5 ml nur in die Haut"
+],
+"n": "Antikoagulanzien sind kein Hindernis."
+},
+{
+"h": "Grampositiv, oder nichts gesehen",
+"d": [
+"Vancomycin · 25-30 mg/kg i.v. (maximal 3 g), dann 15-20 mg/kg alle 8-12 h"
+],
+"n": "≤ 1 g/h. Region mit wenig MRSA: Cefazolin 2 g i.v. alle 8 h oder Flucloxacillin 2 g i.v. alle 6 h."
+},
+{
+"h": "Älter, immunsupprimiert oder gramnegativ",
+"d": [
+"Zusätzlich Ceftriaxon · 2 g i.v. täglich"
+],
+"n": "Pseudomonas-Risiko: stattdessen Cefepim 2 g i.v. alle 8 h."
+},
+{
+"h": "Jung, Sehnen und Pusteln: Gonokokken",
+"d": [
+"Ceftriaxon · 1 g i.v. täglich",
+"Doxycyclin · 100 mg p.o. alle 12 h, 7 Tage"
+],
+"n": "Doxycyclin, wenn Chlamydien nicht ausgeschlossen sind."
+},
+{
+"h": "Gelenk entlasten",
+"d": [],
+"n": "Orthopädie: wiederholte Punktion, Arthroskopie oder offen. Hüfte: OP."
+},
+{
+"h": "Schmerz",
+"d": [
+"Paracetamol · 1 g p.o. oder i.v. alle 6 h",
+"Morphin · 2-4 mg i.v., titrieren"
+]
+}
+],
+"warn": [
+"Antibiotikum vor der Punktion beim stabilen Patienten",
+"Eine niedrige Zellzahl schließt sie nicht aus",
+"Gelenkprothese: nicht in der Notaufnahme punktieren, Orthopädie anrufen"
+],
+"call": [
+"Alle → sofort Orthopädie, aufnehmen",
+"Sepsis → Antibiotikum nicht verzögern, Intensivstation"
+],
+"out": [
+"Punktat im Labor, Kristalle angefordert",
+"Gelenk ruhiggestellt",
+"Nächste Dosis angeordnet"
+],
+"kw": [
+"heißes Gelenk",
+"Knieschwellung",
+"Gicht",
+"Arthritis",
+"Gonokokken"
+],
+"ref": "SANJO 2023 (EBJIS), BSR 2006"
+},
+{
+"id": "084",
+"sp": "infecto",
+"t": "Influenza und COVID-19 bei Erwachsenen mit Risiko",
+"s": "Virale Atemwegsinfektion mit Risiko durch Alter, Erkrankung oder Schwangerschaft",
+"sev": "mod",
+"k": [
+[
+"< 48 h",
+"optimal für Influenza-Medikamente"
+],
+[
+"≤ 5 Tage",
+"orales COVID-Virostatikum"
+],
+[
+"SpO₂ < 94 %",
+"aufnehmen und behandeln"
+]
+],
+"ask": [
+"SpO₂ in Ruhe und beim Gehen",
+"Influenza- und SARS-CoV-2-Test",
+"Kreatinin/eGFR",
+"Alle aktuellen Medikamente: Ritonavir-Interaktionen",
+"Röntgen-Thorax bei Hypoxie oder Rasselgeräuschen"
+],
+"pearl": "Hohes Risiko oder stationär: Oseltamivir auf Verdacht, auch nach 48 h.",
+"steps": [
+{
+"h": "Influenza",
+"d": [
+"Oseltamivir · 75 mg p.o. alle 12 h, 5 Tage"
+],
+"n": "KrCl 31-60: 30 mg alle 12 h. KrCl 11-30: 30 mg täglich."
+},
+{
+"h": "Influenza, ambulant, Einzeldosis",
+"d": [
+"Baloxavir · 40 mg p.o.; 80 mg bei ≥ 80 kg"
+],
+"n": "Nicht in der Schwangerschaft. Nicht mit Milchprodukten oder Antazida."
+},
+{
+"h": "COVID-19 mit hohem Risiko, keine Hypoxie, ≤ 5 Tage",
+"d": [
+"Nirmatrelvir/Ritonavir · 300/100 mg p.o. alle 12 h, 5 Tage"
+],
+"n": "eGFR 30-59: 150/100 mg alle 12 h. eGFR < 30: 300/100 mg einmal am Tag 1, dann 150/100 mg täglich für 4 Tage."
+},
+{
+"h": "Interaktion verhindert es, ≤ 7 Tage",
+"d": [
+"Remdesivir · 200 mg i.v., dann 100 mg i.v. täglich für 2 Tage"
+],
+"n": "Über 30-120 min."
+},
+{
+"h": "COVID-19 mit Sauerstoffbedarf",
+"d": [
+"Dexamethason · 6 mg p.o. oder i.v. täglich, bis 10 Tage",
+"Enoxaparin · 40 mg s.c. täglich"
+],
+"n": "Ziel SpO₂ 92-96 %."
+}
+],
+"warn": [
+"Dexamethason bei COVID-19 ohne Hypoxie: schädlich",
+"Nirmatrelvir/Ritonavir mit Simvastatin, Amiodaron, Rivaroxaban, Tacrolimus: jedes Medikament prüfen",
+"Antibiotikum ohne Zeichen einer bakteriellen Pneumonie",
+"Zweites Fieber nach Besserung: Staphylokokken-Pneumonie"
+],
+"call": [
+"SpO₂ < 94 %, Atemfrequenz > 24, Verwirrtheit → aufnehmen",
+"Steigender Sauerstoffbedarf → Intensivstation"
+],
+"out": [
+"SpO₂ beim Gehen dokumentiert",
+"Dosis an die Niere angepasst",
+"Wiederkommen bei Atemnot, Brustschmerz, Verwirrtheit"
+],
+"kw": [
+"Grippe",
+"COVID",
+"Husten",
+"Fieber",
+"Oseltamivir",
+"Paxlovid"
+],
+"ref": "WHO 2024, IDSA 2018, IDSA COVID-19 2024"
+},
+{
+"id": "085",
+"sp": "infecto",
+"t": "Schwere Malaria",
+"s": "Malaria mit Organversagen oder Parasitämie > 10 % (≥ 5 % bei Nichtimmunen)",
+"sev": "max",
+"k": [
+[
+"2,4 mg/kg",
+"Artesunat i.v."
+],
+[
+"0, 12, 24 h",
+"die ersten drei Dosen"
+],
+[
+"BZ",
+"jetzt prüfen"
+]
+],
+"ask": [
+"Dicker Tropfen und Ausstrich mit % Parasitämie, Schnelltest",
+"BZ, BGA, Laktat",
+"Blutbild, Kreatinin, Bilirubin",
+"Blutkulturen",
+"Schwangerschaftstest, G6PD, Gewicht, bereiste Länder"
+],
+"pearl": "Jedes Fieber nach einer Tropenreise ist Malaria bis zu drei negativen Ausstrichen über 48-72 h.",
+"steps": [
+{
+"h": "Ohne Verzögerung",
+"d": [
+"Artesunat · 2,4 mg/kg i.v. bei 0, 12 und 24 h, dann täglich"
+],
+"n": "Langsamer Bolus über 1-2 min, frisch rekonstituiert. Mindestens 24 h, maximal 7 Tage."
+},
+{
+"h": "Kein Artesunat",
+"d": [
+"Artemether · 3,2 mg/kg i.m., dann 1,6 mg/kg täglich",
+"oder Chinindihydrochlorid · 20 mg Salz/kg i.v. über 4 h, dann 10 mg Salz/kg alle 8 h"
+],
+"n": "Chinin in Glukose 5 %, jede Dosis über 4 h, mit EKG. Keine Aufsättigung nach kürzlicher Einnahme von Chinin oder Mefloquin."
+},
+{
+"h": "Hypoglykämie",
+"d": [
+"Glukose 10 % · 150-200 ml i.v."
+],
+"n": "Dann Glukoseinfusion."
+},
+{
+"h": "Krampfanfall",
+"d": [
+"Lorazepam · 4 mg i.v. über 2 min"
+]
+},
+{
+"h": "Schock oder mögliche Sepsis",
+"d": [
+"Ceftriaxon · 2 g i.v. täglich",
+"Balancierte Vollelektrolytlösung · 250-500 ml i.v."
+]
+},
+{
+"h": "Parasitämie ≤ 1 % und isst",
+"d": [
+"Artemether/Lumefantrin · 80/480 mg p.o."
+],
+"n": "Beginn 8-24 h nach dem letzten Artesunat: bei 0 und 8 h, dann zweimal täglich. 3 Tage (WHO); falciparum 5 Tage, 10 Dosen (CDC 2026)."
+}
+],
+"warn": [
+"Mit der ersten Dosis auf die Spezies warten",
+"Volumen großzügig: Lungenödem",
+"Chinin als i.v. Bolus: tödliche Hypotonie und Hypoglykämie"
+],
+"call": [
+"Alle → Intensivstation und Infektiologie",
+"Anurie oder refraktäre Azidose → Dialyse"
+],
+"out": [
+"BZ alle 1-4 h",
+"Parasitämie alle 12 h",
+"Hb wöchentlich für 4 Wochen: verzögerte Hämolyse",
+"Primaquin bei vivax oder ovale, nach G6PD"
+],
+"kw": [
+"Malaria",
+"Reise",
+"Fieber",
+"falciparum",
+"Afrika",
+"Ikterus"
+],
+"ref": "WHO 2025, CDC 2026"
+},
+{
+"id": "086",
+"sp": "infecto",
+"t": "Tetanus",
+"s": "Trismus, Rigidität und schmerzhafte Spasmen bei klarem Bewusstsein",
+"sev": "max",
+"k": [
+[
+"Klinisch",
+"kein Test bestätigt ihn"
+],
+[
+"500 I.E. i.m.",
+"humanes Immunglobulin"
+],
+[
+"Atemweg",
+"der Laryngospasmus tötet"
+]
+],
+"ask": [
+"Wunde oder Injektion, Impfanamnese",
+"BGA, CK, Kreatinin, K⁺",
+"Kalzium: Tetanie ausschließen",
+"EKG",
+"Antipsychotikum oder Metoclopramid? Dystonie. Strychnin?"
+],
+"pearl": "Klares Bewusstsein mit Spasmen, die Lärm oder Berührung auslösen: Tetanus, keine Epilepsie.",
+"steps": [
+{
+"h": "Ruhiger dunkler Raum; Atemweg bereit",
+"d": [],
+"n": "Früh intubieren, wenn Spasmen die Atmung beeinträchtigen; Tracheotomie einplanen."
+},
+{
+"h": "Toxin neutralisieren",
+"d": [
+"Humanes Tetanus-Immunglobulin · 500 I.E. i.m., Einzeldosis"
+],
+"n": "Vor der Wundversorgung. Falls nicht verfügbar: IVIG 200-400 mg/kg."
+},
+{
+"h": "Spasmen beherrschen",
+"d": [
+"Diazepam · 5-10 mg langsam i.v., nach Wirkung wiederholen",
+"oder Midazolam-Infusion, auf der Intensivstation titriert"
+],
+"n": "Hohe Tagesdosen sind üblich."
+},
+{
+"h": "Autonomer Sturm oder anhaltende Spasmen",
+"d": [
+"Magnesiumsulfat · 5 g i.v. über 20 min, dann 2-3 g/h"
+],
+"n": "Reduzieren bei erloschenem Patellarsehnenreflex oder Niereninsuffizienz."
+},
+{
+"h": "Quelle beseitigen",
+"d": [
+"Metronidazol · 500 mg i.v. alle 6 h, 7-10 Tage"
+],
+"n": "Jeweils über 20-30 min. Dann ausgedehntes Débridement."
+},
+{
+"h": "Impfen",
+"d": [
+"Tetanustoxoid-Impfstoff · 0,5 ml i.m."
+],
+"n": "An anderer Stelle; die Erkrankung hinterlässt keine Immunität."
+}
+],
+"warn": [
+"Propranolol allein gegen die Hypertonie: plötzlicher Tod",
+"Magnesium mit Sedativa ohne Atemwegsreserve",
+"Débridement vor dem Immunglobulin",
+"Trismus als Zahnproblem entlassen"
+],
+"call": [
+"Alle → Intensivstation",
+"Ineffektive Ventilation → intubieren, mit nicht depolarisierendem Mittel relaxieren"
+],
+"out": [
+"Reflexe und Atemfrequenz stündlich",
+"RR kontinuierlich",
+"CK und K⁺ täglich",
+"Impfserie geplant"
+],
+"kw": [
+"Trismus",
+"Kiefersperre",
+"Spasmen",
+"Opisthotonus",
+"Wunde"
+],
+"ref": "WHO 2010, CDC 2025"
+},
+{
+"id": "087",
+"sp": "infecto",
+"t": "HIV-Postexpositionsprophylaxe",
+"s": "Mögliche HIV-Exposition vor weniger als 72 Stunden",
+"sev": "high",
+"k": [
+[
+"< 72 h",
+"danach kein Nutzen"
+],
+[
+"28 Tage",
+"komplette Dauer"
+],
+[
+"Erste Dosis sofort",
+"vor den Laborbefunden"
+]
+],
+"ask": [
+"Art und Uhrzeit der Exposition",
+"Indexperson: Status, Viruslast, Therapie",
+"HIV-Antigen/Antikörper-Schnelltest",
+"Kreatinin, Leberenzyme, Hepatitis B und C",
+"Schwangerschaftstest; Syphilis, Gonorrhö, Chlamydien bei sexueller Exposition"
+],
+"pearl": "Gib die erste Dosis schon in der Triage, Formulare später.",
+"steps": [
+{
+"h": "Waschen",
+"d": [
+"Wasser und Seife; Augen oder Mund mit Wasser oder NaCl"
+],
+"n": "Nicht drücken, keine Bleiche."
+},
+{
+"h": "Ist sie indiziert?",
+"d": [],
+"n": "Ja: analer, vaginaler, Nadel- oder Schleimhautkontakt mit Blut oder Genitalsekret einer positiven oder unbekannten Hochrisiko-Quelle. Nein: Urin, Speichel, intakte Haut oder sexuelle Quelle mit nicht nachweisbarer Viruslast."
+},
+{
+"h": "Bevorzugt, 28 Tage",
+"d": [
+"Bictegravir/Emtricitabin/Tenofoviralafenamid · 50/200/25 mg p.o. täglich",
+"oder Dolutegravir · 50 mg p.o. täglich + Tenofovirdisoproxil/Emtricitabin · 300/200 mg p.o. täglich (300 mg Fumarat = 245 mg Disoproxil)"
+],
+"n": "KrCl < 50: kein Tenofovirdisoproxil in voller Dosis. KrCl < 30: Spezialist."
+},
+{
+"h": "Hepatitis B",
+"d": [
+"Impfstoff · 1 Erwachsenendosis i.m."
+],
+"n": "Wenn nicht immun. Zusätzlich Hepatitis-B-Immunglobulin 0,06 ml/kg i.m., wenn die Quelle positiv ist."
+},
+{
+"h": "Sexuelle Gewalt",
+"d": [
+"Ceftriaxon · 500 mg i.m.",
+"Doxycyclin · 100 mg p.o. alle 12 h, 7 Tage",
+"Metronidazol · 500 mg p.o. alle 12 h, 7 Tage"
+],
+"n": "Plus Notfallkontrazeption."
+}
+],
+"warn": [
+"Zweierkombination: drei Wirkstoffe nehmen",
+"Gleichzeitig Kalzium, Eisen, Antazida: blockieren die Resorption",
+"Abruptes Absetzen bei Hepatitis B: Schub"
+],
+"call": [
+"Schwangerschaft, Nierenerkrankung oder Quelle mit resistentem Virus → sofort HIV-Spezialist"
+],
+"out": [
+"Erste Dosis geschluckt",
+"Volle 28 Tage mitgegeben",
+"HIV-Test nach 4-6 und 12 Wochen",
+"Danach PrEP anbieten"
+],
+"kw": [
+"Nadelstichverletzung",
+"Vergewaltigung",
+"HIV",
+"PEP",
+"Exposition",
+"Kondom gerissen"
+],
+"ref": "CDC 2025, WHO 2024"
+},
+{
+"id": "088",
+"sp": "gastro",
+"t": "Obere GI-Blutung, nicht varikös",
+"s": "Hämatemesis oder Meläna ohne V. a. portale Hypertension",
+"sev": "high",
+"k": [
+[
+"Hb < 7 g/dL",
+"transfundieren"
+],
+[
+"≤ 24 h",
+"Endoskopie"
+],
+[
+"Score 0-1",
+"Glasgow-Blatchford: nach Hause"
+]
+],
+"ask": [
+"Puls, RR, Schockindex",
+"Blutbild, Harnstoff, Kreatinin, Gerinnung, Laktat",
+"Blutgruppe und Kreuzprobe",
+"EKG bei über 50 oder Herzkranken",
+"NSAR, ASS, Antikoagulans, Lebererkrankung?"
+],
+"pearl": "Der frühe Hb kann bei massiver Blutung normal sein. Vertraue Puls und Laktat.",
+"steps": [
+{
+"h": "Zwei großlumige Zugänge, nüchtern",
+"d": [
+"Balancierte Vollelektrolytlösung · 500 ml i.v. bei Hypotonie"
+],
+"n": "Dann früh Blut, nicht literweise Volumen."
+},
+{
+"h": "Transfundieren",
+"d": [
+"EK · Ziel-Hb 7-9 g/dL"
+],
+"n": "Herzerkrankung: Schwelle 8 g/dL. Verblutend: Massivtransfusion."
+},
+{
+"h": "Säuresuppression",
+"d": [
+"Pantoprazol · 80 mg i.v. über 5 min",
+"Dann 8 mg/h, oder 40 mg i.v. alle 12 h"
+],
+"n": "80 mg in 100 ml NaCl 0,9 % = 0,8 mg/ml, 10 ml/h."
+},
+{
+"h": "Magen entleeren",
+"d": [
+"Erythromycin · 250 mg i.v. über 20-30 min"
+],
+"n": "30-120 min vor der Endoskopie. QT prüfen."
+},
+{
+"h": "Antikoaguliert",
+"d": [],
+"n": "Pausieren. Nur bei Lebensgefahr antagonisieren. Thrombozyten < 50.000/mm³ und Blutung: transfundieren."
+},
+{
+"h": "Endoskopie nach Stabilisierung",
+"d": [],
+"n": "Innerhalb von 24 h; früher, wenn trotz Stabilisierung instabil."
+}
+],
+"warn": [
+"Tranexamsäure: kein Nutzen, mehr Thrombosen",
+"Meläna entlassen, weil der Hb normal ist",
+"Endoskopie wegen INR < 2,5 verzögern",
+"ASS zur Sekundärprophylaxe länger als 3-5 Tage pausieren"
+],
+"call": [
+"Schock, anhaltende Hämatemesis → Intensivstation, sofort Endoskopie, intubieren bei gefährdetem Atemweg",
+"Endoskopie erfolglos → interventionelle Radiologie oder Chirurgie",
+"Früherer Aortenersatz → CT-Angiographie, Gefäßchirurgie"
+],
+"out": [
+"Hb alle 4-6 h",
+"Gekreuzte Konserven verfügbar",
+"Plan bei Rezidivblutung notiert",
+"H.-pylori-Test angefordert"
+],
+"kw": [
+"Meläna",
+"Hämatemesis",
+"Ulkus",
+"Teerstuhl",
+"NSAR"
+],
+"ref": "ESGE 2021, ACG 2021"
+},
+{
+"id": "089",
+"sp": "gastro",
+"t": "Varizenblutung",
+"s": "Obere GI-Blutung bei bekannter oder vermuteter Zirrhose",
+"sev": "max",
+"k": [
+[
+"Zuerst das Medikament",
+"vor der Endoskopie"
+],
+[
+"≤ 12 h",
+"Endoskopie"
+],
+[
+"Hb 7-8 g/dL",
+"nicht überschreiten"
+]
+],
+"ask": [
+"Blutbild, Gerinnung, Kreatinin, Na⁺, Bilirubin",
+"Blutgruppe und Kreuzprobe",
+"Laktat, Blutkulturen",
+"Aszites? Diagnostische Punktion",
+"Bewusstseinslage, Child-Pugh-Score"
+],
+"pearl": "Vasoaktives Medikament und Antibiotikum auf Verdacht: beide senken die Letalität.",
+"steps": [
+{
+"h": "Atemweg",
+"d": [],
+"n": "Intubieren bei massiver Hämatemesis oder Somnolenz."
+},
+{
+"h": "Restriktiv transfundieren",
+"d": [
+"EK bei Hb < 7 g/dL"
+],
+"n": "Ziel 7-8. Kristalloid 250-500 ml nur bei Hypotonie."
+},
+{
+"h": "Vasoaktives Medikament, eines davon",
+"d": [
+"Octreotid · 50 mcg i.v. als Bolus, dann 50 mcg/h",
+"oder Terlipressin · 2 mg i.v. alle 4 h (1 mg bei < 50 kg)",
+"oder Somatostatin · 250 mcg i.v. als Bolus, dann 250 mcg/h"
+],
+"n": "2-5 Tage. Octreotid 500 mcg in 250 ml = 25 ml/h."
+},
+{
+"h": "Antibiotikum",
+"d": [
+"Ceftriaxon · 1 g i.v. alle 24 h, bis 7 Tage"
+]
+},
+{
+"h": "Vor der Endoskopie",
+"d": [
+"Erythromycin · 250 mg i.v. über 20-30 min"
+],
+"n": "30-120 min vorher. QT prüfen."
+},
+{
+"h": "Enzephalopathie vorbeugen",
+"d": [
+"Lactulose · 30 ml p.o. oder über Sonde alle 6-8 h"
+],
+"n": "Ziel 2-3 weiche Stühle pro Tag."
+}
+],
+"warn": [
+"Zu viel transfundieren: erhöht den Pfortaderdruck, Rezidivblutung",
+"Plasma zur INR-Korrektur: nutzlos und mehr Volumen",
+"Terlipressin bei SpO₂ < 90 %, koronarer oder peripherer Ischämie: kontraindiziert",
+"Betablocker bei aktiver Blutung"
+],
+"call": [
+"Alle → Intensivstation und Endoskopie",
+"Nicht beherrscht → Ballon ≤ 24 h oder Ösophagusstent, dann TIPS",
+"Child-Pugh C 10-13, oder B > 7 mit aktiver Blutung → präemptiver TIPS innerhalb von 72 h"
+],
+"out": [
+"Hb alle 4-6 h",
+"SpO₂, EKG und Na⁺ unter Terlipressin",
+"Betablocker nach Tag 2-5 geplant"
+],
+"kw": [
+"Zirrhose",
+"Hämatemesis",
+"Varizen",
+"portale Hypertension",
+"Alkohol"
+],
+"ref": "Baveno VII 2022, AASLD 2024"
+},
+{
+"id": "090",
+"sp": "gastro",
+"t": "Untere GI-Blutung",
+"s": "Frisches Blut oder Koagel peranal",
+"sev": "high",
+"k": [
+[
+"Schockindex ≥ 1",
+"sofort CT-Angiographie"
+],
+[
+"Oakland ≤ 8",
+"Entlassung sicher"
+],
+[
+"1 von 7",
+"hat die Quelle im oberen GI-Trakt"
+]
+],
+"ask": [
+"Puls, RR, Schockindex",
+"Rektale Untersuchung und Proktoskopie",
+"Blutbild, Kreatinin, Gerinnung, Laktat",
+"Blutgruppe und Kreuzprobe",
+"NSAR, Plättchenhemmer, Antikoagulans?"
+],
+"pearl": "Rotes Blut mit Hypotonie: denk zuerst an eine obere GI-Blutung und such danach.",
+"steps": [
+{
+"h": "Instabil",
+"d": [
+"Balancierte Vollelektrolytlösung · 500 ml i.v.",
+"Früh EK"
+],
+"n": "Dann CT-Angiographie während der Blutung, bei Nachweis Embolisation."
+},
+{
+"h": "Transfundieren",
+"d": [
+"EK bei Hb < 7 g/dL"
+],
+"n": "Herzerkrankung: < 8 g/dL."
+},
+{
+"h": "V. a. obere Quelle",
+"d": [
+"Pantoprazol · 80 mg i.v. über 5 min"
+],
+"n": "Zuerst Gastroskopie."
+},
+{
+"h": "Antikoaguliert",
+"d": [],
+"n": "Pausieren. Lebensbedrohlich: antagonisieren nach Protokoll Antagonisierung."
+},
+{
+"h": "Stabil, stationär: Koloskopie",
+"d": [
+"Macrogol · 4 L p.o. über 3-4 h"
+],
+"n": "Nicht dringend: während des Aufenthalts. Bei Risiko für Erbrechen: über Sonde, Oberkörper hoch."
+},
+{
+"h": "Oakland ≤ 8, Blutung steht",
+"d": [],
+"n": "Nach Hause; ambulante Koloskopie innerhalb von 2 Wochen bei über 50 oder Alarmzeichen."
+}
+],
+"warn": [
+"Ohne Untersuchung Hämorrhoiden verantwortlich machen",
+"Tranexamsäure: kein Nutzen",
+"NSAR nach Divertikelblutung wieder ansetzen",
+"Unverhältnismäßiger Schmerz plus Blut: Ischämie, sofort CT"
+],
+"call": [
+"Schockindex ≥ 1 oder > 4 Konserven → Intensivstation und interventionelle Radiologie",
+"Aortenprothese → Gefäßchirurgie",
+"Embolisation erfolglos → Chirurgie"
+],
+"out": [
+"Hb alle 6 h",
+"Stühle dokumentiert",
+"ASS zur Sekundärprophylaxe fortgeführt",
+"Datum für den Wiederbeginn der Antikoagulation, meist bis Tag 7"
+],
+"kw": [
+"rektale Blutung",
+"Hämatochezie",
+"Divertikel",
+"Hämorrhoiden",
+"Kolitis"
+],
+"ref": "ACG 2023, BSG 2019, ESGE 2021"
+},
+{
+"id": "091",
+"sp": "gastro",
+"t": "Akute Pankreatitis",
+"s": "Epigastrischer Schmerz mit Lipase ≥ 3-fach der Norm",
+"sev": "high",
+"k": [
+[
+"2 von 3",
+"Schmerz, Lipase × 3, Bildgebung"
+],
+[
+"1,5 ml/kg/h",
+"Volumen, nicht mehr"
+],
+[
+"24-48 h",
+"mit dem Essen beginnen"
+]
+],
+"ask": [
+"Lipase (einmal: nicht wiederholen)",
+"Leberenzyme, Bilirubin, Kalzium, Triglyzeride",
+"Blutbild, Harnstoff, Kreatinin, BGA mit Laktat",
+"Gallenwegssono",
+"EKG; Röntgen-Thorax"
+],
+"pearl": "Der Schweregrad zeigt sich in 48 h, nicht am Lipasewert. Achte auf Harnstoff, Hämatokrit und Atmung.",
+"steps": [
+{
+"h": "Volumen, moderat",
+"d": [
+"Ringer-Laktat · 10 ml/kg i.v. über 2 h, wenn trocken",
+"Dann 1,5 ml/kg/h i.v."
+],
+"n": "Nach 12, 24, 48 h reevaluieren. Stopp bei Überwässerung."
+},
+{
+"h": "Schmerz",
+"d": [
+"Paracetamol · 1 g i.v. alle 6 h",
+"Morphin · 2-4 mg i.v. alle 5-10 min, titrieren"
+],
+"n": "Opioide sind hier sicher."
+},
+{
+"h": "Erbrechen",
+"d": [
+"Ondansetron · 4 mg i.v. alle 8 h"
+]
+},
+{
+"h": "Früh ernähren",
+"d": [],
+"n": "Fettarme feste Kost nach Verträglichkeit. Bis Tag 3-5 nicht möglich: Magensonde, nicht parenteral."
+},
+{
+"h": "Cholangitis",
+"d": [
+"Piperacillin/Tazobactam · 4,5 g i.v. alle 6 h"
+],
+"n": "ERCP innerhalb von 24 h."
+},
+{
+"h": "Triglyzeride > 1000 mg/dL (11,3 mmol/L)",
+"d": [
+"Normalinsulin · 0,1 I.E./kg/h i.v. + Glukose 5-10 %"
+],
+"n": "Bei Hyperglykämie oder schwerem Verlauf. K⁺ und BZ stündlich."
+}
+],
+"warn": [
+"Aggressive Volumentherapie: respiratorische Insuffizienz ohne Nutzen",
+"Prophylaktische Antibiotika, auch bei Nekrose",
+"CT am Tag 1 bei klarer Diagnose",
+"Inferioren Infarkt, Ulkusperforation, Aneurysma übersehen"
+],
+"call": [
+"Organversagen > 48 h, SpO₂ < 90 %, Schock → Intensivstation",
+"Gallensteine → Chirurgie: Cholezystektomie im selben Aufenthalt"
+],
+"out": [
+"Urin > 0,5 ml/kg/h",
+"Harnstoff, Hämatokrit, Kreatinin nach 12-24 h",
+"SpO₂ alle 4 h",
+"Thromboseprophylaxe begonnen"
+],
+"kw": [
+"Oberbauchschmerz",
+"Lipase",
+"Gallensteine",
+"Alkohol",
+"Erbrechen"
+],
+"ref": "ACG 2024, WSES 2019, AGA 2018"
+},
+{
+"id": "092",
+"sp": "gastro",
+"t": "Akute Gastroenteritis mit Dehydratation",
+"s": "Akute Diarrhö und Erbrechen mit Flüssigkeitsverlust",
+"sev": "mod",
+"k": [
+[
+"Zuerst oral",
+"wenn Schlucken möglich"
+],
+[
+"Blut oder Fieber",
+"Kultur, kein Loperamid"
+],
+[
+"Wenig Urin",
+"mittelschwere Dehydratation"
+]
+],
+"ask": [
+"Vitalzeichen, Gewicht",
+"K⁺, Na⁺, Kreatinin bei mittelschwerem Verlauf oder Älteren",
+"BZ",
+"Stuhlkultur/PCR bei Blut, Fieber, > 7 Tagen oder Ausbruch",
+"Antibiotika in den letzten 3 Monaten? C. difficile"
+],
+"pearl": "Erbrechen ohne Diarrhö: Ileus, Infarkt, Ketoazidose, Schwangerschaft?",
+"steps": [
+{
+"h": "Leicht bis mittelschwer",
+"d": [
+"Orale Rehydratationslösung · 2-4 L über 4 h in kleinen Schlucken"
+],
+"n": "Dann 200-400 ml nach jedem flüssigen Stuhl."
+},
+{
+"h": "Erbrechen",
+"d": [
+"Ondansetron · 4-8 mg p.o. oder 4 mg i.v. über 2-5 min"
+],
+"n": "Nach 20-30 min erneut oral versuchen."
+},
+{
+"h": "Schwer oder Schock",
+"d": [
+"Ringer-Laktat · 30 ml/kg i.v. in 30 min",
+"Dann 70 ml/kg über 2,5 h"
+],
+"n": "Choleraartiger Verlust. Ältere oder Herzkranke: Boli zu 500 ml und reevaluieren."
+},
+{
+"h": "K⁺ niedrig",
+"d": [
+"Kaliumchlorid · 20-40 mEq p.o."
+],
+"n": "Bei < 3,0: i.v., ≤ 10 mEq/h."
+},
+{
+"h": "Wässrig, kein Fieber, kein Blut",
+"d": [
+"Loperamid · 4 mg p.o., dann 2 mg nach jedem Stuhl"
+],
+"n": "Maximal 16 mg/Tag, 2 Tage."
+},
+{
+"h": "Dysenterie oder schwere Reisediarrhö",
+"d": [
+"Azithromycin · 1 g p.o. Einzeldosis, oder 500 mg täglich für 3 Tage"
+]
+}
+],
+"warn": [
+"Antibiotika oder Loperamid bei V. a. STEC (E. coli O157): hämolytisch-urämisches Syndrom",
+"Schmerz bei Älteren als Gastroenteritis einordnen: Ischämie",
+"ACE-Hemmer, Diuretikum, Metformin, SGLT2 bei Dehydratation weitergeben"
+],
+"call": [
+"Schock, Kreatininverdopplung, Na⁺ < 125 oder kann nicht trinken → aufnehmen",
+"Bretthartes oder sehr schmerzhaftes Abdomen → Chirurgie"
+],
+"out": [
+"≥ 500 ml getrunken ohne Erbrechen",
+"Wasser gelassen",
+"Wiederkommen bei Blut, Ohnmacht, 8 h ohne Urin"
+],
+"kw": [
+"Durchfall",
+"Erbrechen",
+"Dehydratation",
+"Lebensmittelvergiftung",
+"Cholera"
+],
+"ref": "IDSA 2017, ACG 2016, WHO 2005"
+},
+{
+"id": "093",
+"sp": "gastro",
+"t": "Clostridioides-difficile-Infektion",
+"s": "≥ 3 flüssige Stühle in 24 h mit positivem C.-difficile-Test",
+"sev": "high",
+"k": [
+[
+"≥ 15.000/mm³",
+"Leukozyten: schwer"
+],
+[
+"> 1,5 mg/dL",
+"Kreatinin: schwer"
+],
+[
+"Ileus, Schock",
+"fulminant"
+]
+],
+"ask": [
+"Stuhltoxin/PCR: nur ungeformter Stuhl, keine Laxanzien",
+"Blutbild, Kreatinin, Laktat, Albumin",
+"CT Abdomen bei Distension oder Schmerz",
+"Antibiotika in den letzten 3 Monaten, PPI"
+],
+"pearl": "Sehr hohe Leukozyten unter Antibiotika: denk an C. difficile, auch ohne Diarrhö.",
+"steps": [
+{
+"h": "Auslösendes Antibiotikum möglichst absetzen",
+"d": [],
+"n": "PPI überprüfen."
+},
+{
+"h": "Erste Episode, schwer oder nicht",
+"d": [
+"Fidaxomicin · 200 mg p.o. alle 12 h, 10 Tage",
+"oder Vancomycin · 125 mg p.o. alle 6 h, 10 Tage"
+]
+},
+{
+"h": "Keines verfügbar, nicht schwer",
+"d": [
+"Metronidazol · 500 mg p.o. alle 8 h, 10-14 Tage"
+]
+},
+{
+"h": "Fulminant: Hypotonie, Ileus, Megakolon",
+"d": [
+"Vancomycin · 500 mg p.o. oder über Sonde alle 6 h",
+"Metronidazol · 500 mg i.v. alle 8 h"
+],
+"n": "Ileus: zusätzlich Vancomycin 500 mg in 100 ml NaCl 0,9 % rektal alle 6 h."
+},
+{
+"h": "Rezidiv",
+"d": [
+"Fidaxomicin · 200 mg p.o. alle 12 h, 10 Tage",
+"oder Vancomycin ausschleichend"
+],
+"n": "Dann Infektiologie: Mikrobiota-Therapie."
+},
+{
+"h": "Dehydratation",
+"d": [
+"Balancierte Vollelektrolytlösung · 500-1000 ml i.v."
+],
+"n": "K⁺ und Mg²⁺ ausgleichen."
+}
+],
+"warn": [
+"Vancomycin i.v.: erreicht das Kolon nicht",
+"Loperamid oder Opioide bei schwerem Verlauf: Megakolon",
+"Alkoholgel tötet keine Sporen: Wasser und Seife",
+"Kontrolltest zum Heilungsnachweis"
+],
+"call": [
+"Fulminant, Laktat > 2,2 mmol/L oder Leukozyten > 50.000 → Intensivstation und Chirurgie",
+"Kolon > 6 cm oder Peritonitis → sofort Chirurgie"
+],
+"out": [
+"Einzelzimmer, Handschuhe und Kittel",
+"Stuhlfrequenz und Abdomen täglich",
+"Kreatinin nach 24 h"
+],
+"kw": [
+"C. diff.",
+"Durchfall",
+"Antibiotika",
+"Megakolon",
+"Krankenhaus"
+],
+"ref": "IDSA/SHEA 2021, ACG 2021, ESCMID 2021"
+},
+{
+"id": "094",
+"sp": "gastro",
+"t": "Spontan bakterielle Peritonitis",
+"s": "Zirrhose mit Aszites und jede Verschlechterung",
+"sev": "high",
+"k": [
+[
+"≥ 250/mm³",
+"Neutrophile im Aszites"
+],
+[
+"Albumin",
+"verhindert Nierenversagen"
+],
+[
+"Alle punktieren",
+"die mit Aszites aufgenommen werden"
+]
+],
+"ask": [
+"Sofort Parazentese: Zellzahl, Kultur, Albumin, Protein",
+"Punktat am Bett in Blutkulturflaschen",
+"Blutkulturen, Kreatinin, Na⁺, Bilirubin",
+"Blutbild, Gerinnung"
+],
+"pearl": "Jeder Dritte hat weder Fieber noch Schmerz. Verwirrtheit oder ein höheres Kreatinin kann das einzige Zeichen sein.",
+"steps": [
+{
+"h": "Punktion vor dem Antibiotikum, in derselben Stunde",
+"d": [],
+"n": "Hohe INR oder niedrige Thrombozyten sind kein Hindernis; kein Plasma nötig."
+},
+{
+"h": "Ambulant erworben",
+"d": [
+"Ceftriaxon · 2 g i.v. alle 24 h",
+"oder Cefotaxim · 2 g i.v. alle 8 h"
+],
+"n": "5-7 Tage."
+},
+{
+"h": "Nosokomial, kürzlich Antibiotika oder Schock",
+"d": [
+"Piperacillin/Tazobactam · 4,5 g i.v. alle 6 h",
+"oder Meropenem · 1 g i.v. alle 8 h"
+],
+"n": "Zusätzlich Vancomycin 25-30 mg/kg i.v. bei MRSA-Risiko."
+},
+{
+"h": "Albumin",
+"d": [
+"Albumin 20 % · 1,5 g/kg i.v. innerhalb von 6 h",
+"Tag 3: 1 g/kg i.v."
+],
+"n": "70 kg: 105 g = 525 ml, dann 70 g. Langsam; auf Lungenödem achten."
+},
+{
+"h": "Absetzen",
+"d": [],
+"n": "Diuretika, NSAR, ACE-Hemmer; Betablocker pausieren, wenn systolisch < 90 mmHg."
+},
+{
+"h": "Danach: Prophylaxe",
+"d": [
+"Ciprofloxacin · 500 mg p.o. täglich"
+],
+"n": "Langfristig, durch die Hepatologie."
+}
+],
+"warn": [
+"Nicht punktieren, weil die INR 2,5 ist",
+"Aminoglykosid: Nierenversagen",
+"Mehrere Bakterien, Glukose < 50 mg/dL oder Protein > 1 g/dL: Perforation, CT"
+],
+"call": [
+"Schock, steigendes Kreatinin, Enzephalopathie ≥ Grad 3 → Intensivstation",
+"V. a. sekundäre Peritonitis → Chirurgie und CT",
+"Erste Episode → Transplantationsevaluation"
+],
+"out": [
+"Punktion nach 48 h wiederholen: Neutrophile ≥ 25 % gefallen",
+"Kreatinin täglich",
+"Albumin für Tag 3 angeordnet",
+"Lactulose bei Enzephalopathie"
+],
+"kw": [
+"Aszites",
+"Zirrhose",
+"Peritonitis",
+"Verwirrtheit",
+"Fieber"
+],
+"ref": "AASLD 2021, EASL 2018"
+},
+{
+"id": "095",
+"sp": "gastro",
+"t": "Hepatische Enzephalopathie",
+"s": "Zirrhose mit Verwirrtheit, Asterixis oder Koma",
+"sev": "high",
+"k": [
+[
+"Auslöser finden",
+"9 von 10 haben einen"
+],
+[
+"2-3 Stühle/Tag",
+"Lactulose-Ziel"
+],
+[
+"Grad 3-4",
+"Atemweg schützen"
+]
+],
+"ask": [
+"Sofort BZ",
+"Na⁺, K⁺, Kreatinin, Blutbild, Gerinnung",
+"Parazentese bei Aszites",
+"Rektale Untersuchung: Blut, Obstipation",
+"CCT bei erster Episode, Sturz, fokalem Zeichen oder fehlender Besserung"
+],
+"pearl": "Ammoniak stellt die Diagnose nicht; bei einem normalen Wert suchst du eine andere Ursache.",
+"steps": [
+{
+"h": "Atemweg",
+"d": [],
+"n": "Grad 3-4 oder Erbrechen: Oberkörper hoch, Intubation erwägen."
+},
+{
+"h": "Auslöser behandeln",
+"d": [],
+"n": "Blutung, Infektion, Obstipation, Sedativa, Diuretika, niedriges K⁺ oder Na⁺."
+},
+{
+"h": "Lactulose",
+"d": [
+"Lactulose · 30 ml (20 g) p.o. alle 1-2 h bis zum Stuhlgang",
+"Dann 15-30 ml alle 8-12 h"
+],
+"n": "Ziel 2-3 weiche Stühle pro Tag."
+},
+{
+"h": "Kann nicht schlucken",
+"d": [
+"Lactulose-Einlauf · 300 ml in 700 ml Wasser, 30-60 min halten"
+],
+"n": "Alle 4-6 h wiederholen. Oder über Magensonde."
+},
+{
+"h": "Zweite Episode oder langsames Ansprechen",
+"d": [
+"Zusätzlich Rifaximin · 550 mg p.o. alle 12 h"
+],
+"n": "Oder 400 mg alle 8 h, je nach lokalem Präparat."
+},
+{
+"h": "Ausgleichen",
+"d": [
+"Kaliumchlorid · 40 mEq p.o.",
+"Thiamin · 200 mg i.v."
+],
+"n": "K⁺ bei < 3,5. Thiamin bei Alkohol oder Mangelernährung."
+}
+],
+"warn": [
+"Benzodiazepin gegen Agitation: Koma; bei Gefährdung Haloperidol 0,5-1 mg mit QT-Kontrolle",
+"Zu viel Lactulose: Dehydratation, Hypernatriämie, Verschlechterung",
+"Eiweißrestriktion: schädlich",
+"Leber annehmen: Subduralhämatom, Hypoglykämie, Wernicke, Alkoholentzug"
+],
+"call": [
+"Grad 3-4 → Intensivstation",
+"Keine Besserung in 24-48 h → CCT und neu denken",
+"Rezidivierend → Hepatologie, Transplantation"
+],
+"out": [
+"Stühle gezählt",
+"Orientierung und Asterixis in jeder Schicht",
+"Na⁺ und K⁺ täglich",
+"Angehörige kennen das Lactulose-Ziel; kein Autofahren"
+],
+"kw": [
+"Zirrhose",
+"Verwirrtheit",
+"Asterixis",
+"Ammoniak",
+"Flapping Tremor"
+],
+"ref": "AASLD/EASL 2014, EASL 2022"
+},
+{
+"id": "096",
+"sp": "gastro",
+"t": "Akutes Leberversagen",
+"s": "Ikterus, INR ≥ 1,5 und Enzephalopathie ohne vorbestehende Zirrhose",
+"sev": "max",
+"k": [
+[
+"INR ≥ 1,5",
+"plus jede Verwirrtheit"
+],
+[
+"NAC früh",
+"auch bei unklarer Ursache"
+],
+[
+"Transplantation",
+"heute anrufen"
+]
+],
+"ask": [
+"INR, Glukose, BGA mit Laktat, Ammoniak",
+"Leberenzyme, Bilirubin, Kreatinin, Phosphat",
+"Paracetamolspiegel, Toxikologie, Schwangerschaftstest",
+"Hepatitis A, B, E, HSV; Autoantikörper, Coeruloplasmin",
+"Dopplersonographie der Leber"
+],
+"pearl": "Die INR ist dein Prognosemarker: kein Plasma, außer bei Blutung.",
+"steps": [
+{
+"h": "Acetylcystein",
+"d": [
+"150 mg/kg i.v. über 1 h",
+"Dann 50 mg/kg über 4 h",
+"Dann 100 mg/kg über 16 h"
+],
+"n": "In 200, 500 und 1000 ml Glukose 5 %. Gewichtsgrenze 110 kg. Letzte Rate fortsetzen, bis INR < 2."
+},
+{
+"h": "BZ",
+"d": [
+"Glukose 10 % · 100 ml/h i.v."
+],
+"n": "Ziel 140-180 mg/dL (7,8-10 mmol/L). Stündlich prüfen."
+},
+{
+"h": "Enzephalopathie Grad 3-4: intubieren",
+"d": [
+"NaCl 3 % · um Na⁺ bei 145-150 mEq/L zu halten"
+],
+"n": "Oberkörper 30°, minimale Stimulation."
+},
+{
+"h": "Weite Pupille, Strecksynergismen",
+"d": [
+"Mannitol 20 % · 0,5-1 g/kg i.v. über 15-20 min"
+],
+"n": "Wenn Osmolalität < 320 mOsm/kg und Diurese vorhanden."
+},
+{
+"h": "Hypotonie",
+"d": [
+"Balancierte Vollelektrolytlösung · 500 ml i.v.",
+"Noradrenalin · 0,05-0,1 mcg/kg/min i.v."
+],
+"n": "Dann Hydrocortison 50 mg alle 6 h, wenn therapierefraktär."
+},
+{
+"h": "Ammoniak > 150 µmol/L oder Anurie",
+"d": [],
+"n": "Früh kontinuierliche Nierenersatztherapie."
+}
+],
+"warn": [
+"Prophylaktisches Plasma: verschleiert die Prognose",
+"Sedativa bei früher Agitation",
+"Hypoglykämie übersehen: sie kehrt wieder"
+],
+"call": [
+"Alle → heute Intensivstation und Transplantationszentrum",
+"Paracetamol: pH < 7,3 nach Volumen, oder INR > 6,5 + Kreatinin > 3,4 mg/dL (300 µmol/L) + Grad 3-4 → Hochdringlichkeitslistung"
+],
+"out": [
+"BZ und neurologische Untersuchung stündlich",
+"INR, Laktat alle 6 h",
+"Phosphat, K⁺ ersetzt",
+"Verlegung vor Grad 3"
+],
+"kw": [
+"Leberversagen",
+"Ikterus",
+"Paracetamol",
+"Pilze",
+"Koagulopathie",
+"Koma"
+],
+"ref": "ACG 2023, EASL 2017"
+},
+{
+"id": "097",
+"sp": "gastro",
+"t": "Schwere alkoholische Hepatitis",
+"s": "Neuer Ikterus bei starkem Alkoholkonsum, Diskriminanzfunktion ≥ 32",
+"sev": "high",
+"k": [
+[
+"≥ 32",
+"Diskriminanzfunktion: schwer"
+],
+[
+"MELD > 20",
+"Prednisolon erwägen"
+],
+[
+"Tag 7",
+"Lille-Score: stoppen oder weiter"
+]
+],
+"ask": [
+"Bilirubin, AST, ALT (AST/ALT > 1,5, beide < 400)",
+"INR/Prothrombinzeit, Kreatinin, Blutbild",
+"Blut- und Urinkulturen, Röntgen-Thorax, Aszitespunktion",
+"Sono; Hepatitis B, C, HIV",
+"Letzter Alkohol und Entzugszeichen"
+],
+"pearl": "Fieber und hohe Leukozyten können die Hepatitis selbst sein: Kulturen vor dem Steroid.",
+"steps": [
+{
+"h": "Diskriminanzfunktion",
+"d": [],
+"n": "4,6 × (Prothrombinzeit − Kontrolle, in s) + Bilirubin in mg/dL."
+},
+{
+"h": "Vitamine vor Glukose",
+"d": [
+"Thiamin · 200-500 mg i.v. täglich",
+"Folsäure · 1 mg p.o. täglich"
+],
+"n": "Wernicke-Zeichen: 500 mg i.v. alle 8 h."
+},
+{
+"h": "Entzug",
+"d": [
+"Lorazepam · 1-2 mg p.o. oder i.v., nach CIWA-Ar-Score"
+],
+"n": "Gegenüber Diazepam bevorzugt."
+},
+{
+"h": "Schwer und keine Kontraindikation",
+"d": [
+"Prednisolon · 40 mg p.o. täglich, 28 Tage",
+"oder Methylprednisolon · 32 mg i.v. täglich"
+],
+"n": "Am Tag 7 absetzen, wenn Lille > 0,45. Mit der Hepatologie."
+},
+{
+"h": "Kann zu Prednisolon ergänzt werden",
+"d": [
+"Acetylcystein · i.v. für 5 Tage"
+],
+"n": "Nach Hausstandard."
+},
+{
+"h": "Ernähren",
+"d": [],
+"n": "30-35 kcal/kg/Tag und Eiweiß 1,2-1,5 g/kg/Tag; Sonde bei geringer Aufnahme."
+}
+],
+"warn": [
+"Steroid bei unkontrollierter Infektion, aktiver GI-Blutung, Kreatinin > 2,5 mg/dL oder unbehandelter Hepatitis B",
+"ALT > 400: andere Ursache suchen",
+"NSAR, Aminoglykoside, zu viel Diuretika: Nierenversagen"
+],
+"call": [
+"Enzephalopathie, Nierenversagen oder MELD > 30 → Intensivstation oder Leberzentrum",
+"Kein Ansprechen am Tag 7 → frühe Transplantation oder Palliativteam"
+],
+"out": [
+"Kreatinin und Na⁺ täglich",
+"Lille-Datum in der Kurve",
+"Alkoholtherapie vor der Entlassung begonnen"
+],
+"kw": [
+"Alkohol",
+"Ikterus",
+"Hepatitis",
+"Maddrey-Score",
+"Leber"
+],
+"ref": "ACG 2024, AASLD 2019, EASL 2018"
+},
+{
+"id": "098",
+"sp": "gastro",
+"t": "Anhaltendes Erbrechen",
+"s": "Erbrechen, das nicht aufhört: behandeln und Ursache finden",
+"sev": "mod",
+"k": [
+[
+"Zuerst QT",
+"vor dem zweiten Medikament"
+],
+[
+"Keine Diagnose",
+"Ursache finden"
+],
+[
+"K⁺, Mg²⁺ niedrig",
+"beides ersetzen"
+]
+],
+"ask": [
+"EKG: QT und Ischämie",
+"BZ, Ketone, K⁺, Na⁺, Kreatinin, BGA",
+"Schwangerschaftstest",
+"Lipase, Leberenzyme, Kalzium",
+"Abdomen, Bruchpforten, Kopfschmerz, Medikamente, Cannabis"
+],
+"pearl": "Bevor du Gastroenteritis schreibst: Infarkt, Ketoazidose, Ileus, Schwangerschaft, erhöhten Hirndruck und Vergiftung ausschließen.",
+"steps": [
+{
+"h": "Rehydrieren",
+"d": [
+"Balancierte Vollelektrolytlösung oder NaCl 0,9 % · 1 L i.v. über 1 h"
+],
+"n": "Langsamer bei Herz- oder Niereninsuffizienz."
+},
+{
+"h": "Erste Wahl",
+"d": [
+"Ondansetron · 4 mg i.v. über 2-5 min"
+],
+"n": "Nach 15-30 min einmal wiederholbar. p.o./Schmelztablette 4-8 mg."
+},
+{
+"h": "Zweitlinie, andere Klasse",
+"d": [
+"Metoclopramid · 10 mg i.v. über 15 min"
+],
+"n": "Maximal 30 mg/Tag. Nicht bei Ileus oder Parkinson."
+},
+{
+"h": "Therapierefraktär",
+"d": [
+"Droperidol · 1,25 mg i.v.",
+"oder Haloperidol · 1-2,5 mg i.v. oder i.m."
+],
+"n": "QTc < 500 ms und K⁺ ausgeglichen."
+},
+{
+"h": "Cannabis, Linderung durch heiße Duschen",
+"d": [
+"Haloperidol · 2,5-5 mg i.v. oder i.m.",
+"Capsaicin-Creme 0,025-0,1 % auf das Abdomen"
+],
+"n": "Eine Dosis."
+},
+{
+"h": "Wochenlanges Erbrechen, Alkohol",
+"d": [
+"Thiamin · 200-500 mg i.v."
+],
+"n": "Vor Glukose."
+}
+],
+"warn": [
+"Metoclopramid schnell: Akathisie; Dystonie: Diphenhydramin 25-50 mg i.v.",
+"QT-Medikamente bei niedrigem K⁺ kombinieren: Torsade",
+"Hirnblutung, Glaukom, Digoxin übersehen",
+"Thoraxschmerz nach Erbrechen: Ösophagusruptur"
+],
+"call": [
+"Galliges oder fäkulentes Erbrechen mit Distension → Chirurgie, Sonde, CT",
+"QTc > 500 ms, K⁺ < 2,5 oder keine orale Aufnahme → aufnehmen"
+],
+"out": [
+"Seit 1 h getrunken ohne Erbrechen",
+"EKG und K⁺ gesehen",
+"Ursache dokumentiert",
+"Wiederkommen bei Blut, Kopfschmerz, Bauchschmerz"
+],
+"kw": [
+"Übelkeit",
+"Erbrechen",
+"Cannabis",
+"Hyperemesis",
+"Antiemetikum"
+],
+"ref": "AGA 2024 (cannabinoid hyperemesis), standard ED practice"
+},
+{
+"id": "099",
+"sp": "gastro",
+"t": "Bolusobstruktion und Ösophagusfremdkörper",
+"s": "Kann nach Fleisch, Knochen, Batterie oder Gegenstand nicht schlucken",
+"sev": "high",
+"k": [
+[
+"≤ 2 h",
+"kann Speichel nicht schlucken"
+],
+[
+"≤ 2 h",
+"Batterie oder scharfer Gegenstand im Ösophagus"
+],
+[
+"≤ 24 h",
+"alle anderen im Ösophagus"
+]
+],
+"ask": [
+"Was, wann, und kann der Speichel geschluckt werden?",
+"Krepitation am Hals, Fieber, Thoraxschmerz",
+"Röntgen Hals, Thorax, Abdomen in zwei Ebenen",
+"CT bei Knochen, scharfem Gegenstand oder V. a. Perforation",
+"Frühere Episoden, Asthma, Allergie"
+],
+"pearl": "Speichelfluss = komplette Obstruktion = Endoskopie innerhalb von 2 Stunden, spätestens 6.",
+"steps": [
+{
+"h": "Aufsetzen, nüchtern, Absaugung griffbereit",
+"d": []
+},
+{
+"h": "Endoskopie anrufen",
+"d": [],
+"n": "Keine Zeit mit Medikamenten verlieren."
+},
+{
+"h": "Während der Wartezeit, nur wenn ohne Verzögerung",
+"d": [
+"Glukagon · 1 mg i.v. über 1-2 min"
+],
+"n": "Geringer Erfolg; löst Erbrechen aus. Nicht bei scharfen Gegenständen."
+},
+{
+"h": "Übelkeit",
+"d": [
+"Ondansetron · 4 mg i.v. über 2-5 min"
+]
+},
+{
+"h": "Schmerz",
+"d": [
+"Paracetamol · 1 g i.v. über 15 min"
+]
+},
+{
+"h": "Fieber, Krepitation oder Luft im Mediastinum",
+"d": [
+"Piperacillin/Tazobactam · 4,5 g i.v."
+],
+"n": "Nüchtern, CT, Chirurgie."
+}
+],
+"warn": [
+"Bariumbreischluck: Aspiration, und nimmt der Endoskopie die Sicht",
+"Fleischzartmacher (Papain) oder blindes Vorschieben: Perforation",
+"Normales Röntgen schließt Gräte, Plastik, Holz oder Aluminium nicht aus",
+"Doppelring im Röntgen ist eine Batterie, keine Münze: verätzt in 2 h"
+],
+"call": [
+"Komplette Obstruktion, Batterie, scharfer Gegenstand → sofort Endoskopie",
+"Zwei oder mehr Magnete → Endoskopie auch ohne Symptome",
+"Atemgeräusche oder Speichelfluss mit Atemnot → Anästhesie"
+],
+"out": [
+"Schluckt Wasser vor der Entlassung",
+"Kein Fieber, kein Schmerz, keine Krepitation",
+"Gastroenterologie mit Biopsien: eosinophile Ösophagitis",
+"Essen klein schneiden, Zahnprothese geprüft"
+],
+"kw": [
+"Essen steckt fest",
+"Fleisch",
+"Fischgräte",
+"Batterie",
+"Speichelfluss",
+"Dysphagie"
+],
+"ref": "ESGE 2016, ASGE 2011"
+},
+{
+"id": "100",
+"sp": "gastro",
+"t": "Schwerer Schub einer Colitis ulcerosa",
+"s": "≥ 6 blutige Stühle pro Tag plus systemische Zeichen",
+"sev": "high",
+"k": [
+[
+"≥ 6 Stühle",
+"blutig, pro Tag"
+],
+[
+"HF > 90/min",
+"oder > 37,8 °C, oder Hb < 10,5"
+],
+[
+"≥ 6 cm",
+"Kolon: Megakolon"
+]
+],
+"ask": [
+"Blutbild, CRP, Albumin, K⁺, Mg²⁺, Kreatinin",
+"Stuhl: C. difficile und Kultur",
+"Röntgen-Abdomen, oder CT bei Druckschmerz",
+"Flexible Sigmoidoskopie innerhalb von 24-48 h, CMV-Biopsien",
+"Heute Screening auf Hepatitis B und Tuberkulose"
+],
+"pearl": "Thromboseprophylaxe ist Pflicht, auch bei Blutung.",
+"steps": [
+{
+"h": "Steroid i.v.",
+"d": [
+"Methylprednisolon · 60 mg i.v. täglich",
+"oder Hydrocortison · 100 mg i.v. alle 6-8 h"
+],
+"n": "Nicht auf Stuhlbefunde warten. Höhere Dosen bringen nichts."
+},
+{
+"h": "Thrombose vorbeugen",
+"d": [
+"Enoxaparin · 40 mg s.c. täglich"
+],
+"n": "KrCl < 30: 20-30 mg."
+},
+{
+"h": "Volumen und Kalium",
+"d": [
+"Balancierte Vollelektrolytlösung · 500-1000 ml i.v.",
+"Kaliumchlorid · 20-40 mEq p.o., oder i.v. ≤ 10 mEq/h"
+],
+"n": "Niedriges K⁺ und Mg²⁺ begünstigen ein Megakolon."
+},
+{
+"h": "C. difficile positiv",
+"d": [
+"Vancomycin · 125 mg p.o. alle 6 h, 10 Tage"
+],
+"n": "Steroid fortsetzen, mit der Gastroenterologie."
+},
+{
+"h": "Tag 3 ohne Ansprechen: Rescue-Therapie",
+"d": [
+"Infliximab · 5 mg/kg i.v. über 2 h",
+"oder Ciclosporin · 2 mg/kg/Tag i.v."
+],
+"n": "Facharztentscheidung, Chirurgie informiert."
+},
+{
+"h": "Transfundieren",
+"d": [
+"EK bei Hb < 7 g/dL"
+]
+}
+],
+"warn": [
+"Opioide, Loperamid, Anticholinergika: Megakolon",
+"NSAR verschlimmern den Schub",
+"Komplette Koloskopie: Perforation",
+"Steroide maskieren die Peritonitis: erneut untersuchen, Röntgen wiederholen"
+],
+"call": [
+"Megakolon, Perforation, massive Blutung oder Schock → Chirurgie und Intensivstation",
+"Alle → aufnehmen, Gastroenterologie; Chirurgie sieht den Patienten am Tag 1"
+],
+"out": [
+"Stuhlprotokoll",
+"CRP, K⁺ und Hb täglich",
+"Datum der Entscheidung an Tag 3 notiert"
+],
+"kw": [
+"Kolitis",
+"blutiger Durchfall",
+"Megakolon",
+"CED",
+"Schub"
+],
+"ref": "ACG 2025, ECCO 2022, BSG 2019"
+}
+]

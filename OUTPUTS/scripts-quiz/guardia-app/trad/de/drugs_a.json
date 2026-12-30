@@ -1,0 +1,1195 @@
+[
+{
+"id": "d001",
+"n": "Adrenalin",
+"alt": "Epinephrin",
+"c": "resus",
+"amp": "Ampulle 1 mg/1 ml (1 mg/ml)",
+"use": "Kreislaufstillstand, Anaphylaxie, Schock",
+"dose": [
+"Kreislaufstillstand: 1 mg i.v. alle 3-5 min",
+"Anaphylaxie: 0,5 mg i.m. in die Mitte des seitlichen Oberschenkels, alle 5 min wiederholen",
+"Schock oder refraktäre Anaphylaxie: 0,05-1 mcg/kg/min als i.v. Infusion"
+],
+"dil": "Infusion: 4 mg in Glukose 5 %, Endvolumen 250 ml (16 mcg/ml)",
+"rate": "0,05-1 mcg/kg/min",
+"max": "Nach Wirkung titrieren",
+"warn": "Bei Anaphylaxie mit Puls ist die erste Dosis i.m. Ein i.v. Bolus von 1 mg kann einen Patienten mit Puls töten."
+},
+{
+"id": "d002",
+"n": "Noradrenalin",
+"alt": "Norepinephrin",
+"c": "resus",
+"amp": "Ampulle 4 mg/4 ml (1 mg/ml)",
+"use": "Septischer Schock, vasodilatatorischer und kardiogener Schock",
+"dose": [
+"Start 0,05-0,1 mcg/kg/min i.v.",
+"Alle 2-5 min titrieren bis MAP ≥ 65 mmHg"
+],
+"dil": "Infusion: 8 mg in Glukose 5 %, Endvolumen 250 ml (32 mcg/ml)",
+"rate": "0,05-1 mcg/kg/min",
+"max": "Nach Wirkung titrieren",
+"warn": "Etikett prüfen, ob Base oder Tartrat: 2 mg Tartrat = 1 mg Base. Peripherer Start über gute Vene akzeptabel, auf Paravasat achten."
+},
+{
+"id": "d003",
+"n": "Vasopressin",
+"alt": "Argipressin",
+"c": "resus",
+"amp": "Ampulle 20 I.E./1 ml",
+"use": "Septischer Schock, mit Noradrenalin nicht beherrscht",
+"dose": [
+"0,03 I.E./min i.v. dazugeben, wenn Noradrenalin 0,25-0,5 mcg/kg/min erreicht"
+],
+"dil": "Infusion: 20 I.E. in NaCl 0,9 %, Endvolumen 100 ml (0,2 I.E./ml)",
+"rate": "0,01-0,04 I.E./min, feste Dosis",
+"max": "0,04 I.E./min",
+"warn": "Nicht pro kg. Höhere Dosen verursachen koronare, digitale und mesenteriale Ischämien."
+},
+{
+"id": "d004",
+"n": "Dopamin",
+"alt": "",
+"c": "resus",
+"amp": "Ampulle 200 mg/5 ml (40 mg/ml)",
+"use": "Bradykardie mit Hypotonie; Vasopressor der zweiten Wahl",
+"dose": [
+"Bradykardie oder Schock: 5-20 mcg/kg/min i.v., titrieren"
+],
+"dil": "Infusion: 400 mg in Glukose 5 %, Endvolumen 250 ml (1,6 mg/ml)",
+"rate": "5-20 mcg/kg/min",
+"max": "20 mcg/kg/min",
+"warn": "Mehr Arrhythmien als Noradrenalin. Keine Nephroprotektion in niedriger Dosis."
+},
+{
+"id": "d005",
+"n": "Dobutamin",
+"alt": "",
+"c": "resus",
+"amp": "Durchstechflasche 250 mg/20 ml (12,5 mg/ml)",
+"use": "Kardiogener Schock, Low Output",
+"dose": [
+"Start 2-5 mcg/kg/min i.v., alle 10 min titrieren"
+],
+"dil": "Infusion: 250 mg in Glukose 5 %, Endvolumen 250 ml (1 mg/ml)",
+"rate": "2-20 mcg/kg/min",
+"max": "20 mcg/kg/min",
+"warn": "Vasodilatierend: bei RR syst. < 90 mmHg zuerst Noradrenalin starten. Tachykardie und Arrhythmien."
+},
+{
+"id": "d006",
+"n": "Milrinon",
+"alt": "",
+"c": "resus",
+"amp": "Ampulle 10 mg/10 ml (1 mg/ml)",
+"use": "Low Output, vor allem unter Betablockern",
+"dose": [
+"0,375-0,75 mcg/kg/min i.v., meist ohne Aufsättigung",
+"Schwere Niereninsuffizienz: Start 0,2 mcg/kg/min"
+],
+"dil": "Infusion: 20 mg (20 ml) + 80 ml Glukose 5 %, Endvolumen 100 ml (0,2 mg/ml)",
+"rate": "0,375-0,75 mcg/kg/min",
+"max": "0,75 mcg/kg/min",
+"warn": "Hypotonie und Arrhythmien. Kumuliert bei Niereninsuffizienz, Wirkung hält stundenlang an."
+},
+{
+"id": "d007",
+"n": "Levosimendan",
+"alt": "",
+"c": "resus",
+"amp": "Durchstechflasche 12,5 mg/5 ml (2,5 mg/ml)",
+"use": "Akut dekompensierte Herzinsuffizienz mit Low Output",
+"dose": [
+"0,1 mcg/kg/min i.v. über 24 h",
+"Bei Hypotonie: 0,05 mcg/kg/min"
+],
+"dil": "Infusion: 12,5 mg in Glukose 5 %, Endvolumen 250 ml (50 mcg/ml)",
+"rate": "0,05-0,2 mcg/kg/min",
+"max": "0,2 mcg/kg/min über 24 h",
+"warn": "Nicht bei schwerer Hypotonie oder KrCl < 30 ml/min. In der Notaufnahme ohne Aufsättigung. Wirkung hält tagelang an."
+},
+{
+"id": "d008",
+"n": "Isoprenalin",
+"alt": "Isoproterenol",
+"c": "resus",
+"amp": "Ampulle 0,2 mg/1 ml",
+"use": "Atropinrefraktäre Bradykardie oder AV-Block; pausenabhängige Torsade",
+"dose": [
+"2-10 mcg/min i.v., nach Herzfrequenz titrieren"
+],
+"dil": "Infusion: 1 mg in Glukose 5 %, Endvolumen 250 ml (4 mcg/ml)",
+"rate": "2-10 mcg/min",
+"max": "10 mcg/min (durch Spezialisten bis 20 mcg/min)",
+"warn": "Steigert den myokardialen Sauerstoffverbrauch: nicht bei akuter Ischämie. Kontraindiziert bei angeborenem Long-QT."
+},
+{
+"id": "d009",
+"n": "Phenylephrin",
+"alt": "",
+"c": "resus",
+"amp": "Ampulle 10 mg/1 ml",
+"use": "Hypotonie durch Narkose oder Vasodilatation, Überbrückung bis Noradrenalin",
+"dose": [
+"Bolus: 50-200 mcg i.v. alle 2-5 min",
+"Infusion: 10-200 mcg/min i.v."
+],
+"dil": "10 mg in NaCl 0,9 %, Endvolumen 100 ml (100 mcg/ml), für Bolus oder Infusion",
+"rate": "Bolus über 20-30 s. Infusion 10-200 mcg/min",
+"max": "200 mcg/min",
+"warn": "Die Ampulle enthält das 100-Fache der Bolusdosis: niemals unverdünnt geben. Reflexbradykardie."
+},
+{
+"id": "d010",
+"n": "Atropin",
+"alt": "",
+"c": "resus",
+"amp": "Ampulle 1 mg/1 ml (auch 0,5 mg/1 ml)",
+"use": "Symptomatische Bradykardie, Organophosphatvergiftung",
+"dose": [
+"Bradykardie: 1 mg i.v. alle 3-5 min",
+"Organophosphate: 1-3 mg i.v., Dosis alle 5 min verdoppeln, bis die Lunge frei ist"
+],
+"dil": "Unverdünnt",
+"rate": "Schneller i.v. Bolus",
+"max": "3 mg bei Bradykardie; kein Maximum bei Organophosphaten",
+"warn": "Wirkungslos bei infranodalem Block und nach Herztransplantation: gleich Schrittmacher. Dosen < 0,5 mg können das Herz weiter verlangsamen."
+},
+{
+"id": "d011",
+"n": "Natriumbikarbonat",
+"alt": "",
+"c": "resus",
+"amp": "Flasche 8,4 % 50 ml (50 mEq, 1 mEq/ml)",
+"use": "Trizyklika-Intoxikation mit breitem QRS, Hyperkaliämie mit Azidose, schwere metabolische Azidose",
+"dose": [
+"Trizyklika-Intoxikation: 1-2 mEq/kg i.v. als Bolus, wiederholen bis QRS < 100 ms oder pH 7,50-7,55",
+"pH ≤ 7,20 mit akuter Nierenschädigung: 60-125 mEq i.v. über 30 min, nach BGA wiederholen"
+],
+"dil": "Bolus: unverdünnt. Bei Azidose: 1:1 mit Aqua ad injectabilia verdünnen (4,2 %). Infusion: 150 mEq (150 ml) + 850 ml Glukose 5 %, Endvolumen 1 Liter (150 mEq/L)",
+"rate": "Bolus über 1-5 min. Infusion 150-250 ml/h",
+"max": "Stopp bei pH 7,55",
+"warn": "Hypokaliämie, Hypokalzämie, Natriumbelastung. Nie über denselben Zugang wie Kalzium oder Katecholamine. Ausreichende Ventilation nötig."
+},
+{
+"id": "d012",
+"n": "Amiodaron",
+"alt": "",
+"c": "cardio",
+"amp": "Ampulle 150 mg/3 ml (50 mg/ml)",
+"use": "Kammerflimmern oder pulslose VT, stabile VT, Vorhofflimmern bei Herzinsuffizienz",
+"dose": [
+"Kreislaufstillstand: 300 mg i.v. als Bolus nach dem 3. Schock, dann 150 mg nach dem 5.",
+"Stabile Arrhythmie: 150 mg i.v. über 10 min, Wiederholung möglich, dann 1 mg/min über 6 h, dann 0,5 mg/min über 18 h"
+],
+"dil": "Aufsättigung: 150 mg in 100 ml Glukose 5 %. Infusion: 900 mg in Glukose 5 %, Endvolumen 500 ml (1,8 mg/ml)",
+"rate": "Aufsättigung über 10 min oder länger. Dann 1 mg/min, dann 0,5 mg/min",
+"max": "2,2 g in 24 h",
+"warn": "Nur in Glukose 5 %. Kontraindiziert bei Präexzitations-Vorhofflimmern und Torsade. Hypotonie bei schneller Gabe. Phlebitis: bei längerer Gabe ZVK."
+},
+{
+"id": "d013",
+"n": "Adenosin",
+"alt": "",
+"c": "cardio",
+"amp": "Durchstechflasche 6 mg/2 ml (3 mg/ml)",
+"use": "Regelmäßige supraventrikuläre Schmalkomplextachykardie",
+"dose": [
+"6 mg i.v. als schneller Bolus",
+"Ohne Ansprechen nach 1-2 min: 12 mg, einmalige Wiederholung mit 12 mg möglich"
+],
+"dil": "Unverdünnt, sofort mit 20 ml NaCl 0,9 % nachspülen",
+"rate": "Bolus in 1-2 s über große proximale Vene",
+"max": "12 mg pro Dosis (18 mg in manchen Leitlinien)",
+"warn": "Kontraindiziert bei schwerem Asthma und unregelmäßiger Breitkomplextachykardie. Start mit 3 mg unter Dipyridamol oder Carbamazepin, nach Herztransplantation oder über ZVK."
+},
+{
+"id": "d014",
+"n": "Lidocain",
+"alt": "Xylocain",
+"c": "cardio",
+"amp": "Ampulle 2 % (20 mg/ml), konservierungsmittelfrei",
+"use": "Kammerflimmern oder pulslose VT, stabile ventrikuläre Tachykardie, Lokalanästhesie",
+"dose": [
+"Kreislaufstillstand: 1-1,5 mg/kg i.v., dann 0,5-0,75 mg/kg alle 5-10 min",
+"Stabile VT: 1-1,5 mg/kg i.v. über 2-3 min, dann 1-4 mg/min",
+"Lokal: bis 4,5 mg/kg ohne Zusatz, 7 mg/kg mit Adrenalin"
+],
+"dil": "Bolus: unverdünnt. Infusion: 1 g in Glukose 5 %, Endvolumen 250 ml (4 mg/ml)",
+"rate": "1-4 mg/min",
+"max": "3 mg/kg i.v. als Summe der Boli; lokal 300 mg ohne Zusatz, 500 mg mit Adrenalin",
+"warn": "Adrenalinhaltige Präparate niemals i.v. Periorales Kribbeln, Schläfrigkeit oder Krampfanfall → Stopp: Toxizität."
+},
+{
+"id": "d015",
+"n": "Procainamid",
+"alt": "",
+"c": "cardio",
+"amp": "Durchstechflasche 1 g/10 ml (100 mg/ml)",
+"use": "Stabile monomorphe VT, Präexzitations-Vorhofflimmern",
+"dose": [
+"10-17 mg/kg i.v. mit 20-50 mg/min",
+"Dann 1-4 mg/min"
+],
+"dil": "1 g in NaCl 0,9 %, Endvolumen 100 ml (10 mg/ml)",
+"rate": "20-50 mg/min (2-5 ml/min)",
+"max": "17 mg/kg",
+"warn": "Stopp bei QRS-Verbreiterung > 50 %, Hypotonie oder Ende der Arrhythmie. Nicht bei Long-QT und Herzinsuffizienz."
+},
+{
+"id": "d016",
+"n": "Digoxin",
+"alt": "",
+"c": "cardio",
+"amp": "Ampulle 0,5 mg/2 ml (0,25 mg/ml)",
+"use": "Tachykardes Vorhofflimmern mit Herzinsuffizienz oder niedrigem Blutdruck",
+"dose": [
+"0,5 mg i.v., dann 0,25 mg i.v. alle 6 h",
+"Ältere oder Niereninsuffizienz: Dosis halbieren"
+],
+"dil": "0,5 mg in 50 ml NaCl 0,9 %",
+"rate": "Über 15-30 min",
+"max": "1,5 mg in 24 h",
+"warn": "Zuerst K⁺ und Mg²⁺ ausgleichen. Wirkeintritt erst nach Stunden. Kontraindiziert bei Präexzitations-Vorhofflimmern."
+},
+{
+"id": "d017",
+"n": "Metoprolol",
+"alt": "",
+"c": "cardio",
+"amp": "Ampulle 5 mg/5 ml (1 mg/ml)",
+"use": "Vorhofflimmern oder -flattern, supraventrikuläre Tachykardie",
+"dose": [
+"2,5-5 mg i.v. über 2 min, alle 5 min wiederholen"
+],
+"dil": "Unverdünnt",
+"rate": "Je 5 mg über 2-5 min",
+"max": "15 mg i.v.",
+"warn": "Nicht bei dekompensierter Herzinsuffizienz, Asthma, AV-Block, Schock oder Präexzitations-Vorhofflimmern. Nicht mit Verapamil oder Diltiazem i.v. kombinieren."
+},
+{
+"id": "d018",
+"n": "Esmolol",
+"alt": "",
+"c": "cardio",
+"amp": "Durchstechflasche 100 mg/10 ml (10 mg/ml); Beutel 2500 mg/250 ml",
+"use": "Aortendissektion, supraventrikuläre Tachykardie, hypertensiver Notfall",
+"dose": [
+"Aufsättigung: 500 mcg/kg i.v. über 1 min",
+"Dann 50 mcg/kg/min, alle 4-5 min um 50 steigern"
+],
+"dil": "Infusion: 2500 mg in 250 ml, gebrauchsfertiger Beutel (10 mg/ml)",
+"rate": "50-300 mcg/kg/min",
+"max": "200 mcg/kg/min zur Frequenzkontrolle, 300 mcg/kg/min bei Hypertonie",
+"warn": "Bei Dissektion vor jedem Vasodilatator geben. Hypotonie klingt 10-30 min nach Stopp ab. Falls nicht verfügbar: Labetalol."
+},
+{
+"id": "d019",
+"n": "Propranolol",
+"alt": "",
+"c": "cardio",
+"amp": "Ampulle 1 mg/1 ml; Tablette 40 mg",
+"use": "Thyreotoxische Krise, thyreotoxische Tachykardie",
+"dose": [
+"Thyreotoxische Krise: 60-80 mg p.o. alle 4-6 h",
+"Wenn p.o. unmöglich: 0,5-1 mg langsam i.v., bei Bedarf alle 5 min wiederholen"
+],
+"dil": "Unverdünnt",
+"rate": "i.v. nicht schneller als 1 mg/min",
+"max": "i.v. initial 3 mg, unter EKG-Monitoring",
+"warn": "Kontraindiziert bei Asthma. Bei Herzinsuffizienz mit Low Output stattdessen Esmolol auf der Intensivstation."
+},
+{
+"id": "d020",
+"n": "Diltiazem",
+"alt": "",
+"c": "cardio",
+"amp": "Durchstechflasche 25 mg/5 ml (5 mg/ml)",
+"use": "Vorhofflimmern oder -flattern, supraventrikuläre Tachykardie",
+"dose": [
+"0,25 mg/kg i.v. über 2 min",
+"Bei Bedarf nach 15 min: 0,35 mg/kg i.v. über 2 min",
+"Dann 5-15 mg/h"
+],
+"dil": "Bolus: unverdünnt. Infusion: 125 mg (25 ml) + 100 ml Glukose 5 %, Endvolumen 125 ml (1 mg/ml)",
+"rate": "5-15 mg/h",
+"max": "15 mg/h, bis zu 24 h",
+"warn": "Kontraindiziert bei reduzierter EF, Präexzitations-VHF und Breitkomplextachykardie. Falls i.v. nicht verfügbar: Verapamil oder Metoprolol."
+},
+{
+"id": "d021",
+"n": "Verapamil",
+"alt": "",
+"c": "cardio",
+"amp": "Ampulle 5 mg/2 ml (2,5 mg/ml)",
+"use": "Supraventrikuläre Tachykardie, Vorhofflimmern ohne Herzinsuffizienz",
+"dose": [
+"2,5-5 mg i.v. über 2 min",
+"Nach 15-30 min mit 5-10 mg wiederholen"
+],
+"dil": "Unverdünnt",
+"rate": "Über 2 min; bei Älteren 3 min",
+"max": "20 mg",
+"warn": "Niemals bei Breitkomplextachykardie, reduzierter EF, Präexzitations-VHF oder nach Betablocker i.v.: Kreislaufstillstand."
+},
+{
+"id": "d022",
+"n": "Nitroglycerin",
+"alt": "Glyceroltrinitrat",
+"c": "cardio",
+"amp": "Ampulle 50 mg/10 ml (5 mg/ml); 0,4 mg sublingual",
+"use": "Akutes Lungenödem, ischämischer Thoraxschmerz, hypertensiver Notfall",
+"dose": [
+"Sublingual: 0,4 mg alle 5 min, bis zu 3 Dosen",
+"i.v.: Start 10 mcg/min, alle 5 min um 5-20 mcg/min steigern"
+],
+"dil": "Infusion: 50 mg in Glukose 5 %, Endvolumen 250 ml (200 mcg/ml)",
+"rate": "5-200 mcg/min",
+"max": "200 mcg/min",
+"warn": "Kontraindiziert bei Rechtsherzinfarkt, RR syst. < 90 mmHg, schwerer Aortenstenose, Sildenafil in den letzten 24 h oder Tadalafil in den letzten 48 h."
+},
+{
+"id": "d023",
+"n": "Nitroprussidnatrium",
+"alt": "",
+"c": "cardio",
+"amp": "Durchstechflasche 50 mg/2 ml",
+"use": "Hypertensiver Notfall, wenn nichts anderes verfügbar ist",
+"dose": [
+"Start 0,3 mcg/kg/min i.v., alle 5 min um 0,5 mcg/kg/min steigern"
+],
+"dil": "Infusion: 50 mg in Glukose 5 %, Endvolumen 250 ml (200 mcg/ml), lichtgeschützt",
+"rate": "0,3-5 mcg/kg/min",
+"max": "10 mcg/kg/min für höchstens 10 min",
+"warn": "Vor Licht schützen. Zyanidtoxizität bei hoher Dosis, Nieren- oder Leberinsuffizienz. Nicht bei erhöhtem Hirndruck, koronarer Ischämie und Schwangerschaft."
+},
+{
+"id": "d024",
+"n": "Labetalol",
+"alt": "",
+"c": "cardio",
+"amp": "Ampulle 100 mg/20 ml (5 mg/ml)",
+"use": "Hypertensiver Notfall, Schlaganfall, Präeklampsie, Aortendissektion",
+"dose": [
+"10-20 mg i.v. über 2 min, dann 20-80 mg alle 10 min",
+"Oder Infusion 2 mg/min, titrieren 0,5-8 mg/min"
+],
+"dil": "Bolus: unverdünnt. Infusion: 200 mg (40 ml) + 160 ml Glukose 5 %, Endvolumen 200 ml (1 mg/ml)",
+"rate": "0,5-8 mg/min",
+"max": "300 mg kumulativ",
+"warn": "Kontraindiziert bei Asthma, AV-Block, Bradykardie, akuter Herzinsuffizienz und Kokainintoxikation. Falls nicht verfügbar: Urapidil oder Nicardipin."
+},
+{
+"id": "d025",
+"n": "Nicardipin",
+"alt": "",
+"c": "cardio",
+"amp": "Ampulle 25 mg/10 ml (2,5 mg/ml)",
+"use": "Hypertensiver Notfall, Schlaganfall, Präeklampsie",
+"dose": [
+"Start 5 mg/h i.v., alle 5-15 min um 2,5 mg/h steigern"
+],
+"dil": "Infusion: 25 mg in Glukose 5 %, Endvolumen 250 ml (0,1 mg/ml)",
+"rate": "3-15 mg/h",
+"max": "15 mg/h",
+"warn": "Kontraindiziert bei schwerer Aortenstenose. Reflextachykardie: bei Dissektion zuerst Betablocker. Phlebitis."
+},
+{
+"id": "d026",
+"n": "Urapidil",
+"alt": "",
+"c": "cardio",
+"amp": "Ampulle 50 mg/10 ml (5 mg/ml)",
+"use": "Hypertensiver Notfall, Schlaganfall",
+"dose": [
+"12,5-25 mg i.v. über 20 s, bei Bedarf nach 5 min wiederholen",
+"Dann Erhaltung 9 mg/h (Bereich 5-40 mg/h)"
+],
+"dil": "Bolus: unverdünnt. Infusion: 100 mg (20 ml) + 30 ml NaCl 0,9 %, Endvolumen 50 ml (2 mg/ml)",
+"rate": "5-40 mg/h",
+"max": "Konzentration nicht höher als 4 mg/ml",
+"warn": "Zwischen den Boli 5 min warten: späte Hypotonie. Kontraindiziert bei Aortenisthmusstenose. Nicht überall im Handel: dann Labetalol."
+},
+{
+"id": "d027",
+"n": "Hydralazin",
+"alt": "",
+"c": "cardio",
+"amp": "Ampulle 20 mg/1 ml",
+"use": "Schwere Hypertonie in der Schwangerschaft",
+"dose": [
+"5 mg i.v. über 2 min, dann 5-10 mg alle 20 min"
+],
+"dil": "20 mg in NaCl 0,9 %, Endvolumen 20 ml (1 mg/ml)",
+"rate": "Über 2 min oder länger",
+"max": "20 mg, dann Medikament wechseln",
+"warn": "Unberechenbare, verzögerte Hypotonie. Reflextachykardie: nicht bei KHK und Aortendissektion."
+},
+{
+"id": "d028",
+"n": "Phentolamin",
+"alt": "",
+"c": "cardio",
+"amp": "Durchstechflasche 5 mg Pulver oder Ampulle 10 mg/1 ml",
+"use": "Phäochromozytom-Krise, Hypertonie durch Kokain, Vasopressor-Paravasat",
+"dose": [
+"Krise: 1-5 mg i.v., alle 5-15 min wiederholen",
+"Paravasat: 5-10 mg innerhalb von 12 h in das Areal infiltrieren"
+],
+"dil": "Krise: mit NaCl 0,9 % auf 1 mg/ml verdünnen. Paravasat: 5-10 mg in 10 ml NaCl 0,9 %",
+"rate": "i.v. Bolus über 1 min",
+"max": "15 mg pro Dosis",
+"warn": "Tachykardie und Hypotonie. Bei Phäochromozytom niemals Betablocker vor der Alphablockade."
+},
+{
+"id": "d029",
+"n": "Captopril",
+"alt": "",
+"c": "cardio",
+"amp": "Tablette 25 mg",
+"use": "Stark erhöhter Blutdruck ohne Organschaden",
+"dose": [
+"25 mg p.o., bei Bedarf nach 1-2 h wiederholen"
+],
+"dil": "Oral",
+"rate": "",
+"max": "50 mg in den ersten Stunden",
+"warn": "Kontraindiziert in der Schwangerschaft, nach Angioödem und bei beidseitiger Nierenarterienstenose. In der Notaufnahme keine Normwerte anstreben."
+},
+{
+"id": "d030",
+"n": "Amlodipin",
+"alt": "",
+"c": "cardio",
+"amp": "Tablette 5 mg; Tablette 10 mg",
+"use": "Stark erhöhter Blutdruck ohne Organschaden, Beginn oder Wiederaufnahme der Therapie",
+"dose": [
+"5 mg p.o. einmal täglich; 2,5 mg bei gebrechlichen Älteren"
+],
+"dil": "Oral",
+"rate": "",
+"max": "10 mg/Tag",
+"warn": "Wirkt erst nach Stunden: in der Notaufnahme nicht in Erwartung eines schnellen Effekts wiederholen. Knöchelödeme."
+},
+{
+"id": "d031",
+"n": "Furosemid",
+"alt": "",
+"c": "cardio",
+"amp": "Ampulle 20 mg/2 ml (10 mg/ml)",
+"use": "Akutes Lungenödem, Volumenüberladung",
+"dose": [
+"Ohne Diuretika-Vortherapie: 20-40 mg i.v.",
+"Unter oralem Schleifendiuretikum: gleiche Tagesgesamtdosis i.v. oder bis zum 2,5-Fachen",
+"Bei schlechtem Ansprechen: Dosis verdoppeln oder 5-40 mg/h"
+],
+"dil": "Bolus: unverdünnt. Infusion: 200 mg (20 ml) + 180 ml NaCl 0,9 %, Endvolumen 200 ml (1 mg/ml)",
+"rate": "Hohe Dosen i.v. nicht schneller als 4 mg/min; Infusion 5-40 mg/h",
+"max": "600 mg/Tag",
+"warn": "Hohe Dosen zu schnell → Ototoxizität. Beim hypertensiven Lungenödem zuerst Nitrate. K⁺ und Mg²⁺ kontrollieren."
+},
+{
+"id": "d032",
+"n": "Ketamin",
+"alt": "",
+"c": "airway",
+"amp": "Durchstechflasche 500 mg/10 ml (50 mg/ml)",
+"use": "Intubation bei Schock oder Asthma, prozedurale Sedierung, Analgesie, schwere Agitation",
+"dose": [
+"Intubation: 1-2 mg/kg i.v.; im Schock 0,5-1 mg/kg",
+"Prozedurale Sedierung: 1 mg/kg i.v., dann 0,25-0,5 mg/kg",
+"Analgesie: 0,1-0,3 mg/kg i.v. über 10-15 min",
+"Agitation: 4 mg/kg i.m."
+],
+"dil": "Bolus: mit NaCl 0,9 % auf 10 mg/ml verdünnen. Infusion: 500 mg in NaCl 0,9 %, Endvolumen 250 ml (2 mg/ml)",
+"rate": "Sedierungsbolus über 1 min; Analgesie über 10-15 min; Infusion 0,1-2 mg/kg/h",
+"max": "i.m. 5 mg/kg",
+"warn": "Flasche prüfen: es gibt 10, 50 und 100 mg/ml. Schneller Bolus → Apnoe. Laryngospasmus, Aufwachreaktionen, Erbrechen."
+},
+{
+"id": "d033",
+"n": "Etomidat",
+"alt": "",
+"c": "airway",
+"amp": "Ampulle 20 mg/10 ml (2 mg/ml)",
+"use": "Intubation beim instabilen Patienten",
+"dose": [
+"Intubation: 0,3 mg/kg i.v.",
+"Schock: 0,15-0,2 mg/kg i.v."
+],
+"dil": "Unverdünnt",
+"rate": "Über 30-60 s",
+"max": "",
+"warn": "Nur Einzeldosis: Nebennierensuppression. Myoklonien. Keine analgetische Wirkung. Falls nicht verfügbar: Ketamin."
+},
+{
+"id": "d034",
+"n": "Propofol",
+"alt": "",
+"c": "airway",
+"amp": "Ampulle 200 mg/20 ml (10 mg/ml); Durchstechflasche 1000 mg/100 ml",
+"use": "Prozedurale Sedierung, Sedierung nach Intubation, refraktärer Status epilepticus",
+"dose": [
+"Prozedurale Sedierung: 0,5-1 mg/kg i.v., dann 0,25-0,5 mg/kg alle 1-3 min",
+"Intubation, falls stabil: 1,5-2 mg/kg i.v.",
+"Beatmet: 0,3-4 mg/kg/h"
+],
+"dil": "Infusion: 1000 mg in 100 ml, unverdünnte Emulsion 1 % (10 mg/ml)",
+"rate": "0,3-4 mg/kg/h",
+"max": "4 mg/kg/h bei längerer Infusion",
+"warn": "Hypotonie und Apnoe: Dosis bei Älteren oder im Schock halbieren. Keine analgetische Wirkung. Angebrochene Flasche nach 12 h verwerfen."
+},
+{
+"id": "d035",
+"n": "Midazolam",
+"alt": "",
+"c": "airway",
+"amp": "Ampulle 15 mg/3 ml (5 mg/ml); Ampulle 5 mg/5 ml (1 mg/ml)",
+"use": "Status epilepticus, Sedierung, Agitation",
+"dose": [
+"Krampfanfall ohne i.v. Zugang: 10 mg i.m. (> 40 kg)",
+"Prozedurale Sedierung: 1-2 mg i.v. alle 2-3 min",
+"Beatmet: 0,02-0,1 mg/kg/h"
+],
+"dil": "Bolus: auf 1 mg/ml verdünnen. Infusion: 50 mg in NaCl 0,9 %, Endvolumen 50 ml (1 mg/ml)",
+"rate": "Bolus über 2 min; Infusion 0,02-0,1 mg/kg/h",
+"max": "Zur Sedierung insgesamt etwa 5 mg; 2,5-3,5 mg bei > 60 Jahren",
+"warn": "Zwei Stärken sehen gleich aus: 1 und 5 mg/ml. Atemdepression, verstärkt durch Opioide. Dosis bei Älteren halbieren."
+},
+{
+"id": "d036",
+"n": "Fentanyl",
+"alt": "",
+"c": "airway",
+"amp": "Ampulle 500 mcg/10 ml (50 mcg/ml); Ampulle 100 mcg/2 ml",
+"use": "Starke Schmerzen, prozedurale Sedierung, Sedierung nach Intubation",
+"dose": [
+"Schmerz: 0,5-1 mcg/kg i.v. alle 5-10 min",
+"Intubation: 1-3 mcg/kg i.v., 3 min vorher",
+"Beatmet: 0,5-5 mcg/kg/h"
+],
+"dil": "Bolus: unverdünnt. Infusion: 500 mcg (10 ml) + 40 ml NaCl 0,9 %, Endvolumen 50 ml (10 mcg/ml)",
+"rate": "Bolus über 1-2 min; Infusion 0,5-5 mcg/kg/h",
+"max": "Nach Wirkung titrieren",
+"warn": "Mikrogramm, nicht Milligramm. Hohe Dosis zu schnell → Thoraxrigidität. Naloxon und Beatmungsbeutel bereithalten."
+},
+{
+"id": "d037",
+"n": "Succinylcholin",
+"alt": "Suxamethonium",
+"c": "airway",
+"amp": "Ampulle 100 mg/2 ml (50 mg/ml); Durchstechflasche 200 mg/10 ml",
+"use": "Rapid Sequence Induction (RSI)",
+"dose": [
+"1-1,5 mg/kg i.v.",
+"Ohne i.v. Zugang: 3-4 mg/kg i.m."
+],
+"dil": "Unverdünnt",
+"rate": "Schneller i.v. Bolus",
+"max": "150 mg i.m.",
+"warn": "Kontraindiziert: Hyperkaliämie, Verbrennung oder Crush > 24-72 h, Denervierung, Myopathie, maligne Hyperthermie. Dann Rocuronium."
+},
+{
+"id": "d038",
+"n": "Rocuronium",
+"alt": "",
+"c": "airway",
+"amp": "Durchstechflasche 50 mg/5 ml (10 mg/ml)",
+"use": "Rapid Sequence Induction (RSI), Relaxierung beim beatmeten Patienten",
+"dose": [
+"Intubation: 1,2 mg/kg i.v. (ideales Körpergewicht)",
+"Nachgabe: 0,1-0,2 mg/kg i.v."
+],
+"dil": "Unverdünnt",
+"rate": "Schneller i.v. Bolus",
+"max": "",
+"warn": "Relaxiert für 45-90 min: sofort Sedierung und Analgesie starten. Ein relaxierter Patient kann wach sein."
+},
+{
+"id": "d039",
+"n": "Sugammadex",
+"alt": "",
+"c": "airway",
+"amp": "Durchstechflasche 200 mg/2 ml (100 mg/ml)",
+"use": "Antagonisierung von Rocuronium oder Vecuronium",
+"dose": [
+"Sofortige Antagonisierung nach 1,2 mg/kg Rocuronium: 16 mg/kg i.v.",
+"Tiefer Block: 4 mg/kg i.v.",
+"Moderater Block: 2 mg/kg i.v."
+],
+"dil": "Unverdünnt",
+"rate": "i.v. Bolus über 10 s",
+"max": "16 mg/kg",
+"warn": "Bradykardie und Anaphylaxie. Löst keinen schwierigen Atemweg. Schwächt hormonelle Kontrazeptiva für 7 Tage ab."
+},
+{
+"id": "d040",
+"n": "Dexmedetomidin",
+"alt": "",
+"c": "airway",
+"amp": "Durchstechflasche 200 mcg/2 ml (100 mcg/ml)",
+"use": "Leichte Sedierung, Agitation unter nichtinvasiver Beatmung",
+"dose": [
+"0,2-1,4 mcg/kg/h i.v., meist ohne Aufsättigung"
+],
+"dil": "Infusion: 400 mcg in NaCl 0,9 %, Endvolumen 100 ml (4 mcg/ml)",
+"rate": "0,2-1,4 mcg/kg/h",
+"max": "1,4 mcg/kg/h",
+"warn": "Bradykardie und Hypotonie. Als alleiniges Sedativum beim relaxierten Patienten nicht ausreichend."
+},
+{
+"id": "d041",
+"n": "Paracetamol",
+"alt": "Acetaminophen",
+"c": "pain",
+"amp": "Flasche 1 g/100 ml (10 mg/ml); Tablette 500 mg",
+"use": "Schmerzen, Fieber",
+"dose": [
+"1 g i.v. oder p.o. alle 6-8 h",
+"Bei < 50 kg: 15 mg/kg i.v. alle 6 h"
+],
+"dil": "Gebrauchsfertig",
+"rate": "i.v. über 15 min",
+"max": "4 g/Tag; 3 g/Tag oder weniger bei Mangelernährung, Alkoholkonsum oder Lebererkrankung",
+"warn": "Alle Quellen zusammenzählen, auch Grippemittel und Kombipräparate. Bei mg und ml kommen 10-fache Fehler vor."
+},
+{
+"id": "d042",
+"n": "Metamizol",
+"alt": "Novaminsulfon",
+"c": "pain",
+"amp": "Ampulle 2 g/5 ml (400 mg/ml)",
+"use": "Starke Schmerzen, Nierenkolik, Fieber ohne Ansprechen auf andere Mittel",
+"dose": [
+"1-2 g i.v. oder i.m. alle 8 h"
+],
+"dil": "1-2 g in 100 ml NaCl 0,9 %",
+"rate": "Über 15-20 min",
+"max": "4 g/Tag",
+"warn": "In mehreren Ländern verboten oder nicht im Handel: Agranulozytose. Nicht bei früherer Blutbildstörung und in der Schwangerschaft. Schnelle Injektion → Hypotonie."
+},
+{
+"id": "d043",
+"n": "Ibuprofen",
+"alt": "",
+"c": "pain",
+"amp": "Tablette 400 mg; Tablette 600 mg",
+"use": "Leichte bis mäßige Schmerzen, Perikarditis",
+"dose": [
+"Schmerzen: 400 mg p.o. alle 6-8 h",
+"Perikarditis: 600 mg p.o. alle 8 h"
+],
+"dil": "Oral",
+"rate": "",
+"max": "2,4 g/Tag",
+"warn": "Nicht bei Niereninsuffizienz, GI-Blutung, Antikoagulation, Herzinsuffizienz und Schwangerschaft ab 20 Wochen. Bei Perikarditis PPI dazugeben."
+},
+{
+"id": "d044",
+"n": "Ketorolac",
+"alt": "",
+"c": "pain",
+"amp": "Ampulle 30 mg/1 ml",
+"use": "Nierenkolik, mäßige bis starke Schmerzen",
+"dose": [
+"10-15 mg i.v. alle 6 h",
+"Oder 30 mg i.m. als Einzeldosis; 15 mg bei ≥ 65 Jahren oder < 50 kg"
+],
+"dil": "Unverdünnt oder in 50 ml NaCl 0,9 %",
+"rate": "i.v. über mindestens 15 s",
+"max": "90 mg/Tag; 60 mg/Tag bei ≥ 65 Jahren oder < 50 kg. Nicht länger als 5 Tage",
+"warn": "Mehr als 15 mg i.v. lindert nicht stärker. Kontraindiziert bei Niereninsuffizienz, Blutungsrisiko, peptischem Ulkus und Schwangerschaft."
+},
+{
+"id": "d045",
+"n": "Diclofenac",
+"alt": "",
+"c": "pain",
+"amp": "Ampulle 75 mg/3 ml; Tablette 50 mg",
+"use": "Nierenkolik, muskuloskelettale Schmerzen",
+"dose": [
+"75 mg tief i.m. einmalig, Wiederholung nach 6 h möglich",
+"50 mg p.o. alle 8-12 h"
+],
+"dil": "Unverdünnt, i.m.",
+"rate": "",
+"max": "150 mg/Tag",
+"warn": "Kontraindiziert bei ischämischer Herzkrankheit, Herzinsuffizienz, Schlaganfall, Niereninsuffizienz, aktivem Ulkus und Schwangerschaft ab 20 Wochen. Nur tief intragluteal."
+},
+{
+"id": "d046",
+"n": "Morphin",
+"alt": "",
+"c": "pain",
+"amp": "Ampulle 10 mg/1 ml",
+"use": "Starke Schmerzen",
+"dose": [
+"0,05-0,1 mg/kg i.v., dann 2-3 mg alle 5-10 min bis zur Schmerzlinderung",
+"Ältere oder Gebrechliche: 1-2 mg i.v. pro Dosis"
+],
+"dil": "10 mg in NaCl 0,9 %, Endvolumen 10 ml (1 mg/ml)",
+"rate": "Über 2-5 min",
+"max": "Nach Wirkung titrieren",
+"warn": "Kumuliert bei Niereninsuffizienz: dann Fentanyl. Hypotonie, Erbrechen. Naloxon bereithalten."
+},
+{
+"id": "d047",
+"n": "Tramadol",
+"alt": "",
+"c": "pain",
+"amp": "Ampulle 100 mg/2 ml (50 mg/ml); Kapsel 50 mg",
+"use": "Mäßige Schmerzen",
+"dose": [
+"50-100 mg i.v. oder p.o. alle 6-8 h"
+],
+"dil": "100 mg in 100 ml NaCl 0,9 %",
+"rate": "Über 20-30 min",
+"max": "400 mg/Tag; 300 mg/Tag bei > 75 Jahren",
+"warn": "Senkt die Krampfschwelle. Serotoninsyndrom mit SSRI oder MAO-Hemmern. Hypoglykämie. Erbrechen bei schneller Gabe."
+},
+{
+"id": "d048",
+"n": "Butylscopolamin",
+"alt": "Buscopan",
+"c": "pain",
+"amp": "Ampulle 20 mg/1 ml",
+"use": "Gallen-, Darm- oder Blasenspasmen",
+"dose": [
+"20 mg i.v. oder i.m., bei Bedarf nach 30 min wiederholen"
+],
+"dil": "Unverdünnt oder in 50 ml NaCl 0,9 %",
+"rate": "Langsam i.v., über 2-5 min",
+"max": "100 mg/Tag",
+"warn": "Tachykardie, Harnverhalt, Glaukom. Vorsicht bei Herzerkrankung. Nicht mit Scopolaminhydrobromid verwechseln."
+},
+{
+"id": "d049",
+"n": "Bupivacain",
+"alt": "",
+"c": "pain",
+"amp": "Durchstechflasche 0,5 % (5 mg/ml)",
+"use": "Nervenblockaden, lang wirksame Lokalanästhesie",
+"dose": [
+"Infiltration oder Blockade: bis 2 mg/kg"
+],
+"dil": "Unverdünnt oder mit NaCl 0,9 % auf 0,25 % verdünnen",
+"rate": "Langsam injizieren, alle 3-5 ml aspirieren",
+"max": "2 mg/kg, höchstens 150 mg",
+"warn": "Niemals i.v.: refraktärer Kreislaufstillstand. Lipidemulsion 20 % bereithalten. 0,5 % = 5 mg/ml."
+},
+{
+"id": "d050",
+"n": "Colchicin",
+"alt": "",
+"c": "pain",
+"amp": "Tablette 0,5 mg oder 0,6 mg",
+"use": "Akute Perikarditis, Gichtanfall",
+"dose": [
+"Perikarditis: 0,5 mg p.o. alle 12 h für 3 Monate; einmal täglich bei < 70 kg",
+"Gicht: 1 mg p.o., dann 0,5 mg 1 h später"
+],
+"dil": "Oral",
+"rate": "",
+"max": "1,5 mg am ersten Tag bei Gicht (1,8 mg mit Tabletten zu 0,6 mg)",
+"warn": "Überdosis ist tödlich. Gefährlich mit Clarithromycin, Azolen oder Ciclosporin. Nicht bei KrCl < 30 ml/min."
+},
+{
+"id": "d051",
+"n": "Lorazepam",
+"alt": "",
+"c": "neuro",
+"amp": "Ampulle 4 mg/1 ml (auch 2 mg/ml)",
+"use": "Status epilepticus, Alkoholentzug, Agitation",
+"dose": [
+"Status epilepticus: 4 mg i.v. (0,1 mg/kg), nach 5-10 min einmal wiederholen",
+"Agitation oder Entzug: 1-2 mg i.v. oder p.o."
+],
+"dil": "1:1 mit NaCl 0,9 % verdünnen",
+"rate": "Nicht schneller als 2 mg/min",
+"max": "4 mg pro Dosis, 8 mg bei Status epilepticus",
+"warn": "Häufigster Fehler ist die Unterdosierung im Status epilepticus. Ohne injizierbare Form: Diazepam i.v. oder Midazolam i.m."
+},
+{
+"id": "d052",
+"n": "Diazepam",
+"alt": "",
+"c": "neuro",
+"amp": "Ampulle 10 mg/2 ml (5 mg/ml)",
+"use": "Status epilepticus, Alkoholentzug",
+"dose": [
+"Status epilepticus: 10 mg i.v. (0,15-0,2 mg/kg), nach 5 min einmal wiederholen",
+"Alkoholentzug: 10 mg i.v. oder p.o., nach Symptomen wiederholen"
+],
+"dil": "Unverdünnt; nicht mit anderen Medikamenten mischen",
+"rate": "Nicht schneller als 5 mg/min",
+"max": "10 mg pro Dosis; 20 mg bei Status epilepticus",
+"warn": "Beim Krampfanfall nicht i.m.: unsichere Resorption. Kurze antikonvulsive Wirkung: zweites Medikament aufsättigen. Bei Zirrhose besser Lorazepam."
+},
+{
+"id": "d053",
+"n": "Levetiracetam",
+"alt": "",
+"c": "neuro",
+"amp": "Durchstechflasche 500 mg/5 ml (100 mg/ml)",
+"use": "Status epilepticus nach Benzodiazepin",
+"dose": [
+"Status epilepticus: 60 mg/kg i.v. einmalig",
+"Erhaltung: 500-1500 mg i.v. oder p.o. alle 12 h"
+],
+"dil": "Dosis in 100 ml NaCl 0,9 %",
+"rate": "Aufsättigung im Status über 10 min; Erhaltung über 15 min",
+"max": "4500 mg",
+"warn": "Nicht jedem 1 g geben: das ist unterdosiert. Erhaltungsdosis bei Niereninsuffizienz reduzieren."
+},
+{
+"id": "d054",
+"n": "Valproat",
+"alt": "Valproinsäure",
+"c": "neuro",
+"amp": "Durchstechflasche 400 mg/4 ml oder 500 mg/5 ml (100 mg/ml)",
+"use": "Status epilepticus nach Benzodiazepin",
+"dose": [
+"Status epilepticus: 40 mg/kg i.v. einmalig"
+],
+"dil": "Dosis in 100 ml NaCl 0,9 %",
+"rate": "Über 10 min",
+"max": "3000 mg",
+"warn": "Kontraindiziert bei Schwangerschaft, Lebererkrankung, Harnstoffzyklusdefekten oder Mitochondriopathien. Meropenem hebt die Wirkung auf."
+},
+{
+"id": "d055",
+"n": "Phenytoin",
+"alt": "",
+"c": "neuro",
+"amp": "Ampulle 250 mg/5 ml (50 mg/ml)",
+"use": "Status epilepticus nach Benzodiazepin",
+"dose": [
+"20 mg/kg i.v. einmalig"
+],
+"dil": "Dosis nur in NaCl 0,9 %, 5-10 mg/ml (1 g in 100-200 ml), mit Inline-Filter",
+"rate": "Nicht schneller als 50 mg/min; 25 mg/min bei Älteren oder Herzerkrankung",
+"max": "2000 mg",
+"warn": "Fällt in Glukose aus. Hypotonie und Arrhythmie: EKG-Monitoring. Gewebsnekrose bei Paravasat. Nicht bei toxisch bedingten Krampfanfällen."
+},
+{
+"id": "d056",
+"n": "Phenobarbital",
+"alt": "",
+"c": "neuro",
+"amp": "Ampulle 200 mg/1 ml (Stärke je nach Land unterschiedlich)",
+"use": "Status epilepticus, wenn andere Medikamente nicht verfügbar sind",
+"dose": [
+"15 mg/kg i.v. einmalig"
+],
+"dil": "Dosis in 100 ml NaCl 0,9 %",
+"rate": "Nicht schneller als 100 mg/min",
+"max": "15 mg/kg als erste Dosis; insgesamt bis 20 mg/kg",
+"warn": "Atemdepression, vor allem nach Benzodiazepinen: Intubationsbereitschaft. Hypotonie."
+},
+{
+"id": "d057",
+"n": "Haloperidol",
+"alt": "",
+"c": "neuro",
+"amp": "Ampulle 5 mg/1 ml",
+"use": "Agitation, Psychose",
+"dose": [
+"Agitation: 5 mg i.m., nach 30-60 min wiederholen",
+"Ältere oder Delir: 0,5-1 mg p.o. oder i.m."
+],
+"dil": "Unverdünnt, i.m.",
+"rate": "",
+"max": "20 mg/Tag; 5 mg/Tag bei Älteren",
+"warn": "QT-Verlängerung, Risiko i.v. höher: EKG schreiben. Akute Dystonie. Kontraindiziert bei Morbus Parkinson und Lewy-Körper-Demenz."
+},
+{
+"id": "d058",
+"n": "Droperidol",
+"alt": "",
+"c": "neuro",
+"amp": "Ampulle 2,5 mg/1 ml",
+"use": "Schwere Agitation, therapierefraktäres Erbrechen",
+"dose": [
+"Agitation: 5-10 mg i.m.",
+"Erbrechen: 0,625-1,25 mg i.v."
+],
+"dil": "Unverdünnt",
+"rate": "i.v. über 1-2 min",
+"max": "10 mg pro Dosis",
+"warn": "QT-Verlängerung: EKG vorher oder so bald wie möglich. Nicht bei niedrigem K⁺ oder Mg²⁺. Dystonie und Akathisie."
+},
+{
+"id": "d059",
+"n": "Olanzapin",
+"alt": "",
+"c": "neuro",
+"amp": "Durchstechflasche 10 mg Pulver; Schmelztablette 5 mg und 10 mg",
+"use": "Agitation, akute Psychose",
+"dose": [
+"10 mg i.m.; 2,5-5 mg bei Älteren",
+"10 mg p.o., wenn der Patient kooperiert",
+"Zweite i.m. Dosis frühestens nach 2 h"
+],
+"dil": "10 mg in 2,1 ml Aqua ad injectabilia lösen (5 mg/ml), i.m.",
+"rate": "",
+"max": "20 mg/Tag",
+"warn": "Nicht i.m. zusammen mit parenteralen Benzodiazepinen: Atem- und Kreislaufstillstand. Bei Alkoholintoxikation nicht i.m."
+},
+{
+"id": "d060",
+"n": "Quetiapin",
+"alt": "",
+"c": "neuro",
+"amp": "Tablette 25 mg",
+"use": "Delir mit Leidensdruck, Psychose bei Morbus Parkinson",
+"dose": [
+"12,5-25 mg p.o., Wiederholung alle 12 h möglich"
+],
+"dil": "Oral",
+"rate": "",
+"max": "100 mg/Tag bei Älteren in der Notaufnahme",
+"warn": "Sedierung, orthostatische Hypotonie und Stürze. QT-Verlängerung. Zuerst die Ursache des Delirs behandeln."
+},
+{
+"id": "d061",
+"n": "Sumatriptan",
+"alt": "",
+"c": "neuro",
+"amp": "Fertigspritze 6 mg/0,5 ml; Tablette 50 mg",
+"use": "Migräneattacke, Clusterkopfschmerz",
+"dose": [
+"6 mg s.c., nach 1 h einmalige Wiederholung möglich",
+"50-100 mg p.o., Wiederholung nach 2 h möglich"
+],
+"dil": "Unverdünnt, s.c.",
+"rate": "",
+"max": "12 mg/Tag s.c.; 200 mg/Tag p.o. (300 mg in manchen Ländern)",
+"warn": "Kontraindiziert bei KHK, Schlaganfall, unkontrollierter Hypertonie und innerhalb von 24 h nach Ergotamin. Niemals i.v."
+},
+{
+"id": "d062",
+"n": "Mannitol",
+"alt": "",
+"c": "neuro",
+"amp": "Beutel 20 % (200 mg/ml), 250 ml oder 500 ml",
+"use": "Erhöhter Hirndruck, Einklemmung",
+"dose": [
+"0,5-1 g/kg i.v. (2,5-5 ml/kg der Lösung 20 %)"
+],
+"dil": "Gebrauchsfertig, mit Inline-Filter",
+"rate": "Über 15-20 min",
+"max": "Stopp bei Osmolalität > 320 mOsm/kg",
+"warn": "Kontraindiziert bei Hypotonie und Anurie: dann hypertones NaCl. Kristalle: Beutel anwärmen. Blasenkatheter."
+},
+{
+"id": "d063",
+"n": "Nimodipin",
+"alt": "",
+"c": "neuro",
+"amp": "Tablette 30 mg",
+"use": "Aneurysmatische Subarachnoidalblutung",
+"dose": [
+"60 mg p.o. oder per Sonde alle 4 h für 21 Tage",
+"Bei Hypotonie: 30 mg alle 2 h"
+],
+"dil": "Oral",
+"rate": "",
+"max": "360 mg/Tag",
+"warn": "Orale Form niemals injizieren: tödlich. Nach jeder Dosis Blutdruck messen. Nicht mit Clarithromycin und Azolen."
+},
+{
+"id": "d064",
+"n": "Biperiden",
+"alt": "",
+"c": "neuro",
+"amp": "Ampulle 5 mg/1 ml",
+"use": "Akute Dystonie durch Antipsychotika oder Metoclopramid",
+"dose": [
+"2,5-5 mg i.m. oder langsam i.v., nach 30 min einmal wiederholen"
+],
+"dil": "Unverdünnt",
+"rate": "Langsam i.v., über 3-5 min",
+"max": "10 mg in der Notaufnahme",
+"warn": "Verwirrtheit bei Älteren, Harnverhalt, Glaukom. Falls nicht verfügbar: Diphenhydramin 50 mg i.v. Oral 2-3 Tage weiterführen."
+},
+{
+"id": "d065",
+"n": "Thiamin",
+"alt": "Vitamin B1",
+"c": "neuro",
+"amp": "Ampulle 100 mg/1 ml (Stärke je nach Land unterschiedlich)",
+"use": "Wernicke-Enzephalopathie, Alkoholabhängigkeit, Mangelernährung",
+"dose": [
+"V. a. Wernicke: 500 mg i.v. alle 8 h für 2-3 Tage",
+"Prophylaxe: 100-250 mg i.v. oder i.m. täglich"
+],
+"dil": "Dosis in 100 ml NaCl 0,9 %",
+"rate": "Über 30 min",
+"max": "1500 mg/Tag",
+"warn": "Vor oder zusammen mit Glukose geben, aber bei Hypoglykämie die Glukose nie verzögern. Selten Anaphylaxie."
+},
+{
+"id": "d066",
+"n": "Neostigmin",
+"alt": "",
+"c": "neuro",
+"amp": "Ampulle 0,5 mg/1 ml (auch 2,5 mg/ml)",
+"use": "Antagonisierung der neuromuskulären Blockade, akute kolonische Pseudoobstruktion",
+"dose": [
+"Antagonisierung: 0,03-0,07 mg/kg i.v. mit Atropin 0,02 mg/kg",
+"Pseudoobstruktion: 2 mg i.v. unter EKG-Monitoring"
+],
+"dil": "Unverdünnt",
+"rate": "Antagonisierung über 1 min; Pseudoobstruktion über 3-5 min",
+"max": "5 mg",
+"warn": "Bradykardie und Bronchospasmus: Atropin bereithalten. Kontraindiziert bei mechanischer Obstruktion. Hebt einen tiefen Block nicht auf."
+},
+{
+"id": "d067",
+"n": "Salbutamol",
+"alt": "Albuterol",
+"c": "resp",
+"amp": "Inhalationslösung 2,5 mg/2,5 ml oder 5 mg/2,5 ml; Dosieraerosol 100 mcg/Hub",
+"use": "Asthma, COPD, Hyperkaliämie",
+"dose": [
+"Vernebelt: 2,5-5 mg alle 20 min, 3 Dosen",
+"Dosieraerosol mit Spacer: 4-10 Hübe alle 20 min in der ersten Stunde",
+"Hyperkaliämie: 10-20 mg vernebelt"
+],
+"dil": "Fertiginhalat gebrauchsfertig; Lösung mit 5 mg/ml mit NaCl 0,9 % auf 4 ml auffüllen",
+"rate": "Über 10 min vernebeln, 6-8 L/min",
+"max": "",
+"warn": "Tachykardie, Hypokaliämie, Laktatanstieg. Bei COPD mit Druckluft vernebeln und Sauerstoff über Nasenbrille geben."
+},
+{
+"id": "d068",
+"n": "Ipratropium",
+"alt": "",
+"c": "resp",
+"amp": "Inhalationslösung 0,5 mg/2 ml",
+"use": "Schweres Asthma, COPD-Exazerbation",
+"dose": [
+"0,5 mg vernebelt alle 20 min, 3 Dosen, mit Salbutamol",
+"Dann alle 4-6 h"
+],
+"dil": "Mit Salbutamol im selben Vernebler mischen",
+"rate": "Über 10 min vernebeln",
+"max": "",
+"warn": "Nie als alleiniger Bronchodilatator. Augen schützen: akutes Glaukom. Harnverhalt."
+},
+{
+"id": "d069",
+"n": "Budesonid",
+"alt": "",
+"c": "resp",
+"amp": "Inhalationssuspension 0,5 mg/2 ml oder 1 mg/2 ml",
+"use": "COPD-Exazerbation als Alternative zu systemischen Steroiden, Asthma als Zusatz",
+"dose": [
+"COPD: 4-8 mg/Tag vernebelt, auf mehrere Dosen verteilt",
+"Asthma: 0,5-1 mg vernebelt alle 12 h, zusätzlich zu systemischen Steroiden"
+],
+"dil": "Gebrauchsfertig; mit Salbutamol und Ipratropium mischbar",
+"rate": "Über 10-15 min vernebeln",
+"max": "8 mg/Tag",
+"warn": "Ersetzt bei schwerem Asthma keine systemischen Steroide. Düsenvernebler, kein Ultraschall. Mund ausspülen."
+},
+{
+"id": "d070",
+"n": "Methylprednisolon",
+"alt": "",
+"c": "resp",
+"amp": "Durchstechflasche 40 mg; Durchstechflasche 125 mg; Durchstechflasche 500 mg",
+"use": "Schweres Asthma, COPD, schwere allergische Reaktion",
+"dose": [
+"Asthma oder COPD: 40 mg i.v. alle 12-24 h",
+"Lebensbedrohliches Asthma: 40-125 mg i.v. als erste Dosis"
+],
+"dil": "Dosis in 50-100 ml NaCl 0,9 %",
+"rate": "Bis 125 mg über 5 min oder länger; ≥ 500 mg über 60 min",
+"max": "",
+"warn": "Hohe Dosen zu schnell → Arrhythmie und Kreislaufstillstand. BZ kontrollieren. Kann der Patient schlucken, wirkt Prednison p.o. genauso gut."
+},
+{
+"id": "d071",
+"n": "Prednison",
+"alt": "Prednisolon",
+"c": "resp",
+"amp": "Tabletten 5 mg, 20 mg und 50 mg",
+"use": "Asthma, COPD, Bell-Parese",
+"dose": [
+"Asthma: 50 mg p.o. täglich für 5-7 Tage",
+"COPD: 40 mg p.o. täglich für 5 Tage",
+"Bell-Parese: 60 mg p.o. täglich für 5 Tage, dann über 5 Tage ausschleichen"
+],
+"dil": "Oral",
+"rate": "",
+"max": "60 mg/Tag bei diesen Indikationen",
+"warn": "Hohe BZ-Werte bei Diabetikern. Bei Asthma in der ersten Stunde geben. Kurze Therapien ohne Ausschleichen."
+},
+{
+"id": "d072",
+"n": "Hydrocortison",
+"alt": "",
+"c": "resp",
+"amp": "Durchstechflasche 100 mg Pulver; Durchstechflasche 500 mg Pulver",
+"use": "Addison-Krise, refraktärer septischer Schock, thyreotoxische Krise, schweres Asthma",
+"dose": [
+"Addison-Krise: 100 mg i.v. oder i.m., dann 200 mg/24 h",
+"Septischer Schock: 50 mg i.v. alle 6 h",
+"Asthma: 100 mg i.v. alle 6-8 h"
+],
+"dil": "100 mg in 2 ml Aqua lösen; als Infusion dann in 100 ml NaCl 0,9 %",
+"rate": "100 mg über 1-2 min; 500 mg über 10 min",
+"max": "",
+"warn": "Bei Addison-Krise nicht auf das Cortisol warten. Hyperglykämie, Hypokaliämie."
+},
+{
+"id": "d073",
+"n": "Dexamethason",
+"alt": "",
+"c": "resp",
+"amp": "Ampulle 4 mg/1 ml; Ampulle 8 mg/2 ml",
+"use": "Bakterielle Meningitis, tumorbedingtes Hirnödem, COVID-19 mit Sauerstoffbedarf",
+"dose": [
+"Meningitis: 10 mg i.v. alle 6 h für 4 Tage, mit oder vor dem ersten Antibiotikum",
+"Tumor oder Myelonkompression: 10 mg i.v., dann 4 mg alle 6 h",
+"COVID-19 mit Sauerstoffbedarf: 6 mg täglich, bis zu 10 Tage"
+],
+"dil": "Unverdünnt oder in 50 ml NaCl 0,9 %",
+"rate": "Über 2-5 min",
+"max": "40 mg/Tag bei Meningitis",
+"warn": "Schneller Bolus → perineales Brennen. Kein Nutzen bei SHT oder Schlaganfall. Hyperglykämie."
+},
+{
+"id": "d074",
+"n": "Aminophyllin",
+"alt": "",
+"c": "resp",
+"amp": "Ampulle 250 mg/10 ml (25 mg/ml)",
+"use": "Schweres, gegen alles andere refraktäres Asthma, auf der Intensivstation",
+"dose": [
+"Aufsättigung: 5 mg/kg i.v. über 20-30 min, nur ohne Theophyllin-Vormedikation",
+"Erhaltung: 0,5 mg/kg/h; 0,3 mg/kg/h bei Älteren, Herz- oder Leberinsuffizienz"
+],
+"dil": "Aufsättigung: in 100 ml NaCl 0,9 %. Erhaltung: 500 mg in NaCl 0,9 %, Endvolumen 500 ml (1 mg/ml)",
+"rate": "0,3-0,5 mg/kg/h",
+"max": "Aufsättigung 500 mg",
+"warn": "Enge therapeutische Breite: Arrhythmien und Krampfanfälle. Spiegel messen. Wechselwirkung mit Ciprofloxacin und Makroliden. Von GINA nicht empfohlen."
+},
+{
+"id": "d075",
+"n": "Diphenhydramin",
+"alt": "",
+"c": "resp",
+"amp": "Ampulle 50 mg/1 ml",
+"use": "Urtikaria, akute Dystonie, zweite Wahl bei Anaphylaxie",
+"dose": [
+"25-50 mg i.v. oder i.m. alle 6 h"
+],
+"dil": "Unverdünnt oder in 50 ml NaCl 0,9 %",
+"rate": "Nicht schneller als 25 mg/min",
+"max": "100 mg pro Dosis; 400 mg/Tag",
+"warn": "Bei Anaphylaxie niemals anstelle von Adrenalin. Delir und Stürze bei Älteren. Falls nicht verfügbar: Chlorphenamin 10 mg i.v."
+}
+]

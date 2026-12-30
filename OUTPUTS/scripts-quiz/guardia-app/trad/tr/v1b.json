@@ -1,0 +1,2444 @@
+[
+{
+"id": "021",
+"sp": "pneumo",
+"t": "Astım atağı, orta-ağır",
+"s": "Hışıltı ve dispne, hâlâ konuşuyor ve uyanık",
+"sev": "high",
+"k": [
+[
+"PEF ≤ %50",
+"ağır atak"
+],
+[
+"93-95%",
+"SpO₂ hedefi"
+],
+[
+"1 saat içinde",
+"sistemik steroid"
+]
+],
+"ask": [
+"Tedaviden önce ve sonra PEF",
+"SpO₂, solunum sayısı, kalp hızı, yardımcı kaslar",
+"PEF < %50 veya yanıtsızsa kan gazı",
+"Akciğer grafisi yalnızca ateş, asimetri veya kötü yanıt varsa",
+"Tekrarlayan salbutamolde K⁺"
+],
+"pearl": "Nefes darlığı olan astımlıda normal PaCO₂ güven vermez: tükenme demektir.",
+"steps": [
+{
+"h": "Oksijen",
+"d": [
+"SpO₂ %93-95 olacak şekilde titre et"
+]
+},
+{
+"h": "20 dk'da bir bronkodilatör, 3 tur",
+"d": [
+"Salbutamol · ara hazneyle 4-10 puf",
+"veya nebülize salbutamol · 2,5-5 mg"
+],
+"n": "Sonra yanıta göre 1-4 saatte bir."
+},
+{
+"h": "Ağır: her tura ekle",
+"d": [
+"Nebülize ipratropium · 0,5 mg"
+],
+"n": "Veya 20 mcg'lik 4-8 puf. İlk 3 tur."
+},
+{
+"h": "İlk saat içinde steroid",
+"d": [
+"Prednizolon · 40-50 mg PO"
+],
+"n": "Yutamıyor: hidrokortizon 6 saatte bir 100 mg IV veya metilprednizolon 40 mg IV."
+},
+{
+"h": "1 saat sonra hâlâ ağır",
+"d": [
+"Magnezyum sülfat · 2 g IV, 20 dk'da"
+],
+"n": "100 ml %0,9 NaCl içinde. TA'yı izle."
+},
+{
+"h": "PEF > %60-80, oda havasında SpO₂ > %94 ise eve",
+"d": [
+"Prednizolon · 5-7 gün günde 40-50 mg PO",
+"İnhale kortikosteroid-formoterol"
+]
+}
+],
+"warn": [
+"İnhale kortikosteroidsiz, tek başına salbutamolle taburcu etmek",
+"Ajite astımlıyı sedatize etmek: ajitasyon hipoksidir",
+"Rutin antibiyotik veya IV aminofilin",
+"Sessiz akciğere güvenmek"
+],
+"call": [
+"Uykuya eğilim, sessiz akciğer, oksijenle SpO₂ < %92 veya yükselen PaCO₂ → hayatı tehdit eden astım, YBÜ"
+],
+"out": [
+"Son dozdan 1 saat sonra PEF",
+"İnhaler tekniği kontrol edildi",
+"Yazılı eylem planı",
+"2-7 günde kontrol"
+],
+"kw": [
+"hışıltı, wheezing",
+"bronkospazm",
+"nefes darlığı",
+"PEF metre, zirve akım"
+],
+"ref": "GINA 2025, BTS/SIGN 2019"
+},
+{
+"id": "022",
+"sp": "pneumo",
+"t": "Hayatı tehdit eden astım",
+"s": "Sessiz akciğer, tükenme, uykuya eğilim, SpO₂ < %92",
+"sev": "max",
+"k": [
+[
+"PEF < %33",
+"veya üfleyemiyor"
+],
+[
+"PaCO₂ ≥ 45",
+"mmHg: arrest yakın"
+],
+[
+"6-10/dk",
+"ventilatör hızı"
+]
+],
+"ask": [
+"Arteriyel kan gazı",
+"Portatif akciğer grafisi veya USG: pnömotoraks",
+"K⁺, kan şekeri, laktat",
+"EKG ve sürekli monitörizasyon"
+],
+"pearl": "Entübe hastada hipotansiyon aksi kanıtlanana kadar hava hapsidir: devreyi ayır, göğsün boşalmasını bekle.",
+"steps": [
+{
+"h": "Yüksek akımlı oksijen + sürekli nebül",
+"d": [
+"Nebülize salbutamol · 10-15 mg, 1 saatte",
+"Nebülize ipratropium · 20 dk'da bir 0,5 mg x 3"
+],
+"n": "Sonra 4-6 saatte bir ipratropium."
+},
+{
+"h": "Steroid ve magnezyum",
+"d": [
+"Hidrokortizon · 6 saatte bir 100 mg IV",
+"Magnezyum sülfat · 2 g IV, 20 dk'da"
+],
+"n": "Magnezyum 100 ml %0,9 NaCl içinde, tek doz."
+},
+{
+"h": "Hava girişi yok veya anafilaksi olabilir",
+"d": [
+"Adrenalin · 0,5 mg IM uyluk"
+],
+"n": "1 mg/ml'likten 0,5 ml. Gerekirse 5-15 dk sonra tekrarla."
+},
+{
+"h": "Sıvılar",
+"d": [
+"Dengeli kristaloid · 500 ml IV"
+],
+"n": "Entübasyondan önce: PEEP ve sedatifler TA'yı düşürür."
+},
+{
+"h": "Tükenmiş veya bilinci kapanıyor: entübe et",
+"d": [
+"Ketamin · 1-2 mg/kg IV",
+"Roküronyum · 1,2 mg/kg IV"
+],
+"n": "En geniş tüp, en deneyimli hekim."
+},
+{
+"h": "Yavaş ventile et",
+"d": [],
+"n": "VT ideal kiloya göre 6-8 ml/kg, hız 6-10, I:E 1:4 veya daha uzun, PEEP 0-5, plato < 30 cmH₂O. pH > 7,15-7,2 ise yüksek PaCO₂'yi kabul et."
+}
+],
+"warn": [
+"Entübasyondan sonra hızlı ambulamak: pnömotoraks ve arrest",
+"Korunmuş hava yolu olmadan sedasyon",
+"NIMV ile gerekli entübasyonu geciktirmek",
+"Ani kollapsta tansiyon pnömotoraksı unutmak"
+],
+"call": [
+"Her vaka → hemen YBÜ ve anestezi",
+"Dirençli hiperkapni veya hipoksemi → ECMO merkezi"
+],
+"out": [
+"Plato basıncı ve oto-PEEP",
+"30. dk'da kan gazı",
+"K⁺ kontrol edildi",
+"Tüpten sonra akciğer grafisi"
+],
+"kw": [
+"status astmatikus",
+"sessiz akciğer",
+"ölümcül astım",
+"tükenme"
+],
+"ref": "GINA 2025, BTS/SIGN 2019"
+},
+{
+"id": "023",
+"sp": "pneumo",
+"t": "KOAH alevlenmesi",
+"s": "< 14 günde artan dispne, öksürük veya balgam",
+"sev": "high",
+"k": [
+[
+"88-92%",
+"SpO₂ hedefi"
+],
+[
+"pH ≤ 7,35",
+"yüksek PaCO₂ ile: NIMV"
+],
+[
+"5 gün",
+"prednizolon 40 mg"
+]
+],
+"ask": [
+"Kan gazı (tarama için venöz olabilir)",
+"Akciğer grafisi: pnömoni, pnömotoraks, ödem",
+"EKG, hemogram, K⁺, kreatinin",
+"Atipikse PE ve kalp yetmezliğini düşün"
+],
+"pearl": "CO₂ retansiyonu olanda nebülü oksijenle değil havayla çalıştır; oksijeni nazal kanülle ver.",
+"steps": [
+{
+"h": "Kontrollü oksijen",
+"d": [
+"Venturi %24-28",
+"veya nazal kanül · 1-2 L/dk"
+],
+"n": "30-60 dk'da kan gazını tekrarla."
+},
+{
+"h": "Bronkodilatörler",
+"d": [
+"Nebülize salbutamol · 2,5-5 mg",
+"Nebülize ipratropium · 0,5 mg"
+],
+"n": "20 dk'da bir en fazla 3 kez, sonra 4-6 saatte bir."
+},
+{
+"h": "Steroid",
+"d": [
+"Prednizolon · 5 gün günde 40 mg PO"
+],
+"n": "Yutamıyor: metilprednizolon günde 40 mg IV."
+},
+{
+"h": "Pürülan balgam veya NIMV altında: antibiyotik",
+"d": [
+"Amoksisilin-klavulanat · 12 saatte bir 875/125 mg PO",
+"veya doksisiklin · 12 saatte bir 100 mg PO"
+],
+"n": "≤ 5 gün. Alternatif: azitromisin 3 gün günde 500 mg PO."
+},
+{
+"h": "pH ≤ 7,35 ve PaCO₂ > 45 mmHg: NIMV",
+"d": [
+"BiPAP · IPAP 10-12 / EPAP 4-5 cmH₂O"
+],
+"n": "Tolere ettikçe IPAP'ı hızla 15-20'ye çık. 1. saatte kan gazı."
+}
+],
+"warn": [
+"%98 hedefiyle yüksek akımlı oksijen: CO₂ narkozu",
+"Hiperkapnide oksijeni birden kesmek: ağır hipoksemi",
+"Huzursuzluğa benzodiazepin",
+"5-7 günden uzun steroid kürleri"
+],
+"call": [
+"pH < 7,25, koma veya 1-2 saat NIMV sonrası düzelme yok → YBÜ, entübasyon"
+],
+"out": [
+"SpO₂ hedefi dosyaya yazıldı",
+"Kan gazı tekrarlandı",
+"İnhalerler ve teknik gözden geçirildi",
+"1-4 hafta içinde kontrol"
+],
+"kw": [
+"kronik bronşit",
+"amfizem",
+"hiperkapni",
+"dispne, nefes darlığı",
+"sigara içen"
+],
+"ref": "GOLD 2025, ERS/ATS 2017 NIV, BTS 2017 Oxygen"
+},
+{
+"id": "024",
+"sp": "pneumo",
+"t": "Pulmoner emboli, stabil hasta",
+"s": "Sistolik ≥ 90 ile doğrulanmış veya olası PE",
+"sev": "high",
+"k": [
+[
+"sPESI 0",
+"evde tedaviyi düşün"
+],
+[
+"Yaş × 10",
+"> 50 yaşta D-dimer eşiği, ng/ml FEU"
+],
+[
+"< 90 mmHg",
+"sistolik: yüksek risk protokolü"
+]
+],
+"ask": [
+"Wells skoru; şüphe çok düşükse PERC",
+"PE olası değilse D-dimer; olasıysa BT anjiyografi",
+"Troponin, BNP, kreatinin, hemogram",
+"EKO veya BT: RV/LV oranı",
+"BT mümkün değilse bacak USG"
+],
+"pearl": "Yüksek şüphe, düşük kanama riski: BT'den önce antikoagüle et.",
+"steps": [
+{
+"h": "SpO₂ < %90 ise oksijen",
+"d": []
+},
+{
+"h": "Hemen antikoagüle et: birini seç",
+"d": [
+"Enoksaparin · 12 saatte bir 1 mg/kg SC",
+"veya apiksaban · 7 gün 12 saatte bir 10 mg PO",
+"veya rivaroksaban · 21 gün 12 saatte bir 15 mg PO"
+],
+"n": "Sonra apiksaban 12 saatte bir 5 mg veya rivaroksaban günde 20 mg. Rivaroksaban yemekle. KrKl < 30 ise enoksaparin günde bir kez."
+},
+{
+"h": "Böbrek yetmezliği veya lizis gerekebilir",
+"d": [
+"Heparin · 80 ünite/kg IV, sonra 18 ünite/kg/sa"
+],
+"n": "250 ml'de 25.000 ünite (100 ünite/ml). 6. saatte aPTT veya anti-Xa."
+},
+{
+"h": "Sınıflandır",
+"d": [],
+"n": "sPESI 0, RV ve troponin normal → desteği varsa ev. RV disfonksiyonu + troponin → monitörlü yatak; lizis yalnızca kötüleşirse."
+},
+{
+"h": "Süre",
+"d": [],
+"n": "En az 3 ay."
+}
+],
+"warn": [
+"Stabil hastada rutin lizis: majör kanama",
+"Olasılık yüksekken D-dimer",
+"Gebelikte DOAK (DMAH kullan) veya antifosfolipid sendromunda DOAK (varfarin kullan)",
+"RV genişken yüksek hacimli sıvı bolusu"
+],
+"call": [
+"RV disfonksiyonu ve troponin → PE ekibi",
+"Sistolik < 90 veya yükselen laktat → yüksek riskli PE"
+],
+"out": [
+"İlk doz verildi, saati yazıldı",
+"sPESI kaydedildi",
+"Böbrek fonksiyonu ve trombosit",
+"1. hafta ve 3. ayda kontrol"
+],
+"kw": [
+"PE",
+"plöritik ağrı",
+"dispne, nefes darlığı",
+"D-dimer",
+"DVT"
+],
+"ref": "AHA/ACC 2026 PE, ESC 2019 PE"
+},
+{
+"id": "025",
+"sp": "pneumo",
+"t": "Yüksek riskli pulmoner emboli (şok)",
+"s": "Sistolik < 90, vazopressör veya arrestle PE",
+"sev": "max",
+"k": [
+[
+"100 mg / 2 saat",
+"alteplaz IV"
+],
+[
+"50 mg bolus",
+"kardiyak arrestte alteplaz"
+],
+[
+"≤ 500 ml",
+"sıvı, daha fazla değil"
+]
+],
+"ask": [
+"Yatak başı EKO: dilate RV, bacak veninde trombüs",
+"BT anjiyografi yalnızca yeterince stabilse",
+"Laktat, kan gazı, troponin, hemogram, koagülasyon, cross-match",
+"Lizis kontrendikasyonları"
+],
+"pearl": "Şok + dilate RV + BT mümkün değil: PE gibi tedavi et.",
+"steps": [
+{
+"h": "Oksijen, gerekirse yüksek akım",
+"d": [],
+"n": "Entübasyondan kaçın: arreste yol açabilir."
+},
+{
+"h": "Antikoagüle et",
+"d": [
+"Heparin · 80 ünite/kg IV bolus"
+],
+"n": "Sonra 18 ünite/kg/sa."
+},
+{
+"h": "RV'yi destekle",
+"d": [
+"Noradrenalin · 0,05-0,1 mcg/kg/dk IV",
+"VKİ darsa %0,9 NaCl · 250 ml IV"
+],
+"n": "Noradrenalin 250 ml %5 dekstroz içinde 8 mg (32 mcg/ml). Düşük debi sürüyor: dobutamin 2,5-10 mcg/kg/dk."
+},
+{
+"h": "Tromboliz",
+"d": [
+"Alteplaz · 10 mg IV bolus, sonra 90 mg, 2 saatte"
+],
+"n": "< 65 kg: toplam maks 1,5 mg/kg. Alternatif: streptokinaz 1,5 milyon ünite IV, 2 saatte (heparini kes). Alteplaz sırasında heparine ara: yerel protokole göre."
+},
+{
+"h": "Kardiyak arrest",
+"d": [
+"Alteplaz · 50 mg IV bolus"
+],
+"n": "15. dk'da tekrarlanabilir. KPR'yi 60-90 dk sürdür."
+},
+{
+"h": "Lizis kontrendike veya başarısız",
+"d": [
+"Kateter veya cerrahi embolektomi"
+],
+"n": "Köprü olarak ECMO."
+}
+],
+"warn": [
+"Litrelerce sıvı: RV yetmezliğini kötüleştirir",
+"Anstabil hastayı BT'ye refakatsiz göndermek",
+"Vazopressör başlamadan entübe etmek",
+"Arrestte lizis vermemek"
+],
+"call": [
+"Her vaka → YBÜ, PE ekibi, girişimsel veya kalp cerrahisi"
+],
+"out": [
+"Lizisten sonra TA, laktat ve EKO",
+"15-30 dk'da bir nörolojik kontrol",
+"Arter ponksiyonu veya IM enjeksiyon yok",
+"aPTT < 2 × normal olunca heparin yeniden başlandı"
+],
+"kw": [
+"masif PE",
+"şok",
+"obstrüktif şok",
+"tromboliz",
+"RV yetmezliği"
+],
+"ref": "AHA/ACC 2026 PE, ESC 2019 PE, ERC 2025"
+},
+{
+"id": "026",
+"sp": "pneumo",
+"t": "Toplum kökenli pnömoni, servis veya ev",
+"s": "Ateş, öksürük, yeni infiltrat, ağırlık kriteri yok",
+"sev": "mod",
+"k": [
+[
+"CURB-65 0-1",
+"SpO₂ ≥ %92 ise ev"
+],
+[
+"CURB-65 ≥ 2",
+"yatır"
+],
+[
+"3-5 gün",
+"klinik olarak stabilse"
+]
+],
+"ask": [
+"Akciğer grafisi veya akciğer USG",
+"SpO₂, solunum sayısı, bilinç durumu",
+"Hemogram, üre, kreatinin, elektrolitler, kan şekeri",
+"Mevsiminde influenza, COVID-19",
+"MRSA veya Pseudomonas riski varsa kan ve balgam kültürü"
+],
+"pearl": "Yaşlıda tek bulgu konfüzyon veya düşme olabilir.",
+"steps": [
+{
+"h": "Ev, sağlıklı",
+"d": [
+"Amoksisilin · 8 saatte bir 1 g PO",
+"veya doksisiklin · 12 saatte bir 100 mg PO"
+]
+},
+{
+"h": "Ev, komorbidite var",
+"d": [
+"Amoksisilin-klavulanat · 12 saatte bir 875/125 mg PO",
+"+ Azitromisin · 1. gün 500 mg PO, sonra günde 250 mg"
+],
+"n": "Azitromisin toplam 5 gün. İkisinin alternatifi: levofloksasin günde 750 mg PO."
+},
+{
+"h": "Servis",
+"d": [
+"Seftriakson · günde 1-2 g IV, 30 dk'da",
+"+ Azitromisin · günde 500 mg IV veya PO"
+],
+"n": "IV azitromisin 250 ml içinde, 1 saatte. Ağır beta-laktam alerjisi: levofloksasin günde 750 mg IV, 90 dk'da."
+},
+{
+"h": "İnfluenza pozitif",
+"d": [
+"Oseltamivir · 5 gün 12 saatte bir 75 mg PO"
+],
+"n": "Böbrek fonksiyonuna göre ayarla."
+},
+{
+"h": "Destek",
+"d": [
+"SpO₂ %92-96 olacak şekilde oksijen",
+"Parasetamol · 6-8 saatte bir 1 g PO"
+],
+"n": "KOAH: %88-92. Parasetamol maks 4 g/gün."
+}
+],
+"warn": [
+"Ağır olmayan pnömonide steroid",
+"Uzun QT'de makrolid veya kinolon",
+"TB olasılığı varken kinolon",
+"SpO₂ < %92 iken yalnızca CURB-65'e bakıp eve göndermek"
+],
+"call": [
+"Şok, ventilasyon veya ≥ 3 minör kriter → ağır pnömoni, YBÜ",
+"Efüzyon → USG ve ponksiyon"
+],
+"out": [
+"İlk antibiyotik dozu verildi",
+"CURB-65 ve SpO₂ kaydedildi",
+"Oral ilaçları tolere ediyor",
+"48-72 saatte kontrol"
+],
+"kw": [
+"TKP",
+"öksürük",
+"ateş",
+"infiltrat",
+"balgam"
+],
+"ref": "ATS 2025 CAP, ATS/IDSA 2019 CAP, BTS 2009"
+},
+{
+"id": "027",
+"sp": "pneumo",
+"t": "Ağır pnömoni",
+"s": "Şok, ventilasyon veya ≥ 3 minör kriter",
+"sev": "max",
+"k": [
+[
+"1 majör",
+"veya ≥ 3 minör kriter: YBÜ"
+],
+[
+"< 1 saat",
+"şok varsa antibiyotik"
+],
+[
+"200 mg/gün",
+"hidrokortizon"
+]
+],
+"ask": [
+"Kan gazı, laktat, hemogram, kreatinin, bilirubin",
+"Kan kültürü x 2, balgam veya trakeal aspirat",
+"İdrarda Legionella ve pnömokok antijeni",
+"İnfluenza, COVID-19; nazal MRSA PCR",
+"Akciğer USG: efüzyon"
+],
+"pearl": "Minör kriterler: solunum ≥ 30, PaO₂/FiO₂ ≤ 250, multilober, konfüzyon, yüksek üre, düşük lökosit, düşük trombosit, < 36 °C, hipotansiyon.",
+"steps": [
+{
+"h": "Oksijenlendir",
+"d": [
+"Yüksek akımlı nazal oksijen · 40-60 L/dk"
+],
+"n": "SpO₂ %92-96. Tükenmiş: entübe et."
+},
+{
+"h": "Hemen antibiyotik",
+"d": [
+"Seftriakson · günde 2 g IV, 30 dk'da",
+"+ Azitromisin · günde 500 mg IV, 1 saatte"
+],
+"n": "Azitromisin 250 ml içinde; veya levofloksasin 750 mg IV, 90 dk'da."
+},
+{
+"h": "MRSA riski",
+"d": [
+"Vankomisin · 25-30 mg/kg IV bir kez, maks 3 g",
+"veya linezolid · 12 saatte bir 600 mg IV"
+],
+"n": "Vankomisin ≤ 1 g/sa, sonra düzeye göre 8-12 saatte bir 15-20 mg/kg."
+},
+{
+"h": "Pseudomonas riski: seftriakson yerine",
+"d": [
+"Piperasilin-tazobaktam · 6 saatte bir 4,5 g IV",
+"veya sefepim · 8 saatte bir 2 g IV"
+]
+},
+{
+"h": "Steroid, influenza değilse",
+"d": [
+"Hidrokortizon · 6 saatte bir 50 mg IV"
+],
+"n": "Düzeliyorsa 4-7 gün, sonra azalt."
+},
+{
+"h": "Şok",
+"d": [
+"Dengeli kristaloid · 3 saat içinde 30 ml/kg IV",
+"Noradrenalin · 0,05-0,1 mcg/kg/dk IV"
+],
+"n": "Her 500 ml'de yeniden değerlendir. 250 ml %5 dekstroz içinde 8 mg (32 mcg/ml)."
+}
+],
+"warn": [
+"Başarısız yüksek akımlı oksijende saatlerce beklemek",
+"Atipik kapsamı olmadan beta-laktam",
+"İnfluenza pnömonisinde steroid",
+"Ampiyemi atlamak"
+],
+"call": [
+"Herhangi bir majör veya ≥ 3 minör kriter → YBÜ",
+"Entübe ve PaO₂/FiO₂ < 150 → pron pozisyon"
+],
+"out": [
+"Kültürler, antibiyotik saati",
+"Laktat 2. saatte tekrarlandı",
+"2, 6 ve 12. saatte ROX indeksi",
+"Böbreğe göre doz ayarı kontrol edildi"
+],
+"kw": [
+"yoğun bakım pnömonisi",
+"solunum yetmezliği",
+"septik şok",
+"Legionella"
+],
+"ref": "ATS/IDSA 2019, ERS/ESICM/ESCMID/ALAT 2023, ATS 2025"
+},
+{
+"id": "028",
+"sp": "pneumo",
+"t": "Akut solunum yetmezliği: oksijen, yüksek akım veya NIMV",
+"s": "SpO₂ < %90 veya yükselen CO₂: cihazı seç",
+"sev": "max",
+"k": [
+[
+"92-96%",
+"olağan SpO₂ hedefi"
+],
+[
+"88-92%",
+"CO₂ retansiyonu riski varsa"
+],
+[
+"ROX ≥ 4,88",
+"yüksek akım büyük olasılıkla başarılı"
+]
+],
+"ask": [
+"Kan gazı: hipoksemik mi hiperkapnik mi?",
+"Akciğer USG veya grafisi",
+"EKG, BNP, hemogram, kreatinin",
+"Bazal durum ve tedavi sınırları"
+],
+"pearl": "ROX = (SpO₂/FiO₂) ÷ solunum sayısı. 2. saatte 2,85, 6. saatte 3,47 veya 12. saatte 3,85 altı: başarısız oluyor.",
+"steps": [
+{
+"h": "Başla",
+"d": [
+"Nazal kanül · 1-6 L/dk",
+"Geri solumasız maske · SpO₂ < %85 ise 15 L/dk"
+],
+"n": "Sonra hedefe göre azalt."
+},
+{
+"h": "Hiperkapnik, pH ≤ 7,35: NIMV",
+"d": [
+"BiPAP · IPAP 10-12 / EPAP 4-5 cmH₂O"
+],
+"n": "KOAH, obezite hipoventilasyonu. IPAP en fazla 15-20 (obezitede daha yüksek)."
+},
+{
+"h": "Akciğer ödemi",
+"d": [
+"CPAP · 5-10 cmH₂O",
+"veya BiPAP · 10-15 / 5 cmH₂O"
+]
+},
+{
+"h": "Hipoksemik: pnömoni, ARDS",
+"d": [
+"Yüksek akımlı nazal oksijen · 40-60 L/dk, 37 °C"
+],
+"n": "FiO₂ 0,6-1,0 ile başla, hedefe göre azalt."
+},
+{
+"h": "1. saatte yeniden değerlendir",
+"d": [],
+"n": "Solunum sayısı, efor, pH, konfor. Düzeliyor → devam."
+},
+{
+"h": "Düzelmiyor: entübe et",
+"d": [],
+"n": "VT ideal kiloya göre 6 ml/kg, plato ≤ 30 cmH₂O."
+}
+],
+"warn": [
+"Komada (CO₂ narkozu hariç), kusmada, yüz travmasında veya drene edilmemiş pnömotoraksta NIMV",
+"Kötüleşmeyi gizleyen FiO₂ artışı",
+"KOAH'ta SpO₂ %100",
+"Maskeyle mücadele eden hastayı nedenini bulmadan sedatize etmek"
+],
+"call": [
+"Tükenme, GKS < 10, şok, pH < 7,25 veya FiO₂ > 0,6 → YBÜ"
+],
+"out": [
+"SpO₂ hedefi order edildi",
+"Her değişiklikten 1 saat sonra kan gazı",
+"B planı ve süre sınırı yazıldı",
+"Neden tedavi ediliyor"
+],
+"kw": [
+"hipoksemi",
+"hiperkapni",
+"CPAP",
+"BiPAP",
+"HFNC, yüksek akım",
+"solunum sıkıntısı"
+],
+"ref": "BTS 2017 Oxygen, ERS/ATS 2017 NIV, ERS 2022 HFNC"
+},
+{
+"id": "029",
+"sp": "pneumo",
+"t": "Spontan pnömotoraks",
+"s": "Ani plöritik ağrı ve dispne, stabil",
+"sev": "high",
+"k": [
+[
+"Semptomlar",
+"boyuttan daha belirleyici"
+],
+[
+"2,5 L",
+"bu hacimde aspirasyonu durdur"
+],
+[
+"7 gün",
+"düzeldikten sonra uçuş yok"
+]
+],
+"ask": [
+"Ayakta akciğer grafisi; USG: plevral kayma yok",
+"Bül veya şüphe varsa BT",
+"Akciğer hastalığı varsa SpO₂ ve kan gazı",
+"Primer mi sekonder mi? Yaş > 50 ve sigara = sekonder gibi tedavi et"
+],
+"pearl": "Büyük ama ağrısız, stabil ve primer olan gözlenebilir: çoğu drensiz yeniden genişler.",
+"steps": [
+{
+"h": "Anstabil mi?",
+"d": [
+"İğne veya parmak dekompresyonu"
+],
+"n": "Tansiyon pnömotoraksa geç, grafi yok."
+},
+{
+"h": "Oksijen ve analjezi",
+"d": [
+"SpO₂ %92-96 olacak şekilde oksijen",
+"Parasetamol · 1 g PO veya IV"
+],
+"n": "KOAH: %88-92."
+},
+{
+"h": "Primer, minimal semptom",
+"d": [
+"Gözle"
+],
+"n": "4-6 saatte grafiyi tekrarla; stabilse ev, 2-4 günde kontrol."
+},
+{
+"h": "Primer, semptomatik",
+"d": [
+"%1 lidokain · en fazla 3 mg/kg lokal",
+"İğne aspirasyonu · 16-18 G"
+],
+"n": "Veya ambulatuvar cihaz. Güvenli üçgen veya midklaviküler hatta 2. interkostal aralık."
+},
+{
+"h": "Aspirasyon başarısız, sekonder, bilateral veya hemopnömotoraks",
+"d": [
+"Göğüs tüpü · 8-14 Fr"
+],
+"n": "Su altı drenajı, başta aspirasyon yok. Yatır."
+}
+],
+"warn": [
+"Bülü pnömotoraks sanmak: önce BT",
+"Hava kaçağı olan tüpü klemplemek",
+"Göğüs tüpü olmadan NIMV",
+"Hemen aspirasyon: reekspansiyon ödemi"
+],
+"call": [
+"Hava kaçağı > 3-5 gün, nüks, bilateral veya hemotoraks → göğüs cerrahisi",
+"Sekonder → yatır, göğüs hastalıkları"
+],
+"out": [
+"İşlemden sonra grafi",
+"Dispnede geri gelmesi söylendi",
+"Cerrahi tedavi olmadıkça dalış yok",
+"Sigarayı bırakması önerildi"
+],
+"kw": [
+"akciğer sönmesi",
+"plöritik ağrı",
+"ani nefes darlığı",
+"uzun boylu sigara içicisi"
+],
+"ref": "BTS 2023 Pleural Disease, ERS/EACTS/ESTS 2024"
+},
+{
+"id": "030",
+"sp": "pneumo",
+"t": "Tansiyon pnömotoraks",
+"s": "Şok, solunum sesi yok, dolgun boyun venleri",
+"sev": "max",
+"k": [
+[
+"Grafi yok",
+"klinik tanı"
+],
+[
+"≥ 8 cm",
+"iğne uzunluğu, 14-16 G"
+],
+[
+"4.-5. aralık",
+"orta aksiller hattın hemen önü"
+]
+],
+"ask": [
+"Klinik: hipotansiyon, hipoksi, tek taraflı ses yokluğu",
+"USG yalnızca saniyeler sürecekse",
+"Ventile hasta: ani yüksek hava yolu basıncı",
+"Akciğer grafisi yalnızca dekompresyondan sonra"
+],
+"pearl": "Trakea deviasyonu geçtir ve sıklıkla olmaz. Onu bekleme.",
+"steps": [
+{
+"h": "Yüksek akımlı oksijen",
+"d": [
+"Oksijen · rezervuarlı maskeyle 15 L/dk"
+]
+},
+{
+"h": "Hemen dekomprese et",
+"d": [
+"İğne · 14-16 G, ≥ 8 cm"
+],
+"n": "Orta aksiller hattın hemen önünde 4.-5. interkostal aralık veya midklaviküler hatta 2. aralık. Kotun üst kenarından."
+},
+{
+"h": "Ventile, arrestte veya iğne başarısız",
+"d": [
+"Parmak torakostomi"
+],
+"n": "4.-5. aralık: insizyon, künt diseksiyon, parmakla kontrol."
+},
+{
+"h": "Ardından her zaman tüp",
+"d": [
+"Göğüs tüpü · travmada 28-32 Fr",
+"veya spontansa 14 Fr veya daha geniş"
+],
+"n": "Bilinci açıksa %1 lidokain en fazla 3 mg/kg. Su altı drenajı."
+},
+{
+"h": "Ağrı",
+"d": [
+"Fentanil · 25-50 mcg yavaş IV"
+],
+"n": "TA düzelince."
+}
+],
+"warn": [
+"Grafi beklemek",
+"Kısa standart kanül: plevraya ulaşmaz",
+"İğneyi kesin tedavi sanmak: dakikalar içinde kıvrılır",
+"Dekompresyondan önce pozitif basınçlı ventilasyon"
+],
+"call": [
+"Her vaka → dekompresyondan sonra cerrahi veya YBÜ",
+"Sürekli masif hava kaçağı → bronş yaralanması, göğüs cerrahisi"
+],
+"out": [
+"TA ve SpO₂ dakikalar içinde düzelir",
+"Tüpte osilasyon veya hava kabarcığı var",
+"Akciğer grafisi: yeri",
+"Kötüleşirse yeniden kontrol: tüp kıvrıldı mı?"
+],
+"kw": [
+"şok",
+"solunum sesi alınamıyor",
+"iğne dekompresyonu",
+"travma",
+"ventilatördeki hasta"
+],
+"ref": "ATLS 10th edition, BTS 2023 Pleural Disease, ERC 2025"
+},
+{
+"id": "031",
+"sp": "pneumo",
+"t": "Hemoptizi",
+"s": "Öksürükle gelen kan: öldüren hacim değil, hava yoludur",
+"sev": "high",
+"k": [
+[
+"> 200 ml/24 saat",
+"veya herhangi bir solunum sıkıntısı = masif"
+],
+[
+"Kanayan taraf",
+"altta"
+],
+[
+"≥ 8.0",
+"entübe edilecekse tüp boyu"
+]
+],
+"ask": [
+"Hemogram, koagülasyon, kreatinin, cross-match, tam idrar tahlili",
+"Akciğer grafisi, sonra BT anjiyografi",
+"SpO₂, kan gazı",
+"TB ve kültür için balgam",
+"Antikoagülan? Kaynak burun veya mide mi?"
+],
+"pearl": "Ölüm asfiksiden olur: 150 ml pıhtı hava yollarını doldurabilir.",
+"steps": [
+{
+"h": "Sağlam akciğeri koru",
+"d": [
+"Kanayan taraf altta kalacak şekilde yatır"
+],
+"n": "Oksijen, aspirasyon, iki geniş damar yolu. TB olasıysa izole et."
+},
+{
+"h": "Traneksamik asit",
+"d": [
+"Nebülize traneksamik asit · 8 saatte bir 500 mg"
+],
+"n": "100 mg/ml'likten 5 ml, dilüe etmeden. En iyi kanıt masif olmayan kanamadadır. Alternatif: 1 g IV, 10 dk'da."
+},
+{
+"h": "Antikoagülanı geri çevir",
+"d": [
+"Varfarin: K vitamini · 10 mg IV, 20-30 dk'da + 4F-PCC · 25-50 ünite/kg IV"
+],
+"n": "PCC yok: plazma 15 ml/kg. DOAK ve hayati tehlike: özgül antidot veya 4F-PCC 50 ünite/kg."
+},
+{
+"h": "Masif: entübe et",
+"d": [
+"Ketamin · 1 mg/kg IV",
+"Roküronyum · 1,2 mg/kg IV"
+],
+"n": "Bronkoskopi için tüp ≥ 8,0. Sol kanama: sağ ana bronş; sağ kanama: sol."
+},
+{
+"h": "Kanamayı durdur",
+"d": [
+"Bronşiyal arter embolizasyonu",
+"Bronkoskopi"
+]
+}
+],
+"warn": [
+"Kanayan akciğer üstte düz yatırmak",
+"Hava yolu korunmadan derin sedasyon veya öksürük baskılama",
+"Pıhtıyla tıkanan dar tüp",
+"Sigara içende kanlı balgamı görüntüleme ve takip olmadan taburcu etmek"
+],
+"call": [
+"Masif veya solunum sıkıntısı → YBÜ, girişimsel radyoloji, göğüs cerrahisi"
+],
+"out": [
+"Kanama hacmi ölçüldü",
+"4-6 saatte hemoglobin tekrarlandı",
+"Kanama tarafı kaydedildi",
+"Minör: BT ve göğüs hastalıkları randevusu alındı"
+],
+"kw": [
+"kan tükürme, hemoptizi",
+"TB, verem",
+"bronşektazi",
+"akciğer kanseri"
+],
+"ref": "Wand 2018 (CHEST, nebulized tranexamic acid); local protocol"
+},
+{
+"id": "032",
+"sp": "pneumo",
+"t": "Plevral efüzyon ve ampiyem",
+"s": "Yeni efüzyon: ponksiyon yap; enfekte: drene et",
+"sev": "high",
+"k": [
+[
+"pH ≤ 7,2",
+"drene et"
+],
+[
+"Pü",
+"drene et, pH gerekmez"
+],
+[
+"≤ 1,5 L",
+"drenaj seansı başına"
+]
+],
+"ask": [
+"Yeri işaretlemek için toraks USG",
+"Sıvı: pH (kan gazı enjektörü), protein, LDH, glukoz, hücre, Gram, kültür, sitoloji",
+"Light kriterleri için serum protein ve LDH",
+"Ateş varsa kan kültürü",
+"Lokülasyon varsa kontrastlı BT"
+],
+"pearl": "Bilateral efüzyon, kalp yetmezliği, ateş yok: önce diüretik.",
+"steps": [
+{
+"h": "Tanısal ponksiyon",
+"d": [
+"%1 lidokain · en fazla 3 mg/kg lokal",
+"21 G iğne, 50 ml"
+],
+"n": "USG eşliğinde, kotun üst kenarından."
+},
+{
+"h": "Eksüda + enfeksiyon: antibiyotik",
+"d": [
+"Seftriakson · günde 2 g IV",
+"+ Metronidazol · 8 saatte bir 500 mg IV"
+],
+"n": "Alternatif: ampisilin-sulbaktam 6 saatte bir 3 g IV. Aminoglikozid yok."
+},
+{
+"h": "Hastane kaynaklı",
+"d": [
+"Piperasilin-tazobaktam · 6 saatte bir 4,5 g IV",
+"+ Vankomisin · 25-30 mg/kg IV bir kez, maks 3 g"
+],
+"n": "Vankomisin ≤ 1 g/sa."
+},
+{
+"h": "Pü, pH ≤ 7,2 veya glukoz < 60 mg/dL (3,3 mmol/L)",
+"d": [
+"Göğüs tüpü · 12-14 Fr"
+],
+"n": "6 saatte bir 20-30 ml SF ile yıka."
+},
+{
+"h": "Drene olmuyor, septik",
+"d": [
+"Alteplaz · 10 mg + dornaz alfa · 5 mg intraplevral"
+],
+"n": "Her biri 30 ml SF içinde, 1 saat klemple, 3 gün günde iki kez. Yalnızca uzman."
+}
+],
+"warn": [
+"Ampiyemi yalnızca antibiyotikle tedavi etmek",
+"> 1,5 L'yi hızla boşaltmak: reekspansiyon ödemi",
+"pH enjektöründe hava veya lidokain: yanlış sonuç",
+"USG'siz kör ponksiyon"
+],
+"call": [
+"Ampiyem veya komplike efüzyon → göğüs hastalıkları",
+"5-7. günde süren sepsis veya koleksiyon → göğüs cerrahisi",
+"Ani kanlı efüzyon → hemotoraks, cerrahi"
+],
+"out": [
+"Sonrasında grafi veya USG",
+"Drenaj miktarı kaydedildi",
+"Sıvı sonuçları takip edildi",
+"Tromboprofilaksi"
+],
+"kw": [
+"plevra sıvısı",
+"parapnömonik",
+"torasentez",
+"matite",
+"pü, irin"
+],
+"ref": "BTS 2023 Pleural Disease"
+},
+{
+"id": "033",
+"sp": "pneumo",
+"t": "Üst hava yolu obstrüksiyonu ve boğulma",
+"s": "Konuşamıyor, stridor, sessiz öksürük",
+"sev": "max",
+"k": [
+[
+"5 + 5",
+"sırta vuru, karına bası"
+],
+[
+"Sessiz öksürük",
+"tam obstrüksiyon"
+],
+[
+"6,0 tüp",
+"bistüri-buji ile giriş"
+]
+],
+"ask": [
+"Yabancı cisim, alerji, enfeksiyon, yanık, tümör veya travma mı?",
+"Konuşuyor mu? Öksürüyor mu? Salyası akıyor mu?",
+"SpO₂ (geç bulgu)",
+"Boyun grafisi veya BT yalnızca stabilse ve refakatle"
+],
+"pearl": "Salya akması, öne eğilip oturma ve boğuk ses epiglottittir: yatırma, boğazı zorla muayene etme.",
+"steps": [
+{
+"h": "Yabancı cisim, etkili öksürük",
+"d": [],
+"n": "Öksürmeye teşvik et. Müdahale etme."
+},
+{
+"h": "Etkisiz öksürük, bilinç açık",
+"d": [
+"5 sırta vuru, sonra 5 karına bası"
+],
+"n": "Tekrarla. Gebe veya aşırı obez: göğse bası."
+},
+{
+"h": "Bilinç kapalı",
+"d": [
+"KPR"
+],
+"n": "Her soluktan önce bak, yalnızca görünen cismi çıkar. Laringoskop + Magill forseps."
+},
+{
+"h": "Ödem: alerjik, enfeksiyöz, yanık",
+"d": [
+"Nebülize adrenalin · 5 mg",
+"Deksametazon · 10 mg IV"
+],
+"n": "Adrenalin: 1 mg/ml'likten 5 ml, dilüe etmeden. Anafilaksi: önce 0,5 mg IM."
+},
+{
+"h": "Epiglottit",
+"d": [
+"Seftriakson · 2 g IV, 30 dk'da"
+],
+"n": "Uyanık entübasyon, boyun hazır."
+},
+{
+"h": "Entübe edilemiyor, oksijenlenemiyor",
+"d": [
+"Bistüriyle krikotirotomi"
+],
+"n": "10 numara bistüri, buji, kaflı 6,0 tüp."
+}
+],
+"warn": [
+"Kör parmakla temizleme: cismi derine iter",
+"Boyun hazır değilken sedasyon veya paralizi",
+"Krikotirotomi yerine tekrarlayan entübasyon denemeleri",
+"Karına basıdan sonra muayenesiz taburcu etmek"
+],
+"call": [
+"Stridor → hasta başında anestezi ve KBB, ameliyathane",
+"Yabancı cisim sonrası süren öksürük veya hışıltı → bronkoskopi"
+],
+"out": [
+"SpO₂ ve ses normal",
+"Akciğerler simetrik",
+"Karına basıdan sonra batın muayene edildi",
+"Krikotirotomi seti yatak başında"
+],
+"kw": [
+"yabancı cisim",
+"stridor",
+"Heimlich",
+"epiglottit",
+"krikotirotomi"
+],
+"ref": "AHA 2025, ERC 2025, DAS 2015"
+},
+{
+"id": "034",
+"sp": "shock",
+"t": "Kardiyak arrest: VF veya nabızsız VT",
+"s": "Şoklanabilir ritim: defibrilasyon hayat kurtarır",
+"sev": "max",
+"k": [
+[
+"120-200 J",
+"bifazik (monofazik 360)"
+],
+[
+"1 mg",
+"3-5 dk'da bir adrenalin"
+],
+[
+"300 mg",
+"amiodaron, sonra 150 mg"
+]
+],
+"ask": [
+"2 dk'da bir ritim kontrolü, ara < 10 sn",
+"Kapnografi",
+"İlk örnekten K⁺ ve kan şekeri",
+"EKO yalnızca aralarda",
+"Tanıklı mı? Süre?"
+],
+"pearl": "Bası sürerken şarj et. Şoktan önceki her ara sağkalımı düşürür.",
+"steps": [
+{
+"h": "KPR ve şok",
+"d": [
+"Defibrilasyon · 120-200 J bifazik"
+],
+"n": "Cihazın dozunu kullan; bilinmiyorsa maksimum. Hemen KPR'ye dön: 100-120/dk, 5-6 cm derinlik, entübe olana kadar 30:2."
+},
+{
+"h": "2 dk KPR, 2. şok, IV/IO yol",
+"d": [
+"Adrenalin · 1 mg IV"
+],
+"n": "2. (AHA) veya 3. (ERC) şoktan sonra. 3-5 dk'da bir. 20 ml ile yıka."
+},
+{
+"h": "3. şoktan sonra",
+"d": [
+"Amiodaron · 300 mg IV bolus",
+"veya lidokain · 1-1,5 mg/kg IV"
+],
+"n": "5. şoktan sonra ikinci doz: amiodaron 150 mg veya lidokain 0,5-0,75 mg/kg."
+},
+{
+"h": "Torsades",
+"d": [
+"Magnezyum sülfat · 2 g IV bolus"
+]
+},
+{
+"h": "3 şoktan sonra dirençli",
+"d": [],
+"n": "Pedleri anteroposteriora al. Çift ardışık şok, ECPR düşün."
+},
+{
+"h": "Geri döndürülebilir nedenler",
+"d": [],
+"n": "Önce koroner tromboz; sonra hipoksi, K⁺, hipotermi, PE, toksinler."
+}
+],
+"warn": [
+"Şoktan hemen sonra nabız bakmak",
+"VF'de ilk şoktan önce adrenalin",
+"Entübasyon için basıya ara vermek",
+"Hiperventilasyon: tüple 10 soluk/dk"
+],
+"call": [
+"Dirençli VF → erken ECMO veya anjiyo laboratuvarı",
+"ST elevasyonuyla ROSC → anjiyo laboratuvarı"
+],
+"out": [
+"Şok ve ilaç saatleri kaydedildi",
+"ETCO₂ ≥ 10 mmHg, ideali > 20",
+"2 dk'da bir bası yapan değiştirildi",
+"ROSC protokolü hazır"
+],
+"kw": [
+"ventriküler fibrilasyon",
+"defibrilasyon",
+"KPR",
+"mavi kod",
+"ileri yaşam desteği, ACLS"
+],
+"ref": "AHA 2025, ERC 2025",
+"ecg": [
+[
+"VF",
+"vf"
+],
+[
+"Nabızsız VT",
+"vt"
+]
+]
+},
+{
+"id": "035",
+"sp": "shock",
+"t": "Kardiyak arrest: asistoli veya NEA",
+"s": "Şoklanamaz ritim: nedeni bul",
+"sev": "max",
+"k": [
+[
+"1 mg",
+"mümkün olan en kısa sürede adrenalin"
+],
+[
+"4 H, 4 T",
+"nedeni bul"
+],
+[
+"< 10 mmHg",
+"20. dk'da ETCO₂: kötü prognoz"
+]
+],
+"ask": [
+"İki derivasyonda doğrula, amplitüdü artır, kablolar takılı",
+"Kan gazı: K⁺, kan şekeri, hemoglobin, pH",
+"Aralarda EKO: tamponad, RV, hareket",
+"ETCO₂",
+"Öykü: diyaliz, travma, ilaç, pıhtı"
+],
+"pearl": "Dar QRS'li NEA mekanik neden (kan kaybı, tamponad, pnömotoraks, PE), geniş QRS ise K⁺ veya toksin düşündürür.",
+"steps": [
+{
+"h": "KPR",
+"d": [],
+"n": "100-120/dk, 5-6 cm, 30:2 veya entübeyse 10 soluk/dk. 2 dk'da bir ritim."
+},
+{
+"h": "Hemen adrenalin",
+"d": [
+"Adrenalin · 1 mg IV veya IO"
+],
+"n": "3-5 dk'da bir. 20 ml ile yıka."
+},
+{
+"h": "Hipovolemi, hipoksi",
+"d": [
+"Dengeli kristaloid · 1000 ml IV hızlı veya kan",
+"Oksijen %100"
+]
+},
+{
+"h": "Hiperkalemi",
+"d": [
+"%10 kalsiyum klorür · 10 ml IV bolus",
+"veya %10 kalsiyum glukonat · 30 ml IV bolus",
+"Sodyum bikarbonat · 50 mEq IV"
+],
+"n": "Kalsiyum ile bikarbonat arasında hattı yıka. Sonra regüler insülin 10 ünite + dekstroz 25 g IV."
+},
+{
+"h": "Tansiyon pnömotoraks, tamponad",
+"d": [
+"Parmak torakostomi",
+"Perikardiyosentez"
+]
+},
+{
+"h": "Tromboz, toksinler",
+"d": [
+"PE: alteplaz · 50 mg IV bolus"
+],
+"n": "15. dk'da tekrarlanabilir; KPR 60-90 dk. Toksinler: antidot."
+}
+],
+"warn": [
+"Asistoliyi şoklamak",
+"Atropin: artık önerilmiyor",
+"Nedensiz rutin bikarbonat veya kalsiyum",
+"Hipotermi, zehirlenme veya PE'de erken bırakmak"
+],
+"call": [
+"Tedavi edemediğin geri döndürülebilir neden → hemen uzman veya ECMO",
+"Gebe ≥ 20 hafta → uterusu yana it, 5. dk'ya kadar sezaryen"
+],
+"out": [
+"Her H ve T sesli kontrol edildi",
+"Durdurma kararında ekip hemfikir",
+"Aile bilgilendirildi",
+"Saatler kaydedildi"
+],
+"kw": [
+"asistoli",
+"NEA",
+"KPR",
+"geri döndürülebilir nedenler",
+"mavi kod"
+],
+"ref": "AHA 2025, ERC 2025"
+},
+{
+"id": "036",
+"sp": "shock",
+"t": "Dolaşım döndükten sonra (ROSC)",
+"s": "Nabız geri geldi: ilk saat beyni korur",
+"sev": "max",
+"k": [
+[
+"OAB ≥ 65",
+"mmHg, sistolik > 90"
+],
+[
+"32-37,5 °C",
+"ve ateş yok"
+],
+[
+"PaCO₂ 35-45",
+"mmHg"
+]
+],
+"ask": [
+"12 derivasyonlu EKG, ideali ROSC'tan ≥ 8 dk sonra",
+"Kan gazı, K⁺, kan şekeri, laktat, troponin",
+"EKO ve akciğer grafisi",
+"Beyin BT, neden belirsizse toraks-pelvis BT",
+"Komadaysa EEG"
+],
+"pearl": "İlk saatlere bakarak prognoz verme: sedasyonsuz, normotermiden sonra en az 72 saat bekle.",
+"steps": [
+{
+"h": "Hava yolu ve ventilasyon",
+"d": [
+"Oksijen %100, sonra SpO₂ %94-98"
+],
+"n": "AHA 2025 %90-98'i kabul eder. Hız 10/dk, PaCO₂'ye göre ayarla."
+},
+{
+"h": "Kan basıncı",
+"d": [
+"Noradrenalin · 0,05-0,1 mcg/kg/dk IV",
+"Dengeli kristaloid · 250-500 ml IV"
+],
+"n": "Noradrenalin 250 ml %5 dekstroz içinde 8 mg (32 mcg/ml)."
+},
+{
+"h": "Koroner neden",
+"d": [],
+"n": "ST elevasyonu → hemen anjiyografi. Yoksa ve stabilse: bekleyebilir."
+},
+{
+"h": "Komada: ısıyı kontrol et",
+"d": [
+"Hedef 32-37,5 °C"
+],
+"n": "≥ 36 saat sabit hedef. Hızlı soğuk SF infüzyonundan kaçın."
+},
+{
+"h": "Sedatize et, nöbet açısından izle",
+"d": [
+"Propofol · 5-50 mcg/kg/dk IV",
+"Nöbet: levetirasetam · 60 mg/kg IV, 15 dk'da"
+],
+"n": "Levetirasetam maks 4500 mg, 100 ml içinde. Profilaksi yok."
+},
+{
+"h": "Aritmik arrest",
+"d": [
+"Amiodaron · 6 saat 1 mg/dk IV"
+],
+"n": "Yalnızca VT/VF tekrarlarsa; sonra 0,5 mg/dk."
+}
+],
+"warn": [
+"Hiperventilasyon: beyin iskemisi",
+"FiO₂'yi saatlerce %100'de tutmak",
+"Tedavi edilmeyen ateş",
+"İlk saatlerde tedaviyi sonlandırmak"
+],
+"call": [
+"Her vaka → YBÜ",
+"ST elevasyonu, şok veya tekrarlayan VT/VF → anjiyo laboratuvarı"
+],
+"out": [
+"Kan şekeri 70-180 mg/dL (4-10 mmol/L)",
+"Tüp yeri ve ETCO₂",
+"Sürekli ısı takibi",
+"Baş 30° yukarıda"
+],
+"kw": [
+"kardiyak arrest sonrası bakım",
+"hedeflenmiş sıcaklık yönetimi",
+"koma",
+"nabzın geri dönmesi"
+],
+"ref": "AHA 2025, ERC/ESICM 2025"
+},
+{
+"id": "037",
+"sp": "shock",
+"t": "Anafilaksi",
+"s": "Cilt + hava yolu, solunum veya dolaşım tutulumu ya da hipotansiyon",
+"sev": "max",
+"k": [
+[
+"0,5 mg IM",
+"adrenalin, uyluk dış yüzü"
+],
+[
+"5-15 dk",
+"yanıt yoksa tekrarla"
+],
+[
+"Cilt bulgusu yok",
+"en fazla %20'sinde"
+]
+],
+"ask": [
+"Klinik tanı: tetkik gerekmez",
+"SpO₂, TA, EKG monitörizasyonu",
+"Tetikleyici: gıda, ilaç, böcek sokması, lateks",
+"Varsa 1-2. saatte (en geç 4 saat) triptaz"
+],
+"pearl": "İnsanlar adrenalinden değil, geç adrenalinden ölür.",
+"steps": [
+{
+"h": "Önce adrenalin",
+"d": [
+"Adrenalin · 0,5 mg IM, uyluk dış yüzü"
+],
+"n": "1 mg/ml'likten 0,5 ml. 5-15 dk'da bir tekrarla."
+},
+{
+"h": "Pozisyon ver, tetikleyiciyi uzaklaştır",
+"d": [
+"Oksijen · 10-15 L/dk"
+],
+"n": "Sırtüstü, bacaklar yukarıda; nefes darlığı varsa oturur; gebeyse sol yan."
+},
+{
+"h": "Hipotansif",
+"d": [
+"%0,9 NaCl · 1000 ml IV hızlı"
+],
+"n": "Yanıta göre tekrarla."
+},
+{
+"h": "Bronkospazm veya stridor",
+"d": [
+"Nebülize salbutamol · 2,5-5 mg",
+"Stridor: nebülize adrenalin · 5 mg"
+],
+"n": "IM adrenaline ek olarak."
+},
+{
+"h": "2 IM dozdan sonra yanıt yok",
+"d": [
+"Adrenalin · 0,05-0,1 mcg/kg/dk IV"
+],
+"n": "250 ml %5 dekstroz içinde 4 mg (16 mcg/ml): 70 kg = 13-26 ml/sa. Titre et. Beta bloker alıyorsa: glukagon 1-2 mg IV, 5 dk'da, sonra 5-15 mcg/dk."
+},
+{
+"h": "Ancak bunlardan sonra",
+"d": [
+"Setirizin · 10 mg PO",
+"Hidrokortizon · 200 mg IV"
+],
+"n": "İsteğe bağlı. Şoku tedavi etmezler."
+}
+],
+"warn": [
+"Adrenalin yerine antihistaminik veya steroid",
+"Nabız varken 1 mg adrenalin IV bolus",
+"Hastayı aniden ayağa kaldırmak veya oturtmak: arrest",
+"SC veya deltoide enjeksiyon: yavaş emilim"
+],
+"call": [
+"> 2 doz adrenalin, stridor veya süren hipotansiyon → YBÜ, infüzyon, hava yolu"
+],
+"out": [
+"≥ 6 saat, ağırsa veya > 2 dozsa ≥ 12 saat gözlendi",
+"Adrenalin oto-enjektörü reçete edildi",
+"Tetikleyici kaydedildi",
+"Alerji polikliniğine yönlendirme"
+],
+"kw": [
+"alerjik reaksiyon",
+"ürtiker, kurdeşen",
+"anjiyoödem",
+"arı sokması",
+"hipotansiyon"
+],
+"ref": "WAO 2020, Resuscitation Council UK 2021, ERC 2025"
+},
+{
+"id": "038",
+"sp": "shock",
+"t": "Ayrımlanmamış şok",
+"s": "Hipotansiyon veya hipoperfüzyon, neden bilinmiyor",
+"sev": "max",
+"k": [
+[
+"OAB ≥ 65",
+"mmHg, ilk hedef"
+],
+[
+"Laktat > 2",
+"mmol/L veya soğuk cilt"
+],
+[
+"4 tip",
+"boş, pompa, tıkanma, kaçak"
+]
+],
+"ask": [
+"USG: kalp, VKİ, akciğer, batın, aort",
+"12 derivasyonlu EKG",
+"Kan gazı, laktat, K⁺, kan şekeri, hemogram, kreatinin, troponin, koagülasyon",
+"Gebelik testi, cross-match, kültürler"
+],
+"pearl": "Şok indeksi (kalp hızı ÷ sistolik) ≥ 0,9, TA hâlâ normal görünürken şoku yakalar.",
+"steps": [
+{
+"h": "Oksijen, 2 geniş damar yolu, monitör",
+"d": [
+"Dengeli kristaloid · 250-500 ml IV, 10-15 dk'da"
+],
+"n": "Her bolustan sonra yeniden değerlendir. Akciğer ıslaksa verme."
+},
+{
+"h": "OAB < 65: bekleme",
+"d": [
+"Noradrenalin · 0,05-0,1 mcg/kg/dk IV"
+],
+"n": "250 ml %5 dekstroz içinde 8 mg (32 mcg/ml). Başlamak için iyi bir periferik ven yeterli."
+},
+{
+"h": "Boş kalp, kollabe VKİ",
+"d": [],
+"n": "Kan kaybı veya dehidratasyon: kan veya sıvı; ektopik, anevrizma, GİS kanaması ara."
+},
+{
+"h": "Kötü kontraktilite, B çizgileri",
+"d": [
+"Dobutamin · 2,5-5 mcg/kg/dk IV"
+],
+"n": "Kardiyojenik: EKG, anjiyo laboratuvarı."
+},
+{
+"h": "Dolu VKİ, temiz akciğer",
+"d": [],
+"n": "Obstrüktif: tansiyon pnömotoraks → dekomprese et; tamponad → drene et; PE → lizis."
+},
+{
+"h": "Sıcak, hiperdinamik",
+"d": [
+"Anafilaksiyse adrenalin · 0,5 mg IM",
+"Sepsisse piperasilin-tazobaktam · 4,5 g IV"
+],
+"n": "Adrenal kriz de olabilir: hidrokortizon 100 mg IV."
+}
+],
+"warn": [
+"Kalbe bakmadan litrelerce sıvı",
+"Anstabil hastayı plansız BT'ye göndermek",
+"Gebelik, GİS kanaması ve adrenal krizi unutmak",
+"Hipertansif veya beta bloker alan hastada normal TA"
+],
+"call": [
+"Vazopressör gerekiyor veya laktat ≥ 4 → YBÜ",
+"Kanama, tamponad veya STEMI → cerrahi veya anjiyo laboratuvarı"
+],
+"out": [
+"Şok tipi yazıldı",
+"2. saatte laktat",
+"İdrar ≥ 0,5 ml/kg/sa",
+"Kapiller dolum ≤ 3 sn"
+],
+"kw": [
+"hipotansiyon",
+"RUSH",
+"laktat",
+"hipoperfüzyon",
+"soğuk ekstremite"
+],
+"ref": "ESICM 2025 Shock and Hemodynamic Monitoring, SSC 2026"
+},
+{
+"id": "039",
+"sp": "shock",
+"t": "Septik şok: vazopressörler",
+"s": "İlk sıvılara rağmen OAB < 65 olan sepsis",
+"sev": "max",
+"k": [
+[
+"OAB 65",
+"yaş ≥ 65 ise 60-65"
+],
+[
+"30 ml/kg",
+"ilk 3 saatte kristaloid"
+],
+[
+"0,03 ünite/dk",
+"vazopressin, sabit doz"
+]
+],
+"ask": [
+"Şimdi ve 2. saatte laktat",
+"Geciktirmeyecekse antibiyotikten önce kan kültürü",
+"Kreatinin, bilirubin, trombosit, koagülasyon",
+"EKO: LV fonksiyonu, VKİ",
+"Kaynağın görüntülenmesi"
+],
+"pearl": "Noradrenalini hemen periferik venden başla: santral yol beklemek organ kaybettirir.",
+"steps": [
+{
+"h": "1 saat içinde antibiyotik, sıvılar gidiyor",
+"d": [
+"Dengeli kristaloid · 30 ml/kg IV"
+],
+"n": "500 ml'lik boluslarla, her seferinde yeniden değerlendirerek."
+},
+{
+"h": "İlk",
+"d": [
+"Noradrenalin · 0,05-0,1 mcg/kg/dk IV"
+],
+"n": "250 ml %5 dekstroz içinde 8 mg (32 mcg/ml): 70 kg = 7-13 ml/sa. 2-5 dk'da bir artır."
+},
+{
+"h": "Noradrenalin ≥ 0,25 mcg/kg/dk: ekle",
+"d": [
+"Vazopressin · 0,03 ünite/dk IV"
+],
+"n": "100 ml %0,9 NaCl içinde 20 ünite (0,2 ünite/ml): 9 ml/sa. Titre etme."
+},
+{
+"h": "Aynı eşik ≥ 4 saat sürerse: steroid",
+"d": [
+"Hidrokortizon · 6 saatte bir 50 mg IV"
+]
+},
+{
+"h": "Hâlâ OAB < 65",
+"d": [
+"Adrenalin · 0,05-0,5 mcg/kg/dk IV"
+],
+"n": "250 ml %5 dekstroz içinde 4 mg (16 mcg/ml): 70 kg için 13 ml/sa ile başla. Laktatı yükseltir."
+},
+{
+"h": "Kötü LV fonksiyonu, soğuk cilt",
+"d": [
+"Dobutamin · 2,5-10 mcg/kg/dk IV"
+],
+"n": "250 ml %5 dekstroz içinde 250 mg (1 mg/ml). Veya tek başına adrenalin."
+}
+],
+"warn": [
+"Dopamin: daha çok aritmi",
+"Yanıtı kontrol etmeden sıvıya devam etmek",
+"Kaynağı drene etmeden vazopressör",
+"Elden periferik yol: ekstravazasyon"
+],
+"call": [
+"Her vaka → YBÜ",
+"Apse, obstrüksiyon veya nekroz → en kısa sürede kaynak kontrolü"
+],
+"out": [
+"Damar yolu yeri saatte bir kontrol edildi",
+"Kapiller dolum ≤ 3 sn",
+"İdrar ≥ 0,5 ml/kg/sa",
+"Mümkün olunca arter kanülü ve santral yol"
+],
+"kw": [
+"sepsis",
+"noradrenalin",
+"vazopressin",
+"hipotansiyon",
+"laktat"
+],
+"ref": "SSC 2026, SSC 2021"
+},
+{
+"id": "040",
+"sp": "shock",
+"t": "Kardiyojenik şok",
+"s": "Pompa yetmezliği ve hipoperfüzyonla sistolik < 90",
+"sev": "max",
+"k": [
+[
+"Sistolik < 90",
+"30 dk boyunca veya vazopressör"
+],
+[
+"Anjiyo laboratuvarı",
+"infarktüsse, hemen"
+],
+[
+"OAB ≥ 65",
+"mmHg hedef"
+]
+],
+"ask": [
+"12 derivasyonlu EKG: STEMI mi?",
+"EKO: LV, RV, kapaklar, tamponad, septum rüptürü",
+"Laktat, kan gazı, troponin, kreatinin, K⁺",
+"Akciğer grafisi veya akciğer USG"
+],
+"pearl": "Soğuk ve ıslak tipiktir ama üçte birinde akciğer temizdir: cilde ve laktata bak.",
+"steps": [
+{
+"h": "İnfarktüs: reperfüze et",
+"d": [
+"Aspirin · 162-325 mg çiğnetilerek",
+"Heparin · 70-100 ünite/kg IV"
+],
+"n": "Gecikme ne olursa olsun sorumlu artere acil PKG."
+},
+{
+"h": "Konjesyon yok",
+"d": [
+"%0,9 NaCl · 250 ml IV, 10-15 dk'da"
+],
+"n": "Yalnızca bir kez, sonra yeniden değerlendir."
+},
+{
+"h": "OAB < 65",
+"d": [
+"Noradrenalin · 0,05-0,1 mcg/kg/dk IV"
+],
+"n": "250 ml %5 dekstroz içinde 8 mg (32 mcg/ml)."
+},
+{
+"h": "Düşük debi sürüyor",
+"d": [
+"Dobutamin · 2,5 mcg/kg/dk IV",
+"veya milrinon · 0,125-0,5 mcg/kg/dk IV"
+],
+"n": "Dobutamin 250 ml'de 250 mg (1 mg/ml), en fazla 20. Milrinon 100 ml'de 20 mg (0,2 mg/ml), bolus yok; böbrek yetmezliğinde azalt."
+},
+{
+"h": "Konjesyonlu, perfüzyon düzelince",
+"d": [
+"Furosemid · 40-80 mg IV"
+],
+"n": "Uyanıksa NIMV; tükenmişse entübe et."
+},
+{
+"h": "Ritim",
+"d": [
+"Senkronize kardiyoversiyon veya pacing"
+],
+"n": "Şokun nedeni hızlı AF, VT veya bloksa."
+}
+],
+"warn": [
+"Şokta beta bloker veya kalsiyum kanal blokeri",
+"Sistolik < 80 iken tek başına dobutamin",
+"Tamponad, akut kapak yetmezliği veya septum rüptürünü atlamak",
+"Tam doz propofolle indüksiyon"
+],
+"call": [
+"Her vaka → YBÜ, anjiyo laboratuvarı, şok ekibi",
+"Yükselen laktat veya ikinci ilaç ihtiyacı → erken mekanik destek merkezi"
+],
+"out": [
+"2 saatte bir laktat",
+"Saatlik idrar",
+"EKO tekrarlandı",
+"Ekstremite perfüzyonu"
+],
+"kw": [
+"pompa yetmezliği",
+"infarktüs",
+"düşük debi",
+"soğuk ve ıslak",
+"inotroplar"
+],
+"ref": "ACC/AHA 2025 ACS, ESC 2021 Heart Failure"
+},
+{
+"id": "041",
+"sp": "shock",
+"t": "Hemorajik şok ve masif transfüzyon",
+"s": "Hipotansiyonla kanama veya şok indeksi ≥ 1",
+"sev": "max",
+"k": [
+[
+"1:1:1",
+"plazma, trombosit, eritrosit"
+],
+[
+"< 3 saat",
+"yaralanmadan itibaren traneksamik asit"
+],
+[
+"Sistolik 80-90",
+"kafa travması yoksa, kontrole kadar"
+]
+],
+"ask": [
+"Cross-match, hemogram, INR, fibrinojen, TEG veya ROTEM",
+"Kan gazı, laktat, iyonize kalsiyum, K⁺",
+"FAST, akciğer ve pelvis grafisi",
+"Gebelik testi",
+"Antikoagülan veya antiagregan?"
+],
+"pearl": "İlk hemoglobin normal olabilir: laktata ve şok indeksine güven.",
+"steps": [
+{
+"h": "Kanamayı durdur",
+"d": [
+"Doğrudan bası, turnike, pelvik kemer"
+],
+"n": "Sonra cerrahi, endoskopi veya embolizasyon."
+},
+{
+"h": "Masif transfüzyonu başlat",
+"d": [
+"O grubu eritrosit · 2-4 ünite IV",
+"Plazma ve trombosit · 1:1:1"
+],
+"n": "Doğurganlık çağındaysa O Rh negatif. Isıtıcı kullan. En az kristaloid."
+},
+{
+"h": "Travma veya postpartum < 3 saat",
+"d": [
+"Traneksamik asit · 1 g IV, 10 dk'da"
+],
+"n": "100 ml SF içinde. Travma: sonra 8 saatte 1 g. GİS kanamasında verme."
+},
+{
+"h": "Her 4 ünitede kalsiyum",
+"d": [
+"%10 kalsiyum glukonat · 30 ml IV",
+"veya %10 kalsiyum klorür · 10 ml IV"
+],
+"n": "5-10 dk'da. İyonize Ca²⁺ ≥ 1,1 mmol/L."
+},
+{
+"h": "Fibrinojen < 150 mg/dL (1,5 g/L)",
+"d": [
+"Fibrinojen konsantresi · 3-4 g IV",
+"veya kriyopresipitat · 10 ünite IV"
+],
+"n": "Postpartum: < 200 mg/dL."
+},
+{
+"h": "Antikoagülan alıyor",
+"d": [
+"Varfarin: 4F-PCC · 25-50 ünite/kg + K vitamini · 10 mg IV"
+],
+"n": "PCC yok: plazma 15 ml/kg. DOAK: antidot veya PCC 50 ünite/kg."
+}
+],
+"warn": [
+"Litrelerce SF: dilüsyon, asidoz, hipotermi",
+"Kafa travmasında permisif hipotansiyon: sistoliği ≥ 110 tut",
+"Anstabil hastayla BT",
+"Kalsiyumu unutmak"
+],
+"call": [
+"Başlatırken → cerrah, kan bankası, YBÜ, girişimsel radyoloji"
+],
+"out": [
+"Vücut ısısı > 36 °C",
+"Hemoglobin 7-9 g/dL, trombosit > 50.000",
+"30-60 dk'da bir Ca²⁺ ve K⁺",
+"Laktat düşüyor"
+],
+"kw": [
+"kanama",
+"travma",
+"kan transfüzyonu",
+"traneksamik asit",
+"şok indeksi"
+],
+"ref": "European Trauma Bleeding Guideline 2023, ATLS 10th edition, WHO 2017 PPH"
+},
+{
+"id": "042",
+"sp": "shock",
+"t": "Hipovolemik şok, hemorajik olmayan",
+"s": "Kusma, ishal, yanık, poliüri, üçüncü boşluk",
+"sev": "high",
+"k": [
+[
+"500-1000 ml",
+"ilk bolus"
+],
+[
+"≥ 0,5 ml/kg/sa",
+"idrar hedefi"
+],
+[
+"100 ml/kg",
+"ağır dehidratasyon, ilk 3 saat"
+]
+],
+"ask": [
+"Elektrolitler, kreatinin, üre, kan şekeri, keton",
+"Kan gazı, laktat",
+"Hemogram: yüksek hematokrit",
+"EKG: K⁺ değişiklikleri",
+"USG: kollabe VKİ, serbest sıvı yok"
+],
+"pearl": "Karın ağrılı görünürde dehidratasyon pankreatit, obstrüksiyon veya ketoasidoz olabilir: nedeni bul.",
+"steps": [
+{
+"h": "İki geniş damar yolu",
+"d": [
+"Dengeli kristaloid · 500-1000 ml IV, 15-30 dk'da"
+],
+"n": "Nabız, TA ve kapiller dolum düzelene kadar tekrarla. Yaşlı, kalp veya böbrek yetmezliği: her seferinde 250 ml."
+},
+{
+"h": "Şokla kolera benzeri ishal",
+"d": [
+"Ringer laktat · 30 ml/kg IV, 30 dk'da",
+"sonra 70 ml/kg, 2,5 saatte"
+],
+"n": "Hasta içebilir içmez oral rehidratasyona başla."
+},
+{
+"h": "İdrar çıkışı olunca potasyum",
+"d": [
+"Potasyum klorür · 10 mEq/sa IV"
+],
+"n": "500 ml içinde 20 mEq. Asla bolus değil."
+},
+{
+"h": "Kayıpları durdur",
+"d": [
+"Ondansetron · 4 mg IV, 2-5 dk'da"
+],
+"n": "QTc'ye bak. Ketoasidozsa insülin."
+},
+{
+"h": "30 ml/kg'a rağmen OAB < 65",
+"d": [
+"Noradrenalin · 0,05-0,1 mcg/kg/dk IV"
+],
+"n": "250 ml %5 dekstroz içinde 8 mg. Yeniden düşün: sepsis, kanama, adrenal kriz (hidrokortizon 100 mg IV)."
+}
+],
+"warn": [
+"Resüsitasyonda %5 dekstroz: damarda kalmaz",
+"Na⁺'u 24 saatte 8-10 mEq/L'den hızlı düzeltmek",
+"İdrar çıkışı veya K⁺ sonucundan önce potasyum",
+"Karın ağrılı yaşlıda gastroenterit varsaymak"
+],
+"call": [
+"30 ml/kg sonrası şok, K⁺ < 2,5 veya > 6 mEq/L ya da anüri → YBÜ"
+],
+"out": [
+"Ortostatik TA normal",
+"İdrar çıkışı var",
+"4-6 saatte elektrolitler tekrarlandı",
+"Oral sıvı tolere ediyor"
+],
+"kw": [
+"dehidratasyon",
+"ishal",
+"kusma",
+"kuru mukoza",
+"kolera"
+],
+"ref": "WHO Treatment of Diarrhoea 2005, ESICM 2025 Shock"
+},
+{
+"id": "043",
+"sp": "shock",
+"t": "Hızlı seri entübasyon",
+"s": "Dolu mideyle acil hava yolu",
+"sev": "max",
+"k": [
+[
+"3-5 dk",
+"preoksijenasyon"
+],
+[
+"1,2 mg/kg",
+"roküronyum"
+],
+[
+"2 deneme",
+"sonra supraglottik veya boyun"
+]
+],
+"ask": [
+"Zor hava yolu mu? LEMON, boyun işaretli",
+"TA: indüksiyondan önce resüsite et",
+"K⁺, diyaliz, yanık, felç: süksinilkolin yok",
+"Aspirasyon, buji, iki laringoskop, kapnograf"
+],
+"pearl": "Hipnotikten önce vazopressör hazır. Şok: yarım hipnotik, tam kas gevşetici.",
+"steps": [
+{
+"h": "Preoksijene et, baş 20-30° yukarıda",
+"d": [
+"Maksimum akımda rezervuarlı maske + nazal kanül 15 L/dk"
+],
+"n": "SpO₂ < %93: NIMV veya PEEP'li balon-maske."
+},
+{
+"h": "TA düşük veya sınırda",
+"d": [
+"Noradrenalin · 0,05-0,1 mcg/kg/dk IV",
+"veya fenilefrin · 100 mcg IV"
+],
+"n": "Fenilefrin 100 mcg/ml, 2-5 dk'da bir."
+},
+{
+"h": "Hipnotik: birini seç",
+"d": [
+"Ketamin · 1-2 mg/kg IV",
+"veya etomidat · 0,3 mg/kg IV",
+"veya propofol · 1,5-2 mg/kg IV"
+],
+"n": "Şok: ketamin 0,5-1 veya etomidat 0,15 mg/kg; propofol yok."
+},
+{
+"h": "Hemen ardından: kas gevşetici",
+"d": [
+"Roküronyum · 1,2 mg/kg IV",
+"veya süksinilkolin · 1-1,5 mg/kg IV"
+],
+"n": "60 sn bekle. Şok: roküronyum 1,2-1,6 mg/kg."
+},
+{
+"h": "Entübe et, doğrula",
+"d": [],
+"n": "Dalga formlu kapnografi. Derinlik kadında 21 cm, erkekte 23 cm."
+},
+{
+"h": "Başarısız",
+"d": [
+"Supraglottik araç, sonra bistüriyle krikotirotomi"
+],
+"n": "Oksijenasyon sürdürülemiyorsa."
+}
+],
+"warn": [
+"Hiperkalemi, miyopati, malign hipertermi veya > 24-72 saatlik yanık, ezilme ya da denervasyonda süksinilkolin",
+"Dalga formu yok = trakeada değil",
+"Aynı hekimin üçüncü ve dördüncü denemesi",
+"Uyanık ama paralize: roküronyum ketaminden uzun sürer"
+],
+"call": [
+"Öngörülen zor hava yolu → ilk ilaçtan önce anestezi",
+"Oksijenlenemiyor → krikotirotomi, bekleme"
+],
+"out": [
+"Kapnografi dalga formu",
+"2 dk'da bir TA",
+"Sedasyon 10 dk içinde başladı",
+"Grafi: tüp ve akciğerler"
+],
+"kw": [
+"RSI, hızlı ardışık entübasyon",
+"hava yolu",
+"entübasyon",
+"ketamin",
+"roküronyum"
+],
+"ref": "SCCM 2023 RSI, DAS 2015"
+},
+{
+"id": "044",
+"sp": "shock",
+"t": "Entübasyon sonrası sedasyon ve ayarlar",
+"s": "Tüp yerinde: sonraki 30 dakika",
+"sev": "high",
+"k": [
+[
+"6-8 ml/kg",
+"ideal vücut ağırlığı"
+],
+[
+"≤ 30 cmH₂O",
+"plato basıncı"
+],
+[
+"Önce ağrı",
+"sonra sedasyon"
+]
+],
+"ask": [
+"Sürekli dalga formlu kapnografi",
+"20-30 dk sonra kan gazı",
+"Akciğer grafisi: uç karinanın 3-5 cm üzerinde",
+"Plato basıncı, oto-PEEP",
+"Kaf 20-30 cmH₂O"
+],
+"pearl": "İdeal kilo (kg) = 50 (erkek) veya 45,5 (kadın) + 0,91 × (boy cm - 152,4).",
+"steps": [
+{
+"h": "Önce analjezi",
+"d": [
+"Fentanil · 50-100 mcg IV, sonra 25-200 mcg/sa"
+],
+"n": "100 ml %0,9 NaCl içinde 1000 mcg (10 mcg/ml): 2,5-20 ml/sa."
+},
+{
+"h": "Sedasyon, TA stabil",
+"d": [
+"Propofol · 5-50 mcg/kg/dk IV"
+],
+"n": "10 mg/ml, kullanıma hazır. 0,3-3 mg/kg/sa."
+},
+{
+"h": "Hipotansiyon",
+"d": [
+"Ketamin · 0,5-1 mg/kg/sa IV",
+"veya midazolam · 1-2 mg IV, sonra 0,02-0,1 mg/kg/sa"
+],
+"n": "Ketamin 250 ml'de 500 mg (2 mg/ml). Midazolam 50 ml'de 50 mg (1 mg/ml)."
+},
+{
+"h": "Standart ayarlar",
+"d": [],
+"n": "VT 6-8 ml/kg, hız 14-18, PEEP 5, FiO₂ 1,0, sonra SpO₂ %92-96 olacak şekilde azalt."
+},
+{
+"h": "Astım veya KOAH",
+"d": [],
+"n": "Hız 6-10, uzun ekspiryum, PEEP 0-5."
+},
+{
+"h": "Metabolik asidoz",
+"d": [],
+"n": "Hız 24-30: önceki solunumuna eşitle. ARDS: VT 6 ml/kg, daha yüksek PEEP."
+}
+],
+"warn": [
+"Sedasyonsuz paralize hasta",
+"Obezitede gerçek kiloya göre tidal volüm",
+"Ağır asidozda normal hız: arrest",
+"Ani desatürasyon: DOPE = yer değiştirme, tıkanma, pnömotoraks, ekipman"
+],
+"call": [
+"Her vaka → YBÜ",
+"Plato > 30 veya PaO₂/FiO₂ < 150 → yoğun bakım uzmanı, pron pozisyon"
+],
+"out": [
+"RASS hedefi yazıldı",
+"Baş 30° yukarıda, gastrik sonda",
+"Tüp derinliği kaydedildi",
+"Kan gazı tekrarlandı"
+],
+"kw": [
+"mekanik ventilasyon",
+"ventilatör",
+"sedasyon",
+"propofol",
+"fentanil"
+],
+"ref": "SCCM PADIS 2018, ATS/ESICM/SCCM 2017 ARDS"
+},
+{
+"id": "045",
+"sp": "shock",
+"t": "İşlemsel sedasyon",
+"s": "Acilde ağrılı işlem, spontan solunumda",
+"sev": "mod",
+"k": [
+[
+"2 kişi",
+"işlemi yapan + sedasyonu izleyen"
+],
+[
+"Kapnografi",
+"apneyi ilk yakalar"
+],
+[
+"Yarı doz",
+"yaşlı veya kırılgan hastada"
+]
+],
+"ask": [
+"Hava yolu, alerji, son öğün, önceki anestezi",
+"ASA sınıfı, kalp ve akciğer hastalığı, uyku apnesi",
+"Onam",
+"Balon-maske, aspirasyon, geri çeviren ilaçlar hazır"
+],
+"pearl": "Acil işlemi açlık için geciktirme: aspirasyon riskini tart.",
+"steps": [
+{
+"h": "Hazırlık",
+"d": [
+"Oksijen · nazal kanülle 2-4 L/dk"
+],
+"n": "EKG, SpO₂, ETCO₂, 5 dk'da bir TA."
+},
+{
+"h": "Ağrılı: kırık, çıkık",
+"d": [
+"Ketamin · 1 mg/kg IV, 1-2 dk'da"
+],
+"n": "5-10 dk sonra 0,5 mg/kg tekrarla. IM: 4 mg/kg. Kusma: ondansetron 4 mg IV."
+},
+{
+"h": "Kısa, kas gevşemesi",
+"d": [
+"Fentanil · 0,5-1 mcg/kg yavaş IV",
+"sonra propofol · 0,5-1 mg/kg IV"
+],
+"n": "Gerektikçe 3 dk'da bir propofol 0,5 mg/kg."
+},
+{
+"h": "Kardiyoversiyon",
+"d": [
+"Etomidat · 0,1-0,15 mg/kg IV",
+"veya midazolam · 1-2 mg IV"
+],
+"n": "Midazolam: 2-3 dk'da bir, olağan maks 5 mg; tam etki 3-5 dk alır."
+},
+{
+"h": "Apne",
+"d": [
+"Nalokson · 2-3 dk'da bir 0,1 mg IV",
+"Flumazenil · 0,2 mg IV, 15 sn'de"
+],
+"n": "Önce çene itme, uyarma, balon-maske. Flumazenil 1 dk'da bir, maks 1 mg; kronik benzodiazepin kullananda verme."
+}
+],
+"warn": [
+"İşlemi yapanın sedasyonu da izlemesi",
+"İlk doz tepe yapmadan üst üste doz vermek",
+"Hipotansiyonda propofol",
+"Ağrı bitince ayrılmak: apne işlemden sonra gelir"
+],
+"call": [
+"ASA ≥ III, zor hava yolu veya ağır uyku apnesi → anestezi",
+"CPAP ve çene itmeyle geçmeyen laringospazm → hemen hava yolu yardımı"
+],
+"out": [
+"Uyanık, konuşma ve vital bulgular bazal düzeyde",
+"Oda havasında SpO₂ önceki gibi",
+"Güvenle yürüyor, refakatçisi var",
+"24 saat araç kullanmak yok"
+],
+"kw": [
+"bilinçli sedasyon",
+"redüksiyon",
+"kardiyoversiyon",
+"ketamin",
+"propofol"
+],
+"ref": "ACEP 2018 Unscheduled Procedural Sedation, ASA 2018"
+},
+{
+"id": "046",
+"sp": "shock",
+"t": "Ürtikersiz anjiyoödem",
+"s": "Dudak, dil veya larinkste şişlik, kaşıntı ve kabarıklık yok",
+"sev": "max",
+"k": [
+[
+"Ürtiker plağı yok",
+"bradikinin düşün"
+],
+[
+"ADE inhibitörü",
+"en sık ilaç nedeni"
+],
+[
+"30 mg SC",
+"herediter atakta ikatibant"
+]
+],
+"ask": [
+"ADE inhibitörü, sakubitril, gliptin, alteplaz?",
+"Aile öyküsü, önceki ataklar, karın ağrısı",
+"Ses, salya, stridor, dil: fleksibl laringoskopi",
+"C4 (herediter formda düşük); şüphede triptaz"
+],
+"pearl": "Adrenalin, antihistaminik ve steroide yanıtsızlık zaten bradikinin lehine ipucudur.",
+"steps": [
+{
+"h": "Önce hava yolu",
+"d": [],
+"n": "Ses değişikliği, salya veya stridor: uyanık fiberoptik entübasyon, boyun krikotirotomiye hazır."
+},
+{
+"h": "Anafilaksi dışlanamıyor",
+"d": [
+"Adrenalin · 0,5 mg IM uyluk"
+],
+"n": "1 mg/ml'likten 0,5 ml. Şüphede asla esirgeme."
+},
+{
+"h": "Herediter: birini seç",
+"d": [
+"C1 inhibitör konsantresi · 20 ünite/kg yavaş IV",
+"veya ikatibant · 30 mg SC karın"
+],
+"n": "İkatibant: 6 saatte bir tekrarla, maks 3 doz/24 saat. Gebelik: C1 inhibitör."
+},
+{
+"h": "İkisi de yok",
+"d": [
+"Taze donmuş plazma · 2 ünite IV"
+],
+"n": "Yaklaşık 10-15 ml/kg. Nadiren şişliği artırabilir: hava yolu hazır."
+},
+{
+"h": "ADE inhibitörü",
+"d": [
+"Ömür boyu kes"
+],
+"n": "Destek tedavisi. İkatibantın tutarlı yararı gösterilmedi. Düşük kaliteli kanıt: traneksamik asit 1 g IV, 10 dk'da."
+}
+],
+"warn": [
+"Antihistaminik ve steroide güvenmek: burada işe yaramazlar",
+"Dil veya larinks ödemiyle eve göndermek",
+"Başka bir ADE inhibitörüne veya sakubitril-valsartana geçmek",
+"Kör tekrarlayan entübasyon denemeleri"
+],
+"call": [
+"Dil, ağız tabanı veya larinks → anestezi, KBB, YBÜ",
+"Herediter → alerji veya immünoloji"
+],
+"out": [
+"Belirgin gerileyene kadar gözle, ≥ 6-12 saat",
+"ADE inhibitörü alerji olarak kaydedildi",
+"C4 gönderildi",
+"Ses değişirse laringoskopi tekrarı"
+],
+"kw": [
+"dil şişmesi",
+"dudak şişmesi",
+"bradikinin",
+"herediter anjiyoödem",
+"enalapril"
+],
+"ref": "WAO/EAACI 2021 Hereditary Angioedema"
+}
+]

@@ -1,0 +1,2444 @@
+[
+{
+"id": "021",
+"sp": "pneumo",
+"t": "Astmaanfald, moderat til svært",
+"s": "Hvæsen og dyspnø, taler stadig og er vågen",
+"sev": "high",
+"k": [
+[
+"PEF ≤ 50 %",
+"svært anfald"
+],
+[
+"93-95%",
+"SpO₂-mål"
+],
+[
+"Inden for 1 time",
+"systemisk steroid"
+]
+],
+"ask": [
+"Peakflow før og efter behandling",
+"SpO₂, respirationsfrekvens, puls, accessoriske muskler",
+"Blodgas ved PEF < 50 % eller ingen respons",
+"Røntgen af thorax kun ved feber, asymmetri eller dårlig respons",
+"K⁺ ved gentagen salbutamol"
+],
+"pearl": "Normal PaCO₂ hos en forpustet astmatiker beroliger ikke: det betyder udmattelse.",
+"steps": [
+{
+"h": "Ilt",
+"d": [
+"Titrér til SpO₂ 93-95 %"
+]
+},
+{
+"h": "Bronkodilatator hver 20. min, 3 runder",
+"d": [
+"Salbutamol · 4-10 pust med spacer",
+"eller Salbutamol på forstøver · 2,5-5 mg"
+],
+"n": "Derefter hver 1.-4. time efter respons."
+},
+{
+"h": "Svært: tillæg til hver runde",
+"d": [
+"Ipratropium på forstøver · 0,5 mg"
+],
+"n": "Eller 4-8 pust à 20 mcg. De første 3 runder."
+},
+{
+"h": "Steroid inden for den første time",
+"d": [
+"Prednison · 40-50 mg p.o."
+],
+"n": "Kan ikke synke: hydrocortison 100 mg i.v. hver 6. time eller methylprednisolon 40 mg i.v."
+},
+{
+"h": "Fortsat svært efter 1 time",
+"d": [
+"Magnesiumsulfat · 2 g i.v. over 20 min"
+],
+"n": "I 100 ml NaCl 0,9 %. Monitorér BT."
+},
+{
+"h": "Hjem ved PEF > 60-80 %, SpO₂ > 94 % uden ilt",
+"d": [
+"Prednison · 40-50 mg p.o. dagligt i 5-7 dage",
+"Inhalationssteroid-formoterol"
+]
+}
+],
+"warn": [
+"At udskrive på salbutamol alene, uden inhalationssteroid",
+"At sedere en agiteret astmatiker: agitation er hypoksi",
+"Rutinemæssig antibiotika eller aminophyllin i.v.",
+"At stole på silent chest"
+],
+"call": [
+"Døsighed, silent chest, SpO₂ < 92 % på ilt eller stigende PaCO₂ → livstruende astma, intensiv"
+],
+"out": [
+"Peakflow 1 time efter sidste dosis",
+"Inhalationsteknik kontrolleret",
+"Skriftlig handlingsplan",
+"Kontrol om 2-7 dage"
+],
+"kw": [
+"hvæsen",
+"bronkospasme",
+"åndenød",
+"peakflow"
+],
+"ref": "GINA 2025, BTS/SIGN 2019"
+},
+{
+"id": "022",
+"sp": "pneumo",
+"t": "Livstruende astma",
+"s": "Silent chest, udmattelse, døsighed, SpO₂ < 92 %",
+"sev": "max",
+"k": [
+[
+"PEF < 33 %",
+"eller kan ikke puste"
+],
+[
+"PaCO₂ ≥ 45",
+"mmHg: hjertestop er nær"
+],
+[
+"6-10/min",
+"respiratorfrekvens"
+]
+],
+"ask": [
+"Arteriel blodgas",
+"Røntgen af thorax på stuen eller ultralyd: pneumothorax",
+"K⁺, glukose, laktat",
+"EKG og kontinuerlig monitorering"
+],
+"pearl": "Efter intubation er hypotension air trapping, indtil andet er bevist: frakobl, og lad lungerne tømme sig.",
+"steps": [
+{
+"h": "Højflow-ilt + kontinuerlig forstøver",
+"d": [
+"Salbutamol på forstøver · 10-15 mg over 1 time",
+"Ipratropium på forstøver · 0,5 mg hver 20. min x 3"
+],
+"n": "Derefter ipratropium hver 4.-6. time."
+},
+{
+"h": "Steroid og magnesium",
+"d": [
+"Hydrocortison · 100 mg i.v. hver 6. time",
+"Magnesiumsulfat · 2 g i.v. over 20 min"
+],
+"n": "Magnesium i 100 ml NaCl 0,9 %, enkeltdosis."
+},
+{
+"h": "Ingen luftskifte eller mulig anafylaksi",
+"d": [
+"Adrenalin · 0,5 mg i.m. i låret"
+],
+"n": "0,5 ml af 1 mg/ml. Gentag efter 5-15 min ved behov."
+},
+{
+"h": "Væske",
+"d": [
+"Balanceret krystalloid · 500 ml i.v."
+],
+"n": "Før intubation: PEEP og sedativa sænker BT."
+},
+{
+"h": "Udmattet eller faldende bevidsthed: intubér",
+"d": [
+"Ketamin · 1-2 mg/kg i.v.",
+"Rocuronium · 1,2 mg/kg i.v."
+],
+"n": "Største tube, mest erfarne operatør."
+},
+{
+"h": "Ventilér langsomt",
+"d": [],
+"n": "VT 6-8 ml/kg forventet vægt, frekvens 6-10, I:E 1:4 eller længere, PEEP 0-5, plateau < 30 cmH₂O. Acceptér højt PaCO₂ ved pH > 7,15-7,2."
+}
+],
+"warn": [
+"Hurtig ventilation på pose efter intubation: pneumothorax og hjertestop",
+"Sedation uden sikret luftvej",
+"NIV, der forsinker en nødvendig intubation",
+"At glemme trykpneumothorax ved pludseligt kollaps"
+],
+"call": [
+"Alle → intensiv og anæstesi straks",
+"Refraktær hyperkapni eller hypoksæmi → ECMO-center"
+],
+"out": [
+"Plateautryk og auto-PEEP",
+"Blodgas efter 30 min",
+"K⁺ kontrolleret",
+"Røntgen af thorax efter tuben"
+],
+"kw": [
+"status asthmaticus",
+"silent chest",
+"nær-fatal astma",
+"udmattelse"
+],
+"ref": "GINA 2025, BTS/SIGN 2019"
+},
+{
+"id": "023",
+"sp": "pneumo",
+"t": "KOL-exacerbation",
+"s": "Tiltagende dyspnø, hoste eller ekspektorat på < 14 dage",
+"sev": "high",
+"k": [
+[
+"88-92%",
+"SpO₂-mål"
+],
+[
+"pH ≤ 7,35",
+"med højt PaCO₂: NIV"
+],
+[
+"5 dage",
+"prednison 40 mg"
+]
+],
+"ask": [
+"Blodgas (venøs kan screene)",
+"Røntgen af thorax: pneumoni, pneumothorax, ødem",
+"EKG, hæmatologi, K⁺, kreatinin",
+"Tænk LE og hjerteinsufficiens ved atypisk billede"
+],
+"pearl": "Driv forstøveren med luft, ikke ilt, hos CO₂-retinerende; giv ilt på næsekateter.",
+"steps": [
+{
+"h": "Kontrolleret ilt",
+"d": [
+"Venturi 24-28 %",
+"eller Næsekateter · 1-2 l/min"
+],
+"n": "Gentag blodgas efter 30-60 min."
+},
+{
+"h": "Bronkodilatatorer",
+"d": [
+"Salbutamol på forstøver · 2,5-5 mg",
+"Ipratropium på forstøver · 0,5 mg"
+],
+"n": "Hver 20. min op til 3 gange, derefter hver 4.-6. time."
+},
+{
+"h": "Steroid",
+"d": [
+"Prednison · 40 mg p.o. dagligt i 5 dage"
+],
+"n": "Kan ikke synke: methylprednisolon 40 mg i.v. dagligt."
+},
+{
+"h": "Purulent ekspektorat eller på NIV: antibiotika",
+"d": [
+"Amoxicillin-clavulansyre · 875/125 mg p.o. hver 12. time",
+"eller Doxycyclin · 100 mg p.o. hver 12. time"
+],
+"n": "≤ 5 dage. Alternativ: azithromycin 500 mg p.o. dagligt i 3 dage."
+},
+{
+"h": "pH ≤ 7,35 og PaCO₂ > 45 mmHg: NIV",
+"d": [
+"BiPAP · IPAP 10-12 / EPAP 4-5 cmH₂O"
+],
+"n": "Øg hurtigt IPAP til 15-20 efter tolerance. Blodgas efter 1 time."
+}
+],
+"warn": [
+"Højflow-ilt med mål 98 %: CO₂-narkose",
+"At fjerne ilten brat ved hyperkapni: svær hypoksæmi",
+"Benzodiazepiner mod uro",
+"Steroidkure længere end 5-7 dage"
+],
+"call": [
+"pH < 7,25, koma eller ingen bedring efter 1-2 timers NIV → intensiv, intubation"
+],
+"out": [
+"SpO₂-mål skrevet i journalen",
+"Blodgas gentaget",
+"Inhalatorer og teknik gennemgået",
+"Kontrol inden for 1-4 uger"
+],
+"kw": [
+"kronisk bronkitis",
+"emfysem",
+"hyperkapni",
+"dyspnø",
+"ryger"
+],
+"ref": "GOLD 2025, ERS/ATS 2017 NIV, BTS 2017 Oxygen"
+},
+{
+"id": "024",
+"sp": "pneumo",
+"t": "Lungeemboli, stabil patient",
+"s": "Bekræftet eller sandsynlig LE med SBT ≥ 90",
+"sev": "high",
+"k": [
+[
+"sPESI 0",
+"overvej hjemmebehandling"
+],
+[
+"Alder × 10",
+"ng/ml FEU, D-dimer-grænse > 50 år"
+],
+[
+"< 90 mmHg",
+"SBT: højrisikoprotokol"
+]
+],
+"ask": [
+"Wells-score; PERC ved meget lav mistanke",
+"D-dimer hvis LE er usandsynlig; CT-angiografi hvis sandsynlig",
+"Troponin, BNP, kreatinin, hæmatologi",
+"Ekko eller CT: RV/LV-ratio",
+"Ultralyd af ben, hvis CT ikke er mulig"
+],
+"pearl": "Høj mistanke, lav blødningsrisiko: antikoagulér før CT.",
+"steps": [
+{
+"h": "Ilt ved SpO₂ < 90 %",
+"d": []
+},
+{
+"h": "Antikoagulér nu: vælg ét",
+"d": [
+"Enoxaparin · 1 mg/kg s.c. hver 12. time",
+"eller Apixaban · 10 mg p.o. hver 12. time i 7 dage",
+"eller Rivaroxaban · 15 mg p.o. hver 12. time i 21 dage"
+],
+"n": "Derefter apixaban 5 mg hver 12. time eller rivaroxaban 20 mg dagligt. Rivaroxaban med mad. Enoxaparin én gang dagligt ved CrCl < 30."
+},
+{
+"h": "Nyresvigt eller mulig trombolyse",
+"d": [
+"Heparin · 80 IE/kg i.v., derefter 18 IE/kg/h"
+],
+"n": "25.000 IE i 250 ml (100 IE/ml). APTT eller anti-Xa efter 6 timer."
+},
+{
+"h": "Klassificér",
+"d": [],
+"n": "sPESI 0, normal RV og troponin → hjem, hvis der er støtte. RV-dysfunktion + troponin → monitoreret seng; trombolyse kun ved forværring."
+},
+{
+"h": "Varighed",
+"d": [],
+"n": "Mindst 3 måneder."
+}
+],
+"warn": [
+"Rutinemæssig trombolyse hos stabil patient: større blødning",
+"D-dimer ved høj sandsynlighed",
+"DOAK ved graviditet (brug LMWH) eller antifosfolipidsyndrom (brug warfarin)",
+"Store væskeboli ved dilateret RV"
+],
+"call": [
+"RV-dysfunktion plus troponin → LE-team",
+"SBT < 90 eller stigende laktat → højrisiko-LE"
+],
+"out": [
+"Første dosis givet, tidspunkt noteret",
+"sPESI noteret",
+"Nyrefunktion og trombocytter",
+"Kontrol efter 1 uge og 3 måneder"
+],
+"kw": [
+"LE",
+"pleuritiske smerter",
+"dyspnø",
+"D-dimer",
+"DVT"
+],
+"ref": "AHA/ACC 2026 PE, ESC 2019 PE"
+},
+{
+"id": "025",
+"sp": "pneumo",
+"t": "Højrisiko-lungeemboli (shock)",
+"s": "LE med SBT < 90, vasopressorer eller hjertestop",
+"sev": "max",
+"k": [
+[
+"100 mg / 2 timer",
+"alteplase i.v."
+],
+[
+"50 mg bolus",
+"alteplase ved hjertestop"
+],
+[
+"≤ 500 ml",
+"væske, ikke mere"
+]
+],
+"ask": [
+"Bedside ekko: dilateret RV, venetrombe i benet",
+"CT-angiografi kun hvis tilstrækkeligt stabil",
+"Laktat, blodgas, troponin, hæmatologi, koagulation, forlig",
+"Kontraindikationer mod trombolyse"
+],
+"pearl": "Shock + dilateret RV + CT umulig: behandl som LE.",
+"steps": [
+{
+"h": "Ilt, højflow ved behov",
+"d": [],
+"n": "Undgå intubation: det kan udløse hjertestop."
+},
+{
+"h": "Antikoagulér",
+"d": [
+"Heparin · 80 IE/kg i.v. bolus"
+],
+"n": "Derefter 18 IE/kg/h."
+},
+{
+"h": "Støt RV",
+"d": [
+"Noradrenalin · 0,05-0,1 mcg/kg/min i.v.",
+"NaCl 0,9 % · 250 ml i.v. hvis VCI er smal"
+],
+"n": "Noradrenalin 8 mg i 250 ml glukose 5 % (32 mcg/ml). Vedvarende lavt output: dobutamin 2,5-10 mcg/kg/min."
+},
+{
+"h": "Trombolyse",
+"d": [
+"Alteplase · 10 mg i.v. bolus, derefter 90 mg over 2 timer"
+],
+"n": "< 65 kg: maks. i alt 1,5 mg/kg. Alternativ: streptokinase 1,5 mio. IE i.v. over 2 timer (stop heparin). Pause med heparin under alteplase: lokal instruks."
+},
+{
+"h": "Hjertestop",
+"d": [
+"Alteplase · 50 mg i.v. bolus"
+],
+"n": "Kan gentages efter 15 min. Fortsæt HLR 60-90 min."
+},
+{
+"h": "Trombolyse kontraindiceret eller uden effekt",
+"d": [
+"Kateterbaseret eller kirurgisk embolektomi"
+],
+"n": "ECMO som bro."
+}
+],
+"warn": [
+"Litervis af væske: forværrer RV-svigt",
+"At sende en ustabil patient til CT uden ledsagelse",
+"At intubere uden vasopressor i gang",
+"At undlade trombolyse ved hjertestop"
+],
+"call": [
+"Alle → intensiv, LE-team, intervention eller hjertekirurg"
+],
+"out": [
+"BT, laktat og ekko efter trombolyse",
+"Neurologisk kontrol hver 15.-30. min",
+"Ingen arteriepunkturer eller i.m.-injektioner",
+"Heparin genoptaget, når APTT < 2 × normal"
+],
+"kw": [
+"massiv LE",
+"shock",
+"obstruktivt shock",
+"trombolyse",
+"RV-svigt"
+],
+"ref": "AHA/ACC 2026 PE, ESC 2019 PE, ERC 2025"
+},
+{
+"id": "026",
+"sp": "pneumo",
+"t": "Samfundserhvervet pneumoni, sengeafsnit eller hjem",
+"s": "Feber, hoste, nyt infiltrat, ingen sværhedskriterier",
+"sev": "mod",
+"k": [
+[
+"CURB-65 0-1",
+"hjem hvis SpO₂ ≥ 92 %"
+],
+[
+"CURB-65 ≥ 2",
+"indlæg"
+],
+[
+"3-5 dage",
+"hvis klinisk stabil"
+]
+],
+"ask": [
+"Røntgen af thorax eller ultralyd af lunger",
+"SpO₂, respirationsfrekvens, bevidsthed",
+"Hæmatologi, karbamid, kreatinin, elektrolytter, glukose",
+"Influenza, COVID-19 i sæsonen",
+"Blod- og ekspektoratdyrkning ved risiko for MRSA eller Pseudomonas"
+],
+"pearl": "Hos ældre kan konfusion eller et fald være eneste tegn.",
+"steps": [
+{
+"h": "Hjem, i øvrigt rask",
+"d": [
+"Amoxicillin · 1 g p.o. hver 8. time",
+"eller Doxycyclin · 100 mg p.o. hver 12. time"
+]
+},
+{
+"h": "Hjem, med komorbiditet",
+"d": [
+"Amoxicillin-clavulansyre · 875/125 mg p.o. hver 12. time",
+"+ Azithromycin · 500 mg p.o. dag 1, derefter 250 mg dagligt"
+],
+"n": "Azithromycin i alt 5 dage. Alternativ til begge: levofloxacin 750 mg p.o. dagligt."
+},
+{
+"h": "Sengeafsnit",
+"d": [
+"Ceftriaxon · 1-2 g i.v. dagligt over 30 min",
+"+ Azithromycin · 500 mg i.v. eller p.o. dagligt"
+],
+"n": "Azithromycin i.v. i 250 ml over 1 time. Svær betalaktamallergi: levofloxacin 750 mg i.v. dagligt over 90 min."
+},
+{
+"h": "Influenza positiv",
+"d": [
+"Oseltamivir · 75 mg p.o. hver 12. time i 5 dage"
+],
+"n": "Justér efter nyrefunktion."
+},
+{
+"h": "Støttende behandling",
+"d": [
+"Ilt til SpO₂ 92-96 %",
+"Paracetamol · 1 g p.o. hver 6.-8. time"
+],
+"n": "KOL: 88-92 %. Paracetamol maks. 4 g/døgn."
+}
+],
+"warn": [
+"Steroid ved ikke-svær pneumoni",
+"Makrolid eller quinolon ved langt QT",
+"Quinolon ved mulig TB",
+"At sende hjem på CURB-65 alene ved SpO₂ < 92 %"
+],
+"call": [
+"Shock, respirator eller ≥ 3 minorkriterier → svær pneumoni, intensiv",
+"Ekssudat → ultralyd og punktur"
+],
+"out": [
+"Første antibiotikadosis givet",
+"CURB-65 og SpO₂ noteret",
+"Tåler medicin p.o.",
+"Kontrol efter 48-72 timer"
+],
+"kw": [
+"samfundserhvervet pneumoni",
+"hoste",
+"feber",
+"infiltrat",
+"ekspektorat"
+],
+"ref": "ATS 2025 CAP, ATS/IDSA 2019 CAP, BTS 2009"
+},
+{
+"id": "027",
+"sp": "pneumo",
+"t": "Svær pneumoni",
+"s": "Shock, respirator eller ≥ 3 minorkriterier",
+"sev": "max",
+"k": [
+[
+"1 majorkriterium",
+"eller ≥ 3 minorkriterier: intensiv"
+],
+[
+"< 1 time",
+"antibiotika ved shock"
+],
+[
+"200 mg/døgn",
+"hydrocortison"
+]
+],
+"ask": [
+"Blodgas, laktat, hæmatologi, kreatinin, bilirubin",
+"Bloddyrkning x 2, ekspektorat eller trakealsekret",
+"Legionella- og pneumokokantigen i urin",
+"Influenza, COVID-19; MRSA-PCR fra næsen",
+"Ultralyd af lunger: ekssudat"
+],
+"pearl": "Minorkriterier: RF ≥ 30, PaO₂/FiO₂ ≤ 250, multilobær, konfusion, høj karbamid, lave leukocytter, lave trombocytter, < 36 °C, hypotension.",
+"steps": [
+{
+"h": "Oxygenér",
+"d": [
+"Nasal højflow-ilt · 40-60 l/min"
+],
+"n": "SpO₂ 92-96 %. Udmattet: intubér."
+},
+{
+"h": "Antibiotika nu",
+"d": [
+"Ceftriaxon · 2 g i.v. dagligt over 30 min",
+"+ Azithromycin · 500 mg i.v. dagligt over 1 time"
+],
+"n": "Azithromycin i 250 ml; eller levofloxacin 750 mg i.v. over 90 min."
+},
+{
+"h": "MRSA-risiko",
+"d": [
+"Vancomycin · 25-30 mg/kg i.v. én gang, maks. 3 g",
+"eller Linezolid · 600 mg i.v. hver 12. time"
+],
+"n": "Vancomycin ≤ 1 g/h, derefter 15-20 mg/kg hver 8.-12. time efter koncentration."
+},
+{
+"h": "Pseudomonas-risiko: erstat ceftriaxon",
+"d": [
+"Piperacillin-tazobactam · 4,5 g i.v. hver 6. time",
+"eller Cefepim · 2 g i.v. hver 8. time"
+]
+},
+{
+"h": "Steroid, medmindre influenza",
+"d": [
+"Hydrocortison · 50 mg i.v. hver 6. time"
+],
+"n": "4-7 dage ved bedring, derefter aftrapning."
+},
+{
+"h": "Shock",
+"d": [
+"Balanceret krystalloid · 30 ml/kg i.v. inden for 3 timer",
+"Noradrenalin · 0,05-0,1 mcg/kg/min i.v."
+],
+"n": "Revurdér for hver 500 ml. 8 mg i 250 ml glukose 5 % (32 mcg/ml)."
+}
+],
+"warn": [
+"Timevis på højflow, der svigter",
+"Betalaktam uden atypisk dækning",
+"Steroid ved influenzapneumoni",
+"At overse et empyem"
+],
+"call": [
+"Ethvert majorkriterium eller ≥ 3 minorkriterier → intensiv",
+"PaO₂/FiO₂ < 150 intuberet → bugleje"
+],
+"out": [
+"Dyrkninger, tidspunkt for antibiotika",
+"Laktat gentaget efter 2 timer",
+"ROX-indeks efter 2, 6 og 12 timer",
+"Nyredosering kontrolleret"
+],
+"kw": [
+"pneumoni på intensiv",
+"respirationsinsufficiens",
+"septisk shock",
+"Legionella"
+],
+"ref": "ATS/IDSA 2019, ERS/ESICM/ESCMID/ALAT 2023, ATS 2025"
+},
+{
+"id": "028",
+"sp": "pneumo",
+"t": "Akut respirationsinsufficiens: ilt, højflow eller NIV",
+"s": "SpO₂ < 90 % eller stigende CO₂: vælg udstyr",
+"sev": "max",
+"k": [
+[
+"92-96%",
+"sædvanligt SpO₂-mål"
+],
+[
+"88-92%",
+"ved risiko for CO₂-retention"
+],
+[
+"ROX ≥ 4,88",
+"højflow lykkes sandsynligvis"
+]
+],
+"ask": [
+"Blodgas: hypoksæmisk eller hyperkapnisk?",
+"Ultralyd af lunger eller røntgen af thorax",
+"EKG, BNP, hæmatologi, kreatinin",
+"Habitualtilstand og behandlingsniveau"
+],
+"pearl": "ROX = (SpO₂/FiO₂) ÷ respirationsfrekvens. Under 2,85 efter 2 timer, 3,47 efter 6 timer eller 3,85 efter 12 timer: svigter.",
+"steps": [
+{
+"h": "Start",
+"d": [
+"Næsekateter · 1-6 l/min",
+"Maske med reservoir · 15 l/min ved SpO₂ < 85 %"
+],
+"n": "Titrér derefter ned til målet."
+},
+{
+"h": "Hyperkapnisk, pH ≤ 7,35: NIV",
+"d": [
+"BiPAP · IPAP 10-12 / EPAP 4-5 cmH₂O"
+],
+"n": "KOL, adipositas-hypoventilation. IPAP op til 15-20 (højere ved adipositas)."
+},
+{
+"h": "Lungeødem",
+"d": [
+"CPAP · 5-10 cmH₂O",
+"eller BiPAP · 10-15 / 5 cmH₂O"
+]
+},
+{
+"h": "Hypoksæmisk: pneumoni, ARDS",
+"d": [
+"Nasal højflow-ilt · 40-60 l/min, 37 °C"
+],
+"n": "Start FiO₂ 0,6-1,0, reducér til målet."
+},
+{
+"h": "Revurdér efter 1 time",
+"d": [],
+"n": "Frekvens, arbejde, pH, komfort. Bedring → fortsæt."
+},
+{
+"h": "Ingen bedring: intubér",
+"d": [],
+"n": "VT 6 ml/kg forventet vægt, plateau ≤ 30 cmH₂O."
+}
+],
+"warn": [
+"NIV ved koma (undtagen CO₂-narkose), opkastning, ansigtstraume eller udrænet pneumothorax",
+"Stigende FiO₂, der skjuler forværring",
+"SpO₂ 100 % ved KOL",
+"At sedere en patient, der kæmper mod masken, uden at finde årsagen"
+],
+"call": [
+"Udmattelse, GCS < 10, shock, pH < 7,25 eller FiO₂ > 0,6 → intensiv"
+],
+"out": [
+"SpO₂-mål ordineret",
+"Blodgas 1 time efter enhver ændring",
+"Plan B og tidsgrænse noteret",
+"Årsagen behandles"
+],
+"kw": [
+"hypoksæmi",
+"hyperkapni",
+"CPAP",
+"BiPAP",
+"HFNC",
+"respirationsbesvær"
+],
+"ref": "BTS 2017 Oxygen, ERS/ATS 2017 NIV, ERS 2022 HFNC"
+},
+{
+"id": "029",
+"sp": "pneumo",
+"t": "Spontan pneumothorax",
+"s": "Pludselige pleuritiske smerter og dyspnø, stabil",
+"sev": "high",
+"k": [
+[
+"Symptomer",
+"afgør mere end størrelsen"
+],
+[
+"2,5 l",
+"stop aspirationen ved dette volumen"
+],
+[
+"7 dage",
+"ingen flyvning efter opheling"
+]
+],
+"ask": [
+"Stående røntgen af thorax; ultralyd: ingen lung sliding",
+"CT ved bullae eller tvivl",
+"SpO₂ og blodgas ved lungesygdom",
+"Primær eller sekundær? Alder > 50 og ryger = behandl som sekundær"
+],
+"pearl": "Stor, men smertefri, stabil og primær kan observeres: mange folder sig ud uden dræn.",
+"steps": [
+{
+"h": "Ustabil?",
+"d": [
+"Nåle- eller fingerdekompression"
+],
+"n": "Gå til trykpneumothorax, ingen røntgen."
+},
+{
+"h": "Ilt og analgesi",
+"d": [
+"Ilt til SpO₂ 92-96 %",
+"Paracetamol · 1 g p.o. eller i.v."
+],
+"n": "KOL: 88-92 %."
+},
+{
+"h": "Primær, minimale symptomer",
+"d": [
+"Observér"
+],
+"n": "Nyt røntgen efter 4-6 timer; hjem hvis stabil, kontrol om 2-4 dage."
+},
+{
+"h": "Primær, symptomatisk",
+"d": [
+"Lidocain 1 % · op til 3 mg/kg lokalt",
+"Nåleaspiration · 16-18 G"
+],
+"n": "Eller ambulant ventil. Safe triangle eller 2. interkostalrum i midtklavikulærlinjen."
+},
+{
+"h": "Aspiration uden effekt, sekundær, bilateral eller hæmopneumothorax",
+"d": [
+"Pleuradræn · 8-14 Fr"
+],
+"n": "Vandlås, intet sug i starten. Indlæg."
+}
+],
+"warn": [
+"At forveksle en bulla med pneumothorax: CT først",
+"At afklemme et boblende dræn",
+"NIV uden pleuradræn",
+"Sug med det samme: reekspansionsødem"
+],
+"call": [
+"Luftlækage > 3-5 dage, recidiv, bilateral eller hæmothorax → thoraxkirurg",
+"Sekundær → indlæg, lungemediciner"
+],
+"out": [
+"Røntgen efter proceduren",
+"Informeret om genhenvendelse ved dyspnø",
+"Ingen dykning, medmindre kirurgisk behandlet",
+"Rygestop anbefalet"
+],
+"kw": [
+"punkteret lunge",
+"pleuritiske smerter",
+"pludselig dyspnø",
+"høj ryger"
+],
+"ref": "BTS 2023 Pleural Disease, ERS/EACTS/ESTS 2024"
+},
+{
+"id": "030",
+"sp": "pneumo",
+"t": "Trykpneumothorax",
+"s": "Shock, ophævet respirationslyd, halsvenestase",
+"sev": "max",
+"k": [
+[
+"Ingen røntgen",
+"klinisk diagnose"
+],
+[
+"≥ 8 cm",
+"nålelængde, 14-16 G"
+],
+[
+"4.-5. interkostalrum",
+"lige foran midtaksillærlinjen"
+]
+],
+"ask": [
+"Klinisk: hypotension, hypoksi, ensidigt ophævet respirationslyd",
+"Ultralyd kun, hvis det tager sekunder",
+"I respirator: pludseligt højt luftvejstryk",
+"Røntgen af thorax først efter dekompression"
+],
+"pearl": "Trakeadeviation er sen og mangler ofte. Vent ikke på den.",
+"steps": [
+{
+"h": "Højflow-ilt",
+"d": [
+"Ilt · 15 l/min på maske med reservoir"
+]
+},
+{
+"h": "Dekomprimér straks",
+"d": [
+"Nål · 14-16 G, ≥ 8 cm"
+],
+"n": "4.-5. interkostalrum lige foran midtaksillærlinjen, eller 2. interkostalrum i midtklavikulærlinjen. Over ribbens overkant."
+},
+{
+"h": "I respirator, ved hjertestop eller nålen svigter",
+"d": [
+"Fingertorakostomi"
+],
+"n": "4.-5. interkostalrum: incidér, stump dissektion, finger sweep."
+},
+{
+"h": "Anlæg altid dræn bagefter",
+"d": [
+"Pleuradræn · 28-32 Fr ved traume",
+"eller 14 Fr eller større ved spontan"
+],
+"n": "Lidocain 1 % op til 3 mg/kg hvis ved bevidsthed. Vandlås."
+},
+{
+"h": "Smerter",
+"d": [
+"Fentanyl · 25-50 mcg langsomt i.v."
+],
+"n": "Når BT er genoprettet."
+}
+],
+"warn": [
+"At vente på røntgen",
+"Kort standardkanyle: når ikke pleura",
+"At tro, nålen er den endelige behandling: den knækker på minutter",
+"Overtryksventilation før dekompression"
+],
+"call": [
+"Alle → kirurg eller intensiv efter dekompression",
+"Vedvarende massiv luftlækage → bronkielæsion, thoraxkirurg"
+],
+"out": [
+"BT og SpO₂ retter sig på minutter",
+"Drænet svinger eller bobler",
+"Røntgen af thorax: placering",
+"Revurdér ved forværring: knæk på drænet?"
+],
+"kw": [
+"shock",
+"ophævet respirationslyd",
+"nåledekompression",
+"traume",
+"respiratorpatient"
+],
+"ref": "ATLS 10th edition, BTS 2023 Pleural Disease, ERC 2025"
+},
+{
+"id": "031",
+"sp": "pneumo",
+"t": "Hæmoptyse",
+"s": "Ophostet blod: luftvejen slår ihjel, ikke volumenet",
+"sev": "high",
+"k": [
+[
+"> 200 ml/24 timer",
+"eller enhver respiratorisk påvirkning = massiv"
+],
+[
+"Blødende side",
+"nedad"
+],
+[
+"≥ 8.0",
+"tubestørrelse ved intubation"
+]
+],
+"ask": [
+"Hæmatologi, koagulation, kreatinin, forlig, urinstix",
+"Røntgen af thorax, derefter CT-angiografi",
+"SpO₂, blodgas",
+"Ekspektorat til TB og dyrkning",
+"Antikoagulantia? Næse eller ventrikel som kilde?"
+],
+"pearl": "Døden skyldes asfyksi: 150 ml koagel kan fylde luftvejene.",
+"steps": [
+{
+"h": "Beskyt den raske lunge",
+"d": [
+"Læg på den blødende side"
+],
+"n": "Ilt, sug, to store PVK. Isolér ved mulig TB."
+},
+{
+"h": "Tranexamsyre",
+"d": [
+"Tranexamsyre på forstøver · 500 mg hver 8. time"
+],
+"n": "5 ml af 100 mg/ml, ufortyndet. Bedst dokumenteret ved ikke-massiv blødning. Alternativ: 1 g i.v. over 10 min."
+},
+{
+"h": "Revertér antikoagulation",
+"d": [
+"Warfarin: vitamin K · 10 mg i.v. over 20-30 min + 4F-PCC · 25-50 IE/kg i.v."
+],
+"n": "Haves PCC ikke: plasma 15 ml/kg. DOAK og livstruende: specifik antidot eller 4F-PCC 50 IE/kg."
+},
+{
+"h": "Massiv: intubér",
+"d": [
+"Ketamin · 1 mg/kg i.v.",
+"Rocuronium · 1,2 mg/kg i.v."
+],
+"n": "Tube ≥ 8,0 til bronkoskopi. Venstresidig blødning: højre hovedbronkus; højresidig blødning: venstre."
+},
+{
+"h": "Stands blødningen",
+"d": [
+"Embolisering af bronkialarterie",
+"Bronkoskopi"
+]
+}
+],
+"warn": [
+"Fladt leje med den blødende lunge opad",
+"Dyb sedation eller hostedæmpning uden sikret luftvej",
+"Lille tube, der stopper til med koagler",
+"At udskrive en ryger med blodstribet ekspektorat uden billeddiagnostik og kontrol"
+],
+"call": [
+"Massiv eller respiratorisk påvirket → intensiv, interventionsradiolog, thoraxkirurg"
+],
+"out": [
+"Blødningsvolumen målt",
+"Hæmoglobin gentaget efter 4-6 timer",
+"Blødningsside noteret",
+"Mindre: CT og lungemediciner bestilt"
+],
+"kw": [
+"hoster blod op",
+"TB",
+"bronkiektasier",
+"lungekræft"
+],
+"ref": "Wand 2018 (CHEST, nebulized tranexamic acid); local protocol"
+},
+{
+"id": "032",
+"sp": "pneumo",
+"t": "Pleuraekssudat og empyem",
+"s": "Nyt ekssudat: punktér; inficeret: drænér",
+"sev": "high",
+"k": [
+[
+"pH ≤ 7,2",
+"drænér"
+],
+[
+"Pus",
+"drænér, pH unødvendig"
+],
+[
+"≤ 1,5 l",
+"pr. tømning"
+]
+],
+"ask": [
+"Ultralyd af thorax til markering af indstik",
+"Væske: pH (blodgassprøjte), protein, LDH, glukose, celler, Gram, dyrkning, cytologi",
+"Serum-protein og LDH til Lights kriterier",
+"Bloddyrkning ved feber",
+"CT med kontrast ved lokulering"
+],
+"pearl": "Bilaterale ekssudater, hjerteinsufficiens, ingen feber: diuretika først.",
+"steps": [
+{
+"h": "Diagnostisk punktur",
+"d": [
+"Lidocain 1 % · op til 3 mg/kg lokalt",
+"21 G-nål, 50 ml"
+],
+"n": "Ultralydsvejledt, over ribbens overkant."
+},
+{
+"h": "Eksudat + infektion: antibiotika",
+"d": [
+"Ceftriaxon · 2 g i.v. dagligt",
+"+ Metronidazol · 500 mg i.v. hver 8. time"
+],
+"n": "Alternativ: ampicillin-sulbactam 3 g i.v. hver 6. time. Ingen aminoglykosider."
+},
+{
+"h": "Nosokomiel",
+"d": [
+"Piperacillin-tazobactam · 4,5 g i.v. hver 6. time",
+"+ Vancomycin · 25-30 mg/kg i.v. én gang, maks. 3 g"
+],
+"n": "Vancomycin ≤ 1 g/h."
+},
+{
+"h": "Pus, pH ≤ 7,2 eller glukose < 60 mg/dl (3,3 mmol/l)",
+"d": [
+"Pleuradræn · 12-14 Fr"
+],
+"n": "Skyl med NaCl 20-30 ml hver 6. time."
+},
+{
+"h": "Drænerer ikke, septisk",
+"d": [
+"Alteplase · 10 mg + dornase alfa · 5 mg intrapleuralt"
+],
+"n": "Hver i 30 ml NaCl, afklem 1 time, to gange dagligt i 3 dage. Kun specialist."
+}
+],
+"warn": [
+"At behandle empyem med antibiotika alene",
+"At tømme > 1,5 l hurtigt: reekspansionsødem",
+"Luft eller lidocain i pH-sprøjten: falsk resultat",
+"Blind punktur uden ultralyd"
+],
+"call": [
+"Empyem eller kompliceret ekssudat → lungemediciner",
+"Vedvarende sepsis eller ansamling efter 5-7 dage → thoraxkirurg",
+"Pludseligt blodigt ekssudat → hæmothorax, kirurg"
+],
+"out": [
+"Røntgen eller ultralyd bagefter",
+"Drænproduktion noteret",
+"Væskesvar fulgt op",
+"Tromboseprofylakse"
+],
+"kw": [
+"pleuravæske",
+"parapneumonisk",
+"pleurapunktur",
+"dæmpning",
+"pus"
+],
+"ref": "BTS 2023 Pleural Disease"
+},
+{
+"id": "033",
+"sp": "pneumo",
+"t": "Øvre luftvejsobstruktion og fremmedlegeme",
+"s": "Kan ikke tale, stridor, lydløs hoste",
+"sev": "max",
+"k": [
+[
+"5 + 5",
+"rygslag, abdominale stød"
+],
+[
+"Lydløs hoste",
+"komplet obstruktion"
+],
+[
+"6,0-tube",
+"adgang med skalpel og bougie"
+]
+],
+"ask": [
+"Fremmedlegeme, allergi, infektion, forbrænding, tumor eller traume?",
+"Taler? Hoster? Savler?",
+"SpO₂ (sent tegn)",
+"Røntgen eller CT af halsen kun hvis stabil og ledsaget"
+],
+"pearl": "Savlen, foroverbøjet siddestilling og grødet stemme er epiglottitis: læg ikke ned, og undersøg ikke svælget med magt.",
+"steps": [
+{
+"h": "Fremmedlegeme, effektiv hoste",
+"d": [],
+"n": "Opmuntr til at hoste. Grib ikke ind."
+},
+{
+"h": "Ineffektiv hoste, ved bevidsthed",
+"d": [
+"5 rygslag, derefter 5 abdominale stød"
+],
+"n": "Gentag. Gravid eller svært overvægtig: bryststød."
+},
+{
+"h": "Bevidstløs",
+"d": [
+"HLR"
+],
+"n": "Kig før hvert indblæsningsforsøg, fjern kun synlige genstande. Laryngoskop + Magill-tang."
+},
+{
+"h": "Hævelse: allergisk, infektiøs, forbrænding",
+"d": [
+"Adrenalin på forstøver · 5 mg",
+"Dexamethason · 10 mg i.v."
+],
+"n": "Adrenalin: 5 ml af 1 mg/ml, ufortyndet. Anafylaksi: 0,5 mg i.m. først."
+},
+{
+"h": "Epiglottitis",
+"d": [
+"Ceftriaxon · 2 g i.v. over 30 min"
+],
+"n": "Vågen intubation, halsen klargjort."
+},
+{
+"h": "Kan ikke intubere, kan ikke oxygenere",
+"d": [
+"Krikotyreotomi med skalpel"
+],
+"n": "Blad nr. 10, bougie, cuffet tube 6,0."
+}
+],
+"warn": [
+"Blind finger sweep: skubber genstanden dybere",
+"At sedere eller relaksere uden klargjort hals",
+"Gentagne intubationsforsøg i stedet for krikotyreotomi",
+"At udskrive efter abdominale stød uden undersøgelse"
+],
+"call": [
+"Stridor → anæstesi og ØNH ved sengen, operationsstuen",
+"Vedvarende hoste eller hvæsen efter fremmedlegeme → bronkoskopi"
+],
+"out": [
+"Normal SpO₂ og stemme",
+"Symmetriske lunger",
+"Abdomen undersøgt efter stød",
+"Krikotyreotomisæt ved sengen"
+],
+"kw": [
+"fremmedlegeme",
+"stridor",
+"Heimlich",
+"epiglottitis",
+"krikotyreotomi"
+],
+"ref": "AHA 2025, ERC 2025, DAS 2015"
+},
+{
+"id": "034",
+"sp": "shock",
+"t": "Hjertestop: VF eller pulsløs VT",
+"s": "Stødbar rytme: defibrillering redder",
+"sev": "max",
+"k": [
+[
+"120-200 J",
+"bifasisk (monofasisk 360)"
+],
+[
+"1 mg",
+"adrenalin hver 3.-5. min"
+],
+[
+"300 mg",
+"amiodaron, derefter 150 mg"
+]
+],
+"ask": [
+"Rytmeanalyse hvert 2. min, pause < 10 s",
+"Kapnografi",
+"K⁺ og glukose fra første prøve",
+"Ekko kun i pauserne",
+"Bevidnet? Tid uden HLR?"
+],
+"pearl": "Lad op under kompressioner. Hver pause før stødet sænker overlevelsen.",
+"steps": [
+{
+"h": "HLR og stød",
+"d": [
+"Defibrillering · 120-200 J bifasisk"
+],
+"n": "Brug apparatets dosis; hvis ukendt, maksimum. Genoptag HLR straks: 100-120/min, 5-6 cm dybt, 30:2 til intuberet."
+},
+{
+"h": "2 min HLR, stød 2, i.v./i.o.-adgang",
+"d": [
+"Adrenalin · 1 mg i.v."
+],
+"n": "Efter stød 2 (AHA) eller 3 (ERC). Hver 3.-5. min. Skyl med 20 ml."
+},
+{
+"h": "Efter stød 3",
+"d": [
+"Amiodaron · 300 mg i.v. bolus",
+"eller Lidocain · 1-1,5 mg/kg i.v."
+],
+"n": "Anden dosis efter stød 5: amiodaron 150 mg eller lidocain 0,5-0,75 mg/kg."
+},
+{
+"h": "Torsades",
+"d": [
+"Magnesiumsulfat · 2 g i.v. bolus"
+]
+},
+{
+"h": "Refraktær efter 3 stød",
+"d": [],
+"n": "Flyt pads til anteroposteriort. Overvej dobbelt sekventielt stød, ECPR."
+},
+{
+"h": "Reversible årsager",
+"d": [],
+"n": "Koronartrombose først; derefter hypoksi, K⁺, hypotermi, LE, toksiner."
+}
+],
+"warn": [
+"At tjekke pulsen lige efter stødet",
+"Adrenalin før første stød ved VF",
+"At stoppe kompressioner for at intubere",
+"Hyperventilation: 10 ventilationer/min med tube"
+],
+"call": [
+"Refraktær VF → ECMO eller KAG, tidligt",
+"ROSC med ST-elevation → KAG"
+],
+"out": [
+"Tidspunkter for stød og medicin noteret",
+"ETCO₂ ≥ 10 mmHg, ideelt > 20",
+"Skift kompressør hvert 2. min",
+"ROSC-protokol klar"
+],
+"kw": [
+"ventrikelflimren",
+"defibrillering",
+"HLR",
+"hjertestopkald",
+"ALS"
+],
+"ref": "AHA 2025, ERC 2025",
+"ecg": [
+[
+"VF",
+"vf"
+],
+[
+"Pulsløs VT",
+"vt"
+]
+]
+},
+{
+"id": "035",
+"sp": "shock",
+"t": "Hjertestop: asystoli eller PEA",
+"s": "Ikke-stødbar rytme: find årsagen",
+"sev": "max",
+"k": [
+[
+"1 mg",
+"adrenalin hurtigst muligt"
+],
+[
+"4 H, 4 T",
+"find årsagen"
+],
+[
+"< 10 mmHg",
+"ETCO₂ efter 20 min: dårlig prognose"
+]
+],
+"ask": [
+"Bekræft i to afledninger, øg forstærkning, tjek kabler",
+"Blodgas: K⁺, glukose, hæmoglobin, pH",
+"Ekko i pauserne: tamponade, RV, bevægelse",
+"ETCO₂",
+"Anamnese: dialyse, traume, medicin, trombe"
+],
+"pearl": "PEA med smalle QRS tyder på mekanisk årsag (blodtab, tamponade, PTX, LE); brede QRS tyder på K⁺ eller toksiner.",
+"steps": [
+{
+"h": "HLR",
+"d": [],
+"n": "100-120/min, 5-6 cm, 30:2, eller 10 ventilationer/min efter intubation. Rytme hvert 2. min."
+},
+{
+"h": "Adrenalin straks",
+"d": [
+"Adrenalin · 1 mg i.v. eller i.o."
+],
+"n": "Hver 3.-5. min. Skyl med 20 ml."
+},
+{
+"h": "Hypovolæmi, hypoksi",
+"d": [
+"Balanceret krystalloid · 1000 ml i.v. hurtigt, eller blod",
+"Ilt 100 %"
+]
+},
+{
+"h": "Hyperkaliæmi",
+"d": [
+"Calciumchlorid 10 % · 10 ml i.v. bolus",
+"eller Calciumgluconat 10 % · 30 ml i.v. bolus",
+"Natriumbicarbonat · 50 mEq i.v."
+],
+"n": "Skyl mellem calcium og bicarbonat. Derefter hurtigtvirkende insulin 10 IE + glukose 25 g i.v."
+},
+{
+"h": "Tryk-PTX, tamponade",
+"d": [
+"Fingertorakostomi",
+"Perikardiocentese"
+]
+},
+{
+"h": "Trombose, toksiner",
+"d": [
+"LE: alteplase · 50 mg i.v. bolus"
+],
+"n": "Kan gentages efter 15 min; HLR 60-90 min. Toksiner: antidot."
+}
+],
+"warn": [
+"At støde asystoli",
+"Atropin: anbefales ikke længere",
+"Rutinemæssig bicarbonat eller calcium uden grund",
+"At stoppe tidligt ved hypotermi, forgiftning eller LE"
+],
+"call": [
+"Reversibel årsag, du ikke kan behandle → specialist eller ECMO nu",
+"Gravid ≥ 20 uger → skub uterus til side, sectio inden for 5 min"
+],
+"out": [
+"Alle H'er og T'er gennemgået højt",
+"Beslutning om at stoppe taget af teamet",
+"Pårørende informeret",
+"Tidspunkter noteret"
+],
+"kw": [
+"asystoli",
+"PEA",
+"HLR",
+"reversible årsager",
+"hjertestopkald"
+],
+"ref": "AHA 2025, ERC 2025"
+},
+{
+"id": "036",
+"sp": "shock",
+"t": "Efter genoprettet kredsløb (ROSC)",
+"s": "Pulsen er tilbage: den første time beskytter hjernen",
+"sev": "max",
+"k": [
+[
+"MAP ≥ 65",
+"mmHg, SBT > 90"
+],
+[
+"32-37,5 °C",
+"og ingen feber"
+],
+[
+"PaCO₂ 35-45",
+"mmHg"
+]
+],
+"ask": [
+"12-aflednings-EKG, helst ≥ 8 min efter ROSC",
+"Blodgas, K⁺, glukose, laktat, troponin",
+"Ekko og røntgen af thorax",
+"CT af cerebrum, og thorax til bækken ved uklar årsag",
+"EEG ved koma"
+],
+"pearl": "Ingen prognose ud fra de første timer: vent mindst 72 timer efter normotermi, uden sedation.",
+"steps": [
+{
+"h": "Luftvej og ventilation",
+"d": [
+"Ilt 100 %, derefter SpO₂ 94-98 %"
+],
+"n": "AHA 2025 accepterer 90-98 %. Frekvens 10/min, justér efter PaCO₂."
+},
+{
+"h": "Blodtryk",
+"d": [
+"Noradrenalin · 0,05-0,1 mcg/kg/min i.v.",
+"Balanceret krystalloid · 250-500 ml i.v."
+],
+"n": "Noradrenalin 8 mg i 250 ml glukose 5 % (32 mcg/ml)."
+},
+{
+"h": "Koronar årsag",
+"d": [],
+"n": "ST-elevation → KAG nu. Uden og stabil: kan vente."
+},
+{
+"h": "Komatøs: temperaturkontrol",
+"d": [
+"Mål 32-37,5 °C"
+],
+"n": "Konstant mål i ≥ 36 timer. Undgå hurtig infusion af kold NaCl."
+},
+{
+"h": "Sedér, hold øje med kramper",
+"d": [
+"Propofol · 5-50 mcg/kg/min i.v.",
+"Kramper: levetiracetam · 60 mg/kg i.v. over 15 min"
+],
+"n": "Levetiracetam maks. 4500 mg, i 100 ml. Ingen profylakse."
+},
+{
+"h": "Arytmiudløst hjertestop",
+"d": [
+"Amiodaron · 1 mg/min i.v. i 6 timer"
+],
+"n": "Kun ved recidiv af VT/VF; derefter 0,5 mg/min."
+}
+],
+"warn": [
+"Hyperventilation: hjerneiskæmi",
+"At holde FiO₂ på 100 % i timevis",
+"Ubehandlet feber",
+"At indstille behandlingen i de første timer"
+],
+"call": [
+"Alle → intensiv",
+"ST-elevation, shock eller recidiverende VT/VF → KAG"
+],
+"out": [
+"Glukose 70-180 mg/dl (4-10 mmol/l)",
+"Tubens placering og ETCO₂",
+"Kontinuerlig temperatur",
+"Hovedgærde 30°"
+],
+"kw": [
+"efter hjertestop",
+"temperaturstyring",
+"koma",
+"genoprettet puls"
+],
+"ref": "AHA 2025, ERC/ESICM 2025"
+},
+{
+"id": "037",
+"sp": "shock",
+"t": "Anafylaksi",
+"s": "Hud plus luftvej, respiration eller kredsløb, eller hypotension",
+"sev": "max",
+"k": [
+[
+"0,5 mg i.m.",
+"adrenalin, ydersiden af låret"
+],
+[
+"5-15 min",
+"gentag ved manglende respons"
+],
+[
+"Ingen hudsymptomer",
+"hos op til 20 %"
+]
+],
+"ask": [
+"Klinisk diagnose: ingen prøver nødvendige",
+"SpO₂, BT, EKG-monitorering",
+"Udløser: fødevare, lægemiddel, stik, latex",
+"Tryptase efter 1-2 timer (op til 4 timer) hvis muligt"
+],
+"pearl": "Man dør af sen adrenalin, ikke af adrenalin.",
+"steps": [
+{
+"h": "Adrenalin først",
+"d": [
+"Adrenalin · 0,5 mg i.m., ydersiden af låret"
+],
+"n": "0,5 ml af 1 mg/ml. Gentag hver 5.-15. min."
+},
+{
+"h": "Lejring, fjern udløseren",
+"d": [
+"Ilt · 10-15 l/min"
+],
+"n": "Rygleje med benene løftet; siddende ved åndenød; venstre sideleje ved graviditet."
+},
+{
+"h": "Hypotensiv",
+"d": [
+"NaCl 0,9 % · 1000 ml i.v. hurtigt"
+],
+"n": "Gentag efter respons."
+},
+{
+"h": "Bronkospasme eller stridor",
+"d": [
+"Salbutamol på forstøver · 2,5-5 mg",
+"Stridor: adrenalin på forstøver · 5 mg"
+],
+"n": "Som supplement til adrenalin i.m."
+},
+{
+"h": "Ingen respons efter 2 doser i.m.",
+"d": [
+"Adrenalin · 0,05-0,1 mcg/kg/min i.v."
+],
+"n": "4 mg i 250 ml glukose 5 % (16 mcg/ml): 70 kg = 13-26 ml/h. Titrér. Får betablokker: glucagon 1-2 mg i.v. over 5 min, derefter 5-15 mcg/min."
+},
+{
+"h": "Først bagefter",
+"d": [
+"Cetirizin · 10 mg p.o.",
+"Hydrocortison · 200 mg i.v."
+],
+"n": "Valgfrit. De behandler ikke shock."
+}
+],
+"warn": [
+"Antihistamin eller steroid i stedet for adrenalin",
+"I.v. bolus på 1 mg adrenalin til patient med puls",
+"At rejse patienten brat op at stå eller sidde: hjertestop",
+"Injektion s.c. eller i deltoideus: langsom absorption"
+],
+"call": [
+"> 2 doser adrenalin, stridor eller vedvarende hypotension → intensiv, infusion, luftvej"
+],
+"out": [
+"Observeret ≥ 6 timer, ≥ 12 timer hvis svær eller > 2 doser",
+"Adrenalinpenne ordineret",
+"Udløser noteret",
+"Henvist til allergolog"
+],
+"kw": [
+"allergisk reaktion",
+"urticaria",
+"angioødem",
+"bistik",
+"hypotension"
+],
+"ref": "WAO 2020, Resuscitation Council UK 2021, ERC 2025"
+},
+{
+"id": "038",
+"sp": "shock",
+"t": "Uafklaret shock",
+"s": "Hypotension eller hypoperfusion, ukendt årsag",
+"sev": "max",
+"k": [
+[
+"MAP ≥ 65",
+"mmHg, første mål"
+],
+[
+"Laktat > 2",
+"mmol/l, eller kold hud"
+],
+[
+"4 typer",
+"tom, pumpe, blokering, lækage"
+]
+],
+"ask": [
+"Ultralyd: hjerte, VCI, lunger, abdomen, aorta",
+"12-aflednings-EKG",
+"Blodgas, laktat, K⁺, glukose, hæmatologi, kreatinin, troponin, koagulation",
+"Graviditetstest, forlig, dyrkninger"
+],
+"pearl": "Shock-indeks (puls ÷ SBT) ≥ 0,9 afslører shock, mens BT endnu ser normalt ud.",
+"steps": [
+{
+"h": "Ilt, 2 store PVK, monitor",
+"d": [
+"Balanceret krystalloid · 250-500 ml i.v. over 10-15 min"
+],
+"n": "Revurdér efter hver bolus. Ikke ved våde lunger."
+},
+{
+"h": "MAP < 65: vent ikke",
+"d": [
+"Noradrenalin · 0,05-0,1 mcg/kg/min i.v."
+],
+"n": "8 mg i 250 ml glukose 5 % (32 mcg/ml). God perifer vene er acceptabel til start."
+},
+{
+"h": "Tomt hjerte, flad VCI",
+"d": [],
+"n": "Blodtab eller dehydrering: blod eller væske; led efter ekstrauterin graviditet, aneurisme, GI-blødning."
+},
+{
+"h": "Dårlig kontraktilitet, B-linjer",
+"d": [
+"Dobutamin · 2,5-5 mcg/kg/min i.v."
+],
+"n": "Kardiogent: EKG, KAG."
+},
+{
+"h": "Fyldt VCI, rene lunger",
+"d": [],
+"n": "Obstruktivt: tryk-PTX → dekomprimér; tamponade → drænér; LE → trombolysér."
+},
+{
+"h": "Varm, hyperdynamisk",
+"d": [
+"Adrenalin · 0,5 mg i.m. ved anafylaksi",
+"Piperacillin-tazobactam · 4,5 g i.v. ved sepsis"
+],
+"n": "Også binyrekrise: hydrocortison 100 mg i.v."
+}
+],
+"warn": [
+"Litervis af væske, før hjertet er skannet",
+"At sende en ustabil patient til CT uden en plan",
+"At glemme graviditet, GI-blødning og binyrekrise",
+"Normalt BT hos en hypertoniker eller betablokeret patient"
+],
+"call": [
+"Behov for vasopressor eller laktat ≥ 4 → intensiv",
+"Blødning, tamponade eller STEMI → operation eller KAG"
+],
+"out": [
+"Shocktype noteret",
+"Laktat efter 2 timer",
+"Diurese ≥ 0,5 ml/kg/h",
+"Kapillærrespons ≤ 3 s"
+],
+"kw": [
+"hypotension",
+"RUSH",
+"laktat",
+"hypoperfusion",
+"kolde ekstremiteter"
+],
+"ref": "ESICM 2025 Shock and Hemodynamic Monitoring, SSC 2026"
+},
+{
+"id": "039",
+"sp": "shock",
+"t": "Septisk shock: vasopressorer",
+"s": "Sepsis med MAP < 65 trods initial væske",
+"sev": "max",
+"k": [
+[
+"MAP 65",
+"60-65 ved alder ≥ 65"
+],
+[
+"30 ml/kg",
+"krystalloid de første 3 timer"
+],
+[
+"0,03 IE/min",
+"vasopressin, fast dosis"
+]
+],
+"ask": [
+"Laktat nu og efter 2 timer",
+"Bloddyrkning før antibiotika, hvis det ikke forsinker",
+"Kreatinin, bilirubin, trombocytter, koagulation",
+"Ekko: LV-funktion, VCI",
+"Billeddiagnostik af fokus"
+],
+"pearl": "Start noradrenalin i perifer vene nu: at vente på CVK koster organer.",
+"steps": [
+{
+"h": "Antibiotika inden for 1 time, væske i gang",
+"d": [
+"Balanceret krystalloid · 30 ml/kg i.v."
+],
+"n": "I boli à 500 ml, revurdér hver gang."
+},
+{
+"h": "Først",
+"d": [
+"Noradrenalin · 0,05-0,1 mcg/kg/min i.v."
+],
+"n": "8 mg i 250 ml glukose 5 % (32 mcg/ml): 70 kg = 7-13 ml/h. Øg hver 2.-5. min."
+},
+{
+"h": "Noradrenalin ≥ 0,25 mcg/kg/min: tillæg",
+"d": [
+"Vasopressin · 0,03 IE/min i.v."
+],
+"n": "20 IE i 100 ml NaCl 0,9 % (0,2 IE/ml): 9 ml/h. Titrér ikke."
+},
+{
+"h": "Samme grænse i ≥ 4 timer: steroid",
+"d": [
+"Hydrocortison · 50 mg i.v. hver 6. time"
+]
+},
+{
+"h": "Fortsat MAP < 65",
+"d": [
+"Adrenalin · 0,05-0,5 mcg/kg/min i.v."
+],
+"n": "4 mg i 250 ml glukose 5 % (16 mcg/ml): 70 kg fra 13 ml/h. Øger laktat."
+},
+{
+"h": "Dårlig LV-funktion, kold hud",
+"d": [
+"Dobutamin · 2,5-10 mcg/kg/min i.v."
+],
+"n": "250 mg i 250 ml glukose 5 % (1 mg/ml). Eller adrenalin alene."
+}
+],
+"warn": [
+"Dopamin: flere arytmier",
+"At fortsætte væske uden at vurdere respons",
+"Vasopressorer uden fokussanering",
+"PVK i hånden: ekstravasation"
+],
+"call": [
+"Alle → intensiv",
+"Absces, obstruktion eller nekrose → fokussanering hurtigst muligt"
+],
+"out": [
+"Indstikssted kontrolleret hver time",
+"Kapillærrespons ≤ 3 s",
+"Diurese ≥ 0,5 ml/kg/h",
+"Arteriekanyle og CVK, når det er muligt"
+],
+"kw": [
+"sepsis",
+"noradrenalin",
+"vasopressin",
+"hypotension",
+"laktat"
+],
+"ref": "SSC 2026, SSC 2021"
+},
+{
+"id": "040",
+"sp": "shock",
+"t": "Kardiogent shock",
+"s": "SBT < 90 med pumpesvigt og hypoperfusion",
+"sev": "max",
+"k": [
+[
+"SBT < 90",
+"i 30 min, eller vasopressor"
+],
+[
+"KAG",
+"ved infarkt, straks"
+],
+[
+"MAP ≥ 65",
+"mmHg, mål"
+]
+],
+"ask": [
+"12-aflednings-EKG: STEMI?",
+"Ekko: LV, RV, klapper, tamponade, septumruptur",
+"Laktat, blodgas, troponin, kreatinin, K⁺",
+"Røntgen af thorax eller ultralyd af lunger"
+],
+"pearl": "Kold og våd er typisk, men hver tredje har rene lunger: se på huden og laktaten.",
+"steps": [
+{
+"h": "Infarkt: reperfundér",
+"d": [
+"ASA · 162-325 mg tygget",
+"Heparin · 70-100 IE/kg i.v."
+],
+"n": "Akut PCI af den ansvarlige arterie, uanset forsinkelse."
+},
+{
+"h": "Ingen stase",
+"d": [
+"NaCl 0,9 % · 250 ml i.v. over 10-15 min"
+],
+"n": "Kun én gang, revurdér derefter."
+},
+{
+"h": "MAP < 65",
+"d": [
+"Noradrenalin · 0,05-0,1 mcg/kg/min i.v."
+],
+"n": "8 mg i 250 ml glukose 5 % (32 mcg/ml)."
+},
+{
+"h": "Vedvarende lavt output",
+"d": [
+"Dobutamin · 2,5 mcg/kg/min i.v.",
+"eller Milrinon · 0,125-0,5 mcg/kg/min i.v."
+],
+"n": "Dobutamin 250 mg i 250 ml (1 mg/ml), op til 20. Milrinon 20 mg i 100 ml (0,2 mg/ml), ingen bolus; reducér ved nyresvigt."
+},
+{
+"h": "Stase, når perfusionen er genoprettet",
+"d": [
+"Furosemid · 40-80 mg i.v."
+],
+"n": "NIV hvis vågen; intubér ved udmattelse."
+},
+{
+"h": "Rytme",
+"d": [
+"Synkroniseret DC-konvertering eller pacing"
+],
+"n": "Hvis hurtig AFLI, VT eller blok er årsag til shocket."
+}
+],
+"warn": [
+"Betablokkere eller calciumantagonister ved shock",
+"Dobutamin alene ved SBT < 80",
+"At overse tamponade, akut klapsvigt eller septumruptur",
+"Indledning med fuld dosis propofol"
+],
+"call": [
+"Alle → intensiv, KAG, shockteam",
+"Stigende laktat eller behov for andet lægemiddel → center med mekanisk støtte, tidligt"
+],
+"out": [
+"Laktat hver 2. time",
+"Timediurese",
+"Ekko gentaget",
+"Perfusion af ekstremiteter"
+],
+"kw": [
+"pumpesvigt",
+"infarkt",
+"lavt output",
+"kold og våd",
+"inotropika"
+],
+"ref": "ACC/AHA 2025 ACS, ESC 2021 Heart Failure"
+},
+{
+"id": "041",
+"sp": "shock",
+"t": "Hæmoragisk shock og massiv transfusion",
+"s": "Blødning med hypotension eller shock-indeks ≥ 1",
+"sev": "max",
+"k": [
+[
+"1:1:1",
+"plasma, trombocytter, erytrocytter"
+],
+[
+"< 3 timer",
+"tranexamsyre, fra traumet"
+],
+[
+"SBT 80-90",
+"til blødningskontrol, hvis intet hovedtraume"
+]
+],
+"ask": [
+"Forlig, hæmatologi, INR, fibrinogen, TEG eller ROTEM",
+"Blodgas, laktat, ioniseret calcium, K⁺",
+"FAST, røntgen af thorax og bækken",
+"Graviditetstest",
+"Antikoagulantia eller trombocythæmmer?"
+],
+"pearl": "Første hæmoglobin kan være normal: stol på laktat og shock-indeks.",
+"steps": [
+{
+"h": "Stands blødningen",
+"d": [
+"Direkte tryk, tourniquet, bækkenslynge"
+],
+"n": "Derefter operation, endoskopi eller embolisering."
+},
+{
+"h": "Aktivér massiv transfusion",
+"d": [
+"Erytrocytter O · 2-4 portioner i.v.",
+"Plasma og trombocytter · 1:1:1"
+],
+"n": "O-negativ til fertile kvinder. Brug blodvarmer. Minimal krystalloid."
+},
+{
+"h": "Traume eller postpartum < 3 timer",
+"d": [
+"Tranexamsyre · 1 g i.v. over 10 min"
+],
+"n": "I 100 ml NaCl. Traume: derefter 1 g over 8 timer. Ikke ved GI-blødning."
+},
+{
+"h": "Calcium for hver 4 portioner",
+"d": [
+"Calciumgluconat 10 % · 30 ml i.v.",
+"eller Calciumchlorid 10 % · 10 ml i.v."
+],
+"n": "Over 5-10 min. Ioniseret Ca²⁺ ≥ 1,1 mmol/l."
+},
+{
+"h": "Fibrinogen < 150 mg/dl (1,5 g/l)",
+"d": [
+"Fibrinogenkoncentrat · 3-4 g i.v.",
+"eller Kryopræcipitat · 10 enheder i.v."
+],
+"n": "Postpartum: < 200 mg/dl."
+},
+{
+"h": "I AK-behandling",
+"d": [
+"Warfarin: 4F-PCC · 25-50 IE/kg + vitamin K · 10 mg i.v."
+],
+"n": "Haves PCC ikke: plasma 15 ml/kg. DOAK: antidot eller PCC 50 IE/kg."
+}
+],
+"warn": [
+"Litervis af NaCl: fortynding, acidose, hypotermi",
+"Permissiv hypotension ved hovedtraume: hold SBT ≥ 110",
+"CT med en ustabil patient",
+"At glemme calcium"
+],
+"call": [
+"Ved aktivering → kirurg, blodbank, intensiv, interventionsradiolog"
+],
+"out": [
+"Temperatur > 36 °C",
+"Hæmoglobin 7-9 g/dl, trombocytter > 50.000",
+"Ca²⁺ og K⁺ hver 30.-60. min",
+"Faldende laktat"
+],
+"kw": [
+"blødning",
+"traume",
+"blodtransfusion",
+"tranexamsyre",
+"shock-indeks"
+],
+"ref": "European Trauma Bleeding Guideline 2023, ATLS 10th edition, WHO 2017 PPH"
+},
+{
+"id": "042",
+"sp": "shock",
+"t": "Hypovolæmisk shock, ikke-hæmoragisk",
+"s": "Opkastning, diarré, forbrænding, polyuri, third space",
+"sev": "high",
+"k": [
+[
+"500-1000 ml",
+"første bolus"
+],
+[
+"≥ 0,5 ml/kg/h",
+"diuresemål"
+],
+[
+"100 ml/kg",
+"svær dehydrering, første 3 timer"
+]
+],
+"ask": [
+"Elektrolytter, kreatinin, karbamid, glukose, ketonstoffer",
+"Blodgas, laktat",
+"Hæmatologi: høj hæmatokrit",
+"EKG: K⁺-forandringer",
+"Ultralyd: kollaberet VCI, ingen fri væske"
+],
+"pearl": "Tilsyneladende dehydrering med mavesmerter kan være pankreatitis, ileus eller ketoacidose: find årsagen.",
+"steps": [
+{
+"h": "To store PVK",
+"d": [
+"Balanceret krystalloid · 500-1000 ml i.v. over 15-30 min"
+],
+"n": "Gentag, til puls, BT og kapillærrespons er genoprettet. Ældre, hjerte- eller nyreinsufficiens: 250 ml ad gangen."
+},
+{
+"h": "Koleralignende diarré med shock",
+"d": [
+"Ringer-laktat · 30 ml/kg i.v. over 30 min",
+"derefter 70 ml/kg over 2,5 timer"
+],
+"n": "Start oral rehydrering, så snart patienten drikker."
+},
+{
+"h": "Kalium, når der er diurese",
+"d": [
+"Kaliumchlorid · 10 mEq/h i.v."
+],
+"n": "20 mEq i 500 ml. Aldrig som bolus."
+},
+{
+"h": "Stop tabene",
+"d": [
+"Ondansetron · 4 mg i.v. over 2-5 min"
+],
+"n": "Tjek QTc. Insulin ved ketoacidose."
+},
+{
+"h": "MAP < 65 trods 30 ml/kg",
+"d": [
+"Noradrenalin · 0,05-0,1 mcg/kg/min i.v."
+],
+"n": "8 mg i 250 ml glukose 5 %. Tænk om: sepsis, blødning, binyrekrise (hydrocortison 100 mg i.v.)."
+}
+],
+"warn": [
+"Glukose 5 % til resuscitering: bliver ikke i karrene",
+"At korrigere Na⁺ hurtigere end 8-10 mEq/l pr. 24 timer",
+"Kalium før diurese eller K⁺-svar",
+"At antage gastroenteritis hos en ældre med mavesmerter"
+],
+"call": [
+"Shock efter 30 ml/kg, K⁺ < 2,5 eller > 6 mEq/l, eller anuri → intensiv"
+],
+"out": [
+"Ortostatisk BT normalt",
+"Diurese til stede",
+"Elektrolytter gentaget efter 4-6 timer",
+"Tåler væske p.o."
+],
+"kw": [
+"dehydrering",
+"diarré",
+"opkastning",
+"tørre slimhinder",
+"kolera"
+],
+"ref": "WHO Treatment of Diarrhoea 2005, ESICM 2025 Shock"
+},
+{
+"id": "043",
+"sp": "shock",
+"t": "Akut indledning (RSI)",
+"s": "Akut luftvej med fyldt ventrikel",
+"sev": "max",
+"k": [
+[
+"3-5 min",
+"præoxygenering"
+],
+[
+"1,2 mg/kg",
+"rocuronium"
+],
+[
+"2 forsøg",
+"derefter supraglottisk eller halsen"
+]
+],
+"ask": [
+"Vanskelig luftvej? LEMON, halsen markeret",
+"BT: resuscitér før indledning",
+"K⁺, dialyse, forbrænding, lammelse: ingen suxamethonium",
+"Sug, bougie, to laryngoskoper, kapnograf"
+],
+"pearl": "Vasopressor klar før hypnotikum. Shock: halvt hypnotikum, fuldt relaksans.",
+"steps": [
+{
+"h": "Præoxygenér, hovedgærde 20-30°",
+"d": [
+"Maske med reservoir på maksimalt flow + næsekateter 15 l/min"
+],
+"n": "SpO₂ < 93 %: NIV eller maskeventilation med PEEP."
+},
+{
+"h": "Lavt eller grænselavt BT",
+"d": [
+"Noradrenalin · 0,05-0,1 mcg/kg/min i.v.",
+"eller Phenylephrin · 100 mcg i.v."
+],
+"n": "Phenylephrin 100 mcg/ml, hver 2.-5. min."
+},
+{
+"h": "Hypnotikum: vælg ét",
+"d": [
+"Ketamin · 1-2 mg/kg i.v.",
+"eller Etomidat · 0,3 mg/kg i.v.",
+"eller Propofol · 1,5-2 mg/kg i.v."
+],
+"n": "Shock: ketamin 0,5-1 eller etomidat 0,15 mg/kg; ingen propofol."
+},
+{
+"h": "Straks efter: relaksans",
+"d": [
+"Rocuronium · 1,2 mg/kg i.v.",
+"eller Suxamethonium · 1-1,5 mg/kg i.v."
+],
+"n": "Vent 60 s. Shock: rocuronium 1,2-1,6 mg/kg."
+},
+{
+"h": "Intubér, bekræft",
+"d": [],
+"n": "Kapnografi med kurve. Dybde 21 cm kvinder, 23 cm mænd."
+},
+{
+"h": "Mislykkes",
+"d": [
+"Supraglottisk luftvej, derefter krikotyreotomi med skalpel"
+],
+"n": "Hvis oxygenering ikke kan opretholdes."
+}
+],
+"warn": [
+"Suxamethonium ved hyperkaliæmi, myopati, malign hypertermi, eller forbrænding, crush eller denervering > 24-72 timer",
+"Ingen kurve = ikke i trakea",
+"Tredje og fjerde forsøg af samme operatør",
+"Vågen, men relakseret: rocuronium virker længere end ketamin"
+],
+"call": [
+"Forventet vanskelig luftvej → anæstesi før første lægemiddel",
+"Kan ikke oxygenere → krikotyreotomi, vent ikke"
+],
+"out": [
+"Kapnografikurve",
+"BT hvert 2. min",
+"Sedation startet inden for 10 min",
+"Røntgen: tube og lunger"
+],
+"kw": [
+"RSI",
+"luftvej",
+"intubation",
+"ketamin",
+"rocuronium"
+],
+"ref": "SCCM 2023 RSI, DAS 2015"
+},
+{
+"id": "044",
+"sp": "shock",
+"t": "Sedation og indstillinger efter intubation",
+"s": "Tuben er på plads: de næste 30 minutter",
+"sev": "high",
+"k": [
+[
+"6-8 ml/kg",
+"forventet kropsvægt"
+],
+[
+"≤ 30 cmH₂O",
+"plateautryk"
+],
+[
+"Smerter først",
+"derefter sedation"
+]
+],
+"ask": [
+"Kapnografi med kurve, kontinuerligt",
+"Blodgas 20-30 min senere",
+"Røntgen af thorax: tubespids 3-5 cm over carina",
+"Plateautryk, auto-PEEP",
+"Cuff 20-30 cmH₂O"
+],
+"pearl": "Forventet vægt (kg) = 50 (mænd) eller 45,5 (kvinder) + 0,91 × (højde i cm - 152,4).",
+"steps": [
+{
+"h": "Analgesi først",
+"d": [
+"Fentanyl · 50-100 mcg i.v., derefter 25-200 mcg/h"
+],
+"n": "1000 mcg i 100 ml NaCl 0,9 % (10 mcg/ml): 2,5-20 ml/h."
+},
+{
+"h": "Sedation, stabilt BT",
+"d": [
+"Propofol · 5-50 mcg/kg/min i.v."
+],
+"n": "10 mg/ml, klar til brug. 0,3-3 mg/kg/h."
+},
+{
+"h": "Hypotension",
+"d": [
+"Ketamin · 0,5-1 mg/kg/h i.v.",
+"eller Midazolam · 1-2 mg i.v., derefter 0,02-0,1 mg/kg/h"
+],
+"n": "Ketamin 500 mg i 250 ml (2 mg/ml). Midazolam 50 mg i 50 ml (1 mg/ml)."
+},
+{
+"h": "Standardindstillinger",
+"d": [],
+"n": "VT 6-8 ml/kg, frekvens 14-18, PEEP 5, FiO₂ 1,0, derefter ned til SpO₂ 92-96 %."
+},
+{
+"h": "Astma eller KOL",
+"d": [],
+"n": "Frekvens 6-10, lang eksspiration, PEEP 0-5."
+},
+{
+"h": "Metabolisk acidose",
+"d": [],
+"n": "Frekvens 24-30: match den tidligere ventilation. ARDS: VT 6 ml/kg, højere PEEP."
+}
+],
+"warn": [
+"Relakseret uden sedation",
+"Tidalvolumen efter faktisk vægt ved adipositas",
+"Normal frekvens ved svær acidose: hjertestop",
+"Pludselig desaturation: DOPE = displaceret, obstrueret, pneumothorax, udstyr"
+],
+"call": [
+"Alle → intensiv",
+"Plateau > 30 eller PaO₂/FiO₂ < 150 → intensivlæge, bugleje"
+],
+"out": [
+"RASS-mål noteret",
+"Hovedgærde 30°, ventrikelsonde",
+"Tubedybde noteret",
+"Blodgas gentaget"
+],
+"kw": [
+"mekanisk ventilation",
+"respirator",
+"sedation",
+"propofol",
+"fentanyl"
+],
+"ref": "SCCM PADIS 2018, ATS/ESICM/SCCM 2017 ARDS"
+},
+{
+"id": "045",
+"sp": "shock",
+"t": "Procedural sedation",
+"s": "Smertefuld procedure i akutmodtagelsen, med spontan respiration",
+"sev": "mod",
+"k": [
+[
+"2 personer",
+"operatør + sedationsansvarlig"
+],
+[
+"Kapnografi",
+"opdager apnø først"
+],
+[
+"Halv dosis",
+"til ældre eller skrøbelige"
+]
+],
+"ask": [
+"Luftvej, allergi, seneste måltid, tidligere anæstesi",
+"ASA-klasse, hjerte- og lungesygdom, søvnapnø",
+"Samtykke",
+"Ventilationspose med maske, sug, antidoter klar"
+],
+"pearl": "Udsæt ikke akutte procedurer på grund af faste: afvej aspirationsrisikoen.",
+"steps": [
+{
+"h": "Forbered",
+"d": [
+"Ilt · 2-4 l/min på næsekateter"
+],
+"n": "EKG, SpO₂, ETCO₂, BT hver 5. min."
+},
+{
+"h": "Smertefuldt: fraktur, luksation",
+"d": [
+"Ketamin · 1 mg/kg i.v. over 1-2 min"
+],
+"n": "Gentag 0,5 mg/kg efter 5-10 min. I.m.: 4 mg/kg. Opkastning: ondansetron 4 mg i.v."
+},
+{
+"h": "Kortvarigt, muskelafslapning",
+"d": [
+"Fentanyl · 0,5-1 mcg/kg langsomt i.v.",
+"derefter Propofol · 0,5-1 mg/kg i.v."
+],
+"n": "Propofol 0,5 mg/kg hver 3. min efter behov."
+},
+{
+"h": "DC-konvertering",
+"d": [
+"Etomidat · 0,1-0,15 mg/kg i.v.",
+"eller Midazolam · 1-2 mg i.v."
+],
+"n": "Midazolam: hver 2.-3. min, sædvanligt maks. 5 mg; fuld effekt efter 3-5 min."
+},
+{
+"h": "Apnø",
+"d": [
+"Naloxon · 0,1 mg i.v. hver 2.-3. min",
+"Flumazenil · 0,2 mg i.v. over 15 s"
+],
+"n": "Først kæbeløft, stimulation, maskeventilation. Flumazenil hvert 1. min, maks. 1 mg; ikke til kroniske benzodiazepinbrugere."
+}
+],
+"warn": [
+"At operatøren også overvåger sedationen",
+"At stable doser, før den første har fuld effekt",
+"Propofol ved hypotension",
+"At gå, når smerten stopper: apnøen kommer efter proceduren"
+],
+"call": [
+"ASA ≥ III, vanskelig luftvej eller svær søvnapnø → anæstesi",
+"Laryngospasme, der ikke løses med CPAP og kæbeløft → luftvejshjælp nu"
+],
+"out": [
+"Vågen, tale og værdier som habituelt",
+"SpO₂ uden ilt som før",
+"Går sikkert, ledsaget",
+"Ingen bilkørsel i 24 timer"
+],
+"kw": [
+"bevidst sedation",
+"reponering",
+"DC-konvertering",
+"ketamin",
+"propofol"
+],
+"ref": "ACEP 2018 Unscheduled Procedural Sedation, ASA 2018"
+},
+{
+"id": "046",
+"sp": "shock",
+"t": "Angioødem uden urticaria",
+"s": "Hævelse af læber, tunge eller larynx, ingen kløe eller kvadler",
+"sev": "max",
+"k": [
+[
+"Ingen kvadler",
+"tænk bradykinin"
+],
+[
+"ACE-hæmmer",
+"hyppigste lægemiddelårsag"
+],
+[
+"30 mg s.c.",
+"icatibant ved hereditært anfald"
+]
+],
+"ask": [
+"ACE-hæmmer, sacubitril, gliptin, alteplase?",
+"Familieanamnese, tidligere anfald, mavesmerter",
+"Stemme, savlen, stridor, tunge: fleksibel laryngoskopi",
+"C4 (lav ved hereditært); tryptase ved tvivl"
+],
+"pearl": "Manglende respons på adrenalin, antihistamin og steroid er i sig selv et tegn på bradykinin.",
+"steps": [
+{
+"h": "Luftvejen først",
+"d": [],
+"n": "Stemmeændring, savlen eller stridor: vågen fiberoptisk intubation, halsen klargjort til krikotyreotomi."
+},
+{
+"h": "Anafylaksi ikke udelukket",
+"d": [
+"Adrenalin · 0,5 mg i.m. i låret"
+],
+"n": "0,5 ml af 1 mg/ml. Undlad den aldrig ved tvivl."
+},
+{
+"h": "Hereditært: vælg ét",
+"d": [
+"C1-esterasehæmmerkoncentrat · 20 IE/kg langsomt i.v.",
+"eller Icatibant · 30 mg s.c. i abdomen"
+],
+"n": "Icatibant: gentag hver 6. time, maks. 3 doser/24 timer. Graviditet: C1-esterasehæmmer."
+},
+{
+"h": "Haves ingen af dem",
+"d": [
+"Frisk frosset plasma · 2 portioner i.v."
+],
+"n": "Ca. 10-15 ml/kg. Kan sjældent forværre hævelsen: luftvejsudstyr klar."
+},
+{
+"h": "ACE-hæmmer",
+"d": [
+"Seponér den for livet"
+],
+"n": "Støttende behandling. Icatibant har ikke vist konsistent effekt. Svag evidens: tranexamsyre 1 g i.v. over 10 min."
+}
+],
+"warn": [
+"At stole på antihistaminer og steroid: de virker ikke her",
+"At sende hjem med hævet tunge eller larynx",
+"At skifte til en anden ACE-hæmmer eller sacubitril-valsartan",
+"Gentagne blinde intubationsforsøg"
+],
+"call": [
+"Tunge, mundbund eller larynx → anæstesi, ØNH, intensiv",
+"Hereditært → allergolog eller immunolog"
+],
+"out": [
+"Observér til tydelig regression, ≥ 6-12 timer",
+"ACE-hæmmer noteret som CAVE",
+"C4 sendt",
+"Laryngoskopi gentaget ved stemmeændring"
+],
+"kw": [
+"hævet tunge",
+"hævede læber",
+"bradykinin",
+"hereditært angioødem",
+"enalapril"
+],
+"ref": "WAO/EAACI 2021 Hereditary Angioedema"
+}
+]

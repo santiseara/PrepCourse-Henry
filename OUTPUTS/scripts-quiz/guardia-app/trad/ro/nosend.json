@@ -1,0 +1,594 @@
+[
+{
+"id": "n01",
+"t": "Durere epigastrică la un diabetic",
+"looks": "Gastrită",
+"is": "Infarct miocardic inferior",
+"ask": [
+"A început în repaus sau la efort?",
+"Transpirații, greață sau lipsă de aer?",
+"Diabet, fumat, hipertensiune, boală coronariană?",
+"Abdomenul e suplu și nedureros la palpare?"
+],
+"req": [
+"EKG în 12 derivații în 10 min, plus derivații drepte V3R-V4R dacă sunt modificări inferioare",
+"Derivații posterioare V7-V9 dacă are subdenivelare ST în V1-V3",
+"Troponină înalt sensibilă la 0 și 1-3 h"
+],
+"rule": [
+"Nu externa până când: două EKG-uri și troponinele seriate sunt normale",
+"Ameliorarea cu un antiacid nu dovedește nimic",
+"Supradenivelare ST → activează reperfuzia, nu aștepta troponina"
+],
+"card": "002"
+},
+{
+"id": "n02",
+"t": "Prima colică renală după 60 de ani",
+"looks": "Litiază renală",
+"is": "Anevrism de aortă abdominală fisurat",
+"ask": [
+"A mai avut calculi?",
+"A leșinat sau a fost pe punctul de a leșina?",
+"Fumător, hipertensiv, anevrism cunoscut sau în familie?",
+"Durere de spate sau inghinală care nu se schimbă cu poziția?"
+],
+"req": [
+"Ecografie de aortă la pat, acum",
+"Angio-CT dacă aorta ≥ 3 cm și e stabil",
+"Hemogramă, probă de compatibilitate, creatinină"
+],
+"rule": [
+"Nu externa până când: aorta a fost văzută și măsoară < 3 cm",
+"Hematuria nu exclude un anevrism",
+"Hipotensiune cu anevrism cunoscut → sala de operație, nu coada la CT"
+],
+"card": "165"
+},
+{
+"id": "n03",
+"t": "Durere bruscă toracică sau de spate cu EKG normal",
+"looks": "Întindere musculară",
+"is": "Disecție acută de aortă",
+"ask": [
+"A fost maximă din primul minut?",
+"Migrează spre spate, gât sau abdomen?",
+"Anevrism cunoscut, sindrom Marfan, valvă bicuspidă sau operație pe aortă?",
+"Leșin, slăbiciune la un membru sau pierderea vederii, chiar scurtă?"
+],
+"req": [
+"TA la ambele brațe și pulsuri la cele patru membre",
+"Angio-CT de aortă completă dacă riscul e mare",
+"D-dimeri doar dacă riscul e mic (ADD-RS 0-1)",
+"Ecografie la pat: revărsat, insuficiență aortică"
+],
+"rule": [
+"Nu externa până când: scorul de risc pentru disecție e notat și testul corespunzător e negativ",
+"O radiografie toracică normală nu o exclude",
+"Nu da anticoagulante sau trombolitice cât timp o suspectezi"
+],
+"card": "005"
+},
+{
+"id": "n04",
+"t": "Cefalee bruscă ce a trecut cu un calmant",
+"looks": "Migrenă",
+"is": "Hemoragie subarahnoidiană",
+"ask": [
+"A ajuns la maximum în mai puțin de 1 min?",
+"E diferită de toate durerile de cap de până acum?",
+"Leșin, vărsături, convulsii sau durere de ceafă la debut?",
+"A început la efort sau în timpul actului sexual?",
+"Anevrism în familie?"
+],
+"req": [
+"CT cranian nativ, ideal în 6 h de la debut",
+"Dacă > 6 h și CT normal: puncție lombară sau angio-CT",
+"Redoare de ceafă, nervul trei și fund de ochi"
+],
+"rule": [
+"Nu externa până când: CT-ul e normal în 6 h de la debut, citit de un expert, sau puncția lombară ori angio-CT-ul e normal",
+"Ameliorarea cu tratament nu exclude hemoragia",
+"Examenul neurologic normal nu o exclude"
+],
+"card": "105"
+},
+{
+"id": "n05",
+"t": "Leșin la efort sau fără semne prevestitoare",
+"looks": "Leșin simplu",
+"is": "Aritmie sau boală cardiacă structurală",
+"ask": [
+"A fost la efort sau culcat?",
+"Palpitații sau durere toracică înainte?",
+"Vreun semn prevestitor: căldură, greață sau transpirații?",
+"Moarte subită în familie înainte de 50 de ani?",
+"Boală cardiacă cunoscută sau medicamente care alungesc QT?"
+],
+"req": [
+"EKG în 12 derivații: QT, undă delta, aspect Brugada, bloc, hipertrofie",
+"Monitorizare EKG continuă",
+"Ecocardiografie la suflu, EKG anormal sau sincopă de efort",
+"Troponină la durere toracică sau EKG anormal"
+],
+"rule": [
+"Nu externa până când: EKG-ul e normal și nu există semne de alarmă cardiace",
+"Sincopă de efort → internare sau cardiolog în aceeași zi",
+"Fără sport până la investigare"
+],
+"card": "019"
+},
+{
+"id": "n06",
+"t": "Anxietate cu lipsă de aer și puls rapid",
+"looks": "Atac de panică",
+"is": "Embolie pulmonară",
+"ask": [
+"Operație recentă, imobilizare sau călătorie lungă?",
+"Estrogeni, sarcină sau postpartum?",
+"Cancer sau tromboză în antecedente?",
+"Umflătură sau durere la un picior?",
+"Durere la inspir, hemoptizie sau leșin?"
+],
+"req": [
+"SpO2 în repaus și la mers, FR, EKG",
+"Wells sau PERC notat în foaie",
+"D-dimeri sau angio-CT în funcție de probabilitate"
+],
+"rule": [
+"Nu externa până când: pulsul și SpO2 au revenit la normal și EP a fost exclusă cu o regulă sau un test",
+"Panica e un diagnostic de excludere, mai ales la primul episod",
+"Plămâni curați cu hipoxemie = embolie până la proba contrarie"
+],
+"card": "024"
+},
+{
+"id": "n07",
+"t": "Durere în abdomenul inferior la o femeie de vârstă fertilă",
+"looks": "Dismenoree sau cistită",
+"is": "Sarcină ectopică",
+"ask": [
+"Data ultimei menstruații normale?",
+"Vreo sângerare, chiar ușoară?",
+"Durere de umăr sau leșin?",
+"Sarcină ectopică, operație pe trompe, infecție sau sterilet?"
+],
+"req": [
+"Test de sarcină la toate pacientele, indiferent de anamneză",
+"Ecografie transvaginală dacă e pozitiv, indiferent de nivelul hCG",
+"Ecografie la pat pentru lichid liber",
+"Grup sanguin, Rh și hemogramă"
+],
+"rule": [
+"Nu externa până când: testul de sarcină e negativ sau sarcina a fost văzută în uter",
+"Contracepția, sterilizarea sau o menstruație recentă nu exclud sarcina",
+"Test pozitiv cu uter gol → ginecolog azi"
+],
+"card": "168"
+},
+{
+"id": "n08",
+"t": "Lombalgie cu dificultăți la urinare",
+"looks": "Lombalgie mecanică",
+"is": "Sindrom de coadă de cal",
+"ask": [
+"Pornește greu jetul, retenție sau incontinență?",
+"Amorțeală între picioare sau când se șterge?",
+"Slăbiciune sau durere în ambele picioare?",
+"Modificări ale funcției sexuale sau ale controlului scaunului?",
+"Cancer?"
+],
+"req": [
+"Sensibilitate perineală și tonus anal",
+"Reziduu vezical la ecografie",
+"RMN lombosacrat de urgență"
+],
+"rule": [
+"Nu externa până când: sensibilitatea perineală, forța în picioare și urinarea sunt normale și notate",
+"Reziduul > 200 ml crește suspiciunea, un volum mic nu o exclude",
+"Suspiciune clinică → RMN și chirurgie spinală azi, nu în ambulatoriu"
+],
+"card": "113"
+},
+{
+"id": "n09",
+"t": "Picior roșu cu durere mult mai mare decât arată",
+"looks": "Celulită",
+"is": "Fasceită necrozantă",
+"ask": [
+"De câte ore se extinde?",
+"Durere dincolo de zona roșie sau piele amorțită?",
+"Diabet, imunosupresie, ciroză sau droguri injectabile?",
+"Plagă, operație, varicelă sau naștere recentă?"
+],
+"req": [
+"Marchează marginea și reexaminează la 1-2 h",
+"Lactat, creatinină, sodiu, CK, hemogramă, proteina C reactivă",
+"Consult chirurgical la pat",
+"CT doar dacă nu întârzie operația"
+],
+"rule": [
+"Nu externa până când: durerea e proporțională și marginea nu s-a mișcat la reexaminare",
+"Bule, piele violacee, crepitații sau șoc → sala de operație",
+"Un LRINEC mic sau o radiografie normală nu o exclude"
+],
+"card": "080"
+},
+{
+"id": "n10",
+"t": "Durere abdominală cumplită cu abdomen suplu",
+"looks": "Gastroenterită sau constipație",
+"is": "Ischemie mezenterică acută",
+"ask": [
+"Fibrilație atrială sau infarct recent?",
+"Debut brusc urmat de vărsături sau diaree?",
+"Dureri după masă și scădere în greutate în lunile anterioare?",
+"Tromboze în antecedente sau anticoagulant omis?"
+],
+"req": [
+"Angio-CT trifazic acum, nu aștepta creatinina",
+"Lactat și gazometrie",
+"EKG",
+"Consult chirurgical de urgență"
+],
+"rule": [
+"Nu externa până când: angio-CT-ul e normal, dacă durerea e disproporționată",
+"Un lactat normal nu o exclude",
+"Nu pune diagnosticul de gastroenterită la un vârstnic fără diaree"
+],
+"card": "164"
+},
+{
+"id": "n11",
+"t": "Vertij și vărsături cu risc vascular",
+"looks": "Labirintită",
+"is": "AVC cerebelos sau de trunchi cerebral",
+"ask": [
+"E continuu sau doar la mișcarea capului?",
+"Poate sta în picioare și merge fără ajutor?",
+"Cefalee sau durere cervicală, vedere dublă, vorbește sau înghite greu?",
+"Hipoacuzie nouă?",
+"Hipertensiune, diabet, fibrilație atrială, traumă cervicală?"
+],
+"req": [
+"Mers: pune pacientul să meargă",
+"HINTS făcut de un examinator instruit dacă vertijul e continuu cu nistagmus",
+"RMN cu difuzie și angio-CT la orice semn central",
+"Glicemie și EKG"
+],
+"rule": [
+"Nu externa până când: pacientul merge singur și nu are niciun semn central",
+"Un CT normal nu exclude AVC-ul de fosă posterioară",
+"Dacă RMN-ul e normal în primele 48 h și suspiciunea persistă, repetă-l"
+],
+"card": "110"
+},
+{
+"id": "n12",
+"t": "Stare gripală cu peteșii sau durere severă de membre",
+"looks": "Gripă",
+"is": "Sepsis sau meningită meningococică",
+"ask": [
+"Câte ore au trecut de la debut?",
+"Pete noi pe piele?",
+"Cefalee, durere de ceafă sau îl deranjează lumina?",
+"Contact cu un caz, cămin, fără splină?"
+],
+"req": [
+"Dezbracă-l complet și apasă petele cu un pahar",
+"Lactat, hemoculturi, hemogramă, coagulare",
+"Puncție lombară dacă nu e contraindicată, fără să întârzii antibioticul"
+],
+"rule": [
+"Nu externa până când: toată pielea a fost examinată și funcțiile vitale sunt normale",
+"Pete care nu dispar la presiune, cu febră → ceftriaxonă 2 g i.v. imediat",
+"Lipsa redorii de ceafă nu o exclude"
+],
+"card": "075"
+},
+{
+"id": "n13",
+"t": "Cefalee și greață la mai multe persoane din casă",
+"looks": "Viroză sau toxiinfecție alimentară",
+"is": "Intoxicație cu monoxid de carbon",
+"ask": [
+"Mai e cineva bolnav, sau un animal, în același loc?",
+"Calorifer pe gaz, sobă, centrală, generator sau incendiu?",
+"Se ameliorează când iese afară?",
+"A leșinat, chiar și scurt?",
+"Însărcinată?"
+],
+"req": [
+"Carboxihemoglobină prin co-oximetrie, venoasă sau arterială",
+"EKG și troponină",
+"Lactat și test de sarcină"
+],
+"rule": [
+"Nu externa până când: carboxihemoglobina e cunoscută și interpretată în funcție de timpul de la expunere și oxigenul primit",
+"SpO2 normală la pulsoximetru nu exclude nimic",
+"Nimeni nu se întoarce acasă până nu e verificată sursa"
+],
+"card": "135"
+},
+{
+"id": "n14",
+"t": "Vărsături și durere abdominală la un tânăr",
+"looks": "Gastroenterită",
+"is": "Cetoacidoză diabetică",
+"ask": [
+"Mai multă sete și urină în ultimele săptămâni?",
+"Scădere în greutate?",
+"Diabet, insulină omisă sau pompă defectă?",
+"Inhibitor SGLT2?"
+],
+"req": [
+"Glicemie capilară la oricine varsă",
+"Cetonemie sau cetonurie dacă nu ai",
+"Gazometrie venoasă și ionogramă"
+],
+"rule": [
+"Nu externa până când: glicemia e cunoscută și, dacă e mare sau ia inhibitor SGLT2, cetonele și pH-ul sunt normale",
+"Respirația profundă cu plămâni curați e acidoză, nu anxietate",
+"Glicemia normală nu o exclude cu inhibitori SGLT2, în sarcină sau post"
+],
+"card": "058"
+},
+{
+"id": "n15",
+"t": "Durere în abdomenul inferior și vărsături la un bărbat tânăr",
+"looks": "Apendicită sau colică",
+"is": "Torsiune testiculară",
+"ask": [
+"Ora exactă a debutului?",
+"Vreo durere testiculară, chiar scurtă sau în trecut?",
+"A început brusc sau în somn?",
+"Febră sau usturime la urinat?"
+],
+"req": [
+"Examinează testiculele la orice bărbat cu durere abdominală",
+"Reflex cremasterian, testicul ridicat sau orizontalizat",
+"Urolog imediat. Doppler doar dacă nu întârzie operația"
+],
+"rule": [
+"Nu externa până când: ambele testicule au fost examinate și sunt normale",
+"Suspiciune mare → explorare în 6 h de la debut, fără să aștepți ecografia",
+"Un Doppler normal cu durere tipică nu o exclude"
+],
+"card": "167"
+},
+{
+"id": "n16",
+"t": "Vârstnic anticoagulat după o cădere minoră",
+"looks": "Contuzie simplă",
+"is": "Hemoragie intracraniană",
+"ask": [
+"Ce anticoagulant sau antiagregant și ora ultimei doze?",
+"S-a lovit la cap?",
+"Cefalee, vărsături sau schimbare de comportament?",
+"De ce a căzut: sincopă, AVC, infecție?"
+],
+"req": [
+"CT cranian chiar cu GCS 15 și fără simptome",
+"INR dacă ia warfarină, hemogramă, creatinină",
+"Evaluarea coloanei cervicale și examenul șoldului"
+],
+"rule": [
+"Nu externa până când: CT-ul e normal și cineva supraveghează pacientul 24 h",
+"Simptome noi după un CT normal → repetă-l",
+"Sângerare pe CT → antagonizează imediat anticoagulantul"
+],
+"card": "144"
+},
+{
+"id": "n17",
+"t": "Vârstnic care e doar slăbit sau „schimbat”",
+"looks": "Bătrânețe sau demență",
+"is": "Sepsis",
+"ask": [
+"Cum era pacientul acum 3 zile?",
+"Mănâncă, bea și urinează?",
+"Confuzie nouă sau căderi?",
+"Sondă, escare, internare sau antibiotic recent?"
+],
+"req": [
+"Funcții vitale complete cu FR și NEWS2",
+"Lactat, hemogramă, creatinină, glicemie, ionogramă",
+"Urină, radiografie toracică, piele și abdomen",
+"EKG și troponină"
+],
+"rule": [
+"Nu externa până când: există o cauză dovedită și funcțiile vitale sunt la valorile lui obișnuite",
+"Lipsa febrei nu exclude infecția la vârstnici",
+"Nu da vina pe bacteriuria fără simptome urinare și nu te opri din căutat"
+],
+"card": "074"
+},
+{
+"id": "n18",
+"t": "Febră după chimioterapie, stare bună",
+"looks": "Viroză",
+"is": "Neutropenie febrilă",
+"ask": [
+"Data ultimei chimioterapii?",
+"Temperatura maximă acasă?",
+"Cateter central sau frisoane când se folosește?",
+"Germeni rezistenți în antecedente?"
+],
+"req": [
+"Hemogramă cu formulă leucocitară, de urgență",
+"Hemoculturi: periferice și din cateter",
+"Lactat, creatinină, probe hepatice, radiografie toracică dacă are simptome respiratorii"
+],
+"rule": [
+"Nu externa până când: numărul de neutrofile e cunoscut",
+"Prima doză de antibiotic în 60 min, înainte de rezultate",
+"Acasă merge doar cu MASCC ≥ 21, stabil, cu sprijin și acordul oncologului"
+],
+"card": "081"
+},
+{
+"id": "n19",
+"t": "Durere de spate cu febră",
+"looks": "Durere musculară sau infecție renală",
+"is": "Abces epidural spinal",
+"ask": [
+"Droguri injectabile, diabet, imunosupresie sau dializă?",
+"Bacteriemie, infiltrație spinală sau operație recentă?",
+"Durere nocturnă sau într-un punct fix?",
+"Slăbiciune, amorțeală sau dificultăți la urinare?"
+],
+"req": [
+"Proteina C reactivă și VSH, hemogramă, 2 seturi de hemoculturi",
+"RMN de coloană completă cu contrast",
+"Examen neurologic și reziduu vezical"
+],
+"rule": [
+"Nu externa până când: RMN-ul e normal sau ambii markeri inflamatori sunt normali, fără factori de risc și fără deficit",
+"Nu aștepta deficitul: odată instalată paralizia, poate fi definitivă",
+"Febră, durere de spate și deficit → RMN, antibiotic și chirurg acum"
+],
+"card": "113"
+},
+{
+"id": "n20",
+"t": "Furnicături și picioare grele după o infecție recentă",
+"looks": "Anxietate sau oboseală",
+"is": "Sindrom Guillain-Barré",
+"ask": [
+"Urcă de la tălpi în sus?",
+"Diaree sau infecție respiratorie în ultimele 6 săptămâni?",
+"Dificultăți la scări sau la ridicare?",
+"Înghite, respiră sau mișcă fața cu greu?"
+],
+"req": [
+"Reflexe: diminuate sau absente",
+"Capacitate vitală forțată, repetată la 2-4 h",
+"Potasiu, CK, EKG",
+"Puncție lombară și neurolog"
+],
+"rule": [
+"Nu externa până când: forța, reflexele și mersul sunt normale",
+"SpO2 normală nu te liniștește: scade târziu",
+"Capacitate vitală < 20 ml/kg sau scădere rapidă → ATI"
+],
+"card": "111"
+},
+{
+"id": "n21",
+"t": "Durere în abdomenul superior sau cefalee după 20 de săptămâni de sarcină",
+"looks": "Pirozis sau cefalee de tensiune",
+"is": "Preeclampsie severă sau sindrom HELLP",
+"ask": [
+"Săptămâni de sarcină sau zile de la naștere?",
+"Vede scântei sau încețoșat?",
+"Edeme bruște, greață sau stare de rău?",
+"Hipertensiune acum sau în altă sarcină?"
+],
+"req": [
+"TA măsurată corect, repetată în 15 min dacă ≥ 160/110 mmHg",
+"Trombocite, transaminaze, creatinină, LDH",
+"Raport proteine/creatinină în urină",
+"Evaluare fetală și obstetrician"
+],
+"rule": [
+"Nu externa până când: TA e < 140/90 mmHg, iar trombocitele și transaminazele sunt normale",
+"Poate apărea până la 6 săptămâni după naștere",
+"HELLP poate apărea cu TA normală și fără proteinurie"
+],
+"card": "173"
+},
+{
+"id": "n22",
+"t": "Vărsături și TA mică la un pacient cu corticoizi",
+"looks": "Gastroenterită",
+"is": "Criză suprarenaliană",
+"ask": [
+"Corticoizi pe orice cale și când i-a oprit sau omis?",
+"Boala Addison, operație pe hipofiză sau suprarenală?",
+"Infecție, operație sau traumă recentă?",
+"Imunoterapie cu inhibitori de checkpoint?"
+],
+"req": [
+"Sodiu, potasiu, glicemie, creatinină",
+"Cortizol și ACTH dacă se poate, fără să întârzii tratamentul",
+"Caută declanșatorul: infecție, infarct"
+],
+"rule": [
+"Nu externa până când: TA e normală fără lichide și tolerează corticoidul p.o.",
+"Dacă suspectezi: hidrocortizon 100 mg i.v. sau i.m. imediat",
+"Vărsături la un pacient corticodependent = injecție, nu comprimate"
+],
+"card": "065"
+},
+{
+"id": "n23",
+"t": "Febră după călătorie la tropice",
+"looks": "Gripă",
+"is": "Malarie",
+"ask": [
+"Ce țări și când s-a întors?",
+"Profilaxie: ce medicament și a terminat-o?",
+"Febră în ultimele zile, chiar dacă acum nu are?",
+"Însărcinată, fără splină sau imunosupresat?",
+"Urină închisă la culoare, icter sau confuzie?"
+],
+"req": [
+"Test rapid, picătură groasă și frotiu azi",
+"Repetă la 12-24 h de până la 3 ori dacă e negativ",
+"Hemogramă, glicemie, creatinină, bilirubină, lactat"
+],
+"rule": [
+"Nu externa până când: primul test e negativ și repetările sunt programate",
+"Profilaxia nu exclude malaria",
+"Falciparum sau orice semn de severitate → internare, artesunat i.v. dacă e severă"
+],
+"card": "085"
+},
+{
+"id": "n24",
+"t": "A luat multe comprimate de paracetamol și se simte bine",
+"looks": "Fără intoxicație",
+"is": "Supradozaj cu paracetamol înainte de insuficiența hepatică",
+"ask": [
+"Cantitatea exactă, produsul și ora?",
+"Doză unică sau repetată pe parcursul a ore ori zile?",
+"Alte medicamente sau alcool?",
+"A avut intenția să-și facă rău?"
+],
+"req": [
+"Paracetamolemie la ≥ 4 h de la ingestie",
+"ALT, INR, creatinină, gazometrie venoasă",
+"EKG și dozarea altor substanțe, după caz"
+],
+"rule": [
+"Nu externa până când: nivelul e sub linia de tratament și ALT e normală",
+"Oră necunoscută, ingestie eșalonată sau > 8 h cu doză toxică → începe acetilcisteina fără să aștepți nivelul",
+"Lipsa simptomelor în primele 24 h nu înseamnă nimic. Mereu evaluare psihiatrică"
+],
+"card": "126"
+},
+{
+"id": "n25",
+"t": "Durere de picior care crește în gips sau după o lovitură",
+"looks": "Durerea așteptată a fracturii",
+"is": "Sindrom de compartiment",
+"ask": [
+"Se agravează în ciuda analgeziei?",
+"Doare la mișcarea degetelor?",
+"Furnicături sau amorțeală?",
+"Strivire, bandaj strâns sau anticoagulant?"
+],
+"req": [
+"Deschide gipsul și toate pansamentele până la piele",
+"Durere la întindere pasivă, tensiune, sensibilitate. Repetă la 30-60 min",
+"Presiune compartimentală dacă ai dubii sau pacientul e inconștient",
+"CK, potasiu, creatinină"
+],
+"rule": [
+"Nu externa până când: durerea e controlată și întinderea pasivă e nedureroasă",
+"Pulsul palpabil nu îl exclude",
+"Diagnostic clinic → fasciotomie în 6 h, nu aștepta investigațiile"
+],
+"card": "152"
+}
+]

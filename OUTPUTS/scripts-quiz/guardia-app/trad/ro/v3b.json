@@ -1,0 +1,1443 @@
+[
+{
+"id": "125",
+"sp": "toxi",
+"t": "Pacientul intoxicat: primii pași",
+"s": "Supradozaj necunoscut sau mixt",
+"sev": "high",
+"k": [
+[
+"QRS > 100 ms",
+"canal de sodiu: bicarbonat"
+],
+[
+"QTc > 500 ms",
+"risc de torsadă: magneziu"
+],
+[
+"1 h",
+"fereastra pentru cărbune"
+]
+],
+"ask": [
+"Ce, cât, când",
+"EKG acum, repetă la 2-4 h: QRS, QTc și R în aVR peste 3 mm",
+"Glicemie, temperatură, pupile, piele, clonus",
+"Paracetamolemie, gazometrie, osmolalitate, ionogramă"
+],
+"pearl": "EKG-ul găsește psihotropul periculos înaintea laboratorului.",
+"steps": [
+{
+"h": "ABC și ce e reversibil",
+"d": [
+"Naloxonă · 0,04-0,4 mg i.v.",
+"Glucoză · 25 g i.v."
+],
+"n": "Naloxonă dacă respiră rar. Glucoză dacă glicemia e sub 60 mg/dl (3,3 mmol/l)."
+},
+{
+"h": "QRS peste 100 ms sau R în aVR peste 3 mm",
+"d": [
+"Bicarbonat de sodiu 8,4% · 1-2 mEq/kg i.v."
+],
+"n": "Bolus în 1-5 min. Repetă până se îngustează. Țintă pH 7,45-7,55."
+},
+{
+"h": "QTc peste 500 ms",
+"d": [
+"Sulfat de magneziu · 2 g i.v."
+],
+"n": "În 100 ml în 10-15 min, mai rapid în torsadă. Potasiu 4,5-5 mEq/l. Oprește medicamentele care prelungesc QT."
+},
+{
+"h": "Convulsii sau agitație",
+"d": [
+"Diazepam · 5-10 mg i.v."
+],
+"n": "În 2-5 min, repetă după 5-10 min."
+},
+{
+"h": "În cel mult 1 h, treaz și cu calea aeriană sigură",
+"d": [
+"Cărbune activat · 50 g p.o."
+],
+"n": "Nu la alcooli, metale, litiu, corozive sau hidrocarburi."
+}
+],
+"warn": [
+"Cărbune sau lavaj gastric la un somnolent",
+"Fenitoină în convulsiile toxice",
+"Externare fără paracetamolemie",
+"Flumazenil într-un supradozaj mixt"
+],
+"call": [
+"QRS larg, QTc peste 500 ms, convulsii, comă sau hipotensiune → ATI",
+"Orice dubiu → centru toxicologic"
+],
+"out": [
+"Al doilea EKG făcut",
+"Observă ≥ 6 h, 24 h la eliberare prelungită",
+"Rezultatul paracetamolemiei văzut",
+"Riscul de suicid evaluat"
+],
+"kw": [
+"intoxicație",
+"supradozaj",
+"pastile",
+"ingestie",
+"psihotrope",
+"toxidrom"
+],
+"ref": "AHA toxicology focused update 2023, AACT/EAPCCT charcoal 2005"
+},
+{
+"id": "126",
+"sp": "toxi",
+"t": "Supradozaj de paracetamol",
+"s": "≥ 10 g sau ≥ 200 mg/kg o dată ori doze mari repetate",
+"sev": "high",
+"k": [
+[
+"150 mcg/ml",
+"la 4 h: tratează"
+],
+[
+"8 h",
+"antidot eficient aproape 100%"
+],
+[
+"300 mg/kg",
+"acetilcisteină i.v. în total"
+]
+],
+"ask": [
+"Ora, doza, eliberare prelungită?",
+"Concentrație la ≥ 4 h, nu înainte",
+"ALT, INR, creatinină, gazometrie, lactat",
+"Doze repetate sau oră necunoscută: fără nomogramă"
+],
+"pearl": "Bine în ziua 1. Ficatul cedează în ziua 3.",
+"steps": [
+{
+"h": "În primele 4 h, treaz",
+"d": [
+"Cărbune activat · 50 g p.o."
+],
+"n": "Mai târziu dacă e masiv sau cu eliberare prelungită."
+},
+{
+"h": "Acetilcisteină: punga 1",
+"d": [
+"Acetilcisteină · 150 mg/kg i.v."
+],
+"n": "În 200 ml glucoză 5% în 60 min. Toate pungile: greutate maximă 100 kg (UK 110 kg)."
+},
+{
+"h": "Punga 2",
+"d": [
+"Acetilcisteină · 50 mg/kg i.v."
+],
+"n": "În 500 ml glucoză 5% în 4 h."
+},
+{
+"h": "Punga 3",
+"d": [
+"Acetilcisteină · 100 mg/kg i.v."
+],
+"n": "În 1000 ml glucoză 5% în 16 h. Repetă până sunt îndeplinite criteriile de oprire."
+},
+{
+"h": "Când începi fără să aștepți",
+"d": [],
+"n": "Peste 8 h, ALT anormal, oră necunoscută cu concentrație peste 20 mcg/ml sau fără rezultat până la 8 h."
+}
+],
+"warn": [
+"Oprire la 21 h fără concentrație, ALT și INR",
+"Oprire definitivă după flushing: pauză, antihistaminic, reia mai lent",
+"Confuzie între mg și ml: verifică flaconul"
+],
+"call": [
+"pH sub 7,30, INR peste 6,5, creatinină peste 3,4 mg/dl (300 micromol/l) sau encefalopatie → centru de transplant hepatic",
+"≥ 30 g sau peste 300 mcg/ml la 4 h → toxicolog: doză mai mare",
+"Peste 900 mcg/ml cu comă sau acidoză → dializă"
+],
+"out": [
+"Oprește doar dacă concentrația < 10 mcg/ml, INR < 2, ALT normal sau în scădere, stare bună",
+"Pungile calculate de două persoane",
+"Evaluare psihiatrică"
+],
+"kw": [
+"paracetamol",
+"insuficiență hepatică",
+"hepatotoxicitate",
+"supradozaj",
+"acetilcisteină"
+],
+"ref": "US and Canada consensus 2023 (Dart), EXTRIP 2014, King's College criteria"
+},
+{
+"id": "127",
+"sp": "toxi",
+"t": "Supradozaj cu opioide",
+"s": "Respirație rară, pupile punctiforme, conștiență scăzută",
+"sev": "max",
+"k": [
+[
+"< 12/min",
+"frecvența respiratorie: acționează"
+],
+[
+"Respirația",
+"e scopul, nu trezirea"
+],
+[
+"2-3 min",
+"între doze"
+]
+],
+"ask": [
+"Frecvență respiratorie, SpO2, capnografie",
+"Glicemie",
+"Plasturi pe piele, metadonă, eliberare prelungită",
+"EKG: QT la metadonă",
+"Paracetamolemie dacă sunt comprimate combinate"
+],
+"pearl": "Naloxona ține 30-90 min: multe opioide țin mai mult.",
+"steps": [
+{
+"h": "Întâi ventilează",
+"d": [],
+"n": "Deschide calea aeriană, balon și mască cu oxigen."
+},
+{
+"h": "Respiră, dar rar",
+"d": [
+"Naloxonă · 0,04-0,1 mg i.v."
+],
+"n": "0,4 mg în 10 ml ser fiziologic = 0,04 mg/ml. La 2-3 min până la ≥ 12 respirații/min."
+},
+{
+"h": "Apnee sau stop cardiac iminent",
+"d": [
+"Naloxonă · 0,4-2 mg i.v."
+],
+"n": "La 2-3 min. Fără răspuns după 10 mg: caută altă cauză."
+},
+{
+"h": "Fără linie i.v.",
+"d": [
+"Naloxonă · 4 mg intranazal",
+"Naloxonă · 0,4 mg i.m."
+],
+"n": "Repetă după 2-3 min în cealaltă nară sau alt mușchi."
+},
+{
+"h": "Adoarme din nou",
+"d": [
+"Naloxonă · 2/3 din doza eficientă pe oră i.v."
+],
+"n": "4 mg în ser fiziologic, volum final 250 ml = 16 mcg/ml. Ajustează după respirație."
+}
+],
+"warn": [
+"2 mg dintr-odată la un dependent: vărsături, agitație, edem pulmonar",
+"Externare imediat ce se trezește",
+"Să aștepți pupile punctiforme: lipsesc la tramadol, petidină sau hipoxie",
+"Să nu cauți plasturi"
+],
+"call": [
+"Nevoie de a doua doză sau perfuzie, metadonă sau eliberare prelungită → ATI sau pat monitorizat",
+"SpO2 mică după antagonizare → edem pulmonar sau aspirație, radiografie"
+],
+"out": [
+"Observă ≥ 2 h după ultima naloxonă, ≥ 24 h la metadonă sau eliberare prelungită",
+"Frecvență respiratorie ≥ 12 fără stimulare",
+"Naloxonă pentru acasă",
+"Întrebat de intenție"
+],
+"kw": [
+"heroină",
+"fentanil",
+"morfină",
+"metadonă",
+"depresie respiratorie",
+"mioză"
+],
+"ref": "AHA toxicology focused update 2023, AHA 2025 special circumstances"
+},
+{
+"id": "128",
+"sp": "toxi",
+"t": "Supradozaj de benzodiazepine",
+"s": "Somnolent, funcții vitale normale, vorbire împleticită",
+"sev": "mod",
+"k": [
+[
+"Suportiv",
+"e tratamentul"
+],
+[
+"0,2 mg",
+"flumazenil, prima doză"
+],
+[
+"1 mg",
+"flumazenil, total"
+]
+],
+"ask": [
+"Glasgow, SpO2, capnografie",
+"Glicemie și EKG: dacă QRS e larg, nu e doar asta",
+"Paracetamolemie",
+"Și opioide, alcool sau triciclice?",
+"Consum cronic sau epilepsie"
+],
+"pearl": "Luate singure, rar ucid. Dacă e în comă profundă, caută altceva.",
+"steps": [
+{
+"h": "Cale aeriană și poziție",
+"d": [],
+"n": "Pe o parte, oxigen la nevoie. Intubează dacă nu își protejează calea aeriană."
+},
+{
+"h": "Respirație rară",
+"d": [
+"Naloxonă · 0,04-0,4 mg i.v."
+],
+"n": "Întâi, în caz că e implicat un opioid. La 2-3 min."
+},
+{
+"h": "Hipotensiune",
+"d": [
+"NaCl 0,9% · 500 ml i.v."
+],
+"n": "În 15-30 min. Dacă persistă, caută alt medicament."
+},
+{
+"h": "Flumazenil: rar, doar dacă toate sunt îndeplinite",
+"d": [
+"Flumazenil · 0,2 mg i.v."
+],
+"n": "În 30 s, repetă 0,1-0,2 mg la 1 min, max. 1 mg. Supradozaj pur sau iatrogen, fără consum cronic, fără epilepsie, EKG normal."
+},
+{
+"h": "În cel mult 1 h și treaz",
+"d": [],
+"n": "Cărbune doar dacă a luat și ceva mai periculos."
+}
+],
+"warn": [
+"Flumazenil la consumatori cronici sau cu triciclice: convulsii care nu răspund",
+"Flumazenil în stop cardiac: fără rol",
+"Externare când îi trece efectul: ține 1 h, medicamentul mai mult",
+"Diagnostic pe testul urinar: ratează multe"
+],
+"call": [
+"Glasgow ≤ 8 sau CO2 în creștere → ATI",
+"Vârstnic, fragil sau medicament cu acțiune lungă → internare 24 h"
+],
+"out": [
+"Merge și vorbește normal",
+"EKG normal și repetat",
+"Paracetamol exclus",
+"Riscul de suicid evaluat"
+],
+"kw": [
+"diazepam",
+"clonazepam",
+"alprazolam",
+"sedative",
+"somnolență",
+"pastile"
+],
+"ref": "AHA toxicology focused update 2023"
+},
+{
+"id": "129",
+"sp": "toxi",
+"t": "Supradozaj de antidepresive triciclice",
+"s": "A luat triciclice, somnolent, tahicardie sau QRS larg",
+"sev": "max",
+"k": [
+[
+"QRS > 100 ms",
+"convulsii: bicarbonat"
+],
+[
+"QRS > 160 ms",
+"aritmie ventriculară"
+],
+[
+"6 h",
+"se agravează până atunci"
+]
+],
+"ask": [
+"EKG acum, apoi la 30-60 min până e stabil",
+"QRS în II, R în aVR peste 3 mm, R/S în aVR peste 0,7",
+"Gazometrie, sodiu, potasiu",
+"Paracetamolemie"
+],
+"pearl": "Treaz acum, comă în 30 min: monitor de la ușă.",
+"steps": [
+{
+"h": "QRS peste 100 ms, aritmie sau hipotensiune",
+"d": [
+"Bicarbonat de sodiu 8,4% · 1-2 mEq/kg i.v."
+],
+"n": "În 1-5 min (1 ml = 1 mEq). Repetă la 5 min până la QRS sub 100 ms."
+},
+{
+"h": "Menține",
+"d": [
+"Bicarbonat de sodiu · 150 mEq/l i.v."
+],
+"n": "150 ml din 8,4% în 850 ml glucoză 5%, cu 1-3 ml/kg/h. pH 7,45-7,55, sodiu sub 155, urmărește potasiul."
+},
+{
+"h": "Convulsii",
+"d": [
+"Diazepam · 10 mg i.v.",
+"Lorazepam · 4 mg i.v."
+],
+"n": "Alege unul, în 2-5 min."
+},
+{
+"h": "Hipotensiunea persistă",
+"d": [
+"Noradrenalină · 0,1 mcg/kg/min i.v."
+],
+"n": "8 mg în 250 ml glucoză 5% (32 mcg/ml). După ser fiziologic 500-1000 ml și bicarbonat."
+},
+{
+"h": "Aritmie în ciuda pH 7,55",
+"d": [
+"Lidocaină · 1-1,5 mg/kg i.v.",
+"Emulsie lipidică 20% · 1,5 ml/kg i.v."
+],
+"n": "Lidocaină în 2-3 min. Lipide max. 100 ml în 2-3 min, ultima soluție."
+}
+],
+"warn": [
+"Fenitoină, amiodaronă sau procainamidă",
+"Flumazenil sau fizostigmină",
+"Creșterea CO2 în timpul intubației: stop",
+"Oprirea prea devreme a RCP"
+],
+"call": [
+"QRS peste 100 ms, convulsii sau Glasgow sub 15 → ATI",
+"Șoc refractar → centru ECMO"
+],
+"out": [
+"QRS normal fără bicarbonat",
+"6 h fără simptome și cu EKG normal: sigur din punct de vedere medical",
+"Riscul de suicid evaluat"
+],
+"kw": [
+"amitriptilină",
+"triciclice",
+"QRS larg",
+"anticolinergic",
+"supradozaj de psihotrope",
+"comă"
+],
+"ref": "AHA toxicology focused update 2023"
+},
+{
+"id": "130",
+"sp": "toxi",
+"t": "Supradozaj de betablocant",
+"s": "Bradicardie și hipotensiune după un betablocant",
+"sev": "max",
+"k": [
+[
+"2-10 mg i.v.",
+"glucagon"
+],
+[
+"1 UI/kg",
+"insulină, bolus"
+],
+[
+"Propranolol",
+"QRS larg și convulsii"
+]
+],
+"ask": [
+"Care, cât, eliberare prelungită?",
+"EKG: PR, QRS (propranolol), QT (sotalol)",
+"Glicemie, potasiu, gazometrie, lactat",
+"Ecografie la pat: se contractă?"
+],
+"pearl": "Glicemie mică sau normală: betablocant. Mare: blocant de calciu.",
+"steps": [
+{
+"h": "Primele măsuri",
+"d": [
+"Atropină · 1 mg i.v.",
+"NaCl 0,9% · 500 ml i.v."
+],
+"n": "Atropină la 3-5 min, max. 3 mg. În cel mult 1 h și treaz: cărbune 50 g p.o."
+},
+{
+"h": "Glucagon",
+"d": [
+"Glucagon · 5 mg i.v."
+],
+"n": "În 5-10 min (interval 2-10 mg), repetă o dată. Dacă merge: 1-15 mg/h. Vărsături: ondansetron 4 mg i.v."
+},
+{
+"h": "Vasopresor în același timp",
+"d": [
+"Adrenalină · 0,05-0,5 mcg/kg/min i.v."
+],
+"n": "4 mg în 250 ml glucoză 5% (16 mcg/ml). Noradrenalină dacă e vasodilatat."
+},
+{
+"h": "Insulină în doză mare, devreme",
+"d": [
+"Insulină rapidă · 1 UI/kg i.v.",
+"Glucoză · 25 g i.v."
+],
+"n": "Glucoză dacă glicemia e sub 200 mg/dl (11 mmol/l). Apoi insulină 1 UI/kg/h (1 UI/ml; mai concentrată dacă e mai mare), până la 10, cu glucoză 10% 5 ml/kg/h."
+},
+{
+"h": "Specific",
+"d": [
+"Propranolol: bicarbonat de sodiu · 1-2 mEq/kg i.v.",
+"Sotalol: sulfat de magneziu · 2 g i.v."
+],
+"n": "Bicarbonat în 1-5 min dacă QRS e peste 100 ms. Magneziu în 10-15 min dacă QT e lung."
+}
+],
+"warn": [
+"Insulină începută târziu: acționează în 15-45 min",
+"Insulină cu potasiu sub 2,8-3 mEq/l: întâi înlocuiește",
+"Să te bazezi pe o primă oră normală"
+],
+"call": [
+"Hipotensiune sau bradicardie → ATI",
+"Fără răspuns → stimulare și centru ECMO"
+],
+"out": [
+"Glicemie la 15-30 min, potasiu la 1 h",
+"EKG la 1-2 h",
+"Observă ≥ 6 h, sotalol ≥ 12 h, eliberare prelungită 24 h"
+],
+"kw": [
+"propranolol",
+"atenolol",
+"bradicardie",
+"hipotensiune",
+"șoc cardiogen"
+],
+"ref": "AHA toxicology focused update 2023"
+},
+{
+"id": "131",
+"sp": "toxi",
+"t": "Supradozaj de blocant de calciu",
+"s": "Hipotensiune cu glicemie mare după un blocant de calciu",
+"sev": "max",
+"k": [
+[
+"30-60 ml",
+"calciu gluconic 10%"
+],
+[
+"1 UI/kg",
+"insulină, bolus"
+],
+[
+"24 h",
+"observă la eliberare prelungită"
+]
+],
+"ask": [
+"Verapamil, diltiazem (inimă) sau amlodipină (vase)?",
+"EKG: bradicardie, bloc AV",
+"Glicemie, calciu ionic, potasiu, lactat",
+"Ecografie la pat: pompa sau vasele?"
+],
+"pearl": "Treaz chiar și în șoc: asta nu înseamnă formă ușoară.",
+"steps": [
+{
+"h": "Decontaminează",
+"d": [
+"Cărbune activat · 50 g p.o."
+],
+"n": "Treaz, în 1 h (4 h la eliberare prelungită). Irigare intestinală totală dacă e stabil."
+},
+{
+"h": "Calciu",
+"d": [
+"Calciu gluconic 10% · 30-60 ml i.v.",
+"Clorură de calciu 10% · 10-20 ml i.v."
+],
+"n": "Alege unul, în 10 min. Clorura pe cateter central. Repetă la 10-20 min, până la 3-4 doze."
+},
+{
+"h": "Vasopresor imediat",
+"d": [
+"Noradrenalină · 0,1 mcg/kg/min i.v.",
+"Adrenalină · 0,1 mcg/kg/min i.v."
+],
+"n": "Noradrenalină dacă e vasodilatat: 8 mg în 250 ml glucoză 5% (32 mcg/ml). Adrenalină dacă inima e slabă: 4 mg în 250 ml (16 mcg/ml)."
+},
+{
+"h": "Insulină în doză mare",
+"d": [
+"Insulină rapidă · 1 UI/kg i.v.",
+"Glucoză · 25 g i.v."
+],
+"n": "Glucoză dacă glicemia e sub 200 mg/dl (11 mmol/l). Apoi insulină 1 UI/kg/h (1 UI/ml; mai concentrată dacă e mai mare), până la 10, cu glucoză 10% 5 ml/kg/h."
+},
+{
+"h": "Bradicardie",
+"d": [
+"Atropină · 1 mg i.v."
+],
+"n": "La 3-5 min, max. 3 mg. Apoi stimulare."
+}
+],
+"warn": [
+"Externare precoce: șoc tardiv la 12-24 h",
+"Litri de lichide: edem pulmonar",
+"Insulină cu potasiu sub 2,8-3 mEq/l: întâi înlocuiește"
+],
+"call": [
+"Orice simptom sau eliberare prelungită → ATI",
+"Șoc refractar → centru ECMO",
+"Vasoplegie refractară → toxicolog: albastru de metilen 1-2 mg/kg i.v. în 5 min (nu în deficit de G6PD sau cu ISRS)"
+],
+"out": [
+"Glicemie la 15-30 min",
+"Potasiu la 1 h",
+"Calciu ionic sub dublul normalului"
+],
+"kw": [
+"verapamil",
+"diltiazem",
+"amlodipină",
+"șoc",
+"bloc cardiac",
+"hiperglicemie"
+],
+"ref": "AHA toxicology focused update 2023, expert consensus 2017 (St-Onge)"
+},
+{
+"id": "132",
+"sp": "toxi",
+"t": "Intoxicație cu digoxină",
+"s": "Orice aritmie, greață sau vedere galbenă sub digoxină",
+"sev": "high",
+"k": [
+[
+"K⁺ > 5 mEq/l",
+"acută: dă anticorpi"
+],
+[
+"0,5 mg",
+"digoxină legată pe flacon"
+],
+[
+"6 h",
+"concentrația e valabilă abia după atât"
+]
+],
+"ask": [
+"EKG: extrasistole cu bloc, FA lentă, TV bidirecțională",
+"Potasiu, magneziu, creatinină",
+"Digoxinemie la ≥ 6 h după ultima doză",
+"Acută sau cronică? Amiodaronă, verapamil, macrolide?"
+],
+"pearl": "Cronică: concentrația poate fi abia crescută.",
+"steps": [
+{
+"h": "Indicații de anticorpi",
+"d": [],
+"n": "Aritmie periculoasă, șoc, potasiu peste 5 mEq/l în forma acută, ≥ 10 mg ingerate sau concentrație ≥ 10 ng/ml la 6 h."
+},
+{
+"h": "Anticorpi antidigoxină (Fab)",
+"d": [
+"Acută, doză necunoscută · 10-20 flacoane i.v.",
+"Cronică · concentrație (ng/ml) x kg / 100 = flacoane i.v."
+],
+"n": "Acută, doză cunoscută: mg ingerate x 0,8 / 0,5. Cronică, concentrație necunoscută: 3-6 flacoane. În 100 ml ser fiziologic în 30 min, bolus în stop."
+},
+{
+"h": "Bradicardie până sosesc",
+"d": [
+"Atropină · 0,5-1 mg i.v."
+],
+"n": "La 3-5 min, max. 3 mg. Stimulare externă."
+},
+{
+"h": "Aritmie ventriculară până sosesc",
+"d": [
+"Lidocaină · 1-1,5 mg/kg i.v.",
+"Sulfat de magneziu · 2 g i.v."
+],
+"n": "Lidocaină în 2-3 min. Magneziu în 10-15 min, nu în boală renală sau bloc."
+},
+{
+"h": "Potasiu",
+"d": [
+"Clorură de potasiu · 10 mEq/h i.v."
+],
+"n": "10 mEq în 100 ml ser fiziologic în 1 h. Doar în forma cronică, sub 4 mEq/l. Potasiu mare: îl corectează anticorpii."
+}
+],
+"warn": [
+"Calciu pentru potasiul mare, amânând anticorpii",
+"Cardioversie inutilă: FV. Dacă e inevitabilă, energia minimă",
+"Digoxinemie după anticorpi: fals mare",
+"Potasiu în bloc sau insuficiență renală"
+],
+"call": [
+"Anticorpi indicați → înainte de transfer, ATI",
+"Nu ai → stimulare, transfer urgent"
+],
+"out": [
+"EKG continuu ≥ 6 h",
+"Potasiu la 1-2 h: scade",
+"Creatinină, cauza acumulării"
+],
+"kw": [
+"digitală",
+"bradicardie",
+"vedere galbenă",
+"greață",
+"FA",
+"hiperpotasemie"
+],
+"ref": "AHA toxicology focused update 2023, DigiFab label"
+},
+{
+"id": "133",
+"sp": "toxi",
+"t": "Intoxicație cu salicilați",
+"s": "Tinitus, respirație rapidă, tulburare acido-bazică mixtă",
+"sev": "high",
+"k": [
+[
+"150 mg/kg",
+"doză toxică"
+],
+[
+"Tinitus",
+"semn precoce"
+],
+[
+"100 mg/dl",
+"dializă (7,2 mmol/l)"
+]
+],
+"ask": [
+"Concentrație acum, la 2 h până scade de două ori",
+"Gazometrie: alcaloză respiratorie + acidoză metabolică",
+"Potasiu, glicemie, creatinină, INR",
+"Salicilat de metil, eliberare prelungită, consum cronic?"
+],
+"pearl": "pH normal cu CO2 de 20 e deja sever. Când obosește respirația, moare.",
+"steps": [
+{
+"h": "Cărbune, treaz",
+"d": [
+"Cărbune activat · 50 g p.o."
+],
+"n": "Până la 4 h sau mai târziu. Repetă 25-50 g la 4 h dacă concentrația crește."
+},
+{
+"h": "Reface volumul",
+"d": [
+"NaCl 0,9% · 1-2 l i.v."
+],
+"n": "În 1-2 h. Foarte deshidratat, dar atenție la edem pulmonar."
+},
+{
+"h": "Alcalinizează",
+"d": [
+"Bicarbonat de sodiu 8,4% · 1-2 mEq/kg i.v.",
+"Bicarbonat · 150 mEq în 1 l glucoză 5% i.v."
+],
+"n": "Bolus în 5 min, apoi 150-250 ml/h. pH urinar 7,5-8, pH sanguin până la 7,55."
+},
+{
+"h": "Potasiu",
+"d": [
+"Clorură de potasiu · 40 mEq adăugați la fiecare 1 l de perfuzie"
+],
+"n": "Dacă urinează și nu e mare: fără el urina nu se alcalinizează. Țintă 4-5 mEq/l."
+},
+{
+"h": "Confuz",
+"d": [
+"Glucoză · 25 g i.v."
+],
+"n": "Chiar și cu glicemie normală."
+}
+],
+"warn": [
+"Intubație fără ventilație amplă: acidoză și stop",
+"Sedare: rărește respirația care îl ține în viață",
+"O singură concentrație normală: absorbția e lentă",
+"Confuzie între mg/dl și mg/l"
+],
+"call": [
+"Concentrație peste 100 mg/dl (90 în insuficiență renală), confuzie, hipoxemie sau pH ≤ 7,20 → dializă acum",
+"Orice alterare a conștienței → ATI"
+],
+"out": [
+"Concentrații în scădere la două probe",
+"pH urinar din oră în oră",
+"Potasiu la 2 h",
+"Externare doar dacă concentrația < 30 mg/dl și stare bună"
+],
+"kw": [
+"aspirină",
+"țiuit în urechi",
+"hiperventilație",
+"acidoză",
+"febră"
+],
+"ref": "EXTRIP 2015, ACMT salicylate guidance 2015"
+},
+{
+"id": "134",
+"sp": "toxi",
+"t": "Intoxicație cu organofosforice",
+"s": "Pupile mici, secreții, puls rar, slăbiciune",
+"sev": "max",
+"k": [
+[
+"Plămâni uscați",
+"e ținta atropinei"
+],
+[
+"Dublează",
+"atropina la 5 min"
+],
+[
+"EPI",
+"înainte să atingi pacientul"
+]
+],
+"ask": [
+"Secreții, wheezing, pupile, transpirație, fasciculații",
+"Frecvență cardiacă, TA, SpO2",
+"Colinesterază dacă ai, nu o aștepta",
+"EKG: QT",
+"Numele pesticidului și ora"
+],
+"pearl": "Se îneacă în propriile secreții: pe ele trebuie să le usuce atropina.",
+"steps": [
+{
+"h": "Protejează și decontaminează",
+"d": [],
+"n": "Mănuși, mască, halat. Scoate toate hainele, spală cu apă și săpun."
+},
+{
+"h": "Cale aeriană",
+"d": [
+"Rocuroniu · 1,2 mg/kg i.v."
+],
+"n": "Aspirație, oxigen, intubație precoce. Niciodată succinilcolină."
+},
+{
+"h": "Atropină până se usucă plămânii",
+"d": [
+"Atropină · 1-2 mg i.v."
+],
+"n": "Dublează la 5 min: 2, 4, 8, 16 mg. Țintă: plămâni curați, puls peste 80, TAs peste 80 mmHg."
+},
+{
+"h": "Continuă atropina",
+"d": [
+"Atropină în perfuzie · 10-20% din doza totală pe oră i.v."
+],
+"n": "Reia bolusurile dacă revine wheezingul."
+},
+{
+"h": "Oximă și benzodiazepină",
+"d": [
+"Pralidoximă · 30 mg/kg i.v., max. 2 g",
+"Diazepam · 10 mg i.v."
+],
+"n": "Pralidoximă în 100 ml în 30 min, apoi 8 mg/kg/h (max. 650 mg/h). Alternativă: obidoximă 250 mg i.v., apoi 750 mg/24 h. Diazepam pentru convulsii sau agitație."
+}
+],
+"warn": [
+"Oprirea atropinei din cauza pulsului rapid",
+"Să te iei după pupile",
+"Oximă fără atropină înainte",
+"Să uiți slăbiciunea tardivă la 24-96 h: flexia gâtului"
+],
+"call": [
+"Orice caz simptomatic → ATI",
+"Slăbiciune de gât sau respiratorie → intubează"
+],
+"out": [
+"Plămâni curați la 15 min",
+"Flexia gâtului și capacitatea vitală",
+"Exces de atropină: febră, delirium, fără zgomote intestinale",
+"Observă ≥ 24 h"
+],
+"kw": [
+"pesticid",
+"insecticid",
+"carbamat",
+"mioză",
+"salivație",
+"bradicardie",
+"agent neurotoxic"
+],
+"ref": "AHA toxicology focused update 2023, Eddleston Lancet 2008"
+},
+{
+"id": "135",
+"sp": "toxi",
+"t": "Intoxicație cu monoxid de carbon",
+"s": "Cefalee la mai multe persoane sau victimă de incendiu",
+"sev": "high",
+"k": [
+[
+"SpO2",
+"normală: minte"
+],
+[
+"≥ 25%",
+"COHb: hiperbară"
+],
+[
+"60-90 min",
+"timp de înjumătățire cu oxigen 100%"
+]
+],
+"ask": [
+"COHb prin cooximetrie, ajunge venos",
+"EKG și troponină",
+"Lactat, gazometrie",
+"Test de sarcină, examen neurologic",
+"Cine mai era acolo? Unde? Cât timp?"
+],
+"pearl": "Pulsoximetrul citește CO drept oxigen: 100% la cineva care se sufocă.",
+"steps": [
+{
+"h": "Oxigen acum",
+"d": [
+"Oxigen 100% · 15 l/min pe mască cu rezervor"
+],
+"n": "Înainte de rezultat, până la COHb sub 5% și fără simptome, de obicei ≥ 6 h."
+},
+{
+"h": "Comă sau arsură de cale aeriană",
+"d": [],
+"n": "Intubează, FiO2 100%."
+},
+{
+"h": "Incendiu cu comă, șoc sau lactat ≥ 8 mmol/l: adaugă cianuri",
+"d": [
+"Hidroxocobalamină · 5 g i.v."
+],
+"n": "În 200 ml ser fiziologic în 15 min. Se pot repeta 5 g. Recoltează întâi sânge: modifică cooximetria."
+},
+{
+"h": "Ia în calcul oxigenul hiperbar",
+"d": [],
+"n": "Pierdere de conștiență, deficit, ischemie, COHb ≥ 25% sau gravidă cu COHb ≥ 15%. Ideal în 6 h."
+},
+{
+"h": "Convulsii",
+"d": [
+"Diazepam · 5-10 mg i.v."
+],
+"n": "În 2-5 min."
+}
+],
+"warn": [
+"Externare pentru că SpO2 e 99%",
+"Diagnostic de gripă, migrenă sau toxiinfecție la o familie întreagă",
+"Să îl excluzi pentru că COHb e mică după ore de oxigen",
+"Să îi trimiți acasă la aceeași sursă"
+],
+"call": [
+"Criterii de hiperbară → centru de medicină hiperbară",
+"Troponină crescută sau modificări EKG → cardiolog"
+],
+"out": [
+"COHb sub 5% și examen normal",
+"Ceilalți expuși chemați",
+"Sursa închisă înainte de a merge acasă",
+"Avertizat: tulburări de memorie sau dispoziție la 2-40 de zile"
+],
+"kw": [
+"CO",
+"sobă",
+"centrală termică",
+"fum",
+"durere de cap",
+"carboxihemoglobină"
+],
+"ref": "UHMS 2020, ACEP carbon monoxide 2017, AHA toxicology focused update 2023"
+},
+{
+"id": "136",
+"sp": "toxi",
+"t": "Intoxicație cu cocaină și amfetamine",
+"s": "Agitație, tahicardie, TA mare, pupile dilatate",
+"sev": "high",
+"k": [
+[
+"Benzodiazepine",
+"prima linie pentru tot"
+],
+[
+"≥ 40 °C",
+"răcește acum, ucide"
+],
+[
+"QRS > 120 ms",
+"bicarbonat"
+]
+],
+"ask": [
+"Temperatură centrală",
+"EKG și troponină: ischemie, QRS",
+"Sodiu, CK, potasiu, creatinină, glicemie",
+"MDMA: sodiu mic",
+"Transport de droguri în corp?"
+],
+"pearl": "Febra ucide mai mult decât tensiunea.",
+"steps": [
+{
+"h": "Calmează: ameliorează inima, TA și temperatura",
+"d": [
+"Diazepam · 5-10 mg i.v.",
+"Midazolam · 5 mg i.m."
+],
+"n": "Alege unul. Diazepam în 2 min, la 5-10 min până se calmează. I.m. dacă nu are linie."
+},
+{
+"h": "Peste 40 °C",
+"d": [
+"Rocuroniu · 1,2 mg/kg i.v."
+],
+"n": "Apă cu gheață sau cearșafuri ude cu ventilatoare, până sub 39 °C în 30 min. Nu scade: intubează și curarizează."
+},
+{
+"h": "Durere toracică sau TA tot mare",
+"d": [
+"Nitroglicerină · 0,4 mg sublingual",
+"Aspirină · 300 mg p.o.",
+"Fentolamină · 1-2,5 mg i.v."
+],
+"n": "Nitroglicerină la 5 min, max. 3. Fentolamină în 2 min, repetă după 5-10 min."
+},
+{
+"h": "QRS larg sau aritmie ventriculară",
+"d": [
+"Bicarbonat de sodiu 8,4% · 1-2 mEq/kg i.v.",
+"Lidocaină · 1-1,5 mg/kg i.v."
+],
+"n": "Bicarbonat în 1-5 min. Lidocaină în 2-3 min dacă persistă."
+},
+{
+"h": "MDMA cu convulsii și sodiu mic",
+"d": [
+"NaCl 3% · 150 ml i.v."
+],
+"n": "În 10-20 min."
+}
+],
+"warn": [
+"Betablocant singur în cocaina acută: vasospasm",
+"Contenție fizică fără sedare",
+"Haloperidol întâi: convulsii și căldură",
+"Succinilcolină cu CK sau potasiu mare"
+],
+"call": [
+"Temperatură ≥ 40 °C, convulsii sau aritmie → ATI",
+"Supradenivelare ST → sala de cateterism",
+"Transportator de droguri în corp cu simptome → chirurg"
+],
+"out": [
+"Temperatură sub 38,5 °C",
+"Repetă EKG și troponina",
+"CK și creatinină în scădere",
+"Observă 6-9 h după durerea toracică"
+],
+"kw": [
+"stimulante",
+"MDMA",
+"metamfetamină",
+"durere în piept",
+"hipertermie",
+"simpatomimetic"
+],
+"ref": "AHA toxicology focused update 2023, AHA cocaine chest pain 2008"
+},
+{
+"id": "137",
+"sp": "toxi",
+"t": "Metanol și etilenglicol",
+"s": "Acidoză cu gaură anionică mare, beat fără alcool",
+"sev": "max",
+"k": [
+[
+"15 mg/kg",
+"fomepizol, prima doză"
+],
+[
+"pH ≤ 7,15",
+"dializă"
+],
+[
+"Vedere încețoșată",
+"metanol"
+]
+],
+"ask": [
+"Gazometrie, lactat, sodiu, uree, glicemie, clor",
+"Osmolalitate măsurată: gaură osmolară peste 10",
+"Concentrații de metanol, etilenglicol, etanol: nu aștepta",
+"Calciu și creatinină (etilenglicol)",
+"Fund de ochi și vedere"
+],
+"pearl": "Precoce: gaură osmolară, fără acidoză. Tardiv: invers.",
+"steps": [
+{
+"h": "Blochează metabolismul, alege unul",
+"d": [
+"Fomepizol · 15 mg/kg i.v.",
+"Etanol 10% v/v · 8 ml/kg i.v."
+],
+"n": "Fomepizol în 100 ml în 30 min, apoi 10 mg/kg la 12 h (4 doze), apoi 15 mg/kg la 12 h. Etanol: în 30-60 min, apoi 1-2 ml/kg/h, alcoolemie 100-150 mg/dl."
+},
+{
+"h": "pH sub 7,30",
+"d": [
+"Bicarbonat de sodiu 8,4% · 1-2 mEq/kg i.v."
+],
+"n": "În 5-10 min, repetă până la pH peste 7,35."
+},
+{
+"h": "Metanol: cofactor",
+"d": [
+"Acid folinic · 50 mg i.v. la 6 h"
+],
+"n": "În 100 ml în 30 min. Sau acid folic, aceeași doză."
+},
+{
+"h": "Etilenglicol: cofactori",
+"d": [
+"Tiamină · 100 mg i.v. zilnic",
+"Piridoxină · 50 mg i.v. la 6 h"
+],
+"n": "Tiamină în 30 min. Calciu doar dacă e simptomatic: precipită."
+},
+{
+"h": "Dializă",
+"d": [],
+"n": "În timpul ei: fomepizol la 4 h sau etanol 2-3,5 ml/kg/h."
+}
+],
+"warn": [
+"Să aștepți concentrațiile sau simptomele: orbirea e permanentă",
+"Liniștit de o gaură osmolară normală",
+"Etanol și fomepizol împreună",
+"Etanol fără glicemie la 1-2 h"
+],
+"call": [
+"pH ≤ 7,15, pierdere de vedere, comă, convulsii, insuficiență renală, gaură anionică peste 24 (metanol) sau 27 (etilenglicol) → dializă acum"
+],
+"out": [
+"Gazometrie la 2 h",
+"Vederea notată",
+"Cheamă-i și pe ceilalți care au băut"
+],
+"kw": [
+"antigel",
+"alcool contrafăcut",
+"orbire",
+"gaură anionică",
+"gaură osmolară",
+"alcooli toxici"
+],
+"ref": "EXTRIP 2015 (methanol) and 2023 (ethylene glycol)"
+},
+{
+"id": "138",
+"sp": "toxi",
+"t": "Intoxicație acută cu alcool",
+"s": "Beat: e sigur să doarmă până îi trece?",
+"sev": "mod",
+"k": [
+[
+"Glicemie",
+"mereu, în primul minut"
+],
+[
+"Mai bine din oră în oră",
+"sau e altceva"
+],
+[
+"Tiamină",
+"înainte să plece"
+]
+],
+"ask": [
+"Glicemie, temperatură, SpO2",
+"Glasgow, pupile, traumatism cranian",
+"CT la traumatism, anticoagulante, deficit sau fără ameliorare",
+"Alte droguri. Paracetamolemie dacă și-a făcut rău intenționat",
+"Gazometrie dacă respiră rapid sau e foarte grav"
+],
+"pearl": "Alcoolul explică tabloul doar dacă se ameliorează din oră în oră.",
+"steps": [
+{
+"h": "Cale aeriană",
+"d": [],
+"n": "Pe o parte, monitorizat, capul ridicat. Intubează dacă nu are reflex faringian și varsă."
+},
+{
+"h": "Glicemie sub 60 mg/dl (3,3 mmol/l)",
+"d": [
+"Glucoză · 25 g i.v."
+],
+"n": "50 ml din 50%. Nu o amâna pentru tiamină."
+},
+{
+"h": "Băutor cronic sau malnutrit: tiamină",
+"d": [
+"Tiamină · 100-200 mg i.v."
+],
+"n": "În 100 ml în 30 min. Confuzie, semne oculare sau mers nesigur: 500 mg la 8 h, tratează ca Wernicke."
+},
+{
+"h": "Vărsături",
+"d": [
+"Ondansetron · 4 mg i.v."
+],
+"n": "În 2-5 min. Ser fiziologic 500-1000 ml doar dacă e deshidratat: nu îl trezește din beție."
+},
+{
+"h": "Agitație periculoasă",
+"d": [
+"Haloperidol · 5 mg i.m."
+],
+"n": "Sau droperidol 5 mg i.m. Benzodiazepină doar în sevraj: depresie respiratorie."
+}
+],
+"warn": [
+"Benzodiazepină pentru că miroase a alcool",
+"Să nu ridici pătura: hipotermie, leziuni",
+"Traumatism cranian pus pe seama băuturii",
+"Externare singur sau cât nu poate merge"
+],
+"call": [
+"Glasgow ≤ 8 sau fără ameliorare în 3-4 h → CT și ATI",
+"Acidoză → alcooli toxici sau cetoacidoză"
+],
+"out": [
+"Merge, vorbește și mănâncă",
+"Examen neurologic repetat",
+"Risc de sevraj întrebat: ultima băutură, convulsii anterioare",
+"Pleacă acasă cu cineva"
+],
+"kw": [
+"beat",
+"etanol",
+"beție",
+"hipoglicemie",
+"consum excesiv de alcool"
+],
+"ref": "Standard ED practice; EFNS Wernicke 2010"
+},
+{
+"id": "139",
+"sp": "toxi",
+"t": "Sevraj alcoolic și delirium tremens",
+"s": "Tremor, transpirații, anxietate la 6-72 h de la ultima băutură",
+"sev": "high",
+"k": [
+[
+"CIWA-Ar ≥ 10",
+"începe benzodiazepina"
+],
+[
+"6-48 h",
+"convulsii"
+],
+[
+"48-96 h",
+"delirium tremens"
+]
+],
+"ask": [
+"Ultima băutură, delirium sau convulsii anterioare",
+"CIWA-Ar la 1-2 h",
+"Glicemie, potasiu, magneziu, fosfat",
+"Infecție, traumatism cranian, pancreatită, hemoragie"
+],
+"pearl": "Benzodiazepină pentru tremor, tiamină pentru creier: ambele în prima oră.",
+"steps": [
+{
+"h": "Tiamină la toți, înainte sau odată cu glucoza",
+"d": [
+"Prevenție: tiamină · 100-200 mg i.v. zilnic",
+"Suspiciune de Wernicke: tiamină · 500 mg i.v. la 8 h"
+],
+"n": "În 100 ml în 30 min. Wernicke: 3-5 zile. Nu amâna niciodată glucoza în hipoglicemie."
+},
+{
+"h": "CIWA-Ar 10-18",
+"d": [
+"Diazepam · 10-20 mg p.o.",
+"Lorazepam · 2-4 mg p.o."
+],
+"n": "Alege unul, la 1-2 h până sub 10. Lorazepam în boală hepatică sau la vârstnici."
+},
+{
+"h": "CIWA-Ar ≥ 19, convulsii sau delirium",
+"d": [
+"Diazepam · 10 mg i.v.",
+"Lorazepam · 2-4 mg i.v."
+],
+"n": "Alege unul. Diazepam în 2 min, la 5-10 min. Lorazepam în 2 min, la 15-20 min. Țintă: calm, dar trezibil."
+},
+{
+"h": "Rezistent, monitorizat",
+"d": [
+"Fenobarbital · 10 mg/kg i.v."
+],
+"n": "Greutate ideală, în 100 ml în 30 min. ATI, cale aeriană pregătită."
+},
+{
+"h": "Electroliți",
+"d": [
+"Sulfat de magneziu · 2 g i.v."
+],
+"n": "În 1 h dacă e mic. Potasiu și fosfat la nevoie."
+}
+],
+"warn": [
+"Haloperidol singur: convulsii și QT lung",
+"Fenitoină: fără beneficiu",
+"Doze fixe mici în timp ce se agravează",
+"Benzodiazepină cât e beat, fără sevraj"
+],
+"call": [
+"Delirium, convulsii repetate sau peste 50 mg diazepam în 1 h → ATI",
+"Prima criză sau semne focale → CT"
+],
+"out": [
+"CIWA-Ar sub 10 de două ori",
+"Tiamină continuată p.o.",
+"Glicemie și magneziu corectate",
+"Alte cauze excluse"
+],
+"kw": [
+"DT",
+"tremor",
+"halucinații",
+"convulsii de alcool",
+"Wernicke",
+"delirium"
+],
+"ref": "ASAM 2020, EFNS Wernicke 2010, RCP 2002"
+},
+{
+"id": "140",
+"sp": "toxi",
+"t": "Toxicitate sistemică la anestezice locale",
+"s": "Gust metalic, convulsii sau aritmie după un anestezic local",
+"sev": "max",
+"k": [
+[
+"100 ml",
+"lipide 20% bolus dacă > 70 kg"
+],
+[
+"≤ 1 mcg/kg",
+"adrenalină, doze mici"
+],
+[
+"12 ml/kg",
+"lipide, maximum"
+]
+],
+"ask": [
+"Oprește injecția",
+"EKG: QRS, bradicardie, asistolă",
+"Ora, medicamentul și doza totală dată",
+"Gazometrie: acidoza o agravează"
+],
+"pearl": "Cere lipidele la primul semn, nu după stop.",
+"steps": [
+{
+"h": "Ajutor, oxigen, cale aeriană",
+"d": [],
+"n": "Oxigen 100%, evită CO2 mare și acidoza."
+},
+{
+"h": "Emulsie lipidică 20%: bolus",
+"d": [
+"Peste 70 kg: lipide · 100 ml i.v.",
+"Sub 70 kg: lipide · 1,5 ml/kg i.v."
+],
+"n": "În 2-3 min. Repetă de 1-2 ori dacă e instabil."
+},
+{
+"h": "Emulsie lipidică 20%: perfuzie",
+"d": [
+"Peste 70 kg: lipide · 200-250 ml i.v.",
+"Sub 70 kg: lipide · 0,25 ml/kg/min i.v."
+],
+"n": "200-250 ml în 15-20 min. Continuă ≥ 15 min după stabilizare. Total max. 12 ml/kg."
+},
+{
+"h": "Convulsii",
+"d": [
+"Midazolam · 2-5 mg i.v."
+],
+"n": "În 1-2 min. Evită propofolul dacă e instabil."
+},
+{
+"h": "Stop cardiac",
+"d": [
+"Adrenalină · ≤ 1 mcg/kg i.v.",
+"Amiodaronă · 300 mg i.v."
+],
+"n": "RCP cât e nevoie: poate dura peste 1 h."
+}
+],
+"warn": [
+"Adrenalină 1 mg: agravează aritmia și efectul lipidelor",
+"Lidocaină sau procainamidă ca antiaritmic",
+"Propofol în loc de lipide",
+"Vasopresină, betablocante sau blocante de calciu"
+],
+"call": [
+"Stop sau aritmie refractară → ECMO sau echipa de circulație extracorporală acum",
+"Orice semn cardiovascular → ATI"
+],
+"out": [
+"Observă 2 h după convulsii, 4-6 h după semne cardiace",
+"Lipază și trigliceride",
+"Doza totală notată",
+"Trusa de lipide completată"
+],
+"kw": [
+"LAST",
+"bupivacaină",
+"lidocaină",
+"bloc nervos",
+"tinitus",
+"gust metalic"
+],
+"ref": "ASRA checklist 2020, AHA toxicology focused update 2023"
+}
+]

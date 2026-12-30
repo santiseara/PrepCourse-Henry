@@ -1,0 +1,1520 @@
+[
+{
+"id": "141",
+"sp": "trauma",
+"t": "Ťažká trauma: ABCDE",
+"s": "Vysokoenergetický mechanizmus, šok alebo dve a viac poranených oblastí",
+"sev": "max",
+"k": [
+[
+"x-A-B-C-D-E",
+"ošetriť skôr, než pôjdete ďalej"
+],
+[
+"< 3 h",
+"okno pre kyselinu tranexámovú"
+],
+[
+"1:1:1",
+"plazma, trombocyty, erytrocyty"
+]
+],
+"ask": [
+"eFAST, RTG hrudníka a panvy priamo na urgente",
+"Krížová skúška, krvný obraz, INR, fibrinogén",
+"ABR: laktát, deficit báz, ionizovaný vápnik",
+"hCG vo fertilnom veku"
+],
+"pearl": "Šok pri traume je krvácanie, kým sa nedokáže opak: hrudník, brucho, panva, dlhé kosti, podlaha.",
+"steps": [
+{
+"h": "x · Vonkajšie krvácanie",
+"d": [],
+"n": "Priamy tlak, tamponáda rany, turniket so zapísaným časom."
+},
+{
+"h": "A · Dýchacie cesty s ochranou krčnej chrbtice",
+"d": [
+"Ketamín · 1 mg/kg i.v. (0,5 mg/kg v šoku)",
+"Rokurónium · 1,2 mg/kg i.v."
+],
+"n": "Intubovať pri GCS ≤ 8 alebo ohrozených dýchacích cestách. V šoku najprv resuscitovať."
+},
+{
+"h": "B · Dýchanie",
+"d": [],
+"n": "SpO₂ ≥ 94 %. Tenzný pneumotorax: ihneď dekompresia v 4.-5. medzirebrí pred strednou axilárnou čiarou, potom hrudný drén."
+},
+{
+"h": "C · Obeh",
+"d": [
+"Kyselina tranexámová · 1 g i.v. v 100 ml fyziologického roztoku počas 10 min",
+"Potom kyselina tranexámová · 1 g i.v. v 500 ml fyziologického roztoku počas 8 h",
+"Kalciumglukonát 10 % · 30 ml i.v. počas 10 min"
+],
+"n": "Dve široké kanyly, skoro krv, kryštaloidy ≤ 1 l. STK 80-90 mmHg, kým nie je krvácanie pod kontrolou."
+},
+{
+"h": "D · Neurologický stav",
+"d": [],
+"n": "GCS, zrenice, glykémia. Pri úraze hlavy: STK ≥ 110 mmHg."
+},
+{
+"h": "E · Expozícia",
+"d": [],
+"n": "Vyzliecť, otočiť en bloc, zohriať na ≥ 36 °C."
+}
+],
+"warn": [
+"CT u nestabilného pacienta",
+"Permisívna hypotenzia pri poranení hlavy alebo miechy",
+"Litre NaCl: hemodilúcia, hypotermia",
+"Kyselina tranexámová po 3 h: môže zvýšiť úmrtia na krvácanie"
+],
+"call": [
+"Šok s pozitívnym FAST → ihneď operačná sála",
+"Bez chirurga, neurochirurga alebo krvi → včasný preklad bez dokončovania CT"
+],
+"out": [
+"Prehodnotené od x po E",
+"Overené očkovanie proti tetanu",
+"Zopakovaný laktát a ionizovaný vápnik"
+],
+"kw": [
+"polytrauma",
+"dopravná nehoda",
+"pád z výšky",
+"hemoragický šok",
+"masívna transfúzia"
+],
+"ref": "ATLS 11th ed. 2025, European major bleeding guideline 2023, CRASH-2"
+},
+{
+"id": "142",
+"sp": "trauma",
+"t": "Ťažký úraz hlavy",
+"s": "Úraz hlavy s GCS ≤ 8 po resuscitácii",
+"sev": "max",
+"k": [
+[
+"GCS ≤ 8",
+"intubovať"
+],
+[
+"STK ≥ 110",
+"jedna nízka hodnota zhoršuje výsledok"
+],
+[
+"PaCO₂ 35-40",
+"mmHg, bežný cieľ"
+]
+],
+"ask": [
+"Ihneď CT hlavy a krčnej chrbtice",
+"Glykémia, sodík, ABR",
+"INR, trombocyty, fibrinogén, krížová skúška",
+"GCS a zrenice pred sedáciou"
+],
+"pearl": "Hypoxia a hypotenzia zabijú viac mozgu než prvý náraz. Upraviť obe pred CT.",
+"steps": [
+{
+"h": "Dýchacie cesty a kyslík",
+"d": [
+"Ketamín · 1-2 mg/kg i.v.",
+"Rokurónium · 1,2 mg/kg i.v."
+],
+"n": "SpO₂ ≥ 94 %. Ochrana krčnej chrbtice. V šoku polovičná dávka ketamínu."
+},
+{
+"h": "Chrániť perfúziu",
+"d": [
+"Noradrenalín · 0,05-0,5 mcg/kg/min i.v."
+],
+"n": "Najprv izotonický NaCl. Noradrenalín: 8 mg v 250 ml glukózy 5 % (32 mcg/ml)."
+},
+{
+"h": "Do 2-3 h od úrazu",
+"d": [
+"Kyselina tranexámová · 1 g i.v. v 100 ml fyziologického roztoku počas 10 min",
+"Potom kyselina tranexámová · 1 g i.v. v 500 ml fyziologického roztoku počas 8 h"
+],
+"n": "Najväčší prínos pri GCS 9-12 alebo reagujúcich zreniciach. Možnosť podľa NICE: jednorazovo 2 g do 2 h."
+},
+{
+"h": "Rozšírená zrenica alebo Cushingova trias: herniácia",
+"d": [
+"NaCl 3 % · 250 ml i.v. počas 15-20 min",
+"alebo Manitol 20 % · 0,5-1 g/kg i.v. počas 15-20 min"
+],
+"n": "Hlava zvýšene 30°, voľný golier. Krátkodobo PaCO₂ 30-35 mmHg len ako premostenie."
+},
+{
+"h": "Predísť včasným kŕčom",
+"d": [
+"Levetiracetam · 1 g i.v. v 100 ml fyziologického roztoku počas 15 min",
+"Potom levetiracetam · 500-1000 mg každých 12 h"
+],
+"n": "Bez kŕčov najviac 7 dní."
+}
+],
+"warn": [
+"Kortikoidy: zvyšujú mortalitu",
+"Manitol u hypotenzného pacienta: použiť hypertonický NaCl",
+"Dlhá hyperventilácia: ischémia mozgu",
+"Glukóza 5 % alebo hypotonické roztoky: väčší edém"
+],
+"call": [
+"Každé GCS ≤ 8, lézia na CT alebo nerovnaké zrenice → ihneď neurochirurg",
+"Bez neurochirurgie na mieste → preklad v intubácii"
+],
+"out": [
+"GCS a zrenice každých 15 min",
+"Teplota < 38 °C",
+"Glykémia 100-180 mg/dl (5,6-10 mmol/l)"
+],
+"kw": [
+"kraniocerebrálne poranenie",
+"kóma",
+"anizokória",
+"herniácia mozgu",
+"intrakraniálna hypertenzia"
+],
+"ref": "Brain Trauma Foundation 4th ed. 2016, NICE NG232 2023, CRASH-3"
+},
+{
+"id": "143",
+"sp": "trauma",
+"t": "Ľahký úraz hlavy: kto potrebuje CT",
+"s": "GCS 13-15 po údere do hlavy",
+"sev": "mod",
+"k": [
+[
+"≥ 65 rokov",
+"CT pri strate vedomia alebo amnézii"
+],
+[
+"≥ 2-krát vracanie",
+"kritérium vysokého rizika"
+],
+[
+"GCS < 15",
+"o 2 h: CT"
+]
+],
+"ask": [
+"Presný čas, mechanizmus, strata vedomia, amnézia",
+"Antikoagulancium, antiagregancium, porucha zrážania, alkohol",
+"GCS teraz a o 2 h, neurologické vyšetrenie",
+"Krk: potrebuje aj ten CT?"
+],
+"pearl": "Kanadské pravidlo platí len pri GCS 13-15 so stratou vedomia, amnéziou alebo dezorientáciou, vo veku ≥ 16, bez antikoagulancia a bez kŕčov.",
+"steps": [
+{
+"h": "CT do 1 h",
+"d": [],
+"n": "GCS < 15 o 2 h, podozrenie na otvorenú, impresívnu zlomeninu alebo zlomeninu bázy lebky, ≥ 2-krát vracanie, kŕče alebo ložiskový deficit."
+},
+{
+"h": "CT do 8 h",
+"d": [],
+"n": "Strata vedomia alebo amnézia a k tomu: vek ≥ 65, amnézia ≥ 30 min pred nárazom alebo nebezpečný mechanizmus (zrazený chodec, vymrštenie, pád z > 1 m alebo 5 schodov)."
+},
+{
+"h": "Bez kritérií",
+"d": [],
+"n": "Bez CT. GCS 15, normálne vyšetrenie a zodpovedný dospelý doma → prepustiť."
+},
+{
+"h": "Príznaky",
+"d": [
+"Paracetamol · 1 g p.o. každých 6-8 h, max. 4 g/deň",
+"Ondansetrón · 4 mg p.o. alebo i.v. počas 2-5 min"
+],
+"n": "Vracanie sa ráta ako kritérium na CT aj po ondansetróne."
+}
+],
+"warn": [
+"Pripísať nízke GCS alkoholu: CT, ak sa nezlepšuje",
+"Použiť pravidlo u antikoagulovaných pacientov",
+"RTG lebky na vylúčenie krvácania",
+"Prepustiť domov, kde bude sám"
+],
+"call": [
+"Akékoľvek krvácanie alebo zlomenina na CT → neurochirurg",
+"Pokles GCS, nové vracanie alebo kŕče → ihneď zopakovať CT"
+],
+"out": [
+"GCS 15 zapísané",
+"Písomné varovné príznaky odovzdané sprevádzajúcej osobe",
+"Relatívny pokoj 24-48 h, kontaktný šport až po povolení",
+"Krčná chrbtica vylúčená"
+],
+"kw": [
+"otras mozgu",
+"komócia",
+"úder do hlavy",
+"strata vedomia",
+"Kanadské pravidlo pre CT hlavy"
+],
+"ref": "Canadian CT Head Rule 2001, NICE NG232 2023, ACEP 2023"
+},
+{
+"id": "144",
+"sp": "trauma",
+"t": "Úraz hlavy na antikoagulanciách",
+"s": "Akýkoľvek úder do hlavy na warfaríne, DOAK, heparíne alebo duálnej antiagregácii",
+"sev": "high",
+"k": [
+[
+"CT každému",
+"aj pri GCS 15"
+],
+[
+"< 1 h",
+"CT pri akomkoľvek príznaku"
+],
+[
+"Asi 1 %",
+"neskoré krvácanie po normálnom CT"
+]
+],
+"ask": [
+"Liek, dávka a čas poslednej dávky",
+"CT hlavy; vo veku ≥ 65 aj CT krčnej chrbtice",
+"INR, trombocyty, kreatinín",
+"Anti-Xa alebo trombínový čas, ak sú dostupné"
+],
+"pearl": "Stačí pád zo stoja. Normálne vyšetrenie krvácanie nevylučuje.",
+"steps": [
+{
+"h": "CT hlavy",
+"d": [],
+"n": "Do 1 h pri akejkoľvek známke rizika. Inak do 8 h od úrazu."
+},
+{
+"h": "Ložiskový deficit alebo nízke GCS na warfaríne",
+"d": [],
+"n": "Zrušiť účinok bez čakania na CT alebo INR."
+},
+{
+"h": "Krvácanie na warfaríne",
+"d": [
+"4F-PCC · 25-50 IU/kg i.v. podľa INR",
+"Vitamín K · 10 mg i.v. v 100 ml fyziologického roztoku počas 30 min"
+],
+"n": "INR 2-3,9: 25; 4-6: 35; > 6: 50 IU/kg; max. 2500 / 3500 / 5000 IU. Rýchlosť podľa SPC, nikdy > 8 ml/min. INR znova o 15-30 min."
+},
+{
+"h": "Krvácanie na DOAK",
+"d": [
+"Dabigatran: idarucizumab · 5 g i.v.",
+"Apixabán, rivaroxabán, edoxabán: 4F-PCC · 2000 IU i.v."
+],
+"n": "Idarucizumab: dve liekovky 2,5 g, každá počas 5-10 min."
+},
+{
+"h": "Normálne CT a GCS 15",
+"d": [],
+"n": "Prepustiť so sprievodom, ak INR nie je supraterapeutické. Pozorovať do 24 h pri INR > 3, krehkosti alebo ak je sám."
+}
+],
+"warn": [
+"Čakať na INR pri viditeľnom krvácaní",
+"Veriť normálnemu INR u pacienta na DOAK",
+"Samotný vitamín K: účinkuje za 6-12 h",
+"Transfúzia trombocytov pre aspirín bez operácie: môže škodiť"
+],
+"call": [
+"Akékoľvek intrakraniálne krvácanie → neurochirurg a JIS",
+"Neurologická zmena po normálnom CT → ihneď zopakovať CT"
+],
+"out": [
+"STK < 160 mmHg pri krvácaní, vždy ≥ 110",
+"Písomný plán: pokračovať alebo prerušiť antikoagulancium",
+"Vysvetlené dôvody na návrat"
+],
+"kw": [
+"lieky na riedenie krvi",
+"warfarín",
+"DOAK",
+"pád u staršieho človeka",
+"subdurálny hematóm"
+],
+"ref": "NICE NG232 2023, ACEP 2023, ACC 2020"
+},
+{
+"id": "145",
+"sp": "trauma",
+"t": "Zrušenie antikoagulácie pri krvácaní",
+"s": "Život ohrozujúce krvácanie alebo krvácanie v kritickej lokalizácii na antikoagulanciu",
+"sev": "max",
+"k": [
+[
+"10 mg i.v.",
+"vitamín K, vždy s PCC"
+],
+[
+"5 g i.v.",
+"idarucizumab pri dabigatrane"
+],
+[
+"50 mg",
+"protamín, max. jednotlivá dávka"
+]
+],
+"ask": [
+"Ktorý liek, dávka, posledné užitie",
+"INR, aPTT, trombocyty, fibrinogén",
+"Kreatinín: kumulácia DOAK",
+"Krížová skúška, ionizovaný vápnik"
+],
+"pearl": "Malé krvácanie sa stláča, antikoagulácia sa neruší. Zrušiť pri intrakraniálnom, nestabilnom alebo nezvládnuteľnom krvácaní.",
+"steps": [
+{
+"h": "Warfarín",
+"d": [
+"4F-PCC · 25 / 35 / 50 IU/kg i.v.",
+"Vitamín K · 10 mg i.v. v 100 ml fyziologického roztoku počas 30 min"
+],
+"n": "INR 2-3,9 / 4-6 / > 6. Max. 2500 / 3500 / 5000 IU. Rýchlosť podľa SPC, nikdy > 8 ml/min. Intrakraniálne s INR 1,3-1,9: zvážiť 10-20 IU/kg. Bez PCC: plazma 10-15 ml/kg."
+},
+{
+"h": "Dabigatran",
+"d": [
+"Idarucizumab · 5 g i.v. (2 × 2,5 g, každá počas 5-10 min)"
+],
+"n": "Ak nie je dostupný: 4F-PCC 50 IU/kg alebo hemodialýza."
+},
+{
+"h": "Apixabán, rivaroxabán, edoxabán",
+"d": [
+"4F-PCC · 2000 IU i.v. alebo 25-50 IU/kg"
+],
+"n": "Andexanet: len kde je ešte na trhu, podľa SPC."
+},
+{
+"h": "Nefrakcionovaný heparín",
+"d": [
+"Protamín · 1 mg na 100 IU podaných za posledné 2-3 h, i.v. počas 10 min"
+],
+"n": "Max. 50 mg, nikdy rýchlejšie než 5 mg/min."
+},
+{
+"h": "Enoxaparín",
+"d": [
+"Protamín · 1 mg na mg pri < 8 h; 0,5 mg na mg pri 8-12 h, i.v. počas 10 min"
+],
+"n": "Max. 50 mg. Zruší len asi 60 %."
+},
+{
+"h": "DOAK užitý pred < 2-4 h",
+"d": [
+"Aktívne uhlie · 50 g p.o."
+],
+"n": "Len pri vedomí s chránenými dýchacími cestami."
+}
+],
+"warn": [
+"PCC bez vitamínu K: INR sa o 12-24 h vráti",
+"Vitamín K i.m.: hematóm",
+"Rýchly protamín: hypotenzia, anafylaxia",
+"PCC po heparínom indukovanej trombocytopénii, ak obsahuje heparín"
+],
+"call": [
+"Intrakraniálne, retroperitoneálne krvácanie alebo do dýchacích ciest → JIS a chirurg",
+"Bez PCC alebo antidota na mieste → včasný preklad"
+],
+"out": [
+"INR o 15-30 min a 6 h",
+"Zdroj pod kontrolou",
+"Po PCC sledovaná trombóza"
+],
+"kw": [
+"warfarín",
+"DOAK",
+"PCC",
+"antidotum",
+"vysoké INR",
+"protamín"
+],
+"ref": "ACC Expert Consensus 2020, AHA/ASA ICH 2022"
+},
+{
+"id": "146",
+"sp": "trauma",
+"t": "Trauma hrudníka: hemotorax a vlajúci hrudník",
+"s": "Tupé alebo penetrujúce poranenie hrudníka s hypoxiou, bolesťou alebo šokom",
+"sev": "max",
+"k": [
+[
+"≥ 1500 ml",
+"úvodný odpad: torakotómia"
+],
+[
+"≥ 200 ml/h",
+"počas 2-4 h: operácia"
+],
+[
+"≥ 3 rebrá",
+"na ≥ 2 miestach: vlajúci hrudník"
+]
+],
+"ask": [
+"eFAST pred RTG",
+"RTG hrudníka, u stabilného potom CT s kontrastom",
+"EKG a troponín: kontúzia srdca",
+"ABR, krížová skúška, INR"
+],
+"pearl": "Pri vlajúcom hrudníku spôsobuje hypoxiu kontúzia, nie pohyb. Vrcholí o 24-48 h.",
+"steps": [
+{
+"h": "Tenzný: hypotenzia, chýba dýchanie",
+"d": [],
+"n": "Dekompresia prstom alebo ihlou (14G, 8 cm) v 4.-5. medzirebrí tesne pred strednou axilárnou čiarou. Bez predchádzajúceho RTG."
+},
+{
+"h": "Hemotorax: drenovať",
+"d": [
+"Lidokaín 1 % · do 20 ml lokálne, max. 4,5 mg/kg",
+"Cefazolín · 2 g i.v. počas 3-5 min, jednorazovo"
+],
+"n": "Drén 28-32 Fr, 4.-5. medzirebrie. Krv pripravená pred otvorením."
+},
+{
+"h": "Šok z krvácania < 3 h",
+"d": [
+"Kyselina tranexámová · 1 g i.v. v 100 ml fyziologického roztoku počas 10 min",
+"Potom kyselina tranexámová · 1 g i.v. v 500 ml fyziologického roztoku počas 8 h"
+],
+"n": "Krvné prípravky, nie litre kryštaloidov."
+},
+{
+"h": "Tlmenie bolesti, vlajúci hrudník alebo zlomeniny rebier",
+"d": [
+"Paracetamol · 1 g i.v. počas 15 min každých 6 h",
+"Morfín · 0,05-0,1 mg/kg i.v. pomaly",
+"Ketamín · 0,1-0,3 mg/kg i.v. počas 15 min"
+],
+"n": "Včas žiadať epidurálnu, paravertebrálnu alebo serratus blokádu."
+},
+{
+"h": "Hypoxia napriek analgézii",
+"d": [],
+"n": "Vysokoprietokový kyslík alebo CPAP po drenáži pneumotoraxu. Intubovať pri vyčerpaní alebo PaO₂ < 60 mmHg."
+}
+],
+"warn": [
+"Pozitívny tlak pri nedrenovanom pneumotoraxe: tenzia",
+"Zaklemovať drén pri masívnom hemotoraxe",
+"Preťaženie tekutinami pri kontúzii pľúc",
+"Prepustiť pacienta ≥ 65 rokov s ≥ 3 zlomeninami rebier"
+],
+"call": [
+"Masívny hemotorax, tamponáda alebo široké mediastínum → ihneď hrudný chirurg",
+"Vlajúci hrudník alebo ≥ 3 rebrá vo veku ≥ 65 → JIS"
+],
+"out": [
+"RTG po zavedení drénu",
+"Odpad z drénu každú hodinu",
+"Kašeľ a dychový trenažér"
+],
+"kw": [
+"zlomené rebrá",
+"hrudný drén",
+"tenzný pneumotorax",
+"kontúzia pľúc",
+"torakotómia"
+],
+"ref": "ATLS 11th ed. 2025, EAST, WTA"
+},
+{
+"id": "147",
+"sp": "trauma",
+"t": "Trauma brucha",
+"s": "Tupé alebo penetrujúce poranenie brucha",
+"sev": "max",
+"k": [
+[
+"FAST +",
+"a šok: laparotómia"
+],
+[
+"CT",
+"len u hemodynamicky stabilného"
+],
+[
+"Stopa po páse",
+"podozrenie na poranenie čreva"
+]
+],
+"ask": [
+"FAST, opakovať pri zmene stavu",
+"CT s i.v. kontrastom u stabilného",
+"Krvný obraz, laktát, lipáza, pečeňové testy, krížová skúška",
+"Moč a hCG"
+],
+"pearl": "Negatívny FAST nevylučuje poranenie čreva, retroperitonea ani včasné poranenie parenchýmového orgánu.",
+"steps": [
+{
+"h": "Nestabilný: šok",
+"d": [
+"Kyselina tranexámová · 1 g i.v. v 100 ml fyziologického roztoku počas 10 min",
+"Potom kyselina tranexámová · 1 g i.v. v 500 ml fyziologického roztoku počas 8 h"
+],
+"n": "Masívna transfúzia 1:1:1. STK 80-90 mmHg, ak nie je úraz hlavy."
+},
+{
+"h": "Nestabilný a FAST pozitívny",
+"d": [],
+"n": "Operačná sála. Bez CT, bez ďalších vyšetrení."
+},
+{
+"h": "Nestabilný a FAST negatívny",
+"d": [],
+"n": "Hľadať v hrudníku, panve, dlhých kostiach. FAST o pár minút zopakovať."
+},
+{
+"h": "Penetrujúce poranenie alebo podozrenie na perforáciu",
+"d": [
+"Ceftriaxón · 2 g i.v. počas 30 min",
+"Metronidazol · 500 mg i.v. počas 30 min"
+],
+"n": "Pred incíziou. Ukončiť 24 h po operácii."
+},
+{
+"h": "Stabilné poranenie parenchýmového orgánu",
+"d": [
+"Morfín · 0,05-0,1 mg/kg i.v. pomaly"
+],
+"n": "Hospitalizovať, opakovane vyšetrovať, hemoglobín každých 6 h. Únik kontrastu: angioembolizácia."
+}
+],
+"warn": [
+"Vytiahnuť zabodnutý predmet mimo operačnej sály",
+"Považovať normálny prvý hemoglobín za vylúčenie krvácania",
+"Odoprieť analgéziu, aby sa nezastrel nález",
+"Prepustiť stopu po páse po jednom normálnom CT bez pozorovania"
+],
+"call": [
+"Peritonitída, eviscerácia alebo strelné poranenie cez peritoneum → laparotómia",
+"Šok bez chirurga → ihneď preklad s tečúcou krvou"
+],
+"out": [
+"Opakované vyšetrenie brucha",
+"Zopakovaný hemoglobín a laktát",
+"Platné očkovanie proti tetanu",
+"Skontrolovaná farba moču"
+],
+"kw": [
+"ruptúra sleziny",
+"lacerácia pečene",
+"bodná rana",
+"strelná rana",
+"hemoperitoneum"
+],
+"ref": "ATLS 11th ed. 2025, WSES, EAST"
+},
+{
+"id": "148",
+"sp": "trauma",
+"t": "Nestabilná zlomenina panvy",
+"s": "Vysokoenergetická trauma, bolesť panvy a šok",
+"sev": "max",
+"k": [
+[
+"Trochantery",
+"výška pásu, nie hrebene bedrových kostí"
+],
+[
+"Niekoľko litrov",
+"sa skryje v retroperitoneu"
+],
+[
+"1 vyšetrenie",
+"panvu nikdy nerozťahovať"
+]
+],
+"ask": [
+"RTG panvy priamo na urgente",
+"FAST: krváca aj do brucha?",
+"ABR, INR, fibrinogén, krížová skúška",
+"Perineum, rektum, vagína, meatus: krv?"
+],
+"pearl": "Panvu stiahnuť už pri podozrení, pred RTG. Pás je prvé hemostatikum.",
+"steps": [
+{
+"h": "Stiahnuť",
+"d": [],
+"n": "Panvový pás alebo plachta vo výške veľkých trochanterov, kolená pri sebe, chodidlá vtočené dovnútra."
+},
+{
+"h": "Krvácanie < 3 h",
+"d": [
+"Kyselina tranexámová · 1 g i.v. v 100 ml fyziologického roztoku počas 10 min",
+"Potom kyselina tranexámová · 1 g i.v. v 500 ml fyziologického roztoku počas 8 h",
+"Kalciumglukonát 10 % · 30 ml i.v. počas 10 min"
+],
+"n": "Masívna transfúzia 1:1:1. STK 80-90 mmHg, ak nie je úraz hlavy."
+},
+{
+"h": "FAST pozitívny a nestabilný",
+"d": [],
+"n": "Laparotómia s preperitoneálnou tamponádou a vonkajšou fixáciou."
+},
+{
+"h": "FAST negatívny a nestabilný",
+"d": [],
+"n": "Preperitoneálna tamponáda alebo angioembolizácia, podľa toho, čo je rýchlejšie."
+},
+{
+"h": "Otvorená zlomenina: rana perinea, rekta alebo vagíny",
+"d": [
+"Ceftriaxón · 2 g i.v. počas 30 min",
+"Metronidazol · 500 mg i.v. počas 30 min"
+],
+"n": "Tetanus. Včas chirurg."
+},
+{
+"h": "Bolesť",
+"d": [
+"Ketamín · 0,1-0,3 mg/kg i.v. počas 15 min",
+"Fentanyl · 0,5-1 mcg/kg i.v. pomaly"
+]
+}
+],
+"warn": [
+"Pás na hrebeňoch bedrových kostí: nestiahne",
+"Opakované stláčanie panvy: uvoľní zrazeninu",
+"Močový katéter pri krvi v meate: najprv uretrografia",
+"Otáčať pacienta pred nasadením pásu"
+],
+"call": [
+"Každá nestabilná panva → ortopéd, chirurg a intervenčný rádiológ spolu",
+"Bez angiografie alebo tamponády → preklad s nasadeným pásom"
+],
+"out": [
+"Periférne pulzácie a citlivosť",
+"Koža pod pásom; zložiť do 24 h",
+"Zopakovaný laktát a hemoglobín",
+"Zapísané vaginálne a rektálne vyšetrenie"
+],
+"kw": [
+"panvový kruh",
+"open book",
+"panvový pás",
+"retroperitoneálny hematóm"
+],
+"ref": "ATLS 11th ed. 2025, WSES 2017"
+},
+{
+"id": "149",
+"sp": "trauma",
+"t": "Poranenie krčnej chrbtice",
+"s": "Úraz krku s bolesťou, deficitom alebo poruchou vedomia",
+"sev": "high",
+"k": [
+[
+"NEXUS 0/5",
+"bez zobrazenia, ak < 65 rokov"
+],
+[
+"CT",
+"prvé vyšetrenie, nie RTG"
+],
+[
+"C3-C5",
+"ohrozená bránica"
+]
+],
+"ask": [
+"CT krčnej chrbtice pri akomkoľvek kritériu NEXUS alebo vo veku ≥ 65",
+"Motorická úroveň, senzitívna úroveň, perianálna citlivosť",
+"Vitálna kapacita a CO₂ pri deficite",
+"MR pri deficite alebo ak ho CT nevysvetľuje"
+],
+"pearl": "Hypotenzia s bradykardiou a teplou kožou svedčí pre neurogénny šok, ale najprv vylúčiť krvácanie.",
+"steps": [
+{
+"h": "NEXUS, všetkých päť chýba",
+"d": [],
+"n": "Citlivosť v strednej čiare, ložiskový deficit, porucha bdelosti, intoxikácia, bolestivé poranenie inde. Všetko chýba a < 65 rokov: vylúčiť klinicky."
+},
+{
+"h": "Obmedziť pohyb",
+"d": [],
+"n": "Golier, fixačné bloky, manuálna stabilizácia v osi. Z tvrdej dosky čo najskôr preložiť."
+},
+{
+"h": "Dýchacie cesty",
+"d": [
+"Ketamín · 1-2 mg/kg i.v.",
+"Rokurónium · 1,2 mg/kg i.v."
+],
+"n": "Intubovať pri kompletnej lézii nad C5, vitálnej kapacite < 15 ml/kg alebo stúpajúcom CO₂. Videolaryngoskop."
+},
+{
+"h": "Neurogénny šok",
+"d": [
+"Noradrenalín · 0,05-0,5 mcg/kg/min i.v.",
+"Atropín · 1 mg i.v. každých 3-5 min, max. 3 mg"
+],
+"n": "Najprv tekutiny 500-1000 ml. MAP ≥ 75-80 mmHg počas 3-7 dní, max. 90-95. Noradrenalín: 8 mg v 250 ml glukózy 5 % (32 mcg/ml)."
+},
+{
+"h": "Bolesť",
+"d": [
+"Paracetamol · 1 g i.v. počas 15 min každých 6 h",
+"Morfín · 0,05-0,1 mg/kg i.v. pomaly"
+]
+}
+],
+"warn": [
+"Pripísať šok mieche bez vylúčenia krvácania",
+"Nasilu nasadiť golier pri ankylozujúcej spondylitíde: ponechať jeho polohu",
+"Vysoké dávky metylprednizolónu: nie rutinne",
+"Vylúčiť poranenie u dospelého len natívnym RTG"
+],
+"call": [
+"Zlomenina, luxácia alebo deficit → ihneď spinálny chirurg; dekompresia ideálne < 24 h",
+"Úroveň C5 alebo vyššie → JIS"
+],
+"out": [
+"Neurologické vyšetrenie zopakované s časom",
+"Močový katéter pri deficite",
+"Chránené tlakové miesta",
+"Zobrazený zvyšok chrbtice"
+],
+"kw": [
+"zlomený krk",
+"tetraplégia",
+"golier",
+"neurogénny šok",
+"NEXUS"
+],
+"ref": "NEXUS, Canadian C-Spine Rule, AO Spine 2024"
+},
+{
+"id": "150",
+"sp": "trauma",
+"t": "Otvorená zlomenina",
+"s": "Zlomenina komunikujúca s ranou",
+"sev": "high",
+"k": [
+[
+"< 1 h",
+"prvá dávka antibiotika"
+],
+[
+"< 24 h",
+"chirurgický débridement"
+],
+[
+"2 g i.v.",
+"cefazolín; 3 g pri ≥ 120 kg"
+]
+],
+"ask": [
+"Pulzácie, citlivosť a pohyb pred repozíciou a po nej",
+"RTG v dvoch projekciách s oboma kĺbmi",
+"Ranu odfotiť, potom prekryť",
+"CT angiografia, ak je po repozícii pulz abnormálny"
+],
+"pearl": "Malá rana nad zlomeninou je otvorená zlomenina, kým chirurg nedokáže opak.",
+"steps": [
+{
+"h": "Antibiotikum hneď",
+"d": [
+"Cefazolín · 2 g i.v. počas 3-5 min každých 8 h"
+],
+"n": "Ťažká alergia na penicilín alebo cefalosporíny: klindamycín 900 mg i.v. počas 30 min každých 8 h."
+},
+{
+"h": "Veľká, pomliaždená alebo silne znečistená: Gustilo III",
+"d": [
+"Ceftriaxón · 2 g i.v. počas 30 min každých 24 h namiesto cefazolínu",
+"alebo pridať Gentamicín · 5 mg/kg i.v. v 100 ml fyziologického roztoku počas 30-60 min každých 24 h"
+],
+"n": "Gentamicín nie v šoku alebo pri zlyhaní obličiek."
+},
+{
+"h": "Zemina, farma alebo výkaly",
+"d": [
+"Pridať Metronidazol · 500 mg i.v. počas 30 min každých 8 h"
+],
+"n": "Pokrýva anaeróby vrátane klostrídií."
+},
+{
+"h": "Tetanus",
+"d": [
+"Vakcína proti tetanu · 0,5 ml i.m. pri ≥ 5 rokoch, < 3 dávkach alebo neznámom stave",
+"Tetanový imunoglobulín · 250 IU i.m. pri < 3 dávkach alebo neznámom stave"
+],
+"n": "Na rôzne miesta."
+},
+{
+"h": "Bolesť, repozícia a krytie",
+"d": [
+"Ketamín · 0,1-0,3 mg/kg i.v. počas 15 min"
+],
+"n": "Odstrániť hrubé nečistoty, obväz navlhčený NaCl, vyrovnať a dlahovať."
+}
+],
+"warn": [
+"Odkladať antibiotikum kvôli RTG",
+"Sondovať alebo vysokotlakovo preplachovať na urgente",
+"Opakovane odkrývať ranu",
+"Uzavrieť ranu na urgente"
+],
+"call": [
+"Všetky → ihneď ortopéd",
+"Bez pulzu po vyrovnaní alebo kompartment syndróm → okamžite operačná sála"
+],
+"out": [
+"Pulz zapísaný po dlahovaní",
+"Zapísaný čas antibiotika",
+"Ukončiť 24 h po uzavretí; typ III max. 72 h"
+],
+"kw": [
+"komplikovaná zlomenina",
+"Gustilo",
+"odhalená kosť",
+"tibia"
+],
+"ref": "ACS TQIP Orthopaedic Trauma, AAOS 2022, BOAST 4"
+},
+{
+"id": "151",
+"sp": "trauma",
+"t": "Zlomenina bedra u staršieho pacienta",
+"s": "Pád, bolesť slabiny, skrátená a von vytočená končatina",
+"sev": "high",
+"k": [
+[
+"< 24-48 h",
+"operácia"
+],
+[
+"Nervová blokáda",
+"najlepšia analgézia, šetrí opioidy"
+],
+[
+"2-10%",
+"skryté na prvom RTG"
+]
+],
+"ask": [
+"RTG panvy AP a bočný bedra; MR alebo CT, ak je negatívny a nechodí",
+"EKG, krvný obraz, elektrolyty, kreatinín, INR",
+"CK po dlhom ležaní na zemi",
+"Prečo spadol? Synkopa, sepsa, NCMP"
+],
+"pearl": "Každá hodina na lôžku pridáva delírium, pneumóniu a dekubity. Upraviť, čo sa dá rýchlo; nečakať na dokonalosť.",
+"steps": [
+{
+"h": "Bolesť pri príchode",
+"d": [
+"Paracetamol · 1 g i.v. počas 15 min každých 6-8 h"
+],
+"n": "15 mg/kg pri < 50 kg. U krehkých najviac 3 g/deň."
+},
+{
+"h": "Blokáda fascia iliaca alebo n. femoralis",
+"d": [
+"Bupivakaín 0,25 % · 30 ml (75 mg), max. 2 mg/kg"
+],
+"n": "USG, aspirovať každých 5 ml. Pod 40 kg znížiť objem. Lipidová emulzia 20 % poruke."
+},
+{
+"h": "Bolesť pretrváva",
+"d": [
+"Morfín · 1-2 mg i.v. každých 5-10 min, titrovať"
+],
+"n": "Zlyhanie obličiek: fentanyl 12,5-25 mcg i.v."
+},
+{
+"h": "Tekutiny",
+"d": [
+"Ringerov laktát · 250-500 ml i.v. počas 1-2 h"
+],
+"n": "Prehodnotiť pľúca. Potom podľa príjmu."
+},
+{
+"h": "Pred operáciou",
+"d": [
+"Cefazolín · 2 g i.v. do 60 min pred incíziou",
+"Enoxaparín · 40 mg s.c. každých 24 h"
+],
+"n": "Enoxaparín ≥ 12 h pred spinálnou anestéziou. 30 mg pri klírense < 30 ml/min."
+}
+],
+"warn": [
+"Poslať domov pacienta, ktorý nechodí, s normálnym RTG",
+"NSA u krehkých alebo s chorobou obličiek",
+"Odložiť operáciu pre echo, ktoré nič nezmení",
+"Benzodiazepíny na agitovanosť: viac delíria"
+],
+"call": [
+"Všetci → pri prijatí ortopéd a geriater",
+"Na antikoagulanciu → ešte dnes s anestéziológom naplánovať zrušenie alebo načasovanie"
+],
+"out": [
+"Antidekubitný matrac, päty nad lôžkom",
+"Skríning delíria (4AT)",
+"Zapísaný posledný príjem p.o."
+],
+"kw": [
+"zlomený krčok",
+"krčok femuru",
+"pád u staršieho človeka",
+"fascia iliaca"
+],
+"ref": "AAOS 2021, NICE CG124"
+},
+{
+"id": "152",
+"sp": "trauma",
+"t": "Kompartment syndróm",
+"s": "Silná bolesť končatiny po zlomenine, pomliaždení, sadre alebo reperfúzii",
+"sev": "max",
+"k": [
+[
+"≤ 30 mmHg",
+"diastolický TK mínus kompartment"
+],
+[
+"Pasívne natiahnutie",
+"bolesť: najskorší príznak"
+],
+[
+"< 6 h",
+"do fasciotómie"
+]
+],
+"ask": [
+"Klinická diagnóza: neprimeraná bolesť",
+"Tlak v kompartmente u sedovaných alebo pri pochybnostiach",
+"CK, draslík, kreatinín, moč",
+"Čas úrazu a začiatku"
+],
+"pearl": "Pulzácie sú prítomné až do neskorého štádia. Čakať na päť P znamená čakať na nekrózu.",
+"steps": [
+{
+"h": "Všetko uvoľniť",
+"d": [],
+"n": "Rozstrihnúť sadru aj podklad až na kožu, dať dolu obväzy. Končatina v úrovni srdca, nie zvýšene."
+},
+{
+"h": "Obnoviť perfúziu",
+"d": [
+"NaCl 0,9 % · 500 ml i.v. počas 15-30 min"
+],
+"n": "Upraviť hypotenziu: znižuje perfúzny tlak. Kyslík."
+},
+{
+"h": "Bolesť",
+"d": [
+"Morfín · 0,05-0,1 mg/kg i.v. pomaly"
+],
+"n": "Rastúca potreba opioidov je príznak, nie obťažovanie."
+},
+{
+"h": "Bez zlepšenia do 30 min alebo delta ≤ 30 mmHg",
+"d": [],
+"n": "Fasciotómia všetkých kompartmentov. Delta = diastolický tlak mínus tlak v kompartmente."
+},
+{
+"h": "CK > 5000 U/l alebo tmavý moč",
+"d": [
+"NaCl 0,9 % · na začiatok 500-1000 ml/h i.v."
+],
+"n": "Cieľová diuréza 200-300 ml/h. Pri anúrii znížiť."
+},
+{
+"h": "K⁺ ≥ 6,5 mEq/l alebo zmeny na EKG",
+"d": [
+"Kalciumglukonát 10 % · 30 ml i.v. počas 5-10 min"
+],
+"n": "Potom liečiť ako hyperkaliémiu."
+}
+],
+"warn": [
+"Vylúčiť ho, lebo je hmatný pulz",
+"Nervová blokáda bez upozornenia chirurga: maskuje bolesť",
+"Ľad alebo zvýšená poloha: menšia perfúzia",
+"Jediný normálny tlak pri pretrvávajúcich príznakoch"
+],
+"call": [
+"Už podozrenie → ihneď ortopéd alebo cievny chirurg k lôžku",
+"Príchod po > 24-48 h → rozhodne chirurg: fasciotómia môže škodiť"
+],
+"out": [
+"Bolesť pri pasívnom natiahnutí zapisovaná každú hodinu",
+"Citlivosť v prvom medziprstí",
+"CK a K⁺ každých 6 h",
+"Nalačno"
+],
+"kw": [
+"tesná sadra",
+"zlomenina tibie",
+"pomliaždenie",
+"fasciotómia",
+"rabdomyolýza"
+],
+"ref": "BOAST 2016, AAOS 2018"
+},
+{
+"id": "153",
+"sp": "trauma",
+"t": "Luxácia ramena",
+"s": "Deformované, bolestivé rameno po páde alebo kŕčoch",
+"sev": "mod",
+"k": [
+[
+"95%",
+"je predných"
+],
+[
+"N. axillaris",
+"testovať pred a po"
+],
+[
+"Príznak žiarovky",
+"zadná: kŕče, elektrický prúd"
+]
+],
+"ask": [
+"RTG AP plus axilárna alebo lopatková Y projekcia",
+"Citlivosť nad deltovým svalom, pulz na a. radialis",
+"Prvá epizóda? Čas od úrazu",
+"Zlomenina krčka humeru?"
+],
+"pearl": "Najlepšia technika je tá pomalá: uvoľnený pacient, stály ťah, bez sily.",
+"steps": [
+{
+"h": "Analgézia",
+"d": [
+"Lidokaín 1 % · 20 ml (200 mg) intraartikulárne, max. 4,5 mg/kg"
+],
+"n": "Laterálne, 2 cm pod akromiom. Aspirovať, podať počas 30 s, čakať 15 min."
+},
+{
+"h": "Ak zlyhá: sedácia",
+"d": [
+"Propofol · 0,5-1 mg/kg i.v. počas 1-2 min, potom 0,25-0,5 mg/kg",
+"alebo Ketamín · 1 mg/kg i.v. počas 1-2 min"
+],
+"n": "U starších nižšia dávka. Monitor, kyslík, kapnografia, druhý lekár."
+},
+{
+"h": "Repozícia prednej",
+"d": [],
+"n": "Vonkajšia rotácia, Cunningham, manipulácia lopatky alebo ťah a protiťah."
+},
+{
+"h": "Repozícia zadnej",
+"d": [],
+"n": "S ortopédom: axiálny ťah a jemná vonkajšia rotácia."
+},
+{
+"h": "Potom",
+"d": [
+"Ibuprofén · 400 mg p.o. každých 8 h",
+"Paracetamol · 1 g p.o. každých 6-8 h, max. 4 g/deň"
+],
+"n": "Záves na 1-3 týždne, potom fyzioterapia."
+}
+],
+"warn": [
+"Reponovať pri zlomenine krčka humeru: dislokuje ju",
+"Hippokratova alebo Kocherova metóda silou: zlomenina, poranenie nervu",
+"Prehliadnuť zadnú luxáciu len na AP snímke",
+"Nezapísať vyšetrenie nervu pred repozíciou"
+],
+"call": [
+"Luxačná zlomenina, > 3 týždne alebo 2 neúspešné pokusy → ortopéd",
+"Bez pulzu alebo studená ruka → ihneď cievny chirurg"
+],
+"out": [
+"RTG po repozícii",
+"Zopakovaná citlivosť nad deltovým svalom a pulz",
+"Po sedácii úplne prebudený",
+"Vek > 40: o 1-2 týždne skontrolovať rotátorovú manžetu"
+],
+"kw": [
+"vykĺbené rameno",
+"vykĺbenie",
+"kŕče",
+"Hill-Sachs",
+"Bankart"
+],
+"ref": "ACEP procedural sedation 2014, BESS/BOA"
+},
+{
+"id": "154",
+"sp": "trauma",
+"t": "Rany: uzáver, antibiotikum a tetanus",
+"s": "Tržné a bodné rany",
+"sev": "mod",
+"k": [
+[
+"Bez antibiotika",
+"pri jednoduchých čistých ranách"
+],
+[
+"≥ 5 rokov",
+"špinavá rana: očkovať"
+],
+[
+"250 IU i.m.",
+"tetanový imunoglobulín"
+]
+],
+"ask": [
+"Mechanizmus, čas, cudzie teleso, povolanie, dominantná ruka",
+"Citlivosť, šľachy a perfúzia pred anestéziou",
+"RTG pri skle, kove alebo rane nad kĺbom",
+"Dávky proti tetanu: koľko, kedy"
+],
+"pearl": "Výplach zabráni viac infekciám než akékoľvek antibiotikum: 50-100 ml na cm. Stačí voda z vodovodu.",
+"steps": [
+{
+"h": "Znecitliviť",
+"d": [
+"Lidokaín 1 % · max. 4,5 mg/kg (300 mg)",
+"S adrenalínom · max. 7 mg/kg (500 mg)"
+],
+"n": "1 % = 10 mg/ml. Infiltrovať pomaly, cez okraje rany."
+},
+{
+"h": "Uzavrieť alebo nechať otvorenú",
+"d": [],
+"n": "Uzavrieť čistú a < 12-18 h; tvár do 24 h. Nechať otvorenú infikovanú, devitalizovanú alebo hlbokú bodnú."
+},
+{
+"h": "Antibiotikum ÁNO",
+"d": [
+"Cefalexín · 500 mg p.o. každých 6 h počas 3-5 dní"
+],
+"n": "Silné znečistenie, pomliaždenie, odhalená šľacha, kĺb alebo chrupka, imunosupresia. Pohryznutia: pozri kartu pohryznutí. Inak NIE."
+},
+{
+"h": "Tetanus, čistá malá rana",
+"d": [
+"Vakcína proti tetanu · 0,5 ml i.m. pri ≥ 10 rokoch, < 3 dávkach alebo neznámom stave"
+],
+"n": "Bez imunoglobulínu."
+},
+{
+"h": "Tetanus, špinavá alebo hlboká rana",
+"d": [
+"Vakcína proti tetanu · 0,5 ml i.m. pri ≥ 5 rokoch, < 3 dávkach alebo neznámom stave",
+"Tetanový imunoglobulín · 250 IU i.m. pri < 3 dávkach alebo neznámom stave"
+],
+"n": "Na iné miesto než vakcína."
+}
+],
+"warn": [
+"Testovať citlivosť až po anestézii",
+"Prehliadnuť sklo: vždy RTG",
+"Šiť nad kĺbom bez vylúčenia prieniku do kĺbu",
+"Antibiotikum namiesto výplachu"
+],
+"call": [
+"Šľacha, nerv, kĺb, cieva, okraj mihalnice → chirurg",
+"Vysokotlakové injekčné poranenie, aj drobné → ihneď chirurg ruky"
+],
+"out": [
+"Zapísaná funkcia",
+"Odstránenie stehov: tvár 5, vlasatá časť 7-10, trup 10, končatiny 10-14 dní",
+"Vysvetlené známky infekcie",
+"Aktualizovaný očkovací preukaz"
+],
+"kw": [
+"rezná rana",
+"šitie",
+"tržná rana",
+"tetanovka",
+"pichnutie klincom"
+],
+"ref": "CDC tetanus guidance, ACEP, WHO"
+},
+{
+"id": "155",
+"sp": "trauma",
+"t": "Pohryznutie zvieraťom a človekom",
+"s": "Akékoľvek porušenie kože zubami",
+"sev": "mod",
+"k": [
+[
+"875/125 mg",
+"amoxicilín/klavulanát"
+],
+[
+"20 IU/kg",
+"imunoglobulín proti besnote"
+],
+[
+"15 min",
+"umývať mydlom a vodou"
+]
+],
+"ask": [
+"Zviera, majiteľ, očkovanie, vyprovokované alebo nie",
+"Postihnutá ruka, kĺb alebo šľacha?",
+"RTG: rany na ruke, po mačke, úlomky zubov",
+"Tetanus, slezina, imunosupresia, ochorenie pečene"
+],
+"pearl": "Rana na hánke po bitke je pohryznutie človekom do kĺbu, kým sa nedokáže opak.",
+"steps": [
+{
+"h": "Umyť",
+"d": [
+"Jódovaný povidón · lokálne po umytí"
+],
+"n": "15 min, potom výplach. Odstrániť odumreté tkanivo."
+},
+{
+"h": "Uzavrieť?",
+"d": [],
+"n": "Tvár: áno, po výplachu. Ruka, bodná, mačka, človek alebo > 12 h: nechať otvorenú."
+},
+{
+"h": "Antibiotikum ÁNO: mačka, človek, ruka, tvár, bodná, šitá, imunosuprimovaný",
+"d": [
+"Amoxicilín/klavulanát · 875/125 mg p.o. každých 12 h počas 3-5 dní"
+],
+"n": "Alergia: doxycyklín 100 mg každých 12 h plus metronidazol 500 mg každých 8 h p.o. Povrchové pohryznutie psom: NIE."
+},
+{
+"h": "Už infikovaná alebo hlboká rana ruky",
+"d": [
+"Ampicilín/sulbaktám · 3 g i.v. v 100 ml fyziologického roztoku počas 30 min každých 6 h"
+],
+"n": "Kultivácia a chirurgické vyčistenie."
+},
+{
+"h": "Riziko besnoty",
+"d": [
+"Vakcína proti besnote · 1 dávka i.m. do deltového svalu v dňoch 0, 3, 7, 14",
+"Imunoglobulín proti besnote · 20 IU/kg do rany a okolo nej"
+],
+"n": "Konský prípravok: 40 IU/kg. Nie po 7. dni od vakcíny. Imunosuprimovaní: aj deň 28. Už očkovaní: dni 0 a 3, bez imunoglobulínu."
+},
+{
+"h": "Tetanus",
+"d": [
+"Vakcína proti tetanu · 0,5 ml i.m. pri ≥ 5 rokoch, < 3 dávkach alebo neznámom stave"
+],
+"n": "< 3 dávky alebo neznáme: pridať imunoglobulín 250 IU i.m."
+}
+],
+"warn": [
+"Samotný cefalexín: nepokrýva pasteurely ani eikenely",
+"Vakcína proti besnote do zadku",
+"Netopiere: očkovať aj bez viditeľnej rany",
+"Pohryznutie človekom: neposúdiť hepatitídu B a HIV"
+],
+"call": [
+"Infekcia kĺbu, šľachy alebo šíriaca sa na ruke → ihneď chirurg ruky",
+"Horúčka alebo šok po pohryznutí psom, bez sleziny → JIS"
+],
+"out": [
+"Kontrola o 24-48 h",
+"Pes alebo mačka: zviera sledované 10 dní",
+"Zapísané dátumy vakcín"
+],
+"kw": [
+"pohryznutie psom",
+"pohryznutie mačkou",
+"rana po bitke",
+"besnota",
+"zovretá päsť"
+],
+"ref": "IDSA 2014, CDC rabies PEP, WHO 2018"
+},
+{
+"id": "156",
+"sp": "trauma",
+"t": "Rozsiahle popáleniny",
+"s": "Popáleniny druhého alebo tretieho stupňa ≥ 20 % povrchu tela alebo dýchacích ciest",
+"sev": "max",
+"k": [
+[
+"2 ml/kg/%",
+"Ringer za 24 h"
+],
+[
+"8 h",
+"polovica, počítané od popálenia"
+],
+[
+"0,5 ml/kg/h",
+"cieľová diuréza"
+]
+],
+"ask": [
+"% popálenia: pravidlo deviatich, bez prvého stupňa",
+"Čas popálenia, hmotnosť, uzavretý priestor",
+"ABR s karboxyhemoglobínom, laktát",
+"CK, K⁺ a EKG pri úraze elektrinou"
+],
+"pearl": "Vzorec určí len počiatočnú rýchlosť. Od prvej hodiny rozhoduje diuréza.",
+"steps": [
+{
+"h": "Dýchacie cesty a kyslík",
+"d": [
+"Kyslík · 100 % maskou s rezervoárom"
+],
+"n": "Zachrípnutie, stridor, popálené ústa alebo hlboká popálenina tváre: skoro intubovať, kanyla ≥ 8 mm."
+},
+{
+"h": "Tekutiny",
+"d": [
+"Ringerov laktát · 2 ml × kg × % popálenia i.v. za 24 h"
+],
+"n": "80 kg, 30 %: 4800 ml; 300 ml/h prvých 8 h. Vysokonapäťový prúd: 4 ml."
+},
+{
+"h": "Upravovať každú hodinu",
+"d": [],
+"n": "Diuréza 0,5 ml/kg/h (75-100 ml/h pri elektrine s tmavým močom). Rýchlosť meniť o 20-25 %."
+},
+{
+"h": "Dym a kóma, šok alebo laktát ≥ 8-10 mmol/l",
+"d": [
+"Hydroxokobalamín · 5 g i.v. v 200 ml fyziologického roztoku počas 15 min"
+],
+"n": "Kyanidy. Možno opakovať 5 g."
+},
+{
+"h": "Bolesť",
+"d": [
+"Morfín · 0,05-0,1 mg/kg i.v. pomaly, titrovať",
+"Ketamín · 0,1-0,3 mg/kg i.v. počas 15 min"
+],
+"n": "Len i.v., nikdy i.m."
+},
+{
+"h": "Rana",
+"d": [
+"Vakcína proti tetanu · 0,5 ml i.m. pri ≥ 5 rokoch, < 3 dávkach alebo neznámom stave"
+],
+"n": "Do 3 h chladiť 20 min tečúcou vodou, potom čisté suché krytie, držať v teple. < 3 dávky alebo neznáme: pridať imunoglobulín 250 IU i.m."
+}
+],
+"warn": [
+"Profylaktické systémové antibiotiká: nie",
+"Ľad: prehĺbi popáleninu, hypotermia",
+"Započítať erytém: preťaženie tekutinami",
+"Považovať normálnu SpO₂ za vylúčenie oxidu uhoľnatého"
+],
+"call": [
+"≥ 10 % čiastočnej hrúbky, akákoľvek plná hrúbka, tvár, ruky, genitál, kĺby, inhalácia, elektrina, chemikálie → popáleninové centrum",
+"Cirkulárna bez pulzu alebo so zlou ventiláciou → ihneď escharotómia"
+],
+"out": [
+"Diuréza každú hodinu katétrom",
+"Zložené prstene a odev",
+"Periférne pulzácie každú hodinu"
+],
+"kw": [
+"oheň",
+"obarenie",
+"Parkland",
+"inhalácia dymu",
+"popálenie elektrinou"
+],
+"ref": "American Burn Association 2023, ABLS, ATLS 11th ed. 2025"
+},
+{
+"id": "157",
+"sp": "trauma",
+"t": "Úpal",
+"s": "Telesná teplota jadra > 40 °C s poruchou vedomia",
+"sev": "max",
+"k": [
+[
+"> 40 °C",
+"rektálne, a zmätenosť"
+],
+[
+"< 30 min",
+"pod 39 °C"
+],
+[
+"39 °C",
+"ukončiť aktívne chladenie"
+]
+],
+"ask": [
+"Rektálna alebo ezofágová teplota",
+"Glykémia, Na⁺, K⁺, ABR, laktát",
+"CK, kreatinín, pečeňové testy, INR",
+"EKG; CT alebo lumbálna punkcia, ak sa nepreberá"
+],
+"pearl": "Najprv chladiť, až potom transportovať a vyšetrovať. Potenie ho nevylučuje.",
+"steps": [
+{
+"h": "Dýchacie cesty, glykémia, vyzliecť",
+"d": [
+"Pri nízkej: Glukóza 50 % · 50 ml (25 g) i.v. počas 3-5 min"
+],
+"n": "Intubovať, ak nechráni dýchacie cesty: rokurónium, nie suxametónium, ak môže byť vysoké K⁺ alebo CK."
+},
+{
+"h": "Chladenie: mladý, námahový úpal",
+"d": [],
+"n": "Ponoriť po krk do ľadovej alebo studenej vody, vodu miešať."
+},
+{
+"h": "Chladenie: starší alebo bez vane",
+"d": [],
+"n": "Sprchovať vlažnou vodou a ventilátory, ľadové obklady na krk, podpazušie a slabiny, mokré plachty často meniť."
+},
+{
+"h": "Tekutiny",
+"d": [
+"Ringerov laktát alebo fyziologický roztok · 500 ml i.v. počas 15 min"
+],
+"n": "Opakovať podľa odpovede, zvyčajne 1-2 l v prvej hodine. U starších menej."
+},
+{
+"h": "Triaška, agitovanosť alebo kŕče",
+"d": [
+"Midazolam · 2-2,5 mg i.v. počas 2 min, opakovať každých 5 min",
+"Kŕče: Lorazepam · 4 mg i.v. počas 2 min"
+],
+"n": "Sledovať dýchanie."
+},
+{
+"h": "Pri 39 °C",
+"d": [],
+"n": "Zastaviť, osušiť, monitorovať: možné je podchladenie aj opätovný vzostup."
+}
+],
+"warn": [
+"Paracetamol, aspirín alebo NSA: tu neúčinné a toxické",
+"Dantrolén: neodporúča sa",
+"Axilárny alebo ušný teplomer: podhodnocuje",
+"Predpokladať teplo u horúčkujúceho: myslieť na sepsu, sérotonínový syndróm"
+],
+"call": [
+"Všetci → JIS alebo monitorované lôžko",
+"Stúpajúce INR, transaminázy, CK alebo anúria → JIS a včasný preklad"
+],
+"out": [
+"Teplota jadra každých 5 min, potom každú hodinu",
+"CK, pečeňové testy a INR o 12-24 h",
+"Diuréza > 0,5 ml/kg/h",
+"Zoznam liekov: anticholinergiká, diuretiká"
+],
+"kw": [
+"hypertermia",
+"kolaps v horúčave",
+"vlna horúčav",
+"maratón",
+"námahový"
+],
+"ref": "SCCM 2025, Wilderness Medical Society 2024"
+}
+]

@@ -1,0 +1,662 @@
+9500	At vente på neutrofiltallet
+9501	Ingen pus og normalt røntgen udelukker ikke infektion
+9502	MASCC < 21, hypotension, nyt iltbehov → indlæg; shock → intensiv
+9503	Alle → onkolog eller hæmatolog
+9504	Tid til antibiotika noteret
+9505	Næste dosis ordineret
+9506	Lav risiko: telefon, højst 1 time fra hospital, kontrol efter 24 timer
+9507	kemoterapi
+9508	neutropeni
+9509	leukæmi
+9510	Mistanke om infektiøs endokarditis
+9511	Feber med klapsygdom, protese, device, injektionsmisbrug eller ny mislyd
+9512	3 bloddyrkninger
+9513	før antibiotika hvis stabil
+9514	Feber + apopleksi
+9515	Langt PR
+9516	aortarodsabsces
+9517	Tre sæt bloddyrkninger fra separate vener
+9518	EKG: sammenlign PR-interval
+9519	Ekkokardiografi: transtorakal, derefter transøsofageal
+9520	Hæmatologi, CRP, kreatinin, urinstix
+9521	Dato for protese, tandbehandling, injektion
+9522	Stabil: dyrkninger først, antibiotika kan vente på teamet. Septisk eller i svigt: dyrkninger, behandl derefter straks.
+9523	Nativ klap, eller protese ≥ 12 måneder
+9524	Dæk S. aureus ved akut forløb eller injektionsmisbrug: erstat ceftriaxon med flucloxacillin 2 g i.v. hver 4. time + gentamicin 3 mg/kg i.v. dagligt.
+9525	Protese < 12 måneder eller nosokomiel
+9526	Vancomycin · 15 mg/kg i.v. hver 12. time
+9527	Gentamicin · 3 mg/kg i.v. dagligt
+9528	Rifampicin · 300 mg p.o. eller i.v. hver 8. time
+9529	Start rifampicin senere, efter specialistråd.
+9530	Penicillinallergi, nativ klap
+9531	Det betyder tidlig operation.
+9532	Apopleksi
+9533	CT-angiografi. Ingen trombolyse; overvej trombektomi.
+9534	Antibiotika p.o. for uforklaret feber hos en klappatient: sterile dyrkninger
+9535	At starte antikoagulation
+9536	Negativ transtorakal ekko udelukker det ikke
+9537	Hjertesvigt, AV-blok, absces, embolier eller protese → hjertekirurg og intensiv
+9538	Alle → indlæg, endokarditisteam
+9539	Dyrkninger mærket med tid og sted
+9540	EKG dagligt
+9541	Kreatinin og lægemiddelkoncentrationer
+9542	endokarditis
+9543	mislyd
+9544	kunstig hjerteklap
+9545	emboli
+9546	feber af ukendt årsag
+9547	Septisk artrit
+9548	Akut varmt, hævet led med nedsat bevægelighed
+9549	Punktér først
+9550	derefter antibiotika
+9551	> 50.000/mm³
+9552	leukocytter: mistænkeligt
+9553	Timer tæller
+9554	for brusken
+9555	Ledvæske: Gram, dyrkning, celletælling, krystaller
+9556	Hæmatologi, CRP, kreatinin, urat
+9557	Røntgen; ultralyd ved hofte
+9558	Seksualanamnese: prøver fra svælg, uretra, cervix, rektum
+9559	Krystaller udelukker ikke infektion: urinsyregigt og sepsis kan være i samme led.
+9560	Punktér gennem ren hud
+9561	Lidocain 1 % · 2-5 ml kun i huden
+9562	Antikoagulantia er ingen hindring.
+9563	Grampositive, eller intet set
+9564	≤ 1 g/h. Område med lav MRSA: cefazolin 2 g i.v. hver 8. time eller flucloxacillin 2 g i.v. hver 6. time.
+9565	Ældre, immunsupprimeret eller gramnegative
+9566	Pseudomonas-risiko: i stedet cefepim 2 g i.v. hver 8. time.
+9567	Ung, seneskeder og pustler: gonokokker
+9568	Ceftriaxon · 1 g i.v. dagligt
+9569	Doxycyclin · 100 mg p.o. hver 12. time, 7 dage
+9570	Doxycyclin, hvis klamydia ikke er udelukket.
+9571	Drænér leddet
+9572	Ortopædkirurg: gentagen punktur, artroskopi eller åbent. Hofte: operationsstuen.
+9573	Morfin · 2-4 mg i.v., titrér
+9574	Antibiotika før punktur hos en stabil patient
+9575	Lavt celletal udelukker det ikke
+9576	Ledprotese: punktér ikke i akutmodtagelsen, ring til ortopædkirurg
+9577	Alle → ortopædkirurg nu, indlæg
+9578	Sepsis → forsink ikke antibiotika, intensiv
+9579	Ledvæske i laboratoriet, krystaller bestilt
+9580	Leddet i skinne
+9581	varmt led
+9582	hævet knæ
+9583	urinsyregigt
+9584	artrit
+9585	gonokokker
+9586	Influenza og COVID-19 hos voksne i risikogruppen
+9587	Viral luftvejsinfektion med risiko pga. alder, sygdom eller graviditet
+9588	bedst for influenzamidler
+9589	≤ 5 dage
+9590	antiviral mod COVID p.o.
+9591	SpO₂ < 94 %
+9592	indlæg og behandl
+9593	SpO₂ i hvile og ved gang
+9594	Test for influenza og SARS-CoV-2
+9595	Kreatinin/eGFR
+9596	Al aktuel medicin: interaktioner med ritonavir
+9597	Røntgen af thorax ved hypoksi eller krepitationer
+9598	Højrisiko eller indlagt: oseltamivir på mistanke, også efter 48 timer.
+9599	Oseltamivir · 75 mg p.o. hver 12. time, 5 dage
+9600	CrCl 31-60: 30 mg hver 12. time. CrCl 11-30: 30 mg dagligt.
+9601	Influenza, ambulant, enkeltdosis
+9602	Baloxavir · 40 mg p.o.; 80 mg hvis ≥ 80 kg
+9603	Ikke ved graviditet. Undgå sammen med mejeriprodukter eller antacida.
+9604	COVID-19 med høj risiko, ikke hypoksisk, ≤ 5 dage
+9605	Nirmatrelvir/ritonavir · 300/100 mg p.o. hver 12. time, 5 dage
+9606	eGFR 30-59: 150/100 mg hver 12. time. eGFR < 30: 300/100 mg én gang på dag 1, derefter 150/100 mg dagligt i 4 dage.
+9607	Interaktion forhindrer det, ≤ 7 dage
+9608	Remdesivir · 200 mg i.v., derefter 100 mg i.v. dagligt i 2 dage
+9609	Over 30-120 min.
+9610	COVID-19 med iltbehov
+9611	Dexamethason · 6 mg p.o. eller i.v. dagligt, op til 10 dage
+9612	Mål SpO₂ 92-96 %.
+9613	Dexamethason ved COVID-19 uden hypoksi: skader
+9614	Nirmatrelvir/ritonavir med simvastatin, amiodaron, rivaroxaban, tacrolimus: tjek hvert lægemiddel
+9615	Antibiotika uden tegn på bakteriel pneumoni
+9616	Ny feber efter bedring: stafylokokpneumoni
+9617	SpO₂ < 94 %, respirationsfrekvens > 24, konfusion → indlæg
+9618	Stigende iltbehov → intensiv
+9619	SpO₂ ved gang noteret
+9620	Dosis justeret efter nyrefunktion
+9621	Kom igen ved åndenød, brystsmerter, konfusion
+9622	influenza
+9623	COVID
+9624	oseltamivir
+9625	Paxlovid
+9626	Malaria med organsvigt eller parasitæmi > 10 % (≥ 5 % hos ikke-immune)
+9627	2,4 mg/kg
+9628	artesunat i.v.
+9629	0, 12, 24 timer
+9630	de første tre doser
+9631	tjek det nu
+9632	Tykt og tyndt blodudstryg med % parasitæmi, hurtigtest
+9633	Blodsukker, blodgas, laktat
+9634	Hæmatologi, kreatinin, bilirubin
+9635	Graviditetstest, G6PD, vægt, besøgte lande
+9636	Enhver feber efter tropeophold er malaria, til tre udstryg er negative over 48-72 timer.
+9637	Uden forsinkelse
+9638	Artesunat · 2,4 mg/kg i.v. til tiden 0, 12 og 24 timer, derefter dagligt
+9639	Langsom bolus over 1-2 min, frisk opløst. Mindst 24 timer, højst 7 dage.
+9640	Haves artesunat ikke
+9641	Artemether · 3,2 mg/kg i.m., derefter 1,6 mg/kg dagligt
+9642	eller quinindihydrochlorid · 20 mg salt/kg i.v. over 4 timer, derefter 10 mg salt/kg hver 8. time
+9643	Quinin i glukose 5 %, hver dosis over 4 timer, med EKG. Ingen mætningsdosis ved nylig quinin eller mefloquin.
+9644	Derefter glukoseinfusion.
+9645	Shock eller mulig sepsis
+9646	Parasitæmi ≤ 1 % og spiser
+9647	Artemether-lumefantrin · 80/480 mg p.o.
+9648	Start 8-24 timer efter sidste artesunat: 0 og 8 timer, derefter to gange dagligt. 3 dage (WHO); falciparum 5 dage, 10 doser (CDC 2026).
+9649	At vente på arten før første dosis
+9650	Rigelig væske: lungeødem
+9651	Quinin som i.v. bolus: dødelig hypotension og hypoglykæmi
+9652	Alle → intensiv og infektionsmediciner
+9653	Anuri eller refraktær acidose → dialyse
+9654	Blodsukker hver 1.-4. time
+9655	Parasitæmi hver 12. time
+9656	Hb ugentligt i 4 uger: sen hæmolyse
+9657	Primaquin ved vivax eller ovale, efter G6PD
+9658	malaria
+9659	rejse
+9660	falciparum
+9661	Afrika
+9662	Trismus, rigiditet og smertefulde spasmer ved klar bevidsthed
+9663	Klinisk
+9664	ingen test bekræfter det
+9665	500 IE i.m.
+9666	humant immunglobulin
+9667	laryngospasme slår ihjel
+9668	Sår eller injektion, vaccinationsanamnese
+9669	Blodgas, CK, kreatinin, K⁺
+9670	Calcium: udeluk tetani
+9671	Antipsykotikum eller metoclopramid? Dystoni. Stryknin?
+9672	Klar bevidsthed med spasmer udløst af lyd eller berøring: tetanus, ikke epilepsi.
+9673	Roligt mørkt rum; luftvejsudstyr klar
+9674	Intubér tidligt, hvis spasmer påvirker respirationen; planlæg trakeostomi.
+9675	Neutralisér toksinet
+9676	Humant tetanusimmunglobulin · 500 IE i.m., enkeltdosis
+9677	Før du rører såret. Haves det ikke: IVIG 200-400 mg/kg.
+9678	Kontrollér spasmer
+9679	Diazepam · 5-10 mg langsomt i.v., gentag til effekt
+9680	eller midazolaminfusion, titreret på intensiv
+9681	Store døgndoser er almindelige.
+9682	Autonom storm eller vedvarende spasmer
+9683	Magnesiumsulfat · 5 g i.v. over 20 min, derefter 2-3 g/h
+9684	Reducér ved ophævet patellarrefleks eller nyresvigt.
+9685	Fjern kilden
+9686	Metronidazol · 500 mg i.v. hver 6. time, 7-10 dage
+9687	Hver over 20-30 min. Derefter bred debridering.
+9688	Vaccinér
+9689	Tetanusvaccine · 0,5 ml i.m.
+9690	Et andet sted; sygdommen giver ingen immunitet.
+9691	Propranolol alene mod hypertension: pludselig død
+9692	Magnesium med sedativa uden luftvejsberedskab
+9693	At debridere før immunglobulin
+9694	At udskrive trismus som et tandproblem
+9695	Utilstrækkelig ventilation → intubér, relaksér med et ikke-depolariserende middel
+9696	Reflekser og respirationsfrekvens hver time
+9697	Kontinuerligt blodtryk
+9698	CK og K⁺ dagligt
+9699	Vaccinationsserie planlagt
+9700	mundklemme
+9701	spasmer
+9702	opisthotonus
+9703	sår
+9704	Hiv-posteksponeringsprofylakse
+9705	Mulig hiv-eksposition for under 72 timer siden
+9706	derefter ingen effekt
+9707	28 dage
+9708	fuld kur
+9709	Første dosis nu
+9710	før prøvesvar
+9711	Ekspositionstype og tidspunkt
+9712	Kilde: status, virusmængde, behandling
+9713	Hiv-hurtigtest (antigen/antistof)
+9714	Kreatinin, levertal, hepatitis B og C
+9715	Graviditetstest; syfilis, gonoré, klamydia ved seksuel eksposition
+9716	Giv første dosis ved triagen, papirarbejdet senere.
+9717	Vand og sæbe; øjne eller mund med vand eller NaCl
+9718	Klem ikke, brug ikke klorin.
+9719	Er det indiceret?
+9720	Ja: anal, vaginal, kanyle- eller slimhindekontakt med blod eller genitalsekret fra positiv eller ukendt højrisikokilde. Nej: urin, spyt, intakt hud, eller seksuel kilde med umålelig virusmængde.
+9721	Førstevalg, 28 dage
+9722	Bictegravir/emtricitabin/tenofoviralafenamid · 50/200/25 mg p.o. dagligt
+9723	eller dolutegravir · 50 mg p.o. dagligt + tenofovirdisoproxil/emtricitabin · 300/200 mg p.o. dagligt (300 mg fumarat = 245 mg disoproxil)
+9724	CrCl < 50: undgå fuld dosis tenofovirdisoproxil. CrCl < 30: specialist.
+9725	Hepatitis B
+9726	Vaccine · 1 voksendosis i.m.
+9727	Hvis ikke immun. Tillæg hepatitis B-immunglobulin 0,06 ml/kg i.m., hvis kilden er positiv.
+9728	Seksuelt overgreb
+9729	Ceftriaxon · 500 mg i.m.
+9730	Metronidazol · 500 mg p.o. hver 12. time, 7 dage
+9731	Plus nødprævention.
+9732	Regime med to midler: brug tre
+9733	Calcium, jern, antacida samtidig: blokerer optagelsen
+9734	Brat ophør ved hepatitis B: opblussen
+9735	Graviditet, nyresygdom eller kilde med resistent virus → hiv-specialist nu
+9736	Første dosis taget
+9737	Alle 28 dage udleveret
+9738	Hivtest efter 4-6 og 12 uger
+9739	Tilbyd PrEP bagefter
+9740	stikuheld
+9741	seksuelt overgreb
+9742	hiv
+9743	PEP
+9744	eksposition
+9745	kondomet sprang
+9746	Øvre GI-blødning, ikke-varicøs
+9747	Hæmatemese eller melæna uden mistanke om portal hypertension
+9748	Hb < 7 g/dl
+9749	transfundér
+9750	endoskopi
+9751	Score 0-1
+9752	Glasgow-Blatchford: hjem
+9753	Puls, blodtryk, shock-indeks
+9754	Hæmatologi, karbamid, kreatinin, koagulation, laktat
+9755	Blodtype og forlig
+9756	EKG ved over 50 eller hjertesyg
+9757	NSAID, ASA, antikoagulantia, leversygdom?
+9758	Tidlig hæmoglobin kan være normal ved massiv blødning. Stol på puls og laktat.
+9759	To store PVK, fastende
+9760	Balanceret krystalloid · 500 ml i.v. ved hypotension
+9761	Derefter tidligt blod, ikke litervis af væske.
+9762	Transfundér
+9763	Erytrocytter · mål Hb 7-9 g/dl
+9764	Hjertesygdom: grænse 8 g/dl. Ekssangvinerende: massiv transfusion.
+9765	Syrehæmning
+9766	Pantoprazol · 80 mg i.v. over 5 min
+9767	Derefter 8 mg/h, eller 40 mg i.v. hver 12. time
+9768	80 mg i 100 ml NaCl 0,9 % = 0,8 mg/ml, 10 ml/h.
+9769	Tøm ventriklen
+9770	Erythromycin · 250 mg i.v. over 20-30 min
+9771	30-120 min før endoskopi. Tjek QT.
+9772	Pausér. Revertér kun ved livstruende blødning. Trombocytter < 50.000/mm³ og blødning: transfundér.
+9773	Endoskopi efter resuscitering
+9774	Inden for 24 timer; før, hvis ustabil trods resuscitering.
+9775	Tranexamsyre: ingen effekt, flere tromboser
+9776	At udskrive melæna, fordi Hb er normal
+9777	At udsætte endoskopi pga. INR < 2,5
+9778	At pausere ASA som sekundær profylakse i mere end 3-5 dage
+9779	Shock, fortsat hæmatemese → intensiv, endoskopi nu, intubér ved truet luftvej
+9780	Mislykket endoskopi → interventionsradiolog eller kirurg
+9781	Tidligere aortagraft → CT-angiografi, karkirurg
+9782	Hb hver 4.-6. time
+9783	Forligte portioner klar
+9784	Plan ved reblødning noteret
+9785	H. pylori-test bestilt
+9786	melæna
+9787	hæmatemese
+9788	mavesår
+9789	sort afføring
+9790	NSAID
+9791	Varicøs blødning
+9792	Øvre GI-blødning ved kendt eller mistænkt cirrose
+9793	Lægemiddel først
+9794	før endoskopi
+9795	≤ 12 timer
+9796	Hb 7-8 g/dl
+9797	overskrid ikke
+9798	Hæmatologi, koagulation, kreatinin, Na⁺, bilirubin
+9799	Laktat, bloddyrkning
+9800	Ascites? Diagnostisk punktur
+9801	Bevidsthed, Child-Pugh-score
+9802	Vasoaktivt middel og antibiotika på mistanke: begge mindsker dødeligheden.
+9803	Intubér ved massiv hæmatemese eller døsighed.
+9804	Restriktiv transfusion
+9805	Mål 7-8. Krystalloid 250-500 ml kun ved hypotension.
+9806	Vasoaktivt middel, ét af disse
+9807	Octreotid · 50 mcg i.v. bolus, derefter 50 mcg/h
+9808	eller terlipressin · 2 mg i.v. hver 4. time (1 mg hvis < 50 kg)
+9809	eller somatostatin · 250 mcg i.v. bolus, derefter 250 mcg/h
+9810	2-5 dage. Octreotid 500 mcg i 250 ml = 25 ml/h.
+9811	Ceftriaxon · 1 g i.v. hver 24. time, op til 7 dage
+9812	Før endoskopi
+9813	30-120 min før. Tjek QT.
+9814	Forebyg encefalopati
+9815	Lactulose · 30 ml p.o. eller i sonde hver 6.-8. time
+9816	Mål 2-3 bløde afføringer om dagen.
+9817	Overtransfusion: øger portaltrykket, reblødning
+9818	Plasma for at korrigere INR: nytteløst og øger volumen
+9819	Terlipressin ved SpO₂ < 90 %, koronar- eller ekstremitetsiskæmi: kontraindiceret
+9820	Betablokker under aktiv blødning
+9821	Alle → intensiv og endoskopi
+9822	Ukontrolleret → ballon ≤ 24 timer eller øsofagusstent, derefter TIPS
+9823	Child-Pugh C 10-13, eller B > 7 med aktiv blødning → forebyggende TIPS inden for 72 timer
+9824	SpO₂, EKG og Na⁺ under terlipressin
+9825	Betablokker planlagt efter dag 2-5
+9826	cirrose
+9827	varicer
+9828	portal hypertension
+9829	Nedre GI-blødning
+9830	Frisk blod eller koagler per rectum
+9831	Shock-indeks ≥ 1
+9832	CT-angiografi nu
+9833	Oakland ≤ 8
+9834	sikker at sende hjem
+9835	1 af 7
+9836	har øvre GI-kilde
+9837	Rektal eksploration og anoskopi
+9838	Hæmatologi, kreatinin, koagulation, laktat
+9839	NSAID, trombocythæmmer, antikoagulantia?
+9840	Rødt blod med hypotension: tænk øvre GI først, og led efter den.
+9841	Erytrocytter tidligt
+9842	Derefter CT-angiografi under blødning, embolisering hvis positiv.
+9843	Hjertesygdom: < 8 g/dl.
+9844	Mistanke om øvre kilde
+9845	Gastroskopi først.
+9846	Pausér. Livstruende: revertér efter kortet om revertering af antikoagulantia.
+9847	Stabil, indlagt: koloskopi
+9848	Macrogol · 4 l p.o. over 3-4 timer
+9849	Ikke akut: under indlæggelsen. Risiko for opkastning: i sonde, hovedet hævet.
+9850	Oakland ≤ 8, blødning stoppet
+9851	Hjem; ambulant koloskopi inden for 2 uger ved over 50 år eller alarmsymptomer.
+9852	At give hæmorider skylden uden undersøgelse
+9853	Tranexamsyre: ingen effekt
+9854	At genoptage NSAID efter divertikelblødning
+9855	Uforholdsmæssige smerter plus blod: iskæmi, CT nu
+9856	Shock-indeks ≥ 1 eller > 4 portioner → intensiv og interventionsradiolog
+9857	Aortagraft → karkirurg
+9858	Mislykket embolisering → kirurg
+9859	Hb hver 6. time
+9860	Afføringer registreret
+9861	ASA som sekundær profylakse fortsat
+9862	Dato for genoptagelse af antikoagulantia, normalt senest dag 7
+9863	rektalblødning
+9864	hæmatokezi
+9865	divertikler
+9866	hæmorider
+9867	colitis
+9868	Akut pankreatitis
+9869	Epigastriesmerter med lipase ≥ 3 gange normalen
+9870	2 af 3
+9871	smerter, lipase × 3, billeddiagnostik
+9872	1,5 ml/kg/h
+9873	væske, ikke mere
+9874	begynd at spise
+9875	Lipase (én gang: gentag ikke)
+9876	Levertal, bilirubin, calcium, triglycerider
+9877	Hæmatologi, karbamid, kreatinin, blodgas med laktat
+9878	Ultralyd af galdeveje
+9879	EKG; røntgen af thorax
+9880	Sværhedsgraden afgøres over 48 timer, ikke af lipaseværdien. Følg karbamid, hæmatokrit og respiration.
+9881	Væske, moderat
+9882	Ringer-laktat · 10 ml/kg i.v. over 2 timer ved dehydrering
+9883	Derefter 1,5 ml/kg/h i.v.
+9884	Revurdér efter 12, 24, 48 timer. Stop ved overhydrering.
+9885	Paracetamol · 1 g i.v. hver 6. time
+9886	Morfin · 2-4 mg i.v. hver 5.-10. min, titrér
+9887	Opioider er sikre her.
+9888	Ondansetron · 4 mg i.v. hver 8. time
+9889	Tidlig ernæring
+9890	Fedtfattig fast kost efter tolerance. Ikke muligt dag 3-5: nasogastrisk sonde, ikke parenteralt.
+9891	Kolangitis
+9892	ERCP inden for 24 timer.
+9893	Triglycerider > 1000 mg/dl (11,3 mmol/l)
+9894	Hurtigtvirkende insulin · 0,1 IE/kg/h i.v. + glukose 5-10 %
+9895	Ved hyperglykæmi eller svær. K⁺ og blodsukker hver time.
+9896	Aggressiv hydrering: respirationssvigt uden gevinst
+9897	Profylaktisk antibiotika, også ved nekrose
+9898	CT på dag 1, hvis diagnosen er klar
+9899	At overse inferiort infarkt, perforeret ulcus, aneurisme
+9900	Organsvigt > 48 timer, SpO₂ < 90 %, shock → intensiv
+9901	Galdesten → kirurg: kolecystektomi under samme indlæggelse
+9902	Karbamid, hæmatokrit, kreatinin efter 12-24 timer
+9903	SpO₂ hver 4. time
+9904	Tromboseprofylakse startet
+9905	epigastriesmerter
+9906	lipase
+9907	Akut gastroenteritis med dehydrering
+9908	Akut diarré og opkastning med væsketab
+9909	P.o. først
+9910	hvis patienten kan synke
+9911	Blod eller feber
+9912	dyrkning, ingen loperamid
+9913	Lav diurese
+9914	moderat dehydrering
+9915	Værdier, vægt
+9916	K⁺, Na⁺, kreatinin ved moderat dehydrering eller ældre
+9917	Fæcesdyrkning/PCR ved blod, feber, > 7 dage eller udbrud
+9918	Antibiotika de seneste 3 måneder? C. difficile
+9919	Opkastning uden diarré: ileus, infarkt, ketoacidose, graviditet?
+9920	Oral rehydreringsvæske · 2-4 l over 4 timer i små slurke
+9921	Derefter 200-400 ml efter hver tynd afføring.
+9922	Ondansetron · 4-8 mg p.o. eller 4 mg i.v. over 2-5 min
+9923	Prøv p.o. igen efter 20-30 min.
+9924	Svær eller shock
+9925	Ringer-laktat · 30 ml/kg i.v. på 30 min
+9926	Derefter 70 ml/kg over 2,5 timer
+9927	Koleralignende tab. Ældre eller hjertesyge: boli à 500 ml og revurdér.
+9928	Kaliumchlorid · 20-40 mEq p.o.
+9929	Ved < 3,0: i.v., ≤ 10 mEq/h.
+9930	Vandig, ingen feber eller blod
+9931	Loperamid · 4 mg p.o., derefter 2 mg efter hver afføring
+9932	Højst 16 mg/døgn, 2 dage.
+9933	Dysenteri eller svær rejsediarré
+9934	Azithromycin · 1 g p.o. enkeltdosis, eller 500 mg dagligt i 3 dage
+9935	Antibiotika eller loperamid ved mistanke om STEC (E. coli O157): hæmolytisk uræmisk syndrom
+9936	At kalde smerter hos ældre gastroenteritis: iskæmi
+9937	ACE-hæmmer, diuretikum, metformin, SGLT2 fortsat under dehydrering
+9938	Shock, fordoblet kreatinin, Na⁺ < 125 eller kan ikke drikke → indlæg
+9939	Bræthårdt eller meget smertefuldt abdomen → kirurg
+9940	Har drukket ≥ 500 ml uden opkastning
+9941	Har haft vandladning
+9942	Kom igen ved blod, besvimelse, ingen urin i 8 timer
+9943	madforgiftning
+9944	Clostridioides difficile-infektion
+9945	≥ 3 tynde afføringer på 24 timer med positiv C. difficile-test
+9946	≥ 15.000/mm³
+9947	leukocytter: svær
+9948	> 1,5 mg/dl
+9949	kreatinin: svær
+9950	Ileus, shock
+9951	fulminant
+9952	Toksin/PCR i fæces: kun uformet afføring, ingen laksantia
+9953	Hæmatologi, kreatinin, laktat, albumin
+9954	CT af abdomen ved udspiling eller smerter
+9955	Antibiotika de seneste 3 måneder, PPI
+9956	Meget høje leukocytter på antibiotika: tænk C. difficile, også uden diarré.
+9957	Stop om muligt det udløsende antibiotikum
+9958	Revurdér PPI.
+9959	Første episode, svær eller ej
+9960	Fidaxomicin · 200 mg p.o. hver 12. time, 10 dage
+9961	eller vancomycin · 125 mg p.o. hver 6. time, 10 dage
+9962	Haves ingen af dem, ikke svær
+9963	Metronidazol · 500 mg p.o. hver 8. time, 10-14 dage
+9964	Fulminant: hypotension, ileus, megacolon
+9965	Vancomycin · 500 mg p.o. eller i sonde hver 6. time
+9966	Metronidazol · 500 mg i.v. hver 8. time
+9967	Ileus: tillæg vancomycin 500 mg i 100 ml NaCl 0,9 % rektalt hver 6. time.
+9968	Recidiv
+9969	eller vancomycin i aftrappende doser
+9970	Derefter infektionsmediciner: fæcestransplantation.
+9971	Dehydrering
+9972	Balanceret krystalloid · 500-1000 ml i.v.
+9973	Korrigér K⁺ og Mg²⁺.
+9974	Vancomycin i.v.: når ikke colon
+9975	Loperamid eller opioider ved svær sygdom: megacolon
+9976	Håndsprit dræber ikke sporer: vand og sæbe
+9977	At teste igen for helbredelse
+9978	Fulminant, laktat > 2,2 mmol/l eller leukocytter > 50.000 → intensiv og kirurg
+9979	Colon > 6 cm eller peritonitis → kirurg nu
+9980	Enestue, handsker og kittel
+9981	Antal afføringer og abdomen dagligt
+9982	Kreatinin efter 24 timer
+9983	C. diff
+9984	antibiotika
+9985	megacolon
+9986	hospital
+9987	Spontan bakteriel peritonitis
+9988	Cirrose med ascites og enhver forværring
+9989	≥ 250/mm³
+9990	neutrofile i ascites
+9991	forebygger nyresvigt
+9992	Punktér alle
+9993	indlagt med ascites
+9994	Ascitespunktur nu: celletælling, dyrkning, albumin, protein
+9995	Ascites i bloddyrkningskolber ved sengen
+9996	Bloddyrkning, kreatinin, Na⁺, bilirubin
+9997	Hæmatologi, koagulation
+9998	Hver tredje har hverken feber eller smerter. Konfusion eller højere kreatinin kan være eneste tegn.
+9999	Punktur før antibiotika, samme time
+10000	Høj INR eller lave trombocytter er ingen hindring; plasma unødvendig.
+10001	Samfundserhvervet
+10002	Ceftriaxon · 2 g i.v. hver 24. time
+10003	eller cefotaxim · 2 g i.v. hver 8. time
+10004	5-7 dage.
+10005	Nosokomiel, nylig antibiotika eller shock
+10006	Tillæg vancomycin 25-30 mg/kg i.v. ved MRSA-risiko.
+10007	Albumin 20 % · 1,5 g/kg i.v. inden for 6 timer
+10008	Dag 3: 1 g/kg i.v.
+10009	70 kg: 105 g = 525 ml, derefter 70 g. Langsomt; hold øje med lungeødem.
+10010	Diuretika, NSAID, ACE-hæmmer; pausér betablokker ved systolisk < 90 mmHg.
+10011	Bagefter: profylakse
+10012	Ciprofloxacin · 500 mg p.o. dagligt
+10013	Langvarigt, ved hepatolog.
+10014	At undlade punktur, fordi INR er 2,5
+10015	Aminoglykosid: nyresvigt
+10016	Flere bakterier, glukose < 50 mg/dl eller protein > 1 g/dl: perforation, CT
+10017	Shock, stigende kreatinin, encefalopati ≥ grad 3 → intensiv
+10018	Mistanke om sekundær peritonitis → kirurg og CT
+10019	Første episode → transplantationsvurdering
+10020	Ny punktur efter 48 timer: neutrofile faldet ≥ 25 %
+10021	Albumin dag 3 ordineret
+10022	Lactulose ved encefalopati
+10023	ascites
+10024	Hepatisk encefalopati
+10025	Cirrose med konfusion, asterixis eller koma
+10026	Find udløseren
+10027	9 af 10 har en
+10028	2-3 afføringer/dag
+10029	mål for lactulose
+10030	beskyt luftvejen
+10031	Na⁺, K⁺, kreatinin, hæmatologi, koagulation
+10032	Ascitespunktur ved ascites
+10033	Rektal eksploration: blod, obstipation
+10034	CT af cerebrum ved første episode, fald, fokalt tegn eller manglende bedring
+10035	Ammoniak stiller ikke diagnosen; en normal værdi får dig til at lede efter en anden årsag.
+10036	Grad 3-4 eller opkastning: hovedet hævet, overvej intubation.
+10037	Blødning, infektion, obstipation, sedativa, diuretika, lavt K⁺ eller Na⁺.
+10038	Lactulose · 30 ml (20 g) p.o. hver 1.-2. time til afføring
+10039	Derefter 15-30 ml hver 8.-12. time
+10040	Kan ikke synke
+10041	Lactuloseklyx · 300 ml i 700 ml vand, holdes 30-60 min
+10042	Gentag hver 4.-6. time. Eller i ventrikelsonde.
+10043	Anden episode eller langsom respons
+10044	Tillæg rifaximin · 550 mg p.o. hver 12. time
+10045	Eller 400 mg hver 8. time, efter lokalt præparat.
+10046	Kaliumchlorid · 40 mEq p.o.
+10047	Ved K⁺ < 3,5. Thiamin ved alkohol eller underernæring.
+10048	Benzodiazepin mod agitation: koma; ved fare haloperidol 0,5-1 mg med QT-kontrol
+10049	For meget lactulose: dehydrering, hypernatriæmi, forværring
+10050	Proteinrestriktion: skadelig
+10051	At antage leveren: subduralt hæmatom, hypoglykæmi, Wernicke, alkoholabstinenser
+10052	Grad 3-4 → intensiv
+10053	Ingen bedring på 24-48 timer → CT af cerebrum og genovervej
+10054	Recidiverende → hepatolog, transplantation
+10055	Afføringer talt
+10056	Orientering og asterixis hver vagt
+10057	Na⁺ og K⁺ dagligt
+10058	Pårørende kender målet for lactulose; ingen bilkørsel
+10059	asterixis
+10060	ammoniak
+10061	flapping tremor
+10062	Akut leversvigt
+10063	Ikterus, INR ≥ 1,5 og encefalopati uden kendt cirrose
+10064	INR ≥ 1,5
+10065	plus enhver konfusion
+10066	Tidlig NAC
+10067	også ved ukendt årsag
+10068	Transplantation
+10069	ring i dag
+10070	INR, blodsukker, blodgas med laktat, ammoniak
+10071	Levertal, bilirubin, kreatinin, fosfat
+10072	Paracetamolkoncentration, toksikologi, graviditetstest
+10073	Hepatitis A, B, E, HSV; autoantistoffer, ceruloplasmin
+10074	Dopplerultralyd af leveren
+10075	INR er din prognose: ingen plasma, medmindre der er blødning.
+10076	150 mg/kg i.v. over 1 time
+10077	Derefter 50 mg/kg over 4 timer
+10078	Derefter 100 mg/kg over 16 timer
+10079	I 200, 500 og 1000 ml glukose 5 %. Vægtloft 110 kg. Fortsæt den sidste hastighed til INR < 2.
+10080	Mål 140-180 mg/dl (7,8-10 mmol/l). Mål hver time.
+10081	Encefalopati grad 3-4: intubér
+10082	NaCl 3 % · for at holde Na⁺ 145-150 mEq/l
+10083	Hovedgærde 30°, minimal stimulation.
+10084	Dilateret pupil, strækkekramper
+10085	Mannitol 20 % · 0,5-1 g/kg i.v. over 15-20 min
+10086	Ved osmolalitet < 320 mOsm/kg og diurese til stede.
+10087	Derefter hydrocortison 50 mg hver 6. time ved refraktær hypotension.
+10088	Ammoniak > 150 mikromol/l eller anuri
+10089	Tidlig kontinuerlig dialyse (CRRT).
+10090	Profylaktisk plasma: skjuler prognosen
+10091	Sedativa mod tidlig agitation
+10092	At overse hypoglykæmi: den recidiverer
+10093	Alle → intensiv og transplantationscenter i dag
+10094	Paracetamol: pH < 7,3 efter væske, eller INR > 6,5 + kreatinin > 3,4 mg/dl (300 mikromol/l) + grad 3-4 → akut transplantationsliste
+10095	Blodsukker og neurologisk undersøgelse hver time
+10096	INR, laktat hver 6. time
+10097	Fosfat, K⁺ erstattet
+10098	Overflyt før grad 3
+10099	paracetamol
+10100	svampe
+10101	koagulopati
+10102	Svær alkoholisk hepatitis
+10103	Nylig ikterus ved stort alkoholforbrug, diskriminantfunktion ≥ 32
+10104	diskriminantfunktion: svær
+10105	MELD > 20
+10106	overvej prednisolon
+10107	Dag 7
+10108	Lille-score: stop eller fortsæt
+10109	Bilirubin, ASAT, ALAT (ASAT/ALAT > 1,5, begge < 400)
+10110	INR/protrombintid, kreatinin, hæmatologi
+10111	Blod- og urindyrkning, røntgen af thorax, ascitespunktur
+10112	Ultralyd; hepatitis B, C, hiv
+10113	Sidste genstand og abstinenstegn
+10114	Feber og høje leukocytter kan skyldes selve hepatitten: dyrk før steroid.
+10115	Diskriminantfunktion
+10116	4,6 × (protrombintid − kontrol, i s) + bilirubin i mg/dl.
+10117	Vitaminer før glukose
+10118	Thiamin · 200-500 mg i.v. dagligt
+10119	Folsyre · 1 mg p.o. dagligt
+10120	Wernicke-tegn: 500 mg i.v. hver 8. time.
+10121	Abstinenser
+10122	Lorazepam · 1-2 mg p.o. eller i.v., efter CIWA-Ar-score
+10123	Foretrækkes frem for diazepam.
+10124	Svær og ingen kontraindikation
+10125	Prednisolon · 40 mg p.o. dagligt, 28 dage
+10126	eller methylprednisolon · 32 mg i.v. dagligt
+10127	Stop på dag 7 ved Lille > 0,45. Sammen med hepatolog.
+10128	Kan lægges til prednisolon
+10129	Acetylcystein · i.v. i 5 dage
+10130	Efter lokal instruks.
+10131	Ernæring
+10132	30-35 kcal/kg/døgn og protein 1,2-1,5 g/kg/døgn; sonde ved dårligt indtag.
+10133	Steroid ved ukontrolleret infektion, aktiv GI-blødning, kreatinin > 2,5 mg/dl eller ubehandlet hepatitis B
+10134	ALAT > 400: led efter en anden årsag
+10135	NSAID, aminoglykosider, for meget diuretika: nyresvigt
+10136	Encefalopati, nyrepåvirkning eller MELD > 30 → intensiv eller leverafsnit
+10137	Ingen respons på dag 7 → tidlig transplantation eller palliativt team
+10138	Kreatinin og Na⁺ dagligt
+10139	Lille-dato i journalen
+10140	Alkoholbehandling startet før udskrivelse
+10141	hepatitis
+10142	Maddrey
+10143	lever
+10144	Vedvarende opkastning
+10145	Opkastning, der ikke stopper: behandl den, og find årsagen
+10146	QT først
+10147	før andet lægemiddel
+10148	Ikke en diagnose
+10149	Lavt K⁺, Mg²⁺
+10150	erstat begge
+10151	EKG: QT og iskæmi
+10152	Blodsukker, ketonstoffer, K⁺, Na⁺, kreatinin, blodgas
+10153	Lipase, levertal, calcium
+10154	Abdomen, hernieporte, hovedpine, medicin, cannabis
+10155	Før du skriver gastroenteritis: udeluk infarkt, ketoacidose, ileus, graviditet, forhøjet intrakranielt tryk og forgiftning.
+10156	Balanceret krystalloid eller NaCl 0,9 % · 1 l i.v. over 1 time
+10157	Langsommere ved hjerte- eller nyreinsufficiens.
+10158	Kan gentages én gang efter 15-30 min. P.o./smeltetablet 4-8 mg.
+10159	Andetvalg, anden klasse
+10160	Metoclopramid · 10 mg i.v. over 15 min
+10161	Højst 30 mg/døgn. Ikke ved ileus eller Parkinson.

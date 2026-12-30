@@ -1,0 +1,1195 @@
+[
+{
+"id": "d001",
+"n": "Adrenalină",
+"alt": "Epinefrină",
+"c": "resus",
+"amp": "Fiolă 1 mg/1 ml (1 mg/ml)",
+"use": "Stop cardiac, anafilaxie, șoc",
+"dose": [
+"Stop cardiac: 1 mg i.v. la 3-5 min",
+"Anafilaxie: 0,5 mg i.m. în coapsă, anterolateral, treimea medie; repetă la 5 min",
+"Șoc sau anafilaxie refractară: 0,05-1 mcg/kg/min în perfuzie i.v."
+],
+"dil": "Perfuzie: 4 mg în glucoză 5%, volum final 250 ml (16 mcg/ml)",
+"rate": "0,05-1 mcg/kg/min",
+"max": "Titrează după efect",
+"warn": "În anafilaxia cu puls, prima doză este i.m. Un bolus de 1 mg i.v. la un pacient cu puls poate ucide."
+},
+{
+"id": "d002",
+"n": "Noradrenalină",
+"alt": "Norepinefrină",
+"c": "resus",
+"amp": "Fiolă 4 mg/4 ml (1 mg/ml)",
+"use": "Șoc septic, vasodilatator și cardiogen",
+"dose": [
+"Începe cu 0,05-0,1 mcg/kg/min i.v.",
+"Titrează la 2-5 min până la TAM ≥ 65 mmHg"
+],
+"dil": "Perfuzie: 8 mg în glucoză 5%, volum final 250 ml (32 mcg/ml)",
+"rate": "0,05-1 mcg/kg/min",
+"max": "Titrează după efect",
+"warn": "Verifică pe etichetă dacă e bază sau tartrat: 2 mg tartrat = 1 mg bază. Se poate începe periferic pe o venă bună, cu atenție la extravazare."
+},
+{
+"id": "d003",
+"n": "Vasopresină",
+"alt": "Argipresină",
+"c": "resus",
+"amp": "Fiolă 20 UI/1 ml",
+"use": "Șoc septic necontrolat cu noradrenalină",
+"dose": [
+"Adaugă 0,03 UI/min i.v. când noradrenalina ajunge la 0,25-0,5 mcg/kg/min"
+],
+"dil": "Perfuzie: 20 UI în NaCl 0,9%, volum final 100 ml (0,2 UI/ml)",
+"rate": "0,01-0,04 UI/min, doză fixă",
+"max": "0,04 UI/min",
+"warn": "Nu se dozează pe kg. Dozele mai mari dau ischemie coronariană, digitală și mezenterică."
+},
+{
+"id": "d004",
+"n": "Dopamină",
+"alt": "",
+"c": "resus",
+"amp": "Fiolă 200 mg/5 ml (40 mg/ml)",
+"use": "Bradicardie cu hipotensiune; vasopresor de linia a doua",
+"dose": [
+"Bradicardie sau șoc: 5-20 mcg/kg/min i.v., titrează"
+],
+"dil": "Perfuzie: 400 mg în glucoză 5%, volum final 250 ml (1,6 mg/ml)",
+"rate": "5-20 mcg/kg/min",
+"max": "20 mcg/kg/min",
+"warn": "Mai multe aritmii decât noradrenalina. Doza mică nu protejează rinichiul."
+},
+{
+"id": "d005",
+"n": "Dobutamină",
+"alt": "",
+"c": "resus",
+"amp": "Flacon 250 mg/20 ml (12,5 mg/ml)",
+"use": "Șoc cardiogen, debit cardiac scăzut",
+"dose": [
+"Începe cu 2-5 mcg/kg/min i.v., titrează la 10 min"
+],
+"dil": "Perfuzie: 250 mg în glucoză 5%, volum final 250 ml (1 mg/ml)",
+"rate": "2-20 mcg/kg/min",
+"max": "20 mcg/kg/min",
+"warn": "Vasodilată: dacă TAs < 90 mmHg, pornește întâi noradrenalina. Tahicardie și aritmii."
+},
+{
+"id": "d006",
+"n": "Milrinonă",
+"alt": "",
+"c": "resus",
+"amp": "Fiolă 10 mg/10 ml (1 mg/ml)",
+"use": "Debit cardiac scăzut, mai ales sub betablocant",
+"dose": [
+"0,375-0,75 mcg/kg/min i.v., de obicei fără doză de încărcare",
+"Insuficiență renală severă: începe cu 0,2 mcg/kg/min"
+],
+"dil": "Perfuzie: 20 mg (20 ml) + 80 ml glucoză 5%, volum final 100 ml (0,2 mg/ml)",
+"rate": "0,375-0,75 mcg/kg/min",
+"max": "0,75 mcg/kg/min",
+"warn": "Hipotensiune și aritmii. Se acumulează în insuficiența renală, iar efectul durează ore."
+},
+{
+"id": "d007",
+"n": "Levosimendan",
+"alt": "",
+"c": "resus",
+"amp": "Flacon 12,5 mg/5 ml (2,5 mg/ml)",
+"use": "Insuficiență cardiacă acut decompensată cu debit scăzut",
+"dose": [
+"0,1 mcg/kg/min i.v. timp de 24 h",
+"Dacă apare hipotensiune: 0,05 mcg/kg/min"
+],
+"dil": "Perfuzie: 12,5 mg în glucoză 5%, volum final 250 ml (50 mcg/ml)",
+"rate": "0,05-0,2 mcg/kg/min",
+"max": "0,2 mcg/kg/min timp de 24 h",
+"warn": "Evită în hipotensiune severă sau ClCr < 30 ml/min. Fără doză de încărcare în UPU. Efectul durează zile."
+},
+{
+"id": "d008",
+"n": "Izoprenalină",
+"alt": "Izoproterenol",
+"c": "resus",
+"amp": "Fiolă 0,2 mg/1 ml",
+"use": "Bradicardie sau bloc AV refractar la atropină; torsada pauzo-dependentă",
+"dose": [
+"2-10 mcg/min i.v., titrează după alura ventriculară"
+],
+"dil": "Perfuzie: 1 mg în glucoză 5%, volum final 250 ml (4 mcg/ml)",
+"rate": "2-10 mcg/min",
+"max": "10 mcg/min (specialiștii până la 20 mcg/min)",
+"warn": "Crește consumul miocardic de oxigen: evită în ischemia acută. Contraindicată în QT lung congenital."
+},
+{
+"id": "d009",
+"n": "Fenilefrină",
+"alt": "",
+"c": "resus",
+"amp": "Fiolă 10 mg/1 ml",
+"use": "Hipotensiune prin anestezie sau vasodilatație, punte până la noradrenalină",
+"dose": [
+"Bolus: 50-200 mcg i.v. la 2-5 min",
+"Perfuzie: 10-200 mcg/min i.v."
+],
+"dil": "10 mg în NaCl 0,9%, volum final 100 ml (100 mcg/ml), pentru bolus sau perfuzie",
+"rate": "Bolus în 20-30 s. Perfuzie 10-200 mcg/min",
+"max": "200 mcg/min",
+"warn": "Fiola conține de 100 de ori doza de bolus: niciodată nediluată. Bradicardie reflexă."
+},
+{
+"id": "d010",
+"n": "Atropină",
+"alt": "",
+"c": "resus",
+"amp": "Fiolă 1 mg/1 ml (și 0,5 mg/1 ml)",
+"use": "Bradicardie simptomatică, intoxicație cu organofosforice",
+"dose": [
+"Bradicardie: 1 mg i.v. la 3-5 min",
+"Organofosforice: 1-3 mg i.v., dublează doza la 5 min până se curăță plămânii"
+],
+"dil": "Nediluată",
+"rate": "Bolus i.v. rapid",
+"max": "3 mg în bradicardie; fără maximum în organofosforice",
+"warn": "Inutilă în blocul infranodal și în transplantul cardiac: treci la pacing. Dozele < 0,5 mg pot rări și mai mult ritmul."
+},
+{
+"id": "d011",
+"n": "Bicarbonat de sodiu",
+"alt": "",
+"c": "resus",
+"amp": "Flacon 8,4% 50 ml (50 mEq, 1 mEq/ml)",
+"use": "Intoxicație cu triciclice cu QRS larg, hiperpotasemie cu acidoză, acidoză metabolică severă",
+"dose": [
+"Triciclice: 1-2 mEq/kg i.v. bolus, repetă până la QRS < 100 ms sau pH 7,50-7,55",
+"pH ≤ 7,20 cu leziune renală acută: 60-125 mEq i.v. în 30 min, repetă după gazometrie"
+],
+"dil": "Bolus: nediluat. În acidoză: diluează 1:1 cu apă pentru preparate injectabile (4,2%). Perfuzie: 150 mEq (150 ml) + 850 ml glucoză 5%, volum final 1 litru (150 mEq/l)",
+"rate": "Bolus în 1-5 min. Perfuzie 150-250 ml/h",
+"max": "Oprește la pH 7,55",
+"warn": "Hipopotasemie, hipocalcemie, încărcare cu sodiu. Niciodată pe aceeași linie cu calciu sau catecolamine. Necesită ventilație adecvată."
+},
+{
+"id": "d012",
+"n": "Amiodaronă",
+"alt": "",
+"c": "cardio",
+"amp": "Fiolă 150 mg/3 ml (50 mg/ml)",
+"use": "FV sau TV fără puls, TV stabilă, fibrilație atrială în insuficiența cardiacă",
+"dose": [
+"Stop cardiac: 300 mg i.v. bolus după al 3-lea șoc, apoi 150 mg după al 5-lea",
+"Aritmie stabilă: 150 mg i.v. în 10 min, se poate repeta, apoi 1 mg/min timp de 6 h, apoi 0,5 mg/min timp de 18 h"
+],
+"dil": "Încărcare: 150 mg în 100 ml glucoză 5%. Perfuzie: 900 mg în glucoză 5%, volum final 500 ml (1,8 mg/ml)",
+"rate": "Încărcare în minimum 10 min. Apoi 1 mg/min, apoi 0,5 mg/min",
+"max": "2,2 g în 24 h",
+"warn": "Doar în glucoză 5%. Contraindicată în fibrilația atrială preexcitată și în torsade. Hipotensiune dacă se dă repede. Flebită: cateter central dacă e de durată."
+},
+{
+"id": "d013",
+"n": "Adenozină",
+"alt": "",
+"c": "cardio",
+"amp": "Flacon 6 mg/2 ml (3 mg/ml)",
+"use": "Tahicardie supraventriculară regulată cu QRS îngust",
+"dose": [
+"6 mg i.v. bolus rapid",
+"Fără răspuns în 1-2 min: 12 mg, se poate repeta 12 mg o dată"
+],
+"dil": "Nediluată, urmată imediat de bolus de 20 ml NaCl 0,9%",
+"rate": "Bolus în 1-2 s pe o venă proximală mare",
+"max": "12 mg pe doză (18 mg în unele ghiduri)",
+"warn": "Contraindicată în astmul sever și în tahicardia neregulată cu QRS larg. Începe cu 3 mg dacă ia dipiridamol sau carbamazepină, are transplant cardiac sau cateter central."
+},
+{
+"id": "d014",
+"n": "Lidocaină",
+"alt": "Xilină",
+"c": "cardio",
+"amp": "Fiolă 2% (20 mg/ml), fără conservant",
+"use": "FV sau TV fără puls, tahicardie ventriculară stabilă, anestezie locală",
+"dose": [
+"Stop cardiac: 1-1,5 mg/kg i.v., apoi 0,5-0,75 mg/kg la 5-10 min",
+"TV stabilă: 1-1,5 mg/kg i.v. în 2-3 min, apoi 1-4 mg/min",
+"Local: până la 4,5 mg/kg simplă, 7 mg/kg cu adrenalină"
+],
+"dil": "Bolus: nediluată. Perfuzie: 1 g în glucoză 5%, volum final 250 ml (4 mg/ml)",
+"rate": "1-4 mg/min",
+"max": "3 mg/kg i.v. în total ca bolusuri; local 300 mg simplă, 500 mg cu adrenalină",
+"warn": "Nu da niciodată i.v. forma cu adrenalină. Furnicături periorale, somnolență sau convulsii → oprește: toxicitate."
+},
+{
+"id": "d015",
+"n": "Procainamidă",
+"alt": "",
+"c": "cardio",
+"amp": "Flacon 1 g/10 ml (100 mg/ml)",
+"use": "TV monomorfă stabilă, fibrilație atrială preexcitată",
+"dose": [
+"10-17 mg/kg i.v. cu 20-50 mg/min",
+"Apoi 1-4 mg/min"
+],
+"dil": "1 g în NaCl 0,9%, volum final 100 ml (10 mg/ml)",
+"rate": "20-50 mg/min (2-5 ml/min)",
+"max": "17 mg/kg",
+"warn": "Oprește dacă QRS se lărgește > 50%, apare hipotensiune sau cedează aritmia. Evită în QT lung și insuficiență cardiacă."
+},
+{
+"id": "d016",
+"n": "Digoxină",
+"alt": "",
+"c": "cardio",
+"amp": "Fiolă 0,5 mg/2 ml (0,25 mg/ml)",
+"use": "Fibrilație atrială cu alură rapidă și insuficiență cardiacă sau tensiune mică",
+"dose": [
+"0,5 mg i.v., apoi 0,25 mg i.v. la 6 h",
+"Vârstnici sau insuficiență renală: redu doza la jumătate"
+],
+"dil": "0,5 mg în 50 ml NaCl 0,9%",
+"rate": "În 15-30 min",
+"max": "1,5 mg în 24 h",
+"warn": "Corectează întâi K⁺ și Mg²⁺. Efectul apare în ore. Contraindicată în fibrilația atrială preexcitată."
+},
+{
+"id": "d017",
+"n": "Metoprolol",
+"alt": "",
+"c": "cardio",
+"amp": "Fiolă 5 mg/5 ml (1 mg/ml)",
+"use": "Fibrilație sau flutter atrial, tahicardie supraventriculară",
+"dose": [
+"2,5-5 mg i.v. în 2 min, repetă la 5 min"
+],
+"dil": "Nediluată",
+"rate": "Fiecare 5 mg în 2-5 min",
+"max": "15 mg i.v.",
+"warn": "Evită în insuficiență cardiacă decompensată, astm, bloc AV, șoc sau fibrilație atrială preexcitată. Nu asocia cu verapamil sau diltiazem i.v."
+},
+{
+"id": "d018",
+"n": "Esmolol",
+"alt": "",
+"c": "cardio",
+"amp": "Flacon 100 mg/10 ml (10 mg/ml); pungă 2500 mg/250 ml",
+"use": "Disecție de aortă, tahicardie supraventriculară, urgență hipertensivă",
+"dose": [
+"Încărcare: 500 mcg/kg i.v. în 1 min",
+"Apoi 50 mcg/kg/min, crește cu câte 50 la 4-5 min"
+],
+"dil": "Perfuzie: 2500 mg în 250 ml, pungă gata de folosit (10 mg/ml)",
+"rate": "50-300 mcg/kg/min",
+"max": "200 mcg/kg/min pentru controlul frecvenței, 300 mcg/kg/min pentru hipertensiune",
+"warn": "În disecție se dă înaintea oricărui vasodilatator. Hipotensiunea cedează la 10-30 min după oprire. Dacă nu ai, folosește labetalol."
+},
+{
+"id": "d019",
+"n": "Propranolol",
+"alt": "",
+"c": "cardio",
+"amp": "Fiolă 1 mg/1 ml; comprimat 40 mg",
+"use": "Criză tireotoxică, tahicardie tireotoxică",
+"dose": [
+"Criză tireotoxică: 60-80 mg p.o. la 4-6 h",
+"Dacă nu se poate p.o.: 0,5-1 mg i.v. lent, repetă la 5 min la nevoie"
+],
+"dil": "Nediluată",
+"rate": "I.v. cel mult 1 mg/min",
+"max": "I.v. 3 mg inițial, cu monitorizare EKG",
+"warn": "Contraindicat în astm. În insuficiența cardiacă cu debit scăzut folosește esmolol, în ATI."
+},
+{
+"id": "d020",
+"n": "Diltiazem",
+"alt": "",
+"c": "cardio",
+"amp": "Flacon 25 mg/5 ml (5 mg/ml)",
+"use": "Fibrilație sau flutter atrial, tahicardie supraventriculară",
+"dose": [
+"0,25 mg/kg i.v. în 2 min",
+"După 15 min, la nevoie: 0,35 mg/kg i.v. în 2 min",
+"Apoi 5-15 mg/h"
+],
+"dil": "Bolus: nediluat. Perfuzie: 125 mg (25 ml) + 100 ml glucoză 5%, volum final 125 ml (1 mg/ml)",
+"rate": "5-15 mg/h",
+"max": "15 mg/h, până la 24 h",
+"warn": "Contraindicat în fracție de ejecție redusă, FA preexcitată și tahicardie cu QRS larg. Dacă nu ai forma i.v., folosește verapamil sau metoprolol."
+},
+{
+"id": "d021",
+"n": "Verapamil",
+"alt": "",
+"c": "cardio",
+"amp": "Fiolă 5 mg/2 ml (2,5 mg/ml)",
+"use": "Tahicardie supraventriculară, fibrilație atrială fără insuficiență cardiacă",
+"dose": [
+"2,5-5 mg i.v. în 2 min",
+"Repetă 5-10 mg după 15-30 min"
+],
+"dil": "Nediluată",
+"rate": "În 2 min; 3 min la vârstnici",
+"max": "20 mg",
+"warn": "Niciodată în tahicardia cu QRS larg, fracție de ejecție redusă, FA preexcitată sau după betablocant i.v.: stop cardiac."
+},
+{
+"id": "d022",
+"n": "Nitroglicerină",
+"alt": "Trinitrat de gliceril",
+"c": "cardio",
+"amp": "Fiolă 50 mg/10 ml (5 mg/ml); 0,4 mg sublingual",
+"use": "Edem pulmonar acut, durere toracică ischemică, urgență hipertensivă",
+"dose": [
+"Sublingual: 0,4 mg la 5 min, până la 3 doze",
+"I.v.: începe cu 10 mcg/min, crește cu 5-20 mcg/min la 5 min"
+],
+"dil": "Perfuzie: 50 mg în glucoză 5%, volum final 250 ml (200 mcg/ml)",
+"rate": "5-200 mcg/min",
+"max": "200 mcg/min",
+"warn": "Contraindicată în infarct de ventricul drept, TAs < 90 mmHg, stenoză aortică severă, sildenafil în ultimele 24 h sau tadalafil în ultimele 48 h."
+},
+{
+"id": "d023",
+"n": "Nitroprusiat de sodiu",
+"alt": "",
+"c": "cardio",
+"amp": "Flacon 50 mg/2 ml",
+"use": "Urgență hipertensivă, când nu ai altceva",
+"dose": [
+"Începe cu 0,3 mcg/kg/min i.v., crește cu 0,5 mcg/kg/min la 5 min"
+],
+"dil": "Perfuzie: 50 mg în glucoză 5%, volum final 250 ml (200 mcg/ml), ferită de lumină",
+"rate": "0,3-5 mcg/kg/min",
+"max": "10 mcg/kg/min cel mult 10 min",
+"warn": "Ferește de lumină. Toxicitate cu cianuri la doze mari, insuficiență renală sau hepatică. Evită în hipertensiune intracraniană, ischemie coronariană și sarcină."
+},
+{
+"id": "d024",
+"n": "Labetalol",
+"alt": "",
+"c": "cardio",
+"amp": "Fiolă 100 mg/20 ml (5 mg/ml)",
+"use": "Urgență hipertensivă, AVC, preeclampsie, disecție de aortă",
+"dose": [
+"10-20 mg i.v. în 2 min, apoi 20-80 mg la 10 min",
+"Sau perfuzie 2 mg/min, titrează 0,5-8 mg/min"
+],
+"dil": "Bolus: nediluat. Perfuzie: 200 mg (40 ml) + 160 ml glucoză 5%, volum final 200 ml (1 mg/ml)",
+"rate": "0,5-8 mg/min",
+"max": "300 mg cumulat",
+"warn": "Contraindicat în astm, bloc AV, bradicardie, insuficiență cardiacă acută și intoxicație cu cocaină. Dacă nu ai, folosește urapidil sau nicardipină."
+},
+{
+"id": "d025",
+"n": "Nicardipină",
+"alt": "",
+"c": "cardio",
+"amp": "Fiolă 25 mg/10 ml (2,5 mg/ml)",
+"use": "Urgență hipertensivă, AVC, preeclampsie",
+"dose": [
+"Începe cu 5 mg/h i.v., crește cu 2,5 mg/h la 5-15 min"
+],
+"dil": "Perfuzie: 25 mg în glucoză 5%, volum final 250 ml (0,1 mg/ml)",
+"rate": "3-15 mg/h",
+"max": "15 mg/h",
+"warn": "Contraindicată în stenoza aortică severă. Tahicardie reflexă: în disecție dă întâi betablocant. Flebită."
+},
+{
+"id": "d026",
+"n": "Urapidil",
+"alt": "",
+"c": "cardio",
+"amp": "Fiolă 50 mg/10 ml (5 mg/ml)",
+"use": "Urgență hipertensivă, AVC",
+"dose": [
+"12,5-25 mg i.v. în 20 s, repetă după 5 min la nevoie",
+"Apoi întreținere 9 mg/h (interval 5-40 mg/h)"
+],
+"dil": "Bolus: nediluat. Perfuzie: 100 mg (20 ml) + 30 ml NaCl 0,9%, volum final 50 ml (2 mg/ml)",
+"rate": "5-40 mg/h",
+"max": "Concentrație de cel mult 4 mg/ml",
+"warn": "Așteaptă 5 min între bolusuri: hipotensiune tardivă. Contraindicat în stenoza de istm aortic. Nu se găsește peste tot: folosește labetalol."
+},
+{
+"id": "d027",
+"n": "Hidralazină",
+"alt": "",
+"c": "cardio",
+"amp": "Fiolă 20 mg/1 ml",
+"use": "Hipertensiune severă în sarcină",
+"dose": [
+"5 mg i.v. în 2 min, apoi 5-10 mg la 20 min"
+],
+"dil": "20 mg în NaCl 0,9%, volum final 20 ml (1 mg/ml)",
+"rate": "În minimum 2 min",
+"max": "20 mg, apoi schimbă medicamentul",
+"warn": "Hipotensiune imprevizibilă și întârziată. Tahicardie reflexă: evită în boala coronariană și disecția de aortă."
+},
+{
+"id": "d028",
+"n": "Fentolamină",
+"alt": "",
+"c": "cardio",
+"amp": "Flacon pulbere 5 mg sau fiolă 10 mg/1 ml",
+"use": "Criză de feocromocitom, hipertensiune prin cocaină, extravazare de vasopresor",
+"dose": [
+"Criză: 1-5 mg i.v., repetă la 5-15 min",
+"Extravazare: 5-10 mg infiltrat în zonă în primele 12 h"
+],
+"dil": "Criză: diluează la 1 mg/ml cu NaCl 0,9%. Extravazare: 5-10 mg în 10 ml NaCl 0,9%",
+"rate": "Bolus i.v. în 1 min",
+"max": "15 mg pe doză",
+"warn": "Tahicardie și hipotensiune. În feocromocitom nu da niciodată betablocant înaintea alfa-blocării."
+},
+{
+"id": "d029",
+"n": "Captopril",
+"alt": "",
+"c": "cardio",
+"amp": "Comprimat 25 mg",
+"use": "Tensiune foarte mare fără afectare de organ",
+"dose": [
+"25 mg p.o., repetă după 1-2 h la nevoie"
+],
+"dil": "P.o.",
+"rate": "",
+"max": "50 mg în primele ore",
+"warn": "Contraindicat în sarcină, angioedem în antecedente și stenoză bilaterală de arteră renală. Nu urmări normalizarea tensiunii în UPU."
+},
+{
+"id": "d030",
+"n": "Amlodipină",
+"alt": "",
+"c": "cardio",
+"amp": "Comprimat 5 mg; comprimat 10 mg",
+"use": "Tensiune foarte mare fără afectare de organ, inițierea sau reluarea tratamentului",
+"dose": [
+"5 mg p.o. o dată pe zi; 2,5 mg la vârstnicul fragil"
+],
+"dil": "P.o.",
+"rate": "",
+"max": "10 mg/zi",
+"warn": "Efect lent, în ore: nu repeta în UPU așteptând efect rapid. Edeme gambiere."
+},
+{
+"id": "d031",
+"n": "Furosemid",
+"alt": "",
+"c": "cardio",
+"amp": "Fiolă 20 mg/2 ml (10 mg/ml)",
+"use": "Edem pulmonar acut, supraîncărcare de volum",
+"dose": [
+"Fără diuretic acasă: 20-40 mg i.v.",
+"Cu diuretic de ansă p.o.: aceeași doză zilnică totală i.v. sau până la de 2,5 ori mai mult",
+"Răspuns slab: dublează doza sau 5-40 mg/h"
+],
+"dil": "Bolus: nediluat. Perfuzie: 200 mg (20 ml) + 180 ml NaCl 0,9%, volum final 200 ml (1 mg/ml)",
+"rate": "I.v. cel mult 4 mg/min la doze mari; perfuzie 5-40 mg/h",
+"max": "600 mg/zi",
+"warn": "Doze mari date repede → ototoxicitate. În edemul pulmonar hipertensiv dă întâi nitrați. Controlează K⁺ și Mg²⁺."
+},
+{
+"id": "d032",
+"n": "Ketamină",
+"alt": "",
+"c": "airway",
+"amp": "Flacon 500 mg/10 ml (50 mg/ml)",
+"use": "Intubație în șoc sau astm, sedare procedurală, analgezie, agitație severă",
+"dose": [
+"Intubație: 1-2 mg/kg i.v.; în șoc 0,5-1 mg/kg",
+"Sedare procedurală: 1 mg/kg i.v., apoi 0,25-0,5 mg/kg",
+"Analgezie: 0,1-0,3 mg/kg i.v. în 10-15 min",
+"Agitație: 4 mg/kg i.m."
+],
+"dil": "Bolus: diluează la 10 mg/ml cu NaCl 0,9%. Perfuzie: 500 mg în NaCl 0,9%, volum final 250 ml (2 mg/ml)",
+"rate": "Sedare: bolus în 1 min; analgezie în 10-15 min; perfuzie 0,1-2 mg/kg/h",
+"max": "I.m. 5 mg/kg",
+"warn": "Verifică flaconul: există 10, 50 și 100 mg/ml. Bolus rapid → apnee. Laringospasm, reacții la trezire, vărsături."
+},
+{
+"id": "d033",
+"n": "Etomidat",
+"alt": "",
+"c": "airway",
+"amp": "Fiolă 20 mg/10 ml (2 mg/ml)",
+"use": "Intubație la pacientul instabil",
+"dose": [
+"Intubație: 0,3 mg/kg i.v.",
+"Șoc: 0,15-0,2 mg/kg i.v."
+],
+"dil": "Nediluată",
+"rate": "În 30-60 s",
+"max": "",
+"warn": "Doar doză unică: supresie suprarenaliană. Mioclonii. Fără efect analgezic. Dacă nu ai, folosește ketamină."
+},
+{
+"id": "d034",
+"n": "Propofol",
+"alt": "",
+"c": "airway",
+"amp": "Fiolă 200 mg/20 ml (10 mg/ml); flacon 1000 mg/100 ml",
+"use": "Sedare procedurală, sedare după intubație, status epilepticus refractar",
+"dose": [
+"Sedare procedurală: 0,5-1 mg/kg i.v., apoi 0,25-0,5 mg/kg la 1-3 min",
+"Intubație dacă e stabil: 1,5-2 mg/kg i.v.",
+"Ventilat: 0,3-4 mg/kg/h"
+],
+"dil": "Perfuzie: 1000 mg în 100 ml, emulsie 1% nediluată (10 mg/ml)",
+"rate": "0,3-4 mg/kg/h",
+"max": "4 mg/kg/h în perfuzie prelungită",
+"warn": "Hipotensiune și apnee: jumătate de doză la vârstnici sau în șoc. Fără efect analgezic. Aruncă flaconul deschis după 12 h."
+},
+{
+"id": "d035",
+"n": "Midazolam",
+"alt": "",
+"c": "airway",
+"amp": "Fiolă 15 mg/3 ml (5 mg/ml); fiolă 5 mg/5 ml (1 mg/ml)",
+"use": "Status epilepticus, sedare, agitație",
+"dose": [
+"Convulsii fără acces i.v.: 10 mg i.m. (> 40 kg)",
+"Sedare procedurală: 1-2 mg i.v. la 2-3 min",
+"Ventilat: 0,02-0,1 mg/kg/h"
+],
+"dil": "Bolus: diluează la 1 mg/ml. Perfuzie: 50 mg în NaCl 0,9%, volum final 50 ml (1 mg/ml)",
+"rate": "Bolus în 2 min; perfuzie 0,02-0,1 mg/kg/h",
+"max": "Circa 5 mg în total pentru sedare; 2,5-3,5 mg dacă > 60 de ani",
+"warn": "Două concentrații care seamănă: 1 și 5 mg/ml. Deprimare respiratorie, mai gravă cu opioide. Jumătate de doză la vârstnici."
+},
+{
+"id": "d036",
+"n": "Fentanil",
+"alt": "",
+"c": "airway",
+"amp": "Fiolă 500 mcg/10 ml (50 mcg/ml); fiolă 100 mcg/2 ml",
+"use": "Durere severă, sedare procedurală, sedare după intubație",
+"dose": [
+"Durere: 0,5-1 mcg/kg i.v. la 5-10 min",
+"Intubație: 1-3 mcg/kg i.v., cu 3 min înainte",
+"Ventilat: 0,5-5 mcg/kg/h"
+],
+"dil": "Bolus: nediluat. Perfuzie: 500 mcg (10 ml) + 40 ml NaCl 0,9%, volum final 50 ml (10 mcg/ml)",
+"rate": "Bolus în 1-2 min; perfuzie 0,5-5 mcg/kg/h",
+"max": "Titrează după efect",
+"warn": "Micrograme, nu miligrame. Doză mare rapidă → rigiditate toracică. Ține la îndemână naloxonă și balon cu mască."
+},
+{
+"id": "d037",
+"n": "Succinilcolină",
+"alt": "Suxametoniu",
+"c": "airway",
+"amp": "Fiolă 100 mg/2 ml (50 mg/ml); flacon 200 mg/10 ml",
+"use": "Intubație în secvență rapidă",
+"dose": [
+"1-1,5 mg/kg i.v.",
+"Fără acces i.v.: 3-4 mg/kg i.m."
+],
+"dil": "Nediluată",
+"rate": "Bolus i.v. rapid",
+"max": "150 mg i.m.",
+"warn": "Contraindicată: hiperpotasemie, arsuri sau strivire > 24-72 h, denervare, miopatie, hipertermie malignă. Atunci folosește rocuroniu."
+},
+{
+"id": "d038",
+"n": "Rocuroniu",
+"alt": "",
+"c": "airway",
+"amp": "Flacon 50 mg/5 ml (10 mg/ml)",
+"use": "Intubație în secvență rapidă, curarizare la ventilați",
+"dose": [
+"Intubație: 1,2 mg/kg i.v. (greutate ideală)",
+"Repetare: 0,1-0,2 mg/kg i.v."
+],
+"dil": "Nediluată",
+"rate": "Bolus i.v. rapid",
+"max": "",
+"warn": "Paralizează 45-90 min: începe imediat sedarea și analgezia. Un pacient curarizat poate fi treaz."
+},
+{
+"id": "d039",
+"n": "Sugammadex",
+"alt": "",
+"c": "airway",
+"amp": "Flacon 200 mg/2 ml (100 mg/ml)",
+"use": "Antagonizarea rocuroniului sau vecuroniului",
+"dose": [
+"Antagonizare imediată după 1,2 mg/kg de rocuroniu: 16 mg/kg i.v.",
+"Bloc profund: 4 mg/kg i.v.",
+"Bloc moderat: 2 mg/kg i.v."
+],
+"dil": "Nediluată",
+"rate": "Bolus i.v. în 10 s",
+"max": "16 mg/kg",
+"warn": "Bradicardie și anafilaxie. Nu rezolvă o cale aeriană ratată. Scade efectul contraceptivelor hormonale timp de 7 zile."
+},
+{
+"id": "d040",
+"n": "Dexmedetomidină",
+"alt": "",
+"c": "airway",
+"amp": "Flacon 200 mcg/2 ml (100 mcg/ml)",
+"use": "Sedare ușoară, agitație în timpul ventilației noninvazive",
+"dose": [
+"0,2-1,4 mcg/kg/h i.v., de obicei fără doză de încărcare"
+],
+"dil": "Perfuzie: 400 mcg în NaCl 0,9%, volum final 100 ml (4 mcg/ml)",
+"rate": "0,2-1,4 mcg/kg/h",
+"max": "1,4 mcg/kg/h",
+"warn": "Bradicardie și hipotensiune. Nu ajunge ca sedativ unic la pacientul curarizat."
+},
+{
+"id": "d041",
+"n": "Paracetamol",
+"alt": "Acetaminofen",
+"c": "pain",
+"amp": "Flacon 1 g/100 ml (10 mg/ml); comprimat 500 mg",
+"use": "Durere, febră",
+"dose": [
+"1 g i.v. sau p.o. la 6-8 h",
+"Dacă < 50 kg: 15 mg/kg i.v. la 6 h"
+],
+"dil": "Gata de folosit",
+"rate": "I.v. în 15 min",
+"max": "4 g/zi; 3 g/zi sau mai puțin în malnutriție, consum de alcool sau boală hepatică",
+"warn": "Adună toate sursele, inclusiv antigripalele și combinațiile. Se fac erori de 10 ori între mg și ml."
+},
+{
+"id": "d042",
+"n": "Metamizol",
+"alt": "Algocalmin",
+"c": "pain",
+"amp": "Fiolă 2 g/5 ml (400 mg/ml)",
+"use": "Durere severă, colică renală, febră care nu cedează la altceva",
+"dose": [
+"1-2 g i.v. sau i.m. la 8 h"
+],
+"dil": "1-2 g în 100 ml NaCl 0,9%",
+"rate": "În 15-20 min",
+"max": "4 g/zi",
+"warn": "Interzis sau indisponibil în mai multe țări: agranulocitoză. Evită la discrazii sanguine în antecedente și în sarcină. Injectare rapidă → hipotensiune."
+},
+{
+"id": "d043",
+"n": "Ibuprofen",
+"alt": "",
+"c": "pain",
+"amp": "Comprimat 400 mg; comprimat 600 mg",
+"use": "Durere ușoară-moderată, pericardită",
+"dose": [
+"Durere: 400 mg p.o. la 6-8 h",
+"Pericardită: 600 mg p.o. la 8 h"
+],
+"dil": "P.o.",
+"rate": "",
+"max": "2,4 g/zi",
+"warn": "Evită în insuficiență renală, hemoragie digestivă, anticoagulare, insuficiență cardiacă și sarcină de la 20 de săptămâni. În pericardită adaugă inhibitor de pompă de protoni."
+},
+{
+"id": "d044",
+"n": "Ketorolac",
+"alt": "",
+"c": "pain",
+"amp": "Fiolă 30 mg/1 ml",
+"use": "Colică renală, durere moderată-severă",
+"dose": [
+"10-15 mg i.v. la 6 h",
+"Sau 30 mg i.m. doză unică; 15 mg dacă ≥ 65 de ani sau < 50 kg"
+],
+"dil": "Nediluat sau în 50 ml NaCl 0,9%",
+"rate": "I.v. în minimum 15 s",
+"max": "90 mg/zi; 60 mg/zi dacă ≥ 65 de ani sau < 50 kg. Cel mult 5 zile",
+"warn": "Peste 15 mg i.v. nu calmează mai bine. Contraindicat în insuficiență renală, risc de sângerare, ulcer peptic și sarcină."
+},
+{
+"id": "d045",
+"n": "Diclofenac",
+"alt": "",
+"c": "pain",
+"amp": "Fiolă 75 mg/3 ml; comprimat 50 mg",
+"use": "Colică renală, durere musculoscheletală",
+"dose": [
+"75 mg i.m. profund o dată, se poate repeta după 6 h",
+"50 mg p.o. la 8-12 h"
+],
+"dil": "Nediluat, i.m.",
+"rate": "",
+"max": "150 mg/zi",
+"warn": "Contraindicat în cardiopatie ischemică, insuficiență cardiacă, AVC, insuficiență renală, ulcer activ și sarcină de la 20 de săptămâni. Doar injecție gluteală profundă."
+},
+{
+"id": "d046",
+"n": "Morfină",
+"alt": "",
+"c": "pain",
+"amp": "Fiolă 10 mg/1 ml",
+"use": "Durere severă",
+"dose": [
+"0,05-0,1 mg/kg i.v., apoi 2-3 mg la 5-10 min până cedează durerea",
+"Vârstnic sau fragil: 1-2 mg i.v. pe doză"
+],
+"dil": "10 mg în NaCl 0,9%, volum final 10 ml (1 mg/ml)",
+"rate": "În 2-5 min",
+"max": "Titrează după efect",
+"warn": "Se acumulează în insuficiența renală: folosește fentanil. Hipotensiune, vărsături. Ține naloxona la îndemână."
+},
+{
+"id": "d047",
+"n": "Tramadol",
+"alt": "",
+"c": "pain",
+"amp": "Fiolă 100 mg/2 ml (50 mg/ml); capsulă 50 mg",
+"use": "Durere moderată",
+"dose": [
+"50-100 mg i.v. sau p.o. la 6-8 h"
+],
+"dil": "100 mg în 100 ml NaCl 0,9%",
+"rate": "În 20-30 min",
+"max": "400 mg/zi; 300 mg/zi dacă > 75 de ani",
+"warn": "Scade pragul convulsivant. Sindrom serotoninergic cu ISRS sau IMAO. Hipoglicemie. Vărsături dacă se dă repede."
+},
+{
+"id": "d048",
+"n": "Butilscopolamină",
+"alt": "Butilbromură de hioscină",
+"c": "pain",
+"amp": "Fiolă 20 mg/1 ml",
+"use": "Spasm biliar, intestinal sau vezical",
+"dose": [
+"20 mg i.v. sau i.m., repetă după 30 min la nevoie"
+],
+"dil": "Nediluat sau în 50 ml NaCl 0,9%",
+"rate": "I.v. lent, în 2-5 min",
+"max": "100 mg/zi",
+"warn": "Tahicardie, retenție de urină, glaucom. Prudență la cardiaci. A nu se confunda cu bromhidratul de scopolamină."
+},
+{
+"id": "d049",
+"n": "Bupivacaină",
+"alt": "",
+"c": "pain",
+"amp": "Flacon 0,5% (5 mg/ml)",
+"use": "Blocuri nervoase, anestezie locală de lungă durată",
+"dose": [
+"Infiltrație sau bloc: până la 2 mg/kg"
+],
+"dil": "Nediluată sau diluată la 0,25% cu NaCl 0,9%",
+"rate": "Injectare lentă, cu aspirare la fiecare 3-5 ml",
+"max": "2 mg/kg, cel mult 150 mg",
+"warn": "Niciodată i.v.: stop cardiac refractar. Ține la îndemână emulsie lipidică 20%. 0,5% = 5 mg/ml."
+},
+{
+"id": "d050",
+"n": "Colchicină",
+"alt": "",
+"c": "pain",
+"amp": "Comprimat 0,5 mg sau 0,6 mg",
+"use": "Pericardită acută, atac de gută",
+"dose": [
+"Pericardită: 0,5 mg p.o. la 12 h timp de 3 luni; o dată pe zi dacă < 70 kg",
+"Gută: 1 mg p.o., apoi 0,5 mg după 1 h"
+],
+"dil": "P.o.",
+"rate": "",
+"max": "1,5 mg în prima zi în gută (1,8 mg cu comprimate de 0,6 mg)",
+"warn": "Supradozajul este letal. Periculoasă cu claritromicină, azoli sau ciclosporină. Evită dacă ClCr < 30 ml/min."
+},
+{
+"id": "d051",
+"n": "Lorazepam",
+"alt": "",
+"c": "neuro",
+"amp": "Fiolă 4 mg/1 ml (și 2 mg/ml)",
+"use": "Status epilepticus, sevraj alcoolic, agitație",
+"dose": [
+"Status epilepticus: 4 mg i.v. (0,1 mg/kg), repetă o dată după 5-10 min",
+"Agitație sau sevraj: 1-2 mg i.v. sau p.o."
+],
+"dil": "Diluează 1:1 cu NaCl 0,9%",
+"rate": "Cel mult 2 mg/min",
+"max": "4 mg pe doză, 8 mg în status epilepticus",
+"warn": "Cea mai frecventă greșeală este subdozarea în status epilepticus. Dacă nu ai forma injectabilă, folosește diazepam i.v. sau midazolam i.m."
+},
+{
+"id": "d052",
+"n": "Diazepam",
+"alt": "",
+"c": "neuro",
+"amp": "Fiolă 10 mg/2 ml (5 mg/ml)",
+"use": "Status epilepticus, sevraj alcoolic",
+"dose": [
+"Status epilepticus: 10 mg i.v. (0,15-0,2 mg/kg), repetă o dată după 5 min",
+"Sevraj alcoolic: 10 mg i.v. sau p.o., repetă în funcție de simptome"
+],
+"dil": "Nediluat; nu amesteca cu alte medicamente",
+"rate": "Cel mult 5 mg/min",
+"max": "10 mg pe doză; 20 mg în status epilepticus",
+"warn": "Nu i.m. în convulsii: absorbție imprevizibilă. Efect anticonvulsivant scurt: încarcă al doilea medicament. În ciroză preferă lorazepam."
+},
+{
+"id": "d053",
+"n": "Levetiracetam",
+"alt": "",
+"c": "neuro",
+"amp": "Flacon 500 mg/5 ml (100 mg/ml)",
+"use": "Status epilepticus după benzodiazepină",
+"dose": [
+"Status epilepticus: 60 mg/kg i.v. o dată",
+"Întreținere: 500-1500 mg i.v. sau p.o. la 12 h"
+],
+"dil": "Doza în 100 ml NaCl 0,9%",
+"rate": "Încărcarea în status în 10 min; întreținerea în 15 min",
+"max": "4500 mg",
+"warn": "Nu da 1 g la toată lumea: este subdozare. Redu întreținerea în insuficiența renală."
+},
+{
+"id": "d054",
+"n": "Valproat",
+"alt": "Acid valproic",
+"c": "neuro",
+"amp": "Flacon 400 mg/4 ml sau 500 mg/5 ml (100 mg/ml)",
+"use": "Status epilepticus după benzodiazepină",
+"dose": [
+"Status epilepticus: 40 mg/kg i.v. o dată"
+],
+"dil": "Doza în 100 ml NaCl 0,9%",
+"rate": "În 10 min",
+"max": "3000 mg",
+"warn": "Contraindicat în sarcină, boală hepatică, tulburări ale ciclului ureei sau mitocondriale. Meropenemul îi anulează efectul."
+},
+{
+"id": "d055",
+"n": "Fenitoină",
+"alt": "",
+"c": "neuro",
+"amp": "Fiolă 250 mg/5 ml (50 mg/ml)",
+"use": "Status epilepticus după benzodiazepină",
+"dose": [
+"20 mg/kg i.v. o dată"
+],
+"dil": "Doza doar în NaCl 0,9%, 5-10 mg/ml (1 g în 100-200 ml), cu filtru pe linie",
+"rate": "Cel mult 50 mg/min; 25 mg/min la vârstnici sau cardiaci",
+"max": "2000 mg",
+"warn": "Precipită în glucoză. Hipotensiune și aritmii: monitorizare EKG. Necroză tisulară la extravazare. Evită în convulsiile toxice."
+},
+{
+"id": "d056",
+"n": "Fenobarbital",
+"alt": "",
+"c": "neuro",
+"amp": "Fiolă 200 mg/1 ml (concentrația variază în funcție de țară)",
+"use": "Status epilepticus când nu ai alte medicamente",
+"dose": [
+"15 mg/kg i.v. o dată"
+],
+"dil": "Doza în 100 ml NaCl 0,9%",
+"rate": "Cel mult 100 mg/min",
+"max": "15 mg/kg prima doză; până la 20 mg/kg în total",
+"warn": "Deprimare respiratorie, mai ales după benzodiazepine: fii gata de intubație. Hipotensiune."
+},
+{
+"id": "d057",
+"n": "Haloperidol",
+"alt": "",
+"c": "neuro",
+"amp": "Fiolă 5 mg/1 ml",
+"use": "Agitație, psihoză",
+"dose": [
+"Agitație: 5 mg i.m., repetă după 30-60 min",
+"Vârstnici sau delirium: 0,5-1 mg p.o. sau i.m."
+],
+"dil": "Nediluat, i.m.",
+"rate": "",
+"max": "20 mg/zi; 5 mg/zi la vârstnici",
+"warn": "Alungire QT, risc mai mare i.v.: fă EKG. Distonie acută. Contraindicat în boala Parkinson și demența cu corpi Lewy."
+},
+{
+"id": "d058",
+"n": "Droperidol",
+"alt": "",
+"c": "neuro",
+"amp": "Fiolă 2,5 mg/1 ml",
+"use": "Agitație severă, vărsături refractare",
+"dose": [
+"Agitație: 5-10 mg i.m.",
+"Vărsături: 0,625-1,25 mg i.v."
+],
+"dil": "Nediluată",
+"rate": "I.v. în 1-2 min",
+"max": "10 mg pe doză",
+"warn": "Alungire QT: EKG înainte sau cât mai repede. Evită dacă K⁺ sau Mg²⁺ e scăzut. Distonie și acatisie."
+},
+{
+"id": "d059",
+"n": "Olanzapină",
+"alt": "",
+"c": "neuro",
+"amp": "Flacon pulbere 10 mg; comprimat orodispersabil 5 mg și 10 mg",
+"use": "Agitație, psihoză acută",
+"dose": [
+"10 mg i.m.; 2,5-5 mg la vârstnici",
+"10 mg p.o. dacă pacientul cooperează",
+"A doua doză i.m. după minimum 2 h"
+],
+"dil": "Reconstituie 10 mg în 2,1 ml apă pentru preparate injectabile (5 mg/ml), i.m.",
+"rate": "",
+"max": "20 mg/zi",
+"warn": "Nu da i.m. împreună cu benzodiazepine parenterale: stop cardiorespirator. Evită calea i.m. în intoxicația alcoolică."
+},
+{
+"id": "d060",
+"n": "Quetiapină",
+"alt": "",
+"c": "neuro",
+"amp": "Comprimat 25 mg",
+"use": "Delirium cu suferință, psihoză în boala Parkinson",
+"dose": [
+"12,5-25 mg p.o., se poate repeta la 12 h"
+],
+"dil": "P.o.",
+"rate": "",
+"max": "100 mg/zi la vârstnici în UPU",
+"warn": "Sedare, hipotensiune ortostatică și căderi. Alungire QT. Tratează întâi cauza deliriumului."
+},
+{
+"id": "d061",
+"n": "Sumatriptan",
+"alt": "",
+"c": "neuro",
+"amp": "Seringă preumplută 6 mg/0,5 ml; comprimat 50 mg",
+"use": "Criză de migrenă, cefalee cluster",
+"dose": [
+"6 mg s.c., se poate repeta o dată după 1 h",
+"50-100 mg p.o., se poate repeta după 2 h"
+],
+"dil": "Nediluat, s.c.",
+"rate": "",
+"max": "12 mg/zi s.c.; 200 mg/zi p.o. (300 mg în unele țări)",
+"warn": "Contraindicat în boală coronariană, AVC, hipertensiune necontrolată și la mai puțin de 24 h de la ergotamină. Niciodată i.v."
+},
+{
+"id": "d062",
+"n": "Manitol",
+"alt": "",
+"c": "neuro",
+"amp": "Pungă 20% (200 mg/ml), 250 ml sau 500 ml",
+"use": "Hipertensiune intracraniană, herniere cerebrală",
+"dose": [
+"0,5-1 g/kg i.v. (2,5-5 ml/kg din 20%)"
+],
+"dil": "Gata de folosit, cu filtru pe linie",
+"rate": "În 15-20 min",
+"max": "Oprește dacă osmolalitatea > 320 mOsm/kg",
+"warn": "Contraindicat în hipotensiune și anurie: folosește ser hipertonic. Cristale: încălzește punga. Sondă urinară."
+},
+{
+"id": "d063",
+"n": "Nimodipină",
+"alt": "",
+"c": "neuro",
+"amp": "Comprimat 30 mg",
+"use": "Hemoragie subarahnoidiană anevrismală",
+"dose": [
+"60 mg p.o. sau pe sondă la 4 h timp de 21 de zile",
+"Dacă apare hipotensiune: 30 mg la 2 h"
+],
+"dil": "P.o.",
+"rate": "",
+"max": "360 mg/zi",
+"warn": "Nu injecta niciodată forma orală: fatal. Măsoară tensiunea după fiecare doză. Evită claritromicina și azolii."
+},
+{
+"id": "d064",
+"n": "Biperiden",
+"alt": "",
+"c": "neuro",
+"amp": "Fiolă 5 mg/1 ml",
+"use": "Distonie acută după antipsihotice sau metoclopramid",
+"dose": [
+"2,5-5 mg i.m. sau i.v. lent, repetă o dată după 30 min"
+],
+"dil": "Nediluată",
+"rate": "I.v. lent, în 3-5 min",
+"max": "10 mg în UPU",
+"warn": "Confuzie la vârstnici, retenție de urină, glaucom. Dacă nu ai: difenhidramină 50 mg i.v. Continuă p.o. 2-3 zile."
+},
+{
+"id": "d065",
+"n": "Tiamină",
+"alt": "Vitamina B1",
+"c": "neuro",
+"amp": "Fiolă 100 mg/1 ml (concentrația variază în funcție de țară)",
+"use": "Encefalopatie Wernicke, consum cronic de alcool, malnutriție",
+"dose": [
+"Suspiciune de Wernicke: 500 mg i.v. la 8 h timp de 2-3 zile",
+"Prevenție: 100-250 mg i.v. sau i.m. zilnic"
+],
+"dil": "Doza în 100 ml NaCl 0,9%",
+"rate": "În 30 min",
+"max": "1500 mg/zi",
+"warn": "Dă înainte sau odată cu glucoza, dar nu întârzia niciodată glucoza în hipoglicemie. Rar, anafilaxie."
+},
+{
+"id": "d066",
+"n": "Neostigmină",
+"alt": "",
+"c": "neuro",
+"amp": "Fiolă 0,5 mg/1 ml (și 2,5 mg/ml)",
+"use": "Antagonizarea blocului neuromuscular, pseudoobstrucție colonică acută",
+"dose": [
+"Antagonizare: 0,03-0,07 mg/kg i.v. cu atropină 0,02 mg/kg",
+"Pseudoobstrucție: 2 mg i.v. cu monitorizare EKG"
+],
+"dil": "Nediluată",
+"rate": "Antagonizare în 1 min; pseudoobstrucție în 3-5 min",
+"max": "5 mg",
+"warn": "Bradicardie și bronhospasm: atropina la îndemână. Contraindicată în obstrucția mecanică. Nu antagonizează blocul profund."
+},
+{
+"id": "d067",
+"n": "Salbutamol",
+"alt": "Albuterol",
+"c": "resp",
+"amp": "Fiolă de nebulizare 2,5 mg/2,5 ml sau 5 mg/2,5 ml; spray 100 mcg/puf",
+"use": "Astm, BPOC, hiperpotasemie",
+"dose": [
+"Nebulizare: 2,5-5 mg la 20 min, 3 doze",
+"Spray cu spacer: 4-10 pufuri la 20 min în prima oră",
+"Hiperpotasemie: 10-20 mg în nebulizare"
+],
+"dil": "Fiola de nebulizare e gata de folosit; la soluția 5 mg/ml adaugă NaCl 0,9% până la 4 ml",
+"rate": "Nebulizează în 10 min, 6-8 l/min",
+"max": "",
+"warn": "Tahicardie, hipopotasemie, lactat crescut. În BPOC nebulizează cu aer și dă oxigen pe canulă nazală."
+},
+{
+"id": "d068",
+"n": "Ipratropiu",
+"alt": "",
+"c": "resp",
+"amp": "Fiolă de nebulizare 0,5 mg/2 ml",
+"use": "Astm sever, exacerbare BPOC",
+"dose": [
+"0,5 mg în nebulizare la 20 min, 3 doze, cu salbutamol",
+"Apoi la 4-6 h"
+],
+"dil": "Amestecă cu salbutamol în același nebulizator",
+"rate": "Nebulizează în 10 min",
+"max": "",
+"warn": "Niciodată ca unic bronhodilatator. Protejează ochii: glaucom acut. Retenție de urină."
+},
+{
+"id": "d069",
+"n": "Budesonid",
+"alt": "",
+"c": "resp",
+"amp": "Fiolă de nebulizare 0,5 mg/2 ml sau 1 mg/2 ml",
+"use": "Exacerbare BPOC, ca alternativă la corticoizii sistemici; astm, ca adjuvant",
+"dose": [
+"BPOC: 4-8 mg/zi în nebulizare, în doze divizate",
+"Astm: 0,5-1 mg în nebulizare la 12 h, adăugat la corticoidul sistemic"
+],
+"dil": "Gata de folosit; se poate amesteca cu salbutamol și ipratropiu",
+"rate": "Nebulizează în 10-15 min",
+"max": "8 mg/zi",
+"warn": "Nu înlocuiește corticoidul sistemic în astmul sever. Nebulizator cu jet, nu ultrasonic. Clătește gura."
+},
+{
+"id": "d070",
+"n": "Metilprednisolon",
+"alt": "",
+"c": "resp",
+"amp": "Flacon 40 mg; flacon 125 mg; flacon 500 mg",
+"use": "Astm sever, BPOC, reacție alergică severă",
+"dose": [
+"Astm sau BPOC: 40 mg i.v. la 12-24 h",
+"Astm amenințător de viață: 40-125 mg i.v. prima doză"
+],
+"dil": "Doza în 50-100 ml NaCl 0,9%",
+"rate": "Până la 125 mg în minimum 5 min; ≥ 500 mg în 60 min",
+"max": "",
+"warn": "Doze mari date repede → aritmii și stop. Controlează glicemia. Dacă pacientul poate înghiți, prednisonul p.o. e la fel de eficient."
+},
+{
+"id": "d071",
+"n": "Prednison",
+"alt": "Prednisolon",
+"c": "resp",
+"amp": "Comprimate 5 mg, 20 mg și 50 mg",
+"use": "Astm, BPOC, paralizie Bell",
+"dose": [
+"Astm: 50 mg p.o. zilnic timp de 5-7 zile",
+"BPOC: 40 mg p.o. zilnic timp de 5 zile",
+"Paralizie Bell: 60 mg p.o. zilnic timp de 5 zile, apoi scade treptat în 5 zile"
+],
+"dil": "P.o.",
+"rate": "",
+"max": "60 mg/zi în aceste indicații",
+"warn": "Glicemie mare la diabetici. În astm, dă în prima oră. Curele scurte nu cer scădere treptată."
+},
+{
+"id": "d072",
+"n": "Hidrocortizon",
+"alt": "",
+"c": "resp",
+"amp": "Flacon pulbere 100 mg; flacon pulbere 500 mg",
+"use": "Criză suprarenaliană, șoc septic refractar, criză tireotoxică, astm sever",
+"dose": [
+"Criză suprarenaliană: 100 mg i.v. sau i.m., apoi 200 mg/24 h",
+"Șoc septic: 50 mg i.v. la 6 h",
+"Astm: 100 mg i.v. la 6-8 h"
+],
+"dil": "Reconstituie 100 mg în 2 ml apă; apoi în 100 ml NaCl 0,9% dacă se dă în perfuzie",
+"rate": "100 mg în 1-2 min; 500 mg în 10 min",
+"max": "",
+"warn": "În criza suprarenaliană nu aștepta cortizolul. Hiperglicemie, hipopotasemie."
+},
+{
+"id": "d073",
+"n": "Dexametazonă",
+"alt": "",
+"c": "resp",
+"amp": "Fiolă 4 mg/1 ml; fiolă 8 mg/2 ml",
+"use": "Meningită bacteriană, edem cerebral tumoral, COVID-19 cu oxigen",
+"dose": [
+"Meningită: 10 mg i.v. la 6 h timp de 4 zile, înainte de sau odată cu primul antibiotic",
+"Tumoră sau compresie medulară: 10 mg i.v., apoi 4 mg la 6 h",
+"COVID-19 cu oxigen: 6 mg zilnic, până la 10 zile"
+],
+"dil": "Nediluat sau în 50 ml NaCl 0,9%",
+"rate": "În 2-5 min",
+"max": "40 mg/zi în meningită",
+"warn": "Bolus rapid → arsură perineală. Fără beneficiu în traumatismul cranian sau AVC. Hiperglicemie."
+},
+{
+"id": "d074",
+"n": "Aminofilină",
+"alt": "",
+"c": "resp",
+"amp": "Fiolă 250 mg/10 ml (25 mg/ml)",
+"use": "Astm sever refractar la tot restul, în ATI",
+"dose": [
+"Încărcare: 5 mg/kg i.v. în 20-30 min, doar dacă nu ia teofilină",
+"Întreținere: 0,5 mg/kg/h; 0,3 mg/kg/h la vârstnici, insuficiență cardiacă sau hepatică"
+],
+"dil": "Încărcare: în 100 ml NaCl 0,9%. Întreținere: 500 mg în NaCl 0,9%, volum final 500 ml (1 mg/ml)",
+"rate": "0,3-0,5 mg/kg/h",
+"max": "Încărcare 500 mg",
+"warn": "Marjă îngustă: aritmii și convulsii. Dozează nivelul seric. Interacționează cu ciprofloxacina și macrolidele. GINA nu o recomandă."
+},
+{
+"id": "d075",
+"n": "Difenhidramină",
+"alt": "",
+"c": "resp",
+"amp": "Fiolă 50 mg/1 ml",
+"use": "Urticarie, distonie acută, linia a doua în anafilaxie",
+"dose": [
+"25-50 mg i.v. sau i.m. la 6 h"
+],
+"dil": "Nediluat sau în 50 ml NaCl 0,9%",
+"rate": "Cel mult 25 mg/min",
+"max": "100 mg pe doză; 400 mg/zi",
+"warn": "Niciodată în locul adrenalinei în anafilaxie. Delirium și căderi la vârstnici. Dacă nu ai, folosește clorfeniramină 10 mg i.v."
+}
+]

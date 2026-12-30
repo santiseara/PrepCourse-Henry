@@ -1,0 +1,594 @@
+[
+{
+"id": "n01",
+"t": "Epigastriesmerter hos en diabetiker",
+"looks": "Gastritis",
+"is": "Inferiort myokardieinfarkt",
+"ask": [
+"Begyndte det i hvile eller under anstrengelse?",
+"Svedeture, kvalme eller åndenød?",
+"Diabetes, rygning, forhøjet blodtryk, koronarsygdom?",
+"Er abdomen blødt og uømt ved palpation?"
+],
+"req": [
+"12-aflednings-EKG inden for 10 min, plus højresidige afledninger V3R-V4R ved inferiore forandringer",
+"Posteriore afledninger V7-V9 ved ST-depression i V1-V3",
+"Højsensitiv troponin til tiden 0 og 1-3 timer"
+],
+"rule": [
+"Udskriv ikke, før: to EKG'er og serielle troponiner er normale",
+"Lindring af et antacidum beviser intet",
+"ST-elevation → aktivér reperfusion, vent ikke på troponin"
+],
+"card": "002"
+},
+{
+"id": "n02",
+"t": "Første nyrestensanfald efter 60-årsalderen",
+"looks": "Nyresten",
+"is": "Utæt abdominalt aortaaneurisme",
+"ask": [
+"Tidligere sten?",
+"Er du besvimet eller nær besvimet?",
+"Ryger, forhøjet blodtryk, kendt aneurisme eller familiær disposition?",
+"Smerter i ryg eller lyske, der ikke ændrer sig med stilling?"
+],
+"req": [
+"Bedside ultralyd af aorta nu",
+"CT-angiografi, hvis aorta ≥ 3 cm og patienten er stabil",
+"Hæmatologi, forlig, kreatinin"
+],
+"rule": [
+"Udskriv ikke, før: aorta er set og måler < 3 cm",
+"Blod i urinen udelukker ikke et aneurisme",
+"Hypotension med kendt aneurisme → operationsstuen, ikke CT-køen"
+],
+"card": "165"
+},
+{
+"id": "n03",
+"t": "Pludselige bryst- eller rygsmerter med normalt EKG",
+"looks": "Muskelforstrækning",
+"is": "Akut aortadissektion",
+"ask": [
+"Var smerten maksimal fra første minut?",
+"Flytter den sig til ryg, hals eller mave?",
+"Kendt aneurisme, Marfans syndrom, bikuspid klap eller aortakirurgi?",
+"Besvimelse, lammelse af en ekstremitet eller synstab, også kortvarigt?"
+],
+"req": [
+"BT på begge arme og pulse på fire ekstremiteter",
+"CT-angiografi af hele aorta ved høj risiko",
+"D-dimer kun ved lav risiko (ADD-RS 0-1)",
+"Bedside ekko: perikardieansamling, aortainsufficiens"
+],
+"rule": [
+"Udskriv ikke, før: risikoscoren for aortadissektion er noteret, og den relevante undersøgelse er negativ",
+"Normalt røntgen af thorax udelukker det ikke",
+"Giv ikke antikoagulantia eller trombolyse, så længe mistanken består"
+],
+"card": "005"
+},
+{
+"id": "n04",
+"t": "Pludselig hovedpine, der forsvandt med smertestillende",
+"looks": "Migræne",
+"is": "Subaraknoidalblødning",
+"ask": [
+"Nåede den sit maksimum på under 1 min?",
+"Er den anderledes end al din tidligere hovedpine?",
+"Besvimelse, opkastning, kramper eller nakkesmerter ved debut?",
+"Begyndte den under anstrengelse eller sex?",
+"Aneurisme i familien?"
+],
+"req": [
+"CT af cerebrum uden kontrast, helst inden for 6 timer fra debut",
+"Hvis > 6 timer og normal CT: lumbalpunktur eller CT-angiografi",
+"Nakkestivhed, n. oculomotorius og oftalmoskopi"
+],
+"rule": [
+"Udskriv ikke, før: CT er normal inden for 6 timer fra debut, beskrevet af en ekspert, eller lumbalpunktur eller CT-angiografi er normal",
+"Lindring af behandling udelukker ikke blødning",
+"Normal neurologisk undersøgelse udelukker det ikke"
+],
+"card": "105"
+},
+{
+"id": "n05",
+"t": "Besvimelse under anstrengelse eller uden varsel",
+"looks": "Almindelig besvimelse",
+"is": "Arytmi eller strukturel hjertesygdom",
+"ask": [
+"Skete det under anstrengelse eller liggende?",
+"Hjertebanken eller brystsmerter inden?",
+"Varsel som varme, kvalme eller svedeture?",
+"Pludselig død i familien før 50-årsalderen?",
+"Kendt hjertesygdom eller QT-forlængende lægemidler?"
+],
+"req": [
+"12-aflednings-EKG: QT, deltatak, Brugada-mønster, blok, hypertrofi",
+"Kontinuerlig EKG-monitorering",
+"Ekkokardiografi ved mislyd, abnormt EKG eller anstrengelsesudløst synkope",
+"Troponin ved brystsmerter eller abnormt EKG"
+],
+"rule": [
+"Udskriv ikke, før: EKG er normalt, og der er ingen kardielle røde flag",
+"Anstrengelsesudløst synkope → indlæg eller kardiolog samme dag",
+"Ingen sport, før det er udredt"
+],
+"card": "019"
+},
+{
+"id": "n06",
+"t": "Angst med åndenød og hurtig puls",
+"looks": "Panikanfald",
+"is": "Lungeemboli",
+"ask": [
+"Nylig operation, immobilisering eller lang rejse?",
+"Østrogen, graviditet eller postpartum?",
+"Cancer eller tidligere blodprop?",
+"Hævelse eller smerter i det ene ben?",
+"Smerter ved indånding, blodigt opspyt eller besvimelse?"
+],
+"req": [
+"SpO2 i hvile og under gang, respirationsfrekvens, EKG",
+"Wells eller PERC noteret i journalen",
+"D-dimer eller CT-angiografi efter sandsynlighed"
+],
+"rule": [
+"Udskriv ikke, før: puls og SpO2 er normaliseret, og LE er udelukket med en regel eller undersøgelse",
+"Panik er en udelukkelsesdiagnose, især ved første anfald",
+"Normal lungestetoskopi med hypoksæmi = lungeemboli, indtil andet er bevist"
+],
+"card": "024"
+},
+{
+"id": "n07",
+"t": "Smerter nedadtil i maven hos en kvinde i den fødedygtige alder",
+"looks": "Menstruationssmerter eller cystitis",
+"is": "Ekstrauterin graviditet",
+"ask": [
+"Dato for seneste normale menstruation?",
+"Blødning, også let?",
+"Skuldersmerter eller besvimelse?",
+"Tidligere ekstrauterin graviditet, tubakirurgi, infektion eller spiral?"
+],
+"req": [
+"Graviditetstest hos alle, uanset anamnese",
+"Transvaginal ultralyd hvis positiv, uanset hCG-niveau",
+"Bedside ultralyd for fri væske",
+"Blodtype, RhD og hæmatologi"
+],
+"rule": [
+"Udskriv ikke, før: graviditetstesten er negativ, eller graviditeten er set i uterus",
+"Prævention, sterilisation eller nylig menstruation udelukker ikke graviditet",
+"Positiv test med tom uterus → gynækolog i dag"
+],
+"card": "168"
+},
+{
+"id": "n08",
+"t": "Lændesmerter med vandladningsbesvær",
+"looks": "Mekaniske rygsmerter",
+"is": "Cauda equina-syndrom",
+"ask": [
+"Svært ved at komme i gang, retention eller inkontinens?",
+"Følelsesløshed mellem benene eller ved aftørring?",
+"Kraftnedsættelse eller smerter i begge ben?",
+"Ændret seksualfunktion eller afføringskontrol?",
+"Cancer?"
+],
+"req": [
+"Perineal sensibilitet og sphinctertonus",
+"Residualurin ved blærescanning",
+"Akut MR af columna lumbosacralis"
+],
+"rule": [
+"Udskriv ikke, før: perineal sensibilitet, kraft i benene og vandladning er normale og noteret",
+"Residualurin > 200 ml øger mistanken, et lavt volumen udelukker det ikke",
+"Klinisk mistanke → MR og rygkirurg i dag, ikke ambulant"
+],
+"card": "113"
+},
+{
+"id": "n09",
+"t": "Rødt ben med langt stærkere smerter, end det ser ud til",
+"looks": "Cellulitis",
+"is": "Nekrotiserende fasciitis",
+"ask": [
+"Hvor mange timer har det bredt sig?",
+"Smerter uden for det røde område, eller følelsesløs hud?",
+"Diabetes, immunsuppression, cirrose eller i.v. stofbrug?",
+"Nyligt sår, operation, skoldkopper eller fødsel?"
+],
+"req": [
+"Tegn kanten op, og undersøg igen efter 1-2 timer",
+"Laktat, kreatinin, natrium, CK, hæmatologi, CRP",
+"Kirurgisk tilsyn ved sengen",
+"CT kun, hvis det ikke forsinker operationen"
+],
+"rule": [
+"Udskriv ikke, før: smerterne er proportionale, og kanten ikke har flyttet sig ved ny undersøgelse",
+"Bullae, lilla hud, krepitation eller shock → operationsstuen",
+"Lav LRINEC eller normalt røntgen udelukker det ikke"
+],
+"card": "080"
+},
+{
+"id": "n10",
+"t": "Voldsomme mavesmerter med blødt abdomen",
+"looks": "Gastroenteritis eller obstipation",
+"is": "Akut mesenteriel iskæmi",
+"ask": [
+"AFLI eller nyligt infarkt?",
+"Pludselig debut efterfulgt af opkastning eller diarré?",
+"Smerter efter måltider og vægttab de foregående måneder?",
+"Tidligere blodpropper eller glemt AK-behandling?"
+],
+"req": [
+"Trifasisk CT-angiografi nu, vent ikke på kreatinin",
+"Laktat og blodgas",
+"EKG",
+"Akut kirurgisk tilsyn"
+],
+"rule": [
+"Udskriv ikke, før: CT-angiografi er normal, hvis smerterne er uforholdsmæssige",
+"Normalt laktat udelukker det ikke",
+"Stil ikke diagnosen gastroenteritis hos en ældre uden diarré"
+],
+"card": "164"
+},
+{
+"id": "n11",
+"t": "Vertigo og opkastning hos patient med vaskulære risikofaktorer",
+"looks": "Labyrintitis",
+"is": "Apopleksi i cerebellum eller hjernestamme",
+"ask": [
+"Er det konstant, eller kun når hovedet bevæges?",
+"Kan du stå og gå uden hjælp?",
+"Hovedpine eller nakkesmerter, dobbeltsyn, besvær med at tale eller synke?",
+"Nyopstået høretab?",
+"Forhøjet blodtryk, diabetes, AFLI, halstraume?"
+],
+"req": [
+"Gang: lad patienten gå",
+"HINTS ved trænet undersøger, hvis vertigo er konstant med nystagmus",
+"MR med diffusion og CT-angiografi ved ethvert centralt tegn",
+"Blodsukker og EKG"
+],
+"rule": [
+"Udskriv ikke, før: patienten går uden hjælp og ikke har centrale tegn",
+"Normal CT udelukker ikke apopleksi i fossa posterior",
+"Er MR normal de første 48 timer, og mistanken består, så gentag den"
+],
+"card": "110"
+},
+{
+"id": "n12",
+"t": "Influenzalignende sygdom med petekkier eller stærke ekstremitetssmerter",
+"looks": "Influenza",
+"is": "Meningokoksepsis eller meningitis",
+"ask": [
+"Hvor mange timer fra debut til nu?",
+"Nye pletter på huden?",
+"Hovedpine, nakkesmerter eller lysskyhed?",
+"Kontakt med et tilfælde, kollegium eller kaserne, ingen milt?"
+],
+"req": [
+"Klæd patienten helt af, og pres et glas mod pletterne",
+"Laktat, bloddyrkning, hæmatologi, koagulationstal",
+"Lumbalpunktur uden kontraindikation, uden at forsinke antibiotika"
+],
+"rule": [
+"Udskriv ikke, før: hele huden er undersøgt, og værdierne er normale",
+"Pletter, der ikke forsvinder ved tryk, med feber → ceftriaxon 2 g i.v. straks",
+"Manglende nakkestivhed udelukker det ikke"
+],
+"card": "075"
+},
+{
+"id": "n13",
+"t": "Hovedpine og kvalme hos flere i samme hjem",
+"looks": "Virusinfektion eller madforgiftning",
+"is": "Kulilteforgiftning",
+"ask": [
+"Er andre, eller et kæledyr, syge samme sted?",
+"Varmeapparat, ovn, fyr, generator eller brand?",
+"Bliver det bedre, når du går udenfor?",
+"Er du besvimet, også kortvarigt?",
+"Gravid?"
+],
+"req": [
+"Karboxyhæmoglobin ved CO-oximetri, venøst eller arterielt",
+"EKG og troponin",
+"Laktat og graviditetstest"
+],
+"rule": [
+"Udskriv ikke, før: karboxyhæmoglobin er kendt og tolket ud fra tid siden eksposition og given ilt",
+"Normal SpO2 på pulsoximeter udelukker intet",
+"Ingen tager hjem, før kilden er kontrolleret"
+],
+"card": "135"
+},
+{
+"id": "n14",
+"t": "Opkastning og mavesmerter hos en ung",
+"looks": "Gastroenteritis",
+"is": "Diabetisk ketoacidose",
+"ask": [
+"Øget tørst og vandladning de seneste uger?",
+"Vægttab?",
+"Diabetes, glemt insulin eller pumpesvigt?",
+"SGLT2-hæmmer?"
+],
+"req": [
+"Blodsukker på alle, der kaster op",
+"Ketonstoffer i blod, eller i urin hvis det ikke haves",
+"Venøs gas og elektrolytter"
+],
+"rule": [
+"Udskriv ikke, før: blodsukkeret er kendt, og ketonstoffer og pH er normale, hvis det er højt, eller patienten får SGLT2-hæmmer",
+"Dyb respiration med klare lunger er acidose, ikke angst",
+"Normalt blodsukker udelukker det ikke ved SGLT2-hæmmer, graviditet eller faste"
+],
+"card": "058"
+},
+{
+"id": "n15",
+"t": "Smerter nedadtil i maven og opkastning hos en ung mand",
+"looks": "Appendicitis eller nyresten",
+"is": "Testistorsion",
+"ask": [
+"Præcist debuttidspunkt?",
+"Testikelsmerter, også kortvarige eller tidligere?",
+"Begyndte det pludseligt eller under søvn?",
+"Feber eller svie ved vandladning?"
+],
+"req": [
+"Undersøg testiklerne hos alle mænd med mavesmerter",
+"Kremasterrefleks, højtstående eller horisontal testikel",
+"Straks urolog. Doppler kun, hvis det ikke forsinker operationen"
+],
+"rule": [
+"Udskriv ikke, før: begge testikler er undersøgt og normale",
+"Høj mistanke → eksploration inden for 6 timer fra debut, vent ikke på ultralyd",
+"Normal Doppler med typiske smerter udelukker det ikke"
+],
+"card": "167"
+},
+{
+"id": "n16",
+"t": "Ældre i AK-behandling efter et mindre fald",
+"looks": "Almindeligt slag",
+"is": "Intrakraniel blødning",
+"ask": [
+"Hvilket antikoagulans eller hvilken trombocythæmmer, og hvornår er seneste dosis taget?",
+"Ramte hovedet noget?",
+"Hovedpine, opkastning eller ændret adfærd?",
+"Hvorfor faldt patienten: synkope, apopleksi, infektion?"
+],
+"req": [
+"CT af cerebrum, også ved GCS 15 uden symptomer",
+"INR ved warfarin, hæmatologi, kreatinin",
+"Vurdering af columna cervicalis og undersøgelse af hofter"
+],
+"rule": [
+"Udskriv ikke, før: CT er normal, og nogen kan holde øje med patienten i 24 timer",
+"Nye symptomer efter normal CT → gentag den",
+"Blødning på CT → revertér antikoagulansen straks"
+],
+"card": "144"
+},
+{
+"id": "n17",
+"t": "Ældre, der bare er svag eller ikke sig selv",
+"looks": "Alderdom eller demens",
+"is": "Sepsis",
+"ask": [
+"Hvordan var patienten for 3 dage siden?",
+"Spiser, drikker og lader vandet?",
+"Nyopstået konfusion eller fald?",
+"Kateter, sår, nylig indlæggelse eller antibiotika?"
+],
+"req": [
+"Fulde værdier inkl. respirationsfrekvens, og NEWS2",
+"Laktat, hæmatologi, kreatinin, glukose, elektrolytter",
+"Urin, røntgen af thorax, hud og abdomen",
+"EKG og troponin"
+],
+"rule": [
+"Udskriv ikke, før: der er en påvist årsag, og værdierne er habituelle",
+"Manglende feber udelukker ikke infektion hos ældre",
+"Giv ikke bakterier i urinen skylden uden urinvejssymptomer, og stop ikke med at lede"
+],
+"card": "074"
+},
+{
+"id": "n18",
+"t": "Feber efter kemoterapi, ser godt ud",
+"looks": "Virusinfektion",
+"is": "Febril neutropeni",
+"ask": [
+"Dato for seneste kemoterapi?",
+"Højeste temperatur derhjemme?",
+"CVK, eller kulderystelser når det bruges?",
+"Tidligere resistente bakterier?"
+],
+"req": [
+"Akut hæmatologi med differentialtælling",
+"Bloddyrkning: perifert og fra kateteret",
+"Laktat, kreatinin, levertal, røntgen af thorax ved luftvejssymptomer"
+],
+"rule": [
+"Udskriv ikke, før: neutrofiltallet er kendt",
+"Første dosis antibiotika inden for 60 min, før svarene",
+"Kun MASCC ≥ 21, stabil, med støtte og aftale med onkologerne må tage hjem"
+],
+"card": "081"
+},
+{
+"id": "n19",
+"t": "Rygsmerter med feber",
+"looks": "Muskelsmerter eller nyreinfektion",
+"is": "Spinal epidural absces",
+"ask": [
+"I.v. stofbrug, diabetes, immunsuppression eller dialyse?",
+"Nylig bakteriæmi, spinal injektion eller kirurgi?",
+"Natlige smerter eller smerter i ét bestemt punkt?",
+"Kraftnedsættelse, føleforstyrrelser eller vandladningsbesvær?"
+],
+"req": [
+"CRP og sænkning, hæmatologi, 2 sæt bloddyrkninger",
+"MR af hele columna med kontrast",
+"Neurologisk undersøgelse og residualurin"
+],
+"rule": [
+"Udskriv ikke, før: MR er normal, eller begge inflammationsmarkører er normale uden risikofaktorer og uden udfald",
+"Vent ikke på udfald: når lammelsen er der, kan den være permanent",
+"Feber, rygsmerter og udfald → MR, antibiotika og kirurg nu"
+],
+"card": "113"
+},
+{
+"id": "n20",
+"t": "Prikken og tunge ben efter en nylig infektion",
+"looks": "Angst eller træthed",
+"is": "Guillain-Barrés syndrom",
+"ask": [
+"Breder det sig fra fødderne og opefter?",
+"Diarré eller luftvejsinfektion de seneste 6 uger?",
+"Besvær med trapper eller med at rejse sig?",
+"Besvær med at synke, trække vejret eller bevæge ansigtet?"
+],
+"req": [
+"Reflekser: svækkede eller ophævede",
+"Forceret vitalkapacitet, gentages hver 2.-4. time",
+"Kalium, CK, EKG",
+"Lumbalpunktur og neurolog"
+],
+"rule": [
+"Udskriv ikke, før: kraft, reflekser og gang er normale",
+"Normal SpO2 er ingen beroligelse: den falder sent",
+"Vitalkapacitet < 20 ml/kg eller hurtigt fald → intensiv"
+],
+"card": "111"
+},
+{
+"id": "n21",
+"t": "Smerter øverst i maven eller hovedpine efter uge 20 i graviditeten",
+"looks": "Halsbrand eller spændingshovedpine",
+"is": "Svær præeklampsi eller HELLP-syndrom",
+"ask": [
+"Gestationsuge, eller dage siden fødslen?",
+"Flimmer for øjnene eller sløret syn?",
+"Pludselig hævelse, kvalme eller utilpashed?",
+"Forhøjet blodtryk nu eller i en anden graviditet?"
+],
+"req": [
+"BT målt korrekt, gentaget inden for 15 min hvis ≥ 160/110 mmHg",
+"Trombocytter, transaminaser, kreatinin, LDH",
+"Protein/kreatinin-ratio i urinen",
+"Føtal vurdering og obstetriker"
+],
+"rule": [
+"Udskriv ikke, før: BT er < 140/90 mmHg, og trombocytter og transaminaser er normale",
+"Det kan opstå op til 6 uger efter fødslen",
+"HELLP kan opstå med normalt BT og uden protein i urinen"
+],
+"card": "173"
+},
+{
+"id": "n22",
+"t": "Opkastning og lavt BT hos en patient i steroidbehandling",
+"looks": "Gastroenteritis",
+"is": "Binyrekrise",
+"ask": [
+"Steroid uanset vej, og hvornår er det stoppet eller glemt?",
+"Addisons sygdom, hypofyse- eller binyrekirurgi?",
+"Nylig infektion, operation eller traume?",
+"Immunterapi med checkpoint-hæmmer?"
+],
+"req": [
+"Natrium, kalium, glukose, kreatinin",
+"Kortisol og ACTH, hvis muligt, uden at forsinke behandlingen",
+"Led efter udløsende årsag: infektion, infarkt"
+],
+"rule": [
+"Udskriv ikke, før: BT er normalt uden væske, og steroid p.o. tåles",
+"Ved mistanke: hydrocortison 100 mg i.v. eller i.m. straks",
+"Opkastning hos en steroidafhængig patient = injektion, ikke tabletter"
+],
+"card": "065"
+},
+{
+"id": "n23",
+"t": "Feber efter rejse til troperne",
+"looks": "Influenza",
+"is": "Malaria",
+"ask": [
+"Hvilke lande, og hvornår kom du hjem?",
+"Profylakse: hvilket præparat, og blev kuren fuldført?",
+"Feber de seneste dage, også selv om den er væk nu?",
+"Gravid, uden milt eller immunsupprimeret?",
+"Mørk urin, ikterus eller konfusion?"
+],
+"req": [
+"Hurtigtest og tyk og tynd bloddråbe i dag",
+"Gentag hver 12.-24. time op til 3 gange, hvis negativ",
+"Hæmatologi, glukose, kreatinin, bilirubin, laktat"
+],
+"rule": [
+"Udskriv ikke, før: første test er negativ, og gentagelserne er aftalt",
+"Profylakse udelukker ikke malaria",
+"Falciparum eller ethvert alvorstegn → indlæg, i.v. artesunat hvis svær"
+],
+"card": "085"
+},
+{
+"id": "n24",
+"t": "Har taget mange paracetamoltabletter og har det fint",
+"looks": "Ingen forgiftning",
+"is": "Paracetamolforgiftning før leversvigt",
+"ask": [
+"Præcis mængde, præparat og tidspunkt?",
+"Enkeltdosis, eller gentaget over timer eller dage?",
+"Andre lægemidler eller alkohol?",
+"Var hensigten selvskade?"
+],
+"req": [
+"P-paracetamol ≥ 4 timer efter indtagelsen",
+"ALAT, INR, kreatinin, venøs gas",
+"EKG og andre serumkoncentrationer efter indikation"
+],
+"rule": [
+"Udskriv ikke, før: P-paracetamol er under behandlingslinjen, og ALAT er normal",
+"Ukendt tidspunkt, fraktioneret indtag eller > 8 timer med toksisk dosis → start acetylcystein uden at vente på P-paracetamol",
+"Ingen symptomer de første 24 timer betyder intet. Altid psykiatrisk vurdering"
+],
+"card": "126"
+},
+{
+"id": "n25",
+"t": "Tiltagende bensmerter i en gips eller efter et slag",
+"looks": "Forventede fraktursmerter",
+"is": "Kompartmentsyndrom",
+"ask": [
+"Bliver det værre trods smertestillende?",
+"Gør det ondt, når tæer eller fingre bevæges?",
+"Prikken eller følelsesløshed?",
+"Knusning, stram forbinding eller AK-behandling?"
+],
+"req": [
+"Åbn gipsen og alle forbindinger helt ind til huden",
+"Smerter ved passivt stræk, spændthed, sensibilitet. Gentag hver 30.-60. min",
+"Kompartmenttryk ved tvivl eller bevidstløs patient",
+"CK, kalium, kreatinin"
+],
+"rule": [
+"Udskriv ikke, før: smerterne er under kontrol, og passivt stræk er smertefrit",
+"Palpabel puls udelukker det ikke",
+"Klinisk diagnose → fasciotomi inden for 6 timer, vent ikke på undersøgelser"
+],
+"card": "152"
+}
+]

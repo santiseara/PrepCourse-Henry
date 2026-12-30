@@ -1,0 +1,2123 @@
+[
+{
+"id": "101",
+"sp": "neuro",
+"t": "Ischaemiás stroke: thrombolysis",
+"s": "Rokkantságot okozó deficit, utoljára tünetmentesen < 4,5 órája",
+"sev": "max",
+"k": [
+[
+"4,5 óra",
+"az utolsó tünetmentes időponttól"
+],
+[
+"≤ 25 perc",
+"ajtótól a koponya-CT-ig"
+],
+[
+"≤ 60 perc",
+"ajtótól a tűig, ideálisan ≤ 30"
+]
+],
+"ask": [
+"Az utolsó tünetmentes időpont pontosan, NIHSS",
+"Előbb vércukor: 60 mg/dl (3,3 mmol/l) alatt korrigáld és vizsgáld újra",
+"CT, majd késlekedés nélkül CT-angiográfia",
+"INR, thrombocyta csak antikoagulálásnál vagy zavar gyanújánál"
+],
+"pearl": "Az utolsó tünetmentes időponttól számolj, ne attól, hogy mikor találták meg.",
+"steps": [
+{
+"h": "Vérnyomás 185/110 felett? Előbb csökkentsd",
+"d": [
+"Labetalol · 10-20 mg iv.",
+"Nikardipin · 5 mg/óra iv.",
+"Urapidil · 12,5-25 mg iv."
+],
+"n": "Egyet válassz. Labetalol 1-2 perc alatt. Nikardipin: 5-15 percenként 2,5 mg/óra emelés, max. 15 mg/óra."
+},
+{
+"h": "CT-n nincs vér: lizálj (egyet válassz)",
+"d": [
+"Tenektepláz · 0,25 mg/kg iv., max. 25 mg",
+"Altepláz · 0,9 mg/kg iv., max. 90 mg"
+],
+"n": "Tenektepláz: egyetlen bolus 5 mp alatt. Altepláz: 10% 1 perc alatt, a többi 60 perc alatt."
+},
+{
+"h": "Nagyér-elzáródás?",
+"d": [],
+"n": "Thrombectomia is, a lízis hatására várás nélkül."
+},
+{
+"h": "Első 24 óra",
+"d": [],
+"n": "Vérnyomás 180/105 alatt. Mérés 15 percenként 2 órán át, 30 percenként 6 órán át, majd óránként."
+},
+{
+"h": "Fejfájás, hányás vagy romlás lízis után?",
+"d": [
+"Krioprecipitátum · 10 egység iv.",
+"Tranexámsav · 1 g iv."
+],
+"n": "Altepláz leállítása, sürgős CT. Ha vérzik: krioprecipitátum 10-30 perc, tranexámsav 10 perc alatt."
+}
+],
+"warn": [
+"A tenektepláz kardiológiai adagja (0,5 mg/kg)",
+"Antithromboticum a lízis utáni 24 órában",
+"INR 1,7 felett, thrombocyta 100.000/mm³ alatt, DOAC 48 órán belül: szakorvos nélkül nincs lízis",
+"Lízis tilos: kiterjedt hypodensitas, endocarditis, aortadissectio, agydaganat, koponyatrauma vagy idegsebészeti műtét 14 napon belül"
+],
+"call": [
+"Nagyér-elzáródás → azonnal thrombectomiás centrum",
+"Ismeretlen kezdet vagy 4,5-24 óra megmenthető szövettel → stroke-csapat"
+],
+"out": [
+"Adag, testsúly kétszer ellenőrizve",
+"Nyelésteszt po. bevitel előtt",
+"CT 24 óra múlva az antithromboticum előtt"
+],
+"kw": [
+"stroke",
+"arcaszimmetria",
+"aphasia",
+"hemiparesis",
+"thrombolysis",
+"tenektepláz",
+"altepláz"
+],
+"ref": "AHA/ASA acute ischemic stroke 2026"
+},
+{
+"id": "102",
+"sp": "neuro",
+"t": "Ischaemiás stroke az időablakon túl",
+"s": "Thrombolysis nem lehetséges, vagy nem rokkantságot okozó deficit",
+"sev": "high",
+"k": [
+[
+"≤ 24 óra",
+"thrombectomia még lehetséges"
+],
+[
+"220/120",
+"csak e felett kezeld a vérnyomást"
+],
+[
+"24-48 óra",
+"időablak az aszpirin elkezdésére"
+]
+],
+"ask": [
+"CT és CT-angiográfia: elzáródás?",
+"Ágy melletti vércukor",
+"EKG és troponin: pitvarfibrilláció"
+],
+"pearl": "A lízisablakon kívül nem jelenti azt, hogy a thrombectomiás ablakon is kívül.",
+"steps": [
+{
+"h": "Elzáródás 24 órán belül?",
+"d": [],
+"n": "Előbb hívd a thrombectomiás centrumot, basilaris elzáródásnál is."
+},
+{
+"h": "Nyelésteszt, majd thrombocytagátló",
+"d": [
+"Aszpirin · 300 mg po."
+],
+"n": "Ha a nyelés nem megy: 300 mg rectalisan. Majd naponta 75-100 mg."
+},
+{
+"h": "Kis stroke (NIHSS ≤ 3), nem cardioemboliás, lízis nélkül",
+"d": [
+"Aszpirin · 300 mg po.",
+"Klopidogrel · 300 mg po."
+],
+"n": "A 2. lépés helyett, 24 órán belül. Majd aszpirin 75-100 mg + klopidogrel 75 mg naponta 21 napig, utána egy szer."
+},
+{
+"h": "Vérnyomás 220/120 felett?",
+"d": [
+"Labetalol · 10 mg iv.",
+"Nikardipin · 5 mg/óra iv."
+],
+"n": "Egyet válassz. Labetalol 1-2 perc alatt. 24 óra alatt csak kb. 15%-kal csökkentsd."
+},
+{
+"h": "Védd az agyat",
+"d": [
+"Paracetamol · 1 g po. vagy iv."
+],
+"n": "38 °C felett: 6 óránként, max. 4 g/nap. Vércukor 140-180 mg/dl (7,8-10 mmol/l). SpO2 ≥ 94%."
+}
+],
+"warn": [
+"180-as vagy 200-as vérnyomás csökkentése: növeli az infarctust",
+"Po. gyógyszer vagy étel a nyelésteszt előtt",
+"Teljes adagú heparin rutinkezelésként",
+"Kettős thrombocytagátlás nagy infarctusban"
+],
+"call": [
+"Elzáródás a CT-angiográfián → thrombectomiás centrum",
+"Aluszékonyság nagy vagy cerebellaris infarctusban → idegsebészet és ITO"
+],
+"out": [
+"Nyelésteszt dokumentálva",
+"Pneumatikus kompresszió, ha immobilis",
+"Atorvasztatin 80 mg po. naponta, ha atheroscleroticus"
+],
+"kw": [
+"késői stroke",
+"ébredési stroke",
+"kis stroke",
+"thrombectomia",
+"hemiparesis"
+],
+"ref": "AHA/ASA acute ischemic stroke 2026, AHA/ASA secondary prevention 2021"
+},
+{
+"id": "103",
+"sp": "neuro",
+"t": "Transiens ischaemiás attack",
+"s": "A deficit teljesen megszűnt, képalkotáson nincs infarctus",
+"sev": "high",
+"k": [
+[
+"48 óra",
+"ekkor a legnagyobb a stroke kockázata"
+],
+[
+"ABCD2 ≥ 4",
+"magas kockázat"
+],
+[
+"21 nap",
+"kettős thrombocytagátlás"
+]
+],
+"ask": [
+"Ágy melletti vércukor",
+"EKG: pitvarfibrilláció",
+"CT vagy inkább diffúziós MR",
+"CT-angiográfia vagy nyaki Doppler"
+],
+"pearl": "A kockázat meredeken csökken, ha a kezelés még aznap elindul.",
+"steps": [
+{
+"h": "Győződj meg róla, hogy nem maradt deficit",
+"d": [],
+"n": "Fennálló deficit: stroke-riasztás."
+},
+{
+"h": "Zárd ki a vérzést, majd ABCD2 ≥ 4",
+"d": [
+"Aszpirin · 300 mg po.",
+"Klopidogrel · 300 mg po."
+],
+"n": "24 órán belül. Majd aszpirin 75-100 mg + klopidogrel 75 mg naponta 21 napig, utána egy szer."
+},
+{
+"h": "ABCD2 4 alatt",
+"d": [
+"Aszpirin · 300 mg po."
+],
+"n": "Majd 75-100 mg naponta."
+},
+{
+"h": "Pitvarfibrilláció?",
+"d": [
+"Apixabán · 5 mg po. 12 óránként"
+],
+"n": "Thrombocytagátló helyett, vérzés kizárása után. 2,5 mg, ha 2 teljesül: ≥ 80 éves, ≤ 60 kg, kreatinin ≥ 1,5 mg/dl (133 mikromol/l)."
+},
+{
+"h": "Csökkentsd a hosszú távú kockázatot",
+"d": [
+"Atorvasztatin · 80 mg po. naponta"
+],
+"n": "A vérnyomáskezelést hazaadás előtt vagy röviddel utána indítsd."
+}
+],
+"warn": [
+"Hazaadás a carotisok képalkotása nélkül",
+"TIA-nak nevezni az izolált syncopét, zavartságot vagy szédülést",
+"Kettős thrombocytagátlás hónapokig: vérzés haszon nélkül",
+"Csak az alacsony ABCD2-re hagyatkozni: a carotisstenosis vagy a PF így is magas kockázat"
+],
+"call": [
+"Ismétlődő vagy sűrűsödő epizódok → felvétel, stroke-csapat",
+"Tünetes carotisstenosis ≥ 50% → érsebészet, ideálisan 2 héten belül"
+],
+"out": [
+"Neurológiai vizsgálat normális",
+"EKG és érképalkotás átnézve",
+"Stroke-ambulancia 24-48 órán belül vagy felvétel"
+],
+"kw": [
+"TIA",
+"kis agyi történés",
+"átmeneti gyengeség",
+"amaurosis fugax",
+"átmeneti aphasia"
+],
+"ref": "AHA/ASA secondary prevention 2021, AHA TIA in the ED 2023"
+},
+{
+"id": "104",
+"sp": "neuro",
+"t": "Intracerebralis vérzés",
+"s": "Vér a CT-n, trauma nélkül",
+"sev": "max",
+"k": [
+[
+"130-140 Hgmm",
+"szisztolés cél"
+],
+[
+"≤ 60 perc",
+"az első vérnyomáscsökkentőig és a felfüggesztésig"
+],
+[
+"≥ 15 ml",
+"cerebellaris: műtét"
+]
+],
+"ask": [
+"CT most, CT-angiográfia, ha elérhető",
+"Glasgow, pupillák, NIHSS",
+"INR, thrombocyta, kreatinin",
+"Melyik antikoaguláns, utolsó adag ideje"
+],
+"pearl": "A haematoma korán nő: vérnyomás és felfüggesztés egyszerre.",
+"steps": [
+{
+"h": "Légút",
+"d": [],
+"n": "Intubálj, ha Glasgow ≤ 8 vagy védtelen a légút. Fejvég 30°."
+},
+{
+"h": "Szisztolés 140-220: vidd 130-140-re",
+"d": [
+"Labetalol · 10-20 mg iv.",
+"Nikardipin · 5 mg/óra iv.",
+"Urapidil · 12,5-25 mg iv."
+],
+"n": "Egyet válassz. Labetalol 1-2 perc alatt. Nikardipin: 5-15 percenként 2,5 mg/óra emelés, max. 15 mg/óra. Cél 30-60 percen belül. 220 felett: lassabban."
+},
+{
+"h": "Warfarin, INR ≥ 2",
+"d": [
+"4-faktoros PCC · 25-50 NE/kg iv.",
+"K-vitamin · 10 mg iv."
+],
+"n": "INR 1,3-1,9: 10-20 NE/kg. K-vitamin 50 ml fiz. sóban 20-30 perc alatt. Nincs PCC: plazma 10-15 ml/kg iv."
+},
+{
+"h": "Direkt antikoaguláns",
+"d": [
+"Dabigatrán: idarucizumab · 5 g iv.",
+"Apixabán vagy rivaroxabán: 4-faktoros PCC · 50 NE/kg iv."
+],
+"n": "Idarucizumab: két 2,5 g-os üveg, egyenként 5-10 perc. Ha nincs: PCC 50 NE/kg."
+},
+{
+"h": "Heparin",
+"d": [
+"Protamin · 1 mg 100 NE-nként iv., max. 50 mg"
+],
+"n": "Az utolsó 2-3 órát számold. 10 perc alatt."
+}
+],
+"warn": [
+"130 Hgmm szisztolés alá menni",
+"Az INR-re várni a felfüggesztéssel",
+"Thrombocyta aszpirin miatt műtét nélkül: káros",
+"Szteroid vagy megelőző antiepileptikum"
+],
+"call": [
+"Cerebellaris ≥ 15 ml, hydrocephalus vagy romlás → azonnal idegsebészet",
+"Minden más → stroke-osztály vagy ITO"
+],
+"out": [
+"Szisztolés 130-140 és stabil",
+"INR megismételve PCC után",
+"CT ismétlése 6-24 óra múlva"
+],
+"kw": [
+"vérzéses stroke",
+"agyvérzés",
+"fejfájás",
+"hányás",
+"hemiparesis",
+"coma"
+],
+"ref": "AHA/ASA intracerebral hemorrhage 2026 and 2022"
+},
+{
+"id": "105",
+"sp": "neuro",
+"t": "Subarachnoidealis vérzés",
+"s": "Élete legrosszabb fejfájása, hirtelen kezdet",
+"sev": "max",
+"k": [
+[
+"< 6 óra",
+"a CT szinte kizárja"
+],
+[
+"< 160 Hgmm",
+"szisztolés az ellátás előtt"
+],
+[
+"60 mg / 4 óra",
+"nimodipin 21 napig"
+]
+],
+"ask": [
+"Natív CT most",
+"Negatív CT és 6 órán túl: lumbálpunkció vagy CT-angiográfia",
+"CT-angiográfia, ha igazolt a vér",
+"EKG, troponin, nátrium, véralvadás"
+],
+"pearl": "Az első 24 óra újravérzése öl: korán lásd el az aneurysmát.",
+"steps": [
+{
+"h": "Légút és súlyossági fok",
+"d": [],
+"n": "Glasgow, pupillák, Hunt-Hess. Fejvég 30°, csendes szoba."
+},
+{
+"h": "Fájdalom és hányás",
+"d": [
+"Paracetamol · 1 g iv.",
+"Fentanil · 25-50 mcg iv.",
+"Ondanszetron · 4 mg iv."
+],
+"n": "Paracetamol 15 perc alatt. Fentanil és ondanszetron lassan, legalább 2 perc alatt."
+},
+{
+"h": "Szisztolés 160 felett?",
+"d": [
+"Labetalol · 10-20 mg iv.",
+"Nikardipin · 5 mg/óra iv."
+],
+"n": "Egyet válassz. Labetalol 1-2 perc alatt. Kerüld az ingadozást és a hypotoniát: MAP 65 Hgmm felett."
+},
+{
+"h": "Előzd meg a késői ischaemiát",
+"d": [
+"Nimodipin · 60 mg po. 4 óránként"
+],
+"n": "21 napig. Ha esik a vérnyomás: 30 mg 2 óránként. Ha nem nyel, szondán."
+},
+{
+"h": "Antikoagulált?",
+"d": [],
+"n": "Azonnal függeszd fel, mint intracerebralis vérzésben."
+}
+],
+"warn": [
+"Nimodipin kapszula iv. adva: halálos, csak po. vagy szondán",
+"Megállni a 6 óra után készült negatív CT-nél",
+"Migrénnek nevezni, mert enyhült a fájdalom",
+"Folyadékmegszorítás alacsony nátrium miatt: ischaemiát okoz"
+],
+"call": [
+"Bármilyen subarachnoidealis vér → idegsebészet és endovascularis centrum",
+"Aluszékonyság vagy hydrocephalus → azonnal külső kamradrén"
+],
+"out": [
+"Aneurysma ellátása 24 órán belül tervezve",
+"Neurológiai ellenőrzés óránként",
+"Nátrium naponta kétszer",
+"Vérnyomás 160 alatt, hypotonia nélkül"
+],
+"kw": [
+"SAV",
+"mennydörgésszerű fejfájás",
+"tarkókötöttség",
+"aneurysma",
+"élete legrosszabb fejfájása",
+"syncope"
+],
+"ref": "AHA/ASA aneurysmal SAH 2023"
+},
+{
+"id": "106",
+"sp": "neuro",
+"t": "Status epilepticus",
+"s": "Görcsroham ≥ 5 perc, vagy nincs feltisztulás a rohamok között",
+"sev": "max",
+"k": [
+[
+"5 perc",
+"kezdd a kezelést"
+],
+[
+"20 perc",
+"már fut a második vonal"
+],
+[
+"40 perc",
+"altatás és intubálás"
+]
+],
+"ask": [
+"Vércukor az első percben",
+"Nátrium, kalcium, magnézium, vérgáz",
+"Gyógyszerszintek, terhességi teszt",
+"CT a roham uralása után"
+],
+"pearl": "A szokásos hiba: túl kicsi első adag.",
+"steps": [
+{
+"h": "0-5 perc: ABC és vércukor",
+"d": [
+"Glükóz · 25 g iv."
+],
+"n": "Csak 60 mg/dl (3,3 mmol/l) alatt: 50 ml 50%-os. Alkohol vagy malnutritio: tiamin 100 mg iv."
+},
+{
+"h": "20. hét feletti terhesség vagy postpartum: előbb magnézium",
+"d": [
+"Magnézium-szulfát · 4 g iv."
+],
+"n": "100 ml-ben 15-20 perc alatt, majd 1 g/óra."
+},
+{
+"h": "5-20 perc: első vonal, egyet válassz",
+"d": [
+"Midazolám · 10 mg im.",
+"Lorazepám · 0,1 mg/kg iv., max. 4 mg",
+"Diazepám · 0,15-0,2 mg/kg iv., max. 10 mg"
+],
+"n": "Midazolám, ha nincs véna (40 kg felett, egyszer). Iv. 2-5 perc alatt, 5 perc múlva egyszer ismételd."
+},
+{
+"h": "20-40 perc: második vonal, egyet válassz",
+"d": [
+"Levetiracetám · 60 mg/kg iv., max. 4500 mg",
+"Valproát · 40 mg/kg iv., max. 3000 mg",
+"Fenitoin · 20 mg/kg iv., max. 2000 mg"
+],
+"n": "Az első kettő: 100 ml fiz. só, 10-15 perc. Fenitoin: csak fiz. sóban, max. 50 mg/perc (idős vagy szívbeteg: 25), EKG- és vérnyomás-monitorozás."
+},
+{
+"h": "40 perc felett: harmadik vonal, intubálj",
+"d": [
+"Midazolám · 0,2 mg/kg iv.",
+"Propofol · 1-2 mg/kg iv."
+],
+"n": "Majd midazolám 0,05-2 mg/kg/óra vagy propofol 1-4 mg/kg/óra, EEG-vel."
+}
+],
+"warn": [
+"A benzodiazepin 1-2 mg-os adagokra bontása",
+"Valproát terhességben vagy májbetegségben",
+"Fenitoin toxikus görcsrohamra",
+"Elnézett nonconvulsiv status"
+],
+"call": [
+"Nincs válasz a második vonalra → ITO",
+"30-60 perc alatt nem ébred → sürgős EEG"
+],
+"out": [
+"Ok azonosítva",
+"Második vonalbeli szer beadva, akkor is, ha a roham megszűnt",
+"Légút biztonságos"
+],
+"kw": [
+"görcsroham",
+"görcs",
+"epilepszia",
+"roham",
+"postictalis",
+"status"
+],
+"ref": "AES 2016, ESETT 2019, Neurocritical Care Society 2012"
+},
+{
+"id": "107",
+"sp": "neuro",
+"t": "Első görcsroham, már feltisztult",
+"s": "Első görcsroham, normális vizsgálat, kiindulási állapot",
+"sev": "mod",
+"k": [
+[
+"Vércukor",
+"és nátrium először"
+],
+[
+"CT",
+"felnőttnél hazaadás előtt"
+],
+[
+"Nem kell gyógyszer",
+"ha a vizsgálat és a leletek normálisak"
+]
+],
+"ask": [
+"Szemtanú: mit látott, meddig tartott, hogyan tért magához",
+"Ágy melletti vércukor, nátrium, kalcium",
+"Terhességi teszt és EKG",
+"Natív CT",
+"Alkohol, tramadol, bupropion, megvonás"
+],
+"pearl": "Egyetlen nem provokált görcsroham nem epilepszia, és az SBO-n általában nem kell kezelni.",
+"steps": [
+{
+"h": "Tényleg görcsroham volt?",
+"d": [],
+"n": "Oldalsó nyelvharapás és utána zavartság: görcsroham. Sápadtság, gyors feltisztulás: syncope. Nézd meg a QT-t."
+},
+{
+"h": "Rendezd a kiváltó okot",
+"d": [
+"Glükóz · 25 g iv."
+],
+"n": "60 mg/dl (3,3 mmol/l) alatt. Nátrium 120 alatt görcsrohammal: lásd a hyponatraemia-protokollt."
+},
+{
+"h": "Alkohollal összefüggő",
+"d": [
+"Lorazepám · 2 mg iv."
+],
+"n": "Lassan, 2 perc alatt. Csökkenti a kiújulást. Mellé tiamin 100 mg iv."
+},
+{
+"h": "Eltérés a CT-n vagy korábbi rohamok?",
+"d": [
+"Levetiracetám · 500 mg po. 12 óránként"
+],
+"n": "Neurológussal egyeztetve kezdd. Felezd, ha a kreatinin-clearance 30 ml/perc alatti."
+},
+{
+"h": "Újra görcsöl",
+"d": [
+"Lorazepám · 4 mg iv."
+],
+"n": "2 perc alatt. Ha ≥ 5 percig tart, kövesd a status-protokollt."
+}
+],
+"warn": [
+"Rángással járó syncopét epilepsziának címkézni",
+"Hazaadás EKG vagy terhességi teszt nélkül",
+"Hazaadás lázzal, fejfájással, HIV-vel vagy antikoagulánssal képalkotás vagy indokolt lumbálpunkció nélkül",
+"Megfeledkezni a hátsó vállficamról"
+],
+"call": [
+"Gócjel, láz, második roham vagy nem teljes feltisztulás → felvétel",
+"Eltérés a CT-n → neurológia vagy idegsebészet"
+],
+"out": [
+"Normális vizsgálat és kiindulási tudatállapot",
+"Kontrollig tilos vezetni, magasban dolgozni, egyedül úszni",
+"Ambuláns EEG és MR",
+"Hazaadás kísérővel"
+],
+"kw": [
+"első roham",
+"görcs",
+"nyelvharapás",
+"epilepszia",
+"eszméletvesztés"
+],
+"ref": "ACEP seizure policy 2024, AAN/AES first seizure 2015"
+},
+{
+"id": "108",
+"sp": "neuro",
+"t": "Migrénes roham",
+"s": "Ismert mintázat, normális neurológiai vizsgálat",
+"sev": "mod",
+"k": [
+[
+"10 mg iv.",
+"proklorperazin"
+],
+[
+"15 perc",
+"infúziós idő: kevesebb akathisia"
+],
+[
+"0 opioid",
+"rontanak rajta"
+]
+],
+"ask": [
+"A szokásos migrén? Ha nem: vészjeles fejfájás protokoll",
+"Teljes neurológiai vizsgálat, nyak és testhőmérséklet",
+"Terhességi teszt",
+"Triptán vagy ergotszármazék az elmúlt 24 órában"
+],
+"pearl": "Az antiemetikum a fájdalmat is kezeli, nem csak a hányást.",
+"steps": [
+{
+"h": "Első vonal, egyet válassz",
+"d": [
+"Proklorperazin · 10 mg iv.",
+"Metoklopramid · 10 mg iv."
+],
+"n": "50-100 ml fiz. sóban 15 perc alatt. Nyugtalanság: difenhidramin 25 mg iv. 2 perc alatt."
+},
+{
+"h": "Mellé gyulladáscsökkentő",
+"d": [
+"Ketorolak · 15-30 mg iv."
+],
+"n": "1-2 perc alatt. Vesebetegségben, fekélyben, antikoagulálás mellett vagy terhességben ne."
+},
+{
+"h": "Nincs érbetegség, és 24 órán belül nem volt triptán",
+"d": [
+"Szumatriptán · 6 mg sc."
+],
+"n": "1 óra múlva egyszer ismételhető, max. 12 mg 24 óra alatt."
+},
+{
+"h": "Nem javul, vagy első vonalként, ha van gyakorlatod",
+"d": [
+"Occipitalis idegblokád: 0,5%-os bupivakain · oldalanként 2-3 ml"
+],
+"n": "Nervus occipitalis major, előbb aspirálj."
+},
+{
+"h": "Csökkentsd a kiújulás kockázatát",
+"d": [
+"Dexametazon · 10 mg iv."
+],
+"n": "Egyszeri adag, 2-5 perc alatt."
+}
+],
+"warn": [
+"Morfin, hidromorfon vagy tramadol: kisebb enyhülés, több visszatérés",
+"Triptán coronariabetegségben, stroke-ban vagy nem kontrollált hypertoniában",
+"Triptán ergotszármazék után 24 órán belül",
+"Minden enyhülő fejfájást migrénnek nevezni"
+],
+"call": [
+"Új deficit, láz vagy a szokásostól eltérő → vészjeles fejfájás protokoll",
+"72 órán túl vagy nincs válasz → neurológia"
+],
+"out": [
+"Fájdalom csökkent, a folyadékot tolerálja",
+"Normális vizsgálat megismételve",
+"Rohamoldó heti ≤ 2 napon",
+"Tudja, mikor jöjjön vissza"
+],
+"kw": [
+"fejfájás",
+"fénykerülés",
+"aura",
+"hányás",
+"féloldali fejfájás"
+],
+"ref": "American Headache Society ED guideline 2025"
+},
+{
+"id": "109",
+"sp": "neuro",
+"t": "Mennydörgésszerű és vészjeles fejfájás",
+"s": "1 percen belül tetőző fájdalom, vagy bármely vészjel",
+"sev": "high",
+"k": [
+[
+"< 1 perc",
+"a fájdalom csúcsáig"
+],
+[
+"> 50 év",
+"új fejfájás: gondolj GCA-ra"
+],
+[
+"A normális CT",
+"nem zárja le az esetet"
+]
+],
+"ask": [
+"Natív CT most",
+"Fej-nyaki CT-angiográfia, vénás fázis",
+"Lumbálpunkció, ha a CT negatív és 6 órán túl van",
+"We és CRP 50 év felett",
+"Karboxihemoglobin, ha többen betegek"
+],
+"pearl": "Dissectióban, vénás thrombosisban és vasoconstrictióban is normális lehet a CT.",
+"steps": [
+{
+"h": "Menj végig a vészjeleken",
+"d": [],
+"n": "Láz, deficit, papillaoedema, daganat, HIV, terhesség vagy postpartum, antikoaguláns, terhelés."
+},
+{
+"h": "Láz vagy tarkókötöttség: ne várj",
+"d": [
+"Dexametazon · 10 mg iv.",
+"Ceftriaxon · 2 g iv.",
+"Vankomicin · 25-30 mg/kg iv."
+],
+"n": "Előbb vagy egyszerre dexametazon. Ceftriaxon 30 perc alatt, vankomicin legfeljebb 15 mg/perc. 50 felett vagy immunszupprimáltnál: ampicillin 2 g iv."
+},
+{
+"h": "50 felett állkapocsfájdalommal vagy látásvesztéssel",
+"d": [
+"Metilprednizolon · 1 g iv.",
+"Prednizon · 60 mg po."
+],
+"n": "Látásvesztés: iv. 250 ml-ben ≥ 1 óra alatt, naponta 3 napig. Egyébként po."
+},
+{
+"h": "Igazolt vénás thrombosis",
+"d": [
+"Enoxaparin · 1 mg/kg sc. 12 óránként"
+],
+"n": "Vérzéses infarctusnál is. 24 óránként, ha a clearance 30 ml/perc alatti."
+},
+{
+"h": "Fájdalom",
+"d": [
+"Paracetamol · 1 g iv."
+],
+"n": "15 perc alatt. Triptánt ne, amíg a vasoconstrictio nincs kizárva."
+}
+],
+"warn": [
+"Hazaadás, mert hatott a fájdalomcsillapító",
+"A biopsziára várni a szteroiddal",
+"Elnézett akut glaucoma: nézd meg a szemet",
+"Szülés utáni fejfájást tenziósnak nevezni"
+],
+"call": [
+"Vér, dissectio vagy thrombosis → idegsebészet vagy stroke-csapat",
+"Látásvesztés → azonnal szemészet"
+],
+"out": [
+"Ok megnevezve vagy kizárva",
+"Szemfenék és látótér",
+"Egyértelmű visszatérési utasítás"
+],
+"kw": [
+"hirtelen fejfájás",
+"élete legrosszabb fejfájása",
+"arteritis temporalis",
+"dissectio",
+"vénás thrombosis",
+"RCVS"
+],
+"ref": "ACEP headache policy 2019, ACR/VF GCA 2021, IDSA meningitis 2004"
+},
+{
+"id": "110",
+"sp": "neuro",
+"t": "Akut vertigo",
+"s": "A fül vagy a kisagy?",
+"sev": "mod",
+"k": [
+[
+"HINTS",
+"csak ha most is van nystagmus"
+],
+[
+"< 1 perc",
+"pozicionális: Dix-Hallpike"
+],
+[
+"Nem tud járni",
+"gondolj stroke-ra"
+]
+],
+"ask": [
+"Folyamatos vagy rohamokban? Mi váltja ki?",
+"Járás: ül és jár egyedül?",
+"Folyamatos, nystagmussal: HINTS",
+"Helyzetváltásra rohamok: Dix-Hallpike",
+"Vércukor és EKG"
+],
+"pearl": "Folyamatos vertigóban a normális fejimpulzusteszt a rossz jel.",
+"steps": [
+{
+"h": "Van centrális jel?",
+"d": [],
+"n": "Normális fejimpulzus, irányváltó nystagmus, vertikális skew, új süketség, deficit vagy járásképtelenség: kezeld stroke-ként."
+},
+{
+"h": "Pozicionális, hátsó ívjárat",
+"d": [],
+"n": "Epley-manőver az érintett oldalon. Ha nem szűnik, ismételd. Gyógyszer nem kell."
+},
+{
+"h": "Hányás és hányinger",
+"d": [
+"Ondanszetron · 4 mg iv.",
+"Metoklopramid · 10 mg iv."
+],
+"n": "Egyet válassz. Ondanszetron 2-5 perc alatt. Metoklopramid 15 perc alatt."
+},
+{
+"h": "Folyamatos vertigo, rövid tüneti kezelés",
+"d": [
+"Dimenhidrinát · 50 mg iv. vagy im.",
+"Diazepám · 5 mg po."
+],
+"n": "Iv. 10 ml fiz. sóban 2 perc alatt. Legfeljebb 2-3 nap: késlelteti a kompenzációt."
+},
+{
+"h": "Neuritis vestibularis 72 órán belül",
+"d": [
+"Prednizon · 60 mg po. naponta"
+],
+"n": "5 nap, majd 5 nap alatt leépítés. Gyenge evidencia: dönts a beteggel."
+}
+],
+"warn": [
+"Natív CT hátsó skálai stroke kizárására: a legtöbbet nem látja",
+"HINTS olyan betegnél, akinek épp nincs vertigója vagy nystagmusa",
+"Hetekig szedatívum",
+"Járásképtelen beteg hazaadása"
+],
+"call": [
+"Bármely centrális jel → diffúziós MR és angiográfia, neurológia",
+"Hirtelen süketség → előbb stroke, aztán fül-orr-gégészet"
+],
+"out": [
+"Segítség nélkül jár",
+"A folyadékot tolerálja",
+"HINTS vagy Dix-Hallpike leírva",
+"Tünetek alatt nem vezethet"
+],
+"kw": [
+"szédülés",
+"BPPV",
+"neuritis vestibularis",
+"nystagmus",
+"kisagyi stroke",
+"hányás"
+],
+"ref": "SAEM GRACE-3 2023"
+},
+{
+"id": "111",
+"sp": "neuro",
+"t": "Guillain-Barré-szindróma",
+"s": "Felszálló gyengeség gyenge vagy hiányzó reflexekkel",
+"sev": "high",
+"k": [
+[
+"< 20 ml/kg",
+"vitálkapacitás: intubálj"
+],
+[
+"0,4 g/kg",
+"napi IVIG 5 napig"
+],
+[
+"4 hét",
+"a gyengeség csúcsa"
+]
+],
+"ask": [
+"Vitálkapacitás és belégzési nyomás most, majd 4-6 óránként",
+"Reflexek, nyakhajlítás, nyelés, járás",
+"Kálium, magnézium, foszfát, CK",
+"Lumbálpunkció: magas fehérje, kevés sejt",
+"EKG és folyamatos monitorozás"
+],
+"pearl": "A normális oxigénszaturáció hamis megnyugvás: utoljára esik.",
+"steps": [
+{
+"h": "Kap levegőt?",
+"d": [],
+"n": "Vitálkapacitás 20 ml/kg alatt, belégzési nyomás gyengébb, mint -30 H2Ocm, kilégzési 40 alatt, vagy 30%-os esés: elektív intubálás."
+},
+{
+"h": "Intubálás",
+"d": [
+"Rokurónium · 1,2 mg/kg iv.",
+"Ketamin · 1 mg/kg iv."
+],
+"n": "Készülj nagy vérnyomás-ingadozásra: ha instabil, csökkentsd a ketamint."
+},
+{
+"h": "Nem tud egyedül járni, az első 2 hétben",
+"d": [
+"Immunglobulin · 0,4 g/kg/nap iv."
+],
+"n": "5 napig, lassú indítással. A plazmacsere (4-5 alkalom, legfeljebb 4 hétig) egyenértékű."
+},
+{
+"h": "Előzz meg és csillapíts",
+"d": [
+"Enoxaparin · 40 mg sc. naponta",
+"Gabapentin · 300 mg po. 8 óránként"
+],
+"n": "Gyakori a neuropathiás fájdalom. Veseelégtelenségben mindkettőt módosítsd."
+},
+{
+"h": "Instabil vérnyomás vagy ritmus",
+"d": [],
+"n": "Rövid hatású szerek kis adagban. Szívásra bradycardia: atropin 0,5-1 mg iv."
+}
+],
+"warn": [
+"Szukcinilkolin: halálos hyperkalaemia",
+"Kortikoszteroid: nem segít",
+"A lumbálpunkcióra várni: az első héten a fehérje normális lehet",
+"Plazmacsere, majd utána IVIG"
+],
+"call": [
+"Csökkenő vitálkapacitás, arc- vagy nyelési gyengeség, dysautonomia → ITO",
+"Bármilyen gyanú → neurológia és felvétel"
+],
+"out": [
+"Vitálkapacitás dokumentálva 4-6 óránként",
+"Nyelés felmérve",
+"Folyamatos EKG és vérnyomás",
+"Érzésszint vagy sphincterzavar → gerinc-MR"
+],
+"kw": [
+"felszálló bénulás",
+"areflexia",
+"gyengeség",
+"zsibbadás",
+"posztinfekciós"
+],
+"ref": "EAN/PNS 2023"
+},
+{
+"id": "112",
+"sp": "neuro",
+"t": "Myastheniás krízis",
+"s": "Myasthenia légzési vagy nyelési elégtelenséggel",
+"sev": "max",
+"k": [
+[
+"< 20 ml/kg",
+"vitálkapacitás: ITO"
+],
+[
+"< 15 ml/kg",
+"intubálj"
+],
+[
+"2 g/kg",
+"teljes IVIG, 2-5 nap alatt"
+]
+],
+"ask": [
+"Vitálkapacitás és belégzési nyomás 2-4 óránként",
+"Nyakhajlítás, számolás 20-ig egy levegővel, nyelés",
+"Vérgáz: az emelkedő CO2 késői jel",
+"Kiváltó: infekció, új gyógyszer, műtét",
+"Mellkasröntgen"
+],
+"pearl": "A beteg nyugodtnak látszik, mert az arcizmai nem mutatják a fulladást.",
+"steps": [
+{
+"h": "Korán támogasd a légzést",
+"d": [],
+"n": "Ültesd fel, szívás, NIV, mielőtt a CO2 45 Hgmm fölé megy, ha a váladék uralható. Elektíven intubálj."
+},
+{
+"h": "Intubálás",
+"d": [
+"Rokurónium · 0,6 mg/kg iv.",
+"Ketamin · 1-2 mg/kg iv."
+],
+"n": "Rokurónium a szokásos adag felével: nagyon érzékeny, elhúzódó hatás. Felfüggesztés: szugammadex 2-4 mg/kg iv."
+},
+{
+"h": "Piridosztigmin szüneteltetése",
+"d": [],
+"n": "Amíg intubált vagy tele van váladékkal. Javuláskor indítsd újra."
+},
+{
+"h": "Gyors immunterápia, egyet válassz",
+"d": [
+"Plazmacsere · 5 alkalom",
+"Immunglobulin · 0,4 g/kg/nap iv., 5 nap"
+],
+"n": "A plazmacsere gyorsabban hat. IVIG: lassú kezdő sebesség."
+},
+{
+"h": "Kezeld az infekciót",
+"d": [
+"Ceftriaxon · 2 g iv. naponta"
+],
+"n": "100 ml-ben 30 perc alatt. Olyan szert válassz, ami nem blokkolja a neuromuscularis junctiót."
+}
+],
+"warn": [
+"Fluorokinolon, makrolid, aminoglikozid, iv. magnézium, béta-blokkoló: légzési elégtelenség",
+"Nagy adagú szteroid biztosított légút nélkül",
+"Az SpO2-re vagy vérgázra hagyatkozni",
+"Szukcinilkolin szokásos adagban: kiszámíthatatlan válasz"
+],
+"call": [
+"Vitálkapacitás 20 ml/kg alatt vagy rossz nyelés → ITO",
+"Minden krízis → neurológia plazmacserére vagy IVIG-re"
+],
+"out": [
+"Vitálkapacitás trendje",
+"Új gyógyszerek egyenként átnézve",
+"Kiváltó ok kezelve",
+"Rossz nyelésnél semmi szájon át"
+],
+"kw": [
+"ptosis",
+"kettős látás",
+"dysphagia",
+"myasthenia gravis",
+"légzési elégtelenség"
+],
+"ref": "MGFA international consensus 2016 and 2020"
+},
+{
+"id": "113",
+"sp": "neuro",
+"t": "Akut gerincvelő-kompresszió",
+"s": "Gyenge lábak, érzésszint, retentio vagy lovaglónadrág-zsibbadás",
+"sev": "max",
+"k": [
+[
+"16 mg",
+"dexametazon metastasisnál"
+],
+[
+"> 200 ml",
+"residuum: gondolj cauda equinára"
+],
+[
+"Teljes gerinc",
+"MR, nem csak a fájdalmas szint"
+]
+],
+"ask": [
+"A teljes gerinc sürgős MR-vizsgálata",
+"Hólyagresiduum, perianalis érzés, anustónus",
+"A lábgyengeség kezdetének pontos ideje",
+"CRP, láz esetén hemokultúra, INR",
+"Daganat, iv. droghasználat, antikoaguláns"
+],
+"pearl": "Aki járva megy a műtőbe, járva jön ki. Aki bénultan érkezik, ritkán gyógyul.",
+"steps": [
+{
+"h": "Védd a gerincet",
+"d": [],
+"n": "Instabilitás vagy trauma esetén laposan, tengelyben fektetve. Retentiónál hólyagkatéter."
+},
+{
+"h": "Metastasis deficittel",
+"d": [
+"Dexametazon · 16 mg po. vagy iv."
+],
+"n": "Iv. 5 perc alatt. Majd naponta 16 mg 1-2 adagban műtétig vagy sugárkezelésig."
+},
+{
+"h": "Epiduralis tályog: tenyésztés, majd antibiotikum",
+"d": [
+"Vankomicin · 25-30 mg/kg iv.",
+"Ceftriaxon · 2 g iv. 12 óránként"
+],
+"n": "Vankomicin legfeljebb 15 mg/perc. Ceftriaxon 30 perc alatt. Deficit vagy sepsis esetén ne késlekedj."
+},
+{
+"h": "Epiduralis haematoma",
+"d": [],
+"n": "Azonnal függeszd fel az antikoagulánst, és műtét."
+},
+{
+"h": "Fájdalom",
+"d": [
+"Morfin · 2-5 mg iv.",
+"Paracetamol · 1 g iv."
+],
+"n": "Morfin 5-10 percenként hatásig. Paracetamol 15 perc alatt."
+}
+],
+"warn": [
+"Az incontinentiára várni: késői jel",
+"Csak lumbalis MR lábgyengeségnél",
+"Rutinszerű nagy adagú metilprednizolon traumában",
+"Szteroid biopszia előtt, ha lymphoma valószínű és nincs deficit"
+],
+"call": [
+"Igazolt kompresszió → azonnal gerincsebészet",
+"Metastaticus → onkológia és sugárterápia még aznap"
+],
+"out": [
+"Izomerő, szint és sphincterek leírva, idővel",
+"Hólyag leürítve",
+"MR kész vagy áthelyezés elfogadva"
+],
+"kw": [
+"cauda equina",
+"paraparesis",
+"vizeletretentio",
+"hátfájás",
+"epiduralis tályog",
+"metastasis"
+],
+"ref": "NICE NG234 2023, IDSA vertebral osteomyelitis 2015"
+},
+{
+"id": "114",
+"sp": "neuro",
+"t": "Emelkedett koponyaűri nyomás és beékelődés",
+"s": "Romló tudat, tág pupilla, kóros tartás",
+"sev": "max",
+"k": [
+[
+"Fejvég 30°",
+"egyenes nyak, első lépés"
+],
+[
+"0,5-1 g/kg",
+"mannit"
+],
+[
+"PaCO2 30-35",
+"csak áthidalásként"
+]
+],
+"ask": [
+"Glasgow és pupillák 15 percenként",
+"CT, amint biztonságos a légút",
+"Nátrium, ozmolalitás, vércukor, vérgáz",
+"Véralvadás és antikoagulánsok"
+],
+"pearl": "Bradycardia hypertoniával és szabálytalan légzéssel: már zajlik a beékelődés.",
+"steps": [
+{
+"h": "Egyszerű lépések",
+"d": [],
+"n": "Fejvég 30°, nyak középvonalban, nyakrögzítő és tubusrögzítő lazítva. SpO2 ≥ 94%, szisztolés ≥ 110 Hgmm."
+},
+{
+"h": "Légút, Glasgow ≤ 8",
+"d": [
+"Propofol · 1-2 mg/kg iv.",
+"Rokurónium · 1,2 mg/kg iv."
+],
+"n": "Alacsony vérnyomásnál propofol helyett ketamin 1-2 mg/kg iv. Kerüld a hypotoniát."
+},
+{
+"h": "Ozmoterápia, egyet válassz",
+"d": [
+"20%-os mannit · 0,5-1 g/kg iv.",
+"3%-os NaCl · 250 ml iv.",
+"23,4%-os NaCl · 30 ml iv."
+],
+"n": "10-20 perc alatt. A 23,4%-os csak centrális vénán. Hypotoniában hipertóniás NaCl."
+},
+{
+"h": "A pupilla továbbra is tág",
+"d": [],
+"n": "Hiperventilálj PaCO2 30-35 Hgmm-ig, csak a műtőbe vezető úton."
+},
+{
+"h": "Tumoroedema",
+"d": [
+"Dexametazon · 10 mg iv."
+],
+"n": "Majd 4 mg 6 óránként. Stroke-ban, vérzésben, traumában ne."
+}
+],
+"warn": [
+"Lumbálpunkció CT előtt",
+"Hipotóniás vagy glükózos folyadék",
+"Tartós hiperventiláció: ischaemiát okoz",
+"Nitroprusszid, vagy a Cushing-reflex vérnyomásának csökkentése"
+],
+"call": [
+"Bármely beékelődési jel → azonnal idegsebészet, a CT-lelet előtt is",
+"Hydrocephalus → kamradrén"
+],
+"out": [
+"Pupillák minden adag után újra ellenőrizve",
+"Nátrium 155-160 mEq/l alatt",
+"MAP ≥ 80 Hgmm",
+"Mannit után vizeletmérés katéterrel"
+],
+"kw": [
+"beékelődés",
+"anisocoria",
+"Cushing-reflex",
+"koponyaűri nyomásfokozódás",
+"coma"
+],
+"ref": "Neurocritical Care Society ENLS, Brain Trauma Foundation 2016"
+},
+{
+"id": "115",
+"sp": "neuro",
+"t": "Ismeretlen eredetű coma",
+"s": "Glasgow ≤ 8 egyértelmű ok nélkül",
+"sev": "max",
+"k": [
+[
+"Vércukor",
+"az első percben"
+],
+[
+"Pupillák",
+"strukturális vagy toxikus?"
+],
+[
+"Basilaris",
+"az elnézett stroke"
+]
+],
+"ask": [
+"Ágy melletti vércukor",
+"Pupillák, szemállás, válasz mindkét oldalon",
+"Vérgáz CO-val és laktáttal, nátrium, kalcium, ammónia",
+"EKG: QRS és QT",
+"CT és CT-angiográfia"
+],
+"pearl": "Normális CT: arteria basilaris, nonconvulsiv roham, méreg, infekció.",
+"steps": [
+{
+"h": "ABC és nyak",
+"d": [],
+"n": "Oxigén, testhőmérséklet, trauma lehetőségénél nyakrögzítő."
+},
+{
+"h": "Ami most visszafordítható",
+"d": [
+"Glükóz · 25 g iv.",
+"Naloxon · 0,04-0,4 mg iv.",
+"Tiamin · 200 mg iv."
+],
+"n": "Glükóz 60 mg/dl (3,3 mmol/l) alatt. Naloxon 2-3 percenként lassú légzésnél. Tiamin 100 ml-ben 30 perc alatt."
+},
+{
+"h": "Nem védi a légutat",
+"d": [
+"Ketamin · 1-2 mg/kg iv.",
+"Rokurónium · 1,2 mg/kg iv."
+],
+"n": "Relaxálás előtt dokumentáld a neurológiai vizsgálatot."
+},
+{
+"h": "Láz vagy nincs magyarázat",
+"d": [
+"Ceftriaxon · 2 g iv.",
+"Vankomicin · 25-30 mg/kg iv.",
+"Aciklovir · 10 mg/kg iv."
+],
+"n": "Előbb dexametazon 10 mg iv. Ceftriaxon 30 perc, aciklovir 1 óra alatt, vankomicin legfeljebb 15 mg/perc. 50 felett: mellé ampicillin 2 g iv."
+},
+{
+"h": "Szemdeviáció vagy finom rángás",
+"d": [
+"Lorazepám · 4 mg iv."
+],
+"n": "2 perc alatt. Kezeld statusként, és kérj EEG-t."
+}
+],
+"warn": [
+"Flumazenil tesztként: görcsroham",
+"Alkoholra fogni CT vagy vércukor nélkül",
+"CT védtelen légúttal",
+"Agytörzsi jeleknél elmaradt CT-angiográfia"
+],
+"call": [
+"Basilaris elzáródás → thrombectomiás centrum",
+"Térfoglalás vagy beékelődés → idegsebészet",
+"Nincs meg az ok → ITO, lumbálpunkció, EEG"
+],
+"out": [
+"Glasgow és pupillák 15 percenként",
+"Anamnézis: gyógyszerek, utoljára tünetmentesen",
+"Ok vagy terv leírva"
+],
+"kw": [
+"eszméletlen",
+"nem reagál",
+"alacsony Glasgow",
+"stupor",
+"túladagolás"
+],
+"ref": "Neurocritical Care Society ENLS coma, IDSA meningitis 2004"
+},
+{
+"id": "116",
+"sp": "neuro",
+"t": "Bell-paresis",
+"s": "Az egész arcfél, a homlok is",
+"sev": "mod",
+"k": [
+[
+"Homlok",
+"érintett: perifériás"
+],
+[
+"72 óra",
+"a szteroid elkezdésére"
+],
+[
+"A szem",
+"az, ami elveszhet"
+]
+],
+"ask": [
+"Tudja ráncolni a homlokát és becsukni a szemét?",
+"A neurológiai vizsgálat többi része, járás is",
+"Keress hólyagokat a fülben és a szájpadon",
+"Vércukor diabetesben",
+"Kezdet: órák, nem hónapok alatt"
+],
+"pearl": "Ha a homlok megkímélt, stroke, amíg az ellenkezője be nem bizonyosodik.",
+"steps": [
+{
+"h": "Igazold, hogy perifériás és izolált",
+"d": [],
+"n": "Végtaggyengeség, kettős látás, vertigo vagy dysarthria: stroke-protokoll."
+},
+{
+"h": "Szteroid 72 órán belül",
+"d": [
+"Prednizon · 60 mg po. naponta"
+],
+"n": "5 nap, majd naponta 10 mg-mal csökkentsd (összesen 10 nap). Alternatíva: prednizolon 50 mg po. naponta 10 napig."
+},
+{
+"h": "Súlyos vagy teljes bénulás: mellé antivirális szer",
+"d": [
+"Valaciklovir · 1 g po. 8 óránként"
+],
+"n": "7 nap. Önmagában soha. Veseelégtelenségben módosítsd."
+},
+{
+"h": "Hólyagok vagy erős fülfájás (Ramsay Hunt)",
+"d": [
+"Valaciklovir · 1 g po. 8 óránként",
+"Prednizon · 60 mg po. naponta"
+],
+"n": "7-10 nap, fül-orr-gégészeti kontroll."
+},
+{
+"h": "Védd a szemet",
+"d": [],
+"n": "Nappal műkönny 1-2 óránként, éjjel kenőcs és ragtapasz, kint szemüveg."
+}
+],
+"warn": [
+"Elmaradt szemvédelem: cornealis fekély",
+"Antivirális szer szteroid nélkül",
+"Diabetesben szteroid mellett nem ellenőrzött vércukor",
+"Bell-paresisnek nevezni lassan progrediáló vagy kétoldali bénulást"
+],
+"call": [
+"Vörös vagy fájó szem → szemészet 24 órán belül",
+"Kétoldali, visszatérő vagy más ideggel együtt → neurológia"
+],
+"out": [
+"A többi vizsgálat normális",
+"Szemvédelmi utasítás átadva és megértve",
+"Kontroll 1-2 hét múlva",
+"3 hónap után sincs javulás → szakorvos"
+],
+"kw": [
+"arcidegbénulás",
+"arcaszimmetria",
+"nem tudja becsukni a szemét",
+"Ramsay Hunt",
+"ferde száj"
+],
+"ref": "AAO-HNS Bell's palsy 2013, AAN 2012"
+},
+{
+"id": "117",
+"sp": "psiq",
+"t": "Az agitált beteg",
+"s": "Magára vagy másokra veszélyes, szóval nem nyugtatható",
+"sev": "high",
+"k": [
+[
+"5 perc",
+"előbb próbálj beszélni"
+],
+[
+"Vércukor",
+"és SpO2: mindig"
+],
+[
+"15 perc",
+"értékeld újra minden adag után"
+]
+],
+"ask": [
+"Vércukor, SpO2, testhőmérséklet, pulzus, amint lehet",
+"Szervi ok? Láz, dezorientáció, kóros vitális paraméter, 45 felett előzmény nélkül",
+"Alkohol, stimulánsok, megvonás",
+"EKG, ha megnyugodott: QTc"
+],
+"pearl": "Nincs pszichiátriai előzmény: szervi, amíg az ellenkezője be nem bizonyosodik.",
+"steps": [
+{
+"h": "Deeszkaláció",
+"d": [],
+"n": "Egy ember beszél, két karnyújtásnyira, szabad kijárat, kínálj választást. Biztonsági őr ne legyen szem előtt."
+},
+{
+"h": "Elfogadja a po. gyógyszert",
+"d": [
+"Lorazepám · 1-2 mg po.",
+"Olanzapin · 10 mg po."
+],
+"n": "Egyet válassz. Lorazepám: megvonás vagy stimuláns. Olanzapin: pszichózis."
+},
+{
+"h": "Elutasítja: im., egyet válassz",
+"d": [
+"Droperidol · 5 mg im. + midazolám · 5 mg im.",
+"Haloperidol · 5 mg im. + midazolám · 5 mg im.",
+"Olanzapin · 10 mg im. önmagában"
+],
+"n": "Szükség esetén egyszer ismételd 15-20 perc múlva (olanzapin: 2 óra múlva). 65 felett vagy esendőnél: fél adag vagy kevesebb."
+},
+{
+"h": "Közvetlen életveszély",
+"d": [
+"Ketamin · 4 mg/kg im.",
+"Ketamin · 1 mg/kg iv."
+],
+"n": "Iv. 1-2 perc alatt. Csak ha készen állsz az intubálásra."
+},
+{
+"h": "Minden szedálás után",
+"d": [],
+"n": "Oldalfekvés, SpO2 és kapnográfia, vérnyomás 5-15 percenként, rögzítés mielőbb le."
+}
+],
+"warn": [
+"Hason fekvő rögzítés vagy nyomás a mellkason: megöli",
+"Im. olanzapin parenteralis benzodiazepinnel vagy alkohollal: keringés- és légzésmegállás",
+"Benzodiazepin ittas betegnek monitor nélkül",
+"Az ok keresésének elmaradása"
+],
+"call": [
+"Testhőmérséklet 39 °C felett, rigiditás vagy mély szedáció → ITO",
+"Szervi ok kizárva → pszichiátria"
+],
+"out": [
+"Vércukor, testhőmérséklet és EKG kész",
+"Rögzítés ideje és oka dokumentálva",
+"Folyamatos monitorozás a szedáció alatt"
+],
+"kw": [
+"agresszív",
+"erőszakos",
+"agitatio",
+"nyugtalan",
+"rögzítés",
+"szedálás"
+],
+"ref": "ACEP severe agitation 2023, Project BETA 2012"
+},
+{
+"id": "118",
+"sp": "psiq",
+"t": "Delirium időskorban",
+"s": "Akut, hullámzó zavartság figyelemzavarral",
+"sev": "high",
+"k": [
+[
+"4AT ≥ 4",
+"valószínű delirium"
+],
+[
+"Órák-napok",
+"a kezdet, és hullámzik"
+],
+[
+"Az ok",
+"a kezelés"
+]
+],
+"ask": [
+"Vércukor, SpO2, testhőmérséklet, hólyag és rectum",
+"Gyógyszerlista: antikolinerg szerek, benzodiazepinek, opioidok",
+"Nátrium, kalcium, kreatinin, vérkép, tünet esetén vizelet",
+"EKG, mellkasröntgen. CT elesés, antikoaguláns vagy deficit esetén"
+],
+"pearl": "A csendes, aluszékony beteg is deliráns, és neki a legrosszabb a prognózisa.",
+"steps": [
+{
+"h": "Keresd és kezeld az okot",
+"d": [],
+"n": "Infekció, retentio, obstipatio, fájdalom, hypoxia, infarctus, gyógyszer, megvonás."
+},
+{
+"h": "Először a fájdalmat kezeld",
+"d": [
+"Paracetamol · 1 g po."
+],
+"n": "8 óránként, max. 3 g/nap. 50 kg alatt: 15 mg/kg adagonként."
+},
+{
+"h": "Gyógyszer nélkül",
+"d": [],
+"n": "Szemüveg, hallókészülék, család, nappal fény, járás, víz, kanülök és katéterek eltávolítása."
+},
+{
+"h": "Csak ha veszélyes vagy szenved",
+"d": [
+"Haloperidol · 0,5 mg po. vagy im.",
+"Olanzapin · 2,5 mg po."
+],
+"n": "Egyet válassz. 30-60 perc múlva ismételhető. Előbb EKG."
+},
+{
+"h": "Parkinson-kór vagy Lewy-testes demencia",
+"d": [
+"Kvetiapin · 12,5-25 mg po."
+],
+"n": "Haloperidolt soha."
+}
+],
+"warn": [
+"Haloperidol 5 mg idős betegnek",
+"Benzodiazepin, kivéve alkohol- vagy szedatívummegvonásban",
+"Tünetmentes bacteriuria kezelése okként",
+"Fizikai rögzítés vagy katéter kényelemből"
+],
+"call": [
+"Sepsis, deficit vagy csökkenő Glasgow → sokktalanító, CT",
+"Ismeretlen ok → felvétel, geriátria vagy belgyógyászat"
+],
+"out": [
+"Ok leírva",
+"Hólyag ellenőrizve, fájdalom kezelve",
+"QTc 500 ms alatt",
+"Család tájékoztatva: ez nem demencia"
+],
+"kw": [
+"zavartság",
+"dezorientáció",
+"idős",
+"esti zavartság",
+"hypoactiv",
+"agitatio"
+],
+"ref": "NICE CG103, SIGN 157"
+},
+{
+"id": "119",
+"sp": "psiq",
+"t": "Akut pszichózis",
+"s": "Téveszmék vagy hallucinációk tiszta tudat mellett",
+"sev": "high",
+"k": [
+[
+"Előbb a szervi ok",
+"első epizódnál vagy 40 felett"
+],
+[
+"Hangok",
+"kérdezd meg: parancsolnak?"
+],
+[
+"QTc",
+"az antipszichotikum előtt"
+]
+],
+"ask": [
+"Vitális paraméterek, testhőmérséklet, vércukor",
+"Orientáció és figyelem: ha zavart, delirium",
+"Drogok, szteroid, dopaminerg szerek, megvonás",
+"Neurológiai vizsgálat. CT első, atípusos epizódnál",
+"Terhességi teszt, EKG, elektrolitok, TSH"
+],
+"pearl": "Vizuális hallucináció hullámzó figyelemmel szervi okra utal.",
+"steps": [
+{
+"h": "Biztonságos szoba",
+"d": [],
+"n": "Tárgyak el, két dolgozó, rövid mondatok, ne vitatkozz a téveszmével."
+},
+{
+"h": "Elfogadja a po. kezelést, egyet válassz",
+"d": [
+"Olanzapin · 10 mg po.",
+"Riszperidon · 2 mg po."
+],
+"n": "Első epizód: fél adaggal kezdd. Erős szorongásnál lorazepám 1-2 mg po."
+},
+{
+"h": "Elutasítja, és van kockázat",
+"d": [
+"Haloperidol · 5 mg im.",
+"Lorazepám · 2 mg im."
+],
+"n": "A kettő együtt. Alternatíva: olanzapin 10 mg im. önmagában. Értékeld újra 15-30 perc múlva."
+},
+{
+"h": "Néma, merev, megtartja a testhelyzetet: catatonia",
+"d": [
+"Lorazepám · 1-2 mg iv."
+],
+"n": "Lassan, 2 perc alatt. 10-30 perc alatti javulás alátámasztja. Állítsd le az antipszichotikumot."
+}
+],
+"warn": [
+"Pszichiátriainak nevezni testhőmérséklet-, vércukor- és figyelemvizsgálat nélkül",
+"Elnézett autoimmun encephalitis: fiatal, görcsroham, kóros mozgások",
+"Hazaadás az öngyilkosság és a parancsoló hangok kikérdezése nélkül",
+"Antipszichotikum catatoniában: malignus szindrómát válthat ki"
+],
+"call": [
+"Kockázat magára vagy másokra, vagy első epizód → pszichiátria hazaadás előtt",
+"Láz, görcsroham vagy hullámzó tudat → belgyógyászati felvétel, lumbálpunkció"
+],
+"out": [
+"Öngyilkossági és erőszakkockázat leírva",
+"EKG és vércukor átnézve",
+"Felelős felnőtt jelen van",
+"Haloperidol után dystonia keresve"
+],
+"kw": [
+"hallucinációk",
+"téveszmék",
+"hangok",
+"paranoia",
+"skizofrénia",
+"mánia"
+],
+"ref": "NICE CG178, ACEP adult psychiatric patient 2017"
+},
+{
+"id": "120",
+"sp": "psiq",
+"t": "Öngyilkossági kockázat",
+"s": "Kísérlet, terv vagy halálgondolat",
+"sev": "high",
+"k": [
+[
+"Kérdezz rá nyíltan",
+"ettől nem jut eszébe"
+],
+[
+"Soha ne legyen egyedül",
+"amíg fel nem mérted"
+],
+[
+"Paracetamol",
+"szint minden túladagolásnál"
+]
+],
+"ask": [
+"Gondolatok, terv, eszköz, szándék, korábbi kísérletek",
+"Mit vett be, mennyit, mikor",
+"Paracetamolszint, EKG, vércukor, terhességi teszt",
+"Alkohol, pszichózis, kivel él"
+],
+"pearl": "A módszer veszélyessége nem méri a szándékot: kérdezd meg, mire számított.",
+"steps": [
+{
+"h": "Előbb a test",
+"d": [],
+"n": "Kezeld a túladagolást, a sebet vagy az akasztást. Lásd a mérgezett beteg protokollját."
+},
+{
+"h": "Folyamatos megfigyelés",
+"d": [],
+"n": "Egy kijelölt ember. Gyógyszer, öv, penge és zsinór el."
+},
+{
+"h": "Beszélj vele négyszemközt, józanul",
+"d": [],
+"n": "Használj strukturált eszközt (C-SSRS), majd beszélj a családdal."
+},
+{
+"h": "Súlyos szorongás",
+"d": [
+"Lorazepám · 1 mg po."
+],
+"n": "Egyszeri adag. Ittasnak vagy szedáltnak ne."
+},
+{
+"h": "Ha biztonságosan hazamehet",
+"d": [],
+"n": "Írásos biztonsági terv, eszközök eltávolítva, valaki vele van, időpont 7 napon belül."
+}
+],
+"warn": [
+"Skálára vagy „nem bántom magam” ígéretre alapozott hazaadás",
+"Felmérés még ittas állapotban",
+"Hazaadás teljes doboz triciklikussal, vagy a lőfegyver kikérdezése nélkül",
+"„Csak figyelemfelkeltés”: sok halált megelőző mondat"
+],
+"call": [
+"Terv és szándék, erőszakos módszer, pszichózis vagy nincs támasza → pszichiátria és felvétel",
+"Paracetamol, triciklikus, kalciumcsatorna-blokkoló vagy béta-blokkoló bevétele → toxikológia"
+],
+"out": [
+"Szomatikusan rendben",
+"Kockázat és indoklás leírva",
+"Kísérő és eszközök kérdése rendezve",
+"Időpont nappal és órával"
+],
+"kw": [
+"öngyilkossági gondolat",
+"önsértés",
+"túladagolás",
+"depresszió",
+"öngyilkossági kísérlet"
+],
+"ref": "NICE NG225 2022, ACEP adult psychiatric patient 2017"
+},
+{
+"id": "121",
+"sp": "psiq",
+"t": "Pánikroham",
+"s": "10 percen belül tetőző félelem, normális kivizsgálással",
+"sev": "mod",
+"k": [
+[
+"10 perc",
+"a csúcsig"
+],
+[
+"EKG",
+"minden betegnél"
+],
+[
+"Kizárás",
+"így áll fel a diagnózis"
+]
+],
+"ask": [
+"EKG, SpO2, testhőmérséklet, légzésszám",
+"Vércukor",
+"Tüdőembólia, coronariabetegség, asthma kockázata",
+"Drogok, koffein, alkoholmegvonás, pajzsmirigy",
+"Troponin mellkasi fájdalom és rizikófaktor esetén"
+],
+"pearl": "Pánikban az SpO2 normális: ha alacsony, keress mást.",
+"steps": [
+{
+"h": "Előbb zárd ki, ami öl",
+"d": [],
+"n": "Embolia, infarctus, arrhythmia, asthma, hypoglykaemia, megvonás."
+},
+{
+"h": "Nyugtasd meg, lassítsd a légzését",
+"d": [],
+"n": "Csendes hely. Orron be 4 mp, szájon ki 6 mp, veled együtt."
+},
+{
+"h": "Magyarázd el, mi történik",
+"d": [],
+"n": "A tünetek valósak, 20-30 perc alatt elmúlnak, és nem okoznak halált vagy őrületet."
+},
+{
+"h": "Nem csillapodik",
+"d": [
+"Lorazepám · 1 mg po."
+],
+"n": "Egyszeri adag, időseknél 0,5 mg. Alternatíva: diazepám 5 mg po."
+},
+{
+"h": "Hazaadáskor",
+"d": [],
+"n": "Beutaló kognitív viselkedésterápiára, visszatérő esetben SSRI a háziorvostól."
+}
+],
+"warn": [
+"Papírzacskóba légzés: hypoxia",
+"Pánikot diagnosztizálni nem szűnő tachycardiával",
+"Hazaadás egy doboz benzodiazepinnel",
+"Első epizód 40 felett: szervi, amíg más nem derül ki"
+],
+"call": [
+"Kóros EKG, SpO2 95% alatt vagy syncope → belgyógyászati kivizsgálás",
+"Öngyilkossági gondolat → pszichiátria"
+],
+"out": [
+"Vitális paraméterek rendeződtek",
+"EKG normális és aláírva",
+"Öngyilkosság és alkohol kikérdezve",
+"Utánkövetés megszervezve"
+],
+"kw": [
+"szorongás",
+"szívdobogás",
+"hiperventiláció",
+"zsibbadás",
+"halálfélelem",
+"mellkasi szorítás"
+],
+"ref": "NICE CG113"
+},
+{
+"id": "122",
+"sp": "psiq",
+"t": "Akut dystonia",
+"s": "Hirtelen fájdalmas spasmus antipszichotikum vagy antiemetikum után",
+"sev": "mod",
+"k": [
+[
+"< 5 nap",
+"a gyógyszertől, általában órák"
+],
+[
+"10-20 perc",
+"hatás iv. adás után"
+],
+[
+"Stridor",
+"laryngealis: vészhelyzet"
+]
+],
+"ask": [
+"Haloperidol, metoklopramid, droperidol, proklorperazin az elmúlt napokban",
+"Éber és orientált? Dystoniában igen",
+"Stridor, hang, SpO2",
+"Testhőmérséklet és rigiditás: malignus szindróma?"
+],
+"pearl": "Ha antikolinergre megszűnik, a diagnózis igazolt.",
+"steps": [
+{
+"h": "Légút",
+"d": [],
+"n": "Stridor vagy alacsony SpO2: oxigén, azonnali iv. kezelés és légúti csapat."
+},
+{
+"h": "Antikolinerg, egyet válassz",
+"d": [
+"Difenhidramin · 25-50 mg iv.",
+"Benztropin · 1-2 mg iv.",
+"Biperidén · 2,5-5 mg iv."
+],
+"n": "Iv. 2-5 perc alatt, vagy im. Ha nem teljes a hatás, 15-30 perc múlva egyszer ismételd."
+},
+{
+"h": "Nem szűnik",
+"d": [
+"Diazepám · 5 mg iv."
+],
+"n": "Lassan, 2 perc alatt. Gondolj tetanuszra, görcsrohamra, alacsony kalciumra, sztrichninre."
+},
+{
+"h": "Előzd meg a visszaesést, egyet válassz",
+"d": [
+"Biperidén · 2 mg po. 12 óránként",
+"Benztropin · 1-2 mg po. 12 óránként"
+],
+"n": "2-3 napig: a kiváltó szer tovább hat, mint az injekció."
+},
+{
+"h": "Állítsd le a kiváltó szert",
+"d": [],
+"n": "Írd be a dokumentációba, és mondd meg a betegnek a nevét."
+}
+],
+"warn": [
+"Hisztériát, görcsrohamot vagy tetanuszt diagnosztizálni a gyógyszerek kikérdezése nélkül",
+"Hazaadás 2-3 napos po. kezelés nélkül",
+"Újra metoklopramid a hányingerre",
+"Antikolinerg óvatlanul zárt zugú glaucomában vagy vizeletretentióban"
+],
+"call": [
+"Laryngealis spasmus → sokktalanító",
+"Láz, rigiditás vagy zavartság → malignus szindróma protokoll"
+],
+"out": [
+"1-2 órája tünetmentes",
+"Po. gyógyszer átadva",
+"Kiváltó szer mellékhatásként dokumentálva",
+"Nem vezet: szedáció"
+],
+"kw": [
+"torticollis",
+"oculogyriás krízis",
+"trismus",
+"merev nyak",
+"nyelvkiöltés",
+"metoklopramid"
+],
+"ref": "Goldfrank's Toxicologic Emergencies; StatPearls Dystonic Reactions"
+},
+{
+"id": "123",
+"sp": "psiq",
+"t": "Neuroleptikus malignus szindróma",
+"s": "Láz, ólomcsőrigiditás és zavartság antipszichotikum mellett",
+"sev": "max",
+"k": [
+[
+"Napok",
+"alatt alakul ki, nem órák alatt"
+],
+[
+"CK > 1000",
+"U/l, jellemző"
+],
+[
+"Állítsd le",
+"az antipszichotikumot még ma"
+]
+],
+"ask": [
+"Maghőmérséklet",
+"CK, kreatinin, kálium, kalcium, vérgáz",
+"Fehérvérsejt, tenyésztés, lumbálpunkció, ha infekció lehetséges",
+"Adagváltás, depó injekció, elhagyott levodopa?",
+"EKG"
+],
+"pearl": "Lassú, merev, renyhe reflexek: malignus. Gyors, tremor, clonus: szerotonin.",
+"steps": [
+{
+"h": "Állítsd le a kiváltót",
+"d": [],
+"n": "Minden dopaminblokkolót, a metoklopramidot is. Ha a levodopát hagyták el, indítsd újra."
+},
+{
+"h": "Hűts és hidrálj",
+"d": [
+"0,9%-os NaCl · 1-2 l iv."
+],
+"n": "Az első órákban, majd magas CK-nál vizelet 1-2 ml/kg/óra. Aktív hűtés 38,5 °C alá."
+},
+{
+"h": "Rigiditás és agitatio",
+"d": [
+"Lorazepám · 1-2 mg iv."
+],
+"n": "2 perc alatt, 4-6 óránként."
+},
+{
+"h": "Közepes-súlyos",
+"d": [
+"Bromokriptin · 2,5 mg szondán vagy po. 8 óránként",
+"Dantrolén · 1-2,5 mg/kg iv."
+],
+"n": "Dantrolén: minden 20 mg-os üveg 60 ml steril vízben, gyorsan beadva. Majd 1 mg/kg 6 óránként, max. 10 mg/kg/nap."
+},
+{
+"h": "41 °C felett vagy nem tud lélegezni",
+"d": [
+"Rokurónium · 1,2 mg/kg iv."
+],
+"n": "Intubálj és relaxálj. Kerüld a szukcinilkolint: hyperkalaemia."
+}
+],
+"warn": [
+"Még több haloperidol az agitatio miatt",
+"Paracetamol fizikális hűtés helyett",
+"Nem mért CK merev, lázas betegnél",
+"Bromokriptin, ha szerotonin-szindróma lehetséges"
+],
+"call": [
+"Minden eset → ITO",
+"Anuria, kálium ≥ 6 mEq/l vagy refrakter acidosis → dialízis"
+],
+"out": [
+"Testhőmérséklet 15-30 percenként",
+"CK, kreatinin és kálium 6-12 óránként",
+"Thrombosisprofilaxis",
+"Legalább 2 hétig nincs antipszichotikum"
+],
+"kw": [
+"NMS",
+"rigiditás",
+"hyperthermia",
+"magas CK",
+"haloperidol",
+"zavartság"
+],
+"ref": "Goldfrank's Toxicologic Emergencies, Berman 2011"
+},
+{
+"id": "124",
+"sp": "psiq",
+"t": "Szerotonin-szindróma",
+"s": "Clonus, tremor és agitatio szerotonerg szer után",
+"sev": "high",
+"k": [
+[
+"Clonus",
+"a kulcsjel, nézd a bokát"
+],
+[
+"< 24 óra",
+"a gyógyszertől vagy adagváltástól"
+],
+[
+"41 °C",
+"intubálj és relaxálj"
+]
+],
+"ask": [
+"Kiváltható, spontán vagy ocularis clonus (Hunter-kritériumok)",
+"SSRI, MAO-gátló, tramadol, linezolid, MDMA, metilénkék",
+"Maghőmérséklet",
+"CK, kreatinin, kálium, vérgáz",
+"EKG: QRS és QT"
+],
+"pearl": "Lábakban erősebb rigiditás, mint a karokban, clonusszal és hasmenéssel: szerotonin.",
+"steps": [
+{
+"h": "Állíts le minden szerotonerg szert",
+"d": [],
+"n": "A legtöbb enyhe eset ennyitől 24 óra alatt rendeződik."
+},
+{
+"h": "Agitatio, tremor, magas vérnyomás",
+"d": [
+"Diazepám · 5-10 mg iv."
+],
+"n": "2-5 perc alatt, 10 percenként ismételd hatásig. Alternatíva: lorazepám 2 mg iv."
+},
+{
+"h": "Közepes vagy nincs válasz",
+"d": [
+"Ciproheptadin · 12 mg po. vagy szondán"
+],
+"n": "Majd 2 mg 2 óránként javulásig, utána 8 mg 6 óránként. Max. 32 mg/nap."
+},
+{
+"h": "Hypotonia",
+"d": [
+"Noradrenalin · 0,05-0,1 mcg/kg/perc iv."
+],
+"n": "8 mg 250 ml 5%-os glükózban (32 mcg/ml). MAO-gátló mellett dopamin soha."
+},
+{
+"h": "41 °C felett vagy súlyos rigiditás",
+"d": [
+"Rokurónium · 1,2 mg/kg iv."
+],
+"n": "Intubálj, relaxálj és aktívan hűts. A hőt az izom termeli."
+}
+],
+"warn": [
+"Fentanil, tramadol vagy petidin fájdalomra vagy szedálásra",
+"Fizikai rögzítés: emeli a testhőmérsékletet és a laktátot",
+"Paracetamol a lázra: nem hat",
+"Szukcinilkolin hyperkalaemiában vagy rhabdomyolysisben"
+],
+"call": [
+"Testhőmérséklet 38,5 °C felett, rigiditás vagy instabil → ITO",
+"Malignus szindrómától nem elkülöníthető → toxikológia"
+],
+"out": [
+"A clonus szűnik",
+"Testhőmérséklet és CK megismételve",
+"Megfigyelés ≥ 6 óra, ha enyhe, 24 óra, ha közepes",
+"Interakció dokumentálva"
+],
+"kw": [
+"szerotonin-toxicitás",
+"clonus",
+"tremor",
+"hyperreflexia",
+"SSRI",
+"MDMA",
+"hasmenés"
+],
+"ref": "Hunter criteria 2003, Boyer NEJM 2005"
+}
+]

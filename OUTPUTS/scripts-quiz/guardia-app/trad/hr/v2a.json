@@ -1,0 +1,2529 @@
+[
+{
+"id": "047",
+"sp": "electro",
+"t": "Hiperkalijemija",
+"s": "Kalij ≥ 6 mEq/L ili promjene na EKG-u",
+"sev": "high",
+"k": [
+[
+"≥ 6 mEq/L",
+"kalij u serumu"
+],
+[
+"Šiljasti T valovi",
+"prvi znak na EKG-u"
+],
+[
+"Širok QRS",
+"već je hitno"
+]
+],
+"ask": [
+"Odmah EKG u 12 odvoda, prije laboratorija",
+"Elektroliti i ABS",
+"Ureja, kreatinin, glukoza",
+"Digoksin?"
+],
+"pearl": "Kalcij ne snižava kalij: štiti srce 30-60 min.",
+"steps": [
+{
+"h": "Promjene na EKG-u: zaštiti srce",
+"d": [
+"Kalcijev glukonat 10 % · 10-30 ml i.v."
+],
+"n": "10 ml kroz 5-10 min, ponovi ako promjene na EKG-u traju, ili 30 ml kroz 10 min (UKKA). Na digoksinu: kroz 20-30 min."
+},
+{
+"h": "Premjesti K⁺ u stanice",
+"d": [
+"Brzodjelujući inzulin · 10 IJ i.v.",
+"Glukoza · 25 g i.v. (50 ml otopine 50 % ili 250 ml otopine 10 %)",
+"Salbutamol nebulizacijom · 10-20 mg"
+],
+"n": "Inzulin s glukozom kroz 15-30 min. Salbutamol 10 mg kod koronarne bolesti."
+},
+{
+"h": "Početna glukoza < 126 mg/dL (7 mmol/L)?",
+"d": [
+"Glukoza 10 % · 50 ml/h i.v. tijekom 5 h"
+],
+"n": "Nakon inzulina s glukozom."
+},
+{
+"h": "Metabolička acidoza uz pH < 7,2?",
+"d": [
+"Natrijev hidrogenkarbonat · 50 mEq i.v."
+],
+"n": "50 ml otopine 8,4 % kroz 5-10 min. Nije rutina."
+},
+{
+"h": "Ukloni K⁺",
+"d": [
+"Furosemid · 40-80 mg sporo i.v.",
+"Natrijev cirkonijev ciklosilikat · 10 g p.o. svakih 8 h"
+],
+"n": "Furosemid samo ako je diureza očuvana. Vezač kalija: do 72 h."
+}
+],
+"warn": [
+"Kalcij i hidrogenkarbonat u istoj liniji: talože se",
+"Inzulin bez glukoze svakih sat vremena: kasna hipoglikemija, gore kod bubrežnog zatajenja",
+"Vjerovati normalnom EKG-u"
+],
+"call": [
+"EKG se ne normalizira, anurija, K⁺ ≥ 6,5 unatoč liječenju ili pacijent na dijalizi → JIL i nefrolog"
+],
+"out": [
+"Ponovi EKG",
+"K⁺ za 1, 2, 4 i 6 h",
+"Glukoza svakih sat vremena tijekom 6 h",
+"Prekinuti ACE inhibitor, spironolakton i nadomjesci K⁺"
+],
+"kw": [
+"visok kalij",
+"slabost",
+"šiljasti T",
+"dijaliza",
+"bubrežno zatajenje"
+],
+"ref": "UKKA 2023, ERC 2021",
+"ecg": [
+[
+"Šiljasti T",
+"peakedT"
+],
+[
+"Širok QRS",
+"wideQRS"
+]
+]
+},
+{
+"id": "048",
+"sp": "electro",
+"t": "Hipokalijemija",
+"s": "K⁺ < 3,5 mEq/L; teška ako je < 2,5 ili uz promjene na EKG-u",
+"sev": "high",
+"k": [
+[
+"< 2,5 mEq/L",
+"teško"
+],
+[
+"U valovi, dug QT",
+"znakovi na EKG-u"
+],
+[
+"Nizak Mg²⁺",
+"uobičajeni pratilac"
+]
+],
+"ask": [
+"EKG u 12 odvoda",
+"Elektroliti s magnezijem",
+"Kreatinin i ABS",
+"Diuretici, povraćanje, proljev, inzulin, beta-agonisti?"
+],
+"pearl": "Ako kalij ne raste, magnezij je nizak: nadoknadi oba.",
+"steps": [
+{
+"h": "Blaga, bez promjena na EKG-u (3,0-3,4)",
+"d": [
+"Kalijev klorid · 20-40 mEq p.o., 2-3 puta dnevno"
+],
+"n": "Uz hranu."
+},
+{
+"h": "< 3,0, promjene na EKG-u ili ne može gutati",
+"d": [
+"Kalijev klorid · 40 mEq u 1 L NaCl 0,9 % i.v."
+],
+"n": "Uz 250 ml/h = 10 mEq/h. Sigurno na perifernu venu."
+},
+{
+"h": "< 2,5 uz aritmiju ili paralizu",
+"d": [
+"Kalijev klorid · do 20 mEq/h i.v."
+],
+"n": "Infuzijskom pumpom, najbolje na CVK, uz kontinuirani EKG."
+},
+{
+"h": "Nizak magnezij, dug QT ili refraktorna",
+"d": [
+"Magnezijev sulfat · 2 g i.v."
+],
+"n": "U 100 ml NaCl 0,9 % kroz 30-60 min. Torsades: kroz 10 min."
+},
+{
+"h": "Zastoj ili prijeteći zastoj",
+"d": [
+"Kalijev klorid · 20 mEq i.v. kroz 10 min",
+"Zatim 10 mEq i.v. kroz 5-10 min"
+],
+"n": "Razrijeđeno, CVK, uz prisutan reanimacijski tim."
+}
+],
+"warn": [
+"I.v. bolus nerazrijeđenog kalija: ubija",
+"Razrjeđivati u glukozi: lučenje inzulina dodatno snižava K⁺",
+"Pune doze kod bubrežnog zatajenja: prepolovi i rano provjeri"
+],
+"call": [
+"K⁺ < 2,5, aritmija, slabost disanja ili potreba za > 10 mEq/h → monitorirani krevet ili JIL"
+],
+"out": [
+"K⁺ svakih 2-4 h tijekom i.v. nadoknade",
+"Ponovi EKG",
+"Korigiran Mg²⁺",
+"Uzrok utvrđen i lijek prekinut"
+],
+"kw": [
+"nizak kalij",
+"slabost",
+"grčevi mišića",
+"U val",
+"diuretici",
+"paraliza"
+],
+"ref": "ERC 2021, AHA 2020",
+"ecg": [
+[
+"Rizik od torsades",
+"torsades"
+]
+]
+},
+{
+"id": "049",
+"sp": "electro",
+"t": "Teška simptomatska hiponatrijemija",
+"s": "Nizak natrij uz konvulzije, komu, povraćanje ili respiratorni distres",
+"sev": "max",
+"k": [
+[
+"Konvulzije ili koma",
+"liječi prije uzroka"
+],
+[
+"+5 mEq/L",
+"porast koji smanjuje edem"
+],
+[
+"≤ 10 mEq/L",
+"maksimum u prva 24 h"
+]
+],
+"ask": [
+"Natrij, kalij, glukoza",
+"Osmolalnost seruma, osmolalnost urina i natrij u urinu",
+"Kreatinin, ABS",
+"CT glave kod žarišnih znakova, traume ili ako nema poboljšanja"
+],
+"pearl": "O hipertoničnoj otopini odlučuju simptomi, ne brojka.",
+"steps": [
+{
+"h": "Osiguraj dišni put, kisik, monitor",
+"d": []
+},
+{
+"h": "Odmah hipertonična otopina NaCl",
+"d": [
+"NaCl 3 % · 150 ml i.v. kroz 20 min"
+],
+"n": "Periferna vena je prihvatljiva. Nema vrećice od 3 %: izvadi 55 ml iz 500 ml NaCl 0,9 % i dodaj 55 ml NaCl 20 %."
+},
+{
+"h": "Provjeri Na⁺ za 20 min; simptomi traju?",
+"d": [
+"NaCl 3 % · ponovi 150 ml kroz 20 min"
+],
+"n": "Dok simptomi ne prođu ili Na⁺ ne poraste za 5 mEq/L; obično najviše 3 bolusa."
+},
+{
+"h": "Bolje: prekini hipertoničnu otopinu",
+"d": [
+"NaCl 0,9 % · najmanji volumen za održavanje venskog puta"
+],
+"n": "Zatim liječi prema uzroku."
+},
+{
+"h": "Raste prebrzo (> 10 u 24 h)",
+"d": [
+"Glukoza 5 % · 10 ml/kg i.v. kroz 1 h",
+"Dezmopresin · 2 mcg i.v."
+],
+"n": "Uz savjet stručnjaka. Dezmopresin ne češće od svakih 8 h."
+}
+],
+"warn": [
+"Korigirati na normalu: osmotska demijelinizacija, ireverzibilna",
+"Alkoholizam, pothranjenost, bolest jetre, nizak K⁺ ili Na⁺ ≤ 105: ograniči na 8 mEq/L u 24 h",
+"NaCl 0,9 % kod SIADH-a: natrij može još pasti",
+"I nadoknada kalija povisuje natrij"
+],
+"call": [
+"Svi slučajevi → JIL",
+"Koma traje nakon +5 mEq/L → CT glave, drugi uzrok"
+],
+"out": [
+"Na⁺ za 1, 6, 12 i 24 h",
+"Diureza svakih sat vremena: > 100 ml/h upozorava na prebrzu korekciju",
+"Granica za 24 h upisana na listu"
+],
+"kw": [
+"nizak natrij",
+"konvulzije",
+"smetenost",
+"maraton",
+"ecstasy",
+"SIADH"
+],
+"ref": "ESE/ESICM/ERA-EDTA 2014"
+},
+{
+"id": "050",
+"sp": "electro",
+"t": "Hiponatrijemija bez teških simptoma",
+"s": "Na⁺ < 135 mEq/L bez konvulzija, kome ili povraćanja",
+"sev": "mod",
+"k": [
+[
+"< 135 mEq/L",
+"definicija"
+],
+[
+"Volumni status",
+"određuje liječenje"
+],
+[
+"≤ 10 mEq/L",
+"maksimum u prva 24 h"
+]
+],
+"ask": [
+"Glukoza: dodaj 2,4 mEq/L na svakih 100 mg/dL (5,5 mmol/L) iznad normale",
+"Osmolalnost seruma",
+"Osmolalnost urina i natrij u urinu",
+"Kalij, kreatinin, TSH, jutarnji kortizol",
+"Tiazid, SSRI, karbamazepin?"
+],
+"pearl": "Na⁺ u urinu ≤ 30 mEq/L upućuje na nizak efektivni volumen; > 30 uz euvolemiju i bez diuretika upućuje na SIADH.",
+"steps": [
+{
+"h": "Prekini lijek uzročnik i hipotonične otopine",
+"d": []
+},
+{
+"h": "Suh pacijent",
+"d": [
+"NaCl 0,9 % · 0,5-1 ml/kg/h i.v."
+],
+"n": "Hipotenzija: prednost imaju bolusi od 500 ml."
+},
+{
+"h": "Euvolemičan (SIADH)",
+"d": [
+"Ograničenje tekućine · < 1 L/dan",
+"Ureja · 0,25-0,5 g/kg/dan p.o."
+],
+"n": "Ureja je druga linija, ako je dostupna."
+},
+{
+"h": "Edemi: srčano zatajenje, ciroza",
+"d": [
+"Ograničenje tekućine · < 1 L/dan",
+"Furosemid · 40 mg i.v."
+],
+"n": "Furosemid kod preopterećenja."
+},
+{
+"h": "Sumnja na adrenalnu insuficijenciju",
+"d": [
+"Hidrokortizon · 100 mg i.v."
+],
+"n": "Prvo izvadi kortizol ako to ne odgađa."
+},
+{
+"h": "Nova smetenost ili izrazita mučnina",
+"d": [
+"NaCl 3 % · 150 ml i.v. kroz 20 min, jednom"
+],
+"n": "Zatim ponovi Na⁺."
+}
+],
+"warn": [
+"Fiziološka kod suhog pacijenta: kad se volumen vrati, vodena diureza dovodi do prebrze korekcije",
+"Granica je 8 mEq/L u 24 h kod alkoholizma, pothranjenosti, bolesti jetre ili niskog K⁺",
+"Vratiti tiazid pri otpustu",
+"Proglasiti SIADH bez provjere kortizola i štitnjače"
+],
+"call": [
+"Na⁺ < 125, novi simptomi ili nejasan uzrok → prijem",
+"Konvulzije, koma, povraćanje → protokol za tešku i JIL"
+],
+"out": [
+"Na⁺ svakih 6 h 1. dan ako se liječi",
+"Diureza",
+"Lijek krivac prekinut",
+"Dogovoren datum kontrole Na⁺ ako je otpušten"
+],
+"kw": [
+"nizak natrij",
+"SIADH",
+"tiazid",
+"padovi starijih",
+"smetenost"
+],
+"ref": "ESE/ESICM/ERA-EDTA 2014"
+},
+{
+"id": "051",
+"sp": "electro",
+"t": "Hipernatrijemija",
+"s": "Na⁺ > 145 mEq/L; teška ako je > 160 ili uz promijenjenu svijest",
+"sev": "high",
+"k": [
+[
+"> 145 mEq/L",
+"definicija"
+],
+[
+"Manjak vode",
+"gotovo uvijek uzrok"
+],
+[
+"≤ 10 mEq/L",
+"pad u 24 h ako je kronična"
+]
+],
+"ask": [
+"Natrij, kalij, glukoza, kalcij",
+"Kreatinin i ureja",
+"Osmolalnost urina i diureza",
+"Početak: manje ili više od 48 h?"
+],
+"pearl": "Manjak vode u litrama = 0,6 × kg × (Na⁺/140 − 1). Uzmi 0,5 kod žena i starijih muškaraca.",
+"steps": [
+{
+"h": "Prvo šok",
+"d": [
+"NaCl 0,9 % ili balansirani kristaloid · 500 ml i.v. kroz 15 min"
+],
+"n": "Ponavljaj do povratka perfuzije."
+},
+{
+"h": "Izračunaj manjak vode",
+"d": [],
+"n": "Muškarac 70 kg, Na⁺ 160: 0,6 × 70 × 0,14 = 6 L."
+},
+{
+"h": "Nadoknadi vodu, najbolje enteralno",
+"d": [
+"Voda na usta ili sondu · 200-300 ml svaka 4 h",
+"Glukoza 5 % · 100-150 ml/h i.v."
+],
+"n": "Cilj je snižavati Na⁺ za 0,4 mEq/L/h. Dodaj tekuće gubitke i prilagodi svakom Na⁺."
+},
+{
+"h": "Akutna (< 48 h, opterećenje solju)",
+"d": [
+"Glukoza 5 % i.v. · brže"
+],
+"n": "Do 1-2 mEq/L/h, u JIL-u."
+},
+{
+"h": "Poliurija s razrijeđenim urinom: dijabetes insipidus",
+"d": [
+"Dezmopresin · 1-2 mcg i.v. ili s.c. svakih 12 h"
+],
+"n": "Gubitke urinom nadoknadi vodom. Često kontroliraj Na⁺."
+}
+],
+"warn": [
+"Brza korekcija kronične hipernatrijemije: edem mozga i konvulzije",
+"Brza glukoza 5 %: hiperglikemija i još veći gubitak vode",
+"NaCl 0,9 % kao jedina tekućina nakon povlačenja šoka"
+],
+"call": [
+"Na⁺ > 160, koma, konvulzije ili dijabetes insipidus → JIL"
+],
+"out": [
+"Na⁺ svakih 4-6 h",
+"Glukoza svakih 4-6 h",
+"Bilanca tekućine",
+"Osiguran pristup vodi pri otpustu"
+],
+"kw": [
+"visok natrij",
+"dehidracija",
+"starija osoba",
+"žeđ",
+"dijabetes insipidus",
+"dom za starije"
+],
+"ref": "NICE CG174, Adrogué-Madias 2000"
+},
+{
+"id": "052",
+"sp": "electro",
+"t": "Hipokalcijemija",
+"s": "Nizak ionizirani kalcij uz tetaniju, konvulzije ili dug QT",
+"sev": "high",
+"k": [
+[
+"< 7,6 mg/dL",
+"teška (1,9 mmol/L)"
+],
+[
+"Dug QT",
+"znak na EKG-u"
+],
+[
+"Tetanija, stridor",
+"liječi odmah"
+]
+],
+"ask": [
+"EKG u 12 odvoda",
+"Ionizirani kalcij, ili ukupni kalcij s albuminom",
+"Magnezij, fosfat, kalij",
+"Kreatinin, PTH, vitamin D",
+"Nedavna operacija štitnjače ili paratireoidnih žlijezda?"
+],
+"pearl": "Korigirani Ca (mg/dL) = ukupni + 0,8 × (4 − albumin u g/dL). Bolji je ionizirani kalcij.",
+"steps": [
+{
+"h": "Simptomi, dug QT ili teška",
+"d": [
+"Kalcijev glukonat 10 % · 10-20 ml i.v."
+],
+"n": "U 50-100 ml glukoze 5 % kroz 10 min uz EKG monitoring. Ponavljaj do prestanka simptoma."
+},
+{
+"h": "Zatim kontinuirana infuzija",
+"d": [
+"Kalcijev glukonat 10 % · 100 ml u 1 L NaCl 0,9 % ili glukoze 5 %"
+],
+"n": "50-100 ml/h, titrirano prema kalciju."
+},
+{
+"h": "Nizak magnezij",
+"d": [
+"Magnezijev sulfat · 2 g i.v."
+],
+"n": "U 100 ml NaCl 0,9 % kroz 15-30 min. Sporije i manje kod bubrežnog zatajenja."
+},
+{
+"h": "Blaga, bez simptoma",
+"d": [
+"Kalcijev karbonat · 1-2 g elementarnog kalcija/dan p.o., podijeljeno",
+"Kalcitriol · 0,25-0,5 mcg p.o. svakih 12 h"
+],
+"n": "Kalcitriol kod hipoparatireoidizma ili bubrežnog zatajenja."
+}
+],
+"warn": [
+"Miješati kalcij s hidrogenkarbonatom ili fosfatom: talože se",
+"Brzi bolus: bradikardija i zastoj, osobito uz digoksin",
+"Zanemariti magnezij: kalcij neće rasti",
+"Kalcijev klorid na malu venu: nekroza; ima 3 puta više kalcija po ml"
+],
+"call": [
+"Konvulzije, laringospazam, aritmija ili potreba za infuzijom → monitorirani krevet ili JIL",
+"Nakon operacije vrata → kirurg i endokrinolog",
+"Pacijent na dijalizi → nefrolog prije velike infuzije"
+],
+"out": [
+"Ca²⁺ za 1 h, zatim svakih 4-6 h",
+"QT normaliziran",
+"Korigiran Mg²⁺",
+"Oralni kalcij uveden prije prekida infuzije"
+],
+"kw": [
+"nizak kalcij",
+"tetanija",
+"grčevi mišića",
+"trnci",
+"Trousseau",
+"tireoidektomija"
+],
+"ref": "Society for Endocrinology 2016"
+},
+{
+"id": "053",
+"sp": "electro",
+"t": "Hiperkalcijemija",
+"s": "Kalcij ≥ 14 mg/dL ili simptomi pri bilo kojoj vrijednosti",
+"sev": "high",
+"k": [
+[
+"≥ 14 mg/dL",
+"teška (3,5 mmol/L)"
+],
+[
+"Kratak QT",
+"znak na EKG-u"
+],
+[
+"Karcinom ili PTH",
+"9 od 10 slučajeva"
+]
+],
+"ask": [
+"EKG u 12 odvoda",
+"Kalcij s albuminom, ili ionizirani kalcij",
+"Kreatinin, kalij, magnezij, fosfat",
+"PTH prije liječenja",
+"Vitamin D, litij, tiazidi?"
+],
+"pearl": "Svi dolaze suhi: tekućina je prvi lijek. Bisfosfonat djeluje za 2-4 dana, zato ga daj rano.",
+"steps": [
+{
+"h": "Rehidriraj",
+"d": [
+"NaCl 0,9 % · 1 L i.v. kroz 1-2 h",
+"Zatim 200 ml/h"
+],
+"n": "4-6 L u prva 24 h; manje kod zatajenja srca ili bubrega."
+},
+{
+"h": "Teška ili simptomatska: brzi most",
+"d": [
+"Kalcitonin · 4 IJ/kg s.c. ili i.m. svakih 12 h"
+],
+"n": "Djeluje za 4-6 h, prestaje djelovati nakon 48 h."
+},
+{
+"h": "Nakon rehidracije",
+"d": [
+"Zoledronatna kiselina · 4 mg i.v."
+],
+"n": "U 100 ml NaCl 0,9 % kroz najmanje 15 min. Alternativa: pamidronat 60-90 mg u 500 ml kroz 4 h."
+},
+{
+"h": "CrCl < 35 ml/min ili refraktorni karcinom",
+"d": [
+"Denosumab · 120 mg s.c."
+],
+"n": "Odluka specijalista. Rizik od dugotrajne hipokalcijemije: provjeri vitamin D."
+},
+{
+"h": "Limfom, sarkoidoza, višak vitamina D",
+"d": [
+"Prednizon · 40 mg p.o. dnevno"
+],
+"n": "Prvo se posavjetuj ako limfom još nije bioptiran."
+}
+],
+"warn": [
+"Rutinski furosemid: pogoršava dehidraciju; samo kod preopterećenja",
+"Zoledronatna kiselina prije tekućine: bubrežno zatajenje",
+"Digoksin: hiperkalcijemija povećava toksičnost"
+],
+"call": [
+"Ca ≥ 14 mg/dL, koma, aritmija → JIL",
+"Ca > 18 mg/dL, anurija ili srčano zatajenje → nefrolog za dijalizu"
+],
+"out": [
+"Ca²⁺ i kreatinin svakih 6-12 h",
+"Diureza > 100 ml/h",
+"Nadoknađeni K⁺ i Mg²⁺",
+"Zatražena obrada na karcinom i PTH"
+],
+"kw": [
+"visok kalcij",
+"smetenost",
+"opstipacija, zatvor",
+"poliurija",
+"karcinom",
+"mijelom"
+],
+"ref": "Society for Endocrinology 2016, Endocrine Society 2023"
+},
+{
+"id": "054",
+"sp": "electro",
+"t": "Hipomagnezijemija",
+"s": "Mg²⁺ < 1,7 mg/dL; teška ako je < 1,2 ili simptomatska",
+"sev": "high",
+"k": [
+[
+"< 1,2 mg/dL",
+"teška (0,5 mmol/L)"
+],
+[
+"Torsades",
+"najopasniji rizik"
+],
+[
+"Nizak K⁺ i Ca²⁺",
+"sumnjaj na magnezij"
+]
+],
+"ask": [
+"EKG u 12 odvoda",
+"Magnezij, kalij, kalcij, fosfat",
+"Kreatinin prije ponavljanja doza",
+"Alkohol, IPP, diuretici, proljev, cisplatina?"
+],
+"pearl": "Serumski magnezij može biti normalan uz prazne zalihe: liječi ako su K⁺ ili Ca²⁺ refraktorni.",
+"steps": [
+{
+"h": "Torsades",
+"d": [
+"Magnezijev sulfat · 2 g i.v. kroz 10 min"
+],
+"n": "4 ml otopine 50 % u 100 ml NaCl 0,9 %. Bez pulsa: defibriliraj i daj 2 g kao bolus."
+},
+{
+"h": "Konvulzije ili teški simptomi",
+"d": [
+"Magnezijev sulfat · 2 g i.v. kroz 15 min"
+],
+"n": "Razrijeđeno u 100 ml."
+},
+{
+"h": "Zatim nadoknadi zalihe",
+"d": [
+"Magnezijev sulfat · 4-6 g i.v. kroz 24 h"
+],
+"n": "U 500-1000 ml NaCl 0,9 % ili glukoze 5 %. Prepolovi ako je CrCl < 30."
+},
+{
+"h": "Blaga, bez simptoma",
+"d": [
+"Magnezijev oksid · 400 mg p.o., 1-2 puta dnevno"
+],
+"n": "Dozu ograničava proljev."
+},
+{
+"h": "Korigiraj K⁺ i Ca²⁺",
+"d": [],
+"n": "Istodobno; bez magnezija neće rasti."
+}
+],
+"warn": [
+"Brzi bolus kod pacijenta s pulsom: hipotenzija i bradikardija",
+"Pune doze kod bubrežnog zatajenja: zastoj disanja",
+"Zamijeniti grame, ml i mEq: 1 g = 8 mEq = 2 ml otopine 50 %",
+"Antidot nije spreman: kalcijev glukonat 10 % 10-20 ml i.v. kroz 5-10 min"
+],
+"call": [
+"Aritmija, konvulzije ili Mg²⁺ < 1,2 mg/dL → monitorirani krevet",
+"CrCl < 30 → nefrolog"
+],
+"out": [
+"Patelarni refleksi prisutni",
+"Frekvencija disanja > 12",
+"Mg²⁺ 6-12 h nakon doze",
+"Preispitan IPP ili diuretik"
+],
+"kw": [
+"nizak magnezij",
+"torsades",
+"alkohol",
+"tremor",
+"dug QT",
+"IPP, inhibitor protonske pumpe"
+],
+"ref": "AHA 2020, ERC 2021",
+"ecg": [
+[
+"Torsades",
+"torsades"
+]
+]
+},
+{
+"id": "055",
+"sp": "electro",
+"t": "Hipofosfatemija",
+"s": "Fosfat < 2,5 mg/dL; teška ako je < 1 mg/dL",
+"sev": "mod",
+"k": [
+[
+"< 1 mg/dL",
+"teška (0,32 mmol/L)"
+],
+[
+"Slabo disanje",
+"neuspješno odvajanje, umor"
+],
+[
+"Refeeding, ketoacidoza",
+"tipične situacije"
+]
+],
+"ask": [
+"Fosfat, kalcij, magnezij",
+"Kalij: određuje koju sol daješ",
+"Kreatinin i CK",
+"Alkohol, pothranjenost, ponovno hranjenje, inzulin?"
+],
+"pearl": "Refeeding: fosfat pada u prva 72 h hranjenja. Daj tiamin prije kalorija.",
+"steps": [
+{
+"h": "Rizik od refeeding sindroma",
+"d": [
+"Tiamin · 200-300 mg i.v. dnevno"
+],
+"n": "Prva doza prije glukoze ili hranjenja. Počni hraniti s ≤ 10 kcal/kg/dan."
+},
+{
+"h": "Blaga ili umjerena, može gutati",
+"d": [
+"Oralni fosfat · 500 mg elementarnog fosfora, 2-3 puta dnevno"
+],
+"n": "500 mg = 16 mmol. Može izazvati proljev."
+},
+{
+"h": "< 1 mg/dL ili simptomatska",
+"d": [
+"Kalijev ili natrijev fosfat · 0,25-0,5 mmol/kg i.v. (maksimalno 45 mmol)"
+],
+"n": "Kroz 8-12 h, ≤ 7 mmol/h. U NaCl 0,9 % ili glukozi 5 %, ≤ 30 mmol na 500 ml. Prvo korigiraj nizak Ca²⁺. Natrijeva sol ako je K⁺ ≥ 4."
+},
+{
+"h": "Kontroliraj i ponovi",
+"d": [],
+"n": "Fosfat 2-4 h nakon završetka. Prijeđi na p.o. kad je > 2 mg/dL (0,65 mmol/L)."
+}
+],
+"warn": [
+"I.v. bolus: smrtonosna hipokalcijemija i aritmija",
+"Ista linija kao kalcij: taloži se",
+"Propisati u ml: propisuj u mmol; kalijev fosfat 3 mmol/ml sadrži 4,4 mEq K⁺/ml",
+"Bubrežno zatajenje: prepolovi dozu ili ne daj i.v."
+],
+"call": [
+"Slabost disanja, aritmija, rabdomioliza ili hemoliza → JIL",
+"CrCl < 30 → nefrolog prije i.v. primjene"
+],
+"out": [
+"Fosfat, Ca²⁺, K⁺, Mg²⁺ svakih 6-12 h",
+"EKG monitoring kod kalijeve soli",
+"Plan prehrane"
+],
+"kw": [
+"nizak fosfat",
+"refeeding, ponovno hranjenje",
+"slabost",
+"anoreksija",
+"alkohol"
+],
+"ref": "NICE CG32 (refeeding), product labeling"
+},
+{
+"id": "056",
+"sp": "electro",
+"t": "Metabolička acidoza: traženje uzroka",
+"s": "pH < 7,35 uz HCO₃⁻ < 22 mEq/L",
+"sev": "high",
+"k": [
+[
+"> 12 mEq/L",
+"visok anionski zjap"
+],
+[
+"Laktat, ketoni",
+"prva dva odgovora"
+],
+[
+"pH < 7,1",
+"život u opasnosti"
+]
+],
+"ask": [
+"ABS s laktatom",
+"Elektroliti: zjap = Na⁺ − (Cl⁻ + HCO₃⁻)",
+"Glukoza i ketoni",
+"Kreatinin, albumin, osmolalnost",
+"Salicilati i toksični alkoholi ako nema objašnjenja"
+],
+"pearl": "Dodaj 2,5 zjapu za svaki 1 g/dL albumina ispod 4.",
+"steps": [
+{
+"h": "Kompenzira li disanje?",
+"d": [],
+"n": "Očekivani pCO₂ = 1,5 × HCO₃⁻ + 8 (± 2). Ako je viši, pacijent se umara."
+},
+{
+"h": "Visok zjap: liječi uzrok",
+"d": [],
+"n": "Laktat: šok, ishemija, metformin. Ketoni: dijabetes, alkohol, SGLT2. I uremija, salicilati, metanol, etilen glikol."
+},
+{
+"h": "Šok uz visok laktat",
+"d": [
+"Balansirani kristaloid · 30 ml/kg i.v. u 3 h"
+],
+"n": "Uz kontrolu izvora i vazopresore."
+},
+{
+"h": "Alkoholna ketoacidoza",
+"d": [
+"Tiamin · 200 mg i.v.",
+"Glukoza 5 % u NaCl 0,9 % · 150-250 ml/h i.v."
+]
+},
+{
+"h": "Sumnja na toksični alkohol",
+"d": [
+"Fomepizol · 15 mg/kg i.v. kroz 30 min"
+],
+"n": "U 100 ml NaCl 0,9 %. Alternativa: etanol prema lokalnom protokolu."
+},
+{
+"h": "pH ≤ 7,2 uz teški AKI, ili gubitak uz normalan zjap",
+"d": [
+"Natrijev hidrogenkarbonat · 1-2 mEq/kg i.v. kroz 1-2 h"
+],
+"n": "Prvo korigiraj K⁺; potvrdi dostatnu ventilaciju."
+}
+],
+"warn": [
+"Normalan zjap nije bezazlen: provjeri K⁺",
+"Intubirati bez održavanja visoke minutne ventilacije: zastoj",
+"Liječiti pH, a ne uzrok"
+],
+"call": [
+"pH < 7,1, porast laktata ili toksični alkohol → JIL i nefrolog",
+"Sumnja na laktacidozu od metformina uz laktat > 15 → dijaliza"
+],
+"out": [
+"ABS i laktat svaka 2 h",
+"K⁺ svakih 2-4 h",
+"Upisan uzrok",
+"Prekinut metformin ili SGLT2"
+],
+"kw": [
+"acidoza",
+"anionski zjap",
+"laktat",
+"Kussmaulovo disanje",
+"metformin"
+],
+"ref": "BICAR-ICU 2018, EXTRIP, SSC 2026"
+},
+{
+"id": "057",
+"sp": "electro",
+"t": "Metabolička alkaloza",
+"s": "pH > 7,45 uz HCO₃⁻ > 28 mEq/L",
+"sev": "mod",
+"k": [
+[
+"< 20 mEq/L",
+"Cl⁻ u urinu: reagira na fiziološku"
+],
+[
+"Nizak K⁺",
+"održava je"
+],
+[
+"pH > 7,55",
+"teško"
+]
+],
+"ask": [
+"ABS",
+"Kalij, magnezij, kloridi, kreatinin",
+"Kloridi u urinu",
+"EKG",
+"Povraćanje, želučana drenaža, diuretici, lužine?"
+],
+"pearl": "Alkaloza se ne korigira dok se ne nadoknade kloridi, kalij i volumen.",
+"steps": [
+{
+"h": "Zaustavi gubitak",
+"d": [
+"Ondansetron · 4 mg sporo i.v.",
+"Pantoprazol · 40 mg i.v."
+],
+"n": "Kod povraćanja ili želučane drenaže. Prekini diuretike i lužine."
+},
+{
+"h": "Suh, kloridi u urinu niski",
+"d": [
+"NaCl 0,9 % · 1 L i.v. kroz 2 h",
+"Zatim 150-250 ml/h"
+],
+"n": "Volumen procjenjuj svakih sat vremena."
+},
+{
+"h": "Nizak kalij",
+"d": [
+"Kalijev klorid · 40 mEq u 1 L NaCl 0,9 % i.v."
+],
+"n": "Uz 250 ml/h = 10 mEq/h. Uvijek kloridna sol."
+},
+{
+"h": "Edematozan, fiziološka nije moguća",
+"d": [
+"Acetazolamid · 500 mg i.v. ili p.o., jednokratno"
+],
+"n": "Tek nakon korekcije K⁺."
+},
+{
+"h": "Hipertenzija uz kloride u urinu > 20",
+"d": [
+"Spironolakton · 25-50 mg p.o. dnevno"
+],
+"n": "Sumnjaj na višak mineralokortikoida; prvo izvadi renin i aldosteron."
+}
+],
+"warn": [
+"Acetazolamid uz nizak K⁺: teška hipokalijemija",
+"Korigirati K⁺ bez magnezija",
+"Kalijev citrat ili hidrogenkarbonat: pogoršava alkalozu",
+"Hiperventilirati pacijenta s KOPB-om na respiratoru: posthiperkapnijska alkaloza"
+],
+"call": [
+"pH > 7,55, aritmija, konvulzije ili bubrežno zatajenje → JIL i nefrolog",
+"Povraćanje u mlazu bez žuči → kirurg, opstrukcija izlaza želuca"
+],
+"out": [
+"ABS i K⁺ svakih 4-6 h",
+"EKG",
+"Diureza",
+"Preispitana doza diuretika"
+],
+"kw": [
+"alkaloza",
+"povraćanje",
+"diuretici",
+"niski kloridi",
+"grčevi mišića"
+],
+"ref": "Standard nephrology practice (AJKD Core Curriculum 2022)"
+},
+{
+"id": "058",
+"sp": "endo",
+"t": "Dijabetička ketoacidoza",
+"s": "Visoka glukoza, ketoni i acidoza",
+"sev": "max",
+"k": [
+[
+"≥ 3 mmol/L",
+"ketoni u krvi"
+],
+[
+"pH < 7,3",
+"ili HCO₃⁻ < 18 mEq/L"
+],
+[
+"Prvo K⁺",
+"prije inzulina"
+]
+],
+"ask": [
+"Glukoza, ketoni u krvi, venski ABS",
+"Kalij: bez njega ne počinji inzulin",
+"Kreatinin, natrij, KKS, EKG",
+"Okidač: infekcija, infarkt, propušten inzulin"
+],
+"pearl": "Inzulin se prekida kad nestanu ketoni, ne kad je glukoza normalna.",
+"steps": [
+{
+"h": "Tekućina",
+"d": [
+"NaCl 0,9 % ili balansirani kristaloid · 500-1000 ml/h i.v. prva 2-4 h"
+],
+"n": "Zatim prema volumnom statusu i Na⁺. Zatajenje srca ili bubrega: bolusi od 250 ml."
+},
+{
+"h": "Kalij prije inzulina",
+"d": [
+"K⁺ < 3,5: kalijev klorid · 10-20 mEq/h i.v., bez inzulina",
+"K⁺ 3,5-5,0: dodaj 10-20 mEq u svaku litru",
+"K⁺ > 5,0: ništa, ponovi za 2 h"
+],
+"n": "Više od 10 mEq/h traži EKG monitoring. Potvrdi diurezu."
+},
+{
+"h": "Inzulin",
+"d": [
+"Brzodjelujući inzulin · 0,1 IJ/kg/h i.v."
+],
+"n": "50 IJ u 50 ml NaCl 0,9 % (1 IJ/ml)."
+},
+{
+"h": "Glukoza < 250 mg/dL (13,9 mmol/L)",
+"d": [
+"Dodaj glukozu 5-10 % · 125 ml/h i.v.",
+"Smanji inzulin na 0,05 IJ/kg/h"
+],
+"n": "Drži glukozu oko 200 mg/dL do nestanka ketoze."
+},
+{
+"h": "Samo ako je pH < 7,0",
+"d": [
+"Natrijev hidrogenkarbonat · 100 mEq u 400 ml sterilne vode i.v."
+],
+"n": "Kroz 2 h, uz kontrolu K⁺."
+},
+{
+"h": "Riješeno: ketoni < 0,6, pH ≥ 7,3 ili HCO₃⁻ ≥ 18",
+"d": [
+"Bazalni inzulin s.c."
+],
+"n": "Infuziju prekini 1-2 h poslije."
+}
+],
+"warn": [
+"Inzulin uz K⁺ < 3,5: smrtonosna aritmija",
+"Prekinuti infuziju bez prethodno danog bazalnog inzulina",
+"Glavobolja ili pospanost tijekom liječenja: edem mozga"
+],
+"call": [
+"pH < 7,0, K⁺ < 3,5, koma, trudnoća ili šok → JIL"
+],
+"out": [
+"Glukoza svakih sat vremena",
+"K⁺ i venski ABS za 2 h, zatim svaka 4 h",
+"Diureza svakih sat vremena",
+"Liječen okidač"
+],
+"kw": [
+"DKA, ketoacidoza",
+"ketoni",
+"povraćanje",
+"dijabetes tipa 1",
+"Kussmaulovo disanje",
+"poliurija"
+],
+"ref": "ADA/EASD consensus 2024"
+},
+{
+"id": "059",
+"sp": "endo",
+"t": "Hiperosmolarno hiperglikemijsko stanje",
+"s": "Vrlo visoka glukoza, teška dehidracija, malo ili nimalo ketoze",
+"sev": "max",
+"k": [
+[
+"≥ 600 mg/dL",
+"glukoza (33,3 mmol/L)"
+],
+[
+"> 300 mOsm/kg",
+"efektivna osmolalnost"
+],
+[
+"pH ≥ 7,3",
+"i HCO₃⁻ ≥ 15 mEq/L"
+]
+],
+"ask": [
+"Glukoza, ketoni, venski ABS",
+"Natrij, kalij, kreatinin",
+"Efektivna osmolalnost = 2 × Na⁺ + glukoza/18",
+"EKG i troponin",
+"Infekcija, moždani udar, lijekovi?"
+],
+"pearl": "Tim pacijentima nedostaje 8-10 L vode. Glukozu snižava tekućina; inzulin je drugi, u pola doze.",
+"steps": [
+{
+"h": "Tekućina",
+"d": [
+"NaCl 0,9 % ili balansirani kristaloid · 500-1000 ml/h i.v. prva 2-4 h"
+],
+"n": "Zatim prema volumnom statusu i Na⁺. Stariji, srčani ili bubrežni: bolusi od 250 ml."
+},
+{
+"h": "Kalij prije inzulina",
+"d": [
+"K⁺ < 3,5: kalijev klorid · 10-20 mEq/h i.v., bez inzulina",
+"K⁺ 3,5-5,0: dodaj 10-20 mEq u svaku litru"
+],
+"n": "EKG monitoring ako je > 10 mEq/h."
+},
+{
+"h": "Inzulin",
+"d": [
+"Brzodjelujući inzulin · 0,05 IJ/kg/h i.v."
+],
+"n": "Daj 0,1 IJ/kg/h kod značajne ketoze ili acidoze."
+},
+{
+"h": "Glukoza < 250 mg/dL (13,9 mmol/L)",
+"d": [
+"Dodaj glukozu 5-10 % · 125 ml/h i.v."
+],
+"n": "Drži glukozu 200-250 mg/dL dok nije budan i osmolalnost < 300."
+},
+{
+"h": "Spriječi trombozu",
+"d": [
+"Enoksaparin · 40 mg s.c. dnevno"
+],
+"n": "Ako ne krvari. CrCl < 30: 20-30 mg."
+}
+],
+"warn": [
+"Pad osmolalnosti > 8 mOsm/kg/h ili Na⁺ > 10 mEq/L u 24 h: edem mozga",
+"Puna doza inzulina prije tekućine: vaskularni kolaps",
+"Previdjeti infarkt, sepsu ili moždani udar u pozadini"
+],
+"call": [
+"Svi slučajevi → JIL ili jedinica pojačanog nadzora"
+],
+"out": [
+"Glukoza svakih sat vremena, pad 90-120 mg/dL/h",
+"Na⁺, K⁺, osmolalnost svakih 2-4 h",
+"Diureza svakih sat vremena",
+"Mjesta pritiska i stopala"
+],
+"kw": [
+"HHS",
+"hiperosmolarno, hiperosmolarna koma",
+"koma",
+"dijabetes tipa 2",
+"starija osoba",
+"dehidracija"
+],
+"ref": "ADA/EASD consensus 2024, JBDS 2022"
+},
+{
+"id": "060",
+"sp": "endo",
+"t": "Euglikemijska ketoacidoza (SGLT2)",
+"s": "Na SGLT2 inhibitoru, loše se osjeća, glukoza može izgledati normalno",
+"sev": "max",
+"k": [
+[
+"< 200 mg/dL",
+"glukoza (11,1 mmol/L)"
+],
+[
+"≥ 3 mmol/L",
+"ketoni u krvi"
+],
+[
+"Bilo koji gliflozin",
+"to je trag"
+]
+],
+"ask": [
+"Ketoni u krvi, i uz normalnu glukozu",
+"Venski ABS i anionski zjap",
+"Kalij, kreatinin, glukoza",
+"EKG",
+"Operacija, gladovanje, povraćanje, malo ugljikohidrata, smanjen inzulin?"
+],
+"pearl": "Mučnina uz gliflozin = ketoni u krvi. Ketoni u urinu mogu biti lažno niski.",
+"steps": [
+{
+"h": "Prekini SGLT2 inhibitor",
+"d": []
+},
+{
+"h": "Tekućina",
+"d": [
+"Balansirani kristaloid ili NaCl 0,9 % · 500-1000 ml/h i.v. prva 2-4 h"
+],
+"n": "Zatim prema volumnom statusu. Zatajenje srca ili bubrega: bolusi od 250 ml."
+},
+{
+"h": "Kalij prije inzulina",
+"d": [
+"K⁺ < 3,5: kalijev klorid · 10-20 mEq/h i.v., bez inzulina",
+"K⁺ 3,5-5,0: dodaj 10-20 mEq u svaku litru"
+],
+"n": "EKG monitoring ako je > 10 mEq/h."
+},
+{
+"h": "Glukoza od početka",
+"d": [
+"Glukoza 10 % · 125 ml/h i.v."
+],
+"n": "Počni zajedno s inzulinom."
+},
+{
+"h": "Inzulin",
+"d": [
+"Brzodjelujući inzulin · 0,1 IJ/kg/h i.v."
+],
+"n": "50 IJ u 50 ml NaCl 0,9 %. Ako glukoza pada: prvo više glukoze, zatim 0,05 IJ/kg/h."
+},
+{
+"h": "Riješeno: ketoni < 0,6, pH ≥ 7,3",
+"d": [
+"Bazalni inzulin s.c."
+],
+"n": "Infuziju prekini 1-2 h poslije."
+}
+],
+"warn": [
+"Otpustiti kao gastroenteritis jer je glukoza 160",
+"Uskratiti inzulin jer je glukoza normalna: ketoza se nastavlja",
+"Rano prekinuti: lijek djeluje danima i ketoza se vraća",
+"Vratiti gliflozin pri otpustu"
+],
+"call": [
+"pH < 7,0, K⁺ < 3,5, trudnoća ili nakon operacije → JIL"
+],
+"out": [
+"Glukoza svakih sat vremena",
+"Ketoni, K⁺, venski ABS svakih 2-4 h",
+"Gliflozin upisan kao kontraindiciran",
+"Upućen da takve lijekove prekine kad je bolestan; 3-4 dana prije operacije"
+],
+"kw": [
+"empagliflozin",
+"dapagliflozin",
+"euglikemijska DKA",
+"povraćanje",
+"ketoni"
+],
+"ref": "ADA/EASD consensus 2024, FDA 2020"
+},
+{
+"id": "061",
+"sp": "endo",
+"t": "Teška hipoglikemija",
+"s": "Glukoza < 54 mg/dL, ili treba tuđu pomoć za oporavak",
+"sev": "max",
+"k": [
+[
+"< 54 mg/dL",
+"glukoza (3,0 mmol/L)"
+],
+[
+"15 min",
+"ponovno provjeri nakon svake doze"
+],
+[
+"24 h",
+"promatraj kod sulfonilureje"
+]
+],
+"ask": [
+"Odmah kapilarna glukoza, prije CT-a",
+"Koji lijek, doza i vrijeme",
+"Kreatinin i jetreni nalazi",
+"Nije dijabetičar: inzulin, C-peptid, kortizol prije glukoze ako ne odgađa"
+],
+"pearl": "Kod svake kome, konvulzija ili žarišnog deficita prvo izmjeri glukozu.",
+"steps": [
+{
+"h": "Budan i guta",
+"d": [
+"Brzi šećer · 15-20 g p.o."
+],
+"n": "150-200 ml soka ili 4 tablete glukoze. Ponavljaj svakih 15 min do > 70 mg/dL (3,9 mmol/L)."
+},
+{
+"h": "Pospan, ima venski put",
+"d": [
+"Glukoza 10 % · 150-200 ml i.v. kroz 10-15 min",
+"ili glukoza 50 % · 50 ml i.v. u veliku venu"
+],
+"n": "Ponovi ako je i dalje niska za 10 min."
+},
+{
+"h": "Nema venskog puta",
+"d": [
+"Glukagon · 1 mg i.m. ili s.c."
+],
+"n": "Djeluje za 10-15 min; slabo kod alkohola, bolesti jetre, gladovanja i sulfonilureje."
+},
+{
+"h": "Alkohol ili pothranjenost",
+"d": [
+"Tiamin · 200 mg i.v."
+],
+"n": "Uz glukozu; nikad zbog njega ne odgađaj glukozu."
+},
+{
+"h": "Održi je",
+"d": [
+"Glukoza 10 % · 100 ml/h i.v.",
+"Zatim obrok sa sporim ugljikohidratima"
+]
+},
+{
+"h": "Sulfonilureja i ponovna hipoglikemija",
+"d": [
+"Oktreotid · 50 mcg s.c. svakih 6 h"
+],
+"n": "Uz glukozu. Obično 24 h."
+}
+],
+"warn": [
+"Otpustiti pacijenta na sulfonilureji nakon jedne normalne vrijednosti",
+"Ekstravazacija glukoze 50 %: nekroza tkiva",
+"Šećer na usta pospanom pacijentu: aspiracija"
+],
+"call": [
+"Sulfonilureja, predoziranje dugodjelujućim inzulinom, bubrežno zatajenje ili ponavljanje → prijem",
+"Nije budan 30 min nakon normalne glukoze → CT glave, JIL"
+],
+"out": [
+"Glukoza svakih 15 min do stabilnosti, zatim svakih sat vremena",
+"Pojeo cijeli obrok",
+"Doza smanjena i uzrok nađen",
+"Noćas nije sam"
+],
+"kw": [
+"nizak šećer",
+"znojenje",
+"koma",
+"inzulin",
+"glibenklamid",
+"smetenost"
+],
+"ref": "ADA Standards 2025, JBDS 2023"
+},
+{
+"id": "062",
+"sp": "endo",
+"t": "Visoka glukoza bez krize",
+"s": "Glukoza > 250 mg/dL, dobro se osjeća, bez ketoze",
+"sev": "mod",
+"k": [
+[
+"< 0,6 mmol/L",
+"normalni ketoni u krvi"
+],
+[
+"Bez povraćanja",
+"i budan"
+],
+[
+"Nije kriza",
+"brz pad nije potreban"
+]
+],
+"ask": [
+"Ketoni u krvi ako je > 250 mg/dL (13,9 mmol/L) i loše se osjeća",
+"Venski ABS ako su ketoni ≥ 1,5 mmol/L",
+"Kreatinin, natrij, kalij",
+"HbA1c",
+"Infekcija, kortikosteroidi, propuštene doze, gubitak mase?"
+],
+"pearl": "Ne postoji sigurna brojka za otpust: isključi krizu, nađi okidač, popravi terapiju.",
+"steps": [
+{
+"h": "Isključi ketoacidozu i hiperosmolarno stanje",
+"d": []
+},
+{
+"h": "Suh",
+"d": [
+"Voda na usta, ili NaCl 0,9 % · 1000 ml i.v. kroz 1-2 h"
+],
+"n": "Sama tekućina snižava glukozu."
+},
+{
+"h": "Korekcija, ako je i dalje > 300 mg/dL (16,7 mmol/L)",
+"d": [
+"Brzodjelujući inzulin · 0,05-0,1 IJ/kg s.c."
+],
+"n": "Provjeri za 2 h. Ne ponavljaj prije 4 h."
+},
+{
+"h": "Novi tip 2, stabilan",
+"d": [
+"Metformin · 500 mg p.o. uz večeru"
+],
+"n": "Povisuj tjedno do 1000 mg dvaput dnevno. Za početak treba eGFR ≥ 45."
+},
+{
+"h": "HbA1c > 10 %, gubitak mase ili > 300 mg/dL",
+"d": [
+"Bazalni inzulin · 0,1-0,2 IJ/kg s.c. dnevno"
+],
+"n": "Uobičajeni početak 10 IJ."
+},
+{
+"h": "Poznati dijabetičar, propuštene doze",
+"d": [],
+"n": "Vrati uobičajenu terapiju danas."
+}
+],
+"warn": [
+"I.v. inzulin radi ljepše brojke: hipoglikemija kod kuće",
+"Nakupljanje s.c. doza",
+"Mršav ili mlad s gubitkom mase: može biti tip 1, ne šalji kući samo na metforminu",
+"Metformin uz eGFR < 30 ili akutnu bolest: laktacidoza"
+],
+"call": [
+"Ketoni ≥ 1,5, povraćanje, sumnja na tip 1 ili trudnoća → prijem ili endokrinolog isti dan"
+],
+"out": [
+"Glukoza pada",
+"Glukometar i recept u ruci",
+"Povratak kod povraćanja, pospanosti ili > 400 mg/dL (22,2 mmol/L)",
+"Termin unutar 7 dana"
+],
+"kw": [
+"visok šećer",
+"hiperglikemija",
+"poliurija",
+"novootkriveni dijabetes",
+"kortikosteroidi"
+],
+"ref": "ADA Standards 2025"
+},
+{
+"id": "063",
+"sp": "endo",
+"t": "Tireotoksična kriza",
+"s": "Poznata ili suspektna hipertireoza s vrućicom i zatajenjem organa",
+"sev": "max",
+"k": [
+[
+"≥ 45 bodova",
+"Burch-Wartofsky: vjerojatna"
+],
+[
+"Vrućica, agitacija",
+"brza FA, srčano zatajenje"
+],
+[
+"Jod zadnji",
+"≥ 1 h nakon tionamida"
+]
+],
+"ask": [
+"TSH, fT4, T3: ne čekaj s liječenjem",
+"EKG, elektroliti, glukoza, kalcij",
+"Jetreni nalazi, KKS",
+"Kulture, RTG srca i pluća",
+"Test na trudnoću"
+],
+"pearl": "Redoslijed je važan: beta-blokator, tionamid, zatim jod sat vremena poslije.",
+"steps": [
+{
+"h": "Kontroliraj frekvenciju",
+"d": [
+"Propranolol · 60-80 mg p.o. svaka 4 h"
+],
+"n": "Zatajenje ili nestabilan: esmolol 250-500 mcg/kg i.v. kroz 1 min, zatim 50-100 mcg/kg/min, u JIL-u."
+},
+{
+"h": "Blokiraj sintezu",
+"d": [
+"Propiltiouracil · 500-1000 mg p.o., zatim 250 mg svaka 4 h",
+"ili tiamazol · 20 mg p.o. svakih 6-8 h"
+],
+"n": "Po potrebi zdrobi i daj na nazogastričnu sondu."
+},
+{
+"h": "Glukokortikoid",
+"d": [
+"Hidrokortizon · 300 mg i.v., zatim 100 mg svakih 8 h"
+]
+},
+{
+"h": "Najmanje 1 h nakon tionamida",
+"d": [
+"Zasićena otopina kalijeva jodida · 5 kapi p.o. svakih 6 h",
+"ili Lugol · 4-8 kapi p.o. svakih 6-8 h"
+]
+},
+{
+"h": "Hladi i podupri",
+"d": [
+"Paracetamol · 1 g p.o. ili i.v. svakih 6 h",
+"Balansirani kristaloid · 500 ml i.v., ponovno procijeni"
+],
+"n": "Oblozi leda i ventilatori. Liječi okidač, često infekciju."
+}
+],
+"warn": [
+"Jod prije tionamida: hrani krizu",
+"ASK ili NSAR za vrućicu: oslobađaju slobodni hormon",
+"Beta-blokator kod srčanog zatajenja s niskim minutnim volumenom ili astme: kolaps",
+"Tionamid kod zatajenja jetre ili agranulocitoze: prvo zovi endokrinologa"
+],
+"call": [
+"Svi slučajevi → JIL i endokrinolog",
+"Bez odgovora za 24-48 h → izmjena plazme ili operacija"
+],
+"out": [
+"Puls < 110",
+"Temperatura",
+"Glukoza i K⁺",
+"Upisani početni jetreni nalazi i KKS"
+],
+"kw": [
+"hipertireoza",
+"vrućica",
+"tahikardija",
+"Graves, Basedow",
+"agitacija",
+"fibrilacija atrija"
+],
+"ref": "ATA 2016",
+"ecg": [
+[
+"Brza FA",
+"af"
+]
+]
+},
+{
+"id": "064",
+"sp": "endo",
+"t": "Miksedemska koma",
+"s": "Hipotireoza uz hipotermiju, bradikardiju i pospanost",
+"sev": "max",
+"k": [
+[
+"< 35 °C",
+"hipotermija"
+],
+[
+"Pospan, usporen",
+"otečeno lice, nizak Na⁺"
+],
+[
+"Prvo kortikosteroid",
+"zatim levotiroksin"
+]
+],
+"ask": [
+"TSH, fT4, kortizol: izvadi i liječi",
+"Glukoza, natrij, CK, kreatinin",
+"ABS: traži visok CO₂",
+"EKG, RTG srca i pluća, kulture",
+"Ožiljak tireoidektomije, amiodaron, litij?"
+],
+"pearl": "Bez vrućice ne znači bez infekcije: ovi je pacijenti ne mogu razviti.",
+"steps": [
+{
+"h": "Dišni put i ventilacija",
+"d": [],
+"n": "Visok CO₂ ili koma: rano intubiraj; edem dišnog puta to otežava."
+},
+{
+"h": "Prvo glukokortikoid",
+"d": [
+"Hidrokortizon · 100 mg i.v., zatim 100 mg svakih 8 h"
+],
+"n": "Dok se ne isključi adrenalna insuficijencija."
+},
+{
+"h": "Hormon štitnjače",
+"d": [
+"Levotiroksin · 200-400 mcg i.v."
+],
+"n": "Donja granica kod starijih, sitnih ili srčanih. Nema i.v. oblika: na nazogastričnu sondu, dozu odredi s endokrinologom."
+},
+{
+"h": "Od 2. dana",
+"d": [
+"Levotiroksin · 1,6 mcg/kg/dan p.o."
+],
+"n": "Ako i.v.: 75 % te doze."
+},
+{
+"h": "Potporno",
+"d": [
+"Glukoza 10 % · 150-200 ml i.v. kod hipoglikemije",
+"NaCl 0,9 % · 500 ml i.v. kod hipotenzije"
+],
+"n": "Zatim noradrenalin. Samo pokrivači."
+},
+{
+"h": "Pokrij infekciju",
+"d": [
+"Ceftriakson · 2 g i.v. dnevno"
+],
+"n": "Prilagodi izvoru."
+}
+],
+"warn": [
+"Aktivno vanjsko zagrijavanje: vazodilatacija i šok",
+"Levotiroksin bez hidrokortizona: adrenalna kriza",
+"Visoke doze kod koronarne bolesti: infarkt, aritmija",
+"Sedativi ili opioidi: zastoj disanja"
+],
+"call": [
+"Svi slučajevi → JIL i endokrinolog"
+],
+"out": [
+"Središnja temperatura svakih sat vremena",
+"Kontinuirani EKG",
+"Na⁺ i glukoza svakih 4-6 h",
+"Ponovljen CO₂"
+],
+"kw": [
+"hipotireoza",
+"koma",
+"hipotermija",
+"bradikardija",
+"otekline",
+"zima"
+],
+"ref": "ATA 2014",
+"ecg": [
+[
+"Bradikardija",
+"brady"
+]
+]
+},
+{
+"id": "065",
+"sp": "endo",
+"t": "Adrenalna kriza",
+"s": "Šok ili povraćanje kod adrenalne insuficijencije ili dugotrajne terapije kortikosteroidima",
+"sev": "max",
+"k": [
+[
+"100 mg",
+"hidrokortizon, odmah sada"
+],
+[
+"Nizak Na⁺, visok K⁺",
+"tipično kod primarne bolesti"
+],
+[
+"Refraktorni šok",
+"pomisli na nju"
+]
+],
+"ask": [
+"Odmah glukoza",
+"Natrij, kalij, kreatinin",
+"Kortizol i ACTH samo ako ne odgađaju",
+"Kulture, EKG",
+"Kortikosteroidi prekinuti, propušteni ili povraćeni?"
+],
+"pearl": "Jedna nepotrebna doza hidrokortizona ne šteti nikome. Jedna propuštena ubija.",
+"steps": [
+{
+"h": "Odmah, prije ijednog nalaza",
+"d": [
+"Hidrokortizon · 100 mg i.v. ili i.m."
+],
+"n": "I.v. bolus kroz 2-3 min."
+},
+{
+"h": "Tekućina",
+"d": [
+"NaCl 0,9 % · 1000 ml i.v. u prvom satu"
+],
+"n": "Zatim prema odgovoru; obično 4-6 L u 24 h. Ponovno procijeni svakih 500 ml kod srčanih ili starijih."
+},
+{
+"h": "Hipoglikemija",
+"d": [
+"Glukoza 10 % · 150-200 ml i.v."
+],
+"n": "Kroz 10-15 min, zatim ponovno provjeri."
+},
+{
+"h": "Nastavi",
+"d": [
+"Hidrokortizon · 200 mg/24 h i.v. infuzija",
+"ili 50 mg i.v. ili i.m. svakih 6 h"
+],
+"n": "Infuzija u glukozi 5 % ili NaCl 0,9 %."
+},
+{
+"h": "Nema hidrokortizona",
+"d": [
+"Metilprednizolon · 40 mg i.v."
+],
+"n": "Prijeđi na hidrokortizon što prije."
+},
+{
+"h": "Liječi okidač",
+"d": [],
+"n": "Infekcija, operacija, povraćanje, infarkt."
+}
+],
+"warn": [
+"Čekati kortizol prije liječenja",
+"Liječiti K⁺ samo inzulinom: hipoglikemija; korigiraju ga kortikosteroid i tekućina",
+"Hipotonične otopine: pogoršavaju hiponatrijemiju",
+"Korigirati Na⁺ > 10 mEq/L u 24 h: demijelinizacija"
+],
+"call": [
+"Šok nakon 1 h, koma ili aritmija → JIL",
+"Svi slučajevi → endokrinolog"
+],
+"out": [
+"Tlak i glukoza svakih sat vremena",
+"Na⁺ i K⁺ svakih 4-6 h",
+"Oralna doza udvostručena ili utrostručena pri otpustu ako je još bolestan",
+"Steroidna kartica, set za injekciju i pravila za dane bolesti"
+],
+"kw": [
+"Addison",
+"hipotenzija",
+"kortikosteroidi",
+"povraćanje",
+"hiperpigmentacija",
+"hiponatrijemija"
+],
+"ref": "Endocrine Society 2016, ESE/ES 2024"
+},
+{
+"id": "066",
+"sp": "endo",
+"t": "Kriza feokromocitoma",
+"s": "Teška paroksizmalna hipertenzija uz glavobolju, znojenje, palpitacije",
+"sev": "max",
+"k": [
+[
+"3 simptoma",
+"glavobolja, znojenje, palpitacije"
+],
+[
+"Prvo alfa",
+"beta-blokator tek nakon toga"
+],
+[
+"Volumen nizak",
+"unatoč visokom tlaku"
+]
+],
+"ask": [
+"EKG, troponin, UZV srca",
+"Glukoza, kreatinin, laktat",
+"Metanefrini u plazmi ili urinu",
+"CT abdomena kad je stabilan",
+"Okidač: anestezija, kortikosteroid, metoklopramid, beta-blokator?"
+],
+"pearl": "Tlak koji skače između krajnosti, ili paradoksalni porast nakon beta-blokatora, feokromocitom je dok se ne dokaže suprotno.",
+"steps": [
+{
+"h": "Alfa-blokada",
+"d": [
+"Fentolamin · 2-5 mg i.v. bolus"
+],
+"n": "Arterijska linija. Ponavljaj svakih 5-10 min do cilja."
+},
+{
+"h": "Nema fentolamina, ili je potrebna infuzija",
+"d": [
+"Nikardipin · 5 mg/h i.v.",
+"ili nitroprusid · 0,25-0,5 mcg/kg/min i.v."
+],
+"n": "Nikardipin: povećavaj za 2,5 mg/h svakih 5-15 min, maksimalno 15 mg/h."
+},
+{
+"h": "Dodaj kod refraktornosti ili aritmije",
+"d": [
+"Magnezijev sulfat · 4 g i.v. kroz 15-20 min"
+],
+"n": "Zatim 1-2 g/h; provjeravaj reflekse. Izbjegavaj kod bubrežnog zatajenja."
+},
+{
+"h": "Nadoknadi volumen",
+"d": [
+"Balansirani kristaloid · 500 ml i.v."
+],
+"n": "Ponovno procijeni; oprez kod plućnog edema."
+},
+{
+"h": "Tahiaritmija, tek nakon alfa-blokade",
+"d": [
+"Esmolol · 500 mcg/kg i.v. kroz 1 min, zatim 50 mcg/kg/min"
+]
+},
+{
+"h": "Stabilan: oralna alfa-blokada",
+"d": [
+"Doksazosin · 1-2 mg p.o. dnevno"
+],
+"n": "Titriraj s endokrinologom."
+}
+],
+"warn": [
+"Prvo beta-blokator, uključujući labetalol: nesuprotstavljena alfa-stimulacija, kriza se pogoršava",
+"Metoklopramid, glukokortikoidi, glukagon: potiču oslobađanje",
+"Biopsija adrenalne mase bez metanefrina",
+"Hitna operacija prije alfa-blokade"
+],
+"call": [
+"Svi slučajevi → JIL, endokrinolog, iskusan anesteziolog",
+"Kardiogeni šok → centar za mehaničku potporu"
+],
+"out": [
+"Arterijski tlak svakih 5 min",
+"Ponovljeni EKG i troponin",
+"Glukoza: hipoglikemija nakon blokade",
+"Poslani metanefrini; planiran oralni alfa-blokator"
+],
+"kw": [
+"feokromocitom",
+"paroksizmalna hipertenzija",
+"znojenje",
+"glavobolja",
+"adrenalna masa"
+],
+"ref": "Endocrine Society 2014, ESC 2024"
+},
+{
+"id": "067",
+"sp": "renal",
+"t": "Akutno oštećenje bubrega",
+"s": "Porast kreatinina ili pad diureze tijekom sati do dana",
+"sev": "high",
+"k": [
+[
+"+0,3 mg/dL",
+"u 48 h (26 µmol/L)"
+],
+[
+"≥ 1.5 ×",
+"početne vrijednosti u 7 dana"
+],
+[
+"< 0,5 ml/kg/h",
+"diureza tijekom 6 h"
+]
+],
+"ask": [
+"Prvo K⁺ i EKG",
+"Kreatinin, ureja, ABS",
+"Urin sa sedimentom",
+"UZV mjehura, zatim bubrega",
+"NSAR, ACE inhibitor, kontrast, diuretici?"
+],
+"pearl": "Tri pitanja: je li suh, je li začepljen, je li bubreg? Začepljenje je ono što rješavaš noćas.",
+"steps": [
+{
+"h": "Liječi hiperkalijemiju ako postoji",
+"d": [],
+"n": "Vidi protokol za hiperkalijemiju."
+},
+{
+"h": "Začepljen? Kateteriziraj",
+"d": [],
+"n": "Mjehur > 300 ml. Hidronefroza: UZV unutar 24 h; unutar 6 h ako je inficirano."
+},
+{
+"h": "Suh",
+"d": [
+"Balansirani kristaloid · 500 ml i.v. kroz 15-30 min"
+],
+"n": "Ponavljaj dok pacijent reagira; prekini na bilo koji znak preopterećenja."
+},
+{
+"h": "Preopterećen",
+"d": [
+"Furosemid · 40-80 mg i.v."
+],
+"n": "Do 1-1,5 mg/kg kod kronične bubrežne bolesti. Samo za preopterećenje, ne za liječenje AKI-ja."
+},
+{
+"h": "Prekini i prilagodi",
+"d": [],
+"n": "Prekini NSAR, ACE inhibitor/ARB, metformin, SGLT2, aminoglikozide. Preračunaj svaku dozu."
+},
+{
+"h": "Krv i proteini u urinu",
+"d": [],
+"n": "Sumnjaj na glomerulonefritis: nefrolog isti dan."
+}
+],
+"warn": [
+"Rutinska tekućina kod oliguričnog, kongestivnog pacijenta: plućni edem",
+"Furosemid za forsiranje diureze kod suhog pacijenta",
+"Enoksaparin, digoksin ili gabapentin u punoj dozi: nakupljanje",
+"Odgađati nužan CT s kontrastom iz straha"
+],
+"call": [
+"K⁺ ≥ 6,5 ili pH < 7,15 unatoč liječenju, refraktorno preopterećenje, uremija → hitna dijaliza",
+"Kreatinin ≥ 3 × početni ili hematurija s proteinurijom → nefrolog",
+"Inficirana opstrukcija → odmah urolog"
+],
+"out": [
+"Diureza svakih sat vremena",
+"K⁺ i kreatinin za 6-12 h",
+"Bilanca tekućine",
+"Nefrotoksini maknuti s liste"
+],
+"kw": [
+"bubrežno zatajenje",
+"oligurija",
+"kreatinin",
+"anurija",
+"bubreg"
+],
+"ref": "KDIGO 2012, NICE NG148"
+},
+{
+"id": "068",
+"sp": "renal",
+"t": "Kada hitno na dijalizu",
+"s": "Po život opasna bubrežna komplikacija koju lijekovi ne rješavaju",
+"sev": "max",
+"k": [
+[
+"K⁺ ≥ 6,5",
+"unatoč liječenju"
+],
+[
+"pH < 7,15",
+"unatoč liječenju"
+],
+[
+"Plućni edem",
+"bez odgovora na diuretik"
+]
+],
+"ask": [
+"EKG i K⁺",
+"ABS, ureja, kreatinin",
+"RTG srca i pluća ili UZV pluća",
+"Koncentracije: litij, salicilati, metanol",
+"Koagulacija i trombociti prije katetera"
+],
+"pearl": "Indikacija je komplikacija, a ne vrijednost kreatinina.",
+"steps": [
+{
+"h": "Prođi popis: A E I O U",
+"d": [],
+"n": "Acidoza, elektroliti, intoksikacija, opterećenje volumenom, uremija (perikarditis, encefalopatija, krvarenje)."
+},
+{
+"h": "Zovi nefrologa prije premošćivanja",
+"d": [],
+"n": "Dijaliza počinje tek za 1-2 h."
+},
+{
+"h": "Most: hiperkalijemija",
+"d": [
+"Kalcijev glukonat 10 % · 30 ml i.v. kroz 10 min",
+"Brzodjelujući inzulin · 10 IJ i.v. + glukoza 25 g",
+"Salbutamol nebulizacijom · 10-20 mg"
+],
+"n": "Ponovi kalcij ako promjene na EKG-u traju."
+},
+{
+"h": "Most: plućni edem",
+"d": [
+"CPAP ili BiPAP",
+"Nitroglicerin · 10-20 mcg/min i.v., titriraj do 200 mcg/min"
+],
+"n": "Ako je sistolički > 100 mmHg. Furosemid 80 mg i.v. ako uopće mokri."
+},
+{
+"h": "Most: acidoza pH < 7,15",
+"d": [
+"Natrijev hidrogenkarbonat · 50-100 mEq i.v. kroz 30-60 min"
+],
+"n": "Samo ako nije preopterećen i dobro ventilira."
+},
+{
+"h": "Uremijsko krvarenje",
+"d": [
+"Dezmopresin · 0,3 mcg/kg i.v."
+],
+"n": "U 50 ml NaCl 0,9 % kroz 30 min."
+}
+],
+"warn": [
+"Čekati da ureja dosegne neku brojku dok je K⁺ 7",
+"Suksametonij uz visok K⁺: daj rokuronij",
+"Perikarditis s izljevom: isključi tamponadu, izbjegavaj heparin"
+],
+"call": [
+"Bilo koji gornji kriterij → odmah nefrolog i JIL",
+"Nema dijalize → premještaj uz premošćivanje u tijeku, monitor i kalcij pri ruci"
+],
+"out": [
+"EKG svakih 30-60 min",
+"K⁺ svakih 1-2 h",
+"Upisani vrijeme premještaja i kontakt"
+],
+"kw": [
+"dijaliza",
+"anurija",
+"uremija",
+"litij",
+"preopterećenje tekućinom",
+"perikarditis"
+],
+"ref": "KDIGO 2012, UKKA 2023, EXTRIP"
+},
+{
+"id": "069",
+"sp": "renal",
+"t": "Bubrežna kolika",
+"s": "Nagla bol od slabine prema preponi, nemiran pacijent",
+"sev": "mod",
+"k": [
+[
+"Nemiran",
+"peritonitis leži mirno"
+],
+[
+"Vrućica",
+"hitno: inficirani kamenac"
+],
+[
+"> 60 godina",
+"isključi aneurizmu aorte"
+]
+],
+"ask": [
+"Urin",
+"Kreatinin, KKS",
+"Test na trudnoću",
+"UZV uz krevet: hidronefroza, aorta",
+"Niskodozni CT bez kontrasta kod prve epizode, vrućice ili dvojbe"
+],
+"pearl": "Prva kolika nakon 60. godine je aneurizma dok nisi vidio aortu.",
+"steps": [
+{
+"h": "Prva linija",
+"d": [
+"Ketorolak · 15 mg i.v.",
+"ili diklofenak · 75 mg i.m."
+],
+"n": "Izbjegavaj kod bubrežnog zatajenja, trudnoće, aktivnog ulkusa."
+},
+{
+"h": "Dodaj ili zamijeni",
+"d": [
+"Paracetamol · 1 g i.v. kroz 15 min"
+],
+"n": "Prvi izbor u trudnoći."
+},
+{
+"h": "I dalje boli za 30 min",
+"d": [
+"Morfin · 0,05-0,1 mg/kg sporo i.v."
+],
+"n": "Titriraj po 2-3 mg svakih 5 min."
+},
+{
+"h": "Povraćanje",
+"d": [
+"Ondansetron · 4 mg i.v. kroz 2-5 min"
+],
+"n": "Tekućina samo ako je suh: forsirana hidracija ne pomaže."
+},
+{
+"h": "Vrućica ili sepsa uz opstrukciju",
+"d": [
+"Ceftriakson · 2 g i.v."
+],
+"n": "Uz hitnu drenažu stentom ili nefrostomom."
+},
+{
+"h": "Kući, distalni kamenac 5-10 mm",
+"d": [
+"Tamsulozin · 0,4 mg p.o. dnevno, do 4 tjedna",
+"Ibuprofen · 400-600 mg p.o. svakih 8 h, 3-5 dana"
+]
+}
+],
+"warn": [
+"Urin bez krvi ne isključuje kamenac",
+"Samo antibiotici za inficirani opstruirani bubreg: septički šok",
+"NSAR kod jedinog bubrega ili bubrega koji zatajuje",
+"Previdjeti torziju, ektopičnu trudnoću ili aneurizmu"
+],
+"call": [
+"Vrućica, jedini bubreg, anurija, porast kreatinina → odmah urolog",
+"Nekontrolirana bol ili kamenac > 10 mm → urolog, prijem"
+],
+"out": [
+"Bol pod kontrolom na oralnim lijekovima",
+"Poznat kreatinin",
+"Povratak kod vrućice, izostanka mokrenja, povraćanja",
+"Urolog za 1-2 tjedna"
+],
+"kw": [
+"bubrežni kamenac",
+"bol u slabini",
+"hematurija",
+"kolika",
+"prepona"
+],
+"ref": "EAU 2024, NICE NG118"
+},
+{
+"id": "070",
+"sp": "renal",
+"t": "Akutna retencija urina",
+"s": "Bolna nemogućnost mokrenja uz pun mjehur",
+"sev": "mod",
+"k": [
+[
+"> 300 ml",
+"na UZV-u mjehura"
+],
+[
+"Odmah kateter",
+"to je liječenje"
+],
+[
+"Slabe noge",
+"pomisli na leđnu moždinu"
+]
+],
+"ask": [
+"UZV mjehura",
+"Urin i urinokultura",
+"Kreatinin, K⁺",
+"Perinealni osjet, tonus sfinktera, snaga nogu",
+"Antikolinergik, opioid, dekongestiv?"
+],
+"pearl": "Agitirana, smetena starija osoba: UZV mjehura prije sedacije.",
+"steps": [
+{
+"h": "Anestetički gel",
+"d": [
+"Lidokain gel 2 % · 10-20 ml intrauretralno"
+],
+"n": "Čekaj 5 min."
+},
+{
+"h": "Kateteriziraj",
+"d": [
+"Foley 14-16 Fr"
+],
+"n": "Velika prostata: 16-18 Fr sa zakrivljenim vrhom. Ugrušci: trolumenski 22-24 Fr. Balon napuši tek kad poteče urin."
+},
+{
+"h": "Isprazni do kraja",
+"d": [],
+"n": "Ne treba klemati. Upiši volumen u prvih 15 min."
+},
+{
+"h": "Muškarac s povećanom prostatom",
+"d": [
+"Tamsulozin · 0,4 mg p.o. dnevno"
+],
+"n": "Uvedi odmah; pokušaj bez katetera za 2-3 dana."
+},
+{
+"h": "Diureza > 200 ml/h tijekom 2 h ili dulje",
+"d": [
+"NaCl 0,9 % · nadoknadi pola satne diureze i.v."
+],
+"n": "Postopstruktivna diureza: prijem, K⁺ i Na⁺ svakih 6 h."
+},
+{
+"h": "Kateter ne prolazi",
+"d": [],
+"n": "Najviše 2 nježna pokušaja. Zatim urolog ili suprapubično pod UZV-om."
+}
+],
+"warn": [
+"Gurati kateter na silu ili uz krv na meatusu nakon traume: ozljeda uretre, ne kateteriziraj",
+"Previdjeti kaudu ekvinu: MR danas",
+"Antibiotici bez infekcije",
+"Akutni prostatitis: suprapubično može biti sigurnije, zovi urologa"
+],
+"call": [
+"Neuspjelo postavljanje, ugrušci, prostatitis ili trauma uretre → urolog",
+"Neurološki deficit → odmah MR i spinalni kirurg"
+],
+"out": [
+"Upisan ispražnjeni volumen",
+"Poznat kreatinin",
+"Lijek krivac prekinut",
+"Objašnjena vrećica za nogu; dogovoren datum vađenja katetera"
+],
+"kw": [
+"ne može mokriti",
+"prostata",
+"mokraćni mjehur",
+"kateter",
+"suprapubična bol"
+],
+"ref": "EAU 2024, AUA 2023, NICE CG97"
+},
+{
+"id": "071",
+"sp": "renal",
+"t": "Rabdomioliza",
+"s": "Razgradnja mišića uz CK > 5 puta iznad normale",
+"sev": "high",
+"k": [
+[
+"> 1000 U/L",
+"CK: dijagnoza"
+],
+[
+"> 5000 U/L",
+"bubreg ugrožen"
+],
+[
+"Urin boje kole",
+"krv na traci, bez eritrocita"
+]
+],
+"ask": [
+"Prvo K⁺ i EKG",
+"CK, kreatinin, ABS",
+"Kalcij, fosfat, urati",
+"Urin",
+"Nagnječenje, dugo ležanje, statin, droge, napor, vrućina?"
+],
+"pearl": "Test traka pozitivna na krv bez eritrocita u sedimentu = mioglobin.",
+"steps": [
+{
+"h": "Hiperkalijemija",
+"d": [],
+"n": "Liječi prvo: to ubija u prvim satima."
+},
+{
+"h": "Rano tekućina",
+"d": [
+"Balansirani kristaloid ili NaCl 0,9 % · 1 L/h i.v. prva 2 h"
+],
+"n": "Smanji i procjenjuj svakih sat vremena kod starijih, srčanih ili anuričnih."
+},
+{
+"h": "Zatim titriraj prema diurezi",
+"d": [
+"Balansirani kristaloid ili NaCl 0,9 % · 200-500 ml/h i.v."
+],
+"n": "Ciljna diureza 200-300 ml/h dok CK ne padne ispod 5000 U/L. Urinarni kateter."
+},
+{
+"h": "Napet, bolan ekstremitet",
+"d": [],
+"n": "Kompartment sindrom: odmah kirurg za fasciotomiju."
+},
+{
+"h": "Nizak kalcij",
+"d": [],
+"n": "Liječi samo kod tetanije, dugog QT-a ili hiperkalijemije: kasnije sam poraste."
+},
+{
+"h": "Ukloni uzrok",
+"d": [],
+"n": "Statin, NSAR, stimulans; hladi ako je hipertermičan."
+}
+],
+"warn": [
+"Ulijevati tekućinu anuričnom pacijentu: plućni edem",
+"Rutinski hidrogenkarbonat, manitol ili furosemid: bez dokazane koristi",
+"Jedan rani CK: vrhunac je u 24-72 h",
+"Zaboraviti kompartment sindrom nakon dugog ležanja"
+],
+"call": [
+"Anurija, refraktorni K⁺ ili acidoza, preopterećenje → nefrolog za dijalizu",
+"CK > 5000, porast kreatinina ili nagnječenje → prijem, JIL ako je nestabilan"
+],
+"out": [
+"Diureza svakih sat vremena",
+"K⁺ svakih 4-6 h",
+"CK i kreatinin svakih 12-24 h",
+"Ponovno pregledani udovi"
+],
+"kw": [
+"CK",
+"taman urin",
+"bol u mišićima",
+"nagnječenje, crush",
+"dugo ležanje na podu",
+"statin"
+],
+"ref": "AAST 2022"
+},
+{
+"id": "072",
+"sp": "renal",
+"t": "Pacijent na dijalizi na hitnoj",
+"s": "Bilo koji akutni problem kod pacijenta na dijalizi",
+"sev": "high",
+"k": [
+[
+"Prvo K⁺",
+"bez obzira na tegobu"
+],
+[
+"Zadnja dijaliza",
+"koliko je trajala, skinuti kilogrami"
+],
+[
+"Ruka s fistulom",
+"bez manšete, bez igala"
+]
+],
+"ask": [
+"EKG pri dolasku",
+"K⁺, ABS, glukoza, KKS",
+"Zadnja dijaliza, suha masa, propuštene dijalize",
+"Tril fistule ili izlazište katetera"
+],
+"pearl": "Zaduha na dijalizi je volumen dok se ne dokaže suprotno. Slabost je kalij.",
+"steps": [
+{
+"h": "Promjene na EKG-u ili K⁺ ≥ 6",
+"d": [
+"Kalcijev glukonat 10 % · 30 ml i.v. kroz 10 min",
+"Brzodjelujući inzulin · 5-10 IJ i.v. + glukoza 25 g",
+"Salbutamol nebulizacijom · 10-20 mg"
+],
+"n": "Odmah dogovori dijalizu."
+},
+{
+"h": "Plućni edem",
+"d": [
+"CPAP ili BiPAP",
+"Nitroglicerin · 0,4 mg sublingvalno svakih 5 min, ili 10-20 mcg/min i.v."
+],
+"n": "Ako je sistolički > 100 mmHg. Zatim hitna dijaliza."
+},
+{
+"h": "Vrućica uz kateter",
+"d": [
+"Vankomicin · 25 mg/kg i.v. (maksimalno 3 g)",
+"Cefepim · 2 g i.v."
+],
+"n": "Nakon kultura iz katetera i vene. Vankomicin ≤ 1 g/h."
+},
+{
+"h": "Krvarenje iz fistule",
+"d": [
+"Protamin · 1 mg na 100 IJ nedavnog heparina sporo i.v. (maksimalno 50 mg)"
+],
+"n": "Pritisak vrhom prsta 15-20 min. Protamin ako je heparin dan u zadnja 2-3 h."
+},
+{
+"h": "Hipotenzija",
+"d": [
+"NaCl 0,9 % · 250 ml i.v."
+],
+"n": "Ponovno procijeni. Pomisli na sepsu, tamponadu, krvarenje, infarkt."
+},
+{
+"h": "Peritonejska dijaliza, mutan dijalizat",
+"d": [],
+"n": "Broj stanica i kultura. > 100 stanica/mm³ uz > 50 % neutrofila: intraperitonejski antibiotici."
+}
+],
+"warn": [
+"Litre tekućine po refleksu",
+"Enoksaparin, morfin, gabapentin, magnezij u uobičajenim dozama: nakupljaju se",
+"Odbaciti troponin: gledaj promjenu"
+],
+"call": [
+"K⁺ ≥ 6,5, plućni edem, propuštene dijalize → odmah dijaliza",
+"Krvarenje iz fistule > 20 min, ulkus ili odsutan tril → vaskularni kirurg"
+],
+"out": [
+"K⁺ i glukoza nakon liječenja",
+"Tril prisutan",
+"Potvrđena sljedeća dijaliza"
+],
+"kw": [
+"hemodijaliza",
+"fistula",
+"kateter",
+"propuštena dijaliza",
+"peritonejska dijaliza"
+],
+"ref": "UKKA 2023, KDOQI 2019, ISPD 2022",
+"ecg": [
+[
+"Šiljasti T",
+"peakedT"
+]
+]
+},
+{
+"id": "073",
+"sp": "renal",
+"t": "Makrohematurija s ugrušcima",
+"s": "Vidljiva krv u urinu s ugrušcima, rizik od retencije",
+"sev": "high",
+"k": [
+[
+"Ugrušci",
+"iz mjehura, mogu začepiti"
+],
+[
+"Trolumenski 22-24 Fr",
+"pravi kateter"
+],
+[
+"Bezbolno",
+"karcinom dok se ne isključi"
+]
+],
+"ask": [
+"Hemodinamika, KKS, krvna grupa",
+"Kreatinin, koagulacija",
+"Urin i urinokultura",
+"UZV mjehura i bubrega",
+"Antikoagulansi, trauma, nedavni urološki zahvat?"
+],
+"pearl": "Kontinuirana irigacija ne uklanja ugruške: prvo ih isperi ručno.",
+"steps": [
+{
+"h": "Nestabilna",
+"d": [
+"Balansirani kristaloid · 500 ml i.v.",
+"Eritrociti ako je Hb < 7 g/dL"
+],
+"n": "Prag 8 g/dL kod srčane bolesti; ne čekaj ga kod jakog krvarenja."
+},
+{
+"h": "Trolumenski kateter",
+"d": [
+"Lidokain gel 2 % · 10-20 ml",
+"Foley trolumenski 22-24 Fr"
+]
+},
+{
+"h": "Ručno ispiranje",
+"d": [
+"NaCl 0,9 % · štrcaljke od 50-60 ml"
+],
+"n": "Ubrizgaj i aspiriraj dok ugrušci ne prestanu izlaziti."
+},
+{
+"h": "Zatim kontinuirana irigacija",
+"d": [
+"NaCl 0,9 % · vrećice od 3 L, brzina da urin ostane svijetloružičast"
+],
+"n": "Mjeri ulaz i izlaz svakih sat vremena."
+},
+{
+"h": "Antikoaguliran",
+"d": [],
+"n": "Preskoči dozu. Reverzija ako je nestabilan: vidi protokol za reverziju antikoagulansa."
+},
+{
+"h": "Infekcija",
+"d": [
+"Ceftriakson · 1-2 g i.v. dnevno"
+],
+"n": "Vrućica ili pozitivan urin."
+}
+],
+"warn": [
+"Tanak kateter: začepi se za nekoliko minuta",
+"Ispirati uz začepljen odljev: ruptura mjehura",
+"Okriviti antikoagulans: tumori krvare uz njega, svejedno obradi",
+"Rutinska traneksamična kiselina: ugrušci mogu začepiti uretere"
+],
+"call": [
+"Ugrušci nisu isprani, šok ili ponovna retencija → odmah urolog",
+"Trauma ili nedavna parcijalna nefrektomija → CT angiografija"
+],
+"out": [
+"Izlaz ≥ ulaz",
+"Urin svijetloružičast",
+"Hb za 6 h",
+"Dogovoreni cistoskopija i CT urografija"
+],
+"kw": [
+"krv u urinu",
+"ugrušci",
+"rak mjehura",
+"retencija",
+"antikoagulansi"
+],
+"ref": "EAU 2024, AABB 2023"
+}
+]

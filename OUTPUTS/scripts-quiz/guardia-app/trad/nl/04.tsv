@@ -1,0 +1,596 @@
+1578	Observeren: serieel ECG en troponine, beoordeling cardioloog, niet-invasieve diagnostiek.
+1579	Opnemen. Behandel als acuut coronair syndroom en bespreek vroege angiografie.
+1580	Niet bij STEMI, instabiliteit of een duidelijk alternatief zoals dissectie. Ernstige events na 6 weken: circa 1,7%, 17% en 50%. Risicofactoren: hypertensie, hoog cholesterol, diabetes, obesitas, roken, familieanamnese.
+1581	CHA2DS2-VASc
+1582	CVA-risico bij atriumfibrilleren
+1583	Hartfalen of LV-disfunctie
+1584	Hypertensie
+1585	< 65 jaar
+1586	65-74 jaar
+1587	≥ 75 jaar
+1588	Diabetes
+1589	Eerder CVA, TIA of systemische embolie
+1590	Vaatlijden (myocardinfarct, perifeer arterieel vaatlijden, aortaplaque)
+1591	Vrouwelijk geslacht
+1592	Geen antistolling als CVA-preventie.
+1593	Laag tot intermediair
+1594	Vrouwelijk geslacht als enige punt: geen antistolling. Man met 1 punt: overwegen.
+1595	Man ≥ 2 of vrouw ≥ 3: antistolling, bij voorkeur DOAC. Vrouw met 2: overwegen.
+1596	Matige of ernstige mitralisstenose of mechanische klep: warfarine, ongeacht de score. ESC 2024 gebruikt de versie zonder geslacht (CHA2DS2-VA): overwegen vanaf 1, aanbevolen vanaf 2. Cardioversie vraagt een eigen antistollingsplan.
+1597	HAS-BLED
+1598	Bloedingsrisico bij antistolling
+1599	Ongecontroleerde hypertensie (systolisch > 160 mmHg)
+1600	Afwijkende nierfunctie (dialyse, transplantatie of creatinine > 2,26 mg/dL [200 micromol/L])
+1601	Afwijkende leverfunctie (cirrose, bilirubine > 2 maal of transaminasen > 3 maal normaal)
+1602	Eerder CVA
+1603	Eerdere ernstige bloeding of predispositie
+1604	Wisselende INR onder warfarine
+1605	Leeftijd > 65 jaar
+1606	Plaatjesremmers of NSAID's
+1607	Alcohol ≥ 8 glazen per week
+1608	Laag tot matig risico
+1609	Antistolling indien geïndiceerd. Gebruikelijke controle.
+1610	Corrigeer beïnvloedbare factoren: bloeddruk, NSAID's, alcohol, INR. Vroege controle.
+1611	Een hoge score is geen reden om antistolling te onthouden.
+1612	NIHSS
+1613	Ernst van het CVA
+1614	1a. Bewustzijnsniveau
+1615	Alert
+1616	Slaperig, wekbaar bij lichte prikkel
+1617	Herhaalde of pijnlijke prikkels nodig
+1618	Coma of alleen reflexmatige reacties
+1619	1b. Vragen: maand en leeftijd
+1620	Beide goed
+1621	Eén goed
+1622	Geen goed
+1623	1c. Opdrachten: ogen sluiten, vuist maken
+1624	Beide uitgevoerd
+1625	Eén uitgevoerd
+1626	Geen uitgevoerd
+1627	2. Horizontale oogbewegingen
+1628	Partiële blikparese
+1629	Dwangstand
+1630	3. Gezichtsvelden
+1631	Partiële hemianopsie
+1632	Complete hemianopsie
+1633	Bilateraal of blind
+1634	4. Aangezichtsparese
+1635	Gering
+1636	Partieel (onderste gelaatshelft)
+1637	Compleet
+1638	5a. Linkerarm, 10 seconden
+1639	Zakt niet uit
+1640	Zakt uit, raakt het bed niet
+1641	Enige kracht tegen zwaartekracht
+1642	Geen kracht tegen zwaartekracht
+1643	Geen beweging
+1644	5b. Rechterarm, 10 seconden
+1645	6a. Linkerbeen, 5 seconden
+1646	6b. Rechterbeen, 5 seconden
+1647	7. Ataxie van de ledematen
+1648	Afwezig
+1649	Eén ledemaat
+1650	Twee ledematen
+1651	8. Sensibiliteit
+1652	Licht tot matig verminderd
+1653	Ernstig verminderd of afwezig
+1654	9. Taal
+1655	Lichte tot matige afasie
+1656	Ernstige afasie
+1657	Mutisme of globale afasie
+1658	10. Dysartrie
+1659	Licht tot matig
+1660	Ernstig of onverstaanbaar
+1661	11. Extinctie en neglect
+1662	Eén modaliteit
+1663	Ernstig of meer dan één modaliteit
+1664	Geen gescoorde uitval
+1665	Sluit een CVA niet uit: controleer looppatroon, balans en voorbijgaande symptomen.
+1666	Klein herseninfarct
+1667	Invaliderende uitval: behandel als acuut herseninfarct en beoordeel trombolyse. Niet invaliderend: dubbele plaatjesremming zodra een bloeding is uitgesloten.
+1668	Matig herseninfarct
+1669	Trombolyse binnen het tijdvenster en zonder contra-indicatie. CT-angiografie: vanaf 6 punten trombectomie beoordelen.
+1670	Matig tot ernstig herseninfarct
+1671	Trombolyse indien geschikt en met spoed trombectomie beoordelen. Stroke-unit.
+1672	Ernstig herseninfarct
+1673	Zelfde beoordeling voor reperfusie. Let op luchtweg en hersenoedeem. IC of stroke-unit.
+1674	Scoor wat de patiënt doet, niet wat je denkt dat die kan. Onderschat infarcten in het achterste stroomgebied. Amputatie, artrodese of intubatie: noteer als niet te testen, 0 punten.
+1675	qSOFA
+1676	Verdenking infectie: risico op slechte uitkomst
+1677	Ademfrequentie ≥ 22/min
+1678	Veranderd bewustzijn (EMV < 15)
+1679	Systolische bloeddruk ≤ 100 mmHg
+1680	Geen hoog risico volgens qSOFA
+1681	Sluit sepsis niet uit. Bij verdenking: lactaat, NEWS2 en SOFA.
+1682	Behandel als mogelijke sepsis: lactaat, kweken, vroeg antibiotica, zoek orgaandisfunctie, nauwe bewaking.
+1683	De Surviving Sepsis Campaign raadt qSOFA af als enig screeningsinstrument vanwege de lage sensitiviteit.
+1684	SOFA
+1685	Orgaandisfunctie bij verdenking sepsis
+1686	Respiratie: PaO2/FiO2 in mmHg
+1687	200-299, of < 200 zonder beademingsondersteuning
+1688	100-199 met beademingsondersteuning
+1689	< 100 met beademingsondersteuning
+1690	Trombocyten × 1000/mm³
+1691	Bilirubine in mg/dL [micromol/L]
+1692	Cardiovasculair (doses in mcg/kg/min gedurende ≥ 1 uur)
+1693	MAP ≥ 70 mmHg
+1694	MAP < 70 mmHg
+1695	Dopamine ≤ 5 of dobutamine in elke dosis
+1696	Dopamine > 5, of adrenaline of noradrenaline ≤ 0,1
+1697	Dopamine > 15, of adrenaline of noradrenaline > 0,1
+1698	Creatinine in mg/dL [micromol/L] of urineproductie
+1699	3,5-4,9 [300-440] of urine < 500 ml/dag
+1700	≥ 5,0 [> 440] of urine < 200 ml/dag
+1701	Geen relevante disfunctie
+1702	Sepsis per definitie onwaarschijnlijk, maar herbeoordeel bij verdenking op infectie.
+1703	Orgaandisfunctie
+1704	Bij een acute stijging van ≥ 2 punten door infectie: sepsis. Antibiotica, lactaat, vocht, bronbestrijding.
+1705	Matige tot ernstige disfunctie
+1706	Sepsis met meerdere aangedane organen: IC-beoordeling.
+1707	Ernstig multiorgaanfalen
+1708	Nu naar de IC. Zeer hoge mortaliteit.
+1709	Het gaat om de verandering ten opzichte van de uitgangswaarde (neem 0 aan zonder bekende voorgeschiedenis). Een stijging ≥ 2 punten geeft circa 10% ziekenhuismortaliteit. Een herziene SOFA-2 met andere afkapwaarden verscheen in 2025: dit is de oorspronkelijke, gebruikt in de Sepsis-3-definitie.
+1710	NEWS2
+1711	Vroege herkenning van achteruitgang
+1712	Ademfrequentie per min
+1713	SpO2: schaal 1 voor de meeste patiënten, schaal 2 alleen bij bevestigd hypercapnisch falen (streefwaarde 88-92%)
+1714	Schaal 1: ≥ 96%
+1715	Schaal 1: 94-95%
+1716	Schaal 1: 92-93%
+1717	Schaal 1: ≤ 91%
+1718	Schaal 2: 88-92%, of ≥ 93% bij kamerlucht
+1719	Schaal 2: 86-87%, of 93-94% met zuurstof
+1720	Schaal 2: 84-85%, of 95-96% met zuurstof
+1721	Schaal 2: ≤ 83%, of ≥ 97% met zuurstof
+1722	Lucht of zuurstof
+1723	Kamerlucht
+1724	Extra zuurstof
+1725	Systolische bloeddruk in mmHg
+1726	Pols per min
+1727	Bewustzijn
+1728	Nieuwe verwardheid, of reageert alleen op stem of pijn, of reageert niet
+1729	Temperatuur
+1730	36,1-38,0 °C
+1731	35,1-36,0 °C
+1732	38,1-39,0 °C
+1733	≥ 39,1 °C
+1734	≤ 35,0 °C
+1735	Laag
+1736	Controles op de afdeling: elke 12 uur bij 0 punten, elke 4-6 uur bij 1-4. Scoort één parameter 3: met spoed beoordelen en elk uur controleren.
+1737	Middel
+1738	Met spoed beoordeling door arts. Controles minstens elk uur. Denk aan sepsis.
+1739	Hoog
+1740	Spoedbeoordeling door het spoedinterventieteam (SIT). Continue bewaking.
+1741	Niet voor patiënten jonger dan 16 jaar of in de zwangerschap.
+1742	Glasgow-Blatchford-score
+1743	Hoge GI-bloeding: wie kan naar huis
+1744	BUN in mg/dL [ureum in mmol/L]
+1745	Hemoglobine in g/dL
+1746	Man ≥ 13 of vrouw ≥ 12
+1747	Man 12,0-12,9
+1748	Man 10,0-11,9
+1749	Man < 10
+1750	Vrouw 10,0-11,9
+1751	Vrouw < 10
+1752	Pols ≥ 100/min
+1753	Melaena
+1754	Syncope
+1755	Leverziekte
+1756	Hartfalen
+1757	Zeer laag risico
+1758	Ontslag met vroege poliklinische endoscopie als er geen andere reden voor opname is.
+1759	Opname nodig
+1760	Protonpompremmer, resuscitatie en endoscopie binnen 24 uur.
+1761	Grote kans op endoscopische behandeling of transfusie. Bewaakt bed, resuscitatie, endoscopie binnen 24 uur zodra stabiel.
+1762	De enige gevalideerde grens voor ontslag is 0-1.
+1763	Canadian CT Head Rule
+1764	Licht hoofdtrauma: wie heeft een CT nodig
+1765	EMV < 15 op 2 uur na het letsel (hoog risico)
+1766	Verdenking open of impressiefractuur van de schedel (hoog risico)
+1767	Elk teken van schedelbasisfractuur (hoog risico)
+1768	Braken ≥ 2 maal (hoog risico)
+1769	Leeftijd ≥ 65 jaar (hoog risico)
+1770	Amnesie van ≥ 30 min voor het trauma (matig risico)
+1771	Gevaarlijk mechanisme: aangereden voetganger, uit voertuig geslingerd, val > 1 m of 5 treden (matig risico)
+1772	Geen CT nodig
+1773	Ontslag met schriftelijke alarmsignalen en begeleiding als het overige onderzoek normaal is.
+1774	CT geïndiceerd
+1775	CT hersenen aanvragen. Hoogrisicocriteria voorspellen neurochirurgisch ingrijpen.
+1776	Alleen bij EMV 13-15 met geobserveerd bewustzijnsverlies, amnesie of desoriëntatie. Niet toepassen bij antistolling, stollingsstoornis, insult, focale uitval, zwangerschap of leeftijd < 16: beslis direct over CT.
+1777	Canadian C-Spine Rule
+1778	Beeldvorming CWK bij alert, stabiel trauma
+1779	Gevaarlijk mechanisme: val ≥ 1 m of 5 treden, axiale belasting, botsing op hoge snelheid, over de kop slaan, uit voertuig geslingerd, gemotoriseerd recreatievoertuig, fietsongeval
+1780	Paresthesieën in de ledematen
+1781	GEEN laagrisicofactor aanwezig. Laagrisicofactoren: eenvoudige kop-staartbotsing, zit rechtop op de SEH, heeft op enig moment gelopen, nekpijn later ontstaan, geen drukpijn in de middenlijn
+1782	Kan de nek niet actief 45° naar links en rechts draaien
+1783	Geen beeldvorming nodig
+1784	Verwijder de halskraag.
+1785	Beeldvorming van de CWK
+1786	Immobilisatie handhaven en CT aanvragen.
+1787	Alleen bij EMV 15 en stabiel. Test de rotatie niet bij een hoogrisicofactor of zonder laagrisicofactor: eerst beeldvorming. Niet bij bekende wervelziekte, eerdere cervicale chirurgie, acute verlamming, zwangerschap of leeftijd < 16.
+1788	NEXUS-criteria
+1789	Beeldvorming CWK bij stomp trauma
+1790	Drukpijn in de cervicale middenlijn
+1791	Focale neurologische uitval
+1792	Verminderde alertheid
+1793	Intoxicatie
+1794	Pijnlijk afleidend letsel
+1795	CWK klinisch vrijgegeven.
+1796	Minder betrouwbaar boven 65 jaar: lage drempel voor CT.
+1797	Ottawa-regels voor enkel en voet
+1798	Enkel- of voetdistorsie: wie heeft een röntgenfoto nodig
+1799	Botdrukpijn achterrand of punt van de laterale malleolus (distale 6 cm)
+1800	Botdrukpijn achterrand of punt van de mediale malleolus (distale 6 cm)
+1801	Botdrukpijn basis van het vijfde metatarsale
+1802	Botdrukpijn os naviculare
+1803	Kan geen 4 stappen zetten, direct na het letsel én op de SEH
+1804	Geen röntgenfoto nodig
+1805	Behandel als distorsie: compressie, vroeg belasten, analgesie. Controle als lopen na 5-7 dagen niet lukt.
+1806	Röntgenfoto geïndiceerd
+1807	Drukpijn malleolus → enkelfoto. Drukpijn middenvoet → voetfoto. Kan niet belasten → foto van het pijnlijke gebied.
+1808	Vereist pijn in malleolair gebied of middenvoet. Onbetrouwbaar bij intoxicatie, neuropathie, ander afleidend letsel of forse zwelling.
+1809	Ottawa-knieregel
+1810	Knieletsel: wie heeft een röntgenfoto nodig
+1811	Leeftijd ≥ 55 jaar
+1812	Geïsoleerde drukpijn van de patella
+1813	Drukpijn over het fibulakopje
+1814	Kan niet tot 90° buigen
+1815	Wekedelenletsel: analgesie en controle over 5-7 dagen. Onderzoek ligamenten en strekapparaat.
+1816	Kniefoto aanvragen.
+1817	Voor acuut letsel < 7 dagen oud. Een normale foto sluit knieluxatie met vaatletsel niet uit: controleer de pulsaties.
+1818	Alvarado-score
+1819	Verdenking appendicitis
+1820	Pijn verplaatst naar rechtsonder
+1821	Anorexie (of ketonen in urine)
+1822	Misselijkheid of braken
+1823	Drukpijn rechtsonder
+1824	Loslaatpijn
+1825	Temperatuur ≥ 37,3 °C
+1826	Leukocyten > 10.000/mm³
+1827	Neutrofielen > 75% (linksverschuiving)
+1828	Lage waarschijnlijkheid
+1829	Zoek een andere diagnose. Ontslag alleen met herbeoordeling na 12-24 uur.
+1830	Intermediair
+1831	Echo of CT en observatie.
+1832	Hoge waarschijnlijkheid
+1833	Consult chirurgie, nuchter, analgesie, antibiotica. Beeldvorming bij de meeste volwassenen.
+1834	Overschat bij vrouwen: altijd zwangerschapstest en denk aan gynaecologische oorzaken. Minder betrouwbaar bij ouderen: lage drempel voor CT.
+1835	BISAP
+1836	Acute pancreatitis: vroege ernst
+1837	BUN > 25 mg/dL (ureum > 8,9 mmol/L)
+1838	Gestoord bewustzijn (EMV < 15)
+1839	SIRS: 2 of meer criteria
+1840	Leeftijd > 60 jaar
+1841	Pleuravocht op beeldvorming
+1842	Lager risico
+1843	Afdeling: matig vocht, analgesie, vroeg orale voeding. Herhalen na 24-48 uur.
+1844	Hoger risico op orgaanfalen en overlijden: bewaakt bed en IC-beoordeling.
+1845	Gebruikt gegevens van de eerste 24 uur. SIRS: temperatuur < 36 of > 38 °C, pols > 90, ademfrequentie > 20 of PaCO2 < 32 mmHg, leukocyten < 4.000 of > 12.000 of > 10% staven.
+1846	CIWA-Ar
+1847	Ernst van alcoholonthouding
+1848	Lichte misselijkheid, geen braken
+1849	Tussen lichte en intermitterende misselijkheid: 2
+1850	Tussen lichte en intermitterende misselijkheid: 3
+1851	Intermitterende misselijkheid met kokhalzen
+1852	Tussen intermitterend en constant: 5
+1853	Tussen intermitterend en constant: 6
+1854	Constante misselijkheid, vaak braken
+1855	Tremor, armen gestrekt
+1856	Niet zichtbaar, voelbaar vingertop tegen vingertop
+1857	Tussen voelbaar en matig: 2
+1858	Tussen voelbaar en matig: 3
+1859	Matig bij gestrekte armen
+1860	Tussen matig en ernstig: 5
+1861	Tussen matig en ernstig: 6
+1862	Ernstig, ook zonder gestrekte armen
+1863	Zweten
+1864	Niet zichtbaar
+1865	Nauwelijks merkbaar, klamme handpalmen
+1866	Tussen klamme handen en druppels: 2
+1867	Tussen klamme handen en druppels: 3
+1868	Zweetdruppels op het voorhoofd
+1869	Tussen druppels en doorweekt: 5
+1870	Tussen druppels en doorweekt: 6
+1871	Doorweekt van het zweet
+1872	Angst
+1873	Geen, ontspannen
+1874	Licht angstig
+1875	Tussen licht en matig: 2
+1876	Tussen licht en matig: 3
+1877	Matig angstig of op de hoede
+1878	Tussen matig en paniek: 5
+1879	Tussen matig en paniek: 6
+1880	Acute paniek
+1881	Agitatie
+1882	Normale activiteit
+1883	Iets meer dan normaal
+1884	Tussen iets en matig: 2
+1885	Tussen iets en matig: 3
+1886	Matig onrustig en friemelend
+1887	IJsbeert voortdurend of slaat om zich heen
+1888	Tactiele stoornissen (jeuk, tintelingen, branderig gevoel)
+1889	Zeer licht
+1890	Licht
+1891	Matig ernstige hallucinaties
+1892	Ernstige hallucinaties
+1893	Zeer ernstige hallucinaties
+1894	Continue hallucinaties
+1895	Auditieve stoornissen
+1896	Visuele stoornissen
+1897	Hoofdpijn of vol gevoel in het hoofd
+1898	Matig ernstig
+1899	Zeer ernstig
+1900	Extreem ernstig
+1901	Oriëntatie
+1902	Georiënteerd, kan reeksen optellen
+1903	Kan geen reeksen optellen of twijfelt over de datum
+1904	Datum tot 2 dagen fout
+1905	Datum meer dan 2 dagen fout
+1906	Gedesoriënteerd in plaats of persoon
+1907	Thiamine, hydratie, elke 4-6 uur herbeoordelen. Veel protocollen geven al vanaf 8 punten een benzodiazepine.
+1908	Benzodiazepine op geleide van symptomen: diazepam 10 mg oraal, of lorazepam 2 mg bij leverziekte of hogere leeftijd. Herbeoordelen na 1 uur.
+1909	Benzodiazepine in oplaadschema, bewaakt bed. Beoordeel IC-indicatie bij delier, insulten of geen reactie.
+1910	Vereist een patiënt die kan communiceren. Stelt de diagnose onthouding niet: sluit eerst infectie, hoofdtrauma en hypoglykemie uit. Eerdere insulten of delirium tremens: ook bij lage score behandelen.
+1911	ABCD2
+1912	Vroeg CVA-risico na TIA
+1913	Leeftijd ≥ 60 jaar
+1914	Bloeddruk ≥ 140/90 mmHg bij presentatie
+1915	Klinische kenmerken
+1916	Anders
+1917	Spraakstoornis zonder krachtsverlies
+1918	Eenzijdig krachtsverlies
+1919	Duur
+1920	< 10 min
+1921	10-59 min
+1922	≥ 60 min
+1923	Lagere score
+1924	Toch beeldvorming van hersenen en vaten en beoordeling door specialist binnen 24 uur bij recente TIA. Acetylsalicylzuur.
+1925	Matig risico
+1926	Vandaag beeldvorming en vaatonderzoek. Dubbele plaatjesremming gedurende 21 dagen indien gestart binnen 24 uur en zonder bloedingsrisico.
+1927	Opnemen of observeren. Zelfde beeldvorming en dubbele plaatjesremming.
+1928	CVA binnen 2 dagen: 1,0%, 4,1% en 8,1%. Gebruik hem niet als enige basis voor ontslag: carotisstenose en atriumfibrilleren tellen niet mee. Bij atriumfibrilleren in plaats daarvan antistolling.
+1929	Hunt en Hess-schaal
+1930	Klinische ernst van subarachnoïdale bloeding
+1931	Slechtste klinische toestand
+1932	Asymptomatisch, of lichte hoofdpijn en geringe nekstijfheid
+1933	Matige tot ernstige hoofdpijn, nekstijfheid, geen uitval behalve hersenzenuwparese
+1934	Suf, verward of lichte focale uitval
+1935	Stupor, matige tot ernstige hemiparese
+1936	Diep coma, decerebratiehouding
+1937	Goede graad
+1938	Bloeddruk en pijn onder controle, nimodipine, spoedconsult neurochirurgie en vroege behandeling van het aneurysma.
+1939	Intermediaire graad
+1940	IC. CT herhalen bij verslechtering: zoek hydrocefalus en recidiefbloeding.
+1941	Slechte graad
+1942	Zeker de luchtweg, IC, spoed-ventrikeldrain bij hydrocefalus. Onthoud behandeling niet op basis van de graad alleen.
+1943	Graad bepalen na initiële stabilisatie.
+1944	Canadian Syncope Risk Score
+1945	30-dagenrisico na syncope
+1946	Predispositie voor vasovagale syncope (warme omgeving, lang staan, angst, pijn of emotie)
+1947	Hartziekte in de voorgeschiedenis
+1948	Systolische bloeddruk op enig moment < 90 of > 180 mmHg
+1949	Troponine boven het 99e percentiel
+1950	Afwijkende QRS-as (< -30° of > 100°)
+1951	QRS > 130 ms
+1952	Gecorrigeerd QT > 480 ms
+1953	Diagnose aan het einde van het SEH-bezoek
+1954	Niet vasovagaal en niet cardiaal
+1955	Vasovagale syncope
+1956	Cardiale syncope
+1957	Ontslag met advies.
+1958	Ontslag met routinecontrole.
+1959	Gemiddeld risico
+1960	Observeren of snel ambulante ritmebewaking regelen, samen beslissen.
+1961	Opnemen met ECG-bewaking en cardiologie.
+1962	Zeer hoog risico
+1963	Opnemen met continue bewaking. Spoedconsult cardiologie.
+1964	Alleen toepassen als op de SEH geen ernstige oorzaak is gevonden. Troponine alleen op klinische indicatie: niet bepaald, dan 0 punten. Hartziekte: coronair, kleplijden, cardiomyopathie, hartfalen of aritmie.
+1965	Vereenvoudigde PESI
+1966	Bevestigde LE: vroege mortaliteit en thuisbehandeling
+1967	Leeftijd > 80 jaar
+1968	Maligniteit
+1969	Chronisch hartfalen of chronische longziekte
+1970	Hartfrequentie ≥ 110/min
+1971	Systolische bloeddruk < 100 mmHg
+1972	SpO2 < 90%
+1973	30-dagenmortaliteit circa 1%. Thuisbehandeling zonder rechterventrikeldisfunctie, zonder bloedingsrisico en met goede steun.
+1974	Geen laag risico
+1975	30-dagenmortaliteit circa 11%. Opnemen. Troponine en beeldvorming van de rechterventrikel.
+1976	Shock of aanhoudende hypotensie is hoogrisico-LE, ongeacht de score: beoordeel reperfusie.
+1977	TIMI-score voor UA/NSTEMI
+1978	Risico bij acuut coronair syndroom zonder ST-elevatie
+1979	≥ 3 coronaire risicofactoren
+1980	Bekende coronaire stenose ≥ 50%
+1981	Acetylsalicylzuur in de laatste 7 dagen
+1982	≥ 2 angineuze episodes in de laatste 24 uur
+1983	ST-deviatie ≥ 0,5 mm
+1984	Verhoogde cardiale markers
+1985	Serieel ECG en troponine. Op zichzelf geen grond voor ontslag.
+1986	Opnemen, antitrombotische behandeling, meestal voorkeur voor vroege invasieve strategie.
+1987	Opnemen op de hartbewaking. Vroege angiografie, binnen 24 uur.
+1988	Events na 14 dagen: 0-1 punt 4,7%, 2 punten 8,3%, 3 punten 13,2%, 4 punten 19,9%, 5 punten 26,2%, 6-7 punten 40,9%. Instabiliteit of refractaire pijn: directe angiografie, ongeacht de score.
+1989	Killip-classificatie
+1990	Hartfalen bij myocardinfarct
+1991	Klinische bevindingen
+1992	I: geen tekenen van hartfalen
+1993	II: crepitaties in de onderste longhelft, derde harttoon of verhoogde CVD
+1994	III: acuut longoedeem
+1995	IV: cardiogene shock
+1996	Klasse I
+1997	Standaardbehandeling infarct en reperfusie.
+1998	Klasse II
+1999	Lisdiureticum bij overvulling. Vermijd vroege i.v. bètablokker.
+2000	Klasse III
+2001	Non-invasieve beademing, nitraten als de bloeddruk het toelaat, diureticum. Spoedangiografie.
+2002	Klasse IV
+2003	Spoedrevascularisatie, ongeacht de tijd sinds begin. Noradrenaline, echo, IC.
+2004	Oorspronkelijke mortaliteit in 1967 was 6%, 17%, 38% en 81%. Nu veel lager, maar de volgorde geldt nog.
+2005	Child-Pugh
+2006	Ernst van levercirrose
+2007	Albumine
+2008	> 3,5 g/dL
+2009	2,8-3,5 g/dL
+2010	< 2,8 g/dL
+2011	INR
+2012	Ascites
+2013	Licht of onder controle met medicatie
+2014	Matig tot ernstig of refractair
+2015	Encefalopathie
+2016	Graad 1-2
+2017	Graad 3-4
+2018	Klasse A
+2019	Gecompenseerd. Gebruikelijke controle.
+2020	Klasse B
+2021	Relevante functiestoornis. Pas middelen met levermetabolisme aan.
+2022	Klasse C
+2023	Gedecompenseerd. Vermijd NSAID's en sedativa. Overleg met hepatologie en transplantatiecentrum.
+2024	Bij varicesbloeding, klasse C (10-13) of klasse B > 7 met actieve bloeding bij endoscopie: overweeg vroege TIPS binnen 72 uur.
+2025	RASS
+2026	Sedatie en agitatie
+2027	Observeer, spreek dan aan, stimuleer daarna
+2028	0: alert en kalm
+2029	+4: strijdlustig, gevaar voor personeel
+2030	+3: zeer geagiteerd, trekt aan lijnen en tubes
+2031	+2: geagiteerd, vecht tegen de beademing
+2032	+1: onrustig, angstig
+2033	-1: slaperig, oogcontact > 10 s op aanspreken
+2034	-2: lichte sedatie, oogcontact < 10 s op aanspreken
+2035	-3: beweegt of opent ogen op aanspreken, geen oogcontact
+2036	-4: geen reactie op stem, beweegt op fysieke prikkel
+2037	-5: geen enkele reactie
+2038	Diepe sedatie
+2039	Sedatie verminderen tenzij diepe sedatie bedoeld is: spierverslapping, ernstig ARDS, status epilepticus, verhoogde intracraniële druk.
+2040	Gebruikelijk streefdoel
+2041	Lichte sedatie of kalm. Handhaven.
+2042	Onrustig
+2043	Zoek pijn, hypoxemie, volle blaas, delier. Eerst analgesie.
+2044	Geagiteerd
+2045	Bescherm luchtweg en personeel. Corrigeer hypoxemie, pijn en beademingsasynchronie, pas dan sedatie aan.
+2046	Delier is niet te beoordelen bij -4 of -5.
+2047	4AT
+2048	Delier in minder dan 2 minuten
+2049	Alertheid
+2050	Normaal, of slaperig < 10 s na wekken en daarna normaal
+2051	Duidelijk afwijkend
+2052	AMT4: leeftijd, geboortedatum, plaats, huidig jaar
+2053	Geen fouten
+2054	1 fout
+2055	2 of meer fouten of niet te testen
+2056	Aandacht: maanden van het jaar achterstevoren
+2057	7 maanden of meer goed
+2058	Begint maar < 7 maanden, of weigert
+2059	Niet te testen: onwel, suf, onoplettend
+2060	Acute verandering of wisselend beloop
+2061	Delier onwaarschijnlijk
+2062	Ernstige cognitieve stoornis ook onwaarschijnlijk. Herhalen bij onvolledige anamnese of verandering.
+2063	Mogelijke cognitieve stoornis
+2064	Delier minder waarschijnlijk maar niet uitgesloten. Vraag de familie naar de uitgangssituatie.
+2065	Mogelijk delier
+2066	Zoek nu de oorzaak: infectie, medicatie, urineretentie, pijn, hypoxemie, glucose, natrium, hoofdtrauma.
+2067	Acute verandering: aanwijzing voor duidelijke verandering in alertheid, cognitie of mentaal functioneren in de laatste 2 weken, nog aanwezig in de laatste 24 uur.
+2068	Shockindex
+2069	Verborgen hypovolemie bij trauma: pols gedeeld door systolische bloeddruk
+2070	Pols gedeeld door systolische bloeddruk
+2071	0,6 tot < 1,0
+2072	1,0 tot < 1,4
+2073	Geen shock
+2074	Blijf herbeoordelen: de trend telt meer dan één waarde.
+2075	Lichte shock of normaal
+2076	Waarden tot 0,7 zijn normaal in rust. Boven 0,9 actief naar een bloeding zoeken.
+2077	Matige shock
+2078	Zoek en stop de bloeding. Bloedproducten klaar, tranexaminezuur bij < 3 uur na trauma.
+2079	Ernstige shock
+2080	Activeer massaal transfusieprotocol en directe bloedingscontrole.
+2081	De punten geven alleen de categorie aan. Voorbeeld: pols 110 en systolisch 100 = 1,1. Vals laag bij bètablokkers, pacemaker, hogere leeftijd of sporters. Bij fluxus postpartum is ≥ 0,9 al alarmerend.
+2082	LRINEC
+2083	Necrotiserende fasciitis: laboratoriumrisico
+2084	CRP ≥ 150 mg/L
+2085	Leukocyten per mm³
+2086	Natrium < 135 mEq/L
+2087	Creatinine > 1,6 mg/dL [141 micromol/L]
+2088	Glucose > 180 mg/dL [10 mmol/L]
+2089	Lage score
+2090	Sluit het NIET uit. Bij disproportionele pijn toch de chirurg bellen.
+2091	Sterke verdenking: nu consult chirurgie, breedspectrumantibiotica.
+2092	Zeer waarschijnlijk: chirurgische spoedexploratie, antibiotica inclusief clindamycine of linezolid.
+2093	Lage sensitiviteit. De diagnose is klinisch en chirurgisch: stel exploratie nooit uit voor een score of beeldvorming.
+2094	LEMON
+2095	Moeilijke intubatie voorspellen
+2096	Kijk: aangezichtstrauma
+2097	Kijk: grote snijtanden
+2098	Kijk: baard of snor
+2099	Kijk: grote tong
+2100	Meet: mondopening < 3 vingers
+2101	Meet: kin tot hyoïd < 3 vingers
+2102	Meet: hyoïd tot incisura thyroidea < 2 vingers
+2103	Mallampati III of IV
+2104	Obstructie: epiglottitis, abces, tumor, hematoom, stridor
+2105	Verminderde nekmobiliteit of halskraag
+2106	Geen voorspellers
+2107	Moeilijke intubatie blijft mogelijk: altijd een plan B en een supraglottisch hulpmiddel klaar.
+2108	Mogelijk moeilijke luchtweg
+2109	Meest ervaren intubator, videolaryngoscoop en bougie als eerste keus, optimale preoxygenatie, coniotomieset open. Overweeg wakkere techniek.
+2110	Meer punten betekent moeilijker, maar er is geen gevalideerde afkapwaarde. Alleen obstructie is al genoeg om hulp te bellen.
+2111	Centor-score, aangepast door McIsaac
+2112	Keelpijn: wie testen op streptokokken
+2113	Temperatuur > 38 °C
+2114	Geen hoest
+2115	Pijnlijke voorste halsklieren
+2116	Gezwollen tonsillen of exsudaat
+2117	15-44 jaar
+2118	≥ 45 jaar
+2119	Geen test, geen antibioticum. Symptomatische behandeling.
+2120	Sneltest of kweek. Antibioticum alleen bij positieve uitslag.
+2121	Testen en behandelen indien positief. Geen test beschikbaar: overweeg antibioticum.
+2122	Sluit eerst gevaarlijke keelpijn uit: kwijlen, trismus, stridor, gesmoorde stem, halszwelling. Bij behandelen: penicilline V 500 mg oraal elke 12 uur gedurende 10 dagen.
+2123	FOUR-score
+2124	Coma, bruikbaar bij de geïntubeerde patiënt
+2125	Oogreactie
+2126	Open of geopend, volgt of knippert op verzoek
+2127	Open maar volgt niet
+2128	Gesloten, opent op luide stem
+2129	Gesloten, opent op pijn
+2130	Blijft gesloten bij pijn
+2131	Motorische reactie
+2132	Duim omhoog, vuist of V-teken
+2133	Lokaliseert pijn
+2134	Flexie op pijn
+2135	Extensie op pijn
+2136	Geen reactie of gegeneraliseerde myoclonische status
+2137	Hersenstamreflexen
+2138	Pupil- en corneareflex aanwezig
+2139	Eén pupil wijd en lichtstijf
+2140	Pupil- of corneareflex afwezig
+2141	Pupil- en corneareflex afwezig
+2142	Pupil-, cornea- en hoestreflex afwezig
+2143	Ademhaling
+2144	Niet geïntubeerd, regelmatig
+2145	Niet geïntubeerd, Cheyne-Stokes
+2146	Niet geïntubeerd, onregelmatig
+2147	Ademt boven de beademingsfrequentie
+2148	Ademt op de beademingsfrequentie of apneu
+2149	Geen reacties
+2150	Sluit sedatie, hypothermie, intoxicatie en spierverslapping uit. Overweeg dan formele hersendooddiagnostiek.
+2151	Ernstig gestoord
+2152	Zeker de luchtweg, spoed-CT, behandel verhoogde intracraniële druk bij tekenen van inklemming.
+2153	Gestoord
+2154	Zoek de oorzaak. Elk uur herhalen: een daling is een alarmsignaal.
+2155	Geen stoornis op deze schaal.
+2156	De categorieën zijn beschrijvend: er is geen universele afkapwaarde. Hoe lager het totaal, hoe hoger de mortaliteit.
+2157	Revised Trauma Score (triage)
+2158	Traumatriage bij eerste contact
+2159	Geen tekenen van leven
+2160	Behandel als traumatische circulatiestilstand: eerst reversibele oorzaken, tenzij zinloos.
+2161	Kritiek
+2162	Directe resuscitatie en traumateam. Overplaatsen naar een traumacentrum.
+2163	Spoed
+2164	Beoordeling in traumacentrum of door traumateam.
+2165	Normale fysiologie
+2166	Sluit ernstig letsel niet uit: weeg mechanisme, anatomie en leeftijd mee.
+2167	Ongewogen triageversie (0-12), niet de gewogen versie voor overlevingsvoorspelling.
+2168	Tokyo-ernst: acute cholecystitis
+2169	Ernstgraad zodra cholecystitis is vastgesteld
+2170	Hypotensie met noodzaak tot dopamine ≥ 5 mcg/kg/min of noradrenaline in elke dosis (graad III)
+2171	Verlaagd bewustzijn (graad III)
+2172	PaO2/FiO2 < 300 (graad III)
+2173	Oligurie of creatinine > 2,0 mg/dL [177 micromol/L] (graad III)

@@ -1,0 +1,1202 @@
+[
+{
+"id": "d076",
+"n": "Cetirizin",
+"alt": "",
+"c": "resp",
+"amp": "10 mg tablet",
+"use": "Urticaria, allergisk rhinitis, hudsymptomer efter anafylaksi",
+"dose": [
+"10 mg p.o. én gang dagligt; 5 mg ved nyreinsufficiens"
+],
+"dil": "P.o.",
+"rate": "",
+"max": "10 mg/døgn (specialister bruger højere doser ved urticaria)",
+"warn": "Behandler ikke luftvej, vejrtrækning eller shock: det gør adrenalin. Kan give døsighed."
+},
+{
+"id": "d077",
+"n": "Ceftriaxon",
+"alt": "",
+"c": "infect",
+"amp": "1 g hætteglas med pulver",
+"use": "Pneumoni, pyelonefritis, meningitis, sepsis, abdominal infektion",
+"dose": [
+"Vanlig: 1-2 g i.v. hver 24. time",
+"Meningitis: 2 g i.v. hver 12. time",
+"Gonoré: 500 mg-1 g i.m. som enkeltdosis"
+],
+"dil": "1-2 g i 100 ml NaCl 0,9 %",
+"rate": "Over 30 min",
+"max": "4 g/døgn",
+"warn": "Må ikke blandes med calciumholdige væsker som Ringer-laktat. Dækker ikke Pseudomonas, enterokokker eller Listeria."
+},
+{
+"id": "d078",
+"n": "Cefazolin",
+"alt": "",
+"c": "infect",
+"amp": "1 g hætteglas med pulver",
+"use": "Cellulitis, åben fraktur, kirurgisk profylakse",
+"dose": [
+"Cellulitis: 1-2 g i.v. hver 8. time",
+"Åben fraktur eller profylakse: 2 g i.v.; 3 g hvis ≥ 120 kg"
+],
+"dil": "1-2 g i 50-100 ml NaCl 0,9 %",
+"rate": "Bolus over 3-5 min eller infusion over 30 min",
+"max": "6 g/døgn; 12 g/døgn ved svær infektion",
+"warn": "Dækker ikke MRSA. Justér ved nyresvigt. Går ikke over i CSV."
+},
+{
+"id": "d079",
+"n": "Cefepim",
+"alt": "",
+"c": "infect",
+"amp": "1 g og 2 g hætteglas med pulver",
+"use": "Febril neutropeni, risiko for Pseudomonas, nosokomiel infektion",
+"dose": [
+"2 g i.v. hver 8. time",
+"Mindre svær infektion: 1-2 g i.v. hver 12. time"
+],
+"dil": "2 g i 100 ml NaCl 0,9 %",
+"rate": "Over 30 min",
+"max": "6 g/døgn",
+"warn": "Encefalopati og nonkonvulsiv status, hvis dosis ikke justeres ved nyresvigt. Dækker ikke anaerobe eller ESBL."
+},
+{
+"id": "d080",
+"n": "Piperacillin-tazobactam",
+"alt": "",
+"c": "infect",
+"amp": "4,5 g (4 g + 0,5 g) hætteglas med pulver",
+"use": "Svær abdominal infektion, febril neutropeni, nosokomiel sepsis",
+"dose": [
+"4,5 g i.v. hver 6.-8. time; første dosis uden forsinkelse"
+],
+"dil": "4,5 g i 100 ml NaCl 0,9 %",
+"rate": "Over 30 min; følgende doser kan løbe over 4 timer",
+"max": "18 g/døgn",
+"warn": "Kontraindiceret ved penicillinallergi. Dækker ikke sikkert MRSA eller ESBL. Justér ved nyresvigt."
+},
+{
+"id": "d081",
+"n": "Amoxicillin-clavulansyre",
+"alt": "",
+"c": "infect",
+"amp": "875/125 mg tablet; 1 g/200 mg hætteglas med pulver",
+"use": "Bid, sinuitis, pneumoni med komorbiditet, divertikulitis",
+"dose": [
+"P.o.: 875/125 mg hver 12. time",
+"I.v.: 1,2 g (1 g/200 mg) hver 8. time"
+],
+"dil": "I.v.: 1,2 g i 100 ml NaCl 0,9 %",
+"rate": "I.v. over 30 min",
+"max": "I.v. 1,2 g hver 6. time",
+"warn": "Kontraindiceret ved penicillinallergi eller tidligere lægemiddeludløst ikterus. Diarré. I.v.-formen markedsføres ikke i alle lande."
+},
+{
+"id": "d082",
+"n": "Amoxicillin",
+"alt": "",
+"c": "infect",
+"amp": "500 mg kapsel; 1 g tablet",
+"use": "Lavrisikopneumoni, streptokoktonsillitis, tandinfektion",
+"dose": [
+"Pneumoni: 1 g p.o. hver 8. time i 5 dage",
+"Streptokoktonsillitis: 500 mg p.o. hver 12. time i 10 dage"
+],
+"dil": "P.o.",
+"rate": "",
+"max": "3 g/døgn ved disse indikationer",
+"warn": "Kontraindiceret ved penicillinallergi. Udslæt ved mononukleose. Dækker ikke atypiske bakterier."
+},
+{
+"id": "d083",
+"n": "Ampicillin",
+"alt": "",
+"c": "infect",
+"amp": "1 g hætteglas med pulver",
+"use": "Listeria-meningitis (> 50 år, gravide, immunsupprimerede), enterokokker",
+"dose": [
+"Meningitis: 2 g i.v. hver 4. time, som tillæg til ceftriaxon",
+"Andre infektioner: 1-2 g i.v. hver 6. time"
+],
+"dil": "2 g i 100 ml NaCl 0,9 %",
+"rate": "Over 15-30 min",
+"max": "12 g/døgn",
+"warn": "Glemmes det hos ældre, er Listeria ikke dækket. Kontraindiceret ved penicillinallergi."
+},
+{
+"id": "d084",
+"n": "Meropenem",
+"alt": "",
+"c": "infect",
+"amp": "1 g hætteglas med pulver",
+"use": "Svær sepsis med ESBL-risiko, meningitis, nekrotiserende infektion",
+"dose": [
+"1 g i.v. hver 8. time",
+"Meningitis: 2 g i.v. hver 8. time"
+],
+"dil": "1-2 g i 100 ml NaCl 0,9 %",
+"rate": "Over 15-30 min; forlænget infusion over 3 timer efter første dosis",
+"max": "6 g/døgn",
+"warn": "Sænker valproat til virkningsløse niveauer → kramper. Justér ved nyresvigt. Dækker ikke MRSA."
+},
+{
+"id": "d085",
+"n": "Vancomycin",
+"alt": "",
+"c": "infect",
+"amp": "500 mg og 1 g hætteglas med pulver",
+"use": "MRSA, svær sepsis, meningitis",
+"dose": [
+"Mætningsdosis: 25-30 mg/kg i.v.",
+"Derefter 15-20 mg/kg i.v. hver 8.-12. time efter serumkoncentration"
+],
+"dil": "5 mg/ml eller mindre: 1 g i 250 ml, 2 g i 500 ml NaCl 0,9 %",
+"rate": "Højst 1 g/h",
+"max": "Mætningsdosis 3 g",
+"warn": "Hurtig infusion → flushing og hypotension: sæt hastigheden ned. Nefrotoksisk, værre med piperacillin-tazobactam. Mætningsdosis reduceres ikke ved nyresvigt."
+},
+{
+"id": "d086",
+"n": "Linezolid",
+"alt": "",
+"c": "infect",
+"amp": "600 mg/300 ml pose; 600 mg tablet",
+"use": "MRSA-pneumoni eller -hudinfektion, når vancomycin ikke kan bruges",
+"dose": [
+"600 mg i.v. eller p.o. hver 12. time"
+],
+"dil": "Brugsklar",
+"rate": "I.v. over 30-120 min",
+"max": "1200 mg/døgn",
+"warn": "Serotoninsyndrom med SSRI, tramadol eller MAO-hæmmere. Lave trombocytter efter 10-14 dage."
+},
+{
+"id": "d087",
+"n": "Clindamycin",
+"alt": "",
+"c": "infect",
+"amp": "600 mg/4 ml (150 mg/ml) ampul; 300 mg kapsel",
+"use": "Nekrotiserende fasciitis (toksinhæmning), penicillinallergi",
+"dose": [
+"Svær: 600-900 mg i.v. hver 8. time",
+"P.o.: 300-450 mg hver 6.-8. time"
+],
+"dil": "600-900 mg i 100 ml NaCl 0,9 %",
+"rate": "Over 30 min, højst 30 mg/min",
+"max": "2700 mg/døgn",
+"warn": "Aldrig som i.v. bolus: hjertestop. Clostridioides difficile. Ved nekrotiserende infektion er det et tillæg, ikke monoterapi."
+},
+{
+"id": "d088",
+"n": "Metronidazol",
+"alt": "",
+"c": "infect",
+"amp": "500 mg/100 ml pose; 500 mg tablet",
+"use": "Anaerobe, abdominal infektion, underlivsbetændelse (PID)",
+"dose": [
+"500 mg i.v. hver 8. time",
+"P.o.: 500 mg hver 8.-12. time"
+],
+"dil": "Brugsklar",
+"rate": "Over 30-60 min",
+"max": "4 g/døgn",
+"warn": "Ingen alkohol under behandlingen og 48-72 timer efter. Øger INR med warfarin. Kramper og neuropati ved langvarig brug."
+},
+{
+"id": "d089",
+"n": "Azithromycin",
+"alt": "",
+"c": "infect",
+"amp": "500 mg hætteglas med pulver; 500 mg tablet",
+"use": "Pneumoni (atypisk dækning), klamydia når doxycyclin ikke kan bruges",
+"dose": [
+"Pneumoni: 500 mg i.v. eller p.o. dagligt i 3-5 dage",
+"Klamydia: 1 g p.o. som enkeltdosis"
+],
+"dil": "500 mg i 250 ml NaCl 0,9 % (2 mg/ml)",
+"rate": "Over 60 min eller mere",
+"max": "500 mg/døgn i.v.",
+"warn": "Aldrig som bolus. QT-forlængelse: EKG ved andre QT-forlængende midler eller lavt K⁺."
+},
+{
+"id": "d090",
+"n": "Doxycyclin",
+"alt": "",
+"c": "infect",
+"amp": "100 mg tablet; 100 mg hætteglas",
+"use": "Pneumoni, underlivsbetændelse (PID), MRSA i huden, flåtbåren sygdom",
+"dose": [
+"100 mg p.o. hver 12. time",
+"I.v.: 100 mg hver 12. time"
+],
+"dil": "P.o. I.v.: 100 mg i 250 ml NaCl 0,9 %",
+"rate": "I.v. over 1-2 timer",
+"max": "200 mg/døgn",
+"warn": "Undgå i graviditeten. Tages med vand, siddende: øsofagusulcus. Lysfølsomhed."
+},
+{
+"id": "d091",
+"n": "Levofloxacin",
+"alt": "",
+"c": "infect",
+"amp": "500 mg/100 ml pose; 750 mg/150 ml pose; 500 mg tablet",
+"use": "Pneumoni ved betalaktamallergi, pyelonefritis",
+"dose": [
+"750 mg i.v. eller p.o. hver 24. time",
+"Eller 500 mg hver 12.-24. time, hvor 750 mg ikke haves"
+],
+"dil": "Brugsklar",
+"rate": "500 mg over 60 min; 750 mg over 90 min",
+"max": "1000 mg/døgn",
+"warn": "QT-forlængelse, seneruptur, aortaaneurisme, lavt blodsukker, kramper. Kan maskere tuberkulose. Justér ved nyresvigt."
+},
+{
+"id": "d092",
+"n": "Ciprofloxacin",
+"alt": "",
+"c": "infect",
+"amp": "200 mg/100 ml eller 400 mg/200 ml pose; 500 mg tablet",
+"use": "Pyelonefritis, abdominal infektion sammen med metronidazol, svær rejsediarré",
+"dose": [
+"I.v.: 400 mg hver 12. time; hver 8. time ved Pseudomonas",
+"P.o.: 500 mg hver 12. time"
+],
+"dil": "Brugsklar",
+"rate": "Over 60 min",
+"max": "1200 mg/døgn i.v.",
+"warn": "Dårlig pneumokokdækning: ikke til pneumoni. Kontraindiceret med tizanidin. Sener, aorta, QT."
+},
+{
+"id": "d093",
+"n": "Gentamicin",
+"alt": "",
+"c": "infect",
+"amp": "80 mg/2 ml (40 mg/ml) ampul",
+"use": "Pyelonefritis, gramnegativ sepsis, åben fraktur med kontaminering",
+"dose": [
+"5-7 mg/kg i.v. én gang dagligt"
+],
+"dil": "Dosis i 100 ml NaCl 0,9 %",
+"rate": "Over 30-60 min",
+"max": "7 mg/kg/døgn",
+"warn": "Nefrotoksisk og ototoksisk: undgå gentagne doser ved stigende kreatinin. Kontraindiceret ved myasthenia gravis. Brug justeret vægt ved fedme."
+},
+{
+"id": "d094",
+"n": "Trimethoprim-sulfamethoxazol",
+"alt": "Co-trimoxazol",
+"c": "infect",
+"amp": "160/800 mg tablet; 80/400 mg pr. 5 ml ampul",
+"use": "Cystitis, MRSA i huden, Pneumocystis-pneumoni",
+"dose": [
+"Cystitis: 160/800 mg p.o. hver 12. time i 3 dage",
+"Pneumocystis: 15-20 mg/kg/døgn trimethoprim i.v., fordelt hver 6.-8. time"
+],
+"dil": "P.o. I.v.: hver 5 ml ampul i 125 ml glukose 5 %",
+"rate": "I.v. over 60-90 min",
+"max": "20 mg/kg/døgn trimethoprim",
+"warn": "Hyperkaliæmi med ACE-hæmmere eller spironolacton. Øger INR. Kontraindiceret ved sulfaallergi. Undgå sidst i graviditeten."
+},
+{
+"id": "d095",
+"n": "Nitrofurantoin",
+"alt": "",
+"c": "infect",
+"amp": "100 mg depotkapsel",
+"use": "Ukompliceret cystitis",
+"dose": [
+"100 mg p.o. hver 12. time i 5 dage",
+"Hurtigt frigivende form: 50-100 mg hver 6. time"
+],
+"dil": "P.o.",
+"rate": "",
+"max": "400 mg/døgn",
+"warn": "Virkningsløst ved pyelonefritis og prostatitis. Undgå ved CrCl < 30-45 ml/min, G6PD-mangel eller ved termin."
+},
+{
+"id": "d096",
+"n": "Fosfomycin",
+"alt": "Fosfomycintrometamol",
+"c": "infect",
+"amp": "3 g brev",
+"use": "Ukompliceret cystitis, også hos gravide",
+"dose": [
+"3 g p.o. som enkeltdosis, om aftenen med tømt blære"
+],
+"dil": "Opløses i et glas vand. P.o.",
+"rate": "",
+"max": "3 g",
+"warn": "Ikke til pyelonefritis. Metoclopramid nedsætter absorptionen. Let diarré."
+},
+{
+"id": "d097",
+"n": "Aciclovir",
+"alt": "Acyclovir",
+"c": "infect",
+"amp": "250 mg hætteglas med pulver; 800 mg tablet",
+"use": "Herpesencefalitis, herpes zoster",
+"dose": [
+"Encefalitis: 10 mg/kg i.v. hver 8. time, 14-21 dage",
+"Zoster: 800 mg p.o. 5 gange dagligt i 7 dage"
+],
+"dil": "5 mg/ml eller mindre: dosis i 250 ml NaCl 0,9 %",
+"rate": "Over 60 min",
+"max": "",
+"warn": "Hurtig infusion eller dehydrering → nyresvigt pga. krystaller: hydrér. Justér ved nyresvigt: neurotoksicitet. Vent ikke på PCR."
+},
+{
+"id": "d098",
+"n": "Oseltamivir",
+"alt": "",
+"c": "infect",
+"amp": "75 mg kapsel",
+"use": "Influenza hos voksne i risikogruppe eller indlagte",
+"dose": [
+"Behandling: 75 mg p.o. hver 12. time i 5 dage",
+"CrCl 30-60 ml/min: 30 mg hver 12. time"
+],
+"dil": "P.o.",
+"rate": "",
+"max": "150 mg/døgn",
+"warn": "Bedst effekt de første 48 timer, men giv det også senere til indlagte eller svært syge. Opkastning: tag det med mad."
+},
+{
+"id": "d099",
+"n": "Artesunat",
+"alt": "",
+"c": "infect",
+"amp": "60 mg hætteglas med pulver (også 30, 110 og 120 mg)",
+"use": "Svær malaria",
+"dose": [
+"2,4 mg/kg i.v. eller i.m. til tiden 0, 12 og 24 timer, derefter hver 24. time",
+"Mindst 3 doser, derefter en fuld p.o. kombinationskur"
+],
+"dil": "60 mg hætteglas: 1 ml natriumbicarbonat 5 % + 5 ml NaCl 0,9 % (10 mg/ml). Andre hætteglas: følg indlægssedlen",
+"rate": "Langsom i.v. bolus over 1-2 min",
+"max": "",
+"warn": "Bruges inden for 1 time efter tilberedning. Ikke til infusion. Sen hæmolyse: hæmatologi ugentligt i 4 uger."
+},
+{
+"id": "d100",
+"n": "Hurtigtvirkende insulin",
+"alt": "Humaninsulin, opløseligt",
+"c": "endo",
+"amp": "100 IE/ml, 10 ml hætteglas",
+"use": "Diabetisk ketoacidose, hyperosmolær tilstand, hyperkaliæmi",
+"dose": [
+"Ketoacidose: 0,1 IE/kg/h i.v.",
+"Hyperosmolær tilstand uden ketose: 0,05 IE/kg/h i.v.",
+"Hyperkaliæmi: 10 IE i.v. med 25 g glukose"
+],
+"dil": "Infusion: 50 IE i NaCl 0,9 %, slutvolumen 50 ml (1 IE/ml)",
+"rate": "0,02-0,14 IE/kg/h",
+"max": "",
+"warn": "Start ikke ved K⁺ < 3,5 mEq/l. Brug insulinsprøjte: 10-foldsfejl slår ihjel. Skyl først slangen igennem med 20 ml. Blodsukker hver time."
+},
+{
+"id": "d101",
+"n": "Glukose 50 %",
+"alt": "Dextrose 50 %",
+"c": "endo",
+"amp": "50 % ampul (0,5 g/ml): 25 g = 50 ml",
+"use": "Svær hypoglykæmi, hyperkaliæmi sammen med insulin",
+"dose": [
+"Hypoglykæmi: 25 g i.v. (50 ml af 50 % eller 250 ml af 10 %)",
+"Gentag efter 10-15 min ved blodsukker < 70 mg/dl (3,9 mmol/l)"
+],
+"dil": "Foretræk 10 % eller 20 % i perifer vene; 50 % i en stor vene",
+"rate": "50 ml af 50 % over 3-5 min; 250 ml af 10 % over 10-15 min",
+"max": "",
+"warn": "Ekstravasation → nekrose. Efter sulfonylurinstof eller langtidsvirkende insulin kommer hypoglykæmien igen: infusion og indlæggelse."
+},
+{
+"id": "d102",
+"n": "Kaliumchlorid",
+"alt": "",
+"c": "endo",
+"amp": "Ampuller à 10 ml med 10-20 mEq: læs etiketten",
+"use": "Hypokaliæmi, ketoacidose",
+"dose": [
+"Let: 40 mEq p.o. hver 6.-8. time",
+"Svær eller EKG-forandringer: 10-20 mEq/h i.v.",
+"Ketoacidose med K⁺ 3,5-5: 10-20 mEq pr. liter væske"
+],
+"dil": "Perifert: 20-40 mEq i 1 liter NaCl 0,9 %, godt blandet",
+"rate": "10 mEq/h perifert; 20 mEq/h med EKG-monitorering",
+"max": "20 mEq/h (op til 40 mEq/h kun på intensiv, CVK)",
+"warn": "Aldrig ufortyndet, aldrig som bolus: hjertestop. Ved nyresvigt eller anuri kan det være dødeligt: lavere dosis, tidlig K⁺-kontrol. Korrigér også Mg²⁺. Fortynd ikke i glukose i starten."
+},
+{
+"id": "d103",
+"n": "Calciumgluconat",
+"alt": "",
+"c": "endo",
+"amp": "10 % 10 ml (1 g, 2,2 mmol Ca²⁺) ampul",
+"use": "Hyperkaliæmi med EKG-forandringer, hypocalcæmi, forgiftning med calciumantagonist",
+"dose": [
+"Hyperkaliæmi: 30 ml af 10 % i.v., gentag efter 5-10 min, hvis EKG-forandringerne fortsætter",
+"Hypocalcæmi: 10-20 ml af 10 % i.v., derefter infusion"
+],
+"dil": "Ufortyndet eller i 50-100 ml glukose 5 %. Infusion ved hypocalcæmi: 100 ml af 10 % + 900 ml glukose 5 %, slutvolumen 1 liter",
+"rate": "Over 5-10 min; infusion 50 ml/h",
+"max": "",
+"warn": "Sænker ikke K⁺: beskytter kun hjertet i 30-60 min. Aldrig med bicarbonat eller ceftriaxon. Ved digoxinbehandling gives det over 20-30 min."
+},
+{
+"id": "d104",
+"n": "Calciumchlorid",
+"alt": "",
+"c": "endo",
+"amp": "10 % 10 ml (1 g, 6,8 mmol Ca²⁺) ampul",
+"use": "Hyperkaliæmi ved hjertestop, massiv transfusion, forgiftning med calciumantagonist",
+"dose": [
+"Hyperkaliæmi eller hjertestop: 10 ml af 10 % i.v.",
+"Massiv transfusion: 10 ml af 10 % i.v. efter de første portioner, derefter efter ioniseret calcium"
+],
+"dil": "Ufortyndet i CVK; perifert i 100 ml NaCl 0,9 % kun hvis intet alternativ",
+"rate": "Over 5-10 min; bolus over 2-5 min ved hjertestop",
+"max": "",
+"warn": "Tre gange mere calcium end gluconat: byt ikke ml for ml. Ekstravasation → nekrose."
+},
+{
+"id": "d105",
+"n": "NaCl 0,9 %",
+"alt": "Isotonisk saltvand",
+"c": "endo",
+"amp": "500 ml og 1 liter pose (154 mEq/l natrium)",
+"use": "Hypovolæmi, ketoacidose, hypercalcæmi, fortynding af præparater",
+"dose": [
+"Hypovolæmi: 500 ml i.v., revurdér og gentag",
+"Sepsis med hypotension: 30 ml/kg de første 3 timer",
+"Ketoacidose: 500-1000 ml/h de første 2-4 timer"
+],
+"dil": "Brugsklar",
+"rate": "500 ml over 10-15 min ved shock",
+"max": "",
+"warn": "Store volumina → hyperkloræmisk acidose. Ved hjerte- eller nyresvigt: boli à 250 ml og revurdering."
+},
+{
+"id": "d106",
+"n": "Ringer-laktat",
+"alt": "Hartmanns opløsning",
+"c": "endo",
+"amp": "500 ml og 1 liter pose (K⁺ 4-5 mEq/l)",
+"use": "Sepsis, pankreatitis, forbrænding, hypovolæmi",
+"dose": [
+"Sepsis med hypotension: 30 ml/kg de første 3 timer",
+"Pankreatitis: 1,5 ml/kg/h, efter 10 ml/kg ved hypovolæmi",
+"Forbrænding: 2-4 ml/kg pr. % forbrændt på 24 timer, halvdelen de første 8 timer"
+],
+"dil": "Brugsklar",
+"rate": "Efter indikation",
+"max": "",
+"warn": "Undgå ved svært hovedtraume: hypoton. Ikke i samme slange som blod eller ceftriaxon. Kaliumindholdet kontraindicerer det ikke ved hyperkaliæmi."
+},
+{
+"id": "d107",
+"n": "Hypertont saltvand 3 %",
+"alt": "NaCl 3 %",
+"c": "endo",
+"amp": "3 % pose (513 mEq/l); eller tilbered af 20 % ampuller",
+"use": "Svær symptomatisk hyponatriæmi, inkarceration",
+"dose": [
+"Hyponatriæmi med kramper eller koma: 150 ml i.v., gentag op til 3 gange",
+"Forhøjet intrakranielt tryk: 250 ml i.v."
+],
+"dil": "Uden 3 % pose: 55 ml NaCl 20 % + 445 ml 0,9 %, slutvolumen 500 ml",
+"rate": "150 ml over 10-20 min; 250 ml over 10-20 min",
+"max": "Stigning i Na⁺: 10 mEq/l på 24 timer, 8 ved høj risiko",
+"warn": "Overkorrektion → osmotisk demyelinisering. Stop, når symptomerne bedres, eller Na⁺ er steget 5 mEq/l. Giv aldrig 20 % ufortyndet."
+},
+{
+"id": "d108",
+"n": "Kaliumfosfat",
+"alt": "",
+"c": "endo",
+"amp": "Styrken varierer: 1 mmol/ml eller 3 mmol/ml fosfat",
+"use": "Svær hypofosfatæmi",
+"dose": [
+"1-1,3 mg/dl (0,32-0,42 mmol/l): 0,08-0,24 mmol/kg i.v. over 6 timer",
+"< 1 mg/dl (0,32 mmol/l): 0,25-0,5 mmol/kg i.v. over 8-12 timer"
+],
+"dil": "NaCl 0,9 % eller glukose 5 %. Perifert: højst 6,8 mmol fosfat pr. 100 ml (30 mmol i 500 ml). CVK: op til 18 mmol pr. 100 ml",
+"rate": "Over 6-12 timer, højst 7 mmol/h fosfat",
+"max": "30 mmol ved moderat dosis, 80 mmol ved svær hypofosfatæmi",
+"warn": "Ordinér i mmol fosfat, og regn kalium med. Hypocalcæmi. Ved K⁺ > 4 mEq/l bruges natriumfosfat. Undgå ved GFR < 30 ml/min. Aldrig ufortyndet, aldrig som bolus."
+},
+{
+"id": "d109",
+"n": "Zoledronsyre",
+"alt": "",
+"c": "endo",
+"amp": "4 mg/5 ml hætteglas",
+"use": "Malign hypercalcæmi",
+"dose": [
+"4 mg i.v. som enkeltdosis, efter rehydrering"
+],
+"dil": "4 mg i 100 ml NaCl 0,9 %",
+"rate": "Over mindst 15 min",
+"max": "4 mg",
+"warn": "Virker først efter 2-4 dage: start væske og calcitonin nu. Undgå ved CrCl < 30 ml/min. Ikke med calciumholdige væsker."
+},
+{
+"id": "d110",
+"n": "Levothyroxin",
+"alt": "",
+"c": "endo",
+"amp": "200 mcg eller 500 mcg hætteglas med pulver; 100 mcg tablet",
+"use": "Myksødemkoma",
+"dose": [
+"Mætningsdosis: 200-400 mcg i.v.; lav ende til ældre eller ved hjertesygdom",
+"Derefter 1,6 mcg/kg/døgn, 75 % heraf ved i.v."
+],
+"dil": "Opløs med NaCl 0,9 % til 100 mcg/ml",
+"rate": "Langsom i.v. bolus over 2-3 min",
+"max": "Mætningsdosis 400 mcg",
+"warn": "Giv hydrocortison 100 mg i.v. først. Risiko for arytmi og infarkt. Haves i.v.-formen ikke: i ventrikelsonde, dosis efter endokrinolog."
+},
+{
+"id": "d111",
+"n": "Propylthiouracil",
+"alt": "PTU",
+"c": "endo",
+"amp": "50 mg tablet (100 mg i visse lande)",
+"use": "Tyreotoksisk krise",
+"dose": [
+"500-1000 mg p.o. eller i sonde, derefter 250 mg hver 4. time"
+],
+"dil": "P.o.",
+"rate": "",
+"max": "1500 mg/døgn efter mætningsdosis",
+"warn": "Giv jod mindst 1 time senere, aldrig før. Svær levertoksicitet, agranulocytose. Haves det ikke: thiamazol 60-80 mg/døgn."
+},
+{
+"id": "d112",
+"n": "Ondansetron",
+"alt": "",
+"c": "gi",
+"amp": "4 mg/2 ml (2 mg/ml) ampul; 8 mg/4 ml ampul",
+"use": "Kvalme og opkastning",
+"dose": [
+"4-8 mg i.v., i.m. eller p.o. hver 8. time"
+],
+"dil": "Ufortyndet eller i 50 ml NaCl 0,9 %",
+"rate": "Over 2-5 min; 15 min hos ældre",
+"max": "16 mg pr. i.v.-dosis; 8 mg hvis > 75 år",
+"warn": "QT-forlængelse: korrigér K⁺ og Mg²⁺. Obstipation, hovedpine. Serotoninsyndrom ved kombination."
+},
+{
+"id": "d113",
+"n": "Metoclopramid",
+"alt": "",
+"c": "gi",
+"amp": "10 mg/2 ml (5 mg/ml) ampul",
+"use": "Opkastning, migræne",
+"dose": [
+"10 mg i.v. eller i.m. hver 8. time; 5 mg ved CrCl < 60 ml/min eller skrøbelighed"
+],
+"dil": "Ufortyndet eller i 50 ml NaCl 0,9 %",
+"rate": "Langsomt i.v., over 3 min eller mere; 15 min forebygger akatisi",
+"max": "30 mg/døgn eller 0,5 mg/kg/døgn, op til 5 dage",
+"warn": "Dystoni og akatisi, hyppigst hos unge. Kontraindiceret ved ileus, Parkinsons sygdom og fæokromocytom."
+},
+{
+"id": "d114",
+"n": "Pantoprazol",
+"alt": "",
+"c": "gi",
+"amp": "40 mg hætteglas med pulver",
+"use": "Øvre GI-blødning, ulcus",
+"dose": [
+"Blødning: 80 mg i.v., derefter 40 mg i.v. hver 12. time",
+"Efter endoskopi med højrisikofund: 8 mg/h i 72 timer er ligeværdigt"
+],
+"dil": "Bolus: 80 mg i 100 ml NaCl 0,9 %. Infusion: 80 mg i NaCl 0,9 %, slutvolumen 100 ml (0,8 mg/ml)",
+"rate": "Bolus over 15 min; infusion 8 mg/h (10 ml/h)",
+"max": "",
+"warn": "Erstatter ikke genoplivning eller endoskopi. Haves det ikke: omeprazol eller esomeprazol i.v. i samme dosis."
+},
+{
+"id": "d115",
+"n": "Octreotid",
+"alt": "",
+"c": "gi",
+"amp": "0,1 mg/1 ml (100 mcg/ml) ampul",
+"use": "Varicelblødning, hypoglykæmi efter sulfonylurinstof",
+"dose": [
+"Varicer: 50 mcg i.v. bolus, derefter 50 mcg/h i 2-5 dage",
+"Sulfonylurinstof: 50 mcg s.c. hver 6.-8. time"
+],
+"dil": "Bolus: ufortyndet eller i 10 ml NaCl 0,9 %. Infusion: 500 mcg i NaCl 0,9 %, slutvolumen 250 ml (2 mcg/ml)",
+"rate": "25-50 mcg/h (0,025-0,05 mg/h)",
+"max": "50 mcg/h",
+"warn": "Start ved mistanke, før endoskopi. Bradykardi og blodsukkerændringer. Ceftriaxon 1 g/døgn hører med ved varicer."
+},
+{
+"id": "d116",
+"n": "Terlipressin",
+"alt": "",
+"c": "gi",
+"amp": "1 mg hætteglas med pulver og 5 ml solvens",
+"use": "Varicelblødning, hepatorenalt syndrom",
+"dose": [
+"Varicer: 2 mg i.v. hver 4. time til kontrol, derefter 1 mg hver 4. time, 2-5 dage",
+"< 50 kg: 1 mg hver 4. time",
+"Hepatorenalt: 1 mg i.v. hver 4.-6. time med albumin"
+],
+"dil": "Opløs 1 mg i 5 ml NaCl 0,9 %",
+"rate": "Langsom i.v. bolus over 2 min",
+"max": "12 mg/døgn de første 48 timer; visse produktresuméer begrænser til 120 mcg/kg/døgn",
+"warn": "Iskæmi: kontraindiceret ved koronar eller perifer arteriesygdom og ved SpO2 < 90 %. Hyponatriæmi. Ved kontraindikation: octreotid."
+},
+{
+"id": "d117",
+"n": "Lactulose",
+"alt": "",
+"c": "gi",
+"amp": "10 g/15 ml oral opløsning",
+"use": "Hepatisk encefalopati, obstipation",
+"dose": [
+"Encefalopati: 30 ml p.o. hver 1.-2. time til afføring, derefter 15-30 ml hver 8.-12. time",
+"Koma: 300 ml + 700 ml vand som retentionsklysma"
+],
+"dil": "P.o., i sonde eller som klysma",
+"rate": "",
+"max": "Mål: 2-3 bløde afføringer om dagen",
+"warn": "For meget → dehydrering og hypernatriæmi, der forværrer encefalopatien. Giv det ikke p.o. uden sikret luftvej."
+},
+{
+"id": "d118",
+"n": "Naloxon",
+"alt": "",
+"c": "antidote",
+"amp": "0,4 mg/1 ml ampul",
+"use": "Opioidforgiftning",
+"dose": [
+"Med egen vejrtrækning: 0,04-0,1 mg i.v. hver 2.-3. min til respirationsfrekvens > 10/min",
+"Apnø: 0,4-2 mg i.v., i.m. eller intranasalt, gentag",
+"Infusion: to tredjedele af den effektive dosis pr. time"
+],
+"dil": "Bolus: 0,4 mg i NaCl 0,9 %, slutvolumen 10 ml (0,04 mg/ml). Infusion: 4 mg i NaCl 0,9 %, slutvolumen 250 ml (16 mcg/ml)",
+"rate": "Titrér hver 2.-3. min; infusion efter respons",
+"max": "10 mg: uden respons, led efter anden årsag",
+"warn": "Målet er vejrtrækning, ikke opvågning. Virker kortere end de fleste opioider: observér mindst 2 timer, længere ved metadon. Abstinenser, lungeødem."
+},
+{
+"id": "d119",
+"n": "Flumazenil",
+"alt": "",
+"c": "antidote",
+"amp": "0,5 mg/5 ml (0,1 mg/ml) ampul",
+"use": "Ren benzodiazepinforgiftning, revertering af procedursedation",
+"dose": [
+"0,2 mg i.v. over 15-30 s, derefter 0,1-0,2 mg hvert 1 min"
+],
+"dil": "Ufortyndet",
+"rate": "15-30 s pr. dosis",
+"max": "1 mg (3 mg i særlige tilfælde)",
+"warn": "Kramper ved kronisk brug, epilepsi eller samtidig TCA-indtag: må ikke bruges ved ukendt forgiftning. Resedation efter 45-60 min."
+},
+{
+"id": "d120",
+"n": "Acetylcystein",
+"alt": "N-acetylcystein, NAC",
+"c": "antidote",
+"amp": "2 g/10 ml eller 6 g/30 ml (200 mg/ml) hætteglas",
+"use": "Paracetamolforgiftning, akut leversvigt",
+"dose": [
+"1.: 150 mg/kg i.v. over 60 min",
+"2.: 50 mg/kg i.v. over 4 timer",
+"3.: 100 mg/kg i.v. over 16 timer"
+],
+"dil": "Glukose 5 %: 1. i 200 ml, 2. i 500 ml, 3. i 1000 ml",
+"rate": "I alt 300 mg/kg over 21 timer",
+"max": "Beregn med op til 110 kg",
+"warn": "Anafylaktoid reaktion ved 1. pose: stop, antihistamin, genstart langsommere. Kontrollér ALAT og INR, før du stopper."
+},
+{
+"id": "d121",
+"n": "Glucagon",
+"alt": "",
+"c": "antidote",
+"amp": "1 mg hætteglas med pulver",
+"use": "Hypoglykæmi uden i.v.-adgang, betablokkerforgiftning",
+"dose": [
+"Hypoglykæmi: 1 mg i.m. eller s.c.",
+"Betablokker: 5-10 mg i.v., derefter 2-5 mg/h efter respons"
+],
+"dil": "Opløs hver 1 mg i 1 ml medfølgende solvens. Infusion i glukose 5 %",
+"rate": "Bolus over 3-5 min",
+"max": "10 mg/h",
+"warn": "Opkastning: beskyt luftvejen. Virker ikke ved alkohol, faste eller leversygdom. Dosis ved betablokkerforgiftning tømmer hospitalets lager: ring efter mere."
+},
+{
+"id": "d122",
+"n": "Digoxinspecifikt antistof",
+"alt": "Digoxin-Fab",
+"c": "antidote",
+"amp": "40 mg hætteglas med pulver (binder 0,5 mg digoxin)",
+"use": "Digoxinforgiftning med arytmi, K⁺ > 5 mEq/l ved akut overdosis eller hjertestop",
+"dose": [
+"Kendt serumdigoxin: hætteglas = niveau (ng/ml) x vægt (kg) / 100",
+"Akut, ukendt mængde: 10 hætteglas i.v., gentag ved behov",
+"Kronisk, ukendt niveau: 3-6 hætteglas i.v."
+],
+"dil": "Opløs hvert hætteglas i 4 ml sterilt vand (10 mg/ml), derefter i 100 ml NaCl 0,9 %",
+"rate": "Over 30 min; bolus ved hjertestop",
+"max": "20 hætteglas",
+"warn": "Serumdigoxin kan ikke bruges bagefter. K⁺ falder hurtigt. Hjerteinsufficiens eller hurtig AFLI kan vende tilbage."
+},
+{
+"id": "d123",
+"n": "Pralidoxim",
+"alt": "2-PAM",
+"c": "antidote",
+"amp": "1 g hætteglas med pulver (styrken varierer fra land til land)",
+"use": "Organofosfatforgiftning med kraftnedsættelse, altid sammen med atropin",
+"dose": [
+"Mætningsdosis: 30 mg/kg i.v.",
+"Derefter 8 mg/kg/h i.v."
+],
+"dil": "Mætningsdosis i 100 ml NaCl 0,9 %. Infusion: 5 g i NaCl 0,9 %, slutvolumen 250 ml (20 mg/ml)",
+"rate": "Mætningsdosis over 20-30 min; derefter 8 mg/kg/h",
+"max": "Mætningsdosis 2 g; infusion 650 mg/h",
+"warn": "Atropin først. Hurtig injektion → hjertestop, laryngospasme. Reducér dosis ved nyresvigt. Usikker evidens: konferér med Giftlinjen."
+},
+{
+"id": "d124",
+"n": "Hydroxocobalamin",
+"alt": "",
+"c": "antidote",
+"amp": "5 g hætteglas med pulver",
+"use": "Cyanidforgiftning, røginhalation med koma, shock eller højt laktat",
+"dose": [
+"5 g i.v.; gentag 5 g ved svær forgiftning eller hjertestop"
+],
+"dil": "Opløs 5 g i 200 ml NaCl 0,9 % (25 mg/ml)",
+"rate": "Over 15 min; bolus ved hjertestop",
+"max": "10 g",
+"warn": "Rød hud og urin i dagevis; forstyrrer blodprøver og SpO2. Separat adgang. Ampullen med 1 mg vitamin B12 er ubrugelig her."
+},
+{
+"id": "d125",
+"n": "Fomepizol",
+"alt": "",
+"c": "antidote",
+"amp": "1,5 g/1,5 ml (1 g/ml) hætteglas eller 100 mg/20 ml (5 mg/ml) ampul",
+"use": "Forgiftning med methanol eller ethylenglykol",
+"dose": [
+"Mætningsdosis: 15 mg/kg i.v.",
+"Derefter 10 mg/kg hver 12. time, 4 doser, så 15 mg/kg hver 12. time",
+"Under hæmodialyse: hver 4. time"
+],
+"dil": "Dosis i mindst 100 ml NaCl 0,9 % eller glukose 5 %",
+"rate": "Over 30 min",
+"max": "",
+"warn": "Fjerner ikke de toksiske syrer, der allerede er dannet: ring til nefrolog. Haves det ikke: ethanol efter lokal instruks."
+},
+{
+"id": "d126",
+"n": "Aktivt kul",
+"alt": "",
+"c": "antidote",
+"amp": "50 g pulver eller suspension",
+"use": "Nylig forgiftning med et stof, der adsorberes",
+"dose": [
+"50 g p.o. (1 g/kg), helst inden for den første time"
+],
+"dil": "50 g i 250-400 ml vand. P.o.",
+"rate": "",
+"max": "100 g",
+"warn": "Aldrig til døsig patient uden sikret luftvej: aspiration. Virkningsløst ved alkoholer, lithium, jern, syrer og baser."
+},
+{
+"id": "d127",
+"n": "Lipidemulsion 20 %",
+"alt": "Intralipid 20 %",
+"c": "antidote",
+"amp": "20 % pose, 250 ml eller 500 ml",
+"use": "Systemisk toksicitet af lokalanæstetika, hjertestop ved lipofile stoffer",
+"dose": [
+"Bolus: 1,5 ml/kg i.v. (100 ml hvis > 70 kg)",
+"Derefter 0,25 ml/kg/min; ved ustabilitet gentages bolus to gange, og hastigheden fordobles"
+],
+"dil": "Brugsklar",
+"rate": "Bolus over 2-3 min; infusion 0,25 ml/kg/min i mindst 10 min efter stabilisering",
+"max": "12 ml/kg",
+"warn": "Propofol er ingen erstatning. Ved hjertestop efter lokalanæstetika: adrenalin ≤ 1 mcg/kg pr. dosis. Pankreatitis, forstyrrer blodprøver."
+},
+{
+"id": "d128",
+"n": "Dantrolen",
+"alt": "",
+"c": "antidote",
+"amp": "20 mg hætteglas med pulver",
+"use": "Malign hypertermi, svært malignt neuroleptikasyndrom",
+"dose": [
+"Malign hypertermi: 2,5 mg/kg i.v., gentag hver 5.-10. min",
+"Malignt neuroleptikasyndrom: 1-2,5 mg/kg i.v., derefter 1 mg/kg hver 6. time"
+],
+"dil": "Opløs hver 20 mg i 60 ml sterilt vand, aldrig NaCl eller glukose",
+"rate": "Hurtig i.v. bolus",
+"max": "10 mg/kg (mere ved malign hypertermi efter behov)",
+"warn": "70 kg kræver 9 hætteglas til første dosis: få hjælp til at blande. Aldrig med verapamil eller diltiazem. Muskelsvaghed, flebitis."
+},
+{
+"id": "d129",
+"n": "Acetylsalicylsyre",
+"alt": "Aspirin, ASA",
+"c": "blood",
+"amp": "100 mg tablet; 300 mg eller 325 mg tablet",
+"use": "Akut koronart syndrom, iskæmisk apopleksi",
+"dose": [
+"AKS: 150-300 mg tygget, derefter 75-100 mg/døgn",
+"Apopleksi: 160-300 mg, når blødning er udelukket"
+],
+"dil": "P.o., tygget",
+"rate": "",
+"max": "325 mg som første dosis",
+"warn": "Efter trombolyse for apopleksi: vent 24 timer, og gentag CT. Kontraindiceret ved ægte allergi og aktiv blødning. Tænk på dissektion først."
+},
+{
+"id": "d130",
+"n": "Clopidogrel",
+"alt": "",
+"c": "blood",
+"amp": "75 mg tablet; 300 mg tablet",
+"use": "Akut koronart syndrom, mindre apopleksi eller højrisiko-TCI",
+"dose": [
+"PCI: 600 mg p.o.",
+"Trombolyse: 300 mg; ingen mætningsdosis (75 mg) hvis > 75 år",
+"Mindre apopleksi eller TCI: 300-600 mg, derefter 75 mg/døgn med ASA i 21 dage"
+],
+"dil": "P.o.",
+"rate": "",
+"max": "Mætningsdosis 600 mg",
+"warn": "Undgå omeprazol og esomeprazol. Blødning. Udskyder kirurgi 5 dage."
+},
+{
+"id": "d131",
+"n": "Ticagrelor",
+"alt": "",
+"c": "blood",
+"amp": "90 mg tablet",
+"use": "Akut koronart syndrom",
+"dose": [
+"180 mg p.o. som mætningsdosis, derefter 90 mg hver 12. time"
+],
+"dil": "P.o.; må knuses",
+"rate": "",
+"max": "Mætningsdosis 180 mg",
+"warn": "Kontraindiceret ved tidligere intrakraniel blødning. Dyspnø og bradykardi. Ikke sammen med trombolyse de første 24 timer."
+},
+{
+"id": "d132",
+"n": "Ufraktioneret heparin",
+"alt": "Heparinnatrium",
+"c": "blood",
+"amp": "25.000 IE/5 ml (5000 IE/ml) hætteglas",
+"use": "Lungeemboli, akut koronart syndrom, ekstremitetsiskæmi, svær nyreinsufficiens",
+"dose": [
+"Lungeemboli: 80 IE/kg i.v., derefter 18 IE/kg/h",
+"AKS: 60 IE/kg i.v. (maks. 4000), derefter 12 IE/kg/h (maks. 1000 IE/h)"
+],
+"dil": "Bolus: ufortyndet. Infusion: 25.000 IE i NaCl 0,9 %, slutvolumen 250 ml (100 IE/ml)",
+"rate": "10-25 IE/kg/h",
+"max": "AKS: 4000 IE bolus, 1000 IE/h",
+"warn": "Flere styrker i hætteglas: læs to gange. Mål APTT eller anti-Xa efter 6 timer. Trombocytter pga. heparininduceret trombocytopeni. Antidot: protamin."
+},
+{
+"id": "d133",
+"n": "Enoxaparin",
+"alt": "",
+"c": "blood",
+"amp": "40 mg/0,4 ml, 60 mg/0,6 ml og 80 mg/0,8 ml sprøjte (100 mg/ml)",
+"use": "Venøs tromboemboli, akut koronart syndrom, profylakse",
+"dose": [
+"Behandling: 1 mg/kg s.c. hver 12. time",
+"CrCl < 30 ml/min: 1 mg/kg hver 24. time",
+"STEMI med trombolyse: 30 mg i.v. først; hvis ≥ 75 år ingen bolus og 0,75 mg/kg hver 12. time",
+"Profylakse: 40 mg s.c. dagligt; 20-30 mg ved CrCl < 30 ml/min"
+],
+"dil": "Ufortyndet, s.c.",
+"rate": "",
+"max": "STEMI: de første to doser højst 100 mg hver (75 mg hvis ≥ 75 år)",
+"warn": "Skift ikke frem og tilbage med heparin. Spinalt hæmatom ved lumbalpunktur: vent 24 timer efter en behandlingsdosis."
+},
+{
+"id": "d134",
+"n": "Apixaban",
+"alt": "",
+"c": "blood",
+"amp": "5 mg tablet; 2,5 mg tablet",
+"use": "Venøs tromboemboli, AFLI",
+"dose": [
+"Lungeemboli eller DVT: 10 mg p.o. hver 12. time i 7 dage, derefter 5 mg hver 12. time",
+"AFLI: 5 mg hver 12. time; 2,5 mg ved kriterier for dosisreduktion"
+],
+"dil": "P.o.",
+"rate": "",
+"max": "20 mg/døgn",
+"warn": "Ikke ved mekanisk hjerteklap, antifosfolipidsyndrom eller graviditet. Tjek carbamazepin, phenytoin, azoler."
+},
+{
+"id": "d135",
+"n": "Rivaroxaban",
+"alt": "",
+"c": "blood",
+"amp": "15 mg tablet; 20 mg tablet",
+"use": "Venøs tromboemboli, AFLI",
+"dose": [
+"Lungeemboli eller DVT: 15 mg p.o. hver 12. time i 21 dage, derefter 20 mg dagligt",
+"AFLI: 20 mg dagligt; 15 mg ved CrCl 15-49 ml/min"
+],
+"dil": "P.o., sammen med mad",
+"rate": "",
+"max": "30 mg/døgn",
+"warn": "Uden mad falder absorptionen. Ikke ved mekanisk hjerteklap, antifosfolipidsyndrom eller graviditet."
+},
+{
+"id": "d136",
+"n": "Alteplase",
+"alt": "rt-PA",
+"c": "blood",
+"amp": "50 mg hætteglas med pulver og 50 ml solvens",
+"use": "Iskæmisk apopleksi, højrisiko-lungeemboli, STEMI uden PCI",
+"dose": [
+"Apopleksi: 0,9 mg/kg i.v., 10 % som bolus og resten over 60 min",
+"Lungeemboli med shock: 100 mg i.v. over 2 timer; ved hjertestop 50 mg bolus",
+"STEMI: 15 mg bolus, 0,75 mg/kg over 30 min (maks. 50 mg), 0,5 mg/kg over 60 min (maks. 35 mg)"
+],
+"dil": "Opløs 50 mg i 50 ml medfølgende vand (1 mg/ml)",
+"rate": "Apopleksi: bolus over 1 min, resten over 60 min",
+"max": "Apopleksi 90 mg; lungeemboli 100 mg (1,5 mg/kg hvis < 65 kg); STEMI 100 mg",
+"warn": "Apopleksidosis er ikke lungeembolidosis. Blodtryk < 185/110 mmHg før start. Ingen antikoagulantia eller trombocythæmmere i 24 timer ved apopleksi."
+},
+{
+"id": "d137",
+"n": "Tenecteplase",
+"alt": "TNK",
+"c": "blood",
+"amp": "40 mg eller 50 mg hætteglas med pulver (5 mg/ml); 25 mg hætteglas til apopleksi",
+"use": "STEMI uden PCI inden for 120 min, iskæmisk apopleksi",
+"dose": [
+"STEMI efter vægt: < 60 kg 30 mg, 60-69 kg 35 mg, 70-79 kg 40 mg, 80-89 kg 45 mg, ≥ 90 kg 50 mg",
+"STEMI hos patienter > 75 år: halv dosis",
+"Apopleksi: 0,25 mg/kg i.v."
+],
+"dil": "Opløs med medfølgende vand til 5 mg/ml",
+"rate": "Enkelt i.v. bolus over 5-10 s",
+"max": "STEMI 50 mg; apopleksi 25 mg",
+"warn": "Brug aldrig STEMI-dosis ved apopleksi. Udfælder i glukose: skyl med NaCl 0,9 %. Haves det ikke: alteplase."
+},
+{
+"id": "d138",
+"n": "Tranexamsyre",
+"alt": "",
+"c": "blood",
+"amp": "500 mg/5 ml (100 mg/ml) ampul",
+"use": "Traumeblødning < 3 timer, postpartum-blødning < 3 timer, kraftig uterin blødning",
+"dose": [
+"Traume: 1 g i.v. over 10 min, derefter 1 g over 8 timer",
+"Postpartum: 1 g i.v. over 10 min, gentag efter 30 min ved fortsat blødning",
+"Kraftig menstruation: 1 g p.o. hver 8. time, op til 5 dage"
+],
+"dil": "1 g i 100 ml NaCl 0,9 %; andet gram i 500 ml",
+"rate": "1 g over 10 min",
+"max": "2 g ved traume",
+"warn": "Efter 3 timer kan det øge dødeligheden. Hurtig bolus → hypotension; høje doser → kramper. Ingen effekt ved GI-blødning."
+},
+{
+"id": "d139",
+"n": "Vitamin K",
+"alt": "Phytomenadion",
+"c": "blood",
+"amp": "10 mg/1 ml ampul",
+"use": "Alvorlig blødning på warfarin, meget højt INR",
+"dose": [
+"Alvorlig blødning: 10 mg i.v. med protrombinkomplekskoncentrat",
+"INR > 10 uden blødning: 2,5-5 mg p.o."
+],
+"dil": "10 mg i 50-100 ml NaCl 0,9 % eller glukose 5 %",
+"rate": "Over 20-30 min, højst 1 mg/min",
+"max": "10 mg pr. dosis",
+"warn": "Virker først efter 6-12 timer: alene stopper det ikke en blødning. Anafylaktoid reaktion ved hurtig indgift. Ikke i.m."
+},
+{
+"id": "d140",
+"n": "Protamin",
+"alt": "Protaminsulfat",
+"c": "blood",
+"amp": "50 mg/5 ml (10 mg/ml) ampul",
+"use": "Revertering af heparin",
+"dose": [
+"Heparin: 1 mg i.v. pr. 100 IE givet de seneste 2-3 timer",
+"Enoxaparin < 8 timer: 1 mg pr. 1 mg; 8-12 timer: 0,5 mg pr. 1 mg"
+],
+"dil": "Ufortyndet eller i 50 ml NaCl 0,9 %",
+"rate": "Over 10 min, højst 5 mg/min",
+"max": "50 mg pr. dosis",
+"warn": "Hypotension, bradykardi, anafylaksi (fiskeallergi, tidligere eksposition). Reverterer kun delvist enoxaparin. Overskud virker antikoagulerende."
+},
+{
+"id": "d141",
+"n": "Protrombinkomplekskoncentrat",
+"alt": "PCC, 4F-PCC",
+"c": "blood",
+"amp": "500 IE og 1000 IE hætteglas med pulver",
+"use": "Alvorlig blødning på warfarin eller faktor Xa-hæmmere",
+"dose": [
+"Warfarin, INR 2-3,9: 25 IE/kg i.v.",
+"INR 4-6: 35 IE/kg; INR > 6: 50 IE/kg",
+"Faktor Xa-hæmmere: 2000 IE eller 25-50 IE/kg"
+],
+"dil": "Opløs med medfølgende solvens, 25 IE/ml",
+"rate": "Op til 8 ml/min (ca. 200 IE/min)",
+"max": "Henholdsvis 2500, 3500 og 5000 IE",
+"warn": "Altid sammen med vitamin K ved warfarin. Trombose. Visse mærker indeholder heparin. Haves det ikke: friskfrosset plasma 15 ml/kg."
+},
+{
+"id": "d142",
+"n": "Idarucizumab",
+"alt": "",
+"c": "blood",
+"amp": "2,5 g/50 ml hætteglas",
+"use": "Revertering af dabigatran ved alvorlig blødning eller akut kirurgi",
+"dose": [
+"5 g i.v. (to hætteglas à 2,5 g)"
+],
+"dil": "Ufortyndet",
+"rate": "Hvert hætteglas over 5-10 min, det ene efter det andet",
+"max": "5 g",
+"warn": "Kun mod dabigatran, ikke apixaban eller rivaroxaban. Haves det ikke: protrombinkomplekskoncentrat 50 IE/kg, og overvej dialyse."
+},
+{
+"id": "d143",
+"n": "Fibrinogenkoncentrat",
+"alt": "",
+"c": "blood",
+"amp": "1 g hætteglas med pulver",
+"use": "Alvorlig blødning med fibrinogen < 1,5 g/l (< 2 g/l i obstetrikken)",
+"dose": [
+"3-4 g i.v., gentag efter niveau"
+],
+"dil": "Opløs 1 g i 50 ml sterilt vand, uden at ryste",
+"rate": "Højst 5 ml/min; hurtigere kun ved massiv blødning",
+"max": "",
+"warn": "Trombose. Haves det ikke: kryopræcipitat 10 enheder (to pools). Bestil fibrinogen tidligt ved postpartum-blødning."
+},
+{
+"id": "d144",
+"n": "Oxytocin",
+"alt": "",
+"c": "ob",
+"amp": "10 IE/1 ml ampul (også 5 IE/ml)",
+"use": "Forebyggelse og behandling af postpartum-blødning",
+"dose": [
+"Forebyggelse: 10 IE i.m. efter barnets fødsel",
+"Blødning: 5 IE langsomt i.v., kan gentages én gang, derefter 10 IE/h i 4 timer"
+],
+"dil": "Bolus: ufortyndet eller i 10 ml NaCl 0,9 %. Infusion: 40 IE i NaCl 0,9 %, slutvolumen 500 ml (0,08 IE/ml)",
+"rate": "5 IE over 1-2 min eller mere; infusion 10 IE/h",
+"max": "40 IE i infusionen",
+"warn": "Hurtig i.v. bolus → hypotension og hjertestop. Store volumina → hyponatriæmi. Opbevares i køleskab."
+},
+{
+"id": "d145",
+"n": "Misoprostol",
+"alt": "",
+"c": "ob",
+"amp": "200 mcg tablet",
+"use": "Postpartum-blødning, når oxytocin svigter eller mangler, tidligt graviditetstab",
+"dose": [
+"Blødning: 800 mcg sublingualt som enkeltdosis",
+"Inkomplet abort < 13 uger: 600 mcg p.o. eller 400 mcg sublingualt"
+],
+"dil": "Sublingualt, p.o. eller vaginalt",
+"rate": "",
+"max": "800 mcg pr. dosis",
+"warn": "Feber og kulderystelser er forventelige. Kontraindiceret ved ønsket, intakt graviditet. Uterusruptur ved brug sent i graviditeten hos kvinder med ar i uterus."
+},
+{
+"id": "d146",
+"n": "Methylergometrin",
+"alt": "Methylergonovin",
+"c": "ob",
+"amp": "0,2 mg/1 ml ampul",
+"use": "Postpartum-blødning ved uterusatoni",
+"dose": [
+"0,2 mg i.m., gentag hver 2.-4. time"
+],
+"dil": "Ufortyndet, i.m.",
+"rate": "",
+"max": "5 doser (1 mg)",
+"warn": "Kontraindiceret ved hypertension, præeklampsi og koronarsygdom. Undgå i.v. Haves kun ergometrin: 0,2-0,5 mg i.m."
+},
+{
+"id": "d147",
+"n": "Carboprost",
+"alt": "",
+"c": "ob",
+"amp": "0,25 mg/1 ml ampul",
+"use": "Postpartum-blødning refraktær for oxytocin",
+"dose": [
+"0,25 mg dybt i.m., gentag hver 15.-90. min"
+],
+"dil": "Ufortyndet, i.m.",
+"rate": "",
+"max": "2 mg (8 doser)",
+"warn": "Kontraindiceret ved astma. Aldrig i.v. Diarré, opkastning, feber. Opbevares i køleskab."
+},
+{
+"id": "d148",
+"n": "Magnesiumsulfat",
+"alt": "",
+"c": "ob",
+"amp": "50 % 10 ml (5 g) ampul; styrken varierer fra land til land",
+"use": "Eklampsi, svær præeklampsi, torsades de pointes, svær astma",
+"dose": [
+"Eklampsi: 4 g i.v., derefter 1 g/h i 24 timer; ved nye kramper yderligere 2 g i.v.",
+"Torsades: 2 g i.v.",
+"Astma: 2 g i.v. som enkeltdosis"
+],
+"dil": "Mætningsdosis: 4 g (8 ml af 50 %) i 100 ml NaCl 0,9 %. Infusion: 20 g (40 ml af 50 %) + 460 ml NaCl 0,9 %, slutvolumen 500 ml (40 mg/ml)",
+"rate": "Mætningsdosis ved eklampsi over 5-15 min; torsades over 10 min, bolus hvis pulsløs; astma over 20 min; infusion 1-2 g/h",
+"max": "2 g/h",
+"warn": "Ophævede reflekser → stop. Antidot: calciumgluconat 10 % 10 ml i.v. Ved nyresvigt halveres eller stoppes infusionen. Giv aldrig 50 % ufortyndet i.v."
+},
+{
+"id": "d149",
+"n": "Nifedipin",
+"alt": "",
+"c": "ob",
+"amp": "10 mg hurtigt frigivende kapsel; 20 mg tablet",
+"use": "Svær hypertension i graviditeten, præterm fødsel",
+"dose": [
+"Hypertension: 10 mg p.o., derefter 20 mg hver 20. min, 2 yderligere doser",
+"Præterm fødsel: 20 mg p.o., derefter 10-20 mg hver 6.-8. time"
+],
+"dil": "P.o., synkes hel",
+"rate": "",
+"max": "50 mg den første time ved hypertension",
+"warn": "Aldrig sublingualt eller tygget: pludselig hypotension. Ikke ved hypertensiv hastetilstand hos ikke-gravide. Undgå ved hjertesygdom."
+},
+{
+"id": "d150",
+"n": "Betamethason",
+"alt": "",
+"c": "ob",
+"amp": "Suspension 6 mg/ml eller ampul 4 mg/ml: læs etiketten",
+"use": "Lungemodning hos fosteret ved truende præterm fødsel",
+"dose": [
+"12 mg i.m., 2 doser med 24 timers mellemrum, fra uge 24 til 34"
+],
+"dil": "Ufortyndet, i.m.",
+"rate": "",
+"max": "24 mg pr. kur",
+"warn": "Udsæt ikke overflytning for anden dosis. Øger mors blodsukker i dagevis. Haves det ikke: dexamethason 6 mg i.m. hver 12. time, 4 doser."
+}
+]

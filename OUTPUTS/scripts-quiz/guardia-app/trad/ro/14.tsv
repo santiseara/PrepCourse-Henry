@@ -1,0 +1,636 @@
+6610	AVC ischemic: tromboliză
+6611	Deficit invalidant, văzut bine ultima oară sub 4,5 h
+6612	4,5 h
+6613	de când a fost văzut bine ultima oară
+6614	≤ 25 min
+6615	de la ușă la CT cerebral
+6616	≤ 60 min
+6617	de la ușă la ac, ideal ≤ 30
+6618	Ora exactă când a fost văzut bine ultima oară, NIHSS
+6619	Întâi glicemia: sub 60 mg/dl (3,3 mmol/l), corectează și reexaminează
+6620	CT, apoi angio-CT fără întârziere
+6621	INR, trombocite doar dacă e anticoagulat sau suspectezi o tulburare
+6622	Numără de când a fost văzut bine, nu de când a fost găsit.
+6623	TA peste 185/110? Scade-o întâi
+6624	Labetalol · 10-20 mg i.v.
+6625	Urapidil · 12,5-25 mg i.v.
+6626	Alege unul. Labetalol în 1-2 min. Nicardipină: crește cu 2,5 mg/h la 5-15 min, max. 15 mg/h.
+6627	CT fără sânge: trombolizează (alege unul)
+6628	Tenecteplază · 0,25 mg/kg i.v., max. 25 mg
+6629	Alteplază · 0,9 mg/kg i.v., max. 90 mg
+6630	Tenecteplază: bolus unic în 5 s. Alteplază: 10% în 1 min, restul în 60 min.
+6631	Ocluzie de vas mare?
+6632	Și trombectomie, fără să aștepți efectul trombolizei.
+6633	Primele 24 h
+6634	TA sub 180/105. Verifică la 15 min timp de 2 h, la 30 min timp de 6 h, apoi din oră în oră.
+6635	Cefalee, vărsături sau agravare după tromboliză?
+6636	Crioprecipitat · 10 unități i.v.
+6637	Acid tranexamic · 1 g i.v.
+6638	Oprește alteplaza, CT de urgență. Dacă e sânge: crioprecipitat în 10-30 min, acid tranexamic în 10 min.
+6639	Doza cardiacă de tenecteplază (0,5 mg/kg)
+6640	Antitrombotice în primele 24 h după tromboliză
+6641	INR peste 1,7, trombocite sub 100.000/mm³, DOAC în ultimele 48 h: fără tromboliză fără specialist
+6642	Fără tromboliză: hipodensitate extinsă, endocardită, disecție de aortă, tumoră cerebrală, traumatism cranian sau neurochirurgie în ultimele 14 zile
+6643	Ocluzie de vas mare → centru de trombectomie acum
+6644	Debut necunoscut sau 4,5-24 h cu țesut salvabil → echipa de AVC
+6645	Doza și greutatea verificate de două ori
+6646	Test de deglutiție înainte de aport oral
+6647	CT la 24 h înainte de antitrombotice
+6648	AVC
+6649	gură strâmbă
+6650	afazie
+6651	hemipareză
+6652	tenecteplază
+6653	alteplază
+6654	AVC ischemic în afara ferestrei
+6655	Tromboliză imposibilă sau deficit neinvalidant
+6656	≤ 24 h
+6657	trombectomia încă posibilă
+6658	tratează TA doar peste această valoare
+6659	fereastra pentru începerea aspirinei
+6660	CT și angio-CT: ocluzie?
+6661	Glicemie la pat
+6662	EKG și troponină: fibrilație atrială
+6663	În afara ferestrei de tromboliză nu înseamnă în afara ferestrei de trombectomie.
+6664	Ocluzie în primele 24 h?
+6665	Sună întâi centrul de trombectomie, inclusiv pentru ocluzia bazilară.
+6666	Test de deglutiție, apoi antiagregant
+6667	Aspirină · 300 mg p.o.
+6668	Dacă nu trece testul: 300 mg rectal. Apoi 75-100 mg zilnic.
+6669	AVC minor (NIHSS ≤ 3), necardioembolic, fără tromboliză
+6670	În locul pasului 2, în 24 h. Apoi aspirină 75-100 mg + clopidogrel 75 mg zilnic timp de 21 de zile, apoi un singur medicament.
+6671	TA peste 220/120?
+6672	Labetalol · 10 mg i.v.
+6673	Alege unul. Labetalol în 1-2 min. Scade doar cu circa 15% în 24 h.
+6674	Dacă are peste 38 °C: la 6 h, max. 4 g/zi. Glicemie 140-180 mg/dl (7,8-10 mmol/l). SpO2 ≥ 94%.
+6675	Să scazi o TA de 180 sau 200: mărește infarctul
+6676	Medicamente orale sau mâncare înainte de testul de deglutiție
+6677	Heparină în doză terapeutică de rutină
+6678	Dublă antiagregare într-un infarct mare
+6679	Ocluzie pe angio-CT → centru de trombectomie
+6680	Somnolență într-un infarct mare sau cerebelos → neurochirurg și ATI
+6681	Test de deglutiție notat
+6682	Compresie pneumatică dacă e imobilizat
+6683	Atorvastatină 80 mg p.o. zilnic dacă e aterosclerotic
+6684	AVC tardiv
+6685	AVC la trezire
+6686	AVC minor
+6687	trombectomie
+6688	Atac ischemic tranzitor
+6689	Deficit dispărut complet, imagistică cerebrală fără infarct
+6690	riscul cel mai mare de AVC
+6691	ABCD2 ≥ 4
+6692	21 de zile
+6693	de dublă antiagregare
+6694	EKG: fibrilație atrială
+6695	CT sau, mai bine, RMN de difuzie
+6696	Angio-CT sau Doppler de vase cervicale
+6697	Riscul scade mult dacă tratamentul începe în aceeași zi.
+6698	Confirmă că nu a rămas niciun deficit
+6699	Deficit persistent: activează codul AVC.
+6700	Exclude hemoragia, apoi ABCD2 ≥ 4
+6701	În 24 h. Apoi aspirină 75-100 mg + clopidogrel 75 mg zilnic timp de 21 de zile, apoi un singur medicament.
+6702	ABCD2 sub 4
+6703	Fibrilație atrială?
+6704	În loc de antiagregante, după ce excluzi hemoragia. 2,5 mg dacă are 2 din: vârsta ≥ 80, greutate ≤ 60 kg, creatinină ≥ 1,5 mg/dl (133 micromol/l).
+6705	Scade riscul pe termen lung
+6706	Atorvastatină · 80 mg p.o. zilnic
+6707	Începe tratamentul tensiunii înainte de externare sau curând după.
+6708	Externare fără imagistica arterelor carotide
+6709	Să numești AIT o sincopă, confuzie sau amețeală izolată
+6710	Dublă antiagregare luni întregi: sângerare fără beneficiu
+6711	Să te bazezi doar pe un ABCD2 mic: stenoza carotidiană sau FA înseamnă oricum risc mare
+6712	Episoade repetate sau tot mai dese → internare, echipa de AVC
+6713	Stenoză carotidiană simptomatică ≥ 50% → chirurgie vasculară, ideal în 2 săptămâni
+6714	Examen neurologic normal
+6715	EKG și imagistica vaselor revizuite
+6716	Consult AVC în 24-48 h sau internare
+6717	AIT
+6718	preinfarct cerebral
+6719	slăbiciune trecătoare
+6720	amauroză fugace
+6721	afazie tranzitorie
+6722	Hemoragie intracerebrală
+6723	Sânge pe CT, fără traumatism
+6724	130-140 mmHg
+6725	ținta TAs
+6726	până la primul antihipertensiv și antagonizare
+6727	≥ 15 ml
+6728	cerebeloasă: operație
+6729	CT acum, angio-CT dacă ai
+6730	Glasgow, pupile, NIHSS
+6731	Ce anticoagulant, ora ultimei doze
+6732	Hematomul crește precoce: TA și antagonizarea împreună.
+6733	Intubează dacă Glasgow ≤ 8 sau calea aeriană e neprotejată. Capul la 30°.
+6734	TAs 140-220: adu-o la 130-140
+6735	Alege unul. Labetalol în 1-2 min. Nicardipină: crește cu 2,5 mg/h la 5-15 min, max. 15 mg/h. Ținta în 30-60 min. Peste 220: mai lent.
+6736	Warfarină, INR ≥ 2
+6737	4F-PCC · 25-50 UI/kg i.v.
+6738	Vitamina K · 10 mg i.v.
+6739	INR 1,3-1,9: 10-20 UI/kg. Vitamina K în 50 ml ser fiziologic în 20-30 min. Fără PCC: plasmă 10-15 ml/kg i.v.
+6740	Anticoagulant direct
+6741	Apixaban sau rivaroxaban: 4F-PCC · 50 UI/kg i.v.
+6742	Idarucizumab: două flacoane de 2,5 g, câte 5-10 min. Dacă nu ai: PCC 50 UI/kg.
+6743	Heparină
+6744	Protamină · 1 mg la 100 UI i.v., max. 50 mg
+6745	Socotește ultimele 2-3 h. În 10 min.
+6746	TAs sub 130 mmHg
+6747	Să aștepți INR-ul înainte de antagonizare
+6748	Trombocite pentru aspirină, fără operație: dăunează
+6749	Corticoizi sau antiepileptice preventiv
+6750	Cerebeloasă ≥ 15 ml, hidrocefalie sau agravare → neurochirurg acum
+6751	Toate celelalte → unitate de AVC sau ATI
+6752	TAs 130-140 și stabilă
+6753	Repetă INR după PCC
+6754	Repetă CT la 6-24 h
+6755	AVC hemoragic
+6756	sângerare la creier
+6757	Cea mai cumplită cefalee din viață, debut brusc
+6758	CT aproape o exclude
+6759	< 160 mmHg
+6760	TAs înainte de securizare
+6761	60 mg / 4 h
+6762	nimodipină timp de 21 de zile
+6763	CT nativ acum
+6764	CT negativ și peste 6 h: puncție lombară sau angio-CT
+6765	Angio-CT dacă se confirmă sângele
+6766	EKG, troponină, sodiu, coagulare
+6767	Resângerarea din primele 24 h ucide: securizează devreme anevrismul.
+6768	Cale aeriană și grad
+6769	Glasgow, pupile, Hunt-Hess. Capul la 30°, cameră liniștită.
+6770	Paracetamol · 1 g i.v.
+6771	Ondansetron · 4 mg i.v.
+6772	Paracetamol în 15 min. Fentanil și ondansetron lent, în 2 min sau mai mult.
+6773	TAs peste 160?
+6774	Alege unul. Labetalol în 1-2 min. Evită variațiile și hipotensiunea: TAM peste 65 mmHg.
+6775	Previne ischemia tardivă
+6776	Nimodipină · 60 mg p.o. la 4 h
+6777	Timp de 21 de zile. Dacă scade TA: 30 mg la 2 h. Pe sondă dacă nu înghite.
+6778	Anticoagulat?
+6779	Antagonizează imediat, ca în hemoragia intracerebrală.
+6780	Capsule de nimodipină date i.v.: fatal, doar oral sau pe sondă
+6781	Să te oprești la un CT negativ făcut după 6 h
+6782	Să îi spui migrenă pentru că a cedat durerea
+6783	Restricție de lichide pentru sodiu mic: provoacă ischemie
+6784	Orice sânge subarahnoidian → neurochirurg și centru endovascular
+6785	Somnolență sau hidrocefalie → drenaj ventricular extern acum
+6786	Tratamentul anevrismului planificat în 24 h
+6787	Examen neurologic din oră în oră
+6788	Sodiu de două ori pe zi
+6789	TA sub 160 și fără hipotensiune
+6790	HSA
+6791	cefalee în lovitură de trăsnet
+6792	redoare de ceafă
+6793	anevrism
+6794	cea mai rea durere de cap
+6795	Status epilepticus
+6796	Convulsii ≥ 5 min sau fără revenire între crize
+6797	5 min
+6798	începe tratamentul
+6799	20 min
+6800	linia a doua în curs
+6801	40 min
+6802	anestezie și intubație
+6803	Glicemie în primul minut
+6804	Sodiu, calciu, magneziu, gazometrie
+6805	Concentrații de medicamente, test de sarcină
+6806	CT după controlul crizei
+6807	Greșeala obișnuită: prima doză prea mică.
+6808	0-5 min: ABC și glicemie
+6809	Glucoză · 25 g i.v.
+6810	Doar sub 60 mg/dl (3,3 mmol/l): 50 ml din 50%. Alcool sau malnutriție: tiamină 100 mg i.v.
+6811	Peste 20 de săptămâni de sarcină sau postpartum: întâi magneziu
+6812	Sulfat de magneziu · 4 g i.v.
+6813	În 100 ml în 15-20 min, apoi 1 g/h.
+6814	5-20 min: prima linie, alege unul
+6815	Midazolam · 10 mg i.m.
+6816	Lorazepam · 0,1 mg/kg i.v., max. 4 mg
+6817	Diazepam · 0,15-0,2 mg/kg i.v., max. 10 mg
+6818	Midazolam dacă nu are linie i.v. (peste 40 kg, o dată). I.v. în 2-5 min, repetă o dată după 5 min.
+6819	20-40 min: linia a doua, alege unul
+6820	Levetiracetam · 60 mg/kg i.v., max. 4500 mg
+6821	Valproat · 40 mg/kg i.v., max. 3000 mg
+6822	Fenitoină · 20 mg/kg i.v., max. 2000 mg
+6823	Primele două: 100 ml ser fiziologic, 10-15 min. Fenitoină: doar în ser fiziologic, max. 50 mg/min (25 la vârstnici sau cardiaci), monitorizare EKG și TA.
+6824	Peste 40 min: linia a treia, intubează
+6825	Midazolam · 0,2 mg/kg i.v.
+6826	Propofol · 1-2 mg/kg i.v.
+6827	Apoi midazolam 0,05-2 mg/kg/h sau propofol 1-4 mg/kg/h, cu EEG.
+6828	Benzodiazepina împărțită în câte 1-2 mg
+6829	Valproat în sarcină sau boală hepatică
+6830	Fenitoină în convulsiile toxice
+6831	Să ratezi statusul nonconvulsiv
+6832	Fără răspuns la linia a doua → ATI
+6833	Nu se trezește în 30-60 min → EEG de urgență
+6834	Cauza identificată
+6835	Linia a doua dată chiar dacă s-a oprit
+6836	Cale aeriană sigură
+6837	convulsie
+6838	epilepsie
+6839	criză
+6840	postcritic
+6841	status
+6842	Prima criză convulsivă, deja recuperat
+6843	Prima criză, examen normal, revenit la starea de bază
+6844	Glicemie
+6845	și sodiu, întâi
+6846	înainte de externare la adulți
+6847	Fără medicament
+6848	dacă examenul și analizele sunt normale
+6849	Relatarea martorului: ce a văzut, cât a durat, cum și-a revenit
+6850	Glicemie la pat, sodiu, calciu
+6851	Test de sarcină și EKG
+6852	CT nativ
+6853	Alcool, tramadol, bupropionă, sevraj
+6854	O singură criză neprovocată nu e epilepsie și de obicei nu cere tratament în UPU.
+6855	A fost chiar o criză convulsivă?
+6856	Mușcătură laterală de limbă și confuzie după: criză. Paloare, revenire rapidă: sincopă. Verifică QT.
+6857	Corectează factorul declanșator
+6858	Dacă e sub 60 mg/dl (3,3 mmol/l). Sodiu sub 120 cu criză: vezi protocolul de hiponatremie.
+6859	Legată de alcool
+6860	Lorazepam · 2 mg i.v.
+6861	Lent, în 2 min. Reduce recidiva. Adaugă tiamină 100 mg i.v.
+6862	Leziune pe CT sau crize anterioare?
+6863	Levetiracetam · 500 mg p.o. la 12 h
+6864	Începe cu acordul neurologului. Înjumătățește dacă ClCr e sub 30 ml/min.
+6865	Lorazepam · 4 mg i.v.
+6866	În 2 min. Urmează protocolul de status dacă durează ≥ 5 min.
+6867	Să etichetezi epilepsie o sincopă cu mioclonii
+6868	Externare fără EKG sau test de sarcină
+6869	Externare cu febră, cefalee, HIV sau anticoagulante fără imagistica ori puncția lombară indicată
+6870	Să uiți luxația posterioară de umăr
+6871	Deficit focal, febră, a doua criză sau revenire incompletă → internare
+6872	Leziune pe CT → neurolog sau neurochirurg
+6873	Examen normal și stare de conștiență de bază
+6874	Fără condus, înălțimi, înot singur până la consult
+6875	EEG și RMN în ambulatoriu
+6876	Externare însoțit
+6877	prima criză
+6878	limbă mușcată
+6879	Tipar cunoscut, examen neurologic normal
+6880	proclorperazină
+6881	durata perfuziei: mai puțină acatizie
+6882	0 opioide
+6883	agravează
+6884	E migrena obișnuită? Dacă nu, protocolul de semne de alarmă
+6885	Examen neurologic complet, ceafă și temperatură
+6886	Triptani sau ergotamine în ultimele 24 h
+6887	Antiemeticul tratează durerea, nu doar vărsăturile.
+6888	Prima linie, alege unul
+6889	Proclorperazină · 10 mg i.v.
+6890	Metoclopramid · 10 mg i.v.
+6891	În 50-100 ml ser fiziologic în 15 min. Neliniște motorie: difenhidramină 25 mg i.v. în 2 min.
+6892	Adaugă un antiinflamator
+6893	Ketorolac · 15-30 mg i.v.
+6894	În 1-2 min. Nu în boală renală, ulcer, anticoagulare sau sarcină.
+6895	Fără boală vasculară și fără triptan în 24 h
+6896	Sumatriptan · 6 mg s.c.
+6897	Se poate repeta o dată după 1 h, max. 12 mg în 24 h.
+6898	Fără ameliorare sau prima linie, dacă știi tehnica
+6899	Bloc de nerv occipital: bupivacaină 0,5% · 2-3 ml pe fiecare parte
+6900	Nervul occipital mare, aspiră întâi.
+6901	Scade riscul de recidivă
+6902	Doză unică, în 2-5 min.
+6903	Morfină, hidromorfonă sau tramadol: ameliorare mai slabă și mai multe reveniri
+6904	Triptani în boala coronariană, AVC sau hipertensiune necontrolată
+6905	Triptan în primele 24 h după ergotamină
+6906	Să numești migrenă orice cefalee care se ameliorează
+6907	Deficit nou, febră sau altfel decât de obicei → protocolul de cefalee cu semne de alarmă
+6908	Peste 72 h sau fără răspuns → neurolog
+6909	Durere redusă și tolerează lichide
+6910	Examen normal repetat
+6911	Medicația de criză ≤ 2 zile pe săptămână
+6912	Știe când să revină
+6913	fotofobie
+6914	aură
+6915	hemicranie
+6916	Cefalee în lovitură de trăsnet și semne de alarmă
+6917	Durere maximă în 1 min sau orice semn de alarmă
+6918	< 1 min
+6919	până la durerea maximă
+6920	cefalee nouă: gândește-te la arterita temporală
+6921	CT normal
+6922	nu închide cazul
+6923	Angio-CT de cap și gât, fază venoasă
+6924	Puncție lombară dacă CT e negativ și au trecut peste 6 h
+6925	VSH și CRP dacă are peste 50
+6926	Carboxihemoglobină dacă sunt mai mulți bolnavi
+6927	Și disecția, tromboza venoasă și vasoconstricția au CT normal.
+6928	Treci prin semnele de alarmă
+6929	Febră, deficit, edem papilar, cancer, HIV, sarcină sau lăuzie, anticoagulante, efort.
+6930	Febră sau redoare de ceafă: nu aștepta
+6931	Ceftriaxonă · 2 g i.v.
+6932	Vancomicină · 25-30 mg/kg i.v.
+6933	Dexametazona înainte sau odată cu antibioticul. Ceftriaxonă în 30 min, vancomicină cu 15 mg/min sau mai lent. Peste 50 sau imunosupresat: ampicilină 2 g i.v.
+6934	Peste 50 cu durere la mestecat sau pierdere de vedere
+6935	Metilprednisolon · 1 g i.v.
+6936	Prednison · 60 mg p.o.
+6937	Pierdere de vedere: i.v. în 250 ml în ≥ 1 h, zilnic timp de 3 zile. Altfel oral.
+6938	Tromboză venoasă confirmată
+6939	Și dacă infarctul e hemoragic. La 24 h dacă clearance-ul e sub 30 ml/min.
+6940	În 15 min. Fără triptani până excluzi vasoconstricția.
+6941	Externare pentru că a mers analgezia
+6942	Să aștepți biopsia ca să dai corticoizi
+6943	Să ratezi glaucomul acut: uită-te la ochi
+6944	Cefalee postpartum numită cefalee de tensiune
+6945	Sânge, disecție sau tromboză → neurochirurg sau echipa de AVC
+6946	Pierdere de vedere → oftalmolog acum
+6947	Cauza numită sau exclusă
+6948	Fund de ochi și câmp vizual
+6949	Instrucțiuni clare de revenire
+6950	cefalee bruscă
+6951	arterită temporală
+6952	disecție
+6953	tromboză venoasă
+6954	SVCR
+6955	Vertij acut
+6956	E urechea sau cerebelul?
+6957	HINTS
+6958	doar cu nistagmus prezent acum
+6959	pozițional: Dix-Hallpike
+6960	Nu poate merge
+6961	gândește-te la AVC
+6962	Continuu sau în crize? Ce îl declanșează?
+6963	Mers: poate sta în șezut și merge singur?
+6964	Continuu cu nistagmus: HINTS
+6965	Crize la schimbarea poziției: Dix-Hallpike
+6966	În vertijul continuu, un test de impuls cefalic normal e semnul rău.
+6967	Vreun semn central?
+6968	Impuls cefalic normal, nistagmus care își schimbă direcția, deviație verticală, surditate nouă, deficit sau nu poate merge: tratează ca AVC.
+6969	Pozițional, canal posterior
+6970	Manevra Epley pe partea afectată. Repetă dacă persistă. Fără medicamente.
+6971	Vărsături și greață
+6972	Alege unul. Ondansetron în 2-5 min. Metoclopramid în 15 min.
+6973	Vertij continuu, ameliorare scurtă
+6974	Dimenhidrinat · 50 mg i.v. sau i.m.
+6975	Diazepam · 5 mg p.o.
+6976	I.v. în 10 ml ser fiziologic în 2 min. Maximum 2-3 zile: întârzie compensarea.
+6977	Nevrită vestibulară în primele 72 h
+6978	Prednison · 60 mg p.o. zilnic
+6979	5 zile, apoi scade în 5. Dovezi slabe: decide cu pacientul.
+6980	CT nativ ca să excluzi AVC posterior: le ratează pe cele mai multe
+6981	HINTS la un pacient fără vertij sau nistagmus în acel moment
+6982	Săptămâni de sedative
+6983	Externarea cuiva care nu poate merge
+6984	Orice semn central → RMN cu difuzie și angiografie, neurolog
+6985	Surditate bruscă → întâi AVC, apoi ORL
+6986	Merge fără ajutor
+6987	HINTS sau Dix-Hallpike notat
+6988	Fără condus cât are simptome
+6989	amețeală
+6990	VPPB
+6991	nevrită vestibulară
+6992	nistagmus
+6993	AVC cerebelos
+6994	Slăbiciune ascendentă cu reflexe slabe sau absente
+6995	< 20 ml/kg
+6996	capacitate vitală: intubează
+6997	0,4 g/kg
+6998	IVIG zilnic timp de 5 zile
+6999	4 săptămâni
+7000	vârful slăbiciunii
+7001	Capacitate vitală și presiune inspiratorie acum, apoi la 4-6 h
+7002	Reflexe, flexia gâtului, deglutiție, mers
+7003	Potasiu, magneziu, fosfat, CK
+7004	Puncție lombară: proteine mari, celule puține
+7005	Saturația normală liniștește fals: scade ultima.
+7006	Poate respira?
+7007	Capacitate vitală sub 20 ml/kg, presiune inspiratorie mai slabă de -30 cmH2O, expiratorie sub 40 sau scădere de 30%: intubație electivă.
+7008	Intubație
+7009	Pregătit pentru variații mari de TA: scade doza de ketamină dacă e instabil.
+7010	Nu poate merge singur, primele 2 săptămâni
+7011	Imunoglobulină · 0,4 g/kg/zi i.v.
+7012	Timp de 5 zile, start lent. Plasmafereza (4-5 ședințe, până la 4 săptămâni) e echivalentă.
+7013	Previne și alină
+7014	Enoxaparină · 40 mg s.c. zilnic
+7015	Gabapentin · 300 mg p.o. la 8 h
+7016	Durerea neuropată e frecventă. Ajustează-le pe ambele în insuficiență renală.
+7017	TA sau ritm instabil
+7018	Doze mici de medicamente cu acțiune scurtă. Bradicardie la aspirație: atropină 0,5-1 mg i.v.
+7019	Succinilcolină: hiperpotasemie fatală
+7020	Corticoizi: nu ajută
+7021	Să aștepți puncția lombară: proteinele pot fi normale în prima săptămână
+7022	Plasmafereză urmată de IVIG
+7023	Capacitate vitală în scădere, slăbiciune facială sau de deglutiție, disautonomie → ATI
+7024	Orice suspiciune → neurolog și internare
+7025	Capacitate vitală notată la 4-6 h
+7026	Deglutiție evaluată
+7027	EKG și TA continuu
+7028	Nivel senzitiv sau sfincterian → RMN medular
+7029	paralizie ascendentă
+7030	areflexie
+7031	slăbiciune
+7032	furnicături
+7033	postinfecțios
+7034	Criză miastenică
+7035	Miastenie cu insuficiență respiratorie sau de deglutiție
+7036	capacitate vitală: ATI
+7037	< 15 ml/kg
+7038	2 g/kg
+7039	IVIG total, în 2-5 zile
+7040	Capacitate vitală și presiune inspiratorie la 2-4 h
+7041	Flexia gâtului, numără până la 20 într-o respirație, deglutiție
+7042	Gazometrie: creșterea CO2 e tardivă
+7043	Declanșator: infecție, medicament nou, operație
+7044	Pacientul pare calm pentru că mușchii feței nu exprimă suferința.
+7045	Susține devreme respirația
+7046	Ridică-l în șezut, aspirație, VNI înainte ca CO2 să depășească 45 mmHg dacă secrețiile sunt controlate. Intubează electiv.
+7047	Rocuroniu · 0,6 mg/kg i.v.
+7048	Rocuroniu la jumătate din doza obișnuită: foarte sensibil și prelungit. Antagonizare: sugammadex 2-4 mg/kg i.v.
+7049	Oprește piridostigmina
+7050	Cât e intubat sau plin de secreții. Reia când se ameliorează.
+7051	Imunoterapie rapidă, alege una
+7052	Plasmafereză · 5 ședințe
+7053	Imunoglobulină · 0,4 g/kg/zi i.v., 5 zile
+7054	Plasmafereza acționează mai repede. Ritm inițial lent la IVIG.
+7055	Tratează infecția
+7056	În 100 ml în 30 min. Alege medicamente care nu blochează joncțiunea neuromusculară.
+7057	Fluorochinolone, macrolide, aminoglicozide, magneziu i.v., betablocante: insuficiență respiratorie
+7058	Corticoizi în doze mari fără cale aeriană securizată
+7059	Să te bazezi pe SpO2 sau gazometrie
+7060	Succinilcolină în doză normală: răspuns imprevizibil
+7061	Capacitate vitală sub 20 ml/kg sau deglutiție slabă → ATI
+7062	Orice criză → neurolog pentru plasmafereză sau IVIG
+7063	Evoluția capacității vitale
+7064	Medicamentele noi revizuite unul câte unul
+7065	Nimic per os dacă înghite prost
+7066	ptoză
+7067	diplopie
+7068	disfagie
+7069	miastenia gravis
+7070	Compresie medulară acută
+7071	Picioare slăbite, nivel senzitiv, retenție sau anestezie în șa
+7072	16 mg
+7073	dexametazonă dacă e metastatică
+7074	> 200 ml
+7075	reziduu: suspectează coada de cal
+7076	Toată coloana
+7077	RMN, nu doar nivelul dureros
+7078	RMN de coloană completă, de urgență
+7079	Reziduu vezical, sensibilitate perineală, tonus anal
+7080	Ora exactă când au slăbit picioarele
+7081	CRP, hemoculturi dacă are febră, INR
+7082	Cancer, droguri injectabile, anticoagulante
+7083	Cine intră în operație mergând iese mergând. Cine ajunge paralizat rar își revine.
+7084	Protejează coloana
+7085	Culcat, aliniat, dacă e instabilă sau traumatică. Sondă urinară dacă are retenție.
+7086	Metastază cu deficit
+7087	Dexametazonă · 16 mg p.o. sau i.v.
+7088	I.v. în 5 min. Apoi 16 mg zilnic în 1-2 prize până la operație sau radioterapie.
+7089	Abces epidural: culturi, apoi antibiotic
+7090	Ceftriaxonă · 2 g i.v. la 12 h
+7091	Vancomicină cu 15 mg/min sau mai lent. Ceftriaxonă în 30 min. Fără întârziere dacă are deficit sau sepsis.
+7092	Hematom epidural
+7093	Antagonizează imediat anticoagulantul și operează.
+7094	Morfină · 2-5 mg i.v.
+7095	Morfină la 5-10 min până la efect. Paracetamol în 15 min.
+7096	Să aștepți incontinența: e semn tardiv
+7097	RMN doar lombar la slăbiciune de picioare
+7098	Metilprednisolon în doze mari de rutină în traumă
+7099	Corticoizi înainte de biopsie dacă limfomul e probabil și nu are deficit
+7100	Compresie confirmată → chirurgie spinală acum
+7101	Metastatică → oncologie și radioterapie în aceeași zi
+7102	Forță, nivel și sfinctere notate cu ora
+7103	Vezică golită
+7104	RMN făcut sau transfer acceptat
+7105	coadă de cal
+7106	parapareză
+7107	retenție de urină
+7108	abces epidural
+7109	metastază
+7110	Hipertensiune intracraniană și herniere
+7111	Scade conștiența, pupilă dilatată, posturi patologice
+7112	Capul la 30°
+7113	gâtul drept, primul pas
+7114	0,5-1 g/kg
+7115	manitol
+7116	PaCO2 30-35
+7117	doar ca punte
+7118	Glasgow și pupile la 15 min
+7119	CT imediat ce calea aeriană e sigură
+7120	Sodiu, osmolalitate, glicemie, gazometrie
+7121	Coagulare și anticoagulante
+7122	Bradicardie cu hipertensiune și respirație neregulată: deja herniază.
+7123	Măsuri simple
+7124	Capul la 30°, gâtul pe linia mediană, slăbește gulerul și fixarea sondei. SpO2 ≥ 94%, TAs ≥ 110 mmHg.
+7125	Cale aeriană, Glasgow ≤ 8
+7126	Dacă TA e mică: ketamină 1-2 mg/kg i.v. în loc de propofol. Evită hipotensiunea.
+7127	Terapie osmotică, alege una
+7128	Manitol 20% · 0,5-1 g/kg i.v.
+7129	NaCl 3% · 250 ml i.v.
+7130	NaCl 23,4% · 30 ml i.v.
+7131	În 10-20 min. 23,4% doar pe cateter central. Dacă e hipotensiv, folosește ser hipertonic.
+7132	Pupila tot dilatată
+7133	Hiperventilează la PaCO2 30-35 mmHg doar în drum spre operație.
+7134	Edem tumoral
+7135	Apoi 4 mg la 6 h. Nu în AVC, hemoragie sau traumatism.
+7136	Puncție lombară înainte de CT
+7137	Soluții hipotone sau cu glucoză
+7138	Hiperventilație prelungită: provoacă ischemie
+7139	Nitroprusiat sau scăderea TA dintr-un reflex Cushing
+7140	Orice semn de herniere → neurochirurg acum, chiar înainte de rezultatul CT
+7141	Hidrocefalie → drenaj ventricular
+7142	Pupile reverificate după fiecare doză
+7143	Sodiu sub 155-160 mEq/l
+7144	TAM ≥ 80 mmHg
+7145	Diureză pe sondă după manitol
+7146	herniere
+7147	reflex Cushing
+7148	Comă de cauză necunoscută
+7149	Glasgow ≤ 8 fără o cauză clară
+7150	în primul minut
+7151	Pupile
+7152	structurală sau toxică?
+7153	Bazilara
+7154	AVC-ul care se ratează
+7155	Pupile, poziția ochilor, răspuns pe fiecare parte
+7156	Gazometrie cu CO și lactat, sodiu, calciu, amoniac
+7157	EKG: QRS și QT
+7158	CT plus angio-CT
+7159	CT normal: artera bazilară, status nonconvulsiv, toxic, infecție.
+7160	ABC și gât
+7161	Oxigen, temperatură, guler dacă e posibil traumatism.
+7162	Ce poate fi reversat acum
+7163	Naloxonă · 0,04-0,4 mg i.v.
+7164	Tiamină · 200 mg i.v.
+7165	Glucoză dacă glicemia e sub 60 mg/dl (3,3 mmol/l). Naloxonă la 2-3 min dacă respiră rar. Tiamină în 100 ml în 30 min.
+7166	Nu își protejează calea aeriană
+7167	Notează examenul neurologic înainte de curarizare.
+7168	Febră sau fără explicație
+7169	Aciclovir · 10 mg/kg i.v.
+7170	Întâi dexametazonă 10 mg i.v. Ceftriaxonă în 30 min, aciclovir în 1 h, vancomicină cu 15 mg/min sau mai lent. Peste 50: adaugă ampicilină 2 g i.v.
+7171	Deviația ochilor sau fasciculații subtile
+7172	În 2 min. Tratează ca status și cere EEG.
+7173	Flumazenil ca test: convulsii
+7174	Să dai vina pe alcool fără CT sau glicemie
+7175	CT cu cale aeriană neprotejată
+7176	Fără angio-CT la semne de trunchi cerebral
+7177	Ocluzie bazilară → centru de trombectomie
+7178	Masă sau herniere → neurochirurg
+7179	Fără cauză → ATI, puncție, EEG
+7180	Anamneză: medicamente, droguri, când a fost văzut bine
+7181	Cauza sau planul scris
+7182	inconștient
+7183	nu răspunde
+7184	Glasgow mic
+7185	stupor
+7186	supradozaj
+7187	Paralizie Bell
+7188	Toată jumătatea feței, inclusiv fruntea
+7189	Fruntea
+7190	afectată: periferică
+7191	ca să începi corticoizii
+7192	Ochiul
+7193	e ce se pierde
+7194	Poate încreți fruntea și închide ochiul?
+7195	Restul examenului neurologic, inclusiv mersul
+7196	Caută vezicule în ureche și pe palat
+7197	Glicemie dacă e diabetic
+7198	Debut: în ore, nu în luni
+7199	Dacă fruntea e cruțată, e AVC până la proba contrarie.
+7200	Confirmă că e periferică și izolată
+7201	Orice slăbiciune de membre, diplopie, vertij sau dizartrie: protocol AVC.
+7202	Corticoid în primele 72 h
+7203	5 zile, apoi scade cu 10 mg pe zi (10 zile în total). Alternativă: prednisolon 50 mg p.o. zilnic timp de 10 zile.
+7204	Paralizie severă sau completă: adaugă antiviral
+7205	Valaciclovir · 1 g p.o. la 8 h
+7206	7 zile. Niciodată singur. Ajustează în insuficiență renală.
+7207	Vezicule sau otalgie severă (Ramsay Hunt)
+7208	7-10 zile, control ORL.
+7209	Protejează ochiul
+7210	Lacrimi artificiale la 1-2 h ziua, unguent și bandă adezivă noaptea, ochelari afară.
+7211	Să uiți protecția ochiului: ulcer cornean
+7212	Antiviral fără corticoid
+7213	Să nu verifici glicemia la diabetici sub corticoizi
+7214	Să numești Bell o paralizie lent progresivă sau bilaterală
+7215	Ochi roșu sau dureros → oftalmolog în 24 h
+7216	Bilaterală, recurentă sau cu alți nervi → neurolog
+7217	Restul examenului normal
+7218	Instrucțiuni pentru ochi date și înțelese
+7219	Control în 1-2 săptămâni
+7220	Fără recuperare la 3 luni → specialist
+7221	paralizie facială
+7222	nu poate închide ochiul
+7223	Ramsay Hunt
+7224	față căzută
+7225	Pacientul agitat
+7226	Pericol pentru sine sau alții, nu se calmează cu vorba
+7227	încearcă întâi să vorbești
+7228	și SpO2: mereu
+7229	reevaluează după fiecare doză
+7230	Glicemie, SpO2, temperatură, puls cât mai repede
+7231	Medical? Febră, dezorientare, funcții vitale anormale, peste 45 fără antecedente
+7232	Alcool, stimulante, sevraj
+7233	EKG după ce se calmează: QTc
+7234	Fără antecedente psihiatrice: cauză medicală până la proba contrarie.
+7235	Dezescaladează
+7236	Vorbește o singură persoană, la două lungimi de braț, ieșire liberă, oferă opțiuni. Paza să nu se vadă.
+7237	Acceptă medicație orală
+7238	Lorazepam · 1-2 mg p.o.
+7239	Olanzapină · 10 mg p.o.
+7240	Alege unul. Lorazepam: sevraj sau stimulante. Olanzapină: psihoză.
+7241	Refuză: intramuscular, alege unul
+7242	Droperidol · 5 mg i.m. + midazolam · 5 mg i.m.
+7243	Haloperidol · 5 mg i.m. + midazolam · 5 mg i.m.
+7244	Olanzapină · 10 mg i.m. singură
+7245	Repetă o dată după 15-20 min la nevoie (olanzapină: după 2 h). Peste 65 sau fragil: jumătate de doză sau mai puțin.

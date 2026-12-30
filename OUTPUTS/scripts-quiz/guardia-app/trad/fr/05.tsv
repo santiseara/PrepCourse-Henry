@@ -1,0 +1,301 @@
+2174	INR > 1,5 (grade III)
+2175	Plaquettes < 100000/mm³ (grade III)
+2176	Leucocytes > 18000/mm³ (grade II)
+2177	Masse palpable douloureuse de l'hypochondre droit (grade II)
+2178	Symptômes depuis > 72 h (grade II)
+2179	Inflammation locale marquée : gangrène, abcès, péritonite biliaire, forme emphysémateuse (grade II)
+2180	Grade I : légère
+2181	Antibiotiques et cholécystectomie laparoscopique précoce.
+2182	Grade II : modérée
+2183	Antibiotiques et cholécystectomie précoce en centre expérimenté. Drainage si chirurgie impossible.
+2184	Grade III : sévère
+2185	Suppléance d'organes, réanimation, antibiotiques à large spectre. Drainage ou chirurgie en urgence selon le terrain.
+2186	Les points ne sont qu'un code : toute défaillance d'organe = grade III, tout critère local sans défaillance d'organe = grade II.
+2187	MASCC
+2188	Neutropénie fébrile : risque faible ou élevé
+2189	Retentissement des symptômes
+2190	Symptômes sévères ou moribond
+2191	Symptômes modérés
+2192	Symptômes absents ou légers
+2193	PAS supérieure à 90 mmHg
+2194	Absence de BPCO
+2195	Tumeur solide, ou hémopathie sans antécédent d'infection fongique
+2196	Pas de déshydratation nécessitant une perfusion
+2197	Ambulatoire au début de la fièvre
+2198	Âge < 60 ans
+2199	Hospitaliser. Bêtalactamine antipseudomonas IV dans les 60 min : ne pas attendre les résultats.
+2200	Première dose aux urgences, observer ≥ 4 h. Traitement PO ambulatoire seulement si stable, entouré, proche d'un hôpital et avec accord de l'oncologue.
+2201	Ici, Oui est la bonne réponse. Le score ne remplace pas le jugement : neutropénie prévue > 7 jours, leucémie aiguë, pneumonie ou défaillance d'organe = haut risque quel que soit le total.
+2202	Score de Burch-Wartofsky
+2203	Probabilité de crise thyrotoxique
+2204	< 37,2 °C
+2205	37,2-37,7 °C
+2206	37,8-38,2 °C
+2207	38,3-38,8 °C
+2208	38,9-39,4 °C
+2209	39,5-39,9 °C
+2210	≥ 40 °C
+2211	Système nerveux central
+2212	Léger : agitation
+2213	Modéré : delirium, psychose, léthargie extrême
+2214	Sévère : convulsions ou coma
+2215	Digestif et foie
+2216	Diarrhée, nausées, vomissements ou douleur abdominale
+2217	Ictère inexpliqué
+2218	FC par min
+2219	Légère : œdèmes des pieds
+2220	Modérée : crépitants des deux bases
+2221	Sévère : OAP
+2222	Fibrillation atriale
+2223	Facteur déclenchant identifié
+2224	Crise peu probable
+2225	Chercher une autre cause. Traiter quand même la thyrotoxicose symptomatique.
+2226	Crise imminente
+2227	Hospitaliser et surveiller. Débuter le traitement si forte suspicion clinique.
+2228	Très évocateur de crise
+2229	Traiter maintenant sans attendre les hormones : bêtabloquant, antithyroïdien de synthèse, iode ≥ 1 h après, hydrocortisone. Réanimation.
+2230	Sensible mais non spécifique : le sepsis cote haut aussi.
+2231	Stade KDIGO de l'insuffisance rénale aiguë
+2232	Gravité de l'insuffisance rénale aiguë
+2233	Prendre le pire : créatinine ou diurèse
+2234	Aucun critère
+2235	Créatinine 1,5-1,9 fois la valeur de base, ou hausse ≥ 0,3 mg/dL [26,5 µmol/L] en 48 h, ou diurèse < 0,5 ml/kg/h pendant 6-12 h
+2236	Créatinine 2,0-2,9 fois la valeur de base, ou diurèse < 0,5 ml/kg/h pendant ≥ 12 h
+2237	Créatinine ≥ 3 fois la valeur de base ou ≥ 4,0 mg/dL [353,6 µmol/L], ou dialyse, ou diurèse < 0,3 ml/kg/h pendant ≥ 24 h, ou anurie ≥ 12 h
+2238	Pas d'insuffisance rénale aiguë
+2239	Recontrôler la créatinine à 24-48 h si exposition ou oligurie.
+2240	Stade 1
+2241	Trouver la cause, corriger la volémie, arrêter les néphrotoxiques, recontrôler la créatinine à 24 h.
+2242	Stade 2
+2243	Idem, plus hospitalisation, échographie, diurèse horaire, adaptation des doses.
+2244	Stade 3
+2245	Néphrologie maintenant. Vérifier les critères de dialyse en urgence : potassium, acidose, surcharge, urémie.
+2246	La hausse de 1,5 fois doit être connue ou présumée survenue dans les 7 derniers jours. Pour une créatinine ≥ 4,0 mg/dL, le critère de hausse aiguë doit aussi être rempli.
+2247	Douleur thoracique, faible risque
+2248	Alimentation : à jeun jusqu'à la deuxième troponine, puis repas léger
+2249	Surveillance : scope, PA et SpO2. Refaire l'ECG 12 dérivations à 1 h, 3 h et à toute nouvelle douleur
+2250	Abord IV : VVP obturée
+2251	Aspirine · 300 mg à croquer · PO · dose unique, sauf allergie ou hémorragie active
+2252	Paracétamol · 1 g · PO · toutes les 8 h si douleur pariétale
+2253	Biologie : troponine ultrasensible à 0 et 1-3 h, NFS, créatinine, ionogramme, glycémie
+2254	Imagerie : radio de thorax
+2255	Score HEART en fin d'observation : ___ points
+2256	M'appeler si : nouvelle douleur, modification du ST, troponine positive, PAS < 100 ou > 180 mmHg, pouls < 50 ou > 110/min
+2257	Diagnostic : douleur thoracique, faible risque de syndrome coronarien aigu. Score HEART ___
+2258	Ce qui a été fait : ___ ECG et ___ troponines, pas de signe d'infarctus. Radio de thorax : ___
+2259	Traitement à domicile : paracétamol 1 g toutes les 8 h si douleur, pendant ___ jours. Continuez vos médicaments habituels
+2260	Ne fumez pas. Évitez les efforts intenses jusqu'à votre consultation de suivi
+2261	Revenez immédiatement si : la douleur revient et dure plus de 10 minutes, irradie vers le bras, la mâchoire ou le dos, ou s'accompagne de sueurs, d'essoufflement ou d'un malaise
+2262	Suivi : médecin traitant ou cardiologue dans ___ jours (idéalement dans les 14). Apportez ce compte rendu et vos ECG
+2263	FA rapide, stable
+2264	Alimentation : repas léger si pas de cardioversion prévue, sinon à jeun
+2265	Surveillance : scope, PA toutes les 15 min pendant 1 h, puis toutes les heures. Objectif de FC au repos < 110/min
+2266	Abord IV : une VVP
+2267	Métoprolol · 5 mg · IV lent en 2 min · à répéter toutes les 5 min si besoin, maximum 15 mg. Pas si insuffisance cardiaque aiguë, asthme actif ou préexcitation
+2268	Si bêtabloquant contre-indiqué et FEVG > 40 % : diltiazem · 0,25 mg/kg · IV en 2 min · une fois, deuxième dose 0,35 mg/kg après 15 min. Jamais si préexcitation ni avec un bêtabloquant IV
+2269	Ensuite, si bêtabloquant non contre-indiqué : métoprolol tartrate · 25-50 mg · PO · toutes les 12 h
+2270	Apixaban · 5 mg · PO · toutes les 12 h si indiqué par le risque d'AVC. 2,5 mg si deux critères parmi : âge ≥ 80, poids ≤ 60 kg, créatinine ≥ 1,5 mg/dL [133 µmol/L]. Pas si valve mécanique ou rétrécissement mitral modéré à sévère : warfarine
+2271	Biologie : potassium, magnésium, créatinine, NFS, TSH, INR. Troponine si douleur thoracique ou ischémie à l'ECG
+2272	M'appeler si : PAS < 100 mmHg, douleur thoracique, dyspnée, FC > 130 ou < 50/min, QRS larges
+2273	Diagnostic : fibrillation atriale avec cœur rapide. Début : ___. CHA2DS2-VASc ___
+2274	Ce qui a été fait : ECG, prises de sang et médicaments pour ralentir le cœur. Fréquence à la sortie : ___ par minute
+2275	Traitement à domicile : métoprolol ___ mg toutes les 12 h
+2276	Anticoagulant : ___, dose ___, toutes les ___ h. Ne sautez aucune prise et ne l'arrêtez pas de vous-même. Évitez l'ibuprofène et les médicaments similaires
+2277	Revenez immédiatement si : faiblesse du visage, d'un bras ou d'une jambe, difficulté à parler, douleur dans la poitrine, malaise, essoufflement, selles noires ou saignement qui ne s'arrête pas
+2278	Suivi : cardiologue dans ___ jours (idéalement 7-10) avec échocardiographie
+2279	Alimentation : pauvre en sel
+2280	Activité : pièce calme, assis, pendant 30 min. Reprendre ensuite la PA aux deux bras avec un brassard adapté
+2281	Surveillance : PA toutes les 30 min, 3 fois. Pas de scope nécessaire
+2282	Abord IV : inutile
+2283	D'abord : traiter douleur, anxiété, rétention d'urine ou sevrage
+2284	Si traitement habituel oublié : donner la dose habituelle maintenant, PO
+2285	Si pas de traitement et suivi incertain : amlodipine · 5 mg · PO · une fois par jour. Pas de médicament IV rapide ni de nifédipine sublinguale
+2286	Examens : ECG, créatinine, potassium, BU si non faits récemment. Test de grossesse si possible
+2287	M'appeler si : céphalées avec confusion, perte de vision, douleur thoracique, dyspnée, déficit neurologique
+2288	Diagnostic : hypertension artérielle sans atteinte d'organe. Première PA ___ / ___, à la sortie ___ / ___
+2289	Ce qui a été fait : examen, ECG et ___. Aucune atteinte du cerveau, du cœur ou des reins
+2290	Traitement à domicile : ___ mg de ___ une fois par jour, à heure fixe. Ne l'arrêtez pas quand vous vous sentez bien
+2291	Mesurez votre tension au repos une fois par jour et notez-la. Un chiffre élevé sans symptôme n'est pas une urgence
+2292	Revenez immédiatement si : douleur dans la poitrine, essoufflement, mal de tête brutal et intense, perte de la vue, confusion, ou faiblesse du visage, d'un bras ou d'une jambe
+2293	Suivi : médecin traitant dans ___ jours (idéalement dans les 7) pour adapter le traitement
+2294	Syncope vasovagale, faible risque
+2295	Alimentation : normale, 500 ml de boisson maintenant
+2296	Surveillance : scope pendant 2 h, constantes toutes les 30 min
+2297	PA et pouls couché puis après 1 et 3 min debout : ___
+2298	Abord IV : seulement si le patient ne peut pas boire
+2299	Si déshydraté et ne peut pas boire : NaCl 0,9 % · 500 ml · IV · en 30-60 min, une fois
+2300	Examens : ECG 12 dérivations, glycémie capillaire, test de grossesse si possible, hémoglobine si suspicion de saignement
+2301	Sur l'ECG, chercher : QT long, bloc, préexcitation, aspect de Brugada, hypertrophie, ischémie
+2302	Chercher les lésions dues à la chute. Si traumatisme crânien, appliquer la règle du scanner
+2303	M'appeler si : nouvelle syncope, pouls < 45 ou > 120/min, PAS < 90 mmHg, douleur thoracique, dyspnée, douleur abdominale ou dorsale
+2304	Diagnostic : syncope vasovagale (malaise vagal simple)
+2305	Ce qui a été fait : examen, ECG et glycémie. Aucun signe de problème cardiaque
+2306	Traitement à domicile : aucun médicament. Buvez environ 2 litres par jour sauf maladie du cœur ou des reins. Levez-vous lentement
+2307	En cas de vertige, de chaleur ou de sueurs : allongez-vous aussitôt et surélevez les jambes, ou asseyez-vous, croisez les jambes et contractez-les
+2308	Revenez immédiatement si : vous perdez connaissance à l'effort ou allongé, sans prévenir, avec douleur dans la poitrine ou palpitations, ou si vous vous blessez
+2309	Ne conduisez pas tant qu'on ne vous a pas dit que c'est sans danger. Respectez la réglementation locale
+2310	Suivi : médecin traitant dans ___ jours
+2311	Insuffisance cardiaque aiguë, stabilisée, hospitalisée
+2312	Alimentation : pauvre en sel. Boissons : ___ L par jour
+2313	Position : assis à 45°. Poids quotidien et bilan entrées-sorties strict
+2314	Surveillance : scope et SpO2 en continu, PA toutes les heures pendant 6 h, puis toutes les 4 h. Objectif SpO2 92-96 % (88-92 % si risque d'hypercapnie)
+2315	Abord IV : VVP obturée, pas de perfusion d'entretien
+2316	Furosémide · 40 mg si pas de diurétique au long cours, ou 1-2 fois la dose orale quotidienne habituelle · IV · toutes les 12 h. Si diurèse < 100 ml/h les 6 premières heures, doubler la dose
+2317	Énoxaparine · 40 mg · SC · toutes les 24 h (20-30 mg selon le protocole local si ClCr < 30 ml/min)
+2318	Poursuivre le bêtabloquant habituel sauf choc ou bradycardie. Pas d'AINS
+2319	Biologie : peptide natriurétique (BNP), troponine, créatinine, sodium, potassium maintenant. Refaire créatinine et ionogramme toutes les 24 h
+2320	Examens : ECG, radio de thorax ou échographie pulmonaire, échocardiographie dans les 48 h
+2321	M'appeler si : PAS < 90 mmHg, SpO2 < 90 %, FR > 25/min, diurèse < 50 ml/h, potassium < 3,5 ou > 5,5 mEq/L
+2322	Diagnostic : insuffisance cardiaque aiguë. Cause : ___. Fraction d'éjection ___ %
+2323	Ce qui a été fait : diurétiques, oxygène et ___. Poids de sortie : ___ kg
+2324	Traitement à domicile : furosémide ___ mg toutes les ___ h. Autres médicaments : ___
+2325	Pesez-vous chaque matin. Mangez sans ajouter de sel. Ne prenez ni ibuprofène, ni diclofénac, ni naproxène
+2326	Revenez immédiatement si : vous ne pouvez pas respirer allongé, vous vous réveillez essoufflé, douleur dans la poitrine ou malaise
+2327	Appelez votre médecin si : vous prenez plus de 2 kg en 3 jours ou vos jambes gonflent
+2328	Suivi : cardiologue dans ___ jours (idéalement dans les 7) avec créatinine et potassium
+2329	Crise d'asthme avec bonne réponse
+2330	Alimentation : normale, boissons
+2331	Position : assis. Oxygène pour SpO2 93-95 %
+2332	Surveillance : SpO2 en continu, pouls et FR toutes les 20 min la première heure, DEP avant traitement et à 1 h
+2333	Abord IV : seulement si sévère ou sans amélioration
+2334	Salbutamol · 4-10 bouffées avec chambre, ou 2,5-5 mg en nébulisation · inhalé · toutes les 20 min pendant 1 h, puis toutes les 1-4 h
+2335	Ipratropium · 0,5 mg en nébulisation · inhalé · toutes les 20 min, 3 doses, si sévère
+2336	Prednisone · 50 mg · PO · une fois par jour pendant 5-7 jours, première dose en moins de 1 h
+2337	Si sévère et sans réponse à 1 h : sulfate de magnésium · 2 g dans 100 ml de NaCl 0,9 % · IV · en 20 min, une fois
+2338	Radio de thorax seulement si fièvre, signes unilatéraux ou mauvaise réponse. Pas de sédatifs. Pas d'antibiotique systématique
+2339	M'appeler si : somnolence, silence auscultatoire, SpO2 < 92 % sous oxygène, FR > 30/min, PaCO2 normale ou élevée
+2340	Diagnostic : crise d'asthme. DEP à la sortie ___ % de la théorique. SpO2 ___ % en air ambiant
+2341	Ce qui a été fait : bronchodilatateurs inhalés et corticoïdes, avec amélioration après ___ h d'observation
+2342	Traitement à domicile : prednisone 50 mg chaque matin pendant encore ___ jours (5-7 au total). Arrêt sans décroissance
+2343	Inhalateur quotidien : ___ (doit contenir un corticoïde inhalé), ___ bouffées toutes les ___ h, même quand vous allez bien. Technique d'inhalation vérifiée : ___
+2344	Inhalateur de secours : ___, seulement en cas de symptômes
+2345	Revenez immédiatement si : vous avez besoin de l'inhalateur de secours plus souvent que toutes les 4 heures, vous ne pouvez pas dire une phrase entière, ou vos lèvres deviennent bleues
+2346	Suivi : médecin traitant dans 2-7 jours. Ne fumez pas et évitez ___
+2347	Exacerbation de BPCO, modérée
+2348	Alimentation : normale, petits repas
+2349	Oxygène au masque Venturi 24-28 % ou aux lunettes 1-2 L/min. Objectif SpO2 88-92 %
+2350	Surveillance : SpO2 en continu, FR et conscience toutes les 30 min pendant 2 h, puis toutes les 4 h
+2351	Salbutamol · 2,5-5 mg en nébulisation à l'air · inhalé · toutes les 4 h, et toutes les 20-30 min au début si besoin
+2352	Ipratropium · 0,5 mg en nébulisation · inhalé · toutes les 6 h
+2353	Prednisone · 40 mg · PO · une fois par jour pendant 5 jours
+2354	Si crachats plus purulents : amoxicilline-acide clavulanique · 875/125 mg · PO · toutes les 12 h pendant 5 jours. Allergie à la pénicilline : doxycycline · 100 mg · PO · toutes les 12 h pendant 5 jours
+2355	Examens : gaz du sang artériels ou veineux, radio de thorax, ECG, NFS, créatinine, ionogramme. Refaire les gaz 30-60 min après tout changement d'oxygène
+2356	M'appeler si : somnolence, pH < 7,35 avec PaCO2 > 45 mmHg, FR > 25/min après traitement, SpO2 < 88 %
+2357	Diagnostic : exacerbation de BPCO. SpO2 à la sortie ___ % sous ___
+2358	Ce qui a été fait : bronchodilatateurs inhalés, corticoïdes et ___. Radio de thorax : ___
+2359	Traitement à domicile : prednisone 40 mg chaque matin jusqu'au ___ (5 jours au total). Antibiotique : ___ jusqu'au ___
+2360	Inhalateurs : ___, ___ bouffées toutes les ___ h. Inhalateur de secours : ___ bouffées toutes les 4-6 h si essoufflement. Technique vérifiée : ___
+2361	Revenez immédiatement si : vous êtes plus essoufflé, somnolent ou confus, vos lèvres sont bleues ou vous avez une douleur dans la poitrine
+2362	Arrêter de fumer est le traitement le plus utile. Demandez-nous de l'aide. Vaccins à faire : ___
+2363	Suivi : médecin traitant ou pneumologue dans ___ jours (idéalement dans les 7-14)
+2364	Pneumonie communautaire, service
+2365	Alimentation : normale selon tolérance, bien boire
+2366	Oxygène si SpO2 < 92 %. Objectif 92-96 % (88-92 % si risque d'hypercapnie)
+2367	Surveillance : constantes et SpO2 toutes les 4 h
+2368	Abord IV : VVP obturée. Perfusion seulement si déshydratation
+2369	Ceftriaxone · 1-2 g dans 100 ml de NaCl 0,9 % · IV en 30 min · toutes les 24 h
+2370	Azithromycine · 500 mg · PO · toutes les 24 h pendant 3 jours. Vérifier d'abord le QT. Alternative : doxycycline · 100 mg · PO · toutes les 12 h
+2371	Paracétamol · 1 g · PO · toutes les 8 h si fièvre ou douleur
+2372	Énoxaparine · 40 mg · SC · toutes les 24 h si mobilité réduite et pas de risque hémorragique (adapter si ClCr < 30 ml/min)
+2373	Examens : radio de thorax, NFS, créatinine, ionogramme, glycémie, test grippe et COVID-19. Hémocultures si sévère ou risque de bactérie résistante
+2374	M'appeler si : SpO2 < 90 %, FR ≥ 30/min, PAS < 90 mmHg, confusion
+2375	Diagnostic : pneumonie communautaire. CURB-65 ___. SpO2 à la sortie ___ % en air ambiant
+2376	Ce qui a été fait : radio de thorax, prises de sang et antibiotiques pendant ___ jours
+2377	Traitement à domicile : ___ mg de ___ toutes les ___ h jusqu'au ___. Allez au bout même si vous vous sentez mieux. Total : au moins 5 jours
+2378	Paracétamol 1 g toutes les 8 h si fièvre ou douleur. Reposez-vous et buvez. La toux et la fatigue peuvent durer plusieurs semaines
+2379	Revenez immédiatement si : essoufflement, confusion, douleur dans la poitrine, impossibilité de boire, ou fièvre persistante après 3 jours d'antibiotique
+2380	Suivi : médecin traitant dans ___ jours (idéalement 2-3 si traité à domicile). Radio de thorax à 6-8 semaines si vous fumez ou avez plus de 50 ans
+2381	Embolie pulmonaire, faible risque, sortie précoce
+2382	Alimentation : normale
+2383	Surveillance : scope et SpO2 en continu, PA toutes les heures. Objectif SpO2 ≥ 92 %
+2384	Apixaban · 10 mg · PO · toutes les 12 h pendant 7 jours, puis 5 mg toutes les 12 h
+2385	Alternative : rivaroxaban · 15 mg en mangeant · PO · toutes les 12 h pendant 21 jours, puis 20 mg une fois par jour
+2386	Pas si grossesse, insuffisance rénale sévère ou syndrome des antiphospholipides : énoxaparine · 1 mg/kg · SC · toutes les 12 h (toutes les 24 h si ClCr < 30 ml/min) et demander avis
+2387	Paracétamol · 1 g · PO · toutes les 8 h si douleur pleurale. Pas d'AINS
+2388	Biologie : NFS, créatinine, bilan hépatique, INR, troponine. Test de grossesse si possible
+2389	Avant la sortie : sPESI ___ (doit être 0), pas de dysfonction VD, pas de risque hémorragique, comprimés en main
+2390	M'appeler si : pouls > 110/min, PAS < 100 mmHg, SpO2 < 90 %, syncope, tout saignement
+2391	Diagnostic : embolie pulmonaire (caillot de sang dans le poumon), faible risque. sPESI ___
+2392	Ce qui a été fait : scanner et prises de sang. Anticoagulant débuté le ___ à ___
+2393	Traitement à domicile : apixaban 10 mg toutes les 12 h jusqu'au ___ (7 jours), puis 5 mg toutes les 12 h pendant au moins 3 mois
+2394	Ne sautez jamais une prise. Ne prenez ni aspirine, ni ibuprofène, ni médicament similaire sauf avis de votre médecin
+2395	Revenez immédiatement si : essoufflement plus marqué, malaise, douleur dans la poitrine, vomissement ou crachat de sang, selles noires, ou coup sur la tête
+2396	Prévenez tout médecin et dentiste que vous prenez un anticoagulant. Prévenez-nous aussitôt si vous pensez être enceinte
+2397	Suivi : appel ou consultation dans ___ jours (idéalement dans les 7) et spécialiste à 3 mois
+2398	Menace de fausse couche, stable
+2399	Alimentation : à jeun jusqu'à la confirmation échographique d'une grossesse intra-utérine, puis normale
+2400	Surveillance : PA et pouls toutes les 30 min. Compter les protections
+2401	Abord IV : une VVP si saignement plus abondant que des règles
+2402	Paracétamol · 1 g · PO · toutes les 8 h si douleur. Pas d'AINS
+2403	Si grossesse intra-utérine confirmée, saignement et antécédent de fausse couche : progestérone micronisée · 400 mg · vaginal · toutes les 12 h, jusqu'à 16 SA révolues si activité cardiaque confirmée
+2404	Examens : échographie endovaginale, hCG quantitatif, NFS, groupe sanguin et Rh
+2405	Si Rh négatif : immunoglobulines anti-D selon le terme et le protocole local. Les recommandations divergent avant 12 SA
+2406	Examen au spéculum : origine et abondance du saignement, col ouvert ou fermé : ___
+2407	M'appeler si : plus de 2 protections trempées par heure pendant 2 heures, PAS < 100 mmHg, pouls > 100/min, douleur intense ou latéralisée, syncope, pas de grossesse visible dans l'utérus
+2408	Diagnostic : menace de fausse couche à ___ SA. Groupe sanguin ___ Rh ___
+2409	Ce qui a été fait : l'échographie a montré une grossesse dans l'utérus, battements cardiaques : ___. hCG : ___. Anti-D administré : ___
+2410	Traitement à domicile : paracétamol 1 g toutes les 8 h si douleur. Progestérone : ___. Acide folique 0,4 mg une fois par jour
+2411	Le repos strict au lit n'évite pas une fausse couche. Vous n'avez rien fait de mal et une activité normale est sans danger
+2412	Revenez immédiatement si : vous trempez plus de 2 protections par heure pendant 2 heures, malaise, forte douleur au ventre ou à l'épaule, ou fièvre
+2413	Suivi : gynécologue et échographie de contrôle dans ___ jours (7-14)
+2414	Anaphylaxie, résolue, en observation
+2415	Alimentation : à jeun pendant 2 h, puis léger. Éviter le déclencheur : ___
+2416	Position : allongé, jambes surélevées. Ne pas se lever ni marcher avant stabilisation
+2417	Surveillance : scope, SpO2 et PA toutes les 15 min pendant 1 h, puis toutes les 30 min. Observer ≥ 6 h (≥ 12 h si sévère, 2 doses d'adrénaline ou plus, asthme ou antécédent de réaction biphasique)
+2418	Abord IV : une VVP de gros calibre
+2419	Si les symptômes reviennent : adrénaline 1 mg/ml · 0,5 mg (0,5 ml) · IM face externe de la cuisse · immédiatement, à répéter toutes les 5 min. La garder au lit du patient
+2420	Si hypotension : NaCl 0,9 % ou cristalloïde balancé · 500-1000 ml · IV · rapide, une fois puis réévaluer
+2421	Si prurit ou urticaire : cétirizine · 10 mg · PO · une fois par jour. Jamais à la place de l'adrénaline
+2422	Si asthme : salbutamol · 2,5-5 mg en nébulisation · inhalé, et prednisone · 50 mg · PO · une fois
+2423	Biologie : tryptase dès que possible, idéalement dans les 2 h et au plus tard à 4 h, si disponible
+2424	M'appeler si : voix rauque, stridor, sibilants, vomissements, vertiges, PAS < 90 mmHg
+2425	Diagnostic : anaphylaxie. Déclencheur suspecté : ___
+2426	Ce qui a été fait : adrénaline ___ doses et observation pendant ___ heures sans retour des symptômes
+2427	Traitement à domicile : cétirizine 10 mg une fois par jour pendant ___ jours si démangeaisons
+2428	Stylo auto-injecteur d'adrénaline 0,3 mg : ayez-en toujours 2 sur vous. En cas de gêne respiratoire, gonflement de la gorge, vertige ou vomissements répétés : injectez dans la face externe de la cuisse, allongez-vous et appelez une ambulance
+2429	Entraînement avec un stylo factice : ___. Ne mangez, ne prenez et ne touchez plus ___ avant d'avoir vu le spécialiste
+2430	Revenez immédiatement si : un symptôme revient, même léger. Cela peut arriver dans les 72 heures
+2431	Suivi : allergologue dans ___ semaines
+2432	Péricardite aiguë, faible risque
+2433	Activité : repos. Pas d'exercice
+2434	Surveillance : scope pendant 4-6 h, PA toutes les heures
+2435	Ibuprofène · 600 mg en mangeant · PO · toutes les 8 h. Alternative : aspirine · 750-1000 mg · PO · toutes les 8 h (préférée après un infarctus du myocarde)
+2436	Colchicine · 0,5 mg toutes les 12 h si ≥ 70 kg, 0,5 mg toutes les 24 h si < 70 kg · PO · sans dose de charge. Éviter si insuffisance rénale sévère ou clarithromycine
+2437	Oméprazole · 20 mg · PO · toutes les 24 h
+2438	Examens : ECG, troponine, CRP, NFS, créatinine, radio de thorax, échocardiographie
+2439	M'appeler si : température > 38 °C, PAS < 100 mmHg, turgescence jugulaire, dyspnée, troponine élevée, épanchement > 20 mm
+2440	Diagnostic : péricardite aiguë (inflammation de l'enveloppe du cœur), faible risque
+2441	Ce qui a été fait : ECG, prises de sang et échocardiographie. Épanchement : ___
+2442	Traitement à domicile : ibuprofène 600 mg toutes les 8 h en mangeant pendant 1-2 semaines, puis baissez la dose selon votre médecin. Oméprazole 20 mg une fois par jour
+2443	Colchicine 0,5 mg toutes les ___ h pendant 3 mois. Elle évite les rechutes. Arrêtez et appelez en cas de diarrhée importante
+2444	Pas de sport ni d'effort intense avant l'accord de votre médecin, en général au moins 4 semaines et avec des examens normaux
+2445	Revenez immédiatement si : essoufflement, malaise, fièvre au-dessus de 38 °C ou douleur qui ne s'améliore pas en 7 jours
+2446	Suivi : cardiologue dans ___ jours (idéalement 7) avec CRP
+2447	Hypoglycémie sévère, récupérée
+2448	Alimentation : dès que réveillé et capable d'avaler, 15-20 g de sucre rapide, puis repas complet avec féculents
+2449	Surveillance : glycémie capillaire toutes les 15 min jusqu'à > 100 mg/dL [5,6 mmol/L] deux fois, puis toutes les heures pendant 4 h. Plus longtemps si insuline lente
+2450	Abord IV : une bonne VVP. Ne pas la retirer avant la sortie
+2451	Si glycémie < 70 mg/dL [3,9 mmol/L] et déglutition impossible : glucose · 25 g (250 ml à 10 % ou 50 ml à 50 %) · IV · en 10-15 min, à répéter si besoin
+2452	Sans abord IV : glucagon · 1 mg · IM · une fois
+2453	Dénutrition ou alcool : thiamine · 200-300 mg · IV dans 100 ml en 30 min · une fois, sans retarder le glucosé
+2454	Si due à un sulfamide hypoglycémiant : octréotide · 50 mcg · SC · toutes les 6-8 h, perfusion de glucosé 10 % et hospitaliser ≥ 24 h
+2455	Arrêter maintenant : ___ (insuline ou comprimé responsable). Revoir la dose avant la reprise
+2456	Biologie : créatinine, ionogramme, bilan hépatique, NFS. Chercher infection, surdosage, repas sauté
+2457	M'appeler si : glycémie < 70 mg/dL [3,9 mmol/L] de nouveau, somnolence, convulsions, déficit neurologique
+2458	Diagnostic : hypoglycémie sévère (manque de sucre dans le sang). Valeur la plus basse ___ , à la sortie ___
+2459	Ce qui a été fait : glucose IV et observation pendant ___ heures. Cause probable : ___
+2460	Traitement à domicile, nouvelle dose : insuline ou comprimé ___, dose ___. Arrêté : ___
+2461	Mesurez votre glycémie avant chaque repas, au coucher et avant de conduire pendant les ___ prochains jours. Ne sautez pas de repas et ne buvez pas d'alcool
+2462	En dessous de 70 mg/dL [3,9 mmol/L] : 3-4 comprimés de glucose ou un demi-verre de jus, mesurez de nouveau après 15 minutes et recommencez si c'est encore bas. Puis mangez
+2463	Revenez immédiatement si : elle ne remonte pas après 3 essais, ou en cas de confusion, malaise ou convulsions. Vos proches ne doivent rien vous donner à manger ou à boire si vous n'êtes pas réveillé
+2464	Suivi : votre diabétologue dans ___ jours (idéalement dans les 7). Glucagon à la maison : ___
+2465	Sevrage alcoolique, léger à modéré
+2466	Alimentation : normale, boissons. À jeun si somnolent
+2467	Environnement : pièce calme et bien éclairée. Prévention des chutes
+2468	Surveillance : constantes, SpO2 et CIWA-Ar toutes les heures jusqu'à < 10 deux fois, puis toutes les 4 h
+2469	Abord IV : une voie
+2470	Diazépam · 10 mg · PO · toutes les heures tant que CIWA-Ar ≥ 10. Réévaluer avant chaque dose, suspendre si somnolent
+2471	Sujet âgé, cirrhose ou maladie respiratoire : lorazépam · 1-2 mg · PO ou IV · à la place du diazépam
+2472	Thiamine · 200-300 mg dans 100 ml de NaCl 0,9 % · IV en 30 min · une fois par jour. Si confusion, ataxie ou signes oculaires : 500 mg toutes les 8 h
+2473	Sulfate de magnésium · 2 g dans 100 ml · IV en 1 h · si bas. Supplémenter le potassium si < 3,5 mEq/L
+2474	Biologie : glycémie, ionogramme, magnésium, phosphate, créatinine, bilan hépatique, NFS, INR. Scanner cérébral si traumatisme, signes focaux ou première crise

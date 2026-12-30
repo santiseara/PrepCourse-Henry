@@ -1,0 +1,1928 @@
+[
+{
+"id": "001",
+"sp": "cardio",
+"t": "Pierwsze 10 minut bólu w klatce",
+"s": "Zanim znana jest przyczyna: wykluczyć to, co zabija",
+"sev": "max",
+"k": [
+[
+"10 min",
+"na odczytanie pierwszego EKG"
+],
+[
+"5 zabójców",
+"zawał, aorta, ZP, odma, przełyk"
+],
+[
+"HEART ≤ 3",
+"małe ryzyko, jeśli troponina ujemna"
+]
+],
+"ask": [
+"12-odprowadzeniowe EKG w < 10 min; dodać V7-V9 i V3R-V4R, jeśli ściana dolna lub niejasne",
+"Troponina wysokiej czułości w 0 i po 1-3 h",
+"RTG klatki, ciśnienie na obu ramionach",
+"Morfologia, kreatynina, elektrolity, glikemia",
+"Echo przyłóżkowe, jeśli niestabilny"
+],
+"pearl": "Jedno prawidłowe EKG niczego nie wyklucza: powtarzać co 15-30 min, dopóki trwa ból.",
+"steps": [
+{
+"h": "Monitor i dostęp i.v.",
+"d": [
+"Tlen tylko przy SpO₂ < 90%"
+],
+"n": "Defibrylator przy łóżku."
+},
+{
+"h": "Prawdopodobny ostry zespół wieńcowy, rozwarstwienie mało prawdopodobne",
+"d": [
+"Aspiryna · 162-325 mg rozgryźć"
+],
+"n": "Pominąć tylko przy prawdziwej alergii lub dużym krwawieniu."
+},
+{
+"h": "Ból niedokrwienny, SBP ≥ 100",
+"d": [
+"Nitrogliceryna · 0,4 mg podjęzykowo"
+],
+"n": "Co 5 min, do 3 dawek."
+},
+{
+"h": "Ból się utrzymuje",
+"d": [
+"Morfina · 2-4 mg i.v. powoli"
+],
+"n": "Powtarzać co 5-15 min. Może opóźniać wchłanianie doustnych inhibitorów P2Y12."
+},
+{
+"h": "Uniesienie ST?",
+"d": [],
+"n": "Przejść do protokołu STEMI; nie czekać na troponinę."
+}
+],
+"warn": [
+"Azotany w zawale prawej komory lub po sildenafilu albo wardenafilu < 24 h, tadalafilu < 48 h: ciężka hipotensja",
+"Lek przeciwkrzepliwy przy rozdzierającym bólu promieniującym do pleców przed wykluczeniem rozwarstwienia",
+"Ulga po nitroglicerynie lub lekach zobojętniających nie wyklucza ostrego zespołu wieńcowego",
+"Wypis po jednej wczesnej troponinie"
+],
+"call": [
+"Uniesienie ST, wstrząs lub oporny ból → kardiolog i hemodynamika od razu",
+"Podejrzenie rozwarstwienia → angio-TK i chirurg"
+],
+"out": [
+"Drugie EKG porównane z pierwszym",
+"Wykonano seryjne troponiny",
+"Zapisano skalę HEART",
+"Ponownie oceniono parametry i ból"
+],
+"kw": [
+"ból w klatce piersiowej",
+"dławica",
+"ucisk w klatce",
+"troponina",
+"Skala HEART",
+"OZW"
+],
+"ref": "AHA/ACC 2021 Chest Pain, ESC 2023 ACS",
+"ecg": [
+[
+"Uniesienie ST",
+"stemi"
+],
+[
+"Obniżenie ST",
+"stdep"
+],
+[
+"Prawidłowe: powtórzyć",
+"normal"
+]
+]
+},
+{
+"id": "002",
+"sp": "cardio",
+"t": "STEMI",
+"s": "Przetrwałe uniesienie ST z objawami niedokrwienia",
+"sev": "max",
+"k": [
+[
+"≤ 90 min",
+"od pierwszego kontaktu do PCI"
+],
+[
+"≤ 120 min",
+"jeśli przekazany na PCI"
+],
+[
+"< 30 min",
+"do fibrynolizy, jeśli PCI późno"
+]
+],
+"ask": [
+"12-odprowadzeniowe EKG; V4R, V7-V9 przy ścianie dolnej",
+"Troponina: nie czekać na nią",
+"Morfologia, kreatynina, krzepnięcie",
+"Przeciwwskazania do fibrynolizy, godzina początku"
+],
+"pearl": "Zawał ściany tylnej: tylko obniżenie ST w V1-V3. Wykonać V7-V9.",
+"steps": [
+{
+"h": "Lek przeciwpłytkowy od razu",
+"d": [
+"Aspiryna · 162-325 mg rozgryźć"
+],
+"n": "Potem 75-100 mg raz na dobę."
+},
+{
+"h": "PCI dostępna na czas",
+"d": [
+"Tikagrelor · 180 mg p.o. lub prasugrel · 60 mg p.o.",
+"Heparyna · 70-100 j./kg i.v. w bolusie"
+],
+"n": "Lub klopidogrel 600 mg p.o. Bez prasugrelu po udarze lub TIA."
+},
+{
+"h": "PCI > 120 min i początek < 12 h: fibrynoliza",
+"d": [
+"Tenekteplaza · bolus i.v. w 5 s"
+],
+"n": "< 60 kg 30 mg · 60-69 kg 35 mg · 70-79 kg 40 mg · 80-89 kg 45 mg · ≥ 90 kg 50 mg. Od 75 lat połowa dawki. Lub streptokinaza 1,5 mln j. i.v. w 30-60 min."
+},
+{
+"h": "Razem z fibrynolizą",
+"d": [
+"Klopidogrel · 300 mg p.o.",
+"Enoksaparyna · 30 mg i.v., potem 1 mg/kg s.c. co 12 h"
+],
+"n": "Pierwsze 2 dawki s.c. maks. 100 mg. Wiek ≥ 75: klopidogrel 75 mg, bez enoksaparyny i.v., 0,75 mg/kg s.c. (pierwsze 2 maks. 75 mg). CrCl < 30: dawka s.c. co 24 h."
+},
+{
+"h": "Statyna",
+"d": [
+"Atorwastatyna · 80 mg p.o."
+]
+}
+],
+"warn": [
+"Opóźnianie reperfuzji z powodu troponiny",
+"Azotany w zawale prawej komory lub przy SBP < 90",
+"Fibrynoliza przy czynnym krwawieniu, możliwym rozwarstwieniu, jakimkolwiek przebytym krwawieniu śródczaszkowym lub udarze niedokrwiennym < 3 miesięcy (ESC: 6)",
+"Beta-bloker i.v. w niewydolności serca lub wstrząsie"
+],
+"call": [
+"Każdy STEMI → hemodynamika",
+"Po fibrynolizie → przekazać; spadek ST < 50% po 60-90 min → ratunkowa PCI"
+],
+"out": [
+"EKG po 60-90 min od fibrynolizy",
+"Zapisano czasy",
+"Elektrody naklejone",
+"Kontrola krwawienia"
+],
+"kw": [
+"zawał serca",
+"zawał mięśnia sercowego",
+"Uniesienie ST",
+"tromboliza",
+"PCI"
+],
+"ref": "ACC/AHA 2025 ACS, ESC 2023 ACS",
+"ecg": [
+[
+"Uniesienie ST",
+"stemi"
+],
+[
+"Tylna: V1-V3",
+"stdep"
+]
+]
+},
+{
+"id": "003",
+"sp": "cardio",
+"t": "NSTEMI i niestabilna dławica",
+"s": "Ból niedokrwienny bez przetrwałego uniesienia ST",
+"sev": "high",
+"k": [
+[
+"< 2 h",
+"koronarografia przy bardzo dużym ryzyku"
+],
+[
+"< 24 h",
+"koronarografia przy dużym ryzyku"
+],
+[
+"0 i 1-3 h",
+"seryjna hs-troponina"
+]
+],
+"ask": [
+"12-odprowadzeniowe EKG, powtórzyć przy bólu",
+"Troponina wysokiej czułości w 0 i po 1-3 h",
+"Kreatynina, morfologia, K⁺, glikemia",
+"Echo: kurczliwość odcinkowa i czynność LV"
+],
+"pearl": "Obniżenie ST w ≥ 6 odprowadzeniach z uniesieniem ST w aVR sugeruje pień lewej tętnicy lub chorobę wielonaczyniową.",
+"steps": [
+{
+"h": "Aspiryna",
+"d": [
+"Aspiryna · 162-325 mg rozgryźć"
+],
+"n": "Potem 75-100 mg raz na dobę."
+},
+{
+"h": "Leczenie przeciwkrzepliwe: wybrać jeden",
+"d": [
+"Enoksaparyna · 1 mg/kg s.c. co 12 h",
+"Fondaparynuks · 2,5 mg s.c. raz na dobę",
+"Heparyna · 60 j./kg i.v. (maks. 4000), potem 12 j./kg/h (maks. 1000/h)"
+],
+"n": "CrCl < 30: enoksaparyna co 24 h; bez fondaparynuksu poniżej 20 (ESC) lub 30 (ChPL w USA)."
+},
+{
+"h": "Drugi lek przeciwpłytkowy",
+"d": [
+"Tikagrelor · 180 mg p.o. lub klopidogrel · 300-600 mg p.o."
+],
+"n": "Przy wczesnej koronarografii termin ustalić z kardiologiem. Prasugrel dopiero po poznaniu anatomii."
+},
+{
+"h": "Trwający ból",
+"d": [
+"Nitrogliceryna · 10 mcg/min i.v."
+],
+"n": "50 mg w 250 ml 5% glukozy (200 mcg/ml): 3 ml/h. Zwiększać o 5-10 mcg/min co 5 min, maks. 200 mcg/min; utrzymać SBP ≥ 100."
+},
+{
+"h": "Bez niewydolności, wstrząsu i bloku",
+"d": [
+"Winian metoprololu · 25 mg p.o.",
+"Atorwastatyna · 80 mg p.o."
+]
+}
+],
+"warn": [
+"Dwa leki przeciwkrzepliwe lub zamiana heparyny na enoksaparynę i odwrotnie",
+"Fibrynoliza bez uniesienia ST: przeciwwskazana",
+"Przeoczenie sepsy, ZP, niedokrwistości lub tachyarytmii jako przyczyny troponiny"
+],
+"call": [
+"Oporny ból, wstrząs, ostra niewydolność serca, VT/VF → koronarografia < 2 h",
+"Dynamiczne zmiany ST lub potwierdzony NSTEMI → kardiolog, < 24 h"
+],
+"out": [
+"Bez bólu",
+"EKG powtórzone bez bólu",
+"Sprawdzono dawki według nerek",
+"Zapisano ryzyko krwawienia"
+],
+"kw": [
+"NSTEMI",
+"niestabilna dławica piersiowa",
+"Obniżenie ST",
+"troponina",
+"OZW"
+],
+"ref": "ACC/AHA 2025 ACS, ESC 2023 ACS",
+"ecg": [
+[
+"Obniżenie ST",
+"stdep"
+]
+]
+},
+{
+"id": "004",
+"sp": "cardio",
+"t": "Zawał prawej komory",
+"s": "STEMI ściany dolnej z hipotensją i czystymi płucami",
+"sev": "max",
+"k": [
+[
+"V4R",
+"uniesienie ST ≥ 1 mm"
+],
+[
+"Czyste płuca",
+"z wypełnionymi żyłami szyjnymi"
+],
+[
+"Bez azotanów",
+"zależny od obciążenia wstępnego"
+]
+],
+"ask": [
+"EKG prawostronne (V3R-V4R) w każdym STEMI ściany dolnej",
+"Echo przyłóżkowe: poszerzona, hipokinetyczna RV; wykluczyć tamponadę",
+"Troponina, K⁺, Mg²⁺, kreatynina, mleczany"
+],
+"pearl": "Uniesienie ST większe w III niż w II wskazuje na prawą tętnicę wieńcową i zajęcie RV.",
+"steps": [
+{
+"h": "Reperfuzja: to jest leczenie",
+"d": [
+"Aspiryna · 162-325 mg rozgryźć"
+],
+"n": "Pierwotna PCI lub fibrynoliza, jeśli PCI > 120 min. Leki jak w STEMI."
+},
+{
+"h": "Hipotensja, bez zastoju",
+"d": [
+"NaCl 0,9% · 250 ml i.v. w 10 min"
+],
+"n": "Powtórzyć raz lub dwa, tylko jeśli ciśnienie rośnie. Przerwać, gdy wypełniają się żyły szyjne lub RV się poszerza."
+},
+{
+"h": "Hipotensja się utrzymuje",
+"d": [
+"Noradrenalina · 0,05-0,1 mcg/kg/min i.v."
+],
+"n": "8 mg w 250 ml 5% glukozy (32 mcg/ml). Miareczkować do MAP ≥ 65."
+},
+{
+"h": "Mały rzut się utrzymuje",
+"d": [
+"Dobutamina · 2,5 mcg/kg/min i.v."
+],
+"n": "250 mg w 250 ml 5% glukozy (1 mg/ml). Do 10-20 mcg/kg/min."
+},
+{
+"h": "Bradykardia",
+"d": [
+"Atropina · 1 mg i.v."
+],
+"n": "Co 3-5 min, maks. 3 mg. Brak odpowiedzi → stymulacja, najlepiej z synchronią AV."
+}
+],
+"warn": [
+"Nitrogliceryna, morfina lub diuretyki mogą wywołać zapaść",
+"Litry soli fizjologicznej: przepełniona RV uciska LV",
+"Beta-bloker przy hipotensji lub bloku AV",
+"Wysoki PEEP: zwiększa obciążenie następcze RV"
+],
+"call": [
+"Każdy przypadek → hemodynamika od razu",
+"Wstrząs mimo jednego leku wazoaktywnego → OIT i ośrodek wspomagania mechanicznego"
+],
+"out": [
+"Zapisano V4R",
+"Ciśnienie po każdym bolusie",
+"Rytm: blok AV czy AF?",
+"Diureza i mleczany"
+],
+"kw": [
+"zawał ściany dolnej",
+"zawał RV",
+"hipotensja",
+"V4R",
+"wypełnione żyły szyjne"
+],
+"ref": "ACC/AHA 2025 ACS, ESC 2023 ACS",
+"ecg": [
+[
+"Uniesienie ST ściana dolna",
+"stemi"
+],
+[
+"Często z blokiem AV",
+"avb3"
+]
+]
+},
+{
+"id": "005",
+"sp": "cardio",
+"t": "Ostre rozwarstwienie aorty",
+"s": "Nagły silny ból w klatce lub plecach, deficyt tętna lub różnica ciśnień",
+"sev": "max",
+"k": [
+[
+"Tętno < 60",
+"pierwszy cel"
+],
+[
+"SBP 100-120",
+"drugi cel"
+],
+[
+"Typ A",
+"operacja od razu"
+]
+],
+"ask": [
+"Angio-TK całej aorty, w miarę możliwości bramkowane EKG",
+"Ciśnienie na obu ramionach, tętno obwodowe, badanie neurologiczne",
+"Echo przyłóżkowe: płyn, niedomykalność aortalna, płat błony wewnętrznej",
+"EKG, troponina, kreatynina, mleczany, próba krzyżowa"
+],
+"pearl": "Najpierw beta-bloker, potem lek naczyniorozszerzający. Odwrotna kolejność zwiększa siły ścinające w aorcie.",
+"steps": [
+{
+"h": "Leczyć ból",
+"d": [
+"Fentanyl · 50-100 mcg i.v. powoli"
+],
+"n": "Powtarzać co 5-10 min. Lub morfina 2-4 mg i.v."
+},
+{
+"h": "Najpierw zwolnić tętno",
+"d": [
+"Esmolol · 500 mcg/kg i.v. w 1 min, potem 50 mcg/kg/min",
+"lub Labetalol · 20 mg i.v. w 2 min"
+],
+"n": "Esmolol 10 mg/ml, do 200-300 mcg/kg/min. Labetalol: 40-80 mg co 10 min, maks. 300 mg. Brak obu: metoprolol 5 mg i.v. w 2 min, do 3 dawek."
+},
+{
+"h": "Tętno < 60, ale SBP > 120",
+"d": [
+"Nikardypina · 5 mg/h i.v."
+],
+"n": "25 mg w 250 ml (0,1 mg/ml). Zwiększać o 2,5 mg/h co 5-15 min, maks. 15 mg/h. Alternatywa: nitroprusydek 0,25-0,5 mcg/kg/min."
+},
+{
+"h": "Hipotensja?",
+"d": [
+"Krystaloid zbilansowany · 250-500 ml i.v.",
+"Krew przy pęknięciu"
+],
+"n": "Tamponada, pęknięcie, niedomykalność: operacja nie może czekać."
+}
+],
+"warn": [
+"Leki przeciwpłytkowe, heparyna lub fibrynoliza z powodu rzekomego zawału",
+"Lek naczyniorozszerzający bez kontroli tętna",
+"Prawidłowe RTG klatki piersiowej nie wyklucza",
+"Pomiar tylko na ramieniu z niższym ciśnieniem"
+],
+"call": [
+"Typ A → kardiochirurg natychmiast, przekazać bez zwłoki",
+"Typ B z niedokrwieniem, pęknięciem lub opornym bólem → chirurg naczyniowy"
+],
+"out": [
+"Tętno i SBP w celu na ramieniu z wyższym ciśnieniem",
+"Ból opanowany",
+"Ponownie zbadano tętno obwodowe i neurologicznie",
+"Krew po próbie krzyżowej"
+],
+"kw": [
+"rozdzierający ból",
+"ból pleców",
+"deficyt tętna",
+"aorta",
+"typ A",
+"szerokie śródpiersie"
+],
+"ref": "ACC/AHA 2022 Aortic Disease, ESC 2024 Aortic Diseases"
+},
+{
+"id": "006",
+"sp": "cardio",
+"t": "Migotanie przedsionków z szybką czynnością komór",
+"s": "Niemiarowe wąskie QRS, czynność komór > 110",
+"sev": "high",
+"k": [
+[
+"< 110/min",
+"początkowy cel częstości"
+],
+[
+"≥ 200 J",
+"zsynchronizowana, jeśli niestabilny"
+],
+[
+"24-48 h",
+"ryzyko skrzepliny przed kardiowersją"
+]
+],
+"ask": [
+"12-odprowadzeniowe EKG: szerokość QRS, preekscytacja",
+"K⁺, Mg²⁺, kreatynina, morfologia, TSH",
+"Troponina przy podejrzeniu niedokrwienia",
+"Echo: LVEF przed diltiazemem"
+],
+"pearl": "Dlaczego szybko? Najpierw leczyć sepsę, krwawienie, ZP lub hipoksję.",
+"steps": [
+{
+"h": "Niestabilny?",
+"d": [
+"Kardiowersja zsynchronizowana · ≥ 200 J dwufazowo"
+],
+"n": "Wstrząs, niedokrwienie, obrzęk płuc. Sedacja."
+},
+{
+"h": "Stabilny, bez niewydolności serca",
+"d": [
+"Diltiazem · 0,25 mg/kg i.v. w 2 min",
+"lub Metoprolol · 5 mg i.v. w 2 min"
+],
+"n": "Diltiazem: 0,35 mg/kg po 15 min. Metoprolol: co 5 min, do 3 dawek."
+},
+{
+"h": "Niewydolność serca lub niska LVEF",
+"d": [
+"Digoksyna · 0,25-0,5 mg i.v. w 5 min",
+"lub Amiodaron · 150 mg i.v. w 10 min"
+],
+"n": "Amiodaron w 100 ml 5% glukozy; może przywrócić rytm zatokowy. Digoksyna: potem 0,25 mg co 6 h, maks. 1,5 mg/24 h; mniej u starszych i w niewydolności nerek."
+},
+{
+"h": "Wyrównać elektrolity",
+"d": [
+"K⁺ do ≥ 4 mEq/l",
+"Siarczan magnezu · 2 g i.v. w 15-20 min"
+],
+"n": "W 100 ml 0,9% NaCl. Cel Mg²⁺ ≥ 2 mg/dl (0,8 mmol/l)."
+},
+{
+"h": "Leczenie przeciwkrzepliwe według skali",
+"d": [
+"Apiksaban · 5 mg p.o. co 12 h",
+"lub Enoksaparyna · 1 mg/kg s.c. co 12 h"
+],
+"n": "Według CHA₂DS₂-VASc. Apiksaban 2,5 mg przy 2 z: wiek ≥ 80, ≤ 60 kg, kreatynina ≥ 1,5 mg/dl (133 mcmol/l). Enoksaparyna raz na dobę przy CrCl < 30."
+}
+],
+"warn": [
+"Szerokie niemiarowe QRS = WPW: bez leków blokujących węzeł AV, bez amiodaronu",
+"Diltiazem lub werapamil przy niskiej LVEF",
+"Beta-bloker i.v. z antagonistą wapnia i.v.: asystolia",
+"Późna kardiowersja (> 24-48 h) bez leczenia przeciwkrzepliwego lub TEE"
+],
+"call": [
+"Niestabilny, z preekscytacją lub bez kontroli → kardiolog"
+],
+"out": [
+"Częstość spoczynkowa < 110",
+"Ciśnienie stabilne",
+"Podjęto decyzję o leczeniu przeciwkrzepliwym",
+"Leczono czynnik wyzwalający"
+],
+"kw": [
+"AF",
+"kołatanie serca",
+"niemiarowe tętno",
+"szybkie migotanie",
+"szybkie bicie serca"
+],
+"ref": "ACC/AHA/ACCP/HRS 2023 AF, ESC 2024 AF, AHA 2025",
+"ecg": [
+[
+"AF",
+"af"
+],
+[
+"Szerokie niemiarowe: WPW",
+"wpw"
+]
+]
+},
+{
+"id": "007",
+"sp": "cardio",
+"t": "Migotanie przedsionków z preekscytacją (WPW)",
+"s": "Szybkie, niemiarowe, szerokie QRS o zmiennym kształcie",
+"sev": "max",
+"k": [
+[
+"> 200/min",
+"typowa częstość"
+],
+[
+"≥ 200 J",
+"zsynchronizowana, jeśli niestabilny"
+],
+[
+"Bez blokerów AV",
+"mogą wywołać VF"
+]
+],
+"ask": [
+"12-odprowadzeniowe EKG: niemiarowe RR, QRS zmienne z pobudzenia na pobudzenie",
+"Stare EKG: krótki PR i fala delta",
+"K⁺, Mg²⁺, kreatynina",
+"EKG po umiarowieniu"
+],
+"pearl": "Szybkie + szerokie + niemiarowe = AF z preekscytacją, dopóki nie udowodniono inaczej. W razie wątpliwości kardiowersja.",
+"steps": [
+{
+"h": "Naklejone elektrody defibrylatora",
+"d": [],
+"n": "W kilka sekund może przejść w VF."
+},
+{
+"h": "Niestabilny lub jakakolwiek wątpliwość",
+"d": [
+"Kardiowersja zsynchronizowana · ≥ 200 J dwufazowo"
+],
+"n": "Jeśli wystąpi VF lub aparat nie może się zsynchronizować: wyładowanie niezsynchronizowane."
+},
+{
+"h": "Sedacja, jeśli przytomny",
+"d": [
+"Etomidat · 0,1-0,15 mg/kg i.v.",
+"lub Midazolam · 1-2 mg i.v."
+],
+"n": "We wstrząsie nie opóźniać wyładowania."
+},
+{
+"h": "Stabilny: wybrać jeden",
+"d": [
+"Prokainamid · 20-50 mg/min i.v., maks. 17 mg/kg",
+"lub Ibutylid · 1 mg i.v. w 10 min"
+],
+"n": "Prokainamid 1 g w 100 ml 0,9% NaCl (10 mg/ml): 2-5 ml/min. Przerwać przy hipotensji lub poszerzeniu QRS > 50%. Ibutylid < 60 kg: 0,01 mg/kg. Brak obu → kardiowersja elektryczna."
+}
+],
+"warn": [
+"Adenozyna, werapamil, diltiazem, beta-blokery i digoksyna mogą wywołać VF",
+"Amiodaron i.v. też jest tu przeciwwskazany",
+"Uznanie za VT i podanie werapamilu",
+"Ibutylid lub prokainamid przy długim QT albo niskim K⁺/Mg²⁺"
+],
+"call": [
+"Każdy przypadek → kardiolog lub elektrofizjolog: ablacja drogi dodatkowej",
+"VF lub nieskuteczna kardiowersja → zespół resuscytacyjny i OIT"
+],
+"out": [
+"EKG w rytmie zatokowym: fala delta?",
+"QTc i QRS po lekach",
+"Monitorować ≥ 4 h po ibutylidzie",
+"Pouczono o unikaniu leków blokujących węzeł AV"
+],
+"kw": [
+"Wolff-Parkinson-White",
+"fala delta",
+"droga dodatkowa",
+"szerokie niemiarowe",
+"kołatanie serca"
+],
+"ref": "ACC/AHA/ACCP/HRS 2023 AF, AHA 2025",
+"ecg": [
+[
+"AF z preekscytacją",
+"wpw"
+]
+]
+},
+{
+"id": "008",
+"sp": "cardio",
+"t": "Trzepotanie przedsionków",
+"s": "Miarowy częstoskurcz około 150 z falami piły",
+"sev": "high",
+"k": [
+[
+"150/min",
+"myśleć o trzepotaniu 2:1"
+],
+[
+"200 J",
+"kardiowersja zsynchronizowana"
+],
+[
+"Tak jak w AF",
+"zapobieganie udarowi"
+]
+],
+"ask": [
+"12-odprowadzeniowe EKG: II, III, aVF i V1",
+"K⁺, Mg²⁺, kreatynina, TSH",
+"Echo: LVEF",
+"ZP, sepsa, POChP, niedokrwienie?"
+],
+"pearl": "Stała częstość 150 to trzepotanie, dopóki nie udowodniono inaczej. Adenozyna je ujawnia, ale nie przerywa.",
+"steps": [
+{
+"h": "Niestabilny?",
+"d": [
+"Kardiowersja zsynchronizowana · 200 J dwufazowo"
+],
+"n": "Zwiększyć energię, jeśli nieskuteczna."
+},
+{
+"h": "Stabilny, bez niewydolności serca: zwolnić",
+"d": [
+"Diltiazem · 0,25 mg/kg i.v. w 2 min",
+"lub Metoprolol · 5 mg i.v. w 2 min"
+],
+"n": "Diltiazem: 0,35 mg/kg po 15 min. Metoprolol: co 5 min, do 3 dawek."
+},
+{
+"h": "Niewydolność serca lub niska LVEF",
+"d": [
+"Amiodaron · 150 mg i.v. w 10 min"
+],
+"n": "W 100 ml 5% glukozy. Może umiarowić: ocenić ryzyko skrzepliny."
+},
+{
+"h": "Kontrola rytmu, wykluczone ryzyko skrzepliny",
+"d": [
+"Kardiowersja zsynchronizowana",
+"lub Ibutylid · 1 mg i.v. w 10 min"
+],
+"n": "< 60 kg: 0,01 mg/kg. Powtórzyć raz po 10 min. Najpierw wyrównać K⁺ i Mg²⁺; nie przy długim QTc lub niskiej LVEF."
+},
+{
+"h": "Leczenie przeciwkrzepliwe jak w AF",
+"d": [
+"Apiksaban · 5 mg p.o. co 12 h",
+"lub Enoksaparyna · 1 mg/kg s.c. co 12 h"
+],
+"n": "Według CHA₂DS₂-VASc; kontynuować ≥ 4 tygodnie po kardiowersji."
+}
+],
+"warn": [
+"Uznanie trzepotania 2:1 za tachykardię zatokową",
+"Sam flekainid lub propafenon: przewodzenie 1:1 z częstością > 200",
+"Kardiowersja po 24-48 h bez leczenia przeciwkrzepliwego lub TEE",
+"Diltiazem przy niskiej LVEF"
+],
+"call": [
+"Niestabilność lub przewodzenie 1:1 → kardiowersja, kardiolog",
+"Pierwszy epizod → elektrofizjolog"
+],
+"out": [
+"Powtórzyć EKG",
+"Częstość < 110 w spoczynku",
+"Podjęto decyzję o leczeniu przeciwkrzepliwym",
+"QTc monitorowany ≥ 4 h po ibutylidzie"
+],
+"kw": [
+"trzepotanie",
+"fala piły",
+"częstość 150",
+"kołatanie serca",
+"blok 2:1"
+],
+"ref": "ACC/AHA/ACCP/HRS 2023 AF, AHA 2025",
+"ecg": [
+[
+"Trzepotanie",
+"flutter"
+]
+]
+},
+{
+"id": "009",
+"sp": "cardio",
+"t": "Częstoskurcz nadkomorowy (wąskie QRS, miarowy)",
+"s": "Miarowe wąskie QRS, zwykle 150-220/min",
+"sev": "high",
+"k": [
+[
+"15 s",
+"parcie, potem unieść nogi"
+],
+[
+"6 → 12 → 12 mg",
+"kolejne dawki adenozyny"
+],
+[
+"100 J",
+"zsynchronizowana, jeśli niestabilny"
+]
+],
+"ask": [
+"12-odprowadzeniowe EKG przed umiarowieniem i po nim",
+"Długi zapis rytmu podczas podawania adenozyny",
+"K⁺ i Mg²⁺ przy nawrotach",
+"Troponina tylko przy bólu niedokrwiennym lub czynnikach ryzyka"
+],
+"pearl": "Obniżenie ST w SVT jest częste: niedokrwienie oceniać po umiarowieniu.",
+"steps": [
+{
+"h": "Niestabilny?",
+"d": [
+"Kardiowersja zsynchronizowana · 100 J dwufazowo"
+],
+"n": "W trakcie przygotowań można podać adenozynę."
+},
+{
+"h": "Zmodyfikowana próba Valsalvy",
+"d": [],
+"n": "Pozycja półleżąca, dmuchać 15 s z siłą 40 mmHg, potem na płasko z nogami uniesionymi 45° przez 15 s. Powtórzyć raz."
+},
+{
+"h": "Adenozyna",
+"d": [
+"Adenozyna · 6 mg szybko i.v.",
+"potem 12 mg, potem 12 mg"
+],
+"n": "Duża żyła proksymalna, przepłukać 20 ml soli fizj. Odstęp 1-2 min między dawkami. Zacząć od 3 mg przy linii centralnej, przeszczepie serca, dipirydamolu lub karbamazepinie."
+},
+{
+"h": "Nieskuteczne lub nawrót",
+"d": [
+"Werapamil · 5 mg i.v. w 2 min",
+"lub Diltiazem · 0,25 mg/kg i.v. w 2 min",
+"lub Metoprolol · 5 mg i.v. w 2 min"
+],
+"n": "Werapamil: u starszych w 3 min; 5-10 mg po 15-30 min, maks. 20 mg."
+},
+{
+"h": "SVT nadal trwa",
+"d": [
+"Kardiowersja zsynchronizowana · 100 J dwufazowo"
+],
+"n": "W sedacji proceduralnej."
+}
+],
+"warn": [
+"Werapamil lub diltiazem przy szerokich QRS, hipotensji lub niskiej LVEF",
+"Adenozyna w czynnej astmie lub przy niemiarowych szerokich QRS",
+"Powolne podanie adenozyny do żyły na ręce",
+"Uznanie tachykardii zatokowej za SVT: szukać sepsy, krwawienia, ZP"
+],
+"call": [
+"Preekscytacja, omdlenie lub oporny SVT → kardiolog"
+],
+"out": [
+"EKG w rytmie zatokowym: fala delta?",
+"Bez objawów, ciśnienie prawidłowe",
+"Pacjent nauczony zmodyfikowanej próby Valsalvy",
+"Skierowanie do elektrofizjologa przy nawrotach"
+],
+"kw": [
+"SVT",
+"AVNRT",
+"kołatanie serca",
+"adenozyna",
+"Valsalva",
+"napadowy częstoskurcz"
+],
+"ref": "ACC/AHA/HRS 2015 SVT, ESC 2019 SVT, AHA 2025",
+"ecg": [
+[
+"SVT",
+"svt"
+],
+[
+"Po umiarowieniu",
+"normal"
+]
+]
+},
+{
+"id": "010",
+"sp": "cardio",
+"t": "Stabilny jednokształtny częstoskurcz komorowy",
+"s": "Miarowe QRS ≥ 120 ms, z tętnem i ciśnieniem",
+"sev": "max",
+"k": [
+[
+"≥ 120 ms",
+"miarowe szerokie QRS"
+],
+[
+"100 J",
+"kardiowersja zsynchronizowana"
+],
+[
+"Zakładać VT",
+"dopóki nie udowodniono inaczej"
+]
+],
+"ask": [
+"12-odprowadzeniowe EKG, porównać ze starym",
+"K⁺, Mg²⁺, kreatynina, troponina",
+"Digoksyna, antyarytmiki, TLPD?",
+"Echo: LVEF i blizna"
+],
+"pearl": "Przebyty zawał i miarowy częstoskurcz z szerokimi QRS to VT, nawet jeśli pacjent rozmawia.",
+"steps": [
+{
+"h": "Elektrody naklejone. Niestabilny?",
+"d": [
+"Kardiowersja zsynchronizowana · 100 J dwufazowo"
+],
+"n": "Potem zwiększać energię. Brak tętna → defibrylacja."
+},
+{
+"h": "Stabilny: wybrać jeden lek",
+"d": [
+"Prokainamid · 20-50 mg/min i.v., maks. 17 mg/kg",
+"lub Amiodaron · 150 mg i.v. w 10 min"
+],
+"n": "Prokainamid 1 g w 100 ml 0,9% NaCl; przerwać przy hipotensji lub poszerzeniu QRS > 50%; nie w niewydolności serca ani przy długim QT. Amiodaron w 100 ml 5% glukozy; można powtórzyć."
+},
+{
+"h": "Po amiodaronie",
+"d": [
+"Amiodaron · 1 mg/min i.v. przez 6 h, potem 0,5 mg/min przez 18 h"
+],
+"n": "900 mg w 500 ml 5% glukozy (1,8 mg/ml): 33 ml/h, potem 17 ml/h. Maks. 2,2 g/24 h."
+},
+{
+"h": "Alternatywa",
+"d": [
+"Lidokaina · 1-1,5 mg/kg i.v."
+],
+"n": "Powtarzać 0,5-0,75 mg/kg co 5-10 min, maks. 3 mg/kg."
+},
+{
+"h": "Jeden lek nieskuteczny",
+"d": [
+"Sedacja + kardiowersja zsynchronizowana · 100 J"
+],
+"n": "Bez drugiego antyarytmiku."
+},
+{
+"h": "Wyrównać",
+"d": [
+"K⁺ do 4,5-5 mEq/l",
+"Siarczan magnezu · 2 g i.v. w 15 min"
+]
+}
+],
+"warn": [
+"Werapamil lub diltiazem przy szerokich QRS: zapaść",
+"Zakładanie SVT, bo pacjent jest stabilny",
+"Kilka antyarytmików razem",
+"Przeoczenie hiperkaliemii lub zatrucia TLPD"
+],
+"call": [
+"Każdy VT → kardiolog i łóżko monitorowane",
+"≥ 3 w 24 h → OIT, burza elektryczna"
+],
+"out": [
+"EKG w rytmie zatokowym",
+"Powtórzono K⁺ i Mg²⁺",
+"Oceniono niedokrwienie",
+"Skontrolowano ICD"
+],
+"kw": [
+"VT",
+"szerokie QRS",
+"kołatanie serca",
+"częstoskurcz z szerokimi zespołami"
+],
+"ref": "AHA 2025, ESC 2022 Ventricular Arrhythmias",
+"ecg": [
+[
+"Jednokształtny VT",
+"vt"
+]
+]
+},
+{
+"id": "011",
+"sp": "cardio",
+"t": "Torsades de pointes",
+"s": "Wielokształtny VT z długim QT",
+"sev": "max",
+"k": [
+[
+"QTc > 500 ms",
+"duże ryzyko"
+],
+[
+"2 g i.v.",
+"magnez, nawet jeśli w normie"
+],
+[
+"K⁺ 4,5-5",
+"mEq/l, cel"
+]
+],
+"ask": [
+"12-odprowadzeniowe EKG w rytmie zatokowym: QTc",
+"K⁺, Mg²⁺, Ca²⁺, kreatynina",
+"Lista leków: przeciwpsychotyczne, makrolidy, chinolony, metadon, antyarytmiki, ondansetron",
+"Troponina"
+],
+"pearl": "Wielokształtny VT z prawidłowym QT to zwykle niedokrwienie: ten pacjent potrzebuje hemodynamiki, nie tylko magnezu.",
+"steps": [
+{
+"h": "Bez tętna lub utrwalony niestabilny",
+"d": [
+"Wyładowanie niezsynchronizowane · 120-200 J dwufazowo"
+],
+"n": "Energia według aparatu lub maksymalna. Brak tętna → RKO."
+},
+{
+"h": "Magnez u wszystkich",
+"d": [
+"Siarczan magnezu · 2 g i.v. w 10-15 min"
+],
+"n": "W 100 ml 5% glukozy; w NZK w bolusie. Można powtórzyć raz. Potem 0,5-1 g/h; zmniejszyć w niewydolności nerek."
+},
+{
+"h": "Potas",
+"d": [
+"Chlorek potasu · 10-20 mEq/h i.v."
+],
+"n": "Do żyły obwodowej rozcieńczyć do ≤ 40 mEq/l. Powyżej 10 mEq/h tylko z ciągłym EKG. Cel 4,5-5 mEq/l."
+},
+{
+"h": "Nawraca przy bradykardii lub pauzach",
+"d": [
+"Stymulacja overdrive · 90-110/min",
+"lub Izoprenalina · 2-10 mcg/min i.v."
+],
+"n": "Izoprenalina 1 mg w 250 ml 5% glukozy (4 mcg/ml): 30-150 ml/h. Nie we wrodzonym długim QT ani w niedokrwieniu."
+},
+{
+"h": "Odstawić każdy lek wydłużający QT",
+"d": [],
+"n": "Także ondansetron i haloperydol."
+}
+],
+"warn": [
+"Amiodaron, prokainamid lub sotalol: dalej wydłużają QT",
+"Czekanie na wynik magnezu",
+"Tryb zsynchronizowany: aparat może nie wyładować",
+"Podanie ondansetronu na nudności"
+],
+"call": [
+"Każdy przypadek → OIT lub OIOK",
+"Nawracające lub wrodzony długi QT → kardiolog, stymulacja"
+],
+"out": [
+"QTc co kilka godzin do < 500 ms",
+"K⁺ i Mg²⁺ po 2-4 h",
+"Odruchy i oddech przy magnezie",
+"Zapisano lek sprawczy"
+],
+"kw": [
+"długi QT",
+"wielokształtny VT",
+"omdlenie",
+"magnez",
+"skręcające się QRS"
+],
+"ref": "AHA 2025, ESC 2022 Ventricular Arrhythmias",
+"ecg": [
+[
+"Torsades",
+"torsades"
+]
+]
+},
+{
+"id": "012",
+"sp": "cardio",
+"t": "Objawowa bradykardia",
+"s": "Częstość < 50 z hipotensją, wstrząsem, omdleniem lub niedokrwieniem",
+"sev": "max",
+"k": [
+[
+"< 50/min",
+"i słaba perfuzja"
+],
+[
+"1 mg",
+"atropina i.v."
+],
+[
+"3 mg",
+"atropina, łączna dawka maksymalna"
+]
+],
+"ask": [
+"12-odprowadzeniowe EKG: jaki rytm, jaki blok?",
+"Od razu K⁺ i gazometria",
+"Kreatynina, glikemia, troponina, stężenie digoksyny",
+"Leki: beta-bloker, antagonista wapnia, digoksyna, klonidyna"
+],
+"pearl": "Bradykardia, szerokie QRS i niewydolność nerek to hiperkaliemia: podać wapń przed odpowiedzią laboratorium.",
+"steps": [
+{
+"h": "Drogi oddechowe, tlen przy SpO₂ < 90%, naklejone elektrody",
+"d": []
+},
+{
+"h": "Pierwszy lek",
+"d": [
+"Atropina · 1 mg i.v. w bolusie"
+],
+"n": "Co 3-5 min, maks. 3 mg."
+},
+{
+"h": "Brak odpowiedzi: stymulować",
+"d": [
+"Stymulacja przezskórna · 60-80/min"
+],
+"n": "Zwiększać mA do przechwycenia, potem jeszcze o 5-10 mA. Potwierdzić tętnem udowym lub pletyzmografią."
+},
+{
+"h": "Analgezja podczas stymulacji",
+"d": [
+"Fentanyl · 25-50 mcg i.v.",
+"Midazolam · 1-2 mg i.v."
+],
+"n": "Tylko jeśli ciśnienie pozwala."
+},
+{
+"h": "Lub w tym czasie wlew",
+"d": [
+"Adrenalina · 2-10 mcg/min i.v.",
+"lub Dopamina · 5-20 mcg/kg/min i.v."
+],
+"n": "Adrenalina 4 mg w 250 ml 5% glukozy (16 mcg/ml): 7,5-37,5 ml/h. Dopamina 400 mg w 250 ml (1,6 mg/ml): 70 kg = 13-53 ml/h."
+},
+{
+"h": "Leczyć przyczynę",
+"d": [
+"Hiperkaliemia: glukonian wapnia 10% · 30 ml i.v. w 5-10 min",
+"Przedawkowanie beta-blokera: glukagon · 5-10 mg i.v. w 5 min"
+]
+}
+],
+"warn": [
+"Atropina < 0,5 mg może jeszcze zwolnić serce",
+"Iglice bez tętna to nie przechwycenie",
+"Atropina po przeszczepie serca: nieskuteczna, może wywołać blok",
+"Opóźnianie stymulacji we wstrząsie przez powtarzanie atropiny"
+],
+"call": [
+"Brak odpowiedzi na atropinę lub Mobitz II / blok całkowity → kardiolog, stymulacja przezżylna"
+],
+"out": [
+"Tętno zgodne z monitorem",
+"Poprawa ciśnienia i świadomości",
+"Odczytano wynik K⁺",
+"Odstawiono lek sprawczy"
+],
+"kw": [
+"wolne bicie serca",
+"bradykardia",
+"omdlenie",
+"stymulacja",
+"atropina"
+],
+"ref": "AHA 2025, ACC/AHA/HRS 2018 Bradycardia",
+"ecg": [
+[
+"Bradykardia zatokowa",
+"brady"
+],
+[
+"Blok całkowity",
+"avb3"
+]
+]
+},
+{
+"id": "013",
+"sp": "cardio",
+"t": "Całkowity blok AV",
+"s": "Załamki P i QRS niezależne od siebie",
+"sev": "max",
+"k": [
+[
+"20-40/min",
+"rytm zastępczy z szerokimi QRS"
+],
+[
+"40-60/min",
+"rytm zastępczy z wąskimi QRS"
+],
+[
+"Elektrody naklejone",
+"nawet jeśli stabilny"
+]
+],
+"ask": [
+"12-odprowadzeniowe EKG: szerokość QRS rytmu zastępczego, niedokrwienie",
+"K⁺, Mg²⁺, kreatynina, stężenie digoksyny",
+"Troponina",
+"Echo; serologia boreliozy przy narażeniu",
+"Leki blokujące węzeł AV"
+],
+"pearl": "Rytm zastępczy z szerokimi QRS jest niepewny i rzadko reaguje na atropinę: najpierw przygotować stymulację.",
+"steps": [
+{
+"h": "Naklejone elektrody, sprawdzić przechwycenie",
+"d": [],
+"n": "Zanotować próg, potem trzymać w gotowości, jeśli stabilny."
+},
+{
+"h": "Niestabilny, wąskie QRS",
+"d": [
+"Atropina · 1 mg i.v. w bolusie"
+],
+"n": "Co 3-5 min, maks. 3 mg. Nie czekać na efekt przy szerokich QRS."
+},
+{
+"h": "Niestabilny, szerokie QRS lub brak odpowiedzi",
+"d": [
+"Stymulacja przezskórna · 60-80/min"
+],
+"n": "Próg przechwycenia + 5-10 mA. Analgezja: fentanyl 25-50 mcg i.v."
+},
+{
+"h": "Pomost",
+"d": [
+"Adrenalina · 2-10 mcg/min i.v.",
+"lub Izoprenalina · 2-10 mcg/min i.v."
+],
+"n": "Adrenalina 4 mg w 250 ml 5% glukozy (16 mcg/ml): 7,5-37,5 ml/h. Izoprenalina 1 mg w 250 ml (4 mcg/ml): 30-150 ml/h; nie w niedokrwieniu."
+},
+{
+"h": "Przyczyna odwracalna",
+"d": [
+"Hiperkaliemia: glukonian wapnia 10% · 30 ml i.v. w 5-10 min",
+"Zawał ściany dolnej: reperfuzja"
+]
+},
+{
+"h": "Leczenie ostateczne",
+"d": [
+"Stymulacja przezżylna, potem stały rozrusznik, jeśli nieodwracalny"
+]
+}
+],
+"warn": [
+"Lidokaina lub amiodaron przy komorowym rytmie zastępczym: asystolia",
+"Zaufanie do stabilnego ciśnienia przy szerokim rytmie zastępczym",
+"Transport lub badanie obrazowe bez monitora",
+"Zawał ściany przedniej z blokiem: rozległa martwica, duża śmiertelność"
+],
+"call": [
+"Każdy blok całkowity → kardiolog, łóżko monitorowane",
+"Niestabilność lub szerokie QRS → stymulacja przezżylna od razu"
+],
+"out": [
+"Potwierdzono mechaniczne przechwycenie",
+"Ciśnienie i stan świadomości",
+"Odstawiono leki blokujące węzeł AV",
+"Elektrody i stymulator jadą z pacjentem"
+],
+"kw": [
+"blok trzeciego stopnia",
+"blok serca",
+"Stokes-Adams",
+"omdlenie",
+"bradykardia"
+],
+"ref": "ACC/AHA/HRS 2018 Bradycardia, ESC 2021 Pacing, AHA 2025",
+"ecg": [
+[
+"Całkowity blok AV",
+"avb3"
+]
+]
+},
+{
+"id": "014",
+"sp": "cardio",
+"t": "Ostry obrzęk płuc",
+"s": "Nagła duszność, trzeszczenia, SBP zwykle wysokie",
+"sev": "max",
+"k": [
+[
+"Wczesna NIV",
+"zmniejsza liczbę intubacji"
+],
+[
+"SBP > 110",
+"azotany to lek kluczowy"
+],
+[
+"100-150 ml/h",
+"diureza w pierwszych 6 h"
+]
+],
+"ask": [
+"12-odprowadzeniowe EKG: niedokrwienie, arytmia",
+"USG płuc (linie B) i echo",
+"BNP lub NT-proBNP, troponina, K⁺, kreatynina",
+"Gazometria przy wyczerpaniu lub senności",
+"RTG klatki"
+],
+"pearl": "SBP > 160: problemem jest obciążenie następcze, nie objętość. Lek naczyniorozszerzający przed dużymi dawkami diuretyku.",
+"steps": [
+{
+"h": "Posadzić, tlen przy SpO₂ < 90%",
+"d": [
+"CPAP · 5-10 cmH₂O",
+"lub BiPAP · IPAP 10-15 / EPAP 5"
+],
+"n": "Przy częstości oddechów > 25 lub SpO₂ < 90%."
+},
+{
+"h": "SBP > 110: rozszerzyć naczynia",
+"d": [
+"Nitrogliceryna · 0,4 mg podjęzykowo co 5 min",
+"potem 10-20 mcg/min i.v."
+],
+"n": "50 mg w 250 ml 5% glukozy (200 mcg/ml): 3-6 ml/h. Podwajać co 5 min, maks. 200 mcg/min."
+},
+{
+"h": "Diuretyk",
+"d": [
+"Furosemid · 40 mg i.v."
+],
+"n": "Już przyjmuje: 1-2 dobowe dawki doustne i.v. Podwoić po 2-6 h, jeśli Na⁺ w moczu < 50-70 mEq/l lub diureza < 100-150 ml/h."
+},
+{
+"h": "SBP < 90",
+"d": [
+"Noradrenalina · 0,05-0,1 mcg/kg/min i.v."
+],
+"n": "8 mg w 250 ml 5% glukozy (32 mcg/ml). Przejść do wstrząsu kardiogennego."
+},
+{
+"h": "Przyczyna",
+"d": [],
+"n": "Ostry zespół wieńcowy, AF, niewydolność zastawki, nadciśnienie, pominięta dializa."
+}
+],
+"warn": [
+"Rutynowa morfina: więcej intubacji i zgonów",
+"NIV przy wymiotach, śpiączce lub wstrząsie",
+"Azotany w ciężkiej stenozie aortalnej lub po niedawnym sildenafilu",
+"Nowy beta-bloker w ostrej fazie"
+],
+"call": [
+"Wyczerpanie, pH < 7,25 lub nieskuteczna NIV po 1 h → OIT, intubacja",
+"Ostry zespół wieńcowy lub ostra niewydolność zastawki → kardiolog od razu"
+],
+"out": [
+"Częstość oddechów i SpO₂ po 30-60 min",
+"Diureza co godzinę",
+"K⁺ i kreatynina po 6 h",
+"Ciśnienie przy azotanach"
+],
+"kw": [
+"niewydolność serca",
+"duszność",
+"trzeszczenia",
+"orthopnoë",
+"piorunujący obrzęk płuc"
+],
+"ref": "ESC 2021 Heart Failure, AHA/ACC/HFSA 2022"
+},
+{
+"id": "015",
+"sp": "cardio",
+"t": "Stan nagły nadciśnieniowy",
+"s": "Ciśnienie > 180/120 z ostrym uszkodzeniem narządów",
+"sev": "max",
+"k": [
+[
+"20-25%",
+"maks. spadek MAP w pierwszej godzinie"
+],
+[
+"160/100",
+"cel po 2-6 h"
+],
+[
+"Uszkodzenie narządów",
+"ono decyduje, nie liczba"
+]
+],
+"ask": [
+"Dno oka, badanie neurologiczne, ciśnienie na obu ramionach",
+"EKG, troponina, RTG klatki",
+"Kreatynina, K⁺, badanie moczu, morfologia z rozmazem",
+"TK głowy przy objawach neurologicznych",
+"Test ciążowy"
+],
+"pearl": "Cel zależy od narządu.",
+"steps": [
+{
+"h": "Łóżko monitorowane, linia tętnicza",
+"d": []
+},
+{
+"h": "Wlew pierwszego wyboru",
+"d": [
+"Nikardypina · 5 mg/h i.v."
+],
+"n": "25 mg w 250 ml (0,1 mg/ml): 50 ml/h. Zwiększać o 2,5 mg/h co 5-15 min, maks. 15 mg/h."
+},
+{
+"h": "Lub bolusy",
+"d": [
+"Labetalol · 20 mg i.v. w 2 min",
+"lub Urapidyl · 12,5-25 mg i.v. powoli"
+],
+"n": "Labetalol 40-80 mg co 10 min, maks. 300 mg. Urapidyl: potem 5-40 mg/h."
+},
+{
+"h": "Obrzęk płuc lub ostry zespół wieńcowy",
+"d": [
+"Nitrogliceryna · 10-20 mcg/min i.v."
+],
+"n": "50 mg w 250 ml 5% glukozy. Maks. 200 mcg/min."
+},
+{
+"h": "Żaden niedostępny",
+"d": [
+"Nitroprusydek · 0,25-0,5 mcg/kg/min i.v."
+],
+"n": "50 mg w 250 ml 5% glukozy (200 mcg/ml), chronić przed światłem. Zwykle maks. 2; 10 mcg/kg/min przez ≤ 10 min."
+},
+{
+"h": "Inne cele",
+"d": [
+"Rozwarstwienie: najpierw beta-bloker, potem SBP < 120 w ciągu 20 min",
+"Ciężki stan przedrzucawkowy: < 160/110"
+],
+"n": "Krwawienie śródmózgowe: SBP 130-150. Udar niedokrwienny: leczyć tylko > 220/120 lub > 185/110 przed trombolizą."
+}
+],
+"warn": [
+"Normalizacja ciśnienia w pierwszej godzinie: udar, zawał, niewydolność nerek",
+"Nifedypina podjęzykowo: nieprzewidywalna zapaść",
+"Labetalol w astmie, bloku lub ostrej niewydolności serca",
+"Sam beta-bloker przy kokainie lub guzie chromochłonnym"
+],
+"call": [
+"Każdy przypadek → OIT lub oddział intensywnego nadzoru",
+"Rozwarstwienie, krwawienie lub rzucawka → od razu właściwy specjalista"
+],
+"out": [
+"Ciśnienie co 5-15 min",
+"Powtórzono badanie neurologiczne",
+"Diureza",
+"Leki doustne włączone przed odstawianiem wlewu"
+],
+"kw": [
+"przełom nadciśnieniowy",
+"encefalopatia",
+"wysokie ciśnienie",
+"obrzęk tarczy nerwu wzrokowego",
+"nadciśnienie złośliwe"
+],
+"ref": "AHA/ACC 2025 High Blood Pressure, ESC 2024 Hypertension"
+},
+{
+"id": "016",
+"sp": "cardio",
+"t": "Ciężkie nadciśnienie bez uszkodzenia narządów",
+"s": "> 180/120, bez ostrych objawów uszkodzenia narządów",
+"sev": "mod",
+"k": [
+[
+"Bez leków i.v.",
+"tutaj szkodzą"
+],
+[
+"30 min",
+"odpoczynek, potem pomiar ponownie"
+],
+[
+"1-7 dni",
+"kontrola ambulatoryjna"
+]
+],
+"ask": [
+"Powtórzyć ciśnienie na siedząco, właściwy mankiet, oba ramiona",
+"Badanie celowane: neurologia, serce, płuca, dno oka",
+"EKG, kreatynina, K⁺, badanie moczu, jeśli kontrola niepewna",
+"Pominięte dawki, NLPZ, leki obkurczające śluzówkę, stymulanty, ból, pełny pęcherz"
+],
+"pearl": "Leczyć pacjenta, nie liczbę. Najczęstsza przyczyna to pominięte leki.",
+"steps": [
+{
+"h": "Wykluczyć uszkodzenie narządów",
+"d": [],
+"n": "Ból w klatce, duszność, deficyt neurologiczny, utrata widzenia, ostre uszkodzenie nerek. Cokolwiek obecne → stan nagły nadciśnieniowy."
+},
+{
+"h": "Ciche pomieszczenie, leczyć ból i lęk",
+"d": [],
+"n": "Ponowny pomiar po 30 min."
+},
+{
+"h": "Odstawił leki?",
+"d": [
+"Wrócić do dotychczasowych leków doustnych"
+],
+"n": "Odstawienie klonidyny lub beta-blokera: włączyć ten sam lek."
+},
+{
+"h": "Nieleczone lub niekontrolowane",
+"d": [
+"Amlodypina · 5-10 mg p.o. raz na dobę",
+"lub Losartan · 50 mg p.o. raz na dobę"
+],
+"n": "Zwykle jeden długo działający lek doustny lub połączenie. Losartan: nie w ciąży ani hiperkaliemii; K⁺ i kreatynina po 1-2 tygodniach."
+},
+{
+"h": "Wypis",
+"d": [],
+"n": "Prawidłowe ciśnienie nie jest warunkiem wypisu. Pomiary w domu dwa razy na dobę."
+}
+],
+"warn": [
+"Nifedypina lub kaptopryl podjęzykowo, żeby szybko obniżyć liczbę",
+"Labetalol lub hydralazyna i.v. bez uszkodzenia narządów",
+"Zatrzymywanie pacjenta do normalizacji ciśnienia",
+"Przeoczenie ciąży lub połogu: ≥ 160/110 to stan nagły"
+],
+"call": [
+"Jakiekolwiek uszkodzenie narządów → stan nagły nadciśnieniowy, łóżko monitorowane",
+"Ciąża lub < 6 tygodni po porodzie z ≥ 160/110 → położnik od razu"
+],
+"out": [
+"Bez objawów alarmowych",
+"Recepta wydana",
+"Wizyta w ciągu 1-7 dni",
+"Omówiono objawy wymagające powrotu"
+],
+"kw": [
+"pilny stan nadciśnieniowy",
+"wysokie ciśnienie",
+"bezobjawowe nadciśnienie",
+"ból głowy"
+],
+"ref": "AHA/ACC 2025 High Blood Pressure, ESC 2024 Hypertension"
+},
+{
+"id": "017",
+"sp": "cardio",
+"t": "Ostre zapalenie osierdzia",
+"s": "Ból opłucnowy zmniejszający się po pochyleniu do przodu",
+"sev": "mod",
+"k": [
+[
+"2 z 4",
+"ból, tarcie, EKG, płyn"
+],
+[
+"3 miesiące",
+"kolchicyna"
+],
+[
+"> 38 °C",
+"cecha dużego ryzyka: przyjąć"
+]
+],
+"ask": [
+"EKG: rozlane uniesienie ST, obniżenie PR",
+"Troponina: zapalenie mięśnia sercowego, jeśli podwyższona",
+"Echo: płyn",
+"CRP, morfologia, kreatynina",
+"RTG klatki"
+],
+"pearl": "Uniesienie ST z lustrzanym obniżeniem poza aVR i V1 to zawał, nie zapalenie osierdzia.",
+"steps": [
+{
+"h": "Wykluczyć zawał, rozwarstwienie i tamponadę",
+"d": []
+},
+{
+"h": "Lek przeciwzapalny: wybrać jeden",
+"d": [
+"Ibuprofen · 600 mg p.o. co 8 h",
+"lub Aspiryna · 750-1000 mg p.o. co 8 h"
+],
+"n": "Przez 1-2 tygodnie do ustąpienia bólu i normalizacji CRP, potem zmniejszać przez 2-4 tygodnie. Po zawale: aspiryna."
+},
+{
+"h": "Dodać kolchicynę",
+"d": [
+"Kolchicyna · 0,5 mg p.o. co 12 h"
+],
+"n": "< 70 kg: 0,5 mg raz na dobę. Przez 3 miesiące. Zmniejszyć lub unikać w niewydolności nerek; nie z klarytromycyną."
+},
+{
+"h": "Chronić żołądek",
+"d": [
+"Omeprazol · 20 mg p.o. raz na dobę"
+]
+},
+{
+"h": "NLPZ przeciwwskazane lub nieskuteczne",
+"d": [
+"Prednizon · 0,2-0,5 mg/kg p.o. raz na dobę"
+],
+"n": "Dopiero po wykluczeniu zakażenia; powoli zmniejszać."
+},
+{
+"h": "Odpoczynek",
+"d": [],
+"n": "Bez sportu do normalizacji objawów, CRP i EKG."
+}
+],
+"warn": [
+"Najpierw steroidy: więcej nawrotów",
+"Fibrynoliza przy rozlanym uniesieniu ST",
+"Odstawienie w pierwszym dniu bez bólu",
+"NLPZ w niewydolności nerek, przy leczeniu przeciwkrzepliwym lub wrzodzie"
+],
+"call": [
+"Gorączka > 38 °C, płyn > 20 mm, podostry początek, immunosupresja, uraz lub leki przeciwkrzepliwe → przyjąć",
+"Hipotensja lub wypełnione żyły szyjne → tamponada, drenaż"
+],
+"out": [
+"Wykonano echo",
+"Troponina ujemna",
+"Kontrola CRP za 1 tydzień",
+"Powrót przy duszności lub omdleniu"
+],
+"kw": [
+"opłucnowy ból w klatce",
+"tarcie osierdziowe",
+"rozlane uniesienie ST",
+"obniżenie PR"
+],
+"ref": "ESC 2015 and 2025 Pericardial Diseases",
+"ecg": [
+[
+"Rozlane uniesienie ST",
+"stemi"
+]
+]
+},
+{
+"id": "018",
+"sp": "cardio",
+"t": "Tamponada serca",
+"s": "Wstrząs, wypełnione żyły szyjne, płyn w osierdziu",
+"sev": "max",
+"k": [
+[
+"> 10 mmHg",
+"tętno paradoksalne"
+],
+[
+"20-50 ml",
+"po odbarczeniu może wrócić ciśnienie"
+],
+[
+"Drenaż",
+"jedyne leczenie"
+]
+],
+"ask": [
+"Echo przyłóżkowe: płyn, rozkurczowe zapadanie RV, szeroka IVC",
+"EKG: niski woltaż, alternans",
+"RTG klatki",
+"Morfologia, krzepnięcie, próba krzyżowa, kreatynina",
+"Przyczyna: nowotwór, rozwarstwienie, uraz, mocznica, leki przeciwkrzepliwe"
+],
+"pearl": "Liczy się szybkość, nie objętość: 150 ml zebrane szybko może zabić.",
+"steps": [
+{
+"h": "Utrzymać obciążenie wstępne i tętno",
+"d": [
+"NaCl 0,9% · 250-500 ml i.v. w 10-15 min"
+],
+"n": "Tylko przy hipotensji. Tlen, wygodna pozycja."
+},
+{
+"h": "Drenować od razu",
+"d": [
+"Lidokaina 1% · 5-10 ml s.c.",
+"Perikardiocenteza pod USG"
+],
+"n": "Największa kieszeń: koniuszek lub pod wyrostkiem mieczykowatym, igła 30-45° w stronę lewego barku. Zostawić cewnik pigtail."
+},
+{
+"h": "Pomost podczas przygotowań",
+"d": [
+"Noradrenalina · 0,05-0,1 mcg/kg/min i.v."
+],
+"n": "8 mg w 250 ml 5% glukozy (32 mcg/ml). Ograniczony efekt."
+},
+{
+"h": "Uraz lub rozwarstwienie",
+"d": [
+"Operacja"
+],
+"n": "Igła tylko ratunkowo przy zatrzymującym się krążeniu: odciągnąć tylko tyle, by wróciło tętno."
+},
+{
+"h": "Płyn",
+"d": [],
+"n": "Liczba komórek, posiew, cytologia, białko, LDH, ADA/gruźlica."
+}
+],
+"warn": [
+"Intubacja i dodatnie ciśnienie przed drenażem: NZK",
+"Diuretyki lub azotany na wypełnione żyły szyjne",
+"Czekanie na pełną triadę: hipotensja, żyły szyjne i ciche tony",
+"Upuszczenie > 1 l naraz: zespół dekompresyjny"
+],
+"call": [
+"Każdy przypadek → kardiolog i OIT",
+"Uraz, rozwarstwienie lub płyn ropny → kardiochirurg od razu"
+],
+"out": [
+"Poprawa ciśnienia i żył szyjnych",
+"Echo po drenażu",
+"RTG klatki: odma?",
+"Drenaż mierzony co godzinę"
+],
+"kw": [
+"płyn w osierdziu",
+"triada Becka",
+"tętno paradoksalne",
+"wstrząs",
+"alternans elektryczny"
+],
+"ref": "ESC 2015 and 2025 Pericardial Diseases"
+},
+{
+"id": "019",
+"sp": "cardio",
+"t": "Omdlenie",
+"s": "Krótka utrata przytomności z pełnym powrotem",
+"sev": "mod",
+"k": [
+[
+"EKG",
+"obowiązkowo u każdego pacjenta"
+],
+[
+"Wysiłkowe",
+"lub na leżąco = kardiogenne"
+],
+[
+"3 min",
+"pomiar ciśnienia na stojąco"
+]
+],
+"ask": [
+"12-odprowadzeniowe EKG: blok, długi QT, Brugada, fala delta, LVH, niedokrwienie",
+"Ciśnienie na leżąco, potem na stojąco po 1 i 3 min",
+"Glikemia, hemoglobina; test ciążowy",
+"Troponina lub D-dimer tylko przy podejrzeniu",
+"Echo przy szmerze lub znanej chorobie serca"
+],
+"pearl": "Rozpoznanie dają wywiad i EKG. Rutynowe TK głowy bez urazu ani deficytu nic nie wnosi.",
+"steps": [
+{
+"h": "Czy to na pewno omdlenie?",
+"d": [],
+"n": "Długie splątanie lub przygryzienie boku języka → drgawki."
+},
+{
+"h": "Szukać tego, co zabija",
+"d": [],
+"n": "Arytmia, ostry zespół wieńcowy, ZP, rozwarstwienie, stenoza aortalna, krwawienie z przewodu pokarmowego, ciąża pozamaciczna, krwotok podpajęczynówkowy."
+},
+{
+"h": "Duże ryzyko: przyjąć i monitorować",
+"d": [],
+"n": "Wysiłkowe lub na leżąco, wcześniej kołatanie, bez zwiastunów, niewydolność serca, nieprawidłowe EKG, SBP < 90, nagły zgon w rodzinie < 40 r.ż."
+},
+{
+"h": "Ortostatyczne, odwodnienie",
+"d": [
+"Krystaloid zbilansowany · 500-1000 ml i.v. w 30-60 min"
+],
+"n": "Przejrzeć diuretyki, alfa-blokery, azotany."
+},
+{
+"h": "Odruchowe i małe ryzyko",
+"d": [],
+"n": "Wyjaśnić; nawodnienie, unikać czynników wyzwalających, przy zwiastunach skrzyżować nogi i napiąć mięśnie. Wypis."
+}
+],
+"warn": [
+"Wypis bez EKG",
+"Rozpoznanie wazowagalnego u osoby starszej z urazem i bez zwiastunów",
+"Przeoczenie krwawienia z przewodu pokarmowego: pytać o smoliste stolce, badanie per rectum",
+"Krótkie zrywania mięśni są w omdleniu częste i to nie padaczka"
+],
+"call": [
+"Omdlenie wysiłkowe, EKG dużego ryzyka lub choroba strukturalna → kardiolog, łóżko monitorowane",
+"Rozrusznik lub ICD → kontrola urządzenia"
+],
+"out": [
+"EKG opisane i podpisane",
+"Zapisano ciśnienie ortostatyczne",
+"Zapisano Canadian Syncope Risk Score",
+"Pouczono o prowadzeniu pojazdów"
+],
+"kw": [
+"zemdlenie",
+"utrata świadomości",
+"zasłabnięcie",
+"hipotensja ortostatyczna",
+"wazowagalne"
+],
+"ref": "ESC 2018 Syncope, ACC/AHA/HRS 2017 Syncope",
+"ecg": [
+[
+"Blok AV",
+"avb3"
+],
+[
+"Preekscytacja",
+"wpw"
+],
+[
+"Bradykardia",
+"brady"
+]
+]
+},
+{
+"id": "020",
+"sp": "cardio",
+"t": "Problem z rozrusznikiem lub ICD",
+"s": "Omdlenie, bradykardia lub wyładowania u pacjenta z urządzeniem",
+"sev": "high",
+"k": [
+[
+"≥ 3 w 24 h",
+"burza elektryczna"
+],
+[
+"Magnes na ICD",
+"wyłącza wyładowania, nie stymulację"
+],
+[
+"≥ 8 cm",
+"elektrody od generatora"
+]
+],
+"ask": [
+"12-odprowadzeniowe EKG: iglice, przechwycenie, wyczuwanie",
+"Kontrola urządzenia i karta pacjenta",
+"K⁺, Mg²⁺, troponina, stężenia leków",
+"RTG klatki: elektrody",
+"Obejrzeć lożę"
+],
+"pearl": "Magnes na rozruszniku = stymulacja ze stałą częstością. Magnes na ICD = bez wyładowań, stymulacja bez zmian.",
+"steps": [
+{
+"h": "Brak stymulacji lub przechwycenia, niestabilny",
+"d": [
+"Atropina · 1 mg i.v.",
+"Stymulacja przezskórna · 60-80/min"
+],
+"n": "Wyrównać K⁺ i kwasicę. Lub adrenalina 2-10 mcg/min i.v.: 4 mg w 250 ml (16 mcg/ml), 7,5-37,5 ml/h."
+},
+{
+"h": "Pauzy z powodu nadczułości",
+"d": [
+"Magnes na rozrusznik"
+],
+"n": "Wymusza stymulację ze stałą częstością."
+},
+{
+"h": "Wyładowania ICD bez VT/VF",
+"d": [
+"Magnes na ICD",
+"Midazolam · 1-2 mg i.v."
+],
+"n": "AF, SVT lub złamanie elektrody. Najpierw nakleić elektrody defibrylatora."
+},
+{
+"h": "Wyładowania ICD z powodu prawdziwego VT/VF",
+"d": [
+"Amiodaron · 150 mg i.v. w 10 min",
+"Propranolol · 40 mg p.o. co 6 h",
+"Siarczan magnezu · 2 g i.v. w 15 min"
+],
+"n": "Amiodaron w 100 ml 5% glukozy, potem 1 mg/min przez 6 h. Bez beta-blokera we wstrząsie. Sedacja; wyrównać K⁺."
+},
+{
+"h": "Częstoskurcz stymulatorowy",
+"d": [
+"Magnes"
+],
+"n": "Przerywa niekończącą się pętlę."
+}
+],
+"warn": [
+"Rezygnacja z defibrylacji zewnętrznej",
+"Magnes w prawdziwym VT bez defibrylatora zewnętrznego",
+"Nakłuwanie obrzękniętej loży",
+"Amiodaron, gdy burza to torsades: zastosować magnez i stymulację"
+],
+"call": [
+"≥ 2 wyładowania, omdlenie lub brak stymulacji → kardiolog od razu",
+"Zakażenie loży lub gorączka → posiewy krwi, zespół ds. urządzeń"
+],
+"out": [
+"Skontrolowano urządzenie",
+"Zdjęto magnes, terapie znów włączone",
+"Wyrównano elektrolity",
+"Jedno wyładowanie i dobry stan: kontrola w 24-48 h"
+],
+"kw": [
+"wyładowanie ICD",
+"awaria urządzenia",
+"burza elektryczna",
+"magnes",
+"brak przechwycenia"
+],
+"ref": "ESC 2021 Pacing, ESC 2022 Ventricular Arrhythmias, AHA 2025",
+"ecg": [
+[
+"Brak stymulacji",
+"brady"
+],
+[
+"VT",
+"vt"
+]
+]
+}
+]

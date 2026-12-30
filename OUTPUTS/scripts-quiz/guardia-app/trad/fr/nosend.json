@@ -1,0 +1,594 @@
+[
+{
+"id": "n01",
+"t": "Douleur épigastrique chez un diabétique",
+"looks": "Gastrite",
+"is": "Infarctus du myocarde inférieur",
+"ask": [
+"Début au repos ou à l'effort ?",
+"Sueurs, nausées ou essoufflement ?",
+"Diabète, tabac, HTA, coronaropathie ?",
+"Abdomen souple et indolore à la palpation ?"
+],
+"req": [
+"ECG 12 dérivations dans les 10 min, plus dérivations droites V3R-V4R si anomalies inférieures",
+"Dérivations postérieures V7-V9 si sous-décalage du ST en V1-V3",
+"Troponine ultrasensible à 0 et 1-3 h"
+],
+"rule": [
+"Pas de sortie avant : deux ECG et troponines sériées normaux",
+"Un soulagement par antiacide ne prouve rien",
+"Sus-décalage du ST → déclencher la reperfusion, ne pas attendre la troponine"
+],
+"card": "002"
+},
+{
+"id": "n02",
+"t": "Première colique néphrétique après 60 ans",
+"looks": "Calcul rénal",
+"is": "Anévrisme de l'aorte abdominale fissuré",
+"ask": [
+"Antécédent de calculs ?",
+"Syncope ou lipothymie ?",
+"Tabac, HTA, anévrisme connu ou antécédents familiaux ?",
+"Douleur dorsale ou inguinale non modifiée par la position ?"
+],
+"req": [
+"Échographie de l'aorte au lit maintenant",
+"Angioscanner si aorte ≥ 3 cm et patient stable",
+"NFS, groupe et RAI, créatinine"
+],
+"rule": [
+"Pas de sortie avant : aorte vue et mesurée < 3 cm",
+"Une hématurie n'exclut pas un anévrisme",
+"Hypotension avec anévrisme connu → bloc opératoire, pas la file du scanner"
+],
+"card": "165"
+},
+{
+"id": "n03",
+"t": "Douleur thoracique ou dorsale brutale avec ECG normal",
+"looks": "Douleur musculaire",
+"is": "Dissection aortique aiguë",
+"ask": [
+"Maximale dès la première minute ?",
+"Migre vers le dos, le cou ou l'abdomen ?",
+"Anévrisme connu, syndrome de Marfan, bicuspidie ou chirurgie aortique ?",
+"Syncope, faiblesse d'un membre ou perte de vision, même brève ?"
+],
+"req": [
+"PA aux deux bras et pouls aux quatre membres",
+"Angioscanner de toute l'aorte si risque élevé",
+"D-dimères seulement si risque faible (ADD-RS 0-1)",
+"Échographie au lit : épanchement, insuffisance aortique"
+],
+"rule": [
+"Pas de sortie avant : score de risque de dissection noté et examen correspondant négatif",
+"Une radio de thorax normale ne l'exclut pas",
+"Ni anticoagulant ni thrombolytique tant qu'elle est suspectée"
+],
+"card": "005"
+},
+{
+"id": "n04",
+"t": "Céphalée brutale calmée par un antalgique",
+"looks": "Migraine",
+"is": "Hémorragie sous-arachnoïdienne",
+"ask": [
+"Maximum atteint en moins de 1 min ?",
+"Différente de toutes vos céphalées antérieures ?",
+"Syncope, vomissements, convulsions ou cervicalgie au début ?",
+"Début à l'effort ou pendant un rapport sexuel ?",
+"Antécédents familiaux d'anévrisme ?"
+],
+"req": [
+"Scanner cérébral sans injection, idéalement dans les 6 h du début",
+"Si > 6 h et scanner normal : ponction lombaire ou angioscanner",
+"Raideur de nuque, IIIe paire crânienne et fond d'œil"
+],
+"rule": [
+"Pas de sortie avant : scanner normal dans les 6 h du début, lu par un expert, ou ponction lombaire ou angioscanner normal",
+"Un soulagement sous traitement n'exclut pas une hémorragie",
+"Un examen neurologique normal ne l'exclut pas"
+],
+"card": "105"
+},
+{
+"id": "n05",
+"t": "Syncope à l'effort ou sans prodrome",
+"looks": "Malaise vagal simple",
+"is": "Arythmie ou cardiopathie structurelle",
+"ask": [
+"À l'effort ou en position couchée ?",
+"Palpitations ou douleur thoracique avant ?",
+"Prodromes : chaleur, nausées ou sueurs ?",
+"Mort subite dans la famille avant 50 ans ?",
+"Cardiopathie connue ou médicaments allongeant le QT ?"
+],
+"req": [
+"ECG 12 dérivations : QT, onde delta, aspect de Brugada, bloc, hypertrophie",
+"Scope en continu",
+"Échocardiographie si souffle, ECG anormal ou syncope d'effort",
+"Troponine si douleur thoracique ou ECG anormal"
+],
+"rule": [
+"Pas de sortie avant : ECG normal et aucun signe d'alarme cardiaque",
+"Syncope d'effort → hospitaliser ou cardiologue le jour même",
+"Pas de sport avant le bilan"
+],
+"card": "019"
+},
+{
+"id": "n06",
+"t": "Anxiété avec dyspnée et tachycardie",
+"looks": "Attaque de panique",
+"is": "Embolie pulmonaire",
+"ask": [
+"Chirurgie récente, immobilisation ou long voyage ?",
+"Œstrogènes, grossesse ou post-partum ?",
+"Cancer ou antécédent de thrombose ?",
+"Gonflement ou douleur d'une jambe ?",
+"Douleur à l'inspiration, hémoptysie ou syncope ?"
+],
+"req": [
+"SpO2 au repos et à la marche, FR, ECG",
+"Wells ou PERC noté dans le dossier",
+"D-dimères ou angioscanner selon la probabilité"
+],
+"rule": [
+"Pas de sortie avant : pouls et SpO2 normalisés et EP exclue par une règle ou un examen",
+"La panique est un diagnostic d'élimination, surtout au premier épisode",
+"Poumons clairs et hypoxémie = embolie jusqu'à preuve du contraire"
+],
+"card": "024"
+},
+{
+"id": "n07",
+"t": "Douleur pelvienne chez une femme en âge de procréer",
+"looks": "Règles douloureuses ou cystite",
+"is": "Grossesse extra-utérine",
+"ask": [
+"Date des dernières règles normales ?",
+"Saignement, même léger ?",
+"Douleur d'épaule ou syncope ?",
+"Antécédent de GEU, chirurgie tubaire, infection ou stérilet ?"
+],
+"req": [
+"Test de grossesse chez toutes, quelle que soit l'histoire",
+"Échographie endovaginale si positif, quel que soit le taux d'hCG",
+"Échographie au lit : épanchement",
+"Groupe sanguin, Rh et NFS"
+],
+"rule": [
+"Pas de sortie avant : test de grossesse négatif, ou grossesse vue dans l'utérus",
+"Contraception, stérilisation ou règles récentes n'excluent pas une grossesse",
+"Test positif et utérus vide → gynécologue aujourd'hui"
+],
+"card": "168"
+},
+{
+"id": "n08",
+"t": "Lombalgie avec troubles urinaires",
+"looks": "Lombalgie commune",
+"is": "Syndrome de la queue de cheval",
+"ask": [
+"Dysurie, rétention ou incontinence ?",
+"Engourdissement entre les jambes ou à l'essuyage ?",
+"Faiblesse ou douleur des deux jambes ?",
+"Troubles sexuels ou du contrôle des selles ?",
+"Cancer ?"
+],
+"req": [
+"Sensibilité périnéale et tonus anal",
+"Résidu post-mictionnel au bladder scan",
+"IRM lombosacrée en urgence"
+],
+"rule": [
+"Pas de sortie avant : sensibilité périnéale, force des jambes et miction normales et notées",
+"Résidu > 200 ml : suspicion renforcée, un faible volume ne l'exclut pas",
+"Suspicion clinique → IRM et chirurgie du rachis aujourd'hui, pas en ambulatoire"
+],
+"card": "113"
+},
+{
+"id": "n09",
+"t": "Jambe rouge, douleur bien pire que l'aspect",
+"looks": "Dermohypodermite",
+"is": "Fasciite nécrosante",
+"ask": [
+"Depuis combien d'heures cela s'étend-il ?",
+"Douleur au-delà de la rougeur, ou peau insensible ?",
+"Diabète, immunodépression, cirrhose ou drogues injectées ?",
+"Plaie récente, chirurgie, varicelle ou accouchement ?"
+],
+"req": [
+"Tracer le bord et réexaminer à 1-2 h",
+"Lactate, créatinine, sodium, CPK, NFS, CRP",
+"Chirurgien au lit du patient",
+"Scanner seulement s'il ne retarde pas la chirurgie"
+],
+"rule": [
+"Pas de sortie avant : douleur proportionnée et bord inchangé au réexamen",
+"Bulles, peau violacée, crépitation ou choc → bloc opératoire",
+"Un LRINEC bas ou une radio normale ne l'exclut pas"
+],
+"card": "080"
+},
+{
+"id": "n10",
+"t": "Douleur abdominale atroce avec abdomen souple",
+"looks": "Gastro-entérite ou constipation",
+"is": "Ischémie mésentérique aiguë",
+"ask": [
+"FA ou infarctus récent ?",
+"Début brutal suivi de vomissements ou de diarrhée ?",
+"Douleur après les repas et amaigrissement les mois précédents ?",
+"Antécédent de thrombose ou anticoagulant oublié ?"
+],
+"req": [
+"Angioscanner triphasique maintenant, ne pas attendre la créatinine",
+"Lactate et gaz du sang",
+"ECG",
+"Avis chirurgical en urgence"
+],
+"rule": [
+"Pas de sortie avant : angioscanner normal, si douleur disproportionnée",
+"Un lactate normal ne l'exclut pas",
+"Pas de diagnostic de gastro-entérite chez un sujet âgé sans diarrhée"
+],
+"card": "164"
+},
+{
+"id": "n11",
+"t": "Vertiges et vomissements avec risque vasculaire",
+"looks": "Labyrinthite",
+"is": "AVC cérébelleux ou du tronc cérébral",
+"ask": [
+"Continu, ou seulement aux mouvements de la tête ?",
+"Station debout et marche possibles sans aide ?",
+"Céphalée ou cervicalgie, vision double, trouble de la parole ou de la déglutition ?",
+"Baisse d'audition récente ?",
+"HTA, diabète, FA, traumatisme cervical ?"
+],
+"req": [
+"Marche : faire marcher le patient",
+"HINTS par un examinateur formé si vertige continu avec nystagmus",
+"IRM de diffusion et angioscanner si signe central",
+"Glycémie et ECG"
+],
+"rule": [
+"Pas de sortie avant : le patient marche sans aide et sans signe central",
+"Un scanner normal n'exclut pas un AVC de la fosse postérieure",
+"IRM normale les premières 48 h mais suspicion persistante : la refaire"
+],
+"card": "110"
+},
+{
+"id": "n12",
+"t": "Syndrome grippal avec pétéchies ou douleur intense des membres",
+"looks": "Grippe",
+"is": "Sepsis ou méningite à méningocoque",
+"ask": [
+"Combien d'heures depuis le début ?",
+"Nouvelles taches sur la peau ?",
+"Céphalées, cervicalgie ou gêne à la lumière ?",
+"Contact avec un cas, internat, splénectomie ?"
+],
+"req": [
+"Déshabiller complètement et presser les taches avec un verre",
+"Lactate, hémocultures, NFS, hémostase",
+"Ponction lombaire sans contre-indication, sans retarder l'antibiotique"
+],
+"rule": [
+"Pas de sortie avant : toute la peau examinée et constantes normales",
+"Purpura ne s'effaçant pas et fièvre → ceftriaxone 2 g IV immédiatement",
+"L'absence de raideur de nuque ne l'exclut pas"
+],
+"card": "075"
+},
+{
+"id": "n13",
+"t": "Céphalées et nausées chez plusieurs personnes du foyer",
+"looks": "Virose ou intoxication alimentaire",
+"is": "Intoxication au monoxyde de carbone",
+"ask": [
+"Quelqu'un d'autre, ou un animal, malade au même endroit ?",
+"Chauffage, cuisinière, chaudière, groupe électrogène ou incendie ?",
+"Amélioration en sortant ?",
+"Perte de connaissance, même brève ?",
+"Enceinte ?"
+],
+"req": [
+"Carboxyhémoglobine par CO-oxymétrie, veineuse ou artérielle",
+"ECG et troponine",
+"Lactate et test de grossesse"
+],
+"rule": [
+"Pas de sortie avant : carboxyhémoglobine connue, interprétée selon le délai d'exposition et l'oxygène reçu",
+"Une SpO2 normale à l'oxymètre n'exclut rien",
+"Personne ne rentre avant le contrôle de la source"
+],
+"card": "135"
+},
+{
+"id": "n14",
+"t": "Vomissements et douleur abdominale chez un jeune",
+"looks": "Gastro-entérite",
+"is": "Acidocétose diabétique",
+"ask": [
+"Plus de soif et d'urines les dernières semaines ?",
+"Amaigrissement ?",
+"Diabète, insuline oubliée ou panne de pompe ?",
+"Inhibiteur de SGLT2 ?"
+],
+"req": [
+"Glycémie capillaire chez tout patient qui vomit",
+"Cétonémie, ou cétonurie à défaut",
+"Gaz veineux et ionogramme"
+],
+"rule": [
+"Pas de sortie avant : glycémie connue et, si élevée ou sous inhibiteur de SGLT2, cétones et pH normaux",
+"Respiration ample et poumons clairs : acidose, pas anxiété",
+"Une glycémie normale ne l'exclut pas sous inhibiteur de SGLT2, en cas de grossesse ou de jeûne"
+],
+"card": "058"
+},
+{
+"id": "n15",
+"t": "Douleur abdominale basse et vomissements chez un jeune homme",
+"looks": "Appendicite ou colique",
+"is": "Torsion testiculaire",
+"ask": [
+"Heure exacte du début ?",
+"Douleur testiculaire, même brève ou ancienne ?",
+"Début brutal ou pendant le sommeil ?",
+"Fièvre ou brûlures urinaires ?"
+],
+"req": [
+"Examiner les testicules de tout homme ayant une douleur abdominale",
+"Réflexe crémastérien, testicule ascensionné ou horizontal",
+"Urologue immédiatement. Doppler seulement s'il ne retarde pas la chirurgie"
+],
+"rule": [
+"Pas de sortie avant : les deux testicules examinés et normaux",
+"Forte suspicion → exploration dans les 6 h du début, sans attendre l'échographie",
+"Un Doppler normal avec douleur typique ne l'exclut pas"
+],
+"card": "167"
+},
+{
+"id": "n16",
+"t": "Sujet âgé sous anticoagulant après une chute mineure",
+"looks": "Simple contusion",
+"is": "Hémorragie intracrânienne",
+"ask": [
+"Quel anticoagulant ou antiagrégant, et heure de la dernière prise ?",
+"La tête a-t-elle heurté quelque chose ?",
+"Céphalées, vomissements ou changement de comportement ?",
+"Pourquoi la chute : syncope, AVC, infection ?"
+],
+"req": [
+"Scanner cérébral même si Glasgow 15 et asymptomatique",
+"INR si warfarine, NFS, créatinine",
+"Évaluer le rachis cervical et les hanches"
+],
+"rule": [
+"Pas de sortie avant : scanner normal et quelqu'un pour surveiller le patient 24 h",
+"Nouveaux symptômes après un scanner normal → le refaire",
+"Saignement au scanner → antagoniser l'anticoagulant immédiatement"
+],
+"card": "144"
+},
+{
+"id": "n17",
+"t": "Sujet âgé seulement faible ou « pas comme d'habitude »",
+"looks": "Grand âge ou démence",
+"is": "Sepsis",
+"ask": [
+"Comment était le patient il y a 3 jours ?",
+"Mange, boit et urine ?",
+"Confusion récente ou chutes ?",
+"Sonde, escarres, hospitalisation ou antibiotiques récents ?"
+],
+"req": [
+"Constantes complètes avec FR, et NEWS2",
+"Lactate, NFS, créatinine, glycémie, ionogramme",
+"Urines, radio de thorax, peau et abdomen",
+"ECG et troponine"
+],
+"rule": [
+"Pas de sortie avant : cause prouvée et constantes à l'état de base",
+"L'absence de fièvre n'exclut pas une infection chez le sujet âgé",
+"Ne pas accuser une bactériurie sans signes urinaires et arrêter de chercher"
+],
+"card": "074"
+},
+{
+"id": "n18",
+"t": "Fièvre après chimiothérapie, bon état apparent",
+"looks": "Infection virale",
+"is": "Neutropénie fébrile",
+"ask": [
+"Date de la dernière chimiothérapie ?",
+"Température maximale à domicile ?",
+"VVC, ou frissons à son utilisation ?",
+"Antécédent de bactérie résistante ?"
+],
+"req": [
+"NFS avec formule, en urgence",
+"Hémocultures : périphériques et sur la voie",
+"Lactate, créatinine, bilan hépatique, radio de thorax si signes respiratoires"
+],
+"rule": [
+"Pas de sortie avant : taux de neutrophiles connu",
+"Première dose d'antibiotique dans les 60 min, avant les résultats",
+"Seuls MASCC ≥ 21, stable, entouré et avec accord de l'oncologue peuvent rentrer"
+],
+"card": "081"
+},
+{
+"id": "n19",
+"t": "Rachialgie avec fièvre",
+"looks": "Douleur musculaire ou infection rénale",
+"is": "Abcès épidural rachidien",
+"ask": [
+"Drogues injectées, diabète, immunodépression ou dialyse ?",
+"Bactériémie, infiltration rachidienne ou chirurgie récente ?",
+"Douleur nocturne ou en un point précis ?",
+"Faiblesse, engourdissement ou trouble urinaire ?"
+],
+"req": [
+"CRP et VS, NFS, 2 paires d'hémocultures",
+"IRM de tout le rachis avec injection",
+"Examen neurologique et résidu post-mictionnel"
+],
+"rule": [
+"Pas de sortie avant : IRM normale, ou CRP et VS normales sans facteur de risque ni déficit",
+"Ne pas attendre le déficit : une paralysie installée peut être définitive",
+"Fièvre, rachialgie et déficit → IRM, antibiotiques et chirurgien maintenant"
+],
+"card": "113"
+},
+{
+"id": "n20",
+"t": "Fourmillements et jambes lourdes après une infection récente",
+"looks": "Anxiété ou fatigue",
+"is": "Syndrome de Guillain-Barré",
+"ask": [
+"Cela monte-t-il depuis les pieds ?",
+"Diarrhée ou infection respiratoire dans les 6 dernières semaines ?",
+"Difficulté dans les escaliers ou pour se lever ?",
+"Difficulté à avaler, à respirer ou à bouger le visage ?"
+],
+"req": [
+"ROT : diminués ou abolis",
+"Capacité vitale forcée, à répéter toutes les 2-4 h",
+"Potassium, CPK, ECG",
+"Ponction lombaire et avis neurologique"
+],
+"rule": [
+"Pas de sortie avant : force, ROT et marche normaux",
+"Une SpO2 normale ne rassure pas : elle chute tard",
+"Capacité vitale < 20 ml/kg ou chute rapide → réanimation"
+],
+"card": "111"
+},
+{
+"id": "n21",
+"t": "Épigastralgie ou céphalées après 20 semaines de grossesse",
+"looks": "Brûlures gastriques ou céphalée de tension",
+"is": "Pré-éclampsie sévère ou HELLP syndrome",
+"ask": [
+"Terme de la grossesse, ou jours depuis l'accouchement ?",
+"Phosphènes ou vision floue ?",
+"Gonflement brutal, nausées ou malaise général ?",
+"HTA actuelle ou lors d'une autre grossesse ?"
+],
+"req": [
+"PA bien mesurée, à reprendre dans les 15 min si ≥ 160/110 mmHg",
+"Plaquettes, transaminases, créatinine, LDH",
+"Rapport protéinurie/créatininurie",
+"Évaluation fœtale et obstétricien"
+],
+"rule": [
+"Pas de sortie avant : PA < 140/90 mmHg, plaquettes et transaminases normales",
+"Possible jusqu'à 6 semaines après l'accouchement",
+"Un HELLP est possible avec PA normale et sans protéinurie"
+],
+"card": "173"
+},
+{
+"id": "n22",
+"t": "Vomissements et hypotension chez un patient sous corticoïdes",
+"looks": "Gastro-entérite",
+"is": "Insuffisance surrénalienne aiguë",
+"ask": [
+"Corticoïdes par toute voie, et quand arrêtés ou oubliés ?",
+"Maladie d'Addison, chirurgie hypophysaire ou surrénalienne ?",
+"Infection, chirurgie ou traumatisme récents ?",
+"Immunothérapie par inhibiteur de checkpoint ?"
+],
+"req": [
+"Sodium, potassium, glycémie, créatinine",
+"Cortisol et ACTH si possible, sans retarder le traitement",
+"Chercher le déclencheur : infection, infarctus"
+],
+"rule": [
+"Pas de sortie avant : PA normale sans remplissage et corticoïde PO toléré",
+"Si suspicion : hydrocortisone 100 mg IV ou IM immédiatement",
+"Vomissements chez un patient corticodépendant = injection, pas comprimés"
+],
+"card": "065"
+},
+{
+"id": "n23",
+"t": "Fièvre au retour des tropiques",
+"looks": "Grippe",
+"is": "Paludisme",
+"ask": [
+"Quels pays, et date du retour ?",
+"Prophylaxie : quel médicament et prise complète ?",
+"Fièvre ces derniers jours, même absente maintenant ?",
+"Enceinte, splénectomisé ou immunodéprimé ?",
+"Urines foncées, ictère ou confusion ?"
+],
+"req": [
+"Test rapide, frottis et goutte épaisse aujourd'hui",
+"Si négatif, refaire toutes les 12-24 h jusqu'à 3 fois",
+"NFS, glycémie, créatinine, bilirubine, lactate"
+],
+"rule": [
+"Pas de sortie avant : premier test négatif et contrôles organisés",
+"La prophylaxie n'exclut pas le paludisme",
+"Falciparum ou tout signe de gravité → hospitaliser, artésunate IV si grave"
+],
+"card": "085"
+},
+{
+"id": "n24",
+"t": "A pris beaucoup de paracétamol et se sent bien",
+"looks": "Pas d'intoxication",
+"is": "Intoxication au paracétamol avant l'insuffisance hépatique",
+"ask": [
+"Quantité exacte, produit et heure ?",
+"Prise unique, ou répétée sur des heures ou des jours ?",
+"Autres médicaments ou alcool ?",
+"Intention de se faire du mal ?"
+],
+"req": [
+"Paracétamolémie à ≥ 4 h de l'ingestion",
+"ALAT, INR, créatinine, gaz veineux",
+"ECG et dosage d'autres toxiques selon le contexte"
+],
+"rule": [
+"Pas de sortie avant : paracétamolémie sous la ligne de traitement et ALAT normales",
+"Heure inconnue, ingestion étalée ou > 8 h avec dose toxique → débuter l'acétylcystéine sans attendre le dosage",
+"L'absence de symptômes les premières 24 h ne veut rien dire. Avis psychiatrique toujours"
+],
+"card": "126"
+},
+{
+"id": "n25",
+"t": "Douleur de jambe croissante sous plâtre ou après un choc",
+"looks": "Douleur normale de fracture",
+"is": "Syndrome des loges",
+"ask": [
+"S'aggrave malgré les antalgiques ?",
+"Douleur à la mobilisation des orteils ou des doigts ?",
+"Fourmillements ou engourdissement ?",
+"Écrasement, bandage serré ou anticoagulant ?"
+],
+"req": [
+"Ouvrir le plâtre et tous les pansements jusqu'à la peau",
+"Douleur à l'étirement passif, tension, sensibilité. Répéter toutes les 30-60 min",
+"Pression des loges en cas de doute ou si patient inconscient",
+"CPK, potassium, créatinine"
+],
+"rule": [
+"Pas de sortie avant : douleur contrôlée et étirement passif indolore",
+"Un pouls palpable ne l'exclut pas",
+"Diagnostic clinique → fasciotomie dans les 6 h, ne pas attendre les examens"
+],
+"card": "152"
+}
+]

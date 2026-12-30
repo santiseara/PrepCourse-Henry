@@ -61,8 +61,13 @@ def check(l,solo=None):
         if s.count('___')!=t.count('___'): bad.append((i,'BLANCOS',s,t))
     print(l,len(T),'de',len(S),'avisos',len(bad),dict(collections.Counter(b[1] for b in bad)))
     return bad
+def miles(s,t):
+    "25,000 escrito 25000 en la traduccion -> 25 000 (espacio duro)"
+    for m in re.findall(r'\d{1,3}(?:,000)+',s):
+        p=m.replace(',',''); t=re.sub(r'(?<!\d)'+p+r'(?!\d)',m.replace(',','\u00a0'),t)
+    return t
 def merge(l):
-    S,T=rd('src'),rd(l); M={s:T[i] for i,s in S.items()}
+    S,T=rd('src'),rd(l); M={s:miles(s,T[i]) for i,s in S.items()}
     for f in ALL: json.dump(walk(json.load(open(B+f'en/{f}.json')),lambda s:M[s],'',f),open(B+f'trad/{l}/{f}.json','w'),ensure_ascii=False,indent=0)
     print(l,'ok')
 if __name__=='__main__':

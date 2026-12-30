@@ -1,0 +1,2110 @@
+[
+{
+"id": "158",
+"sp": "cirugia",
+"t": "Acute buik: is het chirurgisch?",
+"s": "Hevige buikpijn < 7 dagen: beslis wel of niet opereren",
+"sev": "high",
+"k": [
+[
+"Eerst pijn",
+"dan braken: chirurgisch"
+],
+[
+"ECG",
+"bij elke epigastrische pijn ≥ 40"
+],
+[
+"hCG",
+"bij elke vruchtbare vrouw"
+]
+],
+"ask": [
+"ECG, hCG, glucose, lactaat",
+"Bloedbeeld, creatinine, leverwaarden, lipase, urine",
+"Echo aan bed: aorta, vrij vocht, galblaas",
+"CT met i.v. contrast bij > 65 of twijfel"
+],
+"pearl": "Ouderen: soepele buik en normale leukocyten sluiten een catastrofe niet uit. Scan.",
+"steps": [
+{
+"h": "Nu chirurgisch",
+"d": [],
+"n": "Plankharde buik, shock met pijn, vrije lucht, pulserende massa, disproportionele pijn, niet-reponibele hernia, torsie."
+},
+{
+"h": "Resusciteren",
+"d": [
+"Ringerlactaat · 500 ml i.v. in 15 min, herhalen op geleide van effect"
+],
+"n": "Nuchter. Maagsonde bij braken of opgezette buik."
+},
+{
+"h": "Behandel nu de pijn",
+"d": [
+"Morfine · 0,05-0,1 mg/kg langzaam i.v.",
+"Ondansetron · 4 mg i.v. in 2-5 min"
+],
+"n": "Maskeert de diagnose niet."
+},
+{
+"h": "Peritonitis of sepsis",
+"d": [
+"Piperacilline-tazobactam · 4,5 g i.v. in 100 ml fys. zout in 30 min elke 6 uur"
+],
+"n": "Of ceftriaxon 2 g i.v. elke 24 uur plus metronidazol 500 mg i.v. elke 8 uur. Binnen 1 uur bij shock."
+},
+{
+"h": "Niet chirurgisch, wel gevaarlijk",
+"d": [],
+"n": "Onderwandinfarct, ketoacidose, basale pneumonie, pancreatitis, bijniercrisis, zoster."
+},
+{
+"h": "Onduidelijk en stabiel",
+"d": [],
+"n": "Observeren, na 6-12 uur opnieuw onderzoeken door dezelfde arts."
+}
+],
+"warn": [
+"Gastro-enteritis diagnosticeren zonder diarree",
+"Obstipatie als diagnose bij ouderen",
+"Liezen, testes en littekens niet onderzoeken",
+"Op creatinine wachten voor de CT bij verdenking ischemie of aneurysma"
+],
+"call": [
+"Plankharde buik, vrije lucht, shock of lactaat ≥ 4 mmol/L → nu chirurg",
+"Geen chirurg of CT en alarmsignalen → vandaag overplaatsen"
+],
+"out": [
+"Pijn opnieuw beoordeeld na analgesie",
+"Breukpoorten gecontroleerd",
+"Terug na 12-24 uur bij ontslag zonder diagnose"
+],
+"kw": [
+"buikpijn",
+"peritonitis",
+"défense musculaire",
+"loslaatpijn",
+"acute buik"
+],
+"ref": "WSES, ACEP, SSC 2021"
+},
+{
+"id": "159",
+"sp": "cirugia",
+"t": "Appendicitis",
+"s": "Periumbilicale pijn die naar rechtsonder trekt",
+"sev": "high",
+"k": [
+[
+"Alvarado ≥ 7",
+"waarschijnlijk"
+],
+[
+"< 24 uur",
+"operatie indien ongecompliceerd"
+],
+[
+"Fecoliet",
+"alleen antibiotica faalt vaker"
+]
+],
+"ask": [
+"Alvarado- of AIR-score",
+"Bloedbeeld, CRP, urine, hCG",
+"Eerst echo bij jong of zwanger",
+"CT bij twijfel, > 40 jaar of verdenking abces"
+],
+"pearl": "In de zwangerschap en bij ouderen kan de pijn elders zitten en zijn de leukocyten misleidend.",
+"steps": [
+{
+"h": "Voorbereiden",
+"d": [
+"Ringerlactaat · 500-1000 ml i.v. in 1 uur",
+"Morfine · 0,05-0,1 mg/kg langzaam i.v.",
+"Ondansetron · 4 mg i.v. in 2-5 min"
+],
+"n": "Nuchter."
+},
+{
+"h": "Antibioticum bij diagnose",
+"d": [
+"Ceftriaxon · 2 g i.v. in 100 ml fys. zout in 30 min elke 24 uur",
+"Metronidazol · 500 mg i.v. in 30 min elke 8 uur"
+],
+"n": "Ernstige bètalactamallergie: ciprofloxacine 400 mg i.v. in 60 min elke 12 uur plus metronidazol."
+},
+{
+"h": "Ongecompliceerd",
+"d": [],
+"n": "Laparoscopische appendectomie binnen 24 uur. Daarna geen antibiotica."
+},
+{
+"h": "Geperforeerd of septisch",
+"d": [
+"Piperacilline-tazobactam · 4,5 g i.v. in 100 ml fys. zout in 30 min elke 6 uur"
+],
+"n": "Nu opereren. 3-5 dagen na bronbestrijding."
+},
+{
+"h": "Abces, stabiel",
+"d": [],
+"n": "Percutane drainage plus antibiotica; chirurg bepaalt het moment."
+},
+{
+"h": "Geselecteerd: geen fecoliet, liever geen operatie",
+"d": [
+"Dan Amoxicilline-clavulaanzuur · 875/125 mg oraal elke 12 uur"
+],
+"n": "Na 1-3 dagen i.v., totaal 7-10 dagen. Circa 30-40% wordt binnen enkele jaren alsnog geopereerd."
+}
+],
+"warn": [
+"Uitsluiten op normale leukocyten",
+"Pyurie toeschrijven aan een urineweginfectie: geprikkelde ureter",
+"Plotseling minder pijn: perforatie",
+"Ontslag bij vroege pijn zonder controle na 12-24 uur"
+],
+"call": [
+"Bevestigd of Alvarado ≥ 7 → chirurg",
+"Diffuse peritonitis of sepsis → nu OK"
+],
+"out": [
+"hCG vastgelegd",
+"Tijdstip antibioticum genoteerd",
+"Laatste maaltijd vastgelegd"
+],
+"kw": [
+"pijn rechtsonder",
+"McBurney",
+"Rovsing",
+"blindedarmontsteking"
+],
+"ref": "WSES Jerusalem 2020, CODA 2020"
+},
+{
+"id": "160",
+"sp": "cirugia",
+"t": "Galsteenkoliek en acute cholecystitis",
+"s": "Pijn rechtsboven na een maaltijd",
+"sev": "high",
+"k": [
+[
+"< 6 uur",
+"koliek; langer: cholecystitis"
+],
+[
+"Murphy",
+"het best met de echoprobe"
+],
+[
+"< 72 uur",
+"ideaal voor cholecystectomie"
+]
+],
+"ask": [
+"Echo: stenen, wand > 4 mm, vocht, galweg",
+"Bloedbeeld, CRP, bilirubine, leverwaarden, lipase",
+"ECG bij leeftijd ≥ 40",
+"hCG"
+],
+"pearl": "Icterus hoort niet bij gewone cholecystitis: zoek een galwegsteen of cholangitis.",
+"steps": [
+{
+"h": "Pijn: eerst NSAID",
+"d": [
+"Ketorolac · 15-30 mg i.v. in 1 min",
+"of Diclofenac · 75 mg i.m.",
+"Zo nodig: Morfine · 0,05-0,1 mg/kg langzaam i.v."
+],
+"n": "Geen NSAID bij nierinsufficiëntie, ulcus of antistolling."
+},
+{
+"h": "Braken",
+"d": [
+"Ondansetron · 4 mg i.v. in 2-5 min"
+]
+},
+{
+"h": "Koliek: pijn weg, normaal lab, geen koorts",
+"d": [],
+"n": "Ontslag, vetarm dieet, electieve operatie binnen weken."
+},
+{
+"h": "Cholecystitis: koorts, Murphy of CRP",
+"d": [
+"Ceftriaxon · 2 g i.v. in 100 ml fys. zout in 30 min elke 24 uur",
+"Metronidazol · 500 mg i.v. in 30 min elke 8 uur"
+],
+"n": "Nuchter, vocht. Metronidazol vooral bij ernstig beeld of biliodigestieve anastomose."
+},
+{
+"h": "Sepsis of nosocomiaal",
+"d": [
+"Piperacilline-tazobactam · 4,5 g i.v. in 100 ml fys. zout in 30 min elke 6 uur"
+]
+},
+{
+"h": "Bronbestrijding",
+"d": [],
+"n": "Vroege laparoscopische cholecystectomie, ≤ 72 uur en tot 7-10 dagen. Te ziek: percutane drainage. Antibiotica stoppen ≤ 24 uur na de operatie."
+}
+],
+"warn": [
+"Epigastrische pijn galpijn noemen zonder ECG",
+"Diabetes of oudere: gangreen met weinig pijn",
+"Ontslag met koorts of pijn > 6 uur",
+"Pancreatitis missen: altijd lipase bepalen"
+],
+"call": [
+"Cholecystitis → vandaag chirurg",
+"Orgaanfalen, gas in de wand of perforatie → nu opereren en IC"
+],
+"out": [
+"Pijnvrij en verdraagt vocht",
+"Normaal bilirubine",
+"Operatiedatum bij koliek"
+],
+"kw": [
+"galstenen",
+"teken van Murphy",
+"vet eten",
+"galblaas"
+],
+"ref": "Tokyo Guidelines 2018, WSES 2020"
+},
+{
+"id": "161",
+"sp": "cirugia",
+"t": "Acute cholangitis",
+"s": "Koorts, icterus en pijn rechtsboven",
+"sev": "max",
+"k": [
+[
+"Charcot",
+"compleet bij circa 1 op 4"
+],
+[
+"< 24 uur",
+"draineren bij orgaanfalen"
+],
+[
+"< 48 uur",
+"draineren indien matig"
+]
+],
+"ask": [
+"Bloedkweken ×2 vóór antibioticum",
+"Bilirubine, AF, gamma-GT, ASAT, ALAT, lipase",
+"INR, trombocyten, creatinine, lactaat",
+"Echo; CT of MRCP als galwegverwijding onverklaard is"
+],
+"pearl": "Antibiotica kopen uren. De behandeling is de galweg draineren.",
+"steps": [
+{
+"h": "Antibioticum binnen 1 uur",
+"d": [
+"Piperacilline-tazobactam · 4,5 g i.v. in 100 ml fys. zout in 30 min elke 6 uur"
+],
+"n": "Licht tot matig: ceftriaxon 2 g i.v. elke 24 uur plus metronidazol 500 mg i.v. elke 8 uur."
+},
+{
+"h": "Nosocomiaal, stent of resistente verwekkers",
+"d": [
+"Meropenem · 1 g i.v. in 100 ml fys. zout in 30 min elke 8 uur"
+],
+"n": "Indien ernstig vancomycine toevoegen volgens lokaal protocol."
+},
+{
+"h": "Hypotensie of lactaat ≥ 4 mmol/L",
+"d": [
+"Ringerlactaat · 30 ml/kg i.v. in 3 uur",
+"Noradrenaline · 0,05-0,5 mcg/kg/min i.v."
+],
+"n": "MAP ≥ 65 mmHg. Noradrenaline: 8 mg in 250 ml glucose 5% (32 mcg/ml)."
+},
+{
+"h": "INR verlengd",
+"d": [
+"Vitamine K · 10 mg i.v. in 100 ml fys. zout in 30 min"
+],
+"n": "Corrigeert het tekort door obstructie vóór ERCP."
+},
+{
+"h": "Draineren",
+"d": [],
+"n": "ERCP. Orgaanfalen: zodra gestabiliseerd, < 24 uur. Matig: 24-48 uur. Geen ERCP: percutaan."
+},
+{
+"h": "Na drainage",
+"d": [],
+"n": "Antibioticum nog 4-7 dagen. Cholecystectomie in dezelfde opname bij stenen."
+}
+],
+"warn": [
+"Wachten op icterus: kan ontbreken",
+"Normale echo opvatten als uitsluiting",
+"Drainage uitstellen omdat de koorts zakt",
+"Gentamicine bij icterus en hypotensie: nierfalen"
+],
+"call": [
+"Shock, verwardheid, creatinine > 2 mg/dL (177 micromol/L), trombocyten < 100.000 → nu IC en ERCP",
+"Geen ERCP in huis → vandaag overplaatsen"
+],
+"out": [
+"Kweken afgenomen vóór antibioticum",
+"Lactaat herhaald na 2 uur",
+"Urine ≥ 0,5 ml/kg/h"
+],
+"kw": [
+"trias van Charcot",
+"Reynolds",
+"galwegsteen",
+"geelzucht",
+"biliaire sepsis"
+],
+"ref": "Tokyo Guidelines 2018, ESGE 2019, SSC 2021"
+},
+{
+"id": "162",
+"sp": "cirugia",
+"t": "Ileus door obstructie",
+"s": "Braken, opgezette buik, koliekpijn, geen flatus of ontlasting",
+"sev": "high",
+"k": [
+[
+"> 3 cm",
+"diameter dunne darm"
+],
+[
+"≥ 12 cm",
+"caecum: perforatierisico"
+],
+[
+"100 ml",
+"wateroplosbaar contrast via sonde"
+]
+],
+"ask": [
+"CT met i.v. contrast: niveau, oorzaak, ischemie",
+"Lactaat, bloedbeeld, creatinine, K⁺",
+"Liezen, littekens, rectaal toucher",
+"ECG bij afwijkend K⁺"
+],
+"pearl": "Geen eerdere operatie en geen hernia: dan zijn het geen adhesies. Zoek een tumor.",
+"steps": [
+{
+"h": "Decomprimeren",
+"d": [],
+"n": "Nuchter, maagsonde aan zuig of op hevel, blaaskatheter."
+},
+{
+"h": "Verliezen aanvullen",
+"d": [
+"Ringerlactaat · 1000 ml i.v. in 1 uur, dan op geleide van urineproductie"
+],
+"n": "Langzamer bij hartfalen. Sondeverlies aanvullen."
+},
+{
+"h": "K⁺ < 3,5 mEq/L en produceert urine",
+"d": [
+"Kaliumchloride · 20-40 mEq in 1 L fys. zout i.v., max 10 mEq/h"
+],
+"n": "Perifere lijn."
+},
+{
+"h": "Pijn en misselijkheid",
+"d": [
+"Morfine · 0,05-0,1 mg/kg langzaam i.v.",
+"Ondansetron · 4 mg i.v. in 2-5 min"
+]
+},
+{
+"h": "Adhesies zonder ischemie",
+"d": [
+"Wateroplosbaar contrast · 100 ml via maagsonde"
+],
+"n": "Na 2 uur drainage; 2-4 uur afklemmen. Foto na 8-24 uur: contrast in het colon voorspelt herstel. Grens 72 uur."
+},
+{
+"h": "Ischemie, perforatie of koorts",
+"d": [
+"Piperacilline-tazobactam · 4,5 g i.v. in 100 ml fys. zout in 30 min elke 6 uur"
+],
+"n": "Nu opereren. Sigmoïdvolvulus zonder peritonitis: endoscopische decompressie."
+}
+],
+"warn": [
+"Metoclopramide bij complete obstructie: perforatie",
+"Barium oraal",
+"Opioïd en naar huis wegens obstipatie bij ouderen",
+"Hernia femoralis niet onderzocht"
+],
+"call": [
+"Continue pijn, peritoneale prikkeling, stijgend lactaat of closed loop → nu chirurg",
+"Colonobstructie of caecum ≥ 12 cm → nu chirurg"
+],
+"out": [
+"Positie en productie van de sonde",
+"Urine ≥ 0,5 ml/kg/h",
+"Lactaat en onderzoek elke 4-6 uur",
+"K⁺ gecorrigeerd"
+],
+"kw": [
+"ileus",
+"adhesies",
+"hernia",
+"volvulus",
+"opgezette buik"
+],
+"ref": "WSES Bologna 2017"
+},
+{
+"id": "163",
+"sp": "cirugia",
+"t": "Maag-darmperforatie",
+"s": "Plotselinge hevige pijn met plankharde buik",
+"sev": "max",
+"k": [
+[
+"Plotseling",
+"de patiënt weet de minuut nog"
+],
+[
+"Vrije lucht",
+"ontbreekt op tot 1 op 3 foto's"
+],
+[
+"Elk uur",
+"uitstel verhoogt de sterfte"
+]
+],
+"ask": [
+"X-thorax staand; CT indien negatief of twijfel",
+"Lactaat, bloedgas, creatinine, kruisproef",
+"ECG en lipase",
+"NSAID's, steroïden, recente endoscopie?"
+],
+"pearl": "Ouderen en steroïdgebruikers perforeren stil: weinig pijn, geen plankharde buik, alleen verwardheid of tachycardie.",
+"steps": [
+{
+"h": "Resusciteren",
+"d": [
+"Ringerlactaat · 500-1000 ml i.v. in 30 min, tot 30 ml/kg"
+],
+"n": "Nuchter, maagsonde, blaaskatheter."
+},
+{
+"h": "Antibioticum binnen 1 uur",
+"d": [
+"Piperacilline-tazobactam · 4,5 g i.v. in 100 ml fys. zout in 30 min elke 6 uur"
+],
+"n": "Alternatief: ceftriaxon 2 g i.v. elke 24 uur plus metronidazol 500 mg i.v. elke 8 uur."
+},
+{
+"h": "Verdenking ulcus",
+"d": [
+"Pantoprazol · 80 mg i.v. in 100 ml fys. zout in 15-30 min",
+"Dan pantoprazol · 40 mg i.v. elke 12 uur"
+],
+"n": "Later testen op Helicobacter pylori."
+},
+{
+"h": "Pijn",
+"d": [
+"Morfine · 0,05-0,1 mg/kg langzaam i.v.",
+"of Fentanyl · 0,5-1 mcg/kg i.v. bij hypotensie"
+]
+},
+{
+"h": "MAP < 65 mmHg na vocht",
+"d": [
+"Noradrenaline · 0,05-0,5 mcg/kg/min i.v."
+],
+"n": "Noradrenaline: 8 mg in 250 ml glucose 5% (32 mcg/ml). Stel de operatie niet uit om getallen te normaliseren."
+},
+{
+"h": "Sluit het",
+"d": [],
+"n": "OK zodra de resuscitatie loopt, binnen 6 uur; direct bij shock."
+}
+],
+"warn": [
+"Uitsluiten op basis van een normale foto",
+"Barium of endoscopie bij verdenking",
+"Ketorolac tegen de pijn: NSAID bij een ulcus",
+"Empirisch antimycoticum voor iedereen: alleen indien kritiek ziek of immuungecompromitteerd"
+],
+"call": [
+"Elke vrije lucht of plankharde buik → nu chirurg",
+"Shock → chirurg, anesthesist en IC samen"
+],
+"out": [
+"Tijdstip antibioticum genoteerd",
+"Lactaat na 2 uur",
+"Gekruist bloed beschikbaar"
+],
+"kw": [
+"maagperforatie",
+"pneumoperitoneum",
+"plankharde buik",
+"vrije lucht"
+],
+"ref": "WSES 2020 perforated peptic ulcer, SSC 2021"
+},
+{
+"id": "164",
+"sp": "cirugia",
+"t": "Acute mesenteriale ischemie",
+"s": "Hevige pijn met soepele buik, atriumfibrilleren of vaatlijden",
+"sev": "max",
+"k": [
+[
+"Pijn >> onderzoek",
+"disproportioneel"
+],
+[
+"CT-angiografie",
+"nu, ook bij nierinsufficiëntie"
+],
+[
+"< 6 uur",
+"vóór darmnecrose"
+]
+],
+"ask": [
+"CT-angiografie, arteriële en veneuze fase, geen oraal contrast",
+"Lactaat: normaal sluit het niet uit",
+"Bloedgas, creatinine, INR, kruisproef",
+"ECG: atriumfibrilleren, infarct"
+],
+"pearl": "Pijn die niet op morfine reageert bij een patiënt met aritmie is een embolus tot de CT.",
+"steps": [
+{
+"h": "Resusciteren",
+"d": [
+"Ringerlactaat · 500-1000 ml i.v. in 30 min, herhalen op geleide van effect"
+],
+"n": "Zuurstof, nuchter, maagsonde."
+},
+{
+"h": "Antistolling bij diagnose",
+"d": [
+"Heparine · 80 IE/kg i.v. bolus, max 5000 IE",
+"Dan heparine · 18 IE/kg/h i.v."
+],
+"n": "25.000 IE in 250 ml fys. zout (100 IE/ml). aPTT 1,5-2,5 maal controle na 6 uur. Niet bij actieve bloeding."
+},
+{
+"h": "Antibioticum",
+"d": [
+"Piperacilline-tazobactam · 4,5 g i.v. in 100 ml fys. zout in 30 min elke 6 uur"
+],
+"n": "Bacteriële translocatie."
+},
+{
+"h": "Pijn",
+"d": [
+"Fentanyl · 0,5-1 mcg/kg i.v. elke 10-15 min"
+]
+},
+{
+"h": "Reperfusie",
+"d": [],
+"n": "Embolus of trombose: endovasculair zonder peritonitis. Peritonitis: laparotomie. Veneus: eerst heparine."
+},
+{
+"h": "Shock houdt aan",
+"d": [
+"Noradrenaline · laagste effectieve dosis, vanaf 0,05 mcg/kg/min i.v."
+],
+"n": "Noradrenaline: 8 mg in 250 ml glucose 5% (32 mcg/ml). Eerst vocht; vermijd zo mogelijk vasopressine."
+}
+],
+"warn": [
+"Wachten tot lactaat stijgt: dan is er necrose",
+"Op creatinine wachten vóór de CT",
+"Digoxine of hoge dosis vasoconstrictoren: verergeren ischemie",
+"Gastro-enteritis noemen vanwege vroege diarree"
+],
+"call": [
+"Elke verdenking → vaatchirurg en chirurg tegelijk met de CT-aanvraag",
+"Geen vaatchirurgie → overplaatsen met heparine"
+],
+"out": [
+"Tijd tot CT < 1 uur",
+"Lactaat elke 2-4 uur",
+"aPTT na 6 uur"
+],
+"kw": [
+"darmischemie",
+"mesenteriale embolie",
+"atriumfibrilleren",
+"postprandiale pijn"
+],
+"ref": "WSES 2022, ESVS 2017"
+},
+{
+"id": "165",
+"sp": "cirugia",
+"t": "Geruptureerd aneurysma van de abdominale aorta",
+"s": "Buik- of rugpijn, hypotensie, pulserende massa",
+"sev": "max",
+"k": [
+[
+"RR syst. 70-90",
+"indien wakker en aanspreekbaar"
+],
+[
+"Echo",
+"aorta > 3 cm, aan bed"
+],
+[
+"> 50 jaar",
+"eerste niersteenkoliek: echo aorta"
+]
+],
+"ask": [
+"Echo aan bed: 1 minuut",
+"CT-angiografie alleen als het de operatie niet vertraagt",
+"Kruisproef 6-10 eenheden, INR, bloedgas",
+"ECG"
+],
+"pearl": "Echo ziet het aneurysma, niet het lek. Aneurysma plus shock is ruptuur.",
+"steps": [
+{
+"h": "Eerst bellen",
+"d": [],
+"n": "Vaatchirurg, anesthesist, OK en bloedbank tegelijk."
+},
+{
+"h": "Permissieve hypotensie",
+"d": [],
+"n": "Twee infusen 14-16G. Geen vocht indien bij bewustzijn met RR syst. ≥ 70 mmHg."
+},
+{
+"h": "Bewusteloos of RR syst. < 70 mmHg",
+"d": [
+"Erytrocyten en plasma · 1:1, verwarmd, i.v."
+],
+"n": "Massale transfusie. Geen bloed: kristalloïdbolussen van 250 ml."
+},
+{
+"h": "Pijn",
+"d": [
+"Fentanyl · 25-50 mcg i.v. elke 5-10 min"
+],
+"n": "Voorkom uitschieters van de bloeddruk, beide kanten op."
+},
+{
+"h": "Bij antistolling",
+"d": [
+"Warfarine: 4F-PCC · 25-50 IE/kg i.v. plus vitamine K 10 mg i.v. in 30 min"
+],
+"n": "DOAC: zie kaart antagoneren."
+},
+{
+"h": "Herstel",
+"d": [],
+"n": "Bij voorkeur endovasculair als de anatomie het toelaat; anders open. Pas intuberen op de operatietafel, gedesinfecteerd en afgedekt."
+}
+],
+"warn": [
+"RR syst. normaliseren: verbreekt de tamponade",
+"Intuberen op de SEH: collaps bij inductie",
+"Niersteenkoliek diagnosticeren bij een oudere roker zonder echo",
+"Een instabiele patiënt naar de CT sturen"
+],
+"call": [
+"Allen → nu vaatchirurg",
+"Geen vaatchirurgie → direct overplaatsen, niet wachten op CT of uitslagen"
+],
+"out": [
+"Tijdstip van bellen chirurg genoteerd",
+"Bloed gaat mee met de patiënt",
+"Bewustzijn elke 5 min",
+"Wensen en prognose met familie besproken"
+],
+"kw": [
+"AAA",
+"geruptureerd aneurysma",
+"rugpijn en shock",
+"syncope"
+],
+"ref": "ESVS 2024, SVS 2018, NICE NG156"
+},
+{
+"id": "166",
+"sp": "cirugia",
+"t": "Acute diverticulitis",
+"s": "Pijn linksonder, koorts, verhoogd CRP",
+"sev": "mod",
+"k": [
+[
+"Geen antibioticum",
+"licht, gezond, op CT"
+],
+[
+"≥ 3-4 cm",
+"abces: draineren"
+],
+[
+"6-8 weken",
+"coloscopie indien niet recent"
+]
+],
+"ask": [
+"CT met i.v. contrast: bevestigt en stadieert",
+"Bloedbeeld, CRP, creatinine",
+"Urine, hCG",
+"Immuunsuppressie, steroïden, transplantatie?"
+],
+"pearl": "CRP > 140 mg/L of immuunsuppressie: behandel als gecompliceerd tot de CT.",
+"steps": [
+{
+"h": "Ongecompliceerd, gezond, verdraagt vocht",
+"d": [
+"Paracetamol · 1 g oraal elke 6-8 uur, max 4 g/dag"
+],
+"n": "Naar huis, vloeibaar dieet en uitbreiden. Geen antibioticum. Controle na 48-72 uur."
+},
+{
+"h": "Ongecompliceerd met risico",
+"d": [
+"Amoxicilline-clavulaanzuur · 875/125 mg oraal elke 12 uur gedurende 4-7 dagen"
+],
+"n": "Kwetsbaar, immuungecompromitteerd (10-14 dagen), braken, CRP > 140 mg/L of klachten > 5 dagen. Allergie: ciprofloxacine 500 mg elke 12 uur plus metronidazol 500 mg elke 8 uur."
+},
+{
+"h": "Opgenomen of klein abces",
+"d": [
+"Ceftriaxon · 2 g i.v. in 100 ml fys. zout in 30 min elke 24 uur",
+"Metronidazol · 500 mg i.v. in 30 min elke 8 uur"
+],
+"n": "Vocht, darmrust."
+},
+{
+"h": "Abces ≥ 3-4 cm",
+"d": [],
+"n": "Percutane drainage plus i.v. antibioticum, 4 dagen na drainage."
+},
+{
+"h": "Peritonitis, vrije lucht of sepsis",
+"d": [
+"Piperacilline-tazobactam · 4,5 g i.v. in 100 ml fys. zout in 30 min elke 6 uur"
+],
+"n": "Nu opereren. Vocht 30 ml/kg bij shock."
+}
+],
+"warn": [
+"NSAID's of opioïden thuis: meer perforatie",
+"Coloscopie in de acute fase",
+"Diagnose zonder CT bij een eerste episode",
+"Uitsluiten bij pijn rechts: caecum of lang sigmoïd"
+],
+"call": [
+"Peritonitis of vrije lucht op afstand → nu chirurg",
+"Abces, obstructie of fistel → vandaag chirurg"
+],
+"out": [
+"Verdraagt vocht",
+"Pijn onder controle zonder opioïden",
+"Terug bij koorts, meer pijn of braken",
+"Coloscopie aangevraagd"
+],
+"kw": [
+"pijn linksonder",
+"sigmoïd",
+"colon",
+"abces",
+"Hinchey"
+],
+"ref": "AGA 2021, WSES 2020, ASCRS 2020"
+},
+{
+"id": "167",
+"sp": "cirugia",
+"t": "Torsio testis",
+"s": "Acute testispijn, elke leeftijd, piek 12-18 jaar",
+"sev": "max",
+"k": [
+[
+"< 6 uur",
+"meer dan 90% behouden"
+],
+[
+"TWIST ≥ 5",
+"direct opereren"
+],
+[
+"Boek openslaan",
+"richting van manuele detorsie"
+]
+],
+"ask": [
+"TWIST: zwelling 2, hard 2, geen cremasterreflex 1, misselijk 1, hoogstand 1",
+"Doppler alleen bij TWIST 3-4 en zonder uitstel",
+"Urineonderzoek",
+"Exact tijdstip van begin"
+],
+"pearl": "Onderbuikpijn bij een jongen: uitkleden en testes onderzoeken, altijd.",
+"steps": [
+{
+"h": "Bel eerst de uroloog",
+"d": [],
+"n": "Hoge verdenking: OK zonder echo. Nuchter."
+},
+{
+"h": "Pijn en braken",
+"d": [
+"Morfine · 0,05-0,1 mg/kg langzaam i.v.",
+"Ondansetron · 4 mg i.v. in 2-5 min"
+]
+},
+{
+"h": "Operatie niet binnen minuten mogelijk: detorderen",
+"d": [],
+"n": "Naar buiten draaien alsof je een boek openslaat, 1-3 halve slagen. Gelukt: direct minder pijn, testis zakt. Neemt de pijn toe, draai dan andersom."
+},
+{
+"h": "Na detorsie",
+"d": [],
+"n": "Toch dezelfde dag opereren: resttorsie en fixatie beiderzijds."
+},
+{
+"h": "TWIST 0-2 en normale Doppler",
+"d": [
+"Ibuprofen · 400 mg oraal elke 8 uur"
+],
+"n": "Denk aan appendix-testistorsie of epididymitis: zie kaarten urologie. Controle na 24 uur."
+}
+],
+"warn": [
+"Op Doppler wachten bij een duidelijk beeld",
+"Normale Doppler als uitsluiting bij intermitterende of partiële torsie",
+"Epididymitis noemen bij een adolescent zonder mictieklachten",
+"Opgeven na 6 uur: exploreer tot 24 uur of langer"
+],
+"call": [
+"Elke verdenking → nu uroloog of chirurg",
+"Geen chirurg binnen 1-2 uur → detorderen en overplaatsen"
+],
+"out": [
+"Tijdstip van begin en van bellen genoteerd",
+"Cremasterreflex vastgelegd",
+"Toestemming: mogelijk orchidectomie",
+"Bij ontslag: direct terug als de pijn terugkomt"
+],
+"kw": [
+"scrotale pijn",
+"acuut scrotum",
+"testis",
+"TWIST-score"
+],
+"ref": "EAU 2024, AUA"
+},
+{
+"id": "168",
+"sp": "gine",
+"t": "Extra-uteriene graviditeit",
+"s": "Positief hCG met pijn, bloedverlies of syncope",
+"sev": "max",
+"k": [
+[
+"hCG + vrij vocht",
+"OK"
+],
+[
+"50 mg/m² i.m.",
+"methotrexaat indien stabiel"
+],
+[
+"Geen vruchtzak",
+"EUG tot gelokaliseerd"
+]
+],
+"ask": [
+"Transvaginale echo, ongeacht de hCG-waarde",
+"Kwantitatief hCG, herhalen na 48 uur",
+"Bloedgroep en rhesus, kruisproef, bloedbeeld",
+"Creatinine, leverwaarden vóór methotrexaat"
+],
+"pearl": "Een laag hCG sluit ruptuur niet uit. Schouderpijn of syncope is hemoperitoneum.",
+"steps": [
+{
+"h": "Instabiel",
+"d": [
+"O-negatieve erytrocyten · i.v., snel",
+"Tranexaminezuur · 1 g i.v. in 100 ml fys. zout in 10 min"
+],
+"n": "Twee grote infusen, FAST, gynaecoloog aan bed, opereren. RR syst. 80-90 mmHg intussen."
+},
+{
+"h": "Stabiel, bevestigd, niet geruptureerd",
+"d": [
+"Methotrexaat · 50 mg/m² i.m., eenmalig"
+],
+"n": "Alleen zonder hartactie, massa < 3,5-4 cm, hCG < 5000 IE/L, normaal lab en gegarandeerde follow-up."
+},
+{
+"h": "Na methotrexaat",
+"d": [],
+"n": "hCG dag 4 en 7: moet ≥ 15% dalen. Zo niet, tweede dosis of operatie. Daarna wekelijks tot negatief."
+},
+{
+"h": "Geen kandidaat of weigert",
+"d": [],
+"n": "Laparoscopie."
+},
+{
+"h": "Onbekende lokalisatie, stabiel",
+"d": [],
+"n": "hCG en echo na 48 uur. Nooit methotrexaat op één waarde."
+},
+{
+"h": "RhD-negatief",
+"d": [
+"Anti-D-immunoglobuline · 50 mcg (250 IE) i.m. binnen 72 uur"
+],
+"n": "300 mcg als dat de enige flacon is. Volg lokaal protocol < 12 weken."
+}
+],
+"warn": [
+"Ontslag met pijn en hCG zonder echo",
+"Methotrexaat bij mogelijk vitale intra-uteriene zwangerschap",
+"NSAID's, alcohol of foliumzuur bij methotrexaat",
+"Heterotope zwangerschap na ivf negeren"
+],
+"call": [
+"Vrij vocht, peritoneale prikkeling, RR syst. < 100 of syncope → gynaecoloog en OK",
+"Geen operatie in huis → overplaatsen met bloed"
+],
+"out": [
+"Rhesus vastgelegd",
+"Afspraak na 48 uur met datum",
+"Terug bij pijn, flauwvallen of schouderpijn",
+"Anticonceptie 3 maanden na methotrexaat"
+],
+"kw": [
+"buitenbaarmoederlijke zwangerschap",
+"schouderpijn",
+"vaginaal bloedverlies",
+"zwangerschap met onbekende lokalisatie"
+],
+"ref": "ACOG PB 193 2018, NICE NG126, RCOG GTG 21"
+},
+{
+"id": "169",
+"sp": "gine",
+"t": "Bloedverlies in de eerste helft van de zwangerschap",
+"s": "Vaginaal bloedverlies vóór 20 weken",
+"sev": "high",
+"k": [
+[
+"EUG",
+"eerst uitsluiten"
+],
+[
+"CRL ≥ 7 mm",
+"geen hartactie: niet vitaal"
+],
+[
+"Vruchtzak ≥ 25 mm",
+"geen embryo: niet vitaal"
+]
+],
+"ask": [
+"Transvaginale echo",
+"hCG als geen intra-uteriene zwangerschap te zien is",
+"Bloedbeeld, bloedgroep en rhesus",
+"Speculum: ostium open, weefsel, hoeveelheid"
+],
+"pearl": "Hypotensie met bradycardie: weefsel in de cervix. Verwijder het.",
+"steps": [
+{
+"h": "Shock of hevig bloedverlies",
+"d": [
+"Ringerlactaat · 500 ml i.v. snel, dan bloed",
+"Tranexaminezuur · 1 g i.v. in 100 ml fys. zout in 10 min"
+],
+"n": "Weefsel uit het ostium verwijderen. Spoedcurettage."
+},
+{
+"h": "Dreigend: cervix gesloten, hartactie",
+"d": [
+"Bij eerdere miskraam: Progesteron · 400 mg vaginaal elke 12 uur"
+],
+"n": "Tot 16 weken. Geen bedrust. Echo over 1-2 weken."
+},
+{
+"h": "Incompleet, stabiel, < 13 weken",
+"d": [
+"Misoprostol · 600 mcg oraal, eenmalig"
+],
+"n": "Of afwachten, of curettage."
+},
+{
+"h": "Missed abortion, < 13 weken",
+"d": [
+"Mifepriston · 200 mg oraal",
+"24-48 uur later: Misoprostol · 800 mcg vaginaal"
+],
+"n": "Alleen misoprostol zonder mifepriston. Ibuprofen 400 mg oraal tegen pijn."
+},
+{
+"h": "Septisch: koorts, riekende afscheiding",
+"d": [
+"Clindamycine · 900 mg i.v. in 30 min elke 8 uur",
+"Gentamicine · 5 mg/kg i.v. in 30-60 min elke 24 uur",
+"Ampicilline · 2 g i.v. in 15 min elke 6 uur"
+],
+"n": "Binnen uren evacueren."
+},
+{
+"h": "RhD-negatief",
+"d": [
+"Anti-D-immunoglobuline · 50 mcg (250 IE) i.m. < 12 weken"
+],
+"n": "Vanaf 12 weken 300 mcg, binnen 72 uur. < 12 weken vaak niet gegeven: lokaal protocol."
+}
+],
+"warn": [
+"Miskraam aannemen zonder geziene intra-uteriene zwangerschap",
+"Niet-vitaal verklaren onder de afkapwaarden: echo herhalen na 7-14 dagen",
+"Deze misoprostoldoses bij gevorderde zwangerschap: uterusruptuur",
+"Sneeuwstormbeeld, zeer hoog hCG: molazwangerschap"
+],
+"call": [
+"Shock, > 2 verbanden/h gedurende 2 uur of sepsis → nu gynaecoloog",
+"Geen intra-uteriene zwangerschap en hCG positief → EUG-pad"
+],
+"out": [
+"Rhesus vastgelegd",
+"Datum controle-echo",
+"Terug bij > 2 verbanden/h, koorts of flauwvallen"
+],
+"kw": [
+"miskraam",
+"dreigende abortus",
+"incomplete abortus",
+"septische abortus"
+],
+"ref": "NICE NG126 2023, ACOG PB 200 2018, ACOG 2024 RhD"
+},
+{
+"id": "170",
+"sp": "gine",
+"t": "Bloedverlies in de tweede helft van de zwangerschap",
+"s": "Vaginaal bloedverlies vanaf 20 weken tot de geboorte",
+"sev": "max",
+"k": [
+[
+"Geen toucher",
+"voordat de placenta gelokaliseerd is"
+],
+[
+"Plankharde uterus",
+"solutio, ook zonder bloedverlies"
+],
+[
+"Pijnloos",
+"denk aan placenta praevia"
+]
+],
+"ask": [
+"Echo: ligging placenta, hartactie",
+"Continue CTG-bewaking bij ≥ 23-24 weken",
+"Bloedbeeld, fibrinogeen, INR, kruisproef 4 eenheden",
+"Bloedgroep, rhesus, Kleihauer indien RhD-negatief"
+],
+"pearl": "Echo mist de meeste solutio's: pijn, contracties en bloedverlies zijn genoeg.",
+"steps": [
+{
+"h": "Resusciteer de moeder",
+"d": [
+"Ringerlactaat · 500-1000 ml i.v. snel, dan bloed",
+"Tranexaminezuur · 1 g i.v. in 100 ml fys. zout in 10 min"
+],
+"n": "Linker zijligging, zuurstof bij SpO₂ < 94%, twee grote infusen."
+},
+{
+"h": "Fibrinogeen < 200 mg/dL (2 g/L)",
+"d": [
+"Fibrinogeenconcentraat · 2-4 g i.v. in 10-20 min",
+"of Cryoprecipitaat · 10 eenheden i.v."
+],
+"n": "Geef vroeg: onder 200 voorspelt ernstige bloeding."
+},
+{
+"h": "Bevallen",
+"d": [],
+"n": "Instabiel, foetale nood of massaal bloedverlies: nu sectio. Praevia: altijd sectio."
+},
+{
+"h": "Longen, 24-34 weken",
+"d": [
+"Betamethason · 12 mg i.m., herhalen na 24 uur"
+],
+"n": "Te overwegen tot 36+6. Alternatief: dexamethason 6 mg i.m. elke 12 uur, 4 doses."
+},
+{
+"h": "Geboorte verwacht < 32 weken",
+"d": [
+"Magnesiumsulfaat · 4 g i.v. in 100 ml fys. zout in 20 min, dan 1 g/h"
+],
+"n": "Neuroprotectie. Stel een spoedbevalling er nooit voor uit."
+},
+{
+"h": "RhD-negatief",
+"d": [
+"Anti-D-immunoglobuline · 300 mcg (1500 IE) i.m. binnen 72 uur"
+],
+"n": "Meer op geleide van Kleihauer."
+}
+],
+"warn": [
+"Vaginaal toucher bij niet-herkende praevia: catastrofale bloeding",
+"Weeënremmers bij solutio of hevig bloedverlies",
+"Weinig zichtbaar bloed als licht opvatten: kan verborgen zijn",
+"Bloedverlies bij breken van de vliezen met foetale bradycardie: vasa praevia"
+],
+"call": [
+"Elk bloedverlies ≥ 20 weken → nu gynaecoloog",
+"Shock, plankharde uterus of foetale bradycardie → OK; neonatoloog aanwezig"
+],
+"out": [
+"Uterustonus elke 15 min",
+"Fibrinogeen herhaald na 1-2 uur",
+"Rhesus en anti-D vastgelegd"
+],
+"kw": [
+"solutio placentae",
+"placenta praevia",
+"fluxus antepartum",
+"vasa praevia"
+],
+"ref": "RCOG GTG 63, ACOG, NICE NG25"
+},
+{
+"id": "171",
+"sp": "gine",
+"t": "Ernstige pre-eclampsie",
+"s": "≥ 20 weken of postpartum: RR ≥ 160/110 of orgaanschade",
+"sev": "max",
+"k": [
+[
+"≥ 160 / 110",
+"behandelen binnen 30-60 min"
+],
+[
+"4 g + 1 g/h",
+"magnesiumsulfaat i.v."
+],
+[
+"130-150 / 80-100",
+"streef-RR, niet lager"
+]
+],
+"ask": [
+"Trombocyten, ASAT, ALAT, creatinine, LDH",
+"Eiwit-creatinineratio in urine",
+"Hoofdpijn, visusklachten, epigastrische pijn, reflexen",
+"CTG en echo"
+],
+"pearl": "Magnesium voorkomt insulten, geen hypertensie. Zij heeft nu beide middelen nodig.",
+"steps": [
+{
+"h": "Bloeddruk verlagen: kies er één",
+"d": [
+"Labetalol · 20 mg i.v. in 2 min, dan 40, dan 80 mg elke 10 min",
+"Hydralazine · 5 mg i.v. in 2 min, dan 5-10 mg elke 20 min",
+"Nifedipine directe afgifte · 10 mg oraal, dan 20 mg elke 20 min"
+],
+"n": "Max labetalol 300 mg, hydralazine 20 mg, nifedipine 50 mg in het eerste uur. Geen infuus: nifedipine."
+},
+{
+"h": "Oplaaddosis magnesium",
+"d": [
+"Magnesiumsulfaat · 4 g i.v. in 20 min"
+],
+"n": "4 g = 8 ml van 50% = 20 ml van 20% = 40 ml van 10%: controleer je ampul. Aanvullen tot 100 ml fys. zout: 300 ml/h. 6 g bij BMI > 35."
+},
+{
+"h": "Onderhoud magnesium",
+"d": [
+"Magnesiumsulfaat · 1 g/h i.v. (tot 2 g/h)"
+],
+"n": "20 g (40 ml van 50%) aanvullen tot 500 ml fys. zout = 40 mg/ml: 25 ml/h = 1 g/h. Tot 24 uur na de geboorte."
+},
+{
+"h": "Geen i.v. toegang",
+"d": [
+"Magnesiumsulfaat 50% · 5 g i.m. in elke bil (10 g)"
+],
+"n": "Dan 5 g i.m. elke 4 uur bij aanwezige reflexen en urineproductie."
+},
+{
+"h": "Vochtbeperking",
+"d": [],
+"n": "Totaal 80 ml/h. Katheter."
+},
+{
+"h": "Geboorte",
+"d": [
+"< 34 weken: Betamethason · 12 mg i.m., herhalen na 24 uur"
+],
+"n": "≥ 34 weken of elke instabiliteit: bevallen na stabilisatie."
+}
+],
+"warn": [
+"Labetalol bij astma, hartfalen, bradycardie",
+"Magnesium bij myasthenia gravis: gecontra-indiceerd",
+"Creatinine > 1,1 mg/dL (97 micromol/L) of oligurie: oplaaddosis 4 g, dan 0,5-1 g/h en spiegels",
+"Bolussen of furosemide alleen wegens oligurie"
+],
+"call": [
+"Allen → nu gynaecoloog",
+"Longoedeem, RR niet onder controle na 2 middelen of trombocyten < 100.000 → IC"
+],
+"out": [
+"RR elke 10 min",
+"Reflexen, ademfrequentie > 12/min, urine > 25-30 ml/h elk uur",
+"Areflexie: stop magnesium, calciumgluconaat 10% 10 ml i.v. in 3-5 min"
+],
+"kw": [
+"hoge bloeddruk in de zwangerschap",
+"hoofdpijn",
+"visusklachten",
+"zwangerschapsvergiftiging",
+"hypertensie postpartum"
+],
+"ref": "ACOG PB 222 2020, NICE NG133, WHO"
+},
+{
+"id": "172",
+"sp": "gine",
+"t": "Eclampsie",
+"s": "Insult vanaf 20 weken tot 6 weken postpartum",
+"sev": "max",
+"k": [
+[
+"4-6 g i.v.",
+"magnesium in 20 min"
+],
+[
+"2 g i.v.",
+"bij een nieuw insult"
+],
+[
+"10 ml van 10%",
+"calciumgluconaat: antidotum"
+]
+],
+"ask": [
+"Direct glucose",
+"Trombocyten, leverwaarden, creatinine, INR",
+"Foetale hartactie na het insult",
+"CT bij focaal, langdurig of niet wakker worden"
+],
+"pearl": "Een insult na 20 weken is eclampsie tot het tegendeel bewezen is, ook bij normale bloeddruk.",
+"steps": [
+{
+"h": "Tijdens het insult",
+"d": [
+"Zuurstof · 10-15 L/min via masker"
+],
+"n": "Linkerzij, uitzuigen. Stopt meestal na 1-2 min."
+},
+{
+"h": "Oplaaddosis magnesium",
+"d": [
+"Magnesiumsulfaat · 4 g i.v. in 5-20 min (tot 6 g in 20 min)"
+],
+"n": "4 g = 8 ml van 50% = 20 ml van 20% = 40 ml van 10%: controleer je ampul. Aanvullen tot 100 ml fys. zout. Geen vene: 10 g i.m., 5 g in elke bil."
+},
+{
+"h": "Onderhoud",
+"d": [
+"Magnesiumsulfaat · 1 g/h i.v. (tot 2 g/h)"
+],
+"n": "20 g aanvullen tot 500 ml fys. zout (40 mg/ml): 25 ml/h = 1 g/h. Tot 24 uur na laatste insult of geboorte."
+},
+{
+"h": "Nieuw insult",
+"d": [
+"Magnesiumsulfaat · 2 g i.v. in 5 min (tot 4 g bij > 70 kg)"
+],
+"n": "2 g = 4 ml van 50%, aanvullen tot 20 ml met fys. zout. Insult houdt aan: lorazepam 2-4 mg i.v. in 2 min, intuberen, CT."
+},
+{
+"h": "RR ≥ 160/110",
+"d": [
+"Labetalol · 20 mg i.v. in 2 min, dan 40, dan 80 mg elke 10 min",
+"of Hydralazine · 5 mg i.v. in 2 min, dan 5-10 mg elke 20 min",
+"of Nifedipine · 10 mg oraal alleen indien volledig wakker"
+],
+"n": "Max labetalol 300 mg, hydralazine 20 mg. Streefwaarde 130-150 / 80-100 mmHg."
+},
+{
+"h": "Geboorte",
+"d": [],
+"n": "Zodra stabiel. Foetale bradycardie herstelt meestal in 3-10 min."
+}
+],
+"warn": [
+"Diazepam of fenytoïne in plaats van magnesium",
+"Areflexie of < 12 ademhalingen/min: stop, calciumgluconaat 10% 10 ml i.v. in 3-5 min",
+"Onverdund magnesium 50% i.v.: verdunnen tot ≤ 20%, risico op hartstilstand",
+"Sectio vóór stabilisatie van de moeder"
+],
+"call": [
+"Allen → gynaecoloog, anesthesist en IC",
+"Focale uitval of tweede insult onder magnesium → CT en neuroloog"
+],
+"out": [
+"Reflexen, ademhaling en urine elk uur",
+"Creatinine: indien verhoogd, infuus halveren",
+"RR elke 10 min"
+],
+"kw": [
+"insult in de zwangerschap",
+"convulsies",
+"magnesium",
+"insult postpartum"
+],
+"ref": "ACOG PB 222 2020, NICE NG133, Collaborative Eclampsia Trial"
+},
+{
+"id": "173",
+"sp": "gine",
+"t": "HELLP-syndroom",
+"s": "Hemolyse, hoge transaminasen en lage trombocyten",
+"sev": "max",
+"k": [
+[
+"LDH ≥ 600",
+"U/L, of schistocyten"
+],
+[
+"ASAT/ALAT ≥ 2×",
+"bovengrens van normaal"
+],
+[
+"< 100,000",
+"trombocyten per mm³"
+]
+],
+"ask": [
+"Bloedbeeld, uitstrijk, LDH, bilirubine, haptoglobine",
+"ASAT, ALAT, creatinine, glucose",
+"INR, fibrinogeen, kruisproef",
+"Echo lever bij hevige pijn"
+],
+"pearl": "Epigastrische pijn laat in de zwangerschap is geen gastritis: bepaal trombocyten. De RR is normaal bij tot 1 op 5.",
+"steps": [
+{
+"h": "Voorkom insulten",
+"d": [
+"Magnesiumsulfaat · 4 g i.v. in 100 ml fys. zout in 20 min",
+"Dan magnesiumsulfaat · 1 g/h i.v."
+],
+"n": "20 g aanvullen tot 500 ml fys. zout (40 mg/ml): 25 ml/h. Halveren bij verhoogd creatinine."
+},
+{
+"h": "RR ≥ 160/110",
+"d": [
+"Labetalol · 20 mg i.v. in 2 min, dan 40, dan 80 mg elke 10 min",
+"of Nifedipine · 10 mg oraal, dan 20 mg elke 20 min"
+],
+"n": "Max labetalol 300 mg, nifedipine 50 mg in het eerste uur. Streefwaarde 130-150 / 80-100 mmHg."
+},
+{
+"h": "Trombocyten",
+"d": [
+"Trombocyten · 1 dosis voor volwassenen i.v."
+],
+"n": "Bij bloeding, < 50.000 vóór sectio, of < 20.000 vóór vaginale baring."
+},
+{
+"h": "Coagulopathie of bloeding",
+"d": [
+"Fibrinogeenconcentraat · 2-4 g i.v. in 10-20 min",
+"Plasma · 15 ml/kg i.v."
+],
+"n": "Streef fibrinogeen > 200 mg/dL (2 g/L)."
+},
+{
+"h": "Geboorte",
+"d": [
+"< 34 weken: Betamethason · 12 mg i.m., herhalen na 24 uur"
+],
+"n": "De enige genezing. ≥ 34 weken of complicaties: nu. < 34 weken en stabiel: 24-48 uur voor steroïden in een perinatologisch centrum."
+}
+],
+"warn": [
+"Ontslag van epigastrische pijn met een antacidum",
+"I.m. injecties of spinaal bij lage trombocyten: eerst controleren",
+"Hoge dosis dexamethason om trombocyten te verhogen: niet bewezen",
+"Hard op de lever drukken: subcapsulair hematoom"
+],
+"call": [
+"Allen → gynaecoloog en IC",
+"Schouderpijn, shock of dalend hemoglobine → leverhematoom: echo en chirurg",
+"ADAMTS13 bij ernstige neurologische verschijnselen of geen herstel na 72 uur → hematoloog"
+],
+"out": [
+"Trombocyten, leverwaarden elke 6 uur",
+"Urine > 30 ml/h",
+"Glucose: hypoglykemie wijst op leververvetting"
+],
+"kw": [
+"bovenbuikpijn in de zwangerschap",
+"lage trombocyten",
+"hemolyse",
+"zwangerschapsleververvetting"
+],
+"ref": "ACOG PB 222 2020, Tennessee criteria"
+},
+{
+"id": "174",
+"sp": "gine",
+"t": "Fluxus postpartum",
+"s": "Verlies ≥ 500 ml na de geboorte, of ≥ 300 ml met afwijkende vitale functies",
+"sev": "max",
+"k": [
+[
+"1 g i.v.",
+"tranexaminezuur, < 3 uur"
+],
+[
+"Tonus 70%",
+"uterusatonie, eerste oorzaak"
+],
+[
+"> 200 mg/dL",
+"streefwaarde fibrinogeen"
+]
+],
+"ask": [
+"Weeg het bloed: 1 g = 1 ml",
+"Bloedbeeld, fibrinogeen, INR, kruisproef",
+"Tonus, Trauma, Tissue (weefsel), Trombine",
+"Shockindex: ≥ 0,9 is alarm"
+],
+"pearl": "Doe alles tegelijk: massage, oxytocine, tranexaminezuur, vocht, onderzoek.",
+"steps": [
+{
+"h": "Handen",
+"d": [],
+"n": "Fundus masseren, blaas legen, placenta en rupturen controleren. Twee grote infusen, zuurstof, warmte."
+},
+{
+"h": "Oxytocine",
+"d": [
+"Oxytocine · 5 IE i.v. in 3-5 min, of 10 IE i.m.",
+"Dan oxytocine · 40 IE in 500 ml fys. zout i.v. met 125 ml/h (10 IE/h)"
+]
+},
+{
+"h": "Tegelijkertijd",
+"d": [
+"Tranexaminezuur · 1 g i.v. in 100 ml fys. zout in 10 min"
+],
+"n": "1 g herhalen als het bloeden na 30 min doorgaat. Alleen binnen 3 uur na de geboorte."
+},
+{
+"h": "Bloedt nog: na elkaar toevoegen",
+"d": [
+"Methylergometrine of ergometrine · 0,2 mg i.m., eenmaal na 15 min herhalen, dan elke 4 uur, max 1 mg/24 uur",
+"Carboprost · 250 mcg i.m. elke 15 min, max 8 doses",
+"Misoprostol · 800 mcg sublinguaal, eenmalig"
+]
+},
+{
+"h": "Aanvullen",
+"d": [
+"Erytrocyten, plasma en trombocyten · 1:1:1 i.v.",
+"Fibrinogeenconcentraat · 2-4 g i.v. in 10-20 min",
+"Calciumgluconaat 10% · 10-20 ml i.v. in 10 min"
+],
+"n": "Kristalloïd ≤ 2 L tot het bloed er is."
+},
+{
+"h": "Stopt niet",
+"d": [],
+"n": "Bimanuele compressie, ballontamponade, dan operatie of embolisatie."
+}
+],
+"warn": [
+"Oxytocine 10 IE als snelle i.v. bolus: hypotensie, circulatiestilstand",
+"Ergometrine bij hypertensie of pre-eclampsie",
+"Carboprost bij astma",
+"Vertrouwen op een normale RR: die daalt laat"
+],
+"call": [
+"> 1000 ml of shock → gynaecoloog, anesthesist, bloedbank",
+"Ballon faalt → OK, uterusextirpatie vóór circulatiestilstand"
+],
+"out": [
+"Fundus en verbanden elke 15 min gedurende 2 uur",
+"Temperatuur ≥ 36 °C",
+"Geïoniseerd calcium, lactaat, fibrinogeen herhaald"
+],
+"kw": [
+"bloeding na de bevalling",
+"uterusatonie",
+"vastzittende placenta",
+"E-MOTIVE"
+],
+"ref": "WHO/FIGO/ICM 2025, ACOG PB 183 2017, WOMAN 2017"
+},
+{
+"id": "175",
+"sp": "gine",
+"t": "Dreigende partus op de SEH",
+"s": "Hoofd zichtbaar of persdrang: geen tijd voor overplaatsing",
+"sev": "max",
+"k": [
+[
+"Niet verplaatsen",
+"als het hoofd staat"
+],
+[
+"10 IE i.m.",
+"oxytocine na de geboorte"
+],
+[
+"≥ 1 min",
+"voor afnavelen"
+]
+],
+"ask": [
+"Weken, aantal baringen, aantal kinderen",
+"Vliezen: kleur vruchtwater, navelstreng zichtbaar?",
+"Stuit of hoofd? Eerdere sectio, bloedverlies?",
+"Foetale hartfrequentie; twee opvangplekken klaar"
+],
+"pearl": "Je handen remmen het hoofd, ze trekken er nooit aan.",
+"steps": [
+{
+"h": "Voorbereiden",
+"d": [],
+"n": "Bel gynaecoloog en neonatoloog. Handschoenen, 2 klemmen, schaar, warme doeken, ballon en masker, warmtelamp aan."
+},
+{
+"h": "Hoofd",
+"d": [],
+"n": "Perineum steunen, gecontroleerd laten komen tussen weeën. Omstrengeling: over het hoofd halen; strak: kind door de lus laten komen."
+},
+{
+"h": "Schouders en lichaam",
+"d": [],
+"n": "Voorzichtig naar beneden trekken, dan omhoog. Noteer de tijd."
+},
+{
+"h": "Schouders vast > 60 s",
+"d": [],
+"n": "McRoberts (knieën naar borst), suprapubische druk, achterste arm. Nooit fundusdruk."
+},
+{
+"h": "Kind",
+"d": [
+"Vitamine K · 1 mg i.m. aan de pasgeborene"
+],
+"n": "Afdrogen, huid op huid. Ademt niet of hartfrequentie < 100: binnen 60 s beademen met lucht, 30-60/min."
+},
+{
+"h": "Moeder na de geboorte",
+"d": [
+"Oxytocine · 10 IE i.m. binnen 1 min"
+],
+"n": "Sluit eerst een tweede kind uit. Gecontroleerde tractie met tegendruk; placenta binnen 30 min. Massage."
+}
+],
+"warn": [
+"Aan het hoofd trekken of op de fundus drukken",
+"Aan de navelstreng trekken zonder tegendruk: inversie",
+"Routinematige episiotomie",
+"Pasgeborene onbedekt: hypothermie"
+],
+"call": [
+"Uitgezakte navelstreng → knie-ellebooghouding, hoofd met je hand opduwen, nu sectio",
+"Stuit → handen af tot de navel, nu gynaecoloog",
+"Verlies ≥ 500 ml → fluxusprotocol"
+],
+"out": [
+"Geboortetijd en Apgar na 1 en 5 min",
+"Placenta compleet",
+"Rupturen, bloedverlies en uterustonus elke 15 min"
+],
+"kw": [
+"stortbevalling",
+"hoofd staat",
+"schouderdystocie",
+"uitgezakte navelstreng",
+"pasgeborene"
+],
+"ref": "WHO 2018, ACOG, ILCOR/ERC 2025"
+},
+{
+"id": "176",
+"sp": "gine",
+"t": "Dreigende vroeggeboorte",
+"s": "Regelmatige contracties van 24 tot 36+6 weken",
+"sev": "high",
+"k": [
+[
+"48 uur",
+"wat weeënremming oplevert"
+],
+[
+"≤ 15 mm",
+"cervix: reëel risico"
+],
+[
+"2 × 12 mg",
+"betamethason, 24 uur ertussen"
+]
+],
+"ask": [
+"Speculum: vliezen, ontsluiting, bloedverlies",
+"Fibronectine vóór toucher; cervixlengte",
+"Urinekweek, GBS-kweek, CRP",
+"CTG, ligging, gewicht"
+],
+"pearl": "Het doel is niet de weeën stoppen: het zijn steroïden, magnesium en een centrum met neonatologie.",
+"steps": [
+{
+"h": "Longen, 24-34 weken",
+"d": [
+"Betamethason · 12 mg i.m., herhalen na 24 uur"
+],
+"n": "Of dexamethason 6 mg i.m. elke 12 uur, 4 doses. Te overwegen tot 36+6."
+},
+{
+"h": "Weeënremming, < 34 weken, max 48 uur",
+"d": [
+"Nifedipine directe afgifte · 20 mg oraal, dan 10-20 mg elke 4-6 uur"
+],
+"n": "Niet bij RR syst. < 100. Alternatief: atosiban 6,75 mg i.v. in 1 min, 18 mg/h gedurende 3 uur, dan 6 mg/h tot 45 uur."
+},
+{
+"h": "< 32 weken, nifedipine niet mogelijk",
+"d": [
+"Indometacine · 50-100 mg oraal of rectaal, dan 25 mg oraal elke 6 uur"
+],
+"n": "Maximaal 48 uur."
+},
+{
+"h": "Geboorte verwacht binnen 24 uur, < 32 weken",
+"d": [
+"Magnesiumsulfaat · 4 g i.v. in 100 ml fys. zout in 20 min, dan 1 g/h"
+],
+"n": "Neuroprotectie tot de geboorte, max 24 uur."
+},
+{
+"h": "Actieve vroegtijdige baring",
+"d": [
+"Benzylpenicilline · 5 miljoen IE i.v. in 30-60 min, dan 2,5-3 miljoen elke 4 uur",
+"of Ampicilline · 2 g i.v. in 15 min, dan 1 g elke 4 uur"
+],
+"n": "Tot de geboorte. Niet-ernstige allergie: cefazoline 2 g i.v., dan 1 g elke 8 uur. Ernstig: clindamycine 900 mg i.v. elke 8 uur indien gevoelig, anders vancomycine 20 mg/kg (max 2 g) i.v. elke 8 uur met ≤ 1 g/h."
+}
+],
+"warn": [
+"Weeënremming bij infectie, solutio, foetale nood of eclampsie",
+"Nifedipine met magnesium: hypotensie, spierzwakte",
+"Antibiotica bij intacte vliezen zonder baring",
+"Grote vochtbolussen: longoedeem"
+],
+"call": [
+"Ontsluiting ≥ 3 cm, gebroken vliezen of bloedverlies → nu gynaecoloog",
+"Geen NICU → overplaatsen vóór de geboorte, eerste dosis steroïden gegeven"
+],
+"out": [
+"Tijdstip steroïden genoteerd",
+"Reflexen en ademhaling elk uur onder magnesium",
+"RR elke 15 min in het eerste uur"
+],
+"kw": [
+"vroegtijdige weeën",
+"contracties",
+"weeënremming",
+"foetale longrijping"
+],
+"ref": "NICE NG25, ACOG PB 171 2016, ACOG CO 797"
+},
+{
+"id": "177",
+"sp": "gine",
+"t": "Hyperemesis gravidarum",
+"s": "Aanhoudend braken, gewichtsverlies ≥ 5%, dehydratie",
+"sev": "high",
+"k": [
+[
+"Eerst thiamine",
+"vóór elke glucose"
+],
+[
+"≥ 5%",
+"gewichtsverlies"
+],
+[
+"PUQE ≥ 13",
+"ernstig"
+]
+],
+"ask": [
+"Na⁺, K⁺, Mg²⁺, creatinine, glucose",
+"Urine: infectie; ketonen bepalen de ernst niet",
+"Echo: tweeling, mola",
+"TSH, leverwaarden, lipase indien ernstig"
+],
+"pearl": "Begin na 10-12 weken, koorts, hoofdpijn, buikpijn: andere diagnose.",
+"steps": [
+{
+"h": "Rehydreren",
+"d": [
+"NaCl 0,9% · 1 L i.v. in 1-2 uur, dan 1 L elke 4-8 uur"
+],
+"n": "Zodra er urineproductie is, kaliumchloride 20-40 mEq aan de langzamere liters toevoegen op geleide van K⁺, max 10 mEq/h. In het begin geen glucose."
+},
+{
+"h": "Bescherm de hersenen",
+"d": [
+"Thiamine · 100 mg i.v. in 100 ml fys. zout in 30 min per dag"
+],
+"n": "200-500 mg i.v. elke 8 uur bij verwardheid, ataxie of oogverschijnselen."
+},
+{
+"h": "Eerste lijn",
+"d": [
+"Doxylamine-pyridoxine · 20/20 mg oraal voor de nacht",
+"of Promethazine · 12,5-25 mg oraal of i.m. elke 6-8 uur",
+"of Prochloorperazine · 5-10 mg oraal elke 6-8 uur of 12,5 mg i.m. elke 8 uur"
+]
+},
+{
+"h": "Tweede lijn: toevoegen",
+"d": [
+"Metoclopramide · 10 mg i.v. in 3 min elke 8 uur",
+"Ondansetron · 8 mg i.v. in 50 ml fys. zout in 15 min elke 12 uur"
+],
+"n": "Metoclopramide max 5 dagen. Ondansetron vóór 10 weken: leg het kleine risico op schisis uit; ECG bij laag K⁺."
+},
+{
+"h": "Refractair",
+"d": [
+"Hydrocortison · 100 mg i.v. elke 12 uur"
+],
+"n": "Samen met gynaecoloog. Daarna prednisolon 40-50 mg oraal, afbouwen."
+},
+{
+"h": "Opgenomen",
+"d": [
+"Enoxaparine · 40 mg s.c. elke 24 uur"
+],
+"n": "Tenzij gecontra-indiceerd."
+}
+],
+"warn": [
+"Glucose zonder thiamine: Wernicke",
+"Na⁺ corrigeren > 8-10 mEq/L in 24 uur",
+"Promethazine i.v.: weefselnecrose",
+"Metoclopramide plus prochloorperazine: dystonie"
+],
+"call": [
+"K⁺ < 3, verwardheid, geen orale inname na 2 L of gewichtsverlies > 10% → opnemen",
+"Oogverschijnselen of ataxie → IC of neuroloog, nu thiamine"
+],
+"out": [
+"Verdraagt vocht en tabletten",
+"K⁺ herhaald",
+"Oraal anti-emeticum op vaste tijden, niet zo nodig"
+],
+"kw": [
+"zwangerschapsmisselijkheid",
+"braken in de zwangerschap",
+"ketonen",
+"Wernicke"
+],
+"ref": "RCOG GTG 69 2024, ACOG PB 189 2018"
+},
+{
+"id": "178",
+"sp": "gine",
+"t": "Pelvic inflammatory disease",
+"s": "Onderbuikpijn bij een seksueel actieve vrouw met slingerpijn",
+"sev": "high",
+"k": [
+[
+"1 teken",
+"is genoeg om te behandelen"
+],
+[
+"14 dagen",
+"altijd afmaken"
+],
+[
+"72 uur",
+"verplichte controle"
+]
+],
+"ask": [
+"Eerst hCG",
+"PCR chlamydia en gonorroe, hiv, syfilis",
+"Echo: tubo-ovarieel abces",
+"Bloedbeeld, CRP, urine"
+],
+"pearl": "Slingerpijn of drukpijn van uterus of adnexen is genoeg. Wachten op zekerheid kost vruchtbaarheid.",
+"steps": [
+{
+"h": "Poliklinisch",
+"d": [
+"Ceftriaxon · 500 mg i.m., eenmalig",
+"Doxycycline · 100 mg oraal elke 12 uur gedurende 14 dagen",
+"Metronidazol · 500 mg oraal elke 12 uur gedurende 14 dagen"
+],
+"n": "Ceftriaxon 1 g bij ≥ 150 kg, en in regio's waar die dosis geldt."
+},
+{
+"h": "Opgenomen",
+"d": [
+"Ceftriaxon · 1 g i.v. in 30 min elke 24 uur",
+"Doxycycline · 100 mg oraal of i.v. in 1-2 uur elke 12 uur",
+"Metronidazol · 500 mg oraal of i.v. in 30 min elke 12 uur"
+],
+"n": "24-48 uur na verbetering over op oraal, 14 dagen in totaal."
+},
+{
+"h": "Ernstige cefalosporineallergie",
+"d": [
+"Clindamycine · 900 mg i.v. in 30 min elke 8 uur",
+"Gentamicine · 5 mg/kg i.v. in 30-60 min elke 24 uur"
+],
+"n": "Daarna doxycycline plus metronidazol oraal."
+},
+{
+"h": "Tubo-ovarieel abces",
+"d": [],
+"n": "Opnemen. Draineren bij ≥ 7-8 cm of geen respons na 48-72 uur."
+},
+{
+"h": "Pijn",
+"d": [
+"Ibuprofen · 400-600 mg oraal elke 8 uur"
+],
+"n": "Met voedsel. Alleen bij negatief hCG."
+}
+],
+"warn": [
+"Doxycycline in de zwangerschap: opnemen, ander schema",
+"Spiraal direct verwijderen: alleen bij geen respons na 48-72 uur",
+"Partners van de laatste 60 dagen niet behandelen",
+"Appendicitis, torsie of EUG missen"
+],
+"call": [
+"Zwangerschap, abces, braken, koorts > 38,5 °C of geen respons → opnemen",
+"Geruptureerd abces of sepsis → nu opereren"
+],
+"out": [
+"hCG vastgelegd",
+"Partnerbehandeling geregeld",
+"Geen seks tot beiden klaar zijn met de behandeling"
+],
+"kw": [
+"PID",
+"salpingitis",
+"slingerpijn",
+"eileiderontsteking",
+"spiraaltje"
+],
+"ref": "CDC STI Guidelines 2021, IUSTI 2017"
+},
+{
+"id": "179",
+"sp": "gine",
+"t": "Torsio ovarii en geruptureerde cyste",
+"s": "Acute eenzijdige onderbuikpijn, vaak met braken",
+"sev": "high",
+"k": [
+[
+"Dopplerflow",
+"sluit torsie niet uit"
+],
+[
+"≥ 5 cm",
+"ovarium of cyste: hoger risico"
+],
+[
+"< 6-8 uur",
+"beste kans om het ovarium te redden"
+]
+],
+"ask": [
+"hCG vóór al het andere",
+"Gynaecologische echo: grootte, cyste, vrij vocht",
+"Bloedbeeld op 0 en 4-6 uur, kruisproef",
+"Antistolling of stollingsstoornis?"
+],
+"pearl": "Pijn die komt en gaat met braken is intermitterende torsie. Een pauze stelt niet gerust.",
+"steps": [
+{
+"h": "Pijn en braken",
+"d": [
+"Ketorolac · 15-30 mg i.v. in 1 min",
+"Morfine · 0,05-0,1 mg/kg langzaam i.v.",
+"Ondansetron · 4 mg i.v. in 2-5 min"
+],
+"n": "Geen ketorolac bij zwangerschap, bloeding of hypotensie."
+},
+{
+"h": "Verdenking torsie",
+"d": [],
+"n": "Nuchter, nu laparoscopische detorsie. Spaar het ovarium, ook als het donker is."
+},
+{
+"h": "Geruptureerde cyste, stabiel, weinig vocht",
+"d": [
+"Ibuprofen · 400-600 mg oraal elke 8 uur",
+"Paracetamol · 1 g oraal elke 6-8 uur, max 4 g/dag"
+],
+"n": "Hemoglobine herhalen na 4-6 uur. Ontslag indien stabiel."
+},
+{
+"h": "Geruptureerde cyste, bloedend",
+"d": [
+"Ringerlactaat · 500 ml i.v. snel, dan bloed",
+"Tranexaminezuur · 1 g i.v. in 100 ml fys. zout in 10 min"
+],
+"n": "Laparoscopie bij instabiliteit, dalend hemoglobine of groot hemoperitoneum."
+},
+{
+"h": "Bij warfarine",
+"d": [
+"4F-PCC · 25-50 IE/kg i.v. op geleide van INR",
+"Vitamine K · 10 mg i.v. in 100 ml fys. zout in 30 min"
+],
+"n": "DOAC: zie kaart antagoneren."
+}
+],
+"warn": [
+"Ontslag omdat Doppler flow toont",
+"Koliek of appendicitis noemen zonder gynaecologische echo",
+"Vrij vocht en positief hCG: het is een EUG",
+"Torsie vergeten in de zwangerschap en na ovariële stimulatie"
+],
+"call": [
+"Verdenking torsie → nu gynaecoloog, ook bij normale echo",
+"Shock of hemoglobinedaling ≥ 2 g/dL → OK"
+],
+"out": [
+"hCG vastgelegd",
+"Tweede onderzoek en hemoglobine",
+"Controle-echo over 6-12 weken bij cyste"
+],
+"kw": [
+"adnextorsie",
+"ovariumcyste",
+"hemorragische cyste",
+"onderbuikpijn"
+],
+"ref": "ACOG CO 783 2019"
+},
+{
+"id": "180",
+"sp": "gine",
+"t": "Hevig vaginaal bloedverlies, niet zwanger",
+"s": "≥ 1 verband per uur doorweekt, stolsels of anemie, hCG negatief",
+"sev": "high",
+"k": [
+[
+"Eerst hCG",
+"altijd"
+],
+[
+"≥ 1 verband/h",
+"gedurende 2 uur: hevig"
+],
+[
+"≥ 45 jaar",
+"endometriumbiopsie"
+]
+],
+"ask": [
+"hCG, bloedbeeld, ferritine",
+"INR, aPTT, TSH; von Willebrand indien sinds de menarche",
+"Speculum: ruptuur, cervixlaesie, corpus alienum",
+"Echo; bloedgroep bij hevig verlies"
+],
+"pearl": "Bloedverlies na de menopauze is endometriumcarcinoom tot het biopt.",
+"steps": [
+{
+"h": "Shock",
+"d": [
+"Ringerlactaat · 500 ml i.v. snel, dan erytrocyten"
+],
+"n": "Uterustamponade: foleykatheter met 30 ml. Nu gynaecoloog."
+},
+{
+"h": "Bloeding stoppen, zonder hormonen",
+"d": [
+"Tranexaminezuur · 1-1,3 g oraal elke 8 uur, max 5 dagen",
+"of 10 mg/kg i.v. (max 600 mg) in 100 ml fys. zout in 10 min elke 8 uur"
+],
+"n": "Niet bij actieve of eerdere trombose."
+},
+{
+"h": "Ernstig, geen contra-indicatie voor oestrogeen",
+"d": [
+"Geconjugeerde oestrogenen · 25 mg i.v. in 5 min elke 4-6 uur, max 24 uur"
+],
+"n": "Daarna progestageen of combinatiepil. Geef een anti-emeticum."
+},
+{
+"h": "Stabiel, mag oestrogeen",
+"d": [
+"Pil met ethinylestradiol 30-35 mcg · 1 tablet oraal elke 8 uur gedurende 7 dagen"
+],
+"n": "Daarna 1 per dag."
+},
+{
+"h": "Stabiel, mag geen oestrogeen",
+"d": [
+"Medroxyprogesteron · 20 mg oraal elke 8 uur gedurende 7 dagen"
+],
+"n": "Of norethisteron 5 mg oraal elke 8 uur gedurende 10 dagen."
+},
+{
+"h": "Anemie",
+"d": [
+"Elementair ijzer · 60-100 mg oraal per dag of om de dag"
+],
+"n": "Transfusie bij hemoglobine < 7 g/dL of klachten."
+}
+],
+"warn": [
+"Oestrogeen bij trombose, migraine met aura, borstkanker of roker ≥ 35",
+"Tranexaminezuur plus oestrogeen: tromboserisico, beslissing specialist",
+"Hormonen zonder hCG",
+"Aspirine tegen de pijn: meer bloedverlies"
+],
+"call": [
+"Instabiel, hemoglobine < 7 g/dL of bloeding na 24 uur behandeling → gynaecoloog, opnemen",
+"Postmenopauzaal → biopsie binnen 2 weken"
+],
+"out": [
+"Bloedverlies afgenomen vóór ontslag",
+"Hemoglobine herhaald",
+"Doseerschema op papier"
+],
+"kw": [
+"menorragie",
+"hevige menstruatie",
+"vleesbomen",
+"abnormaal uterien bloedverlies",
+"bloedarmoede"
+],
+"ref": "ACOG CO 557 2013, NICE NG88, FIGO"
+}
+]

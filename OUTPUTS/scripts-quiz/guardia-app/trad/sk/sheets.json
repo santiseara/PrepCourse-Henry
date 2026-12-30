@@ -1,0 +1,795 @@
+[
+{
+"id": "h01",
+"t": "Bolesť na hrudníku, nízke riziko",
+"sp": "cardio",
+"orders": [
+"Diéta: nič per os do druhého troponínu, potom ľahká strava",
+"Monitorovanie: kontinuálne EKG, TK a SpO2. 12-zvodové EKG zopakovať o 1 h, 3 h a pri každej novej bolesti",
+"I.v. prístup: kanyla s uzáverom",
+"Aspirín · 300 mg rozhrýzť · p.o. · jednorazovo, ak nie je alergia alebo aktívne krvácanie",
+"Paracetamol · 1 g · p.o. · každých 8 h pri bolesti hrudnej steny",
+"Laboratórium: vysokosenzitívny troponín v čase 0 a o 1-3 h, krvný obraz, kreatinín, elektrolyty, glykémia",
+"Zobrazenie: RTG hrudníka",
+"Skóre HEART na konci pozorovania: ___ bodov",
+"Volať lekára, ak: nová bolesť, zmena ST, pozitívny troponín, systolický TK < 100 alebo > 180 mmHg, pulz < 50 alebo > 110/min"
+],
+"discharge": [
+"Diagnóza: bolesť na hrudníku, nízke riziko akútneho koronárneho syndrómu. Skóre HEART ___",
+"Čo sa urobilo: ___ EKG a ___ troponínov, bez známok infarktu. RTG hrudníka: ___",
+"Liečba doma: paracetamol 1 g každých 8 h pri bolesti, ___ dní. Svoje obvyklé lieky užívajte ďalej",
+"Nefajčite. Do kontroly sa vyhýbajte intenzívnej námahe",
+"Okamžite sa vráťte, ak: sa bolesť vráti a trvá viac než 10 minút, šíri sa do ruky, čeľuste alebo chrbta, alebo ju sprevádza potenie, dýchavica či odpadnutie",
+"Kontrola: všeobecný lekár alebo kardiológ o ___ dní (ideálne do 14). Vezmite si túto správu a svoje EKG"
+],
+"card": "001"
+},
+{
+"id": "h02",
+"t": "Fibrilácia predsiení s rýchlou odpoveďou komôr, stabilná",
+"sp": "cardio",
+"orders": [
+"Diéta: ľahká strava, ak sa neplánuje kardioverzia, inak nič per os",
+"Monitorovanie: kontinuálne EKG, TK každých 15 min počas 1 h, potom každú hodinu. Cieľová pokojová frekvencia < 110/min",
+"I.v. prístup: jedna periférna kanyla",
+"Metoprolol · 5 mg · pomaly i.v. počas 2 min · možno opakovať každých 5 min, maximum 15 mg. Nie pri akútnom srdcovom zlyhávaní, aktívnej astme alebo preexcitácii",
+"Ak je betablokátor KI a ejekčná frakcia > 40 %: diltiazem · 0,25 mg/kg · i.v. počas 2 min · raz, druhá dávka 0,35 mg/kg po 15 min. Nikdy pri preexcitácii ani spolu s i.v. betablokátorom",
+"Potom, ak betablokátor nie je KI: metoprolol tartarát · 25-50 mg · p.o. · každých 12 h",
+"Apixabán · 5 mg · p.o. · každých 12 h, ak je indikovaný podľa rizika NCMP. 2,5 mg pri dvoch z: vek ≥ 80, hmotnosť ≤ 60 kg, kreatinín ≥ 1,5 mg/dl [133 µmol/l]. Nie pri mechanickej chlopni alebo strednej až ťažkej mitrálnej stenóze: warfarín",
+"Laboratórium: draslík, horčík, kreatinín, krvný obraz, hormóny štítnej žľazy, INR. Troponín pri bolesti na hrudníku alebo ischémii na EKG",
+"Volať lekára, ak: systolický TK < 100 mmHg, bolesť na hrudníku, dýchavica, frekvencia > 130 alebo < 50/min, široké QRS"
+],
+"discharge": [
+"Diagnóza: fibrilácia predsiení s rýchlou srdcovou frekvenciou. Začiatok: ___. CHA2DS2-VASc ___",
+"Čo sa urobilo: EKG, krvné testy a lieky na spomalenie srdca. Frekvencia pri prepustení: ___ za minútu",
+"Liečba doma: metoprolol ___ mg každých 12 h",
+"Antikoagulancium: ___, dávka ___, každých ___ h. Dávky nevynechávajte a sami ho nevysadzujte. Vyhýbajte sa ibuprofénu a podobným liekom",
+"Okamžite sa vráťte, ak: slabosť tváre, ruky alebo nohy, ťažkosti s rečou, bolesť na hrudníku, odpadnutie, dýchavica, čierna stolica alebo krvácanie, ktoré neprestáva",
+"Kontrola: kardiológ o ___ dní (ideálne 7-10) s echokardiografiou"
+],
+"card": "006"
+},
+{
+"id": "h03",
+"t": "Výrazne zvýšený TK bez orgánového poškodenia",
+"sp": "cardio",
+"orders": [
+"Diéta: s obmedzením soli",
+"Aktivita: tichá miestnosť, v sede, 30 min. Potom zopakovať TK na oboch ramenách so správnou manžetou",
+"Monitorovanie: TK každých 30 min, 3-krát. Kontinuálne monitorovanie netreba",
+"I.v. prístup: netreba",
+"Najprv: liečiť bolesť, úzkosť, retenciu moču alebo abstinenčný stav",
+"Ak vynechal obvyklé lieky: podať teraz obvyklú dávku p.o.",
+"Ak nemá liečbu a kontrola je neistá: amlodipín · 5 mg · p.o. · raz denne. Nepoužiť rýchle i.v. lieky ani sublingválny nifedipín",
+"Vyšetrenia: EKG, kreatinín, draslík, moč, ak neboli nedávno. Tehotenský test, ak prichádza do úvahy",
+"Volať lekára, ak: bolesť hlavy so zmätenosťou, strata zraku, bolesť na hrudníku, dýchavica, neurologický deficit"
+],
+"discharge": [
+"Diagnóza: vysoký krvný tlak bez poškodenia orgánov. Prvý TK ___ / ___, pri prepustení ___ / ___",
+"Čo sa urobilo: vyšetrenie, EKG a ___. Nezistilo sa poškodenie mozgu, srdca ani obličiek",
+"Liečba doma: ___ mg lieku ___ raz denne, každý deň v rovnakom čase. Neprestávajte ho užívať, keď sa cítite dobre",
+"Tlak si merajte v pokoji raz denne a zapisujte. Vysoké číslo bez ťažkostí nie je urgentný stav",
+"Okamžite sa vráťte, ak: bolesť na hrudníku, dýchavica, náhla silná bolesť hlavy, strata zraku, zmätenosť alebo slabosť tváre, ruky či nohy",
+"Kontrola: všeobecný lekár o ___ dní (ideálne do 7) na úpravu liečby"
+],
+"card": "016"
+},
+{
+"id": "h04",
+"t": "Vazovagálna synkopa, nízke riziko",
+"sp": "cardio",
+"orders": [
+"Diéta: normálna, teraz vypiť 500 ml tekutín",
+"Monitorovanie: EKG monitor 2 h, vitálne funkcie každých 30 min",
+"TK a pulz poležiačky a po 1 a 3 min státia: ___",
+"I.v. prístup: len ak nemôže piť",
+"Ak je dehydratovaný a nemôže piť: NaCl 0,9 % · 500 ml · i.v. · počas 30-60 min, jednorazovo",
+"Vyšetrenia: 12-zvodové EKG, kapilárna glykémia, tehotenský test, ak prichádza do úvahy, hemoglobín pri podozrení na krvácanie",
+"Na EKG hľadať: dlhé QT, blok, preexcitáciu, Brugadov obraz, hypertrofiu, ischémiu",
+"Hľadať poranenia z pádu. Pri úraze hlavy použiť pravidlo na CT",
+"Volať lekára, ak: nová synkopa, pulz < 45 alebo > 120/min, systolický TK < 90 mmHg, bolesť na hrudníku, dýchavica, bolesť brucha alebo chrbta"
+],
+"discharge": [
+"Diagnóza: vazovagálna synkopa (obyčajné odpadnutie)",
+"Čo sa urobilo: vyšetrenie, EKG a glykémia. Nezistili sa známky ochorenia srdca",
+"Liečba doma: bez liekov. Pite asi 2 litre tekutín denne, ak nemáte ochorenie srdca alebo obličiek. Vstávajte pomaly",
+"Ak pocítite závrat, horúčavu alebo potenie: hneď si ľahnite a zdvihnite nohy, alebo si sadnite, prekrížte nohy a napnite ich",
+"Okamžite sa vráťte, ak: odpadnete pri námahe alebo poležiačky, bez varovania, s bolesťou na hrudníku alebo búšením srdca, alebo sa pri tom zraníte",
+"Neveďte vozidlo, kým vám nepovedia, že je to bezpečné. Dodržte miestne predpisy",
+"Kontrola: všeobecný lekár o ___ dní"
+],
+"card": "019"
+},
+{
+"id": "h05",
+"t": "Akútne srdcové zlyhávanie, stabilizované, prijaté",
+"sp": "cardio",
+"orders": [
+"Diéta: s obmedzením soli. Tekutiny p.o.: ___ l denne",
+"Poloha: v sede pod uhlom 45°. Denne hmotnosť a presná bilancia tekutín",
+"Monitorovanie: kontinuálne EKG a SpO2, TK každú hodinu počas 6 h, potom každé 4 h. Cieľ SpO2 92-96 % (88-92 % pri riziku hyperkapnie)",
+"I.v. prístup: kanyla s uzáverom, bez udržiavacích tekutín",
+"Furosemid · 40 mg bez predchádzajúcich diuretík alebo 1-2-násobok obvyklej dennej p.o. dávky · i.v. · každých 12 h. Ak je diuréza < 100 ml/h v prvých 6 h, dávku zdvojnásobiť",
+"Enoxaparín · 40 mg · s.c. · každých 24 h (20-30 mg podľa lokálneho protokolu pri klírense kreatinínu < 30 ml/min)",
+"Pokračovať v obvyklom betablokátore, ak nie je šok alebo bradykardia. Bez NSA",
+"Laboratórium: natriuretický peptid, troponín, kreatinín, sodík, draslík teraz. Kreatinín a elektrolyty opakovať každých 24 h",
+"Vyšetrenia: EKG, RTG hrudníka alebo USG pľúc, echokardiografia do 48 h",
+"Volať lekára, ak: systolický TK < 90 mmHg, SpO2 < 90 %, dychová frekvencia > 25/min, diuréza < 50 ml/h, draslík < 3,5 alebo > 5,5 mEq/l"
+],
+"discharge": [
+"Diagnóza: akútne srdcové zlyhávanie. Príčina: ___. Ejekčná frakcia ___ %",
+"Čo sa urobilo: diuretiká, kyslík a ___. Hmotnosť pri prepustení: ___ kg",
+"Liečba doma: furosemid ___ mg každých ___ h. Ďalšie lieky: ___",
+"Vážte sa každé ráno. Jedlo nesoľte. Neužívajte ibuprofén, diklofenak ani naproxén",
+"Okamžite sa vráťte, ak: nemôžete dýchať poležiačky, budíte sa na dýchavicu, máte bolesť na hrudníku alebo odpadnete",
+"Zavolajte svojmu lekárovi, ak: priberiete viac než 2 kg za 3 dni alebo vám opúchajú nohy",
+"Kontrola: kardiológ o ___ dní (ideálne do 7) s kreatinínom a draslíkom"
+],
+"card": "014"
+},
+{
+"id": "h06",
+"t": "Astmatický záchvat s dobrou odpoveďou",
+"sp": "pneumo",
+"orders": [
+"Diéta: normálna, tekutiny p.o.",
+"Poloha: v sede. Kyslík na udržanie SpO2 93-95 %",
+"Monitorovanie: SpO2 kontinuálne, pulz a dychová frekvencia každých 20 min v prvej hodine, PEF pred liečbou a o 1 h",
+"I.v. prístup: len pri ťažkom stave alebo bez zlepšenia",
+"Salbutamol · 4-10 vdychov cez nadstavec alebo 2,5-5 mg nebulizáciou · inhalačne · každých 20 min počas 1 h, potom každé 1-4 h",
+"Ipratropium · 0,5 mg nebulizáciou · inhalačne · každých 20 min, 3 dávky, pri ťažkom stave",
+"Prednizón · 50 mg · p.o. · raz denne počas 5-7 dní, prvá dávka do 1 h",
+"Pri ťažkom stave bez odpovede o 1 h: síran horečnatý · 2 g v 100 ml NaCl 0,9 % · i.v. · počas 20 min, jednorazovo",
+"RTG hrudníka len pri horúčke, jednostrannom náleze alebo slabej odpovedi. Žiadne sedatíva. Antibiotiká nie rutinne",
+"Volať lekára, ak: ospalosť, tichý hrudník, SpO2 < 92 % na kyslíku, dychová frekvencia > 30/min, normálny alebo vysoký PaCO2"
+],
+"discharge": [
+"Diagnóza: astmatický záchvat. PEF pri prepustení ___ % náležitej hodnoty. SpO2 ___ % na vzduchu",
+"Čo sa urobilo: inhalačné bronchodilatanciá a kortikoidy, zlepšenie po ___ h pozorovania",
+"Liečba doma: prednizón 50 mg každé ráno ešte ___ dní (spolu 5-7). Netreba znižovať postupne",
+"Denný inhalátor: ___ (musí obsahovať inhalačný kortikoid), ___ vdychov každých ___ h, aj keď sa cítite dobre. Technika inhalácie skontrolovaná: ___",
+"Úľavový inhalátor: ___, len keď máte ťažkosti",
+"Okamžite sa vráťte, ak: potrebujete úľavový inhalátor častejšie než každé 4 hodiny, nedokážete hovoriť v celých vetách alebo vám zmodrejú pery",
+"Kontrola: všeobecný lekár o 2-7 dní. Nefajčite a vyhýbajte sa ___"
+],
+"card": "021"
+},
+{
+"id": "h07",
+"t": "Exacerbácia CHOCHP, stredne ťažká",
+"sp": "pneumo",
+"orders": [
+"Diéta: normálna, malé porcie",
+"Kyslík Venturiho maskou 24-28 % alebo nosovými okuliarmi 1-2 l/min. Cieľ SpO2 88-92 %",
+"Monitorovanie: SpO2 kontinuálne, dychová frekvencia a vedomie každých 30 min počas 2 h, potom každé 4 h",
+"I.v. prístup: kanyla s uzáverom",
+"Salbutamol · 2,5-5 mg nebulizovať vzduchom · inhalačne · každé 4 h, na začiatku podľa potreby každých 20-30 min",
+"Ipratropium · 0,5 mg nebulizáciou · inhalačne · každých 6 h",
+"Prednizón · 40 mg · p.o. · raz denne počas 5 dní",
+"Ak je spútum hnisavejšie: amoxicilín/klavulanát · 875/125 mg · p.o. · každých 12 h počas 5 dní. Alergia na penicilín: doxycyklín · 100 mg · p.o. · každých 12 h počas 5 dní",
+"Vyšetrenia: artériový alebo venózny ABR, RTG hrudníka, EKG, krvný obraz, kreatinín, elektrolyty. ABR zopakovať 30-60 min po zmene kyslíka",
+"Volať lekára, ak: ospalosť, pH < 7,35 s PaCO2 > 45 mmHg, dychová frekvencia > 25/min po liečbe, SpO2 < 88 %"
+],
+"discharge": [
+"Diagnóza: exacerbácia CHOCHP. SpO2 pri prepustení ___ % na ___",
+"Čo sa urobilo: inhalačné bronchodilatanciá, kortikoidy a ___. RTG hrudníka: ___",
+"Liečba doma: prednizón 40 mg každé ráno do ___ (spolu 5 dní). Antibiotikum: ___ do ___",
+"Inhalátory: ___, ___ vdychov každých ___ h. Úľavový inhalátor: ___ vdychov každých 4-6 h pri dýchavici. Technika skontrolovaná: ___",
+"Okamžite sa vráťte, ak: sa vám horšie dýcha, ste ospalý/á alebo zmätený/á, máte modré pery alebo bolesť na hrudníku",
+"Najviac pomôže prestať fajčiť. Požiadajte nás o pomoc. Chýbajúce očkovania: ___",
+"Kontrola: všeobecný lekár alebo pneumológ o ___ dní (ideálne do 7-14)"
+],
+"card": "023"
+},
+{
+"id": "h08",
+"t": "Komunitná pneumónia, oddelenie",
+"sp": "pneumo",
+"orders": [
+"Diéta: normálna podľa tolerancie, dostatok tekutín",
+"Kyslík pri SpO2 < 92 %. Cieľ 92-96 % (88-92 % pri riziku hyperkapnie)",
+"Monitorovanie: vitálne funkcie a SpO2 každé 4 h",
+"I.v. prístup: kanyla s uzáverom. I.v. tekutiny len pri dehydratácii",
+"Ceftriaxón · 1-2 g v 100 ml NaCl 0,9 % · i.v. počas 30 min · každých 24 h",
+"Azitromycín · 500 mg · p.o. · každých 24 h počas 3 dní. Najprv overiť QT. Alternatíva: doxycyklín · 100 mg · p.o. · každých 12 h",
+"Paracetamol · 1 g · p.o. · každých 8 h pri horúčke alebo bolesti",
+"Enoxaparín · 40 mg · s.c. · každých 24 h pri obmedzenej pohyblivosti bez rizika krvácania (upraviť pri klírense kreatinínu < 30 ml/min)",
+"Vyšetrenia: RTG hrudníka, krvný obraz, kreatinín, elektrolyty, glykémia, test na chrípku a COVID-19. Hemokultúry pri ťažkom stave alebo riziku rezistentných baktérií",
+"Volať lekára, ak: SpO2 < 90 %, dychová frekvencia ≥ 30/min, systolický TK < 90 mmHg, zmätenosť"
+],
+"discharge": [
+"Diagnóza: komunitná pneumónia. CURB-65 ___. SpO2 pri prepustení ___ % na vzduchu",
+"Čo sa urobilo: RTG hrudníka, krvné testy a antibiotiká ___ dní",
+"Liečba doma: ___ mg lieku ___ každých ___ h do ___. Doberte ho, aj keď sa cítite lepšie. Spolu najmenej 5 dní",
+"Paracetamol 1 g každých 8 h pri horúčke alebo bolesti. Odpočívajte a pite. Kašeľ a únava môžu trvať niekoľko týždňov",
+"Okamžite sa vráťte, ak: dýchavica, zmätenosť, bolesť na hrudníku, nemôžete piť alebo horúčka trvá aj po 3 dňoch antibiotika",
+"Kontrola: všeobecný lekár o ___ dní (pri domácej liečbe ideálne 2-3). RTG hrudníka o 6-8 týždňov, ak fajčíte alebo máte nad 50"
+],
+"card": "026"
+},
+{
+"id": "h09",
+"t": "Pľúcna embólia, nízke riziko, skoré prepustenie",
+"sp": "pneumo",
+"orders": [
+"Diéta: normálna",
+"Monitorovanie: kontinuálne EKG a SpO2, TK každú hodinu. Cieľ SpO2 ≥ 92 %",
+"I.v. prístup: kanyla s uzáverom",
+"Apixabán · 10 mg · p.o. · každých 12 h počas 7 dní, potom 5 mg každých 12 h",
+"Alternatíva: rivaroxabán · 15 mg s jedlom · p.o. · každých 12 h počas 21 dní, potom 20 mg raz denne",
+"Nie v gravidite, pri ťažkom zlyhaní obličiek alebo antifosfolipidovom syndróme: enoxaparín · 1 mg/kg · s.c. · každých 12 h (každých 24 h pri klírense kreatinínu < 30 ml/min) a konzultovať",
+"Paracetamol · 1 g · p.o. · každých 8 h pri pleurálnej bolesti. Bez NSA",
+"Laboratórium: krvný obraz, kreatinín, pečeňové testy, INR, troponín. Tehotenský test, ak prichádza do úvahy",
+"Pred prepustením: sPESI ___ (musí byť 0), bez dysfunkcie pravej komory, bez rizika krvácania, tablety má v ruke",
+"Volať lekára, ak: pulz > 110/min, systolický TK < 100 mmHg, SpO2 < 90 %, synkopa, akékoľvek krvácanie"
+],
+"discharge": [
+"Diagnóza: pľúcna embólia (krvná zrazenina v pľúcach), nízke riziko. sPESI ___",
+"Čo sa urobilo: CT a krvné testy. Antikoagulancium začaté ___ o ___",
+"Liečba doma: apixabán 10 mg každých 12 h do ___ (7 dní), potom 5 mg každých 12 h najmenej 3 mesiace",
+"Nikdy nevynechajte dávku. Neužívajte aspirín, ibuprofén ani podobné lieky, ak vám to nepovie lekár",
+"Okamžite sa vráťte, ak: horšia dýchavica, odpadnutie, bolesť na hrudníku, vracanie alebo vykašliavanie krvi, čierna stolica alebo úder do hlavy",
+"Každému lekárovi a zubárovi povedzte, že užívate antikoagulancium. Hneď nám povedzte, ak môžete byť tehotná",
+"Kontrola: telefonát alebo návšteva o ___ dní (ideálne do 7) a špecialista o 3 mesiace"
+],
+"card": "024"
+},
+{
+"id": "h10",
+"t": "Hroziaci potrat, stabilná",
+"sp": "gine",
+"orders": [
+"Diéta: nič per os, kým USG nepotvrdí graviditu v maternici, potom normálna",
+"Monitorovanie: TK a pulz každých 30 min. Počítať vložky",
+"I.v. prístup: jedna kanyla, ak krváca viac než pri menštruácii",
+"Paracetamol · 1 g · p.o. · každých 8 h pri bolesti. Bez NSA",
+"Potvrdená intrauterinná gravidita, krvácanie a predchádzajúci potrat: mikronizovaný progesterón · 400 mg · vaginálne · každých 12 h, do ukončeného 16. týždňa, ak je potvrdená akcia srdca",
+"Vyšetrenia: transvaginálne USG, kvantitatívne hCG, krvný obraz, krvná skupina a Rh",
+"Ak je Rh negatívna: anti-D imunoglobulín podľa gestačného veku a lokálneho protokolu. Do 12 týždňov sa odporúčania líšia",
+"Vyšetrenie v zrkadlách: zdroj a množstvo krvácania, krčok otvorený alebo zatvorený: ___",
+"Volať lekára, ak: viac než 2 presiaknuté vložky za hodinu počas 2 hodín, systolický TK < 100 mmHg, pulz > 100/min, silná alebo jednostranná bolesť, synkopa, v maternici nevidno graviditu"
+],
+"discharge": [
+"Diagnóza: hroziaci potrat v ___ týždni. Krvná skupina ___ Rh ___",
+"Čo sa urobilo: ultrazvuk ukázal tehotenstvo v maternici, akcia srdca: ___. hCG: ___. Anti-D podané: ___",
+"Liečba doma: paracetamol 1 g každých 8 h pri bolesti. Progesterón: ___. Kyselina listová 0,4 mg raz denne",
+"Prísny pokoj na lôžku potratu nezabráni. Nič ste neurobili zle a bežná aktivita je bezpečná",
+"Okamžite sa vráťte, ak: presiaknete viac než 2 vložky za hodinu počas 2 hodín, odpadnete, máte silnú bolesť brucha alebo ramena, alebo horúčku",
+"Kontrola: gynekológ a opakovaný ultrazvuk o ___ dní (7-14)"
+],
+"card": "169"
+},
+{
+"id": "h11",
+"t": "Anafylaxia, ustúpila, v pozorovaní",
+"sp": "shock",
+"orders": [
+"Diéta: nič per os 2 h, potom ľahká. Vyhnúť sa spúšťaču: ___",
+"Poloha: ležať so zdvihnutými nohami. Do stabilizácie nestáť a nechodiť",
+"Monitorovanie: kontinuálne EKG, SpO2 a TK každých 15 min počas 1 h, potom každých 30 min. Pozorovať ≥ 6 h (≥ 12 h pri ťažkej, 2 a viac dávkach adrenalínu, astme alebo bifázickej reakcii v anamnéze)",
+"I.v. prístup: jedna široká kanyla",
+"Ak sa príznaky vrátia: adrenalín 1 mg/ml · 0,5 mg (0,5 ml) · i.m. do vonkajšej strany stehna · ihneď, opakovať každých 5 min. Mať pripravený pri lôžku",
+"Pri hypotenzii: NaCl 0,9 % alebo balansovaný kryštaloid · 500-1000 ml · i.v. · rýchlo, jednorazovo a prehodnotiť",
+"Pri svrbení alebo urtikárii: cetirizín · 10 mg · p.o. · raz denne. Nikdy namiesto adrenalínu",
+"Pri astme: salbutamol · 2,5-5 mg nebulizáciou · inhalačne, a prednizón · 50 mg · p.o. · jednorazovo",
+"Laboratórium: tryptáza čo najskôr, ideálne do 2 h a najneskôr do 4 h, ak je dostupná",
+"Volať lekára, ak: zachrípnutie, stridor, piskoty, vracanie, závrat, systolický TK < 90 mmHg"
+],
+"discharge": [
+"Diagnóza: anafylaxia. Pravdepodobný spúšťač: ___",
+"Čo sa urobilo: adrenalín ___ dávok a pozorovanie ___ hodín bez návratu príznakov",
+"Liečba doma: cetirizín 10 mg raz denne ___ dní pri svrbení",
+"Adrenalínové autoinjekčné pero 0,3 mg: vždy noste 2. Pri ťažkom dýchaní, opuchu hrdla, závrate alebo opakovanom vracaní: pichnite do vonkajšej strany stehna, ľahnite si a volajte záchranku",
+"Nácvik s cvičným perom: ___. Do kontroly u špecialistu nikdy nejedzte, neužívajte ani sa nedotýkajte ___",
+"Okamžite sa vráťte, ak: sa vráti akýkoľvek príznak, aj mierny. Môže sa to stať do 72 hodín",
+"Kontrola: alergológ o ___ týždňov"
+],
+"card": "037"
+},
+{
+"id": "h12",
+"t": "Akútna perikarditída, nízke riziko",
+"sp": "cardio",
+"orders": [
+"Diéta: normálna",
+"Aktivita: pokoj. Bez námahy",
+"Monitorovanie: kontinuálne EKG 4-6 h, TK každú hodinu",
+"I.v. prístup: kanyla s uzáverom",
+"Ibuprofén · 600 mg s jedlom · p.o. · každých 8 h. Alternatíva: aspirín · 750-1000 mg · p.o. · každých 8 h (prednostne po infarkte myokardu)",
+"Kolchicín · 0,5 mg každých 12 h pri ≥ 70 kg, 0,5 mg každých 24 h pri < 70 kg · p.o. · bez nasycovacej dávky. Nepodávať pri ťažkom zlyhaní obličiek a s klaritromycínom",
+"Omeprazol · 20 mg · p.o. · každých 24 h",
+"Vyšetrenia: EKG, troponín, C-reaktívny proteín, krvný obraz, kreatinín, RTG hrudníka, echokardiografia",
+"Volať lekára, ak: teplota > 38 °C, systolický TK < 100 mmHg, zvýšená náplň krčných žíl, dýchavica, zvýšený troponín, výpotok > 20 mm"
+],
+"discharge": [
+"Diagnóza: akútna perikarditída (zápal obalu srdca), nízke riziko",
+"Čo sa urobilo: EKG, krvné testy a echokardiografia. Výpotok: ___",
+"Liečba doma: ibuprofén 600 mg každých 8 h s jedlom počas 1-2 týždňov, potom dávku znižujte podľa pokynov lekára. Omeprazol 20 mg raz denne",
+"Kolchicín 0,5 mg každých ___ h počas 3 mesiacov. Zabraňuje návratu ochorenia. Pri silnej hnačke ho prestaňte užívať a zavolajte",
+"Žiadny šport ani intenzívna námaha, kým vám to lekár nedovolí, zvyčajne najmenej 4 týždne a s normálnymi výsledkami",
+"Okamžite sa vráťte, ak: dýchavica, odpadnutie, horúčka nad 38 °C alebo bolesť, ktorá sa do 7 dní nezlepší",
+"Kontrola: kardiológ o ___ dní (ideálne 7) s C-reaktívnym proteínom"
+],
+"card": "017"
+},
+{
+"id": "h13",
+"t": "Ťažká hypoglykémia, zvládnutá",
+"sp": "endo",
+"orders": [
+"Diéta: hneď ako je pri vedomí a prehĺta, 15-20 g rýchleho cukru, potom plnohodnotné jedlo so škrobom",
+"Monitorovanie: kapilárna glykémia každých 15 min, kým nie je dvakrát > 100 mg/dl [5,6 mmol/l], potom každú hodinu počas 4 h. Dlhšie pri dlhodobo pôsobiacom inzulíne",
+"I.v. prístup: jedna dobrá kanyla. Neodstraňovať pred prepustením",
+"Pri glykémii < 70 mg/dl [3,9 mmol/l] a neschopnosti prehĺtať: glukóza · 25 g (250 ml 10 % alebo 50 ml 50 %) · i.v. · počas 10-15 min, podľa potreby opakovať",
+"Bez i.v. prístupu: glukagón · 1 mg · i.m. · jednorazovo",
+"Malnutrícia alebo alkohol: tiamín · 200-300 mg · i.v. v 100 ml počas 30 min · jednorazovo, neodkladať glukózu",
+"Ak ju spôsobila sulfonylurea: oktreotid · 50 mcg · s.c. · každých 6-8 h, infúzia glukózy 10 % a hospitalizovať ≥ 24 h",
+"Ihneď vysadiť: ___ (zodpovedný inzulín alebo tableta). Pred opätovným nasadením upraviť dávku",
+"Laboratórium: kreatinín, elektrolyty, pečeňové testy, krvný obraz. Hľadať infekciu, predávkovanie, vynechané jedlo",
+"Volať lekára, ak: glykémia opäť < 70 mg/dl [3,9 mmol/l], ospalosť, kŕče, neurologický deficit"
+],
+"discharge": [
+"Diagnóza: ťažká hypoglykémia (nízky cukor v krvi). Najnižšia hodnota ___ , pri prepustení ___",
+"Čo sa urobilo: glukóza i.v. a pozorovanie ___ hodín. Pravdepodobná príčina: ___",
+"Liečba doma, nová dávka: inzulín alebo tableta ___, dávka ___. Vysadené: ___",
+"Najbližších ___ dní si merajte cukor pred každým jedlom, pred spaním a pred jazdou autom. Nevynechávajte jedlo a nepite alkohol",
+"Pri hodnote pod 70 mg/dl [3,9 mmol/l]: 3-4 tablety glukózy alebo pol pohára džúsu, o 15 minút znova zmerajte a zopakujte, ak je stále nízka. Potom jedzte",
+"Okamžite sa vráťte, ak: cukor po 3 pokusoch nestúpne alebo nastane zmätenosť, bezvedomie či kŕče. Ak nie ste pri vedomí, rodina vám nesmie dávať jesť ani piť",
+"Kontrola: váš diabetológ o ___ dní (ideálne do 7). Glukagón doma: ___"
+],
+"card": "061"
+},
+{
+"id": "h14",
+"t": "Abstinenčný syndróm od alkoholu, ľahký až stredne ťažký",
+"sp": "toxi",
+"orders": [
+"Diéta: normálna, tekutiny p.o. Pri ospalosti nič per os",
+"Prostredie: tichá, dobre osvetlená izba. Prevencia pádov",
+"Monitorovanie: vitálne funkcie, SpO2 a CIWA-Ar každú hodinu, kým nie je dvakrát < 10, potom každé 4 h",
+"I.v. prístup: jedna kanyla",
+"Diazepam · 10 mg · p.o. · každú hodinu, kým je CIWA-Ar ≥ 10. Prehodnotiť pred každou dávkou, pri ospalosti nepodať",
+"Vyšší vek, cirhóza alebo respiračné ochorenie: lorazepam · 1-2 mg · p.o. alebo i.v. · namiesto diazepamu",
+"Tiamín · 200-300 mg v 100 ml NaCl 0,9 % · i.v. počas 30 min · raz denne. Pri zmätenosti, ataxii alebo očných príznakoch: 500 mg každých 8 h",
+"Síran horečnatý · 2 g v 100 ml · i.v. počas 1 h · pri nízkej hladine. Doplniť draslík pri < 3,5 mEq/l",
+"Laboratórium: glykémia, elektrolyty, horčík, fosfát, kreatinín, pečeňové testy, krvný obraz, INR. CT hlavy pri traume, ložiskových príznakoch alebo prvých kŕčoch",
+"Volať lekára, ak: CIWA-Ar ≥ 19, kŕče, halucinácie so zmätenosťou, teplota > 38 °C, pulz > 120/min, viac než 40 mg diazepamu za 4 h"
+],
+"discharge": [
+"Diagnóza: abstinenčný syndróm od alkoholu, ľahký až stredne ťažký. Posledné CIWA-Ar: ___. Posledný alkohol: ___",
+"Čo sa urobilo: diazepam spolu ___ mg, tiamín a pozorovanie ___ h",
+"Liečba doma: tiamín 100 mg raz denne. Sedatívum, len ak je predpísané, vydáva každý deň príbuzný: ___",
+"Pri užívaní sedatíva nepite alkohol a neveďte vozidlo. Spolu vám môžu zastaviť dýchanie",
+"Okamžite sa vráťte, ak: kŕče, zmätenosť, vidíte alebo počujete veci, ktoré nie sú, horúčka, opakované vracanie alebo myšlienky na sebapoškodenie",
+"Osoba, ktorá bude s vami: ___",
+"Kontrola: adiktologická ambulancia alebo všeobecný lekár o ___ dní (prvých 3-5 dní denný kontakt)"
+],
+"card": "139"
+},
+{
+"id": "h15",
+"t": "Renálna kolika, nekomplikovaná",
+"sp": "renal",
+"orders": [
+"Diéta: normálna, piť podľa smädu. Nadmerný príjem tekutín nepomáha",
+"Monitorovanie: bolesť 0-10 o 30 min a 1 h, teplota, TK a diuréza",
+"I.v. prístup: kanyla s uzáverom",
+"Ketorolak · 30 mg (15 mg vo veku ≥ 65 rokov alebo pri < 50 kg) · i.v. počas najmenej 15 s · raz, možno opakovať každých 6 h, maximum 90 mg denne (60 mg vo veku ≥ 65 rokov alebo pri < 50 kg). Nie pri zlyhaní obličiek, aktívnom vrede, antikoagulácii alebo gravidite",
+"Paracetamol · 1 g · i.v. počas 15 min · každých 8 h",
+"Ak je bolesť > 6 o 30 min: morfín · 0,05-0,1 mg/kg · i.v. počas 5 min · možno opakovať o 15 min",
+"Ondansetrón · 4 mg · i.v. počas 2-5 min · každých 8 h pri vracaní",
+"Vyšetrenia: moč, kreatinín, krvný obraz, tehotenský test. Kultivácia moču pri známkach infekcie",
+"Zobrazenie: USG alebo nízkodávkové CT. Nad 50 rokov: pozrieť aortu",
+"Volať lekára, ak: teplota ≥ 38 °C, nemočí, solitárna oblička, bolesť nezvládnutá o 2 h, hypotenzia"
+],
+"discharge": [
+"Diagnóza: renálna kolika. Kameň ___ mm v ___. Kreatinín ___",
+"Čo sa urobilo: liečba bolesti, testy moču a krvi, zobrazenie: ___",
+"Liečba doma: ibuprofén 400-600 mg každých 8 h s jedlom ___ dní (najviac 5-7). Podľa potreby pridajte paracetamol 1 g každých 8 h",
+"Tamsulozín 0,4 mg raz denne najviac 4 týždne, len ak je predpísaný (kameň v dolnom močovode väčší než 5 mm): ___. Po postavení sa vám môže zatočiť hlava",
+"Moč preceďte a kameň si odložte na rozbor",
+"Okamžite sa vráťte, ak: horúčka alebo zimnica, nemôžete močiť, vraciate a neudržíte lieky, alebo bolesť neprechádza",
+"Kontrola: urológ o ___ dní (ideálne 7-14) so zobrazením na potvrdenie, že kameň odišiel"
+],
+"card": "069"
+},
+{
+"id": "h16",
+"t": "Nekomplikovaná cystitída u ženy",
+"sp": "infecto",
+"orders": [
+"Diéta: normálna, tekutiny p.o.",
+"Monitorovanie: vitálne funkcie jedenkrát. Teplota musí byť < 38 °C",
+"I.v. prístup: netreba",
+"Vyšetriť: bez citlivosti v lumbálnej oblasti, bez vaginálneho výtoku. Tehotenský test, ak prichádza do úvahy",
+"Nitrofurantoín (makrokryštály/monohydrát) · 100 mg · p.o. · každých 12 h počas 5 dní. Nie pri klírense kreatinínu < 30-45 ml/min alebo podozrení na pyelonefritídu",
+"Alternatíva: fosfomycín trometamol · 3 g · p.o. · jednorazovo, nalačno",
+"Ibuprofén · 400 mg · p.o. · každých 8 h pri bolesti, 2-3 dni",
+"Vyšetrenia: v prípade pochybností testovací prúžok. Kultivácia moču len pri gravidite, recidíve, zlyhaní liečby alebo riziku rezistencie",
+"Volať lekára, ak: horúčka, vracanie, bolesť v lumbálnej oblasti, gravidita, retencia moču"
+],
+"discharge": [
+"Diagnóza: nekomplikovaná cystitída (zápal močového mechúra)",
+"Čo sa urobilo: vyšetrenie a ___. Kultivácia odoslaná: ___",
+"Liečba doma: ___, dávka ___, každých ___ h počas ___ dní. Doberte ju, aj keď sa cítite lepšie",
+"Pite normálne. Nitrofurantoín sa užíva s jedlom a môže sfarbiť moč dohneda, čo je neškodné",
+"Okamžite sa vráťte, ak: horúčka alebo zimnica, bolesť chrbta, vracanie, alebo ste či môžete byť tehotná",
+"Kontrola: všeobecný lekár, ak sa stav do 2-3 dní nezlepší alebo sa vráti do 2 týždňov. Ak sa cítite dobre, kontrola moču netreba"
+],
+"card": "077"
+},
+{
+"id": "h17",
+"t": "Pyelonefritída, pozorovanie a skoré prepustenie",
+"sp": "infecto",
+"orders": [
+"Diéta: normálna podľa tolerancie",
+"Monitorovanie: teplota, TK, pulz a dychová frekvencia každú hodinu. NEWS2 pri príchode a pred prepustením",
+"I.v. prístup: jedna kanyla",
+"Ceftriaxón · 1-2 g v 100 ml NaCl 0,9 % · i.v. počas 30 min · teraz jednorazovo, pri hospitalizácii potom každých 24 h",
+"Balansovaný kryštaloid · 1000 ml · i.v. · počas 2 h pri vracaní alebo dehydratácii",
+"Paracetamol · 1 g · p.o. alebo i.v. · každých 8 h",
+"Ondansetrón · 4 mg · i.v. počas 2-5 min · každých 8 h pri vracaní",
+"Vyšetrenia: moč, kultivácia moču pred antibiotikom, krvný obraz, kreatinín, elektrolyty, tehotenský test. Laktát a hemokultúry pri podozrení na sepsu",
+"USG ešte dnes, ak: kolika, kamene, zlyhanie obličiek, solitárna oblička, muž alebo bez zlepšenia do 48-72 h",
+"Volať lekára, ak: systolický TK < 100 mmHg, laktát > 2 mmol/l, gravidita, obštrukcia, neschopnosť užívať p.o. liečbu"
+],
+"discharge": [
+"Diagnóza: pyelonefritída (zápal obličky), bez obštrukcie",
+"Čo sa urobilo: kultivácia moču odoslaná ___, ceftriaxón ___ g i.v. Výsledok kultivácie skontroluje: ___",
+"Liečba doma (vybrať podľa lokálnej rezistencie): ciprofloxacín 500 mg každých 12 h počas 7 dní, alebo ___ každých ___ h počas ___ dní",
+"Paracetamol 1 g každých 8 h pri horúčke alebo bolesti. Horúčka môže trvať 48-72 hodín",
+"Okamžite sa vráťte, ak: horúčka po 3 dňoch antibiotika, vracanie, pre ktoré ho neudržíte, odpadnutie, zmätenosť alebo málo moču",
+"Ak užívate ciprofloxacín a zabolí vás šľacha, prestaňte ho užívať a zavolajte nám",
+"Kontrola: všeobecný lekár o ___ dní (ideálne 2-3) s výsledkom kultivácie"
+],
+"card": "078"
+},
+{
+"id": "h18",
+"t": "Celulitída, nehnisavá",
+"sp": "infecto",
+"orders": [
+"Diéta: normálna",
+"Poloha: postihnutá končatina zvýšene. Okraj začervenania označiť perom s dátumom a časom",
+"Monitorovanie: teplota, pulz a TK každé 4 h. Bolesť porovnávať so vzhľadom kože",
+"I.v. prístup: len pri systémových príznakoch alebo ak p.o. liečba nie je možná",
+"Ľahká: cefalexín · 500 mg · p.o. · každých 6 h počas 5 dní",
+"So systémovými príznakmi: cefazolín · 1-2 g · i.v. počas 5 min alebo v 50 ml počas 30 min · každých 8 h",
+"Ťažká alergia na penicilín: klindamycín · 300-450 mg p.o. každých 6-8 h alebo 600 mg i.v. každých 8 h",
+"Hnis, absces alebo riziko MRSA: drenovať a pridať trimetoprim/sulfametoxazol · 160/800 mg · p.o. · každých 12 h",
+"Paracetamol · 1 g · p.o. · každých 8 h. Odbery len pri systémových príznakoch: krvný obraz, kreatinín, sodík, C-reaktívny proteín, glykémia",
+"Volať lekára, ak: neprimeraná bolesť, buly, fialová koža, krepitus, hypotenzia, zmätenosť, šírenie za označený okraj v priebehu hodín"
+],
+"discharge": [
+"Diagnóza: celulitída (infekcia kože) v oblasti ___",
+"Čo sa urobilo: vyšetrenie, okraj označený ___ o ___, podaná prvá dávka antibiotika",
+"Liečba doma: cefalexín 500 mg každých 6 h počas 5 dní alebo ___. Ak sa stav nezlepší, možno ju predĺžiť",
+"Končatinu majte zvýšene. Začervenanie sa v prvých 24-48 hodinách môže trochu zväčšiť",
+"Okamžite sa vráťte, ak: veľmi silná bolesť, pľuzgiere, čierna alebo fialová koža, horúčka so zimnicou alebo začervenanie, ktoré po 48 hodinách jasne prekročí značku",
+"Kontrola: o ___ dní (ideálne 48-72 h). Ošetrujte praskliny medzi prstami nôh a suchú kožu, aby sa to neopakovalo"
+],
+"card": "079"
+},
+{
+"id": "h19",
+"t": "Akútna gastroenteritída s miernou dehydratáciou",
+"sp": "gastro",
+"orders": [
+"Diéta: perorálny rehydratačný roztok po malých dúškoch, 200-400 ml po každej riedkej stolici. Ľahká strava hneď, ako ju toleruje",
+"Monitorovanie: TK poležiačky a postojačky, pulz, diuréza. Počet stolíc",
+"I.v. prístup: len ak p.o. zlyhá alebo pri strednej až ťažkej dehydratácii",
+"Ak treba: balansovaný kryštaloid (Ringerov laktát) · 1000 ml · i.v. · počas 1-2 h, potom prehodnotiť. Pomalšie pri zlyhávaní srdca alebo obličiek",
+"Ondansetrón · 4-8 mg · p.o. alebo i.v. počas 2-5 min · každých 8 h pri vracaní. Nie pri dlhom QT",
+"Loperamid · 4 mg, potom 2 mg po každej riedkej stolici, maximum 16 mg denne · p.o. · len bez horúčky a krvi",
+"Antibiotikum len pri dyzentérii s horúčkou, sepse alebo ťažkej cestovateľskej hnačke: azitromycín · 1 g jednorazovo alebo 500 mg každých 24 h počas 3 dní · p.o.",
+"Odbery len pri ťažkom stave, u starších alebo imunosuprimovaných: kreatinín, elektrolyty, glykémia, krvný obraz. Vyšetrenie stolice pri krvi, horúčke, nedávnych antibiotikách alebo > 7 dní",
+"Počas dehydratácie vysadiť: ACE inhibítor, diuretikum, metformín, inhibítor SGLT2, NSA",
+"Volať lekára, ak: stála bolesť brucha, krv v stolici, systolický TK < 100 mmHg, zmätenosť, bez moču 6 h"
+],
+"discharge": [
+"Diagnóza: akútna gastroenteritída, mierna dehydratácia",
+"Čo sa urobilo: rehydratácia ___ a liečba vracania. Pred prepustením ste tolerovali tekutiny",
+"Liečba doma: perorálny rehydratačný roztok po každej riedkej stolici. Jedzte, čo znesiete, vyhýbajte sa alkoholu. ___ každých ___ h pri vracaní",
+"Lieky, ktoré vynechajte, kým nebudete normálne jesť a piť: ___",
+"Umývajte si ruky mydlom. Nepripravujte jedlo iným do 48 hodín od poslednej epizódy",
+"Okamžite sa vráťte, ak: krv v stolici alebo zvratkoch, stála bolesť brucha, horúčka nad 38,5 °C viac než 2 dni, odpadnutie alebo 8 hodín bez moču",
+"Kontrola: všeobecný lekár o ___ dní, ak hnačka trvá viac než 7 dní"
+],
+"card": "092"
+},
+{
+"id": "h20",
+"t": "Krvácanie z horného GIT, nevarikózne, prijaté",
+"sp": "gastro",
+"orders": [
+"Diéta: nič per os do endoskopie",
+"Monitorovanie: kontinuálne EKG a SpO2, TK a pulz každých 15 min do stabilizácie, potom každú hodinu. Diuréza",
+"I.v. prístup: dve široké kanyly (16-18 G). Pri hypotenzii balansovaný kryštaloid v bolusoch 250-500 ml",
+"Pantoprazol · 80 mg · i.v. počas 5 min · raz, potom 40 mg každých 12 h",
+"Erytromycín · 250 mg v 100 ml NaCl 0,9 % · i.v. počas 30 min · raz, 30-90 min pred endoskopiou. Overiť QT",
+"Erytrocyty pri hemoglobíne < 7 g/dl (< 8 g/dl pri kardiovaskulárnom ochorení). Pri masívnom krvácaní nečakať",
+"Vysadiť: NSA, antikoagulancium. Aspirín v sekundárnej prevencii: nevysadzovať alebo po endoskopii skoro obnoviť. Duálnu antiagregáciu pri nedávnom stente nevysadzovať bez kardiológa",
+"Laboratórium: krvný obraz, krvná skupina a krížová skúška, INR, urea, kreatinín, elektrolyty, pečeňové testy. Hemoglobín každých 6 h. Glasgow-Blatchford: ___",
+"Endoskopia do 24 h od príchodu, po resuscitácii. Čas vyžiadania: ___",
+"Volať lekára, ak: čerstvá hemateméza, systolický TK < 100 mmHg, pulz > 110/min, pokles hemoglobínu o ≥ 2 g/dl, ospalosť"
+],
+"discharge": [
+"Diagnóza: krvácanie z hornej časti tráviaceho traktu. Endoskopia: ___. Hemoglobín pri prepustení ___ g/dl",
+"Čo sa urobilo: endoskopia ___, ošetrenie ___, transfúzia ___ jednotiek. Helicobacter pylori: ___",
+"Liečba doma: ___ (liek na ochranu žalúdka) ___ mg každých ___ h počas ___ týždňov",
+"Aspirín alebo antikoagulancium: obnoviť ___ dňa ___. Nikdy neužívajte ibuprofén, diklofenak ani naproxén",
+"Okamžite sa vráťte, ak: vraciate krv alebo niečo ako kávovú usadeninu, máte čiernu alebo krvavú stolicu, odpadnete alebo máte bolesť na hrudníku",
+"Vyhýbajte sa alkoholu a tabaku",
+"Kontrola: gastroenterológ o ___ dní s krvným obrazom a po výsledok biopsie"
+],
+"card": "088"
+},
+{
+"id": "h21",
+"t": "Ľahká akútna pankreatitída",
+"sp": "gastro",
+"orders": [
+"Diéta: nízkotučná p.o. hneď, ako ju toleruje, do 24 h. Nič per os len pri vracaní",
+"Monitorovanie: TK, pulz, SpO2 a diuréza každé 4 h. Cieľová diuréza > 0,5 ml/kg/h. SIRS každých 12 h",
+"I.v. prístup: jedna široká kanyla",
+"Ringerov laktát · bolus 10 ml/kg počas 2 h len pri hypovolémii, potom 1,5 ml/kg/h · i.v. · prehodnotiť o 12, 24 a 48 h a ukončiť, keď pije",
+"Paracetamol · 1 g · i.v. počas 15 min · každých 8 h",
+"Morfín · 0,05-0,1 mg/kg · i.v. počas 5 min · každé 4 h pri bolesti > 4",
+"Ondansetrón · 4 mg · i.v. počas 2-5 min · každých 8 h pri nauzei",
+"Žiadne profylaktické antibiotiká. Enoxaparín · 40 mg · s.c. · každých 24 h pri obmedzenej pohyblivosti",
+"Vyšetrenia: lipáza, pečeňové testy, vápnik, triglyceridy, kreatinín, urea, hematokrit, glykémia, USG brucha. Urea a hematokrit každých 12-24 h. CT len pri pochybnostiach alebo zhoršení po 48-72 h",
+"Volať lekára, ak: SpO2 < 92 %, diuréza < 0,5 ml/kg/h, systolický TK < 100 mmHg, horúčka so žltačkou, zmätenosť"
+],
+"discharge": [
+"Diagnóza: ľahká akútna pankreatitída. Príčina: ___",
+"Čo sa urobilo: tekutiny, liečba bolesti a ultrazvuk: ___. Jete bez bolesti",
+"Liečba doma: paracetamol 1 g každých 8 h pri bolesti. Nízkotučná strava. Vôbec žiadny alkohol",
+"Ak ju spôsobili žlčové kamene: operácia žlčníka počas tejto hospitalizácie alebo dňa ___. Neodkladajte ju",
+"Okamžite sa vráťte, ak: silná bolesť brucha, opakované vracanie, horúčka, žltá koža alebo dýchavica",
+"Kontrola: chirurg alebo gastroenterológ o ___ dní (ideálne 7-14)"
+],
+"card": "091"
+},
+{
+"id": "h22",
+"t": "Akútna divertikulitída, nekomplikovaná",
+"sp": "cirugia",
+"orders": [
+"Diéta: číre tekutiny, rozširovať podľa ústupu bolesti",
+"Monitorovanie: teplota, pulz, TK a vyšetrenie brucha každé 4 h",
+"I.v. prístup: kanyla s uzáverom",
+"Paracetamol · 1 g · p.o. alebo i.v. · každých 8 h. Vyhnúť sa NSA a podľa možnosti opioidom",
+"Balansovaný kryštaloid · 1000 ml · i.v. · počas 4 h, ak nepije",
+"Antibiotikum nie rutinne, ak je inak zdravý a CT neukazuje komplikáciu",
+"Antibiotikum pri imunosupresii, krehkosti, systémových príznakoch, C-reaktívnom proteíne > 140 mg/l, leukocytoch > 15 000/mm³ alebo dlhom zapálenom úseku: amoxicilín/klavulanát · 875/125 mg · p.o. · každých 8-12 h počas 4-7 dní",
+"Alergia na penicilín: ciprofloxacín · 500 mg každých 12 h, s metronidazolom · 500 mg každých 8 h · p.o.",
+"Vyšetrenia: CT s kontrastom, krvný obraz, C-reaktívny proteín, kreatinín, moč, tehotenský test, ak prichádza do úvahy",
+"Volať lekára, ak: rigidné brucho, teplota > 38,5 °C, vracanie, systolický TK < 100 mmHg, absces alebo voľný vzduch na CT"
+],
+"discharge": [
+"Diagnóza: akútna nekomplikovaná divertikulitída, potvrdená CT",
+"Čo sa urobilo: CT, krvné testy a liečba bolesti. C-reaktívny proteín: ___",
+"Liečba doma: paracetamol 1 g každých 8 h. Antibiotikum: ___ do ___, alebo nie je potrebné: ___",
+"Tekutiny alebo ľahká strava 2-3 dni, potom normálna. Neskôr viac vlákniny. Vyhýbajte sa ibuprofénu a podobným liekom",
+"Okamžite sa vráťte, ak: bolesť sa zhorší alebo rozšíri na celé brucho, horúčka nad 38 °C, vracanie, neodchádzajú vetry ani stolica, alebo krvácanie",
+"Kontrola: o ___ dní (ideálne 2-3). Kolonoskopia o 6-8 týždňov, ak ste ju nedávno nemali"
+],
+"card": "166"
+},
+{
+"id": "h23",
+"t": "Tranzitórny ischemický atak, vysoké riziko",
+"sp": "neuro",
+"orders": [
+"Diéta: nič per os do overenia prehĺtania, potom normálna",
+"Monitorovanie: kontinuálne EKG ≥ 24 h, TK a neurologická kontrola každú hodinu počas 4 h, potom každé 4 h",
+"I.v. prístup: kanyla s uzáverom",
+"Najprv: CT alebo MR hlavy bez krvácania. Predtým žiadne antiagreganciá",
+"Aspirín · 300 mg · p.o. · raz, potom 75-100 mg každých 24 h",
+"Klopidogrel · 300 mg · p.o. · raz, potom 75 mg každých 24 h počas 21 dní. Ak je ABCD2 ≥ 4, do 24 h a bez kardioembolickej príčiny",
+"Pri fibrilácii predsiení: antikoagulancium namiesto duálnej antiagregácie. Načasovanie s neurológom",
+"Atorvastatín · 80 mg · p.o. · každých 24 h",
+"Vyšetrenia: CT alebo MR angiografia krku a mozgu dnes, EKG, glykémia, krvný obraz, kreatinín, INR, lipidy, HbA1c, echokardiografia",
+"Volať lekára, ak: akýkoľvek nový deficit, aj krátky (aktivovať iktový protokol), TK > 220/120 mmHg, glykémia < 70 mg/dl [3,9 mmol/l]"
+],
+"discharge": [
+"Diagnóza: tranzitórny ischemický atak (varovanie pred mozgovou príhodou). ABCD2 ___",
+"Čo sa urobilo: zobrazenie mozgu ___, krčné tepny ___, EKG ___",
+"Liečba doma: aspirín ___ mg raz denne, plus klopidogrel 75 mg raz denne do ___ (21 dní), potom už len ___",
+"Atorvastatín ___ mg raz denne. Liek na tlak: ___. Žiadny z nich sami nevysadzujte. Nefajčite",
+"Okamžite sa vráťte a volajte záchranku, ak: krivá tvár, slabá ruka alebo noha, ťažkosti s rečou, strata zraku alebo rovnováhy, aj keď to prejde",
+"Neveďte vozidlo, kým to špecialista nedovolí. Dodržte miestne predpisy",
+"Kontrola: neurológ alebo iktová ambulancia o ___ dní (ideálne do 7)"
+],
+"card": "103"
+},
+{
+"id": "h24",
+"t": "Záchvat migrény",
+"sp": "neuro",
+"orders": [
+"Diéta: normálna podľa tolerancie",
+"Prostredie: tichá, tmavá miestnosť",
+"Monitorovanie: bolesť 0-10 o 30 min, 1 h a 2 h. TK jedenkrát",
+"I.v. prístup: jedna kanyla. NaCl 0,9 % · 500 ml · i.v. počas 1 h pri vracaní",
+"Metoklopramid · 10 mg v 50-100 ml NaCl 0,9 % · i.v. počas 15 min · raz, možno opakovať po 6 h, maximum 30 mg denne",
+"Ketorolak · 30 mg (15 mg vo veku ≥ 65 rokov alebo pri < 50 kg) · i.v. počas najmenej 15 s · raz. Nie v gravidite, pri vrede alebo zlyhaní obličiek",
+"Bez triptánu a námeľu za 24 h a bez cievneho ochorenia či nekontrolovanej hypertenzie: sumatriptán · 6 mg · s.c. · raz",
+"Na prevenciu návratu: dexametazón · 10 mg · i.v. počas 5 min · raz. Žiadne opioidy",
+"Pri nepokoji alebo dystónii: zastaviť metoklopramid a podať difenhydramín · 25-50 mg · i.v. počas 2-5 min",
+"Volať lekára, ak: náhly začiatok, horúčka, stuhnutá šija, deficit, gravidita alebo šestonedelie, vek > 50 s novou bolesťou hlavy, bez úľavy o 2 h"
+],
+"discharge": [
+"Diagnóza: záchvat migrény, bez varovných príznakov. Bolesť pri príchode ___ /10, pri prepustení ___ /10",
+"Čo sa urobilo: vyšetrenie a i.v. liečba ___",
+"Liečba ďalšieho záchvatu, pri prvom príznaku: ibuprofén 400-600 mg alebo naproxén 500 mg. Ak je predpísaný: ___ mg lieku ___, možno opakovať po 2 h, najviac ___ denne",
+"Lieky proti bolesti neužívajte viac než 10 dní v mesiaci: spôsobujú ďalšie bolesti hlavy",
+"Ak ste dostali lieky, po ktorých ste ospalí, dnes neveďte vozidlo",
+"Okamžite sa vráťte, ak: najhoršia bolesť hlavy v živote alebo náhly začiatok, horúčka, zmätenosť, slabosť, dvojité videnie, odpadnutie alebo kŕče",
+"Kontrola: všeobecný lekár alebo neurológ o ___ dní. Prineste si denník bolestí hlavy"
+],
+"card": "108"
+},
+{
+"id": "h25",
+"t": "Prvý epileptický záchvat, po odznení",
+"sp": "neuro",
+"orders": [
+"Diéta: nič per os do úplného prebudenia, potom normálna",
+"Bezpečnosť: zdvihnuté bočnice, pri ospalosti stabilizovaná poloha, pripravená odsávačka a kyslík",
+"Monitorovanie: SpO2, GCS a vitálne funkcie každých 15 min počas 1 h, potom každú hodinu. Pozorovať ≥ 4-6 h",
+"I.v. prístup: jedna kanyla",
+"Ak nový záchvat trvá > 5 min: lorazepam · 4 mg · i.v. počas 2 min · možno raz opakovať po 5 min. Bez i.v.: midazolam · 10 mg · i.m. · raz (5 mg pri ≤ 40 kg)",
+"Po prvom záchvate bez dlhodobej antikonvulzívnej liečby, ak sa zotavil a zobrazenie je v norme. Pri lézii mozgu rozhodnúť s neurológom",
+"Laboratórium: kapilárna glykémia teraz, sodík, vápnik, horčík, kreatinín, krvný obraz, tehotenský test. Toxikológia pri podozrení",
+"Vyšetrenia: EKG (dlhé QT, blok), CT hlavy na urgente, EEG do ___ dní",
+"Lumbálna punkcia pri horúčke, meningizme alebo imunosupresii, po CT",
+"Volať lekára, ak: nový záchvat, GCS sa do 60 min nevráti na východiskovú hodnotu, deficit, horúčka, silná bolesť hlavy"
+],
+"discharge": [
+"Diagnóza: prvý epileptický záchvat, po zotavení. Pravdepodobný spúšťač: ___",
+"Čo sa urobilo: krvné testy, EKG a zobrazenie mozgu: ___",
+"Liečba doma: zatiaľ bez antiepileptika, alebo ___ mg lieku ___ každých ___ h",
+"Neveďte vozidlo, neplávajte ani sa nekúpte sami, nelezte do výšok a nepracujte so strojmi, kým to neurológ nedovolí. Doprajte si spánok a vyhýbajte sa alkoholu",
+"Ak sa to zopakuje, rodina má: položiť vás na bok, nič nedávať do úst, merať čas a volať záchranku, ak záchvat trvá viac než 5 minút",
+"Okamžite sa vráťte, ak: ďalší záchvat, silná bolesť hlavy, horúčka, zmätenosť alebo slabosť",
+"Kontrola: neurológ o ___ dní (ideálne do 14) s EEG a MR"
+],
+"card": "107"
+},
+{
+"id": "h26",
+"t": "Akútne periférne vertigo",
+"sp": "neuro",
+"orders": [
+"Diéta: ľahká podľa tolerancie",
+"Prevencia pádov. Pohľad upretý na jeden bod",
+"Monitorovanie: vitálne funkcie každú hodinu. Neurologické vyšetrenie, chôdza a nystagmus pri príchode a pred prepustením",
+"I.v. prístup: len pri vracaní",
+"Polohové vertigo s pozitívnym testom Dix-Hallpike: Epleyho manéver hneď, podľa potreby opakovať. Žiadne sedatíva",
+"Trvalé vertigo s vracaním: dimenhydrinát · 50 mg · p.o. alebo i.m. · každých 6-8 h, najviac 3 dni",
+"Ondansetrón · 4 mg · p.o. alebo i.v. počas 2-5 min · každých 8 h pri vracaní",
+"Vestibulárna neuronitída do 72 h: zvážiť prednizón · 50 mg · p.o. · každých 24 h počas 5 dní, potom znižovať. Prínos neistý",
+"Vyšetrenia: kapilárna glykémia, EKG. MR pri akomkoľvek centrálnom príznaku. Normálne CT nevylučuje mozočkovú NCMP",
+"Volať lekára, ak: neudrží sa na nohách bez pomoci, vertikálny alebo smer meniaci nystagmus, normálny head impulse test pri trvalom vertigu, bolesť hlavy, diplopia, dyzartria, nová hluchota"
+],
+"discharge": [
+"Diagnóza: periférne vertigo: polohové, neuronitída alebo ___",
+"Čo sa urobilo: neurologické vyšetrenie bez známok mozgovej príhody, vykonaný manéver: ___. Pred prepustením chodíte",
+"Liečba doma: ___ mg lieku ___ každých ___ h, najviac 3 dni. Dlhšie užívanie spomaľuje zotavenie",
+"Hýbte hlavou a choďte hneď, ako to pôjde: urýchli to zotavenie. Vstávajte pomaly. Kým máte závraty, neveďte vozidlo a nelezte do výšok",
+"Okamžite sa vráťte, ak: silná bolesť hlavy, dvojité videnie, ťažkosti s rečou alebo prehĺtaním, slabosť, znecitlivenie, nemôžete chodiť alebo náhla strata sluchu",
+"Kontrola: všeobecný lekár alebo ORL o ___ dní (ideálne do 7)"
+],
+"card": "110"
+},
+{
+"id": "h27",
+"t": "Ľahký úraz hlavy, nízke riziko",
+"sp": "trauma",
+"orders": [
+"Diéta: nič per os do rozhodnutia o zobrazení, potom ľahká",
+"Monitorovanie: GCS, zrenice a vitálne funkcie každých 30 min počas 2 h, potom každú hodinu počas 4 h",
+"I.v. prístup: len pri vracaní alebo CT s ďalšími poraneniami",
+"Kanadské pravidlo pre CT hlavy: ___ kritérií. Na antikoagulanciu alebo antiagreganciu: ___",
+"Paracetamol · 1 g · p.o. · každých 8 h. Prvých 24-48 h bez NSA a sedatív",
+"Ondansetrón · 4 mg · p.o. alebo i.v. · raz pri nauzei. Opakované vracanie → CT",
+"Rana: vyčistiť, uzavrieť, vakcína proti tetanu · 0,5 ml · i.m. · ak je potrebná",
+"Vyšetriť krk: Kanadské pravidlo pre krčnú chrbticu pred zložením goliera",
+"Vyšetrenia: kapilárna glykémia. INR pri warfaríne",
+"Volať lekára, ak: pokles GCS o ≥ 1 bod, vracanie ≥ 2-krát, silná bolesť hlavy, kŕče, nerovnaké zrenice, deficit"
+],
+"discharge": [
+"Diagnóza: ľahký úraz hlavy. GCS 15 pri prepustení. CT: ___",
+"Čo sa urobilo: pozorovanie ___ h a neurologické vyšetrenie: v norme",
+"Liečba doma: paracetamol 1 g každých 8 h pri bolesti hlavy. 48 hodín žiadny ibuprofén, aspirín na bolesť, alkohol ani lieky na spanie. Ak denne užívate aspirín alebo antikoagulancium, opýtajte sa nás pred odchodom",
+"24 hodín musí byť s vami dospelá osoba: ___. Môžete spať",
+"Odpočívajte 24-48 hodín, potom sa postupne vracajte k aktivite. Kontaktný šport až po súhlase lekára. Mierna bolesť hlavy alebo únava môže trvať dni",
+"Okamžite sa vráťte, ak: bolesť hlavy sa zhoršuje, vracanie, nezvyčajná ospalosť, zmätenosť, kŕče, slabosť, nerovnaké zrenice alebo číra tekutina z nosa či ucha",
+"Kontrola: všeobecný lekár o ___ dní"
+],
+"card": "143"
+},
+{
+"id": "h28",
+"t": "Pohryznutie psom, mačkou alebo človekom, bez hlbokého poranenia",
+"sp": "trauma",
+"orders": [
+"Diéta: normálna",
+"Monitorovanie: vitálne funkcie jedenkrát. Pulzácie, citlivosť a šľachy distálne od rany",
+"I.v. prístup: pri p.o. liečbe netreba",
+"Umývať mydlom a vodou 15 min, potom v lokálnej anestézii prepláchnuť ≥ 250-500 ml NaCl 0,9 %",
+"Nešiť rany na ruke, bodné, po mačke, po človeku ani > 12 h staré. Tvár: po vyčistení voľný uzáver",
+"Amoxicilín/klavulanát · 875/125 mg · p.o. · každých 12 h počas 3-5 dní. Pri rane na ruke, tvári, po mačke, človeku, bodnej alebo pri imunosupresii",
+"Alergia na penicilín: doxycyklín · 100 mg každých 12 h, s metronidazolom · 500 mg každých 8 h · p.o. Nie v gravidite",
+"Vakcína proti tetanu · 0,5 ml · i.m. · ak posledná dávka > 5 rokov. Neznáme alebo < 3 dávky: pridať tetanový imunoglobulín · 250 IU · i.m. na iné miesto",
+"Besnota: posúdiť zviera a oblasť. Pri indikácii dnes vakcína a imunoglobulín 20 IU/kg (ľudský) alebo 40 IU/kg (konský) do rany a okolo nej. Pohryznutie človekom: posúdiť hepatitídu B a HIV",
+"RTG pri ruke, kĺbe, pomliaždení alebo možnom zube. Volať lekára, ak: postihnutý kĺb, šľacha alebo kosť, poranenie zovretej päste, známky infekcie"
+],
+"discharge": [
+"Diagnóza: pohryznutie (kým: ___), miesto ___. Dátum a čas: ___",
+"Čo sa urobilo: vyčistenie, uzáver: ___, vakcína proti tetanu: ___, vakcína proti besnote: ___",
+"Liečba doma: amoxicilín/klavulanát 875/125 mg každých 12 h s jedlom počas ___ dní alebo ___",
+"Ranu udržujte čistú, suchú a zvýšene. Obväz meňte každý deň. Paracetamol 1 g každých 8 h pri bolesti",
+"Zviera sa sleduje 10 dní (pes alebo mačka): ___. Ak ochorie, uhynie alebo sa stratí, vráťte sa v ten istý deň. Ďalšie dávky proti besnote: ___",
+"Okamžite sa vráťte, ak: väčšie začervenanie, opuch, hnis, horúčka, červené pruhy alebo nemôžete hýbať prstami",
+"Kontrola: rana o ___ dní (24-48 h)"
+],
+"card": "155"
+},
+{
+"id": "h29",
+"t": "Hlboký pelvický zápal, ambulantne",
+"sp": "gine",
+"orders": [
+"Diéta: normálna",
+"Monitorovanie: teplota, TK a pulz každú hodinu počas pobytu na urgente",
+"I.v. prístup: len pri vracaní alebo horúčke",
+"Tehotenský test pred liečbou: ___",
+"Ceftriaxón · 500 mg (1 g pri ≥ 150 kg) · i.m. · jednorazovo",
+"Doxycyklín · 100 mg · p.o. · každých 12 h počas 14 dní",
+"Metronidazol · 500 mg · p.o. · každých 12 h počas 14 dní",
+"Ibuprofén · 600 mg s jedlom · p.o. · každých 8 h. Ondansetrón · 4 mg · p.o. · každých 8 h pri nauzei",
+"Vyšetrenia: PCR na chlamýdie a gonokoky, HIV, syfilis, hepatitída B, krvný obraz, C-reaktívny proteín, moč, USG panvy pri rezistencii, silnej bolesti alebo pochybnostiach",
+"Volať lekára, ak: pozitívny tehotenský test, teplota > 38,5 °C, vracanie, rigidné brucho, adnexálna rezistencia. Tieto pacientky hospitalizovať"
+],
+"discharge": [
+"Diagnóza: hlboký pelvický zápal, ľahký až stredne ťažký",
+"Čo sa urobilo: vyšetrenie, vzorky odoslané ___, ceftriaxón ___ mg i.m.",
+"Liečba doma: doxycyklín 100 mg každých 12 h a metronidazol 500 mg každých 12 h, oba 14 dní, s jedlom a plným pohárom vody. Vyhýbajte sa silnému slnku",
+"Žiadny pohlavný styk, kým vy aj partner nedokončíte liečbu. Liečbu potrebujú aj partneri za posledných 60 dní",
+"Ak máte vnútromaternicové teliesko, môže zostať, ak sa stav do 48-72 hodín zlepší",
+"Okamžite sa vráťte, ak: väčšia bolesť, horúčka, vracanie, pre ktoré neudržíte tablety, odpadnutie alebo mešká menštruácia",
+"Kontrola: o ___ dní (musí byť do 72 h). Test na chlamýdie a gonokoky zopakovať o 3 mesiace"
+],
+"card": "178"
+},
+{
+"id": "h30",
+"t": "Luxácia ramena, reponovaná",
+"sp": "trauma",
+"orders": [
+"Diéta: nič per os do repozície, potom normálna",
+"Poloha: podopretá končatina v najpohodlnejšej polohe",
+"Pred repozíciou a po nej: pulz na a. radialis, pohyb ruky, citlivosť nad deltovým svalom (n. axillaris): ___",
+"Monitorovanie: počas sedácie kontinuálne EKG, SpO2, kapnografia, ak je dostupná, a TK každých 5 min, potom každých 15 min do úplného prebudenia",
+"I.v. prístup: jedna kanyla. Kyslík a pomôcky na dýchacie cesty pri lôžku",
+"Lidokaín 1 % · 20 ml (200 mg, maximum 4,5 mg/kg) · intraartikulárne · raz, čakať 15 min. Prvá voľba bez sedácie",
+"Ak treba sedáciu: propofol · 0,5-1 mg/kg · i.v. počas 1-3 min · potom 0,25-0,5 mg/kg každých 3-5 min. U starších znížiť na polovicu. Druhý lekár na dýchacie cesty",
+"Paracetamol · 1 g · p.o. alebo i.v. · každých 8 h",
+"RTG v 2 projekciách pred repozíciou (okrem typickej recidívy bez traumy) a vždy po nej",
+"Volať lekára, ak: chýba pulz, nové znecitlivenie alebo slabosť, zlomenina krčka humeru, neúspešná repozícia po 2 pokusoch, SpO2 < 92 %"
+],
+"discharge": [
+"Diagnóza: luxácia ramena ___, strana ___, epizóda číslo ___",
+"Čo sa urobilo: repozícia ___ o ___, RTG po repozícii: ___. Pulz a citlivosť: ___",
+"Liečba doma: záves na ruku ___ týždňov (zvyčajne 1-3). Paracetamol 1 g každých 8 h, plus ibuprofén 400 mg každých 8 h s jedlom najviac 5 dní, ak ho môžete užívať",
+"Od dnešného dňa niekoľkokrát denne hýbte prstami, zápästím a lakťom. Do kontroly ruku nedvíhajte do strany a nevytáčajte von",
+"So závesom neveďte vozidlo a ani 24 hodín po sedácii",
+"Okamžite sa vráťte, ak: rameno znova vyskočí, ruka je studená, bledá alebo necitlivá, nemôžete hýbať prstami alebo sa bolesť výrazne zhorší",
+"Kontrola: ortopéd o ___ dní (ideálne do 7) na začatie rehabilitácie"
+],
+"card": "153"
+}
+]

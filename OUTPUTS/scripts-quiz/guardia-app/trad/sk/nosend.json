@@ -1,0 +1,594 @@
+[
+{
+"id": "n01",
+"t": "Bolesť v epigastriu u diabetika",
+"looks": "Gastritída",
+"is": "Infarkt myokardu spodnej steny",
+"ask": [
+"Začalo to v pokoji alebo pri námahe?",
+"Potenie, nauzea alebo dýchavica?",
+"Diabetes, fajčenie, vysoký tlak, koronárna choroba?",
+"Je brucho mäkké a na tlak nebolestivé?"
+],
+"req": [
+"12-zvodové EKG do 10 min, pri zmenách na spodnej stene aj pravostranné zvody V3R-V4R",
+"Zadné zvody V7-V9 pri depresii ST vo V1-V3",
+"Vysokosenzitívny troponín v čase 0 a o 1-3 h"
+],
+"rule": [
+"Neprepúšťať, kým: nie sú dve EKG a sériové troponíny v norme",
+"Úľava po antacide nič nedokazuje",
+"Elevácia ST → aktivovať reperfúziu, nečakať na troponín"
+],
+"card": "002"
+},
+{
+"id": "n02",
+"t": "Prvá renálna kolika po 60. roku života",
+"looks": "Obličkový kameň",
+"is": "Presakujúca aneuryzma brušnej aorty",
+"ask": [
+"Mali ste už niekedy kamene?",
+"Odpadli ste alebo ste mali pocit na odpadnutie?",
+"Fajčiar, vysoký tlak, známa aneuryzma alebo rodinná anamnéza?",
+"Bolesť chrbta alebo slabiny, ktorá sa nemení s polohou?"
+],
+"req": [
+"Ihneď USG aorty pri lôžku",
+"CT angiografia, ak je aorta ≥ 3 cm a pacient stabilný",
+"Krvný obraz, krížová skúška, kreatinín"
+],
+"rule": [
+"Neprepúšťať, kým: nie je aorta zobrazená s rozmerom < 3 cm",
+"Krv v moči aneuryzmu nevylučuje",
+"Hypotenzia so známou aneuryzmou → operačná sála, nie čakanie na CT"
+],
+"card": "165"
+},
+{
+"id": "n03",
+"t": "Náhla bolesť na hrudníku alebo chrbta s normálnym EKG",
+"looks": "Natiahnutý sval",
+"is": "Akútna disekcia aorty",
+"ask": [
+"Bola najsilnejšia od prvej minúty?",
+"Šíri sa do chrbta, krku alebo brucha?",
+"Známa aneuryzma, Marfanov syndróm, bikuspidálna chlopňa alebo operácia aorty?",
+"Odpadnutie, slabosť končatiny alebo strata zraku, aj krátka?"
+],
+"req": [
+"TK na oboch ramenách a pulzácie na štyroch končatinách",
+"CT angiografia celej aorty pri vysokom riziku",
+"D-diméry len pri nízkom riziku (ADD-RS 0-1)",
+"Echo pri lôžku: výpotok, aortálna regurgitácia"
+],
+"rule": [
+"Neprepúšťať, kým: nie je zapísané skóre rizika disekcie aorty a zodpovedajúci test nie je negatívny",
+"Normálny RTG hrudníka ju nevylučuje",
+"Kým trvá podozrenie, nepodať antikoagulanciá ani trombolytiká"
+],
+"card": "005"
+},
+{
+"id": "n04",
+"t": "Náhla bolesť hlavy, ktorá ustúpila po analgetiku",
+"looks": "Migréna",
+"is": "Subarachnoidálne krvácanie",
+"ask": [
+"Dosiahla maximum za menej než 1 min?",
+"Je iná než všetky vaše predchádzajúce bolesti hlavy?",
+"Na začiatku odpadnutie, vracanie, kŕče alebo bolesť krku?",
+"Začala pri námahe alebo sexe?",
+"Aneuryzma v rodine?"
+],
+"req": [
+"CT hlavy bez kontrastu, ideálne do 6 h od začiatku",
+"Ak > 6 h a CT v norme: lumbálna punkcia alebo CT angiografia",
+"Stuhnutosť šije, n. III a očné pozadie"
+],
+"rule": [
+"Neprepúšťať, kým: nie je v norme CT do 6 h od začiatku, hodnotené expertom, alebo lumbálna punkcia či CT angiografia",
+"Úľava po liečbe krvácanie nevylučuje",
+"Normálne neurologické vyšetrenie ho nevylučuje"
+],
+"card": "105"
+},
+{
+"id": "n05",
+"t": "Odpadnutie pri námahe alebo bez varovania",
+"looks": "Obyčajné odpadnutie",
+"is": "Arytmia alebo štrukturálne ochorenie srdca",
+"ask": [
+"Bolo to pri námahe alebo poležiačky?",
+"Predtým búšenie srdca alebo bolesť na hrudníku?",
+"Nejaké varovanie, napríklad teplo, nauzea alebo potenie?",
+"Náhla smrť v rodine pred 50. rokom života?",
+"Známe ochorenie srdca alebo lieky predlžujúce QT?"
+],
+"req": [
+"12-zvodové EKG: QT, delta vlna, Brugadov obraz, blok, hypertrofia",
+"Kontinuálne monitorovanie EKG",
+"Echokardiografia pri šeleste, abnormálnom EKG alebo pri námahovej synkope",
+"Troponín pri bolesti na hrudníku alebo abnormálnom EKG"
+],
+"rule": [
+"Neprepúšťať, kým: EKG nie je v norme a nie je vylúčený každý kardiálny varovný príznak",
+"Námahová synkopa → hospitalizovať alebo kardiológ v ten istý deň",
+"Žiadny šport do došetrenia"
+],
+"card": "019"
+},
+{
+"id": "n06",
+"t": "Úzkosť s dýchavicou a rýchlym pulzom",
+"looks": "Panický atak",
+"is": "Pľúcna embólia",
+"ask": [
+"Nedávna operácia, imobilita alebo dlhá cesta?",
+"Estrogény, gravidita alebo šestonedelie?",
+"Malignita alebo trombóza v minulosti?",
+"Opuch alebo bolesť jednej nohy?",
+"Bolesť pri nádychu, vykašliavanie krvi alebo odpadnutie?"
+],
+"req": [
+"SpO2 v pokoji a pri chôdzi, dychová frekvencia, EKG",
+"Wells alebo PERC zapísané v dokumentácii",
+"D-diméry alebo CT angiografia podľa pravdepodobnosti"
+],
+"rule": [
+"Neprepúšťať, kým: pulz a SpO2 nie sú v norme a PE nie je vylúčená pravidlom alebo testom",
+"Panika je diagnóza per exclusionem, najmä pri prvej epizóde",
+"Čistý posluchový nález s hypoxémiou = embólia, kým sa nedokáže opak"
+],
+"card": "024"
+},
+{
+"id": "n07",
+"t": "Bolesť podbrušia u ženy vo fertilnom veku",
+"looks": "Menštruačná bolesť alebo cystitída",
+"is": "Ektopická gravidita",
+"ask": [
+"Dátum poslednej normálnej menštruácie?",
+"Akékoľvek krvácanie, aj slabé?",
+"Bolesť ramena alebo odpadnutie?",
+"Predchádzajúca ektopická gravidita, operácia vajíčkovodov, infekcia alebo vnútromaternicové teliesko?"
+],
+"req": [
+"Tehotenský test u každej pacientky bez ohľadu na anamnézu",
+"Pri pozitívnom teste transvaginálne USG bez ohľadu na hladinu hCG",
+"USG pri lôžku na voľnú tekutinu",
+"Krvná skupina, Rh a krvný obraz"
+],
+"rule": [
+"Neprepúšťať, kým: nie je tehotenský test negatívny alebo gravidita zobrazená v maternici",
+"Antikoncepcia, sterilizácia ani nedávna menštruácia graviditu nevylučujú",
+"Pozitívny test s prázdnou maternicou → gynekológ dnes"
+],
+"card": "168"
+},
+{
+"id": "n08",
+"t": "Bolesť krížov s ťažkosťami pri močení",
+"looks": "Mechanická bolesť chrbta",
+"is": "Syndróm cauda equina",
+"ask": [
+"Ťažký začiatok močenia, retencia alebo inkontinencia?",
+"Znecitlivenie medzi nohami alebo pri utieraní?",
+"Slabosť alebo bolesť oboch nôh?",
+"Zmena sexuálnych funkcií alebo kontroly stolice?",
+"Malignita?"
+],
+"req": [
+"Perineálna citlivosť a tonus análneho zvierača",
+"Rezíduum moču pomocou USG mechúra",
+"Neodkladná MR lumbosakrálnej chrbtice"
+],
+"rule": [
+"Neprepúšťať, kým: perineálna citlivosť, sila dolných končatín a močenie nie sú v norme a zapísané",
+"Rezíduum > 200 ml zvyšuje podozrenie, malý objem ho nevylučuje",
+"Klinické podozrenie → MR a spinálny chirurg dnes, nie ambulantne"
+],
+"card": "113"
+},
+{
+"id": "n09",
+"t": "Červená noha s bolesťou oveľa horšou, než ako vyzerá",
+"looks": "Celulitída",
+"is": "Nekrotizujúca fasciitída",
+"ask": [
+"Koľko hodín sa to šíri?",
+"Bolesť mimo začervenania alebo necitlivá koža?",
+"Diabetes, imunosupresia, cirhóza alebo injekčné drogy?",
+"Nedávna rana, operácia, varicella alebo pôrod?"
+],
+"req": [
+"Označiť okraj a znova vyšetriť o 1-2 h",
+"Laktát, kreatinín, sodík, CK, krvný obraz, C-reaktívny proteín",
+"Chirurgické konzílium pri lôžku",
+"CT, len ak nezdrží operáciu"
+],
+"rule": [
+"Neprepúšťať, kým: nie je bolesť primeraná nálezu a okraj pri kontrole nezmenený",
+"Buly, fialová koža, krepitus alebo šok → operačná sála",
+"Nízke LRINEC ani normálny RTG ju nevylučujú"
+],
+"card": "080"
+},
+{
+"id": "n10",
+"t": "Hrozná bolesť brucha s mäkkým bruchom",
+"looks": "Gastroenteritída alebo zápcha",
+"is": "Akútna mezenterická ischémia",
+"ask": [
+"Fibrilácia predsiení alebo nedávny infarkt?",
+"Náhly začiatok, po ktorom prišlo vracanie alebo hnačka?",
+"Bolesť po jedle a chudnutie v predchádzajúcich mesiacoch?",
+"Trombóza v minulosti alebo vynechané antikoagulancium?"
+],
+"req": [
+"Ihneď trojfázová CT angiografia, nečakať na kreatinín",
+"Laktát a ABR",
+"EKG",
+"Urgentné chirurgické konzílium"
+],
+"rule": [
+"Neprepúšťať, kým: CT angiografia nie je v norme, ak je bolesť neprimeraná",
+"Normálny laktát ju nevylučuje",
+"U staršieho pacienta bez hnačky nediagnostikovať gastroenteritídu"
+],
+"card": "164"
+},
+{
+"id": "n11",
+"t": "Vertigo a vracanie s cievnym rizikom",
+"looks": "Labyrintitída",
+"is": "Mozočková alebo kmeňová NCMP",
+"ask": [
+"Je trvalé, alebo len pri pohybe hlavy?",
+"Dokážete stáť a chodiť bez pomoci?",
+"Bolesť hlavy alebo krku, dvojité videnie, ťažkosti s rečou alebo prehĺtaním?",
+"Nová strata sluchu?",
+"Vysoký tlak, diabetes, fibrilácia predsiení, úraz krku?"
+],
+"req": [
+"Chôdza: nechať pacienta prejsť sa",
+"HINTS zaškoleným vyšetrujúcim pri trvalom vertigu s nystagmom",
+"MR s difúziou a CT angiografia pri akomkoľvek centrálnom príznaku",
+"Glykémia a EKG"
+],
+"rule": [
+"Neprepúšťať, kým: pacient nechodí bez pomoci a nie sú vylúčené centrálne príznaky",
+"Normálne CT nevylučuje NCMP v zadnej jame",
+"Ak je MR v prvých 48 h v norme a podozrenie trvá, zopakovať ju"
+],
+"card": "110"
+},
+{
+"id": "n12",
+"t": "Chrípkový stav s petechiami alebo silnou bolesťou končatín",
+"looks": "Chrípka",
+"is": "Meningokoková sepsa alebo meningitída",
+"ask": [
+"Koľko hodín od začiatku doteraz?",
+"Nové škvrny na koži?",
+"Bolesť hlavy, krku alebo prekáža svetlo?",
+"Kontakt s prípadom, internát, bez sleziny?"
+],
+"req": [
+"Úplne vyzliecť a škvrny pritlačiť pohárom",
+"Laktát, hemokultúry, krvný obraz, koagulácia",
+"Lumbálna punkcia, ak nie je KI, bez odkladu antibiotika"
+],
+"rule": [
+"Neprepúšťať, kým: nie je prezretá celá koža a vitálne funkcie nie sú v norme",
+"Škvrny nemiznúce pod tlakom s horúčkou → ihneď ceftriaxón 2 g i.v.",
+"Neprítomnosť stuhnutej šije ju nevylučuje"
+],
+"card": "075"
+},
+{
+"id": "n13",
+"t": "Bolesť hlavy a nauzea u viacerých ľudí v domácnosti",
+"looks": "Viróza alebo otrava jedlom",
+"is": "Otrava oxidom uhoľnatým",
+"ask": [
+"Je na tom istom mieste chorý ešte niekto alebo domáce zviera?",
+"Ohrievač, sporák, kotol, generátor alebo oheň?",
+"Zlepší sa to, keď vyjdete von?",
+"Odpadli ste, aj nakrátko?",
+"Tehotná?"
+],
+"req": [
+"Karboxyhemoglobín CO-oxymetriou, venózny alebo artériový",
+"EKG a troponín",
+"Laktát a tehotenský test"
+],
+"rule": [
+"Neprepúšťať, kým: karboxyhemoglobín nie je známy a zhodnotený podľa času od expozície a podaného kyslíka",
+"Normálna SpO2 na pulznom oxymetri nevylučuje nič",
+"Nikto sa nevráti domov, kým nie je skontrolovaný zdroj"
+],
+"card": "135"
+},
+{
+"id": "n14",
+"t": "Vracanie a bolesť brucha u mladého človeka",
+"looks": "Gastroenteritída",
+"is": "Diabetická ketoacidóza",
+"ask": [
+"V posledných týždňoch viac smädu a moču?",
+"Chudnutie?",
+"Diabetes, vynechaný inzulín alebo porucha pumpy?",
+"Inhibítor SGLT2?"
+],
+"req": [
+"Kapilárna glykémia u každého, kto vracia",
+"Ketóny v krvi, prípadne v moči, ak nie sú dostupné",
+"Venózny ABR a elektrolyty"
+],
+"rule": [
+"Neprepúšťať, kým: glykémia nie je známa a pri vysokej hodnote alebo inhibítore SGLT2 nie sú ketóny a pH v norme",
+"Hlboké dýchanie s čistým posluchovým nálezom je acidóza, nie úzkosť",
+"Pri inhibítoroch SGLT2, v gravidite alebo pri hladovaní ju normálna glykémia nevylučuje"
+],
+"card": "058"
+},
+{
+"id": "n15",
+"t": "Bolesť podbrušia a vracanie u mladého muža",
+"looks": "Apendicitída alebo kolika",
+"is": "Torzia semenníka",
+"ask": [
+"Presný čas začiatku?",
+"Bolesť semenníka, aj krátka alebo v minulosti?",
+"Začalo to náhle alebo v spánku?",
+"Horúčka alebo pálenie pri močení?"
+],
+"req": [
+"Vyšetriť semenníky u každého muža s bolesťou brucha",
+"Kremasterový reflex, vysoko uložený alebo horizontálny semenník",
+"Okamžite urológ. Doppler, len ak nezdrží operáciu"
+],
+"rule": [
+"Neprepúšťať, kým: nie sú vyšetrené oba semenníky a v norme",
+"Silné podozrenie → explorácia do 6 h od začiatku, bez čakania na USG",
+"Normálny Doppler pri typickej bolesti ju nevylučuje"
+],
+"card": "167"
+},
+{
+"id": "n16",
+"t": "Starší pacient na antikoagulanciách po menšom páde",
+"looks": "Obyčajná pomliaždenina",
+"is": "Intrakraniálne krvácanie",
+"ask": [
+"Ktoré antikoagulancium alebo antiagregancium a čas poslednej dávky?",
+"Udrel si hlavu?",
+"Bolesť hlavy, vracanie alebo zmena správania?",
+"Prečo spadol: synkopa, NCMP, infekcia?"
+],
+"req": [
+"CT hlavy aj pri GCS 15 a bez príznakov",
+"INR pri warfaríne, krvný obraz, kreatinín",
+"Vyšetrenie krčnej chrbtice a bedier"
+],
+"rule": [
+"Neprepúšťať, kým: CT nie je v norme a niekto nebude pacienta 24 h sledovať",
+"Nové príznaky po normálnom CT → zopakovať ho",
+"Krvácanie na CT → ihneď zrušiť účinok antikoagulancia"
+],
+"card": "144"
+},
+{
+"id": "n17",
+"t": "Starší pacient, ktorý je len slabý alebo „nie je vo svojej koži“",
+"looks": "Staroba alebo demencia",
+"is": "Sepsa",
+"ask": [
+"Aký bol pacient pred 3 dňami?",
+"Je, pije a močí?",
+"Nová zmätenosť alebo pády?",
+"Katéter, vredy, nedávna hospitalizácia alebo antibiotiká?"
+],
+"req": [
+"Kompletné vitálne funkcie s dychovou frekvenciou a NEWS2",
+"Laktát, krvný obraz, kreatinín, glykémia, elektrolyty",
+"Moč, RTG hrudníka, koža a brucho",
+"EKG a troponín"
+],
+"rule": [
+"Neprepúšťať, kým: nie je dokázaná príčina a vitálne funkcie na východiskovej úrovni",
+"Neprítomnosť horúčky u starších infekciu nevylučuje",
+"Nezvaliť to na baktérie v moči bez močových príznakov a neprestať hľadať"
+],
+"card": "074"
+},
+{
+"id": "n18",
+"t": "Horúčka po chemoterapii, vyzerá dobre",
+"looks": "Viróza",
+"is": "Febrilná neutropénia",
+"ask": [
+"Dátum poslednej chemoterapie?",
+"Najvyššia teplota doma?",
+"Centrálny katéter alebo zimnica pri jeho použití?",
+"Rezistentné baktérie v minulosti?"
+],
+"req": [
+"Krvný obraz s diferenciálom, urgentne",
+"Hemokultúry: z periférie aj z katétra",
+"Laktát, kreatinín, pečeňové testy, RTG hrudníka pri respiračných príznakoch"
+],
+"rule": [
+"Neprepúšťať, kým: nie je známy počet neutrofilov",
+"Prvá dávka antibiotika do 60 min, pred výsledkami",
+"Domov môže len MASCC ≥ 21, stabilný, so zázemím a súhlasom onkológa"
+],
+"card": "081"
+},
+{
+"id": "n19",
+"t": "Bolesť chrbta s horúčkou",
+"looks": "Bolesť svalov alebo infekcia obličky",
+"is": "Spinálny epidurálny absces",
+"ask": [
+"Injekčné drogy, diabetes, imunosupresia alebo dialýza?",
+"Nedávna bakteriémia, injekcia do chrbtice alebo operácia?",
+"Nočná bolesť alebo bolesť v jednom presnom bode?",
+"Slabosť, znecitlivenie alebo ťažkosti s močením?"
+],
+"req": [
+"C-reaktívny proteín a sedimentácia, krvný obraz, 2 sady hemokultúr",
+"MR celej chrbtice s kontrastom",
+"Neurologické vyšetrenie a rezíduum moču"
+],
+"rule": [
+"Neprepúšťať, kým: nie je MR v norme, alebo oba zápalové markery v norme bez rizikového faktora a bez deficitu",
+"Nečakať na deficit: keď sa objaví paralýza, môže byť trvalá",
+"Horúčka, bolesť chrbta a deficit → ihneď MR, antibiotiká a chirurg"
+],
+"card": "113"
+},
+{
+"id": "n20",
+"t": "Mravčenie a ťažké nohy po nedávnej infekcii",
+"looks": "Úzkosť alebo únava",
+"is": "Guillainov-Barrého syndróm",
+"ask": [
+"Stúpa to od chodidiel nahor?",
+"Hnačka alebo respiračná infekcia za posledných 6 týždňov?",
+"Ťažkosti na schodoch alebo pri vstávaní?",
+"Ťažkosti s prehĺtaním, dýchaním alebo pohybom tváre?"
+],
+"req": [
+"Reflexy: znížené alebo chýbajú",
+"Usilovná vitálna kapacita, opakovať každé 2-4 h",
+"Draslík, CK, EKG",
+"Lumbálna punkcia a neurológ"
+],
+"rule": [
+"Neprepúšťať, kým: sila, reflexy a chôdza nie sú v norme",
+"Normálna SpO2 neupokojuje: klesá neskoro",
+"Vitálna kapacita < 20 ml/kg alebo rýchly pokles → JIS"
+],
+"card": "111"
+},
+{
+"id": "n21",
+"t": "Bolesť v nadbrušku alebo hlavy po 20. týždni gravidity",
+"looks": "Pálenie záhy alebo tenzná bolesť hlavy",
+"is": "Ťažká preeklampsia alebo HELLP syndróm",
+"ask": [
+"Týždeň gravidity alebo dni od pôrodu?",
+"Blikajúce svetlá alebo rozmazané videnie?",
+"Náhly opuch, nauzea alebo celková nevoľnosť?",
+"Vysoký tlak teraz alebo v inej gravidite?"
+],
+"req": [
+"Správne zmeraný TK, pri ≥ 160/110 mmHg zopakovať do 15 min",
+"Trombocyty, transaminázy, kreatinín, LDH",
+"Pomer proteín/kreatinín v moči",
+"Vyšetrenie plodu a pôrodník"
+],
+"rule": [
+"Neprepúšťať, kým: TK nie je < 140/90 mmHg a trombocyty a transaminázy v norme",
+"Môže vzniknúť až do 6 týždňov po pôrode",
+"HELLP môže byť aj s normálnym TK a bez proteínu v moči"
+],
+"card": "173"
+},
+{
+"id": "n22",
+"t": "Vracanie a nízky TK u pacienta na kortikoidoch",
+"looks": "Gastroenteritída",
+"is": "Adrenálna kríza",
+"ask": [
+"Kortikoidy akoukoľvek cestou a kedy boli vysadené alebo vynechané?",
+"Addisonova choroba, operácia hypofýzy alebo nadobličiek?",
+"Nedávna infekcia, operácia alebo úraz?",
+"Imunoterapia checkpoint inhibítormi?"
+],
+"req": [
+"Sodík, draslík, glykémia, kreatinín",
+"Kortizol a ACTH, ak je to možné, bez odkladu liečby",
+"Hľadať spúšťač: infekcia, infarkt"
+],
+"rule": [
+"Neprepúšťať, kým: TK nie je v norme bez tekutín a netoleruje p.o. kortikoid",
+"Pri podozrení: ihneď hydrokortizón 100 mg i.v. alebo i.m.",
+"Vracanie u pacienta závislého od kortikoidov = injekcia, nie tablety"
+],
+"card": "065"
+},
+{
+"id": "n23",
+"t": "Horúčka po ceste do trópov",
+"looks": "Chrípka",
+"is": "Malária",
+"ask": [
+"Ktoré krajiny a kedy ste sa vrátili?",
+"Profylaxia: ktorý liek a bola dokončená?",
+"Horúčka v posledných dňoch, aj keď teraz nie je?",
+"Tehotná, bez sleziny alebo imunosuprimovaný?",
+"Tmavý moč, žltačka alebo zmätenosť?"
+],
+"req": [
+"Rýchly test a hrubá kvapka s tenkým náterom ešte dnes",
+"Pri negativite opakovať každých 12-24 h najviac 3-krát",
+"Krvný obraz, glykémia, kreatinín, bilirubín, laktát"
+],
+"rule": [
+"Neprepúšťať, kým: prvý test nie je negatívny a opakované vyšetrenia dohodnuté",
+"Profylaxia maláriu nevylučuje",
+"Falciparum alebo akýkoľvek znak závažnosti → hospitalizovať, pri ťažkej artesunát i.v."
+],
+"card": "085"
+},
+{
+"id": "n24",
+"t": "Vzal veľa tabliet paracetamolu a cíti sa dobre",
+"looks": "Žiadna otrava",
+"is": "Predávkovanie paracetamolom pred zlyhaním pečene",
+"ask": [
+"Presné množstvo, prípravok a čas?",
+"Jednorazovo alebo opakovane počas hodín či dní?",
+"Iné lieky alebo alkohol?",
+"Bol zámer si ublížiť?"
+],
+"req": [
+"Hladina paracetamolu o ≥ 4 h po požití",
+"ALT, INR, kreatinín, venózny ABR",
+"EKG a hladiny iných látok podľa indikácie"
+],
+"rule": [
+"Neprepúšťať, kým: hladina nie je pod liečebnou líniou a ALT v norme",
+"Neznámy čas, postupné požitie alebo > 8 h pri toxickej dávke → začať acetylcysteín, nečakať na hladinu",
+"Bez príznakov v prvých 24 h neznamená nič. Vždy psychiatrické vyšetrenie"
+],
+"card": "126"
+},
+{
+"id": "n25",
+"t": "Bolesť nohy, ktorá sa stupňuje v sadre alebo po údere",
+"looks": "Očakávaná bolesť pri zlomenine",
+"is": "Kompartment syndróm",
+"ask": [
+"Zhoršuje sa napriek analgézii?",
+"Bolí pri pohybe prstov?",
+"Mravčenie alebo znecitlivenie?",
+"Pomliaždenie, tesný obväz alebo antikoagulancium?"
+],
+"req": [
+"Rozstrihnúť sadru a všetky obväzy až na kožu",
+"Bolesť pri pasívnom natiahnutí, napätie, citlivosť. Opakovať každých 30-60 min",
+"Tlak v kompartmente pri pochybnostiach alebo u pacienta v bezvedomí",
+"CK, draslík, kreatinín"
+],
+"rule": [
+"Neprepúšťať, kým: bolesť nie je zvládnutá a pasívne natiahnutie nebolestivé",
+"Hmatný pulz ho nevylučuje",
+"Klinická diagnóza → fasciotómia do 6 h, nečakať na vyšetrenia"
+],
+"card": "152"
+}
+]

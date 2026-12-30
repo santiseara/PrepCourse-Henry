@@ -1,0 +1,596 @@
+1578	Promatraj: serijski EKG i troponin, pregled kardiologa, neinvazivno testiranje.
+1579	Hospitaliziraj. Liječi kao akutni koronarni sindrom i dogovori ranu koronarografiju.
+1580	Nije za STEMI, nestabilnost ni očitu drugu dijagnozu poput disekcije. Veliki događaji u 6 tjedana: oko 1,7 %, 17 % i 50 %. Čimbenici rizika: hipertenzija, hiperkolesterolemija, dijabetes, pretilost, pušenje, obiteljska anamneza.
+1581	CHA2DS2-VASc
+1582	Rizik od moždanog udara kod fibrilacije atrija
+1583	Srčano zatajenje ili disfunkcija LV
+1584	Hipertenzija
+1585	< 65 godina
+1586	65-74 godine
+1587	≥ 75 godina
+1588	Dijabetes
+1589	Raniji moždani udar, TIA ili sistemska embolija
+1590	Vaskularna bolest (infarkt miokarda, periferna arterijska bolest, aortni plak)
+1591	Ženski spol
+1592	Bez antikoagulacije za prevenciju moždanog udara.
+1593	Nizak do srednji
+1594	Ako je jedini bod ženski spol: bez antikoagulacije. Muškarac s 1 bodom: razmotri.
+1595	Muškarac ≥ 2 ili žena ≥ 3: antikoaguliraj, prednost ima direktni oralni antikoagulans. Žena s 2: razmotri.
+1596	Umjerena ili teška mitralna stenoza ili mehanička valvula: varfarin bez obzira na zbroj. ESC 2024 koristi verziju bez spola (CHA2DS2-VA): razmotri od 1, preporuči od 2. Kardioverzija traži vlastiti plan antikoagulacije.
+1597	HAS-BLED
+1598	Rizik od krvarenja uz antikoagulanse
+1599	Neregulirana hipertenzija (sistolički > 160 mmHg)
+1600	Oštećena funkcija bubrega (dijaliza, transplantacija ili kreatinin > 2,26 mg/dL [200 µmol/L])
+1601	Oštećena funkcija jetre (ciroza, bilirubin > 2 puta ili transaminaze > 3 puta iznad normale)
+1602	Raniji moždani udar
+1603	Ranije veliko krvarenje ili sklonost krvarenju
+1604	Labilan INR uz varfarin
+1605	Dob > 65 godina
+1606	Antiagregacijski lijekovi ili NSAR
+1607	Alkohol ≥ 8 pića tjedno
+1608	Nizak do umjeren rizik
+1609	Antikoaguliraj ako je indicirano. Uobičajeno praćenje.
+1610	Korigiraj promjenjive čimbenike: tlak, NSAR, alkohol, INR. Rana kontrola.
+1611	Visok zbroj nije razlog za uskraćivanje antikoagulacije.
+1612	NIHSS
+1613	Težina moždanog udara
+1614	1a. Razina svijesti
+1615	Budan
+1616	Pospan, budi se na blagi podražaj
+1617	Potreban ponavljan ili bolni podražaj
+1618	Koma ili samo refleksni odgovori
+1619	1b. Pitanja: mjesec i dob
+1620	Oba točna
+1621	Jedan točan
+1622	Nijedan točan
+1623	1c. Nalozi: zatvori oči, stisni šaku
+1624	Izvršava oba
+1625	Izvršava jedan
+1626	Ne izvršava nijedan
+1627	2. Horizontalni pogled
+1628	Djelomična pareza
+1629	Prisilna devijacija
+1630	3. Vidno polje
+1631	Djelomična hemianopsija
+1632	Potpuna hemianopsija
+1633	Obostrana ili sljepoća
+1634	4. Facijalna pareza
+1635	Blaga
+1636	Djelomična (donji dio lica)
+1637	Potpuna
+1638	5a. Lijeva ruka, 10 sekundi
+1639	Ne tone
+1640	Tone, ne dodiruje krevet
+1641	Djelomično svladava gravitaciju
+1642	Ne svladava gravitaciju
+1643	Bez pokreta
+1644	5b. Desna ruka, 10 sekundi
+1645	6a. Lijeva noga, 5 sekundi
+1646	6b. Desna noga, 5 sekundi
+1647	7. Ataksija ekstremiteta
+1648	Nema
+1649	Jedan ekstremitet
+1650	Dva ekstremiteta
+1651	8. Osjet
+1652	Blagi do umjereni gubitak
+1653	Teški ili potpuni gubitak
+1654	9. Jezik
+1655	Blaga do umjerena afazija
+1656	Teška afazija
+1657	Mutizam ili globalna afazija
+1658	10. Dizartrija
+1659	Blaga do umjerena
+1660	Teška ili nerazumljiv govor
+1661	11. Ekstinkcija i neglekt
+1662	Jedan modalitet
+1663	Teško ili više od jednog modaliteta
+1664	Bez bodovanog deficita
+1665	Ne isključuje moždani udar: provjeri hod, ravnotežu i prolazne simptome.
+1666	Manji moždani udar
+1667	Ako deficit onesposobljava, liječi kao akutni moždani udar: procijeni trombolizu. Ako ne, dvojna antiagregacijska terapija kad se isključi krvarenje.
+1668	Umjereni moždani udar
+1669	Tromboliza ako je unutar vremenskog prozora i nema kontraindikacija. CT angiografija: od 6 bodova procijeni trombektomiju.
+1670	Umjereni do teški moždani udar
+1671	Tromboliza ako ispunjava kriterije i hitna procjena za trombektomiju. Jedinica za moždani udar.
+1672	Teški moždani udar
+1673	Ista procjena za reperfuziju. Pazi na dišni put i edem mozga. JIL ili jedinica za moždani udar.
+1674	Boduj što pacijent učini, a ne što misliš da može. Podcjenjuje moždani udar stražnje cirkulacije. Amputacija, ukočen zglob ili intubacija: označi kao nemjerljivo, 0 bodova.
+1675	qSOFA
+1676	Sumnja na infekciju: rizik od lošeg ishoda
+1677	Frekvencija disanja ≥ 22/min
+1678	Promijenjeno stanje svijesti (GCS < 15)
+1679	Sistolički tlak ≤ 100 mmHg
+1680	Nije visok rizik prema qSOFA
+1681	Ne isključuje sepsu. Ako sumnjaš: laktat, NEWS2 i SOFA.
+1682	Liječi kao moguću sepsu: laktat, kulture, rani antibiotik, traži disfunkciju organa, strogi nadzor.
+1683	Surviving Sepsis Campaign ne preporučuje qSOFA kao jedini alat probira zbog niske osjetljivosti.
+1684	SOFA
+1685	Disfunkcija organa kod sumnje na sepsu
+1686	Disanje: PaO2/FiO2 u mmHg
+1687	200-299, ili < 200 bez ventilacijske potpore
+1688	100-199 s ventilacijskom potporom
+1689	< 100 s ventilacijskom potporom
+1690	Trombociti × 1000/mm³
+1691	Bilirubin u mg/dL [µmol/L]
+1692	Kardiovaskularno (doze u mcg/kg/min tijekom ≥ 1 h)
+1693	MAP ≥ 70 mmHg
+1694	MAP < 70 mmHg
+1695	Dopamin ≤ 5 ili bilo koja doza dobutamina
+1696	Dopamin > 5, ili adrenalin ili noradrenalin ≤ 0,1
+1697	Dopamin > 15, ili adrenalin ili noradrenalin > 0,1
+1698	Kreatinin u mg/dL [µmol/L] ili diureza
+1699	3,5-4,9 [300-440] ili diureza < 500 ml/dan
+1700	≥ 5,0 [> 440] ili diureza < 200 ml/dan
+1701	Bez značajne disfunkcije
+1702	Sepsa po definiciji malo vjerojatna, ali ponovno procijeni ako sumnjaš na infekciju.
+1703	Disfunkcija organa
+1704	Ako je riječ o akutnom porastu od ≥ 2 boda zbog infekcije: sepsa. Antibiotici, laktat, tekućina, kontrola izvora.
+1705	Umjerena do teška disfunkcija
+1706	Sepsa sa zahvaćanjem više organa: procjena za JIL.
+1707	Teška multiorganska disfunkcija
+1708	Odmah JIL. Vrlo visoka smrtnost.
+1709	Računa se promjena u odnosu na početno stanje (uzmi 0 ako nema poznate ranije bolesti). Porast ≥ 2 boda nosi oko 10 % bolničke smrtnosti. Ažurirani SOFA-2 s drukčijim granicama objavljen je 2025.: ovo je izvorni, korišten u definiciji Sepsis-3.
+1710	NEWS2
+1711	Rano otkrivanje pogoršanja
+1712	Frekvencija disanja u min
+1713	SpO2: skala 1 za većinu pacijenata, skala 2 samo kod potvrđenog hiperkapnijskog zatajenja (cilj 88-92 %)
+1714	Skala 1: ≥ 96 %
+1715	Skala 1: 94-95 %
+1716	Skala 1: 92-93 %
+1717	Skala 1: ≤ 91 %
+1718	Skala 2: 88-92 %, ili ≥ 93 % na zraku
+1719	Skala 2: 86-87 %, ili 93-94 % na kisiku
+1720	Skala 2: 84-85 %, ili 95-96 % na kisiku
+1721	Skala 2: ≤ 83 %, ili ≥ 97 % na kisiku
+1722	Zrak ili kisik
+1723	Sobni zrak
+1724	Dodatni kisik
+1725	Sistolički tlak u mmHg
+1726	Puls u min
+1727	Svijest
+1728	Novonastala smetenost, reagira samo na glas ili bol, ili ne reagira
+1729	Temperatura
+1730	36,1-38,0 °C
+1731	35,1-36,0 °C
+1732	38,1-39,0 °C
+1733	≥ 39,1 °C
+1734	≤ 35,0 °C
+1735	Nizak
+1736	Nadzor na odjelu: svakih 12 h s 0 bodova, svakih 4-6 h s 1-4. Ako bilo koji pojedinačni parametar nosi 3: hitan pregled i kontrola svakih sat vremena.
+1737	Srednji
+1738	Hitan liječnički pregled. Kontrole barem svakih sat vremena. Pomisli na sepsu.
+1739	Visok
+1740	Hitna procjena intenzivističkog tima. Kontinuirani nadzor.
+1741	Nije za pacijente mlađe od 16 godina ni za trudnice.
+1742	Glasgow-Blatchfordov zbroj
+1743	Krvarenje iz gornjeg GI trakta: tko može kući
+1744	BUN u mg/dL [ureja u mmol/L]
+1745	Hemoglobin u g/dL
+1746	Muškarac ≥ 13 ili žena ≥ 12
+1747	Muškarac 12,0-12,9
+1748	Muškarac 10,0-11,9
+1749	Muškarac < 10
+1750	Žena 10,0-11,9
+1751	Žena < 10
+1752	Puls ≥ 100/min
+1753	Melena
+1754	Sinkopa
+1755	Bolest jetre
+1756	Srčano zatajenje
+1757	Vrlo nizak rizik
+1758	Otpust uz ranu ambulantnu endoskopiju ako nema drugog razloga za prijem.
+1759	Potreban prijem
+1760	Inhibitor protonske pumpe, reanimacija tekućinom i endoskopija unutar 24 h.
+1761	Velika vjerojatnost potrebe za endoskopskim liječenjem ili transfuzijom. Monitorirani krevet, stabiliziraj, endoskopija unutar 24 h nakon stabilizacije.
+1762	Jedini validirani prag za otpust je 0-1.
+1763	Kanadsko pravilo za CT glave
+1764	Lakša ozljeda glave: kome treba CT
+1765	GCS < 15 nakon 2 h od ozljede (visok rizik)
+1766	Sumnja na otvoreni ili impresijski prijelom lubanje (visok rizik)
+1767	Bilo koji znak prijeloma baze lubanje (visok rizik)
+1768	Povraćanje ≥ 2 epizode (visok rizik)
+1769	Dob ≥ 65 godina (visok rizik)
+1770	Amnezija od ≥ 30 min prije udarca (srednji rizik)
+1771	Opasan mehanizam: udaren pješak, izbačen iz vozila, pad > 1 m ili 5 stuba (srednji rizik)
+1772	CT nije potreban
+1773	Otpust s pisanim znakovima za uzbunu i pratnjom ako je ostali nalaz uredan.
+1774	CT indiciran
+1775	Zatraži CT glave. Kriteriji visokog rizika predviđaju neurokirurški zahvat.
+1776	Samo za GCS 13-15 s posvjedočenim gubitkom svijesti, amnezijom ili dezorijentacijom. Ne primjenjuj kod antikoagulansa, poremećaja zgrušavanja, konvulzija, žarišnog deficita, trudnoće ili dobi < 16: izravno odluči o CT-u.
+1777	Kanadsko pravilo za vratnu kralježnicu
+1778	Snimanje vrata kod budnog, stabilnog pacijenta s traumom
+1779	Opasan mehanizam: pad ≥ 1 m ili 5 stuba, aksijalno opterećenje, sudar velikom brzinom, prevrtanje, izbacivanje, motorno rekreacijsko vozilo, sudar biciklom
+1780	Parestezije u ekstremitetima
+1781	NEMA nijednog čimbenika niskog rizika. Čimbenici niskog rizika: običan nalet straga, sjedi na OHBP-u, hodao u bilo kojem trenutku, odgođena bol u vratu, bez bolnosti u medijalnoj liniji
+1782	Ne može aktivno okrenuti vrat 45° ulijevo i udesno
+1783	Snimanje nije potrebno
+1784	Skini ovratnik.
+1785	Snimi vratnu kralježnicu
+1786	Zadrži imobilizaciju i zatraži CT.
+1787	Samo GCS 15 i stabilan. Ne ispituj rotaciju ako postoji čimbenik visokog rizika ili nema čimbenika niskog rizika: prvo snimi. Nije za poznatu bolest kralježnice, raniju operaciju vrata, akutnu paralizu, trudnoću ni dob < 16.
+1788	NEXUS kriteriji
+1789	Snimanje vrata kod tupe traume
+1790	Bolnost vrata u medijalnoj liniji
+1791	Žarišni neurološki deficit
+1792	Promijenjena budnost
+1793	Intoksikacija
+1794	Bolna ozljeda koja odvlači pažnju
+1795	Ozljeda vratne kralježnice klinički isključena.
+1796	Manje pouzdano iznad 65 godina: nizak prag za CT.
+1797	Ottawska pravila za gležanj i stopalo
+1798	Uganuće gležnja ili stopala: kome treba RTG
+1799	Koštana bolnost stražnjeg ruba ili vrha lateralnog maleola (distalnih 6 cm)
+1800	Koštana bolnost stražnjeg ruba ili vrha medijalnog maleola (distalnih 6 cm)
+1801	Koštana bolnost baze pete metatarzalne kosti
+1802	Koštana bolnost navikularne kosti
+1803	Ne može napraviti 4 koraka, ni odmah ni na hitnoj
+1804	RTG nije potreban
+1805	Liječi kao uganuće: kompresija, rano opterećenje, analgezija. Kontrola ako ne hoda za 5-7 dana.
+1806	RTG indiciran
+1807	Bolnost maleola → snimke gležnja. Bolnost srednjeg stopala → snimke stopala. Ne može se osloniti → snimke bolnog područja.
+1808	Traži bol u području maleola ili srednjeg stopala. Nepouzdano kod intoksikacije, neuropatije, druge ozljede koja odvlači pažnju ili jake otekline.
+1809	Ottawsko pravilo za koljeno
+1810	Ozljeda koljena: kome treba RTG
+1811	Dob ≥ 55 godina
+1812	Izolirana bolnost patele
+1813	Bolnost glave fibule
+1814	Ne može saviti do 90°
+1815	Ozljeda mekih tkiva: analgezija i kontrola za 5-7 dana. Pregledaj ligamente i ekstenzorni mehanizam.
+1816	Zatraži snimke koljena.
+1817	Za akutne ozljede < 7 dana. Uredan RTG ne isključuje luksaciju koljena s ozljedom žile: provjeri pulseve.
+1818	Alvaradov zbroj
+1819	Sumnja na apendicitis
+1820	Bol se preselila u donji desni kvadrant
+1821	Anoreksija (ili ketoni u urinu)
+1822	Mučnina ili povraćanje
+1823	Bolnost u donjem desnom kvadrantu
+1824	Bolnost na popuštanje pritiska (Blumberg)
+1825	Temperatura ≥ 37,3 °C
+1826	Leukociti > 10.000/mm³
+1827	Neutrofili > 75 % (skretanje ulijevo)
+1828	Mala vjerojatnost
+1829	Traži drugu dijagnozu. Otpust samo uz ponovni pregled za 12-24 h.
+1830	Srednja
+1831	UZV ili CT i promatranje.
+1832	Velika vjerojatnost
+1833	Pregled kirurga, ništa na usta, analgezija, antibiotik. Slikovna obrada kod većine odraslih.
+1834	Precjenjuje kod žena: uvijek test na trudnoću i pomisli na ginekološke uzroke. Manje pouzdan kod starijih: nizak prag za CT.
+1835	BISAP
+1836	Akutni pankreatitis: rana procjena težine
+1837	BUN > 25 mg/dL (ureja > 8,9 mmol/L)
+1838	Poremećeno stanje svijesti (GCS < 15)
+1839	SIRS: 2 ili više kriterija
+1840	Dob > 60 godina
+1841	Pleuralni izljev na slikovnoj obradi
+1842	Niži rizik
+1843	Odjel: umjerena nadoknada tekućine, analgezija, rano hranjenje na usta. Ponovi za 24-48 h.
+1844	Veći rizik od zatajenja organa i smrti: monitorirani krevet i procjena za JIL.
+1845	Koristi podatke iz prvih 24 h. SIRS: temperatura < 36 ili > 38 °C, puls > 90, frekvencija disanja > 20 ili PaCO2 < 32 mmHg, leukociti < 4.000 ili > 12.000 ili > 10 % nesegmentiranih.
+1846	CIWA-Ar
+1847	Težina apstinencije od alkohola
+1848	Blaga mučnina, bez povraćanja
+1849	Između blage i povremene mučnine: 2
+1850	Između blage i povremene mučnine: 3
+1851	Povremena mučnina s nadraživanjem na povraćanje
+1852	Između povremene i stalne: 5
+1853	Između povremene i stalne: 6
+1854	Stalna mučnina, često povraćanje
+1855	Tremor, ispružene ruke
+1856	Nije vidljiv, osjeti se vrhom prsta o vrh prsta
+1857	Između osjetnog i umjerenog: 2
+1858	Između osjetnog i umjerenog: 3
+1859	Umjeren s ispruženim rukama
+1860	Između umjerenog i jakog: 5
+1861	Između umjerenog i jakog: 6
+1862	Jak, i kad ruke nisu ispružene
+1863	Znojenje
+1864	Nije vidljivo
+1865	Jedva primjetno, vlažni dlanovi
+1866	Između vlažnih dlanova i kapljica: 2
+1867	Između vlažnih dlanova i kapljica: 3
+1868	Kapljice znoja na čelu
+1869	Između kapljica i obilnog znojenja: 5
+1870	Između kapljica i obilnog znojenja: 6
+1871	Obilno, mokar od znoja
+1872	Anksioznost
+1873	Nema, opušten
+1874	Blago anksiozan
+1875	Između blage i umjerene: 2
+1876	Između blage i umjerene: 3
+1877	Umjereno anksiozan ili na oprezu
+1878	Između umjerene i panike: 5
+1879	Između umjerene i panike: 6
+1880	Akutna panika
+1881	Agitacija
+1882	Normalna aktivnost
+1883	Malo veća od normalne
+1884	Između blage i umjerene agitacije: 2
+1885	Između blage i umjerene agitacije: 3
+1886	Umjereno nemiran i uzvrpoljen
+1887	Stalno hoda amo-tamo ili se baca
+1888	Taktilne smetnje (svrbež, trnci, žarenje)
+1889	Vrlo blage
+1890	Blage
+1891	Umjereno teške halucinacije
+1892	Teške halucinacije
+1893	Izrazito teške halucinacije
+1894	Neprekidne halucinacije
+1895	Slušne smetnje
+1896	Vidne smetnje
+1897	Glavobolja ili pritisak u glavi
+1898	Umjereno jako
+1899	Vrlo jako
+1900	Izrazito jako
+1901	Orijentacija
+1902	Orijentiran, može zbrajati u nizu
+1903	Ne može zbrajati u nizu ili nije siguran u datum
+1904	Griješi datum za najviše 2 dana
+1905	Griješi datum za više od 2 dana
+1906	Dezorijentiran u prostoru ili prema osobama
+1907	Tiamin, hidracija, ponovna procjena svakih 4-6 h. Mnogi protokoli već od 8 bodova daju benzodiazepin.
+1908	Benzodiazepin prema simptomima: diazepam 10 mg p.o., ili lorazepam 2 mg kod bolesti jetre ili starije dobi. Ponovno procijeni za 1 h.
+1909	Udarno doziranje benzodiazepina, monitorirani krevet. Procijeni za JIL kod delirija, konvulzija ili bez odgovora.
+1910	Traži pacijenta koji može komunicirati. Ne dijagnosticira apstinenciju: prvo isključi infekciju, ozljedu glave i hipoglikemiju. Ranije konvulzije ili delirium tremens: liječi i kod niskog zbroja.
+1911	ABCD2
+1912	Rani rizik od moždanog udara nakon TIA-e
+1913	Dob ≥ 60 godina
+1914	Tlak ≥ 140/90 mmHg pri dolasku
+1915	Klinička slika
+1916	Drugo
+1917	Smetnje govora bez slabosti
+1918	Jednostrana slabost
+1919	Trajanje
+1920	< 10 min
+1921	10-59 min
+1922	≥ 60 min
+1923	Niži zbroj
+1924	Ako je TIA nedavna, i dalje treba snimanje mozga i krvnih žila te pregled specijalista unutar 24 h. ASK.
+1925	Umjeren rizik
+1926	Danas snimanje mozga i krvnih žila. Dvojna antiagregacijska terapija 21 dan ako se započne unutar 24 h i nema rizika od krvarenja.
+1927	Hospitaliziraj ili promatraj. Ista slikovna obrada i dvojna antiagregacijska terapija.
+1928	Moždani udar u 2 dana: 1,0 %, 4,1 % i 8,1 %. Ne koristi sam za odluku o otpustu: stenoza karotide i fibrilacija atrija ne boduju se. Kod fibrilacije atrija umjesto toga antikoaguliraj.
+1929	Hunt i Hess
+1930	Klinička težina subarahnoidalnog krvarenja
+1931	Najgore kliničko stanje
+1932	Asimptomatski, ili blaga glavobolja i blago ukočen vrat
+1933	Umjerena do jaka glavobolja, ukočen vrat, bez deficita osim pareze moždanog živca
+1934	Pospan, smeten ili blagi žarišni deficit
+1935	Stupor, umjerena do teška hemipareza
+1936	Duboka koma, decerebracijski položaj
+1937	Dobar stupanj
+1938	Kontrola tlaka i boli, nimodipin, hitno neurokirurg i rano zbrinjavanje aneurizme.
+1939	Srednji stupanj
+1940	JIL. Ponovi CT kod pogoršanja: traži hidrocefalus i ponovno krvarenje.
+1941	Loš stupanj
+1942	Osiguraj dišni put, JIL, hitna ventrikularna drenaža kod hidrocefalusa. Ne uskraćuj liječenje samo zbog stupnja.
+1943	Odredi stupanj nakon početne stabilizacije.
+1944	Kanadski zbroj rizika za sinkopu
+1945	30-dnevni rizik nakon sinkope
+1946	Sklonost vazovagalnoj sinkopi (toplo mjesto, dugo stajanje, strah, bol ili emocija)
+1947	Anamneza bolesti srca
+1948	Bilo koji sistolički tlak < 90 ili > 180 mmHg
+1949	Troponin iznad 99. percentile
+1950	Abnormalna os QRS-a (< -30° ili > 100°)
+1951	QRS > 130 ms
+1952	Korigirani QT > 480 ms
+1953	Dijagnoza na kraju obrade na hitnoj
+1954	Ni vazovagalna ni kardijalna
+1955	Vazovagalna sinkopa
+1956	Kardijalna sinkopa
+1957	Otpust uz savjete.
+1958	Otpust uz redovitu kontrolu.
+1959	Srednji rizik
+1960	Promatraj ili dogovori skori ambulantni monitoring, zajednička odluka.
+1961	Hospitaliziraj uz EKG monitoring i kardiologa.
+1962	Vrlo visok rizik
+1963	Hospitaliziraj uz kontinuirani monitoring. Hitno kardiolog.
+1964	Primijeni samo ako na hitnoj nije nađen ozbiljan uzrok. Troponin samo ako je klinički indiciran: ako nije tražen, 0 bodova. Bolest srca: koronarna, valvularna, kardiomiopatija, srčano zatajenje ili aritmija.
+1965	Pojednostavljeni PESI
+1966	Potvrđena PE: rana smrtnost i ambulantno liječenje
+1967	Dob > 80 godina
+1968	Karcinom
+1969	Kronično srčano zatajenje ili kronična plućna bolest
+1970	Srčana frekvencija ≥ 110/min
+1971	Sistolički tlak < 100 mmHg
+1972	SpO2 < 90 %
+1973	30-dnevna smrtnost oko 1 %. Liječenje kod kuće ako nema disfunkcije desnog ventrikula ni rizika od krvarenja, uz dobru podršku.
+1974	Nije nizak rizik
+1975	30-dnevna smrtnost oko 11 %. Hospitaliziraj. Troponin i slikovna procjena desnog ventrikula.
+1976	Šok ili trajna hipotenzija znače PE visokog rizika bez obzira na zbroj: procijeni reperfuziju.
+1977	TIMI zbroj za UA/NSTEMI
+1978	Rizik kod akutnog koronarnog sindroma bez elevacije ST-a
+1979	≥ 3 koronarna čimbenika rizika
+1980	Poznata koronarna stenoza ≥ 50 %
+1981	Uzimanje ASK-a u zadnjih 7 dana
+1982	≥ 2 epizode angine u zadnja 24 h
+1983	Devijacija ST-a ≥ 0,5 mm
+1984	Povišeni srčani biljezi
+1985	Serijski EKG i troponin. Sam po sebi ne dopušta otpust.
+1986	Hospitaliziraj, antitrombotska terapija, obično prednost ima rana invazivna strategija.
+1987	Prijem u koronarnu jedinicu. Rana koronarografija, unutar 24 h.
+1988	Događaji u 14 dana: 0-1 bod 4,7 %, 2 boda 8,3 %, 3 boda 13,2 %, 4 boda 19,9 %, 5 bodova 26,2 %, 6-7 bodova 40,9 %. Nestabilnost ili refraktorna bol: odmah koronarografija bez obzira na zbroj.
+1989	Killipova klasifikacija
+1990	Srčano zatajenje u infarktu miokarda
+1991	Klinički nalaz
+1992	I: bez znakova srčanog zatajenja
+1993	II: krepitacije u donjoj polovici pluća, treći srčani ton ili povišen jugularni tlak
+1994	III: akutni plućni edem
+1995	IV: kardiogeni šok
+1996	Klasa I
+1997	Standardno liječenje infarkta i reperfuzija.
+1998	Klasa II
+1999	Diuretik Henleove petlje kod kongestije. Izbjegavaj rani i.v. beta-blokator.
+2000	Klasa III
+2001	Neinvazivna ventilacija, nitrati ako tlak dopušta, diuretik. Hitna koronarografija.
+2002	Klasa IV
+2003	Hitna revaskularizacija bez obzira na vrijeme od početka. Noradrenalin, UZV srca, JIL.
+2004	Izvorna smrtnost iz 1967. bila je 6 %, 17 %, 38 % i 81 %. Danas je mnogo niža, ali redoslijed i dalje vrijedi.
+2005	Child-Pugh
+2006	Težina ciroze
+2007	Albumin
+2008	> 3,5 g/dL
+2009	2,8-3,5 g/dL
+2010	< 2,8 g/dL
+2011	INR
+2012	Ascites
+2013	Blag ili reguliran lijekovima
+2014	Umjeren do teški ili refraktorni
+2015	Encefalopatija
+2016	Stupanj 1-2
+2017	Stupanj 3-4
+2018	Klasa A
+2019	Kompenzirana. Uobičajeno praćenje.
+2020	Klasa B
+2021	Značajno oštećenje. Prilagodi lijekove koji se metaboliziraju u jetri.
+2022	Klasa C
+2023	Dekompenzirana. Izbjegavaj NSAR i sedative. Dogovori s hepatologom i transplantacijskim timom.
+2024	Kod krvarenja iz varikoziteta, klasa C (10-13) ili klasa B > 7 s aktivnim krvarenjem na endoskopiji: razmotri rani TIPS unutar 72 h.
+2025	RASS
+2026	Sedacija i agitacija
+2027	Promatraj, zatim oslovi, zatim podraži
+2028	0: budan i miran
+2029	+4: nasilan, opasan za osoblje
+2030	+3: vrlo agitiran, čupa tubus i katetere
+2031	+2: agitiran, bori se s ventilatorom
+2032	+1: nemiran, anksiozan
+2033	-1: pospan, kontakt očima > 10 s na glas
+2034	-2: plitka sedacija, kontakt očima < 10 s na glas
+2035	-3: miče se ili otvara oči na glas, bez kontakta očima
+2036	-4: ne reagira na glas, miče se na fizički podražaj
+2037	-5: uopće ne reagira
+2038	Duboka sedacija
+2039	Smanji sedaciju osim ako je duboka sedacija cilj: neuromuskularni blok, teški ARDS, epileptički status, povišen intrakranijski tlak.
+2040	Uobičajeni cilj
+2041	Plitka sedacija ili miran. Održavaj.
+2042	Nemiran
+2043	Traži bol, hipoksemiju, pun mjehur, delirij. Prvo analgezija.
+2044	Agitiran
+2045	Zaštiti dišni put i osoblje. Korigiraj hipoksemiju, bol i asinkroniju s ventilatorom, zatim prilagodi sedaciju.
+2046	Delirij se ne može procijeniti kod -4 ni -5.
+2047	4AT
+2048	Delirij za manje od 2 minute
+2049	Budnost
+2050	Normalna, ili pospan < 10 s nakon buđenja pa normalan
+2051	Jasno abnormalna
+2052	AMT4: dob, datum rođenja, mjesto, tekuća godina
+2053	Bez pogrešaka
+2054	1 pogreška
+2055	2 ili više pogrešaka ili se ne može ispitati
+2056	Pažnja: mjeseci u godini unatrag
+2057	7 ili više mjeseci točno
+2058	Započne, ali < 7 mjeseci, ili odbija
+2059	Ne može se ispitati: loše stanje, pospan, nepažljiv
+2060	Akutna promjena ili fluktuirajući tijek
+2061	Delirij malo vjerojatan
+2062	Teško kognitivno oštećenje također malo vjerojatno. Ponovi ako je anamneza nepotpuna ili se stanje promijeni.
+2063	Moguće kognitivno oštećenje
+2064	Delirij manje vjerojatan, ali nije isključen. Pitaj obitelj za uobičajeno stanje.
+2065	Mogući delirij
+2066	Odmah traži uzrok: infekcija, lijekovi, retencija urina, bol, hipoksemija, glukoza, natrij, ozljeda glave.
+2067	Akutna promjena: dokaz značajne promjene budnosti, kognicije ili mentalne funkcije u zadnja 2 tjedna, prisutne i u zadnja 24 h.
+2068	Indeks šoka
+2069	Skrivena hipovolemija kod traume: puls podijeljen sa sistoličkim tlakom
+2070	Puls podijeljen sa sistoličkim tlakom
+2071	0,6 do < 1,0
+2072	1,0 do < 1,4
+2073	Bez šoka
+2074	Nastavi s procjenom: trend vrijedi više od jedne vrijednosti.
+2075	Blagi šok ili uredno
+2076	Vrijednosti do 0,7 uobičajene su u mirovanju. Iznad 0,9 aktivno traži krvarenje.
+2077	Umjereni šok
+2078	Pronađi i zaustavi krvarenje. Krvni pripravci spremni, traneksamična kiselina ako je < 3 h od traume.
+2079	Teški šok
+2080	Aktiviraj masivnu transfuziju i odmah kontroliraj krvarenje.
+2081	Bodovi samo označavaju raspon. Primjer: puls 110 i sistolički 100 = 1,1. Lažno nizak uz beta-blokatore, elektrostimulator, stariju dob ili kod sportaša. Kod postpartalnog krvarenja ≥ 0,9 već je alarm.
+2082	LRINEC
+2083	Nekrotizirajući fasciitis: laboratorijski rizik
+2084	CRP ≥ 150 mg/L
+2085	Leukociti po mm³
+2086	Natrij < 135 mEq/L
+2087	Kreatinin > 1,6 mg/dL [141 µmol/L]
+2088	Glukoza > 180 mg/dL [10 mmol/L]
+2089	Nizak zbroj
+2090	NE isključuje ga. Ako je bol nerazmjerna nalazu, svejedno zovi kirurga.
+2091	Jaka sumnja: odmah kirurg, antibiotici širokog spektra.
+2092	Vrlo vjerojatno: hitna kirurška eksploracija, antibiotici uključujući klindamicin ili linezolid.
+2093	Niska osjetljivost. Dijagnoza je klinička i kirurška: nikad ne odgađaj eksploraciju zbog zbroja ili snimke.
+2094	LEMON
+2095	Predvidi otežanu intubaciju
+2096	Pogledaj: ozljeda lica
+2097	Pogledaj: veliki sjekutići
+2098	Pogledaj: brada ili brkovi
+2099	Pogledaj: velik jezik
+2100	Procijeni: otvaranje usta < 3 prsta
+2101	Procijeni: od brade do hioida < 3 prsta
+2102	Procijeni: od hioida do tireoidnog usjeka < 2 prsta
+2103	Mallampati III ili IV
+2104	Opstrukcija: epiglotitis, apsces, tumor, hematom, stridor
+2105	Smanjena pokretljivost vrata ili ovratnik
+2106	Bez prediktora
+2107	Poteškoće su i dalje moguće: uvijek imaj plan B i spremno supraglotično pomagalo.
+2108	Mogući otežan dišni put
+2109	Najiskusniji operater, videolaringoskop i bougie odmah, optimalna preoksigenacija, otvoren set za krikotireotomiju. Razmotri intubaciju budnog pacijenta.
+2110	Više bodova znači teže, ali nema validirane granice. Sama opstrukcija dovoljan je razlog da zoveš pomoć.
+2111	Centorov zbroj prema McIsaacu
+2112	Grlobolja: koga testirati na streptokok
+2113	Temperatura > 38 °C
+2114	Bez kašlja
+2115	Bolni prednji vratni limfni čvorovi
+2116	Otečene tonzile ili eksudat
+2117	15-44 godine
+2118	≥ 45 godina
+2119	Bez testa, bez antibiotika. Simptomatsko liječenje.
+2120	Brzi test ili kultura. Antibiotik samo ako je pozitivan.
+2121	Testiraj i liječi ako je pozitivan. Ako nema testa, razmotri antibiotik.
+2122	Prvo isključi opasnu grlobolju: slinjenje, trizmus, stridor, prigušen glas, oteklina vrata. Ako liječiš: penicilin V 500 mg p.o. svakih 12 h tijekom 10 dana.
+2123	FOUR zbroj
+2124	Koma, vrijedi i kod intubiranog pacijenta
+2125	Očni odgovor
+2126	Oči otvara ili su otvorene, prati ili trepće na nalog
+2127	Otvorene, ali ne prati
+2128	Zatvorene, otvara na glasan zvuk
+2129	Zatvorene, otvara na bol
+2130	Zatvorene i na bol
+2131	Motorički odgovor
+2132	Palac gore, šaka ili znak V
+2133	Lokalizira bol
+2134	Fleksija na bol
+2135	Ekstenzija na bol
+2136	Bez odgovora ili generalizirani mioklonički status
+2137	Refleksi moždanog debla
+2138	Zjenični i kornealni refleksi prisutni
+2139	Jedna zjenica široka i fiksirana
+2140	Zjenični ili kornealni refleksi odsutni
+2141	Zjenični i kornealni refleksi odsutni
+2142	Zjenični i kornealni refleksi te refleks kašlja odsutni
+2143	Disanje
+2144	Nije intubiran, pravilno disanje
+2145	Nije intubiran, Cheyne-Stokes
+2146	Nije intubiran, nepravilno
+2147	Diše iznad frekvencije ventilatora
+2148	Diše frekvencijom ventilatora ili apneja
+2149	Bez odgovora
+2150	Isključi sedaciju, hipotermiju, intoksikaciju i neuromuskularni blok. Zatim razmotri formalno utvrđivanje moždane smrti.
+2151	Teško oštećenje
+2152	Osiguraj dišni put, hitni CT, liječi povišen intrakranijski tlak kod znakova hernijacije.
+2153	Oštećenje
+2154	Pronađi uzrok. Ponavljaj svakih sat vremena: pad je alarm.
+2155	Bez oštećenja prema ovoj ljestvici.
+2156	Rasponi su opisni: nema univerzalne granice. Što je zbroj niži, smrtnost je veća.
+2157	Revidirani trauma zbroj (trijaža)
+2158	Trijaža traume pri prvom kontaktu
+2159	Bez znakova života
+2160	Liječi kao traumatski srčani zastoj: prvo reverzibilni uzroci, osim ako je uzaludno.
+2161	Kritično
+2162	Odmah reanimacija i trauma tim. Premjesti u trauma centar.
+2163	Hitno
+2164	Trauma centar ili procjena trauma tima.
+2165	Uredna fiziologija
+2166	Ne isključuje tešku ozljedu: razmotri mehanizam, anatomiju i dob.
+2167	Neponderirana trijažna verzija (0-12), a ne ponderirana za predviđanje preživljenja.
+2168	Tokijski kriteriji: akutni kolecistitis
+2169	Stupanj težine nakon postavljene dijagnoze kolecistitisa
+2170	Hipotenzija koja traži dopamin ≥ 5 mcg/kg/min ili bilo koju dozu noradrenalina (stupanj III)
+2171	Snižena razina svijesti (stupanj III)
+2172	PaO2/FiO2 < 300 (stupanj III)
+2173	Oligurija ili kreatinin > 2,0 mg/dL [177 µmol/L] (stupanj III)

@@ -1,0 +1,2529 @@
+[
+{
+"id": "047",
+"sp": "electro",
+"t": "Hiperpotasemie",
+"s": "Potasiu ≥ 6 mEq/l sau modificări EKG",
+"sev": "high",
+"k": [
+[
+"≥ 6 mEq/l",
+"potasiu seric"
+],
+[
+"Unde T ascuțite",
+"primul semn EKG"
+],
+[
+"QRS larg",
+"deja urgent"
+]
+],
+"ask": [
+"EKG cu 12 derivații acum, înainte de laborator",
+"Ionogramă și gazometrie",
+"Uree, creatinină, glicemie",
+"Digoxină?"
+],
+"pearl": "Calciul nu scade potasiul: protejează inima 30-60 min.",
+"steps": [
+{
+"h": "Modificări EKG: protejează inima",
+"d": [
+"Calciu gluconic 10% · 10-30 ml i.v."
+],
+"n": "10 ml în 5-10 min, repetă dacă persistă modificările EKG, sau 30 ml în 10 min (UKKA). Sub digoxină: în 20-30 min."
+},
+{
+"h": "Mută K⁺ în celule",
+"d": [
+"Insulină rapidă · 10 UI i.v.",
+"Glucoză · 25 g i.v. (50 ml din 50% sau 250 ml din 10%)",
+"Salbutamol nebulizat · 10-20 mg"
+],
+"n": "Insulină cu glucoză în 15-30 min. Salbutamol 10 mg dacă are boală coronariană."
+},
+{
+"h": "Glicemie inițială < 126 mg/dl (7 mmol/l)?",
+"d": [
+"Glucoză 10% · 50 ml/h i.v. timp de 5 h"
+],
+"n": "După insulină-glucoză."
+},
+{
+"h": "Acidoză metabolică cu pH < 7,2?",
+"d": [
+"Bicarbonat de sodiu · 50 mEq i.v."
+],
+"n": "50 ml din 8,4% în 5-10 min. Nu de rutină."
+},
+{
+"h": "Elimină K⁺",
+"d": [
+"Furosemid · 40-80 mg i.v. lent",
+"Ciclosilicat de sodiu și zirconiu · 10 g p.o. la 8 h"
+],
+"n": "Furosemid doar dacă are diureză. Chelator: până la 72 h."
+}
+],
+"warn": [
+"Calciu și bicarbonat pe aceeași linie: precipită",
+"Insulină fără glicemie orară: hipoglicemie tardivă, mai gravă în insuficiență renală",
+"Să te bazezi pe un EKG normal"
+],
+"call": [
+"EKG nu se normalizează, anurie, K⁺ ≥ 6,5 sub tratament sau pacient dializat → ATI și nefrolog"
+],
+"out": [
+"Repetă EKG",
+"K⁺ la 1, 2, 4 și 6 h",
+"Glicemie orară timp de 6 h",
+"IECA, spironolactonă, suplimente de K⁺ oprite"
+],
+"kw": [
+"potasiu mare",
+"slăbiciune",
+"T ascuțit",
+"dializă",
+"insuficiență renală"
+],
+"ref": "UKKA 2023, ERC 2021",
+"ecg": [
+[
+"T ascuțit",
+"peakedT"
+],
+[
+"QRS larg",
+"wideQRS"
+]
+]
+},
+{
+"id": "048",
+"sp": "electro",
+"t": "Hipopotasemie",
+"s": "K⁺ < 3,5 mEq/l; severă dacă < 2,5 sau modificări EKG",
+"sev": "high",
+"k": [
+[
+"< 2,5 mEq/l",
+"severă"
+],
+[
+"Unde U, QT lung",
+"semne EKG"
+],
+[
+"Mg²⁺ mic",
+"însoțitorul obișnuit"
+]
+],
+"ask": [
+"EKG cu 12 derivații",
+"Ionogramă cu magneziu",
+"Creatinină și gazometrie",
+"Diuretice, vărsături, diaree, insulină, beta-agoniști?"
+],
+"pearl": "Dacă potasiul nu crește, magneziul e mic: înlocuiește-le pe ambele.",
+"steps": [
+{
+"h": "Ușoară, fără modificări EKG (3,0-3,4)",
+"d": [
+"Clorură de potasiu · 20-40 mEq p.o., de 2-3 ori pe zi"
+],
+"n": "Cu mâncare."
+},
+{
+"h": "< 3,0, modificări EKG sau nu poate înghiți",
+"d": [
+"Clorură de potasiu · 40 mEq în 1 l NaCl 0,9% i.v."
+],
+"n": "Cu 250 ml/h = 10 mEq/h. Sigur pe linie periferică."
+},
+{
+"h": "< 2,5 cu aritmie sau paralizie",
+"d": [
+"Clorură de potasiu · până la 20 mEq/h i.v."
+],
+"n": "Pe pompă, de preferat cateter central, EKG continuu."
+},
+{
+"h": "Magneziu mic, QT lung sau refractară",
+"d": [
+"Sulfat de magneziu · 2 g i.v."
+],
+"n": "În 100 ml NaCl 0,9% în 30-60 min. Torsadă: în 10 min."
+},
+{
+"h": "Stop sau stop iminent",
+"d": [
+"Clorură de potasiu · 20 mEq i.v. în 10 min",
+"Apoi 10 mEq i.v. în 5-10 min"
+],
+"n": "Diluată, cateter central, echipa de resuscitare prezentă."
+}
+],
+"warn": [
+"Potasiu nediluat în bolus i.v.: ucide",
+"Diluare în glucoză: insulina eliberată scade și mai mult K⁺",
+"Doze pline în insuficiență renală: înjumătățește și reverifică devreme"
+],
+"call": [
+"K⁺ < 2,5, aritmie, slăbiciune respiratorie sau nevoie de > 10 mEq/h → pat monitorizat sau ATI"
+],
+"out": [
+"K⁺ la 2-4 h în timpul înlocuirii i.v.",
+"Repetă EKG",
+"Mg²⁺ corectat",
+"Cauza identificată și medicamentul oprit"
+],
+"kw": [
+"potasiu mic",
+"slăbiciune",
+"crampe",
+"undă U",
+"diuretice",
+"paralizie"
+],
+"ref": "ERC 2021, AHA 2020",
+"ecg": [
+[
+"Risc de torsadă",
+"torsades"
+]
+]
+},
+{
+"id": "049",
+"sp": "electro",
+"t": "Hiponatremie severă simptomatică",
+"s": "Sodiu mic cu convulsii, comă, vărsături sau detresă respiratorie",
+"sev": "max",
+"k": [
+[
+"Convulsii sau comă",
+"tratează înaintea cauzei"
+],
+[
+"+5 mEq/l",
+"creșterea care reversează edemul"
+],
+[
+"≤ 10 mEq/l",
+"maximum în primele 24 h"
+]
+],
+"ask": [
+"Sodiu, potasiu, glicemie",
+"Osmolalitate serică, osmolalitate urinară și sodiu urinar",
+"Creatinină, gazometrie",
+"CT cranian la semne focale, traumatism sau fără ameliorare"
+],
+"pearl": "Simptomele, nu cifra, decid serul hipertonic.",
+"steps": [
+{
+"h": "Securizează calea aeriană, oxigen, monitor",
+"d": []
+},
+{
+"h": "Ser hipertonic acum",
+"d": [
+"NaCl 3% · 150 ml i.v. în 20 min"
+],
+"n": "Linia periferică e acceptabilă. Fără pungă de 3%: scoate 55 ml din 500 ml NaCl 0,9% și adaugă 55 ml NaCl 20%."
+},
+{
+"h": "Verifică Na⁺ la 20 min; tot simptomatic?",
+"d": [
+"NaCl 3% · repetă 150 ml în 20 min"
+],
+"n": "Până dispar simptomele sau Na⁺ crește cu 5 mEq/l; de obicei maximum 3 bolusuri."
+},
+{
+"h": "Ameliorat: oprește serul hipertonic",
+"d": [
+"NaCl 0,9% · volumul minim ca să ții linia deschisă"
+],
+"n": "Apoi începe tratamentul cauzei."
+},
+{
+"h": "Crește prea repede (> 10 în 24 h)",
+"d": [
+"Glucoză 5% · 10 ml/kg i.v. în 1 h",
+"Desmopresină · 2 mcg i.v."
+],
+"n": "Cu avizul specialistului. Desmopresină cel mult la 8 h."
+}
+],
+"warn": [
+"Corectare până la normal: demielinizare osmotică, ireversibilă",
+"Alcoolism, malnutriție, boală hepatică, K⁺ mic sau Na⁺ ≤ 105: limitează la 8 mEq/l în 24 h",
+"NaCl 0,9% în SIADH: sodiul poate scădea și mai mult",
+"Și înlocuirea potasiului crește sodiul"
+],
+"call": [
+"Toate cazurile → ATI",
+"Coma persistă după +5 mEq/l → CT cranian, altă cauză"
+],
+"out": [
+"Na⁺ la 1, 6, 12 și 24 h",
+"Diureză orară: > 100 ml/h anunță supracorectare",
+"Limita pe 24 h scrisă în foaie"
+],
+"kw": [
+"sodiu mic",
+"convulsii",
+"confuzie",
+"maraton",
+"ecstasy",
+"SIADH"
+],
+"ref": "ESE/ESICM/ERA-EDTA 2014"
+},
+{
+"id": "050",
+"sp": "electro",
+"t": "Hiponatremie fără simptome severe",
+"s": "Na⁺ < 135 mEq/l fără convulsii, comă sau vărsături",
+"sev": "mod",
+"k": [
+[
+"< 135 mEq/l",
+"definiție"
+],
+[
+"Starea volemică",
+"ghidează tratamentul"
+],
+[
+"≤ 10 mEq/l",
+"maximum în primele 24 h"
+]
+],
+"ask": [
+"Glicemie: adaugă 2,4 mEq/l la fiecare 100 mg/dl (5,5 mmol/l) peste normal",
+"Osmolalitate serică",
+"Osmolalitate urinară și sodiu urinar",
+"Potasiu, creatinină, TSH, cortizol matinal",
+"Tiazidă, ISRS, carbamazepină?"
+],
+"pearl": "Na⁺ urinar ≤ 30 mEq/l sugerează volum efectiv mic; > 30 cu euvolemie și fără diuretic sugerează SIADH.",
+"steps": [
+{
+"h": "Oprește medicamentul vinovat și soluțiile hipotone",
+"d": []
+},
+{
+"h": "Pacient deshidratat",
+"d": [
+"NaCl 0,9% · 0,5-1 ml/kg/h i.v."
+],
+"n": "Hipotensiune: bolusurile de 500 ml au prioritate."
+},
+{
+"h": "Euvolemic (SIADH)",
+"d": [
+"Restricție de lichide · < 1 l/zi",
+"Uree · 0,25-0,5 g/kg/zi p.o."
+],
+"n": "Ureea e linia a doua, dacă ai."
+},
+{
+"h": "Edeme: insuficiență cardiacă, ciroză",
+"d": [
+"Restricție de lichide · < 1 l/zi",
+"Furosemid · 40 mg i.v."
+],
+"n": "Furosemid dacă e supraîncărcat."
+},
+{
+"h": "Suspiciune de insuficiență suprarenaliană",
+"d": [
+"Hidrocortizon · 100 mg i.v."
+],
+"n": "Recoltează întâi cortizol dacă nu întârzie."
+},
+{
+"h": "Confuzie nouă sau greață marcată",
+"d": [
+"NaCl 3% · 150 ml i.v. în 20 min, o dată"
+],
+"n": "Apoi reverifică Na⁺."
+}
+],
+"warn": [
+"Ser fiziologic la deshidratat: după refacerea volumului, diureza apoasă supracorectează",
+"Limita e 8 mEq/l în 24 h în alcoolism, malnutriție, boală hepatică sau K⁺ mic",
+"Reluarea tiazidei la externare",
+"Să pui eticheta SIADH fără cortizol și tiroidă"
+],
+"call": [
+"Na⁺ < 125, simptome noi sau cauză neclară → internare",
+"Convulsii, comă, vărsături → protocolul sever și ATI"
+],
+"out": [
+"Na⁺ la 6 h în ziua 1 dacă e tratat",
+"Diureză",
+"Medicamentul vinovat oprit",
+"Data repetării Na⁺ stabilită dacă e externat"
+],
+"kw": [
+"sodiu mic",
+"SIADH",
+"tiazidă",
+"căderi la vârstnic",
+"confuzie"
+],
+"ref": "ESE/ESICM/ERA-EDTA 2014"
+},
+{
+"id": "051",
+"sp": "electro",
+"t": "Hipernatremie",
+"s": "Na⁺ > 145 mEq/l; severă dacă > 160 sau conștiență alterată",
+"sev": "high",
+"k": [
+[
+"> 145 mEq/l",
+"definiție"
+],
+[
+"Deficit de apă",
+"aproape mereu cauza"
+],
+[
+"≤ 10 mEq/l",
+"scădere în 24 h dacă e cronică"
+]
+],
+"ask": [
+"Sodiu, potasiu, glicemie, calciu",
+"Creatinină și uree",
+"Osmolalitate urinară și diureză",
+"Debut: sub sau peste 48 h?"
+],
+"pearl": "Deficit de apă în litri = 0,6 × kg × (Na⁺/140 − 1). Folosește 0,5 la femei și bărbați vârstnici.",
+"steps": [
+{
+"h": "Întâi șocul",
+"d": [
+"NaCl 0,9% sau cristaloid balansat · 500 ml i.v. în 15 min"
+],
+"n": "Repetă până se reface perfuzia."
+},
+{
+"h": "Calculează deficitul de apă",
+"d": [],
+"n": "Bărbat de 70 kg, Na⁺ 160: 0,6 × 70 × 0,14 = 6 l."
+},
+{
+"h": "Înlocuiește apa, de preferat enteral",
+"d": [
+"Apă oral sau pe sondă · 200-300 ml la 4 h",
+"Glucoză 5% · 100-150 ml/h i.v."
+],
+"n": "Țintește scăderea Na⁺ cu 0,4 mEq/l/h. Adaugă pierderile în curs și ajustează la fiecare Na⁺."
+},
+{
+"h": "Acută (< 48 h, aport de sare)",
+"d": [
+"Glucoză 5% i.v. · mai rapid"
+],
+"n": "Până la 1-2 mEq/l/h, în ATI."
+},
+{
+"h": "Poliurie cu urină diluată: diabet insipid",
+"d": [
+"Desmopresină · 1-2 mcg i.v. sau s.c. la 12 h"
+],
+"n": "Înlocuiește cu apă pierderile urinare. Verifică des Na⁺."
+}
+],
+"warn": [
+"Corectare rapidă a hipernatremiei cronice: edem cerebral și convulsii",
+"Glucoză 5% rapid: hiperglicemie și mai multă pierdere de apă",
+"NaCl 0,9% ca singur lichid după ce s-a rezolvat șocul"
+],
+"call": [
+"Na⁺ > 160, comă, convulsii sau diabet insipid → ATI"
+],
+"out": [
+"Na⁺ la 4-6 h",
+"Glicemie la 4-6 h",
+"Bilanț hidric",
+"Acces la apă asigurat la externare"
+],
+"kw": [
+"sodiu mare",
+"deshidratare",
+"vârstnic",
+"sete",
+"diabet insipid",
+"cămin de bătrâni"
+],
+"ref": "NICE CG174, Adrogué-Madias 2000"
+},
+{
+"id": "052",
+"sp": "electro",
+"t": "Hipocalcemie",
+"s": "Calciu ionic mic cu tetanie, convulsii sau QT lung",
+"sev": "high",
+"k": [
+[
+"< 7,6 mg/dl",
+"severă (1,9 mmol/l)"
+],
+[
+"QT lung",
+"semn EKG"
+],
+[
+"Tetanie, stridor",
+"tratează acum"
+]
+],
+"ask": [
+"EKG cu 12 derivații",
+"Calciu ionic sau calciu total cu albumină",
+"Magneziu, fosfat, potasiu",
+"Creatinină, PTH, vitamina D",
+"Operație recentă de tiroidă sau paratiroide?"
+],
+"pearl": "Ca corectat (mg/dl) = total + 0,8 × (4 − albumina în g/dl). Calciul ionic e mai bun.",
+"steps": [
+{
+"h": "Simptome, QT lung sau severă",
+"d": [
+"Calciu gluconic 10% · 10-20 ml i.v."
+],
+"n": "În 50-100 ml glucoză 5% în 10 min cu monitorizare EKG. Repetă până dispar simptomele."
+},
+{
+"h": "Apoi perfuzie continuă",
+"d": [
+"Calciu gluconic 10% · 100 ml în 1 l NaCl 0,9% sau glucoză 5%"
+],
+"n": "Cu 50-100 ml/h, titrat după calcemie."
+},
+{
+"h": "Magneziu mic",
+"d": [
+"Sulfat de magneziu · 2 g i.v."
+],
+"n": "În 100 ml NaCl 0,9% în 15-30 min. Mai lent și mai puțin în insuficiență renală."
+},
+{
+"h": "Ușoară, fără simptome",
+"d": [
+"Carbonat de calciu · 1-2 g calciu elementar/zi p.o., fracționat",
+"Calcitriol · 0,25-0,5 mcg p.o. la 12 h"
+],
+"n": "Calcitriol în hipoparatiroidism sau insuficiență renală."
+}
+],
+"warn": [
+"Calciu amestecat cu bicarbonat sau fosfat: precipită",
+"Bolus rapid: bradicardie și stop, mai ales cu digoxină",
+"Să ignori magneziul: calciul nu va crește",
+"Clorură de calciu pe venă mică: necroză; are de 3 ori mai mult calciu per ml"
+],
+"call": [
+"Convulsii, laringospasm, aritmie sau nevoie de perfuzie → pat monitorizat sau ATI",
+"După operație la gât → chirurg și endocrinolog",
+"Pacient dializat → nefrolog înainte de o perfuzie mare"
+],
+"out": [
+"Ca²⁺ la 1 h, apoi la 4-6 h",
+"QT normalizat",
+"Mg²⁺ corectat",
+"Calciu oral început înainte de oprirea perfuziei"
+],
+"kw": [
+"calciu mic",
+"tetanie",
+"crampe",
+"furnicături",
+"Trousseau",
+"tiroidectomie"
+],
+"ref": "Society for Endocrinology 2016"
+},
+{
+"id": "053",
+"sp": "electro",
+"t": "Hipercalcemie",
+"s": "Calciu ≥ 14 mg/dl sau simptomatic la orice valoare",
+"sev": "high",
+"k": [
+[
+"≥ 14 mg/dl",
+"severă (3,5 mmol/l)"
+],
+[
+"QT scurt",
+"semn EKG"
+],
+[
+"Cancer sau PTH",
+"9 din 10 cazuri"
+]
+],
+"ask": [
+"EKG cu 12 derivații",
+"Calciu cu albumină sau calciu ionic",
+"Creatinină, potasiu, magneziu, fosfat",
+"PTH înainte de tratament",
+"Vitamina D, litiu, tiazide?"
+],
+"pearl": "Toți vin deshidratați: lichidele sunt primul medicament. Bisfosfonatul are nevoie de 2-4 zile, deci începe-l devreme.",
+"steps": [
+{
+"h": "Rehidratează",
+"d": [
+"NaCl 0,9% · 1 l i.v. în 1-2 h",
+"Apoi 200 ml/h"
+],
+"n": "4-6 l în primele 24 h; mai puțin în insuficiență cardiacă sau renală."
+},
+{
+"h": "Severă sau simptomatică: punte rapidă",
+"d": [
+"Calcitonină · 4 UI/kg s.c. sau i.m. la 12 h"
+],
+"n": "Acționează în 4-6 h, nu mai are efect după 48 h."
+},
+{
+"h": "După rehidratare",
+"d": [
+"Acid zoledronic · 4 mg i.v."
+],
+"n": "În 100 ml NaCl 0,9% în minimum 15 min. Alternativă: pamidronat 60-90 mg în 500 ml în 4 h."
+},
+{
+"h": "ClCr < 35 ml/min sau cancer refractar",
+"d": [
+"Denosumab · 120 mg s.c."
+],
+"n": "Decizia specialistului. Risc de hipocalcemie prelungită: verifică vitamina D."
+},
+{
+"h": "Limfom, sarcoidoză, exces de vitamina D",
+"d": [
+"Prednison · 40 mg p.o. zilnic"
+],
+"n": "Discută întâi dacă limfomul nu e încă biopsiat."
+}
+],
+"warn": [
+"Furosemid de rutină: agravează deshidratarea; doar în supraîncărcare",
+"Acid zoledronic înainte de lichide: insuficiență renală",
+"Digoxină: hipercalcemia îi crește toxicitatea"
+],
+"call": [
+"Ca ≥ 14 mg/dl, comă, aritmie → ATI",
+"Ca > 18 mg/dl, anurie sau insuficiență cardiacă → nefrolog pentru dializă"
+],
+"out": [
+"Ca²⁺ și creatinină la 6-12 h",
+"Diureză > 100 ml/h",
+"K⁺ și Mg²⁺ înlocuite",
+"Investigații pentru cancer și PTH solicitate"
+],
+"kw": [
+"calciu mare",
+"confuzie",
+"constipație",
+"poliurie",
+"cancer",
+"mielom"
+],
+"ref": "Society for Endocrinology 2016, Endocrine Society 2023"
+},
+{
+"id": "054",
+"sp": "electro",
+"t": "Hipomagneziemie",
+"s": "Mg²⁺ < 1,7 mg/dl; severă dacă < 1,2 sau simptomatică",
+"sev": "high",
+"k": [
+[
+"< 1,2 mg/dl",
+"severă (0,5 mmol/l)"
+],
+[
+"Torsade",
+"riscul cel mai temut"
+],
+[
+"K⁺ și Ca²⁺ mici",
+"suspectează magneziul"
+]
+],
+"ask": [
+"EKG cu 12 derivații",
+"Magneziu, potasiu, calciu, fosfat",
+"Creatinină înainte de a repeta dozele",
+"Alcool, IPP, diuretice, diaree, cisplatină?"
+],
+"pearl": "Magneziul seric poate fi normal cu depozite goale: tratează dacă K⁺ sau Ca²⁺ e refractar.",
+"steps": [
+{
+"h": "Torsade",
+"d": [
+"Sulfat de magneziu · 2 g i.v. în 10 min"
+],
+"n": "4 ml din 50% în 100 ml NaCl 0,9%. Fără puls: defibrilează și dă 2 g în bolus."
+},
+{
+"h": "Convulsii sau simptome severe",
+"d": [
+"Sulfat de magneziu · 2 g i.v. în 15 min"
+],
+"n": "Diluat în 100 ml."
+},
+{
+"h": "Apoi refă depozitele",
+"d": [
+"Sulfat de magneziu · 4-6 g i.v. în 24 h"
+],
+"n": "În 500-1000 ml NaCl 0,9% sau glucoză 5%. Înjumătățește dacă ClCr < 30."
+},
+{
+"h": "Ușoară, fără simptome",
+"d": [
+"Oxid de magneziu · 400 mg p.o., de 1-2 ori pe zi"
+],
+"n": "Diareea limitează doza."
+},
+{
+"h": "Corectează K⁺ și Ca²⁺",
+"d": [],
+"n": "În paralel; nu vor crește fără magneziu."
+}
+],
+"warn": [
+"Bolus rapid la pacient cu puls: hipotensiune și bradicardie",
+"Doze pline în insuficiență renală: stop respirator",
+"Confuzie între grame, ml și mEq: 1 g = 8 mEq = 2 ml din 50%",
+"Fără antidot pregătit: calciu gluconic 10% 10-20 ml i.v. în 5-10 min"
+],
+"call": [
+"Aritmie, convulsii sau Mg²⁺ < 1,2 mg/dl → pat monitorizat",
+"ClCr < 30 → nefrolog"
+],
+"out": [
+"Reflexe rotuliene prezente",
+"Frecvență respiratorie > 12",
+"Mg²⁺ la 6-12 h după doză",
+"IPP sau diuretic revizuit"
+],
+"kw": [
+"magneziu mic",
+"torsade",
+"alcool",
+"tremor",
+"QT lung",
+"IPP"
+],
+"ref": "AHA 2020, ERC 2021",
+"ecg": [
+[
+"Torsade",
+"torsades"
+]
+]
+},
+{
+"id": "055",
+"sp": "electro",
+"t": "Hipofosfatemie",
+"s": "Fosfat < 2,5 mg/dl; severă dacă < 1 mg/dl",
+"sev": "mod",
+"k": [
+[
+"< 1 mg/dl",
+"severă (0,32 mmol/l)"
+],
+[
+"Respirație slabă",
+"eșec la sevrarea de ventilator, oboseală"
+],
+[
+"Realimentare, cetoacidoză",
+"contexte clasice"
+]
+],
+"ask": [
+"Fosfat, calciu, magneziu",
+"Potasiu: decide ce sare",
+"Creatinină și CK",
+"Alcool, malnutriție, realimentare, insulină?"
+],
+"pearl": "Realimentare: fosfatul scade în primele 72 h de nutriție. Dă tiamină înaintea caloriilor.",
+"steps": [
+{
+"h": "La risc de sindrom de realimentare",
+"d": [
+"Tiamină · 200-300 mg i.v. zilnic"
+],
+"n": "Prima doză înainte de glucoză sau nutriție. Începe nutriția cu ≤ 10 kcal/kg/zi."
+},
+{
+"h": "Ușoară sau moderată, poate înghiți",
+"d": [
+"Fosfat oral · 500 mg fosfor elementar, de 2-3 ori pe zi"
+],
+"n": "500 mg = 16 mmol. Poate da diaree."
+},
+{
+"h": "< 1 mg/dl sau simptomatică",
+"d": [
+"Fosfat de potasiu sau de sodiu · 0,25-0,5 mmol/kg i.v. (maximum 45 mmol)"
+],
+"n": "În 8-12 h, ≤ 7 mmol/h. În NaCl 0,9% sau glucoză 5%, ≤ 30 mmol la 500 ml. Corectează întâi Ca²⁺ mic. Sare de sodiu dacă K⁺ ≥ 4."
+},
+{
+"h": "Reverifică și repetă",
+"d": [],
+"n": "Fosfat la 2-4 h după terminare. Treci pe oral când > 2 mg/dl (0,65 mmol/l)."
+}
+],
+"warn": [
+"Bolus i.v.: hipocalcemie și aritmie fatale",
+"Aceeași linie cu calciul: precipită",
+"Prescriere în ml: prescrie în mmol; fosfatul de potasiu 3 mmol/ml aduce 4,4 mEq K⁺/ml",
+"Insuficiență renală: înjumătățește doza sau nu da i.v."
+],
+"call": [
+"Slăbiciune respiratorie, aritmie, rabdomioliză sau hemoliză → ATI",
+"ClCr < 30 → nefrolog înainte de i.v."
+],
+"out": [
+"Fosfat, Ca²⁺, K⁺, Mg²⁺ la 6-12 h",
+"Monitorizare EKG dacă e sare de potasiu",
+"Plan de nutriție"
+],
+"kw": [
+"fosfat mic",
+"realimentare",
+"slăbiciune",
+"anorexie",
+"alcool"
+],
+"ref": "NICE CG32 (refeeding), product labeling"
+},
+{
+"id": "056",
+"sp": "electro",
+"t": "Acidoză metabolică: găsește cauza",
+"s": "pH < 7,35 cu HCO₃⁻ < 22 mEq/l",
+"sev": "high",
+"k": [
+[
+"> 12 mEq/l",
+"gaură anionică mare"
+],
+[
+"Lactat, cetone",
+"primele două răspunsuri"
+],
+[
+"pH < 7,1",
+"pericol de viață"
+]
+],
+"ask": [
+"Gazometrie cu lactat",
+"Ionogramă: gaură anionică = Na⁺ − (Cl⁻ + HCO₃⁻)",
+"Glicemie și cetone",
+"Creatinină, albumină, osmolalitate",
+"Salicilați și alcooli toxici dacă nu se explică"
+],
+"pearl": "Adaugă 2,5 la gaura anionică pentru fiecare 1 g/dl de albumină sub 4.",
+"steps": [
+{
+"h": "Respirația compensează?",
+"d": [],
+"n": "pCO₂ așteptat = 1,5 × HCO₃⁻ + 8 (± 2). Dacă e mai mare, pacientul obosește."
+},
+{
+"h": "Gaură anionică mare: tratează cauza",
+"d": [],
+"n": "Lactat: șoc, ischemie, metformină. Cetone: diabet, alcool, SGLT2. Și uremie, salicilat, metanol, etilenglicol."
+},
+{
+"h": "Șoc cu lactat mare",
+"d": [
+"Cristaloid balansat · 30 ml/kg i.v. în 3 h"
+],
+"n": "Plus controlul sursei și vasopresoare."
+},
+{
+"h": "Cetoacidoză alcoolică",
+"d": [
+"Tiamină · 200 mg i.v.",
+"Glucoză 5% în NaCl 0,9% · 150-250 ml/h i.v."
+]
+},
+{
+"h": "Suspiciune de alcool toxic",
+"d": [
+"Fomepizol · 15 mg/kg i.v. în 30 min"
+],
+"n": "În 100 ml NaCl 0,9%. Alternativă: etanol, după protocolul local."
+},
+{
+"h": "pH ≤ 7,2 cu injurie renală acută severă sau pierderi cu gaură anionică normală",
+"d": [
+"Bicarbonat de sodiu · 1-2 mEq/kg i.v. în 1-2 h"
+],
+"n": "Corectează întâi K⁺; confirmă ventilația adecvată."
+}
+],
+"warn": [
+"Gaura anionică normală nu e benignă: verifică K⁺",
+"Intubație fără să egalezi minut-ventilația mare: stop",
+"Să tratezi pH-ul și nu cauza"
+],
+"call": [
+"pH < 7,1, lactat în creștere sau alcool toxic → ATI și nefrolog",
+"Suspiciune de acidoză lactică la metformină cu lactat > 15 → dializă"
+],
+"out": [
+"Gazometrie și lactat la 2 h",
+"K⁺ la 2-4 h",
+"Cauza scrisă",
+"Metformină sau SGLT2 oprite"
+],
+"kw": [
+"acidoză",
+"gaură anionică",
+"lactat",
+"Kussmaul",
+"metformină"
+],
+"ref": "BICAR-ICU 2018, EXTRIP, SSC 2026"
+},
+{
+"id": "057",
+"sp": "electro",
+"t": "Alcaloză metabolică",
+"s": "pH > 7,45 cu HCO₃⁻ > 28 mEq/l",
+"sev": "mod",
+"k": [
+[
+"< 20 mEq/l",
+"Cl⁻ urinar: răspunde la ser fiziologic"
+],
+[
+"K⁺ mic",
+"o întreține"
+],
+[
+"pH > 7,55",
+"severă"
+]
+],
+"ask": [
+"Gazometrie",
+"Potasiu, magneziu, clor, creatinină",
+"Clor urinar",
+"EKG",
+"Vărsături, drenaj gastric, diuretice, alcaline?"
+],
+"pearl": "Alcaloza nu se corectează până nu înlocuiești clorul, potasiul și volumul.",
+"steps": [
+{
+"h": "Oprește pierderea",
+"d": [
+"Ondansetron · 4 mg i.v. lent",
+"Pantoprazol · 40 mg i.v."
+],
+"n": "Dacă are vărsături sau drenaj gastric. Oprește diureticele și alcalinele."
+},
+{
+"h": "Deshidratat, clor urinar mic",
+"d": [
+"NaCl 0,9% · 1 l i.v. în 2 h",
+"Apoi 150-250 ml/h"
+],
+"n": "Reevaluează volumul din oră în oră."
+},
+{
+"h": "Potasiu mic",
+"d": [
+"Clorură de potasiu · 40 mEq în 1 l NaCl 0,9% i.v."
+],
+"n": "Cu 250 ml/h = 10 mEq/h. Mereu sarea clorură."
+},
+{
+"h": "Cu edeme, ser fiziologic imposibil",
+"d": [
+"Acetazolamidă · 500 mg i.v. sau p.o., doză unică"
+],
+"n": "Doar după corectarea K⁺."
+},
+{
+"h": "Hipertensiune cu clor urinar > 20",
+"d": [
+"Spironolactonă · 25-50 mg p.o. zilnic"
+],
+"n": "Suspectează exces de mineralocorticoizi; recoltează întâi renină și aldosteron."
+}
+],
+"warn": [
+"Acetazolamidă cu K⁺ mic: hipopotasemie severă",
+"Corectarea K⁺ fără magneziu",
+"Citrat sau bicarbonat de potasiu: agravează alcaloza",
+"Hiperventilarea unui BPOC ventilat: alcaloză posthipercapnică"
+],
+"call": [
+"pH > 7,55, aritmie, convulsii sau insuficiență renală → ATI și nefrolog",
+"Vărsături în jet fără bilă → chirurg, stenoză pilorică"
+],
+"out": [
+"Gazometrie și K⁺ la 4-6 h",
+"EKG",
+"Diureză",
+"Doza de diuretic revizuită"
+],
+"kw": [
+"alcaloză",
+"vărsături",
+"diuretice",
+"clor mic",
+"crampe"
+],
+"ref": "Standard nephrology practice (AJKD Core Curriculum 2022)"
+},
+{
+"id": "058",
+"sp": "endo",
+"t": "Cetoacidoză diabetică",
+"s": "Glicemie mare, cetone și acidoză",
+"sev": "max",
+"k": [
+[
+"≥ 3 mmol/l",
+"cetone în sânge"
+],
+[
+"pH < 7,3",
+"sau HCO₃⁻ < 18 mEq/l"
+],
+[
+"Întâi K⁺",
+"înainte de insulină"
+]
+],
+"ask": [
+"Glicemie, cetone în sânge, gazometrie venoasă",
+"Potasiu: nu începe insulina fără el",
+"Creatinină, sodiu, hemogramă, EKG",
+"Declanșator: infecție, infarct, insulină omisă"
+],
+"pearl": "Insulina se oprește când dispar cetonele, nu când glicemia e normală.",
+"steps": [
+{
+"h": "Lichide",
+"d": [
+"NaCl 0,9% sau cristaloid balansat · 500-1000 ml/h i.v. în primele 2-4 h"
+],
+"n": "Apoi după volemie și Na⁺. Insuficiență cardiacă sau renală: bolusuri de 250 ml."
+},
+{
+"h": "Potasiu înainte de insulină",
+"d": [
+"K⁺ < 3,5: clorură de potasiu · 10-20 mEq/h i.v., fără insulină",
+"K⁺ 3,5-5,0: adaugă 10-20 mEq la fiecare litru",
+"K⁺ > 5,0: nimic, reverifică în 2 h"
+],
+"n": "Peste 10 mEq/h cere monitorizare EKG. Confirmă diureza."
+},
+{
+"h": "Insulină",
+"d": [
+"Insulină rapidă · 0,1 UI/kg/h i.v."
+],
+"n": "50 UI în 50 ml NaCl 0,9% (1 UI/ml)."
+},
+{
+"h": "Glicemie < 250 mg/dl (13,9 mmol/l)",
+"d": [
+"Adaugă glucoză 5-10% · 125 ml/h i.v.",
+"Scade insulina la 0,05 UI/kg/h"
+],
+"n": "Menține glicemia aproape de 200 mg/dl până dispare cetoza."
+},
+{
+"h": "Doar dacă pH < 7,0",
+"d": [
+"Bicarbonat de sodiu · 100 mEq în 400 ml apă sterilă i.v."
+],
+"n": "În 2 h, cu K⁺ verificat."
+},
+{
+"h": "Rezolvată: cetone < 0,6, pH ≥ 7,3 sau HCO₃⁻ ≥ 18",
+"d": [
+"Insulină bazală s.c."
+],
+"n": "Oprește perfuzia după 1-2 h."
+}
+],
+"warn": [
+"Insulină cu K⁺ < 3,5: aritmie fatală",
+"Oprirea perfuziei fără insulină bazală deja dată",
+"Cefalee sau somnolență sub tratament: edem cerebral"
+],
+"call": [
+"pH < 7,0, K⁺ < 3,5, comă, sarcină sau șoc → ATI"
+],
+"out": [
+"Glicemie orară",
+"K⁺ și gazometrie venoasă la 2 h, apoi la 4 h",
+"Diureză orară",
+"Factor declanșator tratat"
+],
+"kw": [
+"CAD",
+"cetone",
+"vărsături",
+"diabet zaharat tip 1",
+"Kussmaul",
+"poliurie"
+],
+"ref": "ADA/EASD consensus 2024"
+},
+{
+"id": "059",
+"sp": "endo",
+"t": "Stare hiperglicemică hiperosmolară",
+"s": "Glicemie foarte mare, deshidratare severă, cetoză puțină sau absentă",
+"sev": "max",
+"k": [
+[
+"≥ 600 mg/dl",
+"glicemie (33,3 mmol/l)"
+],
+[
+"> 300 mOsm/kg",
+"osmolalitate efectivă"
+],
+[
+"pH ≥ 7,3",
+"și HCO₃⁻ ≥ 15 mEq/l"
+]
+],
+"ask": [
+"Glicemie, cetone, gazometrie venoasă",
+"Sodiu, potasiu, creatinină",
+"Osmolalitate efectivă = 2 × Na⁺ + glicemia/18",
+"EKG și troponină",
+"Infecție, AVC, medicamente?"
+],
+"pearl": "Acestor pacienți le lipsesc 8-10 l de apă. Lichidele scad glicemia; insulina vine a doua, la jumătate de doză.",
+"steps": [
+{
+"h": "Lichide",
+"d": [
+"NaCl 0,9% sau cristaloid balansat · 500-1000 ml/h i.v. în primele 2-4 h"
+],
+"n": "Apoi după volemie și Na⁺. Vârstnici, cardiaci sau renali: bolusuri de 250 ml."
+},
+{
+"h": "Potasiu înainte de insulină",
+"d": [
+"K⁺ < 3,5: clorură de potasiu · 10-20 mEq/h i.v., fără insulină",
+"K⁺ 3,5-5,0: adaugă 10-20 mEq la fiecare litru"
+],
+"n": "Monitorizează EKG dacă > 10 mEq/h."
+},
+{
+"h": "Insulină",
+"d": [
+"Insulină rapidă · 0,05 UI/kg/h i.v."
+],
+"n": "Folosește 0,1 UI/kg/h dacă are cetoză sau acidoză semnificativă."
+},
+{
+"h": "Glicemie < 250 mg/dl (13,9 mmol/l)",
+"d": [
+"Adaugă glucoză 5-10% · 125 ml/h i.v."
+],
+"n": "Menține glicemia 200-250 mg/dl până e vigilent și osmolalitatea < 300."
+},
+{
+"h": "Previne tromboza",
+"d": [
+"Enoxaparină · 40 mg s.c. zilnic"
+],
+"n": "Dacă nu sângerează. ClCr < 30: 20-30 mg."
+}
+],
+"warn": [
+"Osmolalitate scăzută cu > 8 mOsm/kg/h sau Na⁺ cu > 10 mEq/l în 24 h: edem cerebral",
+"Insulină în doză plină înainte de lichide: colaps vascular",
+"Să ratezi infarctul, sepsisul sau AVC-ul din spate"
+],
+"call": [
+"Toate cazurile → ATI sau terapie intermediară"
+],
+"out": [
+"Glicemie orară, scădere de 90-120 mg/dl/h",
+"Na⁺, K⁺, osmolalitate la 2-4 h",
+"Diureză orară",
+"Puncte de presiune și picioare"
+],
+"kw": [
+"SHH",
+"hiperosmolar",
+"comă",
+"diabet zaharat tip 2",
+"vârstnic",
+"deshidratare"
+],
+"ref": "ADA/EASD consensus 2024, JBDS 2022"
+},
+{
+"id": "060",
+"sp": "endo",
+"t": "Cetoacidoză euglicemică (SGLT2)",
+"s": "Sub inhibitor SGLT2, stare proastă, glicemia poate părea normală",
+"sev": "max",
+"k": [
+[
+"< 200 mg/dl",
+"glicemie (11,1 mmol/l)"
+],
+[
+"≥ 3 mmol/l",
+"cetone în sânge"
+],
+[
+"Orice gliflozină",
+"indiciul"
+]
+],
+"ask": [
+"Cetone în sânge, chiar dacă glicemia e normală",
+"Gazometrie venoasă și gaură anionică",
+"Potasiu, creatinină, glicemie",
+"EKG",
+"Operație, post, vărsături, dietă săracă în carbohidrați, insulină redusă?"
+],
+"pearl": "Greață plus gliflozină = cetone în sânge. Cetonele urinare pot fi fals mici.",
+"steps": [
+{
+"h": "Oprește inhibitorul SGLT2",
+"d": []
+},
+{
+"h": "Lichide",
+"d": [
+"Cristaloid balansat sau NaCl 0,9% · 500-1000 ml/h i.v. în primele 2-4 h"
+],
+"n": "Apoi după volemie. Insuficiență cardiacă sau renală: bolusuri de 250 ml."
+},
+{
+"h": "Potasiu înainte de insulină",
+"d": [
+"K⁺ < 3,5: clorură de potasiu · 10-20 mEq/h i.v., fără insulină",
+"K⁺ 3,5-5,0: adaugă 10-20 mEq la fiecare litru"
+],
+"n": "Monitorizează EKG dacă > 10 mEq/h."
+},
+{
+"h": "Glucoză de la început",
+"d": [
+"Glucoză 10% · 125 ml/h i.v."
+],
+"n": "Începe odată cu insulina."
+},
+{
+"h": "Insulină",
+"d": [
+"Insulină rapidă · 0,1 UI/kg/h i.v."
+],
+"n": "50 UI în 50 ml NaCl 0,9%. Dacă scade glicemia: întâi mai multă glucoză, apoi 0,05 UI/kg/h."
+},
+{
+"h": "Rezolvată: cetone < 0,6, pH ≥ 7,3",
+"d": [
+"Insulină bazală s.c."
+],
+"n": "Oprește perfuzia după 1-2 h."
+}
+],
+"warn": [
+"Externare ca gastroenterită pentru că glicemia e 160",
+"Să nu dai insulină pentru că glicemia e normală: cetoza continuă",
+"Oprire precoce: medicamentul acționează zile întregi și cetoza recidivează",
+"Reluarea gliflozinei la externare"
+],
+"call": [
+"pH < 7,0, K⁺ < 3,5, sarcină sau postoperator → ATI"
+],
+"out": [
+"Glicemie orară",
+"Cetone, K⁺, gazometrie venoasă la 2-4 h",
+"Gliflozina trecută la contraindicații",
+"Știe să oprească aceste medicamente când e bolnav; cu 3-4 zile înainte de operație"
+],
+"kw": [
+"empagliflozină",
+"dapagliflozină",
+"cetoacidoză euglicemică",
+"vărsături",
+"cetone"
+],
+"ref": "ADA/EASD consensus 2024, FDA 2020"
+},
+{
+"id": "061",
+"sp": "endo",
+"t": "Hipoglicemie severă",
+"s": "Glicemie < 54 mg/dl sau are nevoie de ajutor ca să își revină",
+"sev": "max",
+"k": [
+[
+"< 54 mg/dl",
+"glicemie (3,0 mmol/l)"
+],
+[
+"15 min",
+"reverifică după fiecare doză"
+],
+[
+"24 h",
+"supraveghează dacă ia sulfoniluree"
+]
+],
+"ask": [
+"Glicemie capilară acum, înainte de CT",
+"Ce medicament, ce doză și la ce oră",
+"Creatinină și funcție hepatică",
+"Nediabetic: insulină, peptid C, cortizol înainte de glucoză, dacă nu întârzie"
+],
+"pearl": "Orice comă, convulsie sau deficit focal primește întâi o glicemie.",
+"steps": [
+{
+"h": "Treaz și înghite",
+"d": [
+"Zahăr rapid · 15-20 g p.o."
+],
+"n": "150-200 ml suc sau 4 tablete de glucoză. Repetă la 15 min până la > 70 mg/dl (3,9 mmol/l)."
+},
+{
+"h": "Somnolent, cu linie i.v.",
+"d": [
+"Glucoză 10% · 150-200 ml i.v. în 10-15 min",
+"sau glucoză 50% · 50 ml i.v. pe venă mare"
+],
+"n": "Repetă dacă e tot mică la 10 min."
+},
+{
+"h": "Fără linie i.v.",
+"d": [
+"Glucagon · 1 mg i.m. sau s.c."
+],
+"n": "Acționează în 10-15 min; slab în alcool, boală hepatică, post și sulfoniluree."
+},
+{
+"h": "Alcool sau malnutriție",
+"d": [
+"Tiamină · 200 mg i.v."
+],
+"n": "Odată cu glucoza; nu întârzia niciodată glucoza pentru ea."
+},
+{
+"h": "Menține glicemia",
+"d": [
+"Glucoză 10% · 100 ml/h i.v.",
+"Apoi o masă cu carbohidrați lenți"
+]
+},
+{
+"h": "Sulfoniluree și recidivă",
+"d": [
+"Octreotidă · 50 mcg s.c. la 6 h"
+],
+"n": "Cu glucoză. De obicei 24 h."
+}
+],
+"warn": [
+"Externarea unui pacient cu sulfoniluree după o singură valoare normală",
+"Extravazare de glucoză 50%: necroză tisulară",
+"Zahăr oral la un somnolent: aspirație"
+],
+"call": [
+"Sulfoniluree, supradozaj de insulină lentă, insuficiență renală sau recidivă → internare",
+"Nu e treaz la 30 min după glicemie normală → CT cranian, ATI"
+],
+"out": [
+"Glicemie la 15 min până e stabil, apoi din oră în oră",
+"A mâncat o masă completă",
+"Doza redusă și cauza găsită",
+"Nu singur la noapte"
+],
+"kw": [
+"zahăr mic",
+"transpirații",
+"comă",
+"insulină",
+"glibenclamid",
+"confuzie"
+],
+"ref": "ADA Standards 2025, JBDS 2023"
+},
+{
+"id": "062",
+"sp": "endo",
+"t": "Glicemie mare fără criză",
+"s": "Glicemie > 250 mg/dl, stare bună, fără cetoză",
+"sev": "mod",
+"k": [
+[
+"< 0,6 mmol/l",
+"cetone în sânge normale"
+],
+[
+"Fără vărsături",
+"și vigilent"
+],
+[
+"Nu e criză",
+"nu e nevoie de scădere rapidă"
+]
+],
+"ask": [
+"Cetone în sânge dacă > 250 mg/dl (13,9 mmol/l) și stare proastă",
+"Gazometrie venoasă dacă cetonele ≥ 1,5 mmol/l",
+"Creatinină, sodiu, potasiu",
+"HbA1c",
+"Infecție, corticoizi, doze omise, scădere în greutate?"
+],
+"pearl": "Nu există o cifră sigură de externare: exclude criza, găsește declanșatorul, repară tratamentul.",
+"steps": [
+{
+"h": "Exclude cetoacidoza și starea hiperosmolară",
+"d": []
+},
+{
+"h": "Deshidratat",
+"d": [
+"Apă oral sau NaCl 0,9% · 1000 ml i.v. în 1-2 h"
+],
+"n": "Lichidele singure scad glicemia."
+},
+{
+"h": "Corecție, dacă e tot > 300 mg/dl (16,7 mmol/l)",
+"d": [
+"Analog rapid de insulină · 0,05-0,1 UI/kg s.c."
+],
+"n": "Reverifică la 2 h. Nu repeta înainte de 4 h."
+},
+{
+"h": "Tip 2 nou, stabil",
+"d": [
+"Metformină · 500 mg p.o. la cină"
+],
+"n": "Crește săptămânal până la 1000 mg de două ori pe zi. Cere RFGe ≥ 45 la început."
+},
+{
+"h": "HbA1c > 10%, scădere în greutate sau > 300 mg/dl",
+"d": [
+"Insulină bazală · 0,1-0,2 UI/kg s.c. zilnic"
+],
+"n": "De obicei se începe cu 10 UI."
+},
+{
+"h": "Diabetic cunoscut, doze omise",
+"d": [],
+"n": "Reia azi tratamentul obișnuit."
+}
+],
+"warn": [
+"Insulină i.v. ca să arate bine cifra: hipoglicemie acasă",
+"Doze s.c. suprapuse",
+"Slab sau tânăr cu scădere în greutate: poate fi tip 1, nu trimite acasă doar cu metformină",
+"Metformină cu RFGe < 30 sau boală acută: acidoză lactică"
+],
+"call": [
+"Cetone ≥ 1,5, vărsături, suspiciune de tip 1 sau sarcină → internare sau endocrinolog în aceeași zi"
+],
+"out": [
+"Glicemia scade",
+"Glucometru și rețetă în mână",
+"Revine dacă varsă, e somnolent sau > 400 mg/dl (22,2 mmol/l)",
+"Programare în 7 zile"
+],
+"kw": [
+"zahăr mare",
+"hiperglicemie",
+"poliurie",
+"diabet nou",
+"corticoizi"
+],
+"ref": "ADA Standards 2025"
+},
+{
+"id": "063",
+"sp": "endo",
+"t": "Criză tireotoxică",
+"s": "Hipertiroidism cunoscut sau suspectat cu febră și insuficiență de organ",
+"sev": "max",
+"k": [
+[
+"≥ 45 de puncte",
+"Burch-Wartofsky: probabilă"
+],
+[
+"Febră, agitație",
+"FA rapidă, insuficiență cardiacă"
+],
+[
+"Iodul la urmă",
+"≥ 1 h după antitiroidian"
+]
+],
+"ask": [
+"TSH, T4 liber, T3: nu aștepta ca să tratezi",
+"EKG, ionogramă, glicemie, calciu",
+"Funcție hepatică, hemogramă",
+"Culturi, radiografie toracică",
+"Test de sarcină"
+],
+"pearl": "Ordinea contează: betablocant, antitiroidian, apoi iod după o oră.",
+"steps": [
+{
+"h": "Controlează frecvența cardiacă",
+"d": [
+"Propranolol · 60-80 mg p.o. la 4 h"
+],
+"n": "Insuficiență cardiacă sau instabil: esmolol 250-500 mcg/kg i.v. în 1 min, apoi 50-100 mcg/kg/min, în ATI."
+},
+{
+"h": "Blochează sinteza",
+"d": [
+"Propiltiouracil · 500-1000 mg p.o., apoi 250 mg la 4 h",
+"sau tiamazol · 20 mg p.o. la 6-8 h"
+],
+"n": "Zdrobit, pe sondă nazogastrică la nevoie."
+},
+{
+"h": "Glucocorticoid",
+"d": [
+"Hidrocortizon · 300 mg i.v., apoi 100 mg la 8 h"
+]
+},
+{
+"h": "La minimum 1 h după antitiroidian",
+"d": [
+"Iodură de potasiu saturată · 5 picături p.o. la 6 h",
+"sau Lugol · 4-8 picături p.o. la 6-8 h"
+]
+},
+{
+"h": "Răcește și susține",
+"d": [
+"Paracetamol · 1 g p.o. sau i.v. la 6 h",
+"Cristaloid balansat · 500 ml i.v., reevaluează"
+],
+"n": "Pungi cu gheață și ventilatoare. Tratează declanșatorul, adesea infecție."
+}
+],
+"warn": [
+"Iod înainte de antitiroidian: alimentează criza",
+"Aspirină sau AINS pentru febră: eliberează hormon liber",
+"Betablocant în insuficiență cardiacă cu debit mic sau astm: colaps",
+"Antitiroidian în insuficiență hepatică sau agranulocitoză: sună întâi endocrinologul"
+],
+"call": [
+"Toate cazurile → ATI și endocrinolog",
+"Fără răspuns în 24-48 h → plasmafereză sau operație"
+],
+"out": [
+"Frecvență cardiacă < 110",
+"Temperatură",
+"Glicemie și K⁺",
+"Funcție hepatică și hemogramă inițiale notate"
+],
+"kw": [
+"hipertiroidism",
+"febră",
+"tahicardie",
+"Graves-Basedow",
+"agitație",
+"fibrilație atrială"
+],
+"ref": "ATA 2016",
+"ecg": [
+[
+"FA rapidă",
+"af"
+]
+]
+},
+{
+"id": "064",
+"sp": "endo",
+"t": "Comă mixedematoasă",
+"s": "Hipotiroidian cu hipotermie, bradicardie și somnolență",
+"sev": "max",
+"k": [
+[
+"< 35 °C",
+"hipotermie"
+],
+[
+"Somnolent, lent",
+"față umflată, Na⁺ mic"
+],
+[
+"Întâi corticoid",
+"apoi levotiroxină"
+]
+],
+"ask": [
+"TSH, T4 liber, cortizol: recoltează și tratează",
+"Glicemie, sodiu, CK, creatinină",
+"Gazometrie: caută CO₂ mare",
+"EKG, radiografie toracică, culturi",
+"Cicatrice de tiroidectomie, amiodaronă, litiu?"
+],
+"pearl": "Lipsa febrei nu înseamnă lipsa infecției: acești pacienți nu pot face febră.",
+"steps": [
+{
+"h": "Cale aeriană și ventilație",
+"d": [],
+"n": "CO₂ mare sau comă: intubează devreme; edemul căii aeriene o îngreunează."
+},
+{
+"h": "Întâi glucocorticoid",
+"d": [
+"Hidrocortizon · 100 mg i.v., apoi 100 mg la 8 h"
+],
+"n": "Până excluzi insuficiența suprarenaliană."
+},
+{
+"h": "Hormon tiroidian",
+"d": [
+"Levotiroxină · 200-400 mcg i.v."
+],
+"n": "Doza mică la vârstnici, constituție mică sau cardiaci. Fără formă i.v.: pe sondă nazogastrică, doza cu endocrinologul."
+},
+{
+"h": "Din ziua 2",
+"d": [
+"Levotiroxină · 1,6 mcg/kg/zi p.o."
+],
+"n": "Dacă e i.v.: 75% din această doză."
+},
+{
+"h": "Suport",
+"d": [
+"Glucoză 10% · 150-200 ml i.v. dacă are hipoglicemie",
+"NaCl 0,9% · 500 ml i.v. dacă e hipotensiv"
+],
+"n": "Apoi noradrenalină. Doar pături."
+},
+{
+"h": "Acoperă infecția",
+"d": [
+"Ceftriaxonă · 2 g i.v. zilnic"
+],
+"n": "Ajustează după sursă."
+}
+],
+"warn": [
+"Reîncălzire externă activă: vasodilatație și șoc",
+"Levotiroxină fără hidrocortizon: criză suprarenaliană",
+"Doze mari în boala coronariană: infarct, aritmie",
+"Sedative sau opioide: stop respirator"
+],
+"call": [
+"Toate cazurile → ATI și endocrinolog"
+],
+"out": [
+"Temperatură centrală din oră în oră",
+"EKG continuu",
+"Na⁺ și glicemie la 4-6 h",
+"CO₂ repetat"
+],
+"kw": [
+"hipotiroidism",
+"comă",
+"hipotermie",
+"bradicardie",
+"umflare",
+"iarnă"
+],
+"ref": "ATA 2014",
+"ecg": [
+[
+"Bradicardie",
+"brady"
+]
+]
+},
+{
+"id": "065",
+"sp": "endo",
+"t": "Criză suprarenaliană",
+"s": "Șoc sau vărsături în insuficiența suprarenaliană sau sub corticoizi pe termen lung",
+"sev": "max",
+"k": [
+[
+"100 mg",
+"hidrocortizon, chiar acum"
+],
+[
+"Na⁺ mic, K⁺ mare",
+"tipic în boala primară"
+],
+[
+"Șoc refractar",
+"gândește-te la ea"
+]
+],
+"ask": [
+"Glicemie acum",
+"Sodiu, potasiu, creatinină",
+"Cortizol și ACTH doar dacă nu întârzie",
+"Culturi, EKG",
+"Corticoizi opriți, uitați sau vărsați?"
+],
+"pearl": "O doză inutilă de hidrocortizon nu face rău nimănui. O doză omisă ucide.",
+"steps": [
+{
+"h": "Imediat, înaintea oricărui rezultat",
+"d": [
+"Hidrocortizon · 100 mg i.v. sau i.m."
+],
+"n": "Bolus i.v. în 2-3 min."
+},
+{
+"h": "Lichide",
+"d": [
+"NaCl 0,9% · 1000 ml i.v. în prima oră"
+],
+"n": "Apoi după răspuns; de obicei 4-6 l în 24 h. Reevaluează la fiecare 500 ml la cardiaci sau vârstnici."
+},
+{
+"h": "Hipoglicemie",
+"d": [
+"Glucoză 10% · 150-200 ml i.v."
+],
+"n": "În 10-15 min, apoi reverifică."
+},
+{
+"h": "Continuă",
+"d": [
+"Hidrocortizon · 200 mg/24 h în perfuzie i.v.",
+"sau 50 mg i.v. sau i.m. la 6 h"
+],
+"n": "Perfuzie în glucoză 5% sau NaCl 0,9%."
+},
+{
+"h": "Nu ai hidrocortizon",
+"d": [
+"Metilprednisolon · 40 mg i.v."
+],
+"n": "Treci pe hidrocortizon cât mai repede."
+},
+{
+"h": "Tratează declanșatorul",
+"d": [],
+"n": "Infecție, operație, vărsături, infarct."
+}
+],
+"warn": [
+"Să aștepți cortizolul înainte să tratezi",
+"K⁺ tratat doar cu insulină: hipoglicemie; corticoidul și lichidele îl corectează",
+"Soluții hipotone: agravează hiponatremia",
+"Corectarea Na⁺ > 10 mEq/l în 24 h: demielinizare"
+],
+"call": [
+"Șoc după 1 h, comă sau aritmie → ATI",
+"Toate cazurile → endocrinolog"
+],
+"out": [
+"Tensiune arterială și glicemie din oră în oră",
+"Na⁺ și K⁺ la 4-6 h",
+"Doza orală dublată sau triplată la externare dacă e încă bolnav",
+"Card de corticoid, trusă de injecție și reguli pentru zilele de boală"
+],
+"kw": [
+"Addison",
+"hipotensiune",
+"corticoizi",
+"vărsături",
+"hiperpigmentare",
+"hiponatremie"
+],
+"ref": "Endocrine Society 2016, ESE/ES 2024"
+},
+{
+"id": "066",
+"sp": "endo",
+"t": "Criză de feocromocitom",
+"s": "Hipertensiune paroxistică severă cu cefalee, transpirații, palpitații",
+"sev": "max",
+"k": [
+[
+"3 simptome",
+"cefalee, transpirații, palpitații"
+],
+[
+"Întâi alfa",
+"betablocantul doar după"
+],
+[
+"Volum mic",
+"în ciuda tensiunii mari"
+]
+],
+"ask": [
+"EKG, troponină, ecocardiografie",
+"Glicemie, creatinină, lactat",
+"Metanefrine plasmatice sau urinare",
+"CT abdominal după stabilizare",
+"Declanșator: anestezie, corticoid, metoclopramid, betablocant?"
+],
+"pearl": "Tensiune care oscilează între extreme sau crește paradoxal după un betablocant: feocromocitom până la proba contrarie.",
+"steps": [
+{
+"h": "Alfablocare",
+"d": [
+"Fentolamină · 2-5 mg i.v. bolus"
+],
+"n": "Linie arterială. Repetă la 5-10 min până la țintă."
+},
+{
+"h": "Fără fentolamină sau e nevoie de perfuzie",
+"d": [
+"Nicardipină · 5 mg/h i.v.",
+"sau nitroprusiat · 0,25-0,5 mcg/kg/min i.v."
+],
+"n": "Nicardipină: crește cu 2,5 mg/h la 5-15 min, maximum 15 mg/h."
+},
+{
+"h": "Adaugă dacă e refractară sau cu aritmie",
+"d": [
+"Sulfat de magneziu · 4 g i.v. în 15-20 min"
+],
+"n": "Apoi 1-2 g/h; verifică reflexele. Evită în insuficiență renală."
+},
+{
+"h": "Reface volumul",
+"d": [
+"Cristaloid balansat · 500 ml i.v."
+],
+"n": "Reevaluează; prudență în edem pulmonar."
+},
+{
+"h": "Tahiaritmie, doar după alfablocare",
+"d": [
+"Esmolol · 500 mcg/kg i.v. în 1 min, apoi 50 mcg/kg/min"
+]
+},
+{
+"h": "Stabil: alfablocare orală",
+"d": [
+"Doxazosin · 1-2 mg p.o. zilnic"
+],
+"n": "Titrează cu endocrinologul."
+}
+],
+"warn": [
+"Întâi betablocant, inclusiv labetalol: alfa fără opoziție, criza se agravează",
+"Metoclopramid, glucocorticoizi, glucagon: declanșează eliberarea",
+"Biopsia unei mase suprarenaliene fără metanefrine",
+"Operație de urgență înainte de alfablocare"
+],
+"call": [
+"Toate cazurile → ATI, endocrinolog, anestezist cu experiență",
+"Șoc cardiogen → centru cu suport mecanic"
+],
+"out": [
+"Presiune arterială la 5 min",
+"EKG și troponină repetate",
+"Glicemie: hipoglicemie după blocare",
+"Metanefrine trimise; alfablocant oral planificat"
+],
+"kw": [
+"feocromocitom",
+"hipertensiune paroxistică",
+"transpirații",
+"durere de cap",
+"masă suprarenaliană"
+],
+"ref": "Endocrine Society 2014, ESC 2024"
+},
+{
+"id": "067",
+"sp": "renal",
+"t": "Injurie renală acută",
+"s": "Creatinina crește sau diureza scade în ore până la zile",
+"sev": "high",
+"k": [
+[
+"+0,3 mg/dl",
+"în 48 h (26 micromol/l)"
+],
+[
+"≥ 1.5 ×",
+"valoarea de bază în 7 zile"
+],
+[
+"< 0,5 ml/kg/h",
+"diureză timp de 6 h"
+]
+],
+"ask": [
+"Întâi K⁺ și EKG",
+"Creatinină, uree, gazometrie",
+"Sumar de urină cu sediment",
+"Ecografie vezicală, apoi renală",
+"AINS, IECA, contrast, diuretice?"
+],
+"pearl": "Trei întrebări: e deshidratat, e blocat, e rinichiul? Pe cel blocat îl rezolvi în noaptea asta.",
+"steps": [
+{
+"h": "Tratează hiperpotasemia dacă există",
+"d": [],
+"n": "Vezi protocolul de hiperpotasemie."
+},
+{
+"h": "Blocat? Sondează",
+"d": [],
+"n": "Vezică > 300 ml. Hidronefroză: ecografie în 24 h; în 6 h dacă e infectată."
+},
+{
+"h": "Deshidratat",
+"d": [
+"Cristaloid balansat · 500 ml i.v. în 15-30 min"
+],
+"n": "Repetă cât timp răspunde; oprește la orice semn de supraîncărcare."
+},
+{
+"h": "Supraîncărcat",
+"d": [
+"Furosemid · 40-80 mg i.v."
+],
+"n": "Până la 1-1,5 mg/kg în boala renală cronică. Doar pentru supraîncărcare, nu ca să tratezi injuria renală."
+},
+{
+"h": "Oprește și ajustează",
+"d": [],
+"n": "Oprește AINS, IECA/sartan, metformină, SGLT2, aminoglicozide. Recalculează fiecare doză."
+},
+{
+"h": "Sânge și proteine în urină",
+"d": [],
+"n": "Suspectează glomerulonefrită: nefrolog în aceeași zi."
+}
+],
+"warn": [
+"Lichide de rutină la un oliguric cu congestie: edem pulmonar",
+"Furosemid ca să forțezi diureza la un deshidratat",
+"Enoxaparină, digoxină sau gabapentin în doză plină: acumulare",
+"Să amâni de teamă un CT cu contrast esențial"
+],
+"call": [
+"K⁺ ≥ 6,5 sau pH < 7,15 sub tratament, supraîncărcare refractară, uremie → dializă de urgență",
+"Creatinină ≥ 3 × valoarea de bază sau hematurie cu proteinurie → nefrolog",
+"Obstrucție infectată → urolog acum"
+],
+"out": [
+"Diureză orară",
+"K⁺ și creatinină la 6-12 h",
+"Bilanț hidric",
+"Nefrotoxicele scoase din foaie"
+],
+"kw": [
+"insuficiență renală",
+"oligurie",
+"creatinină",
+"anurie",
+"rinichi"
+],
+"ref": "KDIGO 2012, NICE NG148"
+},
+{
+"id": "068",
+"sp": "renal",
+"t": "Când faci dializă de urgență",
+"s": "Complicație renală amenințătoare de viață pe care medicamentele nu o rezolvă",
+"sev": "max",
+"k": [
+[
+"K⁺ ≥ 6,5",
+"în ciuda tratamentului"
+],
+[
+"pH < 7,15",
+"în ciuda tratamentului"
+],
+[
+"Edem pulmonar",
+"fără răspuns la diuretic"
+]
+],
+"ask": [
+"EKG și K⁺",
+"Gazometrie, uree, creatinină",
+"Radiografie toracică sau ecografie pulmonară",
+"Concentrații: litiu, salicilat, metanol",
+"Coagulare și trombocite înainte de cateter"
+],
+"pearl": "Indicația e complicația, nu valoarea creatininei.",
+"steps": [
+{
+"h": "Parcurge lista: A E I O U",
+"d": [],
+"n": "Acidoză, electroliți, intoxicație, supraîncărcare, uremie (pericardită, encefalopatie, sângerare)."
+},
+{
+"h": "Sună nefrologul înainte de punte",
+"d": [],
+"n": "Dializa pornește în 1-2 h."
+},
+{
+"h": "Punte: hiperpotasemie",
+"d": [
+"Calciu gluconic 10% · 30 ml i.v. în 10 min",
+"Insulină rapidă · 10 UI i.v. + glucoză 25 g",
+"Salbutamol nebulizat · 10-20 mg"
+],
+"n": "Repetă calciul dacă persistă modificările EKG."
+},
+{
+"h": "Punte: edem pulmonar",
+"d": [
+"CPAP sau BiPAP",
+"Nitroglicerină · 10-20 mcg/min i.v., titrează până la 200 mcg/min"
+],
+"n": "Dacă TAs > 100 mmHg. Furosemid 80 mg i.v. dacă are ceva diureză."
+},
+{
+"h": "Punte: acidoză pH < 7,15",
+"d": [
+"Bicarbonat de sodiu · 50-100 mEq i.v. în 30-60 min"
+],
+"n": "Doar dacă nu e supraîncărcat și ventilează bine."
+},
+{
+"h": "Sângerare uremică",
+"d": [
+"Desmopresină · 0,3 mcg/kg i.v."
+],
+"n": "În 50 ml NaCl 0,9% în 30 min."
+}
+],
+"warn": [
+"Să aștepți ca ureea să ajungă la o cifră când K⁺ e 7",
+"Succinilcolină cu K⁺ mare: folosește rocuroniu",
+"Pericardită cu revărsat: exclude tamponada, evită heparina"
+],
+"call": [
+"Orice criteriu de mai sus → nefrolog și ATI acum",
+"Fără dializă în spital → transferă cu puntea în curs, monitor și calciu la îndemână"
+],
+"out": [
+"EKG la 30-60 min",
+"K⁺ la 1-2 h",
+"Ora transferului și contactul notate"
+],
+"kw": [
+"dializă",
+"anurie",
+"uremie",
+"litiu",
+"supraîncărcare volemică",
+"pericardită"
+],
+"ref": "KDIGO 2012, UKKA 2023, EXTRIP"
+},
+{
+"id": "069",
+"sp": "renal",
+"t": "Colică renală",
+"s": "Durere bruscă din flanc spre inghinal, pacient agitat",
+"sev": "mod",
+"k": [
+[
+"Neliniștit",
+"în peritonită stă nemișcat"
+],
+[
+"Febră",
+"urgență: calcul infectat"
+],
+[
+"> 60 de ani",
+"exclude anevrismul de aortă"
+]
+],
+"ask": [
+"Sumar de urină",
+"Creatinină, hemogramă",
+"Test de sarcină",
+"Ecografie la pat: hidronefroză, aortă",
+"CT nativ cu doză mică la prim episod, febră sau dubiu"
+],
+"pearl": "Prima colică după 60 e anevrism până ai văzut aorta.",
+"steps": [
+{
+"h": "Prima linie",
+"d": [
+"Ketorolac · 15 mg i.v.",
+"sau diclofenac · 75 mg i.m."
+],
+"n": "Evită în insuficiență renală, sarcină, ulcer activ."
+},
+{
+"h": "Adaugă sau înlocuiește",
+"d": [
+"Paracetamol · 1 g i.v. în 15 min"
+],
+"n": "Prima alegere în sarcină."
+},
+{
+"h": "Tot cu durere la 30 min",
+"d": [
+"Morfină · 0,05-0,1 mg/kg i.v. lent"
+],
+"n": "Titrează 2-3 mg la 5 min."
+},
+{
+"h": "Vărsături",
+"d": [
+"Ondansetron · 4 mg i.v. în 2-5 min"
+],
+"n": "Lichide doar dacă e deshidratat: hidratarea forțată nu ajută."
+},
+{
+"h": "Febră sau sepsis cu obstrucție",
+"d": [
+"Ceftriaxonă · 2 g i.v."
+],
+"n": "Plus drenaj urgent prin stent sau nefrostomie."
+},
+{
+"h": "Acasă, calcul distal 5-10 mm",
+"d": [
+"Tamsulosin · 0,4 mg p.o. zilnic, până la 4 săptămâni",
+"Ibuprofen · 400-600 mg p.o. la 8 h, 3-5 zile"
+]
+}
+],
+"warn": [
+"Lipsa sângelui în urină nu exclude calculul",
+"Doar antibiotic la rinichi infectat obstruat: șoc septic",
+"AINS cu rinichi unic sau insuficient",
+"Să ratezi torsiunea, sarcina ectopică sau anevrismul"
+],
+"call": [
+"Febră, rinichi unic, anurie, creatinină în creștere → urolog acum",
+"Durere necontrolată sau calcul > 10 mm → urolog, internare"
+],
+"out": [
+"Durere controlată cu medicație orală",
+"Creatinina cunoscută",
+"Revine dacă are febră, nu urinează, varsă",
+"Urolog în 1-2 săptămâni"
+],
+"kw": [
+"piatră la rinichi",
+"durere în flanc",
+"hematurie",
+"colică",
+"zonă inghinală"
+],
+"ref": "EAU 2024, NICE NG118"
+},
+{
+"id": "070",
+"sp": "renal",
+"t": "Retenție acută de urină",
+"s": "Imposibilitate dureroasă de a urina, cu vezica plină",
+"sev": "mod",
+"k": [
+[
+"> 300 ml",
+"la ecografia vezicală"
+],
+[
+"Sondă acum",
+"tratamentul"
+],
+[
+"Picioare slăbite",
+"gândește-te la măduvă"
+]
+],
+"ask": [
+"Ecografie vezicală",
+"Sumar de urină și urocultură",
+"Creatinină, K⁺",
+"Sensibilitate perineală, tonus anal, forță la picioare",
+"Anticolinergic, opioid, decongestionant?"
+],
+"pearl": "Vârstnic agitat și confuz: fă ecografie de vezică înainte să sedezi.",
+"steps": [
+{
+"h": "Gel analgezic",
+"d": [
+"Lidocaină gel 2% · 10-20 ml intrauretral"
+],
+"n": "Așteaptă 5 min."
+},
+{
+"h": "Sondează",
+"d": [
+"Foley 14-16 Fr"
+],
+"n": "Prostată mare: 16-18 Fr cu vârf Tiemann. Cheaguri: 3 căi, 22-24 Fr. Umflă balonașul doar când curge urina."
+},
+{
+"h": "Golește complet",
+"d": [],
+"n": "Nu e nevoie să clampezi. Notează volumul în primele 15 min."
+},
+{
+"h": "Bărbat cu prostata mărită",
+"d": [
+"Tamsulosin · 0,4 mg p.o. zilnic"
+],
+"n": "Începe acum; probă fără sondă în 2-3 zile."
+},
+{
+"h": "Urină > 200 ml/h timp de 2 h sau mai mult",
+"d": [
+"NaCl 0,9% · înlocuiește i.v. jumătate din diureza orară"
+],
+"n": "Diureză postobstructivă: internează, K⁺ și Na⁺ la 6 h."
+},
+{
+"h": "Sonda nu trece",
+"d": [],
+"n": "Maximum 2 încercări blânde. Apoi urolog sau cistostomie suprapubiană ecoghidată."
+}
+],
+"warn": [
+"Sondă forțată sau sânge la meat după traumatism: leziune uretrală, nu sonda",
+"Să ratezi coada de cal: RMN azi",
+"Antibiotic fără infecție",
+"Prostatită acută: suprapubian poate fi mai sigur, sună urologul"
+],
+"call": [
+"Sondaj eșuat, cheaguri, prostatită sau traumatism uretral → urolog",
+"Deficit neurologic → RMN și chirurgie spinală acum"
+],
+"out": [
+"Volumul drenat notat",
+"Creatinina cunoscută",
+"Medicamentul vinovat oprit",
+"Știe să folosească punga de picior; dată pentru scoaterea sondei"
+],
+"kw": [
+"nu poate urina",
+"prostată",
+"vezică",
+"sondă urinară",
+"durere suprapubiană"
+],
+"ref": "EAU 2024, AUA 2023, NICE CG97"
+},
+{
+"id": "071",
+"sp": "renal",
+"t": "Rabdomioliză",
+"s": "Distrugere musculară cu CK > 5 ori normalul",
+"sev": "high",
+"k": [
+[
+"> 1000 U/l",
+"CK: diagnostic"
+],
+[
+"> 5000 U/l",
+"rinichi în pericol"
+],
+[
+"Urină ca cola",
+"sânge pe bandeletă, fără hematii"
+]
+],
+"ask": [
+"Întâi K⁺ și EKG",
+"CK, creatinină, gazometrie",
+"Calciu, fosfat, acid uric",
+"Sumar de urină",
+"Strivire, imobilizare lungă, statină, droguri, efort, căldură?"
+],
+"pearl": "Bandeletă pozitivă pentru sânge fără hematii la microscop = mioglobină.",
+"steps": [
+{
+"h": "Hiperpotasemie",
+"d": [],
+"n": "Tratează întâi asta: ucide în primele ore."
+},
+{
+"h": "Lichide devreme",
+"d": [
+"Cristaloid balansat sau NaCl 0,9% · 1 l/h i.v. în primele 2 h"
+],
+"n": "Redu și reevaluează din oră în oră la vârstnici, cardiaci sau anurici."
+},
+{
+"h": "Apoi titrează după diureză",
+"d": [
+"Cristaloid balansat sau NaCl 0,9% · 200-500 ml/h i.v."
+],
+"n": "Țintă diureză 200-300 ml/h până CK scade sub 5000 U/l. Sondă urinară."
+},
+{
+"h": "Membru tensionat, dureros",
+"d": [],
+"n": "Sindrom de compartiment: chirurg acum pentru fasciotomie."
+},
+{
+"h": "Calciu mic",
+"d": [],
+"n": "Tratează doar la tetanie, QT lung sau hiperpotasemie: crește apoi la loc."
+},
+{
+"h": "Oprește cauza",
+"d": [],
+"n": "Statină, AINS, stimulant; răcește dacă e hipertermic."
+}
+],
+"warn": [
+"Lichide turnate într-un anuric: edem pulmonar",
+"Bicarbonat, manitol sau furosemid de rutină: fără beneficiu dovedit",
+"Un singur CK precoce: vârful e la 24-72 h",
+"Să uiți sindromul de compartiment după imobilizare lungă"
+],
+"call": [
+"Anurie, K⁺ sau acidoză refractare, supraîncărcare → nefrolog pentru dializă",
+"CK > 5000, creatinină în creștere sau strivire → internare, ATI dacă e instabil"
+],
+"out": [
+"Diureză orară",
+"K⁺ la 4-6 h",
+"CK și creatinină la 12-24 h",
+"Membre reexaminate"
+],
+"kw": [
+"CK",
+"urină închisă",
+"durere musculară",
+"strivire",
+"imobilizare lungă",
+"statină"
+],
+"ref": "AAST 2022"
+},
+{
+"id": "072",
+"sp": "renal",
+"t": "Pacient dializat în UPU",
+"s": "Orice problemă acută la un pacient dializat",
+"sev": "high",
+"k": [
+[
+"Întâi K⁺",
+"oricare ar fi acuza"
+],
+[
+"Ultima ședință",
+"cât a durat, greutatea scoasă"
+],
+[
+"Brațul cu fistulă",
+"fără manșetă, fără ace"
+]
+],
+"ask": [
+"EKG la sosire",
+"K⁺, gazometrie, glicemie, hemogramă",
+"Ultima ședință, greutate uscată, ședințe ratate",
+"Freamăt pe fistulă sau orificiul cateterului"
+],
+"pearl": "Dispneea la dializat e volum până la proba contrarie. Slăbiciunea e potasiu.",
+"steps": [
+{
+"h": "Modificări EKG sau K⁺ ≥ 6",
+"d": [
+"Calciu gluconic 10% · 30 ml i.v. în 10 min",
+"Insulină rapidă · 5-10 UI i.v. + glucoză 25 g",
+"Salbutamol nebulizat · 10-20 mg"
+],
+"n": "Organizează dializa acum."
+},
+{
+"h": "Edem pulmonar",
+"d": [
+"CPAP sau BiPAP",
+"Nitroglicerină · 0,4 mg sublingual la 5 min sau 10-20 mcg/min i.v."
+],
+"n": "Dacă TAs > 100 mmHg. Apoi dializă de urgență."
+},
+{
+"h": "Febră cu cateter",
+"d": [
+"Vancomicină · 25 mg/kg i.v. (maximum 3 g)",
+"Cefepim · 2 g i.v."
+],
+"n": "După culturi din cateter și din venă. Vancomicină ≤ 1 g/h."
+},
+{
+"h": "Sângerare din fistulă",
+"d": [
+"Protamină · 1 mg la 100 UI de heparină recentă i.v. lent (maximum 50 mg)"
+],
+"n": "Presiune cu vârful degetelor 15-20 min. Protamină dacă a primit heparină în ultimele 2-3 h."
+},
+{
+"h": "Hipotensiune",
+"d": [
+"NaCl 0,9% · 250 ml i.v."
+],
+"n": "Reevaluează. Gândește-te la sepsis, tamponadă, hemoragie, infarct."
+},
+{
+"h": "Dializă peritoneală, lichid tulbure",
+"d": [],
+"n": "Numărătoare și cultură. > 100 celule/mm³ cu > 50% neutrofile: antibiotic intraperitoneal."
+}
+],
+"warn": [
+"Litri de lichide din reflex",
+"Enoxaparină, morfină, gabapentin, magneziu în doze obișnuite: se acumulează",
+"Să ignori troponina: uită-te la variație"
+],
+"call": [
+"K⁺ ≥ 6,5, edem pulmonar, ședințe ratate → dializă acum",
+"Sângerare din fistulă > 20 min, ulcer sau freamăt absent → chirurgie vasculară"
+],
+"out": [
+"K⁺ și glicemie după tratament",
+"Freamăt prezent",
+"Ședința următoare confirmată"
+],
+"kw": [
+"hemodializă",
+"fistulă",
+"sondă urinară",
+"ședință ratată",
+"dializă peritoneală"
+],
+"ref": "UKKA 2023, KDOQI 2019, ISPD 2022",
+"ecg": [
+[
+"T ascuțit",
+"peakedT"
+]
+]
+},
+{
+"id": "073",
+"sp": "renal",
+"t": "Hematurie macroscopică cu cheaguri",
+"s": "Sânge vizibil în urină cu cheaguri, risc de retenție",
+"sev": "high",
+"k": [
+[
+"Cheaguri",
+"origine vezicală, pot bloca"
+],
+[
+"3 căi, 22-24 Fr",
+"sonda potrivită"
+],
+[
+"Nedureroasă",
+"cancer până la excludere"
+]
+],
+"ask": [
+"Hemodinamică, hemogramă, grup sanguin",
+"Creatinină, coagulare",
+"Sumar de urină și urocultură",
+"Ecografie vezicală și renală",
+"Anticoagulante, traumatism, operație urologică recentă?"
+],
+"pearl": "Irigarea continuă nu scoate cheagurile: spală-le întâi manual.",
+"steps": [
+{
+"h": "Instabilă",
+"d": [
+"Cristaloid balansat · 500 ml i.v.",
+"Masă eritrocitară dacă Hb < 7 g/dl"
+],
+"n": "Prag 8 g/dl în boala cardiacă; nu îl aștepta dacă sângerează abundent."
+},
+{
+"h": "Sondă cu 3 căi",
+"d": [
+"Lidocaină gel 2% · 10-20 ml",
+"Foley cu 3 căi, 22-24 Fr"
+]
+},
+{
+"h": "Spălare manuală",
+"d": [
+"NaCl 0,9% · seringi de 50-60 ml"
+],
+"n": "Împinge și aspiră până nu mai ies cheaguri."
+},
+{
+"h": "Apoi irigare continuă",
+"d": [
+"NaCl 0,9% · pungi de 3 l, ritm cât urina să rămână roz deschis"
+],
+"n": "Măsoară intrările și ieșirile din oră în oră."
+},
+{
+"h": "Anticoagulat",
+"d": [],
+"n": "Oprește doza. Antagonizează dacă e instabil: vezi protocolul de antagonizare."
+},
+{
+"h": "Infecție",
+"d": [
+"Ceftriaxonă · 1-2 g i.v. zilnic"
+],
+"n": "Febră sau sumar de urină pozitiv."
+}
+],
+"warn": [
+"Sondă subțire: se blochează în câteva minute",
+"Irigare cu evacuarea blocată: ruptură de vezică",
+"Să dai vina pe anticoagulant: tumorile sângerează sub el, investighează oricum",
+"Acid tranexamic de rutină: cheagurile pot obstrua ureterele"
+],
+"call": [
+"Cheaguri care nu se evacuează, șoc sau din nou retenție → urolog acum",
+"Traumatism sau nefrectomie parțială recentă → angio-CT"
+],
+"out": [
+"Ieșiri ≥ intrări",
+"Urină roz deschis",
+"Hb la 6 h",
+"Cistoscopie și uro-CT programate"
+],
+"kw": [
+"sânge în urină",
+"cheaguri",
+"cancer de vezică",
+"retenție",
+"anticoagulante"
+],
+"ref": "EAU 2024, AABB 2023"
+}
+]

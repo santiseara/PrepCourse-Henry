@@ -1,0 +1,2444 @@
+[
+{
+"id": "021",
+"sp": "pneumo",
+"t": "Zaostrzenie astmy, umiarkowane do ciężkiego",
+"s": "Świsty i duszność, nadal mówi i jest przytomny",
+"sev": "high",
+"k": [
+[
+"PEF ≤ 50%",
+"ciężkie zaostrzenie"
+],
+[
+"93-95%",
+"docelowe SpO₂"
+],
+[
+"Do 1 h",
+"steroid ogólnie"
+]
+],
+"ask": [
+"PEF przed leczeniem i po nim",
+"SpO₂, częstość oddechów, tętno, dodatkowe mięśnie oddechowe",
+"Gazometria przy PEF < 50% lub braku odpowiedzi",
+"RTG klatki tylko przy gorączce, asymetrii lub słabej odpowiedzi",
+"K⁺ przy powtarzanym salbutamolu"
+],
+"pearl": "Prawidłowe PaCO₂ u duszącego się astmatyka nie uspokaja: oznacza wyczerpanie.",
+"steps": [
+{
+"h": "Tlen",
+"d": [
+"Miareczkować do SpO₂ 93-95%"
+]
+},
+{
+"h": "Lek rozszerzający oskrzela co 20 min, 3 serie",
+"d": [
+"Salbutamol · 4-10 wdechów przez komorę",
+"lub Salbutamol w nebulizacji · 2,5-5 mg"
+],
+"n": "Potem co 1-4 h według odpowiedzi."
+},
+{
+"h": "Ciężkie: dodać do każdej serii",
+"d": [
+"Ipratropium w nebulizacji · 0,5 mg"
+],
+"n": "Lub 4-8 wdechów po 20 mcg. Pierwsze 3 serie."
+},
+{
+"h": "Steroid w pierwszej godzinie",
+"d": [
+"Prednizon · 40-50 mg p.o."
+],
+"n": "Nie może połykać: hydrokortyzon 100 mg i.v. co 6 h lub metyloprednizolon 40 mg i.v."
+},
+{
+"h": "Nadal ciężkie po 1 h",
+"d": [
+"Siarczan magnezu · 2 g i.v. w 20 min"
+],
+"n": "W 100 ml 0,9% NaCl. Monitorować ciśnienie."
+},
+{
+"h": "Dom, jeśli PEF > 60-80%, SpO₂ > 94% bez tlenu",
+"d": [
+"Prednizon · 40-50 mg p.o. raz na dobę przez 5-7 dni",
+"Wziewny glikokortykosteroid z formoterolem"
+]
+}
+],
+"warn": [
+"Wypis z samym salbutamolem, bez wziewnego glikokortykosteroidu",
+"Sedacja pobudzonego astmatyka: pobudzenie to hipoksja",
+"Rutynowe antybiotyki lub aminofilina i.v.",
+"Zaufanie do „cichej klatki”"
+],
+"call": [
+"Senność, cicha klatka, SpO₂ < 92% na tlenie lub rosnące PaCO₂ → astma zagrażająca życiu, OIT"
+],
+"out": [
+"PEF 1 h po ostatniej dawce",
+"Sprawdzono technikę inhalacji",
+"Pisemny plan działania",
+"Kontrola za 2-7 dni"
+],
+"kw": [
+"świsty",
+"skurcz oskrzeli",
+"brak tchu",
+"szczytowy przepływ wydechowy"
+],
+"ref": "GINA 2025, BTS/SIGN 2019"
+},
+{
+"id": "022",
+"sp": "pneumo",
+"t": "Astma zagrażająca życiu",
+"s": "Cicha klatka, wyczerpanie, senność, SpO₂ < 92%",
+"sev": "max",
+"k": [
+[
+"PEF < 33%",
+"lub nie może dmuchnąć"
+],
+[
+"PaCO₂ ≥ 45",
+"mmHg: NZK jest blisko"
+],
+[
+"6-10/min",
+"częstość respiratora"
+]
+],
+"ask": [
+"Gazometria krwi tętniczej",
+"Przyłóżkowe RTG klatki lub USG: odma",
+"K⁺, glikemia, mleczany",
+"EKG i ciągłe monitorowanie"
+],
+"pearl": "Hipotensja po intubacji to pułapka powietrzna, dopóki nie udowodniono inaczej: rozłączyć i pozwolić klatce się opróżnić.",
+"steps": [
+{
+"h": "Tlen w wysokim przepływie + ciągła nebulizacja",
+"d": [
+"Salbutamol w nebulizacji · 10-15 mg w 1 h",
+"Ipratropium w nebulizacji · 0,5 mg co 20 min x 3"
+],
+"n": "Potem ipratropium co 4-6 h."
+},
+{
+"h": "Steroid i magnez",
+"d": [
+"Hydrokortyzon · 100 mg i.v. co 6 h",
+"Siarczan magnezu · 2 g i.v. w 20 min"
+],
+"n": "Magnez w 100 ml 0,9% NaCl, jednorazowo."
+},
+{
+"h": "Brak przepływu powietrza lub możliwa anafilaksja",
+"d": [
+"Adrenalina · 0,5 mg i.m. w udo"
+],
+"n": "0,5 ml roztworu 1 mg/ml. W razie potrzeby powtórzyć po 5-15 min."
+},
+{
+"h": "Płyny",
+"d": [
+"Krystaloid zbilansowany · 500 ml i.v."
+],
+"n": "Przed intubacją: PEEP i leki sedujące obniżają ciśnienie."
+},
+{
+"h": "Wyczerpanie lub zaburzenia świadomości: intubować",
+"d": [
+"Ketamina · 1-2 mg/kg i.v.",
+"Rokuronium · 1,2 mg/kg i.v."
+],
+"n": "Największa rurka, najbardziej doświadczony operator."
+},
+{
+"h": "Wentylować powoli",
+"d": [],
+"n": "VT 6-8 ml/kg należnej masy, częstość 6-10, I:E 1:4 lub dłużej, PEEP 0-5, plateau < 30 cmH₂O. Akceptować wysokie PaCO₂, jeśli pH > 7,15-7,2."
+}
+],
+"warn": [
+"Szybkie wentylowanie workiem po intubacji: odma i NZK",
+"Sedacja bez zabezpieczonych dróg oddechowych",
+"NIV opóźniająca konieczną intubację",
+"Zapomnienie o odmie prężnej przy nagłej zapaści"
+],
+"call": [
+"Każdy przypadek → OIT i anestezjolog natychmiast",
+"Oporna hiperkapnia lub hipoksemia → ośrodek ECMO"
+],
+"out": [
+"Ciśnienie plateau i auto-PEEP",
+"Gazometria po 30 min",
+"Sprawdzono K⁺",
+"RTG klatki po założeniu rurki"
+],
+"kw": [
+"stan astmatyczny",
+"cicha klatka",
+"astma bliska zgonu",
+"wyczerpanie"
+],
+"ref": "GINA 2025, BTS/SIGN 2019"
+},
+{
+"id": "023",
+"sp": "pneumo",
+"t": "Zaostrzenie POChP",
+"s": "Nasilenie duszności, kaszlu lub plwociny w < 14 dni",
+"sev": "high",
+"k": [
+[
+"88-92%",
+"docelowe SpO₂"
+],
+[
+"pH ≤ 7,35",
+"z wysokim PaCO₂: NIV"
+],
+[
+"5 dni",
+"prednizon 40 mg"
+]
+],
+"ask": [
+"Gazometria (żylna wystarcza do przesiewu)",
+"RTG klatki: zapalenie płuc, odma, obrzęk",
+"EKG, morfologia, K⁺, kreatynina",
+"Myśleć o ZP i niewydolności serca przy nietypowym obrazie"
+],
+"pearl": "U pacjenta retencjonującego CO₂ nebulizować powietrzem, nie tlenem; tlen podawać przez wąsy.",
+"steps": [
+{
+"h": "Tlen kontrolowany",
+"d": [
+"Venturi 24-28%",
+"lub Wąsy tlenowe · 1-2 l/min"
+],
+"n": "Powtórzyć gazometrię po 30-60 min."
+},
+{
+"h": "Leki rozszerzające oskrzela",
+"d": [
+"Salbutamol w nebulizacji · 2,5-5 mg",
+"Ipratropium w nebulizacji · 0,5 mg"
+],
+"n": "Co 20 min do 3 razy, potem co 4-6 h."
+},
+{
+"h": "Steroid",
+"d": [
+"Prednizon · 40 mg p.o. raz na dobę przez 5 dni"
+],
+"n": "Nie może połykać: metyloprednizolon 40 mg i.v. raz na dobę."
+},
+{
+"h": "Ropna plwocina lub na NIV: antybiotyk",
+"d": [
+"Amoksycylina z klawulanianem · 875/125 mg p.o. co 12 h",
+"lub Doksycyklina · 100 mg p.o. co 12 h"
+],
+"n": "≤ 5 dni. Alternatywa: azytromycyna 500 mg p.o. raz na dobę przez 3 dni."
+},
+{
+"h": "pH ≤ 7,35 i PaCO₂ > 45 mmHg: NIV",
+"d": [
+"BiPAP · IPAP 10-12 / EPAP 4-5 cmH₂O"
+],
+"n": "IPAP szybko zwiększyć do 15-20 według tolerancji. Gazometria po 1 h."
+}
+],
+"warn": [
+"Duży przepływ tlenu z celem 98%: narkoza CO₂",
+"Nagłe odstawienie tlenu w hiperkapnii: ciężka hipoksemia",
+"Benzodiazepiny na niepokój",
+"Steroid dłużej niż 5-7 dni"
+],
+"call": [
+"pH < 7,25, śpiączka lub brak poprawy po 1-2 h NIV → OIT, intubacja"
+],
+"out": [
+"Docelowe SpO₂ wpisane w kartę",
+"Powtórzono gazometrię",
+"Sprawdzono inhalatory i technikę",
+"Kontrola w ciągu 1-4 tygodni"
+],
+"kw": [
+"przewlekłe zapalenie oskrzeli",
+"rozedma",
+"hiperkapnia",
+"duszność",
+"palacz"
+],
+"ref": "GOLD 2025, ERS/ATS 2017 NIV, BTS 2017 Oxygen"
+},
+{
+"id": "024",
+"sp": "pneumo",
+"t": "Zatorowość płucna, pacjent stabilny",
+"s": "Potwierdzona lub prawdopodobna ZP z SBP ≥ 90",
+"sev": "high",
+"k": [
+[
+"sPESI 0",
+"rozważyć leczenie w domu"
+],
+[
+"Wiek × 10",
+"ng/ml FEU, próg D-dimeru > 50 lat"
+],
+[
+"< 90 mmHg",
+"SBP: protokół dużego ryzyka"
+]
+],
+"ask": [
+"Skala Wellsa; PERC przy bardzo małym podejrzeniu",
+"D-dimer, jeśli ZP mało prawdopodobna; angio-TK, jeśli prawdopodobna",
+"Troponina, BNP, kreatynina, morfologia",
+"Echo lub TK: stosunek RV/LV",
+"USG żył nóg, jeśli TK niemożliwe"
+],
+"pearl": "Duże podejrzenie, małe ryzyko krwawienia: lek przeciwkrzepliwy przed TK.",
+"steps": [
+{
+"h": "Tlen przy SpO₂ < 90%",
+"d": []
+},
+{
+"h": "Lek przeciwkrzepliwy od razu: wybrać jeden",
+"d": [
+"Enoksaparyna · 1 mg/kg s.c. co 12 h",
+"lub Apiksaban · 10 mg p.o. co 12 h przez 7 dni",
+"lub Rywaroksaban · 15 mg p.o. co 12 h przez 21 dni"
+],
+"n": "Potem apiksaban 5 mg co 12 h lub rywaroksaban 20 mg raz na dobę. Rywaroksaban z posiłkiem. Enoksaparyna raz na dobę przy CrCl < 30."
+},
+{
+"h": "Niewydolność nerek lub możliwa tromboliza",
+"d": [
+"Heparyna · 80 j./kg i.v., potem 18 j./kg/h"
+],
+"n": "25 000 j. w 250 ml (100 j./ml). APTT lub anty-Xa po 6 h."
+},
+{
+"h": "Klasyfikacja",
+"d": [],
+"n": "sPESI 0, prawidłowa RV i troponina → dom, jeśli ma opiekę. Dysfunkcja RV + troponina → łóżko monitorowane; tromboliza tylko przy pogorszeniu."
+},
+{
+"h": "Czas trwania",
+"d": [],
+"n": "Co najmniej 3 miesiące."
+}
+],
+"warn": [
+"Rutynowa tromboliza u stabilnego: duże krwawienie",
+"D-dimer przy dużym prawdopodobieństwie",
+"DOAC w ciąży (podać HDCz) lub zespole antyfosfolipidowym (podać warfarynę)",
+"Duże bolusy płynów przy poszerzonej RV"
+],
+"call": [
+"Dysfunkcja RV z troponiną → zespół ds. ZP",
+"SBP < 90 lub rosnące mleczany → ZP dużego ryzyka"
+],
+"out": [
+"Pierwsza dawka podana, godzina zapisana",
+"Zapisano sPESI",
+"Czynność nerek i płytki",
+"Kontrola po 1 tygodniu i 3 miesiącach"
+],
+"kw": [
+"ZP",
+"ból opłucnowy",
+"duszność",
+"D-dimer",
+"ZŻG"
+],
+"ref": "AHA/ACC 2026 PE, ESC 2019 PE"
+},
+{
+"id": "025",
+"sp": "pneumo",
+"t": "Zatorowość płucna dużego ryzyka (wstrząs)",
+"s": "ZP z SBP < 90, lekami wazopresyjnymi lub NZK",
+"sev": "max",
+"k": [
+[
+"100 mg / 2 h",
+"alteplaza i.v."
+],
+[
+"50 mg bolus",
+"alteplaza w NZK"
+],
+[
+"≤ 500 ml",
+"płynów, nie więcej"
+]
+],
+"ask": [
+"Echo przyłóżkowe: poszerzona RV, skrzeplina w żyłach nóg",
+"Angio-TK tylko, jeśli wystarczająco stabilny",
+"Mleczany, gazometria, troponina, morfologia, krzepnięcie, próba krzyżowa",
+"Przeciwwskazania do trombolizy"
+],
+"pearl": "Wstrząs + poszerzona RV + TK niemożliwe: leczyć jak ZP.",
+"steps": [
+{
+"h": "Tlen, w razie potrzeby wysoki przepływ",
+"d": [],
+"n": "Unikać intubacji: może wywołać NZK."
+},
+{
+"h": "Leczenie przeciwkrzepliwe",
+"d": [
+"Heparyna · 80 j./kg i.v. w bolusie"
+],
+"n": "Potem 18 j./kg/h."
+},
+{
+"h": "Wspierać RV",
+"d": [
+"Noradrenalina · 0,05-0,1 mcg/kg/min i.v.",
+"NaCl 0,9% · 250 ml i.v., jeśli IVC wąska"
+],
+"n": "Noradrenalina 8 mg w 250 ml 5% glukozy (32 mcg/ml). Mały rzut się utrzymuje: dobutamina 2,5-10 mcg/kg/min."
+},
+{
+"h": "Tromboliza",
+"d": [
+"Alteplaza · 10 mg i.v. w bolusie, potem 90 mg w 2 h"
+],
+"n": "< 65 kg: łącznie maks. 1,5 mg/kg. Alternatywa: streptokinaza 1,5 mln j. i.v. w 2 h (przerwać heparynę). Przerwa w heparynie podczas alteplazy: według lokalnego protokołu."
+},
+{
+"h": "NZK",
+"d": [
+"Alteplaza · 50 mg i.v. w bolusie"
+],
+"n": "Można powtórzyć po 15 min. Kontynuować RKO 60-90 min."
+},
+{
+"h": "Tromboliza przeciwwskazana lub nieskuteczna",
+"d": [
+"Embolektomia przezcewnikowa lub chirurgiczna"
+],
+"n": "ECMO jako pomost."
+}
+],
+"warn": [
+"Litry płynów: nasilają niewydolność RV",
+"Wysyłanie niestabilnego pacjenta na TK bez asysty",
+"Intubacja bez włączonego leku wazopresyjnego",
+"Rezygnacja z trombolizy w NZK"
+],
+"call": [
+"Każdy przypadek → OIT, zespół ds. ZP, radiolog interwencyjny lub kardiochirurg"
+],
+"out": [
+"Ciśnienie, mleczany i echo po trombolizie",
+"Kontrola neurologiczna co 15-30 min",
+"Bez nakłuć tętniczych i i.m.",
+"Heparyna wznowiona, gdy APTT < 2 × norma"
+],
+"kw": [
+"masywna ZP",
+"wstrząs",
+"wstrząs obturacyjny",
+"tromboliza",
+"niewydolność RV"
+],
+"ref": "AHA/ACC 2026 PE, ESC 2019 PE, ERC 2025"
+},
+{
+"id": "026",
+"sp": "pneumo",
+"t": "Pozaszpitalne zapalenie płuc, oddział lub dom",
+"s": "Gorączka, kaszel, nowy naciek, bez kryteriów ciężkości",
+"sev": "mod",
+"k": [
+[
+"CURB-65 0-1",
+"dom, jeśli SpO₂ ≥ 92%"
+],
+[
+"CURB-65 ≥ 2",
+"przyjąć"
+],
+[
+"3-5 dni",
+"jeśli stabilny klinicznie"
+]
+],
+"ask": [
+"RTG klatki lub USG płuc",
+"SpO₂, częstość oddechów, stan świadomości",
+"Morfologia, mocznik, kreatynina, elektrolity, glikemia",
+"Grypa, COVID-19 w sezonie",
+"Posiewy krwi i plwociny przy ryzyku MRSA lub Pseudomonas"
+],
+"pearl": "U osób starszych jedynym objawem może być splątanie lub upadek.",
+"steps": [
+{
+"h": "Dom, bez chorób współistniejących",
+"d": [
+"Amoksycylina · 1 g p.o. co 8 h",
+"lub Doksycyklina · 100 mg p.o. co 12 h"
+]
+},
+{
+"h": "Dom, z chorobami współistniejącymi",
+"d": [
+"Amoksycylina z klawulanianem · 875/125 mg p.o. co 12 h",
+"+ Azytromycyna · 500 mg p.o. dzień 1, potem 250 mg raz na dobę"
+],
+"n": "Azytromycyna łącznie 5 dni. Alternatywa dla obu: lewofloksacyna 750 mg p.o. raz na dobę."
+},
+{
+"h": "Oddział",
+"d": [
+"Ceftriakson · 1-2 g i.v. raz na dobę w 30 min",
+"+ Azytromycyna · 500 mg i.v. lub p.o. raz na dobę"
+],
+"n": "Azytromycyna i.v. w 250 ml w 1 h. Ciężka alergia na beta-laktamy: lewofloksacyna 750 mg i.v. raz na dobę w 90 min."
+},
+{
+"h": "Grypa potwierdzona",
+"d": [
+"Oseltamiwir · 75 mg p.o. co 12 h przez 5 dni"
+],
+"n": "Dostosować do czynności nerek."
+},
+{
+"h": "Leczenie wspomagające",
+"d": [
+"Tlen do SpO₂ 92-96%",
+"Paracetamol · 1 g p.o. co 6-8 h"
+],
+"n": "POChP: 88-92%. Paracetamol maks. 4 g/dobę."
+}
+],
+"warn": [
+"Steroidy w nieciężkim zapaleniu płuc",
+"Makrolid lub chinolon przy długim QT",
+"Chinolon przy możliwej gruźlicy",
+"Wypis na podstawie samego CURB-65 z SpO₂ < 92%"
+],
+"call": [
+"Wstrząs, wentylacja lub ≥ 3 kryteria mniejsze → ciężkie zapalenie płuc, OIT",
+"Płyn w opłucnej → USG i nakłucie"
+],
+"out": [
+"Podano pierwszą dawkę antybiotyku",
+"Zapisano CURB-65 i SpO₂",
+"Toleruje leki doustne",
+"Kontrola po 48-72 h"
+],
+"kw": [
+"PZP",
+"kaszel",
+"gorączka",
+"naciek",
+"plwocina"
+],
+"ref": "ATS 2025 CAP, ATS/IDSA 2019 CAP, BTS 2009"
+},
+{
+"id": "027",
+"sp": "pneumo",
+"t": "Ciężkie zapalenie płuc",
+"s": "Wstrząs, wentylacja lub ≥ 3 kryteria mniejsze",
+"sev": "max",
+"k": [
+[
+"1 większe",
+"lub ≥ 3 kryteria mniejsze: OIT"
+],
+[
+"< 1 h",
+"antybiotyk przy wstrząsie"
+],
+[
+"200 mg/dobę",
+"hydrokortyzon"
+]
+],
+"ask": [
+"Gazometria, mleczany, morfologia, kreatynina, bilirubina",
+"Posiewy krwi x 2, plwocina lub aspirat tchawiczy",
+"Antygeny Legionella i pneumokoka w moczu",
+"Grypa, COVID-19; PCR MRSA z nosa",
+"USG płuc: płyn"
+],
+"pearl": "Kryteria mniejsze: częstość oddechów ≥ 30, PaO₂/FiO₂ ≤ 250, wielopłatowe, splątanie, wysoki mocznik, mało leukocytów, mało płytek, < 36 °C, hipotensja.",
+"steps": [
+{
+"h": "Utlenować",
+"d": [
+"Wysokoprzepływowa tlenoterapia donosowa · 40-60 l/min"
+],
+"n": "SpO₂ 92-96%. Wyczerpanie: intubować."
+},
+{
+"h": "Antybiotyki od razu",
+"d": [
+"Ceftriakson · 2 g i.v. raz na dobę w 30 min",
+"+ Azytromycyna · 500 mg i.v. raz na dobę w 1 h"
+],
+"n": "Azytromycyna w 250 ml; lub lewofloksacyna 750 mg i.v. w 90 min."
+},
+{
+"h": "Ryzyko MRSA",
+"d": [
+"Wankomycyna · 25-30 mg/kg i.v. jednorazowo, maks. 3 g",
+"lub Linezolid · 600 mg i.v. co 12 h"
+],
+"n": "Wankomycyna ≤ 1 g/h, potem 15-20 mg/kg co 8-12 h według stężeń."
+},
+{
+"h": "Ryzyko Pseudomonas: zastąpić ceftriakson",
+"d": [
+"Piperacylina z tazobaktamem · 4,5 g i.v. co 6 h",
+"lub Cefepim · 2 g i.v. co 8 h"
+]
+},
+{
+"h": "Steroid, o ile nie grypa",
+"d": [
+"Hydrokortyzon · 50 mg i.v. co 6 h"
+],
+"n": "4-7 dni przy poprawie, potem zmniejszać."
+},
+{
+"h": "Wstrząs",
+"d": [
+"Krystaloid zbilansowany · 30 ml/kg i.v. w ciągu 3 h",
+"Noradrenalina · 0,05-0,1 mcg/kg/min i.v."
+],
+"n": "Oceniać co 500 ml. 8 mg w 250 ml 5% glukozy (32 mcg/ml)."
+}
+],
+"warn": [
+"Godziny na nieskutecznej tlenoterapii wysokoprzepływowej",
+"Beta-laktam bez osłony na atypowe",
+"Steroid w grypowym zapaleniu płuc",
+"Przeoczenie ropniaka"
+],
+"call": [
+"Jakiekolwiek większe lub ≥ 3 kryteria mniejsze → OIT",
+"PaO₂/FiO₂ < 150 po intubacji → pozycja na brzuchu"
+],
+"out": [
+"Posiewy, godzina antybiotyku",
+"Mleczany powtórzono po 2 h",
+"Wskaźnik ROX po 2, 6 i 12 h",
+"Sprawdzono dawki według nerek"
+],
+"kw": [
+"zapalenie płuc OIT",
+"niewydolność oddechowa",
+"wstrząs septyczny",
+"Legionella"
+],
+"ref": "ATS/IDSA 2019, ERS/ESICM/ESCMID/ALAT 2023, ATS 2025"
+},
+{
+"id": "028",
+"sp": "pneumo",
+"t": "Ostra niewydolność oddechowa: tlen, wysoki przepływ czy NIV",
+"s": "SpO₂ < 90% lub rosnące CO₂: wybrać metodę",
+"sev": "max",
+"k": [
+[
+"92-96%",
+"zwykłe docelowe SpO₂"
+],
+[
+"88-92%",
+"przy ryzyku retencji CO₂"
+],
+[
+"ROX ≥ 4,88",
+"wysoki przepływ prawdopodobnie zadziała"
+]
+],
+"ask": [
+"Gazometria: hipoksemiczna czy hiperkapniczna?",
+"USG płuc lub RTG klatki",
+"EKG, BNP, morfologia, kreatynina",
+"Stan wyjściowy i zakres leczenia"
+],
+"pearl": "ROX = (SpO₂/FiO₂) ÷ częstość oddechów. Poniżej 2,85 po 2 h, 3,47 po 6 h lub 3,85 po 12 h: nieskuteczna.",
+"steps": [
+{
+"h": "Początek",
+"d": [
+"Wąsy tlenowe · 1-6 l/min",
+"Maska bezzwrotna · 15 l/min przy SpO₂ < 85%"
+],
+"n": "Potem zmniejszać do wartości docelowej."
+},
+{
+"h": "Hiperkapniczna, pH ≤ 7,35: NIV",
+"d": [
+"BiPAP · IPAP 10-12 / EPAP 4-5 cmH₂O"
+],
+"n": "POChP, hipowentylacja w otyłości. IPAP do 15-20 (w otyłości więcej)."
+},
+{
+"h": "Obrzęk płuc",
+"d": [
+"CPAP · 5-10 cmH₂O",
+"lub BiPAP · 10-15 / 5 cmH₂O"
+]
+},
+{
+"h": "Hipoksemiczna: zapalenie płuc, ARDS",
+"d": [
+"Wysokoprzepływowa tlenoterapia donosowa · 40-60 l/min, 37 °C"
+],
+"n": "Zacząć od FiO₂ 0,6-1,0, zmniejszać do celu."
+},
+{
+"h": "Ponowna ocena po 1 h",
+"d": [],
+"n": "Częstość, wysiłek, pH, komfort. Poprawa → kontynuować."
+},
+{
+"h": "Bez poprawy: intubować",
+"d": [],
+"n": "VT 6 ml/kg należnej masy, plateau ≤ 30 cmH₂O."
+}
+],
+"warn": [
+"NIV w śpiączce (poza narkozą CO₂), przy wymiotach, urazie twarzy lub niezdrenowanej odmie",
+"Rosnące FiO₂ maskujące pogorszenie",
+"SpO₂ 100% w POChP",
+"Sedacja pacjenta walczącego z maską bez ustalenia przyczyny"
+],
+"call": [
+"Wyczerpanie, GCS < 10, wstrząs, pH < 7,25 lub FiO₂ > 0,6 → OIT"
+],
+"out": [
+"Zlecono docelowe SpO₂",
+"Gazometria 1 h po każdej zmianie",
+"Zapisano plan B i limit czasu",
+"Leczona przyczyna"
+],
+"kw": [
+"hipoksemia",
+"hiperkapnia",
+"CPAP",
+"BiPAP",
+"HFNC",
+"duszność"
+],
+"ref": "BTS 2017 Oxygen, ERS/ATS 2017 NIV, ERS 2022 HFNC"
+},
+{
+"id": "029",
+"sp": "pneumo",
+"t": "Samoistna odma opłucnowa",
+"s": "Nagły ból opłucnowy i duszność, stabilny",
+"sev": "high",
+"k": [
+[
+"Objawy",
+"decydują bardziej niż wielkość"
+],
+[
+"2,5 l",
+"przy tej objętości przerwać aspirację"
+],
+[
+"7 dni",
+"bez lotów po ustąpieniu"
+]
+],
+"ask": [
+"RTG klatki na stojąco; USG: brak ślizgania opłucnej",
+"TK przy pęcherzach rozedmowych lub wątpliwościach",
+"SpO₂ i gazometria przy chorobie płuc",
+"Pierwotna czy wtórna? Wiek > 50 i palacz = leczyć jak wtórną"
+],
+"pearl": "Dużą, ale bezbolesną, stabilną i pierwotną można obserwować: wiele rozpręża się bez drenu.",
+"steps": [
+{
+"h": "Niestabilny?",
+"d": [
+"Odbarczenie igłą lub palcem"
+],
+"n": "Przejść do odmy prężnej, bez RTG."
+},
+{
+"h": "Tlen i analgezja",
+"d": [
+"Tlen do SpO₂ 92-96%",
+"Paracetamol · 1 g p.o. lub i.v."
+],
+"n": "POChP: 88-92%."
+},
+{
+"h": "Pierwotna, skąpe objawy",
+"d": [
+"Obserwacja"
+],
+"n": "Powtórzyć RTG po 4-6 h; dom, jeśli stabilny, kontrola za 2-4 dni."
+},
+{
+"h": "Pierwotna, objawowa",
+"d": [
+"Lidokaina 1% · do 3 mg/kg miejscowo",
+"Aspiracja igłą · 16-18 G"
+],
+"n": "Lub system ambulatoryjny. Trójkąt bezpieczeństwa lub 2. przestrzeń międzyżebrowa w linii środkowo-obojczykowej."
+},
+{
+"h": "Aspiracja nieskuteczna, wtórna, obustronna lub krwiak z odmą",
+"d": [
+"Drenaż opłucnej · 8-14 Fr"
+],
+"n": "Zastawka wodna, bez ssania na początku. Przyjąć."
+}
+],
+"warn": [
+"Pomylenie pęcherza rozedmowego z odmą: najpierw TK",
+"Zaciskanie bulgoczącego drenu",
+"NIV bez drenu w opłucnej",
+"Natychmiastowe ssanie: obrzęk z rozprężenia"
+],
+"call": [
+"Przeciek powietrza > 3-5 dni, nawrót, obustronna lub krwiak opłucnej → torakochirurg",
+"Wtórna → przyjąć, pulmonolog"
+],
+"out": [
+"RTG po zabiegu",
+"Pouczono o powrocie przy duszności",
+"Bez nurkowania, chyba że leczony operacyjnie",
+"Zalecono rzucenie palenia"
+],
+"kw": [
+"zapadnięte płuco",
+"ból opłucnowy",
+"nagła duszność",
+"wysoki palacz"
+],
+"ref": "BTS 2023 Pleural Disease, ERS/EACTS/ESTS 2024"
+},
+{
+"id": "030",
+"sp": "pneumo",
+"t": "Odma prężna",
+"s": "Wstrząs, brak szmeru oddechowego, wypełnione żyły szyjne",
+"sev": "max",
+"k": [
+[
+"Bez RTG",
+"rozpoznanie kliniczne"
+],
+[
+"≥ 8 cm",
+"długość igły, 14-16 G"
+],
+[
+"4.-5. przestrzeń",
+"tuż do przodu od linii pachowej środkowej"
+]
+],
+"ask": [
+"Klinicznie: hipotensja, hipoksja, jednostronny brak szmeru",
+"USG tylko, jeśli trwa kilka sekund",
+"Wentylowany: nagły wzrost ciśnienia w drogach oddechowych",
+"RTG klatki dopiero po odbarczeniu"
+],
+"pearl": "Przesunięcie tchawicy jest późne i często go brak. Nie czekać na nie.",
+"steps": [
+{
+"h": "Tlen w wysokim przepływie",
+"d": [
+"Tlen · 15 l/min przez maskę z rezerwuarem"
+]
+},
+{
+"h": "Odbarczyć natychmiast",
+"d": [
+"Igła · 14-16 G, ≥ 8 cm"
+],
+"n": "4.-5. przestrzeń międzyżebrowa tuż do przodu od linii pachowej środkowej lub 2. przestrzeń w linii środkowo-obojczykowej. Nad górnym brzegiem żebra."
+},
+{
+"h": "Wentylowany, w NZK lub igła zawodzi",
+"d": [
+"Torakostomia palcowa"
+],
+"n": "4.-5. przestrzeń: naciąć, wypreparować na tępo, wprowadzić palec."
+},
+{
+"h": "Potem zawsze dren",
+"d": [
+"Drenaż opłucnej · 28-32 Fr w urazie",
+"lub 14 Fr lub większy w samoistnej"
+],
+"n": "Lidokaina 1% do 3 mg/kg, jeśli przytomny. Zastawka wodna."
+},
+{
+"h": "Ból",
+"d": [
+"Fentanyl · 25-50 mcg i.v. powoli"
+],
+"n": "Gdy ciśnienie wróci."
+}
+],
+"warn": [
+"Czekanie na RTG",
+"Krótka standardowa kaniula: nie sięga opłucnej",
+"Uznanie igły za leczenie ostateczne: zagina się w kilka minut",
+"Wentylacja dodatnim ciśnieniem przed odbarczeniem"
+],
+"call": [
+"Każdy przypadek → chirurg lub OIT po odbarczeniu",
+"Ciągły masywny przeciek powietrza → uszkodzenie oskrzela, torakochirurg"
+],
+"out": [
+"Ciśnienie i SpO₂ wracają w kilka minut",
+"Dren oscyluje lub bulgocze",
+"RTG klatki: położenie",
+"Przy pogorszeniu sprawdzić: dren zagięty?"
+],
+"kw": [
+"wstrząs",
+"brak szmeru oddechowego",
+"odbarczenie igłą",
+"uraz",
+"pacjent wentylowany"
+],
+"ref": "ATLS 10th edition, BTS 2023 Pleural Disease, ERC 2025"
+},
+{
+"id": "031",
+"sp": "pneumo",
+"t": "Krwioplucie",
+"s": "Krwioplucie: zabijają drogi oddechowe, nie objętość",
+"sev": "high",
+"k": [
+[
+"> 200 ml/24 h",
+"lub jakakolwiek duszność = masywne"
+],
+[
+"Strona krwawiąca",
+"na dole"
+],
+[
+"≥ 8.0",
+"rozmiar rurki przy intubacji"
+]
+],
+"ask": [
+"Morfologia, krzepnięcie, kreatynina, próba krzyżowa, badanie moczu",
+"RTG klatki, potem angio-TK",
+"SpO₂, gazometria",
+"Plwocina na gruźlicę i posiew",
+"Leki przeciwkrzepliwe? Źródło w nosie lub żołądku?"
+],
+"pearl": "Śmierć następuje z uduszenia: 150 ml skrzepu może wypełnić drogi oddechowe.",
+"steps": [
+{
+"h": "Chronić zdrowe płuco",
+"d": [
+"Ułożyć na stronie krwawiącej"
+],
+"n": "Tlen, ssak, dwa grube wkłucia i.v. Izolować przy możliwej gruźlicy."
+},
+{
+"h": "Kwas traneksamowy",
+"d": [
+"Kwas traneksamowy w nebulizacji · 500 mg co 8 h"
+],
+"n": "5 ml roztworu 100 mg/ml, bez rozcieńczania. Najlepsze dowody w niemasywnym krwawieniu. Alternatywa: 1 g i.v. w 10 min."
+},
+{
+"h": "Odwrócić antykoagulację",
+"d": [
+"Warfaryna: witamina K · 10 mg i.v. w 20-30 min + 4F-PCC · 25-50 j./kg i.v."
+],
+"n": "Brak PCC: osocze 15 ml/kg. DOAC i zagrożenie życia: swoista odtrutka lub 4F-PCC 50 j./kg."
+},
+{
+"h": "Masywne: intubować",
+"d": [
+"Ketamina · 1 mg/kg i.v.",
+"Rokuronium · 1,2 mg/kg i.v."
+],
+"n": "Rurka ≥ 8,0 do bronchoskopii. Krwawi lewe: prawe oskrzele główne; krwawi prawe: lewe."
+},
+{
+"h": "Zatrzymać krwawienie",
+"d": [
+"Embolizacja tętnic oskrzelowych",
+"Bronchoskopia"
+]
+}
+],
+"warn": [
+"Leżenie krwawiącym płucem do góry",
+"Głęboka sedacja lub tłumienie kaszlu bez zabezpieczenia dróg oddechowych",
+"Mała rurka, która zatyka się skrzepem",
+"Wypis palacza z podbarwioną krwią plwociną bez obrazowania i kontroli"
+],
+"call": [
+"Masywne lub duszność → OIT, radiolog interwencyjny, torakochirurg"
+],
+"out": [
+"Zmierzono objętość krwawienia",
+"Powtórzono hemoglobinę po 4-6 h",
+"Zapisano stronę krwawienia",
+"Małe: umówiono TK i pulmonologa"
+],
+"kw": [
+"plucie krwią",
+"gruźlica",
+"rozstrzenie oskrzeli",
+"rak płuca"
+],
+"ref": "Wand 2018 (CHEST, nebulized tranexamic acid); local protocol"
+},
+{
+"id": "032",
+"sp": "pneumo",
+"t": "Płyn w opłucnej i ropniak",
+"s": "Nowy płyn: nakłuć; zakażony: drenować",
+"sev": "high",
+"k": [
+[
+"pH ≤ 7,2",
+"drenować"
+],
+[
+"Ropa",
+"drenować, pH niepotrzebne"
+],
+[
+"≤ 1,5 l",
+"na jeden drenaż"
+]
+],
+"ask": [
+"USG klatki do oznaczenia miejsca",
+"Płyn: pH (strzykawka do gazometrii), białko, LDH, glukoza, komórki, Gram, posiew, cytologia",
+"Białko i LDH w surowicy do kryteriów Lighta",
+"Posiewy krwi przy gorączce",
+"TK z kontrastem, jeśli płyn otorbiony"
+],
+"pearl": "Obustronny płyn, niewydolność serca, bez gorączki: najpierw diuretyk.",
+"steps": [
+{
+"h": "Nakłucie diagnostyczne",
+"d": [
+"Lidokaina 1% · do 3 mg/kg miejscowo",
+"Igła 21 G, 50 ml"
+],
+"n": "Pod kontrolą USG, nad górnym brzegiem żebra."
+},
+{
+"h": "Wysięk + zakażenie: antybiotyki",
+"d": [
+"Ceftriakson · 2 g i.v. raz na dobę",
+"+ Metronidazol · 500 mg i.v. co 8 h"
+],
+"n": "Alternatywa: ampicylina z sulbaktamem 3 g i.v. co 6 h. Bez aminoglikozydów."
+},
+{
+"h": "Szpitalne",
+"d": [
+"Piperacylina z tazobaktamem · 4,5 g i.v. co 6 h",
+"+ Wankomycyna · 25-30 mg/kg i.v. jednorazowo, maks. 3 g"
+],
+"n": "Wankomycyna ≤ 1 g/h."
+},
+{
+"h": "Ropa, pH ≤ 7,2 lub glukoza < 60 mg/dl (3,3 mmol/l)",
+"d": [
+"Drenaż opłucnej · 12-14 Fr"
+],
+"n": "Przepłukiwać solą fizj. 20-30 ml co 6 h."
+},
+{
+"h": "Nie drenuje się, sepsa",
+"d": [
+"Alteplaza · 10 mg + dornaza alfa · 5 mg doopłucnowo"
+],
+"n": "Każda w 30 ml soli fizj., zacisnąć na 1 h, dwa razy na dobę przez 3 dni. Tylko specjalista."
+}
+],
+"warn": [
+"Leczenie ropniaka samymi antybiotykami",
+"Szybkie upuszczenie > 1,5 l: obrzęk z rozprężenia",
+"Powietrze lub lidokaina w strzykawce do pH: fałszywy wynik",
+"Nakłucie na ślepo, bez USG"
+],
+"call": [
+"Ropniak lub powikłany płyn → pulmonolog",
+"Utrzymująca się sepsa lub zbiornik po 5-7 dniach → torakochirurg",
+"Nagły krwisty płyn → krwiak opłucnej, chirurg"
+],
+"out": [
+"Potem RTG lub USG",
+"Zapisano ilość drenażu",
+"Odebrano wyniki płynu",
+"Profilaktyka przeciwzakrzepowa"
+],
+"kw": [
+"płyn opłucnowy",
+"parapneumoniczny",
+"torakocenteza",
+"stłumienie wypuku",
+"ropa"
+],
+"ref": "BTS 2023 Pleural Disease"
+},
+{
+"id": "033",
+"sp": "pneumo",
+"t": "Niedrożność górnych dróg oddechowych i zadławienie",
+"s": "Nie może mówić, stridor, cichy kaszel",
+"sev": "max",
+"k": [
+[
+"5 + 5",
+"uderzenia w plecy, uciśnięcia nadbrzusza"
+],
+[
+"Cichy kaszel",
+"całkowita niedrożność"
+],
+[
+"rurka 6,0",
+"dostęp skalpel-bougie"
+]
+],
+"ask": [
+"Zadławienie, alergia, zakażenie, oparzenie, guz czy uraz?",
+"Mówi? Kaszle? Ślini się?",
+"SpO₂ (późny objaw)",
+"RTG szyi lub TK tylko, jeśli stabilny i z asystą"
+],
+"pearl": "Ślinienie, pochylenie do przodu i stłumiony głos to zapalenie nagłośni: nie kłaść i nie oglądać gardła na siłę.",
+"steps": [
+{
+"h": "Zadławienie, kaszel skuteczny",
+"d": [],
+"n": "Zachęcać do kaszlu. Nie przeszkadzać."
+},
+{
+"h": "Kaszel nieskuteczny, przytomny",
+"d": [
+"5 uderzeń w plecy, potem 5 uciśnięć nadbrzusza"
+],
+"n": "Powtarzać. Ciąża lub duża otyłość: uciśnięcia klatki."
+},
+{
+"h": "Nieprzytomny",
+"d": [
+"RKO"
+],
+"n": "Zaglądać przed każdym oddechem, usuwać tylko widoczne przedmioty. Laryngoskop + kleszczyki Magilla."
+},
+{
+"h": "Obrzęk: alergiczny, zakaźny, oparzenie",
+"d": [
+"Adrenalina w nebulizacji · 5 mg",
+"Deksametazon · 10 mg i.v."
+],
+"n": "Adrenalina: 5 ml roztworu 1 mg/ml, bez rozcieńczania. Anafilaksja: najpierw 0,5 mg i.m."
+},
+{
+"h": "Zapalenie nagłośni",
+"d": [
+"Ceftriakson · 2 g i.v. w 30 min"
+],
+"n": "Intubacja przy zachowanej świadomości, szyja przygotowana."
+},
+{
+"h": "Nie można intubować, nie można natlenić",
+"d": [
+"Krykotyrotomia skalpelem"
+],
+"n": "Ostrze nr 10, bougie, rurka 6,0 z mankietem."
+}
+],
+"warn": [
+"Wygarnianie palcem na ślepo: wpycha ciało głębiej",
+"Sedacja lub zwiotczenie bez przygotowanej szyi",
+"Kolejne próby intubacji zamiast krykotyrotomii",
+"Wypis po uciśnięciach nadbrzusza bez badania"
+],
+"call": [
+"Stridor → anestezjolog i laryngolog przy łóżku, sala operacyjna",
+"Utrzymujący się kaszel lub świsty po zadławieniu → bronchoskopia"
+],
+"out": [
+"SpO₂ i głos prawidłowe",
+"Płuca symetrycznie",
+"Zbadano brzuch po uciśnięciach",
+"Zestaw do krykotyrotomii przy łóżku"
+],
+"kw": [
+"ciało obce",
+"stridor",
+"Heimlich",
+"zapalenie nagłośni",
+"krykotyrotomia"
+],
+"ref": "AHA 2025, ERC 2025, DAS 2015"
+},
+{
+"id": "034",
+"sp": "shock",
+"t": "NZK: VF lub VT bez tętna",
+"s": "Rytm do defibrylacji: ratuje defibrylacja",
+"sev": "max",
+"k": [
+[
+"120-200 J",
+"dwufazowo (jednofazowo 360)"
+],
+[
+"1 mg",
+"adrenalina co 3-5 min"
+],
+[
+"300 mg",
+"amiodaron, potem 150 mg"
+]
+],
+"ask": [
+"Ocena rytmu co 2 min, przerwa < 10 s",
+"Kapnografia",
+"K⁺ i glikemia z pierwszej próbki",
+"Echo tylko w przerwach",
+"Przy świadkach? Jak długo bez krążenia?"
+],
+"pearl": "Ładować podczas uciskania. Każda przerwa przed wyładowaniem zmniejsza przeżycie.",
+"steps": [
+{
+"h": "RKO i wyładowanie",
+"d": [
+"Defibrylacja · 120-200 J dwufazowo"
+],
+"n": "Energia według aparatu; jeśli nieznana, maksymalna. Od razu wrócić do RKO: 100-120/min, głębokość 5-6 cm, 30:2 do intubacji."
+},
+{
+"h": "2 min RKO, wyładowanie 2, dostęp i.v./i.o.",
+"d": [
+"Adrenalina · 1 mg i.v."
+],
+"n": "Po wyładowaniu 2 (AHA) lub 3 (ERC). Co 3-5 min. Przepłukać 20 ml."
+},
+{
+"h": "Po wyładowaniu 3",
+"d": [
+"Amiodaron · 300 mg i.v. w bolusie",
+"lub Lidokaina · 1-1,5 mg/kg i.v."
+],
+"n": "Druga dawka po wyładowaniu 5: amiodaron 150 mg lub lidokaina 0,5-0,75 mg/kg."
+},
+{
+"h": "Torsades",
+"d": [
+"Siarczan magnezu · 2 g i.v. w bolusie"
+]
+},
+{
+"h": "Oporne po 3 wyładowaniach",
+"d": [],
+"n": "Zmienić elektrody na przednio-tylne. Rozważyć podwójną defibrylację sekwencyjną, ECPR."
+},
+{
+"h": "Przyczyny odwracalne",
+"d": [],
+"n": "Najpierw zakrzepica wieńcowa; potem hipoksja, K⁺, hipotermia, ZP, toksyny."
+}
+],
+"warn": [
+"Sprawdzanie tętna zaraz po wyładowaniu",
+"Adrenalina przed pierwszym wyładowaniem w VF",
+"Przerywanie ucisków dla intubacji",
+"Hiperwentylacja: 10 oddechów/min przy rurce"
+],
+"call": [
+"Oporne VF → ECMO lub hemodynamika, wcześnie",
+"ROSC z uniesieniem ST → hemodynamika"
+],
+"out": [
+"Zapisano godziny wyładowań i leków",
+"ETCO₂ ≥ 10 mmHg, najlepiej > 20",
+"Zmiana osoby uciskającej co 2 min",
+"Protokół ROSC gotowy"
+],
+"kw": [
+"migotanie komór",
+"defibrylacja",
+"RKO",
+"zatrzymanie krążenia",
+"ALS"
+],
+"ref": "AHA 2025, ERC 2025",
+"ecg": [
+[
+"VF",
+"vf"
+],
+[
+"VT bez tętna",
+"vt"
+]
+]
+},
+{
+"id": "035",
+"sp": "shock",
+"t": "NZK: asystolia lub PEA",
+"s": "Rytm nie do defibrylacji: szukać przyczyny",
+"sev": "max",
+"k": [
+[
+"1 mg",
+"adrenalina jak najszybciej"
+],
+[
+"4 H, 4 T",
+"szukać przyczyny"
+],
+[
+"< 10 mmHg",
+"ETCO₂ po 20 min: złe rokowanie"
+]
+],
+"ask": [
+"Potwierdzić w dwóch odprowadzeniach, zwiększyć cechę, sprawdzić kable",
+"Gazometria: K⁺, glukoza, hemoglobina, pH",
+"Echo w przerwach: tamponada, RV, ruch",
+"ETCO₂",
+"Wywiad: dializa, uraz, leki, zakrzepica"
+],
+"pearl": "PEA z wąskimi QRS sugeruje przyczynę mechaniczną (utrata krwi, tamponada, odma, ZP); szerokie QRS sugerują K⁺ lub toksyny.",
+"steps": [
+{
+"h": "RKO",
+"d": [],
+"n": "100-120/min, 5-6 cm, 30:2 lub 10 oddechów/min po intubacji. Rytm co 2 min."
+},
+{
+"h": "Adrenalina natychmiast",
+"d": [
+"Adrenalina · 1 mg i.v. lub i.o."
+],
+"n": "Co 3-5 min. Przepłukać 20 ml."
+},
+{
+"h": "Hipowolemia, hipoksja",
+"d": [
+"Krystaloid zbilansowany · 1000 ml i.v. szybko lub krew",
+"Tlen 100%"
+]
+},
+{
+"h": "Hiperkaliemia",
+"d": [
+"Chlorek wapnia 10% · 10 ml i.v. w bolusie",
+"lub Glukonian wapnia 10% · 30 ml i.v. w bolusie",
+"Wodorowęglan sodu · 50 mEq i.v."
+],
+"n": "Przepłukać między wapniem a wodorowęglanem. Potem insulina krótkodziałająca 10 j. + glukoza 25 g i.v."
+},
+{
+"h": "Odma prężna, tamponada",
+"d": [
+"Torakostomia palcowa",
+"Perikardiocenteza"
+]
+},
+{
+"h": "Zakrzepica, toksyny",
+"d": [
+"ZP: alteplaza · 50 mg i.v. w bolusie"
+],
+"n": "Można powtórzyć po 15 min; RKO 60-90 min. Toksyny: odtrutka."
+}
+],
+"warn": [
+"Defibrylacja asystolii",
+"Atropina: już niezalecana",
+"Rutynowy wodorowęglan lub wapń bez wskazania",
+"Zbyt wczesne zakończenie w hipotermii, przedawkowaniu lub ZP"
+],
+"call": [
+"Przyczyna odwracalna, której nie można leczyć → specjalista lub ECMO od razu",
+"Ciąża ≥ 20 tygodni → odsunąć macicę, cięcie cesarskie do 5 min"
+],
+"out": [
+"Każde H i T sprawdzone na głos",
+"Decyzja o zakończeniu uzgodniona w zespole",
+"Poinformowano rodzinę",
+"Zapisano czasy"
+],
+"kw": [
+"asystolia",
+"PEA",
+"RKO",
+"przyczyny odwracalne",
+"zatrzymanie krążenia"
+],
+"ref": "AHA 2025, ERC 2025"
+},
+{
+"id": "036",
+"sp": "shock",
+"t": "Po powrocie krążenia (ROSC)",
+"s": "Tętno wróciło: pierwsza godzina chroni mózg",
+"sev": "max",
+"k": [
+[
+"MAP ≥ 65",
+"mmHg, SBP > 90"
+],
+[
+"32-37,5 °C",
+"i bez gorączki"
+],
+[
+"PaCO₂ 35-45",
+"mmHg"
+]
+],
+"ask": [
+"12-odprowadzeniowe EKG, najlepiej ≥ 8 min po ROSC",
+"Gazometria, K⁺, glikemia, mleczany, troponina",
+"Echo i RTG klatki",
+"TK głowy oraz od klatki do miednicy, jeśli przyczyna niejasna",
+"EEG w śpiączce"
+],
+"pearl": "Bez rokowania w pierwszych godzinach: odczekać co najmniej 72 h po normotermii, bez sedacji.",
+"steps": [
+{
+"h": "Drogi oddechowe i wentylacja",
+"d": [
+"Tlen 100%, potem SpO₂ 94-98%"
+],
+"n": "AHA 2025 dopuszcza 90-98%. Częstość 10/min, dostosować do PaCO₂."
+},
+{
+"h": "Ciśnienie tętnicze",
+"d": [
+"Noradrenalina · 0,05-0,1 mcg/kg/min i.v.",
+"Krystaloid zbilansowany · 250-500 ml i.v."
+],
+"n": "Noradrenalina 8 mg w 250 ml 5% glukozy (32 mcg/ml)."
+},
+{
+"h": "Przyczyna wieńcowa",
+"d": [],
+"n": "Uniesienie ST → koronarografia od razu. Bez uniesienia i stabilny: może poczekać."
+},
+{
+"h": "W śpiączce: kontrola temperatury",
+"d": [
+"Cel 32-37,5 °C"
+],
+"n": "Stały cel przez ≥ 36 h. Unikać szybkich wlewów zimnej soli fizjologicznej."
+},
+{
+"h": "Sedacja, obserwacja drgawek",
+"d": [
+"Propofol · 5-50 mcg/kg/min i.v.",
+"Drgawki: lewetyracetam · 60 mg/kg i.v. w 15 min"
+],
+"n": "Lewetyracetam maks. 4500 mg, w 100 ml. Bez profilaktyki."
+},
+{
+"h": "NZK arytmiczne",
+"d": [
+"Amiodaron · 1 mg/min i.v. przez 6 h"
+],
+"n": "Tylko przy nawrocie VT/VF; potem 0,5 mg/min."
+}
+],
+"warn": [
+"Hiperwentylacja: niedokrwienie mózgu",
+"Utrzymywanie FiO₂ 100% przez godziny",
+"Nieleczona gorączka",
+"Odstępowanie od leczenia w pierwszych godzinach"
+],
+"call": [
+"Każdy przypadek → OIT",
+"Uniesienie ST, wstrząs lub nawracające VT/VF → hemodynamika"
+],
+"out": [
+"Glikemia 70-180 mg/dl (4-10 mmol/l)",
+"Położenie rurki i ETCO₂",
+"Ciągły pomiar temperatury",
+"Głowa uniesiona 30°"
+],
+"kw": [
+"po zatrzymaniu krążenia",
+"kontrola temperatury docelowej",
+"śpiączka",
+"powrót tętna"
+],
+"ref": "AHA 2025, ERC/ESICM 2025"
+},
+{
+"id": "037",
+"sp": "shock",
+"t": "Anafilaksja",
+"s": "Skóra oraz drogi oddechowe, oddech lub krążenie, albo hipotensja",
+"sev": "max",
+"k": [
+[
+"0,5 mg i.m.",
+"adrenalina, zewnętrzna strona uda"
+],
+[
+"5-15 min",
+"powtórzyć przy braku odpowiedzi"
+],
+[
+"Bez objawów skórnych",
+"nawet w 20%"
+]
+],
+"ask": [
+"Rozpoznanie kliniczne: badania niepotrzebne",
+"SpO₂, ciśnienie, monitor EKG",
+"Czynnik: pokarm, lek, użądlenie, lateks",
+"Tryptaza po 1-2 h (do 4 h), jeśli dostępna"
+],
+"pearl": "Umiera się od spóźnionej adrenaliny, nie od adrenaliny.",
+"steps": [
+{
+"h": "Najpierw adrenalina",
+"d": [
+"Adrenalina · 0,5 mg i.m., zewnętrzna strona uda"
+],
+"n": "0,5 ml roztworu 1 mg/ml. Powtarzać co 5-15 min."
+},
+{
+"h": "Ułożyć, usunąć czynnik",
+"d": [
+"Tlen · 10-15 l/min"
+],
+"n": "Na plecach z uniesionymi nogami; na siedząco przy duszności; na lewym boku w ciąży."
+},
+{
+"h": "Hipotensja",
+"d": [
+"NaCl 0,9% · 1000 ml i.v. szybko"
+],
+"n": "Powtarzać według odpowiedzi."
+},
+{
+"h": "Skurcz oskrzeli lub stridor",
+"d": [
+"Salbutamol w nebulizacji · 2,5-5 mg",
+"Stridor: adrenalina w nebulizacji · 5 mg"
+],
+"n": "Dodatkowo do adrenaliny i.m."
+},
+{
+"h": "Brak odpowiedzi po 2 dawkach i.m.",
+"d": [
+"Adrenalina · 0,05-0,1 mcg/kg/min i.v."
+],
+"n": "4 mg w 250 ml 5% glukozy (16 mcg/ml): 70 kg = 13-26 ml/h. Miareczkować. Przy beta-blokerze: glukagon 1-2 mg i.v. w 5 min, potem 5-15 mcg/min."
+},
+{
+"h": "Dopiero potem",
+"d": [
+"Cetyryzyna · 10 mg p.o.",
+"Hydrokortyzon · 200 mg i.v."
+],
+"n": "Opcjonalnie. Nie leczą wstrząsu."
+}
+],
+"warn": [
+"Lek przeciwhistaminowy lub steroid zamiast adrenaliny",
+"Bolus i.v. 1 mg adrenaliny u pacjenta z tętnem",
+"Nagłe sadzanie lub pionizacja: NZK",
+"Podanie s.c. lub w mięsień naramienny: wolne wchłanianie"
+],
+"call": [
+"> 2 dawki adrenaliny, stridor lub utrzymująca się hipotensja → OIT, wlew, drogi oddechowe"
+],
+"out": [
+"Obserwacja ≥ 6 h, ≥ 12 h przy ciężkiej lub > 2 dawkach",
+"Przepisano autostrzykawki z adrenaliną",
+"Zapisano czynnik wyzwalający",
+"Skierowanie do alergologa"
+],
+"kw": [
+"reakcja alergiczna",
+"pokrzywka",
+"obrzęk naczynioruchowy",
+"użądlenie pszczoły",
+"hipotensja"
+],
+"ref": "WAO 2020, Resuscitation Council UK 2021, ERC 2025"
+},
+{
+"id": "038",
+"sp": "shock",
+"t": "Wstrząs o nieustalonej przyczynie",
+"s": "Hipotensja lub hipoperfuzja, przyczyna nieznana",
+"sev": "max",
+"k": [
+[
+"MAP ≥ 65",
+"mmHg, pierwszy cel"
+],
+[
+"Mleczany > 2",
+"mmol/l lub zimna skóra"
+],
+[
+"4 typy",
+"pusty, pompa, blokada, przeciek"
+]
+],
+"ask": [
+"USG: serce, IVC, płuca, brzuch, aorta",
+"12-odprowadzeniowe EKG",
+"Gazometria, mleczany, K⁺, glikemia, morfologia, kreatynina, troponina, krzepnięcie",
+"Test ciążowy, próba krzyżowa, posiewy"
+],
+"pearl": "Wskaźnik wstrząsu (tętno ÷ SBP) ≥ 0,9 wykrywa wstrząs, gdy ciśnienie wydaje się jeszcze prawidłowe.",
+"steps": [
+{
+"h": "Tlen, 2 grube wkłucia i.v., monitor",
+"d": [
+"Krystaloid zbilansowany · 250-500 ml i.v. w 10-15 min"
+],
+"n": "Ocena po każdym bolusie. Nie przy wilgotnych płucach."
+},
+{
+"h": "MAP < 65: nie czekać",
+"d": [
+"Noradrenalina · 0,05-0,1 mcg/kg/min i.v."
+],
+"n": "8 mg w 250 ml 5% glukozy (32 mcg/ml). Na początek wystarczy dobra żyła obwodowa."
+},
+{
+"h": "Puste serce, zapadnięta IVC",
+"d": [],
+"n": "Utrata krwi lub odwodnienie: krew lub płyny; szukać ciąży pozamacicznej, tętniaka, krwawienia z przewodu pokarmowego."
+},
+{
+"h": "Słaba kurczliwość, linie B",
+"d": [
+"Dobutamina · 2,5-5 mcg/kg/min i.v."
+],
+"n": "Kardiogenny: EKG, hemodynamika."
+},
+{
+"h": "Szeroka IVC, czyste płuca",
+"d": [],
+"n": "Obturacyjny: odma prężna → odbarczyć; tamponada → drenować; ZP → tromboliza."
+},
+{
+"h": "Ciepły, hiperdynamiczny",
+"d": [
+"Adrenalina · 0,5 mg i.m. przy anafilaksji",
+"Piperacylina z tazobaktamem · 4,5 g i.v. przy sepsie"
+],
+"n": "Także przełom nadnerczowy: hydrokortyzon 100 mg i.v."
+}
+],
+"warn": [
+"Litry płynów, zanim obejrzano serce",
+"Wysyłanie niestabilnego pacjenta na TK bez planu",
+"Zapominanie o ciąży, krwawieniu z przewodu pokarmowego i przełomie nadnerczowym",
+"Prawidłowe ciśnienie u pacjenta z nadciśnieniem lub na beta-blokerze"
+],
+"call": [
+"Potrzebny lek wazopresyjny lub mleczany ≥ 4 → OIT",
+"Krwawienie, tamponada lub STEMI → chirurg lub hemodynamika"
+],
+"out": [
+"Zapisano typ wstrząsu",
+"Mleczany po 2 h",
+"Diureza ≥ 0,5 ml/kg/h",
+"Nawrót kapilarny ≤ 3 s"
+],
+"kw": [
+"hipotensja",
+"RUSH",
+"mleczany",
+"hipoperfuzja",
+"zimne kończyny"
+],
+"ref": "ESICM 2025 Shock and Hemodynamic Monitoring, SSC 2026"
+},
+{
+"id": "039",
+"sp": "shock",
+"t": "Wstrząs septyczny: leki wazopresyjne",
+"s": "Sepsa z MAP < 65 mimo wstępnych płynów",
+"sev": "max",
+"k": [
+[
+"MAP 65",
+"60-65 w wieku ≥ 65"
+],
+[
+"30 ml/kg",
+"krystaloid w pierwszych 3 h"
+],
+[
+"0,03 j./min",
+"wazopresyna, dawka stała"
+]
+],
+"ask": [
+"Mleczany teraz i po 2 h",
+"Posiewy krwi przed antybiotykiem, jeśli nie opóźniają",
+"Kreatynina, bilirubina, płytki, krzepnięcie",
+"Echo: czynność LV, IVC",
+"Obrazowanie źródła"
+],
+"pearl": "Zacząć noradrenalinę od razu do żyły obwodowej: czekanie na linię centralną kosztuje narządy.",
+"steps": [
+{
+"h": "Antybiotyk do 1 h, płyny podłączone",
+"d": [
+"Krystaloid zbilansowany · 30 ml/kg i.v."
+],
+"n": "W bolusach po 500 ml, z oceną po każdym."
+},
+{
+"h": "Pierwszy",
+"d": [
+"Noradrenalina · 0,05-0,1 mcg/kg/min i.v."
+],
+"n": "8 mg w 250 ml 5% glukozy (32 mcg/ml): 70 kg = 7-13 ml/h. Zwiększać co 2-5 min."
+},
+{
+"h": "Noradrenalina ≥ 0,25 mcg/kg/min: dodać",
+"d": [
+"Wazopresyna · 0,03 j./min i.v."
+],
+"n": "20 j. w 100 ml 0,9% NaCl (0,2 j./ml): 9 ml/h. Nie miareczkować."
+},
+{
+"h": "Ten sam próg przez ≥ 4 h: steroid",
+"d": [
+"Hydrokortyzon · 50 mg i.v. co 6 h"
+]
+},
+{
+"h": "Nadal MAP < 65",
+"d": [
+"Adrenalina · 0,05-0,5 mcg/kg/min i.v."
+],
+"n": "4 mg w 250 ml 5% glukozy (16 mcg/ml): 70 kg od 13 ml/h. Podnosi mleczany."
+},
+{
+"h": "Słaba czynność LV, zimna skóra",
+"d": [
+"Dobutamina · 2,5-10 mcg/kg/min i.v."
+],
+"n": "250 mg w 250 ml 5% glukozy (1 mg/ml). Lub sama adrenalina."
+}
+],
+"warn": [
+"Dopamina: więcej arytmii",
+"Dalsze płyny bez sprawdzania odpowiedzi",
+"Leki wazopresyjne bez opanowania źródła",
+"Wkłucie obwodowe na ręce: wynaczynienie"
+],
+"call": [
+"Każdy przypadek → OIT",
+"Ropień, przeszkoda lub martwica → opanowanie źródła jak najszybciej"
+],
+"out": [
+"Miejsce wkłucia sprawdzane co godzinę",
+"Nawrót kapilarny ≤ 3 s",
+"Diureza ≥ 0,5 ml/kg/h",
+"Linia tętnicza i centralna, gdy to możliwe"
+],
+"kw": [
+"sepsa",
+"noradrenalina",
+"wazopresyna",
+"hipotensja",
+"mleczany"
+],
+"ref": "SSC 2026, SSC 2021"
+},
+{
+"id": "040",
+"sp": "shock",
+"t": "Wstrząs kardiogenny",
+"s": "SBP < 90 z niewydolnością pompy i hipoperfuzją",
+"sev": "max",
+"k": [
+[
+"SBP < 90",
+"przez 30 min lub lek wazopresyjny"
+],
+[
+"Hemodynamika",
+"przy zawale, od razu"
+],
+[
+"MAP ≥ 65",
+"mmHg, cel"
+]
+],
+"ask": [
+"12-odprowadzeniowe EKG: STEMI?",
+"Echo: LV, RV, zastawki, tamponada, pęknięcie przegrody",
+"Mleczany, gazometria, troponina, kreatynina, K⁺",
+"RTG klatki lub USG płuc"
+],
+"pearl": "Typowy jest zimny i mokry, ale co trzeci ma czyste płuca: patrzeć na skórę i mleczany.",
+"steps": [
+{
+"h": "Zawał: reperfuzja",
+"d": [
+"Aspiryna · 162-325 mg rozgryźć",
+"Heparyna · 70-100 j./kg i.v."
+],
+"n": "Pilna PCI tętnicy odpowiedzialnej za zawał, niezależnie od opóźnienia."
+},
+{
+"h": "Bez zastoju",
+"d": [
+"NaCl 0,9% · 250 ml i.v. w 10-15 min"
+],
+"n": "Tylko raz, potem ocena."
+},
+{
+"h": "MAP < 65",
+"d": [
+"Noradrenalina · 0,05-0,1 mcg/kg/min i.v."
+],
+"n": "8 mg w 250 ml 5% glukozy (32 mcg/ml)."
+},
+{
+"h": "Mały rzut się utrzymuje",
+"d": [
+"Dobutamina · 2,5 mcg/kg/min i.v.",
+"lub Milrynon · 0,125-0,5 mcg/kg/min i.v."
+],
+"n": "Dobutamina 250 mg w 250 ml (1 mg/ml), do 20. Milrynon 20 mg w 100 ml (0,2 mg/ml), bez bolusa; zmniejszyć w niewydolności nerek."
+},
+{
+"h": "Zastój, po przywróceniu perfuzji",
+"d": [
+"Furosemid · 40-80 mg i.v."
+],
+"n": "NIV, jeśli przytomny; intubować przy wyczerpaniu."
+},
+{
+"h": "Rytm",
+"d": [
+"Kardiowersja zsynchronizowana lub stymulacja"
+],
+"n": "Jeśli szybkie AF, VT lub blok powoduje wstrząs."
+}
+],
+"warn": [
+"Beta-blokery lub antagoniści wapnia we wstrząsie",
+"Sama dobutamina przy SBP < 80",
+"Przeoczenie tamponady, ostrej niewydolności zastawki lub pęknięcia przegrody",
+"Indukcja pełną dawką propofolu"
+],
+"call": [
+"Każdy przypadek → OIT, hemodynamika, zespół wstrząsowy",
+"Rosnące mleczany lub potrzeba drugiego leku → wcześnie ośrodek wspomagania mechanicznego"
+],
+"out": [
+"Mleczany co 2 h",
+"Diureza co godzinę",
+"Powtórzono echo",
+"Perfuzja kończyn"
+],
+"kw": [
+"niewydolność pompy",
+"zawał",
+"mały rzut",
+"zimny i mokry",
+"leki inotropowe"
+],
+"ref": "ACC/AHA 2025 ACS, ESC 2021 Heart Failure"
+},
+{
+"id": "041",
+"sp": "shock",
+"t": "Wstrząs krwotoczny i masywne przetoczenie",
+"s": "Krwawienie z hipotensją lub wskaźnikiem wstrząsu ≥ 1",
+"sev": "max",
+"k": [
+[
+"1:1:1",
+"osocze, płytki, KKCz"
+],
+[
+"< 3 h",
+"kwas traneksamowy od urazu"
+],
+[
+"SBP 80-90",
+"do opanowania, jeśli bez urazu głowy"
+]
+],
+"ask": [
+"Próba krzyżowa, morfologia, INR, fibrynogen, TEG lub ROTEM",
+"Gazometria, mleczany, wapń zjonizowany, K⁺",
+"FAST, RTG klatki i miednicy",
+"Test ciążowy",
+"Lek przeciwkrzepliwy czy przeciwpłytkowy?"
+],
+"pearl": "Pierwsza hemoglobina może być prawidłowa: ufać mleczanom i wskaźnikowi wstrząsu.",
+"steps": [
+{
+"h": "Zatrzymać krwawienie",
+"d": [
+"Ucisk bezpośredni, staza, pas miedniczny"
+],
+"n": "Potem operacja, endoskopia lub embolizacja."
+},
+{
+"h": "Uruchomić masywne przetoczenie",
+"d": [
+"KKCz grupy 0 · 2-4 jednostki i.v.",
+"Osocze i płytki · 1:1:1"
+],
+"n": "0 Rh ujemny u kobiet mogących zajść w ciążę. Ogrzewać krew. Minimum krystaloidu."
+},
+{
+"h": "Uraz lub połóg < 3 h",
+"d": [
+"Kwas traneksamowy · 1 g i.v. w 10 min"
+],
+"n": "W 100 ml soli fizj. Uraz: potem 1 g w 8 h. Nie w krwawieniu z przewodu pokarmowego."
+},
+{
+"h": "Wapń co 4 jednostki",
+"d": [
+"Glukonian wapnia 10% · 30 ml i.v.",
+"lub Chlorek wapnia 10% · 10 ml i.v."
+],
+"n": "W 5-10 min. Zjonizowany Ca²⁺ ≥ 1,1 mmol/l."
+},
+{
+"h": "Fibrynogen < 150 mg/dl (1,5 g/l)",
+"d": [
+"Koncentrat fibrynogenu · 3-4 g i.v.",
+"lub Krioprecypitat · 10 j. i.v."
+],
+"n": "Połóg: < 200 mg/dl."
+},
+{
+"h": "Na leku przeciwkrzepliwym",
+"d": [
+"Warfaryna: 4F-PCC · 25-50 j./kg + witamina K · 10 mg i.v."
+],
+"n": "Brak PCC: osocze 15 ml/kg. DOAC: odtrutka lub PCC 50 j./kg."
+}
+],
+"warn": [
+"Litry soli fizjologicznej: rozcieńczenie, kwasica, hipotermia",
+"Permisywna hipotensja w urazie głowy: utrzymać SBP ≥ 110",
+"TK u niestabilnego pacjenta",
+"Zapominanie o wapniu"
+],
+"call": [
+"Przy uruchomieniu → chirurg, bank krwi, OIT, radiolog interwencyjny"
+],
+"out": [
+"Temperatura > 36 °C",
+"Hemoglobina 7-9 g/dl, płytki > 50 000",
+"Ca²⁺ i K⁺ co 30-60 min",
+"Mleczany spadają"
+],
+"kw": [
+"krwawienie",
+"uraz",
+"przetoczenie krwi",
+"kwas traneksamowy",
+"wskaźnik wstrząsu"
+],
+"ref": "European Trauma Bleeding Guideline 2023, ATLS 10th edition, WHO 2017 PPH"
+},
+{
+"id": "042",
+"sp": "shock",
+"t": "Wstrząs hipowolemiczny niekrwotoczny",
+"s": "Wymioty, biegunka, oparzenia, poliuria, trzecia przestrzeń",
+"sev": "high",
+"k": [
+[
+"500-1000 ml",
+"pierwszy bolus"
+],
+[
+"≥ 0,5 ml/kg/h",
+"docelowa diureza"
+],
+[
+"100 ml/kg",
+"ciężkie odwodnienie, pierwsze 3 h"
+]
+],
+"ask": [
+"Elektrolity, kreatynina, mocznik, glikemia, ketony",
+"Gazometria, mleczany",
+"Morfologia: wysoki hematokryt",
+"EKG: zmiany od K⁺",
+"USG: zapadnięta IVC, bez wolnego płynu"
+],
+"pearl": "Pozorne odwodnienie z bólem brzucha może być zapaleniem trzustki, niedrożnością lub kwasicą ketonową: szukać przyczyny.",
+"steps": [
+{
+"h": "Dwa grube wkłucia i.v.",
+"d": [
+"Krystaloid zbilansowany · 500-1000 ml i.v. w 15-30 min"
+],
+"n": "Powtarzać do poprawy tętna, ciśnienia i nawrotu kapilarnego. Starsi, niewydolność serca lub nerek: po 250 ml."
+},
+{
+"h": "Biegunka typu cholery ze wstrząsem",
+"d": [
+"Płyn Ringera z mleczanami · 30 ml/kg i.v. w 30 min",
+"potem 70 ml/kg w 2,5 h"
+],
+"n": "Zacząć nawadnianie doustne, gdy tylko pacjent pije."
+},
+{
+"h": "Potas, gdy oddaje mocz",
+"d": [
+"Chlorek potasu · 10 mEq/h i.v."
+],
+"n": "20 mEq w 500 ml. Nigdy w bolusie."
+},
+{
+"h": "Zatrzymać straty",
+"d": [
+"Ondansetron · 4 mg i.v. w 2-5 min"
+],
+"n": "Sprawdzić QTc. Insulina przy kwasicy ketonowej."
+},
+{
+"h": "MAP < 65 mimo 30 ml/kg",
+"d": [
+"Noradrenalina · 0,05-0,1 mcg/kg/min i.v."
+],
+"n": "8 mg w 250 ml 5% glukozy. Przemyśleć: sepsa, krwawienie, przełom nadnerczowy (hydrokortyzon 100 mg i.v.)."
+}
+],
+"warn": [
+"Glukoza 5% do resuscytacji: nie zostaje w naczyniach",
+"Korekta Na⁺ szybsza niż 8-10 mEq/l na 24 h",
+"Potas przed diurezą lub wynikiem K⁺",
+"Zakładanie nieżytu żołądkowo-jelitowego u starszego pacjenta z bólem brzucha"
+],
+"call": [
+"Wstrząs po 30 ml/kg, K⁺ < 2,5 lub > 6 mEq/l albo bezmocz → OIT"
+],
+"out": [
+"Prawidłowe ciśnienie ortostatyczne",
+"Oddaje mocz",
+"Powtórzono elektrolity po 4-6 h",
+"Toleruje płyny doustne"
+],
+"kw": [
+"odwodnienie",
+"biegunka",
+"wymioty",
+"suche śluzówki",
+"cholera"
+],
+"ref": "WHO Treatment of Diarrhoea 2005, ESICM 2025 Shock"
+},
+{
+"id": "043",
+"sp": "shock",
+"t": "Szybka indukcja i intubacja (RSI)",
+"s": "Pilne zabezpieczenie dróg oddechowych przy pełnym żołądku",
+"sev": "max",
+"k": [
+[
+"3-5 min",
+"preoksygenacja"
+],
+[
+"1,2 mg/kg",
+"rokuronium"
+],
+[
+"2 próby",
+"potem maska krtaniowa lub szyja"
+]
+],
+"ask": [
+"Trudne drogi oddechowe? LEMON, zaznaczyć szyję",
+"Ciśnienie: resuscytacja przed indukcją",
+"K⁺, dializa, oparzenia, porażenia: bez suksametonium",
+"Ssak, bougie, dwa laryngoskopy, kapnograf"
+],
+"pearl": "Lek wazopresyjny gotowy przed nasennym. Wstrząs: połowa dawki nasennego, pełna dawka zwiotczającego.",
+"steps": [
+{
+"h": "Preoksygenacja, głowa uniesiona 20-30°",
+"d": [
+"Maska z rezerwuarem na maksymalnym przepływie + wąsy 15 l/min"
+],
+"n": "SpO₂ < 93%: NIV lub worek z PEEP."
+},
+{
+"h": "Ciśnienie niskie lub graniczne",
+"d": [
+"Noradrenalina · 0,05-0,1 mcg/kg/min i.v.",
+"lub Fenylefryna · 100 mcg i.v."
+],
+"n": "Fenylefryna 100 mcg/ml, co 2-5 min."
+},
+{
+"h": "Lek nasenny: wybrać jeden",
+"d": [
+"Ketamina · 1-2 mg/kg i.v.",
+"lub Etomidat · 0,3 mg/kg i.v.",
+"lub Propofol · 1,5-2 mg/kg i.v."
+],
+"n": "Wstrząs: ketamina 0,5-1 lub etomidat 0,15 mg/kg; bez propofolu."
+},
+{
+"h": "Zaraz potem: zwiotczenie",
+"d": [
+"Rokuronium · 1,2 mg/kg i.v.",
+"lub Suksametonium · 1-1,5 mg/kg i.v."
+],
+"n": "Odczekać 60 s. Wstrząs: rokuronium 1,2-1,6 mg/kg."
+},
+{
+"h": "Intubować, potwierdzić",
+"d": [],
+"n": "Kapnografia z krzywą. Głębokość 21 cm kobiety, 23 cm mężczyźni."
+},
+{
+"h": "Nieudana",
+"d": [
+"Urządzenie nadgłośniowe, potem krykotyrotomia skalpelem"
+],
+"n": "Jeśli nie da się utrzymać utlenowania."
+}
+],
+"warn": [
+"Suksametonium przy hiperkaliemii, miopatii, hipertermii złośliwej albo oparzeniu, zmiażdżeniu lub odnerwieniu > 24-72 h",
+"Brak krzywej = nie w tchawicy",
+"Trzecia i czwarta próba tego samego operatora",
+"Świadomy, ale zwiotczony: rokuronium działa dłużej niż ketamina"
+],
+"call": [
+"Przewidywane trudne drogi oddechowe → anestezjolog przed pierwszym lekiem",
+"Nie można natlenić → krykotyrotomia, nie czekać"
+],
+"out": [
+"Krzywa kapnografii",
+"Ciśnienie co 2 min",
+"Sedacja włączona do 10 min",
+"RTG: rurka i płuca"
+],
+"kw": [
+"RSI",
+"drogi oddechowe",
+"intubacja",
+"ketamina",
+"rokuronium"
+],
+"ref": "SCCM 2023 RSI, DAS 2015"
+},
+{
+"id": "044",
+"sp": "shock",
+"t": "Sedacja i ustawienia po intubacji",
+"s": "Rurka założona: następne 30 minut",
+"sev": "high",
+"k": [
+[
+"6-8 ml/kg",
+"należnej masy ciała"
+],
+[
+"≤ 30 cmH₂O",
+"ciśnienie plateau"
+],
+[
+"Najpierw ból",
+"potem sedacja"
+]
+],
+"ask": [
+"Kapnografia z krzywą, ciągła",
+"Gazometria po 20-30 min",
+"RTG klatki: koniec rurki 3-5 cm nad ostrogą",
+"Ciśnienie plateau, auto-PEEP",
+"Mankiet 20-30 cmH₂O"
+],
+"pearl": "Należna masa (kg) = 50 (mężczyźni) lub 45,5 (kobiety) + 0,91 × (wzrost w cm - 152,4).",
+"steps": [
+{
+"h": "Najpierw analgezja",
+"d": [
+"Fentanyl · 50-100 mcg i.v., potem 25-200 mcg/h"
+],
+"n": "1000 mcg w 100 ml 0,9% NaCl (10 mcg/ml): 2,5-20 ml/h."
+},
+{
+"h": "Sedacja, ciśnienie stabilne",
+"d": [
+"Propofol · 5-50 mcg/kg/min i.v."
+],
+"n": "10 mg/ml, gotowy do użycia. 0,3-3 mg/kg/h."
+},
+{
+"h": "Hipotensja",
+"d": [
+"Ketamina · 0,5-1 mg/kg/h i.v.",
+"lub Midazolam · 1-2 mg i.v., potem 0,02-0,1 mg/kg/h"
+],
+"n": "Ketamina 500 mg w 250 ml (2 mg/ml). Midazolam 50 mg w 50 ml (1 mg/ml)."
+},
+{
+"h": "Ustawienia standardowe",
+"d": [],
+"n": "VT 6-8 ml/kg, częstość 14-18, PEEP 5, FiO₂ 1,0, potem zmniejszać do SpO₂ 92-96%."
+},
+{
+"h": "Astma lub POChP",
+"d": [],
+"n": "Częstość 6-10, długi wydech, PEEP 0-5."
+},
+{
+"h": "Kwasica metaboliczna",
+"d": [],
+"n": "Częstość 24-30: odtworzyć wcześniejszą wentylację. ARDS: VT 6 ml/kg, wyższy PEEP."
+}
+],
+"warn": [
+"Zwiotczony bez sedacji",
+"Objętość oddechowa według rzeczywistej masy w otyłości",
+"Zwykła częstość w ciężkiej kwasicy: NZK",
+"Nagła desaturacja: DOPE = przemieszczenie, niedrożność, odma, sprzęt"
+],
+"call": [
+"Każdy przypadek → OIT",
+"Plateau > 30 lub PaO₂/FiO₂ < 150 → intensywista, pozycja na brzuchu"
+],
+"out": [
+"Zapisano docelowy RASS",
+"Głowa uniesiona 30°, sonda żołądkowa",
+"Zapisano głębokość rurki",
+"Powtórzono gazometrię"
+],
+"kw": [
+"wentylacja mechaniczna",
+"respirator",
+"sedacja",
+"propofol",
+"fentanyl"
+],
+"ref": "SCCM PADIS 2018, ATS/ESICM/SCCM 2017 ARDS"
+},
+{
+"id": "045",
+"sp": "shock",
+"t": "Sedacja proceduralna",
+"s": "Bolesny zabieg na SOR, oddech własny",
+"sev": "mod",
+"k": [
+[
+"2 osoby",
+"operator + osoba nadzorująca sedację"
+],
+[
+"Kapnografia",
+"pierwsza wykrywa bezdech"
+],
+[
+"Połowa dawki",
+"u osób starszych lub w zespole kruchości"
+]
+],
+"ask": [
+"Drogi oddechowe, alergie, ostatni posiłek, wcześniejsze znieczulenia",
+"Klasa ASA, choroby serca i płuc, bezdech senny",
+"Zgoda",
+"Gotowe: worek z maską, ssak, leki odwracające"
+],
+"pearl": "Nie opóźniać pilnych zabiegów z powodu posiłku: ocenić ryzyko zachłyśnięcia.",
+"steps": [
+{
+"h": "Przygotowanie",
+"d": [
+"Tlen · 2-4 l/min przez wąsy"
+],
+"n": "EKG, SpO₂, ETCO₂, ciśnienie co 5 min."
+},
+{
+"h": "Bolesne: złamanie, zwichnięcie",
+"d": [
+"Ketamina · 1 mg/kg i.v. w 1-2 min"
+],
+"n": "Powtórzyć 0,5 mg/kg po 5-10 min. I.m.: 4 mg/kg. Wymioty: ondansetron 4 mg i.v."
+},
+{
+"h": "Krótkie, wymaga rozluźnienia mięśni",
+"d": [
+"Fentanyl · 0,5-1 mcg/kg i.v. powoli",
+"potem Propofol · 0,5-1 mg/kg i.v."
+],
+"n": "Propofol 0,5 mg/kg co 3 min w razie potrzeby."
+},
+{
+"h": "Kardiowersja",
+"d": [
+"Etomidat · 0,1-0,15 mg/kg i.v.",
+"lub Midazolam · 1-2 mg i.v."
+],
+"n": "Midazolam: co 2-3 min, zwykle maks. 5 mg; pełny efekt po 3-5 min."
+},
+{
+"h": "Bezdech",
+"d": [
+"Nalokson · 0,1 mg i.v. co 2-3 min",
+"Flumazenil · 0,2 mg i.v. w 15 s"
+],
+"n": "Najpierw wysunięcie żuchwy, stymulacja, worek z maską. Flumazenil co 1 min, maks. 1 mg; nie u przewlekle przyjmujących benzodiazepiny."
+}
+],
+"warn": [
+"Operator pilnujący jednocześnie sedacji",
+"Dokładanie dawek przed szczytem działania pierwszej",
+"Propofol przy hipotensji",
+"Odejście, gdy ból ustąpi: bezdech pojawia się po zabiegu"
+],
+"call": [
+"ASA ≥ III, trudne drogi oddechowe lub ciężki bezdech senny → anestezjolog",
+"Skurcz krtani nieustępujący po CPAP i wysunięciu żuchwy → pomoc do dróg oddechowych od razu"
+],
+"out": [
+"Wybudzony, mowa i parametry wyjściowe",
+"SpO₂ bez tlenu jak przedtem",
+"Chodzi bezpiecznie, z osobą towarzyszącą",
+"Bez prowadzenia pojazdów 24 h"
+],
+"kw": [
+"płytka sedacja",
+"nastawienie",
+"kardiowersja",
+"ketamina",
+"propofol"
+],
+"ref": "ACEP 2018 Unscheduled Procedural Sedation, ASA 2018"
+},
+{
+"id": "046",
+"sp": "shock",
+"t": "Obrzęk naczynioruchowy bez pokrzywki",
+"s": "Obrzęk warg, języka lub krtani, bez świądu i bąbli",
+"sev": "max",
+"k": [
+[
+"Bez bąbli",
+"myśleć o bradykininie"
+],
+[
+"Inhibitor ACE",
+"najczęstsza przyczyna polekowa"
+],
+[
+"30 mg s.c.",
+"ikatybant w napadzie dziedzicznym"
+]
+],
+"ask": [
+"Inhibitor ACE, sakubitryl, gliptyna, alteplaza?",
+"Wywiad rodzinny, wcześniejsze napady, ból brzucha",
+"Głos, ślinienie, stridor, język: laryngoskopia giętka",
+"C4 (niskie w dziedzicznym); tryptaza w razie wątpliwości"
+],
+"pearl": "Brak odpowiedzi na adrenalinę, lek przeciwhistaminowy i steroid sam wskazuje na bradykininę.",
+"steps": [
+{
+"h": "Najpierw drogi oddechowe",
+"d": [],
+"n": "Zmiana głosu, ślinienie lub stridor: intubacja fiberoskopowa przy zachowanej świadomości, szyja przygotowana do krykotyrotomii."
+},
+{
+"h": "Nie wykluczono anafilaksji",
+"d": [
+"Adrenalina · 0,5 mg i.m. w udo"
+],
+"n": "0,5 ml roztworu 1 mg/ml. W razie wątpliwości zawsze podać."
+},
+{
+"h": "Dziedziczny: wybrać jeden",
+"d": [
+"Koncentrat inhibitora C1 · 20 j./kg i.v. powoli",
+"lub Ikatybant · 30 mg s.c. w brzuch"
+],
+"n": "Ikatybant: powtarzać co 6 h, maks. 3 dawki/24 h. Ciąża: inhibitor C1."
+},
+{
+"h": "Żaden niedostępny",
+"d": [
+"Osocze świeżo mrożone · 2 jednostki i.v."
+],
+"n": "Około 10-15 ml/kg. Rzadko może nasilić obrzęk: gotowość do zabezpieczenia dróg oddechowych."
+},
+{
+"h": "Inhibitor ACE",
+"d": [
+"Odstawić na całe życie"
+],
+"n": "Leczenie wspomagające. Ikatybant nie wykazał stałej korzyści. Słabe dowody: kwas traneksamowy 1 g i.v. w 10 min."
+}
+],
+"warn": [
+"Zaufanie do leków przeciwhistaminowych i steroidów: tu nie działają",
+"Wypis z obrzękiem języka lub krtani",
+"Zamiana na inny inhibitor ACE lub sakubitryl z walsartanem",
+"Powtarzane próby intubacji na ślepo"
+],
+"call": [
+"Język, dno jamy ustnej lub krtań → anestezjolog, laryngolog, OIT",
+"Dziedziczny → alergolog lub immunolog"
+],
+"out": [
+"Obserwacja do wyraźnego cofania się, ≥ 6-12 h",
+"Inhibitor ACE wpisany jako uczulenie",
+"Pobrano C4",
+"Powtórzyć laryngoskopię przy zmianie głosu"
+],
+"kw": [
+"obrzęk języka",
+"obrzęk warg",
+"bradykinina",
+"dziedziczny obrzęk naczynioruchowy",
+"enalapryl"
+],
+"ref": "WAO/EAACI 2021 Hereditary Angioedema"
+}
+]

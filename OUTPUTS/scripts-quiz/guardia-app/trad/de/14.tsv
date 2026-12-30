@@ -1,0 +1,636 @@
+6610	Ischämischer Schlaganfall: Thrombolyse
+6611	Behinderndes Defizit, zuletzt gesund gesehen vor weniger als 4,5 h
+6612	4,5 h
+6613	ab zuletzt gesund gesehen
+6614	≤ 25 min
+6615	Door-to-CT
+6616	≤ 60 min
+6617	Door-to-Needle, ideal ≤ 30
+6618	Genaue Uhrzeit zuletzt gesund gesehen, NIHSS
+6619	Zuerst BZ: unter 60 mg/dL (3,3 mmol/L) korrigieren und erneut untersuchen
+6620	CT, dann ohne Verzögerung CT-Angiographie
+6621	INR, Thrombozyten nur bei Antikoagulation oder V. a. Gerinnungsstörung
+6622	Zähle ab dem Zeitpunkt „zuletzt gesund gesehen“, nicht ab dem Auffinden.
+6623	RR über 185/110? Zuerst senken
+6624	Labetalol · 10-20 mg i.v.
+6625	Urapidil · 12,5-25 mg i.v.
+6626	Eines wählen. Labetalol über 1-2 min. Nicardipin: alle 5-15 min um 2,5 mg/h steigern, max. 15 mg/h.
+6627	CT ohne Blut: lysieren (eines wählen)
+6628	Tenecteplase · 0,25 mg/kg i.v., max. 25 mg
+6629	Alteplase · 0,9 mg/kg i.v., max. 90 mg
+6630	Tenecteplase: einmaliger Bolus über 5 s. Alteplase: 10 % über 1 min, den Rest über 60 min.
+6631	Verschluss eines großen Gefäßes?
+6632	Zusätzlich Thrombektomie, ohne die Lysewirkung abzuwarten.
+6633	Erste 24 h
+6634	RR unter 180/105. 2 h lang alle 15 min prüfen, 6 h lang alle 30 min, dann stündlich.
+6635	Kopfschmerz, Erbrechen oder Verschlechterung nach der Lyse?
+6636	Kryopräzipitat · 10 Einheiten i.v.
+6637	Tranexamsäure · 1 g i.v.
+6638	Alteplase stoppen, Notfall-CT. Bei Blutung: Kryopräzipitat über 10-30 min, Tranexamsäure über 10 min.
+6639	Kardiale Tenecteplase-Dosis (0,5 mg/kg)
+6640	Antithrombotika innerhalb von 24 h nach der Lyse
+6641	INR über 1,7, Thrombozyten unter 100.000/mm³, DOAK in den letzten 48 h: keine Lyse ohne Spezialisten
+6642	Keine Lyse: ausgedehnte Hypodensität, Endokarditis, Aortendissektion, Hirntumor, SHT oder Neurochirurgie in den letzten 14 Tagen
+6643	Verschluss eines großen Gefäßes → sofort Thrombektomiezentrum
+6644	Beginn unbekannt oder 4,5-24 h mit rettbarem Gewebe → Stroke-Team
+6645	Dosis und Gewicht doppelt geprüft
+6646	Schlucktest vor oraler Aufnahme
+6647	CT nach 24 h vor Antithrombotika
+6648	Schlaganfall
+6649	hängender Mundwinkel
+6650	Aphasie
+6651	Hemiparese
+6652	Tenecteplase
+6653	Alteplase
+6654	Ischämischer Schlaganfall außerhalb des Zeitfensters
+6655	Keine Lyse möglich oder nicht behinderndes Defizit
+6656	≤ 24 h
+6657	Thrombektomie noch möglich
+6658	RR nur darüber behandeln
+6659	Zeitfenster für den ASS-Beginn
+6660	CT und CT-Angiographie: Verschluss?
+6661	BZ am Bett
+6662	EKG und Troponin: Vorhofflimmern
+6663	Außerhalb des Lysefensters heißt nicht außerhalb des Thrombektomiefensters.
+6664	Verschluss innerhalb von 24 h?
+6665	Zuerst das Thrombektomiezentrum anrufen, auch bei Basilarisverschluss.
+6666	Schlucktest, dann Plättchenhemmer
+6667	ASS · 300 mg p.o.
+6668	Schlucktest nicht bestanden: 300 mg rektal. Dann 75-100 mg täglich.
+6669	Leichter Schlaganfall (NIHSS ≤ 3), nicht kardioembolisch, keine Lyse
+6670	Statt Schritt 2, innerhalb von 24 h. Dann ASS 75-100 mg + Clopidogrel 75 mg täglich für 21 Tage, danach Monotherapie.
+6671	RR über 220/120?
+6672	Labetalol · 10 mg i.v.
+6673	Eines wählen. Labetalol über 1-2 min. Nur um etwa 15 % in 24 h senken.
+6674	Bei über 38 °C: alle 6 h, max. 4 g/Tag. BZ 140-180 mg/dL (7,8-10 mmol/L). SpO2 ≥ 94 %.
+6675	RR von 180 oder 200 senken: vergrößert den Infarkt
+6676	Orale Medikamente oder Essen vor dem Schlucktest
+6677	Heparin in voller Dosis als Routine
+6678	Duale Plättchenhemmung bei großem Infarkt
+6679	Verschluss in der CT-Angiographie → Thrombektomiezentrum
+6680	Eintrübung bei großem Infarkt oder Kleinhirninfarkt → Neurochirurgie und Intensivstation
+6681	Schlucktest dokumentiert
+6682	Pneumatische Kompression bei Immobilität
+6683	Atorvastatin 80 mg p.o. täglich bei atherosklerotischer Ursache
+6684	später Schlaganfall
+6685	Wake-up-Stroke
+6686	leichter Schlaganfall
+6687	Thrombektomie
+6688	Transitorische ischämische Attacke
+6689	Defizit vollständig zurückgebildet, Bildgebung ohne Infarkt
+6690	höchstes Schlaganfallrisiko
+6691	ABCD2 ≥ 4
+6692	21 Tage
+6693	duale Plättchenhemmung
+6694	EKG: Vorhofflimmern
+6695	CT oder besser Diffusions-MRT
+6696	CT-Angiographie oder Doppler der Halsgefäße
+6697	Das Risiko sinkt deutlich, wenn die Therapie am selben Tag beginnt.
+6698	Sicherstellen, dass kein Defizit bleibt
+6699	Defizit besteht weiter: Stroke-Alarm auslösen.
+6700	Blutung ausschließen, dann ABCD2 ≥ 4
+6701	Innerhalb von 24 h. Dann ASS 75-100 mg + Clopidogrel 75 mg täglich für 21 Tage, danach Monotherapie.
+6702	ABCD2 unter 4
+6703	Vorhofflimmern?
+6704	Statt Plättchenhemmern, sobald eine Blutung ausgeschlossen ist. 2,5 mg bei 2 von: Alter ≥ 80, Gewicht ≤ 60 kg, Kreatinin ≥ 1,5 mg/dL (133 µmol/L).
+6705	Langzeitrisiko senken
+6706	Atorvastatin · 80 mg p.o. täglich
+6707	RR-Therapie vor oder kurz nach der Entlassung beginnen.
+6708	Ohne Bildgebung der Karotiden entlassen
+6709	Isolierte Synkope, Verwirrtheit oder Schwindel als TIA bezeichnen
+6710	Duale Plättchenhemmung über Monate: Blutung ohne Nutzen
+6711	Sich nur auf einen niedrigen ABCD2 verlassen: Karotisstenose oder VHF ist trotzdem Hochrisiko
+6712	Wiederholte oder zunehmende Episoden → aufnehmen, Stroke-Team
+6713	Symptomatische Karotisstenose ≥ 50 % → Gefäßchirurgie, ideal innerhalb von 2 Wochen
+6714	Neurologische Untersuchung normal
+6715	EKG und Gefäßbildgebung befundet
+6716	Neurologische Vorstellung in 24-48 h oder Aufnahme
+6717	TIA
+6718	Mini-Schlaganfall
+6719	vorübergehende Schwäche
+6720	Amaurosis fugax
+6721	vorübergehende Aphasie
+6722	Intrazerebrale Blutung
+6723	Blut im CT, kein Trauma
+6724	130-140 mmHg
+6725	systolisches Ziel
+6726	bis zum ersten RR-Medikament und zur Antagonisierung
+6727	≥ 15 ml
+6728	Kleinhirn: OP
+6729	Sofort CT, CT-Angiographie, wenn verfügbar
+6730	GCS, Pupillen, NIHSS
+6731	Welches Antikoagulans, Uhrzeit der letzten Dosis
+6732	Das Hämatom wächst früh: RR senken und antagonisieren, gleichzeitig.
+6733	Intubieren bei GCS ≤ 8 oder ungeschütztem Atemweg. Oberkörper 30°.
+6734	Systolisch 140-220: auf 130-140 senken
+6735	Eines wählen. Labetalol über 1-2 min. Nicardipin: alle 5-15 min um 2,5 mg/h steigern, max. 15 mg/h. Ziel innerhalb von 30-60 min. Über 220: langsamer.
+6736	Warfarin, INR ≥ 2
+6737	PPSB (4F) · 25-50 I.E./kg i.v.
+6738	Vitamin K · 10 mg i.v.
+6739	INR 1,3-1,9: 10-20 I.E./kg. Vitamin K in 50 ml NaCl über 20-30 min. Kein PPSB: Plasma 10-15 ml/kg i.v.
+6740	Direktes orales Antikoagulans
+6741	Apixaban oder Rivaroxaban: PPSB (4F) · 50 I.E./kg i.v.
+6742	Idarucizumab: zwei Flaschen zu 2,5 g, je 5-10 min. Nicht verfügbar: PPSB 50 I.E./kg.
+6743	Heparin
+6744	Protamin · 1 mg pro 100 I.E. i.v., max. 50 mg
+6745	Die letzten 2-3 h zählen. Über 10 min.
+6746	Unter 130 mmHg systolisch senken
+6747	Mit der Antagonisierung auf den INR warten
+6748	Thrombozyten bei ASS ohne OP: schädlich
+6749	Steroide oder prophylaktische Antiepileptika
+6750	Kleinhirnblutung ≥ 15 ml, Hydrozephalus oder Verschlechterung → sofort Neurochirurgie
+6751	Alle anderen → Stroke-Unit oder Intensivstation
+6752	Systolisch 130-140 und stabil
+6753	INR nach PPSB wiederholen
+6754	CT nach 6-24 h wiederholen
+6755	hämorrhagischer Schlaganfall
+6756	Hirnblutung
+6757	Schlimmster Kopfschmerz des Lebens, schlagartig
+6758	CT schließt sie nahezu aus
+6759	< 160 mmHg
+6760	systolisch vor der Ausschaltung
+6761	60 mg / 4 h
+6762	Nimodipin für 21 Tage
+6763	Sofort CT ohne KM
+6764	CT negativ und über 6 h: Lumbalpunktion oder CT-Angiographie
+6765	CT-Angiographie, wenn Blut bestätigt
+6766	EKG, Troponin, Natrium, Gerinnung
+6767	Die Nachblutung in den ersten 24 h tötet: Aneurysma früh ausschalten.
+6768	Atemweg und Grad
+6769	GCS, Pupillen, Hunt-Hess. Oberkörper 30°, ruhiger Raum.
+6770	Paracetamol · 1 g i.v.
+6771	Ondansetron · 4 mg i.v.
+6772	Paracetamol über 15 min. Fentanyl und Ondansetron langsam, über mindestens 2 min.
+6773	Systolisch über 160?
+6774	Eines wählen. Labetalol über 1-2 min. Schwankungen und Hypotonie vermeiden: MAP über 65 mmHg.
+6775	Verzögerter Ischämie vorbeugen
+6776	Nimodipin · 60 mg p.o. alle 4 h
+6777	Für 21 Tage. Bei RR-Abfall: 30 mg alle 2 h. Über Sonde, wenn Schlucken nicht möglich.
+6778	Antikoaguliert?
+6779	Sofort antagonisieren wie bei intrazerebraler Blutung.
+6780	Nimodipin-Kapseln i.v. gegeben: tödlich, nur oral oder über Sonde
+6781	Bei negativem CT, das nach 6 h gemacht wurde, aufhören
+6782	Von Migräne sprechen, weil der Schmerz besser wurde
+6783	Flüssigkeitsrestriktion bei niedrigem Natrium: verursacht Ischämie
+6784	Jede Subarachnoidalblutung → Neurochirurgie und endovaskuläres Zentrum
+6785	Eintrübung oder Hydrozephalus → sofort externe Ventrikeldrainage
+6786	Aneurysmaversorgung innerhalb von 24 h geplant
+6787	Neurologische Kontrollen stündlich
+6788	Natrium zweimal täglich
+6789	RR unter 160 und keine Hypotonie
+6790	SAB
+6791	Donnerschlagkopfschmerz
+6792	Nackensteifigkeit
+6793	Aneurysma
+6794	Vernichtungskopfschmerz
+6795	Status epilepticus
+6796	Krampfanfall ≥ 5 min oder kein Erwachen zwischen den Anfällen
+6797	5 min
+6798	Therapiebeginn
+6799	20 min
+6800	Zweitlinie läuft
+6801	40 min
+6802	Narkose und Intubation
+6803	BZ in der ersten Minute
+6804	Natrium, Kalzium, Magnesium, BGA
+6805	Medikamentenspiegel, Schwangerschaftstest
+6806	CT, sobald durchbrochen
+6807	Der übliche Fehler: eine zu kleine erste Dosis.
+6808	0-5 min: ABC und BZ
+6809	Glukose · 25 g i.v.
+6810	Nur bei unter 60 mg/dL (3,3 mmol/L): 50 ml mit 50 %. Alkohol oder Mangelernährung: Thiamin 100 mg i.v.
+6811	Über 20 Wochen schwanger oder postpartal: zuerst Magnesium
+6812	Magnesiumsulfat · 4 g i.v.
+6813	In 100 ml über 15-20 min, dann 1 g/h.
+6814	5-20 min: Erstlinie, eines wählen
+6815	Midazolam · 10 mg i.m.
+6816	Lorazepam · 0,1 mg/kg i.v., max. 4 mg
+6817	Diazepam · 0,15-0,2 mg/kg i.v., max. 10 mg
+6818	Midazolam, wenn kein i.v. Zugang (über 40 kg, einmalig). i.v. über 2-5 min, nach 5 min einmal wiederholen.
+6819	20-40 min: Zweitlinie, eines wählen
+6820	Levetiracetam · 60 mg/kg i.v., max. 4500 mg
+6821	Valproat · 40 mg/kg i.v., max. 3000 mg
+6822	Phenytoin · 20 mg/kg i.v., max. 2000 mg
+6823	Die ersten beiden: 100 ml NaCl, 10-15 min. Phenytoin: nur NaCl, max. 50 mg/min (25 bei Älteren oder Herzkranken), EKG- und RR-Überwachung.
+6824	Über 40 min: Drittlinie, intubieren
+6825	Midazolam · 0,2 mg/kg i.v.
+6826	Propofol · 1-2 mg/kg i.v.
+6827	Dann Midazolam 0,05-2 mg/kg/h oder Propofol 1-4 mg/kg/h, unter EEG.
+6828	Das Benzodiazepin in 1-2 mg stückeln
+6829	Valproat in der Schwangerschaft oder bei Lebererkrankung
+6830	Phenytoin bei toxischen Krampfanfällen
+6831	Nonkonvulsiven Status übersehen
+6832	Kein Ansprechen auf die Zweitlinie → Intensivstation
+6833	Kein Erwachen nach 30-60 min → Notfall-EEG
+6834	Ursache gefunden
+6835	Zweitlinie gegeben, auch wenn der Anfall endete
+6836	Atemweg sicher
+6837	Krämpfe
+6838	Epilepsie
+6839	Anfall
+6840	postiktal
+6841	Status
+6842	Erster Krampfanfall, bereits erholt
+6843	Erster Krampfanfall, Befund normal, wieder wie zuvor
+6844	BZ
+6845	und Natrium zuerst
+6846	vor Entlassung bei Erwachsenen
+6847	Kein Medikament
+6848	wenn Untersuchung und Befunde normal
+6849	Fremdanamnese: was gesehen, wie lange, wie erholt
+6850	BZ am Bett, Natrium, Kalzium
+6851	Schwangerschaftstest und EKG
+6852	CT ohne KM
+6853	Alkohol, Tramadol, Bupropion, Entzug
+6854	Ein einzelner unprovozierter Krampfanfall ist keine Epilepsie und braucht in der Notaufnahme meist keine Therapie.
+6855	War es wirklich ein Krampfanfall?
+6856	Seitlicher Zungenbiss und danach Verwirrtheit: Krampfanfall. Blässe, rasche Erholung: Synkope. QT prüfen.
+6857	Auslöser korrigieren
+6858	Bei unter 60 mg/dL (3,3 mmol/L). Natrium unter 120 mit Krampfanfall: siehe Protokoll Hyponatriämie.
+6859	Alkoholbedingt
+6860	Lorazepam · 2 mg i.v.
+6861	Langsam über 2 min. Senkt das Rezidivrisiko. Zusätzlich Thiamin 100 mg i.v.
+6862	Läsion im CT oder frühere Anfälle?
+6863	Levetiracetam · 500 mg p.o. alle 12 h
+6864	Beginn nach Rücksprache mit der Neurologie. Halbieren bei KrCl unter 30 ml/min.
+6865	Lorazepam · 4 mg i.v.
+6866	Über 2 min. Bei Dauer ≥ 5 min Status-Protokoll.
+6867	Synkope mit Zuckungen als Epilepsie einordnen
+6868	Ohne EKG oder Schwangerschaftstest entlassen
+6869	Mit Fieber, Kopfschmerz, HIV oder Antikoagulanzien ohne indizierte Bildgebung oder Lumbalpunktion entlassen
+6870	Hintere Schulterluxation vergessen
+6871	Fokales Defizit, Fieber, zweiter Anfall oder keine volle Erholung → aufnehmen
+6872	Läsion im CT → Neurologie oder Neurochirurgie
+6873	Untersuchung normal, Bewusstseinslage wie zuvor
+6874	Kein Autofahren, keine Höhen, nicht allein schwimmen bis zur Kontrolle
+6875	Ambulant EEG und MRT
+6876	Entlassung in Begleitung
+6877	erster Krampfanfall
+6878	Zungenbiss
+6879	Bekanntes Muster, neurologische Untersuchung normal
+6880	Prochlorperazin
+6881	Infusionsdauer: weniger Akathisie
+6882	0 Opioide
+6883	sie verschlechtern es
+6884	Ist es die übliche Migräne? Wenn nicht, Protokoll Warnzeichen
+6885	Vollständige neurologische Untersuchung, Nacken und Temperatur
+6886	Triptane oder Ergotamine in den letzten 24 h
+6887	Das Antiemetikum behandelt den Schmerz, nicht nur das Erbrechen.
+6888	Erstlinie, eines wählen
+6889	Prochlorperazin · 10 mg i.v.
+6890	Metoclopramid · 10 mg i.v.
+6891	In 50-100 ml NaCl über 15 min. Unruhe: Diphenhydramin 25 mg i.v. über 2 min.
+6892	Zusätzlich Entzündungshemmer
+6893	Ketorolac · 15-30 mg i.v.
+6894	Über 1-2 min. Nicht bei Nierenerkrankung, Ulkus, Antikoagulation oder Schwangerschaft.
+6895	Keine Gefäßerkrankung und kein Triptan in 24 h
+6896	Sumatriptan · 6 mg s.c.
+6897	Nach 1 h eine Wiederholung möglich, max. 12 mg in 24 h.
+6898	Keine Besserung, oder als Erstlinie bei Erfahrung
+6899	Okzipitalisblockade: Bupivacain 0,5 % · 2-3 ml pro Seite
+6900	N. occipitalis major, vorher aspirieren.
+6901	Rezidivrisiko senken
+6902	Einzeldosis, über 2-5 min.
+6903	Morphin, Hydromorphon oder Tramadol: weniger Linderung, mehr Wiedervorstellungen
+6904	Triptane bei KHK, Schlaganfall oder unkontrollierter Hypertonie
+6905	Triptan innerhalb von 24 h nach Ergotamin
+6906	Jeden Kopfschmerz, der besser wird, Migräne nennen
+6907	Neues Defizit, Fieber oder anders als sonst → Protokoll Kopfschmerz mit Warnzeichen
+6908	Über 72 h oder kein Ansprechen → Neurologie
+6909	Schmerz gebessert, verträgt Flüssigkeit
+6910	Erneute Untersuchung normal
+6911	Akutmedikation ≤ 2 Tage pro Woche
+6912	Weiß, wann wiederkommen
+6913	Lichtscheu
+6914	Aura
+6915	Hemikranie
+6916	Donnerschlagkopfschmerz und Kopfschmerz mit Warnzeichen
+6917	Schmerzmaximum innerhalb von 1 min oder irgendein Warnzeichen
+6918	< 1 min
+6919	bis zum Schmerzmaximum
+6920	neuer Kopfschmerz: an Riesenzellarteriitis denken
+6921	Normales CT
+6922	schließt den Fall nicht ab
+6923	CT-Angiographie von Kopf und Hals, venöse Phase
+6924	Lumbalpunktion, wenn CT negativ und über 6 h
+6925	BSG und CRP bei über 50
+6926	CO-Hb, wenn mehrere erkrankt
+6927	Auch Dissektion, Sinusvenenthrombose und Vasokonstriktion haben ein normales CT.
+6928	Warnzeichen durchgehen
+6929	Fieber, Defizit, Papillenödem, Krebs, HIV, Schwangerschaft oder Wochenbett, Antikoagulanzien, Belastung.
+6930	Fieber oder Nackensteifigkeit: nicht warten
+6931	Ceftriaxon · 2 g i.v.
+6932	Vancomycin · 25-30 mg/kg i.v.
+6933	Dexamethason zuerst oder gleichzeitig. Ceftriaxon über 30 min, Vancomycin mit 15 mg/min oder langsamer. Über 50 oder immunsupprimiert: Ampicillin 2 g i.v.
+6934	Über 50 mit Kieferschmerz oder Visusverlust
+6935	Methylprednisolon · 1 g i.v.
+6936	Prednison · 60 mg p.o.
+6937	Visusverlust: i.v. in 250 ml über ≥ 1 h, täglich für 3 Tage. Sonst oral.
+6938	Sinusvenenthrombose gesichert
+6939	Auch bei hämorrhagischem Infarkt. Alle 24 h bei KrCl unter 30 ml/min.
+6940	Über 15 min. Keine Triptane, bis Vasokonstriktion ausgeschlossen ist.
+6941	Entlassen, weil die Analgesie wirkte
+6942	Mit Steroiden auf die Biopsie warten
+6943	Akuten Glaukomanfall übersehen: schau ins Auge
+6944	Kopfschmerz im Wochenbett als Spannungskopfschmerz einordnen
+6945	Blutung, Dissektion oder Thrombose → Neurochirurgie oder Stroke-Team
+6946	Visusverlust → sofort Augenheilkunde
+6947	Ursache benannt oder ausgeschlossen
+6948	Fundus und Gesichtsfeld
+6949	Klare Anweisung zur Wiedervorstellung
+6950	plötzlicher Kopfschmerz
+6951	Arteriitis temporalis
+6952	Dissektion
+6953	Sinusvenenthrombose
+6954	RCVS
+6955	Akuter Schwindel
+6956	Ist es das Ohr oder das Kleinhirn?
+6957	HINTS
+6958	nur bei aktuellem Nystagmus
+6959	lageabhängig: Dix-Hallpike
+6960	Kann nicht gehen
+6961	an Schlaganfall denken
+6962	Dauerhaft oder in Attacken? Was löst ihn aus?
+6963	Gang: kann allein sitzen und gehen?
+6964	Dauerhaft mit Nystagmus: HINTS
+6965	Lageabhängige Attacken: Dix-Hallpike
+6966	Bei Dauerschwindel ist ein normaler Kopfimpulstest das schlechte Zeichen.
+6967	Zentrales Zeichen?
+6968	Normaler Kopfimpulstest, Blickrichtungsnystagmus, vertikale Skew-Deviation, neue Taubheit, Defizit oder nicht gehfähig: als Schlaganfall behandeln.
+6969	Lageabhängig, hinterer Bogengang
+6970	Epley-Manöver auf der betroffenen Seite. Wiederholen, wenn es anhält. Keine Medikamente nötig.
+6971	Erbrechen und Übelkeit
+6972	Eines wählen. Ondansetron über 2-5 min. Metoclopramid über 15 min.
+6973	Dauerschwindel, kurzfristige Linderung
+6974	Dimenhydrinat · 50 mg i.v. oder i.m.
+6975	Diazepam · 5 mg p.o.
+6976	i.v. in 10 ml NaCl über 2 min. Maximal 2-3 Tage: verzögert die Kompensation.
+6977	Neuritis vestibularis innerhalb von 72 h
+6978	Prednison · 60 mg p.o. täglich
+6979	5 Tage, dann über 5 ausschleichen. Schwache Evidenz: mit dem Patienten entscheiden.
+6980	CT ohne KM zum Ausschluss eines Hirnstamm- oder Kleinhirninfarkts: übersieht die meisten
+6981	HINTS bei Patienten ohne Schwindel oder Nystagmus im Moment der Untersuchung
+6982	Wochenlang Sedativa
+6983	Jemanden entlassen, der nicht gehen kann
+6984	Jedes zentrale Zeichen → MRT mit Diffusion und Angiographie, Neurologie
+6985	Plötzliche Taubheit → zuerst Schlaganfall, dann HNO
+6986	Geht ohne Hilfe
+6987	HINTS oder Dix-Hallpike dokumentiert
+6988	Kein Autofahren, solange symptomatisch
+6989	Schwindel
+6990	BPLS
+6991	Neuritis vestibularis
+6992	Nystagmus
+6993	Kleinhirninfarkt
+6994	Aufsteigende Schwäche mit abgeschwächten oder fehlenden Reflexen
+6995	< 20 ml/kg
+6996	Vitalkapazität: intubieren
+6997	0,4 g/kg
+6998	IVIG täglich für 5 Tage
+6999	4 Wochen
+7000	Maximum der Schwäche
+7001	Vitalkapazität und Inspirationsdruck jetzt, dann alle 4-6 h
+7002	Reflexe, Kopfbeugung, Schlucken, Gang
+7003	Kalium, Magnesium, Phosphat, CK
+7004	Lumbalpunktion: Protein hoch, wenig Zellen
+7005	Eine normale Sauerstoffsättigung ist trügerisch: sie fällt zuletzt.
+7006	Reicht die Atmung?
+7007	Vitalkapazität unter 20 ml/kg, Inspirationsdruck schwächer als -30 cmH2O, Exspirationsdruck unter 40 oder Abfall um 30 %: elektiv intubieren.
+7008	Intubation
+7009	Auf große RR-Schwankungen gefasst sein: Ketamin bei Instabilität reduzieren.
+7010	Kann nicht allein gehen, erste 2 Wochen
+7011	Immunglobulin · 0,4 g/kg/Tag i.v.
+7012	Für 5 Tage, langsam beginnen. Plasmapherese (4-5 Sitzungen, bis 4 Wochen) ist gleichwertig.
+7013	Vorbeugen und lindern
+7014	Enoxaparin · 40 mg s.c. täglich
+7015	Gabapentin · 300 mg p.o. alle 8 h
+7016	Neuropathischer Schmerz ist häufig. Beide bei Niereninsuffizienz anpassen.
+7017	RR oder Rhythmus instabil
+7018	Kleine Dosen kurz wirksamer Medikamente. Bradykardie beim Absaugen: Atropin 0,5-1 mg i.v.
+7019	Succinylcholin: tödliche Hyperkaliämie
+7020	Kortikosteroide: helfen nicht
+7021	Auf die Lumbalpunktion warten: das Protein kann in der ersten Woche normal sein
+7022	Plasmapherese und danach IVIG kombinieren
+7023	Fallende Vitalkapazität, Gesichts- oder Schluckschwäche, Dysautonomie → Intensivstation
+7024	Jeder Verdacht → Neurologie und Aufnahme
+7025	Vitalkapazität alle 4-6 h dokumentiert
+7026	Schlucken geprüft
+7027	EKG und RR kontinuierlich
+7028	Sensibles Niveau oder Blase/Mastdarm → MRT der Wirbelsäule
+7029	aufsteigende Lähmung
+7030	Areflexie
+7031	Schwäche
+7032	Kribbeln
+7033	postinfektiös
+7034	Myasthene Krise
+7035	Myasthenie mit Atem- oder Schluckversagen
+7036	Vitalkapazität: Intensivstation
+7037	< 15 ml/kg
+7038	2 g/kg
+7039	IVIG gesamt, über 2-5 Tage
+7040	Vitalkapazität und Inspirationsdruck alle 2-4 h
+7041	Kopfbeugung, in einem Atemzug bis 20 zählen, Schlucken
+7042	BGA: der CO2-Anstieg kommt spät
+7043	Auslöser: Infektion, neues Medikament, OP
+7044	Der Patient wirkt ruhig, weil die Gesichtsmuskeln keine Not zeigen.
+7045	Atmung früh unterstützen
+7046	Aufsetzen, absaugen, NIV, bevor das CO2 45 mmHg übersteigt, wenn das Sekret beherrscht ist. Elektiv intubieren.
+7047	Rocuronium · 0,6 mg/kg i.v.
+7048	Rocuronium in halber üblicher Dosis: sehr empfindlich und verlängert. Antagonisierung: Sugammadex 2-4 mg/kg i.v.
+7049	Pyridostigmin pausieren
+7050	Solange intubiert oder voller Sekret. Bei Besserung wieder beginnen.
+7051	Schnelle Immuntherapie, eines wählen
+7052	Plasmapherese · 5 Sitzungen
+7053	Immunglobulin · 0,4 g/kg/Tag i.v., 5 Tage
+7054	Plasmapherese wirkt schneller. IVIG langsam beginnen.
+7055	Infektion behandeln
+7056	In 100 ml über 30 min. Medikamente wählen, die die neuromuskuläre Endplatte nicht blockieren.
+7057	Fluorchinolone, Makrolide, Aminoglykoside, Magnesium i.v., Betablocker: Atemversagen
+7058	Hochdosierte Steroide ohne gesicherten Atemweg
+7059	Sich auf SpO2 oder BGA verlassen
+7060	Succinylcholin in normaler Dosis: unvorhersehbare Wirkung
+7061	Vitalkapazität unter 20 ml/kg oder schlechtes Schlucken → Intensivstation
+7062	Jede Krise → Neurologie für Plasmapherese oder IVIG
+7063	Verlauf der Vitalkapazität
+7064	Neue Medikamente einzeln überprüft
+7065	Nüchtern bei schlechtem Schlucken
+7066	Ptosis
+7067	Doppelbilder
+7068	Dysphagie
+7069	Myasthenia gravis
+7070	Akute Rückenmarkkompression
+7071	Schwache Beine, sensibles Niveau, Harnverhalt oder Reithosenanästhesie
+7072	16 mg
+7073	Dexamethason, wenn metastatisch
+7074	> 200 ml
+7075	Restharn: V. a. Cauda equina
+7076	Ganze Wirbelsäule
+7077	MRT, nicht nur die schmerzhafte Höhe
+7078	Notfall-MRT der ganzen Wirbelsäule
+7079	Restharn, perineale Sensibilität, Analtonus
+7080	Genaue Uhrzeit des Kraftverlusts der Beine
+7081	CRP, Blutkulturen bei Fieber, INR
+7082	Krebs, i.v. Drogenkonsum, Antikoagulanzien
+7083	Wer gehend in den OP kommt, geht hinaus. Wer gelähmt ankommt, erholt sich selten.
+7084	Wirbelsäule schützen
+7085	Flach und achsengerecht lagern bei Instabilität oder Trauma. Blasenkatheter bei Harnverhalt.
+7086	Metastase mit Defizit
+7087	Dexamethason · 16 mg p.o. oder i.v.
+7088	i.v. über 5 min. Dann 16 mg täglich in 1-2 Dosen bis zu OP oder Bestrahlung.
+7089	Epiduralabszess: Kulturen, dann Antibiotika
+7090	Ceftriaxon · 2 g i.v. alle 12 h
+7091	Vancomycin mit 15 mg/min oder langsamer. Ceftriaxon über 30 min. Kein Aufschub bei Defizit oder Sepsis.
+7092	Epiduralhämatom
+7093	Antikoagulation sofort antagonisieren und operieren.
+7094	Morphin · 2-5 mg i.v.
+7095	Morphin alle 5-10 min nach Wirkung. Paracetamol über 15 min.
+7096	Auf Inkontinenz warten: sie ist ein Spätzeichen
+7097	MRT nur der LWS bei Beinschwäche
+7098	Hochdosiertes Methylprednisolon als Routine bei Trauma
+7099	Steroide vor der Biopsie, wenn Lymphom wahrscheinlich und kein Defizit
+7100	Kompression gesichert → sofort Wirbelsäulenchirurgie
+7101	Metastatisch → Onkologie und Strahlentherapie am selben Tag
+7102	Kraft, Niveau und Sphinkter mit Uhrzeit dokumentiert
+7103	Blase abgeleitet
+7104	MRT erfolgt oder Verlegung angenommen
+7105	Cauda-equina-Syndrom
+7106	Paraparese
+7107	Harnverhalt
+7108	Epiduralabszess
+7109	Metastase
+7110	Erhöhter Hirndruck und Einklemmung
+7111	Bewusstseinstrübung, weite Pupille, Beuge- oder Strecksynergismen
+7112	Oberkörper 30°
+7113	Hals gerade, erster Schritt
+7114	0,5-1 g/kg
+7115	Mannitol
+7116	PaCO2 30-35
+7117	nur zur Überbrückung
+7118	GCS und Pupillen alle 15 min
+7119	CT, sobald der Atemweg sicher ist
+7120	Natrium, Osmolalität, Glukose, BGA
+7121	Gerinnung und Antikoagulanzien
+7122	Bradykardie mit Hypertonie und unregelmäßiger Atmung: es klemmt bereits ein.
+7123	Einfache Maßnahmen
+7124	Oberkörper 30°, Hals in Mittelstellung, Orthese und Tubusband lockern. SpO2 ≥ 94 %, systolisch ≥ 110 mmHg.
+7125	Atemweg, GCS ≤ 8
+7126	Bei niedrigem RR: Ketamin 1-2 mg/kg i.v. statt Propofol. Hypotonie vermeiden.
+7127	Osmotherapie, eines wählen
+7128	Mannitol 20 % · 0,5-1 g/kg i.v.
+7129	NaCl 3 % · 250 ml i.v.
+7130	NaCl 23,4 % · 30 ml i.v.
+7131	Über 10-20 min. 23,4 % nur über ZVK. Bei Hypotonie hypertones NaCl verwenden.
+7132	Pupille bleibt weit
+7133	Hyperventilation auf PaCO2 30-35 mmHg nur auf dem Weg in den OP.
+7134	Tumorödem
+7135	Dann 4 mg alle 6 h. Nicht bei Schlaganfall, Blutung oder Trauma.
+7136	Lumbalpunktion vor dem CT
+7137	Hypotone oder glukosehaltige Lösungen
+7138	Längere Hyperventilation: verursacht Ischämie
+7139	Nitroprussid, oder den RR bei Cushing-Reflex senken
+7140	Jedes Einklemmungszeichen → sofort Neurochirurgie, noch vor dem CT-Befund
+7141	Hydrozephalus → Ventrikeldrainage
+7142	Pupillen nach jeder Dosis kontrolliert
+7143	Natrium unter 155-160 mEq/L
+7144	MAP ≥ 80 mmHg
+7145	Urinausscheidung über Katheter nach Mannitol
+7146	Einklemmung
+7147	Cushing-Reflex
+7148	Koma unklarer Ursache
+7149	GCS ≤ 8 ohne klare Ursache
+7150	in der ersten Minute
+7151	Pupillen
+7152	strukturell oder toxisch?
+7153	Basilaris
+7154	der Schlaganfall, der übersehen wird
+7155	Pupillen, Bulbusstellung, Reaktion auf jeder Seite
+7156	BGA mit CO und Laktat, Natrium, Kalzium, Ammoniak
+7157	EKG: QRS und QT
+7158	CT plus CT-Angiographie
+7159	Normales CT: A. basilaris, nonkonvulsiver Anfall, Vergiftung, Infektion.
+7160	ABC und HWS
+7161	Sauerstoff, Temperatur, Orthese bei möglichem Trauma.
+7162	Was sich jetzt beheben lässt
+7163	Naloxon · 0,04-0,4 mg i.v.
+7164	Thiamin · 200 mg i.v.
+7165	Glukose bei unter 60 mg/dL (3,3 mmol/L). Naloxon alle 2-3 min bei langsamer Atmung. Thiamin in 100 ml über 30 min.
+7166	Atemweg nicht geschützt
+7167	Vor der Relaxierung den neurologischen Befund dokumentieren.
+7168	Fieber oder keine Erklärung
+7169	Aciclovir · 10 mg/kg i.v.
+7170	Zuerst Dexamethason 10 mg i.v. Ceftriaxon über 30 min, Aciclovir über 1 h, Vancomycin mit 15 mg/min oder langsamer. Über 50: zusätzlich Ampicillin 2 g i.v.
+7171	Blickdeviation oder feine Zuckungen
+7172	Über 2 min. Als Status behandeln und EEG anfordern.
+7173	Flumazenil als Test: Krampfanfälle
+7174	Alkohol verantwortlich machen ohne CT oder BZ
+7175	CT mit ungeschütztem Atemweg
+7176	Keine CT-Angiographie bei Hirnstammzeichen
+7177	Basilarisverschluss → Thrombektomiezentrum
+7178	Raumforderung oder Einklemmung → Neurochirurgie
+7179	Keine Ursache gefunden → Intensivstation, Punktion, EEG
+7180	Anamnese: Medikamente, Drogen, zuletzt gesund gesehen
+7181	Ursache oder Plan dokumentiert
+7182	bewusstlos
+7183	nicht ansprechbar
+7184	niedriger GCS
+7185	Sopor
+7186	Überdosis
+7187	Idiopathische Fazialisparese (Bell)
+7188	Die ganze Gesichtshälfte, Stirn eingeschlossen
+7189	Stirn
+7190	betroffen: peripher
+7191	für den Steroidbeginn
+7192	Das Auge
+7193	steht auf dem Spiel
+7194	Kann die Stirn gerunzelt und das Auge geschlossen werden?
+7195	Restliche neurologische Untersuchung, auch Gang
+7196	Ohr und Gaumen auf Bläschen ansehen
+7197	BZ bei Diabetes
+7198	Beginn: über Stunden, nicht Monate
+7199	Ist die Stirn ausgespart, ist es ein Schlaganfall bis zum Beweis des Gegenteils.
+7200	Bestätigen: peripher und isoliert
+7201	Schwäche in Arm oder Bein, Doppelbilder, Schwindel oder Dysarthrie: Schlaganfall-Protokoll.
+7202	Steroid innerhalb von 72 h
+7203	5 Tage, dann um 10 mg pro Tag reduzieren (insgesamt 10 Tage). Alternative: Prednisolon 50 mg p.o. täglich für 10 Tage.
+7204	Schwere oder komplette Lähmung: zusätzlich Virostatikum
+7205	Valaciclovir · 1 g p.o. alle 8 h
+7206	7 Tage. Nie allein. Bei Niereninsuffizienz anpassen.
+7207	Bläschen oder starker Ohrschmerz (Ramsay Hunt)
+7208	7-10 Tage, HNO-Vorstellung.
+7209	Auge schützen
+7210	Künstliche Tränen tagsüber alle 1-2 h, nachts Salbe und Uhrglasverband, draußen Brille.
+7211	Augenschutz vergessen: Hornhautulkus
+7212	Virostatikum ohne Steroid
+7213	BZ unter Steroiden bei Diabetes nicht kontrollieren
+7214	Eine langsam progrediente oder beidseitige Lähmung als idiopathisch einordnen
+7215	Rotes oder schmerzendes Auge → Augenheilkunde in 24 h
+7216	Beidseitig, rezidivierend oder mit anderen Hirnnerven → Neurologie
+7217	Restlicher Befund normal
+7218	Augenpflege erklärt und verstanden
+7219	Kontrolle in 1-2 Wochen
+7220	Keine Erholung nach 3 Monaten → Spezialist
+7221	Gesichtslähmung
+7222	Auge schließt nicht
+7223	Ramsay-Hunt-Syndrom
+7224	schiefer Mund
+7225	Der agitierte Patient
+7226	Gefahr für sich oder andere, durch Worte nicht zu beruhigen
+7227	zuerst reden
+7228	und SpO2: immer
+7229	nach jeder Dosis reevaluieren
+7230	BZ, SpO2, Temperatur, Puls so bald wie möglich
+7231	Somatisch? Fieber, Desorientierung, abnorme Vitalzeichen, über 45 ohne Vorgeschichte
+7232	Alkohol, Stimulanzien, Entzug
+7233	EKG, sobald ruhig: QTc
+7234	Keine psychiatrische Vorgeschichte: somatisch bis zum Beweis des Gegenteils.
+7235	Deeskalieren
+7236	Eine Person spricht, zwei Armlängen Abstand, freier Ausgang, Wahlmöglichkeiten anbieten. Sicherheitsdienst außer Sicht.
+7237	Nimmt orale Medikation an
+7238	Lorazepam · 1-2 mg p.o.
+7239	Olanzapin · 10 mg p.o.
+7240	Eines wählen. Lorazepam: Entzug oder Stimulanzien. Olanzapin: Psychose.
+7241	Lehnt ab: intramuskulär, eines wählen
+7242	Droperidol · 5 mg i.m. + Midazolam · 5 mg i.m.
+7243	Haloperidol · 5 mg i.m. + Midazolam · 5 mg i.m.
+7244	Olanzapin · 10 mg i.m. allein
+7245	Bei Bedarf nach 15-20 min einmal wiederholen (Olanzapin: nach 2 h). Über 65 oder gebrechlich: halbe Dosis oder weniger.

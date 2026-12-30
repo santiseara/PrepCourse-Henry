@@ -1,0 +1,301 @@
+2174	INR > 1,5 (graad III)
+2175	Trombocyten < 100.000/mm³ (graad III)
+2176	Leukocyten > 18.000/mm³ (graad II)
+2177	Palpabele pijnlijke massa rechtsboven (graad II)
+2178	Klachten > 72 uur (graad II)
+2179	Uitgesproken lokale ontsteking: gangreen, abces, gallige peritonitis, emfysemateus (graad II)
+2180	Graad I: licht
+2181	Antibiotica en vroege laparoscopische cholecystectomie.
+2182	Graad II: matig
+2183	Antibiotica en vroege cholecystectomie in een ervaren centrum. Drainage als chirurgie niet mogelijk is.
+2184	Graad III: ernstig
+2185	Orgaanondersteuning, IC, breedspectrumantibiotica. Spoeddrainage of -chirurgie afhankelijk van conditie.
+2186	De punten zijn slechts een code: elke orgaandisfunctie = graad III, elk lokaal criterium zonder orgaandisfunctie = graad II.
+2187	MASCC
+2188	Febriele neutropenie: laag of hoog risico
+2189	Ernst van de klachten
+2190	Ernstige klachten of moribund
+2191	Matige klachten
+2192	Geen of lichte klachten
+2193	Systolische bloeddruk boven 90 mmHg
+2194	Geen COPD
+2195	Solide tumor, of hematologische maligniteit zonder eerdere schimmelinfectie
+2196	Geen dehydratie waarvoor i.v. vocht nodig is
+2197	Was thuis toen de koorts begon
+2198	Leeftijd < 60 jaar
+2199	Opnemen. I.v. antipseudomonas-bètalactam binnen 60 min: wacht niet op uitslagen.
+2200	Eerste dosis op de SEH, ≥ 4 uur observeren. Orale thuisbehandeling alleen indien stabiel, met steun, snelle toegang tot het ziekenhuis en akkoord van de oncoloog.
+2201	Hier is Ja het gunstige antwoord. De score vervangt het klinisch oordeel niet: verwachte neutropenie > 7 dagen, acute leukemie, pneumonie of orgaandisfunctie is hoog risico, ongeacht het totaal.
+2202	Burch-Wartofsky-score
+2203	Kans op thyreotoxische storm
+2204	< 37,2 °C
+2205	37,2-37,7 °C
+2206	37,8-38,2 °C
+2207	38,3-38,8 °C
+2208	38,9-39,4 °C
+2209	39,5-39,9 °C
+2210	≥ 40 °C
+2211	Centraal zenuwstelsel
+2212	Licht: agitatie
+2213	Matig: delier, psychose, extreme lethargie
+2214	Ernstig: insult of coma
+2215	Maag-darm en lever
+2216	Diarree, misselijkheid, braken of buikpijn
+2217	Onverklaarde icterus
+2218	Hartfrequentie per min
+2219	Licht: enkeloedeem
+2220	Matig: basale crepitaties beiderzijds
+2221	Ernstig: longoedeem
+2222	Atriumfibrilleren
+2223	Uitlokkende factor gevonden
+2224	Storm onwaarschijnlijk
+2225	Zoek een andere oorzaak. Behandel symptomatische thyreotoxicose wel.
+2226	Dreigende storm
+2227	Opnemen en bewaken. Start behandeling bij hoge klinische verdenking.
+2228	Zeer verdacht voor storm
+2229	Nu behandelen zonder op hormonen te wachten: bètablokker, thionamide, jodium ≥ 1 uur later, hydrocortison. IC.
+2230	Sensitief maar niet specifiek: sepsis scoort ook hoog.
+2231	KDIGO-stadium van acute nierschade
+2232	Ernst van acute nierschade
+2233	Kies de slechtste: creatinine of urineproductie
+2234	Geen criterium aanwezig
+2235	Creatinine 1,5-1,9 maal uitgangswaarde, of stijging ≥ 0,3 mg/dL [26,5 micromol/L] in 48 uur, of urine < 0,5 ml/kg/h gedurende 6-12 uur
+2236	Creatinine 2,0-2,9 maal uitgangswaarde, of urine < 0,5 ml/kg/h gedurende ≥ 12 uur
+2237	Creatinine ≥ 3 maal uitgangswaarde of ≥ 4,0 mg/dL [353,6 micromol/L], of dialyse, of urine < 0,3 ml/kg/h gedurende ≥ 24 uur, of anurie ≥ 12 uur
+2238	Geen acute nierschade
+2239	Creatinine na 24-48 uur herhalen bij blootstelling of oligurie.
+2240	Stadium 1
+2241	Zoek de oorzaak, corrigeer volume, stop nefrotoxische middelen, creatinine na 24 uur herhalen.
+2242	Stadium 2
+2243	Idem plus opname, echo, urineproductie per uur, doseringen aanpassen.
+2244	Stadium 3
+2245	Nu nefrologie. Controleer criteria voor spoeddialyse: kalium, acidose, overvulling, uremie.
+2246	De stijging van 1,5 maal moet bekend of vermoedelijk in de laatste 7 dagen zijn ontstaan. Bij creatinine ≥ 4,0 mg/dL moet ook aan het criterium van acute stijging zijn voldaan.
+2247	Pijn op de borst, laag risico
+2248	Dieet: nuchter tot de tweede troponine, daarna lichte voeding
+2249	Bewaking: continu ECG, bloeddruk en SpO2. 12-afleidingen-ECG herhalen na 1 uur, 3 uur en bij elke nieuwe pijn
+2250	I.v. toegang: afgedopt infuus
+2251	Acetylsalicylzuur · 300 mg kauwen · oraal · eenmalig, tenzij allergie of actieve bloeding
+2252	Paracetamol · 1 g · oraal · elke 8 uur bij thoraxwandpijn
+2253	Lab: hoogsensitieve troponine op 0 en 1-3 uur, bloedbeeld, creatinine, elektrolyten, glucose
+2254	Beeldvorming: X-thorax
+2255	HEART-score aan het einde van de observatie: ___ punten
+2256	Bel mij bij: nieuwe pijn, ST-verandering, positieve troponine, systolische bloeddruk < 100 of > 180 mmHg, pols < 50 of > 110/min
+2257	Diagnose: pijn op de borst, laag risico op acuut coronair syndroom. HEART-score ___
+2258	Wat is er gedaan: ___ hartfilmpjes en ___ troponinebepalingen, geen aanwijzingen voor een hartinfarct. Röntgenfoto van de borst: ___
+2259	Behandeling thuis: paracetamol 1 g elke 8 uur bij pijn, gedurende ___ dagen. Blijf uw gewone medicijnen gebruiken
+2260	Rook niet. Vermijd zware inspanning tot uw controleafspraak
+2261	Kom direct terug als: de pijn terugkomt en langer dan 10 minuten duurt, uitstraalt naar arm, kaak of rug, of samengaat met zweten, kortademigheid of flauwvallen
+2262	Controle: huisarts of cardioloog over ___ dagen (liefst binnen 14). Neem deze brief en uw hartfilmpjes mee
+2263	Snel atriumfibrilleren, stabiel
+2264	Dieet: lichte voeding als geen cardioversie gepland is, anders nuchter
+2265	Bewaking: continu ECG, bloeddruk elke 15 min gedurende 1 uur, daarna elk uur. Streeffrequentie in rust < 110/min
+2266	I.v. toegang: één perifeer infuus
+2267	Metoprolol · 5 mg · langzaam i.v. in 2 min · eventueel elke 5 min herhalen, maximaal 15 mg. Niet bij acuut hartfalen, actief astma of pre-excitatie
+2268	Bètablokker gecontra-indiceerd en ejectiefractie > 40%: diltiazem · 0,25 mg/kg · i.v. in 2 min · eenmalig, tweede dosis 0,35 mg/kg na 15 min. Nooit bij pre-excitatie of samen met i.v. bètablokker
+2269	Daarna, als een bètablokker niet gecontra-indiceerd is: metoprololtartraat · 25-50 mg · oraal · elke 12 uur
+2270	Apixaban · 5 mg · oraal · elke 12 uur indien geïndiceerd op basis van CVA-risico. 2,5 mg bij twee van: leeftijd ≥ 80, gewicht ≤ 60 kg, creatinine ≥ 1,5 mg/dL [133 micromol/L]. Niet bij mechanische klep of matige tot ernstige mitralisstenose: warfarine
+2271	Lab: kalium, magnesium, creatinine, bloedbeeld, schildklierfunctie, INR. Troponine bij pijn op de borst of ischemie op ECG
+2272	Bel mij bij: systolische bloeddruk < 100 mmHg, pijn op de borst, dyspneu, frequentie > 130 of < 50/min, breed QRS
+2273	Diagnose: atriumfibrilleren met snelle hartslag. Begin: ___. CHA2DS2-VASc ___
+2274	Wat is er gedaan: hartfilmpje, bloedonderzoek en medicijnen om het hart te vertragen. Hartslag bij ontslag: ___ per minuut
+2275	Behandeling thuis: metoprolol ___ mg elke 12 uur
+2276	Bloedverdunner: ___, dosis ___, elke ___ uur. Sla geen dosis over en stop niet op eigen houtje. Vermijd ibuprofen en soortgelijke middelen
+2277	Kom direct terug bij: zwakte van gezicht, arm of been, moeite met praten, pijn op de borst, flauwvallen, kortademigheid, zwarte ontlasting of een bloeding die niet stopt
+2278	Controle: cardioloog over ___ dagen (liefst 7-10) met echo van het hart
+2279	Dieet: zoutarm
+2280	Activiteit: rustige kamer, zittend, 30 min. Daarna bloeddruk aan beide armen herhalen met de juiste manchetmaat
+2281	Bewaking: bloeddruk elke 30 min, 3 maal. Geen continue bewaking nodig
+2282	I.v. toegang: niet nodig
+2283	Eerst: behandel pijn, angst, urineretentie of onthouding
+2284	Eigen medicatie overgeslagen: geef nu de gebruikelijke dosis oraal
+2285	Zonder behandeling en onzekere follow-up: amlodipine · 5 mg · oraal · eenmaal daags. Geen snelwerkende i.v. middelen of sublinguale nifedipine
+2286	Onderzoek: ECG, creatinine, kalium, urineonderzoek indien niet recent gedaan. Zwangerschapstest indien mogelijk zwanger
+2287	Bel mij bij: hoofdpijn met verwardheid, visusverlies, pijn op de borst, dyspneu, neurologische uitval
+2288	Diagnose: hoge bloeddruk zonder orgaanschade. Eerste bloeddruk ___ / ___, bij ontslag ___ / ___
+2289	Wat is er gedaan: onderzoek, hartfilmpje en ___. Er is geen schade aan hersenen, hart of nieren gevonden
+2290	Behandeling thuis: ___ mg ___ eenmaal per dag, elke dag op hetzelfde tijdstip. Stop niet als u zich goed voelt
+2291	Meet uw bloeddruk eenmaal per dag in rust en schrijf de waarde op. Een hoog getal zonder klachten is geen spoedgeval
+2292	Kom direct terug bij: pijn op de borst, kortademigheid, plotselinge hevige hoofdpijn, verlies van zicht, verwardheid, of zwakte van gezicht, arm of been
+2293	Controle: huisarts over ___ dagen (liefst binnen 7) om de behandeling aan te passen
+2294	Vasovagale syncope, laag risico
+2295	Dieet: normaal, nu 500 ml drinken
+2296	Bewaking: ECG-monitor gedurende 2 uur, vitale functies elke 30 min
+2297	Bloeddruk en pols liggend en na 1 en 3 min staan: ___
+2298	I.v. toegang: alleen als drinken niet lukt
+2299	Bij dehydratie en niet kunnen drinken: NaCl 0,9% · 500 ml · i.v. · in 30-60 min, eenmalig
+2300	Onderzoek: 12-afleidingen-ECG, capillaire glucose, zwangerschapstest indien mogelijk zwanger, hemoglobine bij verdenking bloeding
+2301	Beoordeel ECG op: lang QT, blok, pre-excitatie, Brugada-patroon, hypertrofie, ischemie
+2302	Onderzoek op letsel door de val. Bij hoofdtrauma de CT-regel toepassen
+2303	Bel mij bij: nieuwe syncope, pols < 45 of > 120/min, systolische bloeddruk < 90 mmHg, pijn op de borst, dyspneu, buik- of rugpijn
+2304	Diagnose: vasovagale syncope (gewoon flauwvallen)
+2305	Wat is er gedaan: onderzoek, hartfilmpje en glucose. Er zijn geen tekenen van een hartprobleem gevonden
+2306	Behandeling thuis: geen medicijnen. Drink ongeveer 2 liter per dag, tenzij u een hart- of nierziekte heeft. Sta langzaam op
+2307	Voelt u zich duizelig, warm of zweterig: ga direct liggen en leg uw benen omhoog, of ga zitten, kruis uw benen en span ze aan
+2308	Kom direct terug als: u flauwvalt tijdens inspanning of liggend, zonder waarschuwing, met pijn op de borst of hartkloppingen, of als u gewond raakt
+2309	Rijd niet tot u hoort dat het veilig is. Volg de wettelijke regels
+2310	Controle: huisarts over ___ dagen
+2311	Acuut hartfalen, gestabiliseerd, opgenomen
+2312	Dieet: zoutarm. Orale inname: ___ L per dag
+2313	Houding: zittend op 45°. Dagelijks wegen en strikte vochtbalans
+2314	Bewaking: continu ECG en SpO2, bloeddruk elk uur gedurende 6 uur, daarna elke 4 uur. Streef-SpO2 92-96% (88-92% bij risico op hypercapnie)
+2315	I.v. toegang: afgedopt infuus, geen onderhoudsvocht
+2316	Furosemide · 40 mg zonder eerder diureticum, of 1-2 maal de gebruikelijke orale dagdosis · i.v. · elke 12 uur. Bij urine < 100 ml/h in de eerste 6 uur dosis verdubbelen
+2317	Enoxaparine · 40 mg · s.c. · elke 24 uur (20-30 mg volgens lokaal protocol bij creatinineklaring < 30 ml/min)
+2318	Eigen bètablokker voortzetten tenzij shock of bradycardie. Geen NSAID's
+2319	Lab: natriuretisch peptide, troponine, creatinine, natrium, kalium nu. Creatinine en elektrolyten elke 24 uur herhalen
+2320	Onderzoek: ECG, X-thorax of longecho, echocardiogram binnen 48 uur
+2321	Bel mij bij: systolische bloeddruk < 90 mmHg, SpO2 < 90%, ademfrequentie > 25/min, urine < 50 ml/h, kalium < 3,5 of > 5,5 mEq/L
+2322	Diagnose: acuut hartfalen. Oorzaak: ___. Ejectiefractie ___ %
+2323	Wat is er gedaan: plasmiddelen, zuurstof en ___. Gewicht bij ontslag: ___ kg
+2324	Behandeling thuis: furosemide ___ mg elke ___ uur. Andere medicijnen: ___
+2325	Weeg uzelf elke ochtend. Eet zonder toegevoegd zout. Gebruik geen ibuprofen, diclofenac of naproxen
+2326	Kom direct terug als: u liggend geen lucht krijgt, u benauwd wakker wordt, pijn op de borst heeft of flauwvalt
+2327	Bel uw arts als: u meer dan 2 kg aankomt in 3 dagen of uw benen opzwellen
+2328	Controle: cardioloog over ___ dagen (liefst binnen 7) met creatinine en kalium
+2329	Astma-aanval met goede respons
+2330	Dieet: normaal, orale vochtinname
+2331	Houding: zittend. Zuurstof tot SpO2 93-95%
+2332	Bewaking: SpO2 continu, pols en ademfrequentie elke 20 min in het eerste uur, piekstroom vóór behandeling en na 1 uur
+2333	I.v. toegang: alleen bij ernstig beeld of geen verbetering
+2334	Salbutamol · 4-10 pufjes met voorzetkamer, of 2,5-5 mg verneveld · inhalatie · elke 20 min gedurende 1 uur, daarna elke 1-4 uur
+2335	Ipratropium · 0,5 mg verneveld · inhalatie · elke 20 min, 3 doses, indien ernstig
+2336	Prednison · 50 mg · oraal · eenmaal daags gedurende 5-7 dagen, eerste dosis binnen 1 uur
+2337	Ernstig en geen respons na 1 uur: magnesiumsulfaat · 2 g in 100 ml NaCl 0,9% · i.v. · in 20 min, eenmalig
+2338	X-thorax alleen bij koorts, eenzijdige afwijkingen of slechte respons. Geen sedativa. Geen routine-antibiotica
+2339	Bel mij bij: sufheid, stille thorax, SpO2 < 92% met zuurstof, ademfrequentie > 30/min, normale of hoge PaCO2
+2340	Diagnose: astma-aanval. Piekstroom bij ontslag ___ % van voorspeld. SpO2 ___ % bij kamerlucht
+2341	Wat is er gedaan: luchtwegverwijders via inhalatie en corticosteroïden, met verbetering na ___ uur observatie
+2342	Behandeling thuis: prednison 50 mg elke ochtend, nog ___ dagen (5-7 in totaal). Afbouwen is niet nodig
+2343	Dagelijkse inhalator: ___ (moet een inhalatiecorticosteroïd bevatten), ___ pufjes elke ___ uur, ook als u zich goed voelt. Inhalatietechniek gecontroleerd: ___
+2344	Noodinhalator: ___, alleen bij klachten
+2345	Kom direct terug als: u de noodinhalator vaker dan elke 4 uur nodig heeft, geen hele zinnen kunt spreken of blauwe lippen krijgt
+2346	Controle: huisarts over 2-7 dagen. Rook niet en vermijd ___
+2347	COPD-exacerbatie, matig
+2348	Dieet: normaal, kleine maaltijden
+2349	Zuurstof via venturimasker 24-28% of neusbril 1-2 L/min. Streef-SpO2 88-92%
+2350	Bewaking: SpO2 continu, ademfrequentie en bewustzijn elke 30 min gedurende 2 uur, daarna elke 4 uur
+2351	Salbutamol · 2,5-5 mg verneveld op lucht · inhalatie · elke 4 uur, en zo nodig elke 20-30 min in het begin
+2352	Ipratropium · 0,5 mg verneveld · inhalatie · elke 6 uur
+2353	Prednison · 40 mg · oraal · eenmaal daags gedurende 5 dagen
+2354	Bij purulenter sputum: amoxicilline-clavulaanzuur · 875/125 mg · oraal · elke 12 uur gedurende 5 dagen. Penicillineallergie: doxycycline · 100 mg · oraal · elke 12 uur gedurende 5 dagen
+2355	Onderzoek: arterieel of veneus bloedgas, X-thorax, ECG, bloedbeeld, creatinine, elektrolyten. Bloedgas herhalen 30-60 min na wijziging van zuurstof
+2356	Bel mij bij: sufheid, pH < 7,35 met PaCO2 > 45 mmHg, ademfrequentie > 25/min na behandeling, SpO2 < 88%
+2357	Diagnose: COPD-exacerbatie. SpO2 bij ontslag ___ % met ___
+2358	Wat is er gedaan: luchtwegverwijders via inhalatie, corticosteroïden en ___. Röntgenfoto van de borst: ___
+2359	Behandeling thuis: prednison 40 mg elke ochtend tot ___ (5 dagen in totaal). Antibioticum: ___ tot ___
+2360	Inhalatoren: ___, ___ pufjes elke ___ uur. Noodinhalator: ___ pufjes elke 4-6 uur bij benauwdheid. Techniek gecontroleerd: ___
+2361	Kom direct terug als: u benauwder, slaperig of verward wordt, blauwe lippen of pijn op de borst krijgt
+2362	Stoppen met roken helpt het meest van alles. Vraag ons om hulp. Nog te halen vaccinaties: ___
+2363	Controle: huisarts of longarts over ___ dagen (liefst binnen 7-14)
+2364	Community-acquired pneumonie, afdeling
+2365	Dieet: normaal naar verdragen, goede orale inname
+2366	Zuurstof bij SpO2 < 92%. Streefwaarde 92-96% (88-92% bij risico op hypercapnie)
+2367	Bewaking: vitale functies en SpO2 elke 4 uur
+2368	I.v. toegang: afgedopt infuus. I.v. vocht alleen bij dehydratie
+2369	Ceftriaxon · 1-2 g in 100 ml NaCl 0,9% · i.v. in 30 min · elke 24 uur
+2370	Azitromycine · 500 mg · oraal · elke 24 uur gedurende 3 dagen. Eerst QT controleren. Alternatief: doxycycline · 100 mg · oraal · elke 12 uur
+2371	Paracetamol · 1 g · oraal · elke 8 uur bij koorts of pijn
+2372	Enoxaparine · 40 mg · s.c. · elke 24 uur bij verminderde mobiliteit en zonder bloedingsrisico (aanpassen bij creatinineklaring < 30 ml/min)
+2373	Onderzoek: X-thorax, bloedbeeld, creatinine, elektrolyten, glucose, test op influenza en COVID-19. Bloedkweken bij ernstig beeld of risico op resistente bacteriën
+2374	Bel mij bij: SpO2 < 90%, ademfrequentie ≥ 30/min, systolische bloeddruk < 90 mmHg, verwardheid
+2375	Diagnose: longontsteking, thuis opgelopen. CURB-65 ___. SpO2 bij ontslag ___ % bij kamerlucht
+2376	Wat is er gedaan: röntgenfoto van de borst, bloedonderzoek en antibiotica gedurende ___ dagen
+2377	Behandeling thuis: ___ mg ___ elke ___ uur tot ___. Maak de kuur af, ook als u zich beter voelt. Totaal: minstens 5 dagen
+2378	Paracetamol 1 g elke 8 uur bij koorts of pijn. Rust en drink voldoende. Hoesten en moeheid kunnen enkele weken aanhouden
+2379	Kom direct terug als: u kortademig of verward wordt, pijn op de borst heeft, niet kunt drinken, of als de koorts na 3 dagen antibioticum aanhoudt
+2380	Controle: huisarts over ___ dagen (liefst 2-3 bij behandeling thuis). Röntgenfoto van de borst over 6-8 weken als u rookt of ouder bent dan 50
+2381	Longembolie, laag risico, vroeg ontslag
+2382	Dieet: normaal
+2383	Bewaking: continu ECG en SpO2, bloeddruk elk uur. Streef-SpO2 ≥ 92%
+2384	Apixaban · 10 mg · oraal · elke 12 uur gedurende 7 dagen, daarna 5 mg elke 12 uur
+2385	Alternatief: rivaroxaban · 15 mg met voedsel · oraal · elke 12 uur gedurende 21 dagen, daarna 20 mg eenmaal daags
+2386	Niet bij zwangerschap, ernstige nierinsufficiëntie of antifosfolipidensyndroom: enoxaparine · 1 mg/kg · s.c. · elke 12 uur (elke 24 uur bij creatinineklaring < 30 ml/min) en overleggen
+2387	Paracetamol · 1 g · oraal · elke 8 uur bij pleurapijn. Geen NSAID's
+2388	Lab: bloedbeeld, creatinine, leverwaarden, INR, troponine. Zwangerschapstest indien mogelijk zwanger
+2389	Voor ontslag: sPESI ___ (moet 0 zijn), geen rechterventrikeldisfunctie, geen bloedingsrisico, tabletten meegegeven
+2390	Bel mij bij: pols > 110/min, systolische bloeddruk < 100 mmHg, SpO2 < 90%, syncope, elke bloeding
+2391	Diagnose: longembolie (bloedstolsel in de long), laag risico. sPESI ___
+2392	Wat is er gedaan: CT-scan en bloedonderzoek. Bloedverdunner gestart op ___ om ___
+2393	Behandeling thuis: apixaban 10 mg elke 12 uur tot ___ (7 dagen), daarna 5 mg elke 12 uur gedurende minstens 3 maanden
+2394	Sla nooit een dosis over. Gebruik geen aspirine, ibuprofen of soortgelijke middelen, tenzij uw arts dat zegt
+2395	Kom direct terug bij: toenemende kortademigheid, flauwvallen, pijn op de borst, bloed braken of ophoesten, zwarte ontlasting, of een klap op het hoofd
+2396	Vertel elke arts en tandarts dat u een bloedverdunner gebruikt. Laat het ons direct weten als u mogelijk zwanger bent
+2397	Controle: telefonisch of op afspraak over ___ dagen (liefst binnen 7) en specialist na 3 maanden
+2398	Dreigende miskraam, stabiel
+2399	Dieet: nuchter tot de echo een intra-uteriene zwangerschap bevestigt, daarna normaal
+2400	Bewaking: bloeddruk en pols elke 30 min. Maandverbanden tellen
+2401	I.v. toegang: één infuus bij meer bloedverlies dan een menstruatie
+2402	Paracetamol · 1 g · oraal · elke 8 uur bij pijn. Geen NSAID's
+2403	Bij bevestigde intra-uteriene zwangerschap, bloedverlies en een eerdere miskraam: gemicroniseerd progesteron · 400 mg · vaginaal · elke 12 uur, tot 16 voltooide weken als hartactie is bevestigd
+2404	Onderzoek: transvaginale echo, kwantitatief hCG, bloedbeeld, bloedgroep en rhesusfactor
+2405	Rhesusnegatief: anti-D-immunoglobuline volgens zwangerschapsduur en lokaal protocol. Richtlijnen verschillen vóór 12 weken
+2406	Speculumonderzoek: herkomst en hoeveelheid bloedverlies, ostium open of gesloten: ___
+2407	Bel mij bij: meer dan 2 doorweekte verbanden per uur gedurende 2 uur, systolische bloeddruk < 100 mmHg, pols > 100/min, hevige of eenzijdige pijn, syncope, geen zwangerschap in de uterus gezien
+2408	Diagnose: dreigende miskraam bij ___ weken. Bloedgroep ___ rhesus ___
+2409	Wat is er gedaan: de echo toonde een zwangerschap in de baarmoeder, hartslag: ___. hCG: ___. Anti-D gegeven: ___
+2410	Behandeling thuis: paracetamol 1 g elke 8 uur bij pijn. Progesteron: ___. Foliumzuur 0,4 mg eenmaal per dag
+2411	Strikte bedrust voorkomt geen miskraam. U heeft niets verkeerd gedaan en normale activiteit is veilig
+2412	Kom direct terug als: u meer dan 2 verbanden per uur doorweekt gedurende 2 uur, flauwvalt, hevige buik- of schouderpijn of koorts heeft
+2413	Controle: gynaecoloog en nieuwe echo over ___ dagen (7-14)
+2414	Anafylaxie, hersteld, in observatie
+2415	Dieet: nuchter gedurende 2 uur, daarna licht. Vermijd de uitlokker: ___
+2416	Houding: liggend met benen omhoog. Niet staan of lopen tot stabiel
+2417	Bewaking: continu ECG, SpO2 en bloeddruk elke 15 min gedurende 1 uur, daarna elke 30 min. ≥ 6 uur observeren (≥ 12 uur bij ernstig beeld, 2 of meer doses adrenaline, astma of eerdere bifasische reactie)
+2418	I.v. toegang: één groot infuus
+2419	Bij terugkeer van symptomen: adrenaline 1 mg/ml · 0,5 mg (0,5 ml) · i.m. buitenzijde dij · direct, elke 5 min herhalen. Klaarleggen aan bed
+2420	Bij hypotensie: NaCl 0,9% of gebalanceerd kristalloïd · 500-1000 ml · i.v. · snel, eenmalig en herbeoordelen
+2421	Bij jeuk of urticaria: cetirizine · 10 mg · oraal · eenmaal daags. Nooit in plaats van adrenaline
+2422	Bij astma: salbutamol · 2,5-5 mg verneveld · inhalatie, en prednison · 50 mg · oraal · eenmalig
+2423	Lab: tryptase zo snel mogelijk, liefst binnen 2 uur en uiterlijk binnen 4 uur, indien beschikbaar
+2424	Bel mij bij: heesheid, stridor, piepen, braken, duizeligheid, systolische bloeddruk < 90 mmHg
+2425	Diagnose: anafylaxie (ernstige allergische reactie). Vermoedelijke uitlokker: ___
+2426	Wat is er gedaan: adrenaline ___ doses en observatie gedurende ___ uur zonder terugkeer van klachten
+2427	Behandeling thuis: cetirizine 10 mg eenmaal per dag gedurende ___ dagen bij jeuk
+2428	Adrenaline-auto-injector 0,3 mg: draag er altijd 2 bij u. Bij moeite met ademen, zwelling van de keel, duizeligheid of herhaald braken: injecteer in de buitenkant van de dij, ga liggen en bel een ambulance
+2429	Geoefend met een oefenpen: ___. Eet, gebruik of raak ___ niet meer aan tot u de specialist heeft gezien
+2430	Kom direct terug als: een klacht terugkomt, ook als die licht is. Dit kan binnen 72 uur gebeuren
+2431	Controle: allergoloog over ___ weken
+2432	Acute pericarditis, laag risico
+2433	Activiteit: rust. Geen inspanning
+2434	Bewaking: continu ECG gedurende 4-6 uur, bloeddruk elk uur
+2435	Ibuprofen · 600 mg met voedsel · oraal · elke 8 uur. Alternatief: acetylsalicylzuur · 750-1000 mg · oraal · elke 8 uur (voorkeur na myocardinfarct)
+2436	Colchicine · 0,5 mg elke 12 uur bij ≥ 70 kg, 0,5 mg elke 24 uur bij < 70 kg · oraal · geen oplaaddosis. Vermijd bij ernstige nierinsufficiëntie en met claritromycine
+2437	Omeprazol · 20 mg · oraal · elke 24 uur
+2438	Onderzoek: ECG, troponine, CRP, bloedbeeld, creatinine, X-thorax, echocardiogram
+2439	Bel mij bij: temperatuur > 38 °C, systolische bloeddruk < 100 mmHg, verhoogde CVD, dyspneu, verhoogde troponine, effusie > 20 mm
+2440	Diagnose: acute pericarditis (ontsteking van het hartzakje), laag risico
+2441	Wat is er gedaan: hartfilmpje, bloedonderzoek en echo van het hart. Vocht in het hartzakje: ___
+2442	Behandeling thuis: ibuprofen 600 mg elke 8 uur met voedsel gedurende 1-2 weken, daarna afbouwen zoals uw arts aangeeft. Omeprazol 20 mg eenmaal per dag
+2443	Colchicine 0,5 mg elke ___ uur gedurende 3 maanden. Dit voorkomt terugval. Stop en bel bij ernstige diarree
+2444	Geen sport of zware inspanning tot uw arts het toestaat, meestal minstens 4 weken en met normale uitslagen
+2445	Kom direct terug bij: kortademigheid, flauwvallen, koorts boven 38 °C of pijn die na 7 dagen niet verbetert
+2446	Controle: cardioloog over ___ dagen (liefst 7) met CRP
+2447	Ernstige hypoglykemie, hersteld
+2448	Dieet: zodra wakker en in staat te slikken 15-20 g snelle suiker, daarna een volledige maaltijd met koolhydraten
+2449	Bewaking: capillaire glucose elke 15 min tot tweemaal > 100 mg/dL [5,6 mmol/L], daarna elk uur gedurende 4 uur. Langer bij langwerkende insuline
+2450	I.v. toegang: één goed infuus. Niet verwijderen vóór ontslag
+2451	Bij glucose < 70 mg/dL [3,9 mmol/L] en niet kunnen slikken: glucose · 25 g (250 ml van 10% of 50 ml van 50%) · i.v. · in 10-15 min, zo nodig herhalen
+2452	Geen i.v. toegang: glucagon · 1 mg · i.m. · eenmalig
+2453	Ondervoeding of alcohol: thiamine · 200-300 mg · i.v. in 100 ml in 30 min · eenmalig, glucose niet uitstellen
+2454	Door sulfonylureum: octreotide · 50 mcg · s.c. · elke 6-8 uur, glucose-infuus 10% en ≥ 24 uur opnemen
+2455	Nu stoppen: ___ (verantwoordelijke insuline of tablet). Dosis herzien voor herstart
+2456	Lab: creatinine, elektrolyten, leverwaarden, bloedbeeld. Zoek infectie, overdosering, overgeslagen maaltijd
+2457	Bel mij bij: glucose opnieuw < 70 mg/dL [3,9 mmol/L], sufheid, insult, neurologische uitval
+2458	Diagnose: ernstige hypoglykemie (lage bloedsuiker). Laagste waarde ___ , bij ontslag ___
+2459	Wat is er gedaan: glucose via het infuus en observatie gedurende ___ uur. Vermoedelijke oorzaak: ___
+2460	Behandeling thuis, nieuwe dosis: insuline of tablet ___, dosis ___. Gestopt: ___
+2461	Meet uw bloedsuiker voor elke maaltijd, voor het slapen en voor het autorijden, de komende ___ dagen. Sla geen maaltijden over en drink geen alcohol
+2462	Onder 70 mg/dL [3,9 mmol/L]: 3-4 druivensuikertabletten of een half glas vruchtensap, na 15 minuten opnieuw meten en herhalen als de waarde nog laag is. Eet daarna iets
+2463	Kom direct terug als: de waarde na 3 pogingen niet stijgt, of bij verwardheid, flauwvallen of een epileptische aanval. Uw familie mag u geen eten of drinken geven als u niet wakker bent
+2464	Controle: uw diabetesarts over ___ dagen (liefst binnen 7). Glucagon in huis: ___
+2465	Alcoholonthouding, licht tot matig
+2466	Dieet: normaal, orale vochtinname. Nuchter bij sufheid
+2467	Omgeving: rustige, goed verlichte kamer. Valpreventie
+2468	Bewaking: vitale functies, SpO2 en CIWA-Ar elk uur tot tweemaal < 10, daarna elke 4 uur
+2469	I.v. toegang: één infuus
+2470	Diazepam · 10 mg · oraal · elk uur zolang CIWA-Ar ≥ 10. Herbeoordelen voor elke dosis, overslaan bij sufheid
+2471	Hogere leeftijd, cirrose of longziekte: lorazepam · 1-2 mg · oraal of i.v. · in plaats van diazepam
+2472	Thiamine · 200-300 mg in 100 ml NaCl 0,9% · i.v. in 30 min · eenmaal daags. Bij verwardheid, ataxie of oogverschijnselen: 500 mg elke 8 uur
+2473	Magnesiumsulfaat · 2 g in 100 ml · i.v. in 1 uur · indien laag. Kalium suppleren bij < 3,5 mEq/L
+2474	Lab: glucose, elektrolyten, magnesium, fosfaat, creatinine, leverwaarden, bloedbeeld, INR. CT hersenen bij trauma, focale uitval of eerste insult

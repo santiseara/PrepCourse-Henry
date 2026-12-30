@@ -1,0 +1,301 @@
+2174	INR > 1,5 (stopień III)
+2175	Płytki < 100000/mm³ (stopień III)
+2176	Leukocyty > 18000/mm³ (stopień II)
+2177	Wyczuwalny tkliwy opór w prawym podżebrzu (stopień II)
+2178	Objawy od > 72 h (stopień II)
+2179	Nasilone zapalenie miejscowe: zgorzel, ropień, żółciowe zapalenie otrzewnej, zapalenie zgorzelinowe z gazem (stopień II)
+2180	Stopień I: łagodne
+2181	Antybiotyki i wczesna cholecystektomia laparoskopowa.
+2182	Stopień II: umiarkowane
+2183	Antybiotyki i wczesna cholecystektomia w doświadczonym ośrodku. Drenaż, jeśli operacja niemożliwa.
+2184	Stopień III: ciężkie
+2185	Wspomaganie narządów, OIT, antybiotyki o szerokim spektrum. Pilny drenaż lub operacja zależnie od stanu ogólnego.
+2186	Punkty to tylko kod: jakakolwiek dysfunkcja narządu = stopień III, jakiekolwiek kryterium miejscowe bez dysfunkcji narządu = stopień II.
+2187	MASCC
+2188	Gorączka neutropeniczna: małe czy duże ryzyko
+2189	Nasilenie objawów
+2190	Ciężkie objawy lub stan agonalny
+2191	Umiarkowane objawy
+2192	Brak lub łagodne objawy
+2193	Ciśnienie skurczowe powyżej 90 mmHg
+2194	Bez POChP
+2195	Guz lity lub nowotwór krwi bez przebytego zakażenia grzybiczego
+2196	Bez odwodnienia wymagającego płynów i.v.
+2197	Leczenie ambulatoryjne w chwili wystąpienia gorączki
+2198	Wiek < 60 lat
+2199	Przyjąć. Beta-laktam i.v. działający na Pseudomonas w ciągu 60 min: nie czekać na wyniki.
+2200	Pierwsza dawka na SOR, obserwacja ≥ 4 h. Leczenie ambulatoryjne p.o. tylko u stabilnych, z opieką, szybkim dostępem do szpitala i zgodą onkologa.
+2201	Tutaj Tak to dobra odpowiedź. Skala nie zastępuje oceny klinicznej: spodziewana neutropenia > 7 dni, ostra białaczka, zapalenie płuc lub dysfunkcja narządów oznaczają duże ryzyko niezależnie od sumy.
+2202	Skala Burcha-Wartofsky’ego
+2203	Prawdopodobieństwo przełomu tarczycowego
+2204	< 37,2 °C
+2205	37,2-37,7 °C
+2206	37,8-38,2 °C
+2207	38,3-38,8 °C
+2208	38,9-39,4 °C
+2209	39,5-39,9 °C
+2210	≥ 40 °C
+2211	Ośrodkowy układ nerwowy
+2212	Łagodne: pobudzenie
+2213	Umiarkowane: majaczenie, psychoza, skrajna ospałość
+2214	Ciężkie: drgawki lub śpiączka
+2215	Przewód pokarmowy i wątroba
+2216	Biegunka, nudności, wymioty lub ból brzucha
+2217	Żółtaczka o niewyjaśnionej przyczynie
+2218	Częstość rytmu na min
+2219	Łagodna: obrzęki stóp
+2220	Umiarkowana: trzeszczenia u podstawy obu płuc
+2221	Ciężka: obrzęk płuc
+2222	Migotanie przedsionków
+2223	Uchwytny czynnik wyzwalający
+2224	Przełom mało prawdopodobny
+2225	Szukać innej przyczyny. Objawową tyreotoksykozę i tak leczyć.
+2226	Zagrażający przełom
+2227	Przyjąć i monitorować. Włączyć leczenie przy silnym podejrzeniu klinicznym.
+2228	Wysoce sugeruje przełom
+2229	Leczyć od razu, nie czekając na hormony: beta-bloker, tionamid, jod ≥ 1 h później, hydrokortyzon. OIT.
+2230	Skala jest czuła, ale nieswoista: sepsa też daje wysoki wynik.
+2231	Stadium ostrego uszkodzenia nerek wg KDIGO
+2232	Ciężkość ostrego uszkodzenia nerek
+2233	Wybrać gorszy parametr: kreatynina lub diureza
+2234	Żadne kryterium niespełnione
+2235	Kreatynina 1,5-1,9 razy wartość wyjściowa lub wzrost ≥ 0,3 mg/dl [26,5 mcmol/l] w 48 h lub diureza < 0,5 ml/kg/h przez 6-12 h
+2236	Kreatynina 2,0-2,9 razy wartość wyjściowa lub diureza < 0,5 ml/kg/h przez ≥ 12 h
+2237	Kreatynina ≥ 3 razy wartość wyjściowa lub ≥ 4,0 mg/dl [353,6 mcmol/l] lub dializa lub diureza < 0,3 ml/kg/h przez ≥ 24 h lub bezmocz ≥ 12 h
+2238	Bez ostrego uszkodzenia nerek
+2239	Przy narażeniu lub skąpomoczu powtórzyć kreatyninę po 24-48 h.
+2240	Stadium 1
+2241	Znaleźć przyczynę, wyrównać wolemię, odstawić leki nefrotoksyczne, kreatynina ponownie po 24 h.
+2242	Stadium 2
+2243	To samo oraz przyjęcie, USG, diureza godzinowa, dostosować dawki leków.
+2244	Stadium 3
+2245	Nefrolog od razu. Sprawdzić wskazania do pilnej dializy: potas, kwasica, przewodnienie, mocznica.
+2246	Wzrost 1,5 raza musi być znany lub przyjęty za powstały w ostatnich 7 dniach. Przy kreatyninie ≥ 4,0 mg/dl musi być też spełnione kryterium ostrego wzrostu.
+2247	Ból w klatce piersiowej, małe ryzyko
+2248	Dieta: na czczo do drugiej troponiny, potem lekka
+2249	Monitorowanie: ciągłe EKG, ciśnienie i SpO2. EKG 12-odprowadzeniowe powtórzyć po 1 h, 3 h i przy każdym nowym bólu
+2250	Dostęp i.v.: wkłucie przepłukane i zamknięte
+2251	Aspiryna · 300 mg do rozgryzienia · p.o. · jednorazowo, o ile brak alergii i czynnego krwawienia
+2252	Paracetamol · 1 g · p.o. · co 8 h przy bólu ściany klatki piersiowej
+2253	Laboratorium: troponina wysokiej czułości w 0 i po 1-3 h, morfologia, kreatynina, elektrolity, glukoza
+2254	Obrazowanie: RTG klatki piersiowej
+2255	Skala HEART na koniec obserwacji: ___ pkt
+2256	Wezwać mnie, jeśli: nowy ból, zmiana ST, dodatnia troponina, ciśnienie skurczowe < 100 lub > 180 mmHg, tętno < 50 lub > 110/min
+2257	Rozpoznanie: ból w klatce piersiowej, małe ryzyko ostrego zespołu wieńcowego. Skala HEART ___
+2258	Co wykonano: ___ EKG i ___ oznaczenia troponiny, bez cech zawału serca. RTG klatki piersiowej: ___
+2259	Leczenie w domu: paracetamol 1 g co 8 h w razie bólu, przez ___ dni. Dotychczasowe leki przyjmować bez zmian
+2260	Nie palić. Do wizyty kontrolnej unikać intensywnego wysiłku
+2261	Proszę natychmiast wrócić, jeśli: ból wróci i utrzyma się dłużej niż 10 minut, promieniuje do ręki, żuchwy lub pleców albo towarzyszą mu poty, duszność lub omdlenie
+2262	Kontrola: lekarz rodzinny lub kardiolog za ___ dni (najlepiej w ciągu 14). Proszę zabrać tę kartę i wyniki EKG
+2263	Migotanie przedsionków z szybką czynnością komór, stabilny
+2264	Dieta: lekka, jeśli nie planuje się kardiowersji, w przeciwnym razie na czczo
+2265	Monitorowanie: ciągłe EKG, ciśnienie co 15 min przez 1 h, potem co godzinę. Docelowa częstość spoczynkowa < 110/min
+2266	Dostęp i.v.: jedno wkłucie obwodowe
+2267	Metoprolol · 5 mg · powoli i.v. w 2 min · można powtarzać co 5 min, maksymalnie 15 mg. Nie w ostrej niewydolności serca, czynnej astmie ani preekscytacji
+2268	Jeśli beta-bloker przeciwwskazany, a frakcja wyrzutowa > 40%: diltiazem · 0,25 mg/kg · i.v. w 2 min · jednorazowo, druga dawka 0,35 mg/kg po 15 min. Nigdy w preekscytacji ani razem z beta-blokerem i.v.
+2269	Potem, jeśli beta-bloker nie jest przeciwwskazany: winian metoprololu · 25-50 mg · p.o. · co 12 h
+2270	Apiksaban · 5 mg · p.o. · co 12 h, jeśli wskazany ze względu na ryzyko udaru. 2,5 mg przy dwóch z: wiek ≥ 80, masa ciała ≤ 60 kg, kreatynina ≥ 1,5 mg/dl [133 mcmol/l]. Nie przy zastawce mechanicznej ani umiarkowanej lub ciężkiej stenozie mitralnej: warfaryna
+2271	Laboratorium: potas, magnez, kreatynina, morfologia, TSH i hormony tarczycy, INR. Troponina przy bólu w klatce piersiowej lub niedokrwieniu w EKG
+2272	Wezwać mnie, jeśli: ciśnienie skurczowe < 100 mmHg, ból w klatce piersiowej, duszność, częstość rytmu > 130 lub < 50/min, szeroki QRS
+2273	Rozpoznanie: migotanie przedsionków z szybką czynnością serca. Początek: ___. CHA2DS2-VASc ___
+2274	Co wykonano: EKG, badania krwi i leki zwalniające pracę serca. Tętno przy wypisie: ___ na minutę
+2275	Leczenie w domu: metoprolol ___ mg co 12 h
+2276	Lek przeciwkrzepliwy: ___, dawka ___, co ___ h. Nie pomijać dawek i nie odstawiać samodzielnie. Unikać ibuprofenu i podobnych leków
+2277	Proszę natychmiast wrócić, jeśli wystąpią: osłabienie twarzy, ręki lub nogi, trudności z mówieniem, ból w klatce piersiowej, omdlenie, duszność, czarne stolce lub krwawienie, które nie ustaje
+2278	Kontrola: kardiolog za ___ dni (najlepiej 7-10) z echokardiografią
+2279	Dieta: z ograniczeniem soli
+2280	Aktywność: ciche pomieszczenie, pozycja siedząca, przez 30 min. Potem ponowny pomiar ciśnienia na obu ramionach odpowiednim mankietem
+2281	Monitorowanie: ciśnienie co 30 min, 3 razy. Ciągłe monitorowanie niepotrzebne
+2282	Dostęp i.v.: niepotrzebny
+2283	Najpierw: leczyć ból, lęk, zatrzymanie moczu lub zespół abstynencyjny
+2284	Jeśli pominięto stały lek: podać teraz zwykłą dawkę, p.o.
+2285	Jeśli nieleczony, a kontrola niepewna: amlodypina · 5 mg · p.o. · raz na dobę. Nie stosować szybko działających leków i.v. ani nifedypiny podjęzykowo
+2286	Badania: EKG, kreatynina, potas, badanie ogólne moczu, jeśli nie były niedawno wykonane. Test ciążowy, jeśli ciąża możliwa
+2287	Wezwać mnie, jeśli: ból głowy ze splątaniem, utrata widzenia, ból w klatce piersiowej, duszność, deficyt neurologiczny
+2288	Rozpoznanie: wysokie ciśnienie tętnicze bez uszkodzenia narządów. Pierwszy pomiar ___ / ___, przy wypisie ___ / ___
+2289	Co wykonano: badanie lekarskie, EKG i ___. Nie stwierdzono uszkodzenia mózgu, serca ani nerek
+2290	Leczenie w domu: ___ mg leku ___ raz na dobę, codziennie o tej samej porze. Nie odstawiać, gdy samopoczucie jest dobre
+2291	Proszę mierzyć ciśnienie w spoczynku raz na dobę i zapisywać wynik. Wysoki wynik bez objawów nie jest stanem nagłym
+2292	Proszę natychmiast wrócić, jeśli wystąpią: ból w klatce piersiowej, duszność, nagły silny ból głowy, utrata widzenia, splątanie albo osłabienie twarzy, ręki lub nogi
+2293	Kontrola: lekarz rodzinny za ___ dni (najlepiej w ciągu 7) w celu dostosowania leczenia
+2294	Omdlenie wazowagalne, małe ryzyko
+2295	Dieta: normalna, teraz 500 ml płynów p.o.
+2296	Monitorowanie: EKG na monitorze przez 2 h, parametry życiowe co 30 min
+2297	Ciśnienie i tętno na leżąco oraz po 1 i 3 min stania: ___
+2298	Dostęp i.v.: tylko jeśli nie może pić
+2299	Jeśli odwodniony i nie może pić: 0,9% NaCl · 500 ml · i.v. · w 30-60 min, jednorazowo
+2300	Badania: EKG 12-odprowadzeniowe, glikemia z palca, test ciążowy, jeśli ciąża możliwa, hemoglobina przy podejrzeniu krwawienia
+2301	Sprawdzić w EKG: długi QT, blok, preekscytacja, zespół Brugadów, przerost, niedokrwienie
+2302	Zbadać pod kątem obrażeń po upadku. Po urazie głowy zastosować regułę kwalifikacji do TK
+2303	Wezwać mnie, jeśli: kolejne omdlenie, tętno < 45 lub > 120/min, ciśnienie skurczowe < 90 mmHg, ból w klatce piersiowej, duszność, ból brzucha lub pleców
+2304	Rozpoznanie: omdlenie wazowagalne (zwykłe omdlenie)
+2305	Co wykonano: badanie lekarskie, EKG i pomiar glukozy. Nie stwierdzono cech choroby serca
+2306	Leczenie w domu: bez leków. Pić ok. 2 litrów płynów na dobę, o ile nie ma choroby serca lub nerek. Wstawać powoli
+2307	W razie zawrotów głowy, uczucia gorąca lub potów: natychmiast się położyć i unieść nogi albo usiąść, skrzyżować nogi i napiąć mięśnie
+2308	Proszę natychmiast wrócić, jeśli: omdlenie wystąpi podczas wysiłku lub na leżąco, bez zapowiedzi, z bólem w klatce piersiowej lub kołataniem serca albo dojdzie do urazu
+2309	Nie prowadzić pojazdów, dopóki lekarz nie potwierdzi, że to bezpieczne. Stosować się do miejscowych przepisów
+2310	Kontrola: lekarz rodzinny za ___ dni
+2311	Ostra niewydolność serca, ustabilizowany, przyjęty
+2312	Dieta: z ograniczeniem soli. Płyny p.o.: ___ l na dobę
+2313	Pozycja: siedząca pod kątem 45°. Codzienna masa ciała i ścisły bilans płynów
+2314	Monitorowanie: ciągłe EKG i SpO2, ciśnienie co godzinę przez 6 h, potem co 4 h. Docelowe SpO2 92-96% (88-92% przy ryzyku hiperkapnii)
+2315	Dostęp i.v.: wkłucie zamknięte, bez płynów podtrzymujących
+2316	Furosemid · 40 mg, jeśli bez wcześniejszego diuretyku, lub 1-2 razy zwykła dobowa dawka p.o. · i.v. · co 12 h. Jeśli diureza < 100 ml/h w pierwszych 6 h, podwoić dawkę
+2317	Enoksaparyna · 40 mg · s.c. · co 24 h (20-30 mg według lokalnego protokołu przy klirensie kreatyniny < 30 ml/min)
+2318	Kontynuować stały beta-bloker, o ile nie ma wstrząsu ani bradykardii. Bez NLPZ
+2319	Laboratorium: peptyd natriuretyczny, troponina, kreatynina, sód, potas teraz. Kreatynina i elektrolity co 24 h
+2320	Badania: EKG, RTG klatki piersiowej lub USG płuc, echokardiografia w ciągu 48 h
+2321	Wezwać mnie, jeśli: ciśnienie skurczowe < 90 mmHg, SpO2 < 90%, częstość oddechów > 25/min, diureza < 50 ml/h, potas < 3,5 lub > 5,5 mEq/l
+2322	Rozpoznanie: ostra niewydolność serca. Przyczyna: ___. Frakcja wyrzutowa ___ %
+2323	Co wykonano: leki moczopędne, tlen i ___. Masa ciała przy wypisie: ___ kg
+2324	Leczenie w domu: furosemid ___ mg co ___ h. Inne leki: ___
+2325	Ważyć się codziennie rano. Nie dosalać jedzenia. Nie przyjmować ibuprofenu, diklofenaku ani naproksenu
+2326	Proszę natychmiast wrócić, jeśli wystąpią: trudności z oddychaniem na leżąco, budzenie się z powodu duszności, ból w klatce piersiowej lub omdlenie
+2327	Proszę zadzwonić do lekarza, jeśli: masa ciała wzrośnie o ponad 2 kg w 3 dni lub obrzękną nogi
+2328	Kontrola: kardiolog za ___ dni (najlepiej w ciągu 7) z wynikiem kreatyniny i potasu
+2329	Napad astmy z dobrą odpowiedzią
+2330	Dieta: normalna, płyny p.o.
+2331	Pozycja: siedząca. Tlen do SpO2 93-95%
+2332	Monitorowanie: ciągłe SpO2, tętno i częstość oddechów co 20 min w pierwszej godzinie, PEF przed leczeniem i po 1 h
+2333	Dostęp i.v.: tylko w ciężkim napadzie lub bez poprawy
+2334	Salbutamol · 4-10 wdechów przez komorę lub 2,5-5 mg w nebulizacji · wziewnie · co 20 min przez 1 h, potem co 1-4 h
+2335	Ipratropium · 0,5 mg w nebulizacji · wziewnie · co 20 min, 3 dawki, w ciężkim napadzie
+2336	Prednizon · 50 mg · p.o. · raz na dobę przez 5-7 dni, pierwsza dawka w ciągu 1 h
+2337	Ciężki napad bez odpowiedzi po 1 h: siarczan magnezu · 2 g w 100 ml 0,9% NaCl · i.v. · w 20 min, jednorazowo
+2338	RTG klatki piersiowej tylko przy gorączce, objawach jednostronnych lub słabej odpowiedzi. Bez leków sedujących. Bez rutynowych antybiotyków
+2339	Wezwać mnie, jeśli: senność, „cicha klatka”, SpO2 < 92% na tlenie, częstość oddechów > 30/min, prawidłowe lub wysokie PaCO2
+2340	Rozpoznanie: napad astmy. PEF przy wypisie ___ % wartości należnej. SpO2 ___ % bez tlenu
+2341	Co wykonano: wziewne leki rozszerzające oskrzela i kortykosteroidy, z poprawą po ___ h obserwacji
+2342	Leczenie w domu: prednizon 50 mg codziennie rano jeszcze przez ___ dni (łącznie 5-7). Nie trzeba stopniowo zmniejszać dawki
+2343	Inhalator codzienny: ___ (musi zawierać kortykosteroid wziewny), ___ wdechów co ___ h, także przy dobrym samopoczuciu. Technika inhalacji sprawdzona: ___
+2344	Inhalator doraźny: ___, tylko w razie objawów
+2345	Proszę natychmiast wrócić, jeśli: inhalator doraźny jest potrzebny częściej niż co 4 godziny, nie można mówić pełnymi zdaniami lub sinieją usta
+2346	Kontrola: lekarz rodzinny za 2-7 dni. Nie palić i unikać ___
+2347	Zaostrzenie POChP, umiarkowane
+2348	Dieta: normalna, małe posiłki
+2349	Tlen przez maskę Venturiego 24-28% lub wąsy tlenowe 1-2 l/min. Docelowe SpO2 88-92%
+2350	Monitorowanie: ciągłe SpO2, częstość oddechów i świadomość co 30 min przez 2 h, potem co 4 h
+2351	Salbutamol · 2,5-5 mg w nebulizacji napędzanej powietrzem · wziewnie · co 4 h, na początku w razie potrzeby co 20-30 min
+2352	Ipratropium · 0,5 mg w nebulizacji · wziewnie · co 6 h
+2353	Prednizon · 40 mg · p.o. · raz na dobę przez 5 dni
+2354	Jeśli plwocina bardziej ropna: amoksycylina z klawulanianem · 875/125 mg · p.o. · co 12 h przez 5 dni. Alergia na penicylinę: doksycyklina · 100 mg · p.o. · co 12 h przez 5 dni
+2355	Badania: gazometria tętnicza lub żylna, RTG klatki piersiowej, EKG, morfologia, kreatynina, elektrolity. Gazometrię powtórzyć 30-60 min po zmianie tlenoterapii
+2356	Wezwać mnie, jeśli: senność, pH < 7,35 z PaCO2 > 45 mmHg, częstość oddechów > 25/min po leczeniu, SpO2 < 88%
+2357	Rozpoznanie: zaostrzenie POChP. SpO2 przy wypisie ___ % na ___
+2358	Co wykonano: wziewne leki rozszerzające oskrzela, kortykosteroidy i ___. RTG klatki piersiowej: ___
+2359	Leczenie w domu: prednizon 40 mg codziennie rano do ___ (łącznie 5 dni). Antybiotyk: ___ do ___
+2360	Inhalatory: ___, ___ wdechów co ___ h. Inhalator doraźny: ___ wdechów co 4-6 h w razie duszności. Technika sprawdzona: ___
+2361	Proszę natychmiast wrócić, jeśli wystąpią: nasilona duszność, senność lub splątanie, sine usta albo ból w klatce piersiowej
+2362	Najbardziej pomaga rzucenie palenia. Prosimy pytać nas o pomoc. Brakujące szczepienia: ___
+2363	Kontrola: lekarz rodzinny lub pulmonolog za ___ dni (najlepiej w ciągu 7-14)
+2364	Pozaszpitalne zapalenie płuc, oddział
+2365	Dieta: normalna według tolerancji, dużo płynów p.o.
+2366	Tlen przy SpO2 < 92%. Cel 92-96% (88-92% przy ryzyku hiperkapnii)
+2367	Monitorowanie: parametry życiowe i SpO2 co 4 h
+2368	Dostęp i.v.: wkłucie zamknięte. Płyny i.v. tylko przy odwodnieniu
+2369	Ceftriakson · 1-2 g w 100 ml 0,9% NaCl · i.v. w 30 min · co 24 h
+2370	Azytromycyna · 500 mg · p.o. · co 24 h przez 3 dni. Najpierw sprawdzić QT. Alternatywa: doksycyklina · 100 mg · p.o. · co 12 h
+2371	Paracetamol · 1 g · p.o. · co 8 h przy gorączce lub bólu
+2372	Enoksaparyna · 40 mg · s.c. · co 24 h przy ograniczonej mobilności i bez ryzyka krwawienia (dostosować przy klirensie kreatyniny < 30 ml/min)
+2373	Badania: RTG klatki piersiowej, morfologia, kreatynina, elektrolity, glukoza, test na grypę i COVID-19. Posiewy krwi w ciężkim przebiegu lub przy ryzyku bakterii opornych
+2374	Wezwać mnie, jeśli: SpO2 < 90%, częstość oddechów ≥ 30/min, ciśnienie skurczowe < 90 mmHg, splątanie
+2375	Rozpoznanie: pozaszpitalne zapalenie płuc. CURB-65 ___. SpO2 przy wypisie ___ % bez tlenu
+2376	Co wykonano: RTG klatki piersiowej, badania krwi i antybiotyki przez ___ dni
+2377	Leczenie w domu: ___ mg leku ___ co ___ h do ___. Dokończyć kurację mimo poprawy. Łącznie: co najmniej 5 dni
+2378	Paracetamol 1 g co 8 h przy gorączce lub bólu. Odpoczywać i pić płyny. Kaszel i zmęczenie mogą trwać kilka tygodni
+2379	Proszę natychmiast wrócić, jeśli wystąpią: duszność, splątanie, ból w klatce piersiowej, niemożność picia albo gorączka po 3 dniach antybiotyku
+2380	Kontrola: lekarz rodzinny za ___ dni (najlepiej 2-3 przy leczeniu w domu). RTG klatki piersiowej za 6-8 tygodni u osób palących lub powyżej 50 lat
+2381	Zatorowość płucna, małe ryzyko, wczesny wypis
+2382	Dieta: normalna
+2383	Monitorowanie: ciągłe EKG i SpO2, ciśnienie co godzinę. Docelowe SpO2 ≥ 92%
+2384	Apiksaban · 10 mg · p.o. · co 12 h przez 7 dni, potem 5 mg co 12 h
+2385	Alternatywa: rywaroksaban · 15 mg z posiłkiem · p.o. · co 12 h przez 21 dni, potem 20 mg raz na dobę
+2386	Nie w ciąży, ciężkiej niewydolności nerek ani zespole antyfosfolipidowym: enoksaparyna · 1 mg/kg · s.c. · co 12 h (co 24 h przy klirensie kreatyniny < 30 ml/min) i konsultacja
+2387	Paracetamol · 1 g · p.o. · co 8 h przy bólu opłucnowym. Bez NLPZ
+2388	Laboratorium: morfologia, kreatynina, próby wątrobowe, INR, troponina. Test ciążowy, jeśli ciąża możliwa
+2389	Przed wypisem: sPESI ___ (musi być 0), bez dysfunkcji prawej komory, bez ryzyka krwawienia, tabletki wydane
+2390	Wezwać mnie, jeśli: tętno > 110/min, ciśnienie skurczowe < 100 mmHg, SpO2 < 90%, omdlenie, jakiekolwiek krwawienie
+2391	Rozpoznanie: zatorowość płucna (zakrzep w płucach), małe ryzyko. sPESI ___
+2392	Co wykonano: tomografia komputerowa i badania krwi. Lek przeciwkrzepliwy włączono dnia ___ o godz. ___
+2393	Leczenie w domu: apiksaban 10 mg co 12 h do ___ (7 dni), potem 5 mg co 12 h przez co najmniej 3 miesiące
+2394	Nigdy nie pomijać dawki. Nie przyjmować aspiryny, ibuprofenu ani podobnych leków bez zalecenia lekarza
+2395	Proszę natychmiast wrócić, jeśli wystąpią: nasilona duszność, omdlenie, ból w klatce piersiowej, wymioty krwią lub krwioplucie, czarne stolce albo uderzenie w głowę
+2396	Proszę informować każdego lekarza i dentystę o przyjmowaniu leku przeciwkrzepliwego. Przy podejrzeniu ciąży proszę od razu nas zawiadomić
+2397	Kontrola: telefon lub wizyta za ___ dni (najlepiej w ciągu 7) i specjalista po 3 miesiącach
+2398	Poronienie zagrażające, stabilna
+2399	Dieta: na czczo do potwierdzenia ciąży wewnątrzmacicznej w USG, potem normalna
+2400	Monitorowanie: ciśnienie i tętno co 30 min. Liczyć podpaski
+2401	Dostęp i.v.: jedno wkłucie, jeśli krwawienie obfitsze niż miesiączka
+2402	Paracetamol · 1 g · p.o. · co 8 h przy bólu. Bez NLPZ
+2403	Przy potwierdzonej ciąży wewnątrzmacicznej, krwawieniu i przebytym poronieniu: progesteron mikronizowany · 400 mg · dopochwowo · co 12 h, do ukończenia 16 tygodni, jeśli potwierdzono czynność serca
+2404	Badania: USG przezpochwowe, beta-hCG ilościowo, morfologia, grupa krwi i Rh
+2405	Jeśli Rh ujemna: immunoglobulina anty-D zależnie od wieku ciążowego i lokalnego protokołu. Przed 12 tygodniem wytyczne się różnią
+2406	Badanie we wzierniku: źródło i nasilenie krwawienia, szyjka otwarta lub zamknięta: ___
+2407	Wezwać mnie, jeśli: ponad 2 przemoczone podpaski na godzinę przez 2 godziny, ciśnienie skurczowe < 100 mmHg, tętno > 100/min, silny lub jednostronny ból, omdlenie, brak ciąży w macicy
+2408	Rozpoznanie: poronienie zagrażające w ___ tygodniu. Grupa krwi ___ Rh ___
+2409	Co wykonano: USG wykazało ciążę wewnątrzmaciczną, czynność serca: ___. hCG: ___. Podano anty-D: ___
+2410	Leczenie w domu: paracetamol 1 g co 8 h w razie bólu. Progesteron: ___. Kwas foliowy 0,4 mg raz na dobę
+2411	Ścisłe leżenie nie zapobiega poronieniu. To nie jest Pani wina, a zwykła aktywność jest bezpieczna
+2412	Proszę natychmiast wrócić, jeśli wystąpią: ponad 2 przemoczone podpaski na godzinę przez 2 godziny, omdlenie, silny ból brzucha lub barku albo gorączka
+2413	Kontrola: ginekolog i ponowne USG za ___ dni (7-14)
+2414	Anafilaksja, ustąpiła, w obserwacji
+2415	Dieta: na czczo przez 2 h, potem lekka. Unikać czynnika wyzwalającego: ___
+2416	Pozycja: leżąca z uniesionymi nogami. Nie wstawać ani nie chodzić do ustabilizowania
+2417	Monitorowanie: ciągłe EKG, SpO2 i ciśnienie co 15 min przez 1 h, potem co 30 min. Obserwacja ≥ 6 h (≥ 12 h przy ciężkiej reakcji, 2 lub więcej dawkach adrenaliny, astmie lub przebytej reakcji dwufazowej)
+2418	Dostęp i.v.: jedno grube wkłucie
+2419	Przy nawrocie objawów: adrenalina 1 mg/ml · 0,5 mg (0,5 ml) · i.m. w boczną część uda · natychmiast, powtarzać co 5 min. Trzymać przy łóżku
+2420	Przy hipotensji: 0,9% NaCl lub krystaloid zbilansowany · 500-1000 ml · i.v. · szybko, jednorazowo i ocenić ponownie
+2421	Przy świądzie lub pokrzywce: cetyryzyna · 10 mg · p.o. · raz na dobę. Nigdy zamiast adrenaliny
+2422	Przy astmie: salbutamol · 2,5-5 mg w nebulizacji · wziewnie oraz prednizon · 50 mg · p.o. · jednorazowo
+2423	Laboratorium: tryptaza jak najszybciej, najlepiej w ciągu 2 h i nie później niż po 4 h, jeśli dostępna
+2424	Wezwać mnie, jeśli: chrypka, stridor, świsty, wymioty, zawroty głowy, ciśnienie skurczowe < 90 mmHg
+2425	Rozpoznanie: anafilaksja. Podejrzewany czynnik: ___
+2426	Co wykonano: adrenalina, liczba dawek: ___, i obserwacja przez ___ godzin bez nawrotu objawów
+2427	Leczenie w domu: cetyryzyna 10 mg raz na dobę przez ___ dni w razie świądu
+2428	Autostrzykawka z adrenaliną 0,3 mg: zawsze nosić przy sobie 2. W razie duszności, obrzęku gardła, zawrotów głowy lub powtarzających się wymiotów: wstrzyknąć w boczną część uda, położyć się i wezwać karetkę
+2429	Przećwiczono na urządzeniu treningowym: ___. Do wizyty u specjalisty nigdy nie jeść, nie przyjmować ani nie dotykać ___
+2430	Proszę natychmiast wrócić, jeśli: wróci jakikolwiek objaw, nawet łagodny. Może się to zdarzyć w ciągu 72 godzin
+2431	Kontrola: alergolog za ___ tygodni
+2432	Ostre zapalenie osierdzia, małe ryzyko
+2433	Aktywność: odpoczynek. Bez wysiłku
+2434	Monitorowanie: ciągłe EKG przez 4-6 h, ciśnienie co godzinę
+2435	Ibuprofen · 600 mg z posiłkiem · p.o. · co 8 h. Alternatywa: aspiryna · 750-1000 mg · p.o. · co 8 h (preferowana po zawale serca)
+2436	Kolchicyna · 0,5 mg co 12 h przy ≥ 70 kg, 0,5 mg co 24 h przy < 70 kg · p.o. · bez dawki nasycającej. Unikać w ciężkiej niewydolności nerek i z klarytromycyną
+2437	Omeprazol · 20 mg · p.o. · co 24 h
+2438	Badania: EKG, troponina, CRP, morfologia, kreatynina, RTG klatki piersiowej, echokardiografia
+2439	Wezwać mnie, jeśli: temperatura > 38 °C, ciśnienie skurczowe < 100 mmHg, poszerzone żyły szyjne, duszność, podwyższona troponina, płyn w osierdziu > 20 mm
+2440	Rozpoznanie: ostre zapalenie osierdzia (zapalenie błony otaczającej serce), małe ryzyko
+2441	Co wykonano: EKG, badania krwi i echokardiografia. Płyn w osierdziu: ___
+2442	Leczenie w domu: ibuprofen 600 mg co 8 h z posiłkiem przez 1-2 tygodnie, potem zmniejszać dawkę według zaleceń lekarza. Omeprazol 20 mg raz na dobę
+2443	Kolchicyna 0,5 mg co ___ h przez 3 miesiące. Zapobiega nawrotom. W razie silnej biegunki odstawić i zadzwonić
+2444	Bez sportu i dużego wysiłku do zgody lekarza, zwykle co najmniej 4 tygodnie i po uzyskaniu prawidłowych wyników
+2445	Proszę natychmiast wrócić, jeśli wystąpią: duszność, omdlenie, gorączka powyżej 38 °C lub ból bez poprawy po 7 dniach
+2446	Kontrola: kardiolog za ___ dni (najlepiej 7) z wynikiem CRP
+2447	Ciężka hipoglikemia, opanowana
+2448	Dieta: gdy tylko przytomny i połyka, 15-20 g szybko wchłanianego cukru, potem pełny posiłek ze skrobią
+2449	Monitorowanie: glikemia z palca co 15 min do dwukrotnego wyniku > 100 mg/dl [5,6 mmol/l], potem co godzinę przez 4 h. Dłużej przy insulinie długodziałającej
+2450	Dostęp i.v.: jedno dobre wkłucie. Nie usuwać przed wypisem
+2451	Jeśli glikemia < 70 mg/dl [3,9 mmol/l] i nie połyka: glukoza · 25 g (250 ml roztworu 10% lub 50 ml 50%) · i.v. · w 10-15 min, w razie potrzeby powtórzyć
+2452	Bez dostępu i.v.: glukagon · 1 mg · i.m. · jednorazowo
+2453	Niedożywienie lub alkohol: tiamina · 200-300 mg · i.v. w 100 ml w 30 min · jednorazowo, nie opóźniać glukozy
+2454	Po pochodnej sulfonylomocznika: oktreotyd · 50 mcg · s.c. · co 6-8 h, wlew glukozy 10% i przyjęcie na ≥ 24 h
+2455	Odstawić teraz: ___ (insulina lub tabletka, która to spowodowała). Przed wznowieniem ustalić nową dawkę
+2456	Laboratorium: kreatynina, elektrolity, próby wątrobowe, morfologia. Szukać zakażenia, przedawkowania, pominiętego posiłku
+2457	Wezwać mnie, jeśli: glikemia ponownie < 70 mg/dl [3,9 mmol/l], senność, drgawki, deficyt neurologiczny
+2458	Rozpoznanie: ciężka hipoglikemia (niski poziom cukru). Najniższy wynik ___ , przy wypisie ___
+2459	Co wykonano: glukoza dożylnie i obserwacja przez ___ godzin. Prawdopodobna przyczyna: ___
+2460	Leczenie w domu, nowa dawka: insulina lub tabletka ___, dawka ___. Odstawiono: ___
+2461	Przez następne ___ dni mierzyć cukier przed każdym posiłkiem, przed snem i przed prowadzeniem pojazdu. Nie pomijać posiłków i nie pić alkoholu
+2462	Poniżej 70 mg/dl [3,9 mmol/l]: 3-4 tabletki glukozy lub pół szklanki soku, zmierzyć ponownie po 15 minutach i powtórzyć, jeśli nadal nisko. Potem zjeść posiłek
+2463	Proszę natychmiast wrócić, jeśli: cukier nie wzrośnie po 3 próbach albo wystąpi splątanie, omdlenie lub drgawki. Rodzina nie może podawać jedzenia ani picia osobie nieprzytomnej
+2464	Kontrola: diabetolog za ___ dni (najlepiej w ciągu 7). Glukagon w domu: ___
+2465	Alkoholowy zespół abstynencyjny, łagodny do umiarkowanego
+2466	Dieta: normalna, płyny p.o. Na czczo, jeśli senny
+2467	Otoczenie: ciche, dobrze oświetlone pomieszczenie. Zapobiegać upadkom
+2468	Monitorowanie: parametry życiowe, SpO2 i CIWA-Ar co godzinę do dwukrotnego wyniku < 10, potem co 4 h
+2469	Dostęp i.v.: jedno wkłucie
+2470	Diazepam · 10 mg · p.o. · co godzinę, dopóki CIWA-Ar ≥ 10. Ocenić przed każdą dawką, wstrzymać, jeśli senny
+2471	Starszy wiek, marskość lub choroba płuc: lorazepam · 1-2 mg · p.o. lub i.v. · zamiast diazepamu
+2472	Tiamina · 200-300 mg w 100 ml 0,9% NaCl · i.v. w 30 min · raz na dobę. Przy splątaniu, ataksji lub objawach ocznych: 500 mg co 8 h
+2473	Siarczan magnezu · 2 g w 100 ml · i.v. w 1 h · przy niedoborze. Uzupełniać potas, jeśli < 3,5 mEq/l
+2474	Laboratorium: glukoza, elektrolity, magnez, fosforany, kreatynina, próby wątrobowe, morfologia, INR. TK głowy przy urazie, objawach ogniskowych lub pierwszym napadzie drgawek

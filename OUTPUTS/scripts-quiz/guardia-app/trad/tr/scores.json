@@ -1,0 +1,5085 @@
+[
+{
+"id": "s01",
+"n": "Glasgow Koma Skalası",
+"cat": "neuro",
+"use": "Bilinç düzeyi, her nedenle",
+"items": [
+{
+"t": "Göz açma",
+"o": [
+[
+"Spontan",
+4
+],
+[
+"Sesle",
+3
+],
+[
+"Basıyla",
+2
+],
+[
+"Yok",
+1
+]
+]
+},
+{
+"t": "Sözel yanıt",
+"o": [
+[
+"Oryante",
+5
+],
+[
+"Konfüze",
+4
+],
+[
+"Kelimeler",
+3
+],
+[
+"Anlamsız sesler",
+2
+],
+[
+"Yok",
+1
+]
+]
+},
+{
+"t": "En iyi motor yanıt",
+"o": [
+[
+"Emirlere uyuyor",
+6
+],
+[
+"Lokalize ediyor",
+5
+],
+[
+"Normal fleksiyon (çekme)",
+4
+],
+[
+"Anormal fleksiyon",
+3
+],
+[
+"Ekstansiyon",
+2
+],
+[
+"Yok",
+1
+]
+]
+}
+],
+"res": [
+[
+3,
+8,
+"Ağır",
+"Koma. Hava yolunu hemen değerlendir: korunmuyorsa veya GKS düşüyorsa entübe et. Kan şekeri ve acil BT."
+],
+[
+9,
+12,
+"Orta",
+"Travma varsa veya belirgin neden yoksa acil BT. GKS'yi 15-30 dk'da bir tekrarla."
+],
+[
+13,
+14,
+"Hafif bozukluk",
+"Neden ara: kan şekeri, ilaçlar, sepsis, kafa travması. Travma varsa BT kuralı uygula."
+],
+[
+15,
+15,
+"Normal",
+"İntrakraniyal hasarı dışlamaz. Travma varsa BT kuralı uygula."
+]
+],
+"note": "Üç bileşeni ayrı ayrı yaz. İyi tarafı puanla. Entübeyse sözel yanıtı T olarak kaydet: toplam geçerli değildir.",
+"ref": "Teasdale and Jennett 1974; Teasdale 2014"
+},
+{
+"id": "s02",
+"n": "CURB-65",
+"cat": "pneumo",
+"use": "Pnömoni: ev mi, hastane mi",
+"items": [
+{
+"t": "Yeni gelişen konfüzyon",
+"o": [
+[
+"Hayır",
+0
+],
+[
+"Evet",
+1
+]
+]
+},
+{
+"t": "Üre > 7 mmol/L (BUN > 19 mg/dL)",
+"o": [
+[
+"Hayır",
+0
+],
+[
+"Evet",
+1
+]
+]
+},
+{
+"t": "Solunum sayısı ≥ 30/dk",
+"o": [
+[
+"Hayır",
+0
+],
+[
+"Evet",
+1
+]
+]
+},
+{
+"t": "Sistolik < 90 veya diyastolik ≤ 60 mmHg",
+"o": [
+[
+"Hayır",
+0
+],
+[
+"Evet",
+1
+]
+]
+},
+{
+"t": "Yaş ≥ 65",
+"o": [
+[
+"Hayır",
+0
+],
+[
+"Evet",
+1
+]
+]
+}
+],
+"res": [
+[
+0,
+1,
+"Düşük risk",
+"SpO2 yeterliyse, oral alabiliyorsa ve evde desteği varsa ayaktan tedavi et."
+],
+[
+2,
+2,
+"Orta risk",
+"Kısa süreli yatış veya yakın takipli ayaktan tedavi."
+],
+[
+3,
+5,
+"Yüksek risk",
+"Yatır. 4-5 puanda YBÜ için değerlendir."
+]
+],
+"note": "Özgün çalışmada 30 günlük mortalite: 0-1 puan %1,5, 2 puan %9, 3 ve üzeri %22. Hipoksemi puanlanmaz: SpO2 < %92 yatış nedenidir.",
+"ref": "Lim 2003"
+},
+{
+"id": "s03",
+"n": "Wells skoru: pulmoner emboli",
+"cat": "pneumo",
+"use": "D-dimer veya BT öncesi PE ön test olasılığı",
+"items": [
+{
+"t": "DVT klinik bulguları",
+"o": [
+[
+"Hayır",
+0
+],
+[
+"Evet",
+3
+]
+]
+},
+{
+"t": "En olası tanı PE",
+"o": [
+[
+"Hayır",
+0
+],
+[
+"Evet",
+3
+]
+]
+},
+{
+"t": "Kalp hızı > 100/dk",
+"o": [
+[
+"Hayır",
+0
+],
+[
+"Evet",
+1.5
+]
+]
+},
+{
+"t": "≥ 3 gün immobilizasyon veya son 4 haftada cerrahi",
+"o": [
+[
+"Hayır",
+0
+],
+[
+"Evet",
+1.5
+]
+]
+},
+{
+"t": "Geçirilmiş DVT veya PE",
+"o": [
+[
+"Hayır",
+0
+],
+[
+"Evet",
+1.5
+]
+]
+},
+{
+"t": "Hemoptizi",
+"o": [
+[
+"Hayır",
+0
+],
+[
+"Evet",
+1
+]
+]
+},
+{
+"t": "Aktif kanser (son 6 ayda tedavi veya palyatif)",
+"o": [
+[
+"Hayır",
+0
+],
+[
+"Evet",
+1
+]
+]
+}
+],
+"res": [
+[
+0,
+4,
+"PE olası değil",
+"D-dimer (50 yaş üstünde yaşa göre düzeltilmiş). Negatif → PE dışlandı. Pozitif → BT anjiyografi."
+],
+[
+4.5,
+12.5,
+"PE olası",
+"Doğrudan BT anjiyografi, D-dimer yok. Kanama riski düşükse beklerken antikoagüle et."
+]
+],
+"note": "İki düzeyli sürüm. Şoktaki hasta için değildir: yatak başı EKO ve BT, puanlamayla vakit kaybetme.",
+"ref": "Wells 2000; van Belle 2006"
+},
+{
+"id": "s04",
+"n": "Wells skoru: derin ven trombozu",
+"cat": "pneumo",
+"use": "DVT ön test olasılığı",
+"items": [
+{
+"t": "Aktif kanser (son 6 ayda tedavi veya palyatif)",
+"o": [
+[
+"Hayır",
+0
+],
+[
+"Evet",
+1
+]
+]
+},
+{
+"t": "Paralizi, parezi veya yakın zamanda bacak alçısı",
+"o": [
+[
+"Hayır",
+0
+],
+[
+"Evet",
+1
+]
+]
+},
+{
+"t": "≥ 3 gün yatak istirahati veya son 12 haftada majör cerrahi",
+"o": [
+[
+"Hayır",
+0
+],
+[
+"Evet",
+1
+]
+]
+},
+{
+"t": "Derin venler boyunca hassasiyet",
+"o": [
+[
+"Hayır",
+0
+],
+[
+"Evet",
+1
+]
+]
+},
+{
+"t": "Tüm bacakta şişlik",
+"o": [
+[
+"Hayır",
+0
+],
+[
+"Evet",
+1
+]
+]
+},
+{
+"t": "Baldır çevresi diğer taraftan > 3 cm fazla",
+"o": [
+[
+"Hayır",
+0
+],
+[
+"Evet",
+1
+]
+]
+},
+{
+"t": "Yalnızca semptomatik bacakta gode bırakan ödem",
+"o": [
+[
+"Hayır",
+0
+],
+[
+"Evet",
+1
+]
+]
+},
+{
+"t": "Kollateral yüzeyel venler (varis değil)",
+"o": [
+[
+"Hayır",
+0
+],
+[
+"Evet",
+1
+]
+]
+},
+{
+"t": "Belgelenmiş DVT öyküsü",
+"o": [
+[
+"Hayır",
+0
+],
+[
+"Evet",
+1
+]
+]
+},
+{
+"t": "DVT kadar veya daha olası alternatif tanı",
+"o": [
+[
+"Hayır",
+0
+],
+[
+"Evet",
+-2
+]
+]
+}
+],
+"res": [
+[
+-2,
+1,
+"DVT olası değil",
+"D-dimer. Negatif → DVT dışlandı. Pozitif → kompresyon USG."
+],
+[
+2,
+9,
+"DVT olası",
+"Kompresyon USG. Gecikecekse ve kanama riski düşükse antikoagülasyon başla. USG negatif, D-dimer pozitif → yaklaşık 1 hafta sonra tekrarla."
+]
+],
+"note": "Baldırı tuberositas tibianın 10 cm altından ölç.",
+"ref": "Wells 2003"
+},
+{
+"id": "s05",
+"n": "PERC kuralı",
+"cat": "pneumo",
+"use": "Klinik şüphe zaten düşükken PE'yi D-dimer olmadan dışla",
+"items": [
+{
+"t": "Yaş ≥ 50",
+"o": [
+[
+"Hayır",
+0
+],
+[
+"Evet",
+1
+]
+]
+},
+{
+"t": "Kalp hızı ≥ 100/dk",
+"o": [
+[
+"Hayır",
+0
+],
+[
+"Evet",
+1
+]
+]
+},
+{
+"t": "Oda havasında SpO2 < %95",
+"o": [
+[
+"Hayır",
+0
+],
+[
+"Evet",
+1
+]
+]
+},
+{
+"t": "Hemoptizi",
+"o": [
+[
+"Hayır",
+0
+],
+[
+"Evet",
+1
+]
+]
+},
+{
+"t": "Östrojen kullanımı",
+"o": [
+[
+"Hayır",
+0
+],
+[
+"Evet",
+1
+]
+]
+},
+{
+"t": "Geçirilmiş DVT veya PE",
+"o": [
+[
+"Hayır",
+0
+],
+[
+"Evet",
+1
+]
+]
+},
+{
+"t": "Tek taraflı bacak şişliği",
+"o": [
+[
+"Hayır",
+0
+],
+[
+"Evet",
+1
+]
+]
+},
+{
+"t": "Son 4 haftada yatış gerektiren cerrahi veya travma",
+"o": [
+[
+"Hayır",
+0
+],
+[
+"Evet",
+1
+]
+]
+}
+],
+"res": [
+[
+0,
+0,
+"PERC negatif",
+"PE ek tetkik olmadan dışlandı, yalnızca klinik şüphen düşükse (< %15)."
+],
+[
+1,
+8,
+"PERC pozitif",
+"PE dışlanmadı: D-dimer iste veya Wells skoruna göre ilerle."
+]
+],
+"note": "Şüphe orta veya yüksekse ya da gebelikte kullanma.",
+"ref": "Kline 2004, 2008"
+},
+{
+"id": "s06",
+"n": "HEART skoru",
+"cat": "cardio",
+"use": "Olası akut koroner sendromlu göğüs ağrısı",
+"items": [
+{
+"t": "Öykü",
+"o": [
+[
+"Hafif şüpheli",
+0
+],
+[
+"Orta derecede şüpheli",
+1
+],
+[
+"Yüksek derecede şüpheli",
+2
+]
+]
+},
+{
+"t": "EKG",
+"o": [
+[
+"Normal",
+0
+],
+[
+"Nonspesifik repolarizasyon değişikliği, LBBB veya pace ritmi",
+1
+],
+[
+"Anlamlı ST deviasyonu",
+2
+]
+]
+},
+{
+"t": "Yaş",
+"o": [
+[
+"< 45 yaş",
+0
+],
+[
+"45-64 yaş",
+1
+],
+[
+"≥ 65 yaş",
+2
+]
+]
+},
+{
+"t": "Risk faktörleri",
+"o": [
+[
+"Yok",
+0
+],
+[
+"1-2 faktör",
+1
+],
+[
+"≥ 3 faktör veya bilinen aterosklerotik hastalık",
+2
+]
+]
+},
+{
+"t": "İlk troponin",
+"o": [
+[
+"≤ normal sınır",
+0
+],
+[
+"Sınırın 1-3 katı",
+1
+],
+[
+"Sınırın > 3 katı",
+2
+]
+]
+}
+],
+"res": [
+[
+0,
+3,
+"Düşük risk",
+"Seri troponinler negatifse ve EKG değişmiyorsa taburculuk makuldür. Erken kontrol."
+],
+[
+4,
+6,
+"Orta risk",
+"Gözle: seri EKG ve troponin, kardiyoloji değerlendirmesi, noninvaziv test."
+],
+[
+7,
+10,
+"Yüksek risk",
+"Yatır. Akut koroner sendrom olarak tedavi et ve erken anjiyografiyi görüş."
+]
+],
+"note": "STEMI, instabilite veya diseksiyon gibi belirgin bir alternatif varsa kullanılmaz. 6 haftada majör olay: yaklaşık %1,7, %17 ve %50. Risk faktörleri: hipertansiyon, yüksek kolesterol, diyabet, obezite, sigara, aile öyküsü.",
+"ref": "Six 2008; Backus 2013"
+},
+{
+"id": "s07",
+"n": "CHA2DS2-VASc",
+"cat": "cardio",
+"use": "Atriyal fibrilasyonda inme riski",
+"items": [
+{
+"t": "Kalp yetmezliği veya LV disfonksiyonu",
+"o": [
+[
+"Hayır",
+0
+],
+[
+"Evet",
+1
+]
+]
+},
+{
+"t": "Hipertansiyon",
+"o": [
+[
+"Hayır",
+0
+],
+[
+"Evet",
+1
+]
+]
+},
+{
+"t": "Yaş",
+"o": [
+[
+"< 65 yaş",
+0
+],
+[
+"65-74 yaş",
+1
+],
+[
+"≥ 75 yaş",
+2
+]
+]
+},
+{
+"t": "Diyabet",
+"o": [
+[
+"Hayır",
+0
+],
+[
+"Evet",
+1
+]
+]
+},
+{
+"t": "Geçirilmiş inme, TİA veya sistemik emboli",
+"o": [
+[
+"Hayır",
+0
+],
+[
+"Evet",
+2
+]
+]
+},
+{
+"t": "Vasküler hastalık (miyokard infarktüsü, periferik arter hastalığı, aort plağı)",
+"o": [
+[
+"Hayır",
+0
+],
+[
+"Evet",
+1
+]
+]
+},
+{
+"t": "Kadın cinsiyet",
+"o": [
+[
+"Hayır",
+0
+],
+[
+"Evet",
+1
+]
+]
+}
+],
+"res": [
+[
+0,
+0,
+"Düşük risk",
+"İnmeyi önlemek için antikoagülasyon gerekmez."
+],
+[
+1,
+1,
+"Düşük-orta",
+"Tek puan kadın cinsiyetten geliyorsa: antikoagülasyon yok. 1 puanlı erkek: düşün."
+],
+[
+2,
+9,
+"Yüksek risk",
+"Erkek ≥ 2 veya kadın ≥ 3: antikoagüle et, tercihen DOAK. 2 puanlı kadın: düşün."
+]
+],
+"note": "Orta veya ağır mitral darlığı ya da mekanik kapak: skordan bağımsız varfarin. ESC 2024 cinsiyetsiz sürümü kullanır (CHA2DS2-VA): 1'den itibaren düşün, 2'den itibaren öner. Kardiyoversiyon ayrı bir antikoagülasyon planı gerektirir.",
+"ref": "Lip 2010; ACC/AHA 2023; ESC 2024"
+},
+{
+"id": "s08",
+"n": "HAS-BLED",
+"cat": "cardio",
+"use": "Antikoagülan altında kanama riski",
+"items": [
+{
+"t": "Kontrolsüz hipertansiyon (sistolik > 160 mmHg)",
+"o": [
+[
+"Hayır",
+0
+],
+[
+"Evet",
+1
+]
+]
+},
+{
+"t": "Bozuk böbrek fonksiyonu (diyaliz, nakil veya kreatinin > 2,26 mg/dL [200 mcmol/L])",
+"o": [
+[
+"Hayır",
+0
+],
+[
+"Evet",
+1
+]
+]
+},
+{
+"t": "Bozuk karaciğer fonksiyonu (siroz, bilirubin normalin > 2 katı veya transaminazlar > 3 katı)",
+"o": [
+[
+"Hayır",
+0
+],
+[
+"Evet",
+1
+]
+]
+},
+{
+"t": "Geçirilmiş inme",
+"o": [
+[
+"Hayır",
+0
+],
+[
+"Evet",
+1
+]
+]
+},
+{
+"t": "Geçirilmiş majör kanama veya yatkınlık",
+"o": [
+[
+"Hayır",
+0
+],
+[
+"Evet",
+1
+]
+]
+},
+{
+"t": "Varfarin altında labil INR",
+"o": [
+[
+"Hayır",
+0
+],
+[
+"Evet",
+1
+]
+]
+},
+{
+"t": "Yaş > 65",
+"o": [
+[
+"Hayır",
+0
+],
+[
+"Evet",
+1
+]
+]
+},
+{
+"t": "Antiagregan veya NSAİİ",
+"o": [
+[
+"Hayır",
+0
+],
+[
+"Evet",
+1
+]
+]
+},
+{
+"t": "Haftada ≥ 8 kadeh alkol",
+"o": [
+[
+"Hayır",
+0
+],
+[
+"Evet",
+1
+]
+]
+}
+],
+"res": [
+[
+0,
+2,
+"Düşük-orta risk",
+"Endikasyon varsa antikoagüle et. Olağan takip."
+],
+[
+3,
+9,
+"Yüksek risk",
+"Değiştirilebilir faktörleri düzelt: TA, NSAİİ, alkol, INR. Erken kontrol."
+]
+],
+"note": "Yüksek skor antikoagülanı vermemek için gerekçe değildir.",
+"ref": "Pisters 2010"
+},
+{
+"id": "s09",
+"n": "NIHSS",
+"cat": "neuro",
+"use": "İnme şiddeti",
+"items": [
+{
+"t": "1a. Bilinç düzeyi",
+"o": [
+[
+"Uyanık",
+0
+],
+[
+"Uykuya eğilimli, hafif uyaranla uyanır",
+1
+],
+[
+"Tekrarlayan veya ağrılı uyaran gerekir",
+2
+],
+[
+"Koma veya yalnızca refleks yanıt",
+3
+]
+]
+},
+{
+"t": "1b. Sorular: ay ve yaş",
+"o": [
+[
+"İkisi de doğru",
+0
+],
+[
+"Biri doğru",
+1
+],
+[
+"Hiçbiri doğru değil",
+2
+]
+]
+},
+{
+"t": "1c. Emirler: gözünü kapat, yumruk yap",
+"o": [
+[
+"İkisini de yapar",
+0
+],
+[
+"Birini yapar",
+1
+],
+[
+"Hiçbirini yapmaz",
+2
+]
+]
+},
+{
+"t": "2. Yatay bakış",
+"o": [
+[
+"Normal",
+0
+],
+[
+"Kısmi bakış felci",
+1
+],
+[
+"Zorlu deviasyon",
+2
+]
+]
+},
+{
+"t": "3. Görme alanı",
+"o": [
+[
+"Normal",
+0
+],
+[
+"Parsiyel hemianopsi",
+1
+],
+[
+"Komplet hemianopsi",
+2
+],
+[
+"Bilateral veya kör",
+3
+]
+]
+},
+{
+"t": "4. Fasiyal paralizi",
+"o": [
+[
+"Yok",
+0
+],
+[
+"Minör",
+1
+],
+[
+"Parsiyel (alt yüz)",
+2
+],
+[
+"Komplet",
+3
+]
+]
+},
+{
+"t": "5a. Sol kol, 10 saniye",
+"o": [
+[
+"Düşme yok",
+0
+],
+[
+"Düşer, yatağa değmez",
+1
+],
+[
+"Yerçekimine karşı biraz çaba",
+2
+],
+[
+"Yerçekimine karşı çaba yok",
+3
+],
+[
+"Hareket yok",
+4
+]
+]
+},
+{
+"t": "5b. Sağ kol, 10 saniye",
+"o": [
+[
+"Düşme yok",
+0
+],
+[
+"Düşer, yatağa değmez",
+1
+],
+[
+"Yerçekimine karşı biraz çaba",
+2
+],
+[
+"Yerçekimine karşı çaba yok",
+3
+],
+[
+"Hareket yok",
+4
+]
+]
+},
+{
+"t": "6a. Sol bacak, 5 saniye",
+"o": [
+[
+"Düşme yok",
+0
+],
+[
+"Düşer, yatağa değmez",
+1
+],
+[
+"Yerçekimine karşı biraz çaba",
+2
+],
+[
+"Yerçekimine karşı çaba yok",
+3
+],
+[
+"Hareket yok",
+4
+]
+]
+},
+{
+"t": "6b. Sağ bacak, 5 saniye",
+"o": [
+[
+"Düşme yok",
+0
+],
+[
+"Düşer, yatağa değmez",
+1
+],
+[
+"Yerçekimine karşı biraz çaba",
+2
+],
+[
+"Yerçekimine karşı çaba yok",
+3
+],
+[
+"Hareket yok",
+4
+]
+]
+},
+{
+"t": "7. Ekstremite ataksisi",
+"o": [
+[
+"Yok",
+0
+],
+[
+"Bir ekstremite",
+1
+],
+[
+"İki ekstremite",
+2
+]
+]
+},
+{
+"t": "8. Duyu",
+"o": [
+[
+"Normal",
+0
+],
+[
+"Hafif-orta kayıp",
+1
+],
+[
+"Ağır veya tam kayıp",
+2
+]
+]
+},
+{
+"t": "9. Dil",
+"o": [
+[
+"Normal",
+0
+],
+[
+"Hafif-orta afazi",
+1
+],
+[
+"Ağır afazi",
+2
+],
+[
+"Mutizm veya global afazi",
+3
+]
+]
+},
+{
+"t": "10. Dizartri",
+"o": [
+[
+"Normal",
+0
+],
+[
+"Hafif-orta",
+1
+],
+[
+"Ağır veya anlaşılmaz",
+2
+]
+]
+},
+{
+"t": "11. Sönme ve ihmal",
+"o": [
+[
+"Yok",
+0
+],
+[
+"Tek modalite",
+1
+],
+[
+"Ağır veya birden fazla modalite",
+2
+]
+]
+}
+],
+"res": [
+[
+0,
+0,
+"Puanlanan defisit yok",
+"İnmeyi dışlamaz: yürüyüş, denge ve geçici semptomları değerlendir."
+],
+[
+1,
+4,
+"Minör inme",
+"Defisit özürlülük yaratıyorsa akut inme olarak tedavi et: trombolizi değerlendir. Yaratmıyorsa kanama dışlanınca ikili antiagregan."
+],
+[
+5,
+15,
+"Orta şiddette inme",
+"Zaman penceresindeyse ve kontrendikasyon yoksa tromboliz. BT anjiyografi: 6 puandan itibaren trombektomiyi değerlendir."
+],
+[
+16,
+20,
+"Orta-ağır inme",
+"Uygunsa tromboliz ve acil trombektomi değerlendirmesi. İnme ünitesi."
+],
+[
+21,
+42,
+"Ağır inme",
+"Aynı reperfüzyon değerlendirmesi. Hava yolunu ve beyin ödemini izle. YBÜ veya inme ünitesi."
+]
+],
+"note": "Yapabileceğini düşündüğünü değil, yaptığını puanla. Posterior dolaşım inmesini olduğundan hafif gösterir. Ampütasyon, eklem füzyonu veya entübasyon: test edilemez yaz, 0 puan.",
+"ref": "Brott 1989; NINDS"
+},
+{
+"id": "s10",
+"n": "qSOFA",
+"cat": "infecto",
+"use": "Enfeksiyon şüphesi: kötü sonlanım riski",
+"items": [
+{
+"t": "Solunum sayısı ≥ 22/dk",
+"o": [
+[
+"Hayır",
+0
+],
+[
+"Evet",
+1
+]
+]
+},
+{
+"t": "Bilinç değişikliği (GKS < 15)",
+"o": [
+[
+"Hayır",
+0
+],
+[
+"Evet",
+1
+]
+]
+},
+{
+"t": "Sistolik ≤ 100 mmHg",
+"o": [
+[
+"Hayır",
+0
+],
+[
+"Evet",
+1
+]
+]
+}
+],
+"res": [
+[
+0,
+1,
+"qSOFA'ya göre yüksek risk değil",
+"Sepsisi dışlamaz. Şüphen varsa: laktat, NEWS2 ve SOFA."
+],
+[
+2,
+3,
+"Yüksek risk",
+"Olası sepsis olarak tedavi et: laktat, kültürler, erken antibiyotik, organ disfonksiyonu ara, yakın monitörizasyon."
+]
+],
+"note": "Surviving Sepsis Campaign, düşük duyarlılığı nedeniyle qSOFA'nın tek tarama aracı olarak kullanılmasını önermez.",
+"ref": "Seymour 2016; Sepsis-3 2016; SSC 2021"
+},
+{
+"id": "s11",
+"n": "SOFA",
+"cat": "infecto",
+"use": "Sepsis şüphesinde organ disfonksiyonu",
+"items": [
+{
+"t": "Solunum: PaO2/FiO2, mmHg",
+"o": [
+[
+"≥ 400",
+0
+],
+[
+"300-399",
+1
+],
+[
+"200-299 veya solunum desteği olmadan < 200",
+2
+],
+[
+"Solunum desteğiyle 100-199",
+3
+],
+[
+"Solunum desteğiyle < 100",
+4
+]
+]
+},
+{
+"t": "Trombosit × 1000/mm³",
+"o": [
+[
+"≥ 150",
+0
+],
+[
+"100-149",
+1
+],
+[
+"50-99",
+2
+],
+[
+"20-49",
+3
+],
+[
+"< 20",
+4
+]
+]
+},
+{
+"t": "Bilirubin, mg/dL [mcmol/L]",
+"o": [
+[
+"< 1.2 [< 20]",
+0
+],
+[
+"1.2-1.9 [20-32]",
+1
+],
+[
+"2.0-5.9 [33-101]",
+2
+],
+[
+"6.0-11.9 [102-204]",
+3
+],
+[
+"≥ 12 [> 204]",
+4
+]
+]
+},
+{
+"t": "Kardiyovasküler (dozlar mcg/kg/dk, ≥ 1 saat)",
+"o": [
+[
+"OAB ≥ 70 mmHg",
+0
+],
+[
+"OAB < 70 mmHg",
+1
+],
+[
+"Dopamin ≤ 5 veya herhangi bir dozda dobutamin",
+2
+],
+[
+"Dopamin > 5 veya adrenalin ya da noradrenalin ≤ 0,1",
+3
+],
+[
+"Dopamin > 15 veya adrenalin ya da noradrenalin > 0,1",
+4
+]
+]
+},
+{
+"t": "Glasgow Koma Skalası",
+"o": [
+[
+"15",
+0
+],
+[
+"13-14",
+1
+],
+[
+"10-12",
+2
+],
+[
+"6-9",
+3
+],
+[
+"< 6",
+4
+]
+]
+},
+{
+"t": "Kreatinin, mg/dL [mcmol/L] veya idrar çıkışı",
+"o": [
+[
+"< 1.2 [< 110]",
+0
+],
+[
+"1.2-1.9 [110-170]",
+1
+],
+[
+"2.0-3.4 [171-299]",
+2
+],
+[
+"3,5-4,9 [300-440] veya idrar < 500 ml/gün",
+3
+],
+[
+"≥ 5,0 [> 440] veya idrar < 200 ml/gün",
+4
+]
+]
+}
+],
+"res": [
+[
+0,
+1,
+"Belirgin disfonksiyon yok",
+"Tanım gereği sepsis olası değil, ancak enfeksiyon şüphesi varsa yeniden değerlendir."
+],
+[
+2,
+6,
+"Organ disfonksiyonu",
+"Enfeksiyona bağlı ≥ 2 puanlık akut artışsa: sepsis. Antibiyotik, laktat, sıvı, kaynak kontrolü."
+],
+[
+7,
+9,
+"Orta-ağır disfonksiyon",
+"Birden fazla organ tutulumlu sepsis: YBÜ değerlendirmesi."
+],
+[
+10,
+24,
+"Ağır çoklu organ disfonksiyonu",
+"Hemen YBÜ. Mortalite çok yüksek."
+]
+],
+"note": "Önemli olan bazale göre değişimdir (bilinen hastalık yoksa 0 kabul et). ≥ 2 puanlık artışta hastane mortalitesi yaklaşık %10'dur. Farklı eşikli güncel SOFA-2 sürümü 2025'te yayımlandı: bu, Sepsis-3 tanımında kullanılan özgün sürümdür.",
+"ref": "Vincent 1996; Sepsis-3 2016"
+},
+{
+"id": "s12",
+"n": "NEWS2",
+"cat": "shock",
+"use": "Kötüleşmenin erken saptanması",
+"items": [
+{
+"t": "Solunum sayısı (/dk)",
+"o": [
+[
+"12-20",
+0
+],
+[
+"9-11",
+1
+],
+[
+"21-24",
+2
+],
+[
+"≤ 8",
+3
+],
+[
+"≥ 25",
+3
+]
+]
+},
+{
+"t": "SpO2: çoğu hastada skala 1; skala 2 yalnızca doğrulanmış hiperkapnik yetmezlikte (hedef %88-92)",
+"o": [
+[
+"Skala 1: ≥ %96",
+0
+],
+[
+"Skala 1: %94-95",
+1
+],
+[
+"Skala 1: %92-93",
+2
+],
+[
+"Skala 1: ≤ %91",
+3
+],
+[
+"Skala 2: %88-92 veya oda havasında ≥ %93",
+0
+],
+[
+"Skala 2: %86-87 veya oksijenle %93-94",
+1
+],
+[
+"Skala 2: %84-85 veya oksijenle %95-96",
+2
+],
+[
+"Skala 2: ≤ %83 veya oksijenle ≥ %97",
+3
+]
+]
+},
+{
+"t": "Oda havası veya oksijen",
+"o": [
+[
+"Oda havası",
+0
+],
+[
+"Oksijen desteği",
+2
+]
+]
+},
+{
+"t": "Sistolik TA (mmHg)",
+"o": [
+[
+"111-219",
+0
+],
+[
+"101-110",
+1
+],
+[
+"91-100",
+2
+],
+[
+"≤ 90",
+3
+],
+[
+"≥ 220",
+3
+]
+]
+},
+{
+"t": "Nabız (/dk)",
+"o": [
+[
+"51-90",
+0
+],
+[
+"41-50",
+1
+],
+[
+"91-110",
+1
+],
+[
+"111-130",
+2
+],
+[
+"≤ 40",
+3
+],
+[
+"≥ 131",
+3
+]
+]
+},
+{
+"t": "Bilinç",
+"o": [
+[
+"Uyanık",
+0
+],
+[
+"Yeni konfüzyon veya yalnızca sese ya da ağrıya yanıt veya yanıtsız",
+3
+]
+]
+},
+{
+"t": "Vücut ısısı",
+"o": [
+[
+"36,1-38,0 °C",
+0
+],
+[
+"35,1-36,0 °C",
+1
+],
+[
+"38,1-39,0 °C",
+1
+],
+[
+"≥ 39,1 °C",
+2
+],
+[
+"≤ 35,0 °C",
+3
+]
+]
+}
+],
+"res": [
+[
+0,
+4,
+"Düşük",
+"Serviste izlem: 0 puanda 12 saatte bir, 1-4 puanda 4-6 saatte bir. Tek parametre 3 puansa: acil değerlendirme ve saatlik izlem."
+],
+[
+5,
+6,
+"Orta",
+"Acil hekim değerlendirmesi. En az saatlik izlem. Sepsisi düşün."
+],
+[
+7,
+20,
+"Yüksek",
+"Yoğun bakım ekibince ivedi değerlendirme. Sürekli monitörizasyon."
+]
+],
+"note": "16 yaş altında ve gebelikte kullanılmaz.",
+"ref": "Royal College of Physicians 2017"
+},
+{
+"id": "s13",
+"n": "Glasgow-Blatchford skoru",
+"cat": "gastro",
+"use": "Üst GİS kanaması: kim eve gidebilir",
+"items": [
+{
+"t": "BUN, mg/dL [üre, mmol/L]",
+"o": [
+[
+"< 18.2 [< 6.5]",
+0
+],
+[
+"18.2-22.3 [6.5-7.9]",
+2
+],
+[
+"22.4-27.9 [8.0-9.9]",
+3
+],
+[
+"28-69.9 [10.0-24.9]",
+4
+],
+[
+"≥ 70 [≥ 25]",
+6
+]
+]
+},
+{
+"t": "Hemoglobin, g/dL",
+"o": [
+[
+"Erkek ≥ 13 veya kadın ≥ 12",
+0
+],
+[
+"Erkek 12,0-12,9",
+1
+],
+[
+"Erkek 10,0-11,9",
+3
+],
+[
+"Erkek < 10",
+6
+],
+[
+"Kadın 10,0-11,9",
+1
+],
+[
+"Kadın < 10",
+6
+]
+]
+},
+{
+"t": "Sistolik TA (mmHg)",
+"o": [
+[
+"≥ 110",
+0
+],
+[
+"100-109",
+1
+],
+[
+"90-99",
+2
+],
+[
+"< 90",
+3
+]
+]
+},
+{
+"t": "Nabız ≥ 100/dk",
+"o": [
+[
+"Hayır",
+0
+],
+[
+"Evet",
+1
+]
+]
+},
+{
+"t": "Melena",
+"o": [
+[
+"Hayır",
+0
+],
+[
+"Evet",
+1
+]
+]
+},
+{
+"t": "Senkop",
+"o": [
+[
+"Hayır",
+0
+],
+[
+"Evet",
+2
+]
+]
+},
+{
+"t": "Karaciğer hastalığı",
+"o": [
+[
+"Hayır",
+0
+],
+[
+"Evet",
+2
+]
+]
+},
+{
+"t": "Kalp yetmezliği",
+"o": [
+[
+"Hayır",
+0
+],
+[
+"Evet",
+2
+]
+]
+}
+],
+"res": [
+[
+0,
+1,
+"Çok düşük risk",
+"Başka yatış nedeni yoksa erken ayaktan endoskopiyle taburcu et."
+],
+[
+2,
+6,
+"Yatış gerekir",
+"Proton pompa inhibitörü, resüsitasyon ve 24 saat içinde endoskopi."
+],
+[
+7,
+23,
+"Yüksek risk",
+"Endoskopik tedavi veya transfüzyon ihtimali yüksek. Monitörlü yatak, resüsitasyon, stabil olunca 24 saat içinde endoskopi."
+]
+],
+"note": "Valide edilmiş tek taburculuk eşiği 0-1'dir.",
+"ref": "Blatchford 2000; Stanley 2017; ESGE 2021; ACG 2021"
+},
+{
+"id": "s14",
+"n": "Kanada kafa BT kuralı",
+"cat": "trauma",
+"use": "Minör kafa travması: kime BT",
+"items": [
+{
+"t": "Travmadan 2 saat sonra GKS < 15 (yüksek risk)",
+"o": [
+[
+"Hayır",
+0
+],
+[
+"Evet",
+1
+]
+]
+},
+{
+"t": "Açık veya çökme kırığı şüphesi (yüksek risk)",
+"o": [
+[
+"Hayır",
+0
+],
+[
+"Evet",
+1
+]
+]
+},
+{
+"t": "Herhangi bir kafa tabanı kırığı bulgusu (yüksek risk)",
+"o": [
+[
+"Hayır",
+0
+],
+[
+"Evet",
+1
+]
+]
+},
+{
+"t": "Kusma ≥ 2 kez (yüksek risk)",
+"o": [
+[
+"Hayır",
+0
+],
+[
+"Evet",
+1
+]
+]
+},
+{
+"t": "Yaş ≥ 65 (yüksek risk)",
+"o": [
+[
+"Hayır",
+0
+],
+[
+"Evet",
+1
+]
+]
+},
+{
+"t": "Darbeden önceki ≥ 30 dk için amnezi (orta risk)",
+"o": [
+[
+"Hayır",
+0
+],
+[
+"Evet",
+1
+]
+]
+},
+{
+"t": "Tehlikeli mekanizma: araç çarpan yaya, araçtan fırlama, > 1 m veya 5 basamaktan düşme (orta risk)",
+"o": [
+[
+"Hayır",
+0
+],
+[
+"Evet",
+1
+]
+]
+}
+],
+"res": [
+[
+0,
+0,
+"BT gerekmez",
+"Muayenenin kalanı normalse yazılı uyarı bulguları ve refakatçiyle taburcu et."
+],
+[
+1,
+7,
+"BT endikasyonu var",
+"Beyin BT iste. Yüksek risk kriterleri nöroşirürjik girişimi öngörür."
+]
+],
+"note": "Yalnızca GKS 13-15 ve tanıklı bilinç kaybı, amnezi veya dezoryantasyon varsa. Antikoagülan, kanama bozukluğu, nöbet, fokal defisit, gebelik veya < 16 yaşta uygulama: doğrudan BT kararı ver.",
+"ref": "Stiell 2001"
+},
+{
+"id": "s15",
+"n": "Kanada C-omurga kuralı",
+"cat": "trauma",
+"use": "Uyanık, stabil travmada servikal görüntüleme",
+"items": [
+{
+"t": "Yaş ≥ 65",
+"o": [
+[
+"Hayır",
+0
+],
+[
+"Evet",
+1
+]
+]
+},
+{
+"t": "Tehlikeli mekanizma: ≥ 1 m veya 5 basamaktan düşme, aksiyel yüklenme, yüksek hızlı kaza, takla, araçtan fırlama, motorlu eğlence aracı, bisiklet çarpışması",
+"o": [
+[
+"Hayır",
+0
+],
+[
+"Evet",
+1
+]
+]
+},
+{
+"t": "Ekstremitelerde parestezi",
+"o": [
+[
+"Hayır",
+0
+],
+[
+"Evet",
+1
+]
+]
+},
+{
+"t": "Düşük risk faktörü YOK. Düşük risk faktörleri: basit arkadan çarpma, acilde oturabilme, herhangi bir anda yürümüş olma, geç başlayan boyun ağrısı, orta hat hassasiyeti olmaması",
+"o": [
+[
+"Hayır",
+0
+],
+[
+"Evet",
+1
+]
+]
+},
+{
+"t": "Boynunu aktif olarak sağa ve sola 45° çeviremiyor",
+"o": [
+[
+"Hayır",
+0
+],
+[
+"Evet",
+1
+]
+]
+}
+],
+"res": [
+[
+0,
+0,
+"Görüntüleme gerekmez",
+"Boyunluğu çıkar."
+],
+[
+1,
+5,
+"Servikal omurgayı görüntüle",
+"İmmobilizasyonu sürdür ve BT iste."
+]
+],
+"note": "Yalnızca GKS 15 ve stabil hastada. Yüksek risk faktörü varsa veya düşük risk faktörü yoksa rotasyonu test etme: önce görüntüle. Bilinen omurga hastalığı, servikal cerrahi öyküsü, akut paralizi, gebelik veya < 16 yaşta kullanılmaz.",
+"ref": "Stiell 2001"
+},
+{
+"id": "s16",
+"n": "NEXUS kriterleri",
+"cat": "trauma",
+"use": "Künt travmada servikal görüntüleme",
+"items": [
+{
+"t": "Servikal orta hat hassasiyeti",
+"o": [
+[
+"Hayır",
+0
+],
+[
+"Evet",
+1
+]
+]
+},
+{
+"t": "Fokal nörolojik defisit",
+"o": [
+[
+"Hayır",
+0
+],
+[
+"Evet",
+1
+]
+]
+},
+{
+"t": "Uyanıklık düzeyinde değişiklik",
+"o": [
+[
+"Hayır",
+0
+],
+[
+"Evet",
+1
+]
+]
+},
+{
+"t": "İntoksikasyon",
+"o": [
+[
+"Hayır",
+0
+],
+[
+"Evet",
+1
+]
+]
+},
+{
+"t": "Dikkat dağıtan ağrılı yaralanma",
+"o": [
+[
+"Hayır",
+0
+],
+[
+"Evet",
+1
+]
+]
+}
+],
+"res": [
+[
+0,
+0,
+"Görüntüleme gerekmez",
+"Servikal omurga klinik olarak temiz."
+],
+[
+1,
+5,
+"Servikal omurgayı görüntüle",
+"İmmobilizasyonu sürdür ve BT iste."
+]
+],
+"note": "65 yaş üstünde güvenilirliği düşük: BT eşiğini düşük tut.",
+"ref": "Hoffman 2000"
+},
+{
+"id": "s17",
+"n": "Ottawa ayak bileği ve ayak kuralları",
+"cat": "trauma",
+"use": "Ayak bileği veya ayak burkulması: kime grafi",
+"items": [
+{
+"t": "Lateral malleolün arka kenarında veya ucunda kemik hassasiyeti (distal 6 cm)",
+"o": [
+[
+"Hayır",
+0
+],
+[
+"Evet",
+1
+]
+]
+},
+{
+"t": "Medial malleolün arka kenarında veya ucunda kemik hassasiyeti (distal 6 cm)",
+"o": [
+[
+"Hayır",
+0
+],
+[
+"Evet",
+1
+]
+]
+},
+{
+"t": "Beşinci metatars tabanında kemik hassasiyeti",
+"o": [
+[
+"Hayır",
+0
+],
+[
+"Evet",
+1
+]
+]
+},
+{
+"t": "Naviküler kemikte hassasiyet",
+"o": [
+[
+"Hayır",
+0
+],
+[
+"Evet",
+1
+]
+]
+},
+{
+"t": "Hem olay anında hem acilde 4 adım atamama",
+"o": [
+[
+"Hayır",
+0
+],
+[
+"Evet",
+1
+]
+]
+}
+],
+"res": [
+[
+0,
+0,
+"Grafi gerekmez",
+"Burkulma gibi tedavi et: kompresyon, erken yük verme, analjezi. 5-7 günde yürüyemiyorsa kontrol."
+],
+[
+1,
+5,
+"Grafi endikasyonu var",
+"Malleol hassasiyeti → ayak bileği grafisi. Orta ayak hassasiyeti → ayak grafisi. Yük veremiyor → ağrılı bölgenin grafisi."
+]
+],
+"note": "Malleol bölgesinde veya orta ayakta ağrı şarttır. İntoksikasyon, nöropati, dikkat dağıtan başka yaralanma veya belirgin şişlikte güvenilir değildir.",
+"ref": "Stiell 1992, 1994"
+},
+{
+"id": "s18",
+"n": "Ottawa diz kuralı",
+"cat": "trauma",
+"use": "Diz travması: kime grafi",
+"items": [
+{
+"t": "Yaş ≥ 55",
+"o": [
+[
+"Hayır",
+0
+],
+[
+"Evet",
+1
+]
+]
+},
+{
+"t": "İzole patella hassasiyeti",
+"o": [
+[
+"Hayır",
+0
+],
+[
+"Evet",
+1
+]
+]
+},
+{
+"t": "Fibula başında hassasiyet",
+"o": [
+[
+"Hayır",
+0
+],
+[
+"Evet",
+1
+]
+]
+},
+{
+"t": "90° fleksiyon yapamama",
+"o": [
+[
+"Hayır",
+0
+],
+[
+"Evet",
+1
+]
+]
+},
+{
+"t": "Hem olay anında hem acilde 4 adım atamama",
+"o": [
+[
+"Hayır",
+0
+],
+[
+"Evet",
+1
+]
+]
+}
+],
+"res": [
+[
+0,
+0,
+"Grafi gerekmez",
+"Yumuşak doku yaralanması: analjezi ve 5-7 günde kontrol. Bağları ve ekstansör mekanizmayı muayene et."
+],
+[
+1,
+5,
+"Grafi endikasyonu var",
+"Diz grafisi iste."
+]
+],
+"note": "< 7 günlük akut yaralanmalar için. Normal grafi, damar yaralanmalı diz çıkığını dışlamaz: nabızları kontrol et.",
+"ref": "Stiell 1995"
+},
+{
+"id": "s19",
+"n": "Alvarado skoru",
+"cat": "cirugia",
+"use": "Apandisit şüphesi",
+"items": [
+{
+"t": "Sağ alt kadrana göç eden ağrı",
+"o": [
+[
+"Hayır",
+0
+],
+[
+"Evet",
+1
+]
+]
+},
+{
+"t": "İştahsızlık (veya idrarda keton)",
+"o": [
+[
+"Hayır",
+0
+],
+[
+"Evet",
+1
+]
+]
+},
+{
+"t": "Bulantı veya kusma",
+"o": [
+[
+"Hayır",
+0
+],
+[
+"Evet",
+1
+]
+]
+},
+{
+"t": "Sağ alt kadran hassasiyeti",
+"o": [
+[
+"Hayır",
+0
+],
+[
+"Evet",
+2
+]
+]
+},
+{
+"t": "Rebound hassasiyet",
+"o": [
+[
+"Hayır",
+0
+],
+[
+"Evet",
+1
+]
+]
+},
+{
+"t": "Vücut ısısı ≥ 37,3 °C",
+"o": [
+[
+"Hayır",
+0
+],
+[
+"Evet",
+1
+]
+]
+},
+{
+"t": "Lökosit > 10.000/mm³",
+"o": [
+[
+"Hayır",
+0
+],
+[
+"Evet",
+2
+]
+]
+},
+{
+"t": "Nötrofil > %75 (sola kayma)",
+"o": [
+[
+"Hayır",
+0
+],
+[
+"Evet",
+1
+]
+]
+}
+],
+"res": [
+[
+0,
+4,
+"Düşük olasılık",
+"Başka tanı ara. Yalnızca 12-24 saatte yeniden değerlendirmek üzere taburcu et."
+],
+[
+5,
+6,
+"Orta",
+"USG veya BT ve gözlem."
+],
+[
+7,
+10,
+"Yüksek olasılık",
+"Cerrahi konsültasyon, oral kapalı, analjezi, antibiyotik. Erişkinlerin çoğunda görüntüleme."
+]
+],
+"note": "Kadınlarda olduğundan yüksek çıkar: her zaman gebelik testi iste ve jinekolojik nedenleri düşün. Yaşlıda güvenilirliği düşük: BT eşiğini düşük tut.",
+"ref": "Alvarado 1986; WSES 2020"
+},
+{
+"id": "s20",
+"n": "BISAP",
+"cat": "gastro",
+"use": "Akut pankreatit: erken şiddet",
+"items": [
+{
+"t": "BUN > 25 mg/dL (üre > 8,9 mmol/L)",
+"o": [
+[
+"Hayır",
+0
+],
+[
+"Evet",
+1
+]
+]
+},
+{
+"t": "Bilinç bozukluğu (GKS < 15)",
+"o": [
+[
+"Hayır",
+0
+],
+[
+"Evet",
+1
+]
+]
+},
+{
+"t": "SIRS: 2 veya daha fazla kriter",
+"o": [
+[
+"Hayır",
+0
+],
+[
+"Evet",
+1
+]
+]
+},
+{
+"t": "Yaş > 60",
+"o": [
+[
+"Hayır",
+0
+],
+[
+"Evet",
+1
+]
+]
+},
+{
+"t": "Görüntülemede plevral efüzyon",
+"o": [
+[
+"Hayır",
+0
+],
+[
+"Evet",
+1
+]
+]
+}
+],
+"res": [
+[
+0,
+2,
+"Daha düşük risk",
+"Servis: ölçülü sıvı, analjezi, erken oral beslenme. 24-48 saatte tekrarla."
+],
+[
+3,
+5,
+"Yüksek risk",
+"Organ yetmezliği ve ölüm riski daha yüksek: monitörlü yatak ve YBÜ değerlendirmesi."
+]
+],
+"note": "İlk 24 saatin verileri kullanılır. SIRS: vücut ısısı < 36 veya > 38 °C, nabız > 90, solunum sayısı > 20 veya PaCO2 < 32 mmHg, lökosit < 4.000 veya > 12.000 veya çomak > %10.",
+"ref": "Wu 2008"
+},
+{
+"id": "s21",
+"n": "CIWA-Ar",
+"cat": "toxi",
+"use": "Alkol yoksunluğunun şiddeti",
+"items": [
+{
+"t": "Bulantı ve kusma",
+"o": [
+[
+"Yok",
+0
+],
+[
+"Hafif bulantı, kusma yok",
+1
+],
+[
+"Hafif ile aralıklı bulantı arası: 2",
+2
+],
+[
+"Hafif ile aralıklı bulantı arası: 3",
+3
+],
+[
+"Öğürmeyle aralıklı bulantı",
+4
+],
+[
+"Aralıklı ile sürekli arası: 5",
+5
+],
+[
+"Aralıklı ile sürekli arası: 6",
+6
+],
+[
+"Sürekli bulantı, sık kusma",
+7
+]
+]
+},
+{
+"t": "Tremor, kollar uzatılmış",
+"o": [
+[
+"Yok",
+0
+],
+[
+"Görülmez, parmak ucundan hissedilir",
+1
+],
+[
+"Hissedilen ile orta arası: 2",
+2
+],
+[
+"Hissedilen ile orta arası: 3",
+3
+],
+[
+"Kollar uzatılınca orta şiddette",
+4
+],
+[
+"Orta ile ağır arası: 5",
+5
+],
+[
+"Orta ile ağır arası: 6",
+6
+],
+[
+"Kollar uzatılmadan da ağır",
+7
+]
+]
+},
+{
+"t": "Terleme",
+"o": [
+[
+"Görünür terleme yok",
+0
+],
+[
+"Zor fark edilir, avuç içi nemli",
+1
+],
+[
+"Nemli avuç ile ter damlası arası: 2",
+2
+],
+[
+"Nemli avuç ile ter damlası arası: 3",
+3
+],
+[
+"Alında ter damlaları",
+4
+],
+[
+"Damla ile sırılsıklam arası: 5",
+5
+],
+[
+"Damla ile sırılsıklam arası: 6",
+6
+],
+[
+"Sırılsıklam terleme",
+7
+]
+]
+},
+{
+"t": "Anksiyete",
+"o": [
+[
+"Yok, rahat",
+0
+],
+[
+"Hafif anksiyöz",
+1
+],
+[
+"Hafif ile orta arası: 2",
+2
+],
+[
+"Hafif ile orta arası: 3",
+3
+],
+[
+"Orta derecede anksiyöz veya tedirgin",
+4
+],
+[
+"Orta ile panik arası: 5",
+5
+],
+[
+"Orta ile panik arası: 6",
+6
+],
+[
+"Akut panik",
+7
+]
+]
+},
+{
+"t": "Ajitasyon",
+"o": [
+[
+"Normal aktivite",
+0
+],
+[
+"Normalden biraz fazla",
+1
+],
+[
+"Hafif ile orta arası: 2",
+2
+],
+[
+"Hafif ile orta arası: 3",
+3
+],
+[
+"Orta derecede kıpır kıpır ve huzursuz",
+4
+],
+[
+"Orta ile ağır arası: 5",
+5
+],
+[
+"Orta ile ağır arası: 6",
+6
+],
+[
+"Sürekli dolaşır veya çırpınır",
+7
+]
+]
+},
+{
+"t": "Dokunsal bozukluklar (kaşıntı, karıncalanma, yanma)",
+"o": [
+[
+"Yok",
+0
+],
+[
+"Çok hafif",
+1
+],
+[
+"Hafif",
+2
+],
+[
+"Orta",
+3
+],
+[
+"Orta-ağır halüsinasyonlar",
+4
+],
+[
+"Ağır halüsinasyonlar",
+5
+],
+[
+"Aşırı ağır halüsinasyonlar",
+6
+],
+[
+"Sürekli halüsinasyonlar",
+7
+]
+]
+},
+{
+"t": "İşitsel bozukluklar",
+"o": [
+[
+"Yok",
+0
+],
+[
+"Çok hafif",
+1
+],
+[
+"Hafif",
+2
+],
+[
+"Orta",
+3
+],
+[
+"Orta-ağır halüsinasyonlar",
+4
+],
+[
+"Ağır halüsinasyonlar",
+5
+],
+[
+"Aşırı ağır halüsinasyonlar",
+6
+],
+[
+"Sürekli halüsinasyonlar",
+7
+]
+]
+},
+{
+"t": "Görsel bozukluklar",
+"o": [
+[
+"Yok",
+0
+],
+[
+"Çok hafif",
+1
+],
+[
+"Hafif",
+2
+],
+[
+"Orta",
+3
+],
+[
+"Orta-ağır halüsinasyonlar",
+4
+],
+[
+"Ağır halüsinasyonlar",
+5
+],
+[
+"Aşırı ağır halüsinasyonlar",
+6
+],
+[
+"Sürekli halüsinasyonlar",
+7
+]
+]
+},
+{
+"t": "Baş ağrısı veya başta dolgunluk",
+"o": [
+[
+"Yok",
+0
+],
+[
+"Çok hafif",
+1
+],
+[
+"Hafif",
+2
+],
+[
+"Orta",
+3
+],
+[
+"Orta-ağır",
+4
+],
+[
+"Ağır",
+5
+],
+[
+"Çok ağır",
+6
+],
+[
+"Aşırı ağır",
+7
+]
+]
+},
+{
+"t": "Oryantasyon",
+"o": [
+[
+"Oryante, ardışık toplama yapar",
+0
+],
+[
+"Ardışık toplama yapamaz veya tarihten emin değil",
+1
+],
+[
+"Tarihte en fazla 2 gün yanılır",
+2
+],
+[
+"Tarihte 2 günden fazla yanılır",
+3
+],
+[
+"Yer veya kişiye dezoryante",
+4
+]
+]
+}
+],
+"res": [
+[
+0,
+9,
+"Hafif",
+"Tiamin, hidrasyon, 4-6 saatte bir yeniden değerlendir. Birçok protokol 8 puandan itibaren benzodiazepin verir."
+],
+[
+10,
+18,
+"Orta",
+"Semptoma göre benzodiazepin: diazepam 10 mg PO veya karaciğer hastalığında ya da yaşlıda lorazepam 2 mg. 1 saat sonra yeniden değerlendir."
+],
+[
+19,
+67,
+"Ağır",
+"Yüklemeli benzodiazepin, monitörlü yatak. Deliryum, nöbet veya yanıtsızlıkta YBÜ'yü değerlendir."
+]
+],
+"note": "İletişim kurabilen hasta gerekir. Yoksunluk tanısı koydurmaz: önce enfeksiyon, kafa travması ve hipoglisemiyi dışla. Nöbet veya deliryum tremens öyküsü: düşük skorda bile tedavi et.",
+"ref": "Sullivan 1989; ASAM 2020"
+},
+{
+"id": "s22",
+"n": "ABCD2",
+"cat": "neuro",
+"use": "TİA sonrası erken inme riski",
+"items": [
+{
+"t": "Yaş ≥ 60",
+"o": [
+[
+"Hayır",
+0
+],
+[
+"Evet",
+1
+]
+]
+},
+{
+"t": "Başvuruda TA ≥ 140/90 mmHg",
+"o": [
+[
+"Hayır",
+0
+],
+[
+"Evet",
+1
+]
+]
+},
+{
+"t": "Klinik özellikler",
+"o": [
+[
+"Diğer",
+0
+],
+[
+"Güçsüzlük olmadan konuşma bozukluğu",
+1
+],
+[
+"Tek taraflı güçsüzlük",
+2
+]
+]
+},
+{
+"t": "Süre",
+"o": [
+[
+"< 10 dk",
+0
+],
+[
+"10-59 dk",
+1
+],
+[
+"≥ 60 dk",
+2
+]
+]
+},
+{
+"t": "Diyabet",
+"o": [
+[
+"Hayır",
+0
+],
+[
+"Evet",
+1
+]
+]
+}
+],
+"res": [
+[
+0,
+3,
+"Düşük skor",
+"TİA yeniyse yine de 24 saat içinde beyin ve damar görüntülemesi ve uzman değerlendirmesi gerekir. Aspirin."
+],
+[
+4,
+5,
+"Orta risk",
+"Bugün beyin ve damar görüntülemesi. 24 saat içinde başlanırsa ve kanama riski yoksa 21 gün ikili antiagregan."
+],
+[
+6,
+7,
+"Yüksek risk",
+"Yatır veya gözle. Aynı görüntüleme ve ikili antiagregan tedavi."
+]
+],
+"note": "2 günde inme: %1,0, %4,1 ve %8,1. Taburculuk için tek başına kullanma: karotis darlığı ve atriyal fibrilasyon puanlanmaz. Atriyal fibrilasyonda bunun yerine antikoagüle et.",
+"ref": "Johnston 2007; AHA/ASA 2021; NICE NG128"
+},
+{
+"id": "s23",
+"n": "Hunt-Hess skalası",
+"cat": "neuro",
+"use": "Subaraknoid kanamanın klinik şiddeti",
+"items": [
+{
+"t": "En kötü klinik durum",
+"o": [
+[
+"Asemptomatik veya hafif baş ağrısı ve hafif ense sertliği",
+1
+],
+[
+"Orta-ağır baş ağrısı, ense sertliği, kraniyal sinir felci dışında defisit yok",
+2
+],
+[
+"Uykuya eğilimli, konfüze veya hafif fokal defisit",
+3
+],
+[
+"Stupor, orta-ağır hemiparezi",
+4
+],
+[
+"Derin koma, deserebre postür",
+5
+]
+]
+}
+],
+"res": [
+[
+1,
+2,
+"İyi derece",
+"TA ve ağrı kontrolü, nimodipin, acil nöroşirürji ve erken anevrizma tedavisi."
+],
+[
+3,
+3,
+"Ara derece",
+"YBÜ. Kötüleşirse BT'yi tekrarla: hidrosefali ve yeniden kanama ara."
+],
+[
+4,
+5,
+"Kötü derece",
+"Hava yolunu güvenceye al, YBÜ, hidrosefali varsa acil ventriküler drenaj. Yalnızca dereceye bakarak tedaviden vazgeçme."
+]
+],
+"note": "Dereceyi ilk resüsitasyondan sonra belirle.",
+"ref": "Hunt and Hess 1968; AHA/ASA 2023"
+},
+{
+"id": "s24",
+"n": "Kanada senkop risk skoru",
+"cat": "cardio",
+"use": "Senkop sonrası 30 günlük risk",
+"items": [
+{
+"t": "Vazovagal senkopa yatkınlık (sıcak ortam, uzun süre ayakta kalma, korku, ağrı veya heyecan)",
+"o": [
+[
+"Hayır",
+0
+],
+[
+"Evet",
+-1
+]
+]
+},
+{
+"t": "Kalp hastalığı öyküsü",
+"o": [
+[
+"Hayır",
+0
+],
+[
+"Evet",
+1
+]
+]
+},
+{
+"t": "Herhangi bir sistolik TA < 90 veya > 180 mmHg",
+"o": [
+[
+"Hayır",
+0
+],
+[
+"Evet",
+2
+]
+]
+},
+{
+"t": "99. persentil üzerinde troponin",
+"o": [
+[
+"Hayır",
+0
+],
+[
+"Evet",
+2
+]
+]
+},
+{
+"t": "Anormal QRS aksı (< -30° veya > 100°)",
+"o": [
+[
+"Hayır",
+0
+],
+[
+"Evet",
+1
+]
+]
+},
+{
+"t": "QRS > 130 ms",
+"o": [
+[
+"Hayır",
+0
+],
+[
+"Evet",
+1
+]
+]
+},
+{
+"t": "Düzeltilmiş QT > 480 ms",
+"o": [
+[
+"Hayır",
+0
+],
+[
+"Evet",
+2
+]
+]
+},
+{
+"t": "Acil değerlendirmesi sonundaki tanı",
+"o": [
+[
+"Ne vazovagal ne kardiyak",
+0
+],
+[
+"Vazovagal senkop",
+-2
+],
+[
+"Kardiyak senkop",
+2
+]
+]
+}
+],
+"res": [
+[
+-3,
+-2,
+"Çok düşük risk",
+"Önerilerle taburcu et."
+],
+[
+-1,
+0,
+"Düşük risk",
+"Rutin kontrolle taburcu et."
+],
+[
+1,
+3,
+"Orta risk",
+"Gözle veya kısa sürede ayaktan ritim takibi ayarla, ortak karar."
+],
+[
+4,
+5,
+"Yüksek risk",
+"EKG monitörizasyonu ve kardiyolojiyle yatır."
+],
+[
+6,
+11,
+"Çok yüksek risk",
+"Sürekli monitörizasyonla yatır. Acil kardiyoloji."
+]
+],
+"note": "Yalnızca acilde ciddi neden bulunmadıysa uygula. Troponin yalnızca klinik endikasyonla: istenmediyse 0 puan. Kalp hastalığı: koroner, kapak, kardiyomiyopati, kalp yetmezliği veya aritmi.",
+"ref": "Thiruganasambandamoorthy 2016, 2020"
+},
+{
+"id": "s25",
+"n": "Basitleştirilmiş PESI",
+"cat": "pneumo",
+"use": "Doğrulanmış PE: erken mortalite ve ayaktan tedavi",
+"items": [
+{
+"t": "Yaş > 80",
+"o": [
+[
+"Hayır",
+0
+],
+[
+"Evet",
+1
+]
+]
+},
+{
+"t": "Kanser",
+"o": [
+[
+"Hayır",
+0
+],
+[
+"Evet",
+1
+]
+]
+},
+{
+"t": "Kronik kalp yetmezliği veya kronik akciğer hastalığı",
+"o": [
+[
+"Hayır",
+0
+],
+[
+"Evet",
+1
+]
+]
+},
+{
+"t": "Kalp hızı ≥ 110/dk",
+"o": [
+[
+"Hayır",
+0
+],
+[
+"Evet",
+1
+]
+]
+},
+{
+"t": "Sistolik < 100 mmHg",
+"o": [
+[
+"Hayır",
+0
+],
+[
+"Evet",
+1
+]
+]
+},
+{
+"t": "SpO2 < %90",
+"o": [
+[
+"Hayır",
+0
+],
+[
+"Evet",
+1
+]
+]
+}
+],
+"res": [
+[
+0,
+0,
+"Düşük risk",
+"30 günlük mortalite yaklaşık %1. Sağ ventrikül disfonksiyonu ve kanama riski yoksa, desteği iyiyse evde tedavi."
+],
+[
+1,
+6,
+"Düşük risk değil",
+"30 günlük mortalite yaklaşık %11. Yatır. Troponin ve sağ ventrikül görüntülemesi."
+]
+],
+"note": "Şok veya kalıcı hipotansiyon, skor ne olursa olsun yüksek riskli PE'dir: reperfüzyonu değerlendir.",
+"ref": "Jimenez 2010; ESC 2019"
+},
+{
+"id": "s26",
+"n": "UA/NSTEMI için TIMI skoru",
+"cat": "cardio",
+"use": "ST yükselmesiz akut koroner sendromda risk",
+"items": [
+{
+"t": "Yaş ≥ 65",
+"o": [
+[
+"Hayır",
+0
+],
+[
+"Evet",
+1
+]
+]
+},
+{
+"t": "≥ 3 koroner risk faktörü",
+"o": [
+[
+"Hayır",
+0
+],
+[
+"Evet",
+1
+]
+]
+},
+{
+"t": "Bilinen koroner darlık ≥ %50",
+"o": [
+[
+"Hayır",
+0
+],
+[
+"Evet",
+1
+]
+]
+},
+{
+"t": "Son 7 günde aspirin kullanımı",
+"o": [
+[
+"Hayır",
+0
+],
+[
+"Evet",
+1
+]
+]
+},
+{
+"t": "Son 24 saatte ≥ 2 anjina atağı",
+"o": [
+[
+"Hayır",
+0
+],
+[
+"Evet",
+1
+]
+]
+},
+{
+"t": "ST deviasyonu ≥ 0,5 mm",
+"o": [
+[
+"Hayır",
+0
+],
+[
+"Evet",
+1
+]
+]
+},
+{
+"t": "Yükselmiş kardiyak belirteçler",
+"o": [
+[
+"Hayır",
+0
+],
+[
+"Evet",
+1
+]
+]
+}
+],
+"res": [
+[
+0,
+2,
+"Düşük risk",
+"Seri EKG ve troponin. Tek başına taburculuğa izin vermez."
+],
+[
+3,
+4,
+"Orta risk",
+"Yatır, antitrombotik tedavi, genelde erken invaziv strateji tercih edilir."
+],
+[
+5,
+7,
+"Yüksek risk",
+"Koroner yoğun bakıma yatır. Erken anjiyografi, 24 saat içinde."
+]
+],
+"note": "14 günlük olay: 0-1 puan %4,7, 2 puan %8,3, 3 puan %13,2, 4 puan %19,9, 5 puan %26,2, 6-7 puan %40,9. İnstabilite veya dirençli ağrı: skor ne olursa olsun hemen anjiyografi.",
+"ref": "Antman 2000"
+},
+{
+"id": "s27",
+"n": "Killip sınıflaması",
+"cat": "cardio",
+"use": "Miyokard infarktüsünde kalp yetmezliği",
+"items": [
+{
+"t": "Klinik bulgular",
+"o": [
+[
+"I: kalp yetmezliği bulgusu yok",
+1
+],
+[
+"II: akciğerlerin alt yarısında raller, üçüncü kalp sesi veya juguler venöz dolgunluk",
+2
+],
+[
+"III: akut akciğer ödemi",
+3
+],
+[
+"IV: kardiyojenik şok",
+4
+]
+]
+}
+],
+"res": [
+[
+1,
+1,
+"Sınıf I",
+"Standart infarktüs tedavisi ve reperfüzyon."
+],
+[
+2,
+2,
+"Sınıf II",
+"Konjesyon varsa loop diüretik. Erken IV beta blokerden kaçın."
+],
+[
+3,
+3,
+"Sınıf III",
+"Noninvaziv ventilasyon, TA izin verirse nitrat, diüretik. Acil anjiyografi."
+],
+[
+4,
+4,
+"Sınıf IV",
+"Başlangıçtan geçen süreye bakmadan acil revaskülarizasyon. Noradrenalin, EKO, YBÜ."
+]
+],
+"note": "1967'deki özgün mortalite %6, %17, %38 ve %81 idi. Bugün çok daha düşük, ama sıralama hâlâ geçerli.",
+"ref": "Killip and Kimball 1967"
+},
+{
+"id": "s28",
+"n": "Child-Pugh",
+"cat": "gastro",
+"use": "Sirozun şiddeti",
+"items": [
+{
+"t": "Bilirubin, mg/dL [mcmol/L]",
+"o": [
+[
+"< 2 [< 34]",
+1
+],
+[
+"2-3 [34-51]",
+2
+],
+[
+"> 3 [> 51]",
+3
+]
+]
+},
+{
+"t": "Albümin",
+"o": [
+[
+"> 3,5 g/dL",
+1
+],
+[
+"2,8-3,5 g/dL",
+2
+],
+[
+"< 2,8 g/dL",
+3
+]
+]
+},
+{
+"t": "INR",
+"o": [
+[
+"< 1.7",
+1
+],
+[
+"1.7-2.3",
+2
+],
+[
+"> 2.3",
+3
+]
+]
+},
+{
+"t": "Asit",
+"o": [
+[
+"Yok",
+1
+],
+[
+"Hafif veya ilaçla kontrollü",
+2
+],
+[
+"Orta-ağır veya refrakter",
+3
+]
+]
+},
+{
+"t": "Ensefalopati",
+"o": [
+[
+"Yok",
+1
+],
+[
+"Evre 1-2",
+2
+],
+[
+"Evre 3-4",
+3
+]
+]
+}
+],
+"res": [
+[
+5,
+6,
+"Sınıf A",
+"Kompanse. Olağan takip."
+],
+[
+7,
+9,
+"Sınıf B",
+"Belirgin bozulma. Karaciğerde metabolize olan ilaçları ayarla."
+],
+[
+10,
+15,
+"Sınıf C",
+"Dekompanse. NSAİİ ve sedatiflerden kaçın. Hepatoloji ve nakil merkeziyle görüş."
+]
+],
+"note": "Varis kanamasında sınıf C (10-13) veya endoskopide aktif kanamalı sınıf B > 7: 72 saat içinde erken TIPS düşün.",
+"ref": "Pugh 1973; Baveno VII 2022"
+},
+{
+"id": "s29",
+"n": "RASS",
+"cat": "shock",
+"use": "Sedasyon ve ajitasyon",
+"items": [
+{
+"t": "Önce gözle, sonra konuş, sonra uyar",
+"o": [
+[
+"0: uyanık ve sakin",
+0
+],
+[
+"+4: saldırgan, personel için tehlikeli",
+4
+],
+[
+"+3: çok ajite, tüpleri çeker",
+3
+],
+[
+"+2: ajite, ventilatörle uyumsuz",
+2
+],
+[
+"+1: huzursuz, anksiyöz",
+1
+],
+[
+"-1: uykuya eğilimli, sese göz teması > 10 sn",
+-1
+],
+[
+"-2: hafif sedasyon, sese göz teması < 10 sn",
+-2
+],
+[
+"-3: sese hareket eder veya göz açar, göz teması yok",
+-3
+],
+[
+"-4: sese yanıt yok, fiziksel uyaranla hareket eder",
+-4
+],
+[
+"-5: hiç yanıt yok",
+-5
+]
+]
+}
+],
+"res": [
+[
+-5,
+-3,
+"Derin sedasyon",
+"Derin sedasyon hedeflenmiyorsa sedasyonu azalt: nöromüsküler blok, ağır ARDS, status epileptikus, kafa içi basınç artışı."
+],
+[
+-2,
+0,
+"Olağan hedef",
+"Hafif sedasyon veya sakin. Sürdür."
+],
+[
+1,
+1,
+"Huzursuz",
+"Ağrı, hipoksemi, dolu mesane, deliryum ara. Önce analjezi."
+],
+[
+2,
+4,
+"Ajite",
+"Hava yolunu ve personeli koru. Hipoksemi, ağrı ve ventilatör uyumsuzluğunu düzelt, sonra sedasyonu ayarla."
+]
+],
+"note": "-4 veya -5'te deliryum değerlendirilemez.",
+"ref": "Sessler 2002; PADIS 2018"
+},
+{
+"id": "s30",
+"n": "4AT",
+"cat": "psiq",
+"use": "2 dakikadan kısa sürede deliryum",
+"items": [
+{
+"t": "Uyanıklık",
+"o": [
+[
+"Normal veya uyandırılınca < 10 sn uykulu, sonra normal",
+0
+],
+[
+"Belirgin anormal",
+4
+]
+]
+},
+{
+"t": "AMT4: yaş, doğum tarihi, yer, içinde bulunulan yıl",
+"o": [
+[
+"Hata yok",
+0
+],
+[
+"1 hata",
+1
+],
+[
+"2 veya daha fazla hata ya da test edilemez",
+2
+]
+]
+},
+{
+"t": "Dikkat: ayları geriye doğru sayma",
+"o": [
+[
+"7 ay veya daha fazlası doğru",
+0
+],
+[
+"Başlar ama < 7 ay veya reddeder",
+1
+],
+[
+"Test edilemez: halsiz, uykulu, dikkatsiz",
+2
+]
+]
+},
+{
+"t": "Akut değişim veya dalgalı seyir",
+"o": [
+[
+"Hayır",
+0
+],
+[
+"Evet",
+4
+]
+]
+}
+],
+"res": [
+[
+0,
+0,
+"Deliryum olası değil",
+"Ağır kognitif bozukluk da olası değil. Öykü eksikse veya hasta değişirse tekrarla."
+],
+[
+1,
+3,
+"Olası kognitif bozukluk",
+"Deliryum daha az olası ama dışlanmadı. Aileye bazal durumu sor."
+],
+[
+4,
+12,
+"Olası deliryum",
+"Nedeni hemen ara: enfeksiyon, ilaçlar, idrar retansiyonu, ağrı, hipoksemi, kan şekeri, sodyum, kafa travması."
+]
+],
+"note": "Akut değişim: uyanıklık, kognisyon veya mental fonksiyonda son 2 haftada gelişen ve son 24 saatte süren belirgin değişiklik.",
+"ref": "Bellelli 2014; SIGN 157 2019"
+},
+{
+"id": "s31",
+"n": "Şok indeksi",
+"cat": "shock",
+"use": "Travmada gizli hipovolemi: nabız / sistolik TA",
+"items": [
+{
+"t": "Nabız / sistolik TA",
+"o": [
+[
+"< 0.6",
+0
+],
+[
+"0,6 - < 1,0",
+1
+],
+[
+"1,0 - < 1,4",
+2
+],
+[
+"≥ 1.4",
+3
+]
+]
+}
+],
+"res": [
+[
+0,
+0,
+"Şok yok",
+"Yeniden değerlendirmeyi sürdür: eğilim tek değerden önemlidir."
+],
+[
+1,
+1,
+"Hafif şok veya normal",
+"İstirahatte 0,7'ye kadar olağandır. 0,9 üstünde aktif olarak kanama ara."
+],
+[
+2,
+2,
+"Orta derecede şok",
+"Kanamayı bul ve durdur. Kan ürünleri hazır, travmadan < 3 saat geçtiyse traneksamik asit."
+],
+[
+3,
+3,
+"Ağır şok",
+"Masif transfüzyonu ve acil kanama kontrolünü başlat."
+]
+],
+"note": "Puan yalnızca aralığı gösterir. Örnek: nabız 110, sistolik 100 = 1,1. Beta bloker, pacemaker, ileri yaş veya sporcularda yalancı düşük. Postpartum kanamada ≥ 0,9 zaten alarmdır.",
+"ref": "Mutschler 2013"
+},
+{
+"id": "s32",
+"n": "LRINEC",
+"cat": "infecto",
+"use": "Nekrotizan fasiit: laboratuvar riski",
+"items": [
+{
+"t": "CRP ≥ 150 mg/L",
+"o": [
+[
+"Hayır",
+0
+],
+[
+"Evet",
+4
+]
+]
+},
+{
+"t": "Lökosit (/mm³)",
+"o": [
+[
+"< 15,000",
+0
+],
+[
+"15,000-25,000",
+1
+],
+[
+"> 25,000",
+2
+]
+]
+},
+{
+"t": "Hemoglobin, g/dL",
+"o": [
+[
+"> 13.5",
+0
+],
+[
+"11.0-13.5",
+1
+],
+[
+"< 11.0",
+2
+]
+]
+},
+{
+"t": "Sodyum < 135 mEq/L",
+"o": [
+[
+"Hayır",
+0
+],
+[
+"Evet",
+2
+]
+]
+},
+{
+"t": "Kreatinin > 1,6 mg/dL [141 mcmol/L]",
+"o": [
+[
+"Hayır",
+0
+],
+[
+"Evet",
+2
+]
+]
+},
+{
+"t": "Kan şekeri > 180 mg/dL [10 mmol/L]",
+"o": [
+[
+"Hayır",
+0
+],
+[
+"Evet",
+1
+]
+]
+}
+],
+"res": [
+[
+0,
+5,
+"Düşük skor",
+"Dışlamaz. Ağrı muayeneyle orantısızsa yine de cerrahiyi ara."
+],
+[
+6,
+7,
+"Orta",
+"Kuvvetli şüphe: hemen cerrahi konsültasyon, geniş spektrumlu antibiyotik."
+],
+[
+8,
+13,
+"Yüksek",
+"Çok olası: acil cerrahi eksplorasyon, klindamisin veya linezolid içeren antibiyotik."
+]
+],
+"note": "Duyarlılığı düşük. Tanı klinik ve cerrahidir: skor veya görüntüleme için eksplorasyonu asla geciktirme.",
+"ref": "Wong 2004; WSES/SIS-E 2018"
+},
+{
+"id": "s33",
+"n": "LEMON",
+"cat": "shock",
+"use": "Zor entübasyonu öngörme",
+"items": [
+{
+"t": "Bak: yüz travması",
+"o": [
+[
+"Hayır",
+0
+],
+[
+"Evet",
+1
+]
+]
+},
+{
+"t": "Bak: büyük kesici dişler",
+"o": [
+[
+"Hayır",
+0
+],
+[
+"Evet",
+1
+]
+]
+},
+{
+"t": "Bak: sakal veya bıyık",
+"o": [
+[
+"Hayır",
+0
+],
+[
+"Evet",
+1
+]
+]
+},
+{
+"t": "Bak: büyük dil",
+"o": [
+[
+"Hayır",
+0
+],
+[
+"Evet",
+1
+]
+]
+},
+{
+"t": "Ölç: ağız açıklığı < 3 parmak",
+"o": [
+[
+"Hayır",
+0
+],
+[
+"Evet",
+1
+]
+]
+},
+{
+"t": "Ölç: çene-hiyoid < 3 parmak",
+"o": [
+[
+"Hayır",
+0
+],
+[
+"Evet",
+1
+]
+]
+},
+{
+"t": "Ölç: hiyoid-tiroid çentiği < 2 parmak",
+"o": [
+[
+"Hayır",
+0
+],
+[
+"Evet",
+1
+]
+]
+},
+{
+"t": "Mallampati III veya IV",
+"o": [
+[
+"Hayır",
+0
+],
+[
+"Evet",
+1
+]
+]
+},
+{
+"t": "Obstrüksiyon: epiglottit, apse, tümör, hematom, stridor",
+"o": [
+[
+"Hayır",
+0
+],
+[
+"Evet",
+1
+]
+]
+},
+{
+"t": "Boyun hareketi kısıtlı veya boyunluk",
+"o": [
+[
+"Hayır",
+0
+],
+[
+"Evet",
+1
+]
+]
+}
+],
+"res": [
+[
+0,
+0,
+"Öngördürücü yok",
+"Yine de zor olabilir: her zaman B planı ve supraglottik araç hazır olsun."
+],
+[
+1,
+10,
+"Olası zor hava yolu",
+"En deneyimli uygulayıcı, ilk seçenek videolaringoskop ve buji, optimal preoksijenasyon, krikotirotomi seti açık. Uyanık tekniği düşün."
+]
+],
+"note": "Puan arttıkça zorluk artar ama valide bir eşik yoktur. Tek başına obstrüksiyon yardım çağırmak için yeterlidir.",
+"ref": "Reed 2005"
+},
+{
+"id": "s34",
+"n": "McIsaac modifiye Centor skoru",
+"cat": "infecto",
+"use": "Boğaz ağrısı: kime streptokok testi",
+"items": [
+{
+"t": "Vücut ısısı > 38 °C",
+"o": [
+[
+"Hayır",
+0
+],
+[
+"Evet",
+1
+]
+]
+},
+{
+"t": "Öksürük yok",
+"o": [
+[
+"Hayır",
+0
+],
+[
+"Evet",
+1
+]
+]
+},
+{
+"t": "Hassas ön servikal lenf nodları",
+"o": [
+[
+"Hayır",
+0
+],
+[
+"Evet",
+1
+]
+]
+},
+{
+"t": "Tonsillerde şişlik veya eksüda",
+"o": [
+[
+"Hayır",
+0
+],
+[
+"Evet",
+1
+]
+]
+},
+{
+"t": "Yaş",
+"o": [
+[
+"15-44 yaş",
+0
+],
+[
+"≥ 45 yaş",
+-1
+]
+]
+}
+],
+"res": [
+[
+-1,
+1,
+"Düşük olasılık",
+"Test yok, antibiyotik yok. Semptomatik tedavi."
+],
+[
+2,
+3,
+"Orta",
+"Hızlı test veya kültür. Yalnızca pozitifse antibiyotik."
+],
+[
+4,
+4,
+"Yüksek olasılık",
+"Test yap, pozitifse tedavi et. Test yoksa antibiyotik düşün."
+]
+],
+"note": "Önce tehlikeli boğaz ağrısını dışla: salya akması, trismus, stridor, boğuk ses, boyunda şişlik. Tedavi edilecekse: penisilin V 10 gün 12 saatte bir 500 mg PO.",
+"ref": "McIsaac 1998; IDSA 2012"
+},
+{
+"id": "s35",
+"n": "FOUR skoru",
+"cat": "neuro",
+"use": "Koma, entübe hastada geçerli",
+"items": [
+{
+"t": "Göz yanıtı",
+"o": [
+[
+"Açık veya açılır, takip eder ya da emirle kırpar",
+4
+],
+[
+"Açık ama takip etmez",
+3
+],
+[
+"Kapalı, yüksek sese açar",
+2
+],
+[
+"Kapalı, ağrıya açar",
+1
+],
+[
+"Ağrıyla da kapalı",
+0
+]
+]
+},
+{
+"t": "Motor yanıt",
+"o": [
+[
+"Başparmak kaldırma, yumruk veya zafer işareti",
+4
+],
+[
+"Ağrıyı lokalize eder",
+3
+],
+[
+"Ağrıya fleksiyon",
+2
+],
+[
+"Ağrıya ekstansiyon",
+1
+],
+[
+"Yanıt yok veya jeneralize miyoklonik status",
+0
+]
+]
+},
+{
+"t": "Beyin sapı refleksleri",
+"o": [
+[
+"Pupil ve kornea refleksleri var",
+4
+],
+[
+"Bir pupil dilate ve fikse",
+3
+],
+[
+"Pupil veya kornea refleksi yok",
+2
+],
+[
+"Pupil ve kornea refleksleri yok",
+1
+],
+[
+"Pupil, kornea ve öksürük refleksleri yok",
+0
+]
+]
+},
+{
+"t": "Solunum",
+"o": [
+[
+"Entübe değil, düzenli solunum",
+4
+],
+[
+"Entübe değil, Cheyne-Stokes",
+3
+],
+[
+"Entübe değil, düzensiz",
+2
+],
+[
+"Ventilatör hızının üstünde soluyor",
+1
+],
+[
+"Ventilatör hızında soluyor veya apne",
+0
+]
+]
+}
+],
+"res": [
+[
+0,
+0,
+"Hiç yanıt yok",
+"Sedasyon, hipotermi, intoksikasyon ve nöromüsküler bloğu dışla. Sonra resmî beyin ölümü değerlendirmesini düşün."
+],
+[
+1,
+8,
+"Ağır bozukluk",
+"Hava yolunu güvenceye al, acil BT, herniasyon bulgusu varsa kafa içi basınç artışını tedavi et."
+],
+[
+9,
+15,
+"Bozuk",
+"Nedeni bul. Saat başı tekrarla: düşüş alarmdır."
+],
+[
+16,
+16,
+"Normal",
+"Bu skalada bozukluk yok."
+]
+],
+"note": "Aralıklar tanımlayıcıdır: evrensel bir eşik yoktur. Toplam düştükçe mortalite artar.",
+"ref": "Wijdicks 2005"
+},
+{
+"id": "s36",
+"n": "Revize travma skoru (triyaj)",
+"cat": "trauma",
+"use": "İlk temasta travma triyajı",
+"items": [
+{
+"t": "Glasgow Koma Skalası",
+"o": [
+[
+"13-15",
+4
+],
+[
+"9-12",
+3
+],
+[
+"6-8",
+2
+],
+[
+"4-5",
+1
+],
+[
+"3",
+0
+]
+]
+},
+{
+"t": "Sistolik TA (mmHg)",
+"o": [
+[
+"> 89",
+4
+],
+[
+"76-89",
+3
+],
+[
+"50-75",
+2
+],
+[
+"1-49",
+1
+],
+[
+"0",
+0
+]
+]
+},
+{
+"t": "Solunum sayısı (/dk)",
+"o": [
+[
+"10-29",
+4
+],
+[
+"> 29",
+3
+],
+[
+"6-9",
+2
+],
+[
+"1-5",
+1
+],
+[
+"0",
+0
+]
+]
+}
+],
+"res": [
+[
+0,
+0,
+"Yaşam bulgusu yok",
+"Travmatik kardiyak arrest olarak tedavi et: yararsız değilse önce geri döndürülebilir nedenler."
+],
+[
+1,
+10,
+"Kritik",
+"Hemen resüsitasyon ve travma ekibi. Travma merkezine sevk et."
+],
+[
+11,
+11,
+"Acil",
+"Travma merkezi veya travma ekibi değerlendirmesi."
+],
+[
+12,
+12,
+"Normal fizyoloji",
+"Ciddi yaralanmayı dışlamaz: mekanizma, anatomi ve yaşı dikkate al."
+]
+],
+"note": "Ağırlıklandırılmamış triyaj sürümü (0-12), sağkalım tahmininde kullanılan ağırlıklı sürüm değildir.",
+"ref": "Champion 1989"
+},
+{
+"id": "s37",
+"n": "Tokyo şiddeti: akut kolesistit",
+"cat": "cirugia",
+"use": "Kolesistit tanısı konduktan sonra şiddet derecesi",
+"items": [
+{
+"t": "Dopamin ≥ 5 mcg/kg/dk veya herhangi bir dozda noradrenalin gerektiren hipotansiyon (derece III)",
+"o": [
+[
+"Hayır",
+0
+],
+[
+"Evet",
+10
+]
+]
+},
+{
+"t": "Bilinç düzeyinde azalma (derece III)",
+"o": [
+[
+"Hayır",
+0
+],
+[
+"Evet",
+10
+]
+]
+},
+{
+"t": "PaO2/FiO2 < 300 (derece III)",
+"o": [
+[
+"Hayır",
+0
+],
+[
+"Evet",
+10
+]
+]
+},
+{
+"t": "Oligüri veya kreatinin > 2,0 mg/dL [177 mcmol/L] (derece III)",
+"o": [
+[
+"Hayır",
+0
+],
+[
+"Evet",
+10
+]
+]
+},
+{
+"t": "INR > 1,5 (derece III)",
+"o": [
+[
+"Hayır",
+0
+],
+[
+"Evet",
+10
+]
+]
+},
+{
+"t": "Trombosit < 100.000/mm³ (derece III)",
+"o": [
+[
+"Hayır",
+0
+],
+[
+"Evet",
+10
+]
+]
+},
+{
+"t": "Lökosit > 18.000/mm³ (derece II)",
+"o": [
+[
+"Hayır",
+0
+],
+[
+"Evet",
+1
+]
+]
+},
+{
+"t": "Sağ üst kadranda palpe edilen hassas kitle (derece II)",
+"o": [
+[
+"Hayır",
+0
+],
+[
+"Evet",
+1
+]
+]
+},
+{
+"t": "> 72 saattir semptom (derece II)",
+"o": [
+[
+"Hayır",
+0
+],
+[
+"Evet",
+1
+]
+]
+},
+{
+"t": "Belirgin lokal inflamasyon: gangren, apse, biliyer peritonit, amfizematöz (derece II)",
+"o": [
+[
+"Hayır",
+0
+],
+[
+"Evet",
+1
+]
+]
+}
+],
+"res": [
+[
+0,
+0,
+"Derece I: hafif",
+"Antibiyotik ve erken laparoskopik kolesistektomi."
+],
+[
+1,
+9,
+"Derece II: orta",
+"Antibiyotik ve deneyimli merkezde erken kolesistektomi. Cerrahi mümkün değilse drenaj."
+],
+[
+10,
+64,
+"Derece III: ağır",
+"Organ desteği, YBÜ, geniş spektrumlu antibiyotik. Hastanın durumuna göre acil drenaj veya cerrahi."
+]
+],
+"note": "Puanlar yalnızca koddur: herhangi bir organ disfonksiyonu = derece III, organ disfonksiyonu olmadan herhangi bir lokal kriter = derece II.",
+"ref": "Tokyo Guidelines 2018"
+},
+{
+"id": "s38",
+"n": "MASCC",
+"cat": "infecto",
+"use": "Febril nötropeni: düşük veya yüksek risk",
+"items": [
+{
+"t": "Semptom yükü",
+"o": [
+[
+"Ağır semptomlar veya moribund",
+0
+],
+[
+"Orta şiddette semptomlar",
+3
+],
+[
+"Semptom yok veya hafif",
+5
+]
+]
+},
+{
+"t": "Sistolik TA 90 mmHg üzerinde",
+"o": [
+[
+"Hayır",
+0
+],
+[
+"Evet",
+5
+]
+]
+},
+{
+"t": "KOAH yok",
+"o": [
+[
+"Hayır",
+0
+],
+[
+"Evet",
+4
+]
+]
+},
+{
+"t": "Solid tümör veya fungal enfeksiyon öyküsü olmayan hematolojik kanser",
+"o": [
+[
+"Hayır",
+0
+],
+[
+"Evet",
+4
+]
+]
+},
+{
+"t": "IV sıvı gerektiren dehidratasyon yok",
+"o": [
+[
+"Hayır",
+0
+],
+[
+"Evet",
+3
+]
+]
+},
+{
+"t": "Ateş başladığında ayaktan hastaydı",
+"o": [
+[
+"Hayır",
+0
+],
+[
+"Evet",
+3
+]
+]
+},
+{
+"t": "Yaş < 60",
+"o": [
+[
+"Hayır",
+0
+],
+[
+"Evet",
+2
+]
+]
+}
+],
+"res": [
+[
+0,
+20,
+"Yüksek risk",
+"Yatır. 60 dk içinde IV antipsödomonal beta-laktam: sonuçları bekleme."
+],
+[
+21,
+26,
+"Düşük risk",
+"İlk doz acilde, ≥ 4 saat gözle. Ayaktan oral tedavi yalnızca stabilse, desteği varsa, hastaneye hızlı ulaşabiliyorsa ve onkoloji onaylarsa."
+]
+],
+"note": "Burada iyi yanıt Evet'tir. Skor klinik muhakemenin yerini tutmaz: beklenen nötropeni > 7 gün, akut lösemi, pnömoni veya organ disfonksiyonu toplam ne olursa olsun yüksek risktir.",
+"ref": "Klastersky 2000; ASCO/IDSA 2018"
+},
+{
+"id": "s39",
+"n": "Burch-Wartofsky skoru",
+"cat": "endo",
+"use": "Tiroid fırtınası olasılığı",
+"items": [
+{
+"t": "Vücut ısısı",
+"o": [
+[
+"< 37,2 °C",
+0
+],
+[
+"37,2-37,7 °C",
+5
+],
+[
+"37,8-38,2 °C",
+10
+],
+[
+"38,3-38,8 °C",
+15
+],
+[
+"38,9-39,4 °C",
+20
+],
+[
+"39,5-39,9 °C",
+25
+],
+[
+"≥ 40 °C",
+30
+]
+]
+},
+{
+"t": "Santral sinir sistemi",
+"o": [
+[
+"Normal",
+0
+],
+[
+"Hafif: ajitasyon",
+10
+],
+[
+"Orta: deliryum, psikoz, aşırı letarji",
+20
+],
+[
+"Ağır: nöbet veya koma",
+30
+]
+]
+},
+{
+"t": "Gastrointestinal ve karaciğer",
+"o": [
+[
+"Normal",
+0
+],
+[
+"İshal, bulantı, kusma veya karın ağrısı",
+10
+],
+[
+"Açıklanamayan sarılık",
+20
+]
+]
+},
+{
+"t": "Kalp hızı (/dk)",
+"o": [
+[
+"< 90",
+0
+],
+[
+"90-109",
+5
+],
+[
+"110-119",
+10
+],
+[
+"120-129",
+15
+],
+[
+"130-139",
+20
+],
+[
+"≥ 140",
+25
+]
+]
+},
+{
+"t": "Kalp yetmezliği",
+"o": [
+[
+"Yok",
+0
+],
+[
+"Hafif: ayak ödemi",
+5
+],
+[
+"Orta: bibaziler raller",
+10
+],
+[
+"Ağır: akciğer ödemi",
+15
+]
+]
+},
+{
+"t": "Atriyal fibrilasyon",
+"o": [
+[
+"Hayır",
+0
+],
+[
+"Evet",
+10
+]
+]
+},
+{
+"t": "Tetikleyici olay saptandı",
+"o": [
+[
+"Hayır",
+0
+],
+[
+"Evet",
+10
+]
+]
+}
+],
+"res": [
+[
+0,
+24,
+"Fırtına olası değil",
+"Başka neden ara. Semptomatik tirotoksikozu yine de tedavi et."
+],
+[
+25,
+44,
+"Fırtına eşiğinde",
+"Yatır ve monitörize et. Klinik şüphe yüksekse tedaviye başla."
+],
+[
+45,
+140,
+"Tiroid fırtınası kuvvetle olası",
+"Hormonları beklemeden hemen tedavi et: beta bloker, tiyonamid, ≥ 1 saat sonra iyot, hidrokortizon. YBÜ."
+]
+],
+"note": "Duyarlı ama özgül değil: sepsis de yüksek puan alır.",
+"ref": "Burch and Wartofsky 1993; ATA 2016"
+},
+{
+"id": "s40",
+"n": "Akut böbrek hasarında KDIGO evresi",
+"cat": "renal",
+"use": "Akut böbrek hasarının şiddeti",
+"items": [
+{
+"t": "Kötü olanı seç: kreatinin veya idrar çıkışı",
+"o": [
+[
+"Hiçbir kriter yok",
+0
+],
+[
+"Kreatinin bazalin 1,5-1,9 katı veya 48 saatte ≥ 0,3 mg/dL [26,5 mcmol/L] artış veya 6-12 saat idrar < 0,5 ml/kg/sa",
+1
+],
+[
+"Kreatinin bazalin 2,0-2,9 katı veya ≥ 12 saat idrar < 0,5 ml/kg/sa",
+2
+],
+[
+"Kreatinin bazalin ≥ 3 katı veya ≥ 4,0 mg/dL [353,6 mcmol/L] veya diyaliz veya ≥ 24 saat idrar < 0,3 ml/kg/sa veya ≥ 12 saat anüri",
+3
+]
+]
+}
+],
+"res": [
+[
+0,
+0,
+"Akut böbrek hasarı yok",
+"Maruziyet veya oligüri varsa kreatinini 24-48 saatte tekrarla."
+],
+[
+1,
+1,
+"Evre 1",
+"Nedeni bul, volümü düzelt, nefrotoksik ilaçları kes, kreatinini 24 saatte tekrarla."
+],
+[
+2,
+2,
+"Evre 2",
+"Aynısı; ek olarak yatış, USG, saatlik idrar takibi, ilaç dozlarını ayarla."
+],
+[
+3,
+3,
+"Evre 3",
+"Hemen nefroloji. Acil diyaliz kriterlerini kontrol et: potasyum, asidoz, sıvı yüklenmesi, üremi."
+]
+],
+"note": "1,5 katlık artışın son 7 günde geliştiği bilinmeli veya varsayılmalı. Kreatinin ≥ 4,0 mg/dL için akut artış kriteri de karşılanmalı.",
+"ref": "KDIGO 2012"
+}
+]

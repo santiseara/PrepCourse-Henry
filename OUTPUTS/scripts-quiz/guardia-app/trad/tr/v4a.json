@@ -1,0 +1,1520 @@
+[
+{
+"id": "141",
+"sp": "trauma",
+"t": "Majör travma: ABCDE",
+"s": "Yüksek enerjili mekanizma, şok veya iki ya da daha fazla bölgede yaralanma",
+"sev": "max",
+"k": [
+[
+"x-A-B-C-D-E",
+"ilerlemeden önce tedavi et"
+],
+[
+"< 3 saat",
+"traneksamik asit penceresi"
+],
+[
+"1:1:1",
+"plazma, trombosit, eritrosit"
+]
+],
+"ask": [
+"Resüsitasyon odasında eFAST, akciğer ve pelvis grafisi",
+"Cross-match, hemogram, INR, fibrinojen",
+"Kan gazı: laktat, baz açığı, iyonize kalsiyum",
+"Doğurganlık çağındaysa hCG"
+],
+"pearl": "Travmada şok aksi kanıtlanana kadar kanamadır: toraks, batın, pelvis, uzun kemikler, yer.",
+"steps": [
+{
+"h": "x · Dış kanama",
+"d": [],
+"n": "Doğrudan bası, tamponlama, saati yazılmış turnike."
+},
+{
+"h": "A · Servikal kontrolle hava yolu",
+"d": [
+"Ketamin · 1 mg/kg IV (şokta 0,5 mg/kg)",
+"Roküronyum · 1,2 mg/kg IV"
+],
+"n": "GKS ≤ 8 veya hava yolu risk altındaysa entübe et. Şoktaysa önce resüsitasyon."
+},
+{
+"h": "B · Solunum",
+"d": [],
+"n": "SpO₂ ≥ %94. Tansiyon pnömotoraks: hemen dekomprese et, orta aksiller hattın önünde 4.-5. interkostal aralık, sonra göğüs tüpü."
+},
+{
+"h": "C · Dolaşım",
+"d": [
+"Traneksamik asit · 100 ml SF içinde 1 g IV, 10 dk'da",
+"Sonra traneksamik asit · 500 ml SF içinde 1 g IV, 8 saatte",
+"%10 kalsiyum glukonat · 30 ml IV, 10 dk'da"
+],
+"n": "İki geniş damar yolu, erken kan, kristaloid ≤ 1 L. Kanama kontrol edilene kadar sistolik 80-90 mmHg."
+},
+{
+"h": "D · Nörolojik durum",
+"d": [],
+"n": "GKS, pupiller, kan şekeri. Kafa travması varsa: sistolik ≥ 110 mmHg."
+},
+{
+"h": "E · Tam açma",
+"d": [],
+"n": "Soy, kütük gibi çevir, ≥ 36 °C'ye ısıt."
+}
+],
+"warn": [
+"Anstabil hastayı BT'ye göndermek",
+"Kafa veya spinal kord yaralanmasında permisif hipotansiyon",
+"Litrelerce SF: dilüsyon, hipotermi",
+"3 saatten sonra traneksamik asit: kanamadan ölümü artırabilir"
+],
+"call": [
+"FAST pozitif şok → hemen ameliyathane",
+"Cerrah, beyin cerrahı veya kan yok → BT'yi tamamlamadan erken sevk"
+],
+"out": [
+"x'ten E'ye yeniden değerlendirildi",
+"Tetanoz durumu kontrol edildi",
+"Laktat ve iyonize kalsiyum tekrarlandı"
+],
+"kw": [
+"politravma",
+"trafik kazası",
+"yüksekten düşme",
+"hemorajik şok",
+"masif transfüzyon"
+],
+"ref": "ATLS 11th ed. 2025, European major bleeding guideline 2023, CRASH-2"
+},
+{
+"id": "142",
+"sp": "trauma",
+"t": "Ağır kafa travması",
+"s": "Resüsitasyon sonrası GKS ≤ 8 olan kafa travması",
+"sev": "max",
+"k": [
+[
+"GKS ≤ 8",
+"entübe et"
+],
+[
+"Sistolik ≥ 110",
+"tek düşük ölçüm prognozu bozar"
+],
+[
+"PaCO₂ 35-40",
+"mmHg, rutin hedef"
+]
+],
+"ask": [
+"Hemen beyin ve servikal omurga BT",
+"Kan şekeri, sodyum, kan gazı",
+"INR, trombosit, fibrinojen, cross-match",
+"Sedasyondan önce GKS ve pupiller"
+],
+"pearl": "Hipoksi ve hipotansiyon ilk darbeden daha çok beyin öldürür. İkisini de BT'den önce düzelt.",
+"steps": [
+{
+"h": "Hava yolu ve oksijen",
+"d": [
+"Ketamin · 1-2 mg/kg IV",
+"Roküronyum · 1,2 mg/kg IV"
+],
+"n": "SpO₂ ≥ %94. Servikal kontrol. Şoktaysa ketamini yarıya indir."
+},
+{
+"h": "Perfüzyonu koru",
+"d": [
+"Noradrenalin · 0,05-0,5 mcg/kg/dk IV"
+],
+"n": "Önce SF. Noradrenalin: 250 ml %5 dekstroz içinde 8 mg (32 mcg/ml)."
+},
+{
+"h": "Travmadan sonraki 2-3 saat içinde",
+"d": [
+"Traneksamik asit · 100 ml SF içinde 1 g IV, 10 dk'da",
+"Sonra traneksamik asit · 500 ml SF içinde 1 g IV, 8 saatte"
+],
+"n": "En çok yarar GKS 9-12 veya pupiller reaktifse. NICE seçeneği: 2 saat içinde tek doz 2 g."
+},
+{
+"h": "Dilate pupil veya Cushing: herniasyon",
+"d": [
+"%3 NaCl · 250 ml IV, 15-20 dk'da",
+"veya %20 mannitol · 0,5-1 g/kg IV, 15-20 dk'da"
+],
+"n": "Baş 30° yukarıda, boyunluk gevşek. PaCO₂ 30-35 mmHg yalnızca köprü olarak, kısa süre."
+},
+{
+"h": "Erken nöbeti önle",
+"d": [
+"Levetirasetam · 100 ml SF içinde 1 g IV, 15 dk'da",
+"Sonra levetirasetam · 12 saatte bir 500-1000 mg"
+],
+"n": "Nöbet yoksa en fazla 7 gün."
+}
+],
+"warn": [
+"Kortikosteroid: mortaliteyi artırır",
+"Hipotansif hastada mannitol: hipertonik salin kullan",
+"Uzun süreli hiperventilasyon: serebral iskemi",
+"%5 dekstroz veya hipotonik sıvı: daha çok ödem"
+],
+"call": [
+"Her GKS ≤ 8, BT'de lezyon veya anizokori → hemen beyin cerrahisi",
+"Merkezde beyin cerrahisi yok → entübe sevk"
+],
+"out": [
+"15 dk'da bir GKS ve pupiller",
+"Vücut ısısı < 38 °C",
+"Kan şekeri 100-180 mg/dL (5,6-10 mmol/L)"
+],
+"kw": [
+"TBH",
+"koma",
+"anizokori",
+"beyin herniasyonu",
+"kafa içi basınç artışı"
+],
+"ref": "Brain Trauma Foundation 4th ed. 2016, NICE NG232 2023, CRASH-3"
+},
+{
+"id": "143",
+"sp": "trauma",
+"t": "Minör kafa travması: kime BT",
+"s": "Kafaya darbe sonrası GKS 13-15",
+"sev": "mod",
+"k": [
+[
+"≥ 65 yaş",
+"Bilinç kaybı veya amnezi varsa BT"
+],
+[
+"≥ 2 kusma",
+"yüksek risk kriteri"
+],
+[
+"GKS < 15",
+"2. saatte: BT"
+]
+],
+"ask": [
+"Tam saat, mekanizma, bilinç kaybı, amnezi",
+"Antikoagülan, antiagregan, kanama bozukluğu, alkol",
+"Şimdi ve 2. saatte GKS, nörolojik muayene",
+"Boyun: BT gerekiyor mu?"
+],
+"pearl": "Kanada kuralı yalnızca GKS 13-15, bilinç kaybı, amnezi veya dezoryantasyon, yaş ≥ 16, antikoagülan ve nöbet yoksa uygulanır.",
+"steps": [
+{
+"h": "1 saat içinde BT",
+"d": [],
+"n": "2. saatte GKS < 15, açık, çökme veya kafa tabanı kırığı şüphesi, ≥ 2 kusma, nöbet veya fokal defisit."
+},
+{
+"h": "8 saat içinde BT",
+"d": [],
+"n": "Bilinç kaybı veya amnezi ile birlikte: yaş ≥ 65, darbeden önceki ≥ 30 dk için amnezi veya tehlikeli mekanizma (araç çarpan yaya, araçtan fırlama, > 1 m veya 5 basamaktan düşme)."
+},
+{
+"h": "Kriter yok",
+"d": [],
+"n": "BT yok. GKS 15, muayene normal ve evde sorumlu bir erişkin → taburcu."
+},
+{
+"h": "Semptomlar",
+"d": [
+"Parasetamol · 6-8 saatte bir 1 g PO, maks 4 g/gün",
+"Ondansetron · 4 mg PO veya IV, 2-5 dk'da"
+],
+"n": "Ondansetrondan sonra da kusma BT kriteri sayılır."
+}
+],
+"warn": [
+"Düşük GKS'yi alkole bağlamak: düzelmiyorsa BT",
+"Kuralı antikoagülan alan hastaya uygulamak",
+"Kanamayı dışlamak için kafa grafisi",
+"Evde yalnız kalacak hastayı taburcu etmek"
+],
+"call": [
+"BT'de herhangi bir kanama veya kırık → beyin cerrahisi",
+"GKS düşerse, yeni kusma veya nöbet → hemen BT tekrarı"
+],
+"out": [
+"GKS 15 kaydedildi",
+"Yazılı uyarı bulguları refakatçiye verildi",
+"24-48 saat göreceli istirahat, onay alana kadar temas sporu yok",
+"Servikal omurga temizlendi"
+],
+"kw": [
+"konküzyon",
+"hafif TBH",
+"kafayı çarpma",
+"bilinç kaybı",
+"Kanada kafa BT kuralı"
+],
+"ref": "Canadian CT Head Rule 2001, NICE NG232 2023, ACEP 2023"
+},
+{
+"id": "144",
+"sp": "trauma",
+"t": "Antikoagülan altında kafa travması",
+"s": "Varfarin, DOAK, heparin veya ikili antiagregan alırken herhangi bir kafa darbesi",
+"sev": "high",
+"k": [
+[
+"Herkese BT",
+"GKS 15 olsa bile"
+],
+[
+"< 1 saat",
+"herhangi bir semptom veya bulguda BT"
+],
+[
+"Yaklaşık %1",
+"normal BT sonrası geç kanama"
+]
+],
+"ask": [
+"İlaç, doz ve son alım saati",
+"Beyin BT; yaş ≥ 65 ise servikal BT ekle",
+"INR, trombosit, kreatinin",
+"Varsa anti-Xa veya trombin zamanı"
+],
+"pearl": "Ayakta dururken düşme yeterlidir. Normal muayene kanamayı dışlamaz.",
+"steps": [
+{
+"h": "Beyin BT",
+"d": [],
+"n": "Risk bulgusu varsa 1 saat içinde. Yoksa travmadan sonraki 8 saat içinde."
+},
+{
+"h": "Varfarin altında fokal defisit veya düşük GKS",
+"d": [],
+"n": "BT veya INR beklemeden geri çevir."
+},
+{
+"h": "Varfarin altında kanama",
+"d": [
+"4F-PCC · INR'ye göre 25-50 ünite/kg IV",
+"K vitamini · 100 ml SF içinde 10 mg IV, 30 dk'da"
+],
+"n": "INR 2-3,9: 25; 4-6: 35; > 6: 50 ünite/kg; maks 2500 / 3500 / 5000 ünite. Hız prospektüse göre, asla > 8 ml/dk değil. 15-30 dk sonra yeniden INR."
+},
+{
+"h": "DOAK altında kanama",
+"d": [
+"Dabigatran: idarusizumab · 5 g IV",
+"Apiksaban, rivaroksaban, edoksaban: 4F-PCC · 2000 ünite IV"
+],
+"n": "İdarusizumab: iki adet 2,5 g flakon, her biri 5-10 dk'da."
+},
+{
+"h": "BT normal ve GKS 15",
+"d": [],
+"n": "INR supraterapötik değilse refakatçiyle taburcu et. INR > 3, kırılgan veya yalnızsa 24 saate kadar gözle."
+}
+],
+"warn": [
+"Görünen kanama varken INR beklemek",
+"DOAK alan hastada normal INR'ye güvenmek",
+"Tek başına K vitamini: 6-12 saat sürer",
+"Cerrahi yokken aspirin nedeniyle trombosit transfüzyonu: zarar verebilir"
+],
+"call": [
+"Herhangi bir intrakraniyal kanama → beyin cerrahisi ve YBÜ",
+"Normal BT'den sonra nörolojik değişiklik → hemen BT tekrarı"
+],
+"out": [
+"Kanama varsa sistolik < 160 mmHg, her zaman ≥ 110",
+"Yazılı plan: antikoagülana devam veya ara",
+"Geri gelme bulguları anlatıldı"
+],
+"kw": [
+"kan sulandırıcı",
+"varfarin",
+"DOAK",
+"yaşlıda düşme",
+"subdural hematom"
+],
+"ref": "NICE NG232 2023, ACEP 2023, ACC 2020"
+},
+{
+"id": "145",
+"sp": "trauma",
+"t": "Kanamada antikoagülanın geri çevrilmesi",
+"s": "Antikoagülan altında hayatı tehdit eden veya kritik bölge kanaması",
+"sev": "max",
+"k": [
+[
+"10 mg IV",
+"K vitamini, her zaman PCC ile"
+],
+[
+"5 g IV",
+"dabigatran için idarusizumab"
+],
+[
+"50 mg",
+"protamin, maksimum tek doz"
+]
+],
+"ask": [
+"Hangi ilaç, doz, son alım",
+"INR, aPTT, trombosit, fibrinojen",
+"Kreatinin: DOAK birikimi",
+"Cross-match, iyonize kalsiyum"
+],
+"pearl": "Minör kanama geri çevrilmez, basılır. İntrakraniyal, anstabil veya durdurulamıyorsa geri çevir.",
+"steps": [
+{
+"h": "Varfarin",
+"d": [
+"4F-PCC · 25 / 35 / 50 ünite/kg IV",
+"K vitamini · 100 ml SF içinde 10 mg IV, 30 dk'da"
+],
+"n": "INR 2-3,9 / 4-6 / > 6. Maks 2500 / 3500 / 5000 ünite. Hız prospektüse göre, asla > 8 ml/dk değil. INR 1,3-1,9 ile intrakraniyal: 10-20 ünite/kg düşün. PCC yoksa: plazma 10-15 ml/kg."
+},
+{
+"h": "Dabigatran",
+"d": [
+"İdarusizumab · 5 g IV (2 × 2,5 g, her biri 5-10 dk'da)"
+],
+"n": "Yoksa: 4F-PCC 50 ünite/kg veya hemodiyaliz."
+},
+{
+"h": "Apiksaban, rivaroksaban, edoksaban",
+"d": [
+"4F-PCC · 2000 ünite IV veya 25-50 ünite/kg"
+],
+"n": "Andeksanet: yalnızca hâlâ piyasada olan yerlerde, prospektüse göre."
+},
+{
+"h": "Fraksiyone olmayan heparin",
+"d": [
+"Protamin · son 2-3 saatte verilen her 100 ünite için 1 mg IV, 10 dk'da"
+],
+"n": "Maks 50 mg, asla 5 mg/dk'dan hızlı değil."
+},
+{
+"h": "Enoksaparin",
+"d": [
+"Protamin · < 8 saat ise mg başına 1 mg; 8-12 saat ise mg başına 0,5 mg IV, 10 dk'da"
+],
+"n": "Maks 50 mg. Yalnızca yaklaşık %60'ını geri çevirir."
+},
+{
+"h": "DOAK < 2-4 saat önce alınmış",
+"d": [
+"Aktif kömür · 50 g PO"
+],
+"n": "Yalnızca uyanık ve hava yolu korunuyorsa."
+}
+],
+"warn": [
+"K vitaminsiz PCC: INR 12-24 saatte yeniden yükselir",
+"İntramüsküler K vitamini: hematom",
+"Hızlı protamin: hipotansiyon, anafilaksi",
+"Heparine bağlı trombositopeni öyküsünde heparin içeren PCC"
+],
+"call": [
+"İntrakraniyal, retroperitoneal veya hava yolu kanaması → YBÜ ve cerrah",
+"Merkezde PCC veya antidot yok → erken sevk"
+],
+"out": [
+"15-30 dk ve 6. saatte INR",
+"Kaynak kontrol edildi",
+"PCC sonrası tromboz izlendi"
+],
+"kw": [
+"varfarin",
+"DOAK",
+"PCC",
+"antidot",
+"yüksek INR",
+"protamin"
+],
+"ref": "ACC Expert Consensus 2020, AHA/ASA ICH 2022"
+},
+{
+"id": "146",
+"sp": "trauma",
+"t": "Toraks travması: hemotoraks ve yelken göğüs",
+"s": "Hipoksi, ağrı veya şokla künt ya da penetran toraks yaralanması",
+"sev": "max",
+"k": [
+[
+"≥ 1500 ml",
+"ilk drenaj: torakotomi"
+],
+[
+"≥ 200 ml/sa",
+"2-4 saat boyunca: cerrahi"
+],
+[
+"≥ 3 kot",
+"≥ 2 yerden: yelken göğüs"
+]
+],
+"ask": [
+"Grafiden önce eFAST",
+"Akciğer grafisi, stabilse sonra kontrastlı BT",
+"EKG ve troponin: kardiyak kontüzyon",
+"Kan gazı, cross-match, INR"
+],
+"pearl": "Yelken göğüste hipoksiyi hareket değil kontüzyon yapar. 24-48 saatte en üst düzeye çıkar.",
+"steps": [
+{
+"h": "Tansiyon: hipotansiyon, solunum sesi yok",
+"d": [],
+"n": "Orta aksiller hattın hemen önünde 4.-5. aralıktan parmak veya iğne (14G, 8 cm) dekompresyonu. Önce grafi yok."
+},
+{
+"h": "Hemotoraks: drene et",
+"d": [
+"%1 lidokain · en fazla 20 ml lokal, maks 4,5 mg/kg",
+"Sefazolin · 2 g IV, 3-5 dk'da, tek doz"
+],
+"n": "28-32 Fr tüp, 4.-5. aralık. Açmadan önce kan hazır olsun."
+},
+{
+"h": "< 3 saat kanamaya bağlı şok",
+"d": [
+"Traneksamik asit · 100 ml SF içinde 1 g IV, 10 dk'da",
+"Sonra traneksamik asit · 500 ml SF içinde 1 g IV, 8 saatte"
+],
+"n": "Litrelerce kristaloid değil, kan ürünleri."
+},
+{
+"h": "Ağrı kontrolü, yelken göğüs veya kot kırıkları",
+"d": [
+"Parasetamol · 6 saatte bir 1 g IV, 15 dk'da",
+"Morfin · 0,05-0,1 mg/kg yavaş IV",
+"Ketamin · 0,1-0,3 mg/kg IV, 15 dk'da"
+],
+"n": "Epidural, paravertebral veya serratus bloğunu erken iste."
+},
+{
+"h": "Analjeziye rağmen hipoksi",
+"d": [],
+"n": "Pnömotoraks drene edildikten sonra yüksek akımlı oksijen veya CPAP. Tükenirse veya PaO₂ < 60 mmHg ise entübe et."
+}
+],
+"warn": [
+"Drene edilmemiş pnömotoraksta pozitif basınç: tansiyon",
+"Masif hemotoraksta tüpü klemplemek",
+"Kontüze akciğerde sıvı yüklenmesi",
+"≥ 3 kot kırığı olan ≥ 65 yaş hastayı taburcu etmek"
+],
+"call": [
+"Masif hemotoraks, tamponad veya geniş mediasten → hemen göğüs cerrahisi",
+"Yelken göğüs veya ≥ 65 yaşta ≥ 3 kot → YBÜ"
+],
+"out": [
+"Tüp sonrası grafi",
+"Saatlik drenaj takibi",
+"Öksürme ve insentif spirometri"
+],
+"kw": [
+"kot kırığı",
+"göğüs tüpü",
+"tansiyon pnömotoraks",
+"akciğer kontüzyonu",
+"torakotomi"
+],
+"ref": "ATLS 11th ed. 2025, EAST, WTA"
+},
+{
+"id": "147",
+"sp": "trauma",
+"t": "Batın travması",
+"s": "Künt veya penetran batın yaralanması",
+"sev": "max",
+"k": [
+[
+"FAST +",
+"ve şok: laparotomi"
+],
+[
+"BT",
+"yalnızca hemodinamik stabilse"
+],
+[
+"Emniyet kemeri izi",
+"barsak yaralanmasından şüphelen"
+]
+],
+"ask": [
+"FAST, hasta değişirse tekrarla",
+"Stabilse IV kontrastlı BT",
+"Hemogram, laktat, lipaz, karaciğer testleri, cross-match",
+"Tam idrar tahlili ve hCG"
+],
+"pearl": "Negatif FAST barsak, retroperitoneal veya erken solid organ yaralanmasını dışlamaz.",
+"steps": [
+{
+"h": "Anstabil: şok",
+"d": [
+"Traneksamik asit · 100 ml SF içinde 1 g IV, 10 dk'da",
+"Sonra traneksamik asit · 500 ml SF içinde 1 g IV, 8 saatte"
+],
+"n": "Masif transfüzyon 1:1:1. Kafa travması yoksa sistolik 80-90 mmHg."
+},
+{
+"h": "Anstabil ve FAST pozitif",
+"d": [],
+"n": "Ameliyathane. BT yok, başka tetkik yok."
+},
+{
+"h": "Anstabil ve FAST negatif",
+"d": [],
+"n": "Toraks, pelvis, uzun kemiklere bak. FAST'i dakikalar içinde tekrarla."
+},
+{
+"h": "Penetran veya perforasyon şüphesi",
+"d": [
+"Seftriakson · 2 g IV, 30 dk'da",
+"Metronidazol · 500 mg IV, 30 dk'da"
+],
+"n": "İnsizyondan önce. Cerrahiden 24 saat sonra kes."
+},
+{
+"h": "Stabil solid organ yaralanması",
+"d": [
+"Morfin · 0,05-0,1 mg/kg yavaş IV"
+],
+"n": "Yatır, seri muayene, 6 saatte bir hemoglobin. Kontrast kaçağı: anjiyoembolizasyon."
+}
+],
+"warn": [
+"Saplanmış cismi ameliyathane dışında çıkarmak",
+"Normal ilk hemoglobini kanama yok saymak",
+"Muayeneyi maskelemesin diye analjezi vermemek",
+"Emniyet kemeri izi olanı tek normal BT ile gözlemsiz taburcu etmek"
+],
+"call": [
+"Peritonit, evisserasyon veya peritonu geçen ateşli silah yaralanması → laparotomi",
+"Şok var, cerrah yok → kan giderken hemen sevk"
+],
+"out": [
+"Seri batın muayenesi",
+"Hemoglobin ve laktat tekrarlandı",
+"Tetanoz güncel",
+"İdrar rengi kontrol edildi"
+],
+"kw": [
+"dalak rüptürü",
+"karaciğer laserasyonu",
+"bıçaklanma",
+"ateşli silah",
+"hemoperitoneum"
+],
+"ref": "ATLS 11th ed. 2025, WSES, EAST"
+},
+{
+"id": "148",
+"sp": "trauma",
+"t": "Anstabil pelvis kırığı",
+"s": "Yüksek enerjili travma, pelvik ağrı ve şok",
+"sev": "max",
+"k": [
+[
+"Trokanterler",
+"kemer seviyesi, iliak krestler değil"
+],
+[
+"Birkaç litre",
+"retroperitonda gizlenebilir"
+],
+[
+"1 muayene",
+"pelvise asla esnetme testi yapma"
+]
+],
+"ask": [
+"Resüsitasyon odasında pelvis grafisi",
+"FAST: batında da kanama var mı?",
+"Kan gazı, INR, fibrinojen, cross-match",
+"Perine, rektum, vajina, meatus: kan var mı?"
+],
+"pearl": "Şüphede, grafiden önce pelvisi kapat. Pelvik kemer ilk hemostatik ilaçtır.",
+"steps": [
+{
+"h": "Kapat",
+"d": [],
+"n": "Büyük trokanterler hizasında kemer veya çarşaf, dizler bitişik, ayaklar iç rotasyonda."
+},
+{
+"h": "Kanama < 3 saat",
+"d": [
+"Traneksamik asit · 100 ml SF içinde 1 g IV, 10 dk'da",
+"Sonra traneksamik asit · 500 ml SF içinde 1 g IV, 8 saatte",
+"%10 kalsiyum glukonat · 30 ml IV, 10 dk'da"
+],
+"n": "Masif transfüzyon 1:1:1. Kafa travması yoksa sistolik 80-90 mmHg."
+},
+{
+"h": "FAST pozitif ve anstabil",
+"d": [],
+"n": "Preperitoneal tamponlama ve eksternal fiksasyonla laparotomi."
+},
+{
+"h": "FAST negatif ve anstabil",
+"d": [],
+"n": "Preperitoneal tamponlama veya anjiyoembolizasyon, hangisi daha hızlıysa."
+},
+{
+"h": "Açık kırık: perineal, rektal veya vajinal yara",
+"d": [
+"Seftriakson · 2 g IV, 30 dk'da",
+"Metronidazol · 500 mg IV, 30 dk'da"
+],
+"n": "Tetanoz. Erken cerrahi değerlendirme."
+},
+{
+"h": "Ağrı",
+"d": [
+"Ketamin · 0,1-0,3 mg/kg IV, 15 dk'da",
+"Fentanil · 0,5-1 mcg/kg yavaş IV"
+]
+}
+],
+"warn": [
+"Kemerin iliak krestlere takılması: kapatmaz",
+"Tekrarlayan pelvis kompresyonu: pıhtıyı koparır",
+"Meatusta kan varken üretral sonda: önce üretrogram",
+"Kemer takılmadan hastayı çevirmek"
+],
+"call": [
+"Her anstabil pelvis → ortopedi, cerrahi ve girişimsel radyoloji birlikte",
+"Anjiyografi veya tamponlama yok → kemer takılı sevk"
+],
+"out": [
+"Distal nabızlar ve duyu",
+"Kemer altındaki cilt; 24 saat içinde çıkar",
+"Laktat ve hemoglobin tekrarlandı",
+"Vajinal ve rektal muayene kaydedildi"
+],
+"kw": [
+"pelvik halka",
+"open book kırığı",
+"pelvik kemer",
+"retroperitoneal hematom"
+],
+"ref": "ATLS 11th ed. 2025, WSES 2017"
+},
+{
+"id": "149",
+"sp": "trauma",
+"t": "Servikal omurga yaralanması",
+"s": "Ağrı, defisit veya bilinç değişikliğiyle boyun travması",
+"sev": "high",
+"k": [
+[
+"NEXUS 0/5",
+"< 65 yaşta görüntüleme yok"
+],
+[
+"BT",
+"ilk tetkik, grafi değil"
+],
+[
+"C3-C5",
+"diyafram risk altında"
+]
+],
+"ask": [
+"Herhangi bir NEXUS kriteri veya yaş ≥ 65 ise servikal BT",
+"Motor seviye, duyu seviyesi, perianal duyu",
+"Defisit varsa vital kapasite ve CO₂",
+"Defisit varsa veya BT açıklamıyorsa MR"
+],
+"pearl": "Bradikardi ve sıcak ciltle hipotansiyon nörojenik şoku düşündürür, ama önce kanamayı dışla.",
+"steps": [
+{
+"h": "NEXUS, beşi de yok",
+"d": [],
+"n": "Orta hat hassasiyeti, fokal defisit, uyanıklık değişikliği, intoksikasyon, dikkat dağıtan ağrılı yaralanma. Hiçbiri yoksa ve < 65 yaş: klinik olarak temizle."
+},
+{
+"h": "Hareketi kısıtla",
+"d": [],
+"n": "Boyunluk, baş blokları, elle hat stabilizasyonu. Sert tahtadan en kısa sürede al."
+},
+{
+"h": "Hava yolu",
+"d": [
+"Ketamin · 1-2 mg/kg IV",
+"Roküronyum · 1,2 mg/kg IV"
+],
+"n": "C5 üzeri tam yaralanma, vital kapasite < 15 ml/kg veya artan CO₂ varsa entübe et. Videolaringoskop."
+},
+{
+"h": "Nörojenik şok",
+"d": [
+"Noradrenalin · 0,05-0,5 mcg/kg/dk IV",
+"Atropin · 3-5 dk'da bir 1 mg IV, maks 3 mg"
+],
+"n": "Önce 500-1000 ml sıvı. 3-7 gün OAB ≥ 75-80 mmHg, maks 90-95. Noradrenalin: 250 ml %5 dekstroz içinde 8 mg (32 mcg/ml)."
+},
+{
+"h": "Ağrı",
+"d": [
+"Parasetamol · 6 saatte bir 1 g IV, 15 dk'da",
+"Morfin · 0,05-0,1 mg/kg yavaş IV"
+]
+}
+],
+"warn": [
+"Kanamayı dışlamadan şoku korda bağlamak",
+"Ankilozan spondilitte boyunluğu zorlamak: kendi pozisyonunu koru",
+"Yüksek doz metilprednizolon: rutin değil",
+"Erişkini yalnızca düz grafiyle temizlemek"
+],
+"call": [
+"Kırık, çıkık veya defisit → hemen omurga cerrahisi; dekompresyon ideali < 24 saat",
+"C5 veya üzeri seviye → YBÜ"
+],
+"out": [
+"Nörolojik muayene tekrarlandı, saati yazıldı",
+"Defisit varsa idrar sondası",
+"Bası noktaları korundu",
+"Omurganın geri kalanı görüntülendi"
+],
+"kw": [
+"boyun kırığı",
+"tetrapleji",
+"boyunluk",
+"nörojenik şok",
+"NEXUS"
+],
+"ref": "NEXUS, Canadian C-Spine Rule, AO Spine 2024"
+},
+{
+"id": "150",
+"sp": "trauma",
+"t": "Açık kırık",
+"s": "Yarayla ilişkili kırık",
+"sev": "high",
+"k": [
+[
+"< 1 saat",
+"ilk antibiyotik dozu"
+],
+[
+"< 24 saat",
+"cerrahi debridman"
+],
+[
+"2 g IV",
+"sefazolin; ≥ 120 kg ise 3 g"
+]
+],
+"ask": [
+"Redüksiyondan önce ve sonra nabız, duyu ve hareket",
+"Her iki eklemi içeren iki yönlü grafi",
+"Yaranın fotoğrafını çek, sonra kapat",
+"Redüksiyondan sonra nabız anormalse BT anjiyografi"
+],
+"pearl": "Kırık üzerindeki küçük yara, cerrah aksini kanıtlayana kadar açık kırıktır.",
+"steps": [
+{
+"h": "Hemen antibiyotik",
+"d": [
+"Sefazolin · 8 saatte bir 2 g IV, 3-5 dk'da"
+],
+"n": "Ağır penisilin veya sefalosporin alerjisi: klindamisin 8 saatte bir 900 mg IV, 30 dk'da."
+},
+{
+"h": "Büyük, ezilmiş veya çok kirli: Gustilo III",
+"d": [
+"Sefazolin yerine seftriakson · 24 saatte bir 2 g IV, 30 dk'da",
+"veya gentamisin ekle · 24 saatte bir 100 ml SF içinde 5 mg/kg IV, 30-60 dk'da"
+],
+"n": "Şokta veya böbrek yetmezliğinde gentamisinden kaçın."
+},
+{
+"h": "Toprak, çiftlik veya dışkı",
+"d": [
+"Metronidazol ekle · 8 saatte bir 500 mg IV, 30 dk'da"
+],
+"n": "Clostridium dahil anaeropları kapsar."
+},
+{
+"h": "Tetanoz",
+"d": [
+"Tetanoz aşısı · ≥ 5 yıl, < 3 doz veya bilinmiyorsa 0,5 ml IM",
+"Tetanoz immünoglobulini · < 3 doz veya bilinmiyorsa 250 IU IM"
+],
+"n": "Farklı bölgelere."
+},
+{
+"h": "Ağrı, redüksiyon ve kapatma",
+"d": [
+"Ketamin · 0,1-0,3 mg/kg IV, 15 dk'da"
+],
+"n": "Kaba kiri uzaklaştır, SF'li pansuman, hizala ve atelle."
+}
+],
+"warn": [
+"Grafi için antibiyotiği geciktirmek",
+"Acilde yarayı sondalamak veya yüksek basınçlı irrigasyon",
+"Yarayı tekrar tekrar açmak",
+"Yarayı acilde kapatmak"
+],
+"call": [
+"Hepsi → hemen ortopedi",
+"Hizalamadan sonra nabız yok veya kompartman sendromu → hemen ameliyathane"
+],
+"out": [
+"Atelden sonra nabız kaydedildi",
+"Antibiyotik saati yazıldı",
+"Kapatmadan 24 saat sonra kes; tip III'te maks 72 saat"
+],
+"kw": [
+"açık kırık",
+"Gustilo",
+"açıkta kemik",
+"tibia"
+],
+"ref": "ACS TQIP Orthopaedic Trauma, AAOS 2022, BOAST 4"
+},
+{
+"id": "151",
+"sp": "trauma",
+"t": "Yaşlıda kalça kırığı",
+"s": "Düşme, kasık ağrısı, kısa ve dış rotasyonda bacak",
+"sev": "high",
+"k": [
+[
+"< 24-48 saat",
+"cerrahi"
+],
+[
+"Sinir bloğu",
+"en iyi analjezik, opioidi azaltır"
+],
+[
+"2-10%",
+"ilk grafide gizli"
+]
+],
+"ask": [
+"Pelvis AP ve lateral kalça grafisi; negatifse ve yürüyemiyorsa MR veya BT",
+"EKG, hemogram, elektrolitler, kreatinin, INR",
+"Uzun süre yerde kaldıysa CK",
+"Hasta neden düştü? Senkop, sepsis, inme"
+],
+"pearl": "Yatakta geçen her saat deliryum, pnömoni ve bası yarası ekler. Hızlı düzelecek olanı düzelt; mükemmeli bekleme.",
+"steps": [
+{
+"h": "Gelişte ağrı",
+"d": [
+"Parasetamol · 6-8 saatte bir 1 g IV, 15 dk'da"
+],
+"n": "< 50 kg ise 15 mg/kg. Kırılgansa maksimum 3 g/gün."
+},
+{
+"h": "Fasya iliaka veya femoral blok",
+"d": [
+"%0,25 bupivakain · 30 ml (75 mg), maks 2 mg/kg"
+],
+"n": "USG eşliğinde, her 5 ml'de aspire et. 40 kg altında hacmi azalt. %20 lipid emülsiyonu el altında."
+},
+{
+"h": "Hâlâ ağrılı",
+"d": [
+"Morfin · 5-10 dk'da bir 1-2 mg IV, titre ederek"
+],
+"n": "Böbrek yetmezliği: fentanil 12,5-25 mcg IV."
+},
+{
+"h": "Sıvılar",
+"d": [
+"Ringer laktat · 250-500 ml IV, 1-2 saatte"
+],
+"n": "Akciğerleri yeniden değerlendir. Sonra aldığına göre."
+},
+{
+"h": "Cerrahiden önce",
+"d": [
+"Sefazolin · insizyondan önceki 60 dk içinde 2 g IV",
+"Enoksaparin · 24 saatte bir 40 mg SC"
+],
+"n": "Enoksaparin spinalden ≥ 12 saat önce. Klirens < 30 ml/dk ise 30 mg."
+}
+],
+"warn": [
+"Grafisi normal diye yürüyemeyen hastayı eve göndermek",
+"Kırılgan veya böbrek hastasında NSAİİ",
+"Hiçbir şeyi değiştirmeyecek EKO için cerrahiyi geciktirmek",
+"Ajitasyona benzodiazepin: daha çok deliryum"
+],
+"call": [
+"Hepsi → yatışta ortopedi ve geriatri",
+"Antikoagülan alıyor → bugün anesteziyle geri çevirme veya zamanlama planla"
+],
+"out": [
+"Havalı yatak, topuklar yataktan yukarıda",
+"Deliryum taraması (4AT)",
+"Son oral alım kaydedildi"
+],
+"kw": [
+"kalça kırığı",
+"femur boynu",
+"yaşlıda düşme",
+"fasya iliaka"
+],
+"ref": "AAOS 2021, NICE CG124"
+},
+{
+"id": "152",
+"sp": "trauma",
+"t": "Kompartman sendromu",
+"s": "Kırık, ezilme, alçı veya reperfüzyon sonrası şiddetli ekstremite ağrısı",
+"sev": "max",
+"k": [
+[
+"≤ 30 mmHg",
+"diyastolik eksi kompartman"
+],
+[
+"Pasif germe",
+"ağrısı: en erken bulgu"
+],
+[
+"< 6 saat",
+"fasyotomiye kadar"
+]
+],
+"ask": [
+"Klinik tanı: orantısız ağrı",
+"Sedatize veya şüpheli hastada kompartman basıncı",
+"CK, potasyum, kreatinin, idrar",
+"Yaralanma ve başlangıç saati"
+],
+"pearl": "Nabız çok geç döneme kadar alınır. Beş P'yi beklemek nekrozu beklemektir.",
+"steps": [
+{
+"h": "Her şeyi gevşet",
+"d": [],
+"n": "Alçıyı ve pamuğu cilde kadar aç, sargıları çıkar. Ekstremite kalp seviyesinde, yukarıda değil."
+},
+{
+"h": "Perfüzyonu düzelt",
+"d": [
+"%0,9 NaCl · 500 ml IV, 15-30 dk'da"
+],
+"n": "Hipotansiyonu düzelt: perfüzyon basıncını düşürür. Oksijen."
+},
+{
+"h": "Ağrı",
+"d": [
+"Morfin · 0,05-0,1 mg/kg yavaş IV"
+],
+"n": "Artan opioid ihtiyacı bir bulgudur, kapris değil."
+},
+{
+"h": "30 dk'da düzelmiyor veya delta ≤ 30 mmHg",
+"d": [],
+"n": "Tüm kompartmanlara fasyotomi. Delta = diyastolik basınç eksi kompartman basıncı."
+},
+{
+"h": "CK > 5000 U/L veya koyu idrar",
+"d": [
+"%0,9 NaCl · başlangıçta 500-1000 ml/sa IV"
+],
+"n": "Hedef idrar 200-300 ml/sa. İdrar çıkışı yoksa azalt."
+},
+{
+"h": "K⁺ ≥ 6,5 mEq/L veya EKG değişikliği",
+"d": [
+"%10 kalsiyum glukonat · 30 ml IV, 5-10 dk'da"
+],
+"n": "Sonra hiperkalemi gibi tedavi et."
+}
+],
+"warn": [
+"Nabız var diye dışlamak",
+"Cerraha haber vermeden sinir bloğu: ağrıyı maskeler",
+"Buz veya elevasyon: perfüzyon azalır",
+"Semptomlar sürerken tek normal basınca güvenmek"
+],
+"call": [
+"Yalnızca şüphe → hemen hasta başına ortopedi veya damar cerrahı",
+"Başvuru > 24-48 saat → cerrah karar verir: fasyotomi zarar verebilir"
+],
+"out": [
+"Pasif germe ağrısı saatlik kaydedildi",
+"Birinci parmak aralığında duyu",
+"6 saatte bir CK ve K⁺",
+"Aç"
+],
+"kw": [
+"sıkı alçı",
+"tibia kırığı",
+"ezilme yaralanması",
+"fasyotomi",
+"rabdomiyoliz"
+],
+"ref": "BOAST 2016, AAOS 2018"
+},
+{
+"id": "153",
+"sp": "trauma",
+"t": "Omuz çıkığı",
+"s": "Düşme veya nöbet sonrası deforme, ağrılı omuz",
+"sev": "mod",
+"k": [
+[
+"95%",
+"anteriordur"
+],
+[
+"Aksiller sinir",
+"önce ve sonra test et"
+],
+[
+"Ampul bulgusu",
+"posterior: nöbet, elektrik"
+]
+],
+"ask": [
+"AP ve aksiller veya skapular Y grafi",
+"Deltoid üzerinde duyu, radial nabız",
+"İlk çıkık mı? Yaralanmadan geçen süre",
+"Humerus boynunda kırık?"
+],
+"pearl": "En iyi teknik yavaş olandır: gevşemiş hasta, sabit traksiyon, güç yok.",
+"steps": [
+{
+"h": "Analjezi",
+"d": [
+"%1 lidokain · 20 ml (200 mg) intraartiküler, maks 4,5 mg/kg"
+],
+"n": "Lateralden, akromionun 2 cm altından. Aspire et, 30 sn'de ver, 15 dk bekle."
+},
+{
+"h": "Başarısızsa: sedasyon",
+"d": [
+"Propofol · 0,5-1 mg/kg IV, 1-2 dk'da, sonra 0,25-0,5 mg/kg",
+"veya ketamin · 1 mg/kg IV, 1-2 dk'da"
+],
+"n": "Yaşlıda daha düşük doz. Monitör, oksijen, kapnografi, ikinci hekim."
+},
+{
+"h": "Anterioru redükte et",
+"d": [],
+"n": "Dış rotasyon, Cunningham, skapular manipülasyon veya traksiyon-kontrtraksiyon."
+},
+{
+"h": "Posterioru redükte et",
+"d": [],
+"n": "Ortopediyle: aksiyel traksiyon ve nazik dış rotasyon."
+},
+{
+"h": "Sonra",
+"d": [
+"İbuprofen · 8 saatte bir 400 mg PO",
+"Parasetamol · 6-8 saatte bir 1 g PO, maks 4 g/gün"
+],
+"n": "1-3 hafta kol askısı, sonra fizyoterapi."
+}
+],
+"warn": [
+"Humerus boyun kırığı varken redüksiyon: kırığı kaydırır",
+"Zorlayarak Hipokrat veya Kocher yöntemi: kırık, sinir hasarı",
+"Yalnızca AP ile posterior çıkığı atlamak",
+"Redüksiyondan önce sinir muayenesini kaydetmemek"
+],
+"call": [
+"Kırıklı çıkık, > 3 hafta veya 2 başarısız deneme → ortopedi",
+"Nabız yok veya el soğuk → hemen damar cerrahisi"
+],
+"out": [
+"Redüksiyondan sonra grafi",
+"Deltoid duyusu ve nabız tekrarlandı",
+"Sedasyondan sonra tam uyanık",
+"Yaş > 40: 1-2 haftada rotator manşeti kontrol et"
+],
+"kw": [
+"omuz çıkması",
+"luksasyon",
+"nöbet",
+"Hill-Sachs",
+"Bankart"
+],
+"ref": "ACEP procedural sedation 2014, BESS/BOA"
+},
+{
+"id": "154",
+"sp": "trauma",
+"t": "Yaralar: kapatma, antibiyotik ve tetanoz",
+"s": "Laserasyonlar ve delici yaralar",
+"sev": "mod",
+"k": [
+[
+"Antibiyotik yok",
+"basit temiz yarada"
+],
+[
+"≥ 5 yıl",
+"kirli yara: aşıla"
+],
+[
+"250 IU IM",
+"tetanoz immünoglobulini"
+]
+],
+"ask": [
+"Mekanizma, saat, yabancı cisim, meslek, dominant el",
+"Anesteziden önce duyu, tendonlar ve perfüzyon",
+"Cam, metal varsa veya eklem üzerindeyse grafi",
+"Tetanoz dozları: kaç doz, ne zaman"
+],
+"pearl": "İrrigasyon her antibiyotikten daha çok enfeksiyon önler: cm başına 50-100 ml. Musluk suyu yeterli.",
+"steps": [
+{
+"h": "Uyuştur",
+"d": [
+"%1 lidokain · maks 4,5 mg/kg (300 mg)",
+"Adrenalinli · maks 7 mg/kg (500 mg)"
+],
+"n": "%1 = 10 mg/ml. Yara kenarlarından yavaşça infiltre et."
+},
+{
+"h": "Kapat veya açık bırak",
+"d": [],
+"n": "Temizse ve < 12-18 saat ise kapat; yüzde 24 saate kadar. Enfekte, devitalize veya derin delici yarayı açık bırak."
+},
+{
+"h": "Antibiyotik EVET",
+"d": [
+"Sefaleksin · 3-5 gün 6 saatte bir 500 mg PO"
+],
+"n": "Ağır kontaminasyon, ezilme, açıkta tendon, eklem veya kıkırdak, immünsüpresyon. Isırıklar: ısırık kartına bak. Diğerlerinde HAYIR."
+},
+{
+"h": "Tetanoz, temiz küçük yara",
+"d": [
+"Tetanoz aşısı · ≥ 10 yıl, < 3 doz veya bilinmiyorsa 0,5 ml IM"
+],
+"n": "İmmünoglobulin yok."
+},
+{
+"h": "Tetanoz, kirli veya derin yara",
+"d": [
+"Tetanoz aşısı · ≥ 5 yıl, < 3 doz veya bilinmiyorsa 0,5 ml IM",
+"Tetanoz immünoglobulini · < 3 doz veya bilinmiyorsa 250 IU IM"
+],
+"n": "Aşıdan farklı bölgeye."
+}
+],
+"warn": [
+"Duyuyu anesteziden sonra test etmek",
+"Camı atlamak: her zaman grafi",
+"Ekleme girişi dışlamadan eklem üzerini sütüre etmek",
+"İrrigasyon yerine antibiyotik"
+],
+"call": [
+"Tendon, sinir, eklem, damar, göz kapağı kenarı → cerrah",
+"Yüksek basınçlı enjeksiyon yaralanması, küçücük olsa bile → hemen el cerrahisi"
+],
+"out": [
+"Fonksiyon kaydedildi",
+"Sütür alma: yüz 5, saçlı deri 7-10, gövde 10, ekstremite 10-14 gün",
+"Enfeksiyon bulguları anlatıldı",
+"Aşı kartı güncellendi"
+],
+"kw": [
+"kesik",
+"dikiş",
+"laserasyon",
+"tetanoz aşısı",
+"çivi batması"
+],
+"ref": "CDC tetanus guidance, ACEP, WHO"
+},
+{
+"id": "155",
+"sp": "trauma",
+"t": "Hayvan ve insan ısırıkları",
+"s": "Dişle oluşan her cilt bütünlüğü bozulması",
+"sev": "mod",
+"k": [
+[
+"875/125 mg",
+"amoksisilin-klavulanat"
+],
+[
+"20 IU/kg",
+"kuduz immünoglobulini"
+],
+[
+"15 dk",
+"su ve sabunla yıkama"
+]
+],
+"ask": [
+"Hayvan, sahibi, aşısı, kışkırtılmış mı",
+"El, eklem veya tendon tutulumu?",
+"Grafi: el ısırığı, kedi ısırığı, diş parçası",
+"Tetanoz, dalak, immünsüpresyon, karaciğer hastalığı"
+],
+"pearl": "Yumruk kavgası sonrası kesik eklem üstü, aksi kanıtlanana kadar ekleme girmiş insan ısırığıdır.",
+"steps": [
+{
+"h": "Yıka",
+"d": [
+"Povidon iyot · yıkamadan sonra topikal"
+],
+"n": "15 dk, sonra irrige et. Ölü dokuyu debride et."
+},
+{
+"h": "Kapatmalı mı?",
+"d": [],
+"n": "Yüz: evet, irrigasyondan sonra. El, delici, kedi, insan veya > 12 saat: açık bırak."
+},
+{
+"h": "Antibiyotik EVET: kedi, insan, el, yüz, delici, sütüre edilmiş, immünsüprese",
+"d": [
+"Amoksisilin-klavulanat · 3-5 gün 12 saatte bir 875/125 mg PO"
+],
+"n": "Alerji: doksisiklin 12 saatte bir 100 mg ve metronidazol 8 saatte bir 500 mg PO. Yüzeyel köpek ısırığı: HAYIR."
+},
+{
+"h": "Enfekte olmuş veya derin el yarası",
+"d": [
+"Ampisilin-sulbaktam · 6 saatte bir 100 ml SF içinde 3 g IV, 30 dk'da"
+],
+"n": "Kültür ve cerrahi yıkama."
+},
+{
+"h": "Kuduz riski",
+"d": [
+"Kuduz aşısı · 0, 3, 7, 14. günlerde 1 doz IM deltoid",
+"Kuduz immünoglobulini · yara içine ve çevresine 20 IU/kg"
+],
+"n": "At kaynaklı: 40 IU/kg. Aşının 7. gününden sonra verme. İmmünsüprese: 28. gün de. Önceden aşılı: 0 ve 3. gün, immünoglobulin yok."
+},
+{
+"h": "Tetanoz",
+"d": [
+"Tetanoz aşısı · ≥ 5 yıl, < 3 doz veya bilinmiyorsa 0,5 ml IM"
+],
+"n": "< 3 doz veya bilinmiyor: immünoglobulin 250 IU IM ekle."
+}
+],
+"warn": [
+"Tek başına sefaleksin: Pasteurella ve Eikenella'yı kapsamaz",
+"Kuduz aşısını kalçaya yapmak",
+"Yarasa: görünür yara olmasa da aşıla",
+"İnsan ısırığı: hepatit B ve HIV'i değerlendirmemek"
+],
+"call": [
+"Eklem, tendon veya yayılan el enfeksiyonu → hemen el cerrahisi",
+"Köpek ısırığı sonrası ateş veya şok, dalak yok → YBÜ"
+],
+"out": [
+"24-48 saatte kontrol",
+"Köpek veya kedi ise hayvan 10 gün gözlendi",
+"Aşı tarihleri yazıldı"
+],
+"kw": [
+"köpek ısırığı",
+"kedi ısırığı",
+"yumruk ısırığı",
+"kuduz",
+"yumruk yaralanması"
+],
+"ref": "IDSA 2014, CDC rabies PEP, WHO 2018"
+},
+{
+"id": "156",
+"sp": "trauma",
+"t": "Majör yanıklar",
+"s": "Vücut yüzeyinin ≥ %20'sinde ikinci veya üçüncü derece yanık ya da hava yolu yanığı",
+"sev": "max",
+"k": [
+[
+"2 ml/kg/%",
+"24 saatte Ringer"
+],
+[
+"8 saat",
+"yarısı, yanık anından sayılır"
+],
+[
+"0,5 ml/kg/sa",
+"idrar hedefi"
+]
+],
+"ask": [
+"Yanık %: dokuzlar kuralı, birinci dereceyi sayma",
+"Yanık saati, kilo, kapalı alan",
+"Karboksihemoglobinli kan gazı, laktat",
+"Elektrik yanığıysa CK, K⁺ ve EKG"
+],
+"pearl": "Formül yalnızca başlangıç hızını belirler. İlk saatten itibaren idrar çıkışı yönetir.",
+"steps": [
+{
+"h": "Hava yolu ve oksijen",
+"d": [
+"Oksijen · geri solumasız maskeyle %100"
+],
+"n": "Ses kısıklığı, stridor, ağız içi yanığı veya derin yüz yanığı: erken entübe et, tüp ≥ 8 mm."
+},
+{
+"h": "Sıvılar",
+"d": [
+"Ringer laktat · 24 saatte 2 ml × kg × yanık % IV"
+],
+"n": "80 kg, %30: 4800 ml; ilk 8 saat 300 ml/sa. Yüksek voltaj elektrik: 4 ml."
+},
+{
+"h": "Her saat ayarla",
+"d": [],
+"n": "İdrar 0,5 ml/kg/sa (koyu idrarlı elektrik yanığında 75-100 ml/sa). Hızı %20-25 değiştir."
+},
+{
+"h": "Duman ve koma, şok veya laktat ≥ 8-10 mmol/L",
+"d": [
+"Hidroksokobalamin · 200 ml SF içinde 5 g IV, 15 dk'da"
+],
+"n": "Siyanür. 5 g tekrarlanabilir."
+},
+{
+"h": "Ağrı",
+"d": [
+"Morfin · 0,05-0,1 mg/kg yavaş IV, titre ederek",
+"Ketamin · 0,1-0,3 mg/kg IV, 15 dk'da"
+],
+"n": "Yalnızca IV, asla IM değil."
+},
+{
+"h": "Yara",
+"d": [
+"Tetanoz aşısı · ≥ 5 yıl, < 3 doz veya bilinmiyorsa 0,5 ml IM"
+],
+"n": "İlk 3 saat içinde 20 dk akan suyla soğut, sonra temiz ve kuru ört, sıcak tut. < 3 doz veya bilinmiyor: immünoglobulin 250 IU IM ekle."
+}
+],
+"warn": [
+"Profilaktik sistemik antibiyotik: hayır",
+"Buz: yanığı derinleştirir, hipotermi",
+"Eritemi saymak: sıvı yüklenmesi",
+"Normal SpO₂'yi karbonmonoksit yok saymak"
+],
+"call": [
+"≥ %10 kısmi kalınlık, her tam kalınlık, yüz, eller, genital, eklemler, inhalasyon, elektrik, kimyasal → yanık merkezi",
+"Nabız yok veya ventilasyon kötü çepeçevre yanık → hemen eskarotomi"
+],
+"out": [
+"Sondayla saatlik idrar",
+"Yüzükler ve giysiler çıkarıldı",
+"Saatlik distal nabızlar"
+],
+"kw": [
+"yangın",
+"haşlanma",
+"Parkland",
+"duman inhalasyonu",
+"elektrik yanığı"
+],
+"ref": "American Burn Association 2023, ABLS, ATLS 11th ed. 2025"
+},
+{
+"id": "157",
+"sp": "trauma",
+"t": "Sıcak çarpması",
+"s": "Bilinç değişikliğiyle kor ısı > 40 °C",
+"sev": "max",
+"k": [
+[
+"> 40 °C",
+"rektal ve konfüzyon"
+],
+[
+"< 30 dk",
+"39 °C altına indir"
+],
+[
+"39 °C",
+"aktif soğutmayı durdur"
+]
+],
+"ask": [
+"Rektal veya özofageal ısı",
+"Kan şekeri, Na⁺, K⁺, kan gazı, laktat",
+"CK, kreatinin, karaciğer testleri, INR",
+"EKG; düzelmezse BT veya lomber ponksiyon"
+],
+"pearl": "Önce soğut, sonra taşı ve araştır. Terleme dışlatmaz.",
+"steps": [
+{
+"h": "Hava yolu, kan şekeri, soy",
+"d": [
+"Düşükse: %50 dekstroz · 50 ml (25 g) IV, 3-5 dk'da"
+],
+"n": "Hava yolunu koruyamıyorsa entübe et: K⁺ veya CK yüksek olabilir, roküronyum ver, süksinilkolin değil."
+},
+{
+"h": "Soğut: genç, eforla ilişkili",
+"d": [],
+"n": "Boyna kadar buzlu veya soğuk suya daldır, suyu karıştır."
+},
+{
+"h": "Soğut: yaşlı veya küvet yok",
+"d": [],
+"n": "Ilık su püskürtme ve vantilatör, boyun, koltuk altı ve kasıklara buz, ıslak çarşafları sık değiştir."
+},
+{
+"h": "Sıvılar",
+"d": [
+"Ringer laktat veya SF · 500 ml IV, 15 dk'da"
+],
+"n": "Yanıta göre tekrarla, ilk saatte genelde 1-2 L. Yaşlıda daha az."
+},
+{
+"h": "Titreme, ajitasyon veya nöbet",
+"d": [
+"Midazolam · 2-2,5 mg IV, 2 dk'da, 5 dk'da bir tekrarla",
+"Nöbet: lorazepam · 4 mg IV, 2 dk'da"
+],
+"n": "Solunumu izle."
+},
+{
+"h": "39 °C'de",
+"d": [],
+"n": "Durdur, kurula, izle: hem aşırı soğuma hem yeniden yükselme olur."
+}
+],
+"warn": [
+"Parasetamol, aspirin veya NSAİİ: burada yararsız ve toksik",
+"Dantrolen: önerilmez",
+"Koltuk altı veya kulak termometresi: düşük ölçer",
+"Ateşli hastada sıcağı varsaymak: sepsis, serotonin sendromunu düşün"
+],
+"call": [
+"Hepsi → YBÜ veya monitörlü yatak",
+"Yükselen INR, transaminaz, CK veya anüri → YBÜ ve erken sevk"
+],
+"out": [
+"5 dk'da bir kor ısı, sonra saatlik",
+"12-24. saatte CK, karaciğer testleri ve INR",
+"İdrar > 0,5 ml/kg/sa",
+"İlaç listesi: antikolinerjikler, diüretikler"
+],
+"kw": [
+"hipertermi",
+"sıcakta bayılma",
+"sıcak hava dalgası",
+"maraton",
+"egzersize bağlı"
+],
+"ref": "SCCM 2025, Wilderness Medical Society 2024"
+}
+]

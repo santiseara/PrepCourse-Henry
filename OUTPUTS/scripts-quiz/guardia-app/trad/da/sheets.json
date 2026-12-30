@@ -1,0 +1,795 @@
+[
+{
+"id": "h01",
+"t": "Brystsmerter, lav risiko",
+"sp": "cardio",
+"orders": [
+"Kost: fastende til anden troponin, derefter let kost",
+"Monitorering: kontinuerligt EKG, BT og SpO2. Gentag 12-aflednings-EKG efter 1 time, 3 timer og ved nye smerter",
+"I.v.-adgang: PVK med prop",
+"Acetylsalicylsyre · 300 mg tygget · p.o. · enkeltdosis, medmindre allergi eller aktiv blødning",
+"Paracetamol · 1 g · p.o. · hver 8. time ved brystvægssmerter",
+"Blodprøver: højsensitiv troponin til tiden 0 og 1-3 timer, hæmatologi, kreatinin, elektrolytter, glukose",
+"Billeddiagnostik: røntgen af thorax",
+"HEART-score efter endt observation: ___ point",
+"Tilkald mig ved: nye smerter, ST-ændring, positiv troponin, systolisk BT < 100 eller > 180 mmHg, puls < 50 eller > 110/min"
+],
+"discharge": [
+"Diagnose: brystsmerter, lav risiko for akut koronart syndrom. HEART-score ___",
+"Det er gjort: ___ EKG'er og ___ troponiner, ingen tegn på blodprop i hjertet. Røntgen af brystkassen: ___",
+"Behandling derhjemme: paracetamol 1 g hver 8. time ved smerter, i ___ dage. Fortsæt med din vanlige medicin",
+"Lad være med at ryge. Undgå hård fysisk aktivitet indtil kontrolbesøget",
+"Kom tilbage med det samme, hvis: smerterne vender tilbage og varer mere end 10 minutter, breder sig til arm, kæbe eller ryg, eller følges af svedeture, åndenød eller besvimelse",
+"Kontrol: egen læge eller kardiolog om ___ dage (helst inden for 14). Tag brevet og dine EKG'er med"
+],
+"card": "001"
+},
+{
+"id": "h02",
+"t": "AFLI med hurtig ventrikelfrekvens, stabil",
+"sp": "cardio",
+"orders": [
+"Kost: let kost, hvis DC-konvertering ikke er planlagt, ellers fastende",
+"Monitorering: kontinuerligt EKG, BT hver 15. min i 1 time, derefter hver time. Mål for hvilefrekvens < 110/min",
+"I.v.-adgang: ét PVK",
+"Metoprolol · 5 mg · langsomt i.v. over 2 min · kan gentages hver 5. min, højst 15 mg. Ikke ved akut hjerteinsufficiens, aktiv astma eller præexcitation",
+"Hvis betablokker er kontraindiceret og EF > 40 %: diltiazem · 0,25 mg/kg · i.v. over 2 min · én gang, anden dosis 0,35 mg/kg efter 15 min. Aldrig ved præexcitation eller sammen med i.v. betablokker",
+"Derefter, hvis betablokker ikke er kontraindiceret: metoprololtartrat · 25-50 mg · p.o. · hver 12. time",
+"Apixaban · 5 mg · p.o. · hver 12. time, hvis risikoen for apopleksi tilsiger det. 2,5 mg ved to af: alder ≥ 80, vægt ≤ 60 kg, kreatinin ≥ 1,5 mg/dl [133 mikromol/l]. Ikke ved mekanisk klap eller moderat til svær mitralstenose: warfarin",
+"Blodprøver: kalium, magnesium, kreatinin, hæmatologi, thyroideatal, INR. Troponin ved brystsmerter eller iskæmi på EKG",
+"Tilkald mig ved: systolisk BT < 100 mmHg, brystsmerter, dyspnø, frekvens > 130 eller < 50/min, bredt QRS"
+],
+"discharge": [
+"Diagnose: atrieflimren med hurtig puls. Begyndt: ___. CHA2DS2-VASc ___",
+"Det er gjort: EKG, blodprøver og medicin til at sænke pulsen. Puls ved udskrivelsen: ___ pr. minut",
+"Behandling derhjemme: metoprolol ___ mg hver 12. time",
+"Blodfortyndende medicin: ___, dosis ___, hver ___ time. Spring ikke doser over, og stop ikke på egen hånd. Undgå ibuprofen og lignende medicin",
+"Kom tilbage med det samme, hvis: du får lammelse i ansigt, arm eller ben, talebesvær, brystsmerter, besvimelse, åndenød, sort afføring eller en blødning, der ikke stopper",
+"Kontrol: kardiolog om ___ dage (helst 7-10) med ekkokardiografi"
+],
+"card": "006"
+},
+{
+"id": "h03",
+"t": "Svært forhøjet blodtryk uden organpåvirkning",
+"sp": "cardio",
+"orders": [
+"Kost: saltfattig",
+"Aktivitet: roligt rum, siddende, i 30 min. Gentag derefter BT på begge arme med korrekt manchetstørrelse",
+"Monitorering: BT hver 30. min, 3 gange. Kontinuerlig monitorering ikke nødvendig",
+"I.v.-adgang: ikke nødvendig",
+"Først: behandl smerter, angst, urinretention eller abstinenser",
+"Hvis vanlig medicin er glemt: giv den vanlige dosis nu, p.o.",
+"Hvis ubehandlet og usikker opfølgning: amlodipin · 5 mg · p.o. · én gang dagligt. Brug ikke hurtigtvirkende i.v. midler eller sublingual nifedipin",
+"Undersøgelser: EKG, kreatinin, kalium, urinstix, hvis ikke taget for nylig. Graviditetstest, hvis graviditet er mulig",
+"Tilkald mig ved: hovedpine med konfusion, synstab, brystsmerter, dyspnø, neurologiske udfald"
+],
+"discharge": [
+"Diagnose: forhøjet blodtryk uden organskade. Første BT ___ / ___, ved udskrivelsen ___ / ___",
+"Det er gjort: undersøgelse, EKG og ___. Der er ikke fundet skade på hjerne, hjerte eller nyrer",
+"Behandling derhjemme: ___ mg ___ én gang dagligt på samme tidspunkt hver dag. Stop ikke, fordi du har det godt",
+"Mål dit blodtryk i hvile én gang dagligt, og skriv det ned. Et højt tal uden symptomer er ikke en nødsituation",
+"Kom tilbage med det samme, hvis: du får brystsmerter, åndenød, pludselig kraftig hovedpine, synstab, forvirring eller lammelse i ansigt, arm eller ben",
+"Kontrol: egen læge om ___ dage (helst inden for 7) til justering af behandlingen"
+],
+"card": "016"
+},
+{
+"id": "h04",
+"t": "Vasovagal synkope, lav risiko",
+"sp": "cardio",
+"orders": [
+"Kost: normal, 500 ml væske p.o. nu",
+"Monitorering: EKG-overvågning i 2 timer, værdier hver 30. min",
+"BT og puls liggende og efter 1 og 3 min stående: ___",
+"I.v.-adgang: kun hvis patienten ikke kan drikke",
+"Hvis dehydreret og ikke kan drikke: NaCl 0,9 % · 500 ml · i.v. · over 30-60 min, én gang",
+"Undersøgelser: 12-aflednings-EKG, blodsukker, graviditetstest hvis graviditet er mulig, hæmoglobin ved mistanke om blødning",
+"Gennemgå EKG for: langt QT, blok, præexcitation, Brugada-mønster, hypertrofi, iskæmi",
+"Undersøg for skader efter faldet. Ved hovedtraume: brug CT-reglen",
+"Tilkald mig ved: ny synkope, puls < 45 eller > 120/min, systolisk BT < 90 mmHg, brystsmerter, dyspnø, mave- eller rygsmerter"
+],
+"discharge": [
+"Diagnose: vasovagal synkope (almindelig besvimelse)",
+"Det er gjort: undersøgelse, EKG og blodsukker. Der er ikke fundet tegn på hjerteproblemer",
+"Behandling derhjemme: ingen medicin. Drik ca. 2 liter væske om dagen, medmindre du har en hjerte- eller nyresygdom. Rejs dig langsomt",
+"Hvis du bliver svimmel, varm eller svedende: læg dig straks ned med benene op, eller sæt dig, kryds benene og spænd dem",
+"Kom tilbage med det samme, hvis: du besvimer under anstrengelse eller liggende, uden varsel, med brystsmerter eller hjertebanken, eller hvis du kommer til skade",
+"Kør ikke bil, før du har fået at vide, at det er sikkert. Følg de gældende regler",
+"Kontrol: egen læge om ___ dage"
+],
+"card": "019"
+},
+{
+"id": "h05",
+"t": "Akut hjerteinsufficiens, stabiliseret, indlagt",
+"sp": "cardio",
+"orders": [
+"Kost: saltfattig. Væske p.o.: ___ l pr. døgn",
+"Lejring: siddende i 45°. Daglig vægt og nøje væskeregnskab",
+"Monitorering: kontinuerligt EKG og SpO2, BT hver time i 6 timer, derefter hver 4. time. SpO2-mål 92-96 % (88-92 % ved risiko for hyperkapni)",
+"I.v.-adgang: PVK med prop, ingen vedligeholdelsesvæske",
+"Furosemid · 40 mg hvis ikke i diuretikabehandling, ellers 1-2 gange den vanlige p.o. døgndosis · i.v. · hver 12. time. Ved diurese < 100 ml/h de første 6 timer fordobles dosis",
+"Enoxaparin · 40 mg · s.c. · hver 24. time (20-30 mg efter lokal instruks ved kreatininclearance < 30 ml/min)",
+"Fortsæt vanlig betablokker, medmindre shock eller bradykardi. Ingen NSAID",
+"Blodprøver: natriuretisk peptid, troponin, kreatinin, natrium, kalium nu. Gentag kreatinin og elektrolytter hver 24. time",
+"Undersøgelser: EKG, røntgen af thorax eller lungeultralyd, ekkokardiografi inden for 48 timer",
+"Tilkald mig ved: systolisk BT < 90 mmHg, SpO2 < 90 %, respirationsfrekvens > 25/min, diurese < 50 ml/h, kalium < 3,5 eller > 5,5 mEq/l"
+],
+"discharge": [
+"Diagnose: akut hjertesvigt. Årsag: ___. Pumpefunktion (EF) ___ %",
+"Det er gjort: vanddrivende medicin, ilt og ___. Vægt ved udskrivelsen: ___ kg",
+"Behandling derhjemme: furosemid ___ mg hver ___ time. Anden medicin: ___",
+"Vej dig hver morgen. Spis uden at tilsætte salt. Tag ikke ibuprofen, diclofenac eller naproxen",
+"Kom tilbage med det samme, hvis: du ikke kan trække vejret liggende, vågner med åndenød, får brystsmerter eller besvimer",
+"Ring til din læge, hvis: du tager mere end 2 kg på i løbet af 3 dage, eller dine ben hæver",
+"Kontrol: kardiolog om ___ dage (helst inden for 7) med kreatinin og kalium"
+],
+"card": "014"
+},
+{
+"id": "h06",
+"t": "Astmaanfald med godt respons",
+"sp": "pneumo",
+"orders": [
+"Kost: normal, væske p.o.",
+"Lejring: siddende. Ilt til SpO2 93-95 %",
+"Monitorering: kontinuerlig SpO2, puls og respirationsfrekvens hver 20. min den første time, peakflow før behandling og efter 1 time",
+"I.v.-adgang: kun ved svært anfald eller manglende bedring",
+"Salbutamol · 4-10 pust med spacer, eller 2,5-5 mg på forstøver · inhalation · hver 20. min i 1 time, derefter hver 1.-4. time",
+"Ipratropium · 0,5 mg på forstøver · inhalation · hver 20. min, 3 doser, ved svært anfald",
+"Prednison · 50 mg · p.o. · én gang dagligt i 5-7 dage, første dosis inden for 1 time",
+"Ved svært anfald uden respons efter 1 time: magnesiumsulfat · 2 g i 100 ml NaCl 0,9 % · i.v. · over 20 min, én gang",
+"Røntgen af thorax kun ved feber, ensidige fund eller dårligt respons. Ingen sedativa. Ingen rutinemæssig antibiotika",
+"Tilkald mig ved: døsighed, silent chest, SpO2 < 92 % med ilt, respirationsfrekvens > 30/min, normal eller høj PaCO2"
+],
+"discharge": [
+"Diagnose: astmaanfald. Peakflow ved udskrivelsen ___ % af forventet. SpO2 ___ % uden ilt",
+"Det er gjort: luftvejsudvidende medicin til inhalation og binyrebarkhormon, med bedring efter ___ timers observation",
+"Behandling derhjemme: prednison 50 mg hver morgen i yderligere ___ dage (5-7 i alt). Det skal ikke trappes ned",
+"Daglig inhalator: ___ (skal indeholde inhalationssteroid), ___ pust hver ___ time, også når du har det godt. Inhalationsteknik gennemgået: ___",
+"Anfaldsmedicin: ___, kun når du har symptomer",
+"Kom tilbage med det samme, hvis: du har brug for anfaldsmedicin oftere end hver 4. time, ikke kan tale i hele sætninger, eller dine læber bliver blå",
+"Kontrol: egen læge om 2-7 dage. Lad være med at ryge, og undgå ___"
+],
+"card": "021"
+},
+{
+"id": "h07",
+"t": "KOL-exacerbation, moderat",
+"sp": "pneumo",
+"orders": [
+"Kost: normal, små måltider",
+"Ilt på Venturimaske 24-28 % eller næsekateter 1-2 l/min. SpO2-mål 88-92 %",
+"Monitorering: kontinuerlig SpO2, respirationsfrekvens og bevidsthed hver 30. min i 2 timer, derefter hver 4. time",
+"I.v.-adgang: PVK med prop",
+"Salbutamol · 2,5-5 mg på luftdrevet forstøver · inhalation · hver 4. time, og hver 20.-30. min i starten ved behov",
+"Ipratropium · 0,5 mg på forstøver · inhalation · hver 6. time",
+"Prednison · 40 mg · p.o. · én gang dagligt i 5 dage",
+"Ved mere purulent ekspektorat: amoxicillin-clavulansyre · 875/125 mg · p.o. · hver 12. time i 5 dage. Penicillinallergi: doxycyclin · 100 mg · p.o. · hver 12. time i 5 dage",
+"Undersøgelser: arteriel eller venøs blodgas, røntgen af thorax, EKG, hæmatologi, kreatinin, elektrolytter. Gentag gas 30-60 min efter ændring af ilt",
+"Tilkald mig ved: døsighed, pH < 7,35 med PaCO2 > 45 mmHg, respirationsfrekvens > 25/min efter behandling, SpO2 < 88 %"
+],
+"discharge": [
+"Diagnose: forværring af KOL. SpO2 ved udskrivelsen ___ % med ___",
+"Det er gjort: luftvejsudvidende medicin til inhalation, binyrebarkhormon og ___. Røntgen af brystkassen: ___",
+"Behandling derhjemme: prednison 40 mg hver morgen til og med ___ (5 dage i alt). Antibiotika: ___ til og med ___",
+"Inhalatorer: ___, ___ pust hver ___ time. Anfaldsmedicin: ___ pust hver 4.-6. time ved åndenød. Teknik gennemgået: ___",
+"Kom tilbage med det samme, hvis: du får mere åndenød, bliver søvnig eller forvirret, får blå læber eller brystsmerter",
+"Rygestop er den behandling, der hjælper mest. Bed os om hjælp. Manglende vacciner: ___",
+"Kontrol: egen læge eller lungemediciner om ___ dage (helst inden for 7-14)"
+],
+"card": "023"
+},
+{
+"id": "h08",
+"t": "Samfundserhvervet pneumoni, sengeafsnit",
+"sp": "pneumo",
+"orders": [
+"Kost: normal efter evne, god væskeindtagelse p.o.",
+"Ilt ved SpO2 < 92 %. Mål 92-96 % (88-92 % ved risiko for hyperkapni)",
+"Monitorering: værdier og SpO2 hver 4. time",
+"I.v.-adgang: PVK med prop. I.v. væske kun ved dehydrering",
+"Ceftriaxon · 1-2 g i 100 ml NaCl 0,9 % · i.v. over 30 min · hver 24. time",
+"Azithromycin · 500 mg · p.o. · hver 24. time i 3 dage. Tjek QT først. Alternativ: doxycyclin · 100 mg · p.o. · hver 12. time",
+"Paracetamol · 1 g · p.o. · hver 8. time ved feber eller smerter",
+"Enoxaparin · 40 mg · s.c. · hver 24. time ved nedsat mobilitet uden blødningsrisiko (justér ved kreatininclearance < 30 ml/min)",
+"Undersøgelser: røntgen af thorax, hæmatologi, kreatinin, elektrolytter, glukose, test for influenza og COVID-19. Bloddyrkning ved svær pneumoni eller risiko for resistente bakterier",
+"Tilkald mig ved: SpO2 < 90 %, respirationsfrekvens ≥ 30/min, systolisk BT < 90 mmHg, konfusion"
+],
+"discharge": [
+"Diagnose: lungebetændelse. CURB-65 ___. SpO2 ved udskrivelsen ___ % uden ilt",
+"Det er gjort: røntgen af brystkassen, blodprøver og antibiotika i ___ dage",
+"Behandling derhjemme: ___ mg ___ hver ___ time til og med ___. Tag hele kuren, også selv om du får det bedre. I alt: mindst 5 dage",
+"Paracetamol 1 g hver 8. time ved feber eller smerter. Hvil dig, og drik rigeligt. Hoste og træthed kan vare i flere uger",
+"Kom tilbage med det samme, hvis: du får åndenød, bliver forvirret, får brystsmerter, ikke kan drikke, eller stadig har feber efter 3 dage med antibiotika",
+"Kontrol: egen læge om ___ dage (helst 2-3 ved behandling hjemme). Røntgen af brystkassen om 6-8 uger, hvis du ryger eller er over 50"
+],
+"card": "026"
+},
+{
+"id": "h09",
+"t": "Lungeemboli, lav risiko, tidlig udskrivelse",
+"sp": "pneumo",
+"orders": [
+"Kost: normal",
+"Monitorering: kontinuerligt EKG og SpO2, BT hver time. SpO2-mål ≥ 92 %",
+"I.v.-adgang: PVK med prop",
+"Apixaban · 10 mg · p.o. · hver 12. time i 7 dage, derefter 5 mg hver 12. time",
+"Alternativ: rivaroxaban · 15 mg med mad · p.o. · hver 12. time i 21 dage, derefter 20 mg én gang dagligt",
+"Ikke ved graviditet, svær nyreinsufficiens eller antifosfolipidsyndrom: enoxaparin · 1 mg/kg · s.c. · hver 12. time (hver 24. time ved kreatininclearance < 30 ml/min), og konferér",
+"Paracetamol · 1 g · p.o. · hver 8. time ved pleurale smerter. Ingen NSAID",
+"Blodprøver: hæmatologi, kreatinin, levertal, INR, troponin. Graviditetstest, hvis graviditet er mulig",
+"Før udskrivelse: sPESI ___ (skal være 0), ingen højresidig dysfunktion, ingen blødningsrisiko, tabletter udleveret",
+"Tilkald mig ved: puls > 110/min, systolisk BT < 100 mmHg, SpO2 < 90 %, synkope, enhver blødning"
+],
+"discharge": [
+"Diagnose: lungeemboli (blodprop i lungen), lav risiko. sPESI ___",
+"Det er gjort: CT-skanning og blodprøver. Blodfortyndende medicin startet den ___ kl. ___",
+"Behandling derhjemme: apixaban 10 mg hver 12. time til og med ___ (7 dage), derefter 5 mg hver 12. time i mindst 3 måneder",
+"Spring aldrig en dosis over. Tag ikke acetylsalicylsyre, ibuprofen eller lignende medicin, medmindre din læge siger det",
+"Kom tilbage med det samme, hvis: du får mere åndenød, besvimer, får brystsmerter, kaster blod op eller hoster blod op, får sort afføring eller et slag mod hovedet",
+"Fortæl alle læger og tandlæger, at du får blodfortyndende medicin. Sig det til os med det samme, hvis du kan være gravid",
+"Kontrol: telefonopkald eller besøg om ___ dage (helst inden for 7) og specialist efter 3 måneder"
+],
+"card": "024"
+},
+{
+"id": "h10",
+"t": "Truende abort, stabil",
+"sp": "gine",
+"orders": [
+"Kost: fastende, til ultralyd bekræfter intrauterin graviditet, derefter normal",
+"Monitorering: BT og puls hver 30. min. Tæl bind",
+"I.v.-adgang: ét PVK, hvis blødningen er kraftigere end en menstruation",
+"Paracetamol · 1 g · p.o. · hver 8. time ved smerter. Ingen NSAID",
+"Ved bekræftet intrauterin graviditet, blødning og tidligere abort: mikroniseret progesteron · 400 mg · vaginalt · hver 12. time, til 16 fulde uger, hvis hjerteaktivitet er bekræftet",
+"Undersøgelser: transvaginal ultralyd, kvantitativ hCG, hæmatologi, blodtype og RhD",
+"Hvis RhD-negativ: anti-D-immunglobulin efter gestationsalder og lokal instruks. Guidelines er uenige før uge 12",
+"Spekulumundersøgelse: blødningens udgangspunkt og mængde, åben eller lukket cervix: ___",
+"Tilkald mig ved: mere end 2 gennemblødte bind i timen i 2 timer, systolisk BT < 100 mmHg, puls > 100/min, stærke eller ensidige smerter, synkope, ingen graviditet set i uterus"
+],
+"discharge": [
+"Diagnose: truende abort i uge ___. Blodtype ___ RhD ___",
+"Det er gjort: ultralyd viste en graviditet i livmoderen, hjerteaktivitet: ___. hCG: ___. Anti-D givet: ___",
+"Behandling derhjemme: paracetamol 1 g hver 8. time ved smerter. Progesteron: ___. Folsyre 0,4 mg én gang dagligt",
+"Streng sengeleje forebygger ikke abort. Du har ikke gjort noget forkert, og det er sikkert at leve normalt",
+"Kom tilbage med det samme, hvis: du gennembløder mere end 2 bind i timen i 2 timer, besvimer, får stærke smerter i maven eller skulderen eller får feber",
+"Kontrol: gynækolog og ny ultralyd om ___ dage (7-14)"
+],
+"card": "169"
+},
+{
+"id": "h11",
+"t": "Anafylaksi, behandlet, under observation",
+"sp": "shock",
+"orders": [
+"Kost: fastende i 2 timer, derefter let. Undgå udløsende stof: ___",
+"Lejring: liggende med hævede ben. Må ikke stå eller gå, før patienten er stabil",
+"Monitorering: kontinuerligt EKG, SpO2 og BT hver 15. min i 1 time, derefter hver 30. min. Observér ≥ 6 timer (≥ 12 timer ved svær reaktion, 2 eller flere doser adrenalin, astma eller tidligere bifasisk reaktion)",
+"I.v.-adgang: ét stort PVK",
+"Hvis symptomerne vender tilbage: adrenalin 1 mg/ml · 0,5 mg (0,5 ml) · i.m. i ydersiden af låret · straks, gentag hver 5. min. Skal ligge ved sengen",
+"Ved hypotension: NaCl 0,9 % eller balanceret krystalloid · 500-1000 ml · i.v. · hurtigt, én gang, og revurdér",
+"Ved kløe eller urticaria: cetirizin · 10 mg · p.o. · én gang dagligt. Aldrig i stedet for adrenalin",
+"Ved astma: salbutamol · 2,5-5 mg på forstøver · inhalation, og prednison · 50 mg · p.o. · én gang",
+"Blodprøver: tryptase hurtigst muligt, helst inden for 2 timer og senest efter 4 timer, hvis det haves",
+"Tilkald mig ved: hæshed, stridor, hvæsende respiration, opkastning, svimmelhed, systolisk BT < 90 mmHg"
+],
+"discharge": [
+"Diagnose: anafylaksi (alvorlig allergisk reaktion). Formodet udløsende årsag: ___",
+"Det er gjort: adrenalin, ___ doser, og observation i ___ timer, uden at symptomerne vendte tilbage",
+"Behandling derhjemme: cetirizin 10 mg én gang dagligt i ___ dage ved kløe",
+"Adrenalinpen 0,3 mg: hav altid 2 på dig. Hvis du får vejrtrækningsbesvær, hævelse i halsen, svimmelhed eller gentagne opkastninger: stik i ydersiden af låret, læg dig ned, og ring efter en ambulance",
+"Øvet med træningspen: ___. Spis, tag eller rør aldrig ___ igen, før du har været hos specialisten",
+"Kom tilbage med det samme, hvis: et symptom vender tilbage, også selv om det er let. Det kan ske inden for 72 timer",
+"Kontrol: allergolog om ___ uger"
+],
+"card": "037"
+},
+{
+"id": "h12",
+"t": "Akut perikarditis, lav risiko",
+"sp": "cardio",
+"orders": [
+"Kost: normal",
+"Aktivitet: hvile. Ingen fysisk træning",
+"Monitorering: kontinuerligt EKG i 4-6 timer, BT hver time",
+"I.v.-adgang: PVK med prop",
+"Ibuprofen · 600 mg med mad · p.o. · hver 8. time. Alternativ: acetylsalicylsyre · 750-1000 mg · p.o. · hver 8. time (foretrækkes efter myokardieinfarkt)",
+"Colchicin · 0,5 mg hver 12. time hvis ≥ 70 kg, 0,5 mg hver 24. time hvis < 70 kg · p.o. · ingen mætningsdosis. Undgå ved svær nyreinsufficiens og sammen med clarithromycin",
+"Omeprazol · 20 mg · p.o. · hver 24. time",
+"Undersøgelser: EKG, troponin, CRP, hæmatologi, kreatinin, røntgen af thorax, ekkokardiografi",
+"Tilkald mig ved: temperatur > 38 °C, systolisk BT < 100 mmHg, halsvenestase, dyspnø, forhøjet troponin, ansamling > 20 mm"
+],
+"discharge": [
+"Diagnose: akut perikarditis (betændelse i hjertesækken), lav risiko",
+"Det er gjort: EKG, blodprøver og ekkokardiografi. Væske i hjertesækken: ___",
+"Behandling derhjemme: ibuprofen 600 mg hver 8. time med mad i 1-2 uger, sæt derefter dosis ned efter aftale med din læge. Omeprazol 20 mg én gang dagligt",
+"Colchicin 0,5 mg hver ___ time i 3 måneder. Det forebygger tilbagefald. Stop og ring, hvis du får kraftig diarré",
+"Ingen sport eller hård anstrengelse, før din læge siger god for det, som regel efter mindst 4 uger og med normale prøver",
+"Kom tilbage med det samme, hvis: du får åndenød, besvimer, får feber over 38 °C eller smerter, der ikke bliver bedre på 7 dage",
+"Kontrol: kardiolog om ___ dage (helst 7) med CRP"
+],
+"card": "017"
+},
+{
+"id": "h13",
+"t": "Svær hypoglykæmi, restitueret",
+"sp": "endo",
+"orders": [
+"Kost: så snart patienten er vågen og kan synke, 15-20 g hurtigt sukker, derefter et helt måltid med stivelse",
+"Monitorering: blodsukker hver 15. min til > 100 mg/dl [5,6 mmol/l] to gange, derefter hver time i 4 timer. Længere ved langtidsvirkende insulin",
+"I.v.-adgang: én god adgang. Må ikke fjernes før udskrivelse",
+"Ved blodsukker < 70 mg/dl [3,9 mmol/l] og manglende evne til at synke: glukose · 25 g (250 ml af 10 % eller 50 ml af 50 %) · i.v. · over 10-15 min, gentag ved behov",
+"Uden i.v.-adgang: glucagon · 1 mg · i.m. · én gang",
+"Underernæring eller alkohol: thiamin · 200-300 mg · i.v. i 100 ml over 30 min · én gang, må ikke forsinke glukose",
+"Hvis udløst af sulfonylurinstof: octreotid · 50 mcg · s.c. · hver 6.-8. time, glukose 10 % som infusion, og indlæg ≥ 24 timer",
+"Seponér nu: ___ (ansvarligt insulin eller tablet). Ny dosis fastlægges før genstart",
+"Blodprøver: kreatinin, elektrolytter, levertal, hæmatologi. Led efter infektion, overdosis, oversprunget måltid",
+"Tilkald mig ved: blodsukker < 70 mg/dl [3,9 mmol/l] igen, døsighed, kramper, neurologiske udfald"
+],
+"discharge": [
+"Diagnose: svær hypoglykæmi (lavt blodsukker). Laveste værdi ___ , ved udskrivelsen ___",
+"Det er gjort: glukose i blodåren og observation i ___ timer. Sandsynlig årsag: ___",
+"Behandling derhjemme, ny dosis: insulin eller tablet ___, dosis ___. Stoppet: ___",
+"Mål dit blodsukker før hvert måltid, ved sengetid og før bilkørsel de næste ___ dage. Spring ikke måltider over, og drik ikke alkohol",
+"Hvis det er under 70 mg/dl [3,9 mmol/l]: 3-4 druesukkertabletter eller et halvt glas juice, mål igen efter 15 minutter, og gentag, hvis det stadig er lavt. Spis derefter",
+"Kom tilbage med det samme, hvis: det ikke stiger efter 3 forsøg, eller du bliver forvirret, besvimer eller får kramper. Din familie må ikke give dig mad eller drikke, hvis du ikke er vågen",
+"Kontrol: din diabeteslæge om ___ dage (helst inden for 7). Glucagon derhjemme: ___"
+],
+"card": "061"
+},
+{
+"id": "h14",
+"t": "Alkoholabstinenser, lette til moderate",
+"sp": "toxi",
+"orders": [
+"Kost: normal, væske p.o. Fastende, hvis døsig",
+"Omgivelser: rolig, godt oplyst stue. Faldforebyggelse",
+"Monitorering: værdier, SpO2 og CIWA-Ar hver time til < 10 to gange, derefter hver 4. time",
+"I.v.-adgang: ét PVK",
+"Diazepam · 10 mg · p.o. · hver time, så længe CIWA-Ar ≥ 10. Revurdér før hver dosis, undlad hvis døsig",
+"Høj alder, cirrose eller lungesygdom: lorazepam · 1-2 mg · p.o. eller i.v. · i stedet for diazepam",
+"Thiamin · 200-300 mg i 100 ml NaCl 0,9 % · i.v. over 30 min · én gang dagligt. Ved konfusion, ataksi eller øjensymptomer: 500 mg hver 8. time",
+"Magnesiumsulfat · 2 g i 100 ml · i.v. over 1 time · hvis lavt. Tilskud af kalium ved < 3,5 mEq/l",
+"Blodprøver: glukose, elektrolytter, magnesium, fosfat, kreatinin, levertal, hæmatologi, INR. CT af cerebrum ved traume, fokale udfald eller første krampeanfald",
+"Tilkald mig ved: CIWA-Ar ≥ 19, kramper, hallucinationer med konfusion, temperatur > 38 °C, puls > 120/min, mere end 40 mg diazepam på 4 timer"
+],
+"discharge": [
+"Diagnose: alkoholabstinenser, lette til moderate. Seneste CIWA-Ar: ___. Seneste indtag: ___",
+"Det er gjort: diazepam ___ mg i alt, thiamin og observation i ___ timer",
+"Behandling derhjemme: thiamin 100 mg én gang dagligt. Beroligende medicin, kun hvis ordineret, udleveres hver dag af en pårørende: ___",
+"Drik ikke alkohol, mens du tager den beroligende medicin, og kør ikke bil. Sammen kan de standse din vejrtrækning",
+"Kom tilbage med det samme, hvis: du får kramper, bliver forvirret, ser eller hører ting, der ikke er der, får feber, kaster op gentagne gange eller får tanker om at skade dig selv",
+"Person, der bliver hos dig: ___",
+"Kontrol: alkoholambulatorium eller egen læge om ___ dage (daglig kontakt de første 3-5 dage)"
+],
+"card": "139"
+},
+{
+"id": "h15",
+"t": "Nyresten, ukompliceret",
+"sp": "renal",
+"orders": [
+"Kost: normal, drik efter tørst. Forceret væske hjælper ikke",
+"Monitorering: smerter 0-10 efter 30 min og 1 time, temperatur, BT og diurese",
+"I.v.-adgang: PVK med prop",
+"Ketorolac · 30 mg (15 mg hvis ≥ 65 år eller < 50 kg) · i.v. over mindst 15 s · én gang, kan gentages hver 6. time, højst 90 mg pr. døgn (60 mg hvis ≥ 65 år eller < 50 kg). Ikke ved nyresvigt, aktivt ulcus, AK-behandling eller graviditet",
+"Paracetamol · 1 g · i.v. over 15 min · hver 8. time",
+"Ved smerter > 6 efter 30 min: morfin · 0,05-0,1 mg/kg · i.v. over 5 min · kan gentages efter 15 min",
+"Ondansetron · 4 mg · i.v. over 2-5 min · hver 8. time ved opkastning",
+"Undersøgelser: urinstix, kreatinin, hæmatologi, graviditetstest. Urindyrkning ved tegn på infektion",
+"Billeddiagnostik: ultralyd eller lavdosis-CT. Over 50 år: se på aorta",
+"Tilkald mig ved: temperatur ≥ 38 °C, anuri, solitær nyre, ukontrollerede smerter efter 2 timer, hypotension"
+],
+"discharge": [
+"Diagnose: nyresten. Sten på ___ mm i ___. Kreatinin ___",
+"Det er gjort: smertebehandling, urin- og blodprøver, billeddiagnostik: ___",
+"Behandling derhjemme: ibuprofen 400-600 mg hver 8. time med mad i ___ dage (højst 5-7). Suppler med paracetamol 1 g hver 8. time ved behov",
+"Tamsulosin 0,4 mg én gang dagligt i op til 4 uger, kun hvis ordineret (sten i nederste del af urinlederen, større end 5 mm): ___. Det kan gøre dig svimmel, når du rejser dig",
+"Si din urin, og gem stenen til analyse",
+"Kom tilbage med det samme, hvis: du får feber eller kulderystelser, ikke kan lade vandet, kaster din medicin op, eller smerterne ikke går over",
+"Kontrol: urolog om ___ dage (helst 7-14) med billeddiagnostik for at bekræfte, at stenen er kommet ud"
+],
+"card": "069"
+},
+{
+"id": "h16",
+"t": "Ukompliceret cystitis hos kvinde",
+"sp": "infecto",
+"orders": [
+"Kost: normal, væske p.o.",
+"Monitorering: ét sæt værdier. Temperaturen skal være < 38 °C",
+"I.v.-adgang: ikke nødvendig",
+"Undersøg: ingen flankeømhed, intet vaginalt udflåd. Graviditetstest, hvis graviditet er mulig",
+"Nitrofurantoin (makrokrystaller/monohydrat) · 100 mg · p.o. · hver 12. time i 5 dage. Ikke ved kreatininclearance < 30-45 ml/min eller mistanke om pyelonefritis",
+"Alternativ: fosfomycintrometamol · 3 g · p.o. · enkeltdosis, på tom mave",
+"Ibuprofen · 400 mg · p.o. · hver 8. time ved smerter, i 2-3 dage",
+"Undersøgelser: urinstix ved tvivl. Urindyrkning kun ved graviditet, recidiv, behandlingssvigt eller risiko for resistens",
+"Tilkald mig ved: feber, opkastning, flankesmerter, graviditet, urinretention"
+],
+"discharge": [
+"Diagnose: ukompliceret blærebetændelse",
+"Det er gjort: undersøgelse og ___. Dyrkning sendt: ___",
+"Behandling derhjemme: ___, dosis ___, hver ___ time i ___ dage. Tag hele kuren, også selv om du får det bedre",
+"Drik som normalt. Nitrofurantoin tages med mad og kan farve urinen brun, hvilket er ufarligt",
+"Kom tilbage med det samme, hvis: du får feber eller kulderystelser, rygsmerter, kaster op, eller du er eller tror, du er gravid",
+"Kontrol: egen læge, hvis det ikke er bedre efter 2-3 dage, eller hvis det kommer igen inden for 2 uger. Urinprøve er ikke nødvendig, hvis du har det godt"
+],
+"card": "077"
+},
+{
+"id": "h17",
+"t": "Pyelonefritis, observation og tidlig udskrivelse",
+"sp": "infecto",
+"orders": [
+"Kost: normal efter evne",
+"Monitorering: temperatur, BT, puls og respirationsfrekvens hver time. NEWS2 ved ankomst og før udskrivelse",
+"I.v.-adgang: ét PVK",
+"Ceftriaxon · 1-2 g i 100 ml NaCl 0,9 % · i.v. over 30 min · enkeltdosis nu, derefter hver 24. time ved indlæggelse",
+"Balanceret krystalloid · 1000 ml · i.v. · over 2 timer ved opkastning eller dehydrering",
+"Paracetamol · 1 g · p.o. eller i.v. · hver 8. time",
+"Ondansetron · 4 mg · i.v. over 2-5 min · hver 8. time ved opkastning",
+"Undersøgelser: urinstix, urindyrkning før antibiotika, hæmatologi, kreatinin, elektrolytter, graviditetstest. Laktat og bloddyrkning ved mistanke om sepsis",
+"Ultralyd i dag ved: koliksmerter, sten, nyresvigt, solitær nyre, mand eller ingen bedring efter 48-72 timer",
+"Tilkald mig ved: systolisk BT < 100 mmHg, laktat > 2 mmol/l, graviditet, obstruktion, kan ikke tage p.o. behandling"
+],
+"discharge": [
+"Diagnose: pyelonefritis (nyrebækkenbetændelse), uden obstruktion",
+"Det er gjort: urindyrkning sendt den ___, ceftriaxon ___ g i.v. Dyrkningssvaret følges op af: ___",
+"Behandling derhjemme (vælg efter lokal resistens): ciprofloxacin 500 mg hver 12. time i 7 dage, eller ___ hver ___ time i ___ dage",
+"Paracetamol 1 g hver 8. time ved feber eller smerter. Feberen kan vare 48-72 timer",
+"Kom tilbage med det samme, hvis: du har feber efter 3 dage med antibiotika, kaster medicinen op, besvimer, bliver forvirret eller kun tisser lidt",
+"Hvis du tager ciprofloxacin og får senesmerter, så stop, og ring til os",
+"Kontrol: egen læge om ___ dage (helst 2-3) med dyrkningssvaret"
+],
+"card": "078"
+},
+{
+"id": "h18",
+"t": "Cellulitis, ikke-purulent",
+"sp": "infecto",
+"orders": [
+"Kost: normal",
+"Lejring: ekstremiteten eleveret. Tegn rødmens kant op med pen, med dato og klokkeslæt",
+"Monitorering: temperatur, puls og BT hver 4. time. Smerter sammenholdt med hudens udseende",
+"I.v.-adgang: kun ved systemiske tegn, eller hvis p.o. behandling ikke er mulig",
+"Let: cefalexin · 500 mg · p.o. · hver 6. time i 5 dage",
+"Ved systemiske tegn: cefazolin · 1-2 g · i.v. over 5 min eller i 50 ml over 30 min · hver 8. time",
+"Svær penicillinallergi: clindamycin · 300-450 mg p.o. hver 6.-8. time, eller 600 mg i.v. hver 8. time",
+"Pus, absces eller risiko for MRSA: drænér, og tillæg trimethoprim-sulfamethoxazol · 160/800 mg · p.o. · hver 12. time",
+"Paracetamol · 1 g · p.o. · hver 8. time. Blodprøver kun ved systemiske tegn: hæmatologi, kreatinin, natrium, CRP, glukose",
+"Tilkald mig ved: uforholdsmæssige smerter, bullae, lilla hud, krepitation, hypotension, konfusion, spredning ud over markeringen inden for timer"
+],
+"discharge": [
+"Diagnose: cellulitis (betændelse i huden) på ___",
+"Det er gjort: undersøgelse, kanten markeret den ___ kl. ___, første dosis antibiotika givet",
+"Behandling derhjemme: cefalexin 500 mg hver 6. time i 5 dage, eller ___. Kuren kan forlænges, hvis det ikke er bedre",
+"Hold armen eller benet højt. Rødmen kan brede sig lidt de første 24-48 timer",
+"Kom tilbage med det samme, hvis: du får meget stærke smerter, blærer, sort eller lilla hud, feber med kulderystelser, eller rødmen tydeligt overskrider markeringen efter 48 timer",
+"Kontrol: om ___ dage (helst 48-72 timer). Behandl revner mellem tæerne og tør hud for at undgå et nyt tilfælde"
+],
+"card": "079"
+},
+{
+"id": "h19",
+"t": "Akut gastroenteritis med let dehydrering",
+"sp": "gastro",
+"orders": [
+"Kost: oral rehydreringsvæske i små slurke, 200-400 ml efter hver tynd afføring. Let mad, så snart det tåles",
+"Monitorering: BT liggende og stående, puls, diurese. Afføringsskema",
+"I.v.-adgang: kun hvis p.o. svigter, eller ved moderat til svær dehydrering",
+"Ved behov: balanceret krystalloid (Ringer-laktat) · 1000 ml · i.v. · over 1-2 timer, revurdér derefter. Langsommere ved hjerte- eller nyresvigt",
+"Ondansetron · 4-8 mg · p.o. eller i.v. over 2-5 min · hver 8. time ved opkastning. Ikke ved langt QT",
+"Loperamid · 4 mg, derefter 2 mg efter hver tynd afføring, højst 16 mg pr. døgn · p.o. · kun uden feber eller blod",
+"Antibiotika kun ved dysenteri med feber, sepsis eller svær rejsediarré: azithromycin · 1 g som enkeltdosis eller 500 mg hver 24. time i 3 dage · p.o.",
+"Blodprøver kun ved svær sygdom, høj alder eller immunsuppression: kreatinin, elektrolytter, glukose, hæmatologi. Fæcesprøve ved blod, feber, nylig antibiotika eller > 7 dage",
+"Pausér under dehydrering: ACE-hæmmer, diuretikum, metformin, SGLT2-hæmmer, NSAID",
+"Tilkald mig ved: konstante mavesmerter, blod i afføringen, systolisk BT < 100 mmHg, konfusion, ingen urin i 6 timer"
+],
+"discharge": [
+"Diagnose: akut mave-tarm-infektion, let væskemangel",
+"Det er gjort: væskebehandling med ___ og behandling af opkastninger. Du kunne holde væske i dig før udskrivelsen",
+"Behandling derhjemme: rehydreringsvæske efter hver tynd afføring. Spis det, du kan tåle, og undgå alkohol. ___ hver ___ time ved opkastning",
+"Medicin, du skal holde pause med, til du spiser og drikker normalt: ___",
+"Vask hænder med sæbe. Lav ikke mad til andre, før der er gået 48 timer siden sidste tilfælde",
+"Kom tilbage med det samme, hvis: du har blod i afføring eller opkast, konstante mavesmerter, feber over 38,5 °C i mere end 2 dage, besvimer eller ikke har tisset i 8 timer",
+"Kontrol: egen læge om ___ dage, hvis diarréen varer mere end 7 dage"
+],
+"card": "092"
+},
+{
+"id": "h20",
+"t": "Øvre GI-blødning, ikke-varicøs, indlagt",
+"sp": "gastro",
+"orders": [
+"Kost: fastende til endoskopi",
+"Monitorering: kontinuerligt EKG og SpO2, BT og puls hver 15. min til stabil, derefter hver time. Diurese",
+"I.v.-adgang: to store PVK (16-18 G). Balanceret krystalloid i boli à 250-500 ml ved hypotension",
+"Pantoprazol · 80 mg · i.v. over 5 min · én gang, derefter 40 mg hver 12. time",
+"Erythromycin · 250 mg i 100 ml NaCl 0,9 % · i.v. over 30 min · én gang, 30-90 min før endoskopi. Tjek QT",
+"Erytrocytter ved hæmoglobin < 7 g/dl (< 8 g/dl ved hjerte-kar-sygdom). Vent ikke ved massiv blødning",
+"Pausér: NSAID, antikoagulantia. ASA som sekundær profylakse: stop ikke, eller genoptag tidligt efter endoskopi. Stop ikke dobbelt trombocythæmning ved nylig stent uden kardiolog",
+"Blodprøver: hæmatologi, blodtype og forlig, INR, karbamid, kreatinin, elektrolytter, levertal. Hæmoglobin hver 6. time. Glasgow-Blatchford: ___",
+"Endoskopi inden for 24 timer efter ankomst, efter resuscitering. Bestilt kl.: ___",
+"Tilkald mig ved: frisk hæmatemese, systolisk BT < 100 mmHg, puls > 110/min, hæmoglobinfald ≥ 2 g/dl, døsighed"
+],
+"discharge": [
+"Diagnose: blødning fra øvre mave-tarm-kanal. Endoskopi: ___. Hæmoglobin ved udskrivelsen ___ g/dl",
+"Det er gjort: kikkertundersøgelse den ___, behandling ___, transfusion af ___ portioner. Helicobacter pylori: ___",
+"Behandling derhjemme: ___ (mavesyrehæmmer) ___ mg hver ___ time i ___ uger",
+"Acetylsalicylsyre eller blodfortyndende medicin: genoptag ___ den ___. Tag aldrig ibuprofen, diclofenac eller naproxen",
+"Kom tilbage med det samme, hvis: du kaster blod op eller noget, der ligner kaffegrums, får sort eller blodig afføring, besvimer eller får brystsmerter",
+"Undgå alkohol og tobak",
+"Kontrol: gastroenterolog om ___ dage med blodprøver og svar på vævsprøven"
+],
+"card": "088"
+},
+{
+"id": "h21",
+"t": "Let akut pankreatitis",
+"sp": "gastro",
+"orders": [
+"Kost: fedtfattig kost p.o., så snart det tåles, inden for 24 timer. Kun fastende ved opkastning",
+"Monitorering: BT, puls, SpO2 og diurese hver 4. time. Diuresemål > 0,5 ml/kg/h. SIRS hver 12. time",
+"I.v.-adgang: ét stort PVK",
+"Ringer-laktat · 10 ml/kg bolus over 2 timer kun ved hypovolæmi, derefter 1,5 ml/kg/h · i.v. · revurdér efter 12, 24 og 48 timer, og stop, når patienten drikker",
+"Paracetamol · 1 g · i.v. over 15 min · hver 8. time",
+"Morfin · 0,05-0,1 mg/kg · i.v. over 5 min · hver 4. time ved smerter > 4",
+"Ondansetron · 4 mg · i.v. over 2-5 min · hver 8. time ved kvalme",
+"Ingen profylaktisk antibiotika. Enoxaparin · 40 mg · s.c. · hver 24. time ved nedsat mobilitet",
+"Undersøgelser: lipase, levertal, calcium, triglycerider, kreatinin, karbamid, hæmatokrit, glukose, ultralyd af abdomen. Karbamid og hæmatokrit hver 12.-24. time. CT kun ved tvivl eller forværring efter 48-72 timer",
+"Tilkald mig ved: SpO2 < 92 %, diurese < 0,5 ml/kg/h, systolisk BT < 100 mmHg, feber med ikterus, konfusion"
+],
+"discharge": [
+"Diagnose: let akut betændelse i bugspytkirtlen. Årsag: ___",
+"Det er gjort: væske, smertebehandling og ultralyd: ___. Du spiser uden smerter",
+"Behandling derhjemme: paracetamol 1 g hver 8. time ved smerter. Fedtfattige måltider. Slet ingen alkohol",
+"Hvis årsagen er galdesten: fjernelse af galdeblæren under denne indlæggelse eller den ___. Udsæt det ikke",
+"Kom tilbage med det samme, hvis: du får stærke mavesmerter, gentagne opkastninger, feber, gul hud eller åndenød",
+"Kontrol: kirurg eller gastroenterolog om ___ dage (helst 7-14)"
+],
+"card": "091"
+},
+{
+"id": "h22",
+"t": "Akut divertikulitis, ukompliceret",
+"sp": "cirugia",
+"orders": [
+"Kost: klare væsker, øges i takt med smertelindring",
+"Monitorering: temperatur, puls, BT og abdominal undersøgelse hver 4. time",
+"I.v.-adgang: PVK med prop",
+"Paracetamol · 1 g · p.o. eller i.v. · hver 8. time. Undgå NSAID og så vidt muligt opioider",
+"Balanceret krystalloid · 1000 ml · i.v. · over 4 timer, hvis patienten ikke drikker",
+"Ingen rutinemæssig antibiotika hos raske, når CT ikke viser komplikationer",
+"Antibiotika ved immunsuppression, skrøbelighed, systemiske tegn, CRP > 140 mg/l, leukocytter > 15.000/mm³ eller langt inflammeret segment: amoxicillin-clavulansyre · 875/125 mg · p.o. · hver 8.-12. time i 4-7 dage",
+"Penicillinallergi: ciprofloxacin · 500 mg hver 12. time, med metronidazol · 500 mg hver 8. time · p.o.",
+"Undersøgelser: CT med kontrast, hæmatologi, CRP, kreatinin, urinstix, graviditetstest hvis graviditet er mulig",
+"Tilkald mig ved: bræthårdt abdomen, temperatur > 38,5 °C, opkastning, systolisk BT < 100 mmHg, absces eller fri luft på CT"
+],
+"discharge": [
+"Diagnose: akut ukompliceret betændelse i udposninger på tyktarmen (divertikulitis), bekræftet ved CT",
+"Det er gjort: CT, blodprøver og smertebehandling. CRP: ___",
+"Behandling derhjemme: paracetamol 1 g hver 8. time. Antibiotika: ___ til og med ___, eller ikke nødvendigt: ___",
+"Flydende eller let kost i 2-3 dage, derefter normal. Senere flere fibre. Undgå ibuprofen og lignende medicin",
+"Kom tilbage med det samme, hvis: smerterne tager til eller breder sig til hele maven, du får feber over 38 °C, kaster op, ikke kan komme af med luft eller afføring, eller du bløder",
+"Kontrol: om ___ dage (helst 2-3). Kikkertundersøgelse af tyktarmen om 6-8 uger, hvis du ikke har fået en for nylig"
+],
+"card": "166"
+},
+{
+"id": "h23",
+"t": "Transitorisk cerebral iskæmi (TCI), høj risiko",
+"sp": "neuro",
+"orders": [
+"Kost: fastende til synketest, derefter normal",
+"Monitorering: kontinuerligt EKG ≥ 24 timer, BT og neurologisk undersøgelse hver time i 4 timer, derefter hver 4. time",
+"I.v.-adgang: PVK med prop",
+"Først: CT eller MR af cerebrum uden blødning. Ingen trombocythæmmer før det",
+"Acetylsalicylsyre · 300 mg · p.o. · én gang, derefter 75-100 mg hver 24. time",
+"Clopidogrel · 300 mg · p.o. · én gang, derefter 75 mg hver 24. time i 21 dage. Hvis ABCD2 ≥ 4, inden for 24 timer og ingen kardioembolisk årsag",
+"Ved AFLI: antikoagulation i stedet for dobbelt trombocythæmning. Tidspunkt aftales med neurolog",
+"Atorvastatin · 80 mg · p.o. · hver 24. time",
+"Undersøgelser: CT- eller MR-angiografi af hals og hjerne i dag, EKG, glukose, hæmatologi, kreatinin, INR, lipider, HbA1c, ekkokardiografi",
+"Tilkald mig ved: ethvert nyt udfald, også kortvarigt (udløs trombolysekald), BT > 220/120 mmHg, blodsukker < 70 mg/dl [3,9 mmol/l]"
+],
+"discharge": [
+"Diagnose: forbigående blodprop i hjernen (TCI, varsel om en blodprop). ABCD2 ___",
+"Det er gjort: skanning af hjernen ___, halspulsårer ___, EKG ___",
+"Behandling derhjemme: acetylsalicylsyre ___ mg én gang dagligt plus clopidogrel 75 mg én gang dagligt til og med ___ (21 dage), derefter kun ___",
+"Atorvastatin ___ mg én gang dagligt. Blodtryksmedicin: ___. Stop ikke noget af det på egen hånd. Lad være med at ryge",
+"Kom tilbage med det samme, og ring efter en ambulance, hvis: du får skævt ansigt, svag arm eller ben, talebesvær, synstab eller mister balancen, også selv om det går over",
+"Kør ikke bil, før specialisten tillader det. Følg de gældende regler",
+"Kontrol: neurolog eller apopleksiklinik om ___ dage (helst inden for 7)"
+],
+"card": "103"
+},
+{
+"id": "h24",
+"t": "Migræneanfald",
+"sp": "neuro",
+"orders": [
+"Kost: normal efter evne",
+"Omgivelser: roligt, mørkt rum",
+"Monitorering: smerter 0-10 efter 30 min, 1 time og 2 timer. BT én gang",
+"I.v.-adgang: ét PVK. NaCl 0,9 % · 500 ml · i.v. over 1 time ved opkastning",
+"Metoclopramid · 10 mg i 50-100 ml NaCl 0,9 % · i.v. over 15 min · én gang, kan gentages efter 6 timer, højst 30 mg pr. døgn",
+"Ketorolac · 30 mg (15 mg hvis ≥ 65 år eller < 50 kg) · i.v. over mindst 15 s · én gang. Ikke ved graviditet, ulcus eller nyresvigt",
+"Uden triptan eller ergotamin de seneste 24 timer og uden karsygdom eller ukontrolleret hypertension: sumatriptan · 6 mg · s.c. · én gang",
+"Til forebyggelse af recidiv: dexamethason · 10 mg · i.v. over 5 min · én gang. Ingen opioider",
+"Ved rastløshed eller dystoni: stop metoclopramid, og giv diphenhydramin · 25-50 mg · i.v. over 2-5 min",
+"Tilkald mig ved: pludselig debut, feber, nakkestivhed, udfald, graviditet eller postpartum, alder > 50 med nyopstået hovedpine, ingen lindring efter 2 timer"
+],
+"discharge": [
+"Diagnose: migræneanfald uden faresignaler. Smerter ved ankomst ___ /10, ved udskrivelsen ___ /10",
+"Det er gjort: undersøgelse og behandling i blodåren med ___",
+"Behandling af næste anfald, ved de første tegn: ibuprofen 400-600 mg eller naproxen 500 mg. Hvis ordineret: ___ mg ___, kan gentages efter 2 timer, højst ___ pr. døgn",
+"Brug ikke smertestillende mere end 10 dage om måneden: det giver mere hovedpine",
+"Kør ikke bil i dag, hvis du har fået medicin, der gør dig søvnig",
+"Kom tilbage med det samme, hvis: du får dit livs værste hovedpine eller en pludselig hovedpine, feber, bliver forvirret, får lammelser, dobbeltsyn, besvimer eller får kramper",
+"Kontrol: egen læge eller neurolog om ___ dage. Tag en hovedpinedagbog med"
+],
+"card": "108"
+},
+{
+"id": "h25",
+"t": "Første krampeanfald, restitueret",
+"sp": "neuro",
+"orders": [
+"Kost: fastende til helt vågen, derefter normal",
+"Sikkerhed: sengeheste oppe, aflåst sideleje hvis døsig, sug og ilt klar",
+"Monitorering: SpO2, GCS og værdier hver 15. min i 1 time, derefter hver time. Observér ≥ 4-6 timer",
+"I.v.-adgang: ét PVK",
+"Hvis et nyt anfald varer > 5 min: lorazepam · 4 mg · i.v. over 2 min · kan gentages én gang efter 5 min. Uden i.v.-adgang: midazolam · 10 mg · i.m. · én gang (5 mg hvis ≤ 40 kg)",
+"Ingen langtidsbehandling med antiepileptika efter første anfald, hvis patienten er restitueret og billeddiagnostik er normal. Afgøres med neurolog ved hjernelæsion",
+"Blodprøver: blodsukker nu, natrium, calcium, magnesium, kreatinin, hæmatologi, graviditetstest. Toksikologi ved mistanke",
+"Undersøgelser: EKG (langt QT, blok), CT af cerebrum i akutmodtagelsen, EEG inden for ___ dage",
+"Lumbalpunktur ved feber, meningealia eller immunsuppression, efter CT",
+"Tilkald mig ved: nyt anfald, GCS ikke tilbage til habituel inden for 60 min, udfald, feber, kraftig hovedpine"
+],
+"discharge": [
+"Diagnose: første epileptiske anfald, restitueret. Sandsynlig udløser: ___",
+"Det er gjort: blodprøver, EKG og skanning af hjernen: ___",
+"Behandling derhjemme: ingen epilepsimedicin foreløbig, eller ___ mg ___ hver ___ time",
+"Du må ikke køre bil, svømme eller tage karbad alene, kravle op i højden eller bruge maskiner, før neurologen tillader det. Sov godt, og undgå alkohol",
+"Hvis det sker igen, skal din familie: lægge dig på siden, ikke putte noget i munden på dig, tage tid og ringe efter en ambulance, hvis det varer mere end 5 minutter",
+"Kom tilbage med det samme, hvis: du får et nyt anfald, kraftig hovedpine, feber, bliver forvirret eller får lammelser",
+"Kontrol: neurolog om ___ dage (helst inden for 14) med EEG og MR"
+],
+"card": "107"
+},
+{
+"id": "h26",
+"t": "Akut perifer vertigo",
+"sp": "neuro",
+"orders": [
+"Kost: let, efter evne",
+"Faldforebyggelse. Fikser blikket på ét punkt",
+"Monitorering: værdier hver time. Neurologisk undersøgelse, gang og nystagmus ved ankomst og før udskrivelse",
+"I.v.-adgang: kun ved opkastning",
+"Positionel vertigo med positiv Dix-Hallpike: Epleys manøvre nu, gentag ved behov. Ingen sederende lægemidler",
+"Kontinuerlig vertigo med opkastning: dimenhydrinat · 50 mg · p.o. eller i.m. · hver 6.-8. time, højst 3 dage",
+"Ondansetron · 4 mg · p.o. eller i.v. over 2-5 min · hver 8. time ved opkastning",
+"Vestibularisneuritis inden for 72 timer: drøft prednison · 50 mg · p.o. · hver 24. time i 5 dage, derefter aftrapning. Usikker effekt",
+"Undersøgelser: blodsukker, EKG. MR ved ethvert centralt tegn. Normal CT udelukker ikke cerebellar apopleksi",
+"Tilkald mig ved: kan ikke stå uden hjælp, vertikal eller retningsskiftende nystagmus, normal hovedimpulstest ved kontinuerlig vertigo, hovedpine, diplopi, dysartri, nyopstået høretab"
+],
+"discharge": [
+"Diagnose: svimmelhed fra det indre øre: stillingsudløst, betændelse i balancenerven eller ___",
+"Det er gjort: neurologisk undersøgelse uden tegn på blodprop eller blødning i hjernen, manøvre udført: ___. Du kan gå før udskrivelsen",
+"Behandling derhjemme: ___ mg ___ hver ___ time, i højst 3 dage. Længere brug forsinker bedringen",
+"Bevæg hovedet, og gå rundt, så snart du kan: det fremmer bedringen. Rejs dig langsomt. Kør ikke bil, og kravl ikke op i højden, mens du er svimmel",
+"Kom tilbage med det samme, hvis: du får kraftig hovedpine, dobbeltsyn, besvær med at tale eller synke, lammelse, følelsesløshed, ikke kan gå eller pludselig mister hørelsen",
+"Kontrol: egen læge eller øre-næse-hals-læge om ___ dage (helst inden for 7)"
+],
+"card": "110"
+},
+{
+"id": "h27",
+"t": "Let hovedtraume, lav risiko",
+"sp": "trauma",
+"orders": [
+"Kost: fastende, til der er taget stilling til CT, derefter let",
+"Monitorering: GCS, pupiller og værdier hver 30. min i 2 timer, derefter hver time i 4 timer",
+"I.v.-adgang: kun ved opkastning eller CT med andre skader",
+"Canadian CT Head Rule: ___ kriterier. I behandling med antikoagulantia eller trombocythæmmer: ___",
+"Paracetamol · 1 g · p.o. · hver 8. time. Ingen NSAID eller sedativa de første 24-48 timer",
+"Ondansetron · 4 mg · p.o. eller i.v. · én gang ved kvalme. Gentagne opkastninger → CT",
+"Sår: rens, luk, tetanusvaccine · 0,5 ml · i.m. · hvis indiceret",
+"Vurdér nakken: Canadian C-Spine Rule, før halskraven fjernes",
+"Undersøgelser: blodsukker. INR ved warfarinbehandling",
+"Tilkald mig ved: GCS-fald ≥ 1 point, opkastning ≥ 2 gange, kraftig hovedpine, kramper, anisokori, udfald"
+],
+"discharge": [
+"Diagnose: let hovedtraume. GCS 15 ved udskrivelsen. CT: ___",
+"Det er gjort: observation i ___ timer og neurologisk undersøgelse: normal",
+"Behandling derhjemme: paracetamol 1 g hver 8. time ved hovedpine. Ingen ibuprofen, acetylsalicylsyre mod smerter, alkohol eller sovemedicin i 48 timer. Hvis du dagligt tager acetylsalicylsyre eller blodfortyndende medicin, så spørg os, før du går",
+"En voksen skal blive hos dig i 24 timer: ___. Du må gerne sove",
+"Hvil i 24-48 timer, og vend derefter gradvist tilbage til aktivitet. Ingen kontaktsport, før en læge tillader det. Let hovedpine eller træthed kan vare i dagevis",
+"Kom tilbage med det samme, hvis: hovedpinen bliver værre, du kaster op, bliver usædvanligt søvnig, forvirret, får kramper, lammelser, uens pupiller eller klar væske fra næse eller øre",
+"Kontrol: egen læge om ___ dage"
+],
+"card": "143"
+},
+{
+"id": "h28",
+"t": "Hunde-, katte- eller menneskebid, ingen dyb skade",
+"sp": "trauma",
+"orders": [
+"Kost: normal",
+"Monitorering: ét sæt værdier. Pulse, sensibilitet og sener distalt for såret",
+"I.v.-adgang: ikke nødvendig ved p.o. behandling",
+"Vask med vand og sæbe i 15 min, skyl derefter med ≥ 250-500 ml NaCl 0,9 % i lokalanæstesi",
+"Suturér ikke sår på hånd, stiksår, kattebid, menneskebid eller sår > 12 timer. Ansigt: løs lukning efter skylning",
+"Amoxicillin-clavulansyre · 875/125 mg · p.o. · hver 12. time i 3-5 dage. Ved hånd, ansigt, kat, menneske, stiksår eller immunsuppression",
+"Penicillinallergi: doxycyclin · 100 mg hver 12. time, med metronidazol · 500 mg hver 8. time · p.o. Ikke i graviditeten",
+"Tetanusvaccine · 0,5 ml · i.m. · hvis seneste dosis er > 5 år siden. Ukendt eller < 3 doser: tillæg tetanusimmunglobulin · 250 IE · i.m. et andet sted",
+"Rabies: vurdér dyr og område. Hvis indiceret: vaccine i dag og immunglobulin 20 IE/kg (humant) eller 40 IE/kg (ekvint) i og omkring såret. Menneskebid: vurdér hepatitis B og hiv",
+"Røntgen ved hånd, led, knusning eller mulig tand. Tilkald mig ved: påvirkning af led, sene eller knogle, knytnæveskade, infektionstegn"
+],
+"discharge": [
+"Diagnose: bid af ___ på ___. Dato og klokkeslæt: ___",
+"Det er gjort: rensning, lukning: ___, stivkrampevaccine: ___, rabiesvaccine: ___",
+"Behandling derhjemme: amoxicillin-clavulansyre 875/125 mg hver 12. time med mad i ___ dage, eller ___",
+"Hold såret rent, tørt og højt. Skift forbinding hver dag. Paracetamol 1 g hver 8. time ved smerter",
+"Dyret observeres i 10 dage (hund eller kat): ___. Hvis det bliver sygt, dør eller forsvinder, så kom tilbage samme dag. Næste rabiesdoser: ___",
+"Kom tilbage med det samme, hvis: du får mere rødme, hævelse, pus, feber, røde striber eller ikke kan bevæge fingrene",
+"Kontrol: sårkontrol om ___ dage (24-48 timer)"
+],
+"card": "155"
+},
+{
+"id": "h29",
+"t": "Underlivsbetændelse (PID), ambulant",
+"sp": "gine",
+"orders": [
+"Kost: normal",
+"Monitorering: temperatur, BT og puls hver time i akutmodtagelsen",
+"I.v.-adgang: kun ved opkastning eller feber",
+"Graviditetstest før behandling: ___",
+"Ceftriaxon · 500 mg (1 g hvis ≥ 150 kg) · i.m. · enkeltdosis",
+"Doxycyclin · 100 mg · p.o. · hver 12. time i 14 dage",
+"Metronidazol · 500 mg · p.o. · hver 12. time i 14 dage",
+"Ibuprofen · 600 mg med mad · p.o. · hver 8. time. Ondansetron · 4 mg · p.o. · hver 8. time ved kvalme",
+"Undersøgelser: PCR for klamydia og gonoré, hiv, syfilis, hepatitis B, hæmatologi, CRP, urinstix, gynækologisk ultralyd ved udfyldning, stærke smerter eller tvivl",
+"Tilkald mig ved: positiv graviditetstest, temperatur > 38,5 °C, opkastning, bræthårdt abdomen, adneksudfyldning. Disse patienter indlægges"
+],
+"discharge": [
+"Diagnose: underlivsbetændelse, let til moderat",
+"Det er gjort: undersøgelse, prøver sendt den ___, ceftriaxon ___ mg i.m.",
+"Behandling derhjemme: doxycyclin 100 mg hver 12. time og metronidazol 500 mg hver 12. time, begge i 14 dage, med mad og et helt glas vand. Undgå stærk sol",
+"Ingen sex, før du og din partner har afsluttet behandlingen. Partnere fra de seneste 60 dage skal også behandles",
+"Har du en spiral, kan den blive siddende, hvis du får det bedre inden for 48-72 timer",
+"Kom tilbage med det samme, hvis: du får flere smerter, feber, kaster tabletterne op, besvimer eller menstruationen udebliver",
+"Kontrol: om ___ dage (skal være inden for 72 timer). Ny test for klamydia og gonoré om 3 måneder"
+],
+"card": "178"
+},
+{
+"id": "h30",
+"t": "Skulderluksation, reponeret",
+"sp": "trauma",
+"orders": [
+"Kost: fastende til reponering, derefter normal",
+"Lejring: armen understøttet i den mest behagelige stilling",
+"Før og efter reponering: radialispuls, håndens bevægelse, sensibilitet over deltoideus (n. axillaris): ___",
+"Monitorering: kontinuerligt EKG, SpO2, kapnografi hvis det haves, og BT hver 5. min under sedation, derefter hver 15. min til helt vågen",
+"I.v.-adgang: ét PVK. Ilt og luftvejsudstyr ved sengen",
+"Lidocain 1 % · 20 ml (200 mg, højst 4,5 mg/kg) · intraartikulært · én gang, vent 15 min. Førstevalg uden sedation",
+"Hvis sedation er nødvendig: propofol · 0,5-1 mg/kg · i.v. over 1-3 min · derefter 0,25-0,5 mg/kg hver 3.-5. min. Halvér hos ældre. Ekstra læge til luftvejen",
+"Paracetamol · 1 g · p.o. eller i.v. · hver 8. time",
+"Røntgen i 2 planer før (undtagen typisk recidiv uden traume) og altid efter reponering",
+"Tilkald mig ved: manglende puls, nyopstået føleforstyrrelse eller kraftnedsættelse, collum humeri-fraktur, mislykket reponering efter 2 forsøg, SpO2 < 92 %"
+],
+"discharge": [
+"Diagnose: skulder gået af led, type ___, side ___, episode nummer ___",
+"Det er gjort: skulderen sat på plads den ___ kl. ___, røntgen bagefter: ___. Puls og følesans: ___",
+"Behandling derhjemme: slynge i ___ uger (normalt 1-3). Paracetamol 1 g hver 8. time plus ibuprofen 400 mg hver 8. time med mad i op til 5 dage, hvis du kan tåle det",
+"Bevæg fingre, håndled og albue flere gange om dagen fra i dag. Løft ikke armen ud til siden, og drej den ikke udad, før du har været til kontrol",
+"Kør ikke bil med slynge på og heller ikke i 24 timer efter bedøvelsen",
+"Kom tilbage med det samme, hvis: skulderen går af led igen, hånden er kold, bleg eller følelsesløs, du ikke kan bevæge fingrene, eller smerterne bliver meget værre",
+"Kontrol: ortopædkirurg om ___ dage (helst inden for 7) til start af genoptræning"
+],
+"card": "153"
+}
+]

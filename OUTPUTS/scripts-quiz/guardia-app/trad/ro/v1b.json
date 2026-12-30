@@ -1,0 +1,2444 @@
+[
+{
+"id": "021",
+"sp": "pneumo",
+"t": "Criză de astm moderată-severă",
+"s": "Wheezing și dispnee, încă vorbește și e vigilent",
+"sev": "high",
+"k": [
+[
+"PEF ≤ 50%",
+"criză severă"
+],
+[
+"93-95%",
+"ținta SpO₂"
+],
+[
+"În 1 h",
+"corticoid sistemic"
+]
+],
+"ask": [
+"PEF înainte și după tratament",
+"SpO₂, frecvență respiratorie, frecvență cardiacă, mușchi accesori",
+"Gazometrie dacă PEF < 50% sau fără răspuns",
+"Radiografie toracică doar la febră, asimetrie sau răspuns slab",
+"K⁺ la salbutamol repetat"
+],
+"pearl": "PaCO₂ normală la un astmatic dispneic nu liniștește: înseamnă epuizare.",
+"steps": [
+{
+"h": "Oxigen",
+"d": [
+"Titrează la SpO₂ 93-95%"
+]
+},
+{
+"h": "Bronhodilatator la 20 min, 3 runde",
+"d": [
+"Salbutamol · 4-10 pufuri cu spacer",
+"sau Salbutamol nebulizat · 2,5-5 mg"
+],
+"n": "Apoi la 1-4 h, după răspuns."
+},
+{
+"h": "Severă: adaugă la fiecare rundă",
+"d": [
+"Ipratropiu nebulizat · 0,5 mg"
+],
+"n": "Sau 4-8 pufuri de 20 mcg. Primele 3 runde."
+},
+{
+"h": "Corticoid în prima oră",
+"d": [
+"Prednison · 40-50 mg p.o."
+],
+"n": "Nu poate înghiți: hidrocortizon 100 mg i.v. la 6 h sau metilprednisolon 40 mg i.v."
+},
+{
+"h": "Tot severă după 1 h",
+"d": [
+"Sulfat de magneziu · 2 g i.v. în 20 min"
+],
+"n": "În 100 ml NaCl 0,9%. Monitorizează TA."
+},
+{
+"h": "Acasă dacă PEF > 60-80%, SpO₂ > 94% în aer",
+"d": [
+"Prednison · 40-50 mg p.o. zilnic timp de 5-7 zile",
+"Corticoid inhalator-formoterol"
+]
+}
+],
+"warn": [
+"Externare doar cu salbutamol, fără corticoid inhalator",
+"Sedarea unui astmatic agitat: agitația e hipoxie",
+"Antibiotic de rutină sau aminofilină i.v.",
+"Să te liniștească un torace silențios"
+],
+"call": [
+"Somnolență, torace silențios, SpO₂ < 92% cu oxigen sau PaCO₂ în creștere → astm amenințător de viață, ATI"
+],
+"out": [
+"PEF la 1 h după ultima doză",
+"Tehnica inhalatorului verificată",
+"Plan de acțiune scris",
+"Control în 2-7 zile"
+],
+"kw": [
+"șuierat în piept",
+"bronhospasm",
+"lipsă de aer",
+"peak flow"
+],
+"ref": "GINA 2025, BTS/SIGN 2019"
+},
+{
+"id": "022",
+"sp": "pneumo",
+"t": "Astm amenințător de viață",
+"s": "Torace silențios, epuizare, somnolență, SpO₂ < 92%",
+"sev": "max",
+"k": [
+[
+"PEF < 33%",
+"sau nu poate sufla"
+],
+[
+"PaCO₂ ≥ 45",
+"mmHg: stopul e aproape"
+],
+[
+"6-10/min",
+"frecvența ventilatorului"
+]
+],
+"ask": [
+"Gazometrie arterială",
+"Radiografie toracică la pat sau ecografie: pneumotorax",
+"K⁺, glicemie, lactat",
+"EKG și monitorizare continuă"
+],
+"pearl": "După intubație, hipotensiunea e aer captiv până la proba contrarie: deconectează și lasă toracele să se golească.",
+"steps": [
+{
+"h": "Oxigen cu flux mare + nebulizare continuă",
+"d": [
+"Salbutamol nebulizat · 10-15 mg în 1 h",
+"Ipratropiu nebulizat · 0,5 mg la 20 min x 3"
+],
+"n": "Apoi ipratropiu la 4-6 h."
+},
+{
+"h": "Corticoid și magneziu",
+"d": [
+"Hidrocortizon · 100 mg i.v. la 6 h",
+"Sulfat de magneziu · 2 g i.v. în 20 min"
+],
+"n": "Magneziu în 100 ml NaCl 0,9%, doză unică."
+},
+{
+"h": "Nu intră aer sau posibilă anafilaxie",
+"d": [
+"Adrenalină · 0,5 mg i.m. în coapsă"
+],
+"n": "0,5 ml din 1 mg/ml. Repetă după 5-15 min la nevoie."
+},
+{
+"h": "Lichide",
+"d": [
+"Cristaloid balansat · 500 ml i.v."
+],
+"n": "Înainte de intubație: PEEP și sedativele scad TA."
+},
+{
+"h": "Epuizat sau scade conștiența: intubează",
+"d": [
+"Ketamină · 1-2 mg/kg i.v.",
+"Rocuroniu · 1,2 mg/kg i.v."
+],
+"n": "Cea mai mare sondă, cel mai experimentat medic."
+},
+{
+"h": "Ventilează lent",
+"d": [],
+"n": "VT 6-8 ml/kg ideal, frecvență 6-10, I:E 1:4 sau mai lung, PEEP 0-5, platou < 30 cmH₂O. Acceptă PaCO₂ mare dacă pH > 7,15-7,2."
+}
+],
+"warn": [
+"Balonare rapidă după intubație: pneumotorax și stop",
+"Sedare fără cale aeriană protejată",
+"VNI care întârzie o intubație necesară",
+"Să uiți pneumotoraxul sufocant la un colaps brusc"
+],
+"call": [
+"Toate → ATI și anestezist imediat",
+"Hipercapnie sau hipoxemie refractară → centru ECMO"
+],
+"out": [
+"Presiune de platou și auto-PEEP",
+"Gazometrie la 30 min",
+"K⁺ verificat",
+"Radiografie toracică după intubație"
+],
+"kw": [
+"status astmaticus",
+"torace silențios",
+"astm aproape fatal",
+"epuizare"
+],
+"ref": "GINA 2025, BTS/SIGN 2019"
+},
+{
+"id": "023",
+"sp": "pneumo",
+"t": "Exacerbare BPOC",
+"s": "Agravarea dispneei, tusei sau sputei în < 14 zile",
+"sev": "high",
+"k": [
+[
+"88-92%",
+"ținta SpO₂"
+],
+[
+"pH ≤ 7,35",
+"cu PaCO₂ mare: VNI"
+],
+[
+"5 zile",
+"prednison 40 mg"
+]
+],
+"ask": [
+"Gazometrie (cea venoasă ajunge ca screening)",
+"Radiografie toracică: pneumonie, pneumotorax, edem",
+"EKG, hemogramă, K⁺, creatinină",
+"Gândește-te la EP și insuficiență cardiacă dacă e atipic"
+],
+"pearl": "La retentorul de CO₂ nebulizează cu aer, nu cu oxigen; dă oxigenul pe canulă nazală.",
+"steps": [
+{
+"h": "Oxigen controlat",
+"d": [
+"Venturi 24-28%",
+"sau Canulă nazală · 1-2 l/min"
+],
+"n": "Repetă gazometria la 30-60 min."
+},
+{
+"h": "Bronhodilatatoare",
+"d": [
+"Salbutamol nebulizat · 2,5-5 mg",
+"Ipratropiu nebulizat · 0,5 mg"
+],
+"n": "La 20 min până la 3 ori, apoi la 4-6 h."
+},
+{
+"h": "Corticoid",
+"d": [
+"Prednison · 40 mg p.o. zilnic timp de 5 zile"
+],
+"n": "Nu poate înghiți: metilprednisolon 40 mg i.v. zilnic."
+},
+{
+"h": "Spută purulentă sau pe VNI: antibiotic",
+"d": [
+"Amoxicilină-acid clavulanic · 875/125 mg p.o. la 12 h",
+"sau Doxiciclină · 100 mg p.o. la 12 h"
+],
+"n": "≤ 5 zile. Alternativă: azitromicină 500 mg p.o. zilnic timp de 3 zile."
+},
+{
+"h": "pH ≤ 7,35 și PaCO₂ > 45 mmHg: VNI",
+"d": [
+"BiPAP · IPAP 10-12 / EPAP 4-5 cmH₂O"
+],
+"n": "Crește repede IPAP la 15-20, după toleranță. Gazometrie la 1 h."
+}
+],
+"warn": [
+"Oxigen cu flux mare țintind 98%: narcoză cu CO₂",
+"Oprirea bruscă a oxigenului în hipercapnie: hipoxemie severă",
+"Benzodiazepine pentru agitație",
+"Corticoid mai mult de 5-7 zile"
+],
+"call": [
+"pH < 7,25, comă sau fără ameliorare după 1-2 h de VNI → ATI, intubație"
+],
+"out": [
+"Ținta SpO₂ scrisă în foaie",
+"Gazometrie repetată",
+"Inhalatoare și tehnică revizuite",
+"Control în 1-4 săptămâni"
+],
+"kw": [
+"bronșită cronică",
+"emfizem",
+"hipercapnie",
+"dispnee",
+"fumător"
+],
+"ref": "GOLD 2025, ERS/ATS 2017 NIV, BTS 2017 Oxygen"
+},
+{
+"id": "024",
+"sp": "pneumo",
+"t": "Embolie pulmonară, pacient stabil",
+"s": "EP confirmată sau probabilă cu TAs ≥ 90",
+"sev": "high",
+"k": [
+[
+"sPESI 0",
+"ia în calcul tratamentul acasă"
+],
+[
+"Vârsta × 10",
+"ng/ml FEU, pragul D-dimerilor > 50 de ani"
+],
+[
+"< 90 mmHg",
+"TAs: protocol de risc mare"
+]
+],
+"ask": [
+"Scor Wells; PERC dacă suspiciunea e foarte mică",
+"D-dimeri dacă EP e improbabilă; angio-CT dacă e probabilă",
+"Troponină, BNP, creatinină, hemogramă",
+"Ecografie sau CT: raport VD/VS",
+"Ecografie de membre inferioare dacă nu se poate CT"
+],
+"pearl": "Suspiciune mare, risc mic de sângerare: anticoagulează înainte de CT.",
+"steps": [
+{
+"h": "Oxigen dacă SpO₂ < 90%",
+"d": []
+},
+{
+"h": "Anticoagulează acum: alege unul",
+"d": [
+"Enoxaparină · 1 mg/kg s.c. la 12 h",
+"sau Apixaban · 10 mg p.o. la 12 h timp de 7 zile",
+"sau Rivaroxaban · 15 mg p.o. la 12 h timp de 21 de zile"
+],
+"n": "Apoi apixaban 5 mg la 12 h sau rivaroxaban 20 mg zilnic. Rivaroxaban cu mâncare. Enoxaparină o dată pe zi dacă ClCr < 30."
+},
+{
+"h": "Insuficiență renală sau posibilă tromboliză",
+"d": [
+"Heparină · 80 UI/kg i.v., apoi 18 UI/kg/h"
+],
+"n": "25.000 UI în 250 ml (100 UI/ml). aPTT sau anti-Xa la 6 h."
+},
+{
+"h": "Clasifică",
+"d": [],
+"n": "sPESI 0, VD și troponină normale → acasă dacă are sprijin. Disfuncție de VD + troponină → pat monitorizat; tromboliză doar dacă se agravează."
+},
+{
+"h": "Durată",
+"d": [],
+"n": "Minimum 3 luni."
+}
+],
+"warn": [
+"Tromboliză de rutină la pacient stabil: hemoragie majoră",
+"D-dimeri când probabilitatea e mare",
+"DOAC în sarcină (folosește HGMM) sau în sindrom antifosfolipidic (folosește warfarină)",
+"Bolusuri mari de lichide cu VD dilatat"
+],
+"call": [
+"Disfuncție de VD plus troponină → echipa de EP",
+"TAs < 90 sau lactat în creștere → EP cu risc mare"
+],
+"out": [
+"Prima doză dată, cu ora notată",
+"sPESI notat",
+"Funcție renală și trombocite",
+"Control la 1 săptămână și 3 luni"
+],
+"kw": [
+"EP",
+"durere pleuritică",
+"dispnee",
+"D-dimeri",
+"TVP"
+],
+"ref": "AHA/ACC 2026 PE, ESC 2019 PE"
+},
+{
+"id": "025",
+"sp": "pneumo",
+"t": "Embolie pulmonară cu risc mare (șoc)",
+"s": "EP cu TAs < 90, vasopresoare sau stop",
+"sev": "max",
+"k": [
+[
+"100 mg / 2 h",
+"alteplază i.v."
+],
+[
+"50 mg bolus",
+"alteplază în stop cardiac"
+],
+[
+"≤ 500 ml",
+"lichide, nu mai mult"
+]
+],
+"ask": [
+"Ecografie la pat: VD dilatat, tromb venos la membre",
+"Angio-CT doar dacă e destul de stabil",
+"Lactat, gazometrie, troponină, hemogramă, coagulare, probă de compatibilitate",
+"Contraindicații de tromboliză"
+],
+"pearl": "Șoc + VD dilatat + CT imposibil: tratează ca EP.",
+"steps": [
+{
+"h": "Oxigen, flux înalt la nevoie",
+"d": [],
+"n": "Evită intubația: poate provoca stop."
+},
+{
+"h": "Anticoagulează",
+"d": [
+"Heparină · 80 UI/kg i.v. bolus"
+],
+"n": "Apoi 18 UI/kg/h."
+},
+{
+"h": "Susține VD",
+"d": [
+"Noradrenalină · 0,05-0,1 mcg/kg/min i.v.",
+"NaCl 0,9% · 250 ml i.v. dacă VCI e mică"
+],
+"n": "Noradrenalină 8 mg în 250 ml glucoză 5% (32 mcg/ml). Debitul rămâne mic: dobutamină 2,5-10 mcg/kg/min."
+},
+{
+"h": "Tromboliză",
+"d": [
+"Alteplază · 10 mg i.v. bolus, apoi 90 mg în 2 h"
+],
+"n": "< 65 kg: total max. 1,5 mg/kg. Alternativă: streptokinază 1,5 milioane UI i.v. în 2 h (oprește heparina). Pauza heparinei în timpul alteplazei: după protocolul local."
+},
+{
+"h": "Stop cardiac",
+"d": [
+"Alteplază · 50 mg i.v. bolus"
+],
+"n": "Se poate repeta la 15 min. Continuă RCP 60-90 min."
+},
+{
+"h": "Tromboliză contraindicată sau eșuată",
+"d": [
+"Embolectomie pe cateter sau chirurgicală"
+],
+"n": "ECMO ca punte."
+}
+],
+"warn": [
+"Litri de lichide: agravează insuficiența de VD",
+"Să trimiți un instabil la CT neînsoțit",
+"Intubație fără vasopresor pornit",
+"Să nu faci tromboliză în stop"
+],
+"call": [
+"Toate → ATI, echipa de EP, cardiologie intervențională sau chirurgie cardiacă"
+],
+"out": [
+"TA, lactat și ecografie după tromboliză",
+"Examen neurologic la 15-30 min",
+"Fără puncții arteriale sau i.m.",
+"Heparină reluată când aPTT < 2 × normalul"
+],
+"kw": [
+"EP masivă",
+"șoc",
+"șoc obstructiv",
+"tromboliză",
+"insuficiență de VD"
+],
+"ref": "AHA/ACC 2026 PE, ESC 2019 PE, ERC 2025"
+},
+{
+"id": "026",
+"sp": "pneumo",
+"t": "Pneumonie comunitară, secție sau acasă",
+"s": "Febră, tuse, infiltrat nou, fără criterii de severitate",
+"sev": "mod",
+"k": [
+[
+"CURB-65 0-1",
+"acasă dacă SpO₂ ≥ 92%"
+],
+[
+"CURB-65 ≥ 2",
+"internează"
+],
+[
+"3-5 zile",
+"dacă e stabil clinic"
+]
+],
+"ask": [
+"Radiografie toracică sau ecografie pulmonară",
+"SpO₂, frecvență respiratorie, stare de conștiență",
+"Hemogramă, uree, creatinină, ionogramă, glicemie",
+"Gripă, COVID-19 în sezon",
+"Hemoculturi și cultură de spută dacă risc de MRSA sau Pseudomonas"
+],
+"pearl": "La vârstnici confuzia sau o cădere poate fi singurul semn.",
+"steps": [
+{
+"h": "Acasă, sănătos",
+"d": [
+"Amoxicilină · 1 g p.o. la 8 h",
+"sau Doxiciclină · 100 mg p.o. la 12 h"
+]
+},
+{
+"h": "Acasă, cu comorbidități",
+"d": [
+"Amoxicilină-acid clavulanic · 875/125 mg p.o. la 12 h",
+"+ Azitromicină · 500 mg p.o. ziua 1, apoi 250 mg zilnic"
+],
+"n": "Azitromicină 5 zile în total. Alternativă la ambele: levofloxacină 750 mg p.o. zilnic."
+},
+{
+"h": "Secție",
+"d": [
+"Ceftriaxonă · 1-2 g i.v. zilnic în 30 min",
+"+ Azitromicină · 500 mg i.v. sau p.o. zilnic"
+],
+"n": "Azitromicină i.v. în 250 ml în 1 h. Alergie severă la betalactamine: levofloxacină 750 mg i.v. zilnic în 90 min."
+},
+{
+"h": "Gripă pozitivă",
+"d": [
+"Oseltamivir · 75 mg p.o. la 12 h timp de 5 zile"
+],
+"n": "Ajustează la funcția renală."
+},
+{
+"h": "Suport",
+"d": [
+"Oxigen la SpO₂ 92-96%",
+"Paracetamol · 1 g p.o. la 6-8 h"
+],
+"n": "BPOC: 88-92%. Paracetamol max. 4 g/zi."
+}
+],
+"warn": [
+"Corticoizi în pneumonia non-severă",
+"Macrolidă sau chinolonă cu QT lung",
+"Chinolonă dacă e posibilă TBC",
+"Să trimiți acasă doar pe CURB-65 cu SpO₂ < 92%"
+],
+"call": [
+"Șoc, ventilație sau ≥ 3 criterii minore → pneumonie severă, ATI",
+"Revărsat → ecografie și puncție"
+],
+"out": [
+"Prima doză de antibiotic dată",
+"CURB-65 și SpO₂ notate",
+"Tolerează medicația orală",
+"Control la 48-72 h"
+],
+"kw": [
+"PAC",
+"tuse",
+"febră",
+"infiltrat",
+"spută"
+],
+"ref": "ATS 2025 CAP, ATS/IDSA 2019 CAP, BTS 2009"
+},
+{
+"id": "027",
+"sp": "pneumo",
+"t": "Pneumonie severă",
+"s": "Șoc, ventilație sau ≥ 3 criterii minore",
+"sev": "max",
+"k": [
+[
+"1 major",
+"sau ≥ 3 criterii minore: ATI"
+],
+[
+"< 1 h",
+"antibiotic dacă e în șoc"
+],
+[
+"200 mg/zi",
+"hidrocortizon"
+]
+],
+"ask": [
+"Gazometrie, lactat, hemogramă, creatinină, bilirubină",
+"Hemoculturi x 2, spută sau aspirat traheal",
+"Antigen urinar Legionella și pneumococ",
+"Gripă, COVID-19; PCR nazal MRSA",
+"Ecografie pulmonară: revărsat"
+],
+"pearl": "Criterii minore: FR ≥ 30, PaO₂/FiO₂ ≤ 250, multilobar, confuzie, uree mare, leucocite mici, trombocite mici, < 36 °C, hipotensiune.",
+"steps": [
+{
+"h": "Oxigenează",
+"d": [
+"Oxigen nazal cu flux înalt · 40-60 l/min"
+],
+"n": "SpO₂ 92-96%. Epuizat: intubează."
+},
+{
+"h": "Antibiotic acum",
+"d": [
+"Ceftriaxonă · 2 g i.v. zilnic în 30 min",
+"+ Azitromicină · 500 mg i.v. zilnic în 1 h"
+],
+"n": "Azitromicină în 250 ml; sau levofloxacină 750 mg i.v. în 90 min."
+},
+{
+"h": "Risc de MRSA",
+"d": [
+"Vancomicină · 25-30 mg/kg i.v. o dată, max. 3 g",
+"sau Linezolid · 600 mg i.v. la 12 h"
+],
+"n": "Vancomicină ≤ 1 g/h, apoi 15-20 mg/kg la 8-12 h după concentrații."
+},
+{
+"h": "Risc de Pseudomonas: înlocuiește ceftriaxona",
+"d": [
+"Piperacilină-tazobactam · 4,5 g i.v. la 6 h",
+"sau Cefepim · 2 g i.v. la 8 h"
+]
+},
+{
+"h": "Corticoid, dacă nu e gripă",
+"d": [
+"Hidrocortizon · 50 mg i.v. la 6 h"
+],
+"n": "4-7 zile dacă se ameliorează, apoi scade treptat."
+},
+{
+"h": "Șoc",
+"d": [
+"Cristaloid balansat · 30 ml/kg i.v. în 3 h",
+"Noradrenalină · 0,05-0,1 mcg/kg/min i.v."
+],
+"n": "Reevaluează la fiecare 500 ml. 8 mg în 250 ml glucoză 5% (32 mcg/ml)."
+}
+],
+"warn": [
+"Ore pierdute pe flux înalt care eșuează",
+"Betalactamină fără acoperire de atipici",
+"Corticoid în pneumonia gripală",
+"Să ratezi un empiem"
+],
+"call": [
+"Orice criteriu major sau ≥ 3 minore → ATI",
+"PaO₂/FiO₂ < 150 intubat → poziție prone"
+],
+"out": [
+"Culturi, ora antibioticului",
+"Lactat repetat la 2 h",
+"Indice ROX la 2, 6 și 12 h",
+"Doze renale verificate"
+],
+"kw": [
+"pneumonie ATI",
+"insuficiență respiratorie",
+"șoc septic",
+"Legionella"
+],
+"ref": "ATS/IDSA 2019, ERS/ESICM/ESCMID/ALAT 2023, ATS 2025"
+},
+{
+"id": "028",
+"sp": "pneumo",
+"t": "Insuficiență respiratorie acută: oxigen, flux înalt sau VNI",
+"s": "SpO₂ < 90% sau CO₂ în creștere: alege dispozitivul",
+"sev": "max",
+"k": [
+[
+"92-96%",
+"ținta SpO₂ obișnuită"
+],
+[
+"88-92%",
+"dacă risc de retenție de CO₂"
+],
+[
+"ROX ≥ 4,88",
+"fluxul înalt va reuși probabil"
+]
+],
+"ask": [
+"Gazometrie: hipoxemic sau hipercapnic?",
+"Ecografie pulmonară sau radiografie toracică",
+"EKG, BNP, hemogramă, creatinină",
+"Starea de bază și limitele terapeutice"
+],
+"pearl": "ROX = (SpO₂/FiO₂) ÷ frecvența respiratorie. Sub 2,85 la 2 h, 3,47 la 6 h sau 3,85 la 12 h: eșuează.",
+"steps": [
+{
+"h": "Începe",
+"d": [
+"Canulă nazală · 1-6 l/min",
+"Mască cu rezervor · 15 l/min dacă SpO₂ < 85%"
+],
+"n": "Apoi scade până la țintă."
+},
+{
+"h": "Hipercapnic, pH ≤ 7,35: VNI",
+"d": [
+"BiPAP · IPAP 10-12 / EPAP 4-5 cmH₂O"
+],
+"n": "BPOC, hipoventilație din obezitate. IPAP până la 15-20 (mai mult în obezitate)."
+},
+{
+"h": "Edem pulmonar",
+"d": [
+"CPAP · 5-10 cmH₂O",
+"sau BiPAP · 10-15 / 5 cmH₂O"
+]
+},
+{
+"h": "Hipoxemic: pneumonie, ARDS",
+"d": [
+"Oxigen nazal cu flux înalt · 40-60 l/min, 37 °C"
+],
+"n": "Începe cu FiO₂ 0,6-1,0, scade la țintă."
+},
+{
+"h": "Reevaluează la 1 h",
+"d": [],
+"n": "Frecvență, efort, pH, confort. Se ameliorează → continuă."
+},
+{
+"h": "Fără ameliorare: intubează",
+"d": [],
+"n": "VT 6 ml/kg ideal, platou ≤ 30 cmH₂O."
+}
+],
+"warn": [
+"VNI în comă (cu excepția narcozei cu CO₂), vărsături, traumatism facial sau pneumotorax nedrenat",
+"FiO₂ în creștere care ascunde agravarea",
+"SpO₂ 100% în BPOC",
+"Să sedezi un pacient care luptă cu masca fără să afli de ce"
+],
+"call": [
+"Epuizare, GCS < 10, șoc, pH < 7,25 sau FiO₂ > 0,6 → ATI"
+],
+"out": [
+"Ținta SpO₂ prescrisă",
+"Gazometrie la 1 h după orice schimbare",
+"Plan B și limită de timp scrise",
+"Cauza în tratament"
+],
+"kw": [
+"hipoxemie",
+"hipercapnie",
+"CPAP",
+"BiPAP",
+"flux înalt nazal",
+"detresă respiratorie"
+],
+"ref": "BTS 2017 Oxygen, ERS/ATS 2017 NIV, ERS 2022 HFNC"
+},
+{
+"id": "029",
+"sp": "pneumo",
+"t": "Pneumotorax spontan",
+"s": "Durere pleuritică bruscă și dispnee, stabil",
+"sev": "high",
+"k": [
+[
+"Simptome",
+"decid mai mult decât mărimea"
+],
+[
+"2,5 l",
+"oprește aspirația la acest volum"
+],
+[
+"7 zile",
+"fără zbor după rezolvare"
+]
+],
+"ask": [
+"Radiografie toracică în picioare; ecografie: fără glisare pleurală",
+"CT dacă are bule sau ai dubii",
+"SpO₂ și gazometrie dacă are boală pulmonară",
+"Primar sau secundar? Vârsta > 50 și fumător = tratează ca secundar"
+],
+"pearl": "Mare, dar nedureros, stabil și primar poate fi observat: mulți se reexpansionează fără dren.",
+"steps": [
+{
+"h": "Instabil?",
+"d": [
+"Decompresie cu ac sau digitală"
+],
+"n": "Vezi pneumotoraxul sufocant, fără radiografie."
+},
+{
+"h": "Oxigen și analgezie",
+"d": [
+"Oxigen la SpO₂ 92-96%",
+"Paracetamol · 1 g p.o. sau i.v."
+],
+"n": "BPOC: 88-92%."
+},
+{
+"h": "Primar, simptome minime",
+"d": [
+"Observă"
+],
+"n": "Repetă radiografia la 4-6 h; acasă dacă e stabil, control în 2-4 zile."
+},
+{
+"h": "Primar, simptomatic",
+"d": [
+"Lidocaină 1% · până la 3 mg/kg local",
+"Aspirație cu ac · 16-18 G"
+],
+"n": "Sau dispozitiv ambulator. Triunghiul de siguranță sau spațiul 2 intercostal, linia medioclaviculară."
+},
+{
+"h": "Aspirația eșuează, secundar, bilateral sau hemopneumotorax",
+"d": [
+"Dren toracic · 8-14 Fr"
+],
+"n": "Sistem sub apă, fără aspirație inițial. Internează."
+}
+],
+"warn": [
+"Bulă confundată cu pneumotorax: întâi CT",
+"Clamparea unui dren care barbotează",
+"VNI fără dren toracic",
+"Aspirație imediată: edem de reexpansiune"
+],
+"call": [
+"Pierdere de aer > 3-5 zile, recidivă, bilateral sau hemotorax → chirurgie toracică",
+"Secundar → internare, pneumologie"
+],
+"out": [
+"Radiografie după procedură",
+"Știe că revine dacă are dispnee",
+"Fără scufundări dacă nu e operat",
+"Sfat de renunțare la fumat"
+],
+"kw": [
+"plămân colabat",
+"durere pleuritică",
+"dispnee bruscă",
+"fumător înalt"
+],
+"ref": "BTS 2023 Pleural Disease, ERS/EACTS/ESTS 2024"
+},
+{
+"id": "030",
+"sp": "pneumo",
+"t": "Pneumotorax sufocant",
+"s": "Șoc, murmur vezicular absent, jugulare turgescente",
+"sev": "max",
+"k": [
+[
+"Fără radiografie",
+"diagnostic clinic"
+],
+[
+"≥ 8 cm",
+"lungimea acului, 14-16 G"
+],
+[
+"spațiul 4-5",
+"imediat anterior de linia axilară medie"
+]
+],
+"ask": [
+"Clinic: hipotensiune, hipoxie, murmur absent unilateral",
+"Ecografie doar dacă durează secunde",
+"Ventilat: presiune mare bruscă în căile aeriene",
+"Radiografie toracică doar după decompresie"
+],
+"pearl": "Devierea traheei e tardivă și adesea lipsește. Nu o aștepta.",
+"steps": [
+{
+"h": "Oxigen cu flux mare",
+"d": [
+"Oxigen · 15 l/min pe mască cu rezervor"
+]
+},
+{
+"h": "Decomprimă imediat",
+"d": [
+"Ac · 14-16 G, ≥ 8 cm"
+],
+"n": "Spațiul 4-5 intercostal, imediat anterior de linia axilară medie, sau spațiul 2 pe linia medioclaviculară. Pe marginea superioară a coastei."
+},
+{
+"h": "Ventilat, în stop sau acul eșuează",
+"d": [
+"Toracostomie digitală"
+],
+"n": "Spațiul 4-5: incizie, disecție boantă, explorare cu degetul."
+},
+{
+"h": "Mereu urmată de dren",
+"d": [
+"Dren toracic · 28-32 Fr în traumă",
+"sau 14 Fr ori mai mare dacă e spontan"
+],
+"n": "Lidocaină 1% până la 3 mg/kg dacă e conștient. Sistem sub apă."
+},
+{
+"h": "Durere",
+"d": [
+"Fentanil · 25-50 mcg i.v. lent"
+],
+"n": "După ce își revine TA."
+}
+],
+"warn": [
+"Să aștepți radiografia",
+"Canulă scurtă obișnuită: nu ajunge la pleură",
+"Să crezi că acul e tratamentul final: se îndoaie în câteva minute",
+"Ventilație cu presiune pozitivă înainte de decompresie"
+],
+"call": [
+"Toate → chirurg sau ATI după decompresie",
+"Pierdere masivă continuă de aer → leziune bronșică, chirurgie toracică"
+],
+"out": [
+"TA și SpO₂ își revin în câteva minute",
+"Drenul oscilează sau barbotează",
+"Radiografie toracică: poziție",
+"Reverifică dacă se agravează: dren îndoit?"
+],
+"kw": [
+"șoc",
+"murmur vezicular absent",
+"decompresie cu ac",
+"traumă",
+"pacient ventilat"
+],
+"ref": "ATLS 10th edition, BTS 2023 Pleural Disease, ERC 2025"
+},
+{
+"id": "031",
+"sp": "pneumo",
+"t": "Hemoptizie",
+"s": "Tuse cu sânge: ucide calea aeriană, nu volumul",
+"sev": "high",
+"k": [
+[
+"> 200 ml/24 h",
+"sau orice detresă = masivă"
+],
+[
+"Partea care sângerează",
+"în jos"
+],
+[
+"≥ 8.0",
+"mărimea sondei dacă intubezi"
+]
+],
+"ask": [
+"Hemogramă, coagulare, creatinină, probă de compatibilitate, sumar de urină",
+"Radiografie toracică, apoi angio-CT",
+"SpO₂, gazometrie",
+"Spută pentru TBC și cultură",
+"Anticoagulante? Sursă nazală sau gastrică?"
+],
+"pearl": "Moartea vine prin asfixie: 150 ml de cheag pot umple căile aeriene.",
+"steps": [
+{
+"h": "Protejează plămânul bun",
+"d": [
+"Culcat cu partea care sângerează în jos"
+],
+"n": "Oxigen, aspirație, două linii i.v. groase. Izolează dacă e posibilă TBC."
+},
+{
+"h": "Acid tranexamic",
+"d": [
+"Acid tranexamic nebulizat · 500 mg la 8 h"
+],
+"n": "5 ml din 100 mg/ml, nediluat. Cele mai bune dovezi sunt în sângerarea non-masivă. Alternativă: 1 g i.v. în 10 min."
+},
+{
+"h": "Antagonizează anticoagularea",
+"d": [
+"Warfarină: vitamina K · 10 mg i.v. în 20-30 min + 4F-PCC · 25-50 UI/kg i.v."
+],
+"n": "Fără PCC: plasmă 15 ml/kg. DOAC și pericol de viață: antidot specific sau 4F-PCC 50 UI/kg."
+},
+{
+"h": "Masivă: intubează",
+"d": [
+"Ketamină · 1 mg/kg i.v.",
+"Rocuroniu · 1,2 mg/kg i.v."
+],
+"n": "Sondă ≥ 8,0 pentru bronhoscopie. Sângerare stângă: bronhia principală dreaptă; sângerare dreaptă: cea stângă."
+},
+{
+"h": "Oprește sângerarea",
+"d": [
+"Embolizarea arterelor bronșice",
+"Bronhoscopie"
+]
+}
+],
+"warn": [
+"Culcat cu plămânul care sângerează în sus",
+"Sedare profundă sau antitusive fără cale aeriană",
+"Sondă mică, care se înfundă cu cheag",
+"Externarea unui fumător cu spută sangvinolentă fără imagistică și control"
+],
+"call": [
+"Masivă sau detresă respiratorie → ATI, radiologie intervențională, chirurgie toracică"
+],
+"out": [
+"Volumul sângerării măsurat",
+"Hemoglobină repetată la 4-6 h",
+"Partea sângerării notată",
+"Minoră: CT și pneumologie programate"
+],
+"kw": [
+"tuse cu sânge",
+"TBC",
+"bronșiectazie",
+"cancer pulmonar"
+],
+"ref": "Wand 2018 (CHEST, nebulized tranexamic acid); local protocol"
+},
+{
+"id": "032",
+"sp": "pneumo",
+"t": "Revărsat pleural și empiem",
+"s": "Revărsat nou: puncție; infectat: drenaj",
+"sev": "high",
+"k": [
+[
+"pH ≤ 7,2",
+"drenează-l"
+],
+[
+"Puroi",
+"drenează, fără pH"
+],
+[
+"≤ 1,5 l",
+"per ședință de drenaj"
+]
+],
+"ask": [
+"Ecografie toracică pentru marcarea locului",
+"Lichid: pH (seringă de gazometrie), proteine, LDH, glucoză, celule, Gram, cultură, citologie",
+"Proteine și LDH serice pentru criteriile Light",
+"Hemoculturi dacă are febră",
+"CT cu contrast dacă e cloazonat"
+],
+"pearl": "Revărsate bilaterale, insuficiență cardiacă, fără febră: întâi diuretic.",
+"steps": [
+{
+"h": "Puncție diagnostică",
+"d": [
+"Lidocaină 1% · până la 3 mg/kg local",
+"Ac 21 G, 50 ml"
+],
+"n": "Ecoghidat, pe marginea superioară a coastei."
+},
+{
+"h": "Exsudat + infecție: antibiotic",
+"d": [
+"Ceftriaxonă · 2 g i.v. zilnic",
+"+ Metronidazol · 500 mg i.v. la 8 h"
+],
+"n": "Alternativă: ampicilină-sulbactam 3 g i.v. la 6 h. Fără aminoglicozide."
+},
+{
+"h": "Nosocomial",
+"d": [
+"Piperacilină-tazobactam · 4,5 g i.v. la 6 h",
+"+ Vancomicină · 25-30 mg/kg i.v. o dată, max. 3 g"
+],
+"n": "Vancomicină ≤ 1 g/h."
+},
+{
+"h": "Puroi, pH ≤ 7,2 sau glucoză < 60 mg/dl (3,3 mmol/l)",
+"d": [
+"Dren toracic · 12-14 Fr"
+],
+"n": "Spală cu ser fiziologic 20-30 ml la 6 h."
+},
+{
+"h": "Nu drenează, septic",
+"d": [
+"Alteplază · 10 mg + dornază alfa · 5 mg intrapleural"
+],
+"n": "Fiecare în 30 ml ser fiziologic, clampează 1 h, de două ori pe zi timp de 3 zile. Doar specialistul."
+}
+],
+"warn": [
+"Empiem tratat doar cu antibiotic",
+"Drenaj rapid > 1,5 l: edem de reexpansiune",
+"Aer sau lidocaină în seringa de pH: rezultat fals",
+"Puncție oarbă, fără ecografie"
+],
+"call": [
+"Empiem sau revărsat complicat → pneumologie",
+"Sepsis sau colecție persistente la 5-7 zile → chirurgie toracică",
+"Revărsat sangvin brusc → hemotorax, chirurg"
+],
+"out": [
+"Radiografie sau ecografie după",
+"Debitul drenului notat",
+"Rezultatele lichidului urmărite",
+"Tromboprofilaxie"
+],
+"kw": [
+"lichid pleural",
+"parapneumonic",
+"toracocenteză",
+"matitate",
+"puroi"
+],
+"ref": "BTS 2023 Pleural Disease"
+},
+{
+"id": "033",
+"sp": "pneumo",
+"t": "Obstrucție de cale aeriană superioară și înec cu corp străin",
+"s": "Nu poate vorbi, stridor, tuse fără sunet",
+"sev": "max",
+"k": [
+[
+"5 + 5",
+"lovituri interscapulare, compresii abdominale"
+],
+[
+"Tuse fără sunet",
+"obstrucție completă"
+],
+[
+"sondă 6,0",
+"acces bisturiu-bougie"
+]
+],
+"ask": [
+"Corp străin, alergie, infecție, arsură, tumoră sau traumă?",
+"Vorbește? Tușește? Salivează?",
+"SpO₂ (semn tardiv)",
+"Radiografie sau CT de gât doar dacă e stabil și însoțit"
+],
+"pearl": "Salivație, stă aplecat în față, voce înăbușită: epiglotită. Nu îl culca și nu forța examenul gâtului.",
+"steps": [
+{
+"h": "Corp străin, tuse eficientă",
+"d": [],
+"n": "Încurajează tusea. Nu interveni."
+},
+{
+"h": "Tuse ineficientă, conștient",
+"d": [
+"5 lovituri interscapulare, apoi 5 compresii abdominale"
+],
+"n": "Repetă. Gravidă sau obezitate mare: compresii toracice."
+},
+{
+"h": "Inconștient",
+"d": [
+"RCP"
+],
+"n": "Uită-te înainte de fiecare ventilație, scoate doar obiectele vizibile. Laringoscop + pensă Magill."
+},
+{
+"h": "Edem: alergic, infecțios, arsură",
+"d": [
+"Adrenalină nebulizată · 5 mg",
+"Dexametazonă · 10 mg i.v."
+],
+"n": "Adrenalină: 5 ml din 1 mg/ml, nediluat. Anafilaxie: întâi 0,5 mg i.m."
+},
+{
+"h": "Epiglotită",
+"d": [
+"Ceftriaxonă · 2 g i.v. în 30 min"
+],
+"n": "Intubație vigilă, gâtul pregătit."
+},
+{
+"h": "Nu poți intuba, nu poți oxigena",
+"d": [
+"Cricotirotomie cu bisturiul"
+],
+"n": "Lamă nr. 10, bougie, sondă 6,0 cu balonaș."
+}
+],
+"warn": [
+"Căutare oarbă cu degetul: împinge obiectul mai adânc",
+"Sedare sau curarizare fără gâtul pregătit",
+"Încercări repetate de intubație în loc de cricotirotomie",
+"Externare după compresii abdominale fără examen"
+],
+"call": [
+"Stridor → anestezist și ORL la pat, sala de operație",
+"Tuse sau wheezing persistent după înec → bronhoscopie"
+],
+"out": [
+"SpO₂ și voce normale",
+"Plămâni simetrici",
+"Abdomen examinat după compresii",
+"Trusă de cricotirotomie la pat"
+],
+"kw": [
+"corp străin",
+"stridor",
+"Heimlich",
+"epiglotită",
+"cricotirotomie"
+],
+"ref": "AHA 2025, ERC 2025, DAS 2015"
+},
+{
+"id": "034",
+"sp": "shock",
+"t": "Stop cardiac: FV sau TV fără puls",
+"s": "Ritm șocabil: defibrilarea salvează",
+"sev": "max",
+"k": [
+[
+"120-200 J",
+"bifazic (monofazic 360)"
+],
+[
+"1 mg",
+"adrenalină la 3-5 min"
+],
+[
+"300 mg",
+"amiodaronă, apoi 150 mg"
+]
+],
+"ask": [
+"Ritmul verificat la 2 min, pauză < 10 s",
+"Capnografie",
+"K⁺ și glicemie din prima probă",
+"Ecografie doar în pauze",
+"Cu martori? De cât timp e căzut?"
+],
+"pearl": "Încarcă în timpul compresiilor. Orice pauză înainte de șoc scade supraviețuirea.",
+"steps": [
+{
+"h": "RCP și șoc",
+"d": [
+"Defibrilare · 120-200 J bifazic"
+],
+"n": "Folosește energia aparatului; dacă n-o știi, maximum. Reia RCP imediat: 100-120/min, 5-6 cm adâncime, 30:2 până la intubație."
+},
+{
+"h": "RCP 2 min, șoc 2, acces i.v./i.o.",
+"d": [
+"Adrenalină · 1 mg i.v."
+],
+"n": "După șocul 2 (AHA) sau 3 (ERC). La 3-5 min. Spălare cu 20 ml."
+},
+{
+"h": "După șocul 3",
+"d": [
+"Amiodaronă · 300 mg i.v. bolus",
+"sau Lidocaină · 1-1,5 mg/kg i.v."
+],
+"n": "A doua doză după șocul 5: amiodaronă 150 mg sau lidocaină 0,5-0,75 mg/kg."
+},
+{
+"h": "Torsade",
+"d": [
+"Sulfat de magneziu · 2 g i.v. bolus"
+]
+},
+{
+"h": "Refractară după 3 șocuri",
+"d": [],
+"n": "Mută padelele anteroposterior. Ia în calcul șoc dublu secvențial, ECPR."
+},
+{
+"h": "Cauze reversibile",
+"d": [],
+"n": "Întâi tromboza coronariană; apoi hipoxie, K⁺, hipotermie, EP, toxice."
+}
+],
+"warn": [
+"Să verifici pulsul imediat după șoc",
+"Adrenalină înainte de primul șoc în FV",
+"Oprirea compresiilor pentru intubație",
+"Hiperventilație: 10 respirații/min cu sondă"
+],
+"call": [
+"FV refractară → ECMO sau sala de cateterism, devreme",
+"ROSC cu supradenivelare ST → sala de cateterism"
+],
+"out": [
+"Orele șocurilor și medicamentelor notate",
+"ETCO₂ ≥ 10 mmHg, ideal > 20",
+"Cel care comprimă schimbat la 2 min",
+"Protocolul ROSC pregătit"
+],
+"kw": [
+"fibrilație ventriculară",
+"defibrilare",
+"RCP",
+"stop cardiorespirator",
+"SVA"
+],
+"ref": "AHA 2025, ERC 2025",
+"ecg": [
+[
+"FV",
+"vf"
+],
+[
+"TV fără puls",
+"vt"
+]
+]
+},
+{
+"id": "035",
+"sp": "shock",
+"t": "Stop cardiac: asistolă sau AEP",
+"s": "Ritm neșocabil: găsește cauza",
+"sev": "max",
+"k": [
+[
+"1 mg",
+"adrenalină cât mai repede"
+],
+[
+"4 H, 4 T",
+"găsește cauza"
+],
+[
+"< 10 mmHg",
+"ETCO₂ la 20 min: prognostic prost"
+]
+],
+"ask": [
+"Confirmă în două derivații, amplitudine crescută, cabluri conectate",
+"Gazometrie: K⁺, glicemie, hemoglobină, pH",
+"Ecografie în pauze: tamponadă, VD, mișcare",
+"ETCO₂",
+"Anamneză: dializă, traumă, medicamente, tromb"
+],
+"pearl": "AEP cu QRS îngust sugerează cauză mecanică (hemoragie, tamponadă, pneumotorax, EP); QRS larg sugerează K⁺ sau toxice.",
+"steps": [
+{
+"h": "RCP",
+"d": [],
+"n": "100-120/min, 5-6 cm, 30:2 sau 10 respirații/min după intubație. Ritmul la 2 min."
+},
+{
+"h": "Adrenalină imediat",
+"d": [
+"Adrenalină · 1 mg i.v. sau i.o."
+],
+"n": "La 3-5 min. Spălare cu 20 ml."
+},
+{
+"h": "Hipovolemie, hipoxie",
+"d": [
+"Cristaloid balansat · 1000 ml i.v. rapid sau sânge",
+"Oxigen 100%"
+]
+},
+{
+"h": "Hiperpotasemie",
+"d": [
+"Clorură de calciu 10% · 10 ml i.v. bolus",
+"sau Calciu gluconic 10% · 30 ml i.v. bolus",
+"Bicarbonat de sodiu · 50 mEq i.v."
+],
+"n": "Spală linia între calciu și bicarbonat. Apoi insulină rapidă 10 UI + glucoză 25 g i.v."
+},
+{
+"h": "Pneumotorax sufocant, tamponadă",
+"d": [
+"Toracostomie digitală",
+"Pericardiocenteză"
+]
+},
+{
+"h": "Tromboză, toxice",
+"d": [
+"EP: alteplază · 50 mg i.v. bolus"
+],
+"n": "Se poate repeta la 15 min; RCP 60-90 min. Toxice: antidot."
+}
+],
+"warn": [
+"Șoc electric în asistolă",
+"Atropina: nu se mai recomandă",
+"Bicarbonat sau calciu de rutină, fără motiv",
+"Oprire prea devreme în hipotermie, supradozaj sau EP"
+],
+"call": [
+"Cauză reversibilă pe care nu o poți trata → specialist sau ECMO acum",
+"Gravidă ≥ 20 de săptămâni → deplasează uterul, cezariană până la 5 min"
+],
+"out": [
+"Fiecare H și T verificat cu voce tare",
+"Decizia de oprire luată de echipă",
+"Familia informată",
+"Orele notate"
+],
+"kw": [
+"asistolă",
+"AEP",
+"RCP",
+"cauze reversibile",
+"stop cardiorespirator"
+],
+"ref": "AHA 2025, ERC 2025"
+},
+{
+"id": "036",
+"sp": "shock",
+"t": "După revenirea circulației (ROSC)",
+"s": "Pulsul a revenit: prima oră protejează creierul",
+"sev": "max",
+"k": [
+[
+"TAM ≥ 65",
+"mmHg, TAs > 90"
+],
+[
+"32-37,5 °C",
+"și fără febră"
+],
+[
+"PaCO₂ 35-45",
+"mmHg"
+]
+],
+"ask": [
+"EKG cu 12 derivații, ideal ≥ 8 min după ROSC",
+"Gazometrie, K⁺, glicemie, lactat, troponină",
+"Ecografie și radiografie toracică",
+"CT cranian și torace-bazin dacă nu e clară cauza",
+"EEG dacă e în comă"
+],
+"pearl": "Fără prognostic din primele ore: așteaptă minimum 72 h după normotermie, fără sedare.",
+"steps": [
+{
+"h": "Cale aeriană și ventilație",
+"d": [
+"Oxigen 100%, apoi SpO₂ 94-98%"
+],
+"n": "AHA 2025 acceptă 90-98%. Frecvență 10/min, ajustează după PaCO₂."
+},
+{
+"h": "Tensiunea arterială",
+"d": [
+"Noradrenalină · 0,05-0,1 mcg/kg/min i.v.",
+"Cristaloid balansat · 250-500 ml i.v."
+],
+"n": "Noradrenalină 8 mg în 250 ml glucoză 5% (32 mcg/ml)."
+},
+{
+"h": "Cauză coronariană",
+"d": [],
+"n": "Supradenivelare ST → coronarografie acum. Fără ea și stabil: poate aștepta."
+},
+{
+"h": "În comă: controlează temperatura",
+"d": [
+"Țintă 32-37,5 °C"
+],
+"n": "Țintă constantă timp de ≥ 36 h. Evită perfuziile rapide de ser rece."
+},
+{
+"h": "Sedează, urmărește convulsiile",
+"d": [
+"Propofol · 5-50 mcg/kg/min i.v.",
+"Convulsii: levetiracetam · 60 mg/kg i.v. în 15 min"
+],
+"n": "Levetiracetam max. 4500 mg, în 100 ml. Fără profilaxie."
+},
+{
+"h": "Stop aritmic",
+"d": [
+"Amiodaronă · 1 mg/min i.v. timp de 6 h"
+],
+"n": "Doar dacă recidivează TV/FV; apoi 0,5 mg/min."
+}
+],
+"warn": [
+"Hiperventilație: ischemie cerebrală",
+"FiO₂ ținut la 100% ore întregi",
+"Febră netratată",
+"Oprirea tratamentului în primele ore"
+],
+"call": [
+"Toate → ATI",
+"Supradenivelare ST, șoc sau TV/FV recurentă → sala de cateterism"
+],
+"out": [
+"Glicemie 70-180 mg/dl (4-10 mmol/l)",
+"Poziția sondei și ETCO₂",
+"Temperatură continuă",
+"Capul la 30°"
+],
+"kw": [
+"post-stop cardiac",
+"controlul temperaturii",
+"comă",
+"revenirea pulsului"
+],
+"ref": "AHA 2025, ERC/ESICM 2025"
+},
+{
+"id": "037",
+"sp": "shock",
+"t": "Anafilaxie",
+"s": "Piele plus cale aeriană, respirație sau circulație, ori hipotensiune",
+"sev": "max",
+"k": [
+[
+"0,5 mg i.m.",
+"adrenalină, fața externă a coapsei"
+],
+[
+"5-15 min",
+"repetă dacă nu răspunde"
+],
+[
+"Fără semne cutanate",
+"la până la 20%"
+]
+],
+"ask": [
+"Diagnostic clinic: fără analize",
+"Monitorizare SpO₂, TA, EKG",
+"Declanșator: aliment, medicament, înțepătură, latex",
+"Triptază la 1-2 h (până la 4 h) dacă ai"
+],
+"pearl": "Se moare din adrenalina dată târziu, nu din adrenalină.",
+"steps": [
+{
+"h": "Întâi adrenalină",
+"d": [
+"Adrenalină · 0,5 mg i.m., fața externă a coapsei"
+],
+"n": "0,5 ml din 1 mg/ml. Repetă la 5-15 min."
+},
+{
+"h": "Poziție, îndepărtează declanșatorul",
+"d": [
+"Oxigen · 10-15 l/min"
+],
+"n": "Culcat cu picioarele ridicate; în șezut dacă e dispneic; pe partea stângă dacă e gravidă."
+},
+{
+"h": "Hipotensiv",
+"d": [
+"NaCl 0,9% · 1000 ml i.v. rapid"
+],
+"n": "Repetă după răspuns."
+},
+{
+"h": "Bronhospasm sau stridor",
+"d": [
+"Salbutamol nebulizat · 2,5-5 mg",
+"Stridor: adrenalină nebulizată · 5 mg"
+],
+"n": "Pe lângă adrenalina i.m."
+},
+{
+"h": "Fără răspuns după 2 doze i.m.",
+"d": [
+"Adrenalină · 0,05-0,1 mcg/kg/min i.v."
+],
+"n": "4 mg în 250 ml glucoză 5% (16 mcg/ml): 70 kg = 13-26 ml/h. Titrează. Sub betablocant: glucagon 1-2 mg i.v. în 5 min, apoi 5-15 mcg/min."
+},
+{
+"h": "Doar după aceea",
+"d": [
+"Cetirizină · 10 mg p.o.",
+"Hidrocortizon · 200 mg i.v."
+],
+"n": "Opțional. Nu tratează șocul."
+}
+],
+"warn": [
+"Antihistaminic sau corticoid în loc de adrenalină",
+"Bolus i.v. de 1 mg adrenalină la pacient cu puls",
+"Ridicarea bruscă în picioare sau în șezut: stop",
+"Injecție s.c. sau în deltoid: absorbție lentă"
+],
+"call": [
+"> 2 doze de adrenalină, stridor sau hipotensiune persistentă → ATI, perfuzie, cale aeriană"
+],
+"out": [
+"Observat ≥ 6 h, ≥ 12 h dacă e severă sau > 2 doze",
+"Autoinjectoare de adrenalină prescrise",
+"Declanșator notat",
+"Trimitere la alergolog"
+],
+"kw": [
+"reacție alergică",
+"urticarie",
+"angioedem",
+"înțepătură de albină",
+"hipotensiune"
+],
+"ref": "WAO 2020, Resuscitation Council UK 2021, ERC 2025"
+},
+{
+"id": "038",
+"sp": "shock",
+"t": "Șoc nediferențiat",
+"s": "Hipotensiune sau hipoperfuzie, cauză necunoscută",
+"sev": "max",
+"k": [
+[
+"TAM ≥ 65",
+"mmHg, prima țintă"
+],
+[
+"Lactat > 2",
+"mmol/l sau piele rece"
+],
+[
+"4 tipuri",
+"gol, pompă, blocaj, scurgere"
+]
+],
+"ask": [
+"Ecografie: inimă, VCI, plămâni, abdomen, aortă",
+"EKG cu 12 derivații",
+"Gazometrie, lactat, K⁺, glicemie, hemogramă, creatinină, troponină, coagulare",
+"Test de sarcină, probă de compatibilitate, culturi"
+],
+"pearl": "Indicele de șoc (FC ÷ TAs) ≥ 0,9 detectează șocul când TA pare încă normală.",
+"steps": [
+{
+"h": "Oxigen, 2 linii i.v. groase, monitor",
+"d": [
+"Cristaloid balansat · 250-500 ml i.v. în 10-15 min"
+],
+"n": "Reevaluează după fiecare bolus. Nu dacă plămânii sunt „uzi”."
+},
+{
+"h": "TAM < 65: nu aștepta",
+"d": [
+"Noradrenalină · 0,05-0,1 mcg/kg/min i.v."
+],
+"n": "8 mg în 250 ml glucoză 5% (32 mcg/ml). Poți începe pe o venă periferică bună."
+},
+{
+"h": "Inimă goală, VCI colabată",
+"d": [],
+"n": "Hemoragie sau deshidratare: sânge sau lichide; caută ectopică, anevrism, hemoragie digestivă."
+},
+{
+"h": "Contractilitate slabă, linii B",
+"d": [
+"Dobutamină · 2,5-5 mcg/kg/min i.v."
+],
+"n": "Cardiogen: EKG, sala de cateterism."
+},
+{
+"h": "VCI plină, plămâni curați",
+"d": [],
+"n": "Obstructiv: pneumotorax sufocant → decomprimă; tamponadă → drenează; EP → tromboliză."
+},
+{
+"h": "Cald, hiperdinamic",
+"d": [
+"Adrenalină · 0,5 mg i.m. dacă e anafilaxie",
+"Piperacilină-tazobactam · 4,5 g i.v. dacă e sepsis"
+],
+"n": "Și criza suprarenaliană: hidrocortizon 100 mg i.v."
+}
+],
+"warn": [
+"Litri de lichide înainte să te uiți la inimă",
+"Să trimiți un instabil la CT fără plan",
+"Să uiți sarcina, hemoragia digestivă și criza suprarenaliană",
+"TA normală la hipertensiv sau sub betablocant"
+],
+"call": [
+"Necesar de vasopresor sau lactat ≥ 4 → ATI",
+"Hemoragie, tamponadă sau STEMI → chirurg sau sala de cateterism"
+],
+"out": [
+"Tipul de șoc scris",
+"Lactat la 2 h",
+"Diureză ≥ 0,5 ml/kg/h",
+"Reumplere capilară ≤ 3 s"
+],
+"kw": [
+"hipotensiune",
+"RUSH",
+"lactat",
+"hipoperfuzie",
+"extremități reci"
+],
+"ref": "ESICM 2025 Shock and Hemodynamic Monitoring, SSC 2026"
+},
+{
+"id": "039",
+"sp": "shock",
+"t": "Șoc septic: vasopresoare",
+"s": "Sepsis cu TAM < 65 în ciuda lichidelor inițiale",
+"sev": "max",
+"k": [
+[
+"TAM 65",
+"60-65 dacă are vârsta ≥ 65"
+],
+[
+"30 ml/kg",
+"cristaloid în primele 3 h"
+],
+[
+"0,03 UI/min",
+"vasopresină, doză fixă"
+]
+],
+"ask": [
+"Lactat acum și la 2 h",
+"Hemoculturi înainte de antibiotic, dacă nu întârzie",
+"Creatinină, bilirubină, trombocite, coagulare",
+"Ecografie: funcția VS, VCI",
+"Imagistica sursei"
+],
+"pearl": "Începe noradrenalina pe venă periferică acum: așteptarea cateterului central costă organe.",
+"steps": [
+{
+"h": "Antibiotic în 1 h, lichidele curg",
+"d": [
+"Cristaloid balansat · 30 ml/kg i.v."
+],
+"n": "În bolusuri de 500 ml, reevaluând de fiecare dată."
+},
+{
+"h": "Întâi",
+"d": [
+"Noradrenalină · 0,05-0,1 mcg/kg/min i.v."
+],
+"n": "8 mg în 250 ml glucoză 5% (32 mcg/ml): 70 kg = 7-13 ml/h. Crește la 2-5 min."
+},
+{
+"h": "Noradrenalină ≥ 0,25 mcg/kg/min: adaugă",
+"d": [
+"Vasopresină · 0,03 UI/min i.v."
+],
+"n": "20 UI în 100 ml NaCl 0,9% (0,2 UI/ml): 9 ml/h. Nu titra."
+},
+{
+"h": "Același prag timp de ≥ 4 h: corticoid",
+"d": [
+"Hidrocortizon · 50 mg i.v. la 6 h"
+]
+},
+{
+"h": "Tot TAM < 65",
+"d": [
+"Adrenalină · 0,05-0,5 mcg/kg/min i.v."
+],
+"n": "4 mg în 250 ml glucoză 5% (16 mcg/ml): 70 kg de la 13 ml/h. Crește lactatul."
+},
+{
+"h": "Funcție VS slabă, piele rece",
+"d": [
+"Dobutamină · 2,5-10 mcg/kg/min i.v."
+],
+"n": "250 mg în 250 ml glucoză 5% (1 mg/ml). Sau doar adrenalină."
+}
+],
+"warn": [
+"Dopamină: mai multe aritmii",
+"Să continui lichidele fără să verifici răspunsul",
+"Vasopresoare fără drenajul sursei",
+"Linie periferică în mână: extravazare"
+],
+"call": [
+"Toate → ATI",
+"Abces, obstrucție sau necroză → controlul sursei cât mai repede"
+],
+"out": [
+"Locul i.v. verificat din oră în oră",
+"Reumplere capilară ≤ 3 s",
+"Diureză ≥ 0,5 ml/kg/h",
+"Linie arterială și centrală când se poate"
+],
+"kw": [
+"sepsis",
+"noradrenalină",
+"vasopresină",
+"hipotensiune",
+"lactat"
+],
+"ref": "SSC 2026, SSC 2021"
+},
+{
+"id": "040",
+"sp": "shock",
+"t": "Șoc cardiogen",
+"s": "TAs < 90 cu insuficiență de pompă și hipoperfuzie",
+"sev": "max",
+"k": [
+[
+"TAs < 90",
+"timp de 30 min sau vasopresor"
+],
+[
+"Sala de cateterism",
+"dacă e infarct, imediat"
+],
+[
+"TAM ≥ 65",
+"mmHg, ținta"
+]
+],
+"ask": [
+"EKG cu 12 derivații: STEMI?",
+"Ecografie: VS, VD, valve, tamponadă, ruptură de sept",
+"Lactat, gazometrie, troponină, creatinină, K⁺",
+"Radiografie toracică sau ecografie pulmonară"
+],
+"pearl": "Rece și umed e tipic, dar unul din trei are plămânii curați: uită-te la piele și la lactat.",
+"steps": [
+{
+"h": "Infarct: reperfuzează",
+"d": [
+"Aspirină · 162-325 mg mestecată",
+"Heparină · 70-100 UI/kg i.v."
+],
+"n": "PCI de urgență pe artera vinovată, oricare ar fi întârzierea."
+},
+{
+"h": "Fără congestie",
+"d": [
+"NaCl 0,9% · 250 ml i.v. în 10-15 min"
+],
+"n": "O singură dată, apoi reevaluează."
+},
+{
+"h": "TAM < 65",
+"d": [
+"Noradrenalină · 0,05-0,1 mcg/kg/min i.v."
+],
+"n": "8 mg în 250 ml glucoză 5% (32 mcg/ml)."
+},
+{
+"h": "Debitul rămâne mic",
+"d": [
+"Dobutamină · 2,5 mcg/kg/min i.v.",
+"sau Milrinonă · 0,125-0,5 mcg/kg/min i.v."
+],
+"n": "Dobutamină 250 mg în 250 ml (1 mg/ml), până la 20. Milrinonă 20 mg în 100 ml (0,2 mg/ml), fără bolus; redu în insuficiență renală."
+},
+{
+"h": "Congestiv, după ce e perfuzat",
+"d": [
+"Furosemid · 40-80 mg i.v."
+],
+"n": "VNI dacă e treaz; intubează dacă e epuizat."
+},
+{
+"h": "Ritm",
+"d": [
+"Cardioversie sincronă sau stimulare"
+],
+"n": "Dacă șocul e dat de FA rapidă, TV sau bloc."
+}
+],
+"warn": [
+"Betablocante sau blocante de calciu în șoc",
+"Dobutamină singură cu TAs < 80",
+"Să ratezi tamponada, insuficiența valvulară acută sau ruptura de sept",
+"Inducție cu doză plină de propofol"
+],
+"call": [
+"Toate → ATI, sala de cateterism, echipa de șoc",
+"Lactat în creștere sau nevoie de al doilea medicament → centru cu suport mecanic, devreme"
+],
+"out": [
+"Lactat la 2 h",
+"Diureză orară",
+"Ecografie repetată",
+"Perfuzia membrelor"
+],
+"kw": [
+"insuficiență de pompă",
+"infarct",
+"debit cardiac mic",
+"rece și umed",
+"inotrope"
+],
+"ref": "ACC/AHA 2025 ACS, ESC 2021 Heart Failure"
+},
+{
+"id": "041",
+"sp": "shock",
+"t": "Șoc hemoragic și transfuzie masivă",
+"s": "Hemoragie cu hipotensiune sau indice de șoc ≥ 1",
+"sev": "max",
+"k": [
+[
+"1:1:1",
+"plasmă, trombocite, masă eritrocitară"
+],
+[
+"< 3 h",
+"acid tranexamic de la traumatism"
+],
+[
+"TAs 80-90",
+"până la control, dacă nu are traumatism cranian"
+]
+],
+"ask": [
+"Probă de compatibilitate, hemogramă, INR, fibrinogen, TEG sau ROTEM",
+"Gazometrie, lactat, calciu ionic, K⁺",
+"FAST, radiografie toracică și de bazin",
+"Test de sarcină",
+"Anticoagulant sau antiagregant?"
+],
+"pearl": "Prima hemoglobină poate fi normală: ia-te după lactat și indicele de șoc.",
+"steps": [
+{
+"h": "Oprește sângerarea",
+"d": [
+"Compresie directă, garou, centură pelvină"
+],
+"n": "Apoi operație, endoscopie sau embolizare."
+},
+{
+"h": "Activează transfuzia masivă",
+"d": [
+"Masă eritrocitară O · 2-4 unități i.v.",
+"Plasmă și trombocite · 1:1:1"
+],
+"n": "O negativ la femeia de vârstă fertilă. Folosește încălzitor. Cristaloid minim."
+},
+{
+"h": "Traumă sau postpartum < 3 h",
+"d": [
+"Acid tranexamic · 1 g i.v. în 10 min"
+],
+"n": "În 100 ml ser fiziologic. Traumă: apoi 1 g în 8 h. Nu în hemoragia digestivă."
+},
+{
+"h": "Calciu la fiecare 4 unități",
+"d": [
+"Calciu gluconic 10% · 30 ml i.v.",
+"sau Clorură de calciu 10% · 10 ml i.v."
+],
+"n": "În 5-10 min. Ca²⁺ ionic ≥ 1,1 mmol/l."
+},
+{
+"h": "Fibrinogen < 150 mg/dl (1,5 g/l)",
+"d": [
+"Concentrat de fibrinogen · 3-4 g i.v.",
+"sau Crioprecipitat · 10 unități i.v."
+],
+"n": "Postpartum: < 200 mg/dl."
+},
+{
+"h": "Sub anticoagulante",
+"d": [
+"Warfarină: 4F-PCC · 25-50 UI/kg + vitamina K · 10 mg i.v."
+],
+"n": "Fără PCC: plasmă 15 ml/kg. DOAC: antidot sau PCC 50 UI/kg."
+}
+],
+"warn": [
+"Litri de ser fiziologic: diluție, acidoză, hipotermie",
+"Hipotensiune permisivă la traumatism cranian: menține TAs ≥ 110",
+"CT la pacient instabil",
+"Să uiți calciul"
+],
+"call": [
+"La activare → chirurg, transfuzii, ATI, radiologie intervențională"
+],
+"out": [
+"Temperatură > 36 °C",
+"Hemoglobină 7-9 g/dl, trombocite > 50.000",
+"Ca²⁺ și K⁺ la 30-60 min",
+"Lactat în scădere"
+],
+"kw": [
+"hemoragie",
+"traumă",
+"transfuzie de sânge",
+"acid tranexamic",
+"indice de șoc"
+],
+"ref": "European Trauma Bleeding Guideline 2023, ATLS 10th edition, WHO 2017 PPH"
+},
+{
+"id": "042",
+"sp": "shock",
+"t": "Șoc hipovolemic, nehemoragic",
+"s": "Vărsături, diaree, arsuri, poliurie, spațiul al treilea",
+"sev": "high",
+"k": [
+[
+"500-1000 ml",
+"primul bolus"
+],
+[
+"≥ 0,5 ml/kg/h",
+"ținta de diureză"
+],
+[
+"100 ml/kg",
+"deshidratare severă, primele 3 h"
+]
+],
+"ask": [
+"Ionogramă, creatinină, uree, glicemie, cetone",
+"Gazometrie, lactat",
+"Hemogramă: hematocrit mare",
+"EKG: modificări de K⁺",
+"Ecografie: VCI colabată, fără lichid liber"
+],
+"pearl": "O aparentă deshidratare cu durere abdominală poate fi pancreatită, ocluzie sau cetoacidoză: găsește cauza.",
+"steps": [
+{
+"h": "Două linii i.v. groase",
+"d": [
+"Cristaloid balansat · 500-1000 ml i.v. în 15-30 min"
+],
+"n": "Repetă până își revin pulsul, TA și reumplerea capilară. Vârstnici, insuficiență cardiacă sau renală: câte 250 ml."
+},
+{
+"h": "Diaree de tip holeric cu șoc",
+"d": [
+"Ringer lactat · 30 ml/kg i.v. în 30 min",
+"apoi 70 ml/kg în 2,5 h"
+],
+"n": "Începe rehidratarea orală imediat ce pacientul bea."
+},
+{
+"h": "Potasiu după ce urinează",
+"d": [
+"Clorură de potasiu · 10 mEq/h i.v."
+],
+"n": "20 mEq în 500 ml. Niciodată în bolus."
+},
+{
+"h": "Oprește pierderile",
+"d": [
+"Ondansetron · 4 mg i.v. în 2-5 min"
+],
+"n": "Verifică QTc. Insulină dacă are cetoacidoză."
+},
+{
+"h": "TAM < 65 în ciuda a 30 ml/kg",
+"d": [
+"Noradrenalină · 0,05-0,1 mcg/kg/min i.v."
+],
+"n": "8 mg în 250 ml glucoză 5%. Regândește: sepsis, hemoragie, criză suprarenaliană (hidrocortizon 100 mg i.v.)."
+}
+],
+"warn": [
+"Glucoză 5% pentru resuscitare: nu rămâne în vase",
+"Corectarea Na⁺ mai repede de 8-10 mEq/l în 24 h",
+"Potasiu înainte de diureză sau de rezultatul K⁺",
+"Să presupui gastroenterită la un vârstnic cu durere abdominală"
+],
+"call": [
+"Șoc după 30 ml/kg, K⁺ < 2,5 sau > 6 mEq/l ori anurie → ATI"
+],
+"out": [
+"TA ortostatică normală",
+"Urinează",
+"Ionogramă repetată la 4-6 h",
+"Tolerează lichide oral"
+],
+"kw": [
+"deshidratare",
+"diaree",
+"vărsături",
+"mucoase uscate",
+"holeră"
+],
+"ref": "WHO Treatment of Diarrhoea 2005, ESICM 2025 Shock"
+},
+{
+"id": "043",
+"sp": "shock",
+"t": "Intubație în secvență rapidă",
+"s": "Cale aeriană de urgență cu stomac plin",
+"sev": "max",
+"k": [
+[
+"3-5 min",
+"preoxigenare"
+],
+[
+"1,2 mg/kg",
+"rocuroniu"
+],
+[
+"2 încercări",
+"apoi supraglotic sau gât"
+]
+],
+"ask": [
+"Cale aeriană dificilă? LEMON, gâtul marcat",
+"TA: resuscitează înainte de inducție",
+"K⁺, dializă, arsuri, paralizie: fără succinilcolină",
+"Aspirație, bougie, două laringoscoape, capnograf"
+],
+"pearl": "Vasopresorul pregătit înaintea hipnoticului. Șoc: jumătate de hipnotic, relaxant în doză plină.",
+"steps": [
+{
+"h": "Preoxigenează, capul la 20-30°",
+"d": [
+"Mască cu rezervor la flux maxim + canulă nazală 15 l/min"
+],
+"n": "SpO₂ < 93%: VNI sau balon cu PEEP."
+},
+{
+"h": "TA mică sau la limită",
+"d": [
+"Noradrenalină · 0,05-0,1 mcg/kg/min i.v.",
+"sau Fenilefrină · 100 mcg i.v."
+],
+"n": "Fenilefrină 100 mcg/ml, la 2-5 min."
+},
+{
+"h": "Hipnotic: alege unul",
+"d": [
+"Ketamină · 1-2 mg/kg i.v.",
+"sau Etomidat · 0,3 mg/kg i.v.",
+"sau Propofol · 1,5-2 mg/kg i.v."
+],
+"n": "Șoc: ketamină 0,5-1 sau etomidat 0,15 mg/kg; fără propofol."
+},
+{
+"h": "Imediat după: relaxant",
+"d": [
+"Rocuroniu · 1,2 mg/kg i.v.",
+"sau Succinilcolină · 1-1,5 mg/kg i.v."
+],
+"n": "Așteaptă 60 s. Șoc: rocuroniu 1,2-1,6 mg/kg."
+},
+{
+"h": "Intubează, confirmă",
+"d": [],
+"n": "Capnografie cu undă. Adâncime 21 cm la femei, 23 cm la bărbați."
+},
+{
+"h": "Eșuează",
+"d": [
+"Dispozitiv supraglotic, apoi cricotirotomie cu bisturiul"
+],
+"n": "Dacă nu poți menține oxigenarea."
+}
+],
+"warn": [
+"Succinilcolină în hiperpotasemie, miopatie, hipertermie malignă sau arsuri, strivire ori denervare > 24-72 h",
+"Fără undă = nu e în trahee",
+"A treia și a patra încercare de același medic",
+"Treaz, dar paralizat: rocuroniul durează mai mult decât ketamina"
+],
+"call": [
+"Cale aeriană dificilă anticipată → anestezist înainte de primul medicament",
+"Nu poți oxigena → cricotirotomie, nu aștepta"
+],
+"out": [
+"Undă de capnografie",
+"TA la 2 min",
+"Sedare începută în 10 min",
+"Radiografie: sondă și plămâni"
+],
+"kw": [
+"ISR",
+"cale aeriană",
+"intubație",
+"ketamină",
+"rocuroniu"
+],
+"ref": "SCCM 2023 RSI, DAS 2015"
+},
+{
+"id": "044",
+"sp": "shock",
+"t": "Sedare și setări după intubație",
+"s": "Sonda e pusă: următoarele 30 de minute",
+"sev": "high",
+"k": [
+[
+"6-8 ml/kg",
+"greutate corporală ideală"
+],
+[
+"≤ 30 cmH₂O",
+"presiune de platou"
+],
+[
+"Întâi durerea",
+"apoi sedarea"
+]
+],
+"ask": [
+"Capnografie cu undă, continuă",
+"Gazometrie după 20-30 min",
+"Radiografie toracică: vârful la 3-5 cm deasupra carinei",
+"Presiune de platou, auto-PEEP",
+"Balonaș 20-30 cmH₂O"
+],
+"pearl": "Greutate ideală (kg) = 50 (bărbați) sau 45,5 (femei) + 0,91 × (înălțimea în cm - 152,4).",
+"steps": [
+{
+"h": "Întâi analgezia",
+"d": [
+"Fentanil · 50-100 mcg i.v., apoi 25-200 mcg/h"
+],
+"n": "1000 mcg în 100 ml NaCl 0,9% (10 mcg/ml): 2,5-20 ml/h."
+},
+{
+"h": "Sedare, TA stabilă",
+"d": [
+"Propofol · 5-50 mcg/kg/min i.v."
+],
+"n": "10 mg/ml, gata de folosit. 0,3-3 mg/kg/h."
+},
+{
+"h": "Hipotensiune",
+"d": [
+"Ketamină · 0,5-1 mg/kg/h i.v.",
+"sau Midazolam · 1-2 mg i.v., apoi 0,02-0,1 mg/kg/h"
+],
+"n": "Ketamină 500 mg în 250 ml (2 mg/ml). Midazolam 50 mg în 50 ml (1 mg/ml)."
+},
+{
+"h": "Setări standard",
+"d": [],
+"n": "VT 6-8 ml/kg, frecvență 14-18, PEEP 5, FiO₂ 1,0, apoi scade la SpO₂ 92-96%."
+},
+{
+"h": "Astm sau BPOC",
+"d": [],
+"n": "Frecvență 6-10, expir lung, PEEP 0-5."
+},
+{
+"h": "Acidoză metabolică",
+"d": [],
+"n": "Frecvență 24-30: egalează ventilația anterioară. ARDS: VT 6 ml/kg, PEEP mai mare."
+}
+],
+"warn": [
+"Paralizat fără sedare",
+"Volum curent după greutatea reală în obezitate",
+"Frecvență normală în acidoza severă: stop",
+"Desaturare bruscă: DOPE = deplasată, obstruată, pneumotorax, echipament"
+],
+"call": [
+"Toate → ATI",
+"Platou > 30 sau PaO₂/FiO₂ < 150 → medic ATI, poziție prone"
+],
+"out": [
+"Ținta RASS scrisă",
+"Capul la 30°, sondă gastrică",
+"Adâncimea sondei notată",
+"Gazometrie repetată"
+],
+"kw": [
+"ventilație mecanică",
+"ventilator",
+"sedare",
+"propofol",
+"fentanil"
+],
+"ref": "SCCM PADIS 2018, ATS/ESICM/SCCM 2017 ARDS"
+},
+{
+"id": "045",
+"sp": "shock",
+"t": "Sedare procedurală",
+"s": "Procedură dureroasă în UPU, respiră spontan",
+"sev": "mod",
+"k": [
+[
+"2 persoane",
+"cel care operează + cel care supraveghează sedarea"
+],
+[
+"Capnografie",
+"detectează prima apneea"
+],
+[
+"Jumătate de doză",
+"la vârstnici sau fragili"
+]
+],
+"ask": [
+"Cale aeriană, alergii, ultima masă, anestezii anterioare",
+"Clasa ASA, boală cardiacă și pulmonară, apnee în somn",
+"Consimțământ",
+"Balon și mască, aspirație, antidoturi pregătite"
+],
+"pearl": "Nu amâna procedurile urgente pentru post alimentar: cântărește riscul de aspirație.",
+"steps": [
+{
+"h": "Pregătește",
+"d": [
+"Oxigen · 2-4 l/min pe canulă nazală"
+],
+"n": "EKG, SpO₂, ETCO₂, TA la 5 min."
+},
+{
+"h": "Dureroasă: fractură, luxație",
+"d": [
+"Ketamină · 1 mg/kg i.v. în 1-2 min"
+],
+"n": "Repetă 0,5 mg/kg după 5-10 min. I.m.: 4 mg/kg. Vărsături: ondansetron 4 mg i.v."
+},
+{
+"h": "Scurtă, relaxare musculară",
+"d": [
+"Fentanil · 0,5-1 mcg/kg i.v. lent",
+"apoi Propofol · 0,5-1 mg/kg i.v."
+],
+"n": "Propofol 0,5 mg/kg la 3 min, la nevoie."
+},
+{
+"h": "Cardioversie",
+"d": [
+"Etomidat · 0,1-0,15 mg/kg i.v.",
+"sau Midazolam · 1-2 mg i.v."
+],
+"n": "Midazolam: la 2-3 min, max. uzual 5 mg; efectul complet apare în 3-5 min."
+},
+{
+"h": "Apnee",
+"d": [
+"Naloxonă · 0,1 mg i.v. la 2-3 min",
+"Flumazenil · 0,2 mg i.v. în 15 s"
+],
+"n": "Întâi subluxația mandibulei, stimulare, balon și mască. Flumazenil la 1 min, max. 1 mg; nu la consumatorii cronici de benzodiazepine."
+}
+],
+"warn": [
+"Cel care operează supraveghează și sedarea",
+"Să aduni doze înainte de efectul maxim al primei",
+"Propofol în hipotensiune",
+"Să pleci când dispare durerea: apneea vine după procedură"
+],
+"call": [
+"ASA ≥ III, cale aeriană dificilă sau apnee în somn severă → anestezist",
+"Laringospasm care nu cedează la CPAP și subluxația mandibulei → ajutor pentru cale aeriană acum"
+],
+"out": [
+"Treaz, vorbire și funcții vitale ca înainte",
+"SpO₂ în aer ca înainte",
+"Merge în siguranță, însoțit",
+"Fără condus timp de 24 h"
+],
+"kw": [
+"sedare conștientă",
+"reducere",
+"cardioversie",
+"ketamină",
+"propofol"
+],
+"ref": "ACEP 2018 Unscheduled Procedural Sedation, ASA 2018"
+},
+{
+"id": "046",
+"sp": "shock",
+"t": "Angioedem fără urticarie",
+"s": "Edem de buze, limbă sau laringe, fără prurit sau papule",
+"sev": "max",
+"k": [
+[
+"Fără papule",
+"gândește-te la bradikinină"
+],
+[
+"IECA",
+"cea mai frecventă cauză medicamentoasă"
+],
+[
+"30 mg s.c.",
+"icatibant în atacul ereditar"
+]
+],
+"ask": [
+"IECA, sacubitril, gliptină, alteplază?",
+"Antecedente familiale, atacuri anterioare, durere abdominală",
+"Voce, salivație, stridor, limbă: laringoscopie flexibilă",
+"C4 (mic în cel ereditar); triptază dacă ai dubii"
+],
+"pearl": "Lipsa de răspuns la adrenalină, antihistaminic și corticoid e în sine un indiciu de bradikinină.",
+"steps": [
+{
+"h": "Întâi calea aeriană",
+"d": [],
+"n": "Voce schimbată, salivație sau stridor: intubație vigilă cu fibroscop, gâtul pregătit pentru cricotirotomie."
+},
+{
+"h": "Anafilaxie neexclusă",
+"d": [
+"Adrenalină · 0,5 mg i.m. în coapsă"
+],
+"n": "0,5 ml din 1 mg/ml. Nu o refuza niciodată dacă ai dubii."
+},
+{
+"h": "Ereditar: alege unul",
+"d": [
+"Concentrat de C1-inhibitor · 20 UI/kg i.v. lent",
+"sau Icatibant · 30 mg s.c. abdominal"
+],
+"n": "Icatibant: repetă la 6 h, max. 3 doze/24 h. Sarcină: C1-inhibitor."
+},
+{
+"h": "Nu ai niciunul",
+"d": [
+"Plasmă proaspătă congelată · 2 unități i.v."
+],
+"n": "Circa 10-15 ml/kg. Rar poate agrava edemul: cale aeriană pregătită."
+},
+{
+"h": "IECA",
+"d": [
+"Oprește-l pe viață"
+],
+"n": "Suportiv. Icatibantul nu a arătat beneficiu constant. Dovezi slabe: acid tranexamic 1 g i.v. în 10 min."
+}
+],
+"warn": [
+"Să te bazezi pe antihistaminice și corticoizi: aici nu funcționează",
+"Să trimiți acasă cu edem de limbă sau laringe",
+"Schimbarea pe alt IECA sau pe sacubitril-valsartan",
+"Încercări oarbe repetate de intubație"
+],
+"call": [
+"Limbă, planșeu bucal sau laringe → anestezist, ORL, ATI",
+"Ereditar → alergolog sau imunolog"
+],
+"out": [
+"Observă până regresează clar, ≥ 6-12 h",
+"IECA notat ca alergie",
+"C4 trimis",
+"Laringoscopie repetată dacă se schimbă vocea"
+],
+"kw": [
+"limbă umflată",
+"buză umflată",
+"bradikinină",
+"angioedem ereditar",
+"enalapril"
+],
+"ref": "WAO/EAACI 2021 Hereditary Angioedema"
+}
+]

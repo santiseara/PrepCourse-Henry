@@ -1,0 +1,1443 @@
+[
+{
+"id": "125",
+"sp": "toxi",
+"t": "Zehirlenmiş hasta: ilk adımlar",
+"s": "Bilinmeyen veya çoklu ilaç alımı",
+"sev": "high",
+"k": [
+[
+"QRS > 100 ms",
+"sodyum kanalı: bikarbonat"
+],
+[
+"QTc > 500 ms",
+"torsades riski: magnezyum"
+],
+[
+"1 saat",
+"aktif kömür penceresi"
+]
+],
+"ask": [
+"Ne, ne kadar, ne zaman",
+"Hemen EKG, 2-4 saatte tekrar: QRS, QTc ve aVR'de 3 mm üstü R",
+"Kan şekeri, vücut ısısı, pupiller, cilt, klonus",
+"Parasetamol düzeyi, kan gazı, osmolalite, elektrolitler"
+],
+"pearl": "Tehlikeli psikotropu EKG, laboratuvardan önce bulur.",
+"steps": [
+{
+"h": "ABC ve geri çevrilebilenler",
+"d": [
+"Nalokson · 0,04-0,4 mg IV",
+"Dekstroz · 25 g IV"
+],
+"n": "Solunum yavaşsa nalokson. 60 mg/dL (3,3 mmol/L) altındaysa dekstroz."
+},
+{
+"h": "QRS 100 ms üstü veya aVR'de R 3 mm üstü",
+"d": [
+"%8,4 sodyum bikarbonat · 1-2 mEq/kg IV"
+],
+"n": "1-5 dk'da puşe. Daralana kadar tekrarla. pH hedefi 7,45-7,55."
+},
+{
+"h": "QTc 500 ms üstü",
+"d": [
+"Magnezyum sülfat · 2 g IV"
+],
+"n": "100 ml içinde 10-15 dk'da, torsades'te daha hızlı. Potasyum 4,5-5 mEq/L. QT uzatan ilaçları kes."
+},
+{
+"h": "Nöbet veya ajitasyon",
+"d": [
+"Diazepam · 5-10 mg IV"
+],
+"n": "2-5 dk'da, 5-10 dk sonra tekrarla."
+},
+{
+"h": "1 saat içinde, uyanık ve hava yolu güvende",
+"d": [
+"Aktif kömür · 50 g PO"
+],
+"n": "Alkol, metal, lityum, korozif veya hidrokarbonda verme."
+}
+],
+"warn": [
+"Uykulu hastada aktif kömür veya mide yıkama",
+"Toksik nöbette fenitoin",
+"Parasetamol düzeyi olmadan taburcu etmek",
+"Çoklu ilaç alımında flumazenil"
+],
+"call": [
+"Geniş QRS, QTc 500 ms üstü, nöbet, koma veya hipotansiyon → YBÜ",
+"Her şüphede → zehir danışma merkezi"
+],
+"out": [
+"İkinci EKG çekildi",
+"≥ 6 saat, uzatılmış salımlıda 24 saat gözle",
+"Parasetamol sonucu görüldü",
+"İntihar riski değerlendirildi"
+],
+"kw": [
+"intoksikasyon, zehirlenme",
+"zehirlenme",
+"hap, ilaç içme",
+"oral alım",
+"psikotrop ilaçlar",
+"toksidrom"
+],
+"ref": "AHA toxicology focused update 2023, AACT/EAPCCT charcoal 2005"
+},
+{
+"id": "126",
+"sp": "toxi",
+"t": "Parasetamol zehirlenmesi",
+"s": "Tek seferde ≥ 10 g veya ≥ 200 mg/kg ya da tekrarlayan yüksek dozlar",
+"sev": "high",
+"k": [
+[
+"150 mcg/ml",
+"4. saatte: tedavi et"
+],
+[
+"8 saat",
+"antidot neredeyse %100 etkili"
+],
+[
+"300 mg/kg",
+"toplam IV asetilsistein"
+]
+],
+"ask": [
+"Saat, doz, uzatılmış salımlı mı?",
+"Düzey ≥ 4 saatte, daha önce değil",
+"ALT, INR, kreatinin, kan gazı, laktat",
+"Tekrarlı alım veya bilinmeyen saat: nomogram yok"
+],
+"pearl": "1. gün iyi. Karaciğer 3. gün iflas eder.",
+"steps": [
+{
+"h": "4 saat içinde, uyanık",
+"d": [
+"Aktif kömür · 50 g PO"
+],
+"n": "Masif veya uzatılmış salımlıysa daha geç de olur."
+},
+{
+"h": "Asetilsistein: 1. torba",
+"d": [
+"Asetilsistein · 150 mg/kg IV"
+],
+"n": "200 ml %5 dekstroz içinde 60 dk'da. Tüm torbalar: kilo üst sınırı 100 kg (Birleşik Krallık 110 kg)."
+},
+{
+"h": "2. torba",
+"d": [
+"Asetilsistein · 50 mg/kg IV"
+],
+"n": "500 ml %5 dekstroz içinde 4 saatte."
+},
+{
+"h": "3. torba",
+"d": [
+"Asetilsistein · 100 mg/kg IV"
+],
+"n": "1000 ml %5 dekstroz içinde 16 saatte. Kesme kriterleri sağlanana kadar tekrarla."
+},
+{
+"h": "Ne zaman beklemeden başlanır",
+"d": [],
+"n": "8 saati geçmiş, anormal ALT, saat bilinmiyor ve düzey 20 mcg/ml üstü veya 8. saate kadar düzey yok."
+}
+],
+"warn": [
+"Düzey, ALT ve INR bakmadan 21. saatte kesmek",
+"Kızarma sonrası tamamen kesmek: ara ver, antihistaminik, daha yavaş yeniden başla",
+"mg ile ml'yi karıştırmak: flakonu kontrol et"
+],
+"call": [
+"pH 7,30 altı, INR 6,5 üstü, kreatinin 3,4 mg/dL (300 mikromol/L) üstü veya ensefalopati → karaciğer nakil merkezi",
+"≥ 30 g veya 4. saatte 300 mcg/ml üstü → toksikoloji: daha yüksek doz",
+"Koma veya asidozla 900 mcg/ml üstü → diyaliz"
+],
+"out": [
+"Yalnızca düzey < 10 mcg/ml, INR < 2, ALT normal veya düşüyor ve hasta iyiyse kes",
+"Torbaları iki kişi hesapladı",
+"Psikiyatrik değerlendirme"
+],
+"kw": [
+"parasetamol",
+"karaciğer yetmezliği",
+"hepatotoksisite",
+"zehirlenme",
+"asetilsistein"
+],
+"ref": "US and Canada consensus 2023 (Dart), EXTRIP 2014, King's College criteria"
+},
+{
+"id": "127",
+"sp": "toxi",
+"t": "Opioid zehirlenmesi",
+"s": "Yavaş solunum, iğne ucu pupil, azalmış bilinç",
+"sev": "max",
+"k": [
+[
+"< 12/dk",
+"solunum sayısı: müdahale et"
+],
+[
+"Solunum",
+"hedeftir, uyandırmak değil"
+],
+[
+"2-3 dk",
+"dozlar arası"
+]
+],
+"ask": [
+"Solunum sayısı, SpO2, kapnografi",
+"Kan şekeri",
+"Ciltte flaster, metadon, uzatılmış salımlı",
+"EKG: metadonda QT",
+"Kombine tabletse parasetamol düzeyi"
+],
+"pearl": "Nalokson 30-90 dk sürer: pek çok opioid daha uzun.",
+"steps": [
+{
+"h": "Önce ventile et",
+"d": [],
+"n": "Hava yolunu aç, oksijenle balon-maske."
+},
+{
+"h": "Soluyor ama yavaş",
+"d": [
+"Nalokson · 0,04-0,1 mg IV"
+],
+"n": "10 ml SF içinde 0,4 mg = 0,04 mg/ml. ≥ 12 soluk/dk olana kadar 2-3 dk'da bir."
+},
+{
+"h": "Apne veya kardiyak arrest yakın",
+"d": [
+"Nalokson · 0,4-2 mg IV"
+],
+"n": "2-3 dk'da bir. 10 mg'dan sonra yanıt yok: başka neden ara."
+},
+{
+"h": "Damar yolu yok",
+"d": [
+"Nalokson · 4 mg intranazal",
+"Nalokson · 0,4 mg IM"
+],
+"n": "2-3 dk sonra diğer burun deliğine veya kasa tekrarla."
+},
+{
+"h": "Yeniden uykuya dalıyor",
+"d": [
+"Nalokson · saatte etkili dozun 2/3'ü IV"
+],
+"n": "SF içinde 4 mg, son hacim 250 ml = 16 mcg/ml. Solunuma göre ayarla."
+}
+],
+"warn": [
+"Bağımlı hastada bir seferde 2 mg: kusma, ajitasyon, akciğer ödemi",
+"Uyanır uyanmaz taburcu etmek",
+"İğne ucu pupil beklemek: tramadol, meperidin veya hipokside olmaz",
+"Flaster aramamak"
+],
+"call": [
+"İkinci doz veya infüzyon gerekti, metadon veya uzatılmış salımlı → YBÜ veya monitörlü yatak",
+"Geri çevirmeden sonra düşük SpO2 → akciğer ödemi veya aspirasyon, grafi"
+],
+"out": [
+"Son naloksondan sonra ≥ 2 saat, metadon veya uzatılmış salımlıda ≥ 24 saat gözle",
+"Uyarısız solunum sayısı ≥ 12",
+"Eve verilen nalokson",
+"Niyet soruldu"
+],
+"kw": [
+"eroin",
+"fentanil",
+"morfin",
+"metadon",
+"solunum depresyonu",
+"miyozis"
+],
+"ref": "AHA toxicology focused update 2023, AHA 2025 special circumstances"
+},
+{
+"id": "128",
+"sp": "toxi",
+"t": "Benzodiazepin zehirlenmesi",
+"s": "Uykulu, vital bulgular normal, peltek konuşma",
+"sev": "mod",
+"k": [
+[
+"Destek",
+"tedavinin kendisidir"
+],
+[
+"0,2 mg",
+"flumazenil, ilk doz"
+],
+[
+"1 mg",
+"flumazenil, toplam"
+]
+],
+"ask": [
+"Glasgow, SpO2, kapnografi",
+"Kan şekeri ve EKG: QRS genişse tek neden bu değildir",
+"Parasetamol düzeyi",
+"Opioid, alkol veya trisiklik de var mı?",
+"Kronik kullanım veya epilepsi"
+],
+"pearl": "Tek başına alındığında nadiren öldürür. Derin komadaysa başka neden ara.",
+"steps": [
+{
+"h": "Hava yolu ve pozisyon",
+"d": [],
+"n": "Yan yatır, gerekirse oksijen. Hava yolunu korumuyorsa entübe et."
+},
+{
+"h": "Yavaş solunum",
+"d": [
+"Nalokson · 0,04-0,4 mg IV"
+],
+"n": "Opioid de olabilir diye önce bu. 2-3 dk'da bir."
+},
+{
+"h": "Hipotansiyon",
+"d": [
+"%0,9 NaCl · 500 ml IV"
+],
+"n": "15-30 dk'da. Sürerse başka ilaç ara."
+},
+{
+"h": "Flumazenil: nadiren, yalnızca hepsi sağlanıyorsa",
+"d": [
+"Flumazenil · 0,2 mg IV"
+],
+"n": "30 sn'de, 1 dk'da bir 0,1-0,2 mg tekrarla, maks 1 mg. Saf zehirlenme veya iyatrojenik, kronik kullanım yok, epilepsi yok, EKG normal."
+},
+{
+"h": "1 saat içinde ve uyanık",
+"d": [],
+"n": "Aktif kömür yalnızca daha tehlikeli bir şey de alındıysa."
+}
+],
+"warn": [
+"Kronik kullananda veya trisiklikle flumazenil: yanıtsız nöbetler",
+"Kardiyak arrestte flumazenil: yeri yok",
+"Flumazenilin etkisi geçince taburcu etmek: o 1 saat sürer, ilaç daha uzun",
+"İdrar testiyle tanı koymak: çoğunu kaçırır"
+],
+"call": [
+"Glasgow ≤ 8 veya yükselen CO2 → YBÜ",
+"Yaşlı veya kırılgan ya da uzun etkili ilaç → 24 saat yatış"
+],
+"out": [
+"Normal yürüyor ve konuşuyor",
+"EKG normal ve tekrarlandı",
+"Parasetamol dışlandı",
+"İntihar riski değerlendirildi"
+],
+"kw": [
+"diazepam",
+"klonazepam",
+"alprazolam",
+"sedatifler",
+"uykululuk",
+"hap, ilaç içme"
+],
+"ref": "AHA toxicology focused update 2023"
+},
+{
+"id": "129",
+"sp": "toxi",
+"t": "Trisiklik antidepresan zehirlenmesi",
+"s": "Trisiklik almış, uykulu, taşikardik veya geniş QRS",
+"sev": "max",
+"k": [
+[
+"QRS > 100 ms",
+"nöbet: bikarbonat"
+],
+[
+"QRS > 160 ms",
+"ventriküler aritmi"
+],
+[
+"6 saat",
+"kötüleşme bundan önce olur"
+]
+],
+"ask": [
+"Hemen EKG, sonra stabil olana kadar 30-60 dk'da bir",
+"II'de QRS, aVR'de R 3 mm üstü, aVR'de R/S 0,7 üstü",
+"Kan gazı, sodyum, potasyum",
+"Parasetamol düzeyi"
+],
+"pearl": "Şimdi uyanık, 30 dk sonra koma: kapıdan itibaren monitörize et.",
+"steps": [
+{
+"h": "QRS 100 ms üstü, aritmi veya hipotansiyon",
+"d": [
+"%8,4 sodyum bikarbonat · 1-2 mEq/kg IV"
+],
+"n": "1-5 dk'da (1 ml = 1 mEq). QRS 100 ms altına inene kadar 5 dk'da bir tekrarla."
+},
+{
+"h": "Sürdür",
+"d": [
+"Sodyum bikarbonat · 150 mEq/L IV"
+],
+"n": "850 ml %5 dekstroza %8,4'lükten 150 ml, 1-3 ml/kg/sa. pH 7,45-7,55, sodyum 155 altında, potasyumu izle."
+},
+{
+"h": "Nöbet",
+"d": [
+"Diazepam · 10 mg IV",
+"Lorazepam · 4 mg IV"
+],
+"n": "Birini seç, 2-5 dk'da."
+},
+{
+"h": "Hipotansiyon sürüyor",
+"d": [
+"Noradrenalin · 0,1 mcg/kg/dk IV"
+],
+"n": "250 ml %5 dekstroz içinde 8 mg (32 mcg/ml). 500-1000 ml SF ve bikarbonattan sonra."
+},
+{
+"h": "pH 7,55'e rağmen aritmi",
+"d": [
+"Lidokain · 1-1,5 mg/kg IV",
+"%20 lipid emülsiyonu · 1,5 ml/kg IV"
+],
+"n": "Lidokain 2-3 dk'da. Lipid maks 100 ml, 2-3 dk'da, son çare."
+}
+],
+"warn": [
+"Fenitoin, amiodaron veya prokainamid",
+"Flumazenil veya fizostigmin",
+"Entübasyonda CO2'nin yükselmesine izin vermek: arrest",
+"KPR'yi erken bırakmak"
+],
+"call": [
+"QRS 100 ms üstü, nöbet veya Glasgow 15 altı → YBÜ",
+"Dirençli şok → ECMO merkezi"
+],
+"out": [
+"Bikarbonatsız QRS normal",
+"6 saat semptomsuz ve EKG normal: tıbbi açıdan güvenli",
+"İntihar riski değerlendirildi"
+],
+"kw": [
+"amitriptilin",
+"TSA",
+"geniş QRS",
+"antikolinerjik",
+"psikotrop zehirlenmesi",
+"koma"
+],
+"ref": "AHA toxicology focused update 2023"
+},
+{
+"id": "130",
+"sp": "toxi",
+"t": "Beta bloker zehirlenmesi",
+"s": "Beta bloker sonrası bradikardi ve hipotansiyon",
+"sev": "max",
+"k": [
+[
+"2-10 mg IV",
+"glukagon"
+],
+[
+"1 ünite/kg",
+"insülin bolusu"
+],
+[
+"Propranolol",
+"geniş QRS ve nöbet"
+]
+],
+"ask": [
+"Hangisi, ne kadar, uzatılmış salımlı mı?",
+"EKG: PR, QRS (propranolol), QT (sotalol)",
+"Kan şekeri, potasyum, kan gazı, laktat",
+"Yatak başı EKO: kasılıyor mu?"
+],
+"pearl": "Kan şekeri düşük veya normal: beta bloker. Yüksek: kalsiyum kanal blokeri.",
+"steps": [
+{
+"h": "İlk önlemler",
+"d": [
+"Atropin · 1 mg IV",
+"%0,9 NaCl · 500 ml IV"
+],
+"n": "3-5 dk'da bir atropin, maks 3 mg. 1 saat içinde ve uyanık: aktif kömür 50 g PO."
+},
+{
+"h": "Glukagon",
+"d": [
+"Glukagon · 5 mg IV"
+],
+"n": "5-10 dk'da (aralık 2-10 mg), bir kez tekrarla. İşe yararsa: 1-15 mg/sa. Kusma: ondansetron 4 mg IV."
+},
+{
+"h": "Aynı anda vazopressör",
+"d": [
+"Adrenalin · 0,05-0,5 mcg/kg/dk IV"
+],
+"n": "250 ml %5 dekstroz içinde 4 mg (16 mcg/ml). Vazodilateyse noradrenalin."
+},
+{
+"h": "Yüksek doz insülin, erken",
+"d": [
+"Regüler insülin · 1 ünite/kg IV",
+"Dekstroz · 25 g IV"
+],
+"n": "200 mg/dL (11 mmol/L) altındaysa dekstroz. Sonra insülin 1 ünite/kg/sa (1 ünite/ml; doz artarsa konsantre et), en fazla 10, %10 dekstroz 5 ml/kg/sa ile."
+},
+{
+"h": "Özgül",
+"d": [
+"Propranolol: sodyum bikarbonat · 1-2 mEq/kg IV",
+"Sotalol: magnezyum sülfat · 2 g IV"
+],
+"n": "QRS 100 ms üstündeyse bikarbonat 1-5 dk'da. QT uzunsa magnezyum 10-15 dk'da."
+}
+],
+"warn": [
+"İnsüline geç başlamak: etkisi 15-45 dk alır",
+"Potasyum 2,8-3 mEq/L altındayken insülin: önce yerine koy",
+"İlk saatin normal olmasına güvenmek"
+],
+"call": [
+"Hipotansiyon veya bradikardi → YBÜ",
+"Yanıt yok → pacing ve ECMO merkezi"
+],
+"out": [
+"15-30 dk'da bir kan şekeri, 1 saatte bir potasyum",
+"1-2 saatte bir EKG",
+"≥ 6 saat, sotalolde ≥ 12 saat, uzatılmış salımlıda 24 saat gözle"
+],
+"kw": [
+"propranolol",
+"atenolol",
+"bradikardi",
+"hipotansiyon",
+"kardiyojenik şok"
+],
+"ref": "AHA toxicology focused update 2023"
+},
+{
+"id": "131",
+"sp": "toxi",
+"t": "Kalsiyum kanal blokeri zehirlenmesi",
+"s": "Kalsiyum blokeri sonrası yüksek kan şekeriyle hipotansiyon",
+"sev": "max",
+"k": [
+[
+"30-60 ml",
+"%10 kalsiyum glukonat"
+],
+[
+"1 ünite/kg",
+"insülin bolusu"
+],
+[
+"24 saat",
+"uzatılmış salımlıyı gözle"
+]
+],
+"ask": [
+"Verapamil, diltiazem (kalp) mi, amlodipin (damar) mi?",
+"EKG: bradikardi, AV blok",
+"Kan şekeri, iyonize kalsiyum, potasyum, laktat",
+"Yatak başı EKO: pompa mı damar mı?"
+],
+"pearl": "Şokta bile uyanık: bu hafif demek değildir.",
+"steps": [
+{
+"h": "Dekontamine et",
+"d": [
+"Aktif kömür · 50 g PO"
+],
+"n": "Uyanık, 1 saat içinde (uzatılmış salımlıysa 4 saat). Stabilse tüm barsak irrigasyonu."
+},
+{
+"h": "Kalsiyum",
+"d": [
+"%10 kalsiyum glukonat · 30-60 ml IV",
+"%10 kalsiyum klorür · 10-20 ml IV"
+],
+"n": "Birini seç, 10 dk'da. Klorür santral yoldan. 10-20 dk'da bir tekrarla, en fazla 3-4 doz."
+},
+{
+"h": "Hemen vazopressör",
+"d": [
+"Noradrenalin · 0,1 mcg/kg/dk IV",
+"Adrenalin · 0,1 mcg/kg/dk IV"
+],
+"n": "Vazodilateyse noradrenalin: 250 ml %5 dekstroz içinde 8 mg (32 mcg/ml). Kalp zayıfsa adrenalin: 250 ml'de 4 mg (16 mcg/ml)."
+},
+{
+"h": "Yüksek doz insülin",
+"d": [
+"Regüler insülin · 1 ünite/kg IV",
+"Dekstroz · 25 g IV"
+],
+"n": "200 mg/dL (11 mmol/L) altındaysa dekstroz. Sonra insülin 1 ünite/kg/sa (1 ünite/ml; doz artarsa konsantre et), en fazla 10, %10 dekstroz 5 ml/kg/sa ile."
+},
+{
+"h": "Bradikardi",
+"d": [
+"Atropin · 1 mg IV"
+],
+"n": "3-5 dk'da bir, maks 3 mg. Sonra pacing."
+}
+],
+"warn": [
+"Erken taburcu etmek: 12-24. saatte geç şok",
+"Litrelerce sıvı: akciğer ödemi",
+"Potasyum 2,8-3 mEq/L altındayken insülin: önce yerine koy"
+],
+"call": [
+"Herhangi bir semptom veya uzatılmış salımlı → YBÜ",
+"Dirençli şok → ECMO merkezi",
+"Dirençli vazopleji → toksikoloji: metilen mavisi 1-2 mg/kg IV, 5 dk'da (G6PD eksikliği veya SSRI ile verme)"
+],
+"out": [
+"15-30 dk'da bir kan şekeri",
+"1 saatte bir potasyum",
+"İyonize kalsiyum normalin iki katının altında"
+],
+"kw": [
+"verapamil",
+"diltiazem",
+"amlodipin",
+"şok",
+"kalp bloğu",
+"hiperglisemi"
+],
+"ref": "AHA toxicology focused update 2023, expert consensus 2017 (St-Onge)"
+},
+{
+"id": "132",
+"sp": "toxi",
+"t": "Digoksin toksisitesi",
+"s": "Digoksin alanda her aritmi, bulantı veya sarı görme",
+"sev": "high",
+"k": [
+[
+"K⁺ > 5 mEq/L",
+"akut: antikor ver"
+],
+[
+"0,5 mg",
+"flakon başına bağlanan digoksin"
+],
+[
+"6 saat",
+"düzey ancak bundan sonra geçerli"
+]
+],
+"ask": [
+"EKG: bloklu ektopi, yavaş AF, bidireksiyonel VT",
+"Potasyum, magnezyum, kreatinin",
+"Son dozdan ≥ 6 saat sonra düzey",
+"Akut mu kronik mi? Amiodaron, verapamil, makrolid?"
+],
+"pearl": "Kronik: düzey çok az yüksek olabilir.",
+"steps": [
+{
+"h": "Antikor endikasyonları",
+"d": [],
+"n": "Tehlikeli aritmi, şok, akutta potasyum 5 mEq/L üstü, ≥ 10 mg alım veya 6. saatte düzey ≥ 10 ng/ml."
+},
+{
+"h": "Digoksin antikoru (Fab)",
+"d": [
+"Akut, doz bilinmiyor · 10-20 flakon IV",
+"Kronik · düzey (ng/ml) x kg / 100 = flakon IV"
+],
+"n": "Akut, doz biliniyor: alınan mg x 0,8 / 0,5. Kronik, düzey bilinmiyor: 3-6 flakon. 100 ml SF içinde 30 dk'da, arrestte puşe."
+},
+{
+"h": "Antikor gelene kadar bradikardi",
+"d": [
+"Atropin · 0,5-1 mg IV"
+],
+"n": "3-5 dk'da bir, maks 3 mg. Eksternal pacing."
+},
+{
+"h": "Antikor gelene kadar ventriküler aritmi",
+"d": [
+"Lidokain · 1-1,5 mg/kg IV",
+"Magnezyum sülfat · 2 g IV"
+],
+"n": "Lidokain 2-3 dk'da. Magnezyum 10-15 dk'da; böbrek yetmezliği veya blokta verme."
+},
+{
+"h": "Potasyum",
+"d": [
+"Potasyum klorür · 10 mEq/sa IV"
+],
+"n": "100 ml SF içinde 10 mEq, 1 saatte. Yalnızca kronik, 4 mEq/L altında. Yüksek potasyum: antikor düzeltir."
+}
+],
+"warn": [
+"Yüksek potasyuma kalsiyum verip antikoru geciktirmek",
+"Gereksiz kardiyoversiyon: VF. Kaçınılmazsa en düşük enerji",
+"Antikordan sonra digoksin düzeyi: yalancı yüksek",
+"Blok veya böbrek yetmezliğinde potasyum"
+],
+"call": [
+"Antikor endike → sevkten önce, YBÜ",
+"Yok → pacing, acil sevk"
+],
+"out": [
+"≥ 6 saat sürekli EKG",
+"1-2 saatte bir potasyum: düşer",
+"Kreatinin, birikim nedeni"
+],
+"kw": [
+"dijital",
+"bradikardi",
+"sarı görme",
+"bulantı",
+"AF",
+"hiperkalemi"
+],
+"ref": "AHA toxicology focused update 2023, DigiFab label"
+},
+{
+"id": "133",
+"sp": "toxi",
+"t": "Salisilat zehirlenmesi",
+"s": "Çınlama, hızlı solunum, mikst asit-baz bozukluğu",
+"sev": "high",
+"k": [
+[
+"150 mg/kg",
+"toksik doz"
+],
+[
+"Kulak çınlaması",
+"erken bulgu"
+],
+[
+"100 mg/dL",
+"diyaliz (7,2 mmol/L)"
+]
+],
+"ask": [
+"Hemen düzey, iki kez düşene kadar 2 saatte bir",
+"Kan gazı: respiratuvar alkaloz + metabolik asidoz",
+"Potasyum, kan şekeri, kreatinin, INR",
+"Metil salisilat, uzatılmış salımlı, kronik kullanım?"
+],
+"pearl": "CO2 20 iken normal pH zaten ağırdır. Solunum yorulunca ölürler.",
+"steps": [
+{
+"h": "Aktif kömür, uyanık",
+"d": [
+"Aktif kömür · 50 g PO"
+],
+"n": "4 saate kadar veya daha geç. Düzey yükselirse 4 saatte bir 25-50 g tekrarla."
+},
+{
+"h": "Hacmi yerine koy",
+"d": [
+"%0,9 NaCl · 1-2 L IV"
+],
+"n": "1-2 saatte. Çok kurudur ama akciğer ödemine dikkat et."
+},
+{
+"h": "Alkalinize et",
+"d": [
+"%8,4 sodyum bikarbonat · 1-2 mEq/kg IV",
+"Bikarbonat · 1 L %5 dekstroz içinde 150 mEq IV"
+],
+"n": "Bolus 5 dk'da, sonra 150-250 ml/sa. İdrar pH 7,5-8, kan pH en fazla 7,55."
+},
+{
+"h": "Potasyum",
+"d": [
+"Potasyum klorür · infüzyonun her 1 L'sine 40 mEq"
+],
+"n": "İdrar yapıyor ve yüksek değilse: potasyumsuz idrar alkalileşmez. Hedef 4-5 mEq/L."
+},
+{
+"h": "Konfüze",
+"d": [
+"Dekstroz · 25 g IV"
+],
+"n": "Kan şekeri normal olsa bile."
+}
+],
+"warn": [
+"Güçlü ventile etmeden entübasyon: asidoz ve arrest",
+"Sedasyon: hayat kurtaran solunumu yavaşlatır",
+"Tek normal düzey: emilim yavaştır",
+"mg/dL ile mg/L'yi karıştırmak"
+],
+"call": [
+"Düzey 100 mg/dL üstü (böbrek yetmezliğinde 90), konfüzyon, hipoksemi veya pH ≤ 7,20 → hemen diyaliz",
+"Her bilinç değişikliği → YBÜ"
+],
+"out": [
+"İki örnekte düzey düşüyor",
+"Saatlik idrar pH",
+"2 saatte bir potasyum",
+"Yalnızca düzey < 30 mg/dL ve iyiyse taburcu"
+],
+"kw": [
+"aspirin",
+"kulak çınlaması",
+"hiperventilasyon",
+"asidoz",
+"ateş"
+],
+"ref": "EXTRIP 2015, ACMT salicylate guidance 2015"
+},
+{
+"id": "134",
+"sp": "toxi",
+"t": "Organofosfat zehirlenmesi",
+"s": "Küçük pupil, sekresyon, yavaş nabız, güçsüzlük",
+"sev": "max",
+"k": [
+[
+"Kuru akciğer",
+"atropin hedefidir"
+],
+[
+"İkiye katla",
+"5 dk'da bir atropin"
+],
+[
+"KKD",
+"hastaya dokunmadan önce"
+]
+],
+"ask": [
+"Sekresyon, hışıltı, pupiller, terleme, fasikülasyon",
+"Kalp hızı, TA, SpO2",
+"Varsa kolinesteraz, bekleme",
+"EKG: QT",
+"Pestisitin adı ve saat"
+],
+"pearl": "Kendi sekresyonunda boğulur: atropinin kurutması gereken budur.",
+"steps": [
+{
+"h": "Korun ve dekontamine et",
+"d": [],
+"n": "Eldiven, maske, önlük. Tüm giysileri çıkar, su ve sabunla yıka."
+},
+{
+"h": "Hava yolu",
+"d": [
+"Roküronyum · 1,2 mg/kg IV"
+],
+"n": "Aspirasyon, oksijen, erken entübasyon. Asla süksinilkolin değil."
+},
+{
+"h": "Akciğerler kuruyana kadar atropin",
+"d": [
+"Atropin · 1-2 mg IV"
+],
+"n": "5 dk'da bir ikiye katla: 2, 4, 8, 16 mg. Hedef: temiz akciğer, nabız 80 üstü, sistolik 80 mmHg üstü."
+},
+{
+"h": "Atropini sürdür",
+"d": [
+"Atropin infüzyonu · saatte toplam dozun %10-20'si IV"
+],
+"n": "Hışıltı dönerse bolusa yeniden başla."
+},
+{
+"h": "Oksim ve benzodiazepin",
+"d": [
+"Pralidoksim · 30 mg/kg IV, maks 2 g",
+"Diazepam · 10 mg IV"
+],
+"n": "Pralidoksim 100 ml içinde 30 dk'da, sonra 8 mg/kg/sa (maks 650 mg/sa). Alternatif: obidoksim 250 mg IV, sonra 750 mg/24 saat. Nöbet veya ajitasyonda diazepam."
+}
+],
+"warn": [
+"Nabız hızlı diye atropini kesmek",
+"Pupile bakarak karar vermek",
+"Önce atropin vermeden oksim",
+"24-96. saatteki geç güçsüzlüğü unutmak: boyun fleksiyonu"
+],
+"call": [
+"Her semptomatik vaka → YBÜ",
+"Boyun veya solunum güçsüzlüğü → entübe et"
+],
+"out": [
+"15 dk'da bir akciğerler temiz",
+"Boyun fleksiyonu ve vital kapasite",
+"Fazla atropin: ateş, deliryum, barsak sesi yok",
+"≥ 24 saat gözle"
+],
+"kw": [
+"pestisit, tarım ilacı",
+"insektisit, böcek ilacı",
+"karbamat",
+"miyozis",
+"salivasyon",
+"bradikardi",
+"sinir gazı"
+],
+"ref": "AHA toxicology focused update 2023, Eddleston Lancet 2008"
+},
+{
+"id": "135",
+"sp": "toxi",
+"t": "Karbonmonoksit zehirlenmesi",
+"s": "Birkaç kişide baş ağrısı veya yangın kurbanı",
+"sev": "high",
+"k": [
+[
+"SpO2",
+"normal: yalan söyler"
+],
+[
+"≥ 25%",
+"COHb: hiperbarik"
+],
+[
+"60-90 dk",
+"%100 oksijende yarı ömür"
+]
+],
+"ask": [
+"Ko-oksimetriyle COHb, venöz yeterli",
+"EKG ve troponin",
+"Laktat, kan gazı",
+"Gebelik testi, nörolojik muayene",
+"Başka kim vardı? Nerede? Ne kadar süre?"
+],
+"pearl": "Pulse oksimetre CO'yu oksijen gibi okur: boğulan kişide %100.",
+"steps": [
+{
+"h": "Hemen oksijen",
+"d": [
+"%100 oksijen · rezervuarlı maskeyle 15 L/dk"
+],
+"n": "Sonucu beklemeden, COHb %5 altına inip semptomlar geçene kadar, genelde ≥ 6 saat."
+},
+{
+"h": "Koma veya hava yolu yanığı",
+"d": [],
+"n": "Entübe et, FiO2 %100."
+},
+{
+"h": "Koma, şok veya laktat ≥ 8 mmol/L ile yangın: siyanürü de tedavi et",
+"d": [
+"Hidroksokobalamin · 5 g IV"
+],
+"n": "200 ml SF içinde 15 dk'da. 5 g tekrarlanabilir. Önce kan al: ko-oksimetriyi bozar."
+},
+{
+"h": "Hiperbarik oksijeni düşün",
+"d": [],
+"n": "Bilinç kaybı, defisit, iskemi, COHb ≥ %25 veya gebede COHb ≥ %15. İdeali 6 saat içinde."
+},
+{
+"h": "Nöbet",
+"d": [
+"Diazepam · 5-10 mg IV"
+],
+"n": "2-5 dk'da."
+}
+],
+"warn": [
+"SpO2 %99 diye taburcu etmek",
+"Tüm aileye grip, migren veya gıda zehirlenmesi tanısı koymak",
+"Saatlerce oksijenden sonra COHb düşük diye dışlamak",
+"Aynı kaynağın olduğu eve göndermek"
+],
+"call": [
+"Hiperbarik kriterler → hiperbarik merkez",
+"Yüksek troponin veya EKG değişikliği → kardiyoloji"
+],
+"out": [
+"COHb %5 altında ve muayene normal",
+"Maruz kalan diğer kişiler çağrıldı",
+"Eve gitmeden kaynak kapatıldı",
+"2-40 günde bellek veya duygudurum değişikliği konusunda uyarıldı"
+],
+"kw": [
+"CO, karbonmonoksit",
+"soba",
+"şofben, ısıtıcı, kombi",
+"duman",
+"baş ağrısı",
+"karboksihemoglobin"
+],
+"ref": "UHMS 2020, ACEP carbon monoxide 2017, AHA toxicology focused update 2023"
+},
+{
+"id": "136",
+"sp": "toxi",
+"t": "Kokain ve amfetamin toksisitesi",
+"s": "Ajitasyon, taşikardi, yüksek TA, dilate pupil",
+"sev": "high",
+"k": [
+[
+"Benzodiazepin",
+"her şeyde ilk basamak"
+],
+[
+"≥ 40 °C",
+"hemen soğut, öldürür"
+],
+[
+"QRS > 120 ms",
+"bikarbonat"
+]
+],
+"ask": [
+"Kor ısı",
+"EKG ve troponin: iskemi, QRS",
+"Sodyum, CK, potasyum, kreatinin, kan şekeri",
+"MDMA: düşük sodyum",
+"Vücutta madde taşıma?"
+],
+"pearl": "Ateş, kan basıncından daha çok öldürür.",
+"steps": [
+{
+"h": "Yatıştır: kalp, TA ve ısı düzelir",
+"d": [
+"Diazepam · 5-10 mg IV",
+"Midazolam · 5 mg IM"
+],
+"n": "Birini seç. Diazepam 2 dk'da, sakinleşene kadar 5-10 dk'da bir. Damar yolu yoksa IM."
+},
+{
+"h": "40 °C üstü",
+"d": [
+"Roküronyum · 1,2 mg/kg IV"
+],
+"n": "Buzlu su veya vantilatörle ıslak çarşaf, 30 dk'da 39 °C altına. Düşmüyorsa: entübe et ve paralize et."
+},
+{
+"h": "Göğüs ağrısı veya TA hâlâ yüksek",
+"d": [
+"Nitrogliserin · 0,4 mg dilaltı",
+"Aspirin · 300 mg PO",
+"Fentolamin · 1-2,5 mg IV"
+],
+"n": "5 dk'da bir nitrogliserin, maks 3. Fentolamin 2 dk'da, 5-10 dk sonra tekrarla."
+},
+{
+"h": "Geniş QRS veya ventriküler aritmi",
+"d": [
+"%8,4 sodyum bikarbonat · 1-2 mEq/kg IV",
+"Lidokain · 1-1,5 mg/kg IV"
+],
+"n": "Bikarbonat 1-5 dk'da. Sürerse lidokain 2-3 dk'da."
+},
+{
+"h": "Nöbet ve düşük sodyumla MDMA",
+"d": [
+"%3 NaCl · 150 ml IV"
+],
+"n": "10-20 dk'da."
+}
+],
+"warn": [
+"Akut kokainde tek başına beta bloker: vazospazm",
+"Sedasyonsuz fiziksel tespit",
+"İlk seçenek haloperidol: nöbet ve ısı artışı",
+"Yüksek CK veya potasyumda süksinilkolin"
+],
+"call": [
+"Vücut ısısı ≥ 40 °C, nöbet veya aritmi → YBÜ",
+"ST elevasyonu → anjiyo laboratuvarı",
+"Semptomlu madde kuryesi → cerrahi"
+],
+"out": [
+"Vücut ısısı 38,5 °C altında",
+"EKG ve troponini tekrarla",
+"CK ve kreatinin düşüyor",
+"Göğüs ağrısından sonra 6-9 saat gözle"
+],
+"kw": [
+"uyarıcı maddeler",
+"MDMA, ekstazi",
+"metamfetamin",
+"göğüs ağrısı",
+"hipertermi",
+"sempatomimetik"
+],
+"ref": "AHA toxicology focused update 2023, AHA cocaine chest pain 2008"
+},
+{
+"id": "137",
+"sp": "toxi",
+"t": "Metanol ve etilen glikol",
+"s": "Yüksek anyon açıklı asidoz, alkolsüz sarhoşluk",
+"sev": "max",
+"k": [
+[
+"15 mg/kg",
+"fomepizol, ilk doz"
+],
+[
+"pH ≤ 7,15",
+"diyaliz"
+],
+[
+"Bulanık görme",
+"metanol"
+]
+],
+"ask": [
+"Kan gazı, laktat, sodyum, üre, kan şekeri, klorür",
+"Ölçülen osmolalite: açık 10 üstü",
+"Metanol, etilen glikol, etanol düzeyi: bekleme",
+"Kalsiyum ve kreatinin (etilen glikol)",
+"Fundus ve görme"
+],
+"pearl": "Erken: osmolar açık, asidoz yok. Geç: tersi.",
+"steps": [
+{
+"h": "Metabolizmayı bloke et, birini seç",
+"d": [
+"Fomepizol · 15 mg/kg IV",
+"%10 v/v etanol · 8 ml/kg IV"
+],
+"n": "Fomepizol 100 ml içinde 30 dk'da, sonra 12 saatte bir 10 mg/kg (4 doz), sonra 12 saatte bir 15 mg/kg. Etanol: 30-60 dk'da, sonra 1-2 ml/kg/sa, kan düzeyi 100-150 mg/dL."
+},
+{
+"h": "pH 7,30 altı",
+"d": [
+"%8,4 sodyum bikarbonat · 1-2 mEq/kg IV"
+],
+"n": "5-10 dk'da, pH 7,35 üstüne çıkana kadar tekrarla."
+},
+{
+"h": "Metanol: kofaktör",
+"d": [
+"Folinik asit · 6 saatte bir 50 mg IV"
+],
+"n": "100 ml içinde 30 dk'da. Veya aynı dozda folik asit."
+},
+{
+"h": "Etilen glikol: kofaktörler",
+"d": [
+"Tiamin · günde 100 mg IV",
+"Piridoksin · 6 saatte bir 50 mg IV"
+],
+"n": "Tiamin 30 dk'da. Kalsiyum yalnızca semptomatikse: çöker."
+},
+{
+"h": "Diyaliz",
+"d": [],
+"n": "Diyaliz sırasında: 4 saatte bir fomepizol veya etanol 2-3,5 ml/kg/sa."
+}
+],
+"warn": [
+"Düzey veya semptom beklemek: körlük kalıcıdır",
+"Normal osmolar açığa güvenmek",
+"Etanol ve fomepizolü birlikte vermek",
+"1-2 saatte bir kan şekeri bakmadan etanol"
+],
+"call": [
+"pH ≤ 7,15, görme kaybı, koma, nöbet, böbrek yetmezliği, anyon açığı 24 üstü (metanol) veya 27 üstü (etilen glikol) → hemen diyaliz"
+],
+"out": [
+"2 saatte bir kan gazı",
+"Görme kaydedildi",
+"İçen diğer kişileri çağır"
+],
+"kw": [
+"antifriz",
+"sahte içki, kaçak rakı",
+"körlük",
+"anyon açığı",
+"osmolar açık",
+"toksik alkoller"
+],
+"ref": "EXTRIP 2015 (methanol) and 2023 (ethylene glycol)"
+},
+{
+"id": "138",
+"sp": "toxi",
+"t": "Akut alkol intoksikasyonu",
+"s": "Sarhoş: uyuyup açılması güvenli mi?",
+"sev": "mod",
+"k": [
+[
+"Kan şekeri",
+"her zaman, ilk dakikada"
+],
+[
+"Her saat daha iyi",
+"değilse başka bir şeydir"
+],
+[
+"Tiamin",
+"çıkmadan önce"
+]
+],
+"ask": [
+"Kan şekeri, vücut ısısı, SpO2",
+"Glasgow, pupiller, kafa travması",
+"Travma, antikoagülan, defisit veya düzelmeme varsa BT",
+"Diğer maddeler. Kendine zarar vermede parasetamol düzeyi",
+"Solunum hızlıysa veya durumu ağırsa kan gazı"
+],
+"pearl": "Ancak saat saat düzeliyorsa neden alkoldür.",
+"steps": [
+{
+"h": "Hava yolu",
+"d": [],
+"n": "Yan yatır, monitörize et, baş yukarıda. Öğürme refleksi yok ve kusuyorsa entübe et."
+},
+{
+"h": "Kan şekeri 60 mg/dL (3,3 mmol/L) altı",
+"d": [
+"Dekstroz · 25 g IV"
+],
+"n": "%50'likten 50 ml. Tiamin için geciktirme."
+},
+{
+"h": "Kronik içici veya malnütrisyonlu: tiamin",
+"d": [
+"Tiamin · 100-200 mg IV"
+],
+"n": "100 ml içinde 30 dk'da. Konfüzyon, göz bulgusu veya dengesiz yürüyüş: 8 saatte bir 500 mg, Wernicke gibi tedavi et."
+},
+{
+"h": "Kusma",
+"d": [
+"Ondansetron · 4 mg IV"
+],
+"n": "2-5 dk'da. SF 500-1000 ml yalnızca dehidrateyse: ayıltmaz."
+},
+{
+"h": "Tehlikeli ajitasyon",
+"d": [
+"Haloperidol · 5 mg IM"
+],
+"n": "Veya droperidol 5 mg IM. Benzodiazepin yalnızca yoksunlukta: solunum depresyonu."
+}
+],
+"warn": [
+"Alkol kokuyor diye benzodiazepin",
+"Battaniyeyi kaldırmamak: hipotermi, yaralanma",
+"Kafa travmasını içkiye bağlamak",
+"Yalnız veya yürüyemezken taburcu etmek"
+],
+"call": [
+"Glasgow ≤ 8 veya 3-4 saatte düzelmiyor → BT ve YBÜ",
+"Asidoz → toksik alkoller veya ketoasidoz"
+],
+"out": [
+"Yürüyor, konuşuyor ve yiyor",
+"Nörolojik muayeneyi tekrarla",
+"Yoksunluk riski soruldu: son içki, önceki nöbetler",
+"Eve biriyle gidiyor"
+],
+"kw": [
+"sarhoş",
+"etanol",
+"alkollü",
+"hipoglisemi",
+"aşırı içki"
+],
+"ref": "Standard ED practice; EFNS Wernicke 2010"
+},
+{
+"id": "139",
+"sp": "toxi",
+"t": "Alkol yoksunluğu ve deliryum tremens",
+"s": "Son içkiden 6-72 saat sonra tremor, terleme, anksiyete",
+"sev": "high",
+"k": [
+[
+"CIWA-Ar ≥ 10",
+"benzodiazepine başla"
+],
+[
+"6-48 saat",
+"nöbet"
+],
+[
+"48-96 saat",
+"deliryum tremens"
+]
+],
+"ask": [
+"Son içki, önceki deliryum veya nöbet",
+"1-2 saatte bir CIWA-Ar",
+"Kan şekeri, potasyum, magnezyum, fosfat",
+"Enfeksiyon, kafa travması, pankreatit, kanama"
+],
+"pearl": "Titremeye benzodiazepin, beyne tiamin: ikisi de ilk saatte.",
+"steps": [
+{
+"h": "Herkese tiamin, dekstrozdan önce veya birlikte",
+"d": [
+"Koruma: tiamin · günde 100-200 mg IV",
+"Wernicke şüphesi: tiamin · 8 saatte bir 500 mg IV"
+],
+"n": "100 ml içinde 30 dk'da. Wernicke: 3-5 gün. Hipoglisemide dekstrozu asla geciktirme."
+},
+{
+"h": "CIWA-Ar 10-18",
+"d": [
+"Diazepam · 10-20 mg PO",
+"Lorazepam · 2-4 mg PO"
+],
+"n": "Birini seç, 10 altına inene kadar 1-2 saatte bir. Karaciğer hastası veya yaşlıda lorazepam."
+},
+{
+"h": "CIWA-Ar ≥ 19, nöbet veya deliryum",
+"d": [
+"Diazepam · 10 mg IV",
+"Lorazepam · 2-4 mg IV"
+],
+"n": "Birini seç. Diazepam 2 dk'da, 5-10 dk'da bir. Lorazepam 2 dk'da, 15-20 dk'da bir. Hedef: sakin ama uyandırılabilir."
+},
+{
+"h": "Dirençli, monitörlü",
+"d": [
+"Fenobarbital · 10 mg/kg IV"
+],
+"n": "İdeal kilo, 100 ml içinde 30 dk'da. YBÜ, hava yolu hazır."
+},
+{
+"h": "Elektrolitler",
+"d": [
+"Magnezyum sülfat · 2 g IV"
+],
+"n": "Düşükse 1 saatte. Gerektikçe potasyum ve fosfat."
+}
+],
+"warn": [
+"Tek başına haloperidol: nöbet ve uzun QT",
+"Fenitoin: yararı yok",
+"Kötüleşirken küçük sabit dozlar",
+"Yoksunluk yokken sarhoşa benzodiazepin"
+],
+"call": [
+"Deliryum, tekrarlayan nöbet veya 1 saatte 50 mg üstü diazepam → YBÜ",
+"İlk nöbet veya fokal bulgu → BT"
+],
+"out": [
+"Arka arkaya iki ölçümde CIWA-Ar 10 altı",
+"Tiamine PO devam",
+"Kan şekeri ve magnezyum düzeltildi",
+"Diğer nedenler dışlandı"
+],
+"kw": [
+"DT",
+"tremor, titreme",
+"varsanı, halüsinasyon",
+"alkol nöbeti",
+"Wernicke",
+"deliryum"
+],
+"ref": "ASAM 2020, EFNS Wernicke 2010, RCP 2002"
+},
+{
+"id": "140",
+"sp": "toxi",
+"t": "Lokal anestezik sistemik toksisitesi",
+"s": "Lokal anestezik sonrası metalik tat, nöbet veya aritmi",
+"sev": "max",
+"k": [
+[
+"100 ml",
+"> 70 kg ise %20 lipid bolusu"
+],
+[
+"≤ 1 mcg/kg",
+"adrenalin, küçük dozlar"
+],
+[
+"12 ml/kg",
+"lipid maksimumu"
+]
+],
+"ask": [
+"Enjeksiyonu durdur",
+"EKG: QRS, bradikardi, asistoli",
+"Saat, ilaç ve verilen toplam doz",
+"Kan gazı: asidoz kötüleştirir"
+],
+"pearl": "Lipidi arrestten sonra değil, ilk bulguda iste.",
+"steps": [
+{
+"h": "Yardım, oksijen, hava yolu",
+"d": [],
+"n": "%100 oksijen, yüksek CO2 ve asidozdan kaçın."
+},
+{
+"h": "%20 lipid emülsiyonu: bolus",
+"d": [
+"70 kg üstü: lipid · 100 ml IV",
+"70 kg altı: lipid · 1,5 ml/kg IV"
+],
+"n": "2-3 dk'da. Anstabilse 1-2 kez tekrarla."
+},
+{
+"h": "%20 lipid emülsiyonu: infüzyon",
+"d": [
+"70 kg üstü: lipid · 200-250 ml IV",
+"70 kg altı: lipid · 0,25 ml/kg/dk IV"
+],
+"n": "200-250 ml, 15-20 dk'da. Stabil olduktan sonra ≥ 15 dk sürdür. Toplam maks 12 ml/kg."
+},
+{
+"h": "Nöbet",
+"d": [
+"Midazolam · 2-5 mg IV"
+],
+"n": "1-2 dk'da. Anstabilse propofolden kaçın."
+},
+{
+"h": "Kardiyak arrest",
+"d": [
+"Adrenalin · ≤ 1 mcg/kg IV",
+"Amiodaron · 300 mg IV"
+],
+"n": "Gerektiği kadar KPR: 1 saati geçebilir."
+}
+],
+"warn": [
+"Adrenalin 1 mg: aritmiyi ve lipidin etkisini kötüleştirir",
+"Antiaritmik olarak lidokain veya prokainamid",
+"Lipid yerine propofol",
+"Vazopressin, beta bloker veya kalsiyum kanal blokeri"
+],
+"call": [
+"Arrest veya dirençli aritmi → hemen ECMO veya bypass ekibi",
+"Herhangi bir kardiyovasküler bulgu → YBÜ"
+],
+"out": [
+"Nöbetten sonra 2 saat, kardiyak bulgudan sonra 4-6 saat gözle",
+"Lipaz ve trigliserid",
+"Toplam doz kaydedildi",
+"Lipid seti yenilendi"
+],
+"kw": [
+"LAST",
+"bupivakain",
+"lidokain",
+"sinir bloğu",
+"kulak çınlaması",
+"metalik tat"
+],
+"ref": "ASRA checklist 2020, AHA toxicology focused update 2023"
+}
+]

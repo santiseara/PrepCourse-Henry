@@ -1,0 +1,2555 @@
+[
+{
+"id": "074",
+"sp": "infecto",
+"t": "Sepsis: prima oră",
+"s": "Infecție cu disfuncție de organ sau hipotensiune",
+"sev": "max",
+"k": [
+[
+"60 min",
+"până la antibiotic dacă e în șoc"
+],
+[
+"30 ml/kg",
+"cristaloid în 3 h"
+],
+[
+"≥ 65 mmHg",
+"tensiune arterială medie"
+]
+],
+"ask": [
+"Lactat",
+"Două seturi de hemoculturi înainte de antibiotic",
+"Hemogramă, creatinină, bilirubină, coagulare, gazometrie",
+"Sumar de urină și radiografie toracică",
+"Caută sursa: abdomen, piele, catetere, perineu"
+],
+"pearl": "Temperatura sau tensiunea normală nu exclude sepsisul.",
+"steps": [
+{
+"h": "Oxigen dacă SpO₂ < 92%; două linii i.v.",
+"d": []
+},
+{
+"h": "Antibiotic pentru sursa probabilă",
+"d": [
+"Sursă necunoscută: piperacilină-tazobactam · 4,5 g i.v. în 30 min",
+"Risc de ESBL sau alergie severă la penicilină: meropenem · 1 g i.v.",
+"Risc de MRSA: adaugă vancomicină · 25-30 mg/kg i.v. (maximum 3 g)"
+],
+"n": "Vancomicină ≤ 1 g/h. Nu întârzia pentru culturi."
+},
+{
+"h": "Hipotensiune sau lactat ≥ 4 mmol/l",
+"d": [
+"Cristaloid balansat · 30 ml/kg i.v. în 3 h"
+],
+"n": "În bolusuri de 500 ml, reevaluează după fiecare."
+},
+{
+"h": "Tot TAM < 65: nu aștepta",
+"d": [
+"Noradrenalină · 0,05-0,1 mcg/kg/min i.v."
+],
+"n": "8 mg în 250 ml glucoză 5% (32 mcg/ml). Începe pe o venă de antebraț. ≥ 65 de ani: țintă 60-65 mmHg."
+},
+{
+"h": "Noradrenalină ≥ 0,25 mcg/kg/min timp de 4 h",
+"d": [
+"Hidrocortizon · 50 mg i.v. la 6 h"
+],
+"n": "Adaugă vasopresină 0,03 UI/min."
+},
+{
+"h": "Drenează sursa",
+"d": [],
+"n": "În 6 h: abces, obstrucție, cateter infectat, țesut mort."
+}
+],
+"warn": [
+"Să excluzi doar pe qSOFA",
+"Să aștepți CT-ul ca să dai antibiotic",
+"Lichide fără reevaluare: edem pulmonar"
+],
+"call": [
+"Vasopresor, lactat ≥ 4 mmol/l sau conștiență alterată → ATI",
+"Sursă drenabilă → chirurg, urolog sau radiolog acum"
+],
+"out": [
+"Lactat la 2-4 h",
+"Diureză > 0,5 ml/kg/h",
+"Reumplere capilară ≤ 3 s",
+"Următoarea doză de antibiotic prescrisă"
+],
+"kw": [
+"febră",
+"hipotensiune",
+"confuzie",
+"infecție",
+"septic",
+"lactat"
+],
+"ref": "SSC 2026"
+},
+{
+"id": "075",
+"sp": "infecto",
+"t": "Meningită bacteriană acută",
+"s": "Febră, cefalee, redoare de ceafă sau conștiență alterată",
+"sev": "max",
+"k": [
+[
+"< 1 h",
+"până la antibiotic"
+],
+[
+"Dexametazonă",
+"înainte sau odată cu prima doză"
+],
+[
+"≥ 50 de ani",
+"adaugă ampicilină"
+]
+],
+"ask": [
+"Două seturi de hemoculturi",
+"Puncție lombară dacă nu are contraindicații",
+"Hemogramă, glicemie, coagulare, lactat",
+"Întâi CT doar la deficit focal, convulsii noi, GCS < 10-12, edem papilar sau imunosupresie"
+],
+"pearl": "Dacă ceva întârzie puncția: culturi, dexametazonă, antibiotic, apoi CT.",
+"steps": [
+{
+"h": "Glucocorticoid",
+"d": [
+"Dexametazonă · 10 mg i.v., apoi la 6 h timp de 4 zile"
+],
+"n": "Oprește dacă nu e pneumococ sau H. influenzae."
+},
+{
+"h": "Cefalosporină",
+"d": [
+"Ceftriaxonă · 2 g i.v. la 12 h"
+],
+"n": "În 100 ml NaCl 0,9% în 30 min."
+},
+{
+"h": "Posibil pneumococ rezistent",
+"d": [
+"Vancomicină · 25-30 mg/kg i.v. (maximum 3 g)",
+"Apoi 15-20 mg/kg la 8-12 h"
+],
+"n": "≤ 1 g/h."
+},
+{
+"h": "≥ 50 de ani, gravidă, alcool sau imunosupresat",
+"d": [
+"Ampicilină · 2 g i.v. la 4 h"
+],
+"n": "Acoperă Listeria."
+},
+{
+"h": "Confuzie, convulsii sau semne focale",
+"d": [
+"Aciclovir · 10 mg/kg i.v. la 8 h"
+],
+"n": "În 1 h, până când PCR HSV e negativ."
+},
+{
+"h": "Alergie severă la betalactamine",
+"d": [
+"Meropenem · 2 g i.v. la 8 h, cu avizul specialistului"
+],
+"n": "Înlocuiește ceftriaxona și ampicilina."
+}
+],
+"warn": [
+"Să amâni antibioticul pentru CT sau puncție",
+"Ceftriaxonă 1 g: prea puțin în meningită",
+"Triada clasică la mai puțin de jumătate: nu o cere"
+],
+"call": [
+"GCS ≤ 12, șoc, convulsii sau erupție care se extinde rapid → ATI",
+"Toate cazurile → internare; anunță DSP dacă e meningococ"
+],
+"out": [
+"Dozele următoare prescrise, inclusiv dexametazona",
+"Izolare pentru picături 24 h",
+"Contacți apropiați de meningococ: ciprofloxacină 500 mg p.o. o dată",
+"GCS din oră în oră"
+],
+"kw": [
+"meningită",
+"gât înțepenit",
+"durere de cap",
+"peteșii",
+"fotofobie"
+],
+"ref": "ESCMID 2016, NICE NG240"
+},
+{
+"id": "076",
+"sp": "infecto",
+"t": "Encefalită virală",
+"s": "Febră cu confuzie, schimbare de comportament, convulsii sau deficit focal",
+"sev": "max",
+"k": [
+[
+"Aciclovir acum",
+"înainte de RMN și PCR"
+],
+[
+"Lob temporal",
+"localizare tipică HSV"
+],
+[
+"> 24 h confuz",
+"gândește-te la encefalită"
+]
+],
+"ask": [
+"Glicemie, ionogramă, creatinină, funcție hepatică",
+"CT, apoi RMN",
+"Puncție lombară: celule, proteine, glucoză, PCR HSV, VZV și enterovirus",
+"EEG dacă fluctuează",
+"Test HIV, călătorii, animale, vezicule"
+],
+"pearl": "Febra plus comportament ciudat nu e psihiatrie până nu spune LCR.",
+"steps": [
+{
+"h": "Antiviral imediat",
+"d": [
+"Aciclovir · 10 mg/kg i.v. la 8 h"
+],
+"n": "În 250 ml NaCl 0,9% în 1 h (≤ 5 mg/ml). Greutate ideală în obezitate. 14-21 de zile dacă e HSV."
+},
+{
+"h": "Protejează rinichiul",
+"d": [
+"NaCl 0,9% · 500 ml i.v."
+],
+"n": "Înainte sau odată cu doza. ClCr 25-50: la 12 h. ClCr 10-24: la 24 h."
+},
+{
+"h": "Până excluzi meningita bacteriană",
+"d": [
+"Ceftriaxonă · 2 g i.v. la 12 h",
+"Dexametazonă · 10 mg i.v. la 6 h"
+],
+"n": "Adaugă ampicilină 2 g la 4 h dacă ≥ 50 de ani sau imunosupresat."
+},
+{
+"h": "Convulsii",
+"d": [
+"Lorazepam · 4 mg i.v. în 2 min",
+"Levetiracetam · 60 mg/kg i.v. în 10-15 min (maximum 4500 mg)"
+],
+"n": "Lorazepamul se poate repeta o dată la 5 min."
+},
+{
+"h": "GCS ≤ 8: intubează",
+"d": [],
+"n": "Capul patului la 30°."
+}
+],
+"warn": [
+"Aciclovir rapid la un deshidratat: leziune renală prin cristale",
+"Oprire după un PCR precoce negativ: repetă puncția în 3-7 zile dacă persistă suspiciunea",
+"CT normal sau LCR fără celule nu exclude HSV"
+],
+"call": [
+"Toate cazurile → internare; GCS < 13, convulsii sau edem → ATI",
+"PCR negativ și se agravează → neurolog: encefalită autoimună"
+],
+"out": [
+"Următoarea doză de aciclovir prescrisă",
+"Creatinină zilnic",
+"GCS din oră în oră"
+],
+"kw": [
+"encefalită",
+"herpes",
+"confuzie",
+"convulsii",
+"afazie",
+"febră"
+],
+"ref": "IDSA 2008, ABN/BIA 2012"
+},
+{
+"id": "077",
+"sp": "infecto",
+"t": "Cistită necomplicată",
+"s": "Disurie și polakiurie fără febră, durere în flanc sau sarcină",
+"sev": "mod",
+"k": [
+[
+"Fără febră",
+"fără durere în flanc"
+],
+[
+"3-5 zile",
+"ajung"
+],
+[
+"Fără urocultură",
+"dacă e tipică și primul episod"
+]
+],
+"ask": [
+"Secreție sau prurit vaginal? Alt diagnostic",
+"Bandeletă doar dacă simptomele sunt îndoielnice",
+"Test de sarcină",
+"Urocultură la bărbat, gravidă, recurență sau eșec terapeutic",
+"Antibiotice recente și alergii"
+],
+"pearl": "Disuria fără secreție la o femeie tânără e cistită la 9 din 10.",
+"steps": [
+{
+"h": "Prima alegere",
+"d": [
+"Nitrofurantoină (eliberare modificată) · 100 mg p.o. la 12 h, 5 zile",
+"sau fosfomicină · 3 g p.o., doză unică"
+],
+"n": "Nitrofurantoină cu mâncare; nu dacă RFGe < 45."
+},
+{
+"h": "Dacă rezistența locală < 20%",
+"d": [
+"Trimetoprim-sulfametoxazol · 160/800 mg p.o. la 12 h, 3 zile"
+],
+"n": "Sau pivmecilinam 400 mg p.o. la 8 h, 3 zile, unde se comercializează."
+},
+{
+"h": "Niciuna posibilă",
+"d": [
+"Cefalexină · 500 mg p.o. la 12 h, 5-7 zile"
+]
+},
+{
+"h": "Bărbați",
+"d": [
+"Trimetoprim-sulfametoxazol · 160/800 mg p.o. la 12 h, 7 zile"
+],
+"n": "Trimite urocultură. Fără nitrofurantoină dacă poate fi afectată prostata."
+},
+{
+"h": "Gravidă",
+"d": [
+"Cefalexină · 500 mg p.o. la 12 h, 7 zile"
+],
+"n": "Mereu urocultură înainte și după."
+},
+{
+"h": "Durere",
+"d": [
+"Ibuprofen · 400 mg p.o. la 8 h, 2-3 zile"
+],
+"n": "Nu în sarcină."
+}
+],
+"warn": [
+"Fluorochinolonă pentru cistita simplă: afectează tendoane, aortă, nervi",
+"Tratarea bacteriilor fără simptome la vârstnici sau sondați",
+"Trimetoprim-sulfametoxazol cu IECA, spironolactonă sau warfarină: K⁺ mare, sângerare"
+],
+"call": [
+"Febră, durere în flanc sau vărsături → tratează ca pielonefrită",
+"Hematurie recurentă sau persistentă → urolog"
+],
+"out": [
+"Nu e gravidă",
+"Interacțiuni verificate",
+"Revine dacă are febră, durere în flanc sau nu e mai bine în 48 h"
+],
+"kw": [
+"disurie",
+"usturime la urinat",
+"urinări dese",
+"ITU",
+"infecție urinară"
+],
+"ref": "IDSA 2011, EAU 2024, NICE NG109"
+},
+{
+"id": "078",
+"sp": "infecto",
+"t": "Pielonefrită",
+"s": "Febră și durere în flanc, cu sau fără simptome urinare",
+"sev": "high",
+"k": [
+[
+"Febră + flanc",
+"diagnostic clinic"
+],
+[
+"7 zile",
+"total obișnuit"
+],
+[
+"Obstruat?",
+"drenează în câteva ore"
+]
+],
+"ask": [
+"Sumar de urină și urocultură mereu",
+"Hemogramă, creatinină",
+"Test de sarcină",
+"Hemoculturi și lactat dacă e septic",
+"Ecografie la calcul, durere severă, injurie renală sau fără răspuns la 48-72 h"
+],
+"pearl": "O pielonefrită cu stare prea gravă înseamnă rinichi obstruat până la imagistică.",
+"steps": [
+{
+"h": "Prima doză aici, la toți",
+"d": [
+"Ceftriaxonă · 1-2 g i.v. în 30 min"
+],
+"n": "Se poate i.m. cu lidocaină 1%: nu da niciodată acest amestec i.v."
+},
+{
+"h": "Acasă: stabil, tolerează oral",
+"d": [
+"Ciprofloxacină · 500 mg p.o. la 12 h, 7 zile",
+"sau levofloxacină · 750 mg p.o. zilnic, 5 zile",
+"sau trimetoprim-sulfametoxazol · 160/800 mg p.o. la 12 h, 7 zile"
+],
+"n": "Ultimul doar dacă e sensibil. Ajustează după urocultură."
+},
+{
+"h": "Internare: vărsături, gravidă, fără sprijin",
+"d": [
+"Ceftriaxonă · 1-2 g i.v. la 24 h"
+],
+"n": "Oral când e afebril și mănâncă."
+},
+{
+"h": "Sepsis",
+"d": [
+"Piperacilină-tazobactam · 4,5 g i.v. la 6 h",
+"Risc de ESBL: meropenem · 1 g i.v. la 8 h"
+],
+"n": "Plus pachetul de sepsis."
+},
+{
+"h": "Durere, febră, vărsături",
+"d": [
+"Paracetamol · 1 g p.o. sau i.v. la 6 h",
+"Ondansetron · 4 mg i.v."
+]
+}
+],
+"warn": [
+"Fără imagistică la obstrucție sau calcul: pionefroza ucide",
+"Nitrofurantoină sau fosfomicină: nu ajung în țesutul renal",
+"Fluorochinolonă în sarcină sau folosită în ultimele 12 luni"
+],
+"call": [
+"Obstrucție sau abces → urolog acum",
+"Șoc septic → ATI",
+"Gravidă → internare, obstetrician"
+],
+"out": [
+"Urocultură trimisă",
+"Doza orală tolerată",
+"Cineva va citi urocultura la 48-72 h",
+"Revine dacă are febră > 72 h"
+],
+"kw": [
+"durere în flanc",
+"febră",
+"infecție la rinichi",
+"ITU",
+"frisoane"
+],
+"ref": "IDSA 2025, EAU 2024"
+},
+{
+"id": "079",
+"sp": "infecto",
+"t": "Celulită și abces",
+"s": "Piele roșie, caldă, dureroasă; puroiul decide tratamentul",
+"sev": "mod",
+"k": [
+[
+"Fără puroi",
+"streptococ: betalactamină"
+],
+[
+"Puroi",
+"drenează-l"
+],
+[
+"5 zile",
+"dacă se ameliorează"
+]
+],
+"ask": [
+"Marchează marginea cu pixul",
+"Ecografie: e lichid?",
+"Glicemie; hemogramă și creatinină dacă are semne sistemice",
+"Durere disproporționată, crepitații, bule?",
+"Cultură din puroi"
+],
+"pearl": "Ambele picioare roșii deodată aproape niciodată nu e celulită: gândește-te la stază, edem, dermatită.",
+"steps": [
+{
+"h": "Abces > 2 cm: incizează și drenează",
+"d": [
+"Lidocaină 1% · până la 4,5 mg/kg infiltrată (maximum 300 mg)"
+],
+"n": "Bloc de câmp în jur, nu înăuntru."
+},
+{
+"h": "După drenaj, acoperire MRSA",
+"d": [
+"Trimetoprim-sulfametoxazol · 160/800 mg p.o. la 12 h, 5-7 zile",
+"sau doxiciclină · 100 mg p.o. la 12 h, 5-7 zile"
+]
+},
+{
+"h": "Celulită, acasă",
+"d": [
+"Cefalexină · 500 mg p.o. la 6 h, 5 zile",
+"sau flucloxacilină · 500-1000 mg p.o. la 6 h, 5 zile"
+],
+"n": "Alergie la penicilină: clindamicină 300-450 mg p.o. la 8 h."
+},
+{
+"h": "Celulită, internare",
+"d": [
+"Cefazolină · 2 g i.v. la 8 h"
+],
+"n": "Oral când se ameliorează."
+},
+{
+"h": "Severă sau risc de MRSA",
+"d": [
+"Vancomicină · 25 mg/kg i.v. (maximum 3 g), apoi 15-20 mg/kg la 8-12 h"
+],
+"n": "≤ 1 g/h."
+},
+{
+"h": "Ridică membrul; tratează micoza interdigitală",
+"d": []
+}
+],
+"warn": [
+"Să ratezi fasceita necrozantă: durere severă, anestezie, piele violacee",
+"Să ratezi tromboza venoasă profundă, guta sau artrita septică",
+"Doar antibiotic pentru un abces"
+],
+"call": [
+"Sepsis, extindere rapidă sau eșec la 48-72 h → internare",
+"Abces la mână, față, perianal sau profund → chirurg"
+],
+"out": [
+"Margine marcată și datată",
+"Vaccin antitetanic la zi",
+"Control la 48 h",
+"Avertizat: roșeața poate crește în primele 24 h"
+],
+"kw": [
+"picior roșu",
+"abces",
+"erizipel",
+"puroi",
+"MRSA",
+"infecție a pielii"
+],
+"ref": "IDSA 2014, WHO AWaRe 2022, NICE NG141"
+},
+{
+"id": "080",
+"sp": "infecto",
+"t": "Fasceită necrozantă",
+"s": "Durere severă de părți moi cu stare toxică: urgență chirurgicală",
+"sev": "max",
+"k": [
+[
+"Durere > semne",
+"cel mai precoce indiciu"
+],
+[
+"Operație < 6 h",
+"salvează viața și membrul"
+],
+[
+"Clindamicină",
+"oprește toxina"
+]
+],
+"ask": [
+"Lactat, hemogramă, creatinină, CK, sodiu, glicemie",
+"Hemoculturi",
+"CT doar dacă e stabil și ai dubii",
+"Diabet, operație, varicelă, injecție, apă de mare?"
+],
+"pearl": "Un scor LRINEC < 6 sau CT fără gaz nu o exclude.",
+"steps": [
+{
+"h": "Sună chirurgul acum",
+"d": [],
+"n": "Înainte de rezultate."
+},
+{
+"h": "Acoperire largă",
+"d": [
+"Piperacilină-tazobactam · 4,5 g i.v. la 6 h",
+"sau meropenem · 1 g i.v. la 8 h"
+],
+"n": "Prima doză în 30 min."
+},
+{
+"h": "Acoperire MRSA",
+"d": [
+"Vancomicină · 25-30 mg/kg i.v. (maximum 3 g), apoi 15-20 mg/kg la 8-12 h"
+],
+"n": "≤ 1 g/h."
+},
+{
+"h": "Oprește producția de toxină",
+"d": [
+"Clindamicină · 900 mg i.v. la 8 h"
+],
+"n": "În 100 ml în 30 min. Linezolid 600 mg i.v. la 12 h poate înlocui și vancomicina, și clindamicina."
+},
+{
+"h": "Șoc",
+"d": [
+"Cristaloid balansat · 30 ml/kg i.v.",
+"Noradrenalină · 0,05-0,1 mcg/kg/min i.v."
+],
+"n": "Titrează la TAM ≥ 65 mmHg."
+},
+{
+"h": "Apă de mare sau boală hepatică: Vibrio",
+"d": [
+"Adaugă doxiciclină · 100 mg i.v. sau p.o. la 12 h",
+"Adaugă ceftriaxonă · 2 g i.v. zilnic"
+]
+}
+],
+"warn": [
+"Antibiotic și observație: mortalitatea crește din oră în oră",
+"Liniștit de pielea puțin afectată sau lipsa febrei",
+"Să ratezi Fournier: examinează perineul"
+],
+"call": [
+"Doar suspiciunea → chirurg și sala de operație, pat ATI",
+"Fără chirurg în spital → antibiotic și transfer imediat"
+],
+"out": [
+"Ora apelului la chirurg notată",
+"Margine marcată pe piele, verificată la 30 min",
+"Sânge pregătit",
+"Reexplorare în 24 h planificată"
+],
+"kw": [
+"necrozantă",
+"Fournier",
+"crepitații",
+"gangrenă gazoasă",
+"bule",
+"durere severă"
+],
+"ref": "IDSA 2014, WSES 2022"
+},
+{
+"id": "081",
+"sp": "infecto",
+"t": "Neutropenie febrilă",
+"s": "Febră cu neutrofile < 500, de obicei după chimioterapie",
+"sev": "max",
+"k": [
+[
+"≥ 38,3 °C",
+"o dată sau ≥ 38,0 timp de 1 h"
+],
+[
+"< 500/mm³",
+"neutrofile"
+],
+[
+"60 min",
+"până la antibiotic"
+]
+],
+"ask": [
+"Hemogramă cu formulă leucocitară",
+"Două hemoculturi: fiecare lumen de cateter și o venă",
+"Lactat, creatinină, funcție hepatică",
+"Sumar de urină, radiografie toracică, PCR viral",
+"Gură, piele, cateter, zona perianală"
+],
+"pearl": "Chimioterapie în ultimele 6 săptămâni plus febră: întâi antibioticul, apoi numărătoarea.",
+"steps": [
+{
+"h": "Un antibiotic antipseudomonas",
+"d": [
+"Cefepim · 2 g i.v. la 8 h",
+"sau piperacilină-tazobactam · 4,5 g i.v. la 6 h"
+],
+"n": "Prima doză în 30 min."
+},
+{
+"h": "Șoc, ESBL în antecedente sau focar abdominal",
+"d": [
+"Meropenem · 1 g i.v. la 8 h"
+],
+"n": "Șoc: ia în calcul o doză de amikacină 15-20 mg/kg i.v. în 30-60 min."
+},
+{
+"h": "Cateter, piele sau pneumonie, MRSA, șoc",
+"d": [
+"Adaugă vancomicină · 25-30 mg/kg i.v. (maximum 3 g)"
+],
+"n": "≤ 1 g/h. Nu de rutină."
+},
+{
+"h": "Alergie severă la penicilină",
+"d": [
+"Aztreonam · 2 g i.v. la 8 h + vancomicină"
+]
+},
+{
+"h": "Risc mic: MASCC ≥ 21, stabil, fără focar",
+"d": [
+"Ciprofloxacină · 750 mg p.o. la 12 h",
+"Amoxicilină-acid clavulanic · 875/125 mg p.o. la 12 h"
+],
+"n": "Prima doză aici, observă ≥ 4 h, de acord cu oncologul. Nu dacă ia chinolonă profilactic."
+}
+],
+"warn": [
+"Termometru rectal, supozitor sau clismă: bacteriemie",
+"Să aștepți numărul de neutrofile",
+"Lipsa puroiului și radiografia curată nu exclud infecția"
+],
+"call": [
+"MASCC < 21, hipotensiune, oxigen nou → internare; șoc → ATI",
+"Toate cazurile → oncolog sau hematolog"
+],
+"out": [
+"Timpul până la antibiotic notat",
+"Următoarea doză prescrisă",
+"Risc mic: telefon, la 1 h de spital, control în 24 h"
+],
+"kw": [
+"chimioterapie",
+"febră",
+"neutropenie",
+"cancer",
+"leucemie"
+],
+"ref": "IDSA 2010, ASCO/IDSA 2018, NICE CG151"
+},
+{
+"id": "082",
+"sp": "infecto",
+"t": "Suspiciune de endocardită infecțioasă",
+"s": "Febră cu valvulopatie, proteză, dispozitiv, droguri injectabile sau suflu nou",
+"sev": "high",
+"k": [
+[
+"3 culturi",
+"înainte de antibiotic dacă e stabil"
+],
+[
+"Febră + AVC",
+"gândește-te la ea"
+],
+[
+"PR lung",
+"abces de rădăcină aortică"
+]
+],
+"ask": [
+"Trei seturi de hemoculturi din vene diferite",
+"EKG: compară intervalul PR",
+"Ecocardiografie: transtoracică, apoi transesofagiană",
+"Hemogramă, CRP, creatinină, sumar de urină",
+"Data protezei, tratamente dentare, injecții"
+],
+"pearl": "Stabil: întâi culturile, antibioticul poate aștepta echipa. Septic sau decompensat: culturi, apoi tratează imediat.",
+"steps": [
+{
+"h": "Valvă nativă sau proteză ≥ 12 luni",
+"d": [
+"Ampicilină · 2 g i.v. la 4 h",
+"Ceftriaxonă · 2 g i.v. la 12 h"
+],
+"n": "Acoperă S. aureus dacă e acută sau droguri injectabile: înlocuiește ceftriaxona cu flucloxacilină 2 g i.v. la 4 h + gentamicină 3 mg/kg i.v. zilnic."
+},
+{
+"h": "Proteză < 12 luni sau asociată îngrijirilor medicale",
+"d": [
+"Vancomicină · 15 mg/kg i.v. la 12 h",
+"Gentamicină · 3 mg/kg i.v. zilnic",
+"Rifampicină · 300 mg p.o. sau i.v. la 8 h"
+],
+"n": "Începe rifampicina mai târziu, la indicația specialistului."
+},
+{
+"h": "Alergie la penicilină, valvă nativă",
+"d": [
+"Vancomicină · 15 mg/kg i.v. la 12 h",
+"Gentamicină · 3 mg/kg i.v. zilnic"
+],
+"n": "Vancomicină ≤ 1 g/h."
+},
+{
+"h": "Insuficiență cardiacă",
+"d": [
+"Furosemid · 40 mg i.v."
+],
+"n": "Asta înseamnă operație precoce."
+},
+{
+"h": "AVC",
+"d": [],
+"n": "Angio-CT. Fără tromboliză; ia în calcul trombectomia."
+}
+],
+"warn": [
+"Antibiotic oral pentru febră neexplicată la un valvular: culturi sterile",
+"Începerea anticoagulării",
+"O ecografie transtoracică negativă nu o exclude"
+],
+"call": [
+"Insuficiență cardiacă, bloc AV, abces, embolii sau proteză → chirurgie cardiacă și ATI",
+"Toate cazurile → internare, echipa de endocardită"
+],
+"out": [
+"Culturi etichetate cu ora și locul",
+"EKG zilnic",
+"Creatinină și concentrații de medicamente"
+],
+"kw": [
+"endocardită",
+"suflu",
+"proteză valvulară",
+"embolie",
+"febră de origine necunoscută"
+],
+"ref": "ESC 2023",
+"ecg": [
+[
+"Bloc AV",
+"avb3"
+]
+]
+},
+{
+"id": "083",
+"sp": "infecto",
+"t": "Artrită septică",
+"s": "Articulație acut caldă, umflată, cu pierderea mișcării",
+"sev": "high",
+"k": [
+[
+"Întâi puncția",
+"apoi antibioticul"
+],
+[
+"> 50.000/mm³",
+"leucocite: suspect"
+],
+[
+"Orele contează",
+"pentru cartilaj"
+]
+],
+"ask": [
+"Lichid articular: Gram, cultură, număr de celule, cristale",
+"Două seturi de hemoculturi",
+"Hemogramă, CRP, creatinină, acid uric",
+"Radiografie; ecografie la șold",
+"Istoric sexual: probe faringiene, uretrale, cervicale, rectale"
+],
+"pearl": "Cristalele nu exclud infecția: guta și sepsisul pot fi în aceeași articulație.",
+"steps": [
+{
+"h": "Puncționează prin piele curată",
+"d": [
+"Lidocaină 1% · 2-5 ml doar în piele"
+],
+"n": "Anticoagulantele nu o împiedică."
+},
+{
+"h": "Gram pozitiv sau nu se vede nimic",
+"d": [
+"Vancomicină · 25-30 mg/kg i.v. (maximum 3 g), apoi 15-20 mg/kg la 8-12 h"
+],
+"n": "≤ 1 g/h. Zonă cu MRSA puțin: cefazolină 2 g i.v. la 8 h sau flucloxacilină 2 g i.v. la 6 h."
+},
+{
+"h": "Vârstnic, imunosupresat sau Gram negativ",
+"d": [
+"Adaugă ceftriaxonă · 2 g i.v. zilnic"
+],
+"n": "Risc de Pseudomonas: înlocuiește cu cefepim 2 g i.v. la 8 h."
+},
+{
+"h": "Tânăr, tendoane și pustule: gonococ",
+"d": [
+"Ceftriaxonă · 1 g i.v. zilnic",
+"Doxiciclină · 100 mg p.o. la 12 h, 7 zile"
+],
+"n": "Doxiciclină dacă nu e exclusă Chlamydia."
+},
+{
+"h": "Drenează articulația",
+"d": [],
+"n": "Ortoped: puncții repetate, artroscopie sau deschis. Șold: sala de operație."
+},
+{
+"h": "Durere",
+"d": [
+"Paracetamol · 1 g p.o. sau i.v. la 6 h",
+"Morfină · 2-4 mg i.v., titrează"
+]
+}
+],
+"warn": [
+"Antibiotic înainte de puncție la un pacient stabil",
+"Numărul mic de celule nu o exclude",
+"Proteză articulară: nu puncționa în UPU, sună ortopedul"
+],
+"call": [
+"Toate cazurile → ortoped acum, internare",
+"Sepsis → nu întârzia antibioticul, ATI"
+],
+"out": [
+"Lichid la laborator, cu cristale solicitate",
+"Articulație imobilizată",
+"Următoarea doză prescrisă"
+],
+"kw": [
+"articulație caldă",
+"genunchi umflat",
+"gută",
+"artrită",
+"gonococ"
+],
+"ref": "SANJO 2023 (EBJIS), BSR 2006"
+},
+{
+"id": "084",
+"sp": "infecto",
+"t": "Gripă și COVID-19 la adulți cu risc",
+"s": "Infecție respiratorie virală cu risc prin vârstă, boală sau sarcină",
+"sev": "mod",
+"k": [
+[
+"< 48 h",
+"optim pentru antigripale"
+],
+[
+"≤ 5 zile",
+"antiviral oral COVID"
+],
+[
+"SpO₂ < 94%",
+"internează și tratează"
+]
+],
+"ask": [
+"SpO₂ în repaus și la mers",
+"Test gripă și SARS-CoV-2",
+"Creatinină/RFGe",
+"Toate medicamentele curente: interacțiuni cu ritonavir",
+"Radiografie toracică dacă are hipoxie sau raluri"
+],
+"pearl": "Risc mare sau internat: oseltamivir la suspiciune, chiar și după 48 h.",
+"steps": [
+{
+"h": "Gripă",
+"d": [
+"Oseltamivir · 75 mg p.o. la 12 h, 5 zile"
+],
+"n": "ClCr 31-60: 30 mg la 12 h. ClCr 11-30: 30 mg zilnic."
+},
+{
+"h": "Gripă, ambulatoriu, doză unică",
+"d": [
+"Baloxavir · 40 mg p.o.; 80 mg dacă ≥ 80 kg"
+],
+"n": "Nu în sarcină. Evită cu lactate sau antiacide."
+},
+{
+"h": "COVID-19 cu risc mare, fără hipoxie, ≤ 5 zile",
+"d": [
+"Nirmatrelvir/ritonavir · 300/100 mg p.o. la 12 h, 5 zile"
+],
+"n": "RFGe 30-59: 150/100 mg la 12 h. RFGe < 30: 300/100 mg o dată în ziua 1, apoi 150/100 mg zilnic timp de 4 zile."
+},
+{
+"h": "Interacțiunile îl împiedică, ≤ 7 zile",
+"d": [
+"Remdesivir · 200 mg i.v., apoi 100 mg i.v. zilnic timp de 2 zile"
+],
+"n": "În 30-120 min."
+},
+{
+"h": "COVID-19 cu nevoie de oxigen",
+"d": [
+"Dexametazonă · 6 mg p.o. sau i.v. zilnic, până la 10 zile",
+"Enoxaparină · 40 mg s.c. zilnic"
+],
+"n": "Țintă SpO₂ 92-96%."
+}
+],
+"warn": [
+"Dexametazonă în COVID-19 fără hipoxie: dăunează",
+"Nirmatrelvir/ritonavir cu simvastatină, amiodaronă, rivaroxaban, tacrolimus: verifică fiecare medicament",
+"Antibiotic fără semne de pneumonie bacteriană",
+"A doua febră după ameliorare: pneumonie stafilococică"
+],
+"call": [
+"SpO₂ < 94%, frecvență respiratorie > 24, confuzie → internare",
+"Nevoie crescândă de oxigen → ATI"
+],
+"out": [
+"SpO₂ la mers notată",
+"Doză ajustată la rinichi",
+"Revine dacă are lipsă de aer, durere toracică, confuzie"
+],
+"kw": [
+"gripă",
+"COVID",
+"tuse",
+"febră",
+"oseltamivir",
+"Paxlovid"
+],
+"ref": "WHO 2024, IDSA 2018, IDSA COVID-19 2024"
+},
+{
+"id": "085",
+"sp": "infecto",
+"t": "Malarie severă",
+"s": "Malarie cu orice insuficiență de organ sau parazitemie > 10% (≥ 5% la neimuni)",
+"sev": "max",
+"k": [
+[
+"2,4 mg/kg",
+"artesunat i.v."
+],
+[
+"0, 12, 24 h",
+"primele trei doze"
+],
+[
+"Glicemie",
+"verifică acum"
+]
+],
+"ask": [
+"Picătură groasă și frotiu cu % parazitemie, test rapid",
+"Glicemie, gazometrie, lactat",
+"Hemogramă, creatinină, bilirubină",
+"Hemoculturi",
+"Test de sarcină, G6PD, greutate, țări vizitate"
+],
+"pearl": "Orice febră după călătorie la tropice e malarie până la trei frotiuri negative în 48-72 h.",
+"steps": [
+{
+"h": "Fără întârziere",
+"d": [
+"Artesunat · 2,4 mg/kg i.v. la 0, 12 și 24 h, apoi zilnic"
+],
+"n": "Bolus lent în 1-2 min, proaspăt reconstituit. Minimum 24 h, maximum 7 zile."
+},
+{
+"h": "Nu ai artesunat",
+"d": [
+"Artemeter · 3,2 mg/kg i.m., apoi 1,6 mg/kg zilnic",
+"sau diclorhidrat de chinină · 20 mg sare/kg i.v. în 4 h, apoi 10 mg sare/kg la 8 h"
+],
+"n": "Chinină în glucoză 5%, fiecare doză în 4 h, cu EKG. Fără doză de încărcare dacă a luat recent chinină sau meflochină."
+},
+{
+"h": "Hipoglicemie",
+"d": [
+"Glucoză 10% · 150-200 ml i.v."
+],
+"n": "Apoi glucoză în perfuzie."
+},
+{
+"h": "Convulsii",
+"d": [
+"Lorazepam · 4 mg i.v. în 2 min"
+]
+},
+{
+"h": "Șoc sau posibil sepsis",
+"d": [
+"Ceftriaxonă · 2 g i.v. zilnic",
+"Cristaloid balansat · 250-500 ml i.v."
+]
+},
+{
+"h": "Parazitemie ≤ 1% și mănâncă",
+"d": [
+"Artemeter-lumefantrină · 80/480 mg p.o."
+],
+"n": "Începe la 8-24 h după ultimul artesunat: la 0 și 8 h, apoi de două ori pe zi. 3 zile (OMS); falciparum 5 zile, 10 doze (CDC 2026)."
+}
+],
+"warn": [
+"Să aștepți specia înainte de prima doză",
+"Lichide din belșug: edem pulmonar",
+"Chinină în bolus i.v.: hipotensiune fatală și hipoglicemie"
+],
+"call": [
+"Toate cazurile → ATI și boli infecțioase",
+"Anurie sau acidoză refractară → dializă"
+],
+"out": [
+"Glicemie la 1-4 h",
+"Parazitemie la 12 h",
+"Hb săptămânal timp de 4 săptămâni: hemoliză tardivă",
+"Primachină dacă e vivax sau ovale, după G6PD"
+],
+"kw": [
+"malarie",
+"călătorie",
+"febră",
+"falciparum",
+"Africa",
+"icter"
+],
+"ref": "WHO 2025, CDC 2026"
+},
+{
+"id": "086",
+"sp": "infecto",
+"t": "Tetanos",
+"s": "Trismus, rigiditate și spasme dureroase cu mintea clară",
+"sev": "max",
+"k": [
+[
+"Clinic",
+"niciun test nu îl confirmă"
+],
+[
+"500 UI i.m.",
+"imunoglobulină umană"
+],
+[
+"Cale aeriană",
+"laringospasmul ucide"
+]
+],
+"ask": [
+"Plagă sau injecție, istoric de vaccinare",
+"Gazometrie, CK, creatinină, K⁺",
+"Calciu: exclude tetania",
+"EKG",
+"Antipsihotic sau metoclopramid? Distonie. Stricnină?"
+],
+"pearl": "Conștiență clară cu spasme declanșate de zgomot sau atingere: tetanos, nu epilepsie.",
+"steps": [
+{
+"h": "Cameră liniștită, întunecată; cale aeriană pregătită",
+"d": [],
+"n": "Intubează devreme dacă spasmele afectează respirația; planifică traheostomia."
+},
+{
+"h": "Neutralizează toxina",
+"d": [
+"Imunoglobulină umană antitetanică · 500 UI i.m., doză unică"
+],
+"n": "Înainte să umbli la plagă. Dacă nu ai: IVIG 200-400 mg/kg."
+},
+{
+"h": "Controlează spasmele",
+"d": [
+"Diazepam · 5-10 mg i.v. lent, repetă până la efect",
+"sau midazolam în perfuzie, titrat în ATI"
+],
+"n": "Dozele zilnice mari sunt obișnuite."
+},
+{
+"h": "Furtună autonomă sau spasme persistente",
+"d": [
+"Sulfat de magneziu · 5 g i.v. în 20 min, apoi 2-3 g/h"
+],
+"n": "Redu dacă dispare reflexul rotulian sau în insuficiență renală."
+},
+{
+"h": "Distruge sursa",
+"d": [
+"Metronidazol · 500 mg i.v. la 6 h, 7-10 zile"
+],
+"n": "Fiecare în 20-30 min. Apoi debridează larg."
+},
+{
+"h": "Vaccinează",
+"d": [
+"Vaccin antitetanic (anatoxină) · 0,5 ml i.m."
+],
+"n": "În alt loc; boala nu dă imunitate."
+}
+],
+"warn": [
+"Propranolol singur pentru hipertensiune: moarte subită",
+"Magneziu cu sedative fără rezervă de cale aeriană",
+"Debridare înainte de imunoglobulină",
+"Externarea trismusului ca problemă dentară"
+],
+"call": [
+"Toate cazurile → ATI",
+"Ventilație ineficientă → intubează, curarizează cu un agent nedepolarizant"
+],
+"out": [
+"Reflexe și frecvență respiratorie din oră în oră",
+"Tensiune arterială continuă",
+"CK și K⁺ zilnic",
+"Schema de vaccinare planificată"
+],
+"kw": [
+"trismus",
+"gură încleștată",
+"spasme",
+"opistotonus",
+"plagă"
+],
+"ref": "WHO 2010, CDC 2025"
+},
+{
+"id": "087",
+"sp": "infecto",
+"t": "Profilaxie postexpunere HIV",
+"s": "Posibilă expunere la HIV de mai puțin de 72 de ore",
+"sev": "high",
+"k": [
+[
+"< 72 h",
+"după aceea, fără beneficiu"
+],
+[
+"28 de zile",
+"cură completă"
+],
+[
+"Prima doză acum",
+"înaintea analizelor"
+]
+],
+"ask": [
+"Tipul și ora expunerii",
+"Sursa: status, încărcătură virală, tratament",
+"Test rapid antigen/anticorp HIV",
+"Creatinină, enzime hepatice, hepatită B și C",
+"Test de sarcină; sifilis, gonoree, Chlamydia dacă e sexuală"
+],
+"pearl": "Dă prima doză la triaj, hârtiile mai târziu.",
+"steps": [
+{
+"h": "Spală",
+"d": [
+"Apă și săpun; ochi sau gură cu apă sau ser fiziologic"
+],
+"n": "Fără stoarcere, fără clor."
+},
+{
+"h": "E indicată?",
+"d": [],
+"n": "Da: contact anal, vaginal, prin ac sau pe mucoase cu sânge sau lichid genital de la o sursă pozitivă sau necunoscută cu risc mare. Nu: urină, salivă, piele intactă sau sursă sexuală cu încărcătură virală nedetectabilă."
+},
+{
+"h": "De preferat, 28 de zile",
+"d": [
+"Bictegravir/emtricitabină/tenofovir alafenamidă · 50/200/25 mg p.o. zilnic",
+"sau dolutegravir · 50 mg p.o. zilnic + tenofovir disoproxil/emtricitabină · 300/200 mg p.o. zilnic (300 mg fumarat = 245 mg disoproxil)"
+],
+"n": "ClCr < 50: evită tenofovir disoproxil în doză plină. ClCr < 30: specialist."
+},
+{
+"h": "Hepatită B",
+"d": [
+"Vaccin · 1 doză de adult i.m."
+],
+"n": "Dacă nu e imun. Adaugă imunoglobulină anti-hepatită B 0,06 ml/kg i.m. dacă sursa e pozitivă."
+},
+{
+"h": "Agresiune sexuală",
+"d": [
+"Ceftriaxonă · 500 mg i.m.",
+"Doxiciclină · 100 mg p.o. la 12 h, 7 zile",
+"Metronidazol · 500 mg p.o. la 12 h, 7 zile"
+],
+"n": "Plus contracepție de urgență."
+}
+],
+"warn": [
+"Schemă cu două medicamente: folosește trei",
+"Calciu, fier, antiacide odată cu ea: blochează absorbția",
+"Oprire bruscă în hepatita B: puseu"
+],
+"call": [
+"Sarcină, boală renală sau sursă cu virus rezistent → specialist HIV acum"
+],
+"out": [
+"Prima doză înghițită",
+"Toate cele 28 de zile date",
+"Test HIV la 4-6 și 12 săptămâni",
+"Oferă PrEP după aceea"
+],
+"kw": [
+"înțepătură cu acul",
+"viol",
+"HIV",
+"PEP",
+"expunere",
+"prezervativ rupt"
+],
+"ref": "CDC 2025, WHO 2024"
+},
+{
+"id": "088",
+"sp": "gastro",
+"t": "Hemoragie digestivă superioară nevariceală",
+"s": "Hematemeză sau melenă fără suspiciune de hipertensiune portală",
+"sev": "high",
+"k": [
+[
+"Hb < 7 g/dl",
+"transfuzează"
+],
+[
+"≤ 24 h",
+"endoscopie"
+],
+[
+"Scor 0-1",
+"Glasgow-Blatchford: acasă"
+]
+],
+"ask": [
+"Puls, tensiune arterială, indice de șoc",
+"Hemogramă, uree, creatinină, coagulare, lactat",
+"Grup sanguin și probă de compatibilitate",
+"EKG peste 50 sau la cardiaci",
+"AINS, aspirină, anticoagulant, boală hepatică?"
+],
+"pearl": "Hemoglobina precoce poate fi normală într-o hemoragie masivă. Ia-te după puls și lactat.",
+"steps": [
+{
+"h": "Două linii i.v. groase, nimic per os",
+"d": [
+"Cristaloid balansat · 500 ml i.v. dacă e hipotensiv"
+],
+"n": "Apoi sânge devreme, nu litri de lichide."
+},
+{
+"h": "Transfuzează",
+"d": [
+"Masă eritrocitară · țintă Hb 7-9 g/dl"
+],
+"n": "Boală cardiacă: prag 8 g/dl. Exsangvinare: transfuzie masivă."
+},
+{
+"h": "Supresie acidă",
+"d": [
+"Pantoprazol · 80 mg i.v. în 5 min",
+"Apoi 8 mg/h sau 40 mg i.v. la 12 h"
+],
+"n": "80 mg în 100 ml NaCl 0,9% = 0,8 mg/ml, 10 ml/h."
+},
+{
+"h": "Golește stomacul",
+"d": [
+"Eritromicină · 250 mg i.v. în 20-30 min"
+],
+"n": "Cu 30-120 min înainte de endoscopie. Verifică QT."
+},
+{
+"h": "Anticoagulat",
+"d": [],
+"n": "Oprește. Antagonizează doar dacă amenință viața. Trombocite < 50.000/mm³ și sângerează: transfuzează."
+},
+{
+"h": "Endoscopie după resuscitare",
+"d": [],
+"n": "În 24 h; mai devreme dacă e instabil în ciuda resuscitării."
+}
+],
+"warn": [
+"Acid tranexamic: fără beneficiu, mai multe tromboze",
+"Externarea melenei pentru că Hb e normală",
+"Să amâni endoscopia pentru un INR < 2,5",
+"Oprirea aspirinei din prevenția secundară peste 3-5 zile"
+],
+"call": [
+"Șoc, hematemeză continuă → ATI, endoscopie acum, intubează dacă e în pericol calea aeriană",
+"Endoscopia eșuează → radiologie intervențională sau chirurg",
+"Grefă aortică în antecedente → angio-CT, chirurgie vasculară"
+],
+"out": [
+"Hb la 4-6 h",
+"Unități compatibile disponibile",
+"Planul de resângerare scris",
+"Test H. pylori solicitat"
+],
+"kw": [
+"melenă",
+"hematemeză",
+"ulcer",
+"scaune negre",
+"AINS"
+],
+"ref": "ESGE 2021, ACG 2021"
+},
+{
+"id": "089",
+"sp": "gastro",
+"t": "Hemoragie variceală",
+"s": "Hemoragie digestivă superioară în ciroză cunoscută sau suspectată",
+"sev": "max",
+"k": [
+[
+"Întâi medicamentul",
+"înainte de endoscopie"
+],
+[
+"≤ 12 h",
+"endoscopie"
+],
+[
+"Hb 7-8 g/dl",
+"nu depăși"
+]
+],
+"ask": [
+"Hemogramă, coagulare, creatinină, Na⁺, bilirubină",
+"Grup sanguin și probă de compatibilitate",
+"Lactat, hemoculturi",
+"Ascită? Puncție diagnostică",
+"Stare de conștiență, scor Child-Pugh"
+],
+"pearl": "Vasoactiv și antibiotic la suspiciune: ambele reduc decesele.",
+"steps": [
+{
+"h": "Cale aeriană",
+"d": [],
+"n": "Intubează dacă are hematemeză masivă sau e somnolent."
+},
+{
+"h": "Transfuzie restrictivă",
+"d": [
+"Masă eritrocitară dacă Hb < 7 g/dl"
+],
+"n": "Țintă 7-8. Cristaloid 250-500 ml doar dacă e hipotensiv."
+},
+{
+"h": "Medicament vasoactiv, unul dintre acestea",
+"d": [
+"Octreotidă · 50 mcg i.v. bolus, apoi 50 mcg/h",
+"sau terlipresină · 2 mg i.v. la 4 h (1 mg dacă < 50 kg)",
+"sau somatostatină · 250 mcg i.v. bolus, apoi 250 mcg/h"
+],
+"n": "2-5 zile. Octreotidă 500 mcg în 250 ml = 25 ml/h."
+},
+{
+"h": "Antibiotic",
+"d": [
+"Ceftriaxonă · 1 g i.v. la 24 h, până la 7 zile"
+]
+},
+{
+"h": "Înainte de endoscopie",
+"d": [
+"Eritromicină · 250 mg i.v. în 20-30 min"
+],
+"n": "Cu 30-120 min înainte. Verifică QT."
+},
+{
+"h": "Previne encefalopatia",
+"d": [
+"Lactuloză · 30 ml p.o. sau pe sondă la 6-8 h"
+],
+"n": "Țintă 2-3 scaune moi pe zi."
+}
+],
+"warn": [
+"Transfuzie excesivă: crește presiunea portală, resângerează",
+"Plasmă ca să corectezi INR: inutilă și adaugă volum",
+"Terlipresină cu SpO₂ < 90%, ischemie coronariană sau de membre: contraindicată",
+"Betablocant în hemoragia activă"
+],
+"call": [
+"Toate cazurile → ATI și endoscopie",
+"Necontrolată → balon ≤ 24 h sau stent esofagian, apoi TIPS",
+"Child-Pugh C 10-13 sau B > 7 cu hemoragie activă → TIPS preventiv în 72 h"
+],
+"out": [
+"Hb la 4-6 h",
+"SpO₂, EKG și Na⁺ sub terlipresină",
+"Betablocant planificat după ziua 2-5"
+],
+"kw": [
+"ciroză",
+"hematemeză",
+"varice",
+"hipertensiune portală",
+"alcool"
+],
+"ref": "Baveno VII 2022, AASLD 2024"
+},
+{
+"id": "090",
+"sp": "gastro",
+"t": "Hemoragie digestivă inferioară",
+"s": "Sânge proaspăt sau cheaguri pe cale rectală",
+"sev": "high",
+"k": [
+[
+"Indice de șoc ≥ 1",
+"angio-CT acum"
+],
+[
+"Oakland ≤ 8",
+"sigur pentru acasă"
+],
+[
+"1 din 7",
+"sursa e digestivă superioară"
+]
+],
+"ask": [
+"Puls, tensiune arterială, indice de șoc",
+"Tușeu rectal și anuscopie",
+"Hemogramă, creatinină, coagulare, lactat",
+"Grup sanguin și probă de compatibilitate",
+"AINS, antiagregant, anticoagulant?"
+],
+"pearl": "Sânge roșu cu hipotensiune: gândește-te întâi la sursă superioară și caut-o.",
+"steps": [
+{
+"h": "Instabilă",
+"d": [
+"Cristaloid balansat · 500 ml i.v.",
+"Masă eritrocitară devreme"
+],
+"n": "Apoi angio-CT cât sângerează, embolizare dacă e pozitiv."
+},
+{
+"h": "Transfuzează",
+"d": [
+"Masă eritrocitară dacă Hb < 7 g/dl"
+],
+"n": "Boală cardiacă: < 8 g/dl."
+},
+{
+"h": "Suspectezi sursă superioară",
+"d": [
+"Pantoprazol · 80 mg i.v. în 5 min"
+],
+"n": "Întâi endoscopie superioară."
+},
+{
+"h": "Anticoagulat",
+"d": [],
+"n": "Oprește. Amenințător de viață: antagonizează după protocolul de anticoagulante."
+},
+{
+"h": "Stabil, internat: colonoscopie",
+"d": [
+"Polietilenglicol · 4 l p.o. în 3-4 h"
+],
+"n": "Nu e urgentă: în timpul internării. Risc de vărsături: pe sondă, capul ridicat."
+},
+{
+"h": "Oakland ≤ 8, sângerare oprită",
+"d": [],
+"n": "Acasă; colonoscopie în ambulatoriu în 2 săptămâni peste 50 sau cu semne de alarmă."
+}
+],
+"warn": [
+"Să dai vina pe hemoroizi fără examinare",
+"Acid tranexamic: fără beneficiu",
+"Reluarea AINS după hemoragie diverticulară",
+"Durere disproporționată plus sânge: ischemie, CT acum"
+],
+"call": [
+"Indice de șoc ≥ 1 sau > 4 unități → ATI și radiologie intervențională",
+"Grefă aortică → chirurgie vasculară",
+"Embolizarea eșuează → chirurg"
+],
+"out": [
+"Hb la 6 h",
+"Scaune notate",
+"Aspirina din prevenția secundară continuată",
+"Data reluării anticoagulantului, de obicei până în ziua 7"
+],
+"kw": [
+"sângerare rectală",
+"hematochezie",
+"diverticuli",
+"hemoroizi",
+"colită"
+],
+"ref": "ACG 2023, BSG 2019, ESGE 2021"
+},
+{
+"id": "091",
+"sp": "gastro",
+"t": "Pancreatită acută",
+"s": "Durere epigastrică cu lipaza ≥ 3 ori normalul",
+"sev": "high",
+"k": [
+[
+"2 din 3",
+"durere, lipază × 3, imagistică"
+],
+[
+"1,5 ml/kg/h",
+"lichide, nu mai mult"
+],
+[
+"24-48 h",
+"începe să mănânce"
+]
+],
+"ask": [
+"Lipază (o dată: nu repeta)",
+"Enzime hepatice, bilirubină, calciu, trigliceride",
+"Hemogramă, uree, creatinină, gazometrie cu lactat",
+"Ecografie biliară",
+"EKG; radiografie toracică"
+],
+"pearl": "Severitatea se stabilește în 48 h, nu după lipază. Urmărește ureea, hematocritul și respirația.",
+"steps": [
+{
+"h": "Lichide, moderat",
+"d": [
+"Ringer lactat · 10 ml/kg i.v. în 2 h dacă e deshidratat",
+"Apoi 1,5 ml/kg/h i.v."
+],
+"n": "Reevaluează la 12, 24, 48 h. Oprește dacă e supraîncărcat."
+},
+{
+"h": "Durere",
+"d": [
+"Paracetamol · 1 g i.v. la 6 h",
+"Morfină · 2-4 mg i.v. la 5-10 min, titrează"
+],
+"n": "Opioidele sunt sigure aici."
+},
+{
+"h": "Vărsături",
+"d": [
+"Ondansetron · 4 mg i.v. la 8 h"
+]
+},
+{
+"h": "Alimentează devreme",
+"d": [],
+"n": "Dietă solidă săracă în grăsimi, după toleranță. Imposibil până în ziua 3-5: sondă nazogastrică, nu parenteral."
+},
+{
+"h": "Angiocolită",
+"d": [
+"Piperacilină-tazobactam · 4,5 g i.v. la 6 h"
+],
+"n": "ERCP în 24 h."
+},
+{
+"h": "Trigliceride > 1000 mg/dl (11,3 mmol/l)",
+"d": [
+"Insulină rapidă · 0,1 UI/kg/h i.v. + glucoză 5-10%"
+],
+"n": "Dacă are hiperglicemie sau e severă. K⁺ și glicemie din oră în oră."
+}
+],
+"warn": [
+"Hidratare agresivă: insuficiență respiratorie fără beneficiu",
+"Antibiotic profilactic, chiar și cu necroză",
+"CT în ziua 1 dacă diagnosticul e clar",
+"Să ratezi infarctul inferior, ulcerul perforat, anevrismul"
+],
+"call": [
+"Insuficiență de organ > 48 h, SpO₂ < 90%, șoc → ATI",
+"Calculi biliari → chirurg: colecistectomie în aceeași internare"
+],
+"out": [
+"Diureză > 0,5 ml/kg/h",
+"Uree, hematocrit, creatinină la 12-24 h",
+"SpO₂ la 4 h",
+"Tromboprofilaxie începută"
+],
+"kw": [
+"durere epigastrică",
+"lipază",
+"pietre la fiere",
+"alcool",
+"vărsături"
+],
+"ref": "ACG 2024, WSES 2019, AGA 2018"
+},
+{
+"id": "092",
+"sp": "gastro",
+"t": "Gastroenterită acută cu deshidratare",
+"s": "Diaree acută și vărsături cu pierdere de lichide",
+"sev": "mod",
+"k": [
+[
+"Întâi oral",
+"dacă înghite"
+],
+[
+"Sânge sau febră",
+"coprocultură, fără loperamidă"
+],
+[
+"Urină puțină",
+"deshidratare moderată"
+]
+],
+"ask": [
+"Funcții vitale, greutate",
+"K⁺, Na⁺, creatinină dacă e moderată sau vârstnic",
+"Glicemie",
+"Coprocultură/PCR dacă are sânge, febră, > 7 zile sau focar",
+"Antibiotice în ultimele 3 luni? C. difficile"
+],
+"pearl": "Vărsături fără diaree: ocluzie, infarct, cetoacidoză, sarcină?",
+"steps": [
+{
+"h": "Ușoară-moderată",
+"d": [
+"Soluție de rehidratare orală · 2-4 l în 4 h, cu înghițituri mici"
+],
+"n": "Apoi 200-400 ml după fiecare scaun moale."
+},
+{
+"h": "Vărsături",
+"d": [
+"Ondansetron · 4-8 mg p.o. sau 4 mg i.v. în 2-5 min"
+],
+"n": "Reîncearcă oral la 20-30 min."
+},
+{
+"h": "Severă sau șoc",
+"d": [
+"Ringer lactat · 30 ml/kg i.v. în 30 min",
+"Apoi 70 ml/kg în 2,5 h"
+],
+"n": "Pierderi de tip holeric. Vârstnici sau cardiaci: bolusuri de 500 ml și reevaluează."
+},
+{
+"h": "K⁺ mic",
+"d": [
+"Clorură de potasiu · 20-40 mEq p.o."
+],
+"n": "Dacă < 3,0: i.v., ≤ 10 mEq/h."
+},
+{
+"h": "Apoasă, fără febră sau sânge",
+"d": [
+"Loperamidă · 4 mg p.o., apoi 2 mg după fiecare scaun"
+],
+"n": "Maximum 16 mg/zi, 2 zile."
+},
+{
+"h": "Dizenterie sau diaree severă a călătorului",
+"d": [
+"Azitromicină · 1 g p.o. doză unică sau 500 mg zilnic timp de 3 zile"
+]
+}
+],
+"warn": [
+"Antibiotic sau loperamidă dacă suspectezi STEC (E. coli O157): sindrom hemolitic uremic",
+"Să îi spui gastroenterită unei dureri la vârstnic: ischemie",
+"IECA, diuretic, metformină, SGLT2 continuate în deshidratare"
+],
+"call": [
+"Șoc, creatinină dublată, Na⁺ < 125 sau nu poate bea → internare",
+"Abdomen rigid sau foarte dureros → chirurg"
+],
+"out": [
+"A băut ≥ 500 ml fără să verse",
+"A urinat",
+"Revine dacă are sânge, leșin, nu urinează 8 h"
+],
+"kw": [
+"diaree",
+"vărsături",
+"deshidratare",
+"toxiinfecție alimentară",
+"holeră"
+],
+"ref": "IDSA 2017, ACG 2016, WHO 2005"
+},
+{
+"id": "093",
+"sp": "gastro",
+"t": "Infecție cu Clostridioides difficile",
+"s": "≥ 3 scaune moi în 24 h cu test C. difficile pozitiv",
+"sev": "high",
+"k": [
+[
+"≥ 15.000/mm³",
+"leucocite: severă"
+],
+[
+"> 1,5 mg/dl",
+"creatinină: severă"
+],
+[
+"Ileus, șoc",
+"fulminantă"
+]
+],
+"ask": [
+"Toxină/PCR din scaun: doar scaun neformat, fără laxative",
+"Hemogramă, creatinină, lactat, albumină",
+"CT abdominal dacă e destins sau dureros",
+"Antibiotice în ultimele 3 luni, IPP"
+],
+"pearl": "Leucocite foarte mari sub antibiotic: gândește-te la C. difficile, chiar și fără diaree.",
+"steps": [
+{
+"h": "Oprește antibioticul vinovat, dacă se poate",
+"d": [],
+"n": "Revizuiește IPP."
+},
+{
+"h": "Primul episod, sever sau nu",
+"d": [
+"Fidaxomicină · 200 mg p.o. la 12 h, 10 zile",
+"sau vancomicină · 125 mg p.o. la 6 h, 10 zile"
+]
+},
+{
+"h": "Nu ai niciuna, formă nonseveră",
+"d": [
+"Metronidazol · 500 mg p.o. la 8 h, 10-14 zile"
+]
+},
+{
+"h": "Fulminantă: hipotensiune, ileus, megacolon",
+"d": [
+"Vancomicină · 500 mg p.o. sau pe sondă la 6 h",
+"Metronidazol · 500 mg i.v. la 8 h"
+],
+"n": "Ileus: adaugă vancomicină 500 mg în 100 ml NaCl 0,9% rectal la 6 h."
+},
+{
+"h": "Recidivă",
+"d": [
+"Fidaxomicină · 200 mg p.o. la 12 h, 10 zile",
+"sau vancomicină în doze descrescătoare"
+],
+"n": "Apoi boli infecțioase: transplant de microbiotă."
+},
+{
+"h": "Deshidratare",
+"d": [
+"Cristaloid balansat · 500-1000 ml i.v."
+],
+"n": "Corectează K⁺ și Mg²⁺."
+}
+],
+"warn": [
+"Vancomicină i.v.: nu ajunge în colon",
+"Loperamidă sau opioide în forma severă: megacolon",
+"Gelul alcoolic nu omoară sporii: apă și săpun",
+"Retestare pentru vindecare"
+],
+"call": [
+"Fulminantă, lactat > 2,2 mmol/l sau leucocite > 50.000 → ATI și chirurg",
+"Colon > 6 cm sau peritonită → chirurg acum"
+],
+"out": [
+"Cameră single, mănuși și halat",
+"Numărul de scaune și abdomenul zilnic",
+"Creatinină la 24 h"
+],
+"kw": [
+"C. difficile",
+"diaree",
+"antibiotice",
+"megacolon",
+"spital"
+],
+"ref": "IDSA/SHEA 2021, ACG 2021, ESCMID 2021"
+},
+{
+"id": "094",
+"sp": "gastro",
+"t": "Peritonită bacteriană spontană",
+"s": "Ciroză cu ascită și orice agravare",
+"sev": "high",
+"k": [
+[
+"≥ 250/mm³",
+"neutrofile în ascită"
+],
+[
+"Albumină",
+"previne insuficiența renală"
+],
+[
+"Puncție la toți",
+"internați cu ascită"
+]
+],
+"ask": [
+"Paracenteză acum: număr de celule, cultură, albumină, proteine",
+"Lichid în flacoane de hemocultură la pat",
+"Hemoculturi, creatinină, Na⁺, bilirubină",
+"Hemogramă, coagulare"
+],
+"pearl": "Unul din trei nu are febră sau durere. Confuzia sau o creatinină mai mare poate fi singurul semn.",
+"steps": [
+{
+"h": "Puncție înainte de antibiotic, în aceeași oră",
+"d": [],
+"n": "INR mare sau trombocite mici nu o împiedică; nu e nevoie de plasmă."
+},
+{
+"h": "Comunitară",
+"d": [
+"Ceftriaxonă · 2 g i.v. la 24 h",
+"sau cefotaximă · 2 g i.v. la 8 h"
+],
+"n": "5-7 zile."
+},
+{
+"h": "Nosocomială, antibiotice recente sau șoc",
+"d": [
+"Piperacilină-tazobactam · 4,5 g i.v. la 6 h",
+"sau meropenem · 1 g i.v. la 8 h"
+],
+"n": "Adaugă vancomicină 25-30 mg/kg i.v. dacă risc de MRSA."
+},
+{
+"h": "Albumină",
+"d": [
+"Albumină 20% · 1,5 g/kg i.v. în primele 6 h",
+"Ziua 3: 1 g/kg i.v."
+],
+"n": "70 kg: 105 g = 525 ml, apoi 70 g. Lent; atenție la edem pulmonar."
+},
+{
+"h": "Oprește",
+"d": [],
+"n": "Diuretice, AINS, IECA; pauză la betablocant dacă TAs < 90 mmHg."
+},
+{
+"h": "După aceea: prevenție",
+"d": [
+"Ciprofloxacină · 500 mg p.o. zilnic"
+],
+"n": "Pe termen lung, prin hepatolog."
+}
+],
+"warn": [
+"Fără puncție pentru că INR e 2,5",
+"Aminoglicozidă: insuficiență renală",
+"Mai multe bacterii, glucoză < 50 mg/dl sau proteine > 1 g/dl: perforație, CT"
+],
+"call": [
+"Șoc, creatinină în creștere, encefalopatie ≥ gradul 3 → ATI",
+"Suspiciune de peritonită secundară → chirurg și CT",
+"Primul episod → evaluare pentru transplant"
+],
+"out": [
+"Repetă puncția la 48 h: neutrofile scăzute cu ≥ 25%",
+"Creatinină zilnic",
+"Albumina din ziua 3 prescrisă",
+"Lactuloză dacă are encefalopatie"
+],
+"kw": [
+"ascită",
+"ciroză",
+"peritonită",
+"confuzie",
+"febră"
+],
+"ref": "AASLD 2021, EASL 2018"
+},
+{
+"id": "095",
+"sp": "gastro",
+"t": "Encefalopatie hepatică",
+"s": "Ciroză cu confuzie, asterixis sau comă",
+"sev": "high",
+"k": [
+[
+"Găsește declanșatorul",
+"9 din 10 au unul"
+],
+[
+"2-3 scaune/zi",
+"ținta lactulozei"
+],
+[
+"Gradul 3-4",
+"protejează calea aeriană"
+]
+],
+"ask": [
+"Glicemie acum",
+"Na⁺, K⁺, creatinină, hemogramă, coagulare",
+"Paracenteză dacă are ascită",
+"Tușeu rectal: sânge, constipație",
+"CT cranian la prim episod, cădere, semn focal sau fără ameliorare"
+],
+"pearl": "Amoniacul nu pune diagnosticul; o valoare normală te face să cauți altă cauză.",
+"steps": [
+{
+"h": "Cale aeriană",
+"d": [],
+"n": "Gradul 3-4 sau vărsături: capul ridicat, ia în calcul intubația."
+},
+{
+"h": "Tratează declanșatorul",
+"d": [],
+"n": "Hemoragie, infecție, constipație, sedative, diuretice, K⁺ sau Na⁺ mic."
+},
+{
+"h": "Lactuloză",
+"d": [
+"Lactuloză · 30 ml (20 g) p.o. la 1-2 h până are scaun",
+"Apoi 15-30 ml la 8-12 h"
+],
+"n": "Țintă 2-3 scaune moi pe zi."
+},
+{
+"h": "Nu poate înghiți",
+"d": [
+"Clismă cu lactuloză · 300 ml în 700 ml apă, reținută 30-60 min"
+],
+"n": "Repetă la 4-6 h. Sau pe sondă nazogastrică."
+},
+{
+"h": "Al doilea episod sau răspuns lent",
+"d": [
+"Adaugă rifaximină · 550 mg p.o. la 12 h"
+],
+"n": "Sau 400 mg la 8 h, după produsul local."
+},
+{
+"h": "Corectează",
+"d": [
+"Clorură de potasiu · 40 mEq p.o.",
+"Tiamină · 200 mg i.v."
+],
+"n": "K⁺ dacă < 3,5. Tiamină la alcool sau malnutriție."
+}
+],
+"warn": [
+"Benzodiazepină pentru agitație: comă; dacă e periculos, haloperidol 0,5-1 mg cu verificarea QT",
+"Exces de lactuloză: deshidratare, hipernatremie, agravare",
+"Restricție de proteine: dăunează",
+"Să presupui ficatul: subdural, hipoglicemie, Wernicke, sevraj alcoolic"
+],
+"call": [
+"Gradul 3-4 → ATI",
+"Fără ameliorare în 24-48 h → CT cranian și regândește",
+"Recurentă → hepatolog, transplant"
+],
+"out": [
+"Scaune numărate",
+"Orientare și asterixis la fiecare tură",
+"Na⁺ și K⁺ zilnic",
+"Familia știe ținta lactulozei; fără condus"
+],
+"kw": [
+"ciroză",
+"confuzie",
+"asterixis",
+"amoniac",
+"flapping tremor"
+],
+"ref": "AASLD/EASL 2014, EASL 2022"
+},
+{
+"id": "096",
+"sp": "gastro",
+"t": "Insuficiență hepatică acută",
+"s": "Icter, INR ≥ 1,5 și encefalopatie fără ciroză în antecedente",
+"sev": "max",
+"k": [
+[
+"INR ≥ 1,5",
+"plus orice confuzie"
+],
+[
+"NAC devreme",
+"chiar dacă nu știi cauza"
+],
+[
+"Transplant",
+"sună azi"
+]
+],
+"ask": [
+"INR, glicemie, gazometrie cu lactat, amoniac",
+"Enzime hepatice, bilirubină, creatinină, fosfat",
+"Paracetamolemie, toxicologie, test de sarcină",
+"Hepatită A, B, E, HSV; autoanticorpi, ceruloplasmină",
+"Ecografie Doppler hepatică"
+],
+"pearl": "INR-ul e prognosticul tău: fără plasmă dacă nu sângerează.",
+"steps": [
+{
+"h": "Acetilcisteină",
+"d": [
+"150 mg/kg i.v. în 1 h",
+"Apoi 50 mg/kg în 4 h",
+"Apoi 100 mg/kg în 16 h"
+],
+"n": "În 200, 500 și 1000 ml glucoză 5%. Greutate maximă 110 kg. Continuă ultimul ritm până la INR < 2."
+},
+{
+"h": "Glicemie",
+"d": [
+"Glucoză 10% · 100 ml/h i.v."
+],
+"n": "Țintă 140-180 mg/dl (7,8-10 mmol/l). Verifică din oră în oră."
+},
+{
+"h": "Encefalopatie gradul 3-4: intubează",
+"d": [
+"NaCl 3% · ca să menții Na⁺ 145-150 mEq/l"
+],
+"n": "Capul la 30°, stimulare minimă."
+},
+{
+"h": "Pupilă dilatată, posturi patologice",
+"d": [
+"Manitol 20% · 0,5-1 g/kg i.v. în 15-20 min"
+],
+"n": "Dacă osmolalitatea < 320 mOsm/kg și urinează."
+},
+{
+"h": "Hipotensiune",
+"d": [
+"Cristaloid balansat · 500 ml i.v.",
+"Noradrenalină · 0,05-0,1 mcg/kg/min i.v."
+],
+"n": "Apoi hidrocortizon 50 mg la 6 h dacă e refractar."
+},
+{
+"h": "Amoniac > 150 micromol/l sau anurie",
+"d": [],
+"n": "Epurare renală continuă precoce."
+}
+],
+"warn": [
+"Plasmă profilactică: ascunde prognosticul",
+"Sedative pentru agitația precoce",
+"Să ratezi hipoglicemia: recidivează"
+],
+"call": [
+"Toate cazurile → ATI și centru de transplant azi",
+"Paracetamol: pH < 7,3 după lichide sau INR > 6,5 + creatinină > 3,4 mg/dl (300 micromol/l) + gradul 3-4 → înscriere urgentă pe listă"
+],
+"out": [
+"Glicemie și examen neurologic din oră în oră",
+"INR, lactat la 6 h",
+"Fosfat, K⁺ înlocuite",
+"Transferă înainte de gradul 3"
+],
+"kw": [
+"insuficiență hepatică",
+"icter",
+"paracetamol",
+"ciuperci",
+"coagulopatie",
+"comă"
+],
+"ref": "ACG 2023, EASL 2017"
+},
+{
+"id": "097",
+"sp": "gastro",
+"t": "Hepatită alcoolică severă",
+"s": "Icter recent la un mare băutor, funcție discriminantă ≥ 32",
+"sev": "high",
+"k": [
+[
+"≥ 32",
+"funcție discriminantă: severă"
+],
+[
+"MELD > 20",
+"ia în calcul prednisolon"
+],
+[
+"Ziua 7",
+"scor Lille: oprești sau continui"
+]
+],
+"ask": [
+"Bilirubină, AST, ALT (AST/ALT > 1,5, ambele < 400)",
+"INR/timp de protrombină, creatinină, hemogramă",
+"Hemoculturi și urocultură, radiografie toracică, puncție de ascită",
+"Ecografie; hepatită B, C, HIV",
+"Ultima băutură și semne de sevraj"
+],
+"pearl": "Febra și leucocitele mari pot fi chiar hepatita: culturi înainte de corticoid.",
+"steps": [
+{
+"h": "Funcția discriminantă",
+"d": [],
+"n": "4,6 × (timp de protrombină − martor, în s) + bilirubina în mg/dl."
+},
+{
+"h": "Vitamine înainte de glucoză",
+"d": [
+"Tiamină · 200-500 mg i.v. zilnic",
+"Acid folic · 1 mg p.o. zilnic"
+],
+"n": "Semne de Wernicke: 500 mg i.v. la 8 h."
+},
+{
+"h": "Sevraj",
+"d": [
+"Lorazepam · 1-2 mg p.o. sau i.v., după scorul CIWA-Ar"
+],
+"n": "De preferat față de diazepam."
+},
+{
+"h": "Severă și fără contraindicații",
+"d": [
+"Prednisolon · 40 mg p.o. zilnic, 28 de zile",
+"sau metilprednisolon · 32 mg i.v. zilnic"
+],
+"n": "Oprește în ziua 7 dacă Lille > 0,45. Cu hepatologul."
+},
+{
+"h": "Se poate adăuga la prednisolon",
+"d": [
+"Acetilcisteină · i.v. timp de 5 zile"
+],
+"n": "După protocolul local."
+},
+{
+"h": "Alimentează",
+"d": [],
+"n": "30-35 kcal/kg/zi și proteine 1,2-1,5 g/kg/zi; sondă dacă mănâncă puțin."
+}
+],
+"warn": [
+"Corticoid cu infecție necontrolată, hemoragie digestivă activă, creatinină > 2,5 mg/dl sau hepatită B netratată",
+"ALT > 400: caută altă cauză",
+"AINS, aminoglicozide, exces de diuretice: insuficiență renală"
+],
+"call": [
+"Encefalopatie, injurie renală sau MELD > 30 → ATI sau secție de hepatologie",
+"Fără răspuns în ziua 7 → transplant precoce sau echipa de paliație"
+],
+"out": [
+"Creatinină și Na⁺ zilnic",
+"Data scorului Lille în foaie",
+"Tratamentul dependenței de alcool început înainte de externare"
+],
+"kw": [
+"alcool",
+"icter",
+"hepatită",
+"Maddrey",
+"ficat"
+],
+"ref": "ACG 2024, AASLD 2019, EASL 2018"
+},
+{
+"id": "098",
+"sp": "gastro",
+"t": "Vărsături persistente",
+"s": "Vărsături care nu se opresc: tratează și găsește cauza",
+"sev": "mod",
+"k": [
+[
+"Întâi QT",
+"înainte de al doilea medicament"
+],
+[
+"Nu e un diagnostic",
+"găsește cauza"
+],
+[
+"K⁺, Mg²⁺ mici",
+"înlocuiește-le pe ambele"
+]
+],
+"ask": [
+"EKG: QT și ischemie",
+"Glicemie, cetone, K⁺, Na⁺, creatinină, gazometrie",
+"Test de sarcină",
+"Lipază, enzime hepatice, calciu",
+"Abdomen, zone herniare, cefalee, medicamente, cannabis"
+],
+"pearl": "Înainte să scrii gastroenterită, exclude infarctul, cetoacidoza, ocluzia, sarcina, hipertensiunea intracraniană și intoxicația.",
+"steps": [
+{
+"h": "Rehidratează",
+"d": [
+"Cristaloid balansat sau NaCl 0,9% · 1 l i.v. în 1 h"
+],
+"n": "Mai lent în insuficiență cardiacă sau renală."
+},
+{
+"h": "Prima linie",
+"d": [
+"Ondansetron · 4 mg i.v. în 2-5 min"
+],
+"n": "Se poate repeta o dată la 15-30 min. P.o./orodispersabil 4-8 mg."
+},
+{
+"h": "Linia a doua, altă clasă",
+"d": [
+"Metoclopramid · 10 mg i.v. în 15 min"
+],
+"n": "Maximum 30 mg/zi. Nu în ocluzie intestinală sau Parkinson."
+},
+{
+"h": "Refractară",
+"d": [
+"Droperidol · 1,25 mg i.v.",
+"sau haloperidol · 1-2,5 mg i.v. sau i.m."
+],
+"n": "QTc < 500 ms și K⁺ corectat."
+},
+{
+"h": "Cannabis, ameliorare la duș fierbinte",
+"d": [
+"Haloperidol · 2,5-5 mg i.v. sau i.m.",
+"Cremă cu capsaicină 0,025-0,1% pe abdomen"
+],
+"n": "O doză."
+},
+{
+"h": "Vărsături de săptămâni, alcool",
+"d": [
+"Tiamină · 200-500 mg i.v."
+],
+"n": "Înainte de glucoză."
+}
+],
+"warn": [
+"Metoclopramid rapid: acatizie; distonie: difenhidramină 25-50 mg i.v.",
+"Mai multe medicamente QT cu K⁺ mic: torsade",
+"Să ratezi hemoragia cerebrală, glaucomul, digoxina",
+"Durere toracică după vărsături: ruptură de esofag"
+],
+"call": [
+"Vărsături bilioase sau fecaloide cu distensie → chirurg, sondă, CT",
+"QTc > 500 ms, K⁺ < 2,5 sau fără aport oral → internare"
+],
+"out": [
+"A băut fără să verse timp de 1 h",
+"EKG și K⁺ văzute",
+"Cauza scrisă",
+"Revine dacă are sânge, cefalee, durere de burtă"
+],
+"kw": [
+"greață",
+"vărsături",
+"cannabis",
+"hiperemeză",
+"antiemetic"
+],
+"ref": "AGA 2024 (cannabinoid hyperemesis), standard ED practice"
+},
+{
+"id": "099",
+"sp": "gastro",
+"t": "Impact alimentar și corp străin esofagian",
+"s": "Nu poate înghiți după carne, os, baterie sau obiect",
+"sev": "high",
+"k": [
+[
+"≤ 2 h",
+"nu își poate înghiți saliva"
+],
+[
+"≤ 2 h",
+"baterie sau obiect ascuțit în esofag"
+],
+[
+"≤ 24 h",
+"toate celelalte esofagiene"
+]
+],
+"ask": [
+"Ce, când și își poate înghiți saliva?",
+"Crepitații la gât, febră, durere toracică",
+"Radiografie în două incidențe: gât, torace, abdomen",
+"CT la os, obiect ascuțit sau suspiciune de perforație",
+"Episoade anterioare, astm, alergie"
+],
+"pearl": "Salivație = obstrucție completă = endoscopie în 2 ore, cel mult 6.",
+"steps": [
+{
+"h": "În șezut, nimic per os, aspirație la îndemână",
+"d": []
+},
+{
+"h": "Sună la endoscopie",
+"d": [],
+"n": "Nu pierde timp cu medicamente."
+},
+{
+"h": "Cât aștepți, doar dacă nu întârzie",
+"d": [
+"Glucagon · 1 mg i.v. în 1-2 min"
+],
+"n": "Reușește rar; provoacă vărsături. Nu la obiecte ascuțite."
+},
+{
+"h": "Greață",
+"d": [
+"Ondansetron · 4 mg i.v. în 2-5 min"
+]
+},
+{
+"h": "Durere",
+"d": [
+"Paracetamol · 1 g i.v. în 15 min"
+]
+},
+{
+"h": "Febră, crepitații sau aer în mediastin",
+"d": [
+"Piperacilină-tazobactam · 4,5 g i.v."
+],
+"n": "Nimic per os, CT, chirurg."
+}
+],
+"warn": [
+"Tranzit baritat: aspirație și îl orbește pe endoscopist",
+"Enzime de frăgezit carnea (papaină) sau împingere oarbă: perforație",
+"Radiografia normală nu exclude os de pește, plastic, lemn sau aluminiu",
+"Inel dublu pe radiografie: baterie, nu monedă: arde în 2 h"
+],
+"call": [
+"Obstrucție completă, baterie, obiect ascuțit → endoscopie acum",
+"Doi sau mai mulți magneți → endoscopie chiar și fără simptome",
+"Zgomot de cale aeriană sau salivație cu detresă → anestezist"
+],
+"out": [
+"Înghite apă înainte de externare",
+"Fără febră, durere sau crepitații",
+"Gastroenterolog cu biopsii: esofagită eozinofilică",
+"Mâncare tăiată mărunt, proteza dentară verificată"
+],
+"kw": [
+"mâncare blocată în gât",
+"carne",
+"os de pește",
+"baterie",
+"salivație",
+"disfagie"
+],
+"ref": "ESGE 2016, ASGE 2011"
+},
+{
+"id": "100",
+"sp": "gastro",
+"t": "Puseu sever de colită ulcerativă",
+"s": "≥ 6 scaune cu sânge pe zi plus semne sistemice",
+"sev": "high",
+"k": [
+[
+"≥ 6 scaune",
+"cu sânge, pe zi"
+],
+[
+"> 90 bpm",
+"sau > 37,8 °C sau Hb < 10,5"
+],
+[
+"≥ 6 cm",
+"colon: megacolon"
+]
+],
+"ask": [
+"Hemogramă, CRP, albumină, K⁺, Mg²⁺, creatinină",
+"Scaun: C. difficile și coprocultură",
+"Radiografie abdominală sau CT dacă e dureros",
+"Sigmoidoscopie flexibilă în 24-48 h, biopsii CMV",
+"Screening hepatită B și tuberculoză azi"
+],
+"pearl": "Prevenția trombozei e obligatorie chiar dacă sângerează.",
+"steps": [
+{
+"h": "Corticoid i.v.",
+"d": [
+"Metilprednisolon · 60 mg i.v. zilnic",
+"sau hidrocortizon · 100 mg i.v. la 6-8 h"
+],
+"n": "Nu aștepta rezultatele din scaun. Dozele mai mari nu aduc nimic."
+},
+{
+"h": "Previne tromboza",
+"d": [
+"Enoxaparină · 40 mg s.c. zilnic"
+],
+"n": "ClCr < 30: 20-30 mg."
+},
+{
+"h": "Lichide și potasiu",
+"d": [
+"Cristaloid balansat · 500-1000 ml i.v.",
+"Clorură de potasiu · 20-40 mEq p.o. sau i.v. ≤ 10 mEq/h"
+],
+"n": "K⁺ și Mg²⁺ mici favorizează megacolonul."
+},
+{
+"h": "C. difficile pozitiv",
+"d": [
+"Vancomicină · 125 mg p.o. la 6 h, 10 zile"
+],
+"n": "Continuă corticoidul, cu gastroenterologul."
+},
+{
+"h": "Ziua 3 fără răspuns: salvare",
+"d": [
+"Infliximab · 5 mg/kg i.v. în 2 h",
+"sau ciclosporină · 2 mg/kg/zi i.v."
+],
+"n": "Decizia specialistului, chirurgul informat."
+},
+{
+"h": "Transfuzează",
+"d": [
+"Masă eritrocitară dacă Hb < 7 g/dl"
+]
+}
+],
+"warn": [
+"Opioide, loperamidă, anticolinergice: megacolon",
+"AINS agravează puseul",
+"Colonoscopie totală: perforație",
+"Corticoidul maschează peritonita: reexaminează, repetă radiografia"
+],
+"call": [
+"Megacolon, perforație, hemoragie masivă sau șoc → chirurg și ATI",
+"Toate cazurile → internare, gastroenterolog; chirurgul vede pacientul în ziua 1"
+],
+"out": [
+"Evidența scaunelor",
+"CRP, K⁺ și Hb zilnic",
+"Data deciziei din ziua 3 scrisă"
+],
+"kw": [
+"colită",
+"diaree cu sânge",
+"megacolon",
+"BII",
+"puseu"
+],
+"ref": "ACG 2025, ECCO 2022, BSG 2019"
+}
+]

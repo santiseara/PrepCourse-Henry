@@ -1,0 +1,2444 @@
+[
+{
+"id": "021",
+"sp": "pneumo",
+"t": "Napadaj astme, umjeren do težak",
+"s": "Zviždanje i zaduha, još govori i budan je",
+"sev": "high",
+"k": [
+[
+"PEF ≤ 50 %",
+"težak napadaj"
+],
+[
+"93-95%",
+"ciljni SpO₂"
+],
+[
+"Unutar 1 h",
+"sistemski kortikosteroid"
+]
+],
+"ask": [
+"Vršni protok prije i nakon liječenja",
+"SpO₂, frekvencija disanja, puls, pomoćna muskulatura",
+"ABS ako je PEF < 50 % ili nema odgovora",
+"RTG srca i pluća samo kod vrućice, asimetrije ili slabog odgovora",
+"K⁺ kod ponavljanog salbutamola"
+],
+"pearl": "Normalan PaCO₂ kod astmatičara bez daha ne umiruje: znači iscrpljenost.",
+"steps": [
+{
+"h": "Kisik",
+"d": [
+"Titriraj do SpO₂ 93-95 %"
+]
+},
+{
+"h": "Bronhodilatator svakih 20 min, 3 kruga",
+"d": [
+"Salbutamol · 4-10 udaha kroz komoricu",
+"ili Salbutamol nebulizacijom · 2,5-5 mg"
+],
+"n": "Zatim svakih 1-4 h prema odgovoru."
+},
+{
+"h": "Težak: dodaj u svaki krug",
+"d": [
+"Ipratropij nebulizacijom · 0,5 mg"
+],
+"n": "Ili 4-8 udaha po 20 mcg. Prva 3 kruga."
+},
+{
+"h": "Kortikosteroid u prvom satu",
+"d": [
+"Prednizon · 40-50 mg p.o."
+],
+"n": "Ne može gutati: hidrokortizon 100 mg i.v. svakih 6 h ili metilprednizolon 40 mg i.v."
+},
+{
+"h": "I dalje težak nakon 1 h",
+"d": [
+"Magnezijev sulfat · 2 g i.v. kroz 20 min"
+],
+"n": "U 100 ml NaCl 0,9 %. Prati tlak."
+},
+{
+"h": "Kući ako je PEF > 60-80 %, SpO₂ > 94 % na zraku",
+"d": [
+"Prednizon · 40-50 mg p.o. dnevno tijekom 5-7 dana",
+"Inhalacijski kortikosteroid-formoterol"
+]
+}
+],
+"warn": [
+"Otpustiti samo sa salbutamolom, bez inhalacijskog kortikosteroida",
+"Sedirati agitiranog astmatičara: agitacija je hipoksija",
+"Rutinski antibiotici ili i.v. aminofilin",
+"Vjerovati tihom prsištu"
+],
+"call": [
+"Pospanost, tiho prsište, SpO₂ < 92 % na kisiku ili porast PaCO₂ → po život opasna astma, JIL"
+],
+"out": [
+"Vršni protok 1 h nakon zadnje doze",
+"Provjerena tehnika inhaliranja",
+"Pisani plan postupanja",
+"Kontrola za 2-7 dana"
+],
+"kw": [
+"zviždanje",
+"bronhospazam",
+"kratkoća daha",
+"vršni protok"
+],
+"ref": "GINA 2025, BTS/SIGN 2019"
+},
+{
+"id": "022",
+"sp": "pneumo",
+"t": "Po život opasna astma",
+"s": "Tiho prsište, iscrpljenost, pospanost, SpO₂ < 92 %",
+"sev": "max",
+"k": [
+[
+"PEF < 33 %",
+"ili ne može puhati"
+],
+[
+"PaCO₂ ≥ 45",
+"mmHg: zastoj je blizu"
+],
+[
+"6-10/min",
+"frekvencija respiratora"
+]
+],
+"ask": [
+"Arterijski ABS",
+"RTG uz krevet ili UZV: pneumotoraks",
+"K⁺, glukoza, laktat",
+"EKG i kontinuirani monitoring"
+],
+"pearl": "Nakon intubacije hipotenzija je zarobljeni zrak dok se ne dokaže suprotno: odspoji i pusti da se prsni koš isprazni.",
+"steps": [
+{
+"h": "Visokoprotočni kisik + kontinuirana nebulizacija",
+"d": [
+"Salbutamol nebulizacijom · 10-15 mg kroz 1 h",
+"Ipratropij nebulizacijom · 0,5 mg svakih 20 min x 3"
+],
+"n": "Zatim ipratropij svakih 4-6 h."
+},
+{
+"h": "Kortikosteroid i magnezij",
+"d": [
+"Hidrokortizon · 100 mg i.v. svakih 6 h",
+"Magnezijev sulfat · 2 g i.v. kroz 20 min"
+],
+"n": "Magnezij u 100 ml NaCl 0,9 %, jednokratno."
+},
+{
+"h": "Nema ulaska zraka ili moguća anafilaksija",
+"d": [
+"Adrenalin · 0,5 mg i.m. u bedro"
+],
+"n": "0,5 ml otopine 1 mg/ml. Ponovi nakon 5-15 min po potrebi."
+},
+{
+"h": "Tekućina",
+"d": [
+"Balansirani kristaloid · 500 ml i.v."
+],
+"n": "Prije intubacije: PEEP i sedativi ruše tlak."
+},
+{
+"h": "Iscrpljen ili svijest pada: intubiraj",
+"d": [
+"Ketamin · 1-2 mg/kg i.v.",
+"Rokuronij · 1,2 mg/kg i.v."
+],
+"n": "Najveći tubus, najiskusniji operater."
+},
+{
+"h": "Ventiliraj polako",
+"d": [],
+"n": "VT 6-8 ml/kg predviđene mase, frekvencija 6-10, I:E 1:4 ili dulje, PEEP 0-5, plato < 30 cmH₂O. Prihvati visok PaCO₂ ako je pH > 7,15-7,2."
+}
+],
+"warn": [
+"Brzo balonirati nakon intubacije: pneumotoraks i zastoj",
+"Sedacija bez zaštićenog dišnog puta",
+"NIV koji odgađa potrebnu intubaciju",
+"Zaboraviti tenzijski pneumotoraks kod naglog kolapsa"
+],
+"call": [
+"Svaki slučaj → odmah JIL i anesteziolog",
+"Refraktorna hiperkapnija ili hipoksemija → ECMO centar"
+],
+"out": [
+"Plato tlak i auto-PEEP",
+"ABS za 30 min",
+"Provjeren K⁺",
+"RTG srca i pluća nakon tubusa"
+],
+"kw": [
+"astmatski status",
+"tiho prsište",
+"gotovo smrtonosna astma",
+"iscrpljenost"
+],
+"ref": "GINA 2025, BTS/SIGN 2019"
+},
+{
+"id": "023",
+"sp": "pneumo",
+"t": "Egzacerbacija KOPB-a",
+"s": "Pogoršanje zaduhe, kašlja ili iskašljaja u < 14 dana",
+"sev": "high",
+"k": [
+[
+"88-92%",
+"ciljni SpO₂"
+],
+[
+"pH ≤ 7,35",
+"uz visok PaCO₂: NIV"
+],
+[
+"5 dana",
+"prednizon 40 mg"
+]
+],
+"ask": [
+"ABS (venski može poslužiti za probir)",
+"RTG srca i pluća: pneumonija, pneumotoraks, edem",
+"EKG, KKS, K⁺, kreatinin",
+"Kod atipične slike pomisli na PE i srčano zatajenje"
+],
+"pearl": "Kod retencije CO₂ nebulizator pogoni zrakom, ne kisikom; kisik daj nosnom kanilom.",
+"steps": [
+{
+"h": "Kontrolirani kisik",
+"d": [
+"Venturi 24-28 %",
+"ili Nosna kanila · 1-2 L/min"
+],
+"n": "Ponovi ABS za 30-60 min."
+},
+{
+"h": "Bronhodilatatori",
+"d": [
+"Salbutamol nebulizacijom · 2,5-5 mg",
+"Ipratropij nebulizacijom · 0,5 mg"
+],
+"n": "Svakih 20 min do 3 puta, zatim svakih 4-6 h."
+},
+{
+"h": "Kortikosteroid",
+"d": [
+"Prednizon · 40 mg p.o. dnevno tijekom 5 dana"
+],
+"n": "Ne može gutati: metilprednizolon 40 mg i.v. dnevno."
+},
+{
+"h": "Gnojni iskašljaj ili na NIV-u: antibiotik",
+"d": [
+"Amoksicilin-klavulanat · 875/125 mg p.o. svakih 12 h",
+"ili Doksiciklin · 100 mg p.o. svakih 12 h"
+],
+"n": "≤ 5 dana. Alternativa: azitromicin 500 mg p.o. dnevno tijekom 3 dana."
+},
+{
+"h": "pH ≤ 7,35 i PaCO₂ > 45 mmHg: NIV",
+"d": [
+"BiPAP · IPAP 10-12 / EPAP 4-5 cmH₂O"
+],
+"n": "Brzo povisuj IPAP na 15-20 prema podnošljivosti. ABS za 1 h."
+}
+],
+"warn": [
+"Visokoprotočni kisik s ciljem 98 %: CO₂ narkoza",
+"Naglo ukinuti kisik kod hiperkapnije: teška hipoksemija",
+"Benzodiazepini za nemir",
+"Kortikosteroidi dulje od 5-7 dana"
+],
+"call": [
+"pH < 7,25, koma ili bez poboljšanja nakon 1-2 h NIV-a → JIL, intubacija"
+],
+"out": [
+"Ciljni SpO₂ upisan na listu",
+"Ponovljen ABS",
+"Pregledani inhaleri i tehnika",
+"Kontrola unutar 1-4 tjedna"
+],
+"kw": [
+"kronični bronhitis",
+"emfizem",
+"hiperkapnija",
+"zaduha, dispneja",
+"pušač"
+],
+"ref": "GOLD 2025, ERS/ATS 2017 NIV, BTS 2017 Oxygen"
+},
+{
+"id": "024",
+"sp": "pneumo",
+"t": "Plućna embolija, stabilan pacijent",
+"s": "Potvrđena ili vjerojatna PE uz sistolički ≥ 90",
+"sev": "high",
+"k": [
+[
+"sPESI 0",
+"razmotri liječenje kod kuće"
+],
+[
+"Dob × 10",
+"ng/ml FEU, granica D-dimera > 50 g."
+],
+[
+"< 90 mmHg",
+"sistolički: protokol visokog rizika"
+]
+],
+"ask": [
+"Wellsov zbroj; PERC kod vrlo male sumnje",
+"D-dimeri ako PE nije vjerojatna; CT angiografija ako jest",
+"Troponin, BNP, kreatinin, KKS",
+"UZV srca ili CT: omjer desne i lijeve klijetke",
+"UZV vena nogu ako CT nije moguć"
+],
+"pearl": "Velika sumnja, mali rizik od krvarenja: antikoaguliraj prije CT-a.",
+"steps": [
+{
+"h": "Kisik ako je SpO₂ < 90 %",
+"d": []
+},
+{
+"h": "Odmah antikoaguliraj: odaberi jedan",
+"d": [
+"Enoksaparin · 1 mg/kg s.c. svakih 12 h",
+"ili Apiksaban · 10 mg p.o. svakih 12 h tijekom 7 dana",
+"ili Rivaroksaban · 15 mg p.o. svakih 12 h tijekom 21 dan"
+],
+"n": "Zatim apiksaban 5 mg svakih 12 h ili rivaroksaban 20 mg dnevno. Rivaroksaban uz hranu. Enoksaparin jednom dnevno ako je CrCl < 30."
+},
+{
+"h": "Bubrežno zatajenje ili mogućnost trombolize",
+"d": [
+"Heparin · 80 IJ/kg i.v., zatim 18 IJ/kg/h"
+],
+"n": "25.000 IJ u 250 ml (100 IJ/ml). aPTV ili anti-Xa za 6 h."
+},
+{
+"h": "Klasificiraj",
+"d": [],
+"n": "sPESI 0, uredni desna klijetka i troponin → kući uz podršku. Disfunkcija desne klijetke + troponin → monitorirani krevet; tromboliza samo kod pogoršanja."
+},
+{
+"h": "Trajanje",
+"d": [],
+"n": "Najmanje 3 mjeseca."
+}
+],
+"warn": [
+"Rutinska tromboliza kod stabilnog: veliko krvarenje",
+"D-dimeri kod velike vjerojatnosti",
+"DOAK u trudnoći (daj LMWH) ili antifosfolipidnom sindromu (daj varfarin)",
+"Veliki bolusi tekućine uz dilatiranu desnu klijetku"
+],
+"call": [
+"Disfunkcija desne klijetke uz troponin → PE tim",
+"Sistolički < 90 ili porast laktata → PE visokog rizika"
+],
+"out": [
+"Dana prva doza i upisano vrijeme",
+"Upisan sPESI",
+"Bubrežna funkcija i trombociti",
+"Kontrola za 1 tjedan i 3 mjeseca"
+],
+"kw": [
+"PE",
+"pleuritična bol",
+"zaduha, dispneja",
+"D-dimeri",
+"DVT"
+],
+"ref": "AHA/ACC 2026 PE, ESC 2019 PE"
+},
+{
+"id": "025",
+"sp": "pneumo",
+"t": "Plućna embolija visokog rizika (šok)",
+"s": "PE uz sistolički < 90, vazopresore ili zastoj",
+"sev": "max",
+"k": [
+[
+"100 mg / 2 h",
+"alteplaza i.v."
+],
+[
+"50 mg bolus",
+"alteplaza kod srčanog zastoja"
+],
+[
+"≤ 500 ml",
+"tekućine, ne više"
+]
+],
+"ask": [
+"UZV uz krevet: dilatirana desna klijetka, tromb u venama nogu",
+"CT angiografija samo ako je dovoljno stabilan",
+"Laktat, ABS, troponin, KKS, koagulacija, križna proba",
+"Kontraindikacije za trombolizu"
+],
+"pearl": "Šok + dilatirana desna klijetka + CT nemoguć: liječi kao PE.",
+"steps": [
+{
+"h": "Kisik, visokoprotočni po potrebi",
+"d": [],
+"n": "Izbjegavaj intubaciju: može izazvati zastoj."
+},
+{
+"h": "Antikoaguliraj",
+"d": [
+"Heparin · 80 IJ/kg i.v. bolus"
+],
+"n": "Zatim 18 IJ/kg/h."
+},
+{
+"h": "Podupri desnu klijetku",
+"d": [
+"Noradrenalin · 0,05-0,1 mcg/kg/min i.v.",
+"NaCl 0,9 % · 250 ml i.v. ako je donja šuplja vena mala"
+],
+"n": "Noradrenalin 8 mg u 250 ml glukoze 5 % (32 mcg/ml). Nizak minutni volumen traje: dobutamin 2,5-10 mcg/kg/min."
+},
+{
+"h": "Tromboliza",
+"d": [
+"Alteplaza · 10 mg i.v. bolus, zatim 90 mg kroz 2 h"
+],
+"n": "< 65 kg: maks. ukupno 1,5 mg/kg. Alternativa: streptokinaza 1,5 milijuna IJ i.v. kroz 2 h (prekini heparin). Pauza heparina tijekom alteplaze: prema lokalnom protokolu."
+},
+{
+"h": "Srčani zastoj",
+"d": [
+"Alteplaza · 50 mg i.v. bolus"
+],
+"n": "Može se ponoviti za 15 min. Nastavi KPR 60-90 min."
+},
+{
+"h": "Tromboliza kontraindicirana ili neuspješna",
+"d": [
+"Kateterska ili kirurška embolektomija"
+],
+"n": "ECMO kao most."
+}
+],
+"warn": [
+"Litre tekućine: pogoršavaju zatajenje desne klijetke",
+"Poslati nestabilnog na CT bez pratnje",
+"Intubirati bez uključenog vazopresora",
+"Uskratiti trombolizu u zastoju"
+],
+"call": [
+"Svaki slučaj → JIL, PE tim, intervencijski radiolog ili kardijalni kirurg"
+],
+"out": [
+"Tlak, laktat i UZV srca nakon trombolize",
+"Neurološke provjere svakih 15-30 min",
+"Bez arterijskih i i.m. punkcija",
+"Heparin ponovno uveden kad je aPTV < 2 × normala"
+],
+"kw": [
+"masivna PE",
+"šok",
+"opstruktivni šok",
+"tromboliza",
+"zatajenje desne klijetke"
+],
+"ref": "AHA/ACC 2026 PE, ESC 2019 PE, ERC 2025"
+},
+{
+"id": "026",
+"sp": "pneumo",
+"t": "Izvanbolnička pneumonija, odjel ili kuća",
+"s": "Vrućica, kašalj, novi infiltrat, bez kriterija težine",
+"sev": "mod",
+"k": [
+[
+"CURB-65 0-1",
+"kući ako je SpO₂ ≥ 92 %"
+],
+[
+"CURB-65 ≥ 2",
+"prijem"
+],
+[
+"3-5 dana",
+"ako je klinički stabilan"
+]
+],
+"ask": [
+"RTG srca i pluća ili UZV pluća",
+"SpO₂, frekvencija disanja, stanje svijesti",
+"KKS, ureja, kreatinin, elektroliti, glukoza",
+"Influenca, COVID-19 u sezoni",
+"Hemokulture i kultura iskašljaja kod rizika od MRSA-e ili Pseudomonasa"
+],
+"pearl": "Kod starijih smetenost ili pad mogu biti jedini znak.",
+"steps": [
+{
+"h": "Kod kuće, zdrav",
+"d": [
+"Amoksicilin · 1 g p.o. svakih 8 h",
+"ili Doksiciklin · 100 mg p.o. svakih 12 h"
+]
+},
+{
+"h": "Kod kuće, uz komorbiditete",
+"d": [
+"Amoksicilin-klavulanat · 875/125 mg p.o. svakih 12 h",
+"+ Azitromicin · 500 mg p.o. 1. dan, zatim 250 mg dnevno"
+],
+"n": "Azitromicin ukupno 5 dana. Alternativa za oba: levofloksacin 750 mg p.o. dnevno."
+},
+{
+"h": "Odjel",
+"d": [
+"Ceftriakson · 1-2 g i.v. dnevno kroz 30 min",
+"+ Azitromicin · 500 mg i.v. ili p.o. dnevno"
+],
+"n": "I.v. azitromicin u 250 ml kroz 1 h. Teška alergija na beta-laktame: levofloksacin 750 mg i.v. dnevno kroz 90 min."
+},
+{
+"h": "Influenca pozitivna",
+"d": [
+"Oseltamivir · 75 mg p.o. svakih 12 h tijekom 5 dana"
+],
+"n": "Prilagodi bubrežnoj funkciji."
+},
+{
+"h": "Potporno",
+"d": [
+"Kisik do SpO₂ 92-96 %",
+"Paracetamol · 1 g p.o. svakih 6-8 h"
+],
+"n": "KOPB: 88-92 %. Paracetamol maks. 4 g/dan."
+}
+],
+"warn": [
+"Kortikosteroidi kod pneumonije koja nije teška",
+"Makrolid ili kinolon uz dug QT",
+"Kinolon ako je moguća TBC",
+"Poslati kući samo prema CURB-65 uz SpO₂ < 92 %"
+],
+"call": [
+"Šok, ventilacija ili ≥ 3 mala kriterija → teška pneumonija, JIL",
+"Izljev → UZV i punkcija"
+],
+"out": [
+"Dana prva doza antibiotika",
+"Upisani CURB-65 i SpO₂",
+"Podnosi oralne lijekove",
+"Kontrola za 48-72 h"
+],
+"kw": [
+"CAP, upala pluća",
+"kašalj",
+"vrućica",
+"infiltrat",
+"iskašljaj"
+],
+"ref": "ATS 2025 CAP, ATS/IDSA 2019 CAP, BTS 2009"
+},
+{
+"id": "027",
+"sp": "pneumo",
+"t": "Teška pneumonija",
+"s": "Šok, ventilacija ili ≥ 3 mala kriterija",
+"sev": "max",
+"k": [
+[
+"1 veliki",
+"ili ≥ 3 mala kriterija: JIL"
+],
+[
+"< 1 h",
+"antibiotik kod šoka"
+],
+[
+"200 mg/dan",
+"hidrokortizon"
+]
+],
+"ask": [
+"ABS, laktat, KKS, kreatinin, bilirubin",
+"Hemokulture x 2, iskašljaj ili aspirat traheje",
+"Antigeni legionele i pneumokoka u urinu",
+"Influenca, COVID-19; PCR brisa nosa na MRSA-u",
+"UZV pluća: izljev"
+],
+"pearl": "Mali kriteriji: frekvencija disanja ≥ 30, PaO₂/FiO₂ ≤ 250, multilobarno, smetenost, visoka ureja, niski leukociti, niski trombociti, < 36 °C, hipotenzija.",
+"steps": [
+{
+"h": "Oksigeniraj",
+"d": [
+"Visokoprotočni nazalni kisik · 40-60 L/min"
+],
+"n": "SpO₂ 92-96 %. Iscrpljen: intubiraj."
+},
+{
+"h": "Odmah antibiotici",
+"d": [
+"Ceftriakson · 2 g i.v. dnevno kroz 30 min",
+"+ Azitromicin · 500 mg i.v. dnevno kroz 1 h"
+],
+"n": "Azitromicin u 250 ml; ili levofloksacin 750 mg i.v. kroz 90 min."
+},
+{
+"h": "Rizik od MRSA-e",
+"d": [
+"Vankomicin · 25-30 mg/kg i.v. jednom, maks. 3 g",
+"ili Linezolid · 600 mg i.v. svakih 12 h"
+],
+"n": "Vankomicin ≤ 1 g/h, zatim 15-20 mg/kg svakih 8-12 h prema koncentraciji."
+},
+{
+"h": "Rizik od Pseudomonasa: zamijeni ceftriakson",
+"d": [
+"Piperacilin-tazobaktam · 4,5 g i.v. svakih 6 h",
+"ili Cefepim · 2 g i.v. svakih 8 h"
+]
+},
+{
+"h": "Kortikosteroid, osim kod influence",
+"d": [
+"Hidrokortizon · 50 mg i.v. svakih 6 h"
+],
+"n": "4-7 dana ako je bolje, zatim postupno smanjuj."
+},
+{
+"h": "Šok",
+"d": [
+"Balansirani kristaloid · 30 ml/kg i.v. unutar 3 h",
+"Noradrenalin · 0,05-0,1 mcg/kg/min i.v."
+],
+"n": "Ponovno procijeni svakih 500 ml. 8 mg u 250 ml glukoze 5 % (32 mcg/ml)."
+}
+],
+"warn": [
+"Sati na visokoprotočnom kisiku koji ne djeluje",
+"Beta-laktam bez pokrivanja atipičnih uzročnika",
+"Kortikosteroid kod influenca pneumonije",
+"Previdjeti empijem"
+],
+"call": [
+"Bilo koji veliki ili ≥ 3 mala kriterija → JIL",
+"PaO₂/FiO₂ < 150 intubiran → potrbušni položaj"
+],
+"out": [
+"Kulture, vrijeme antibiotika",
+"Laktat ponovljen za 2 h",
+"ROX indeks u 2, 6 i 12 h",
+"Provjerene bubrežne doze"
+],
+"kw": [
+"pneumonija u JIL-u",
+"respiratorno zatajenje",
+"septički šok",
+"legionela"
+],
+"ref": "ATS/IDSA 2019, ERS/ESICM/ESCMID/ALAT 2023, ATS 2025"
+},
+{
+"id": "028",
+"sp": "pneumo",
+"t": "Akutno respiratorno zatajenje: kisik, visoki protok ili NIV",
+"s": "SpO₂ < 90 % ili porast CO₂: odaberi uređaj",
+"sev": "max",
+"k": [
+[
+"92-96%",
+"uobičajeni ciljni SpO₂"
+],
+[
+"88-92%",
+"kod rizika od retencije CO₂"
+],
+[
+"ROX ≥ 4,88",
+"visoki protok vjerojatno uspijeva"
+]
+],
+"ask": [
+"ABS: hipoksemijsko ili hiperkapnijsko?",
+"UZV pluća ili RTG srca i pluća",
+"EKG, BNP, KKS, kreatinin",
+"Prethodno funkcionalno stanje i granice liječenja"
+],
+"pearl": "ROX = (SpO₂/FiO₂) ÷ frekvencija disanja. Ispod 2,85 u 2 h, 3,47 u 6 h ili 3,85 u 12 h: ne uspijeva.",
+"steps": [
+{
+"h": "Početak",
+"d": [
+"Nosna kanila · 1-6 L/min",
+"Maska s rezervoarom · 15 L/min ako je SpO₂ < 85 %"
+],
+"n": "Zatim snizuj do cilja."
+},
+{
+"h": "Hiperkapnijsko, pH ≤ 7,35: NIV",
+"d": [
+"BiPAP · IPAP 10-12 / EPAP 4-5 cmH₂O"
+],
+"n": "KOPB, hipoventilacija kod pretilosti. IPAP do 15-20 (više kod pretilosti)."
+},
+{
+"h": "Plućni edem",
+"d": [
+"CPAP · 5-10 cmH₂O",
+"ili BiPAP · 10-15 / 5 cmH₂O"
+]
+},
+{
+"h": "Hipoksemijsko: pneumonija, ARDS",
+"d": [
+"Visokoprotočni nazalni kisik · 40-60 L/min, 37 °C"
+],
+"n": "Počni s FiO₂ 0,6-1,0, snizuj do cilja."
+},
+{
+"h": "Ponovno procijeni za 1 h",
+"d": [],
+"n": "Frekvencija, napor, pH, udobnost. Bolje → nastavi."
+},
+{
+"h": "Nije bolje: intubiraj",
+"d": [],
+"n": "VT 6 ml/kg predviđene mase, plato ≤ 30 cmH₂O."
+}
+],
+"warn": [
+"NIV u komi (osim CO₂ narkoze), uz povraćanje, traumu lica ili nedreniran pneumotoraks",
+"Porast FiO₂ koji prikriva pogoršanje",
+"SpO₂ 100 % kod KOPB-a",
+"Sedirati pacijenta koji se bori s maskom bez traženja uzroka"
+],
+"call": [
+"Iscrpljenost, GCS < 10, šok, pH < 7,25 ili FiO₂ > 0,6 → JIL"
+],
+"out": [
+"Propisan ciljni SpO₂",
+"ABS 1 h nakon svake promjene",
+"Upisan plan B i vremenska granica",
+"Uzrok se liječi"
+],
+"kw": [
+"hipoksemija",
+"hiperkapnija",
+"CPAP",
+"BiPAP",
+"HFNC",
+"respiratorni distres"
+],
+"ref": "BTS 2017 Oxygen, ERS/ATS 2017 NIV, ERS 2022 HFNC"
+},
+{
+"id": "029",
+"sp": "pneumo",
+"t": "Spontani pneumotoraks",
+"s": "Nagla pleuritična bol i zaduha, stabilan",
+"sev": "high",
+"k": [
+[
+"Simptomi",
+"odlučuju više od veličine"
+],
+[
+"2,5 L",
+"kod tog volumena prekini aspiraciju"
+],
+[
+"7 dana",
+"bez letenja nakon povlačenja"
+]
+],
+"ask": [
+"RTG stojeći; UZV: nema klizanja pleure",
+"CT kod bula ili dvojbe",
+"SpO₂, i ABS kod plućne bolesti",
+"Primarni ili sekundarni? Dob > 50 i pušač = liječi kao sekundarni"
+],
+"pearl": "Velik, ali bezbolan, stabilan i primaran može se promatrati: mnogi se ekspandiraju bez drena.",
+"steps": [
+{
+"h": "Nestabilan?",
+"d": [
+"Dekompresija iglom ili prstom"
+],
+"n": "Idi na tenzijski pneumotoraks, bez RTG-a."
+},
+{
+"h": "Kisik i analgezija",
+"d": [
+"Kisik do SpO₂ 92-96 %",
+"Paracetamol · 1 g p.o. ili i.v."
+],
+"n": "KOPB: 88-92 %."
+},
+{
+"h": "Primarni, minimalni simptomi",
+"d": [
+"Promatraj"
+],
+"n": "Ponovi RTG za 4-6 h; kući ako je stabilan, kontrola za 2-4 dana."
+},
+{
+"h": "Primarni, simptomatski",
+"d": [
+"Lidokain 1 % · do 3 mg/kg lokalno",
+"Aspiracija iglom · 16-18 G"
+],
+"n": "Ili ambulantni uređaj. Sigurni trokut ili 2. međurebreni prostor, medioklavikularna linija."
+},
+{
+"h": "Neuspjela aspiracija, sekundarni, obostrani ili hematopneumotoraks",
+"d": [
+"Torakalni dren · 8-14 Fr"
+],
+"n": "Podvodna drenaža, u početku bez sukcije. Hospitaliziraj."
+}
+],
+"warn": [
+"Zamijeniti bulu za pneumotoraks: prvo CT",
+"Klemati dren koji mjehuri",
+"NIV bez torakalnog drena",
+"Odmah sukcija: reekspanzijski edem"
+],
+"call": [
+"Propuštanje zraka > 3-5 dana, recidiv, obostrani ili hematotoraks → torakalni kirurg",
+"Sekundarni → prijem, pulmolog"
+],
+"out": [
+"RTG nakon postupka",
+"Upućen da se vrati kod zaduhe",
+"Bez ronjenja ako nije kirurški liječen",
+"Savjetovan prestanak pušenja"
+],
+"kw": [
+"kolaps pluća",
+"pleuritična bol",
+"nagla zaduha",
+"visok mršav pušač"
+],
+"ref": "BTS 2023 Pleural Disease, ERS/EACTS/ESTS 2024"
+},
+{
+"id": "030",
+"sp": "pneumo",
+"t": "Tenzijski pneumotoraks",
+"s": "Šok, odsutan šum disanja, nabrekle vratne vene",
+"sev": "max",
+"k": [
+[
+"Bez RTG-a",
+"klinička dijagnoza"
+],
+[
+"≥ 8 cm",
+"duljina igle, 14-16 G"
+],
+[
+"4.-5. prostor",
+"odmah ispred srednje aksilarne"
+]
+],
+"ask": [
+"Klinički: hipotenzija, hipoksija, jednostrano odsutan šum",
+"UZV samo ako traje nekoliko sekundi",
+"Ventiliran: nagli porast tlaka u dišnim putovima",
+"RTG srca i pluća tek nakon dekompresije"
+],
+"pearl": "Pomak traheje je kasni znak i često ga nema. Ne čekaj ga.",
+"steps": [
+{
+"h": "Visokoprotočni kisik",
+"d": [
+"Kisik · 15 L/min maskom s rezervoarom"
+]
+},
+{
+"h": "Odmah dekomprimiraj",
+"d": [
+"Igla · 14-16 G, ≥ 8 cm"
+],
+"n": "4.-5. međurebreni prostor odmah ispred srednje aksilarne linije, ili 2. prostor u medioklavikularnoj liniji. Uz gornji rub rebra."
+},
+{
+"h": "Ventiliran, u zastoju ili igla ne uspije",
+"d": [
+"Torakostomija prstom"
+],
+"n": "4.-5. prostor: incizija, tupa disekcija, obiđi prstom."
+},
+{
+"h": "Uvijek slijedi dren",
+"d": [
+"Torakalni dren · 28-32 Fr kod traume",
+"ili 14 Fr ili veći ako je spontani"
+],
+"n": "Lidokain 1 % do 3 mg/kg ako je pri svijesti. Podvodna drenaža."
+},
+{
+"h": "Bol",
+"d": [
+"Fentanil · 25-50 mcg sporo i.v."
+],
+"n": "Kad se tlak oporavi."
+}
+],
+"warn": [
+"Čekati RTG",
+"Kratka standardna kanila: ne doseže pleuru",
+"Misliti da je igla konačno liječenje: presavije se za nekoliko minuta",
+"Ventilacija pozitivnim tlakom prije dekompresije"
+],
+"call": [
+"Svaki slučaj → kirurg ili JIL nakon dekompresije",
+"Trajno masivno propuštanje zraka → ozljeda bronha, torakalni kirurg"
+],
+"out": [
+"Tlak i SpO₂ oporave se za nekoliko minuta",
+"Dren oscilira ili mjehuri",
+"RTG srca i pluća: položaj",
+"Ponovno provjeri ako je gore: presavijen dren?"
+],
+"kw": [
+"šok",
+"odsutan šum disanja",
+"dekompresija iglom",
+"trauma",
+"ventilirani pacijent"
+],
+"ref": "ATLS 10th edition, BTS 2023 Pleural Disease, ERC 2025"
+},
+{
+"id": "031",
+"sp": "pneumo",
+"t": "Hemoptiza",
+"s": "Iskašljana krv: ubija dišni put, ne volumen",
+"sev": "high",
+"k": [
+[
+"> 200 ml/24 h",
+"ili bilo kakav distres = masivna"
+],
+[
+"Strana koja krvari",
+"dolje"
+],
+[
+"≥ 8.0",
+"veličina tubusa ako intubiraš"
+]
+],
+"ask": [
+"KKS, koagulacija, kreatinin, križna proba, urin",
+"RTG srca i pluća, zatim CT angiografija",
+"SpO₂, ABS",
+"Iskašljaj na TBC i kulturu",
+"Antikoagulansi? Izvor u nosu ili želucu?"
+],
+"pearl": "Smrt nastupa od asfiksije: 150 ml ugrušaka može ispuniti dišne putove.",
+"steps": [
+{
+"h": "Zaštiti zdravo pluće",
+"d": [
+"Polegni na stranu koja krvari"
+],
+"n": "Kisik, aspiracija, dva široka venska puta. Izoliraj ako je moguća TBC."
+},
+{
+"h": "Traneksamična kiselina",
+"d": [
+"Traneksamična kiselina nebulizacijom · 500 mg svakih 8 h"
+],
+"n": "5 ml otopine 100 mg/ml, nerazrijeđeno. Najbolji dokazi su kod nemasivnog krvarenja. Alternativa: 1 g i.v. kroz 10 min."
+},
+{
+"h": "Reverzija antikoagulacije",
+"d": [
+"Varfarin: vitamin K · 10 mg i.v. kroz 20-30 min + 4F-PCC · 25-50 IJ/kg i.v."
+],
+"n": "Nema PCC-a: plazma 15 ml/kg. DOAK i po život opasno: specifični antidot ili 4F-PCC 50 IJ/kg."
+},
+{
+"h": "Masivna: intubiraj",
+"d": [
+"Ketamin · 1 mg/kg i.v.",
+"Rokuronij · 1,2 mg/kg i.v."
+],
+"n": "Tubus ≥ 8,0 zbog bronhoskopije. Krvari lijevo: desni glavni bronh; krvari desno: lijevi."
+},
+{
+"h": "Zaustavi krvarenje",
+"d": [
+"Embolizacija bronhalne arterije",
+"Bronhoskopija"
+]
+}
+],
+"warn": [
+"Polegnuti ga ravno, s plućem koje krvari gore",
+"Duboka sedacija ili suzbijanje kašlja bez osiguranog dišnog puta",
+"Mali tubus koji ugrušak začepi",
+"Otpustiti pušača s prošaranim iskašljajem bez snimanja i kontrole"
+],
+"call": [
+"Masivna ili respiratorni distres → JIL, intervencijski radiolog, torakalni kirurg"
+],
+"out": [
+"Izmjeren volumen krvarenja",
+"Ponovljen hemoglobin za 4-6 h",
+"Upisana strana krvarenja",
+"Mala: dogovoreni CT i pulmolog"
+],
+"kw": [
+"iskašljavanje krvi",
+"TBC",
+"bronhiektazije",
+"rak pluća"
+],
+"ref": "Wand 2018 (CHEST, nebulized tranexamic acid); local protocol"
+},
+{
+"id": "032",
+"sp": "pneumo",
+"t": "Pleuralni izljev i empijem",
+"s": "Novi izljev: punktiraj; inficiran: dreniraj",
+"sev": "high",
+"k": [
+[
+"pH ≤ 7,2",
+"dreniraj"
+],
+[
+"Gnoj",
+"dreniraj, pH nije potreban"
+],
+[
+"≤ 1,5 L",
+"po jednoj drenaži"
+]
+],
+"ask": [
+"UZV toraksa za označavanje mjesta",
+"Tekućina: pH (štrcaljka za ABS), proteini, LDH, glukoza, stanice, Gram, kultura, citologija",
+"Serumski proteini i LDH za Lightove kriterije",
+"Hemokulture ako ima vrućicu",
+"CT s kontrastom ako je lokuliran"
+],
+"pearl": "Obostrani izljevi, srčano zatajenje, bez vrućice: prvo diuretik.",
+"steps": [
+{
+"h": "Dijagnostička punkcija",
+"d": [
+"Lidokain 1 % · do 3 mg/kg lokalno",
+"Igla 21 G, 50 ml"
+],
+"n": "Pod UZV-om, uz gornji rub rebra."
+},
+{
+"h": "Eksudat + infekcija: antibiotici",
+"d": [
+"Ceftriakson · 2 g i.v. dnevno",
+"+ Metronidazol · 500 mg i.v. svakih 8 h"
+],
+"n": "Alternativa: ampicilin-sulbaktam 3 g i.v. svakih 6 h. Bez aminoglikozida."
+},
+{
+"h": "Bolnički stečen",
+"d": [
+"Piperacilin-tazobaktam · 4,5 g i.v. svakih 6 h",
+"+ Vankomicin · 25-30 mg/kg i.v. jednom, maks. 3 g"
+],
+"n": "Vankomicin ≤ 1 g/h."
+},
+{
+"h": "Gnoj, pH ≤ 7,2 ili glukoza < 60 mg/dL (3,3 mmol/L)",
+"d": [
+"Torakalni dren · 12-14 Fr"
+],
+"n": "Ispiraj fiziološkom 20-30 ml svakih 6 h."
+},
+{
+"h": "Ne drenira, septičan",
+"d": [
+"Alteplaza · 10 mg + dornaza alfa · 5 mg intrapleuralno"
+],
+"n": "Svaka u 30 ml fiziološke, klemaj 1 h, dvaput dnevno tijekom 3 dana. Samo specijalist."
+}
+],
+"warn": [
+"Empijem liječiti samo antibioticima",
+"Brzo drenirati > 1,5 L: reekspanzijski edem",
+"Zrak ili lidokain u štrcaljki za pH: lažan nalaz",
+"Punkcija naslijepo, bez UZV-a"
+],
+"call": [
+"Empijem ili komplicirani izljev → pulmolog",
+"Trajna sepsa ili kolekcija nakon 5-7 dana → torakalni kirurg",
+"Nagli krvavi izljev → hematotoraks, kirurg"
+],
+"out": [
+"Nakon toga RTG ili UZV",
+"Upisana izdašnost drena",
+"Provjereni nalazi tekućine",
+"Tromboprofilaksa"
+],
+"kw": [
+"pleuralni punktat",
+"parapneumonični",
+"torakocenteza",
+"muklina",
+"gnoj"
+],
+"ref": "BTS 2023 Pleural Disease"
+},
+{
+"id": "033",
+"sp": "pneumo",
+"t": "Opstrukcija gornjeg dišnog puta i gušenje",
+"s": "Ne može govoriti, stridor, nečujan kašalj",
+"sev": "max",
+"k": [
+[
+"5 + 5",
+"udarci u leđa, potisci na trbuh"
+],
+[
+"Nečujan kašalj",
+"potpuna opstrukcija"
+],
+[
+"tubus 6,0",
+"pristup skalpel-bougie"
+]
+],
+"ask": [
+"Gušenje, alergija, infekcija, opeklina, tumor ili trauma?",
+"Govori? Kašlje? Slini?",
+"SpO₂ (kasni znak)",
+"RTG vrata ili CT samo ako je stabilan i uz pratnju"
+],
+"pearl": "Slinjenje, sjedenje nagnut naprijed i prigušen glas su epiglotitis: ne polijeći ga i ne pregledavaj ždrijelo na silu.",
+"steps": [
+{
+"h": "Gušenje, učinkovit kašalj",
+"d": [],
+"n": "Potiči kašalj. Ne ometaj."
+},
+{
+"h": "Neučinkovit kašalj, pri svijesti",
+"d": [
+"5 udaraca u leđa, zatim 5 potisaka na trbuh"
+],
+"n": "Ponavljaj. Trudnica ili vrlo pretio: potisci na prsni koš."
+},
+{
+"h": "Bez svijesti",
+"d": [
+"KPR"
+],
+"n": "Pogledaj prije svakog upuha, vadi samo vidljive predmete. Laringoskop + Magillova kliješta."
+},
+{
+"h": "Oteklina: alergija, infekcija, opeklina",
+"d": [
+"Adrenalin nebulizacijom · 5 mg",
+"Deksametazon · 10 mg i.v."
+],
+"n": "Adrenalin: 5 ml otopine 1 mg/ml, nerazrijeđeno. Anafilaksija: prvo 0,5 mg i.m."
+},
+{
+"h": "Epiglotitis",
+"d": [
+"Ceftriakson · 2 g i.v. kroz 30 min"
+],
+"n": "Intubacija u budnom stanju, vrat pripremljen."
+},
+{
+"h": "Ne možeš intubirati, ne možeš oksigenirati",
+"d": [
+"Krikotireotomija skalpelom"
+],
+"n": "Skalpel br. 10, bougie, tubus 6,0 s cuffom."
+}
+],
+"warn": [
+"Naslijepo vaditi prstom: gura predmet dublje",
+"Sedirati ili relaksirati bez pripremljenog vrata",
+"Ponavljati pokušaje intubacije umjesto krikotireotomije",
+"Otpustiti nakon potisaka na trbuh bez pregleda"
+],
+"call": [
+"Stridor → anesteziolog i ORL uz krevet, operacijska dvorana",
+"Trajan kašalj ili zviždanje nakon gušenja → bronhoskopija"
+],
+"out": [
+"SpO₂ i glas normalni",
+"Pluća simetrična",
+"Abdomen pregledan nakon potisaka",
+"Set za krikotireotomiju uz krevet"
+],
+"kw": [
+"strano tijelo",
+"stridor",
+"Heimlich",
+"epiglotitis",
+"krikotireotomija, konikotomija"
+],
+"ref": "AHA 2025, ERC 2025, DAS 2015"
+},
+{
+"id": "034",
+"sp": "shock",
+"t": "Srčani zastoj: VF ili VT bez pulsa",
+"s": "Ritam za defibrilaciju: ona spašava",
+"sev": "max",
+"k": [
+[
+"120-200 J",
+"bifazično (monofazično 360)"
+],
+[
+"1 mg",
+"adrenalin svakih 3-5 min"
+],
+[
+"300 mg",
+"amiodaron, zatim 150 mg"
+]
+],
+"ask": [
+"Provjera ritma svake 2 min, stanka < 10 s",
+"Kapnografija",
+"K⁺ i glukoza iz prvog uzorka",
+"UZV srca samo u stankama",
+"Pred svjedocima? Koliko dugo?"
+],
+"pearl": "Puni defibrilator tijekom kompresija. Svaka stanka prije šoka smanjuje preživljenje.",
+"steps": [
+{
+"h": "KPR i šok",
+"d": [
+"Defibrilacija · 120-200 J bifazično"
+],
+"n": "Doza prema uređaju; ako je nepoznata, maksimalna. Odmah nastavi KPR: 100-120/min, dubina 5-6 cm, 30:2 do intubacije."
+},
+{
+"h": "2 min KPR-a, šok 2, i.v./i.o. put",
+"d": [
+"Adrenalin · 1 mg i.v."
+],
+"n": "Nakon šoka 2 (AHA) ili 3 (ERC). Svakih 3-5 min. Isperi s 20 ml."
+},
+{
+"h": "Nakon šoka 3",
+"d": [
+"Amiodaron · 300 mg i.v. bolus",
+"ili Lidokain · 1-1,5 mg/kg i.v."
+],
+"n": "Druga doza nakon šoka 5: amiodaron 150 mg ili lidokain 0,5-0,75 mg/kg."
+},
+{
+"h": "Torsades",
+"d": [
+"Magnezijev sulfat · 2 g i.v. bolus"
+]
+},
+{
+"h": "Refraktorno nakon 3 šoka",
+"d": [],
+"n": "Premjesti elektrode anteroposteriorno. Razmotri dvostruki sekvencijski šok, ECPR."
+},
+{
+"h": "Reverzibilni uzroci",
+"d": [],
+"n": "Prvo koronarna tromboza; zatim hipoksija, K⁺, hipotermija, PE, toksini."
+}
+],
+"warn": [
+"Provjeravati puls odmah nakon šoka",
+"Adrenalin prije prvog šoka kod VF-a",
+"Prekidati kompresije zbog intubacije",
+"Hiperventilirati: 10 udisaja/min uz tubus"
+],
+"call": [
+"Refraktorni VF → rano ECMO ili kateterizacijski laboratorij",
+"ROSC uz ST elevaciju → kateterizacijski laboratorij"
+],
+"out": [
+"Upisana vremena šokova i lijekova",
+"ETCO₂ ≥ 10 mmHg, najbolje > 20",
+"Zamjena osobe na kompresijama svake 2 min",
+"Spreman protokol za ROSC"
+],
+"kw": [
+"ventrikularna fibrilacija",
+"defibrilacija",
+"KPR",
+"reanimacija",
+"ALS, napredno održavanje života"
+],
+"ref": "AHA 2025, ERC 2025",
+"ecg": [
+[
+"VF",
+"vf"
+],
+[
+"VT bez pulsa",
+"vt"
+]
+]
+},
+{
+"id": "035",
+"sp": "shock",
+"t": "Srčani zastoj: asistolija ili PEA",
+"s": "Ritam koji se ne defibrilira: nađi uzrok",
+"sev": "max",
+"k": [
+[
+"1 mg",
+"adrenalin što prije"
+],
+[
+"4 H, 4 T",
+"nađi uzrok"
+],
+[
+"< 10 mmHg",
+"ETCO₂ nakon 20 min: loš ishod"
+]
+],
+"ask": [
+"Potvrdi u dva odvoda, pojačaj signal, kabeli spojeni",
+"ABS: K⁺, glukoza, hemoglobin, pH",
+"UZV srca u stankama: tamponada, desna klijetka, gibanje",
+"ETCO₂",
+"Anamneza: dijaliza, trauma, lijekovi, ugrušak"
+],
+"pearl": "PEA uz uski QRS upućuje na mehanički uzrok (gubitak krvi, tamponada, PTX, PE); široki QRS na K⁺ ili toksine.",
+"steps": [
+{
+"h": "KPR",
+"d": [],
+"n": "100-120/min, 5-6 cm, 30:2, ili 10 udisaja/min nakon intubacije. Ritam svake 2 min."
+},
+{
+"h": "Odmah adrenalin",
+"d": [
+"Adrenalin · 1 mg i.v. ili i.o."
+],
+"n": "Svakih 3-5 min. Isperi s 20 ml."
+},
+{
+"h": "Hipovolemija, hipoksija",
+"d": [
+"Balansirani kristaloid · 1000 ml brzo i.v., ili krv",
+"Kisik 100 %"
+]
+},
+{
+"h": "Hiperkalijemija",
+"d": [
+"Kalcijev klorid 10 % · 10 ml i.v. bolus",
+"ili Kalcijev glukonat 10 % · 30 ml i.v. bolus",
+"Natrijev hidrogenkarbonat · 50 mEq i.v."
+],
+"n": "Isperi između kalcija i hidrogenkarbonata. Zatim brzodjelujući inzulin 10 IJ + glukoza 25 g i.v."
+},
+{
+"h": "Tenzijski PTX, tamponada",
+"d": [
+"Torakostomija prstom",
+"Perikardiocenteza"
+]
+},
+{
+"h": "Tromboza, toksini",
+"d": [
+"PE: alteplaza · 50 mg i.v. bolus"
+],
+"n": "Može se ponoviti za 15 min; KPR 60-90 min. Toksini: antidot."
+}
+],
+"warn": [
+"Defibrilirati asistoliju",
+"Atropin: više se ne preporučuje",
+"Rutinski hidrogenkarbonat ili kalcij bez razloga",
+"Rano prekinuti kod hipotermije, predoziranja ili PE"
+],
+"call": [
+"Reverzibilan uzrok koji ne možeš liječiti → odmah specijalist ili ECMO",
+"Trudna ≥ 20 tjedana → pomakni maternicu, carski rez do 5. min"
+],
+"out": [
+"Svaki H i T provjeren naglas",
+"Odluka o prekidu usuglašena u timu",
+"Obitelj obaviještena",
+"Upisana vremena"
+],
+"kw": [
+"asistolija",
+"PEA, bez pulsa",
+"KPR",
+"reverzibilni uzroci",
+"reanimacija"
+],
+"ref": "AHA 2025, ERC 2025"
+},
+{
+"id": "036",
+"sp": "shock",
+"t": "Nakon povratka cirkulacije (ROSC)",
+"s": "Puls se vratio: prvi sat štiti mozak",
+"sev": "max",
+"k": [
+[
+"MAP ≥ 65",
+"mmHg, sistolički > 90"
+],
+[
+"32-37,5 °C",
+"i bez vrućice"
+],
+[
+"PaCO₂ 35-45",
+"mmHg"
+]
+],
+"ask": [
+"EKG u 12 odvoda, najbolje ≥ 8 min nakon ROSC-a",
+"ABS, K⁺, glukoza, laktat, troponin",
+"UZV srca i RTG srca i pluća",
+"CT glave, i od toraksa do zdjelice ako je uzrok nejasan",
+"EEG ako je u komi"
+],
+"pearl": "Bez prognoze u prvim satima: čekaj najmanje 72 h nakon normotermije, bez sedacije.",
+"steps": [
+{
+"h": "Dišni put i ventilacija",
+"d": [
+"Kisik 100 %, zatim SpO₂ 94-98 %"
+],
+"n": "AHA 2025 prihvaća 90-98 %. Frekvencija 10/min, prilagodi prema PaCO₂."
+},
+{
+"h": "Krvni tlak",
+"d": [
+"Noradrenalin · 0,05-0,1 mcg/kg/min i.v.",
+"Balansirani kristaloid · 250-500 ml i.v."
+],
+"n": "Noradrenalin 8 mg u 250 ml glukoze 5 % (32 mcg/ml)."
+},
+{
+"h": "Koronarni uzrok",
+"d": [],
+"n": "ST elevacija → odmah koronarografija. Bez nje i stabilan: može pričekati."
+},
+{
+"h": "U komi: kontroliraj temperaturu",
+"d": [
+"Cilj 32-37,5 °C"
+],
+"n": "Stalan cilj tijekom ≥ 36 h. Izbjegavaj brze infuzije hladne fiziološke."
+},
+{
+"h": "Sediraj, pazi na konvulzije",
+"d": [
+"Propofol · 5-50 mcg/kg/min i.v.",
+"Konvulzije: levetiracetam · 60 mg/kg i.v. kroz 15 min"
+],
+"n": "Levetiracetam maks. 4500 mg, u 100 ml. Bez profilakse."
+},
+{
+"h": "Aritmijski zastoj",
+"d": [
+"Amiodaron · 1 mg/min i.v. tijekom 6 h"
+],
+"n": "Samo ako se VT/VF ponovi; zatim 0,5 mg/min."
+}
+],
+"warn": [
+"Hiperventilacija: ishemija mozga",
+"Držati FiO₂ na 100 % satima",
+"Neliječena vrućica",
+"Obustaviti liječenje u prvim satima"
+],
+"call": [
+"Svaki slučaj → JIL",
+"ST elevacija, šok ili ponovni VT/VF → kateterizacijski laboratorij"
+],
+"out": [
+"Glukoza 70-180 mg/dL (4-10 mmol/L)",
+"Položaj tubusa i ETCO₂",
+"Kontinuirano mjerenje temperature",
+"Uzglavlje 30°"
+],
+"kw": [
+"nakon srčanog zastoja",
+"ciljana temperatura",
+"koma",
+"povratak pulsa"
+],
+"ref": "AHA 2025, ERC/ESICM 2025"
+},
+{
+"id": "037",
+"sp": "shock",
+"t": "Anafilaksija",
+"s": "Koža uz dišni put, disanje ili cirkulaciju, ili hipotenzija",
+"sev": "max",
+"k": [
+[
+"0,5 mg i.m.",
+"adrenalin, vanjska strana bedra"
+],
+[
+"5-15 min",
+"ponovi ako nema odgovora"
+],
+[
+"Bez kožnih znakova",
+"kod do 20 %"
+]
+],
+"ask": [
+"Klinička dijagnoza: pretrage nisu potrebne",
+"SpO₂, tlak, EKG monitoring",
+"Okidač: hrana, lijek, ubod, lateks",
+"Triptaza za 1-2 h (do 4 h) ako je dostupna"
+],
+"pearl": "Umire se od zakašnjelog adrenalina, ne od adrenalina.",
+"steps": [
+{
+"h": "Prvo adrenalin",
+"d": [
+"Adrenalin · 0,5 mg i.m., vanjska strana bedra"
+],
+"n": "0,5 ml otopine 1 mg/ml. Ponovi svakih 5-15 min."
+},
+{
+"h": "Položaj, ukloni okidač",
+"d": [
+"Kisik · 10-15 L/min"
+],
+"n": "Na leđima s podignutim nogama; sjedeći ako je bez daha; na lijevom boku ako je trudna."
+},
+{
+"h": "Hipotenzivan",
+"d": [
+"NaCl 0,9 % · 1000 ml brzo i.v."
+],
+"n": "Ponovi prema odgovoru."
+},
+{
+"h": "Bronhospazam ili stridor",
+"d": [
+"Salbutamol nebulizacijom · 2,5-5 mg",
+"Stridor: adrenalin nebulizacijom · 5 mg"
+],
+"n": "Uz adrenalin i.m."
+},
+{
+"h": "Bez odgovora nakon 2 i.m. doze",
+"d": [
+"Adrenalin · 0,05-0,1 mcg/kg/min i.v."
+],
+"n": "4 mg u 250 ml glukoze 5 % (16 mcg/ml): 70 kg = 13-26 ml/h. Titriraj. Na beta-blokatoru: glukagon 1-2 mg i.v. kroz 5 min, zatim 5-15 mcg/min."
+},
+{
+"h": "Tek nakon toga",
+"d": [
+"Cetirizin · 10 mg p.o.",
+"Hidrokortizon · 200 mg i.v."
+],
+"n": "Neobavezno. Ne liječe šok."
+}
+],
+"warn": [
+"Antihistaminik ili kortikosteroid umjesto adrenalina",
+"I.v. bolus 1 mg adrenalina uz prisutan puls",
+"Naglo ga ustati ili posjesti: zastoj",
+"S.c. ili injekcija u deltoid: spora apsorpcija"
+],
+"call": [
+"> 2 doze adrenalina, stridor ili trajna hipotenzija → JIL, infuzija, dišni put"
+],
+"out": [
+"Promatran ≥ 6 h, ≥ 12 h ako je teška ili > 2 doze",
+"Propisani autoinjektori adrenalina",
+"Upisan okidač",
+"Uputnica alergologu"
+],
+"kw": [
+"alergijska reakcija",
+"urtikarija",
+"angioedem",
+"ubod pčele, ose",
+"hipotenzija"
+],
+"ref": "WAO 2020, Resuscitation Council UK 2021, ERC 2025"
+},
+{
+"id": "038",
+"sp": "shock",
+"t": "Nediferencirani šok",
+"s": "Hipotenzija ili hipoperfuzija nepoznatog uzroka",
+"sev": "max",
+"k": [
+[
+"MAP ≥ 65",
+"mmHg, prvi cilj"
+],
+[
+"Laktat > 2",
+"mmol/L, ili hladna koža"
+],
+[
+"4 vrste",
+"prazan, pumpa, prepreka, curenje"
+]
+],
+"ask": [
+"UZV: srce, donja šuplja vena, pluća, abdomen, aorta",
+"EKG u 12 odvoda",
+"ABS, laktat, K⁺, glukoza, KKS, kreatinin, troponin, koagulacija",
+"Test na trudnoću, križna proba, kulture"
+],
+"pearl": "Indeks šoka (puls ÷ sistolički tlak) ≥ 0,9 otkriva šok dok tlak još izgleda normalno.",
+"steps": [
+{
+"h": "Kisik, 2 široka venska puta, monitor",
+"d": [
+"Balansirani kristaloid · 250-500 ml i.v. kroz 10-15 min"
+],
+"n": "Ponovno procijeni nakon svakog bolusa. Ne ako su pluća vlažna."
+},
+{
+"h": "MAP < 65: ne čekaj",
+"d": [
+"Noradrenalin · 0,05-0,1 mcg/kg/min i.v."
+],
+"n": "8 mg u 250 ml glukoze 5 % (32 mcg/ml). Za početak je prihvatljiva dobra periferna vena."
+},
+{
+"h": "Prazno srce, kolabirana donja šuplja vena",
+"d": [],
+"n": "Gubitak krvi ili dehidracija: krv ili tekućina; traži ektopičnu, aneurizmu, GI krvarenje."
+},
+{
+"h": "Slaba kontraktilnost, B-linije",
+"d": [
+"Dobutamin · 2,5-5 mcg/kg/min i.v."
+],
+"n": "Kardiogeni: EKG, kateterizacijski laboratorij."
+},
+{
+"h": "Puna donja šuplja vena, čista pluća",
+"d": [],
+"n": "Opstruktivni: tenzijski PTX → dekomprimiraj; tamponada → dreniraj; PE → tromboliza."
+},
+{
+"h": "Topao, hiperdinamičan",
+"d": [
+"Adrenalin · 0,5 mg i.m. kod anafilaksije",
+"Piperacilin-tazobaktam · 4,5 g i.v. kod sepse"
+],
+"n": "I adrenalna kriza: hidrokortizon 100 mg i.v."
+}
+],
+"warn": [
+"Litre tekućine prije nego pogledaš srce",
+"Poslati nestabilnog na CT bez plana",
+"Zaboraviti trudnoću, GI krvarenje i adrenalnu krizu",
+"Normalan tlak kod hipertoničara ili na beta-blokatoru"
+],
+"call": [
+"Potreban vazopresor ili laktat ≥ 4 → JIL",
+"Krvarenje, tamponada ili STEMI → kirurg ili kateterizacijski laboratorij"
+],
+"out": [
+"Upisana vrsta šoka",
+"Laktat za 2 h",
+"Diureza ≥ 0,5 ml/kg/h",
+"Kapilarno punjenje ≤ 3 s"
+],
+"kw": [
+"hipotenzija",
+"RUSH",
+"laktat",
+"hipoperfuzija",
+"hladni udovi"
+],
+"ref": "ESICM 2025 Shock and Hemodynamic Monitoring, SSC 2026"
+},
+{
+"id": "039",
+"sp": "shock",
+"t": "Septički šok: vazopresori",
+"s": "Sepsa uz MAP < 65 unatoč početnoj tekućini",
+"sev": "max",
+"k": [
+[
+"MAP 65",
+"60-65 ako je dob ≥ 65"
+],
+[
+"30 ml/kg",
+"kristaloida u prva 3 h"
+],
+[
+"0,03 IJ/min",
+"vazopresin, fiksna doza"
+]
+],
+"ask": [
+"Laktat odmah i za 2 h",
+"Hemokulture prije antibiotika, ako ne odgađaju",
+"Kreatinin, bilirubin, trombociti, koagulacija",
+"UZV srca: funkcija lijeve klijetke, donja šuplja vena",
+"Snimanje izvora"
+],
+"pearl": "Uključi noradrenalin odmah na perifernu venu: čekanje CVK-a košta organe.",
+"steps": [
+{
+"h": "Antibiotik unutar 1 h, tekućina teče",
+"d": [
+"Balansirani kristaloid · 30 ml/kg i.v."
+],
+"n": "U bolusima od 500 ml, uz procjenu nakon svakog."
+},
+{
+"h": "Prvi",
+"d": [
+"Noradrenalin · 0,05-0,1 mcg/kg/min i.v."
+],
+"n": "8 mg u 250 ml glukoze 5 % (32 mcg/ml): 70 kg = 7-13 ml/h. Povećavaj svakih 2-5 min."
+},
+{
+"h": "Noradrenalin ≥ 0,25 mcg/kg/min: dodaj",
+"d": [
+"Vazopresin · 0,03 IJ/min i.v."
+],
+"n": "20 IJ u 100 ml NaCl 0,9 % (0,2 IJ/ml): 9 ml/h. Ne titriraj."
+},
+{
+"h": "Isti prag tijekom ≥ 4 h: kortikosteroid",
+"d": [
+"Hidrokortizon · 50 mg i.v. svakih 6 h"
+]
+},
+{
+"h": "I dalje MAP < 65",
+"d": [
+"Adrenalin · 0,05-0,5 mcg/kg/min i.v."
+],
+"n": "4 mg u 250 ml glukoze 5 % (16 mcg/ml): 70 kg od 13 ml/h. Povisuje laktat."
+},
+{
+"h": "Slaba lijeva klijetka, hladna koža",
+"d": [
+"Dobutamin · 2,5-10 mcg/kg/min i.v."
+],
+"n": "250 mg u 250 ml glukoze 5 % (1 mg/ml). Ili samo adrenalin."
+}
+],
+"warn": [
+"Dopamin: više aritmija",
+"Nastavljati tekućinu bez provjere odgovora",
+"Vazopresori bez drenaže izvora",
+"Periferna kanila na šaci: ekstravazacija"
+],
+"call": [
+"Svaki slučaj → JIL",
+"Apsces, opstrukcija ili nekroza → kontrola izvora što prije"
+],
+"out": [
+"Mjesto kanile provjereno svakih sat vremena",
+"Kapilarno punjenje ≤ 3 s",
+"Diureza ≥ 0,5 ml/kg/h",
+"Arterijska linija i CVK kad je moguće"
+],
+"kw": [
+"sepsa",
+"noradrenalin",
+"vazopresin",
+"hipotenzija",
+"laktat"
+],
+"ref": "SSC 2026, SSC 2021"
+},
+{
+"id": "040",
+"sp": "shock",
+"t": "Kardiogeni šok",
+"s": "Sistolički < 90 uz zatajenje pumpe i hipoperfuziju",
+"sev": "max",
+"k": [
+[
+"Sistolički < 90",
+"tijekom 30 min, ili vazopresor"
+],
+[
+"Kateterizacija",
+"kod infarkta, odmah"
+],
+[
+"MAP ≥ 65",
+"mmHg, cilj"
+]
+],
+"ask": [
+"EKG u 12 odvoda: STEMI?",
+"UZV srca: lijeva i desna klijetka, zalisci, tamponada, ruptura septuma",
+"Laktat, ABS, troponin, kreatinin, K⁺",
+"RTG srca i pluća ili UZV pluća"
+],
+"pearl": "Hladan i mokar je tipično, ali jedan od tri ima čista pluća: gledaj kožu i laktat.",
+"steps": [
+{
+"h": "Infarkt: reperfuzija",
+"d": [
+"ASK · 162-325 mg, sažvakati",
+"Heparin · 70-100 IJ/kg i.v."
+],
+"n": "Hitni PCI krive arterije, bez obzira na kašnjenje."
+},
+{
+"h": "Bez kongestije",
+"d": [
+"NaCl 0,9 % · 250 ml i.v. kroz 10-15 min"
+],
+"n": "Samo jednom, zatim ponovno procijeni."
+},
+{
+"h": "MAP < 65",
+"d": [
+"Noradrenalin · 0,05-0,1 mcg/kg/min i.v."
+],
+"n": "8 mg u 250 ml glukoze 5 % (32 mcg/ml)."
+},
+{
+"h": "Nizak minutni volumen traje",
+"d": [
+"Dobutamin · 2,5 mcg/kg/min i.v.",
+"ili Milrinon · 0,125-0,5 mcg/kg/min i.v."
+],
+"n": "Dobutamin 250 mg u 250 ml (1 mg/ml), do 20. Milrinon 20 mg u 100 ml (0,2 mg/ml), bez bolusa; smanji kod bubrežnog zatajenja."
+},
+{
+"h": "Kongestija, kad je perfuzija vraćena",
+"d": [
+"Furosemid · 40-80 mg i.v."
+],
+"n": "NIV ako je budan; intubiraj ako je iscrpljen."
+},
+{
+"h": "Ritam",
+"d": [
+"Sinkronizirana kardioverzija ili elektrostimulacija"
+],
+"n": "Ako šok uzrokuje brza FA, VT ili blok."
+}
+],
+"warn": [
+"Beta-blokatori ili blokatori kalcijevih kanala u šoku",
+"Sam dobutamin uz sistolički < 80",
+"Previdjeti tamponadu, akutno zatajenje zaliska ili rupturu septuma",
+"Indukcija punom dozom propofola"
+],
+"call": [
+"Svaki slučaj → JIL, kateterizacijski laboratorij, tim za šok",
+"Porast laktata ili potreban drugi lijek → rano centar za mehaničku potporu"
+],
+"out": [
+"Laktat svaka 2 h",
+"Diureza svakih sat vremena",
+"Ponovljen UZV srca",
+"Perfuzija udova"
+],
+"kw": [
+"zatajenje pumpe",
+"infarkt",
+"nizak minutni volumen",
+"hladan i mokar",
+"inotropi"
+],
+"ref": "ACC/AHA 2025 ACS, ESC 2021 Heart Failure"
+},
+{
+"id": "041",
+"sp": "shock",
+"t": "Hemoragijski šok i masivna transfuzija",
+"s": "Krvarenje uz hipotenziju ili indeks šoka ≥ 1",
+"sev": "max",
+"k": [
+[
+"1:1:1",
+"plazma, trombociti, eritrociti"
+],
+[
+"< 3 h",
+"traneksamična kiselina od ozljede"
+],
+[
+"Sistolički 80-90",
+"do kontrole, ako nema ozljede glave"
+]
+],
+"ask": [
+"Križna proba, KKS, INR, fibrinogen, TEG ili ROTEM",
+"ABS, laktat, ionizirani kalcij, K⁺",
+"FAST, RTG toraksa i zdjelice",
+"Test na trudnoću",
+"Antikoagulans ili antiagregacijski lijek?"
+],
+"pearl": "Prvi hemoglobin može biti normalan: vjeruj laktatu i indeksu šoka.",
+"steps": [
+{
+"h": "Zaustavi krvarenje",
+"d": [
+"Izravan pritisak, podvez, zdjelični pojas"
+],
+"n": "Zatim operacija, endoskopija ili embolizacija."
+},
+{
+"h": "Aktiviraj masivnu transfuziju",
+"d": [
+"Eritrociti O · 2-4 doze i.v.",
+"Plazma i trombociti · 1:1:1"
+],
+"n": "O-negativna kod žena u generativnoj dobi. Koristi grijač. Što manje kristaloida."
+},
+{
+"h": "Trauma ili nakon poroda < 3 h",
+"d": [
+"Traneksamična kiselina · 1 g i.v. kroz 10 min"
+],
+"n": "U 100 ml fiziološke. Trauma: zatim 1 g kroz 8 h. Ne kod GI krvarenja."
+},
+{
+"h": "Kalcij na svake 4 doze",
+"d": [
+"Kalcijev glukonat 10 % · 30 ml i.v.",
+"ili Kalcijev klorid 10 % · 10 ml i.v."
+],
+"n": "Kroz 5-10 min. Ionizirani Ca²⁺ ≥ 1,1 mmol/L."
+},
+{
+"h": "Fibrinogen < 150 mg/dL (1,5 g/L)",
+"d": [
+"Koncentrat fibrinogena · 3-4 g i.v.",
+"ili Krioprecipitat · 10 doza i.v."
+],
+"n": "Nakon poroda: < 200 mg/dL."
+},
+{
+"h": "Na antikoagulansima",
+"d": [
+"Varfarin: 4F-PCC · 25-50 IJ/kg + vitamin K · 10 mg i.v."
+],
+"n": "Nema PCC-a: plazma 15 ml/kg. DOAK: antidot ili PCC 50 IJ/kg."
+}
+],
+"warn": [
+"Litre fiziološke: dilucija, acidoza, hipotermija",
+"Permisivna hipotenzija kod ozljede glave: drži sistolički ≥ 110",
+"CT s nestabilnim pacijentom",
+"Zaboraviti kalcij"
+],
+"call": [
+"Kod aktivacije → kirurg, transfuzija, JIL, intervencijski radiolog"
+],
+"out": [
+"Temperatura > 36 °C",
+"Hemoglobin 7-9 g/dL, trombociti > 50.000",
+"Ca²⁺ i K⁺ svakih 30-60 min",
+"Laktat pada"
+],
+"kw": [
+"krvarenje",
+"trauma",
+"transfuzija krvi",
+"traneksamična kiselina",
+"indeks šoka"
+],
+"ref": "European Trauma Bleeding Guideline 2023, ATLS 10th edition, WHO 2017 PPH"
+},
+{
+"id": "042",
+"sp": "shock",
+"t": "Hipovolemijski šok, nehemoragijski",
+"s": "Povraćanje, proljev, opekline, poliurija, treći prostor",
+"sev": "high",
+"k": [
+[
+"500-1000 ml",
+"prvi bolus"
+],
+[
+"≥ 0,5 ml/kg/h",
+"ciljna diureza"
+],
+[
+"100 ml/kg",
+"teška dehidracija, prva 3 h"
+]
+],
+"ask": [
+"Elektroliti, kreatinin, ureja, glukoza, ketoni",
+"ABS, laktat",
+"KKS: visok hematokrit",
+"EKG: promjene zbog K⁺",
+"UZV: kolabirana donja šuplja vena, bez slobodne tekućine"
+],
+"pearl": "Prividna dehidracija uz bol u trbuhu može biti pankreatitis, opstrukcija ili ketoacidoza: nađi uzrok.",
+"steps": [
+{
+"h": "Dva široka venska puta",
+"d": [
+"Balansirani kristaloid · 500-1000 ml i.v. kroz 15-30 min"
+],
+"n": "Ponavljaj do oporavka pulsa, tlaka i kapilarnog punjenja. Stariji, zatajenje srca ili bubrega: po 250 ml."
+},
+{
+"h": "Proljev poput kolere uz šok",
+"d": [
+"Ringerov laktat · 30 ml/kg i.v. kroz 30 min",
+"zatim 70 ml/kg kroz 2,5 h"
+],
+"n": "Počni oralnu rehidraciju čim pacijent može piti."
+},
+{
+"h": "Kalij kad mokri",
+"d": [
+"Kalijev klorid · 10 mEq/h i.v."
+],
+"n": "20 mEq u 500 ml. Nikad kao bolus."
+},
+{
+"h": "Zaustavi gubitke",
+"d": [
+"Ondansetron · 4 mg i.v. kroz 2-5 min"
+],
+"n": "Provjeri QTc. Inzulin kod ketoacidoze."
+},
+{
+"h": "MAP < 65 unatoč 30 ml/kg",
+"d": [
+"Noradrenalin · 0,05-0,1 mcg/kg/min i.v."
+],
+"n": "8 mg u 250 ml glukoze 5 %. Razmisli ponovno: sepsa, krvarenje, adrenalna kriza (hidrokortizon 100 mg i.v.)."
+}
+],
+"warn": [
+"Glukoza 5 % za nadoknadu volumena: ne ostaje u žilama",
+"Korigirati Na⁺ brže od 8-10 mEq/L u 24 h",
+"Kalij prije diureze ili nalaza K⁺",
+"Pretpostaviti gastroenteritis kod starijeg s boli u trbuhu"
+],
+"call": [
+"Šok nakon 30 ml/kg, K⁺ < 2,5 ili > 6 mEq/L, ili anurija → JIL"
+],
+"out": [
+"Ortostatski tlak normalan",
+"Mokrio",
+"Elektroliti ponovljeni za 4-6 h",
+"Podnosi tekućinu na usta"
+],
+"kw": [
+"dehidracija",
+"proljev",
+"povraćanje",
+"suhe sluznice",
+"kolera"
+],
+"ref": "WHO Treatment of Diarrhoea 2005, ESICM 2025 Shock"
+},
+{
+"id": "043",
+"sp": "shock",
+"t": "Brza intubacija u slijedu (RSI)",
+"s": "Hitni dišni put uz pun želudac",
+"sev": "max",
+"k": [
+[
+"3-5 min",
+"preoksigenacija"
+],
+[
+"1,2 mg/kg",
+"rokuronij"
+],
+[
+"2 pokušaja",
+"zatim supraglotično ili vrat"
+]
+],
+"ask": [
+"Otežan dišni put? LEMON, vrat označen",
+"Tlak: nadoknadi prije indukcije",
+"K⁺, dijaliza, opekline, paraliza: bez suksametonija",
+"Aspirator, bougie, dva laringoskopa, kapnograf"
+],
+"pearl": "Vazopresor spreman prije hipnotika. Šok: pola hipnotika, puna doza relaksansa.",
+"steps": [
+{
+"h": "Preoksigeniraj, uzglavlje 20-30°",
+"d": [
+"Maska s rezervoarom na maksimalnom protoku + nosna kanila 15 L/min"
+],
+"n": "SpO₂ < 93 %: NIV ili samošireći balon s PEEP-om."
+},
+{
+"h": "Tlak nizak ili graničan",
+"d": [
+"Noradrenalin · 0,05-0,1 mcg/kg/min i.v.",
+"ili Fenilefrin · 100 mcg i.v."
+],
+"n": "Fenilefrin 100 mcg/ml, svakih 2-5 min."
+},
+{
+"h": "Hipnotik: odaberi jedan",
+"d": [
+"Ketamin · 1-2 mg/kg i.v.",
+"ili Etomidat · 0,3 mg/kg i.v.",
+"ili Propofol · 1,5-2 mg/kg i.v."
+],
+"n": "Šok: ketamin 0,5-1 ili etomidat 0,15 mg/kg; bez propofola."
+},
+{
+"h": "Odmah zatim: relaksans",
+"d": [
+"Rokuronij · 1,2 mg/kg i.v.",
+"ili Suksametonij · 1-1,5 mg/kg i.v."
+],
+"n": "Čekaj 60 s. Šok: rokuronij 1,2-1,6 mg/kg."
+},
+{
+"h": "Intubiraj, potvrdi",
+"d": [],
+"n": "Valna kapnografija. Dubina 21 cm žene, 23 cm muškarci."
+},
+{
+"h": "Ne uspije",
+"d": [
+"Supraglotično pomagalo, zatim krikotireotomija skalpelom"
+],
+"n": "Ako se oksigenacija ne može održati."
+}
+],
+"warn": [
+"Suksametonij kod hiperkalijemije, miopatije, maligne hipertermije, ili opeklina, nagnječenja ili denervacije > 24-72 h",
+"Nema krivulje = nije u traheji",
+"Treći i četvrti pokušaj istog operatera",
+"Budan, a paraliziran: rokuronij traje dulje od ketamina"
+],
+"call": [
+"Očekivan otežan dišni put → anesteziolog prije prvog lijeka",
+"Ne možeš oksigenirati → krikotireotomija, ne čekaj"
+],
+"out": [
+"Kapnografska krivulja",
+"Tlak svake 2 min",
+"Sedacija započeta unutar 10 min",
+"RTG: tubus i pluća"
+],
+"kw": [
+"RSI, brza intubacija u slijedu",
+"dišni put",
+"intubacija",
+"ketamin",
+"rokuronij"
+],
+"ref": "SCCM 2023 RSI, DAS 2015"
+},
+{
+"id": "044",
+"sp": "shock",
+"t": "Sedacija i postavke nakon intubacije",
+"s": "Tubus je unutra: sljedećih 30 minuta",
+"sev": "high",
+"k": [
+[
+"6-8 ml/kg",
+"predviđene tjelesne mase"
+],
+[
+"≤ 30 cmH₂O",
+"plato tlak"
+],
+[
+"Prvo bol",
+"zatim sedacija"
+]
+],
+"ask": [
+"Valna kapnografija, kontinuirano",
+"ABS 20-30 min poslije",
+"RTG: vrh 3-5 cm iznad karine",
+"Plato tlak, auto-PEEP",
+"Cuff 20-30 cmH₂O"
+],
+"pearl": "Predviđena masa (kg) = 50 (muškarci) ili 45,5 (žene) + 0,91 × (visina u cm - 152,4).",
+"steps": [
+{
+"h": "Prvo analgezija",
+"d": [
+"Fentanil · 50-100 mcg i.v., zatim 25-200 mcg/h"
+],
+"n": "1000 mcg u 100 ml NaCl 0,9 % (10 mcg/ml): 2,5-20 ml/h."
+},
+{
+"h": "Sedacija, tlak stabilan",
+"d": [
+"Propofol · 5-50 mcg/kg/min i.v."
+],
+"n": "10 mg/ml, spremno za primjenu. 0,3-3 mg/kg/h."
+},
+{
+"h": "Hipotenzija",
+"d": [
+"Ketamin · 0,5-1 mg/kg/h i.v.",
+"ili Midazolam · 1-2 mg i.v., zatim 0,02-0,1 mg/kg/h"
+],
+"n": "Ketamin 500 mg u 250 ml (2 mg/ml). Midazolam 50 mg u 50 ml (1 mg/ml)."
+},
+{
+"h": "Standardne postavke",
+"d": [],
+"n": "VT 6-8 ml/kg, frekvencija 14-18, PEEP 5, FiO₂ 1,0 pa snizuj do SpO₂ 92-96 %."
+},
+{
+"h": "Astma ili KOPB",
+"d": [],
+"n": "Frekvencija 6-10, dug ekspirij, PEEP 0-5."
+},
+{
+"h": "Metabolička acidoza",
+"d": [],
+"n": "Frekvencija 24-30: kao prethodna vlastita ventilacija. ARDS: VT 6 ml/kg, viši PEEP."
+}
+],
+"warn": [
+"Paraliziran bez sedacije",
+"Respiracijski volumen prema stvarnoj masi kod pretilosti",
+"Normalna frekvencija kod teške acidoze: zastoj",
+"Nagla desaturacija: DOPE = pomaknut tubus, opstrukcija, pneumotoraks, oprema"
+],
+"call": [
+"Svaki slučaj → JIL",
+"Plato > 30 ili PaO₂/FiO₂ < 150 → intenzivist, potrbušni položaj"
+],
+"out": [
+"Upisan ciljni RASS",
+"Uzglavlje 30°, želučana sonda",
+"Upisana dubina tubusa",
+"Ponovljen ABS"
+],
+"kw": [
+"mehanička ventilacija",
+"respirator",
+"sedacija",
+"propofol",
+"fentanil"
+],
+"ref": "SCCM PADIS 2018, ATS/ESICM/SCCM 2017 ARDS"
+},
+{
+"id": "045",
+"sp": "shock",
+"t": "Proceduralna sedacija",
+"s": "Bolan postupak na hitnoj, uz spontano disanje",
+"sev": "mod",
+"k": [
+[
+"2 osobe",
+"operater + nadzor sedacije"
+],
+[
+"Kapnografija",
+"prvi otkriva apneju"
+],
+[
+"Pola doze",
+"kod starijih ili krhkih"
+]
+],
+"ask": [
+"Dišni put, alergije, zadnji obrok, ranija anestezija",
+"ASA status, bolest srca i pluća, apneja u snu",
+"Pristanak",
+"Balon s maskom, aspirator i antidoti spremni"
+],
+"pearl": "Ne odgađaj hitne postupke zbog natašte: odvagni rizik od aspiracije.",
+"steps": [
+{
+"h": "Priprema",
+"d": [
+"Kisik · 2-4 L/min nosnom kanilom"
+],
+"n": "EKG, SpO₂, ETCO₂, tlak svakih 5 min."
+},
+{
+"h": "Bolno: prijelom, luksacija",
+"d": [
+"Ketamin · 1 mg/kg i.v. kroz 1-2 min"
+],
+"n": "Ponovi 0,5 mg/kg nakon 5-10 min. I.m.: 4 mg/kg. Povraćanje: ondansetron 4 mg i.v."
+},
+{
+"h": "Kratko, uz mišićnu relaksaciju",
+"d": [
+"Fentanil · 0,5-1 mcg/kg sporo i.v.",
+"zatim Propofol · 0,5-1 mg/kg i.v."
+],
+"n": "Propofol 0,5 mg/kg svake 3 min po potrebi."
+},
+{
+"h": "Kardioverzija",
+"d": [
+"Etomidat · 0,1-0,15 mg/kg i.v.",
+"ili Midazolam · 1-2 mg i.v."
+],
+"n": "Midazolam: svakih 2-3 min, uobičajeno maks. 5 mg; puni učinak za 3-5 min."
+},
+{
+"h": "Apneja",
+"d": [
+"Nalokson · 0,1 mg i.v. svakih 2-3 min",
+"Flumazenil · 0,2 mg i.v. kroz 15 s"
+],
+"n": "Prvo podizanje čeljusti, stimulacija, balon s maskom. Flumazenil svaku 1 min, maks. 1 mg; ne kod kroničnih korisnika benzodiazepina."
+}
+],
+"warn": [
+"Operater koji istodobno nadzire sedaciju",
+"Dodavati doze prije nego prva dosegne vrhunac",
+"Propofol kod hipotenzije",
+"Otići kad bol prestane: apneja dolazi nakon postupka"
+],
+"call": [
+"ASA ≥ III, otežan dišni put ili teška apneja u snu → anesteziolog",
+"Laringospazam koji ne popušta na CPAP i podizanje čeljusti → odmah pomoć za dišni put"
+],
+"out": [
+"Budan, govor i vitalni znakovi kao prije",
+"SpO₂ na zraku kao prije",
+"Hoda sigurno, uz pratnju",
+"Bez vožnje 24 h"
+],
+"kw": [
+"svjesna sedacija",
+"repozicija",
+"kardioverzija",
+"ketamin",
+"propofol"
+],
+"ref": "ACEP 2018 Unscheduled Procedural Sedation, ASA 2018"
+},
+{
+"id": "046",
+"sp": "shock",
+"t": "Angioedem bez urtikarije",
+"s": "Oteklina usana, jezika ili larinksa, bez svrbeža i urtika",
+"sev": "max",
+"k": [
+[
+"Bez urtika",
+"pomisli na bradikinin"
+],
+[
+"ACE inhibitor",
+"najčešći lijek uzročnik"
+],
+[
+"30 mg s.c.",
+"ikatibant kod hereditarnog napadaja"
+]
+],
+"ask": [
+"ACE inhibitor, sakubitril, gliptin, alteplaza?",
+"Obiteljska anamneza, raniji napadaji, bol u trbuhu",
+"Glas, slinjenje, stridor, jezik: fleksibilna laringoskopija",
+"C4 (nizak kod hereditarnog); triptaza kod dvojbe"
+],
+"pearl": "Izostanak odgovora na adrenalin, antihistaminik i kortikosteroid sam po sebi upućuje na bradikinin.",
+"steps": [
+{
+"h": "Prvo dišni put",
+"d": [],
+"n": "Promjena glasa, slinjenje ili stridor: fiberoptička intubacija u budnom stanju, vrat pripremljen za krikotireotomiju."
+},
+{
+"h": "Anafilaksija nije isključena",
+"d": [
+"Adrenalin · 0,5 mg i.m. u bedro"
+],
+"n": "0,5 ml otopine 1 mg/ml. Kod dvojbe ga nikad ne uskrati."
+},
+{
+"h": "Hereditarni: odaberi jedan",
+"d": [
+"Koncentrat C1-inhibitora · 20 IJ/kg sporo i.v.",
+"ili Ikatibant · 30 mg s.c. u abdomen"
+],
+"n": "Ikatibant: ponovi svakih 6 h, maks. 3 doze/24 h. Trudnoća: C1-inhibitor."
+},
+{
+"h": "Nema nijednog",
+"d": [
+"Svježe smrznuta plazma · 2 doze i.v."
+],
+"n": "Oko 10-15 ml/kg. Rijetko može pogoršati oteklinu: dišni put spreman."
+},
+{
+"h": "ACE inhibitor",
+"d": [
+"Prekini ga doživotno"
+],
+"n": "Potporno. Ikatibant nije pokazao dosljednu korist. Slabi dokazi: traneksamična kiselina 1 g i.v. kroz 10 min."
+}
+],
+"warn": [
+"Vjerovati antihistaminicima i kortikosteroidima: ovdje ne djeluju",
+"Poslati kući s oteklinom jezika ili larinksa",
+"Prijeći na drugi ACE inhibitor ili sakubitril-valsartan",
+"Ponavljati pokušaje intubacije naslijepo"
+],
+"call": [
+"Jezik, dno usne šupljine ili larinks → anesteziolog, ORL, JIL",
+"Hereditarni → alergolog ili imunolog"
+],
+"out": [
+"Promatraj do jasnog povlačenja, ≥ 6-12 h",
+"ACE inhibitor upisan kao alergija",
+"Poslan C4",
+"Ponovljena laringoskopija ako se glas promijeni"
+],
+"kw": [
+"otečen jezik",
+"otečena usna",
+"bradikinin",
+"hereditarni angioedem",
+"enalapril"
+],
+"ref": "WAO/EAACI 2021 Hereditary Angioedema"
+}
+]

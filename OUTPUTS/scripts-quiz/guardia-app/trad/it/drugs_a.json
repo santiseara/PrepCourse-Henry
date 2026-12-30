@@ -1,0 +1,1195 @@
+[
+{
+"id": "d001",
+"n": "Adrenalina",
+"alt": "Epinefrina",
+"c": "resus",
+"amp": "Fiala 1 mg/1 ml (1 mg/ml)",
+"use": "Arresto cardiaco, anafilassi, shock",
+"dose": [
+"Arresto cardiaco: 1 mg EV ogni 3-5 min",
+"Anafilassi: 0,5 mg IM nella faccia anterolaterale della coscia, ripetere ogni 5 min",
+"Shock o anafilassi refrattaria: 0,05-1 mcg/kg/min in infusione EV"
+],
+"dil": "Infusione: 4 mg in glucosata 5%, volume finale 250 ml (16 mcg/ml)",
+"rate": "0,05-1 mcg/kg/min",
+"max": "Titolare in base all'effetto",
+"warn": "Nell'anafilassi con polso la prima dose è IM. Un bolo EV da 1 mg in un paziente con polso può uccidere."
+},
+{
+"id": "d002",
+"n": "Noradrenalina",
+"alt": "Norepinefrina",
+"c": "resus",
+"amp": "Fiala 4 mg/4 ml (1 mg/ml)",
+"use": "Shock settico, vasoplegico e cardiogeno",
+"dose": [
+"Iniziare con 0,05-0,1 mcg/kg/min EV",
+"Titolare ogni 2-5 min fino a PAM ≥ 65 mmHg"
+],
+"dil": "Infusione: 8 mg in glucosata 5%, volume finale 250 ml (32 mcg/ml)",
+"rate": "0,05-1 mcg/kg/min",
+"max": "Titolare in base all'effetto",
+"warn": "Controllare se l'etichetta indica base o tartrato: 2 mg di tartrato = 1 mg di base. Si può iniziare da una buona vena periferica, sorvegliando lo stravaso."
+},
+{
+"id": "d003",
+"n": "Vasopressina",
+"alt": "Argipressina",
+"c": "resus",
+"amp": "Fiala 20 UI/1 ml",
+"use": "Shock settico non controllato con noradrenalina",
+"dose": [
+"Aggiungere 0,03 UI/min EV quando la noradrenalina arriva a 0,25-0,5 mcg/kg/min"
+],
+"dil": "Infusione: 20 UI in fisiologica 0,9%, volume finale 100 ml (0,2 UI/ml)",
+"rate": "0,01-0,04 UI/min, dose fissa",
+"max": "0,04 UI/min",
+"warn": "Non va pro kg. Dosi maggiori causano ischemia coronarica, digitale e mesenterica."
+},
+{
+"id": "d004",
+"n": "Dopamina",
+"alt": "",
+"c": "resus",
+"amp": "Fiala 200 mg/5 ml (40 mg/ml)",
+"use": "Bradicardia con ipotensione; vasopressore di seconda linea",
+"dose": [
+"Bradicardia o shock: 5-20 mcg/kg/min EV, titolare"
+],
+"dil": "Infusione: 400 mg in glucosata 5%, volume finale 250 ml (1,6 mg/ml)",
+"rate": "5-20 mcg/kg/min",
+"max": "20 mcg/kg/min",
+"warn": "Più aritmie della noradrenalina. A basse dosi non protegge il rene."
+},
+{
+"id": "d005",
+"n": "Dobutamina",
+"alt": "",
+"c": "resus",
+"amp": "Flaconcino 250 mg/20 ml (12,5 mg/ml)",
+"use": "Shock cardiogeno, bassa portata cardiaca",
+"dose": [
+"Iniziare con 2-5 mcg/kg/min EV, titolare ogni 10 min"
+],
+"dil": "Infusione: 250 mg in glucosata 5%, volume finale 250 ml (1 mg/ml)",
+"rate": "2-20 mcg/kg/min",
+"max": "20 mcg/kg/min",
+"warn": "Vasodilata: se PAS < 90 mmHg iniziare prima la noradrenalina. Tachicardia e aritmie."
+},
+{
+"id": "d006",
+"n": "Milrinone",
+"alt": "",
+"c": "resus",
+"amp": "Fiala 10 mg/10 ml (1 mg/ml)",
+"use": "Bassa portata cardiaca, soprattutto in terapia con betabloccanti",
+"dose": [
+"0,375-0,75 mcg/kg/min EV, di norma senza dose di carico",
+"Insufficienza renale grave: iniziare con 0,2 mcg/kg/min"
+],
+"dil": "Infusione: 20 mg (20 ml) + 80 ml di glucosata 5%, volume finale 100 ml (0,2 mg/ml)",
+"rate": "0,375-0,75 mcg/kg/min",
+"max": "0,75 mcg/kg/min",
+"warn": "Ipotensione e aritmie. Si accumula nell'insufficienza renale e l'effetto dura ore."
+},
+{
+"id": "d007",
+"n": "Levosimendan",
+"alt": "",
+"c": "resus",
+"amp": "Flaconcino 12,5 mg/5 ml (2,5 mg/ml)",
+"use": "Scompenso cardiaco acuto a bassa portata",
+"dose": [
+"0,1 mcg/kg/min EV per 24 h",
+"Se ipotensione: 0,05 mcg/kg/min"
+],
+"dil": "Infusione: 12,5 mg in glucosata 5%, volume finale 250 ml (50 mcg/ml)",
+"rate": "0,05-0,2 mcg/kg/min",
+"max": "0,2 mcg/kg/min per 24 h",
+"warn": "Evitare se ipotensione grave o ClCr < 30 ml/min. In PS omettere la dose di carico. L'effetto dura giorni."
+},
+{
+"id": "d008",
+"n": "Isoprenalina",
+"alt": "Isoproterenolo",
+"c": "resus",
+"amp": "Fiala 0,2 mg/1 ml",
+"use": "Bradicardia o blocco AV refrattari all'atropina; torsione di punta pausa-dipendente",
+"dose": [
+"2-10 mcg/min EV, titolare in base alla frequenza cardiaca"
+],
+"dil": "Infusione: 1 mg in glucosata 5%, volume finale 250 ml (4 mcg/ml)",
+"rate": "2-10 mcg/min",
+"max": "10 mcg/min (in ambito specialistico fino a 20 mcg/min)",
+"warn": "Aumenta il consumo miocardico di ossigeno: evitare nell'ischemia acuta. Controindicata nel QT lungo congenito."
+},
+{
+"id": "d009",
+"n": "Fenilefrina",
+"alt": "",
+"c": "resus",
+"amp": "Fiala 10 mg/1 ml",
+"use": "Ipotensione da anestesia o vasodilatazione, ponte alla noradrenalina",
+"dose": [
+"Bolo: 50-200 mcg EV ogni 2-5 min",
+"Infusione: 10-200 mcg/min EV"
+],
+"dil": "10 mg in fisiologica 0,9%, volume finale 100 ml (100 mcg/ml), per bolo o infusione",
+"rate": "Bolo in 20-30 s. Infusione 10-200 mcg/min",
+"max": "200 mcg/min",
+"warn": "La fiala contiene 100 volte la dose del bolo: mai somministrarla non diluita. Bradicardia riflessa."
+},
+{
+"id": "d010",
+"n": "Atropina",
+"alt": "",
+"c": "resus",
+"amp": "Fiala 1 mg/1 ml (anche 0,5 mg/1 ml)",
+"use": "Bradicardia sintomatica, intossicazione da organofosforici",
+"dose": [
+"Bradicardia: 1 mg EV ogni 3-5 min",
+"Organofosforici: 1-3 mg EV, raddoppiare la dose ogni 5 min finché il torace è libero da secrezioni"
+],
+"dil": "Non diluita",
+"rate": "Bolo EV rapido",
+"max": "3 mg nella bradicardia; nessun massimo negli organofosforici",
+"warn": "Inutile nel blocco infranodale e nel cuore trapiantato: passare al pacing. Dosi < 0,5 mg possono rallentare ancora di più il cuore."
+},
+{
+"id": "d011",
+"n": "Sodio bicarbonato",
+"alt": "",
+"c": "resus",
+"amp": "Flaconcino 8,4% 50 ml (50 mEq, 1 mEq/ml)",
+"use": "Intossicazione da triciclici con QRS largo, iperkaliemia con acidosi, acidosi metabolica grave",
+"dose": [
+"Intossicazione da triciclici: 1-2 mEq/kg EV in bolo, ripetere fino a QRS < 100 ms o pH 7,50-7,55",
+"pH ≤ 7,20 con danno renale acuto: 60-125 mEq EV in 30 min, ripetere in base all'EGA"
+],
+"dil": "Bolo: non diluito. Nell'acidosi: diluire 1:1 con acqua per preparazioni iniettabili (4,2%). Infusione: 150 mEq (150 ml) + 850 ml di glucosata 5%, volume finale 1 litro (150 mEq/L)",
+"rate": "Bolo in 1-5 min. Infusione 150-250 ml/h",
+"max": "Sospendere a pH 7,55",
+"warn": "Ipokaliemia, ipocalcemia, sovraccarico di sodio. Mai nella stessa linea di calcio o catecolamine. Richiede una ventilazione adeguata."
+},
+{
+"id": "d012",
+"n": "Amiodarone",
+"alt": "",
+"c": "cardio",
+"amp": "Fiala 150 mg/3 ml (50 mg/ml)",
+"use": "FV o TV senza polso, TV stabile, fibrillazione atriale nello scompenso cardiaco",
+"dose": [
+"Arresto cardiaco: 300 mg EV in bolo dopo il 3º shock, poi 150 mg dopo il 5º",
+"Aritmia stabile: 150 mg EV in 10 min, ripetibile, poi 1 mg/min per 6 h, poi 0,5 mg/min per 18 h"
+],
+"dil": "Carico: 150 mg in 100 ml di glucosata 5%. Infusione: 900 mg in glucosata 5%, volume finale 500 ml (1,8 mg/ml)",
+"rate": "Carico in 10 min o più. Poi 1 mg/min, poi 0,5 mg/min",
+"max": "2,2 g in 24 h",
+"warn": "Solo in glucosata 5%. Controindicato nella fibrillazione atriale preeccitata e nella torsione di punta. Ipotensione se rapido. Flebite: accesso centrale se prolungato."
+},
+{
+"id": "d013",
+"n": "Adenosina",
+"alt": "",
+"c": "cardio",
+"amp": "Flaconcino 6 mg/2 ml (3 mg/ml)",
+"use": "Tachicardia sopraventricolare regolare a QRS stretto",
+"dose": [
+"6 mg EV in bolo rapido",
+"Se nessuna risposta in 1-2 min: 12 mg, ripetibile 12 mg una volta"
+],
+"dil": "Non diluita, seguita subito da un flush di 20 ml di fisiologica 0,9%",
+"rate": "Bolo in 1-2 s in una grossa vena prossimale",
+"max": "12 mg per dose (18 mg in alcune linee guida)",
+"warn": "Controindicata nell'asma grave e nella tachicardia irregolare a QRS largo. Iniziare con 3 mg se dipiridamolo, carbamazepina, trapianto di cuore o accesso centrale."
+},
+{
+"id": "d014",
+"n": "Lidocaina",
+"alt": "Xilocaina",
+"c": "cardio",
+"amp": "Fiala 2% (20 mg/ml), senza conservanti",
+"use": "FV o TV senza polso, tachicardia ventricolare stabile, anestesia locale",
+"dose": [
+"Arresto cardiaco: 1-1,5 mg/kg EV, poi 0,5-0,75 mg/kg ogni 5-10 min",
+"TV stabile: 1-1,5 mg/kg EV in 2-3 min, poi 1-4 mg/min",
+"Locale: fino a 4,5 mg/kg da sola, 7 mg/kg con adrenalina"
+],
+"dil": "Bolo: non diluita. Infusione: 1 g in glucosata 5%, volume finale 250 ml (4 mg/ml)",
+"rate": "1-4 mg/min",
+"max": "3 mg/kg EV come totale dei boli; locale 300 mg da sola, 500 mg con adrenalina",
+"warn": "Mai EV la formulazione con adrenalina. Parestesie periorali, sonnolenza o convulsioni → sospendere: tossicità."
+},
+{
+"id": "d015",
+"n": "Procainamide",
+"alt": "",
+"c": "cardio",
+"amp": "Flaconcino 1 g/10 ml (100 mg/ml)",
+"use": "TV monomorfa stabile, fibrillazione atriale preeccitata",
+"dose": [
+"10-17 mg/kg EV a 20-50 mg/min",
+"Poi 1-4 mg/min"
+],
+"dil": "1 g in fisiologica 0,9%, volume finale 100 ml (10 mg/ml)",
+"rate": "20-50 mg/min (2-5 ml/min)",
+"max": "17 mg/kg",
+"warn": "Sospendere se il QRS si allarga > 50%, se ipotensione o se l'aritmia cessa. Evitare nel QT lungo e nello scompenso cardiaco."
+},
+{
+"id": "d016",
+"n": "Digossina",
+"alt": "",
+"c": "cardio",
+"amp": "Fiala 0,5 mg/2 ml (0,25 mg/ml)",
+"use": "Fibrillazione atriale a risposta rapida con scompenso cardiaco o pressione bassa",
+"dose": [
+"0,5 mg EV, poi 0,25 mg EV ogni 6 h",
+"Anziano o insufficienza renale: dimezzare la dose"
+],
+"dil": "0,5 mg in 50 ml di fisiologica 0,9%",
+"rate": "In 15-30 min",
+"max": "1,5 mg in 24 h",
+"warn": "Correggere prima K⁺ e Mg²⁺. L'effetto richiede ore. Controindicata nella fibrillazione atriale preeccitata."
+},
+{
+"id": "d017",
+"n": "Metoprololo",
+"alt": "",
+"c": "cardio",
+"amp": "Fiala 5 mg/5 ml (1 mg/ml)",
+"use": "Fibrillazione o flutter atriale, tachicardia sopraventricolare",
+"dose": [
+"2,5-5 mg EV in 2 min, ripetere ogni 5 min"
+],
+"dil": "Non diluita",
+"rate": "Ogni 5 mg in 2-5 min",
+"max": "15 mg EV",
+"warn": "Evitare in scompenso cardiaco, asma, blocco AV, shock o fibrillazione atriale preeccitata. Non associare a verapamil o diltiazem EV."
+},
+{
+"id": "d018",
+"n": "Esmololo",
+"alt": "",
+"c": "cardio",
+"amp": "Flaconcino 100 mg/10 ml (10 mg/ml); sacca 2500 mg/250 ml",
+"use": "Dissezione aortica, tachicardia sopraventricolare, emergenza ipertensiva",
+"dose": [
+"Carico: 500 mcg/kg EV in 1 min",
+"Poi 50 mcg/kg/min, aumentare di 50 ogni 4-5 min"
+],
+"dil": "Infusione: 2500 mg in 250 ml, sacca pronta all'uso (10 mg/ml)",
+"rate": "50-300 mcg/kg/min",
+"max": "200 mcg/kg/min per il controllo della frequenza, 300 mcg/kg/min per l'ipertensione",
+"warn": "Nella dissezione darlo prima di qualsiasi vasodilatatore. L'ipotensione si risolve 10-30 min dopo la sospensione. Se non disponibile, labetalolo."
+},
+{
+"id": "d019",
+"n": "Propranololo",
+"alt": "",
+"c": "cardio",
+"amp": "Fiala 1 mg/1 ml; compressa 40 mg",
+"use": "Tempesta tiroidea, tachicardia tireotossica",
+"dose": [
+"Tempesta tiroidea: 60-80 mg per os ogni 4-6 h",
+"Se via orale impossibile: 0,5-1 mg EV lento, ripetere ogni 5 min se necessario"
+],
+"dil": "Non diluita",
+"rate": "EV non oltre 1 mg/min",
+"max": "EV 3 mg inizialmente, con monitoraggio ECG",
+"warn": "Controindicato nell'asma. Nello scompenso a bassa portata usare invece esmololo in rianimazione."
+},
+{
+"id": "d020",
+"n": "Diltiazem",
+"alt": "",
+"c": "cardio",
+"amp": "Flaconcino 25 mg/5 ml (5 mg/ml)",
+"use": "Fibrillazione o flutter atriale, tachicardia sopraventricolare",
+"dose": [
+"0,25 mg/kg EV in 2 min",
+"Dopo 15 min se necessario: 0,35 mg/kg EV in 2 min",
+"Poi 5-15 mg/h"
+],
+"dil": "Bolo: non diluito. Infusione: 125 mg (25 ml) + 100 ml di glucosata 5%, volume finale 125 ml (1 mg/ml)",
+"rate": "5-15 mg/h",
+"max": "15 mg/h, fino a 24 h",
+"warn": "Controindicato se frazione di eiezione ridotta, FA preeccitata e tachicardia a QRS largo. Se la forma EV non è disponibile, verapamil o metoprololo."
+},
+{
+"id": "d021",
+"n": "Verapamil",
+"alt": "",
+"c": "cardio",
+"amp": "Fiala 5 mg/2 ml (2,5 mg/ml)",
+"use": "Tachicardia sopraventricolare, fibrillazione atriale senza scompenso cardiaco",
+"dose": [
+"2,5-5 mg EV in 2 min",
+"Ripetere 5-10 mg dopo 15-30 min"
+],
+"dil": "Non diluita",
+"rate": "In 2 min; 3 min nell'anziano",
+"max": "20 mg",
+"warn": "Mai in tachicardia a QRS largo, frazione di eiezione ridotta, FA preeccitata o dopo un betabloccante EV: arresto cardiaco."
+},
+{
+"id": "d022",
+"n": "Nitroglicerina",
+"alt": "Trinitrina",
+"c": "cardio",
+"amp": "Fiala 50 mg/10 ml (5 mg/ml); 0,4 mg sublinguale",
+"use": "Edema polmonare acuto, dolore toracico ischemico, emergenza ipertensiva",
+"dose": [
+"Sublinguale: 0,4 mg ogni 5 min, fino a 3 dosi",
+"EV: iniziare con 10 mcg/min, aumentare di 5-20 mcg/min ogni 5 min"
+],
+"dil": "Infusione: 50 mg in glucosata 5%, volume finale 250 ml (200 mcg/ml)",
+"rate": "5-200 mcg/min",
+"max": "200 mcg/min",
+"warn": "Controindicata in infarto del ventricolo destro, PAS < 90 mmHg, stenosi aortica grave, sildenafil nelle ultime 24 h o tadalafil nelle ultime 48 h."
+},
+{
+"id": "d023",
+"n": "Sodio nitroprussiato",
+"alt": "",
+"c": "cardio",
+"amp": "Flaconcino 50 mg/2 ml",
+"use": "Emergenza ipertensiva quando non c'è altro",
+"dose": [
+"Iniziare con 0,3 mcg/kg/min EV, aumentare di 0,5 mcg/kg/min ogni 5 min"
+],
+"dil": "Infusione: 50 mg in glucosata 5%, volume finale 250 ml (200 mcg/ml), al riparo dalla luce",
+"rate": "0,3-5 mcg/kg/min",
+"max": "10 mcg/kg/min per non più di 10 min",
+"warn": "Proteggere dalla luce. Tossicità da cianuro con dosi alte, insufficienza renale o epatica. Evitare in ipertensione endocranica, ischemia coronarica e gravidanza."
+},
+{
+"id": "d024",
+"n": "Labetalolo",
+"alt": "",
+"c": "cardio",
+"amp": "Fiala 100 mg/20 ml (5 mg/ml)",
+"use": "Emergenza ipertensiva, ictus, preeclampsia, dissezione aortica",
+"dose": [
+"10-20 mg EV in 2 min, poi 20-80 mg ogni 10 min",
+"Oppure infusione 2 mg/min, titolare 0,5-8 mg/min"
+],
+"dil": "Bolo: non diluito. Infusione: 200 mg (40 ml) + 160 ml di glucosata 5%, volume finale 200 ml (1 mg/ml)",
+"rate": "0,5-8 mg/min",
+"max": "300 mg cumulativi",
+"warn": "Controindicato in asma, blocco AV, bradicardia, scompenso cardiaco acuto e intossicazione da cocaina. Se non disponibile, urapidil o nicardipina."
+},
+{
+"id": "d025",
+"n": "Nicardipina",
+"alt": "",
+"c": "cardio",
+"amp": "Fiala 25 mg/10 ml (2,5 mg/ml)",
+"use": "Emergenza ipertensiva, ictus, preeclampsia",
+"dose": [
+"Iniziare con 5 mg/h EV, aumentare di 2,5 mg/h ogni 5-15 min"
+],
+"dil": "Infusione: 25 mg in glucosata 5%, volume finale 250 ml (0,1 mg/ml)",
+"rate": "3-15 mg/h",
+"max": "15 mg/h",
+"warn": "Controindicata nella stenosi aortica grave. Tachicardia riflessa: nella dissezione dare prima un betabloccante. Flebite."
+},
+{
+"id": "d026",
+"n": "Urapidil",
+"alt": "",
+"c": "cardio",
+"amp": "Fiala 50 mg/10 ml (5 mg/ml)",
+"use": "Emergenza ipertensiva, ictus",
+"dose": [
+"12,5-25 mg EV in 20 s, ripetere dopo 5 min se necessario",
+"Poi mantenimento 9 mg/h (intervallo 5-40 mg/h)"
+],
+"dil": "Bolo: non diluito. Infusione: 100 mg (20 ml) + 30 ml di fisiologica 0,9%, volume finale 50 ml (2 mg/ml)",
+"rate": "5-40 mg/h",
+"max": "Concentrazione non superiore a 4 mg/ml",
+"warn": "Attendere 5 min tra i boli: ipotensione tardiva. Controindicato nella stenosi istmica dell'aorta. Non in commercio ovunque: usare labetalolo."
+},
+{
+"id": "d027",
+"n": "Idralazina",
+"alt": "",
+"c": "cardio",
+"amp": "Fiala 20 mg/1 ml",
+"use": "Ipertensione grave in gravidanza",
+"dose": [
+"5 mg EV in 2 min, poi 5-10 mg ogni 20 min"
+],
+"dil": "20 mg in fisiologica 0,9%, volume finale 20 ml (1 mg/ml)",
+"rate": "In 2 min o più",
+"max": "20 mg, poi cambiare farmaco",
+"warn": "Ipotensione imprevedibile e tardiva. Tachicardia riflessa: evitare in coronaropatia e dissezione aortica."
+},
+{
+"id": "d028",
+"n": "Fentolamina",
+"alt": "",
+"c": "cardio",
+"amp": "Flaconcino in polvere 5 mg o fiala 10 mg/1 ml",
+"use": "Crisi da feocromocitoma, ipertensione da cocaina, stravaso di vasopressori",
+"dose": [
+"Crisi: 1-5 mg EV, ripetere ogni 5-15 min",
+"Stravaso: 5-10 mg infiltrati nell'area entro 12 h"
+],
+"dil": "Crisi: diluire a 1 mg/ml con fisiologica 0,9%. Stravaso: 5-10 mg in 10 ml di fisiologica 0,9%",
+"rate": "Bolo EV in 1 min",
+"max": "15 mg per dose",
+"warn": "Tachicardia e ipotensione. Nel feocromocitoma mai un betabloccante prima dell'alfa-blocco."
+},
+{
+"id": "d029",
+"n": "Captopril",
+"alt": "",
+"c": "cardio",
+"amp": "Compressa 25 mg",
+"use": "Ipertensione grave senza danno d'organo",
+"dose": [
+"25 mg per os, ripetere dopo 1-2 h se necessario"
+],
+"dil": "Per os",
+"rate": "",
+"max": "50 mg nelle prime ore",
+"warn": "Controindicato in gravidanza, pregresso angioedema e stenosi bilaterale delle arterie renali. In PS non puntare alla pressione normale."
+},
+{
+"id": "d030",
+"n": "Amlodipina",
+"alt": "",
+"c": "cardio",
+"amp": "Compressa 5 mg; compressa 10 mg",
+"use": "Ipertensione grave senza danno d'organo, inizio o ripresa della terapia",
+"dose": [
+"5 mg per os una volta al giorno; 2,5 mg nell'anziano fragile"
+],
+"dil": "Per os",
+"rate": "",
+"max": "10 mg/die",
+"warn": "Effetto lento, in ore: non ripetere in PS aspettando un effetto rapido. Edema malleolare."
+},
+{
+"id": "d031",
+"n": "Furosemide",
+"alt": "",
+"c": "cardio",
+"amp": "Fiala 20 mg/2 ml (10 mg/ml)",
+"use": "Edema polmonare acuto, sovraccarico di volume",
+"dose": [
+"Non in terapia diuretica: 20-40 mg EV",
+"Già in diuretico dell'ansa per os: stessa dose giornaliera totale EV o fino a 2,5 volte",
+"Se scarsa risposta: raddoppiare la dose o 5-40 mg/h"
+],
+"dil": "Bolo: non diluita. Infusione: 200 mg (20 ml) + 180 ml di fisiologica 0,9%, volume finale 200 ml (1 mg/ml)",
+"rate": "EV non oltre 4 mg/min per dosi alte; infusione 5-40 mg/h",
+"max": "600 mg/die",
+"warn": "Dosi alte e rapide → ototossicità. Nell'edema polmonare ipertensivo dare prima i nitrati. Controllare K⁺ e Mg²⁺."
+},
+{
+"id": "d032",
+"n": "Ketamina",
+"alt": "",
+"c": "airway",
+"amp": "Flaconcino 500 mg/10 ml (50 mg/ml)",
+"use": "Intubazione in shock o asma, sedazione procedurale, analgesia, agitazione grave",
+"dose": [
+"Intubazione: 1-2 mg/kg EV; nello shock 0,5-1 mg/kg",
+"Sedazione procedurale: 1 mg/kg EV, poi 0,25-0,5 mg/kg",
+"Analgesia: 0,1-0,3 mg/kg EV in 10-15 min",
+"Agitazione: 4 mg/kg IM"
+],
+"dil": "Bolo: diluire a 10 mg/ml con fisiologica 0,9%. Infusione: 500 mg in fisiologica 0,9%, volume finale 250 ml (2 mg/ml)",
+"rate": "Bolo per sedazione in 1 min; analgesia in 10-15 min; infusione 0,1-2 mg/kg/h",
+"max": "IM 5 mg/kg",
+"warn": "Controllare il flaconcino: esistono 10, 50 e 100 mg/ml. Bolo rapido → apnea. Laringospasmo, reazioni al risveglio, vomito."
+},
+{
+"id": "d033",
+"n": "Etomidate",
+"alt": "",
+"c": "airway",
+"amp": "Fiala 20 mg/10 ml (2 mg/ml)",
+"use": "Intubazione nel paziente instabile",
+"dose": [
+"Intubazione: 0,3 mg/kg EV",
+"Shock: 0,15-0,2 mg/kg EV"
+],
+"dil": "Non diluita",
+"rate": "In 30-60 s",
+"max": "",
+"warn": "Solo dose singola: soppressione surrenalica. Mioclonie. Nessun effetto analgesico. Se non disponibile, ketamina."
+},
+{
+"id": "d034",
+"n": "Propofol",
+"alt": "",
+"c": "airway",
+"amp": "Fiala 200 mg/20 ml (10 mg/ml); flaconcino 1000 mg/100 ml",
+"use": "Sedazione procedurale, sedazione dopo intubazione, stato epilettico refrattario",
+"dose": [
+"Sedazione procedurale: 0,5-1 mg/kg EV, poi 0,25-0,5 mg/kg ogni 1-3 min",
+"Intubazione se stabile: 1,5-2 mg/kg EV",
+"Ventilato: 0,3-4 mg/kg/h"
+],
+"dil": "Infusione: 1000 mg in 100 ml, emulsione 1% non diluita (10 mg/ml)",
+"rate": "0,3-4 mg/kg/h",
+"max": "4 mg/kg/h per infusione prolungata",
+"warn": "Ipotensione e apnea: dimezzare la dose nell'anziano o nello shock. Nessun effetto analgesico. Eliminare il flaconcino aperto dopo 12 h."
+},
+{
+"id": "d035",
+"n": "Midazolam",
+"alt": "",
+"c": "airway",
+"amp": "Fiala 15 mg/3 ml (5 mg/ml); fiala 5 mg/5 ml (1 mg/ml)",
+"use": "Stato epilettico, sedazione, agitazione",
+"dose": [
+"Crisi convulsiva senza accesso EV: 10 mg IM (> 40 kg)",
+"Sedazione procedurale: 1-2 mg EV ogni 2-3 min",
+"Ventilato: 0,02-0,1 mg/kg/h"
+],
+"dil": "Bolo: diluire a 1 mg/ml. Infusione: 50 mg in fisiologica 0,9%, volume finale 50 ml (1 mg/ml)",
+"rate": "Bolo in 2 min; infusione 0,02-0,1 mg/kg/h",
+"max": "Circa 5 mg in totale per la sedazione; 2,5-3,5 mg se > 60 anni",
+"warn": "Due concentrazioni simili alla vista: 1 e 5 mg/ml. Depressione respiratoria, peggiore con oppioidi. Dimezzare la dose nell'anziano."
+},
+{
+"id": "d036",
+"n": "Fentanil",
+"alt": "",
+"c": "airway",
+"amp": "Fiala 500 mcg/10 ml (50 mcg/ml); fiala 100 mcg/2 ml",
+"use": "Dolore severo, sedazione procedurale, sedazione dopo intubazione",
+"dose": [
+"Dolore: 0,5-1 mcg/kg EV ogni 5-10 min",
+"Intubazione: 1-3 mcg/kg EV, 3 min prima",
+"Ventilato: 0,5-5 mcg/kg/h"
+],
+"dil": "Bolo: non diluito. Infusione: 500 mcg (10 ml) + 40 ml di fisiologica 0,9%, volume finale 50 ml (10 mcg/ml)",
+"rate": "Bolo in 1-2 min; infusione 0,5-5 mcg/kg/h",
+"max": "Titolare in base all'effetto",
+"warn": "Microgrammi, non milligrammi. Dose alta e rapida → rigidità toracica. Tenere pronti naloxone e pallone-maschera."
+},
+{
+"id": "d037",
+"n": "Succinilcolina",
+"alt": "Suxametonio",
+"c": "airway",
+"amp": "Fiala 100 mg/2 ml (50 mg/ml); flaconcino 200 mg/10 ml",
+"use": "Intubazione in sequenza rapida",
+"dose": [
+"1-1,5 mg/kg EV",
+"Se manca l'accesso EV: 3-4 mg/kg IM"
+],
+"dil": "Non diluita",
+"rate": "Bolo EV rapido",
+"max": "150 mg IM",
+"warn": "Controindicata: iperkaliemia, ustioni o schiacciamento > 24-72 h, denervazione, miopatia, ipertermia maligna. In questi casi rocuronio."
+},
+{
+"id": "d038",
+"n": "Rocuronio",
+"alt": "",
+"c": "airway",
+"amp": "Flaconcino 50 mg/5 ml (10 mg/ml)",
+"use": "Intubazione in sequenza rapida, paralisi nel paziente ventilato",
+"dose": [
+"Intubazione: 1,2 mg/kg EV (peso corporeo ideale)",
+"Ripetizione: 0,1-0,2 mg/kg EV"
+],
+"dil": "Non diluita",
+"rate": "Bolo EV rapido",
+"max": "",
+"warn": "Paralizza per 45-90 min: iniziare subito sedazione e analgesia. Un paziente paralizzato può essere sveglio."
+},
+{
+"id": "d039",
+"n": "Sugammadex",
+"alt": "",
+"c": "airway",
+"amp": "Flaconcino 200 mg/2 ml (100 mg/ml)",
+"use": "Antagonizzazione di rocuronio o vecuronio",
+"dose": [
+"Antagonizzazione immediata dopo 1,2 mg/kg di rocuronio: 16 mg/kg EV",
+"Blocco profondo: 4 mg/kg EV",
+"Blocco moderato: 2 mg/kg EV"
+],
+"dil": "Non diluita",
+"rate": "Bolo EV in 10 s",
+"max": "16 mg/kg",
+"warn": "Bradicardia e anafilassi. Non risolve una via aerea fallita. Riduce l'effetto dei contraccettivi ormonali per 7 giorni."
+},
+{
+"id": "d040",
+"n": "Dexmedetomidina",
+"alt": "",
+"c": "airway",
+"amp": "Flaconcino 200 mcg/2 ml (100 mcg/ml)",
+"use": "Sedazione leggera, agitazione durante ventilazione non invasiva",
+"dose": [
+"0,2-1,4 mcg/kg/h EV, di norma senza dose di carico"
+],
+"dil": "Infusione: 400 mcg in fisiologica 0,9%, volume finale 100 ml (4 mcg/ml)",
+"rate": "0,2-1,4 mcg/kg/h",
+"max": "1,4 mcg/kg/h",
+"warn": "Bradicardia e ipotensione. Non basta come unico sedativo nel paziente paralizzato."
+},
+{
+"id": "d041",
+"n": "Paracetamolo",
+"alt": "Acetaminofene",
+"c": "pain",
+"amp": "Flaconcino 1 g/100 ml (10 mg/ml); compressa 500 mg",
+"use": "Dolore, febbre",
+"dose": [
+"1 g EV o per os ogni 6-8 h",
+"Se < 50 kg: 15 mg/kg EV ogni 6 h"
+],
+"dil": "Pronto all'uso",
+"rate": "EV in 15 min",
+"max": "4 g/die; 3 g/die o meno se malnutrizione, consumo di alcol o epatopatia",
+"warn": "Sommare tutte le fonti, compresi antinfluenzali e associazioni. Confondendo mg e ml si sbaglia di 10 volte."
+},
+{
+"id": "d042",
+"n": "Metamizolo",
+"alt": "Dipirone",
+"c": "pain",
+"amp": "Fiala 2 g/5 ml (400 mg/ml)",
+"use": "Dolore severo, colica renale, febbre che non risponde ad altri farmaci",
+"dose": [
+"1-2 g EV o IM ogni 8 h"
+],
+"dil": "1-2 g in 100 ml di fisiologica 0,9%",
+"rate": "In 15-20 min",
+"max": "4 g/die",
+"warn": "Vietato o non in commercio in diversi Paesi: agranulocitosi. Evitare se pregressa discrasia ematica e in gravidanza. Iniezione rapida → ipotensione."
+},
+{
+"id": "d043",
+"n": "Ibuprofene",
+"alt": "",
+"c": "pain",
+"amp": "Compressa 400 mg; compressa 600 mg",
+"use": "Dolore lieve-moderato, pericardite",
+"dose": [
+"Dolore: 400 mg per os ogni 6-8 h",
+"Pericardite: 600 mg per os ogni 8 h"
+],
+"dil": "Per os",
+"rate": "",
+"max": "2,4 g/die",
+"warn": "Evitare in insufficienza renale, emorragia digestiva, terapia anticoagulante, scompenso cardiaco e gravidanza dalla settimana 20. Nella pericardite aggiungere un inibitore di pompa protonica."
+},
+{
+"id": "d044",
+"n": "Ketorolac",
+"alt": "",
+"c": "pain",
+"amp": "Fiala 30 mg/1 ml",
+"use": "Colica renale, dolore moderato-severo",
+"dose": [
+"10-15 mg EV ogni 6 h",
+"Oppure 30 mg IM in dose singola; 15 mg se ≥ 65 anni o < 50 kg"
+],
+"dil": "Non diluito o in 50 ml di fisiologica 0,9%",
+"rate": "EV in almeno 15 s",
+"max": "90 mg/die; 60 mg/die se ≥ 65 anni o < 50 kg. Non oltre 5 giorni",
+"warn": "Oltre 15 mg EV non aumenta l'analgesia. Controindicato in insufficienza renale, rischio emorragico, ulcera peptica e gravidanza."
+},
+{
+"id": "d045",
+"n": "Diclofenac",
+"alt": "",
+"c": "pain",
+"amp": "Fiala 75 mg/3 ml; compressa 50 mg",
+"use": "Colica renale, dolore muscoloscheletrico",
+"dose": [
+"75 mg IM profonda una volta, ripetibile dopo 6 h",
+"50 mg per os ogni 8-12 h"
+],
+"dil": "Non diluito, IM",
+"rate": "",
+"max": "150 mg/die",
+"warn": "Controindicato in cardiopatia ischemica, scompenso cardiaco, ictus, insufficienza renale, ulcera attiva e gravidanza dalla settimana 20. Solo iniezione glutea profonda."
+},
+{
+"id": "d046",
+"n": "Morfina",
+"alt": "",
+"c": "pain",
+"amp": "Fiala 10 mg/1 ml",
+"use": "Dolore severo",
+"dose": [
+"0,05-0,1 mg/kg EV, poi 2-3 mg ogni 5-10 min fino a sollievo",
+"Anziano o fragile: 1-2 mg EV per dose"
+],
+"dil": "10 mg in fisiologica 0,9%, volume finale 10 ml (1 mg/ml)",
+"rate": "In 2-5 min",
+"max": "Titolare in base all'effetto",
+"warn": "Si accumula nell'insufficienza renale: usare fentanil. Ipotensione, vomito. Tenere pronto il naloxone."
+},
+{
+"id": "d047",
+"n": "Tramadolo",
+"alt": "",
+"c": "pain",
+"amp": "Fiala 100 mg/2 ml (50 mg/ml); capsula 50 mg",
+"use": "Dolore moderato",
+"dose": [
+"50-100 mg EV o per os ogni 6-8 h"
+],
+"dil": "100 mg in 100 ml di fisiologica 0,9%",
+"rate": "In 20-30 min",
+"max": "400 mg/die; 300 mg/die se > 75 anni",
+"warn": "Abbassa la soglia convulsiva. Sindrome serotoninergica con SSRI o IMAO. Ipoglicemia. Vomito se somministrato in fretta."
+},
+{
+"id": "d048",
+"n": "Joscina butilbromuro",
+"alt": "Butilscopolamina",
+"c": "pain",
+"amp": "Fiala 20 mg/1 ml",
+"use": "Spasmo biliare, intestinale o vescicale",
+"dose": [
+"20 mg EV o IM, ripetere dopo 30 min se necessario"
+],
+"dil": "Non diluito o in 50 ml di fisiologica 0,9%",
+"rate": "EV lento, in 2-5 min",
+"max": "100 mg/die",
+"warn": "Tachicardia, ritenzione urinaria, glaucoma. Cautela nel cardiopatico. Non confondere con joscina bromidrato (scopolamina)."
+},
+{
+"id": "d049",
+"n": "Bupivacaina",
+"alt": "",
+"c": "pain",
+"amp": "Flaconcino 0,5% (5 mg/ml)",
+"use": "Blocchi nervosi, anestesia locale di lunga durata",
+"dose": [
+"Infiltrazione o blocco: fino a 2 mg/kg"
+],
+"dil": "Non diluita, o diluita allo 0,25% con fisiologica 0,9%",
+"rate": "Iniezione lenta, aspirando ogni 3-5 ml",
+"max": "2 mg/kg, non oltre 150 mg",
+"warn": "Mai EV: arresto cardiaco refrattario. Avere a disposizione emulsione lipidica 20%. 0,5% = 5 mg/ml."
+},
+{
+"id": "d050",
+"n": "Colchicina",
+"alt": "",
+"c": "pain",
+"amp": "Compressa 0,5 mg o 0,6 mg",
+"use": "Pericardite acuta, attacco di gotta",
+"dose": [
+"Pericardite: 0,5 mg per os ogni 12 h per 3 mesi; una volta al giorno se < 70 kg",
+"Gotta: 1 mg per os, poi 0,5 mg dopo 1 h"
+],
+"dil": "Per os",
+"rate": "",
+"max": "1,5 mg il primo giorno nella gotta (1,8 mg con compresse da 0,6 mg)",
+"warn": "Il sovradosaggio è letale. Pericolosa con claritromicina, azoli o ciclosporina. Evitare se ClCr < 30 ml/min."
+},
+{
+"id": "d051",
+"n": "Lorazepam",
+"alt": "",
+"c": "neuro",
+"amp": "Fiala 4 mg/1 ml (anche 2 mg/ml)",
+"use": "Stato epilettico, astinenza alcolica, agitazione",
+"dose": [
+"Stato epilettico: 4 mg EV (0,1 mg/kg), ripetere una volta dopo 5-10 min",
+"Agitazione o astinenza: 1-2 mg EV o per os"
+],
+"dil": "Diluire 1:1 con fisiologica 0,9%",
+"rate": "Non oltre 2 mg/min",
+"max": "4 mg per dose, 8 mg nello stato epilettico",
+"warn": "L'errore più frequente è sottodosarlo nello stato epilettico. Se manca la forma iniettabile, diazepam EV o midazolam IM."
+},
+{
+"id": "d052",
+"n": "Diazepam",
+"alt": "",
+"c": "neuro",
+"amp": "Fiala 10 mg/2 ml (5 mg/ml)",
+"use": "Stato epilettico, astinenza alcolica",
+"dose": [
+"Stato epilettico: 10 mg EV (0,15-0,2 mg/kg), ripetere una volta dopo 5 min",
+"Astinenza alcolica: 10 mg EV o per os, ripetere in base ai sintomi"
+],
+"dil": "Non diluito; non mescolare con altri farmaci",
+"rate": "Non oltre 5 mg/min",
+"max": "10 mg per dose; 20 mg nello stato epilettico",
+"warn": "Non IM nelle convulsioni: assorbimento irregolare. Effetto anticonvulsivante breve: caricare un secondo farmaco. Nella cirrosi preferire lorazepam."
+},
+{
+"id": "d053",
+"n": "Levetiracetam",
+"alt": "",
+"c": "neuro",
+"amp": "Flaconcino 500 mg/5 ml (100 mg/ml)",
+"use": "Stato epilettico dopo benzodiazepina",
+"dose": [
+"Stato epilettico: 60 mg/kg EV una volta",
+"Mantenimento: 500-1500 mg EV o per os ogni 12 h"
+],
+"dil": "Dose in 100 ml di fisiologica 0,9%",
+"rate": "Carico nello stato epilettico in 10 min; mantenimento in 15 min",
+"max": "4500 mg",
+"warn": "Non dare 1 g a tutti: è un sottodosaggio. Ridurre il mantenimento nell'insufficienza renale."
+},
+{
+"id": "d054",
+"n": "Valproato",
+"alt": "Acido valproico",
+"c": "neuro",
+"amp": "Flaconcino 400 mg/4 ml o 500 mg/5 ml (100 mg/ml)",
+"use": "Stato epilettico dopo benzodiazepina",
+"dose": [
+"Stato epilettico: 40 mg/kg EV una volta"
+],
+"dil": "Dose in 100 ml di fisiologica 0,9%",
+"rate": "In 10 min",
+"max": "3000 mg",
+"warn": "Controindicato in gravidanza, epatopatia, disturbi del ciclo dell'urea o mitocondriali. Il meropenem ne annulla l'effetto."
+},
+{
+"id": "d055",
+"n": "Fenitoina",
+"alt": "",
+"c": "neuro",
+"amp": "Fiala 250 mg/5 ml (50 mg/ml)",
+"use": "Stato epilettico dopo benzodiazepina",
+"dose": [
+"20 mg/kg EV una volta"
+],
+"dil": "Dose solo in fisiologica 0,9%, 5-10 mg/ml (1 g in 100-200 ml), con filtro in linea",
+"rate": "Non oltre 50 mg/min; 25 mg/min nell'anziano o nel cardiopatico",
+"max": "2000 mg",
+"warn": "Precipita in glucosata. Ipotensione e aritmie: monitoraggio ECG. Necrosi tissutale se stravasa. Evitare nelle convulsioni da tossici."
+},
+{
+"id": "d056",
+"n": "Fenobarbital",
+"alt": "",
+"c": "neuro",
+"amp": "Fiala 200 mg/1 ml (la concentrazione varia da Paese a Paese)",
+"use": "Stato epilettico quando non sono disponibili altri farmaci",
+"dose": [
+"15 mg/kg EV una volta"
+],
+"dil": "Dose in 100 ml di fisiologica 0,9%",
+"rate": "Non oltre 100 mg/min",
+"max": "15 mg/kg la prima dose; fino a 20 mg/kg in totale",
+"warn": "Depressione respiratoria, soprattutto dopo benzodiazepine: essere pronti a intubare. Ipotensione."
+},
+{
+"id": "d057",
+"n": "Aloperidolo",
+"alt": "",
+"c": "neuro",
+"amp": "Fiala 5 mg/1 ml",
+"use": "Agitazione, psicosi",
+"dose": [
+"Agitazione: 5 mg IM, ripetere dopo 30-60 min",
+"Anziano o delirium: 0,5-1 mg per os o IM"
+],
+"dil": "Non diluito, IM",
+"rate": "",
+"max": "20 mg/die; 5 mg/die nell'anziano",
+"warn": "Allungamento del QT, rischio maggiore EV: fare un ECG. Distonia acuta. Controindicato nel Parkinson e nella demenza a corpi di Lewy."
+},
+{
+"id": "d058",
+"n": "Droperidolo",
+"alt": "",
+"c": "neuro",
+"amp": "Fiala 2,5 mg/1 ml",
+"use": "Agitazione grave, vomito refrattario",
+"dose": [
+"Agitazione: 5-10 mg IM",
+"Vomito: 0,625-1,25 mg EV"
+],
+"dil": "Non diluita",
+"rate": "EV in 1-2 min",
+"max": "10 mg per dose",
+"warn": "Allungamento del QT: ECG prima o appena possibile. Evitare se K⁺ o Mg²⁺ bassi. Distonia e acatisia."
+},
+{
+"id": "d059",
+"n": "Olanzapina",
+"alt": "",
+"c": "neuro",
+"amp": "Flaconcino in polvere 10 mg; compressa orodispersibile 5 mg e 10 mg",
+"use": "Agitazione, psicosi acuta",
+"dose": [
+"10 mg IM; 2,5-5 mg se anziano",
+"10 mg per os se il paziente collabora",
+"Seconda dose IM dopo almeno 2 h"
+],
+"dil": "Ricostituire 10 mg in 2,1 ml di acqua per preparazioni iniettabili (5 mg/ml), IM",
+"rate": "",
+"max": "20 mg/die",
+"warn": "Non dare la forma IM insieme a benzodiazepine parenterali: arresto cardiorespiratorio. Evitare la via IM nell'intossicazione alcolica."
+},
+{
+"id": "d060",
+"n": "Quetiapina",
+"alt": "",
+"c": "neuro",
+"amp": "Compressa 25 mg",
+"use": "Delirium con sofferenza, psicosi nel Parkinson",
+"dose": [
+"12,5-25 mg per os, ripetibile ogni 12 h"
+],
+"dil": "Per os",
+"rate": "",
+"max": "100 mg/die nell'anziano in PS",
+"warn": "Sedazione, ipotensione ortostatica e cadute. Allungamento del QT. Trattare prima la causa del delirium."
+},
+{
+"id": "d061",
+"n": "Sumatriptan",
+"alt": "",
+"c": "neuro",
+"amp": "Siringa preriempita 6 mg/0,5 ml; compressa 50 mg",
+"use": "Attacco di emicrania, cefalea a grappolo",
+"dose": [
+"6 mg SC, ripetibile una volta dopo 1 h",
+"50-100 mg per os, ripetibile dopo 2 h"
+],
+"dil": "Non diluito, SC",
+"rate": "",
+"max": "12 mg/die SC; 200 mg/die per os (300 mg in alcuni Paesi)",
+"warn": "Controindicato in coronaropatia, ictus, ipertensione non controllata ed entro 24 h dall'ergotamina. Mai EV."
+},
+{
+"id": "d062",
+"n": "Mannitolo",
+"alt": "",
+"c": "neuro",
+"amp": "Sacca 20% (200 mg/ml), 250 ml o 500 ml",
+"use": "Ipertensione endocranica, erniazione cerebrale",
+"dose": [
+"0,5-1 g/kg EV (2,5-5 ml/kg al 20%)"
+],
+"dil": "Pronto all'uso, con filtro in linea",
+"rate": "In 15-20 min",
+"max": "Sospendere se osmolalità > 320 mOsm/kg",
+"warn": "Controindicato in ipotensione e anuria: usare salina ipertonica. Cristalli: scaldare la sacca. Catetere vescicale."
+},
+{
+"id": "d063",
+"n": "Nimodipina",
+"alt": "",
+"c": "neuro",
+"amp": "Compressa 30 mg",
+"use": "Emorragia subaracnoidea da aneurisma",
+"dose": [
+"60 mg per os o da sondino ogni 4 h per 21 giorni",
+"Se ipotensione: 30 mg ogni 2 h"
+],
+"dil": "Per os",
+"rate": "",
+"max": "360 mg/die",
+"warn": "Mai iniettare la forma orale: è fatale. Controllare la pressione dopo ogni dose. Evitare claritromicina e azoli."
+},
+{
+"id": "d064",
+"n": "Biperidene",
+"alt": "",
+"c": "neuro",
+"amp": "Fiala 5 mg/1 ml",
+"use": "Distonia acuta da antipsicotici o metoclopramide",
+"dose": [
+"2,5-5 mg IM o EV lento, ripetere una volta dopo 30 min"
+],
+"dil": "Non diluita",
+"rate": "EV lento, in 3-5 min",
+"max": "10 mg in PS",
+"warn": "Confusione nell'anziano, ritenzione urinaria, glaucoma. Se non disponibile: difenidramina 50 mg EV. Proseguire per os 2-3 giorni."
+},
+{
+"id": "d065",
+"n": "Tiamina",
+"alt": "Vitamina B1",
+"c": "neuro",
+"amp": "Fiala 100 mg/1 ml (la concentrazione varia da Paese a Paese)",
+"use": "Encefalopatia di Wernicke, disturbo da uso di alcol, malnutrizione",
+"dose": [
+"Sospetto Wernicke: 500 mg EV ogni 8 h per 2-3 giorni",
+"Prevenzione: 100-250 mg EV o IM al giorno"
+],
+"dil": "Dose in 100 ml di fisiologica 0,9%",
+"rate": "In 30 min",
+"max": "1500 mg/die",
+"warn": "Dare prima del glucosio o insieme, ma mai ritardare il glucosio nell'ipoglicemia. Anafilassi rara."
+},
+{
+"id": "d066",
+"n": "Neostigmina",
+"alt": "",
+"c": "neuro",
+"amp": "Fiala 0,5 mg/1 ml (anche 2,5 mg/ml)",
+"use": "Antagonizzazione del blocco neuromuscolare, pseudo-ostruzione acuta del colon",
+"dose": [
+"Antagonizzazione: 0,03-0,07 mg/kg EV con atropina 0,02 mg/kg",
+"Pseudo-ostruzione: 2 mg EV con monitoraggio ECG"
+],
+"dil": "Non diluita",
+"rate": "Antagonizzazione in 1 min; pseudo-ostruzione in 3-5 min",
+"max": "5 mg",
+"warn": "Bradicardia e broncospasmo: atropina a portata di mano. Controindicata nell'ostruzione meccanica. Non antagonizza il blocco profondo."
+},
+{
+"id": "d067",
+"n": "Salbutamolo",
+"alt": "Albuterolo",
+"c": "resp",
+"amp": "Fiala per aerosol 2,5 mg/2,5 ml o 5 mg/2,5 ml; spray 100 mcg/puff",
+"use": "Asma, BPCO, iperkaliemia",
+"dose": [
+"Aerosol: 2,5-5 mg ogni 20 min, 3 dosi",
+"Spray con distanziatore: 4-10 puff ogni 20 min nella prima ora",
+"Iperkaliemia: 10-20 mg per aerosol"
+],
+"dil": "Fiala per aerosol pronta all'uso; se soluzione 5 mg/ml aggiungere fisiologica 0,9% fino a 4 ml",
+"rate": "Nebulizzare in 10 min, 6-8 L/min",
+"max": "",
+"warn": "Tachicardia, ipokaliemia, aumento dei lattati. Nella BPCO nebulizzare con aria e dare ossigeno con occhialini nasali."
+},
+{
+"id": "d068",
+"n": "Ipratropio",
+"alt": "",
+"c": "resp",
+"amp": "Fiala per aerosol 0,5 mg/2 ml",
+"use": "Asma grave, riacutizzazione di BPCO",
+"dose": [
+"0,5 mg per aerosol ogni 20 min, 3 dosi, con salbutamolo",
+"Poi ogni 4-6 h"
+],
+"dil": "Miscelare con salbutamolo nello stesso nebulizzatore",
+"rate": "Nebulizzare in 10 min",
+"max": "",
+"warn": "Mai come unico broncodilatatore. Proteggere gli occhi: glaucoma acuto. Ritenzione urinaria."
+},
+{
+"id": "d069",
+"n": "Budesonide",
+"alt": "",
+"c": "resp",
+"amp": "Fiala per aerosol 0,5 mg/2 ml o 1 mg/2 ml",
+"use": "Riacutizzazione di BPCO in alternativa agli steroidi sistemici, asma come aggiunta",
+"dose": [
+"BPCO: 4-8 mg/die per aerosol in dosi divise",
+"Asma: 0,5-1 mg per aerosol ogni 12 h, in aggiunta agli steroidi sistemici"
+],
+"dil": "Pronta all'uso; miscelabile con salbutamolo e ipratropio",
+"rate": "Nebulizzare in 10-15 min",
+"max": "8 mg/die",
+"warn": "Non sostituisce gli steroidi sistemici nell'asma grave. Nebulizzatore pneumatico, non a ultrasuoni. Sciacquare la bocca."
+},
+{
+"id": "d070",
+"n": "Metilprednisolone",
+"alt": "",
+"c": "resp",
+"amp": "Flaconcino 40 mg; flaconcino 125 mg; flaconcino 500 mg",
+"use": "Asma grave, BPCO, reazione allergica grave",
+"dose": [
+"Asma o BPCO: 40 mg EV ogni 12-24 h",
+"Asma a rischio di vita: 40-125 mg EV come prima dose"
+],
+"dil": "Dose in 50-100 ml di fisiologica 0,9%",
+"rate": "Fino a 125 mg in 5 min o più; ≥ 500 mg in 60 min",
+"max": "",
+"warn": "Dosi alte e rapide → aritmia e arresto. Controllare la glicemia. Se il paziente deglutisce, il prednisone per os è altrettanto efficace."
+},
+{
+"id": "d071",
+"n": "Prednisone",
+"alt": "Prednisolone",
+"c": "resp",
+"amp": "Compresse 5 mg, 20 mg e 50 mg",
+"use": "Asma, BPCO, paralisi di Bell",
+"dose": [
+"Asma: 50 mg/die per os per 5-7 giorni",
+"BPCO: 40 mg/die per os per 5 giorni",
+"Paralisi di Bell: 60 mg/die per os per 5 giorni, poi scalare in 5 giorni"
+],
+"dil": "Per os",
+"rate": "",
+"max": "60 mg/die in queste indicazioni",
+"warn": "Iperglicemia nel diabetico. Nell'asma darlo entro la prima ora. I cicli brevi non vanno scalati."
+},
+{
+"id": "d072",
+"n": "Idrocortisone",
+"alt": "",
+"c": "resp",
+"amp": "Flaconcino in polvere 100 mg; flaconcino in polvere 500 mg",
+"use": "Crisi surrenalica, shock settico refrattario, tempesta tiroidea, asma grave",
+"dose": [
+"Crisi surrenalica: 100 mg EV o IM, poi 200 mg/24 h",
+"Shock settico: 50 mg EV ogni 6 h",
+"Asma: 100 mg EV ogni 6-8 h"
+],
+"dil": "Ricostituire 100 mg in 2 ml di acqua; poi in 100 ml di fisiologica 0,9% se in infusione",
+"rate": "100 mg in 1-2 min; 500 mg in 10 min",
+"max": "",
+"warn": "Nella crisi surrenalica non aspettare il cortisolo. Iperglicemia, ipokaliemia."
+},
+{
+"id": "d073",
+"n": "Desametasone",
+"alt": "",
+"c": "resp",
+"amp": "Fiala 4 mg/1 ml; fiala 8 mg/2 ml",
+"use": "Meningite batterica, edema cerebrale da tumore, COVID-19 in ossigenoterapia",
+"dose": [
+"Meningite: 10 mg EV ogni 6 h per 4 giorni, con il primo antibiotico o prima",
+"Tumore o compressione midollare: 10 mg EV, poi 4 mg ogni 6 h",
+"COVID-19 in ossigeno: 6 mg al giorno, fino a 10 giorni"
+],
+"dil": "Non diluito o in 50 ml di fisiologica 0,9%",
+"rate": "In 2-5 min",
+"max": "40 mg/die nella meningite",
+"warn": "Bolo rapido → bruciore perineale. Nessun beneficio nel trauma cranico o nell'ictus. Iperglicemia."
+},
+{
+"id": "d074",
+"n": "Aminofillina",
+"alt": "",
+"c": "resp",
+"amp": "Fiala 250 mg/10 ml (25 mg/ml)",
+"use": "Asma grave refrattario a tutto il resto, in rianimazione",
+"dose": [
+"Carico: 5 mg/kg EV in 20-30 min, solo se non assume teofillina",
+"Mantenimento: 0,5 mg/kg/h; 0,3 mg/kg/h nell'anziano, scompenso cardiaco o insufficienza epatica"
+],
+"dil": "Carico: in 100 ml di fisiologica 0,9%. Mantenimento: 500 mg in fisiologica 0,9%, volume finale 500 ml (1 mg/ml)",
+"rate": "0,3-0,5 mg/kg/h",
+"max": "Carico 500 mg",
+"warn": "Margine terapeutico stretto: aritmie e convulsioni. Dosare i livelli. Interagisce con ciprofloxacina e macrolidi. GINA non la raccomanda."
+},
+{
+"id": "d075",
+"n": "Difenidramina",
+"alt": "",
+"c": "resp",
+"amp": "Fiala 50 mg/1 ml",
+"use": "Orticaria, distonia acuta, seconda linea nell'anafilassi",
+"dose": [
+"25-50 mg EV o IM ogni 6 h"
+],
+"dil": "Non diluito o in 50 ml di fisiologica 0,9%",
+"rate": "Non oltre 25 mg/min",
+"max": "100 mg per dose; 400 mg/die",
+"warn": "Mai al posto dell'adrenalina nell'anafilassi. Delirium e cadute nell'anziano. Se non disponibile, clorfenamina 10 mg EV."
+}
+]

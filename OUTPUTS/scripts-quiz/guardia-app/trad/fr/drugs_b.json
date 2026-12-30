@@ -1,0 +1,1202 @@
+[
+{
+"id": "d076",
+"n": "Cétirizine",
+"alt": "",
+"c": "resp",
+"amp": "Comprimé 10 mg",
+"use": "Urticaire, rhinite allergique, signes cutanés après anaphylaxie",
+"dose": [
+"10 mg PO une fois par jour ; 5 mg si insuffisance rénale"
+],
+"dil": "PO",
+"rate": "",
+"max": "10 mg/jour (doses supérieures par le spécialiste dans l'urticaire)",
+"warn": "Ne traite ni les voies aériennes, ni la respiration, ni le choc : c'est le rôle de l'adrénaline. Somnolence possible."
+},
+{
+"id": "d077",
+"n": "Ceftriaxone",
+"alt": "",
+"c": "infect",
+"amp": "Flacon poudre 1 g",
+"use": "Pneumonie, pyélonéphrite, méningite, sepsis, infection abdominale",
+"dose": [
+"Usuel : 1-2 g IV toutes les 24 h",
+"Méningite : 2 g IV toutes les 12 h",
+"Gonococcie : 500 mg-1 g IM dose unique"
+],
+"dil": "1-2 g dans 100 ml de NaCl 0,9 %",
+"rate": "En 30 min",
+"max": "4 g/jour",
+"warn": "Ne pas mélanger aux solutés calciques comme le Ringer lactate. Ne couvre pas Pseudomonas, entérocoque ni Listeria."
+},
+{
+"id": "d078",
+"n": "Céfazoline",
+"alt": "",
+"c": "infect",
+"amp": "Flacon poudre 1 g",
+"use": "Dermohypodermite, fracture ouverte, antibioprophylaxie chirurgicale",
+"dose": [
+"Dermohypodermite : 1-2 g IV toutes les 8 h",
+"Fracture ouverte ou prophylaxie : 2 g IV ; 3 g si ≥ 120 kg"
+],
+"dil": "1-2 g dans 50-100 ml de NaCl 0,9 %",
+"rate": "IVD en 3-5 min ou perfusion en 30 min",
+"max": "6 g/jour ; 12 g/jour si infection sévère",
+"warn": "Ne couvre pas le SARM. Adapter si insuffisance rénale. Ne passe pas dans le LCR."
+},
+{
+"id": "d079",
+"n": "Céfépime",
+"alt": "",
+"c": "infect",
+"amp": "Flacon poudre 1 g et 2 g",
+"use": "Neutropénie fébrile, risque de Pseudomonas, infection nosocomiale",
+"dose": [
+"2 g IV toutes les 8 h",
+"Infection moins sévère : 1-2 g IV toutes les 12 h"
+],
+"dil": "2 g dans 100 ml de NaCl 0,9 %",
+"rate": "En 30 min",
+"max": "6 g/jour",
+"warn": "Encéphalopathie et état de mal non convulsif si non adapté à la fonction rénale. Ne couvre ni anaérobies ni BLSE."
+},
+{
+"id": "d080",
+"n": "Pipéracilline-tazobactam",
+"alt": "",
+"c": "infect",
+"amp": "Flacon poudre 4,5 g (4 g + 0,5 g)",
+"use": "Infection abdominale sévère, neutropénie fébrile, sepsis nosocomial",
+"dose": [
+"4,5 g IV toutes les 6-8 h ; première dose sans délai"
+],
+"dil": "4,5 g dans 100 ml de NaCl 0,9 %",
+"rate": "En 30 min ; doses suivantes possibles en 4 h",
+"max": "18 g/jour",
+"warn": "Contre-indiquée si allergie à la pénicilline. Couverture non fiable du SARM et des BLSE. Adapter si insuffisance rénale."
+},
+{
+"id": "d081",
+"n": "Amoxicilline-acide clavulanique",
+"alt": "",
+"c": "infect",
+"amp": "Comprimé 875/125 mg ; flacon poudre 1 g/200 mg",
+"use": "Morsures, sinusite, pneumonie avec comorbidité, diverticulite",
+"dose": [
+"PO : 875/125 mg toutes les 12 h",
+"IV : 1,2 g (1 g/200 mg) toutes les 8 h"
+],
+"dil": "IV : 1,2 g dans 100 ml de NaCl 0,9 %",
+"rate": "IV en 30 min",
+"max": "IV 1,2 g toutes les 6 h",
+"warn": "Contre-indiquée si allergie à la pénicilline ou antécédent d'ictère sous ce médicament. Diarrhée. Forme IV non commercialisée partout."
+},
+{
+"id": "d082",
+"n": "Amoxicilline",
+"alt": "",
+"c": "infect",
+"amp": "Gélule 500 mg ; comprimé 1 g",
+"use": "Pneumonie à faible risque, angine à streptocoque, infection dentaire",
+"dose": [
+"Pneumonie : 1 g PO toutes les 8 h pendant 5 jours",
+"Angine à streptocoque : 500 mg PO toutes les 12 h pendant 10 jours"
+],
+"dil": "PO",
+"rate": "",
+"max": "3 g/jour dans ces indications",
+"warn": "Contre-indiquée si allergie à la pénicilline. Éruption dans la mononucléose infectieuse. Ne couvre pas les atypiques."
+},
+{
+"id": "d083",
+"n": "Ampicilline",
+"alt": "",
+"c": "infect",
+"amp": "Flacon poudre 1 g",
+"use": "Méningite à Listeria (> 50 ans, grossesse, immunodépression), entérocoque",
+"dose": [
+"Méningite : 2 g IV toutes les 4 h, en plus de la ceftriaxone",
+"Autres infections : 1-2 g IV toutes les 6 h"
+],
+"dil": "2 g dans 100 ml de NaCl 0,9 %",
+"rate": "En 15-30 min",
+"max": "12 g/jour",
+"warn": "L'oublier chez le sujet âgé laisse Listeria sans couverture. Contre-indiquée si allergie à la pénicilline."
+},
+{
+"id": "d084",
+"n": "Méropénem",
+"alt": "",
+"c": "infect",
+"amp": "Flacon poudre 1 g",
+"use": "Sepsis sévère à risque de BLSE, méningite, infection nécrosante",
+"dose": [
+"1 g IV toutes les 8 h",
+"Méningite : 2 g IV toutes les 8 h"
+],
+"dil": "1-2 g dans 100 ml de NaCl 0,9 %",
+"rate": "En 15-30 min ; perfusion prolongée en 3 h après la première dose",
+"max": "6 g/jour",
+"warn": "Effondre la valproatémie → convulsions. Adapter si insuffisance rénale. Ne couvre pas le SARM."
+},
+{
+"id": "d085",
+"n": "Vancomycine",
+"alt": "",
+"c": "infect",
+"amp": "Flacon poudre 500 mg et 1 g",
+"use": "SARM, sepsis sévère, méningite",
+"dose": [
+"Charge : 25-30 mg/kg IV",
+"Puis 15-20 mg/kg IV toutes les 8-12 h selon les dosages"
+],
+"dil": "5 mg/ml ou moins : 1 g dans 250 ml, 2 g dans 500 ml de NaCl 0,9 %",
+"rate": "Sans dépasser 1 g/h",
+"max": "Charge 3 g",
+"warn": "Perfusion rapide → flush et hypotension : ralentir. Néphrotoxique, surtout avec pipéracilline-tazobactam. Ne pas réduire la charge si insuffisance rénale."
+},
+{
+"id": "d086",
+"n": "Linézolide",
+"alt": "",
+"c": "infect",
+"amp": "Poche 600 mg/300 ml ; comprimé 600 mg",
+"use": "Pneumonie ou infection cutanée à SARM, vancomycine impossible",
+"dose": [
+"600 mg IV ou PO toutes les 12 h"
+],
+"dil": "Prêt à l'emploi",
+"rate": "IV en 30-120 min",
+"max": "1200 mg/jour",
+"warn": "Syndrome sérotoninergique avec ISRS, tramadol ou IMAO. Thrombopénie après 10-14 jours."
+},
+{
+"id": "d087",
+"n": "Clindamycine",
+"alt": "",
+"c": "infect",
+"amp": "Ampoule 600 mg/4 ml (150 mg/ml) ; gélule 300 mg",
+"use": "Fasciite nécrosante (effet antitoxinique), allergie à la pénicilline",
+"dose": [
+"Sévère : 600-900 mg IV toutes les 8 h",
+"PO : 300-450 mg toutes les 6-8 h"
+],
+"dil": "600-900 mg dans 100 ml de NaCl 0,9 %",
+"rate": "En 30 min, sans dépasser 30 mg/min",
+"max": "2700 mg/jour",
+"warn": "Jamais en IVD : arrêt cardiaque. Clostridioides difficile. Dans l'infection nécrosante, en association, jamais seule."
+},
+{
+"id": "d088",
+"n": "Métronidazole",
+"alt": "",
+"c": "infect",
+"amp": "Poche 500 mg/100 ml ; comprimé 500 mg",
+"use": "Anaérobies, infection abdominale, infection génitale haute",
+"dose": [
+"500 mg IV toutes les 8 h",
+"PO : 500 mg toutes les 8-12 h"
+],
+"dil": "Prêt à l'emploi",
+"rate": "En 30-60 min",
+"max": "4 g/jour",
+"warn": "Pas d'alcool pendant le traitement et 48-72 h après. Augmente l'INR sous warfarine. Convulsions et neuropathie si usage prolongé."
+},
+{
+"id": "d089",
+"n": "Azithromycine",
+"alt": "",
+"c": "infect",
+"amp": "Flacon poudre 500 mg ; comprimé 500 mg",
+"use": "Pneumonie (couverture des atypiques), chlamydia si doxycycline impossible",
+"dose": [
+"Pneumonie : 500 mg IV ou PO par jour pendant 3-5 jours",
+"Chlamydia : 1 g PO dose unique"
+],
+"dil": "500 mg dans 250 ml de NaCl 0,9 % (2 mg/ml)",
+"rate": "En 60 min ou plus",
+"max": "500 mg/jour IV",
+"warn": "Jamais en bolus. Allongement du QT : ECG si autre médicament allongeant le QT ou K⁺ bas."
+},
+{
+"id": "d090",
+"n": "Doxycycline",
+"alt": "",
+"c": "infect",
+"amp": "Comprimé 100 mg ; flacon 100 mg",
+"use": "Pneumonie, infection génitale haute, SARM cutané, maladies à tiques",
+"dose": [
+"100 mg PO toutes les 12 h",
+"IV : 100 mg toutes les 12 h"
+],
+"dil": "PO. IV : 100 mg dans 250 ml de NaCl 0,9 %",
+"rate": "IV en 1-2 h",
+"max": "200 mg/jour",
+"warn": "Éviter pendant la grossesse. À prendre avec de l'eau, assis : ulcère œsophagien. Photosensibilité."
+},
+{
+"id": "d091",
+"n": "Lévofloxacine",
+"alt": "",
+"c": "infect",
+"amp": "Poche 500 mg/100 ml ; poche 750 mg/150 ml ; comprimé 500 mg",
+"use": "Pneumonie avec allergie aux bêtalactamines, pyélonéphrite",
+"dose": [
+"750 mg IV ou PO toutes les 24 h",
+"Ou 500 mg toutes les 12-24 h si 750 mg indisponible"
+],
+"dil": "Prêt à l'emploi",
+"rate": "500 mg en 60 min ; 750 mg en 90 min",
+"max": "1000 mg/jour",
+"warn": "Allongement du QT, rupture tendineuse, anévrisme aortique, hypoglycémie, convulsions. Peut masquer une tuberculose. Adapter si insuffisance rénale."
+},
+{
+"id": "d092",
+"n": "Ciprofloxacine",
+"alt": "",
+"c": "infect",
+"amp": "Poche 200 mg/100 ml ou 400 mg/200 ml ; comprimé 500 mg",
+"use": "Pyélonéphrite, infection abdominale avec métronidazole, diarrhée du voyageur sévère",
+"dose": [
+"IV : 400 mg toutes les 12 h ; toutes les 8 h si Pseudomonas",
+"PO : 500 mg toutes les 12 h"
+],
+"dil": "Prêt à l'emploi",
+"rate": "En 60 min",
+"max": "1200 mg/jour IV",
+"warn": "Peu active sur le pneumocoque : pas dans la pneumonie. Contre-indiquée avec la tizanidine. Tendons, aorte, QT."
+},
+{
+"id": "d093",
+"n": "Gentamicine",
+"alt": "",
+"c": "infect",
+"amp": "Ampoule 80 mg/2 ml (40 mg/ml)",
+"use": "Pyélonéphrite, sepsis à Gram négatif, fracture ouverte souillée",
+"dose": [
+"5-7 mg/kg IV une fois par jour"
+],
+"dil": "Dose dans 100 ml de NaCl 0,9 %",
+"rate": "En 30-60 min",
+"max": "7 mg/kg/jour",
+"warn": "Néphrotoxique et ototoxique : ne pas répéter si la créatinine monte. Contre-indiquée dans la myasthénie. Obésité : poids ajusté."
+},
+{
+"id": "d094",
+"n": "Triméthoprime-sulfaméthoxazole",
+"alt": "Cotrimoxazole",
+"c": "infect",
+"amp": "Comprimé 160/800 mg ; ampoule 80/400 mg pour 5 ml",
+"use": "Cystite, SARM cutané, pneumocystose",
+"dose": [
+"Cystite : 160/800 mg PO toutes les 12 h pendant 3 jours",
+"Pneumocystose : 15-20 mg/kg/jour de triméthoprime IV, répartis toutes les 6-8 h"
+],
+"dil": "PO. IV : chaque ampoule de 5 ml dans 125 ml de glucosé 5 %",
+"rate": "IV en 60-90 min",
+"max": "20 mg/kg/jour de triméthoprime",
+"warn": "Hyperkaliémie avec IEC ou spironolactone. Augmente l'INR. Contre-indiqué si allergie aux sulfamides. Éviter en fin de grossesse."
+},
+{
+"id": "d095",
+"n": "Nitrofurantoïne",
+"alt": "",
+"c": "infect",
+"amp": "Gélule à libération modifiée 100 mg",
+"use": "Cystite simple",
+"dose": [
+"100 mg PO toutes les 12 h pendant 5 jours",
+"Forme à libération immédiate : 50-100 mg toutes les 6 h"
+],
+"dil": "PO",
+"rate": "",
+"max": "400 mg/jour",
+"warn": "Inutile dans la pyélonéphrite ou la prostatite. Éviter si ClCr < 30-45 ml/min, déficit en G6PD ou grossesse à terme."
+},
+{
+"id": "d096",
+"n": "Fosfomycine",
+"alt": "Fosfomycine-trométamol",
+"c": "infect",
+"amp": "Sachet 3 g",
+"use": "Cystite simple, y compris pendant la grossesse",
+"dose": [
+"3 g PO dose unique, le soir, vessie vide"
+],
+"dil": "Dissoudre dans un verre d'eau. PO",
+"rate": "",
+"max": "3 g",
+"warn": "Pas dans la pyélonéphrite. Le métoclopramide réduit l'absorption. Diarrhée légère."
+},
+{
+"id": "d097",
+"n": "Aciclovir",
+"alt": "Acyclovir",
+"c": "infect",
+"amp": "Flacon poudre 250 mg ; comprimé 800 mg",
+"use": "Encéphalite herpétique, zona",
+"dose": [
+"Encéphalite : 10 mg/kg IV toutes les 8 h, 14-21 jours",
+"Zona : 800 mg PO 5 fois par jour pendant 7 jours"
+],
+"dil": "5 mg/ml ou moins : dose dans 250 ml de NaCl 0,9 %",
+"rate": "En 60 min",
+"max": "",
+"warn": "Perfusion rapide ou déshydratation → insuffisance rénale par cristaux : hydrater. Adapter si insuffisance rénale : neurotoxicité. Ne pas attendre la PCR."
+},
+{
+"id": "d098",
+"n": "Oseltamivir",
+"alt": "",
+"c": "infect",
+"amp": "Gélule 75 mg",
+"use": "Grippe chez l'adulte à risque ou hospitalisé",
+"dose": [
+"Curatif : 75 mg PO toutes les 12 h pendant 5 jours",
+"ClCr 30-60 ml/min : 30 mg toutes les 12 h"
+],
+"dil": "PO",
+"rate": "",
+"max": "150 mg/jour",
+"warn": "Surtout utile dans les 48 premières heures, mais à donner plus tard si hospitalisé ou grave. Vomissements : prendre en mangeant."
+},
+{
+"id": "d099",
+"n": "Artésunate",
+"alt": "",
+"c": "infect",
+"amp": "Flacon poudre 60 mg (aussi 30, 110 et 120 mg)",
+"use": "Paludisme grave",
+"dose": [
+"2,4 mg/kg IV ou IM à 0, 12 et 24 h, puis toutes les 24 h",
+"Au moins 3 doses, puis une cure complète d'association PO"
+],
+"dil": "Flacon 60 mg : 1 ml de bicarbonate de sodium 5 % + 5 ml de NaCl 0,9 % (10 mg/ml). Autres flacons : suivre la notice",
+"rate": "IV lent en 1-2 min",
+"max": "",
+"warn": "À utiliser dans un délai de 1 h après préparation. Pas en perfusion. Hémolyse retardée : NFS hebdomadaire pendant 4 semaines."
+},
+{
+"id": "d100",
+"n": "Insuline rapide",
+"alt": "Insuline humaine soluble",
+"c": "endo",
+"amp": "Flacon 100 UI/ml, 10 ml",
+"use": "Acidocétose diabétique, syndrome hyperosmolaire, hyperkaliémie",
+"dose": [
+"Acidocétose : 0,1 UI/kg/h IV",
+"Syndrome hyperosmolaire sans cétose : 0,05 UI/kg/h IV",
+"Hyperkaliémie : 10 UI IV avec 25 g de glucose"
+],
+"dil": "Perfusion : 50 UI dans NaCl 0,9 % qsp 50 ml (1 UI/ml)",
+"rate": "0,02-0,14 UI/kg/h",
+"max": "",
+"warn": "Ne pas débuter si K⁺ < 3,5 mEq/L. Seringue à insuline : les erreurs d'un facteur 10 tuent. Purger d'abord la tubulure avec 20 ml. Glycémie horaire."
+},
+{
+"id": "d101",
+"n": "Glucosé 50 %",
+"alt": "Dextrose 50 %",
+"c": "endo",
+"amp": "Ampoule 50 % (0,5 g/ml) : 25 g = 50 ml",
+"use": "Hypoglycémie sévère, hyperkaliémie avec insuline",
+"dose": [
+"Hypoglycémie : 25 g IV (50 ml à 50 %, ou 250 ml à 10 %)",
+"Répéter après 10-15 min si glycémie < 70 mg/dL (3,9 mmol/L)"
+],
+"dil": "Préférer 10 % ou 20 % sur veine périphérique ; 50 % dans une grosse veine",
+"rate": "50 ml à 50 % en 3-5 min ; 250 ml à 10 % en 10-15 min",
+"max": "",
+"warn": "Extravasation → nécrose. Après sulfamides hypoglycémiants ou insuline lente, l'hypoglycémie récidive : perfusion et hospitalisation."
+},
+{
+"id": "d102",
+"n": "Chlorure de potassium",
+"alt": "",
+"c": "endo",
+"amp": "Ampoules de 10 ml contenant 10-20 mEq : lire l'étiquette",
+"use": "Hypokaliémie, acidocétose",
+"dose": [
+"Légère : 40 mEq PO toutes les 6-8 h",
+"Sévère ou signes ECG : 10-20 mEq/h IV",
+"Acidocétose avec K⁺ 3,5-5 : 10-20 mEq par litre de soluté"
+],
+"dil": "Périphérique : 20-40 mEq dans 1 litre de NaCl 0,9 %, bien mélanger",
+"rate": "10 mEq/h en périphérique ; 20 mEq/h sous scope",
+"max": "20 mEq/h (jusqu'à 40 mEq/h en réanimation uniquement, sur VVC)",
+"warn": "Jamais pur, jamais en IVD : arrêt cardiaque. Si insuffisance rénale ou anurie, peut être mortel : dose réduite, contrôle précoce du K⁺. Corriger aussi Mg²⁺. Ne pas diluer dans du glucosé au début."
+},
+{
+"id": "d103",
+"n": "Gluconate de calcium",
+"alt": "",
+"c": "endo",
+"amp": "Ampoule 10 % 10 ml (1 g, 2,2 mmol Ca²⁺)",
+"use": "Hyperkaliémie avec signes ECG, hypocalcémie, intoxication aux inhibiteurs calciques",
+"dose": [
+"Hyperkaliémie : 30 ml à 10 % IV, à répéter après 5-10 min si l'ECG persiste",
+"Hypocalcémie : 10-20 ml à 10 % IV, puis perfusion"
+],
+"dil": "Pur, ou dans 50-100 ml de glucosé 5 %. Perfusion d'hypocalcémie : 100 ml à 10 % + 900 ml de glucosé 5 %, volume final 1 litre",
+"rate": "En 5-10 min ; perfusion 50 ml/h",
+"max": "",
+"warn": "Ne fait pas baisser le K⁺ : protège seulement le cœur 30-60 min. Jamais avec bicarbonate ou ceftriaxone. Sous digoxine, passer en 20-30 min."
+},
+{
+"id": "d104",
+"n": "Chlorure de calcium",
+"alt": "",
+"c": "endo",
+"amp": "Ampoule 10 % 10 ml (1 g, 6,8 mmol Ca²⁺)",
+"use": "Hyperkaliémie en arrêt cardiaque, transfusion massive, intoxication aux inhibiteurs calciques",
+"dose": [
+"Hyperkaliémie ou arrêt : 10 ml à 10 % IV",
+"Transfusion massive : 10 ml à 10 % IV après les premiers CGR, puis selon le calcium ionisé"
+],
+"dil": "Pur sur VVC ; en périphérique dans 100 ml de NaCl 0,9 % seulement à défaut",
+"rate": "En 5-10 min ; IVD en 2-5 min dans l'arrêt",
+"max": "",
+"warn": "Trois fois plus de calcium que le gluconate : ne pas substituer ml pour ml. Extravasation → nécrose."
+},
+{
+"id": "d105",
+"n": "NaCl 0,9 %",
+"alt": "Sérum physiologique",
+"c": "endo",
+"amp": "Poche 500 ml et 1 litre (sodium 154 mEq/L)",
+"use": "Hypovolémie, acidocétose, hypercalcémie, dilution des médicaments",
+"dose": [
+"Hypovolémie : 500 ml IV, réévaluer et répéter",
+"Sepsis avec hypotension : 30 ml/kg dans les 3 premières heures",
+"Acidocétose : 500-1000 ml/h pendant les 2-4 premières heures"
+],
+"dil": "Prêt à l'emploi",
+"rate": "500 ml en 10-15 min si choc",
+"max": "",
+"warn": "Gros volumes → acidose hyperchlorémique. Insuffisance cardiaque ou rénale : bolus de 250 ml et réévaluer."
+},
+{
+"id": "d106",
+"n": "Ringer lactate",
+"alt": "Solution de Hartmann",
+"c": "endo",
+"amp": "Poche 500 ml et 1 litre (K⁺ 4-5 mEq/L)",
+"use": "Sepsis, pancréatite, brûlures, hypovolémie",
+"dose": [
+"Sepsis avec hypotension : 30 ml/kg dans les 3 premières heures",
+"Pancréatite : 1,5 ml/kg/h, après 10 ml/kg si hypovolémie",
+"Brûlures : 2-4 ml/kg par % brûlé en 24 h, la moitié dans les 8 premières heures"
+],
+"dil": "Prêt à l'emploi",
+"rate": "Selon l'indication",
+"max": "",
+"warn": "Éviter dans le traumatisme crânien grave : hypotonique. Pas sur la même voie que le sang ou la ceftriaxone. Son potassium ne le contre-indique pas dans l'hyperkaliémie."
+},
+{
+"id": "d107",
+"n": "Sérum salé hypertonique 3 %",
+"alt": "NaCl 3 %",
+"c": "endo",
+"amp": "Poche 3 % (513 mEq/L) ; ou à préparer avec des ampoules à 20 %",
+"use": "Hyponatrémie sévère symptomatique, engagement cérébral",
+"dose": [
+"Hyponatrémie avec convulsions ou coma : 150 ml IV, à répéter jusqu'à 3 fois",
+"HTIC : 250 ml IV"
+],
+"dil": "Sans poche à 3 % : 55 ml de NaCl 20 % + 445 ml de 0,9 %, volume final 500 ml",
+"rate": "150 ml en 10-20 min ; 250 ml en 10-20 min",
+"max": "Hausse du Na⁺ : 10 mEq/L en 24 h, 8 si haut risque",
+"warn": "Surcorrection → démyélinisation osmotique. Arrêter dès l'amélioration des symptômes ou si Na⁺ monte de 5 mEq/L. Jamais de 20 % pur."
+},
+{
+"id": "d108",
+"n": "Phosphate de potassium",
+"alt": "",
+"c": "endo",
+"amp": "Dosage variable : 1 mmol/ml ou 3 mmol/ml de phosphate",
+"use": "Hypophosphatémie sévère",
+"dose": [
+"1-1,3 mg/dL (0,32-0,42 mmol/L) : 0,08-0,24 mmol/kg IV en 6 h",
+"< 1 mg/dL (0,32 mmol/L) : 0,25-0,5 mmol/kg IV en 8-12 h"
+],
+"dil": "NaCl 0,9 % ou glucosé 5 %. Périphérique : pas plus de 6,8 mmol de phosphate pour 100 ml (30 mmol dans 500 ml). VVC : jusqu'à 18 mmol pour 100 ml",
+"rate": "En 6-12 h, sans dépasser 7 mmol/h de phosphate",
+"max": "30 mmol pour la dose modérée, 80 mmol pour la dose sévère",
+"warn": "Prescrire en mmol de phosphate et compter le potassium. Hypocalcémie. Si K⁺ > 4 mEq/L, phosphate de sodium. Éviter si DFG < 30 ml/min. Jamais pur, jamais en IVD."
+},
+{
+"id": "d109",
+"n": "Acide zolédronique",
+"alt": "",
+"c": "endo",
+"amp": "Flacon 4 mg/5 ml",
+"use": "Hypercalcémie maligne",
+"dose": [
+"4 mg IV dose unique, après réhydratation"
+],
+"dil": "4 mg dans 100 ml de NaCl 0,9 %",
+"rate": "En 15 min au moins",
+"max": "4 mg",
+"warn": "Agit en 2-4 jours : débuter tout de suite solutés et calcitonine. Éviter si ClCr < 30 ml/min. Pas avec des solutés calciques."
+},
+{
+"id": "d110",
+"n": "Lévothyroxine",
+"alt": "",
+"c": "endo",
+"amp": "Flacon poudre 200 mcg ou 500 mcg ; comprimé 100 mcg",
+"use": "Coma myxœdémateux",
+"dose": [
+"Charge : 200-400 mcg IV ; bas de la fourchette si sujet âgé ou cardiopathie",
+"Puis 1,6 mcg/kg/jour, 75 % de cette dose si IV"
+],
+"dil": "Reconstituer avec NaCl 0,9 % à 100 mcg/ml",
+"rate": "IV lent en 2-3 min",
+"max": "Charge 400 mcg",
+"warn": "Donner d'abord hydrocortisone 100 mg IV. Risque d'arythmie et d'infarctus. Sans forme IV : par sonde gastrique, dose selon l'endocrinologue."
+},
+{
+"id": "d111",
+"n": "Propylthiouracile",
+"alt": "PTU",
+"c": "endo",
+"amp": "Comprimé 50 mg (100 mg dans certains pays)",
+"use": "Crise thyrotoxique",
+"dose": [
+"500-1000 mg PO ou par sonde, puis 250 mg toutes les 4 h"
+],
+"dil": "PO",
+"rate": "",
+"max": "1500 mg/jour après la charge",
+"warn": "Iode au moins 1 h après, jamais avant. Hépatotoxicité sévère, agranulocytose. Si indisponible : thiamazole 60-80 mg/jour."
+},
+{
+"id": "d112",
+"n": "Ondansétron",
+"alt": "",
+"c": "gi",
+"amp": "Ampoule 4 mg/2 ml (2 mg/ml) ; ampoule 8 mg/4 ml",
+"use": "Nausées et vomissements",
+"dose": [
+"4-8 mg IV, IM ou PO toutes les 8 h"
+],
+"dil": "Pur ou dans 50 ml de NaCl 0,9 %",
+"rate": "En 2-5 min ; 15 min chez le sujet âgé",
+"max": "16 mg par dose IV ; 8 mg si > 75 ans",
+"warn": "Allongement du QT : corriger K⁺ et Mg²⁺. Constipation, céphalées. Syndrome sérotoninergique en association."
+},
+{
+"id": "d113",
+"n": "Métoclopramide",
+"alt": "",
+"c": "gi",
+"amp": "Ampoule 10 mg/2 ml (5 mg/ml)",
+"use": "Vomissements, migraine",
+"dose": [
+"10 mg IV ou IM toutes les 8 h ; 5 mg si ClCr < 60 ml/min ou patient fragile"
+],
+"dil": "Pur ou dans 50 ml de NaCl 0,9 %",
+"rate": "IV lent, en 3 min ou plus ; 15 min évite l'akathisie",
+"max": "30 mg/jour ou 0,5 mg/kg/jour, jusqu'à 5 jours",
+"warn": "Dystonie et akathisie, surtout chez le jeune. Contre-indiqué si occlusion intestinale, maladie de Parkinson ou phéochromocytome."
+},
+{
+"id": "d114",
+"n": "Pantoprazole",
+"alt": "",
+"c": "gi",
+"amp": "Flacon poudre 40 mg",
+"use": "Hémorragie digestive haute, ulcère gastroduodénal",
+"dose": [
+"Hémorragie : 80 mg IV, puis 40 mg IV toutes les 12 h",
+"Après endoscopie à haut risque : 8 mg/h pendant 72 h, équivalent"
+],
+"dil": "Bolus : 80 mg dans 100 ml de NaCl 0,9 %. Perfusion : 80 mg dans NaCl 0,9 % qsp 100 ml (0,8 mg/ml)",
+"rate": "Bolus en 15 min ; perfusion 8 mg/h (10 ml/h)",
+"max": "",
+"warn": "Ne remplace ni la réanimation ni l'endoscopie. Si indisponible : oméprazole ou ésoméprazole IV à la même dose."
+},
+{
+"id": "d115",
+"n": "Octréotide",
+"alt": "",
+"c": "gi",
+"amp": "Ampoule 0,1 mg/1 ml (100 mcg/ml)",
+"use": "Rupture de varices, hypoglycémie aux sulfamides hypoglycémiants",
+"dose": [
+"Varices : 50 mcg en bolus IV, puis 50 mcg/h pendant 2-5 jours",
+"Sulfamides hypoglycémiants : 50 mcg SC toutes les 6-8 h"
+],
+"dil": "Bolus : pur ou dans 10 ml de NaCl 0,9 %. Perfusion : 500 mcg dans NaCl 0,9 % qsp 250 ml (2 mcg/ml)",
+"rate": "25-50 mcg/h (0,025-0,05 mg/h)",
+"max": "50 mcg/h",
+"warn": "Débuter dès la suspicion, avant l'endoscopie. Bradycardie et variations glycémiques. Varices : y associer ceftriaxone 1 g/jour."
+},
+{
+"id": "d116",
+"n": "Terlipressine",
+"alt": "",
+"c": "gi",
+"amp": "Flacon poudre 1 mg avec 5 ml de solvant",
+"use": "Rupture de varices, syndrome hépatorénal",
+"dose": [
+"Varices : 2 mg IV toutes les 4 h jusqu'au contrôle, puis 1 mg toutes les 4 h, 2-5 jours",
+"< 50 kg : 1 mg toutes les 4 h",
+"Hépatorénal : 1 mg IV toutes les 4-6 h avec albumine"
+],
+"dil": "Reconstituer 1 mg dans 5 ml de NaCl 0,9 %",
+"rate": "IV lent en 2 min",
+"max": "12 mg/jour les 48 premières heures ; certains RCP limitent à 120 mcg/kg/jour",
+"warn": "Ischémie : contre-indiquée si coronaropathie, artériopathie périphérique ou SpO2 < 90 %. Hyponatrémie. Si contre-indiquée, octréotide."
+},
+{
+"id": "d117",
+"n": "Lactulose",
+"alt": "",
+"c": "gi",
+"amp": "Solution buvable 10 g/15 ml",
+"use": "Encéphalopathie hépatique, constipation",
+"dose": [
+"Encéphalopathie : 30 ml PO toutes les 1-2 h jusqu'à une selle, puis 15-30 ml toutes les 8-12 h",
+"Coma : 300 ml + 700 ml d'eau en lavement à garder"
+],
+"dil": "PO, par sonde ou en lavement",
+"rate": "",
+"max": "Viser 2-3 selles molles par jour",
+"warn": "Excès → déshydratation et hypernatrémie, qui aggravent l'encéphalopathie. Pas de voie orale sans voies aériennes protégées."
+},
+{
+"id": "d118",
+"n": "Naloxone",
+"alt": "",
+"c": "antidote",
+"amp": "Ampoule 0,4 mg/1 ml",
+"use": "Surdosage en opioïdes",
+"dose": [
+"Si le patient respire : 0,04-0,1 mg IV toutes les 2-3 min jusqu'à FR > 10/min",
+"Apnée : 0,4-2 mg IV, IM ou intranasal, à répéter",
+"Perfusion : deux tiers de la dose efficace par heure"
+],
+"dil": "Bolus : 0,4 mg dans NaCl 0,9 % qsp 10 ml (0,04 mg/ml). Perfusion : 4 mg dans NaCl 0,9 % qsp 250 ml (16 mcg/ml)",
+"rate": "Titrer toutes les 2-3 min ; perfusion selon la réponse",
+"max": "10 mg : sans réponse, chercher une autre cause",
+"warn": "Le but est la respiration, pas le réveil. Dure moins que la plupart des opioïdes : surveiller au moins 2 h, plus avec la méthadone. Sevrage, OAP."
+},
+{
+"id": "d119",
+"n": "Flumazénil",
+"alt": "",
+"c": "antidote",
+"amp": "Ampoule 0,5 mg/5 ml (0,1 mg/ml)",
+"use": "Intoxication pure aux benzodiazépines, antagonisation d'une sédation procédurale",
+"dose": [
+"0,2 mg IV en 15-30 s, puis 0,1-0,2 mg toutes les 1 min"
+],
+"dil": "Pur",
+"rate": "15-30 s par dose",
+"max": "1 mg (3 mg dans des cas exceptionnels)",
+"warn": "Convulsions si usage chronique, épilepsie ou co-ingestion de tricycliques : pas dans une intoxication inconnue. Resédation après 45-60 min."
+},
+{
+"id": "d120",
+"n": "Acétylcystéine",
+"alt": "N-acétylcystéine, NAC",
+"c": "antidote",
+"amp": "Flacon 2 g/10 ml ou 6 g/30 ml (200 mg/ml)",
+"use": "Intoxication au paracétamol, insuffisance hépatique aiguë",
+"dose": [
+"1re : 150 mg/kg IV en 60 min",
+"2e : 50 mg/kg IV en 4 h",
+"3e : 100 mg/kg IV en 16 h"
+],
+"dil": "Glucosé 5 % : 1re dans 200 ml, 2e dans 500 ml, 3e dans 1000 ml",
+"rate": "Total 300 mg/kg en 21 h",
+"max": "Calculer avec 110 kg au maximum",
+"warn": "Réaction anaphylactoïde à la 1re poche : arrêter, antihistaminique, reprendre plus lentement. Contrôler ALAT et INR avant l'arrêt."
+},
+{
+"id": "d121",
+"n": "Glucagon",
+"alt": "",
+"c": "antidote",
+"amp": "Flacon poudre 1 mg",
+"use": "Hypoglycémie sans abord IV, intoxication aux bêtabloquants",
+"dose": [
+"Hypoglycémie : 1 mg IM ou SC",
+"Bêtabloquant : 5-10 mg IV, puis 2-5 mg/h selon la réponse"
+],
+"dil": "Reconstituer chaque 1 mg dans 1 ml du solvant fourni. Perfusion dans glucosé 5 %",
+"rate": "Bolus en 3-5 min",
+"max": "10 mg/h",
+"warn": "Vomissements : protéger les voies aériennes. Inefficace si alcool, jeûne ou hépatopathie. La dose « bêtabloquant » vide le stock de l'hôpital : en redemander."
+},
+{
+"id": "d122",
+"n": "Anticorps antidigoxine",
+"alt": "Fab antidigitaliques",
+"c": "antidote",
+"amp": "Flacon poudre 40 mg (fixe 0,5 mg de digoxine)",
+"use": "Intoxication à la digoxine avec arythmie, K⁺ > 5 mEq/L en aigu, ou arrêt cardiaque",
+"dose": [
+"Digoxinémie connue : flacons = digoxinémie (ng/ml) x poids (kg) / 100",
+"Aiguë, quantité inconnue : 10 flacons IV, à répéter si besoin",
+"Chronique, digoxinémie inconnue : 3-6 flacons IV"
+],
+"dil": "Reconstituer chaque flacon dans 4 ml d'eau (10 mg/ml), puis dans 100 ml de NaCl 0,9 %",
+"rate": "En 30 min ; IVD dans l'arrêt cardiaque",
+"max": "20 flacons",
+"warn": "La digoxinémie n'est plus interprétable ensuite. Le K⁺ chute vite. L'insuffisance cardiaque ou la FA rapide peuvent réapparaître."
+},
+{
+"id": "d123",
+"n": "Pralidoxime",
+"alt": "2-PAM, Contrathion",
+"c": "antidote",
+"amp": "Flacon poudre 1 g (dosage variable selon le pays)",
+"use": "Intoxication aux organophosphorés avec déficit moteur, toujours avec atropine",
+"dose": [
+"Charge : 30 mg/kg IV",
+"Puis 8 mg/kg/h IV"
+],
+"dil": "Charge dans 100 ml de NaCl 0,9 %. Perfusion : 5 g dans NaCl 0,9 % qsp 250 ml (20 mg/ml)",
+"rate": "Charge en 20-30 min ; puis 8 mg/kg/h",
+"max": "Charge 2 g ; perfusion 650 mg/h",
+"warn": "Atropine d'abord. Injection rapide → arrêt, laryngospasme. Réduire la dose si insuffisance rénale. Preuves incertaines : avis du centre antipoison."
+},
+{
+"id": "d124",
+"n": "Hydroxocobalamine",
+"alt": "",
+"c": "antidote",
+"amp": "Flacon poudre 5 g",
+"use": "Intoxication au cyanure, inhalation de fumées avec coma, choc ou lactate élevé",
+"dose": [
+"5 g IV ; répéter 5 g si grave ou en arrêt"
+],
+"dil": "Reconstituer 5 g dans 200 ml de NaCl 0,9 % (25 mg/ml)",
+"rate": "En 15 min ; IVD dans l'arrêt cardiaque",
+"max": "10 g",
+"warn": "Peau et urines rouges pendant des jours ; fausse la biologie et la SpO2. Voie dédiée. L'ampoule de vitamine B12 à 1 mg est inutile ici."
+},
+{
+"id": "d125",
+"n": "Fomépizole",
+"alt": "",
+"c": "antidote",
+"amp": "Flacon 1,5 g/1,5 ml (1 g/ml) ou ampoule 100 mg/20 ml (5 mg/ml)",
+"use": "Intoxication au méthanol ou à l'éthylène glycol",
+"dose": [
+"Charge : 15 mg/kg IV",
+"Puis 10 mg/kg toutes les 12 h, 4 doses, puis 15 mg/kg toutes les 12 h",
+"Pendant l'hémodialyse : toutes les 4 h"
+],
+"dil": "Dose dans au moins 100 ml de NaCl 0,9 % ou de glucosé 5 %",
+"rate": "En 30 min",
+"max": "",
+"warn": "N'élimine pas les acides toxiques déjà formés : appeler la néphrologie. Si indisponible : éthanol selon le protocole local."
+},
+{
+"id": "d126",
+"n": "Charbon activé",
+"alt": "",
+"c": "antidote",
+"amp": "50 g en poudre ou suspension",
+"use": "Intoxication récente par un toxique adsorbable",
+"dose": [
+"50 g PO (1 g/kg), idéalement dans la première heure"
+],
+"dil": "50 g dans 250-400 ml d'eau. PO",
+"rate": "",
+"max": "100 g",
+"warn": "Jamais si somnolence sans voies aériennes protégées : inhalation. Inutile pour alcools, lithium, fer, acides et bases."
+},
+{
+"id": "d127",
+"n": "Émulsion lipidique 20 %",
+"alt": "Intralipide 20 %",
+"c": "antidote",
+"amp": "Poche 20 %, 250 ml ou 500 ml",
+"use": "Toxicité systémique des anesthésiques locaux, arrêt par toxique lipophile",
+"dose": [
+"Bolus : 1,5 ml/kg IV (100 ml si > 70 kg)",
+"Puis 0,25 ml/kg/min ; si instable, répéter le bolus deux fois et doubler le débit"
+],
+"dil": "Prêt à l'emploi",
+"rate": "Bolus en 2-3 min ; perfusion 0,25 ml/kg/min au moins 10 min après la stabilisation",
+"max": "12 ml/kg",
+"warn": "Le propofol ne la remplace pas. Arrêt aux anesthésiques locaux : adrénaline ≤ 1 mcg/kg par dose. Pancréatite, interférences biologiques."
+},
+{
+"id": "d128",
+"n": "Dantrolène",
+"alt": "",
+"c": "antidote",
+"amp": "Flacon poudre 20 mg",
+"use": "Hyperthermie maligne, syndrome malin des neuroleptiques sévère",
+"dose": [
+"Hyperthermie maligne : 2,5 mg/kg IV, à répéter toutes les 5-10 min",
+"Syndrome malin des neuroleptiques : 1-2,5 mg/kg IV, puis 1 mg/kg toutes les 6 h"
+],
+"dil": "Reconstituer chaque 20 mg dans 60 ml d'eau ppi, jamais de NaCl ni de glucosé",
+"rate": "IVD rapide",
+"max": "10 mg/kg (plus dans l'hyperthermie maligne si besoin)",
+"warn": "70 kg = 9 flacons pour la première dose : se faire aider pour la préparation. Jamais avec vérapamil ou diltiazem. Faiblesse, phlébite."
+},
+{
+"id": "d129",
+"n": "Aspirine",
+"alt": "Acide acétylsalicylique",
+"c": "blood",
+"amp": "Comprimé 100 mg ; comprimé 300 mg ou 325 mg",
+"use": "Syndrome coronarien aigu, AVC ischémique",
+"dose": [
+"SCA : 150-300 mg à croquer, puis 75-100 mg/jour",
+"AVC : 160-300 mg après avoir éliminé une hémorragie"
+],
+"dil": "PO, à croquer",
+"rate": "",
+"max": "325 mg en première dose",
+"warn": "Après thrombolyse d'un AVC, attendre 24 h et refaire le scanner. Contre-indiquée si allergie vraie ou hémorragie active. Penser d'abord à la dissection."
+},
+{
+"id": "d130",
+"n": "Clopidogrel",
+"alt": "",
+"c": "blood",
+"amp": "Comprimé 75 mg ; comprimé 300 mg",
+"use": "Syndrome coronarien aigu, AVC mineur ou AIT à haut risque",
+"dose": [
+"Angioplastie : 600 mg PO",
+"Thrombolyse : 300 mg ; sans charge (75 mg) si > 75 ans",
+"AVC mineur ou AIT : 300-600 mg, puis 75 mg/jour avec aspirine pendant 21 jours"
+],
+"dil": "PO",
+"rate": "",
+"max": "Charge 600 mg",
+"warn": "Éviter oméprazole et ésoméprazole. Hémorragie. Retarde la chirurgie de 5 jours."
+},
+{
+"id": "d131",
+"n": "Ticagrélor",
+"alt": "",
+"c": "blood",
+"amp": "Comprimé 90 mg",
+"use": "Syndrome coronarien aigu",
+"dose": [
+"Charge 180 mg PO, puis 90 mg toutes les 12 h"
+],
+"dil": "PO ; peut être écrasé",
+"rate": "",
+"max": "Charge 180 mg",
+"warn": "Contre-indiqué si antécédent d'hémorragie intracrânienne. Dyspnée et bradycardie. Pas avec la fibrinolyse les 24 premières heures."
+},
+{
+"id": "d132",
+"n": "Héparine non fractionnée",
+"alt": "HNF, héparine sodique",
+"c": "blood",
+"amp": "Flacon 25 000 UI/5 ml (5000 UI/ml)",
+"use": "Embolie pulmonaire, syndrome coronarien aigu, ischémie de membre, insuffisance rénale sévère",
+"dose": [
+"EP : 80 UI/kg IV, puis 18 UI/kg/h",
+"SCA : 60 UI/kg IV (max 4000), puis 12 UI/kg/h (max 1000 UI/h)"
+],
+"dil": "Bolus : pur. Perfusion : 25 000 UI dans NaCl 0,9 % qsp 250 ml (100 UI/ml)",
+"rate": "10-25 UI/kg/h",
+"max": "SCA : bolus 4000 UI, 1000 UI/h",
+"warn": "Plusieurs dosages de flacon : relire deux fois. TCA ou anti-Xa à 6 h. Plaquettes : TIH. Antidote : protamine."
+},
+{
+"id": "d133",
+"n": "Énoxaparine",
+"alt": "",
+"c": "blood",
+"amp": "Seringue 40 mg/0,4 ml, 60 mg/0,6 ml et 80 mg/0,8 ml (100 mg/ml)",
+"use": "Maladie thromboembolique veineuse, syndrome coronarien aigu, prophylaxie",
+"dose": [
+"Curatif : 1 mg/kg SC toutes les 12 h",
+"ClCr < 30 ml/min : 1 mg/kg toutes les 24 h",
+"SCA ST+ thrombolysé : 30 mg IV d'abord ; si ≥ 75 ans, pas de bolus et 0,75 mg/kg toutes les 12 h",
+"Prophylaxie : 40 mg SC par jour ; 20-30 mg si ClCr < 30 ml/min"
+],
+"dil": "Pur, SC",
+"rate": "",
+"max": "SCA ST+ : deux premières doses 100 mg chacune (75 mg si ≥ 75 ans)",
+"warn": "Ne pas alterner avec l'héparine. Hématome rachidien après ponction lombaire : attendre 24 h après une dose curative."
+},
+{
+"id": "d134",
+"n": "Apixaban",
+"alt": "",
+"c": "blood",
+"amp": "Comprimé 5 mg ; comprimé 2,5 mg",
+"use": "Maladie thromboembolique veineuse, fibrillation atriale",
+"dose": [
+"EP ou TVP : 10 mg PO toutes les 12 h pendant 7 jours, puis 5 mg toutes les 12 h",
+"FA : 5 mg toutes les 12 h ; 2,5 mg si critères de réduction de dose"
+],
+"dil": "PO",
+"rate": "",
+"max": "20 mg/jour",
+"warn": "Pas si valve mécanique, syndrome des antiphospholipides ou grossesse. Vérifier carbamazépine, phénytoïne, azolés."
+},
+{
+"id": "d135",
+"n": "Rivaroxaban",
+"alt": "",
+"c": "blood",
+"amp": "Comprimé 15 mg ; comprimé 20 mg",
+"use": "Maladie thromboembolique veineuse, fibrillation atriale",
+"dose": [
+"EP ou TVP : 15 mg PO toutes les 12 h pendant 21 jours, puis 20 mg par jour",
+"FA : 20 mg par jour ; 15 mg si ClCr 15-49 ml/min"
+],
+"dil": "PO, en mangeant",
+"rate": "",
+"max": "30 mg/jour",
+"warn": "À jeun, l'absorption chute. Pas si valve mécanique, syndrome des antiphospholipides ou grossesse."
+},
+{
+"id": "d136",
+"n": "Altéplase",
+"alt": "rt-PA",
+"c": "blood",
+"amp": "Flacon poudre 50 mg avec 50 ml de solvant",
+"use": "AVC ischémique, embolie pulmonaire à haut risque, SCA ST+ sans angioplastie",
+"dose": [
+"AVC : 0,9 mg/kg IV, 10 % en bolus et le reste en 60 min",
+"EP avec choc : 100 mg IV en 2 h ; en arrêt, bolus de 50 mg",
+"SCA ST+ : bolus 15 mg, 0,75 mg/kg en 30 min (max 50 mg), 0,5 mg/kg en 60 min (max 35 mg)"
+],
+"dil": "Reconstituer 50 mg dans les 50 ml d'eau fournis (1 mg/ml)",
+"rate": "AVC : bolus en 1 min, reste en 60 min",
+"max": "AVC 90 mg ; EP 100 mg (1,5 mg/kg si < 65 kg) ; SCA ST+ 100 mg",
+"warn": "La dose de l'AVC n'est pas celle de l'EP. PA < 185/110 mmHg avant. AVC : ni anticoagulant ni antiagrégant pendant 24 h."
+},
+{
+"id": "d137",
+"n": "Ténectéplase",
+"alt": "TNK",
+"c": "blood",
+"amp": "Flacon poudre 40 mg ou 50 mg (5 mg/ml) ; flacon 25 mg pour l'AVC",
+"use": "SCA ST+ sans angioplastie dans les 120 min, AVC ischémique",
+"dose": [
+"SCA ST+ selon le poids : < 60 kg 30 mg, 60-69 kg 35 mg, 70-79 kg 40 mg, 80-89 kg 45 mg, ≥ 90 kg 50 mg",
+"SCA ST+ chez les > 75 ans : moitié de la dose",
+"AVC : 0,25 mg/kg IV"
+],
+"dil": "Reconstituer avec l'eau fournie à 5 mg/ml",
+"rate": "IVD unique en 5-10 s",
+"max": "SCA ST+ 50 mg ; AVC 25 mg",
+"warn": "Jamais la dose du SCA ST+ dans l'AVC. Précipite dans le glucosé : rincer avec NaCl 0,9 %. Si indisponible, altéplase."
+},
+{
+"id": "d138",
+"n": "Acide tranexamique",
+"alt": "",
+"c": "blood",
+"amp": "Ampoule 500 mg/5 ml (100 mg/ml)",
+"use": "Hémorragie traumatique < 3 h, hémorragie du post-partum < 3 h, ménorragies abondantes",
+"dose": [
+"Traumatisme : 1 g IV en 10 min, puis 1 g en 8 h",
+"Post-partum : 1 g IV en 10 min, à répéter après 30 min si le saignement persiste",
+"Ménorragies : 1 g PO toutes les 8 h, jusqu'à 5 jours"
+],
+"dil": "1 g dans 100 ml de NaCl 0,9 % ; deuxième gramme dans 500 ml",
+"rate": "1 g en 10 min",
+"max": "2 g en traumatologie",
+"warn": "Après 3 h, peut augmenter la mortalité. IVD rapide → hypotension ; fortes doses → convulsions. Inutile dans l'hémorragie digestive."
+},
+{
+"id": "d139",
+"n": "Vitamine K",
+"alt": "Phytoménadione",
+"c": "blood",
+"amp": "Ampoule 10 mg/1 ml",
+"use": "Hémorragie grave sous warfarine, INR très élevé",
+"dose": [
+"Hémorragie grave : 10 mg IV avec CCP",
+"INR > 10 sans saignement : 2,5-5 mg PO"
+],
+"dil": "10 mg dans 50-100 ml de NaCl 0,9 % ou de glucosé 5 %",
+"rate": "En 20-30 min, sans dépasser 1 mg/min",
+"max": "10 mg par dose",
+"warn": "Agit en 6-12 h : seule, elle n'arrête pas une hémorragie. Réaction anaphylactoïde si trop rapide. Pas d'IM."
+},
+{
+"id": "d140",
+"n": "Protamine",
+"alt": "Sulfate de protamine",
+"c": "blood",
+"amp": "Ampoule 50 mg/5 ml (10 mg/ml)",
+"use": "Antagonisation de l'héparine",
+"dose": [
+"Héparine : 1 mg IV pour 100 UI données dans les 2-3 dernières heures",
+"Énoxaparine < 8 h : 1 mg pour 1 mg ; 8-12 h : 0,5 mg pour 1 mg"
+],
+"dil": "Pur ou dans 50 ml de NaCl 0,9 %",
+"rate": "En 10 min, sans dépasser 5 mg/min",
+"max": "50 mg par dose",
+"warn": "Hypotension, bradycardie, anaphylaxie (allergie au poisson, exposition antérieure). N'antagonise que partiellement l'énoxaparine. L'excès anticoagule."
+},
+{
+"id": "d141",
+"n": "Concentré de complexe prothrombinique",
+"alt": "CCP 4 facteurs, PPSB",
+"c": "blood",
+"amp": "Flacon poudre 500 UI et 1000 UI",
+"use": "Hémorragie grave sous warfarine ou anti-Xa directs",
+"dose": [
+"Warfarine, INR 2-3,9 : 25 UI/kg IV",
+"INR 4-6 : 35 UI/kg ; INR > 6 : 50 UI/kg",
+"Anti-Xa directs : 2000 UI ou 25-50 UI/kg"
+],
+"dil": "Reconstituer avec le solvant fourni, 25 UI/ml",
+"rate": "Jusqu'à 8 ml/min (environ 200 UI/min)",
+"max": "2500, 3500 et 5000 UI respectivement",
+"warn": "Toujours avec vitamine K si warfarine. Thrombose. Certaines marques contiennent de l'héparine. Si indisponible : PFC 15 ml/kg."
+},
+{
+"id": "d142",
+"n": "Idarucizumab",
+"alt": "",
+"c": "blood",
+"amp": "Flacon 2,5 g/50 ml",
+"use": "Antagonisation du dabigatran : hémorragie grave ou chirurgie urgente",
+"dose": [
+"5 g IV (deux flacons de 2,5 g)"
+],
+"dil": "Pur",
+"rate": "Chaque flacon en 5-10 min, l'un après l'autre",
+"max": "5 g",
+"warn": "Pour le dabigatran seulement, pas l'apixaban ni le rivaroxaban. Si indisponible : CCP 50 UI/kg et discuter la dialyse."
+},
+{
+"id": "d143",
+"n": "Concentré de fibrinogène",
+"alt": "",
+"c": "blood",
+"amp": "Flacon poudre 1 g",
+"use": "Hémorragie grave avec fibrinogène < 1,5 g/L (< 2 g/L en obstétrique)",
+"dose": [
+"3-4 g IV, à répéter selon le dosage"
+],
+"dil": "Reconstituer 1 g dans 50 ml d'eau ppi, sans agiter",
+"rate": "Sans dépasser 5 ml/min ; plus vite seulement si hémorragie massive",
+"max": "",
+"warn": "Thrombose. Si indisponible : cryoprécipité 10 unités (deux pools). Doser tôt le fibrinogène dans l'hémorragie du post-partum."
+},
+{
+"id": "d144",
+"n": "Oxytocine",
+"alt": "",
+"c": "ob",
+"amp": "Ampoule 10 UI/1 ml (aussi 5 UI/ml)",
+"use": "Prévention et traitement de l'hémorragie du post-partum",
+"dose": [
+"Prévention : 10 UI IM après la naissance de l'enfant",
+"Hémorragie : 5 UI IV lent, à répéter une fois si besoin, puis 10 UI/h pendant 4 h"
+],
+"dil": "Bolus : pur ou dans 10 ml de NaCl 0,9 %. Perfusion : 40 UI dans NaCl 0,9 % qsp 500 ml (0,08 UI/ml)",
+"rate": "5 UI en 1-2 min ou plus ; perfusion 10 UI/h",
+"max": "40 UI dans la perfusion",
+"warn": "IVD rapide → hypotension et arrêt. Gros volumes → hyponatrémie. Conserver au réfrigérateur."
+},
+{
+"id": "d145",
+"n": "Misoprostol",
+"alt": "",
+"c": "ob",
+"amp": "Comprimé 200 mcg",
+"use": "Hémorragie du post-partum si échec ou absence d'oxytocine, fausse couche précoce",
+"dose": [
+"Hémorragie : 800 mcg sublingual dose unique",
+"Fausse couche incomplète < 13 SA : 600 mcg PO ou 400 mcg sublingual"
+],
+"dil": "Sublingual, PO ou vaginal",
+"rate": "",
+"max": "800 mcg par dose",
+"warn": "Fièvre et frissons attendus. Contre-indiqué si grossesse évolutive désirée. Rupture utérine sur utérus cicatriciel en fin de grossesse."
+},
+{
+"id": "d146",
+"n": "Méthylergométrine",
+"alt": "Méthylergonovine",
+"c": "ob",
+"amp": "Ampoule 0,2 mg/1 ml",
+"use": "Hémorragie du post-partum par atonie utérine",
+"dose": [
+"0,2 mg IM, à répéter toutes les 2-4 h"
+],
+"dil": "Pur, IM",
+"rate": "",
+"max": "5 doses (1 mg)",
+"warn": "Contre-indiquée si HTA, pré-éclampsie ou coronaropathie. Éviter l'IV. Si seule l'ergométrine est disponible : 0,2-0,5 mg IM."
+},
+{
+"id": "d147",
+"n": "Carboprost",
+"alt": "",
+"c": "ob",
+"amp": "Ampoule 0,25 mg/1 ml",
+"use": "Hémorragie du post-partum réfractaire à l'oxytocine",
+"dose": [
+"0,25 mg IM profond, à répéter toutes les 15-90 min"
+],
+"dil": "Pur, IM",
+"rate": "",
+"max": "2 mg (8 doses)",
+"warn": "Contre-indiqué dans l'asthme. Jamais IV. Diarrhée, vomissements, fièvre. Conserver au réfrigérateur."
+},
+{
+"id": "d148",
+"n": "Sulfate de magnésium",
+"alt": "",
+"c": "ob",
+"amp": "Ampoule 50 % 10 ml (5 g) ; dosage variable selon le pays",
+"use": "Éclampsie, pré-éclampsie sévère, torsades de pointes, asthme sévère",
+"dose": [
+"Éclampsie : 4 g IV, puis 1 g/h pendant 24 h ; si récidive, 2 g IV de plus",
+"Torsades : 2 g IV",
+"Asthme : 2 g IV dose unique"
+],
+"dil": "Charge : 4 g (8 ml à 50 %) dans 100 ml de NaCl 0,9 %. Perfusion : 20 g (40 ml à 50 %) + 460 ml de NaCl 0,9 %, volume final 500 ml (40 mg/ml)",
+"rate": "Éclampsie : charge en 5-15 min ; torsades en 10 min, IVD si pas de pouls ; asthme en 20 min ; perfusion 1-2 g/h",
+"max": "2 g/h",
+"warn": "Perte des ROT → arrêter. Antidote : gluconate de calcium 10 % 10 ml IV. Insuffisance rénale : réduire de moitié ou arrêter la perfusion. Jamais de 50 % pur en IV."
+},
+{
+"id": "d149",
+"n": "Nifédipine",
+"alt": "",
+"c": "ob",
+"amp": "Capsule à libération immédiate 10 mg ; comprimé 20 mg",
+"use": "HTA sévère de la grossesse, menace d'accouchement prématuré",
+"dose": [
+"HTA : 10 mg PO, puis 20 mg toutes les 20 min, 2 doses de plus",
+"Menace d'accouchement prématuré : 20 mg PO, puis 10-20 mg toutes les 6-8 h"
+],
+"dil": "PO, à avaler",
+"rate": "",
+"max": "50 mg la première heure pour l'HTA",
+"warn": "Jamais sublingual ni croqué : hypotension brutale. Pas dans la poussée hypertensive hors grossesse. Éviter si cardiopathie."
+},
+{
+"id": "d150",
+"n": "Bétaméthasone",
+"alt": "",
+"c": "ob",
+"amp": "Suspension 6 mg/ml ou ampoule 4 mg/ml : lire l'étiquette",
+"use": "Maturation pulmonaire fœtale si menace d'accouchement prématuré",
+"dose": [
+"12 mg IM, 2 doses à 24 h d'intervalle, de 24 à 34 SA"
+],
+"dil": "Pur, IM",
+"rate": "",
+"max": "24 mg par cure",
+"warn": "Ne pas retarder le transfert pour la deuxième dose. Augmente la glycémie maternelle pendant des jours. Si indisponible : dexaméthasone 6 mg IM toutes les 12 h, 4 doses."
+}
+]

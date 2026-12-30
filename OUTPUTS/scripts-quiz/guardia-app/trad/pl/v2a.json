@@ -1,0 +1,2529 @@
+[
+{
+"id": "047",
+"sp": "electro",
+"t": "Hiperkaliemia",
+"s": "Potas ≥ 6 mEq/l lub zmiany w EKG",
+"sev": "high",
+"k": [
+[
+"≥ 6 mEq/l",
+"potas w surowicy"
+],
+[
+"Szpiczaste załamki T",
+"pierwszy objaw w EKG"
+],
+[
+"Szerokie QRS",
+"już pilne"
+]
+],
+"ask": [
+"12-odprowadzeniowe EKG od razu, przed laboratorium",
+"Elektrolity i gazometria",
+"Mocznik, kreatynina, glikemia",
+"Digoksyna?"
+],
+"pearl": "Wapń nie obniża potasu: chroni serce przez 30-60 min.",
+"steps": [
+{
+"h": "Zmiany w EKG: chronić serce",
+"d": [
+"Glukonian wapnia 10% · 10-30 ml i.v."
+],
+"n": "10 ml w 5-10 min, powtórzyć, jeśli zmiany w EKG się utrzymują, lub 30 ml w 10 min (UKKA). Przy digoksynie: w 20-30 min."
+},
+{
+"h": "Przesunąć K⁺ do komórek",
+"d": [
+"Insulina krótkodziałająca · 10 j. i.v.",
+"Glukoza · 25 g i.v. (50 ml 50% lub 250 ml 10%)",
+"Salbutamol w nebulizacji · 10-20 mg"
+],
+"n": "Insulina z glukozą w 15-30 min. Salbutamol 10 mg w chorobie wieńcowej."
+},
+{
+"h": "Glikemia wyjściowa < 126 mg/dl (7 mmol/l)?",
+"d": [
+"Glukoza 10% · 50 ml/h i.v. przez 5 h"
+],
+"n": "Po insulinie z glukozą."
+},
+{
+"h": "Kwasica metaboliczna z pH < 7,2?",
+"d": [
+"Wodorowęglan sodu · 50 mEq i.v."
+],
+"n": "50 ml 8,4% w 5-10 min. Nie rutynowo."
+},
+{
+"h": "Usunąć K⁺",
+"d": [
+"Furosemid · 40-80 mg i.v. powoli",
+"Cyklokrzemian sodowo-cyrkonowy · 10 g p.o. co 8 h"
+],
+"n": "Furosemid tylko przy zachowanej diurezie. Lek wiążący potas: do 72 h."
+}
+],
+"warn": [
+"Wapń i wodorowęglan w jednej linii: wytrącają się",
+"Insulina bez glikemii co godzinę: późna hipoglikemia, gorsza w niewydolności nerek",
+"Zaufanie do prawidłowego EKG"
+],
+"call": [
+"EKG się nie normalizuje, bezmocz, K⁺ ≥ 6,5 mimo leczenia lub pacjent dializowany → OIT i nefrolog"
+],
+"out": [
+"Powtórzyć EKG",
+"K⁺ po 1, 2, 4 i 6 h",
+"Glikemia co godzinę przez 6 h",
+"Odstawiono inhibitor ACE, spironolakton, preparaty K⁺"
+],
+"kw": [
+"wysoki potas",
+"osłabienie",
+"szpiczaste T",
+"dializa",
+"niewydolność nerek"
+],
+"ref": "UKKA 2023, ERC 2021",
+"ecg": [
+[
+"Szpiczaste T",
+"peakedT"
+],
+[
+"Szerokie QRS",
+"wideQRS"
+]
+]
+},
+{
+"id": "048",
+"sp": "electro",
+"t": "Hipokaliemia",
+"s": "K⁺ < 3,5 mEq/l; ciężka przy < 2,5 lub zmianach w EKG",
+"sev": "high",
+"k": [
+[
+"< 2,5 mEq/l",
+"ciężkie"
+],
+[
+"Fale U, długi QT",
+"objawy w EKG"
+],
+[
+"Niskie Mg²⁺",
+"zwykle towarzyszy"
+]
+],
+"ask": [
+"12-odprowadzeniowe EKG",
+"Elektrolity z magnezem",
+"Kreatynina i gazometria",
+"Diuretyki, wymioty, biegunka, insulina, beta-mimetyki?"
+],
+"pearl": "Jeśli potas nie rośnie, magnez jest niski: uzupełnić oba.",
+"steps": [
+{
+"h": "Łagodna, bez zmian w EKG (3,0-3,4)",
+"d": [
+"Chlorek potasu · 20-40 mEq p.o., 2-3 razy na dobę"
+],
+"n": "Z posiłkiem."
+},
+{
+"h": "< 3,0, zmiany w EKG lub nie może połykać",
+"d": [
+"Chlorek potasu · 40 mEq w 1 l 0,9% NaCl i.v."
+],
+"n": "250 ml/h = 10 mEq/h. Bezpieczne do żyły obwodowej."
+},
+{
+"h": "< 2,5 z arytmią lub porażeniem",
+"d": [
+"Chlorek potasu · do 20 mEq/h i.v."
+],
+"n": "Pompą infuzyjną, najlepiej linia centralna, ciągłe EKG."
+},
+{
+"h": "Niski magnez, długi QT lub oporna",
+"d": [
+"Siarczan magnezu · 2 g i.v."
+],
+"n": "W 100 ml 0,9% NaCl w 30-60 min. Torsades: w 10 min."
+},
+{
+"h": "NZK lub zagrażające NZK",
+"d": [
+"Chlorek potasu · 20 mEq i.v. w 10 min",
+"Potem 10 mEq i.v. w 5-10 min"
+],
+"n": "Rozcieńczony, linia centralna, obecny zespół resuscytacyjny."
+}
+],
+"warn": [
+"Nierozcieńczony potas i.v. w bolusie: zabija",
+"Rozcieńczanie w glukozie: wyrzut insuliny jeszcze obniża K⁺",
+"Pełne dawki w niewydolności nerek: połowa i wczesna kontrola"
+],
+"call": [
+"K⁺ < 2,5, arytmia, osłabienie oddechowe lub potrzeba > 10 mEq/h → łóżko monitorowane lub OIT"
+],
+"out": [
+"K⁺ co 2-4 h podczas uzupełniania i.v.",
+"Powtórzyć EKG",
+"Wyrównano Mg²⁺",
+"Ustalono przyczynę i odstawiono lek"
+],
+"kw": [
+"niski potas",
+"osłabienie",
+"kurcze mięśni",
+"fala U",
+"diuretyki",
+"porażenie"
+],
+"ref": "ERC 2021, AHA 2020",
+"ecg": [
+[
+"Ryzyko torsades",
+"torsades"
+]
+]
+},
+{
+"id": "049",
+"sp": "electro",
+"t": "Ciężka objawowa hiponatremia",
+"s": "Niski sód z drgawkami, śpiączką, wymiotami lub niewydolnością oddechową",
+"sev": "max",
+"k": [
+[
+"Drgawki lub śpiączka",
+"leczyć przed przyczyną"
+],
+[
+"+5 mEq/l",
+"wzrost cofający obrzęk"
+],
+[
+"≤ 10 mEq/l",
+"maksimum w pierwszych 24 h"
+]
+],
+"ask": [
+"Sód, potas, glikemia",
+"Osmolalność surowicy, osmolalność moczu i sód w moczu",
+"Kreatynina, gazometria",
+"TK głowy przy objawach ogniskowych, urazie lub braku poprawy"
+],
+"pearl": "O hipertonicznym NaCl decydują objawy, nie liczba.",
+"steps": [
+{
+"h": "Zabezpieczyć drogi oddechowe, tlen, monitor",
+"d": []
+},
+{
+"h": "Hipertoniczny NaCl od razu",
+"d": [
+"NaCl 3% · 150 ml i.v. w 20 min"
+],
+"n": "Można do żyły obwodowej. Brak worka 3%: z 500 ml 0,9% NaCl usunąć 55 ml i dodać 55 ml 20% NaCl."
+},
+{
+"h": "Na⁺ po 20 min; nadal objawy?",
+"d": [
+"NaCl 3% · powtórzyć 150 ml w 20 min"
+],
+"n": "Do ustąpienia objawów lub wzrostu Na⁺ o 5 mEq/l; zwykle maksymalnie 3 bolusy."
+},
+{
+"h": "Poprawa: przerwać hipertoniczny",
+"d": [
+"NaCl 0,9% · minimalna objętość do utrzymania dostępu"
+],
+"n": "Potem leczenie przyczynowe."
+},
+{
+"h": "Zbyt szybki wzrost (> 10 w 24 h)",
+"d": [
+"Glukoza 5% · 10 ml/kg i.v. w 1 h",
+"Desmopresyna · 2 mcg i.v."
+],
+"n": "Po konsultacji ze specjalistą. Desmopresyna najczęściej co 8 h."
+}
+],
+"warn": [
+"Korekta do normy: demielinizacja osmotyczna, nieodwracalna",
+"Alkoholizm, niedożywienie, choroba wątroby, niski K⁺ lub Na⁺ ≤ 105: limit 8 mEq/l w 24 h",
+"0,9% NaCl w SIADH: sód może dalej spadać",
+"Uzupełnianie potasu też podnosi sód"
+],
+"call": [
+"Wszystkie przypadki → OIT",
+"Śpiączka mimo +5 mEq/l → TK głowy, inna przyczyna"
+],
+"out": [
+"Na⁺ po 1, 6, 12 i 24 h",
+"Diureza co godzinę: > 100 ml/h ostrzega przed nadmierną korektą",
+"Limit na 24 h wpisany w kartę"
+],
+"kw": [
+"niski sód",
+"drgawki",
+"splątanie",
+"maraton",
+"ecstasy",
+"SIADH"
+],
+"ref": "ESE/ESICM/ERA-EDTA 2014"
+},
+{
+"id": "050",
+"sp": "electro",
+"t": "Hiponatremia bez ciężkich objawów",
+"s": "Na⁺ < 135 mEq/l bez drgawek, śpiączki i wymiotów",
+"sev": "mod",
+"k": [
+[
+"< 135 mEq/l",
+"definicja"
+],
+[
+"Stan nawodnienia",
+"kieruje leczeniem"
+],
+[
+"≤ 10 mEq/l",
+"maksimum w pierwszych 24 h"
+]
+],
+"ask": [
+"Glikemia: dodać 2,4 mEq/l na każde 100 mg/dl (5,5 mmol/l) powyżej normy",
+"Osmolalność surowicy",
+"Osmolalność moczu i sód w moczu",
+"Potas, kreatynina, TSH, kortyzol poranny",
+"Tiazyd, SSRI, karbamazepina?"
+],
+"pearl": "Na⁺ w moczu ≤ 30 mEq/l sugeruje małą objętość efektywną; > 30 z euwolemią i bez diuretyku sugeruje SIADH.",
+"steps": [
+{
+"h": "Odstawić lek sprawczy i płyny hipotoniczne",
+"d": []
+},
+{
+"h": "Pacjent odwodniony",
+"d": [
+"NaCl 0,9% · 0,5-1 ml/kg/h i.v."
+],
+"n": "Hipotensja: pierwszeństwo mają bolusy 500 ml."
+},
+{
+"h": "Euwolemia (SIADH)",
+"d": [
+"Ograniczenie płynów · < 1 l/dobę",
+"Mocznik · 0,25-0,5 g/kg/dobę p.o."
+],
+"n": "Mocznik to drugi rzut, jeśli dostępny."
+},
+{
+"h": "Obrzęki: niewydolność serca, marskość",
+"d": [
+"Ograniczenie płynów · < 1 l/dobę",
+"Furosemid · 40 mg i.v."
+],
+"n": "Furosemid przy przewodnieniu."
+},
+{
+"h": "Podejrzenie niewydolności nadnerczy",
+"d": [
+"Hydrokortyzon · 100 mg i.v."
+],
+"n": "Najpierw pobrać kortyzol, jeśli to nie opóźnia."
+},
+{
+"h": "Nowe splątanie lub silne nudności",
+"d": [
+"NaCl 3% · 150 ml i.v. w 20 min, raz"
+],
+"n": "Potem ponownie Na⁺."
+}
+],
+"warn": [
+"Sól fizjologiczna u odwodnionego: po przywróceniu objętości diureza wodna powoduje nadmierną korektę",
+"Limit 8 mEq/l na 24 h w alkoholizmie, niedożywieniu, chorobie wątroby lub niskim K⁺",
+"Ponowne włączenie tiazydu przy wypisie",
+"Rozpoznanie SIADH bez sprawdzenia kortyzolu i tarczycy"
+],
+"call": [
+"Na⁺ < 125, nowe objawy lub niejasna przyczyna → przyjąć",
+"Drgawki, śpiączka, wymioty → protokół ciężkiej i OIT"
+],
+"out": [
+"Na⁺ co 6 h w 1. dobie, jeśli leczony",
+"Diureza",
+"Odstawiono lek sprawczy",
+"Przy wypisie ustalono datę kontroli Na⁺"
+],
+"kw": [
+"niski sód",
+"SIADH",
+"tiazyd",
+"upadki u starszych",
+"splątanie"
+],
+"ref": "ESE/ESICM/ERA-EDTA 2014"
+},
+{
+"id": "051",
+"sp": "electro",
+"t": "Hipernatremia",
+"s": "Na⁺ > 145 mEq/l; ciężka przy > 160 lub zaburzeniach świadomości",
+"sev": "high",
+"k": [
+[
+"> 145 mEq/l",
+"definicja"
+],
+[
+"Niedobór wody",
+"prawie zawsze przyczyna"
+],
+[
+"≤ 10 mEq/l",
+"spadek na 24 h, jeśli przewlekła"
+]
+],
+"ask": [
+"Sód, potas, glikemia, wapń",
+"Kreatynina i mocznik",
+"Osmolalność moczu i diureza",
+"Początek: poniżej czy powyżej 48 h?"
+],
+"pearl": "Niedobór wody w litrach = 0,6 × kg × (Na⁺/140 − 1). U kobiet i starszych mężczyzn 0,5.",
+"steps": [
+{
+"h": "Najpierw wstrząs",
+"d": [
+"NaCl 0,9% lub krystaloid zbilansowany · 500 ml i.v. w 15 min"
+],
+"n": "Powtarzać do przywrócenia perfuzji."
+},
+{
+"h": "Obliczyć niedobór wody",
+"d": [],
+"n": "Mężczyzna 70 kg, Na⁺ 160: 0,6 × 70 × 0,14 = 6 l."
+},
+{
+"h": "Uzupełnić wodę, najlepiej dojelitowo",
+"d": [
+"Woda doustnie lub przez sondę · 200-300 ml co 4 h",
+"Glukoza 5% · 100-150 ml/h i.v."
+],
+"n": "Cel: obniżać Na⁺ o 0,4 mEq/l/h. Dodać bieżące straty i korygować według każdego Na⁺."
+},
+{
+"h": "Ostra (< 48 h, nadmiar soli)",
+"d": [
+"Glukoza 5% i.v. · szybciej"
+],
+"n": "Do 1-2 mEq/l/h, na OIT."
+},
+{
+"h": "Poliuria z rozcieńczonym moczem: moczówka prosta",
+"d": [
+"Desmopresyna · 1-2 mcg i.v. lub s.c. co 12 h"
+],
+"n": "Straty z moczem uzupełniać wodą. Ściśle kontrolować Na⁺."
+}
+],
+"warn": [
+"Szybka korekta przewlekłej hipernatremii: obrzęk mózgu i drgawki",
+"Szybka glukoza 5%: hiperglikemia i dalsza utrata wody",
+"0,9% NaCl jako jedyny płyn po ustąpieniu wstrząsu"
+],
+"call": [
+"Na⁺ > 160, śpiączka, drgawki lub moczówka prosta → OIT"
+],
+"out": [
+"Na⁺ co 4-6 h",
+"Glikemia co 4-6 h",
+"Bilans płynów",
+"Przy wypisie zapewniony dostęp do wody"
+],
+"kw": [
+"wysoki sód",
+"odwodnienie",
+"osoba starsza",
+"pragnienie",
+"moczówka prosta",
+"dom opieki"
+],
+"ref": "NICE CG174, Adrogué-Madias 2000"
+},
+{
+"id": "052",
+"sp": "electro",
+"t": "Hipokalcemia",
+"s": "Niski wapń zjonizowany z tężyczką, drgawkami lub długim QT",
+"sev": "high",
+"k": [
+[
+"< 7,6 mg/dl",
+"ciężka (1,9 mmol/l)"
+],
+[
+"Długi QT",
+"objaw w EKG"
+],
+[
+"Tężyczka, stridor",
+"leczyć od razu"
+]
+],
+"ask": [
+"12-odprowadzeniowe EKG",
+"Wapń zjonizowany lub całkowity z albuminą",
+"Magnez, fosforany, potas",
+"Kreatynina, PTH, witamina D",
+"Niedawna operacja tarczycy lub przytarczyc?"
+],
+"pearl": "Skorygowany Ca (mg/dl) = całkowity + 0,8 × (4 − albumina w g/dl). Lepszy jest wapń zjonizowany.",
+"steps": [
+{
+"h": "Objawy, długi QT lub ciężka",
+"d": [
+"Glukonian wapnia 10% · 10-20 ml i.v."
+],
+"n": "W 50-100 ml 5% glukozy w 10 min z monitorem EKG. Powtarzać do ustąpienia objawów."
+},
+{
+"h": "Potem wlew ciągły",
+"d": [
+"Glukonian wapnia 10% · 100 ml w 1 l 0,9% NaCl lub 5% glukozy"
+],
+"n": "50-100 ml/h, miareczkować według wapnia."
+},
+{
+"h": "Niski magnez",
+"d": [
+"Siarczan magnezu · 2 g i.v."
+],
+"n": "W 100 ml 0,9% NaCl w 15-30 min. Wolniej i mniej w niewydolności nerek."
+},
+{
+"h": "Łagodna, bez objawów",
+"d": [
+"Węglan wapnia · 1-2 g wapnia elementarnego/dobę p.o., w dawkach podzielonych",
+"Kalcytriol · 0,25-0,5 mcg p.o. co 12 h"
+],
+"n": "Kalcytriol w niedoczynności przytarczyc lub niewydolności nerek."
+}
+],
+"warn": [
+"Mieszanie wapnia z wodorowęglanem lub fosforanem: wytrąca się",
+"Szybki bolus: bradykardia i NZK, zwłaszcza przy digoksynie",
+"Pominięcie magnezu: wapń nie wzrośnie",
+"Chlorek wapnia do małej żyły: martwica; ma 3 razy więcej wapnia na ml"
+],
+"call": [
+"Drgawki, skurcz krtani, arytmia lub potrzebny wlew → łóżko monitorowane lub OIT",
+"Po operacji szyi → chirurg i endokrynolog",
+"Pacjent dializowany → nefrolog przed dużym wlewem"
+],
+"out": [
+"Ca²⁺ po 1 h, potem co 4-6 h",
+"QT się znormalizował",
+"Wyrównano Mg²⁺",
+"Wapń doustny włączony przed zakończeniem wlewu"
+],
+"kw": [
+"niski wapń",
+"tężyczka",
+"kurcze mięśni",
+"mrowienie",
+"Trousseau",
+"tyreoidektomia"
+],
+"ref": "Society for Endocrinology 2016"
+},
+{
+"id": "053",
+"sp": "electro",
+"t": "Hiperkalcemia",
+"s": "Wapń ≥ 14 mg/dl lub objawy przy każdej wartości",
+"sev": "high",
+"k": [
+[
+"≥ 14 mg/dl",
+"ciężka (3,5 mmol/l)"
+],
+[
+"Krótki QT",
+"objaw w EKG"
+],
+[
+"Nowotwór lub PTH",
+"9 na 10 przypadków"
+]
+],
+"ask": [
+"12-odprowadzeniowe EKG",
+"Wapń z albuminą lub wapń zjonizowany",
+"Kreatynina, potas, magnez, fosforany",
+"PTH przed leczeniem",
+"Witamina D, lit, tiazydy?"
+],
+"pearl": "Każdy trafia odwodniony: płyn to pierwszy lek. Bisfosfonian działa po 2-4 dniach, więc podać wcześnie.",
+"steps": [
+{
+"h": "Nawodnić",
+"d": [
+"NaCl 0,9% · 1 l i.v. w 1-2 h",
+"Potem 200 ml/h"
+],
+"n": "4-6 l w pierwszych 24 h; mniej w niewydolności serca lub nerek."
+},
+{
+"h": "Ciężka lub objawowa: szybki pomost",
+"d": [
+"Kalcytonina · 4 j./kg s.c. lub i.m. co 12 h"
+],
+"n": "Działa po 4-6 h, przestaje po 48 h."
+},
+{
+"h": "Po nawodnieniu",
+"d": [
+"Kwas zoledronowy · 4 mg i.v."
+],
+"n": "W 100 ml 0,9% NaCl w co najmniej 15 min. Alternatywa: pamidronian 60-90 mg w 500 ml w 4 h."
+},
+{
+"h": "CrCl < 35 ml/min lub oporna w nowotworze",
+"d": [
+"Denosumab · 120 mg s.c."
+],
+"n": "Decyzja specjalisty. Ryzyko długiej hipokalcemii: sprawdzić witaminę D."
+},
+{
+"h": "Chłoniak, sarkoidoza, nadmiar witaminy D",
+"d": [
+"Prednizon · 40 mg p.o. raz na dobę"
+],
+"n": "Najpierw omówić, jeśli nie ma jeszcze biopsji chłoniaka."
+}
+],
+"warn": [
+"Rutynowy furosemid: nasila odwodnienie; tylko przy przewodnieniu",
+"Kwas zoledronowy przed płynami: niewydolność nerek",
+"Digoksyna: hiperkalcemia zwiększa toksyczność"
+],
+"call": [
+"Ca ≥ 14 mg/dl, śpiączka, arytmia → OIT",
+"Ca > 18 mg/dl, bezmocz lub niewydolność serca → nefrolog, dializa"
+],
+"out": [
+"Ca²⁺ i kreatynina co 6-12 h",
+"Diureza > 100 ml/h",
+"Uzupełniono K⁺ i Mg²⁺",
+"Zlecono diagnostykę nowotworu i PTH"
+],
+"kw": [
+"wysoki wapń",
+"splątanie",
+"zaparcie",
+"poliuria",
+"nowotwór",
+"szpiczak"
+],
+"ref": "Society for Endocrinology 2016, Endocrine Society 2023"
+},
+{
+"id": "054",
+"sp": "electro",
+"t": "Hipomagnezemia",
+"s": "Mg²⁺ < 1,7 mg/dl; ciężka przy < 1,2 lub objawach",
+"sev": "high",
+"k": [
+[
+"< 1,2 mg/dl",
+"ciężka (0,5 mmol/l)"
+],
+[
+"Torsades",
+"najgroźniejsze ryzyko"
+],
+[
+"Niskie K⁺ i Ca²⁺",
+"podejrzewać magnez"
+]
+],
+"ask": [
+"12-odprowadzeniowe EKG",
+"Magnez, potas, wapń, fosforany",
+"Kreatynina przed kolejnymi dawkami",
+"Alkohol, IPP, diuretyki, biegunka, cisplatyna?"
+],
+"pearl": "Magnez w surowicy może być prawidłowy przy pustych zapasach: leczyć, jeśli K⁺ lub Ca²⁺ są oporne.",
+"steps": [
+{
+"h": "Torsades",
+"d": [
+"Siarczan magnezu · 2 g i.v. w 10 min"
+],
+"n": "4 ml 50% w 100 ml 0,9% NaCl. Bez tętna: defibrylować i podać 2 g w bolusie."
+},
+{
+"h": "Drgawki lub ciężkie objawy",
+"d": [
+"Siarczan magnezu · 2 g i.v. w 15 min"
+],
+"n": "Rozcieńczony w 100 ml."
+},
+{
+"h": "Potem uzupełnić zapasy",
+"d": [
+"Siarczan magnezu · 4-6 g i.v. w 24 h"
+],
+"n": "W 500-1000 ml 0,9% NaCl lub 5% glukozy. Połowa przy CrCl < 30."
+},
+{
+"h": "Łagodna, bez objawów",
+"d": [
+"Tlenek magnezu · 400 mg p.o., 1-2 razy na dobę"
+],
+"n": "Dawkę ogranicza biegunka."
+},
+{
+"h": "Wyrównać K⁺ i Ca²⁺",
+"d": [],
+"n": "Równolegle; bez magnezu nie wzrosną."
+}
+],
+"warn": [
+"Szybki bolus u pacjenta z tętnem: hipotensja i bradykardia",
+"Pełne dawki w niewydolności nerek: zatrzymanie oddechu",
+"Mylenie gramów, ml i mEq: 1 g = 8 mEq = 2 ml 50%",
+"Brak gotowej odtrutki: glukonian wapnia 10% 10-20 ml i.v. w 5-10 min"
+],
+"call": [
+"Arytmia, drgawki lub Mg²⁺ < 1,2 mg/dl → łóżko monitorowane",
+"CrCl < 30 → nefrolog"
+],
+"out": [
+"Obecne odruchy kolanowe",
+"Częstość oddechów > 12",
+"Mg²⁺ 6-12 h po dawce",
+"Zweryfikowano IPP lub diuretyk"
+],
+"kw": [
+"niski magnez",
+"torsades",
+"alkohol",
+"drżenie",
+"długi QT",
+"IPP"
+],
+"ref": "AHA 2020, ERC 2021",
+"ecg": [
+[
+"Torsades",
+"torsades"
+]
+]
+},
+{
+"id": "055",
+"sp": "electro",
+"t": "Hipofosfatemia",
+"s": "Fosforany < 2,5 mg/dl; ciężka przy < 1 mg/dl",
+"sev": "mod",
+"k": [
+[
+"< 1 mg/dl",
+"ciężka (0,32 mmol/l)"
+],
+[
+"Słaby oddech",
+"trudne odzwyczajanie, zmęczenie"
+],
+[
+"Ponowne odżywianie, DKA",
+"klasyczne sytuacje"
+]
+],
+"ask": [
+"Fosforany, wapń, magnez",
+"Potas: decyduje o wyborze soli",
+"Kreatynina i CK",
+"Alkohol, niedożywienie, ponowne odżywianie, insulina?"
+],
+"pearl": "Ponowne odżywianie: fosforany spadają w pierwszych 72 h żywienia. Tiamina przed kaloriami.",
+"steps": [
+{
+"h": "Ryzyko zespołu ponownego odżywienia",
+"d": [
+"Tiamina · 200-300 mg i.v. raz na dobę"
+],
+"n": "Pierwsza dawka przed glukozą lub żywieniem. Zacząć żywienie od ≤ 10 kcal/kg/dobę."
+},
+{
+"h": "Łagodna lub umiarkowana, może połykać",
+"d": [
+"Fosforany doustne · 500 mg fosforu elementarnego, 2-3 razy na dobę"
+],
+"n": "500 mg = 16 mmol. Może wywołać biegunkę."
+},
+{
+"h": "< 1 mg/dl lub objawowa",
+"d": [
+"Fosforan potasu lub sodu · 0,25-0,5 mmol/kg i.v. (maksymalnie 45 mmol)"
+],
+"n": "W 8-12 h, ≤ 7 mmol/h. W 0,9% NaCl lub 5% glukozie, ≤ 30 mmol na 500 ml. Najpierw wyrównać niski Ca²⁺. Sól sodowa przy K⁺ ≥ 4."
+},
+{
+"h": "Kontrola i powtórzenie",
+"d": [],
+"n": "Fosforany 2-4 h po zakończeniu. Przejść na doustne przy > 2 mg/dl (0,65 mmol/l)."
+}
+],
+"warn": [
+"Bolus i.v.: śmiertelna hipokalcemia i arytmia",
+"Ta sama linia co wapń: wytrąca się",
+"Zlecanie w ml: zlecać w mmol; fosforan potasu 3 mmol/ml zawiera 4,4 mEq K⁺/ml",
+"Niewydolność nerek: połowa dawki lub nie podawać i.v."
+],
+"call": [
+"Osłabienie oddechowe, arytmia, rabdomioliza lub hemoliza → OIT",
+"CrCl < 30 → nefrolog przed i.v."
+],
+"out": [
+"Fosforany, Ca²⁺, K⁺, Mg²⁺ co 6-12 h",
+"Monitor EKG przy soli potasowej",
+"Plan żywienia"
+],
+"kw": [
+"niskie fosforany",
+"zespół ponownego odżywienia",
+"osłabienie",
+"anoreksja",
+"alkohol"
+],
+"ref": "NICE CG32 (refeeding), product labeling"
+},
+{
+"id": "056",
+"sp": "electro",
+"t": "Kwasica metaboliczna: szukanie przyczyny",
+"s": "pH < 7,35 z HCO₃⁻ < 22 mEq/l",
+"sev": "high",
+"k": [
+[
+"> 12 mEq/l",
+"duża luka anionowa"
+],
+[
+"Mleczany, ketony",
+"pierwsze dwie odpowiedzi"
+],
+[
+"pH < 7,1",
+"zagrożenie życia"
+]
+],
+"ask": [
+"Gazometria z mleczanami",
+"Elektrolity: luka = Na⁺ − (Cl⁻ + HCO₃⁻)",
+"Glikemia i ketony",
+"Kreatynina, albumina, osmolalność",
+"Salicylany i toksyczne alkohole przy braku wyjaśnienia"
+],
+"pearl": "Dodać do luki 2,5 na każdy 1 g/dl albuminy poniżej 4.",
+"steps": [
+{
+"h": "Czy oddech kompensuje?",
+"d": [],
+"n": "Oczekiwane pCO₂ = 1,5 × HCO₃⁻ + 8 (± 2). Jeśli wyższe, pacjent się męczy."
+},
+{
+"h": "Duża luka: leczyć przyczynę",
+"d": [],
+"n": "Mleczany: wstrząs, niedokrwienie, metformina. Ketony: cukrzyca, alkohol, SGLT2. Także mocznica, salicylany, metanol, glikol etylenowy."
+},
+{
+"h": "Wstrząs z wysokimi mleczanami",
+"d": [
+"Krystaloid zbilansowany · 30 ml/kg i.v. w 3 h"
+],
+"n": "Oraz opanowanie źródła i leki wazopresyjne."
+},
+{
+"h": "Alkoholowa kwasica ketonowa",
+"d": [
+"Tiamina · 200 mg i.v.",
+"Glukoza 5% w 0,9% NaCl · 150-250 ml/h i.v."
+]
+},
+{
+"h": "Podejrzenie toksycznego alkoholu",
+"d": [
+"Fomepizol · 15 mg/kg i.v. w 30 min"
+],
+"n": "W 100 ml 0,9% NaCl. Alternatywa: etanol według lokalnego protokołu."
+},
+{
+"h": "pH ≤ 7,2 z ciężkim AKI lub utrata przy prawidłowej luce",
+"d": [
+"Wodorowęglan sodu · 1-2 mEq/kg i.v. w 1-2 h"
+],
+"n": "Najpierw wyrównać K⁺; upewnić się, że wentylacja wystarcza."
+}
+],
+"warn": [
+"Prawidłowa luka nie jest łagodna: sprawdzić K⁺",
+"Intubacja bez odtworzenia dużej wentylacji minutowej: NZK",
+"Leczenie pH, a nie przyczyny"
+],
+"call": [
+"pH < 7,1, rosnące mleczany lub toksyczny alkohol → OIT i nefrolog",
+"Podejrzenie kwasicy mleczanowej po metforminie z mleczanami > 15 → dializa"
+],
+"out": [
+"Gazometria i mleczany co 2 h",
+"K⁺ co 2-4 h",
+"Zapisano przyczynę",
+"Odstawiono metforminę lub SGLT2"
+],
+"kw": [
+"kwasica",
+"luka anionowa",
+"mleczany",
+"Kussmaul",
+"metformina"
+],
+"ref": "BICAR-ICU 2018, EXTRIP, SSC 2026"
+},
+{
+"id": "057",
+"sp": "electro",
+"t": "Zasadowica metaboliczna",
+"s": "pH > 7,45 z HCO₃⁻ > 28 mEq/l",
+"sev": "mod",
+"k": [
+[
+"< 20 mEq/l",
+"Cl⁻ w moczu: reaguje na NaCl"
+],
+[
+"Niski K⁺",
+"podtrzymuje ją"
+],
+[
+"pH > 7,55",
+"ciężkie"
+]
+],
+"ask": [
+"Gazometria",
+"Potas, magnez, chlorki, kreatynina",
+"Chlorki w moczu",
+"EKG",
+"Wymioty, drenaż żołądka, diuretyki, alkalia?"
+],
+"pearl": "Zasadowica nie ustąpi, dopóki nie uzupełni się chlorków, potasu i objętości.",
+"steps": [
+{
+"h": "Zatrzymać utratę",
+"d": [
+"Ondansetron · 4 mg i.v. powoli",
+"Pantoprazol · 40 mg i.v."
+],
+"n": "Przy wymiotach lub drenażu żołądka. Odstawić diuretyki i alkalia."
+},
+{
+"h": "Odwodniony, niskie chlorki w moczu",
+"d": [
+"NaCl 0,9% · 1 l i.v. w 2 h",
+"Potem 150-250 ml/h"
+],
+"n": "Oceniać nawodnienie co godzinę."
+},
+{
+"h": "Niski potas",
+"d": [
+"Chlorek potasu · 40 mEq w 1 l 0,9% NaCl i.v."
+],
+"n": "250 ml/h = 10 mEq/h. Zawsze sól chlorkowa."
+},
+{
+"h": "Obrzęki, NaCl niemożliwy",
+"d": [
+"Acetazolamid · 500 mg i.v. lub p.o., jednorazowo"
+],
+"n": "Dopiero po wyrównaniu K⁺."
+},
+{
+"h": "Nadciśnienie z chlorkami w moczu > 20",
+"d": [
+"Spironolakton · 25-50 mg p.o. raz na dobę"
+],
+"n": "Podejrzewać nadmiar mineralokortykosteroidów; najpierw pobrać reninę i aldosteron."
+}
+],
+"warn": [
+"Acetazolamid przy niskim K⁺: ciężka hipokaliemia",
+"Wyrównywanie K⁺ bez magnezu",
+"Cytrynian lub wodorowęglan potasu: nasila zasadowicę",
+"Hiperwentylacja wentylowanego pacjenta z POChP: zasadowica pohiperkapniczna"
+],
+"call": [
+"pH > 7,55, arytmia, drgawki lub niewydolność nerek → OIT i nefrolog",
+"Chlustające wymioty bez żółci → chirurg, zwężenie odźwiernika"
+],
+"out": [
+"Gazometria i K⁺ co 4-6 h",
+"EKG",
+"Diureza",
+"Zweryfikowano dawkę diuretyku"
+],
+"kw": [
+"zasadowica",
+"wymioty",
+"diuretyki",
+"niskie chlorki",
+"kurcze mięśni"
+],
+"ref": "Standard nephrology practice (AJKD Core Curriculum 2022)"
+},
+{
+"id": "058",
+"sp": "endo",
+"t": "Cukrzycowa kwasica ketonowa",
+"s": "Wysoka glikemia, ketony i kwasica",
+"sev": "max",
+"k": [
+[
+"≥ 3 mmol/l",
+"ketony we krwi"
+],
+[
+"pH < 7,3",
+"lub HCO₃⁻ < 18 mEq/l"
+],
+[
+"Najpierw K⁺",
+"przed insuliną"
+]
+],
+"ask": [
+"Glikemia, ketony we krwi, gazometria żylna",
+"Potas: nie zaczynać insuliny bez niego",
+"Kreatynina, sód, morfologia, EKG",
+"Czynnik: zakażenie, zawał, pominięta insulina"
+],
+"pearl": "Insulinę kończy się, gdy znikną ketony, nie gdy glikemia jest prawidłowa.",
+"steps": [
+{
+"h": "Płyny",
+"d": [
+"NaCl 0,9% lub krystaloid zbilansowany · 500-1000 ml/h i.v. przez pierwsze 2-4 h"
+],
+"n": "Potem według nawodnienia i Na⁺. Niewydolność serca lub nerek: bolusy 250 ml."
+},
+{
+"h": "Potas przed insuliną",
+"d": [
+"K⁺ < 3,5: chlorek potasu · 10-20 mEq/h i.v., bez insuliny",
+"K⁺ 3,5-5,0: dodać 10-20 mEq do każdego litra",
+"K⁺ > 5,0: nic, kontrola za 2 h"
+],
+"n": "Powyżej 10 mEq/h konieczny monitor EKG. Potwierdzić diurezę."
+},
+{
+"h": "Insulina",
+"d": [
+"Insulina krótkodziałająca · 0,1 j./kg/h i.v."
+],
+"n": "50 j. w 50 ml 0,9% NaCl (1 j./ml)."
+},
+{
+"h": "Glikemia < 250 mg/dl (13,9 mmol/l)",
+"d": [
+"Dodać glukozę 5-10% · 125 ml/h i.v.",
+"Zmniejszyć insulinę do 0,05 j./kg/h"
+],
+"n": "Utrzymywać glikemię około 200 mg/dl do ustąpienia ketozy."
+},
+{
+"h": "Tylko przy pH < 7,0",
+"d": [
+"Wodorowęglan sodu · 100 mEq w 400 ml wody do wstrzykiwań i.v."
+],
+"n": "W 2 h, z kontrolą K⁺."
+},
+{
+"h": "Ustąpiła: ketony < 0,6, pH ≥ 7,3 lub HCO₃⁻ ≥ 18",
+"d": [
+"Insulina bazowa s.c."
+],
+"n": "Wlew zakończyć 1-2 h później."
+}
+],
+"warn": [
+"Insulina przy K⁺ < 3,5: śmiertelna arytmia",
+"Zakończenie wlewu bez podanej insuliny bazowej",
+"Ból głowy lub senność podczas leczenia: obrzęk mózgu"
+],
+"call": [
+"pH < 7,0, K⁺ < 3,5, śpiączka, ciąża lub wstrząs → OIT"
+],
+"out": [
+"Glikemia co godzinę",
+"K⁺ i gazometria żylna po 2 h, potem co 4 h",
+"Diureza co godzinę",
+"Leczono czynnik wyzwalający"
+],
+"kw": [
+"DKA",
+"ketony",
+"wymioty",
+"cukrzyca typu 1",
+"Kussmaul",
+"poliuria"
+],
+"ref": "ADA/EASD consensus 2024"
+},
+{
+"id": "059",
+"sp": "endo",
+"t": "Hiperglikemiczny stan hiperosmolalny",
+"s": "Bardzo wysoka glikemia, ciężkie odwodnienie, mało ketonów lub brak",
+"sev": "max",
+"k": [
+[
+"≥ 600 mg/dl",
+"glikemia (33,3 mmol/l)"
+],
+[
+"> 300 mOsm/kg",
+"efektywna osmolalność"
+],
+[
+"pH ≥ 7,3",
+"i HCO₃⁻ ≥ 15 mEq/l"
+]
+],
+"ask": [
+"Glikemia, ketony, gazometria żylna",
+"Sód, potas, kreatynina",
+"Efektywna osmolalność = 2 × Na⁺ + glikemia/18",
+"EKG i troponina",
+"Zakażenie, udar, leki?"
+],
+"pearl": "Tym pacjentom brakuje 8-10 l wody. Glikemię obniża płyn; insulina jest druga i w połowie dawki.",
+"steps": [
+{
+"h": "Płyny",
+"d": [
+"NaCl 0,9% lub krystaloid zbilansowany · 500-1000 ml/h i.v. przez pierwsze 2-4 h"
+],
+"n": "Potem według nawodnienia i Na⁺. Starsi, chorzy na serce lub nerki: bolusy 250 ml."
+},
+{
+"h": "Potas przed insuliną",
+"d": [
+"K⁺ < 3,5: chlorek potasu · 10-20 mEq/h i.v., bez insuliny",
+"K⁺ 3,5-5,0: dodać 10-20 mEq do każdego litra"
+],
+"n": "Monitor EKG przy > 10 mEq/h."
+},
+{
+"h": "Insulina",
+"d": [
+"Insulina krótkodziałająca · 0,05 j./kg/h i.v."
+],
+"n": "Przy znacznej ketozie lub kwasicy 0,1 j./kg/h."
+},
+{
+"h": "Glikemia < 250 mg/dl (13,9 mmol/l)",
+"d": [
+"Dodać glukozę 5-10% · 125 ml/h i.v."
+],
+"n": "Utrzymywać glikemię 200-250 mg/dl do odzyskania przytomności i osmolalności < 300."
+},
+{
+"h": "Zapobiegać zakrzepicy",
+"d": [
+"Enoksaparyna · 40 mg s.c. raz na dobę"
+],
+"n": "Jeśli bez krwawienia. CrCl < 30: 20-30 mg."
+}
+],
+"warn": [
+"Spadek osmolalności > 8 mOsm/kg/h lub Na⁺ > 10 mEq/l w 24 h: obrzęk mózgu",
+"Pełna dawka insuliny przed płynem: zapaść naczyniowa",
+"Przeoczenie zawału, sepsy lub udaru jako przyczyny"
+],
+"call": [
+"Wszystkie przypadki → OIT lub łóżko intensywnego nadzoru"
+],
+"out": [
+"Glikemia co godzinę, spadek o 90-120 mg/dl/h",
+"Na⁺, K⁺, osmolalność co 2-4 h",
+"Diureza co godzinę",
+"Miejsca ucisku i stopy"
+],
+"kw": [
+"HHS",
+"hiperosmolalny",
+"śpiączka",
+"cukrzyca typu 2",
+"osoba starsza",
+"odwodnienie"
+],
+"ref": "ADA/EASD consensus 2024, JBDS 2022"
+},
+{
+"id": "060",
+"sp": "endo",
+"t": "Euglikemiczna kwasica ketonowa (SGLT2)",
+"s": "Na inhibitorze SGLT2, źle się czuje, glikemia może wyglądać prawidłowo",
+"sev": "max",
+"k": [
+[
+"< 200 mg/dl",
+"glikemia (11,1 mmol/l)"
+],
+[
+"≥ 3 mmol/l",
+"ketony we krwi"
+],
+[
+"Każda gliflozyna",
+"wskazówka"
+]
+],
+"ask": [
+"Ketony we krwi, nawet przy prawidłowej glikemii",
+"Gazometria żylna i luka anionowa",
+"Potas, kreatynina, glikemia",
+"EKG",
+"Operacja, głodzenie, wymioty, dieta niskowęglowodanowa, zmniejszona insulina?"
+],
+"pearl": "Nudności i gliflozyna = ketony we krwi. Ketony w moczu mogą być fałszywie niskie.",
+"steps": [
+{
+"h": "Odstawić inhibitor SGLT2",
+"d": []
+},
+{
+"h": "Płyny",
+"d": [
+"Krystaloid zbilansowany lub 0,9% NaCl · 500-1000 ml/h i.v. przez pierwsze 2-4 h"
+],
+"n": "Potem według nawodnienia. Niewydolność serca lub nerek: bolusy 250 ml."
+},
+{
+"h": "Potas przed insuliną",
+"d": [
+"K⁺ < 3,5: chlorek potasu · 10-20 mEq/h i.v., bez insuliny",
+"K⁺ 3,5-5,0: dodać 10-20 mEq do każdego litra"
+],
+"n": "Monitor EKG przy > 10 mEq/h."
+},
+{
+"h": "Glukoza od początku",
+"d": [
+"Glukoza 10% · 125 ml/h i.v."
+],
+"n": "Zacząć razem z insuliną."
+},
+{
+"h": "Insulina",
+"d": [
+"Insulina krótkodziałająca · 0,1 j./kg/h i.v."
+],
+"n": "50 j. w 50 ml 0,9% NaCl. Gdy glikemia spada: najpierw więcej glukozy, potem 0,05 j./kg/h."
+},
+{
+"h": "Ustąpiła: ketony < 0,6, pH ≥ 7,3",
+"d": [
+"Insulina bazowa s.c."
+],
+"n": "Wlew zakończyć 1-2 h później."
+}
+],
+"warn": [
+"Wypis jako nieżyt żołądkowo-jelitowy, bo glikemia wynosi 160",
+"Wstrzymanie insuliny, bo glikemia prawidłowa: ketoza trwa",
+"Zbyt wczesne zakończenie: lek działa wiele dni i ketoza nawraca",
+"Ponowne włączenie gliflozyny przy wypisie"
+],
+"call": [
+"pH < 7,0, K⁺ < 3,5, ciąża lub po operacji → OIT"
+],
+"out": [
+"Glikemia co godzinę",
+"Ketony, K⁺, gazometria żylna co 2-4 h",
+"Gliflozyna wpisana jako przeciwwskazana",
+"Pouczono: odstawiać takie leki w chorobie; 3-4 dni przed operacją"
+],
+"kw": [
+"empagliflozyna",
+"dapagliflozyna",
+"euglikemiczna DKA",
+"wymioty",
+"ketony"
+],
+"ref": "ADA/EASD consensus 2024, FDA 2020"
+},
+{
+"id": "061",
+"sp": "endo",
+"t": "Ciężka hipoglikemia",
+"s": "Glikemia < 54 mg/dl lub potrzebuje pomocy, by z niej wyjść",
+"sev": "max",
+"k": [
+[
+"< 54 mg/dl",
+"glikemia (3,0 mmol/l)"
+],
+[
+"15 min",
+"kontrola po każdej dawce"
+],
+[
+"24 h",
+"obserwacja przy sulfonylomoczniku"
+]
+],
+"ask": [
+"Glikemia z palca od razu, przed TK",
+"Jaki lek, dawka i godzina",
+"Kreatynina i próby wątrobowe",
+"Bez cukrzycy: insulina, peptyd C, kortyzol przed glukozą, jeśli bez zwłoki"
+],
+"pearl": "Przy każdej śpiączce, drgawkach lub deficycie ogniskowym najpierw glikemia.",
+"steps": [
+{
+"h": "Przytomny i połyka",
+"d": [
+"Szybki cukier · 15-20 g p.o."
+],
+"n": "150-200 ml soku lub 4 tabletki glukozy. Powtarzać co 15 min do > 70 mg/dl (3,9 mmol/l)."
+},
+{
+"h": "Senny, z dostępem i.v.",
+"d": [
+"Glukoza 10% · 150-200 ml i.v. w 10-15 min",
+"lub glukoza 50% · 50 ml i.v. do dużej żyły"
+],
+"n": "Powtórzyć, jeśli po 10 min nadal niska."
+},
+{
+"h": "Brak dostępu i.v.",
+"d": [
+"Glukagon · 1 mg i.m. lub s.c."
+],
+"n": "Działa w 10-15 min; słabo przy alkoholu, chorobie wątroby, głodzeniu i sulfonylomoczniku."
+},
+{
+"h": "Alkohol lub niedożywienie",
+"d": [
+"Tiamina · 200 mg i.v."
+],
+"n": "Razem z glukozą; nigdy nie opóźniać dla niej glukozy."
+},
+{
+"h": "Utrzymać",
+"d": [
+"Glukoza 10% · 100 ml/h i.v.",
+"Potem posiłek z wolno wchłanianymi węglowodanami"
+]
+},
+{
+"h": "Sulfonylomocznik i nawrót",
+"d": [
+"Oktreotyd · 50 mcg s.c. co 6 h"
+],
+"n": "Razem z glukozą. Zwykle 24 h."
+}
+],
+"warn": [
+"Wypis pacjenta na sulfonylomoczniku po jednej prawidłowej wartości",
+"Wynaczynienie 50% glukozy: martwica tkanek",
+"Cukier doustnie u sennego: zachłyśnięcie"
+],
+"call": [
+"Sulfonylomocznik, przedawkowanie insuliny długodziałającej, niewydolność nerek lub nawrót → przyjąć",
+"Nieprzytomny 30 min po normalizacji glikemii → TK głowy, OIT"
+],
+"out": [
+"Glikemia co 15 min do stabilizacji, potem co godzinę",
+"Zjadł pełny posiłek",
+"Zmniejszono dawkę i ustalono przyczynę",
+"Nie będzie dziś w nocy sam"
+],
+"kw": [
+"niski cukier",
+"poty",
+"śpiączka",
+"insulina",
+"glibenklamid",
+"splątanie"
+],
+"ref": "ADA Standards 2025, JBDS 2023"
+},
+{
+"id": "062",
+"sp": "endo",
+"t": "Wysoka glikemia bez stanu ostrego",
+"s": "Glikemia > 250 mg/dl, dobre samopoczucie, bez ketozy",
+"sev": "mod",
+"k": [
+[
+"< 0,6 mmol/l",
+"prawidłowe ketony we krwi"
+],
+[
+"Bez wymiotów",
+"i przytomny"
+],
+[
+"To nie stan ostry",
+"szybki spadek niepotrzebny"
+]
+],
+"ask": [
+"Ketony we krwi przy > 250 mg/dl (13,9 mmol/l) i złym samopoczuciu",
+"Gazometria żylna przy ketonach ≥ 1,5 mmol/l",
+"Kreatynina, sód, potas",
+"HbA1c",
+"Zakażenie, steroidy, pominięte dawki, utrata masy?"
+],
+"pearl": "Nie ma bezpiecznej liczby do wypisu: wykluczyć stan ostry, znaleźć czynnik, poprawić leczenie.",
+"steps": [
+{
+"h": "Wykluczyć kwasicę ketonową i stan hiperosmolalny",
+"d": []
+},
+{
+"h": "Odwodniony",
+"d": [
+"Woda doustnie lub 0,9% NaCl · 1000 ml i.v. w 1-2 h"
+],
+"n": "Sam płyn obniża glikemię."
+},
+{
+"h": "Korekta, jeśli nadal > 300 mg/dl (16,7 mmol/l)",
+"d": [
+"Insulina szybko działająca · 0,05-0,1 j./kg s.c."
+],
+"n": "Kontrola po 2 h. Nie powtarzać przed upływem 4 h."
+},
+{
+"h": "Nowa cukrzyca typu 2, stabilny",
+"d": [
+"Metformina · 500 mg p.o. do kolacji"
+],
+"n": "Zwiększać co tydzień do 1000 mg dwa razy na dobę. Na start eGFR ≥ 45."
+},
+{
+"h": "HbA1c > 10%, utrata masy lub > 300 mg/dl",
+"d": [
+"Insulina bazowa · 0,1-0,2 j./kg s.c. raz na dobę"
+],
+"n": "Zwykle na początek 10 j."
+},
+{
+"h": "Znana cukrzyca, pominięte dawki",
+"d": [],
+"n": "Dziś wrócić do dotychczasowego leczenia."
+}
+],
+"warn": [
+"Insulina i.v. dla ładnej liczby: hipoglikemia w domu",
+"Nakładanie dawek s.c.",
+"Szczupły lub młody z utratą masy: może to typ 1, nie wypisywać na samej metforminie",
+"Metformina przy eGFR < 30 lub ostrej chorobie: kwasica mleczanowa"
+],
+"call": [
+"Ketony ≥ 1,5, wymioty, podejrzenie typu 1 lub ciąża → przyjąć lub endokrynolog tego samego dnia"
+],
+"out": [
+"Glikemia spada",
+"Wydano glukometr i receptę",
+"Powrót przy wymiotach, senności lub > 400 mg/dl (22,2 mmol/l)",
+"Wizyta w ciągu 7 dni"
+],
+"kw": [
+"wysoki cukier",
+"hiperglikemia",
+"poliuria",
+"nowa cukrzyca",
+"steroidy"
+],
+"ref": "ADA Standards 2025"
+},
+{
+"id": "063",
+"sp": "endo",
+"t": "Przełom tarczycowy",
+"s": "Znana lub podejrzewana nadczynność tarczycy z gorączką i niewydolnością narządów",
+"sev": "max",
+"k": [
+[
+"≥ 45 punktów",
+"Burch-Wartofsky: prawdopodobny"
+],
+[
+"Gorączka, pobudzenie",
+"szybkie AF, niewydolność serca"
+],
+[
+"Jod na końcu",
+"≥ 1 h po leku przeciwtarczycowym"
+]
+],
+"ask": [
+"TSH, fT4, T3: nie czekać z leczeniem",
+"EKG, elektrolity, glikemia, wapń",
+"Próby wątrobowe, morfologia",
+"Posiewy, RTG klatki",
+"Test ciążowy"
+],
+"pearl": "Kolejność ma znaczenie: beta-bloker, lek przeciwtarczycowy, a jod godzinę później.",
+"steps": [
+{
+"h": "Kontrolować tętno",
+"d": [
+"Propranolol · 60-80 mg p.o. co 4 h"
+],
+"n": "Niewydolność serca lub niestabilny: esmolol 250-500 mcg/kg i.v. w 1 min, potem 50-100 mcg/kg/min, na OIT."
+},
+{
+"h": "Zablokować syntezę",
+"d": [
+"Propylotiouracyl · 500-1000 mg p.o., potem 250 mg co 4 h",
+"lub tiamazol · 20 mg p.o. co 6-8 h"
+],
+"n": "W razie potrzeby rozkruszyć i podać przez zgłębnik nosowo-żołądkowy."
+},
+{
+"h": "Glikokortykosteroid",
+"d": [
+"Hydrokortyzon · 300 mg i.v., potem 100 mg co 8 h"
+]
+},
+{
+"h": "Co najmniej 1 h po leku przeciwtarczycowym",
+"d": [
+"Nasycony roztwór jodku potasu · 5 kropli p.o. co 6 h",
+"lub płyn Lugola · 4-8 kropli p.o. co 6-8 h"
+]
+},
+{
+"h": "Chłodzić i wspomagać",
+"d": [
+"Paracetamol · 1 g p.o. lub i.v. co 6 h",
+"Krystaloid zbilansowany · 500 ml i.v., ocena"
+],
+"n": "Okłady z lodu i wentylatory. Leczyć czynnik, często zakażenie."
+}
+],
+"warn": [
+"Jod przed lekiem przeciwtarczycowym: napędza przełom",
+"Aspiryna lub NLPZ na gorączkę: uwalniają wolny hormon",
+"Beta-bloker w niewydolności serca z małym rzutem lub astmie: zapaść",
+"Lek przeciwtarczycowy w niewydolności wątroby lub agranulocytozie: najpierw zadzwonić do endokrynologa"
+],
+"call": [
+"Wszystkie przypadki → OIT i endokrynolog",
+"Brak odpowiedzi w 24-48 h → plazmafereza lub operacja"
+],
+"out": [
+"Tętno < 110",
+"Temperatura",
+"Glikemia i K⁺",
+"Zapisano wyjściowe próby wątrobowe i morfologię"
+],
+"kw": [
+"nadczynność tarczycy",
+"gorączka",
+"tachykardia",
+"Graves",
+"pobudzenie",
+"migotanie przedsionków"
+],
+"ref": "ATA 2016",
+"ecg": [
+[
+"Szybkie AF",
+"af"
+]
+]
+},
+{
+"id": "064",
+"sp": "endo",
+"t": "Śpiączka hipometaboliczna",
+"s": "Niedoczynność tarczycy z hipotermią, bradykardią i sennością",
+"sev": "max",
+"k": [
+[
+"< 35 °C",
+"hipotermia"
+],
+[
+"Senny, spowolniały",
+"obrzęk twarzy, niskie Na⁺"
+],
+[
+"Najpierw steroid",
+"potem lewotyroksyna"
+]
+],
+"ask": [
+"TSH, fT4, kortyzol: pobrać i leczyć",
+"Glikemia, sód, CK, kreatynina",
+"Gazometria: szukać wysokiego CO₂",
+"EKG, RTG klatki, posiewy",
+"Blizna po tyreoidektomii, amiodaron, lit?"
+],
+"pearl": "Brak gorączki nie znaczy brak zakażenia: ci pacjenci nie potrafią jej wytworzyć.",
+"steps": [
+{
+"h": "Drogi oddechowe i wentylacja",
+"d": [],
+"n": "Wysokie CO₂ lub śpiączka: wcześnie intubować; utrudnia obrzęk dróg oddechowych."
+},
+{
+"h": "Najpierw glikokortykosteroid",
+"d": [
+"Hydrokortyzon · 100 mg i.v., potem 100 mg co 8 h"
+],
+"n": "Do wykluczenia niewydolności nadnerczy."
+},
+{
+"h": "Hormon tarczycy",
+"d": [
+"Lewotyroksyna · 200-400 mcg i.v."
+],
+"n": "Dolny zakres u starszych, drobnych lub chorych na serce. Brak postaci i.v.: przez zgłębnik nosowo-żołądkowy, dawka z endokrynologiem."
+},
+{
+"h": "Od 2. doby",
+"d": [
+"Lewotyroksyna · 1,6 mcg/kg/dobę p.o."
+],
+"n": "I.v.: 75% tej dawki."
+},
+{
+"h": "Leczenie wspomagające",
+"d": [
+"Glukoza 10% · 150-200 ml i.v. przy hipoglikemii",
+"NaCl 0,9% · 500 ml i.v. przy hipotensji"
+],
+"n": "Potem noradrenalina. Tylko koce."
+},
+{
+"h": "Osłona na zakażenie",
+"d": [
+"Ceftriakson · 2 g i.v. raz na dobę"
+],
+"n": "Dostosować do źródła."
+}
+],
+"warn": [
+"Aktywne ogrzewanie zewnętrzne: rozszerzenie naczyń i wstrząs",
+"Lewotyroksyna bez hydrokortyzonu: przełom nadnerczowy",
+"Duże dawki w chorobie wieńcowej: zawał, arytmia",
+"Leki uspokajające lub opioidy: zatrzymanie oddechu"
+],
+"call": [
+"Wszystkie przypadki → OIT i endokrynolog"
+],
+"out": [
+"Temperatura głęboka co godzinę",
+"Ciągłe EKG",
+"Na⁺ i glikemia co 4-6 h",
+"Powtórzono CO₂"
+],
+"kw": [
+"niedoczynność tarczycy",
+"śpiączka",
+"hipotermia",
+"bradykardia",
+"obrzęk",
+"zima"
+],
+"ref": "ATA 2014",
+"ecg": [
+[
+"Bradykardia",
+"brady"
+]
+]
+},
+{
+"id": "065",
+"sp": "endo",
+"t": "Przełom nadnerczowy",
+"s": "Wstrząs lub wymioty w niewydolności nadnerczy lub przy przewlekłych steroidach",
+"sev": "max",
+"k": [
+[
+"100 mg",
+"hydrokortyzon, natychmiast"
+],
+[
+"Niskie Na⁺, wysokie K⁺",
+"typowe w pierwotnej"
+],
+[
+"Oporny wstrząs",
+"pomyśleć o tym"
+]
+],
+"ask": [
+"Glikemia od razu",
+"Sód, potas, kreatynina",
+"Kortyzol i ACTH tylko, jeśli bez zwłoki",
+"Posiewy, EKG",
+"Steroidy odstawione, pominięte czy zwymiotowane?"
+],
+"pearl": "Jedna niepotrzebna dawka hydrokortyzonu nikomu nie szkodzi. Jedna pominięta zabija.",
+"steps": [
+{
+"h": "Natychmiast, przed jakimkolwiek wynikiem",
+"d": [
+"Hydrokortyzon · 100 mg i.v. lub i.m."
+],
+"n": "Bolus i.v. w 2-3 min."
+},
+{
+"h": "Płyny",
+"d": [
+"NaCl 0,9% · 1000 ml i.v. w pierwszej godzinie"
+],
+"n": "Potem według odpowiedzi; zwykle 4-6 l w 24 h. U chorych na serce lub starszych ocena co 500 ml."
+},
+{
+"h": "Hipoglikemia",
+"d": [
+"Glukoza 10% · 150-200 ml i.v."
+],
+"n": "W 10-15 min, potem kontrola."
+},
+{
+"h": "Kontynuować",
+"d": [
+"Hydrokortyzon · 200 mg/24 h we wlewie i.v.",
+"lub 50 mg i.v. lub i.m. co 6 h"
+],
+"n": "Wlew w 5% glukozie lub 0,9% NaCl."
+},
+{
+"h": "Brak hydrokortyzonu",
+"d": [
+"Metyloprednizolon · 40 mg i.v."
+],
+"n": "Jak najszybciej zmienić na hydrokortyzon."
+},
+{
+"h": "Leczyć czynnik wyzwalający",
+"d": [],
+"n": "Zakażenie, operacja, wymioty, zawał."
+}
+],
+"warn": [
+"Czekanie na kortyzol przed leczeniem",
+"Leczenie K⁺ samą insuliną: hipoglikemia; korygują go steroid i płyn",
+"Płyny hipotoniczne: nasilają hiponatremię",
+"Korekta Na⁺ > 10 mEq/l w 24 h: demielinizacja"
+],
+"call": [
+"Wstrząs po 1 h, śpiączka lub arytmia → OIT",
+"Wszystkie przypadki → endokrynolog"
+],
+"out": [
+"Ciśnienie i glikemia co godzinę",
+"Na⁺ i K⁺ co 4-6 h",
+"Przy wypisie dawka doustna podwojona lub potrojona, jeśli nadal chory",
+"Karta steroidowa, zestaw do wstrzyknięć i zasady na czas choroby"
+],
+"kw": [
+"Addison",
+"hipotensja",
+"steroidy",
+"wymioty",
+"hiperpigmentacja",
+"hiponatremia"
+],
+"ref": "Endocrine Society 2016, ESE/ES 2024"
+},
+{
+"id": "066",
+"sp": "endo",
+"t": "Przełom w guzie chromochłonnym",
+"s": "Ciężkie napadowe nadciśnienie z bólem głowy, potami, kołataniem",
+"sev": "max",
+"k": [
+[
+"3 objawy",
+"ból głowy, poty, kołatanie"
+],
+[
+"Najpierw alfa",
+"beta-bloker dopiero potem"
+],
+[
+"Mała objętość",
+"mimo wysokiego ciśnienia"
+]
+],
+"ask": [
+"EKG, troponina, echokardiogram",
+"Glikemia, kreatynina, mleczany",
+"Metoksykatecholaminy w osoczu lub moczu",
+"TK brzucha po stabilizacji",
+"Czynnik: znieczulenie, steroid, metoklopramid, beta-bloker?"
+],
+"pearl": "Ciśnienie wahające się między skrajnościami lub paradoksalny wzrost po beta-blokerze to guz chromochłonny, dopóki nie udowodniono inaczej.",
+"steps": [
+{
+"h": "Blokada alfa",
+"d": [
+"Fentolamina · 2-5 mg i.v. w bolusie"
+],
+"n": "Linia tętnicza. Powtarzać co 5-10 min do celu."
+},
+{
+"h": "Brak fentolaminy lub potrzebny wlew",
+"d": [
+"Nikardypina · 5 mg/h i.v.",
+"lub nitroprusydek · 0,25-0,5 mcg/kg/min i.v."
+],
+"n": "Nikardypina: zwiększać o 2,5 mg/h co 5-15 min, maksymalnie 15 mg/h."
+},
+{
+"h": "Dodać przy oporności lub arytmii",
+"d": [
+"Siarczan magnezu · 4 g i.v. w 15-20 min"
+],
+"n": "Potem 1-2 g/h; sprawdzać odruchy. Unikać w niewydolności nerek."
+},
+{
+"h": "Uzupełnić objętość",
+"d": [
+"Krystaloid zbilansowany · 500 ml i.v."
+],
+"n": "Ponowna ocena; ostrożnie w obrzęku płuc."
+},
+{
+"h": "Tachyarytmia, dopiero po blokadzie alfa",
+"d": [
+"Esmolol · 500 mcg/kg i.v. w 1 min, potem 50 mcg/kg/min"
+]
+},
+{
+"h": "Stabilny: doustna blokada alfa",
+"d": [
+"Doksazosyna · 1-2 mg p.o. raz na dobę"
+],
+"n": "Miareczkować z endokrynologiem."
+}
+],
+"warn": [
+"Najpierw beta-bloker, także labetalol: nieznoszony efekt alfa, przełom się nasila",
+"Metoklopramid, glikokortykosteroidy, glukagon: wywołują wyrzut",
+"Biopsja guza nadnercza bez metoksykatecholamin",
+"Pilna operacja przed blokadą alfa"
+],
+"call": [
+"Wszystkie przypadki → OIT, endokrynolog, doświadczony anestezjolog",
+"Wstrząs kardiogenny → ośrodek wspomagania mechanicznego"
+],
+"out": [
+"Ciśnienie tętnicze co 5 min",
+"Powtórzono EKG i troponinę",
+"Glikemia: hipoglikemia po blokadzie",
+"Wysłano metoksykatecholaminy; zaplanowano doustny alfa-bloker"
+],
+"kw": [
+"guz chromochłonny",
+"napadowe nadciśnienie",
+"poty",
+"ból głowy",
+"guz nadnercza"
+],
+"ref": "Endocrine Society 2014, ESC 2024"
+},
+{
+"id": "067",
+"sp": "renal",
+"t": "Ostre uszkodzenie nerek",
+"s": "Wzrost kreatyniny lub spadek diurezy w ciągu godzin do dni",
+"sev": "high",
+"k": [
+[
+"+0,3 mg/dl",
+"w 48 h (26 mcmol/l)"
+],
+[
+"≥ 1.5 ×",
+"wartości wyjściowej w 7 dni"
+],
+[
+"< 0,5 ml/kg/h",
+"diureza przez 6 h"
+]
+],
+"ask": [
+"Najpierw K⁺ i EKG",
+"Kreatynina, mocznik, gazometria",
+"Badanie moczu z osadem",
+"USG pęcherza, potem USG nerek",
+"NLPZ, inhibitor ACE, kontrast, diuretyki?"
+],
+"pearl": "Trzy pytania: odwodniony, zablokowany czy to nerka? Zablokowanego da się naprawić jeszcze dziś.",
+"steps": [
+{
+"h": "Leczyć hiperkaliemię, jeśli obecna",
+"d": [],
+"n": "Patrz protokół hiperkaliemii."
+},
+{
+"h": "Zablokowany? Cewnikować",
+"d": [],
+"n": "Pęcherz > 300 ml. Wodonercze: USG w ciągu 24 h; w ciągu 6 h przy zakażeniu."
+},
+{
+"h": "Odwodniony",
+"d": [
+"Krystaloid zbilansowany · 500 ml i.v. w 15-30 min"
+],
+"n": "Powtarzać, dopóki pacjent reaguje; przerwać przy każdym objawie przewodnienia."
+},
+{
+"h": "Przewodniony",
+"d": [
+"Furosemid · 40-80 mg i.v."
+],
+"n": "Do 1-1,5 mg/kg w przewlekłej chorobie nerek. Tylko na przewodnienie, nie do leczenia AKI."
+},
+{
+"h": "Odstawić i dostosować",
+"d": [],
+"n": "Odstawić NLPZ, inhibitor ACE/sartan, metforminę, SGLT2, aminoglikozydy. Przeliczyć każdą dawkę."
+},
+{
+"h": "Krew i białko w moczu",
+"d": [],
+"n": "Podejrzewać kłębuszkowe zapalenie nerek: nefrolog tego samego dnia."
+}
+],
+"warn": [
+"Rutynowe płyny u pacjenta z oligurią i zastojem: obrzęk płuc",
+"Furosemid, by wymusić mocz u odwodnionego",
+"Enoksaparyna, digoksyna lub gabapentyna w pełnej dawce: kumulacja",
+"Opóźnianie koniecznego TK z kontrastem ze strachu"
+],
+"call": [
+"K⁺ ≥ 6,5 lub pH < 7,15 mimo leczenia, oporne przewodnienie, mocznica → pilna dializa",
+"Kreatynina ≥ 3 × wartość wyjściowa lub krwiomocz z białkomoczem → nefrolog",
+"Zakażona przeszkoda → urolog od razu"
+],
+"out": [
+"Diureza co godzinę",
+"K⁺ i kreatynina po 6-12 h",
+"Bilans płynów",
+"Leki nefrotoksyczne usunięte z karty"
+],
+"kw": [
+"niewydolność nerek",
+"oliguria",
+"kreatynina",
+"anuria",
+"nerka"
+],
+"ref": "KDIGO 2012, NICE NG148"
+},
+{
+"id": "068",
+"sp": "renal",
+"t": "Kiedy pilnie dializować",
+"s": "Zagrażające życiu powikłanie nerkowe, którego nie usuwają leki",
+"sev": "max",
+"k": [
+[
+"K⁺ ≥ 6,5",
+"mimo leczenia"
+],
+[
+"pH < 7,15",
+"mimo leczenia"
+],
+[
+"Obrzęk płuc",
+"brak odpowiedzi na diuretyk"
+]
+],
+"ask": [
+"EKG i K⁺",
+"Gazometria, mocznik, kreatynina",
+"RTG klatki lub USG płuc",
+"Stężenia: lit, salicylany, metanol",
+"Krzepnięcie i płytki przed cewnikiem"
+],
+"pearl": "Wskazaniem jest powikłanie, nie wartość kreatyniny.",
+"steps": [
+{
+"h": "Przejść listę: A E I O U",
+"d": [],
+"n": "Kwasica, elektrolity, zatrucie, przewodnienie, mocznica (zapalenie osierdzia, encefalopatia, krwawienie)."
+},
+{
+"h": "Zadzwonić do nefrologa przed leczeniem pomostowym",
+"d": [],
+"n": "Uruchomienie dializy trwa 1-2 h."
+},
+{
+"h": "Pomost: hiperkaliemia",
+"d": [
+"Glukonian wapnia 10% · 30 ml i.v. w 10 min",
+"Insulina krótkodziałająca · 10 j. i.v. + glukoza 25 g",
+"Salbutamol w nebulizacji · 10-20 mg"
+],
+"n": "Powtórzyć wapń, jeśli zmiany w EKG się utrzymują."
+},
+{
+"h": "Pomost: obrzęk płuc",
+"d": [
+"CPAP lub BiPAP",
+"Nitrogliceryna · 10-20 mcg/min i.v., miareczkować do 200 mcg/min"
+],
+"n": "Przy skurczowym > 100 mmHg. Furosemid 80 mg i.v., jeśli jest jakakolwiek diureza."
+},
+{
+"h": "Pomost: kwasica pH < 7,15",
+"d": [
+"Wodorowęglan sodu · 50-100 mEq i.v. w 30-60 min"
+],
+"n": "Tylko jeśli nie przewodniony i dobrze wentyluje."
+},
+{
+"h": "Krwawienie mocznicowe",
+"d": [
+"Desmopresyna · 0,3 mcg/kg i.v."
+],
+"n": "W 50 ml 0,9% NaCl w 30 min."
+}
+],
+"warn": [
+"Czekanie, aż mocznik osiągnie wartość, gdy K⁺ wynosi 7",
+"Suksametonium przy wysokim K⁺: użyć rokuronium",
+"Zapalenie osierdzia z płynem: wykluczyć tamponadę, unikać heparyny"
+],
+"call": [
+"Którekolwiek z powyższych kryteriów → nefrolog i OIT od razu",
+"Brak dializy na miejscu → przekazać z trwającym leczeniem pomostowym, monitorem i wapniem pod ręką"
+],
+"out": [
+"EKG co 30-60 min",
+"K⁺ co 1-2 h",
+"Zapisano godzinę przekazania i kontakt"
+],
+"kw": [
+"dializa",
+"anuria",
+"mocznica",
+"lit",
+"przewodnienie",
+"zapalenie osierdzia"
+],
+"ref": "KDIGO 2012, UKKA 2023, EXTRIP"
+},
+{
+"id": "069",
+"sp": "renal",
+"t": "Kolka nerkowa",
+"s": "Nagły ból od lędźwi do pachwiny, niespokojny pacjent",
+"sev": "mod",
+"k": [
+[
+"Niespokojny",
+"w zapaleniu otrzewnej leży nieruchomo"
+],
+[
+"Gorączka",
+"stan nagły: zakażony kamień"
+],
+[
+"> 60 lat",
+"wykluczyć tętniaka aorty"
+]
+],
+"ask": [
+"Badanie ogólne moczu",
+"Kreatynina, morfologia",
+"Test ciążowy",
+"USG przyłóżkowe: wodonercze, aorta",
+"Niskodawkowe TK bez kontrastu przy pierwszym epizodzie, gorączce lub wątpliwościach"
+],
+"pearl": "Pierwsza kolka po 60. roku życia to tętniak, dopóki nie obejrzano aorty.",
+"steps": [
+{
+"h": "Pierwszy rzut",
+"d": [
+"Ketorolak · 15 mg i.v.",
+"lub diklofenak · 75 mg i.m."
+],
+"n": "Unikać w niewydolności nerek, ciąży, czynnym wrzodzie."
+},
+{
+"h": "Dodać lub zastąpić",
+"d": [
+"Paracetamol · 1 g i.v. w 15 min"
+],
+"n": "Pierwszy wybór w ciąży."
+},
+{
+"h": "Nadal boli po 30 min",
+"d": [
+"Morfina · 0,05-0,1 mg/kg i.v. powoli"
+],
+"n": "Miareczkować 2-3 mg co 5 min."
+},
+{
+"h": "Wymioty",
+"d": [
+"Ondansetron · 4 mg i.v. w 2-5 min"
+],
+"n": "Płyny tylko przy odwodnieniu: forsowne nawadnianie nie pomaga."
+},
+{
+"h": "Gorączka lub sepsa z przeszkodą",
+"d": [
+"Ceftriakson · 2 g i.v."
+],
+"n": "Oraz pilny drenaż: cewnik moczowodowy lub nefrostomia."
+},
+{
+"h": "Dom, dystalny kamień 5-10 mm",
+"d": [
+"Tamsulosyna · 0,4 mg p.o. raz na dobę, do 4 tygodni",
+"Ibuprofen · 400-600 mg p.o. co 8 h, 3-5 dni"
+]
+}
+],
+"warn": [
+"Brak krwi w moczu nie wyklucza kamienia",
+"Same antybiotyki w zakażonej nerce z przeszkodą: wstrząs septyczny",
+"NLPZ przy jedynej lub niewydolnej nerce",
+"Przeoczenie skrętu, ciąży pozamacicznej lub tętniaka"
+],
+"call": [
+"Gorączka, jedyna nerka, bezmocz, rosnąca kreatynina → urolog od razu",
+"Nieopanowany ból lub kamień > 10 mm → urolog, przyjąć"
+],
+"out": [
+"Ból opanowany lekami doustnymi",
+"Znana kreatynina",
+"Powrót przy gorączce, braku moczu, wymiotach",
+"Urolog za 1-2 tygodnie"
+],
+"kw": [
+"kamień nerkowy",
+"ból w okolicy lędźwiowej",
+"krwiomocz",
+"kolka",
+"pachwina"
+],
+"ref": "EAU 2024, NICE NG118"
+},
+{
+"id": "070",
+"sp": "renal",
+"t": "Ostre zatrzymanie moczu",
+"s": "Bolesna niemożność oddania moczu przy pełnym pęcherzu",
+"sev": "mod",
+"k": [
+[
+"> 300 ml",
+"w USG pęcherza"
+],
+[
+"Cewnik od razu",
+"leczenie"
+],
+[
+"Słabe nogi",
+"myśleć o rdzeniu kręgowym"
+]
+],
+"ask": [
+"USG pęcherza",
+"Badanie moczu i posiew",
+"Kreatynina, K⁺",
+"Czucie krocza, napięcie zwieracza odbytu, siła nóg",
+"Antycholinergik, opioid, lek obkurczający śluzówkę?"
+],
+"pearl": "Pobudzony, splątany starszy pacjent: USG pęcherza przed sedacją.",
+"steps": [
+{
+"h": "Żel znieczulający",
+"d": [
+"Lidokaina żel 2% · 10-20 ml docewkowo"
+],
+"n": "Odczekać 5 min."
+},
+{
+"h": "Cewnikować",
+"d": [
+"Foley 14-16 Fr"
+],
+"n": "Duża prostata: 16-18 Fr z zagiętą końcówką (Tiemann). Skrzepy: trójdrożny 22-24 Fr. Balon wypełnić dopiero, gdy płynie mocz."
+},
+{
+"h": "Opróżnić całkowicie",
+"d": [],
+"n": "Nie trzeba zaciskać. Zapisać objętość z pierwszych 15 min."
+},
+{
+"h": "Mężczyzna z powiększoną prostatą",
+"d": [
+"Tamsulosyna · 0,4 mg p.o. raz na dobę"
+],
+"n": "Zacząć od razu; próba bez cewnika za 2-3 dni."
+},
+{
+"h": "Diureza > 200 ml/h przez 2 h lub dłużej",
+"d": [
+"NaCl 0,9% · uzupełniać i.v. połowę diurezy godzinowej"
+],
+"n": "Diureza poobturacyjna: przyjąć, K⁺ i Na⁺ co 6 h."
+},
+{
+"h": "Cewnik nie przechodzi",
+"d": [],
+"n": "Maksymalnie 2 delikatne próby. Potem urolog lub cewnik nadłonowy pod USG."
+}
+],
+"warn": [
+"Wprowadzanie na siłę lub krew w ujściu cewki po urazie: uszkodzenie cewki, nie cewnikować",
+"Przeoczenie ogona końskiego: MR dzisiaj",
+"Antybiotyki bez zakażenia",
+"Ostre zapalenie prostaty: cewnik nadłonowy może być bezpieczniejszy, wezwać urologa"
+],
+"call": [
+"Nieudane cewnikowanie, skrzepy, zapalenie prostaty lub uraz cewki → urolog",
+"Deficyt neurologiczny → MR i chirurg kręgosłupa od razu"
+],
+"out": [
+"Zapisano odprowadzoną objętość",
+"Znana kreatynina",
+"Odstawiono lek sprawczy",
+"Nauczono obsługi worka na nogę; ustalono datę usunięcia cewnika"
+],
+"kw": [
+"nie może oddać moczu",
+"prostata",
+"pęcherz moczowy",
+"cewnik",
+"ból nadłonowy"
+],
+"ref": "EAU 2024, AUA 2023, NICE CG97"
+},
+{
+"id": "071",
+"sp": "renal",
+"t": "Rabdomioliza",
+"s": "Rozpad mięśni z CK > 5 razy powyżej normy",
+"sev": "high",
+"k": [
+[
+"> 1000 j./l",
+"CK: rozpoznanie"
+],
+[
+"> 5000 j./l",
+"nerka zagrożona"
+],
+[
+"Mocz w kolorze coli",
+"krew na pasku, brak erytrocytów"
+]
+],
+"ask": [
+"Najpierw K⁺ i EKG",
+"CK, kreatynina, gazometria",
+"Wapń, fosforany, kwas moczowy",
+"Badanie ogólne moczu",
+"Zmiażdżenie, długie leżenie, statyna, narkotyki, wysiłek, upał?"
+],
+"pearl": "Pasek dodatni na krew bez erytrocytów w osadzie = mioglobina.",
+"steps": [
+{
+"h": "Hiperkaliemia",
+"d": [],
+"n": "Leczyć najpierw: to zabija w pierwszych godzinach."
+},
+{
+"h": "Wcześnie płyny",
+"d": [
+"Krystaloid zbilansowany lub 0,9% NaCl · 1 l/h i.v. przez pierwsze 2 h"
+],
+"n": "U starszych, chorych na serce lub z bezmoczem zmniejszyć i oceniać co godzinę."
+},
+{
+"h": "Potem według diurezy",
+"d": [
+"Krystaloid zbilansowany lub 0,9% NaCl · 200-500 ml/h i.v."
+],
+"n": "Docelowa diureza 200-300 ml/h, aż CK spadnie poniżej 5000 j./l. Cewnik moczowy."
+},
+{
+"h": "Napięta, bolesna kończyna",
+"d": [],
+"n": "Zespół ciasnoty: chirurg od razu, fasciotomia."
+},
+{
+"h": "Niski wapń",
+"d": [],
+"n": "Leczyć tylko przy tężyczce, długim QT lub hiperkaliemii: potem wzrasta z odbicia."
+},
+{
+"h": "Usunąć przyczynę",
+"d": [],
+"n": "Statyna, NLPZ, stymulant; chłodzić przy hipertermii."
+}
+],
+"warn": [
+"Wlewanie płynów u pacjenta z bezmoczem: obrzęk płuc",
+"Rutynowy wodorowęglan, mannitol lub furosemid: brak udowodnionej korzyści",
+"Jedna wczesna CK: szczyt po 24-72 h",
+"Zapomnienie o zespole ciasnoty po długim leżeniu"
+],
+"call": [
+"Bezmocz, oporny K⁺ lub kwasica, przewodnienie → nefrolog, dializa",
+"CK > 5000, rosnąca kreatynina lub zmiażdżenie → przyjąć, OIT przy niestabilności"
+],
+"out": [
+"Diureza co godzinę",
+"K⁺ co 4-6 h",
+"CK i kreatynina co 12-24 h",
+"Ponownie zbadano kończyny"
+],
+"kw": [
+"CK",
+"ciemny mocz",
+"ból mięśni",
+"zmiażdżenie",
+"długie leżenie",
+"statyna"
+],
+"ref": "AAST 2022"
+},
+{
+"id": "072",
+"sp": "renal",
+"t": "Pacjent dializowany na SOR",
+"s": "Każdy ostry problem u pacjenta dializowanego",
+"sev": "high",
+"k": [
+[
+"Najpierw K⁺",
+"niezależnie od dolegliwości"
+],
+[
+"Ostatnia dializa",
+"jak długo, ile odciągnięto"
+],
+[
+"Ręka z przetoką",
+"bez mankietu, bez igieł"
+]
+],
+"ask": [
+"EKG przy przyjęciu",
+"K⁺, gazometria, glikemia, morfologia",
+"Ostatnia dializa, sucha masa, pominięte dializy",
+"Drżenie nad przetoką lub ujście cewnika"
+],
+"pearl": "Duszność u dializowanego to przewodnienie, dopóki nie udowodniono inaczej. Osłabienie to potas.",
+"steps": [
+{
+"h": "Zmiany w EKG lub K⁺ ≥ 6",
+"d": [
+"Glukonian wapnia 10% · 30 ml i.v. w 10 min",
+"Insulina krótkodziałająca · 5-10 j. i.v. + glukoza 25 g",
+"Salbutamol w nebulizacji · 10-20 mg"
+],
+"n": "Od razu zorganizować dializę."
+},
+{
+"h": "Obrzęk płuc",
+"d": [
+"CPAP lub BiPAP",
+"Nitrogliceryna · 0,4 mg podjęzykowo co 5 min lub 10-20 mcg/min i.v."
+],
+"n": "Przy skurczowym > 100 mmHg. Potem pilna dializa."
+},
+{
+"h": "Gorączka u pacjenta z cewnikiem",
+"d": [
+"Wankomycyna · 25 mg/kg i.v. (maksymalnie 3 g)",
+"Cefepim · 2 g i.v."
+],
+"n": "Po posiewach z cewnika i żyły. Wankomycyna ≤ 1 g/h."
+},
+{
+"h": "Krwawienie z przetoki",
+"d": [
+"Protamina · 1 mg na 100 j. niedawno podanej heparyny i.v. powoli (maksymalnie 50 mg)"
+],
+"n": "Ucisk opuszką palca 15-20 min. Protamina, jeśli heparyna w ostatnich 2-3 h."
+},
+{
+"h": "Hipotensja",
+"d": [
+"NaCl 0,9% · 250 ml i.v."
+],
+"n": "Ponowna ocena. Myśleć o sepsie, tamponadzie, krwawieniu, zawale."
+},
+{
+"h": "Dializa otrzewnowa, mętny płyn",
+"d": [],
+"n": "Cytoza i posiew. > 100 komórek/mm³ z > 50% neutrofilów: antybiotyki dootrzewnowo."
+}
+],
+"warn": [
+"Odruchowe litry płynów",
+"Enoksaparyna, morfina, gabapentyna, magnez w zwykłych dawkach: kumulują się",
+"Lekceważenie troponiny: patrzeć na zmianę"
+],
+"call": [
+"K⁺ ≥ 6,5, obrzęk płuc, pominięte dializy → dializa od razu",
+"Krwawienie z przetoki > 20 min, owrzodzenie lub brak drżenia → chirurg naczyniowy"
+],
+"out": [
+"K⁺ i glikemia po leczeniu",
+"Drżenie obecne",
+"Potwierdzono następną dializę"
+],
+"kw": [
+"hemodializa",
+"przetoka",
+"cewnik",
+"pominięta dializa",
+"dializa otrzewnowa"
+],
+"ref": "UKKA 2023, KDOQI 2019, ISPD 2022",
+"ecg": [
+[
+"Szpiczaste T",
+"peakedT"
+]
+]
+},
+{
+"id": "073",
+"sp": "renal",
+"t": "Makroskopowy krwiomocz ze skrzepami",
+"s": "Widoczna krew w moczu ze skrzepami, ryzyko zatrzymania",
+"sev": "high",
+"k": [
+[
+"Skrzepy",
+"z pęcherza, mogą zatkać"
+],
+[
+"Trójdrożny 22-24 Fr",
+"właściwy cewnik"
+],
+[
+"Bezbolesne",
+"nowotwór do czasu wykluczenia"
+]
+],
+"ask": [
+"Hemodynamika, morfologia, grupa krwi",
+"Kreatynina, krzepnięcie",
+"Badanie moczu i posiew",
+"USG pęcherza i nerek",
+"Leki przeciwkrzepliwe, uraz, niedawna operacja urologiczna?"
+],
+"pearl": "Ciągłe płukanie nie usuwa skrzepów: najpierw wypłukać je ręcznie.",
+"steps": [
+{
+"h": "Niestabilna",
+"d": [
+"Krystaloid zbilansowany · 500 ml i.v.",
+"KKCz przy Hb < 7 g/dl"
+],
+"n": "W chorobie serca próg 8 g/dl; przy obfitym krwawieniu na niego nie czekać."
+},
+{
+"h": "Cewnik trójdrożny",
+"d": [
+"Lidokaina żel 2% · 10-20 ml",
+"Foley trójdrożny 22-24 Fr"
+]
+},
+{
+"h": "Płukanie ręczne",
+"d": [
+"NaCl 0,9% · strzykawki 50-60 ml"
+],
+"n": "Podawać i aspirować, aż przestaną wychodzić skrzepy."
+},
+{
+"h": "Potem płukanie ciągłe",
+"d": [
+"NaCl 0,9% · worki 3 l, szybkość do jasnoróżowego moczu"
+],
+"n": "Co godzinę mierzyć objętość podaną i odprowadzoną."
+},
+{
+"h": "Leczony przeciwkrzepliwie",
+"d": [],
+"n": "Wstrzymać dawkę. Odwrócić przy niestabilności: patrz protokół odwracania antykoagulacji."
+},
+{
+"h": "Zakażenie",
+"d": [
+"Ceftriakson · 1-2 g i.v. raz na dobę"
+],
+"n": "Gorączka lub dodatnie badanie moczu."
+}
+],
+"warn": [
+"Cienki cewnik: zatyka się w kilka minut",
+"Płukanie przy zatkanym odpływie: pęknięcie pęcherza",
+"Zrzucanie na lek przeciwkrzepliwy: przy nim krwawią guzy, i tak diagnozować",
+"Rutynowy kwas traneksamowy: skrzepy mogą zatkać moczowody"
+],
+"call": [
+"Nieusunięte skrzepy, wstrząs lub ponowne zatrzymanie → urolog od razu",
+"Uraz lub niedawna częściowa nefrektomia → angio-TK"
+],
+"out": [
+"Odpływ ≥ dopływ",
+"Mocz jasnoróżowy",
+"Hb po 6 h",
+"Umówiono cystoskopię i uro-TK"
+],
+"kw": [
+"krew w moczu",
+"skrzepy",
+"rak pęcherza",
+"zatrzymanie",
+"leki przeciwkrzepliwe"
+],
+"ref": "EAU 2024, AABB 2023"
+}
+]

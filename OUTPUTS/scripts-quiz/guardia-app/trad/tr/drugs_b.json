@@ -1,0 +1,1202 @@
+[
+{
+"id": "d076",
+"n": "Setirizin",
+"alt": "",
+"c": "resp",
+"amp": "10 mg tablet",
+"use": "Ürtiker, alerjik rinit, anafilaksi sonrası cilt semptomları",
+"dose": [
+"Günde bir kez 10 mg PO; böbrek yetmezliğinde 5 mg"
+],
+"dil": "Oral",
+"rate": "",
+"max": "10 mg/gün (uzmanlar ürtikerde daha yüksek doz kullanır)",
+"warn": "Hava yolu, solunum veya şoku tedavi etmez: onun ilacı adrenalindir. Uyku yapabilir."
+},
+{
+"id": "d077",
+"n": "Seftriakson",
+"alt": "",
+"c": "infect",
+"amp": "1 g toz flakon",
+"use": "Pnömoni, piyelonefrit, menenjit, sepsis, abdominal enfeksiyon",
+"dose": [
+"Olağan: 24 saatte bir 1-2 g IV",
+"Menenjit: 12 saatte bir 2 g IV",
+"Gonore: tek doz 500 mg-1 g IM"
+],
+"dil": "100 ml %0,9 NaCl içinde 1-2 g",
+"rate": "30 dk'da",
+"max": "4 g/gün",
+"warn": "Ringer laktat gibi kalsiyum içeren sıvılarla karıştırma. Pseudomonas, enterokok ve Listeria'yı kapsamaz."
+},
+{
+"id": "d078",
+"n": "Sefazolin",
+"alt": "",
+"c": "infect",
+"amp": "1 g toz flakon",
+"use": "Selülit, açık kırık, cerrahi profilaksi",
+"dose": [
+"Selülit: 8 saatte bir 1-2 g IV",
+"Açık kırık veya profilaksi: 2 g IV; ≥ 120 kg ise 3 g"
+],
+"dil": "50-100 ml %0,9 NaCl içinde 1-2 g",
+"rate": "3-5 dk'da puşe veya 30 dk'da infüzyon",
+"max": "6 g/gün; ağır enfeksiyonda 12 g/gün",
+"warn": "MRSA'yı kapsamaz. Böbrek yetmezliğinde doz ayarla. BOS'a geçmez."
+},
+{
+"id": "d079",
+"n": "Sefepim",
+"alt": "",
+"c": "infect",
+"amp": "1 g ve 2 g toz flakon",
+"use": "Febril nötropeni, Pseudomonas riski, hastane enfeksiyonu",
+"dose": [
+"8 saatte bir 2 g IV",
+"Daha hafif enfeksiyon: 12 saatte bir 1-2 g IV"
+],
+"dil": "100 ml %0,9 NaCl içinde 2 g",
+"rate": "30 dk'da",
+"max": "6 g/gün",
+"warn": "Böbrek yetmezliğinde doz ayarlanmazsa ensefalopati ve nonkonvülzif status. Anaerop ve GSBL'yi kapsamaz."
+},
+{
+"id": "d080",
+"n": "Piperasilin-tazobaktam",
+"alt": "",
+"c": "infect",
+"amp": "4,5 g (4 g + 0,5 g) toz flakon",
+"use": "Ağır abdominal enfeksiyon, febril nötropeni, hastane kaynaklı sepsis",
+"dose": [
+"6-8 saatte bir 4,5 g IV; ilk doz gecikmeden"
+],
+"dil": "100 ml %0,9 NaCl içinde 4,5 g",
+"rate": "30 dk'da; sonraki dozlar 4 saatte verilebilir",
+"max": "18 g/gün",
+"warn": "Penisilin alerjisinde kontrendike. MRSA ve GSBL'yi güvenilir kapsamaz. Böbrek yetmezliğinde doz ayarla."
+},
+{
+"id": "d081",
+"n": "Amoksisilin-klavulanat",
+"alt": "",
+"c": "infect",
+"amp": "875/125 mg tablet; 1 g/200 mg toz flakon",
+"use": "Isırık, sinüzit, komorbiditeli pnömoni, divertikülit",
+"dose": [
+"PO: 12 saatte bir 875/125 mg",
+"IV: 8 saatte bir 1,2 g (1 g/200 mg)"
+],
+"dil": "IV: 100 ml %0,9 NaCl içinde 1,2 g",
+"rate": "30 dk'da IV",
+"max": "6 saatte bir 1,2 g IV",
+"warn": "Penisilin alerjisinde veya ilaca bağlı sarılık öyküsünde kontrendike. İshal. IV formu her ülkede yok."
+},
+{
+"id": "d082",
+"n": "Amoksisilin",
+"alt": "",
+"c": "infect",
+"amp": "500 mg kapsül; 1 g tablet",
+"use": "Düşük riskli pnömoni, streptokok farenjiti, dental enfeksiyon",
+"dose": [
+"Pnömoni: 5 gün süreyle 8 saatte bir 1 g PO",
+"Streptokok farenjiti: 10 gün süreyle 12 saatte bir 500 mg PO"
+],
+"dil": "Oral",
+"rate": "",
+"max": "Bu endikasyonlarda 3 g/gün",
+"warn": "Penisilin alerjisinde kontrendike. Enfeksiyöz mononükleozda döküntü. Atipik bakterileri kapsamaz."
+},
+{
+"id": "d083",
+"n": "Ampisilin",
+"alt": "",
+"c": "infect",
+"amp": "1 g toz flakon",
+"use": "Listeria menenjiti (> 50 yaş, gebelik, immünsüprese), enterokok",
+"dose": [
+"Menenjit: seftriaksona ek 4 saatte bir 2 g IV",
+"Diğer enfeksiyonlar: 6 saatte bir 1-2 g IV"
+],
+"dil": "100 ml %0,9 NaCl içinde 2 g",
+"rate": "15-30 dk'da",
+"max": "12 g/gün",
+"warn": "Yaşlı hastada unutulursa Listeria açıkta kalır. Penisilin alerjisinde kontrendike."
+},
+{
+"id": "d084",
+"n": "Meropenem",
+"alt": "",
+"c": "infect",
+"amp": "1 g toz flakon",
+"use": "GSBL riskli ağır sepsis, menenjit, nekrotizan enfeksiyon",
+"dose": [
+"8 saatte bir 1 g IV",
+"Menenjit: 8 saatte bir 2 g IV"
+],
+"dil": "100 ml %0,9 NaCl içinde 1-2 g",
+"rate": "15-30 dk'da; ilk dozdan sonra 3 saatlik uzatılmış infüzyon",
+"max": "6 g/gün",
+"warn": "Valproat düzeyini etkisiz seviyeye indirir → nöbet. Böbrek yetmezliğinde doz ayarla. MRSA'yı kapsamaz."
+},
+{
+"id": "d085",
+"n": "Vankomisin",
+"alt": "",
+"c": "infect",
+"amp": "500 mg ve 1 g toz flakon",
+"use": "MRSA, ağır sepsis, menenjit",
+"dose": [
+"Yükleme: 25-30 mg/kg IV",
+"Sonra düzeye göre 8-12 saatte bir 15-20 mg/kg IV"
+],
+"dil": "En fazla 5 mg/ml: %0,9 NaCl içinde 1 g 250 ml'de, 2 g 500 ml'de",
+"rate": "En fazla 1 g/sa hızla",
+"max": "Yükleme 3 g",
+"warn": "Hızlı infüzyon → flushing ve hipotansiyon: yavaşlat. Nefrotoksik, piperasilin-tazobaktamla artar. Böbrek yetmezliğinde yükleme dozu azaltılmaz."
+},
+{
+"id": "d086",
+"n": "Linezolid",
+"alt": "",
+"c": "infect",
+"amp": "600 mg/300 ml torba; 600 mg tablet",
+"use": "MRSA pnömonisi veya cilt enfeksiyonu, vankomisin kullanılamıyorsa",
+"dose": [
+"12 saatte bir 600 mg IV veya PO"
+],
+"dil": "Kullanıma hazır",
+"rate": "30-120 dk'da IV",
+"max": "1200 mg/gün",
+"warn": "SSRI, tramadol veya MAOİ ile serotonin sendromu. 10-14 günden sonra trombositopeni."
+},
+{
+"id": "d087",
+"n": "Klindamisin",
+"alt": "",
+"c": "infect",
+"amp": "600 mg/4 ml (150 mg/ml) ampul; 300 mg kapsül",
+"use": "Nekrotizan fasiit (toksin baskılama), penisilin alerjisi",
+"dose": [
+"Ağır: 8 saatte bir 600-900 mg IV",
+"PO: 6-8 saatte bir 300-450 mg"
+],
+"dil": "100 ml %0,9 NaCl içinde 600-900 mg",
+"rate": "30 dk'da, en fazla 30 mg/dk hızla",
+"max": "2700 mg/gün",
+"warn": "Asla IV puşe yapma: kardiyak arrest. Clostridioides difficile. Nekrotizan enfeksiyonda tedaviye eklenir, tek başına kullanılmaz."
+},
+{
+"id": "d088",
+"n": "Metronidazol",
+"alt": "",
+"c": "infect",
+"amp": "500 mg/100 ml torba; 500 mg tablet",
+"use": "Anaeroplar, abdominal enfeksiyon, pelvik inflamatuvar hastalık",
+"dose": [
+"8 saatte bir 500 mg IV",
+"PO: 8-12 saatte bir 500 mg"
+],
+"dil": "Kullanıma hazır",
+"rate": "30-60 dk'da",
+"max": "4 g/gün",
+"warn": "Tedavi boyunca ve bittikten sonra 48-72 saat alkol yok. Varfarinle INR'yi yükseltir. Uzun kullanımda nöbet ve nöropati."
+},
+{
+"id": "d089",
+"n": "Azitromisin",
+"alt": "",
+"c": "infect",
+"amp": "500 mg toz flakon; 500 mg tablet",
+"use": "Pnömoni (atipik kapsama), doksisiklin verilemiyorsa klamidya",
+"dose": [
+"Pnömoni: 3-5 gün süreyle günde 500 mg IV veya PO",
+"Klamidya: tek doz 1 g PO"
+],
+"dil": "250 ml %0,9 NaCl içinde 500 mg (2 mg/ml)",
+"rate": "En az 60 dk'da",
+"max": "500 mg/gün IV",
+"warn": "Asla bolus verme. QT uzaması: QT uzatan başka ilaç varsa veya K⁺ düşükse EKG."
+},
+{
+"id": "d090",
+"n": "Doksisiklin",
+"alt": "",
+"c": "infect",
+"amp": "100 mg tablet; 100 mg flakon",
+"use": "Pnömoni, pelvik inflamatuvar hastalık, ciltte MRSA, kene kaynaklı hastalık",
+"dose": [
+"12 saatte bir 100 mg PO",
+"IV: 12 saatte bir 100 mg"
+],
+"dil": "PO. IV: 250 ml %0,9 NaCl içinde 100 mg",
+"rate": "1-2 saatte IV",
+"max": "200 mg/gün",
+"warn": "Gebelikte kaçın. Suyla, dik otururken alınır: özofagus ülseri. Güneş duyarlılığı."
+},
+{
+"id": "d091",
+"n": "Levofloksasin",
+"alt": "",
+"c": "infect",
+"amp": "500 mg/100 ml torba; 750 mg/150 ml torba; 500 mg tablet",
+"use": "Beta-laktam alerjisinde pnömoni, piyelonefrit",
+"dose": [
+"24 saatte bir 750 mg IV veya PO",
+"Veya 750 mg yoksa 12-24 saatte bir 500 mg"
+],
+"dil": "Kullanıma hazır",
+"rate": "500 mg 60 dk'da; 750 mg 90 dk'da",
+"max": "1000 mg/gün",
+"warn": "QT uzaması, tendon rüptürü, aort anevrizması, hipoglisemi, nöbet. Tüberkülozu maskeleyebilir. Böbrek yetmezliğinde doz ayarla."
+},
+{
+"id": "d092",
+"n": "Siprofloksasin",
+"alt": "",
+"c": "infect",
+"amp": "200 mg/100 ml veya 400 mg/200 ml torba; 500 mg tablet",
+"use": "Piyelonefrit, metronidazolle birlikte abdominal enfeksiyon, ağır turist ishali",
+"dose": [
+"IV: 12 saatte bir 400 mg; Pseudomonas'ta 8 saatte bir",
+"PO: 12 saatte bir 500 mg"
+],
+"dil": "Kullanıma hazır",
+"rate": "60 dk'da",
+"max": "1200 mg/gün IV",
+"warn": "Pnömokoku zayıf kapsar: pnömonide kullanma. Tizanidinle kontrendike. Tendon, aort, QT."
+},
+{
+"id": "d093",
+"n": "Gentamisin",
+"alt": "",
+"c": "infect",
+"amp": "80 mg/2 ml (40 mg/ml) ampul",
+"use": "Piyelonefrit, gram negatif sepsis, kontamine açık kırık",
+"dose": [
+"Günde bir kez 5-7 mg/kg IV"
+],
+"dil": "Dozu 100 ml %0,9 NaCl içinde ver",
+"rate": "30-60 dk'da",
+"max": "7 mg/kg/gün",
+"warn": "Nefrotoksik ve ototoksik: kreatinin yükseliyorsa doz tekrarından kaçın. Miyastenia graviste kontrendike. Obezitede düzeltilmiş ağırlık kullan."
+},
+{
+"id": "d094",
+"n": "Trimetoprim-sülfametoksazol",
+"alt": "Ko-trimoksazol",
+"c": "infect",
+"amp": "160/800 mg tablet; 5 ml ampulde 80/400 mg",
+"use": "Sistit, ciltte MRSA, Pneumocystis pnömonisi",
+"dose": [
+"Sistit: 3 gün süreyle 12 saatte bir 160/800 mg PO",
+"Pneumocystis: trimetoprim üzerinden 15-20 mg/kg/gün IV, 6-8 saatte bir bölünmüş"
+],
+"dil": "PO. IV: her 5 ml ampul 125 ml %5 dekstroz içinde",
+"rate": "60-90 dk'da IV",
+"max": "Trimetoprim üzerinden 20 mg/kg/gün",
+"warn": "ADE inhibitörü veya spironolaktonla hiperkalemi. INR'yi yükseltir. Sülfa alerjisinde kontrendike. Geç gebelikte kaçın."
+},
+{
+"id": "d095",
+"n": "Nitrofurantoin",
+"alt": "",
+"c": "infect",
+"amp": "100 mg modifiye salımlı kapsül",
+"use": "Komplike olmayan sistit",
+"dose": [
+"5 gün süreyle 12 saatte bir 100 mg PO",
+"Hızlı salımlı form: 6 saatte bir 50-100 mg"
+],
+"dil": "Oral",
+"rate": "",
+"max": "400 mg/gün",
+"warn": "Piyelonefrit ve prostatitte işe yaramaz. KrKl < 30-45 ml/dk, G6PD eksikliği veya terme yakın gebelikte kaçın."
+},
+{
+"id": "d096",
+"n": "Fosfomisin",
+"alt": "Fosfomisin trometamol",
+"c": "infect",
+"amp": "3 g saşe",
+"use": "Gebelik dahil komplike olmayan sistit",
+"dose": [
+"Tek doz 3 g PO, gece, mesane boşken"
+],
+"dil": "Bir bardak suda erit. PO",
+"rate": "",
+"max": "3 g",
+"warn": "Piyelonefritte kullanılmaz. Metoklopramid emilimini azaltır. Hafif ishal."
+},
+{
+"id": "d097",
+"n": "Asiklovir",
+"alt": "Aciclovir",
+"c": "infect",
+"amp": "250 mg toz flakon; 800 mg tablet",
+"use": "Herpes ensefaliti, herpes zoster",
+"dose": [
+"Ensefalit: 8 saatte bir 10 mg/kg IV, 14-21 gün",
+"Zoster: 7 gün süreyle günde 5 kez 800 mg PO"
+],
+"dil": "En fazla 5 mg/ml: doz 250 ml %0,9 NaCl içinde",
+"rate": "60 dk'da",
+"max": "",
+"warn": "Hızlı infüzyon veya dehidratasyon → kristal nefropatisi: hidrate et. Böbrek yetmezliğinde doz ayarla: nörotoksisite. PCR'ı bekleme."
+},
+{
+"id": "d098",
+"n": "Oseltamivir",
+"alt": "",
+"c": "infect",
+"amp": "75 mg kapsül",
+"use": "Riskli veya hastanede yatan erişkinde influenza",
+"dose": [
+"Tedavi: 5 gün süreyle 12 saatte bir 75 mg PO",
+"KrKl 30-60 ml/dk: 12 saatte bir 30 mg"
+],
+"dil": "Oral",
+"rate": "",
+"max": "150 mg/gün",
+"warn": "En yararlı ilk 48 saatte, ama yatan veya ağır hastada daha geç de ver. Kusma: yemekle alınır."
+},
+{
+"id": "d099",
+"n": "Artesunat",
+"alt": "",
+"c": "infect",
+"amp": "60 mg toz flakon (30, 110 ve 120 mg da var)",
+"use": "Ağır sıtma",
+"dose": [
+"0, 12 ve 24. saatte 2,4 mg/kg IV veya IM, sonra 24 saatte bir",
+"En az 3 doz, ardından tam kür oral kombinasyon"
+],
+"dil": "60 mg flakon: 1 ml %5 sodyum bikarbonat + 5 ml %0,9 NaCl (10 mg/ml). Diğer flakonlar: prospektüse uy",
+"rate": "1-2 dk'da yavaş IV puşe",
+"max": "",
+"warn": "Hazırlandıktan sonra 1 saat içinde kullan. İnfüzyonla verilmez. Gecikmiş hemoliz: 4 hafta boyunca haftalık hemogram."
+},
+{
+"id": "d100",
+"n": "Regüler insülin",
+"alt": "Kristalize insülin",
+"c": "endo",
+"amp": "100 ünite/ml, 10 ml flakon",
+"use": "Diyabetik ketoasidoz, hiperozmolar durum, hiperkalemi",
+"dose": [
+"Ketoasidoz: 0,1 ünite/kg/sa IV",
+"Ketozsuz hiperozmolar durum: 0,05 ünite/kg/sa IV",
+"Hiperkalemi: 25 g dekstrozla birlikte 10 ünite IV"
+],
+"dil": "İnfüzyon: %0,9 NaCl içinde 50 ünite, son hacim 50 ml (1 ünite/ml)",
+"rate": "0,02-0,14 ünite/kg/sa",
+"max": "",
+"warn": "K⁺ < 3,5 mEq/L ise başlama. İnsülin enjektörü kullan: 10 kat hata öldürür. Önce setten 20 ml geçir. Saatlik kan şekeri."
+},
+{
+"id": "d101",
+"n": "%50 dekstroz",
+"alt": "%50 glukoz",
+"c": "endo",
+"amp": "%50 ampul (0,5 g/ml): 25 g = 50 ml",
+"use": "Ağır hipoglisemi, insülinle birlikte hiperkalemi",
+"dose": [
+"Hipoglisemi: 25 g IV (%50'likten 50 ml veya %10'luktan 250 ml)",
+"Kan şekeri < 70 mg/dL (3,9 mmol/L) ise 10-15 dk sonra tekrarla"
+],
+"dil": "Periferik venden %10 veya %20 tercih et; %50 geniş venden",
+"rate": "%50'likten 50 ml 3-5 dk'da; %10'luktan 250 ml 10-15 dk'da",
+"max": "",
+"warn": "Ekstravazasyon → nekroz. Sülfonilüre veya uzun etkili insülin sonrası hipoglisemi tekrarlar: infüzyon ve yatış."
+},
+{
+"id": "d102",
+"n": "Potasyum klorür",
+"alt": "",
+"c": "endo",
+"amp": "10-20 mEq içeren 10 ml ampul: etiketi oku",
+"use": "Hipokalemi, ketoasidoz",
+"dose": [
+"Hafif: 6-8 saatte bir 40 mEq PO",
+"Ağır veya EKG değişikliği: 10-20 mEq/sa IV",
+"Ketoasidozda K⁺ 3,5-5: litre sıvı başına 10-20 mEq"
+],
+"dil": "Periferik: 1 litre %0,9 NaCl içinde 20-40 mEq, iyice karıştır",
+"rate": "Periferikten 10 mEq/sa; EKG monitörizasyonuyla 20 mEq/sa",
+"max": "20 mEq/sa (40 mEq/sa'e kadar yalnızca YBÜ'de, santral yoldan)",
+"warn": "Asla dilüe etmeden veya puşe verme: kardiyak arrest. Böbrek yetmezliğinde veya anüride öldürücü olabilir: düşük doz, erken K⁺ kontrolü. Mg²⁺'u da düzelt. Başlangıçta dekstrozla dilüe etme."
+},
+{
+"id": "d103",
+"n": "Kalsiyum glukonat",
+"alt": "",
+"c": "endo",
+"amp": "%10 10 ml (1 g, 2,2 mmol Ca²⁺) ampul",
+"use": "EKG değişikliği olan hiperkalemi, hipokalsemi, kalsiyum kanal blokeri zehirlenmesi",
+"dose": [
+"Hiperkalemi: %10'luktan 30 ml IV, EKG bozukluğu sürerse 5-10 dk sonra tekrarla",
+"Hipokalsemi: %10'luktan 10-20 ml IV, sonra infüzyon"
+],
+"dil": "Dilüe etmeden veya 50-100 ml %5 dekstroz içinde. Hipokalsemi infüzyonu: %10'luktan 100 ml + 900 ml %5 dekstroz, son hacim 1 litre",
+"rate": "5-10 dk'da; infüzyon 50 ml/sa",
+"max": "",
+"warn": "K⁺'u düşürmez: kalbi yalnızca 30-60 dk korur. Bikarbonat veya seftriaksonla asla birlikte verme. Digoksin alıyorsa 20-30 dk'da ver."
+},
+{
+"id": "d104",
+"n": "Kalsiyum klorür",
+"alt": "",
+"c": "endo",
+"amp": "%10 10 ml (1 g, 6,8 mmol Ca²⁺) ampul",
+"use": "Arrestte hiperkalemi, masif transfüzyon, kalsiyum kanal blokeri zehirlenmesi",
+"dose": [
+"Hiperkalemi veya arrest: %10'luktan 10 ml IV",
+"Masif transfüzyon: ilk ünitelerden sonra %10'luktan 10 ml IV, sonra iyonize kalsiyuma göre"
+],
+"dil": "Santral yoldan dilüe etmeden; periferikten yalnızca başka seçenek yoksa 100 ml %0,9 NaCl içinde",
+"rate": "5-10 dk'da; arrestte 2-5 dk'da puşe",
+"max": "",
+"warn": "Glukonattan üç kat fazla kalsiyum içerir: ml'yi ml'ye eş tutma. Ekstravazasyon → nekroz."
+},
+{
+"id": "d105",
+"n": "%0,9 NaCl",
+"alt": "Serum fizyolojik (SF)",
+"c": "endo",
+"amp": "500 ml ve 1 litre torba (154 mEq/L sodyum)",
+"use": "Hipovolemi, ketoasidoz, hiperkalsemi, ilaç dilüsyonu",
+"dose": [
+"Hipovolemi: 500 ml IV, yeniden değerlendir ve tekrarla",
+"Hipotansiyonlu sepsis: ilk 3 saatte 30 ml/kg",
+"Ketoasidoz: ilk 2-4 saat 500-1000 ml/sa"
+],
+"dil": "Kullanıma hazır",
+"rate": "Şokta 10-15 dk'da 500 ml",
+"max": "",
+"warn": "Yüksek hacim → hiperkloremik asidoz. Kalp veya böbrek yetmezliğinde 250 ml boluslarla git, yeniden değerlendir."
+},
+{
+"id": "d106",
+"n": "Ringer laktat",
+"alt": "Hartmann solüsyonu",
+"c": "endo",
+"amp": "500 ml ve 1 litre torba (K⁺ 4-5 mEq/L)",
+"use": "Sepsis, pankreatit, yanık, hipovolemi",
+"dose": [
+"Hipotansiyonlu sepsis: ilk 3 saatte 30 ml/kg",
+"Pankreatit: 1,5 ml/kg/sa, hipovolemikse öncesinde 10 ml/kg",
+"Yanık: 24 saatte yanık yüzdesi başına 2-4 ml/kg, yarısı ilk 8 saatte"
+],
+"dil": "Kullanıma hazır",
+"rate": "Endikasyona göre",
+"max": "",
+"warn": "Ağır kafa travmasında kaçın: hipotonik. Kan veya seftriaksonla aynı hattan verme. İçindeki potasyum, hiperkalemide kontrendikasyon değildir."
+},
+{
+"id": "d107",
+"n": "%3 hipertonik salin",
+"alt": "%3 NaCl",
+"c": "endo",
+"amp": "%3 torba (513 mEq/L); veya %20 ampullerden hazırla",
+"use": "Ağır semptomatik hiponatremi, beyin herniasyonu",
+"dose": [
+"Nöbet veya komalı hiponatremi: 150 ml IV, en fazla 3 kez tekrarla",
+"Kafa içi basınç artışı: 250 ml IV"
+],
+"dil": "%3 torba yoksa: 55 ml %20 NaCl + 445 ml %0,9 NaCl, son hacim 500 ml",
+"rate": "150 ml 10-20 dk'da; 250 ml 10-20 dk'da",
+"max": "Na⁺ artışı: 24 saatte 10 mEq/L, yüksek riskliyse 8",
+"warn": "Aşırı düzeltme → osmotik demiyelinizasyon. Semptomlar düzelince veya Na⁺ 5 mEq/L yükselince kes. %20'liği asla dilüe etmeden verme."
+},
+{
+"id": "d108",
+"n": "Potasyum fosfat",
+"alt": "",
+"c": "endo",
+"amp": "Konsantrasyon değişir: 1 mmol/ml veya 3 mmol/ml fosfat",
+"use": "Ağır hipofosfatemi",
+"dose": [
+"1-1,3 mg/dL (0,32-0,42 mmol/L): 6 saatte 0,08-0,24 mmol/kg IV",
+"< 1 mg/dL (0,32 mmol/L): 8-12 saatte 0,25-0,5 mmol/kg IV"
+],
+"dil": "%0,9 NaCl veya %5 dekstroz. Periferik: 100 ml'de en fazla 6,8 mmol fosfat (500 ml'de 30 mmol). Santral yol: 100 ml'de en fazla 18 mmol",
+"rate": "6-12 saatte, en fazla 7 mmol/sa fosfat",
+"max": "Orta dozda 30 mmol, ağır dozda 80 mmol",
+"warn": "Orderı mmol fosfat olarak yaz, potasyumu da hesaba kat. Hipokalsemi. K⁺ > 4 mEq/L ise sodyum fosfat kullan. GFR < 30 ml/dk ise kaçın. Asla dilüe etmeden veya puşe verme."
+},
+{
+"id": "d109",
+"n": "Zoledronik asit",
+"alt": "",
+"c": "endo",
+"amp": "4 mg/5 ml flakon",
+"use": "Malignite hiperkalsemisi",
+"dose": [
+"Rehidratasyondan sonra tek doz 4 mg IV"
+],
+"dil": "100 ml %0,9 NaCl içinde 4 mg",
+"rate": "En az 15 dk'da",
+"max": "4 mg",
+"warn": "Etkisi 2-4 günde başlar: sıvı ve kalsitonini şimdi başlat. KrKl < 30 ml/dk ise kaçın. Kalsiyum içeren sıvılarla verme."
+},
+{
+"id": "d110",
+"n": "Levotiroksin",
+"alt": "",
+"c": "endo",
+"amp": "200 mcg veya 500 mcg toz flakon; 100 mcg tablet",
+"use": "Miksödem koması",
+"dose": [
+"Yükleme: 200-400 mcg IV; yaşlı veya kalp hastasında alt sınır",
+"Sonra 1,6 mcg/kg/gün, IV ise bunun %75'i"
+],
+"dil": "%0,9 NaCl ile 100 mcg/ml olacak şekilde hazırla",
+"rate": "2-3 dk'da yavaş IV puşe",
+"max": "Yükleme 400 mcg",
+"warn": "Önce hidrokortizon 100 mg IV ver. Aritmi ve infarktüs riski. IV formu yoksa: nazogastrik sondadan, doz endokrinolojiye göre."
+},
+{
+"id": "d111",
+"n": "Propiltiourasil",
+"alt": "PTU",
+"c": "endo",
+"amp": "50 mg tablet (bazı ülkelerde 100 mg)",
+"use": "Tiroid fırtınası",
+"dose": [
+"500-1000 mg PO veya sondadan, sonra 4 saatte bir 250 mg"
+],
+"dil": "Oral",
+"rate": "",
+"max": "Yüklemeden sonra 1500 mg/gün",
+"warn": "İyodu en az 1 saat sonra ver, asla önce değil. Ağır karaciğer toksisitesi, agranülositoz. Yoksa: metimazol 60-80 mg/gün."
+},
+{
+"id": "d112",
+"n": "Ondansetron",
+"alt": "",
+"c": "gi",
+"amp": "4 mg/2 ml (2 mg/ml) ampul; 8 mg/4 ml ampul",
+"use": "Bulantı ve kusma",
+"dose": [
+"8 saatte bir 4-8 mg IV, IM veya PO"
+],
+"dil": "Dilüe etmeden veya 50 ml %0,9 NaCl içinde",
+"rate": "2-5 dk'da; yaşlıda 15 dk'da",
+"max": "IV doz başına 16 mg; > 75 yaşta 8 mg",
+"warn": "QT uzaması: K⁺ ve Mg²⁺'u düzelt. Kabızlık, baş ağrısı. Kombinasyonda serotonin sendromu."
+},
+{
+"id": "d113",
+"n": "Metoklopramid",
+"alt": "",
+"c": "gi",
+"amp": "10 mg/2 ml (5 mg/ml) ampul",
+"use": "Kusma, migren",
+"dose": [
+"8 saatte bir 10 mg IV veya IM; KrKl < 60 ml/dk veya kırılgansa 5 mg"
+],
+"dil": "Dilüe etmeden veya 50 ml %0,9 NaCl içinde",
+"rate": "Yavaş IV, en az 3 dk'da; 15 dk'da verilirse akatizi önlenir",
+"max": "30 mg/gün veya 0,5 mg/kg/gün, en fazla 5 gün",
+"warn": "Distoni ve akatizi, gençlerde daha sık. Barsak obstrüksiyonu, Parkinson hastalığı ve feokromositomada kontrendike."
+},
+{
+"id": "d114",
+"n": "Pantoprazol",
+"alt": "",
+"c": "gi",
+"amp": "40 mg toz flakon",
+"use": "Üst GİS kanaması, peptik ülser",
+"dose": [
+"Kanama: 80 mg IV, sonra 12 saatte bir 40 mg IV",
+"Yüksek riskli endoskopi sonrası: 72 saat 8 mg/sa eşdeğerdir"
+],
+"dil": "Bolus: 100 ml %0,9 NaCl içinde 80 mg. İnfüzyon: %0,9 NaCl içinde 80 mg, son hacim 100 ml (0,8 mg/ml)",
+"rate": "Bolus 15 dk'da; infüzyon 8 mg/sa (10 ml/sa)",
+"max": "",
+"warn": "Resüsitasyonun ve endoskopinin yerini tutmaz. Yoksa: aynı dozda omeprazol veya esomeprazol IV."
+},
+{
+"id": "d115",
+"n": "Oktreotid",
+"alt": "",
+"c": "gi",
+"amp": "0,1 mg/1 ml (100 mcg/ml) ampul",
+"use": "Varis kanaması, sülfonilüre hipoglisemisi",
+"dose": [
+"Varis: 50 mcg IV bolus, sonra 2-5 gün 50 mcg/sa",
+"Sülfonilüre: 6-8 saatte bir 50 mcg SC"
+],
+"dil": "Bolus: dilüe etmeden veya 10 ml %0,9 NaCl içinde. İnfüzyon: %0,9 NaCl içinde 500 mcg, son hacim 250 ml (2 mcg/ml)",
+"rate": "25-50 mcg/sa (0,025-0,05 mg/sa)",
+"max": "50 mcg/sa",
+"warn": "Şüphelenince, endoskopiden önce başla. Bradikardi ve kan şekeri değişiklikleri. Varis kanamasında seftriakson 1 g/gün eşlik eder."
+},
+{
+"id": "d116",
+"n": "Terlipressin",
+"alt": "",
+"c": "gi",
+"amp": "5 ml çözücülü 1 mg toz flakon",
+"use": "Varis kanaması, hepatorenal sendrom",
+"dose": [
+"Varis: kontrol sağlanana dek 4 saatte bir 2 mg IV, sonra 4 saatte bir 1 mg, 2-5 gün",
+"< 50 kg: 4 saatte bir 1 mg",
+"Hepatorenal: albüminle birlikte 4-6 saatte bir 1 mg IV"
+],
+"dil": "1 mg'ı 5 ml %0,9 NaCl ile hazırla",
+"rate": "2 dk'da yavaş IV puşe",
+"max": "İlk 48 saatte 12 mg/gün; bazı prospektüslerde sınır 120 mcg/kg/gün",
+"warn": "İskemi: koroner veya periferik arter hastalığında ve SpO2 < %90 ise kontrendike. Hiponatremi. Kontrendikeyse oktreotid kullan."
+},
+{
+"id": "d117",
+"n": "Laktuloz",
+"alt": "",
+"c": "gi",
+"amp": "10 g/15 ml oral solüsyon",
+"use": "Hepatik ensefalopati, kabızlık",
+"dose": [
+"Ensefalopati: dışkılama olana dek 1-2 saatte bir 30 ml PO, sonra 8-12 saatte bir 15-30 ml",
+"Koma: 300 ml + 700 ml su, retansiyon lavmanı"
+],
+"dil": "PO, sondadan veya lavmanla",
+"rate": "",
+"max": "Hedef günde 2-3 yumuşak dışkı",
+"warn": "Aşırısı → ensefalopatiyi kötüleştiren dehidratasyon ve hipernatremi. Hava yolu korunmuyorsa ağızdan verme."
+},
+{
+"id": "d118",
+"n": "Nalokson",
+"alt": "",
+"c": "antidote",
+"amp": "0,4 mg/1 ml ampul",
+"use": "Opioid zehirlenmesi",
+"dose": [
+"Soluyorsa: solunum sayısı > 10/dk olana dek 2-3 dk'da bir 0,04-0,1 mg IV",
+"Apne: 0,4-2 mg IV, IM veya intranazal, tekrarla",
+"İnfüzyon: etkili dozun saatte üçte ikisi"
+],
+"dil": "Bolus: %0,9 NaCl içinde 0,4 mg, son hacim 10 ml (0,04 mg/ml). İnfüzyon: %0,9 NaCl içinde 4 mg, son hacim 250 ml (16 mcg/ml)",
+"rate": "2-3 dk'da bir titre et; infüzyon yanıta göre",
+"max": "10 mg: yanıt yoksa başka neden ara",
+"warn": "Hedef solunumdur, uyandırmak değil. Etkisi çoğu opioidden kısadır: en az 2 saat, metadonda daha uzun gözle. Yoksunluk, akciğer ödemi."
+},
+{
+"id": "d119",
+"n": "Flumazenil",
+"alt": "",
+"c": "antidote",
+"amp": "0,5 mg/5 ml (0,1 mg/ml) ampul",
+"use": "Saf benzodiazepin zehirlenmesi, işlemsel sedasyonun geri çevrilmesi",
+"dose": [
+"15-30 sn'de 0,2 mg IV, sonra 1 dk'da bir 0,1-0,2 mg"
+],
+"dil": "Dilüe etmeden",
+"rate": "Doz başına 15-30 sn",
+"max": "1 mg (istisnai durumda 3 mg)",
+"warn": "Kronik kullanım, epilepsi veya birlikte trisiklik alımında nöbet: etkeni bilinmeyen zehirlenmede kullanma. 45-60 dk sonra yeniden sedasyon."
+},
+{
+"id": "d120",
+"n": "Asetilsistein",
+"alt": "N-asetilsistein, NAC",
+"c": "antidote",
+"amp": "2 g/10 ml veya 6 g/30 ml (200 mg/ml) flakon",
+"use": "Parasetamol zehirlenmesi, akut karaciğer yetmezliği",
+"dose": [
+"1.: 60 dk'da 150 mg/kg IV",
+"2.: 4 saatte 50 mg/kg IV",
+"3.: 16 saatte 100 mg/kg IV"
+],
+"dil": "%5 dekstroz: 1. 200 ml'de, 2. 500 ml'de, 3. 1000 ml'de",
+"rate": "21 saatte toplam 300 mg/kg",
+"max": "En fazla 110 kg üzerinden hesapla",
+"warn": "1. torbada anafilaktoid reaksiyon: durdur, antihistaminik ver, daha yavaş yeniden başla. Kesmeden önce ALT ve INR bak."
+},
+{
+"id": "d121",
+"n": "Glukagon",
+"alt": "",
+"c": "antidote",
+"amp": "1 mg toz flakon",
+"use": "Damar yolu olmayan hipoglisemi, beta bloker zehirlenmesi",
+"dose": [
+"Hipoglisemi: 1 mg IM veya SC",
+"Beta bloker: 5-10 mg IV, sonra yanıta göre 2-5 mg/sa"
+],
+"dil": "Her 1 mg'ı 1 ml kendi çözücüsüyle hazırla. İnfüzyon %5 dekstroz içinde",
+"rate": "Bolus 3-5 dk'da",
+"max": "10 mg/sa",
+"warn": "Kusma: hava yolunu koru. Alkol, açlık veya karaciğer hastalığında etkisiz. Beta bloker dozu hastane stoğunu bitirir: ek iste."
+},
+{
+"id": "d122",
+"n": "Digoksine özgü antikor",
+"alt": "Digoksin immün Fab",
+"c": "antidote",
+"amp": "40 mg toz flakon (0,5 mg digoksin bağlar)",
+"use": "Aritmili digoksin toksisitesi, akut zehirlenmede K⁺ > 5 mEq/L veya arrest",
+"dose": [
+"Düzey biliniyorsa: flakon = düzey (ng/ml) x kilo (kg) / 100",
+"Akut, miktar bilinmiyor: 10 flakon IV, gerekirse tekrarla",
+"Kronik, düzey bilinmiyor: 3-6 flakon IV"
+],
+"dil": "Her flakonu 4 ml suyla hazırla (10 mg/ml), sonra 100 ml %0,9 NaCl içine kat",
+"rate": "30 dk'da; kardiyak arrestte puşe",
+"max": "20 flakon",
+"warn": "Sonrasında digoksin düzeyi anlamsızdır. K⁺ hızla düşer. Kalp yetmezliği veya hızlı AF geri dönebilir."
+},
+{
+"id": "d123",
+"n": "Pralidoksim",
+"alt": "2-PAM",
+"c": "antidote",
+"amp": "1 g toz flakon (doz ülkeye göre değişir)",
+"use": "Kas güçsüzlüğü olan organofosfat zehirlenmesi, her zaman atropinle",
+"dose": [
+"Yükleme: 30 mg/kg IV",
+"Sonra 8 mg/kg/sa IV"
+],
+"dil": "Yükleme 100 ml %0,9 NaCl içinde. İnfüzyon: %0,9 NaCl içinde 5 g, son hacim 250 ml (20 mg/ml)",
+"rate": "Yükleme 20-30 dk'da; sonra 8 mg/kg/sa",
+"max": "Yükleme 2 g; infüzyon 650 mg/sa",
+"warn": "Önce atropin. Hızlı enjeksiyon → arrest, laringospazm. Böbrek yetmezliğinde dozu azalt. Kanıt belirsiz: zehir danışma merkeziyle görüş."
+},
+{
+"id": "d124",
+"n": "Hidroksokobalamin",
+"alt": "",
+"c": "antidote",
+"amp": "5 g toz flakon",
+"use": "Siyanür zehirlenmesi; koma, şok veya yüksek laktatlı duman inhalasyonu",
+"dose": [
+"5 g IV; ağırsa veya arrestte 5 g tekrarla"
+],
+"dil": "5 g'ı 200 ml %0,9 NaCl ile hazırla (25 mg/ml)",
+"rate": "15 dk'da; kardiyak arrestte puşe",
+"max": "10 g",
+"warn": "Cilt ve idrar günlerce kırmızı kalır; laboratuvar testlerini ve SpO2'yi bozar. Ayrı hat kullan. 1 mg'lık B12 vitamini ampulü burada işe yaramaz."
+},
+{
+"id": "d125",
+"n": "Fomepizol",
+"alt": "",
+"c": "antidote",
+"amp": "1,5 g/1,5 ml (1 g/ml) flakon veya 100 mg/20 ml (5 mg/ml) ampul",
+"use": "Metanol veya etilen glikol zehirlenmesi",
+"dose": [
+"Yükleme: 15 mg/kg IV",
+"Sonra 12 saatte bir 10 mg/kg, 4 doz, ardından 12 saatte bir 15 mg/kg",
+"Hemodiyaliz sırasında: 4 saatte bir"
+],
+"dil": "Dozu en az 100 ml %0,9 NaCl veya %5 dekstroz içinde ver",
+"rate": "30 dk'da",
+"max": "",
+"warn": "Oluşmuş toksik asitleri uzaklaştırmaz: nefrolojiyi ara. Yoksa: yerel protokole göre etanol."
+},
+{
+"id": "d126",
+"n": "Aktif kömür",
+"alt": "",
+"c": "antidote",
+"amp": "50 g toz veya süspansiyon",
+"use": "Adsorbe edilebilen toksik maddeyle yeni zehirlenme",
+"dose": [
+"50 g PO (1 g/kg), ideali ilk saatte"
+],
+"dil": "250-400 ml su içinde 50 g. PO",
+"rate": "",
+"max": "100 g",
+"warn": "Uykuya eğilimli ve hava yolu korunmayan hastada asla verme: aspirasyon. Alkoller, lityum, demir, asit ve alkalilerde işe yaramaz."
+},
+{
+"id": "d127",
+"n": "%20 lipid emülsiyonu",
+"alt": "Intralipid %20",
+"c": "antidote",
+"amp": "%20 torba, 250 ml veya 500 ml",
+"use": "Lokal anestezik sistemik toksisitesi, lipofilik ilaca bağlı arrest",
+"dose": [
+"Bolus: 1,5 ml/kg IV (> 70 kg ise 100 ml)",
+"Sonra 0,25 ml/kg/dk; anstabilse bolusu iki kez tekrarla ve hızı ikiye katla"
+],
+"dil": "Kullanıma hazır",
+"rate": "Bolus 2-3 dk'da; infüzyon 0,25 ml/kg/dk, stabil olduktan sonra en az 10 dk",
+"max": "12 ml/kg",
+"warn": "Propofol yerini tutmaz. Lokal anesteziğe bağlı arrestte doz başına ≤ 1 mcg/kg adrenalin kullan. Pankreatit, laboratuvar interferansı."
+},
+{
+"id": "d128",
+"n": "Dantrolen",
+"alt": "",
+"c": "antidote",
+"amp": "20 mg toz flakon",
+"use": "Malign hipertermi, ağır nöroleptik malign sendrom",
+"dose": [
+"Malign hipertermi: 2,5 mg/kg IV, 5-10 dk'da bir tekrarla",
+"Nöroleptik malign sendrom: 1-2,5 mg/kg IV, sonra 6 saatte bir 1 mg/kg"
+],
+"dil": "Her 20 mg'ı 60 ml enjeksiyonluk suyla hazırla, asla SF veya dekstrozla değil",
+"rate": "Hızlı IV puşe",
+"max": "10 mg/kg (malign hipertermide gerekirse daha fazla)",
+"warn": "70 kg'da ilk doz için 9 flakon gerekir: hazırlamak için yardım çağır. Verapamil veya diltiazemle asla verme. Kas güçsüzlüğü, flebit."
+},
+{
+"id": "d129",
+"n": "Aspirin",
+"alt": "Asetilsalisilik asit",
+"c": "blood",
+"amp": "100 mg tablet; 300 mg veya 325 mg tablet",
+"use": "Akut koroner sendrom, iskemik inme",
+"dose": [
+"Koroner sendrom: 150-300 mg çiğnetilerek, sonra 75-100 mg/gün",
+"İnme: kanama dışlandıktan sonra 160-300 mg"
+],
+"dil": "PO, çiğnetilerek",
+"rate": "",
+"max": "İlk doz 325 mg",
+"warn": "İnmede trombolizden sonra 24 saat bekle ve BT'yi tekrarla. Gerçek alerjide ve aktif kanamada kontrendike. Önce diseksiyonu düşün."
+},
+{
+"id": "d130",
+"n": "Klopidogrel",
+"alt": "",
+"c": "blood",
+"amp": "75 mg tablet; 300 mg tablet",
+"use": "Akut koroner sendrom, minör inme veya yüksek riskli TİA",
+"dose": [
+"PKG: 600 mg PO",
+"Tromboliz: 300 mg; > 75 yaşta yükleme yok (75 mg)",
+"Minör inme veya TİA: 300-600 mg, sonra 21 gün aspirinle birlikte 75 mg/gün"
+],
+"dil": "Oral",
+"rate": "",
+"max": "Yükleme 600 mg",
+"warn": "Omeprazol ve esomeprazolden kaçın. Kanama. Cerrahiyi 5 gün geciktirir."
+},
+{
+"id": "d131",
+"n": "Tikagrelor",
+"alt": "",
+"c": "blood",
+"amp": "90 mg tablet",
+"use": "Akut koroner sendrom",
+"dose": [
+"180 mg PO yükleme, sonra 12 saatte bir 90 mg"
+],
+"dil": "PO; ezilebilir",
+"rate": "",
+"max": "Yükleme 180 mg",
+"warn": "Geçirilmiş intrakraniyal kanamada kontrendike. Dispne ve bradikardi. Fibrinolizle birlikte ilk 24 saatte verme."
+},
+{
+"id": "d132",
+"n": "Fraksiyone olmayan heparin",
+"alt": "Heparin sodyum",
+"c": "blood",
+"amp": "25.000 ünite/5 ml (5000 ünite/ml) flakon",
+"use": "Pulmoner emboli, akut koroner sendrom, ekstremite iskemisi, ağır böbrek yetmezliği",
+"dose": [
+"Emboli: 80 ünite/kg IV, sonra 18 ünite/kg/sa",
+"Koroner sendrom: 60 ünite/kg IV (maks 4000), sonra 12 ünite/kg/sa (maks 1000 ünite/sa)"
+],
+"dil": "Bolus: dilüe etmeden. İnfüzyon: %0,9 NaCl içinde 25.000 ünite, son hacim 250 ml (100 ünite/ml)",
+"rate": "10-25 ünite/kg/sa",
+"max": "Koroner sendrom: 4000 ünite bolus, 1000 ünite/sa",
+"warn": "Farklı konsantrasyonda flakonlar var: iki kez oku. 6. saatte aPTT veya anti-Xa bak. Heparine bağlı trombositopeni için trombosit izle. Antidot: protamin."
+},
+{
+"id": "d133",
+"n": "Enoksaparin",
+"alt": "",
+"c": "blood",
+"amp": "40 mg/0,4 ml, 60 mg/0,6 ml ve 80 mg/0,8 ml enjektör (100 mg/ml)",
+"use": "Venöz tromboembolizm, akut koroner sendrom, profilaksi",
+"dose": [
+"Tedavi: 12 saatte bir 1 mg/kg SC",
+"KrKl < 30 ml/dk: 24 saatte bir 1 mg/kg",
+"Trombolitik verilen STEMI: önce 30 mg IV; ≥ 75 yaşta bolus yok, 12 saatte bir 0,75 mg/kg",
+"Profilaksi: günde 40 mg SC; KrKl < 30 ml/dk ise 20-30 mg"
+],
+"dil": "Dilüe etmeden, SC",
+"rate": "",
+"max": "STEMI: ilk iki doz en fazla 100 mg'ar (≥ 75 yaşta 75 mg)",
+"warn": "Heparinle arasında gidip gelme. Lomber ponksiyonda spinal hematom: tedavi dozundan sonra 24 saat bekle."
+},
+{
+"id": "d134",
+"n": "Apiksaban",
+"alt": "",
+"c": "blood",
+"amp": "5 mg tablet; 2,5 mg tablet",
+"use": "Venöz tromboembolizm, atriyal fibrilasyon",
+"dose": [
+"Emboli veya DVT: 7 gün 12 saatte bir 10 mg PO, sonra 12 saatte bir 5 mg",
+"Atriyal fibrilasyon: 12 saatte bir 5 mg; doz azaltma kriterleri varsa 2,5 mg"
+],
+"dil": "Oral",
+"rate": "",
+"max": "20 mg/gün",
+"warn": "Mekanik kapak, antifosfolipid sendromu ve gebelikte kullanma. Karbamazepin, fenitoin, azolleri sorgula."
+},
+{
+"id": "d135",
+"n": "Rivaroksaban",
+"alt": "",
+"c": "blood",
+"amp": "15 mg tablet; 20 mg tablet",
+"use": "Venöz tromboembolizm, atriyal fibrilasyon",
+"dose": [
+"Emboli veya DVT: 21 gün 12 saatte bir 15 mg PO, sonra günde 20 mg",
+"Atriyal fibrilasyon: günde 20 mg; KrKl 15-49 ml/dk ise 15 mg"
+],
+"dil": "PO, yemekle",
+"rate": "",
+"max": "30 mg/gün",
+"warn": "Aç karnına emilimi düşer. Mekanik kapak, antifosfolipid sendromu ve gebelikte kullanma."
+},
+{
+"id": "d136",
+"n": "Alteplaz",
+"alt": "rt-PA",
+"c": "blood",
+"amp": "50 ml çözücülü 50 mg toz flakon",
+"use": "İskemik inme, yüksek riskli pulmoner emboli, PKG yapılamayan STEMI",
+"dose": [
+"İnme: 0,9 mg/kg IV, %10'u bolus, kalanı 60 dk'da",
+"Şoklu emboli: 2 saatte 100 mg IV; arrestte 50 mg bolus",
+"STEMI: 15 mg bolus, 30 dk'da 0,75 mg/kg (maks 50 mg), 60 dk'da 0,5 mg/kg (maks 35 mg)"
+],
+"dil": "50 mg'ı 50 ml kendi suyuyla hazırla (1 mg/ml)",
+"rate": "İnme: bolus 1 dk'da, kalanı 60 dk'da",
+"max": "İnme 90 mg; emboli 100 mg (< 65 kg ise 1,5 mg/kg); STEMI 100 mg",
+"warn": "İnme dozu emboli dozu değildir. Öncesinde kan basıncı < 185/110 mmHg. İnmede 24 saat antikoagülan ve antiagregan verme."
+},
+{
+"id": "d137",
+"n": "Tenekteplaz",
+"alt": "TNK",
+"c": "blood",
+"amp": "40 mg veya 50 mg toz flakon (5 mg/ml); inme için 25 mg flakon",
+"use": "120 dk içinde PKG yapılamayan STEMI, iskemik inme",
+"dose": [
+"Kiloya göre STEMI: < 60 kg 30 mg, 60-69 kg 35 mg, 70-79 kg 40 mg, 80-89 kg 45 mg, ≥ 90 kg 50 mg",
+"> 75 yaş STEMI: dozun yarısı",
+"İnme: 0,25 mg/kg IV"
+],
+"dil": "Kendi suyuyla 5 mg/ml olacak şekilde hazırla",
+"rate": "5-10 sn'de tek IV puşe",
+"max": "STEMI 50 mg; inme 25 mg",
+"warn": "STEMI dozunu inmede asla kullanma. Dekstrozda çöker: %0,9 NaCl ile yıka. Yoksa alteplaz kullan."
+},
+{
+"id": "d138",
+"n": "Traneksamik asit",
+"alt": "",
+"c": "blood",
+"amp": "500 mg/5 ml (100 mg/ml) ampul",
+"use": "< 3 saat travma kanaması, < 3 saat postpartum kanama, ağır uterin kanama",
+"dose": [
+"Travma: 10 dk'da 1 g IV, sonra 8 saatte 1 g",
+"Postpartum: 10 dk'da 1 g IV, kanama sürerse 30 dk sonra tekrarla",
+"Yoğun adet kanaması: 8 saatte bir 1 g PO, en fazla 5 gün"
+],
+"dil": "100 ml %0,9 NaCl içinde 1 g; ikinci gram 500 ml içinde",
+"rate": "1 g 10 dk'da",
+"max": "Travmada 2 g",
+"warn": "3 saatten sonra ölümü artırabilir. Hızlı puşe → hipotansiyon; yüksek doz → nöbet. GİS kanamasında yararı yok."
+},
+{
+"id": "d139",
+"n": "K vitamini",
+"alt": "Fitomenadion, fitonadion",
+"c": "blood",
+"amp": "10 mg/1 ml ampul",
+"use": "Varfarin altında majör kanama, çok yüksek INR",
+"dose": [
+"Majör kanama: protrombin kompleksiyle birlikte 10 mg IV",
+"Kanamasız INR > 10: 2,5-5 mg PO"
+],
+"dil": "50-100 ml %0,9 NaCl veya %5 dekstroz içinde 10 mg",
+"rate": "20-30 dk'da, en fazla 1 mg/dk hızla",
+"max": "Doz başına 10 mg",
+"warn": "Etkisi 6-12 saatte başlar: tek başına kanamayı durdurmaz. Hızlı verilirse anafilaktoid reaksiyon. IM verme."
+},
+{
+"id": "d140",
+"n": "Protamin",
+"alt": "Protamin sülfat",
+"c": "blood",
+"amp": "50 mg/5 ml (10 mg/ml) ampul",
+"use": "Heparinin geri çevrilmesi",
+"dose": [
+"Heparin: son 2-3 saatte verilen her 100 ünite için 1 mg IV",
+"Enoksaparin < 8 saat: 1 mg'a 1 mg; 8-12 saat: 1 mg'a 0,5 mg"
+],
+"dil": "Dilüe etmeden veya 50 ml %0,9 NaCl içinde",
+"rate": "10 dk'da, en fazla 5 mg/dk hızla",
+"max": "Doz başına 50 mg",
+"warn": "Hipotansiyon, bradikardi, anafilaksi (balık alerjisi, önceki maruziyet). Enoksaparini kısmen geri çevirir. Fazlası antikoagülan etki yapar."
+},
+{
+"id": "d141",
+"n": "Protrombin kompleks konsantresi",
+"alt": "4F-PCC",
+"c": "blood",
+"amp": "500 ünite ve 1000 ünite toz flakon",
+"use": "Varfarin veya faktör Xa inhibitörü altında majör kanama",
+"dose": [
+"Varfarin, INR 2-3,9: 25 ünite/kg IV",
+"INR 4-6: 35 ünite/kg; INR > 6: 50 ünite/kg",
+"Faktör Xa inhibitörleri: 2000 ünite veya 25-50 ünite/kg"
+],
+"dil": "Kendi çözücüsüyle hazırla, 25 ünite/ml",
+"rate": "En fazla 8 ml/dk (yaklaşık 200 ünite/dk)",
+"max": "Sırasıyla 2500, 3500 ve 5000 ünite",
+"warn": "Varfarin alıyorsa her zaman K vitaminiyle. Tromboz. Bazı markalar heparin içerir. Yoksa: taze donmuş plazma 15 ml/kg."
+},
+{
+"id": "d142",
+"n": "İdarusizumab",
+"alt": "",
+"c": "blood",
+"amp": "2,5 g/50 ml flakon",
+"use": "Majör kanama veya acil cerrahide dabigatranın geri çevrilmesi",
+"dose": [
+"5 g IV (iki adet 2,5 g flakon)"
+],
+"dil": "Dilüe etmeden",
+"rate": "Her flakon 5-10 dk'da, art arda",
+"max": "5 g",
+"warn": "Yalnızca dabigatran içindir; apiksaban veya rivaroksabanda etkisiz. Yoksa: protrombin kompleksi 50 ünite/kg ve diyalizi düşün."
+},
+{
+"id": "d143",
+"n": "Fibrinojen konsantresi",
+"alt": "",
+"c": "blood",
+"amp": "1 g toz flakon",
+"use": "Fibrinojen < 1,5 g/L (obstetrikte < 2 g/L) olan majör kanama",
+"dose": [
+"3-4 g IV, düzeye göre tekrarla"
+],
+"dil": "1 g'ı 50 ml enjeksiyonluk suyla hazırla, çalkalama",
+"rate": "En fazla 5 ml/dk; yalnızca masif kanamada daha hızlı",
+"max": "",
+"warn": "Tromboz. Yoksa: kriyopresipitat 10 ünite (iki havuz). Postpartum kanamada fibrinojeni erken iste."
+},
+{
+"id": "d144",
+"n": "Oksitosin",
+"alt": "",
+"c": "ob",
+"amp": "10 ünite/1 ml ampul (5 ünite/ml de var)",
+"use": "Postpartum kanamanın önlenmesi ve tedavisi",
+"dose": [
+"Profilaksi: bebek doğduktan sonra 10 ünite IM",
+"Kanama: 5 ünite yavaş IV, bir kez tekrarlanabilir, sonra 4 saat 10 ünite/sa"
+],
+"dil": "Bolus: dilüe etmeden veya 10 ml %0,9 NaCl içinde. İnfüzyon: %0,9 NaCl içinde 40 ünite, son hacim 500 ml (0,08 ünite/ml)",
+"rate": "5 ünite en az 1-2 dk'da; infüzyon 10 ünite/sa",
+"max": "İnfüzyonda 40 ünite",
+"warn": "Hızlı IV puşe → hipotansiyon ve arrest. Yüksek hacim → hiponatremi. Buzdolabında sakla."
+},
+{
+"id": "d145",
+"n": "Misoprostol",
+"alt": "",
+"c": "ob",
+"amp": "200 mcg tablet",
+"use": "Oksitosin yetersizse veya yoksa postpartum kanama, erken gebelik kaybı",
+"dose": [
+"Kanama: tek doz 800 mcg dilaltı",
+"İnkomplet abortus < 13 hafta: 600 mcg PO veya 400 mcg dilaltı"
+],
+"dil": "Dilaltı, PO veya vajinal",
+"rate": "",
+"max": "Doz başına 800 mcg",
+"warn": "Ateş ve titreme beklenir. Devamı istenen gebelikte kontrendike. Geç gebelikte skarlı uterusta uterus rüptürü."
+},
+{
+"id": "d146",
+"n": "Metilergometrin",
+"alt": "Metilergonovin",
+"c": "ob",
+"amp": "0,2 mg/1 ml ampul",
+"use": "Uterus atonisine bağlı postpartum kanama",
+"dose": [
+"0,2 mg IM, 2-4 saatte bir tekrarla"
+],
+"dil": "Dilüe etmeden, IM",
+"rate": "",
+"max": "5 doz (1 mg)",
+"warn": "Hipertansiyon, preeklampsi ve koroner hastalıkta kontrendike. IV'den kaçın. Yalnızca ergometrin varsa: 0,2-0,5 mg IM."
+},
+{
+"id": "d147",
+"n": "Karboprost",
+"alt": "",
+"c": "ob",
+"amp": "0,25 mg/1 ml ampul",
+"use": "Oksitosine dirençli postpartum kanama",
+"dose": [
+"0,25 mg derin IM, 15-90 dk'da bir tekrarla"
+],
+"dil": "Dilüe etmeden, IM",
+"rate": "",
+"max": "2 mg (8 doz)",
+"warn": "Astımda kontrendike. Asla IV verme. İshal, kusma, ateş. Buzdolabında sakla."
+},
+{
+"id": "d148",
+"n": "Magnezyum sülfat",
+"alt": "",
+"c": "ob",
+"amp": "%50 10 ml (5 g) ampul; konsantrasyon ülkeye göre değişir",
+"use": "Eklampsi, ağır preeklampsi, torsades de pointes, ağır astım",
+"dose": [
+"Eklampsi: 4 g IV, sonra 24 saat 1 g/sa; nöbet tekrarlarsa 2 g IV daha",
+"Torsades: 2 g IV",
+"Astım: tek doz 2 g IV"
+],
+"dil": "Yükleme: 100 ml %0,9 NaCl içinde 4 g (%50'likten 8 ml). İnfüzyon: 20 g (%50'likten 40 ml) + 460 ml %0,9 NaCl, son hacim 500 ml (40 mg/ml)",
+"rate": "Eklampsi yüklemesi 5-15 dk'da; torsades 10 dk'da, nabızsızsa puşe; astım 20 dk'da; infüzyon 1-2 g/sa",
+"max": "2 g/sa",
+"warn": "Refleks kaybı → kes. Antidot: %10 kalsiyum glukonat 10 ml IV. Böbrek yetmezliğinde infüzyonu yarıya indir veya kes. %50'liği asla dilüe etmeden IV verme."
+},
+{
+"id": "d149",
+"n": "Nifedipin",
+"alt": "",
+"c": "ob",
+"amp": "10 mg hızlı salımlı kapsül; 20 mg tablet",
+"use": "Gebelikte ağır hipertansiyon, preterm eylem",
+"dose": [
+"Hipertansiyon: 10 mg PO, sonra 20 dk'da bir 20 mg, 2 doz daha",
+"Preterm eylem: 20 mg PO, sonra 6-8 saatte bir 10-20 mg"
+],
+"dil": "PO, yutularak",
+"rate": "",
+"max": "Hipertansiyonda ilk saatte 50 mg",
+"warn": "Asla dilaltı veya ısırtarak verme: ani hipotansiyon. Gebe olmayanda hipertansif ivedi durumda kullanma. Kalp hastalığında kaçın."
+},
+{
+"id": "d150",
+"n": "Betametazon",
+"alt": "",
+"c": "ob",
+"amp": "Süspansiyon 6 mg/ml veya ampul 4 mg/ml: etiketi oku",
+"use": "Preterm doğum tehdidinde fetal akciğer matürasyonu",
+"dose": [
+"24-34. haftalarda 24 saat arayla 2 doz 12 mg IM"
+],
+"dil": "Dilüe etmeden, IM",
+"rate": "",
+"max": "Kür başına 24 mg",
+"warn": "İkinci doz için sevki geciktirme. Anne kan şekerini günlerce yükseltir. Yoksa: deksametazon 12 saatte bir 6 mg IM, 4 doz."
+}
+]

@@ -1,0 +1,2110 @@
+[
+{
+"id": "158",
+"sp": "cirugia",
+"t": "Akútne brucho: je chirurgické?",
+"s": "Silná bolesť brucha < 7 dní: rozhodnúť, či operovať",
+"sev": "high",
+"k": [
+[
+"Najprv bolesť",
+"potom vracanie: chirurgické"
+],
+[
+"EKG",
+"pri každej bolesti v epigastriu ≥ 40"
+],
+[
+"hCG",
+"u každej ženy vo fertilnom veku"
+]
+],
+"ask": [
+"EKG, hCG, glykémia, laktát",
+"Krvný obraz, kreatinín, pečeňové testy, lipáza, moč",
+"USG pri lôžku: aorta, voľná tekutina, žlčník",
+"CT s i.v. kontrastom pri > 65 alebo pochybnostiach"
+],
+"pearl": "Starší: mäkké brucho a normálne leukocyty katastrofu nevylučujú. Urobiť CT.",
+"steps": [
+{
+"h": "Chirurgické hneď",
+"d": [],
+"n": "Rigidita, šok s bolesťou, voľný vzduch, pulzujúca rezistencia, neprimeraná bolesť, ireponibilná hernia, torzia."
+},
+{
+"h": "Resuscitovať",
+"d": [
+"Ringerov laktát · 500 ml i.v. počas 15 min, opakovať podľa odpovede"
+],
+"n": "Nič per os. Nazogastrická sonda pri vracaní alebo distenzii."
+},
+{
+"h": "Bolesť liečiť hneď",
+"d": [
+"Morfín · 0,05-0,1 mg/kg i.v. pomaly",
+"Ondansetrón · 4 mg i.v. počas 2-5 min"
+],
+"n": "Diagnózu nezastrie."
+},
+{
+"h": "Peritonitída alebo sepsa",
+"d": [
+"Piperacilín/tazobaktám · 4,5 g i.v. v 100 ml fyziologického roztoku počas 30 min každých 6 h"
+],
+"n": "Alebo ceftriaxón 2 g i.v. každých 24 h plus metronidazol 500 mg i.v. každých 8 h. V šoku do 1 h."
+},
+{
+"h": "Nie chirurgické, ale nebezpečné",
+"d": [],
+"n": "Infarkt spodnej steny, ketoacidóza, bazálna pneumónia, pankreatitída, adrenálna kríza, zoster."
+},
+{
+"h": "Nejasné a stabilné",
+"d": [],
+"n": "Pozorovať, o 6-12 h nech znova vyšetrí ten istý lekár."
+}
+],
+"warn": [
+"Diagnostikovať gastroenteritídu bez hnačky",
+"Zápcha ako diagnóza u starších",
+"Nevyšetriť slabiny, semenníky a jazvy",
+"Čakať na kreatinín pred CT pri podozrení na ischémiu alebo aneuryzmu"
+],
+"call": [
+"Rigidita, voľný vzduch, šok alebo laktát ≥ 4 mmol/l → ihneď chirurg",
+"Bez chirurga alebo CT a s varovnými príznakmi → preklad dnes"
+],
+"out": [
+"Bolesť znova vyšetrená po analgézii",
+"Skontrolované herniové brány",
+"Ak je prepustený bez diagnózy, kontrola o 12-24 h"
+],
+"kw": [
+"bolesť brucha",
+"peritonitída",
+"svalová obrana",
+"rebound",
+"náhla príhoda brušná"
+],
+"ref": "WSES, ACEP, SSC 2021"
+},
+{
+"id": "159",
+"sp": "cirugia",
+"t": "Apendicitída",
+"s": "Periumbilikálna bolesť, ktorá sa presunie do pravej bedrovej jamy",
+"sev": "high",
+"k": [
+[
+"Alvarado ≥ 7",
+"pravdepodobná"
+],
+[
+"< 24 h",
+"operácia, ak je nekomplikovaná"
+],
+[
+"Apendikolit",
+"samotné antibiotiká zlyhávajú častejšie"
+]
+],
+"ask": [
+"Alvaradovo alebo AIR skóre",
+"Krvný obraz, CRP, moč, hCG",
+"Najprv USG u mladých alebo tehotných",
+"CT pri pochybnostiach, > 40 rokov alebo podozrení na absces"
+],
+"pearl": "V gravidite a u starších môže byť bolesť inde a leukocyty zavádzajúce.",
+"steps": [
+{
+"h": "Pripraviť",
+"d": [
+"Ringerov laktát · 500-1000 ml i.v. počas 1 h",
+"Morfín · 0,05-0,1 mg/kg i.v. pomaly",
+"Ondansetrón · 4 mg i.v. počas 2-5 min"
+],
+"n": "Nič per os."
+},
+{
+"h": "Antibiotikum pri diagnóze",
+"d": [
+"Ceftriaxón · 2 g i.v. v 100 ml fyziologického roztoku počas 30 min každých 24 h",
+"Metronidazol · 500 mg i.v. počas 30 min každých 8 h"
+],
+"n": "Ťažká alergia na betalaktámy: ciprofloxacín 400 mg i.v. počas 60 min každých 12 h plus metronidazol."
+},
+{
+"h": "Nekomplikovaná",
+"d": [],
+"n": "Laparoskopická apendektómia do 24 h. Potom bez antibiotík."
+},
+{
+"h": "Perforovaná alebo septická",
+"d": [
+"Piperacilín/tazobaktám · 4,5 g i.v. v 100 ml fyziologického roztoku počas 30 min každých 6 h"
+],
+"n": "Operácia hneď. Po sanácii zdroja 3-5 dní."
+},
+{
+"h": "Absces, stabilný",
+"d": [],
+"n": "Perkutánna drenáž plus antibiotiká; načasovanie určí chirurg."
+},
+{
+"h": "Vybraní: bez apendikolitu, nechcú operáciu",
+"d": [
+"Potom Amoxicilín/klavulanát · 875/125 mg p.o. každých 12 h"
+],
+"n": "Po 1-3 dňoch i.v., spolu 7-10 dní. Asi 30-40 % potrebuje do niekoľkých rokov operáciu."
+}
+],
+"warn": [
+"Vylúčiť ju pre normálne leukocyty",
+"Pripísať pyúriu močovej infekcii: podráždený močovod",
+"Náhla úľava od bolesti: perforácia",
+"Prepustiť včasnú bolesť bez kontroly o 12-24 h"
+],
+"call": [
+"Potvrdená alebo Alvarado ≥ 7 → chirurg",
+"Difúzna peritonitída alebo sepsa → ihneď operačná sála"
+],
+"out": [
+"Zapísané hCG",
+"Zapísaný čas antibiotika",
+"Zapísané posledné jedlo"
+],
+"kw": [
+"bolesť vpravo dole",
+"McBurney",
+"Rovsing",
+"slepé črevo"
+],
+"ref": "WSES Jerusalem 2020, CODA 2020"
+},
+{
+"id": "160",
+"sp": "cirugia",
+"t": "Biliárna kolika a akútna cholecystitída",
+"s": "Bolesť v pravom podrebrí po jedle",
+"sev": "high",
+"k": [
+[
+"< 6 h",
+"kolika; dlhšie: cholecystitída"
+],
+[
+"Murphy",
+"najlepšie USG sondou"
+],
+[
+"< 72 h",
+"ideálna cholecystektómia"
+]
+],
+"ask": [
+"USG: kamene, stena > 4 mm, tekutina, žlčovod",
+"Krvný obraz, CRP, bilirubín, pečeňové testy, lipáza",
+"EKG vo veku ≥ 40",
+"hCG"
+],
+"pearl": "Žltačka k jednoduchej cholecystitíde nepatrí: hľadať choledocholitiázu alebo cholangitídu.",
+"steps": [
+{
+"h": "Bolesť: najprv NSA",
+"d": [
+"Ketorolak · 15-30 mg i.v. počas 1 min",
+"alebo Diklofenak · 75 mg i.m.",
+"Podľa potreby: Morfín · 0,05-0,1 mg/kg i.v. pomaly"
+],
+"n": "Bez NSA pri zlyhaní obličiek, vrede alebo antikoagulanciu."
+},
+{
+"h": "Vracanie",
+"d": [
+"Ondansetrón · 4 mg i.v. počas 2-5 min"
+]
+},
+{
+"h": "Kolika: bez bolesti, normálne odbery, bez horúčky",
+"d": [],
+"n": "Prepustiť, nízkotučná diéta, elektívna operácia do niekoľkých týždňov."
+},
+{
+"h": "Cholecystitída: horúčka, Murphy alebo CRP",
+"d": [
+"Ceftriaxón · 2 g i.v. v 100 ml fyziologického roztoku počas 30 min každých 24 h",
+"Metronidazol · 500 mg i.v. počas 30 min každých 8 h"
+],
+"n": "Nič per os, tekutiny. Metronidazol najmä pri ťažkej alebo biliodigestívnej anastomóze."
+},
+{
+"h": "Sepsa alebo nozokomiálna",
+"d": [
+"Piperacilín/tazobaktám · 4,5 g i.v. v 100 ml fyziologického roztoku počas 30 min každých 6 h"
+]
+},
+{
+"h": "Sanácia zdroja",
+"d": [],
+"n": "Skorá laparoskopická cholecystektómia, ≤ 72 h a až do 7-10 dní. Príliš chorý: perkutánna drenáž. Antibiotiká ukončiť ≤ 24 h po operácii."
+}
+],
+"warn": [
+"Epigastrická bolesť označená za biliárnu bez EKG",
+"Diabetik alebo starší: gangréna s malou bolesťou",
+"Prepustiť s horúčkou alebo bolesťou > 6 h",
+"Prehliadnuť pankreatitídu: vždy žiadať lipázu"
+],
+"call": [
+"Cholecystitída → chirurg dnes",
+"Orgánové zlyhanie, plyn v stene alebo perforácia → ihneď operácia a JIS"
+],
+"out": [
+"Bez bolesti a toleruje tekutiny",
+"Normálny bilirubín",
+"Termín operácie pri kolike"
+],
+"kw": [
+"žlčové kamene",
+"Murphyho príznak",
+"mastné jedlo",
+"žlčník"
+],
+"ref": "Tokyo Guidelines 2018, WSES 2020"
+},
+{
+"id": "161",
+"sp": "cirugia",
+"t": "Akútna cholangitída",
+"s": "Horúčka, žltačka a bolesť v pravom podrebrí",
+"sev": "max",
+"k": [
+[
+"Charcot",
+"úplná asi u 1 zo 4"
+],
+[
+"< 24 h",
+"drenovať pri orgánovom zlyhaní"
+],
+[
+"< 48 h",
+"drenovať pri stredne ťažkej"
+]
+],
+"ask": [
+"Hemokultúry ×2 pred antibiotikom",
+"Bilirubín, ALP, GMT, AST, ALT, lipáza",
+"INR, trombocyty, kreatinín, laktát",
+"USG; CT alebo MRCP, ak dilatácia žlčovodu nie je vysvetlená"
+],
+"pearl": "Antibiotiká kúpia hodiny. Liečbou je drenáž žlčovodu.",
+"steps": [
+{
+"h": "Antibiotikum do 1 h",
+"d": [
+"Piperacilín/tazobaktám · 4,5 g i.v. v 100 ml fyziologického roztoku počas 30 min každých 6 h"
+],
+"n": "Ľahká až stredne ťažká: ceftriaxón 2 g i.v. každých 24 h plus metronidazol 500 mg i.v. každých 8 h."
+},
+{
+"h": "Nozokomiálna, stent alebo rezistentné baktérie",
+"d": [
+"Meropeném · 1 g i.v. v 100 ml fyziologického roztoku počas 30 min každých 8 h"
+],
+"n": "Pri ťažkej pridať vankomycín podľa lokálneho protokolu."
+},
+{
+"h": "Hypotenzia alebo laktát ≥ 4 mmol/l",
+"d": [
+"Ringerov laktát · 30 ml/kg i.v. za 3 h",
+"Noradrenalín · 0,05-0,5 mcg/kg/min i.v."
+],
+"n": "MAP ≥ 65 mmHg. Noradrenalín: 8 mg v 250 ml glukózy 5 % (32 mcg/ml)."
+},
+{
+"h": "Predĺžené INR",
+"d": [
+"Vitamín K · 10 mg i.v. v 100 ml fyziologického roztoku počas 30 min"
+],
+"n": "Pred ERCP upraví deficit spôsobený obštrukciou."
+},
+{
+"h": "Drenovať",
+"d": [],
+"n": "ERCP. Orgánové zlyhanie: hneď po stabilizácii, < 24 h. Stredne ťažká: 24-48 h. Bez ERCP: perkutánne."
+},
+{
+"h": "Po drenáži",
+"d": [],
+"n": "Antibiotikum ešte 4-7 dní. Pri kameňoch cholecystektómia počas tej istej hospitalizácie."
+}
+],
+"warn": [
+"Čakať na žltačku: môže chýbať",
+"Považovať normálne USG za vylúčenie",
+"Odložiť drenáž, lebo klesla horúčka",
+"Gentamicín u ikterického hypotenzného pacienta: zlyhanie obličiek"
+],
+"call": [
+"Šok, zmätenosť, kreatinín > 2 mg/dl (177 µmol/l), trombocyty < 100 000 → ihneď JIS a ERCP",
+"Bez ERCP na mieste → preklad dnes"
+],
+"out": [
+"Kultúry odobraté pred antibiotikom",
+"Laktát zopakovaný o 2 h",
+"Diuréza ≥ 0,5 ml/kg/h"
+],
+"kw": [
+"Charcotova trias",
+"Reynolds",
+"kameň v žlčovode",
+"žltačka",
+"biliárna sepsa"
+],
+"ref": "Tokyo Guidelines 2018, ESGE 2019, SSC 2021"
+},
+{
+"id": "162",
+"sp": "cirugia",
+"t": "Nepriechodnosť čreva",
+"s": "Vracanie, distenzia, kolikovitá bolesť, neodchádzajú vetry ani stolica",
+"sev": "high",
+"k": [
+[
+"> 3 cm",
+"šírka tenkého čreva"
+],
+[
+"≥ 12 cm",
+"cékum: riziko perforácie"
+],
+[
+"100 ml",
+"vodný kontrast sondou"
+]
+],
+"ask": [
+"CT s i.v. kontrastom: úroveň, príčina, ischémia",
+"Laktát, krvný obraz, kreatinín, K⁺",
+"Slabiny, jazvy, per rectum",
+"EKG pri abnormálnom K⁺"
+],
+"pearl": "Bez predchádzajúcej operácie a bez hernie: nie sú to adhézie. Hľadať nádor.",
+"steps": [
+{
+"h": "Dekompresia",
+"d": [],
+"n": "Nič per os, nazogastrická sonda na odsávanie alebo spád, močový katéter."
+},
+{
+"h": "Nahradiť straty",
+"d": [
+"Ringerov laktát · 1000 ml i.v. počas 1 h, potom podľa diurézy"
+],
+"n": "Pri srdcovom zlyhávaní pomalšie. Nahradiť straty sondou."
+},
+{
+"h": "K⁺ < 3,5 mEq/l a močí",
+"d": [
+"Chlorid draselný · 20-40 mEq v 1 l fyziologického roztoku i.v., max. 10 mEq/h"
+],
+"n": "Periférna kanyla."
+},
+{
+"h": "Bolesť a nauzea",
+"d": [
+"Morfín · 0,05-0,1 mg/kg i.v. pomaly",
+"Ondansetrón · 4 mg i.v. počas 2-5 min"
+]
+},
+{
+"h": "Adhézie bez ischémie",
+"d": [
+"Vodný kontrast · 100 ml nazogastrickou sondou"
+],
+"n": "Po 2 h odsávania; uzavrieť na 2-4 h. RTG o 8-24 h: kontrast v hrubom čreve predpovedá ústup. Limit 72 h."
+},
+{
+"h": "Ischémia, perforácia alebo horúčka",
+"d": [
+"Piperacilín/tazobaktám · 4,5 g i.v. v 100 ml fyziologického roztoku počas 30 min každých 6 h"
+],
+"n": "Operácia hneď. Volvulus sigmy bez peritonitídy: endoskopická dekompresia."
+}
+],
+"warn": [
+"Metoklopramid pri úplnej nepriechodnosti: perforácia",
+"Bárium p.o.",
+"Opioid a domov pre „zápchu“ u staršieho",
+"Nevyšetrená femorálna hernia"
+],
+"call": [
+"Trvalá bolesť, peritoneálne dráždenie, stúpajúci laktát alebo uzavretá slučka → ihneď chirurg",
+"Nepriechodnosť hrubého čreva alebo cékum ≥ 12 cm → ihneď chirurg"
+],
+"out": [
+"Poloha sondy a odpad",
+"Diuréza ≥ 0,5 ml/kg/h",
+"Laktát a vyšetrenie každých 4-6 h",
+"Upravené K⁺"
+],
+"kw": [
+"ileus",
+"adhézie",
+"hernia",
+"volvulus",
+"nafúknuté brucho"
+],
+"ref": "WSES Bologna 2017"
+},
+{
+"id": "163",
+"sp": "cirugia",
+"t": "Perforácia dutého orgánu",
+"s": "Náhla krutá bolesť s rigidným bruchom",
+"sev": "max",
+"k": [
+[
+"Náhle",
+"pacient si pamätá minútu"
+],
+[
+"Voľný vzduch",
+"chýba až na 1 z 3 RTG"
+],
+[
+"Každá hodina",
+"oneskorenia zvyšuje mortalitu"
+]
+],
+"ask": [
+"RTG hrudníka postojačky; CT pri negativite alebo pochybnostiach",
+"Laktát, ABR, kreatinín, krížová skúška",
+"EKG a lipáza",
+"NSA, kortikoidy, nedávna endoskopia?"
+],
+"pearl": "Starší a pacienti na kortikoidoch perforujú potichu: malá bolesť, bez rigidity, len zmätenosť alebo tachykardia.",
+"steps": [
+{
+"h": "Resuscitovať",
+"d": [
+"Ringerov laktát · 500-1000 ml i.v. počas 30 min, do 30 ml/kg"
+],
+"n": "Nič per os, nazogastrická sonda, močový katéter."
+},
+{
+"h": "Antibiotikum do 1 h",
+"d": [
+"Piperacilín/tazobaktám · 4,5 g i.v. v 100 ml fyziologického roztoku počas 30 min každých 6 h"
+],
+"n": "Alternatíva: ceftriaxón 2 g i.v. každých 24 h plus metronidazol 500 mg i.v. každých 8 h."
+},
+{
+"h": "Podozrenie na vred",
+"d": [
+"Pantoprazol · 80 mg i.v. v 100 ml fyziologického roztoku počas 15-30 min",
+"Potom pantoprazol · 40 mg i.v. každých 12 h"
+],
+"n": "Neskôr test na Helicobacter pylori."
+},
+{
+"h": "Bolesť",
+"d": [
+"Morfín · 0,05-0,1 mg/kg i.v. pomaly",
+"alebo Fentanyl · 0,5-1 mcg/kg i.v. pri hypotenzii"
+]
+},
+{
+"h": "MAP < 65 mmHg po tekutinách",
+"d": [
+"Noradrenalín · 0,05-0,5 mcg/kg/min i.v."
+],
+"n": "Noradrenalín: 8 mg v 250 ml glukózy 5 % (32 mcg/ml). Neodkladať operáciu kvôli úprave čísel."
+},
+{
+"h": "Stiahnuť",
+"d": [],
+"n": "Operačná sála hneď po začatí resuscitácie, do 6 h; v šoku okamžite."
+}
+],
+"warn": [
+"Vylúčiť ju normálnym RTG",
+"Bárium alebo endoskopia pri podozrení",
+"Ketorolak na bolesť: NSA pri vrede",
+"Empirické antimykotikum každému: len pri kritickom stave alebo imunosupresii"
+],
+"call": [
+"Voľný vzduch alebo rigidita → ihneď chirurg",
+"Šok → chirurg, anestéziológ a JIS spolu"
+],
+"out": [
+"Zapísaný čas antibiotika",
+"Laktát o 2 h",
+"Dostupná skrížená krv"
+],
+"kw": [
+"perforovaný vred",
+"pneumoperitoneum",
+"tvrdé brucho",
+"voľný vzduch"
+],
+"ref": "WSES 2020 perforated peptic ulcer, SSC 2021"
+},
+{
+"id": "164",
+"sp": "cirugia",
+"t": "Akútna mezenterická ischémia",
+"s": "Silná bolesť s mäkkým bruchom, fibrilácia predsiení alebo cievne ochorenie",
+"sev": "max",
+"k": [
+[
+"Bolesť >> nález",
+"neprimeraná"
+],
+[
+"CT angiografia",
+"hneď, aj pri zlyhaní obličiek"
+],
+[
+"< 6 h",
+"pred nekrózou čreva"
+]
+],
+"ask": [
+"CT angiografia, artériová a venózna fáza, bez p.o. kontrastu",
+"Laktát: normálny ju nevylučuje",
+"ABR, kreatinín, INR, krížová skúška",
+"EKG: fibrilácia predsiení, infarkt"
+],
+"pearl": "Bolesť, ktorú nezvládne ani morfín, u pacienta s arytmiou je embolus, kým CT neukáže inak.",
+"steps": [
+{
+"h": "Resuscitovať",
+"d": [
+"Ringerov laktát · 500-1000 ml i.v. počas 30 min, opakovať podľa odpovede"
+],
+"n": "Kyslík, nič per os, nazogastrická sonda."
+},
+{
+"h": "Antikoagulovať pri diagnóze",
+"d": [
+"Heparín · 80 IU/kg i.v. bolus, max. 5000 IU",
+"Potom heparín · 18 IU/kg/h i.v."
+],
+"n": "25 000 IU v 250 ml fyziologického roztoku (100 IU/ml). aPTT 1,5-2,5-násobok kontroly o 6 h. Nie pri aktívnom krvácaní."
+},
+{
+"h": "Antibiotikum",
+"d": [
+"Piperacilín/tazobaktám · 4,5 g i.v. v 100 ml fyziologického roztoku počas 30 min každých 6 h"
+],
+"n": "Bakteriálna translokácia."
+},
+{
+"h": "Bolesť",
+"d": [
+"Fentanyl · 0,5-1 mcg/kg i.v. každých 10-15 min"
+]
+},
+{
+"h": "Reperfúzia",
+"d": [],
+"n": "Embólia alebo trombóza: endovaskulárne, ak nie je peritonitída. Peritonitída: laparotómia. Venózna: najprv heparín."
+},
+{
+"h": "Šok pretrváva",
+"d": [
+"Noradrenalín · najnižšia účinná dávka, od 0,05 mcg/kg/min i.v."
+],
+"n": "Noradrenalín: 8 mg v 250 ml glukózy 5 % (32 mcg/ml). Najprv tekutiny; podľa možnosti bez vazopresínu."
+}
+],
+"warn": [
+"Čakať na vzostup laktátu: to je už nekróza",
+"Čakať pred CT na kreatinín",
+"Digoxín alebo vysoké dávky vazokonstriktorov: zhoršujú ischémiu",
+"Označiť ju za gastroenteritídu pre včasnú hnačku"
+],
+"call": [
+"Akékoľvek podozrenie → cievny a všeobecný chirurg už pri žiadanke na CT",
+"Bez cievnej chirurgie → preklad na heparíne"
+],
+"out": [
+"Čas do CT < 1 h",
+"Laktát každé 2-4 h",
+"aPTT o 6 h"
+],
+"kw": [
+"ischémia čreva",
+"mezenterická embólia",
+"fibrilácia predsiení",
+"bolesť po jedle"
+],
+"ref": "WSES 2022, ESVS 2017"
+},
+{
+"id": "165",
+"sp": "cirugia",
+"t": "Ruptúra aneuryzmy brušnej aorty",
+"s": "Bolesť brucha alebo chrbta, hypotenzia, pulzujúca rezistencia",
+"sev": "max",
+"k": [
+[
+"STK 70-90",
+"ak je pri vedomí a hovorí"
+],
+[
+"USG",
+"aorta > 3 cm, pri lôžku"
+],
+[
+"> 50 rokov",
+"prvá renálna kolika: USG aorty"
+]
+],
+"ask": [
+"USG pri lôžku: 1 minúta",
+"CT angiografia, len ak nezdrží operáciu",
+"Krížová skúška 6-10 jednotiek, INR, ABR",
+"EKG"
+],
+"pearl": "USG vidí aneuryzmu, nie únik. Aneuryzma a šok je ruptúra.",
+"steps": [
+{
+"h": "Najprv volať",
+"d": [],
+"n": "Cievny chirurg, anestéziológ, operačná sála a krvná banka súčasne."
+},
+{
+"h": "Permisívna hypotenzia",
+"d": [],
+"n": "Dve kanyly 14-16G. Bez tekutín, ak je pri vedomí a STK ≥ 70 mmHg."
+},
+{
+"h": "Bezvedomie alebo STK < 70 mmHg",
+"d": [
+"Erytrocyty a plazma · 1:1, ohriate, i.v."
+],
+"n": "Masívna transfúzia. Bez krvi: bolusy kryštaloidu 250 ml."
+},
+{
+"h": "Bolesť",
+"d": [
+"Fentanyl · 25-50 mcg i.v. každých 5-10 min"
+],
+"n": "Netlačiť TK ani hore, ani dole."
+},
+{
+"h": "Na antikoagulanciu",
+"d": [
+"Warfarín: 4F-PCC · 25-50 IU/kg i.v. plus vitamín K 10 mg i.v. počas 30 min"
+],
+"n": "DOAK: pozri kartu zrušenia antikoagulácie."
+},
+{
+"h": "Rekonštrukcia",
+"d": [],
+"n": "Prednostne endovaskulárna, ak to anatómia dovolí; inak otvorená. Intubovať až na operačnom stole, po príprave a zarúškovaní."
+}
+],
+"warn": [
+"Zvýšiť STK na normu: poruší tamponádu",
+"Intubovať na urgente: kolaps pri úvode",
+"Diagnostikovať renálnu koliku u staršieho fajčiara bez USG",
+"Poslať nestabilného pacienta na CT"
+],
+"call": [
+"Všetci → ihneď cievny chirurg",
+"Bez cievnej chirurgie → okamžitý preklad, nečakať na CT ani výsledky"
+],
+"out": [
+"Zapísaný čas volania chirurga",
+"Krv ide s pacientom",
+"Stav vedomia každých 5 min",
+"Želania a prognóza prebraté s rodinou"
+],
+"kw": [
+"AAA",
+"prasknutá aneuryzma",
+"bolesť chrbta a šok",
+"synkopa"
+],
+"ref": "ESVS 2024, SVS 2018, NICE NG156"
+},
+{
+"id": "166",
+"sp": "cirugia",
+"t": "Akútna divertikulitída",
+"s": "Bolesť v ľavom dolnom kvadrante, horúčka, zvýšené CRP",
+"sev": "mod",
+"k": [
+[
+"Bez antibiotika",
+"ľahká, zdravý pacient, na CT"
+],
+[
+"≥ 3-4 cm",
+"absces: drenovať"
+],
+[
+"6-8 týždňov",
+"kolonoskopia, ak nebola nedávno"
+]
+],
+"ask": [
+"CT s i.v. kontrastom: potvrdí a určí štádium",
+"Krvný obraz, CRP, kreatinín",
+"Moč, hCG",
+"Imunosupresia, kortikoidy, transplantácia?"
+],
+"pearl": "CRP > 140 mg/l alebo imunosupresia: do CT liečiť ako komplikovanú.",
+"steps": [
+{
+"h": "Nekomplikovaná, zdravý, toleruje tekutiny",
+"d": [
+"Paracetamol · 1 g p.o. každých 6-8 h, max. 4 g/deň"
+],
+"n": "Domov, tekutá strava a rozširovať. Bez antibiotika. Kontrola o 48-72 h."
+},
+{
+"h": "Nekomplikovaná s rizikom",
+"d": [
+"Amoxicilín/klavulanát · 875/125 mg p.o. každých 12 h počas 4-7 dní"
+],
+"n": "Krehký, imunosuprimovaný (10-14 dní), vracanie, CRP > 140 mg/l alebo príznaky > 5 dní. Alergia: ciprofloxacín 500 mg každých 12 h plus metronidazol 500 mg každých 8 h."
+},
+{
+"h": "Prijatý alebo malý absces",
+"d": [
+"Ceftriaxón · 2 g i.v. v 100 ml fyziologického roztoku počas 30 min každých 24 h",
+"Metronidazol · 500 mg i.v. počas 30 min každých 8 h"
+],
+"n": "Tekutiny, pokoj pre črevo."
+},
+{
+"h": "Absces ≥ 3-4 cm",
+"d": [],
+"n": "Perkutánna drenáž plus i.v. antibiotikum, 4 dni po drenáži."
+},
+{
+"h": "Peritonitída, voľný vzduch alebo sepsa",
+"d": [
+"Piperacilín/tazobaktám · 4,5 g i.v. v 100 ml fyziologického roztoku počas 30 min každých 6 h"
+],
+"n": "Operácia hneď. V šoku tekutiny 30 ml/kg."
+}
+],
+"warn": [
+"NSA alebo opioidy doma: viac perforácií",
+"Kolonoskopia v akútnej fáze",
+"Diagnostikovať prvú epizódu bez CT",
+"Vylúčiť ju pri bolesti vpravo: céková alebo dlhá sigma"
+],
+"call": [
+"Peritonitída alebo vzdialený voľný vzduch → ihneď chirurg",
+"Absces, obštrukcia alebo fistula → chirurg dnes"
+],
+"out": [
+"Toleruje tekutiny",
+"Bolesť zvládnutá bez opioidov",
+"Návrat pri horúčke, horšej bolesti alebo vracaní",
+"Vyžiadaná kolonoskopia"
+],
+"kw": [
+"bolesť vľavo dole",
+"sigma",
+"hrubé črevo",
+"absces",
+"Hinchey"
+],
+"ref": "AGA 2021, WSES 2020, ASCRS 2020"
+},
+{
+"id": "167",
+"sp": "cirugia",
+"t": "Torzia semenníka",
+"s": "Náhla bolesť semenníka, každý vek, najčastejšie 12-18 rokov",
+"sev": "max",
+"k": [
+[
+"< 6 h",
+"záchrana nad 90 %"
+],
+[
+"TWIST ≥ 5",
+"priamo na operáciu"
+],
+[
+"Otvoriť knihu",
+"smer manuálnej detorzie"
+]
+],
+"ask": [
+"TWIST: opuch 2, tvrdý 2, bez kremasterového reflexu 1, nauzea 1, vysoko uložený 1",
+"Doppler len pri TWIST 3-4 a bez zdržania",
+"Vyšetrenie moču",
+"Presná hodina začiatku"
+],
+"pearl": "Bolesť podbrušia u chlapca: vždy vyzliecť a vyšetriť semenníky.",
+"steps": [
+{
+"h": "Najprv volať urológa",
+"d": [],
+"n": "Silné podozrenie: operačná sála bez USG. Nič per os."
+},
+{
+"h": "Bolesť a vracanie",
+"d": [
+"Morfín · 0,05-0,1 mg/kg i.v. pomaly",
+"Ondansetrón · 4 mg i.v. počas 2-5 min"
+]
+},
+{
+"h": "Operácia nie je dostupná do niekoľkých minút: detorzia",
+"d": [],
+"n": "Otáčať smerom von ako pri otváraní knihy, 1-3 poloobraty. Úspech: náhla úľava, semenník klesne. Ak sa bolesť zhorší, otočiť opačne."
+},
+{
+"h": "Po detorzii",
+"d": [],
+"n": "Aj tak operácia v ten istý deň: zvyšková torzia a fixácia oboch strán."
+},
+{
+"h": "TWIST 0-2 a normálny Doppler",
+"d": [
+"Ibuprofén · 400 mg p.o. každých 8 h"
+],
+"n": "Myslieť na torziu príveska alebo epididymitídu: pozri urologické karty. Kontrola o 24 h."
+}
+],
+"warn": [
+"Čakať na Doppler pri jasnom obraze",
+"Považovať normálny Doppler za vylúčenie intermitentnej alebo čiastočnej torzie",
+"Označiť ju u dospievajúceho bez močových príznakov za epididymitídu",
+"Vzdať to po 6 h: explorovať do 24 h aj neskôr"
+],
+"call": [
+"Akékoľvek podozrenie → ihneď urológ alebo chirurg",
+"Bez chirurga do 1-2 h → detorzia a preklad"
+],
+"out": [
+"Zapísaný čas začiatku a čas volania",
+"Zapísaný kremasterový reflex",
+"Súhlas: možná orchiektómia",
+"Pri prepustení: okamžitý návrat, ak sa bolesť vráti"
+],
+"kw": [
+"bolesť v miešku",
+"akútne skrótum",
+"semenník",
+"skóre TWIST"
+],
+"ref": "EAU 2024, AUA"
+},
+{
+"id": "168",
+"sp": "gine",
+"t": "Ektopická gravidita",
+"s": "Pozitívne hCG s bolesťou, krvácaním alebo synkopou",
+"sev": "max",
+"k": [
+[
+"hCG + voľná tekutina",
+"operačná sála"
+],
+[
+"50 mg/m² i.m.",
+"metotrexát u stabilnej"
+],
+[
+"Bez gestačného vaku",
+"ektopická, kým sa nenájde"
+]
+],
+"ask": [
+"Transvaginálne USG bez ohľadu na hodnotu hCG",
+"Kvantitatívne hCG, opakovať o 48 h",
+"Krvná skupina a Rh, krížová skúška, krvný obraz",
+"Kreatinín, pečeňové testy pred metotrexátom"
+],
+"pearl": "Nízke hCG ruptúru nevylučuje. Bolesť ramena alebo synkopa je hemoperitoneum.",
+"steps": [
+{
+"h": "Nestabilná",
+"d": [
+"Erytrocyty 0 Rh negatívne · i.v., rýchlo",
+"Kyselina tranexámová · 1 g i.v. v 100 ml fyziologického roztoku počas 10 min"
+],
+"n": "Dve široké kanyly, FAST, gynekológ k lôžku, operácia. Zatiaľ STK 80-90 mmHg."
+},
+{
+"h": "Stabilná, potvrdená, bez ruptúry",
+"d": [
+"Metotrexát · 50 mg/m² i.m., jednorazovo"
+],
+"n": "Len bez akcie srdca, útvar < 3,5-4 cm, hCG < 5000 IU/l, normálne odbery a zaručené sledovanie."
+},
+{
+"h": "Po metotrexáte",
+"d": [],
+"n": "hCG v dňoch 4 a 7: musí klesnúť o ≥ 15 %. Ak nie, druhá dávka alebo operácia. Potom týždenne do negativity."
+},
+{
+"h": "Nevhodná alebo odmieta",
+"d": [],
+"n": "Laparoskopia."
+},
+{
+"h": "Neznáma lokalizácia, stabilná",
+"d": [],
+"n": "hCG a USG o 48 h. Nikdy metotrexát podľa jednej hodnoty."
+},
+{
+"h": "RhD negatívna",
+"d": [
+"Anti-D imunoglobulín · 50 mcg (250 IU) i.m. do 72 h"
+],
+"n": "300 mcg, ak je to jediné balenie. < 12 týždňov podľa lokálneho protokolu."
+}
+],
+"warn": [
+"Prepustiť bolesť a hCG bez USG",
+"Metotrexát pri možnej vitálnej intrauterinnej gravidite",
+"NSA, alkohol alebo kyselina listová s metotrexátom",
+"Zabudnúť na heterotopickú graviditu po IVF"
+],
+"call": [
+"Voľná tekutina, peritoneálne dráždenie, STK < 100 alebo synkopa → gynekológ a operačná sála",
+"Bez operačnej sály na mieste → preklad s krvou"
+],
+"out": [
+"Zapísané Rh",
+"Kontrola o 48 h s dátumom",
+"Návrat pri bolesti, odpadnutí alebo bolesti ramena",
+"Antikoncepcia 3 mesiace po metotrexáte"
+],
+"kw": [
+"mimomaternicové tehotenstvo",
+"bolesť ramena",
+"vaginálne krvácanie",
+"gravidita neznámej lokalizácie"
+],
+"ref": "ACOG PB 193 2018, NICE NG126, RCOG GTG 21"
+},
+{
+"id": "169",
+"sp": "gine",
+"t": "Krvácanie v prvej polovici gravidity",
+"s": "Vaginálne krvácanie pred 20. týždňom",
+"sev": "high",
+"k": [
+[
+"Ektopická",
+"vylúčiť ako prvú"
+],
+[
+"CRL ≥ 7 mm",
+"bez akcie srdca: neživotaschopná"
+],
+[
+"Vak ≥ 25 mm",
+"bez embrya: neživotaschopná"
+]
+],
+"ask": [
+"Transvaginálne USG",
+"hCG, ak nevidno intrauterinnú graviditu",
+"Krvný obraz, krvná skupina a Rh",
+"Zrkadlá: otvorený krčok, tkanivo, množstvo"
+],
+"pearl": "Hypotenzia s bradykardiou: tkanivo v krčku. Odstrániť ho.",
+"steps": [
+{
+"h": "Šok alebo silné krvácanie",
+"d": [
+"Ringerov laktát · 500 ml i.v. rýchlo, potom krv",
+"Kyselina tranexámová · 1 g i.v. v 100 ml fyziologického roztoku počas 10 min"
+],
+"n": "Odstrániť tkanivo z krčka. Urgentná aspirácia."
+},
+{
+"h": "Hroziaci: zatvorený krčok, akcia srdca",
+"d": [
+"Pri predchádzajúcom potrate: Progesterón · 400 mg vaginálne každých 12 h"
+],
+"n": "Do 16. týždňa. Bez pokoja na lôžku. USG o 1-2 týždne."
+},
+{
+"h": "Neúplný, stabilná, < 13 týždňov",
+"d": [
+"Mizoprostol · 600 mcg p.o., jednorazovo"
+],
+"n": "Alebo vyčkávať, alebo aspirácia."
+},
+{
+"h": "Zamĺknutý, < 13 týždňov",
+"d": [
+"Mifepristón · 200 mg p.o.",
+"O 24-48 h: Mizoprostol · 800 mcg vaginálne"
+],
+"n": "Samotný mizoprostol, ak nie je mifepristón. Na bolesť ibuprofén 400 mg p.o."
+},
+{
+"h": "Septický: horúčka, zapáchajúci výtok",
+"d": [
+"Klindamycín · 900 mg i.v. počas 30 min každých 8 h",
+"Gentamicín · 5 mg/kg i.v. počas 30-60 min každých 24 h",
+"Ampicilín · 2 g i.v. počas 15 min každých 6 h"
+],
+"n": "Evakuovať do niekoľkých hodín."
+},
+{
+"h": "RhD negatívna",
+"d": [
+"Anti-D imunoglobulín · 50 mcg (250 IU) i.m. < 12 týždňov"
+],
+"n": "Od 12 týždňov 300 mcg, do 72 h. < 12 týždňov sa často vynecháva: lokálny protokol."
+}
+],
+"warn": [
+"Predpokladať potrat, keď intrauterinnú graviditu nebolo vidno",
+"Vyhlásiť za neživotaschopnú pod hranicami: USG znova o 7-14 dní",
+"Tieto dávky mizoprostolu v pokročilej gravidite: ruptúra maternice",
+"Obraz snehovej búrky, veľmi vysoké hCG: mola hydatidosa"
+],
+"call": [
+"Šok, > 2 vložky/h počas 2 h alebo sepsa → ihneď gynekológ",
+"Bez intrauterinnej gravidity a hCG pozitívne → postup pri ektopickej"
+],
+"out": [
+"Zapísané Rh",
+"Dátum kontrolného USG",
+"Návrat pri > 2 vložkách/h, horúčke alebo odpadnutí"
+],
+"kw": [
+"potrat",
+"hroziaci potrat",
+"neúplný potrat",
+"septický potrat"
+],
+"ref": "NICE NG126 2023, ACOG PB 200 2018, ACOG 2024 RhD"
+},
+{
+"id": "170",
+"sp": "gine",
+"t": "Krvácanie v druhej polovici gravidity",
+"s": "Vaginálne krvácanie od 20. týždňa do pôrodu",
+"sev": "max",
+"k": [
+[
+"Nevyšetrovať prstami",
+"kým nie je lokalizovaná placenta"
+],
+[
+"Tvrdá maternica",
+"abrupcia, aj bez krvi"
+],
+[
+"Bez bolesti",
+"myslieť na placenta praevia"
+]
+],
+"ask": [
+"USG: poloha placenty, akcia srdca",
+"Kontinuálne CTG od ≥ 23-24 týždňov",
+"Krvný obraz, fibrinogén, INR, krížová skúška 4 jednotky",
+"Krvná skupina, Rh, Kleihauer pri RhD negatívnej"
+],
+"pearl": "USG väčšinu abrupcií prehliadne: stačí bolesť, kontrakcie a krvácanie.",
+"steps": [
+{
+"h": "Resuscitovať matku",
+"d": [
+"Ringerov laktát · 500-1000 ml i.v. rýchlo, potom krv",
+"Kyselina tranexámová · 1 g i.v. v 100 ml fyziologického roztoku počas 10 min"
+],
+"n": "Náklon na ľavý bok, kyslík pri SpO₂ < 94 %, dve široké kanyly."
+},
+{
+"h": "Fibrinogén < 200 mg/dl (2 g/l)",
+"d": [
+"Koncentrát fibrinogénu · 2-4 g i.v. počas 10-20 min",
+"alebo Kryoprecipitát · 10 jednotiek i.v."
+],
+"n": "Podať včas: pod 200 predpovedá ťažké krvácanie."
+},
+{
+"h": "Ukončiť graviditu",
+"d": [],
+"n": "Nestabilná, distres plodu alebo masívne krvácanie: ihneď cisársky rez. Praevia: vždy cisársky rez."
+},
+{
+"h": "Pľúca, 24-34 týždňov",
+"d": [
+"Betametazón · 12 mg i.m., opakovať o 24 h"
+],
+"n": "Zvážiť do 36+6. Alternatíva: dexametazón 6 mg i.m. každých 12 h, 4 dávky."
+},
+{
+"h": "Očakávaný pôrod < 32 týždňov",
+"d": [
+"Síran horečnatý · 4 g i.v. v 100 ml fyziologického roztoku počas 20 min, potom 1 g/h"
+],
+"n": "Neuroprotekcia. Nikdy pre ňu neodkladať urgentný pôrod."
+},
+{
+"h": "RhD negatívna",
+"d": [
+"Anti-D imunoglobulín · 300 mcg (1500 IU) i.m. do 72 h"
+],
+"n": "Viac podľa Kleihauera."
+}
+],
+"warn": [
+"Vaginálne vyšetrenie prstami pri nezistenej praevii: katastrofálne krvácanie",
+"Tokolytiká pri abrupcii alebo silnom krvácaní",
+"Považovať málo viditeľnej krvi za ľahký stav: môže byť skrytá",
+"Krvácanie pri odtoku plodovej vody s bradykardiou plodu: vasa praevia"
+],
+"call": [
+"Akékoľvek krvácanie ≥ 20 týždňov → ihneď pôrodník",
+"Šok, tvrdá maternica alebo bradykardia plodu → operačná sála; prítomný neonatológ"
+],
+"out": [
+"Tonus maternice každých 15 min",
+"Fibrinogén zopakovaný o 1-2 h",
+"Zapísané Rh a anti-D"
+],
+"kw": [
+"predčasné odlúčenie placenty",
+"placenta praevia",
+"krvácanie pred pôrodom",
+"vasa praevia"
+],
+"ref": "RCOG GTG 63, ACOG, NICE NG25"
+},
+{
+"id": "171",
+"sp": "gine",
+"t": "Ťažká preeklampsia",
+"s": "≥ 20 týždňov alebo po pôrode: TK ≥ 160/110 alebo orgánové poškodenie",
+"sev": "max",
+"k": [
+[
+"≥ 160 / 110",
+"liečiť do 30-60 min"
+],
+[
+"4 g + 1 g/h",
+"síran horečnatý i.v."
+],
+[
+"130-150 / 80-100",
+"cieľový TK, nie nižší"
+]
+],
+"ask": [
+"Trombocyty, AST, ALT, kreatinín, LDH",
+"Pomer proteín/kreatinín v moči",
+"Bolesť hlavy, zrakové príznaky, bolesť v epigastriu, reflexy",
+"CTG a USG plodu"
+],
+"pearl": "Magnézium bráni kŕčom, nie hypertenzii. Potrebuje hneď oba lieky.",
+"steps": [
+{
+"h": "Znížiť TK: vybrať jeden",
+"d": [
+"Labetalol · 20 mg i.v. počas 2 min, potom 40, potom 80 mg každých 10 min",
+"Hydralazín · 5 mg i.v. počas 2 min, potom 5-10 mg každých 20 min",
+"Nifedipín s okamžitým uvoľňovaním · 10 mg p.o., potom 20 mg každých 20 min"
+],
+"n": "Max. labetalol 300 mg, hydralazín 20 mg, nifedipín 50 mg v prvej hodine. Bez i.v. prístupu: nifedipín."
+},
+{
+"h": "Nasýtenie magnéziom",
+"d": [
+"Síran horečnatý · 4 g i.v. počas 20 min"
+],
+"n": "4 g = 8 ml 50 % = 20 ml 20 % = 40 ml 10 %: skontrolovať ampulku. Doplniť fyziologickým roztokom na 100 ml: 300 ml/h. 6 g pri BMI > 35."
+},
+{
+"h": "Udržiavacia dávka magnézia",
+"d": [
+"Síran horečnatý · 1 g/h i.v. (do 2 g/h)"
+],
+"n": "20 g (40 ml 50 %) doplniť fyziologickým roztokom na 500 ml = 40 mg/ml: 25 ml/h = 1 g/h. Do 24 h po pôrode."
+},
+{
+"h": "Bez i.v. prístupu",
+"d": [
+"Síran horečnatý 50 % · 5 g i.m. do každého gluteu (10 g)"
+],
+"n": "Potom 5 g i.m. každé 4 h, ak sú prítomné reflexy a diuréza."
+},
+{
+"h": "Obmedziť tekutiny",
+"d": [],
+"n": "Spolu 80 ml/h. Katéter."
+},
+{
+"h": "Pôrod",
+"d": [
+"< 34 týždňov: Betametazón · 12 mg i.m., opakovať o 24 h"
+],
+"n": "≥ 34 týždňov alebo akákoľvek nestabilita: po stabilizácii ukončiť graviditu."
+}
+],
+"warn": [
+"Labetalol pri astme, srdcovom zlyhávaní, bradykardii",
+"Magnézium pri myasthenia gravis: kontraindikované",
+"Kreatinín > 1,1 mg/dl (97 µmol/l) alebo oligúria: nasýtenie 4 g, potom 0,5-1 g/h a hladiny",
+"Bolusy alebo furosemid len pre oligúriu"
+],
+"call": [
+"Všetky → ihneď pôrodník",
+"Pľúcny edém, TK nezvládnutý 2 liekmi alebo trombocyty < 100 000 → JIS"
+],
+"out": [
+"TK každých 10 min",
+"Každú hodinu reflexy, dýchanie > 12/min, diuréza > 25-30 ml/h",
+"Vyhasnuté reflexy: zastaviť magnézium, kalciumglukonát 10 % 10 ml i.v. počas 3-5 min"
+],
+"kw": [
+"vysoký tlak v tehotenstve",
+"bolesť hlavy",
+"poruchy videnia",
+"gestóza",
+"hypertenzia po pôrode"
+],
+"ref": "ACOG PB 222 2020, NICE NG133, WHO"
+},
+{
+"id": "172",
+"sp": "gine",
+"t": "Eklampsia",
+"s": "Kŕče od 20. týždňa do 6 týždňov po pôrode",
+"sev": "max",
+"k": [
+[
+"4-6 g i.v.",
+"magnézium za 20 min"
+],
+[
+"2 g i.v.",
+"ak sa kŕče zopakujú"
+],
+[
+"10 ml 10 %",
+"kalciumglukonát: antidotum"
+]
+],
+"ask": [
+"Ihneď glykémia",
+"Trombocyty, pečeňové testy, kreatinín, INR",
+"Akcia srdca plodu po kŕčoch",
+"CT pri ložiskových, dlhých kŕčoch alebo ak sa nepreberá"
+],
+"pearl": "Kŕče po 20. týždni sú eklampsia, kým sa nedokáže opak, aj pri normálnom tlaku.",
+"steps": [
+{
+"h": "Počas kŕčov",
+"d": [
+"Kyslík · 10-15 l/min maskou"
+],
+"n": "Ľavý bok, odsávanie. Zvyčajne ustúpia za 1-2 min."
+},
+{
+"h": "Nasýtenie magnéziom",
+"d": [
+"Síran horečnatý · 4 g i.v. počas 5-20 min (do 6 g počas 20 min)"
+],
+"n": "4 g = 8 ml 50 % = 20 ml 20 % = 40 ml 10 %: skontrolovať ampulku. Doplniť fyziologickým roztokom na 100 ml. Bez žily: 10 g i.m., 5 g do každého gluteu."
+},
+{
+"h": "Udržiavacia dávka",
+"d": [
+"Síran horečnatý · 1 g/h i.v. (do 2 g/h)"
+],
+"n": "20 g doplniť fyziologickým roztokom na 500 ml (40 mg/ml): 25 ml/h = 1 g/h. Do 24 h po poslednom záchvate alebo pôrode."
+},
+{
+"h": "Kŕče sa opakujú",
+"d": [
+"Síran horečnatý · 2 g i.v. počas 5 min (do 4 g pri > 70 kg)"
+],
+"n": "2 g = 4 ml 50 %, doplniť fyziologickým roztokom na 20 ml. Kŕče trvajú: lorazepam 2-4 mg i.v. počas 2 min, intubovať, CT."
+},
+{
+"h": "TK ≥ 160/110",
+"d": [
+"Labetalol · 20 mg i.v. počas 2 min, potom 40, potom 80 mg každých 10 min",
+"alebo Hydralazín · 5 mg i.v. počas 2 min, potom 5-10 mg každých 20 min",
+"alebo Nifedipín · 10 mg p.o., len pri plnom vedomí"
+],
+"n": "Max. labetalol 300 mg, hydralazín 20 mg. Cieľ 130-150 / 80-100 mmHg."
+},
+{
+"h": "Pôrod",
+"d": [],
+"n": "Po stabilizácii. Bradykardia plodu sa zvyčajne upraví za 3-10 min."
+}
+],
+"warn": [
+"Diazepam alebo fenytoín namiesto magnézia",
+"Vyhasnuté reflexy alebo < 12 dychov/min: zastaviť, kalciumglukonát 10 % 10 ml i.v. počas 3-5 min",
+"Neriedené 50 % magnézium i.v.: zriediť na ≤ 20 %, riziko zastavenia obehu",
+"Cisársky rez pred stabilizáciou matky"
+],
+"call": [
+"Všetky → pôrodník, anestéziológ a JIS",
+"Ložiskový deficit alebo druhý záchvat pri magnéziu → CT a neurológ"
+],
+"out": [
+"Reflexy, dýchanie a diuréza každú hodinu",
+"Kreatinín: ak je zvýšený, infúziu znížiť na polovicu",
+"TK každých 10 min"
+],
+"kw": [
+"kŕče v tehotenstve",
+"kŕče",
+"magnézium",
+"kŕče po pôrode"
+],
+"ref": "ACOG PB 222 2020, NICE NG133, Collaborative Eclampsia Trial"
+},
+{
+"id": "173",
+"sp": "gine",
+"t": "HELLP syndróm",
+"s": "Hemolýza, vysoké transaminázy a nízke trombocyty",
+"sev": "max",
+"k": [
+[
+"LDH ≥ 600",
+"U/l, alebo schistocyty"
+],
+[
+"AST/ALT ≥ 2×",
+"horná hranica normy"
+],
+[
+"< 100,000",
+"trombocytov na mm³"
+]
+],
+"ask": [
+"Krvný obraz, náter, LDH, bilirubín, haptoglobín",
+"AST, ALT, kreatinín, glykémia",
+"INR, fibrinogén, krížová skúška",
+"USG pečene pri silnej bolesti"
+],
+"pearl": "Bolesť v epigastriu v pokročilej gravidite nie je gastritída: žiadať trombocyty. TK je normálny až u 1 z 5.",
+"steps": [
+{
+"h": "Predísť kŕčom",
+"d": [
+"Síran horečnatý · 4 g i.v. v 100 ml fyziologického roztoku počas 20 min",
+"Potom síran horečnatý · 1 g/h i.v."
+],
+"n": "20 g doplniť fyziologickým roztokom na 500 ml (40 mg/ml): 25 ml/h. Pri zvýšenom kreatiníne polovica."
+},
+{
+"h": "TK ≥ 160/110",
+"d": [
+"Labetalol · 20 mg i.v. počas 2 min, potom 40, potom 80 mg každých 10 min",
+"alebo Nifedipín · 10 mg p.o., potom 20 mg každých 20 min"
+],
+"n": "Max. labetalol 300 mg, nifedipín 50 mg v prvej hodine. Cieľ 130-150 / 80-100 mmHg."
+},
+{
+"h": "Trombocyty",
+"d": [
+"Trombocyty · 1 dávka pre dospelého i.v."
+],
+"n": "Pri krvácaní, < 50 000 pred cisárskym rezom alebo < 20 000 pred vaginálnym pôrodom."
+},
+{
+"h": "Koagulopatia alebo krvácanie",
+"d": [
+"Koncentrát fibrinogénu · 2-4 g i.v. počas 10-20 min",
+"Plazma · 15 ml/kg i.v."
+],
+"n": "Cieľový fibrinogén > 200 mg/dl (2 g/l)."
+},
+{
+"h": "Pôrod",
+"d": [
+"< 34 týždňov: Betametazón · 12 mg i.m., opakovať o 24 h"
+],
+"n": "Jediná kauzálna liečba. ≥ 34 týždňov alebo komplikácie: hneď. < 34 týždňov a stabilná: 24-48 h na kortikoidy v perinatologickom centre."
+}
+],
+"warn": [
+"Prepustiť bolesť v epigastriu s antacidom",
+"I.m. injekcie alebo spinálna anestézia pri nízkych trombocytoch: najprv skontrolovať",
+"Vysoké dávky dexametazónu na zvýšenie trombocytov: nedokázané",
+"Silná palpácia pečene: subkapsulárny hematóm"
+],
+"call": [
+"Všetky → pôrodník a JIS",
+"Bolesť ramena, šok alebo klesajúci hemoglobín → hematóm pečene: USG a chirurg",
+"ADAMTS13 pri závažných neurologických príznakoch alebo bez úpravy do 72 h → hematológ"
+],
+"out": [
+"Trombocyty, pečeňové testy každých 6 h",
+"Diuréza > 30 ml/h",
+"Glykémia: hypoglykémia svedčí pre steatózu pečene"
+],
+"kw": [
+"bolesť v epigastriu v tehotenstve",
+"nízke trombocyty",
+"hemolýza",
+"akútna steatóza pečene"
+],
+"ref": "ACOG PB 222 2020, Tennessee criteria"
+},
+{
+"id": "174",
+"sp": "gine",
+"t": "Popôrodné krvácanie",
+"s": "Strata ≥ 500 ml po pôrode alebo ≥ 300 ml s abnormálnymi vitálnymi funkciami",
+"sev": "max",
+"k": [
+[
+"1 g i.v.",
+"kyselina tranexámová, < 3 h"
+],
+[
+"Tonus 70 %",
+"atónia maternice, prvá príčina"
+],
+[
+"> 200 mg/dl",
+"cieľový fibrinogén"
+]
+],
+"ask": [
+"Krv vážiť: 1 g = 1 ml",
+"Krvný obraz, fibrinogén, INR, krížová skúška",
+"Tonus, trauma, tkanivo, trombín",
+"Šokový index: ≥ 0,9 je alarm"
+],
+"pearl": "Všetko naraz: masáž, oxytocín, kyselina tranexámová, tekutiny, vyšetrenie.",
+"steps": [
+{
+"h": "Ruky",
+"d": [],
+"n": "Masírovať fundus, vyprázdniť mechúr, skontrolovať placentu a trhliny. Dve široké kanyly, kyslík, teplo."
+},
+{
+"h": "Oxytocín",
+"d": [
+"Oxytocín · 5 IU i.v. počas 3-5 min alebo 10 IU i.m.",
+"Potom oxytocín · 40 IU v 500 ml fyziologického roztoku i.v. rýchlosťou 125 ml/h (10 IU/h)"
+]
+},
+{
+"h": "Súčasne",
+"d": [
+"Kyselina tranexámová · 1 g i.v. v 100 ml fyziologického roztoku počas 10 min"
+],
+"n": "Opakovať 1 g, ak krvácanie trvá po 30 min. Len do 3 h od pôrodu."
+},
+{
+"h": "Krváca ďalej: pridávať postupne",
+"d": [
+"Metylergometrín alebo ergometrín · 0,2 mg i.m., raz opakovať o 15 min, potom každé 4 h, max. 1 mg/24 h",
+"Karboprost · 250 mcg i.m. každých 15 min, max. 8 dávok",
+"Mizoprostol · 800 mcg sublingválne, jednorazovo"
+]
+},
+{
+"h": "Nahradiť",
+"d": [
+"Erytrocyty, plazma a trombocyty · 1:1:1 i.v.",
+"Koncentrát fibrinogénu · 2-4 g i.v. počas 10-20 min",
+"Kalciumglukonát 10 % · 10-20 ml i.v. počas 10 min"
+],
+"n": "Kryštaloidy ≤ 2 l, kým príde krv."
+},
+{
+"h": "Neprestáva",
+"d": [],
+"n": "Bimanuálna kompresia, balónová tamponáda, potom operácia alebo embolizácia."
+}
+],
+"warn": [
+"Oxytocín 10 IU ako rýchly i.v. bolus: hypotenzia, zastavenie obehu",
+"Ergometrín pri hypertenzii alebo preeklampsii",
+"Karboprost pri astme",
+"Veriť normálnemu TK: klesá neskoro"
+],
+"call": [
+"> 1000 ml alebo šok → pôrodník, anestéziológ, krvná banka",
+"Balón zlyhá → operačná sála, hysterektómia pred zastavením obehu"
+],
+"out": [
+"Fundus a vložky každých 15 min počas 2 h",
+"Teplota ≥ 36 °C",
+"Zopakovaný ionizovaný vápnik, laktát, fibrinogén"
+],
+"kw": [
+"krvácanie po pôrode",
+"atónia maternice",
+"zadržaná placenta",
+"E-MOTIVE"
+],
+"ref": "WHO/FIGO/ICM 2025, ACOG PB 183 2017, WOMAN 2017"
+},
+{
+"id": "175",
+"sp": "gine",
+"t": "Nastupujúci pôrod na urgente",
+"s": "Viditeľná hlavička alebo nutkanie tlačiť: na preklad nie je čas",
+"sev": "max",
+"k": [
+[
+"Neprevážať",
+"ak sa hlavička prerezáva"
+],
+[
+"10 IU i.m.",
+"oxytocín po narodení dieťaťa"
+],
+[
+"≥ 1 min",
+"pred podviazaním pupočníka"
+]
+],
+"ask": [
+"Týždne, počet pôrodov, počet plodov",
+"Plodové obaly: farba vody, viditeľný pupočník?",
+"Koncom panvovým alebo hlavičkou? Predchádzajúci cisársky rez, krvácanie?",
+"Frekvencia srdca plodu; pripravené dve resuscitačné miesta"
+],
+"pearl": "Ruky hlavičku brzdia, nikdy ju neťahajú.",
+"steps": [
+{
+"h": "Pripraviť",
+"d": [],
+"n": "Volať pôrodníka a neonatológa. Rukavice, 2 svorky, nožnice, teplé plachty, vak s maskou, zapnutý ohrev."
+},
+{
+"h": "Hlavička",
+"d": [],
+"n": "Chrániť perineum, kontrolovaný pôrod medzi kontrakciami. Pupočník okolo krku: prevliecť; ak je tesný, porodiť cez slučku."
+},
+{
+"h": "Ramienka a trup",
+"d": [],
+"n": "Jemný ťah nadol, potom nahor. Zapísať čas."
+},
+{
+"h": "Zaseknuté ramienka > 60 s",
+"d": [],
+"n": "McRoberts (kolená k hrudníku), suprapubický tlak, zadné ramienko. Nikdy netlačiť na fundus."
+},
+{
+"h": "Dieťa",
+"d": [
+"Vitamín K · 1 mg i.m. novorodencovi"
+],
+"n": "Osušiť, koža na kožu. Nedýcha alebo frekvencia srdca < 100: do 60 s ventilovať vzduchom 30-60/min."
+},
+{
+"h": "Matka po pôrode",
+"d": [
+"Oxytocín · 10 IU i.m. do 1 min"
+],
+"n": "Najprv vylúčiť druhé dieťa. Kontrolovaný ťah s protitlakom; placenta do 30 min. Masáž."
+}
+],
+"warn": [
+"Ťahať za hlavičku alebo tlačiť na fundus",
+"Ťahať za pupočník bez protitlaku: inverzia",
+"Rutinná epiziotómia",
+"Neprikrytý novorodenec: hypotermia"
+],
+"call": [
+"Prolaps pupočníka → poloha kolená-hrudník, hlavičku nadvihnúť rukou, ihneď cisársky rez",
+"Koncom panvovým → nedotýkať sa až po pupok, ihneď pôrodník",
+"Strata ≥ 500 ml → protokol krvácania"
+],
+"out": [
+"Čas narodenia a Apgar v 1. a 5. min",
+"Placenta úplná",
+"Trhliny, krvácanie a tonus maternice každých 15 min"
+],
+"kw": [
+"prekotný pôrod",
+"prerezávanie hlavičky",
+"dystokia ramienok",
+"prolaps pupočníka",
+"novorodenec"
+],
+"ref": "WHO 2018, ACOG, ILCOR/ERC 2025"
+},
+{
+"id": "176",
+"sp": "gine",
+"t": "Hroziaci predčasný pôrod",
+"s": "Pravidelné kontrakcie od 24 do 36+6 týždňov",
+"sev": "high",
+"k": [
+[
+"48 h",
+"toľko získa tokolýza"
+],
+[
+"≤ 15 mm",
+"krčok: skutočné riziko"
+],
+[
+"2 × 12 mg",
+"betametazón, s odstupom 24 h"
+]
+],
+"ask": [
+"Zrkadlá: plodové obaly, dilatácia, krvácanie",
+"Fibronektín pred vyšetrením prstami; dĺžka krčka",
+"Kultivácia moču, výter na streptokoky skupiny B, CRP",
+"CTG, poloha a hmotnosť plodu"
+],
+"pearl": "Cieľom nie je zastaviť pôrod: sú to kortikoidy, magnézium a centrum s neonatológiou.",
+"steps": [
+{
+"h": "Pľúca, 24-34 týždňov",
+"d": [
+"Betametazón · 12 mg i.m., opakovať o 24 h"
+],
+"n": "Alebo dexametazón 6 mg i.m. každých 12 h, 4 dávky. Zvážiť do 36+6."
+},
+{
+"h": "Tokolýza, < 34 týždňov, max. 48 h",
+"d": [
+"Nifedipín s okamžitým uvoľňovaním · 20 mg p.o., potom 10-20 mg každých 4-6 h"
+],
+"n": "Nie pri STK < 100. Alternatíva: atosiban 6,75 mg i.v. počas 1 min, 18 mg/h počas 3 h, potom 6 mg/h do 45 h."
+},
+{
+"h": "< 32 týždňov, nifedipín nie je možný",
+"d": [
+"Indometacín · 50-100 mg p.o. alebo rektálne, potom 25 mg p.o. každých 6 h"
+],
+"n": "Najviac 48 h."
+},
+{
+"h": "Pôrod očakávaný do 24 h, < 32 týždňov",
+"d": [
+"Síran horečnatý · 4 g i.v. v 100 ml fyziologického roztoku počas 20 min, potom 1 g/h"
+],
+"n": "Neuroprotekcia do pôrodu, max. 24 h."
+},
+{
+"h": "Aktívny predčasný pôrod",
+"d": [
+"Penicilín G · 5 miliónov IU i.v. počas 30-60 min, potom 2,5-3 milióny každé 4 h",
+"alebo Ampicilín · 2 g i.v. počas 15 min, potom 1 g každé 4 h"
+],
+"n": "Do pôrodu. Neťažká alergia: cefazolín 2 g i.v., potom 1 g každých 8 h. Ťažká: klindamycín 900 mg i.v. každých 8 h, ak je citlivosť, inak vankomycín 20 mg/kg (max. 2 g) i.v. každých 8 h, ≤ 1 g/h."
+}
+],
+"warn": [
+"Tokolýza pri infekcii, abrupcii, distrese plodu alebo eklampsii",
+"Nifedipín s magnéziom: hypotenzia, slabosť",
+"Antibiotiká pri zachovaných obaloch a bez pôrodu",
+"Veľké bolusy tekutín: pľúcny edém"
+],
+"call": [
+"Dilatácia ≥ 3 cm, odtok plodovej vody alebo krvácanie → ihneď pôrodník",
+"Bez neonatologickej JIS → preklad pred pôrodom, prvá dávka kortikoidu podaná"
+],
+"out": [
+"Zapísaný čas kortikoidu",
+"Pri magnéziu reflexy a dýchanie každú hodinu",
+"TK každých 15 min počas prvej hodiny"
+],
+"kw": [
+"predčasný pôrod",
+"kontrakcie",
+"tokolýza",
+"zrelosť pľúc plodu"
+],
+"ref": "NICE NG25, ACOG PB 171 2016, ACOG CO 797"
+},
+{
+"id": "177",
+"sp": "gine",
+"t": "Hyperemesis gravidarum",
+"s": "Pretrvávajúce vracanie, úbytok hmotnosti ≥ 5 %, dehydratácia",
+"sev": "high",
+"k": [
+[
+"Najprv tiamín",
+"pred akoukoľvek glukózou"
+],
+[
+"≥ 5%",
+"úbytok hmotnosti"
+],
+[
+"PUQE ≥ 13",
+"ťažká"
+]
+],
+"ask": [
+"Na⁺, K⁺, Mg²⁺, kreatinín, glykémia",
+"Moč: infekcia; ketóny neurčujú závažnosť",
+"USG: dvojčatá, mola hydatidosa",
+"TSH, pečeňové testy, lipáza pri ťažkom stave"
+],
+"pearl": "Začiatok po 10-12 týždňoch, horúčka, bolesť hlavy, bolesť brucha: iná diagnóza.",
+"steps": [
+{
+"h": "Rehydratovať",
+"d": [
+"NaCl 0,9 % · 1 l i.v. počas 1-2 h, potom 1 l každých 4-8 h"
+],
+"n": "Keď močí, do pomalších litrov pridať chlorid draselný 20-40 mEq podľa K⁺, max. 10 mEq/h. Spočiatku bez glukózy."
+},
+{
+"h": "Chrániť mozog",
+"d": [
+"Tiamín · 100 mg i.v. v 100 ml fyziologického roztoku počas 30 min denne"
+],
+"n": "200-500 mg i.v. každých 8 h pri zmätenosti, ataxii alebo očných príznakoch."
+},
+{
+"h": "Prvá línia",
+"d": [
+"Doxylamín/pyridoxín · 20/20 mg p.o. na noc",
+"alebo Prometazín · 12,5-25 mg p.o. alebo i.m. každých 6-8 h",
+"alebo Prochlórperazín · 5-10 mg p.o. každých 6-8 h alebo 12,5 mg i.m. každých 8 h"
+]
+},
+{
+"h": "Druhá línia: pridať",
+"d": [
+"Metoklopramid · 10 mg i.v. počas 3 min každých 8 h",
+"Ondansetrón · 8 mg i.v. v 50 ml fyziologického roztoku počas 15 min každých 12 h"
+],
+"n": "Metoklopramid max. 5 dní. Ondansetrón pred 10. týždňom: vysvetliť malé riziko rázštepu; EKG pri nízkom K⁺."
+},
+{
+"h": "Refraktérna",
+"d": [
+"Hydrokortizón · 100 mg i.v. každých 12 h"
+],
+"n": "S pôrodníkom. Potom prednizolón 40-50 mg p.o., postupne znižovať."
+},
+{
+"h": "Hospitalizovaná",
+"d": [
+"Enoxaparín · 40 mg s.c. každých 24 h"
+],
+"n": "Ak nie je kontraindikovaný."
+}
+],
+"warn": [
+"Glukóza bez tiamínu: Wernicke",
+"Úprava Na⁺ > 8-10 mEq/l za 24 h",
+"Prometazín i.v.: nekróza tkaniva",
+"Metoklopramid plus prochlórperazín: dystónia"
+],
+"call": [
+"K⁺ < 3, zmätenosť, žiadny príjem p.o. po 2 l alebo úbytok hmotnosti > 10 % → prijať",
+"Očné príznaky alebo ataxia → JIS alebo neurológ, ihneď tiamín"
+],
+"out": [
+"Toleruje tekutiny a tablety",
+"Zopakované K⁺",
+"Perorálne antiemetikum pravidelne, nie podľa potreby"
+],
+"kw": [
+"ranné nevoľnosti",
+"vracanie v tehotenstve",
+"ketóny",
+"Wernicke"
+],
+"ref": "RCOG GTG 69 2024, ACOG PB 189 2018"
+},
+{
+"id": "178",
+"sp": "gine",
+"t": "Hlboký pelvický zápal",
+"s": "Bolesť panvy u sexuálne aktívnej ženy s citlivosťou krčka",
+"sev": "high",
+"k": [
+[
+"1 príznak",
+"stačí na liečbu"
+],
+[
+"14 dní",
+"vždy dokončiť"
+],
+[
+"72 h",
+"povinná kontrola"
+]
+],
+"ask": [
+"Najprv hCG",
+"PCR na chlamýdie a gonokoky, HIV, syfilis",
+"USG: tuboovariálny absces",
+"Krvný obraz, CRP, moč"
+],
+"pearl": "Stačí bolestivosť krčka pri pohybe, maternice alebo adnexov. Čakanie na istotu stojí plodnosť.",
+"steps": [
+{
+"h": "Ambulantne",
+"d": [
+"Ceftriaxón · 500 mg i.m., jednorazovo",
+"Doxycyklín · 100 mg p.o. každých 12 h počas 14 dní",
+"Metronidazol · 500 mg p.o. každých 12 h počas 14 dní"
+],
+"n": "Ceftriaxón 1 g pri ≥ 150 kg a v regiónoch, kde sa táto dávka používa."
+},
+{
+"h": "Hospitalizovaná",
+"d": [
+"Ceftriaxón · 1 g i.v. počas 30 min každých 24 h",
+"Doxycyklín · 100 mg p.o. alebo i.v. počas 1-2 h každých 12 h",
+"Metronidazol · 500 mg p.o. alebo i.v. počas 30 min každých 12 h"
+],
+"n": "Na p.o. prejsť 24-48 h po zlepšení, spolu 14 dní."
+},
+{
+"h": "Ťažká alergia na cefalosporíny",
+"d": [
+"Klindamycín · 900 mg i.v. počas 30 min každých 8 h",
+"Gentamicín · 5 mg/kg i.v. počas 30-60 min každých 24 h"
+],
+"n": "Potom doxycyklín plus metronidazol p.o."
+},
+{
+"h": "Tuboovariálny absces",
+"d": [],
+"n": "Prijať. Drenovať pri ≥ 7-8 cm alebo bez odpovede do 48-72 h."
+},
+{
+"h": "Bolesť",
+"d": [
+"Ibuprofén · 400-600 mg p.o. každých 8 h"
+],
+"n": "S jedlom. Len pri negatívnom hCG."
+}
+],
+"warn": [
+"Doxycyklín v gravidite: prijať, použiť iný režim",
+"Hneď odstrániť IUD: len bez odpovede do 48-72 h",
+"Neliečiť partnerov z posledných 60 dní",
+"Prehliadnuť apendicitídu, torziu alebo ektopickú graviditu"
+],
+"call": [
+"Gravidita, absces, vracanie, horúčka > 38,5 °C alebo bez odpovede → prijať",
+"Prasknutý absces alebo sepsa → ihneď operácia"
+],
+"out": [
+"Zapísané hCG",
+"Zabezpečená liečba partnera",
+"Bez pohlavného styku, kým obaja neukončia liečbu"
+],
+"kw": [
+"PID",
+"salpingitída",
+"bolestivosť krčka pri pohybe",
+"zápal vaječníkov",
+"vnútromaternicové teliesko"
+],
+"ref": "CDC STI Guidelines 2021, IUSTI 2017"
+},
+{
+"id": "179",
+"sp": "gine",
+"t": "Torzia ovária a prasknutá cysta",
+"s": "Náhla jednostranná bolesť panvy, často s vracaním",
+"sev": "high",
+"k": [
+[
+"Prietok na Doppleri",
+"torziu nevylučuje"
+],
+[
+"≥ 5 cm",
+"ovárium alebo cysta: vyššie riziko"
+],
+[
+"< 6-8 h",
+"najlepšia šanca zachrániť ovárium"
+]
+],
+"ask": [
+"hCG pred všetkým ostatným",
+"USG panvy: veľkosť, cysta, voľná tekutina",
+"Krvný obraz o 0 a 4-6 h, krížová skúška",
+"Antikoagulancium alebo porucha zrážania?"
+],
+"pearl": "Bolesť, ktorá prichádza a odchádza s vracaním, je intermitentná torzia. Pauza neupokojuje.",
+"steps": [
+{
+"h": "Bolesť a vracanie",
+"d": [
+"Ketorolak · 15-30 mg i.v. počas 1 min",
+"Morfín · 0,05-0,1 mg/kg i.v. pomaly",
+"Ondansetrón · 4 mg i.v. počas 2-5 min"
+],
+"n": "Bez ketorolaku pri gravidite, krvácaní alebo hypotenzii."
+},
+{
+"h": "Podozrenie na torziu",
+"d": [],
+"n": "Nič per os, ihneď laparoskopická detorzia. Ovárium zachovať, aj keď je tmavé."
+},
+{
+"h": "Prasknutá cysta, stabilná, málo tekutiny",
+"d": [
+"Ibuprofén · 400-600 mg p.o. každých 8 h",
+"Paracetamol · 1 g p.o. každých 6-8 h, max. 4 g/deň"
+],
+"n": "Hemoglobín znova o 4-6 h. Stabilnú prepustiť."
+},
+{
+"h": "Prasknutá cysta, krvácanie",
+"d": [
+"Ringerov laktát · 500 ml i.v. rýchlo, potom krv",
+"Kyselina tranexámová · 1 g i.v. v 100 ml fyziologického roztoku počas 10 min"
+],
+"n": "Laparoskopia pri nestabilite, klesajúcom hemoglobíne alebo veľkom hemoperitoneu."
+},
+{
+"h": "Na warfaríne",
+"d": [
+"4F-PCC · 25-50 IU/kg i.v. podľa INR",
+"Vitamín K · 10 mg i.v. v 100 ml fyziologického roztoku počas 30 min"
+],
+"n": "DOAK: pozri kartu zrušenia antikoagulácie."
+}
+],
+"warn": [
+"Prepustiť, lebo Doppler ukazuje prietok",
+"Označiť ju za koliku alebo apendicitídu bez USG panvy",
+"Voľná tekutina a pozitívne hCG: je to ektopická gravidita",
+"Zabudnúť na torziu v gravidite a po stimulácii ovárií"
+],
+"call": [
+"Podozrenie na torziu → ihneď gynekológ, aj pri normálnom USG",
+"Šok alebo pokles hemoglobínu ≥ 2 g/dl → operačná sála"
+],
+"out": [
+"Zapísané hCG",
+"Druhé vyšetrenie a hemoglobín",
+"Pri cyste kontrolné USG o 6-12 týždňov"
+],
+"kw": [
+"torzia adnexov",
+"cysta na vaječníku",
+"hemoragická cysta",
+"bolesť panvy"
+],
+"ref": "ACOG CO 783 2019"
+},
+{
+"id": "180",
+"sp": "gine",
+"t": "Silné maternicové krvácanie mimo gravidity",
+"s": "Premočená ≥ 1 vložka za hodinu, zrazeniny alebo anémia, hCG negatívne",
+"sev": "high",
+"k": [
+[
+"Najprv hCG",
+"vždy"
+],
+[
+"≥ 1 vložka/h",
+"počas 2 h: silné"
+],
+[
+"≥ 45 rokov",
+"biopsia endometria"
+]
+],
+"ask": [
+"hCG, krvný obraz, feritín",
+"INR, aPTT, TSH; von Willebrand, ak trvá od menarché",
+"Zrkadlá: trhlina, lézia krčka, cudzie teleso",
+"USG; krvná skupina pri silnom krvácaní"
+],
+"pearl": "Krvácanie po menopauze je karcinóm endometria, kým biopsia neukáže inak.",
+"steps": [
+{
+"h": "Šok",
+"d": [
+"Ringerov laktát · 500 ml i.v. rýchlo, potom erytrocyty"
+],
+"n": "Tamponáda maternice: Foleyho katéter s 30 ml. Ihneď gynekológ."
+},
+{
+"h": "Zastaviť krvácanie, bez hormónov",
+"d": [
+"Kyselina tranexámová · 1-1,3 g p.o. každých 8 h, max. 5 dní",
+"alebo 10 mg/kg i.v. (max. 600 mg) v 100 ml fyziologického roztoku počas 10 min každých 8 h"
+],
+"n": "Nie pri aktívnej alebo prekonanej trombóze."
+},
+{
+"h": "Ťažké, bez kontraindikácie estrogénov",
+"d": [
+"Konjugované estrogény · 25 mg i.v. počas 5 min každých 4-6 h, max. 24 h"
+],
+"n": "Potom gestagén alebo kombinovaná tableta. Podať antiemetikum."
+},
+{
+"h": "Stabilná, môže užívať estrogén",
+"d": [
+"Tableta s etinylestradiolom 30-35 mcg · 1 tableta p.o. každých 8 h počas 7 dní"
+],
+"n": "Potom 1 denne."
+},
+{
+"h": "Stabilná, nemôže užívať estrogén",
+"d": [
+"Medroxyprogesterón · 20 mg p.o. každých 8 h počas 7 dní"
+],
+"n": "Alebo noretisterón 5 mg p.o. každých 8 h počas 10 dní."
+},
+{
+"h": "Anémia",
+"d": [
+"Elementárne železo · 60-100 mg p.o. denne alebo každý druhý deň"
+],
+"n": "Transfúzia pri hemoglobíne < 7 g/dl alebo príznakoch."
+}
+],
+"warn": [
+"Estrogén pri trombóze, migréne s aurou, karcinóme prsníka alebo u fajčiarky ≥ 35",
+"Kyselina tranexámová plus estrogén: riziko trombózy, rozhodne špecialista",
+"Hormóny bez hCG",
+"Aspirín na bolesť: viac krvácania"
+],
+"call": [
+"Nestabilná, hemoglobín < 7 g/dl alebo krvácanie po 24 h liečby → gynekológ, prijať",
+"Po menopauze → biopsia do 2 týždňov"
+],
+"out": [
+"Krvácanie sa pred prepustením zmiernilo",
+"Zopakovaný hemoglobín",
+"Písomný rozpis dávok"
+],
+"kw": [
+"menorágia",
+"silná menštruácia",
+"myómy",
+"abnormálne krvácanie z maternice",
+"anémia"
+],
+"ref": "ACOG CO 557 2013, NICE NG88, FIGO"
+}
+]

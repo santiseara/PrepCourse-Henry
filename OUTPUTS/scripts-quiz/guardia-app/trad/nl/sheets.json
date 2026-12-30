@@ -1,0 +1,795 @@
+[
+{
+"id": "h01",
+"t": "Pijn op de borst, laag risico",
+"sp": "cardio",
+"orders": [
+"Dieet: nuchter tot de tweede troponine, daarna lichte voeding",
+"Bewaking: continu ECG, bloeddruk en SpO2. 12-afleidingen-ECG herhalen na 1 uur, 3 uur en bij elke nieuwe pijn",
+"I.v. toegang: afgedopt infuus",
+"Acetylsalicylzuur · 300 mg kauwen · oraal · eenmalig, tenzij allergie of actieve bloeding",
+"Paracetamol · 1 g · oraal · elke 8 uur bij thoraxwandpijn",
+"Lab: hoogsensitieve troponine op 0 en 1-3 uur, bloedbeeld, creatinine, elektrolyten, glucose",
+"Beeldvorming: X-thorax",
+"HEART-score aan het einde van de observatie: ___ punten",
+"Bel mij bij: nieuwe pijn, ST-verandering, positieve troponine, systolische bloeddruk < 100 of > 180 mmHg, pols < 50 of > 110/min"
+],
+"discharge": [
+"Diagnose: pijn op de borst, laag risico op acuut coronair syndroom. HEART-score ___",
+"Wat is er gedaan: ___ hartfilmpjes en ___ troponinebepalingen, geen aanwijzingen voor een hartinfarct. Röntgenfoto van de borst: ___",
+"Behandeling thuis: paracetamol 1 g elke 8 uur bij pijn, gedurende ___ dagen. Blijf uw gewone medicijnen gebruiken",
+"Rook niet. Vermijd zware inspanning tot uw controleafspraak",
+"Kom direct terug als: de pijn terugkomt en langer dan 10 minuten duurt, uitstraalt naar arm, kaak of rug, of samengaat met zweten, kortademigheid of flauwvallen",
+"Controle: huisarts of cardioloog over ___ dagen (liefst binnen 14). Neem deze brief en uw hartfilmpjes mee"
+],
+"card": "001"
+},
+{
+"id": "h02",
+"t": "Snel atriumfibrilleren, stabiel",
+"sp": "cardio",
+"orders": [
+"Dieet: lichte voeding als geen cardioversie gepland is, anders nuchter",
+"Bewaking: continu ECG, bloeddruk elke 15 min gedurende 1 uur, daarna elk uur. Streeffrequentie in rust < 110/min",
+"I.v. toegang: één perifeer infuus",
+"Metoprolol · 5 mg · langzaam i.v. in 2 min · eventueel elke 5 min herhalen, maximaal 15 mg. Niet bij acuut hartfalen, actief astma of pre-excitatie",
+"Bètablokker gecontra-indiceerd en ejectiefractie > 40%: diltiazem · 0,25 mg/kg · i.v. in 2 min · eenmalig, tweede dosis 0,35 mg/kg na 15 min. Nooit bij pre-excitatie of samen met i.v. bètablokker",
+"Daarna, als een bètablokker niet gecontra-indiceerd is: metoprololtartraat · 25-50 mg · oraal · elke 12 uur",
+"Apixaban · 5 mg · oraal · elke 12 uur indien geïndiceerd op basis van CVA-risico. 2,5 mg bij twee van: leeftijd ≥ 80, gewicht ≤ 60 kg, creatinine ≥ 1,5 mg/dL [133 micromol/L]. Niet bij mechanische klep of matige tot ernstige mitralisstenose: warfarine",
+"Lab: kalium, magnesium, creatinine, bloedbeeld, schildklierfunctie, INR. Troponine bij pijn op de borst of ischemie op ECG",
+"Bel mij bij: systolische bloeddruk < 100 mmHg, pijn op de borst, dyspneu, frequentie > 130 of < 50/min, breed QRS"
+],
+"discharge": [
+"Diagnose: atriumfibrilleren met snelle hartslag. Begin: ___. CHA2DS2-VASc ___",
+"Wat is er gedaan: hartfilmpje, bloedonderzoek en medicijnen om het hart te vertragen. Hartslag bij ontslag: ___ per minuut",
+"Behandeling thuis: metoprolol ___ mg elke 12 uur",
+"Bloedverdunner: ___, dosis ___, elke ___ uur. Sla geen dosis over en stop niet op eigen houtje. Vermijd ibuprofen en soortgelijke middelen",
+"Kom direct terug bij: zwakte van gezicht, arm of been, moeite met praten, pijn op de borst, flauwvallen, kortademigheid, zwarte ontlasting of een bloeding die niet stopt",
+"Controle: cardioloog over ___ dagen (liefst 7-10) met echo van het hart"
+],
+"card": "006"
+},
+{
+"id": "h03",
+"t": "Ernstig verhoogde bloeddruk zonder orgaanschade",
+"sp": "cardio",
+"orders": [
+"Dieet: zoutarm",
+"Activiteit: rustige kamer, zittend, 30 min. Daarna bloeddruk aan beide armen herhalen met de juiste manchetmaat",
+"Bewaking: bloeddruk elke 30 min, 3 maal. Geen continue bewaking nodig",
+"I.v. toegang: niet nodig",
+"Eerst: behandel pijn, angst, urineretentie of onthouding",
+"Eigen medicatie overgeslagen: geef nu de gebruikelijke dosis oraal",
+"Zonder behandeling en onzekere follow-up: amlodipine · 5 mg · oraal · eenmaal daags. Geen snelwerkende i.v. middelen of sublinguale nifedipine",
+"Onderzoek: ECG, creatinine, kalium, urineonderzoek indien niet recent gedaan. Zwangerschapstest indien mogelijk zwanger",
+"Bel mij bij: hoofdpijn met verwardheid, visusverlies, pijn op de borst, dyspneu, neurologische uitval"
+],
+"discharge": [
+"Diagnose: hoge bloeddruk zonder orgaanschade. Eerste bloeddruk ___ / ___, bij ontslag ___ / ___",
+"Wat is er gedaan: onderzoek, hartfilmpje en ___. Er is geen schade aan hersenen, hart of nieren gevonden",
+"Behandeling thuis: ___ mg ___ eenmaal per dag, elke dag op hetzelfde tijdstip. Stop niet als u zich goed voelt",
+"Meet uw bloeddruk eenmaal per dag in rust en schrijf de waarde op. Een hoog getal zonder klachten is geen spoedgeval",
+"Kom direct terug bij: pijn op de borst, kortademigheid, plotselinge hevige hoofdpijn, verlies van zicht, verwardheid, of zwakte van gezicht, arm of been",
+"Controle: huisarts over ___ dagen (liefst binnen 7) om de behandeling aan te passen"
+],
+"card": "016"
+},
+{
+"id": "h04",
+"t": "Vasovagale syncope, laag risico",
+"sp": "cardio",
+"orders": [
+"Dieet: normaal, nu 500 ml drinken",
+"Bewaking: ECG-monitor gedurende 2 uur, vitale functies elke 30 min",
+"Bloeddruk en pols liggend en na 1 en 3 min staan: ___",
+"I.v. toegang: alleen als drinken niet lukt",
+"Bij dehydratie en niet kunnen drinken: NaCl 0,9% · 500 ml · i.v. · in 30-60 min, eenmalig",
+"Onderzoek: 12-afleidingen-ECG, capillaire glucose, zwangerschapstest indien mogelijk zwanger, hemoglobine bij verdenking bloeding",
+"Beoordeel ECG op: lang QT, blok, pre-excitatie, Brugada-patroon, hypertrofie, ischemie",
+"Onderzoek op letsel door de val. Bij hoofdtrauma de CT-regel toepassen",
+"Bel mij bij: nieuwe syncope, pols < 45 of > 120/min, systolische bloeddruk < 90 mmHg, pijn op de borst, dyspneu, buik- of rugpijn"
+],
+"discharge": [
+"Diagnose: vasovagale syncope (gewoon flauwvallen)",
+"Wat is er gedaan: onderzoek, hartfilmpje en glucose. Er zijn geen tekenen van een hartprobleem gevonden",
+"Behandeling thuis: geen medicijnen. Drink ongeveer 2 liter per dag, tenzij u een hart- of nierziekte heeft. Sta langzaam op",
+"Voelt u zich duizelig, warm of zweterig: ga direct liggen en leg uw benen omhoog, of ga zitten, kruis uw benen en span ze aan",
+"Kom direct terug als: u flauwvalt tijdens inspanning of liggend, zonder waarschuwing, met pijn op de borst of hartkloppingen, of als u gewond raakt",
+"Rijd niet tot u hoort dat het veilig is. Volg de wettelijke regels",
+"Controle: huisarts over ___ dagen"
+],
+"card": "019"
+},
+{
+"id": "h05",
+"t": "Acuut hartfalen, gestabiliseerd, opgenomen",
+"sp": "cardio",
+"orders": [
+"Dieet: zoutarm. Orale inname: ___ L per dag",
+"Houding: zittend op 45°. Dagelijks wegen en strikte vochtbalans",
+"Bewaking: continu ECG en SpO2, bloeddruk elk uur gedurende 6 uur, daarna elke 4 uur. Streef-SpO2 92-96% (88-92% bij risico op hypercapnie)",
+"I.v. toegang: afgedopt infuus, geen onderhoudsvocht",
+"Furosemide · 40 mg zonder eerder diureticum, of 1-2 maal de gebruikelijke orale dagdosis · i.v. · elke 12 uur. Bij urine < 100 ml/h in de eerste 6 uur dosis verdubbelen",
+"Enoxaparine · 40 mg · s.c. · elke 24 uur (20-30 mg volgens lokaal protocol bij creatinineklaring < 30 ml/min)",
+"Eigen bètablokker voortzetten tenzij shock of bradycardie. Geen NSAID's",
+"Lab: natriuretisch peptide, troponine, creatinine, natrium, kalium nu. Creatinine en elektrolyten elke 24 uur herhalen",
+"Onderzoek: ECG, X-thorax of longecho, echocardiogram binnen 48 uur",
+"Bel mij bij: systolische bloeddruk < 90 mmHg, SpO2 < 90%, ademfrequentie > 25/min, urine < 50 ml/h, kalium < 3,5 of > 5,5 mEq/L"
+],
+"discharge": [
+"Diagnose: acuut hartfalen. Oorzaak: ___. Ejectiefractie ___ %",
+"Wat is er gedaan: plasmiddelen, zuurstof en ___. Gewicht bij ontslag: ___ kg",
+"Behandeling thuis: furosemide ___ mg elke ___ uur. Andere medicijnen: ___",
+"Weeg uzelf elke ochtend. Eet zonder toegevoegd zout. Gebruik geen ibuprofen, diclofenac of naproxen",
+"Kom direct terug als: u liggend geen lucht krijgt, u benauwd wakker wordt, pijn op de borst heeft of flauwvalt",
+"Bel uw arts als: u meer dan 2 kg aankomt in 3 dagen of uw benen opzwellen",
+"Controle: cardioloog over ___ dagen (liefst binnen 7) met creatinine en kalium"
+],
+"card": "014"
+},
+{
+"id": "h06",
+"t": "Astma-aanval met goede respons",
+"sp": "pneumo",
+"orders": [
+"Dieet: normaal, orale vochtinname",
+"Houding: zittend. Zuurstof tot SpO2 93-95%",
+"Bewaking: SpO2 continu, pols en ademfrequentie elke 20 min in het eerste uur, piekstroom vóór behandeling en na 1 uur",
+"I.v. toegang: alleen bij ernstig beeld of geen verbetering",
+"Salbutamol · 4-10 pufjes met voorzetkamer, of 2,5-5 mg verneveld · inhalatie · elke 20 min gedurende 1 uur, daarna elke 1-4 uur",
+"Ipratropium · 0,5 mg verneveld · inhalatie · elke 20 min, 3 doses, indien ernstig",
+"Prednison · 50 mg · oraal · eenmaal daags gedurende 5-7 dagen, eerste dosis binnen 1 uur",
+"Ernstig en geen respons na 1 uur: magnesiumsulfaat · 2 g in 100 ml NaCl 0,9% · i.v. · in 20 min, eenmalig",
+"X-thorax alleen bij koorts, eenzijdige afwijkingen of slechte respons. Geen sedativa. Geen routine-antibiotica",
+"Bel mij bij: sufheid, stille thorax, SpO2 < 92% met zuurstof, ademfrequentie > 30/min, normale of hoge PaCO2"
+],
+"discharge": [
+"Diagnose: astma-aanval. Piekstroom bij ontslag ___ % van voorspeld. SpO2 ___ % bij kamerlucht",
+"Wat is er gedaan: luchtwegverwijders via inhalatie en corticosteroïden, met verbetering na ___ uur observatie",
+"Behandeling thuis: prednison 50 mg elke ochtend, nog ___ dagen (5-7 in totaal). Afbouwen is niet nodig",
+"Dagelijkse inhalator: ___ (moet een inhalatiecorticosteroïd bevatten), ___ pufjes elke ___ uur, ook als u zich goed voelt. Inhalatietechniek gecontroleerd: ___",
+"Noodinhalator: ___, alleen bij klachten",
+"Kom direct terug als: u de noodinhalator vaker dan elke 4 uur nodig heeft, geen hele zinnen kunt spreken of blauwe lippen krijgt",
+"Controle: huisarts over 2-7 dagen. Rook niet en vermijd ___"
+],
+"card": "021"
+},
+{
+"id": "h07",
+"t": "COPD-exacerbatie, matig",
+"sp": "pneumo",
+"orders": [
+"Dieet: normaal, kleine maaltijden",
+"Zuurstof via venturimasker 24-28% of neusbril 1-2 L/min. Streef-SpO2 88-92%",
+"Bewaking: SpO2 continu, ademfrequentie en bewustzijn elke 30 min gedurende 2 uur, daarna elke 4 uur",
+"I.v. toegang: afgedopt infuus",
+"Salbutamol · 2,5-5 mg verneveld op lucht · inhalatie · elke 4 uur, en zo nodig elke 20-30 min in het begin",
+"Ipratropium · 0,5 mg verneveld · inhalatie · elke 6 uur",
+"Prednison · 40 mg · oraal · eenmaal daags gedurende 5 dagen",
+"Bij purulenter sputum: amoxicilline-clavulaanzuur · 875/125 mg · oraal · elke 12 uur gedurende 5 dagen. Penicillineallergie: doxycycline · 100 mg · oraal · elke 12 uur gedurende 5 dagen",
+"Onderzoek: arterieel of veneus bloedgas, X-thorax, ECG, bloedbeeld, creatinine, elektrolyten. Bloedgas herhalen 30-60 min na wijziging van zuurstof",
+"Bel mij bij: sufheid, pH < 7,35 met PaCO2 > 45 mmHg, ademfrequentie > 25/min na behandeling, SpO2 < 88%"
+],
+"discharge": [
+"Diagnose: COPD-exacerbatie. SpO2 bij ontslag ___ % met ___",
+"Wat is er gedaan: luchtwegverwijders via inhalatie, corticosteroïden en ___. Röntgenfoto van de borst: ___",
+"Behandeling thuis: prednison 40 mg elke ochtend tot ___ (5 dagen in totaal). Antibioticum: ___ tot ___",
+"Inhalatoren: ___, ___ pufjes elke ___ uur. Noodinhalator: ___ pufjes elke 4-6 uur bij benauwdheid. Techniek gecontroleerd: ___",
+"Kom direct terug als: u benauwder, slaperig of verward wordt, blauwe lippen of pijn op de borst krijgt",
+"Stoppen met roken helpt het meest van alles. Vraag ons om hulp. Nog te halen vaccinaties: ___",
+"Controle: huisarts of longarts over ___ dagen (liefst binnen 7-14)"
+],
+"card": "023"
+},
+{
+"id": "h08",
+"t": "Community-acquired pneumonie, afdeling",
+"sp": "pneumo",
+"orders": [
+"Dieet: normaal naar verdragen, goede orale inname",
+"Zuurstof bij SpO2 < 92%. Streefwaarde 92-96% (88-92% bij risico op hypercapnie)",
+"Bewaking: vitale functies en SpO2 elke 4 uur",
+"I.v. toegang: afgedopt infuus. I.v. vocht alleen bij dehydratie",
+"Ceftriaxon · 1-2 g in 100 ml NaCl 0,9% · i.v. in 30 min · elke 24 uur",
+"Azitromycine · 500 mg · oraal · elke 24 uur gedurende 3 dagen. Eerst QT controleren. Alternatief: doxycycline · 100 mg · oraal · elke 12 uur",
+"Paracetamol · 1 g · oraal · elke 8 uur bij koorts of pijn",
+"Enoxaparine · 40 mg · s.c. · elke 24 uur bij verminderde mobiliteit en zonder bloedingsrisico (aanpassen bij creatinineklaring < 30 ml/min)",
+"Onderzoek: X-thorax, bloedbeeld, creatinine, elektrolyten, glucose, test op influenza en COVID-19. Bloedkweken bij ernstig beeld of risico op resistente bacteriën",
+"Bel mij bij: SpO2 < 90%, ademfrequentie ≥ 30/min, systolische bloeddruk < 90 mmHg, verwardheid"
+],
+"discharge": [
+"Diagnose: longontsteking, thuis opgelopen. CURB-65 ___. SpO2 bij ontslag ___ % bij kamerlucht",
+"Wat is er gedaan: röntgenfoto van de borst, bloedonderzoek en antibiotica gedurende ___ dagen",
+"Behandeling thuis: ___ mg ___ elke ___ uur tot ___. Maak de kuur af, ook als u zich beter voelt. Totaal: minstens 5 dagen",
+"Paracetamol 1 g elke 8 uur bij koorts of pijn. Rust en drink voldoende. Hoesten en moeheid kunnen enkele weken aanhouden",
+"Kom direct terug als: u kortademig of verward wordt, pijn op de borst heeft, niet kunt drinken, of als de koorts na 3 dagen antibioticum aanhoudt",
+"Controle: huisarts over ___ dagen (liefst 2-3 bij behandeling thuis). Röntgenfoto van de borst over 6-8 weken als u rookt of ouder bent dan 50"
+],
+"card": "026"
+},
+{
+"id": "h09",
+"t": "Longembolie, laag risico, vroeg ontslag",
+"sp": "pneumo",
+"orders": [
+"Dieet: normaal",
+"Bewaking: continu ECG en SpO2, bloeddruk elk uur. Streef-SpO2 ≥ 92%",
+"I.v. toegang: afgedopt infuus",
+"Apixaban · 10 mg · oraal · elke 12 uur gedurende 7 dagen, daarna 5 mg elke 12 uur",
+"Alternatief: rivaroxaban · 15 mg met voedsel · oraal · elke 12 uur gedurende 21 dagen, daarna 20 mg eenmaal daags",
+"Niet bij zwangerschap, ernstige nierinsufficiëntie of antifosfolipidensyndroom: enoxaparine · 1 mg/kg · s.c. · elke 12 uur (elke 24 uur bij creatinineklaring < 30 ml/min) en overleggen",
+"Paracetamol · 1 g · oraal · elke 8 uur bij pleurapijn. Geen NSAID's",
+"Lab: bloedbeeld, creatinine, leverwaarden, INR, troponine. Zwangerschapstest indien mogelijk zwanger",
+"Voor ontslag: sPESI ___ (moet 0 zijn), geen rechterventrikeldisfunctie, geen bloedingsrisico, tabletten meegegeven",
+"Bel mij bij: pols > 110/min, systolische bloeddruk < 100 mmHg, SpO2 < 90%, syncope, elke bloeding"
+],
+"discharge": [
+"Diagnose: longembolie (bloedstolsel in de long), laag risico. sPESI ___",
+"Wat is er gedaan: CT-scan en bloedonderzoek. Bloedverdunner gestart op ___ om ___",
+"Behandeling thuis: apixaban 10 mg elke 12 uur tot ___ (7 dagen), daarna 5 mg elke 12 uur gedurende minstens 3 maanden",
+"Sla nooit een dosis over. Gebruik geen aspirine, ibuprofen of soortgelijke middelen, tenzij uw arts dat zegt",
+"Kom direct terug bij: toenemende kortademigheid, flauwvallen, pijn op de borst, bloed braken of ophoesten, zwarte ontlasting, of een klap op het hoofd",
+"Vertel elke arts en tandarts dat u een bloedverdunner gebruikt. Laat het ons direct weten als u mogelijk zwanger bent",
+"Controle: telefonisch of op afspraak over ___ dagen (liefst binnen 7) en specialist na 3 maanden"
+],
+"card": "024"
+},
+{
+"id": "h10",
+"t": "Dreigende miskraam, stabiel",
+"sp": "gine",
+"orders": [
+"Dieet: nuchter tot de echo een intra-uteriene zwangerschap bevestigt, daarna normaal",
+"Bewaking: bloeddruk en pols elke 30 min. Maandverbanden tellen",
+"I.v. toegang: één infuus bij meer bloedverlies dan een menstruatie",
+"Paracetamol · 1 g · oraal · elke 8 uur bij pijn. Geen NSAID's",
+"Bij bevestigde intra-uteriene zwangerschap, bloedverlies en een eerdere miskraam: gemicroniseerd progesteron · 400 mg · vaginaal · elke 12 uur, tot 16 voltooide weken als hartactie is bevestigd",
+"Onderzoek: transvaginale echo, kwantitatief hCG, bloedbeeld, bloedgroep en rhesusfactor",
+"Rhesusnegatief: anti-D-immunoglobuline volgens zwangerschapsduur en lokaal protocol. Richtlijnen verschillen vóór 12 weken",
+"Speculumonderzoek: herkomst en hoeveelheid bloedverlies, ostium open of gesloten: ___",
+"Bel mij bij: meer dan 2 doorweekte verbanden per uur gedurende 2 uur, systolische bloeddruk < 100 mmHg, pols > 100/min, hevige of eenzijdige pijn, syncope, geen zwangerschap in de uterus gezien"
+],
+"discharge": [
+"Diagnose: dreigende miskraam bij ___ weken. Bloedgroep ___ rhesus ___",
+"Wat is er gedaan: de echo toonde een zwangerschap in de baarmoeder, hartslag: ___. hCG: ___. Anti-D gegeven: ___",
+"Behandeling thuis: paracetamol 1 g elke 8 uur bij pijn. Progesteron: ___. Foliumzuur 0,4 mg eenmaal per dag",
+"Strikte bedrust voorkomt geen miskraam. U heeft niets verkeerd gedaan en normale activiteit is veilig",
+"Kom direct terug als: u meer dan 2 verbanden per uur doorweekt gedurende 2 uur, flauwvalt, hevige buik- of schouderpijn of koorts heeft",
+"Controle: gynaecoloog en nieuwe echo over ___ dagen (7-14)"
+],
+"card": "169"
+},
+{
+"id": "h11",
+"t": "Anafylaxie, hersteld, in observatie",
+"sp": "shock",
+"orders": [
+"Dieet: nuchter gedurende 2 uur, daarna licht. Vermijd de uitlokker: ___",
+"Houding: liggend met benen omhoog. Niet staan of lopen tot stabiel",
+"Bewaking: continu ECG, SpO2 en bloeddruk elke 15 min gedurende 1 uur, daarna elke 30 min. ≥ 6 uur observeren (≥ 12 uur bij ernstig beeld, 2 of meer doses adrenaline, astma of eerdere bifasische reactie)",
+"I.v. toegang: één groot infuus",
+"Bij terugkeer van symptomen: adrenaline 1 mg/ml · 0,5 mg (0,5 ml) · i.m. buitenzijde dij · direct, elke 5 min herhalen. Klaarleggen aan bed",
+"Bij hypotensie: NaCl 0,9% of gebalanceerd kristalloïd · 500-1000 ml · i.v. · snel, eenmalig en herbeoordelen",
+"Bij jeuk of urticaria: cetirizine · 10 mg · oraal · eenmaal daags. Nooit in plaats van adrenaline",
+"Bij astma: salbutamol · 2,5-5 mg verneveld · inhalatie, en prednison · 50 mg · oraal · eenmalig",
+"Lab: tryptase zo snel mogelijk, liefst binnen 2 uur en uiterlijk binnen 4 uur, indien beschikbaar",
+"Bel mij bij: heesheid, stridor, piepen, braken, duizeligheid, systolische bloeddruk < 90 mmHg"
+],
+"discharge": [
+"Diagnose: anafylaxie (ernstige allergische reactie). Vermoedelijke uitlokker: ___",
+"Wat is er gedaan: adrenaline ___ doses en observatie gedurende ___ uur zonder terugkeer van klachten",
+"Behandeling thuis: cetirizine 10 mg eenmaal per dag gedurende ___ dagen bij jeuk",
+"Adrenaline-auto-injector 0,3 mg: draag er altijd 2 bij u. Bij moeite met ademen, zwelling van de keel, duizeligheid of herhaald braken: injecteer in de buitenkant van de dij, ga liggen en bel een ambulance",
+"Geoefend met een oefenpen: ___. Eet, gebruik of raak ___ niet meer aan tot u de specialist heeft gezien",
+"Kom direct terug als: een klacht terugkomt, ook als die licht is. Dit kan binnen 72 uur gebeuren",
+"Controle: allergoloog over ___ weken"
+],
+"card": "037"
+},
+{
+"id": "h12",
+"t": "Acute pericarditis, laag risico",
+"sp": "cardio",
+"orders": [
+"Dieet: normaal",
+"Activiteit: rust. Geen inspanning",
+"Bewaking: continu ECG gedurende 4-6 uur, bloeddruk elk uur",
+"I.v. toegang: afgedopt infuus",
+"Ibuprofen · 600 mg met voedsel · oraal · elke 8 uur. Alternatief: acetylsalicylzuur · 750-1000 mg · oraal · elke 8 uur (voorkeur na myocardinfarct)",
+"Colchicine · 0,5 mg elke 12 uur bij ≥ 70 kg, 0,5 mg elke 24 uur bij < 70 kg · oraal · geen oplaaddosis. Vermijd bij ernstige nierinsufficiëntie en met claritromycine",
+"Omeprazol · 20 mg · oraal · elke 24 uur",
+"Onderzoek: ECG, troponine, CRP, bloedbeeld, creatinine, X-thorax, echocardiogram",
+"Bel mij bij: temperatuur > 38 °C, systolische bloeddruk < 100 mmHg, verhoogde CVD, dyspneu, verhoogde troponine, effusie > 20 mm"
+],
+"discharge": [
+"Diagnose: acute pericarditis (ontsteking van het hartzakje), laag risico",
+"Wat is er gedaan: hartfilmpje, bloedonderzoek en echo van het hart. Vocht in het hartzakje: ___",
+"Behandeling thuis: ibuprofen 600 mg elke 8 uur met voedsel gedurende 1-2 weken, daarna afbouwen zoals uw arts aangeeft. Omeprazol 20 mg eenmaal per dag",
+"Colchicine 0,5 mg elke ___ uur gedurende 3 maanden. Dit voorkomt terugval. Stop en bel bij ernstige diarree",
+"Geen sport of zware inspanning tot uw arts het toestaat, meestal minstens 4 weken en met normale uitslagen",
+"Kom direct terug bij: kortademigheid, flauwvallen, koorts boven 38 °C of pijn die na 7 dagen niet verbetert",
+"Controle: cardioloog over ___ dagen (liefst 7) met CRP"
+],
+"card": "017"
+},
+{
+"id": "h13",
+"t": "Ernstige hypoglykemie, hersteld",
+"sp": "endo",
+"orders": [
+"Dieet: zodra wakker en in staat te slikken 15-20 g snelle suiker, daarna een volledige maaltijd met koolhydraten",
+"Bewaking: capillaire glucose elke 15 min tot tweemaal > 100 mg/dL [5,6 mmol/L], daarna elk uur gedurende 4 uur. Langer bij langwerkende insuline",
+"I.v. toegang: één goed infuus. Niet verwijderen vóór ontslag",
+"Bij glucose < 70 mg/dL [3,9 mmol/L] en niet kunnen slikken: glucose · 25 g (250 ml van 10% of 50 ml van 50%) · i.v. · in 10-15 min, zo nodig herhalen",
+"Geen i.v. toegang: glucagon · 1 mg · i.m. · eenmalig",
+"Ondervoeding of alcohol: thiamine · 200-300 mg · i.v. in 100 ml in 30 min · eenmalig, glucose niet uitstellen",
+"Door sulfonylureum: octreotide · 50 mcg · s.c. · elke 6-8 uur, glucose-infuus 10% en ≥ 24 uur opnemen",
+"Nu stoppen: ___ (verantwoordelijke insuline of tablet). Dosis herzien voor herstart",
+"Lab: creatinine, elektrolyten, leverwaarden, bloedbeeld. Zoek infectie, overdosering, overgeslagen maaltijd",
+"Bel mij bij: glucose opnieuw < 70 mg/dL [3,9 mmol/L], sufheid, insult, neurologische uitval"
+],
+"discharge": [
+"Diagnose: ernstige hypoglykemie (lage bloedsuiker). Laagste waarde ___ , bij ontslag ___",
+"Wat is er gedaan: glucose via het infuus en observatie gedurende ___ uur. Vermoedelijke oorzaak: ___",
+"Behandeling thuis, nieuwe dosis: insuline of tablet ___, dosis ___. Gestopt: ___",
+"Meet uw bloedsuiker voor elke maaltijd, voor het slapen en voor het autorijden, de komende ___ dagen. Sla geen maaltijden over en drink geen alcohol",
+"Onder 70 mg/dL [3,9 mmol/L]: 3-4 druivensuikertabletten of een half glas vruchtensap, na 15 minuten opnieuw meten en herhalen als de waarde nog laag is. Eet daarna iets",
+"Kom direct terug als: de waarde na 3 pogingen niet stijgt, of bij verwardheid, flauwvallen of een epileptische aanval. Uw familie mag u geen eten of drinken geven als u niet wakker bent",
+"Controle: uw diabetesarts over ___ dagen (liefst binnen 7). Glucagon in huis: ___"
+],
+"card": "061"
+},
+{
+"id": "h14",
+"t": "Alcoholonthouding, licht tot matig",
+"sp": "toxi",
+"orders": [
+"Dieet: normaal, orale vochtinname. Nuchter bij sufheid",
+"Omgeving: rustige, goed verlichte kamer. Valpreventie",
+"Bewaking: vitale functies, SpO2 en CIWA-Ar elk uur tot tweemaal < 10, daarna elke 4 uur",
+"I.v. toegang: één infuus",
+"Diazepam · 10 mg · oraal · elk uur zolang CIWA-Ar ≥ 10. Herbeoordelen voor elke dosis, overslaan bij sufheid",
+"Hogere leeftijd, cirrose of longziekte: lorazepam · 1-2 mg · oraal of i.v. · in plaats van diazepam",
+"Thiamine · 200-300 mg in 100 ml NaCl 0,9% · i.v. in 30 min · eenmaal daags. Bij verwardheid, ataxie of oogverschijnselen: 500 mg elke 8 uur",
+"Magnesiumsulfaat · 2 g in 100 ml · i.v. in 1 uur · indien laag. Kalium suppleren bij < 3,5 mEq/L",
+"Lab: glucose, elektrolyten, magnesium, fosfaat, creatinine, leverwaarden, bloedbeeld, INR. CT hersenen bij trauma, focale uitval of eerste insult",
+"Bel mij bij: CIWA-Ar ≥ 19, insult, hallucinaties met verwardheid, temperatuur > 38 °C, pols > 120/min, meer dan 40 mg diazepam in 4 uur"
+],
+"discharge": [
+"Diagnose: alcoholonthouding, licht tot matig. Laatste CIWA-Ar: ___. Laatste drankje: ___",
+"Wat is er gedaan: diazepam ___ mg in totaal, thiamine en observatie gedurende ___ uur",
+"Behandeling thuis: thiamine 100 mg eenmaal per dag. Kalmeringsmiddel, alleen indien voorgeschreven, elke dag gegeven door een naaste: ___",
+"Drink geen alcohol zolang u het kalmeringsmiddel gebruikt en rijd niet. Samen kunnen ze uw ademhaling stilleggen",
+"Kom direct terug bij: een epileptische aanval, verwardheid, dingen zien of horen die er niet zijn, koorts, herhaald braken of gedachten om uzelf iets aan te doen",
+"Persoon die bij u blijft: ___",
+"Controle: verslavingszorg of huisarts over ___ dagen (dagelijks contact in de eerste 3-5 dagen)"
+],
+"card": "139"
+},
+{
+"id": "h15",
+"t": "Niersteenkoliek, ongecompliceerd",
+"sp": "renal",
+"orders": [
+"Dieet: normaal, drinken op dorst. Geforceerd drinken helpt niet",
+"Bewaking: pijn 0-10 na 30 min en 1 uur, temperatuur, bloeddruk en urineproductie",
+"I.v. toegang: afgedopt infuus",
+"Ketorolac · 30 mg (15 mg bij ≥ 65 jaar of < 50 kg) · i.v. in minstens 15 s · eenmalig, eventueel elke 6 uur herhalen, maximaal 90 mg per dag (60 mg bij ≥ 65 jaar of < 50 kg). Niet bij nierinsufficiëntie, actief ulcus, antistolling of zwangerschap",
+"Paracetamol · 1 g · i.v. in 15 min · elke 8 uur",
+"Bij pijn > 6 na 30 min: morfine · 0,05-0,1 mg/kg · i.v. in 5 min · eventueel na 15 min herhalen",
+"Ondansetron · 4 mg · i.v. in 2-5 min · elke 8 uur bij braken",
+"Onderzoek: urineonderzoek, creatinine, bloedbeeld, zwangerschapstest. Urinekweek bij tekenen van infectie",
+"Beeldvorming: echo of low-dose CT. Boven 50 jaar: kijk naar de aorta",
+"Bel mij bij: temperatuur ≥ 38 °C, geen urine, mononier, pijn na 2 uur niet onder controle, hypotensie"
+],
+"discharge": [
+"Diagnose: niersteenkoliek. Steen van ___ mm in ___. Creatinine ___",
+"Wat is er gedaan: pijnbehandeling, urine- en bloedonderzoek, beeldvorming: ___",
+"Behandeling thuis: ibuprofen 400-600 mg elke 8 uur met voedsel gedurende ___ dagen (maximaal 5-7). Zo nodig paracetamol 1 g elke 8 uur erbij",
+"Tamsulosine 0,4 mg eenmaal per dag tot 4 weken, alleen indien voorgeschreven (steen in het onderste deel van de urineleider, groter dan 5 mm): ___. U kunt er duizelig van worden bij het opstaan",
+"Zeef uw urine en bewaar de steen voor onderzoek",
+"Kom direct terug bij: koorts of koude rillingen, niet kunnen plassen, braken waardoor u geen medicijnen binnenhoudt, of pijn die niet weggaat",
+"Controle: uroloog over ___ dagen (liefst 7-14) met beeldvorming om te bevestigen dat de steen weg is"
+],
+"card": "069"
+},
+{
+"id": "h16",
+"t": "Ongecompliceerde cystitis bij een vrouw",
+"sp": "infecto",
+"orders": [
+"Dieet: normaal, orale vochtinname",
+"Bewaking: eenmaal vitale functies. Temperatuur moet < 38 °C zijn",
+"I.v. toegang: niet nodig",
+"Onderzoek: geen flankpijn, geen vaginale afscheiding. Zwangerschapstest indien mogelijk zwanger",
+"Nitrofurantoïne (macrokristallen/monohydraat) · 100 mg · oraal · elke 12 uur gedurende 5 dagen. Niet bij creatinineklaring < 30-45 ml/min of verdenking pyelonefritis",
+"Alternatief: fosfomycine-trometamol · 3 g · oraal · eenmalig, op een lege maag",
+"Ibuprofen · 400 mg · oraal · elke 8 uur bij pijn, gedurende 2-3 dagen",
+"Onderzoek: urinestick bij twijfel. Urinekweek alleen bij zwangerschap, recidief, falen van therapie of risico op resistentie",
+"Bel mij bij: koorts, braken, flankpijn, zwangerschap, urineretentie"
+],
+"discharge": [
+"Diagnose: ongecompliceerde cystitis (blaasontsteking)",
+"Wat is er gedaan: onderzoek en ___. Kweek ingestuurd: ___",
+"Behandeling thuis: ___, dosis ___, elke ___ uur gedurende ___ dagen. Maak de kuur af, ook als u zich beter voelt",
+"Drink normaal. Neem nitrofurantoïne in met voedsel; de urine kan bruin kleuren, dat is onschuldig",
+"Kom direct terug bij: koorts of koude rillingen, rugpijn, braken, of als u (mogelijk) zwanger bent",
+"Controle: huisarts als er na 2-3 dagen geen verbetering is of als het binnen 2 weken terugkomt. Urineonderzoek is niet nodig als u klachtenvrij bent"
+],
+"card": "077"
+},
+{
+"id": "h17",
+"t": "Pyelonefritis, observatie en vroeg ontslag",
+"sp": "infecto",
+"orders": [
+"Dieet: normaal naar verdragen",
+"Bewaking: temperatuur, bloeddruk, pols en ademfrequentie elk uur. NEWS2 bij aankomst en voor ontslag",
+"I.v. toegang: één infuus",
+"Ceftriaxon · 1-2 g in 100 ml NaCl 0,9% · i.v. in 30 min · nu eenmalig, daarna elke 24 uur bij opname",
+"Gebalanceerd kristalloïd · 1000 ml · i.v. · in 2 uur bij braken of dehydratie",
+"Paracetamol · 1 g · oraal of i.v. · elke 8 uur",
+"Ondansetron · 4 mg · i.v. in 2-5 min · elke 8 uur bij braken",
+"Onderzoek: urineonderzoek, urinekweek vóór het antibioticum, bloedbeeld, creatinine, elektrolyten, zwangerschapstest. Lactaat en bloedkweken bij verdenking sepsis",
+"Vandaag echo bij: koliek, stenen, nierinsufficiëntie, mononier, man, of geen verbetering na 48-72 uur",
+"Bel mij bij: systolische bloeddruk < 100 mmHg, lactaat > 2 mmol/L, zwangerschap, obstructie, orale behandeling niet mogelijk"
+],
+"discharge": [
+"Diagnose: pyelonefritis (nierbekkenontsteking), zonder afsluiting",
+"Wat is er gedaan: urinekweek ingestuurd op ___, ceftriaxon ___ g via het infuus. De uitslag van de kweek wordt nagekeken door: ___",
+"Behandeling thuis (keuze op basis van lokale resistentie): ciprofloxacine 500 mg elke 12 uur gedurende 7 dagen, of ___ elke ___ uur gedurende ___ dagen",
+"Paracetamol 1 g elke 8 uur bij koorts of pijn. De koorts kan 48-72 uur aanhouden",
+"Kom direct terug bij: koorts na 3 dagen antibioticum, braken waardoor u het niet binnenhoudt, flauwvallen, verwardheid of weinig urine",
+"Als u ciprofloxacine gebruikt en peespijn voelt: stop ermee en bel ons",
+"Controle: huisarts over ___ dagen (liefst 2-3) met de kweekuitslag"
+],
+"card": "078"
+},
+{
+"id": "h18",
+"t": "Cellulitis, niet-purulent",
+"sp": "infecto",
+"orders": [
+"Dieet: normaal",
+"Houding: aangedane ledemaat hoog. Markeer de rand van de roodheid met pen, met datum en tijd",
+"Bewaking: temperatuur, pols en bloeddruk elke 4 uur. Pijn vergelijken met het aspect van de huid",
+"I.v. toegang: alleen bij systemische verschijnselen of als oraal niet mogelijk is",
+"Licht: cefalexine · 500 mg · oraal · elke 6 uur gedurende 5 dagen",
+"Met systemische verschijnselen: cefazoline · 1-2 g · i.v. in 5 min of in 50 ml in 30 min · elke 8 uur",
+"Ernstige penicillineallergie: clindamycine · 300-450 mg oraal elke 6-8 uur, of 600 mg i.v. elke 8 uur",
+"Pus, abces of MRSA-risico: draineren, en cotrimoxazol toevoegen · 160/800 mg · oraal · elke 12 uur",
+"Paracetamol · 1 g · oraal · elke 8 uur. Lab alleen bij systemische verschijnselen: bloedbeeld, creatinine, natrium, CRP, glucose",
+"Bel mij bij: disproportionele pijn, bullae, paarse huid, crepitatie, hypotensie, verwardheid, uitbreiding voorbij de markering binnen uren"
+],
+"discharge": [
+"Diagnose: cellulitis (huidinfectie) van ___",
+"Wat is er gedaan: onderzoek, rand gemarkeerd op ___ om ___, eerste dosis antibioticum gegeven",
+"Behandeling thuis: cefalexine 500 mg elke 6 uur gedurende 5 dagen, of ___. De kuur kan worden verlengd als er geen verbetering is",
+"Houd arm of been hoog. De roodheid kan in de eerste 24-48 uur nog iets toenemen",
+"Kom direct terug bij: zeer hevige pijn, blaren, zwarte of paarse huid, koorts met koude rillingen, of roodheid die na 48 uur duidelijk voorbij de markering komt",
+"Controle: over ___ dagen (liefst 48-72 uur). Behandel kloven tussen de tenen en een droge huid om herhaling te voorkomen"
+],
+"card": "079"
+},
+{
+"id": "h19",
+"t": "Acute gastro-enteritis met lichte dehydratie",
+"sp": "gastro",
+"orders": [
+"Dieet: ORS in kleine slokjes, 200-400 ml na elke dunne ontlasting. Lichte voeding zodra verdragen",
+"Bewaking: bloeddruk liggend en staand, pols, urineproductie. Ontlasting tellen",
+"I.v. toegang: alleen als oraal niet lukt of bij matige tot ernstige dehydratie",
+"Zo nodig: gebalanceerd kristalloïd (Ringerlactaat) · 1000 ml · i.v. · in 1-2 uur, dan herbeoordelen. Langzamer bij hart- of nierfalen",
+"Ondansetron · 4-8 mg · oraal of i.v. in 2-5 min · elke 8 uur bij braken. Niet bij lang QT",
+"Loperamide · 4 mg, dan 2 mg na elke dunne ontlasting, maximaal 16 mg per dag · oraal · alleen zonder koorts of bloed",
+"Antibioticum alleen bij dysenterie met koorts, sepsis of ernstige reizigersdiarree: azitromycine · 1 g eenmalig of 500 mg elke 24 uur gedurende 3 dagen · oraal",
+"Lab alleen bij ernstig beeld, ouderen of immuungecompromitteerden: creatinine, elektrolyten, glucose, bloedbeeld. Fecesonderzoek bij bloed, koorts, recent antibiotica of > 7 dagen",
+"Staken zolang gedehydreerd: ACE-remmer, diureticum, metformine, SGLT2-remmer, NSAID's",
+"Bel mij bij: constante buikpijn, bloed bij de ontlasting, systolische bloeddruk < 100 mmHg, verwardheid, 6 uur geen urine"
+],
+"discharge": [
+"Diagnose: acute gastro-enteritis (buikgriep), lichte uitdroging",
+"Wat is er gedaan: vocht aangevuld met ___ en behandeling tegen het braken. U kon voor ontslag goed drinken",
+"Behandeling thuis: ORS na elke dunne ontlasting. Eet wat u verdraagt, vermijd alcohol. ___ elke ___ uur bij braken",
+"Medicijnen die u tijdelijk stopt tot u weer normaal eet en drinkt: ___",
+"Was uw handen met zeep. Maak geen eten klaar voor anderen tot 48 uur na de laatste klachten",
+"Kom direct terug bij: bloed in ontlasting of braaksel, constante buikpijn, koorts boven 38,5 °C langer dan 2 dagen, flauwvallen, of 8 uur niet plassen",
+"Controle: huisarts over ___ dagen als de diarree langer dan 7 dagen duurt"
+],
+"card": "092"
+},
+{
+"id": "h20",
+"t": "Hoge GI-bloeding, geen varices, opgenomen",
+"sp": "gastro",
+"orders": [
+"Dieet: nuchter tot endoscopie",
+"Bewaking: continu ECG en SpO2, bloeddruk en pols elke 15 min tot stabiel, daarna elk uur. Urineproductie",
+"I.v. toegang: twee grote infusen (16-18 G). Gebalanceerd kristalloïd in bolussen van 250-500 ml bij hypotensie",
+"Pantoprazol · 80 mg · i.v. in 5 min · eenmalig, daarna 40 mg elke 12 uur",
+"Erytromycine · 250 mg in 100 ml NaCl 0,9% · i.v. in 30 min · eenmalig, 30-90 min voor endoscopie. QT controleren",
+"Erytrocyten bij hemoglobine < 7 g/dL (< 8 g/dL bij hart- en vaatziekte). Niet wachten bij massale bloeding",
+"Staken: NSAID's, antistolling. Acetylsalicylzuur als secundaire preventie: niet stoppen, of vroeg herstarten na endoscopie. Dubbele plaatjesremming bij recente stent niet stoppen zonder cardioloog",
+"Lab: bloedbeeld, bloedgroep en kruisproef, INR, ureum, creatinine, elektrolyten, leverwaarden. Hemoglobine elke 6 uur. Glasgow-Blatchford: ___",
+"Endoscopie binnen 24 uur na aankomst, na resuscitatie. Tijdstip van aanvraag: ___",
+"Bel mij bij: verse hematemesis, systolische bloeddruk < 100 mmHg, pols > 110/min, hemoglobinedaling ≥ 2 g/dL, sufheid"
+],
+"discharge": [
+"Diagnose: bloeding in slokdarm, maag of twaalfvingerige darm. Endoscopie: ___. Hemoglobine bij ontslag ___ g/dL",
+"Wat is er gedaan: endoscopie op ___, behandeling ___, transfusie van ___ eenheden. Helicobacter pylori: ___",
+"Behandeling thuis: ___ (maagbeschermer) ___ mg elke ___ uur gedurende ___ weken",
+"Aspirine of bloedverdunner: herstart ___ op ___. Gebruik nooit ibuprofen, diclofenac of naproxen",
+"Kom direct terug als: u bloed of iets als koffiedik braakt, zwarte of bloederige ontlasting heeft, flauwvalt of pijn op de borst krijgt",
+"Vermijd alcohol en tabak",
+"Controle: maag-darm-leverarts over ___ dagen met bloedonderzoek, en voor de uitslag van het biopt"
+],
+"card": "088"
+},
+{
+"id": "h21",
+"t": "Lichte acute pancreatitis",
+"sp": "gastro",
+"orders": [
+"Dieet: vetarme orale voeding zodra verdragen, binnen 24 uur. Alleen nuchter bij braken",
+"Bewaking: bloeddruk, pols, SpO2 en urineproductie elke 4 uur. Streef urine > 0,5 ml/kg/h. SIRS elke 12 uur",
+"I.v. toegang: één groot infuus",
+"Ringerlactaat · bolus 10 ml/kg in 2 uur alleen bij hypovolemie, dan 1,5 ml/kg/h · i.v. · herbeoordelen na 12, 24 en 48 uur en stoppen zodra de patiënt drinkt",
+"Paracetamol · 1 g · i.v. in 15 min · elke 8 uur",
+"Morfine · 0,05-0,1 mg/kg · i.v. in 5 min · elke 4 uur bij pijn > 4",
+"Ondansetron · 4 mg · i.v. in 2-5 min · elke 8 uur bij misselijkheid",
+"Geen profylactische antibiotica. Enoxaparine · 40 mg · s.c. · elke 24 uur bij verminderde mobiliteit",
+"Onderzoek: lipase, leverwaarden, calcium, triglyceriden, creatinine, ureum, hematocriet, glucose, echo abdomen. Ureum en hematocriet elke 12-24 uur. CT alleen bij twijfel of verslechtering na 48-72 uur",
+"Bel mij bij: SpO2 < 92%, urine < 0,5 ml/kg/h, systolische bloeddruk < 100 mmHg, koorts met icterus, verwardheid"
+],
+"discharge": [
+"Diagnose: lichte acute pancreatitis (alvleesklierontsteking). Oorzaak: ___",
+"Wat is er gedaan: vocht, pijnbehandeling en echo: ___. U eet zonder pijn",
+"Behandeling thuis: paracetamol 1 g elke 8 uur bij pijn. Vetarme maaltijden. Helemaal geen alcohol",
+"Bij galstenen als oorzaak: galblaasoperatie tijdens deze opname of op ___. Stel dit niet uit",
+"Kom direct terug bij: hevige buikpijn, herhaald braken, koorts, gele huid of kortademigheid",
+"Controle: chirurg of maag-darm-leverarts over ___ dagen (liefst 7-14)"
+],
+"card": "091"
+},
+{
+"id": "h22",
+"t": "Acute diverticulitis, ongecompliceerd",
+"sp": "cirugia",
+"orders": [
+"Dieet: heldere vloeistoffen, uitbreiden naarmate de pijn afneemt",
+"Bewaking: temperatuur, pols, bloeddruk en buikonderzoek elke 4 uur",
+"I.v. toegang: afgedopt infuus",
+"Paracetamol · 1 g · oraal of i.v. · elke 8 uur. Vermijd NSAID's en zo mogelijk opioïden",
+"Gebalanceerd kristalloïd · 1000 ml · i.v. · in 4 uur als de patiënt niet drinkt",
+"Geen routine-antibioticum bij een gezonde patiënt zonder complicatie op CT",
+"Antibioticum bij immuunsuppressie, kwetsbaarheid, systemische verschijnselen, CRP > 140 mg/L, leukocyten > 15.000/mm³ of lang ontstoken segment: amoxicilline-clavulaanzuur · 875/125 mg · oraal · elke 8-12 uur gedurende 4-7 dagen",
+"Penicillineallergie: ciprofloxacine · 500 mg elke 12 uur, met metronidazol · 500 mg elke 8 uur · oraal",
+"Onderzoek: CT met contrast, bloedbeeld, CRP, creatinine, urineonderzoek, zwangerschapstest indien mogelijk zwanger",
+"Bel mij bij: plankharde buik, temperatuur > 38,5 °C, braken, systolische bloeddruk < 100 mmHg, abces of vrije lucht op CT"
+],
+"discharge": [
+"Diagnose: acute ongecompliceerde diverticulitis (ontstoken darmuitstulping), bevestigd met CT",
+"Wat is er gedaan: CT, bloedonderzoek en pijnbehandeling. CRP: ___",
+"Behandeling thuis: paracetamol 1 g elke 8 uur. Antibioticum: ___ tot ___, of niet nodig: ___",
+"Vloeibaar of licht eten gedurende 2-3 dagen, daarna normaal. Later meer vezels. Vermijd ibuprofen en soortgelijke middelen",
+"Kom direct terug bij: pijn die erger wordt of zich over de hele buik uitbreidt, koorts boven 38 °C, braken, geen winden of ontlasting, of bloedverlies",
+"Controle: over ___ dagen (liefst 2-3). Coloscopie over 6-8 weken als u die niet recent heeft gehad"
+],
+"card": "166"
+},
+{
+"id": "h23",
+"t": "TIA, hoog risico",
+"sp": "neuro",
+"orders": [
+"Dieet: nuchter tot de slikfunctie is getest, daarna normaal",
+"Bewaking: continu ECG ≥ 24 uur, bloeddruk en neurologische controle elk uur gedurende 4 uur, daarna elke 4 uur",
+"I.v. toegang: afgedopt infuus",
+"Eerst: CT of MRI hersenen zonder bloeding. Daarvoor geen plaatjesremmer",
+"Acetylsalicylzuur · 300 mg · oraal · eenmalig, daarna 75-100 mg elke 24 uur",
+"Clopidogrel · 300 mg · oraal · eenmalig, daarna 75 mg elke 24 uur gedurende 21 dagen. Bij ABCD2 ≥ 4, binnen 24 uur en zonder cardio-embolische oorzaak",
+"Bij atriumfibrilleren: antistolling in plaats van dubbele plaatjesremming. Bepaal het startmoment met de neuroloog",
+"Atorvastatine · 80 mg · oraal · elke 24 uur",
+"Onderzoek: vandaag CT- of MR-angiografie van hals en hersenen, ECG, glucose, bloedbeeld, creatinine, INR, lipiden, HbA1c, echocardiogram",
+"Bel mij bij: elke nieuwe uitval, ook kortdurend (trombolyseteam oproepen), bloeddruk > 220/120 mmHg, glucose < 70 mg/dL [3,9 mmol/L]"
+],
+"discharge": [
+"Diagnose: TIA (voorbode van een beroerte). ABCD2 ___",
+"Wat is er gedaan: beeld van de hersenen ___, halsslagaders ___, hartfilmpje ___",
+"Behandeling thuis: acetylsalicylzuur ___ mg eenmaal per dag, plus clopidogrel 75 mg eenmaal per dag tot ___ (21 dagen), daarna alleen ___",
+"Atorvastatine ___ mg eenmaal per dag. Bloeddrukmedicijn: ___. Stop met geen van deze op eigen houtje. Rook niet",
+"Kom direct terug en bel een ambulance bij: scheef gezicht, zwakke arm of zwak been, moeite met praten, verlies van zicht of evenwicht, ook als het weer overgaat",
+"Rijd niet tot de specialist het toestaat. Volg de wettelijke regels",
+"Controle: neuroloog of TIA-poli over ___ dagen (liefst binnen 7)"
+],
+"card": "103"
+},
+{
+"id": "h24",
+"t": "Migraineaanval",
+"sp": "neuro",
+"orders": [
+"Dieet: normaal naar verdragen",
+"Omgeving: rustige, donkere kamer",
+"Bewaking: pijn 0-10 na 30 min, 1 uur en 2 uur. Bloeddruk eenmaal",
+"I.v. toegang: één infuus. NaCl 0,9% · 500 ml · i.v. in 1 uur bij braken",
+"Metoclopramide · 10 mg in 50-100 ml NaCl 0,9% · i.v. in 15 min · eenmalig, eventueel na 6 uur herhalen, maximaal 30 mg per dag",
+"Ketorolac · 30 mg (15 mg bij ≥ 65 jaar of < 50 kg) · i.v. in minstens 15 s · eenmalig. Niet bij zwangerschap, ulcus of nierinsufficiëntie",
+"Geen triptaan of ergotamine in 24 uur en geen vaatlijden of ongecontroleerde hypertensie: sumatriptan · 6 mg · s.c. · eenmalig",
+"Ter preventie van recidief: dexamethason · 10 mg · i.v. in 5 min · eenmalig. Geen opioïden",
+"Bij onrust of dystonie: metoclopramide stoppen en difenhydramine · 25-50 mg · i.v. in 2-5 min",
+"Bel mij bij: acuut begin, koorts, nekstijfheid, uitval, zwangerschap of postpartum, leeftijd > 50 met nieuwe hoofdpijn, geen verlichting na 2 uur"
+],
+"discharge": [
+"Diagnose: migraineaanval, zonder alarmsignalen. Pijn bij aankomst ___ /10, bij ontslag ___ /10",
+"Wat is er gedaan: onderzoek en behandeling via het infuus met ___",
+"Behandeling van de volgende aanval, bij het eerste teken: ibuprofen 400-600 mg of naproxen 500 mg. Indien voorgeschreven: ___ mg ___, eventueel herhalen na 2 uur, maximaal ___ per dag",
+"Gebruik niet meer dan 10 dagen per maand pijnstillers: ze veroorzaken meer hoofdpijn",
+"Rijd vandaag niet als u medicijnen heeft gekregen die slaperig maken",
+"Kom direct terug bij: de ergste hoofdpijn van uw leven of een plotseling begin, koorts, verwardheid, zwakte, dubbelzien, flauwvallen of een epileptische aanval",
+"Controle: huisarts of neuroloog over ___ dagen. Neem een hoofdpijndagboek mee"
+],
+"card": "108"
+},
+{
+"id": "h25",
+"t": "Eerste insult, hersteld",
+"sp": "neuro",
+"orders": [
+"Dieet: nuchter tot volledig wakker, daarna normaal",
+"Veiligheid: bedhekken omhoog, stabiele zijligging bij sufheid, uitzuigapparatuur en zuurstof klaar",
+"Bewaking: SpO2, EMV en vitale functies elke 15 min gedurende 1 uur, daarna elk uur. ≥ 4-6 uur observeren",
+"I.v. toegang: één infuus",
+"Nieuw insult > 5 min: lorazepam · 4 mg · i.v. in 2 min · eventueel eenmaal herhalen na 5 min. Geen i.v.: midazolam · 10 mg · i.m. · eenmalig (5 mg bij ≤ 40 kg)",
+"Geen onderhoudsbehandeling met anti-epilepticum na een eerste insult indien hersteld met normale beeldvorming. Bij hersenlaesie beslissen met de neuroloog",
+"Lab: nu capillaire glucose, natrium, calcium, magnesium, creatinine, bloedbeeld, zwangerschapstest. Toxicologie bij verdenking",
+"Onderzoek: ECG (lang QT, blok), CT hersenen op de SEH, EEG binnen ___ dagen",
+"Lumbaalpunctie bij koorts, meningisme of immuunsuppressie, na CT",
+"Bel mij bij: nieuw insult, EMV na 60 min niet op uitgangsniveau, uitval, koorts, ernstige hoofdpijn"
+],
+"discharge": [
+"Diagnose: eerste epileptische aanval, hersteld. Vermoedelijke uitlokker: ___",
+"Wat is er gedaan: bloedonderzoek, hartfilmpje en beeld van de hersenen: ___",
+"Behandeling thuis: voorlopig geen medicijn tegen epilepsie, of ___ mg ___ elke ___ uur",
+"Niet autorijden, alleen zwemmen of in bad gaan, op hoogte klimmen of machines bedienen tot de neuroloog het toestaat. Slaap goed en vermijd alcohol",
+"Als het weer gebeurt, moet uw familie: u op uw zij leggen, niets in uw mond stoppen, de tijd opnemen en een ambulance bellen als het langer dan 5 minuten duurt",
+"Kom direct terug bij: een nieuwe aanval, hevige hoofdpijn, koorts, verwardheid of zwakte",
+"Controle: neuroloog over ___ dagen (liefst binnen 14) met EEG en MRI"
+],
+"card": "107"
+},
+{
+"id": "h26",
+"t": "Acute perifere vertigo",
+"sp": "neuro",
+"orders": [
+"Dieet: licht naar verdragen",
+"Valpreventie. Blik op één punt gericht",
+"Bewaking: vitale functies elk uur. Neurologisch onderzoek, looppatroon en nystagmus bij aankomst en voor ontslag",
+"I.v. toegang: alleen bij braken",
+"Positieduizeligheid met positieve Dix-Hallpike: nu Epley-manoeuvre, zo nodig herhalen. Geen sederende middelen",
+"Continue vertigo met braken: dimenhydrinaat · 50 mg · oraal of i.m. · elke 6-8 uur, maximaal 3 dagen",
+"Ondansetron · 4 mg · oraal of i.v. in 2-5 min · elke 8 uur bij braken",
+"Neuritis vestibularis binnen 72 uur: bespreek prednison · 50 mg · oraal · elke 24 uur gedurende 5 dagen, dan afbouwen. Nut onzeker",
+"Onderzoek: capillaire glucose, ECG. MRI bij elk centraal teken. Een normale CT sluit een cerebellair infarct niet uit",
+"Bel mij bij: niet kunnen staan zonder hulp, verticale of van richting wisselende nystagmus, normale head impulse test bij continue vertigo, hoofdpijn, diplopie, dysartrie, nieuwe doofheid"
+],
+"discharge": [
+"Diagnose: duizeligheid vanuit het evenwichtsorgaan: positieduizeligheid, neuritis of ___",
+"Wat is er gedaan: neurologisch onderzoek zonder tekenen van een beroerte, manoeuvre uitgevoerd: ___. U kunt voor ontslag zelf lopen",
+"Behandeling thuis: ___ mg ___ elke ___ uur, niet langer dan 3 dagen. Langer gebruik vertraagt het herstel",
+"Beweeg uw hoofd en loop zodra het kan: dat versnelt het herstel. Sta langzaam op. Rijd of klim niet zolang u duizelig bent",
+"Kom direct terug bij: hevige hoofdpijn, dubbelzien, moeite met praten of slikken, zwakte, doof gevoel, niet kunnen lopen of plotseling gehoorverlies",
+"Controle: huisarts of kno-arts over ___ dagen (liefst binnen 7)"
+],
+"card": "110"
+},
+{
+"id": "h27",
+"t": "Licht hoofdtrauma, laag risico",
+"sp": "trauma",
+"orders": [
+"Dieet: nuchter tot over beeldvorming is beslist, daarna licht",
+"Bewaking: EMV, pupillen en vitale functies elke 30 min gedurende 2 uur, daarna elk uur gedurende 4 uur",
+"I.v. toegang: alleen bij braken of CT met ander letsel",
+"Canadian CT Head Rule: ___ criteria. Antistolling of plaatjesremmer: ___",
+"Paracetamol · 1 g · oraal · elke 8 uur. Geen NSAID's of sedativa in de eerste 24-48 uur",
+"Ondansetron · 4 mg · oraal of i.v. · eenmalig bij misselijkheid. Herhaald braken → CT",
+"Wond: spoelen, sluiten, tetanusvaccin · 0,5 ml · i.m. · indien nodig",
+"Beoordeel de nek: Canadian C-Spine Rule vóór verwijderen van de halskraag",
+"Onderzoek: capillaire glucose. INR bij warfarinegebruik",
+"Bel mij bij: EMV-daling ≥ 1 punt, braken ≥ 2 maal, ernstige hoofdpijn, insult, ongelijke pupillen, uitval"
+],
+"discharge": [
+"Diagnose: licht hoofdletsel. EMV 15 bij ontslag. CT: ___",
+"Wat is er gedaan: observatie gedurende ___ uur en neurologisch onderzoek: normaal",
+"Behandeling thuis: paracetamol 1 g elke 8 uur bij hoofdpijn. Gedurende 48 uur geen ibuprofen, aspirine tegen pijn, alcohol of slaappillen. Gebruikt u dagelijks aspirine of een bloedverdunner, vraag het ons voor u vertrekt",
+"Er moet 24 uur lang een volwassene bij u blijven: ___. U mag slapen",
+"Rust 24-48 uur en bouw activiteiten daarna stap voor stap op. Geen contactsport tot een arts het toestaat. Lichte hoofdpijn of moeheid kan dagen duren",
+"Kom direct terug bij: toenemende hoofdpijn, braken, ongewone slaperigheid, verwardheid, een epileptische aanval, zwakte, ongelijke pupillen, of helder vocht uit neus of oor",
+"Controle: huisarts over ___ dagen"
+],
+"card": "143"
+},
+{
+"id": "h28",
+"t": "Beet van hond, kat of mens, zonder diep letsel",
+"sp": "trauma",
+"orders": [
+"Dieet: normaal",
+"Bewaking: eenmaal vitale functies. Pulsaties, sensibiliteit en pezen distaal van de wond",
+"I.v. toegang: niet nodig bij orale behandeling",
+"Wassen met water en zeep gedurende 15 min, daarna spoelen met ≥ 250-500 ml NaCl 0,9% onder lokale anesthesie",
+"Niet hechten: hand, prikwond, kat, mens of wonden > 12 uur. Gezicht: losjes sluiten na spoelen",
+"Amoxicilline-clavulaanzuur · 875/125 mg · oraal · elke 12 uur gedurende 3-5 dagen. Bij hand, gezicht, kat, mens, prikwond of immuunsuppressie",
+"Penicillineallergie: doxycycline · 100 mg elke 12 uur, met metronidazol · 500 mg elke 8 uur · oraal. Niet in de zwangerschap",
+"Tetanusvaccin · 0,5 ml · i.m. · als laatste dosis > 5 jaar geleden is. Onbekend of < 3 doses: tetanusimmunoglobuline toevoegen · 250 IE · i.m. op een andere plaats",
+"Rabiës: beoordeel dier en gebied. Indien geïndiceerd vandaag vaccin en immunoglobuline 20 IE/kg (humaan) of 40 IE/kg (paard) in en rond de wond. Mensenbeet: beoordeel hepatitis B en hiv",
+"Röntgenfoto bij hand, gewricht, crush of mogelijke tand. Bel mij bij: betrokken gewricht, pees of bot, vuistslagletsel, tekenen van infectie"
+],
+"discharge": [
+"Diagnose: beet door ___ op ___. Datum en tijd: ___",
+"Wat is er gedaan: spoelen, sluiten: ___, tetanusvaccin: ___, rabiësvaccin: ___",
+"Behandeling thuis: amoxicilline-clavulaanzuur 875/125 mg elke 12 uur met voedsel gedurende ___ dagen, of ___",
+"Houd de wond schoon, droog en hoog. Verwissel het verband elke dag. Paracetamol 1 g elke 8 uur bij pijn",
+"Dier 10 dagen observeren (hond of kat): ___. Wordt het ziek, gaat het dood of verdwijnt het, kom dan dezelfde dag terug. Volgende rabiësdoses: ___",
+"Kom direct terug bij: toenemende roodheid, zwelling, pus, koorts, rode strepen, of als u uw vingers niet kunt bewegen",
+"Controle: wondcontrole over ___ dagen (24-48 uur)"
+],
+"card": "155"
+},
+{
+"id": "h29",
+"t": "Pelvic inflammatory disease, poliklinisch",
+"sp": "gine",
+"orders": [
+"Dieet: normaal",
+"Bewaking: temperatuur, bloeddruk en pols elk uur op de SEH",
+"I.v. toegang: alleen bij braken of koorts",
+"Zwangerschapstest vóór behandeling: ___",
+"Ceftriaxon · 500 mg (1 g bij ≥ 150 kg) · i.m. · eenmalig",
+"Doxycycline · 100 mg · oraal · elke 12 uur gedurende 14 dagen",
+"Metronidazol · 500 mg · oraal · elke 12 uur gedurende 14 dagen",
+"Ibuprofen · 600 mg met voedsel · oraal · elke 8 uur. Ondansetron · 4 mg · oraal · elke 8 uur bij misselijkheid",
+"Onderzoek: NAAT chlamydia en gonorroe, hiv, syfilis, hepatitis B, bloedbeeld, CRP, urineonderzoek, gynaecologische echo bij massa, hevige pijn of twijfel",
+"Bel mij bij: positieve zwangerschapstest, temperatuur > 38,5 °C, braken, plankharde buik, adnexmassa. Deze patiënten worden opgenomen"
+],
+"discharge": [
+"Diagnose: ontsteking van baarmoeder en eileiders (PID), licht tot matig",
+"Wat is er gedaan: onderzoek, testen ingestuurd op ___, ceftriaxon ___ mg in de spier",
+"Behandeling thuis: doxycycline 100 mg elke 12 uur en metronidazol 500 mg elke 12 uur, beide gedurende 14 dagen, met voedsel en een vol glas water. Vermijd felle zon",
+"Geen seks tot u en uw partner de behandeling hebben afgerond. Partners van de laatste 60 dagen moeten ook behandeld worden",
+"Heeft u een spiraaltje, dan kan het blijven zitten als u binnen 48-72 uur verbetert",
+"Kom direct terug bij: toenemende pijn, koorts, braken waardoor u de tabletten niet binnenhoudt, flauwvallen of een uitblijvende menstruatie",
+"Controle: over ___ dagen (moet binnen 72 uur). Test op chlamydia en gonorroe over 3 maanden herhalen"
+],
+"card": "178"
+},
+{
+"id": "h30",
+"t": "Schouderluxatie, gereponeerd",
+"sp": "trauma",
+"orders": [
+"Dieet: nuchter tot repositie, daarna normaal",
+"Houding: arm ondersteund in de minst pijnlijke stand",
+"Voor en na repositie: a. radialis, handfunctie, sensibiliteit over de deltoideus (n. axillaris): ___",
+"Bewaking: continu ECG, SpO2, capnografie indien beschikbaar en bloeddruk elke 5 min tijdens sedatie, daarna elke 15 min tot volledig wakker",
+"I.v. toegang: één infuus. Zuurstof en luchtwegmateriaal aan bed",
+"Lidocaïne 1% · 20 ml (200 mg, maximaal 4,5 mg/kg) · intra-articulair · eenmalig, 15 min wachten. Eerste optie zonder sedatie",
+"Als sedatie nodig is: propofol · 0,5-1 mg/kg · i.v. in 1-3 min · dan 0,25-0,5 mg/kg elke 3-5 min. Halveren bij ouderen. Tweede arts voor de luchtweg",
+"Paracetamol · 1 g · oraal of i.v. · elke 8 uur",
+"Röntgenfoto in 2 richtingen vooraf (behalve typisch recidief zonder trauma) en altijd na repositie",
+"Bel mij bij: afwezige pols, nieuw doof gevoel of krachtsverlies, collum-humerifractuur, mislukte repositie na 2 pogingen, SpO2 < 92%"
+],
+"discharge": [
+"Diagnose: schouder uit de kom, type ___, kant ___, keer nummer ___",
+"Wat is er gedaan: schouder teruggezet op ___ om ___, röntgenfoto daarna: ___. Pols en gevoel: ___",
+"Behandeling thuis: sling gedurende ___ weken (meestal 1-3). Paracetamol 1 g elke 8 uur, plus ibuprofen 400 mg elke 8 uur met voedsel tot 5 dagen, als u dat mag gebruiken",
+"Beweeg vingers, pols en elleboog vanaf vandaag meerdere keren per dag. Til de arm niet zijwaarts op en draai hem niet naar buiten tot de controle",
+"Rijd niet met de sling, en ook niet binnen 24 uur na de sedatie",
+"Kom direct terug als: de schouder weer uit de kom gaat, de hand koud, bleek of gevoelloos is, u uw vingers niet kunt bewegen of de pijn veel erger wordt",
+"Controle: orthopeed over ___ dagen (liefst binnen 7) om met revalidatie te beginnen"
+],
+"card": "153"
+}
+]

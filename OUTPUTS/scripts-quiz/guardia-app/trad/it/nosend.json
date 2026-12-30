@@ -1,0 +1,594 @@
+[
+{
+"id": "n01",
+"t": "Dolore epigastrico nel diabetico",
+"looks": "Gastrite",
+"is": "Infarto miocardico inferiore",
+"ask": [
+"È iniziato a riposo o sotto sforzo?",
+"Sudorazione, nausea o mancanza di respiro?",
+"Diabete, fumo, ipertensione, coronaropatia?",
+"L'addome è trattabile e indolore alla palpazione?"
+],
+"req": [
+"ECG a 12 derivazioni entro 10 min, più derivazioni destre V3R-V4R se alterazioni inferiori",
+"Derivazioni posteriori V7-V9 se sottoslivellamento ST in V1-V3",
+"Troponina ad alta sensibilità a 0 e 1-3 h"
+],
+"rule": [
+"Non dimettere finché: due ECG e le troponine seriate non sono normali",
+"Il sollievo con un antiacido non prova nulla",
+"Sopraslivellamento ST → attivare la riperfusione, non aspettare la troponina"
+],
+"card": "002"
+},
+{
+"id": "n02",
+"t": "Prima colica renale dopo i 60 anni",
+"looks": "Calcolo renale",
+"is": "Aneurisma dell'aorta addominale fissurato",
+"ask": [
+"Calcoli in passato?",
+"È svenuto o si è sentito svenire?",
+"Fumatore, iperteso, aneurisma noto o familiarità?",
+"Dolore alla schiena o all'inguine che non cambia con la posizione?"
+],
+"req": [
+"Ecografia dell'aorta al letto, subito",
+"Angio-TC se aorta ≥ 3 cm e paziente stabile",
+"Emocromo, prove crociate, creatinina"
+],
+"rule": [
+"Non dimettere finché: l'aorta non è stata vista e misura < 3 cm",
+"Il sangue nelle urine non esclude un aneurisma",
+"Ipotensione con aneurisma noto → sala operatoria, non in coda per la TC"
+],
+"card": "165"
+},
+{
+"id": "n03",
+"t": "Dolore improvviso al torace o al dorso con ECG normale",
+"looks": "Stiramento muscolare",
+"is": "Dissezione aortica acuta",
+"ask": [
+"È stato massimo dal primo minuto?",
+"Si sposta al dorso, al collo o all'addome?",
+"Aneurisma noto, sindrome di Marfan, valvola bicuspide o chirurgia aortica?",
+"Svenimento, debolezza di un arto o perdita della vista, anche brevi?"
+],
+"req": [
+"PA a entrambe le braccia e polsi ai quattro arti",
+"Angio-TC di tutta l'aorta se il rischio è alto",
+"D-dimero solo se il rischio è basso (ADD-RS 0-1)",
+"Ecografia al letto: versamento, insufficienza aortica"
+],
+"rule": [
+"Non dimettere finché: lo score di rischio per dissezione aortica non è registrato e l'esame corrispondente non è negativo",
+"Una radiografia del torace normale non la esclude",
+"Niente anticoagulanti né trombolitici finché è sospettata"
+],
+"card": "005"
+},
+{
+"id": "n04",
+"t": "Cefalea improvvisa passata con un antidolorifico",
+"looks": "Emicrania",
+"is": "Emorragia subaracnoidea",
+"ask": [
+"Ha raggiunto il massimo in meno di 1 min?",
+"È diversa da tutte le cefalee precedenti?",
+"Svenimento, vomito, convulsioni o dolore al collo all'esordio?",
+"È iniziata sotto sforzo o durante un rapporto sessuale?",
+"Familiarità per aneurisma?"
+],
+"req": [
+"TC cranio senza mdc, idealmente entro 6 h dall'esordio",
+"Se > 6 h e TC normale: puntura lombare o angio-TC",
+"Rigidità nucale, III nervo cranico e fondo oculare"
+],
+"rule": [
+"Non dimettere finché: la TC entro 6 h dall'esordio non è normale, letta da un esperto, o non lo è la puntura lombare o l'angio-TC",
+"Il sollievo con la terapia non esclude l'emorragia",
+"Un esame neurologico normale non la esclude"
+],
+"card": "105"
+},
+{
+"id": "n05",
+"t": "Svenimento sotto sforzo o senza preavviso",
+"looks": "Svenimento semplice",
+"is": "Aritmia o cardiopatia strutturale",
+"ask": [
+"È successo sotto sforzo o da sdraiato?",
+"Palpitazioni o dolore toracico prima?",
+"Prodromi come calore, nausea o sudorazione?",
+"Morte improvvisa in famiglia prima dei 50 anni?",
+"Cardiopatia nota o farmaci che allungano il QT?"
+],
+"req": [
+"ECG a 12 derivazioni: QT, onda delta, pattern di Brugada, blocchi, ipertrofia",
+"Monitoraggio ECG continuo",
+"Ecocardiogramma se soffio, ECG anormale o sincope da sforzo",
+"Troponina se dolore toracico o ECG anormale"
+],
+"rule": [
+"Non dimettere finché: l'ECG non è normale e non ci sono red flag cardiache",
+"Sincope da sforzo → ricovero o cardiologia in giornata",
+"Niente sport finché non è stata studiata"
+],
+"card": "019"
+},
+{
+"id": "n06",
+"t": "Ansia con affanno e polso rapido",
+"looks": "Attacco di panico",
+"is": "Embolia polmonare",
+"ask": [
+"Chirurgia recente, immobilità o viaggio lungo?",
+"Estrogeni, gravidanza o post-partum?",
+"Neoplasia o trombosi pregressa?",
+"Gonfiore o dolore a una sola gamba?",
+"Dolore inspirando, tosse con sangue o svenimento?"
+],
+"req": [
+"SpO2 a riposo e camminando, frequenza respiratoria, ECG",
+"Wells o PERC registrati in cartella",
+"D-dimero o angio-TC in base alla probabilità"
+],
+"rule": [
+"Non dimettere finché: polso e SpO2 non sono tornati normali e l'EP non è esclusa con una regola o un esame",
+"Il panico è una diagnosi di esclusione, ancora di più al primo episodio",
+"Torace libero con ipossiemia = embolia fino a prova contraria"
+],
+"card": "024"
+},
+{
+"id": "n07",
+"t": "Dolore addominale basso nella donna in età fertile",
+"looks": "Dolore mestruale o cistite",
+"is": "Gravidanza ectopica",
+"ask": [
+"Data dell'ultima mestruazione normale?",
+"Perdite di sangue, anche lievi?",
+"Dolore alla spalla o svenimento?",
+"Pregressa ectopica, chirurgia tubarica, infezione o spirale?"
+],
+"req": [
+"Test di gravidanza a ogni paziente, qualunque sia l'anamnesi",
+"Ecografia transvaginale se positivo, qualunque sia il valore di hCG",
+"Ecografia al letto per liquido libero",
+"Gruppo sanguigno, Rh ed emocromo"
+],
+"rule": [
+"Non dimettere finché: il test di gravidanza non è negativo, o la gravidanza non è stata vista in utero",
+"Contraccezione, sterilizzazione o una mestruazione recente non escludono la gravidanza",
+"Test positivo con utero vuoto → ginecologia oggi"
+],
+"card": "168"
+},
+{
+"id": "n08",
+"t": "Lombalgia con difficoltà a urinare",
+"looks": "Lombalgia meccanica",
+"is": "Sindrome della cauda equina",
+"ask": [
+"Difficoltà a iniziare, ritenzione o incontinenza?",
+"Intorpidimento tra le gambe o quando si pulisce?",
+"Debolezza o dolore a entrambe le gambe?",
+"Cambiamenti nella funzione sessuale o nel controllo intestinale?",
+"Neoplasia?"
+],
+"req": [
+"Sensibilità perineale e tono anale",
+"Residuo postminzionale con bladder scan",
+"RM lombosacrale in emergenza"
+],
+"rule": [
+"Non dimettere finché: sensibilità perineale, forza delle gambe e minzione non sono normali e registrate",
+"Un residuo > 200 ml aumenta il sospetto, un volume basso non la esclude",
+"Sospetto clinico → RM e chirurgia spinale oggi, non in ambulatorio"
+],
+"card": "113"
+},
+{
+"id": "n09",
+"t": "Gamba rossa con dolore molto maggiore di quanto sembri",
+"looks": "Cellulite",
+"is": "Fascite necrotizzante",
+"ask": [
+"Da quante ore si sta estendendo?",
+"Dolore oltre l'area rossa, o cute insensibile?",
+"Diabete, immunodepressione, cirrosi o droghe per via iniettiva?",
+"Ferita recente, chirurgia, varicella o parto?"
+],
+"req": [
+"Segnare il bordo e rivalutare a 1-2 h",
+"Lattati, creatinina, sodio, CK, emocromo, proteina C reattiva",
+"Consulenza chirurgica al letto",
+"TC solo se non ritarda la chirurgia"
+],
+"rule": [
+"Non dimettere finché: il dolore non è proporzionato e il bordo non è rimasto fermo alla rivalutazione",
+"Bolle, cute violacea, crepitio o shock → sala operatoria",
+"LRINEC basso o radiografia normale non la escludono"
+],
+"card": "080"
+},
+{
+"id": "n10",
+"t": "Dolore addominale terribile con addome trattabile",
+"looks": "Gastroenterite o stipsi",
+"is": "Ischemia mesenterica acuta",
+"ask": [
+"Fibrillazione atriale o infarto recente?",
+"Esordio improvviso seguito da vomito o diarrea?",
+"Dolore dopo i pasti e calo di peso nei mesi precedenti?",
+"Trombosi pregresse o anticoagulante saltato?"
+],
+"req": [
+"Angio-TC trifasica subito, non aspettare la creatinina",
+"Lattati ed EGA",
+"ECG",
+"Consulenza chirurgica urgente"
+],
+"rule": [
+"Non dimettere finché: l'angio-TC non è normale, se il dolore è sproporzionato",
+"Lattati normali non la escludono",
+"Non diagnosticare una gastroenterite nell'anziano senza diarrea"
+],
+"card": "164"
+},
+{
+"id": "n11",
+"t": "Vertigine e vomito con rischio vascolare",
+"looks": "Labirintite",
+"is": "Ictus cerebellare o del tronco encefalico",
+"ask": [
+"È continua, o solo muovendo la testa?",
+"Riesce a stare in piedi e camminare senza aiuto?",
+"Cefalea o dolore al collo, visione doppia, difficoltà a parlare o deglutire?",
+"Nuova perdita dell'udito?",
+"Ipertensione, diabete, fibrillazione atriale, trauma del collo?"
+],
+"req": [
+"Marcia: far camminare il paziente",
+"HINTS da esaminatore esperto se vertigine continua con nistagmo",
+"RM con diffusione e angio-TC se qualsiasi segno centrale",
+"Glicemia ed ECG"
+],
+"rule": [
+"Non dimettere finché: il paziente non cammina da solo e senza segni centrali",
+"Una TC normale non esclude l'ictus della fossa posteriore",
+"Se la RM è normale nelle prime 48 h e il sospetto persiste, ripeterla"
+],
+"card": "110"
+},
+{
+"id": "n12",
+"t": "Sindrome influenzale con petecchie o forte dolore agli arti",
+"looks": "Influenza",
+"is": "Sepsi o meningite meningococcica",
+"ask": [
+"Quante ore dall'esordio a ora?",
+"Nuove macchie sulla pelle?",
+"Cefalea, dolore al collo o fastidio alla luce?",
+"Contatto con un caso, dormitorio, asplenia?"
+],
+"req": [
+"Spogliare completamente e premere le macchie con un bicchiere",
+"Lattati, emocolture, emocromo, coagulazione",
+"Puntura lombare se nessuna controindicazione, senza ritardare l'antibiotico"
+],
+"rule": [
+"Non dimettere finché: tutta la cute non è stata esaminata e i parametri vitali non sono normali",
+"Macchie che non scompaiono alla pressione con febbre → ceftriaxone 2 g EV subito",
+"L'assenza di rigidità nucale non la esclude"
+],
+"card": "075"
+},
+{
+"id": "n13",
+"t": "Cefalea e nausea in più persone della stessa casa",
+"looks": "Virosi o intossicazione alimentare",
+"is": "Intossicazione da monossido di carbonio",
+"ask": [
+"Qualcun altro, o un animale, sta male nello stesso luogo?",
+"Stufa, camino, caldaia, generatore o incendio?",
+"Migliora quando esce all'aperto?",
+"È svenuto, anche brevemente?",
+"In gravidanza?"
+],
+"req": [
+"Carbossiemoglobina con co-ossimetria, venosa o arteriosa",
+"ECG e troponina",
+"Lattati e test di gravidanza"
+],
+"rule": [
+"Non dimettere finché: la carbossiemoglobina non è nota, interpretata con il tempo dall'esposizione e l'ossigeno dato",
+"Una SpO2 normale al pulsossimetro non esclude nulla",
+"Nessuno torna a casa finché la fonte non è stata controllata"
+],
+"card": "135"
+},
+{
+"id": "n14",
+"t": "Vomito e dolore addominale nel giovane",
+"looks": "Gastroenterite",
+"is": "Chetoacidosi diabetica",
+"ask": [
+"Più sete e più urine nelle ultime settimane?",
+"Calo di peso?",
+"Diabete, insulina saltata o guasto del microinfusore?",
+"SGLT2-inibitore?"
+],
+"req": [
+"Glicemia capillare a chiunque vomiti",
+"Chetoni nel sangue, o nelle urine se non disponibili",
+"EGA venoso ed elettroliti"
+],
+"rule": [
+"Non dimettere finché: la glicemia non è nota e, se alta o in SGLT2-inibitore, chetoni e pH non sono normali",
+"Respiro profondo con torace libero è acidosi, non ansia",
+"Una glicemia normale non la esclude con SGLT2-inibitori, gravidanza o digiuno"
+],
+"card": "058"
+},
+{
+"id": "n15",
+"t": "Dolore addominale basso e vomito nel giovane maschio",
+"looks": "Appendicite o colica",
+"is": "Torsione testicolare",
+"ask": [
+"Ora esatta dell'esordio?",
+"Dolore al testicolo, anche breve o in passato?",
+"È iniziato all'improvviso o durante il sonno?",
+"Febbre o bruciore a urinare?"
+],
+"req": [
+"Esaminare i testicoli in ogni uomo con dolore addominale",
+"Riflesso cremasterico, testicolo alto o orizzontale",
+"Urologo subito. Doppler solo se non ritarda la chirurgia"
+],
+"rule": [
+"Non dimettere finché: entrambi i testicoli non sono stati esaminati e sono normali",
+"Sospetto alto → esplorazione entro 6 h dall'esordio, senza aspettare l'ecografia",
+"Un Doppler normale con dolore tipico non la esclude"
+],
+"card": "167"
+},
+{
+"id": "n16",
+"t": "Anziano in anticoagulante dopo una caduta banale",
+"looks": "Semplice contusione",
+"is": "Emorragia intracranica",
+"ask": [
+"Quale anticoagulante o antiaggregante, e ora dell'ultima dose?",
+"La testa ha urtato qualcosa?",
+"Cefalea, vomito o cambiamento del comportamento?",
+"Perché è caduto: sincope, ictus, infezione?"
+],
+"req": [
+"TC cranio anche con GCS 15 e senza sintomi",
+"INR se in warfarin, emocromo, creatinina",
+"Valutazione del rachide cervicale ed esame dell'anca"
+],
+"rule": [
+"Non dimettere finché: la TC non è normale e qualcuno non sorveglia il paziente per 24 h",
+"Nuovi sintomi dopo una TC normale → ripeterla",
+"Emorragia alla TC → antagonizzare subito l'anticoagulante"
+],
+"card": "144"
+},
+{
+"id": "n17",
+"t": "Anziano solo debole o «non è più lui»",
+"looks": "Vecchiaia o demenza",
+"is": "Sepsi",
+"ask": [
+"Com'era il paziente 3 giorni fa?",
+"Mangia, beve e urina?",
+"Nuova confusione o cadute?",
+"Catetere, ulcere, ricovero recente o antibiotici?"
+],
+"req": [
+"Parametri vitali completi con frequenza respiratoria, e NEWS2",
+"Lattati, emocromo, creatinina, glicemia, elettroliti",
+"Urine, RX torace, cute e addome",
+"ECG e troponina"
+],
+"rule": [
+"Non dimettere finché: non c'è una causa dimostrata e i parametri vitali non sono al basale",
+"L'assenza di febbre non esclude l'infezione nell'anziano",
+"Non dare la colpa alla batteriuria senza sintomi urinari e smettere di cercare"
+],
+"card": "074"
+},
+{
+"id": "n18",
+"t": "Febbre dopo chemioterapia, aspetto buono",
+"looks": "Virosi",
+"is": "Neutropenia febbrile",
+"ask": [
+"Data dell'ultima chemioterapia?",
+"Temperatura massima a casa?",
+"Catetere venoso centrale, o brividi quando viene usato?",
+"Germi resistenti in passato?"
+],
+"req": [
+"Emocromo con formula, urgente",
+"Emocolture: da periferica e dal catetere",
+"Lattati, creatinina, funzione epatica, RX torace se sintomi respiratori"
+],
+"rule": [
+"Non dimettere finché: la conta dei neutrofili non è nota",
+"Prima dose di antibiotico entro 60 min, prima dei risultati",
+"Può andare a casa solo se MASCC ≥ 21, stabile, con supporto e accordo dell'oncologo"
+],
+"card": "081"
+},
+{
+"id": "n19",
+"t": "Mal di schiena con febbre",
+"looks": "Dolore muscolare o infezione renale",
+"is": "Ascesso epidurale spinale",
+"ask": [
+"Droghe per via iniettiva, diabete, immunodepressione o dialisi?",
+"Batteriemia, infiltrazione spinale o chirurgia recenti?",
+"Dolore notturno o in un punto preciso?",
+"Debolezza, intorpidimento o difficoltà a urinare?"
+],
+"req": [
+"Proteina C reattiva e VES, emocromo, 2 set di emocolture",
+"RM di tutto il rachide con mdc",
+"Esame neurologico e residuo postminzionale"
+],
+"rule": [
+"Non dimettere finché: la RM non è normale, o entrambi gli indici di flogosi non sono normali senza fattori di rischio né deficit",
+"Non aspettare il deficit: una volta comparsa, la paralisi può essere definitiva",
+"Febbre, dolore dorsale e deficit → RM, antibiotici e chirurgo subito"
+],
+"card": "113"
+},
+{
+"id": "n20",
+"t": "Formicolio e gambe pesanti dopo un'infezione recente",
+"looks": "Ansia o stanchezza",
+"is": "Sindrome di Guillain-Barré",
+"ask": [
+"Sale dai piedi verso l'alto?",
+"Diarrea o infezione respiratoria nelle ultime 6 settimane?",
+"Difficoltà a fare le scale o ad alzarsi?",
+"Difficoltà a deglutire, respirare o muovere il volto?"
+],
+"req": [
+"Riflessi: ridotti o assenti",
+"Capacità vitale forzata, ripetuta ogni 2-4 h",
+"Potassio, CK, ECG",
+"Puntura lombare e neurologo"
+],
+"rule": [
+"Non dimettere finché: forza, riflessi e marcia non sono normali",
+"Una SpO2 normale non rassicura: scende tardi",
+"Capacità vitale < 20 ml/kg o calo rapido → rianimazione"
+],
+"card": "111"
+},
+{
+"id": "n21",
+"t": "Dolore addominale alto o cefalea dopo 20 settimane di gravidanza",
+"looks": "Pirosi o cefalea tensiva",
+"is": "Preeclampsia grave o sindrome HELLP",
+"ask": [
+"Settimane di gravidanza, o giorni dal parto?",
+"Lampi di luce o vista offuscata?",
+"Gonfiore improvviso, nausea o malessere?",
+"Pressione alta ora o in un'altra gravidanza?"
+],
+"req": [
+"PA misurata correttamente, ripetuta entro 15 min se ≥ 160/110 mmHg",
+"Piastrine, transaminasi, creatinina, LDH",
+"Rapporto proteine/creatinina nelle urine",
+"Valutazione fetale e ostetrico"
+],
+"rule": [
+"Non dimettere finché: la PA non è < 140/90 mmHg e piastrine e transaminasi non sono normali",
+"Può comparire fino a 6 settimane dopo il parto",
+"La HELLP può comparire con PA normale e senza proteine nelle urine"
+],
+"card": "173"
+},
+{
+"id": "n22",
+"t": "Vomito e PA bassa in un paziente in terapia steroidea",
+"looks": "Gastroenterite",
+"is": "Crisi surrenalica",
+"ask": [
+"Steroidi per qualsiasi via, e quando sono stati sospesi o saltati?",
+"Morbo di Addison, chirurgia ipofisaria o surrenalica?",
+"Infezione, chirurgia o trauma recenti?",
+"Immunoterapia con inibitori dei checkpoint?"
+],
+"req": [
+"Sodio, potassio, glicemia, creatinina",
+"Cortisolo e ACTH se possibile, senza ritardare la terapia",
+"Cercare il fattore scatenante: infezione, infarto"
+],
+"rule": [
+"Non dimettere finché: la PA non è normale senza fluidi e lo steroide per os non è tollerato",
+"Se sospetta: idrocortisone 100 mg EV o IM subito",
+"Vomito nel paziente dipendente da steroidi = iniezione, non compresse"
+],
+"card": "065"
+},
+{
+"id": "n23",
+"t": "Febbre dopo un viaggio ai tropici",
+"looks": "Influenza",
+"is": "Malaria",
+"ask": [
+"Quali Paesi, e quando è rientrato?",
+"Profilassi: quale farmaco e l'ha completata?",
+"Febbre negli ultimi giorni, anche se ora assente?",
+"Gravidanza, asplenia o immunodepressione?",
+"Urine scure, ittero o confusione?"
+],
+"req": [
+"Test rapido, goccia spessa e striscio sottile oggi",
+"Ripetere ogni 12-24 h fino a 3 volte se negativo",
+"Emocromo, glicemia, creatinina, bilirubina, lattati"
+],
+"rule": [
+"Non dimettere finché: il primo test non è negativo e le ripetizioni non sono programmate",
+"La profilassi non esclude la malaria",
+"Falciparum o qualsiasi segno di gravità → ricovero, artesunato EV se grave"
+],
+"card": "085"
+},
+{
+"id": "n24",
+"t": "Ha preso molte compresse di paracetamolo e sta bene",
+"looks": "Nessuna intossicazione",
+"is": "Intossicazione da paracetamolo prima dell'insufficienza epatica",
+"ask": [
+"Quantità esatta, prodotto e ora?",
+"Dose singola, o ripetuta in ore o giorni?",
+"Altri farmaci o alcol?",
+"C'era intenzione autolesiva?"
+],
+"req": [
+"Paracetamolemia a ≥ 4 h dall'ingestione",
+"ALT, INR, creatinina, EGA venoso",
+"ECG e livelli di altri farmaci se indicato"
+],
+"rule": [
+"Non dimettere finché: il livello non è sotto la linea di trattamento e l'ALT non è normale",
+"Ora ignota, ingestione scaglionata o > 8 h con dose tossica → iniziare acetilcisteina senza aspettare il livello",
+"L'assenza di sintomi nelle prime 24 h non significa nulla. Sempre valutazione psichiatrica"
+],
+"card": "126"
+},
+{
+"id": "n25",
+"t": "Dolore alla gamba che aumenta dentro un gesso o dopo un colpo",
+"looks": "Dolore atteso da frattura",
+"is": "Sindrome compartimentale",
+"ask": [
+"Peggiora nonostante l'analgesia?",
+"Fa male quando si muovono le dita?",
+"Formicolio o intorpidimento?",
+"Schiacciamento, bendaggio stretto o anticoagulante?"
+],
+"req": [
+"Aprire il gesso e tutte le medicazioni fino alla cute",
+"Dolore allo stiramento passivo, tensione, sensibilità. Ripetere ogni 30-60 min",
+"Pressione compartimentale se dubbio o paziente incosciente",
+"CK, potassio, creatinina"
+],
+"rule": [
+"Non dimettere finché: il dolore non è controllato e lo stiramento passivo non è indolore",
+"Un polso palpabile non la esclude",
+"Diagnosi clinica → fasciotomia entro 6 h, non aspettare gli esami"
+],
+"card": "152"
+}
+]

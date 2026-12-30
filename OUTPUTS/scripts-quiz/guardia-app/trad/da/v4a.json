@@ -1,0 +1,1520 @@
+[
+{
+"id": "141",
+"sp": "trauma",
+"t": "Multitraume: ABCDE",
+"s": "Højenergitraume, shock eller to eller flere skadede regioner",
+"sev": "max",
+"k": [
+[
+"x-A-B-C-D-E",
+"behandl, før du går videre"
+],
+[
+"< 3 timer",
+"vindue for tranexamsyre"
+],
+[
+"1:1:1",
+"plasma, trombocytter, erytrocytter"
+]
+],
+"ask": [
+"eFAST, røntgen af thorax og bækken på traumestuen",
+"Forlig, hæmatologi, INR, fibrinogen",
+"Blodgas: laktat, base deficit, ioniseret calcium",
+"hCG hos fertile kvinder"
+],
+"pearl": "Traumeshock er blødning, indtil andet er bevist: thorax, abdomen, bækken, rørknogler, gulvet.",
+"steps": [
+{
+"h": "x · Ekstern blødning",
+"d": [],
+"n": "Direkte tryk, pakning, tourniquet med noteret tidspunkt."
+},
+{
+"h": "A · Luftvej med nakkekontrol",
+"d": [
+"Ketamin · 1 mg/kg i.v. (0,5 mg/kg ved shock)",
+"Rocuronium · 1,2 mg/kg i.v."
+],
+"n": "Intubér ved GCS ≤ 8 eller truet luftvej. Resuscitér først ved shock."
+},
+{
+"h": "B · Respiration",
+"d": [],
+"n": "SpO₂ ≥ 94 %. Trykpneumothorax: dekomprimér nu, 4.-5. interkostalrum foran midtaksillærlinjen, derefter pleuradræn."
+},
+{
+"h": "C · Kredsløb",
+"d": [
+"Tranexamsyre · 1 g i.v. i 100 ml NaCl over 10 min",
+"Derefter tranexamsyre · 1 g i.v. i 500 ml NaCl over 8 timer",
+"Calciumgluconat 10 % · 30 ml i.v. over 10 min"
+],
+"n": "To store PVK, tidligt blod, krystalloid ≤ 1 l. SBT 80-90 mmHg, til blødningen er kontrolleret."
+},
+{
+"h": "D · Neurologi",
+"d": [],
+"n": "GCS, pupiller, blodsukker. Ved hovedtraume: SBT ≥ 110 mmHg."
+},
+{
+"h": "E · Eksponering",
+"d": [],
+"n": "Afklæd, log roll, varm til ≥ 36 °C."
+}
+],
+"warn": [
+"CT af en ustabil patient",
+"Permissiv hypotension ved hoved- eller rygmarvsskade",
+"Literviser af NaCl: fortynding, hypotermi",
+"Tranexamsyre efter 3 timer: kan øge død af blødning"
+],
+"call": [
+"Shock med positiv FAST → operationsstuen nu",
+"Ingen kirurg, neurokirurg eller blod → overflyt tidligt, uden at færdiggøre CT"
+],
+"out": [
+"Revurderet fra x til E",
+"Tetanusstatus tjekket",
+"Laktat og ioniseret calcium gentaget"
+],
+"kw": [
+"polytraume",
+"trafikulykke",
+"fald fra højde",
+"hæmoragisk shock",
+"massiv transfusion"
+],
+"ref": "ATLS 11th ed. 2025, European major bleeding guideline 2023, CRASH-2"
+},
+{
+"id": "142",
+"sp": "trauma",
+"t": "Svært hovedtraume",
+"s": "Hovedtraume med GCS ≤ 8 efter resuscitering",
+"sev": "max",
+"k": [
+[
+"GCS ≤ 8",
+"intubér"
+],
+[
+"SBT ≥ 110",
+"én lav måling forværrer udfaldet"
+],
+[
+"PaCO₂ 35-40",
+"mmHg, rutinemål"
+]
+],
+"ask": [
+"CT af cerebrum og columna cervicalis straks",
+"Blodsukker, natrium, blodgas",
+"INR, trombocytter, fibrinogen, forlig",
+"GCS og pupiller før sedation"
+],
+"pearl": "Hypoksi og hypotension dræber mere hjerne end det første slag. Korrigér begge før CT.",
+"steps": [
+{
+"h": "Luftvej og ilt",
+"d": [
+"Ketamin · 1-2 mg/kg i.v.",
+"Rocuronium · 1,2 mg/kg i.v."
+],
+"n": "SpO₂ ≥ 94 %. Nakkekontrol. Halvér ketamin ved shock."
+},
+{
+"h": "Beskyt perfusionen",
+"d": [
+"Noradrenalin · 0,05-0,5 mcg/kg/min i.v."
+],
+"n": "Isotonisk saltvand først. Noradrenalin: 8 mg i 250 ml glukose 5 % (32 mcg/ml)."
+},
+{
+"h": "Inden for 2-3 timer efter traumet",
+"d": [
+"Tranexamsyre · 1 g i.v. i 100 ml NaCl over 10 min",
+"Derefter tranexamsyre · 1 g i.v. i 500 ml NaCl over 8 timer"
+],
+"n": "Størst effekt ved GCS 9-12 eller reagerende pupiller. NICE-alternativ: enkeltdosis 2 g inden for 2 timer."
+},
+{
+"h": "Lysstiv dilateret pupil eller Cushing: inkarceration",
+"d": [
+"NaCl 3 % · 250 ml i.v. over 15-20 min",
+"eller Mannitol 20 % · 0,5-1 g/kg i.v. over 15-20 min"
+],
+"n": "Hovedgærde 30°, løs halskrave. Kortvarigt PaCO₂ 30-35 mmHg kun som bro."
+},
+{
+"h": "Forebyg tidlige kramper",
+"d": [
+"Levetiracetam · 1 g i.v. i 100 ml NaCl over 15 min",
+"Derefter levetiracetam · 500-1000 mg hver 12. time"
+],
+"n": "Højst 7 dage uden kramper."
+}
+],
+"warn": [
+"Kortikosteroider: øger mortaliteten",
+"Mannitol til en hypotensiv patient: brug hypertont saltvand",
+"Langvarig hyperventilation: cerebral iskæmi",
+"Glukose 5 % eller hypotone væsker: mere ødem"
+],
+"call": [
+"Enhver GCS ≤ 8, CT-læsion eller anisokori → neurokirurg nu",
+"Ingen neurokirurgi på stedet → overflyt intuberet"
+],
+"out": [
+"GCS og pupiller hver 15. min",
+"Temperatur < 38 °C",
+"Blodsukker 100-180 mg/dl (5,6-10 mmol/l)"
+],
+"kw": [
+"TBI",
+"koma",
+"anisokori",
+"inkarceration",
+"forhøjet intrakranielt tryk"
+],
+"ref": "Brain Trauma Foundation 4th ed. 2016, NICE NG232 2023, CRASH-3"
+},
+{
+"id": "143",
+"sp": "trauma",
+"t": "Let hovedtraume: hvem skal have CT",
+"s": "GCS 13-15 efter slag mod hovedet",
+"sev": "mod",
+"k": [
+[
+"≥ 65 år",
+"CT ved bevidsthedstab eller amnesi"
+],
+[
+"≥ 2 opkastninger",
+"højrisikokriterium"
+],
+[
+"GCS < 15",
+"efter 2 timer: CT"
+]
+],
+"ask": [
+"Præcist tidspunkt, mekanisme, bevidsthedstab, amnesi",
+"Antikoagulantia, trombocythæmmer, blødningsforstyrrelse, alkohol",
+"GCS nu og efter 2 timer, neurologisk undersøgelse",
+"Nakke: kræver den også CT?"
+],
+"pearl": "Den canadiske regel gælder kun ved GCS 13-15 med bevidsthedstab, amnesi eller desorientering, alder ≥ 16, uden antikoagulantia og uden kramper.",
+"steps": [
+{
+"h": "CT inden for 1 time",
+"d": [],
+"n": "GCS < 15 efter 2 timer, mistanke om åben fraktur, impressions- eller basis cranii-fraktur, ≥ 2 opkastninger, kramper eller fokale udfald."
+},
+{
+"h": "CT inden for 8 timer",
+"d": [],
+"n": "Bevidsthedstab eller amnesi plus: alder ≥ 65, amnesi ≥ 30 min før traumet eller farlig mekanisme (påkørt fodgænger, slynget ud, fald > 1 m eller 5 trin)."
+},
+{
+"h": "Ingen kriterier",
+"d": [],
+"n": "Ingen CT. GCS 15, normal undersøgelse og en ansvarlig voksen hjemme → udskriv."
+},
+{
+"h": "Symptomer",
+"d": [
+"Paracetamol · 1 g p.o. hver 6.-8. time, maks. 4 g/døgn",
+"Ondansetron · 4 mg p.o. eller i.v. over 2-5 min"
+],
+"n": "Opkastning tæller stadig som CT-kriterium efter ondansetron."
+}
+],
+"warn": [
+"At give alkohol skylden for lav GCS: CT ved manglende bedring",
+"At bruge reglen på patienter i AK-behandling",
+"Røntgen af kraniet for at udelukke blødning",
+"At udskrive til et tomt hjem"
+],
+"call": [
+"Enhver blødning eller fraktur på CT → neurokirurg",
+"GCS falder, ny opkastning eller kramper → gentag CT nu"
+],
+"out": [
+"GCS 15 dokumenteret",
+"Skriftlige faresignaler givet til ledsager",
+"Relativ ro 24-48 timer, ingen kontaktsport før godkendt",
+"Columna cervicalis frikendt"
+],
+"kw": [
+"hjernerystelse",
+"let hovedtraume",
+"slag i hovedet",
+"bevidsthedstab",
+"Canadian CT Head Rule"
+],
+"ref": "Canadian CT Head Rule 2001, NICE NG232 2023, ACEP 2023"
+},
+{
+"id": "144",
+"sp": "trauma",
+"t": "Hovedtraume i AK-behandling",
+"s": "Ethvert slag mod hovedet på warfarin, DOAK, heparin eller dobbelt trombocythæmning",
+"sev": "high",
+"k": [
+[
+"CT til alle",
+"også ved GCS 15"
+],
+[
+"< 1 time",
+"CT ved ethvert symptom eller tegn"
+],
+[
+"Ca. 1 %",
+"sen blødning efter normal CT"
+]
+],
+"ask": [
+"Præparat, dosis og tidspunkt for seneste indtag",
+"CT af cerebrum; tillæg CT af columna cervicalis ved alder ≥ 65",
+"INR, trombocytter, kreatinin",
+"Anti-Xa eller trombintid, hvis det haves"
+],
+"pearl": "Et fald fra stående er nok. Normal undersøgelse udelukker ikke blødning.",
+"steps": [
+{
+"h": "CT af cerebrum",
+"d": [],
+"n": "Inden for 1 time ved ethvert faretegn. Ellers inden for 8 timer efter traumet."
+},
+{
+"h": "Fokale udfald eller lav GCS på warfarin",
+"d": [],
+"n": "Revertér uden at vente på CT eller INR."
+},
+{
+"h": "Blødning på warfarin",
+"d": [
+"4F-PCC · 25-50 IE/kg i.v. efter INR",
+"Vitamin K · 10 mg i.v. i 100 ml NaCl over 30 min"
+],
+"n": "INR 2-3,9: 25; 4-6: 35; > 6: 50 IE/kg; maks. 2500 / 3500 / 5000 IE. Hastighed efter produktresumé, aldrig > 8 ml/min. Nyt INR efter 15-30 min."
+},
+{
+"h": "Blødning på DOAK",
+"d": [
+"Dabigatran: idarucizumab · 5 g i.v.",
+"Apixaban, rivaroxaban, edoxaban: 4F-PCC · 2000 IE i.v."
+],
+"n": "Idarucizumab: to hætteglas à 2,5 g, hvert over 5-10 min."
+},
+{
+"h": "Normal CT og GCS 15",
+"d": [],
+"n": "Udskriv med ledsager, hvis INR ikke er supraterapeutisk. Observér op til 24 timer ved INR > 3, skrøbelighed eller hvis alene."
+}
+],
+"warn": [
+"At vente på INR ved synlig blødning",
+"At stole på normalt INR hos en patient på DOAK",
+"Vitamin K alene: virker først efter 6-12 timer",
+"Trombocyttransfusion ved ASA uden operation: kan skade"
+],
+"call": [
+"Enhver intrakraniel blødning → neurokirurg og intensiv",
+"Neurologisk ændring efter normal CT → gentag CT straks"
+],
+"out": [
+"SBT < 160 mmHg ved blødning, ≥ 110 altid",
+"Skriftlig plan: fortsæt eller pausér antikoagulantia",
+"Faresignaler forklaret"
+],
+"kw": [
+"blodfortyndende",
+"warfarin",
+"DOAK",
+"fald hos ældre",
+"subduralt hæmatom"
+],
+"ref": "NICE NG232 2023, ACEP 2023, ACC 2020"
+},
+{
+"id": "145",
+"sp": "trauma",
+"t": "Revertering af antikoagulation ved blødning",
+"s": "Livstruende blødning eller blødning på kritisk sted i AK-behandling",
+"sev": "max",
+"k": [
+[
+"10 mg i.v.",
+"vitamin K, altid med PCC"
+],
+[
+"5 g i.v.",
+"idarucizumab mod dabigatran"
+],
+[
+"50 mg",
+"protamin, maks. enkeltdosis"
+]
+],
+"ask": [
+"Hvilket præparat, dosis, seneste indtag",
+"INR, APTT, trombocytter, fibrinogen",
+"Kreatinin: akkumulering af DOAK",
+"Forlig, ioniseret calcium"
+],
+"pearl": "Mindre blødning komprimeres, den reverteres ikke. Revertér ved intrakraniel blødning, ustabil patient eller ukontrollabel blødning.",
+"steps": [
+{
+"h": "Warfarin",
+"d": [
+"4F-PCC · 25 / 35 / 50 IE/kg i.v.",
+"Vitamin K · 10 mg i.v. i 100 ml NaCl over 30 min"
+],
+"n": "INR 2-3,9 / 4-6 / > 6. Maks. 2500 / 3500 / 5000 IE. Hastighed efter produktresumé, aldrig > 8 ml/min. Intrakranielt med INR 1,3-1,9: overvej 10-20 IE/kg. Ingen PCC: plasma 10-15 ml/kg."
+},
+{
+"h": "Dabigatran",
+"d": [
+"Idarucizumab · 5 g i.v. (2 × 2,5 g, hver over 5-10 min)"
+],
+"n": "Haves det ikke: 4F-PCC 50 IE/kg eller hæmodialyse."
+},
+{
+"h": "Apixaban, rivaroxaban, edoxaban",
+"d": [
+"4F-PCC · 2000 IE i.v. eller 25-50 IE/kg"
+],
+"n": "Andexanet: kun hvor det stadig markedsføres, efter produktresumé."
+},
+{
+"h": "Ufraktioneret heparin",
+"d": [
+"Protamin · 1 mg pr. 100 IE givet de seneste 2-3 timer, i.v. over 10 min"
+],
+"n": "Maks. 50 mg, aldrig hurtigere end 5 mg/min."
+},
+{
+"h": "Enoxaparin",
+"d": [
+"Protamin · 1 mg pr. mg hvis < 8 timer; 0,5 mg pr. mg hvis 8-12 timer, i.v. over 10 min"
+],
+"n": "Maks. 50 mg. Reverterer kun ca. 60 %."
+},
+{
+"h": "DOAK taget for < 2-4 timer siden",
+"d": [
+"Aktivt kul · 50 g p.o."
+],
+"n": "Kun hvis vågen med sikret luftvej."
+}
+],
+"warn": [
+"PCC uden vitamin K: INR stiger igen efter 12-24 timer",
+"Vitamin K i.m.: hæmatom",
+"Hurtig protamin: hypotension, anafylaksi",
+"PCC ved tidligere heparininduceret trombocytopeni, hvis det indeholder heparin"
+],
+"call": [
+"Intrakraniel, retroperitoneal eller luftvejsblødning → intensiv og kirurg",
+"Ingen PCC eller antidot på stedet → overflyt tidligt"
+],
+"out": [
+"INR efter 15-30 min og 6 timer",
+"Blødningskilde kontrolleret",
+"Observeret for trombose efter PCC"
+],
+"kw": [
+"warfarin",
+"DOAK",
+"PCC",
+"antidot",
+"højt INR",
+"protamin"
+],
+"ref": "ACC Expert Consensus 2020, AHA/ASA ICH 2022"
+},
+{
+"id": "146",
+"sp": "trauma",
+"t": "Thoraxtraume: hæmothorax og flail chest",
+"s": "Stump eller penetrerende thoraxskade med hypoksi, smerter eller shock",
+"sev": "max",
+"k": [
+[
+"≥ 1500 ml",
+"primær drænmængde: torakotomi"
+],
+[
+"≥ 200 ml/h",
+"i 2-4 timer: kirurgi"
+],
+[
+"≥ 3 ribben",
+"≥ 2 steder: flail chest"
+]
+],
+"ask": [
+"eFAST før røntgen",
+"Røntgen af thorax, derefter CT med kontrast hvis stabil",
+"EKG og troponin: contusio cordis",
+"Blodgas, forlig, INR"
+],
+"pearl": "Ved flail chest skyldes hypoksien kontusionen, ikke bevægelsen. Den topper efter 24-48 timer.",
+"steps": [
+{
+"h": "Trykpneumothorax: hypotension, ophævet respirationslyd",
+"d": [],
+"n": "Finger- eller nåledekompression (14G, 8 cm) i 4.-5. interkostalrum, lige foran midtaksillærlinjen. Ikke røntgen først."
+},
+{
+"h": "Hæmothorax: drænér",
+"d": [
+"Lidocain 1 % · op til 20 ml lokalt, maks. 4,5 mg/kg",
+"Cefazolin · 2 g i.v. over 3-5 min, enkeltdosis"
+],
+"n": "Dræn 28-32 Fr, 4.-5. interkostalrum. Blod klar, før du åbner."
+},
+{
+"h": "Blødningsshock < 3 timer",
+"d": [
+"Tranexamsyre · 1 g i.v. i 100 ml NaCl over 10 min",
+"Derefter tranexamsyre · 1 g i.v. i 500 ml NaCl over 8 timer"
+],
+"n": "Blodprodukter, ikke litervis af krystalloid."
+},
+{
+"h": "Smertelindring, flail chest eller costafrakturer",
+"d": [
+"Paracetamol · 1 g i.v. over 15 min hver 6. time",
+"Morfin · 0,05-0,1 mg/kg langsomt i.v.",
+"Ketamin · 0,1-0,3 mg/kg i.v. over 15 min"
+],
+"n": "Bed tidligt om epidural-, paravertebral- eller serratusblokade."
+},
+{
+"h": "Hypoksi trods analgesi",
+"d": [],
+"n": "High-flow eller CPAP med drænet pneumothorax. Intubér ved udtrætning eller PaO₂ < 60 mmHg."
+}
+],
+"warn": [
+"Overtryksventilation med udrænet pneumothorax: trykpneumothorax",
+"Afklemning af drænet ved massiv hæmothorax",
+"Overhydrering ved lungekontusion",
+"At udskrive alder ≥ 65 med ≥ 3 costafrakturer"
+],
+"call": [
+"Massiv hæmothorax, tamponade eller bredt mediastinum → thoraxkirurg nu",
+"Flail chest eller ≥ 3 ribben ved alder ≥ 65 → intensiv"
+],
+"out": [
+"Røntgen efter dræn",
+"Drænmængde hver time",
+"Hoste og incitamentsspirometri"
+],
+"kw": [
+"ribbensbrud",
+"pleuradræn",
+"trykpneumothorax",
+"lungekontusion",
+"torakotomi"
+],
+"ref": "ATLS 11th ed. 2025, EAST, WTA"
+},
+{
+"id": "147",
+"sp": "trauma",
+"t": "Abdominaltraume",
+"s": "Stump eller penetrerende abdominalskade",
+"sev": "max",
+"k": [
+[
+"FAST +",
+"plus shock: laparotomi"
+],
+[
+"CT",
+"kun hvis hæmodynamisk stabil"
+],
+[
+"Selemærke",
+"mistænk tarmlæsion"
+]
+],
+"ask": [
+"FAST, gentag hvis patienten ændrer sig",
+"CT med i.v. kontrast hvis stabil",
+"Hæmatologi, laktat, lipase, levertal, forlig",
+"Urinstix og hCG"
+],
+"pearl": "Negativ FAST udelukker ikke tarmlæsion, retroperitoneal skade eller tidlig organlæsion.",
+"steps": [
+{
+"h": "Ustabil: shock",
+"d": [
+"Tranexamsyre · 1 g i.v. i 100 ml NaCl over 10 min",
+"Derefter tranexamsyre · 1 g i.v. i 500 ml NaCl over 8 timer"
+],
+"n": "Massiv transfusion 1:1:1. SBT 80-90 mmHg uden hovedtraume."
+},
+{
+"h": "Ustabil og FAST-positiv",
+"d": [],
+"n": "Operationsstuen. Ingen CT, ingen flere undersøgelser."
+},
+{
+"h": "Ustabil og FAST-negativ",
+"d": [],
+"n": "Led i thorax, bækken, rørknogler. Gentag FAST efter få minutter."
+},
+{
+"h": "Penetrerende eller mistanke om perforation",
+"d": [
+"Ceftriaxon · 2 g i.v. over 30 min",
+"Metronidazol · 500 mg i.v. over 30 min"
+],
+"n": "Før incision. Stop 24 timer efter operationen."
+},
+{
+"h": "Stabil organlæsion",
+"d": [
+"Morfin · 0,05-0,1 mg/kg langsomt i.v."
+],
+"n": "Indlæg, seriel undersøgelse, hæmoglobin hver 6. time. Kontrastekstravasation: embolisering."
+}
+],
+"warn": [
+"At fjerne et fremmedlegeme, der sidder fast, uden for operationsstuen",
+"Normal første hæmoglobin tolket som ingen blødning",
+"At tilbageholde analgetika for ikke at sløre undersøgelsen",
+"At udskrive selemærke efter én normal CT uden observation"
+],
+"call": [
+"Peritonitis, evisceration eller skud gennem peritoneum → laparotomi",
+"Shock uden kirurg → overflyt nu med blod løbende"
+],
+"out": [
+"Seriel abdominal undersøgelse",
+"Hæmoglobin og laktat gentaget",
+"Tetanus opdateret",
+"Urinens farve tjekket"
+],
+"kw": [
+"miltruptur",
+"leverlæsion",
+"knivstik",
+"skudsår",
+"hæmoperitoneum"
+],
+"ref": "ATLS 11th ed. 2025, WSES, EAST"
+},
+{
+"id": "148",
+"sp": "trauma",
+"t": "Ustabil bækkenfraktur",
+"s": "Højenergitraume, bækkensmerter og shock",
+"sev": "max",
+"k": [
+[
+"Trochantere",
+"bækkenslyngens niveau, ikke cristae"
+],
+[
+"Flere liter",
+"kan gemme sig retroperitonealt"
+],
+[
+"1 undersøgelse",
+"fjedr aldrig bækkenet"
+]
+],
+"ask": [
+"Røntgen af bækken på traumestuen",
+"FAST: også abdominal blødning?",
+"Blodgas, INR, fibrinogen, forlig",
+"Perineum, rectum, vagina, meatus: blod?"
+],
+"pearl": "Luk bækkenet på mistanke, før røntgen. Bækkenslyngen er det første hæmostatiske middel.",
+"steps": [
+{
+"h": "Luk det",
+"d": [],
+"n": "Bækkenslynge eller lagen over trochanter major, knæ samlet, fødder indadroteret."
+},
+{
+"h": "Blødning < 3 timer",
+"d": [
+"Tranexamsyre · 1 g i.v. i 100 ml NaCl over 10 min",
+"Derefter tranexamsyre · 1 g i.v. i 500 ml NaCl over 8 timer",
+"Calciumgluconat 10 % · 30 ml i.v. over 10 min"
+],
+"n": "Massiv transfusion 1:1:1. SBT 80-90 mmHg uden hovedtraume."
+},
+{
+"h": "FAST-positiv og ustabil",
+"d": [],
+"n": "Laparotomi med præperitoneal pakning og ekstern fiksation."
+},
+{
+"h": "FAST-negativ og ustabil",
+"d": [],
+"n": "Præperitoneal pakning eller embolisering, det hurtigste af de to."
+},
+{
+"h": "Åben fraktur: perinealt, rektalt eller vaginalt sår",
+"d": [
+"Ceftriaxon · 2 g i.v. over 30 min",
+"Metronidazol · 500 mg i.v. over 30 min"
+],
+"n": "Tetanus. Tidligt kirurgisk tilsyn."
+},
+{
+"h": "Smerter",
+"d": [
+"Ketamin · 0,1-0,3 mg/kg i.v. over 15 min",
+"Fentanyl · 0,5-1 mcg/kg langsomt i.v."
+]
+}
+],
+"warn": [
+"Bækkenslynge over cristae: lukker ikke",
+"Gentagen kompression af bækkenet: river koaglet løs",
+"Blærekateter ved blod i meatus: uretrografi først",
+"Log roll, før slyngen sidder på"
+],
+"call": [
+"Ethvert ustabilt bækken → ortopædkirurg, kirurg og interventionsradiolog samtidig",
+"Ingen angiografi eller pakning → overflyt med slynge på"
+],
+"out": [
+"Distale pulse og sensibilitet",
+"Hud under slyngen; fjernes inden for 24 timer",
+"Laktat og hæmoglobin gentaget",
+"Vaginal og rektal undersøgelse noteret"
+],
+"kw": [
+"bækkenring",
+"open book-fraktur",
+"bækkenslynge",
+"retroperitonealt hæmatom"
+],
+"ref": "ATLS 11th ed. 2025, WSES 2017"
+},
+{
+"id": "149",
+"sp": "trauma",
+"t": "Skade på columna cervicalis",
+"s": "Halstraume med smerter, udfald eller påvirket bevidsthed",
+"sev": "high",
+"k": [
+[
+"NEXUS 0/5",
+"ingen billeder hvis < 65 år"
+],
+[
+"CT",
+"førstevalg, ikke røntgen"
+],
+[
+"C3-C5",
+"diafragma i fare"
+]
+],
+"ask": [
+"CT af columna cervicalis ved et NEXUS-kriterium eller alder ≥ 65",
+"Motorisk niveau, sensorisk niveau, perianal sensibilitet",
+"Vitalkapacitet og CO₂ ved udfald",
+"MR ved udfald, eller hvis CT ikke forklarer det"
+],
+"pearl": "Hypotension med bradykardi og varm hud tyder på neurogent shock, men udeluk blødning først.",
+"steps": [
+{
+"h": "NEXUS, alle fem negative",
+"d": [],
+"n": "Midtlinjeømhed, fokale udfald, påvirket vågenhed, intoksikation, smertefuld distraherende skade. Ingen til stede og < 65 år: frikend klinisk."
+},
+{
+"h": "Begræns bevægelse",
+"d": [],
+"n": "Halskrave, blokke, manuel in-line stabilisering. Af spineboardet hurtigst muligt."
+},
+{
+"h": "Luftvej",
+"d": [
+"Ketamin · 1-2 mg/kg i.v.",
+"Rocuronium · 1,2 mg/kg i.v."
+],
+"n": "Intubér ved komplet læsion over C5, vitalkapacitet < 15 ml/kg eller stigende CO₂. Videolaryngoskop."
+},
+{
+"h": "Neurogent shock",
+"d": [
+"Noradrenalin · 0,05-0,5 mcg/kg/min i.v.",
+"Atropin · 1 mg i.v. hver 3.-5. min, maks. 3 mg"
+],
+"n": "Væske 500-1000 ml først. MAP ≥ 75-80 mmHg i 3-7 dage, maks. 90-95. Noradrenalin: 8 mg i 250 ml glukose 5 % (32 mcg/ml)."
+},
+{
+"h": "Smerter",
+"d": [
+"Paracetamol · 1 g i.v. over 15 min hver 6. time",
+"Morfin · 0,05-0,1 mg/kg langsomt i.v."
+]
+}
+],
+"warn": [
+"At tilskrive shock rygmarven uden at udelukke blødning",
+"At tvinge en halskrave på ved ankyloserende spondylitis: bevar patientens stilling",
+"Højdosis methylprednisolon: ikke rutine",
+"Røntgen alene til frikendelse af en voksen"
+],
+"call": [
+"Fraktur, luksation eller udfald → rygkirurg nu; dekompression helst < 24 timer",
+"Niveau C5 eller højere → intensiv"
+],
+"out": [
+"Neurologisk undersøgelse gentaget med klokkeslæt",
+"Blærekateter ved udfald",
+"Trykpunkter beskyttet",
+"Resten af columna billeddiagnosticeret"
+],
+"kw": [
+"brækket nakke",
+"tetraplegi",
+"halskrave",
+"neurogent shock",
+"NEXUS"
+],
+"ref": "NEXUS, Canadian C-Spine Rule, AO Spine 2024"
+},
+{
+"id": "150",
+"sp": "trauma",
+"t": "Åben fraktur",
+"s": "Fraktur med forbindelse til et sår",
+"sev": "high",
+"k": [
+[
+"< 1 time",
+"første dosis antibiotika"
+],
+[
+"< 24 timer",
+"kirurgisk debridement"
+],
+[
+"2 g i.v.",
+"cefazolin; 3 g hvis ≥ 120 kg"
+]
+],
+"ask": [
+"Pulse, sensibilitet og bevægelse før og efter reponering",
+"Røntgen i to planer inkl. begge led",
+"Fotografér såret, dæk det derefter",
+"CT-angiografi ved abnorm puls efter reponering"
+],
+"pearl": "Et lille sår over en fraktur er en åben fraktur, indtil kirurgen beviser andet.",
+"steps": [
+{
+"h": "Antibiotika nu",
+"d": [
+"Cefazolin · 2 g i.v. over 3-5 min hver 8. time"
+],
+"n": "Svær penicillin- eller cefalosporinallergi: clindamycin 900 mg i.v. over 30 min hver 8. time."
+},
+{
+"h": "Stort, knust eller meget snavset: Gustilo III",
+"d": [
+"Ceftriaxon · 2 g i.v. over 30 min hver 24. time i stedet for cefazolin",
+"eller tillæg Gentamicin · 5 mg/kg i.v. i 100 ml NaCl over 30-60 min hver 24. time"
+],
+"n": "Undgå gentamicin ved shock eller nyresvigt."
+},
+{
+"h": "Jord, landbrug eller fæces",
+"d": [
+"Tillæg Metronidazol · 500 mg i.v. over 30 min hver 8. time"
+],
+"n": "Dækker anaerobe inkl. Clostridium."
+},
+{
+"h": "Tetanus",
+"d": [
+"Tetanusvaccine · 0,5 ml i.m. hvis ≥ 5 år, < 3 doser eller ukendt",
+"Tetanusimmunglobulin · 250 IE i.m. hvis < 3 doser eller ukendt"
+],
+"n": "Forskellige injektionssteder."
+},
+{
+"h": "Smertelindre, reponér og dæk",
+"d": [
+"Ketamin · 0,1-0,3 mg/kg i.v. over 15 min"
+],
+"n": "Fjern groft snavs, saltvandsfugtet forbinding, ret op og læg skinne."
+}
+],
+"warn": [
+"At forsinke antibiotika pga. røntgen",
+"Sondering eller højtryksskylning i akutmodtagelsen",
+"At afdække såret gentagne gange",
+"At lukke såret i akutmodtagelsen"
+],
+"call": [
+"Alle → ortopædkirurg nu",
+"Ingen puls efter reponering eller kompartmentsyndrom → operationsstuen straks"
+],
+"out": [
+"Puls noteret efter skinne",
+"Tidspunkt for antibiotika noteret",
+"Stop 24 timer efter lukning; type III maks. 72 timer"
+],
+"kw": [
+"kompliceret fraktur",
+"Gustilo",
+"blottet knogle",
+"tibia"
+],
+"ref": "ACS TQIP Orthopaedic Trauma, AAOS 2022, BOAST 4"
+},
+{
+"id": "151",
+"sp": "trauma",
+"t": "Hoftefraktur hos den ældre patient",
+"s": "Fald, lyskesmerter, forkortet og udadroteret ben",
+"sev": "high",
+"k": [
+[
+"< 24-48 timer",
+"operation"
+],
+[
+"Nerveblokade",
+"bedste analgesi, opioidbesparende"
+],
+[
+"2-10%",
+"skjult på første røntgen"
+]
+],
+"ask": [
+"Røntgen af bækken AP og hofte lateralt; MR eller CT hvis negativ og kan ikke gå",
+"EKG, hæmatologi, elektrolytter, kreatinin, INR",
+"CK ved langt leje",
+"Hvorfor faldt patienten? Synkope, sepsis, apopleksi"
+],
+"pearl": "Hver time i sengen øger delirium, pneumoni og tryksår. Korrigér det hurtige; vent ikke på det perfekte.",
+"steps": [
+{
+"h": "Smerter ved ankomst",
+"d": [
+"Paracetamol · 1 g i.v. over 15 min hver 6.-8. time"
+],
+"n": "15 mg/kg hvis < 50 kg. Højst 3 g/døgn hos skrøbelige."
+},
+{
+"h": "Fascia iliaca- eller femoralisblokade",
+"d": [
+"Bupivacain 0,25 % · 30 ml (75 mg), maks. 2 mg/kg"
+],
+"n": "Ultralyd, aspirér for hver 5 ml. Under 40 kg reduceres volumen. Lipidemulsion 20 % klar."
+},
+{
+"h": "Fortsat smerter",
+"d": [
+"Morfin · 1-2 mg i.v. hver 5.-10. min, titreret"
+],
+"n": "Nyresvigt: fentanyl 12,5-25 mcg i.v."
+},
+{
+"h": "Væske",
+"d": [
+"Ringer-laktat · 250-500 ml i.v. over 1-2 timer"
+],
+"n": "Revurdér lungerne. Derefter efter indtag."
+},
+{
+"h": "Før operation",
+"d": [
+"Cefazolin · 2 g i.v. inden for 60 min før incision",
+"Enoxaparin · 40 mg s.c. hver 24. time"
+],
+"n": "Enoxaparin ≥ 12 timer før spinal. 30 mg hvis clearance < 30 ml/min."
+}
+],
+"warn": [
+"At sende en patient hjem, der ikke kan gå, med normalt røntgen",
+"NSAID til skrøbelige eller nyresyge",
+"At udsætte operationen for en ekko, der intet ændrer",
+"Benzodiazepiner mod uro: mere delirium"
+],
+"call": [
+"Alle → ortopædkirurg og geriater ved indlæggelsen",
+"I AK-behandling → plan for revertering eller timing med anæstesien i dag"
+],
+"out": [
+"Trykaflastende madras, hæle fri af sengen",
+"Deliriumscreening (4AT)",
+"Seneste indtag p.o. noteret"
+],
+"kw": [
+"brækket hofte",
+"collum femoris",
+"fald hos ældre",
+"fascia iliaca"
+],
+"ref": "AAOS 2021, NICE CG124"
+},
+{
+"id": "152",
+"sp": "trauma",
+"t": "Kompartmentsyndrom",
+"s": "Stærke ekstremitetssmerter efter fraktur, knusning, gips eller reperfusion",
+"sev": "max",
+"k": [
+[
+"≤ 30 mmHg",
+"diastolisk minus kompartmenttryk"
+],
+[
+"Passivt stræk",
+"smerter: tidligste tegn"
+],
+[
+"< 6 timer",
+"til fasciotomi"
+]
+],
+"ask": [
+"Klinisk diagnose: uforholdsmæssige smerter",
+"Kompartmenttryk hvis sederet eller ved tvivl",
+"CK, kalium, kreatinin, urin",
+"Tidspunkt for skade og debut"
+],
+"pearl": "Pulsen er til stede til meget sent. At vente på de fem P'er er at vente på nekrose.",
+"steps": [
+{
+"h": "Løsn alt",
+"d": [],
+"n": "Klip gips og polstring op helt ind til huden, fjern forbindinger. Ekstremiteten i hjertehøjde, ikke eleveret."
+},
+{
+"h": "Genopret perfusionen",
+"d": [
+"NaCl 0,9 % · 500 ml i.v. over 15-30 min"
+],
+"n": "Korrigér hypotension: den sænker perfusionstrykket. Ilt."
+},
+{
+"h": "Smerter",
+"d": [
+"Morfin · 0,05-0,1 mg/kg langsomt i.v."
+],
+"n": "Stigende opioidbehov er et tegn, ikke til besvær."
+},
+{
+"h": "Ikke bedre efter 30 min eller delta ≤ 30 mmHg",
+"d": [],
+"n": "Fasciotomi af alle kompartments. Delta = diastolisk tryk minus kompartmenttryk."
+},
+{
+"h": "CK > 5000 U/l eller mørk urin",
+"d": [
+"NaCl 0,9 % · 500-1000 ml/h i.v. initialt"
+],
+"n": "Mål for diurese 200-300 ml/h. Reducér ved manglende diurese."
+},
+{
+"h": "K⁺ ≥ 6,5 mEq/l eller EKG-forandringer",
+"d": [
+"Calciumgluconat 10 % · 30 ml i.v. over 5-10 min"
+],
+"n": "Behandl derefter som hyperkaliæmi."
+}
+],
+"warn": [
+"At udelukke det, fordi pulsen er til stede",
+"Nerveblokade uden at advare kirurgen: maskerer smerter",
+"Is eller elevation: mindre perfusion",
+"Et enkelt normalt tryk ved vedvarende symptomer"
+],
+"call": [
+"Mistanke alene → ortopæd- eller karkirurg ved sengen nu",
+"Ankomst efter > 24-48 timer → kirurgen afgør: fasciotomi kan skade"
+],
+"out": [
+"Smerter ved passivt stræk noteret hver time",
+"Sensibilitet i første tåmellemrum",
+"CK og K⁺ hver 6. time",
+"Fastende"
+],
+"kw": [
+"stram gips",
+"tibiafraktur",
+"knusningsskade",
+"fasciotomi",
+"rabdomyolyse"
+],
+"ref": "BOAST 2016, AAOS 2018"
+},
+{
+"id": "153",
+"sp": "trauma",
+"t": "Skulderluksation",
+"s": "Deform, smertefuld skulder efter fald eller kramper",
+"sev": "mod",
+"k": [
+[
+"95%",
+"er anteriore"
+],
+[
+"N. axillaris",
+"test før og efter"
+],
+[
+"Lightbulb sign",
+"posterior: kramper, strøm"
+]
+],
+"ask": [
+"Røntgen AP plus aksillær eller skapulær Y",
+"Sensibilitet over deltoideus, radialispuls",
+"Første gang? Tid siden skaden",
+"Collum humeri-fraktur?"
+],
+"pearl": "Den bedste teknik er den langsomme: afslappet patient, jævnt træk, ingen kraft.",
+"steps": [
+{
+"h": "Analgesi",
+"d": [
+"Lidocain 1 % · 20 ml (200 mg) intraartikulært, maks. 4,5 mg/kg"
+],
+"n": "Lateralt, 2 cm under acromion. Aspirér, injicér over 30 s, vent 15 min."
+},
+{
+"h": "Hvis det mislykkes: sedation",
+"d": [
+"Propofol · 0,5-1 mg/kg i.v. over 1-2 min, derefter 0,25-0,5 mg/kg",
+"eller Ketamin · 1 mg/kg i.v. over 1-2 min"
+],
+"n": "Lavere dosis til ældre. Monitorering, ilt, kapnografi, ekstra læge."
+},
+{
+"h": "Reponér anterior",
+"d": [],
+"n": "Udadrotation, Cunningham, skapulamanipulation eller traktion-modtraktion."
+},
+{
+"h": "Reponér posterior",
+"d": [],
+"n": "Med ortopædkirurg: aksialt træk og let udadrotation."
+},
+{
+"h": "Efter",
+"d": [
+"Ibuprofen · 400 mg p.o. hver 8. time",
+"Paracetamol · 1 g p.o. hver 6.-8. time, maks. 4 g/døgn"
+],
+"n": "Slynge 1-3 uger, derefter fysioterapi."
+}
+],
+"warn": [
+"Reponering ved collum humeri-fraktur: dislocerer den",
+"Hippokrates eller Kocher med kraft: fraktur, nerveskade",
+"At overse posterior luksation på AP alene",
+"At undlade at notere nerveundersøgelsen før reponering"
+],
+"call": [
+"Luksationsfraktur, > 3 uger eller 2 mislykkede forsøg → ortopædkirurg",
+"Ingen puls eller kold hånd → karkirurg nu"
+],
+"out": [
+"Røntgen efter reponering",
+"Sensibilitet over deltoideus og puls gentaget",
+"Helt vågen efter sedation",
+"Alder > 40: tjek rotatormanchetten om 1-2 uger"
+],
+"kw": [
+"skulder af led",
+"luksation",
+"kramper",
+"Hill-Sachs",
+"Bankart"
+],
+"ref": "ACEP procedural sedation 2014, BESS/BOA"
+},
+{
+"id": "154",
+"sp": "trauma",
+"t": "Sår: lukning, antibiotika og tetanus",
+"s": "Flænger og stiksår",
+"sev": "mod",
+"k": [
+[
+"Ingen antibiotika",
+"til simple rene sår"
+],
+[
+"≥ 5 år",
+"snavset sår: vaccinér"
+],
+[
+"250 IE i.m.",
+"tetanusimmunglobulin"
+]
+],
+"ask": [
+"Mekanisme, tidspunkt, fremmedlegeme, erhverv, dominant hånd",
+"Sensibilitet, sener og perfusion før bedøvelse",
+"Røntgen ved glas, metal eller over et led",
+"Tetanusdoser: hvor mange, hvornår"
+],
+"pearl": "Skylning forebygger flere infektioner end noget antibiotikum: 50-100 ml pr. cm. Vand fra hanen kan bruges.",
+"steps": [
+{
+"h": "Bedøv",
+"d": [
+"Lidocain 1 % · maks. 4,5 mg/kg (300 mg)",
+"Med adrenalin · maks. 7 mg/kg (500 mg)"
+],
+"n": "1 % = 10 mg/ml. Infiltrér langsomt gennem sårkanterne."
+},
+{
+"h": "Luk eller lad stå åbent",
+"d": [],
+"n": "Luk hvis rent og < 12-18 timer; ansigt op til 24 timer. Lad stå åbent ved infektion, devitaliseret væv eller dybt stiksår."
+},
+{
+"h": "Antibiotika JA",
+"d": [
+"Cefalexin · 500 mg p.o. hver 6. time i 3-5 dage"
+],
+"n": "Svær kontaminering, knusning, blottet sene, led eller brusk, immunsuppression. Bid: se kortet om bid. Ellers NEJ."
+},
+{
+"h": "Tetanus, rent mindre sår",
+"d": [
+"Tetanusvaccine · 0,5 ml i.m. hvis ≥ 10 år, < 3 doser eller ukendt"
+],
+"n": "Ingen immunglobulin."
+},
+{
+"h": "Tetanus, snavset eller dybt sår",
+"d": [
+"Tetanusvaccine · 0,5 ml i.m. hvis ≥ 5 år, < 3 doser eller ukendt",
+"Tetanusimmunglobulin · 250 IE i.m. hvis < 3 doser eller ukendt"
+],
+"n": "Et andet sted end vaccinen."
+}
+],
+"warn": [
+"At teste sensibilitet efter bedøvelse",
+"Overset glas: altid røntgen",
+"At suturere over et led uden at udelukke ledpenetration",
+"Antibiotika i stedet for skylning"
+],
+"call": [
+"Sene, nerve, led, kar, øjenlågsrand → kirurg",
+"Højtryksinjektionsskade, selv lille → håndkirurg nu"
+],
+"out": [
+"Funktion noteret",
+"Suturfjernelse: ansigt 5, skalp 7-10, truncus 10, ekstremiteter 10-14 dage",
+"Infektionstegn forklaret",
+"Vaccinationskort opdateret"
+],
+"kw": [
+"snitsår",
+"sting",
+"flænge",
+"stivkrampevaccine",
+"trådt på søm"
+],
+"ref": "CDC tetanus guidance, ACEP, WHO"
+},
+{
+"id": "155",
+"sp": "trauma",
+"t": "Dyre- og menneskebid",
+"s": "Enhver hudlæsion fra tænder",
+"sev": "mod",
+"k": [
+[
+"875/125 mg",
+"amoxicillin-clavulansyre"
+],
+[
+"20 IE/kg",
+"rabiesimmunglobulin"
+],
+[
+"15 min",
+"vask med vand og sæbe"
+]
+],
+"ask": [
+"Dyr, ejer, vaccination, provokeret eller ej",
+"Hånd, led eller sene involveret?",
+"Røntgen: håndbid, kattebid, tandfragmenter",
+"Tetanus, milt, immunsuppression, leversygdom"
+],
+"pearl": "En flækket kno efter et slagsmål er et menneskebid ind i leddet, indtil andet er bevist.",
+"steps": [
+{
+"h": "Vask",
+"d": [
+"Povidon-jod · lokalt efter vask"
+],
+"n": "15 min, skyl derefter. Fjern dødt væv."
+},
+{
+"h": "Lukke?",
+"d": [],
+"n": "Ansigt: ja, efter skylning. Hånd, stiksår, kat, menneske eller > 12 timer: lad stå åbent."
+},
+{
+"h": "Antibiotika JA: kat, menneske, hånd, ansigt, stiksår, sutureret, immunsupprimeret",
+"d": [
+"Amoxicillin-clavulansyre · 875/125 mg p.o. hver 12. time i 3-5 dage"
+],
+"n": "Allergi: doxycyclin 100 mg hver 12. time plus metronidazol 500 mg hver 8. time p.o. Overfladisk hundebid: NEJ."
+},
+{
+"h": "Allerede inficeret eller dybt i hånden",
+"d": [
+"Ampicillin-sulbactam · 3 g i.v. i 100 ml NaCl over 30 min hver 6. time"
+],
+"n": "Dyrkning og kirurgisk oprensning."
+},
+{
+"h": "Rabiesrisiko",
+"d": [
+"Rabiesvaccine · 1 dosis i.m. i deltoideus dag 0, 3, 7, 14",
+"Rabiesimmunglobulin · 20 IE/kg i og omkring såret"
+],
+"n": "Ekvint produkt: 40 IE/kg. Ikke efter dag 7 af vaccinen. Immunsupprimeret: også dag 28. Tidligere vaccineret: dag 0 og 3, ingen immunglobulin."
+},
+{
+"h": "Tetanus",
+"d": [
+"Tetanusvaccine · 0,5 ml i.m. hvis ≥ 5 år, < 3 doser eller ukendt"
+],
+"n": "< 3 doser eller ukendt: tillæg immunglobulin 250 IE i.m."
+}
+],
+"warn": [
+"Cefalexin alene: dækker ikke Pasteurella eller Eikenella",
+"Rabiesvaccine i ballen",
+"Flagermus: vaccinér også uden synligt sår",
+"Menneskebid: ikke at vurdere hepatitis B og hiv"
+],
+"call": [
+"Led, sene eller spredende håndinfektion → håndkirurg nu",
+"Feber eller shock efter hundebid, ingen milt → intensiv"
+],
+"out": [
+"Kontrol efter 24-48 timer",
+"Dyret observeres 10 dage, hvis hund eller kat",
+"Vaccinedatoer noteret"
+],
+"kw": [
+"hundebid",
+"kattebid",
+"slagsmålsbid",
+"rabies",
+"knytnæve"
+],
+"ref": "IDSA 2014, CDC rabies PEP, WHO 2018"
+},
+{
+"id": "156",
+"sp": "trauma",
+"t": "Svære forbrændinger",
+"s": "Anden- eller tredjegradsforbrænding ≥ 20 % af legemsoverfladen, eller luftvej",
+"sev": "max",
+"k": [
+[
+"2 ml/kg/%",
+"Ringer på 24 timer"
+],
+[
+"8 timer",
+"halvdelen, regnet fra forbrændingen"
+],
+[
+"0,5 ml/kg/h",
+"diuresemål"
+]
+],
+"ask": [
+"% forbrændt: nierreglen, uden førstegrads",
+"Tidspunkt for forbrændingen, vægt, lukket rum",
+"Blodgas med karboxyhæmoglobin, laktat",
+"CK, K⁺ og EKG ved strøm"
+],
+"pearl": "Formlen angiver kun starthastigheden. Diuresen bestemmer fra første time.",
+"steps": [
+{
+"h": "Luftvej og ilt",
+"d": [
+"Ilt · 100 % på maske med reservoir"
+],
+"n": "Hæshed, stridor, forbrændt mund eller dyb ansigtsforbrænding: intubér tidligt, tube ≥ 8 mm."
+},
+{
+"h": "Væske",
+"d": [
+"Ringer-laktat · 2 ml × kg × % forbrændt i.v. på 24 timer"
+],
+"n": "80 kg, 30 %: 4800 ml; 300 ml/h de første 8 timer. Højspænding: 4 ml."
+},
+{
+"h": "Justér hver time",
+"d": [],
+"n": "Diurese 0,5 ml/kg/h (75-100 ml/h ved strøm med mørk urin). Ændr hastighed med 20-25 %."
+},
+{
+"h": "Røg plus koma, shock eller laktat ≥ 8-10 mmol/l",
+"d": [
+"Hydroxocobalamin · 5 g i.v. i 200 ml NaCl over 15 min"
+],
+"n": "Cyanid. Kan gentages med 5 g."
+},
+{
+"h": "Smerter",
+"d": [
+"Morfin · 0,05-0,1 mg/kg langsomt i.v., titreret",
+"Ketamin · 0,1-0,3 mg/kg i.v. over 15 min"
+],
+"n": "Kun i.v., aldrig i.m."
+},
+{
+"h": "Sår",
+"d": [
+"Tetanusvaccine · 0,5 ml i.m. hvis ≥ 5 år, < 3 doser eller ukendt"
+],
+"n": "Køl 20 min med rindende vand inden for 3 timer, dæk derefter rent og tørt, hold patienten varm. < 3 doser eller ukendt: tillæg immunglobulin 250 IE i.m."
+}
+],
+"warn": [
+"Profylaktisk systemisk antibiotika: nej",
+"Is: gør forbrændingen dybere, hypotermi",
+"At medregne erytem: overhydrering",
+"Normal SpO₂ tolket som ingen kulilte"
+],
+"call": [
+"≥ 10 % delhud, enhver fuldhud, ansigt, hænder, genitalier, led, inhalation, strøm, ætsning → brandsårsafdeling",
+"Cirkulær uden puls eller med dårlig ventilation → escharotomi nu"
+],
+"out": [
+"Timediurese på kateter",
+"Ringe og tøj fjernet",
+"Distale pulse hver time"
+],
+"kw": [
+"brand",
+"skoldning",
+"Parkland",
+"røginhalation",
+"elektrisk forbrænding"
+],
+"ref": "American Burn Association 2023, ABLS, ATLS 11th ed. 2025"
+},
+{
+"id": "157",
+"sp": "trauma",
+"t": "Hedeslag",
+"s": "Kernetemperatur > 40 °C med påvirket bevidsthed",
+"sev": "max",
+"k": [
+[
+"> 40 °C",
+"rektalt, plus konfusion"
+],
+[
+"< 30 min",
+"til under 39 °C"
+],
+[
+"39 °C",
+"stop aktiv køling"
+]
+],
+"ask": [
+"Rektal eller øsofageal temperatur",
+"Blodsukker, Na⁺, K⁺, blodgas, laktat",
+"CK, kreatinin, levertal, INR",
+"EKG; CT eller lumbalpunktur ved manglende bedring"
+],
+"pearl": "Køl først, transportér og udred bagefter. Sved udelukker det ikke.",
+"steps": [
+{
+"h": "Luftvej, blodsukker, afklæd",
+"d": [
+"Hvis lavt: Glukose 50 % · 50 ml (25 g) i.v. over 3-5 min"
+],
+"n": "Intubér ved truet luftvej: rocuronium, ikke suxamethonium, hvis K⁺ eller CK kan være højt."
+},
+{
+"h": "Køl: ung, anstrengelsesudløst",
+"d": [],
+"n": "Nedsænkning i is- eller koldt vand til halsen, vandet holdes i bevægelse."
+},
+{
+"h": "Køl: ældre eller intet kar",
+"d": [],
+"n": "Spray lunkent vand plus ventilatorer, ispakninger på hals, i aksiller og lysker, våde lagner skiftes ofte."
+},
+{
+"h": "Væske",
+"d": [
+"Ringer-laktat eller NaCl · 500 ml i.v. over 15 min"
+],
+"n": "Gentag efter respons, normalt 1-2 l den første time. Mindre til ældre."
+},
+{
+"h": "Kulderystelser, agitation eller kramper",
+"d": [
+"Midazolam · 2-2,5 mg i.v. over 2 min, gentag hver 5. min",
+"Kramper: Lorazepam · 4 mg i.v. over 2 min"
+],
+"n": "Hold øje med respirationen."
+},
+{
+"h": "Ved 39 °C",
+"d": [],
+"n": "Stop, tør, monitorér: både for kraftig afkøling og ny stigning ses."
+}
+],
+"warn": [
+"Paracetamol, ASA eller NSAID: virkningsløst og toksisk her",
+"Dantrolen: anbefales ikke",
+"Aksil- eller øretermometer: undervurderer",
+"At antage hedeslag hos en febril patient: overvej sepsis, serotoninsyndrom"
+],
+"call": [
+"Alle → intensiv eller monitoreret seng",
+"Stigende INR, transaminaser, CK eller anuri → intensiv og tidlig overflytning"
+],
+"out": [
+"Kernetemperatur hver 5. min, derefter hver time",
+"CK, levertal og INR efter 12-24 timer",
+"Diurese > 0,5 ml/kg/h",
+"Medicinliste: antikolinergika, diuretika"
+],
+"kw": [
+"hypertermi",
+"kollaps i varmen",
+"hedebølge",
+"maraton",
+"anstrengelsesudløst"
+],
+"ref": "SCCM 2025, Wilderness Medical Society 2024"
+}
+]

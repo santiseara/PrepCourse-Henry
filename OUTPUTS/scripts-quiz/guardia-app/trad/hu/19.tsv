@@ -1,0 +1,662 @@
+9500	A neutrophilszámra várni
+9501	A genny hiánya és a tiszta röntgen nem zárja ki az infekciót
+9502	MASCC < 21, hypotonia, új oxigénigény → felvétel; sokk → ITO
+9503	Minden eset → onkológia vagy hematológia
+9504	Antibiotikumig eltelt idő felírva
+9505	Következő adag elrendelve
+9506	Alacsony kockázat: telefon, kórház 1 órán belül, kontroll 24 óra múlva
+9507	kemoterápia
+9508	neutropenia
+9509	leukaemia
+9510	Infektív endocarditis gyanúja
+9511	Láz billentyűbetegséggel, műbillentyűvel, eszközzel, iv. droghasználattal vagy új zörejjel
+9512	3 hemokultúra
+9513	antibiotikum előtt, ha stabil
+9514	Láz + stroke
+9515	Hosszú PR
+9516	aortagyöki tályog
+9517	Három pár hemokultúra külön vénákból
+9518	EKG: hasonlítsd össze a PR-t
+9519	Echokardiográfia: transthoracalis, majd transoesophagealis
+9520	Vérkép, CRP, kreatinin, vizelet
+9521	Műbillentyű dátuma, fogászati beavatkozás, injekció
+9522	Stabil: előbb hemokultúra, az antibiotikum megvárhatja a csapatot. Szeptikus vagy szívelégtelen: hemokultúra, majd azonnal kezeld.
+9523	Natív billentyű, vagy műbillentyű ≥ 12 hónap
+9524	S. aureus lefedése, ha akut vagy iv. droghasználó: ceftriaxon helyett flukloxacillin 2 g iv. 4 óránként + gentamicin 3 mg/kg iv. naponta.
+9525	Műbillentyű < 12 hónap vagy egészségügyi ellátással összefüggő
+9526	Vankomicin · 15 mg/kg iv. 12 óránként
+9527	Gentamicin · 3 mg/kg iv. naponta
+9528	Rifampicin · 300 mg po. vagy iv. 8 óránként
+9529	A rifampicint később, szakorvosi javaslatra kezdd.
+9530	Penicillinallergia, natív billentyű
+9531	Ez korai műtétet jelent.
+9532	Stroke
+9533	CT-angiográfia. Lízis tilos; mérlegelj thrombectomiát.
+9534	Po. antibiotikum billentyűs beteg tisztázatlan lázára: steril tenyésztés
+9535	Antikoagulálás elkezdése
+9536	A negatív transthoracalis echo nem zárja ki
+9537	Szívelégtelenség, AV-blokk, tályog, embolia vagy műbillentyű → szívsebészet és ITO
+9538	Minden eset → felvétel, endocarditis-munkacsoport
+9539	Hemokultúrák felcímkézve idővel és hellyel
+9540	EKG naponta
+9541	Kreatinin és gyógyszerszintek
+9542	endocarditis
+9543	szívzörej
+9544	műbillentyű
+9545	embolia
+9546	ismeretlen eredetű láz
+9547	Szeptikus arthritis
+9548	Akut, meleg, duzzadt ízület mozgáskieséssel
+9549	Előbb punctio
+9550	utána antibiotikum
+9551	> 50.000/mm³
+9552	fehérvérsejt: gyanús
+9553	Az órák számítanak
+9554	a porcnak
+9555	Ízületi folyadék: Gram, tenyésztés, sejtszám, kristályok
+9556	Vérkép, CRP, kreatinin, húgysav
+9557	Röntgen; csípőnél ultrahang
+9558	Szexuális anamnézis: torok-, húgycső-, cervix-, rectum-minta
+9559	A kristály nem zárja ki az infekciót: köszvény és sepsis egy ízületben is lehet.
+9560	Punkció ép, tiszta bőrön át
+9561	1%-os lidokain · 2-5 ml csak a bőrbe
+9562	Az antikoaguláns nem akadály.
+9563	Gram-pozitív, vagy nem látszik semmi
+9564	≤ 1 g/óra. Alacsony MRSA-előfordulás: cefazolin 2 g iv. 8 óránként vagy flukloxacillin 2 g iv. 6 óránként.
+9565	Idős, immunszupprimált vagy Gram-negatív
+9566	Pseudomonas-kockázat: helyette cefepim 2 g iv. 8 óránként.
+9567	Fiatal, ínérintettség és pustulák: gonococcus
+9568	Ceftriaxon · 1 g iv. naponta
+9569	Doxiciklin · 100 mg po. 12 óránként, 7 nap
+9570	Doxiciklin, ha a chlamydia nincs kizárva.
+9571	Drenáld az ízületet
+9572	Ortopédia: ismételt punctio, arthroscopia vagy feltárás. Csípő: műtő.
+9573	Morfin · 2-4 mg iv., titráld
+9574	Antibiotikum punctio előtt stabil betegnél
+9575	Az alacsony sejtszám nem zárja ki
+9576	Protézises ízület: ne pungáld az SBO-n, hívd az ortopédiát
+9577	Minden eset → azonnal ortopédia, felvétel
+9578	Sepsis → ne késleltesd az antibiotikumot, ITO
+9579	Folyadék a laborban, kristályvizsgálat kérve
+9580	Ízület sínezve
+9581	meleg ízület
+9582	térdduzzanat
+9583	köszvény
+9584	ízületi gyulladás
+9585	gonococcus
+9586	Influenza és COVID-19 veszélyeztetett felnőttnél
+9587	Vírusos légúti infekció életkori, betegség- vagy terhességi kockázattal
+9588	az influenzaszereknek a legjobb
+9589	≤ 5 nap
+9590	po. COVID-antivirális
+9591	SpO₂ < 94%
+9592	felvétel és kezelés
+9593	SpO₂ nyugalomban és járáskor
+9594	Influenza- és SARS-CoV-2-teszt
+9595	Kreatinin/eGFR
+9596	Minden szedett gyógyszer: ritonavir-interakciók
+9597	Mellkasröntgen hypoxia vagy szörcsölés esetén
+9598	Magas kockázat vagy kórházi beteg: oszeltamivir már gyanúra, 48 óra után is.
+9599	Oszeltamivir · 75 mg po. 12 óránként, 5 nap
+9600	CrCl 31-60: 30 mg 12 óránként. CrCl 11-30: 30 mg naponta.
+9601	Influenza, ambuláns, egyszeri adag
+9602	Baloxavir · 40 mg po.; 80 mg, ha ≥ 80 kg
+9603	Terhességben ne. Kerüld tejtermékkel vagy antaciddal.
+9604	COVID-19, magas kockázat, nem hypoxiás, ≤ 5 nap
+9605	Nirmatrelvir/ritonavir · 300/100 mg po. 12 óránként, 5 nap
+9606	eGFR 30-59: 150/100 mg 12 óránként. eGFR < 30: 300/100 mg egyszer az 1. napon, majd 150/100 mg naponta 4 napig.
+9607	Interakció miatt nem adható, ≤ 7 nap
+9608	Remdesivir · 200 mg iv., majd 100 mg iv. naponta 2 napig
+9609	30-120 perc alatt.
+9610	Oxigént igénylő COVID-19
+9611	Dexametazon · 6 mg po. vagy iv. naponta, legfeljebb 10 napig
+9612	Cél SpO₂ 92-96%.
+9613	Dexametazon hypoxia nélküli COVID-19-ben: árt
+9614	Nirmatrelvir/ritonavir szimvasztatinnal, amiodaronnal, rivaroxabánnal, takrolimusszal: ellenőrizz minden szert
+9615	Antibiotikum bakteriális pneumonia jele nélkül
+9616	Javulás után újabb láz: staphylococcus-pneumonia
+9617	SpO₂ < 94%, légzésszám > 24, zavartság → felvétel
+9618	Növekvő oxigénigény → ITO
+9619	Járás közbeni SpO₂ dokumentálva
+9620	Adag a vesefunkcióhoz igazítva
+9621	Jöjjön vissza légszomj, mellkasi fájdalom, zavartság esetén
+9622	influenza
+9623	COVID
+9624	oszeltamivir
+9625	Paxlovid
+9626	Malária bármely szervelégtelenséggel vagy parasitaemia > 10% (nem immunisnál ≥ 5%)
+9627	2,4 mg/kg
+9628	artezunát iv.
+9629	0, 12, 24 óra
+9630	az első három adag
+9631	ellenőrizd most
+9632	Vastagcsepp és vékony kenet parasitaemia %-kal, gyorsteszt
+9633	Vércukor, vérgáz, laktát
+9634	Vérkép, kreatinin, bilirubin
+9635	Terhességi teszt, G6PD, testsúly, meglátogatott országok
+9636	Trópusi utazás után minden láz malária, amíg 48-72 óra alatt három kenet nem negatív.
+9637	Késlekedés nélkül
+9638	Artezunát · 2,4 mg/kg iv. 0, 12 és 24 órakor, majd naponta
+9639	Lassú bolus 1-2 perc alatt, frissen feloldva. Legalább 24 óra, maximum 7 nap.
+9640	Nincs artezunát
+9641	Artemeter · 3,2 mg/kg im., majd 1,6 mg/kg naponta
+9642	vagy kinin-dihidroklorid · 20 mg só/kg iv. 4 óra alatt, majd 10 mg só/kg 8 óránként
+9643	Kinin 5%-os glükózban, minden adag 4 óra alatt, EKG mellett. Friss kinin vagy meflokin után telítés tilos.
+9644	Majd glükózinfúzió.
+9645	Sokk vagy lehetséges sepsis
+9646	Parasitaemia ≤ 1% és eszik
+9647	Artemeter-lumefantrin · 80/480 mg po.
+9648	Kezdd 8-24 órával az utolsó artezunát után: 0 és 8 óra, majd naponta kétszer. 3 nap (WHO); falciparum 5 nap, 10 adag (CDC 2026).
+9649	A fajmeghatározásra várni az első adag előtt
+9650	Bőkezű folyadék: tüdőödéma
+9651	Kinin iv. lökésben: halálos hypotonia és hypoglykaemia
+9652	Minden eset → ITO és infektológia
+9653	Anuria vagy refrakter acidosis → dialízis
+9654	Vércukor 1-4 óránként
+9655	Parasitaemia 12 óránként
+9656	Hb hetente 4 hétig: késői haemolysis
+9657	Primakin vivax vagy ovale esetén, G6PD után
+9658	malária
+9659	utazás
+9660	falciparum
+9661	Afrika
+9662	Trismus, rigiditás és fájdalmas spasmusok tiszta tudattal
+9663	Klinikai
+9664	nincs igazoló teszt
+9665	500 NE im.
+9666	humán immunglobulin
+9667	a laryngospasmus öl
+9668	Seb vagy injekció, oltási anamnézis
+9669	Vérgáz, CK, kreatinin, K⁺
+9670	Kalcium: zárd ki a tetaniát
+9671	Antipszichotikum vagy metoklopramid? Dystonia. Sztrichnin?
+9672	Tiszta tudat, zajra vagy érintésre kiváltott spasmusok: tetanusz, nem epilepszia.
+9673	Csendes, sötét szoba; légút előkészítve
+9674	Korán intubálj, ha a spasmus érinti a légzést; tervezz tracheostomiát.
+9675	Semlegesítsd a toxint
+9676	Humán tetanusz-immunglobulin · 500 NE im., egyszeri adag
+9677	A seb ellátása előtt. Ha nincs: IVIG 200-400 mg/kg.
+9678	Csillapítsd a spasmusokat
+9679	Diazepám · 5-10 mg lassan iv., ismételd hatásig
+9680	vagy midazolám-infúzió, ITO-n titrálva
+9681	Nagy napi adagok szokásosak.
+9682	Vegetatív vihar vagy tartós spasmus
+9683	Magnézium-szulfát · 5 g iv. 20 perc alatt, majd 2-3 g/óra
+9684	Csökkentsd, ha kiesik a patellareflex, vagy veseelégtelenségben.
+9685	Szüntesd meg a forrást
+9686	Metronidazol · 500 mg iv. 6 óránként, 7-10 nap
+9687	Mindegyik 20-30 perc alatt. Majd széles debridement.
+9688	Oltsd be
+9689	Tetanuszoltás · 0,5 ml im.
+9690	Más helyre; a betegség nem ad immunitást.
+9691	Propranolol önmagában hypertoniára: hirtelen halál
+9692	Magnézium szedatívummal légúti háttér nélkül
+9693	Debridement az immunglobulin előtt
+9694	Trismus hazaadása fogászati problémaként
+9695	Elégtelen ventiláció → intubálj, relaxálj nem depolarizáló szerrel
+9696	Reflexek és légzésszám óránként
+9697	Vérnyomás folyamatosan
+9698	CK és K⁺ naponta
+9699	Oltási sorozat megtervezve
+9700	szájzár
+9701	izomgörcsök
+9702	opisthotonus
+9703	seb
+9704	HIV posztexpozíciós profilaxis
+9705	Lehetséges HIV-expozíció kevesebb mint 72 órája
+9706	azután nincs haszna
+9707	28 nap
+9708	teljes kúra
+9709	Első adag most
+9710	a laboreredmény előtt
+9711	Expozíció típusa és ideje
+9712	Forrás: státusz, vírusszám, kezelés
+9713	HIV antigén/antitest gyorsteszt
+9714	Kreatinin, májenzimek, hepatitis B és C
+9715	Terhességi teszt; syphilis, gonorrhoea, chlamydia, ha szexuális
+9716	Az első adagot a triázsban add, a papírmunka ráér.
+9717	Víz és szappan; szem vagy száj vízzel vagy sóoldattal
+9718	Ne nyomkodd, hipót ne.
+9719	Javallt?
+9720	Igen: anális, vaginális, tűszúrásos vagy nyálkahártya-kontaktus pozitív vagy ismeretlen, magas kockázatú forrás vérével vagy genitális váladékával. Nem: vizelet, nyál, ép bőr, vagy nem kimutatható vírusszámú szexuális forrás.
+9721	Preferált, 28 nap
+9722	Biktegravir/emtricitabin/tenofovir-alafenamid · 50/200/25 mg po. naponta
+9723	vagy dolutegravir · 50 mg po. naponta + tenofovir-dizoproxil/emtricitabin · 300/200 mg po. naponta (300 mg fumarát = 245 mg dizoproxil)
+9724	CrCl < 50: kerüld a teljes adag tenofovir-dizoproxilt. CrCl < 30: szakorvos.
+9725	Hepatitis B
+9726	Oltás · 1 felnőtt adag im.
+9727	Ha nem immunis. Pozitív forrásnál mellé hepatitis B immunglobulin 0,06 ml/kg im.
+9728	Szexuális erőszak
+9729	Ceftriaxon · 500 mg im.
+9730	Metronidazol · 500 mg po. 12 óránként, 7 nap
+9731	Plusz sürgősségi fogamzásgátlás.
+9732	Két szeres séma: hármat adj
+9733	Kalcium, vas, antacid egyszerre: gátolja a felszívódást
+9734	Hirtelen leállítás hepatitis B-ben: fellángolás
+9735	Terhesség, vesebetegség vagy rezisztens vírusú forrás → azonnal HIV-szakorvos
+9736	Első adag lenyelve
+9737	Teljes 28 nap kiadva
+9738	HIV-teszt 4-6 és 12 hét múlva
+9739	Utána ajánlj PrEP-et
+9740	tűszúrásos sérülés
+9741	szexuális erőszak
+9742	HIV
+9743	PEP
+9744	expozíció
+9745	kiszakadt óvszer
+9746	Felső GI-vérzés, nem varixos
+9747	Haematemesis vagy melaena portalis hypertonia gyanúja nélkül
+9748	Hb < 7 g/dl
+9749	transzfúzió
+9750	endoszkópia
+9751	0-1 pont
+9752	Glasgow-Blatchford: haza
+9753	Pulzus, vérnyomás, sokkindex
+9754	Vérkép, karbamid, kreatinin, véralvadás, laktát
+9755	Vércsoport és keresztpróba
+9756	EKG 50 felett vagy szívbetegnél
+9757	NSAID, aszpirin, antikoaguláns, májbetegség?
+9758	A korai hemoglobin masszív vérzésben is lehet normális. A pulzusnak és a laktátnak higgy.
+9759	Két vastag véna, éhgyomor
+9760	Balanszírozott krisztalloid · 500 ml iv., ha hypotoniás
+9761	Majd korán vér, nem liternyi folyadék.
+9762	Transzfúzió
+9763	Vörösvérsejt · cél Hb 7-9 g/dl
+9764	Szívbeteg: határ 8 g/dl. Elvérző: masszív transzfúzió.
+9765	Savgátlás
+9766	Pantoprazol · 80 mg iv. 5 perc alatt
+9767	Majd 8 mg/óra, vagy 40 mg iv. 12 óránként
+9768	80 mg 100 ml 0,9%-os NaCl-ban = 0,8 mg/ml, 10 ml/óra.
+9769	Ürítsd a gyomrot
+9770	Eritromicin · 250 mg iv. 20-30 perc alatt
+9771	30-120 perccel endoszkópia előtt. Nézd meg a QT-t.
+9772	Hagyd ki. Csak életveszélyben függeszd fel. Thrombocyta < 50.000/mm³ és vérzik: transzfúzió.
+9773	Endoszkópia reszuszcitáció után
+9774	24 órán belül; hamarabb, ha reszuszcitáció ellenére instabil.
+9775	Tranexámsav: nincs haszna, több thrombosis
+9776	Melaenás beteg hazaadása, mert a Hb normális
+9777	Endoszkópia halasztása INR < 2,5 miatt
+9778	A szekunder prevenciós aszpirin kihagyása 3-5 napnál tovább
+9779	Sokk, folytatódó haematemesis → ITO, azonnal endoszkópia, intubálj, ha a légút veszélyben
+9780	Sikertelen endoszkópia → intervenciós radiológia vagy sebészet
+9781	Korábbi aortagraft → CT-angiográfia, érsebészet
+9782	Hb 4-6 óránként
+9783	Keresztpróbált egységek elérhetők
+9784	Újravérzési terv leírva
+9785	H. pylori teszt kérve
+9786	melaena
+9787	vérhányás
+9788	fekély
+9789	fekete széklet
+9790	NSAID
+9791	Varixvérzés
+9792	Felső GI-vérzés ismert vagy gyanított cirrhosisban
+9793	Előbb gyógyszer
+9794	az endoszkópia előtt
+9795	≤ 12 óra
+9796	Hb 7-8 g/dl
+9797	ne lépd túl
+9798	Vérkép, véralvadás, kreatinin, Na⁺, bilirubin
+9799	Laktát, hemokultúra
+9800	Ascites? Diagnosztikus punctio
+9801	Tudatállapot, Child-Pugh-pontszám
+9802	Vazoaktív szer és antibiotikum már gyanúra: mindkettő csökkenti a halálozást.
+9803	Intubálj masszív haematemesisnél vagy aluszékonyságnál.
+9804	Restriktív transzfúzió
+9805	Cél 7-8. Krisztalloid 250-500 ml csak hypotoniában.
+9806	Vazoaktív szer, ezek egyike
+9807	Oktreotid · 50 mcg iv. bolus, majd 50 mcg/óra
+9808	vagy terlipresszin · 2 mg iv. 4 óránként (1 mg, ha < 50 kg)
+9809	vagy szomatosztatin · 250 mcg iv. bolus, majd 250 mcg/óra
+9810	2-5 nap. Oktreotid 500 mcg 250 ml-ben = 25 ml/óra.
+9811	Ceftriaxon · 1 g iv. 24 óránként, legfeljebb 7 napig
+9812	Endoszkópia előtt
+9813	30-120 perccel előtte. Nézd meg a QT-t.
+9814	Előzd meg az encephalopathiát
+9815	Laktulóz · 30 ml po. vagy szondán 6-8 óránként
+9816	Cél napi 2-3 lágy széklet.
+9817	Túltranszfundálás: emeli a portalis nyomást, újravérzik
+9818	Plazma az INR korrigálására: haszontalan, és volument ad
+9819	Terlipresszin SpO₂ < 90%, coronaria- vagy végtagischaemia esetén: ellenjavallt
+9820	Béta-blokkoló aktív vérzés alatt
+9821	Minden eset → ITO és endoszkópia
+9822	Nem uralható → ballon ≤ 24 óra vagy nyelőcsőstent, majd TIPS
+9823	Child-Pugh C 10-13, vagy B > 7 aktív vérzéssel → preemptív TIPS 72 órán belül
+9824	SpO₂, EKG és Na⁺ terlipresszin mellett
+9825	Béta-blokkoló tervezve a 2-5. nap után
+9826	májzsugor
+9827	varixok
+9828	portalis hypertonia
+9829	Alsó GI-vérzés
+9830	Friss vér vagy alvadék a végbélből
+9831	Sokkindex ≥ 1
+9832	CT-angiográfia most
+9833	Oakland ≤ 8
+9834	biztonsággal hazaadható
+9835	7-ből 1
+9836	esetben felső GI a forrás
+9837	Rectalis vizsgálat és anoscopia
+9838	Vérkép, kreatinin, véralvadás, laktát
+9839	NSAID, thrombocytagátló, antikoaguláns?
+9840	Piros vér hypotoniával: előbb gondolj felső GI-vérzésre, és keresd.
+9841	Korán vörösvérsejt
+9842	Majd CT-angiográfia vérzés közben, pozitív esetben embolisatio.
+9843	Szívbeteg: < 8 g/dl.
+9844	Felső forrás gyanúja
+9845	Előbb felső endoszkópia.
+9846	Hagyd ki. Életveszélyben: felfüggesztés az antikoaguláns-felfüggesztés protokoll szerint.
+9847	Stabil, felvett: colonoscopia
+9848	Polietilénglikol · 4 l po. 3-4 óra alatt
+9849	Nem sürgős: a felvétel alatt. Hányásveszély: szondán, emelt fejvéggel.
+9850	Oakland ≤ 8, a vérzés elállt
+9851	Haza; ambuláns colonoscopia 2 héten belül 50 felett vagy riasztó jeleknél.
+9852	Aranyérre fogni vizsgálat nélkül
+9853	Tranexámsav: nincs haszna
+9854	NSAID újraindítása diverticulumvérzés után
+9855	Aránytalan fájdalom és vér: ischaemia, CT most
+9856	Sokkindex ≥ 1 vagy > 4 egység → ITO és intervenciós radiológia
+9857	Aortagraft → érsebészet
+9858	Sikertelen embolisatio → sebészet
+9859	Hb 6 óránként
+9860	Székletek dokumentálva
+9861	Szekunder prevenciós aszpirin folytatva
+9862	Antikoaguláns újraindításának dátuma, általában a 7. napig
+9863	végbélvérzés
+9864	haematochezia
+9865	diverticulum
+9866	aranyér
+9867	colitis
+9868	Akut pancreatitis
+9869	Epigastrialis fájdalom, lipáz ≥ a normális 3-szorosa
+9870	2 a 3-ból
+9871	fájdalom, lipáz × 3, képalkotás
+9872	1,5 ml/kg/óra
+9873	folyadék, nem több
+9874	kezdjen enni
+9875	Lipáz (egyszer: ne ismételd)
+9876	Májenzimek, bilirubin, kalcium, triglicerid
+9877	Vérkép, karbamid, kreatinin, vérgáz laktáttal
+9878	Epeúti ultrahang
+9879	EKG; mellkasröntgen
+9880	A súlyosság 48 óra alatt dől el, nem a lipázértéken. Figyeld a karbamidot, a hematokritot és a légzést.
+9881	Mérsékelt folyadék
+9882	Ringer-laktát · 10 ml/kg iv. 2 óra alatt, ha exsiccált
+9883	Majd 1,5 ml/kg/óra iv.
+9884	Értékeld újra 12, 24, 48 óránál. Túltöltésnél állj le.
+9885	Paracetamol · 1 g iv. 6 óránként
+9886	Morfin · 2-4 mg iv. 5-10 percenként, titráld
+9887	Az opioid itt biztonságos.
+9888	Ondanszetron · 4 mg iv. 8 óránként
+9889	Korán táplálj
+9890	Zsírszegény szilárd étrend, ahogy tolerálja. A 3-5. napig nem megy: nasogastricus szonda, nem parenteralis.
+9891	Cholangitis
+9892	ERCP 24 órán belül.
+9893	Triglicerid > 1000 mg/dl (11,3 mmol/l)
+9894	Gyors hatású inzulin · 0,1 NE/kg/óra iv. + 5-10%-os glükóz
+9895	Hyperglykaemiában vagy súlyos esetben. K⁺ és vércukor óránként.
+9896	Agresszív hidrálás: légzési elégtelenség haszon nélkül
+9897	Profilaktikus antibiotikum, necrosisban sem
+9898	CT az 1. napon, ha egyértelmű a diagnózis
+9899	Elnézett inferior infarctus, perforált fekély, aneurysma
+9900	Szervelégtelenség > 48 óra, SpO₂ < 90%, sokk → ITO
+9901	Epekő → sebészet: cholecystectomia ugyanazon felvétel alatt
+9902	Karbamid, hematokrit, kreatinin 12-24 óra múlva
+9903	SpO₂ 4 óránként
+9904	Thrombosisprofilaxis elkezdve
+9905	gyomorszáji fájdalom
+9906	lipáz
+9907	Akut gastroenteritis exsiccosissal
+9908	Akut hasmenés és hányás folyadékvesztéssel
+9909	Előbb po.
+9910	ha nyel
+9911	Vér vagy láz
+9912	tenyésztés, loperamid nélkül
+9913	Kevés vizelet
+9914	közepes exsiccosis
+9915	Vitális paraméterek, testsúly
+9916	K⁺, Na⁺, kreatinin, ha közepes vagy idős
+9917	Széklettenyésztés/PCR vér, láz, > 7 nap vagy járvány esetén
+9918	Antibiotikum az elmúlt 3 hónapban? C. difficile
+9919	Hányás hasmenés nélkül: elzáródás, infarctus, ketoacidosis, terhesség?
+9920	Orális rehidráló oldat · 2-4 l 4 óra alatt, kis kortyokban
+9921	Majd 200-400 ml minden laza széklet után.
+9922	Ondanszetron · 4-8 mg po. vagy 4 mg iv. 2-5 perc alatt
+9923	20-30 perc múlva próbáld újra po.
+9924	Súlyos vagy sokk
+9925	Ringer-laktát · 30 ml/kg iv. 30 perc alatt
+9926	Majd 70 ml/kg 2,5 óra alatt
+9927	Kolera típusú vesztés. Idős vagy szívbeteg: 500 ml-es bolusok és újraértékelés.
+9928	Kálium-klorid · 20-40 mEq po.
+9929	Ha < 3,0: iv., ≤ 10 mEq/óra.
+9930	Vízszerű, láz és vér nélkül
+9931	Loperamid · 4 mg po., majd 2 mg minden széklet után
+9932	Maximum 16 mg/nap, 2 nap.
+9933	Dysenteria vagy súlyos utazói hasmenés
+9934	Azitromicin · 1 g po. egyszeri adag, vagy 500 mg naponta 3 napig
+9935	Antibiotikum vagy loperamid STEC (E. coli O157) gyanújánál: haemolyticus uraemiás szindróma
+9936	Idős beteg fájdalmát gastroenteritisnek címkézni: ischaemia
+9937	ACE-gátló, diuretikum, metformin, SGLT2 folytatása exsiccosisban
+9938	Sokk, kétszeres kreatinin, Na⁺ < 125 vagy nem tud inni → felvétel
+9939	Deszkakemény vagy nagyon fájdalmas has → sebész
+9940	≥ 500 ml-t ivott hányás nélkül
+9941	Vizelt
+9942	Jöjjön vissza vér, ájulás vagy 8 órás vizelethiány esetén
+9943	ételmérgezés
+9944	Clostridioides difficile infekció
+9945	≥ 3 laza széklet 24 óra alatt, pozitív C. difficile teszttel
+9946	≥ 15.000/mm³
+9947	fehérvérsejt: súlyos
+9948	> 1,5 mg/dl
+9949	kreatinin: súlyos
+9950	Ileus, sokk
+9951	fulmináns
+9952	Széklettoxin/PCR: csak formálatlan széklet, hashajtó nélkül
+9953	Vérkép, kreatinin, laktát, albumin
+9954	Hasi CT, ha puffadt vagy fájdalmas
+9955	Antibiotikum az elmúlt 3 hónapban, PPI
+9956	Nagyon magas fehérvérsejt antibiotikum mellett: gondolj C. difficilére, hasmenés nélkül is.
+9957	Ha lehet, állítsd le a kiváltó antibiotikumot
+9958	Vizsgáld felül a PPI-t.
+9959	Első epizód, súlyos vagy sem
+9960	Fidaxomicin · 200 mg po. 12 óránként, 10 nap
+9961	vagy vankomicin · 125 mg po. 6 óránként, 10 nap
+9962	Egyik sem elérhető, nem súlyos
+9963	Metronidazol · 500 mg po. 8 óránként, 10-14 nap
+9964	Fulmináns: hypotonia, ileus, megacolon
+9965	Vankomicin · 500 mg po. vagy szondán 6 óránként
+9966	Metronidazol · 500 mg iv. 8 óránként
+9967	Ileus: mellé vankomicin 500 mg 100 ml 0,9%-os NaCl-ban rectalisan 6 óránként.
+9968	Kiújulás
+9969	vagy vankomicin csökkenő adagban
+9970	Majd infektológia: mikrobiota-terápia.
+9971	Exsiccosis
+9972	Balanszírozott krisztalloid · 500-1000 ml iv.
+9973	Rendezd a K⁺-t és a Mg²⁺-t.
+9974	Vankomicin iv.: nem éri el a colont
+9975	Loperamid vagy opioid súlyos betegségben: megacolon
+9976	Az alkoholos gél nem öli el a spórát: szappan és víz
+9977	Kontrollteszt a gyógyulás igazolására
+9978	Fulmináns, laktát > 2,2 mmol/l vagy fehérvérsejt > 50.000 → ITO és sebész
+9979	Colon > 6 cm vagy peritonitis → azonnal sebész
+9980	Egyágyas szoba, kesztyű és köpeny
+9981	Székletszám és has naponta
+9982	Kreatinin 24 óra múlva
+9983	C. diff
+9984	antibiotikumok
+9985	megacolon
+9986	kórház
+9987	Spontán bakteriális peritonitis
+9988	Cirrhosis ascitesszel és bármilyen romlás
+9989	≥ 250/mm³
+9990	neutrophil az ascitesben
+9991	megelőzi a veseelégtelenséget
+9992	Mindenkit pungálj
+9993	akit ascitesszel vesznek fel
+9994	Paracentesis most: sejtszám, tenyésztés, albumin, fehérje
+9995	Folyadék hemokultúrás palackba az ágynál
+9996	Hemokultúra, kreatinin, Na⁺, bilirubin
+9997	Vérkép, véralvadás
+9998	Háromból egynek nincs láza vagy fájdalma. A zavartság vagy a magasabb kreatinin lehet az egyetlen jel.
+9999	Punctio antibiotikum előtt, egy órán belül
+10000	Magas INR vagy alacsony thrombocyta nem akadály; plazma nem kell.
+10001	Otthon szerzett
+10002	Ceftriaxon · 2 g iv. 24 óránként
+10003	vagy cefotaxim · 2 g iv. 8 óránként
+10004	5-7 nap.
+10005	Nosocomialis, friss antibiotikum vagy sokk
+10006	MRSA-kockázatnál mellé vankomicin 25-30 mg/kg iv.
+10007	20%-os albumin · 1,5 g/kg iv. 6 órán belül
+10008	3. nap: 1 g/kg iv.
+10009	70 kg: 105 g = 525 ml, majd 70 g. Lassan; figyeld a tüdőödémát.
+10010	Diuretikum, NSAID, ACE-gátló; béta-blokkoló szünet, ha a szisztolés < 90 Hgmm.
+10011	Utána: megelőzés
+10012	Ciprofloxacin · 500 mg po. naponta
+10013	Hosszú távon, hepatológus irányításával.
+10014	Elhagyni a punctiót, mert az INR 2,5
+10015	Aminoglikozid: veseelégtelenség
+10016	Több baktérium, glükóz < 50 mg/dl vagy fehérje > 1 g/dl: perforatio, CT
+10017	Sokk, emelkedő kreatinin, encephalopathia ≥ 3. fokozat → ITO
+10018	Secunder peritonitis gyanúja → sebész és CT
+10019	Első epizód → transzplantációs kivizsgálás
+10020	Ismételt punctio 48 óra múlva: neutrophil ≥ 25%-kal csökken
+10021	3. napi albumin elrendelve
+10022	Laktulóz encephalopathiában
+10023	hasvízkór
+10024	Hepaticus encephalopathia
+10025	Cirrhosis zavartsággal, asterixisszel vagy comával
+10026	Keresd a kiváltót
+10027	10-ből 9-nél van
+10028	2-3 széklet/nap
+10029	laktulóz célja
+10030	védd a légutat
+10031	Na⁺, K⁺, kreatinin, vérkép, véralvadás
+10032	Paracentesis, ha van ascites
+10033	Rectalis vizsgálat: vér, székrekedés
+10034	Koponya-CT első epizódnál, elesésnél, gócjelnél vagy ha nem javul
+10035	Az ammónia nem adja meg a diagnózist; normális értéknél keress más okot.
+10036	3-4. fokozat vagy hányás: fejvég emelve, mérlegelj intubálást.
+10037	Vérzés, infekció, székrekedés, szedatívum, diuretikum, alacsony K⁺ vagy Na⁺.
+10038	Laktulóz · 30 ml (20 g) po. 1-2 óránként az első székletig
+10039	Majd 15-30 ml 8-12 óránként
+10040	Nem tud nyelni
+10041	Laktulózbeöntés · 300 ml 700 ml vízben, bent tartva 30-60 percig
+10042	4-6 óránként ismételd. Vagy nasogastricus szondán.
+10043	Második epizód vagy lassú válasz
+10044	Mellé rifaximin · 550 mg po. 12 óránként
+10045	Vagy 400 mg 8 óránként, a helyi készítmény szerint.
+10046	Kálium-klorid · 40 mEq po.
+10047	K⁺, ha < 3,5. Tiamin alkoholnál vagy malnutritióban.
+10048	Benzodiazepin agitatióra: coma; ha veszélyes, haloperidol 0,5-1 mg QT-ellenőrzéssel
+10049	Túl sok laktulóz: exsiccosis, hypernatraemia, romlás
+10050	Fehérjemegszorítás: káros
+10051	Májra fogni: subduralis vérzés, hypoglykaemia, Wernicke, alkoholmegvonás
+10052	3-4. fokozat → ITO
+10053	24-48 óra alatt nem javul → koponya-CT és gondold újra
+10054	Visszatérő → hepatológia, transzplantáció
+10055	Székletek számolva
+10056	Orientáció és asterixis műszakonként
+10057	Na⁺ és K⁺ naponta
+10058	A család ismeri a laktulóz célját; nem vezethet
+10059	asterixis
+10060	ammónia
+10061	flapping tremor
+10062	Akut májelégtelenség
+10063	Icterus, INR ≥ 1,5 és encephalopathia korábbi cirrhosis nélkül
+10064	INR ≥ 1,5
+10065	plusz bármilyen zavartság
+10066	NAC korán
+10067	ismeretlen oknál is
+10068	Transzplantáció
+10069	hívd még ma
+10070	INR, vércukor, vérgáz laktáttal, ammónia
+10071	Májenzimek, bilirubin, kreatinin, foszfát
+10072	Paracetamolszint, toxikológia, terhességi teszt
+10073	Hepatitis A, B, E, HSV; autoantitestek, ceruloplazmin
+10074	A máj Doppler-ultrahangja
+10075	Az INR a prognózis: plazmát csak vérzésnél.
+10076	150 mg/kg iv. 1 óra alatt
+10077	Majd 50 mg/kg 4 óra alatt
+10078	Majd 100 mg/kg 16 óra alatt
+10079	200, 500 és 1000 ml 5%-os glükózban. Legfeljebb 110 kg-ra számolva. Az utolsó ütemet folytasd, amíg INR < 2.
+10080	Cél 140-180 mg/dl (7,8-10 mmol/l). Ellenőrizd óránként.
+10081	3-4. fokú encephalopathia: intubálj
+10082	3%-os NaCl · Na⁺ tartása 145-150 mEq/l között
+10083	Fejvég 30°, minimális ingerlés.
+10084	Tág pupilla, kóros tartás
+10085	20%-os mannit · 0,5-1 g/kg iv. 15-20 perc alatt
+10086	Ha az ozmolalitás < 320 mOsm/kg és van vizelet.
+10087	Majd hidrokortizon 50 mg 6 óránként, ha refrakter.
+10088	Ammónia > 150 mikromol/l vagy anuria
+10089	Korai folyamatos vesepótló kezelés.
+10090	Profilaktikus plazma: elfedi a prognózist
+10091	Szedatívum korai agitatióra
+10092	Elnézett hypoglykaemia: visszatér
+10093	Minden eset → ITO és transzplantációs centrum még ma
+10094	Paracetamol: pH < 7,3 folyadék után, vagy INR > 6,5 + kreatinin > 3,4 mg/dl (300 mikromol/l) + 3-4. fokozat → sürgős listázás
+10095	Vércukor és neurológiai vizsgálat óránként
+10096	INR, laktát 6 óránként
+10097	Foszfát, K⁺ pótolva
+10098	Áthelyezés a 3. fokozat előtt
+10099	paracetamol
+10100	gomba
+10101	coagulopathia
+10102	Súlyos alkoholos hepatitis
+10103	Friss icterus nagyivónál, diszkriminanciafüggvény ≥ 32
+10104	diszkriminanciafüggvény: súlyos
+10105	MELD > 20
+10106	mérlegelj prednizolont
+10107	7. nap
+10108	Lille-pontszám: leállítás vagy folytatás
+10109	Bilirubin, AST, ALT (AST/ALT > 1,5, mindkettő < 400)
+10110	INR/prothrombinidő, kreatinin, vérkép
+10111	Hemokultúra és vizelettenyésztés, mellkasröntgen, ascitespunctio
+10112	Ultrahang; hepatitis B, C, HIV
+10113	Utolsó ital és megvonási jelek
+10114	A láz és a magas fehérvérsejt magától a hepatitistől is lehet: szteroid előtt tenyésztés.
+10115	Diszkriminanciafüggvény
+10116	4,6 × (prothrombinidő − kontroll, mp-ben) + bilirubin mg/dl-ben.
+10117	Vitamin a glükóz előtt
+10118	Tiamin · 200-500 mg iv. naponta
+10119	Folsav · 1 mg po. naponta
+10120	Wernicke-jelek: 500 mg iv. 8 óránként.
+10121	Megvonás
+10122	Lorazepám · 1-2 mg po. vagy iv., CIWA-Ar-pontszám szerint
+10123	Előnyösebb a diazepámnál.
+10124	Súlyos és nincs ellenjavallat
+10125	Prednizolon · 40 mg po. naponta, 28 nap
+10126	vagy metilprednizolon · 32 mg iv. naponta
+10127	Állítsd le a 7. napon, ha Lille > 0,45. Hepatológussal.
+10128	A prednizolon mellé adható
+10129	Acetilcisztein · iv. 5 napig
+10130	Helyi protokoll szerint.
+10131	Táplálj
+10132	30-35 kcal/kg/nap és fehérje 1,2-1,5 g/kg/nap; szonda, ha keveset eszik.
+10133	Szteroid nem uralt infekcióban, aktív GI-vérzésben, kreatinin > 2,5 mg/dl vagy kezeletlen hepatitis B esetén
+10134	ALT > 400: keress más okot
+10135	NSAID, aminoglikozid, túl sok diuretikum: veseelégtelenség
+10136	Encephalopathia, vesekárosodás vagy MELD > 30 → ITO vagy májosztály
+10137	A 7. napon nincs válasz → korai transzplantáció vagy palliatív csapat
+10138	Kreatinin és Na⁺ naponta
+10139	Lille dátuma a lázlapon
+10140	Alkoholkezelés elkezdve hazaadás előtt
+10141	hepatitis
+10142	Maddrey
+10143	máj
+10144	Csillapíthatatlan hányás
+10145	Nem szűnő hányás: kezeld és keresd az okát
+10146	Előbb QT
+10147	a második szer előtt
+10148	Nem diagnózis
+10149	Alacsony K⁺, Mg²⁺
+10150	mindkettőt pótold
+10151	EKG: QT és ischaemia
+10152	Vércukor, keton, K⁺, Na⁺, kreatinin, vérgáz
+10153	Lipáz, májenzimek, kalcium
+10154	Has, sérvkapuk, fejfájás, gyógyszerek, kannabisz
+10155	Mielőtt gastroenteritist írsz, zárd ki az infarctust, ketoacidosist, elzáródást, terhességet, emelkedett koponyaűri nyomást és mérgezést.
+10156	Balanszírozott krisztalloid vagy 0,9%-os NaCl · 1 l iv. 1 óra alatt
+10157	Szív- vagy veseelégtelenségben lassabban.
+10158	15-30 perc múlva egyszer ismételhető. Po./szájban oldódó 4-8 mg.
+10159	Második vonal, más hatástani csoport
+10160	Metoklopramid · 10 mg iv. 15 perc alatt
+10161	Maximum 30 mg/nap. Bélelzáródásban vagy Parkinson-kórban ne.

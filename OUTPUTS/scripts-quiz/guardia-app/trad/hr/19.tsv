@@ -1,0 +1,662 @@
+9500	Čekati broj neutrofila
+9501	Bez gnoja i uz čist RTG infekcija nije isključena
+9502	MASCC < 21, hipotenzija, nova potreba za kisikom → prijem; šok → JIL
+9503	Svi slučajevi → onkolog ili hematolog
+9504	Upisano vrijeme do antibiotika
+9505	Propisana sljedeća doza
+9506	Nizak rizik: telefon, 1 h od bolnice, kontrola za 24 h
+9507	kemoterapija
+9508	neutropenija
+9509	leukemija
+9510	Sumnja na infektivni endokarditis
+9511	Vrućica uz bolest zaliska, protezu, uređaj, intravensku uporabu droga ili nov šum
+9512	3 kulture
+9513	prije antibiotika ako je stabilan
+9514	Vrućica + moždani udar
+9515	Dug PR
+9516	apsces korijena aorte
+9517	Tri seta hemokultura iz različitih vena
+9518	EKG: usporedi PR interval
+9519	UZV srca: transtorakalni, zatim transezofagijski
+9520	KKS, CRP, kreatinin, urin
+9521	Datum proteze, stomatološki zahvat, injiciranje
+9522	Stabilan: prvo kulture, antibiotik može pričekati tim. Septičan ili zatajuje: kulture, zatim odmah liječi.
+9523	Nativni zalistak, ili proteza ≥ 12 mjeseci
+9524	Pokrij S. aureus ako je akutno ili uz intravensku uporabu droga: umjesto ceftriaksona flukloksacilin 2 g i.v. svaka 4 h + gentamicin 3 mg/kg i.v. dnevno.
+9525	Proteza < 12 mjeseci ili bolnička infekcija
+9526	Vankomicin · 15 mg/kg i.v. svakih 12 h
+9527	Gentamicin · 3 mg/kg i.v. dnevno
+9528	Rifampicin · 300 mg p.o. ili i.v. svakih 8 h
+9529	Rifampicin uvedi kasnije, uz savjet specijalista.
+9530	Alergija na penicilin, nativni zalistak
+9531	To znači ranu operaciju.
+9532	Moždani udar
+9533	CT angiografija. Bez trombolize; razmotri trombektomiju.
+9534	Oralni antibiotik za nejasnu vrućicu kod bolesnika sa zaliskom: sterilne kulture
+9535	Uvesti antikoagulaciju
+9536	Negativan transtorakalni UZV srca ga ne isključuje
+9537	Srčano zatajenje, AV blok, apsces, embolije ili proteza → kardijalni kirurg i JIL
+9538	Svi slučajevi → prijem, tim za endokarditis
+9539	Kulture označene vremenom i mjestom
+9540	EKG dnevno
+9541	Kreatinin i koncentracije lijekova
+9542	endokarditis
+9543	šum na srcu
+9544	umjetni zalistak
+9545	embolija
+9546	vrućica nepoznatog uzroka
+9547	Septički artritis
+9548	Akutno topao, otečen zglob s gubitkom pokretljivosti
+9549	Prvo punktiraj
+9550	zatim antibiotik
+9551	> 50.000/mm³
+9552	leukociti: sumnjivo
+9553	Sati su važni
+9554	za hrskavicu
+9555	Punktat zgloba: Gram, kultura, broj stanica, kristali
+9556	KKS, CRP, kreatinin, urati
+9557	RTG; UZV za kuk
+9558	Spolna anamneza: ždrijelni, uretralni, cervikalni, rektalni bris
+9559	Kristali ne isključuju infekciju: giht i sepsa mogu dijeliti zglob.
+9560	Punktiraj kroz čistu kožu
+9561	Lidokain 1 % · 2-5 ml samo u kožu
+9562	Antikoagulansi nisu prepreka.
+9563	Gram-pozitivno, ili se ne vidi ništa
+9564	≤ 1 g/h. Područje s malo MRSA-e: cefazolin 2 g i.v. svakih 8 h ili flukloksacilin 2 g i.v. svakih 6 h.
+9565	Stariji, imunosuprimiran ili gram-negativno
+9566	Rizik od Pseudomonasa: umjesto toga cefepim 2 g i.v. svakih 8 h.
+9567	Mlad, tetive i pustule: gonokok
+9568	Ceftriakson · 1 g i.v. dnevno
+9569	Doksiciklin · 100 mg p.o. svakih 12 h, 7 dana
+9570	Doksiciklin ako klamidija nije isključena.
+9571	Dreniraj zglob
+9572	Ortoped: ponavljane punkcije, artroskopija ili otvoreno. Kuk: operacijska dvorana.
+9573	Morfin · 2-4 mg i.v., titriraj
+9574	Antibiotik prije punkcije kod stabilnog pacijenta
+9575	Nizak broj stanica ga ne isključuje
+9576	Umjetni zglob: ne punktiraj na hitnoj, zovi ortopeda
+9577	Svi slučajevi → odmah ortoped, prijem
+9578	Sepsa → ne odgađaj antibiotik, JIL
+9579	Punktat u laboratoriju, zatraženi kristali
+9580	Zglob imobiliziran
+9581	vruć zglob
+9582	otečeno koljeno
+9583	giht
+9584	artritis
+9585	gonokok
+9586	Influenca i COVID-19 kod rizičnih odraslih
+9587	Respiratorna virusna infekcija uz rizik zbog dobi, bolesti ili trudnoće
+9588	najbolje za lijekove protiv influence
+9589	≤ 5 dana
+9590	oralni antivirotik za COVID
+9591	SpO₂ < 94 %
+9592	prijem i liječenje
+9593	SpO₂ u mirovanju i pri hodu
+9594	Test na influencu i SARS-CoV-2
+9595	Kreatinin/eGFR
+9596	Svi trenutačni lijekovi: interakcije ritonavira
+9597	RTG srca i pluća kod hipoksije ili krepitacija
+9598	Visok rizik ili hospitaliziran: oseltamivir već na sumnju, i nakon 48 h.
+9599	Oseltamivir · 75 mg p.o. svakih 12 h, 5 dana
+9600	CrCl 31-60: 30 mg svakih 12 h. CrCl 11-30: 30 mg dnevno.
+9601	Influenca, ambulantno, jednokratno
+9602	Baloksavir · 40 mg p.o.; 80 mg ako ≥ 80 kg
+9603	Ne u trudnoći. Izbjegavaj uz mliječne proizvode ili antacide.
+9604	COVID-19 visokog rizika, bez hipoksije, ≤ 5 dana
+9605	Nirmatrelvir/ritonavir · 300/100 mg p.o. svakih 12 h, 5 dana
+9606	eGFR 30-59: 150/100 mg svakih 12 h. eGFR < 30: 300/100 mg jednom 1. dan, zatim 150/100 mg dnevno tijekom 4 dana.
+9607	Interakcija ga onemogućuje, ≤ 7 dana
+9608	Remdesivir · 200 mg i.v., zatim 100 mg i.v. dnevno tijekom 2 dana
+9609	Kroz 30-120 min.
+9610	COVID-19 s potrebom za kisikom
+9611	Deksametazon · 6 mg p.o. ili i.v. dnevno, do 10 dana
+9612	Ciljni SpO₂ 92-96 %.
+9613	Deksametazon kod COVID-19 bez hipoksije: šteti
+9614	Nirmatrelvir/ritonavir uz simvastatin, amiodaron, rivaroksaban, takrolimus: provjeri svaki lijek
+9615	Antibiotik bez znakova bakterijske pneumonije
+9616	Druga vrućica nakon poboljšanja: stafilokokna pneumonija
+9617	SpO₂ < 94 %, frekvencija disanja > 24, smetenost → prijem
+9618	Sve veća potreba za kisikom → JIL
+9619	Upisan SpO₂ pri hodu
+9620	Doza prilagođena bubregu
+9621	Povratak kod zaduhe, boli u prsima, smetenosti
+9622	gripa
+9623	COVID, korona
+9624	oseltamivir
+9625	Paxlovid
+9626	Malarija s bilo kojim zatajenjem organa ili parazitemijom > 10 % (≥ 5 % kod neimunih)
+9627	2,4 mg/kg
+9628	artesunat i.v.
+9629	0, 12, 24 h
+9630	prve tri doze
+9631	provjeri odmah
+9632	Gusta kap i razmaz s % parazitemije, brzi test
+9633	Glukoza, ABS, laktat
+9634	KKS, kreatinin, bilirubin
+9635	Test na trudnoću, G6PD, masa, posjećene zemlje
+9636	Svaka vrućica nakon puta u trope je malarija do tri negativna razmaza u 48-72 h.
+9637	Bez odgode
+9638	Artesunat · 2,4 mg/kg i.v. u 0, 12 i 24 h, zatim dnevno
+9639	Spori bolus kroz 1-2 min, svježe pripremljen. Najmanje 24 h, najdulje 7 dana.
+9640	Nema artesunata
+9641	Artemeter · 3,2 mg/kg i.m., zatim 1,6 mg/kg dnevno
+9642	ili kinin-dihidroklorid · 20 mg soli/kg i.v. kroz 4 h, zatim 10 mg soli/kg svakih 8 h
+9643	Kinin u glukozi 5 %, svaka doza kroz 4 h, uz EKG. Bez udarne doze ako je nedavno uzimao kinin ili meflokin.
+9644	Zatim infuzija glukoze.
+9645	Šok ili moguća sepsa
+9646	Parazitemija ≤ 1 % i jede
+9647	Artemeter-lumefantrin · 80/480 mg p.o.
+9648	Počni 8-24 h nakon zadnjeg artesunata: 0 i 8 h, zatim dvaput dnevno. 3 dana (WHO); falciparum 5 dana, 10 doza (CDC 2026).
+9649	Čekati vrstu prije prve doze
+9650	Obilna tekućina: plućni edem
+9651	Kinin i.v. bolus: smrtonosna hipotenzija i hipoglikemija
+9652	Svi slučajevi → JIL i infektolog
+9653	Anurija ili refraktorna acidoza → dijaliza
+9654	Glukoza svakih 1-4 h
+9655	Parazitemija svakih 12 h
+9656	Hb tjedno tijekom 4 tjedna: odgođena hemoliza
+9657	Primakin kod vivaxa ili ovale, nakon G6PD
+9658	malarija
+9659	putovanje
+9660	falciparum
+9661	Afrika
+9662	Trizmus, rigiditet i bolni spazmi uz bistru svijest
+9663	Klinička
+9664	nijedan test ga ne potvrđuje
+9665	500 IJ i.m.
+9666	humani imunoglobulin
+9667	laringospazam ubija
+9668	Rana ili injiciranje, podaci o cijepljenju
+9669	ABS, CK, kreatinin, K⁺
+9670	Kalcij: isključi tetaniju
+9671	Antipsihotik ili metoklopramid? Distonija. Strihnin?
+9672	Bistra svijest uz spazme na buku ili dodir: tetanus, ne epilepsija.
+9673	Tiha, mračna soba; dišni put spreman
+9674	Rano intubiraj ako spazmi ometaju disanje; planiraj traheotomiju.
+9675	Neutraliziraj toksin
+9676	Humani imunoglobulin protiv tetanusa · 500 IJ i.m., jednokratno
+9677	Prije obrade rane. Ako ga nema: IVIG 200-400 mg/kg.
+9678	Kontroliraj spazme
+9679	Diazepam · 5-10 mg sporo i.v., ponavljaj do učinka
+9680	ili midazolam infuzija, titrirana u JIL-u
+9681	Velike dnevne doze su uobičajene.
+9682	Autonomna oluja ili trajni spazmi
+9683	Magnezijev sulfat · 5 g i.v. kroz 20 min, zatim 2-3 g/h
+9684	Smanji ako se patelarni refleks ugasi ili kod bubrežnog zatajenja.
+9685	Uništi izvor
+9686	Metronidazol · 500 mg i.v. svakih 6 h, 7-10 dana
+9687	Svaka doza kroz 20-30 min. Zatim široki debridman.
+9688	Cijepi
+9689	Cjepivo protiv tetanusa · 0,5 ml i.m.
+9690	Na drugo mjesto; bolest ne ostavlja imunost.
+9691	Sam propranolol za hipertenziju: nagla smrt
+9692	Magnezij uz sedative bez pripreme dišnog puta
+9693	Debridman prije imunoglobulina
+9694	Otpustiti trizmus kao zubni problem
+9695	Nedostatna ventilacija → intubiraj, relaksiraj nedepolarizirajućim lijekom
+9696	Refleksi i frekvencija disanja svakih sat vremena
+9697	Kontinuirano mjerenje tlaka
+9698	CK i K⁺ dnevno
+9699	Planirana serija cijepljenja
+9700	ukočena čeljust
+9701	spazmi
+9702	opistotonus
+9703	rana
+9704	Postekspozicijska profilaksa HIV-a
+9705	Moguća izloženost HIV-u prije manje od 72 sata
+9706	nakon toga nema koristi
+9707	28 dana
+9708	puni ciklus
+9709	Prva doza odmah
+9710	prije laboratorijskih nalaza
+9711	Vrsta izloženosti i vrijeme
+9712	Izvor: status, virusno opterećenje, liječenje
+9713	Brzi test na HIV antigen/protutijela
+9714	Kreatinin, jetreni enzimi, hepatitis B i C
+9715	Test na trudnoću; sifilis, gonoreja, klamidija kod spolne izloženosti
+9716	Prvu dozu daj na trijaži, papiri poslije.
+9717	Voda i sapun; oči ili usta vodom ili fiziološkom
+9718	Bez istiskivanja, bez varikine.
+9719	Je li indicirano?
+9720	Da: analni, vaginalni, ubodni ili kontakt sluznice s krvlju ili genitalnim sekretom pozitivnog ili nepoznatog visokorizičnog izvora. Ne: urin, slina, čitava koža, ili spolni izvor s nemjerljivim virusom.
+9721	Preporučeno, 28 dana
+9722	Biktegravir/emtricitabin/tenofoviralafenamid · 50/200/25 mg p.o. dnevno
+9723	ili dolutegravir · 50 mg p.o. dnevno + tenofovirdizoproksil/emtricitabin · 300/200 mg p.o. dnevno (300 mg fumarata = 245 mg dizoproksila)
+9724	CrCl < 50: izbjegavaj punu dozu tenofovirdizoproksila. CrCl < 30: specijalist.
+9725	Hepatitis B
+9726	Cjepivo · 1 doza za odrasle i.m.
+9727	Ako nije imun. Dodaj imunoglobulin protiv hepatitisa B 0,06 ml/kg i.m. ako je izvor pozitivan.
+9728	Seksualno nasilje
+9729	Ceftriakson · 500 mg i.m.
+9730	Metronidazol · 500 mg p.o. svakih 12 h, 7 dana
+9731	Uz hitnu kontracepciju.
+9732	Režim s dva lijeka: daj tri
+9733	Kalcij, željezo, antacidi istodobno: sprječavaju apsorpciju
+9734	Naglo prekinuti kod hepatitisa B: egzacerbacija
+9735	Trudnoća, bolest bubrega ili izvor s rezistentnim virusom → odmah specijalist za HIV
+9736	Popijena prva doza
+9737	Izdano svih 28 dana
+9738	Test na HIV za 4-6 i 12 tjedana
+9739	Poslije ponudi PrEP
+9740	ubodni incident
+9741	silovanje
+9742	HIV
+9743	PEP
+9744	izloženost
+9745	puknuo kondom
+9746	Krvarenje iz gornjeg GI trakta, nevarikozno
+9747	Hematemeza ili melena bez sumnje na portalnu hipertenziju
+9748	Hb < 7 g/dL
+9749	transfuzija
+9750	endoskopija
+9751	Zbroj 0-1
+9752	Glasgow-Blatchford: kući
+9753	Puls, tlak, indeks šoka
+9754	KKS, ureja, kreatinin, koagulacija, laktat
+9755	Krvna grupa i križna proba
+9756	EKG ako je stariji od 50 ili srčani bolesnik
+9757	NSAR, ASK, antikoagulans, bolest jetre?
+9758	Rani hemoglobin može biti normalan kod masivnog krvarenja. Vjeruj pulsu i laktatu.
+9759	Dva široka venska puta, natašte
+9760	Balansirani kristaloid · 500 ml i.v. kod hipotenzije
+9761	Zatim rano krv, ne litre tekućine.
+9762	Transfundiraj
+9763	Eritrociti · ciljni Hb 7-9 g/dL
+9764	Srčana bolest: prag 8 g/dL. Iskrvarenje: masivna transfuzija.
+9765	Supresija kiseline
+9766	Pantoprazol · 80 mg i.v. kroz 5 min
+9767	Zatim 8 mg/h, ili 40 mg i.v. svakih 12 h
+9768	80 mg u 100 ml NaCl 0,9 % = 0,8 mg/ml, 10 ml/h.
+9769	Isprazni želudac
+9770	Eritromicin · 250 mg i.v. kroz 20-30 min
+9771	30-120 min prije endoskopije. Provjeri QT.
+9772	Obustavi. Reverzija samo ako je po život opasno. Trombociti < 50.000/mm³ i krvari: transfuzija.
+9773	Endoskopija nakon stabilizacije
+9774	Unutar 24 h; ranije ako je nestabilan unatoč reanimaciji.
+9775	Traneksamična kiselina: bez koristi, više tromboza
+9776	Otpustiti melenu jer je Hb normalan
+9777	Odgađati endoskopiju zbog INR-a < 2,5
+9778	Prekinuti ASK u sekundarnoj prevenciji dulje od 3-5 dana
+9779	Šok, hematemeza traje → JIL, odmah endoskopija, intubiraj ako je dišni put ugrožen
+9780	Endoskopija ne uspije → intervencijski radiolog ili kirurg
+9781	Raniji aortni graft → CT angiografija, vaskularni kirurg
+9782	Hb svakih 4-6 h
+9783	Dostupne križane doze
+9784	Upisan plan za ponovno krvarenje
+9785	Zatražen test na H. pylori
+9786	melena
+9787	hematemeza
+9788	ulkus, čir
+9789	crna stolica
+9790	NSAR
+9791	Krvarenje iz varikoziteta
+9792	Krvarenje iz gornjeg GI trakta kod poznate ili suspektne ciroze
+9793	Prvo lijek
+9794	prije endoskopije
+9795	≤ 12 h
+9796	Hb 7-8 g/dL
+9797	ne prelazi
+9798	KKS, koagulacija, kreatinin, Na⁺, bilirubin
+9799	Laktat, hemokulture
+9800	Ascites? Dijagnostička punkcija
+9801	Stanje svijesti, Child-Pugh zbroj
+9802	Vazoaktivni lijek i antibiotik već na sumnju: oba smanjuju smrtnost.
+9803	Intubiraj kod masivne hematemeze ili pospanosti.
+9804	Restriktivna transfuzija
+9805	Cilj 7-8. Kristaloid 250-500 ml samo kod hipotenzije.
+9806	Vazoaktivni lijek, jedan od ovih
+9807	Oktreotid · 50 mcg i.v. bolus, zatim 50 mcg/h
+9808	ili terlipresin · 2 mg i.v. svaka 4 h (1 mg ako < 50 kg)
+9809	ili somatostatin · 250 mcg i.v. bolus, zatim 250 mcg/h
+9810	2-5 dana. Oktreotid 500 mcg u 250 ml = 25 ml/h.
+9811	Ceftriakson · 1 g i.v. svakih 24 h, do 7 dana
+9812	Prije endoskopije
+9813	30-120 min prije. Provjeri QT.
+9814	Spriječi encefalopatiju
+9815	Laktuloza · 30 ml p.o. ili na sondu svakih 6-8 h
+9816	Cilj 2-3 meke stolice na dan.
+9817	Previše transfuzije: povisuje portalni tlak, ponovno krvari
+9818	Plazma za korekciju INR-a: beskorisna i dodaje volumen
+9819	Terlipresin uz SpO₂ < 90 %, koronarnu ili ishemiju udova: kontraindiciran
+9820	Beta-blokator tijekom aktivnog krvarenja
+9821	Svi slučajevi → JIL i endoskopija
+9822	Nekontrolirano → balon ≤ 24 h ili stent jednjaka, zatim TIPS
+9823	Child-Pugh C 10-13, ili B > 7 uz aktivno krvarenje → preventivni TIPS unutar 72 h
+9824	SpO₂, EKG i Na⁺ uz terlipresin
+9825	Beta-blokator planiran nakon 2.-5. dana
+9826	ciroza
+9827	varikoziteti
+9828	portalna hipertenzija
+9829	Krvarenje iz donjeg GI trakta
+9830	Svježa krv ili ugrušci na rektum
+9831	Indeks šoka ≥ 1
+9832	odmah CT angiografija
+9833	Oakland ≤ 8
+9834	sigurno za kući
+9835	1 od 7
+9836	izvor je gornji GI trakt
+9837	Digitorektalni pregled i anoskopija
+9838	KKS, kreatinin, koagulacija, laktat
+9839	NSAR, antiagregacijski lijek, antikoagulans?
+9840	Svježa krv uz hipotenziju: prvo pomisli na gornji GI trakt i traži ga.
+9841	Rano eritrociti
+9842	Zatim CT angiografija dok krvari, embolizacija ako je pozitivna.
+9843	Srčana bolest: < 8 g/dL.
+9844	Sumnja na gornji izvor
+9845	Prvo gornja endoskopija.
+9846	Obustavi. Po život opasno: reverzija prema protokolu za reverziju antikoagulansa.
+9847	Stabilan, hospitaliziran: kolonoskopija
+9848	Polietilenglikol · 4 L p.o. kroz 3-4 h
+9849	Nije hitno: tijekom hospitalizacije. Rizik od povraćanja: na sondu, povišeno uzglavlje.
+9850	Oakland ≤ 8, krvarenje stalo
+9851	Kući; ambulantna kolonoskopija unutar 2 tjedna ako je stariji od 50 ili uz alarmne znakove.
+9852	Okriviti hemoroide bez pregleda
+9853	Traneksamična kiselina: bez koristi
+9854	Vratiti NSAR nakon divertikularnog krvarenja
+9855	Nerazmjerna bol uz krv: ishemija, odmah CT
+9856	Indeks šoka ≥ 1 ili > 4 doze → JIL i intervencijski radiolog
+9857	Aortni graft → vaskularni kirurg
+9858	Embolizacija ne uspije → kirurg
+9859	Hb svakih 6 h
+9860	Stolice upisane
+9861	ASK u sekundarnoj prevenciji nastavljen
+9862	Datum povratka antikoagulansa, obično do 7. dana
+9863	krvarenje na rektum
+9864	hematohezija
+9865	divertikuli
+9866	hemoroidi
+9867	kolitis
+9868	Akutni pankreatitis
+9869	Epigastrična bol uz lipazu ≥ 3 puta iznad normale
+9870	2 od 3
+9871	bol, lipaza × 3, snimka
+9872	1,5 ml/kg/h
+9873	tekućine, ne više
+9874	počni jesti
+9875	Lipaza (jednom: ne ponavljaj)
+9876	Jetreni enzimi, bilirubin, kalcij, trigliceridi
+9877	KKS, ureja, kreatinin, ABS s laktatom
+9878	UZV žučnih putova
+9879	EKG; RTG srca i pluća
+9880	Težina se određuje u 48 h, ne prema lipazi. Prati ureju, hematokrit i disanje.
+9881	Tekućina, umjereno
+9882	Ringerov laktat · 10 ml/kg i.v. kroz 2 h ako je suh
+9883	Zatim 1,5 ml/kg/h i.v.
+9884	Ponovno procijeni za 12, 24, 48 h. Prekini kod preopterećenja.
+9885	Paracetamol · 1 g i.v. svakih 6 h
+9886	Morfin · 2-4 mg i.v. svakih 5-10 min, titriraj
+9887	Opioidi su ovdje sigurni.
+9888	Ondansetron · 4 mg i.v. svakih 8 h
+9889	Rano hrani
+9890	Kruta hrana s malo masti prema podnošljivosti. Nije moguće do 3.-5. dana: nazogastrična sonda, ne parenteralno.
+9891	Kolangitis
+9892	ERCP unutar 24 h.
+9893	Trigliceridi > 1000 mg/dL (11,3 mmol/L)
+9894	Brzodjelujući inzulin · 0,1 IJ/kg/h i.v. + glukoza 5-10 %
+9895	Kod hiperglikemije ili teškog oblika. K⁺ i glukoza svakih sat vremena.
+9896	Agresivna hidracija: respiratorno zatajenje bez koristi
+9897	Profilaktički antibiotici, i uz nekrozu
+9898	CT 1. dan ako je dijagnoza jasna
+9899	Previdjeti infarkt donje stijenke, perforirani ulkus, aneurizmu
+9900	Zatajenje organa > 48 h, SpO₂ < 90 %, šok → JIL
+9901	Žučni kamenci → kirurg: kolecistektomija u istoj hospitalizaciji
+9902	Ureja, hematokrit, kreatinin za 12-24 h
+9903	SpO₂ svaka 4 h
+9904	Uvedena tromboprofilaksa
+9905	epigastrična bol
+9906	lipaza
+9907	Akutni gastroenteritis s dehidracijom
+9908	Akutni proljev i povraćanje s gubitkom tekućine
+9909	Prvo na usta
+9910	ako guta
+9911	Krv ili vrućica
+9912	kultura, bez loperamida
+9913	Malo urina
+9914	umjerena dehidracija
+9915	Vitalni znakovi, masa
+9916	K⁺, Na⁺, kreatinin ako je umjereno ili stariji
+9917	Koprokultura/PCR kod krvi, vrućice, > 7 dana ili epidemije
+9918	Antibiotici u zadnja 3 mjeseca? C. difficile
+9919	Povraćanje bez proljeva: opstrukcija, infarkt, ketoacidoza, trudnoća?
+9920	Otopina za oralnu rehidraciju · 2-4 L kroz 4 h u malim gutljajima
+9921	Zatim 200-400 ml nakon svake rijetke stolice.
+9922	Ondansetron · 4-8 mg p.o. ili 4 mg i.v. kroz 2-5 min
+9923	Ponovno pokušaj na usta za 20-30 min.
+9924	Teško ili šok
+9925	Ringerov laktat · 30 ml/kg i.v. u 30 min
+9926	Zatim 70 ml/kg kroz 2,5 h
+9927	Gubitak kao kod kolere. Stariji ili srčani: bolusi od 500 ml i ponovna procjena.
+9928	Kalijev klorid · 20-40 mEq p.o.
+9929	Ako je < 3,0: i.v., ≤ 10 mEq/h.
+9930	Vodenast, bez vrućice i krvi
+9931	Loperamid · 4 mg p.o., zatim 2 mg nakon svake stolice
+9932	Maksimalno 16 mg/dan, 2 dana.
+9933	Dizenterija, ili teški putnički proljev
+9934	Azitromicin · 1 g p.o. jednokratno, ili 500 mg dnevno tijekom 3 dana
+9935	Antibiotici ili loperamid kod sumnje na STEC (E. coli O157): hemolitičko-uremijski sindrom
+9936	Bol kod starijih proglasiti gastroenteritisom: ishemija
+9937	Nastaviti ACE inhibitor, diuretik, metformin, SGLT2 dok je dehidriran
+9938	Šok, dvostruko veći kreatinin, Na⁺ < 125 ili ne može piti → prijem
+9939	Tvrd ili vrlo bolan trbuh → kirurg
+9940	Popio ≥ 500 ml bez povraćanja
+9941	Mokrio
+9942	Povratak kod krvi, nesvjestice, bez mokrenja 8 h
+9943	trovanje hranom
+9944	Infekcija Clostridioides difficile
+9945	≥ 3 rijetke stolice u 24 h uz pozitivan test na C. difficile
+9946	≥ 15.000/mm³
+9947	leukociti: teška
+9948	> 1,5 mg/dL
+9949	kreatinin: teška
+9950	Ileus, šok
+9951	fulminantna
+9952	Toksin/PCR iz stolice: samo neformirana stolica, bez laksativa
+9953	KKS, kreatinin, laktat, albumin
+9954	CT abdomena kod distenzije ili boli
+9955	Antibiotici u zadnja 3 mjeseca, IPP
+9956	Vrlo visoki leukociti uz antibiotike: pomisli na C. difficile, i bez proljeva.
+9957	Prekini antibiotik uzročnik ako je moguće
+9958	Preispitaj IPP.
+9959	Prva epizoda, teška ili ne
+9960	Fidaksomicin · 200 mg p.o. svakih 12 h, 10 dana
+9961	ili vankomicin · 125 mg p.o. svakih 6 h, 10 dana
+9962	Nema nijednog, nije teška
+9963	Metronidazol · 500 mg p.o. svakih 8 h, 10-14 dana
+9964	Fulminantna: hipotenzija, ileus, megakolon
+9965	Vankomicin · 500 mg p.o. ili na sondu svakih 6 h
+9966	Metronidazol · 500 mg i.v. svakih 8 h
+9967	Ileus: dodaj vankomicin 500 mg u 100 ml NaCl 0,9 % rektalno svakih 6 h.
+9968	Recidiv
+9969	ili vankomicin u postupno padajućim dozama
+9970	Zatim infektolog: terapija mikrobiotom.
+9971	Dehidracija
+9972	Balansirani kristaloid · 500-1000 ml i.v.
+9973	Korigiraj K⁺ i Mg²⁺.
+9974	Vankomicin i.v.: ne dopire u kolon
+9975	Loperamid ili opioidi kod teške bolesti: megakolon
+9976	Alkoholni gel ne ubija spore: sapun i voda
+9977	Ponavljati test za potvrdu izlječenja
+9978	Fulminantna, laktat > 2,2 mmol/L ili leukociti > 50.000 → JIL i kirurg
+9979	Kolon > 6 cm ili peritonitis → odmah kirurg
+9980	Jednokrevetna soba, rukavice i ogrtač
+9981	Broj stolica i abdomen dnevno
+9982	Kreatinin za 24 h
+9983	C. diff, klostridij
+9984	antibiotici
+9985	megakolon
+9986	bolnica
+9987	Spontani bakterijski peritonitis
+9988	Ciroza s ascitesom i bilo kakvo pogoršanje
+9989	≥ 250/mm³
+9990	neutrofili u ascitesu
+9991	sprječava zatajenje bubrega
+9992	Punktiraj svakoga
+9993	hospitaliziranog s ascitesom
+9994	Odmah paracenteza: broj stanica, kultura, albumin, proteini
+9995	Punktat u bočice za hemokulture uz krevet
+9996	Hemokulture, kreatinin, Na⁺, bilirubin
+9997	KKS, koagulacija
+9998	Jedan od tri nema vrućicu ni bol. Smetenost ili viši kreatinin mogu biti jedini znak.
+9999	Punkcija prije antibiotika, isti sat
+10000	Visok INR ili niski trombociti nisu prepreka; plazma nije potrebna.
+10001	Izvanbolnički
+10002	Ceftriakson · 2 g i.v. svakih 24 h
+10003	ili cefotaksim · 2 g i.v. svakih 8 h
+10004	5-7 dana.
+10005	Bolnički, nedavni antibiotici ili šok
+10006	Dodaj vankomicin 25-30 mg/kg i.v. kod rizika od MRSA-e.
+10007	Albumin 20 % · 1,5 g/kg i.v. unutar 6 h
+10008	3. dan: 1 g/kg i.v.
+10009	70 kg: 105 g = 525 ml, zatim 70 g. Polako; pazi na plućni edem.
+10010	Diuretici, NSAR, ACE inhibitor; pauziraj beta-blokator ako je sistolički < 90 mmHg.
+10011	Poslije: prevencija
+10012	Ciprofloksacin · 500 mg p.o. dnevno
+10013	Dugoročno, odlučuje hepatolog.
+10014	Ne punktirati jer je INR 2,5
+10015	Aminoglikozid: zatajenje bubrega
+10016	Više bakterija, glukoza < 50 mg/dL ili proteini > 1 g/dL: perforacija, CT
+10017	Šok, porast kreatinina, encefalopatija ≥ 3. stupnja → JIL
+10018	Sumnja na sekundarni peritonitis → kirurg i CT
+10019	Prva epizoda → procjena za transplantaciju
+10020	Ponovi punkciju za 48 h: neutrofili niži za ≥ 25 %
+10021	Propisan albumin za 3. dan
+10022	Laktuloza kod encefalopatije
+10023	ascites
+10024	Hepatička encefalopatija
+10025	Ciroza uz smetenost, asteriksis ili komu
+10026	Nađi okidač
+10027	ima ga 9 od 10
+10028	2-3 stolice/dan
+10029	cilj laktuloze
+10030	zaštiti dišni put
+10031	Na⁺, K⁺, kreatinin, KKS, koagulacija
+10032	Paracenteza kod ascitesa
+10033	Digitorektalni pregled: krv, opstipacija
+10034	CT glave kod prve epizode, pada, žarišnog znaka ili bez poboljšanja
+10035	Amonijak ne postavlja dijagnozu; normalna vrijednost upućuje na traženje drugog uzroka.
+10036	Stupanj 3-4 ili povraćanje: povišeno uzglavlje, razmotri intubaciju.
+10037	Krvarenje, infekcija, opstipacija, sedativi, diuretici, nizak K⁺ ili Na⁺.
+10038	Laktuloza · 30 ml (20 g) p.o. svakih 1-2 h do stolice
+10039	Zatim 15-30 ml svakih 8-12 h
+10040	Ne može gutati
+10041	Klizma laktulozom · 300 ml u 700 ml vode, zadržati 30-60 min
+10042	Ponovi svakih 4-6 h. Ili na nazogastričnu sondu.
+10043	Druga epizoda ili spor odgovor
+10044	Dodaj rifaksimin · 550 mg p.o. svakih 12 h
+10045	Ili 400 mg svakih 8 h, prema lokalnom pripravku.
+10046	Kalijev klorid · 40 mEq p.o.
+10047	Kod K⁺ < 3,5. Tiamin kod alkohola ili pothranjenosti.
+10048	Benzodiazepin za agitaciju: koma; ako je opasan, haloperidol 0,5-1 mg uz provjeru QT-a
+10049	Previše laktuloze: dehidracija, hipernatrijemija, pogoršanje
+10050	Ograničiti proteine: štetno
+10051	Pripisati sve jetri: subduralni, hipoglikemija, Wernicke, apstinencija od alkohola
+10052	Stupanj 3-4 → JIL
+10053	Bez poboljšanja za 24-48 h → CT glave i ponovno razmisli
+10054	Recidivi → hepatolog, transplantacija
+10055	Stolice brojane
+10056	Orijentacija i asteriksis svake smjene
+10057	Na⁺ i K⁺ dnevno
+10058	Obitelj zna cilj laktuloze; bez vožnje
+10059	asteriksis
+10060	amonijak
+10061	flapping tremor
+10062	Akutno zatajenje jetre
+10063	Žutica, INR ≥ 1,5 i encefalopatija bez ranije ciroze
+10064	INR ≥ 1,5
+10065	uz bilo kakvu smetenost
+10066	Rano NAC
+10067	i ako je uzrok nepoznat
+10068	Transplantacija
+10069	zovi danas
+10070	INR, glukoza, ABS s laktatom, amonijak
+10071	Jetreni enzimi, bilirubin, kreatinin, fosfat
+10072	Koncentracija paracetamola, toksikologija, test na trudnoću
+10073	Hepatitis A, B, E, HSV; autoprotutijela, ceruloplazmin
+10074	Dopler UZV jetre
+10075	INR je tvoja prognoza: bez plazme ako ne krvari.
+10076	150 mg/kg i.v. kroz 1 h
+10077	Zatim 50 mg/kg kroz 4 h
+10078	Zatim 100 mg/kg kroz 16 h
+10079	U 200, 500 i 1000 ml glukoze 5 %. Računaj najviše 110 kg. Zadnju brzinu nastavi do INR < 2.
+10080	Cilj 140-180 mg/dL (7,8-10 mmol/L). Provjeravaj svakih sat vremena.
+10081	Encefalopatija 3.-4. stupnja: intubiraj
+10082	NaCl 3 % · za održavanje Na⁺ 145-150 mEq/L
+10083	Uzglavlje 30°, što manje podražaja.
+10084	Široka zjenica, decerebracijski položaj
+10085	Manitol 20 % · 0,5-1 g/kg i.v. kroz 15-20 min
+10086	Ako je osmolalnost < 320 mOsm/kg i ima diureze.
+10087	Zatim hidrokortizon 50 mg svakih 6 h ako je refraktorno.
+10088	Amonijak > 150 µmol/L ili anurija
+10089	Rano kontinuirano nadomještanje bubrežne funkcije.
+10090	Profilaktička plazma: skriva prognozu
+10091	Sedativi za ranu agitaciju
+10092	Previdjeti hipoglikemiju: vraća se
+10093	Svi slučajevi → JIL i transplantacijski centar danas
+10094	Paracetamol: pH < 7,3 nakon tekućine, ili INR > 6,5 + kreatinin > 3,4 mg/dL (300 µmol/L) + stupanj 3-4 → hitno na listu
+10095	Glukoza i neurološki pregled svakih sat vremena
+10096	INR, laktat svakih 6 h
+10097	Nadoknađeni fosfat i K⁺
+10098	Premještaj prije 3. stupnja
+10099	paracetamol
+10100	gljive, zelena pupavka
+10101	koagulopatija
+10102	Teški alkoholni hepatitis
+10103	Nedavna žutica kod teškog alkoholičara, diskriminantna funkcija ≥ 32
+10104	diskriminantna funkcija: teško
+10105	MELD > 20
+10106	razmotri prednizolon
+10107	7. dan
+10108	Lille zbroj: prekinuti ili nastaviti
+10109	Bilirubin, AST, ALT (AST/ALT > 1,5, oba < 400)
+10110	INR/protrombinsko vrijeme, kreatinin, KKS
+10111	Hemokulture i urinokultura, RTG srca i pluća, punkcija ascitesa
+10112	UZV; hepatitis B, C, HIV
+10113	Zadnje piće i znakovi apstinencije
+10114	Vrućica i visoki leukociti mogu biti sam hepatitis: kulture prije kortikosteroida.
+10115	Diskriminantna funkcija
+10116	4,6 × (protrombinsko vrijeme − kontrola, u s) + bilirubin u mg/dL.
+10117	Vitamini prije glukoze
+10118	Tiamin · 200-500 mg i.v. dnevno
+10119	Folna kiselina · 1 mg p.o. dnevno
+10120	Wernickeovi znakovi: 500 mg i.v. svakih 8 h.
+10121	Apstinencija
+10122	Lorazepam · 1-2 mg p.o. ili i.v., prema CIWA-Ar zbroju
+10123	Ima prednost pred diazepamom.
+10124	Teško i bez kontraindikacije
+10125	Prednizolon · 40 mg p.o. dnevno, 28 dana
+10126	ili metilprednizolon · 32 mg i.v. dnevno
+10127	Prekini 7. dan ako je Lille > 0,45. S hepatologom.
+10128	Može se dodati prednizolonu
+10129	Acetilcistein · i.v. tijekom 5 dana
+10130	Prema lokalnom protokolu.
+10131	Hrani
+10132	30-35 kcal/kg/dan i proteini 1,2-1,5 g/kg/dan; sonda ako je unos slab.
+10133	Kortikosteroid uz nekontroliranu infekciju, aktivno GI krvarenje, kreatinin > 2,5 mg/dL ili neliječen hepatitis B
+10134	ALT > 400: traži drugi uzrok
+10135	NSAR, aminoglikozidi, previše diuretika: zatajenje bubrega
+10136	Encefalopatija, oštećenje bubrega ili MELD > 30 → JIL ili hepatološka jedinica
+10137	Bez odgovora 7. dan → rana transplantacija ili palijativni tim
+10138	Kreatinin i Na⁺ dnevno
+10139	Datum Lille zbroja na listi
+10140	Liječenje alkoholizma započeto prije otpusta
+10141	hepatitis
+10142	Maddrey
+10143	jetra
+10144	Uporno povraćanje
+10145	Povraćanje koje ne prestaje: liječi ga i nađi uzrok
+10146	Prvo QT
+10147	prije drugog lijeka
+10148	Nije dijagnoza
+10149	Nizak K⁺, Mg²⁺
+10150	nadoknadi oba
+10151	EKG: QT i ishemija
+10152	Glukoza, ketoni, K⁺, Na⁺, kreatinin, ABS
+10153	Lipaza, jetreni enzimi, kalcij
+10154	Trbuh, kilni otvori, glavobolja, lijekovi, kanabis
+10155	Prije nego napišeš gastroenteritis, isključi infarkt, ketoacidozu, opstrukciju, trudnoću, povišen intrakranijski tlak i otrovanje.
+10156	Balansirani kristaloid ili NaCl 0,9 % · 1 L i.v. kroz 1 h
+10157	Sporije kod zatajenja srca ili bubrega.
+10158	Može se ponoviti jednom za 15-30 min. P.o./ODT 4-8 mg.
+10159	Druga linija, druga skupina
+10160	Metoklopramid · 10 mg i.v. kroz 15 min
+10161	Maksimalno 30 mg/dan. Ne kod opstrukcije crijeva ili Parkinsona.

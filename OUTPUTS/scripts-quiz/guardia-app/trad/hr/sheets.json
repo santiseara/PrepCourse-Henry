@@ -1,0 +1,795 @@
+[
+{
+"id": "h01",
+"t": "Bol u prsima, nizak rizik",
+"sp": "cardio",
+"orders": [
+"Prehrana: ništa na usta do drugog troponina, zatim lagana",
+"Nadzor: kontinuirani EKG, tlak i SpO2. Ponovi 12-kanalni EKG za 1 h, 3 h i kod svake nove boli",
+"Venski put: zatvorena kanila",
+"Acetilsalicilna kiselina · 300 mg sažvakati · p.o. · jednokratno, osim kod alergije ili aktivnog krvarenja",
+"Paracetamol · 1 g · p.o. · svakih 8 h kod boli prsnog koša",
+"Laboratorij: visokoosjetljivi troponin u 0 i 1-3 h, KKS, kreatinin, elektroliti, glukoza",
+"Slikovno: RTG srca i pluća",
+"HEART zbroj na kraju promatranja: ___ bodova",
+"Zovi me ako: nova bol, promjena ST-a, pozitivan troponin, sistolički tlak < 100 ili > 180 mmHg, puls < 50 ili > 110/min"
+],
+"discharge": [
+"Dijagnoza: bol u prsima, nizak rizik od akutnog koronarnog sindroma. HEART zbroj ___",
+"Učinjeno: ___ EKG-a i ___ troponina, bez znakova srčanog infarkta. RTG srca i pluća: ___",
+"Terapija kod kuće: paracetamol 1 g svakih 8 h kod boli, ___ dana. Nastavite uzimati svoje redovite lijekove",
+"Nemojte pušiti. Do kontrole izbjegavajte intenzivno vježbanje",
+"Odmah se vratite ako: bol se vrati i traje dulje od 10 minuta, širi se u ruku, čeljust ili leđa, ili je prate znojenje, otežano disanje ili nesvjestica",
+"Kontrola: obiteljski liječnik ili kardiolog za ___ dana (najbolje unutar 14). Ponesite ovo pismo i svoje EKG-ove"
+],
+"card": "001"
+},
+{
+"id": "h02",
+"t": "Fibrilacija atrija s brzim odgovorom, stabilna",
+"sp": "cardio",
+"orders": [
+"Prehrana: lagana ako se ne planira kardioverzija, inače ništa na usta",
+"Nadzor: kontinuirani EKG, tlak svakih 15 min tijekom 1 h, zatim svakih sat vremena. Cilj frekvencija u mirovanju < 110/min",
+"Venski put: jedan periferni",
+"Metoprolol · 5 mg · sporo i.v. kroz 2 min · može se ponoviti svakih 5 min, maksimalno 15 mg. Ne kod akutnog srčanog zatajenja, aktivne astme ili preekscitacije",
+"Ako je beta-blokator kontraindiciran i ejekcijska frakcija > 40 %: diltiazem · 0,25 mg/kg · i.v. kroz 2 min · jednom, druga doza 0,35 mg/kg nakon 15 min. Nikad kod preekscitacije ni zajedno s i.v. beta-blokatorom",
+"Zatim, ako beta-blokator nije kontraindiciran: metoprololtartarat · 25-50 mg · p.o. · svakih 12 h",
+"Apiksaban · 5 mg · p.o. · svakih 12 h ako je indiciran prema riziku od moždanog udara. 2,5 mg ako vrijedi dvoje od: dob ≥ 80, masa ≤ 60 kg, kreatinin ≥ 1,5 mg/dL [133 µmol/L]. Ne kod mehaničke valvule ni umjerene do teške mitralne stenoze: varfarin",
+"Laboratorij: kalij, magnezij, kreatinin, KKS, hormoni štitnjače, INR. Troponin kod boli u prsima ili ishemije na EKG-u",
+"Zovi me ako: sistolički tlak < 100 mmHg, bol u prsima, dispneja, frekvencija > 130 ili < 50/min, širok QRS"
+],
+"discharge": [
+"Dijagnoza: fibrilacija atrija s brzim radom srca. Početak: ___. CHA2DS2-VASc ___",
+"Učinjeno: EKG, krvne pretrage i lijekovi za usporavanje srca. Frekvencija pri otpustu: ___ u minuti",
+"Terapija kod kuće: metoprolol ___ mg svakih 12 h",
+"Antikoagulans: ___, doza ___, svakih ___ h. Ne preskačite doze i ne prekidajte ga na svoju ruku. Izbjegavajte ibuprofen i slične lijekove",
+"Odmah se vratite ako: slabost lica, ruke ili noge, otežan govor, bol u prsima, nesvjestica, otežano disanje, crna stolica ili krvarenje koje ne prestaje",
+"Kontrola: kardiolog za ___ dana (najbolje 7-10) s ultrazvukom srca"
+],
+"card": "006"
+},
+{
+"id": "h03",
+"t": "Teška hipertenzija bez oštećenja organa",
+"sp": "cardio",
+"orders": [
+"Prehrana: s malo soli",
+"Aktivnost: tiha soba, sjedeći, 30 min. Zatim ponovi tlak na obje ruke manžetom odgovarajuće veličine",
+"Nadzor: tlak svakih 30 min, 3 puta. Kontinuirani monitoring nije potreban",
+"Venski put: nije potreban",
+"Prvo: liječi bol, anksioznost, retenciju urina ili apstinenciju",
+"Ako je propuštena redovita terapija: daj sada uobičajenu dozu, p.o.",
+"Ako nema terapije, a kontrola je neizvjesna: amlodipin · 5 mg · p.o. · jednom dnevno. Ne koristi brze i.v. lijekove ni sublingvalni nifedipin",
+"Pretrage: EKG, kreatinin, kalij, urin ako nisu nedavno rađeni. Test na trudnoću ako je moguća",
+"Zovi me ako: glavobolja sa smetenošću, gubitak vida, bol u prsima, dispneja, neurološki deficit"
+],
+"discharge": [
+"Dijagnoza: povišen krvni tlak bez oštećenja organa. Prvi tlak ___ / ___, pri otpustu ___ / ___",
+"Učinjeno: pregled, EKG i ___. Nije nađeno oštećenje mozga, srca ni bubrega",
+"Terapija kod kuće: ___ mg lijeka ___ jednom dnevno, svaki dan u isto vrijeme. Ne prekidajte ga kad se osjećate dobro",
+"Mjerite tlak u mirovanju jednom dnevno i zapisujte ga. Visoka vrijednost bez simptoma nije hitno stanje",
+"Odmah se vratite ako: bol u prsima, otežano disanje, nagla jaka glavobolja, gubitak vida, smetenost ili slabost lica, ruke ili noge",
+"Kontrola: obiteljski liječnik za ___ dana (najbolje unutar 7) radi prilagodbe terapije"
+],
+"card": "016"
+},
+{
+"id": "h04",
+"t": "Vazovagalna sinkopa, nizak rizik",
+"sp": "cardio",
+"orders": [
+"Prehrana: normalna, sada 500 ml tekućine na usta",
+"Nadzor: EKG monitor 2 h, vitalni znakovi svakih 30 min",
+"Tlak i puls ležeći te nakon 1 i 3 min stajanja: ___",
+"Venski put: samo ako ne može piti",
+"Ako je dehidriran i ne može piti: NaCl 0,9 % · 500 ml · i.v. · kroz 30-60 min, jednom",
+"Pretrage: 12-kanalni EKG, kapilarna glukoza, test na trudnoću ako je moguća, hemoglobin kod sumnje na krvarenje",
+"Na EKG-u traži: dugi QT, blok, preekscitaciju, Brugada obrazac, hipertrofiju, ishemiju",
+"Pregledaj ozljede od pada. Kod ozljede glave primijeni pravilo za CT",
+"Zovi me ako: nova sinkopa, puls < 45 ili > 120/min, sistolički tlak < 90 mmHg, bol u prsima, dispneja, bol u trbuhu ili leđima"
+],
+"discharge": [
+"Dijagnoza: vazovagalna sinkopa (obična nesvjestica)",
+"Učinjeno: pregled, EKG i glukoza. Nisu nađeni znakovi srčane bolesti",
+"Terapija kod kuće: bez lijekova. Pijte oko 2 litre tekućine na dan, osim ako imate bolest srca ili bubrega. Ustajte polako",
+"Ako osjetite vrtoglavicu, vrućinu ili znojenje: odmah legnite i podignite noge, ili sjednite, prekrižite noge i stisnite mišiće",
+"Odmah se vratite ako: izgubite svijest pri naporu ili ležeći, bez upozorenja, uz bol u prsima ili lupanje srca, ili ako se ozlijedite",
+"Ne vozite dok Vam se ne kaže da je sigurno. Pridržavajte se lokalnih propisa",
+"Kontrola: obiteljski liječnik za ___ dana"
+],
+"card": "019"
+},
+{
+"id": "h05",
+"t": "Akutno srčano zatajenje, stabilizirano, hospitalizirano",
+"sp": "cardio",
+"orders": [
+"Prehrana: s malo soli. Tekućina na usta: ___ L na dan",
+"Položaj: sjedeći na 45°. Svakodnevno vaganje i stroga bilanca tekućine",
+"Nadzor: kontinuirani EKG i SpO2, tlak svakih sat vremena tijekom 6 h, zatim svaka 4 h. Cilj SpO2 92-96 % (88-92 % kod rizika od hiperkapnije)",
+"Venski put: zatvorena kanila, bez tekućine za održavanje",
+"Furosemid · 40 mg ako ne uzima diuretik, ili 1-2 puta uobičajena dnevna p.o. doza · i.v. · svakih 12 h. Ako je diureza < 100 ml/h u prvih 6 h, udvostruči dozu",
+"Enoksaparin · 40 mg · s.c. · svakih 24 h (20-30 mg prema lokalnom protokolu ako je klirens kreatinina < 30 ml/min)",
+"Nastavi redoviti beta-blokator osim kod šoka ili bradikardije. Bez NSAR-a",
+"Laboratorij: natriuretski peptid, troponin, kreatinin, natrij, kalij sada. Ponavljaj kreatinin i elektrolite svakih 24 h",
+"Pretrage: EKG, RTG srca i pluća ili UZV pluća, UZV srca unutar 48 h",
+"Zovi me ako: sistolički tlak < 90 mmHg, SpO2 < 90 %, frekvencija disanja > 25/min, diureza < 50 ml/h, kalij < 3,5 ili > 5,5 mEq/L"
+],
+"discharge": [
+"Dijagnoza: akutno srčano zatajenje. Uzrok: ___. Ejekcijska frakcija ___ %",
+"Učinjeno: diuretici, kisik i ___. Masa pri otpustu: ___ kg",
+"Terapija kod kuće: furosemid ___ mg svakih ___ h. Ostali lijekovi: ___",
+"Važite se svako jutro. Jedite bez dodane soli. Ne uzimajte ibuprofen, diklofenak ni naproksen",
+"Odmah se vratite ako: ne možete disati ležeći, budite se bez zraka, imate bol u prsima ili nesvjesticu",
+"Nazovite svog liječnika ako: dobijete više od 2 kg u 3 dana ili Vam noge oteknu",
+"Kontrola: kardiolog za ___ dana (najbolje unutar 7) s kreatininom i kalijem"
+],
+"card": "014"
+},
+{
+"id": "h06",
+"t": "Napadaj astme s dobrim odgovorom",
+"sp": "pneumo",
+"orders": [
+"Prehrana: normalna, tekućina na usta",
+"Položaj: sjedeći. Kisik za SpO2 93-95 %",
+"Nadzor: SpO2 kontinuirano, puls i frekvencija disanja svakih 20 min u prvom satu, PEF prije liječenja i nakon 1 h",
+"Venski put: samo ako je teško ili se ne poboljšava",
+"Salbutamol · 4-10 potisaka s komoricom, ili 2,5-5 mg raspršivačem · inhalacijski · svakih 20 min tijekom 1 h, zatim svakih 1-4 h",
+"Ipratropij · 0,5 mg raspršivačem · inhalacijski · svakih 20 min, 3 doze, ako je teško",
+"Prednizon · 50 mg · p.o. · jednom dnevno tijekom 5-7 dana, prva doza unutar 1 h",
+"Ako je teško i nema odgovora nakon 1 h: magnezijev sulfat · 2 g u 100 ml NaCl 0,9 % · i.v. · kroz 20 min, jednom",
+"RTG srca i pluća samo kod vrućice, jednostranih znakova ili slabog odgovora. Bez sedativa. Bez rutinskih antibiotika",
+"Zovi me ako: pospanost, tihi toraks, SpO2 < 92 % na kisiku, frekvencija disanja > 30/min, normalan ili visok PaCO2"
+],
+"discharge": [
+"Dijagnoza: napadaj astme. PEF pri otpustu ___ % od očekivanog. SpO2 ___ % na sobnom zraku",
+"Učinjeno: inhalacijski bronhodilatatori i kortikosteroidi, s poboljšanjem nakon ___ h promatranja",
+"Terapija kod kuće: prednizon 50 mg svako jutro još ___ dana (ukupno 5-7). Nije potrebno postupno snižavanje",
+"Svakodnevni inhaler: ___ (mora sadržavati inhalacijski kortikosteroid), ___ potisaka svakih ___ h, i kad se osjećate dobro. Tehnika inhaliranja provjerena: ___",
+"Inhaler za brzo olakšanje: ___, samo kad imate simptome",
+"Odmah se vratite ako: inhaler za brzo olakšanje trebate češće nego svaka 4 sata, ne možete govoriti punim rečenicama ili Vam usne poplave",
+"Kontrola: obiteljski liječnik za 2-7 dana. Ne pušite i izbjegavajte ___"
+],
+"card": "021"
+},
+{
+"id": "h07",
+"t": "Egzacerbacija KOPB-a, umjerena",
+"sp": "pneumo",
+"orders": [
+"Prehrana: normalna, mali obroci",
+"Kisik Venturijevom maskom 24-28 % ili nosnim kateterom 1-2 L/min. Cilj SpO2 88-92 %",
+"Nadzor: SpO2 kontinuirano, frekvencija disanja i svijest svakih 30 min tijekom 2 h, zatim svaka 4 h",
+"Venski put: zatvorena kanila",
+"Salbutamol · 2,5-5 mg raspršivačem na zrak · inhalacijski · svaka 4 h, a na početku po potrebi svakih 20-30 min",
+"Ipratropij · 0,5 mg raspršivačem · inhalacijski · svakih 6 h",
+"Prednizon · 40 mg · p.o. · jednom dnevno tijekom 5 dana",
+"Ako je iskašljaj gnojniji: amoksicilin-klavulanat · 875/125 mg · p.o. · svakih 12 h tijekom 5 dana. Alergija na penicilin: doksiciklin · 100 mg · p.o. · svakih 12 h tijekom 5 dana",
+"Pretrage: arterijski ili venski acidobazni status, RTG srca i pluća, EKG, KKS, kreatinin, elektroliti. Ponovi ABS 30-60 min nakon promjene kisika",
+"Zovi me ako: pospanost, pH < 7,35 s PaCO2 > 45 mmHg, frekvencija disanja > 25/min nakon liječenja, SpO2 < 88 %"
+],
+"discharge": [
+"Dijagnoza: egzacerbacija KOPB-a. SpO2 pri otpustu ___ % na ___",
+"Učinjeno: inhalacijski bronhodilatatori, kortikosteroidi i ___. RTG srca i pluća: ___",
+"Terapija kod kuće: prednizon 40 mg svako jutro do ___ (ukupno 5 dana). Antibiotik: ___ do ___",
+"Inhaleri: ___, ___ potisaka svakih ___ h. Inhaler za brzo olakšanje: ___ potisaka svakih 4-6 h kod otežanog disanja. Tehnika provjerena: ___",
+"Odmah se vratite ako: teže dišete, pospani ste ili smeteni, imate plave usne ili bol u prsima",
+"Prestanak pušenja najviše pomaže. Zatražite našu pomoć. Cjepiva koja nedostaju: ___",
+"Kontrola: obiteljski liječnik ili pulmolog za ___ dana (najbolje unutar 7-14)"
+],
+"card": "023"
+},
+{
+"id": "h08",
+"t": "Izvanbolnička pneumonija, odjel",
+"sp": "pneumo",
+"orders": [
+"Prehrana: normalna prema podnošljivosti, dovoljno tekućine na usta",
+"Kisik ako je SpO2 < 92 %. Cilj 92-96 % (88-92 % kod rizika od hiperkapnije)",
+"Nadzor: vitalni znakovi i SpO2 svaka 4 h",
+"Venski put: zatvorena kanila. I.v. tekućina samo kod dehidracije",
+"Ceftriakson · 1-2 g u 100 ml NaCl 0,9 % · i.v. kroz 30 min · svakih 24 h",
+"Azitromicin · 500 mg · p.o. · svakih 24 h tijekom 3 dana. Prvo provjeri QT. Alternativa: doksiciklin · 100 mg · p.o. · svakih 12 h",
+"Paracetamol · 1 g · p.o. · svakih 8 h kod vrućice ili boli",
+"Enoksaparin · 40 mg · s.c. · svakih 24 h kod smanjene pokretljivosti i bez rizika od krvarenja (prilagodi ako je klirens kreatinina < 30 ml/min)",
+"Pretrage: RTG srca i pluća, KKS, kreatinin, elektroliti, glukoza, test na gripu i COVID-19. Hemokulture kod teške bolesti ili rizika od rezistentnih bakterija",
+"Zovi me ako: SpO2 < 90 %, frekvencija disanja ≥ 30/min, sistolički tlak < 90 mmHg, smetenost"
+],
+"discharge": [
+"Dijagnoza: izvanbolnička pneumonija. CURB-65 ___. SpO2 pri otpustu ___ % na sobnom zraku",
+"Učinjeno: RTG srca i pluća, krvne pretrage i antibiotik tijekom ___ dana",
+"Terapija kod kuće: ___ mg lijeka ___ svakih ___ h do ___. Popijte ga do kraja i ako se osjećate bolje. Ukupno: najmanje 5 dana",
+"Paracetamol 1 g svakih 8 h kod vrućice ili boli. Odmarajte i pijte tekućinu. Kašalj i umor mogu trajati nekoliko tjedana",
+"Odmah se vratite ako: otežano disanje, smetenost, bol u prsima, ne možete piti ili vrućica traje i nakon 3 dana antibiotika",
+"Kontrola: obiteljski liječnik za ___ dana (najbolje 2-3 ako se liječite kod kuće). RTG srca i pluća za 6-8 tjedana ako pušite ili imate više od 50 godina"
+],
+"card": "026"
+},
+{
+"id": "h09",
+"t": "Plućna embolija, nizak rizik, rani otpust",
+"sp": "pneumo",
+"orders": [
+"Prehrana: normalna",
+"Nadzor: kontinuirani EKG i SpO2, tlak svakih sat vremena. Cilj SpO2 ≥ 92 %",
+"Venski put: zatvorena kanila",
+"Apiksaban · 10 mg · p.o. · svakih 12 h tijekom 7 dana, zatim 5 mg svakih 12 h",
+"Alternativa: rivaroksaban · 15 mg s hranom · p.o. · svakih 12 h tijekom 21 dana, zatim 20 mg jednom dnevno",
+"Ne u trudnoći, kod teškog bubrežnog zatajenja ili antifosfolipidnog sindroma: enoksaparin · 1 mg/kg · s.c. · svakih 12 h (svakih 24 h ako je klirens kreatinina < 30 ml/min) i konzultiraj",
+"Paracetamol · 1 g · p.o. · svakih 8 h kod pleuralne boli. Bez NSAR-a",
+"Laboratorij: KKS, kreatinin, jetreni nalazi, INR, troponin. Test na trudnoću ako je moguća",
+"Prije otpusta: sPESI ___ (mora biti 0), bez disfunkcije desnog ventrikula, bez rizika od krvarenja, tablete u ruci",
+"Zovi me ako: puls > 110/min, sistolički tlak < 100 mmHg, SpO2 < 90 %, sinkopa, bilo kakvo krvarenje"
+],
+"discharge": [
+"Dijagnoza: plućna embolija (krvni ugrušak u plućima), nizak rizik. sPESI ___",
+"Učinjeno: CT i krvne pretrage. Antikoagulans započet ___ u ___",
+"Terapija kod kuće: apiksaban 10 mg svakih 12 h do ___ (7 dana), zatim 5 mg svakih 12 h najmanje 3 mjeseca",
+"Nikad ne preskačite dozu. Ne uzimajte acetilsalicilnu kiselinu, ibuprofen ni slične lijekove osim ako Vam liječnik tako kaže",
+"Odmah se vratite ako: teže dišete, nesvjestica, bol u prsima, povraćate ili iskašljavate krv, crna stolica ili udarac u glavu",
+"Svakom liječniku i stomatologu recite da uzimate antikoagulans. Odmah nam javite ako biste mogli biti trudni",
+"Kontrola: telefonski ili pregled za ___ dana (najbolje unutar 7) i specijalist za 3 mjeseca"
+],
+"card": "024"
+},
+{
+"id": "h10",
+"t": "Prijeteći pobačaj, stabilna",
+"sp": "gine",
+"orders": [
+"Prehrana: ništa na usta dok UZV ne potvrdi da je trudnoća u maternici, zatim normalna",
+"Nadzor: tlak i puls svakih 30 min. Broji uloške",
+"Venski put: jedan ako je krvarenje jače od menstruacije",
+"Paracetamol · 1 g · p.o. · svakih 8 h kod boli. Bez NSAR-a",
+"Ako je potvrđena intrauterina trudnoća, uz krvarenje i raniji pobačaj: mikronizirani progesteron · 400 mg · vaginalno · svakih 12 h, do navršenih 16 tjedana ako je potvrđena srčana akcija",
+"Pretrage: transvaginalni UZV, kvantitativni hCG, KKS, krvna grupa i Rh",
+"Ako je Rh negativna: anti-D imunoglobulin prema gestacijskoj dobi i lokalnom protokolu. Smjernice se razlikuju prije 12 tjedana",
+"Pregled u spekulima: izvor i količina krvarenja, cerviks otvoren ili zatvoren: ___",
+"Zovi me ako: više od 2 natopljena uloška na sat tijekom 2 sata, sistolički tlak < 100 mmHg, puls > 100/min, jaka ili jednostrana bol, sinkopa, trudnoća se ne vidi u maternici"
+],
+"discharge": [
+"Dijagnoza: prijeteći pobačaj u ___ tjednu. Krvna grupa ___ Rh ___",
+"Učinjeno: ultrazvuk je pokazao trudnoću u maternici, otkucaji srca: ___. hCG: ___. Anti-D primijenjen: ___",
+"Terapija kod kuće: paracetamol 1 g svakih 8 h kod boli. Progesteron: ___. Folna kiselina 0,4 mg jednom dnevno",
+"Strogo ležanje ne sprječava pobačaj. Niste učinili ništa pogrešno i uobičajena je aktivnost sigurna",
+"Odmah se vratite ako: natopite više od 2 uloška na sat tijekom 2 sata, izgubite svijest, imate jaku bol u trbuhu ili ramenu ili vrućicu",
+"Kontrola: ginekolog i ponovni ultrazvuk za ___ dana (7-14)"
+],
+"card": "169"
+},
+{
+"id": "h11",
+"t": "Anafilaksija, povučena, na promatranju",
+"sp": "shock",
+"orders": [
+"Prehrana: ništa na usta 2 h, zatim lagana. Izbjegavati okidač: ___",
+"Položaj: ležeći s podignutim nogama. Ne ustaje i ne hoda dok nije stabilan",
+"Nadzor: kontinuirani EKG, SpO2 i tlak svakih 15 min tijekom 1 h, zatim svakih 30 min. Promatraj ≥ 6 h (≥ 12 h ako je teška, 2 ili više doza adrenalina, astma ili ranija bifazična reakcija)",
+"Venski put: jedan širokog promjera",
+"Ako se simptomi vrate: adrenalin 1 mg/ml · 0,5 mg (0,5 ml) · i.m. u vanjski dio bedra · odmah, ponovi svakih 5 min. Drži ga uz krevet",
+"Ako je hipotenzija: NaCl 0,9 % ili balansirani kristaloid · 500-1000 ml · i.v. · brzo, jednom i ponovno procijeni",
+"Kod svrbeža ili urtikarije: cetirizin · 10 mg · p.o. · jednom dnevno. Nikad umjesto adrenalina",
+"Kod astme: salbutamol · 2,5-5 mg raspršivačem · inhalacijski, i prednizon · 50 mg · p.o. · jednom",
+"Laboratorij: triptaza što prije, najbolje unutar 2 h i najkasnije do 4 h, ako je dostupna",
+"Zovi me ako: promuklost, stridor, piskanje, povraćanje, vrtoglavica, sistolički tlak < 90 mmHg"
+],
+"discharge": [
+"Dijagnoza: anafilaksija. Mogući okidač: ___",
+"Učinjeno: adrenalin ___ doza i promatranje ___ sati bez povratka simptoma",
+"Terapija kod kuće: cetirizin 10 mg jednom dnevno ___ dana kod svrbeža",
+"Autoinjektor adrenalina 0,3 mg: uvijek nosite 2. Ako otežano dišete, grlo Vam otiče, imate vrtoglavicu ili ponavljano povraćate: ubrizgajte u vanjski dio bedra, legnite i zovite hitnu pomoć",
+"Uvježbano na demonstracijskom uređaju: ___. Nikad više nemojte jesti, uzimati ni dirati ___ dok ne obavite pregled specijalista",
+"Odmah se vratite ako: vrati se bilo koji simptom, čak i blag. Može se dogoditi unutar 72 sata",
+"Kontrola: alergolog za ___ tjedana"
+],
+"card": "037"
+},
+{
+"id": "h12",
+"t": "Akutni perikarditis, nizak rizik",
+"sp": "cardio",
+"orders": [
+"Prehrana: normalna",
+"Aktivnost: mirovanje. Bez vježbanja",
+"Nadzor: kontinuirani EKG 4-6 h, tlak svakih sat vremena",
+"Venski put: zatvorena kanila",
+"Ibuprofen · 600 mg s hranom · p.o. · svakih 8 h. Alternativa: acetilsalicilna kiselina · 750-1000 mg · p.o. · svakih 8 h (prednost nakon infarkta miokarda)",
+"Kolhicin · 0,5 mg svakih 12 h ako ≥ 70 kg, 0,5 mg svakih 24 h ako < 70 kg · p.o. · bez udarne doze. Izbjegavaj kod teškog bubrežnog zatajenja i uz klaritromicin",
+"Omeprazol · 20 mg · p.o. · svakih 24 h",
+"Pretrage: EKG, troponin, CRP, KKS, kreatinin, RTG srca i pluća, UZV srca",
+"Zovi me ako: temperatura > 38 °C, sistolički tlak < 100 mmHg, povišen jugularni tlak, dispneja, povišen troponin, izljev > 20 mm"
+],
+"discharge": [
+"Dijagnoza: akutni perikarditis (upala srčane ovojnice), nizak rizik",
+"Učinjeno: EKG, krvne pretrage i ultrazvuk srca. Izljev: ___",
+"Terapija kod kuće: ibuprofen 600 mg svakih 8 h s hranom 1-2 tjedna, zatim snižavajte dozu prema uputi liječnika. Omeprazol 20 mg jednom dnevno",
+"Kolhicin 0,5 mg svakih ___ h tijekom 3 mjeseca. Sprječava ponovnu pojavu bolesti. Prekinite i nazovite ako imate jak proljev",
+"Bez sporta i većih napora dok Vam liječnik ne dopusti, obično najmanje 4 tjedna i uz uredne nalaze",
+"Odmah se vratite ako: otežano disanje, nesvjestica, vrućica iznad 38 °C ili bol koja se ne smanji za 7 dana",
+"Kontrola: kardiolog za ___ dana (najbolje 7) s CRP-om"
+],
+"card": "017"
+},
+{
+"id": "h13",
+"t": "Teška hipoglikemija, oporavljena",
+"sp": "endo",
+"orders": [
+"Prehrana: čim je budan i može gutati, 15-20 g brzog šećera, zatim cijeli obrok sa škrobom",
+"Nadzor: kapilarna glukoza svakih 15 min dok ne bude > 100 mg/dL [5,6 mmol/L] dvaput, zatim svakih sat vremena tijekom 4 h. Dulje kod dugodjelujućeg inzulina",
+"Venski put: jedan pouzdan. Ne vadi ga prije otpusta",
+"Ako je glukoza < 70 mg/dL [3,9 mmol/L] i ne može gutati: glukoza · 25 g (250 ml otopine 10 % ili 50 ml otopine 50 %) · i.v. · kroz 10-15 min, po potrebi ponovi",
+"Bez venskog puta: glukagon · 1 mg · i.m. · jednom",
+"Pothranjenost ili alkohol: tiamin · 200-300 mg · i.v. u 100 ml kroz 30 min · jednom, ne odgađaj glukozu",
+"Ako je uzrok sulfonilureja: oktreotid · 50 mcg · s.c. · svakih 6-8 h, infuzija glukoze 10 % i prijem ≥ 24 h",
+"Odmah ukini: ___ (odgovorni inzulin ili tableta). Odredi novu dozu prije ponovnog uvođenja",
+"Laboratorij: kreatinin, elektroliti, jetreni nalazi, KKS. Traži infekciju, predoziranje, preskočen obrok",
+"Zovi me ako: glukoza ponovno < 70 mg/dL [3,9 mmol/L], pospanost, konvulzije, neurološki deficit"
+],
+"discharge": [
+"Dijagnoza: teška hipoglikemija (nizak šećer u krvi). Najniža vrijednost ___ , pri otpustu ___",
+"Učinjeno: i.v. glukoza i promatranje ___ sati. Vjerojatni uzrok: ___",
+"Terapija kod kuće, nova doza: inzulin ili tableta ___, doza ___. Ukinuto: ___",
+"Mjerite šećer prije svakog obroka, prije spavanja i prije vožnje sljedećih ___ dana. Ne preskačite obroke i ne pijte alkohol",
+"Ako je ispod 70 mg/dL [3,9 mmol/L]: 3-4 tablete glukoze ili pola čaše soka, izmjerite ponovno za 15 minuta i ponovite ako je i dalje nizak. Zatim jedite",
+"Odmah se vratite ako: šećer ne poraste nakon 3 pokušaja, ili se jave smetenost, nesvjestica ili konvulzije. Obitelj Vam ne smije davati hranu ni piće ako niste budni",
+"Kontrola: Vaš dijabetolog za ___ dana (najbolje unutar 7). Glukagon kod kuće: ___"
+],
+"card": "061"
+},
+{
+"id": "h14",
+"t": "Apstinencija od alkohola, blaga do umjerena",
+"sp": "toxi",
+"orders": [
+"Prehrana: normalna, tekućina na usta. Ništa na usta ako je pospan",
+"Okolina: tiha, dobro osvijetljena soba. Mjere protiv pada",
+"Nadzor: vitalni znakovi, SpO2 i CIWA-Ar svakih sat vremena dok ne bude < 10 dvaput, zatim svaka 4 h",
+"Venski put: jedan",
+"Diazepam · 10 mg · p.o. · svakih sat vremena dok je CIWA-Ar ≥ 10. Prije svake doze ponovno procijeni, ne daj ako je pospan",
+"Starija dob, ciroza ili plućna bolest: lorazepam · 1-2 mg · p.o. ili i.v. · umjesto diazepama",
+"Tiamin · 200-300 mg u 100 ml NaCl 0,9 % · i.v. kroz 30 min · jednom dnevno. Kod smetenosti, ataksije ili očnih znakova: 500 mg svakih 8 h",
+"Magnezijev sulfat · 2 g u 100 ml · i.v. kroz 1 h · ako je nizak. Nadoknadi kalij ako je < 3,5 mEq/L",
+"Laboratorij: glukoza, elektroliti, magnezij, fosfat, kreatinin, jetreni nalazi, KKS, INR. CT glave kod traume, žarišnih znakova ili prvih konvulzija",
+"Zovi me ako: CIWA-Ar ≥ 19, konvulzije, halucinacije sa smetenošću, temperatura > 38 °C, puls > 120/min, više od 40 mg diazepama u 4 h"
+],
+"discharge": [
+"Dijagnoza: apstinencija od alkohola, blaga do umjerena. Zadnji CIWA-Ar: ___. Zadnje piće: ___",
+"Učinjeno: diazepam ukupno ___ mg, tiamin i promatranje ___ h",
+"Terapija kod kuće: tiamin 100 mg jednom dnevno. Sedativ, samo ako je propisan, svaki dan daje član obitelji: ___",
+"Ne pijte alkohol dok uzimate sedativ i ne vozite. Zajedno Vam mogu zaustaviti disanje",
+"Odmah se vratite ako: konvulzije, smetenost, vidite ili čujete stvari kojih nema, vrućica, ponavljano povraćanje ili misli o samoozljeđivanju",
+"Osoba koja će ostati s Vama: ___",
+"Kontrola: ambulanta za liječenje ovisnosti ili obiteljski liječnik za ___ dana (svakodnevni kontakt prvih 3-5 dana)"
+],
+"card": "139"
+},
+{
+"id": "h15",
+"t": "Bubrežna kolika, nekomplicirana",
+"sp": "renal",
+"orders": [
+"Prehrana: normalna, piti prema žeđi. Forsiranje tekućine ne pomaže",
+"Nadzor: bol 0-10 nakon 30 min i 1 h, temperatura, tlak i diureza",
+"Venski put: zatvorena kanila",
+"Ketorolak · 30 mg (15 mg ako ≥ 65 godina ili < 50 kg) · i.v. kroz najmanje 15 s · jednom, može se ponoviti svakih 6 h, maksimalno 90 mg na dan (60 mg ako ≥ 65 godina ili < 50 kg). Ne kod bubrežnog zatajenja, aktivnog ulkusa, antikoagulacije ni trudnoće",
+"Paracetamol · 1 g · i.v. kroz 15 min · svakih 8 h",
+"Ako je bol > 6 nakon 30 min: morfin · 0,05-0,1 mg/kg · i.v. kroz 5 min · može se ponoviti za 15 min",
+"Ondansetron · 4 mg · i.v. kroz 2-5 min · svakih 8 h kod povraćanja",
+"Pretrage: urin, kreatinin, KKS, test na trudnoću. Urinokultura kod znakova infekcije",
+"Slikovno: UZV ili niskodozni CT. Iznad 50 godina: pogledaj aortu",
+"Zovi me ako: temperatura ≥ 38 °C, nema mokraće, solitarni bubreg, bol nije pod kontrolom nakon 2 h, hipotenzija"
+],
+"discharge": [
+"Dijagnoza: bubrežna kolika. Kamenac od ___ mm u ___. Kreatinin ___",
+"Učinjeno: liječenje boli, pretrage urina i krvi, slikovna obrada: ___",
+"Terapija kod kuće: ibuprofen 400-600 mg svakih 8 h s hranom ___ dana (najviše 5-7). Po potrebi dodajte paracetamol 1 g svakih 8 h",
+"Tamsulozin 0,4 mg jednom dnevno do 4 tjedna, samo ako je propisan (kamenac u donjem ureteru veći od 5 mm): ___. Može izazvati vrtoglavicu pri ustajanju",
+"Mokrite kroz cjedilo i sačuvajte kamenac za analizu",
+"Odmah se vratite ako: vrućica ili zimica, ne možete mokriti, povraćanje zbog kojeg ne možete uzeti lijekove ili bol koja ne prolazi",
+"Kontrola: urolog za ___ dana (najbolje 7-14) sa snimkom koja potvrđuje da je kamenac izašao"
+],
+"card": "069"
+},
+{
+"id": "h16",
+"t": "Nekomplicirani cistitis kod žene",
+"sp": "infecto",
+"orders": [
+"Prehrana: normalna, tekućina na usta",
+"Nadzor: jednom izmjeriti vitalne znakove. Temperatura mora biti < 38 °C",
+"Venski put: nije potreban",
+"Pregledaj: bez lumbalne bolnosti, bez vaginalnog iscjetka. Test na trudnoću ako je moguća",
+"Nitrofurantoin (makrokristali/monohidrat) · 100 mg · p.o. · svakih 12 h tijekom 5 dana. Ne ako je klirens kreatinina < 30-45 ml/min ili sumnja na pijelonefritis",
+"Alternativa: fosfomicin-trometamol · 3 g · p.o. · jednokratno, natašte",
+"Ibuprofen · 400 mg · p.o. · svakih 8 h kod boli, tijekom 2-3 dana",
+"Pretrage: test-traka urina ako postoji dvojba. Urinokultura samo kod trudnoće, recidiva, neuspjeha liječenja ili rizika od rezistencije",
+"Zovi me ako: vrućica, povraćanje, lumbalna bol, trudnoća, retencija urina"
+],
+"discharge": [
+"Dijagnoza: nekomplicirani cistitis (upala mokraćnog mjehura)",
+"Učinjeno: pregled i ___. Poslana kultura: ___",
+"Terapija kod kuće: ___, doza ___, svakih ___ h tijekom ___ dana. Popijte do kraja i ako se osjećate bolje",
+"Pijte normalno. Nitrofurantoin se uzima s hranom i može obojiti mokraću smeđe, što je bezopasno",
+"Odmah se vratite ako: vrućica ili zimica, bol u leđima, povraćanje, ili ste trudni ili mislite da biste mogli biti",
+"Kontrola: obiteljski liječnik ako nema poboljšanja za 2-3 dana ili se tegobe vrate unutar 2 tjedna. Ako ste dobro, kontrola urina nije potrebna"
+],
+"card": "077"
+},
+{
+"id": "h17",
+"t": "Pijelonefritis, promatranje i rani otpust",
+"sp": "infecto",
+"orders": [
+"Prehrana: normalna prema podnošljivosti",
+"Nadzor: temperatura, tlak, puls i frekvencija disanja svakih sat vremena. NEWS2 pri dolasku i prije otpusta",
+"Venski put: jedan",
+"Ceftriakson · 1-2 g u 100 ml NaCl 0,9 % · i.v. kroz 30 min · sada jedna doza, zatim svakih 24 h ako se hospitalizira",
+"Balansirani kristaloid · 1000 ml · i.v. · kroz 2 h kod povraćanja ili dehidracije",
+"Paracetamol · 1 g · p.o. ili i.v. · svakih 8 h",
+"Ondansetron · 4 mg · i.v. kroz 2-5 min · svakih 8 h kod povraćanja",
+"Pretrage: urin, urinokultura prije antibiotika, KKS, kreatinin, elektroliti, test na trudnoću. Laktat i hemokulture kod sumnje na sepsu",
+"UZV danas kod: kolike, kamenaca, bubrežnog zatajenja, solitarnog bubrega, muškarca ili bez poboljšanja za 48-72 h",
+"Zovi me ako: sistolički tlak < 100 mmHg, laktat > 2 mmol/L, trudnoća, opstrukcija, ne može uzimati p.o. terapiju"
+],
+"discharge": [
+"Dijagnoza: pijelonefritis (upala bubrega), bez opstrukcije",
+"Učinjeno: urinokultura poslana ___, ceftriakson ___ g i.v. Nalaz kulture provjerit će: ___",
+"Terapija kod kuće (odabrati prema lokalnoj rezistenciji): ciprofloksacin 500 mg svakih 12 h tijekom 7 dana, ili ___ svakih ___ h tijekom ___ dana",
+"Paracetamol 1 g svakih 8 h kod vrućice ili boli. Vrućica može trajati 48-72 sata",
+"Odmah se vratite ako: vrućica nakon 3 dana antibiotika, povraćanje zbog kojeg ga ne možete uzeti, nesvjestica, smetenost ili malo mokraće",
+"Ako uzimate ciprofloksacin i osjetite bol u tetivi, prekinite ga i nazovite nas",
+"Kontrola: obiteljski liječnik za ___ dana (najbolje 2-3) s nalazom kulture"
+],
+"card": "078"
+},
+{
+"id": "h18",
+"t": "Celulitis, negnojni",
+"sp": "infecto",
+"orders": [
+"Prehrana: normalna",
+"Položaj: zahvaćeni ekstremitet povišen. Označi rub crvenila olovkom, s datumom i satom",
+"Nadzor: temperatura, puls i tlak svaka 4 h. Usporedi bol s izgledom kože",
+"Venski put: samo kod sistemskih znakova ili ako p.o. liječenje nije moguće",
+"Blagi: cefaleksin · 500 mg · p.o. · svakih 6 h tijekom 5 dana",
+"Sa sistemskim znakovima: cefazolin · 1-2 g · i.v. kroz 5 min ili u 50 ml kroz 30 min · svakih 8 h",
+"Teška alergija na penicilin: klindamicin · 300-450 mg p.o. svakih 6-8 h, ili 600 mg i.v. svakih 8 h",
+"Gnoj, apsces ili rizik od MRSA-e: dreniraj i dodaj trimetoprim-sulfametoksazol · 160/800 mg · p.o. · svakih 12 h",
+"Paracetamol · 1 g · p.o. · svakih 8 h. Pretrage samo kod sistemskih znakova: KKS, kreatinin, natrij, CRP, glukoza",
+"Zovi me ako: bol nerazmjerna nalazu, bule, ljubičasta koža, krepitacije, hipotenzija, smetenost, širenje izvan oznake u nekoliko sati"
+],
+"discharge": [
+"Dijagnoza: celulitis (infekcija kože) ___",
+"Učinjeno: pregled, rub označen ___ u ___, dana prva doza antibiotika",
+"Terapija kod kuće: cefaleksin 500 mg svakih 6 h tijekom 5 dana, ili ___. Može se produljiti ako nema poboljšanja",
+"Držite ekstremitet povišen. Crvenilo se može malo proširiti u prvih 24-48 sati",
+"Odmah se vratite ako: vrlo jaka bol, mjehuri, crna ili ljubičasta koža, vrućica sa zimicom, ili crvenilo koje nakon 48 sati jasno prelazi oznaku",
+"Kontrola: pregled za ___ dana (najbolje 48-72 h). Liječite raspukline između prstiju i suhu kožu da spriječite novu epizodu"
+],
+"card": "079"
+},
+{
+"id": "h19",
+"t": "Akutni gastroenteritis s blagom dehidracijom",
+"sp": "gastro",
+"orders": [
+"Prehrana: oralna rehidracijska otopina u malim gutljajima, 200-400 ml nakon svake rijetke stolice. Lagana hrana čim je podnosi",
+"Nadzor: tlak ležeći i stojeći, puls, diureza. Broj stolica",
+"Venski put: samo ako p.o. put ne uspije ili kod umjerene do teške dehidracije",
+"Po potrebi: balansirani kristaloid (Ringerov laktat) · 1000 ml · i.v. · kroz 1-2 h, zatim ponovno procijeni. Sporije kod srčanog ili bubrežnog zatajenja",
+"Ondansetron · 4-8 mg · p.o. ili i.v. kroz 2-5 min · svakih 8 h kod povraćanja. Ne kod dugog QT-a",
+"Loperamid · 4 mg, zatim 2 mg nakon svake rijetke stolice, maksimalno 16 mg na dan · p.o. · samo bez vrućice i krvi",
+"Antibiotik samo kod dizenterije s vrućicom, sepse ili teškog putničkog proljeva: azitromicin · 1 g jednokratno ili 500 mg svakih 24 h tijekom 3 dana · p.o.",
+"Laboratorij samo kod teške slike, starijih ili imunosuprimiranih: kreatinin, elektroliti, glukoza, KKS. Stolica kod krvi, vrućice, nedavnih antibiotika ili > 7 dana",
+"Obustavi tijekom dehidracije: ACE inhibitor, diuretik, metformin, SGLT2 inhibitor, NSAR",
+"Zovi me ako: stalna bol u trbuhu, krv u stolici, sistolički tlak < 100 mmHg, smetenost, bez mokraće 6 h"
+],
+"discharge": [
+"Dijagnoza: akutni gastroenteritis, blaga dehidracija",
+"Učinjeno: rehidracija s ___ i liječenje povraćanja. Prije otpusta podnosili ste tekućinu na usta",
+"Terapija kod kuće: oralna rehidracijska otopina nakon svake rijetke stolice. Jedite što podnosite, izbjegavajte alkohol. ___ svakih ___ h kod povraćanja",
+"Lijekovi koje treba privremeno obustaviti dok ne budete normalno jeli i pili: ___",
+"Perite ruke sapunom. Ne pripremajte hranu drugima dok ne prođe 48 sati od zadnje epizode",
+"Odmah se vratite ako: krv u stolici ili povraćenom sadržaju, stalna bol u trbuhu, vrućica iznad 38,5 °C dulje od 2 dana, nesvjestica ili bez mokraće 8 sati",
+"Kontrola: obiteljski liječnik za ___ dana ako proljev traje dulje od 7 dana"
+],
+"card": "092"
+},
+{
+"id": "h20",
+"t": "Krvarenje iz gornjeg GI trakta, nevarikozno, hospitalizirano",
+"sp": "gastro",
+"orders": [
+"Prehrana: ništa na usta do endoskopije",
+"Nadzor: kontinuirani EKG i SpO2, tlak i puls svakih 15 min do stabilizacije, zatim svakih sat vremena. Diureza",
+"Venski put: dva širokog promjera (16-18 G). Balansirani kristaloid u bolusima od 250-500 ml kod hipotenzije",
+"Pantoprazol · 80 mg · i.v. kroz 5 min · jednom, zatim 40 mg svakih 12 h",
+"Eritromicin · 250 mg u 100 ml NaCl 0,9 % · i.v. kroz 30 min · jednom, 30-90 min prije endoskopije. Provjeri QT",
+"Eritrociti ako je hemoglobin < 7 g/dL (< 8 g/dL kod kardiovaskularne bolesti). Ne čekaj kod masivnog krvarenja",
+"Obustavi: NSAR, antikoagulans. ASK u sekundarnoj prevenciji: ne ukidaj, ili rano ponovno uvedi nakon endoskopije. Dvojnu antiagregacijsku terapiju uz nedavni stent ne ukidaj bez kardiologa",
+"Laboratorij: KKS, krvna grupa i križna proba, INR, ureja, kreatinin, elektroliti, jetreni nalazi. Hemoglobin svakih 6 h. Glasgow-Blatchford: ___",
+"Endoskopija unutar 24 h od dolaska, nakon stabilizacije. Vrijeme zahtjeva: ___",
+"Zovi me ako: svježa hematemeza, sistolički tlak < 100 mmHg, puls > 110/min, pad hemoglobina ≥ 2 g/dL, pospanost"
+],
+"discharge": [
+"Dijagnoza: krvarenje iz gornjeg dijela probavnog sustava. Endoskopija: ___. Hemoglobin pri otpustu ___ g/dL",
+"Učinjeno: endoskopija ___, liječenje ___, transfuzija ___ doza. Helicobacter pylori: ___",
+"Terapija kod kuće: ___ (zaštita želuca) ___ mg svakih ___ h tijekom ___ tjedana",
+"Acetilsalicilna kiselina ili antikoagulans: ponovno uvesti ___ dana ___. Nikad ne uzimajte ibuprofen, diklofenak ni naproksen",
+"Odmah se vratite ako: povraćate krv ili sadržaj poput taloga kave, imate crnu ili krvavu stolicu, izgubite svijest ili imate bol u prsima",
+"Izbjegavajte alkohol i duhan",
+"Kontrola: gastroenterolog za ___ dana s KKS-om i radi preuzimanja nalaza biopsije"
+],
+"card": "088"
+},
+{
+"id": "h21",
+"t": "Blagi akutni pankreatitis",
+"sp": "gastro",
+"orders": [
+"Prehrana: na usta s malo masti čim podnosi, unutar 24 h. Ništa na usta samo kod povraćanja",
+"Nadzor: tlak, puls, SpO2 i diureza svaka 4 h. Cilj diureza > 0,5 ml/kg/h. SIRS svakih 12 h",
+"Venski put: jedan širokog promjera",
+"Ringerov laktat · 10 ml/kg bolus kroz 2 h samo kod hipovolemije, zatim 1,5 ml/kg/h · i.v. · ponovno procijeni nakon 12, 24 i 48 h i prekini kad pije",
+"Paracetamol · 1 g · i.v. kroz 15 min · svakih 8 h",
+"Morfin · 0,05-0,1 mg/kg · i.v. kroz 5 min · svaka 4 h ako je bol > 4",
+"Ondansetron · 4 mg · i.v. kroz 2-5 min · svakih 8 h kod mučnine",
+"Bez profilaktičkih antibiotika. Enoksaparin · 40 mg · s.c. · svakih 24 h kod smanjene pokretljivosti",
+"Pretrage: lipaza, jetreni nalazi, kalcij, trigliceridi, kreatinin, ureja, hematokrit, glukoza, UZV abdomena. Ureja i hematokrit svakih 12-24 h. CT samo kod dvojbe ili pogoršanja nakon 48-72 h",
+"Zovi me ako: SpO2 < 92 %, diureza < 0,5 ml/kg/h, sistolički tlak < 100 mmHg, vrućica sa žuticom, smetenost"
+],
+"discharge": [
+"Dijagnoza: blagi akutni pankreatitis. Uzrok: ___",
+"Učinjeno: tekućina, liječenje boli i ultrazvuk: ___. Jedete bez boli",
+"Terapija kod kuće: paracetamol 1 g svakih 8 h kod boli. Obroci s malo masti. Bez ikakvog alkohola",
+"Ako su uzrok žučni kamenci: operacija žučnog mjehura tijekom ovog boravka ili ___. Nemojte je odgađati",
+"Odmah se vratite ako: jaka bol u trbuhu, ponavljano povraćanje, vrućica, žuta koža ili otežano disanje",
+"Kontrola: kirurg ili gastroenterolog za ___ dana (najbolje 7-14)"
+],
+"card": "091"
+},
+{
+"id": "h22",
+"t": "Akutni divertikulitis, nekomplicirani",
+"sp": "cirugia",
+"orders": [
+"Prehrana: bistra tekućina, proširivati kako bol popušta",
+"Nadzor: temperatura, puls, tlak i pregled abdomena svaka 4 h",
+"Venski put: zatvorena kanila",
+"Paracetamol · 1 g · p.o. ili i.v. · svakih 8 h. Izbjegavaj NSAR i, ako je moguće, opioide",
+"Balansirani kristaloid · 1000 ml · i.v. · kroz 4 h ako ne pije",
+"Bez rutinskog antibiotika ako je inače zdrav, a CT ne pokazuje komplikacije",
+"Antibiotik kod imunosupresije, krhkosti, sistemskih znakova, CRP > 140 mg/L, leukocita > 15.000/mm³ ili dugog upaljenog segmenta: amoksicilin-klavulanat · 875/125 mg · p.o. · svakih 8-12 h tijekom 4-7 dana",
+"Alergija na penicilin: ciprofloksacin · 500 mg svakih 12 h, s metronidazolom · 500 mg svakih 8 h · p.o.",
+"Pretrage: CT s kontrastom, KKS, CRP, kreatinin, urin, test na trudnoću ako je moguća",
+"Zovi me ako: tvrd trbuh, temperatura > 38,5 °C, povraćanje, sistolički tlak < 100 mmHg, apsces ili slobodan zrak na CT-u"
+],
+"discharge": [
+"Dijagnoza: akutni nekomplicirani divertikulitis, potvrđen CT-om",
+"Učinjeno: CT, krvne pretrage i liječenje boli. CRP: ___",
+"Terapija kod kuće: paracetamol 1 g svakih 8 h. Antibiotik: ___ do ___, ili nije potreban: ___",
+"Tekuća ili lagana hrana 2-3 dana, zatim normalna. Kasnije više vlakana. Izbjegavajte ibuprofen i slične lijekove",
+"Odmah se vratite ako: bol se pojača ili proširi na cijeli trbuh, vrućica iznad 38 °C, povraćanje, nema vjetrova ni stolice, ili krvarenje",
+"Kontrola: pregled za ___ dana (najbolje 2-3). Kolonoskopija za 6-8 tjedana ako je niste nedavno obavili"
+],
+"card": "166"
+},
+{
+"id": "h23",
+"t": "Tranzitorna ishemijska ataka, visok rizik",
+"sp": "neuro",
+"orders": [
+"Prehrana: ništa na usta do provjere gutanja, zatim normalna",
+"Nadzor: kontinuirani EKG ≥ 24 h, tlak i neurološki status svakih sat vremena tijekom 4 h, zatim svaka 4 h",
+"Venski put: zatvorena kanila",
+"Prvo: CT ili MR glave bez krvarenja. Prije toga bez antiagregacijskog lijeka",
+"Acetilsalicilna kiselina · 300 mg · p.o. · jednom, zatim 75-100 mg svakih 24 h",
+"Klopidogrel · 300 mg · p.o. · jednom, zatim 75 mg svakih 24 h tijekom 21 dana. Ako je ABCD2 ≥ 4, unutar 24 h i bez kardioembolijskog uzroka",
+"Kod fibrilacije atrija: antikoagulans umjesto dvojne antiagregacijske terapije. Vrijeme uvođenja odredi s neurologom",
+"Atorvastatin · 80 mg · p.o. · svakih 24 h",
+"Pretrage: danas CT ili MR angiografija vrata i mozga, EKG, glukoza, KKS, kreatinin, INR, lipidi, HbA1c, UZV srca",
+"Zovi me ako: bilo koji novi deficit, čak i kratak (aktiviraj protokol za moždani udar), tlak > 220/120 mmHg, glukoza < 70 mg/dL [3,9 mmol/L]"
+],
+"discharge": [
+"Dijagnoza: tranzitorna ishemijska ataka (upozorenje na moždani udar). ABCD2 ___",
+"Učinjeno: snimka mozga ___, vratne arterije ___, EKG ___",
+"Terapija kod kuće: acetilsalicilna kiselina ___ mg jednom dnevno, uz klopidogrel 75 mg jednom dnevno do ___ (21 dan), zatim samo ___",
+"Atorvastatin ___ mg jednom dnevno. Lijek za tlak: ___. Nijedan ne prekidajte na svoju ruku. Ne pušite",
+"Odmah se vratite i zovite hitnu pomoć ako: iskrivljeno lice, slaba ruka ili noga, otežan govor, gubitak vida ili ravnoteže, čak i ako prođe",
+"Ne vozite dok Vam specijalist ne dopusti. Pridržavajte se lokalnih propisa",
+"Kontrola: neurolog ili ambulanta za moždani udar za ___ dana (najbolje unutar 7)"
+],
+"card": "103"
+},
+{
+"id": "h24",
+"t": "Napadaj migrene",
+"sp": "neuro",
+"orders": [
+"Prehrana: normalna prema podnošljivosti",
+"Okolina: tiha, zamračena soba",
+"Nadzor: bol 0-10 nakon 30 min, 1 h i 2 h. Tlak jednom",
+"Venski put: jedan. NaCl 0,9 % · 500 ml · i.v. kroz 1 h kod povraćanja",
+"Metoklopramid · 10 mg u 50-100 ml NaCl 0,9 % · i.v. kroz 15 min · jednom, može se ponoviti nakon 6 h, maksimalno 30 mg na dan",
+"Ketorolak · 30 mg (15 mg ako ≥ 65 godina ili < 50 kg) · i.v. kroz najmanje 15 s · jednom. Ne u trudnoći, kod ulkusa ni bubrežnog zatajenja",
+"Ako u 24 h nije uzeo triptan ni ergotamin i nema vaskularnu bolest ni nereguliranu hipertenziju: sumatriptan · 6 mg · s.c. · jednom",
+"Za sprječavanje recidiva: deksametazon · 10 mg · i.v. kroz 5 min · jednom. Bez opioida",
+"Kod nemira ili distonije: prekini metoklopramid i daj difenhidramin · 25-50 mg · i.v. kroz 2-5 min",
+"Zovi me ako: nagli početak, vrućica, ukočen vrat, deficit, trudnoća ili babinje, dob > 50 s novom glavoboljom, bez olakšanja nakon 2 h"
+],
+"discharge": [
+"Dijagnoza: napadaj migrene, bez znakova za uzbunu. Bol pri dolasku ___ /10, pri otpustu ___ /10",
+"Učinjeno: pregled i i.v. terapija s ___",
+"Terapija za sljedeći napadaj, na prvi znak: ibuprofen 400-600 mg ili naproksen 500 mg. Ako je propisano: ___ mg lijeka ___, može se ponoviti nakon 2 h, najviše ___ na dan",
+"Lijekove protiv bolova ne uzimajte više od 10 dana mjesečno: izazivaju još više glavobolja",
+"Danas ne vozite ako ste dobili lijekove koji uspavljuju",
+"Odmah se vratite ako: najjača glavobolja u životu ili nagli početak, vrućica, smetenost, slabost, dvoslike, nesvjestica ili konvulzije",
+"Kontrola: obiteljski liječnik ili neurolog za ___ dana. Donesite dnevnik glavobolje"
+],
+"card": "108"
+},
+{
+"id": "h25",
+"t": "Prvi epileptički napadaj, oporavljen",
+"sp": "neuro",
+"orders": [
+"Prehrana: ništa na usta dok nije potpuno budan, zatim normalna",
+"Sigurnost: podignute ograde kreveta, bočni položaj ako je pospan, sukcija i kisik spremni",
+"Nadzor: SpO2, GCS i vitalni znakovi svakih 15 min tijekom 1 h, zatim svakih sat vremena. Promatraj ≥ 4-6 h",
+"Venski put: jedan",
+"Ako novi napadaj traje > 5 min: lorazepam · 4 mg · i.v. kroz 2 min · može se ponoviti jednom nakon 5 min. Bez venskog puta: midazolam · 10 mg · i.m. · jednom (5 mg ako ≤ 40 kg)",
+"Bez trajnog antiepileptika nakon prvog napadaja ako se oporavio i snimka je uredna. Kod lezije mozga odluči s neurologom",
+"Laboratorij: kapilarna glukoza odmah, natrij, kalcij, magnezij, kreatinin, KKS, test na trudnoću. Toksikologija kod sumnje",
+"Pretrage: EKG (dugi QT, blok), CT glave na hitnoj, EEG unutar ___ dana",
+"Lumbalna punkcija kod vrućice, meningizma ili imunosupresije, nakon CT-a",
+"Zovi me ako: novi napadaj, GCS se ne vrati na početni za 60 min, deficit, vrućica, jaka glavobolja"
+],
+"discharge": [
+"Dijagnoza: prvi epileptički napadaj, oporavljen. Vjerojatni okidač: ___",
+"Učinjeno: krvne pretrage, EKG i snimka mozga: ___",
+"Terapija kod kuće: zasad bez antiepileptika, ili ___ mg lijeka ___ svakih ___ h",
+"Dok Vam neurolog ne dopusti, ne vozite, ne plivajte i ne kupajte se sami, ne penjite se na visinu i ne radite sa strojevima. Dobro spavajte i izbjegavajte alkohol",
+"Ako se ponovi, obitelj treba: okrenuti Vas na bok, ništa ne stavljati u usta, mjeriti vrijeme i zvati hitnu pomoć ako traje dulje od 5 minuta",
+"Odmah se vratite ako: novi napadaj, jaka glavobolja, vrućica, smetenost ili slabost",
+"Kontrola: neurolog za ___ dana (najbolje unutar 14) s EEG-om i MR-om"
+],
+"card": "107"
+},
+{
+"id": "h26",
+"t": "Akutni periferni vertigo",
+"sp": "neuro",
+"orders": [
+"Prehrana: lagana prema podnošljivosti",
+"Mjere protiv pada. Pogled usmjeren u jednu točku",
+"Nadzor: vitalni znakovi svakih sat vremena. Neurološki pregled, hod i nistagmus pri dolasku i prije otpusta",
+"Venski put: samo kod povraćanja",
+"Položajni vertigo s pozitivnim Dix-Hallpikeovim testom: odmah Epleyev manevar, po potrebi ponovi. Bez sedativnih lijekova",
+"Kontinuirani vertigo s povraćanjem: dimenhidrinat · 50 mg · p.o. ili i.m. · svakih 6-8 h, najdulje 3 dana",
+"Ondansetron · 4 mg · p.o. ili i.v. kroz 2-5 min · svakih 8 h kod povraćanja",
+"Vestibularni neuritis unutar 72 h: razmotri prednizon · 50 mg · p.o. · svakih 24 h tijekom 5 dana, zatim postupno snižavaj. Korist nesigurna",
+"Pretrage: kapilarna glukoza, EKG. MR kod bilo kojeg centralnog znaka. Uredan CT ne isključuje moždani udar malog mozga",
+"Zovi me ako: ne može stajati bez pomoći, vertikalni nistagmus ili nistagmus koji mijenja smjer, uredan head impulse test kod kontinuiranog vertiga, glavobolja, dvoslike, dizartrija, novonastala gluhoća"
+],
+"discharge": [
+"Dijagnoza: periferni vertigo: položajni, neuritis ili ___",
+"Učinjeno: neurološki pregled bez znakova moždanog udara, izveden manevar: ___. Prije otpusta možete hodati",
+"Terapija kod kuće: ___ mg lijeka ___ svakih ___ h, najdulje 3 dana. Dulja primjena usporava oporavak",
+"Pokrećite glavu i hodajte čim možete: to ubrzava oporavak. Ustajte polako. Ne vozite i ne penjite se dok imate vrtoglavicu",
+"Odmah se vratite ako: jaka glavobolja, dvoslike, otežan govor ili gutanje, slabost, utrnulost, ne možete hodati ili nagli gubitak sluha",
+"Kontrola: obiteljski liječnik ili otorinolaringolog za ___ dana (najbolje unutar 7)"
+],
+"card": "110"
+},
+{
+"id": "h27",
+"t": "Lakša ozljeda glave, nizak rizik",
+"sp": "trauma",
+"orders": [
+"Prehrana: ništa na usta do odluke o snimanju, zatim lagana",
+"Nadzor: GCS, zjenice i vitalni znakovi svakih 30 min tijekom 2 h, zatim svakih sat vremena tijekom 4 h",
+"Venski put: samo kod povraćanja ili CT-a s drugim ozljedama",
+"Kanadsko pravilo za CT glave: ___ kriterija. Uzima antikoagulans ili antiagregacijski lijek: ___",
+"Paracetamol · 1 g · p.o. · svakih 8 h. Bez NSAR-a i sedativa u prvih 24-48 h",
+"Ondansetron · 4 mg · p.o. ili i.v. · jednom kod mučnine. Ponavljano povraćanje → CT",
+"Rana: isperi, zatvori, cjepivo protiv tetanusa · 0,5 ml · i.m. · ako je potrebno",
+"Procijeni vrat: Kanadsko pravilo za vratnu kralježnicu prije skidanja ovratnika",
+"Pretrage: kapilarna glukoza. INR ako uzima varfarin",
+"Zovi me ako: pad GCS-a ≥ 1 bod, povraćanje ≥ 2 puta, jaka glavobolja, konvulzije, nejednake zjenice, deficit"
+],
+"discharge": [
+"Dijagnoza: lakša ozljeda glave. GCS 15 pri otpustu. CT: ___",
+"Učinjeno: promatranje ___ h i neurološki pregled: uredan",
+"Terapija kod kuće: paracetamol 1 g svakih 8 h kod glavobolje. 48 sati bez ibuprofena, acetilsalicilne kiseline protiv bolova, alkohola i tableta za spavanje. Ako svakodnevno uzimate acetilsalicilnu kiselinu ili antikoagulans, pitajte nas prije odlaska",
+"Odrasla osoba mora biti s Vama 24 sata: ___. Smijete spavati",
+"Mirujte 24-48 sati, zatim se postupno vraćajte aktivnostima. Bez kontaktnih sportova dok liječnik ne dopusti. Blaga glavobolja ili umor mogu trajati danima",
+"Odmah se vratite ako: glavobolja se pojačava, povraćanje, neuobičajena pospanost, smetenost, konvulzije, slabost, nejednake zjenice ili bistra tekućina iz nosa ili uha",
+"Kontrola: obiteljski liječnik za ___ dana"
+],
+"card": "143"
+},
+{
+"id": "h28",
+"t": "Ugriz psa, mačke ili čovjeka, bez duboke ozljede",
+"sp": "trauma",
+"orders": [
+"Prehrana: normalna",
+"Nadzor: jednom izmjeriti vitalne znakove. Pulsevi, osjet i tetive distalno od rane",
+"Venski put: nije potreban kod p.o. liječenja",
+"Peri vodom i sapunom 15 min, zatim ispiraj s ≥ 250-500 ml NaCl 0,9 % u lokalnoj anesteziji",
+"Ne šivaj rane šake, ubodne, mačje, ljudske ni starije od > 12 h. Lice: labavo zatvaranje nakon ispiranja",
+"Amoksicilin-klavulanat · 875/125 mg · p.o. · svakih 12 h tijekom 3-5 dana. Za šaku, lice, mačku, čovjeka, ubodnu ranu ili imunosupresiju",
+"Alergija na penicilin: doksiciklin · 100 mg svakih 12 h, s metronidazolom · 500 mg svakih 8 h · p.o. Ne u trudnoći",
+"Cjepivo protiv tetanusa · 0,5 ml · i.m. · ako je zadnja doza bila prije > 5 godina. Nepoznato ili < 3 doze: dodaj imunoglobulin protiv tetanusa · 250 IJ · i.m. na drugo mjesto",
+"Bjesnoća: procijeni životinju i područje. Ako je indicirano, danas cjepivo i imunoglobulin 20 IJ/kg (ljudski) ili 40 IJ/kg (konjski) u ranu i oko nje. Ugriz čovjeka: procijeni hepatitis B i HIV",
+"RTG kod šake, zgloba, nagnječenja ili mogućeg zuba. Zovi me ako: zahvaćen zglob, tetiva ili kost, ozljeda šake od udarca u zube, znakovi infekcije"
+],
+"discharge": [
+"Dijagnoza: ugriz ___ na ___. Datum i sat: ___",
+"Učinjeno: ispiranje, zatvaranje: ___, cjepivo protiv tetanusa: ___, cjepivo protiv bjesnoće: ___",
+"Terapija kod kuće: amoksicilin-klavulanat 875/125 mg svakih 12 h s hranom tijekom ___ dana, ili ___",
+"Držite ranu čistom, suhom i povišenom. Zavoj mijenjajte svaki dan. Paracetamol 1 g svakih 8 h kod boli",
+"Životinja pod nadzorom 10 dana (pas ili mačka): ___. Ako se razboli, ugine ili nestane, vratite se isti dan. Sljedeće doze protiv bjesnoće: ___",
+"Odmah se vratite ako: jače crvenilo, oteklina, gnoj, vrućica, crvene pruge ili ne možete micati prste",
+"Kontrola: pregled rane za ___ dana (24-48 h)"
+],
+"card": "155"
+},
+{
+"id": "h29",
+"t": "Zdjelična upalna bolest, ambulantno",
+"sp": "gine",
+"orders": [
+"Prehrana: normalna",
+"Nadzor: temperatura, tlak i puls svakih sat vremena tijekom boravka na hitnoj",
+"Venski put: samo kod povraćanja ili vrućice",
+"Test na trudnoću prije liječenja: ___",
+"Ceftriakson · 500 mg (1 g ako ≥ 150 kg) · i.m. · jednokratno",
+"Doksiciklin · 100 mg · p.o. · svakih 12 h tijekom 14 dana",
+"Metronidazol · 500 mg · p.o. · svakih 12 h tijekom 14 dana",
+"Ibuprofen · 600 mg s hranom · p.o. · svakih 8 h. Ondansetron · 4 mg · p.o. · svakih 8 h kod mučnine",
+"Pretrage: PCR na klamidiju i gonoreju, HIV, sifilis, hepatitis B, KKS, CRP, urin, UZV zdjelice kod mase, jake boli ili dvojbe",
+"Zovi me ako: pozitivan test na trudnoću, temperatura > 38,5 °C, povraćanje, tvrd trbuh, adneksalna masa. Te se pacijentice hospitaliziraju"
+],
+"discharge": [
+"Dijagnoza: zdjelična upalna bolest, blaga do umjerena",
+"Učinjeno: pregled, pretrage poslane ___, ceftriakson ___ mg i.m.",
+"Terapija kod kuće: doksiciklin 100 mg svakih 12 h i metronidazol 500 mg svakih 12 h, oba tijekom 14 dana, s hranom i punom čašom vode. Izbjegavajte jako sunce",
+"Bez spolnih odnosa dok Vi i partner ne završite liječenje. Liječenje trebaju i partneri iz zadnjih 60 dana",
+"Ako imate intrauterini uložak (spiralu), može ostati ako se stanje popravi za 48-72 sata",
+"Odmah se vratite ako: jača bol, vrućica, povraćanje zbog kojeg ne možete uzeti tablete, nesvjestica ili izostanak menstruacije",
+"Kontrola: pregled za ___ dana (obavezno unutar 72 h). Ponoviti test na klamidiju i gonoreju za 3 mjeseca"
+],
+"card": "178"
+},
+{
+"id": "h30",
+"t": "Luksacija ramena, reponirana",
+"sp": "trauma",
+"orders": [
+"Prehrana: ništa na usta do repozicije, zatim normalna",
+"Položaj: ruka poduprta u najugodnijem položaju",
+"Prije i nakon repozicije: radijalni puls, pokreti šake, osjet iznad deltoida (n. axillaris): ___",
+"Nadzor: kontinuirani EKG, SpO2, kapnografija ako je dostupna i tlak svakih 5 min tijekom sedacije, zatim svakih 15 min do potpune budnosti",
+"Venski put: jedan. Kisik i pribor za dišni put uz krevet",
+"Lidokain 1 % · 20 ml (200 mg, maksimalno 4,5 mg/kg) · intraartikularno · jednom, čekaj 15 min. Prvi izbor bez sedacije",
+"Ako je potrebna sedacija: propofol · 0,5-1 mg/kg · i.v. kroz 1-3 min · zatim 0,25-0,5 mg/kg svakih 3-5 min. Prepolovi kod starijih. Drugi liječnik za dišni put",
+"Paracetamol · 1 g · p.o. ili i.v. · svakih 8 h",
+"RTG u 2 projekcije prije (osim kod tipičnog recidiva bez traume) i uvijek nakon repozicije",
+"Zovi me ako: odsutan puls, nova utrnulost ili slabost, prijelom vrata humerusa, neuspjela repozicija nakon 2 pokušaja, SpO2 < 92 %"
+],
+"discharge": [
+"Dijagnoza: ___ luksacija ramena, ___ strana, epizoda broj ___",
+"Učinjeno: repozicija ___ u ___, RTG nakon repozicije: ___. Puls i osjet: ___",
+"Terapija kod kuće: ortoza za rame ___ tjedana (obično 1-3). Paracetamol 1 g svakih 8 h, uz ibuprofen 400 mg svakih 8 h s hranom do 5 dana ako ga smijete uzimati",
+"Od danas nekoliko puta na dan pokrećite prste, ručni zglob i lakat. Do kontrole ne podižite ruku u stranu i ne okrećite je prema van",
+"Ne vozite s ortozom ni 24 sata nakon sedacije",
+"Odmah se vratite ako: rame ponovno iskoči, šaka je hladna, blijeda ili utrnula, ne možete micati prste ili se bol jako pojača",
+"Kontrola: ortoped za ___ dana (najbolje unutar 7) radi početka rehabilitacije"
+],
+"card": "153"
+}
+]

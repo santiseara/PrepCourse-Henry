@@ -14,7 +14,8 @@
 ## Estado (30/12/2026)
 - Hecho: guion, voz, landing, 8 productos en PDF, checkout, app con 9 videos en francés, embudo **Activo**. Demo recorrida por la rama «sí» y por la rama «no».
 - **VSL terminado:** `vsl/protocole-jericho-vsl-FR.mp4`, 27:00, 720p, sin avatar hablando. **30/12, Santiago: «no necesitás HeyGen, era todo blurreo».** Henri no aparece en el video: en los momentos del avatar van brolls con movimiento.
-- De Santiago: subir el VSL a Panda y pasar el embed (la landing muestra «La vidéo arrive»), cobro, pixel y dominio.
+- **VSL de Panda en vivo** en la página (30/12): `9133e6f4-dbe5-4943-b1b7-d917bb2eaf48`, botón en el segundo 1302.
+- De Santiago: cobro, pixel y dominio.
 
 ## Aprendizajes
 - ⛔ **30/12, Santiago: el experto no aparece sentado sin hablar.** Si no habla a cámara, no aparece. En su lugar, **brolls copados con movimiento**, nunca una placa ni una imagen quieta.

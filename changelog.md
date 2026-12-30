@@ -1,6 +1,10 @@
 ## 2026-12-30 — Le Protocole Jéricho FR: tienda, app y embudo
 - Creada `WIKI/protocole-jericho-fr.md`; guion del VSL y scripts en OUTPUTS. VSL terminado, con brolls en vez del avatar (pedido de Santiago); regla sumada a `vsl-reglas-de-armado.md`. Embed de Panda en vivo. RAW: nada procesado.
 
+## 2026-12-30: Le Secret de l’Insuline FR, quiz
+
+- Quiz de 28 pantallas en francés, sin promesas médicas ni testimonios inventados. WIKI `secret-de-l-insuline-fr.md` (nueva), index y scripts. RAW: nada procesado.
+
 ## 2026-12-30 — Caza francés, húngaro e inglés: 6 ofertas
 - Creado `OUTPUTS/2026-12-30-caza-fr-hu-en.md` con sus links y scripts; `WIKI/caza-de-ofertas.md` e index actualizados. RAW: nada procesado.
 

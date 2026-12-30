@@ -25,10 +25,14 @@
 - El buscador «Clientes» de Impultienda pide el mail completo, no busca por nombre. Si la compra figura «Pendiente» o no aparece, no hay nada para reenviar.
 - Se abre un anuncio directo con `selected_item_id=<id>&thread_type=FB_AD_POST` en la URL.
 - Tras responder, Meta ofrece «Responder automáticamente a los comentarios»: Cancelar, nunca Guardar.
+- La lista de anuncios se corta a los 10-14 si se la recorre con scroll. Lo que funciona: leer una vez los IDs y entrar a cada anuncio por su link directo, borrando y respondiendo ahí (30/12).
+- Un borrado puede tardar en verse: recargar el anuncio y recontar antes de darlo por hecho.
+- Impultienda avisa «La casilla del comprador está llena»: el mail nunca llegó. Pedirle otro mail o que libere espacio.
+- (30/12) De 4 compradoras que dijeron no haber recibido nada, 3 tenían el mail original entregado y abierto; la otra tenía la casilla llena. Reenviar el mismo mail puede no alcanzar: revisar qué se ve al abrirlo.
 - Lo hecho queda en `localStorage.modDone` del navegador.
 
 ## Preguntas abiertas
-- Reclamos que piden reembolso invocando la garantía de 30 días: falta que Santiago defina qué se contesta.
+- Reclamos que piden reembolso invocando la garantía de 30 días: falta que Santiago defina qué se contesta (el caso de Maloga lo resolvió él y mandó borrar los comentarios, 30/12).
 - Muchos comentarios dicen «no es gratis, te cobran»: el test es gratis y el mapa se paga. ¿Conviene aclararlo en el anuncio?
 
 ## Relacionado

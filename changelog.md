@@ -1,3 +1,6 @@
+## 2026-12-30 — Comentarios de Facebook: primera pasada completa
+- `WIKI/comentarios-de-facebook.md`: entrar por link directo, casillas llenas y hallazgo sobre los mails abiertos. RAW: nada procesado.
+
 ## 2026-12-30 — Comentarios de Facebook: IDs y privados
 - `WIKI/comentarios-de-facebook.md`: IDs de las 6 páginas, lectura de privados y límites del buscador de Impultienda. RAW: nada procesado.
 

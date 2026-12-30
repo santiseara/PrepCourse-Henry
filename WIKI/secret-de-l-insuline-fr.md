@@ -1,6 +1,6 @@
 # Le Secret de l’Insuline (FR)
 
-> Secreto de la Insulina en francés, 16,90 €. Quiz de 28 pantallas terminado el 30/12/2026. Tienda creada con el quiz en vivo; ebooks de la IA de Impul en cola. Palabra clave: **INSULINE FR**.
+> Secreto de la Insulina en francés, 16,90 €. Quiz de 28 pantallas terminado el 30/12/2026. Tienda creada con el quiz en vivo; 8 ebooks provisorios de la IA de Impul listos y pospagos activos. Palabra clave: **INSULINE FR**.
 
 ## Ideas clave
 - Origen: `insulina-latam.impultienda.ar` (no está en el panel de Santiago). Mismo motor React, diseño y animaciones; sin su rastreador ni su CDN.
@@ -10,13 +10,16 @@
 ## Tienda (30/12/2026)
 - ✅ `secret-insuline-fr.impultienda.ar` «🇫🇷 (SI) Le Secret de l’Insuline», creada a mano en francés. Quiz en vivo: 28 pantallas, 0 imágenes rotas, botones a `/checkout`.
 - ✅ Checkout: bloque propio (`checkout-arriba.html`), botón «Payer», 30 días, sin teléfono ni barra de compradores. Precio 17,90 sin tachado.
-- ⏳ Principal + 3 bonos (*Les astuces pour tenir*, *40 desserts plus légers*, *20 smoothies du matin*) generándose con la IA de Impul, estilo Editorial. **Provisorios:** Santiago los reemplaza por el producto definitivo. Textos: `descripciones-ebooks.json`.
+- ✅ Principal + 3 bonos (*Les astuces pour tenir*, *40 desserts plus légers*, *20 smoothies du matin*) generados con la IA de Impul, estilo Editorial. **Provisorios:** Santiago los reemplaza por el producto definitivo. Textos: `descripciones-ebooks.json`.
 - El quiz promete una **aplicación**: los ebooks no la cumplen, tiene que venir con el producto definitivo.
 - `le-secret-de-l-insuline.impultienda.ar` está ocupado: ya hay una versión francesa en vivo, «Plan 3 Ingrédients», a US$ 19,90.
 - Falta (de Santiago): cobro (Multidivisa; hasta entonces dice «AR$ 18»), pixel y dominio.
 
 ## Pospagos (30/12/2026)
-- Funnel `296a231d…` «Disparar siempre», 4 UP en TSL + 4 DS con ruleta, precios internacionales de siempre. **Se activa solo cuando los 4 ebooks estén generados.** Página de gracias en francés. Demo recorrida rechazando todo.
+- Control de los 8 ebooks: francés con «vous», numeración completa (21 días, 30 trucos, 40 postres, 20 smoothies, 40 pedidos, 15 recetas, 14 cenas, 28 días), sin promesas médicas ni de kilos.
+- Flojo: *Menus Complets* (US$ 59,90) no trae gramos por plato y sus listas de compras van por góndola, sin cantidades. *Ventre Confort*: los platos tardan 30-40 min. Varios postres y smoothies suman la chía sin remojo previo.
+- UP2, UP3, UP4 y DS2 se corrigieron para prometer sólo lo que trae cada libro. **Regla: releer el ebook generado antes de dar por buena la página que lo vende.**
+- Funnel `296a231d…` «Disparar siempre», 4 UP en TSL + 4 DS con ruleta, precios internacionales de siempre. **ACTIVO** (se prendió solo al terminar los ebooks). Página de gracias en francés. Demo recorrida rechazando todo.
 
 | N.º | Producto | UP US$ | DS US$ |
 |---|---|---|---|

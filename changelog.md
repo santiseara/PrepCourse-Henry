@@ -1,3 +1,6 @@
+## 2026-12-30 — Le Secret de l’Insuline FR: pospagos activos
+- 8 ebooks controlados, embudo activo y 4 páginas corregidas según lo que trae cada libro. RAW: nada procesado.
+
 ## 2026-12-30 — Comentarios de Facebook: primera pasada completa
 - `WIKI/comentarios-de-facebook.md`: entrar por link directo, casillas llenas y hallazgo sobre los mails abiertos. RAW: nada procesado.
 

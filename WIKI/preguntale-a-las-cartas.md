@@ -23,6 +23,9 @@
 - **Embudo activo:** tercera pregunta → Asistente → 7 Señales → Corte de Linaje, cada uno con su downsell al 50 %. Demo recorrida rechazando todo.
 - 🔑 En Impul, esperar a que «Guardar» o «Crear área» termine antes de cambiar de página: si no, no se guarda.
 
+## Anuncios
+- Título y descripción (29/12/2026): `OUTPUTS/2026-12-29-descripcion-ads-preguntale-a-las-cartas-AR.md`. Faltan los videos.
+
 ## Correcciones de Santiago
 - **29/12/2026 — Sin pie aclaratorio.** Sacar «conversación guiada con respuestas automáticas»; lo quiere aclarar más adelante, él avisa cuándo.
 - **29/12/2026 — Ejemplo de respuesta (idea del socio).** El texto del ejemplo tiene que ser **más sencillo** y el blur tiene que tapar **algo llamativo**, por ejemplo «el año que viene te puede esperar ▒▒▒», con filas tapadas como en los pospagos. Regla: título corto a la vista + dato tapado, y lo tapado tiene que existir en la app. Ahora el ejemplo usa la pregunta que eligió la clienta (`EJ` en `datos.js`).

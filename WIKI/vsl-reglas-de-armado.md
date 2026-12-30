@@ -1,5 +1,7 @@
 # VSL: reglas de armado (checklist viva)
 
+- ⛔ **30/12/2026, Santiago:** el experto o avatar que no habla a cámara **no aparece** (nada de verlo sentado callado). En su lugar van brolls con movimiento, no placas ni imágenes quietas.
+
 ## 🆕 2026-12-14 · Labios corridos por pegar clips con `concat -c copy` (Memoria Activa)
 - **Qué pasó:** el avatar armado estaba perfecto, pero al cortarlo con `-ss` los labios quedaban hasta medio segundo corridos. El `concat` con `-c copy` deja tiempos irregulares en cada unión y el corte por tiempo cae en otro cuadro. Contar cuadros no lo detecta.
 - **Regla:** pegar pasando los cuadros crudos en orden y recodificar, completando cada tramo a su largo exacto (`OUTPUTS/scripts-vsl/memoria/avatar_armar.py`).

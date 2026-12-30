@@ -2,7 +2,7 @@
 - `WIKI/comentarios-de-facebook.md`: IDs de las 6 páginas, lectura de privados y límites del buscador de Impultienda. RAW: nada procesado.
 
 ## 2026-12-30 — Le Secret de l’Insuline FR: tienda
-- Tienda `secret-insuline-fr` creada con quiz, checkout y 4 ebooks provisorios de la IA de Impul. WIKI e index actualizados. RAW: nada procesado.
+- Tienda `secret-insuline-fr` creada con quiz, checkout, 4 + 4 pospagos y 8 ebooks provisorios de la IA de Impul. WIKI e index actualizados. RAW: nada procesado.
 
 ## 2026-12-30 — Comentarios de Facebook
 - Creada `WIKI/comentarios-de-facebook.md` con las reglas de moderación; index actualizado. RAW: nada procesado.

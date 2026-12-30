@@ -13,7 +13,21 @@
 - ⏳ Principal + 3 bonos (*Les astuces pour tenir*, *40 desserts plus légers*, *20 smoothies du matin*) generándose con la IA de Impul, estilo Editorial. **Provisorios:** Santiago los reemplaza por el producto definitivo. Textos: `descripciones-ebooks.json`.
 - El quiz promete una **aplicación**: los ebooks no la cumplen, tiene que venir con el producto definitivo.
 - `le-secret-de-l-insuline.impultienda.ar` está ocupado: ya hay una versión francesa en vivo, «Plan 3 Ingrédients», a US$ 19,90.
-- Falta (de Santiago): cobro (Multidivisa; hasta entonces dice «AR$ 18»), pixel y dominio. Pospagos: preguntado, sin respuesta.
+- Falta (de Santiago): cobro (Multidivisa; hasta entonces dice «AR$ 18»), pixel y dominio.
+
+## Pospagos (30/12/2026)
+- Funnel `296a231d…` «Disparar siempre», 4 UP en TSL + 4 DS con ruleta, precios internacionales de siempre. **Se activa solo cuando los 4 ebooks estén generados.** Página de gracias en francés. Demo recorrida rechazando todo.
+
+| N.º | Producto | UP US$ | DS US$ |
+|---|---|---|---|
+| 1 | L’Assistante Menus (40 pedidos para copiar en una IA) | 59,90 | 35,90 |
+| 2 | Ventre Confort (15 recetas de 5 minutos, panza hinchada) | 39,90 | 23,90 |
+| 3 | Soirées Légères (14 cenas y rutina de noche) | 20,90 | 14,90 |
+| 4 | Menus Complets 3 Ingrédients (28 días) | 59,90 | 29,90 |
+
+- Sin «valor normal» en la línea legal: esos productos nunca se vendieron a otro precio, y en Francia el monto se muestra convertido.
+- Textos y armador: `ups.py`, `descripciones-upsells.json`.
+- Aprendizaje: con ebooks en cola, «Generar todos» queda bloqueado; se lanza cada uno con *Generar con IA → Editorial → Generar*.
 
 ## Qué cambia respecto del original
 - Afuera: «cambian el Ozempic», «hace lo mismo», médica, noticia falsa, 87,4 %, +12.847 mujeres, kilos en 21 días, diagnósticos inventados, testimonios inventados, cupos falsos.

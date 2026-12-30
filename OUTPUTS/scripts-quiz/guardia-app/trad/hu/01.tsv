@@ -1,0 +1,581 @@
+1	Az ügyeleti útmutatód
+2	Tünet, diagnózis vagy gyógyszer
+3	Nincs találat. Próbálj másik szót, vagy nyisd meg a listát szakterület szerint.
+4	Törlés
+5	Főoldal
+6	Protokollok
+7	Eszközök
+8	Mentett
+9	Több
+10	Vissza
+11	Minden perc számít
+12	Amiket futás közben nyitsz meg
+13	180 protokoll 4 kötetben
+14	Legutóbb megnyitott
+15	Az 5 bónuszod
+16	Ami nem várhat
+17	Kardiológia, pulmonológia, sokk és reanimáció
+18	Akut belgyógyászat
+19	Elektrolitok, endokrinológia, vese, infekciók, gasztroenterológia
+20	Neurológia és toxikológia
+21	Neurológia, akut pszichiátria és mérgezések
+22	Trauma, sebészet és szülészet
+23	Trauma, akut has, szülészet-nőgyógyászat
+24	Kötet
+25	Protokoll
+26	{n} protokoll
+27	Összes
+28	Kardiológia
+29	Pulmonológia
+30	Sokk és reanimáció
+31	Elektrolitok
+32	Endokrinológia
+33	Nefrológia és urológia
+34	Infektológia
+35	Gasztroenterológia
+36	Neurológia
+37	Akut pszichiátria
+38	Toxikológia
+39	Trauma
+40	Akut sebészet
+41	Szülészet-nőgyógyászat
+42	Súlyosság
+43	KRITIKUS
+44	MAGAS
+45	KÖZEPES
+46	Ezt kérd először
+47	Ebben a sorrendben add
+48	A lényeg
+49	Erre figyelj
+50	Hívj segítséget vagy helyezd át, ha
+51	Mielőtt kilépsz a kórteremből
+52	Az EKG figyelmeztet
+53	Más néven
+54	Koppints egy számra, és rögzül a beadás ideje
+55	Idők törlése
+56	Rendelés másolása
+57	Másolva
+58	Mentés
+59	Nyomtatás vagy mentés PDF-ként
+60	ml/óra számítása
+61	A protokoll gyógyszerei
+62	Következő
+63	Előző
+64	Felnőtt adagok. Ellenőrizd az adagot, a beteg testsúlyát és a kórházad protokollját.
+65	Zsebdózisok
+66	150 gyógyszer adaggal, hígítással és beadási sebességgel
+67	40 sürgősségi pontrendszer
+68	Koppints a válaszokra, és megkapod az eredményt
+69	30 rendelési lap
+70	Hazaadási tájékoztatóval, másolásra készen
+71	A 25, akit nem küldhetsz haza
+72	Enyhének látszanak, pedig nem azok
+73	Infúziós sebesség kalkulátor
+74	Add meg a testsúlyt és az adagot, megkapod ml/órában
+75	Reanimáció
+76	Kardiovaszkuláris
+77	Légút és szedálás
+78	Fájdalom
+79	Neurológia és pszichiátria
+80	Légzőszervi
+81	Antimikrobás szerek
+82	Endokrin, elektrolit, folyadék
+83	Emésztőszervi
+84	Antidotumok
+85	Véralvadás és vérzés
+86	Szülészet
+87	Adag
+88	Hígítás
+89	Sebesség
+90	Maximum
+91	Kiszerelés
+92	Javallat
+93	Figyelem
+94	Összesen
+95	pont
+96	Az eredményhez válaszolj minden kérdésre
+97	{a} / {b} megválaszolva
+98	Eredmény
+99	Rendelések
+100	Hazaadási tájékoztató
+101	Másolás
+102	Aláírás előtt töltsd ki az üres helyeket (___).
+103	Protokoll megnyitása
+104	Ennek látszik
+105	Ez lehet
+106	Mit kérdezz
+107	Mit kérj
+108	Mielőtt aláírod a hazaadást
+109	Gyógyszer
+110	A beteg testsúlya (kg)
+111	Gyógyszer a zsákban
+112	Össztérfogat (ml)
+113	Állítsd a pumpát erre
+114	ml/óra
+115	Szokásos tartomány
+116	Az adag a szokásos tartományon kívül esik. Ellenőrizd, mielőtt elindítod a pumpát.
+117	Koncentráció
+118	Gyors táblázat ehhez a beteghez
+119	Ez az adag nem függ a testsúlytól.
+120	Standard hígítás
+121	Add meg a testsúlyt, az adagot, a mennyiséget és a térfogatot.
+122	mcg/kg/perc
+123	mcg/perc
+124	mg/kg/óra
+125	mg/óra
+126	mcg/kg/óra
+127	NE/óra
+128	NE/kg/óra
+129	NE/perc
+130	g/óra
+131	mg/perc
+132	mg
+133	NE
+134	g
+135	Még nincs mentett elem. Koppints a csillagra bármelyik protokollnál, és itt egy koppintással eléred.
+136	Mentett protokolljaid
+137	Kiegészítők az útmutatódhoz
+138	Amit a felnőtt protokollok nem fednek le
+139	Megveszem
+140	Egyszeri fizetés. E-mailben érkezik.
+141	Már megvetted? Keresd abban az e-mail-fiókban, amellyel fizettél.
+142	Bezárás
+143	Betűméret
+144	Éjszakai mód
+145	Az útmutatód PDF-ben
+146	Nyomtatáshoz vagy térerő nélküli használathoz
+147	A 180 protokoll, oldalanként egy
+148	Koppints az egyikre, várd meg az előnézetet, és válaszd a „Mentés PDF-ként” lehetőséget vagy a nyomtatódat.
+149	Oldalak előkészítése…
+150	Segítség
+151	Hogyan használjam ügyeletben?
+152	Írd be a keresőbe a tünetet, a diagnózist vagy a gyógyszert. A protokoll kész rendeléssel nyílik meg: mit kérj először, mit adj és milyen sorrendben, melyek a gyakori hibák, és mikor hívj segítséget.
+153	Hogyan mentsem a telefonomra?
+154	iPhone: nyisd meg ezt az oldalt Safariban, koppints a megosztás gombra, és válaszd a „Főképernyőhöz adás” lehetőséget. Android: nyisd meg Chrome-ban, koppints a három pontra, és válaszd a „Hozzáadás a kezdőképernyőhöz” lehetőséget.
+155	Működik térerő nélkül?
+156	Hogy térerő nélkül is biztosan meglegyen, mentsd a telefonodra a PDF-eket a Több menüpontból.
+157	Gyermekekre is vonatkozik?
+158	Nem. Minden adag felnőtteknek szól.
+159	Kapok valamit postán?
+160	Nem. 100%-ban digitális termék: minden itt van, bejelentkezés és havidíj nélkül.
+161	A kórházam másképp csinálja. Mit kövessek?
+162	Mindig a kórházad protokollja az első. Ez az útmutató a nemzetközi ajánlásokat követi, és a többit rendszerezi.
+163	Segítségre van szükségem a vásárlásommal
+164	Válaszolj a vásárláskor kapott e-mailre, és segítünk.
+165	Használat előtt
+166	Gyors referencia orvosoknak és képzett egészségügyi szakembereknek. Nem helyettesíti a klinikai döntést, a szakorvosi konzíliumot, a hivatalos alkalmazási előírást vagy az intézményed protokolljait. A rendelés előtt minden adagot, hígítást és sebességet vess össze a beteg testsúlyával, életkorával, vese- és májfunkciójával, allergiáival, terhességével és a gyógyszer-interakciókkal.
+167	Tartalom
+168	Személyes AI-asszisztens az egyedül vitt ügyeletekhez: írd le az esetet, és másodpercek alatt megkapod a rendelések sorrendjét, az adagokat és a vészjeleket, az éjszaka bármely órájában.
+169	Kész SBO-dokumentáció azokhoz a panaszokhoz, amelyekből a legtöbb per lesz, és hazaadási szövegek: mit mondj és mit írj le, hogy a dokumentációd megvédjen.
+170	A felnőtt kártyák nem vonatkoznak gyermekekre. Ez igen: testsúlyra számolt adagok, térfogatok és a teendők sorrendje gyermeksürgősségi esetekben, fejszámolás nélkül az ágy mellett.
+171	A decembertől februárig megszaporodó esetek, követhető formában: légúti fertőzések, exacerbációk, elesések és más kórképek, az év legforgalmasabb hónapjaira.
+172	Adrenalin
+173	Epinefrin
+174	1 mg/1 ml (1 mg/ml) ampulla
+175	Keringésmegállás, anafilaxia, sokk
+176	Keringésmegállás: 1 mg iv. 3-5 percenként
+177	Anafilaxia: 0,5 mg im. a comb középső-külső részébe, 5 percenként ismételhető
+178	Sokk vagy refrakter anafilaxia: 0,05-1 mcg/kg/perc iv. infúzió
+179	Infúzió: 4 mg 5%-os glükózban, végtérfogat 250 ml (16 mcg/ml)
+180	0,05-1 mcg/kg/perc
+181	Hatásig titrálva
+182	Tapintható pulzussal járó anafilaxiában az első adag im. Megtartott keringésnél az 1 mg iv. bolus halálos lehet.
+183	Noradrenalin
+184	Norepinefrin
+185	4 mg/4 ml (1 mg/ml) ampulla
+186	Szeptikus, vazodilatációs és kardiogén sokk
+187	Kezdés: 0,05-0,1 mcg/kg/perc iv.
+188	2-5 percenként titrálva, cél MAP ≥ 65 Hgmm
+189	Infúzió: 8 mg 5%-os glükózban, végtérfogat 250 ml (32 mcg/ml)
+190	Nézd meg, bázist vagy tartarátot jelöl a címke: 2 mg tartarát = 1 mg bázis. Jó perifériás vénán elindítható, extravasatio figyelése mellett.
+191	Vazopresszin
+192	Argipresszin
+193	20 NE/1 ml ampulla
+194	Noradrenalinra nem reagáló szeptikus sokk
+195	Adj hozzá 0,03 NE/perc iv., ha a noradrenalin eléri a 0,25-0,5 mcg/kg/perc adagot
+196	Infúzió: 20 NE 0,9%-os NaCl-ban, végtérfogat 100 ml (0,2 NE/ml)
+197	0,01-0,04 NE/perc, fix adag
+198	0,04 NE/perc
+199	Nem testsúlyra számolt. Nagyobb adag coronaria-, ujj- és mesenterialis ischaemiát okoz.
+200	Dopamin
+201	200 mg/5 ml (40 mg/ml) ampulla
+202	Bradycardia hypotoniával; másodvonalbeli vazopresszor
+203	Bradycardia vagy sokk: 5-20 mcg/kg/perc iv., titrálva
+204	Infúzió: 400 mg 5%-os glükózban, végtérfogat 250 ml (1,6 mg/ml)
+205	5-20 mcg/kg/perc
+206	20 mcg/kg/perc
+207	Több arrhythmia, mint noradrenalinnal. Kis adagban sem védi a vesét.
+208	Dobutamin
+209	250 mg/20 ml (12,5 mg/ml) injekciós üveg
+210	Kardiogén sokk, alacsony perctérfogat
+211	Kezdés: 2-5 mcg/kg/perc iv., 10 percenként titrálva
+212	Infúzió: 250 mg 5%-os glükózban, végtérfogat 250 ml (1 mg/ml)
+213	2-20 mcg/kg/perc
+214	Vazodilatál: ha a szisztolés < 90 Hgmm, előbb noradrenalint indíts. Tachycardia és arrhythmiák.
+215	Milrinon
+216	10 mg/10 ml (1 mg/ml) ampulla
+217	Alacsony perctérfogat, főleg béta-blokkolót szedőknél
+218	0,375-0,75 mcg/kg/perc iv., általában telítő adag nélkül
+219	Súlyos vesekárosodás: kezdés 0,2 mcg/kg/perc
+220	Infúzió: 20 mg (20 ml) + 80 ml 5%-os glükóz, végtérfogat 100 ml (0,2 mg/ml)
+221	0,375-0,75 mcg/kg/perc
+222	0,75 mcg/kg/perc
+223	Hypotonia és arrhythmiák. Veseelégtelenségben kumulálódik, hatása órákig tart.
+224	Levoszimendán
+225	12,5 mg/5 ml (2,5 mg/ml) injekciós üveg
+226	Akut dekompenzált szívelégtelenség alacsony perctérfogattal
+227	0,1 mcg/kg/perc iv. 24 órán át
+228	Hypotonia esetén: 0,05 mcg/kg/perc
+229	Infúzió: 12,5 mg 5%-os glükózban, végtérfogat 250 ml (50 mcg/ml)
+230	0,05-0,2 mcg/kg/perc
+231	0,2 mcg/kg/perc 24 órán át
+232	Kerüld súlyos hypotoniában vagy ha a CrCl < 30 ml/perc. Az SBO-n hagyd el a telítő adagot. Hatása napokig tart.
+233	Izoproterenol
+234	Izoprenalin
+235	0,2 mg/1 ml ampulla
+236	Atropinra refrakter bradycardia vagy AV-blokk; pauzafüggő torsades
+237	2-10 mcg/perc iv., szívfrekvenciára titrálva
+238	Infúzió: 1 mg 5%-os glükózban, végtérfogat 250 ml (4 mcg/ml)
+239	2-10 mcg/perc
+240	10 mcg/perc (szakorvosi alkalmazásban legfeljebb 20 mcg/perc)
+241	Növeli a szívizom oxigénigényét: akut ischaemiában kerüld. Veleszületett hosszú QT-ben ellenjavallt.
+242	Fenilefrin
+243	10 mg/1 ml ampulla
+244	Anesztézia vagy vazodilatáció okozta hypotonia, áthidalás noradrenalinig
+245	Bolus: 50-200 mcg iv. 2-5 percenként
+246	Infúzió: 10-200 mcg/perc iv.
+247	10 mg 0,9%-os NaCl-ban, végtérfogat 100 ml (100 mcg/ml), bolushoz vagy infúzióhoz
+248	Bolus 20-30 mp alatt. Infúzió 10-200 mcg/perc
+249	200 mcg/perc
+250	Az ampulla a bolusadag 100-szorosa: hígítatlanul soha ne add. Reflexes bradycardia.
+251	Atropin
+252	1 mg/1 ml ampulla (0,5 mg/1 ml is van)
+253	Tünetes bradycardia, szerves foszfát mérgezés
+254	Bradycardia: 1 mg iv. 3-5 percenként
+255	Szerves foszfát: 1-3 mg iv., az adagot 5 percenként duplázd, amíg a tüdő fel nem tisztul
+256	Hígítatlanul
+257	Gyors iv. bolus
+258	3 mg bradycardiában; szerves foszfátnál nincs maximum
+259	Infranodalis blokkban és szívtranszplantáltnál hatástalan: pacemaker kell. < 0,5 mg adag tovább lassíthatja a szívet.
+260	Nátrium-hidrogén-karbonát
+261	8,4% 50 ml (50 mEq, 1 mEq/ml) injekciós üveg
+262	Triciklikus túladagolás széles QRS-sel, hyperkalaemia acidosissal, súlyos metabolikus acidosis
+263	Triciklikus túladagolás: 1-2 mEq/kg iv. bolus, ismételd, amíg QRS < 100 ms vagy pH 7,50-7,55
+264	pH ≤ 7,20 akut vesekárosodással: 60-125 mEq iv. 30 perc alatt, ismétlés vérgáz szerint
+265	Bolus: hígítatlanul. Acidosisban: 1:1 hígítás injekcióhoz való vízzel (4,2%). Infúzió: 150 mEq (150 ml) + 850 ml 5%-os glükóz, végtérfogat 1 liter (150 mEq/l)
+266	Bolus 1-5 perc alatt. Infúzió 150-250 ml/óra
+267	pH 7,55-nél állítsd le
+268	Hypokalaemia, hypocalcaemia, nátriumterhelés. Soha ne menjen egy szereléken kalciummal vagy katekolaminnal. Megfelelő ventiláció szükséges.
+269	Amiodaron
+270	150 mg/3 ml (50 mg/ml) ampulla
+271	VF vagy pulzus nélküli VT, stabil VT, pitvarfibrilláció szívelégtelenségben
+272	Keringésmegállás: 300 mg iv. bolus a 3. sokk után, majd 150 mg az 5. után
+273	Stabil arrhythmia: 150 mg iv. 10 perc alatt, ismételhető, majd 1 mg/perc 6 órán át, ezután 0,5 mg/perc 18 órán át
+274	Telítés: 150 mg 100 ml 5%-os glükózban. Infúzió: 900 mg 5%-os glükózban, végtérfogat 500 ml (1,8 mg/ml)
+275	Telítés legalább 10 perc alatt. Majd 1 mg/perc, ezután 0,5 mg/perc
+276	2,2 g 24 óra alatt
+277	Csak 5%-os glükózban. Ellenjavallt preexcitált pitvarfibrillációban és torsades esetén. Gyorsan adva hypotonia. Phlebitis: tartós adásnál centrális véna.
+278	Adenozin
+279	6 mg/2 ml (3 mg/ml) injekciós üveg
+280	Szabályos, keskeny QRS-ű supraventricularis tachycardia
+281	6 mg iv. gyors bolus
+282	Ha 1-2 perc alatt nincs válasz: 12 mg, a 12 mg egyszer ismételhető
+283	Hígítatlanul, utána azonnal 20 ml 0,9%-os NaCl átmosás
+284	1-2 mp alatti bolus nagy, proximalis vénába
+285	12 mg adagonként (egyes ajánlásokban 18 mg)
+286	Ellenjavallt súlyos asthmában és szabálytalan széles QRS-ű tachycardiában. Kezdj 3 mg-mal dipiridamol, karbamazepin, szívtranszplantáció vagy centrális véna esetén.
+287	Lidokain
+288	Lignokain
+289	2% (20 mg/ml) ampulla, tartósítószer-mentes
+290	VF vagy pulzus nélküli VT, stabil kamrai tachycardia, helyi érzéstelenítés
+291	Keringésmegállás: 1-1,5 mg/kg iv., majd 0,5-0,75 mg/kg 5-10 percenként
+292	Stabil VT: 1-1,5 mg/kg iv. 2-3 perc alatt, majd 1-4 mg/perc
+293	Helyi: legfeljebb 4,5 mg/kg önmagában, 7 mg/kg adrenalinnal
+294	Bolus: hígítatlanul. Infúzió: 1 g 5%-os glükózban, végtérfogat 250 ml (4 mg/ml)
+295	1-4 mg/perc
+296	3 mg/kg iv. összes bolus; helyileg 300 mg önmagában, 500 mg adrenalinnal
+297	Az adrenalintartalmú kiszerelést soha ne add iv. Száj körüli zsibbadás, aluszékonyság vagy görcs → állítsd le: toxicitás.
+298	Prokainamid
+299	1 g/10 ml (100 mg/ml) injekciós üveg
+300	Stabil monomorf VT, preexcitált pitvarfibrilláció
+301	10-17 mg/kg iv., 20-50 mg/perc sebességgel
+302	Majd 1-4 mg/perc
+303	1 g 0,9%-os NaCl-ban, végtérfogat 100 ml (10 mg/ml)
+304	20-50 mg/perc (2-5 ml/perc)
+305	17 mg/kg
+306	Állítsd le, ha a QRS > 50%-kal szélesedik, hypotonia lép fel vagy az arrhythmia megszűnik. Kerüld hosszú QT-ben és szívelégtelenségben.
+307	Digoxin
+308	0,5 mg/2 ml (0,25 mg/ml) ampulla
+309	Gyors kamrai válaszú pitvarfibrilláció szívelégtelenséggel vagy alacsony vérnyomással
+310	0,5 mg iv., majd 0,25 mg iv. 6 óránként
+311	Idős vagy vesekárosodott beteg: felezd az adagot
+312	0,5 mg 50 ml 0,9%-os NaCl-ban
+313	15-30 perc alatt
+314	1,5 mg 24 óra alatt
+315	Előbb rendezd a K⁺- és Mg²⁺-szintet. Hatása órák múlva kezdődik. Preexcitált pitvarfibrillációban ellenjavallt.
+316	Metoprolol
+317	5 mg/5 ml (1 mg/ml) ampulla
+318	Pitvarfibrilláció vagy pitvari flutter, supraventricularis tachycardia
+319	2,5-5 mg iv. 2 perc alatt, 5 percenként ismételhető
+320	5 mg-onként 2-5 perc alatt
+321	15 mg iv.
+322	Kerüld dekompenzált szívelégtelenségben, asthmában, AV-blokkban, sokkban vagy preexcitált pitvarfibrillációban. Ne kombináld iv. verapamillal vagy diltiazemmel.
+323	Eszmolol
+324	100 mg/10 ml (10 mg/ml) injekciós üveg; 2500 mg/250 ml infúziós zsák
+325	Aortadissectio, supraventricularis tachycardia, hypertensiv vészhelyzet
+326	Telítés: 500 mcg/kg iv. 1 perc alatt
+327	Majd 50 mcg/kg/perc, 4-5 percenként 50-nel emelve
+328	Infúzió: 2500 mg 250 ml-ben, felhasználásra kész zsák (10 mg/ml)
+329	50-300 mcg/kg/perc
+330	200 mcg/kg/perc frekvenciakontrollra, 300 mcg/kg/perc hypertoniában
+331	Dissectióban minden vazodilatátor előtt add. A hypotonia a leállítás után 10-30 perccel rendeződik. Ha nincs, labetalol.
+332	Propranolol
+333	1 mg/1 ml ampulla; 40 mg tabletta
+334	Thyreotoxicus krízis, thyreotoxicus tachycardia
+335	Thyreotoxicus krízis: 60-80 mg po. 4-6 óránként
+336	Ha po. nem adható: 0,5-1 mg lassan iv., szükség esetén 5 percenként ismételhető
+337	Iv. legfeljebb 1 mg/perc
+338	Iv. kezdetben 3 mg, EKG-monitorozás mellett
+339	Asthmában ellenjavallt. Alacsony perctérfogatú szívelégtelenségben inkább eszmolol az ITO-n.
+340	Diltiazem
+341	25 mg/5 ml (5 mg/ml) injekciós üveg
+342	0,25 mg/kg iv. 2 perc alatt
+343	Szükség esetén 15 perc múlva: 0,35 mg/kg iv. 2 perc alatt
+344	Majd 5-15 mg/óra
+345	Bolus: hígítatlanul. Infúzió: 125 mg (25 ml) + 100 ml 5%-os glükóz, végtérfogat 125 ml (1 mg/ml)
+346	5-15 mg/óra
+347	15 mg/óra, legfeljebb 24 órán át
+348	Ellenjavallt csökkent ejekciós frakciónál, preexcitált PF-ben és széles QRS-ű tachycardiában. Ha iv. nem elérhető, verapamil vagy metoprolol.
+349	Verapamil
+350	5 mg/2 ml (2,5 mg/ml) ampulla
+351	Supraventricularis tachycardia, pitvarfibrilláció szívelégtelenség nélkül
+352	2,5-5 mg iv. 2 perc alatt
+353	15-30 perc múlva 5-10 mg ismételhető
+354	2 perc alatt; időseknél 3 perc alatt
+355	20 mg
+356	Soha széles QRS-ű tachycardiában, csökkent ejekciós frakciónál, preexcitált PF-ben vagy iv. béta-blokkoló után: keringésmegállás.
+357	Nitroglicerin
+358	Gliceril-trinitrát
+359	50 mg/10 ml (5 mg/ml) ampulla; 0,4 mg sublingualis
+360	Akut tüdőödéma, ischaemiás mellkasi fájdalom, hypertensiv vészhelyzet
+361	Sublingualis: 0,4 mg 5 percenként, legfeljebb 3 adag
+362	Iv.: kezdés 10 mcg/perc, 5 percenként 5-20 mcg/perc emelés
+363	Infúzió: 50 mg 5%-os glükózban, végtérfogat 250 ml (200 mcg/ml)
+364	5-200 mcg/perc
+365	Ellenjavallt jobb kamrai infarctusban, ha a szisztolés < 90 Hgmm, súlyos aortastenosisban, szildenafil után 24 órán, tadalafil után 48 órán belül.
+366	Nátrium-nitroprusszid
+367	50 mg/2 ml injekciós üveg
+368	Hypertensiv vészhelyzet, ha más nem elérhető
+369	Kezdés 0,3 mcg/kg/perc iv., 5 percenként 0,5 mcg/kg/perc emelés
+370	Infúzió: 50 mg 5%-os glükózban, végtérfogat 250 ml (200 mcg/ml), fénytől védve
+371	0,3-5 mcg/kg/perc
+372	10 mcg/kg/perc, legfeljebb 10 percig
+373	Fénytől védd. Cianidtoxicitás nagy adagnál, vese- vagy májelégtelenségben. Kerüld emelkedett koponyaűri nyomásban, coronariaischaemiában és terhességben.
+374	Labetalol
+375	100 mg/20 ml (5 mg/ml) ampulla
+376	Hypertensiv vészhelyzet, stroke, praeeclampsia, aortadissectio
+377	10-20 mg iv. 2 perc alatt, majd 20-80 mg 10 percenként
+378	Vagy infúzió 2 mg/perc, titrálás 0,5-8 mg/perc
+379	Bolus: hígítatlanul. Infúzió: 200 mg (40 ml) + 160 ml 5%-os glükóz, végtérfogat 200 ml (1 mg/ml)
+380	0,5-8 mg/perc
+381	300 mg kumulatív
+382	Ellenjavallt asthmában, AV-blokkban, bradycardiában, akut szívelégtelenségben és kokainmérgezésben. Ha nincs, urapidil vagy nikardipin.
+383	Nikardipin
+384	25 mg/10 ml (2,5 mg/ml) ampulla
+385	Hypertensiv vészhelyzet, stroke, praeeclampsia
+386	Kezdés 5 mg/óra iv., 5-15 percenként 2,5 mg/óra emelés
+387	Infúzió: 25 mg 5%-os glükózban, végtérfogat 250 ml (0,1 mg/ml)
+388	3-15 mg/óra
+389	15 mg/óra
+390	Súlyos aortastenosisban ellenjavallt. Reflexes tachycardia: dissectióban előbb béta-blokkoló. Phlebitis.
+391	Urapidil
+392	50 mg/10 ml (5 mg/ml) ampulla
+393	Hypertensiv vészhelyzet, stroke
+394	12,5-25 mg iv. 20 mp alatt, szükség esetén 5 perc múlva ismételhető
+395	Majd fenntartó 9 mg/óra (tartomány 5-40 mg/óra)
+396	Bolus: hígítatlanul. Infúzió: 100 mg (20 ml) + 30 ml 0,9%-os NaCl, végtérfogat 50 ml (2 mg/ml)
+397	5-40 mg/óra
+398	A koncentráció legfeljebb 4 mg/ml
+399	Két bolus között várj 5 percet: késői hypotonia. Aortaisthmus-stenosisban ellenjavallt. Nem mindenhol kapható: labetalol.
+400	Hidralazin
+401	20 mg/1 ml ampulla
+402	Súlyos hypertonia terhességben
+403	5 mg iv. 2 perc alatt, majd 5-10 mg 20 percenként
+404	20 mg 0,9%-os NaCl-ban, végtérfogat 20 ml (1 mg/ml)
+405	Legalább 2 perc alatt
+406	20 mg, utána válts gyógyszert
+407	Kiszámíthatatlan, késői hypotonia. Reflexes tachycardia: kerüld coronariabetegségben és aortadissectióban.
+408	Fentolamin
+409	5 mg porampulla vagy 10 mg/1 ml ampulla
+410	Phaeochromocytoma-krízis, kokain okozta hypertonia, vazopresszor-extravasatio
+411	Krízis: 1-5 mg iv., 5-15 percenként ismételhető
+412	Extravasatio: 5-10 mg a területbe infiltrálva 12 órán belül
+413	Krízis: hígítás 1 mg/ml-re 0,9%-os NaCl-dal. Extravasatio: 5-10 mg 10 ml 0,9%-os NaCl-ban
+414	Iv. bolus 1 perc alatt
+415	15 mg adagonként
+416	Tachycardia és hypotonia. Phaeochromocytomában alfa-blokád előtt soha ne adj béta-blokkolót.
+417	Kaptopril
+418	25 mg tabletta
+419	Súlyosan magas vérnyomás szervkárosodás nélkül
+420	25 mg po., szükség esetén 1-2 óra múlva ismételhető
+421	Po.
+422	50 mg az első órákban
+423	Ellenjavallt terhességben, korábbi angiooedema és kétoldali veseartéria-stenosis esetén. Ne törekedj normális vérnyomásra az SBO-n.
+424	Amlodipin
+425	5 mg tabletta; 10 mg tabletta
+426	Súlyosan magas vérnyomás szervkárosodás nélkül, kezelés indítása vagy újraindítása
+427	5 mg po. naponta egyszer; esendő időseknél 2,5 mg
+428	10 mg/nap
+429	Hatása lassan, órák alatt alakul ki: az SBO-n ne ismételd gyors hatást várva. Bokaödéma.
+430	Furoszemid
+431	20 mg/2 ml (10 mg/ml) ampulla
+432	Akut tüdőödéma, volumenterhelés
+433	Diuretikumot nem szed: 20-40 mg iv.
+434	Po. kacsdiuretikumot szed: ugyanaz a teljes napi adag iv., vagy legfeljebb 2,5-szerese
+435	Gyenge válasz esetén: dupla adag vagy 5-40 mg/óra
+436	Bolus: hígítatlanul. Infúzió: 200 mg (20 ml) + 180 ml 0,9%-os NaCl, végtérfogat 200 ml (1 mg/ml)
+437	Nagy adagnál iv. legfeljebb 4 mg/perc; infúzió 5-40 mg/óra
+438	600 mg/nap
+439	Gyors, nagy adag → ototoxicitás. Hypertensiv tüdőödémában előbb nitrátot adj. Ellenőrizd a K⁺- és Mg²⁺-szintet.
+440	Ketamin
+441	500 mg/10 ml (50 mg/ml) injekciós üveg
+442	Intubálás sokkban vagy asthmában, procedurális szedálás, analgézia, súlyos agitatio
+443	Intubálás: 1-2 mg/kg iv.; sokkban 0,5-1 mg/kg
+444	Procedurális szedálás: 1 mg/kg iv., majd 0,25-0,5 mg/kg
+445	Analgézia: 0,1-0,3 mg/kg iv. 10-15 perc alatt
+446	Agitatio: 4 mg/kg im.
+447	Bolus: hígítás 10 mg/ml-re 0,9%-os NaCl-dal. Infúzió: 500 mg 0,9%-os NaCl-ban, végtérfogat 250 ml (2 mg/ml)
+448	Szedáló bolus 1 perc alatt; analgézia 10-15 perc alatt; infúzió 0,1-2 mg/kg/óra
+449	Im. 5 mg/kg
+450	Nézd meg az üveget: 10, 50 és 100 mg/ml is létezik. Gyors bolus → apnoe. Laryngospasmus, ébredési reakciók, hányás.
+451	Etomidát
+452	20 mg/10 ml (2 mg/ml) ampulla
+453	Instabil beteg intubálása
+454	Intubálás: 0,3 mg/kg iv.
+455	Sokk: 0,15-0,2 mg/kg iv.
+456	30-60 mp alatt
+457	Csak egyszeri adag: mellékvese-szuppresszió. Myoclonus. Nincs analgetikus hatása. Ha nincs, ketamin.
+458	Propofol
+459	200 mg/20 ml (10 mg/ml) ampulla; 1000 mg/100 ml injekciós üveg
+460	Procedurális szedálás, intubálás utáni szedálás, refrakter status epilepticus
+461	Procedurális szedálás: 0,5-1 mg/kg iv., majd 0,25-0,5 mg/kg 1-3 percenként
+462	Intubálás stabil betegnél: 1,5-2 mg/kg iv.
+463	Lélegeztetett: 0,3-4 mg/kg/óra
+464	Infúzió: 1000 mg 100 ml-ben, hígítatlan 1%-os emulzió (10 mg/ml)
+465	0,3-4 mg/kg/óra
+466	4 mg/kg/óra tartós infúzióban
+467	Hypotonia és apnoe: idősnél vagy sokkban felezd az adagot. Nincs analgetikus hatása. A felbontott üveget 12 óra után dobd ki.
+468	Midazolám
+469	15 mg/3 ml (5 mg/ml) ampulla; 5 mg/5 ml (1 mg/ml) ampulla
+470	Status epilepticus, szedálás, agitatio
+471	Görcsroham véna nélkül: 10 mg im. (> 40 kg)
+472	Procedurális szedálás: 1-2 mg iv. 2-3 percenként
+473	Lélegeztetett: 0,02-0,1 mg/kg/óra
+474	Bolus: hígítás 1 mg/ml-re. Infúzió: 50 mg 0,9%-os NaCl-ban, végtérfogat 50 ml (1 mg/ml)
+475	Bolus 2 perc alatt; infúzió 0,02-0,1 mg/kg/óra
+476	Szedálásra összesen kb. 5 mg; 2,5-3,5 mg, ha > 60 éves
+477	Két hasonló kinézetű hatáserősség: 1 és 5 mg/ml. Légzésdepresszió, opioiddal fokozott. Időseknél felezd az adagot.
+478	Fentanil
+479	500 mcg/10 ml (50 mcg/ml) ampulla; 100 mcg/2 ml ampulla
+480	Súlyos fájdalom, procedurális szedálás, intubálás utáni szedálás
+481	Fájdalom: 0,5-1 mcg/kg iv. 5-10 percenként
+482	Intubálás: 1-3 mcg/kg iv., 3 perccel előtte
+483	Lélegeztetett: 0,5-5 mcg/kg/óra
+484	Bolus: hígítatlanul. Infúzió: 500 mcg (10 ml) + 40 ml 0,9%-os NaCl, végtérfogat 50 ml (10 mcg/ml)
+485	Bolus 1-2 perc alatt; infúzió 0,5-5 mcg/kg/óra
+486	Mikrogramm, nem milligramm. Gyors, nagy adag → mellkasfali rigiditás. Legyen kéznél naloxon és ballonmaszk.
+487	Szukcinilkolin
+488	Szuxametónium
+489	100 mg/2 ml (50 mg/ml) ampulla; 200 mg/10 ml injekciós üveg
+490	Gyors szekvenciájú intubálás
+491	1-1,5 mg/kg iv.
+492	Ha nincs véna: 3-4 mg/kg im.
+493	150 mg im.
+494	Ellenjavallt: hyperkalaemia, > 24-72 órás égés vagy crush sérülés, denervatio, myopathia, malignus hyperthermia. Ilyenkor rokurónium.
+495	Rokurónium
+496	50 mg/5 ml (10 mg/ml) injekciós üveg
+497	Gyors szekvenciájú intubálás, lélegeztetett beteg relaxálása
+498	Intubálás: 1,2 mg/kg iv. (ideális testsúly)
+499	Ismétlés: 0,1-0,2 mg/kg iv.
+500	45-90 percre bénít: azonnal kezdj szedálást és analgéziát. A relaxált beteg ébren lehet.
+501	Szugammadex
+502	200 mg/2 ml (100 mg/ml) injekciós üveg
+503	Rokurónium vagy vekurónium felfüggesztése
+504	Azonnali felfüggesztés 1,2 mg/kg rokurónium után: 16 mg/kg iv.
+505	Mély blokk: 4 mg/kg iv.
+506	Közepes blokk: 2 mg/kg iv.
+507	Iv. bolus 10 mp alatt
+508	16 mg/kg
+509	Bradycardia és anafilaxia. A sikertelen légútbiztosítást nem oldja meg. 7 napig csökkenti a hormonális fogamzásgátló hatását.
+510	Dexmedetomidin
+511	200 mcg/2 ml (100 mcg/ml) injekciós üveg
+512	Enyhe szedálás, agitatio noninvazív lélegeztetés alatt
+513	0,2-1,4 mcg/kg/óra iv., általában telítő adag nélkül
+514	Infúzió: 400 mcg 0,9%-os NaCl-ban, végtérfogat 100 ml (4 mcg/ml)
+515	0,2-1,4 mcg/kg/óra
+516	1,4 mcg/kg/óra
+517	Bradycardia és hypotonia. Relaxált betegnél önmagában nem elég szedálásra.
+518	Paracetamol
+519	Acetaminofen
+520	1 g/100 ml (10 mg/ml) injekciós üveg; 500 mg tabletta
+521	Fájdalom, láz
+522	1 g iv. vagy po. 6-8 óránként
+523	Ha < 50 kg: 15 mg/kg iv. 6 óránként
+524	Felhasználásra kész
+525	Iv. 15 perc alatt
+526	4 g/nap; alultápláltság, alkoholfogyasztás vagy májbetegség esetén legfeljebb 3 g/nap
+527	Add össze az összes forrást, a megfázás elleni és kombinált szereket is. A mg és a ml felcserélése 10-szeres hibát okoz.
+528	Metamizol
+529	Metamizol-nátrium
+530	2 g/5 ml (400 mg/ml) ampulla
+531	Súlyos fájdalom, vesekólika, más szerre nem reagáló láz
+532	1-2 g iv. vagy im. 8 óránként
+533	1-2 g 100 ml 0,9%-os NaCl-ban
+534	15-20 perc alatt
+535	4 g/nap
+536	Több országban betiltott vagy nem kapható: agranulocytosis. Kerüld korábbi vérképzőszervi károsodás esetén és terhességben. Gyors beadás → hypotonia.
+537	Ibuprofén
+538	400 mg tabletta; 600 mg tabletta
+539	Enyhe-közepes fájdalom, pericarditis
+540	Fájdalom: 400 mg po. 6-8 óránként
+541	Pericarditis: 600 mg po. 8 óránként
+542	2,4 g/nap
+543	Kerüld veseelégtelenségben, GI vérzésben, antikoaguláns mellett, szívelégtelenségben és a terhesség 20. hetétől. Pericarditisben adj mellé protonpumpagátlót.
+544	Ketorolak
+545	30 mg/1 ml ampulla
+546	Vesekólika, közepes-súlyos fájdalom
+547	10-15 mg iv. 6 óránként
+548	Vagy 30 mg im. egyszeri adag; 15 mg, ha ≥ 65 éves vagy < 50 kg
+549	Hígítatlanul vagy 50 ml 0,9%-os NaCl-ban
+550	Iv. legalább 15 mp alatt
+551	90 mg/nap; 60 mg/nap, ha ≥ 65 éves vagy < 50 kg. Legfeljebb 5 napig
+552	Iv. 15 mg felett nem csillapít jobban. Ellenjavallt veseelégtelenségben, vérzésveszélyben, peptikus fekélyben és terhességben.
+553	Diklofenák
+554	75 mg/3 ml ampulla; 50 mg tabletta
+555	Vesekólika, mozgásszervi fájdalom
+556	75 mg mélyen im. egyszer, 6 óra múlva ismételhető
+557	50 mg po. 8-12 óránként
+558	Hígítatlanul, im.
+559	150 mg/nap
+560	Ellenjavallt ischaemiás szívbetegségben, szívelégtelenségben, stroke-ban, veseelégtelenségben, aktív fekélyben és a terhesség 20. hetétől. Csak mélyen a farizomba.
+561	Morfin
+562	Súlyos fájdalom
+563	0,05-0,1 mg/kg iv., majd 2-3 mg 5-10 percenként a fájdalom csillapodásáig
+564	Idős vagy esendő: 1-2 mg iv. adagonként
+565	10 mg 0,9%-os NaCl-ban, végtérfogat 10 ml (1 mg/ml)
+566	2-5 perc alatt
+567	Veseelégtelenségben kumulálódik: adj fentanilt. Hypotonia, hányás. Legyen kéznél naloxon.
+568	Tramadol
+569	100 mg/2 ml (50 mg/ml) ampulla; 50 mg kapszula
+570	Közepes fájdalom
+571	50-100 mg iv. vagy po. 6-8 óránként
+572	100 mg 100 ml 0,9%-os NaCl-ban
+573	20-30 perc alatt
+574	400 mg/nap; 300 mg/nap, ha > 75 éves
+575	Csökkenti a görcsküszöböt. Szerotonin-szindróma SSRI vagy MAO-gátló mellett. Hypoglykaemia. Gyorsan adva hányás.
+576	Butilszkopolamin
+577	Hioszcin-butilbromid
+578	Epeúti, bél- vagy hólyagspasmus
+579	20 mg iv. vagy im., szükség esetén 30 perc múlva ismételhető
+580	Lassan iv., 2-5 perc alatt
+581	100 mg/nap

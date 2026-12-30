@@ -1,0 +1,581 @@
+1	Tvoj vodič za dežurstvo
+2	Simptom, dijagnoza ili lijek
+3	Nema rezultata. Probaj drugu riječ ili otvori popis po specijalnosti.
+4	Obriši
+5	Početna
+6	Protokoli
+7	Alati
+8	Spremljeno
+9	Više
+10	Natrag
+11	Minute odlučuju
+12	Oni koje otvaraš u trku
+13	180 protokola u 4 sveska
+14	Nedavno otvoreno
+15	Tvojih 5 bonusa
+16	Što ne može čekati
+17	Kardiologija, pluća, šok i reanimacija
+18	Hitna stanja u internoj medicini
+19	Elektroliti, endokrinologija, bubrezi, infekcije i probava
+20	Neurologija i toksikologija
+21	Neurologija, psihijatrijska hitna stanja i otrovanja
+22	Trauma, kirurgija i opstetricija
+23	Ozljede, akutni abdomen te ginekologija i opstetricija
+24	Svezak
+25	Protokol
+26	{n} protokola
+27	Sve
+28	Kardiologija
+29	Pulmologija
+30	Šok i reanimacija
+31	Elektroliti
+32	Endokrinologija
+33	Nefrologija i urologija
+34	Infektologija
+35	Gastroenterologija
+36	Neurologija
+37	Hitna psihijatrija
+38	Toksikologija
+39	Trauma
+40	Hitna kirurgija
+41	Ginekologija i opstetricija
+42	Težina
+43	NAJVIŠA
+44	VISOKA
+45	UMJERENA
+46	Zatraži prvo
+47	Daj ovim redoslijedom
+48	Zapamti
+49	Pripazi
+50	Zovi ili premjesti ako
+51	Prije izlaska iz sobe
+52	EKG te upozorava
+53	Traži se i kao
+54	Dodirni broj da zabilježiš vrijeme primjene
+55	Poništi vremena
+56	Kopiraj nalog
+57	Kopirano
+58	Spremi
+59	Ispiši ili spremi kao PDF
+60	Izračunaj ml/h
+61	Lijekovi u ovom protokolu
+62	Sljedeći
+63	Prethodni
+64	Doze za odrasle. Provjeri dozu, tjelesnu masu pacijenta i protokol svoje bolnice.
+65	Džepne doze
+66	150 lijekova s dozom, razrjeđenjem i brzinom
+67	40 ljestvica za hitnu
+68	Dodirni odgovore i dobij rezultat
+69	30 predložaka naloga
+70	S otpusnim pismima, spremno za kopiranje
+71	25 pacijenata koje ne šalješ kući
+72	Izgledaju bezazleno, a nisu
+73	Kalkulator infuzije
+74	Upiši masu i dozu, dobiješ ml/h
+75	Reanimacija
+76	Kardiovaskularni
+77	Dišni put i sedacija
+78	Bol
+79	Neurologija i psihijatrija
+80	Respiratorni
+81	Antimikrobni
+82	Endokrini, elektroliti i tekućine
+83	Probavni
+84	Antidoti
+85	Koagulacija i krvarenje
+86	Opstetricija
+87	Doza
+88	Razrjeđenje
+89	Brzina
+90	Maksimum
+91	Oblik
+92	Primjena
+93	Oprez
+94	Ukupno
+95	bodova
+96	Odgovori na sve stavke da vidiš rezultat
+97	Odgovoreno {a} od {b}
+98	Rezultat
+99	Nalozi
+100	Otpusno pismo
+101	Kopiraj
+102	Popuni praznine (___) prije potpisa.
+103	Pogledaj protokol
+104	Izgleda kao
+105	Može biti
+106	Što pitati
+107	Što zatražiti
+108	Prije nego što potpišeš otpust
+109	Lijek
+110	Masa pacijenta (kg)
+111	Lijek u vrećici
+112	Ukupni volumen (ml)
+113	Namjesti pumpu na
+114	ml/h
+115	Uobičajeni raspon
+116	Doza je izvan uobičajenog raspona. Provjeri je prije pokretanja pumpe.
+117	Koncentracija
+118	Brza tablica za ovog pacijenta
+119	Ova doza ne ovisi o tjelesnoj masi.
+120	Standardno razrjeđenje
+121	Upiši masu, dozu, količinu i volumen.
+122	mcg/kg/min
+123	mcg/min
+124	mg/kg/h
+125	mg/h
+126	mcg/kg/h
+127	IJ/h
+128	IJ/kg/h
+129	IJ/min
+130	g/h
+131	mg/min
+132	mg
+133	IJ
+134	g
+135	Još nema spremljenog. Dodirni zvjezdicu na bilo kojem protokolu i bit će ovdje, na jedan dodir.
+136	Tvoji spremljeni protokoli
+137	Dodaci uz tvoj priručnik
+138	Za ono što protokoli za odrasle ne pokrivaju
+139	Kupi sada
+140	Jednokratno plaćanje. Stiže na tvoj e-mail.
+141	Već imaš kupljeno? Potraži u e-pošti s kojom je plaćeno.
+142	Zatvori
+143	Veličina teksta
+144	Noćni način
+145	Tvoj priručnik u PDF-u
+146	Za ispis ili za rad bez signala
+147	Svih 180 protokola, jedan po stranici
+148	Dodirni jedan, pričekaj pregled i odaberi „Spremi kao PDF” ili svoj pisač.
+149	Pripremam stranice…
+150	Pomoć
+151	Kako ga koristim u dežurstvu?
+152	U tražilicu upiši simptom, dijagnozu ili lijek. Protokol se otvara s već napisanim nalogom: što prvo zatražiti, što dati i kojim redom, česte pogreške i kada zvati.
+153	Kako ga spremim na mobitel?
+154	iPhone: otvori ovu stranicu u Safariju, dodirni gumb za dijeljenje i odaberi „Dodaj na početni zaslon”. Android: otvori je u Chromeu, dodirni tri točkice i odaberi „Dodaj na početni zaslon”.
+155	Radi li bez signala?
+156	Da ga sigurno imaš i bez signala, spremi PDF-ove iz odjeljka Više na mobitel.
+157	Pokriva li djecu?
+158	Ne. Sve su doze za odrasle.
+159	Hoće li mi nešto stići poštom?
+160	Ne. Proizvod je 100 % digitalan: sve je ovdje, bez prijave i bez mjesečne naknade.
+161	U mojoj se bolnici radi drukčije. Čega se držim?
+162	Protokol tvoje bolnice uvijek ima prednost. Ovaj priručnik slijedi međunarodne preporuke i posloži ti ostalo.
+163	Trebam pomoć oko kupnje
+164	Odgovori na e-mail koji ti je stigao uz kupnju i pomoći ćemo ti.
+165	Prije korištenja
+166	Priručnik za brzu konzultaciju namijenjen liječnicima i kvalificiranim zdravstvenim djelatnicima. Ne zamjenjuje kliničku prosudbu, mišljenje specijalista, službene informacije o lijeku ni protokole tvoje ustanove. Prije svakog naloga provjeri dozu, razrjeđenje i brzinu prema masi, dobi, funkciji bubrega i jetre, alergijama, trudnoći i interakcijama.
+167	Sadržaj
+168	Osobni AI asistent za dežurstva u kojima nemaš nikoga uz sebe: opišeš slučaj i u nekoliko sekundi dobiješ redoslijed naloga, doze i znakove za uzbunu, u bilo koje doba noći.
+169	Gotovi nalazi s hitne za tegobe koje najčešće završe na sudu, uz upute za otpust: što reći i što napisati da te dokumentacija štiti.
+170	Protokoli za odrasle ne pokrivaju djecu. Ovo pokriva: doze prema masi, volumeni i redoslijed za pedijatrijska hitna stanja, bez računanja uz krevet.
+171	Slučajevi kojih je najviše od prosinca do veljače, spremni za primjenu: respiratorne infekcije, egzacerbacije, padovi i drugo, za najprometnije mjesece u godini.
+172	Adrenalin
+173	Epinefrin
+174	Ampula 1 mg/1 ml (1 mg/ml)
+175	Srčani zastoj, anafilaksija, šok
+176	Srčani zastoj: 1 mg i.v. svakih 3-5 min
+177	Anafilaksija: 0,5 mg i.m. u srednji vanjski dio bedra, ponovi svakih 5 min
+178	Šok ili refraktorna anafilaksija: 0,05-1 mcg/kg/min i.v. infuzija
+179	Infuzija: 4 mg u glukozi 5 %, do ukupno 250 ml (16 mcg/ml)
+180	0,05-1 mcg/kg/min
+181	Titriraj prema učinku
+182	U anafilaksiji s pulsom prva doza ide i.m. Bolus od 1 mg i.v. kod pacijenta s pulsom može ubiti.
+183	Noradrenalin
+184	Norepinefrin
+185	Ampula 4 mg/4 ml (1 mg/ml)
+186	Septički, vazodilatacijski i kardiogeni šok
+187	Počni s 0,05-0,1 mcg/kg/min i.v.
+188	Titriraj svakih 2-5 min do MAP ≥ 65 mmHg
+189	Infuzija: 8 mg u glukozi 5 %, do ukupno 250 ml (32 mcg/ml)
+190	Provjeri piše li na ampuli baza ili tartarat: 2 mg tartarata = 1 mg baze. Početak na perifernu venu prihvatljiv je ako je vena dobra, uz nadzor zbog ekstravazacije.
+191	Vazopresin
+192	Argipresin
+193	Ampula 20 IJ/1 ml
+194	Septički šok koji ne reagira na noradrenalin
+195	Dodaj 0,03 IJ/min i.v. kad noradrenalin dosegne 0,25-0,5 mcg/kg/min
+196	Infuzija: 20 IJ u NaCl 0,9 %, do ukupno 100 ml (0,2 IJ/ml)
+197	0,01-0,04 IJ/min, fiksna doza
+198	0,04 IJ/min
+199	Ne dozira se po kg. Više doze uzrokuju koronarnu, digitalnu i mezenterijsku ishemiju.
+200	Dopamin
+201	Ampula 200 mg/5 ml (40 mg/ml)
+202	Bradikardija s hipotenzijom; vazopresor druge linije
+203	Bradikardija ili šok: 5-20 mcg/kg/min i.v., titriraj
+204	Infuzija: 400 mg u glukozi 5 %, do ukupno 250 ml (1,6 mg/ml)
+205	5-20 mcg/kg/min
+206	20 mcg/kg/min
+207	Više aritmija nego s noradrenalinom. Niska doza ne štiti bubrege.
+208	Dobutamin
+209	Bočica 250 mg/20 ml (12,5 mg/ml)
+210	Kardiogeni šok, nizak srčani minutni volumen
+211	Počni s 2-5 mcg/kg/min i.v., titriraj svakih 10 min
+212	Infuzija: 250 mg u glukozi 5 %, do ukupno 250 ml (1 mg/ml)
+213	2-20 mcg/kg/min
+214	Vazodilatira: ako je sistolički < 90 mmHg, prvo uvedi noradrenalin. Tahikardija i aritmije.
+215	Milrinon
+216	Ampula 10 mg/10 ml (1 mg/ml)
+217	Nizak minutni volumen, osobito uz beta-blokatore
+218	0,375-0,75 mcg/kg/min i.v., obično bez udarne doze
+219	Teško oštećenje bubrega: počni s 0,2 mcg/kg/min
+220	Infuzija: 20 mg (20 ml) + 80 ml glukoze 5 %, ukupno 100 ml (0,2 mg/ml)
+221	0,375-0,75 mcg/kg/min
+222	0,75 mcg/kg/min
+223	Hipotenzija i aritmije. U bubrežnom zatajenju se nakuplja, a učinak traje satima.
+224	Levosimendan
+225	Bočica 12,5 mg/5 ml (2,5 mg/ml)
+226	Akutno dekompenzirano srčano zatajenje s niskim minutnim volumenom
+227	0,1 mcg/kg/min i.v. tijekom 24 h
+228	Ako je hipotenzija: 0,05 mcg/kg/min
+229	Infuzija: 12,5 mg u glukozi 5 %, do ukupno 250 ml (50 mcg/ml)
+230	0,05-0,2 mcg/kg/min
+231	0,2 mcg/kg/min tijekom 24 h
+232	Izbjegavaj kod teške hipotenzije ili CrCl < 30 ml/min. Na hitnoj bez udarne doze. Učinak traje danima.
+233	Izoprenalin
+234	Izoproterenol
+235	Ampula 0,2 mg/1 ml
+236	Bradikardija ili AV blok refraktorni na atropin; torsades ovisan o pauzi
+237	2-10 mcg/min i.v., titriraj prema srčanoj frekvenciji
+238	Infuzija: 1 mg u glukozi 5 %, do ukupno 250 ml (4 mcg/ml)
+239	2-10 mcg/min
+240	10 mcg/min (specijalistički do 20 mcg/min)
+241	Povećava potrošnju kisika u miokardu: izbjegavaj u akutnoj ishemiji. Kontraindiciran kod kongenitalnog dugog QT-a.
+242	Fenilefrin
+243	Ampula 10 mg/1 ml
+244	Hipotenzija zbog anestezije ili vazodilatacije, most do noradrenalina
+245	Bolus: 50-200 mcg i.v. svakih 2-5 min
+246	Infuzija: 10-200 mcg/min i.v.
+247	10 mg u NaCl 0,9 %, do ukupno 100 ml (100 mcg/ml), za bolus ili infuziju
+248	Bolus kroz 20-30 s. Infuzija 10-200 mcg/min
+249	200 mcg/min
+250	Ampula sadrži 100 puta više od bolusa: nikad nerazrijeđeno. Refleksna bradikardija.
+251	Atropin
+252	Ampula 1 mg/1 ml (i 0,5 mg/1 ml)
+253	Simptomatska bradikardija, otrovanje organofosfatima
+254	Bradikardija: 1 mg i.v. svakih 3-5 min
+255	Organofosfati: 1-3 mg i.v., udvostruči dozu svakih 5 min dok pluća ne budu čista
+256	Nerazrijeđeno
+257	Brzi i.v. bolus
+258	3 mg kod bradikardije; bez maksimuma kod organofosfata
+259	Beskoristan kod infranodalnog bloka i transplantiranog srca: prijeđi na elektrostimulaciju. Doze < 0,5 mg mogu dodatno usporiti srce.
+260	Natrijev hidrogenkarbonat
+261	Bočica 8,4 % 50 ml (50 mEq, 1 mEq/ml)
+262	Otrovanje tricikličkim antidepresivima sa širokim QRS-om, hiperkalijemija s acidozom, teška metabolička acidoza
+263	Otrovanje tricikličkima: 1-2 mEq/kg i.v. bolus, ponavljaj do QRS < 100 ms ili pH 7,50-7,55
+264	pH ≤ 7,20 s akutnim oštećenjem bubrega: 60-125 mEq i.v. kroz 30 min, ponovi prema acidobaznom statusu
+265	Bolus: nerazrijeđeno. Kod acidoze: razrijedi 1:1 vodom za injekcije (4,2 %). Infuzija: 150 mEq (150 ml) + 850 ml glukoze 5 %, ukupno 1 litra (150 mEq/L)
+266	Bolus kroz 1-5 min. Infuzija 150-250 ml/h
+267	Prekini kod pH 7,55
+268	Hipokalijemija, hipokalcijemija, opterećenje natrijem. Nikad u istu liniju s kalcijem ili kateholaminima. Traži dostatnu ventilaciju.
+269	Amiodaron
+270	Ampula 150 mg/3 ml (50 mg/ml)
+271	VF ili VT bez pulsa, stabilna VT, fibrilacija atrija u srčanom zatajenju
+272	Srčani zastoj: 300 mg i.v. bolus nakon 3. šoka, zatim 150 mg nakon 5.
+273	Stabilna aritmija: 150 mg i.v. kroz 10 min, može se ponoviti, zatim 1 mg/min tijekom 6 h, pa 0,5 mg/min tijekom 18 h
+274	Udarna doza: 150 mg u 100 ml glukoze 5 %. Infuzija: 900 mg u glukozi 5 %, do ukupno 500 ml (1,8 mg/ml)
+275	Udarna doza kroz 10 min ili dulje. Zatim 1 mg/min, pa 0,5 mg/min
+276	2,2 g u 24 h
+277	Samo u glukozi 5 %. Kontraindiciran kod fibrilacije atrija s preekscitacijom i torsadesa. Hipotenzija ako se daje brzo. Flebitis: CVK kod dulje primjene.
+278	Adenozin
+279	Bočica 6 mg/2 ml (3 mg/ml)
+280	Pravilna supraventrikularna tahikardija uskih kompleksa
+281	6 mg i.v. brzi bolus
+282	Ako nema odgovora za 1-2 min: 12 mg, 12 mg može se ponoviti jednom
+283	Nerazrijeđeno, odmah isprati s 20 ml NaCl 0,9 %
+284	Bolus kroz 1-2 s u veliku proksimalnu venu
+285	12 mg po dozi (18 mg prema nekim smjernicama)
+286	Kontraindiciran kod teške astme i nepravilne tahikardije širokih kompleksa. Počni s 3 mg uz dipiridamol, karbamazepin, transplantirano srce ili CVK.
+287	Lidokain
+288	Lignokain
+289	Ampula 2 % (20 mg/ml), bez konzervansa
+290	VF ili VT bez pulsa, stabilna ventrikularna tahikardija, lokalna anestezija
+291	Srčani zastoj: 1-1,5 mg/kg i.v., zatim 0,5-0,75 mg/kg svakih 5-10 min
+292	Stabilna VT: 1-1,5 mg/kg i.v. kroz 2-3 min, zatim 1-4 mg/min
+293	Lokalno: do 4,5 mg/kg bez dodatka, 7 mg/kg s adrenalinom
+294	Bolus: nerazrijeđeno. Infuzija: 1 g u glukozi 5 %, do ukupno 250 ml (4 mg/ml)
+295	1-4 mg/min
+296	3 mg/kg i.v. ukupno u bolusima; lokalno 300 mg bez dodatka, 500 mg s adrenalinom
+297	Oblik s adrenalinom nikad i.v. Trnci oko usta, pospanost ili konvulzije → prekini: toksičnost.
+298	Prokainamid
+299	Bočica 1 g/10 ml (100 mg/ml)
+300	Stabilna monomorfna VT, fibrilacija atrija s preekscitacijom
+301	10-17 mg/kg i.v. brzinom 20-50 mg/min
+302	Zatim 1-4 mg/min
+303	1 g u NaCl 0,9 %, do ukupno 100 ml (10 mg/ml)
+304	20-50 mg/min (2-5 ml/min)
+305	17 mg/kg
+306	Prekini ako se QRS proširi > 50 %, padne tlak ili aritmija prestane. Izbjegavaj kod dugog QT-a i srčanog zatajenja.
+307	Digoksin
+308	Ampula 0,5 mg/2 ml (0,25 mg/ml)
+309	Fibrilacija atrija s brzim odgovorom uz srčano zatajenje ili nizak tlak
+310	0,5 mg i.v., zatim 0,25 mg i.v. svakih 6 h
+311	Stariji ili oštećenje bubrega: prepolovi dozu
+312	0,5 mg u 50 ml NaCl 0,9 %
+313	Kroz 15-30 min
+314	1,5 mg u 24 h
+315	Prvo korigiraj K⁺ i Mg²⁺. Djeluje tek za nekoliko sati. Kontraindiciran kod fibrilacije atrija s preekscitacijom.
+316	Metoprolol
+317	Ampula 5 mg/5 ml (1 mg/ml)
+318	Fibrilacija ili undulacija atrija, supraventrikularna tahikardija
+319	2,5-5 mg i.v. kroz 2 min, ponovi svakih 5 min
+320	Svakih 5 mg kroz 2-5 min
+321	15 mg i.v.
+322	Izbjegavaj kod dekompenziranog srčanog zatajenja, astme, AV bloka, šoka ili fibrilacije atrija s preekscitacijom. Ne kombiniraj s i.v. verapamilom ili diltiazemom.
+323	Esmolol
+324	Bočica 100 mg/10 ml (10 mg/ml); vrećica 2500 mg/250 ml
+325	Disekcija aorte, supraventrikularna tahikardija, hipertenzivna emergencija
+326	Udarna doza: 500 mcg/kg i.v. kroz 1 min
+327	Zatim 50 mcg/kg/min, povisuj za 50 svakih 4-5 min
+328	Infuzija: 2500 mg u 250 ml, gotova vrećica (10 mg/ml)
+329	50-300 mcg/kg/min
+330	200 mcg/kg/min za kontrolu frekvencije, 300 mcg/kg/min za hipertenziju
+331	Kod disekcije daj prije bilo kojeg vazodilatatora. Hipotenzija se povlači 10-30 min nakon prekida. Ako ga nema, daj labetalol.
+332	Propranolol
+333	Ampula 1 mg/1 ml; tableta 40 mg
+334	Tireotoksična kriza, tireotoksična tahikardija
+335	Tireotoksična kriza: 60-80 mg p.o. svakih 4-6 h
+336	Ako p.o. nije moguće: 0,5-1 mg sporo i.v., po potrebi ponovi svakih 5 min
+337	I.v. ne brže od 1 mg/min
+338	I.v. početno 3 mg, uz EKG monitoring
+339	Kontraindiciran kod astme. Kod srčanog zatajenja s niskim minutnim volumenom radije esmolol u JIL-u.
+340	Diltiazem
+341	Bočica 25 mg/5 ml (5 mg/ml)
+342	0,25 mg/kg i.v. kroz 2 min
+343	Nakon 15 min po potrebi: 0,35 mg/kg i.v. kroz 2 min
+344	Zatim 5-15 mg/h
+345	Bolus: nerazrijeđeno. Infuzija: 125 mg (25 ml) + 100 ml glukoze 5 %, ukupno 125 ml (1 mg/ml)
+346	5-15 mg/h
+347	15 mg/h, do 24 h
+348	Kontraindiciran kod snižene ejekcijske frakcije, FA s preekscitacijom i tahikardije širokih kompleksa. Ako nema i.v. oblika, daj verapamil ili metoprolol.
+349	Verapamil
+350	Ampula 5 mg/2 ml (2,5 mg/ml)
+351	Supraventrikularna tahikardija, fibrilacija atrija bez srčanog zatajenja
+352	2,5-5 mg i.v. kroz 2 min
+353	Ponovi 5-10 mg nakon 15-30 min
+354	Kroz 2 min; 3 min kod starijih
+355	20 mg
+356	Nikad kod tahikardije širokih kompleksa, snižene ejekcijske frakcije, FA s preekscitacijom ni nakon i.v. beta-blokatora: srčani zastoj.
+357	Nitroglicerin
+358	Gliceriltrinitrat
+359	Ampula 50 mg/10 ml (5 mg/ml); 0,4 mg sublingvalno
+360	Akutni plućni edem, ishemijska bol u prsima, hipertenzivna emergencija
+361	Sublingvalno: 0,4 mg svakih 5 min, do 3 doze
+362	I.v.: počni s 10 mcg/min, povisuj za 5-20 mcg/min svakih 5 min
+363	Infuzija: 50 mg u glukozi 5 %, do ukupno 250 ml (200 mcg/ml)
+364	5-200 mcg/min
+365	Kontraindiciran kod infarkta desnog ventrikula, sistoličkog < 90 mmHg, teške aortne stenoze, sildenafila unutar 24 h ili tadalafila unutar 48 h.
+366	Natrijev nitroprusid
+367	Bočica 50 mg/2 ml
+368	Hipertenzivna emergencija kad nema ničeg drugog
+369	Počni s 0,3 mcg/kg/min i.v., povisuj za 0,5 mcg/kg/min svakih 5 min
+370	Infuzija: 50 mg u glukozi 5 %, do ukupno 250 ml (200 mcg/ml), zaštićeno od svjetla
+371	0,3-5 mcg/kg/min
+372	10 mcg/kg/min najdulje 10 min
+373	Zaštiti od svjetla. Toksičnost cijanida kod visoke doze te bubrežnog ili jetrenog zatajenja. Izbjegavaj kod povišenog intrakranijskog tlaka, koronarne ishemije i trudnoće.
+374	Labetalol
+375	Ampula 100 mg/20 ml (5 mg/ml)
+376	Hipertenzivna emergencija, moždani udar, preeklampsija, disekcija aorte
+377	10-20 mg i.v. kroz 2 min, zatim 20-80 mg svakih 10 min
+378	Ili infuzija 2 mg/min, titriraj 0,5-8 mg/min
+379	Bolus: nerazrijeđeno. Infuzija: 200 mg (40 ml) + 160 ml glukoze 5 %, ukupno 200 ml (1 mg/ml)
+380	0,5-8 mg/min
+381	300 mg kumulativno
+382	Kontraindiciran kod astme, AV bloka, bradikardije, akutnog srčanog zatajenja i toksičnosti kokaina. Ako ga nema, daj urapidil ili nikardipin.
+383	Nikardipin
+384	Ampula 25 mg/10 ml (2,5 mg/ml)
+385	Hipertenzivna emergencija, moždani udar, preeklampsija
+386	Počni s 5 mg/h i.v., povisuj za 2,5 mg/h svakih 5-15 min
+387	Infuzija: 25 mg u glukozi 5 %, do ukupno 250 ml (0,1 mg/ml)
+388	3-15 mg/h
+389	15 mg/h
+390	Kontraindiciran kod teške aortne stenoze. Refleksna tahikardija: kod disekcije prvo beta-blokator. Flebitis.
+391	Urapidil
+392	Ampula 50 mg/10 ml (5 mg/ml)
+393	Hipertenzivna emergencija, moždani udar
+394	12,5-25 mg i.v. kroz 20 s, po potrebi ponovi nakon 5 min
+395	Zatim održavanje 9 mg/h (raspon 5-40 mg/h)
+396	Bolus: nerazrijeđeno. Infuzija: 100 mg (20 ml) + 30 ml NaCl 0,9 %, ukupno 50 ml (2 mg/ml)
+397	5-40 mg/h
+398	Koncentracija najviše 4 mg/ml
+399	Između bolusa čekaj 5 min: kasna hipotenzija. Kontraindiciran kod stenoze istmusa aorte. Nije svugdje dostupan: daj labetalol.
+400	Hidralazin
+401	Ampula 20 mg/1 ml
+402	Teška hipertenzija u trudnoći
+403	5 mg i.v. kroz 2 min, zatim 5-10 mg svakih 20 min
+404	20 mg u NaCl 0,9 %, do ukupno 20 ml (1 mg/ml)
+405	Kroz 2 min ili dulje
+406	20 mg, zatim promijeni lijek
+407	Nepredvidiva i odgođena hipotenzija. Refleksna tahikardija: izbjegavaj kod koronarne bolesti i disekcije aorte.
+408	Fentolamin
+409	Bočica s praškom 5 mg ili ampula 10 mg/1 ml
+410	Kriza kod feokromocitoma, hipertenzija zbog kokaina, ekstravazacija vazopresora
+411	Kriza: 1-5 mg i.v., ponovi svakih 5-15 min
+412	Ekstravazacija: 5-10 mg infiltriraj u zahvaćeno područje unutar 12 h
+413	Kriza: razrijedi na 1 mg/ml s NaCl 0,9 %. Ekstravazacija: 5-10 mg u 10 ml NaCl 0,9 %
+414	I.v. bolus kroz 1 min
+415	15 mg po dozi
+416	Tahikardija i hipotenzija. Kod feokromocitoma nikad beta-blokator prije alfa-blokade.
+417	Kaptopril
+418	Tableta 25 mg
+419	Teška hipertenzija bez oštećenja organa
+420	25 mg p.o., po potrebi ponovi nakon 1-2 h
+421	Peroralno
+422	50 mg u prvim satima
+423	Kontraindiciran u trudnoći, kod ranijeg angioedema i obostrane stenoze renalnih arterija. Na hitnoj ne ciljaj normalan tlak.
+424	Amlodipin
+425	Tableta 5 mg; tableta 10 mg
+426	Teška hipertenzija bez oštećenja organa, početak ili nastavak terapije
+427	5 mg p.o. jednom dnevno; 2,5 mg kod krhkih starijih
+428	10 mg/dan
+429	Djeluje sporo, tek za nekoliko sati: ne ponavljaj na hitnoj očekujući brz učinak. Edem gležnjeva.
+430	Furosemid
+431	Ampula 20 mg/2 ml (10 mg/ml)
+432	Akutni plućni edem, volumno opterećenje
+433	Bez diuretika u terapiji: 20-40 mg i.v.
+434	Na p.o. diuretiku Henleove petlje: ista ukupna dnevna doza i.v. ili do 2,5 puta veća
+435	Ako je odgovor slab: udvostruči dozu ili 5-40 mg/h
+436	Bolus: nerazrijeđeno. Infuzija: 200 mg (20 ml) + 180 ml NaCl 0,9 %, ukupno 200 ml (1 mg/ml)
+437	Visoke doze i.v. ne brže od 4 mg/min; infuzija 5-40 mg/h
+438	600 mg/dan
+439	Brzo dane visoke doze → ototoksičnost. Kod hipertenzivnog plućnog edema prvo nitrati. Kontroliraj K⁺ i Mg²⁺.
+440	Ketamin
+441	Bočica 500 mg/10 ml (50 mg/ml)
+442	Intubacija u šoku ili astmi, proceduralna sedacija, analgezija, teška agitacija
+443	Intubacija: 1-2 mg/kg i.v.; u šoku 0,5-1 mg/kg
+444	Proceduralna sedacija: 1 mg/kg i.v., zatim 0,25-0,5 mg/kg
+445	Analgezija: 0,1-0,3 mg/kg i.v. kroz 10-15 min
+446	Agitacija: 4 mg/kg i.m.
+447	Bolus: razrijedi na 10 mg/ml s NaCl 0,9 %. Infuzija: 500 mg u NaCl 0,9 %, do ukupno 250 ml (2 mg/ml)
+448	Bolus za sedaciju kroz 1 min; analgezija kroz 10-15 min; infuzija 0,1-2 mg/kg/h
+449	I.m. 5 mg/kg
+450	Provjeri bočicu: postoje 10, 50 i 100 mg/ml. Brzi bolus → apneja. Laringospazam, reakcije pri buđenju, povraćanje.
+451	Etomidat
+452	Ampula 20 mg/10 ml (2 mg/ml)
+453	Intubacija nestabilnog pacijenta
+454	Intubacija: 0,3 mg/kg i.v.
+455	Šok: 0,15-0,2 mg/kg i.v.
+456	Kroz 30-60 s
+457	Samo jedna doza: adrenalna supresija. Mioklonus. Nema analgetski učinak. Ako ga nema, daj ketamin.
+458	Propofol
+459	Ampula 200 mg/20 ml (10 mg/ml); bočica 1000 mg/100 ml
+460	Proceduralna sedacija, sedacija nakon intubacije, refraktorni epileptički status
+461	Proceduralna sedacija: 0,5-1 mg/kg i.v., zatim 0,25-0,5 mg/kg svakih 1-3 min
+462	Intubacija ako je stabilan: 1,5-2 mg/kg i.v.
+463	Ventilirani: 0,3-4 mg/kg/h
+464	Infuzija: 1000 mg u 100 ml, nerazrijeđena emulzija 1 % (10 mg/ml)
+465	0,3-4 mg/kg/h
+466	4 mg/kg/h kod produljene infuzije
+467	Hipotenzija i apneja: prepolovi dozu kod starijih ili u šoku. Nema analgetski učinak. Otvorenu bočicu baci nakon 12 h.
+468	Midazolam
+469	Ampula 15 mg/3 ml (5 mg/ml); ampula 5 mg/5 ml (1 mg/ml)
+470	Epileptički status, sedacija, agitacija
+471	Konvulzije bez venskog puta: 10 mg i.m. (> 40 kg)
+472	Proceduralna sedacija: 1-2 mg i.v. svakih 2-3 min
+473	Ventilirani: 0,02-0,1 mg/kg/h
+474	Bolus: razrijedi na 1 mg/ml. Infuzija: 50 mg u NaCl 0,9 %, do ukupno 50 ml (1 mg/ml)
+475	Bolus kroz 2 min; infuzija 0,02-0,1 mg/kg/h
+476	Ukupno oko 5 mg za sedaciju; 2,5-3,5 mg ako > 60 godina
+477	Dvije slične jačine: 1 i 5 mg/ml. Depresija disanja, jača uz opioide. Prepolovi dozu kod starijih.
+478	Fentanil
+479	Ampula 500 mcg/10 ml (50 mcg/ml); ampula 100 mcg/2 ml
+480	Jaka bol, proceduralna sedacija, sedacija nakon intubacije
+481	Bol: 0,5-1 mcg/kg i.v. svakih 5-10 min
+482	Intubacija: 1-3 mcg/kg i.v., 3 min prije
+483	Ventilirani: 0,5-5 mcg/kg/h
+484	Bolus: nerazrijeđeno. Infuzija: 500 mcg (10 ml) + 40 ml NaCl 0,9 %, ukupno 50 ml (10 mcg/ml)
+485	Bolus kroz 1-2 min; infuzija 0,5-5 mcg/kg/h
+486	Mikrogrami, ne miligrami. Visoka doza brzo → rigidnost prsnog koša. Pripremi nalokson i samošireći balon s maskom.
+487	Suksametonij
+488	Sukcinilkolin
+489	Ampula 100 mg/2 ml (50 mg/ml); bočica 200 mg/10 ml
+490	Brza intubacija u slijedu (RSI)
+491	1-1,5 mg/kg i.v.
+492	Ako nema venskog puta: 3-4 mg/kg i.m.
+493	150 mg i.m.
+494	Kontraindiciran: hiperkalijemija, opekline ili crush > 24-72 h, denervacija, miopatija, maligna hipertermija. Tada daj rokuronij.
+495	Rokuronij
+496	Bočica 50 mg/5 ml (10 mg/ml)
+497	Brza intubacija u slijedu (RSI), relaksacija ventiliranih pacijenata
+498	Intubacija: 1,2 mg/kg i.v. (idealna tjelesna masa)
+499	Ponavljanje: 0,1-0,2 mg/kg i.v.
+500	Relaksira 45-90 min: odmah započni sedaciju i analgeziju. Relaksirani pacijent može biti budan.
+501	Sugamadeks
+502	Bočica 200 mg/2 ml (100 mg/ml)
+503	Reverzija rokuronija ili vekuronija
+504	Hitna reverzija nakon 1,2 mg/kg rokuronija: 16 mg/kg i.v.
+505	Duboki blok: 4 mg/kg i.v.
+506	Umjereni blok: 2 mg/kg i.v.
+507	I.v. bolus kroz 10 s
+508	16 mg/kg
+509	Bradikardija i anafilaksija. Ne rješava neuspjelo osiguranje dišnog puta. Smanjuje učinak hormonske kontracepcije 7 dana.
+510	Deksmedetomidin
+511	Bočica 200 mcg/2 ml (100 mcg/ml)
+512	Plitka sedacija, agitacija tijekom neinvazivne ventilacije
+513	0,2-1,4 mcg/kg/h i.v., obično bez udarne doze
+514	Infuzija: 400 mcg u NaCl 0,9 %, do ukupno 100 ml (4 mcg/ml)
+515	0,2-1,4 mcg/kg/h
+516	1,4 mcg/kg/h
+517	Bradikardija i hipotenzija. Nije dovoljan kao jedini sedativ kod relaksiranog pacijenta.
+518	Paracetamol
+519	Acetaminofen
+520	Bočica 1 g/100 ml (10 mg/ml); tableta 500 mg
+521	Bol, vrućica
+522	1 g i.v. ili p.o. svakih 6-8 h
+523	Ako < 50 kg: 15 mg/kg i.v. svakih 6 h
+524	Spremno za primjenu
+525	I.v. kroz 15 min
+526	4 g/dan; 3 g/dan ili manje kod pothranjenosti, alkohola ili bolesti jetre
+527	Zbroji sve izvore, i pripravke za prehladu i kombinacije. Zamjena mg i ml daje 10-struke pogreške.
+528	Metamizol
+529	Dipiron
+530	Ampula 2 g/5 ml (400 mg/ml)
+531	Jaka bol, bubrežna kolika, vrućica koja ne reagira na druge lijekove
+532	1-2 g i.v. ili i.m. svakih 8 h
+533	1-2 g u 100 ml NaCl 0,9 %
+534	Kroz 15-20 min
+535	4 g/dan
+536	Zabranjen ili nije u prodaji u više zemalja: agranulocitoza. Izbjegavaj kod ranije krvne diskrazije i u trudnoći. Brzo davanje → hipotenzija.
+537	Ibuprofen
+538	Tableta 400 mg; tableta 600 mg
+539	Blaga do umjerena bol, perikarditis
+540	Bol: 400 mg p.o. svakih 6-8 h
+541	Perikarditis: 600 mg p.o. svakih 8 h
+542	2,4 g/dan
+543	Izbjegavaj kod bubrežnog zatajenja, GI krvarenja, antikoagulacije, srčanog zatajenja i trudnoće od 20. tjedna. Kod perikarditisa dodaj inhibitor protonske pumpe.
+544	Ketorolak
+545	Ampula 30 mg/1 ml
+546	Bubrežna kolika, umjerena do jaka bol
+547	10-15 mg i.v. svakih 6 h
+548	Ili 30 mg i.m. jednokratno; 15 mg ako ≥ 65 godina ili < 50 kg
+549	Nerazrijeđeno ili u 50 ml NaCl 0,9 %
+550	I.v. kroz najmanje 15 s
+551	90 mg/dan; 60 mg/dan ako ≥ 65 godina ili < 50 kg. Najdulje 5 dana
+552	Više od 15 mg i.v. ne ublažava bol bolje. Kontraindiciran kod bubrežnog zatajenja, rizika od krvarenja, peptičkog ulkusa i u trudnoći.
+553	Diklofenak
+554	Ampula 75 mg/3 ml; tableta 50 mg
+555	Bubrežna kolika, mišićno-koštana bol
+556	75 mg duboko i.m. jednom, može se ponoviti nakon 6 h
+557	50 mg p.o. svakih 8-12 h
+558	Nerazrijeđeno, i.m.
+559	150 mg/dan
+560	Kontraindiciran kod ishemijske bolesti srca, srčanog zatajenja, moždanog udara, bubrežnog zatajenja, aktivnog ulkusa i trudnoće od 20. tjedna. Samo duboko u glutealni mišić.
+561	Morfin
+562	Jaka bol
+563	0,05-0,1 mg/kg i.v., zatim 2-3 mg svakih 5-10 min do olakšanja
+564	Stariji ili krhki: 1-2 mg i.v. po dozi
+565	10 mg u NaCl 0,9 %, do ukupno 10 ml (1 mg/ml)
+566	Kroz 2-5 min
+567	Nakuplja se u bubrežnom zatajenju: daj fentanil. Hipotenzija, povraćanje. Pripremi nalokson.
+568	Tramadol
+569	Ampula 100 mg/2 ml (50 mg/ml); kapsula 50 mg
+570	Umjerena bol
+571	50-100 mg i.v. ili p.o. svakih 6-8 h
+572	100 mg u 100 ml NaCl 0,9 %
+573	Kroz 20-30 min
+574	400 mg/dan; 300 mg/dan ako > 75 godina
+575	Snižava konvulzivni prag. Serotoninski sindrom uz SSRI ili MAO inhibitore. Hipoglikemija. Povraćanje ako se daje brzo.
+576	Butilskopolamin
+577	Hioscin-butilbromid
+578	Spazam žučnih vodova, crijeva ili mokraćnog mjehura
+579	20 mg i.v. ili i.m., po potrebi ponovi nakon 30 min
+580	Sporo i.v., kroz 2-5 min
+581	100 mg/dan

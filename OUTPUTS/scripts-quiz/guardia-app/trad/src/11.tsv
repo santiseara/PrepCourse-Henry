@@ -1,0 +1,670 @@
+4698	First 10 minutes of chest pain
+4699	Before you know the cause: rule out what kills
+4700	10 min
+4701	to read the first ECG
+4702	5 killers
+4703	MI, aorta, PE, PTX, esophagus
+4704	HEART ≤ 3
+4705	low risk if troponin negative
+4706	12-lead ECG in < 10 min; add V7-V9 and V3R-V4R if inferior or unclear
+4707	Chest X-ray, BP in both arms
+4708	CBC, creatinine, electrolytes, glucose
+4709	Bedside echo if unstable
+4710	One normal ECG excludes nothing: repeat it every 15-30 min while pain persists.
+4711	Monitor and IV access
+4712	Oxygen only if SpO₂ < 90%
+4713	Defibrillator beside the bed.
+4714	ACS likely, dissection unlikely
+4715	Aspirin · 162-325 mg chewed
+4716	Skip only if true allergy or major bleeding.
+4717	Ischemic pain, SBP ≥ 100
+4718	Nitroglycerin · 0.4 mg SL
+4719	Every 5 min, up to 3 doses.
+4720	Pain persists
+4721	Morphine · 2-4 mg IV slowly
+4722	Repeat every 5-15 min. May delay absorption of oral P2Y12 inhibitors.
+4723	ST elevation?
+4724	Go to STEMI protocol; do not wait for troponin.
+4725	Nitrates in RV infarction, or with sildenafil or vardenafil < 24 h, tadalafil < 48 h: severe hypotension
+4726	Anticoagulating tearing pain radiating to the back before excluding dissection
+4727	Relief with nitroglycerin or antacids does not exclude ACS
+4728	Discharging with one early troponin
+4729	ST elevation, shock or refractory pain → cardiology and cath lab now
+4730	Suspected dissection → CT angiography and surgery
+4731	Second ECG compared with the first
+4732	Serial troponin done
+4733	HEART score recorded
+4734	Vitals and pain rechecked
+4735	chest pain
+4736	angina
+4737	chest tightness
+4738	troponin
+4739	ACS
+4740	ST elevation
+4741	ST depression
+4742	Normal: repeat it
+4743	STEMI
+4744	Persistent ST elevation with ischemic symptoms
+4745	≤ 90 min
+4746	first contact to PCI
+4747	≤ 120 min
+4748	if transferred for PCI
+4749	to lysis if PCI is late
+4750	12-lead ECG; V4R, V7-V9 if inferior
+4751	Troponin: do not wait for it
+4752	CBC, creatinine, coagulation
+4753	Lysis contraindications, onset time
+4754	Posterior infarction: only ST depression in V1-V3. Record V7-V9.
+4755	Antiplatelet now
+4756	Then 75-100 mg daily.
+4757	PCI available in time
+4758	Ticagrelor · 180 mg PO, or prasugrel · 60 mg PO
+4759	Heparin · 70-100 units/kg IV bolus
+4760	Or clopidogrel 600 mg PO. No prasugrel after stroke or TIA.
+4761	PCI > 120 min and onset < 12 h: lysis
+4762	Tenecteplase · IV bolus over 5 s
+4763	< 60 kg 30 mg · 60-69 kg 35 mg · 70-79 kg 40 mg · 80-89 kg 45 mg · ≥ 90 kg 50 mg. Half dose from age 75. Or streptokinase 1.5 million units IV over 30-60 min.
+4764	With lysis
+4765	Clopidogrel · 300 mg PO
+4766	Enoxaparin · 30 mg IV, then 1 mg/kg SC every 12 h
+4767	First 2 SC doses max 100 mg. Age ≥ 75: clopidogrel 75 mg, no IV enoxaparin, 0.75 mg/kg SC (first 2 max 75 mg). CrCl < 30: SC dose every 24 h.
+4768	Statin
+4769	Atorvastatin · 80 mg PO
+4770	Delaying reperfusion for troponin
+4771	Nitrates in right ventricular infarction or SBP < 90
+4772	Lysis with active bleeding, possible dissection, any previous intracranial bleed, or ischemic stroke < 3 months (ESC: 6)
+4773	IV beta-blocker in failure or shock
+4774	Every STEMI → cath lab
+4775	After lysis → transfer; ST fall < 50% at 60-90 min → rescue PCI
+4776	ECG at 60-90 min after lysis
+4777	Times recorded
+4778	Pads on
+4779	Bleeding check
+4780	heart attack
+4781	myocardial infarction
+4782	thrombolysis
+4783	PCI
+4784	Posterior: V1-V3
+4785	NSTEMI and unstable angina
+4786	Ischemic pain without persistent ST elevation
+4787	< 2 h
+4788	angiography if very high risk
+4789	angiography if high risk
+4790	0 and 1-3 h
+4791	serial hs-troponin
+4792	12-lead ECG, repeat with pain
+4793	Creatinine, CBC, K⁺, glucose
+4794	Echo: wall motion and LV function
+4795	ST depression in ≥ 6 leads plus ST elevation in aVR suggests left main or multivessel disease.
+4796	Anticoagulate: choose one
+4797	Enoxaparin · 1 mg/kg SC every 12 h
+4798	Fondaparinux · 2.5 mg SC daily
+4799	Heparin · 60 units/kg IV (max 4000), then 12 units/kg/h (max 1000/h)
+4800	CrCl < 30: enoxaparin every 24 h; no fondaparinux below 20 (ESC) or 30 (US label).
+4801	Second antiplatelet
+4802	Ticagrelor · 180 mg PO, or clopidogrel · 300-600 mg PO
+4803	Timing with cardiology if early angiography. Prasugrel only once anatomy is known.
+4804	Ongoing pain
+4805	Nitroglycerin · 10 mcg/min IV
+4806	50 mg in 250 ml glucose 5% (200 mcg/ml): 3 ml/h. Increase 5-10 mcg/min every 5 min, max 200 mcg/min; keep SBP ≥ 100.
+4807	No failure, shock or block
+4808	Metoprolol tartrate · 25 mg PO
+4809	Two anticoagulants, or switching between heparin and enoxaparin
+4810	Fibrinolysis without ST elevation: contraindicated
+4811	Missing sepsis, PE, anemia or tachyarrhythmia behind the troponin
+4812	Refractory pain, shock, acute heart failure, VT/VF → angiography < 2 h
+4813	Dynamic ST change or confirmed NSTEMI → cardiology, < 24 h
+4814	Pain-free
+4815	ECG repeated without pain
+4816	Renal dose checked
+4817	Bleeding risk recorded
+4818	NSTEMI
+4819	unstable angina
+4820	Right ventricular infarction
+4821	Inferior STEMI with hypotension and clear lungs
+4822	V4R
+4823	ST elevation ≥ 1 mm
+4824	Clear lungs
+4825	with high neck veins
+4826	No nitrates
+4827	preload dependent
+4828	Right-sided ECG (V3R-V4R) in every inferior STEMI
+4829	Bedside echo: dilated, hypokinetic RV; exclude tamponade
+4830	Troponin, K⁺, Mg²⁺, creatinine, lactate
+4831	ST elevation greater in III than in II points to the right coronary artery and RV involvement.
+4832	Reperfuse: this is the treatment
+4833	Primary PCI, or lysis if PCI > 120 min. Same drugs as STEMI.
+4834	Hypotensive, not congested
+4835	Saline 0.9% · 250 ml IV over 10 min
+4836	Repeat once or twice only if BP improves. Stop if neck veins rise or RV dilates.
+4837	Still hypotensive
+4838	Norepinephrine · 0.05-0.1 mcg/kg/min IV
+4839	8 mg in 250 ml glucose 5% (32 mcg/ml). Titrate to MAP ≥ 65.
+4840	Low output persists
+4841	Dobutamine · 2.5 mcg/kg/min IV
+4842	250 mg in 250 ml glucose 5% (1 mg/ml). Up to 10-20 mcg/kg/min.
+4843	Bradycardia
+4844	Atropine · 1 mg IV
+4845	Every 3-5 min, max 3 mg. No response → pacing, ideally with AV synchrony.
+4846	Nitroglycerin, morphine or diuretics can cause collapse
+4847	Liters of saline: an overdistended RV compresses the LV
+4848	Beta-blocker with hypotension or AV block
+4849	High PEEP: raises RV afterload
+4850	Every case → cath lab now
+4851	Shock despite one vasoactive drug → ICU and mechanical support center
+4852	V4R recorded
+4853	BP after each bolus
+4854	Rhythm: AV block or AF?
+4855	Urine output and lactate
+4856	inferior infarction
+4857	RV infarct
+4858	hypotension
+4859	jugular distension
+4860	Inferior ST elevation
+4861	Often with AV block
+4862	Abrupt severe chest or back pain, pulse or BP deficit
+4863	HR < 60
+4864	first target
+4865	SBP 100-120
+4866	second target
+4867	Type A
+4868	surgery now
+4869	CT angiography of the whole aorta, ECG-gated if possible
+4870	BP in both arms, pulses, neurological exam
+4871	Bedside echo: effusion, aortic regurgitation, flap
+4872	ECG, troponin, creatinine, lactate, crossmatch
+4873	Beta-blocker first, vasodilator second. The reverse order increases aortic shear stress.
+4874	Treat the pain
+4875	Fentanyl · 50-100 mcg IV slowly
+4876	Repeat every 5-10 min. Or morphine 2-4 mg IV.
+4877	Lower heart rate first
+4878	Esmolol · 500 mcg/kg IV over 1 min, then 50 mcg/kg/min
+4879	or Labetalol · 20 mg IV over 2 min
+4880	Esmolol 10 mg/ml, up to 200-300 mcg/kg/min. Labetalol: 40-80 mg every 10 min, max 300 mg. Neither: metoprolol 5 mg IV over 2 min, up to 3 doses.
+4881	HR < 60 but SBP > 120
+4882	Nicardipine · 5 mg/h IV
+4883	25 mg in 250 ml (0.1 mg/ml). Increase 2.5 mg/h every 5-15 min, max 15 mg/h. Alternative: nitroprusside 0.25-0.5 mcg/kg/min.
+4884	Hypotensive?
+4885	Balanced crystalloid · 250-500 ml IV
+4886	Blood if ruptured
+4887	Tamponade, rupture, regurgitation: surgery cannot wait.
+4888	Antiplatelets, heparin or lysis for a presumed infarction
+4889	Vasodilator without rate control
+4890	Measuring only the arm with the lower pressure
+4891	Type A → cardiac surgery immediately, transfer without delay
+4892	Type B with ischemia, rupture or refractory pain → vascular surgery
+4893	HR and SBP on target in the higher arm
+4894	Pain controlled
+4895	Pulses and neurology rechecked
+4896	Blood crossmatched
+4897	tearing pain
+4898	back pain
+4899	pulse deficit
+4900	aorta
+4901	type A
+4902	wide mediastinum
+4903	Atrial fibrillation with rapid ventricular response
+4904	Irregular narrow QRS, ventricular rate > 110
+4905	< 110/min
+4906	initial rate target
+4907	≥ 200 J
+4908	synchronized if unstable
+4909	24-48 h
+4910	clot risk before cardioversion
+4911	12-lead ECG: QRS width, pre-excitation
+4912	K⁺, Mg²⁺, creatinine, CBC, TSH
+4913	Troponin if ischemia suspected
+4914	Echo: LVEF before diltiazem
+4915	Why is it fast? Treat sepsis, bleeding, PE or hypoxia first.
+4916	Unstable?
+4917	Synchronized cardioversion · ≥ 200 J biphasic
+4918	Shock, ischemia, pulmonary edema. Sedate.
+4919	Stable, no heart failure
+4920	Diltiazem · 0.25 mg/kg IV over 2 min
+4921	or Metoprolol · 5 mg IV over 2 min
+4922	Diltiazem: 0.35 mg/kg after 15 min. Metoprolol: every 5 min, up to 3 doses.
+4923	Heart failure or low LVEF
+4924	Digoxin · 0.25-0.5 mg IV over 5 min
+4925	or Amiodarone · 150 mg IV over 10 min
+4926	Amiodarone in 100 ml glucose 5%; may cardiovert. Digoxin: then 0.25 mg every 6 h, max 1.5 mg/24 h; less if elderly or renal failure.
+4927	Correct electrolytes
+4928	K⁺ to ≥ 4 mEq/L
+4929	Magnesium sulfate · 2 g IV over 15-20 min
+4930	In 100 ml saline 0.9%. Target Mg²⁺ ≥ 2 mg/dL (0.8 mmol/L).
+4931	Anticoagulate by score
+4932	Apixaban · 5 mg PO every 12 h
+4933	or Enoxaparin · 1 mg/kg SC every 12 h
+4934	By CHA₂DS₂-VASc. Apixaban 2.5 mg if 2 of: age ≥ 80, ≤ 60 kg, creatinine ≥ 1.5 mg/dL (133 mcmol/L). Enoxaparin once daily if CrCl < 30.
+4935	Wide irregular QRS = WPW: no AV node blockers, no amiodarone
+4936	Diltiazem or verapamil with low LVEF
+4937	IV beta-blocker plus IV calcium channel blocker: asystole
+4938	Late cardioversion (> 24-48 h) without anticoagulation or TEE
+4939	Unstable, pre-excited or uncontrolled → cardiology
+4940	Resting rate < 110
+4941	BP stable
+4942	Anticoagulation decided
+4943	Trigger treated
+4944	AF
+4945	palpitations
+4946	irregular pulse
+4947	RVR
+4948	fast heart rate
+4949	Wide irregular: WPW
+4950	Pre-excited atrial fibrillation (WPW)
+4951	Fast, irregular, wide QRS of changing shape
+4952	> 200/min
+4953	typical rate
+4954	No AV blockers
+4955	they can trigger VF
+4956	12-lead ECG: irregular RR, QRS changing beat to beat
+4957	Old ECG: short PR and delta wave
+4958	K⁺, Mg²⁺, creatinine
+4959	ECG after conversion
+4960	Fast + broad + irregular = pre-excited AF until proven otherwise. If in doubt, cardiovert.
+4961	Defibrillator pads on
+4962	It can become VF within seconds.
+4963	Unstable, or any doubt
+4964	If VF appears or the device cannot synchronize: unsynchronized shock.
+4965	Sedate if conscious
+4966	Etomidate · 0.1-0.15 mg/kg IV
+4967	or Midazolam · 1-2 mg IV
+4968	Do not delay the shock in shock state.
+4969	Stable: choose one
+4970	Procainamide · 20-50 mg/min IV, max 17 mg/kg
+4971	or Ibutilide · 1 mg IV over 10 min
+4972	Procainamide 1 g in 100 ml saline 0.9% (10 mg/ml): 2-5 ml/min. Stop if hypotension or QRS widens > 50%. Ibutilide < 60 kg: 0.01 mg/kg. Neither available → electrical cardioversion.
+4973	Adenosine, verapamil, diltiazem, beta-blockers and digoxin can cause VF
+4974	IV amiodarone is also contraindicated here
+4975	Reading it as VT and treating with verapamil
+4976	Ibutilide or procainamide with long QT or low K⁺/Mg²⁺
+4977	Every case → cardiology or electrophysiology: accessory pathway ablation
+4978	VF or failed cardioversion → resuscitation team and ICU
+4979	Sinus rhythm ECG: delta wave?
+4980	QTc and QRS after drugs
+4981	Monitor ≥ 4 h after ibutilide
+4982	Told to avoid AV node blockers
+4983	Wolff-Parkinson-White
+4984	delta wave
+4985	accessory pathway
+4986	wide irregular
+4987	Pre-excited AF
+4988	Atrial flutter
+4989	Regular tachycardia near 150 with sawtooth waves
+4990	150/min
+4991	think 2:1 flutter
+4992	200 J
+4993	synchronized cardioversion
+4994	Same as AF
+4995	stroke prevention
+4996	12-lead ECG: leads II, III, aVF and V1
+4997	K⁺, Mg²⁺, creatinine, TSH
+4998	Echo: LVEF
+4999	PE, sepsis, COPD, ischemia?
+5000	A fixed rate of 150 is flutter until proven otherwise. Adenosine reveals it but will not end it.
+5001	Synchronized cardioversion · 200 J biphasic
+5002	Escalate if it fails.
+5003	Stable, no heart failure: slow it
+5004	Amiodarone · 150 mg IV over 10 min
+5005	In 100 ml glucose 5%. May convert: check clot risk.
+5006	Rhythm control, clot risk excluded
+5007	Synchronized cardioversion
+5008	< 60 kg: 0.01 mg/kg. Repeat once after 10 min. Correct K⁺ and Mg²⁺ first; not if long QTc or low LVEF.
+5009	Anticoagulate as in AF
+5010	By CHA₂DS₂-VASc; continue ≥ 4 weeks after cardioversion.
+5011	Calling 2:1 flutter sinus tachycardia
+5012	Flecainide or propafenone alone: 1:1 conduction with rates > 200
+5013	Cardioverting after 24-48 h without anticoagulation or TEE
+5014	Diltiazem with low LVEF
+5015	Instability or 1:1 conduction → cardiovert, cardiology
+5016	First episode → electrophysiology
+5017	Repeat ECG
+5018	Rate < 110 at rest
+5019	QTc monitored ≥ 4 h after ibutilide
+5020	flutter
+5021	sawtooth
+5022	rate 150
+5023	2:1 block
+5024	Flutter
+5025	Supraventricular tachycardia (narrow, regular)
+5026	Regular narrow QRS, usually 150-220/min
+5027	15 s
+5028	strain, then raise the legs
+5029	6 → 12 → 12 mg
+5030	adenosine sequence
+5031	100 J
+5032	12-lead ECG before and after conversion
+5033	Long rhythm strip during adenosine
+5034	K⁺ and Mg²⁺ if recurrent
+5035	Troponin only with ischemic pain or risk factors
+5036	ST depression is common in SVT: judge ischemia after conversion.
+5037	Synchronized cardioversion · 100 J biphasic
+5038	Adenosine is acceptable while preparing.
+5039	Modified Valsalva
+5040	Semi-recumbent, blow 15 s at 40 mmHg, then flat with legs raised 45° for 15 s. Repeat once.
+5041	Adenosine · 6 mg rapid IV
+5042	then 12 mg, then 12 mg
+5043	Large proximal vein, 20 ml saline flush. Wait 1-2 min between doses. Start with 3 mg if central line, heart transplant, dipyridamole or carbamazepine.
+5044	Fails or recurs
+5045	Verapamil · 5 mg IV over 2 min
+5046	or Diltiazem · 0.25 mg/kg IV over 2 min
+5047	Verapamil: over 3 min in the elderly; 5-10 mg after 15-30 min, max 20 mg.
+5048	Still in SVT
+5049	With procedural sedation.
+5050	Verapamil or diltiazem in wide QRS, hypotension or low LVEF
+5051	Adenosine in active asthma or irregular wide QRS
+5052	Slow adenosine injection in the hand
+5053	Calling sinus tachycardia SVT: look for sepsis, bleeding, PE
+5054	Pre-excitation, syncope or refractory SVT → cardiology
+5055	ECG in sinus rhythm: delta wave?
+5056	Symptom-free, BP normal
+5057	Patient taught modified Valsalva
+5058	Electrophysiology referral if recurrent
+5059	SVT
+5060	AVNRT
+5061	adenosine
+5062	Valsalva
+5063	PSVT
+5064	After conversion
+5065	Stable monomorphic ventricular tachycardia
+5066	Regular QRS ≥ 120 ms, with a pulse and BP
+5067	≥ 120 ms
+5068	regular wide QRS
+5069	Assume VT
+5070	until proven otherwise
+5071	12-lead ECG, compare with old
+5072	K⁺, Mg²⁺, creatinine, troponin
+5073	Digoxin, antiarrhythmics, tricyclics?
+5074	Echo: LVEF and scar
+5075	Previous infarction plus wide regular tachycardia is VT, even if the patient is talking.
+5076	Pads on. Unstable?
+5077	Then escalate. No pulse → defibrillate.
+5078	Stable: choose one drug
+5079	Procainamide 1 g in 100 ml saline 0.9%; stop if hypotension or QRS widens > 50%; not in heart failure or long QT. Amiodarone in 100 ml glucose 5%; may repeat.
+5080	After amiodarone
+5081	Amiodarone · 1 mg/min IV for 6 h, then 0.5 mg/min for 18 h
+5082	900 mg in 500 ml glucose 5% (1.8 mg/ml): 33 ml/h, then 17 ml/h. Max 2.2 g/24 h.
+5083	Alternative
+5084	Lidocaine · 1-1.5 mg/kg IV
+5085	Repeat 0.5-0.75 mg/kg every 5-10 min, max 3 mg/kg.
+5086	One drug fails
+5087	Sedation + synchronized cardioversion · 100 J
+5088	No second antiarrhythmic.
+5089	Correct
+5090	K⁺ to 4.5-5 mEq/L
+5091	Magnesium sulfate · 2 g IV over 15 min
+5092	Verapamil or diltiazem in wide QRS: collapse
+5093	Assuming SVT because the patient is stable
+5094	Several antiarrhythmics together
+5095	Missing hyperkalemia or tricyclic toxicity
+5096	Every VT → cardiology and monitored bed
+5097	≥ 3 in 24 h → ICU, electrical storm
+5098	ECG in sinus rhythm
+5099	K⁺ and Mg²⁺ rechecked
+5100	Ischemia assessed
+5101	ICD interrogated
+5102	VT
+5103	wide QRS
+5104	broad complex tachycardia
+5105	Monomorphic VT
+5106	Torsades de pointes
+5107	Polymorphic VT with long QT
+5108	QTc > 500 ms
+5109	high risk
+5110	magnesium, even if normal
+5111	K⁺ 4.5-5
+5112	mEq/L target
+5113	12-lead ECG in sinus rhythm: QTc
+5114	K⁺, Mg²⁺, Ca²⁺, creatinine
+5115	Drug list: antipsychotics, macrolides, quinolones, methadone, antiarrhythmics, ondansetron
+5116	Troponin
+5117	Polymorphic VT with a normal QT is usually ischemia: that patient needs the cath lab, not only magnesium.
+5118	Pulseless or sustained unstable
+5119	Unsynchronized shock · 120-200 J biphasic
+5120	Device dose or maximum. No pulse → CPR.
+5121	Magnesium to all
+5122	Magnesium sulfate · 2 g IV over 10-15 min
+5123	In 100 ml glucose 5%; in cardiac arrest, as a bolus. May repeat once. Then 0.5-1 g/h; reduce in renal failure.
+5124	Potassium
+5125	Potassium chloride · 10-20 mEq/h IV
+5126	Dilute to ≤ 40 mEq/L by peripheral vein. Above 10 mEq/h only with continuous ECG. Target 4.5-5 mEq/L.
+5127	Recurs with bradycardia or pauses
+5128	Overdrive pacing · 90-110/min
+5129	or Isoproterenol · 2-10 mcg/min IV
+5130	Isoproterenol 1 mg in 250 ml glucose 5% (4 mcg/ml): 30-150 ml/h. Not in congenital long QT or ischemia.
+5131	Stop every QT-prolonging drug
+5132	Including ondansetron and haloperidol.
+5133	Amiodarone, procainamide or sotalol: prolong QT further
+5134	Waiting for the magnesium result
+5135	Synchronized mode: the device may not discharge
+5136	Giving ondansetron for nausea
+5137	Every case → ICU or coronary unit
+5138	Recurrent, or congenital long QT → cardiology, pacing
+5139	QTc every few hours until < 500 ms
+5140	K⁺ and Mg²⁺ at 2-4 h
+5141	Reflexes and breathing on magnesium
+5142	Culprit drug recorded
+5143	long QT
+5144	polymorphic VT
+5145	twisting QRS
+5146	Torsades
+5147	Symptomatic bradycardia
+5148	Rate < 50 with hypotension, shock, syncope or ischemia
+5149	< 50/min
+5150	plus poor perfusion
+5151	1 mg
+5152	atropine IV
+5153	3 mg
+5154	atropine maximum total
+5155	12-lead ECG: which rhythm, which block?
+5156	K⁺ and blood gas now
+5157	Creatinine, glucose, troponin, digoxin level
+5158	Drugs: beta-blocker, calcium channel blocker, digoxin, clonidine
+5159	Bradycardia plus wide QRS plus kidney failure is hyperkalemia: give calcium before the lab answers.
+5160	Airway, oxygen if SpO₂ < 90%, pads on
+5161	First drug
+5162	Atropine · 1 mg IV bolus
+5163	Every 3-5 min, max 3 mg.
+5164	No response: pace
+5165	Transcutaneous pacing · 60-80/min
+5166	Raise mA until capture, then 5-10 mA more. Confirm with femoral pulse or pleth.
+5167	Analgesia while pacing
+5168	Fentanyl · 25-50 mcg IV
+5169	Midazolam · 1-2 mg IV
+5170	Only if BP allows.
+5171	Or infusion meanwhile
+5172	Epinephrine · 2-10 mcg/min IV
+5173	or Dopamine · 5-20 mcg/kg/min IV
+5174	Epinephrine 4 mg in 250 ml glucose 5% (16 mcg/ml): 7.5-37.5 ml/h. Dopamine 400 mg in 250 ml (1.6 mg/ml): 70 kg = 13-53 ml/h.
+5175	Treat the cause
+5176	Hyperkalemia: calcium gluconate 10% · 30 ml IV over 5-10 min
+5177	Beta-blocker overdose: glucagon · 5-10 mg IV over 5 min
+5178	Atropine < 0.5 mg may slow the heart further
+5179	Electrical spikes without a pulse are not capture
+5180	Atropine in heart transplant: useless, may cause block
+5181	Delaying pacing in shock while repeating atropine
+5182	No response to atropine, or Mobitz II / complete block → cardiology, transvenous pacing
+5183	Pulse matches monitor
+5184	BP and consciousness improved
+5185	K⁺ result seen
+5186	Culprit drug stopped
+5187	slow heart rate
+5188	bradycardia
+5189	pacing
+5190	atropine
+5191	Sinus bradycardia
+5192	Complete block
+5193	Complete AV block
+5194	P waves and QRS independent of each other
+5195	20-40/min
+5196	wide escape rhythm
+5197	40-60/min
+5198	narrow escape rhythm
+5199	even if stable
+5200	12-lead ECG: escape QRS width, ischemia
+5201	K⁺, Mg²⁺, creatinine, digoxin level
+5202	Echo; Lyme serology if exposed
+5203	AV node blocking drugs
+5204	A wide escape rhythm is unreliable and rarely answers to atropine: prepare pacing first.
+5205	Pads on, test capture
+5206	Note the threshold, then keep on standby if stable.
+5207	Unstable, narrow QRS
+5208	Every 3-5 min, max 3 mg. Do not wait for it if QRS is wide.
+5209	Unstable, wide QRS or no response
+5210	Capture threshold + 5-10 mA. Analgesia: fentanyl 25-50 mcg IV.
+5211	Bridge
+5212	Epinephrine 4 mg in 250 ml glucose 5% (16 mcg/ml): 7.5-37.5 ml/h. Isoproterenol 1 mg in 250 ml (4 mcg/ml): 30-150 ml/h; not in ischemia.
+5213	Reversible cause
+5214	Inferior MI: reperfusion
+5215	Definitive
+5216	Transvenous pacing, then permanent if irreversible
+5217	Lidocaine or amiodarone on a ventricular escape rhythm: asystole
+5218	Trusting a stable BP with a wide escape rhythm
+5219	Unmonitored transfer or trip to imaging
+5220	Anterior MI with block: extensive necrosis, high mortality
+5221	Every complete block → cardiology, monitored bed
+5222	Instability or wide QRS → transvenous pacing now
+5223	Mechanical capture confirmed
+5224	BP and mental state
+5225	AV node blockers stopped
+5226	Pads and pacer travel with the patient
+5227	third-degree block
+5228	heart block
+5229	Stokes-Adams
+5230	Acute pulmonary edema
+5231	Sudden dyspnea, crackles, SBP usually high
+5232	NIV early
+5233	lowers intubation
+5234	SBP > 110
+5235	nitrates are the key drug
+5236	100-150 ml/h
+5237	urine in the first 6 h
+5238	12-lead ECG: ischemia, arrhythmia
+5239	Lung ultrasound (B lines) and echo
+5240	BNP or NT-proBNP, troponin, K⁺, creatinine
+5241	Blood gas if exhausted or drowsy
+5242	Chest X-ray
+5243	SBP > 160: the problem is afterload, not volume. Vasodilator before large diuretic doses.
+5244	Sit up, oxygen if SpO₂ < 90%
+5245	CPAP · 5-10 cmH₂O
+5246	or BiPAP · IPAP 10-15 / EPAP 5
+5247	If respiratory rate > 25 or SpO₂ < 90%.
+5248	SBP > 110: vasodilate
+5249	Nitroglycerin · 0.4 mg SL every 5 min
+5250	then 10-20 mcg/min IV
+5251	50 mg in 250 ml glucose 5% (200 mcg/ml): 3-6 ml/h. Double every 5 min, max 200 mcg/min.
+5252	Diuretic
+5253	Furosemide · 40 mg IV
+5254	Already on it: 1-2 times the daily oral dose IV. Double at 2-6 h if urine Na⁺ < 50-70 mEq/L or urine < 100-150 ml/h.
+5255	SBP < 90
+5256	8 mg in 250 ml glucose 5% (32 mcg/ml). Go to cardiogenic shock.
+5257	Cause
+5258	ACS, AF, valve failure, hypertension, missed dialysis.
+5259	Routine morphine: more intubation and mortality
+5260	NIV with vomiting, coma or shock
+5261	Nitrates in severe aortic stenosis or recent sildenafil
+5262	New beta-blocker during the acute phase
+5263	Exhaustion, pH < 7.25 or NIV failure at 1 h → ICU, intubation
+5264	ACS or acute valve failure → cardiology now
+5265	Respiratory rate and SpO₂ at 30-60 min
+5266	Hourly urine
+5267	K⁺ and creatinine at 6 h
+5268	BP on nitrates
+5269	heart failure
+5270	dyspnea
+5271	crackles
+5272	orthopnea
+5273	flash edema
+5274	Hypertensive emergency
+5275	BP > 180/120 with acute organ damage
+5276	max MAP fall in first hour
+5277	target at 2-6 h
+5278	Organ damage
+5279	defines it, not the number
+5280	Fundoscopy, neurological exam, BP in both arms
+5281	ECG, troponin, chest X-ray
+5282	Creatinine, K⁺, urinalysis, CBC with smear
+5283	CT head if neurological signs
+5284	Pregnancy test
+5285	The organ decides the target.
+5286	Monitored bed, arterial line
+5287	First-line infusion
+5288	25 mg in 250 ml (0.1 mg/ml): 50 ml/h. Increase 2.5 mg/h every 5-15 min, max 15 mg/h.
+5289	Or boluses
+5290	Labetalol · 20 mg IV over 2 min
+5291	or Urapidil · 12.5-25 mg IV slowly
+5292	Labetalol 40-80 mg every 10 min, max 300 mg. Urapidil: then 5-40 mg/h.
+5293	Pulmonary edema or ACS
+5294	Nitroglycerin · 10-20 mcg/min IV
+5295	50 mg in 250 ml glucose 5%. Max 200 mcg/min.
+5296	None available
+5297	Nitroprusside · 0.25-0.5 mcg/kg/min IV
+5298	50 mg in 250 ml glucose 5% (200 mcg/ml), light-protected. Usual max 2; 10 mcg/kg/min for ≤ 10 min.
+5299	Different targets
+5300	Dissection: beta-blocker first, then SBP < 120 within 20 min
+5301	Severe preeclampsia: < 160/110
+5302	Brain hemorrhage: SBP 130-150. Ischemic stroke: treat only > 220/120, or > 185/110 before lysis.
+5303	Normalizing BP in the first hour: stroke, MI, kidney failure
+5304	Sublingual nifedipine: unpredictable collapse
+5305	Labetalol in asthma, block or acute heart failure
+5306	Beta-blocker alone in cocaine or pheochromocytoma
+5307	Every case → ICU or high-dependency unit
+5308	Dissection, bleed or eclampsia → matching specialist now
+5309	BP every 5-15 min
+5310	Neurological exam repeated
+5311	Urine output
+5312	Oral drugs started before weaning
+5313	hypertensive crisis
+5314	encephalopathy
+5315	high blood pressure
+5316	papilledema
+5317	malignant hypertension
+5318	> 180/120, no acute symptoms of organ damage
+5319	No IV drugs
+5320	they cause harm here
+5321	30 min
+5322	rest, then measure again
+5323	1-7 days
+5324	outpatient follow-up
+5325	Repeat BP seated, right cuff, both arms
+5326	Targeted exam: neurology, heart, lungs, fundi
+5327	ECG, creatinine, K⁺, urinalysis if follow-up is uncertain
+5328	Missed doses, NSAIDs, decongestants, stimulants, pain, full bladder
+5329	Treat the patient, not the number. The commonest cause is missed medication.
+5330	Exclude organ damage
+5331	Chest pain, dyspnea, neurological deficit, visual loss, acute kidney injury. Any present → hypertensive emergency.
+5332	Quiet room, treat pain and anxiety
+5333	Recheck after 30 min.
+5334	Stopped the medication?
+5335	Restart the usual oral drugs
+5336	Clonidine or beta-blocker withdrawal: restart the same drug.
+5337	Untreated or uncontrolled
+5338	Amlodipine · 5-10 mg PO daily
+5339	or Losartan · 50 mg PO daily
+5340	Usually one long-acting oral drug or a combination. Losartan: not in pregnancy or hyperkalemia; check K⁺ and creatinine at 1-2 weeks.
+5341	Discharge
+5342	A normal BP is not required to go home. Home readings twice daily.
+5343	Sublingual nifedipine or captopril to lower the number quickly
+5344	IV labetalol or hydralazine without organ damage
+5345	Keeping the patient until BP is normal
+5346	Missing pregnancy or postpartum: ≥ 160/110 is an emergency
+5347	Any organ damage → hypertensive emergency, monitored bed
+5348	Pregnant or < 6 weeks postpartum with ≥ 160/110 → obstetrics now
+5349	No red-flag symptoms
+5350	Prescription in hand
+5351	Appointment in 1-7 days
+5352	Return warnings explained
+5353	hypertensive urgency
+5354	asymptomatic hypertension
+5355	Acute pericarditis
+5356	Pleuritic pain that eases sitting forward
+5357	2 of 4
+5358	pain, rub, ECG, effusion
+5359	3 months
+5360	colchicine
+5361	> 38 °C
+5362	high-risk sign: admit
+5363	ECG: diffuse ST elevation, PR depression
+5364	Troponin: myocarditis if raised
+5365	Echo: effusion
+5366	CRP, CBC, creatinine
+5367	ST elevation with reciprocal depression outside aVR and V1 is infarction, not pericarditis.

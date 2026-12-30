@@ -1,0 +1,581 @@
+1	Váš sprievodca službou
+2	Príznak, diagnóza alebo liek
+3	Nič sa nenašlo. Skúste iné slovo alebo otvorte zoznam podľa odborov.
+4	Vymazať
+5	Domov
+6	Protokoly
+7	Nástroje
+8	Uložené
+9	Viac
+10	Späť
+11	Rozhodujú minúty
+12	Tie, ktoré otvárate v behu
+13	180 protokolov v 4 zväzkoch
+14	Naposledy otvorené
+15	Vašich 5 bonusov
+16	Čo nepočká
+17	Kardiológia, pneumológia, šok a resuscitácia
+18	Akútna interná medicína
+19	Elektrolyty, endokrinológia, obličky, infekcie a GIT
+20	Neurológia a toxikológia
+21	Neurológia, akútna psychiatria a otravy
+22	Trauma, chirurgia a pôrodníctvo
+23	Trauma, akútne brucho a gynekológia
+24	Zväzok
+25	Protokol
+26	{n} protokolov
+27	Všetko
+28	Kardiológia
+29	Pneumológia
+30	Šok a resuscitácia
+31	Elektrolyty
+32	Endokrinológia
+33	Nefrológia a urológia
+34	Infekčné choroby
+35	Gastroenterológia
+36	Neurológia
+37	Akútna psychiatria
+38	Toxikológia
+39	Trauma
+40	Akútna chirurgia
+41	Gynekológia a pôrodníctvo
+42	Závažnosť
+43	MAXIMÁLNA
+44	VYSOKÁ
+45	STREDNÁ
+46	Najprv ordinovať
+47	Podávať v tomto poradí
+48	Tip z praxe
+49	Pozor na
+50	Volať alebo preložiť, ak
+51	Skôr než odídete od pacienta
+52	EKG vás varuje
+53	Nájdete aj ako
+54	Ťuknite na číslo a zapíše sa čas podania
+55	Vynulovať časy
+56	Kopírovať ordináciu
+57	Skopírované
+58	Uložiť
+59	Tlačiť alebo uložiť ako PDF
+60	Vypočítať ml/h
+61	Lieky v tomto protokole
+62	Ďalej
+63	Predchádzajúci
+64	Dávky pre dospelých. Overte dávku, hmotnosť pacienta a protokol svojej nemocnice.
+65	Dávky do vrecka
+66	150 liekov s dávkou, riedením a rýchlosťou
+67	40 urgentných skóre
+68	Ťuknite na odpovede a máte výsledok
+69	30 ordinačných listov
+70	S prepúšťacími správami, pripravené na skopírovanie
+71	25 pacientov, ktorých nesmiete poslať domov
+72	Vyzerajú nevinne a nie sú
+73	Kalkulačka rýchlosti infúzie
+74	Zadajte hmotnosť a dávku, dostanete ml/h
+75	Resuscitácia
+76	Kardiovaskulárne
+77	Dýchacie cesty a sedácia
+78	Bolesť
+79	Neurológia a psychiatria
+80	Respiračné
+81	Antimikrobiálne
+82	Endokrinné, elektrolyty a tekutiny
+83	Tráviace
+84	Antidotá
+85	Koagulácia a krvácanie
+86	Pôrodníctvo
+87	Dávka
+88	Riedenie
+89	Rýchlosť
+90	Maximum
+91	Balenie
+92	Indikácie
+93	Pozor
+94	Spolu
+95	bodov
+96	Výsledok sa zobrazí po zodpovedaní všetkých položiek
+97	Zodpovedané {a} z {b}
+98	Výsledok
+99	Ordinácie
+100	Prepúšťacia správa
+101	Kopírovať
+102	Pred podpisom vyplňte prázdne miesta (___).
+103	Zobraziť protokol
+104	Vyzerá to ako
+105	Môže to byť
+106	Na čo sa opýtať
+107	Čo vyžiadať
+108	Pred podpísaním prepustenia
+109	Liek
+110	Hmotnosť pacienta (kg)
+111	Liek vo vaku
+112	Celkový objem (ml)
+113	Nastaviť pumpu na
+114	ml/h
+115	Obvyklé rozmedzie
+116	Dávka je mimo obvyklého rozmedzia. Skontrolujte ju pred spustením pumpy.
+117	Koncentrácia
+118	Rýchla tabuľka pre tohto pacienta
+119	Táto dávka nezávisí od hmotnosti.
+120	Štandardné riedenie
+121	Zadajte hmotnosť, dávku, množstvo a objem.
+122	mcg/kg/min
+123	mcg/min
+124	mg/kg/h
+125	mg/h
+126	mcg/kg/h
+127	IU/h
+128	IU/kg/h
+129	IU/min
+130	g/h
+131	mg/min
+132	mg
+133	IU
+134	g
+135	Zatiaľ nič uložené. Ťuknite na hviezdičku pri protokole a nájdete ho tu na jedno ťuknutie.
+136	Vaše uložené protokoly
+137	Doplnky k sprievodcovi
+138	Na to, čo protokoly pre dospelých nepokrývajú
+139	Kúpiť teraz
+140	Jedna platba. Príde vám do e-mailu.
+141	Už ste kúpili? Hľadajte v e-maile, ktorý ste použili pri platbe.
+142	Zavrieť
+143	Veľkosť písma
+144	Nočný režim
+145	Sprievodca v PDF
+146	Na tlač alebo použitie bez signálu
+147	180 protokolov, jeden na stranu
+148	Ťuknite na niektorý, počkajte na náhľad a zvoľte „Uložiť ako PDF“ alebo svoju tlačiareň.
+149	Pripravujú sa strany…
+150	Pomoc
+151	Ako ho používať v službe?
+152	Do vyhľadávania napíšte príznak, diagnózu alebo liek. Protokol sa otvorí s hotovou ordináciou: čo ordinovať najprv, čo podať a v akom poradí, časté chyby a kedy volať.
+153	Ako si ho uložím do telefónu?
+154	iPhone: otvorte túto stránku v Safari, ťuknite na tlačidlo zdieľania a zvoľte „Pridať na plochu“. Android: otvorte ju v Chrome, ťuknite na tri bodky a zvoľte „Pridať na plochu“.
+155	Funguje bez signálu?
+156	Aby ste ho mali určite aj bez signálu, uložte si do telefónu PDF súbory zo sekcie Viac.
+157	Platí aj pre deti?
+158	Nie. Všetky dávky sú pre dospelých.
+159	Príde mi niečo poštou?
+160	Nie. Je to 100 % digitálny produkt: všetko je tu, bez prihlasovania a bez mesačných poplatkov.
+161	V mojej nemocnici sa to robí inak. Čím sa riadiť?
+162	Protokol vašej nemocnice má vždy prednosť. Tento sprievodca vychádza z medzinárodných odporúčaní a usporadúva zvyšok.
+163	Potrebujem pomoc s nákupom
+164	Odpovedzte na e-mail, ktorý vám prišiel k nákupu, a pomôžeme vám.
+165	Pred použitím
+166	Príručka na rýchlu orientáciu pre lekárov a kvalifikovaných zdravotníckych pracovníkov. Nenahrádza klinický úsudok, konzílium špecialistu, súhrn charakteristických vlastností lieku ani protokoly vášho pracoviska. Pred ordináciou overte každú dávku, riedenie a rýchlosť podľa hmotnosti, veku, funkcie obličiek a pečene, alergií, gravidity a interakcií pacienta.
+167	Obsah
+168	Súkromný AI asistent na služby, kde ste sami: opíšte prípad a za pár sekúnd máte poradie ordinácií, dávky a varovné príznaky, v ktorúkoľvek nočnú hodinu.
+169	Hotové záznamy z urgentu k ťažkostiam, ktoré najčastejšie končia na súde, plus texty k prepusteniu: čo povedať a čo zapísať, aby vás dokumentácia chránila.
+170	Karty pre dospelých nepokrývajú deti. Toto áno: dávky podľa hmotnosti, objemy a poradie krokov pri detských urgentných stavoch, bez počítania pri lôžku.
+171	Prípady, ktorých od decembra do februára pribúda, pripravené na použitie: respiračné infekcie, exacerbácie, pády a ďalšie, na najrušnejšie mesiace roka.
+172	Adrenalín
+173	Epinefrín
+174	Ampulka 1 mg/1 ml (1 mg/ml)
+175	Zastavenie obehu, anafylaxia, šok
+176	Zastavenie obehu: 1 mg i.v. každých 3-5 min
+177	Anafylaxia: 0,5 mg i.m. do stredu vonkajšej strany stehna, opakovať každých 5 min
+178	Šok alebo refraktérna anafylaxia: 0,05-1 mcg/kg/min i.v. infúzia
+179	Infúzia: 4 mg v glukóze 5 %, konečný objem 250 ml (16 mcg/ml)
+180	0,05-1 mcg/kg/min
+181	Titrovať podľa účinku
+182	Pri anafylaxii s pulzom ide prvá dávka i.m. Bolus 1 mg i.v. u pacienta s pulzom môže zabiť.
+183	Noradrenalín
+184	Norepinefrín
+185	Ampulka 4 mg/4 ml (1 mg/ml)
+186	Septický, vazodilatačný a kardiogénny šok
+187	Začať 0,05-0,1 mcg/kg/min i.v.
+188	Titrovať každých 2-5 min na MAP ≥ 65 mmHg
+189	Infúzia: 8 mg v glukóze 5 %, konečný objem 250 ml (32 mcg/ml)
+190	Overiť na etikete, či ide o bázu alebo tartarát: 2 mg tartarátu = 1 mg bázy. Periférny začiatok je prijateľný do dobrej žily, sledovať extravazáciu.
+191	Vazopresín
+192	Argipresín
+193	Ampulka 20 IU/1 ml
+194	Septický šok nezvládnutý noradrenalínom
+195	Pridať 0,03 IU/min i.v., keď noradrenalín dosiahne 0,25-0,5 mcg/kg/min
+196	Infúzia: 20 IU v NaCl 0,9 %, konečný objem 100 ml (0,2 IU/ml)
+197	0,01-0,04 IU/min, fixná dávka
+198	0,04 IU/min
+199	Nie na kg. Vyššie dávky spôsobujú ischémiu koronárnu, prstov a mezentéria.
+200	Dopamín
+201	Ampulka 200 mg/5 ml (40 mg/ml)
+202	Bradykardia s hypotenziou; vazopresor druhej línie
+203	Bradykardia alebo šok: 5-20 mcg/kg/min i.v., titrovať
+204	Infúzia: 400 mg v glukóze 5 %, konečný objem 250 ml (1,6 mg/ml)
+205	5-20 mcg/kg/min
+206	20 mcg/kg/min
+207	Viac arytmií než noradrenalín. Nízke dávky obličky nechránia.
+208	Dobutamín
+209	Liekovka 250 mg/20 ml (12,5 mg/ml)
+210	Kardiogénny šok, nízky srdcový výdaj
+211	Začať 2-5 mcg/kg/min i.v., titrovať každých 10 min
+212	Infúzia: 250 mg v glukóze 5 %, konečný objem 250 ml (1 mg/ml)
+213	2-20 mcg/kg/min
+214	Vazodilatuje: ak je systolický TK < 90 mmHg, začať najprv noradrenalínom. Tachykardia a arytmie.
+215	Milrinón
+216	Ampulka 10 mg/10 ml (1 mg/ml)
+217	Nízky srdcový výdaj, najmä pri liečbe betablokátormi
+218	0,375-0,75 mcg/kg/min i.v., zvyčajne bez nasycovacej dávky
+219	Ťažká porucha funkcie obličiek: začať 0,2 mcg/kg/min
+220	Infúzia: 20 mg (20 ml) + 80 ml glukózy 5 %, konečný objem 100 ml (0,2 mg/ml)
+221	0,375-0,75 mcg/kg/min
+222	0,75 mcg/kg/min
+223	Hypotenzia a arytmie. Pri zlyhaní obličiek sa kumuluje a účinok trvá hodiny.
+224	Levosimendán
+225	Liekovka 12,5 mg/5 ml (2,5 mg/ml)
+226	Akútne dekompenzované srdcové zlyhávanie s nízkym výdajom
+227	0,1 mcg/kg/min i.v. počas 24 h
+228	Pri hypotenzii: 0,05 mcg/kg/min
+229	Infúzia: 12,5 mg v glukóze 5 %, konečný objem 250 ml (50 mcg/ml)
+230	0,05-0,2 mcg/kg/min
+231	0,2 mcg/kg/min počas 24 h
+232	Nepodávať pri ťažkej hypotenzii alebo CLkr < 30 ml/min. Na urgente vynechať nasycovaciu dávku. Účinok trvá dni.
+233	Izoprenalín
+234	Izoproterenol
+235	Ampulka 0,2 mg/1 ml
+236	Bradykardia alebo AV blok refraktérne na atropín; torsades závislé od páuz
+237	2-10 mcg/min i.v., titrovať podľa srdcovej frekvencie
+238	Infúzia: 1 mg v glukóze 5 %, konečný objem 250 ml (4 mcg/ml)
+239	2-10 mcg/min
+240	10 mcg/min (špecialisti až 20 mcg/min)
+241	Zvyšuje spotrebu kyslíka v myokarde: nepodávať pri akútnej ischémii. KI: vrodený syndróm dlhého QT.
+242	Fenylefrín
+243	Ampulka 10 mg/1 ml
+244	Hypotenzia pri anestézii alebo vazodilatácii, premostenie k noradrenalínu
+245	Bolus: 50-200 mcg i.v. každých 2-5 min
+246	Infúzia: 10-200 mcg/min i.v.
+247	10 mg v NaCl 0,9 %, konečný objem 100 ml (100 mcg/ml), na bolus aj infúziu
+248	Bolus počas 20-30 s. Infúzia 10-200 mcg/min
+249	200 mcg/min
+250	Ampulka obsahuje 100-násobok bolusovej dávky: nikdy nepodať neriedenú. Reflexná bradykardia.
+251	Atropín
+252	Ampulka 1 mg/1 ml (aj 0,5 mg/1 ml)
+253	Symptomatická bradykardia, otrava organofosfátmi
+254	Bradykardia: 1 mg i.v. každých 3-5 min
+255	Organofosfáty: 1-3 mg i.v., dávku zdvojnásobovať každých 5 min, kým nie sú pľúca čisté
+256	Neriedený
+257	Rýchly i.v. bolus
+258	3 mg pri bradykardii; pri organofosfátoch bez maxima
+259	Neúčinný pri infranodálnom bloku a po transplantácii srdca: prejsť na stimuláciu. Dávky < 0,5 mg môžu srdce ešte spomaliť.
+260	Hydrogénuhličitan sodný
+261	Liekovka 8,4 % 50 ml (50 mEq, 1 mEq/ml)
+262	Predávkovanie tricyklikami so širokým QRS, hyperkaliémia s acidózou, ťažká metabolická acidóza
+263	Tricykliká: 1-2 mEq/kg i.v. bolus, opakovať do QRS < 100 ms alebo pH 7,50-7,55
+264	pH ≤ 7,20 s akútnym poškodením obličiek: 60-125 mEq i.v. počas 30 min, opakovať podľa ABR
+265	Bolus: neriedený. Pri acidóze: riediť 1:1 vodou na injekcie (4,2 %). Infúzia: 150 mEq (150 ml) + 850 ml glukózy 5 %, konečný objem 1 liter (150 mEq/l)
+266	Bolus počas 1-5 min. Infúzia 150-250 ml/h
+267	Ukončiť pri pH 7,55
+268	Hypokaliémia, hypokalciémia, sodíková záťaž. Nikdy v jednej linke s vápnikom alebo katecholamínmi. Vyžaduje dostatočnú ventiláciu.
+269	Amiodarón
+270	Ampulka 150 mg/3 ml (50 mg/ml)
+271	KF alebo bezpulzová KT, stabilná KT, fibrilácia predsiení pri srdcovom zlyhávaní
+272	Zastavenie obehu: 300 mg i.v. bolus po 3. výboji, potom 150 mg po 5.
+273	Stabilná arytmia: 150 mg i.v. počas 10 min, možno opakovať, potom 1 mg/min 6 h, potom 0,5 mg/min 18 h
+274	Nasýtenie: 150 mg v 100 ml glukózy 5 %. Infúzia: 900 mg v glukóze 5 %, konečný objem 500 ml (1,8 mg/ml)
+275	Nasýtenie počas 10 min alebo dlhšie. Potom 1 mg/min, potom 0,5 mg/min
+276	2,2 g za 24 h
+277	Len glukóza 5 %. KI: fibrilácia predsiení s preexcitáciou a torsades. Pri rýchlom podaní hypotenzia. Flebitída: pri dlhšom podávaní centrálny katéter.
+278	Adenozín
+279	Liekovka 6 mg/2 ml (3 mg/ml)
+280	Pravidelná supraventrikulárna tachykardia s úzkym QRS
+281	6 mg i.v. rýchly bolus
+282	Bez odpovede do 1-2 min: 12 mg, možno zopakovať 12 mg raz
+283	Neriedený, hneď prepláchnuť 20 ml NaCl 0,9 %
+284	Bolus za 1-2 s do veľkej proximálnej žily
+285	12 mg na dávku (18 mg v niektorých odporúčaniach)
+286	KI: ťažká astma a nepravidelná tachykardia so širokým QRS. Začať 3 mg pri dipyridamole, karbamazepíne, po transplantácii srdca alebo do centrálneho katétra.
+287	Lidokaín
+288	Lignokaín
+289	Ampulka 2 % (20 mg/ml), bez konzervantov
+290	KF alebo bezpulzová KT, stabilná komorová tachykardia, lokálna anestézia
+291	Zastavenie obehu: 1-1,5 mg/kg i.v., potom 0,5-0,75 mg/kg každých 5-10 min
+292	Stabilná KT: 1-1,5 mg/kg i.v. počas 2-3 min, potom 1-4 mg/min
+293	Lokálne: do 4,5 mg/kg bez adrenalínu, 7 mg/kg s adrenalínom
+294	Bolus: neriedený. Infúzia: 1 g v glukóze 5 %, konečný objem 250 ml (4 mg/ml)
+295	1-4 mg/min
+296	3 mg/kg i.v. v bolusoch spolu; lokálne 300 mg bez adrenalínu, 500 mg s adrenalínom
+297	Prípravok s adrenalínom nikdy i.v. Tŕpnutie okolo úst, ospalosť alebo kŕče → zastaviť: toxicita.
+298	Prokaínamid
+299	Liekovka 1 g/10 ml (100 mg/ml)
+300	Stabilná monomorfná KT, fibrilácia predsiení s preexcitáciou
+301	10-17 mg/kg i.v. rýchlosťou 20-50 mg/min
+302	Potom 1-4 mg/min
+303	1 g v NaCl 0,9 %, konečný objem 100 ml (10 mg/ml)
+304	20-50 mg/min (2-5 ml/min)
+305	17 mg/kg
+306	Zastaviť, ak sa QRS rozšíri o > 50 %, pri hypotenzii alebo po ukončení arytmie. Nepodávať pri dlhom QT a srdcovom zlyhávaní.
+307	Digoxín
+308	Ampulka 0,5 mg/2 ml (0,25 mg/ml)
+309	Fibrilácia predsiení s rýchlou odpoveďou komôr a srdcovým zlyhávaním alebo nízkym TK
+310	0,5 mg i.v., potom 0,25 mg i.v. každých 6 h
+311	Starší alebo porucha funkcie obličiek: dávku znížiť na polovicu
+312	0,5 mg v 50 ml NaCl 0,9 %
+313	Počas 15-30 min
+314	1,5 mg za 24 h
+315	Najprv upraviť K⁺ a Mg²⁺. Účinok nastupuje hodiny. KI: fibrilácia predsiení s preexcitáciou.
+316	Metoprolol
+317	Ampulka 5 mg/5 ml (1 mg/ml)
+318	Fibrilácia alebo flutter predsiení, supraventrikulárna tachykardia
+319	2,5-5 mg i.v. počas 2 min, opakovať každých 5 min
+320	Každých 5 mg počas 2-5 min
+321	15 mg i.v.
+322	Nepodávať pri dekompenzovanom srdcovom zlyhávaní, astme, AV bloku, šoku alebo fibrilácii predsiení s preexcitáciou. Nekombinovať s i.v. verapamilom ani diltiazemom.
+323	Esmolol
+324	Liekovka 100 mg/10 ml (10 mg/ml); vak 2500 mg/250 ml
+325	Disekcia aorty, supraventrikulárna tachykardia, hypertenzná kríza s orgánovým poškodením
+326	Nasýtenie: 500 mcg/kg i.v. počas 1 min
+327	Potom 50 mcg/kg/min, zvyšovať o 50 každých 4-5 min
+328	Infúzia: 2500 mg v 250 ml, vak pripravený na použitie (10 mg/ml)
+329	50-300 mcg/kg/min
+330	200 mcg/kg/min na kontrolu frekvencie, 300 mcg/kg/min pri hypertenzii
+331	Pri disekcii podať pred každým vazodilatanciom. Hypotenzia ustúpi 10-30 min po zastavení. Ak nie je dostupný, labetalol.
+332	Propranolol
+333	Ampulka 1 mg/1 ml; tableta 40 mg
+334	Tyreotoxická kríza, tyreotoxická tachykardia
+335	Tyreotoxická kríza: 60-80 mg p.o. každých 4-6 h
+336	Ak p.o. nie je možné: 0,5-1 mg i.v. pomaly, podľa potreby opakovať každých 5 min
+337	I.v. nie rýchlejšie než 1 mg/min
+338	I.v. spočiatku 3 mg, s monitorovaním EKG
+339	KI: astma. Pri srdcovom zlyhávaní s nízkym výdajom radšej esmolol na JIS.
+340	Diltiazem
+341	Liekovka 25 mg/5 ml (5 mg/ml)
+342	0,25 mg/kg i.v. počas 2 min
+343	Po 15 min podľa potreby: 0,35 mg/kg i.v. počas 2 min
+344	Potom 5-15 mg/h
+345	Bolus: neriedený. Infúzia: 125 mg (25 ml) + 100 ml glukózy 5 %, konečný objem 125 ml (1 mg/ml)
+346	5-15 mg/h
+347	15 mg/h, najviac 24 h
+348	KI: znížená ejekčná frakcia, FP s preexcitáciou a tachykardia so širokým QRS. Ak nie je dostupný i.v., verapamil alebo metoprolol.
+349	Verapamil
+350	Ampulka 5 mg/2 ml (2,5 mg/ml)
+351	Supraventrikulárna tachykardia, fibrilácia predsiení bez srdcového zlyhávania
+352	2,5-5 mg i.v. počas 2 min
+353	Opakovať 5-10 mg po 15-30 min
+354	Počas 2 min; u starších 3 min
+355	20 mg
+356	Nikdy pri tachykardii so širokým QRS, zníženej ejekčnej frakcii, FP s preexcitáciou ani po i.v. betablokátore: zastavenie obehu.
+357	Nitroglycerín
+358	Glyceroltrinitrát
+359	Ampulka 50 mg/10 ml (5 mg/ml); 0,4 mg sublingválne
+360	Akútny pľúcny edém, ischemická bolesť na hrudníku, hypertenzná kríza s orgánovým poškodením
+361	Sublingválne: 0,4 mg každých 5 min, najviac 3 dávky
+362	I.v.: začať 10 mcg/min, zvyšovať o 5-20 mcg/min každých 5 min
+363	Infúzia: 50 mg v glukóze 5 %, konečný objem 250 ml (200 mcg/ml)
+364	5-200 mcg/min
+365	KI: infarkt pravej komory, systolický TK < 90 mmHg, ťažká aortálna stenóza, sildenafil za posledných 24 h alebo tadalafil za 48 h.
+366	Nitroprusid sodný
+367	Liekovka 50 mg/2 ml
+368	Hypertenzná kríza s orgánovým poškodením, ak nie je dostupné nič iné
+369	Začať 0,3 mcg/kg/min i.v., zvyšovať o 0,5 mcg/kg/min každých 5 min
+370	Infúzia: 50 mg v glukóze 5 %, konečný objem 250 ml (200 mcg/ml), chrániť pred svetlom
+371	0,3-5 mcg/kg/min
+372	10 mcg/kg/min najviac počas 10 min
+373	Chrániť pred svetlom. Toxicita kyanidu pri vysokých dávkach, zlyhaní obličiek alebo pečene. Nepodávať pri intrakraniálnej hypertenzii, koronárnej ischémii a v gravidite.
+374	Labetalol
+375	Ampulka 100 mg/20 ml (5 mg/ml)
+376	Hypertenzná kríza s orgánovým poškodením, NCMP, preeklampsia, disekcia aorty
+377	10-20 mg i.v. počas 2 min, potom 20-80 mg každých 10 min
+378	Alebo infúzia 2 mg/min, titrovať 0,5-8 mg/min
+379	Bolus: neriedený. Infúzia: 200 mg (40 ml) + 160 ml glukózy 5 %, konečný objem 200 ml (1 mg/ml)
+380	0,5-8 mg/min
+381	300 mg kumulatívne
+382	KI: astma, AV blok, bradykardia, akútne srdcové zlyhávanie a intoxikácia kokaínom. Ak nie je dostupný, urapidil alebo nikardipín.
+383	Nikardipín
+384	Ampulka 25 mg/10 ml (2,5 mg/ml)
+385	Hypertenzná kríza s orgánovým poškodením, NCMP, preeklampsia
+386	Začať 5 mg/h i.v., zvyšovať o 2,5 mg/h každých 5-15 min
+387	Infúzia: 25 mg v glukóze 5 %, konečný objem 250 ml (0,1 mg/ml)
+388	3-15 mg/h
+389	15 mg/h
+390	KI: ťažká aortálna stenóza. Reflexná tachykardia: pri disekcii najprv betablokátor. Flebitída.
+391	Urapidil
+392	Ampulka 50 mg/10 ml (5 mg/ml)
+393	Hypertenzná kríza s orgánovým poškodením, NCMP
+394	12,5-25 mg i.v. počas 20 s, podľa potreby opakovať po 5 min
+395	Potom udržiavacia dávka 9 mg/h (rozmedzie 5-40 mg/h)
+396	Bolus: neriedený. Infúzia: 100 mg (20 ml) + 30 ml NaCl 0,9 %, konečný objem 50 ml (2 mg/ml)
+397	5-40 mg/h
+398	Koncentrácia nie vyššia než 4 mg/ml
+399	Medzi bolusmi čakať 5 min: neskorá hypotenzia. KI: stenóza istmu aorty. Nie je dostupný všade: potom labetalol.
+400	Hydralazín
+401	Ampulka 20 mg/1 ml
+402	Ťažká hypertenzia v gravidite
+403	5 mg i.v. počas 2 min, potom 5-10 mg každých 20 min
+404	20 mg v NaCl 0,9 %, konečný objem 20 ml (1 mg/ml)
+405	Počas 2 min alebo dlhšie
+406	20 mg, potom zmeniť liek
+407	Nepredvídateľná a oneskorená hypotenzia. Reflexná tachykardia: nepodávať pri koronárnej chorobe a disekcii aorty.
+408	Fentolamín
+409	Liekovka s práškom 5 mg alebo ampulka 10 mg/1 ml
+410	Feochromocytómová kríza, hypertenzia po kokaíne, extravazácia vazopresora
+411	Kríza: 1-5 mg i.v., opakovať každých 5-15 min
+412	Extravazácia: 5-10 mg infiltrovať do oblasti do 12 h
+413	Kríza: riediť na 1 mg/ml s NaCl 0,9 %. Extravazácia: 5-10 mg v 10 ml NaCl 0,9 %
+414	I.v. bolus počas 1 min
+415	15 mg na dávku
+416	Tachykardia a hypotenzia. Pri feochromocytóme nikdy nepodať betablokátor pred alfablokádou.
+417	Kaptopril
+418	Tableta 25 mg
+419	Výrazne zvýšený TK bez orgánového poškodenia
+420	25 mg p.o., podľa potreby opakovať po 1-2 h
+421	P.o.
+422	50 mg v prvých hodinách
+423	KI: gravidita, angioedém v anamnéze a obojstranná stenóza renálnych artérií. Na urgente nemieriť na normálny TK.
+424	Amlodipín
+425	Tableta 5 mg; tableta 10 mg
+426	Výrazne zvýšený TK bez orgánového poškodenia, začatie alebo obnovenie liečby
+427	5 mg p.o. raz denne; 2,5 mg u krehkých starších
+428	10 mg/deň
+429	Pomalý nástup v hodinách: na urgente neopakovať v očakávaní rýchleho účinku. Edémy členkov.
+430	Furosemid
+431	Ampulka 20 mg/2 ml (10 mg/ml)
+432	Akútny pľúcny edém, objemové preťaženie
+433	Bez diuretickej liečby: 20-40 mg i.v.
+434	Užíva kľučkové diuretikum p.o.: rovnaká celková denná dávka i.v. alebo až 2,5-násobok
+435	Pri slabej odpovedi: dávku zdvojnásobiť alebo 5-40 mg/h
+436	Bolus: neriedený. Infúzia: 200 mg (20 ml) + 180 ml NaCl 0,9 %, konečný objem 200 ml (1 mg/ml)
+437	Vysoké dávky i.v. nie rýchlejšie než 4 mg/min; infúzia 5-40 mg/h
+438	600 mg/deň
+439	Rýchlo podané vysoké dávky → ototoxicita. Pri hypertenznom pľúcnom edéme najprv nitráty. Kontrolovať K⁺ a Mg²⁺.
+440	Ketamín
+441	Liekovka 500 mg/10 ml (50 mg/ml)
+442	Intubácia v šoku alebo pri astme, procedurálna sedácia, analgézia, ťažká agitovanosť
+443	Intubácia: 1-2 mg/kg i.v.; v šoku 0,5-1 mg/kg
+444	Procedurálna sedácia: 1 mg/kg i.v., potom 0,25-0,5 mg/kg
+445	Analgézia: 0,1-0,3 mg/kg i.v. počas 10-15 min
+446	Agitovanosť: 4 mg/kg i.m.
+447	Bolus: riediť na 10 mg/ml s NaCl 0,9 %. Infúzia: 500 mg v NaCl 0,9 %, konečný objem 250 ml (2 mg/ml)
+448	Sedačný bolus počas 1 min; analgézia počas 10-15 min; infúzia 0,1-2 mg/kg/h
+449	I.m. 5 mg/kg
+450	Skontrolovať liekovku: existuje 10, 50 a 100 mg/ml. Rýchly bolus → apnoe. Laryngospazmus, reakcie pri prebúdzaní, vracanie.
+451	Etomidát
+452	Ampulka 20 mg/10 ml (2 mg/ml)
+453	Intubácia nestabilného pacienta
+454	Intubácia: 0,3 mg/kg i.v.
+455	Šok: 0,15-0,2 mg/kg i.v.
+456	Počas 30-60 s
+457	Len jednorazovo: útlm nadobličiek. Myoklonus. Bez analgetického účinku. Ak nie je dostupný, ketamín.
+458	Propofol
+459	Ampulka 200 mg/20 ml (10 mg/ml); liekovka 1000 mg/100 ml
+460	Procedurálna sedácia, sedácia po intubácii, refraktérny status epilepticus
+461	Procedurálna sedácia: 0,5-1 mg/kg i.v., potom 0,25-0,5 mg/kg každé 1-3 min
+462	Intubácia stabilného: 1,5-2 mg/kg i.v.
+463	Ventilovaný: 0,3-4 mg/kg/h
+464	Infúzia: 1000 mg v 100 ml, neriedená 1 % emulzia (10 mg/ml)
+465	0,3-4 mg/kg/h
+466	4 mg/kg/h pri dlhodobej infúzii
+467	Hypotenzia a apnoe: u starších alebo v šoku polovičná dávka. Bez analgetického účinku. Otvorenú liekovku po 12 h zlikvidovať.
+468	Midazolam
+469	Ampulka 15 mg/3 ml (5 mg/ml); ampulka 5 mg/5 ml (1 mg/ml)
+470	Status epilepticus, sedácia, agitovanosť
+471	Kŕče bez i.v. prístupu: 10 mg i.m. (> 40 kg)
+472	Procedurálna sedácia: 1-2 mg i.v. každé 2-3 min
+473	Ventilovaný: 0,02-0,1 mg/kg/h
+474	Bolus: riediť na 1 mg/ml. Infúzia: 50 mg v NaCl 0,9 %, konečný objem 50 ml (1 mg/ml)
+475	Bolus počas 2 min; infúzia 0,02-0,1 mg/kg/h
+476	Na sedáciu spolu asi 5 mg; 2,5-3,5 mg vo veku > 60 rokov
+477	Dve podobné koncentrácie: 1 a 5 mg/ml. Útlm dýchania, horší s opioidmi. U starších polovičná dávka.
+478	Fentanyl
+479	Ampulka 500 mcg/10 ml (50 mcg/ml); ampulka 100 mcg/2 ml
+480	Silná bolesť, procedurálna sedácia, sedácia po intubácii
+481	Bolesť: 0,5-1 mcg/kg i.v. každých 5-10 min
+482	Intubácia: 1-3 mcg/kg i.v., 3 min vopred
+483	Ventilovaný: 0,5-5 mcg/kg/h
+484	Bolus: neriedený. Infúzia: 500 mcg (10 ml) + 40 ml NaCl 0,9 %, konečný objem 50 ml (10 mcg/ml)
+485	Bolus počas 1-2 min; infúzia 0,5-5 mcg/kg/h
+486	Mikrogramy, nie miligramy. Rýchlo podaná vysoká dávka → rigidita hrudníka. Mať pripravený naloxón a samorozpínací vak s maskou.
+487	Suxametónium
+488	Sukcinylcholín
+489	Ampulka 100 mg/2 ml (50 mg/ml); liekovka 200 mg/10 ml
+490	Bleskový úvod do intubácie (RSI)
+491	1-1,5 mg/kg i.v.
+492	Bez i.v. prístupu: 3-4 mg/kg i.m.
+493	150 mg i.m.
+494	KI: hyperkaliémia, popáleniny alebo crush > 24-72 h, denervácia, myopatia, malígna hypertermia. Vtedy rokurónium.
+495	Rokurónium
+496	Liekovka 50 mg/5 ml (10 mg/ml)
+497	Bleskový úvod do intubácie (RSI), relaxácia ventilovaných pacientov
+498	Intubácia: 1,2 mg/kg i.v. (ideálna telesná hmotnosť)
+499	Opakovanie: 0,1-0,2 mg/kg i.v.
+500	Relaxuje 45-90 min: hneď začať sedáciu a analgéziu. Relaxovaný pacient môže byť pri vedomí.
+501	Sugamadex
+502	Liekovka 200 mg/2 ml (100 mg/ml)
+503	Zrušenie účinku rokurónia alebo vekurónia
+504	Okamžité zrušenie po rokuróniu 1,2 mg/kg: 16 mg/kg i.v.
+505	Hlboká blokáda: 4 mg/kg i.v.
+506	Stredná blokáda: 2 mg/kg i.v.
+507	I.v. bolus počas 10 s
+508	16 mg/kg
+509	Bradykardia a anafylaxia. Nevyrieši zlyhané zabezpečenie dýchacích ciest. Na 7 dní znižuje účinok hormonálnej antikoncepcie.
+510	Dexmedetomidín
+511	Liekovka 200 mcg/2 ml (100 mcg/ml)
+512	Ľahká sedácia, agitovanosť pri neinvazívnej ventilácii
+513	0,2-1,4 mcg/kg/h i.v., zvyčajne bez nasycovacej dávky
+514	Infúzia: 400 mcg v NaCl 0,9 %, konečný objem 100 ml (4 mcg/ml)
+515	0,2-1,4 mcg/kg/h
+516	1,4 mcg/kg/h
+517	Bradykardia a hypotenzia. Ako jediné sedatívum u relaxovaného pacienta nestačí.
+518	Paracetamol
+519	Acetaminofén
+520	Liekovka 1 g/100 ml (10 mg/ml); tableta 500 mg
+521	Bolesť, horúčka
+522	1 g i.v. alebo p.o. každých 6-8 h
+523	Pri < 50 kg: 15 mg/kg i.v. každých 6 h
+524	Pripravený na použitie
+525	I.v. počas 15 min
+526	4 g/deň; 3 g/deň alebo menej pri malnutrícii, alkohole alebo ochorení pečene
+527	Spočítať všetky zdroje vrátane liekov na prechladnutie a kombinácií. Pri zámene mg a ml vznikajú 10-násobné chyby.
+528	Metamizol
+529	Dipyrón
+530	Ampulka 2 g/5 ml (400 mg/ml)
+531	Silná bolesť, renálna kolika, horúčka nereagujúca na iné lieky
+532	1-2 g i.v. alebo i.m. každých 8 h
+533	1-2 g v 100 ml NaCl 0,9 %
+534	Počas 15-20 min
+535	4 g/deň
+536	Vo viacerých krajinách zakázaný alebo nedostupný: agranulocytóza. Nepodávať pri krvnej dyskrázii v anamnéze a v gravidite. Rýchle podanie → hypotenzia.
+537	Ibuprofén
+538	Tableta 400 mg; tableta 600 mg
+539	Mierna až stredná bolesť, perikarditída
+540	Bolesť: 400 mg p.o. každých 6-8 h
+541	Perikarditída: 600 mg p.o. každých 8 h
+542	2,4 g/deň
+543	Nepodávať pri zlyhaní obličiek, krvácaní do GIT, antikoagulácii, srdcovom zlyhávaní a v gravidite od 20. týždňa. Pri perikarditíde pridať inhibítor protónovej pumpy.
+544	Ketorolak
+545	Ampulka 30 mg/1 ml
+546	Renálna kolika, stredná až silná bolesť
+547	10-15 mg i.v. každých 6 h
+548	Alebo 30 mg i.m. jednorazovo; 15 mg vo veku ≥ 65 rokov alebo pri < 50 kg
+549	Neriedený alebo v 50 ml NaCl 0,9 %
+550	I.v. počas najmenej 15 s
+551	90 mg/deň; 60 mg/deň vo veku ≥ 65 rokov alebo pri < 50 kg. Najviac 5 dní
+552	Viac než 15 mg i.v. neuľaví viac. KI: zlyhanie obličiek, riziko krvácania, peptický vred a gravidita.
+553	Diklofenak
+554	Ampulka 75 mg/3 ml; tableta 50 mg
+555	Renálna kolika, muskuloskeletálna bolesť
+556	75 mg hlboko i.m. jednorazovo, možno opakovať po 6 h
+557	50 mg p.o. každých 8-12 h
+558	Neriedený, i.m.
+559	150 mg/deň
+560	KI: ischemická choroba srdca, srdcové zlyhávanie, NCMP, zlyhanie obličiek, aktívny vred a gravidita od 20. týždňa. Len hlboko do gluteálneho svalu.
+561	Morfín
+562	Silná bolesť
+563	0,05-0,1 mg/kg i.v., potom 2-3 mg každých 5-10 min do úľavy
+564	Starší alebo krehkí: 1-2 mg i.v. na dávku
+565	10 mg v NaCl 0,9 %, konečný objem 10 ml (1 mg/ml)
+566	Počas 2-5 min
+567	Pri zlyhaní obličiek sa kumuluje: použiť fentanyl. Hypotenzia, vracanie. Mať pripravený naloxón.
+568	Tramadol
+569	Ampulka 100 mg/2 ml (50 mg/ml); kapsula 50 mg
+570	Stredná bolesť
+571	50-100 mg i.v. alebo p.o. každých 6-8 h
+572	100 mg v 100 ml NaCl 0,9 %
+573	Počas 20-30 min
+574	400 mg/deň; 300 mg/deň vo veku > 75 rokov
+575	Znižuje kŕčový prah. Sérotonínový syndróm s SSRI alebo IMAO. Hypoglykémia. Pri rýchlom podaní vracanie.
+576	Butylskopolamín
+577	Hyoscínbutylbromid
+578	Spazmus žlčových ciest, čriev alebo močového mechúra
+579	20 mg i.v. alebo i.m., podľa potreby opakovať po 30 min
+580	Pomaly i.v., počas 2-5 min
+581	100 mg/deň

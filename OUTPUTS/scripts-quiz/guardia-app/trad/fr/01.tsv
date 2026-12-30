@@ -1,0 +1,581 @@
+1	Votre guide de garde
+2	Symptôme, diagnostic ou médicament
+3	Aucun résultat. Essayez un autre mot ou ouvrez la liste par spécialité.
+4	Effacer
+5	Accueil
+6	Fiches
+7	Outils
+8	Favoris
+9	Plus
+10	Retour
+11	Chaque minute compte
+12	Celles qu'on ouvre en courant
+13	180 fiches en 4 tomes
+14	Ouvertes récemment
+15	Vos 5 bonus
+16	Ce qui ne peut pas attendre
+17	Cardiologie, pneumologie, choc et réanimation
+18	Médecine interne aiguë
+19	Hydro-électrolytique, endocrinologie, rein, infection et digestif
+20	Neurologie et toxicologie
+21	Neurologie, psychiatrie aiguë et intoxications
+22	Traumatologie, chirurgie et obstétrique
+23	Traumatologie, abdomen aigu et gynéco-obstétrique
+24	Tome
+25	Fiche
+26	{n} fiches
+27	Toutes
+28	Cardiologie
+29	Pneumologie
+30	Choc et réanimation
+31	Hydro-électrolytique
+32	Endocrinologie
+33	Néphrologie et urologie
+34	Infectiologie
+35	Gastro-entérologie
+36	Neurologie
+37	Psychiatrie aiguë
+38	Toxicologie
+39	Traumatologie
+40	Chirurgie aiguë
+41	Gynéco-obstétrique
+42	Gravité
+43	MAXIMALE
+44	ÉLEVÉE
+45	MODÉRÉE
+46	À demander d'abord
+47	À donner dans cet ordre
+48	À retenir
+49	Attention à
+50	Appeler ou transférer si
+51	Avant de quitter le box
+52	L'ECG vous prévient
+53	Autres noms
+54	Touchez un numéro pour noter l'heure d'administration
+55	Effacer les heures
+56	Copier la prescription
+57	Copié
+58	Enregistrer
+59	Imprimer ou enregistrer en PDF
+60	Calculer les ml/h
+61	Médicaments de cette fiche
+62	Suivant
+63	Précédent
+64	Doses adultes. Vérifiez la dose, le poids du patient et le protocole de votre hôpital.
+65	Doses de poche
+66	150 médicaments avec dose, dilution et débit
+67	Les 40 scores d'urgence
+68	Touchez les réponses et lisez le résultat
+69	30 feuilles de prescription
+70	Avec comptes rendus de sortie, prêts à recopier
+71	Les 25 à ne pas renvoyer chez eux
+72	Ils paraissent bénins et ne le sont pas
+73	Calculateur de débit de perfusion
+74	Entrez le poids et la dose, lisez les ml/h
+75	Réanimation
+76	Cardiovasculaire
+77	Voies aériennes et sédation
+78	Douleur
+79	Neurologie et psychiatrie
+80	Respiratoire
+81	Anti-infectieux
+82	Endocrinologie, électrolytes et solutés
+83	Digestif
+84	Antidotes
+85	Coagulation et hémorragie
+86	Obstétrique
+87	Dose
+88	Dilution
+89	Débit
+90	Maximum
+91	Présentation
+92	Indications
+93	Précautions
+94	Total
+95	points
+96	Répondez à tous les items pour voir le résultat
+97	{a} sur {b} renseignés
+98	Résultat
+99	Prescriptions
+100	Compte rendu de sortie
+101	Copier
+102	Complétez les blancs (___) avant de signer.
+103	Voir la fiche
+104	Ça ressemble à
+105	Ça peut être
+106	Quoi demander au patient
+107	Quoi prescrire
+108	Avant de signer la sortie
+109	Médicament
+110	Poids du patient (kg)
+111	Quantité dans la poche
+112	Volume total (ml)
+113	Régler la pompe à
+114	ml/h
+115	Plage habituelle
+116	Dose hors de la plage habituelle. Vérifiez-la avant de démarrer la pompe.
+117	Concentration
+118	Tableau rapide pour ce patient
+119	Cette dose ne dépend pas du poids.
+120	Dilution standard
+121	Entrez le poids, la dose, la quantité et le volume.
+122	mcg/kg/min
+123	mcg/min
+124	mg/kg/h
+125	mg/h
+126	mcg/kg/h
+127	UI/h
+128	UI/kg/h
+129	UI/min
+130	g/h
+131	mg/min
+132	mg
+133	UI
+134	g
+135	Rien d'enregistré pour l'instant. Touchez l'étoile d'une fiche et elle sera ici, à portée de main.
+136	Vos fiches favorites
+137	Compléments à votre guide
+138	Pour ce que les fiches adultes ne couvrent pas
+139	Acheter
+140	Paiement unique. Envoi par e-mail.
+141	Déjà acheté ? Cherchez-le dans la boîte mail utilisée pour le paiement.
+142	Fermer
+143	Taille du texte
+144	Mode nuit
+145	Votre guide en PDF
+146	À imprimer ou à utiliser sans réseau
+147	Les 180 fiches, une par page
+148	Touchez-en un, attendez l'aperçu et choisissez « Enregistrer en PDF » ou votre imprimante.
+149	Préparation des pages…
+150	Aide
+151	Comment l'utiliser en garde ?
+152	Tapez le symptôme, le diagnostic ou le médicament dans la recherche. La fiche s'ouvre avec la prescription déjà rédigée : quoi demander d'abord, quoi donner et dans quel ordre, les erreurs fréquentes et quand appeler.
+153	Comment l'ajouter sur mon téléphone ?
+154	iPhone : ouvrez cette page dans Safari, touchez le bouton de partage et choisissez « Sur l'écran d'accueil ». Android : ouvrez-la dans Chrome, touchez les trois points et choisissez « Ajouter à l'écran d'accueil ».
+155	Ça fonctionne sans réseau ?
+156	Pour être sûr de l'avoir sans réseau, enregistrez les PDF de la section Plus sur votre téléphone.
+157	Est-ce que ça couvre l'enfant ?
+158	Non. Toutes les doses sont des doses adultes.
+159	Vais-je recevoir un colis ?
+160	Non. C'est un produit 100 % numérique : tout est ici, sans identifiant ni abonnement mensuel.
+161	Mon hôpital fait autrement. Que dois-je suivre ?
+162	Le protocole de votre hôpital prime toujours. Ce guide suit les recommandations internationales et ordonne le reste.
+163	J'ai besoin d'aide pour mon achat
+164	Répondez à l'e-mail reçu lors de votre achat et nous vous aiderons.
+165	Avant de l'utiliser
+166	Guide de référence rapide destiné aux médecins et aux professionnels de santé qualifiés. Il ne remplace ni le jugement clinique, ni l'avis du spécialiste, ni le RCP officiel, ni les protocoles de votre établissement. Vérifiez chaque dose, dilution et débit selon le poids, l'âge, les fonctions rénale et hépatique, les allergies, la grossesse et les interactions avant de prescrire.
+167	Sommaire
+168	Un assistant IA privé pour les gardes où vous êtes seul : décrivez le cas et obtenez en quelques secondes l'ordre des prescriptions, les doses et les signes d'alarme, à toute heure de la nuit.
+169	Observations d'urgence prêtes à l'emploi pour les motifs qui finissent le plus souvent au tribunal, avec des scripts de sortie : quoi dire et quoi écrire pour que votre dossier vous protège.
+170	Les fiches adultes ne couvrent pas l'enfant. Ceci, oui : doses selon le poids, volumes et ordre à suivre pour les urgences pédiatriques, sans calcul au lit du patient.
+171	Les cas qui explosent de décembre à février, prêts à suivre : infections respiratoires, exacerbations, chutes et plus encore, pour les mois les plus chargés de l'année.
+172	Adrénaline
+173	Épinéphrine
+174	Ampoule 1 mg/1 ml (1 mg/ml)
+175	Arrêt cardiaque, anaphylaxie, choc
+176	Arrêt cardiaque : 1 mg IV toutes les 3-5 min
+177	Anaphylaxie : 0,5 mg IM au tiers moyen de la face externe de la cuisse, à répéter toutes les 5 min
+178	Choc ou anaphylaxie réfractaire : 0,05-1 mcg/kg/min en perfusion IV
+179	Perfusion : 4 mg dans glucosé 5 % qsp 250 ml (16 mcg/ml)
+180	0,05-1 mcg/kg/min
+181	Titrer selon l'effet
+182	Anaphylaxie avec pouls : la première dose est IM. Un bolus IV de 1 mg chez un patient qui a un pouls peut tuer.
+183	Noradrénaline
+184	Norépinéphrine
+185	Ampoule 4 mg/4 ml (1 mg/ml)
+186	Choc septique, vasoplégique et cardiogénique
+187	Débuter à 0,05-0,1 mcg/kg/min IV
+188	Titrer toutes les 2-5 min pour PAM ≥ 65 mmHg
+189	Perfusion : 8 mg dans glucosé 5 % qsp 250 ml (32 mcg/ml)
+190	Vérifier si l'étiquette indique la base ou le tartrate : 2 mg de tartrate = 1 mg de base. Début sur VVP acceptable si bonne veine, en surveillant l'extravasation.
+191	Vasopressine
+192	Argipressine
+193	Ampoule 20 UI/1 ml
+194	Choc septique non contrôlé par la noradrénaline
+195	Ajouter 0,03 UI/min IV quand la noradrénaline atteint 0,25-0,5 mcg/kg/min
+196	Perfusion : 20 UI dans NaCl 0,9 % qsp 100 ml (0,2 UI/ml)
+197	0,01-0,04 UI/min, dose fixe
+198	0,04 UI/min
+199	Pas de dose par kg. Au-delà : ischémie coronaire, digitale et mésentérique.
+200	Dopamine
+201	Ampoule 200 mg/5 ml (40 mg/ml)
+202	Bradycardie avec hypotension ; vasopresseur de deuxième ligne
+203	Bradycardie ou choc : 5-20 mcg/kg/min IV, titrer
+204	Perfusion : 400 mg dans glucosé 5 % qsp 250 ml (1,6 mg/ml)
+205	5-20 mcg/kg/min
+206	20 mcg/kg/min
+207	Plus d'arythmies qu'avec la noradrénaline. Pas de protection rénale à faible dose.
+208	Dobutamine
+209	Flacon 250 mg/20 ml (12,5 mg/ml)
+210	Choc cardiogénique, bas débit cardiaque
+211	Débuter à 2-5 mcg/kg/min IV, titrer toutes les 10 min
+212	Perfusion : 250 mg dans glucosé 5 % qsp 250 ml (1 mg/ml)
+213	2-20 mcg/kg/min
+214	Vasodilate : si PAS < 90 mmHg, noradrénaline d'abord. Tachycardie et arythmies.
+215	Milrinone
+216	Ampoule 10 mg/10 ml (1 mg/ml)
+217	Bas débit cardiaque, surtout sous bêtabloquant
+218	0,375-0,75 mcg/kg/min IV, en général sans dose de charge
+219	Insuffisance rénale sévère : débuter à 0,2 mcg/kg/min
+220	Perfusion : 20 mg (20 ml) + 80 ml de glucosé 5 %, volume final 100 ml (0,2 mg/ml)
+221	0,375-0,75 mcg/kg/min
+222	0,75 mcg/kg/min
+223	Hypotension et arythmies. S'accumule en cas d'insuffisance rénale, effet pendant des heures.
+224	Lévosimendan
+225	Flacon 12,5 mg/5 ml (2,5 mg/ml)
+226	Insuffisance cardiaque aiguë décompensée avec bas débit
+227	0,1 mcg/kg/min IV pendant 24 h
+228	Si hypotension : 0,05 mcg/kg/min
+229	Perfusion : 12,5 mg dans glucosé 5 % qsp 250 ml (50 mcg/ml)
+230	0,05-0,2 mcg/kg/min
+231	0,2 mcg/kg/min pendant 24 h
+232	Éviter si hypotension sévère ou ClCr < 30 ml/min. Pas de dose de charge aux urgences. L'effet dure des jours.
+233	Isoprénaline
+234	Isoprotérénol
+235	Ampoule 0,2 mg/1 ml
+236	Bradycardie ou BAV réfractaire à l'atropine ; torsades pause-dépendantes
+237	2-10 mcg/min IV, titrer selon la fréquence cardiaque
+238	Perfusion : 1 mg dans glucosé 5 % qsp 250 ml (4 mcg/ml)
+239	2-10 mcg/min
+240	10 mcg/min (jusqu'à 20 mcg/min en milieu spécialisé)
+241	Augmente la consommation d'oxygène du myocarde : éviter en cas d'ischémie aiguë. Contre-indiquée dans le QT long congénital.
+242	Phényléphrine
+243	Ampoule 10 mg/1 ml
+244	Hypotension par anesthésie ou vasodilatation, relais avant noradrénaline
+245	Bolus : 50-200 mcg IV toutes les 2-5 min
+246	Perfusion : 10-200 mcg/min IV
+247	10 mg dans NaCl 0,9 % qsp 100 ml (100 mcg/ml), pour bolus ou perfusion
+248	Bolus en 20-30 s. Perfusion 10-200 mcg/min
+249	200 mcg/min
+250	L'ampoule contient 100 fois la dose d'un bolus : jamais pure. Bradycardie réflexe.
+251	Atropine
+252	Ampoule 1 mg/1 ml (aussi 0,5 mg/1 ml)
+253	Bradycardie symptomatique, intoxication aux organophosphorés
+254	Bradycardie : 1 mg IV toutes les 3-5 min
+255	Organophosphorés : 1-3 mg IV, doubler la dose toutes les 5 min jusqu'à assèchement pulmonaire
+256	Pur
+257	IVD rapide
+258	3 mg dans la bradycardie ; pas de maximum pour les organophosphorés
+259	Inutile dans le bloc infranodal et chez le greffé cardiaque : passer à l'entraînement électrosystolique. Doses < 0,5 mg : risque de ralentir encore plus.
+260	Bicarbonate de sodium
+261	Flacon 8,4 % 50 ml (50 mEq, 1 mEq/ml)
+262	Intoxication aux tricycliques avec QRS larges, hyperkaliémie avec acidose, acidose métabolique sévère
+263	Tricycliques : 1-2 mEq/kg en bolus IV, à répéter jusqu'à QRS < 100 ms ou pH 7,50-7,55
+264	pH ≤ 7,20 avec insuffisance rénale aiguë : 60-125 mEq IV en 30 min, à répéter selon les gaz du sang
+265	Bolus : pur. Acidose : diluer 1:1 avec eau ppi (4,2 %). Perfusion : 150 mEq (150 ml) + 850 ml de glucosé 5 %, volume final 1 litre (150 mEq/L)
+266	Bolus en 1-5 min. Perfusion 150-250 ml/h
+267	Arrêter à pH 7,55
+268	Hypokaliémie, hypocalcémie, surcharge sodée. Jamais sur la même voie que le calcium ou les catécholamines. Exige une ventilation adéquate.
+269	Amiodarone
+270	Ampoule 150 mg/3 ml (50 mg/ml)
+271	FV ou TV sans pouls, TV stable, FA avec insuffisance cardiaque
+272	Arrêt cardiaque : 300 mg IVD après le 3e choc, puis 150 mg après le 5e
+273	Arythmie stable : 150 mg IV en 10 min, à répéter si besoin, puis 1 mg/min pendant 6 h, puis 0,5 mg/min pendant 18 h
+274	Charge : 150 mg dans 100 ml de glucosé 5 %. Perfusion : 900 mg dans glucosé 5 % qsp 500 ml (1,8 mg/ml)
+275	Charge en 10 min ou plus. Puis 1 mg/min, puis 0,5 mg/min
+276	2,2 g en 24 h
+277	Glucosé 5 % exclusivement. Contre-indiquée dans la FA préexcitée et les torsades. Hypotension si trop rapide. Phlébite : VVC si prolongée.
+278	Adénosine
+279	Flacon 6 mg/2 ml (3 mg/ml)
+280	Tachycardie supraventriculaire régulière à QRS fins
+281	6 mg IVD rapide
+282	Sans réponse en 1-2 min : 12 mg, à répéter 12 mg une fois si besoin
+283	Pure, suivie aussitôt d'un rinçage de 20 ml de NaCl 0,9 %
+284	IVD en 1-2 s dans une grosse veine proximale
+285	12 mg par dose (18 mg selon certaines recommandations)
+286	Contre-indiquée dans l'asthme sévère et la tachycardie irrégulière à QRS larges. Débuter à 3 mg si dipyridamole, carbamazépine, greffe cardiaque ou VVC.
+287	Lidocaïne
+288	Xylocaïne
+289	Ampoule 2 % (20 mg/ml), sans conservateur
+290	FV ou TV sans pouls, TV stable, anesthésie locale
+291	Arrêt cardiaque : 1-1,5 mg/kg IV, puis 0,5-0,75 mg/kg toutes les 5-10 min
+292	TV stable : 1-1,5 mg/kg IV en 2-3 min, puis 1-4 mg/min
+293	Locale : jusqu'à 4,5 mg/kg seule, 7 mg/kg adrénalinée
+294	Bolus : pure. Perfusion : 1 g dans glucosé 5 % qsp 250 ml (4 mg/ml)
+295	1-4 mg/min
+296	3 mg/kg IV en bolus cumulés ; locale 300 mg seule, 500 mg adrénalinée
+297	Jamais la forme adrénalinée en IV. Paresthésies péribuccales, somnolence ou convulsions → arrêter : toxicité.
+298	Procaïnamide
+299	Flacon 1 g/10 ml (100 mg/ml)
+300	TV monomorphe stable, FA préexcitée
+301	10-17 mg/kg IV à 20-50 mg/min
+302	Puis 1-4 mg/min
+303	1 g dans NaCl 0,9 % qsp 100 ml (10 mg/ml)
+304	20-50 mg/min (2-5 ml/min)
+305	17 mg/kg
+306	Arrêter si QRS élargis > 50 %, hypotension ou arythmie réduite. Éviter si QT long ou insuffisance cardiaque.
+307	Digoxine
+308	Ampoule 0,5 mg/2 ml (0,25 mg/ml)
+309	FA rapide avec insuffisance cardiaque ou hypotension
+310	0,5 mg IV, puis 0,25 mg IV toutes les 6 h
+311	Sujet âgé ou insuffisance rénale : réduire la dose de moitié
+312	0,5 mg dans 50 ml de NaCl 0,9 %
+313	En 15-30 min
+314	1,5 mg en 24 h
+315	Corriger d'abord K⁺ et Mg²⁺. Agit en plusieurs heures. Contre-indiquée dans la FA préexcitée.
+316	Métoprolol
+317	Ampoule 5 mg/5 ml (1 mg/ml)
+318	FA ou flutter, tachycardie supraventriculaire
+319	2,5-5 mg IV en 2 min, à répéter toutes les 5 min
+320	Chaque dose de 5 mg en 2-5 min
+321	15 mg IV
+322	Éviter si insuffisance cardiaque décompensée, asthme, BAV, choc ou FA préexcitée. Ne pas associer au vérapamil ou au diltiazem IV.
+323	Esmolol
+324	Flacon 100 mg/10 ml (10 mg/ml) ; poche 2500 mg/250 ml
+325	Dissection aortique, tachycardie supraventriculaire, urgence hypertensive
+326	Charge : 500 mcg/kg IV en 1 min
+327	Puis 50 mcg/kg/min, augmenter de 50 toutes les 4-5 min
+328	Perfusion : 2500 mg dans 250 ml, poche prête à l'emploi (10 mg/ml)
+329	50-300 mcg/kg/min
+330	200 mcg/kg/min pour contrôler la fréquence, 300 mcg/kg/min pour l'HTA
+331	Dissection : avant tout vasodilatateur. L'hypotension cède 10-30 min après l'arrêt. Si indisponible, labétalol.
+332	Propranolol
+333	Ampoule 1 mg/1 ml ; comprimé 40 mg
+334	Crise thyrotoxique, tachycardie de l'hyperthyroïdie
+335	Crise thyrotoxique : 60-80 mg PO toutes les 4-6 h
+336	Si voie orale impossible : 0,5-1 mg IV lent, à répéter toutes les 5 min si besoin
+337	IV sans dépasser 1 mg/min
+338	IV 3 mg au départ, sous scope
+339	Contre-indiqué dans l'asthme. Si insuffisance cardiaque à bas débit, préférer l'esmolol en réanimation.
+340	Diltiazem
+341	Flacon 25 mg/5 ml (5 mg/ml)
+342	0,25 mg/kg IV en 2 min
+343	Après 15 min si besoin : 0,35 mg/kg IV en 2 min
+344	Puis 5-15 mg/h
+345	Bolus : pur. Perfusion : 125 mg (25 ml) + 100 ml de glucosé 5 %, volume final 125 ml (1 mg/ml)
+346	5-15 mg/h
+347	15 mg/h, jusqu'à 24 h
+348	Contre-indiqué si FEVG altérée, FA préexcitée ou tachycardie à QRS larges. Si forme IV indisponible, vérapamil ou métoprolol.
+349	Vérapamil
+350	Ampoule 5 mg/2 ml (2,5 mg/ml)
+351	Tachycardie supraventriculaire, FA sans insuffisance cardiaque
+352	2,5-5 mg IV en 2 min
+353	Répéter 5-10 mg après 15-30 min
+354	En 2 min ; 3 min chez le sujet âgé
+355	20 mg
+356	Jamais si tachycardie à QRS larges, FEVG altérée, FA préexcitée ou après un bêtabloquant IV : arrêt cardiaque.
+357	Trinitrine
+358	Nitroglycérine
+359	Ampoule 50 mg/10 ml (5 mg/ml) ; 0,4 mg sublingual
+360	OAP, douleur thoracique ischémique, urgence hypertensive
+361	Sublingual : 0,4 mg toutes les 5 min, jusqu'à 3 doses
+362	IV : débuter à 10 mcg/min, augmenter de 5-20 mcg/min toutes les 5 min
+363	Perfusion : 50 mg dans glucosé 5 % qsp 250 ml (200 mcg/ml)
+364	5-200 mcg/min
+365	Contre-indiquée si infarctus du ventricule droit, PAS < 90 mmHg, rétrécissement aortique serré, sildénafil dans les 24 h ou tadalafil dans les 48 h.
+366	Nitroprussiate de sodium
+367	Flacon 50 mg/2 ml
+368	Urgence hypertensive si rien d'autre n'est disponible
+369	Débuter à 0,3 mcg/kg/min IV, augmenter de 0,5 mcg/kg/min toutes les 5 min
+370	Perfusion : 50 mg dans glucosé 5 % qsp 250 ml (200 mcg/ml), à l'abri de la lumière
+371	0,3-5 mcg/kg/min
+372	10 mcg/kg/min pendant 10 min au plus
+373	À l'abri de la lumière. Toxicité cyanhydrique si forte dose, insuffisance rénale ou hépatique. Éviter si HTIC, ischémie coronaire ou grossesse.
+374	Labétalol
+375	Ampoule 100 mg/20 ml (5 mg/ml)
+376	Urgence hypertensive, AVC, pré-éclampsie, dissection aortique
+377	10-20 mg IV en 2 min, puis 20-80 mg toutes les 10 min
+378	Ou perfusion 2 mg/min, titrer 0,5-8 mg/min
+379	Bolus : pur. Perfusion : 200 mg (40 ml) + 160 ml de glucosé 5 %, volume final 200 ml (1 mg/ml)
+380	0,5-8 mg/min
+381	300 mg cumulés
+382	Contre-indiqué si asthme, BAV, bradycardie, insuffisance cardiaque aiguë ou intoxication à la cocaïne. Si indisponible, urapidil ou nicardipine.
+383	Nicardipine
+384	Ampoule 25 mg/10 ml (2,5 mg/ml)
+385	Urgence hypertensive, AVC, pré-éclampsie
+386	Débuter à 5 mg/h IV, augmenter de 2,5 mg/h toutes les 5-15 min
+387	Perfusion : 25 mg dans glucosé 5 % qsp 250 ml (0,1 mg/ml)
+388	3-15 mg/h
+389	15 mg/h
+390	Contre-indiquée si rétrécissement aortique serré. Tachycardie réflexe : dans la dissection, bêtabloquant d'abord. Phlébite.
+391	Urapidil
+392	Ampoule 50 mg/10 ml (5 mg/ml)
+393	Urgence hypertensive, AVC
+394	12,5-25 mg IV en 20 s, à répéter après 5 min si besoin
+395	Puis entretien 9 mg/h (plage 5-40 mg/h)
+396	Bolus : pur. Perfusion : 100 mg (20 ml) + 30 ml de NaCl 0,9 %, volume final 50 ml (2 mg/ml)
+397	5-40 mg/h
+398	Concentration sans dépasser 4 mg/ml
+399	Attendre 5 min entre les bolus : hypotension retardée. Contre-indiqué si sténose de l'isthme aortique. Pas commercialisé partout : sinon labétalol.
+400	Hydralazine
+401	Ampoule 20 mg/1 ml
+402	HTA sévère de la grossesse
+403	5 mg IV en 2 min, puis 5-10 mg toutes les 20 min
+404	20 mg dans NaCl 0,9 % qsp 20 ml (1 mg/ml)
+405	En 2 min ou plus
+406	20 mg, puis changer de médicament
+407	Hypotension imprévisible et retardée. Tachycardie réflexe : éviter si coronaropathie ou dissection aortique.
+408	Phentolamine
+409	Flacon poudre 5 mg ou ampoule 10 mg/1 ml
+410	Crise de phéochromocytome, HTA à la cocaïne, extravasation de vasopresseur
+411	Crise : 1-5 mg IV, à répéter toutes les 5-15 min
+412	Extravasation : 5-10 mg infiltrés dans la zone dans les 12 h
+413	Crise : diluer à 1 mg/ml avec NaCl 0,9 %. Extravasation : 5-10 mg dans 10 ml de NaCl 0,9 %
+414	Bolus IV en 1 min
+415	15 mg par dose
+416	Tachycardie et hypotension. Phéochromocytome : jamais de bêtabloquant avant l'alphabloquant.
+417	Captopril
+418	Comprimé 25 mg
+419	HTA sévère sans atteinte d'organe
+420	25 mg PO, à répéter après 1-2 h si besoin
+421	PO
+422	50 mg dans les premières heures
+423	Contre-indiqué si grossesse, antécédent d'angio-œdème ou sténose bilatérale des artères rénales. Ne pas viser une PA normale aux urgences.
+424	Amlodipine
+425	Comprimé 5 mg ; comprimé 10 mg
+426	HTA sévère sans atteinte d'organe, début ou reprise du traitement
+427	5 mg PO une fois par jour ; 2,5 mg chez le sujet âgé fragile
+428	10 mg/jour
+429	Délai d'action de plusieurs heures : ne pas répéter aux urgences en attendant un effet rapide. Œdème des chevilles.
+430	Furosémide
+431	Ampoule 20 mg/2 ml (10 mg/ml)
+432	OAP, surcharge volémique
+433	Sans diurétique au long cours : 20-40 mg IV
+434	Sous diurétique de l'anse PO : même dose quotidienne totale en IV, ou jusqu'à 2,5 fois
+435	Si réponse insuffisante : doubler la dose ou 5-40 mg/h
+436	Bolus : pur. Perfusion : 200 mg (20 ml) + 180 ml de NaCl 0,9 %, volume final 200 ml (1 mg/ml)
+437	IV sans dépasser 4 mg/min pour les fortes doses ; perfusion 5-40 mg/h
+438	600 mg/jour
+439	Fortes doses rapides → ototoxicité. OAP hypertensif : dérivés nitrés d'abord. Surveiller K⁺ et Mg²⁺.
+440	Kétamine
+441	Flacon 500 mg/10 ml (50 mg/ml)
+442	Intubation dans le choc ou l'asthme, sédation procédurale, analgésie, agitation sévère
+443	Intubation : 1-2 mg/kg IV ; si choc 0,5-1 mg/kg
+444	Sédation procédurale : 1 mg/kg IV, puis 0,25-0,5 mg/kg
+445	Analgésie : 0,1-0,3 mg/kg IV en 10-15 min
+446	Agitation : 4 mg/kg IM
+447	Bolus : diluer à 10 mg/ml avec NaCl 0,9 %. Perfusion : 500 mg dans NaCl 0,9 % qsp 250 ml (2 mg/ml)
+448	Sédation : bolus en 1 min ; analgésie en 10-15 min ; perfusion 0,1-2 mg/kg/h
+449	IM 5 mg/kg
+450	Vérifier le flacon : il existe 10, 50 et 100 mg/ml. IVD rapide → apnée. Laryngospasme, réactions de réveil, vomissements.
+451	Étomidate
+452	Ampoule 20 mg/10 ml (2 mg/ml)
+453	Intubation du patient instable
+454	Intubation : 0,3 mg/kg IV
+455	Choc : 0,15-0,2 mg/kg IV
+456	En 30-60 s
+457	Dose unique seulement : inhibition surrénalienne. Myoclonies. Pas d'effet analgésique. Si indisponible, kétamine.
+458	Propofol
+459	Ampoule 200 mg/20 ml (10 mg/ml) ; flacon 1000 mg/100 ml
+460	Sédation procédurale, sédation après intubation, état de mal réfractaire
+461	Sédation procédurale : 0,5-1 mg/kg IV, puis 0,25-0,5 mg/kg toutes les 1-3 min
+462	Intubation si stable : 1,5-2 mg/kg IV
+463	Patient ventilé : 0,3-4 mg/kg/h
+464	Perfusion : 1000 mg dans 100 ml, émulsion à 1 % pure (10 mg/ml)
+465	0,3-4 mg/kg/h
+466	4 mg/kg/h en perfusion prolongée
+467	Hypotension et apnée : moitié de la dose chez le sujet âgé ou en choc. Pas d'effet analgésique. Jeter le flacon entamé après 12 h.
+468	Midazolam
+469	Ampoule 15 mg/3 ml (5 mg/ml) ; ampoule 5 mg/5 ml (1 mg/ml)
+470	État de mal épileptique, sédation, agitation
+471	Convulsions sans VVP : 10 mg IM (> 40 kg)
+472	Sédation procédurale : 1-2 mg IV toutes les 2-3 min
+473	Patient ventilé : 0,02-0,1 mg/kg/h
+474	Bolus : diluer à 1 mg/ml. Perfusion : 50 mg dans NaCl 0,9 % qsp 50 ml (1 mg/ml)
+475	Bolus en 2 min ; perfusion 0,02-0,1 mg/kg/h
+476	Environ 5 mg au total pour la sédation ; 2,5-3,5 mg si > 60 ans
+477	Deux dosages se ressemblent : 1 et 5 mg/ml. Dépression respiratoire, aggravée par les opioïdes. Moitié de la dose chez le sujet âgé.
+478	Fentanyl
+479	Ampoule 500 mcg/10 ml (50 mcg/ml) ; ampoule 100 mcg/2 ml
+480	Douleur sévère, sédation procédurale, sédation après intubation
+481	Douleur : 0,5-1 mcg/kg IV toutes les 5-10 min
+482	Intubation : 1-3 mcg/kg IV, 3 min avant
+483	Patient ventilé : 0,5-5 mcg/kg/h
+484	Bolus : pur. Perfusion : 500 mcg (10 ml) + 40 ml de NaCl 0,9 %, volume final 50 ml (10 mcg/ml)
+485	Bolus en 1-2 min ; perfusion 0,5-5 mcg/kg/h
+486	Microgrammes, pas milligrammes. Forte dose rapide → rigidité thoracique. Naloxone et BAVU à portée de main.
+487	Suxaméthonium
+488	Succinylcholine, Célocurine
+489	Ampoule 100 mg/2 ml (50 mg/ml) ; flacon 200 mg/10 ml
+490	Induction en séquence rapide
+491	1-1,5 mg/kg IV
+492	Sans VVP : 3-4 mg/kg IM
+493	150 mg IM
+494	Contre-indiqué : hyperkaliémie, brûlures ou écrasement > 24-72 h, dénervation, myopathie, hyperthermie maligne. Utiliser alors le rocuronium.
+495	Rocuronium
+496	Flacon 50 mg/5 ml (10 mg/ml)
+497	Induction en séquence rapide, curarisation du patient ventilé
+498	Intubation : 1,2 mg/kg IV (poids idéal)
+499	Réinjection : 0,1-0,2 mg/kg IV
+500	Paralyse 45-90 min : débuter aussitôt sédation et analgésie. Un patient curarisé peut être conscient.
+501	Sugammadex
+502	Flacon 200 mg/2 ml (100 mg/ml)
+503	Décurarisation du rocuronium ou du vécuronium
+504	Antagonisation immédiate après 1,2 mg/kg de rocuronium : 16 mg/kg IV
+505	Bloc profond : 4 mg/kg IV
+506	Bloc modéré : 2 mg/kg IV
+507	IVD en 10 s
+508	16 mg/kg
+509	Bradycardie et anaphylaxie. Ne résout pas un échec d'intubation. Réduit l'effet des contraceptifs hormonaux pendant 7 jours.
+510	Dexmédétomidine
+511	Flacon 200 mcg/2 ml (100 mcg/ml)
+512	Sédation légère, agitation sous VNI
+513	0,2-1,4 mcg/kg/h IV, en général sans dose de charge
+514	Perfusion : 400 mcg dans NaCl 0,9 % qsp 100 ml (4 mcg/ml)
+515	0,2-1,4 mcg/kg/h
+516	1,4 mcg/kg/h
+517	Bradycardie et hypotension. Insuffisante comme seul sédatif chez un patient curarisé.
+518	Paracétamol
+519	Acétaminophène
+520	Flacon 1 g/100 ml (10 mg/ml) ; comprimé 500 mg
+521	Douleur, fièvre
+522	1 g IV ou PO toutes les 6-8 h
+523	Si < 50 kg : 15 mg/kg IV toutes les 6 h
+524	Prêt à l'emploi
+525	IV en 15 min
+526	4 g/jour ; 3 g/jour ou moins si dénutrition, alcool ou hépatopathie
+527	Additionner toutes les sources, y compris les antirhumes et les associations. Erreurs d'un facteur 10 entre mg et ml.
+528	Métamizole
+529	Noramidopyrine, dipyrone
+530	Ampoule 2 g/5 ml (400 mg/ml)
+531	Douleur sévère, colique néphrétique, fièvre résistante aux autres médicaments
+532	1-2 g IV ou IM toutes les 8 h
+533	1-2 g dans 100 ml de NaCl 0,9 %
+534	En 15-20 min
+535	4 g/jour
+536	Interdit ou non commercialisé dans plusieurs pays : agranulocytose. Éviter si antécédent d'hémopathie et pendant la grossesse. Injection rapide → hypotension.
+537	Ibuprofène
+538	Comprimé 400 mg ; comprimé 600 mg
+539	Douleur légère à modérée, péricardite
+540	Douleur : 400 mg PO toutes les 6-8 h
+541	Péricardite : 600 mg PO toutes les 8 h
+542	2,4 g/jour
+543	Éviter si insuffisance rénale, hémorragie digestive, anticoagulation, insuffisance cardiaque ou grossesse dès 20 semaines. Péricardite : ajouter un IPP.
+544	Kétorolac
+545	Ampoule 30 mg/1 ml
+546	Colique néphrétique, douleur modérée à sévère
+547	10-15 mg IV toutes les 6 h
+548	Ou 30 mg IM dose unique ; 15 mg si ≥ 65 ans ou < 50 kg
+549	Pur ou dans 50 ml de NaCl 0,9 %
+550	IV en 15 s au moins
+551	90 mg/jour ; 60 mg/jour si ≥ 65 ans ou < 50 kg. Pas plus de 5 jours
+552	Plus de 15 mg IV ne soulage pas davantage. Contre-indiqué si insuffisance rénale, risque hémorragique, ulcère ou grossesse.
+553	Diclofénac
+554	Ampoule 75 mg/3 ml ; comprimé 50 mg
+555	Colique néphrétique, douleur ostéo-articulaire
+556	75 mg IM profond une fois, à répéter après 6 h si besoin
+557	50 mg PO toutes les 8-12 h
+558	Pur, IM
+559	150 mg/jour
+560	Contre-indiqué si cardiopathie ischémique, insuffisance cardiaque, AVC, insuffisance rénale, ulcère évolutif ou grossesse dès 20 semaines. IM profond fessier uniquement.
+561	Morphine
+562	Douleur sévère
+563	0,05-0,1 mg/kg IV, puis 2-3 mg toutes les 5-10 min jusqu'au soulagement
+564	Sujet âgé ou fragile : 1-2 mg IV par dose
+565	10 mg dans NaCl 0,9 % qsp 10 ml (1 mg/ml)
+566	En 2-5 min
+567	S'accumule en cas d'insuffisance rénale : préférer le fentanyl. Hypotension, vomissements. Naloxone à portée de main.
+568	Tramadol
+569	Ampoule 100 mg/2 ml (50 mg/ml) ; gélule 50 mg
+570	Douleur modérée
+571	50-100 mg IV ou PO toutes les 6-8 h
+572	100 mg dans 100 ml de NaCl 0,9 %
+573	En 20-30 min
+574	400 mg/jour ; 300 mg/jour si > 75 ans
+575	Abaisse le seuil épileptogène. Syndrome sérotoninergique avec ISRS ou IMAO. Hypoglycémie. Vomissements si trop rapide.
+576	Butylscopolamine
+577	Butylbromure de scopolamine
+578	Spasme biliaire, intestinal ou vésical
+579	20 mg IV ou IM, à répéter après 30 min si besoin
+580	IV lent, en 2-5 min
+581	100 mg/jour

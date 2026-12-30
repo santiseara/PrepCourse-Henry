@@ -1,0 +1,1520 @@
+[
+ {
+  "id": "141",
+  "sp": "trauma",
+  "t": "Major trauma: ABCDE",
+  "s": "High-energy mechanism, shock, or two or more injured regions",
+  "sev": "max",
+  "k": [
+   [
+    "x-A-B-C-D-E",
+    "treat before moving on"
+   ],
+   [
+    "< 3 h",
+    "window for tranexamic acid"
+   ],
+   [
+    "1:1:1",
+    "plasma, platelets, red cells"
+   ]
+  ],
+  "ask": [
+   "eFAST, chest and pelvis X-ray in the bay",
+   "Crossmatch, blood count, INR, fibrinogen",
+   "Blood gas: lactate, base deficit, ionized calcium",
+   "hCG if childbearing potential"
+  ],
+  "pearl": "Trauma shock is bleeding until proven otherwise: chest, abdomen, pelvis, long bones, floor.",
+  "steps": [
+   {
+    "h": "x · External bleeding",
+    "d": [],
+    "n": "Direct pressure, packing, tourniquet with time written."
+   },
+   {
+    "h": "A · Airway with cervical control",
+    "d": [
+     "Ketamine · 1 mg/kg IV (0.5 mg/kg in shock)",
+     "Rocuronium · 1.2 mg/kg IV"
+    ],
+    "n": "Intubate if GCS ≤ 8 or airway at risk. Resuscitate first if shocked."
+   },
+   {
+    "h": "B · Breathing",
+    "d": [],
+    "n": "SpO₂ ≥ 94%. Tension pneumothorax: decompress now, 4th-5th intercostal space anterior to midaxillary line, then chest drain."
+   },
+   {
+    "h": "C · Circulation",
+    "d": [
+     "Tranexamic acid · 1 g IV in 100 ml saline over 10 min",
+     "Then tranexamic acid · 1 g IV in 500 ml saline over 8 h",
+     "Calcium gluconate 10% · 30 ml IV over 10 min"
+    ],
+    "n": "Two large lines, blood early, crystalloid ≤ 1 L. SBP 80-90 mmHg until bleeding is controlled."
+   },
+   {
+    "h": "D · Disability",
+    "d": [],
+    "n": "GCS, pupils, glucose. If head injury: SBP ≥ 110 mmHg."
+   },
+   {
+    "h": "E · Exposure",
+    "d": [],
+    "n": "Undress, log roll, warm to ≥ 36 °C."
+   }
+  ],
+  "warn": [
+   "CT in an unstable patient",
+   "Permissive hypotension with head or spinal cord injury",
+   "Liters of saline: dilution, hypothermia",
+   "Tranexamic acid after 3 h: may increase deaths from bleeding"
+  ],
+  "call": [
+   "Shock with positive FAST → operating room now",
+   "No surgeon, neurosurgeon or blood → transfer early, without completing CT"
+  ],
+  "out": [
+   "Reassessed from x to E",
+   "Tetanus status checked",
+   "Lactate and ionized calcium repeated"
+  ],
+  "kw": [
+   "polytrauma",
+   "car crash",
+   "fall from height",
+   "hemorrhagic shock",
+   "massive transfusion"
+  ],
+  "ref": "ATLS 11th ed. 2025, European major bleeding guideline 2023, CRASH-2"
+ },
+ {
+  "id": "142",
+  "sp": "trauma",
+  "t": "Severe head injury",
+  "s": "Head trauma with GCS ≤ 8 after resuscitation",
+  "sev": "max",
+  "k": [
+   [
+    "GCS ≤ 8",
+    "intubate"
+   ],
+   [
+    "SBP ≥ 110",
+    "one low reading worsens outcome"
+   ],
+   [
+    "PaCO₂ 35-40",
+    "mmHg, routine target"
+   ]
+  ],
+  "ask": [
+   "Head and cervical spine CT immediately",
+   "Glucose, sodium, blood gas",
+   "INR, platelets, fibrinogen, crossmatch",
+   "GCS and pupils before sedation"
+  ],
+  "pearl": "Hypoxia and hypotension kill more brain than the first impact. Correct both before CT.",
+  "steps": [
+   {
+    "h": "Airway and oxygen",
+    "d": [
+     "Ketamine · 1-2 mg/kg IV",
+     "Rocuronium · 1.2 mg/kg IV"
+    ],
+    "n": "SpO₂ ≥ 94%. Cervical control. Halve the ketamine if shocked."
+   },
+   {
+    "h": "Protect perfusion",
+    "d": [
+     "Norepinephrine · 0.05-0.5 mcg/kg/min IV"
+    ],
+    "n": "Isotonic saline first. Norepinephrine: 8 mg in 250 ml glucose 5% (32 mcg/ml)."
+   },
+   {
+    "h": "Within 2-3 h of injury",
+    "d": [
+     "Tranexamic acid · 1 g IV in 100 ml saline over 10 min",
+     "Then tranexamic acid · 1 g IV in 500 ml saline over 8 h"
+    ],
+    "n": "Greatest benefit if GCS 9-12 or pupils react. NICE option: single 2 g dose within 2 h."
+   },
+   {
+    "h": "Blown pupil or Cushing: herniation",
+    "d": [
+     "Saline 3% · 250 ml IV over 15-20 min",
+     "or Mannitol 20% · 0.5-1 g/kg IV over 15-20 min"
+    ],
+    "n": "Head up 30°, collar loose. Brief PaCO₂ 30-35 mmHg only as a bridge."
+   },
+   {
+    "h": "Prevent early seizures",
+    "d": [
+     "Levetiracetam · 1 g IV in 100 ml saline over 15 min",
+     "Then levetiracetam · 500-1000 mg every 12 h"
+    ],
+    "n": "Maximum 7 days if no seizures."
+   }
+  ],
+  "warn": [
+   "Corticosteroids: increase mortality",
+   "Mannitol in a hypotensive patient: use hypertonic saline",
+   "Prolonged hyperventilation: cerebral ischemia",
+   "Glucose 5% or hypotonic fluids: more edema"
+  ],
+  "call": [
+   "Every GCS ≤ 8, CT lesion or unequal pupils → neurosurgery now",
+   "No neurosurgery on site → transfer intubated"
+  ],
+  "out": [
+   "GCS and pupils every 15 min",
+   "Temperature < 38 °C",
+   "Glucose 100-180 mg/dL (5.6-10 mmol/L)"
+  ],
+  "kw": [
+   "TBI",
+   "coma",
+   "anisocoria",
+   "brain herniation",
+   "intracranial hypertension"
+  ],
+  "ref": "Brain Trauma Foundation 4th ed. 2016, NICE NG232 2023, CRASH-3"
+ },
+ {
+  "id": "143",
+  "sp": "trauma",
+  "t": "Minor head injury: who needs CT",
+  "s": "GCS 13-15 after a blow to the head",
+  "sev": "mod",
+  "k": [
+   [
+    "≥ 65 years",
+    "CT if LOC or amnesia"
+   ],
+   [
+    "≥ 2 vomits",
+    "high-risk criterion"
+   ],
+   [
+    "GCS < 15",
+    "at 2 h: CT"
+   ]
+  ],
+  "ask": [
+   "Exact time, mechanism, loss of consciousness, amnesia",
+   "Anticoagulant, antiplatelet, bleeding disorder, alcohol",
+   "GCS now and at 2 h, neurologic exam",
+   "Neck: does it also need CT?"
+  ],
+  "pearl": "The Canadian rule applies only to GCS 13-15 with loss of consciousness, amnesia or disorientation, age ≥ 16, no anticoagulant and no seizure.",
+  "steps": [
+   {
+    "h": "CT within 1 h",
+    "d": [],
+    "n": "GCS < 15 at 2 h, suspected open, depressed or basal skull fracture, ≥ 2 vomits, seizure or focal deficit."
+   },
+   {
+    "h": "CT within 8 h",
+    "d": [],
+    "n": "Loss of consciousness or amnesia plus: age ≥ 65, amnesia ≥ 30 min before impact, or dangerous mechanism (pedestrian struck, ejection, fall > 1 m or 5 stairs)."
+   },
+   {
+    "h": "No criteria",
+    "d": [],
+    "n": "No CT. GCS 15, normal exam and a responsible adult at home → discharge."
+   },
+   {
+    "h": "Symptoms",
+    "d": [
+     "Acetaminophen · 1 g PO every 6-8 h, max 4 g/day",
+     "Ondansetron · 4 mg PO or IV over 2-5 min"
+    ],
+    "n": "Vomiting still counts as a CT criterion after ondansetron."
+   }
+  ],
+  "warn": [
+   "Blaming alcohol for a low GCS: CT if not improving",
+   "Applying the rule to anticoagulated patients",
+   "Skull X-ray to rule out bleeding",
+   "Discharging alone at home"
+  ],
+  "call": [
+   "Any bleed or fracture on CT → neurosurgery",
+   "GCS drops, new vomiting or seizure → repeat CT now"
+  ],
+  "out": [
+   "GCS 15 documented",
+   "Written warning signs given to a companion",
+   "Relative rest 24-48 h, no contact sport until cleared",
+   "Cervical spine cleared"
+  ],
+  "kw": [
+   "concussion",
+   "mild TBI",
+   "knock on the head",
+   "loss of consciousness",
+   "Canadian CT head rule"
+  ],
+  "ref": "Canadian CT Head Rule 2001, NICE NG232 2023, ACEP 2023"
+ },
+ {
+  "id": "144",
+  "sp": "trauma",
+  "t": "Head injury on anticoagulants",
+  "s": "Any head impact on warfarin, DOAC, heparin or dual antiplatelets",
+  "sev": "high",
+  "k": [
+   [
+    "CT for all",
+    "even with GCS 15"
+   ],
+   [
+    "< 1 h",
+    "CT if any symptom or sign"
+   ],
+   [
+    "About 1%",
+    "delayed bleed after normal CT"
+   ]
+  ],
+  "ask": [
+   "Drug, dose and time of last intake",
+   "Head CT; add cervical CT if age ≥ 65",
+   "INR, platelets, creatinine",
+   "Anti-Xa or thrombin time if available"
+  ],
+  "pearl": "A fall from standing is enough. A normal exam does not rule out bleeding.",
+  "steps": [
+   {
+    "h": "CT head",
+    "d": [],
+    "n": "Within 1 h if any risk sign. Otherwise within 8 h of injury."
+   },
+   {
+    "h": "Focal deficit or low GCS on warfarin",
+    "d": [],
+    "n": "Reverse without waiting for CT or INR."
+   },
+   {
+    "h": "Bleed on warfarin",
+    "d": [
+     "4F-PCC · 25-50 units/kg IV by INR",
+     "Vitamin K · 10 mg IV in 100 ml saline over 30 min"
+    ],
+    "n": "INR 2-3.9: 25; 4-6: 35; > 6: 50 units/kg; max 2500 / 3500 / 5000 units. Rate per label, never > 8 ml/min. INR again in 15-30 min."
+   },
+   {
+    "h": "Bleed on a DOAC",
+    "d": [
+     "Dabigatran: idarucizumab · 5 g IV",
+     "Apixaban, rivaroxaban, edoxaban: 4F-PCC · 2000 units IV"
+    ],
+    "n": "Idarucizumab: two 2.5 g vials, each over 5-10 min."
+   },
+   {
+    "h": "Normal CT and GCS 15",
+    "d": [],
+    "n": "Discharge with a companion if INR is not supratherapeutic. Observe up to 24 h if INR > 3, frail or alone."
+   }
+  ],
+  "warn": [
+   "Waiting for INR with a visible bleed",
+   "Trusting a normal INR in a patient on a DOAC",
+   "Vitamin K alone: takes 6-12 h",
+   "Platelet transfusion for aspirin without surgery: may harm"
+  ],
+  "call": [
+   "Any intracranial bleed → neurosurgery and ICU",
+   "Neurologic change after normal CT → repeat CT immediately"
+  ],
+  "out": [
+   "SBP < 160 mmHg if there is a bleed, ≥ 110 always",
+   "Written plan: continue or pause the anticoagulant",
+   "Return signs explained"
+  ],
+  "kw": [
+   "blood thinner",
+   "warfarin",
+   "DOAC",
+   "fall in the elderly",
+   "subdural hematoma"
+  ],
+  "ref": "NICE NG232 2023, ACEP 2023, ACC 2020"
+ },
+ {
+  "id": "145",
+  "sp": "trauma",
+  "t": "Reversal of anticoagulation in bleeding",
+  "s": "Life-threatening or critical-site bleeding on an anticoagulant",
+  "sev": "max",
+  "k": [
+   [
+    "10 mg IV",
+    "vitamin K, always with PCC"
+   ],
+   [
+    "5 g IV",
+    "idarucizumab for dabigatran"
+   ],
+   [
+    "50 mg",
+    "protamine, max single dose"
+   ]
+  ],
+  "ask": [
+   "Which drug, dose, last intake",
+   "INR, aPTT, platelets, fibrinogen",
+   "Creatinine: DOAC accumulation",
+   "Crossmatch, ionized calcium"
+  ],
+  "pearl": "Minor bleeding is compressed, not reversed. Reverse if intracranial, unstable or uncontrollable.",
+  "steps": [
+   {
+    "h": "Warfarin",
+    "d": [
+     "4F-PCC · 25 / 35 / 50 units/kg IV",
+     "Vitamin K · 10 mg IV in 100 ml saline over 30 min"
+    ],
+    "n": "INR 2-3.9 / 4-6 / > 6. Max 2500 / 3500 / 5000 units. Rate per label, never > 8 ml/min. Intracranial with INR 1.3-1.9: consider 10-20 units/kg. No PCC: plasma 10-15 ml/kg."
+   },
+   {
+    "h": "Dabigatran",
+    "d": [
+     "Idarucizumab · 5 g IV (2 × 2.5 g, each over 5-10 min)"
+    ],
+    "n": "Not available: 4F-PCC 50 units/kg or hemodialysis."
+   },
+   {
+    "h": "Apixaban, rivaroxaban, edoxaban",
+    "d": [
+     "4F-PCC · 2000 units IV or 25-50 units/kg"
+    ],
+    "n": "Andexanet: only where still marketed, per label."
+   },
+   {
+    "h": "Unfractionated heparin",
+    "d": [
+     "Protamine · 1 mg per 100 units given in the last 2-3 h, IV over 10 min"
+    ],
+    "n": "Max 50 mg, never faster than 5 mg/min."
+   },
+   {
+    "h": "Enoxaparin",
+    "d": [
+     "Protamine · 1 mg per mg if < 8 h; 0.5 mg per mg if 8-12 h, IV over 10 min"
+    ],
+    "n": "Max 50 mg. Reverses only about 60%."
+   },
+   {
+    "h": "DOAC taken < 2-4 h ago",
+    "d": [
+     "Activated charcoal · 50 g PO"
+    ],
+    "n": "Only if awake with a protected airway."
+   }
+  ],
+  "warn": [
+   "PCC without vitamin K: INR rebounds in 12-24 h",
+   "Intramuscular vitamin K: hematoma",
+   "Rapid protamine: hypotension, anaphylaxis",
+   "PCC in prior heparin-induced thrombocytopenia if it contains heparin"
+  ],
+  "call": [
+   "Intracranial, retroperitoneal or airway bleed → ICU and surgeon",
+   "No PCC or antidote on site → transfer early"
+  ],
+  "out": [
+   "INR at 15-30 min and 6 h",
+   "Source controlled",
+   "Thrombosis watched for after PCC"
+  ],
+  "kw": [
+   "warfarin",
+   "DOAC",
+   "PCC",
+   "antidote",
+   "high INR",
+   "protamine"
+  ],
+  "ref": "ACC Expert Consensus 2020, AHA/ASA ICH 2022"
+ },
+ {
+  "id": "146",
+  "sp": "trauma",
+  "t": "Chest trauma: hemothorax and flail chest",
+  "s": "Blunt or penetrating chest injury with hypoxia, pain or shock",
+  "sev": "max",
+  "k": [
+   [
+    "≥ 1500 ml",
+    "initial drainage: thoracotomy"
+   ],
+   [
+    "≥ 200 ml/h",
+    "for 2-4 h: surgery"
+   ],
+   [
+    "≥ 3 ribs",
+    "in ≥ 2 places: flail"
+   ]
+  ],
+  "ask": [
+   "eFAST before X-ray",
+   "Chest X-ray, then CT with contrast if stable",
+   "ECG and troponin: cardiac contusion",
+   "Blood gas, crossmatch, INR"
+  ],
+  "pearl": "In flail chest the contusion causes the hypoxia, not the movement. It peaks at 24-48 h.",
+  "steps": [
+   {
+    "h": "Tension: hypotension, absent breath sounds",
+    "d": [],
+    "n": "Finger or needle decompression (14G, 8 cm) at 4th-5th space, just anterior to midaxillary line. No X-ray first."
+   },
+   {
+    "h": "Hemothorax: drain",
+    "d": [
+     "Lidocaine 1% · up to 20 ml local, max 4.5 mg/kg",
+     "Cefazolin · 2 g IV over 3-5 min, single dose"
+    ],
+    "n": "28-32 Fr drain, 4th-5th space. Blood ready before opening."
+   },
+   {
+    "h": "Shock from bleeding < 3 h",
+    "d": [
+     "Tranexamic acid · 1 g IV in 100 ml saline over 10 min",
+     "Then tranexamic acid · 1 g IV in 500 ml saline over 8 h"
+    ],
+    "n": "Blood products, not liters of crystalloid."
+   },
+   {
+    "h": "Pain control, flail or rib fractures",
+    "d": [
+     "Acetaminophen · 1 g IV over 15 min every 6 h",
+     "Morphine · 0.05-0.1 mg/kg IV slowly",
+     "Ketamine · 0.1-0.3 mg/kg IV over 15 min"
+    ],
+    "n": "Ask for epidural, paravertebral or serratus block early."
+   },
+   {
+    "h": "Hypoxia despite analgesia",
+    "d": [],
+    "n": "High-flow or CPAP with pneumothorax drained. Intubate if exhausted or PaO₂ < 60 mmHg."
+   }
+  ],
+  "warn": [
+   "Positive pressure with an undrained pneumothorax: tension",
+   "Clamping the drain in massive hemothorax",
+   "Fluid overload on contused lung",
+   "Discharging age ≥ 65 with ≥ 3 rib fractures"
+  ],
+  "call": [
+   "Massive hemothorax, tamponade or wide mediastinum → thoracic surgery now",
+   "Flail chest or ≥ 3 ribs with age ≥ 65 → ICU"
+  ],
+  "out": [
+   "X-ray after drain",
+   "Drain output hourly",
+   "Cough and incentive spirometry"
+  ],
+  "kw": [
+   "rib fractures",
+   "chest drain",
+   "tension pneumothorax",
+   "lung contusion",
+   "thoracotomy"
+  ],
+  "ref": "ATLS 11th ed. 2025, EAST, WTA"
+ },
+ {
+  "id": "147",
+  "sp": "trauma",
+  "t": "Abdominal trauma",
+  "s": "Blunt or penetrating abdominal injury",
+  "sev": "max",
+  "k": [
+   [
+    "FAST +",
+    "plus shock: laparotomy"
+   ],
+   [
+    "CT",
+    "only if hemodynamically stable"
+   ],
+   [
+    "Seat-belt sign",
+    "suspect bowel injury"
+   ]
+  ],
+  "ask": [
+   "FAST, repeat if the patient changes",
+   "CT with IV contrast if stable",
+   "Blood count, lactate, lipase, liver tests, crossmatch",
+   "Urinalysis and hCG"
+  ],
+  "pearl": "A negative FAST does not rule out bowel, retroperitoneal or early solid organ injury.",
+  "steps": [
+   {
+    "h": "Unstable: shock",
+    "d": [
+     "Tranexamic acid · 1 g IV in 100 ml saline over 10 min",
+     "Then tranexamic acid · 1 g IV in 500 ml saline over 8 h"
+    ],
+    "n": "Massive transfusion 1:1:1. SBP 80-90 mmHg if no head injury."
+   },
+   {
+    "h": "Unstable and FAST positive",
+    "d": [],
+    "n": "Operating room. No CT, no further tests."
+   },
+   {
+    "h": "Unstable and FAST negative",
+    "d": [],
+    "n": "Look in chest, pelvis, long bones. Repeat FAST in minutes."
+   },
+   {
+    "h": "Penetrating or suspected perforation",
+    "d": [
+     "Ceftriaxone · 2 g IV over 30 min",
+     "Metronidazole · 500 mg IV over 30 min"
+    ],
+    "n": "Before incision. Stop at 24 h after surgery."
+   },
+   {
+    "h": "Stable solid organ injury",
+    "d": [
+     "Morphine · 0.05-0.1 mg/kg IV slowly"
+    ],
+    "n": "Admit, serial exam, hemoglobin every 6 h. Contrast blush: angioembolization."
+   }
+  ],
+  "warn": [
+   "Removing an impaled object outside the operating room",
+   "Normal first hemoglobin taken as no bleeding",
+   "Withholding analgesia so as not to mask the exam",
+   "Discharging a seat-belt sign after one normal CT without observation"
+  ],
+  "call": [
+   "Peritonitis, evisceration or gunshot through peritoneum → laparotomy",
+   "Shock without surgeon → transfer now with blood running"
+  ],
+  "out": [
+   "Serial abdominal exam",
+   "Hemoglobin and lactate repeated",
+   "Tetanus up to date",
+   "Urine color checked"
+  ],
+  "kw": [
+   "spleen rupture",
+   "liver laceration",
+   "stab wound",
+   "gunshot",
+   "hemoperitoneum"
+  ],
+  "ref": "ATLS 11th ed. 2025, WSES, EAST"
+ },
+ {
+  "id": "148",
+  "sp": "trauma",
+  "t": "Unstable pelvic fracture",
+  "s": "High-energy trauma, pelvic pain and shock",
+  "sev": "max",
+  "k": [
+   [
+    "Trochanters",
+    "binder level, not iliac crests"
+   ],
+   [
+    "Several liters",
+    "can hide in the retroperitoneum"
+   ],
+   [
+    "1 exam",
+    "never spring the pelvis"
+   ]
+  ],
+  "ask": [
+   "Pelvis X-ray in the bay",
+   "FAST: abdominal bleeding too?",
+   "Blood gas, INR, fibrinogen, crossmatch",
+   "Perineum, rectum, vagina, meatus: blood?"
+  ],
+  "pearl": "Close the pelvis on suspicion, before the X-ray. The binder is the first hemostatic drug.",
+  "steps": [
+   {
+    "h": "Close it",
+    "d": [],
+    "n": "Binder or sheet at the greater trochanters, knees together, feet internally rotated."
+   },
+   {
+    "h": "Bleeding < 3 h",
+    "d": [
+     "Tranexamic acid · 1 g IV in 100 ml saline over 10 min",
+     "Then tranexamic acid · 1 g IV in 500 ml saline over 8 h",
+     "Calcium gluconate 10% · 30 ml IV over 10 min"
+    ],
+    "n": "Massive transfusion 1:1:1. SBP 80-90 mmHg if no head injury."
+   },
+   {
+    "h": "FAST positive and unstable",
+    "d": [],
+    "n": "Laparotomy with preperitoneal packing and external fixation."
+   },
+   {
+    "h": "FAST negative and unstable",
+    "d": [],
+    "n": "Preperitoneal packing or angioembolization, whichever is faster."
+   },
+   {
+    "h": "Open fracture: perineal, rectal or vaginal wound",
+    "d": [
+     "Ceftriaxone · 2 g IV over 30 min",
+     "Metronidazole · 500 mg IV over 30 min"
+    ],
+    "n": "Tetanus. Early surgical review."
+   },
+   {
+    "h": "Pain",
+    "d": [
+     "Ketamine · 0.1-0.3 mg/kg IV over 15 min",
+     "Fentanyl · 0.5-1 mcg/kg IV slowly"
+    ]
+   }
+  ],
+  "warn": [
+   "Binder over the iliac crests: does not close",
+   "Repeated pelvic compression: dislodges the clot",
+   "Urethral catheter with meatal blood: urethrogram first",
+   "Log rolling before the binder is on"
+  ],
+  "call": [
+   "Any unstable pelvis → orthopedics, surgery and interventional radiology together",
+   "No angiography or packing → transfer with binder on"
+  ],
+  "out": [
+   "Distal pulses and sensation",
+   "Skin under binder; remove within 24 h",
+   "Lactate and hemoglobin repeated",
+   "Vaginal and rectal exam recorded"
+  ],
+  "kw": [
+   "pelvic ring",
+   "open book",
+   "binder",
+   "retroperitoneal hematoma"
+  ],
+  "ref": "ATLS 11th ed. 2025, WSES 2017"
+ },
+ {
+  "id": "149",
+  "sp": "trauma",
+  "t": "Cervical spine injury",
+  "s": "Neck trauma with pain, deficit or altered consciousness",
+  "sev": "high",
+  "k": [
+   [
+    "NEXUS 0/5",
+    "no imaging if < 65 years"
+   ],
+   [
+    "CT",
+    "first test, not X-ray"
+   ],
+   [
+    "C3-C5",
+    "diaphragm at risk"
+   ]
+  ],
+  "ask": [
+   "Cervical CT if any NEXUS criterion or age ≥ 65",
+   "Motor level, sensory level, perianal sensation",
+   "Vital capacity and CO₂ if deficit",
+   "MRI if deficit or CT does not explain it"
+  ],
+  "pearl": "Hypotension with bradycardia and warm skin suggests neurogenic shock, but rule out bleeding first.",
+  "steps": [
+   {
+    "h": "NEXUS, all five absent",
+    "d": [],
+    "n": "Midline tenderness, focal deficit, altered alertness, intoxication, painful distracting injury. All absent and < 65 years: clear clinically."
+   },
+   {
+    "h": "Restrict movement",
+    "d": [],
+    "n": "Collar, blocks, manual in-line stabilization. Off the hard board as soon as possible."
+   },
+   {
+    "h": "Airway",
+    "d": [
+     "Ketamine · 1-2 mg/kg IV",
+     "Rocuronium · 1.2 mg/kg IV"
+    ],
+    "n": "Intubate if complete injury above C5, vital capacity < 15 ml/kg or rising CO₂. Video laryngoscope."
+   },
+   {
+    "h": "Neurogenic shock",
+    "d": [
+     "Norepinephrine · 0.05-0.5 mcg/kg/min IV",
+     "Atropine · 1 mg IV every 3-5 min, max 3 mg"
+    ],
+    "n": "Fluid 500-1000 ml first. MAP ≥ 75-80 mmHg for 3-7 days, max 90-95. Norepinephrine: 8 mg in 250 ml glucose 5% (32 mcg/ml)."
+   },
+   {
+    "h": "Pain",
+    "d": [
+     "Acetaminophen · 1 g IV over 15 min every 6 h",
+     "Morphine · 0.05-0.1 mg/kg IV slowly"
+    ]
+   }
+  ],
+  "warn": [
+   "Attributing shock to the cord without ruling out bleeding",
+   "Forcing a collar in ankylosing spondylitis: keep their position",
+   "High-dose methylprednisolone: not routine",
+   "Plain X-ray alone to clear an adult"
+  ],
+  "call": [
+   "Fracture, dislocation or deficit → spine surgery now; decompression ideally < 24 h",
+   "Level C5 or above → ICU"
+  ],
+  "out": [
+   "Neurologic exam repeated and timed",
+   "Urinary catheter if deficit",
+   "Pressure points protected",
+   "Rest of the spine imaged"
+  ],
+  "kw": [
+   "neck fracture",
+   "tetraplegia",
+   "collar",
+   "neurogenic shock",
+   "NEXUS"
+  ],
+  "ref": "NEXUS, Canadian C-Spine Rule, AO Spine 2024"
+ },
+ {
+  "id": "150",
+  "sp": "trauma",
+  "t": "Open fracture",
+  "s": "Fracture communicating with a wound",
+  "sev": "high",
+  "k": [
+   [
+    "< 1 h",
+    "first antibiotic dose"
+   ],
+   [
+    "< 24 h",
+    "surgical debridement"
+   ],
+   [
+    "2 g IV",
+    "cefazolin; 3 g if ≥ 120 kg"
+   ]
+  ],
+  "ask": [
+   "Pulses, sensation and movement before and after reduction",
+   "Two-view X-ray including both joints",
+   "Photograph the wound, then cover it",
+   "CT angiography if pulse is abnormal after reduction"
+  ],
+  "pearl": "A small wound over a fracture is an open fracture until the surgeon proves otherwise.",
+  "steps": [
+   {
+    "h": "Antibiotic now",
+    "d": [
+     "Cefazolin · 2 g IV over 3-5 min every 8 h"
+    ],
+    "n": "Severe penicillin or cephalosporin allergy: clindamycin 900 mg IV over 30 min every 8 h."
+   },
+   {
+    "h": "Large, crushed or very dirty: Gustilo III",
+    "d": [
+     "Ceftriaxone · 2 g IV over 30 min every 24 h instead of cefazolin",
+     "or add Gentamicin · 5 mg/kg IV in 100 ml saline over 30-60 min every 24 h"
+    ],
+    "n": "Avoid gentamicin in shock or renal failure."
+   },
+   {
+    "h": "Soil, farm or feces",
+    "d": [
+     "Add Metronidazole · 500 mg IV over 30 min every 8 h"
+    ],
+    "n": "Covers anaerobes including Clostridium."
+   },
+   {
+    "h": "Tetanus",
+    "d": [
+     "Tetanus vaccine · 0.5 ml IM if ≥ 5 years, < 3 doses or unknown",
+     "Tetanus immunoglobulin · 250 IU IM if < 3 doses or unknown"
+    ],
+    "n": "Different sites."
+   },
+   {
+    "h": "Pain, reduce and cover",
+    "d": [
+     "Ketamine · 0.1-0.3 mg/kg IV over 15 min"
+    ],
+    "n": "Remove gross debris, saline-soaked dressing, realign and splint."
+   }
+  ],
+  "warn": [
+   "Delaying antibiotic for the X-ray",
+   "Probing or high-pressure irrigation in the ED",
+   "Uncovering the wound repeatedly",
+   "Closing the wound in the ED"
+  ],
+  "call": [
+   "All → orthopedics now",
+   "No pulse after realignment or compartment syndrome → operating room immediately"
+  ],
+  "out": [
+   "Pulse recorded after splinting",
+   "Time of antibiotic written",
+   "Stop at 24 h after closure; type III max 72 h"
+  ],
+  "kw": [
+   "compound fracture",
+   "Gustilo",
+   "exposed bone",
+   "tibia"
+  ],
+  "ref": "ACS TQIP Orthopaedic Trauma, AAOS 2022, BOAST 4"
+ },
+ {
+  "id": "151",
+  "sp": "trauma",
+  "t": "Hip fracture in the older patient",
+  "s": "Fall, groin pain, short and externally rotated leg",
+  "sev": "high",
+  "k": [
+   [
+    "< 24-48 h",
+    "surgery"
+   ],
+   [
+    "Nerve block",
+    "best analgesic, opioid-sparing"
+   ],
+   [
+    "2-10%",
+    "hidden on the first X-ray"
+   ]
+  ],
+  "ask": [
+   "Pelvis AP and lateral hip X-ray; MRI or CT if negative and cannot walk",
+   "ECG, blood count, electrolytes, creatinine, INR",
+   "CK if long lie",
+   "Why did the patient fall? Syncope, sepsis, stroke"
+  ],
+  "pearl": "Every hour in bed adds delirium, pneumonia and pressure sores. Correct what is quick; do not wait for perfect.",
+  "steps": [
+   {
+    "h": "Pain at arrival",
+    "d": [
+     "Acetaminophen · 1 g IV over 15 min every 6-8 h"
+    ],
+    "n": "15 mg/kg if < 50 kg. Maximum 3 g/day if frail."
+   },
+   {
+    "h": "Fascia iliaca or femoral block",
+    "d": [
+     "Bupivacaine 0.25% · 30 ml (75 mg), max 2 mg/kg"
+    ],
+    "n": "Ultrasound, aspirate every 5 ml. Below 40 kg reduce the volume. Lipid emulsion 20% at hand."
+   },
+   {
+    "h": "Still in pain",
+    "d": [
+     "Morphine · 1-2 mg IV every 5-10 min, titrated"
+    ],
+    "n": "Renal failure: fentanyl 12.5-25 mcg IV."
+   },
+   {
+    "h": "Fluids",
+    "d": [
+     "Lactated Ringer's · 250-500 ml IV over 1-2 h"
+    ],
+    "n": "Reassess lungs. Then by intake."
+   },
+   {
+    "h": "Before surgery",
+    "d": [
+     "Cefazolin · 2 g IV within 60 min of incision",
+     "Enoxaparin · 40 mg SC every 24 h"
+    ],
+    "n": "Enoxaparin ≥ 12 h before spinal. 30 mg if clearance < 30 ml/min."
+   }
+  ],
+  "warn": [
+   "Sending home a patient who cannot walk with a normal X-ray",
+   "NSAIDs in frail or renal patients",
+   "Delaying surgery for an echo that changes nothing",
+   "Benzodiazepines for agitation: more delirium"
+  ],
+  "call": [
+   "All → orthopedics and geriatrics on admission",
+   "On anticoagulant → plan reversal or timing with anesthesia today"
+  ],
+  "out": [
+   "Pressure mattress, heels off the bed",
+   "Delirium screen (4AT)",
+   "Last oral intake recorded"
+  ],
+  "kw": [
+   "broken hip",
+   "femoral neck",
+   "fall in the elderly",
+   "fascia iliaca"
+  ],
+  "ref": "AAOS 2021, NICE CG124"
+ },
+ {
+  "id": "152",
+  "sp": "trauma",
+  "t": "Compartment syndrome",
+  "s": "Severe limb pain after fracture, crush, cast or reperfusion",
+  "sev": "max",
+  "k": [
+   [
+    "≤ 30 mmHg",
+    "diastolic minus compartment"
+   ],
+   [
+    "Passive stretch",
+    "pain: earliest sign"
+   ],
+   [
+    "< 6 h",
+    "to fasciotomy"
+   ]
+  ],
+  "ask": [
+   "Clinical diagnosis: pain out of proportion",
+   "Compartment pressure if sedated or doubtful",
+   "CK, potassium, creatinine, urine",
+   "Time of injury and onset"
+  ],
+  "pearl": "Pulses are present until very late. Waiting for the five Ps means waiting for necrosis.",
+  "steps": [
+   {
+    "h": "Release everything",
+    "d": [],
+    "n": "Split cast and padding down to the skin, remove dressings. Limb at heart level, not elevated."
+   },
+   {
+    "h": "Restore perfusion",
+    "d": [
+     "Saline 0.9% · 500 ml IV over 15-30 min"
+    ],
+    "n": "Correct hypotension: it lowers perfusion pressure. Oxygen."
+   },
+   {
+    "h": "Pain",
+    "d": [
+     "Morphine · 0.05-0.1 mg/kg IV slowly"
+    ],
+    "n": "Rising opioid need is a sign, not a nuisance."
+   },
+   {
+    "h": "Not better in 30 min or delta ≤ 30 mmHg",
+    "d": [],
+    "n": "Fasciotomy of all compartments. Delta = diastolic pressure minus compartment pressure."
+   },
+   {
+    "h": "CK > 5000 U/L or dark urine",
+    "d": [
+     "Saline 0.9% · 500-1000 ml/h IV initially"
+    ],
+    "n": "Aim for urine 200-300 ml/h. Reduce if no urine output."
+   },
+   {
+    "h": "K⁺ ≥ 6.5 mEq/L or ECG changes",
+    "d": [
+     "Calcium gluconate 10% · 30 ml IV over 5-10 min"
+    ],
+    "n": "Then treat as hyperkalemia."
+   }
+  ],
+  "warn": [
+   "Ruling it out because the pulse is present",
+   "Nerve block without warning the surgeon: masks pain",
+   "Ice or elevation: less perfusion",
+   "A single normal pressure with persisting symptoms"
+  ],
+  "call": [
+   "Suspicion alone → orthopedic or vascular surgeon at the bedside now",
+   "Presentation > 24-48 h → surgeon decides: fasciotomy may harm"
+  ],
+  "out": [
+   "Pain with passive stretch recorded hourly",
+   "Sensation in first web space",
+   "CK and K⁺ every 6 h",
+   "Fasting"
+  ],
+  "kw": [
+   "tight cast",
+   "tibial fracture",
+   "crush injury",
+   "fasciotomy",
+   "rhabdomyolysis"
+  ],
+  "ref": "BOAST 2016, AAOS 2018"
+ },
+ {
+  "id": "153",
+  "sp": "trauma",
+  "t": "Shoulder dislocation",
+  "s": "Deformed, painful shoulder after fall or seizure",
+  "sev": "mod",
+  "k": [
+   [
+    "95%",
+    "are anterior"
+   ],
+   [
+    "Axillary nerve",
+    "test before and after"
+   ],
+   [
+    "Lightbulb sign",
+    "posterior: seizure, electric"
+   ]
+  ],
+  "ask": [
+   "X-ray AP plus axillary or scapular Y",
+   "Sensation over the deltoid, radial pulse",
+   "First episode? Time since injury",
+   "Fracture of the humeral neck?"
+  ],
+  "pearl": "The best technique is the slow one: relaxed patient, steady traction, no force.",
+  "steps": [
+   {
+    "h": "Analgesia",
+    "d": [
+     "Lidocaine 1% · 20 ml (200 mg) intra-articular, max 4.5 mg/kg"
+    ],
+    "n": "Lateral, 2 cm below the acromion. Aspirate, inject over 30 s, wait 15 min."
+   },
+   {
+    "h": "If it fails: sedation",
+    "d": [
+     "Propofol · 0.5-1 mg/kg IV over 1-2 min, then 0.25-0.5 mg/kg",
+     "or Ketamine · 1 mg/kg IV over 1-2 min"
+    ],
+    "n": "Lower dose in the elderly. Monitor, oxygen, capnography, second clinician."
+   },
+   {
+    "h": "Reduce anterior",
+    "d": [],
+    "n": "External rotation, Cunningham, scapular manipulation or traction-countertraction."
+   },
+   {
+    "h": "Reduce posterior",
+    "d": [],
+    "n": "With orthopedics: axial traction and gentle external rotation."
+   },
+   {
+    "h": "After",
+    "d": [
+     "Ibuprofen · 400 mg PO every 8 h",
+     "Acetaminophen · 1 g PO every 6-8 h, max 4 g/day"
+    ],
+    "n": "Sling 1-3 weeks, then physiotherapy."
+   }
+  ],
+  "warn": [
+   "Reducing with a humeral neck fracture: displaces it",
+   "Hippocratic or Kocher method with force: fracture, nerve injury",
+   "Missing a posterior dislocation on AP alone",
+   "Not recording the nerve exam before reduction"
+  ],
+  "call": [
+   "Fracture-dislocation, > 3 weeks or 2 failed attempts → orthopedics",
+   "No pulse or cold hand → vascular surgery now"
+  ],
+  "out": [
+   "X-ray after reduction",
+   "Deltoid sensation and pulse repeated",
+   "Fully awake after sedation",
+   "Age > 40: check rotator cuff in 1-2 weeks"
+  ],
+  "kw": [
+   "dislocated shoulder",
+   "luxation",
+   "seizure",
+   "Hill-Sachs",
+   "Bankart"
+  ],
+  "ref": "ACEP procedural sedation 2014, BESS/BOA"
+ },
+ {
+  "id": "154",
+  "sp": "trauma",
+  "t": "Wounds: closure, antibiotic and tetanus",
+  "s": "Lacerations and puncture wounds",
+  "sev": "mod",
+  "k": [
+   [
+    "No antibiotic",
+    "for simple clean wounds"
+   ],
+   [
+    "≥ 5 years",
+    "dirty wound: vaccinate"
+   ],
+   [
+    "250 IU IM",
+    "tetanus immunoglobulin"
+   ]
+  ],
+  "ask": [
+   "Mechanism, time, foreign body, occupation, dominant hand",
+   "Sensation, tendons and perfusion before anesthesia",
+   "X-ray if glass, metal, or over a joint",
+   "Tetanus doses: how many, when"
+  ],
+  "pearl": "Irrigation prevents more infections than any antibiotic: 50-100 ml per cm. Tap water works.",
+  "steps": [
+   {
+    "h": "Anesthetize",
+    "d": [
+     "Lidocaine 1% · max 4.5 mg/kg (300 mg)",
+     "With epinephrine · max 7 mg/kg (500 mg)"
+    ],
+    "n": "1% = 10 mg/ml. Infiltrate slowly, through the wound edges."
+   },
+   {
+    "h": "Close or leave open",
+    "d": [],
+    "n": "Close if clean and < 12-18 h; face up to 24 h. Leave open if infected, devitalized or a deep puncture."
+   },
+   {
+    "h": "Antibiotic YES",
+    "d": [
+     "Cephalexin · 500 mg PO every 6 h for 3-5 days"
+    ],
+    "n": "Heavy contamination, crush, exposed tendon, joint or cartilage, immunosuppression. Bites: see bites card. Otherwise NO."
+   },
+   {
+    "h": "Tetanus, clean minor wound",
+    "d": [
+     "Tetanus vaccine · 0.5 ml IM if ≥ 10 years, < 3 doses or unknown"
+    ],
+    "n": "No immunoglobulin."
+   },
+   {
+    "h": "Tetanus, dirty or deep wound",
+    "d": [
+     "Tetanus vaccine · 0.5 ml IM if ≥ 5 years, < 3 doses or unknown",
+     "Tetanus immunoglobulin · 250 IU IM if < 3 doses or unknown"
+    ],
+    "n": "At a different site from the vaccine."
+   }
+  ],
+  "warn": [
+   "Testing sensation after anesthesia",
+   "Missing glass: always X-ray",
+   "Suturing over a joint without ruling out joint entry",
+   "Antibiotic instead of irrigation"
+  ],
+  "call": [
+   "Tendon, nerve, joint, vessel, eyelid margin → surgeon",
+   "High-pressure injection injury, even if tiny → hand surgery now"
+  ],
+  "out": [
+   "Function recorded",
+   "Suture removal: face 5, scalp 7-10, trunk 10, limbs 10-14 days",
+   "Infection signs explained",
+   "Vaccine card updated"
+  ],
+  "kw": [
+   "cut",
+   "stitches",
+   "laceration",
+   "tetanus shot",
+   "nail puncture"
+  ],
+  "ref": "CDC tetanus guidance, ACEP, WHO"
+ },
+ {
+  "id": "155",
+  "sp": "trauma",
+  "t": "Animal and human bites",
+  "s": "Any skin break from teeth",
+  "sev": "mod",
+  "k": [
+   [
+    "875/125 mg",
+    "amoxicillin-clavulanate"
+   ],
+   [
+    "20 IU/kg",
+    "rabies immunoglobulin"
+   ],
+   [
+    "15 min",
+    "soap and water wash"
+   ]
+  ],
+  "ask": [
+   "Animal, owner, vaccination, provoked or not",
+   "Hand, joint or tendon involved?",
+   "X-ray: hand bites, cat bites, tooth fragments",
+   "Tetanus, spleen, immunosuppression, liver disease"
+  ],
+  "pearl": "A cut knuckle after a fist fight is a human bite into the joint until proven otherwise.",
+  "steps": [
+   {
+    "h": "Wash",
+    "d": [
+     "Povidone-iodine · topical after washing"
+    ],
+    "n": "15 min, then irrigate. Debride dead tissue."
+   },
+   {
+    "h": "Close?",
+    "d": [],
+    "n": "Face: yes, after irrigation. Hand, puncture, cat, human or > 12 h: leave open."
+   },
+   {
+    "h": "Antibiotic YES: cat, human, hand, face, puncture, sutured, immunosuppressed",
+    "d": [
+     "Amoxicillin-clavulanate · 875/125 mg PO every 12 h for 3-5 days"
+    ],
+    "n": "Allergy: doxycycline 100 mg every 12 h plus metronidazole 500 mg every 8 h PO. Superficial dog bite: NO."
+   },
+   {
+    "h": "Already infected or deep hand",
+    "d": [
+     "Ampicillin-sulbactam · 3 g IV in 100 ml saline over 30 min every 6 h"
+    ],
+    "n": "Culture and surgical wash."
+   },
+   {
+    "h": "Rabies risk",
+    "d": [
+     "Rabies vaccine · 1 dose IM deltoid days 0, 3, 7, 14",
+     "Rabies immunoglobulin · 20 IU/kg in and around the wound"
+    ],
+    "n": "Equine product: 40 IU/kg. Not after day 7 of vaccine. Immunosuppressed: also day 28. Already vaccinated: days 0 and 3, no immunoglobulin."
+   },
+   {
+    "h": "Tetanus",
+    "d": [
+     "Tetanus vaccine · 0.5 ml IM if ≥ 5 years, < 3 doses or unknown"
+    ],
+    "n": "< 3 doses or unknown: add immunoglobulin 250 IU IM."
+   }
+  ],
+  "warn": [
+   "Cephalexin alone: does not cover Pasteurella or Eikenella",
+   "Rabies vaccine in the buttock",
+   "Bats: vaccinate even without a visible wound",
+   "Human bite: not assessing hepatitis B and HIV"
+  ],
+  "call": [
+   "Joint, tendon or spreading hand infection → hand surgery now",
+   "Fever or shock after dog bite, no spleen → ICU"
+  ],
+  "out": [
+   "Review at 24-48 h",
+   "Animal observed 10 days if dog or cat",
+   "Vaccine dates written"
+  ],
+  "kw": [
+   "dog bite",
+   "cat bite",
+   "fight bite",
+   "rabies",
+   "clenched fist"
+  ],
+  "ref": "IDSA 2014, CDC rabies PEP, WHO 2018"
+ },
+ {
+  "id": "156",
+  "sp": "trauma",
+  "t": "Major burns",
+  "s": "Second or third degree burns ≥ 20% of body surface, or airway",
+  "sev": "max",
+  "k": [
+   [
+    "2 ml/kg/%",
+    "Ringer's in 24 h"
+   ],
+   [
+    "8 h",
+    "half, counted from the burn"
+   ],
+   [
+    "0.5 ml/kg/h",
+    "urine target"
+   ]
+  ],
+  "ask": [
+   "% burned: rule of nines, exclude first degree",
+   "Hour of the burn, weight, enclosed space",
+   "Blood gas with carboxyhemoglobin, lactate",
+   "CK, K⁺ and ECG if electrical"
+  ],
+  "pearl": "The formula only sets the starting rate. Urine output rules from the first hour.",
+  "steps": [
+   {
+    "h": "Airway and oxygen",
+    "d": [
+     "Oxygen · 100% by non-rebreather mask"
+    ],
+    "n": "Hoarseness, stridor, burned mouth or deep facial burn: intubate early, tube ≥ 8 mm."
+   },
+   {
+    "h": "Fluids",
+    "d": [
+     "Lactated Ringer's · 2 ml × kg × % burned IV in 24 h"
+    ],
+    "n": "80 kg, 30%: 4800 ml; 300 ml/h for the first 8 h. High-voltage electrical: 4 ml."
+   },
+   {
+    "h": "Adjust every hour",
+    "d": [],
+    "n": "Urine 0.5 ml/kg/h (75-100 ml/h if electrical with dark urine). Change rate by 20-25%."
+   },
+   {
+    "h": "Smoke plus coma, shock or lactate ≥ 8-10 mmol/L",
+    "d": [
+     "Hydroxocobalamin · 5 g IV in 200 ml saline over 15 min"
+    ],
+    "n": "Cyanide. May repeat 5 g."
+   },
+   {
+    "h": "Pain",
+    "d": [
+     "Morphine · 0.05-0.1 mg/kg IV slowly, titrated",
+     "Ketamine · 0.1-0.3 mg/kg IV over 15 min"
+    ],
+    "n": "IV only, never IM."
+   },
+   {
+    "h": "Wound",
+    "d": [
+     "Tetanus vaccine · 0.5 ml IM if ≥ 5 years, < 3 doses or unknown"
+    ],
+    "n": "Cool 20 min with running water within 3 h, then cover clean and dry, keep warm. < 3 doses or unknown: add immunoglobulin 250 IU IM."
+   }
+  ],
+  "warn": [
+   "Prophylactic systemic antibiotics: no",
+   "Ice: deepens the burn, hypothermia",
+   "Counting erythema: fluid overload",
+   "Normal SpO₂ taken as no carbon monoxide"
+  ],
+  "call": [
+   "≥ 10% partial thickness, any full thickness, face, hands, genitals, joints, inhalation, electrical, chemical → burn center",
+   "Circumferential with no pulse or poor ventilation → escharotomy now"
+  ],
+  "out": [
+   "Urine hourly by catheter",
+   "Rings and clothing removed",
+   "Distal pulses hourly"
+  ],
+  "kw": [
+   "fire",
+   "scald",
+   "Parkland",
+   "smoke inhalation",
+   "electrical burn"
+  ],
+  "ref": "American Burn Association 2023, ABLS, ATLS 11th ed. 2025"
+ },
+ {
+  "id": "157",
+  "sp": "trauma",
+  "t": "Heat stroke",
+  "s": "Core temperature > 40 °C with altered mental status",
+  "sev": "max",
+  "k": [
+   [
+    "> 40 °C",
+    "rectal, plus confusion"
+   ],
+   [
+    "< 30 min",
+    "to below 39 °C"
+   ],
+   [
+    "39 °C",
+    "stop active cooling"
+   ]
+  ],
+  "ask": [
+   "Rectal or esophageal temperature",
+   "Glucose, Na⁺, K⁺, blood gas, lactate",
+   "CK, creatinine, liver tests, INR",
+   "ECG; CT or lumbar puncture if no recovery"
+  ],
+  "pearl": "Cool first, transport and investigate second. Sweating does not rule it out.",
+  "steps": [
+   {
+    "h": "Airway, glucose, undress",
+    "d": [
+     "If low: Glucose 50% · 50 ml (25 g) IV over 3-5 min"
+    ],
+    "n": "Intubate if not protecting: rocuronium, not succinylcholine, if K⁺ or CK may be high."
+   },
+   {
+    "h": "Cool: young, exertional",
+    "d": [],
+    "n": "Ice-water or cold-water immersion to the neck, water stirred."
+   },
+   {
+    "h": "Cool: elderly or no tub",
+    "d": [],
+    "n": "Spray lukewarm water plus fans, ice packs to neck, armpits and groin, wet sheets changed often."
+   },
+   {
+    "h": "Fluids",
+    "d": [
+     "Lactated Ringer's or saline · 500 ml IV over 15 min"
+    ],
+    "n": "Repeat by response, usually 1-2 L in the first hour. Less in the elderly."
+   },
+   {
+    "h": "Shivering, agitation or seizure",
+    "d": [
+     "Midazolam · 2-2.5 mg IV over 2 min, repeat every 5 min",
+     "Seizure: Lorazepam · 4 mg IV over 2 min"
+    ],
+    "n": "Watch breathing."
+   },
+   {
+    "h": "At 39 °C",
+    "d": [],
+    "n": "Stop, dry, monitor: overshoot and rebound both happen."
+   }
+  ],
+  "warn": [
+   "Acetaminophen, aspirin or NSAIDs: useless and toxic here",
+   "Dantrolene: not recommended",
+   "Axillary or ear thermometer: underestimates",
+   "Assuming heat in a febrile patient: consider sepsis, serotonin syndrome"
+  ],
+  "call": [
+   "All → ICU or monitored bed",
+   "Rising INR, transaminases, CK or anuria → ICU and early transfer"
+  ],
+  "out": [
+   "Core temperature every 5 min, then hourly",
+   "CK, liver tests and INR at 12-24 h",
+   "Urine > 0.5 ml/kg/h",
+   "Medication list: anticholinergics, diuretics"
+  ],
+  "kw": [
+   "hyperthermia",
+   "collapse in the heat",
+   "heat wave",
+   "marathon",
+   "exertional"
+  ],
+  "ref": "SCCM 2025, Wilderness Medical Society 2024"
+ }
+]

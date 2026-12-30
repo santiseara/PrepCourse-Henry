@@ -1,0 +1,626 @@
+{
+ "emergency-medicine-no-guesswork": {
+  "lang": "en",
+  "loc": "en-US",
+  "title": "Emergency Medicine: No Guesswork",
+  "ups": [
+   {
+    "t": "Personalized 1-on-1 Assistant",
+    "url": "https://emergency-medicine-no-guesswork.impultienda.ar/checkout?p=7955c58a-e794-4e73-8043-851df26b9d2f",
+    "p": 59.9,
+    "c": 119.8,
+    "intro": "A private AI assistant for the shifts you cover alone: describe the case and get the order sequence, doses and red flags in seconds, any time of night.",
+    "img": "https://cdn.impultienda.ar/ebook-images/ed3a1979-a091-4c95-889f-c8e60ef3ff7c/7955c58a-e794-4e73-8043-851df26b9d2f-mockup-gmxcnoqn3.webp"
+   },
+   {
+    "t": "The Bulletproof Chart System™",
+    "url": "https://emergency-medicine-no-guesswork.impultienda.ar/checkout?p=6310dabf-d674-44a7-a7c8-c89d80913bc9",
+    "p": 39.9,
+    "c": 79.8,
+    "intro": "Ready-made ED notes for the complaints that most often end up in court, plus discharge scripts: what to say and what to write so your chart protects you.",
+    "img": "https://cdn.impultienda.ar/ebook-images/ed3a1979-a091-4c95-889f-c8e60ef3ff7c/6310dabf-d674-44a7-a7c8-c89d80913bc9-mockup.png?t=1796955193412"
+   },
+   {
+    "t": "The Pediatric Emergency Dose System™",
+    "url": "https://emergency-medicine-no-guesswork.impultienda.ar/checkout?p=e087577a-db32-4687-89db-aacc9e74b2c5",
+    "p": 20.9,
+    "c": 41.8,
+    "intro": "The adult cards do not cover children. This does: weight-based doses, volumes and the order to follow for pediatric emergencies, with no maths at the bedside.",
+    "img": "https://cdn.impultienda.ar/ebook-images/ed3a1979-a091-4c95-889f-c8e60ef3ff7c/e087577a-db32-4687-89db-aacc9e74b2c5-mockup-gmxcnozys.webp"
+   },
+   {
+    "t": "The Winter Surge System™",
+    "url": "https://emergency-medicine-no-guesswork.impultienda.ar/checkout?p=c7a82041-2639-4635-8018-5555be0f4721",
+    "p": 59.9,
+    "c": 119.8,
+    "intro": "The cases that surge from December to February, ready to follow: respiratory infections, exacerbations, falls and more, for the busiest months of the year.",
+    "img": "https://cdn.impultienda.ar/ebook-images/ed3a1979-a091-4c95-889f-c8e60ef3ff7c/c7a82041-2639-4635-8018-5555be0f4721-mockup-gmxcnrch5.webp"
+   }
+  ]
+ },
+ "medicina-d-urgenza-zero-dubbi": {
+  "lang": "it",
+  "loc": "it-IT",
+  "title": "Medicina d'Urgenza: Zero Dubbi",
+  "ups": [
+   {
+    "t": "Assistente Personale 1 a 1",
+    "url": "https://medicina-d-urgenza-zero-dubbi.impultienda.ar/checkout?p=a019dc31-c3b0-448f-bcf5-c58d94da4bbd",
+    "p": 59.9,
+    "c": 119.8,
+    "intro": "Un assistente IA privato per i turni che copri da solo: descrivi il caso e ottieni in pochi secondi sequenza di prescrizione, dosi e segnali d’allarme, a qualsiasi ora della notte.",
+    "img": "https://cdn.impultienda.ar/ebook-images/97718993-4e0f-4f64-887f-900ead3e29f6/a019dc31-c3b0-448f-bcf5-c58d94da4bbd-mockup-gmxumnvng.webp"
+   },
+   {
+    "t": "Sistema Cartella Blindata™",
+    "url": "https://medicina-d-urgenza-zero-dubbi.impultienda.ar/checkout?p=dc9cdd42-970d-42a9-8b6d-158804264530",
+    "p": 39.9,
+    "c": 79.8,
+    "intro": "Note di pronto soccorso già pronte per i quadri che più spesso finiscono in tribunale, più i testi per la dimissione: cosa dire e cosa scrivere perché la cartella ti protegga.",
+    "img": "https://cdn.impultienda.ar/ebook-images/97718993-4e0f-4f64-887f-900ead3e29f6/dc9cdd42-970d-42a9-8b6d-158804264530-mockup-gmxumqler.webp"
+   },
+   {
+    "t": "Sistema Dosi Pediatriche d'Urgenza™",
+    "url": "https://medicina-d-urgenza-zero-dubbi.impultienda.ar/checkout?p=61147c48-2a2d-40d4-b1d1-a47a4ff50a89",
+    "p": 20.9,
+    "c": 41.8,
+    "intro": "I protocolli per adulti non coprono i bambini. Questo sì: dosi per peso, volumi e l’ordine da seguire nelle urgenze pediatriche, senza fare calcoli al letto del paziente.",
+    "img": "https://cdn.impultienda.ar/ebook-images/97718993-4e0f-4f64-887f-900ead3e29f6/61147c48-2a2d-40d4-b1d1-a47a4ff50a89-mockup-gmxumtr9e.webp"
+   },
+   {
+    "t": "Sistema Picco Invernale™",
+    "url": "https://medicina-d-urgenza-zero-dubbi.impultienda.ar/checkout?p=5dd69dc9-ada8-4e80-a3c9-b7f3057b2e1f",
+    "p": 59.9,
+    "c": 119.8,
+    "intro": "I casi che esplodono da dicembre a febbraio, pronti da seguire: infezioni respiratorie, riacutizzazioni, cadute e altro, per i mesi più carichi dell’anno.",
+    "img": "https://cdn.impultienda.ar/ebook-images/97718993-4e0f-4f64-887f-900ead3e29f6/5dd69dc9-ada8-4e80-a3c9-b7f3057b2e1f-mockup-gmxumqe83.webp"
+   }
+  ]
+ },
+ "medycyna-ratunkowa-zero-watpliwosci": {
+  "lang": "pl",
+  "loc": "pl-PL",
+  "title": "Medycyna Ratunkowa: Zero Wątpliwości",
+  "ups": [
+   {
+    "t": "Osobisty Asystent 1 na 1",
+    "url": "https://medycyna-ratunkowa-zero-watpliwosci.impultienda.ar/checkout?p=0fc0b177-dc9c-42e0-babe-d88ce3336c3f",
+    "p": 59.9,
+    "c": 119.8,
+    "intro": "Prywatny asystent AI na dyżury, które bierzesz sam: opisujesz przypadek i w kilka sekund dostajesz kolejność zleceń, dawki i czerwone flagi, o każdej porze nocy.",
+    "img": "https://cdn.impultienda.ar/ebook-images/51580e22-097c-4c4e-a80f-804442ade9c7/0fc0b177-dc9c-42e0-babe-d88ce3336c3f-mockup-gmxtns5ff.webp"
+   },
+   {
+    "t": "Pancerny System Dokumentacji Medycznej™",
+    "url": "https://medycyna-ratunkowa-zero-watpliwosci.impultienda.ar/checkout?p=26f704da-9ee7-4f74-9661-f38a22e15838",
+    "p": 39.9,
+    "c": 79.8,
+    "intro": "Gotowe notatki z SOR-u dla dolegliwości, które najczęściej kończą się w sądzie, plus teksty wypisowe: co powiedzieć i co zapisać, żeby dokumentacja Cię chroniła.",
+    "img": "https://cdn.impultienda.ar/ebook-images/51580e22-097c-4c4e-a80f-804442ade9c7/26f704da-9ee7-4f74-9661-f38a22e15838-mockup-gmxtnsp25.webp"
+   },
+   {
+    "t": "System Dawek Pediatrycznych w Stanach Nagłych™",
+    "url": "https://medycyna-ratunkowa-zero-watpliwosci.impultienda.ar/checkout?p=18d86653-9993-4879-93b1-5a530f1ce9c3",
+    "p": 20.9,
+    "c": 41.8,
+    "intro": "Protokoły dla dorosłych nie obejmują dzieci. Ten system tak: dawki na kilogram, objętości i kolejność postępowania w pediatrycznych stanach nagłych, bez liczenia przy łóżku.",
+    "img": "https://cdn.impultienda.ar/ebook-images/51580e22-097c-4c4e-a80f-804442ade9c7/18d86653-9993-4879-93b1-5a530f1ce9c3-mockup-gmxtnuqrh.webp"
+   },
+   {
+    "t": "System Zimowy Szczyt™",
+    "url": "https://medycyna-ratunkowa-zero-watpliwosci.impultienda.ar/checkout?p=99f4315c-fcba-4c03-9598-860881cb0793",
+    "p": 59.9,
+    "c": 119.8,
+    "intro": "Przypadki, których przybywa od grudnia do lutego, gotowe do zastosowania: infekcje oddechowe, zaostrzenia, upadki i więcej, na najbardziej obłożone miesiące w roku.",
+    "img": "https://cdn.impultienda.ar/ebook-images/51580e22-097c-4c4e-a80f-804442ade9c7/99f4315c-fcba-4c03-9598-860881cb0793-mockup-gmxtnuio2.webp"
+   }
+  ]
+ },
+ "spoedeisende-geneeskunde-geen-giswerk": {
+  "lang": "nl",
+  "loc": "nl-NL",
+  "title": "Spoedeisende Geneeskunde: Geen Giswerk",
+  "ups": [
+   {
+    "t": "Persoonlijke 1-op-1 assistent",
+    "url": "https://spoedeisende-geneeskunde-geen-giswerk.impultienda.ar/checkout?p=8498c87d-d20b-4da0-9376-b5855a72397b",
+    "p": 59.9,
+    "c": 119.8,
+    "intro": "Een privé-AI-assistent voor de diensten die je alleen draait: beschrijf de casus en krijg binnen seconden de ordervolgorde, doseringen en alarmsignalen, op elk uur van de nacht.",
+    "img": "https://cdn.impultienda.ar/ebook-images/8c143e38-86f6-4843-a45b-eeb37a98fd88/8498c87d-d20b-4da0-9376-b5855a72397b-mockup-gmxta2rw3.webp"
+   },
+   {
+    "t": "Het Waterdichte Dossiersysteem™",
+    "url": "https://spoedeisende-geneeskunde-geen-giswerk.impultienda.ar/checkout?p=8f0e7654-0fb1-47c0-93d0-85484cf5b8d1",
+    "p": 39.9,
+    "c": 79.8,
+    "intro": "Kant-en-klare SEH-verslagen voor de klachten die het vaakst bij de rechter eindigen, plus ontslagteksten: wat je zegt en wat je opschrijft zodat je dossier jou beschermt.",
+    "img": "https://cdn.impultienda.ar/ebook-images/8c143e38-86f6-4843-a45b-eeb37a98fd88/8f0e7654-0fb1-47c0-93d0-85484cf5b8d1-mockup-gmxta6isb.webp"
+   },
+   {
+    "t": "Het Pediatrische Spoeddoseringssysteem™",
+    "url": "https://spoedeisende-geneeskunde-geen-giswerk.impultienda.ar/checkout?p=3f1c1684-a4fa-4233-b578-0dbaf279d8e2",
+    "p": 20.9,
+    "c": 41.8,
+    "intro": "De kaarten voor volwassenen dekken geen kinderen. Dit wel: doseringen op gewicht, volumes en de volgorde voor spoedsituaties bij kinderen, zonder rekenwerk aan het bed.",
+    "img": "https://cdn.impultienda.ar/ebook-images/8c143e38-86f6-4843-a45b-eeb37a98fd88/3f1c1684-a4fa-4233-b578-0dbaf279d8e2-mockup-gmxta5xqd.webp"
+   },
+   {
+    "t": "Het Winterpiek-systeem™",
+    "url": "https://spoedeisende-geneeskunde-geen-giswerk.impultienda.ar/checkout?p=820ceaf4-ebe2-4025-a97c-8d8a2eb4efd5",
+    "p": 59.9,
+    "c": 119.8,
+    "intro": "De gevallen die van december tot februari pieken, klaar om te volgen: luchtweginfecties, exacerbaties, valpartijen en meer, voor de drukste maanden van het jaar.",
+    "img": "https://cdn.impultienda.ar/ebook-images/8c143e38-86f6-4843-a45b-eeb37a98fd88/820ceaf4-ebe2-4025-a97c-8d8a2eb4efd5-mockup-gmxta3peh.webp"
+   }
+  ]
+ },
+ "medecine-d-urgence-zero-approximation": {
+  "lang": "fr",
+  "loc": "fr-FR",
+  "title": "Médecine d'Urgence : Zéro Approximation",
+  "ups": [
+   {
+    "t": "Assistant Personnel 1-à-1",
+    "url": "https://medecine-d-urgence-zero-approximation.impultienda.ar/checkout?p=3667e249-94c1-441b-85be-a383adde096f",
+    "p": 59.9,
+    "c": 119.8,
+    "intro": "Un assistant IA privé pour les gardes que vous assurez seul : décrivez le cas et obtenez en quelques secondes l’ordre de prescription, les doses et les signaux d’alerte, à n’importe quelle heure de la nuit.",
+    "img": "https://cdn.impultienda.ar/ebook-images/044515d5-8353-4ead-ad94-fada62b96202/3667e249-94c1-441b-85be-a383adde096f-mockup-gmxmjiy9i.webp"
+   },
+   {
+    "t": "Le Système de Dossier Blindé™",
+    "url": "https://medecine-d-urgence-zero-approximation.impultienda.ar/checkout?p=bf94972b-7427-434a-8f05-c36dda1b3c20",
+    "p": 39.9,
+    "c": 79.8,
+    "intro": "Des observations d’urgence prêtes à l’emploi pour les motifs qui finissent le plus souvent devant le juge, plus des textes de sortie : quoi dire et quoi écrire pour que votre dossier vous protège.",
+    "img": "https://cdn.impultienda.ar/ebook-images/044515d5-8353-4ead-ad94-fada62b96202/bf94972b-7427-434a-8f05-c36dda1b3c20-mockup-gmxmjlueu.webp"
+   },
+   {
+    "t": "Le Système de Doses Pédiatriques d'Urgence™",
+    "url": "https://medecine-d-urgence-zero-approximation.impultienda.ar/checkout?p=90d1b19f-a99d-4c56-854f-dc4e2e32bddc",
+    "p": 20.9,
+    "c": 41.8,
+    "intro": "Les fiches adultes ne couvrent pas les enfants. Celui-ci, oui : doses au poids, volumes et conduite à tenir pour les urgences pédiatriques, sans calcul au lit du patient.",
+    "img": "https://cdn.impultienda.ar/ebook-images/044515d5-8353-4ead-ad94-fada62b96202/90d1b19f-a99d-4c56-854f-dc4e2e32bddc-mockup-gmxmjj2lu.webp"
+   },
+   {
+    "t": "Le Système Pic Hivernal™",
+    "url": "https://medecine-d-urgence-zero-approximation.impultienda.ar/checkout?p=badd5721-a7c3-484c-b72e-02c0ec7b479d",
+    "p": 59.9,
+    "c": 119.8,
+    "intro": "Les cas qui explosent de décembre à février, prêts à suivre : infections respiratoires, exacerbations, chutes et plus encore, pour les mois les plus chargés de l’année.",
+    "img": "https://cdn.impultienda.ar/ebook-images/044515d5-8353-4ead-ad94-fada62b96202/badd5721-a7c3-484c-b72e-02c0ec7b479d-mockup-gmxmjlpxz.webp"
+   }
+  ]
+ },
+ "surgossegi-orvoslas-semmi-talalgatas": {
+  "lang": "hu",
+  "loc": "hu-HU",
+  "title": "Sürgősségi orvoslás: Semmi találgatás",
+  "ups": [
+   {
+    "t": "Személyes 1:1 asszisztens",
+    "url": "https://surgossegi-orvoslas-semmi-talalgatas.impultienda.ar/checkout?p=e02b18ec-15ef-41c2-8d25-11ed298e9da6",
+    "p": 59.9,
+    "c": 119.8,
+    "intro": "Privát MI-asszisztens azokra a műszakokra, amikor egyedül vagy: írd le az esetet, és másodpercek alatt megkapod a rendelési sorrendet, a dózisokat és a vészjeleket, az éjszaka bármely órájában.",
+    "img": "https://cdn.impultienda.ar/ebook-images/90849cee-c2f9-4329-8f7d-d84473cc42af/e02b18ec-15ef-41c2-8d25-11ed298e9da6-mockup-gmxuw2f5i.webp"
+   },
+   {
+    "t": "A Gyermeksürgősségi Dózisrendszer™",
+    "url": "https://surgossegi-orvoslas-semmi-talalgatas.impultienda.ar/checkout?p=b9d1bbac-ba92-4016-a614-c5b4e6bd3d0a",
+    "p": 20.9,
+    "c": 41.8,
+    "intro": "A felnőtt kártyák nem vonatkoznak a gyerekekre. Ez igen: testsúlyalapú dózisok, térfogatok és a követendő sorrend gyermeksürgősségi helyzetekben, számolgatás nélkül a betegágy mellett.",
+    "img": "https://cdn.impultienda.ar/ebook-images/90849cee-c2f9-4329-8f7d-d84473cc42af/b9d1bbac-ba92-4016-a614-c5b4e6bd3d0a-mockup-gmxuw1nfa.webp"
+   },
+   {
+    "t": "A Téli Csúcsterhelés Rendszer™",
+    "url": "https://surgossegi-orvoslas-semmi-talalgatas.impultienda.ar/checkout?p=5a759113-08af-449b-bc15-c7dd566e6f05",
+    "p": 59.9,
+    "c": 119.8,
+    "intro": "A decembertől februárig megugró esetek, követhető formában: légúti fertőzések, exacerbációk, elesések és még sok más, az év legterheltebb hónapjaira.",
+    "img": "https://cdn.impultienda.ar/ebook-images/90849cee-c2f9-4329-8f7d-d84473cc42af/5a759113-08af-449b-bc15-c7dd566e6f05-mockup-gmxuw2rdx.webp"
+   },
+   {
+    "t": "A Vízhatlan Dokumentációs Rendszer™",
+    "url": "https://surgossegi-orvoslas-semmi-talalgatas.impultienda.ar/checkout?p=a2d95e9e-ab75-4d09-9e0d-23f7911e5149",
+    "p": 39.9,
+    "c": 79.8,
+    "intro": "Kész sürgősségi dokumentációs minták azokra a panaszokra, amelyek a leggyakrabban bíróságon végződnek, plusz elbocsátási szövegek: mit mondj és mit írj le, hogy a dokumentációd megvédjen.",
+    "img": "https://cdn.impultienda.ar/ebook-images/90849cee-c2f9-4329-8f7d-d84473cc42af/a2d95e9e-ab75-4d09-9e0d-23f7911e5149-mockup-gmxuw48um.webp"
+   }
+  ]
+ },
+ "akutmedicin-intet-gaetvaerk": {
+  "lang": "da",
+  "loc": "da-DK",
+  "title": "Akutmedicin: Intet Gætværk",
+  "ups": [
+   {
+    "t": "Personlig 1:1-assistent",
+    "url": "https://akutmedicin-intet-gaetvaerk.impultienda.ar/checkout?p=e543e189-7609-4d37-9245-41967d107ef0",
+    "p": 59.9,
+    "c": 119.8,
+    "intro": "En privat AI-assistent til de vagter, du tager alene: beskriv casen, og få på få sekunder ordinationsrækkefølge, doser og røde flag – på ethvert tidspunkt af natten.",
+    "img": "https://cdn.impultienda.ar/ebook-images/67414a4a-8fae-44c2-92c8-505fb6aa5bbd/e543e189-7609-4d37-9245-41967d107ef0-mockup-gmxy2j862.webp"
+   },
+   {
+    "t": "Vandtæt Journal™",
+    "url": "https://akutmedicin-intet-gaetvaerk.impultienda.ar/checkout?p=438f7825-3f2a-4dab-a9ca-2bb662c9eeeb",
+    "p": 39.9,
+    "c": 79.8,
+    "intro": "Færdige journalnotater til de præsentationer, der oftest ender i klagesager, plus udskrivelsestekster: hvad du skal sige, og hvad du skal skrive, så journalen beskytter dig.",
+    "img": "https://cdn.impultienda.ar/ebook-images/67414a4a-8fae-44c2-92c8-505fb6aa5bbd/438f7825-3f2a-4dab-a9ca-2bb662c9eeeb-mockup-gmxy2l5vq.webp"
+   },
+   {
+    "t": "Børnedoser i Akutten™",
+    "url": "https://akutmedicin-intet-gaetvaerk.impultienda.ar/checkout?p=ffc19cf9-b336-416f-aa26-6322d716b3b9",
+    "p": 20.9,
+    "c": 41.8,
+    "intro": "Protokollerne for voksne dækker ikke børn. Det gør denne: vægtbaserede doser, volumener og rækkefølgen i pædiatriske akutsituationer – uden hovedregning ved sengen.",
+    "img": "https://cdn.impultienda.ar/ebook-images/67414a4a-8fae-44c2-92c8-505fb6aa5bbd/ffc19cf9-b336-416f-aa26-6322d716b3b9-mockup-gmxy2lgz9.webp"
+   },
+   {
+    "t": "Vinterpres-systemet™",
+    "url": "https://akutmedicin-intet-gaetvaerk.impultienda.ar/checkout?p=902fb565-ceac-4410-a057-8934e1d3e89f",
+    "p": 59.9,
+    "c": 119.8,
+    "intro": "De tilfælde, der eksploderer fra december til februar, klar til at følge: luftvejsinfektioner, eksacerbationer, faldpatienter og mere – til årets travleste måneder.",
+    "img": "https://cdn.impultienda.ar/ebook-images/67414a4a-8fae-44c2-92c8-505fb6aa5bbd/902fb565-ceac-4410-a057-8934e1d3e89f-mockup-gmxy2lanz.webp"
+   }
+  ]
+ },
+ "refua-dhufa-efes-sfekot": {
+  "lang": "he",
+  "loc": "he-IL",
+  "title": "רפואה דחופה: אפס ספקות",
+  "ups": [
+   {
+    "t": "עוזר אישי 1:1",
+    "url": "https://refua-dhufa-efes-sfekot.impultienda.ar/checkout?p=eef13625-a137-4509-9c55-b700df5fafa4",
+    "p": 59.9,
+    "c": 119.8,
+    "intro": "עוזר AI פרטי לתורנויות שאתם לבד בהן: מתארים את המקרה, ותוך שניות מקבלים את סדר ההוראות, המינונים ונורות האזהרה, בכל שעה של הלילה.",
+    "img": "https://cdn.impultienda.ar/ebook-images/20adc17f-ac7c-4900-8ee1-658bff7e8121/eef13625-a137-4509-9c55-b700df5fafa4-mockup-gmy1us781.webp"
+   },
+   {
+    "t": "רשומה חסינה™",
+    "url": "https://refua-dhufa-efes-sfekot.impultienda.ar/checkout?p=be15c17d-be3d-45d3-bb65-99d1a71a5d99",
+    "p": 39.9,
+    "c": 79.8,
+    "intro": "רשומות מוכנות למצגים שהכי הרבה פעמים נגמרים בתלונה, וגם נוסחים לשחרור: מה לומר ומה לכתוב, כדי שהרשומה תגן עליכם.",
+    "img": "https://cdn.impultienda.ar/ebook-images/20adc17f-ac7c-4900-8ee1-658bff7e8121/be15c17d-be3d-45d3-bb65-99d1a71a5d99-mockup-gmy1unzql.webp"
+   },
+   {
+    "t": "מינוני ילדים במיון™",
+    "url": "https://refua-dhufa-efes-sfekot.impultienda.ar/checkout?p=483b3c13-ace7-42a4-ac92-7554b3b64a2f",
+    "p": 20.9,
+    "c": 41.8,
+    "intro": "הפרוטוקולים למבוגרים לא מכסים ילדים. זה כן: מינונים לפי משקל, נפחים וסדר הפעולות במצבי חירום בילדים, בלי חישובים בעל פה ליד המיטה.",
+    "img": "https://cdn.impultienda.ar/ebook-images/20adc17f-ac7c-4900-8ee1-658bff7e8121/483b3c13-ace7-42a4-ac92-7554b3b64a2f-mockup-gmy1upqvi.webp"
+   },
+   {
+    "t": "ערכת עומס החורף™",
+    "url": "https://refua-dhufa-efes-sfekot.impultienda.ar/checkout?p=e10297d7-c978-485e-8078-c723e1ced8c4",
+    "p": 59.9,
+    "c": 119.8,
+    "intro": "המקרים שמתפוצצים בין דצמבר לפברואר, מוכנים לעבודה: זיהומים בדרכי הנשימה, החמרות, נפילות ועוד, לחודשים העמוסים ביותר של השנה.",
+    "img": "https://cdn.impultienda.ar/ebook-images/20adc17f-ac7c-4900-8ee1-658bff7e8121/e10297d7-c978-485e-8078-c723e1ced8c4-mockup-gmy1uqs6u.webp"
+   }
+  ]
+ },
+ "medicina-de-urgenta-zero-dubii": {
+  "lang": "ro",
+  "loc": "ro-RO",
+  "title": "Medicină de Urgență: Zero Dubii",
+  "ups": [
+   {
+    "t": "Asistent personal 1:1",
+    "url": "https://medicina-de-urgenta-zero-dubii.impultienda.ar/checkout?p=a8abfb69-cbae-48cc-8365-848f1a2ebb3a",
+    "p": 59.9,
+    "c": 119.8,
+    "intro": "Un asistent AI privat pentru gărzile pe care le faci pe cont propriu: descrii cazul și primești în câteva secunde ordinea indicațiilor, dozele și semnele de alarmă, la orice oră din noapte.",
+    "img": "https://cdn.impultienda.ar/ebook-images/e47085d8-23f6-47f6-b498-aa1eaaff247c/a8abfb69-cbae-48cc-8365-848f1a2ebb3a-mockup-gmy4futka.webp"
+   },
+   {
+    "t": "Fișa Blindată™",
+    "url": "https://medicina-de-urgenta-zero-dubii.impultienda.ar/checkout?p=be88e6e3-19e0-45c4-8b3b-40c4619bceea",
+    "p": 39.9,
+    "c": 79.8,
+    "intro": "Note medicale gata scrise pentru prezentările care ajung cel mai des la plângere, plus texte de externare: ce spui și ce scrii, pentru ca fișa să arate ce ai făcut cu adevărat.",
+    "img": "https://cdn.impultienda.ar/ebook-images/e47085d8-23f6-47f6-b498-aa1eaaff247c/be88e6e3-19e0-45c4-8b3b-40c4619bceea-mockup-gmy4fthvr.webp"
+   },
+   {
+    "t": "Doze Pediatrice în Urgență™",
+    "url": "https://medicina-de-urgenta-zero-dubii.impultienda.ar/checkout?p=5f7201c7-b863-4d84-8be2-d7220df3d7d1",
+    "p": 20.9,
+    "c": 41.8,
+    "intro": "Protocoalele de adulți nu acoperă copiii. Acesta da: doze pe greutate, volume și ordinea în urgențele pediatrice, fără calcule în minte lângă pat.",
+    "img": "https://cdn.impultienda.ar/ebook-images/e47085d8-23f6-47f6-b498-aa1eaaff247c/5f7201c7-b863-4d84-8be2-d7220df3d7d1-mockup-gmy4ftrs2.webp"
+   },
+   {
+    "t": "Sistemul Vârf de Iarnă™",
+    "url": "https://medicina-de-urgenta-zero-dubii.impultienda.ar/checkout?p=2340c823-8725-4ee2-8639-f4dd1d3c3d0c",
+    "p": 59.9,
+    "c": 119.8,
+    "intro": "Cazurile care explodează din decembrie până în februarie, gata de urmat: infecții respiratorii, exacerbări, căderi și altele, pentru cele mai aglomerate luni ale anului.",
+    "img": "https://cdn.impultienda.ar/ebook-images/e47085d8-23f6-47f6-b498-aa1eaaff247c/2340c823-8725-4ee2-8639-f4dd1d3c3d0c-mockup-gmy4fspsa.webp"
+   }
+  ]
+ },
+ "hitna-medicina-bez-nagadanja": {
+  "lang": "hr",
+  "loc": "hr-HR",
+  "title": "Hitna medicina: Bez nagađanja",
+  "ups": [
+   {
+    "t": "Osobni asistent 1:1",
+    "url": "https://hitna-medicina-bez-nagadanja.impultienda.ar/checkout?p=84aabd6c-b0bd-4431-bd65-0cc3cba265fe",
+    "p": 59.9,
+    "c": 119.8,
+    "intro": "Privatni AI asistent za dežurstva u kojima si prepušten sebi: opišeš slučaj i za nekoliko sekundi dobiješ redoslijed naloga, doze i znakove upozorenja, u bilo koje doba noći.",
+    "img": "https://cdn.impultienda.ar/ebook-images/c3581b24-584d-4c23-908e-363ed78c6e30/84aabd6c-b0bd-4431-bd65-0cc3cba265fe-mockup-gmy4ibp4b.webp"
+   },
+   {
+    "t": "Neprobojni nalaz™",
+    "url": "https://hitna-medicina-bez-nagadanja.impultienda.ar/checkout?p=ca783146-2aa9-4889-8d8e-a32cf4ffac26",
+    "p": 39.9,
+    "c": 79.8,
+    "intro": "Gotove medicinske bilješke za dolaske koji najčešće završe pritužbom, plus tekstovi za otpust: što kažeš i što napišeš, da nalaz pokaže što si zaista napravio.",
+    "img": "https://cdn.impultienda.ar/ebook-images/c3581b24-584d-4c23-908e-363ed78c6e30/ca783146-2aa9-4889-8d8e-a32cf4ffac26-mockup-gmy4idxdl.webp"
+   },
+   {
+    "t": "Pedijatrijske doze na hitnoj™",
+    "url": "https://hitna-medicina-bez-nagadanja.impultienda.ar/checkout?p=d325dfcc-fce6-4480-bb8a-2efa128627a0",
+    "p": 20.9,
+    "c": 41.8,
+    "intro": "Protokoli za odrasle ne pokrivaju djecu. Ovaj pokriva: doze po masi, volumeni i redoslijed kod pedijatrijskih hitnih stanja, bez računanja napamet uz krevet.",
+    "img": "https://cdn.impultienda.ar/ebook-images/c3581b24-584d-4c23-908e-363ed78c6e30/d325dfcc-fce6-4480-bb8a-2efa128627a0-mockup-gmy4idhmv.webp"
+   },
+   {
+    "t": "Sustav za zimski val™",
+    "url": "https://hitna-medicina-bez-nagadanja.impultienda.ar/checkout?p=e75412aa-23e6-48ce-bd74-66f70e5bb496",
+    "p": 59.9,
+    "c": 119.8,
+    "intro": "Slučajevi koji eksplodiraju od prosinca do veljače, spremni za slijediti: respiratorne infekcije, egzacerbacije, padovi i drugo, za najprometnije mjesece u godini.",
+    "img": "https://cdn.impultienda.ar/ebook-images/c3581b24-584d-4c23-908e-363ed78c6e30/e75412aa-23e6-48ce-bd74-66f70e5bb496-mockup-gmy4idtxr.webp"
+   }
+  ]
+ },
+ "epeigousa-iatriki-xoris-eikasies": {
+  "lang": "el",
+  "loc": "el-GR",
+  "title": "Επείγουσα Ιατρική: Χωρίς Εικασίες",
+  "ups": [
+   {
+    "t": "Προσωπικός βοηθός 1:1",
+    "url": "https://epeigousa-iatriki-xoris-eikasies.impultienda.ar/checkout?p=33cb935a-ad8a-42b3-8e2a-f583e47df1cb",
+    "p": 59.9,
+    "c": 119.8,
+    "intro": "Ιδιωτικός βοηθός τεχνητής νοημοσύνης για τις εφημερίες που είσαι μόνος: περιγράφεις το περιστατικό και σε λίγα δευτερόλεπτα έχεις τη σειρά των οδηγιών, τις δόσεις και τα προειδοποιητικά σημεία, οποιαδήποτε ώρα της νύχτας.",
+    "img": "https://cdn.impultienda.ar/ebook-images/eddd6c81-a832-48e3-899b-c498b784e5f8/33cb935a-ad8a-42b3-8e2a-f583e47df1cb-mockup-gmy69zmiw.webp"
+   },
+   {
+    "t": "Θωρακισμένος φάκελος™",
+    "url": "https://epeigousa-iatriki-xoris-eikasies.impultienda.ar/checkout?p=10dec1b9-de64-475e-a281-de596c0e5ea4",
+    "p": 39.9,
+    "c": 79.8,
+    "intro": "Έτοιμες ιατρικές σημειώσεις για τις προσελεύσεις που καταλήγουν συχνότερα σε καταγγελία, μαζί με κείμενα για το εξιτήριο: τι λες και τι γράφεις, ώστε ο φάκελος να δείχνει αυτό που πραγματικά έκανες.",
+    "img": "https://cdn.impultienda.ar/ebook-images/eddd6c81-a832-48e3-899b-c498b784e5f8/10dec1b9-de64-475e-a281-de596c0e5ea4-mockup-gmy6a2u8n.webp"
+   },
+   {
+    "t": "Παιδιατρικές δόσεις στα ΤΕΠ™",
+    "url": "https://epeigousa-iatriki-xoris-eikasies.impultienda.ar/checkout?p=d590bc68-9650-4135-b714-a50991d5dff7",
+    "p": 20.9,
+    "c": 41.8,
+    "intro": "Τα πρωτόκολλα ενηλίκων δεν καλύπτουν παιδιά. Αυτό τα καλύπτει: δόσεις ανά βάρος, όγκοι και σειρά στα παιδιατρικά επείγοντα, χωρίς πράξεις με το μυαλό δίπλα στο κρεβάτι.",
+    "img": "https://cdn.impultienda.ar/ebook-images/eddd6c81-a832-48e3-899b-c498b784e5f8/d590bc68-9650-4135-b714-a50991d5dff7-mockup-gmy69zus4.webp"
+   },
+   {
+    "t": "Σύστημα χειμερινής αιχμής™",
+    "url": "https://epeigousa-iatriki-xoris-eikasies.impultienda.ar/checkout?p=f4c819d6-bd95-4b73-b54e-0a09ae91a2a3",
+    "p": 59.9,
+    "c": 119.8,
+    "intro": "Τα περιστατικά που εκτοξεύονται από τον Δεκέμβριο έως τον Φεβρουάριο, έτοιμα να τα ακολουθήσεις: λοιμώξεις του αναπνευστικού, παροξύνσεις, πτώσεις και άλλα, για τους πιο γεμάτους μήνες του χρόνου.",
+    "img": "https://cdn.impultienda.ar/ebook-images/eddd6c81-a832-48e3-899b-c498b784e5f8/f4c819d6-bd95-4b73-b54e-0a09ae91a2a3-mockup-gmy6a20yr.webp"
+   }
+  ]
+ },
+ "speshna-medicina-nula-predpolozheniya": {
+  "lang": "bg",
+  "loc": "bg-BG",
+  "title": "Спешна медицина: Нула предположения",
+  "ups": [
+   {
+    "t": "Персонален асистент 1-на-1",
+    "url": "https://speshna-medicina-nula-predpolozheniya.impultienda.ar/checkout?p=b7c08158-273e-470f-aa68-64f5ca2dc98b",
+    "p": 59.9,
+    "c": 119.8,
+    "intro": "@up_assistant",
+    "img": "https://cdn.impultienda.ar/ebook-images/a52b67bf-1b96-4c25-9499-0dee41e2bd83/b7c08158-273e-470f-aa68-64f5ca2dc98b-mockup-gmy1wowl0.webp"
+   },
+   {
+    "t": "Системата за безупречна документация™",
+    "url": "https://speshna-medicina-nula-predpolozheniya.impultienda.ar/checkout?p=67611a84-7dc4-4130-bf8a-0664a1381b53",
+    "p": 39.9,
+    "c": 79.8,
+    "intro": "@up_chart",
+    "img": "https://cdn.impultienda.ar/ebook-images/a52b67bf-1b96-4c25-9499-0dee41e2bd83/67611a84-7dc4-4130-bf8a-0664a1381b53-mockup-gmy1wriyw.webp"
+   },
+   {
+    "t": "Системата за спешни педиатрични дози™",
+    "url": "https://speshna-medicina-nula-predpolozheniya.impultienda.ar/checkout?p=8a28b124-e7d2-4312-b6f7-108a5fcc26c7",
+    "p": 20.9,
+    "c": 41.8,
+    "intro": "@up_pediatric",
+    "img": "https://cdn.impultienda.ar/ebook-images/a52b67bf-1b96-4c25-9499-0dee41e2bd83/8a28b124-e7d2-4312-b6f7-108a5fcc26c7-mockup-gmy1wp5vv.webp"
+   },
+   {
+    "t": "Системата за зимния пик™",
+    "url": "https://speshna-medicina-nula-predpolozheniya.impultienda.ar/checkout?p=33d316d3-f928-4246-aaad-5b7bdc6dc6be",
+    "p": 59.9,
+    "c": 119.8,
+    "intro": "@up_winter",
+    "img": "https://cdn.impultienda.ar/ebook-images/a52b67bf-1b96-4c25-9499-0dee41e2bd83/33d316d3-f928-4246-aaad-5b7bdc6dc6be-mockup-gmy1wrrxj.webp"
+   }
+  ]
+ },
+ "acil-tip-tahmine-yer-yok": {
+  "lang": "tr",
+  "loc": "tr-TR",
+  "title": "Acil Tıp: Tahmine Yer Yok",
+  "ups": [
+   {
+    "t": "Kişiye Özel Birebir Asistan",
+    "url": "https://acil-tip-tahmine-yer-yok.impultienda.ar/checkout?p=424354b6-8cb3-4a7a-ad1d-61c746d4276d",
+    "p": 59.9,
+    "c": 119.8,
+    "intro": "@up_assistant",
+    "img": "https://cdn.impultienda.ar/ebook-images/61d92cea-ad72-4e6e-918c-dee458ce1b04/424354b6-8cb3-4a7a-ad1d-61c746d4276d-mockup-gmy6apauh.webp"
+   },
+   {
+    "t": "Kurşun Geçirmez Dokümantasyon Sistemi™",
+    "url": "https://acil-tip-tahmine-yer-yok.impultienda.ar/checkout?p=300e54d4-3d0b-4db3-8837-cb1fa21bbca0",
+    "p": 39.9,
+    "c": 79.8,
+    "intro": "@up_chart",
+    "img": "https://cdn.impultienda.ar/ebook-images/61d92cea-ad72-4e6e-918c-dee458ce1b04/300e54d4-3d0b-4db3-8837-cb1fa21bbca0-mockup-gmy6armdo.webp"
+   },
+   {
+    "t": "Pediatrik Acil Doz Sistemi™",
+    "url": "https://acil-tip-tahmine-yer-yok.impultienda.ar/checkout?p=ce00db0e-37d4-42e9-8dc8-f3b97c845ab7",
+    "p": 20.9,
+    "c": 41.8,
+    "intro": "@up_pediatric",
+    "img": "https://cdn.impultienda.ar/ebook-images/61d92cea-ad72-4e6e-918c-dee458ce1b04/ce00db0e-37d4-42e9-8dc8-f3b97c845ab7-mockup-gmy6aqhyh.webp"
+   },
+   {
+    "t": "Kış Yoğunluğu Sistemi™",
+    "url": "https://acil-tip-tahmine-yer-yok.impultienda.ar/checkout?p=3773a8fa-0ae1-45d5-96fe-f75dd8e0de38",
+    "p": 59.9,
+    "c": 119.8,
+    "intro": "@up_winter",
+    "img": "https://cdn.impultienda.ar/ebook-images/61d92cea-ad72-4e6e-918c-dee458ce1b04/3773a8fa-0ae1-45d5-96fe-f75dd8e0de38-mockup-gmy6aqqr1.webp"
+   }
+  ]
+ },
+ "notfallmedizin-kein-ratselraten": {
+  "lang": "de",
+  "loc": "de-DE",
+  "title": "Notfallmedizin: Kein Rätselraten",
+  "ups": [
+   {
+    "t": "Persönlicher 1-zu-1-Assistent",
+    "url": "https://notfallmedizin-kein-ratselraten.impultienda.ar/checkout?p=f0ac25dc-67ca-4e39-ac21-5e00222b712e",
+    "p": 59.9,
+    "c": 119.8,
+    "intro": "@up_assistant",
+    "img": "https://cdn.impultienda.ar/ebook-images/3579cb41-b7a6-453c-9d0c-5053c67a19a5/f0ac25dc-67ca-4e39-ac21-5e00222b712e-mockup-gmy23ec6d.webp"
+   },
+   {
+    "t": "Das wasserdichte Dokumentations-System",
+    "url": "https://notfallmedizin-kein-ratselraten.impultienda.ar/checkout?p=608c0ecb-31e7-46ef-ac5f-4dfd5b2e43f6",
+    "p": 39.9,
+    "c": 79.8,
+    "intro": "@up_chart",
+    "img": "https://cdn.impultienda.ar/ebook-images/3579cb41-b7a6-453c-9d0c-5053c67a19a5/608c0ecb-31e7-46ef-ac5f-4dfd5b2e43f6-mockup-gmy23e8ov.webp"
+   },
+   {
+    "t": "Das Kinder-Notfalldosen-System",
+    "url": "https://notfallmedizin-kein-ratselraten.impultienda.ar/checkout?p=c2856cf7-e8ae-4a9c-a0a6-166ac34cb303",
+    "p": 20.9,
+    "c": 41.8,
+    "intro": "@up_pediatric",
+    "img": "https://cdn.impultienda.ar/ebook-images/3579cb41-b7a6-453c-9d0c-5053c67a19a5/c2856cf7-e8ae-4a9c-a0a6-166ac34cb303-mockup-gmy23e21j.webp"
+   },
+   {
+    "t": "Das Winter-Peak-System",
+    "url": "https://notfallmedizin-kein-ratselraten.impultienda.ar/checkout?p=c19c8fa5-7fa9-4de8-8a61-1ad224a6aa7f",
+    "p": 59.9,
+    "c": 119.8,
+    "intro": "@up_winter",
+    "img": "https://cdn.impultienda.ar/ebook-images/3579cb41-b7a6-453c-9d0c-5053c67a19a5/c19c8fa5-7fa9-4de8-8a61-1ad224a6aa7f-mockup-gmy23g4ih.webp"
+   }
+  ]
+ },
+ "urgentna-medicina-bez-dohadov": {
+  "lang": "sk",
+  "loc": "sk-SK",
+  "title": "Urgentná medicína: Bez dohadov",
+  "ups": [
+   {
+    "t": "Osobný asistent jeden na jedného",
+    "url": "https://urgentna-medicina-bez-dohadov.impultienda.ar/checkout?p=d26cb0f2-4604-46f2-9d83-0e7bd1194bbd",
+    "p": 59.9,
+    "c": 119.8,
+    "intro": "@up_assistant",
+    "img": "https://cdn.impultienda.ar/ebook-images/904c4ffe-0774-48e1-9c1a-f1eb8b6dcefa/d26cb0f2-4604-46f2-9d83-0e7bd1194bbd-mockup-gmy4g0rze.webp"
+   },
+   {
+    "t": "Nepriestreľný systém dokumentácie",
+    "url": "https://urgentna-medicina-bez-dohadov.impultienda.ar/checkout?p=d4642002-386b-4925-9a02-532412ad2ff0",
+    "p": 39.9,
+    "c": 79.8,
+    "intro": "@up_chart",
+    "img": "https://cdn.impultienda.ar/ebook-images/904c4ffe-0774-48e1-9c1a-f1eb8b6dcefa/d4642002-386b-4925-9a02-532412ad2ff0-mockup-gmy4g12ju.webp"
+   },
+   {
+    "t": "Systém urgentných detských dávok",
+    "url": "https://urgentna-medicina-bez-dohadov.impultienda.ar/checkout?p=75980d60-c941-47cd-a200-54c6e9a6e92b",
+    "p": 20.9,
+    "c": 41.8,
+    "intro": "@up_pediatric",
+    "img": "https://cdn.impultienda.ar/ebook-images/904c4ffe-0774-48e1-9c1a-f1eb8b6dcefa/75980d60-c941-47cd-a200-54c6e9a6e92b-mockup-gmy4fyni1.webp"
+   },
+   {
+    "t": "Systém zimnej špičky",
+    "url": "https://urgentna-medicina-bez-dohadov.impultienda.ar/checkout?p=12197575-e14a-41bd-8628-132bbb7fea3e",
+    "p": 59.9,
+    "c": 119.8,
+    "intro": "@up_winter",
+    "img": "https://cdn.impultienda.ar/ebook-images/904c4ffe-0774-48e1-9c1a-f1eb8b6dcefa/12197575-e14a-41bd-8628-132bbb7fea3e-mockup-gmy4fyiy3.webp"
+   }
+  ]
+ },
+ "nevidkladna-medytsyna-bez-zdogadok": {
+  "lang": "uk",
+  "loc": "uk-UA",
+  "title": "Невідкладна медицина: Без здогадок",
+  "ups": [
+   {
+    "t": "Персональний асистент один на один",
+    "url": "https://nevidkladna-medytsyna-bez-zdogadok.impultienda.ar/checkout?p=85653376-2dad-4008-b93a-77e4740cc523",
+    "p": 59.9,
+    "c": 119.8,
+    "intro": "@up_assistant",
+    "img": "https://cdn.impultienda.ar/ebook-images/f8f53afb-ee28-47da-8fe3-0f07bd0e2924/85653376-2dad-4008-b93a-77e4740cc523-mockup-gmy4xckfv.webp"
+   },
+   {
+    "t": "Куленепробивна система документації",
+    "url": "https://nevidkladna-medytsyna-bez-zdogadok.impultienda.ar/checkout?p=d41a1744-f89e-4a2c-aba2-3f1c04956f41",
+    "p": 39.9,
+    "c": 79.8,
+    "intro": "@up_chart",
+    "img": "https://cdn.impultienda.ar/ebook-images/f8f53afb-ee28-47da-8fe3-0f07bd0e2924/d41a1744-f89e-4a2c-aba2-3f1c04956f41-mockup-gmy4xfnb1.webp"
+   },
+   {
+    "t": "Система ургентних дитячих доз",
+    "url": "https://nevidkladna-medytsyna-bez-zdogadok.impultienda.ar/checkout?p=fa9cbb86-69c5-4c66-b0f8-b3c03521cf61",
+    "p": 20.9,
+    "c": 41.8,
+    "intro": "@up_pediatric",
+    "img": "https://cdn.impultienda.ar/ebook-images/f8f53afb-ee28-47da-8fe3-0f07bd0e2924/fa9cbb86-69c5-4c66-b0f8-b3c03521cf61-mockup-gmy4xcfwr.webp"
+   },
+   {
+    "t": "Система зимового піку навантаження",
+    "url": "https://nevidkladna-medytsyna-bez-zdogadok.impultienda.ar/checkout?p=236d6704-b364-4d4a-afe3-302c3a4c1c42",
+    "p": 59.9,
+    "c": 119.8,
+    "intro": "@up_winter",
+    "img": "https://cdn.impultienda.ar/ebook-images/f8f53afb-ee28-47da-8fe3-0f07bd0e2924/236d6704-b364-4d4a-afe3-302c3a4c1c42-mockup-gmy4xefzj.webp"
+   }
+  ]
+ }
+}

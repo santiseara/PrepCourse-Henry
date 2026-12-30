@@ -1,0 +1,581 @@
+1	Nöbet rehberin
+2	Semptom, tanı veya ilaç
+3	Sonuç yok. Başka bir kelime dene veya branş listesini aç.
+4	Temizle
+5	Ana sayfa
+6	Protokoller
+7	Araçlar
+8	Kayıtlı
+9	Diğer
+10	Geri
+11	Dakikalar önemli
+12	Koşarken açtıkların
+13	4 ciltte 180 protokol
+14	Son açılanlar
+15	5 bonusun
+16	Bekletilemeyenler
+17	Kardiyoloji, göğüs hastalıkları, şok ve resüsitasyon
+18	Acil dahiliye
+19	Elektrolit, endokrin, böbrek, enfeksiyon ve GİS
+20	Nöroloji ve toksikoloji
+21	Nöroloji, acil psikiyatri ve zehirlenmeler
+22	Travma, cerrahi ve obstetrik
+23	Travma, akut batın ve kadın doğum
+24	Cilt
+25	Protokol
+26	{n} protokol
+27	Tümü
+28	Kardiyoloji
+29	Göğüs hastalıkları
+30	Şok ve resüsitasyon
+31	Elektrolitler
+32	Endokrinoloji
+33	Nefroloji ve üroloji
+34	Enfeksiyon hastalıkları
+35	Gastroenteroloji
+36	Nöroloji
+37	Acil psikiyatri
+38	Toksikoloji
+39	Travma
+40	Acil cerrahi
+41	Kadın hastalıkları ve doğum
+42	Aciliyet
+43	ÇOK YÜKSEK
+44	YÜKSEK
+45	ORTA
+46	Önce iste
+47	Bu sırayla ver
+48	Püf noktası
+49	Dikkat
+50	Ara veya sevk et
+51	Odadan çıkmadan önce
+52	EKG uyarır
+53	Diğer adları
+54	Verdiğin saati kaydetmek için numaraya dokun
+55	Saatleri sıfırla
+56	Orderı kopyala
+57	Kopyalandı
+58	Kaydet
+59	Yazdır veya PDF olarak kaydet
+60	ml/sa hesapla
+61	Bu protokoldeki ilaçlar
+62	Sonraki
+63	Önceki
+64	Erişkin dozlarıdır. Dozu, hastanın kilosunu ve hastanenin protokolünü kontrol et.
+65	Cep Dozları
+66	150 ilaç: doz, dilüsyon ve hız
+67	40 Acil Skoru
+68	Yanıtlara dokun, sonucu al
+69	30 Hazır Order
+70	Taburculuk notlarıyla, kopyalamaya hazır
+71	Eve gönderemeyeceğin 25 tablo
+72	Hafif görünürler ama değiller
+73	İnfüzyon hızı hesaplayıcı
+74	Kilo ve dozu gir, ml/sa olarak al
+75	Resüsitasyon
+76	Kardiyovasküler
+77	Hava yolu ve sedasyon
+78	Ağrı
+79	Nöroloji ve psikiyatri
+80	Solunum
+81	Antimikrobiyaller
+82	Endokrin, elektrolit ve sıvılar
+83	Sindirim
+84	Antidotlar
+85	Koagülasyon ve kanama
+86	Obstetrik
+87	Doz
+88	Dilüsyon
+89	Hız
+90	Maksimum
+91	Farmasötik form
+92	Endikasyon
+93	Dikkat
+94	Toplam
+95	puan
+96	Sonucu görmek için tüm maddeleri yanıtla
+97	{a}/{b} yanıtlandı
+98	Sonuç
+99	Order
+100	Taburculuk notu
+101	Kopyala
+102	İmzalamadan önce boşlukları (___) doldur.
+103	Protokole git
+104	Şuna benzer
+105	Şu olabilir
+106	Ne sormalı
+107	Ne istemeli
+108	Taburculuğu imzalamadan önce
+109	İlaç
+110	Hastanın kilosu (kg)
+111	Torbadaki ilaç miktarı
+112	Toplam hacim (ml)
+113	Pompayı şuna ayarla
+114	ml/sa
+115	Olağan aralık
+116	Doz olağan aralığın dışında. Pompayı başlatmadan önce kontrol et.
+117	Konsantrasyon
+118	Bu hasta için hızlı tablo
+119	Bu doz kiloya bağlı değildir.
+120	Standart dilüsyon
+121	Kilo, doz, miktar ve hacmi gir.
+122	mcg/kg/dk
+123	mcg/dk
+124	mg/kg/sa
+125	mg/sa
+126	mcg/kg/sa
+127	ünite/sa
+128	ünite/kg/sa
+129	ünite/dk
+130	g/sa
+131	mg/dk
+132	mg
+133	ünite
+134	g
+135	Henüz kayıt yok. Herhangi bir protokolde yıldıza dokun, burada tek dokunuş uzağında olsun.
+136	Kayıtlı protokollerin
+137	Rehberine ekler
+138	Erişkin protokollerinin kapsamadıkları için
+139	Satın al
+140	Tek ödeme. E-postana gelir.
+141	Zaten aldın mı? Ödeme yaptığın e-posta adresine bak.
+142	Kapat
+143	Yazı boyutu
+144	Gece modu
+145	Rehberin PDF olarak
+146	Yazdırmak veya çevrimdışı kullanmak için
+147	180 protokol, her sayfada bir tane
+148	Birine dokun, önizlemeyi bekle ve “PDF olarak kaydet”i veya yazıcını seç.
+149	Sayfalar hazırlanıyor…
+150	Yardım
+151	Nöbette nasıl kullanırım?
+152	Arama kutusuna semptomu, tanıyı veya ilacı yaz. Protokol, order yazılmış hâlde açılır: önce ne istenecek, ne hangi sırayla verilecek, sık yapılan hatalar ve ne zaman aranacak.
+153	Telefonuma nasıl kaydederim?
+154	iPhone: bu sayfayı Safari'de aç, paylaş düğmesine dokun ve “Ana Ekrana Ekle”yi seç. Android: Chrome'da aç, üç noktaya dokun ve “Ana ekrana ekle”yi seç.
+155	İnternet olmadan çalışır mı?
+156	Bağlantı yokken elinde olması için Diğer bölümündeki PDF'leri telefonuna kaydet.
+157	Çocukları kapsıyor mu?
+158	Hayır. Tüm dozlar erişkinler içindir.
+159	Bana kargo gelecek mi?
+160	Hayır. %100 dijital bir üründür: her şey burada, üyelik girişi ve aylık ücret yok.
+161	Hastanem farklı uyguluyor. Hangisine uyayım?
+162	Hastanenin protokolü her zaman önceliklidir. Bu rehber uluslararası önerileri izler ve gerisini düzenler.
+163	Satın alma işlemimle ilgili yardıma ihtiyacım var
+164	Satın alma sonrası gelen e-postayı yanıtla, sana yardımcı olalım.
+165	Kullanmadan önce
+166	Hekimler ve yetkili sağlık profesyonelleri için hızlı başvuru rehberidir. Klinik muhakemenin, uzman görüşünün, resmî ürün bilgisinin (KÜB) veya kurum protokollerinin yerini tutmaz. Order vermeden önce her doz, dilüsyon ve hızı hastanın kilosu, yaşı, böbrek ve karaciğer fonksiyonu, alerjileri, gebelik durumu ve ilaç etkileşimlerine göre kontrol edin.
+167	İçindekiler
+168	Tek başına tuttuğun nöbetler için özel yapay zekâ asistanı: vakayı anlat; order sırasını, dozları ve alarm bulgularını gecenin her saatinde saniyeler içinde al.
+169	En sık mahkemeye taşınan şikâyetler için hazır acil notları ve taburculuk metinleri: dosyanın seni koruması için ne söyleyeceğin ve ne yazacağın.
+170	Erişkin kartları çocukları kapsamaz. Bu kapsar: pediatrik aciller için kiloya göre dozlar, hacimler ve izlenecek sıra, hasta başında hesap yapmadan.
+171	Aralıktan şubata artan vakalar, uygulamaya hazır: solunum yolu enfeksiyonları, alevlenmeler, düşmeler ve daha fazlası, yılın en yoğun ayları için.
+172	Adrenalin
+173	Epinefrin
+174	1 mg/1 ml (1 mg/ml) ampul
+175	Kardiyak arrest, anafilaksi, şok
+176	Kardiyak arrest: 3-5 dk'da bir 1 mg IV
+177	Anafilaksi: 0,5 mg IM, uyluk orta-dış yüzüne, 5 dk'da bir tekrarla
+178	Şok veya dirençli anafilaksi: 0,05-1 mcg/kg/dk IV infüzyon
+179	İnfüzyon: %5 dekstroz içinde 4 mg, son hacim 250 ml (16 mcg/ml)
+180	0,05-1 mcg/kg/dk
+181	Etkiye göre titre et
+182	Nabzı olan anafilakside ilk doz IM'dir. Nabzı olan hastaya 1 mg IV puşe öldürebilir.
+183	Noradrenalin
+184	Norepinefrin
+185	4 mg/4 ml (1 mg/ml) ampul
+186	Septik şok, vazodilatör ve kardiyojenik şok
+187	0,05-0,1 mcg/kg/dk IV başla
+188	OAB ≥ 65 mmHg olana dek 2-5 dk'da bir titre et
+189	İnfüzyon: %5 dekstroz içinde 8 mg, son hacim 250 ml (32 mcg/ml)
+190	Etikette baz mı tartarat mı yazdığına bak: 2 mg tartarat = 1 mg baz. İyi bir periferik venden başlanabilir, ekstravazasyonu izle.
+191	Vazopressin
+192	Arjipressin
+193	20 ünite/1 ml ampul
+194	Noradrenalinle kontrol edilemeyen septik şok
+195	Noradrenalin 0,25-0,5 mcg/kg/dk'ya ulaşınca 0,03 ünite/dk IV ekle
+196	İnfüzyon: %0,9 NaCl içinde 20 ünite, son hacim 100 ml (0,2 ünite/ml)
+197	0,01-0,04 ünite/dk, sabit doz
+198	0,04 ünite/dk
+199	Kiloya göre verilmez. Daha yüksek dozlar koroner, dijital ve mezenterik iskemi yapar.
+200	Dopamin
+201	200 mg/5 ml (40 mg/ml) ampul
+202	Hipotansiyonlu bradikardi; ikinci basamak vazopressör
+203	Bradikardi veya şok: 5-20 mcg/kg/dk IV, titre et
+204	İnfüzyon: %5 dekstroz içinde 400 mg, son hacim 250 ml (1,6 mg/ml)
+205	5-20 mcg/kg/dk
+206	20 mcg/kg/dk
+207	Noradrenalinden daha aritmojenik. Düşük dozda böbreği korumaz.
+208	Dobutamin
+209	250 mg/20 ml (12,5 mg/ml) flakon
+210	Kardiyojenik şok, düşük kalp debisi
+211	2-5 mcg/kg/dk IV başla, 10 dk'da bir titre et
+212	İnfüzyon: %5 dekstroz içinde 250 mg, son hacim 250 ml (1 mg/ml)
+213	2-20 mcg/kg/dk
+214	Vazodilatasyon yapar: sistolik < 90 mmHg ise önce noradrenalin başla. Taşikardi ve aritmi.
+215	Milrinon
+216	10 mg/10 ml (1 mg/ml) ampul
+217	Düşük kalp debisi, özellikle beta bloker kullananlarda
+218	0,375-0,75 mcg/kg/dk IV, genelde yükleme dozu olmadan
+219	Ağır böbrek yetmezliği: 0,2 mcg/kg/dk başla
+220	İnfüzyon: 20 mg (20 ml) + 80 ml %5 dekstroz, son hacim 100 ml (0,2 mg/ml)
+221	0,375-0,75 mcg/kg/dk
+222	0,75 mcg/kg/dk
+223	Hipotansiyon ve aritmi. Böbrek yetmezliğinde birikir, etkisi saatlerce sürer.
+224	Levosimendan
+225	12,5 mg/5 ml (2,5 mg/ml) flakon
+226	Düşük debili akut dekompanse kalp yetmezliği
+227	0,1 mcg/kg/dk IV, 24 saat
+228	Hipotansiyon varsa: 0,05 mcg/kg/dk
+229	İnfüzyon: %5 dekstroz içinde 12,5 mg, son hacim 250 ml (50 mcg/ml)
+230	0,05-0,2 mcg/kg/dk
+231	0,2 mcg/kg/dk, 24 saat
+232	Ağır hipotansiyonda veya KrKl < 30 ml/dk ise kaçın. Acilde yükleme dozu verme. Etkisi günlerce sürer.
+233	İzoproterenol
+234	İzoprenalin
+235	0,2 mg/1 ml ampul
+236	Atropine dirençli bradikardi veya AV blok; pause bağımlı torsades
+237	2-10 mcg/dk IV, kalp hızına göre titre et
+238	İnfüzyon: %5 dekstroz içinde 1 mg, son hacim 250 ml (4 mcg/ml)
+239	2-10 mcg/dk
+240	10 mcg/dk (uzman kullanımında 20 mcg/dk'ya kadar)
+241	Miyokardın oksijen ihtiyacını artırır: akut iskemide kaçın. Konjenital uzun QT'de kontrendike.
+242	Fenilefrin
+243	10 mg/1 ml ampul
+244	Anesteziye veya vazodilatasyona bağlı hipotansiyon, noradrenaline köprü
+245	Bolus: 2-5 dk'da bir 50-200 mcg IV
+246	İnfüzyon: 10-200 mcg/dk IV
+247	%0,9 NaCl içinde 10 mg, son hacim 100 ml (100 mcg/ml), bolus veya infüzyon için
+248	Bolus 20-30 sn'de. İnfüzyon 10-200 mcg/dk
+249	200 mcg/dk
+250	Ampul, bolus dozunun 100 katıdır: asla dilüe etmeden verme. Refleks bradikardi.
+251	Atropin
+252	1 mg/1 ml ampul (0,5 mg/1 ml de var)
+253	Semptomatik bradikardi, organofosfat zehirlenmesi
+254	Bradikardi: 3-5 dk'da bir 1 mg IV
+255	Organofosfat: 1-3 mg IV, akciğerler temizlenene dek dozu 5 dk'da bir ikiye katla
+256	Dilüe etmeden
+257	Hızlı IV puşe
+258	Bradikardide 3 mg; organofosfatta üst sınır yok
+259	İnfranodal blokta ve kalp naklinde işe yaramaz: pacing'e geç. < 0,5 mg dozlar kalbi daha da yavaşlatabilir.
+260	Sodyum bikarbonat
+261	%8,4 50 ml (50 mEq, 1 mEq/ml) flakon
+262	Geniş QRS'li trisiklik zehirlenmesi, asidozlu hiperkalemi, ağır metabolik asidoz
+263	Trisiklik zehirlenmesi: 1-2 mEq/kg IV bolus, QRS < 100 ms veya pH 7,50-7,55 olana dek tekrarla
+264	Akut böbrek hasarı + pH ≤ 7,20: 30 dk'da 60-125 mEq IV, kan gazına göre tekrarla
+265	Bolus: dilüe etmeden. Asidozda: enjeksiyonluk suyla 1:1 dilüe et (%4,2). İnfüzyon: 150 mEq (150 ml) + 850 ml %5 dekstroz, son hacim 1 litre (150 mEq/L)
+266	Bolus 1-5 dk'da. İnfüzyon 150-250 ml/sa
+267	pH 7,55'te kes
+268	Hipokalemi, hipokalsemi, sodyum yükü. Kalsiyum veya katekolaminlerle asla aynı hattan verme. Yeterli ventilasyon gerekir.
+269	Amiodaron
+270	150 mg/3 ml (50 mg/ml) ampul
+271	VF veya nabızsız VT, stabil VT, kalp yetmezliğinde atriyal fibrilasyon
+272	Kardiyak arrest: 3. şoktan sonra 300 mg IV puşe, 5. şoktan sonra 150 mg
+273	Stabil aritmi: 10 dk'da 150 mg IV, tekrarlanabilir; sonra 6 saat 1 mg/dk, ardından 18 saat 0,5 mg/dk
+274	Yükleme: 100 ml %5 dekstroz içinde 150 mg. İnfüzyon: %5 dekstroz içinde 900 mg, son hacim 500 ml (1,8 mg/ml)
+275	Yükleme en az 10 dk'da. Sonra 1 mg/dk, ardından 0,5 mg/dk
+276	24 saatte 2,2 g
+277	Yalnızca %5 dekstrozla. Preeksite atriyal fibrilasyonda ve torsades'da kontrendike. Hızlı verilirse hipotansiyon. Flebit: uzun sürecekse santral yol.
+278	Adenozin
+279	6 mg/2 ml (3 mg/ml) flakon
+280	Düzenli dar QRS'li supraventriküler taşikardi
+281	6 mg IV hızlı puşe
+282	1-2 dk'da yanıt yoksa: 12 mg, bir kez daha 12 mg verilebilir
+283	Dilüe etmeden, hemen ardından 20 ml %0,9 NaCl ile yıka
+284	Geniş proksimal venden 1-2 sn'de puşe
+285	Doz başına 12 mg (bazı kılavuzlarda 18 mg)
+286	Ağır astımda ve düzensiz geniş QRS'li taşikardide kontrendike. Dipiridamol, karbamazepin, kalp nakli veya santral yol varsa 3 mg ile başla.
+287	Lidokain
+288	Lignokain
+289	%2 (20 mg/ml) ampul, prezervansız
+290	VF veya nabızsız VT, stabil ventriküler taşikardi, lokal anestezi
+291	Kardiyak arrest: 1-1,5 mg/kg IV, sonra 5-10 dk'da bir 0,5-0,75 mg/kg
+292	Stabil VT: 2-3 dk'da 1-1,5 mg/kg IV, sonra 1-4 mg/dk
+293	Lokal: sade en fazla 4,5 mg/kg, adrenalinli 7 mg/kg
+294	Bolus: dilüe etmeden. İnfüzyon: %5 dekstroz içinde 1 g, son hacim 250 ml (4 mg/ml)
+295	1-4 mg/dk
+296	Toplam bolus 3 mg/kg IV; lokal sade 300 mg, adrenalinli 500 mg
+297	Adrenalinli formu asla IV verme. Ağız çevresinde karıncalanma, uykuya eğilim veya nöbet → kes: toksisite.
+298	Prokainamid
+299	1 g/10 ml (100 mg/ml) flakon
+300	Stabil monomorfik VT, preeksite atriyal fibrilasyon
+301	10-17 mg/kg IV, 20-50 mg/dk hızla
+302	Sonra 1-4 mg/dk
+303	%0,9 NaCl içinde 1 g, son hacim 100 ml (10 mg/ml)
+304	20-50 mg/dk (2-5 ml/dk)
+305	17 mg/kg
+306	QRS > %50 genişlerse, hipotansiyon olursa veya aritmi sonlanırsa kes. Uzun QT'de ve kalp yetmezliğinde kaçın.
+307	Digoksin
+308	0,5 mg/2 ml (0,25 mg/ml) ampul
+309	Kalp yetmezliği veya düşük tansiyonla birlikte hızlı yanıtlı atriyal fibrilasyon
+310	0,5 mg IV, sonra 6 saatte bir 0,25 mg IV
+311	Yaşlı veya böbrek yetmezliği: dozu yarıya indir
+312	50 ml %0,9 NaCl içinde 0,5 mg
+313	15-30 dk'da
+314	24 saatte 1,5 mg
+315	Önce K⁺ ve Mg²⁺'u düzelt. Etkisi saatler sonra başlar. Preeksite atriyal fibrilasyonda kontrendike.
+316	Metoprolol
+317	5 mg/5 ml (1 mg/ml) ampul
+318	Atriyal fibrilasyon veya flutter, supraventriküler taşikardi
+319	2 dk'da 2,5-5 mg IV, 5 dk'da bir tekrarla
+320	Her 5 mg 2-5 dk'da
+321	15 mg IV
+322	Dekompanse kalp yetmezliği, astım, AV blok, şok veya preeksite atriyal fibrilasyonda kaçın. IV verapamil veya diltiazemle birlikte verme.
+323	Esmolol
+324	100 mg/10 ml (10 mg/ml) flakon; 2500 mg/250 ml torba
+325	Aort diseksiyonu, supraventriküler taşikardi, hipertansif acil
+326	Yükleme: 1 dk'da 500 mcg/kg IV
+327	Sonra 50 mcg/kg/dk, 4-5 dk'da bir 50 artır
+328	İnfüzyon: 250 ml'de 2500 mg, kullanıma hazır torba (10 mg/ml)
+329	50-300 mcg/kg/dk
+330	Hız kontrolünde 200 mcg/kg/dk, hipertansiyonda 300 mcg/kg/dk
+331	Diseksiyonda her vazodilatörden önce ver. Hipotansiyon kesildikten 10-30 dk sonra düzelir. Yoksa labetalol kullan.
+332	Propranolol
+333	1 mg/1 ml ampul; 40 mg tablet
+334	Tiroid fırtınası, tirotoksik taşikardi
+335	Tiroid fırtınası: 4-6 saatte bir 60-80 mg PO
+336	Oral yol mümkün değilse: 0,5-1 mg yavaş IV, gerekirse 5 dk'da bir tekrarla
+337	IV en fazla 1 mg/dk hızla
+338	IV başlangıçta 3 mg, EKG monitörizasyonuyla
+339	Astımda kontrendike. Düşük debili kalp yetmezliğinde bunun yerine YBÜ'de esmolol kullan.
+340	Diltiazem
+341	25 mg/5 ml (5 mg/ml) flakon
+342	2 dk'da 0,25 mg/kg IV
+343	Gerekirse 15 dk sonra: 2 dk'da 0,35 mg/kg IV
+344	Sonra 5-15 mg/sa
+345	Bolus: dilüe etmeden. İnfüzyon: 125 mg (25 ml) + 100 ml %5 dekstroz, son hacim 125 ml (1 mg/ml)
+346	5-15 mg/sa
+347	15 mg/sa, en fazla 24 saat
+348	Düşük ejeksiyon fraksiyonu, preeksite AF ve geniş QRS'li taşikardide kontrendike. IV formu yoksa verapamil veya metoprolol kullan.
+349	Verapamil
+350	5 mg/2 ml (2,5 mg/ml) ampul
+351	Supraventriküler taşikardi, kalp yetmezliği olmayan atriyal fibrilasyon
+352	2 dk'da 2,5-5 mg IV
+353	15-30 dk sonra 5-10 mg tekrarla
+354	2 dk'da; yaşlıda 3 dk'da
+355	20 mg
+356	Geniş QRS'li taşikardi, düşük ejeksiyon fraksiyonu, preeksite AF'de veya IV beta blokerden sonra asla verme: kardiyak arrest.
+357	Nitrogliserin
+358	Gliseril trinitrat
+359	50 mg/10 ml (5 mg/ml) ampul; 0,4 mg dilaltı
+360	Akut akciğer ödemi, iskemik göğüs ağrısı, hipertansif acil
+361	Dilaltı: 5 dk'da bir 0,4 mg, en fazla 3 doz
+362	IV: 10 mcg/dk başla, 5 dk'da bir 5-20 mcg/dk artır
+363	İnfüzyon: %5 dekstroz içinde 50 mg, son hacim 250 ml (200 mcg/ml)
+364	5-200 mcg/dk
+365	Sağ ventrikül infarktüsü, sistolik < 90 mmHg, ağır aort darlığı, son 24 saatte sildenafil veya 48 saatte tadalafil kullanımında kontrendike.
+366	Sodyum nitroprussid
+367	50 mg/2 ml flakon
+368	Başka seçenek yoksa hipertansif acil
+369	0,3 mcg/kg/dk IV başla, 5 dk'da bir 0,5 mcg/kg/dk artır
+370	İnfüzyon: %5 dekstroz içinde 50 mg, son hacim 250 ml (200 mcg/ml), ışıktan koru
+371	0,3-5 mcg/kg/dk
+372	10 mcg/kg/dk, en fazla 10 dk
+373	Işıktan koru. Yüksek dozda, böbrek veya karaciğer yetmezliğinde siyanür toksisitesi. Kafa içi basınç artışı, koroner iskemi ve gebelikte kaçın.
+374	Labetalol
+375	100 mg/20 ml (5 mg/ml) ampul
+376	Hipertansif acil, inme, preeklampsi, aort diseksiyonu
+377	2 dk'da 10-20 mg IV, sonra 10 dk'da bir 20-80 mg
+378	Veya infüzyon 2 mg/dk, 0,5-8 mg/dk arasında titre et
+379	Bolus: dilüe etmeden. İnfüzyon: 200 mg (40 ml) + 160 ml %5 dekstroz, son hacim 200 ml (1 mg/ml)
+380	0,5-8 mg/dk
+381	Kümülatif 300 mg
+382	Astım, AV blok, bradikardi, akut kalp yetmezliği ve kokain toksisitesinde kontrendike. Yoksa urapidil veya nikardipin kullan.
+383	Nikardipin
+384	25 mg/10 ml (2,5 mg/ml) ampul
+385	Hipertansif acil, inme, preeklampsi
+386	5 mg/sa IV başla, 5-15 dk'da bir 2,5 mg/sa artır
+387	İnfüzyon: %5 dekstroz içinde 25 mg, son hacim 250 ml (0,1 mg/ml)
+388	3-15 mg/sa
+389	15 mg/sa
+390	Ağır aort darlığında kontrendike. Refleks taşikardi: diseksiyonda önce beta bloker ver. Flebit.
+391	Urapidil
+392	50 mg/10 ml (5 mg/ml) ampul
+393	Hipertansif acil, inme
+394	20 sn'de 12,5-25 mg IV, gerekirse 5 dk sonra tekrarla
+395	Sonra idame 9 mg/sa (aralık 5-40 mg/sa)
+396	Bolus: dilüe etmeden. İnfüzyon: 100 mg (20 ml) + 30 ml %0,9 NaCl, son hacim 50 ml (2 mg/ml)
+397	5-40 mg/sa
+398	Konsantrasyon en fazla 4 mg/ml
+399	Boluslar arasında 5 dk bekle: geç hipotansiyon. Aort istmus darlığında kontrendike. Her yerde bulunmaz: labetalol kullan.
+400	Hidralazin
+401	20 mg/1 ml ampul
+402	Gebelikte ağır hipertansiyon
+403	2 dk'da 5 mg IV, sonra 20 dk'da bir 5-10 mg
+404	%0,9 NaCl içinde 20 mg, son hacim 20 ml (1 mg/ml)
+405	En az 2 dk'da
+406	20 mg, sonra ilacı değiştir
+407	Öngörülemeyen ve gecikmiş hipotansiyon. Refleks taşikardi: koroner hastalıkta ve aort diseksiyonunda kaçın.
+408	Fentolamin
+409	5 mg toz flakon veya 10 mg/1 ml ampul
+410	Feokromositoma krizi, kokain hipertansiyonu, vazopressör ekstravazasyonu
+411	Kriz: 1-5 mg IV, 5-15 dk'da bir tekrarla
+412	Ekstravazasyon: 12 saat içinde bölgeye 5-10 mg enjekte et
+413	Kriz: %0,9 NaCl ile 1 mg/ml'ye dilüe et. Ekstravazasyon: 10 ml %0,9 NaCl içinde 5-10 mg
+414	1 dk'da IV bolus
+415	Doz başına 15 mg
+416	Taşikardi ve hipotansiyon. Feokromositomada alfa blokajdan önce asla beta bloker verme.
+417	Kaptopril
+418	25 mg tablet
+419	Organ hasarı olmayan ciddi kan basıncı yüksekliği
+420	25 mg PO, gerekirse 1-2 saat sonra tekrarla
+421	Oral
+422	İlk saatlerde 50 mg
+423	Gebelik, geçirilmiş anjiyoödem ve bilateral renal arter darlığında kontrendike. Acilde normal kan basıncını hedefleme.
+424	Amlodipin
+425	5 mg tablet; 10 mg tablet
+426	Organ hasarı olmayan ciddi kan basıncı yüksekliği, tedaviye başlama veya yeniden başlama
+427	Günde bir kez 5 mg PO; kırılgan yaşlıda 2,5 mg
+428	10 mg/gün
+429	Etkisi saatler içinde yavaş başlar: hızlı etki bekleyerek acilde tekrarlama. Ayak bileği ödemi.
+430	Furosemid
+431	20 mg/2 ml (10 mg/ml) ampul
+432	Akut akciğer ödemi, volüm yüklenmesi
+433	Diüretik kullanmıyorsa: 20-40 mg IV
+434	Oral loop diüretik kullanıyorsa: aynı günlük toplam doz IV veya 2,5 katına kadar
+435	Yanıt yetersizse: dozu ikiye katla veya 5-40 mg/sa
+436	Bolus: dilüe etmeden. İnfüzyon: 200 mg (20 ml) + 180 ml %0,9 NaCl, son hacim 200 ml (1 mg/ml)
+437	Yüksek dozlarda IV en fazla 4 mg/dk; infüzyon 5-40 mg/sa
+438	600 mg/gün
+439	Hızlı yüksek doz → ototoksisite. Hipertansif akciğer ödeminde önce nitrat ver. K⁺ ve Mg²⁺ kontrol et.
+440	Ketamin
+441	500 mg/10 ml (50 mg/ml) flakon
+442	Şokta veya astımda entübasyon, işlemsel sedasyon, analjezi, ağır ajitasyon
+443	Entübasyon: 1-2 mg/kg IV; şokta 0,5-1 mg/kg
+444	İşlemsel sedasyon: 1 mg/kg IV, sonra 0,25-0,5 mg/kg
+445	Analjezi: 10-15 dk'da 0,1-0,3 mg/kg IV
+446	Ajitasyon: 4 mg/kg IM
+447	Bolus: %0,9 NaCl ile 10 mg/ml'ye dilüe et. İnfüzyon: %0,9 NaCl içinde 500 mg, son hacim 250 ml (2 mg/ml)
+448	Sedasyon bolusu 1 dk'da; analjezi 10-15 dk'da; infüzyon 0,1-2 mg/kg/sa
+449	IM 5 mg/kg
+450	Flakonu kontrol et: 10, 50 ve 100 mg/ml formları var. Hızlı puşe → apne. Laringospazm, derlenme reaksiyonları, kusma.
+451	Etomidat
+452	20 mg/10 ml (2 mg/ml) ampul
+453	Anstabil hastada entübasyon
+454	Entübasyon: 0,3 mg/kg IV
+455	Şok: 0,15-0,2 mg/kg IV
+456	30-60 sn'de
+457	Yalnızca tek doz: adrenal supresyon. Miyoklonus. Analjezik etkisi yok. Yoksa ketamin kullan.
+458	Propofol
+459	200 mg/20 ml (10 mg/ml) ampul; 1000 mg/100 ml flakon
+460	İşlemsel sedasyon, entübasyon sonrası sedasyon, refrakter status epileptikus
+461	İşlemsel sedasyon: 0,5-1 mg/kg IV, sonra 1-3 dk'da bir 0,25-0,5 mg/kg
+462	Stabilse entübasyon: 1,5-2 mg/kg IV
+463	Ventilatörde: 0,3-4 mg/kg/sa
+464	İnfüzyon: 100 ml'de 1000 mg, dilüe edilmemiş %1 emülsiyon (10 mg/ml)
+465	0,3-4 mg/kg/sa
+466	Uzun süreli infüzyonda 4 mg/kg/sa
+467	Hipotansiyon ve apne: yaşlıda veya şokta dozu yarıya indir. Analjezik etkisi yok. Açılmış flakonu 12 saat sonra at.
+468	Midazolam
+469	15 mg/3 ml (5 mg/ml) ampul; 5 mg/5 ml (1 mg/ml) ampul
+470	Status epileptikus, sedasyon, ajitasyon
+471	Damar yolu yokken nöbet: 10 mg IM (> 40 kg)
+472	İşlemsel sedasyon: 2-3 dk'da bir 1-2 mg IV
+473	Ventilatörde: 0,02-0,1 mg/kg/sa
+474	Bolus: 1 mg/ml'ye dilüe et. İnfüzyon: %0,9 NaCl içinde 50 mg, son hacim 50 ml (1 mg/ml)
+475	Bolus 2 dk'da; infüzyon 0,02-0,1 mg/kg/sa
+476	Sedasyonda toplam yaklaşık 5 mg; > 60 yaşta 2,5-3,5 mg
+477	Birbirine benzeyen iki konsantrasyonu var: 1 ve 5 mg/ml. Solunum depresyonu, opioidle artar. Yaşlıda dozu yarıya indir.
+478	Fentanil
+479	500 mcg/10 ml (50 mcg/ml) ampul; 100 mcg/2 ml ampul
+480	Şiddetli ağrı, işlemsel sedasyon, entübasyon sonrası sedasyon
+481	Ağrı: 5-10 dk'da bir 0,5-1 mcg/kg IV
+482	Entübasyon: 3 dk önce 1-3 mcg/kg IV
+483	Ventilatörde: 0,5-5 mcg/kg/sa
+484	Bolus: dilüe etmeden. İnfüzyon: 500 mcg (10 ml) + 40 ml %0,9 NaCl, son hacim 50 ml (10 mcg/ml)
+485	Bolus 1-2 dk'da; infüzyon 0,5-5 mcg/kg/sa
+486	Miligram değil, mikrogram. Hızlı yüksek doz → göğüs duvarı rijiditesi. Nalokson ve balon-maske hazır olsun.
+487	Süksinilkolin
+488	Suksametonyum
+489	100 mg/2 ml (50 mg/ml) ampul; 200 mg/10 ml flakon
+490	Hızlı seri entübasyon
+491	1-1,5 mg/kg IV
+492	Damar yolu yoksa: 3-4 mg/kg IM
+493	150 mg IM
+494	Kontrendike: hiperkalemi, > 24-72 saatlik yanık veya ezilme, denervasyon, miyopati, malign hipertermi. Bu durumda roküronyum kullan.
+495	Roküronyum
+496	50 mg/5 ml (10 mg/ml) flakon
+497	Hızlı seri entübasyon, ventilatördeki hastada paralizi
+498	Entübasyon: 1,2 mg/kg IV (ideal vücut ağırlığı)
+499	Tekrar: 0,1-0,2 mg/kg IV
+500	45-90 dk paralizi yapar: sedasyon ve analjeziyi hemen başlat. Paralize hasta uyanık olabilir.
+501	Sugammadeks
+502	200 mg/2 ml (100 mg/ml) flakon
+503	Roküronyum veya veküronyumun geri çevrilmesi
+504	1,2 mg/kg roküronyum sonrası acil geri çevirme: 16 mg/kg IV
+505	Derin blok: 4 mg/kg IV
+506	Orta derecede blok: 2 mg/kg IV
+507	10 sn'de IV puşe
+508	16 mg/kg
+509	Bradikardi ve anafilaksi. Başarısız hava yolunu çözmez. Hormonal kontraseptif etkisini 7 gün azaltır.
+510	Deksmedetomidin
+511	200 mcg/2 ml (100 mcg/ml) flakon
+512	Hafif sedasyon, noninvaziv ventilasyonda ajitasyon
+513	0,2-1,4 mcg/kg/sa IV, genelde yükleme dozu olmadan
+514	İnfüzyon: %0,9 NaCl içinde 400 mcg, son hacim 100 ml (4 mcg/ml)
+515	0,2-1,4 mcg/kg/sa
+516	1,4 mcg/kg/sa
+517	Bradikardi ve hipotansiyon. Paralize hastada tek sedatif olarak yetmez.
+518	Parasetamol
+519	Asetaminofen
+520	1 g/100 ml (10 mg/ml) flakon; 500 mg tablet
+521	Ağrı, ateş
+522	6-8 saatte bir 1 g IV veya PO
+523	< 50 kg ise: 6 saatte bir 15 mg/kg IV
+524	Kullanıma hazır
+525	15 dk'da IV
+526	4 g/gün; malnütrisyon, alkol kullanımı veya karaciğer hastalığında en fazla 3 g/gün
+527	Soğuk algınlığı ilaçları ve kombinasyonlar dahil tüm kaynakları topla. mg ile ml karışınca 10 kat hata oluyor.
+528	Metamizol
+529	Dipiron
+530	2 g/5 ml (400 mg/ml) ampul
+531	Şiddetli ağrı, renal kolik, diğer ilaçlara yanıtsız ateş
+532	8 saatte bir 1-2 g IV veya IM
+533	100 ml %0,9 NaCl içinde 1-2 g
+534	15-20 dk'da
+535	4 g/gün
+536	Bazı ülkelerde yasak veya satılmıyor: agranülositoz. Kan diskrazisi öyküsünde ve gebelikte kaçın. Hızlı enjeksiyon → hipotansiyon.
+537	İbuprofen
+538	400 mg tablet; 600 mg tablet
+539	Hafif-orta şiddette ağrı, perikardit
+540	Ağrı: 6-8 saatte bir 400 mg PO
+541	Perikardit: 8 saatte bir 600 mg PO
+542	2,4 g/gün
+543	Böbrek yetmezliği, GİS kanaması, antikoagülasyon, kalp yetmezliği ve 20. haftadan itibaren gebelikte kaçın. Perikarditte proton pompa inhibitörü ekle.
+544	Ketorolak
+545	30 mg/1 ml ampul
+546	Renal kolik, orta-şiddetli ağrı
+547	6 saatte bir 10-15 mg IV
+548	Veya tek doz 30 mg IM; ≥ 65 yaş veya < 50 kg ise 15 mg
+549	Dilüe etmeden veya 50 ml %0,9 NaCl içinde
+550	En az 15 sn'de IV
+551	90 mg/gün; ≥ 65 yaş veya < 50 kg ise 60 mg/gün. En fazla 5 gün
+552	IV 15 mg üzeri daha fazla ağrı kesmez. Böbrek yetmezliği, kanama riski, peptik ülser ve gebelikte kontrendike.
+553	Diklofenak
+554	75 mg/3 ml ampul; 50 mg tablet
+555	Renal kolik, kas-iskelet ağrısı
+556	Bir kez 75 mg derin IM, 6 saat sonra tekrarlanabilir
+557	8-12 saatte bir 50 mg PO
+558	Dilüe etmeden, IM
+559	150 mg/gün
+560	İskemik kalp hastalığı, kalp yetmezliği, inme, böbrek yetmezliği, aktif ülser ve 20. haftadan itibaren gebelikte kontrendike. Yalnızca derin gluteal enjeksiyon.
+561	Morfin
+562	Şiddetli ağrı
+563	0,05-0,1 mg/kg IV, sonra ağrı geçene dek 5-10 dk'da bir 2-3 mg
+564	Yaşlı veya kırılgan: doz başına 1-2 mg IV
+565	%0,9 NaCl içinde 10 mg, son hacim 10 ml (1 mg/ml)
+566	2-5 dk'da
+567	Böbrek yetmezliğinde birikir: fentanil kullan. Hipotansiyon, kusma. Nalokson hazır olsun.
+568	Tramadol
+569	100 mg/2 ml (50 mg/ml) ampul; 50 mg kapsül
+570	Orta şiddette ağrı
+571	6-8 saatte bir 50-100 mg IV veya PO
+572	100 ml %0,9 NaCl içinde 100 mg
+573	20-30 dk'da
+574	400 mg/gün; > 75 yaşta 300 mg/gün
+575	Nöbet eşiğini düşürür. SSRI veya MAOİ ile serotonin sendromu. Hipoglisemi. Hızlı verilirse kusma.
+576	Hiyosin-N-butilbromür
+577	Butilskopolamin
+578	Biliyer, intestinal veya mesane spazmı
+579	20 mg IV veya IM, gerekirse 30 dk sonra tekrarla
+580	Yavaş IV, 2-5 dk'da
+581	100 mg/gün

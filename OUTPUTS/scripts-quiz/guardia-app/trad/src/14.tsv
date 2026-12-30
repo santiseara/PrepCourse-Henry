@@ -1,0 +1,636 @@
+6610	Ischemic stroke: thrombolysis
+6611	Disabling deficit, last seen well under 4.5 h
+6612	4.5 h
+6613	from last seen well
+6614	≤ 25 min
+6615	door to brain CT
+6616	≤ 60 min
+6617	door to needle, ideally ≤ 30
+6618	Exact time last seen well, NIHSS
+6619	Glucose first: below 60 mg/dL (3.3 mmol/L), correct and re-examine
+6620	CT, then CT angiography without delay
+6621	INR, platelets only if anticoagulated or suspected disorder
+6622	Count from last seen well, not from when found.
+6623	BP above 185/110? Lower it first
+6624	Labetalol · 10-20 mg IV
+6625	Urapidil · 12.5-25 mg IV
+6626	Choose one. Labetalol over 1-2 min. Nicardipine: raise 2.5 mg/h every 5-15 min, max 15 mg/h.
+6627	CT without blood: thrombolyse (choose one)
+6628	Tenecteplase · 0.25 mg/kg IV, max 25 mg
+6629	Alteplase · 0.9 mg/kg IV, max 90 mg
+6630	Tenecteplase: single 5 s bolus. Alteplase: 10% over 1 min, the rest over 60 min.
+6631	Large vessel occlusion?
+6632	Thrombectomy too, without waiting for the lytic.
+6633	First 24 h
+6634	BP below 180/105. Check every 15 min for 2 h, every 30 min for 6 h, then hourly.
+6635	Headache, vomiting or worse after the lytic?
+6636	Cryoprecipitate · 10 units IV
+6637	Tranexamic acid · 1 g IV
+6638	Stop alteplase, urgent CT. If blood: cryoprecipitate over 10-30 min, tranexamic acid over 10 min.
+6639	Cardiac tenecteplase dose (0.5 mg/kg)
+6640	Antithrombotics within 24 h after the lytic
+6641	INR above 1.7, platelets below 100,000/mm³, DOAC within 48 h: no lytic without specialist
+6642	No lytic: extensive hypodensity, endocarditis, aortic dissection, brain tumor, head trauma or neurosurgery within 14 days
+6643	Large vessel occlusion → thrombectomy center now
+6644	Unknown onset or 4.5-24 h with salvageable tissue → stroke team
+6645	Dose, weight double checked
+6646	Swallow test before oral intake
+6647	CT at 24 h before antithrombotics
+6648	stroke
+6649	facial droop
+6650	aphasia
+6651	hemiparesis
+6652	tenecteplase
+6653	alteplase
+6654	Ischemic stroke outside the window
+6655	No thrombolysis possible, or non-disabling deficit
+6656	≤ 24 h
+6657	thrombectomy still possible
+6658	treat BP only above this
+6659	window to start aspirin
+6660	CT and CT angiography: occlusion?
+6661	Bedside glucose
+6662	ECG and troponin: atrial fibrillation
+6663	Outside the lytic window does not mean outside the thrombectomy window.
+6664	Occlusion within 24 h?
+6665	Call the thrombectomy center first, basilar occlusion included.
+6666	Swallow test, then antiplatelet
+6667	Aspirin · 300 mg PO
+6668	If the swallow fails: 300 mg rectally. Then 75-100 mg daily.
+6669	Minor stroke (NIHSS ≤ 3), not cardioembolic, no lytic
+6670	Instead of step 2, within 24 h. Then aspirin 75-100 mg + clopidogrel 75 mg daily for 21 days, then a single drug.
+6671	BP above 220/120?
+6672	Labetalol · 10 mg IV
+6673	Choose one. Labetalol over 1-2 min. Lower only about 15% in 24 h.
+6674	If above 38 °C: every 6 h, max 4 g/day. Glucose 140-180 mg/dL (7.8-10 mmol/L). SpO2 ≥ 94%.
+6675	Lowering a BP of 180 or 200: it enlarges the infarct
+6676	Oral drugs or food before the swallow test
+6677	Full-dose heparin as routine treatment
+6678	Double antiplatelet therapy in a large infarct
+6679	Occlusion on CT angiography → thrombectomy center
+6680	Drowsiness in a large or cerebellar infarct → neurosurgery and ICU
+6681	Swallow test documented
+6682	Pneumatic compression if immobile
+6683	Atorvastatin 80 mg PO daily if atherosclerotic
+6684	late stroke
+6685	wake-up stroke
+6686	minor stroke
+6687	thrombectomy
+6688	Transient ischemic attack
+6689	Deficit fully gone, brain imaging without infarct
+6690	highest risk of stroke
+6691	ABCD2 ≥ 4
+6692	21 days
+6693	of double antiplatelet
+6694	ECG: atrial fibrillation
+6695	CT or, better, diffusion MRI
+6696	CT angiography or Doppler of the neck vessels
+6697	Risk falls sharply if treatment starts the same day.
+6698	Confirm there is no deficit left
+6699	Persisting deficit: activate the stroke code.
+6700	Rule out hemorrhage, then ABCD2 ≥ 4
+6701	Within 24 h. Then aspirin 75-100 mg + clopidogrel 75 mg daily for 21 days, then a single drug.
+6702	ABCD2 below 4
+6703	Atrial fibrillation?
+6704	Instead of antiplatelets, once hemorrhage is excluded. 2.5 mg if 2 of: age ≥ 80, weight ≤ 60 kg, creatinine ≥ 1.5 mg/dL (133 micromol/L).
+6705	Lower long-term risk
+6706	Atorvastatin · 80 mg PO daily
+6707	Start BP treatment before discharge or early after.
+6708	Discharging without imaging the carotid arteries
+6709	Calling TIA an isolated syncope, confusion or dizziness
+6710	Double antiplatelets for months: bleeding without benefit
+6711	Relying only on a low ABCD2: carotid stenosis or AF is high risk anyway
+6712	Repeated or increasing episodes → admit, stroke team
+6713	Symptomatic carotid stenosis ≥ 50% → vascular surgery, ideally within 2 weeks
+6714	Neurological exam normal
+6715	ECG and vessel imaging reviewed
+6716	Stroke clinic within 24-48 h or admission
+6717	TIA
+6718	mini-stroke
+6719	transient weakness
+6720	amaurosis fugax
+6721	transient aphasia
+6722	Intracerebral hemorrhage
+6723	Blood on CT, no trauma
+6724	130-140 mmHg
+6725	systolic target
+6726	to first BP drug and reversal
+6727	≥ 15 ml
+6728	cerebellar: surgery
+6729	CT now, CT angiography if available
+6730	Glasgow, pupils, NIHSS
+6731	Which anticoagulant, last dose time
+6732	The hematoma grows early: BP and reversal together.
+6733	Intubate if Glasgow ≤ 8 or airway unprotected. Head at 30°.
+6734	Systolic 140-220: bring it to 130-140
+6735	Choose one. Labetalol over 1-2 min. Nicardipine: raise 2.5 mg/h every 5-15 min, max 15 mg/h. Target within 30-60 min. Above 220: more slowly.
+6736	Warfarin, INR ≥ 2
+6737	4-factor PCC · 25-50 units/kg IV
+6738	Vitamin K · 10 mg IV
+6739	INR 1.3-1.9: 10-20 units/kg. Vitamin K in 50 ml saline over 20-30 min. No PCC: plasma 10-15 ml/kg IV.
+6740	Direct anticoagulant
+6741	Apixaban or rivaroxaban: 4-factor PCC · 50 units/kg IV
+6742	Idarucizumab: two 2.5 g vials, 5-10 min each. Unavailable: PCC 50 units/kg.
+6743	Heparin
+6744	Protamine · 1 mg per 100 units IV, max 50 mg
+6745	Count the last 2-3 h. Over 10 min.
+6746	Going below 130 mmHg systolic
+6747	Waiting for the INR before reversing
+6748	Platelets for aspirin without surgery: harmful
+6749	Steroids or preventive antiepileptics
+6750	Cerebellar ≥ 15 ml, hydrocephalus or deterioration → neurosurgery now
+6751	All others → stroke unit or ICU
+6752	Systolic 130-140 and stable
+6753	Repeat INR after PCC
+6754	Repeat CT at 6-24 h
+6755	hemorrhagic stroke
+6756	brain bleed
+6757	Worst headache of life, sudden onset
+6758	CT almost rules it out
+6759	< 160 mmHg
+6760	systolic before securing
+6761	60 mg / 4 h
+6762	nimodipine for 21 days
+6763	CT without contrast now
+6764	CT negative and over 6 h: lumbar puncture or CT angiography
+6765	CT angiography if blood is confirmed
+6766	ECG, troponin, sodium, coagulation
+6767	Rebleeding in the first 24 h is what kills: secure the aneurysm early.
+6768	Airway and grade
+6769	Glasgow, pupils, Hunt-Hess. Head at 30°, quiet room.
+6770	Acetaminophen · 1 g IV
+6771	Ondansetron · 4 mg IV
+6772	Acetaminophen over 15 min. Fentanyl and ondansetron slowly, over 2 min or more.
+6773	Systolic above 160?
+6774	Choose one. Labetalol over 1-2 min. Avoid swings and hypotension: MAP above 65 mmHg.
+6775	Prevent delayed ischemia
+6776	Nimodipine · 60 mg PO every 4 h
+6777	For 21 days. If BP falls: 30 mg every 2 h. By tube if not swallowing.
+6778	Anticoagulated?
+6779	Reverse immediately, as in intracerebral hemorrhage.
+6780	Nimodipine capsules given IV: fatal, oral or tube only
+6781	Stopping at a negative CT done after 6 h
+6782	Calling it migraine because pain improved
+6783	Fluid restriction for low sodium: it causes ischemia
+6784	Any subarachnoid blood → neurosurgery and endovascular center
+6785	Drowsiness or hydrocephalus → external ventricular drain now
+6786	Aneurysm treatment planned within 24 h
+6787	Hourly neuro checks
+6788	Sodium twice daily
+6789	BP below 160 and no hypotension
+6790	SAH
+6791	thunderclap headache
+6792	neck stiffness
+6793	aneurysm
+6794	worst headache
+6795	Status epilepticus
+6796	Seizure ≥ 5 min, or no recovery between seizures
+6797	5 min
+6798	start treatment
+6799	20 min
+6800	second line running
+6801	40 min
+6802	anesthesia and intubation
+6803	Glucose in the first minute
+6804	Sodium, calcium, magnesium, blood gas
+6805	Drug levels, pregnancy test
+6806	CT once controlled
+6807	The usual mistake: too small a first dose.
+6808	0-5 min: ABC and glucose
+6809	Glucose · 25 g IV
+6810	Only if below 60 mg/dL (3.3 mmol/L): 50 ml of 50%. Alcohol or malnutrition: thiamine 100 mg IV.
+6811	Over 20 weeks pregnant or postpartum: magnesium first
+6812	Magnesium sulfate · 4 g IV
+6813	In 100 ml over 15-20 min, then 1 g/h.
+6814	5-20 min: first line, choose one
+6815	Midazolam · 10 mg IM
+6816	Lorazepam · 0.1 mg/kg IV, max 4 mg
+6817	Diazepam · 0.15-0.2 mg/kg IV, max 10 mg
+6818	Midazolam if no IV line (above 40 kg, once). IV over 2-5 min, repeat once after 5 min.
+6819	20-40 min: second line, choose one
+6820	Levetiracetam · 60 mg/kg IV, max 4500 mg
+6821	Valproate · 40 mg/kg IV, max 3000 mg
+6822	Phenytoin · 20 mg/kg IV, max 2000 mg
+6823	First two: 100 ml saline, 10-15 min. Phenytoin: saline only, max 50 mg/min (25 if older or heart disease), ECG and BP monitoring.
+6824	Over 40 min: third line, intubate
+6825	Midazolam · 0.2 mg/kg IV
+6826	Propofol · 1-2 mg/kg IV
+6827	Then midazolam 0.05-2 mg/kg/h or propofol 1-4 mg/kg/h, with EEG.
+6828	Splitting the benzodiazepine into 1-2 mg
+6829	Valproate in pregnancy or liver disease
+6830	Phenytoin for toxic seizures
+6831	Missing non-convulsive status
+6832	No response to second line → ICU
+6833	Not waking in 30-60 min → urgent EEG
+6834	Cause identified
+6835	Second-line drug given even if stopped
+6836	Airway safe
+6837	convulsion
+6838	epilepsy
+6839	fit
+6840	postictal
+6841	status
+6842	First seizure, already recovered
+6843	First seizure, normal exam, back to baseline
+6844	Glucose
+6845	and sodium first
+6846	before discharge in adults
+6847	No drug
+6848	if exam and tests are normal
+6849	Witness account: what they saw, how long, how they recovered
+6850	Bedside glucose, sodium, calcium
+6851	Pregnancy test and ECG
+6852	CT without contrast
+6853	Alcohol, tramadol, bupropion, withdrawal
+6854	A single unprovoked seizure is not epilepsy, and does not usually need treatment in the ED.
+6855	Was it really a seizure?
+6856	Lateral tongue bite and confusion afterwards: seizure. Pallor, quick recovery: syncope. Check the QT.
+6857	Correct the trigger
+6858	If below 60 mg/dL (3.3 mmol/L). Sodium below 120 with a seizure: see hyponatremia protocol.
+6859	Alcohol-related
+6860	Lorazepam · 2 mg IV
+6861	Slowly over 2 min. Reduces recurrence. Add thiamine 100 mg IV.
+6862	Lesion on CT or previous seizures?
+6863	Levetiracetam · 500 mg PO every 12 h
+6864	Start with neurology advice. Halve if creatinine clearance is below 30 ml/min.
+6865	Lorazepam · 4 mg IV
+6866	Over 2 min. Follow the status protocol if it lasts ≥ 5 min.
+6867	Labeling syncope with jerks as epilepsy
+6868	Discharging without ECG or pregnancy test
+6869	Discharging with fever, headache, HIV or anticoagulants without imaging or lumbar puncture as indicated
+6870	Forgetting a posterior shoulder dislocation
+6871	Focal deficit, fever, second seizure or no full recovery → admit
+6872	Lesion on CT → neurology or neurosurgery
+6873	Normal exam and baseline mental state
+6874	No driving, heights, swimming alone, until reviewed
+6875	Outpatient EEG and MRI
+6876	Accompanied discharge
+6877	first fit
+6878	tongue bite
+6879	Known pattern, normal neurological exam
+6880	prochlorperazine
+6881	infusion time: less akathisia
+6882	0 opioids
+6883	they make it worse
+6884	Is it the usual migraine? If not, red-flag protocol
+6885	Full neurological exam, neck and temperature
+6886	Triptans or ergots in the last 24 h
+6887	The antiemetic treats the pain, not only the vomiting.
+6888	First line, choose one
+6889	Prochlorperazine · 10 mg IV
+6890	Metoclopramide · 10 mg IV
+6891	In 50-100 ml saline over 15 min. Restlessness: diphenhydramine 25 mg IV over 2 min.
+6892	Add an anti-inflammatory
+6893	Ketorolac · 15-30 mg IV
+6894	Over 1-2 min. Not in kidney disease, ulcer, anticoagulation or pregnancy.
+6895	No vascular disease and no triptan in 24 h
+6896	Sumatriptan · 6 mg SC
+6897	May repeat once after 1 h, max 12 mg in 24 h.
+6898	Not improving, or first line if trained
+6899	Occipital nerve block: bupivacaine 0.5% · 2-3 ml per side
+6900	Greater occipital nerve, aspirate first.
+6901	Lower the risk of recurrence
+6902	Single dose, over 2-5 min.
+6903	Morphine, hydromorphone or tramadol: less relief and more returns
+6904	Triptans in coronary disease, stroke or uncontrolled hypertension
+6905	Triptan within 24 h of an ergot
+6906	Calling any headache that improves a migraine
+6907	New deficit, fever, or different from usual → red-flag headache protocol
+6908	Over 72 h or no response → neurology
+6909	Pain reduced and tolerating fluids
+6910	Normal exam repeated
+6911	Acute drugs ≤ 2 days a week
+6912	Knows when to return
+6913	photophobia
+6914	aura
+6915	hemicrania
+6916	Thunderclap and red-flag headache
+6917	Pain at its peak within 1 min, or any red flag
+6918	< 1 min
+6919	to maximum pain
+6920	new headache: think GCA
+6921	Normal CT
+6922	does not close the case
+6923	CT angiography of head and neck, venous phase
+6924	Lumbar puncture if CT is negative and over 6 h
+6925	ESR and CRP if over 50
+6926	Carboxyhemoglobin if several ill
+6927	Dissection, venous thrombosis and vasoconstriction also have a normal CT.
+6928	Go through the red flags
+6929	Fever, deficit, papilledema, cancer, HIV, pregnancy or postpartum, anticoagulants, exertion.
+6930	Fever or stiff neck: do not wait
+6931	Ceftriaxone · 2 g IV
+6932	Vancomycin · 25-30 mg/kg IV
+6933	Dexamethasone first or together. Ceftriaxone over 30 min, vancomycin at 15 mg/min or slower. Over 50 or immunosuppressed: ampicillin 2 g IV.
+6934	Over 50 with jaw pain or visual loss
+6935	Methylprednisolone · 1 g IV
+6936	Prednisone · 60 mg PO
+6937	Visual loss: IV in 250 ml over ≥ 1 h, daily for 3 days. Otherwise oral.
+6938	Venous thrombosis confirmed
+6939	Also if hemorrhagic infarction. Every 24 h if clearance below 30 ml/min.
+6940	Over 15 min. No triptans until vasoconstriction is excluded.
+6941	Discharging because analgesia worked
+6942	Waiting for biopsy to give steroids
+6943	Missing acute glaucoma: look at the eye
+6944	Postpartum headache called tension headache
+6945	Blood, dissection or thrombosis → neurosurgery or stroke team
+6946	Visual loss → ophthalmology now
+6947	Cause named or excluded
+6948	Fundus and visual fields
+6949	Clear return instructions
+6950	sudden headache
+6951	temporal arteritis
+6952	dissection
+6953	venous thrombosis
+6954	RCVS
+6955	Acute vertigo
+6956	Is it the ear or the cerebellum?
+6957	HINTS
+6958	only with nystagmus now
+6959	positional: Dix-Hallpike
+6960	Cannot walk
+6961	think stroke
+6962	Continuous or in attacks? What triggers it?
+6963	Gait: can they sit and walk alone?
+6964	Continuous with nystagmus: HINTS
+6965	Attacks with position: Dix-Hallpike
+6966	In continuous vertigo, a normal head impulse test is the bad sign.
+6967	Any central sign?
+6968	Normal head impulse, direction-changing nystagmus, vertical skew, new deafness, deficit or cannot walk: treat as stroke.
+6969	Positional, posterior canal
+6970	Epley maneuver on the affected side. Repeat if it persists. No drugs needed.
+6971	Vomiting and nausea
+6972	Choose one. Ondansetron over 2-5 min. Metoclopramide over 15 min.
+6973	Continuous vertigo, short relief
+6974	Dimenhydrinate · 50 mg IV or IM
+6975	Diazepam · 5 mg PO
+6976	IV in 10 ml saline over 2 min. Maximum 2-3 days: it delays compensation.
+6977	Vestibular neuritis within 72 h
+6978	Prednisone · 60 mg PO daily
+6979	5 days, then taper over 5. Weak evidence: decide with the patient.
+6980	CT without contrast to rule out posterior stroke: it misses most of them
+6981	HINTS in a patient with no vertigo or nystagmus at that moment
+6982	Weeks of sedatives
+6983	Discharging someone who cannot walk
+6984	Any central sign → MRI with diffusion and angiography, neurology
+6985	Sudden deafness → stroke first, then ENT
+6986	Walks unaided
+6987	HINTS or Dix-Hallpike written down
+6988	No driving while symptomatic
+6989	dizziness
+6990	BPPV
+6991	vestibular neuritis
+6992	nystagmus
+6993	cerebellar stroke
+6994	Ascending weakness with weak or absent reflexes
+6995	< 20 ml/kg
+6996	vital capacity: intubate
+6997	0.4 g/kg
+6998	daily IVIG for 5 days
+6999	4 weeks
+7000	peak of weakness
+7001	Vital capacity and inspiratory pressure now, then every 4-6 h
+7002	Reflexes, neck flexion, swallow, gait
+7003	Potassium, magnesium, phosphate, CK
+7004	Lumbar puncture: high protein, few cells
+7005	Normal oxygen saturation is false reassurance: it falls last.
+7006	Can they breathe?
+7007	Vital capacity below 20 ml/kg, inspiratory pressure weaker than -30 cmH2O, expiratory below 40, or 30% drop: elective intubation.
+7008	Intubation
+7009	Ready for wide BP swings: lower the ketamine dose if unstable.
+7010	Cannot walk alone, first 2 weeks
+7011	Immunoglobulin · 0.4 g/kg/day IV
+7012	For 5 days, slow start. Plasma exchange (4-5 sessions, up to 4 weeks) is equivalent.
+7013	Prevent and relieve
+7014	Enoxaparin · 40 mg SC daily
+7015	Gabapentin · 300 mg PO every 8 h
+7016	Neuropathic pain is common. Adjust both in kidney failure.
+7017	Unstable BP or rhythm
+7018	Small doses of short-acting drugs. Bradycardia with suction: atropine 0.5-1 mg IV.
+7019	Succinylcholine: fatal hyperkalemia
+7020	Corticosteroids: they do not help
+7021	Waiting for the lumbar puncture: protein may be normal in the first week
+7022	Combining plasma exchange and then IVIG
+7023	Falling vital capacity, facial or swallowing weakness, dysautonomia → ICU
+7024	Any suspected case → neurology and admission
+7025	Vital capacity charted every 4-6 h
+7026	Swallow assessed
+7027	Continuous ECG and BP
+7028	Sensory level or sphincters → spinal MRI
+7029	ascending paralysis
+7030	areflexia
+7031	weakness
+7032	tingling
+7033	post-infectious
+7034	Myasthenic crisis
+7035	Myasthenia with respiratory or swallowing failure
+7036	vital capacity: ICU
+7037	< 15 ml/kg
+7038	2 g/kg
+7039	total IVIG, over 2-5 days
+7040	Vital capacity and inspiratory pressure every 2-4 h
+7041	Neck flexion, count to 20 in one breath, swallow
+7042	Blood gas: rising CO2 is late
+7043	Trigger: infection, new drug, surgery
+7044	The patient looks calm because facial muscles do not express distress.
+7045	Support breathing early
+7046	Sit up, suction, NIV before CO2 exceeds 45 mmHg if secretions are controlled. Intubate electively.
+7047	Rocuronium · 0.6 mg/kg IV
+7048	Rocuronium at half the usual dose: very sensitive and prolonged. Reversal: sugammadex 2-4 mg/kg IV.
+7049	Hold pyridostigmine
+7050	While intubated or full of secretions. Restart when improving.
+7051	Rapid immunotherapy, choose one
+7052	Plasma exchange · 5 sessions
+7053	Immunoglobulin · 0.4 g/kg/day IV, 5 days
+7054	Plasma exchange acts faster. Slow initial rate for IVIG.
+7055	Treat the infection
+7056	In 100 ml over 30 min. Choose drugs that do not block the neuromuscular junction.
+7057	Fluoroquinolones, macrolides, aminoglycosides, IV magnesium, beta-blockers: respiratory failure
+7058	High-dose steroids without a secured airway
+7059	Relying on SpO2 or blood gas
+7060	Succinylcholine at a normal dose: unpredictable response
+7061	Vital capacity below 20 ml/kg or poor swallowing → ICU
+7062	Every crisis → neurology for exchange or IVIG
+7063	Vital capacity trend
+7064	New drugs reviewed one by one
+7065	Nothing by mouth if swallowing is poor
+7066	ptosis
+7067	diplopia
+7068	dysphagia
+7069	myasthenia gravis
+7070	Acute spinal cord compression
+7071	Weak legs, sensory level, retention or saddle numbness
+7072	16 mg
+7073	dexamethasone if metastatic
+7074	> 200 ml
+7075	residual: suspect cauda equina
+7076	Whole spine
+7077	MRI, not only the painful level
+7078	MRI of the whole spine as an emergency
+7079	Bladder residual, perineal sensation, anal tone
+7080	Exact time legs lost strength
+7081	CRP, blood cultures if fever, INR
+7082	Cancer, injection drug use, anticoagulants
+7083	Who walks into surgery walks out. Who arrives paralyzed rarely recovers.
+7084	Protect the spine
+7085	Lie flat with alignment if unstable or trauma. Bladder catheter if retention.
+7086	Metastasis with deficit
+7087	Dexamethasone · 16 mg PO or IV
+7088	IV over 5 min. Then 16 mg daily in 1-2 doses until surgery or radiotherapy.
+7089	Epidural abscess: cultures, then antibiotics
+7090	Ceftriaxone · 2 g IV every 12 h
+7091	Vancomycin at 15 mg/min or slower. Ceftriaxone over 30 min. No delay if deficit or sepsis.
+7092	Epidural hematoma
+7093	Reverse the anticoagulant immediately and operate.
+7094	Morphine · 2-5 mg IV
+7095	Morphine every 5-10 min to effect. Acetaminophen over 15 min.
+7096	Waiting for incontinence: it is a late sign
+7097	MRI limited to the lumbar spine with leg weakness
+7098	Routine high-dose methylprednisolone in trauma
+7099	Steroids before biopsy if lymphoma is likely and there is no deficit
+7100	Confirmed compression → spinal surgery now
+7101	Metastatic → oncology and radiotherapy the same day
+7102	Strength, level and sphincters written with the time
+7103	Bladder drained
+7104	MRI done or transfer accepted
+7105	cauda equina
+7106	paraparesis
+7107	urinary retention
+7108	epidural abscess
+7109	metastasis
+7110	Raised intracranial pressure and herniation
+7111	Falling consciousness, dilated pupil, posturing
+7112	Head 30°
+7113	neck straight, first step
+7114	0.5-1 g/kg
+7115	mannitol
+7116	PaCO2 30-35
+7117	only as a bridge
+7118	Glasgow and pupils every 15 min
+7119	CT as soon as the airway is safe
+7120	Sodium, osmolality, glucose, blood gas
+7121	Coagulation and anticoagulants
+7122	Bradycardia with hypertension and irregular breathing: it is already herniating.
+7123	Simple measures
+7124	Head at 30°, neck midline, loosen collar and tube ties. SpO2 ≥ 94%, systolic ≥ 110 mmHg.
+7125	Airway, Glasgow ≤ 8
+7126	If BP is low: ketamine 1-2 mg/kg IV instead of propofol. Avoid hypotension.
+7127	Osmotic therapy, choose one
+7128	Mannitol 20% · 0.5-1 g/kg IV
+7129	Saline 3% · 250 ml IV
+7130	Saline 23.4% · 30 ml IV
+7131	Over 10-20 min. 23.4% only by central line. If hypotensive, use hypertonic saline.
+7132	Pupil still dilated
+7133	Hyperventilate to PaCO2 30-35 mmHg only while on the way to surgery.
+7134	Tumor edema
+7135	Then 4 mg every 6 h. Not in stroke, hemorrhage or trauma.
+7136	Lumbar puncture before CT
+7137	Hypotonic or glucose fluids
+7138	Prolonged hyperventilation: it causes ischemia
+7139	Nitroprusside, or lowering the BP of a Cushing reflex
+7140	Any herniation sign → neurosurgery now, even before the CT report
+7141	Hydrocephalus → ventricular drain
+7142	Pupils rechecked after each dose
+7143	Sodium below 155-160 mEq/L
+7144	MAP ≥ 80 mmHg
+7145	Urine output with catheter after mannitol
+7146	herniation
+7147	Cushing reflex
+7148	Coma of unknown cause
+7149	Glasgow ≤ 8 without a clear cause
+7150	in the first minute
+7151	Pupils
+7152	structural or toxic?
+7153	Basilar
+7154	the stroke that is missed
+7155	Pupils, eye position, response each side
+7156	Blood gas with CO and lactate, sodium, calcium, ammonia
+7157	ECG: QRS and QT
+7158	CT plus CT angiography
+7159	Normal CT: basilar artery, non-convulsive seizure, poison, infection.
+7160	ABC and neck
+7161	Oxygen, temperature, collar if trauma possible.
+7162	What can be reversed now
+7163	Naloxone · 0.04-0.4 mg IV
+7164	Thiamine · 200 mg IV
+7165	Glucose if below 60 mg/dL (3.3 mmol/L). Naloxone every 2-3 min if slow breathing. Thiamine in 100 ml over 30 min.
+7166	Does not protect the airway
+7167	Record the neurological exam before paralyzing.
+7168	Fever or no explanation
+7169	Acyclovir · 10 mg/kg IV
+7170	Dexamethasone 10 mg IV first. Ceftriaxone over 30 min, acyclovir over 1 h, vancomycin at 15 mg/min or slower. Over 50: add ampicillin 2 g IV.
+7171	Eye deviation or subtle twitching
+7172	Over 2 min. Treat as status and request EEG.
+7173	Flumazenil as a test: seizures
+7174	Blaming alcohol without CT or glucose
+7175	CT with an unprotected airway
+7176	No CT angiography with brainstem signs
+7177	Basilar occlusion → thrombectomy center
+7178	Mass or herniation → neurosurgery
+7179	No cause found → ICU, puncture, EEG
+7180	History: drugs, last seen well
+7181	Cause or plan written
+7182	unconscious
+7183	unresponsive
+7184	low Glasgow
+7185	stupor
+7186	overdose
+7187	Bell's palsy
+7188	Whole half of the face, forehead included
+7189	Forehead
+7190	affected: peripheral
+7191	to start steroids
+7192	The eye
+7193	is what is lost
+7194	Can they wrinkle the forehead and close the eye?
+7195	Rest of the neurological exam, including gait
+7196	Look into the ear and palate for vesicles
+7197	Glucose if diabetic
+7198	Onset: over hours, not months
+7199	If the forehead is spared, it is a stroke until proven otherwise.
+7200	Confirm it is peripheral and isolated
+7201	Any limb weakness, diplopia, vertigo or dysarthria: stroke protocol.
+7202	Steroid within 72 h
+7203	5 days, then reduce 10 mg per day (10 days in total). Alternative: prednisolone 50 mg PO daily for 10 days.
+7204	Severe or complete paralysis: add antiviral
+7205	Valacyclovir · 1 g PO every 8 h
+7206	7 days. Never alone. Adjust in kidney failure.
+7207	Vesicles or severe ear pain (Ramsay Hunt)
+7208	7-10 days, ENT review.
+7209	Protect the eye
+7210	Artificial tears every 1-2 h by day, ointment and tape at night, glasses outdoors.
+7211	Missing eye protection: corneal ulcer
+7212	Antiviral without steroid
+7213	Not checking glucose while on steroids in diabetics
+7214	Calling Bell's palsy a slowly progressive or bilateral paralysis
+7215	Red or painful eye → ophthalmology in 24 h
+7216	Bilateral, recurrent or with other nerves → neurology
+7217	Rest of the exam normal
+7218	Eye instructions given and understood
+7219	Review in 1-2 weeks
+7220	No recovery at 3 months → specialist
+7221	facial palsy
+7222	cannot close eye
+7223	Ramsay Hunt
+7224	crooked mouth
+7225	The agitated patient
+7226	Danger to self or others, not calming with words
+7227	try talking first
+7228	and SpO2: always
+7229	reassess each dose
+7230	Glucose, SpO2, temperature, pulse as soon as possible
+7231	Medical? Fever, disorientation, abnormal vital signs, over 45 without history
+7232	Alcohol, stimulants, withdrawal
+7233	ECG once calm: QTc
+7234	No psychiatric history: medical until proven otherwise.
+7235	De-escalate
+7236	One person talks, two arm lengths away, clear exit, offer choices. Security out of sight.
+7237	Accepts oral medication
+7238	Lorazepam · 1-2 mg PO
+7239	Olanzapine · 10 mg PO
+7240	Choose one. Lorazepam: withdrawal or stimulants. Olanzapine: psychosis.
+7241	Refuses: intramuscular, choose one
+7242	Droperidol · 5 mg IM + midazolam · 5 mg IM
+7243	Haloperidol · 5 mg IM + midazolam · 5 mg IM
+7244	Olanzapine · 10 mg IM alone
+7245	Repeat once after 15-20 min if needed (olanzapine: after 2 h). Over 65 or frail: half the dose or less.

@@ -1,0 +1,581 @@
+1	Ghidul tău de gardă
+2	Simptom, diagnostic sau medicament
+3	Niciun rezultat. Încearcă alt cuvânt sau deschide lista pe specialități.
+4	Șterge
+5	Acasă
+6	Protocoale
+7	Instrumente
+8	Salvate
+9	Mai mult
+10	Înapoi
+11	Contează minutele
+12	Cele pe care le deschizi din fugă
+13	180 de protocoale în 4 volume
+14	Deschise recent
+15	Cele 5 bonusuri ale tale
+16	Ce nu poate aștepta
+17	Cardiologie, plămâni, șoc și resuscitare
+18	Urgențe de medicină internă
+19	Electroliți, endocrinologie, rinichi, infecții și digestiv
+20	Neurologie și toxicologie
+21	Neurologie, urgențe psihiatrice și intoxicații
+22	Traumă, chirurgie și obstetrică
+23	Traumatisme, abdomen acut și obstetrică-ginecologie
+24	Volumul
+25	Protocol
+26	Protocoale: {n}
+27	Toate
+28	Cardiologie
+29	Pneumologie
+30	Șoc și resuscitare
+31	Electroliți
+32	Endocrinologie
+33	Nefrologie și urologie
+34	Boli infecțioase
+35	Gastroenterologie
+36	Neurologie
+37	Urgențe psihiatrice
+38	Toxicologie
+39	Traumatologie
+40	Urgențe chirurgicale
+41	Obstetrică-ginecologie
+42	Severitate
+43	MAXIMĂ
+44	RIDICATĂ
+45	MODERATĂ
+46	Ceri mai întâi
+47	Administrezi în această ordine
+48	De reținut
+49	Atenție la
+50	Suni sau transferi dacă
+51	Înainte să ieși din salon
+52	EKG-ul te avertizează
+53	Se găsește și ca
+54	Apasă pe un număr ca să notezi ora administrării
+55	Resetează orele
+56	Copiază indicația
+57	Copiat
+58	Salvează
+59	Tipărește sau salvează ca PDF
+60	Calculează ml/h
+61	Medicamentele din protocol
+62	Următorul
+63	Anteriorul
+64	Doze de adult. Verifică doza, greutatea pacientului și protocolul spitalului tău.
+65	Doze de buzunar
+66	150 de medicamente cu doză, diluție și ritm
+67	40 de scoruri de urgență
+68	Bifează răspunsurile și primești rezultatul
+69	30 de fișe de indicații
+70	Cu bilete de externare, gata de copiat
+71	Cei 25 pe care nu-i trimiți acasă
+72	Par inofensivi, dar nu sunt
+73	Calculator de perfuzie
+74	Introduci greutatea și doza, primești ml/h
+75	Resuscitare
+76	Cardiovascular
+77	Cale aeriană și sedare
+78	Durere
+79	Neurologie și psihiatrie
+80	Respirator
+81	Antimicrobiene
+82	Endocrin, electroliți și lichide
+83	Digestiv
+84	Antidoturi
+85	Coagulare și sângerare
+86	Obstetrică
+87	Doză
+88	Diluție
+89	Ritm
+90	Maximum
+91	Prezentare
+92	Indicații
+93	Atenție
+94	Total
+95	puncte
+96	Completează toate rubricile ca să vezi rezultatul
+97	{a} din {b} completate
+98	Rezultat
+99	Indicații
+100	Bilet de externare
+101	Copiază
+102	Completează spațiile libere (___) înainte să semnezi.
+103	Vezi protocolul
+104	Pare a fi
+105	Poate fi
+106	Ce întrebi
+107	Ce ceri
+108	Înainte să semnezi externarea
+109	Medicament
+110	Greutatea pacientului (kg)
+111	Medicament în perfuzie
+112	Volum total (ml)
+113	Setează pompa la
+114	ml/h
+115	Interval uzual
+116	Doza este în afara intervalului uzual. Verific-o înainte să pornești pompa.
+117	Concentrație
+118	Tabel rapid pentru acest pacient
+119	Această doză nu depinde de greutate.
+120	Diluție standard
+121	Introdu greutatea, doza, cantitatea și volumul.
+122	mcg/kg/min
+123	mcg/min
+124	mg/kg/h
+125	mg/h
+126	mcg/kg/h
+127	UI/h
+128	UI/kg/h
+129	UI/min
+130	g/h
+131	mg/min
+132	mg
+133	UI
+134	g
+135	Încă nu ai salvat nimic. Apasă pe steluța oricărui protocol și îl găsești aici, la o atingere distanță.
+136	Protocoalele tale salvate
+137	Completări la ghidul tău
+138	Pentru ce nu acoperă protocoalele de adulți
+139	Cumpără acum
+140	Plată unică. Îl primești pe e-mail.
+141	L-ai cumpărat deja? Caută-l în e-mailul cu care ai plătit.
+142	Închide
+143	Mărimea textului
+144	Mod noapte
+145	Ghidul tău în PDF
+146	De tipărit sau de folosit fără semnal
+147	Cele 180 de protocoale, unul pe pagină
+148	Apasă pe unul, așteaptă previzualizarea și alege „Salvează ca PDF” sau imprimanta ta.
+149	Se pregătesc paginile…
+150	Ajutor
+151	Cum îl folosesc în gardă?
+152	Scrie simptomul, diagnosticul sau medicamentul în căsuța de căutare. Protocolul se deschide cu indicația gata scrisă: ce ceri mai întâi, ce administrezi și în ce ordine, greșelile frecvente și când suni.
+153	Cum îl salvez pe telefon?
+154	iPhone: deschide pagina în Safari, apasă butonul de partajare și alege „Adaugă la ecranul principal”. Android: deschide-o în Chrome, apasă cele trei puncte și alege „Adaugă pe ecranul de pornire”.
+155	Funcționează fără semnal?
+156	Ca să-l ai sigur și fără semnal, salvează pe telefon PDF-urile din secțiunea Mai mult.
+157	Acoperă și copiii?
+158	Nu. Toate dozele sunt de adult.
+159	Primesc ceva prin curier?
+160	Nu. Este un produs 100% digital: totul este aici, fără cont și fără abonament.
+161	În spitalul meu se face altfel. Ce urmez?
+162	Protocolul spitalului tău are întotdeauna prioritate. Ghidul urmează recomandările internaționale și pune în ordine restul.
+163	Am nevoie de ajutor cu achiziția
+164	Răspunde la e-mailul primit la cumpărare și te ajutăm.
+165	Înainte să-l folosești
+166	Ghid de consultare rapidă pentru medici și personal medical calificat. Nu înlocuiește judecata clinică, consultul de specialitate, rezumatul caracteristicilor produsului sau protocoalele instituției tale. Verifică fiecare doză, diluție și ritm în funcție de greutate, vârstă, funcția renală și hepatică, alergii, sarcină și interacțiuni înainte să dai indicația.
+167	Cuprins
+168	Un asistent AI privat pentru gărzile pe care le faci singur: descrii cazul și primești în câteva secunde ordinea indicațiilor, dozele și semnele de alarmă, la orice oră din noapte.
+169	Fișe UPU gata făcute pentru acuzele care ajung cel mai des în instanță, plus texte de externare: ce spui și ce scrii ca foaia să te apere.
+170	Fișele de adulți nu acoperă copiii. Aceasta da: doze pe kg, volume și ordinea de urmat în urgențele pediatrice, fără calcule la patul bolnavului.
+171	Cazurile care explodează din decembrie până în februarie, gata de urmat: infecții respiratorii, exacerbări, căderi și altele, pentru cele mai aglomerate luni din an.
+172	Adrenalină
+173	Epinefrină
+174	Fiolă 1 mg/1 ml (1 mg/ml)
+175	Stop cardiac, anafilaxie, șoc
+176	Stop cardiac: 1 mg i.v. la 3-5 min
+177	Anafilaxie: 0,5 mg i.m. în coapsă, anterolateral, treimea medie; repetă la 5 min
+178	Șoc sau anafilaxie refractară: 0,05-1 mcg/kg/min în perfuzie i.v.
+179	Perfuzie: 4 mg în glucoză 5%, volum final 250 ml (16 mcg/ml)
+180	0,05-1 mcg/kg/min
+181	Titrează după efect
+182	În anafilaxia cu puls, prima doză este i.m. Un bolus de 1 mg i.v. la un pacient cu puls poate ucide.
+183	Noradrenalină
+184	Norepinefrină
+185	Fiolă 4 mg/4 ml (1 mg/ml)
+186	Șoc septic, vasodilatator și cardiogen
+187	Începe cu 0,05-0,1 mcg/kg/min i.v.
+188	Titrează la 2-5 min până la TAM ≥ 65 mmHg
+189	Perfuzie: 8 mg în glucoză 5%, volum final 250 ml (32 mcg/ml)
+190	Verifică pe etichetă dacă e bază sau tartrat: 2 mg tartrat = 1 mg bază. Se poate începe periferic pe o venă bună, cu atenție la extravazare.
+191	Vasopresină
+192	Argipresină
+193	Fiolă 20 UI/1 ml
+194	Șoc septic necontrolat cu noradrenalină
+195	Adaugă 0,03 UI/min i.v. când noradrenalina ajunge la 0,25-0,5 mcg/kg/min
+196	Perfuzie: 20 UI în NaCl 0,9%, volum final 100 ml (0,2 UI/ml)
+197	0,01-0,04 UI/min, doză fixă
+198	0,04 UI/min
+199	Nu se dozează pe kg. Dozele mai mari dau ischemie coronariană, digitală și mezenterică.
+200	Dopamină
+201	Fiolă 200 mg/5 ml (40 mg/ml)
+202	Bradicardie cu hipotensiune; vasopresor de linia a doua
+203	Bradicardie sau șoc: 5-20 mcg/kg/min i.v., titrează
+204	Perfuzie: 400 mg în glucoză 5%, volum final 250 ml (1,6 mg/ml)
+205	5-20 mcg/kg/min
+206	20 mcg/kg/min
+207	Mai multe aritmii decât noradrenalina. Doza mică nu protejează rinichiul.
+208	Dobutamină
+209	Flacon 250 mg/20 ml (12,5 mg/ml)
+210	Șoc cardiogen, debit cardiac scăzut
+211	Începe cu 2-5 mcg/kg/min i.v., titrează la 10 min
+212	Perfuzie: 250 mg în glucoză 5%, volum final 250 ml (1 mg/ml)
+213	2-20 mcg/kg/min
+214	Vasodilată: dacă TAs < 90 mmHg, pornește întâi noradrenalina. Tahicardie și aritmii.
+215	Milrinonă
+216	Fiolă 10 mg/10 ml (1 mg/ml)
+217	Debit cardiac scăzut, mai ales sub betablocant
+218	0,375-0,75 mcg/kg/min i.v., de obicei fără doză de încărcare
+219	Insuficiență renală severă: începe cu 0,2 mcg/kg/min
+220	Perfuzie: 20 mg (20 ml) + 80 ml glucoză 5%, volum final 100 ml (0,2 mg/ml)
+221	0,375-0,75 mcg/kg/min
+222	0,75 mcg/kg/min
+223	Hipotensiune și aritmii. Se acumulează în insuficiența renală, iar efectul durează ore.
+224	Levosimendan
+225	Flacon 12,5 mg/5 ml (2,5 mg/ml)
+226	Insuficiență cardiacă acut decompensată cu debit scăzut
+227	0,1 mcg/kg/min i.v. timp de 24 h
+228	Dacă apare hipotensiune: 0,05 mcg/kg/min
+229	Perfuzie: 12,5 mg în glucoză 5%, volum final 250 ml (50 mcg/ml)
+230	0,05-0,2 mcg/kg/min
+231	0,2 mcg/kg/min timp de 24 h
+232	Evită în hipotensiune severă sau ClCr < 30 ml/min. Fără doză de încărcare în UPU. Efectul durează zile.
+233	Izoprenalină
+234	Izoproterenol
+235	Fiolă 0,2 mg/1 ml
+236	Bradicardie sau bloc AV refractar la atropină; torsada pauzo-dependentă
+237	2-10 mcg/min i.v., titrează după alura ventriculară
+238	Perfuzie: 1 mg în glucoză 5%, volum final 250 ml (4 mcg/ml)
+239	2-10 mcg/min
+240	10 mcg/min (specialiștii până la 20 mcg/min)
+241	Crește consumul miocardic de oxigen: evită în ischemia acută. Contraindicată în QT lung congenital.
+242	Fenilefrină
+243	Fiolă 10 mg/1 ml
+244	Hipotensiune prin anestezie sau vasodilatație, punte până la noradrenalină
+245	Bolus: 50-200 mcg i.v. la 2-5 min
+246	Perfuzie: 10-200 mcg/min i.v.
+247	10 mg în NaCl 0,9%, volum final 100 ml (100 mcg/ml), pentru bolus sau perfuzie
+248	Bolus în 20-30 s. Perfuzie 10-200 mcg/min
+249	200 mcg/min
+250	Fiola conține de 100 de ori doza de bolus: niciodată nediluată. Bradicardie reflexă.
+251	Atropină
+252	Fiolă 1 mg/1 ml (și 0,5 mg/1 ml)
+253	Bradicardie simptomatică, intoxicație cu organofosforice
+254	Bradicardie: 1 mg i.v. la 3-5 min
+255	Organofosforice: 1-3 mg i.v., dublează doza la 5 min până se curăță plămânii
+256	Nediluată
+257	Bolus i.v. rapid
+258	3 mg în bradicardie; fără maximum în organofosforice
+259	Inutilă în blocul infranodal și în transplantul cardiac: treci la pacing. Dozele < 0,5 mg pot rări și mai mult ritmul.
+260	Bicarbonat de sodiu
+261	Flacon 8,4% 50 ml (50 mEq, 1 mEq/ml)
+262	Intoxicație cu triciclice cu QRS larg, hiperpotasemie cu acidoză, acidoză metabolică severă
+263	Triciclice: 1-2 mEq/kg i.v. bolus, repetă până la QRS < 100 ms sau pH 7,50-7,55
+264	pH ≤ 7,20 cu leziune renală acută: 60-125 mEq i.v. în 30 min, repetă după gazometrie
+265	Bolus: nediluat. În acidoză: diluează 1:1 cu apă pentru preparate injectabile (4,2%). Perfuzie: 150 mEq (150 ml) + 850 ml glucoză 5%, volum final 1 litru (150 mEq/l)
+266	Bolus în 1-5 min. Perfuzie 150-250 ml/h
+267	Oprește la pH 7,55
+268	Hipopotasemie, hipocalcemie, încărcare cu sodiu. Niciodată pe aceeași linie cu calciu sau catecolamine. Necesită ventilație adecvată.
+269	Amiodaronă
+270	Fiolă 150 mg/3 ml (50 mg/ml)
+271	FV sau TV fără puls, TV stabilă, fibrilație atrială în insuficiența cardiacă
+272	Stop cardiac: 300 mg i.v. bolus după al 3-lea șoc, apoi 150 mg după al 5-lea
+273	Aritmie stabilă: 150 mg i.v. în 10 min, se poate repeta, apoi 1 mg/min timp de 6 h, apoi 0,5 mg/min timp de 18 h
+274	Încărcare: 150 mg în 100 ml glucoză 5%. Perfuzie: 900 mg în glucoză 5%, volum final 500 ml (1,8 mg/ml)
+275	Încărcare în minimum 10 min. Apoi 1 mg/min, apoi 0,5 mg/min
+276	2,2 g în 24 h
+277	Doar în glucoză 5%. Contraindicată în fibrilația atrială preexcitată și în torsade. Hipotensiune dacă se dă repede. Flebită: cateter central dacă e de durată.
+278	Adenozină
+279	Flacon 6 mg/2 ml (3 mg/ml)
+280	Tahicardie supraventriculară regulată cu QRS îngust
+281	6 mg i.v. bolus rapid
+282	Fără răspuns în 1-2 min: 12 mg, se poate repeta 12 mg o dată
+283	Nediluată, urmată imediat de bolus de 20 ml NaCl 0,9%
+284	Bolus în 1-2 s pe o venă proximală mare
+285	12 mg pe doză (18 mg în unele ghiduri)
+286	Contraindicată în astmul sever și în tahicardia neregulată cu QRS larg. Începe cu 3 mg dacă ia dipiridamol sau carbamazepină, are transplant cardiac sau cateter central.
+287	Lidocaină
+288	Xilină
+289	Fiolă 2% (20 mg/ml), fără conservant
+290	FV sau TV fără puls, tahicardie ventriculară stabilă, anestezie locală
+291	Stop cardiac: 1-1,5 mg/kg i.v., apoi 0,5-0,75 mg/kg la 5-10 min
+292	TV stabilă: 1-1,5 mg/kg i.v. în 2-3 min, apoi 1-4 mg/min
+293	Local: până la 4,5 mg/kg simplă, 7 mg/kg cu adrenalină
+294	Bolus: nediluată. Perfuzie: 1 g în glucoză 5%, volum final 250 ml (4 mg/ml)
+295	1-4 mg/min
+296	3 mg/kg i.v. în total ca bolusuri; local 300 mg simplă, 500 mg cu adrenalină
+297	Nu da niciodată i.v. forma cu adrenalină. Furnicături periorale, somnolență sau convulsii → oprește: toxicitate.
+298	Procainamidă
+299	Flacon 1 g/10 ml (100 mg/ml)
+300	TV monomorfă stabilă, fibrilație atrială preexcitată
+301	10-17 mg/kg i.v. cu 20-50 mg/min
+302	Apoi 1-4 mg/min
+303	1 g în NaCl 0,9%, volum final 100 ml (10 mg/ml)
+304	20-50 mg/min (2-5 ml/min)
+305	17 mg/kg
+306	Oprește dacă QRS se lărgește > 50%, apare hipotensiune sau cedează aritmia. Evită în QT lung și insuficiență cardiacă.
+307	Digoxină
+308	Fiolă 0,5 mg/2 ml (0,25 mg/ml)
+309	Fibrilație atrială cu alură rapidă și insuficiență cardiacă sau tensiune mică
+310	0,5 mg i.v., apoi 0,25 mg i.v. la 6 h
+311	Vârstnici sau insuficiență renală: redu doza la jumătate
+312	0,5 mg în 50 ml NaCl 0,9%
+313	În 15-30 min
+314	1,5 mg în 24 h
+315	Corectează întâi K⁺ și Mg²⁺. Efectul apare în ore. Contraindicată în fibrilația atrială preexcitată.
+316	Metoprolol
+317	Fiolă 5 mg/5 ml (1 mg/ml)
+318	Fibrilație sau flutter atrial, tahicardie supraventriculară
+319	2,5-5 mg i.v. în 2 min, repetă la 5 min
+320	Fiecare 5 mg în 2-5 min
+321	15 mg i.v.
+322	Evită în insuficiență cardiacă decompensată, astm, bloc AV, șoc sau fibrilație atrială preexcitată. Nu asocia cu verapamil sau diltiazem i.v.
+323	Esmolol
+324	Flacon 100 mg/10 ml (10 mg/ml); pungă 2500 mg/250 ml
+325	Disecție de aortă, tahicardie supraventriculară, urgență hipertensivă
+326	Încărcare: 500 mcg/kg i.v. în 1 min
+327	Apoi 50 mcg/kg/min, crește cu câte 50 la 4-5 min
+328	Perfuzie: 2500 mg în 250 ml, pungă gata de folosit (10 mg/ml)
+329	50-300 mcg/kg/min
+330	200 mcg/kg/min pentru controlul frecvenței, 300 mcg/kg/min pentru hipertensiune
+331	În disecție se dă înaintea oricărui vasodilatator. Hipotensiunea cedează la 10-30 min după oprire. Dacă nu ai, folosește labetalol.
+332	Propranolol
+333	Fiolă 1 mg/1 ml; comprimat 40 mg
+334	Criză tireotoxică, tahicardie tireotoxică
+335	Criză tireotoxică: 60-80 mg p.o. la 4-6 h
+336	Dacă nu se poate p.o.: 0,5-1 mg i.v. lent, repetă la 5 min la nevoie
+337	I.v. cel mult 1 mg/min
+338	I.v. 3 mg inițial, cu monitorizare EKG
+339	Contraindicat în astm. În insuficiența cardiacă cu debit scăzut folosește esmolol, în ATI.
+340	Diltiazem
+341	Flacon 25 mg/5 ml (5 mg/ml)
+342	0,25 mg/kg i.v. în 2 min
+343	După 15 min, la nevoie: 0,35 mg/kg i.v. în 2 min
+344	Apoi 5-15 mg/h
+345	Bolus: nediluat. Perfuzie: 125 mg (25 ml) + 100 ml glucoză 5%, volum final 125 ml (1 mg/ml)
+346	5-15 mg/h
+347	15 mg/h, până la 24 h
+348	Contraindicat în fracție de ejecție redusă, FA preexcitată și tahicardie cu QRS larg. Dacă nu ai forma i.v., folosește verapamil sau metoprolol.
+349	Verapamil
+350	Fiolă 5 mg/2 ml (2,5 mg/ml)
+351	Tahicardie supraventriculară, fibrilație atrială fără insuficiență cardiacă
+352	2,5-5 mg i.v. în 2 min
+353	Repetă 5-10 mg după 15-30 min
+354	În 2 min; 3 min la vârstnici
+355	20 mg
+356	Niciodată în tahicardia cu QRS larg, fracție de ejecție redusă, FA preexcitată sau după betablocant i.v.: stop cardiac.
+357	Nitroglicerină
+358	Trinitrat de gliceril
+359	Fiolă 50 mg/10 ml (5 mg/ml); 0,4 mg sublingual
+360	Edem pulmonar acut, durere toracică ischemică, urgență hipertensivă
+361	Sublingual: 0,4 mg la 5 min, până la 3 doze
+362	I.v.: începe cu 10 mcg/min, crește cu 5-20 mcg/min la 5 min
+363	Perfuzie: 50 mg în glucoză 5%, volum final 250 ml (200 mcg/ml)
+364	5-200 mcg/min
+365	Contraindicată în infarct de ventricul drept, TAs < 90 mmHg, stenoză aortică severă, sildenafil în ultimele 24 h sau tadalafil în ultimele 48 h.
+366	Nitroprusiat de sodiu
+367	Flacon 50 mg/2 ml
+368	Urgență hipertensivă, când nu ai altceva
+369	Începe cu 0,3 mcg/kg/min i.v., crește cu 0,5 mcg/kg/min la 5 min
+370	Perfuzie: 50 mg în glucoză 5%, volum final 250 ml (200 mcg/ml), ferită de lumină
+371	0,3-5 mcg/kg/min
+372	10 mcg/kg/min cel mult 10 min
+373	Ferește de lumină. Toxicitate cu cianuri la doze mari, insuficiență renală sau hepatică. Evită în hipertensiune intracraniană, ischemie coronariană și sarcină.
+374	Labetalol
+375	Fiolă 100 mg/20 ml (5 mg/ml)
+376	Urgență hipertensivă, AVC, preeclampsie, disecție de aortă
+377	10-20 mg i.v. în 2 min, apoi 20-80 mg la 10 min
+378	Sau perfuzie 2 mg/min, titrează 0,5-8 mg/min
+379	Bolus: nediluat. Perfuzie: 200 mg (40 ml) + 160 ml glucoză 5%, volum final 200 ml (1 mg/ml)
+380	0,5-8 mg/min
+381	300 mg cumulat
+382	Contraindicat în astm, bloc AV, bradicardie, insuficiență cardiacă acută și intoxicație cu cocaină. Dacă nu ai, folosește urapidil sau nicardipină.
+383	Nicardipină
+384	Fiolă 25 mg/10 ml (2,5 mg/ml)
+385	Urgență hipertensivă, AVC, preeclampsie
+386	Începe cu 5 mg/h i.v., crește cu 2,5 mg/h la 5-15 min
+387	Perfuzie: 25 mg în glucoză 5%, volum final 250 ml (0,1 mg/ml)
+388	3-15 mg/h
+389	15 mg/h
+390	Contraindicată în stenoza aortică severă. Tahicardie reflexă: în disecție dă întâi betablocant. Flebită.
+391	Urapidil
+392	Fiolă 50 mg/10 ml (5 mg/ml)
+393	Urgență hipertensivă, AVC
+394	12,5-25 mg i.v. în 20 s, repetă după 5 min la nevoie
+395	Apoi întreținere 9 mg/h (interval 5-40 mg/h)
+396	Bolus: nediluat. Perfuzie: 100 mg (20 ml) + 30 ml NaCl 0,9%, volum final 50 ml (2 mg/ml)
+397	5-40 mg/h
+398	Concentrație de cel mult 4 mg/ml
+399	Așteaptă 5 min între bolusuri: hipotensiune tardivă. Contraindicat în stenoza de istm aortic. Nu se găsește peste tot: folosește labetalol.
+400	Hidralazină
+401	Fiolă 20 mg/1 ml
+402	Hipertensiune severă în sarcină
+403	5 mg i.v. în 2 min, apoi 5-10 mg la 20 min
+404	20 mg în NaCl 0,9%, volum final 20 ml (1 mg/ml)
+405	În minimum 2 min
+406	20 mg, apoi schimbă medicamentul
+407	Hipotensiune imprevizibilă și întârziată. Tahicardie reflexă: evită în boala coronariană și disecția de aortă.
+408	Fentolamină
+409	Flacon pulbere 5 mg sau fiolă 10 mg/1 ml
+410	Criză de feocromocitom, hipertensiune prin cocaină, extravazare de vasopresor
+411	Criză: 1-5 mg i.v., repetă la 5-15 min
+412	Extravazare: 5-10 mg infiltrat în zonă în primele 12 h
+413	Criză: diluează la 1 mg/ml cu NaCl 0,9%. Extravazare: 5-10 mg în 10 ml NaCl 0,9%
+414	Bolus i.v. în 1 min
+415	15 mg pe doză
+416	Tahicardie și hipotensiune. În feocromocitom nu da niciodată betablocant înaintea alfa-blocării.
+417	Captopril
+418	Comprimat 25 mg
+419	Tensiune foarte mare fără afectare de organ
+420	25 mg p.o., repetă după 1-2 h la nevoie
+421	P.o.
+422	50 mg în primele ore
+423	Contraindicat în sarcină, angioedem în antecedente și stenoză bilaterală de arteră renală. Nu urmări normalizarea tensiunii în UPU.
+424	Amlodipină
+425	Comprimat 5 mg; comprimat 10 mg
+426	Tensiune foarte mare fără afectare de organ, inițierea sau reluarea tratamentului
+427	5 mg p.o. o dată pe zi; 2,5 mg la vârstnicul fragil
+428	10 mg/zi
+429	Efect lent, în ore: nu repeta în UPU așteptând efect rapid. Edeme gambiere.
+430	Furosemid
+431	Fiolă 20 mg/2 ml (10 mg/ml)
+432	Edem pulmonar acut, supraîncărcare de volum
+433	Fără diuretic acasă: 20-40 mg i.v.
+434	Cu diuretic de ansă p.o.: aceeași doză zilnică totală i.v. sau până la de 2,5 ori mai mult
+435	Răspuns slab: dublează doza sau 5-40 mg/h
+436	Bolus: nediluat. Perfuzie: 200 mg (20 ml) + 180 ml NaCl 0,9%, volum final 200 ml (1 mg/ml)
+437	I.v. cel mult 4 mg/min la doze mari; perfuzie 5-40 mg/h
+438	600 mg/zi
+439	Doze mari date repede → ototoxicitate. În edemul pulmonar hipertensiv dă întâi nitrați. Controlează K⁺ și Mg²⁺.
+440	Ketamină
+441	Flacon 500 mg/10 ml (50 mg/ml)
+442	Intubație în șoc sau astm, sedare procedurală, analgezie, agitație severă
+443	Intubație: 1-2 mg/kg i.v.; în șoc 0,5-1 mg/kg
+444	Sedare procedurală: 1 mg/kg i.v., apoi 0,25-0,5 mg/kg
+445	Analgezie: 0,1-0,3 mg/kg i.v. în 10-15 min
+446	Agitație: 4 mg/kg i.m.
+447	Bolus: diluează la 10 mg/ml cu NaCl 0,9%. Perfuzie: 500 mg în NaCl 0,9%, volum final 250 ml (2 mg/ml)
+448	Sedare: bolus în 1 min; analgezie în 10-15 min; perfuzie 0,1-2 mg/kg/h
+449	I.m. 5 mg/kg
+450	Verifică flaconul: există 10, 50 și 100 mg/ml. Bolus rapid → apnee. Laringospasm, reacții la trezire, vărsături.
+451	Etomidat
+452	Fiolă 20 mg/10 ml (2 mg/ml)
+453	Intubație la pacientul instabil
+454	Intubație: 0,3 mg/kg i.v.
+455	Șoc: 0,15-0,2 mg/kg i.v.
+456	În 30-60 s
+457	Doar doză unică: supresie suprarenaliană. Mioclonii. Fără efect analgezic. Dacă nu ai, folosește ketamină.
+458	Propofol
+459	Fiolă 200 mg/20 ml (10 mg/ml); flacon 1000 mg/100 ml
+460	Sedare procedurală, sedare după intubație, status epilepticus refractar
+461	Sedare procedurală: 0,5-1 mg/kg i.v., apoi 0,25-0,5 mg/kg la 1-3 min
+462	Intubație dacă e stabil: 1,5-2 mg/kg i.v.
+463	Ventilat: 0,3-4 mg/kg/h
+464	Perfuzie: 1000 mg în 100 ml, emulsie 1% nediluată (10 mg/ml)
+465	0,3-4 mg/kg/h
+466	4 mg/kg/h în perfuzie prelungită
+467	Hipotensiune și apnee: jumătate de doză la vârstnici sau în șoc. Fără efect analgezic. Aruncă flaconul deschis după 12 h.
+468	Midazolam
+469	Fiolă 15 mg/3 ml (5 mg/ml); fiolă 5 mg/5 ml (1 mg/ml)
+470	Status epilepticus, sedare, agitație
+471	Convulsii fără acces i.v.: 10 mg i.m. (> 40 kg)
+472	Sedare procedurală: 1-2 mg i.v. la 2-3 min
+473	Ventilat: 0,02-0,1 mg/kg/h
+474	Bolus: diluează la 1 mg/ml. Perfuzie: 50 mg în NaCl 0,9%, volum final 50 ml (1 mg/ml)
+475	Bolus în 2 min; perfuzie 0,02-0,1 mg/kg/h
+476	Circa 5 mg în total pentru sedare; 2,5-3,5 mg dacă > 60 de ani
+477	Două concentrații care seamănă: 1 și 5 mg/ml. Deprimare respiratorie, mai gravă cu opioide. Jumătate de doză la vârstnici.
+478	Fentanil
+479	Fiolă 500 mcg/10 ml (50 mcg/ml); fiolă 100 mcg/2 ml
+480	Durere severă, sedare procedurală, sedare după intubație
+481	Durere: 0,5-1 mcg/kg i.v. la 5-10 min
+482	Intubație: 1-3 mcg/kg i.v., cu 3 min înainte
+483	Ventilat: 0,5-5 mcg/kg/h
+484	Bolus: nediluat. Perfuzie: 500 mcg (10 ml) + 40 ml NaCl 0,9%, volum final 50 ml (10 mcg/ml)
+485	Bolus în 1-2 min; perfuzie 0,5-5 mcg/kg/h
+486	Micrograme, nu miligrame. Doză mare rapidă → rigiditate toracică. Ține la îndemână naloxonă și balon cu mască.
+487	Succinilcolină
+488	Suxametoniu
+489	Fiolă 100 mg/2 ml (50 mg/ml); flacon 200 mg/10 ml
+490	Intubație în secvență rapidă
+491	1-1,5 mg/kg i.v.
+492	Fără acces i.v.: 3-4 mg/kg i.m.
+493	150 mg i.m.
+494	Contraindicată: hiperpotasemie, arsuri sau strivire > 24-72 h, denervare, miopatie, hipertermie malignă. Atunci folosește rocuroniu.
+495	Rocuroniu
+496	Flacon 50 mg/5 ml (10 mg/ml)
+497	Intubație în secvență rapidă, curarizare la ventilați
+498	Intubație: 1,2 mg/kg i.v. (greutate ideală)
+499	Repetare: 0,1-0,2 mg/kg i.v.
+500	Paralizează 45-90 min: începe imediat sedarea și analgezia. Un pacient curarizat poate fi treaz.
+501	Sugammadex
+502	Flacon 200 mg/2 ml (100 mg/ml)
+503	Antagonizarea rocuroniului sau vecuroniului
+504	Antagonizare imediată după 1,2 mg/kg de rocuroniu: 16 mg/kg i.v.
+505	Bloc profund: 4 mg/kg i.v.
+506	Bloc moderat: 2 mg/kg i.v.
+507	Bolus i.v. în 10 s
+508	16 mg/kg
+509	Bradicardie și anafilaxie. Nu rezolvă o cale aeriană ratată. Scade efectul contraceptivelor hormonale timp de 7 zile.
+510	Dexmedetomidină
+511	Flacon 200 mcg/2 ml (100 mcg/ml)
+512	Sedare ușoară, agitație în timpul ventilației noninvazive
+513	0,2-1,4 mcg/kg/h i.v., de obicei fără doză de încărcare
+514	Perfuzie: 400 mcg în NaCl 0,9%, volum final 100 ml (4 mcg/ml)
+515	0,2-1,4 mcg/kg/h
+516	1,4 mcg/kg/h
+517	Bradicardie și hipotensiune. Nu ajunge ca sedativ unic la pacientul curarizat.
+518	Paracetamol
+519	Acetaminofen
+520	Flacon 1 g/100 ml (10 mg/ml); comprimat 500 mg
+521	Durere, febră
+522	1 g i.v. sau p.o. la 6-8 h
+523	Dacă < 50 kg: 15 mg/kg i.v. la 6 h
+524	Gata de folosit
+525	I.v. în 15 min
+526	4 g/zi; 3 g/zi sau mai puțin în malnutriție, consum de alcool sau boală hepatică
+527	Adună toate sursele, inclusiv antigripalele și combinațiile. Se fac erori de 10 ori între mg și ml.
+528	Metamizol
+529	Algocalmin
+530	Fiolă 2 g/5 ml (400 mg/ml)
+531	Durere severă, colică renală, febră care nu cedează la altceva
+532	1-2 g i.v. sau i.m. la 8 h
+533	1-2 g în 100 ml NaCl 0,9%
+534	În 15-20 min
+535	4 g/zi
+536	Interzis sau indisponibil în mai multe țări: agranulocitoză. Evită la discrazii sanguine în antecedente și în sarcină. Injectare rapidă → hipotensiune.
+537	Ibuprofen
+538	Comprimat 400 mg; comprimat 600 mg
+539	Durere ușoară-moderată, pericardită
+540	Durere: 400 mg p.o. la 6-8 h
+541	Pericardită: 600 mg p.o. la 8 h
+542	2,4 g/zi
+543	Evită în insuficiență renală, hemoragie digestivă, anticoagulare, insuficiență cardiacă și sarcină de la 20 de săptămâni. În pericardită adaugă inhibitor de pompă de protoni.
+544	Ketorolac
+545	Fiolă 30 mg/1 ml
+546	Colică renală, durere moderată-severă
+547	10-15 mg i.v. la 6 h
+548	Sau 30 mg i.m. doză unică; 15 mg dacă ≥ 65 de ani sau < 50 kg
+549	Nediluat sau în 50 ml NaCl 0,9%
+550	I.v. în minimum 15 s
+551	90 mg/zi; 60 mg/zi dacă ≥ 65 de ani sau < 50 kg. Cel mult 5 zile
+552	Peste 15 mg i.v. nu calmează mai bine. Contraindicat în insuficiență renală, risc de sângerare, ulcer peptic și sarcină.
+553	Diclofenac
+554	Fiolă 75 mg/3 ml; comprimat 50 mg
+555	Colică renală, durere musculoscheletală
+556	75 mg i.m. profund o dată, se poate repeta după 6 h
+557	50 mg p.o. la 8-12 h
+558	Nediluat, i.m.
+559	150 mg/zi
+560	Contraindicat în cardiopatie ischemică, insuficiență cardiacă, AVC, insuficiență renală, ulcer activ și sarcină de la 20 de săptămâni. Doar injecție gluteală profundă.
+561	Morfină
+562	Durere severă
+563	0,05-0,1 mg/kg i.v., apoi 2-3 mg la 5-10 min până cedează durerea
+564	Vârstnic sau fragil: 1-2 mg i.v. pe doză
+565	10 mg în NaCl 0,9%, volum final 10 ml (1 mg/ml)
+566	În 2-5 min
+567	Se acumulează în insuficiența renală: folosește fentanil. Hipotensiune, vărsături. Ține naloxona la îndemână.
+568	Tramadol
+569	Fiolă 100 mg/2 ml (50 mg/ml); capsulă 50 mg
+570	Durere moderată
+571	50-100 mg i.v. sau p.o. la 6-8 h
+572	100 mg în 100 ml NaCl 0,9%
+573	În 20-30 min
+574	400 mg/zi; 300 mg/zi dacă > 75 de ani
+575	Scade pragul convulsivant. Sindrom serotoninergic cu ISRS sau IMAO. Hipoglicemie. Vărsături dacă se dă repede.
+576	Butilscopolamină
+577	Butilbromură de hioscină
+578	Spasm biliar, intestinal sau vezical
+579	20 mg i.v. sau i.m., repetă după 30 min la nevoie
+580	I.v. lent, în 2-5 min
+581	100 mg/zi

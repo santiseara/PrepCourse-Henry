@@ -1,0 +1,581 @@
+1	Twój przewodnik dyżurowy
+2	Objaw, rozpoznanie albo lek
+3	Brak wyników. Spróbuj innego słowa albo otwórz listę według specjalizacji.
+4	Wyczyść
+5	Start
+6	Protokoły
+7	Narzędzia
+8	Zapisane
+9	Więcej
+10	Wstecz
+11	Liczą się minuty
+12	Te otwierasz w biegu
+13	180 protokołów w 4 tomach
+14	Ostatnio otwierane
+15	Twoje 5 bonusów
+16	To, co nie może czekać
+17	Kardiologia, pulmonologia, wstrząs i resuscytacja
+18	Ostre stany internistyczne
+19	Zaburzenia wodno-elektrolitowe, endokrynologia, nerki, zakażenia i przewód pokarmowy
+20	Neurologia i toksykologia
+21	Neurologia, ostre stany psychiatryczne i zatrucia
+22	Traumatologia, chirurgia, położnictwo
+23	Urazy, ostry brzuch, ginekologia i położnictwo
+24	Tom
+25	Protokół
+26	Protokoły: {n}
+27	Wszystkie
+28	Kardiologia
+29	Pulmonologia
+30	Wstrząs i resuscytacja
+31	Elektrolity
+32	Endokrynologia
+33	Nefrologia i urologia
+34	Choroby zakaźne
+35	Gastroenterologia
+36	Neurologia
+37	Ostre stany psychiatryczne
+38	Toksykologia
+39	Urazy
+40	Ostry dyżur chirurgiczny
+41	Położnictwo i ginekologia
+42	Zagrożenie
+43	MAKSYMALNE
+44	WYSOKIE
+45	UMIARKOWANE
+46	Zleć najpierw
+47	Podawaj w tej kolejności
+48	Warto pamiętać
+49	Uważaj na
+50	Wezwij lub przekaż, jeśli
+51	Zanim wyjdziesz z sali
+52	EKG cię ostrzega
+53	Inne nazwy
+54	Dotknij numeru, żeby zapisać godzinę podania
+55	Wyzeruj godziny
+56	Kopiuj zlecenie
+57	Skopiowano
+58	Zapisz
+59	Drukuj lub zapisz jako PDF
+60	Oblicz ml/h
+61	Leki w tym protokole
+62	Dalej
+63	Poprzedni
+64	Dawki dla dorosłych. Sprawdź dawkę, masę ciała pacjenta i protokół swojego szpitala.
+65	Dawki w kieszeni
+66	150 leków z dawką, rozcieńczeniem i szybkością wlewu
+67	40 skal punktowych
+68	Zaznacz odpowiedzi i odczytaj wynik
+69	30 gotowych kart
+70	Zlecenia i wypisy gotowe do skopiowania
+71	Tych 25 nie odsyłasz do domu
+72	Wyglądają niegroźnie, a wcale tacy nie są
+73	Kalkulator szybkości wlewu
+74	Wpisz masę ciała i dawkę, dostaniesz ml/h
+75	Resuscytacja
+76	Układ krążenia
+77	Drogi oddechowe i sedacja
+78	Ból
+79	Neurologia i psychiatria
+80	Układ oddechowy
+81	Leki przeciwdrobnoustrojowe
+82	Hormony, elektrolity i płyny
+83	Układ pokarmowy
+84	Odtrutki
+85	Krzepnięcie i krwawienia
+86	Położnictwo
+87	Dawka
+88	Rozcieńczenie
+89	Szybkość
+90	Maksimum
+91	Postać
+92	Wskazania
+93	Uwaga
+94	Suma
+95	pkt
+96	Odpowiedz na wszystkie pytania, żeby zobaczyć wynik
+97	Odpowiedzi: {a} z {b}
+98	Wynik
+99	Zlecenia
+100	Karta wypisowa
+101	Kopiuj
+102	Uzupełnij puste pola (___) przed podpisaniem.
+103	Zobacz protokół
+104	Wygląda na
+105	Może to być
+106	O co zapytać
+107	Co zlecić
+108	Zanim podpiszesz wypis
+109	Lek
+110	Masa ciała pacjenta (kg)
+111	Ilość leku w worku
+112	Objętość całkowita (ml)
+113	Ustaw pompę na
+114	ml/h
+115	Typowy zakres
+116	Dawka poza typowym zakresem. Sprawdź ją przed uruchomieniem pompy.
+117	Stężenie
+118	Szybka tabela dla tego pacjenta
+119	Ta dawka nie zależy od masy ciała.
+120	Rozcieńczenie standardowe
+121	Wpisz masę ciała, dawkę, ilość leku i objętość.
+122	mcg/kg/min
+123	mcg/min
+124	mg/kg/h
+125	mg/h
+126	mcg/kg/h
+127	j./h
+128	j./kg/h
+129	j./min
+130	g/h
+131	mg/min
+132	mg
+133	j.
+134	g
+135	Nic tu jeszcze nie ma. Dotknij gwiazdki przy dowolnym protokole, a będziesz go mieć tutaj pod ręką.
+136	Twoje zapisane protokoły
+137	Dodatki do przewodnika
+138	Na to, czego protokoły dla dorosłych nie obejmują
+139	Kup teraz
+140	Jednorazowa płatność. Dostajesz to e-mailem.
+141	Masz to już kupione? Sprawdź skrzynkę e-mail podaną przy płatności.
+142	Zamknij
+143	Rozmiar tekstu
+144	Tryb nocny
+145	Twój przewodnik w PDF
+146	Do druku albo na dyżur bez zasięgu
+147	180 protokołów, każdy na jednej stronie
+148	Dotknij wybranego pliku, poczekaj na podgląd i wybierz „Zapisz jako PDF” albo swoją drukarkę.
+149	Przygotowuję strony…
+150	Pomoc
+151	Jak używać przewodnika na dyżurze?
+152	Wpisz w wyszukiwarkę objaw, rozpoznanie albo lek. Protokół otwiera się z gotowym zleceniem: co zlecić najpierw, co podać i w jakiej kolejności, najczęstsze błędy i kiedy wezwać pomoc.
+153	Jak zapisać go w telefonie?
+154	iPhone: otwórz tę stronę w Safari, dotknij przycisku udostępniania i wybierz „Do ekranu początkowego”. Android: otwórz ją w Chrome, dotknij trzech kropek i wybierz „Dodaj do ekranu głównego”.
+155	Czy działa bez zasięgu?
+156	Żeby mieć pewność, że masz go bez zasięgu, zapisz w telefonie pliki PDF z zakładki Więcej.
+157	Czy obejmuje dzieci?
+158	Nie. Wszystkie dawki są dla dorosłych.
+159	Czy dostanę coś pocztą?
+160	Nie. To produkt w 100% cyfrowy: wszystko jest tutaj, bez logowania i bez abonamentu.
+161	W moim szpitalu robi się to inaczej. Czego się trzymać?
+162	Protokół twojego szpitala jest zawsze nadrzędny. Przewodnik opiera się na zaleceniach międzynarodowych i porządkuje całą resztę.
+163	Potrzebuję pomocy z zakupem
+164	Odpowiedz na e-mail, który przyszedł po zakupie, a pomożemy.
+165	Zanim zaczniesz
+166	Przewodnik do szybkiego sprawdzania dla lekarzy i wykwalifikowanego personelu medycznego. Nie zastępuje oceny klinicznej, konsultacji specjalisty, charakterystyki produktu leczniczego ani protokołów twojej placówki. Przed wydaniem zlecenia sprawdź każdą dawkę, rozcieńczenie i szybkość podawania, uwzględniając masę ciała, wiek, czynność nerek i wątroby, alergie, ciążę i interakcje.
+167	Spis treści
+168	Prywatny asystent AI na dyżury, na których jesteś sam: opisujesz przypadek i w kilka sekund dostajesz kolejność zleceń, dawki i czerwone flagi, o każdej porze nocy.
+169	Gotowe wpisy do dokumentacji SOR dla dolegliwości, które najczęściej kończą się w sądzie, oraz teksty na wypis: co powiedzieć i co napisać, żeby dokumentacja cię chroniła.
+170	Karty dla dorosłych nie obejmują dzieci. Ten dodatek tak: dawki na kg masy ciała, objętości i kolejność postępowania w pediatrycznych stanach nagłych, bez liczenia przy łóżku.
+171	Przypadki, których przybywa od grudnia do lutego, gotowe do zastosowania: zakażenia dróg oddechowych, zaostrzenia, upadki i inne, na najcięższe miesiące roku.
+172	Adrenalina
+173	Epinefryna
+174	Ampułka 1 mg/1 ml (1 mg/ml)
+175	NZK, anafilaksja, wstrząs
+176	NZK: 1 mg i.v. co 3-5 min
+177	Anafilaksja: 0,5 mg i.m. w przednio-boczną część uda (środek), powtarzać co 5 min
+178	Wstrząs lub oporna anafilaksja: 0,05-1 mcg/kg/min we wlewie i.v.
+179	Wlew: 4 mg w 5% glukozie, obj. końcowa 250 ml (16 mcg/ml)
+180	0,05-1 mcg/kg/min
+181	Miareczkować do efektu
+182	W anafilaksji z zachowanym tętnem pierwsza dawka i.m. Bolus 1 mg i.v. u pacjenta z tętnem może zabić.
+183	Noradrenalina
+184	Norepinefryna
+185	Ampułka 4 mg/4 ml (1 mg/ml)
+186	Wstrząs septyczny, wazodylatacyjny i kardiogenny
+187	Zacząć od 0,05-0,1 mcg/kg/min i.v.
+188	Miareczkować co 2-5 min do MAP ≥ 65 mmHg
+189	Wlew: 8 mg w 5% glukozie, obj. końcowa 250 ml (32 mcg/ml)
+190	Sprawdzić, czy etykieta podaje zasadę czy winian: 2 mg winianu = 1 mg zasady. Można zacząć przez dobrą żyłę obwodową, kontrolując wynaczynienie.
+191	Wazopresyna
+192	Argipresyna
+193	Ampułka 20 j./1 ml
+194	Wstrząs septyczny nieopanowany noradrenaliną
+195	Dołączyć 0,03 j./min i.v., gdy noradrenalina osiąga 0,25-0,5 mcg/kg/min
+196	Wlew: 20 j. w 0,9% NaCl, obj. końcowa 100 ml (0,2 j./ml)
+197	0,01-0,04 j./min, dawka stała
+198	0,04 j./min
+199	Nie przeliczać na kg. Wyższe dawki powodują niedokrwienie wieńcowe, palców i krezki.
+200	Dopamina
+201	Ampułka 200 mg/5 ml (40 mg/ml)
+202	Bradykardia z hipotensją; wazopresor drugiego rzutu
+203	Bradykardia lub wstrząs: 5-20 mcg/kg/min i.v., miareczkować
+204	Wlew: 400 mg w 5% glukozie, obj. końcowa 250 ml (1,6 mg/ml)
+205	5-20 mcg/kg/min
+206	20 mcg/kg/min
+207	Więcej arytmii niż po noradrenalinie. Mała dawka nie chroni nerek.
+208	Dobutamina
+209	Fiolka 250 mg/20 ml (12,5 mg/ml)
+210	Wstrząs kardiogenny, mały rzut serca
+211	Zacząć od 2-5 mcg/kg/min i.v., miareczkować co 10 min
+212	Wlew: 250 mg w 5% glukozie, obj. końcowa 250 ml (1 mg/ml)
+213	2-20 mcg/kg/min
+214	Rozszerza naczynia: przy ciśnieniu skurczowym < 90 mmHg najpierw noradrenalina. Tachykardia i arytmie.
+215	Milrynon
+216	Ampułka 10 mg/10 ml (1 mg/ml)
+217	Mały rzut serca, zwłaszcza u leczonych beta-blokerem
+218	0,375-0,75 mcg/kg/min i.v., zwykle bez dawki nasycającej
+219	Ciężka niewydolność nerek: zacząć od 0,2 mcg/kg/min
+220	Wlew: 20 mg (20 ml) + 80 ml 5% glukozy, obj. końcowa 100 ml (0,2 mg/ml)
+221	0,375-0,75 mcg/kg/min
+222	0,75 mcg/kg/min
+223	Hipotensja i arytmie. Kumuluje się w niewydolności nerek, działa jeszcze przez wiele godzin.
+224	Lewosimendan
+225	Fiolka 12,5 mg/5 ml (2,5 mg/ml)
+226	Ostra zdekompensowana niewydolność serca z małym rzutem
+227	0,1 mcg/kg/min i.v. przez 24 h
+228	Przy hipotensji: 0,05 mcg/kg/min
+229	Wlew: 12,5 mg w 5% glukozie, obj. końcowa 250 ml (50 mcg/ml)
+230	0,05-0,2 mcg/kg/min
+231	0,2 mcg/kg/min przez 24 h
+232	Unikać przy ciężkiej hipotensji lub CrCl < 30 ml/min. Na SOR bez dawki nasycającej. Działa przez wiele dni.
+233	Izoprenalina
+234	Izoproterenol
+235	Ampułka 0,2 mg/1 ml
+236	Bradykardia lub blok AV oporne na atropinę; torsade de pointes zależne od pauzy
+237	2-10 mcg/min i.v., miareczkować według częstości rytmu
+238	Wlew: 1 mg w 5% glukozie, obj. końcowa 250 ml (4 mcg/ml)
+239	2-10 mcg/min
+240	10 mcg/min (specjalista do 20 mcg/min)
+241	Zwiększa zapotrzebowanie mięśnia sercowego na tlen: unikać w ostrym niedokrwieniu. Przeciwwskazana we wrodzonym zespole długiego QT.
+242	Fenylefryna
+243	Ampułka 10 mg/1 ml
+244	Hipotensja po znieczuleniu lub z wazodylatacji, pomost do noradrenaliny
+245	Bolus: 50-200 mcg i.v. co 2-5 min
+246	Wlew: 10-200 mcg/min i.v.
+247	10 mg w 0,9% NaCl, obj. końcowa 100 ml (100 mcg/ml), do bolusów lub wlewu
+248	Bolus w 20-30 s. Wlew 10-200 mcg/min
+249	200 mcg/min
+250	Ampułka to 100 razy dawka bolusa: nigdy nie podawać bez rozcieńczenia. Odruchowa bradykardia.
+251	Atropina
+252	Ampułka 1 mg/1 ml (także 0,5 mg/1 ml)
+253	Objawowa bradykardia, zatrucie związkami fosforoorganicznymi
+254	Bradykardia: 1 mg i.v. co 3-5 min
+255	Związki fosforoorganiczne: 1-3 mg i.v., podwajać dawkę co 5 min, aż osłuchowo płuca będą czyste
+256	Bez rozcieńczania
+257	Szybki bolus i.v.
+258	3 mg w bradykardii; bez maksimum w zatruciu fosforoorganicznym
+259	Nieskuteczna w bloku poniżej węzła AV i po przeszczepieniu serca: przejść do stymulacji. Dawki < 0,5 mg mogą jeszcze bardziej zwolnić serce.
+260	Wodorowęglan sodu
+261	Fiolka 8,4% 50 ml (50 mEq, 1 mEq/ml)
+262	Zatrucie TLPD z szerokim QRS, hiperkaliemia z kwasicą, ciężka kwasica metaboliczna
+263	Zatrucie TLPD: 1-2 mEq/kg i.v. w bolusie, powtarzać do QRS < 100 ms lub pH 7,50-7,55
+264	pH ≤ 7,20 z ostrym uszkodzeniem nerek: 60-125 mEq i.v. w 30 min, powtarzać według gazometrii
+265	Bolus: bez rozcieńczania. W kwasicy: rozcieńczyć 1:1 wodą do wstrzykiwań (4,2%). Wlew: 150 mEq (150 ml) + 850 ml 5% glukozy, obj. końcowa 1 litr (150 mEq/l)
+266	Bolus w 1-5 min. Wlew 150-250 ml/h
+267	Przerwać przy pH 7,55
+268	Hipokaliemia, hipokalcemia, przeciążenie sodem. Nigdy w jednej linii z wapniem lub katecholaminami. Wymaga wydolnej wentylacji.
+269	Amiodaron
+270	Ampułka 150 mg/3 ml (50 mg/ml)
+271	VF lub VT bez tętna, stabilny VT, migotanie przedsionków w niewydolności serca
+272	NZK: 300 mg i.v. w bolusie po 3. defibrylacji, potem 150 mg po 5.
+273	Stabilna arytmia: 150 mg i.v. w 10 min, można powtórzyć, potem 1 mg/min przez 6 h, następnie 0,5 mg/min przez 18 h
+274	Dawka nasycająca: 150 mg w 100 ml 5% glukozy. Wlew: 900 mg w 5% glukozie, obj. końcowa 500 ml (1,8 mg/ml)
+275	Dawka nasycająca w 10 min lub dłużej. Potem 1 mg/min, następnie 0,5 mg/min
+276	2,2 g w 24 h
+277	Tylko w 5% glukozie. Przeciwwskazany w AF z preekscytacją i w torsade de pointes. Hipotensja przy szybkim podaniu. Zapalenie żyły: przy dłuższym wlewie linia centralna.
+278	Adenozyna
+279	Fiolka 6 mg/2 ml (3 mg/ml)
+280	Miarowy częstoskurcz nadkomorowy z wąskimi QRS
+281	6 mg i.v. w szybkim bolusie
+282	Bez odpowiedzi po 1-2 min: 12 mg, 12 mg można powtórzyć jeden raz
+283	Bez rozcieńczania, od razu przepłukać 20 ml 0,9% NaCl
+284	Bolus w 1-2 s do dużej żyły proksymalnej
+285	12 mg na dawkę (18 mg w niektórych wytycznych)
+286	Przeciwwskazana w ciężkiej astmie i niemiarowym częstoskurczu z szerokimi QRS. Zacząć od 3 mg przy dipirydamolu, karbamazepinie, po przeszczepieniu serca lub przez linię centralną.
+287	Lidokaina
+288	Lignokaina
+289	Ampułka 2% (20 mg/ml), bez konserwantów
+290	VF lub VT bez tętna, stabilny częstoskurcz komorowy, znieczulenie miejscowe
+291	NZK: 1-1,5 mg/kg i.v., potem 0,5-0,75 mg/kg co 5-10 min
+292	Stabilny VT: 1-1,5 mg/kg i.v. w 2-3 min, potem 1-4 mg/min
+293	Miejscowo: do 4,5 mg/kg bez adrenaliny, 7 mg/kg z adrenaliną
+294	Bolus: bez rozcieńczania. Wlew: 1 g w 5% glukozie, obj. końcowa 250 ml (4 mg/ml)
+295	1-4 mg/min
+296	3 mg/kg i.v. łącznie w bolusach; miejscowo 300 mg bez adrenaliny, 500 mg z adrenaliną
+297	Nigdy nie podawać i.v. preparatu z adrenaliną. Mrowienie wokół ust, senność lub drgawki → przerwać: toksyczność.
+298	Prokainamid
+299	Fiolka 1 g/10 ml (100 mg/ml)
+300	Stabilny monomorficzny VT, AF z preekscytacją
+301	10-17 mg/kg i.v. z szybkością 20-50 mg/min
+302	Potem 1-4 mg/min
+303	1 g w 0,9% NaCl, obj. końcowa 100 ml (10 mg/ml)
+304	20-50 mg/min (2-5 ml/min)
+305	17 mg/kg
+306	Przerwać, gdy QRS poszerza się o > 50%, wystąpi hipotensja lub arytmia ustąpi. Unikać przy długim QT i w niewydolności serca.
+307	Digoksyna
+308	Ampułka 0,5 mg/2 ml (0,25 mg/ml)
+309	Migotanie przedsionków z szybką czynnością komór i niewydolnością serca lub niskim ciśnieniem
+310	0,5 mg i.v., potem 0,25 mg i.v. co 6 h
+311	Osoby starsze lub niewydolność nerek: zmniejszyć dawkę o połowę
+312	0,5 mg w 50 ml 0,9% NaCl
+313	W 15-30 min
+314	1,5 mg w 24 h
+315	Najpierw wyrównać K⁺ i Mg²⁺. Zaczyna działać po kilku godzinach. Przeciwwskazana w AF z preekscytacją.
+316	Metoprolol
+317	Ampułka 5 mg/5 ml (1 mg/ml)
+318	Migotanie lub trzepotanie przedsionków, częstoskurcz nadkomorowy
+319	2,5-5 mg i.v. w 2 min, powtarzać co 5 min
+320	Każde 5 mg w 2-5 min
+321	15 mg i.v.
+322	Unikać w zdekompensowanej niewydolności serca, astmie, bloku AV, wstrząsie i AF z preekscytacją. Nie łączyć z werapamilem ani diltiazemem i.v.
+323	Esmolol
+324	Fiolka 100 mg/10 ml (10 mg/ml); worek 2500 mg/250 ml
+325	Rozwarstwienie aorty, częstoskurcz nadkomorowy, stan nagły nadciśnieniowy
+326	Dawka nasycająca: 500 mcg/kg i.v. w 1 min
+327	Potem 50 mcg/kg/min, zwiększać o 50 co 4-5 min
+328	Wlew: 2500 mg w 250 ml, worek gotowy do użycia (10 mg/ml)
+329	50-300 mcg/kg/min
+330	200 mcg/kg/min do kontroli częstości, 300 mcg/kg/min w nadciśnieniu
+331	W rozwarstwieniu podać przed lekiem rozszerzającym naczynia. Hipotensja ustępuje 10-30 min po odstawieniu. Jeśli niedostępny: labetalol.
+332	Propranolol
+333	Ampułka 1 mg/1 ml; tabletka 40 mg
+334	Przełom tarczycowy, tachykardia w tyreotoksykozie
+335	Przełom tarczycowy: 60-80 mg p.o. co 4-6 h
+336	Jeśli p.o. niemożliwe: 0,5-1 mg i.v. powoli, w razie potrzeby powtarzać co 5 min
+337	I.v. nie szybciej niż 1 mg/min
+338	I.v. początkowo 3 mg, z monitorowaniem EKG
+339	Przeciwwskazany w astmie. W niewydolności serca z małym rzutem zamiast niego esmolol na OIT.
+340	Diltiazem
+341	Fiolka 25 mg/5 ml (5 mg/ml)
+342	0,25 mg/kg i.v. w 2 min
+343	Po 15 min w razie potrzeby: 0,35 mg/kg i.v. w 2 min
+344	Potem 5-15 mg/h
+345	Bolus: bez rozcieńczania. Wlew: 125 mg (25 ml) + 100 ml 5% glukozy, obj. końcowa 125 ml (1 mg/ml)
+346	5-15 mg/h
+347	15 mg/h, do 24 h
+348	Przeciwwskazany przy obniżonej frakcji wyrzutowej, w AF z preekscytacją i częstoskurczu z szerokimi QRS. Jeśli brak postaci i.v.: werapamil lub metoprolol.
+349	Werapamil
+350	Ampułka 5 mg/2 ml (2,5 mg/ml)
+351	Częstoskurcz nadkomorowy, migotanie przedsionków bez niewydolności serca
+352	2,5-5 mg i.v. w 2 min
+353	Powtórzyć 5-10 mg po 15-30 min
+354	W 2 min; u osób starszych w 3 min
+355	20 mg
+356	Nigdy w częstoskurczu z szerokimi QRS, przy obniżonej frakcji wyrzutowej, w AF z preekscytacją ani po beta-blokerze i.v.: zatrzymanie krążenia.
+357	Nitrogliceryna
+358	Triazotan glicerolu
+359	Ampułka 50 mg/10 ml (5 mg/ml); 0,4 mg podjęzykowo
+360	Ostry obrzęk płuc, niedokrwienny ból w klatce piersiowej, stan nagły nadciśnieniowy
+361	Podjęzykowo: 0,4 mg co 5 min, do 3 dawek
+362	I.v.: zacząć od 10 mcg/min, zwiększać o 5-20 mcg/min co 5 min
+363	Wlew: 50 mg w 5% glukozie, obj. końcowa 250 ml (200 mcg/ml)
+364	5-200 mcg/min
+365	Przeciwwskazana w zawale prawej komory, przy ciśnieniu skurczowym < 90 mmHg, w ciężkiej stenozie aortalnej, po sildenafilu w ciągu 24 h lub tadalafilu w ciągu 48 h.
+366	Nitroprusydek sodu
+367	Fiolka 50 mg/2 ml
+368	Stan nagły nadciśnieniowy, gdy nic innego nie jest dostępne
+369	Zacząć od 0,3 mcg/kg/min i.v., zwiększać o 0,5 mcg/kg/min co 5 min
+370	Wlew: 50 mg w 5% glukozie, obj. końcowa 250 ml (200 mcg/ml), chronić przed światłem
+371	0,3-5 mcg/kg/min
+372	10 mcg/kg/min nie dłużej niż 10 min
+373	Chronić przed światłem. Zatrucie cyjankami przy dużej dawce, niewydolności nerek lub wątroby. Unikać przy podwyższonym ciśnieniu śródczaszkowym, niedokrwieniu wieńcowym i w ciąży.
+374	Labetalol
+375	Ampułka 100 mg/20 ml (5 mg/ml)
+376	Stan nagły nadciśnieniowy, udar mózgu, stan przedrzucawkowy, rozwarstwienie aorty
+377	10-20 mg i.v. w 2 min, potem 20-80 mg co 10 min
+378	Lub wlew 2 mg/min, miareczkować 0,5-8 mg/min
+379	Bolus: bez rozcieńczania. Wlew: 200 mg (40 ml) + 160 ml 5% glukozy, obj. końcowa 200 ml (1 mg/ml)
+380	0,5-8 mg/min
+381	300 mg łącznie
+382	Przeciwwskazany w astmie, bloku AV, bradykardii, ostrej niewydolności serca i zatruciu kokainą. Jeśli niedostępny: urapidyl lub nikardypina.
+383	Nikardypina
+384	Ampułka 25 mg/10 ml (2,5 mg/ml)
+385	Stan nagły nadciśnieniowy, udar mózgu, stan przedrzucawkowy
+386	Zacząć od 5 mg/h i.v., zwiększać o 2,5 mg/h co 5-15 min
+387	Wlew: 25 mg w 5% glukozie, obj. końcowa 250 ml (0,1 mg/ml)
+388	3-15 mg/h
+389	15 mg/h
+390	Przeciwwskazana w ciężkiej stenozie aortalnej. Odruchowa tachykardia: w rozwarstwieniu najpierw beta-bloker. Zapalenie żyły.
+391	Urapidyl
+392	Ampułka 50 mg/10 ml (5 mg/ml)
+393	Stan nagły nadciśnieniowy, udar mózgu
+394	12,5-25 mg i.v. w 20 s, w razie potrzeby powtórzyć po 5 min
+395	Potem podtrzymująco 9 mg/h (zakres 5-40 mg/h)
+396	Bolus: bez rozcieńczania. Wlew: 100 mg (20 ml) + 30 ml 0,9% NaCl, obj. końcowa 50 ml (2 mg/ml)
+397	5-40 mg/h
+398	Stężenie nie większe niż 4 mg/ml
+399	Odczekać 5 min między bolusami: późna hipotensja. Przeciwwskazany w zwężeniu cieśni aorty. Nie wszędzie dostępny: wtedy labetalol.
+400	Hydralazyna
+401	Ampułka 20 mg/1 ml
+402	Ciężkie nadciśnienie w ciąży
+403	5 mg i.v. w 2 min, potem 5-10 mg co 20 min
+404	20 mg w 0,9% NaCl, obj. końcowa 20 ml (1 mg/ml)
+405	W 2 min lub dłużej
+406	20 mg, potem zmienić lek
+407	Nieprzewidywalna i opóźniona hipotensja. Odruchowa tachykardia: unikać w chorobie wieńcowej i rozwarstwieniu aorty.
+408	Fentolamina
+409	Fiolka 5 mg (proszek) lub ampułka 10 mg/1 ml
+410	Przełom w guzie chromochłonnym, nadciśnienie po kokainie, wynaczynienie wazopresora
+411	Przełom: 1-5 mg i.v., powtarzać co 5-15 min
+412	Wynaczynienie: ostrzyknąć miejsce 5-10 mg w ciągu 12 h
+413	Przełom: rozcieńczyć 0,9% NaCl do 1 mg/ml. Wynaczynienie: 5-10 mg w 10 ml 0,9% NaCl
+414	Bolus i.v. w 1 min
+415	15 mg na dawkę
+416	Tachykardia i hipotensja. W guzie chromochłonnym nigdy beta-bloker przed alfa-blokadą.
+417	Kaptopryl
+418	Tabletka 25 mg
+419	Ciężkie nadciśnienie bez uszkodzenia narządów
+420	25 mg p.o., w razie potrzeby powtórzyć po 1-2 h
+421	Doustnie
+422	50 mg w pierwszych godzinach
+423	Przeciwwskazany w ciąży, po przebytym obrzęku naczynioruchowym i w obustronnym zwężeniu tętnic nerkowych. Na SOR nie dążyć do prawidłowego ciśnienia.
+424	Amlodypina
+425	Tabletka 5 mg; tabletka 10 mg
+426	Ciężkie nadciśnienie bez uszkodzenia narządów, włączenie lub wznowienie leczenia
+427	5 mg p.o. raz na dobę; 2,5 mg u osób starszych z zespołem kruchości
+428	10 mg/dobę
+429	Zaczyna działać po wielu godzinach: nie powtarzać na SOR w oczekiwaniu na szybki efekt. Obrzęki kostek.
+430	Furosemid
+431	Ampułka 20 mg/2 ml (10 mg/ml)
+432	Ostry obrzęk płuc, przewodnienie
+433	Bez wcześniejszego diuretyku: 20-40 mg i.v.
+434	Przy diuretyku pętlowym p.o.: ta sama dawka dobowa i.v. lub do 2,5 raza większa
+435	Przy słabej odpowiedzi: podwoić dawkę lub 5-40 mg/h
+436	Bolus: bez rozcieńczania. Wlew: 200 mg (20 ml) + 180 ml 0,9% NaCl, obj. końcowa 200 ml (1 mg/ml)
+437	Duże dawki i.v. nie szybciej niż 4 mg/min; wlew 5-40 mg/h
+438	600 mg/dobę
+439	Duże dawki podane szybko → ototoksyczność. W obrzęku płuc z nadciśnieniem najpierw azotany. Kontrolować K⁺ i Mg²⁺.
+440	Ketamina
+441	Fiolka 500 mg/10 ml (50 mg/ml)
+442	Intubacja we wstrząsie lub astmie, sedacja proceduralna, analgezja, silne pobudzenie
+443	Intubacja: 1-2 mg/kg i.v.; we wstrząsie 0,5-1 mg/kg
+444	Sedacja proceduralna: 1 mg/kg i.v., potem 0,25-0,5 mg/kg
+445	Analgezja: 0,1-0,3 mg/kg i.v. w 10-15 min
+446	Pobudzenie: 4 mg/kg i.m.
+447	Bolus: rozcieńczyć 0,9% NaCl do 10 mg/ml. Wlew: 500 mg w 0,9% NaCl, obj. końcowa 250 ml (2 mg/ml)
+448	Sedacja: bolus w 1 min; analgezja w 10-15 min; wlew 0,1-2 mg/kg/h
+449	I.m. 5 mg/kg
+450	Sprawdzić fiolkę: są 10, 50 i 100 mg/ml. Szybki bolus → bezdech. Kurcz krtani, reakcje przy wybudzaniu, wymioty.
+451	Etomidat
+452	Ampułka 20 mg/10 ml (2 mg/ml)
+453	Intubacja niestabilnego pacjenta
+454	Intubacja: 0,3 mg/kg i.v.
+455	Wstrząs: 0,15-0,2 mg/kg i.v.
+456	W 30-60 s
+457	Tylko jednorazowo: supresja nadnerczy. Mioklonie. Nie działa przeciwbólowo. Jeśli niedostępny: ketamina.
+458	Propofol
+459	Ampułka 200 mg/20 ml (10 mg/ml); fiolka 1000 mg/100 ml
+460	Sedacja proceduralna, sedacja po intubacji, oporny stan padaczkowy
+461	Sedacja proceduralna: 0,5-1 mg/kg i.v., potem 0,25-0,5 mg/kg co 1-3 min
+462	Intubacja, jeśli stabilny: 1,5-2 mg/kg i.v.
+463	Wentylowany: 0,3-4 mg/kg/h
+464	Wlew: 1000 mg w 100 ml, nierozcieńczona emulsja 1% (10 mg/ml)
+465	0,3-4 mg/kg/h
+466	4 mg/kg/h przy długotrwałym wlewie
+467	Hipotensja i bezdech: u osób starszych i we wstrząsie dawka o połowę mniejsza. Nie działa przeciwbólowo. Otwartą fiolkę wyrzucić po 12 h.
+468	Midazolam
+469	Ampułka 15 mg/3 ml (5 mg/ml); ampułka 5 mg/5 ml (1 mg/ml)
+470	Stan padaczkowy, sedacja, pobudzenie
+471	Drgawki bez dostępu i.v.: 10 mg i.m. (> 40 kg)
+472	Sedacja proceduralna: 1-2 mg i.v. co 2-3 min
+473	Wentylowany: 0,02-0,1 mg/kg/h
+474	Bolus: rozcieńczyć do 1 mg/ml. Wlew: 50 mg w 0,9% NaCl, obj. końcowa 50 ml (1 mg/ml)
+475	Bolus w 2 min; wlew 0,02-0,1 mg/kg/h
+476	Łącznie ok. 5 mg do sedacji; 2,5-3,5 mg w wieku > 60 lat
+477	Dwa podobnie wyglądające stężenia: 1 i 5 mg/ml. Depresja oddechowa, większa z opioidami. U osób starszych połowa dawki.
+478	Fentanyl
+479	Ampułka 500 mcg/10 ml (50 mcg/ml); ampułka 100 mcg/2 ml
+480	Silny ból, sedacja proceduralna, sedacja po intubacji
+481	Ból: 0,5-1 mcg/kg i.v. co 5-10 min
+482	Intubacja: 1-3 mcg/kg i.v., 3 min wcześniej
+483	Wentylowany: 0,5-5 mcg/kg/h
+484	Bolus: bez rozcieńczania. Wlew: 500 mcg (10 ml) + 40 ml 0,9% NaCl, obj. końcowa 50 ml (10 mcg/ml)
+485	Bolus w 1-2 min; wlew 0,5-5 mcg/kg/h
+486	Mikrogramy, nie miligramy. Duża dawka podana szybko → sztywność klatki piersiowej. Mieć pod ręką nalokson i worek samorozprężalny.
+487	Suksametonium
+488	Sukcynylocholina
+489	Ampułka 100 mg/2 ml (50 mg/ml); fiolka 200 mg/10 ml
+490	Szybka indukcja i intubacja (RSI)
+491	1-1,5 mg/kg i.v.
+492	Bez dostępu i.v.: 3-4 mg/kg i.m.
+493	150 mg i.m.
+494	Przeciwwskazane: hiperkaliemia, oparzenia lub zmiażdżenia > 24-72 h, odnerwienie, miopatia, hipertermia złośliwa. Wtedy rokuronium.
+495	Rokuronium
+496	Fiolka 50 mg/5 ml (10 mg/ml)
+497	Szybka indukcja i intubacja (RSI), zwiotczenie u wentylowanych
+498	Intubacja: 1,2 mg/kg i.v. (należna masa ciała)
+499	Powtórnie: 0,1-0,2 mg/kg i.v.
+500	Zwiotcza na 45-90 min: od razu włączyć sedację i analgezję. Zwiotczony pacjent może być przytomny.
+501	Sugammadeks
+502	Fiolka 200 mg/2 ml (100 mg/ml)
+503	Odwrócenie działania rokuronium lub wekuronium
+504	Natychmiastowe odwrócenie po 1,2 mg/kg rokuronium: 16 mg/kg i.v.
+505	Głęboki blok: 4 mg/kg i.v.
+506	Umiarkowany blok: 2 mg/kg i.v.
+507	Bolus i.v. w 10 s
+508	16 mg/kg
+509	Bradykardia i anafilaksja. Nie rozwiązuje problemu nieudanej intubacji. Osłabia antykoncepcję hormonalną na 7 dni.
+510	Deksmedetomidyna
+511	Fiolka 200 mcg/2 ml (100 mcg/ml)
+512	Płytka sedacja, pobudzenie podczas wentylacji nieinwazyjnej
+513	0,2-1,4 mcg/kg/h i.v., zwykle bez dawki nasycającej
+514	Wlew: 400 mcg w 0,9% NaCl, obj. końcowa 100 ml (4 mcg/ml)
+515	0,2-1,4 mcg/kg/h
+516	1,4 mcg/kg/h
+517	Bradykardia i hipotensja. Nie wystarcza jako jedyny lek sedujący u zwiotczonego pacjenta.
+518	Paracetamol
+519	Acetaminofen
+520	Fiolka 1 g/100 ml (10 mg/ml); tabletka 500 mg
+521	Ból, gorączka
+522	1 g i.v. lub p.o. co 6-8 h
+523	Przy < 50 kg: 15 mg/kg i.v. co 6 h
+524	Gotowy do użycia
+525	I.v. w 15 min
+526	4 g/dobę; 3 g/dobę lub mniej przy niedożywieniu, nadużywaniu alkoholu lub chorobie wątroby
+527	Zsumować wszystkie źródła, także leki na przeziębienie i preparaty złożone. Zdarzają się 10-krotne pomyłki między mg a ml.
+528	Metamizol
+529	Dipyron
+530	Ampułka 2 g/5 ml (400 mg/ml)
+531	Silny ból, kolka nerkowa, gorączka oporna na inne leki
+532	1-2 g i.v. lub i.m. co 8 h
+533	1-2 g w 100 ml 0,9% NaCl
+534	W 15-20 min
+535	4 g/dobę
+536	W niektórych krajach zakazany lub niedostępny: agranulocytoza. Unikać po przebytych zaburzeniach hematologicznych i w ciąży. Szybkie wstrzyknięcie → hipotensja.
+537	Ibuprofen
+538	Tabletka 400 mg; tabletka 600 mg
+539	Ból łagodny do umiarkowanego, zapalenie osierdzia
+540	Ból: 400 mg p.o. co 6-8 h
+541	Zapalenie osierdzia: 600 mg p.o. co 8 h
+542	2,4 g/dobę
+543	Unikać w niewydolności nerek, krwawieniu z przewodu pokarmowego, przy antykoagulacji, w niewydolności serca i w ciąży od 20 tygodnia. W zapaleniu osierdzia dodać inhibitor pompy protonowej.
+544	Ketorolak
+545	Ampułka 30 mg/1 ml
+546	Kolka nerkowa, ból umiarkowany do silnego
+547	10-15 mg i.v. co 6 h
+548	Lub 30 mg i.m. jednorazowo; 15 mg w wieku ≥ 65 lat lub przy < 50 kg
+549	Bez rozcieńczania lub w 50 ml 0,9% NaCl
+550	I.v. w co najmniej 15 s
+551	90 mg/dobę; 60 mg/dobę w wieku ≥ 65 lat lub przy < 50 kg. Nie dłużej niż 5 dni
+552	Więcej niż 15 mg i.v. nie działa silniej. Przeciwwskazany w niewydolności nerek, przy ryzyku krwawienia, w chorobie wrzodowej i w ciąży.
+553	Diklofenak
+554	Ampułka 75 mg/3 ml; tabletka 50 mg
+555	Kolka nerkowa, ból mięśniowo-szkieletowy
+556	75 mg głęboko i.m. jednorazowo, można powtórzyć po 6 h
+557	50 mg p.o. co 8-12 h
+558	Bez rozcieńczania, i.m.
+559	150 mg/dobę
+560	Przeciwwskazany w chorobie niedokrwiennej serca, niewydolności serca, po udarze, w niewydolności nerek, czynnym wrzodzie i w ciąży od 20 tygodnia. Tylko głęboko w mięsień pośladkowy.
+561	Morfina
+562	Silny ból
+563	0,05-0,1 mg/kg i.v., potem 2-3 mg co 5-10 min do ustąpienia bólu
+564	Osoby starsze lub osłabione: 1-2 mg i.v. na dawkę
+565	10 mg w 0,9% NaCl, obj. końcowa 10 ml (1 mg/ml)
+566	W 2-5 min
+567	Kumuluje się w niewydolności nerek: wtedy fentanyl. Hipotensja, wymioty. Mieć pod ręką nalokson.
+568	Tramadol
+569	Ampułka 100 mg/2 ml (50 mg/ml); kapsułka 50 mg
+570	Ból umiarkowany
+571	50-100 mg i.v. lub p.o. co 6-8 h
+572	100 mg w 100 ml 0,9% NaCl
+573	W 20-30 min
+574	400 mg/dobę; 300 mg/dobę w wieku > 75 lat
+575	Obniża próg drgawkowy. Zespół serotoninowy z SSRI lub IMAO. Hipoglikemia. Wymioty przy szybkim podaniu.
+576	Butylobromek hioscyny
+577	Butyloskopolamina
+578	Skurcz dróg żółciowych, jelit lub pęcherza moczowego
+579	20 mg i.v. lub i.m., w razie potrzeby powtórzyć po 30 min
+580	Powoli i.v., w 2-5 min
+581	100 mg/dobę

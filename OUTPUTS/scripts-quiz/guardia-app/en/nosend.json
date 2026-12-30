@@ -1,0 +1,594 @@
+[
+ {
+  "id": "n01",
+  "t": "Epigastric pain in a diabetic",
+  "looks": "Gastritis",
+  "is": "Inferior myocardial infarction",
+  "ask": [
+   "Did it start at rest or with effort?",
+   "Sweating, nausea or shortness of breath?",
+   "Diabetes, smoking, high blood pressure, coronary disease?",
+   "Is the abdomen soft and painless when pressed?"
+  ],
+  "req": [
+   "12-lead ECG within 10 min, plus right leads V3R-V4R if inferior changes",
+   "Posterior leads V7-V9 if ST depression in V1-V3",
+   "High-sensitivity troponin at 0 and 1-3 h"
+  ],
+  "rule": [
+   "Do not discharge until: two ECGs and serial troponins are normal",
+   "Relief with an antacid proves nothing",
+   "ST elevation → activate reperfusion, do not wait for troponin"
+  ],
+  "card": "002"
+ },
+ {
+  "id": "n02",
+  "t": "First renal colic after age 60",
+  "looks": "Kidney stone",
+  "is": "Leaking abdominal aortic aneurysm",
+  "ask": [
+   "Any previous stones?",
+   "Did you faint or feel faint?",
+   "Smoker, high blood pressure, known aneurysm or family history?",
+   "Pain in the back or groin that does not change with position?"
+  ],
+  "req": [
+   "Bedside aortic ultrasound now",
+   "CT angiography if aorta ≥ 3 cm and stable",
+   "Blood count, crossmatch, creatinine"
+  ],
+  "rule": [
+   "Do not discharge until: the aorta has been seen and measures < 3 cm",
+   "Blood in urine does not exclude an aneurysm",
+   "Hypotension with known aneurysm → operating room, not CT queue"
+  ],
+  "card": "165"
+ },
+ {
+  "id": "n03",
+  "t": "Sudden chest or back pain with normal ECG",
+  "looks": "Muscle strain",
+  "is": "Acute aortic dissection",
+  "ask": [
+   "Was it maximal from the first minute?",
+   "Does it move to the back, neck or abdomen?",
+   "Known aneurysm, Marfan syndrome, bicuspid valve or aortic surgery?",
+   "Fainting, weakness of a limb or loss of vision, even brief?"
+  ],
+  "req": [
+   "BP in both arms and pulses in four limbs",
+   "CT angiography of the whole aorta if risk is high",
+   "D-dimer only if risk is low (ADD-RS 0-1)",
+   "Bedside echo: effusion, aortic regurgitation"
+  ],
+  "rule": [
+   "Do not discharge until: the aortic dissection risk score is recorded and the matching test is negative",
+   "A normal chest X-ray does not exclude it",
+   "Do not give anticoagulants or thrombolytics while it is suspected"
+  ],
+  "card": "005"
+ },
+ {
+  "id": "n04",
+  "t": "Sudden headache that went away with a painkiller",
+  "looks": "Migraine",
+  "is": "Subarachnoid hemorrhage",
+  "ask": [
+   "Did it reach its maximum in less than 1 min?",
+   "Is it different from all your previous headaches?",
+   "Fainting, vomiting, seizure or neck pain at onset?",
+   "Did it start during effort or sex?",
+   "Family history of aneurysm?"
+  ],
+  "req": [
+   "Head CT without contrast, ideally within 6 h of onset",
+   "If > 6 h and CT normal: lumbar puncture or CT angiography",
+   "Neck stiffness, third nerve and fundus examination"
+  ],
+  "rule": [
+   "Do not discharge until: CT is normal within 6 h of onset, read by an expert, or lumbar puncture or CT angiography is normal",
+   "Relief with treatment does not exclude hemorrhage",
+   "Normal neurologic examination does not exclude it"
+  ],
+  "card": "105"
+ },
+ {
+  "id": "n05",
+  "t": "Fainting during exercise or without warning",
+  "looks": "Simple faint",
+  "is": "Arrhythmia or structural heart disease",
+  "ask": [
+   "Was it during effort or lying down?",
+   "Palpitations or chest pain before it?",
+   "Any warning such as heat, nausea or sweating?",
+   "Sudden death in the family before 50?",
+   "Known heart disease or QT-prolonging drugs?"
+  ],
+  "req": [
+   "12-lead ECG: QT, delta wave, Brugada pattern, block, hypertrophy",
+   "Continuous ECG monitoring",
+   "Echocardiogram if murmur, abnormal ECG or exertional",
+   "Troponin if chest pain or abnormal ECG"
+  ],
+  "rule": [
+   "Do not discharge until: ECG is normal and there is no cardiac red flag",
+   "Exertional syncope → admit or same-day cardiology",
+   "No sport until it has been studied"
+  ],
+  "card": "019"
+ },
+ {
+  "id": "n06",
+  "t": "Anxiety with breathlessness and fast pulse",
+  "looks": "Panic attack",
+  "is": "Pulmonary embolism",
+  "ask": [
+   "Recent surgery, immobility or long trip?",
+   "Estrogens, pregnancy or postpartum?",
+   "Cancer or previous clot?",
+   "Swelling or pain in one leg?",
+   "Pain when breathing in, coughing blood or fainting?"
+  ],
+  "req": [
+   "SpO2 at rest and walking, respiratory rate, ECG",
+   "Wells or PERC recorded in the chart",
+   "D-dimer or CT angiography according to probability"
+  ],
+  "rule": [
+   "Do not discharge until: pulse and SpO2 are back to normal and PE has been excluded with a rule or test",
+   "Panic is a diagnosis of exclusion, more so in a first episode",
+   "Clear lungs with hypoxemia = embolism until proven otherwise"
+  ],
+  "card": "024"
+ },
+ {
+  "id": "n07",
+  "t": "Lower abdominal pain in a woman of childbearing age",
+  "looks": "Period pain or cystitis",
+  "is": "Ectopic pregnancy",
+  "ask": [
+   "Date of last normal period?",
+   "Any bleeding, even light?",
+   "Shoulder pain or fainting?",
+   "Previous ectopic, tubal surgery, infection or intrauterine device?"
+  ],
+  "req": [
+   "Pregnancy test in every patient, whatever the history",
+   "Transvaginal ultrasound if positive, whatever the hCG level",
+   "Bedside ultrasound for free fluid",
+   "Blood group, Rh and blood count"
+  ],
+  "rule": [
+   "Do not discharge until: the pregnancy test is negative, or the pregnancy has been seen inside the uterus",
+   "Contraception, sterilization or a recent period do not exclude pregnancy",
+   "Positive test with empty uterus → gynecology today"
+  ],
+  "card": "168"
+ },
+ {
+  "id": "n08",
+  "t": "Low back pain with trouble urinating",
+  "looks": "Mechanical back pain",
+  "is": "Cauda equina syndrome",
+  "ask": [
+   "Difficulty starting, retention or incontinence?",
+   "Numbness between the legs or when wiping?",
+   "Weakness or pain in both legs?",
+   "Change in sexual function or bowel control?",
+   "Cancer?"
+  ],
+  "req": [
+   "Perineal sensation and anal tone",
+   "Residual urine by bladder scan",
+   "Emergency MRI of the lumbosacral spine"
+  ],
+  "rule": [
+   "Do not discharge until: perineal sensation, leg strength and urination are normal and recorded",
+   "Residual urine > 200 ml raises suspicion, a low volume does not exclude it",
+   "Clinical suspicion → MRI and spine surgery today, not outpatient"
+  ],
+  "card": "113"
+ },
+ {
+  "id": "n09",
+  "t": "Red leg with pain far worse than it looks",
+  "looks": "Cellulitis",
+  "is": "Necrotizing fasciitis",
+  "ask": [
+   "How many hours has it been spreading?",
+   "Pain beyond the red area, or numb skin?",
+   "Diabetes, immunosuppression, cirrhosis or injected drugs?",
+   "Recent wound, surgery, varicella or childbirth?"
+  ],
+  "req": [
+   "Mark the edge and reexamine at 1-2 h",
+   "Lactate, creatinine, sodium, CK, blood count, C-reactive protein",
+   "Surgical consultation at the bedside",
+   "CT only if it does not delay surgery"
+  ],
+  "rule": [
+   "Do not discharge until: pain is proportionate and the edge has not moved on reexamination",
+   "Bullae, purple skin, crepitus or shock → operating room",
+   "Low LRINEC or normal X-ray does not exclude it"
+  ],
+  "card": "080"
+ },
+ {
+  "id": "n10",
+  "t": "Terrible abdominal pain with a soft abdomen",
+  "looks": "Gastroenteritis or constipation",
+  "is": "Acute mesenteric ischemia",
+  "ask": [
+   "Atrial fibrillation or recent infarction?",
+   "Sudden onset followed by vomiting or diarrhea?",
+   "Pain after meals and weight loss in previous months?",
+   "Previous clots or missed anticoagulant?"
+  ],
+  "req": [
+   "Triphasic CT angiography now, do not wait for creatinine",
+   "Lactate and blood gas",
+   "ECG",
+   "Urgent surgical consultation"
+  ],
+  "rule": [
+   "Do not discharge until: CT angiography is normal, if pain is out of proportion",
+   "A normal lactate does not exclude it",
+   "Do not diagnose gastroenteritis in an older patient without diarrhea"
+  ],
+  "card": "164"
+ },
+ {
+  "id": "n11",
+  "t": "Vertigo and vomiting with vascular risk",
+  "looks": "Labyrinthitis",
+  "is": "Cerebellar or brainstem stroke",
+  "ask": [
+   "Is it continuous, or only on moving the head?",
+   "Can you stand and walk without help?",
+   "Headache or neck pain, double vision, trouble speaking or swallowing?",
+   "New hearing loss?",
+   "High blood pressure, diabetes, atrial fibrillation, neck trauma?"
+  ],
+  "req": [
+   "Gait: have the patient walk",
+   "HINTS by a trained examiner if vertigo is continuous with nystagmus",
+   "MRI with diffusion and CT angiography if any central sign",
+   "Glucose and ECG"
+  ],
+  "rule": [
+   "Do not discharge until: the patient walks unaided and has no central sign",
+   "A normal CT does not exclude posterior fossa stroke",
+   "If MRI is normal in the first 48 h and suspicion persists, repeat it"
+  ],
+  "card": "110"
+ },
+ {
+  "id": "n12",
+  "t": "Flu-like illness with petechiae or severe limb pain",
+  "looks": "Influenza",
+  "is": "Meningococcal sepsis or meningitis",
+  "ask": [
+   "How many hours from onset to now?",
+   "Any new spots on the skin?",
+   "Headache, neck pain or light hurts?",
+   "Contact with a case, dormitory, no spleen?"
+  ],
+  "req": [
+   "Undress completely and press the spots with a glass",
+   "Lactate, blood cultures, blood count, coagulation",
+   "Lumbar puncture if no contraindication, without delaying the antibiotic"
+  ],
+  "rule": [
+   "Do not discharge until: the whole skin has been examined and vital signs are normal",
+   "Non-blanching spots with fever → ceftriaxone 2 g IV immediately",
+   "Absence of neck stiffness does not exclude it"
+  ],
+  "card": "075"
+ },
+ {
+  "id": "n13",
+  "t": "Headache and nausea in several people at home",
+  "looks": "Viral infection or food poisoning",
+  "is": "Carbon monoxide poisoning",
+  "ask": [
+   "Is anyone else, or a pet, ill in the same place?",
+   "Heater, stove, boiler, generator or fire?",
+   "Does it improve when you go outside?",
+   "Did you faint, even briefly?",
+   "Pregnant?"
+  ],
+  "req": [
+   "Carboxyhemoglobin by co-oximetry, venous or arterial",
+   "ECG and troponin",
+   "Lactate and pregnancy test"
+  ],
+  "rule": [
+   "Do not discharge until: carboxyhemoglobin is known, interpreted with time since exposure and oxygen given",
+   "Normal SpO2 on a pulse oximeter excludes nothing",
+   "Nobody returns home until the source has been checked"
+  ],
+  "card": "135"
+ },
+ {
+  "id": "n14",
+  "t": "Vomiting and abdominal pain in a young person",
+  "looks": "Gastroenteritis",
+  "is": "Diabetic ketoacidosis",
+  "ask": [
+   "More thirst and urine in the last weeks?",
+   "Weight loss?",
+   "Diabetes, missed insulin or pump failure?",
+   "SGLT2 inhibitor?"
+  ],
+  "req": [
+   "Capillary glucose in everyone who vomits",
+   "Blood ketones, or urine ketones if unavailable",
+   "Venous gas and electrolytes"
+  ],
+  "rule": [
+   "Do not discharge until: glucose is known and, if high or on an SGLT2 inhibitor, ketones and pH are normal",
+   "Deep breathing with clear lungs is acidosis, not anxiety",
+   "Normal glucose does not exclude it with SGLT2 inhibitors, pregnancy or fasting"
+  ],
+  "card": "058"
+ },
+ {
+  "id": "n15",
+  "t": "Lower abdominal pain and vomiting in a young man",
+  "looks": "Appendicitis or colic",
+  "is": "Testicular torsion",
+  "ask": [
+   "Exact time of onset?",
+   "Any testicular pain, even brief or in the past?",
+   "Did it start suddenly or during sleep?",
+   "Fever or burning urine?"
+  ],
+  "req": [
+   "Examine the testicles in every man with abdominal pain",
+   "Cremasteric reflex, high or horizontal testicle",
+   "Immediate urology. Doppler only if it does not delay surgery"
+  ],
+  "rule": [
+   "Do not discharge until: both testicles have been examined and are normal",
+   "High suspicion → exploration within 6 h of onset, no waiting for ultrasound",
+   "Normal Doppler with typical pain does not exclude it"
+  ],
+  "card": "167"
+ },
+ {
+  "id": "n16",
+  "t": "Older patient on anticoagulants after a minor fall",
+  "looks": "Simple bruise",
+  "is": "Intracranial hemorrhage",
+  "ask": [
+   "Which anticoagulant or antiplatelet, and time of the last dose?",
+   "Did the head hit anything?",
+   "Headache, vomiting or change in behavior?",
+   "Why did the fall happen: syncope, stroke, infection?"
+  ],
+  "req": [
+   "Head CT even with GCS 15 and no symptoms",
+   "INR if on warfarin, blood count, creatinine",
+   "Cervical spine assessment and hip examination"
+  ],
+  "rule": [
+   "Do not discharge until: CT is normal and someone will watch the patient for 24 h",
+   "New symptoms after a normal CT → repeat it",
+   "Bleeding on CT → reverse the anticoagulant immediately"
+  ],
+  "card": "144"
+ },
+ {
+  "id": "n17",
+  "t": "Older patient who is just weak or not themselves",
+  "looks": "Old age or dementia",
+  "is": "Sepsis",
+  "ask": [
+   "What was the patient like 3 days ago?",
+   "Eating, drinking and urinating?",
+   "New confusion or falls?",
+   "Catheter, ulcers, recent admission or antibiotics?"
+  ],
+  "req": [
+   "Full vital signs with respiratory rate, and NEWS2",
+   "Lactate, blood count, creatinine, glucose, electrolytes",
+   "Urine, chest X-ray, skin and abdomen",
+   "ECG and troponin"
+  ],
+  "rule": [
+   "Do not discharge until: there is a proven cause and vital signs are at baseline",
+   "No fever does not exclude infection in older people",
+   "Do not blame bacteria in urine without urinary symptoms and stop looking"
+  ],
+  "card": "074"
+ },
+ {
+  "id": "n18",
+  "t": "Fever after chemotherapy, looks well",
+  "looks": "Viral infection",
+  "is": "Febrile neutropenia",
+  "ask": [
+   "Date of last chemotherapy?",
+   "Highest temperature at home?",
+   "Central line, or chills when it is used?",
+   "Previous resistant bacteria?"
+  ],
+  "req": [
+   "Blood count with differential, urgent",
+   "Blood cultures: peripheral and from the line",
+   "Lactate, creatinine, liver tests, chest X-ray if respiratory symptoms"
+  ],
+  "rule": [
+   "Do not discharge until: the neutrophil count is known",
+   "First antibiotic dose within 60 min, before the results",
+   "Only MASCC ≥ 21, stable, with support and oncology agreement may go home"
+  ],
+  "card": "081"
+ },
+ {
+  "id": "n19",
+  "t": "Back pain with fever",
+  "looks": "Muscle pain or kidney infection",
+  "is": "Spinal epidural abscess",
+  "ask": [
+   "Injected drugs, diabetes, immunosuppression or dialysis?",
+   "Recent bacteremia, spinal injection or surgery?",
+   "Night pain or pain at one exact point?",
+   "Weakness, numbness or trouble urinating?"
+  ],
+  "req": [
+   "C-reactive protein and sedimentation rate, blood count, 2 sets of blood cultures",
+   "MRI of the whole spine with contrast",
+   "Neurologic examination and residual urine"
+  ],
+  "rule": [
+   "Do not discharge until: MRI is normal, or both inflammatory markers are normal with no risk factor and no deficit",
+   "Do not wait for the deficit: once paralysis appears it may be permanent",
+   "Fever, back pain and deficit → MRI, antibiotics and surgeon now"
+  ],
+  "card": "113"
+ },
+ {
+  "id": "n20",
+  "t": "Tingling and heavy legs after a recent infection",
+  "looks": "Anxiety or tiredness",
+  "is": "Guillain-Barré syndrome",
+  "ask": [
+   "Is it climbing from the feet upward?",
+   "Diarrhea or respiratory infection in the last 6 weeks?",
+   "Difficulty with stairs or getting up?",
+   "Trouble swallowing, breathing or with facial movement?"
+  ],
+  "req": [
+   "Reflexes: reduced or absent",
+   "Forced vital capacity, repeated every 2-4 h",
+   "Potassium, CK, ECG",
+   "Lumbar puncture and neurology"
+  ],
+  "rule": [
+   "Do not discharge until: strength, reflexes and gait are normal",
+   "Normal SpO2 is no reassurance: it falls late",
+   "Vital capacity < 20 ml/kg or rapid fall → ICU"
+  ],
+  "card": "111"
+ },
+ {
+  "id": "n21",
+  "t": "Upper abdominal pain or headache after 20 weeks of pregnancy",
+  "looks": "Heartburn or tension headache",
+  "is": "Severe preeclampsia or HELLP syndrome",
+  "ask": [
+   "Weeks of pregnancy, or days since delivery?",
+   "Flashing lights or blurred vision?",
+   "Sudden swelling, nausea or malaise?",
+   "High blood pressure now or in another pregnancy?"
+  ],
+  "req": [
+   "BP measured properly, repeated within 15 min if ≥ 160/110 mmHg",
+   "Platelets, transaminases, creatinine, LDH",
+   "Protein/creatinine ratio in urine",
+   "Fetal assessment and obstetrics"
+  ],
+  "rule": [
+   "Do not discharge until: BP is < 140/90 mmHg and platelets and transaminases are normal",
+   "It can occur up to 6 weeks after delivery",
+   "HELLP can occur with normal BP and no protein in urine"
+  ],
+  "card": "173"
+ },
+ {
+  "id": "n22",
+  "t": "Vomiting and low BP in a patient on steroids",
+  "looks": "Gastroenteritis",
+  "is": "Adrenal crisis",
+  "ask": [
+   "Steroids by any route, and when were they stopped or missed?",
+   "Addison disease, pituitary or adrenal surgery?",
+   "Recent infection, surgery or trauma?",
+   "Checkpoint inhibitor immunotherapy?"
+  ],
+  "req": [
+   "Sodium, potassium, glucose, creatinine",
+   "Cortisol and ACTH if possible, without delaying treatment",
+   "Look for the trigger: infection, infarction"
+  ],
+  "rule": [
+   "Do not discharge until: BP is normal without fluids and oral steroid is tolerated",
+   "If suspected: hydrocortisone 100 mg IV or IM immediately",
+   "Vomiting in a steroid-dependent patient = injection, not tablets"
+  ],
+  "card": "065"
+ },
+ {
+  "id": "n23",
+  "t": "Fever after travel to the tropics",
+  "looks": "Influenza",
+  "is": "Malaria",
+  "ask": [
+   "Which countries, and when did you return?",
+   "Prophylaxis: which drug and was it completed?",
+   "Any fever in the last days, even if absent now?",
+   "Pregnant, no spleen or immunosuppressed?",
+   "Dark urine, jaundice or confusion?"
+  ],
+  "req": [
+   "Rapid test and thick and thin blood films today",
+   "Repeat every 12-24 h up to 3 times if negative",
+   "Blood count, glucose, creatinine, bilirubin, lactate"
+  ],
+  "rule": [
+   "Do not discharge until: the first test is negative and the repeats are arranged",
+   "Prophylaxis does not exclude malaria",
+   "Falciparum or any severity sign → admit, IV artesunate if severe"
+  ],
+  "card": "085"
+ },
+ {
+  "id": "n24",
+  "t": "Took many acetaminophen tablets and feels fine",
+  "looks": "No poisoning",
+  "is": "Acetaminophen overdose before liver failure",
+  "ask": [
+   "Exact amount, product and time?",
+   "Single dose, or repeated over hours or days?",
+   "Other drugs or alcohol?",
+   "Was there intention to self-harm?"
+  ],
+  "req": [
+   "Acetaminophen level at ≥ 4 h after ingestion",
+   "ALT, INR, creatinine, venous gas",
+   "ECG and other drug levels as indicated"
+  ],
+  "rule": [
+   "Do not discharge until: the level is below the treatment line and ALT is normal",
+   "Unknown time, staggered ingestion or > 8 h with a toxic dose → start acetylcysteine without waiting for the level",
+   "No symptoms in the first 24 h means nothing. Mental health assessment always"
+  ],
+  "card": "126"
+ },
+ {
+  "id": "n25",
+  "t": "Leg pain that increases inside a cast or after a blow",
+  "looks": "Expected fracture pain",
+  "is": "Compartment syndrome",
+  "ask": [
+   "Is it getting worse despite analgesia?",
+   "Does it hurt when toes or fingers are moved?",
+   "Tingling or numbness?",
+   "Crush, tight bandage or anticoagulant?"
+  ],
+  "req": [
+   "Open the cast and all dressings down to the skin",
+   "Passive stretch pain, tension, sensation. Repeat every 30-60 min",
+   "Compartment pressure if in doubt or patient unconscious",
+   "CK, potassium, creatinine"
+  ],
+  "rule": [
+   "Do not discharge until: pain is controlled and passive stretch is painless",
+   "A palpable pulse does not exclude it",
+   "Clinical diagnosis → fasciotomy within 6 h, do not wait for tests"
+  ],
+  "card": "152"
+ }
+]

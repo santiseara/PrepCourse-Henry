@@ -1,0 +1,2529 @@
+[
+ {
+  "id": "047",
+  "sp": "electro",
+  "t": "Hyperkalemia",
+  "s": "Potassium ≥ 6 mEq/L or ECG changes",
+  "sev": "high",
+  "k": [
+   [
+    "≥ 6 mEq/L",
+    "serum potassium"
+   ],
+   [
+    "Peaked T waves",
+    "first ECG sign"
+   ],
+   [
+    "Wide QRS",
+    "already urgent"
+   ]
+  ],
+  "ask": [
+   "12-lead ECG now, before the lab",
+   "Electrolytes and blood gas",
+   "Urea, creatinine, glucose",
+   "Digoxin?"
+  ],
+  "pearl": "Calcium does not lower potassium: it protects the heart for 30-60 min.",
+  "steps": [
+   {
+    "h": "ECG changes: protect the heart",
+    "d": [
+     "Calcium gluconate 10% · 10-30 ml IV"
+    ],
+    "n": "10 ml over 5-10 min, repeat if ECG changes persist, or 30 ml over 10 min (UKKA). On digoxin: over 20-30 min."
+   },
+   {
+    "h": "Shift K⁺ into the cells",
+    "d": [
+     "Regular insulin · 10 units IV",
+     "Glucose · 25 g IV (50 ml of 50% or 250 ml of 10%)",
+     "Albuterol nebulized · 10-20 mg"
+    ],
+    "n": "Insulin with glucose over 15-30 min. Albuterol 10 mg if coronary disease."
+   },
+   {
+    "h": "Starting glucose < 126 mg/dL (7 mmol/L)?",
+    "d": [
+     "Glucose 10% · 50 ml/h IV for 5 h"
+    ],
+    "n": "After insulin-glucose."
+   },
+   {
+    "h": "Metabolic acidosis with pH < 7.2?",
+    "d": [
+     "Sodium bicarbonate · 50 mEq IV"
+    ],
+    "n": "50 ml of 8.4% over 5-10 min. Not routine."
+   },
+   {
+    "h": "Remove K⁺",
+    "d": [
+     "Furosemide · 40-80 mg IV slowly",
+     "Sodium zirconium cyclosilicate · 10 g PO every 8 h"
+    ],
+    "n": "Furosemide only if urine output is preserved. Binder: up to 72 h."
+   }
+  ],
+  "warn": [
+   "Calcium and bicarbonate in the same line: they precipitate",
+   "Insulin without hourly glucose: late hypoglycemia, worse in renal failure",
+   "Trusting a normal ECG"
+  ],
+  "call": [
+   "ECG does not normalize, anuria, K⁺ ≥ 6.5 despite treatment or dialysis patient → ICU and nephrology"
+  ],
+  "out": [
+   "Repeat ECG",
+   "K⁺ at 1, 2, 4 and 6 h",
+   "Hourly glucose for 6 h",
+   "ACE inhibitor, spironolactone, K⁺ supplements stopped"
+  ],
+  "kw": [
+   "high potassium",
+   "weakness",
+   "peaked T",
+   "dialysis",
+   "renal failure"
+  ],
+  "ref": "UKKA 2023, ERC 2021",
+  "ecg": [
+   [
+    "Peaked T",
+    "peakedT"
+   ],
+   [
+    "Wide QRS",
+    "wideQRS"
+   ]
+  ]
+ },
+ {
+  "id": "048",
+  "sp": "electro",
+  "t": "Hypokalemia",
+  "s": "K⁺ < 3.5 mEq/L; severe if < 2.5 or ECG changes",
+  "sev": "high",
+  "k": [
+   [
+    "< 2.5 mEq/L",
+    "severe"
+   ],
+   [
+    "U waves, long QT",
+    "ECG signs"
+   ],
+   [
+    "Low Mg²⁺",
+    "usual partner"
+   ]
+  ],
+  "ask": [
+   "12-lead ECG",
+   "Electrolytes with magnesium",
+   "Creatinine and blood gas",
+   "Diuretics, vomiting, diarrhea, insulin, beta-agonists?"
+  ],
+  "pearl": "If potassium will not rise, magnesium is low: replace both.",
+  "steps": [
+   {
+    "h": "Mild, no ECG changes (3.0-3.4)",
+    "d": [
+     "Potassium chloride · 20-40 mEq PO, 2-3 times daily"
+    ],
+    "n": "With food."
+   },
+   {
+    "h": "< 3.0, ECG changes or cannot swallow",
+    "d": [
+     "Potassium chloride · 40 mEq in 1 L NaCl 0.9% IV"
+    ],
+    "n": "At 250 ml/h = 10 mEq/h. Safe by peripheral line."
+   },
+   {
+    "h": "< 2.5 with arrhythmia or paralysis",
+    "d": [
+     "Potassium chloride · up to 20 mEq/h IV"
+    ],
+    "n": "By infusion pump, central line preferred, continuous ECG."
+   },
+   {
+    "h": "Low magnesium, long QT or refractory",
+    "d": [
+     "Magnesium sulfate · 2 g IV"
+    ],
+    "n": "In 100 ml NaCl 0.9% over 30-60 min. Torsades: over 10 min."
+   },
+   {
+    "h": "Arrest or imminent arrest",
+    "d": [
+     "Potassium chloride · 20 mEq IV over 10 min",
+     "Then 10 mEq IV over 5-10 min"
+    ],
+    "n": "Diluted, central line, resuscitation team present."
+   }
+  ],
+  "warn": [
+   "IV push of undiluted potassium: kills",
+   "Diluting in glucose: insulin release lowers K⁺ further",
+   "Full doses in renal failure: halve and recheck early"
+  ],
+  "call": [
+   "K⁺ < 2.5, arrhythmia, respiratory weakness or need for > 10 mEq/h → monitored bed or ICU"
+  ],
+  "out": [
+   "K⁺ every 2-4 h during IV replacement",
+   "Repeat ECG",
+   "Mg²⁺ corrected",
+   "Cause identified and drug stopped"
+  ],
+  "kw": [
+   "low potassium",
+   "weakness",
+   "cramps",
+   "U wave",
+   "diuretics",
+   "paralysis"
+  ],
+  "ref": "ERC 2021, AHA 2020",
+  "ecg": [
+   [
+    "Torsades risk",
+    "torsades"
+   ]
+  ]
+ },
+ {
+  "id": "049",
+  "sp": "electro",
+  "t": "Severe symptomatic hyponatremia",
+  "s": "Low sodium with seizure, coma, vomiting or respiratory distress",
+  "sev": "max",
+  "k": [
+   [
+    "Seizure or coma",
+    "treat before the cause"
+   ],
+   [
+    "+5 mEq/L",
+    "rise that reverses edema"
+   ],
+   [
+    "≤ 10 mEq/L",
+    "maximum in first 24 h"
+   ]
+  ],
+  "ask": [
+   "Sodium, potassium, glucose",
+   "Serum osmolality, urine osmolality and urine sodium",
+   "Creatinine, blood gas",
+   "CT head if focal signs, trauma or no improvement"
+  ],
+  "pearl": "Symptoms, not the number, decide hypertonic saline.",
+  "steps": [
+   {
+    "h": "Secure airway, oxygen, monitor",
+    "d": []
+   },
+   {
+    "h": "Hypertonic saline now",
+    "d": [
+     "NaCl 3% · 150 ml IV over 20 min"
+    ],
+    "n": "Peripheral line acceptable. No 3% bag: remove 55 ml from 500 ml NaCl 0.9% and add 55 ml NaCl 20%."
+   },
+   {
+    "h": "Check Na⁺ at 20 min; still symptomatic?",
+    "d": [
+     "NaCl 3% · repeat 150 ml over 20 min"
+    ],
+    "n": "Until symptoms resolve or Na⁺ rises 5 mEq/L; usually maximum 3 boluses."
+   },
+   {
+    "h": "Improved: stop hypertonic",
+    "d": [
+     "NaCl 0.9% · minimum volume to keep the line open"
+    ],
+    "n": "Then start cause-specific treatment."
+   },
+   {
+    "h": "Rising too fast (> 10 in 24 h)",
+    "d": [
+     "Glucose 5% · 10 ml/kg IV over 1 h",
+     "Desmopressin · 2 mcg IV"
+    ],
+    "n": "With expert advice. Desmopressin at most every 8 h."
+   }
+  ],
+  "warn": [
+   "Correcting to normal: osmotic demyelination, irreversible",
+   "Alcoholism, malnutrition, liver disease, low K⁺ or Na⁺ ≤ 105: limit to 8 mEq/L in 24 h",
+   "NaCl 0.9% in SIADH: sodium can fall further",
+   "Potassium replacement also raises sodium"
+  ],
+  "call": [
+   "All cases → ICU",
+   "Coma persists after +5 mEq/L → CT head, other cause"
+  ],
+  "out": [
+   "Na⁺ at 1, 6, 12 and 24 h",
+   "Hourly urine output: > 100 ml/h warns of overcorrection",
+   "24 h limit written in the chart"
+  ],
+  "kw": [
+   "low sodium",
+   "seizure",
+   "confusion",
+   "marathon",
+   "ecstasy",
+   "SIADH"
+  ],
+  "ref": "ESE/ESICM/ERA-EDTA 2014"
+ },
+ {
+  "id": "050",
+  "sp": "electro",
+  "t": "Hyponatremia without severe symptoms",
+  "s": "Na⁺ < 135 mEq/L without seizure, coma or vomiting",
+  "sev": "mod",
+  "k": [
+   [
+    "< 135 mEq/L",
+    "definition"
+   ],
+   [
+    "Volume status",
+    "guides treatment"
+   ],
+   [
+    "≤ 10 mEq/L",
+    "maximum in first 24 h"
+   ]
+  ],
+  "ask": [
+   "Glucose: add 2.4 mEq/L per 100 mg/dL (5.5 mmol/L) above normal",
+   "Serum osmolality",
+   "Urine osmolality and urine sodium",
+   "Potassium, creatinine, TSH, morning cortisol",
+   "Thiazide, SSRI, carbamazepine?"
+  ],
+  "pearl": "Urine Na⁺ ≤ 30 mEq/L suggests low effective volume; > 30 with euvolemia and no diuretic suggests SIADH.",
+  "steps": [
+   {
+    "h": "Stop the culprit drug and hypotonic fluids",
+    "d": []
+   },
+   {
+    "h": "Dry patient",
+    "d": [
+     "NaCl 0.9% · 0.5-1 ml/kg/h IV"
+    ],
+    "n": "Hypotension: 500 ml boluses take priority."
+   },
+   {
+    "h": "Euvolemic (SIADH)",
+    "d": [
+     "Fluid restriction · < 1 L/day",
+     "Urea · 0.25-0.5 g/kg/day PO"
+    ],
+    "n": "Urea is second line, if available."
+   },
+   {
+    "h": "Edema: heart failure, cirrhosis",
+    "d": [
+     "Fluid restriction · < 1 L/day",
+     "Furosemide · 40 mg IV"
+    ],
+    "n": "Furosemide if overloaded."
+   },
+   {
+    "h": "Suspected adrenal insufficiency",
+    "d": [
+     "Hydrocortisone · 100 mg IV"
+    ],
+    "n": "Draw cortisol first if this causes no delay."
+   },
+   {
+    "h": "New confusion or marked nausea",
+    "d": [
+     "NaCl 3% · 150 ml IV over 20 min, once"
+    ],
+    "n": "Then recheck Na⁺."
+   }
+  ],
+  "warn": [
+   "Saline in a dry patient: once volume is restored, water diuresis overcorrects",
+   "Limit is 8 mEq/L per 24 h in alcoholism, malnutrition, liver disease or low K⁺",
+   "Restarting the thiazide at discharge",
+   "Labeling SIADH without checking cortisol and thyroid"
+  ],
+  "call": [
+   "Na⁺ < 125, new symptoms or unclear cause → admit",
+   "Seizure, coma, vomiting → severe protocol and ICU"
+  ],
+  "out": [
+   "Na⁺ every 6 h on day 1 if treated",
+   "Urine output",
+   "Culprit drug stopped",
+   "Repeat Na⁺ date set if discharged"
+  ],
+  "kw": [
+   "low sodium",
+   "SIADH",
+   "thiazide",
+   "elderly falls",
+   "confusion"
+  ],
+  "ref": "ESE/ESICM/ERA-EDTA 2014"
+ },
+ {
+  "id": "051",
+  "sp": "electro",
+  "t": "Hypernatremia",
+  "s": "Na⁺ > 145 mEq/L; severe if > 160 or altered mental status",
+  "sev": "high",
+  "k": [
+   [
+    "> 145 mEq/L",
+    "definition"
+   ],
+   [
+    "Water deficit",
+    "almost always the cause"
+   ],
+   [
+    "≤ 10 mEq/L",
+    "fall per 24 h if chronic"
+   ]
+  ],
+  "ask": [
+   "Sodium, potassium, glucose, calcium",
+   "Creatinine and urea",
+   "Urine osmolality and urine output",
+   "Onset: under or over 48 h?"
+  ],
+  "pearl": "Water deficit in liters = 0.6 × kg × (Na⁺/140 − 1). Use 0.5 in women and older men.",
+  "steps": [
+   {
+    "h": "Shock first",
+    "d": [
+     "NaCl 0.9% or balanced crystalloid · 500 ml IV over 15 min"
+    ],
+    "n": "Repeat until perfusion is restored."
+   },
+   {
+    "h": "Calculate the water deficit",
+    "d": [],
+    "n": "70 kg man, Na⁺ 160: 0.6 × 70 × 0.14 = 6 L."
+   },
+   {
+    "h": "Replace water, enteral route preferred",
+    "d": [
+     "Water by mouth or tube · 200-300 ml every 4 h",
+     "Glucose 5% · 100-150 ml/h IV"
+    ],
+    "n": "Aim to lower Na⁺ 0.4 mEq/L/h. Add ongoing losses and adjust to each Na⁺."
+   },
+   {
+    "h": "Acute (< 48 h, salt load)",
+    "d": [
+     "Glucose 5% IV · faster"
+    ],
+    "n": "Up to 1-2 mEq/L/h, in ICU."
+   },
+   {
+    "h": "Polyuria with dilute urine: diabetes insipidus",
+    "d": [
+     "Desmopressin · 1-2 mcg IV or SC every 12 h"
+    ],
+    "n": "Replace urine losses with water. Check Na⁺ closely."
+   }
+  ],
+  "warn": [
+   "Fast correction of chronic hypernatremia: cerebral edema and seizures",
+   "Rapid glucose 5%: hyperglycemia and more water loss",
+   "NaCl 0.9% as the only fluid once shock has resolved"
+  ],
+  "call": [
+   "Na⁺ > 160, coma, seizure or diabetes insipidus → ICU"
+  ],
+  "out": [
+   "Na⁺ every 4-6 h",
+   "Glucose every 4-6 h",
+   "Fluid balance",
+   "Access to water guaranteed at discharge"
+  ],
+  "kw": [
+   "high sodium",
+   "dehydration",
+   "elderly",
+   "thirst",
+   "diabetes insipidus",
+   "nursing home"
+  ],
+  "ref": "NICE CG174, Adrogué-Madias 2000"
+ },
+ {
+  "id": "052",
+  "sp": "electro",
+  "t": "Hypocalcemia",
+  "s": "Low ionized calcium with tetany, seizure or long QT",
+  "sev": "high",
+  "k": [
+   [
+    "< 7.6 mg/dL",
+    "severe (1.9 mmol/L)"
+   ],
+   [
+    "Long QT",
+    "ECG sign"
+   ],
+   [
+    "Tetany, stridor",
+    "treat now"
+   ]
+  ],
+  "ask": [
+   "12-lead ECG",
+   "Ionized calcium, or total calcium with albumin",
+   "Magnesium, phosphate, potassium",
+   "Creatinine, PTH, vitamin D",
+   "Recent thyroid or parathyroid surgery?"
+  ],
+  "pearl": "Corrected Ca (mg/dL) = total + 0.8 × (4 − albumin in g/dL). Ionized calcium is better.",
+  "steps": [
+   {
+    "h": "Symptoms, long QT or severe",
+    "d": [
+     "Calcium gluconate 10% · 10-20 ml IV"
+    ],
+    "n": "In 50-100 ml glucose 5% over 10 min with ECG monitoring. Repeat until symptoms stop."
+   },
+   {
+    "h": "Then continuous infusion",
+    "d": [
+     "Calcium gluconate 10% · 100 ml in 1 L NaCl 0.9% or glucose 5%"
+    ],
+    "n": "At 50-100 ml/h, titrated to calcium."
+   },
+   {
+    "h": "Low magnesium",
+    "d": [
+     "Magnesium sulfate · 2 g IV"
+    ],
+    "n": "In 100 ml NaCl 0.9% over 15-30 min. Slower and less in renal failure."
+   },
+   {
+    "h": "Mild, no symptoms",
+    "d": [
+     "Calcium carbonate · 1-2 g elemental calcium/day PO, divided",
+     "Calcitriol · 0.25-0.5 mcg PO every 12 h"
+    ],
+    "n": "Calcitriol if hypoparathyroidism or renal failure."
+   }
+  ],
+  "warn": [
+   "Mixing calcium with bicarbonate or phosphate: precipitates",
+   "Rapid push: bradycardia and arrest, especially with digoxin",
+   "Ignoring magnesium: calcium will not rise",
+   "Calcium chloride by a small vein: necrosis; it has 3 times more calcium per ml"
+  ],
+  "call": [
+   "Seizure, laryngospasm, arrhythmia or infusion needed → monitored bed or ICU",
+   "After neck surgery → surgeon and endocrinology",
+   "Dialysis patient → nephrology before a large infusion"
+  ],
+  "out": [
+   "Ca²⁺ at 1 h, then every 4-6 h",
+   "QT normalized",
+   "Mg²⁺ corrected",
+   "Oral calcium started before stopping infusion"
+  ],
+  "kw": [
+   "low calcium",
+   "tetany",
+   "cramps",
+   "tingling",
+   "Trousseau",
+   "thyroidectomy"
+  ],
+  "ref": "Society for Endocrinology 2016"
+ },
+ {
+  "id": "053",
+  "sp": "electro",
+  "t": "Hypercalcemia",
+  "s": "Calcium ≥ 14 mg/dL or symptomatic at any level",
+  "sev": "high",
+  "k": [
+   [
+    "≥ 14 mg/dL",
+    "severe (3.5 mmol/L)"
+   ],
+   [
+    "Short QT",
+    "ECG sign"
+   ],
+   [
+    "Cancer or PTH",
+    "9 of 10 cases"
+   ]
+  ],
+  "ask": [
+   "12-lead ECG",
+   "Calcium with albumin, or ionized calcium",
+   "Creatinine, potassium, magnesium, phosphate",
+   "PTH before treatment",
+   "Vitamin D, lithium, thiazides?"
+  ],
+  "pearl": "Everyone arrives dry: fluid is the first drug. Bisphosphonate takes 2-4 days, so start it early.",
+  "steps": [
+   {
+    "h": "Rehydrate",
+    "d": [
+     "NaCl 0.9% · 1 L IV over 1-2 h",
+     "Then 200 ml/h"
+    ],
+    "n": "4-6 L in the first 24 h; less in heart or renal failure."
+   },
+   {
+    "h": "Severe or symptomatic: fast bridge",
+    "d": [
+     "Calcitonin · 4 units/kg SC or IM every 12 h"
+    ],
+    "n": "Works in 4-6 h, stops working after 48 h."
+   },
+   {
+    "h": "After rehydration",
+    "d": [
+     "Zoledronic acid · 4 mg IV"
+    ],
+    "n": "In 100 ml NaCl 0.9% over at least 15 min. Alternative: pamidronate 60-90 mg in 500 ml over 4 h."
+   },
+   {
+    "h": "CrCl < 35 ml/min or refractory cancer",
+    "d": [
+     "Denosumab · 120 mg SC"
+    ],
+    "n": "Specialist decision. Risk of prolonged hypocalcemia: check vitamin D."
+   },
+   {
+    "h": "Lymphoma, sarcoidosis, vitamin D excess",
+    "d": [
+     "Prednisone · 40 mg PO daily"
+    ],
+    "n": "Discuss first if lymphoma is not yet biopsied."
+   }
+  ],
+  "warn": [
+   "Furosemide routinely: worsens dehydration; only for overload",
+   "Zoledronic acid before fluids: renal failure",
+   "Digoxin: hypercalcemia increases toxicity"
+  ],
+  "call": [
+   "Ca ≥ 14 mg/dL, coma, arrhythmia → ICU",
+   "Ca > 18 mg/dL, anuria or heart failure → nephrology for dialysis"
+  ],
+  "out": [
+   "Ca²⁺ and creatinine every 6-12 h",
+   "Urine output > 100 ml/h",
+   "K⁺ and Mg²⁺ replaced",
+   "Cancer and PTH work-up requested"
+  ],
+  "kw": [
+   "high calcium",
+   "confusion",
+   "constipation",
+   "polyuria",
+   "cancer",
+   "myeloma"
+  ],
+  "ref": "Society for Endocrinology 2016, Endocrine Society 2023"
+ },
+ {
+  "id": "054",
+  "sp": "electro",
+  "t": "Hypomagnesemia",
+  "s": "Mg²⁺ < 1.7 mg/dL; severe if < 1.2 or symptomatic",
+  "sev": "high",
+  "k": [
+   [
+    "< 1.2 mg/dL",
+    "severe (0.5 mmol/L)"
+   ],
+   [
+    "Torsades",
+    "most feared risk"
+   ],
+   [
+    "Low K⁺ and Ca²⁺",
+    "suspect magnesium"
+   ]
+  ],
+  "ask": [
+   "12-lead ECG",
+   "Magnesium, potassium, calcium, phosphate",
+   "Creatinine before repeating doses",
+   "Alcohol, PPI, diuretics, diarrhea, cisplatin?"
+  ],
+  "pearl": "Serum magnesium can be normal with empty stores: treat if K⁺ or Ca²⁺ is refractory.",
+  "steps": [
+   {
+    "h": "Torsades",
+    "d": [
+     "Magnesium sulfate · 2 g IV over 10 min"
+    ],
+    "n": "4 ml of 50% in 100 ml NaCl 0.9%. Pulseless: defibrillate and give 2 g as a bolus."
+   },
+   {
+    "h": "Seizure or severe symptoms",
+    "d": [
+     "Magnesium sulfate · 2 g IV over 15 min"
+    ],
+    "n": "Diluted in 100 ml."
+   },
+   {
+    "h": "Then restore stores",
+    "d": [
+     "Magnesium sulfate · 4-6 g IV over 24 h"
+    ],
+    "n": "In 500-1000 ml NaCl 0.9% or glucose 5%. Halve if CrCl < 30."
+   },
+   {
+    "h": "Mild, no symptoms",
+    "d": [
+     "Magnesium oxide · 400 mg PO, 1-2 times daily"
+    ],
+    "n": "Diarrhea limits the dose."
+   },
+   {
+    "h": "Correct K⁺ and Ca²⁺",
+    "d": [],
+    "n": "In parallel; they will not rise without magnesium."
+   }
+  ],
+  "warn": [
+   "Fast push in a patient with a pulse: hypotension and bradycardia",
+   "Full doses in renal failure: respiratory arrest",
+   "Confusing grams, ml and mEq: 1 g = 8 mEq = 2 ml of 50%",
+   "No antidote ready: calcium gluconate 10% 10-20 ml IV over 5-10 min"
+  ],
+  "call": [
+   "Arrhythmia, seizure or Mg²⁺ < 1.2 mg/dL → monitored bed",
+   "CrCl < 30 → nephrology"
+  ],
+  "out": [
+   "Patellar reflexes present",
+   "Respiratory rate > 12",
+   "Mg²⁺ 6-12 h after the dose",
+   "PPI or diuretic reviewed"
+  ],
+  "kw": [
+   "low magnesium",
+   "torsades",
+   "alcohol",
+   "tremor",
+   "long QT",
+   "PPI"
+  ],
+  "ref": "AHA 2020, ERC 2021",
+  "ecg": [
+   [
+    "Torsades",
+    "torsades"
+   ]
+  ]
+ },
+ {
+  "id": "055",
+  "sp": "electro",
+  "t": "Hypophosphatemia",
+  "s": "Phosphate < 2.5 mg/dL; severe if < 1 mg/dL",
+  "sev": "mod",
+  "k": [
+   [
+    "< 1 mg/dL",
+    "severe (0.32 mmol/L)"
+   ],
+   [
+    "Weak breathing",
+    "failure to wean, fatigue"
+   ],
+   [
+    "Refeeding, DKA",
+    "classic settings"
+   ]
+  ],
+  "ask": [
+   "Phosphate, calcium, magnesium",
+   "Potassium: decides which salt",
+   "Creatinine and CK",
+   "Alcohol, malnutrition, refeeding, insulin?"
+  ],
+  "pearl": "Refeeding: phosphate falls in the first 72 h of feeding. Give thiamine before calories.",
+  "steps": [
+   {
+    "h": "At risk of refeeding",
+    "d": [
+     "Thiamine · 200-300 mg IV daily"
+    ],
+    "n": "First dose before glucose or feeding. Start feeding at ≤ 10 kcal/kg/day."
+   },
+   {
+    "h": "Mild or moderate, can swallow",
+    "d": [
+     "Oral phosphate · 500 mg elemental phosphorus, 2-3 times daily"
+    ],
+    "n": "500 mg = 16 mmol. May cause diarrhea."
+   },
+   {
+    "h": "< 1 mg/dL or symptomatic",
+    "d": [
+     "Potassium or sodium phosphate · 0.25-0.5 mmol/kg IV (maximum 45 mmol)"
+    ],
+    "n": "Over 8-12 h, ≤ 7 mmol/h. In NaCl 0.9% or glucose 5%, ≤ 30 mmol per 500 ml. Correct low Ca²⁺ first. Sodium salt if K⁺ ≥ 4."
+   },
+   {
+    "h": "Recheck and repeat",
+    "d": [],
+    "n": "Phosphate 2-4 h after the end. Change to oral when > 2 mg/dL (0.65 mmol/L)."
+   }
+  ],
+  "warn": [
+   "IV push: fatal hypocalcemia and arrhythmia",
+   "Same line as calcium: precipitates",
+   "Ordering in ml: order in mmol; potassium phosphate 3 mmol/ml carries 4.4 mEq K⁺/ml",
+   "Renal failure: halve the dose or do not give IV"
+  ],
+  "call": [
+   "Respiratory weakness, arrhythmia, rhabdomyolysis or hemolysis → ICU",
+   "CrCl < 30 → nephrology before IV"
+  ],
+  "out": [
+   "Phosphate, Ca²⁺, K⁺, Mg²⁺ every 6-12 h",
+   "ECG monitoring if potassium salt",
+   "Nutrition plan"
+  ],
+  "kw": [
+   "low phosphate",
+   "refeeding",
+   "weakness",
+   "anorexia",
+   "alcohol"
+  ],
+  "ref": "NICE CG32 (refeeding), product labeling"
+ },
+ {
+  "id": "056",
+  "sp": "electro",
+  "t": "Metabolic acidosis: finding the cause",
+  "s": "pH < 7.35 with HCO₃⁻ < 22 mEq/L",
+  "sev": "high",
+  "k": [
+   [
+    "> 12 mEq/L",
+    "high anion gap"
+   ],
+   [
+    "Lactate, ketones",
+    "first two answers"
+   ],
+   [
+    "pH < 7.1",
+    "life at risk"
+   ]
+  ],
+  "ask": [
+   "Blood gas with lactate",
+   "Electrolytes: gap = Na⁺ − (Cl⁻ + HCO₃⁻)",
+   "Glucose and ketones",
+   "Creatinine, albumin, osmolality",
+   "Salicylate and toxic alcohols if unexplained"
+  ],
+  "pearl": "Add 2.5 to the gap for every 1 g/dL of albumin below 4.",
+  "steps": [
+   {
+    "h": "Is breathing compensating?",
+    "d": [],
+    "n": "Expected pCO₂ = 1.5 × HCO₃⁻ + 8 (± 2). If higher, the patient is tiring."
+   },
+   {
+    "h": "High gap: treat the cause",
+    "d": [],
+    "n": "Lactate: shock, ischemia, metformin. Ketones: diabetes, alcohol, SGLT2. Also uremia, salicylate, methanol, ethylene glycol."
+   },
+   {
+    "h": "Shock with high lactate",
+    "d": [
+     "Balanced crystalloid · 30 ml/kg IV in 3 h"
+    ],
+    "n": "Plus source control and vasopressors."
+   },
+   {
+    "h": "Alcoholic ketoacidosis",
+    "d": [
+     "Thiamine · 200 mg IV",
+     "Glucose 5% in NaCl 0.9% · 150-250 ml/h IV"
+    ]
+   },
+   {
+    "h": "Suspected toxic alcohol",
+    "d": [
+     "Fomepizole · 15 mg/kg IV over 30 min"
+    ],
+    "n": "In 100 ml NaCl 0.9%. Alternative: ethanol per local protocol."
+   },
+   {
+    "h": "pH ≤ 7.2 with severe AKI, or normal-gap loss",
+    "d": [
+     "Sodium bicarbonate · 1-2 mEq/kg IV over 1-2 h"
+    ],
+    "n": "Correct K⁺ first; confirm adequate ventilation."
+   }
+  ],
+  "warn": [
+   "Normal gap is not benign: check K⁺",
+   "Intubating without matching the high minute ventilation: arrest",
+   "Treating the pH and not the cause"
+  ],
+  "call": [
+   "pH < 7.1, rising lactate or toxic alcohol → ICU and nephrology",
+   "Suspected metformin lactic acidosis with lactate > 15 → dialysis"
+  ],
+  "out": [
+   "Gas and lactate every 2 h",
+   "K⁺ every 2-4 h",
+   "Cause written",
+   "Metformin or SGLT2 stopped"
+  ],
+  "kw": [
+   "acidosis",
+   "anion gap",
+   "lactate",
+   "Kussmaul",
+   "metformin"
+  ],
+  "ref": "BICAR-ICU 2018, EXTRIP, SSC 2026"
+ },
+ {
+  "id": "057",
+  "sp": "electro",
+  "t": "Metabolic alkalosis",
+  "s": "pH > 7.45 with HCO₃⁻ > 28 mEq/L",
+  "sev": "mod",
+  "k": [
+   [
+    "< 20 mEq/L",
+    "urine Cl⁻: responds to saline"
+   ],
+   [
+    "Low K⁺",
+    "keeps it going"
+   ],
+   [
+    "pH > 7.55",
+    "severe"
+   ]
+  ],
+  "ask": [
+   "Blood gas",
+   "Potassium, magnesium, chloride, creatinine",
+   "Urine chloride",
+   "ECG",
+   "Vomiting, gastric drainage, diuretics, alkali?"
+  ],
+  "pearl": "Alkalosis does not correct until chloride, potassium and volume are replaced.",
+  "steps": [
+   {
+    "h": "Stop the loss",
+    "d": [
+     "Ondansetron · 4 mg IV slowly",
+     "Pantoprazole · 40 mg IV"
+    ],
+    "n": "If vomiting or gastric drainage. Stop diuretics and alkali."
+   },
+   {
+    "h": "Dry, urine chloride low",
+    "d": [
+     "NaCl 0.9% · 1 L IV over 2 h",
+     "Then 150-250 ml/h"
+    ],
+    "n": "Reassess volume every hour."
+   },
+   {
+    "h": "Low potassium",
+    "d": [
+     "Potassium chloride · 40 mEq in 1 L NaCl 0.9% IV"
+    ],
+    "n": "At 250 ml/h = 10 mEq/h. Always the chloride salt."
+   },
+   {
+    "h": "Edematous, saline not possible",
+    "d": [
+     "Acetazolamide · 500 mg IV or PO, single dose"
+    ],
+    "n": "Only after correcting K⁺."
+   },
+   {
+    "h": "Hypertension with urine chloride > 20",
+    "d": [
+     "Spironolactone · 25-50 mg PO daily"
+    ],
+    "n": "Suspect mineralocorticoid excess; draw renin and aldosterone first."
+   }
+  ],
+  "warn": [
+   "Acetazolamide with low K⁺: severe hypokalemia",
+   "Correcting K⁺ without magnesium",
+   "Potassium citrate or bicarbonate: worsens alkalosis",
+   "Hyperventilating a ventilated COPD patient: post-hypercapnic alkalosis"
+  ],
+  "call": [
+   "pH > 7.55, arrhythmia, seizure or renal failure → ICU and nephrology",
+   "Projectile vomiting without bile → surgery, gastric outlet obstruction"
+  ],
+  "out": [
+   "Gas and K⁺ every 4-6 h",
+   "ECG",
+   "Urine output",
+   "Diuretic dose reviewed"
+  ],
+  "kw": [
+   "alkalosis",
+   "vomiting",
+   "diuretics",
+   "low chloride",
+   "cramps"
+  ],
+  "ref": "Standard nephrology practice (AJKD Core Curriculum 2022)"
+ },
+ {
+  "id": "058",
+  "sp": "endo",
+  "t": "Diabetic ketoacidosis",
+  "s": "High glucose, ketones and acidosis",
+  "sev": "max",
+  "k": [
+   [
+    "≥ 3 mmol/L",
+    "blood ketones"
+   ],
+   [
+    "pH < 7.3",
+    "or HCO₃⁻ < 18 mEq/L"
+   ],
+   [
+    "K⁺ first",
+    "before insulin"
+   ]
+  ],
+  "ask": [
+   "Glucose, blood ketones, venous gas",
+   "Potassium: do not start insulin without it",
+   "Creatinine, sodium, CBC, ECG",
+   "Trigger: infection, infarction, missed insulin"
+  ],
+  "pearl": "Insulin stops when ketones clear, not when glucose is normal.",
+  "steps": [
+   {
+    "h": "Fluids",
+    "d": [
+     "NaCl 0.9% or balanced crystalloid · 500-1000 ml/h IV for first 2-4 h"
+    ],
+    "n": "Then by volume status and Na⁺. Heart or renal failure: 250 ml boluses."
+   },
+   {
+    "h": "Potassium before insulin",
+    "d": [
+     "K⁺ < 3.5: potassium chloride · 10-20 mEq/h IV, no insulin",
+     "K⁺ 3.5-5.0: add 10-20 mEq to each liter",
+     "K⁺ > 5.0: none, recheck in 2 h"
+    ],
+    "n": "More than 10 mEq/h needs ECG monitoring. Confirm urine output."
+   },
+   {
+    "h": "Insulin",
+    "d": [
+     "Regular insulin · 0.1 units/kg/h IV"
+    ],
+    "n": "50 units in 50 ml NaCl 0.9% (1 unit/ml)."
+   },
+   {
+    "h": "Glucose < 250 mg/dL (13.9 mmol/L)",
+    "d": [
+     "Add glucose 5-10% · 125 ml/h IV",
+     "Reduce insulin to 0.05 units/kg/h"
+    ],
+    "n": "Keep glucose near 200 mg/dL until ketosis clears."
+   },
+   {
+    "h": "Only if pH < 7.0",
+    "d": [
+     "Sodium bicarbonate · 100 mEq in 400 ml sterile water IV"
+    ],
+    "n": "Over 2 h, with K⁺ checked."
+   },
+   {
+    "h": "Resolved: ketones < 0.6, pH ≥ 7.3 or HCO₃⁻ ≥ 18",
+    "d": [
+     "Basal insulin SC"
+    ],
+    "n": "Stop the infusion 1-2 h later."
+   }
+  ],
+  "warn": [
+   "Insulin with K⁺ < 3.5: fatal arrhythmia",
+   "Stopping the infusion without basal insulin on board",
+   "Headache or drowsiness on treatment: cerebral edema"
+  ],
+  "call": [
+   "pH < 7.0, K⁺ < 3.5, coma, pregnancy or shock → ICU"
+  ],
+  "out": [
+   "Hourly glucose",
+   "K⁺ and venous gas at 2 h, then every 4 h",
+   "Hourly urine output",
+   "Trigger treated"
+  ],
+  "kw": [
+   "DKA",
+   "ketones",
+   "vomiting",
+   "type 1 diabetes",
+   "Kussmaul",
+   "polyuria"
+  ],
+  "ref": "ADA/EASD consensus 2024"
+ },
+ {
+  "id": "059",
+  "sp": "endo",
+  "t": "Hyperosmolar hyperglycemic state",
+  "s": "Very high glucose, severe dehydration, little or no ketosis",
+  "sev": "max",
+  "k": [
+   [
+    "≥ 600 mg/dL",
+    "glucose (33.3 mmol/L)"
+   ],
+   [
+    "> 300 mOsm/kg",
+    "effective osmolality"
+   ],
+   [
+    "pH ≥ 7.3",
+    "and HCO₃⁻ ≥ 15 mEq/L"
+   ]
+  ],
+  "ask": [
+   "Glucose, ketones, venous gas",
+   "Sodium, potassium, creatinine",
+   "Effective osmolality = 2 × Na⁺ + glucose/18",
+   "ECG and troponin",
+   "Infection, stroke, drugs?"
+  ],
+  "pearl": "These patients lack 8-10 L of water. Fluid lowers glucose; insulin comes second and at half the dose.",
+  "steps": [
+   {
+    "h": "Fluids",
+    "d": [
+     "NaCl 0.9% or balanced crystalloid · 500-1000 ml/h IV for first 2-4 h"
+    ],
+    "n": "Then by volume status and Na⁺. Older, cardiac or renal: 250 ml boluses."
+   },
+   {
+    "h": "Potassium before insulin",
+    "d": [
+     "K⁺ < 3.5: potassium chloride · 10-20 mEq/h IV, no insulin",
+     "K⁺ 3.5-5.0: add 10-20 mEq to each liter"
+    ],
+    "n": "Monitor ECG if > 10 mEq/h."
+   },
+   {
+    "h": "Insulin",
+    "d": [
+     "Regular insulin · 0.05 units/kg/h IV"
+    ],
+    "n": "Use 0.1 units/kg/h if there is significant ketosis or acidosis."
+   },
+   {
+    "h": "Glucose < 250 mg/dL (13.9 mmol/L)",
+    "d": [
+     "Add glucose 5-10% · 125 ml/h IV"
+    ],
+    "n": "Keep glucose 200-250 mg/dL until alert and osmolality < 300."
+   },
+   {
+    "h": "Prevent thrombosis",
+    "d": [
+     "Enoxaparin · 40 mg SC daily"
+    ],
+    "n": "If no bleeding. CrCl < 30: 20-30 mg."
+   }
+  ],
+  "warn": [
+   "Dropping osmolality > 8 mOsm/kg/h or Na⁺ > 10 mEq/L in 24 h: cerebral edema",
+   "Full-dose insulin before fluid: vascular collapse",
+   "Missing the infarction, sepsis or stroke behind it"
+  ],
+  "call": [
+   "All cases → ICU or high-dependency bed"
+  ],
+  "out": [
+   "Hourly glucose, fall of 90-120 mg/dL/h",
+   "Na⁺, K⁺, osmolality every 2-4 h",
+   "Hourly urine output",
+   "Pressure areas and feet"
+  ],
+  "kw": [
+   "HHS",
+   "hyperosmolar",
+   "coma",
+   "type 2 diabetes",
+   "elderly",
+   "dehydration"
+  ],
+  "ref": "ADA/EASD consensus 2024, JBDS 2022"
+ },
+ {
+  "id": "060",
+  "sp": "endo",
+  "t": "Euglycemic ketoacidosis (SGLT2)",
+  "s": "On an SGLT2 inhibitor, unwell, glucose may look normal",
+  "sev": "max",
+  "k": [
+   [
+    "< 200 mg/dL",
+    "glucose (11.1 mmol/L)"
+   ],
+   [
+    "≥ 3 mmol/L",
+    "blood ketones"
+   ],
+   [
+    "Any gliflozin",
+    "the clue"
+   ]
+  ],
+  "ask": [
+   "Blood ketones, even if glucose is normal",
+   "Venous gas and anion gap",
+   "Potassium, creatinine, glucose",
+   "ECG",
+   "Surgery, fasting, vomiting, low-carb diet, insulin cut?"
+  ],
+  "pearl": "Nausea plus gliflozin = blood ketones. Urine ketones can be falsely low.",
+  "steps": [
+   {
+    "h": "Stop the SGLT2 inhibitor",
+    "d": []
+   },
+   {
+    "h": "Fluids",
+    "d": [
+     "Balanced crystalloid or NaCl 0.9% · 500-1000 ml/h IV for first 2-4 h"
+    ],
+    "n": "Then by volume status. Heart or renal failure: 250 ml boluses."
+   },
+   {
+    "h": "Potassium before insulin",
+    "d": [
+     "K⁺ < 3.5: potassium chloride · 10-20 mEq/h IV, no insulin",
+     "K⁺ 3.5-5.0: add 10-20 mEq to each liter"
+    ],
+    "n": "Monitor ECG if > 10 mEq/h."
+   },
+   {
+    "h": "Glucose from the start",
+    "d": [
+     "Glucose 10% · 125 ml/h IV"
+    ],
+    "n": "Begin together with insulin."
+   },
+   {
+    "h": "Insulin",
+    "d": [
+     "Regular insulin · 0.1 units/kg/h IV"
+    ],
+    "n": "50 units in 50 ml NaCl 0.9%. If glucose falls: more glucose first, then 0.05 units/kg/h."
+   },
+   {
+    "h": "Resolved: ketones < 0.6, pH ≥ 7.3",
+    "d": [
+     "Basal insulin SC"
+    ],
+    "n": "Stop the infusion 1-2 h later."
+   }
+  ],
+  "warn": [
+   "Discharging as gastroenteritis because glucose is 160",
+   "Withholding insulin because glucose is normal: ketosis continues",
+   "Stopping early: the drug acts for days and ketosis relapses",
+   "Restarting the gliflozin at discharge"
+  ],
+  "call": [
+   "pH < 7.0, K⁺ < 3.5, pregnancy or after surgery → ICU"
+  ],
+  "out": [
+   "Hourly glucose",
+   "Ketones, K⁺, venous gas every 2-4 h",
+   "Gliflozin listed as contraindicated",
+   "Told to stop such drugs when ill; 3-4 days before surgery"
+  ],
+  "kw": [
+   "empagliflozin",
+   "dapagliflozin",
+   "euglycemic DKA",
+   "vomiting",
+   "ketones"
+  ],
+  "ref": "ADA/EASD consensus 2024, FDA 2020"
+ },
+ {
+  "id": "061",
+  "sp": "endo",
+  "t": "Severe hypoglycemia",
+  "s": "Glucose < 54 mg/dL, or needs help to recover",
+  "sev": "max",
+  "k": [
+   [
+    "< 54 mg/dL",
+    "glucose (3.0 mmol/L)"
+   ],
+   [
+    "15 min",
+    "recheck after each dose"
+   ],
+   [
+    "24 h",
+    "observe if sulfonylurea"
+   ]
+  ],
+  "ask": [
+   "Capillary glucose now, before CT",
+   "Which drug, dose and time",
+   "Creatinine and liver function",
+   "Not diabetic: insulin, C-peptide, cortisol before glucose if no delay"
+  ],
+  "pearl": "Any coma, seizure or focal deficit gets a glucose check first.",
+  "steps": [
+   {
+    "h": "Awake and swallowing",
+    "d": [
+     "Fast sugar · 15-20 g PO"
+    ],
+    "n": "150-200 ml juice or 4 glucose tablets. Repeat every 15 min until > 70 mg/dL (3.9 mmol/L)."
+   },
+   {
+    "h": "Drowsy, with IV line",
+    "d": [
+     "Glucose 10% · 150-200 ml IV over 10-15 min",
+     "or glucose 50% · 50 ml IV in a large vein"
+    ],
+    "n": "Repeat if still low at 10 min."
+   },
+   {
+    "h": "No IV line",
+    "d": [
+     "Glucagon · 1 mg IM or SC"
+    ],
+    "n": "Works in 10-15 min; weak in alcohol, liver disease, fasting and sulfonylurea."
+   },
+   {
+    "h": "Alcohol or malnutrition",
+    "d": [
+     "Thiamine · 200 mg IV"
+    ],
+    "n": "With the glucose; never delay glucose for it."
+   },
+   {
+    "h": "Keep it up",
+    "d": [
+     "Glucose 10% · 100 ml/h IV",
+     "Then a meal with slow carbohydrate"
+    ]
+   },
+   {
+    "h": "Sulfonylurea and recurrence",
+    "d": [
+     "Octreotide · 50 mcg SC every 6 h"
+    ],
+    "n": "With glucose. Usually 24 h."
+   }
+  ],
+  "warn": [
+   "Discharging a sulfonylurea patient after one normal value",
+   "Glucose 50% extravasation: tissue necrosis",
+   "Oral sugar in a drowsy patient: aspiration"
+  ],
+  "call": [
+   "Sulfonylurea, long-acting insulin overdose, renal failure or recurrence → admit",
+   "Not awake 30 min after normal glucose → CT head, ICU"
+  ],
+  "out": [
+   "Glucose every 15 min until stable, then hourly",
+   "Ate a full meal",
+   "Dose reduced and cause found",
+   "Not alone tonight"
+  ],
+  "kw": [
+   "low sugar",
+   "sweating",
+   "coma",
+   "insulin",
+   "glibenclamide",
+   "confusion"
+  ],
+  "ref": "ADA Standards 2025, JBDS 2023"
+ },
+ {
+  "id": "062",
+  "sp": "endo",
+  "t": "High glucose without crisis",
+  "s": "Glucose > 250 mg/dL, well, no ketosis",
+  "sev": "mod",
+  "k": [
+   [
+    "< 0.6 mmol/L",
+    "normal blood ketones"
+   ],
+   [
+    "No vomiting",
+    "and alert"
+   ],
+   [
+    "Not a crisis",
+    "fast drop not needed"
+   ]
+  ],
+  "ask": [
+   "Blood ketones if > 250 mg/dL (13.9 mmol/L) and unwell",
+   "Venous gas if ketones ≥ 1.5 mmol/L",
+   "Creatinine, sodium, potassium",
+   "HbA1c",
+   "Infection, steroids, missed doses, weight loss?"
+  ],
+  "pearl": "There is no safe discharge number: exclude crisis, find the trigger, fix the treatment.",
+  "steps": [
+   {
+    "h": "Exclude ketoacidosis and hyperosmolar state",
+    "d": []
+   },
+   {
+    "h": "Dry",
+    "d": [
+     "Oral water, or NaCl 0.9% · 1000 ml IV over 1-2 h"
+    ],
+    "n": "Fluid alone lowers glucose."
+   },
+   {
+    "h": "Correction, if still > 300 mg/dL (16.7 mmol/L)",
+    "d": [
+     "Rapid-acting insulin · 0.05-0.1 units/kg SC"
+    ],
+    "n": "Recheck at 2 h. Do not repeat before 4 h."
+   },
+   {
+    "h": "New type 2, stable",
+    "d": [
+     "Metformin · 500 mg PO with dinner"
+    ],
+    "n": "Raise weekly to 1000 mg twice daily. Needs eGFR ≥ 45 to start."
+   },
+   {
+    "h": "HbA1c > 10%, weight loss or > 300 mg/dL",
+    "d": [
+     "Basal insulin · 0.1-0.2 units/kg SC daily"
+    ],
+    "n": "Usual start 10 units."
+   },
+   {
+    "h": "Known diabetic, missed doses",
+    "d": [],
+    "n": "Restart the usual treatment today."
+   }
+  ],
+  "warn": [
+   "IV insulin to make the number pretty: hypoglycemia at home",
+   "Stacking SC doses",
+   "Thin or young with weight loss: may be type 1, do not send home on metformin alone",
+   "Metformin with eGFR < 30 or acute illness: lactic acidosis"
+  ],
+  "call": [
+   "Ketones ≥ 1.5, vomiting, suspected type 1 or pregnancy → admit or same-day endocrinology"
+  ],
+  "out": [
+   "Glucose falling",
+   "Meter and prescription in hand",
+   "Return if vomiting, drowsy or > 400 mg/dL (22.2 mmol/L)",
+   "Appointment within 7 days"
+  ],
+  "kw": [
+   "high sugar",
+   "hyperglycemia",
+   "polyuria",
+   "new diabetes",
+   "steroids"
+  ],
+  "ref": "ADA Standards 2025"
+ },
+ {
+  "id": "063",
+  "sp": "endo",
+  "t": "Thyroid storm",
+  "s": "Known or suspected hyperthyroidism with fever and organ failure",
+  "sev": "max",
+  "k": [
+   [
+    "≥ 45 points",
+    "Burch-Wartofsky: likely"
+   ],
+   [
+    "Fever, agitation",
+    "rapid AF, heart failure"
+   ],
+   [
+    "Iodine last",
+    "≥ 1 h after thionamide"
+   ]
+  ],
+  "ask": [
+   "TSH, free T4, T3: do not wait to treat",
+   "ECG, electrolytes, glucose, calcium",
+   "Liver function, CBC",
+   "Cultures, chest X-ray",
+   "Pregnancy test"
+  ],
+  "pearl": "Order matters: beta-blocker, thionamide, then iodine one hour later.",
+  "steps": [
+   {
+    "h": "Control heart rate",
+    "d": [
+     "Propranolol · 60-80 mg PO every 4 h"
+    ],
+    "n": "Failure or unstable: esmolol 250-500 mcg/kg IV over 1 min, then 50-100 mcg/kg/min, in ICU."
+   },
+   {
+    "h": "Block synthesis",
+    "d": [
+     "Propylthiouracil · 500-1000 mg PO, then 250 mg every 4 h",
+     "or methimazole · 20 mg PO every 6-8 h"
+    ],
+    "n": "Crush by nasogastric tube if needed."
+   },
+   {
+    "h": "Glucocorticoid",
+    "d": [
+     "Hydrocortisone · 300 mg IV, then 100 mg every 8 h"
+    ]
+   },
+   {
+    "h": "At least 1 h after thionamide",
+    "d": [
+     "Saturated potassium iodide · 5 drops PO every 6 h",
+     "or Lugol · 4-8 drops PO every 6-8 h"
+    ]
+   },
+   {
+    "h": "Cool and support",
+    "d": [
+     "Acetaminophen · 1 g PO or IV every 6 h",
+     "Balanced crystalloid · 500 ml IV, reassess"
+    ],
+    "n": "Ice packs and fans. Treat the trigger, often infection."
+   }
+  ],
+  "warn": [
+   "Iodine before thionamide: feeds the storm",
+   "Aspirin or NSAIDs for fever: release free hormone",
+   "Beta-blocker in low-output heart failure or asthma: collapse",
+   "Thionamide in liver failure or agranulocytosis: call endocrinology first"
+  ],
+  "call": [
+   "All cases → ICU and endocrinology",
+   "No response in 24-48 h → plasma exchange or surgery"
+  ],
+  "out": [
+   "Heart rate < 110",
+   "Temperature",
+   "Glucose and K⁺",
+   "Liver function and CBC baseline recorded"
+  ],
+  "kw": [
+   "hyperthyroidism",
+   "fever",
+   "tachycardia",
+   "Graves",
+   "agitation",
+   "atrial fibrillation"
+  ],
+  "ref": "ATA 2016",
+  "ecg": [
+   [
+    "Rapid AF",
+    "af"
+   ]
+  ]
+ },
+ {
+  "id": "064",
+  "sp": "endo",
+  "t": "Myxedema coma",
+  "s": "Hypothyroid with hypothermia, bradycardia and drowsiness",
+  "sev": "max",
+  "k": [
+   [
+    "< 35 °C",
+    "hypothermia"
+   ],
+   [
+    "Drowsy, slow",
+    "swollen face, low Na⁺"
+   ],
+   [
+    "Steroid first",
+    "then levothyroxine"
+   ]
+  ],
+  "ask": [
+   "TSH, free T4, cortisol: draw and treat",
+   "Glucose, sodium, CK, creatinine",
+   "Blood gas: look for high CO₂",
+   "ECG, chest X-ray, cultures",
+   "Thyroidectomy scar, amiodarone, lithium?"
+  ],
+  "pearl": "No fever does not mean no infection: these patients cannot mount one.",
+  "steps": [
+   {
+    "h": "Airway and ventilation",
+    "d": [],
+    "n": "High CO₂ or coma: intubate early; airway edema makes it difficult."
+   },
+   {
+    "h": "Glucocorticoid first",
+    "d": [
+     "Hydrocortisone · 100 mg IV, then 100 mg every 8 h"
+    ],
+    "n": "Until adrenal insufficiency is excluded."
+   },
+   {
+    "h": "Thyroid hormone",
+    "d": [
+     "Levothyroxine · 200-400 mcg IV"
+    ],
+    "n": "Low end if older, small or cardiac. No IV form: by nasogastric tube, dose with endocrinology."
+   },
+   {
+    "h": "From day 2",
+    "d": [
+     "Levothyroxine · 1.6 mcg/kg/day PO"
+    ],
+    "n": "If IV: 75% of that dose."
+   },
+   {
+    "h": "Support",
+    "d": [
+     "Glucose 10% · 150-200 ml IV if hypoglycemia",
+     "NaCl 0.9% · 500 ml IV if hypotension"
+    ],
+    "n": "Then norepinephrine. Blankets only."
+   },
+   {
+    "h": "Cover infection",
+    "d": [
+     "Ceftriaxone · 2 g IV daily"
+    ],
+    "n": "Adjust to source."
+   }
+  ],
+  "warn": [
+   "Active external rewarming: vasodilation and shock",
+   "Levothyroxine without hydrocortisone: adrenal crisis",
+   "High doses in coronary disease: infarction, arrhythmia",
+   "Sedatives or opioids: respiratory arrest"
+  ],
+  "call": [
+   "All cases → ICU and endocrinology"
+  ],
+  "out": [
+   "Core temperature hourly",
+   "Continuous ECG",
+   "Na⁺ and glucose every 4-6 h",
+   "CO₂ repeated"
+  ],
+  "kw": [
+   "hypothyroidism",
+   "coma",
+   "hypothermia",
+   "bradycardia",
+   "swelling",
+   "winter"
+  ],
+  "ref": "ATA 2014",
+  "ecg": [
+   [
+    "Bradycardia",
+    "brady"
+   ]
+  ]
+ },
+ {
+  "id": "065",
+  "sp": "endo",
+  "t": "Adrenal crisis",
+  "s": "Shock or vomiting in adrenal insufficiency or on long-term steroids",
+  "sev": "max",
+  "k": [
+   [
+    "100 mg",
+    "hydrocortisone, right now"
+   ],
+   [
+    "Low Na⁺, high K⁺",
+    "typical in primary disease"
+   ],
+   [
+    "Refractory shock",
+    "think of it"
+   ]
+  ],
+  "ask": [
+   "Glucose now",
+   "Sodium, potassium, creatinine",
+   "Cortisol and ACTH only if no delay",
+   "Cultures, ECG",
+   "Steroids stopped, missed or vomited?"
+  ],
+  "pearl": "One unnecessary dose of hydrocortisone harms nobody. One missed dose kills.",
+  "steps": [
+   {
+    "h": "Immediately, before any result",
+    "d": [
+     "Hydrocortisone · 100 mg IV or IM"
+    ],
+    "n": "IV push over 2-3 min."
+   },
+   {
+    "h": "Fluids",
+    "d": [
+     "NaCl 0.9% · 1000 ml IV in first hour"
+    ],
+    "n": "Then by response; usually 4-6 L in 24 h. Reassess every 500 ml if cardiac or older."
+   },
+   {
+    "h": "Hypoglycemia",
+    "d": [
+     "Glucose 10% · 150-200 ml IV"
+    ],
+    "n": "Over 10-15 min, then recheck."
+   },
+   {
+    "h": "Continue",
+    "d": [
+     "Hydrocortisone · 200 mg/24 h IV infusion",
+     "or 50 mg IV or IM every 6 h"
+    ],
+    "n": "Infusion in glucose 5% or NaCl 0.9%."
+   },
+   {
+    "h": "No hydrocortisone available",
+    "d": [
+     "Methylprednisolone · 40 mg IV"
+    ],
+    "n": "Change to hydrocortisone as soon as possible."
+   },
+   {
+    "h": "Treat the trigger",
+    "d": [],
+    "n": "Infection, surgery, vomiting, infarction."
+   }
+  ],
+  "warn": [
+   "Waiting for cortisol before treating",
+   "Treating K⁺ with insulin alone: hypoglycemia; steroid and fluid correct it",
+   "Hypotonic fluids: worsen hyponatremia",
+   "Correcting Na⁺ > 10 mEq/L in 24 h: demyelination"
+  ],
+  "call": [
+   "Shock after 1 h, coma or arrhythmia → ICU",
+   "All cases → endocrinology"
+  ],
+  "out": [
+   "Blood pressure and glucose hourly",
+   "Na⁺ and K⁺ every 4-6 h",
+   "Oral dose doubled or tripled at discharge if still ill",
+   "Steroid card, injection kit and sick-day rules"
+  ],
+  "kw": [
+   "Addison",
+   "hypotension",
+   "steroids",
+   "vomiting",
+   "hyperpigmentation",
+   "hyponatremia"
+  ],
+  "ref": "Endocrine Society 2016, ESE/ES 2024"
+ },
+ {
+  "id": "066",
+  "sp": "endo",
+  "t": "Pheochromocytoma crisis",
+  "s": "Severe paroxysmal hypertension with headache, sweating, palpitations",
+  "sev": "max",
+  "k": [
+   [
+    "3 symptoms",
+    "headache, sweat, palpitations"
+   ],
+   [
+    "Alpha first",
+    "beta-blocker only afterwards"
+   ],
+   [
+    "Volume low",
+    "despite high pressure"
+   ]
+  ],
+  "ask": [
+   "ECG, troponin, echocardiogram",
+   "Glucose, creatinine, lactate",
+   "Plasma or urine metanephrines",
+   "CT abdomen once stable",
+   "Trigger: anesthesia, steroid, metoclopramide, beta-blocker?"
+  ],
+  "pearl": "Blood pressure swinging between extremes, or paradoxical rise after a beta-blocker, is pheochromocytoma until proven otherwise.",
+  "steps": [
+   {
+    "h": "Alpha blockade",
+    "d": [
+     "Phentolamine · 2-5 mg IV bolus"
+    ],
+    "n": "Arterial line. Repeat every 5-10 min to target."
+   },
+   {
+    "h": "No phentolamine, or infusion needed",
+    "d": [
+     "Nicardipine · 5 mg/h IV",
+     "or nitroprusside · 0.25-0.5 mcg/kg/min IV"
+    ],
+    "n": "Nicardipine: raise 2.5 mg/h every 5-15 min, maximum 15 mg/h."
+   },
+   {
+    "h": "Add if refractory or arrhythmia",
+    "d": [
+     "Magnesium sulfate · 4 g IV over 15-20 min"
+    ],
+    "n": "Then 1-2 g/h; check reflexes. Avoid in renal failure."
+   },
+   {
+    "h": "Restore volume",
+    "d": [
+     "Balanced crystalloid · 500 ml IV"
+    ],
+    "n": "Reassess; caution in pulmonary edema."
+   },
+   {
+    "h": "Tachyarrhythmia, only after alpha blockade",
+    "d": [
+     "Esmolol · 500 mcg/kg IV over 1 min, then 50 mcg/kg/min"
+    ]
+   },
+   {
+    "h": "Stable: oral alpha blockade",
+    "d": [
+     "Doxazosin · 1-2 mg PO daily"
+    ],
+    "n": "Titrate with endocrinology."
+   }
+  ],
+  "warn": [
+   "Beta-blocker first, labetalol included: unopposed alpha, crisis worsens",
+   "Metoclopramide, glucocorticoids, glucagon: trigger release",
+   "Biopsy of an adrenal mass without metanephrines",
+   "Emergency surgery before alpha blockade"
+  ],
+  "call": [
+   "All cases → ICU, endocrinology, experienced anesthesiologist",
+   "Cardiogenic shock → mechanical support center"
+  ],
+  "out": [
+   "Arterial pressure every 5 min",
+   "ECG and troponin repeated",
+   "Glucose: hypoglycemia after blockade",
+   "Metanephrines sent; oral alpha-blocker planned"
+  ],
+  "kw": [
+   "pheochromocytoma",
+   "paroxysmal hypertension",
+   "sweating",
+   "headache",
+   "adrenal mass"
+  ],
+  "ref": "Endocrine Society 2014, ESC 2024"
+ },
+ {
+  "id": "067",
+  "sp": "renal",
+  "t": "Acute kidney injury",
+  "s": "Creatinine rise or urine output fall within hours to days",
+  "sev": "high",
+  "k": [
+   [
+    "+0.3 mg/dL",
+    "in 48 h (26 micromol/L)"
+   ],
+   [
+    "≥ 1.5 ×",
+    "baseline in 7 days"
+   ],
+   [
+    "< 0.5 ml/kg/h",
+    "urine for 6 h"
+   ]
+  ],
+  "ask": [
+   "K⁺ and ECG first",
+   "Creatinine, urea, blood gas",
+   "Urinalysis with sediment",
+   "Bladder scan, then renal ultrasound",
+   "NSAID, ACE inhibitor, contrast, diuretics?"
+  ],
+  "pearl": "Three questions: is it dry, is it blocked, is it the kidney? Blocked is the one you fix tonight.",
+  "steps": [
+   {
+    "h": "Treat hyperkalemia if present",
+    "d": [],
+    "n": "See hyperkalemia protocol."
+   },
+   {
+    "h": "Blocked? Catheterize",
+    "d": [],
+    "n": "Bladder > 300 ml. Hydronephrosis: ultrasound within 24 h; within 6 h if infected."
+   },
+   {
+    "h": "Dry",
+    "d": [
+     "Balanced crystalloid · 500 ml IV over 15-30 min"
+    ],
+    "n": "Repeat while the patient responds; stop at any sign of overload."
+   },
+   {
+    "h": "Overloaded",
+    "d": [
+     "Furosemide · 40-80 mg IV"
+    ],
+    "n": "Up to 1-1.5 mg/kg if chronic kidney disease. For overload only, not to treat AKI."
+   },
+   {
+    "h": "Stop and adjust",
+    "d": [],
+    "n": "Stop NSAIDs, ACE inhibitor/ARB, metformin, SGLT2, aminoglycosides. Recalculate every dose."
+   },
+   {
+    "h": "Blood and protein in urine",
+    "d": [],
+    "n": "Suspect glomerulonephritis: same-day nephrology."
+   }
+  ],
+  "warn": [
+   "Fluids by routine in an oliguric, congested patient: pulmonary edema",
+   "Furosemide to force urine in a dry patient",
+   "Enoxaparin, digoxin or gabapentin at full dose: accumulation",
+   "Delaying essential contrast CT out of fear"
+  ],
+  "call": [
+   "K⁺ ≥ 6.5 or pH < 7.15 despite treatment, refractory overload, uremia → urgent dialysis",
+   "Creatinine ≥ 3 × baseline or hematuria with proteinuria → nephrology",
+   "Infected obstruction → urology now"
+  ],
+  "out": [
+   "Hourly urine output",
+   "K⁺ and creatinine at 6-12 h",
+   "Fluid balance",
+   "Nephrotoxins off the chart"
+  ],
+  "kw": [
+   "renal failure",
+   "oliguria",
+   "creatinine",
+   "anuria",
+   "kidney"
+  ],
+  "ref": "KDIGO 2012, NICE NG148"
+ },
+ {
+  "id": "068",
+  "sp": "renal",
+  "t": "When to dialyze urgently",
+  "s": "Life-threatening renal complication that drugs do not fix",
+  "sev": "max",
+  "k": [
+   [
+    "K⁺ ≥ 6.5",
+    "despite treatment"
+   ],
+   [
+    "pH < 7.15",
+    "despite treatment"
+   ],
+   [
+    "Lung edema",
+    "no response to diuretic"
+   ]
+  ],
+  "ask": [
+   "ECG and K⁺",
+   "Blood gas, urea, creatinine",
+   "Chest X-ray or lung ultrasound",
+   "Levels: lithium, salicylate, methanol",
+   "Coagulation and platelets before the catheter"
+  ],
+  "pearl": "The indication is the complication, not the creatinine value.",
+  "steps": [
+   {
+    "h": "Run the list: A E I O U",
+    "d": [],
+    "n": "Acidosis, electrolytes, intoxication, overload, uremia (pericarditis, encephalopathy, bleeding)."
+   },
+   {
+    "h": "Call nephrology before the bridge",
+    "d": [],
+    "n": "Dialysis takes 1-2 h to start."
+   },
+   {
+    "h": "Bridge: hyperkalemia",
+    "d": [
+     "Calcium gluconate 10% · 30 ml IV over 10 min",
+     "Regular insulin · 10 units IV + glucose 25 g",
+     "Albuterol nebulized · 10-20 mg"
+    ],
+    "n": "Repeat calcium if ECG changes persist."
+   },
+   {
+    "h": "Bridge: pulmonary edema",
+    "d": [
+     "CPAP or BiPAP",
+     "Nitroglycerin · 10-20 mcg/min IV, titrate to 200 mcg/min"
+    ],
+    "n": "If systolic > 100 mmHg. Furosemide 80 mg IV if any urine."
+   },
+   {
+    "h": "Bridge: acidosis pH < 7.15",
+    "d": [
+     "Sodium bicarbonate · 50-100 mEq IV over 30-60 min"
+    ],
+    "n": "Only if not overloaded and ventilating well."
+   },
+   {
+    "h": "Uremic bleeding",
+    "d": [
+     "Desmopressin · 0.3 mcg/kg IV"
+    ],
+    "n": "In 50 ml NaCl 0.9% over 30 min."
+   }
+  ],
+  "warn": [
+   "Waiting for urea to reach a number while K⁺ is 7",
+   "Succinylcholine with high K⁺: use rocuronium",
+   "Pericarditis with effusion: rule out tamponade, avoid heparin"
+  ],
+  "call": [
+   "Any criterion above → nephrology and ICU now",
+   "No dialysis on site → transfer with the bridge running, monitor and calcium at hand"
+  ],
+  "out": [
+   "ECG every 30-60 min",
+   "K⁺ every 1-2 h",
+   "Transfer time and contact written"
+  ],
+  "kw": [
+   "dialysis",
+   "anuria",
+   "uremia",
+   "lithium",
+   "fluid overload",
+   "pericarditis"
+  ],
+  "ref": "KDIGO 2012, UKKA 2023, EXTRIP"
+ },
+ {
+  "id": "069",
+  "sp": "renal",
+  "t": "Renal colic",
+  "s": "Sudden flank to groin pain, restless patient",
+  "sev": "mod",
+  "k": [
+   [
+    "Restless",
+    "peritonitis lies still"
+   ],
+   [
+    "Fever",
+    "emergency: infected stone"
+   ],
+   [
+    "> 60 years",
+    "exclude aortic aneurysm"
+   ]
+  ],
+  "ask": [
+   "Urinalysis",
+   "Creatinine, CBC",
+   "Pregnancy test",
+   "Bedside ultrasound: hydronephrosis, aorta",
+   "Low-dose CT without contrast if first episode, fever or doubt"
+  ],
+  "pearl": "First colic after 60 is an aneurysm until you have seen the aorta.",
+  "steps": [
+   {
+    "h": "First line",
+    "d": [
+     "Ketorolac · 15 mg IV",
+     "or diclofenac · 75 mg IM"
+    ],
+    "n": "Avoid in renal failure, pregnancy, active ulcer."
+   },
+   {
+    "h": "Add or replace",
+    "d": [
+     "Acetaminophen · 1 g IV over 15 min"
+    ],
+    "n": "First choice in pregnancy."
+   },
+   {
+    "h": "Still in pain at 30 min",
+    "d": [
+     "Morphine · 0.05-0.1 mg/kg IV slowly"
+    ],
+    "n": "Titrate 2-3 mg every 5 min."
+   },
+   {
+    "h": "Vomiting",
+    "d": [
+     "Ondansetron · 4 mg IV over 2-5 min"
+    ],
+    "n": "Fluids only if dry: forced hydration does not help."
+   },
+   {
+    "h": "Fever or sepsis with obstruction",
+    "d": [
+     "Ceftriaxone · 2 g IV"
+    ],
+    "n": "Plus urgent drainage by stent or nephrostomy."
+   },
+   {
+    "h": "Home, distal stone 5-10 mm",
+    "d": [
+     "Tamsulosin · 0.4 mg PO daily, up to 4 weeks",
+     "Ibuprofen · 400-600 mg PO every 8 h, 3-5 days"
+    ]
+   }
+  ],
+  "warn": [
+   "No blood in urine does not exclude a stone",
+   "Antibiotics alone for an infected obstructed kidney: septic shock",
+   "NSAID with a single or failing kidney",
+   "Missing torsion, ectopic pregnancy or aneurysm"
+  ],
+  "call": [
+   "Fever, single kidney, anuria, rising creatinine → urology now",
+   "Uncontrolled pain or stone > 10 mm → urology, admit"
+  ],
+  "out": [
+   "Pain controlled with oral drugs",
+   "Creatinine known",
+   "Return if fever, no urine, vomiting",
+   "Urology in 1-2 weeks"
+  ],
+  "kw": [
+   "kidney stone",
+   "flank pain",
+   "hematuria",
+   "colic",
+   "groin"
+  ],
+  "ref": "EAU 2024, NICE NG118"
+ },
+ {
+  "id": "070",
+  "sp": "renal",
+  "t": "Acute urinary retention",
+  "s": "Painful inability to pass urine with full bladder",
+  "sev": "mod",
+  "k": [
+   [
+    "> 300 ml",
+    "on bladder scan"
+   ],
+   [
+    "Catheter now",
+    "the treatment"
+   ],
+   [
+    "Weak legs",
+    "think spinal cord"
+   ]
+  ],
+  "ask": [
+   "Bladder ultrasound",
+   "Urinalysis and culture",
+   "Creatinine, K⁺",
+   "Perineal sensation, anal tone, leg strength",
+   "Anticholinergic, opioid, decongestant?"
+  ],
+  "pearl": "Agitated confused older patient: scan the bladder before you sedate.",
+  "steps": [
+   {
+    "h": "Analgesic gel",
+    "d": [
+     "Lidocaine gel 2% · 10-20 ml intraurethral"
+    ],
+    "n": "Wait 5 min."
+   },
+   {
+    "h": "Catheterize",
+    "d": [
+     "Foley 14-16 Fr"
+    ],
+    "n": "Large prostate: 16-18 Fr coudé tip. Clots: 3-way 22-24 Fr. Inflate the balloon only when urine flows."
+   },
+   {
+    "h": "Drain completely",
+    "d": [],
+    "n": "No need to clamp. Record the volume in the first 15 min."
+   },
+   {
+    "h": "Man with enlarged prostate",
+    "d": [
+     "Tamsulosin · 0.4 mg PO daily"
+    ],
+    "n": "Start now; trial without catheter in 2-3 days."
+   },
+   {
+    "h": "Urine > 200 ml/h for 2 h or more",
+    "d": [
+     "NaCl 0.9% · replace half of the hourly urine IV"
+    ],
+    "n": "Post-obstructive diuresis: admit, K⁺ and Na⁺ every 6 h."
+   },
+   {
+    "h": "Catheter does not pass",
+    "d": [],
+    "n": "Maximum 2 gentle attempts. Then urology or suprapubic under ultrasound."
+   }
+  ],
+  "warn": [
+   "Forcing the catheter or blood at the meatus after trauma: urethral injury, do not catheterize",
+   "Missing cauda equina: MRI today",
+   "Antibiotics without infection",
+   "Acute prostatitis: suprapubic may be safer, call urology"
+  ],
+  "call": [
+   "Failed catheter, clots, prostatitis or urethral trauma → urology",
+   "Neurologic deficit → MRI and spine surgery now"
+  ],
+  "out": [
+   "Volume drained recorded",
+   "Creatinine known",
+   "Culprit drug stopped",
+   "Leg bag taught; catheter removal date set"
+  ],
+  "kw": [
+   "cannot urinate",
+   "prostate",
+   "bladder",
+   "catheter",
+   "suprapubic pain"
+  ],
+  "ref": "EAU 2024, AUA 2023, NICE CG97"
+ },
+ {
+  "id": "071",
+  "sp": "renal",
+  "t": "Rhabdomyolysis",
+  "s": "Muscle breakdown with CK > 5 times normal",
+  "sev": "high",
+  "k": [
+   [
+    "> 1000 units/L",
+    "CK: diagnosis"
+   ],
+   [
+    "> 5000 units/L",
+    "kidney at risk"
+   ],
+   [
+    "Cola urine",
+    "blood on strip, no red cells"
+   ]
+  ],
+  "ask": [
+   "K⁺ and ECG first",
+   "CK, creatinine, blood gas",
+   "Calcium, phosphate, uric acid",
+   "Urinalysis",
+   "Crush, long lie, statin, drugs, exertion, heat?"
+  ],
+  "pearl": "Dipstick positive for blood without red cells on microscopy = myoglobin.",
+  "steps": [
+   {
+    "h": "Hyperkalemia",
+    "d": [],
+    "n": "Treat first: it is what kills in the first hours."
+   },
+   {
+    "h": "Fluids early",
+    "d": [
+     "Balanced crystalloid or NaCl 0.9% · 1 L/h IV for the first 2 h"
+    ],
+    "n": "Reduce and reassess hourly if older, cardiac or anuric."
+   },
+   {
+    "h": "Then titrate to urine",
+    "d": [
+     "Balanced crystalloid or NaCl 0.9% · 200-500 ml/h IV"
+    ],
+    "n": "Target urine 200-300 ml/h until CK falls below 5000 units/L. Urinary catheter."
+   },
+   {
+    "h": "Tense, painful limb",
+    "d": [],
+    "n": "Compartment syndrome: surgeon now for fasciotomy."
+   },
+   {
+    "h": "Low calcium",
+    "d": [],
+    "n": "Treat only if tetany, long QT or hyperkalemia: it rebounds."
+   },
+   {
+    "h": "Stop the cause",
+    "d": [],
+    "n": "Statin, NSAID, stimulant; cool if hyperthermic."
+   }
+  ],
+  "warn": [
+   "Pouring fluid into an anuric patient: pulmonary edema",
+   "Bicarbonate, mannitol or furosemide by routine: no proven benefit",
+   "A single early CK: it peaks at 24-72 h",
+   "Forgetting compartment syndrome in the long lie"
+  ],
+  "call": [
+   "Anuria, refractory K⁺ or acidosis, overload → nephrology for dialysis",
+   "CK > 5000, rising creatinine or crush → admit, ICU if unstable"
+  ],
+  "out": [
+   "Hourly urine output",
+   "K⁺ every 4-6 h",
+   "CK and creatinine every 12-24 h",
+   "Limbs re-examined"
+  ],
+  "kw": [
+   "CK",
+   "dark urine",
+   "muscle pain",
+   "crush",
+   "long lie",
+   "statin"
+  ],
+  "ref": "AAST 2022"
+ },
+ {
+  "id": "072",
+  "sp": "renal",
+  "t": "Dialysis patient in the ED",
+  "s": "Any acute problem in a patient on dialysis",
+  "sev": "high",
+  "k": [
+   [
+    "K⁺ first",
+    "whatever the complaint"
+   ],
+   [
+    "Last session",
+    "how long, weight removed"
+   ],
+   [
+    "Fistula arm",
+    "no cuff, no needles"
+   ]
+  ],
+  "ask": [
+   "ECG on arrival",
+   "K⁺, blood gas, glucose, CBC",
+   "Last session, dry weight, missed sessions",
+   "Fistula thrill or catheter exit site"
+  ],
+  "pearl": "Dyspnea in dialysis is volume until proven otherwise. Weakness is potassium.",
+  "steps": [
+   {
+    "h": "ECG changes or K⁺ ≥ 6",
+    "d": [
+     "Calcium gluconate 10% · 30 ml IV over 10 min",
+     "Regular insulin · 5-10 units IV + glucose 25 g",
+     "Albuterol nebulized · 10-20 mg"
+    ],
+    "n": "Arrange dialysis now."
+   },
+   {
+    "h": "Pulmonary edema",
+    "d": [
+     "CPAP or BiPAP",
+     "Nitroglycerin · 0.4 mg SL every 5 min, or 10-20 mcg/min IV"
+    ],
+    "n": "If systolic > 100 mmHg. Then urgent dialysis."
+   },
+   {
+    "h": "Fever with catheter",
+    "d": [
+     "Vancomycin · 25 mg/kg IV (maximum 3 g)",
+     "Cefepime · 2 g IV"
+    ],
+    "n": "After cultures from catheter and vein. Vancomycin ≤ 1 g/h."
+   },
+   {
+    "h": "Fistula bleeding",
+    "d": [
+     "Protamine · 1 mg per 100 units of recent heparin IV slowly (maximum 50 mg)"
+    ],
+    "n": "Fingertip pressure 15-20 min. Protamine if heparin in last 2-3 h."
+   },
+   {
+    "h": "Hypotension",
+    "d": [
+     "NaCl 0.9% · 250 ml IV"
+    ],
+    "n": "Reassess. Think sepsis, tamponade, bleeding, infarction."
+   },
+   {
+    "h": "Peritoneal dialysis, cloudy fluid",
+    "d": [],
+    "n": "Count and culture. > 100 cells/mm³ with > 50% neutrophils: intraperitoneal antibiotics."
+   }
+  ],
+  "warn": [
+   "Liters of fluid by reflex",
+   "Enoxaparin, morphine, gabapentin, magnesium at usual doses: accumulate",
+   "Dismissing troponin: look at the change"
+  ],
+  "call": [
+   "K⁺ ≥ 6.5, pulmonary edema, missed sessions → dialysis now",
+   "Fistula bleeding > 20 min, ulcer or absent thrill → vascular surgery"
+  ],
+  "out": [
+   "K⁺ and glucose after treatment",
+   "Thrill present",
+   "Next session confirmed"
+  ],
+  "kw": [
+   "hemodialysis",
+   "fistula",
+   "catheter",
+   "missed session",
+   "peritoneal dialysis"
+  ],
+  "ref": "UKKA 2023, KDOQI 2019, ISPD 2022",
+  "ecg": [
+   [
+    "Peaked T",
+    "peakedT"
+   ]
+  ]
+ },
+ {
+  "id": "073",
+  "sp": "renal",
+  "t": "Gross hematuria with clots",
+  "s": "Visible blood in urine with clots, risk of retention",
+  "sev": "high",
+  "k": [
+   [
+    "Clots",
+    "bladder origin, may block"
+   ],
+   [
+    "3-way 22-24 Fr",
+    "the right catheter"
+   ],
+   [
+    "Painless",
+    "cancer until excluded"
+   ]
+  ],
+  "ask": [
+   "Hemodynamics, CBC, blood type",
+   "Creatinine, coagulation",
+   "Urinalysis and culture",
+   "Bladder and kidney ultrasound",
+   "Anticoagulants, trauma, recent urologic surgery?"
+  ],
+  "pearl": "Continuous irrigation does not remove clots: wash them out by hand first.",
+  "steps": [
+   {
+    "h": "Unstable",
+    "d": [
+     "Balanced crystalloid · 500 ml IV",
+     "Red cells if Hb < 7 g/dL"
+    ],
+    "n": "Threshold 8 g/dL in heart disease; do not wait for it if bleeding heavily."
+   },
+   {
+    "h": "3-way catheter",
+    "d": [
+     "Lidocaine gel 2% · 10-20 ml",
+     "Foley 3-way 22-24 Fr"
+    ]
+   },
+   {
+    "h": "Manual washout",
+    "d": [
+     "NaCl 0.9% · 50-60 ml syringes"
+    ],
+    "n": "Push and aspirate until no clots come out."
+   },
+   {
+    "h": "Then continuous irrigation",
+    "d": [
+     "NaCl 0.9% · 3 L bags, rate to keep urine light pink"
+    ],
+    "n": "Measure in and out every hour."
+   },
+   {
+    "h": "Anticoagulated",
+    "d": [],
+    "n": "Hold the dose. Reverse if unstable: see anticoagulant reversal protocol."
+   },
+   {
+    "h": "Infection",
+    "d": [
+     "Ceftriaxone · 1-2 g IV daily"
+    ],
+    "n": "Fever or positive urinalysis."
+   }
+  ],
+  "warn": [
+   "Thin catheter: blocks within minutes",
+   "Irrigating with a blocked outflow: bladder rupture",
+   "Blaming the anticoagulant: tumors bleed on it, investigate anyway",
+   "Tranexamic acid by routine: clots may obstruct the ureters"
+  ],
+  "call": [
+   "Clots not cleared, shock, or retention again → urology now",
+   "Trauma or recent partial nephrectomy → CT angiography"
+  ],
+  "out": [
+   "Outflow ≥ inflow",
+   "Urine light pink",
+   "Hb at 6 h",
+   "Cystoscopy and CT urography booked"
+  ],
+  "kw": [
+   "blood in urine",
+   "clots",
+   "bladder cancer",
+   "retention",
+   "anticoagulants"
+  ],
+  "ref": "EAU 2024, AABB 2023"
+ }
+]

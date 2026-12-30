@@ -1,0 +1,2110 @@
+[
+ {
+  "id": "158",
+  "sp": "cirugia",
+  "t": "Acute abdomen: is it surgical?",
+  "s": "Severe abdominal pain < 7 days: decide surgery or not",
+  "sev": "high",
+  "k": [
+   [
+    "Pain first",
+    "then vomiting: surgical"
+   ],
+   [
+    "ECG",
+    "in every epigastric pain ≥ 40"
+   ],
+   [
+    "hCG",
+    "in every fertile woman"
+   ]
+  ],
+  "ask": [
+   "ECG, hCG, glucose, lactate",
+   "Blood count, creatinine, liver tests, lipase, urine",
+   "Bedside ultrasound: aorta, free fluid, gallbladder",
+   "CT with IV contrast if > 65 or doubtful"
+  ],
+  "pearl": "Elderly: soft abdomen and normal white cells do not rule out catastrophe. Scan.",
+  "steps": [
+   {
+    "h": "Surgical now",
+    "d": [],
+    "n": "Rigidity, shock with pain, free air, pulsatile mass, pain out of proportion, irreducible hernia, torsion."
+   },
+   {
+    "h": "Resuscitate",
+    "d": [
+     "Lactated Ringer's · 500 ml IV over 15 min, repeat by response"
+    ],
+    "n": "Nothing by mouth. Nasogastric tube if vomiting or distended."
+   },
+   {
+    "h": "Treat pain now",
+    "d": [
+     "Morphine · 0.05-0.1 mg/kg IV slowly",
+     "Ondansetron · 4 mg IV over 2-5 min"
+    ],
+    "n": "Does not hide the diagnosis."
+   },
+   {
+    "h": "Peritonitis or sepsis",
+    "d": [
+     "Piperacillin-tazobactam · 4.5 g IV in 100 ml saline over 30 min every 6 h"
+    ],
+    "n": "Or ceftriaxone 2 g IV every 24 h plus metronidazole 500 mg IV every 8 h. Within 1 h if shock."
+   },
+   {
+    "h": "Not surgical, but dangerous",
+    "d": [],
+    "n": "Inferior infarction, ketoacidosis, basal pneumonia, pancreatitis, adrenal crisis, zoster."
+   },
+   {
+    "h": "Unclear and stable",
+    "d": [],
+    "n": "Observe, re-examine in 6-12 h by the same doctor."
+   }
+  ],
+  "warn": [
+   "Diagnosing gastroenteritis without diarrhea",
+   "Constipation as a diagnosis in the elderly",
+   "Not examining groins, testicles and scars",
+   "Waiting for creatinine to scan suspected ischemia or aneurysm"
+  ],
+  "call": [
+   "Rigidity, free air, shock or lactate ≥ 4 mmol/L → surgeon now",
+   "No surgeon or CT and red flags → transfer today"
+  ],
+  "out": [
+   "Pain re-examined after analgesia",
+   "Hernia orifices checked",
+   "Return in 12-24 h if discharged undiagnosed"
+  ],
+  "kw": [
+   "belly pain",
+   "peritonitis",
+   "guarding",
+   "rebound",
+   "surgical abdomen"
+  ],
+  "ref": "WSES, ACEP, SSC 2021"
+ },
+ {
+  "id": "159",
+  "sp": "cirugia",
+  "t": "Appendicitis",
+  "s": "Periumbilical pain that moves to the right iliac fossa",
+  "sev": "high",
+  "k": [
+   [
+    "Alvarado ≥ 7",
+    "likely"
+   ],
+   [
+    "< 24 h",
+    "surgery if uncomplicated"
+   ],
+   [
+    "Appendicolith",
+    "antibiotics alone fail more"
+   ]
+  ],
+  "ask": [
+   "Alvarado or AIR score",
+   "Blood count, CRP, urine, hCG",
+   "Ultrasound first if young or pregnant",
+   "CT if doubtful, > 40 years or suspected abscess"
+  ],
+  "pearl": "In pregnancy and in the elderly the pain may be elsewhere and the white count misleading.",
+  "steps": [
+   {
+    "h": "Prepare",
+    "d": [
+     "Lactated Ringer's · 500-1000 ml IV over 1 h",
+     "Morphine · 0.05-0.1 mg/kg IV slowly",
+     "Ondansetron · 4 mg IV over 2-5 min"
+    ],
+    "n": "Nothing by mouth."
+   },
+   {
+    "h": "Antibiotic at diagnosis",
+    "d": [
+     "Ceftriaxone · 2 g IV in 100 ml saline over 30 min every 24 h",
+     "Metronidazole · 500 mg IV over 30 min every 8 h"
+    ],
+    "n": "Severe beta-lactam allergy: ciprofloxacin 400 mg IV over 60 min every 12 h plus metronidazole."
+   },
+   {
+    "h": "Uncomplicated",
+    "d": [],
+    "n": "Laparoscopic appendectomy within 24 h. No antibiotics afterwards."
+   },
+   {
+    "h": "Perforated or septic",
+    "d": [
+     "Piperacillin-tazobactam · 4.5 g IV in 100 ml saline over 30 min every 6 h"
+    ],
+    "n": "Surgery now. 3-5 days after source control."
+   },
+   {
+    "h": "Abscess, stable",
+    "d": [],
+    "n": "Percutaneous drainage plus antibiotics; surgeon decides timing."
+   },
+   {
+    "h": "Selected: no appendicolith, prefers no surgery",
+    "d": [
+     "Then Amoxicillin-clavulanate · 875/125 mg PO every 12 h"
+    ],
+    "n": "After 1-3 days IV, total 7-10 days. About 30-40% need surgery within years."
+   }
+  ],
+  "warn": [
+   "Ruling it out by normal white cells",
+   "Blaming a urinary infection for pyuria: irritated ureter",
+   "Sudden relief of pain: perforation",
+   "Discharging early pain without review in 12-24 h"
+  ],
+  "call": [
+   "Confirmed or Alvarado ≥ 7 → surgeon",
+   "Diffuse peritonitis or sepsis → operating room now"
+  ],
+  "out": [
+   "hCG recorded",
+   "Time of antibiotic written",
+   "Last meal recorded"
+  ],
+  "kw": [
+   "right lower quadrant pain",
+   "McBurney",
+   "Rovsing",
+   "appendix"
+  ],
+  "ref": "WSES Jerusalem 2020, CODA 2020"
+ },
+ {
+  "id": "160",
+  "sp": "cirugia",
+  "t": "Biliary colic and acute cholecystitis",
+  "s": "Right upper quadrant pain after a meal",
+  "sev": "high",
+  "k": [
+   [
+    "< 6 h",
+    "colic; longer: cholecystitis"
+   ],
+   [
+    "Murphy",
+    "best with the ultrasound probe"
+   ],
+   [
+    "< 72 h",
+    "ideal cholecystectomy"
+   ]
+  ],
+  "ask": [
+   "Ultrasound: stones, wall > 4 mm, fluid, bile duct",
+   "Blood count, CRP, bilirubin, liver tests, lipase",
+   "ECG if age ≥ 40",
+   "hCG"
+  ],
+  "pearl": "Jaundice does not belong to simple cholecystitis: look for a bile duct stone or cholangitis.",
+  "steps": [
+   {
+    "h": "Pain: NSAID first",
+    "d": [
+     "Ketorolac · 15-30 mg IV over 1 min",
+     "or Diclofenac · 75 mg IM",
+     "If needed: Morphine · 0.05-0.1 mg/kg IV slowly"
+    ],
+    "n": "Avoid NSAID if renal failure, ulcer or anticoagulant."
+   },
+   {
+    "h": "Vomiting",
+    "d": [
+     "Ondansetron · 4 mg IV over 2-5 min"
+    ]
+   },
+   {
+    "h": "Colic: pain gone, normal labs, no fever",
+    "d": [],
+    "n": "Discharge, low-fat diet, elective surgery within weeks."
+   },
+   {
+    "h": "Cholecystitis: fever, Murphy or CRP",
+    "d": [
+     "Ceftriaxone · 2 g IV in 100 ml saline over 30 min every 24 h",
+     "Metronidazole · 500 mg IV over 30 min every 8 h"
+    ],
+    "n": "Nothing by mouth, fluids. Metronidazole mainly if severe or biliary-enteric anastomosis."
+   },
+   {
+    "h": "Sepsis or hospital-acquired",
+    "d": [
+     "Piperacillin-tazobactam · 4.5 g IV in 100 ml saline over 30 min every 6 h"
+    ]
+   },
+   {
+    "h": "Source control",
+    "d": [],
+    "n": "Early laparoscopic cholecystectomy, ≤ 72 h and up to 7-10 days. Too sick: percutaneous drainage. Stop antibiotics ≤ 24 h after surgery."
+   }
+  ],
+  "warn": [
+   "Epigastric pain labeled biliary without ECG",
+   "Diabetic or elderly: gangrene with little pain",
+   "Discharging with fever or pain > 6 h",
+   "Missing pancreatitis: always ask for lipase"
+  ],
+  "call": [
+   "Cholecystitis → surgeon today",
+   "Organ failure, gas in the wall or perforation → surgery now and ICU"
+  ],
+  "out": [
+   "Pain-free and tolerating fluids",
+   "Normal bilirubin",
+   "Surgical date if colic"
+  ],
+  "kw": [
+   "gallstones",
+   "Murphy sign",
+   "fatty food",
+   "gallbladder"
+  ],
+  "ref": "Tokyo Guidelines 2018, WSES 2020"
+ },
+ {
+  "id": "161",
+  "sp": "cirugia",
+  "t": "Acute cholangitis",
+  "s": "Fever, jaundice and right upper quadrant pain",
+  "sev": "max",
+  "k": [
+   [
+    "Charcot",
+    "complete in about 1 in 4"
+   ],
+   [
+    "< 24 h",
+    "drain if organ failure"
+   ],
+   [
+    "< 48 h",
+    "drain if moderate"
+   ]
+  ],
+  "ask": [
+   "Blood cultures ×2 before antibiotic",
+   "Bilirubin, ALP, GGT, AST, ALT, lipase",
+   "INR, platelets, creatinine, lactate",
+   "Ultrasound; CT or MRCP if duct not explained"
+  ],
+  "pearl": "Antibiotics buy hours. The treatment is draining the bile duct.",
+  "steps": [
+   {
+    "h": "Antibiotic within 1 h",
+    "d": [
+     "Piperacillin-tazobactam · 4.5 g IV in 100 ml saline over 30 min every 6 h"
+    ],
+    "n": "Mild to moderate: ceftriaxone 2 g IV every 24 h plus metronidazole 500 mg IV every 8 h."
+   },
+   {
+    "h": "Hospital-acquired, stent or resistant organisms",
+    "d": [
+     "Meropenem · 1 g IV in 100 ml saline over 30 min every 8 h"
+    ],
+    "n": "Add vancomycin per local protocol if severe."
+   },
+   {
+    "h": "Hypotension or lactate ≥ 4 mmol/L",
+    "d": [
+     "Lactated Ringer's · 30 ml/kg IV in 3 h",
+     "Norepinephrine · 0.05-0.5 mcg/kg/min IV"
+    ],
+    "n": "MAP ≥ 65 mmHg. Norepinephrine: 8 mg in 250 ml glucose 5% (32 mcg/ml)."
+   },
+   {
+    "h": "INR prolonged",
+    "d": [
+     "Vitamin K · 10 mg IV in 100 ml saline over 30 min"
+    ],
+    "n": "Corrects obstruction-related deficit before ERCP."
+   },
+   {
+    "h": "Drain",
+    "d": [],
+    "n": "ERCP. Organ failure: as soon as stabilized, < 24 h. Moderate: 24-48 h. No ERCP: percutaneous."
+   },
+   {
+    "h": "After drainage",
+    "d": [],
+    "n": "Antibiotic 4-7 days more. Cholecystectomy in the same admission if stones."
+   }
+  ],
+  "warn": [
+   "Waiting for jaundice: it may be absent",
+   "Normal ultrasound taken as exclusion",
+   "Postponing drainage because fever fell",
+   "Gentamicin in a jaundiced, hypotensive patient: renal failure"
+  ],
+  "call": [
+   "Shock, confusion, creatinine > 2 mg/dL (177 mcmol/L), platelets < 100,000 → ICU and ERCP now",
+   "No ERCP on site → transfer today"
+  ],
+  "out": [
+   "Cultures taken before antibiotic",
+   "Lactate repeated at 2 h",
+   "Urine ≥ 0.5 ml/kg/h"
+  ],
+  "kw": [
+   "Charcot triad",
+   "Reynolds",
+   "bile duct stone",
+   "jaundice",
+   "biliary sepsis"
+  ],
+  "ref": "Tokyo Guidelines 2018, ESGE 2019, SSC 2021"
+ },
+ {
+  "id": "162",
+  "sp": "cirugia",
+  "t": "Bowel obstruction",
+  "s": "Vomiting, distension, colicky pain, no gas or stool",
+  "sev": "high",
+  "k": [
+   [
+    "> 3 cm",
+    "small bowel diameter"
+   ],
+   [
+    "≥ 12 cm",
+    "cecum: perforation risk"
+   ],
+   [
+    "100 ml",
+    "water-soluble contrast by tube"
+   ]
+  ],
+  "ask": [
+   "CT with IV contrast: level, cause, ischemia",
+   "Lactate, blood count, creatinine, K⁺",
+   "Groins, scars, rectal exam",
+   "ECG if K⁺ is abnormal"
+  ],
+  "pearl": "No previous surgery and no hernia: it is not adhesions. Look for a tumor.",
+  "steps": [
+   {
+    "h": "Decompress",
+    "d": [],
+    "n": "Nothing by mouth, nasogastric tube to suction or free drainage, urinary catheter."
+   },
+   {
+    "h": "Replace losses",
+    "d": [
+     "Lactated Ringer's · 1000 ml IV over 1 h, then by urine output"
+    ],
+    "n": "Slower if heart failure. Replace tube losses."
+   },
+   {
+    "h": "K⁺ < 3.5 mEq/L and urinating",
+    "d": [
+     "Potassium chloride · 20-40 mEq in 1 L saline IV, max 10 mEq/h"
+    ],
+    "n": "Peripheral line."
+   },
+   {
+    "h": "Pain and nausea",
+    "d": [
+     "Morphine · 0.05-0.1 mg/kg IV slowly",
+     "Ondansetron · 4 mg IV over 2-5 min"
+    ]
+   },
+   {
+    "h": "Adhesions without ischemia",
+    "d": [
+     "Water-soluble contrast · 100 ml by nasogastric tube"
+    ],
+    "n": "After 2 h of drainage; clamp 2-4 h. X-ray at 8-24 h: contrast in colon predicts resolution. Limit 72 h."
+   },
+   {
+    "h": "Ischemia, perforation or fever",
+    "d": [
+     "Piperacillin-tazobactam · 4.5 g IV in 100 ml saline over 30 min every 6 h"
+    ],
+    "n": "Surgery now. Sigmoid volvulus without peritonitis: endoscopic decompression."
+   }
+  ],
+  "warn": [
+   "Metoclopramide in complete obstruction: perforation",
+   "Barium by mouth",
+   "Opioid and home for constipation in the elderly",
+   "Unexamined femoral hernia"
+  ],
+  "call": [
+   "Continuous pain, peritonism, rising lactate or closed loop → surgeon now",
+   "Large bowel obstruction or cecum ≥ 12 cm → surgeon now"
+  ],
+  "out": [
+   "Tube position and output",
+   "Urine ≥ 0.5 ml/kg/h",
+   "Lactate and exam every 4-6 h",
+   "K⁺ corrected"
+  ],
+  "kw": [
+   "ileus",
+   "adhesions",
+   "hernia",
+   "volvulus",
+   "distended abdomen"
+  ],
+  "ref": "WSES Bologna 2017"
+ },
+ {
+  "id": "163",
+  "sp": "cirugia",
+  "t": "Perforated viscus",
+  "s": "Sudden violent pain with a rigid abdomen",
+  "sev": "max",
+  "k": [
+   [
+    "Sudden",
+    "patient remembers the minute"
+   ],
+   [
+    "Free air",
+    "absent in up to 1 in 3 X-rays"
+   ],
+   [
+    "Every hour",
+    "of delay raises mortality"
+   ]
+  ],
+  "ask": [
+   "Upright chest X-ray; CT if negative or doubtful",
+   "Lactate, blood gas, creatinine, crossmatch",
+   "ECG and lipase",
+   "NSAIDs, steroids, recent endoscopy?"
+  ],
+  "pearl": "The elderly and those on steroids perforate silently: little pain, no rigidity, only confusion or tachycardia.",
+  "steps": [
+   {
+    "h": "Resuscitate",
+    "d": [
+     "Lactated Ringer's · 500-1000 ml IV over 30 min, up to 30 ml/kg"
+    ],
+    "n": "Nothing by mouth, nasogastric tube, urinary catheter."
+   },
+   {
+    "h": "Antibiotic within 1 h",
+    "d": [
+     "Piperacillin-tazobactam · 4.5 g IV in 100 ml saline over 30 min every 6 h"
+    ],
+    "n": "Alternative: ceftriaxone 2 g IV every 24 h plus metronidazole 500 mg IV every 8 h."
+   },
+   {
+    "h": "Suspected ulcer",
+    "d": [
+     "Pantoprazole · 80 mg IV in 100 ml saline over 15-30 min",
+     "Then pantoprazole · 40 mg IV every 12 h"
+    ],
+    "n": "Test for Helicobacter pylori later."
+   },
+   {
+    "h": "Pain",
+    "d": [
+     "Morphine · 0.05-0.1 mg/kg IV slowly",
+     "or Fentanyl · 0.5-1 mcg/kg IV if hypotensive"
+    ]
+   },
+   {
+    "h": "MAP < 65 mmHg after fluids",
+    "d": [
+     "Norepinephrine · 0.05-0.5 mcg/kg/min IV"
+    ],
+    "n": "Norepinephrine: 8 mg in 250 ml glucose 5% (32 mcg/ml). Do not delay surgery to normalize numbers."
+   },
+   {
+    "h": "Close it",
+    "d": [],
+    "n": "Operating room as soon as resuscitation is running, within 6 h; immediately if shock."
+   }
+  ],
+  "warn": [
+   "Normal X-ray used to rule it out",
+   "Barium or endoscopy when suspected",
+   "Ketorolac for the pain: NSAID in an ulcer",
+   "Empiric antifungal for all: only if critically ill or immunosuppressed"
+  ],
+  "call": [
+   "Any free air or rigidity → surgeon now",
+   "Shock → surgeon, anesthesia and ICU together"
+  ],
+  "out": [
+   "Antibiotic time written",
+   "Lactate at 2 h",
+   "Crossmatched blood available"
+  ],
+  "kw": [
+   "peptic ulcer perforation",
+   "pneumoperitoneum",
+   "rigid abdomen",
+   "free air"
+  ],
+  "ref": "WSES 2020 perforated peptic ulcer, SSC 2021"
+ },
+ {
+  "id": "164",
+  "sp": "cirugia",
+  "t": "Acute mesenteric ischemia",
+  "s": "Severe pain with a soft abdomen, atrial fibrillation or vascular disease",
+  "sev": "max",
+  "k": [
+   [
+    "Pain >> exam",
+    "out of proportion"
+   ],
+   [
+    "CT angiogram",
+    "now, even with renal failure"
+   ],
+   [
+    "< 6 h",
+    "before bowel necrosis"
+   ]
+  ],
+  "ask": [
+   "CT angiography, arterial and venous phases, no oral contrast",
+   "Lactate: normal does not rule it out",
+   "Blood gas, creatinine, INR, crossmatch",
+   "ECG: atrial fibrillation, infarction"
+  ],
+  "pearl": "Pain so severe that morphine does not control it, in an arrhythmic patient, is an embolus until CT.",
+  "steps": [
+   {
+    "h": "Resuscitate",
+    "d": [
+     "Lactated Ringer's · 500-1000 ml IV over 30 min, repeat by response"
+    ],
+    "n": "Oxygen, nothing by mouth, nasogastric tube."
+   },
+   {
+    "h": "Anticoagulate at diagnosis",
+    "d": [
+     "Heparin · 80 units/kg IV bolus, max 5000 units",
+     "Then heparin · 18 units/kg/h IV"
+    ],
+    "n": "25,000 units in 250 ml saline (100 units/ml). aPTT 1.5-2.5 times control at 6 h. Not if active bleeding."
+   },
+   {
+    "h": "Antibiotic",
+    "d": [
+     "Piperacillin-tazobactam · 4.5 g IV in 100 ml saline over 30 min every 6 h"
+    ],
+    "n": "Bacterial translocation."
+   },
+   {
+    "h": "Pain",
+    "d": [
+     "Fentanyl · 0.5-1 mcg/kg IV every 10-15 min"
+    ]
+   },
+   {
+    "h": "Reperfuse",
+    "d": [],
+    "n": "Embolus or thrombosis: endovascular if no peritonitis. Peritonitis: laparotomy. Venous: heparin first."
+   },
+   {
+    "h": "Shock persists",
+    "d": [
+     "Norepinephrine · lowest effective dose, from 0.05 mcg/kg/min IV"
+    ],
+    "n": "Norepinephrine: 8 mg in 250 ml glucose 5% (32 mcg/ml). Fluids first; avoid vasopressin if possible."
+   }
+  ],
+  "warn": [
+   "Waiting for lactate to rise: that is necrosis",
+   "Waiting for creatinine before the CT",
+   "Digoxin or high-dose vasoconstrictors: worsen ischemia",
+   "Labeling it gastroenteritis because of early diarrhea"
+  ],
+  "call": [
+   "Any suspicion → vascular and general surgeon with the CT request",
+   "No vascular surgery → transfer on heparin"
+  ],
+  "out": [
+   "CT time < 1 h",
+   "Lactate every 2-4 h",
+   "aPTT at 6 h"
+  ],
+  "kw": [
+   "bowel ischemia",
+   "mesenteric embolism",
+   "atrial fibrillation",
+   "postprandial pain"
+  ],
+  "ref": "WSES 2022, ESVS 2017"
+ },
+ {
+  "id": "165",
+  "sp": "cirugia",
+  "t": "Ruptured abdominal aortic aneurysm",
+  "s": "Abdominal or back pain, hypotension, pulsatile mass",
+  "sev": "max",
+  "k": [
+   [
+    "SBP 70-90",
+    "if awake and talking"
+   ],
+   [
+    "Ultrasound",
+    "aorta > 3 cm, at the bedside"
+   ],
+   [
+    "> 50 years",
+    "first renal colic: scan aorta"
+   ]
+  ],
+  "ask": [
+   "Bedside ultrasound: 1 minute",
+   "CT angiography only if it does not delay surgery",
+   "Crossmatch 6-10 units, INR, blood gas",
+   "ECG"
+  ],
+  "pearl": "Ultrasound sees the aneurysm, not the leak. Aneurysm plus shock is rupture.",
+  "steps": [
+   {
+    "h": "Call first",
+    "d": [],
+    "n": "Vascular surgeon, anesthesia, operating room and blood bank at the same time."
+   },
+   {
+    "h": "Permissive hypotension",
+    "d": [],
+    "n": "Two 14-16G lines. No fluids if conscious with SBP ≥ 70 mmHg."
+   },
+   {
+    "h": "Unconscious or SBP < 70 mmHg",
+    "d": [
+     "Red cells and plasma · 1:1, warmed, IV"
+    ],
+    "n": "Massive transfusion. If no blood: crystalloid boluses of 250 ml."
+   },
+   {
+    "h": "Pain",
+    "d": [
+     "Fentanyl · 25-50 mcg IV every 5-10 min"
+    ],
+    "n": "Avoid pushing the pressure either way."
+   },
+   {
+    "h": "On anticoagulant",
+    "d": [
+     "Warfarin: 4F-PCC · 25-50 units/kg IV plus vitamin K 10 mg IV over 30 min"
+    ],
+    "n": "DOAC: see reversal card."
+   },
+   {
+    "h": "Repair",
+    "d": [],
+    "n": "Endovascular preferred if anatomy allows; open if not. Intubate only on the operating table, prepped and draped."
+   }
+  ],
+  "warn": [
+   "Raising SBP to normal: breaks the tamponade",
+   "Intubating in the ED: collapse on induction",
+   "Diagnosing renal colic in an older smoker without ultrasound",
+   "Sending an unstable patient to CT"
+  ],
+  "call": [
+   "All → vascular surgery now",
+   "No vascular surgery → transfer immediately, do not wait for CT or results"
+  ],
+  "out": [
+   "Time of surgeon call written",
+   "Blood travels with the patient",
+   "Mental status every 5 min",
+   "Wishes and prognosis discussed with family"
+  ],
+  "kw": [
+   "AAA",
+   "ruptured aneurysm",
+   "back pain and shock",
+   "syncope"
+  ],
+  "ref": "ESVS 2024, SVS 2018, NICE NG156"
+ },
+ {
+  "id": "166",
+  "sp": "cirugia",
+  "t": "Acute diverticulitis",
+  "s": "Left lower quadrant pain, fever, raised CRP",
+  "sev": "mod",
+  "k": [
+   [
+    "No antibiotic",
+    "mild, healthy, on CT"
+   ],
+   [
+    "≥ 3-4 cm",
+    "abscess: drain"
+   ],
+   [
+    "6-8 weeks",
+    "colonoscopy if not recent"
+   ]
+  ],
+  "ask": [
+   "CT with IV contrast: confirms and stages",
+   "Blood count, CRP, creatinine",
+   "Urine, hCG",
+   "Immunosuppression, steroids, transplant?"
+  ],
+  "pearl": "CRP > 140 mg/L or immunosuppression: treat as complicated until CT.",
+  "steps": [
+   {
+    "h": "Uncomplicated, healthy, tolerating fluids",
+    "d": [
+     "Acetaminophen · 1 g PO every 6-8 h, max 4 g/day"
+    ],
+    "n": "Home, liquid diet and advance. No antibiotic. Review in 48-72 h."
+   },
+   {
+    "h": "Uncomplicated with risk",
+    "d": [
+     "Amoxicillin-clavulanate · 875/125 mg PO every 12 h for 4-7 days"
+    ],
+    "n": "Frail, immunosuppressed (10-14 days), vomiting, CRP > 140 mg/L or symptoms > 5 days. Allergy: ciprofloxacin 500 mg every 12 h plus metronidazole 500 mg every 8 h."
+   },
+   {
+    "h": "Admitted or small abscess",
+    "d": [
+     "Ceftriaxone · 2 g IV in 100 ml saline over 30 min every 24 h",
+     "Metronidazole · 500 mg IV over 30 min every 8 h"
+    ],
+    "n": "Fluids, bowel rest."
+   },
+   {
+    "h": "Abscess ≥ 3-4 cm",
+    "d": [],
+    "n": "Percutaneous drainage plus IV antibiotic, 4 days after drainage."
+   },
+   {
+    "h": "Peritonitis, free air or sepsis",
+    "d": [
+     "Piperacillin-tazobactam · 4.5 g IV in 100 ml saline over 30 min every 6 h"
+    ],
+    "n": "Surgery now. Fluids 30 ml/kg if shock."
+   }
+  ],
+  "warn": [
+   "NSAIDs or opioids at home: more perforation",
+   "Colonoscopy in the acute phase",
+   "Diagnosing without CT on a first episode",
+   "Right-sided pain excluded: cecal or long sigmoid"
+  ],
+  "call": [
+   "Peritonitis or distant free air → surgeon now",
+   "Abscess, obstruction or fistula → surgeon today"
+  ],
+  "out": [
+   "Tolerates fluids",
+   "Pain controlled without opioids",
+   "Return if fever, worse pain or vomiting",
+   "Colonoscopy requested"
+  ],
+  "kw": [
+   "left iliac fossa pain",
+   "sigmoid",
+   "colon",
+   "abscess",
+   "Hinchey"
+  ],
+  "ref": "AGA 2021, WSES 2020, ASCRS 2020"
+ },
+ {
+  "id": "167",
+  "sp": "cirugia",
+  "t": "Testicular torsion",
+  "s": "Sudden testicular pain, any age, peak 12-18 years",
+  "sev": "max",
+  "k": [
+   [
+    "< 6 h",
+    "over 90% salvage"
+   ],
+   [
+    "TWIST ≥ 5",
+    "straight to surgery"
+   ],
+   [
+    "Open the book",
+    "manual detorsion direction"
+   ]
+  ],
+  "ask": [
+   "TWIST: swelling 2, hard 2, no cremasteric reflex 1, nausea 1, high-riding 1",
+   "Doppler only if TWIST 3-4 and no delay",
+   "Urinalysis",
+   "Exact hour of onset"
+  ],
+  "pearl": "Lower abdominal pain in a boy: undress and examine the testicles, always.",
+  "steps": [
+   {
+    "h": "Call urology first",
+    "d": [],
+    "n": "High suspicion: operating room without ultrasound. Nothing by mouth."
+   },
+   {
+    "h": "Pain and vomiting",
+    "d": [
+     "Morphine · 0.05-0.1 mg/kg IV slowly",
+     "Ondansetron · 4 mg IV over 2-5 min"
+    ]
+   },
+   {
+    "h": "Surgery not available within minutes: detorse",
+    "d": [],
+    "n": "Rotate outward like opening a book, 1-3 half turns. Success: sudden relief, testicle drops. If pain increases, turn the other way."
+   },
+   {
+    "h": "After detorsion",
+    "d": [],
+    "n": "Surgery the same day anyway: residual torsion and fixation of both sides."
+   },
+   {
+    "h": "TWIST 0-2 and normal Doppler",
+    "d": [
+     "Ibuprofen · 400 mg PO every 8 h"
+    ],
+    "n": "Consider appendix torsion or epididymitis: see urology cards. Review in 24 h."
+   }
+  ],
+  "warn": [
+   "Waiting for Doppler with a clear picture",
+   "Normal Doppler taken as exclusion in intermittent or partial torsion",
+   "Calling it epididymitis in an adolescent without urinary symptoms",
+   "Giving up after 6 h: explore up to 24 h or more"
+  ],
+  "call": [
+   "Any suspicion → urology or surgery now",
+   "No surgeon within 1-2 h → detorse and transfer"
+  ],
+  "out": [
+   "Onset time and call time written",
+   "Cremasteric reflex recorded",
+   "Consent: possible orchiectomy",
+   "If discharged: return at once if pain recurs"
+  ],
+  "kw": [
+   "scrotal pain",
+   "acute scrotum",
+   "testicle",
+   "TWIST score"
+  ],
+  "ref": "EAU 2024, AUA"
+ },
+ {
+  "id": "168",
+  "sp": "gine",
+  "t": "Ectopic pregnancy",
+  "s": "Positive hCG with pain, bleeding or syncope",
+  "sev": "max",
+  "k": [
+   [
+    "hCG + free fluid",
+    "operating room"
+   ],
+   [
+    "50 mg/m² IM",
+    "methotrexate if stable"
+   ],
+   [
+    "No sac",
+    "ectopic until located"
+   ]
+  ],
+  "ask": [
+   "Transvaginal ultrasound, whatever the hCG value",
+   "Quantitative hCG, repeat at 48 h",
+   "Blood group and Rh, crossmatch, blood count",
+   "Creatinine, liver tests before methotrexate"
+  ],
+  "pearl": "A low hCG does not rule out rupture. Shoulder pain or syncope is hemoperitoneum.",
+  "steps": [
+   {
+    "h": "Unstable",
+    "d": [
+     "O-negative red cells · IV, rapid",
+     "Tranexamic acid · 1 g IV in 100 ml saline over 10 min"
+    ],
+    "n": "Two large lines, FAST, gynecologist at the bedside, surgery. SBP 80-90 mmHg meanwhile."
+   },
+   {
+    "h": "Stable, confirmed, unruptured",
+    "d": [
+     "Methotrexate · 50 mg/m² IM, single dose"
+    ],
+    "n": "Only if no heartbeat, mass < 3.5-4 cm, hCG < 5000 IU/L, normal labs and follow-up guaranteed."
+   },
+   {
+    "h": "After methotrexate",
+    "d": [],
+    "n": "hCG days 4 and 7: must fall ≥ 15%. If not, second dose or surgery. Then weekly to negative."
+   },
+   {
+    "h": "Not candidate or declines",
+    "d": [],
+    "n": "Laparoscopy."
+   },
+   {
+    "h": "Unknown location, stable",
+    "d": [],
+    "n": "hCG and ultrasound in 48 h. Never methotrexate on one value."
+   },
+   {
+    "h": "RhD negative",
+    "d": [
+     "Anti-D immunoglobulin · 50 mcg (250 IU) IM within 72 h"
+    ],
+    "n": "300 mcg if it is the only vial. Follow local protocol < 12 weeks."
+   }
+  ],
+  "warn": [
+   "Discharging pain and hCG without ultrasound",
+   "Methotrexate with possible viable intrauterine pregnancy",
+   "NSAIDs, alcohol or folic acid with methotrexate",
+   "Ignoring a heterotopic pregnancy after IVF"
+  ],
+  "call": [
+   "Free fluid, peritonism, SBP < 100 or syncope → gynecology and operating room",
+   "No surgery on site → transfer with blood"
+  ],
+  "out": [
+   "Rh recorded",
+   "48 h appointment with date",
+   "Return if pain, fainting or shoulder pain",
+   "Contraception 3 months after methotrexate"
+  ],
+  "kw": [
+   "tubal pregnancy",
+   "shoulder pain",
+   "vaginal bleeding",
+   "pregnancy of unknown location"
+  ],
+  "ref": "ACOG PB 193 2018, NICE NG126, RCOG GTG 21"
+ },
+ {
+  "id": "169",
+  "sp": "gine",
+  "t": "Bleeding in the first half of pregnancy",
+  "s": "Vaginal bleeding before 20 weeks",
+  "sev": "high",
+  "k": [
+   [
+    "Ectopic",
+    "first thing to rule out"
+   ],
+   [
+    "CRL ≥ 7 mm",
+    "no heartbeat: not viable"
+   ],
+   [
+    "Sac ≥ 25 mm",
+    "no embryo: not viable"
+   ]
+  ],
+  "ask": [
+   "Transvaginal ultrasound",
+   "hCG if no intrauterine pregnancy is seen",
+   "Blood count, blood group and Rh",
+   "Speculum: cervix open, tissue, amount"
+  ],
+  "pearl": "Hypotension with bradycardia: tissue in the cervix. Remove it.",
+  "steps": [
+   {
+    "h": "Shock or heavy bleeding",
+    "d": [
+     "Lactated Ringer's · 500 ml IV rapid, then blood",
+     "Tranexamic acid · 1 g IV in 100 ml saline over 10 min"
+    ],
+    "n": "Remove tissue from the os. Urgent aspiration."
+   },
+   {
+    "h": "Threatened: closed cervix, heartbeat",
+    "d": [
+     "If previous miscarriage: Progesterone · 400 mg vaginal every 12 h"
+    ],
+    "n": "Until 16 weeks. No bed rest. Scan in 1-2 weeks."
+   },
+   {
+    "h": "Incomplete, stable, < 13 weeks",
+    "d": [
+     "Misoprostol · 600 mcg PO, single dose"
+    ],
+    "n": "Or expectant, or aspiration."
+   },
+   {
+    "h": "Missed, < 13 weeks",
+    "d": [
+     "Mifepristone · 200 mg PO",
+     "24-48 h later: Misoprostol · 800 mcg vaginal"
+    ],
+    "n": "Misoprostol alone if no mifepristone. Ibuprofen 400 mg PO for pain."
+   },
+   {
+    "h": "Septic: fever, foul discharge",
+    "d": [
+     "Clindamycin · 900 mg IV over 30 min every 8 h",
+     "Gentamicin · 5 mg/kg IV over 30-60 min every 24 h",
+     "Ampicillin · 2 g IV over 15 min every 6 h"
+    ],
+    "n": "Evacuate within hours."
+   },
+   {
+    "h": "RhD negative",
+    "d": [
+     "Anti-D immunoglobulin · 50 mcg (250 IU) IM < 12 weeks"
+    ],
+    "n": "From 12 weeks 300 mcg, within 72 h. < 12 weeks often omitted: local protocol."
+   }
+  ],
+  "warn": [
+   "Assuming miscarriage without intrauterine pregnancy seen",
+   "Declaring nonviable below the cutoffs: rescan in 7-14 days",
+   "These misoprostol doses in advanced pregnancy: uterine rupture",
+   "Snowstorm image, very high hCG: molar pregnancy"
+  ],
+  "call": [
+   "Shock, > 2 pads/h for 2 h or sepsis → gynecology now",
+   "No intrauterine pregnancy and hCG positive → ectopic pathway"
+  ],
+  "out": [
+   "Rh recorded",
+   "Follow-up scan date",
+   "Return if > 2 pads/h, fever or fainting"
+  ],
+  "kw": [
+   "miscarriage",
+   "threatened abortion",
+   "incomplete abortion",
+   "septic abortion"
+  ],
+  "ref": "NICE NG126 2023, ACOG PB 200 2018, ACOG 2024 RhD"
+ },
+ {
+  "id": "170",
+  "sp": "gine",
+  "t": "Bleeding in the second half of pregnancy",
+  "s": "Vaginal bleeding from 20 weeks until birth",
+  "sev": "max",
+  "k": [
+   [
+    "No fingers",
+    "before placenta is located"
+   ],
+   [
+    "Rigid uterus",
+    "abruption, even with no blood"
+   ],
+   [
+    "Painless",
+    "think placenta previa"
+   ]
+  ],
+  "ask": [
+   "Ultrasound: placenta site, heartbeat",
+   "Continuous fetal monitoring if ≥ 23-24 weeks",
+   "Blood count, fibrinogen, INR, crossmatch 4 units",
+   "Blood group, Rh, Kleihauer if RhD negative"
+  ],
+  "pearl": "Ultrasound misses most abruptions: pain, contractions and bleeding suffice.",
+  "steps": [
+   {
+    "h": "Resuscitate the mother",
+    "d": [
+     "Lactated Ringer's · 500-1000 ml IV rapid, then blood",
+     "Tranexamic acid · 1 g IV in 100 ml saline over 10 min"
+    ],
+    "n": "Left lateral tilt, oxygen if SpO₂ < 94%, two large lines."
+   },
+   {
+    "h": "Fibrinogen < 200 mg/dL (2 g/L)",
+    "d": [
+     "Fibrinogen concentrate · 2-4 g IV over 10-20 min",
+     "or Cryoprecipitate · 10 units IV"
+    ],
+    "n": "Give early: below 200 predicts severe hemorrhage."
+   },
+   {
+    "h": "Deliver",
+    "d": [],
+    "n": "Unstable, fetal distress or massive bleeding: cesarean now. Previa: always cesarean."
+   },
+   {
+    "h": "Lungs, 24-34 weeks",
+    "d": [
+     "Betamethasone · 12 mg IM, repeat at 24 h"
+    ],
+    "n": "Consider up to 36+6. Alternative: dexamethasone 6 mg IM every 12 h, 4 doses."
+   },
+   {
+    "h": "Birth expected < 32 weeks",
+    "d": [
+     "Magnesium sulfate · 4 g IV in 100 ml saline over 20 min, then 1 g/h"
+    ],
+    "n": "Neuroprotection. Never delay an emergency birth for it."
+   },
+   {
+    "h": "RhD negative",
+    "d": [
+     "Anti-D immunoglobulin · 300 mcg (1500 IU) IM within 72 h"
+    ],
+    "n": "More by Kleihauer."
+   }
+  ],
+  "warn": [
+   "Digital exam with undiagnosed previa: catastrophic bleeding",
+   "Tocolytics in abruption or heavy bleeding",
+   "Little visible blood taken as mild: may be concealed",
+   "Bleeding at membrane rupture with fetal bradycardia: vasa previa"
+  ],
+  "call": [
+   "Any bleeding ≥ 20 weeks → obstetrics now",
+   "Shock, rigid uterus or fetal bradycardia → operating room; neonatology present"
+  ],
+  "out": [
+   "Uterine tone every 15 min",
+   "Fibrinogen repeated in 1-2 h",
+   "Rh and anti-D recorded"
+  ],
+  "kw": [
+   "placental abruption",
+   "placenta previa",
+   "antepartum hemorrhage",
+   "vasa previa"
+  ],
+  "ref": "RCOG GTG 63, ACOG, NICE NG25"
+ },
+ {
+  "id": "171",
+  "sp": "gine",
+  "t": "Severe preeclampsia",
+  "s": "≥ 20 weeks or postpartum: BP ≥ 160/110 or organ damage",
+  "sev": "max",
+  "k": [
+   [
+    "≥ 160 / 110",
+    "treat within 30-60 min"
+   ],
+   [
+    "4 g + 1 g/h",
+    "magnesium sulfate IV"
+   ],
+   [
+    "130-150 / 80-100",
+    "BP target, not lower"
+   ]
+  ],
+  "ask": [
+   "Platelets, AST, ALT, creatinine, LDH",
+   "Urine protein/creatinine ratio",
+   "Headache, visual symptoms, epigastric pain, reflexes",
+   "Fetal monitoring and ultrasound"
+  ],
+  "pearl": "Magnesium prevents seizures, not hypertension. She needs both drugs now.",
+  "steps": [
+   {
+    "h": "Lower BP: choose one",
+    "d": [
+     "Labetalol · 20 mg IV over 2 min, then 40, then 80 mg every 10 min",
+     "Hydralazine · 5 mg IV over 2 min, then 5-10 mg every 20 min",
+     "Nifedipine immediate release · 10 mg PO, then 20 mg every 20 min"
+    ],
+    "n": "Max labetalol 300 mg, hydralazine 20 mg, nifedipine 50 mg in the first hour. No IV line: nifedipine."
+   },
+   {
+    "h": "Magnesium load",
+    "d": [
+     "Magnesium sulfate · 4 g IV over 20 min"
+    ],
+    "n": "4 g = 8 ml of 50% = 20 ml of 20% = 40 ml of 10%: check your ampoule. Up to 100 ml saline: 300 ml/h. 6 g if BMI > 35."
+   },
+   {
+    "h": "Magnesium maintenance",
+    "d": [
+     "Magnesium sulfate · 1 g/h IV (up to 2 g/h)"
+    ],
+    "n": "20 g (40 ml of 50%) up to 500 ml saline = 40 mg/ml: 25 ml/h = 1 g/h. Until 24 h after birth."
+   },
+   {
+    "h": "No IV access",
+    "d": [
+     "Magnesium sulfate 50% · 5 g IM in each buttock (10 g)"
+    ],
+    "n": "Then 5 g IM every 4 h if reflexes and urine present."
+   },
+   {
+    "h": "Restrict fluids",
+    "d": [],
+    "n": "Total 80 ml/h. Catheter."
+   },
+   {
+    "h": "Birth",
+    "d": [
+     "< 34 weeks: Betamethasone · 12 mg IM, repeat at 24 h"
+    ],
+    "n": "≥ 34 weeks or any instability: deliver after stabilizing."
+   }
+  ],
+  "warn": [
+   "Labetalol in asthma, heart failure, bradycardia",
+   "Magnesium in myasthenia gravis: contraindicated",
+   "Creatinine > 1.1 mg/dL (97 mcmol/L) or oliguria: load 4 g, then 0.5-1 g/h and levels",
+   "Boluses or furosemide for oliguria alone"
+  ],
+  "call": [
+   "All → obstetrics now",
+   "Pulmonary edema, BP uncontrolled after 2 drugs or platelets < 100,000 → ICU"
+  ],
+  "out": [
+   "BP every 10 min",
+   "Reflexes, breathing > 12/min, urine > 25-30 ml/h hourly",
+   "Reflexes lost: stop magnesium, calcium gluconate 10% 10 ml IV over 3-5 min"
+  ],
+  "kw": [
+   "high blood pressure in pregnancy",
+   "headache",
+   "visual symptoms",
+   "toxemia",
+   "postpartum hypertension"
+  ],
+  "ref": "ACOG PB 222 2020, NICE NG133, WHO"
+ },
+ {
+  "id": "172",
+  "sp": "gine",
+  "t": "Eclampsia",
+  "s": "Seizure from 20 weeks to 6 weeks postpartum",
+  "sev": "max",
+  "k": [
+   [
+    "4-6 g IV",
+    "magnesium in 20 min"
+   ],
+   [
+    "2 g IV",
+    "if she seizes again"
+   ],
+   [
+    "10 ml of 10%",
+    "calcium gluconate: antidote"
+   ]
+  ],
+  "ask": [
+   "Glucose at once",
+   "Platelets, liver tests, creatinine, INR",
+   "Fetal heartbeat after the seizure",
+   "CT if focal, prolonged or not waking up"
+  ],
+  "pearl": "A seizure after 20 weeks is eclampsia until proven otherwise, even with normal pressure.",
+  "steps": [
+   {
+    "h": "During the seizure",
+    "d": [
+     "Oxygen · 10-15 L/min by mask"
+    ],
+    "n": "Left side, suction. Usually stops in 1-2 min."
+   },
+   {
+    "h": "Magnesium load",
+    "d": [
+     "Magnesium sulfate · 4 g IV over 5-20 min (up to 6 g over 20 min)"
+    ],
+    "n": "4 g = 8 ml of 50% = 20 ml of 20% = 40 ml of 10%: check your ampoule. Up to 100 ml saline. No vein: 10 g IM, 5 g in each buttock."
+   },
+   {
+    "h": "Maintenance",
+    "d": [
+     "Magnesium sulfate · 1 g/h IV (up to 2 g/h)"
+    ],
+    "n": "20 g up to 500 ml saline (40 mg/ml): 25 ml/h = 1 g/h. Until 24 h after last seizure or birth."
+   },
+   {
+    "h": "Seizes again",
+    "d": [
+     "Magnesium sulfate · 2 g IV over 5 min (up to 4 g if > 70 kg)"
+    ],
+    "n": "2 g = 4 ml of 50%, up to 20 ml with saline. Still seizing: lorazepam 2-4 mg IV over 2 min, intubate, CT."
+   },
+   {
+    "h": "BP ≥ 160/110",
+    "d": [
+     "Labetalol · 20 mg IV over 2 min, then 40, then 80 mg every 10 min",
+     "or Hydralazine · 5 mg IV over 2 min, then 5-10 mg every 20 min",
+     "or Nifedipine · 10 mg PO only if fully awake"
+    ],
+    "n": "Max labetalol 300 mg, hydralazine 20 mg. Target 130-150 / 80-100 mmHg."
+   },
+   {
+    "h": "Birth",
+    "d": [],
+    "n": "Once stable. Fetal bradycardia usually recovers in 3-10 min."
+   }
+  ],
+  "warn": [
+   "Diazepam or phenytoin instead of magnesium",
+   "Reflexes lost or < 12 breaths/min: stop, calcium gluconate 10% 10 ml IV over 3-5 min",
+   "Undiluted 50% magnesium IV: dilute to ≤ 20%, arrest risk",
+   "Cesarean before stabilizing the mother"
+  ],
+  "call": [
+   "All → obstetrics, anesthesia and ICU",
+   "Focal deficit or second seizure on magnesium → CT and neurology"
+  ],
+  "out": [
+   "Reflexes, breathing and urine hourly",
+   "Creatinine: if raised, halve the infusion",
+   "BP every 10 min"
+  ],
+  "kw": [
+   "pregnancy seizure",
+   "convulsions",
+   "magnesium",
+   "postpartum seizure"
+  ],
+  "ref": "ACOG PB 222 2020, NICE NG133, Collaborative Eclampsia Trial"
+ },
+ {
+  "id": "173",
+  "sp": "gine",
+  "t": "HELLP syndrome",
+  "s": "Hemolysis, high transaminases and low platelets",
+  "sev": "max",
+  "k": [
+   [
+    "LDH ≥ 600",
+    "U/L, or schistocytes"
+   ],
+   [
+    "AST/ALT ≥ 2×",
+    "upper normal limit"
+   ],
+   [
+    "< 100,000",
+    "platelets per mm³"
+   ]
+  ],
+  "ask": [
+   "Blood count, smear, LDH, bilirubin, haptoglobin",
+   "AST, ALT, creatinine, glucose",
+   "INR, fibrinogen, crossmatch",
+   "Liver ultrasound if severe pain"
+  ],
+  "pearl": "Epigastric pain in late pregnancy is not gastritis: ask for platelets. BP is normal in up to 1 in 5.",
+  "steps": [
+   {
+    "h": "Prevent seizures",
+    "d": [
+     "Magnesium sulfate · 4 g IV in 100 ml saline over 20 min",
+     "Then magnesium sulfate · 1 g/h IV"
+    ],
+    "n": "20 g up to 500 ml saline (40 mg/ml): 25 ml/h. Halve if creatinine is raised."
+   },
+   {
+    "h": "BP ≥ 160/110",
+    "d": [
+     "Labetalol · 20 mg IV over 2 min, then 40, then 80 mg every 10 min",
+     "or Nifedipine · 10 mg PO, then 20 mg every 20 min"
+    ],
+    "n": "Max labetalol 300 mg, nifedipine 50 mg in the first hour. Target 130-150 / 80-100 mmHg."
+   },
+   {
+    "h": "Platelets",
+    "d": [
+     "Platelets · 1 adult dose IV"
+    ],
+    "n": "If bleeding, < 50,000 before cesarean, or < 20,000 before vaginal birth."
+   },
+   {
+    "h": "Coagulopathy or bleeding",
+    "d": [
+     "Fibrinogen concentrate · 2-4 g IV over 10-20 min",
+     "Plasma · 15 ml/kg IV"
+    ],
+    "n": "Fibrinogen target > 200 mg/dL (2 g/L)."
+   },
+   {
+    "h": "Birth",
+    "d": [
+     "< 34 weeks: Betamethasone · 12 mg IM, repeat at 24 h"
+    ],
+    "n": "The only cure. ≥ 34 weeks or complications: now. < 34 weeks and stable: 24-48 h for steroids in a referral center."
+   }
+  ],
+  "warn": [
+   "Discharging epigastric pain with an antacid",
+   "IM injections or spinal with low platelets: check first",
+   "High-dose dexamethasone to raise platelets: unproven",
+   "Palpating the liver hard: subcapsular hematoma"
+  ],
+  "call": [
+   "All → obstetrics and ICU",
+   "Shoulder pain, shock or falling hemoglobin → liver hematoma: ultrasound and surgeon",
+   "ADAMTS13 if severe neurologic signs or no recovery by 72 h → hematology"
+  ],
+  "out": [
+   "Platelets, liver tests every 6 h",
+   "Urine > 30 ml/h",
+   "Glucose: hypoglycemia suggests fatty liver"
+  ],
+  "kw": [
+   "epigastric pain in pregnancy",
+   "low platelets",
+   "hemolysis",
+   "fatty liver"
+  ],
+  "ref": "ACOG PB 222 2020, Tennessee criteria"
+ },
+ {
+  "id": "174",
+  "sp": "gine",
+  "t": "Postpartum hemorrhage",
+  "s": "Loss ≥ 500 ml after birth, or ≥ 300 ml with abnormal vital signs",
+  "sev": "max",
+  "k": [
+   [
+    "1 g IV",
+    "tranexamic acid, < 3 h"
+   ],
+   [
+    "Tone 70%",
+    "uterine atony, first cause"
+   ],
+   [
+    "> 200 mg/dL",
+    "fibrinogen target"
+   ]
+  ],
+  "ask": [
+   "Weigh the blood: 1 g = 1 ml",
+   "Blood count, fibrinogen, INR, crossmatch",
+   "Tone, Trauma, Tissue, Thrombin",
+   "Shock index: ≥ 0.9 is alarm"
+  ],
+  "pearl": "Do it all at once: massage, oxytocin, tranexamic acid, fluids, exam.",
+  "steps": [
+   {
+    "h": "Hands",
+    "d": [],
+    "n": "Massage the fundus, empty the bladder, check placenta and tears. Two large lines, oxygen, warmth."
+   },
+   {
+    "h": "Oxytocin",
+    "d": [
+     "Oxytocin · 5 units IV over 3-5 min, or 10 units IM",
+     "Then oxytocin · 40 units in 500 ml saline IV at 125 ml/h (10 units/h)"
+    ]
+   },
+   {
+    "h": "At the same time",
+    "d": [
+     "Tranexamic acid · 1 g IV in 100 ml saline over 10 min"
+    ],
+    "n": "Repeat 1 g if bleeding continues after 30 min. Only within 3 h of birth."
+   },
+   {
+    "h": "Still bleeding: add one after another",
+    "d": [
+     "Methylergonovine or ergometrine · 0.2 mg IM, repeat in 15 min once, then every 4 h, max 1 mg/24 h",
+     "Carboprost · 250 mcg IM every 15 min, max 8 doses",
+     "Misoprostol · 800 mcg sublingual, once"
+    ]
+   },
+   {
+    "h": "Replace",
+    "d": [
+     "Red cells, plasma and platelets · 1:1:1 IV",
+     "Fibrinogen concentrate · 2-4 g IV over 10-20 min",
+     "Calcium gluconate 10% · 10-20 ml IV over 10 min"
+    ],
+    "n": "Crystalloid ≤ 2 L while blood arrives."
+   },
+   {
+    "h": "Not stopping",
+    "d": [],
+    "n": "Bimanual compression, balloon tamponade, then surgery or embolization."
+   }
+  ],
+  "warn": [
+   "Oxytocin 10 units as a rapid IV bolus: hypotension, arrest",
+   "Ergometrine with hypertension or preeclampsia",
+   "Carboprost in asthma",
+   "Trusting normal BP: it falls late"
+  ],
+  "call": [
+   "> 1000 ml or shock → obstetrics, anesthesia, blood bank",
+   "Balloon fails → operating room, hysterectomy before arrest"
+  ],
+  "out": [
+   "Fundus and pads every 15 min for 2 h",
+   "Temperature ≥ 36 °C",
+   "Ionized calcium, lactate, fibrinogen repeated"
+  ],
+  "kw": [
+   "bleeding after birth",
+   "uterine atony",
+   "retained placenta",
+   "E-MOTIVE"
+  ],
+  "ref": "WHO/FIGO/ICM 2025, ACOG PB 183 2017, WOMAN 2017"
+ },
+ {
+  "id": "175",
+  "sp": "gine",
+  "t": "Imminent delivery in the ED",
+  "s": "Head visible or urge to push: no time to transfer",
+  "sev": "max",
+  "k": [
+   [
+    "Do not move",
+    "if the head is crowning"
+   ],
+   [
+    "10 units IM",
+    "oxytocin after the baby"
+   ],
+   [
+    "≥ 1 min",
+    "before clamping the cord"
+   ]
+  ],
+  "ask": [
+   "Weeks, number of births, number of babies",
+   "Membranes: fluid color, cord visible?",
+   "Breech or head? Previous cesarean, bleeding?",
+   "Fetal heart rate; two resuscitation spaces ready"
+  ],
+  "pearl": "Your hands slow the head, they never pull it.",
+  "steps": [
+   {
+    "h": "Prepare",
+    "d": [],
+    "n": "Call obstetrics and neonatology. Gloves, 2 clamps, scissors, warm towels, bag and mask, heater on."
+   },
+   {
+    "h": "Head",
+    "d": [],
+    "n": "Support perineum, controlled exit between contractions. Neck cord: slip over; if tight, deliver through the loop."
+   },
+   {
+    "h": "Shoulders and body",
+    "d": [],
+    "n": "Gentle downward traction, then upward. Note the time."
+   },
+   {
+    "h": "Shoulders stuck > 60 s",
+    "d": [],
+    "n": "McRoberts (knees to chest), suprapubic pressure, posterior arm. Never fundal pressure."
+   },
+   {
+    "h": "Baby",
+    "d": [
+     "Vitamin K · 1 mg IM to the newborn"
+    ],
+    "n": "Dry, skin to skin. Not breathing or heart rate < 100: ventilate with air at 30-60/min within 60 s."
+   },
+   {
+    "h": "Mother after birth",
+    "d": [
+     "Oxytocin · 10 units IM within 1 min"
+    ],
+    "n": "Exclude a second baby first. Controlled traction with counterpressure; placenta within 30 min. Massage."
+   }
+  ],
+  "warn": [
+   "Pulling the head or pressing the fundus",
+   "Pulling the cord without counterpressure: inversion",
+   "Routine episiotomy",
+   "Newborn uncovered: hypothermia"
+  ],
+  "call": [
+   "Cord prolapse → knee-chest, lift the head with your hand, cesarean now",
+   "Breech → hands off to the umbilicus, obstetrics now",
+   "Loss ≥ 500 ml → hemorrhage protocol"
+  ],
+  "out": [
+   "Birth time and Apgar at 1 and 5 min",
+   "Placenta complete",
+   "Tears, bleeding and uterine tone every 15 min"
+  ],
+  "kw": [
+   "precipitous birth",
+   "crowning",
+   "shoulder dystocia",
+   "cord prolapse",
+   "newborn"
+  ],
+  "ref": "WHO 2018, ACOG, ILCOR/ERC 2025"
+ },
+ {
+  "id": "176",
+  "sp": "gine",
+  "t": "Threatened preterm labor",
+  "s": "Regular contractions from 24 to 36+6 weeks",
+  "sev": "high",
+  "k": [
+   [
+    "48 h",
+    "what tocolysis buys"
+   ],
+   [
+    "≤ 15 mm",
+    "cervix: real risk"
+   ],
+   [
+    "2 × 12 mg",
+    "betamethasone, 24 h apart"
+   ]
+  ],
+  "ask": [
+   "Speculum: membranes, dilation, bleeding",
+   "Fibronectin before digital exam; cervical length",
+   "Urine culture, group B streptococcus swab, CRP",
+   "Fetal monitoring, presentation, weight"
+  ],
+  "pearl": "The goal is not stopping labor: it is steroids, magnesium and a center with neonatology.",
+  "steps": [
+   {
+    "h": "Lungs, 24-34 weeks",
+    "d": [
+     "Betamethasone · 12 mg IM, repeat at 24 h"
+    ],
+    "n": "Or dexamethasone 6 mg IM every 12 h, 4 doses. Consider up to 36+6."
+   },
+   {
+    "h": "Tocolysis, < 34 weeks, max 48 h",
+    "d": [
+     "Nifedipine immediate release · 20 mg PO, then 10-20 mg every 4-6 h"
+    ],
+    "n": "Not if SBP < 100. Alternatives: atosiban 6.75 mg IV over 1 min, 18 mg/h for 3 h, then 6 mg/h up to 45 h."
+   },
+   {
+    "h": "< 32 weeks, nifedipine not possible",
+    "d": [
+     "Indomethacin · 50-100 mg PO or rectal, then 25 mg PO every 6 h"
+    ],
+    "n": "Maximum 48 h."
+   },
+   {
+    "h": "Birth expected in 24 h, < 32 weeks",
+    "d": [
+     "Magnesium sulfate · 4 g IV in 100 ml saline over 20 min, then 1 g/h"
+    ],
+    "n": "Neuroprotection until birth, max 24 h."
+   },
+   {
+    "h": "Active preterm labor",
+    "d": [
+     "Penicillin G · 5 million units IV over 30-60 min, then 2.5-3 million every 4 h",
+     "or Ampicillin · 2 g IV over 15 min, then 1 g every 4 h"
+    ],
+    "n": "Until birth. Non-severe allergy: cefazolin 2 g IV, then 1 g every 8 h. Severe: clindamycin 900 mg IV every 8 h if susceptible, otherwise vancomycin 20 mg/kg (max 2 g) IV every 8 h at ≤ 1 g/h."
+   }
+  ],
+  "warn": [
+   "Tocolysis with infection, abruption, fetal distress or eclampsia",
+   "Nifedipine with magnesium: hypotension, weakness",
+   "Antibiotics with intact membranes and no labor",
+   "Large fluid boluses: pulmonary edema"
+  ],
+  "call": [
+   "Dilation ≥ 3 cm, ruptured membranes or bleeding → obstetrics now",
+   "No neonatal ICU → transfer before birth, first steroid dose given"
+  ],
+  "out": [
+   "Steroid time written",
+   "Reflexes and breathing hourly on magnesium",
+   "BP every 15 min for the first hour"
+  ],
+  "kw": [
+   "premature labor",
+   "contractions",
+   "tocolysis",
+   "fetal lung maturity"
+  ],
+  "ref": "NICE NG25, ACOG PB 171 2016, ACOG CO 797"
+ },
+ {
+  "id": "177",
+  "sp": "gine",
+  "t": "Hyperemesis gravidarum",
+  "s": "Persistent vomiting, weight loss ≥ 5%, dehydration",
+  "sev": "high",
+  "k": [
+   [
+    "Thiamine first",
+    "before any glucose"
+   ],
+   [
+    "≥ 5%",
+    "weight loss"
+   ],
+   [
+    "PUQE ≥ 13",
+    "severe"
+   ]
+  ],
+  "ask": [
+   "Na⁺, K⁺, Mg²⁺, creatinine, glucose",
+   "Urine: infection; ketones do not grade severity",
+   "Ultrasound: twins, molar pregnancy",
+   "TSH, liver tests, lipase if severe"
+  ],
+  "pearl": "Onset after 10-12 weeks, fever, headache, abdominal pain: another diagnosis.",
+  "steps": [
+   {
+    "h": "Rehydrate",
+    "d": [
+     "Saline 0.9% · 1 L IV over 1-2 h, then 1 L every 4-8 h"
+    ],
+    "n": "Once urinating, add potassium chloride 20-40 mEq to the slower liters by K⁺, max 10 mEq/h. No glucose at first."
+   },
+   {
+    "h": "Protect the brain",
+    "d": [
+     "Thiamine · 100 mg IV in 100 ml saline over 30 min daily"
+    ],
+    "n": "200-500 mg IV every 8 h if confusion, ataxia or eye signs."
+   },
+   {
+    "h": "First line",
+    "d": [
+     "Doxylamine-pyridoxine · 20/20 mg PO at night",
+     "or Promethazine · 12.5-25 mg PO or IM every 6-8 h",
+     "or Prochlorperazine · 5-10 mg PO every 6-8 h or 12.5 mg IM every 8 h"
+    ]
+   },
+   {
+    "h": "Second line: add",
+    "d": [
+     "Metoclopramide · 10 mg IV over 3 min every 8 h",
+     "Ondansetron · 8 mg IV in 50 ml saline over 15 min every 12 h"
+    ],
+    "n": "Metoclopramide max 5 days. Ondansetron before 10 weeks: explain small oral cleft risk; ECG if K⁺ is low."
+   },
+   {
+    "h": "Refractory",
+    "d": [
+     "Hydrocortisone · 100 mg IV every 12 h"
+    ],
+    "n": "With obstetrics. Then prednisolone 40-50 mg PO, tapering."
+   },
+   {
+    "h": "Admitted",
+    "d": [
+     "Enoxaparin · 40 mg SC every 24 h"
+    ],
+    "n": "Unless contraindicated."
+   }
+  ],
+  "warn": [
+   "Glucose without thiamine: Wernicke",
+   "Correcting Na⁺ > 8-10 mEq/L in 24 h",
+   "Promethazine IV: tissue necrosis",
+   "Metoclopramide plus prochlorperazine: dystonia"
+  ],
+  "call": [
+   "K⁺ < 3, confusion, no oral intake after 2 L or weight loss > 10% → admit",
+   "Eye signs or ataxia → ICU or neurology, thiamine now"
+  ],
+  "out": [
+   "Tolerates fluids and tablets",
+   "K⁺ repeated",
+   "Oral antiemetic scheduled, not as needed"
+  ],
+  "kw": [
+   "morning sickness",
+   "vomiting in pregnancy",
+   "ketones",
+   "Wernicke"
+  ],
+  "ref": "RCOG GTG 69 2024, ACOG PB 189 2018"
+ },
+ {
+  "id": "178",
+  "sp": "gine",
+  "t": "Pelvic inflammatory disease",
+  "s": "Pelvic pain in a sexually active woman with cervical tenderness",
+  "sev": "high",
+  "k": [
+   [
+    "1 sign",
+    "is enough to treat"
+   ],
+   [
+    "14 days",
+    "always complete them"
+   ],
+   [
+    "72 h",
+    "mandatory review"
+   ]
+  ],
+  "ask": [
+   "hCG first",
+   "Chlamydia and gonorrhea PCR, HIV, syphilis",
+   "Ultrasound: tubo-ovarian abscess",
+   "Blood count, CRP, urine"
+  ],
+  "pearl": "Cervical motion, uterine or adnexal tenderness is enough. Waiting for certainty costs fertility.",
+  "steps": [
+   {
+    "h": "Outpatient",
+    "d": [
+     "Ceftriaxone · 500 mg IM, single dose",
+     "Doxycycline · 100 mg PO every 12 h for 14 days",
+     "Metronidazole · 500 mg PO every 12 h for 14 days"
+    ],
+    "n": "Ceftriaxone 1 g if ≥ 150 kg, and in regions using that dose."
+   },
+   {
+    "h": "Admitted",
+    "d": [
+     "Ceftriaxone · 1 g IV over 30 min every 24 h",
+     "Doxycycline · 100 mg PO or IV over 1-2 h every 12 h",
+     "Metronidazole · 500 mg PO or IV over 30 min every 12 h"
+    ],
+    "n": "Switch to oral 24-48 h after improvement, 14 days in total."
+   },
+   {
+    "h": "Severe cephalosporin allergy",
+    "d": [
+     "Clindamycin · 900 mg IV over 30 min every 8 h",
+     "Gentamicin · 5 mg/kg IV over 30-60 min every 24 h"
+    ],
+    "n": "Then doxycycline plus metronidazole PO."
+   },
+   {
+    "h": "Tubo-ovarian abscess",
+    "d": [],
+    "n": "Admit. Drain if ≥ 7-8 cm or no response in 48-72 h."
+   },
+   {
+    "h": "Pain",
+    "d": [
+     "Ibuprofen · 400-600 mg PO every 8 h"
+    ],
+    "n": "With food. Only if hCG negative."
+   }
+  ],
+  "warn": [
+   "Doxycycline in pregnancy: admit, use another regimen",
+   "Removing the IUD at once: only if no response in 48-72 h",
+   "Not treating partners from the last 60 days",
+   "Missing appendicitis, torsion or ectopic"
+  ],
+  "call": [
+   "Pregnancy, abscess, vomiting, fever > 38.5 °C or no response → admit",
+   "Ruptured abscess or sepsis → surgery now"
+  ],
+  "out": [
+   "hCG recorded",
+   "Partner treatment organized",
+   "No sex until both complete treatment"
+  ],
+  "kw": [
+   "PID",
+   "salpingitis",
+   "cervical motion tenderness",
+   "pelvic infection",
+   "IUD"
+  ],
+  "ref": "CDC STI Guidelines 2021, IUSTI 2017"
+ },
+ {
+  "id": "179",
+  "sp": "gine",
+  "t": "Ovarian torsion and ruptured cyst",
+  "s": "Sudden one-sided pelvic pain, often with vomiting",
+  "sev": "high",
+  "k": [
+   [
+    "Doppler flow",
+    "does not rule out torsion"
+   ],
+   [
+    "≥ 5 cm",
+    "ovary or cyst: higher risk"
+   ],
+   [
+    "< 6-8 h",
+    "best chance to save the ovary"
+   ]
+  ],
+  "ask": [
+   "hCG before anything else",
+   "Pelvic ultrasound: size, cyst, free fluid",
+   "Blood count at 0 and 4-6 h, crossmatch",
+   "Anticoagulant or bleeding disorder?"
+  ],
+  "pearl": "Pain that comes and goes with vomiting is intermittent torsion. A pause is not reassuring.",
+  "steps": [
+   {
+    "h": "Pain and vomiting",
+    "d": [
+     "Ketorolac · 15-30 mg IV over 1 min",
+     "Morphine · 0.05-0.1 mg/kg IV slowly",
+     "Ondansetron · 4 mg IV over 2-5 min"
+    ],
+    "n": "No ketorolac if pregnant, bleeding or hypotensive."
+   },
+   {
+    "h": "Suspected torsion",
+    "d": [],
+    "n": "Nothing by mouth, laparoscopic detorsion now. Conserve the ovary even if dark."
+   },
+   {
+    "h": "Ruptured cyst, stable, little fluid",
+    "d": [
+     "Ibuprofen · 400-600 mg PO every 8 h",
+     "Acetaminophen · 1 g PO every 6-8 h, max 4 g/day"
+    ],
+    "n": "Repeat hemoglobin at 4-6 h. Discharge if stable."
+   },
+   {
+    "h": "Ruptured cyst, bleeding",
+    "d": [
+     "Lactated Ringer's · 500 ml IV rapid, then blood",
+     "Tranexamic acid · 1 g IV in 100 ml saline over 10 min"
+    ],
+    "n": "Laparoscopy if unstable, falling hemoglobin or large hemoperitoneum."
+   },
+   {
+    "h": "On warfarin",
+    "d": [
+     "4F-PCC · 25-50 units/kg IV by INR",
+     "Vitamin K · 10 mg IV in 100 ml saline over 30 min"
+    ],
+    "n": "DOAC: see reversal card."
+   }
+  ],
+  "warn": [
+   "Discharging because Doppler shows flow",
+   "Calling it colic or appendicitis without pelvic ultrasound",
+   "Free fluid and positive hCG: it is ectopic",
+   "Forgetting torsion in pregnancy and after ovarian stimulation"
+  ],
+  "call": [
+   "Suspected torsion → gynecology now, even with normal ultrasound",
+   "Shock or hemoglobin drop ≥ 2 g/dL → operating room"
+  ],
+  "out": [
+   "hCG recorded",
+   "Second exam and hemoglobin",
+   "Ultrasound follow-up in 6-12 weeks if cyst"
+  ],
+  "kw": [
+   "adnexal torsion",
+   "ovarian cyst",
+   "hemorrhagic cyst",
+   "pelvic pain"
+  ],
+  "ref": "ACOG CO 783 2019"
+ },
+ {
+  "id": "180",
+  "sp": "gine",
+  "t": "Heavy uterine bleeding, not pregnant",
+  "s": "Soaking ≥ 1 pad per hour, clots or anemia, hCG negative",
+  "sev": "high",
+  "k": [
+   [
+    "hCG first",
+    "always"
+   ],
+   [
+    "≥ 1 pad/h",
+    "for 2 h: heavy"
+   ],
+   [
+    "≥ 45 years",
+    "endometrial biopsy"
+   ]
+  ],
+  "ask": [
+   "hCG, blood count, ferritin",
+   "INR, aPTT, TSH; von Willebrand if since menarche",
+   "Speculum: tear, cervical lesion, foreign body",
+   "Ultrasound; blood group if heavy"
+  ],
+  "pearl": "Bleeding after menopause is endometrial cancer until biopsy.",
+  "steps": [
+   {
+    "h": "Shock",
+    "d": [
+     "Lactated Ringer's · 500 ml IV rapid, then red cells"
+    ],
+    "n": "Uterine tamponade: Foley catheter with 30 ml. Gynecology now."
+   },
+   {
+    "h": "Stop the bleeding, no hormones",
+    "d": [
+     "Tranexamic acid · 1-1.3 g PO every 8 h, max 5 days",
+     "or 10 mg/kg IV (max 600 mg) in 100 ml saline over 10 min every 8 h"
+    ],
+    "n": "Not with active or previous thrombosis."
+   },
+   {
+    "h": "Severe, no estrogen contraindication",
+    "d": [
+     "Conjugated estrogens · 25 mg IV over 5 min every 4-6 h, max 24 h"
+    ],
+    "n": "Then a progestin or combined pill. Give an antiemetic."
+   },
+   {
+    "h": "Stable, can take estrogen",
+    "d": [
+     "Pill with ethinylestradiol 30-35 mcg · 1 tablet PO every 8 h for 7 days"
+    ],
+    "n": "Then 1 daily."
+   },
+   {
+    "h": "Stable, cannot take estrogen",
+    "d": [
+     "Medroxyprogesterone · 20 mg PO every 8 h for 7 days"
+    ],
+    "n": "Or norethisterone 5 mg PO every 8 h for 10 days."
+   },
+   {
+    "h": "Anemia",
+    "d": [
+     "Elemental iron · 60-100 mg PO daily or on alternate days"
+    ],
+    "n": "Transfuse if hemoglobin < 7 g/dL or symptomatic."
+   }
+  ],
+  "warn": [
+   "Estrogen with thrombosis, migraine with aura, breast cancer or smoker ≥ 35",
+   "Tranexamic acid plus estrogen: thrombosis risk, specialist decision",
+   "Hormones without hCG",
+   "Aspirin for the pain: more bleeding"
+  ],
+  "call": [
+   "Unstable, hemoglobin < 7 g/dL or bleeding after 24 h of treatment → gynecology, admit",
+   "Postmenopausal → biopsy within 2 weeks"
+  ],
+  "out": [
+   "Bleeding slowed before discharge",
+   "Hemoglobin repeated",
+   "Written dose schedule"
+  ],
+  "kw": [
+   "menorrhagia",
+   "heavy period",
+   "fibroids",
+   "abnormal uterine bleeding",
+   "anemia"
+  ],
+  "ref": "ACOG CO 557 2013, NICE NG88, FIGO"
+ }
+]

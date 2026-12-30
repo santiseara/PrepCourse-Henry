@@ -1,0 +1,180 @@
+001 vol1 cardio: First 10 minutes of chest pain
+002 vol1 cardio: STEMI
+003 vol1 cardio: NSTEMI and unstable angina
+004 vol1 cardio: Right ventricular infarction
+005 vol1 cardio: Acute aortic dissection
+006 vol1 cardio: Atrial fibrillation with rapid ventricular response
+007 vol1 cardio: Pre-excited atrial fibrillation (WPW)
+008 vol1 cardio: Atrial flutter
+009 vol1 cardio: Supraventricular tachycardia (narrow, regular)
+010 vol1 cardio: Stable monomorphic ventricular tachycardia
+011 vol1 cardio: Torsades de pointes
+012 vol1 cardio: Symptomatic bradycardia
+013 vol1 cardio: Complete AV block
+014 vol1 cardio: Acute pulmonary edema
+015 vol1 cardio: Hypertensive emergency
+016 vol1 cardio: Severe high blood pressure without organ damage
+017 vol1 cardio: Acute pericarditis
+018 vol1 cardio: Cardiac tamponade
+019 vol1 cardio: Syncope
+020 vol1 cardio: Pacemaker or ICD problem
+021 vol1 pneumo: Asthma attack, moderate to severe
+022 vol1 pneumo: Life-threatening asthma
+023 vol1 pneumo: COPD exacerbation
+024 vol1 pneumo: Pulmonary embolism, stable patient
+025 vol1 pneumo: High-risk pulmonary embolism (shock)
+026 vol1 pneumo: Community-acquired pneumonia, ward or home
+027 vol1 pneumo: Severe pneumonia
+028 vol1 pneumo: Acute respiratory failure: oxygen, high flow or NIV
+029 vol1 pneumo: Spontaneous pneumothorax
+030 vol1 pneumo: Tension pneumothorax
+031 vol1 pneumo: Hemoptysis
+032 vol1 pneumo: Pleural effusion and empyema
+033 vol1 pneumo: Upper airway obstruction and choking
+034 vol1 shock: Cardiac arrest: VF or pulseless VT
+035 vol1 shock: Cardiac arrest: asystole or PEA
+036 vol1 shock: After return of circulation (ROSC)
+037 vol1 shock: Anaphylaxis
+038 vol1 shock: Undifferentiated shock
+039 vol1 shock: Septic shock: vasopressors
+040 vol1 shock: Cardiogenic shock
+041 vol1 shock: Hemorrhagic shock and massive transfusion
+042 vol1 shock: Hypovolemic shock, non-hemorrhagic
+043 vol1 shock: Rapid sequence intubation
+044 vol1 shock: Sedation and settings after intubation
+045 vol1 shock: Procedural sedation
+046 vol1 shock: Angioedema without urticaria
+047 vol2 electro: Hyperkalemia
+048 vol2 electro: Hypokalemia
+049 vol2 electro: Severe symptomatic hyponatremia
+050 vol2 electro: Hyponatremia without severe symptoms
+051 vol2 electro: Hypernatremia
+052 vol2 electro: Hypocalcemia
+053 vol2 electro: Hypercalcemia
+054 vol2 electro: Hypomagnesemia
+055 vol2 electro: Hypophosphatemia
+056 vol2 electro: Metabolic acidosis: finding the cause
+057 vol2 electro: Metabolic alkalosis
+058 vol2 endo: Diabetic ketoacidosis
+059 vol2 endo: Hyperosmolar hyperglycemic state
+060 vol2 endo: Euglycemic ketoacidosis (SGLT2)
+061 vol2 endo: Severe hypoglycemia
+062 vol2 endo: High glucose without crisis
+063 vol2 endo: Thyroid storm
+064 vol2 endo: Myxedema coma
+065 vol2 endo: Adrenal crisis
+066 vol2 endo: Pheochromocytoma crisis
+067 vol2 renal: Acute kidney injury
+068 vol2 renal: When to dialyze urgently
+069 vol2 renal: Renal colic
+070 vol2 renal: Acute urinary retention
+071 vol2 renal: Rhabdomyolysis
+072 vol2 renal: Dialysis patient in the ED
+073 vol2 renal: Gross hematuria with clots
+074 vol2 infecto: Sepsis: the first hour
+075 vol2 infecto: Acute bacterial meningitis
+076 vol2 infecto: Viral encephalitis
+077 vol2 infecto: Uncomplicated cystitis
+078 vol2 infecto: Pyelonephritis
+079 vol2 infecto: Cellulitis and abscess
+080 vol2 infecto: Necrotizing fasciitis
+081 vol2 infecto: Febrile neutropenia
+082 vol2 infecto: Suspected infective endocarditis
+083 vol2 infecto: Septic arthritis
+084 vol2 infecto: Influenza and COVID-19 in at-risk adults
+085 vol2 infecto: Severe malaria
+086 vol2 infecto: Tetanus
+087 vol2 infecto: HIV post-exposure prophylaxis
+088 vol2 gastro: Upper GI bleeding, non-variceal
+089 vol2 gastro: Variceal bleeding
+090 vol2 gastro: Lower GI bleeding
+091 vol2 gastro: Acute pancreatitis
+092 vol2 gastro: Acute gastroenteritis with dehydration
+093 vol2 gastro: Clostridioides difficile infection
+094 vol2 gastro: Spontaneous bacterial peritonitis
+095 vol2 gastro: Hepatic encephalopathy
+096 vol2 gastro: Acute liver failure
+097 vol2 gastro: Severe alcoholic hepatitis
+098 vol2 gastro: Persistent vomiting
+099 vol2 gastro: Food impaction and esophageal foreign body
+100 vol2 gastro: Severe ulcerative colitis flare
+101 vol3 neuro: Ischemic stroke: thrombolysis
+102 vol3 neuro: Ischemic stroke outside the window
+103 vol3 neuro: Transient ischemic attack
+104 vol3 neuro: Intracerebral hemorrhage
+105 vol3 neuro: Subarachnoid hemorrhage
+106 vol3 neuro: Status epilepticus
+107 vol3 neuro: First seizure, already recovered
+108 vol3 neuro: Migraine attack
+109 vol3 neuro: Thunderclap and red-flag headache
+110 vol3 neuro: Acute vertigo
+111 vol3 neuro: Guillain-Barré syndrome
+112 vol3 neuro: Myasthenic crisis
+113 vol3 neuro: Acute spinal cord compression
+114 vol3 neuro: Raised intracranial pressure and herniation
+115 vol3 neuro: Coma of unknown cause
+116 vol3 neuro: Bell's palsy
+117 vol3 psiq: The agitated patient
+118 vol3 psiq: Delirium in the older patient
+119 vol3 psiq: Acute psychosis
+120 vol3 psiq: Suicide risk
+121 vol3 psiq: Panic attack
+122 vol3 psiq: Acute dystonia
+123 vol3 psiq: Neuroleptic malignant syndrome
+124 vol3 psiq: Serotonin syndrome
+125 vol3 toxi: The poisoned patient: first steps
+126 vol3 toxi: Acetaminophen overdose
+127 vol3 toxi: Opioid overdose
+128 vol3 toxi: Benzodiazepine overdose
+129 vol3 toxi: Tricyclic antidepressant overdose
+130 vol3 toxi: Beta-blocker overdose
+131 vol3 toxi: Calcium channel blocker overdose
+132 vol3 toxi: Digoxin toxicity
+133 vol3 toxi: Salicylate poisoning
+134 vol3 toxi: Organophosphate poisoning
+135 vol3 toxi: Carbon monoxide poisoning
+136 vol3 toxi: Cocaine and amphetamine toxicity
+137 vol3 toxi: Methanol and ethylene glycol
+138 vol3 toxi: Acute alcohol intoxication
+139 vol3 toxi: Alcohol withdrawal and delirium tremens
+140 vol3 toxi: Local anesthetic systemic toxicity
+141 vol4 trauma: Major trauma: ABCDE
+142 vol4 trauma: Severe head injury
+143 vol4 trauma: Minor head injury: who needs CT
+144 vol4 trauma: Head injury on anticoagulants
+145 vol4 trauma: Reversal of anticoagulation in bleeding
+146 vol4 trauma: Chest trauma: hemothorax and flail chest
+147 vol4 trauma: Abdominal trauma
+148 vol4 trauma: Unstable pelvic fracture
+149 vol4 trauma: Cervical spine injury
+150 vol4 trauma: Open fracture
+151 vol4 trauma: Hip fracture in the older patient
+152 vol4 trauma: Compartment syndrome
+153 vol4 trauma: Shoulder dislocation
+154 vol4 trauma: Wounds: closure, antibiotic and tetanus
+155 vol4 trauma: Animal and human bites
+156 vol4 trauma: Major burns
+157 vol4 trauma: Heat stroke
+158 vol4 cirugia: Acute abdomen: is it surgical?
+159 vol4 cirugia: Appendicitis
+160 vol4 cirugia: Biliary colic and acute cholecystitis
+161 vol4 cirugia: Acute cholangitis
+162 vol4 cirugia: Bowel obstruction
+163 vol4 cirugia: Perforated viscus
+164 vol4 cirugia: Acute mesenteric ischemia
+165 vol4 cirugia: Ruptured abdominal aortic aneurysm
+166 vol4 cirugia: Acute diverticulitis
+167 vol4 cirugia: Testicular torsion
+168 vol4 gine: Ectopic pregnancy
+169 vol4 gine: Bleeding in the first half of pregnancy
+170 vol4 gine: Bleeding in the second half of pregnancy
+171 vol4 gine: Severe preeclampsia
+172 vol4 gine: Eclampsia
+173 vol4 gine: HELLP syndrome
+174 vol4 gine: Postpartum hemorrhage
+175 vol4 gine: Imminent delivery in the ED
+176 vol4 gine: Threatened preterm labor
+177 vol4 gine: Hyperemesis gravidarum
+178 vol4 gine: Pelvic inflammatory disease
+179 vol4 gine: Ovarian torsion and ruptured cyst
+180 vol4 gine: Heavy uterine bleeding, not pregnant

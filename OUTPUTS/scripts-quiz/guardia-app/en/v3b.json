@@ -1,0 +1,1443 @@
+[
+ {
+  "id": "125",
+  "sp": "toxi",
+  "t": "The poisoned patient: first steps",
+  "s": "Unknown or mixed overdose",
+  "sev": "high",
+  "k": [
+   [
+    "QRS > 100 ms",
+    "sodium channel: bicarbonate"
+   ],
+   [
+    "QTc > 500 ms",
+    "risk of torsades: magnesium"
+   ],
+   [
+    "1 h",
+    "window for charcoal"
+   ]
+  ],
+  "ask": [
+   "What, how much, when",
+   "ECG now, repeat at 2-4 h: QRS, QTc, and R in aVR above 3 mm",
+   "Glucose, temperature, pupils, skin, clonus",
+   "Acetaminophen level, blood gas, osmolality, electrolytes"
+  ],
+  "pearl": "The ECG finds the dangerous psychotropic drug before the lab.",
+  "steps": [
+   {
+    "h": "ABC and what is reversible",
+    "d": [
+     "Naloxone · 0.04-0.4 mg IV",
+     "Glucose · 25 g IV"
+    ],
+    "n": "Naloxone if slow breathing. Glucose if below 60 mg/dL (3.3 mmol/L)."
+   },
+   {
+    "h": "QRS above 100 ms or R in aVR above 3 mm",
+    "d": [
+     "Sodium bicarbonate 8.4% · 1-2 mEq/kg IV"
+    ],
+    "n": "Push over 1-5 min. Repeat until it narrows. pH target 7.45-7.55."
+   },
+   {
+    "h": "QTc above 500 ms",
+    "d": [
+     "Magnesium sulfate · 2 g IV"
+    ],
+    "n": "In 100 ml over 10-15 min, faster in torsades. Potassium 4.5-5 mEq/L. Stop drugs that prolong QT."
+   },
+   {
+    "h": "Seizure or agitation",
+    "d": [
+     "Diazepam · 5-10 mg IV"
+    ],
+    "n": "Over 2-5 min, repeat after 5-10 min."
+   },
+   {
+    "h": "Within 1 h, awake and airway safe",
+    "d": [
+     "Activated charcoal · 50 g PO"
+    ],
+    "n": "Not for alcohols, metals, lithium, corrosives or hydrocarbons."
+   }
+  ],
+  "warn": [
+   "Charcoal or gastric lavage in a sleepy patient",
+   "Phenytoin for toxic seizures",
+   "Discharging without an acetaminophen level",
+   "Flumazenil in a mixed overdose"
+  ],
+  "call": [
+   "Wide QRS, QTc above 500 ms, seizure, coma or hypotension → ICU",
+   "Any doubt → poison center"
+  ],
+  "out": [
+   "Second ECG done",
+   "Observe ≥ 6 h, 24 h for sustained-release drugs",
+   "Acetaminophen result seen",
+   "Suicide risk assessed"
+  ],
+  "kw": [
+   "intoxication",
+   "overdose",
+   "pills",
+   "ingestion",
+   "psychotropic drugs",
+   "toxidrome"
+  ],
+  "ref": "AHA toxicology focused update 2023, AACT/EAPCCT charcoal 2005"
+ },
+ {
+  "id": "126",
+  "sp": "toxi",
+  "t": "Acetaminophen overdose",
+  "s": "≥ 10 g or ≥ 200 mg/kg in one go, or repeated high doses",
+  "sev": "high",
+  "k": [
+   [
+    "150 mcg/ml",
+    "at 4 h: treat"
+   ],
+   [
+    "8 h",
+    "antidote almost 100% effective"
+   ],
+   [
+    "300 mg/kg",
+    "total IV acetylcysteine"
+   ]
+  ],
+  "ask": [
+   "Time, dose, sustained-release?",
+   "Level at ≥ 4 h, not before",
+   "ALT, INR, creatinine, blood gas, lactate",
+   "Repeated or unknown time: no nomogram"
+  ],
+  "pearl": "Well on day 1. The liver fails on day 3.",
+  "steps": [
+   {
+    "h": "Within 4 h, awake",
+    "d": [
+     "Activated charcoal · 50 g PO"
+    ],
+    "n": "Later if massive or sustained-release."
+   },
+   {
+    "h": "Acetylcysteine: bag 1",
+    "d": [
+     "Acetylcysteine · 150 mg/kg IV"
+    ],
+    "n": "In 200 ml glucose 5% over 60 min. All bags: weight cap 100 kg (UK 110 kg)."
+   },
+   {
+    "h": "Bag 2",
+    "d": [
+     "Acetylcysteine · 50 mg/kg IV"
+    ],
+    "n": "In 500 ml glucose 5% over 4 h."
+   },
+   {
+    "h": "Bag 3",
+    "d": [
+     "Acetylcysteine · 100 mg/kg IV"
+    ],
+    "n": "In 1000 ml glucose 5% over 16 h. Repeat until stopping criteria are met."
+   },
+   {
+    "h": "When to start without waiting",
+    "d": [],
+    "n": "Over 8 h, abnormal ALT, unknown time with level above 20 mcg/ml, or no level by 8 h."
+   }
+  ],
+  "warn": [
+   "Stopping at 21 h without level, ALT and INR",
+   "Stopping for good after flushing: pause, antihistamine, restart slower",
+   "Confusing mg and ml: check the vial"
+  ],
+  "call": [
+   "pH below 7.30, INR above 6.5, creatinine above 3.4 mg/dL (300 micromol/L) or encephalopathy → liver transplant center",
+   "≥ 30 g or above 300 mcg/ml at 4 h → toxicology: higher dose",
+   "Above 900 mcg/ml with coma or acidosis → dialysis"
+  ],
+  "out": [
+   "Stop only if level < 10 mcg/ml, INR < 2, ALT normal or falling, well",
+   "Bags calculated by two people",
+   "Psychiatric assessment"
+  ],
+  "kw": [
+   "paracetamol",
+   "liver failure",
+   "hepatotoxicity",
+   "overdose",
+   "acetylcysteine"
+  ],
+  "ref": "US and Canada consensus 2023 (Dart), EXTRIP 2014, King's College criteria"
+ },
+ {
+  "id": "127",
+  "sp": "toxi",
+  "t": "Opioid overdose",
+  "s": "Slow breathing, pinpoint pupils, reduced consciousness",
+  "sev": "max",
+  "k": [
+   [
+    "< 12/min",
+    "breathing rate: act"
+   ],
+   [
+    "Breathing",
+    "is the goal, not waking"
+   ],
+   [
+    "2-3 min",
+    "between doses"
+   ]
+  ],
+  "ask": [
+   "Respiratory rate, SpO2, capnography",
+   "Glucose",
+   "Patches on the skin, methadone, sustained-release",
+   "ECG: QT with methadone",
+   "Acetaminophen level if combined tablets"
+  ],
+  "pearl": "Naloxone lasts 30-90 min: many opioids last longer.",
+  "steps": [
+   {
+    "h": "Ventilate first",
+    "d": [],
+    "n": "Open the airway, bag-mask with oxygen."
+   },
+   {
+    "h": "Breathing, but slowly",
+    "d": [
+     "Naloxone · 0.04-0.1 mg IV"
+    ],
+    "n": "0.4 mg in 10 ml saline = 0.04 mg/ml. Every 2-3 min until ≥ 12 breaths/min."
+   },
+   {
+    "h": "Apnea or cardiac arrest is near",
+    "d": [
+     "Naloxone · 0.4-2 mg IV"
+    ],
+    "n": "Every 2-3 min. No response after 10 mg: look for another cause."
+   },
+   {
+    "h": "No IV line",
+    "d": [
+     "Naloxone · 4 mg intranasal",
+     "Naloxone · 0.4 mg IM"
+    ],
+    "n": "Repeat after 2-3 min in the other nostril or muscle."
+   },
+   {
+    "h": "Falls asleep again",
+    "d": [
+     "Naloxone · 2/3 of the effective dose per hour IV"
+    ],
+    "n": "4 mg in saline, final volume 250 ml = 16 mcg/ml. Adjust to breathing."
+   }
+  ],
+  "warn": [
+   "2 mg at once in a dependent patient: vomiting, agitation, lung edema",
+   "Discharging as soon as they wake",
+   "Waiting for pinpoint pupils: absent with tramadol, meperidine or hypoxia",
+   "Not looking for patches"
+  ],
+  "call": [
+   "Second dose or infusion needed, methadone or sustained-release → ICU or monitored bed",
+   "SpO2 low after reversal → lung edema or aspiration, X-ray"
+  ],
+  "out": [
+   "Observe ≥ 2 h after the last naloxone, ≥ 24 h for methadone or sustained-release",
+   "Respiratory rate ≥ 12 without stimulus",
+   "Take-home naloxone",
+   "Intention asked"
+  ],
+  "kw": [
+   "heroin",
+   "fentanyl",
+   "morphine",
+   "methadone",
+   "respiratory depression",
+   "miosis"
+  ],
+  "ref": "AHA toxicology focused update 2023, AHA 2025 special circumstances"
+ },
+ {
+  "id": "128",
+  "sp": "toxi",
+  "t": "Benzodiazepine overdose",
+  "s": "Sleepy, normal vital signs, slurred speech",
+  "sev": "mod",
+  "k": [
+   [
+    "Supportive",
+    "is the treatment"
+   ],
+   [
+    "0.2 mg",
+    "flumazenil, first dose"
+   ],
+   [
+    "1 mg",
+    "flumazenil, total"
+   ]
+  ],
+  "ask": [
+   "Glasgow, SpO2, capnography",
+   "Glucose and ECG: if QRS is wide it is not only this",
+   "Acetaminophen level",
+   "Opioids, alcohol or tricyclics as well?",
+   "Chronic use or epilepsy"
+  ],
+  "pearl": "Taken alone, they rarely kill. If they are in deep coma, look for something else.",
+  "steps": [
+   {
+    "h": "Airway and position",
+    "d": [],
+    "n": "On the side, oxygen if needed. Intubate if they do not protect the airway."
+   },
+   {
+    "h": "Slow breathing",
+    "d": [
+     "Naloxone · 0.04-0.4 mg IV"
+    ],
+    "n": "First, in case an opioid is involved. Every 2-3 min."
+   },
+   {
+    "h": "Hypotension",
+    "d": [
+     "Saline 0.9% · 500 ml IV"
+    ],
+    "n": "Over 15-30 min. If it persists, look for another drug."
+   },
+   {
+    "h": "Flumazenil: rarely, only if all are met",
+    "d": [
+     "Flumazenil · 0.2 mg IV"
+    ],
+    "n": "Over 30 s, repeat 0.1-0.2 mg every 1 min, max 1 mg. Pure overdose or iatrogenic, no chronic use, no epilepsy, normal ECG."
+   },
+   {
+    "h": "Within 1 h and awake",
+    "d": [],
+    "n": "Charcoal only if something more dangerous was taken as well."
+   }
+  ],
+  "warn": [
+   "Flumazenil in chronic users or with tricyclics: seizures that do not respond",
+   "Flumazenil in cardiac arrest: no role",
+   "Discharging when it wears off: it lasts 1 h, the drug longer",
+   "Diagnosing by urine test: it misses many"
+  ],
+  "call": [
+   "Glasgow ≤ 8 or CO2 rising → ICU",
+   "Older or frail, or long-acting drug → admission for 24 h"
+  ],
+  "out": [
+   "Walks and speaks normally",
+   "ECG normal and repeated",
+   "Acetaminophen excluded",
+   "Suicide risk assessed"
+  ],
+  "kw": [
+   "diazepam",
+   "clonazepam",
+   "alprazolam",
+   "sedatives",
+   "drowsiness",
+   "pills"
+  ],
+  "ref": "AHA toxicology focused update 2023"
+ },
+ {
+  "id": "129",
+  "sp": "toxi",
+  "t": "Tricyclic antidepressant overdose",
+  "s": "Tricyclic taken, drowsy, tachycardia or wide QRS",
+  "sev": "max",
+  "k": [
+   [
+    "QRS > 100 ms",
+    "seizures: bicarbonate"
+   ],
+   [
+    "QRS > 160 ms",
+    "ventricular arrhythmia"
+   ],
+   [
+    "6 h",
+    "they deteriorate before then"
+   ]
+  ],
+  "ask": [
+   "ECG now, then every 30-60 min until stable",
+   "QRS in II, R in aVR above 3 mm, R/S in aVR above 0.7",
+   "Blood gas, sodium, potassium",
+   "Acetaminophen level"
+  ],
+  "pearl": "Awake now, coma in 30 min: monitor from the door.",
+  "steps": [
+   {
+    "h": "QRS above 100 ms, arrhythmia or hypotension",
+    "d": [
+     "Sodium bicarbonate 8.4% · 1-2 mEq/kg IV"
+    ],
+    "n": "Over 1-5 min (1 ml = 1 mEq). Repeat every 5 min until QRS below 100 ms."
+   },
+   {
+    "h": "Maintain",
+    "d": [
+     "Sodium bicarbonate · 150 mEq/L IV"
+    ],
+    "n": "150 ml of 8.4% in 850 ml glucose 5%, at 1-3 ml/kg/h. pH 7.45-7.55, sodium below 155, watch potassium."
+   },
+   {
+    "h": "Seizure",
+    "d": [
+     "Diazepam · 10 mg IV",
+     "Lorazepam · 4 mg IV"
+    ],
+    "n": "Choose one, over 2-5 min."
+   },
+   {
+    "h": "Hypotension persists",
+    "d": [
+     "Norepinephrine · 0.1 mcg/kg/min IV"
+    ],
+    "n": "8 mg in 250 ml glucose 5% (32 mcg/ml). After saline 500-1000 ml and bicarbonate."
+   },
+   {
+    "h": "Arrhythmia despite pH 7.55",
+    "d": [
+     "Lidocaine · 1-1.5 mg/kg IV",
+     "Lipid emulsion 20% · 1.5 ml/kg IV"
+    ],
+    "n": "Lidocaine over 2-3 min. Lipid max 100 ml over 2-3 min, last resort."
+   }
+  ],
+  "warn": [
+   "Phenytoin, amiodarone or procainamide",
+   "Flumazenil or physostigmine",
+   "Letting CO2 rise during intubation: arrest",
+   "Stopping CPR early"
+  ],
+  "call": [
+   "QRS above 100 ms, seizure or Glasgow below 15 → ICU",
+   "Refractory shock → ECMO center"
+  ],
+  "out": [
+   "QRS normal without bicarbonate",
+   "6 h with no symptoms and normal ECG: medically safe",
+   "Suicide risk assessed"
+  ],
+  "kw": [
+   "amitriptyline",
+   "TCA",
+   "wide QRS",
+   "anticholinergic",
+   "psychotropic overdose",
+   "coma"
+  ],
+  "ref": "AHA toxicology focused update 2023"
+ },
+ {
+  "id": "130",
+  "sp": "toxi",
+  "t": "Beta-blocker overdose",
+  "s": "Bradycardia and hypotension after a beta-blocker",
+  "sev": "max",
+  "k": [
+   [
+    "2-10 mg IV",
+    "glucagon"
+   ],
+   [
+    "1 unit/kg",
+    "insulin bolus"
+   ],
+   [
+    "Propranolol",
+    "wide QRS and seizures"
+   ]
+  ],
+  "ask": [
+   "Which, how much, sustained-release?",
+   "ECG: PR, QRS (propranolol), QT (sotalol)",
+   "Glucose, potassium, blood gas, lactate",
+   "Bedside echo: contracting?"
+  ],
+  "pearl": "Low or normal glucose: beta-blocker. High: calcium channel blocker.",
+  "steps": [
+   {
+    "h": "First measures",
+    "d": [
+     "Atropine · 1 mg IV",
+     "Saline 0.9% · 500 ml IV"
+    ],
+    "n": "Atropine every 3-5 min, max 3 mg. Within 1 h and awake: charcoal 50 g PO."
+   },
+   {
+    "h": "Glucagon",
+    "d": [
+     "Glucagon · 5 mg IV"
+    ],
+    "n": "Over 5-10 min (range 2-10 mg), repeat once. If it works: 1-15 mg/h. Vomiting: ondansetron 4 mg IV."
+   },
+   {
+    "h": "Vasopressor at the same time",
+    "d": [
+     "Epinephrine · 0.05-0.5 mcg/kg/min IV"
+    ],
+    "n": "4 mg in 250 ml glucose 5% (16 mcg/ml). Norepinephrine if vasodilated."
+   },
+   {
+    "h": "High-dose insulin, early",
+    "d": [
+     "Regular insulin · 1 unit/kg IV",
+     "Glucose · 25 g IV"
+    ],
+    "n": "Glucose if below 200 mg/dL (11 mmol/L). Then insulin 1 unit/kg/h (1 unit/ml; concentrate if higher), up to 10, with glucose 10% 5 ml/kg/h."
+   },
+   {
+    "h": "Specific",
+    "d": [
+     "Propranolol: sodium bicarbonate · 1-2 mEq/kg IV",
+     "Sotalol: magnesium sulfate · 2 g IV"
+    ],
+    "n": "Bicarbonate over 1-5 min if QRS above 100 ms. Magnesium over 10-15 min if QT long."
+   }
+  ],
+  "warn": [
+   "Starting insulin late: it takes 15-45 min to work",
+   "Insulin with potassium below 2.8-3 mEq/L: replace first",
+   "Trusting a normal first hour"
+  ],
+  "call": [
+   "Hypotension or bradycardia → ICU",
+   "No response → pacing and ECMO center"
+  ],
+  "out": [
+   "Glucose every 15-30 min, potassium every 1 h",
+   "ECG every 1-2 h",
+   "Observe ≥ 6 h, sotalol ≥ 12 h, sustained-release 24 h"
+  ],
+  "kw": [
+   "propranolol",
+   "atenolol",
+   "bradycardia",
+   "hypotension",
+   "cardiogenic shock"
+  ],
+  "ref": "AHA toxicology focused update 2023"
+ },
+ {
+  "id": "131",
+  "sp": "toxi",
+  "t": "Calcium channel blocker overdose",
+  "s": "Hypotension with high glucose after a calcium blocker",
+  "sev": "max",
+  "k": [
+   [
+    "30-60 ml",
+    "calcium gluconate 10%"
+   ],
+   [
+    "1 unit/kg",
+    "insulin bolus"
+   ],
+   [
+    "24 h",
+    "observe sustained-release"
+   ]
+  ],
+  "ask": [
+   "Verapamil, diltiazem (heart) or amlodipine (vessels)?",
+   "ECG: bradycardia, AV block",
+   "Glucose, ionized calcium, potassium, lactate",
+   "Bedside echo: pump or vessels?"
+  ],
+  "pearl": "Awake even in shock: that is not mild.",
+  "steps": [
+   {
+    "h": "Decontaminate",
+    "d": [
+     "Activated charcoal · 50 g PO"
+    ],
+    "n": "Awake, within 1 h (4 h if sustained-release). Whole bowel irrigation if stable."
+   },
+   {
+    "h": "Calcium",
+    "d": [
+     "Calcium gluconate 10% · 30-60 ml IV",
+     "Calcium chloride 10% · 10-20 ml IV"
+    ],
+    "n": "Choose one, over 10 min. Chloride by central line. Repeat every 10-20 min, up to 3-4 doses."
+   },
+   {
+    "h": "Vasopressor at once",
+    "d": [
+     "Norepinephrine · 0.1 mcg/kg/min IV",
+     "Epinephrine · 0.1 mcg/kg/min IV"
+    ],
+    "n": "Norepinephrine if vasodilated: 8 mg in 250 ml glucose 5% (32 mcg/ml). Epinephrine if weak heart: 4 mg in 250 ml (16 mcg/ml)."
+   },
+   {
+    "h": "High-dose insulin",
+    "d": [
+     "Regular insulin · 1 unit/kg IV",
+     "Glucose · 25 g IV"
+    ],
+    "n": "Glucose if below 200 mg/dL (11 mmol/L). Then insulin 1 unit/kg/h (1 unit/ml; concentrate if higher), up to 10, with glucose 10% 5 ml/kg/h."
+   },
+   {
+    "h": "Bradycardia",
+    "d": [
+     "Atropine · 1 mg IV"
+    ],
+    "n": "Every 3-5 min, max 3 mg. Then pacing."
+   }
+  ],
+  "warn": [
+   "Discharging early: late shock at 12-24 h",
+   "Liters of fluid: lung edema",
+   "Insulin with potassium below 2.8-3 mEq/L: replace first"
+  ],
+  "call": [
+   "Any symptom or sustained-release → ICU",
+   "Refractory shock → ECMO center",
+   "Refractory vasoplegia → toxicology: methylene blue 1-2 mg/kg IV over 5 min (not with G6PD deficiency or SSRI)"
+  ],
+  "out": [
+   "Glucose every 15-30 min",
+   "Potassium every 1 h",
+   "Ionized calcium below twice normal"
+  ],
+  "kw": [
+   "verapamil",
+   "diltiazem",
+   "amlodipine",
+   "shock",
+   "heart block",
+   "hyperglycemia"
+  ],
+  "ref": "AHA toxicology focused update 2023, expert consensus 2017 (St-Onge)"
+ },
+ {
+  "id": "132",
+  "sp": "toxi",
+  "t": "Digoxin toxicity",
+  "s": "Any arrhythmia, nausea or yellow vision on digoxin",
+  "sev": "high",
+  "k": [
+   [
+    "K⁺ > 5 mEq/L",
+    "acute: give antibody"
+   ],
+   [
+    "0.5 mg",
+    "digoxin bound per vial"
+   ],
+   [
+    "6 h",
+    "level only valid after this"
+   ]
+  ],
+  "ask": [
+   "ECG: ectopics with block, slow AF, bidirectional VT",
+   "Potassium, magnesium, creatinine",
+   "Level ≥ 6 h after the last dose",
+   "Acute or chronic? Amiodarone, verapamil, macrolides?"
+  ],
+  "pearl": "Chronic: the level may be barely raised.",
+  "steps": [
+   {
+    "h": "Antibody indications",
+    "d": [],
+    "n": "Dangerous arrhythmia, shock, potassium above 5 mEq/L in acute, ≥ 10 mg ingested, or level ≥ 10 ng/ml at 6 h."
+   },
+   {
+    "h": "Digoxin antibody (Fab)",
+    "d": [
+     "Acute, dose unknown · 10-20 vials IV",
+     "Chronic · level (ng/ml) x kg / 100 = vials IV"
+    ],
+    "n": "Acute, dose known: mg ingested x 0.8 / 0.5. Chronic, level unknown: 3-6 vials. In 100 ml saline over 30 min, push in arrest."
+   },
+   {
+    "h": "Bradycardia while it arrives",
+    "d": [
+     "Atropine · 0.5-1 mg IV"
+    ],
+    "n": "Every 3-5 min, max 3 mg. External pacing."
+   },
+   {
+    "h": "Ventricular arrhythmia while it arrives",
+    "d": [
+     "Lidocaine · 1-1.5 mg/kg IV",
+     "Magnesium sulfate · 2 g IV"
+    ],
+    "n": "Lidocaine over 2-3 min. Magnesium over 10-15 min, not in kidney failure or block."
+   },
+   {
+    "h": "Potassium",
+    "d": [
+     "Potassium chloride · 10 mEq/h IV"
+    ],
+    "n": "10 mEq in 100 ml saline over 1 h. Only chronic, below 4 mEq/L. High potassium: the antibody corrects it."
+   }
+  ],
+  "warn": [
+   "Calcium for high potassium, delaying the antibody",
+   "Needless cardioversion: VF. If unavoidable, lowest energy",
+   "Digoxin level after the antibody: false high",
+   "Potassium with block or kidney failure"
+  ],
+  "call": [
+   "Antibody indicated → before transfer, ICU",
+   "Not available → pacing, urgent transfer"
+  ],
+  "out": [
+   "Continuous ECG ≥ 6 h",
+   "Potassium every 1-2 h: it falls",
+   "Creatinine, cause of accumulation"
+  ],
+  "kw": [
+   "digitalis",
+   "bradycardia",
+   "yellow vision",
+   "nausea",
+   "AF",
+   "hyperkalemia"
+  ],
+  "ref": "AHA toxicology focused update 2023, DigiFab label"
+ },
+ {
+  "id": "133",
+  "sp": "toxi",
+  "t": "Salicylate poisoning",
+  "s": "Tinnitus, fast breathing, mixed acid-base disorder",
+  "sev": "high",
+  "k": [
+   [
+    "150 mg/kg",
+    "toxic dose"
+   ],
+   [
+    "Tinnitus",
+    "early sign"
+   ],
+   [
+    "100 mg/dL",
+    "dialysis (7.2 mmol/L)"
+   ]
+  ],
+  "ask": [
+   "Level now, every 2 h until falling twice",
+   "Blood gas: respiratory alkalosis + metabolic acidosis",
+   "Potassium, glucose, creatinine, INR",
+   "Methyl salicylate, sustained-release, chronic use?"
+  ],
+  "pearl": "Normal pH with CO2 of 20 is already severe. When breathing tires, they die.",
+  "steps": [
+   {
+    "h": "Charcoal, awake",
+    "d": [
+     "Activated charcoal · 50 g PO"
+    ],
+    "n": "Up to 4 h or later. Repeat 25-50 g every 4 h if the level rises."
+   },
+   {
+    "h": "Restore volume",
+    "d": [
+     "Saline 0.9% · 1-2 L IV"
+    ],
+    "n": "Over 1-2 h. Very dry, but watch for lung edema."
+   },
+   {
+    "h": "Alkalinize",
+    "d": [
+     "Sodium bicarbonate 8.4% · 1-2 mEq/kg IV",
+     "Bicarbonate · 150 mEq in 1 L glucose 5% IV"
+    ],
+    "n": "Bolus over 5 min, then 150-250 ml/h. Urine pH 7.5-8, blood pH up to 7.55."
+   },
+   {
+    "h": "Potassium",
+    "d": [
+     "Potassium chloride · 40 mEq added to each 1 L of infusion"
+    ],
+    "n": "If urinating and not high: without it urine does not alkalinize. Target 4-5 mEq/L."
+   },
+   {
+    "h": "Confused",
+    "d": [
+     "Glucose · 25 g IV"
+    ],
+    "n": "Even with normal blood glucose."
+   }
+  ],
+  "warn": [
+   "Intubating without ventilating hard: acidosis and arrest",
+   "Sedation: it slows life-saving breathing",
+   "A single normal level: absorption is slow",
+   "Mixing mg/dL with mg/L"
+  ],
+  "call": [
+   "Level above 100 mg/dL (90 if kidney failure), confusion, hypoxemia or pH ≤ 7.20 → dialysis now",
+   "Any altered mental state → ICU"
+  ],
+  "out": [
+   "Levels falling in two samples",
+   "Urine pH hourly",
+   "Potassium every 2 h",
+   "Discharge only if level < 30 mg/dL and well"
+  ],
+  "kw": [
+   "aspirin",
+   "ringing in the ears",
+   "hyperventilation",
+   "acidosis",
+   "fever"
+  ],
+  "ref": "EXTRIP 2015, ACMT salicylate guidance 2015"
+ },
+ {
+  "id": "134",
+  "sp": "toxi",
+  "t": "Organophosphate poisoning",
+  "s": "Small pupils, secretions, slow pulse, weakness",
+  "sev": "max",
+  "k": [
+   [
+    "Dry lungs",
+    "is the atropine goal"
+   ],
+   [
+    "Double it",
+    "atropine every 5 min"
+   ],
+   [
+    "PPE",
+    "before touching the patient"
+   ]
+  ],
+  "ask": [
+   "Secretions, wheeze, pupils, sweating, twitching",
+   "Heart rate, BP, SpO2",
+   "Cholinesterase if available, do not wait for it",
+   "ECG: QT",
+   "Name of the pesticide and time"
+  ],
+  "pearl": "They drown in their own secretions: that is what atropine must dry.",
+  "steps": [
+   {
+    "h": "Protect and decontaminate",
+    "d": [],
+    "n": "Gloves, mask, gown. Remove all clothing, wash with soap and water."
+   },
+   {
+    "h": "Airway",
+    "d": [
+     "Rocuronium · 1.2 mg/kg IV"
+    ],
+    "n": "Suction, oxygen, early intubation. Never succinylcholine."
+   },
+   {
+    "h": "Atropine until the lungs are dry",
+    "d": [
+     "Atropine · 1-2 mg IV"
+    ],
+    "n": "Double every 5 min: 2, 4, 8, 16 mg. Goal: clear lungs, pulse above 80, systolic above 80 mmHg."
+   },
+   {
+    "h": "Keep atropine running",
+    "d": [
+     "Atropine infusion · 10-20% of the total dose per hour IV"
+    ],
+    "n": "Restart boluses if the wheeze returns."
+   },
+   {
+    "h": "Oxime and benzodiazepine",
+    "d": [
+     "Pralidoxime · 30 mg/kg IV, max 2 g",
+     "Diazepam · 10 mg IV"
+    ],
+    "n": "Pralidoxime in 100 ml over 30 min, then 8 mg/kg/h (max 650 mg/h). Alternative: obidoxime 250 mg IV, then 750 mg/24 h. Diazepam for seizures or agitation."
+   }
+  ],
+  "warn": [
+   "Stopping atropine because of the fast pulse",
+   "Judging by the pupils",
+   "Oxime without atropine first",
+   "Forgetting late weakness at 24-96 h: neck flexion"
+  ],
+  "call": [
+   "Every symptomatic case → ICU",
+   "Neck or breathing weakness → intubate"
+  ],
+  "out": [
+   "Lungs clear every 15 min",
+   "Neck flexion and vital capacity",
+   "Excess atropine: fever, delirium, no bowel sounds",
+   "Observe ≥ 24 h"
+  ],
+  "kw": [
+   "pesticide",
+   "insecticide",
+   "carbamate",
+   "miosis",
+   "salivation",
+   "bradycardia",
+   "nerve agent"
+  ],
+  "ref": "AHA toxicology focused update 2023, Eddleston Lancet 2008"
+ },
+ {
+  "id": "135",
+  "sp": "toxi",
+  "t": "Carbon monoxide poisoning",
+  "s": "Headache in several people, or fire victim",
+  "sev": "high",
+  "k": [
+   [
+    "SpO2",
+    "normal: it lies"
+   ],
+   [
+    "≥ 25%",
+    "COHb: hyperbaric"
+   ],
+   [
+    "60-90 min",
+    "half-life on 100% oxygen"
+   ]
+  ],
+  "ask": [
+   "COHb by co-oximetry, venous is enough",
+   "ECG and troponin",
+   "Lactate, blood gas",
+   "Pregnancy test, neurological exam",
+   "Who else was there? Where? For how long?"
+  ],
+  "pearl": "The pulse oximeter reads CO as oxygen: 100% in someone who is suffocating.",
+  "steps": [
+   {
+    "h": "Oxygen now",
+    "d": [
+     "Oxygen 100% · 15 L/min by reservoir mask"
+    ],
+    "n": "Before the result, until COHb is below 5% and symptom-free, usually ≥ 6 h."
+   },
+   {
+    "h": "Coma or airway burn",
+    "d": [],
+    "n": "Intubate, FiO2 100%."
+   },
+   {
+    "h": "Fire with coma, shock or lactate ≥ 8 mmol/L: add cyanide",
+    "d": [
+     "Hydroxocobalamin · 5 g IV"
+    ],
+    "n": "In 200 ml saline over 15 min. May repeat 5 g. Take blood first: it alters co-oximetry."
+   },
+   {
+    "h": "Consider hyperbaric oxygen",
+    "d": [],
+    "n": "Loss of consciousness, deficit, ischemia, COHb ≥ 25%, or pregnant with COHb ≥ 15%. Ideally within 6 h."
+   },
+   {
+    "h": "Seizure",
+    "d": [
+     "Diazepam · 5-10 mg IV"
+    ],
+    "n": "Over 2-5 min."
+   }
+  ],
+  "warn": [
+   "Discharging because SpO2 is 99%",
+   "Diagnosing flu, migraine or food poisoning in a whole family",
+   "Dismissing it because COHb is low after hours on oxygen",
+   "Sending them home to the same source"
+  ],
+  "call": [
+   "Hyperbaric criteria → hyperbaric center",
+   "Troponin raised or ECG changes → cardiology"
+  ],
+  "out": [
+   "COHb below 5% and normal exam",
+   "Others exposed called in",
+   "Source closed before going home",
+   "Warned of memory or mood changes in 2-40 days"
+  ],
+  "kw": [
+   "CO",
+   "stove",
+   "heater",
+   "smoke",
+   "headache",
+   "carboxyhemoglobin"
+  ],
+  "ref": "UHMS 2020, ACEP carbon monoxide 2017, AHA toxicology focused update 2023"
+ },
+ {
+  "id": "136",
+  "sp": "toxi",
+  "t": "Cocaine and amphetamine toxicity",
+  "s": "Agitation, tachycardia, high BP, dilated pupils",
+  "sev": "high",
+  "k": [
+   [
+    "Benzos",
+    "first line for everything"
+   ],
+   [
+    "≥ 40 °C",
+    "cool now, it kills"
+   ],
+   [
+    "QRS > 120 ms",
+    "bicarbonate"
+   ]
+  ],
+  "ask": [
+   "Core temperature",
+   "ECG and troponin: ischemia, QRS",
+   "Sodium, CK, potassium, creatinine, glucose",
+   "MDMA: low sodium",
+   "Body packing?"
+  ],
+  "pearl": "The fever kills more than the blood pressure.",
+  "steps": [
+   {
+    "h": "Calm: improves heart, BP and temperature",
+    "d": [
+     "Diazepam · 5-10 mg IV",
+     "Midazolam · 5 mg IM"
+    ],
+    "n": "Choose one. Diazepam over 2 min, every 5-10 min until calm. IM if no line."
+   },
+   {
+    "h": "Above 40 °C",
+    "d": [
+     "Rocuronium · 1.2 mg/kg IV"
+    ],
+    "n": "Ice water, or wet sheets with fans, to below 39 °C in 30 min. Not falling: intubate and paralyze."
+   },
+   {
+    "h": "Chest pain or BP still high",
+    "d": [
+     "Nitroglycerin · 0.4 mg SL",
+     "Aspirin · 300 mg PO",
+     "Phentolamine · 1-2.5 mg IV"
+    ],
+    "n": "Nitroglycerin every 5 min, max 3. Phentolamine over 2 min, repeat after 5-10 min."
+   },
+   {
+    "h": "Wide QRS or ventricular arrhythmia",
+    "d": [
+     "Sodium bicarbonate 8.4% · 1-2 mEq/kg IV",
+     "Lidocaine · 1-1.5 mg/kg IV"
+    ],
+    "n": "Bicarbonate over 1-5 min. Lidocaine over 2-3 min if it persists."
+   },
+   {
+    "h": "MDMA with seizure and low sodium",
+    "d": [
+     "Saline 3% · 150 ml IV"
+    ],
+    "n": "Over 10-20 min."
+   }
+  ],
+  "warn": [
+   "Beta-blocker alone in acute cocaine: vasospasm",
+   "Physical restraint without sedation",
+   "Haloperidol first: seizures and heat",
+   "Succinylcholine with high CK or potassium"
+  ],
+  "call": [
+   "Temperature ≥ 40 °C, seizure or arrhythmia → ICU",
+   "ST elevation → catheterization lab",
+   "Body packer with symptoms → surgery"
+  ],
+  "out": [
+   "Temperature below 38.5 °C",
+   "Repeat ECG and troponin",
+   "CK and creatinine falling",
+   "Observe 6-9 h after chest pain"
+  ],
+  "kw": [
+   "stimulants",
+   "MDMA",
+   "methamphetamine",
+   "chest pain",
+   "hyperthermia",
+   "sympathomimetic"
+  ],
+  "ref": "AHA toxicology focused update 2023, AHA cocaine chest pain 2008"
+ },
+ {
+  "id": "137",
+  "sp": "toxi",
+  "t": "Methanol and ethylene glycol",
+  "s": "Acidosis with high anion gap, drunk without alcohol",
+  "sev": "max",
+  "k": [
+   [
+    "15 mg/kg",
+    "fomepizole, first dose"
+   ],
+   [
+    "pH ≤ 7.15",
+    "dialysis"
+   ],
+   [
+    "Blurred vision",
+    "methanol"
+   ]
+  ],
+  "ask": [
+   "Blood gas, lactate, sodium, urea, glucose, chloride",
+   "Measured osmolality: gap above 10",
+   "Methanol, ethylene glycol, ethanol levels: do not wait",
+   "Calcium and creatinine (ethylene glycol)",
+   "Fundus and vision"
+  ],
+  "pearl": "Early: osmolar gap, no acidosis. Late: the reverse.",
+  "steps": [
+   {
+    "h": "Block the metabolism, choose one",
+    "d": [
+     "Fomepizole · 15 mg/kg IV",
+     "Ethanol 10% v/v · 8 ml/kg IV"
+    ],
+    "n": "Fomepizole in 100 ml over 30 min, then 10 mg/kg every 12 h (4 doses), then 15 mg/kg every 12 h. Ethanol: over 30-60 min, then 1-2 ml/kg/h, blood level 100-150 mg/dL."
+   },
+   {
+    "h": "pH below 7.30",
+    "d": [
+     "Sodium bicarbonate 8.4% · 1-2 mEq/kg IV"
+    ],
+    "n": "Over 5-10 min, repeat to pH above 7.35."
+   },
+   {
+    "h": "Methanol: cofactor",
+    "d": [
+     "Folinic acid · 50 mg IV every 6 h"
+    ],
+    "n": "In 100 ml over 30 min. Or folic acid, same dose."
+   },
+   {
+    "h": "Ethylene glycol: cofactors",
+    "d": [
+     "Thiamine · 100 mg IV daily",
+     "Pyridoxine · 50 mg IV every 6 h"
+    ],
+    "n": "Thiamine over 30 min. Calcium only if symptomatic: it precipitates."
+   },
+   {
+    "h": "Dialysis",
+    "d": [],
+    "n": "During it: fomepizole every 4 h, or ethanol 2-3.5 ml/kg/h."
+   }
+  ],
+  "warn": [
+   "Waiting for levels or symptoms: blindness is permanent",
+   "Reassured by a normal osmolar gap",
+   "Giving ethanol and fomepizole together",
+   "Ethanol without checking glucose every 1-2 h"
+  ],
+  "call": [
+   "pH ≤ 7.15, vision loss, coma, seizure, kidney failure, anion gap above 24 (methanol) or 27 (ethylene glycol) → dialysis now"
+  ],
+  "out": [
+   "Blood gas every 2 h",
+   "Vision documented",
+   "Call in others who drank it"
+  ],
+  "kw": [
+   "antifreeze",
+   "moonshine",
+   "blindness",
+   "anion gap",
+   "osmolar gap",
+   "toxic alcohols"
+  ],
+  "ref": "EXTRIP 2015 (methanol) and 2023 (ethylene glycol)"
+ },
+ {
+  "id": "138",
+  "sp": "toxi",
+  "t": "Acute alcohol intoxication",
+  "s": "Drunk: safe to sleep it off?",
+  "sev": "mod",
+  "k": [
+   [
+    "Glucose",
+    "always, in the first minute"
+   ],
+   [
+    "Better hourly",
+    "or it is something else"
+   ],
+   [
+    "Thiamine",
+    "before leaving"
+   ]
+  ],
+  "ask": [
+   "Glucose, temperature, SpO2",
+   "Glasgow, pupils, head injury",
+   "CT if trauma, anticoagulants, deficit or not improving",
+   "Other drugs. Acetaminophen level if self-harm",
+   "Blood gas if fast breathing or very ill"
+  ],
+  "pearl": "Alcohol explains it only if they get better hour by hour.",
+  "steps": [
+   {
+    "h": "Airway",
+    "d": [],
+    "n": "On the side, monitored, head raised. Intubate if no gag and vomiting."
+   },
+   {
+    "h": "Glucose below 60 mg/dL (3.3 mmol/L)",
+    "d": [
+     "Glucose · 25 g IV"
+    ],
+    "n": "50 ml of 50%. Do not delay it for thiamine."
+   },
+   {
+    "h": "Chronic drinker or malnourished: thiamine",
+    "d": [
+     "Thiamine · 100-200 mg IV"
+    ],
+    "n": "In 100 ml over 30 min. Confusion, eye signs or unsteady gait: 500 mg every 8 h, treat as Wernicke."
+   },
+   {
+    "h": "Vomiting",
+    "d": [
+     "Ondansetron · 4 mg IV"
+    ],
+    "n": "Over 2-5 min. Saline 500-1000 ml only if dehydrated: it does not sober up."
+   },
+   {
+    "h": "Dangerous agitation",
+    "d": [
+     "Haloperidol · 5 mg IM"
+    ],
+    "n": "Or droperidol 5 mg IM. Benzodiazepine only if withdrawal: respiratory depression."
+   }
+  ],
+  "warn": [
+   "Benzodiazepine because they smell of alcohol",
+   "Not removing the blanket: hypothermia, injuries",
+   "Head injury attributed to drink",
+   "Discharge alone, or while unable to walk"
+  ],
+  "call": [
+   "Glasgow ≤ 8 or not better in 3-4 h → CT and ICU",
+   "Acidosis → toxic alcohols or ketoacidosis"
+  ],
+  "out": [
+   "Walks, speaks and eats",
+   "Repeat neurological exam",
+   "Withdrawal risk asked: last drink, previous seizures",
+   "Goes home with someone"
+  ],
+  "kw": [
+   "drunk",
+   "ethanol",
+   "inebriated",
+   "hypoglycemia",
+   "binge"
+  ],
+  "ref": "Standard ED practice; EFNS Wernicke 2010"
+ },
+ {
+  "id": "139",
+  "sp": "toxi",
+  "t": "Alcohol withdrawal and delirium tremens",
+  "s": "Tremor, sweating, anxiety 6-72 h after the last drink",
+  "sev": "high",
+  "k": [
+   [
+    "CIWA-Ar ≥ 10",
+    "start benzodiazepine"
+   ],
+   [
+    "6-48 h",
+    "seizures"
+   ],
+   [
+    "48-96 h",
+    "delirium tremens"
+   ]
+  ],
+  "ask": [
+   "Last drink, previous delirium or seizures",
+   "CIWA-Ar every 1-2 h",
+   "Glucose, potassium, magnesium, phosphate",
+   "Infection, head injury, pancreatitis, bleeding"
+  ],
+  "pearl": "Benzodiazepine for the tremor, thiamine for the brain: both in hour one.",
+  "steps": [
+   {
+    "h": "Thiamine for all, before or with glucose",
+    "d": [
+     "Prevention: thiamine · 100-200 mg IV daily",
+     "Suspected Wernicke: thiamine · 500 mg IV every 8 h"
+    ],
+    "n": "In 100 ml over 30 min. Wernicke: 3-5 days. Never delay glucose in hypoglycemia."
+   },
+   {
+    "h": "CIWA-Ar 10-18",
+    "d": [
+     "Diazepam · 10-20 mg PO",
+     "Lorazepam · 2-4 mg PO"
+    ],
+    "n": "Choose one, every 1-2 h until below 10. Lorazepam if liver disease or older."
+   },
+   {
+    "h": "CIWA-Ar ≥ 19, seizure or delirium",
+    "d": [
+     "Diazepam · 10 mg IV",
+     "Lorazepam · 2-4 mg IV"
+    ],
+    "n": "Choose one. Diazepam over 2 min, every 5-10 min. Lorazepam over 2 min, every 15-20 min. Goal: calm but rousable."
+   },
+   {
+    "h": "Resistant, monitored",
+    "d": [
+     "Phenobarbital · 10 mg/kg IV"
+    ],
+    "n": "Ideal weight, in 100 ml over 30 min. ICU, airway ready."
+   },
+   {
+    "h": "Electrolytes",
+    "d": [
+     "Magnesium sulfate · 2 g IV"
+    ],
+    "n": "Over 1 h if low. Potassium and phosphate as needed."
+   }
+  ],
+  "warn": [
+   "Haloperidol alone: seizures and long QT",
+   "Phenytoin: no benefit",
+   "Small fixed doses while worsening",
+   "Benzodiazepine while drunk without withdrawal"
+  ],
+  "call": [
+   "Delirium, repeated seizures or over 50 mg diazepam in 1 h → ICU",
+   "First seizure or focal signs → CT"
+  ],
+  "out": [
+   "CIWA-Ar below 10 on two occasions",
+   "Thiamine continued PO",
+   "Glucose and magnesium corrected",
+   "Other causes excluded"
+  ],
+  "kw": [
+   "DTs",
+   "tremor",
+   "hallucinations",
+   "alcohol seizures",
+   "Wernicke",
+   "delirium"
+  ],
+  "ref": "ASAM 2020, EFNS Wernicke 2010, RCP 2002"
+ },
+ {
+  "id": "140",
+  "sp": "toxi",
+  "t": "Local anesthetic systemic toxicity",
+  "s": "Metallic taste, seizure or arrhythmia after a local anesthetic",
+  "sev": "max",
+  "k": [
+   [
+    "100 ml",
+    "lipid 20% bolus if > 70 kg"
+   ],
+   [
+    "≤ 1 mcg/kg",
+    "epinephrine, small doses"
+   ],
+   [
+    "12 ml/kg",
+    "lipid maximum"
+   ]
+  ],
+  "ask": [
+   "Stop the injection",
+   "ECG: QRS, bradycardia, asystole",
+   "Time, drug and total dose given",
+   "Blood gas: acidosis worsens it"
+  ],
+  "pearl": "Ask for the lipid at the first sign, not after the arrest.",
+  "steps": [
+   {
+    "h": "Help, oxygen, airway",
+    "d": [],
+    "n": "100% oxygen, avoid high CO2 and acidosis."
+   },
+   {
+    "h": "Lipid emulsion 20%: bolus",
+    "d": [
+     "Over 70 kg: lipid · 100 ml IV",
+     "Under 70 kg: lipid · 1.5 ml/kg IV"
+    ],
+    "n": "Over 2-3 min. Repeat 1-2 times if unstable."
+   },
+   {
+    "h": "Lipid emulsion 20%: infusion",
+    "d": [
+     "Over 70 kg: lipid · 200-250 ml IV",
+     "Under 70 kg: lipid · 0.25 ml/kg/min IV"
+    ],
+    "n": "200-250 ml over 15-20 min. Continue ≥ 15 min once stable. Total max 12 ml/kg."
+   },
+   {
+    "h": "Seizure",
+    "d": [
+     "Midazolam · 2-5 mg IV"
+    ],
+    "n": "Over 1-2 min. Avoid propofol if unstable."
+   },
+   {
+    "h": "Cardiac arrest",
+    "d": [
+     "Epinephrine · ≤ 1 mcg/kg IV",
+     "Amiodarone · 300 mg IV"
+    ],
+    "n": "CPR for as long as needed: it may take over 1 h."
+   }
+  ],
+  "warn": [
+   "Epinephrine 1 mg: worsens arrhythmia and lipid effect",
+   "Lidocaine or procainamide as antiarrhythmic",
+   "Propofol in place of lipid",
+   "Vasopressin, beta-blockers or calcium channel blockers"
+  ],
+  "call": [
+   "Arrest or refractory arrhythmia → ECMO or bypass team now",
+   "Any cardiovascular sign → ICU"
+  ],
+  "out": [
+   "Observe 2 h after a seizure, 4-6 h after heart signs",
+   "Lipase and triglycerides",
+   "Total dose recorded",
+   "Lipid kit restocked"
+  ],
+  "kw": [
+   "LAST",
+   "bupivacaine",
+   "lidocaine",
+   "nerve block",
+   "tinnitus",
+   "metallic taste"
+  ],
+  "ref": "ASRA checklist 2020, AHA toxicology focused update 2023"
+ }
+]

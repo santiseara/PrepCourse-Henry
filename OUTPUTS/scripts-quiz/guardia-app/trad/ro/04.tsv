@@ -1,0 +1,596 @@
+1578	Supraveghează: EKG și troponină seriate, consult cardiologic, teste noninvazive.
+1579	Internează. Tratează ca sindrom coronarian acut și discută coronarografia precoce.
+1580	Nu în STEMI, instabilitate sau o alternativă evidentă, ca disecția. Evenimente majore la 6 săptămâni: circa 1,7%, 17% și 50%. Factori de risc: hipertensiune, colesterol mare, diabet, obezitate, fumat, istoric familial.
+1581	CHA2DS2-VASc
+1582	Riscul de AVC în fibrilația atrială
+1583	Insuficiență cardiacă sau disfuncție de VS
+1584	Hipertensiune
+1585	< 65 de ani
+1586	65-74 de ani
+1587	≥ 75 de ani
+1588	Diabet
+1589	AVC, AIT sau embolie sistemică în antecedente
+1590	Boală vasculară (infarct miocardic, boală arterială periferică, placă aortică)
+1591	Sex feminin
+1592	Fără anticoagulare pentru prevenția AVC.
+1593	Mic spre intermediar
+1594	Dacă singurul punct e sexul feminin: fără anticoagulare. Bărbat cu 1 punct: ia în calcul.
+1595	Bărbat ≥ 2 sau femeie ≥ 3: anticoagulează, preferabil cu anticoagulant oral direct. Femeie cu 2: ia în calcul.
+1596	Stenoză mitrală moderată sau severă ori proteză mecanică: warfarină indiferent de scor. ESC 2024 folosește versiunea fără sex (CHA2DS2-VA): ia în calcul de la 1, recomandă de la 2. Cardioversia cere propriul plan de anticoagulare.
+1597	HAS-BLED
+1598	Riscul de sângerare sub anticoagulante
+1599	Hipertensiune necontrolată (TAs > 160 mmHg)
+1600	Funcție renală alterată (dializă, transplant sau creatinină > 2,26 mg/dl [200 mcmol/l])
+1601	Funcție hepatică alterată (ciroză, bilirubină > de 2 ori sau transaminaze > de 3 ori normalul)
+1602	AVC în antecedente
+1603	Hemoragie majoră în antecedente sau predispoziție
+1604	INR labil sub warfarină
+1605	Vârsta > 65 de ani
+1606	Antiagregante sau AINS
+1607	Alcool ≥ 8 băuturi pe săptămână
+1608	Risc mic spre moderat
+1609	Anticoagulează dacă e indicat. Urmărire obișnuită.
+1610	Corectează factorii modificabili: TA, AINS, alcool, INR. Control precoce.
+1611	Un scor mare nu e motiv să refuzi anticoagularea.
+1612	NIHSS
+1613	Severitatea AVC
+1614	1a. Starea de conștiență
+1615	Alert
+1616	Somnolent, se trezește la stimuli minori
+1617	Necesită stimuli repetați sau dureroși
+1618	Comă sau doar răspunsuri reflexe
+1619	1b. Întrebări: luna și vârsta
+1620	Ambele corecte
+1621	Una corectă
+1622	Niciuna corectă
+1623	1c. Comenzi: închide ochii, strânge pumnul
+1624	Le execută pe ambele
+1625	Execută una
+1626	Nu execută niciuna
+1627	2. Privirea orizontală
+1628	Pareză parțială
+1629	Deviație forțată
+1630	3. Câmp vizual
+1631	Hemianopsie parțială
+1632	Hemianopsie completă
+1633	Bilaterală sau orb
+1634	4. Pareză facială
+1635	Minoră
+1636	Parțială (etajul inferior)
+1637	Completă
+1638	5a. Brațul stâng, 10 secunde
+1639	Nu cade
+1640	Cade, dar nu atinge patul
+1641	Oarecare efort antigravitațional
+1642	Fără efort antigravitațional
+1643	Nicio mișcare
+1644	5b. Brațul drept, 10 secunde
+1645	6a. Piciorul stâng, 5 secunde
+1646	6b. Piciorul drept, 5 secunde
+1647	7. Ataxia membrelor
+1648	Absentă
+1649	Un membru
+1650	Două membre
+1651	8. Sensibilitate
+1652	Pierdere ușoară-moderată
+1653	Pierdere severă sau totală
+1654	9. Limbaj
+1655	Afazie ușoară-moderată
+1656	Afazie severă
+1657	Mut sau afazie globală
+1658	10. Dizartrie
+1659	Ușoară-moderată
+1660	Severă sau neinteligibilă
+1661	11. Extincție și neglijență
+1662	O modalitate
+1663	Severă sau mai mult de o modalitate
+1664	Fără deficit punctat
+1665	Nu exclude AVC: verifică mersul, echilibrul și simptomele tranzitorii.
+1666	AVC minor
+1667	Dacă deficitul e invalidant, tratează ca AVC acut: evaluează tromboliza. Dacă nu, dublă antiagregare după excluderea hemoragiei.
+1668	AVC moderat
+1669	Tromboliză dacă e în fereastră și fără contraindicații. Angio-CT: de la 6 puncte evaluează trombectomia.
+1670	AVC moderat-sever
+1671	Tromboliză dacă e eligibil și evaluare urgentă pentru trombectomie. Unitate de AVC.
+1672	AVC sever
+1673	Aceeași evaluare pentru reperfuzie. Atenție la calea aeriană și edemul cerebral. ATI sau unitate de AVC.
+1674	Punctează ce face pacientul, nu ce crezi că poate face. Subestimează AVC-ul de circulație posterioară. Amputație, artrodeză sau intubație: notează netestabil, 0 puncte.
+1675	qSOFA
+1676	Suspiciune de infecție: risc de evoluție nefavorabilă
+1677	Frecvență respiratorie ≥ 22/min
+1678	Stare mentală alterată (GCS < 15)
+1679	TAs ≤ 100 mmHg
+1680	Fără risc mare după qSOFA
+1681	Nu exclude sepsisul. Dacă îl suspectezi: lactat, NEWS2 și SOFA.
+1682	Tratează ca posibil sepsis: lactat, culturi, antibiotic precoce, caută disfuncții de organ, monitorizare atentă.
+1683	Surviving Sepsis Campaign nu recomandă qSOFA ca unic instrument de screening, din cauza sensibilității mici.
+1684	SOFA
+1685	Disfuncție de organ în suspiciunea de sepsis
+1686	Respirator: PaO2/FiO2 în mmHg
+1687	200-299 sau < 200 fără suport ventilator
+1688	100-199 cu suport ventilator
+1689	< 100 cu suport ventilator
+1690	Trombocite × 1000/mm³
+1691	Bilirubină în mg/dl [mcmol/l]
+1692	Cardiovascular (doze în mcg/kg/min timp de ≥ 1 h)
+1693	TAM ≥ 70 mmHg
+1694	TAM < 70 mmHg
+1695	Dopamină ≤ 5 sau dobutamină în orice doză
+1696	Dopamină > 5 sau adrenalină ori noradrenalină ≤ 0,1
+1697	Dopamină > 15 sau adrenalină ori noradrenalină > 0,1
+1698	Creatinină în mg/dl [mcmol/l] sau diureză
+1699	3,5-4,9 [300-440] sau diureză < 500 ml/zi
+1700	≥ 5,0 [> 440] sau diureză < 200 ml/zi
+1701	Fără disfuncție semnificativă
+1702	Sepsis improbabil prin definiție, dar reevaluează dacă suspectezi infecție.
+1703	Disfuncție de organ
+1704	Dacă e o creștere acută de ≥ 2 puncte prin infecție: sepsis. Antibiotic, lactat, lichide, controlul sursei.
+1705	Disfuncție moderată-severă
+1706	Sepsis cu mai multe organe afectate: evaluare pentru ATI.
+1707	Disfuncție multiorganică severă
+1708	ATI acum. Mortalitate foarte mare.
+1709	Contează schimbarea față de valoarea de bază (consideră 0 dacă nu se știe de o boală anterioară). O creștere ≥ 2 puncte înseamnă circa 10% mortalitate în spital. În 2025 s-a publicat un SOFA-2 actualizat, cu alte praguri: acesta este cel original, folosit în definiția Sepsis-3.
+1710	NEWS2
+1711	Depistarea precoce a deteriorării
+1712	Frecvență respiratorie pe minut
+1713	SpO2: scala 1 la majoritatea pacienților, scala 2 doar în insuficiența hipercapnică confirmată (țintă 88-92%)
+1714	Scala 1: ≥ 96%
+1715	Scala 1: 94-95%
+1716	Scala 1: 92-93%
+1717	Scala 1: ≤ 91%
+1718	Scala 2: 88-92% sau ≥ 93% în aer
+1719	Scala 2: 86-87% sau 93-94% cu oxigen
+1720	Scala 2: 84-85% sau 95-96% cu oxigen
+1721	Scala 2: ≤ 83% sau ≥ 97% cu oxigen
+1722	Aer sau oxigen
+1723	Aer atmosferic
+1724	Oxigen suplimentar
+1725	TAs în mmHg
+1726	Puls pe minut
+1727	Stare de conștiență
+1728	Confuzie nou apărută, răspunde doar la voce sau durere ori nu răspunde
+1729	Temperatură
+1730	36,1-38,0 °C
+1731	35,1-36,0 °C
+1732	38,1-39,0 °C
+1733	≥ 39,1 °C
+1734	≤ 35,0 °C
+1735	Mic
+1736	Monitorizare pe secție: la 12 h cu 0 puncte, la 4-6 h cu 1-4. Dacă un singur parametru are 3: evaluare urgentă și control din oră în oră.
+1737	Mediu
+1738	Evaluare medicală urgentă. Funcții vitale cel puțin din oră în oră. Gândește-te la sepsis.
+1739	Mare
+1740	Evaluare de urgență de către echipa ATI. Monitorizare continuă.
+1741	Nu la pacienți sub 16 ani sau în sarcină.
+1742	Scorul Glasgow-Blatchford
+1743	Hemoragie digestivă superioară: cine poate pleca acasă
+1744	BUN în mg/dl [uree în mmol/l]
+1745	Hemoglobină în g/dl
+1746	Bărbat ≥ 13 sau femeie ≥ 12
+1747	Bărbat 12,0-12,9
+1748	Bărbat 10,0-11,9
+1749	Bărbat < 10
+1750	Femeie 10,0-11,9
+1751	Femeie < 10
+1752	Puls ≥ 100/min
+1753	Melenă
+1754	Sincopă
+1755	Boală hepatică
+1756	Insuficiență cardiacă
+1757	Risc foarte mic
+1758	Externare cu endoscopie precoce în ambulatoriu dacă nu există alt motiv de internare.
+1759	Necesită internare
+1760	Inhibitor de pompă de protoni, resuscitare și endoscopie în 24 h.
+1761	Probabilitate mare să necesite tratament endoscopic sau transfuzie. Pat monitorizat, resuscitare, endoscopie în 24 h după stabilizare.
+1762	Singurul prag validat pentru externare este 0-1.
+1763	Regula canadiană pentru CT cranian
+1764	Traumatism cranian minor: cine are nevoie de CT
+1765	GCS < 15 la 2 h de la traumatism (risc mare)
+1766	Suspiciune de fractură craniană deschisă sau înfundată (risc mare)
+1767	Orice semn de fractură de bază de craniu (risc mare)
+1768	Vărsături ≥ 2 episoade (risc mare)
+1769	Vârsta ≥ 65 de ani (risc mare)
+1770	Amnezie de ≥ 30 min înainte de impact (risc mediu)
+1771	Mecanism periculos: pieton lovit, ejectat, cădere > 1 m sau 5 trepte (risc mediu)
+1772	Nu necesită CT
+1773	Externare cu semne de alarmă în scris și însoțitor, dacă restul evaluării e normal.
+1774	CT indicat
+1775	Cere CT cranian. Criteriile de risc mare prezic intervenția neurochirurgicală.
+1776	Doar la GCS 13-15 cu pierdere de conștiență constatată de martori, amnezie sau dezorientare. Nu o aplica la anticoagulați, tulburări de coagulare, convulsii, deficit focal, sarcină sau vârsta < 16: decide direct CT-ul.
+1777	Regula canadiană pentru coloana cervicală
+1778	Imagistică cervicală la traumatizatul conștient și stabil
+1779	Mecanism periculos: cădere ≥ 1 m sau 5 trepte, încărcare axială, accident cu viteză mare, răsturnare, ejectare, vehicul motorizat de agrement, coliziune cu bicicleta
+1780	Parestezii la nivelul membrelor
+1781	NICIUN factor de risc mic prezent. Factori de risc mic: tamponare simplă din spate, stă în șezut în UPU, a mers oricând, durere cervicală apărută tardiv, fără sensibilitate pe linia mediană
+1782	Nu poate roti activ gâtul 45° la stânga și la dreapta
+1783	Nu necesită imagistică
+1784	Scoate gulerul.
+1785	Fă imagistică cervicală
+1786	Menține imobilizarea și cere CT.
+1787	Doar GCS 15 și stabil. Nu testa rotația dacă există vreun factor de risc mare sau niciun factor de risc mic: întâi imagistica. Nu la boală vertebrală cunoscută, chirurgie cervicală anterioară, paralizie acută, sarcină sau vârsta < 16.
+1788	Criteriile NEXUS
+1789	Imagistică cervicală în traumatismul închis
+1790	Sensibilitate cervicală pe linia mediană
+1791	Deficit neurologic focal
+1792	Nivel de vigilență alterat
+1793	Intoxicație
+1794	Leziune dureroasă care distrage atenția
+1795	Coloana cervicală se eliberează clinic.
+1796	Mai puțin fiabile peste 65 de ani: cere CT cu prag mic.
+1797	Regulile Ottawa pentru gleznă și picior
+1798	Entorsă de gleznă sau picior: cine are nevoie de radiografie
+1799	Durere la palparea osului pe marginea posterioară sau vârful maleolei externe (ultimii 6 cm)
+1800	Durere la palparea osului pe marginea posterioară sau vârful maleolei interne (ultimii 6 cm)
+1801	Durere la palpare la baza metatarsianului cinci
+1802	Durere la palparea navicularului
+1803	Nu poate face 4 pași, nici imediat, nici în UPU
+1804	Nu necesită radiografie
+1805	Tratează ca entorsă: compresie, încărcare precoce, analgezie. Control dacă nu merge în 5-7 zile.
+1806	Radiografie indicată
+1807	Durere maleolară → radiografie de gleznă. Durere mediotarsiană → radiografie de picior. Nu poate călca → radiografie pe zona dureroasă.
+1808	Cere durere în zona maleolară sau mediotarsiană. Nu e fiabilă la intoxicați, neuropatie, altă leziune care distrage sau edem mare.
+1809	Regula Ottawa pentru genunchi
+1810	Traumatism de genunchi: cine are nevoie de radiografie
+1811	Vârsta ≥ 55 de ani
+1812	Durere izolată la palparea rotulei
+1813	Durere la palparea capului fibulei
+1814	Nu poate flecta la 90°
+1815	Leziune de părți moi: analgezie și control în 5-7 zile. Examinează ligamentele și aparatul extensor.
+1816	Cere radiografie de genunchi.
+1817	Pentru leziuni acute < 7 zile. Radiografia normală nu exclude luxația de genunchi cu leziune vasculară: verifică pulsurile.
+1818	Scorul Alvarado
+1819	Suspiciune de apendicită
+1820	Durere migrată în fosa iliacă dreaptă
+1821	Anorexie (sau corpi cetonici în urină)
+1822	Greață sau vărsături
+1823	Sensibilitate în fosa iliacă dreaptă
+1824	Durere la decompresie
+1825	Temperatură ≥ 37,3 °C
+1826	Leucocite > 10.000/mm³
+1827	Neutrofile > 75% (deviere la stânga)
+1828	Probabilitate mică
+1829	Caută alt diagnostic. Externare doar cu reevaluare în 12-24 h.
+1830	Intermediar
+1831	Ecografie sau CT și supraveghere.
+1832	Probabilitate mare
+1833	Consult chirurgical, nimic per os, analgezie, antibiotic. Imagistică la majoritatea adulților.
+1834	Supraestimează la femei: mereu test de sarcină și gândește-te la cauze ginecologice. Mai puțin fiabil la vârstnici: cere CT cu prag mic.
+1835	BISAP
+1836	Pancreatită acută: severitate precoce
+1837	BUN > 25 mg/dl (uree > 8,9 mmol/l)
+1838	Stare mentală alterată (GCS < 15)
+1839	SIRS: 2 sau mai multe criterii
+1840	Vârsta > 60 de ani
+1841	Revărsat pleural imagistic
+1842	Risc mai mic
+1843	Secție: lichide moderat, analgezie, alimentație orală precoce. Repetă la 24-48 h.
+1844	Risc mai mare de insuficiență de organ și deces: pat monitorizat și evaluare pentru ATI.
+1845	Folosește datele din primele 24 h. SIRS: temperatură < 36 sau > 38 °C, puls > 90, FR > 20 sau PaCO2 < 32 mmHg, leucocite < 4.000 sau > 12.000 sau > 10% forme tinere.
+1846	CIWA-Ar
+1847	Severitatea sevrajului alcoolic
+1848	Greață ușoară, fără vărsături
+1849	Între greață ușoară și intermitentă: 2
+1850	Între greață ușoară și intermitentă: 3
+1851	Greață intermitentă cu efort de vomă
+1852	Între intermitentă și constantă: 5
+1853	Între intermitentă și constantă: 6
+1854	Greață constantă, vărsături frecvente
+1855	Tremor, brațele întinse
+1856	Invizibil, se simte la atingerea vârfurilor degetelor
+1857	Între palpabil și moderat: 2
+1858	Între palpabil și moderat: 3
+1859	Moderat cu brațele întinse
+1860	Între moderat și sever: 5
+1861	Între moderat și sever: 6
+1862	Sever, chiar și fără brațele întinse
+1863	Transpirații
+1864	Invizibile
+1865	Abia perceptibile, palme umede
+1866	Între palme umede și broboane: 2
+1867	Între palme umede și broboane: 3
+1868	Broboane de sudoare pe frunte
+1869	Între broboane și profuze: 5
+1870	Între broboane și profuze: 6
+1871	Transpirații profuze
+1872	Anxietate
+1873	Absentă, liniștit
+1874	Ușor anxios
+1875	Între ușoară și moderată: 2
+1876	Între ușoară și moderată: 3
+1877	Moderat anxios sau reticent
+1878	Între moderată și panică: 5
+1879	Între moderată și panică: 6
+1880	Panică acută
+1881	Agitație
+1882	Activitate normală
+1883	Puțin peste normal
+1884	Între ușoară și moderată: 2
+1885	Între ușoară și moderată: 3
+1886	Moderat agitat și neliniștit
+1887	Se plimbă continuu sau se zbate
+1888	Tulburări tactile (prurit, înțepături, arsuri)
+1889	Foarte ușoare
+1890	Ușoare
+1891	Halucinații moderat-severe
+1892	Halucinații severe
+1893	Halucinații extrem de severe
+1894	Halucinații continue
+1895	Tulburări auditive
+1896	Tulburări vizuale
+1897	Cefalee sau senzație de cap plin
+1898	Moderat-severă
+1899	Foarte severă
+1900	Extrem de severă
+1901	Orientare
+1902	Orientat, poate face adunări în serie
+1903	Nu poate face adunări în serie sau nu e sigur de dată
+1904	Greșește data cu până la 2 zile
+1905	Greșește data cu mai mult de 2 zile
+1906	Dezorientat în spațiu sau față de persoane
+1907	Tiamină, hidratare, reevaluare la 4-6 h. Multe protocoale dau benzodiazepină deja de la 8 puncte.
+1908	Benzodiazepină după simptome: diazepam 10 mg p.o. sau lorazepam 2 mg în boală hepatică ori la vârstnici. Reevaluează în 1 h.
+1909	Benzodiazepină în doze de încărcare, pat monitorizat. Evaluează pentru ATI dacă apare delirium, convulsii sau nu răspunde.
+1910	Cere un pacient care poate comunica. Nu pune diagnosticul de sevraj: exclude întâi infecția, traumatismul cranian și hipoglicemia. Convulsii sau delirium tremens în antecedente: tratează chiar și la scor mic.
+1911	ABCD2
+1912	Riscul precoce de AVC după AIT
+1913	Vârsta ≥ 60 de ani
+1914	TA ≥ 140/90 mmHg la prezentare
+1915	Tablou clinic
+1916	Altele
+1917	Tulburare de vorbire fără deficit motor
+1918	Deficit motor unilateral
+1919	Durată
+1920	< 10 min
+1921	10-59 min
+1922	≥ 60 min
+1923	Scor mai mic
+1924	Tot are nevoie de imagistică cerebrală și vasculară și consult de specialitate în 24 h dacă AIT-ul e recent. Aspirină.
+1925	Risc moderat
+1926	Imagistică și explorare vasculară azi. Dublă antiagregare 21 de zile dacă începe în primele 24 h și nu are risc de sângerare.
+1927	Internează sau supraveghează. Aceeași imagistică și dublă antiagregare.
+1928	AVC la 2 zile: 1,0%, 4,1% și 8,1%. Nu externa doar pe baza lui: stenoza carotidiană și fibrilația atrială nu se punctează. În fibrilația atrială, anticoagulează.
+1929	Scala Hunt și Hess
+1930	Severitatea clinică a hemoragiei subarahnoidiene
+1931	Cea mai gravă stare clinică
+1932	Asimptomatic sau cefalee ușoară și redoare de ceafă discretă
+1933	Cefalee moderată-severă, redoare de ceafă, fără deficit în afară de pareză de nerv cranian
+1934	Somnolent, confuz sau deficit focal ușor
+1935	Stupor, hemipareză moderată-severă
+1936	Comă profundă, decerebrare
+1937	Grad bun
+1938	Controlează TA și durerea, nimodipină, neurochirurgie de urgență și tratament precoce al anevrismului.
+1939	Grad intermediar
+1940	ATI. Repetă CT-ul dacă se agravează: caută hidrocefalie și resângerare.
+1941	Grad nefavorabil
+1942	Securizează calea aeriană, ATI, drenaj ventricular de urgență dacă are hidrocefalie. Nu limita tratamentul doar din cauza gradului.
+1943	Gradează după resuscitarea inițială.
+1944	Scorul canadian de risc în sincopă
+1945	Riscul la 30 de zile după sincopă
+1946	Predispoziție la sincopă vasovagală (loc cald, ortostatism prelungit, frică, durere sau emoție)
+1947	Boală cardiacă în antecedente
+1948	Orice TAs < 90 sau > 180 mmHg
+1949	Troponină peste percentila 99
+1950	Ax QRS anormal (< -30° sau > 100°)
+1951	QRS > 130 ms
+1952	QT corectat > 480 ms
+1953	Diagnosticul la finalul evaluării în UPU
+1954	Nici vasovagală, nici cardiacă
+1955	Sincopă vasovagală
+1956	Sincopă cardiacă
+1957	Externare cu recomandări.
+1958	Externare cu urmărire obișnuită.
+1959	Risc mediu
+1960	Supraveghează sau organizează rapid monitorizare ambulatorie, decizie împreună cu pacientul.
+1961	Internează cu monitorizare EKG și cardiologie.
+1962	Risc foarte mare
+1963	Internează cu monitorizare continuă. Cardiologie de urgență.
+1964	Aplică doar când în UPU nu s-a găsit o cauză gravă. Troponină doar dacă e indicată clinic: dacă nu s-a cerut, 0 puncte. Boală cardiacă: coronariană, valvulară, cardiomiopatie, insuficiență cardiacă sau aritmie.
+1965	PESI simplificat
+1966	EP confirmată: mortalitate precoce și tratament ambulatoriu
+1967	Vârsta > 80 de ani
+1968	Cancer
+1969	Insuficiență cardiacă cronică sau boală pulmonară cronică
+1970	Frecvență cardiacă ≥ 110/min
+1971	TAs < 100 mmHg
+1972	SpO2 < 90%
+1973	Mortalitate la 30 de zile circa 1%. Tratament acasă dacă nu are disfuncție de ventricul drept sau risc de sângerare și are sprijin bun.
+1974	Nu e risc mic
+1975	Mortalitate la 30 de zile circa 11%. Internează. Troponină și imagistică de ventricul drept.
+1976	Șocul sau hipotensiunea persistentă înseamnă EP cu risc înalt indiferent de scor: evaluează reperfuzia.
+1977	Scorul TIMI pentru AI/NSTEMI
+1978	Riscul în sindromul coronarian acut fără supradenivelare ST
+1979	≥ 3 factori de risc coronarian
+1980	Stenoză coronariană cunoscută ≥ 50%
+1981	Aspirină în ultimele 7 zile
+1982	≥ 2 episoade de angină în ultimele 24 h
+1983	Modificare ST ≥ 0,5 mm
+1984	Markeri cardiaci crescuți
+1985	EKG și troponină seriate. Singur nu permite externarea.
+1986	Internează, tratament antitrombotic, de obicei se preferă strategia invazivă precoce.
+1987	Internează în USTACC. Coronarografie precoce, în 24 h.
+1988	Evenimente la 14 zile: 0-1 punct 4,7%, 2 puncte 8,3%, 3 puncte 13,2%, 4 puncte 19,9%, 5 puncte 26,2%, 6-7 puncte 40,9%. Instabilitate sau durere refractară: coronarografie imediată indiferent de scor.
+1989	Clasificarea Killip
+1990	Insuficiența cardiacă în infarctul miocardic
+1991	Semne clinice
+1992	I: fără semne de insuficiență cardiacă
+1993	II: raluri în jumătatea inferioară a plămânilor, zgomot trei sau jugulare turgescente
+1994	III: edem pulmonar acut
+1995	IV: șoc cardiogen
+1996	Clasa I
+1997	Tratament standard de infarct și reperfuzie.
+1998	Clasa II
+1999	Diuretic de ansă dacă e congestionat. Evită betablocantul i.v. precoce.
+2000	Clasa III
+2001	Ventilație noninvazivă, nitrați dacă TA permite, diuretic. Coronarografie de urgență.
+2002	Clasa IV
+2003	Revascularizare de urgență indiferent de timpul de la debut. Noradrenalină, ecografie, ATI.
+2004	Mortalitatea originală din 1967 era 6%, 17%, 38% și 81%. Azi e mult mai mică, dar ordinea se păstrează.
+2005	Child-Pugh
+2006	Severitatea cirozei
+2007	Albumină
+2008	> 3,5 g/dl
+2009	2,8-3,5 g/dl
+2010	< 2,8 g/dl
+2011	INR
+2012	Ascită
+2013	Ușoară sau controlată medicamentos
+2014	Moderată-severă sau refractară
+2015	Encefalopatie
+2016	Gradul 1-2
+2017	Gradul 3-4
+2018	Clasa A
+2019	Compensată. Urmărire obișnuită.
+2020	Clasa B
+2021	Afectare semnificativă. Ajustează medicamentele cu metabolizare hepatică.
+2022	Clasa C
+2023	Decompensată. Evită AINS și sedativele. Discută cu hepatologia și centrul de transplant.
+2024	În hemoragia variceală, clasa C (10-13) sau clasa B > 7 cu sângerare activă la endoscopie: ia în calcul TIPS precoce în 72 h.
+2025	RASS
+2026	Sedare și agitație
+2027	Observă, apoi vorbește-i, apoi stimulează
+2028	0: alert și calm
+2029	+4: combativ, pericol pentru personal
+2030	+3: foarte agitat, trage de tuburi
+2031	+2: agitat, luptă cu ventilatorul
+2032	+1: neliniștit, anxios
+2033	-1: somnolent, contact vizual > 10 s la voce
+2034	-2: sedare ușoară, contact vizual < 10 s la voce
+2035	-3: mișcă sau deschide ochii la voce, fără contact vizual
+2036	-4: fără răspuns la voce, mișcă la stimul fizic
+2037	-5: niciun răspuns
+2038	Sedare profundă
+2039	Redu sedarea, dacă nu e profundă intenționat: curarizare, ARDS sever, status epilepticus, hipertensiune intracraniană.
+2040	Ținta uzuală
+2041	Sedare ușoară sau calm. Menține.
+2042	Neliniștit
+2043	Caută durere, hipoxemie, glob vezical, delirium. Întâi analgezia.
+2044	Agitat
+2045	Protejează calea aeriană și personalul. Corectează hipoxemia, durerea și asincronia cu ventilatorul, apoi ajustează sedarea.
+2046	Deliriumul nu se poate evalua la -4 sau -5.
+2047	4AT
+2048	Delirium în mai puțin de 2 minute
+2049	Vigilență
+2050	Normală sau somnolent < 10 s după trezire, apoi normal
+2051	Clar anormală
+2052	AMT4: vârsta, data nașterii, locul, anul curent
+2053	Nicio greșeală
+2054	1 greșeală
+2055	2 sau mai multe greșeli ori netestabil
+2056	Atenție: lunile anului în ordine inversă
+2057	7 luni sau mai multe corecte
+2058	Începe, dar < 7 luni, sau refuză
+2059	Netestabil: stare proastă, somnolent, neatent
+2060	Debut acut sau evoluție fluctuantă
+2061	Delirium improbabil
+2062	Și afectarea cognitivă severă e improbabilă. Repetă dacă anamneza e incompletă sau pacientul se schimbă.
+2063	Posibilă afectare cognitivă
+2064	Delirium mai puțin probabil, dar neexclus. Întreabă familia cum era înainte.
+2065	Posibil delirium
+2066	Caută acum cauza: infecție, medicamente, retenție de urină, durere, hipoxemie, glicemie, sodiu, traumatism cranian.
+2067	Debut acut: schimbare semnificativă a vigilenței, cogniției sau funcției mentale în ultimele 2 săptămâni, încă prezentă în ultimele 24 h.
+2068	Indicele de șoc
+2069	Hipovolemie ascunsă în traumă: pulsul împărțit la TAs
+2070	Pulsul împărțit la TAs
+2071	0,6 până la < 1,0
+2072	1,0 până la < 1,4
+2073	Fără șoc
+2074	Continuă să reevaluezi: tendința contează mai mult decât o singură valoare.
+2075	Șoc ușor sau normal
+2076	Valorile până la 0,7 sunt obișnuite în repaus. Peste 0,9 caută activ sângerarea.
+2077	Șoc moderat
+2078	Găsește și oprește sângerarea. Produse de sânge pregătite, acid tranexamic dacă < 3 h de la traumă.
+2079	Șoc sever
+2080	Activează transfuzia masivă și controlul imediat al hemoragiei.
+2081	Punctele doar identifică intervalul. Exemplu: puls 110 și TAs 100 = 1,1. Fals mic cu betablocante, pacemaker, la vârstnici sau sportivi. În sângerarea postpartum ≥ 0,9 e deja o alarmă.
+2082	LRINEC
+2083	Fasceită necrozantă: risc după analize
+2084	Proteina C reactivă ≥ 150 mg/l
+2085	Leucocite pe mm³
+2086	Sodiu < 135 mEq/l
+2087	Creatinină > 1,6 mg/dl [141 mcmol/l]
+2088	Glicemie > 180 mg/dl [10 mmol/l]
+2089	Scor mic
+2090	NU o exclude. Dacă durerea e disproporționată, sună oricum chirurgul.
+2091	Suspiciune puternică: consult chirurgical acum, antibiotic cu spectru larg.
+2092	Foarte probabil: explorare chirurgicală de urgență, antibiotice care includ clindamicină sau linezolid.
+2093	Sensibilitate mică. Diagnosticul e clinic și chirurgical: nu întârzia niciodată explorarea pentru un scor sau o imagine.
+2094	LEMON
+2095	Prezice intubația dificilă
+2096	Privește: traumă facială
+2097	Privește: incisivi mari
+2098	Privește: barbă sau mustață
+2099	Privește: limbă mare
+2100	Evaluează: deschiderea gurii < 3 degete
+2101	Evaluează: menton-hioid < 3 degete
+2102	Evaluează: hioid-incizura tiroidiană < 2 degete
+2103	Mallampati III sau IV
+2104	Obstrucție: epiglotită, abces, tumoră, hematom, stridor
+2105	Mobilitate cervicală redusă sau guler
+2106	Fără predictori
+2107	Dificultatea rămâne posibilă: ai mereu pregătite un plan B și un dispozitiv supraglotic.
+2108	Posibilă cale aeriană dificilă
+2109	Operatorul cel mai experimentat, videolaringoscop și bougie din prima, preoxigenare optimă, trusă de cricotirotomie deschisă. Ia în calcul intubația vigilă.
+2110	Mai multe puncte înseamnă mai multă dificultate, dar nu există prag validat. Obstrucția singură ajunge ca să chemi ajutor.
+2111	Scorul Centor modificat McIsaac
+2112	Durere în gât: pe cine testezi pentru streptococ
+2113	Temperatură > 38 °C
+2114	Fără tuse
+2115	Ganglioni cervicali anteriori dureroși
+2116	Amigdale mărite sau cu exsudat
+2117	15-44 de ani
+2118	≥ 45 de ani
+2119	Fără test, fără antibiotic. Tratament simptomatic.
+2120	Test rapid sau cultură. Antibiotic doar dacă e pozitiv.
+2121	Testează și tratează dacă e pozitiv. Dacă nu ai test, ia în calcul antibioticul.
+2122	Exclude întâi durerea în gât periculoasă: sialoree, trismus, stridor, voce înfundată, tumefacție cervicală. Dacă tratezi: penicilină V 500 mg p.o. la 12 h timp de 10 zile.
+2123	Scorul FOUR
+2124	Comă, valid și la pacientul intubat
+2125	Răspuns ocular
+2126	Deschiși sau deschiși de examinator, urmărește sau clipește la comandă
+2127	Deschiși, dar nu urmărește
+2128	Închiși, îi deschide la voce puternică
+2129	Închiși, îi deschide la durere
+2130	Închiși și la durere
+2131	Răspuns motor
+2132	Degetul mare sus, pumn sau semnul păcii
+2133	Localizează durerea
+2134	Flexie la durere
+2135	Extensie la durere
+2136	Fără răspuns sau status mioclonic generalizat
+2137	Reflexe de trunchi cerebral
+2138	Reflexe pupilar și cornean prezente
+2139	O pupilă midriatică și fixă
+2140	Reflex pupilar sau cornean absent
+2141	Reflexe pupilar și cornean absente
+2142	Reflexe pupilar, cornean și de tuse absente
+2143	Respirație
+2144	Neintubat, respirație regulată
+2145	Neintubat, Cheyne-Stokes
+2146	Neintubat, neregulată
+2147	Respiră peste frecvența ventilatorului
+2148	Respiră la frecvența ventilatorului sau apnee
+2149	Niciun răspuns
+2150	Exclude sedarea, hipotermia, intoxicația și curarizarea. Apoi ia în calcul evaluarea formală pentru moarte cerebrală.
+2151	Alterare severă
+2152	Securizează calea aeriană, CT de urgență, tratează hipertensiunea intracraniană dacă sunt semne de herniere.
+2153	Alterare
+2154	Găsește cauza. Repetă în fiecare oră: scăderea e un semnal de alarmă.
+2155	Fără alterare pe această scală.
+2156	Intervalele sunt orientative: nu există prag universal. Cu cât totalul e mai mic, cu atât mortalitatea e mai mare.
+2157	Scorul de traumă revizuit (triaj)
+2158	Triajul traumei la primul contact
+2159	Fără semne de viață
+2160	Tratează ca stop cardiac traumatic: întâi cauzele reversibile, dacă nu e zadarnic.
+2161	Critic
+2162	Resuscitare imediată și echipă de traumă. Transfer la un centru de traumă.
+2163	Urgent
+2164	Centru de traumă sau evaluare de către echipa de traumă.
+2165	Fiziologie normală
+2166	Nu exclude o leziune gravă: ia în calcul mecanismul, anatomia și vârsta.
+2167	Versiunea de triaj neponderată (0-12), nu cea ponderată folosită pentru predicția supraviețuirii.
+2168	Severitate Tokyo: colecistită acută
+2169	Gradul de severitate după diagnosticul de colecistită
+2170	Hipotensiune care necesită dopamină ≥ 5 mcg/kg/min sau orice doză de noradrenalină (gradul III)
+2171	Scăderea stării de conștiență (gradul III)
+2172	PaO2/FiO2 < 300 (gradul III)
+2173	Oligurie sau creatinină > 2,0 mg/dl [177 mcmol/l] (gradul III)

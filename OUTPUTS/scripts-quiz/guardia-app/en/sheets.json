@@ -1,0 +1,795 @@
+[
+ {
+  "id": "h01",
+  "t": "Chest pain, low risk",
+  "sp": "cardio",
+  "orders": [
+   "Diet: nil by mouth until the second troponin, then light diet",
+   "Monitoring: continuous ECG, BP and SpO2. Repeat 12-lead ECG at 1 h, 3 h and with any new pain",
+   "IV access: saline lock",
+   "Aspirin · 300 mg chewed · PO · single dose, unless allergy or active bleeding",
+   "Acetaminophen · 1 g · PO · every 8 h if chest wall pain",
+   "Labs: high-sensitivity troponin at 0 and 1-3 h, blood count, creatinine, electrolytes, glucose",
+   "Imaging: chest X-ray",
+   "HEART score at the end of observation: ___ points",
+   "Call me if: new pain, ST change, positive troponin, systolic BP < 100 or > 180 mmHg, pulse < 50 or > 110/min"
+  ],
+  "discharge": [
+   "Diagnosis: chest pain, low risk for acute coronary syndrome. HEART score ___",
+   "What was done: ___ ECGs and ___ troponins, no evidence of heart attack. Chest X-ray: ___",
+   "Treatment at home: acetaminophen 1 g every 8 h if pain, for ___ days. Keep taking your usual medicines",
+   "Do not smoke. Avoid intense exercise until your follow-up visit",
+   "Come back immediately if: the pain returns and lasts more than 10 minutes, spreads to the arm, jaw or back, or comes with sweating, shortness of breath or fainting",
+   "Follow-up: family doctor or cardiology in ___ days (ideally within 14). Take this letter and your ECGs"
+  ],
+  "card": "001"
+ },
+ {
+  "id": "h02",
+  "t": "Atrial fibrillation with rapid response, stable",
+  "sp": "cardio",
+  "orders": [
+   "Diet: light diet if no cardioversion is planned, otherwise nil by mouth",
+   "Monitoring: continuous ECG, BP every 15 min for 1 h, then hourly. Target resting rate < 110/min",
+   "IV access: one peripheral line",
+   "Metoprolol · 5 mg · slow IV over 2 min · may repeat every 5 min, maximum 15 mg. Not with acute heart failure, active asthma or pre-excitation",
+   "If beta-blocker contraindicated and ejection fraction > 40%: diltiazem · 0.25 mg/kg · IV over 2 min · once, second dose 0.35 mg/kg after 15 min. Never with pre-excitation or together with IV beta-blocker",
+   "Then, if beta-blocker is not contraindicated: metoprolol tartrate · 25-50 mg · PO · every 12 h",
+   "Apixaban · 5 mg · PO · every 12 h if indicated by stroke risk. 2.5 mg if two of: age ≥ 80, weight ≤ 60 kg, creatinine ≥ 1.5 mg/dL [133 mcmol/L]. Not with mechanical valve or moderate to severe mitral stenosis: warfarin",
+   "Labs: potassium, magnesium, creatinine, blood count, thyroid function, INR. Troponin if chest pain or ischemia on ECG",
+   "Call me if: systolic BP < 100 mmHg, chest pain, dyspnea, rate > 130 or < 50/min, wide QRS"
+  ],
+  "discharge": [
+   "Diagnosis: atrial fibrillation with rapid heart rate. Onset: ___. CHA2DS2-VASc ___",
+   "What was done: ECG, blood tests and medicines to slow the heart. Rate at discharge: ___ per minute",
+   "Treatment at home: metoprolol ___ mg every 12 h",
+   "Anticoagulant: ___, dose ___, every ___ h. Do not skip doses and do not stop it on your own. Avoid ibuprofen and similar drugs",
+   "Come back immediately if: weakness of face, arm or leg, trouble speaking, chest pain, fainting, shortness of breath, black stools or bleeding that does not stop",
+   "Follow-up: cardiology in ___ days (ideally 7-10) with echocardiogram"
+  ],
+  "card": "006"
+ },
+ {
+  "id": "h03",
+  "t": "Severe high blood pressure without organ damage",
+  "sp": "cardio",
+  "orders": [
+   "Diet: low salt",
+   "Activity: quiet room, sitting, for 30 min. Then repeat BP in both arms with the right cuff size",
+   "Monitoring: BP every 30 min, 3 times. No continuous monitoring needed",
+   "IV access: not needed",
+   "First: treat pain, anxiety, urinary retention or withdrawal",
+   "If usual medication was missed: give the usual dose now, PO",
+   "If no treatment and follow-up is uncertain: amlodipine · 5 mg · PO · once a day. Do not use rapid IV drugs or sublingual nifedipine",
+   "Tests: ECG, creatinine, potassium, urinalysis if not done recently. Pregnancy test if possible",
+   "Call me if: headache with confusion, visual loss, chest pain, dyspnea, neurologic deficit"
+  ],
+  "discharge": [
+   "Diagnosis: high blood pressure without organ damage. First BP ___ / ___, at discharge ___ / ___",
+   "What was done: examination, ECG and ___. No damage to brain, heart or kidneys was found",
+   "Treatment at home: ___ mg of ___ once a day, at the same time every day. Do not stop it when you feel well",
+   "Measure your blood pressure at rest once a day and write it down. A high number without symptoms is not an emergency",
+   "Come back immediately if: chest pain, shortness of breath, sudden severe headache, loss of vision, confusion, or weakness of face, arm or leg",
+   "Follow-up: family doctor in ___ days (ideally within 7) to adjust treatment"
+  ],
+  "card": "016"
+ },
+ {
+  "id": "h04",
+  "t": "Vasovagal syncope, low risk",
+  "sp": "cardio",
+  "orders": [
+   "Diet: normal, oral fluids 500 ml now",
+   "Monitoring: ECG monitor for 2 h, vital signs every 30 min",
+   "BP and pulse lying down and after 1 and 3 min standing: ___",
+   "IV access: only if unable to drink",
+   "If dehydrated and unable to drink: sodium chloride 0.9% · 500 ml · IV · over 30-60 min, once",
+   "Tests: 12-lead ECG, capillary glucose, pregnancy test if possible, hemoglobin if bleeding suspected",
+   "Review ECG for: long QT, block, pre-excitation, Brugada pattern, hypertrophy, ischemia",
+   "Examine for injuries from the fall. If head injury, apply the CT rule",
+   "Call me if: new syncope, pulse < 45 or > 120/min, systolic BP < 90 mmHg, chest pain, dyspnea, abdominal or back pain"
+  ],
+  "discharge": [
+   "Diagnosis: vasovagal syncope (simple faint)",
+   "What was done: examination, ECG and glucose. No signs of a heart problem were found",
+   "Treatment at home: no medicines. Drink about 2 liters of fluid a day unless you have heart or kidney disease. Stand up slowly",
+   "If you feel dizzy, hot or sweaty: lie down at once and raise your legs, or sit and cross and tighten your legs",
+   "Come back immediately if: you faint during exercise or lying down, without warning, with chest pain or palpitations, or if you are injured",
+   "Do not drive until you have been told it is safe. Follow local rules",
+   "Follow-up: family doctor in ___ days"
+  ],
+  "card": "019"
+ },
+ {
+  "id": "h05",
+  "t": "Acute heart failure, stabilized, admitted",
+  "sp": "cardio",
+  "orders": [
+   "Diet: low salt. Oral fluids: ___ L per day",
+   "Position: sitting at 45°. Daily weight and strict fluid balance",
+   "Monitoring: continuous ECG and SpO2, BP every hour for 6 h, then every 4 h. Target SpO2 92-96% (88-92% if hypercapnia risk)",
+   "IV access: saline lock, no maintenance fluids",
+   "Furosemide · 40 mg if not on diuretics, or 1-2 times the usual daily oral dose · IV · every 12 h. If urine < 100 ml/h in the first 6 h, double the dose",
+   "Enoxaparin · 40 mg · SC · every 24 h (20-30 mg per local protocol if creatinine clearance < 30 ml/min)",
+   "Continue the usual beta-blocker unless shock or bradycardia. No NSAIDs",
+   "Labs: natriuretic peptide, troponin, creatinine, sodium, potassium now. Repeat creatinine and electrolytes every 24 h",
+   "Tests: ECG, chest X-ray or lung ultrasound, echocardiogram within 48 h",
+   "Call me if: systolic BP < 90 mmHg, SpO2 < 90%, respiratory rate > 25/min, urine < 50 ml/h, potassium < 3.5 or > 5.5 mEq/L"
+  ],
+  "discharge": [
+   "Diagnosis: acute heart failure. Cause: ___. Ejection fraction ___ %",
+   "What was done: diuretics, oxygen and ___. Discharge weight: ___ kg",
+   "Treatment at home: furosemide ___ mg every ___ h. Other medicines: ___",
+   "Weigh yourself every morning. Eat without added salt. Do not take ibuprofen, diclofenac or naproxen",
+   "Come back immediately if: you cannot breathe lying down, you wake up short of breath, chest pain or fainting",
+   "Call your doctor if: you gain more than 2 kg in 3 days or your legs swell",
+   "Follow-up: cardiology in ___ days (ideally within 7) with creatinine and potassium"
+  ],
+  "card": "014"
+ },
+ {
+  "id": "h06",
+  "t": "Asthma attack with good response",
+  "sp": "pneumo",
+  "orders": [
+   "Diet: normal, oral fluids",
+   "Position: sitting. Oxygen to keep SpO2 93-95%",
+   "Monitoring: SpO2 continuous, pulse and respiratory rate every 20 min in the first hour, peak flow before treatment and at 1 h",
+   "IV access: only if severe or not improving",
+   "Albuterol · 4-10 puffs with spacer, or 2.5-5 mg nebulized · inhaled · every 20 min for 1 h, then every 1-4 h",
+   "Ipratropium · 0.5 mg nebulized · inhaled · every 20 min, 3 doses, if severe",
+   "Prednisone · 50 mg · PO · once a day for 5-7 days, first dose within 1 h",
+   "If severe and no response at 1 h: magnesium sulfate · 2 g in 100 ml sodium chloride 0.9% · IV · over 20 min, once",
+   "Chest X-ray only if fever, unilateral signs or poor response. No sedatives. No routine antibiotics",
+   "Call me if: drowsiness, silent chest, SpO2 < 92% on oxygen, respiratory rate > 30/min, normal or high PaCO2"
+  ],
+  "discharge": [
+   "Diagnosis: asthma attack. Peak flow at discharge ___ % of predicted. SpO2 ___ % on room air",
+   "What was done: inhaled bronchodilators and corticosteroids, with improvement after ___ h of observation",
+   "Treatment at home: prednisone 50 mg every morning for ___ more days (5-7 in total). No need to taper",
+   "Daily inhaler: ___ (must contain an inhaled corticosteroid), ___ puffs every ___ h, even when you feel well. Inhaler technique checked: ___",
+   "Rescue inhaler: ___, only when you have symptoms",
+   "Come back immediately if: you need the rescue inhaler more often than every 4 hours, you cannot speak in full sentences, or your lips turn blue",
+   "Follow-up: family doctor in 2-7 days. Do not smoke and avoid ___"
+  ],
+  "card": "021"
+ },
+ {
+  "id": "h07",
+  "t": "COPD exacerbation, moderate",
+  "sp": "pneumo",
+  "orders": [
+   "Diet: normal, small meals",
+   "Oxygen by Venturi mask 24-28% or nasal cannula 1-2 L/min. Target SpO2 88-92%",
+   "Monitoring: SpO2 continuous, respiratory rate and consciousness every 30 min for 2 h, then every 4 h",
+   "IV access: saline lock",
+   "Albuterol · 2.5-5 mg nebulized with air · inhaled · every 4 h, and every 20-30 min at the start if needed",
+   "Ipratropium · 0.5 mg nebulized · inhaled · every 6 h",
+   "Prednisone · 40 mg · PO · once a day for 5 days",
+   "If sputum is more purulent: amoxicillin-clavulanate · 875/125 mg · PO · every 12 h for 5 days. Penicillin allergy: doxycycline · 100 mg · PO · every 12 h for 5 days",
+   "Tests: arterial or venous blood gas, chest X-ray, ECG, blood count, creatinine, electrolytes. Repeat gas 30-60 min after changing oxygen",
+   "Call me if: drowsiness, pH < 7.35 with PaCO2 > 45 mmHg, respiratory rate > 25/min after treatment, SpO2 < 88%"
+  ],
+  "discharge": [
+   "Diagnosis: COPD exacerbation. SpO2 at discharge ___ % on ___",
+   "What was done: inhaled bronchodilators, corticosteroids and ___. Chest X-ray: ___",
+   "Treatment at home: prednisone 40 mg every morning until ___ (5 days in total). Antibiotic: ___ until ___",
+   "Inhalers: ___, ___ puffs every ___ h. Rescue inhaler: ___ puffs every 4-6 h if short of breath. Technique checked: ___",
+   "Come back immediately if: you are more short of breath, sleepy or confused, have blue lips or chest pain",
+   "Stopping smoking is the treatment that helps most. Ask us for help. Vaccines pending: ___",
+   "Follow-up: family doctor or pulmonology in ___ days (ideally within 7-14)"
+  ],
+  "card": "023"
+ },
+ {
+  "id": "h08",
+  "t": "Community-acquired pneumonia, ward",
+  "sp": "pneumo",
+  "orders": [
+   "Diet: normal as tolerated, good oral intake",
+   "Oxygen if SpO2 < 92%. Target 92-96% (88-92% if hypercapnia risk)",
+   "Monitoring: vital signs and SpO2 every 4 h",
+   "IV access: saline lock. IV fluids only if dehydrated",
+   "Ceftriaxone · 1-2 g in 100 ml sodium chloride 0.9% · IV over 30 min · every 24 h",
+   "Azithromycin · 500 mg · PO · every 24 h for 3 days. Check QT first. Alternative: doxycycline · 100 mg · PO · every 12 h",
+   "Acetaminophen · 1 g · PO · every 8 h if fever or pain",
+   "Enoxaparin · 40 mg · SC · every 24 h if reduced mobility and no bleeding risk (adjust if creatinine clearance < 30 ml/min)",
+   "Tests: chest X-ray, blood count, creatinine, electrolytes, glucose, influenza and COVID-19 test. Blood cultures if severe or risk of resistant bacteria",
+   "Call me if: SpO2 < 90%, respiratory rate ≥ 30/min, systolic BP < 90 mmHg, confusion"
+  ],
+  "discharge": [
+   "Diagnosis: community-acquired pneumonia. CURB-65 ___. SpO2 at discharge ___ % on room air",
+   "What was done: chest X-ray, blood tests and antibiotics for ___ days",
+   "Treatment at home: ___ mg of ___ every ___ h until ___. Finish it even if you feel better. Total: at least 5 days",
+   "Acetaminophen 1 g every 8 h if fever or pain. Rest and drink fluids. Cough and tiredness can last several weeks",
+   "Come back immediately if: shortness of breath, confusion, chest pain, you cannot drink, or the fever continues after 3 days of antibiotic",
+   "Follow-up: family doctor in ___ days (ideally 2-3 if treated at home). Chest X-ray in 6-8 weeks if you smoke or are over 50"
+  ],
+  "card": "026"
+ },
+ {
+  "id": "h09",
+  "t": "Pulmonary embolism, low risk, early discharge",
+  "sp": "pneumo",
+  "orders": [
+   "Diet: normal",
+   "Monitoring: continuous ECG and SpO2, BP every hour. Target SpO2 ≥ 92%",
+   "IV access: saline lock",
+   "Apixaban · 10 mg · PO · every 12 h for 7 days, then 5 mg every 12 h",
+   "Alternative: rivaroxaban · 15 mg with food · PO · every 12 h for 21 days, then 20 mg once a day",
+   "Not in pregnancy, severe renal failure or antiphospholipid syndrome: enoxaparin · 1 mg/kg · SC · every 12 h (every 24 h if creatinine clearance < 30 ml/min) and discuss",
+   "Acetaminophen · 1 g · PO · every 8 h if pleuritic pain. No NSAIDs",
+   "Labs: blood count, creatinine, liver tests, INR, troponin. Pregnancy test if possible",
+   "Before discharge: sPESI ___ (must be 0), no right ventricular dysfunction, no bleeding risk, tablets in hand",
+   "Call me if: pulse > 110/min, systolic BP < 100 mmHg, SpO2 < 90%, syncope, any bleeding"
+  ],
+  "discharge": [
+   "Diagnosis: pulmonary embolism (blood clot in the lung), low risk. sPESI ___",
+   "What was done: CT scan and blood tests. Anticoagulant started on ___ at ___",
+   "Treatment at home: apixaban 10 mg every 12 h until ___ (7 days), then 5 mg every 12 h for at least 3 months",
+   "Never skip a dose. Do not take aspirin, ibuprofen or similar drugs unless your doctor tells you to",
+   "Come back immediately if: more shortness of breath, fainting, chest pain, vomiting or coughing blood, black stools, or a blow to the head",
+   "Tell every doctor and dentist that you take an anticoagulant. Tell us at once if you may be pregnant",
+   "Follow-up: phone call or visit in ___ days (ideally within 7) and specialist at 3 months"
+  ],
+  "card": "024"
+ },
+ {
+  "id": "h10",
+  "t": "Threatened miscarriage, stable",
+  "sp": "gine",
+  "orders": [
+   "Diet: nil by mouth until ultrasound confirms the pregnancy is in the uterus, then normal",
+   "Monitoring: BP and pulse every 30 min. Count pads",
+   "IV access: one line if bleeding is more than a period",
+   "Acetaminophen · 1 g · PO · every 8 h if pain. No NSAIDs",
+   "If intrauterine pregnancy confirmed, bleeding and a previous miscarriage: micronized progesterone · 400 mg · vaginal · every 12 h, until 16 completed weeks if a heartbeat is confirmed",
+   "Tests: transvaginal ultrasound, quantitative hCG, blood count, blood group and Rh",
+   "If Rh negative: anti-D immunoglobulin according to gestational age and local protocol. Guidelines differ before 12 weeks",
+   "Speculum examination: origin and amount of bleeding, open or closed cervix: ___",
+   "Call me if: more than 2 pads soaked per hour for 2 hours, systolic BP < 100 mmHg, pulse > 100/min, severe or one-sided pain, syncope, no pregnancy seen in the uterus"
+  ],
+  "discharge": [
+   "Diagnosis: threatened miscarriage at ___ weeks. Blood group ___ Rh ___",
+   "What was done: ultrasound showed a pregnancy inside the uterus, heartbeat: ___. hCG: ___. Anti-D given: ___",
+   "Treatment at home: acetaminophen 1 g every 8 h if pain. Progesterone: ___. Folic acid 0.4 mg once a day",
+   "Strict bed rest does not prevent miscarriage. You did nothing wrong and normal activity is safe",
+   "Come back immediately if: you soak more than 2 pads per hour for 2 hours, faint, have severe abdominal or shoulder pain, or fever",
+   "Follow-up: gynecology and repeat ultrasound in ___ days (7-14)"
+  ],
+  "card": "169"
+ },
+ {
+  "id": "h11",
+  "t": "Anaphylaxis, resolved, under observation",
+  "sp": "shock",
+  "orders": [
+   "Diet: nil by mouth for 2 h, then light. Avoid the trigger: ___",
+   "Position: lying down with legs raised. Do not stand or walk until stable",
+   "Monitoring: continuous ECG, SpO2 and BP every 15 min for 1 h, then every 30 min. Observe ≥ 6 h (≥ 12 h if severe, 2 or more doses of epinephrine, asthma or previous biphasic reaction)",
+   "IV access: one large line",
+   "If symptoms return: epinephrine 1 mg/ml · 0.5 mg (0.5 ml) · IM in the outer thigh · immediately, repeat every 5 min. Keep it at the bedside",
+   "If hypotension: sodium chloride 0.9% or balanced crystalloid · 500-1000 ml · IV · rapid, once and reassess",
+   "If itching or urticaria: cetirizine · 10 mg · PO · once a day. Never instead of epinephrine",
+   "If asthma: albuterol · 2.5-5 mg nebulized · inhaled, and prednisone · 50 mg · PO · once",
+   "Labs: tryptase as soon as possible, ideally within 2 h and no later than 4 h, if available",
+   "Call me if: hoarseness, stridor, wheeze, vomiting, dizziness, systolic BP < 90 mmHg"
+  ],
+  "discharge": [
+   "Diagnosis: anaphylaxis. Suspected trigger: ___",
+   "What was done: epinephrine ___ doses and observation for ___ hours without return of symptoms",
+   "Treatment at home: cetirizine 10 mg once a day for ___ days if itching",
+   "Epinephrine auto-injector 0.3 mg: carry 2 at all times. If you have trouble breathing, throat swelling, dizziness or repeated vomiting: inject in the outer thigh, lie down and call an ambulance",
+   "Practiced with a trainer device: ___. Never eat, take or touch ___ again until you see the specialist",
+   "Come back immediately if: any symptom returns, even if mild. It can happen within 72 hours",
+   "Follow-up: allergy specialist in ___ weeks"
+  ],
+  "card": "037"
+ },
+ {
+  "id": "h12",
+  "t": "Acute pericarditis, low risk",
+  "sp": "cardio",
+  "orders": [
+   "Diet: normal",
+   "Activity: rest. No exercise",
+   "Monitoring: continuous ECG for 4-6 h, BP every hour",
+   "IV access: saline lock",
+   "Ibuprofen · 600 mg with food · PO · every 8 h. Alternative: aspirin · 750-1000 mg · PO · every 8 h (preferred after myocardial infarction)",
+   "Colchicine · 0.5 mg every 12 h if ≥ 70 kg, 0.5 mg every 24 h if < 70 kg · PO · no loading dose. Avoid in severe renal failure and with clarithromycin",
+   "Omeprazole · 20 mg · PO · every 24 h",
+   "Tests: ECG, troponin, C-reactive protein, blood count, creatinine, chest X-ray, echocardiogram",
+   "Call me if: temperature > 38 °C, systolic BP < 100 mmHg, raised jugular pressure, dyspnea, raised troponin, effusion > 20 mm"
+  ],
+  "discharge": [
+   "Diagnosis: acute pericarditis (inflammation of the lining of the heart), low risk",
+   "What was done: ECG, blood tests and echocardiogram. Effusion: ___",
+   "Treatment at home: ibuprofen 600 mg every 8 h with food for 1-2 weeks, then lower the dose as your doctor tells you. Omeprazole 20 mg once a day",
+   "Colchicine 0.5 mg every ___ h for 3 months. It prevents relapses. Stop and call if you have severe diarrhea",
+   "No sport or intense effort until your doctor allows it, usually at least 4 weeks and with normal tests",
+   "Come back immediately if: shortness of breath, fainting, fever above 38 °C or pain that does not improve in 7 days",
+   "Follow-up: cardiology in ___ days (ideally 7) with C-reactive protein"
+  ],
+  "card": "017"
+ },
+ {
+  "id": "h13",
+  "t": "Severe hypoglycemia, recovered",
+  "sp": "endo",
+  "orders": [
+   "Diet: as soon as awake and able to swallow, 15-20 g of fast sugar, then a full meal with starch",
+   "Monitoring: capillary glucose every 15 min until > 100 mg/dL [5.6 mmol/L] twice, then every hour for 4 h. Longer if long-acting insulin",
+   "IV access: one good line. Do not remove it before discharge",
+   "If glucose < 70 mg/dL [3.9 mmol/L] and unable to swallow: glucose · 25 g (250 ml of 10% or 50 ml of 50%) · IV · over 10-15 min, repeat if needed",
+   "No IV access: glucagon · 1 mg · IM · once",
+   "Malnutrition or alcohol: thiamine · 200-300 mg · IV in 100 ml over 30 min · once, do not delay glucose",
+   "If caused by a sulfonylurea: octreotide · 50 mcg · SC · every 6-8 h, glucose 10% infusion and admit ≥ 24 h",
+   "Stop now: ___ (insulin or tablet responsible). Re-dose before restarting",
+   "Labs: creatinine, electrolytes, liver tests, blood count. Look for infection, overdose, missed meal",
+   "Call me if: glucose < 70 mg/dL [3.9 mmol/L] again, drowsiness, seizure, neurologic deficit"
+  ],
+  "discharge": [
+   "Diagnosis: severe hypoglycemia (low blood sugar). Lowest value ___ , at discharge ___",
+   "What was done: IV glucose and observation for ___ hours. Probable cause: ___",
+   "Treatment at home, new dose: insulin or tablet ___, dose ___. Stopped: ___",
+   "Measure your sugar before each meal, at bedtime and before driving for the next ___ days. Do not skip meals or drink alcohol",
+   "If below 70 mg/dL [3.9 mmol/L]: 3-4 glucose tablets or half a glass of juice, measure again in 15 minutes and repeat if still low. Then eat",
+   "Come back immediately if: it does not rise after 3 attempts, or there is confusion, fainting or seizure. Your family must not give food or drink if you are not awake",
+   "Follow-up: your diabetes doctor in ___ days (ideally within 7). Glucagon at home: ___"
+  ],
+  "card": "061"
+ },
+ {
+  "id": "h14",
+  "t": "Alcohol withdrawal, mild to moderate",
+  "sp": "toxi",
+  "orders": [
+   "Diet: normal, oral fluids. Nil by mouth if drowsy",
+   "Environment: quiet, well-lit room. Fall precautions",
+   "Monitoring: vital signs, SpO2 and CIWA-Ar every hour until < 10 twice, then every 4 h",
+   "IV access: one line",
+   "Diazepam · 10 mg · PO · every hour while CIWA-Ar ≥ 10. Reassess before each dose, hold if drowsy",
+   "Older age, cirrhosis or respiratory disease: lorazepam · 1-2 mg · PO or IV · instead of diazepam",
+   "Thiamine · 200-300 mg in 100 ml sodium chloride 0.9% · IV over 30 min · once a day. If confusion, ataxia or eye signs: 500 mg every 8 h",
+   "Magnesium sulfate · 2 g in 100 ml · IV over 1 h · if low. Replace potassium if < 3.5 mEq/L",
+   "Labs: glucose, electrolytes, magnesium, phosphate, creatinine, liver tests, blood count, INR. Head CT if trauma, focal signs or first seizure",
+   "Call me if: CIWA-Ar ≥ 19, seizure, hallucinations with confusion, temperature > 38 °C, pulse > 120/min, more than 40 mg of diazepam in 4 h"
+  ],
+  "discharge": [
+   "Diagnosis: alcohol withdrawal, mild to moderate. Last CIWA-Ar: ___. Last drink: ___",
+   "What was done: diazepam ___ mg in total, thiamine and observation for ___ h",
+   "Treatment at home: thiamine 100 mg once a day. Sedative, only if prescribed, given each day by a relative: ___",
+   "Do not drink alcohol while taking the sedative and do not drive. Together they can stop your breathing",
+   "Come back immediately if: seizure, confusion, seeing or hearing things that are not there, fever, repeated vomiting, or thoughts of harming yourself",
+   "Person who will stay with you: ___",
+   "Follow-up: addiction clinic or family doctor in ___ days (daily contact for the first 3-5 days)"
+  ],
+  "card": "139"
+ },
+ {
+  "id": "h15",
+  "t": "Renal colic, uncomplicated",
+  "sp": "renal",
+  "orders": [
+   "Diet: normal, drink to thirst. Forced fluids do not help",
+   "Monitoring: pain 0-10 at 30 min and 1 h, temperature, BP and urine output",
+   "IV access: saline lock",
+   "Ketorolac · 30 mg (15 mg if ≥ 65 years or < 50 kg) · IV over at least 15 s · once, may repeat every 6 h, maximum 90 mg per day (60 mg if ≥ 65 years or < 50 kg). Not if renal failure, active ulcer, anticoagulation or pregnancy",
+   "Acetaminophen · 1 g · IV over 15 min · every 8 h",
+   "If pain > 6 at 30 min: morphine · 0.05-0.1 mg/kg · IV over 5 min · may repeat in 15 min",
+   "Ondansetron · 4 mg · IV over 2-5 min · every 8 h if vomiting",
+   "Tests: urinalysis, creatinine, blood count, pregnancy test. Urine culture if signs of infection",
+   "Imaging: ultrasound or low-dose CT. Over 50 years: look at the aorta",
+   "Call me if: temperature ≥ 38 °C, no urine, single kidney, pain not controlled at 2 h, hypotension"
+  ],
+  "discharge": [
+   "Diagnosis: renal colic. Stone of ___ mm in ___. Creatinine ___",
+   "What was done: pain treatment, urine and blood tests, imaging: ___",
+   "Treatment at home: ibuprofen 400-600 mg every 8 h with food for ___ days (maximum 5-7). Add acetaminophen 1 g every 8 h if needed",
+   "Tamsulosin 0.4 mg once a day for up to 4 weeks, only if prescribed (stone in the lower ureter larger than 5 mm): ___. It can make you dizzy when you stand up",
+   "Strain your urine and keep the stone for analysis",
+   "Come back immediately if: fever or chills, you cannot urinate, vomiting that prevents you from taking medicines, or pain that does not go away",
+   "Follow-up: urology in ___ days (ideally 7-14) with imaging to confirm the stone has passed"
+  ],
+  "card": "069"
+ },
+ {
+  "id": "h16",
+  "t": "Uncomplicated cystitis in a woman",
+  "sp": "infecto",
+  "orders": [
+   "Diet: normal, oral fluids",
+   "Monitoring: one set of vital signs. Temperature must be < 38 °C",
+   "IV access: not needed",
+   "Examine: no flank tenderness, no vaginal discharge. Pregnancy test if possible",
+   "Nitrofurantoin (macrocrystals/monohydrate) · 100 mg · PO · every 12 h for 5 days. Not if creatinine clearance < 30-45 ml/min or suspected pyelonephritis",
+   "Alternative: fosfomycin trometamol · 3 g · PO · single dose, on an empty stomach",
+   "Ibuprofen · 400 mg · PO · every 8 h if pain, for 2-3 days",
+   "Tests: urine dipstick if in doubt. Urine culture only if pregnancy, recurrence, treatment failure or risk of resistance",
+   "Call me if: fever, vomiting, flank pain, pregnancy, urinary retention"
+  ],
+  "discharge": [
+   "Diagnosis: uncomplicated cystitis (bladder infection)",
+   "What was done: examination and ___. Culture sent: ___",
+   "Treatment at home: ___, dose ___, every ___ h for ___ days. Finish it even if you feel better",
+   "Drink normally. Nitrofurantoin is taken with food and may turn urine brown, which is harmless",
+   "Come back immediately if: fever or chills, back pain, vomiting, or you are pregnant or think you may be",
+   "Follow-up: family doctor if there is no improvement in 2-3 days or if it returns within 2 weeks. No urine test is needed if you are well"
+  ],
+  "card": "077"
+ },
+ {
+  "id": "h17",
+  "t": "Pyelonephritis, observation and early discharge",
+  "sp": "infecto",
+  "orders": [
+   "Diet: normal as tolerated",
+   "Monitoring: temperature, BP, pulse and respiratory rate every hour. NEWS2 on arrival and before discharge",
+   "IV access: one line",
+   "Ceftriaxone · 1-2 g in 100 ml sodium chloride 0.9% · IV over 30 min · single dose now, then every 24 h if admitted",
+   "Balanced crystalloid · 1000 ml · IV · over 2 h if vomiting or dehydrated",
+   "Acetaminophen · 1 g · PO or IV · every 8 h",
+   "Ondansetron · 4 mg · IV over 2-5 min · every 8 h if vomiting",
+   "Tests: urinalysis, urine culture before the antibiotic, blood count, creatinine, electrolytes, pregnancy test. Lactate and blood cultures if sepsis suspected",
+   "Ultrasound today if: colic, stones, renal failure, single kidney, man, or no improvement in 48-72 h",
+   "Call me if: systolic BP < 100 mmHg, lactate > 2 mmol/L, pregnancy, obstruction, unable to take oral treatment"
+  ],
+  "discharge": [
+   "Diagnosis: pyelonephritis (kidney infection), without obstruction",
+   "What was done: urine culture sent on ___, ceftriaxone ___ g IV. Culture result will be checked by: ___",
+   "Treatment at home (choose by local resistance): ciprofloxacin 500 mg every 12 h for 7 days, or ___ every ___ h for ___ days",
+   "Acetaminophen 1 g every 8 h if fever or pain. Fever may last 48-72 hours",
+   "Come back immediately if: fever after 3 days of antibiotic, vomiting that prevents you from taking it, fainting, confusion or little urine",
+   "If you take ciprofloxacin and feel tendon pain, stop it and call us",
+   "Follow-up: family doctor in ___ days (ideally 2-3) with the culture result"
+  ],
+  "card": "078"
+ },
+ {
+  "id": "h18",
+  "t": "Cellulitis, non-purulent",
+  "sp": "infecto",
+  "orders": [
+   "Diet: normal",
+   "Position: affected limb raised. Mark the edge of the redness with a pen, with date and time",
+   "Monitoring: temperature, pulse and BP every 4 h. Pain compared with the appearance of the skin",
+   "IV access: only if systemic signs or oral treatment not possible",
+   "Mild: cephalexin · 500 mg · PO · every 6 h for 5 days",
+   "With systemic signs: cefazolin · 1-2 g · IV over 5 min or in 50 ml over 30 min · every 8 h",
+   "Severe penicillin allergy: clindamycin · 300-450 mg PO every 6-8 h, or 600 mg IV every 8 h",
+   "Pus, abscess or MRSA risk: drain, and add trimethoprim-sulfamethoxazole · 160/800 mg · PO · every 12 h",
+   "Acetaminophen · 1 g · PO · every 8 h. Tests only if systemic signs: blood count, creatinine, sodium, C-reactive protein, glucose",
+   "Call me if: pain out of proportion, bullae, purple skin, crepitus, hypotension, confusion, spread beyond the mark in hours"
+  ],
+  "discharge": [
+   "Diagnosis: cellulitis (skin infection) of ___",
+   "What was done: examination, edge marked on ___ at ___, first antibiotic dose given",
+   "Treatment at home: cephalexin 500 mg every 6 h for 5 days, or ___. It may be extended if not improved",
+   "Keep the limb raised. Redness may grow a little during the first 24-48 hours",
+   "Come back immediately if: very strong pain, blisters, black or purple skin, fever with chills, or redness that clearly passes the mark after 48 hours",
+   "Follow-up: check in ___ days (ideally 48-72 h). Treat cracks between the toes and dry skin to avoid another episode"
+  ],
+  "card": "079"
+ },
+ {
+  "id": "h19",
+  "t": "Acute gastroenteritis with mild dehydration",
+  "sp": "gastro",
+  "orders": [
+   "Diet: oral rehydration solution in small sips, 200-400 ml after each loose stool. Light food as soon as tolerated",
+   "Monitoring: BP lying and standing, pulse, urine output. Stool count",
+   "IV access: only if oral route fails or moderate to severe dehydration",
+   "If needed: balanced crystalloid (Ringer's lactate) · 1000 ml · IV · over 1-2 h, then reassess. Slower in heart or renal failure",
+   "Ondansetron · 4-8 mg · PO or IV over 2-5 min · every 8 h if vomiting. Not with long QT",
+   "Loperamide · 4 mg, then 2 mg after each loose stool, maximum 16 mg per day · PO · only without fever or blood",
+   "Antibiotic only if dysentery with fever, sepsis or severe traveler's diarrhea: azithromycin · 1 g single dose or 500 mg every 24 h for 3 days · PO",
+   "Labs only if severe, older or immunosuppressed: creatinine, electrolytes, glucose, blood count. Stool test if blood, fever, recent antibiotics or > 7 days",
+   "Hold while dehydrated: ACE inhibitor, diuretic, metformin, SGLT2 inhibitor, NSAIDs",
+   "Call me if: constant abdominal pain, blood in stool, systolic BP < 100 mmHg, confusion, no urine in 6 h"
+  ],
+  "discharge": [
+   "Diagnosis: acute gastroenteritis, mild dehydration",
+   "What was done: rehydration with ___ and treatment for vomiting. You tolerated oral fluids before discharge",
+   "Treatment at home: oral rehydration solution after each loose stool. Eat what you tolerate, avoid alcohol. ___ every ___ h if vomiting",
+   "Medicines to pause until you eat and drink normally: ___",
+   "Wash hands with soap. Do not prepare food for others until 48 hours after the last episode",
+   "Come back immediately if: blood in stools or vomit, constant abdominal pain, fever over 38.5 °C for more than 2 days, fainting, or no urine in 8 hours",
+   "Follow-up: family doctor in ___ days if diarrhea lasts more than 7 days"
+  ],
+  "card": "092"
+ },
+ {
+  "id": "h20",
+  "t": "Upper GI bleeding, non-variceal, admitted",
+  "sp": "gastro",
+  "orders": [
+   "Diet: nil by mouth until endoscopy",
+   "Monitoring: continuous ECG and SpO2, BP and pulse every 15 min until stable, then hourly. Urine output",
+   "IV access: two large lines (16-18 G). Balanced crystalloid in 250-500 ml boluses if hypotensive",
+   "Pantoprazole · 80 mg · IV over 5 min · once, then 40 mg every 12 h",
+   "Erythromycin · 250 mg in 100 ml sodium chloride 0.9% · IV over 30 min · once, 30-90 min before endoscopy. Check QT",
+   "Red cells if hemoglobin < 7 g/dL (< 8 g/dL with cardiovascular disease). Do not wait if massive bleeding",
+   "Hold: NSAIDs, anticoagulant. Aspirin for secondary prevention: do not stop, or restart early after endoscopy. Do not stop dual antiplatelet therapy with a recent stent without cardiology",
+   "Labs: blood count, type and crossmatch, INR, urea, creatinine, electrolytes, liver tests. Hemoglobin every 6 h. Glasgow-Blatchford: ___",
+   "Endoscopy within 24 h of arrival, after resuscitation. Time requested: ___",
+   "Call me if: fresh hematemesis, systolic BP < 100 mmHg, pulse > 110/min, hemoglobin falls ≥ 2 g/dL, drowsiness"
+  ],
+  "discharge": [
+   "Diagnosis: upper gastrointestinal bleeding. Endoscopy: ___. Hemoglobin at discharge ___ g/dL",
+   "What was done: endoscopy on ___, treatment ___, transfusion of ___ units. Helicobacter pylori: ___",
+   "Treatment at home: ___ (stomach protector) ___ mg every ___ h for ___ weeks",
+   "Aspirin or anticoagulant: restart ___ on ___. Never take ibuprofen, diclofenac or naproxen",
+   "Come back immediately if: you vomit blood or something like coffee grounds, pass black or bloody stools, faint, or have chest pain",
+   "Avoid alcohol and tobacco",
+   "Follow-up: gastroenterology in ___ days with blood count, and to collect the biopsy result"
+  ],
+  "card": "088"
+ },
+ {
+  "id": "h21",
+  "t": "Mild acute pancreatitis",
+  "sp": "gastro",
+  "orders": [
+   "Diet: oral low-fat diet as soon as tolerated, within 24 h. Nil by mouth only if vomiting",
+   "Monitoring: BP, pulse, SpO2 and urine output every 4 h. Target urine > 0.5 ml/kg/h. SIRS every 12 h",
+   "IV access: one large line",
+   "Ringer's lactate · 10 ml/kg bolus over 2 h only if hypovolemic, then 1.5 ml/kg/h · IV · reassess at 12, 24 and 48 h and stop when drinking",
+   "Acetaminophen · 1 g · IV over 15 min · every 8 h",
+   "Morphine · 0.05-0.1 mg/kg · IV over 5 min · every 4 h if pain > 4",
+   "Ondansetron · 4 mg · IV over 2-5 min · every 8 h if nausea",
+   "No prophylactic antibiotics. Enoxaparin · 40 mg · SC · every 24 h if reduced mobility",
+   "Tests: lipase, liver tests, calcium, triglycerides, creatinine, urea, hematocrit, glucose, abdominal ultrasound. Urea and hematocrit every 12-24 h. CT only if in doubt or worse after 48-72 h",
+   "Call me if: SpO2 < 92%, urine < 0.5 ml/kg/h, systolic BP < 100 mmHg, fever with jaundice, confusion"
+  ],
+  "discharge": [
+   "Diagnosis: mild acute pancreatitis. Cause: ___",
+   "What was done: fluids, pain treatment and ultrasound: ___. You are eating without pain",
+   "Treatment at home: acetaminophen 1 g every 8 h if pain. Low-fat meals. No alcohol at all",
+   "If caused by gallstones: gallbladder surgery during this admission or on ___. Do not delay it",
+   "Come back immediately if: strong abdominal pain, repeated vomiting, fever, yellow skin or shortness of breath",
+   "Follow-up: surgery or gastroenterology in ___ days (ideally 7-14)"
+  ],
+  "card": "091"
+ },
+ {
+  "id": "h22",
+  "t": "Acute diverticulitis, uncomplicated",
+  "sp": "cirugia",
+  "orders": [
+   "Diet: clear liquids, advance as pain improves",
+   "Monitoring: temperature, pulse, BP and abdominal examination every 4 h",
+   "IV access: saline lock",
+   "Acetaminophen · 1 g · PO or IV · every 8 h. Avoid NSAIDs and, if possible, opioids",
+   "Balanced crystalloid · 1000 ml · IV · over 4 h if not drinking",
+   "No routine antibiotic if healthy and CT shows no complication",
+   "Antibiotic if immunosuppression, frailty, systemic signs, C-reactive protein > 140 mg/L, white cells > 15,000/mm³ or long inflamed segment: amoxicillin-clavulanate · 875/125 mg · PO · every 8-12 h for 4-7 days",
+   "Penicillin allergy: ciprofloxacin · 500 mg every 12 h, with metronidazole · 500 mg every 8 h · PO",
+   "Tests: contrast CT, blood count, C-reactive protein, creatinine, urinalysis, pregnancy test if possible",
+   "Call me if: rigid abdomen, temperature > 38.5 °C, vomiting, systolic BP < 100 mmHg, abscess or free air on CT"
+  ],
+  "discharge": [
+   "Diagnosis: acute uncomplicated diverticulitis, confirmed by CT",
+   "What was done: CT, blood tests and pain treatment. C-reactive protein: ___",
+   "Treatment at home: acetaminophen 1 g every 8 h. Antibiotic: ___ until ___, or not needed: ___",
+   "Liquids or light food for 2-3 days, then normal. Later, more fiber. Avoid ibuprofen and similar drugs",
+   "Come back immediately if: pain gets worse or spreads to the whole abdomen, fever over 38 °C, vomiting, no gas or stools, or bleeding",
+   "Follow-up: check in ___ days (ideally 2-3). Colonoscopy in 6-8 weeks if you have not had a recent one"
+  ],
+  "card": "166"
+ },
+ {
+  "id": "h23",
+  "t": "Transient ischemic attack, high risk",
+  "sp": "neuro",
+  "orders": [
+   "Diet: nil by mouth until swallowing is checked, then normal",
+   "Monitoring: continuous ECG ≥ 24 h, BP and neurologic check every hour for 4 h, then every 4 h",
+   "IV access: saline lock",
+   "First: head CT or MRI without hemorrhage. No antiplatelet before",
+   "Aspirin · 300 mg · PO · once, then 75-100 mg every 24 h",
+   "Clopidogrel · 300 mg · PO · once, then 75 mg every 24 h for 21 days. If ABCD2 ≥ 4, within 24 h and no cardioembolic cause",
+   "If atrial fibrillation: anticoagulant instead of dual antiplatelet therapy. Decide timing with neurology",
+   "Atorvastatin · 80 mg · PO · every 24 h",
+   "Tests: CT or MR angiography of neck and brain today, ECG, glucose, blood count, creatinine, INR, lipids, HbA1c, echocardiogram",
+   "Call me if: any new deficit even if brief (activate stroke code), BP > 220/120 mmHg, glucose < 70 mg/dL [3.9 mmol/L]"
+  ],
+  "discharge": [
+   "Diagnosis: transient ischemic attack (warning of a stroke). ABCD2 ___",
+   "What was done: brain image ___, neck arteries ___, ECG ___",
+   "Treatment at home: aspirin ___ mg once a day, plus clopidogrel 75 mg once a day until ___ (21 days), then only ___",
+   "Atorvastatin ___ mg once a day. Blood pressure medicine: ___. Do not stop any of them on your own. Do not smoke",
+   "Come back immediately and call an ambulance if: crooked face, weak arm or leg, trouble speaking, loss of vision or loss of balance, even if it goes away",
+   "Do not drive until the specialist allows it. Follow local rules",
+   "Follow-up: neurology or stroke clinic in ___ days (ideally within 7)"
+  ],
+  "card": "103"
+ },
+ {
+  "id": "h24",
+  "t": "Migraine attack",
+  "sp": "neuro",
+  "orders": [
+   "Diet: normal as tolerated",
+   "Environment: quiet, dark room",
+   "Monitoring: pain 0-10 at 30 min, 1 h and 2 h. BP once",
+   "IV access: one line. Sodium chloride 0.9% · 500 ml · IV over 1 h if vomiting",
+   "Metoclopramide · 10 mg in 50-100 ml sodium chloride 0.9% · IV over 15 min · once, may repeat after 6 h, maximum 30 mg per day",
+   "Ketorolac · 30 mg (15 mg if ≥ 65 years or < 50 kg) · IV over at least 15 s · once. Not in pregnancy, ulcer or renal failure",
+   "If no triptan or ergot in 24 h and no vascular disease or uncontrolled hypertension: sumatriptan · 6 mg · SC · once",
+   "To prevent recurrence: dexamethasone · 10 mg · IV over 5 min · once. No opioids",
+   "If restlessness or dystonia: stop metoclopramide and give diphenhydramine · 25-50 mg · IV over 2-5 min",
+   "Call me if: sudden onset, fever, neck stiffness, deficit, pregnancy or postpartum, age > 50 with new headache, no relief at 2 h"
+  ],
+  "discharge": [
+   "Diagnosis: migraine attack, without warning signs. Pain at arrival ___ /10, at discharge ___ /10",
+   "What was done: examination and IV treatment with ___",
+   "Treatment for the next attack, at the first sign: ibuprofen 400-600 mg or naproxen 500 mg. If prescribed: ___ mg of ___, may repeat after 2 h, maximum ___ per day",
+   "Do not use pain relievers more than 10 days a month: they cause more headaches",
+   "Do not drive today if you received drugs that make you sleepy",
+   "Come back immediately if: the worst headache of your life or sudden onset, fever, confusion, weakness, double vision, fainting or a seizure",
+   "Follow-up: family doctor or neurology in ___ days. Bring a headache diary"
+  ],
+  "card": "108"
+ },
+ {
+  "id": "h25",
+  "t": "First seizure, recovered",
+  "sp": "neuro",
+  "orders": [
+   "Diet: nil by mouth until fully awake, then normal",
+   "Safety: bed rails up, recovery position if drowsy, suction and oxygen ready",
+   "Monitoring: SpO2, GCS and vital signs every 15 min for 1 h, then hourly. Observe ≥ 4-6 h",
+   "IV access: one line",
+   "If a new seizure lasts > 5 min: lorazepam · 4 mg · IV over 2 min · may repeat once after 5 min. No IV: midazolam · 10 mg · IM · once (5 mg if ≤ 40 kg)",
+   "No long-term antiseizure drug after a first seizure if recovered with normal imaging. Decide with neurology if there is a brain lesion",
+   "Labs: capillary glucose now, sodium, calcium, magnesium, creatinine, blood count, pregnancy test. Toxicology if suspected",
+   "Tests: ECG (long QT, block), head CT in the ED, EEG within ___ days",
+   "Lumbar puncture if fever, meningism or immunosuppression, after CT",
+   "Call me if: new seizure, GCS not back to baseline in 60 min, deficit, fever, severe headache"
+  ],
+  "discharge": [
+   "Diagnosis: first epileptic seizure, recovered. Probable trigger: ___",
+   "What was done: blood tests, ECG and brain image: ___",
+   "Treatment at home: no antiseizure medicine for now, or ___ mg of ___ every ___ h",
+   "Do not drive, swim or bathe alone, climb heights or use machines until the neurologist allows it. Sleep well and avoid alcohol",
+   "If it happens again, your family should: lay you on your side, put nothing in your mouth, time it, and call an ambulance if it lasts more than 5 minutes",
+   "Come back immediately if: another seizure, severe headache, fever, confusion or weakness",
+   "Follow-up: neurology in ___ days (ideally within 14) with EEG and MRI"
+  ],
+  "card": "107"
+ },
+ {
+  "id": "h26",
+  "t": "Acute peripheral vertigo",
+  "sp": "neuro",
+  "orders": [
+   "Diet: light as tolerated",
+   "Fall precautions. Eyes fixed on one point",
+   "Monitoring: vital signs every hour. Neurologic examination, gait and nystagmus on arrival and before discharge",
+   "IV access: only if vomiting",
+   "Positional vertigo with positive Dix-Hallpike test: Epley maneuver now, repeat if needed. No sedating drugs",
+   "Continuous vertigo with vomiting: dimenhydrinate · 50 mg · PO or IM · every 6-8 h, maximum 3 days",
+   "Ondansetron · 4 mg · PO or IV over 2-5 min · every 8 h if vomiting",
+   "Vestibular neuritis within 72 h: discuss prednisone · 50 mg · PO · every 24 h for 5 days, then taper. Benefit uncertain",
+   "Tests: capillary glucose, ECG. MRI if any central sign. A normal CT does not exclude cerebellar stroke",
+   "Call me if: cannot stand without help, vertical or direction-changing nystagmus, normal head impulse test in continuous vertigo, headache, diplopia, dysarthria, new deafness"
+  ],
+  "discharge": [
+   "Diagnosis: peripheral vertigo: positional, neuritis or ___",
+   "What was done: neurologic examination without signs of stroke, maneuver performed: ___. You can walk before discharge",
+   "Treatment at home: ___ mg of ___ every ___ h, for no more than 3 days. Longer use delays recovery",
+   "Move your head and walk as soon as you can: it speeds recovery. Get up slowly. Do not drive or climb while you are dizzy",
+   "Come back immediately if: strong headache, double vision, trouble speaking or swallowing, weakness, numbness, you cannot walk, or sudden loss of hearing",
+   "Follow-up: family doctor or ear, nose and throat specialist in ___ days (ideally within 7)"
+  ],
+  "card": "110"
+ },
+ {
+  "id": "h27",
+  "t": "Minor head injury, low risk",
+  "sp": "trauma",
+  "orders": [
+   "Diet: nil by mouth until imaging is decided, then light",
+   "Monitoring: GCS, pupils and vital signs every 30 min for 2 h, then every hour for 4 h",
+   "IV access: only if vomiting or CT with other injuries",
+   "Canadian CT head rule: ___ criteria. On anticoagulant or antiplatelet: ___",
+   "Acetaminophen · 1 g · PO · every 8 h. No NSAIDs or sedatives in the first 24-48 h",
+   "Ondansetron · 4 mg · PO or IV · once if nausea. Repeated vomiting → CT",
+   "Wound: wash, close, tetanus vaccine · 0.5 ml · IM · if due",
+   "Assess the neck: Canadian C-spine rule before removing the collar",
+   "Tests: capillary glucose. INR if taking warfarin",
+   "Call me if: GCS falls ≥ 1 point, vomiting ≥ 2 times, severe headache, seizure, unequal pupils, deficit"
+  ],
+  "discharge": [
+   "Diagnosis: minor head injury. GCS 15 at discharge. CT: ___",
+   "What was done: observation for ___ h and neurologic examination: normal",
+   "Treatment at home: acetaminophen 1 g every 8 h if headache. No ibuprofen, aspirin for pain, alcohol or sleeping pills for 48 hours. If you take daily aspirin or an anticoagulant, ask us before you leave",
+   "An adult must stay with you for 24 hours: ___. You may sleep",
+   "Rest for 24-48 hours, then return to activity step by step. No contact sport until a doctor allows it. Mild headache or tiredness may last days",
+   "Come back immediately if: headache gets worse, vomiting, unusual sleepiness, confusion, seizure, weakness, unequal pupils, or clear fluid from nose or ear",
+   "Follow-up: family doctor in ___ days"
+  ],
+  "card": "143"
+ },
+ {
+  "id": "h28",
+  "t": "Dog, cat or human bite, no deep injury",
+  "sp": "trauma",
+  "orders": [
+   "Diet: normal",
+   "Monitoring: one set of vital signs. Pulses, sensation and tendons beyond the wound",
+   "IV access: not needed if oral treatment",
+   "Wash with soap and water for 15 min, then irrigate with ≥ 250-500 ml of sodium chloride 0.9% under local anesthesia",
+   "Do not suture hand, puncture, cat, human or > 12 h wounds. Face: loose closure after washing",
+   "Amoxicillin-clavulanate · 875/125 mg · PO · every 12 h for 3-5 days. For hand, face, cat, human, puncture or immunosuppression",
+   "Penicillin allergy: doxycycline · 100 mg every 12 h, with metronidazole · 500 mg every 8 h · PO. Not in pregnancy",
+   "Tetanus vaccine · 0.5 ml · IM · if last dose > 5 years ago. Unknown or < 3 doses: add tetanus immunoglobulin · 250 IU · IM at another site",
+   "Rabies: assess animal and area. If indicated, vaccine today and immunoglobulin 20 IU/kg (human) or 40 IU/kg (equine) into and around the wound. Human bite: assess hepatitis B and HIV",
+   "X-ray if hand, joint, crush or possible tooth. Call me if: joint, tendon or bone involved, clenched-fist injury, infection signs"
+  ],
+  "discharge": [
+   "Diagnosis: bite by ___ on ___. Date and time: ___",
+   "What was done: washing, closure: ___, tetanus vaccine: ___, rabies vaccine: ___",
+   "Treatment at home: amoxicillin-clavulanate 875/125 mg every 12 h with food for ___ days, or ___",
+   "Keep it clean, dry and raised. Change the dressing every day. Acetaminophen 1 g every 8 h if pain",
+   "Animal observed for 10 days (dog or cat): ___. If it gets sick, dies or disappears, come back the same day. Next rabies doses: ___",
+   "Come back immediately if: more redness, swelling, pus, fever, red lines, or you cannot move your fingers",
+   "Follow-up: wound check in ___ days (24-48 h)"
+  ],
+  "card": "155"
+ },
+ {
+  "id": "h29",
+  "t": "Pelvic inflammatory disease, outpatient",
+  "sp": "gine",
+  "orders": [
+   "Diet: normal",
+   "Monitoring: temperature, BP and pulse every hour while in the ED",
+   "IV access: only if vomiting or fever",
+   "Pregnancy test before treatment: ___",
+   "Ceftriaxone · 500 mg (1 g if ≥ 150 kg) · IM · single dose",
+   "Doxycycline · 100 mg · PO · every 12 h for 14 days",
+   "Metronidazole · 500 mg · PO · every 12 h for 14 days",
+   "Ibuprofen · 600 mg with food · PO · every 8 h. Ondansetron · 4 mg · PO · every 8 h if nausea",
+   "Tests: chlamydia and gonorrhea nucleic acid test, HIV, syphilis, hepatitis B, blood count, C-reactive protein, urinalysis, pelvic ultrasound if mass, severe pain or doubt",
+   "Call me if: positive pregnancy test, temperature > 38.5 °C, vomiting, rigid abdomen, adnexal mass. Those patients are admitted"
+  ],
+  "discharge": [
+   "Diagnosis: pelvic inflammatory disease, mild to moderate",
+   "What was done: examination, tests sent on ___, ceftriaxone ___ mg IM",
+   "Treatment at home: doxycycline 100 mg every 12 h and metronidazole 500 mg every 12 h, both for 14 days, with food and a full glass of water. Avoid strong sun",
+   "No sex until you and your partner have finished treatment. Partners from the last 60 days need treatment too",
+   "If you have an intrauterine device it can stay in place if you improve in 48-72 hours",
+   "Come back immediately if: more pain, fever, vomiting that prevents you from taking the tablets, fainting or a late period",
+   "Follow-up: check in ___ days (must be within 72 h). Repeat chlamydia and gonorrhea test in 3 months"
+  ],
+  "card": "178"
+ },
+ {
+  "id": "h30",
+  "t": "Shoulder dislocation, reduced",
+  "sp": "trauma",
+  "orders": [
+   "Diet: nil by mouth until reduction, then normal",
+   "Position: arm supported in the most comfortable position",
+   "Before and after reduction: radial pulse, hand movement, sensation over the deltoid (axillary nerve): ___",
+   "Monitoring: continuous ECG, SpO2, capnography if available and BP every 5 min during sedation, then every 15 min until fully awake",
+   "IV access: one line. Oxygen and airway equipment at the bedside",
+   "Lidocaine 1% · 20 ml (200 mg, maximum 4.5 mg/kg) · intra-articular · once, wait 15 min. First option without sedation",
+   "If sedation is needed: propofol · 0.5-1 mg/kg · IV over 1-3 min · then 0.25-0.5 mg/kg every 3-5 min. Reduce by half in older patients. Second clinician for the airway",
+   "Acetaminophen · 1 g · PO or IV · every 8 h",
+   "X-ray in 2 planes before (except typical recurrence without trauma) and always after reduction",
+   "Call me if: absent pulse, new numbness or weakness, fracture of the humeral neck, failed reduction after 2 attempts, SpO2 < 92%"
+  ],
+  "discharge": [
+   "Diagnosis: ___ shoulder dislocation, ___ side, episode number ___",
+   "What was done: reduction on ___ at ___, X-ray after reduction: ___. Pulse and sensation: ___",
+   "Treatment at home: sling for ___ weeks (usually 1-3). Acetaminophen 1 g every 8 h, plus ibuprofen 400 mg every 8 h with food for up to 5 days if you can take it",
+   "Move fingers, wrist and elbow several times a day from today. Do not lift the arm to the side or turn it outward until reviewed",
+   "Do not drive with the sling, nor for 24 hours after sedation",
+   "Come back immediately if: it comes out again, the hand is cold, pale or numb, you cannot move your fingers, or pain gets much worse",
+   "Follow-up: orthopedics in ___ days (ideally within 7) to start rehabilitation"
+  ],
+  "card": "153"
+ }
+]

@@ -1,0 +1,301 @@
+2174	INR > 1,5 (grad III)
+2175	Trombocytter < 100.000/mm³ (grad III)
+2176	Leukocytter > 18.000/mm³ (grad II)
+2177	Palpabel, øm udfyldning i øvre højre kvadrant (grad II)
+2178	Symptomer i > 72 timer (grad II)
+2179	Udtalt lokal inflammation: gangræn, absces, galdeperitonitis, emfysematøs (grad II)
+2180	Grad I: let
+2181	Antibiotika og tidlig laparoskopisk kolecystektomi.
+2182	Grad II: moderat
+2183	Antibiotika og tidlig kolecystektomi på erfarent center. Drænage, hvis kirurgi ikke er mulig.
+2184	Grad III: svær
+2185	Organstøtte, intensiv, bredspektret antibiotika. Akut drænage eller kirurgi afhængigt af patientens tilstand.
+2186	Pointene er kun en kode: enhver organdysfunktion = grad III, ethvert lokalt kriterium uden organdysfunktion = grad II.
+2187	MASCC
+2188	Febril neutropeni: lav eller høj risiko
+2189	Symptombyrde
+2190	Svære symptomer eller moribund
+2191	Moderate symptomer
+2192	Ingen eller lette symptomer
+2193	Systolisk BT over 90 mmHg
+2194	Ingen KOL
+2195	Solid tumor, eller hæmatologisk cancer uden tidligere svampeinfektion
+2196	Ingen dehydrering med behov for i.v. væske
+2197	Var ambulant, da feberen begyndte
+2198	Alder < 60 år
+2199	Indlæg. I.v. betalaktam med Pseudomonas-dækning inden for 60 min: vent ikke på svar.
+2200	Første dosis i akutmodtagelsen, observér ≥ 4 timer. Kun ambulant p.o. behandling, hvis patienten er stabil, har støtte, hurtig adgang til hospital og aftale med onkologerne.
+2201	Her er Ja det gode svar. Scoren erstatter ikke skøn: forventet neutropeni > 7 dage, akut leukæmi, pneumoni eller organdysfunktion er høj risiko uanset total.
+2202	Burch-Wartofsky-score
+2203	Sandsynlighed for tyreotoksisk krise
+2204	< 37,2 °C
+2205	37,2-37,7 °C
+2206	37,8-38,2 °C
+2207	38,3-38,8 °C
+2208	38,9-39,4 °C
+2209	39,5-39,9 °C
+2210	≥ 40 °C
+2211	Centralnervesystemet
+2212	Let: agitation
+2213	Moderat: delirium, psykose, ekstrem sløvhed
+2214	Svær: kramper eller koma
+2215	Mave-tarm og lever
+2216	Diarré, kvalme, opkastning eller mavesmerter
+2217	Uforklaret ikterus
+2218	Hjertefrekvens pr. min
+2219	Let: ankelødemer
+2220	Moderat: bibasal krepitation
+2221	Svær: lungeødem
+2222	Atrieflimren
+2223	Udløsende årsag fundet
+2224	Krise usandsynlig
+2225	Led efter anden årsag. Behandl stadig symptomatisk tyreotoksikose.
+2226	Truende krise
+2227	Indlæg og monitorér. Start behandling ved høj klinisk mistanke.
+2228	Stærkt tydende på krise
+2229	Behandl nu uden at vente på hormonsvar: betablokker, thionamid, jod ≥ 1 time senere, hydrocortison. Intensiv.
+2230	Sensitiv, men ikke specifik: sepsis scorer også højt.
+2231	KDIGO-stadie af akut nyreskade
+2232	Sværhedsgrad af akut nyreskade
+2233	Vælg det værste: kreatinin eller diurese
+2234	Intet kriterium opfyldt
+2235	Kreatinin 1,5-1,9 gange habituel værdi, eller stigning ≥ 0,3 mg/dl [26,5 mikromol/l] på 48 timer, eller diurese < 0,5 ml/kg/h i 6-12 timer
+2236	Kreatinin 2,0-2,9 gange habituel værdi, eller diurese < 0,5 ml/kg/h i ≥ 12 timer
+2237	Kreatinin ≥ 3 gange habituel værdi eller ≥ 4,0 mg/dl [353,6 mikromol/l], eller dialyse, eller diurese < 0,3 ml/kg/h i ≥ 24 timer, eller anuri ≥ 12 timer
+2238	Ingen akut nyreskade
+2239	Gentag kreatinin efter 24-48 timer ved eksposition eller oliguri.
+2240	Stadie 1
+2241	Find årsagen, korrigér volumen, seponér nefrotoksiske lægemidler, gentag kreatinin efter 24 timer.
+2242	Stadie 2
+2243	Samme plus indlæggelse, ultralyd, timediurese, justér lægemiddeldoser.
+2244	Stadie 3
+2245	Nefrolog nu. Tjek kriterier for akut dialyse: kalium, acidose, overhydrering, uræmi.
+2246	Stigningen på 1,5 gange skal være kendt eller formodet opstået inden for de seneste 7 dage. Ved kreatinin ≥ 4,0 mg/dl skal kriteriet for akut stigning også være opfyldt.
+2247	Brystsmerter, lav risiko
+2248	Kost: fastende til anden troponin, derefter let kost
+2249	Monitorering: kontinuerligt EKG, BT og SpO2. Gentag 12-aflednings-EKG efter 1 time, 3 timer og ved nye smerter
+2250	I.v.-adgang: PVK med prop
+2251	Acetylsalicylsyre · 300 mg tygget · p.o. · enkeltdosis, medmindre allergi eller aktiv blødning
+2252	Paracetamol · 1 g · p.o. · hver 8. time ved brystvægssmerter
+2253	Blodprøver: højsensitiv troponin til tiden 0 og 1-3 timer, hæmatologi, kreatinin, elektrolytter, glukose
+2254	Billeddiagnostik: røntgen af thorax
+2255	HEART-score efter endt observation: ___ point
+2256	Tilkald mig ved: nye smerter, ST-ændring, positiv troponin, systolisk BT < 100 eller > 180 mmHg, puls < 50 eller > 110/min
+2257	Diagnose: brystsmerter, lav risiko for akut koronart syndrom. HEART-score ___
+2258	Det er gjort: ___ EKG'er og ___ troponiner, ingen tegn på blodprop i hjertet. Røntgen af brystkassen: ___
+2259	Behandling derhjemme: paracetamol 1 g hver 8. time ved smerter, i ___ dage. Fortsæt med din vanlige medicin
+2260	Lad være med at ryge. Undgå hård fysisk aktivitet indtil kontrolbesøget
+2261	Kom tilbage med det samme, hvis: smerterne vender tilbage og varer mere end 10 minutter, breder sig til arm, kæbe eller ryg, eller følges af svedeture, åndenød eller besvimelse
+2262	Kontrol: egen læge eller kardiolog om ___ dage (helst inden for 14). Tag brevet og dine EKG'er med
+2263	AFLI med hurtig ventrikelfrekvens, stabil
+2264	Kost: let kost, hvis DC-konvertering ikke er planlagt, ellers fastende
+2265	Monitorering: kontinuerligt EKG, BT hver 15. min i 1 time, derefter hver time. Mål for hvilefrekvens < 110/min
+2266	I.v.-adgang: ét PVK
+2267	Metoprolol · 5 mg · langsomt i.v. over 2 min · kan gentages hver 5. min, højst 15 mg. Ikke ved akut hjerteinsufficiens, aktiv astma eller præexcitation
+2268	Hvis betablokker er kontraindiceret og EF > 40 %: diltiazem · 0,25 mg/kg · i.v. over 2 min · én gang, anden dosis 0,35 mg/kg efter 15 min. Aldrig ved præexcitation eller sammen med i.v. betablokker
+2269	Derefter, hvis betablokker ikke er kontraindiceret: metoprololtartrat · 25-50 mg · p.o. · hver 12. time
+2270	Apixaban · 5 mg · p.o. · hver 12. time, hvis risikoen for apopleksi tilsiger det. 2,5 mg ved to af: alder ≥ 80, vægt ≤ 60 kg, kreatinin ≥ 1,5 mg/dl [133 mikromol/l]. Ikke ved mekanisk klap eller moderat til svær mitralstenose: warfarin
+2271	Blodprøver: kalium, magnesium, kreatinin, hæmatologi, thyroideatal, INR. Troponin ved brystsmerter eller iskæmi på EKG
+2272	Tilkald mig ved: systolisk BT < 100 mmHg, brystsmerter, dyspnø, frekvens > 130 eller < 50/min, bredt QRS
+2273	Diagnose: atrieflimren med hurtig puls. Begyndt: ___. CHA2DS2-VASc ___
+2274	Det er gjort: EKG, blodprøver og medicin til at sænke pulsen. Puls ved udskrivelsen: ___ pr. minut
+2275	Behandling derhjemme: metoprolol ___ mg hver 12. time
+2276	Blodfortyndende medicin: ___, dosis ___, hver ___ time. Spring ikke doser over, og stop ikke på egen hånd. Undgå ibuprofen og lignende medicin
+2277	Kom tilbage med det samme, hvis: du får lammelse i ansigt, arm eller ben, talebesvær, brystsmerter, besvimelse, åndenød, sort afføring eller en blødning, der ikke stopper
+2278	Kontrol: kardiolog om ___ dage (helst 7-10) med ekkokardiografi
+2279	Kost: saltfattig
+2280	Aktivitet: roligt rum, siddende, i 30 min. Gentag derefter BT på begge arme med korrekt manchetstørrelse
+2281	Monitorering: BT hver 30. min, 3 gange. Kontinuerlig monitorering ikke nødvendig
+2282	I.v.-adgang: ikke nødvendig
+2283	Først: behandl smerter, angst, urinretention eller abstinenser
+2284	Hvis vanlig medicin er glemt: giv den vanlige dosis nu, p.o.
+2285	Hvis ubehandlet og usikker opfølgning: amlodipin · 5 mg · p.o. · én gang dagligt. Brug ikke hurtigtvirkende i.v. midler eller sublingual nifedipin
+2286	Undersøgelser: EKG, kreatinin, kalium, urinstix, hvis ikke taget for nylig. Graviditetstest, hvis graviditet er mulig
+2287	Tilkald mig ved: hovedpine med konfusion, synstab, brystsmerter, dyspnø, neurologiske udfald
+2288	Diagnose: forhøjet blodtryk uden organskade. Første BT ___ / ___, ved udskrivelsen ___ / ___
+2289	Det er gjort: undersøgelse, EKG og ___. Der er ikke fundet skade på hjerne, hjerte eller nyrer
+2290	Behandling derhjemme: ___ mg ___ én gang dagligt på samme tidspunkt hver dag. Stop ikke, fordi du har det godt
+2291	Mål dit blodtryk i hvile én gang dagligt, og skriv det ned. Et højt tal uden symptomer er ikke en nødsituation
+2292	Kom tilbage med det samme, hvis: du får brystsmerter, åndenød, pludselig kraftig hovedpine, synstab, forvirring eller lammelse i ansigt, arm eller ben
+2293	Kontrol: egen læge om ___ dage (helst inden for 7) til justering af behandlingen
+2294	Vasovagal synkope, lav risiko
+2295	Kost: normal, 500 ml væske p.o. nu
+2296	Monitorering: EKG-overvågning i 2 timer, værdier hver 30. min
+2297	BT og puls liggende og efter 1 og 3 min stående: ___
+2298	I.v.-adgang: kun hvis patienten ikke kan drikke
+2299	Hvis dehydreret og ikke kan drikke: NaCl 0,9 % · 500 ml · i.v. · over 30-60 min, én gang
+2300	Undersøgelser: 12-aflednings-EKG, blodsukker, graviditetstest hvis graviditet er mulig, hæmoglobin ved mistanke om blødning
+2301	Gennemgå EKG for: langt QT, blok, præexcitation, Brugada-mønster, hypertrofi, iskæmi
+2302	Undersøg for skader efter faldet. Ved hovedtraume: brug CT-reglen
+2303	Tilkald mig ved: ny synkope, puls < 45 eller > 120/min, systolisk BT < 90 mmHg, brystsmerter, dyspnø, mave- eller rygsmerter
+2304	Diagnose: vasovagal synkope (almindelig besvimelse)
+2305	Det er gjort: undersøgelse, EKG og blodsukker. Der er ikke fundet tegn på hjerteproblemer
+2306	Behandling derhjemme: ingen medicin. Drik ca. 2 liter væske om dagen, medmindre du har en hjerte- eller nyresygdom. Rejs dig langsomt
+2307	Hvis du bliver svimmel, varm eller svedende: læg dig straks ned med benene op, eller sæt dig, kryds benene og spænd dem
+2308	Kom tilbage med det samme, hvis: du besvimer under anstrengelse eller liggende, uden varsel, med brystsmerter eller hjertebanken, eller hvis du kommer til skade
+2309	Kør ikke bil, før du har fået at vide, at det er sikkert. Følg de gældende regler
+2310	Kontrol: egen læge om ___ dage
+2311	Akut hjerteinsufficiens, stabiliseret, indlagt
+2312	Kost: saltfattig. Væske p.o.: ___ l pr. døgn
+2313	Lejring: siddende i 45°. Daglig vægt og nøje væskeregnskab
+2314	Monitorering: kontinuerligt EKG og SpO2, BT hver time i 6 timer, derefter hver 4. time. SpO2-mål 92-96 % (88-92 % ved risiko for hyperkapni)
+2315	I.v.-adgang: PVK med prop, ingen vedligeholdelsesvæske
+2316	Furosemid · 40 mg hvis ikke i diuretikabehandling, ellers 1-2 gange den vanlige p.o. døgndosis · i.v. · hver 12. time. Ved diurese < 100 ml/h de første 6 timer fordobles dosis
+2317	Enoxaparin · 40 mg · s.c. · hver 24. time (20-30 mg efter lokal instruks ved kreatininclearance < 30 ml/min)
+2318	Fortsæt vanlig betablokker, medmindre shock eller bradykardi. Ingen NSAID
+2319	Blodprøver: natriuretisk peptid, troponin, kreatinin, natrium, kalium nu. Gentag kreatinin og elektrolytter hver 24. time
+2320	Undersøgelser: EKG, røntgen af thorax eller lungeultralyd, ekkokardiografi inden for 48 timer
+2321	Tilkald mig ved: systolisk BT < 90 mmHg, SpO2 < 90 %, respirationsfrekvens > 25/min, diurese < 50 ml/h, kalium < 3,5 eller > 5,5 mEq/l
+2322	Diagnose: akut hjertesvigt. Årsag: ___. Pumpefunktion (EF) ___ %
+2323	Det er gjort: vanddrivende medicin, ilt og ___. Vægt ved udskrivelsen: ___ kg
+2324	Behandling derhjemme: furosemid ___ mg hver ___ time. Anden medicin: ___
+2325	Vej dig hver morgen. Spis uden at tilsætte salt. Tag ikke ibuprofen, diclofenac eller naproxen
+2326	Kom tilbage med det samme, hvis: du ikke kan trække vejret liggende, vågner med åndenød, får brystsmerter eller besvimer
+2327	Ring til din læge, hvis: du tager mere end 2 kg på i løbet af 3 dage, eller dine ben hæver
+2328	Kontrol: kardiolog om ___ dage (helst inden for 7) med kreatinin og kalium
+2329	Astmaanfald med godt respons
+2330	Kost: normal, væske p.o.
+2331	Lejring: siddende. Ilt til SpO2 93-95 %
+2332	Monitorering: kontinuerlig SpO2, puls og respirationsfrekvens hver 20. min den første time, peakflow før behandling og efter 1 time
+2333	I.v.-adgang: kun ved svært anfald eller manglende bedring
+2334	Salbutamol · 4-10 pust med spacer, eller 2,5-5 mg på forstøver · inhalation · hver 20. min i 1 time, derefter hver 1.-4. time
+2335	Ipratropium · 0,5 mg på forstøver · inhalation · hver 20. min, 3 doser, ved svært anfald
+2336	Prednison · 50 mg · p.o. · én gang dagligt i 5-7 dage, første dosis inden for 1 time
+2337	Ved svært anfald uden respons efter 1 time: magnesiumsulfat · 2 g i 100 ml NaCl 0,9 % · i.v. · over 20 min, én gang
+2338	Røntgen af thorax kun ved feber, ensidige fund eller dårligt respons. Ingen sedativa. Ingen rutinemæssig antibiotika
+2339	Tilkald mig ved: døsighed, stille lunger, SpO2 < 92 % med ilt, respirationsfrekvens > 30/min, normal eller høj PaCO2
+2340	Diagnose: astmaanfald. Peakflow ved udskrivelsen ___ % af forventet. SpO2 ___ % uden ilt
+2341	Det er gjort: luftvejsudvidende medicin til inhalation og binyrebarkhormon, med bedring efter ___ timers observation
+2342	Behandling derhjemme: prednison 50 mg hver morgen i yderligere ___ dage (5-7 i alt). Det skal ikke trappes ned
+2343	Daglig inhalator: ___ (skal indeholde inhalationssteroid), ___ pust hver ___ time, også når du har det godt. Inhalationsteknik gennemgået: ___
+2344	Anfaldsmedicin: ___, kun når du har symptomer
+2345	Kom tilbage med det samme, hvis: du har brug for anfaldsmedicin oftere end hver 4. time, ikke kan tale i hele sætninger, eller dine læber bliver blå
+2346	Kontrol: egen læge om 2-7 dage. Lad være med at ryge, og undgå ___
+2347	KOL-exacerbation, moderat
+2348	Kost: normal, små måltider
+2349	Ilt på Venturimaske 24-28 % eller næsekateter 1-2 l/min. SpO2-mål 88-92 %
+2350	Monitorering: kontinuerlig SpO2, respirationsfrekvens og bevidsthed hver 30. min i 2 timer, derefter hver 4. time
+2351	Salbutamol · 2,5-5 mg på luftdrevet forstøver · inhalation · hver 4. time, og hver 20.-30. min i starten ved behov
+2352	Ipratropium · 0,5 mg på forstøver · inhalation · hver 6. time
+2353	Prednison · 40 mg · p.o. · én gang dagligt i 5 dage
+2354	Ved mere purulent ekspektorat: amoxicillin-clavulansyre · 875/125 mg · p.o. · hver 12. time i 5 dage. Penicillinallergi: doxycyclin · 100 mg · p.o. · hver 12. time i 5 dage
+2355	Undersøgelser: arteriel eller venøs blodgas, røntgen af thorax, EKG, hæmatologi, kreatinin, elektrolytter. Gentag gas 30-60 min efter ændring af ilt
+2356	Tilkald mig ved: døsighed, pH < 7,35 med PaCO2 > 45 mmHg, respirationsfrekvens > 25/min efter behandling, SpO2 < 88 %
+2357	Diagnose: forværring af KOL. SpO2 ved udskrivelsen ___ % med ___
+2358	Det er gjort: luftvejsudvidende medicin til inhalation, binyrebarkhormon og ___. Røntgen af brystkassen: ___
+2359	Behandling derhjemme: prednison 40 mg hver morgen til og med ___ (5 dage i alt). Antibiotika: ___ til og med ___
+2360	Inhalatorer: ___, ___ pust hver ___ time. Anfaldsmedicin: ___ pust hver 4.-6. time ved åndenød. Teknik gennemgået: ___
+2361	Kom tilbage med det samme, hvis: du får mere åndenød, bliver søvnig eller forvirret, får blå læber eller brystsmerter
+2362	Rygestop er den behandling, der hjælper mest. Bed os om hjælp. Manglende vacciner: ___
+2363	Kontrol: egen læge eller lungemediciner om ___ dage (helst inden for 7-14)
+2364	Samfundserhvervet pneumoni, sengeafsnit
+2365	Kost: normal efter evne, god væskeindtagelse p.o.
+2366	Ilt ved SpO2 < 92 %. Mål 92-96 % (88-92 % ved risiko for hyperkapni)
+2367	Monitorering: værdier og SpO2 hver 4. time
+2368	I.v.-adgang: PVK med prop. I.v. væske kun ved dehydrering
+2369	Ceftriaxon · 1-2 g i 100 ml NaCl 0,9 % · i.v. over 30 min · hver 24. time
+2370	Azithromycin · 500 mg · p.o. · hver 24. time i 3 dage. Tjek QT først. Alternativ: doxycyclin · 100 mg · p.o. · hver 12. time
+2371	Paracetamol · 1 g · p.o. · hver 8. time ved feber eller smerter
+2372	Enoxaparin · 40 mg · s.c. · hver 24. time ved nedsat mobilitet uden blødningsrisiko (justér ved kreatininclearance < 30 ml/min)
+2373	Undersøgelser: røntgen af thorax, hæmatologi, kreatinin, elektrolytter, glukose, test for influenza og COVID-19. Bloddyrkning ved svær pneumoni eller risiko for resistente bakterier
+2374	Tilkald mig ved: SpO2 < 90 %, respirationsfrekvens ≥ 30/min, systolisk BT < 90 mmHg, konfusion
+2375	Diagnose: lungebetændelse. CURB-65 ___. SpO2 ved udskrivelsen ___ % uden ilt
+2376	Det er gjort: røntgen af brystkassen, blodprøver og antibiotika i ___ dage
+2377	Behandling derhjemme: ___ mg ___ hver ___ time til og med ___. Tag hele kuren, også selv om du får det bedre. I alt: mindst 5 dage
+2378	Paracetamol 1 g hver 8. time ved feber eller smerter. Hvil dig, og drik rigeligt. Hoste og træthed kan vare i flere uger
+2379	Kom tilbage med det samme, hvis: du får åndenød, bliver forvirret, får brystsmerter, ikke kan drikke, eller stadig har feber efter 3 dage med antibiotika
+2380	Kontrol: egen læge om ___ dage (helst 2-3 ved behandling hjemme). Røntgen af brystkassen om 6-8 uger, hvis du ryger eller er over 50
+2381	Lungeemboli, lav risiko, tidlig udskrivelse
+2382	Kost: normal
+2383	Monitorering: kontinuerligt EKG og SpO2, BT hver time. SpO2-mål ≥ 92 %
+2384	Apixaban · 10 mg · p.o. · hver 12. time i 7 dage, derefter 5 mg hver 12. time
+2385	Alternativ: rivaroxaban · 15 mg med mad · p.o. · hver 12. time i 21 dage, derefter 20 mg én gang dagligt
+2386	Ikke ved graviditet, svær nyreinsufficiens eller antifosfolipidsyndrom: enoxaparin · 1 mg/kg · s.c. · hver 12. time (hver 24. time ved kreatininclearance < 30 ml/min), og konferér
+2387	Paracetamol · 1 g · p.o. · hver 8. time ved pleurale smerter. Ingen NSAID
+2388	Blodprøver: hæmatologi, kreatinin, levertal, INR, troponin. Graviditetstest, hvis graviditet er mulig
+2389	Før udskrivelse: sPESI ___ (skal være 0), ingen højresidig dysfunktion, ingen blødningsrisiko, tabletter udleveret
+2390	Tilkald mig ved: puls > 110/min, systolisk BT < 100 mmHg, SpO2 < 90 %, synkope, enhver blødning
+2391	Diagnose: lungeemboli (blodprop i lungen), lav risiko. sPESI ___
+2392	Det er gjort: CT-skanning og blodprøver. Blodfortyndende medicin startet den ___ kl. ___
+2393	Behandling derhjemme: apixaban 10 mg hver 12. time til og med ___ (7 dage), derefter 5 mg hver 12. time i mindst 3 måneder
+2394	Spring aldrig en dosis over. Tag ikke acetylsalicylsyre, ibuprofen eller lignende medicin, medmindre din læge siger det
+2395	Kom tilbage med det samme, hvis: du får mere åndenød, besvimer, får brystsmerter, kaster blod op eller hoster blod op, får sort afføring eller et slag mod hovedet
+2396	Fortæl alle læger og tandlæger, at du får blodfortyndende medicin. Sig det til os med det samme, hvis du kan være gravid
+2397	Kontrol: telefonopkald eller besøg om ___ dage (helst inden for 7) og specialist efter 3 måneder
+2398	Truende abort, stabil
+2399	Kost: fastende, til ultralyd bekræfter intrauterin graviditet, derefter normal
+2400	Monitorering: BT og puls hver 30. min. Tæl bind
+2401	I.v.-adgang: ét PVK, hvis blødningen er kraftigere end en menstruation
+2402	Paracetamol · 1 g · p.o. · hver 8. time ved smerter. Ingen NSAID
+2403	Ved bekræftet intrauterin graviditet, blødning og tidligere abort: mikroniseret progesteron · 400 mg · vaginalt · hver 12. time, til 16 fulde uger, hvis hjerteaktivitet er bekræftet
+2404	Undersøgelser: transvaginal ultralyd, kvantitativ hCG, hæmatologi, blodtype og RhD
+2405	Hvis RhD-negativ: anti-D-immunglobulin efter gestationsalder og lokal instruks. Guidelines er uenige før uge 12
+2406	Spekulumundersøgelse: blødningens udgangspunkt og mængde, åben eller lukket cervix: ___
+2407	Tilkald mig ved: mere end 2 gennemblødte bind i timen i 2 timer, systolisk BT < 100 mmHg, puls > 100/min, stærke eller ensidige smerter, synkope, ingen graviditet set i uterus
+2408	Diagnose: truende abort i uge ___. Blodtype ___ RhD ___
+2409	Det er gjort: ultralyd viste en graviditet i livmoderen, hjerteaktivitet: ___. hCG: ___. Anti-D givet: ___
+2410	Behandling derhjemme: paracetamol 1 g hver 8. time ved smerter. Progesteron: ___. Folsyre 0,4 mg én gang dagligt
+2411	Streng sengeleje forebygger ikke abort. Du har ikke gjort noget forkert, og det er sikkert at leve normalt
+2412	Kom tilbage med det samme, hvis: du gennembløder mere end 2 bind i timen i 2 timer, besvimer, får stærke smerter i maven eller skulderen eller får feber
+2413	Kontrol: gynækolog og ny ultralyd om ___ dage (7-14)
+2414	Anafylaksi, behandlet, under observation
+2415	Kost: fastende i 2 timer, derefter let. Undgå udløsende stof: ___
+2416	Lejring: liggende med hævede ben. Må ikke stå eller gå, før patienten er stabil
+2417	Monitorering: kontinuerligt EKG, SpO2 og BT hver 15. min i 1 time, derefter hver 30. min. Observér ≥ 6 timer (≥ 12 timer ved svær reaktion, 2 eller flere doser adrenalin, astma eller tidligere bifasisk reaktion)
+2418	I.v.-adgang: ét stort PVK
+2419	Hvis symptomerne vender tilbage: adrenalin 1 mg/ml · 0,5 mg (0,5 ml) · i.m. i ydersiden af låret · straks, gentag hver 5. min. Skal ligge ved sengen
+2420	Ved hypotension: NaCl 0,9 % eller balanceret krystalloid · 500-1000 ml · i.v. · hurtigt, én gang, og revurdér
+2421	Ved kløe eller urticaria: cetirizin · 10 mg · p.o. · én gang dagligt. Aldrig i stedet for adrenalin
+2422	Ved astma: salbutamol · 2,5-5 mg på forstøver · inhalation, og prednison · 50 mg · p.o. · én gang
+2423	Blodprøver: tryptase hurtigst muligt, helst inden for 2 timer og senest efter 4 timer, hvis det haves
+2424	Tilkald mig ved: hæshed, stridor, hvæsende respiration, opkastning, svimmelhed, systolisk BT < 90 mmHg
+2425	Diagnose: anafylaksi (alvorlig allergisk reaktion). Formodet udløsende årsag: ___
+2426	Det er gjort: adrenalin, ___ doser, og observation i ___ timer, uden at symptomerne vendte tilbage
+2427	Behandling derhjemme: cetirizin 10 mg én gang dagligt i ___ dage ved kløe
+2428	Adrenalinpen 0,3 mg: hav altid 2 på dig. Hvis du får vejrtrækningsbesvær, hævelse i halsen, svimmelhed eller gentagne opkastninger: stik i ydersiden af låret, læg dig ned, og ring efter en ambulance
+2429	Øvet med træningspen: ___. Spis, tag eller rør aldrig ___ igen, før du har været hos specialisten
+2430	Kom tilbage med det samme, hvis: et symptom vender tilbage, også selv om det er let. Det kan ske inden for 72 timer
+2431	Kontrol: allergolog om ___ uger
+2432	Akut perikarditis, lav risiko
+2433	Aktivitet: hvile. Ingen fysisk træning
+2434	Monitorering: kontinuerligt EKG i 4-6 timer, BT hver time
+2435	Ibuprofen · 600 mg med mad · p.o. · hver 8. time. Alternativ: acetylsalicylsyre · 750-1000 mg · p.o. · hver 8. time (foretrækkes efter myokardieinfarkt)
+2436	Colchicin · 0,5 mg hver 12. time hvis ≥ 70 kg, 0,5 mg hver 24. time hvis < 70 kg · p.o. · ingen mætningsdosis. Undgå ved svær nyreinsufficiens og sammen med clarithromycin
+2437	Omeprazol · 20 mg · p.o. · hver 24. time
+2438	Undersøgelser: EKG, troponin, CRP, hæmatologi, kreatinin, røntgen af thorax, ekkokardiografi
+2439	Tilkald mig ved: temperatur > 38 °C, systolisk BT < 100 mmHg, halsvenestase, dyspnø, forhøjet troponin, ansamling > 20 mm
+2440	Diagnose: akut perikarditis (betændelse i hjertesækken), lav risiko
+2441	Det er gjort: EKG, blodprøver og ekkokardiografi. Væske i hjertesækken: ___
+2442	Behandling derhjemme: ibuprofen 600 mg hver 8. time med mad i 1-2 uger, sæt derefter dosis ned efter aftale med din læge. Omeprazol 20 mg én gang dagligt
+2443	Colchicin 0,5 mg hver ___ time i 3 måneder. Det forebygger tilbagefald. Stop og ring, hvis du får kraftig diarré
+2444	Ingen sport eller hård anstrengelse, før din læge siger god for det, som regel efter mindst 4 uger og med normale prøver
+2445	Kom tilbage med det samme, hvis: du får åndenød, besvimer, får feber over 38 °C eller smerter, der ikke bliver bedre på 7 dage
+2446	Kontrol: kardiolog om ___ dage (helst 7) med CRP
+2447	Svær hypoglykæmi, restitueret
+2448	Kost: så snart patienten er vågen og kan synke, 15-20 g hurtigt sukker, derefter et helt måltid med stivelse
+2449	Monitorering: blodsukker hver 15. min til > 100 mg/dl [5,6 mmol/l] to gange, derefter hver time i 4 timer. Længere ved langtidsvirkende insulin
+2450	I.v.-adgang: én god adgang. Må ikke fjernes før udskrivelse
+2451	Ved blodsukker < 70 mg/dl [3,9 mmol/l] og manglende evne til at synke: glukose · 25 g (250 ml af 10 % eller 50 ml af 50 %) · i.v. · over 10-15 min, gentag ved behov
+2452	Uden i.v.-adgang: glucagon · 1 mg · i.m. · én gang
+2453	Underernæring eller alkohol: thiamin · 200-300 mg · i.v. i 100 ml over 30 min · én gang, må ikke forsinke glukose
+2454	Hvis udløst af sulfonylurinstof: octreotid · 50 mcg · s.c. · hver 6.-8. time, glukose 10 % som infusion, og indlæg ≥ 24 timer
+2455	Seponér nu: ___ (ansvarligt insulin eller tablet). Ny dosis fastlægges før genstart
+2456	Blodprøver: kreatinin, elektrolytter, levertal, hæmatologi. Led efter infektion, overdosis, oversprunget måltid
+2457	Tilkald mig ved: blodsukker < 70 mg/dl [3,9 mmol/l] igen, døsighed, kramper, neurologiske udfald
+2458	Diagnose: svær hypoglykæmi (lavt blodsukker). Laveste værdi ___ , ved udskrivelsen ___
+2459	Det er gjort: glukose i blodåren og observation i ___ timer. Sandsynlig årsag: ___
+2460	Behandling derhjemme, ny dosis: insulin eller tablet ___, dosis ___. Stoppet: ___
+2461	Mål dit blodsukker før hvert måltid, ved sengetid og før bilkørsel de næste ___ dage. Spring ikke måltider over, og drik ikke alkohol
+2462	Hvis det er under 70 mg/dl [3,9 mmol/l]: 3-4 druesukkertabletter eller et halvt glas juice, mål igen efter 15 minutter, og gentag, hvis det stadig er lavt. Spis derefter
+2463	Kom tilbage med det samme, hvis: det ikke stiger efter 3 forsøg, eller du bliver forvirret, besvimer eller får kramper. Din familie må ikke give dig mad eller drikke, hvis du ikke er vågen
+2464	Kontrol: din diabeteslæge om ___ dage (helst inden for 7). Glucagon derhjemme: ___
+2465	Alkoholabstinenser, lette til moderate
+2466	Kost: normal, væske p.o. Fastende, hvis døsig
+2467	Omgivelser: rolig, godt oplyst stue. Faldforebyggelse
+2468	Monitorering: værdier, SpO2 og CIWA-Ar hver time til < 10 to gange, derefter hver 4. time
+2469	I.v.-adgang: ét PVK
+2470	Diazepam · 10 mg · p.o. · hver time, så længe CIWA-Ar ≥ 10. Revurdér før hver dosis, undlad hvis døsig
+2471	Høj alder, cirrose eller lungesygdom: lorazepam · 1-2 mg · p.o. eller i.v. · i stedet for diazepam
+2472	Thiamin · 200-300 mg i 100 ml NaCl 0,9 % · i.v. over 30 min · én gang dagligt. Ved konfusion, ataksi eller øjensymptomer: 500 mg hver 8. time
+2473	Magnesiumsulfat · 2 g i 100 ml · i.v. over 1 time · hvis lavt. Tilskud af kalium ved < 3,5 mEq/l
+2474	Blodprøver: glukose, elektrolytter, magnesium, fosfat, kreatinin, levertal, hæmatologi, INR. CT af cerebrum ved traume, fokale udfald eller første krampeanfald

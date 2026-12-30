@@ -1,0 +1,596 @@
+1578	Megfigyelés: sorozat-EKG és -troponin, kardiológiai konzílium, noninvazív vizsgálat.
+1579	Vedd fel. Kezeld akut coronariaszindrómaként, és egyeztess korai angiográfiáról.
+1580	Nem alkalmazható STEMI, instabilitás vagy nyilvánvaló más ok (pl. dissectio) esetén. Súlyos esemény 6 hét alatt: kb. 1,7%, 17% és 50%. Rizikófaktorok: hypertonia, magas koleszterin, diabetes, obesitas, dohányzás, családi anamnézis.
+1581	CHA2DS2-VASc
+1582	Stroke-kockázat pitvarfibrillációban
+1583	Szívelégtelenség vagy BK-diszfunkció
+1584	Hypertonia
+1585	< 65 év
+1586	65-74 év
+1587	≥ 75 év
+1588	Diabetes
+1589	Korábbi stroke, TIA vagy szisztémás embolia
+1590	Érbetegség (szívinfarctus, perifériás artériás betegség, aortaplakk)
+1591	Női nem
+1592	Stroke-megelőzésre nem kell antikoagulálás.
+1593	Alacsony-közepes
+1594	Ha az egyetlen pont a női nem: nincs antikoagulálás. Férfi 1 ponttal: mérlegeld.
+1595	Férfi ≥ 2 vagy nő ≥ 3: antikoagulálj, lehetőleg direkt orális antikoagulánssal. Nő 2 ponttal: mérlegeld.
+1596	Közepes-súlyos mitralis stenosis vagy mechanikus műbillentyű: warfarin, pontszámtól függetlenül. Az ESC 2024 a nem nélküli változatot használja (CHA2DS2-VA): 1-től mérlegelendő, 2-től ajánlott. Cardioversióhoz külön antikoagulálási terv kell.
+1597	HAS-BLED
+1598	Vérzésveszély antikoaguláns mellett
+1599	Nem kontrollált hypertonia (szisztolés > 160 Hgmm)
+1600	Kóros vesefunkció (dialízis, transzplantáció vagy kreatinin > 2,26 mg/dl [200 mcmol/l])
+1601	Kóros májfunkció (cirrhosis, bilirubin > 2-szeres vagy transzaminázok > 3-szoros normálérték)
+1602	Korábbi stroke
+1603	Korábbi súlyos vérzés vagy vérzékenység
+1604	Ingadozó INR warfarin mellett
+1605	Életkor > 65 év
+1606	Thrombocytagátló vagy NSAID
+1607	Alkohol ≥ 8 ital hetente
+1608	Alacsony-közepes kockázat
+1609	Antikoagulálj, ha indokolt. Szokásos kontroll.
+1610	Rendezd a módosítható tényezőket: vérnyomás, NSAID, alkohol, INR. Korai kontroll.
+1611	A magas pontszám nem ok az antikoagulálás elhagyására.
+1612	NIHSS
+1613	A stroke súlyossága
+1614	1a. Tudatszint
+1615	Éber
+1616	Aluszékony, enyhe ingerre ébred
+1617	Ismételt vagy fájdalmas inger kell
+1618	Coma vagy csak reflexválasz
+1619	1b. Kérdések: hónap és életkor
+1620	Mindkettő helyes
+1621	Egyik helyes
+1622	Egyik sem helyes
+1623	1c. Utasítások: szem becsukása, ököl
+1624	Mindkettőt végrehajtja
+1625	Egyiket végrehajtja
+1626	Egyiket sem hajtja végre
+1627	2. Horizontális tekintés
+1628	Részleges bénulás
+1629	Tónusos deviatio
+1630	3. Látótér
+1631	Részleges hemianopia
+1632	Teljes hemianopia
+1633	Kétoldali vagy vak
+1634	4. Facialis paresis
+1635	Enyhe
+1636	Részleges (arc alsó része)
+1637	Teljes
+1638	5a. Bal kar, 10 másodperc
+1639	Nem süllyed
+1640	Süllyed, de nem éri el az ágyat
+1641	Némi erő a gravitáció ellen
+1642	Nincs erő a gravitáció ellen
+1643	Nincs mozgás
+1644	5b. Jobb kar, 10 másodperc
+1645	6a. Bal láb, 5 másodperc
+1646	6b. Jobb láb, 5 másodperc
+1647	7. Végtagataxia
+1648	Nincs
+1649	Egy végtag
+1650	Két végtag
+1651	8. Érzés
+1652	Enyhe-közepes érzéskiesés
+1653	Súlyos vagy teljes érzéskiesés
+1654	9. Beszéd
+1655	Enyhe-közepes aphasia
+1656	Súlyos aphasia
+1657	Néma vagy globális aphasia
+1658	10. Dysarthria
+1659	Enyhe-közepes
+1660	Súlyos vagy érthetetlen
+1661	11. Extinctio és neglect
+1662	Egy modalitás
+1663	Súlyos vagy több modalitás
+1664	Nincs pontozott deficit
+1665	Nem zárja ki a stroke-ot: vizsgáld a járást, az egyensúlyt, és kérdezz rá az átmeneti tünetekre.
+1666	Minor stroke
+1667	Ha a deficit rokkantságot okoz, kezeld akut stroke-ként: mérlegelj lízist. Ha nem, kettős thrombocytagátlás a vérzés kizárása után.
+1668	Közepes stroke
+1669	Lízis, ha időablakon belül van és nincs ellenjavallat. CT-angiográfia: 6 ponttól mérlegelj thrombectomiát.
+1670	Közepes-súlyos stroke
+1671	Lízis, ha alkalmas, és sürgős thrombectomia-elbírálás. Stroke-osztály.
+1672	Súlyos stroke
+1673	Ugyanaz a reperfúziós elbírálás. Figyeld a légutat és az agyoedemát. ITO vagy stroke-osztály.
+1674	Azt pontozd, amit a beteg megtesz, ne amit szerinted meg tudna. A hátsó keringési stroke-ot alábecsüli. Amputáció, ízületi merevség vagy intubáció: jelöld nem vizsgálhatónak, 0 pont.
+1675	qSOFA
+1676	Infekció gyanúja: rossz kimenetel kockázata
+1677	Légzésszám ≥ 22/perc
+1678	Megváltozott tudatállapot (GCS < 15)
+1679	Szisztolés ≤ 100 Hgmm
+1680	qSOFA szerint nem magas kockázatú
+1681	Nem zárja ki a sepsist. Ha gyanítod: laktát, NEWS2 és SOFA.
+1682	Kezeld lehetséges sepsisként: laktát, tenyésztések, korai antibiotikum, szervi diszfunkció keresése, szoros monitorozás.
+1683	A Surviving Sepsis Campaign nem ajánlja a qSOFA-t egyedüli szűrőeszközként az alacsony szenzitivitása miatt.
+1684	SOFA
+1685	Szervi diszfunkció sepsis gyanújában
+1686	Légzés: PaO2/FiO2, Hgmm
+1687	200-299, vagy < 200 légzéstámogatás nélkül
+1688	100-199 légzéstámogatással
+1689	< 100 légzéstámogatással
+1690	Thrombocyta × 1000/mm³
+1691	Bilirubin, mg/dl [mcmol/l]
+1692	Kardiovaszkuláris (adagok mcg/kg/percben, ≥ 1 órán át)
+1693	MAP ≥ 70 Hgmm
+1694	MAP < 70 Hgmm
+1695	Dopamin ≤ 5 vagy bármennyi dobutamin
+1696	Dopamin > 5, vagy adrenalin vagy noradrenalin ≤ 0,1
+1697	Dopamin > 15, vagy adrenalin vagy noradrenalin > 0,1
+1698	Kreatinin, mg/dl [mcmol/l] vagy vizeletmennyiség
+1699	3,5-4,9 [300-440] vagy vizelet < 500 ml/nap
+1700	≥ 5,0 [> 440] vagy vizelet < 200 ml/nap
+1701	Nincs jelentős diszfunkció
+1702	Definíció szerint a sepsis nem valószínű, de infekciógyanú esetén értékeld újra.
+1703	Szervi diszfunkció
+1704	Ha infekció miatt akut, ≥ 2 pontos emelkedés: sepsis. Antibiotikum, laktát, folyadék, gócszanálás.
+1705	Közepes-súlyos diszfunkció
+1706	Sepsis több érintett szervvel: ITO-elbírálás.
+1707	Súlyos többszervi diszfunkció
+1708	Azonnal ITO. Igen magas halálozás.
+1709	A kiindulási értékhez képesti változás számít (ha nincs ismert alapbetegség, vedd 0-nak). A ≥ 2 pontos emelkedés kb. 10% kórházi halálozással jár. 2025-ben megjelent a frissített SOFA-2 más határértékekkel: ez az eredeti, a Sepsis-3 definícióban használt változat.
+1710	NEWS2
+1711	Az állapotromlás korai felismerése
+1712	Légzésszám percenként
+1713	SpO2: a legtöbb betegnél 1. skála, 2. skála csak igazolt hypercapniás légzési elégtelenségben (cél 88-92%)
+1714	1. skála: ≥ 96%
+1715	1. skála: 94-95%
+1716	1. skála: 92-93%
+1717	1. skála: ≤ 91%
+1718	2. skála: 88-92%, vagy ≥ 93% levegőn
+1719	2. skála: 86-87%, vagy 93-94% oxigénnel
+1720	2. skála: 84-85%, vagy 95-96% oxigénnel
+1721	2. skála: ≤ 83%, vagy ≥ 97% oxigénnel
+1722	Levegő vagy oxigén
+1723	Szobalevegő
+1724	Oxigénpótlás
+1725	Szisztolés vérnyomás, Hgmm
+1726	Pulzus percenként
+1727	Tudat
+1728	Új zavartság, csak hangra vagy fájdalomra reagál, vagy nem reagál
+1729	Testhőmérséklet
+1730	36,1-38,0 °C
+1731	35,1-36,0 °C
+1732	38,1-39,0 °C
+1733	≥ 39,1 °C
+1734	≤ 35,0 °C
+1735	Alacsony
+1736	Osztályos monitorozás: 0 pontnál 12 óránként, 1-4 pontnál 4-6 óránként. Ha bármelyik paraméter önmagában 3 pont: sürgős vizsgálat és óránkénti ellenőrzés.
+1737	Közepes
+1738	Sürgős orvosi vizsgálat. Észlelés legalább óránként. Gondolj sepsisre.
+1739	Magas
+1740	Azonnali vizsgálat az intenzíves csapattal. Folyamatos monitorozás.
+1741	Nem alkalmazható 16 év alatt és terhességben.
+1742	Glasgow-Blatchford-pontszám
+1743	Felső GI vérzés: ki mehet haza
+1744	BUN, mg/dl [karbamid, mmol/l]
+1745	Hemoglobin, g/dl
+1746	Férfi ≥ 13 vagy nő ≥ 12
+1747	Férfi 12,0-12,9
+1748	Férfi 10,0-11,9
+1749	Férfi < 10
+1750	Nő 10,0-11,9
+1751	Nő < 10
+1752	Pulzus ≥ 100/perc
+1753	Melaena
+1754	Syncope
+1755	Májbetegség
+1756	Szívelégtelenség
+1757	Nagyon alacsony kockázat
+1758	Hazaadható korai ambuláns endoszkópiával, ha nincs más felvételi ok.
+1759	Felvétel szükséges
+1760	Protonpumpagátló, reszuszcitáció és endoszkópia 24 órán belül.
+1761	Nagy eséllyel endoszkópos kezelés vagy transzfúzió kell. Monitorozott ágy, reszuszcitáció, stabilizálás után endoszkópia 24 órán belül.
+1762	Az egyetlen validált hazaadási határérték a 0-1.
+1763	Kanadai koponya-CT-szabály
+1764	Enyhe koponyasérülés: kinek kell CT
+1765	GCS < 15 a sérülés után 2 órával (magas kockázat)
+1766	Nyílt vagy impressziós koponyatörés gyanúja (magas kockázat)
+1767	Koponyaalapi törés bármely jele (magas kockázat)
+1768	Hányás ≥ 2 alkalommal (magas kockázat)
+1769	Életkor ≥ 65 év (magas kockázat)
+1770	Az ütés előtti ≥ 30 perces amnesia (közepes kockázat)
+1771	Veszélyes mechanizmus: elütött gyalogos, járműből kirepült, esés > 1 m vagy 5 lépcsőfok (közepes kockázat)
+1772	Nem kell CT
+1773	Hazaadható írásos figyelmeztető jelekkel és kísérővel, ha a vizsgálat egyébként rendben.
+1774	CT indokolt
+1775	Kérj koponya-CT-t. A magas kockázatú kritériumok idegsebészeti beavatkozást jeleznek előre.
+1776	Csak GCS 13-15 esetén, észlelt eszméletvesztéssel, amnesiával vagy dezorientációval. Ne alkalmazd antikoaguláns, vérzékenység, görcsroham, gócjel, terhesség vagy < 16 év esetén: a CT-ről közvetlenül dönts.
+1777	Kanadai nyakigerinc-szabály
+1778	Nyaki képalkotás éber, stabil traumás betegnél
+1779	Veszélyes mechanizmus: esés ≥ 1 m vagy 5 lépcsőfok, axiális terhelés, nagy sebességű ütközés, felborulás, kirepülés, motoros szabadidőjármű, kerékpáros ütközés
+1780	Végtagi paraesthesia
+1781	NINCS alacsony kockázatú tényező. Alacsony kockázatú tényezők: egyszerű hátulról ütközés, ül az SBO-n, bármikor járt, később kezdődő nyakfájás, nincs középvonali nyomásérzékenység
+1782	Nem tudja aktívan elfordítani a nyakát 45°-ra balra és jobbra
+1783	Nem kell képalkotás
+1784	Vedd le a nyakrögzítőt.
+1785	Nyaki képalkotás kell
+1786	Tartsd fenn a rögzítést, és kérj CT-t.
+1787	Csak GCS 15 és stabil állapot esetén. Ne vizsgáld a rotációt, ha van magas kockázatú vagy nincs alacsony kockázatú tényező: előbb képalkotás. Nem alkalmazható ismert gerincbetegség, korábbi nyaki műtét, akut bénulás, terhesség vagy < 16 év esetén.
+1788	NEXUS-kritériumok
+1789	Nyaki képalkotás tompa traumában
+1790	Középvonali nyaki nyomásérzékenység
+1791	Fokális neurológiai deficit
+1792	Csökkent éberség
+1793	Intoxikáció
+1794	Figyelemelterelő fájdalmas sérülés
+1795	A nyaki gerinc klinikailag felszabadítható.
+1796	65 év felett kevésbé megbízható: alacsony küszöbbel kérj CT-t.
+1797	Ottawai boka- és lábszabály
+1798	Boka- vagy lábrándulás: kinek kell röntgen
+1799	Csontos nyomásérzékenység a külboka hátsó élén vagy csúcsán (distalis 6 cm)
+1800	Csontos nyomásérzékenység a belboka hátsó élén vagy csúcsán (distalis 6 cm)
+1801	Csontos nyomásérzékenység az ötödik metatarsus bázisán
+1802	Csontos nyomásérzékenység az os naviculare felett
+1803	Nem tud megtenni 4 lépést sem közvetlenül utána, sem az SBO-n
+1804	Nem kell röntgen
+1805	Kezeld rándulásként: kompresszió, korai terhelés, fájdalomcsillapítás. Kontroll, ha 5-7 nap múlva sem jár.
+1806	Röntgen indokolt
+1807	Malleolaris érzékenység → bokafelvétel. Lábközépi érzékenység → lábfelvétel. Nem terhelhető → a fájdalmas terület felvétele.
+1808	Feltétele a malleolaris vagy lábközépi fájdalom. Nem megbízható intoxikáció, neuropathia, más figyelemelterelő sérülés vagy kifejezett duzzanat esetén.
+1809	Ottawai térdszabály
+1810	Térdsérülés: kinek kell röntgen
+1811	Életkor ≥ 55 év
+1812	Izolált patellaérzékenység
+1813	Nyomásérzékeny fibulafej
+1814	Nem tudja 90°-ig behajlítani
+1815	Lágyrész-sérülés: fájdalomcsillapítás és kontroll 5-7 nap múlva. Vizsgáld a szalagokat és a feszítőapparátust.
+1816	Kérj térdröntgent.
+1817	< 7 napos akut sérülésre. A normális röntgen nem zárja ki az érsérüléssel járó térdficamot: ellenőrizd a pulzusokat.
+1818	Alvarado-pontszám
+1819	Appendicitis gyanúja
+1820	Jobb alhasba vándorló fájdalom
+1821	Étvágytalanság (vagy vizeletketon)
+1822	Hányinger vagy hányás
+1823	Jobb alhasi nyomásérzékenység
+1824	Elengedési fájdalom
+1825	Testhőmérséklet ≥ 37,3 °C
+1826	Fehérvérsejt > 10.000/mm³
+1827	Neutrophil > 75% (balratolt)
+1828	Alacsony valószínűség
+1829	Keress más diagnózist. Hazaadni csak 12-24 órán belüli újravizsgálattal.
+1830	Közepes
+1831	Ultrahang vagy CT és megfigyelés.
+1832	Magas valószínűség
+1833	Sebészeti konzílium, koplalás, fájdalomcsillapítás, antibiotikum. A legtöbb felnőttnél képalkotás.
+1834	Nőknél túlbecsül: mindig terhességi teszt, és gondolj nőgyógyászati okra. Időseknél kevésbé megbízható: alacsony küszöbbel CT.
+1835	BISAP
+1836	Akut pancreatitis: korai súlyosság
+1837	BUN > 25 mg/dl (karbamid > 8,9 mmol/l)
+1838	Romlott tudatállapot (GCS < 15)
+1839	SIRS: 2 vagy több kritérium
+1840	Életkor > 60 év
+1841	Pleuralis folyadék képalkotón
+1842	Alacsonyabb kockázat
+1843	Osztály: mérsékelt folyadék, fájdalomcsillapítás, korai szájon át táplálás. Ismétlés 24-48 óra múlva.
+1844	Nagyobb a szervelégtelenség és a halál kockázata: monitorozott ágy és ITO-elbírálás.
+1845	Az első 24 óra adataiból. SIRS: hőmérséklet < 36 vagy > 38 °C, pulzus > 90, légzésszám > 20 vagy PaCO2 < 32 Hgmm, fehérvérsejt < 4.000 vagy > 12.000 vagy > 10% stab.
+1846	CIWA-Ar
+1847	Az alkoholmegvonás súlyossága
+1848	Enyhe hányinger, hányás nélkül
+1849	Enyhe és időszakos hányinger között: 2
+1850	Enyhe és időszakos hányinger között: 3
+1851	Időszakos hányinger öklendezéssel
+1852	Időszakos és állandó között: 5
+1853	Időszakos és állandó között: 6
+1854	Állandó hányinger, gyakori hányás
+1855	Tremor, kinyújtott karral
+1856	Nem látható, ujjbegy az ujjbegyhez érintve érezhető
+1857	Érezhető és közepes között: 2
+1858	Érezhető és közepes között: 3
+1859	Közepes, kinyújtott karral
+1860	Közepes és súlyos között: 5
+1861	Közepes és súlyos között: 6
+1862	Súlyos, nem kinyújtott karral is
+1863	Verejtékezés
+1864	Nem látható
+1865	Alig észlelhető, nyirkos tenyér
+1866	Nyirkos tenyér és verejtékcseppek között: 2
+1867	Nyirkos tenyér és verejtékcseppek között: 3
+1868	Verejtékcseppek a homlokon
+1869	Verejtékcseppek és profúz izzadás között: 5
+1870	Verejtékcseppek és profúz izzadás között: 6
+1871	Profúz izzadás
+1872	Szorongás
+1873	Nincs, nyugodt
+1874	Enyhén szorong
+1875	Enyhe és közepes között: 2
+1876	Enyhe és közepes között: 3
+1877	Közepesen szorong vagy gyanakvó
+1878	Közepes és pánik között: 5
+1879	Közepes és pánik között: 6
+1880	Akut pánik
+1881	Agitatio
+1882	Normális aktivitás
+1883	A normálisnál kissé élénkebb
+1884	Kissé élénk és közepes között: 2
+1885	Kissé élénk és közepes között: 3
+1886	Közepesen nyugtalan, izeg-mozog
+1887	Állandóan járkál vagy hánykolódik
+1888	Tapintási zavarok (viszketés, zsibbadás, égő érzés)
+1889	Nagyon enyhe
+1890	Enyhe
+1891	Közepesen súlyos hallucinációk
+1892	Súlyos hallucinációk
+1893	Rendkívül súlyos hallucinációk
+1894	Folyamatos hallucinációk
+1895	Hallászavarok
+1896	Látászavarok
+1897	Fejfájás vagy teltségérzés a fejben
+1898	Közepesen súlyos
+1899	Nagyon súlyos
+1900	Rendkívül súlyos
+1901	Orientáció
+1902	Orientált, sorozatos összeadást végez
+1903	Sorozatos összeadás nem megy, vagy bizonytalan a dátumban
+1904	A dátumot legfeljebb 2 nappal téveszti
+1905	A dátumot több mint 2 nappal téveszti
+1906	Helyre vagy személyre dezorientált
+1907	Tiamin, hidrálás, újraértékelés 4-6 óránként. Sok protokoll már 8 ponttól ad benzodiazepint.
+1908	Tünetvezérelt benzodiazepin: diazepám 10 mg po., vagy lorazepám 2 mg májbetegségben vagy idős korban. Újraértékelés 1 óra múlva.
+1909	Benzodiazepin telítés, monitorozott ágy. Delirium, görcsroham vagy hatástalanság esetén mérlegelj ITO-t.
+1910	Kommunikáló beteget igényel. Nem diagnosztizál megvonást: előbb zárd ki az infekciót, koponyasérülést, hypoglykaemiát. Korábbi görcsroham vagy delirium tremens: alacsony pontszámnál is kezeld.
+1911	ABCD2
+1912	Korai stroke-kockázat TIA után
+1913	Életkor ≥ 60 év
+1914	Vérnyomás ≥ 140/90 Hgmm érkezéskor
+1915	Klinikai kép
+1916	Egyéb
+1917	Beszédzavar gyengeség nélkül
+1918	Féloldali gyengeség
+1919	Időtartam
+1920	< 10 perc
+1921	10-59 perc
+1922	≥ 60 perc
+1923	Alacsonyabb pontszám
+1924	Friss TIA-nál így is kell agyi és érképalkotás és szakorvosi vizsgálat 24 órán belül. Aszpirin.
+1925	Közepes kockázat
+1926	Képalkotás és érvizsgálat még ma. Kettős thrombocytagátlás 21 napig, ha 24 órán belül indul és nincs vérzésveszély.
+1927	Felvétel vagy megfigyelés. Ugyanaz a képalkotás és kettős thrombocytagátlás.
+1928	Stroke 2 napon belül: 1,0%, 4,1% és 8,1%. Önmagában ne ez alapján add haza: a carotisstenosist és a pitvarfibrillációt nem pontozza. Pitvarfibrillációban inkább antikoagulálj.
+1929	Hunt-Hess-skála
+1930	Subarachnoidealis vérzés klinikai súlyossága
+1931	Legrosszabb klinikai állapot
+1932	Tünetmentes, vagy enyhe fejfájás és kis tarkókötöttség
+1933	Közepes-súlyos fejfájás, tarkókötöttség, agyideg-bénuláson kívül nincs deficit
+1934	Aluszékony, zavart vagy enyhe gócjel
+1935	Stupor, közepes-súlyos hemiparesis
+1936	Mély coma, decerebratiós tartás
+1937	Jó stádium
+1938	Vérnyomás- és fájdalomkontroll, nimodipin, sürgős idegsebészet és korai aneurysmaellátás.
+1939	Közepes stádium
+1940	ITO. Rosszabbodáskor CT-ismétlés: hydrocephalus és újravérzés keresése.
+1941	Rossz stádium
+1942	Légútbiztosítás, ITO, hydrocephalusnál sürgős kamradrén. Pusztán a stádium miatt ne tagadd meg a kezelést.
+1943	A stádiumot a kezdeti reszuszcitáció után határozd meg.
+1944	Kanadai syncope-kockázati pontszám
+1945	30 napos kockázat syncope után
+1946	Vasovagalis syncopéra hajlamosító helyzet (meleg hely, tartós állás, félelem, fájdalom vagy érzelem)
+1947	Szívbetegség az anamnézisben
+1948	Bármely szisztolés < 90 vagy > 180 Hgmm
+1949	Troponin a 99. percentilis felett
+1950	Kóros QRS-tengely (< -30° vagy > 100°)
+1951	QRS > 130 ms
+1952	Korrigált QT > 480 ms
+1953	Diagnózis az SBO-ellátás végén
+1954	Se vasovagalis, se cardialis
+1955	Vasovagalis syncope
+1956	Cardialis syncope
+1957	Hazaadható tanácsokkal.
+1958	Hazaadható szokásos kontrollal.
+1959	Közepes kockázat
+1960	Megfigyelés vagy mielőbbi ambuláns monitorozás, közös döntés.
+1961	Felvétel EKG-monitorozással és kardiológiával.
+1962	Nagyon magas kockázat
+1963	Felvétel folyamatos monitorozással. Sürgős kardiológia.
+1964	Csak akkor, ha az SBO-n nem találtál súlyos okot. Troponin csak klinikai indokkal: ha nem kérted, 0 pont. Szívbetegség: coronaria-, billentyűbetegség, cardiomyopathia, szívelégtelenség vagy arrhythmia.
+1965	Egyszerűsített PESI
+1966	Igazolt PE: korai halálozás és otthoni kezelés
+1967	Életkor > 80 év
+1968	Daganat
+1969	Krónikus szívelégtelenség vagy krónikus tüdőbetegség
+1970	Szívfrekvencia ≥ 110/perc
+1971	Szisztolés < 100 Hgmm
+1972	SpO2 < 90%
+1973	30 napos halálozás kb. 1%. Otthoni kezelés, ha nincs jobb kamrai diszfunkció, nincs vérzésveszély és van segítsége.
+1974	Nem alacsony kockázat
+1975	30 napos halálozás kb. 11%. Felvétel. Troponin és jobb kamrai képalkotás.
+1976	Sokk vagy tartós hypotonia pontszámtól függetlenül magas kockázatú PE: mérlegelj reperfúziót.
+1977	TIMI-pontszám UA/NSTEMI-ben
+1978	Kockázat ST-elevatio nélküli akut coronariaszindrómában
+1979	≥ 3 coronaria-rizikófaktor
+1980	Ismert coronariastenosis ≥ 50%
+1981	Aszpirinszedés az elmúlt 7 napban
+1982	≥ 2 anginás epizód az elmúlt 24 órában
+1983	ST-eltérés ≥ 0,5 mm
+1984	Emelkedett szívizommarkerek
+1985	Sorozat-EKG és -troponin. Önmagában nem elég a hazaadáshoz.
+1986	Felvétel, antithromboticus kezelés, általában korai invazív stratégia.
+1987	Felvétel coronariaőrzőbe. Korai angiográfia, 24 órán belül.
+1988	14 napos események: 0-1 pont 4,7%, 2 pont 8,3%, 3 pont 13,2%, 4 pont 19,9%, 5 pont 26,2%, 6-7 pont 40,9%. Instabilitás vagy refrakter fájdalom: pontszámtól függetlenül azonnali angiográfia.
+1989	Killip-osztályozás
+1990	Szívelégtelenség szívinfarctusban
+1991	Klinikai lelet
+1992	I: szívelégtelenség jele nélkül
+1993	II: szörcsölés az alsó tüdőfélen, harmadik szívhang vagy emelkedett jugularis nyomás
+1994	III: akut tüdőödéma
+1995	IV: kardiogén sokk
+1996	I. osztály
+1997	Szokásos infarctuskezelés és reperfúzió.
+1998	II. osztály
+1999	Kacsdiuretikum pangás esetén. Kerüld a korai iv. béta-blokkolót.
+2000	III. osztály
+2001	Noninvazív lélegeztetés, nitrát, ha a vérnyomás engedi, diuretikum. Sürgősségi angiográfia.
+2002	IV. osztály
+2003	Sürgősségi revaszkularizáció a kezdettől eltelt időtől függetlenül. Noradrenalin, echo, ITO.
+2004	Az eredeti, 1967-es halálozás 6%, 17%, 38% és 81% volt. Ma jóval alacsonyabb, de a sorrend érvényes.
+2005	Child-Pugh
+2006	A cirrhosis súlyossága
+2007	Albumin
+2008	> 3,5 g/dl
+2009	2,8-3,5 g/dl
+2010	< 2,8 g/dl
+2011	INR
+2012	Ascites
+2013	Enyhe vagy gyógyszerrel uralt
+2014	Közepes-súlyos vagy refrakter
+2015	Encephalopathia
+2016	1-2. fokozat
+2017	3-4. fokozat
+2018	A osztály
+2019	Kompenzált. Szokásos kontroll.
+2020	B osztály
+2021	Jelentős károsodás. Módosítsd a májban metabolizálódó gyógyszereket.
+2022	C osztály
+2023	Dekompenzált. Kerüld az NSAID-ot és a szedatívumot. Egyeztess hepatológiával és transzplantációs centrummal.
+2024	Varixvérzésben C osztály (10-13), vagy B osztály > 7 aktív vérzéssel az endoszkópián: mérlegelj korai TIPS-t 72 órán belül.
+2025	RASS
+2026	Szedáció és agitatio
+2027	Figyeld meg, aztán szólítsd meg, végül ingereld
+2028	0: éber és nyugodt
+2029	+4: harcias, veszélyes a személyzetre
+2030	+3: nagyon agitált, húzza a csöveket
+2031	+2: agitált, küzd a géppel
+2032	+1: nyugtalan, szorong
+2033	-1: aluszékony, hangra szemkontaktus > 10 mp
+2034	-2: enyhe szedáció, hangra szemkontaktus < 10 mp
+2035	-3: hangra mozdul vagy szemet nyit, szemkontaktus nélkül
+2036	-4: hangra nem reagál, fizikai ingerre mozdul
+2037	-5: semmilyen válasz
+2038	Mély szedáció
+2039	Csökkentsd a szedálást, kivéve, ha mély szedáció a cél: neuromuscularis blokk, súlyos ARDS, status epilepticus, emelkedett koponyaűri nyomás.
+2040	Szokásos cél
+2041	Enyhe szedáció vagy nyugodt. Tartsd fenn.
+2042	Nyugtalan
+2043	Keress fájdalmat, hypoxaemiát, telt hólyagot, deliriumot. Előbb analgézia.
+2044	Agitált
+2045	Védd a légutat és a személyzetet. Rendezd a hypoxaemiát, a fájdalmat és a gép-aszinkróniát, majd állíts a szedáláson.
+2046	-4 vagy -5 esetén a delirium nem ítélhető meg.
+2047	4AT
+2048	Delirium 2 percen belül
+2049	Éberség
+2050	Normális, vagy ébresztés után < 10 mp-ig álmos, majd normális
+2051	Egyértelműen kóros
+2052	AMT4: életkor, születési dátum, hely, aktuális év
+2053	Hibátlan
+2054	1 hiba
+2055	2 vagy több hiba, vagy nem vizsgálható
+2056	Figyelem: az év hónapjai visszafelé
+2057	7 vagy több hónap helyes
+2058	Elkezdi, de < 7 hónap, vagy elutasítja
+2059	Nem vizsgálható: rossz állapotú, aluszékony, figyelmetlen
+2060	Akut változás vagy hullámzó lefolyás
+2061	Delirium nem valószínű
+2062	Súlyos kognitív zavar sem valószínű. Ismételd, ha hiányos az anamnézis vagy változik a beteg.
+2063	Lehetséges kognitív zavar
+2064	Delirium kevésbé valószínű, de nincs kizárva. Kérdezd meg a családot a korábbi állapotról.
+2065	Lehetséges delirium
+2066	Most keresd az okot: infekció, gyógyszerek, vizeletretenció, fájdalom, hypoxaemia, vércukor, nátrium, koponyasérülés.
+2067	Akut változás: az éberség, a kogníció vagy a mentális működés jelentős változása az elmúlt 2 hétben, amely az elmúlt 24 órában is fennáll.
+2068	Sokkindex
+2069	Rejtett hypovolaemia traumában: pulzus osztva a szisztoléssel
+2070	Pulzus osztva a szisztolés vérnyomással
+2071	0,6 - < 1,0
+2072	1,0 - < 1,4
+2073	Nincs sokk
+2074	Folytasd az újraértékelést: a trend fontosabb egyetlen értéknél.
+2075	Enyhe sokk vagy normális
+2076	Nyugalomban 0,7-ig szokásos. 0,9 felett aktívan keress vérzést.
+2077	Közepes sokk
+2078	Keresd meg és állítsd el a vérzést. Vérkészítmény készenlétben, tranexámsav, ha < 3 óra telt el a traumától.
+2079	Súlyos sokk
+2080	Indítsd a masszív transzfúziós protokollt és az azonnali vérzéscsillapítást.
+2081	A pontok csak a sávot jelölik. Példa: pulzus 110 és szisztolés 100 = 1,1. Hamisan alacsony béta-blokkoló, pacemaker, idős kor vagy sportoló esetén. Postpartum vérzésben már ≥ 0,9 riasztó.
+2082	LRINEC
+2083	Necrotizáló fasciitis: laboratóriumi kockázat
+2084	C-reaktív protein ≥ 150 mg/l
+2085	Fehérvérsejt mm³-enként
+2086	Nátrium < 135 mEq/l
+2087	Kreatinin > 1,6 mg/dl [141 mcmol/l]
+2088	Vércukor > 180 mg/dl [10 mmol/l]
+2089	Alacsony pontszám
+2090	NEM zárja ki. Ha a fájdalom aránytalan, akkor is hívj sebészt.
+2091	Erős gyanú: azonnali sebészeti konzílium, széles spektrumú antibiotikum.
+2092	Nagyon valószínű: sürgős sebészi feltárás, antibiotikum klindamicinnel vagy linezoliddal.
+2093	Alacsony szenzitivitás. A diagnózis klinikai és sebészi: a feltárást soha ne késleltesd pontszám vagy képalkotás miatt.
+2094	LEMON
+2095	Nehéz intubálás előrejelzése
+2096	Nézd: arcsérülés
+2097	Nézd: nagy metszőfogak
+2098	Nézd: szakáll vagy bajusz
+2099	Nézd: nagy nyelv
+2100	Mérd: szájnyitás < 3 ujj
+2101	Mérd: áll-nyelvcsont távolság < 3 ujj
+2102	Mérd: nyelvcsont-pajzsporc távolság < 2 ujj
+2103	Mallampati III vagy IV
+2104	Obstrukció: epiglottitis, tályog, tumor, haematoma, stridor
+2105	Korlátozott nyakmozgás vagy nyakrögzítő
+2106	Nincs prediktor
+2107	Így is lehet nehéz: mindig legyen B terv és supraglotticus eszköz kéznél.
+2108	Lehetséges nehéz légút
+2109	A legtapasztaltabb intubáljon, elsőre videolaryngoscop és bougie, optimális preoxigenizáció, sebészi légút készlet kibontva. Mérlegelj éber technikát.
+2110	Több pont nagyobb nehézséget jelent, de nincs validált határérték. Az obstrukció önmagában elég ok segítséget hívni.
+2111	McIsaac által módosított Centor-pontszám
+2112	Torokfájás: kinél kell streptococcusteszt
+2113	Testhőmérséklet > 38 °C
+2114	Nincs köhögés
+2115	Érzékeny elülső nyaki nyirokcsomók
+2116	Tonsillaris duzzanat vagy exsudatum
+2117	15-44 év
+2118	≥ 45 év
+2119	Se teszt, se antibiotikum. Tüneti kezelés.
+2120	Gyorsteszt vagy tenyésztés. Antibiotikum csak pozitív eredménynél.
+2121	Teszt, pozitív esetén kezelés. Ha nincs teszt, mérlegelj antibiotikumot.
+2122	Előbb zárd ki a veszélyes torokfájást: nyálcsorgás, trismus, stridor, gombócos beszéd, nyaki duzzanat. Ha kezeled: penicillin V 500 mg po. 12 óránként 10 napig.
+2123	FOUR-pontszám
+2124	Coma, intubáltnál is érvényes
+2125	Szemválasz
+2126	Nyitva vagy kinyitva, utasításra követ vagy pislog
+2127	Nyitva, de nem követ
+2128	Csukva, hangos szóra nyitja
+2129	Csukva, fájdalomra nyitja
+2130	Fájdalomra is csukva
+2131	Motoros válasz
+2132	Hüvelykujj fel, ököl vagy V-jel
+2133	Fájdalomra lokalizál
+2134	Fájdalomra flexió
+2135	Fájdalomra extensio
+2136	Nincs válasz vagy generalizált myoclonus status
+2137	Agytörzsi reflexek
+2138	Pupilla- és cornealis reflex megvan
+2139	Egyik pupilla tág és fénymerev
+2140	Pupilla- vagy cornealis reflex hiányzik
+2141	Pupilla- és cornealis reflex hiányzik
+2142	Pupilla-, cornealis és köhögési reflex hiányzik
+2143	Légzés
+2144	Nem intubált, szabályos légzés
+2145	Nem intubált, Cheyne-Stokes
+2146	Nem intubált, szabálytalan
+2147	A gép frekvenciája felett lélegzik
+2148	A gép frekvenciájával lélegzik vagy apnoe
+2149	Nincs válasz
+2150	Zárd ki a szedálást, hypothermiát, intoxikációt és neuromuscularis blokkot. Utána mérlegeld a hivatalos agyhalál-megállapítást.
+2151	Súlyosan károsodott
+2152	Légútbiztosítás, sürgős CT, beékelődés jeleinél az emelkedett koponyaűri nyomás kezelése.
+2153	Károsodott
+2154	Keresd az okot. Óránként ismételd: a csökkenés riasztó.
+2155	Ezen a skálán nincs károsodás.
+2156	A sávok leíró jellegűek: nincs általános határérték. Minél alacsonyabb az összpontszám, annál magasabb a halálozás.
+2157	Revised Trauma Score (triázs)
+2158	Traumatriázs az első észleléskor
+2159	Nincs életjel
+2160	Kezeld traumás keringésmegállásként: előbb a reverzibilis okok, hacsak nem hiábavaló.
+2161	Kritikus
+2162	Azonnali reszuszcitáció és traumacsapat. Áthelyezés traumacentrumba.
+2163	Sürgős
+2164	Traumacentrum vagy traumacsapat vizsgálata.
+2165	Normális élettani paraméterek
+2166	Nem zárja ki a súlyos sérülést: mérlegeld a mechanizmust, az anatómiát és az életkort.
+2167	Súlyozatlan triázsváltozat (0-12), nem a túlélés becslésére használt súlyozott.
+2168	Tokiói súlyosság: akut cholecystitis
+2169	Súlyossági fokozat igazolt cholecystitisben
+2170	Hypotonia, ami ≥ 5 mcg/kg/perc dopamint vagy bármennyi noradrenalint igényel (III. fokozat)
+2171	Csökkent tudatszint (III. fokozat)
+2172	PaO2/FiO2 < 300 (III. fokozat)
+2173	Oliguria vagy kreatinin > 2,0 mg/dl [177 mcmol/l] (III. fokozat)

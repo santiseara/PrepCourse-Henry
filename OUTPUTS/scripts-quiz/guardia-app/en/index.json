@@ -1,0 +1,1082 @@
+[
+{
+"id": "001",
+"vol": 1,
+"sp": "cardio",
+"t": "First 10 minutes of chest pain"
+},
+{
+"id": "002",
+"vol": 1,
+"sp": "cardio",
+"t": "STEMI"
+},
+{
+"id": "003",
+"vol": 1,
+"sp": "cardio",
+"t": "NSTEMI and unstable angina"
+},
+{
+"id": "004",
+"vol": 1,
+"sp": "cardio",
+"t": "Right ventricular infarction"
+},
+{
+"id": "005",
+"vol": 1,
+"sp": "cardio",
+"t": "Acute aortic dissection"
+},
+{
+"id": "006",
+"vol": 1,
+"sp": "cardio",
+"t": "Atrial fibrillation with rapid ventricular response"
+},
+{
+"id": "007",
+"vol": 1,
+"sp": "cardio",
+"t": "Pre-excited atrial fibrillation (WPW)"
+},
+{
+"id": "008",
+"vol": 1,
+"sp": "cardio",
+"t": "Atrial flutter"
+},
+{
+"id": "009",
+"vol": 1,
+"sp": "cardio",
+"t": "Supraventricular tachycardia (narrow, regular)"
+},
+{
+"id": "010",
+"vol": 1,
+"sp": "cardio",
+"t": "Stable monomorphic ventricular tachycardia"
+},
+{
+"id": "011",
+"vol": 1,
+"sp": "cardio",
+"t": "Torsades de pointes"
+},
+{
+"id": "012",
+"vol": 1,
+"sp": "cardio",
+"t": "Symptomatic bradycardia"
+},
+{
+"id": "013",
+"vol": 1,
+"sp": "cardio",
+"t": "Complete AV block"
+},
+{
+"id": "014",
+"vol": 1,
+"sp": "cardio",
+"t": "Acute pulmonary edema"
+},
+{
+"id": "015",
+"vol": 1,
+"sp": "cardio",
+"t": "Hypertensive emergency"
+},
+{
+"id": "016",
+"vol": 1,
+"sp": "cardio",
+"t": "Severe high blood pressure without organ damage"
+},
+{
+"id": "017",
+"vol": 1,
+"sp": "cardio",
+"t": "Acute pericarditis"
+},
+{
+"id": "018",
+"vol": 1,
+"sp": "cardio",
+"t": "Cardiac tamponade"
+},
+{
+"id": "019",
+"vol": 1,
+"sp": "cardio",
+"t": "Syncope"
+},
+{
+"id": "020",
+"vol": 1,
+"sp": "cardio",
+"t": "Pacemaker or ICD problem"
+},
+{
+"id": "021",
+"vol": 1,
+"sp": "pneumo",
+"t": "Asthma attack, moderate to severe"
+},
+{
+"id": "022",
+"vol": 1,
+"sp": "pneumo",
+"t": "Life-threatening asthma"
+},
+{
+"id": "023",
+"vol": 1,
+"sp": "pneumo",
+"t": "COPD exacerbation"
+},
+{
+"id": "024",
+"vol": 1,
+"sp": "pneumo",
+"t": "Pulmonary embolism, stable patient"
+},
+{
+"id": "025",
+"vol": 1,
+"sp": "pneumo",
+"t": "High-risk pulmonary embolism (shock)"
+},
+{
+"id": "026",
+"vol": 1,
+"sp": "pneumo",
+"t": "Community-acquired pneumonia, ward or home"
+},
+{
+"id": "027",
+"vol": 1,
+"sp": "pneumo",
+"t": "Severe pneumonia"
+},
+{
+"id": "028",
+"vol": 1,
+"sp": "pneumo",
+"t": "Acute respiratory failure: oxygen, high flow or NIV"
+},
+{
+"id": "029",
+"vol": 1,
+"sp": "pneumo",
+"t": "Spontaneous pneumothorax"
+},
+{
+"id": "030",
+"vol": 1,
+"sp": "pneumo",
+"t": "Tension pneumothorax"
+},
+{
+"id": "031",
+"vol": 1,
+"sp": "pneumo",
+"t": "Hemoptysis"
+},
+{
+"id": "032",
+"vol": 1,
+"sp": "pneumo",
+"t": "Pleural effusion and empyema"
+},
+{
+"id": "033",
+"vol": 1,
+"sp": "pneumo",
+"t": "Upper airway obstruction and choking"
+},
+{
+"id": "034",
+"vol": 1,
+"sp": "shock",
+"t": "Cardiac arrest: VF or pulseless VT"
+},
+{
+"id": "035",
+"vol": 1,
+"sp": "shock",
+"t": "Cardiac arrest: asystole or PEA"
+},
+{
+"id": "036",
+"vol": 1,
+"sp": "shock",
+"t": "After return of circulation (ROSC)"
+},
+{
+"id": "037",
+"vol": 1,
+"sp": "shock",
+"t": "Anaphylaxis"
+},
+{
+"id": "038",
+"vol": 1,
+"sp": "shock",
+"t": "Undifferentiated shock"
+},
+{
+"id": "039",
+"vol": 1,
+"sp": "shock",
+"t": "Septic shock: vasopressors"
+},
+{
+"id": "040",
+"vol": 1,
+"sp": "shock",
+"t": "Cardiogenic shock"
+},
+{
+"id": "041",
+"vol": 1,
+"sp": "shock",
+"t": "Hemorrhagic shock and massive transfusion"
+},
+{
+"id": "042",
+"vol": 1,
+"sp": "shock",
+"t": "Hypovolemic shock, non-hemorrhagic"
+},
+{
+"id": "043",
+"vol": 1,
+"sp": "shock",
+"t": "Rapid sequence intubation"
+},
+{
+"id": "044",
+"vol": 1,
+"sp": "shock",
+"t": "Sedation and settings after intubation"
+},
+{
+"id": "045",
+"vol": 1,
+"sp": "shock",
+"t": "Procedural sedation"
+},
+{
+"id": "046",
+"vol": 1,
+"sp": "shock",
+"t": "Angioedema without urticaria"
+},
+{
+"id": "047",
+"vol": 2,
+"sp": "electro",
+"t": "Hyperkalemia"
+},
+{
+"id": "048",
+"vol": 2,
+"sp": "electro",
+"t": "Hypokalemia"
+},
+{
+"id": "049",
+"vol": 2,
+"sp": "electro",
+"t": "Severe symptomatic hyponatremia"
+},
+{
+"id": "050",
+"vol": 2,
+"sp": "electro",
+"t": "Hyponatremia without severe symptoms"
+},
+{
+"id": "051",
+"vol": 2,
+"sp": "electro",
+"t": "Hypernatremia"
+},
+{
+"id": "052",
+"vol": 2,
+"sp": "electro",
+"t": "Hypocalcemia"
+},
+{
+"id": "053",
+"vol": 2,
+"sp": "electro",
+"t": "Hypercalcemia"
+},
+{
+"id": "054",
+"vol": 2,
+"sp": "electro",
+"t": "Hypomagnesemia"
+},
+{
+"id": "055",
+"vol": 2,
+"sp": "electro",
+"t": "Hypophosphatemia"
+},
+{
+"id": "056",
+"vol": 2,
+"sp": "electro",
+"t": "Metabolic acidosis: finding the cause"
+},
+{
+"id": "057",
+"vol": 2,
+"sp": "electro",
+"t": "Metabolic alkalosis"
+},
+{
+"id": "058",
+"vol": 2,
+"sp": "endo",
+"t": "Diabetic ketoacidosis"
+},
+{
+"id": "059",
+"vol": 2,
+"sp": "endo",
+"t": "Hyperosmolar hyperglycemic state"
+},
+{
+"id": "060",
+"vol": 2,
+"sp": "endo",
+"t": "Euglycemic ketoacidosis (SGLT2)"
+},
+{
+"id": "061",
+"vol": 2,
+"sp": "endo",
+"t": "Severe hypoglycemia"
+},
+{
+"id": "062",
+"vol": 2,
+"sp": "endo",
+"t": "High glucose without crisis"
+},
+{
+"id": "063",
+"vol": 2,
+"sp": "endo",
+"t": "Thyroid storm"
+},
+{
+"id": "064",
+"vol": 2,
+"sp": "endo",
+"t": "Myxedema coma"
+},
+{
+"id": "065",
+"vol": 2,
+"sp": "endo",
+"t": "Adrenal crisis"
+},
+{
+"id": "066",
+"vol": 2,
+"sp": "endo",
+"t": "Pheochromocytoma crisis"
+},
+{
+"id": "067",
+"vol": 2,
+"sp": "renal",
+"t": "Acute kidney injury"
+},
+{
+"id": "068",
+"vol": 2,
+"sp": "renal",
+"t": "When to dialyze urgently"
+},
+{
+"id": "069",
+"vol": 2,
+"sp": "renal",
+"t": "Renal colic"
+},
+{
+"id": "070",
+"vol": 2,
+"sp": "renal",
+"t": "Acute urinary retention"
+},
+{
+"id": "071",
+"vol": 2,
+"sp": "renal",
+"t": "Rhabdomyolysis"
+},
+{
+"id": "072",
+"vol": 2,
+"sp": "renal",
+"t": "Dialysis patient in the ED"
+},
+{
+"id": "073",
+"vol": 2,
+"sp": "renal",
+"t": "Gross hematuria with clots"
+},
+{
+"id": "074",
+"vol": 2,
+"sp": "infecto",
+"t": "Sepsis: the first hour"
+},
+{
+"id": "075",
+"vol": 2,
+"sp": "infecto",
+"t": "Acute bacterial meningitis"
+},
+{
+"id": "076",
+"vol": 2,
+"sp": "infecto",
+"t": "Viral encephalitis"
+},
+{
+"id": "077",
+"vol": 2,
+"sp": "infecto",
+"t": "Uncomplicated cystitis"
+},
+{
+"id": "078",
+"vol": 2,
+"sp": "infecto",
+"t": "Pyelonephritis"
+},
+{
+"id": "079",
+"vol": 2,
+"sp": "infecto",
+"t": "Cellulitis and abscess"
+},
+{
+"id": "080",
+"vol": 2,
+"sp": "infecto",
+"t": "Necrotizing fasciitis"
+},
+{
+"id": "081",
+"vol": 2,
+"sp": "infecto",
+"t": "Febrile neutropenia"
+},
+{
+"id": "082",
+"vol": 2,
+"sp": "infecto",
+"t": "Suspected infective endocarditis"
+},
+{
+"id": "083",
+"vol": 2,
+"sp": "infecto",
+"t": "Septic arthritis"
+},
+{
+"id": "084",
+"vol": 2,
+"sp": "infecto",
+"t": "Influenza and COVID-19 in at-risk adults"
+},
+{
+"id": "085",
+"vol": 2,
+"sp": "infecto",
+"t": "Severe malaria"
+},
+{
+"id": "086",
+"vol": 2,
+"sp": "infecto",
+"t": "Tetanus"
+},
+{
+"id": "087",
+"vol": 2,
+"sp": "infecto",
+"t": "HIV post-exposure prophylaxis"
+},
+{
+"id": "088",
+"vol": 2,
+"sp": "gastro",
+"t": "Upper GI bleeding, non-variceal"
+},
+{
+"id": "089",
+"vol": 2,
+"sp": "gastro",
+"t": "Variceal bleeding"
+},
+{
+"id": "090",
+"vol": 2,
+"sp": "gastro",
+"t": "Lower GI bleeding"
+},
+{
+"id": "091",
+"vol": 2,
+"sp": "gastro",
+"t": "Acute pancreatitis"
+},
+{
+"id": "092",
+"vol": 2,
+"sp": "gastro",
+"t": "Acute gastroenteritis with dehydration"
+},
+{
+"id": "093",
+"vol": 2,
+"sp": "gastro",
+"t": "Clostridioides difficile infection"
+},
+{
+"id": "094",
+"vol": 2,
+"sp": "gastro",
+"t": "Spontaneous bacterial peritonitis"
+},
+{
+"id": "095",
+"vol": 2,
+"sp": "gastro",
+"t": "Hepatic encephalopathy"
+},
+{
+"id": "096",
+"vol": 2,
+"sp": "gastro",
+"t": "Acute liver failure"
+},
+{
+"id": "097",
+"vol": 2,
+"sp": "gastro",
+"t": "Severe alcoholic hepatitis"
+},
+{
+"id": "098",
+"vol": 2,
+"sp": "gastro",
+"t": "Persistent vomiting"
+},
+{
+"id": "099",
+"vol": 2,
+"sp": "gastro",
+"t": "Food impaction and esophageal foreign body"
+},
+{
+"id": "100",
+"vol": 2,
+"sp": "gastro",
+"t": "Severe ulcerative colitis flare"
+},
+{
+"id": "101",
+"vol": 3,
+"sp": "neuro",
+"t": "Ischemic stroke: thrombolysis"
+},
+{
+"id": "102",
+"vol": 3,
+"sp": "neuro",
+"t": "Ischemic stroke outside the window"
+},
+{
+"id": "103",
+"vol": 3,
+"sp": "neuro",
+"t": "Transient ischemic attack"
+},
+{
+"id": "104",
+"vol": 3,
+"sp": "neuro",
+"t": "Intracerebral hemorrhage"
+},
+{
+"id": "105",
+"vol": 3,
+"sp": "neuro",
+"t": "Subarachnoid hemorrhage"
+},
+{
+"id": "106",
+"vol": 3,
+"sp": "neuro",
+"t": "Status epilepticus"
+},
+{
+"id": "107",
+"vol": 3,
+"sp": "neuro",
+"t": "First seizure, already recovered"
+},
+{
+"id": "108",
+"vol": 3,
+"sp": "neuro",
+"t": "Migraine attack"
+},
+{
+"id": "109",
+"vol": 3,
+"sp": "neuro",
+"t": "Thunderclap and red-flag headache"
+},
+{
+"id": "110",
+"vol": 3,
+"sp": "neuro",
+"t": "Acute vertigo"
+},
+{
+"id": "111",
+"vol": 3,
+"sp": "neuro",
+"t": "Guillain-Barr\u00e9 syndrome"
+},
+{
+"id": "112",
+"vol": 3,
+"sp": "neuro",
+"t": "Myasthenic crisis"
+},
+{
+"id": "113",
+"vol": 3,
+"sp": "neuro",
+"t": "Acute spinal cord compression"
+},
+{
+"id": "114",
+"vol": 3,
+"sp": "neuro",
+"t": "Raised intracranial pressure and herniation"
+},
+{
+"id": "115",
+"vol": 3,
+"sp": "neuro",
+"t": "Coma of unknown cause"
+},
+{
+"id": "116",
+"vol": 3,
+"sp": "neuro",
+"t": "Bell's palsy"
+},
+{
+"id": "117",
+"vol": 3,
+"sp": "psiq",
+"t": "The agitated patient"
+},
+{
+"id": "118",
+"vol": 3,
+"sp": "psiq",
+"t": "Delirium in the older patient"
+},
+{
+"id": "119",
+"vol": 3,
+"sp": "psiq",
+"t": "Acute psychosis"
+},
+{
+"id": "120",
+"vol": 3,
+"sp": "psiq",
+"t": "Suicide risk"
+},
+{
+"id": "121",
+"vol": 3,
+"sp": "psiq",
+"t": "Panic attack"
+},
+{
+"id": "122",
+"vol": 3,
+"sp": "psiq",
+"t": "Acute dystonia"
+},
+{
+"id": "123",
+"vol": 3,
+"sp": "psiq",
+"t": "Neuroleptic malignant syndrome"
+},
+{
+"id": "124",
+"vol": 3,
+"sp": "psiq",
+"t": "Serotonin syndrome"
+},
+{
+"id": "125",
+"vol": 3,
+"sp": "toxi",
+"t": "The poisoned patient: first steps"
+},
+{
+"id": "126",
+"vol": 3,
+"sp": "toxi",
+"t": "Acetaminophen overdose"
+},
+{
+"id": "127",
+"vol": 3,
+"sp": "toxi",
+"t": "Opioid overdose"
+},
+{
+"id": "128",
+"vol": 3,
+"sp": "toxi",
+"t": "Benzodiazepine overdose"
+},
+{
+"id": "129",
+"vol": 3,
+"sp": "toxi",
+"t": "Tricyclic antidepressant overdose"
+},
+{
+"id": "130",
+"vol": 3,
+"sp": "toxi",
+"t": "Beta-blocker overdose"
+},
+{
+"id": "131",
+"vol": 3,
+"sp": "toxi",
+"t": "Calcium channel blocker overdose"
+},
+{
+"id": "132",
+"vol": 3,
+"sp": "toxi",
+"t": "Digoxin toxicity"
+},
+{
+"id": "133",
+"vol": 3,
+"sp": "toxi",
+"t": "Salicylate poisoning"
+},
+{
+"id": "134",
+"vol": 3,
+"sp": "toxi",
+"t": "Organophosphate poisoning"
+},
+{
+"id": "135",
+"vol": 3,
+"sp": "toxi",
+"t": "Carbon monoxide poisoning"
+},
+{
+"id": "136",
+"vol": 3,
+"sp": "toxi",
+"t": "Cocaine and amphetamine toxicity"
+},
+{
+"id": "137",
+"vol": 3,
+"sp": "toxi",
+"t": "Methanol and ethylene glycol"
+},
+{
+"id": "138",
+"vol": 3,
+"sp": "toxi",
+"t": "Acute alcohol intoxication"
+},
+{
+"id": "139",
+"vol": 3,
+"sp": "toxi",
+"t": "Alcohol withdrawal and delirium tremens"
+},
+{
+"id": "140",
+"vol": 3,
+"sp": "toxi",
+"t": "Local anesthetic systemic toxicity"
+},
+{
+"id": "141",
+"vol": 4,
+"sp": "trauma",
+"t": "Major trauma: ABCDE"
+},
+{
+"id": "142",
+"vol": 4,
+"sp": "trauma",
+"t": "Severe head injury"
+},
+{
+"id": "143",
+"vol": 4,
+"sp": "trauma",
+"t": "Minor head injury: who needs CT"
+},
+{
+"id": "144",
+"vol": 4,
+"sp": "trauma",
+"t": "Head injury on anticoagulants"
+},
+{
+"id": "145",
+"vol": 4,
+"sp": "trauma",
+"t": "Reversal of anticoagulation in bleeding"
+},
+{
+"id": "146",
+"vol": 4,
+"sp": "trauma",
+"t": "Chest trauma: hemothorax and flail chest"
+},
+{
+"id": "147",
+"vol": 4,
+"sp": "trauma",
+"t": "Abdominal trauma"
+},
+{
+"id": "148",
+"vol": 4,
+"sp": "trauma",
+"t": "Unstable pelvic fracture"
+},
+{
+"id": "149",
+"vol": 4,
+"sp": "trauma",
+"t": "Cervical spine injury"
+},
+{
+"id": "150",
+"vol": 4,
+"sp": "trauma",
+"t": "Open fracture"
+},
+{
+"id": "151",
+"vol": 4,
+"sp": "trauma",
+"t": "Hip fracture in the older patient"
+},
+{
+"id": "152",
+"vol": 4,
+"sp": "trauma",
+"t": "Compartment syndrome"
+},
+{
+"id": "153",
+"vol": 4,
+"sp": "trauma",
+"t": "Shoulder dislocation"
+},
+{
+"id": "154",
+"vol": 4,
+"sp": "trauma",
+"t": "Wounds: closure, antibiotic and tetanus"
+},
+{
+"id": "155",
+"vol": 4,
+"sp": "trauma",
+"t": "Animal and human bites"
+},
+{
+"id": "156",
+"vol": 4,
+"sp": "trauma",
+"t": "Major burns"
+},
+{
+"id": "157",
+"vol": 4,
+"sp": "trauma",
+"t": "Heat stroke"
+},
+{
+"id": "158",
+"vol": 4,
+"sp": "cirugia",
+"t": "Acute abdomen: is it surgical?"
+},
+{
+"id": "159",
+"vol": 4,
+"sp": "cirugia",
+"t": "Appendicitis"
+},
+{
+"id": "160",
+"vol": 4,
+"sp": "cirugia",
+"t": "Biliary colic and acute cholecystitis"
+},
+{
+"id": "161",
+"vol": 4,
+"sp": "cirugia",
+"t": "Acute cholangitis"
+},
+{
+"id": "162",
+"vol": 4,
+"sp": "cirugia",
+"t": "Bowel obstruction"
+},
+{
+"id": "163",
+"vol": 4,
+"sp": "cirugia",
+"t": "Perforated viscus"
+},
+{
+"id": "164",
+"vol": 4,
+"sp": "cirugia",
+"t": "Acute mesenteric ischemia"
+},
+{
+"id": "165",
+"vol": 4,
+"sp": "cirugia",
+"t": "Ruptured abdominal aortic aneurysm"
+},
+{
+"id": "166",
+"vol": 4,
+"sp": "cirugia",
+"t": "Acute diverticulitis"
+},
+{
+"id": "167",
+"vol": 4,
+"sp": "cirugia",
+"t": "Testicular torsion"
+},
+{
+"id": "168",
+"vol": 4,
+"sp": "gine",
+"t": "Ectopic pregnancy"
+},
+{
+"id": "169",
+"vol": 4,
+"sp": "gine",
+"t": "Bleeding in the first half of pregnancy"
+},
+{
+"id": "170",
+"vol": 4,
+"sp": "gine",
+"t": "Bleeding in the second half of pregnancy"
+},
+{
+"id": "171",
+"vol": 4,
+"sp": "gine",
+"t": "Severe preeclampsia"
+},
+{
+"id": "172",
+"vol": 4,
+"sp": "gine",
+"t": "Eclampsia"
+},
+{
+"id": "173",
+"vol": 4,
+"sp": "gine",
+"t": "HELLP syndrome"
+},
+{
+"id": "174",
+"vol": 4,
+"sp": "gine",
+"t": "Postpartum hemorrhage"
+},
+{
+"id": "175",
+"vol": 4,
+"sp": "gine",
+"t": "Imminent delivery in the ED"
+},
+{
+"id": "176",
+"vol": 4,
+"sp": "gine",
+"t": "Threatened preterm labor"
+},
+{
+"id": "177",
+"vol": 4,
+"sp": "gine",
+"t": "Hyperemesis gravidarum"
+},
+{
+"id": "178",
+"vol": 4,
+"sp": "gine",
+"t": "Pelvic inflammatory disease"
+},
+{
+"id": "179",
+"vol": 4,
+"sp": "gine",
+"t": "Ovarian torsion and ruptured cyst"
+},
+{
+"id": "180",
+"vol": 4,
+"sp": "gine",
+"t": "Heavy uterine bleeding, not pregnant"
+}
+]

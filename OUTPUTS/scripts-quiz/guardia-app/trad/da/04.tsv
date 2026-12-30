@@ -1,0 +1,596 @@
+1578	Observér: serielt EKG og troponin, kardiologisk vurdering, noninvasiv udredning.
+1579	Indlæg. Behandl som akut koronart syndrom, og drøft tidlig KAG.
+1580	Ikke til STEMI, ustabilitet eller oplagt alternativ som dissektion. Alvorlige hændelser efter 6 uger: ca. 1,7 %, 17 % og 50 %. Risikofaktorer: hypertension, hyperkolesterolæmi, diabetes, fedme, rygning, familiær disposition.
+1581	CHA2DS2-VASc
+1582	Risiko for apopleksi ved AFLI
+1583	Hjerteinsufficiens eller LV-dysfunktion
+1584	Hypertension
+1585	< 65 år
+1586	65-74 år
+1587	≥ 75 år
+1588	Diabetes
+1589	Tidligere apopleksi, TCI eller systemisk emboli
+1590	Karsygdom (myokardieinfarkt, perifer arteriesygdom, aortaplak)
+1591	Kvindekøn
+1592	Ingen antikoagulation som apopleksiprofylakse.
+1593	Lav til intermediær
+1594	Hvis eneste point er kvindekøn: ingen antikoagulation. Mand med 1 point: overvej det.
+1595	Mand ≥ 2 eller kvinde ≥ 3: antikoagulér, helst DOAK. Kvinde med 2: overvej det.
+1596	Moderat eller svær mitralstenose eller mekanisk klap: warfarin uanset score. ESC 2024 bruger versionen uden køn (CHA2DS2-VA): overvej fra 1, anbefal fra 2. DC-konvertering kræver sin egen antikoagulationsplan.
+1597	HAS-BLED
+1598	Blødningsrisiko ved antikoagulation
+1599	Ukontrolleret hypertension (systolisk > 160 mmHg)
+1600	Nedsat nyrefunktion (dialyse, transplantation eller kreatinin > 2,26 mg/dl [200 mikromol/l])
+1601	Nedsat leverfunktion (cirrose, bilirubin > 2 gange eller transaminaser > 3 gange normalen)
+1602	Tidligere apopleksi
+1603	Tidligere alvorlig blødning eller blødningstendens
+1604	Svingende INR på warfarin
+1605	Alder > 65 år
+1606	Trombocythæmmere eller NSAID
+1607	Alkohol ≥ 8 genstande pr. uge
+1608	Lav til moderat risiko
+1609	Antikoagulér, hvis der er indikation. Vanlig opfølgning.
+1610	Korrigér det, der kan påvirkes: BT, NSAID, alkohol, INR. Tidlig kontrol.
+1611	En høj score er ikke grund til at undlade antikoagulation.
+1612	NIHSS
+1613	Sværhedsgrad af apopleksi
+1614	1a. Bevidsthedsniveau
+1615	Vågen
+1616	Døsig, vækkes ved let stimulation
+1617	Kræver gentagen eller smertefuld stimulation
+1618	Koma eller kun refleksrespons
+1619	1b. Spørgsmål: måned og alder
+1620	Begge korrekte
+1621	Et korrekt
+1622	Ingen korrekte
+1623	1c. Opfordringer: luk øjnene, knyt hånden
+1624	Begge udføres
+1625	En udføres
+1626	Ingen udføres
+1627	2. Horisontale øjenbevægelser
+1628	Partiel parese
+1629	Tvungen deviation
+1630	3. Synsfelt
+1631	Partiel hemianopsi
+1632	Komplet hemianopsi
+1633	Bilateral eller blind
+1634	4. Facialisparese
+1635	Let
+1636	Partiel (nedre ansigtshalvdel)
+1637	Komplet
+1638	5a. Venstre arm, 10 sekunder
+1639	Intet fald
+1640	Synker, rammer ikke sengen
+1641	Nogen kraft mod tyngden
+1642	Ingen kraft mod tyngden
+1643	Ingen bevægelse
+1644	5b. Højre arm, 10 sekunder
+1645	6a. Venstre ben, 5 sekunder
+1646	6b. Højre ben, 5 sekunder
+1647	7. Ekstremitetsataksi
+1648	Ingen ataksi
+1649	En ekstremitet
+1650	To ekstremiteter
+1651	8. Sensibilitet
+1652	Let til moderat nedsat
+1653	Svært nedsat eller ophævet
+1654	9. Sprog
+1655	Let til moderat afasi
+1656	Svær afasi
+1657	Mutistisk eller global afasi
+1658	10. Dysartri
+1659	Let til moderat
+1660	Svær eller uforståelig
+1661	11. Ekstinktion og neglekt
+1662	En modalitet
+1663	Svær eller mere end en modalitet
+1664	Intet scoret udfald
+1665	Udelukker ikke apopleksi: undersøg gang og balance, og spørg til forbigående symptomer.
+1666	Mindre apopleksi
+1667	Er udfaldet invaliderende, behandles som akut apopleksi: vurdér trombolyse. Hvis ikke: dobbelt trombocythæmning, når blødning er udelukket.
+1668	Moderat apopleksi
+1669	Trombolyse inden for tidsvinduet uden kontraindikationer. CT-angiografi: fra 6 point vurderes trombektomi.
+1670	Moderat til svær apopleksi
+1671	Trombolyse, hvis egnet, og akut vurdering til trombektomi. Apopleksiafsnit.
+1672	Svær apopleksi
+1673	Samme vurdering til reperfusion. Hold øje med luftvej og hjerneødem. Intensiv eller apopleksiafsnit.
+1674	Scor det, patienten gør, ikke det, du tror, patienten kan. Undervurderer apopleksi i bageste kredsløb. Amputation, ledstivgørelse eller intubation: notér som ikke testbar, 0 point.
+1675	qSOFA
+1676	Mistanke om infektion: risiko for dårligt udfald
+1677	Respirationsfrekvens ≥ 22/min
+1678	Påvirket bevidsthed (GCS < 15)
+1679	Systolisk BT ≤ 100 mmHg
+1680	Ikke høj risiko ifølge qSOFA
+1681	Udelukker ikke sepsis. Ved mistanke: laktat, NEWS2 og SOFA.
+1682	Behandl som mulig sepsis: laktat, bloddyrkning, tidlig antibiotika, led efter organsvigt, tæt monitorering.
+1683	Surviving Sepsis Campaign fraråder qSOFA som eneste screeningsværktøj pga. lav sensitivitet.
+1684	SOFA
+1685	Organdysfunktion ved mistanke om sepsis
+1686	Respiration: PaO2/FiO2 i mmHg
+1687	200-299, eller < 200 uden ventilationsstøtte
+1688	100-199 med ventilationsstøtte
+1689	< 100 med ventilationsstøtte
+1690	Trombocytter × 1000/mm³
+1691	Bilirubin i mg/dl [mikromol/l]
+1692	Kredsløb (doser i mcg/kg/min i ≥ 1 time)
+1693	MAP ≥ 70 mmHg
+1694	MAP < 70 mmHg
+1695	Dopamin ≤ 5 eller dobutamin uanset dosis
+1696	Dopamin > 5, eller adrenalin eller noradrenalin ≤ 0,1
+1697	Dopamin > 15, eller adrenalin eller noradrenalin > 0,1
+1698	Kreatinin i mg/dl [mikromol/l] eller diurese
+1699	3,5-4,9 [300-440] eller diurese < 500 ml/døgn
+1700	≥ 5,0 [> 440] eller diurese < 200 ml/døgn
+1701	Ingen betydende dysfunktion
+1702	Sepsis er per definition usandsynlig, men revurdér ved mistanke om infektion.
+1703	Organdysfunktion
+1704	Ved akut stigning på ≥ 2 point pga. infektion: sepsis. Antibiotika, laktat, væske, fokussanering.
+1705	Moderat til svær dysfunktion
+1706	Sepsis med flere påvirkede organer: vurdering til intensiv.
+1707	Svært multiorgansvigt
+1708	Intensiv nu. Meget høj mortalitet.
+1709	Det afgørende er ændringen fra habitualniveau (antag 0 uden kendt sygdom). En stigning ≥ 2 point giver ca. 10 % hospitalsmortalitet. En opdateret SOFA-2 med andre grænser blev publiceret i 2025: dette er den originale, som bruges i Sepsis-3-definitionen.
+1710	NEWS2
+1711	Tidlig opsporing af forværring
+1712	Respirationsfrekvens pr. min
+1713	SpO2: skala 1 til de fleste patienter, skala 2 kun ved bekræftet hyperkapnisk respirationssvigt (mål 88-92 %)
+1714	Skala 1: ≥ 96 %
+1715	Skala 1: 94-95 %
+1716	Skala 1: 92-93 %
+1717	Skala 1: ≤ 91 %
+1718	Skala 2: 88-92 %, eller ≥ 93 % uden ilt
+1719	Skala 2: 86-87 %, eller 93-94 % med ilt
+1720	Skala 2: 84-85 %, eller 95-96 % med ilt
+1721	Skala 2: ≤ 83 %, eller ≥ 97 % med ilt
+1722	Luft eller ilt
+1723	Atmosfærisk luft
+1724	Ilttilskud
+1725	Systolisk BT i mmHg
+1726	Puls pr. min
+1727	Bevidsthed
+1728	Nyopstået konfusion, reagerer kun på tiltale eller smerte, eller reagerer ikke
+1729	Temperatur
+1730	36,1-38,0 °C
+1731	35,1-36,0 °C
+1732	38,1-39,0 °C
+1733	≥ 39,1 °C
+1734	≤ 35,0 °C
+1735	Lav
+1736	Monitorering på sengeafsnit: hver 12. time ved 0 point, hver 4.-6. time ved 1-4. Scorer en enkelt parameter 3: hurtigt lægetilsyn og kontrol hver time.
+1737	Mellem
+1738	Hurtigt lægetilsyn. Værdier mindst hver time. Tænk på sepsis.
+1739	Høj
+1740	Akut vurdering ved intensivt team (MAT). Kontinuerlig monitorering.
+1741	Ikke til patienter under 16 år eller gravide.
+1742	Glasgow-Blatchford-score
+1743	Øvre GI-blødning: hvem kan tage hjem
+1744	BUN i mg/dl [karbamid i mmol/l]
+1745	Hæmoglobin i g/dl
+1746	Mand ≥ 13 eller kvinde ≥ 12
+1747	Mand 12,0-12,9
+1748	Mand 10,0-11,9
+1749	Mand < 10
+1750	Kvinde 10,0-11,9
+1751	Kvinde < 10
+1752	Puls ≥ 100/min
+1753	Melæna
+1754	Synkope
+1755	Leversygdom
+1756	Hjerteinsufficiens
+1757	Meget lav risiko
+1758	Udskriv med tidlig ambulant endoskopi, hvis der ikke er anden indlæggelsesgrund.
+1759	Skal indlægges
+1760	PPI, resuscitering og endoskopi inden for 24 timer.
+1761	Høj sandsynlighed for behov for endoskopisk behandling eller transfusion. Monitoreret seng, resuscitér, endoskopi inden for 24 timer, når patienten er stabil.
+1762	Den eneste validerede grænse for udskrivelse er 0-1.
+1763	Canadian CT Head Rule
+1764	Let hovedtraume: hvem skal have CT
+1765	GCS < 15 ved 2 timer efter traumet (høj risiko)
+1766	Mistanke om åben fraktur eller impressionsfraktur (høj risiko)
+1767	Tegn på basis cranii-fraktur (høj risiko)
+1768	Opkastning ≥ 2 gange (høj risiko)
+1769	Alder ≥ 65 år (høj risiko)
+1770	Amnesi ≥ 30 min før traumet (mellem risiko)
+1771	Farlig mekanisme: påkørt fodgænger, slynget ud, fald > 1 m eller 5 trin (mellem risiko)
+1772	CT ikke nødvendig
+1773	Udskriv med skriftlige faresignaler og ledsager, hvis vurderingen i øvrigt er normal.
+1774	CT indiceret
+1775	Bestil CT af cerebrum. Højrisikokriterier forudsiger neurokirurgisk intervention.
+1776	Kun ved GCS 13-15 med bevidnet bevidsthedstab, amnesi eller desorientering. Gælder ikke ved AK-behandling, blødningsforstyrrelse, kramper, fokale udfald, graviditet eller alder < 16: tag direkte stilling til CT.
+1777	Canadian C-Spine Rule
+1778	Billeddiagnostik af columna cervicalis hos vågen, stabil traumepatient
+1779	Farlig mekanisme: fald ≥ 1 m eller 5 trin, aksialt tryk, højhastighedsulykke, rulning, slynget ud, motoriseret fritidskøretøj, cykelkollision
+1780	Paræstesier i ekstremiteterne
+1781	INGEN lavrisikofaktor til stede. Lavrisikofaktorer: simpel påkørsel bagfra, sidder op i akutmodtagelsen, har gået på et tidspunkt, sent indsættende nakkesmerter, ingen midtlinjeømhed
+1782	Kan ikke aktivt rotere nakken 45° til venstre og højre
+1783	Billeddiagnostik ikke nødvendig
+1784	Fjern halskraven.
+1785	Billeddiagnostik af columna cervicalis
+1786	Bevar immobiliseringen, og bestil CT.
+1787	Kun ved GCS 15 og stabil patient. Test ikke rotation ved en højrisikofaktor eller uden lavrisikofaktor: billeder først. Ikke ved kendt rygsygdom, tidligere halskirurgi, akut paralyse, graviditet eller alder < 16.
+1788	NEXUS-kriterierne
+1789	Billeddiagnostik af columna cervicalis ved stumpt traume
+1790	Midtlinjeømhed over columna cervicalis
+1791	Fokalt neurologisk udfald
+1792	Påvirket vågenhed
+1793	Intoksikation
+1794	Smertefuld distraherende skade
+1795	Columna cervicalis kan frikendes klinisk.
+1796	Mindre pålidelig over 65 år: vær liberal med CT.
+1797	Ottawa-reglerne for ankel og fod
+1798	Forstuvet ankel eller fod: hvem skal have røntgen
+1799	Knogleømhed ved bagkanten eller spidsen af laterale malleol (distale 6 cm)
+1800	Knogleømhed ved bagkanten eller spidsen af mediale malleol (distale 6 cm)
+1801	Knogleømhed ved basis af femte metatars
+1802	Knogleømhed over os naviculare
+1803	Kan ikke tage 4 skridt, hverken umiddelbart efter skaden eller i akutmodtagelsen
+1804	Røntgen ikke nødvendig
+1805	Behandl som distorsion: kompression, tidlig belastning, analgetika. Kontrol ved manglende gang efter 5-7 dage.
+1806	Røntgen indiceret
+1807	Malleolømhed → røntgen af ankel. Ømhed i mellemfoden → røntgen af fod. Kan ikke støtte → røntgen af det smertende område.
+1808	Forudsætter smerter i malleolområdet eller mellemfoden. Upålidelig ved intoksikation, neuropati, anden distraherende skade eller udtalt hævelse.
+1809	Ottawa-reglen for knæ
+1810	Knæskade: hvem skal have røntgen
+1811	Alder ≥ 55 år
+1812	Isoleret ømhed over patella
+1813	Ømhed over caput fibulae
+1814	Kan ikke flektere til 90°
+1815	Bløddelsskade: analgetika og kontrol om 5-7 dage. Undersøg ligamenter og ekstensorapparat.
+1816	Bestil røntgen af knæ.
+1817	Til akutte skader < 7 dage gamle. Normalt røntgen udelukker ikke knæluksation med karskade: tjek pulsene.
+1818	Alvarado-score
+1819	Mistanke om appendicitis
+1820	Smerter vandret til højre fossa iliaca
+1821	Anoreksi (eller ketonstoffer i urinen)
+1822	Kvalme eller opkastning
+1823	Ømhed i højre fossa iliaca
+1824	Slipømhed
+1825	Temperatur ≥ 37,3 °C
+1826	Leukocytter > 10.000/mm³
+1827	Neutrofile > 75 % (venstreforskydning)
+1828	Lav sandsynlighed
+1829	Led efter en anden diagnose. Udskriv kun med revurdering inden for 12-24 timer.
+1830	Intermediær
+1831	Ultralyd eller CT og observation.
+1832	Høj sandsynlighed
+1833	Kirurgisk tilsyn, faste, analgetika, antibiotika. Billeddiagnostik hos de fleste voksne.
+1834	Overvurderer hos kvinder: altid graviditetstest, og tænk på gynækologiske årsager. Mindre pålidelig hos ældre: vær liberal med CT.
+1835	BISAP
+1836	Akut pankreatitis: tidlig sværhedsgrad
+1837	BUN > 25 mg/dl (karbamid > 8,9 mmol/l)
+1838	Påvirket mental status (GCS < 15)
+1839	SIRS: 2 eller flere kriterier
+1840	Alder > 60 år
+1841	Pleuraeffusion på billeddiagnostik
+1842	Lavere risiko
+1843	Sengeafsnit: moderat væske, analgetika, tidlig oral ernæring. Gentag efter 24-48 timer.
+1844	Højere risiko for organsvigt og død: monitoreret seng og vurdering til intensiv.
+1845	Bruger data fra de første 24 timer. SIRS: temperatur < 36 eller > 38 °C, puls > 90, respirationsfrekvens > 20 eller PaCO2 < 32 mmHg, leukocytter < 4.000 eller > 12.000 eller > 10 % stavkernede.
+1846	CIWA-Ar
+1847	Sværhedsgrad af alkoholabstinenser
+1848	Let kvalme, ingen opkastning
+1849	Mellem let og intermitterende kvalme: 2
+1850	Mellem let og intermitterende kvalme: 3
+1851	Intermitterende kvalme med tørre opkastninger
+1852	Mellem intermitterende og konstant: 5
+1853	Mellem intermitterende og konstant: 6
+1854	Konstant kvalme, hyppig opkastning
+1855	Tremor, strakte arme
+1856	Ikke synlig, kan føles mod fingerspidserne
+1857	Mellem følelig og moderat: 2
+1858	Mellem følelig og moderat: 3
+1859	Moderat med strakte arme
+1860	Mellem moderat og svær: 5
+1861	Mellem moderat og svær: 6
+1862	Svær, også uden strakte arme
+1863	Svedtendens
+1864	Ingen synlig sved
+1865	Knap mærkbar, fugtige håndflader
+1866	Mellem fugtige håndflader og svedperler: 2
+1867	Mellem fugtige håndflader og svedperler: 3
+1868	Svedperler på panden
+1869	Mellem svedperler og drivvåd: 5
+1870	Mellem svedperler og drivvåd: 6
+1871	Drivvåd af sved
+1872	Angst
+1873	Ingen, rolig
+1874	Let ængstelig
+1875	Mellem let og moderat: 2
+1876	Mellem let og moderat: 3
+1877	Moderat ængstelig eller på vagt
+1878	Mellem moderat og panik: 5
+1879	Mellem moderat og panik: 6
+1880	Akut panik
+1881	Uro
+1882	Normal aktivitet
+1883	Lidt mere end normalt
+1884	Mellem let og moderat: 2
+1885	Mellem let og moderat: 3
+1886	Moderat urolig og rastløs
+1887	Går konstant frem og tilbage eller kaster sig rundt
+1888	Taktile forstyrrelser (kløe, prikken og stikken, brænden)
+1889	Meget let
+1890	Let
+1891	Moderat svære hallucinationer
+1892	Svære hallucinationer
+1893	Ekstremt svære hallucinationer
+1894	Konstante hallucinationer
+1895	Auditive forstyrrelser
+1896	Visuelle forstyrrelser
+1897	Hovedpine eller trykken i hovedet
+1898	Moderat svær
+1899	Meget svær
+1900	Ekstremt svær
+1901	Orientering
+1902	Orienteret, kan lægge tal sammen i serie
+1903	Kan ikke lægge sammen i serie eller er usikker på datoen
+1904	Tager højst 2 dage fejl af datoen
+1905	Tager mere end 2 dage fejl af datoen
+1906	Desorienteret i sted eller egne data
+1907	Thiamin, væske, revurdér hver 4.-6. time. Mange instrukser giver benzodiazepin allerede fra 8 point.
+1908	Symptomstyret benzodiazepin: diazepam 10 mg p.o. eller lorazepam 2 mg ved leversygdom eller høj alder. Revurdér om 1 time.
+1909	Hurtig opmætning med benzodiazepin, monitoreret seng. Vurdér intensiv ved delirium, kramper eller manglende respons.
+1910	Kræver en patient, der kan kommunikere. Stiller ikke diagnosen: udeluk først infektion, hovedtraume og hypoglykæmi. Tidligere kramper eller delirium tremens: behandl også ved lav score.
+1911	ABCD2
+1912	Tidlig risiko for apopleksi efter TCI
+1913	Alder ≥ 60 år
+1914	BT ≥ 140/90 mmHg ved ankomst
+1915	Kliniske fund
+1916	Andet
+1917	Taleforstyrrelse uden parese
+1918	Ensidig parese
+1919	Varighed
+1920	< 10 min
+1921	10-59 min
+1922	≥ 60 min
+1923	Lavere score
+1924	Kræver stadig billeder af hjerne og kar og specialistvurdering inden for 24 timer ved nylig TCI. ASA.
+1925	Moderat risiko
+1926	Billeddiagnostik og karundersøgelse i dag. Dobbelt trombocythæmning i 21 dage ved start inden for 24 timer og uden blødningsrisiko.
+1927	Indlæg eller observér. Samme billeddiagnostik og dobbelt trombocythæmning.
+1928	Apopleksi efter 2 dage: 1,0 %, 4,1 % og 8,1 %. Udskriv ikke på scoren alene: carotisstenose og AFLI indgår ikke. Ved AFLI gives i stedet antikoagulation.
+1929	Hunt og Hess-skalaen
+1930	Klinisk sværhedsgrad af subaraknoidalblødning
+1931	Værste kliniske tilstand
+1932	Asymptomatisk eller let hovedpine og let nakkestivhed
+1933	Moderat til svær hovedpine, nakkestivhed, ingen udfald bortset fra kranienerveparese
+1934	Døsig, konfus eller let fokalt udfald
+1935	Stupor, moderat til svær hemiparese
+1936	Dybt koma, decerebreringsstilling
+1937	God grad
+1938	Kontrollér BT og smerter, nimodipin, akut neurokirurgi og tidlig aneurismebehandling.
+1939	Intermediær grad
+1940	Intensiv. Gentag CT ved forværring: led efter hydrocephalus og reblødning.
+1941	Dårlig grad
+1942	Sikr luftvejen, intensiv, akut ventrikeldræn ved hydrocephalus. Undlad ikke behandling alene ud fra graden.
+1943	Gradér efter den initiale resuscitering.
+1944	Canadian Syncope Risk Score
+1945	30-dages risiko efter synkope
+1946	Disposition for vasovagal synkope (varmt rum, langvarig ståen, frygt, smerter eller følelser)
+1947	Tidligere hjertesygdom
+1948	Et systolisk BT < 90 eller > 180 mmHg
+1949	Troponin over 99. percentil
+1950	Abnorm QRS-akse (< -30° eller > 100°)
+1951	QRS > 130 ms
+1952	Korrigeret QT > 480 ms
+1953	Diagnose ved afslutning i akutmodtagelsen
+1954	Hverken vasovagal eller kardiel
+1955	Vasovagal synkope
+1956	Kardiel synkope
+1957	Udskriv med rådgivning.
+1958	Udskriv med vanlig opfølgning.
+1959	Mellem risiko
+1960	Observér, eller arrangér hurtig ambulant monitorering, fælles beslutning.
+1961	Indlæg med telemetri og kardiologisk vurdering.
+1962	Meget høj risiko
+1963	Indlæg med kontinuerlig monitorering. Akut kardiologisk tilsyn.
+1964	Brug kun, når ingen alvorlig årsag er fundet i akutmodtagelsen. Troponin kun ved klinisk indikation: er det ikke bestilt, 0 point. Hjertesygdom: koronar, klap, kardiomyopati, hjerteinsufficiens eller arytmi.
+1965	Forenklet PESI
+1966	Bekræftet LE: tidlig mortalitet og ambulant behandling
+1967	Alder > 80 år
+1968	Cancer
+1969	Kronisk hjerteinsufficiens eller kronisk lungesygdom
+1970	Hjertefrekvens ≥ 110/min
+1971	Systolisk BT < 100 mmHg
+1972	SpO2 < 90 %
+1973	30-dages mortalitet ca. 1 %. Hjemmebehandling, hvis ingen højresidig dysfunktion, ingen blødningsrisiko og god støtte.
+1974	Ikke lav risiko
+1975	30-dages mortalitet ca. 11 %. Indlæg. Troponin og billeddiagnostik af højre ventrikel.
+1976	Shock eller vedvarende hypotension er højrisiko-LE uanset score: vurdér reperfusion.
+1977	TIMI-score for UAP/NSTEMI
+1978	Risiko ved akut koronart syndrom uden ST-elevation
+1979	≥ 3 koronare risikofaktorer
+1980	Kendt koronarstenose ≥ 50 %
+1981	ASA inden for de seneste 7 dage
+1982	≥ 2 anginaanfald inden for de seneste 24 timer
+1983	ST-deviation ≥ 0,5 mm
+1984	Forhøjede hjertemarkører
+1985	Serielt EKG og troponin. Tillader ikke i sig selv udskrivelse.
+1986	Indlæg, antitrombotisk behandling, oftest tidlig invasiv strategi.
+1987	Indlæg på hjerteafsnit. Tidlig KAG, inden for 24 timer.
+1988	Hændelser inden for 14 dage: 0-1 point 4,7 %, 2 point 8,3 %, 3 point 13,2 %, 4 point 19,9 %, 5 point 26,2 %, 6-7 point 40,9 %. Ustabilitet eller refraktære smerter: straks KAG uanset score.
+1989	Killip-klassifikation
+1990	Hjerteinsufficiens ved myokardieinfarkt
+1991	Kliniske fund
+1992	I: ingen tegn på hjerteinsufficiens
+1993	II: krepitation i nedre halvdel af lungerne, tredje hjertelyd eller halsvenestase
+1994	III: akut lungeødem
+1995	IV: kardiogent shock
+1996	Klasse I
+1997	Vanlig infarktbehandling og reperfusion.
+1998	Klasse II
+1999	Loop-diuretikum ved stase. Undgå tidlig i.v. betablokker.
+2000	Klasse III
+2001	NIV, nitrater hvis BT tillader det, diuretikum. Akut KAG.
+2002	Klasse IV
+2003	Akut revaskularisering uanset tid fra debut. Noradrenalin, ekko, intensiv.
+2004	Den oprindelige mortalitet fra 1967 var 6 %, 17 %, 38 % og 81 %. Den er langt lavere i dag, men rangordenen gælder stadig.
+2005	Child-Pugh
+2006	Sværhedsgrad af cirrose
+2007	Albumin
+2008	> 3,5 g/dl
+2009	2,8-3,5 g/dl
+2010	< 2,8 g/dl
+2011	INR
+2012	Ascites
+2013	Let eller medicinsk kontrolleret
+2014	Moderat til svær eller refraktær
+2015	Encefalopati
+2016	Grad 1-2
+2017	Grad 3-4
+2018	Klasse A
+2019	Kompenseret. Vanlig opfølgning.
+2020	Klasse B
+2021	Betydelig påvirkning. Justér lægemidler med hepatisk metabolisme.
+2022	Klasse C
+2023	Dekompenseret. Undgå NSAID og sedativa. Konferér med hepatolog og transplantationscenter.
+2024	Ved varicelblødning, klasse C (10-13) eller klasse B > 7 med aktiv blødning ved endoskopi: overvej tidlig TIPS inden for 72 timer.
+2025	RASS
+2026	Sedation og agitation
+2027	Observér, tal så til patienten, stimulér derefter
+2028	0: vågen og rolig
+2029	+4: voldsom, til fare for personalet
+2030	+3: meget agiteret, trækker i slanger
+2031	+2: agiteret, kæmper mod respiratoren
+2032	+1: rastløs, ængstelig
+2033	-1: døsig, øjenkontakt > 10 s på tiltale
+2034	-2: let sederet, øjenkontakt < 10 s på tiltale
+2035	-3: bevæger sig eller åbner øjnene på tiltale, ingen øjenkontakt
+2036	-4: intet respons på tiltale, bevæger sig ved fysisk stimulation
+2037	-5: intet respons overhovedet
+2038	Dyb sedation
+2039	Reducér sedation, medmindre dyb sedation er tilsigtet: neuromuskulær blokade, svær ARDS, status epilepticus, forhøjet intrakranielt tryk.
+2040	Sædvanligt mål
+2041	Let sedation eller rolig. Fasthold.
+2042	Rastløs
+2043	Led efter smerter, hypoksæmi, fyldt blære, delirium. Analgesi først.
+2044	Agiteret
+2045	Beskyt luftvejen og personalet. Korrigér hypoksæmi, smerter og respiratorasynkroni, justér derefter sedationen.
+2046	Delirium kan ikke vurderes ved -4 eller -5.
+2047	4AT
+2048	Delirium på under 2 minutter
+2049	Vågenhed
+2050	Normal, eller søvnig < 10 s efter vækning og derefter normal
+2051	Tydeligt abnorm
+2052	AMT4: alder, fødselsdato, sted, årstal
+2053	Ingen fejl
+2054	1 fejl
+2055	2 eller flere fejl eller ikke testbar
+2056	Opmærksomhed: årets måneder baglæns
+2057	7 måneder eller mere korrekt
+2058	Begynder, men < 7 måneder, eller nægter
+2059	Ikke testbar: dårlig, døsig, uopmærksom
+2060	Akut ændring eller fluktuerende forløb
+2061	Delirium usandsynligt
+2062	Svær kognitiv svækkelse også usandsynlig. Gentag ved mangelfuld anamnese, eller hvis patienten ændrer sig.
+2063	Mulig kognitiv svækkelse
+2064	Delirium mindre sandsynligt, men ikke udelukket. Spørg de pårørende om habitualtilstanden.
+2065	Muligt delirium
+2066	Find årsagen nu: infektion, lægemidler, urinretention, smerter, hypoksæmi, blodsukker, natrium, hovedtraume.
+2067	Akut ændring: tegn på betydelig ændring i vågenhed, kognition eller mental funktion de seneste 2 uger, fortsat til stede de seneste 24 timer.
+2068	Shock-indeks
+2069	Skjult hypovolæmi ved traume: puls divideret med systolisk BT
+2070	Puls divideret med systolisk BT
+2071	0,6 til < 1,0
+2072	1,0 til < 1,4
+2073	Intet shock
+2074	Bliv ved med at revurdere: udviklingen betyder mere end en enkelt værdi.
+2075	Let shock eller normal
+2076	Værdier op til 0,7 er normale i hvile. Over 0,9 leder du aktivt efter blødning.
+2077	Moderat shock
+2078	Find og stop blødningen. Blodprodukter klar, tranexamsyre hvis < 3 timer fra traumet.
+2079	Svært shock
+2080	Aktivér massiv transfusion og øjeblikkelig blødningskontrol.
+2081	Pointene angiver kun intervallet. Eksempel: puls 110 og systolisk 100 = 1,1. Falsk lavt ved betablokker, pacemaker, høj alder eller hos atleter. Ved postpartum-blødning er ≥ 0,9 allerede en alarm.
+2082	LRINEC
+2083	Nekrotiserende fasciitis: laboratorierisiko
+2084	CRP ≥ 150 mg/l
+2085	Leukocytter pr. mm³
+2086	Natrium < 135 mEq/l
+2087	Kreatinin > 1,6 mg/dl [141 mikromol/l]
+2088	Glukose > 180 mg/dl [10 mmol/l]
+2089	Lav score
+2090	Udelukker det IKKE. Ring alligevel til kirurgen, hvis smerterne er uforholdsmæssige.
+2091	Stærk mistanke: kirurgisk tilsyn nu, bredspektret antibiotika.
+2092	Meget sandsynligt: akut kirurgisk eksploration, antibiotika inkl. clindamycin eller linezolid.
+2093	Lav sensitivitet. Diagnosen er klinisk og kirurgisk: udsæt aldrig eksploration for en score eller et billede.
+2094	LEMON
+2095	Forudsig en vanskelig intubation
+2096	Look: ansigtstraume
+2097	Look: store fortænder
+2098	Look: skæg eller overskæg
+2099	Look: stor tunge
+2100	Evaluate: gabeevne < 3 fingre
+2101	Evaluate: hage til hyoid < 3 fingre
+2102	Evaluate: hyoid til incisura thyroidea < 2 fingre
+2103	Mallampati III eller IV
+2104	Obstruktion: epiglottitis, absces, tumor, hæmatom, stridor
+2105	Nedsat nakkebevægelighed eller halskrave
+2106	Ingen prædiktorer
+2107	Kan stadig være vanskelig: hav altid en plan B og en supraglottisk luftvej klar.
+2108	Mulig vanskelig luftvej
+2109	Mest erfarne operatør, videolaryngoskop og bougie først, optimal præoxygenering, sæt til kirurgisk luftvej åbnet. Overvej vågen teknik.
+2110	Flere point betyder større vanskelighed, men der er ingen valideret grænse. Obstruktion alene er nok til at tilkalde hjælp.
+2111	Centor-score modificeret af McIsaac
+2112	Ondt i halsen: hvem skal testes for streptokokker
+2113	Temperatur > 38 °C
+2114	Ingen hoste
+2115	Ømme forreste halsglandler
+2116	Hævede tonsiller eller belægninger
+2117	15-44 år
+2118	≥ 45 år
+2119	Ingen test, ingen antibiotika. Symptomatisk behandling.
+2120	Hurtigtest eller dyrkning. Kun antibiotika ved positivt svar.
+2121	Test, og behandl ved positivt svar. Haves ingen test, overvejes antibiotika.
+2122	Udeluk først den farlige halsbetændelse: savlen, trismus, stridor, grødet stemme, hævet hals. Ved behandling: phenoxymethylpenicillin 500 mg p.o. hver 12. time i 10 dage.
+2123	FOUR-score
+2124	Koma, også valid hos den intuberede patient
+2125	Øjenrespons
+2126	Åbne eller åbnes, følger eller blinker på opfordring
+2127	Åbne, men følger ikke
+2128	Lukkede, åbnes ved høj stemme
+2129	Lukkede, åbnes ved smerte
+2130	Lukkede ved smerte
+2131	Motorisk respons
+2132	Tommelfinger op, knytnæve eller V-tegn
+2133	Lokaliserer smerte
+2134	Fleksion ved smerte
+2135	Ekstension ved smerte
+2136	Intet respons eller generaliseret myoklon status
+2137	Hjernestammereflekser
+2138	Pupil- og corneareflekser til stede
+2139	Én pupil dilateret og lysstiv
+2140	Pupil- eller corneareflekser ophævet
+2141	Pupil- og corneareflekser ophævet
+2142	Pupil-, cornea- og hostereflekser ophævet
+2143	Respiration
+2144	Ikke intuberet, regelmæssig respiration
+2145	Ikke intuberet, Cheyne-Stokes
+2146	Ikke intuberet, uregelmæssig
+2147	Trækker vejret over respiratorfrekvensen
+2148	Trækker vejret på respiratorfrekvensen eller apnø
+2149	Intet respons
+2150	Udeluk sedation, hypotermi, forgiftning og neuromuskulær blokade. Overvej derefter formel hjernedødsundersøgelse.
+2151	Svært påvirket
+2152	Sikr luftvejen, akut CT, behandl forhøjet intrakranielt tryk ved tegn på inkarceration.
+2153	Påvirket
+2154	Find årsagen. Gentag hver time: et fald er en alarm.
+2155	Ingen påvirkning på denne skala.
+2156	Intervallerne er beskrivende: der findes ingen universel grænse. Jo lavere total, desto højere mortalitet.
+2157	Revised Trauma Score (triage)
+2158	Traumetriage ved første kontakt
+2159	Ingen livstegn
+2160	Behandl som traumatisk hjertestop: reversible årsager først, medmindre det er udsigtsløst.
+2161	Kritisk
+2162	Øjeblikkelig resuscitering og traumeteam. Overflyt til traumecenter.
+2163	Haster
+2164	Vurdering på traumecenter eller ved traumeteam.
+2165	Normal fysiologi
+2166	Udelukker ikke alvorlig skade: overvej mekanisme, anatomi og alder.
+2167	Uvægtet triageversion (0-12), ikke den vægtede til prædiktion af overlevelse.
+2168	Tokyo-sværhedsgrad: akut kolecystitis
+2169	Sværhedsgrad, når kolecystitis er diagnosticeret
+2170	Hypotension med behov for dopamin ≥ 5 mcg/kg/min eller noradrenalin uanset dosis (grad III)
+2171	Nedsat bevidsthedsniveau (grad III)
+2172	PaO2/FiO2 < 300 (grad III)
+2173	Oliguri eller kreatinin > 2,0 mg/dl [177 mikromol/l] (grad III)

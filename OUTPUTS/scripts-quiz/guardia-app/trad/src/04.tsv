@@ -1,0 +1,596 @@
+1578	Observe: serial ECG and troponin, cardiology assessment, noninvasive testing.
+1579	Admit. Treat as acute coronary syndrome and discuss early angiography.
+1580	Not for STEMI, instability or an obvious alternative such as dissection. Major events at 6 weeks: about 1.7%, 17% and 50%. Risk factors: hypertension, high cholesterol, diabetes, obesity, smoking, family history.
+1581	CHA2DS2-VASc
+1582	Stroke risk in atrial fibrillation
+1583	Heart failure or LV dysfunction
+1584	Hypertension
+1585	< 65 years
+1586	65-74 years
+1587	≥ 75 years
+1588	Diabetes
+1589	Previous stroke, TIA or systemic embolism
+1590	Vascular disease (myocardial infarction, peripheral artery disease, aortic plaque)
+1591	Female sex
+1592	No anticoagulation for stroke prevention.
+1593	Low to intermediate
+1594	If the only point is female sex: no anticoagulation. Man with 1 point: consider it.
+1595	Man ≥ 2 or woman ≥ 3: anticoagulate, direct oral anticoagulant preferred. Woman with 2: consider it.
+1596	Moderate or severe mitral stenosis or a mechanical valve: warfarin regardless of the score. ESC 2024 uses the version without sex (CHA2DS2-VA): consider from 1, recommend from 2. Cardioversion needs its own anticoagulation plan.
+1597	HAS-BLED
+1598	Bleeding risk on anticoagulants
+1599	Uncontrolled hypertension (systolic > 160 mmHg)
+1600	Abnormal renal function (dialysis, transplant or creatinine > 2.26 mg/dL [200 mcmol/L])
+1601	Abnormal liver function (cirrhosis, bilirubin > 2 times or transaminases > 3 times normal)
+1602	Previous stroke
+1603	Previous major bleeding or predisposition
+1604	Labile INR on warfarin
+1605	Age > 65 years
+1606	Antiplatelet drugs or NSAIDs
+1607	Alcohol ≥ 8 drinks per week
+1608	Low to moderate risk
+1609	Anticoagulate if indicated. Usual follow-up.
+1610	Correct modifiable factors: BP, NSAIDs, alcohol, INR. Review early.
+1611	A high score is not a reason to withhold anticoagulation.
+1612	NIHSS
+1613	Stroke severity
+1614	1a. Level of consciousness
+1615	Alert
+1616	Drowsy, arouses to minor stimulation
+1617	Needs repeated or painful stimulation
+1618	Coma or reflex responses only
+1619	1b. Questions: month and age
+1620	Both correct
+1621	One correct
+1622	None correct
+1623	1c. Commands: close eyes, make a fist
+1624	Both performed
+1625	One performed
+1626	None performed
+1627	2. Horizontal gaze
+1628	Partial palsy
+1629	Forced deviation
+1630	3. Visual fields
+1631	Partial hemianopia
+1632	Complete hemianopia
+1633	Bilateral or blind
+1634	4. Facial palsy
+1635	Minor
+1636	Partial (lower face)
+1637	Complete
+1638	5a. Left arm, 10 seconds
+1639	No drift
+1640	Drifts, does not hit the bed
+1641	Some effort against gravity
+1642	No effort against gravity
+1643	No movement
+1644	5b. Right arm, 10 seconds
+1645	6a. Left leg, 5 seconds
+1646	6b. Right leg, 5 seconds
+1647	7. Limb ataxia
+1648	Absent
+1649	One limb
+1650	Two limbs
+1651	8. Sensation
+1652	Mild to moderate loss
+1653	Severe or total loss
+1654	9. Language
+1655	Mild to moderate aphasia
+1656	Severe aphasia
+1657	Mute or global aphasia
+1658	10. Dysarthria
+1659	Mild to moderate
+1660	Severe or unintelligible
+1661	11. Extinction and neglect
+1662	One modality
+1663	Severe or more than one modality
+1664	No scored deficit
+1665	Does not exclude stroke: check gait, balance and transient symptoms.
+1666	Minor stroke
+1667	If the deficit is disabling, treat as an acute stroke: assess thrombolysis. If not disabling, dual antiplatelet once hemorrhage is excluded.
+1668	Moderate stroke
+1669	Thrombolysis if within the window and no contraindication. CT angiography: from 6 points assess thrombectomy.
+1670	Moderate to severe stroke
+1671	Thrombolysis if eligible and urgent thrombectomy assessment. Stroke unit.
+1672	Severe stroke
+1673	Same reperfusion assessment. Watch airway and cerebral edema. ICU or stroke unit.
+1674	Score what the patient does, not what you think they can do. It underestimates posterior circulation stroke. Amputation, joint fusion or intubation: mark as untestable, 0 points.
+1675	qSOFA
+1676	Suspected infection: risk of poor outcome
+1677	Respiratory rate ≥ 22/min
+1678	Altered mental status (GCS < 15)
+1679	Systolic BP ≤ 100 mmHg
+1680	Not high risk by qSOFA
+1681	Does not exclude sepsis. If you suspect it: lactate, NEWS2 and SOFA.
+1682	Treat as possible sepsis: lactate, cultures, early antibiotics, look for organ dysfunction, close monitoring.
+1683	The Surviving Sepsis Campaign advises against qSOFA as the only screening tool because of its low sensitivity.
+1684	SOFA
+1685	Organ dysfunction in suspected sepsis
+1686	Respiration: PaO2/FiO2 in mmHg
+1687	200-299, or < 200 without ventilatory support
+1688	100-199 with ventilatory support
+1689	< 100 with ventilatory support
+1690	Platelets × 1000/mm³
+1691	Bilirubin in mg/dL [mcmol/L]
+1692	Cardiovascular (doses in mcg/kg/min for ≥ 1 h)
+1693	MAP ≥ 70 mmHg
+1694	MAP < 70 mmHg
+1695	Dopamine ≤ 5 or any dobutamine
+1696	Dopamine > 5, or epinephrine or norepinephrine ≤ 0.1
+1697	Dopamine > 15, or epinephrine or norepinephrine > 0.1
+1698	Creatinine in mg/dL [mcmol/L] or urine output
+1699	3.5-4.9 [300-440] or urine < 500 ml/day
+1700	≥ 5.0 [> 440] or urine < 200 ml/day
+1701	No significant dysfunction
+1702	Sepsis unlikely by definition, but reassess if infection is suspected.
+1703	Organ dysfunction
+1704	If it is an acute rise of ≥ 2 points due to infection: sepsis. Antibiotics, lactate, fluids, source control.
+1705	Moderate to severe dysfunction
+1706	Sepsis with several organs involved: ICU assessment.
+1707	Severe multiorgan dysfunction
+1708	ICU now. Very high mortality.
+1709	What counts is the change from baseline (assume 0 if there is no known previous disease). A rise ≥ 2 points carries about 10% hospital mortality. An updated SOFA-2 with different cut-offs was published in 2025: this is the original used in the Sepsis-3 definition.
+1710	NEWS2
+1711	Early detection of deterioration
+1712	Respiratory rate per min
+1713	SpO2: scale 1 for most patients, scale 2 only for confirmed hypercapnic failure (target 88-92%)
+1714	Scale 1: ≥ 96%
+1715	Scale 1: 94-95%
+1716	Scale 1: 92-93%
+1717	Scale 1: ≤ 91%
+1718	Scale 2: 88-92%, or ≥ 93% on air
+1719	Scale 2: 86-87%, or 93-94% on oxygen
+1720	Scale 2: 84-85%, or 95-96% on oxygen
+1721	Scale 2: ≤ 83%, or ≥ 97% on oxygen
+1722	Air or oxygen
+1723	Room air
+1724	Supplemental oxygen
+1725	Systolic BP in mmHg
+1726	Pulse per min
+1727	Consciousness
+1728	New confusion, or responds only to voice or pain, or unresponsive
+1729	Temperature
+1730	36.1-38.0 °C
+1731	35.1-36.0 °C
+1732	38.1-39.0 °C
+1733	≥ 39.1 °C
+1734	≤ 35.0 °C
+1735	Low
+1736	Ward-level monitoring: every 12 h with 0 points, every 4-6 h with 1-4. If any single parameter scores 3: urgent review and hourly checks.
+1737	Medium
+1738	Urgent medical review. Observations at least hourly. Think sepsis.
+1739	High
+1740	Emergency assessment by the critical care team. Continuous monitoring.
+1741	Not for patients under 16 years or in pregnancy.
+1742	Glasgow-Blatchford score
+1743	Upper GI bleeding: who can go home
+1744	BUN in mg/dL [urea in mmol/L]
+1745	Hemoglobin in g/dL
+1746	Man ≥ 13 or woman ≥ 12
+1747	Man 12.0-12.9
+1748	Man 10.0-11.9
+1749	Man < 10
+1750	Woman 10.0-11.9
+1751	Woman < 10
+1752	Pulse ≥ 100/min
+1753	Melena
+1754	Syncope
+1755	Liver disease
+1756	Heart failure
+1757	Very low risk
+1758	Discharge with early outpatient endoscopy if there is no other reason to admit.
+1759	Needs admission
+1760	Proton pump inhibitor, resuscitation and endoscopy within 24 h.
+1761	High probability of needing endoscopic treatment or transfusion. Monitored bed, resuscitate, endoscopy within 24 h once stable.
+1762	The only validated discharge threshold is 0-1.
+1763	Canadian CT head rule
+1764	Minor head injury: who needs CT
+1765	GCS < 15 at 2 h after injury (high risk)
+1766	Suspected open or depressed skull fracture (high risk)
+1767	Any sign of basal skull fracture (high risk)
+1768	Vomiting ≥ 2 episodes (high risk)
+1769	Age ≥ 65 years (high risk)
+1770	Amnesia of ≥ 30 min before the impact (medium risk)
+1771	Dangerous mechanism: pedestrian struck, ejected, fall > 1 m or 5 stairs (medium risk)
+1772	No CT needed
+1773	Discharge with written warning signs and a companion if the rest of the assessment is normal.
+1774	CT indicated
+1775	Request head CT. High-risk criteria predict neurosurgical intervention.
+1776	Only for GCS 13-15 with witnessed loss of consciousness, amnesia or disorientation. Do not apply with anticoagulants, bleeding disorder, seizure, focal deficit, pregnancy or age < 16: decide CT directly.
+1777	Canadian C-spine rule
+1778	Cervical imaging in alert, stable trauma
+1779	Dangerous mechanism: fall ≥ 1 m or 5 stairs, axial load, high-speed crash, rollover, ejection, motorized recreational vehicle, bicycle collision
+1780	Paresthesias in the limbs
+1781	NO low-risk factor present. Low-risk factors: simple rear-end crash, sitting in the ED, walking at any time, delayed neck pain, no midline tenderness
+1782	Cannot actively rotate the neck 45° left and right
+1783	No imaging needed
+1784	Remove the collar.
+1785	Image the cervical spine
+1786	Keep immobilization and request CT.
+1787	Only GCS 15 and stable. Do not test rotation if there is any high-risk factor or no low-risk factor: image first. Not for known vertebral disease, previous cervical surgery, acute paralysis, pregnancy or age < 16.
+1788	NEXUS criteria
+1789	Cervical imaging in blunt trauma
+1790	Midline cervical tenderness
+1791	Focal neurologic deficit
+1792	Altered level of alertness
+1793	Intoxication
+1794	Painful distracting injury
+1795	Clinical clearance of the cervical spine.
+1796	Less reliable over 65 years: use a low threshold for CT.
+1797	Ottawa ankle and foot rules
+1798	Ankle or foot sprain: who needs an X-ray
+1799	Bone tenderness at the posterior edge or tip of the lateral malleolus (distal 6 cm)
+1800	Bone tenderness at the posterior edge or tip of the medial malleolus (distal 6 cm)
+1801	Bone tenderness at the base of the fifth metatarsal
+1802	Bone tenderness at the navicular
+1803	Unable to take 4 steps, both immediately and in the ED
+1804	No X-ray needed
+1805	Treat as a sprain: compression, early loading, analgesia. Review if not walking in 5-7 days.
+1806	X-ray indicated
+1807	Malleolar tenderness → ankle views. Midfoot tenderness → foot views. Cannot bear weight → views of the painful zone.
+1808	Requires pain in the malleolar zone or midfoot. Not reliable with intoxication, neuropathy, other distracting injury or marked swelling.
+1809	Ottawa knee rule
+1810	Knee injury: who needs an X-ray
+1811	Age ≥ 55 years
+1812	Isolated tenderness of the patella
+1813	Tenderness at the head of the fibula
+1814	Unable to flex to 90°
+1815	Soft tissue injury: analgesia and review in 5-7 days. Examine ligaments and extensor mechanism.
+1816	Request knee views.
+1817	For acute injuries < 7 days old. A normal X-ray does not exclude knee dislocation with vascular injury: check the pulses.
+1818	Alvarado score
+1819	Suspected appendicitis
+1820	Pain migrated to the right lower quadrant
+1821	Anorexia (or ketones in urine)
+1822	Nausea or vomiting
+1823	Right lower quadrant tenderness
+1824	Rebound tenderness
+1825	Temperature ≥ 37.3 °C
+1826	White cells > 10,000/mm³
+1827	Neutrophils > 75% (left shift)
+1828	Low probability
+1829	Look for another diagnosis. Discharge only with reassessment in 12-24 h.
+1830	Intermediate
+1831	Ultrasound or CT and observation.
+1832	High probability
+1833	Surgical consultation, nil by mouth, analgesia, antibiotics. Imaging in most adults.
+1834	It overestimates in women: pregnancy test always and think of gynecologic causes. Less reliable in older patients: low threshold for CT.
+1835	BISAP
+1836	Acute pancreatitis: early severity
+1837	BUN > 25 mg/dL (urea > 8.9 mmol/L)
+1838	Impaired mental status (GCS < 15)
+1839	SIRS: 2 or more criteria
+1840	Age > 60 years
+1841	Pleural effusion on imaging
+1842	Lower risk
+1843	Ward: moderate fluids, analgesia, early oral feeding. Repeat at 24-48 h.
+1844	Higher risk of organ failure and death: monitored bed and ICU assessment.
+1845	Uses data from the first 24 h. SIRS: temperature < 36 or > 38 °C, pulse > 90, respiratory rate > 20 or PaCO2 < 32 mmHg, white cells < 4,000 or > 12,000 or > 10% bands.
+1846	CIWA-Ar
+1847	Alcohol withdrawal severity
+1848	Mild nausea, no vomiting
+1849	Between mild and intermittent nausea: 2
+1850	Between mild and intermittent nausea: 3
+1851	Intermittent nausea with dry heaves
+1852	Between intermittent and constant: 5
+1853	Between intermittent and constant: 6
+1854	Constant nausea, frequent vomiting
+1855	Tremor, arms extended
+1856	Not visible, felt fingertip to fingertip
+1857	Between felt and moderate: 2
+1858	Between felt and moderate: 3
+1859	Moderate with arms extended
+1860	Between moderate and severe: 5
+1861	Between moderate and severe: 6
+1862	Severe, even with arms not extended
+1863	Sweating
+1864	None visible
+1865	Barely perceptible, moist palms
+1866	Between moist palms and beads: 2
+1867	Between moist palms and beads: 3
+1868	Beads of sweat on the forehead
+1869	Between beads and drenching: 5
+1870	Between beads and drenching: 6
+1871	Drenching sweats
+1872	Anxiety
+1873	None, at ease
+1874	Mildly anxious
+1875	Between mild and moderate: 2
+1876	Between mild and moderate: 3
+1877	Moderately anxious or guarded
+1878	Between moderate and panic: 5
+1879	Between moderate and panic: 6
+1880	Acute panic
+1881	Agitation
+1882	Normal activity
+1883	Slightly more than normal
+1884	Between slight and moderate: 2
+1885	Between slight and moderate: 3
+1886	Moderately fidgety and restless
+1887	Paces constantly or thrashes about
+1888	Tactile disturbances (itching, pins and needles, burning)
+1889	Very mild
+1890	Mild
+1891	Moderately severe hallucinations
+1892	Severe hallucinations
+1893	Extremely severe hallucinations
+1894	Continuous hallucinations
+1895	Auditory disturbances
+1896	Visual disturbances
+1897	Headache or fullness in the head
+1898	Moderately severe
+1899	Very severe
+1900	Extremely severe
+1901	Orientation
+1902	Oriented, can do serial additions
+1903	Cannot do serial additions or unsure of the date
+1904	Date wrong by up to 2 days
+1905	Date wrong by more than 2 days
+1906	Disoriented to place or person
+1907	Thiamine, hydration, reassess every 4-6 h. Many protocols already give a benzodiazepine from 8 points.
+1908	Symptom-triggered benzodiazepine: diazepam 10 mg PO, or lorazepam 2 mg if liver disease or older age. Reassess in 1 h.
+1909	Front-loading benzodiazepine, monitored bed. Assess ICU if delirium, seizures or no response.
+1910	It requires a patient who can communicate. It does not diagnose withdrawal: exclude infection, head injury and hypoglycemia first. Previous seizures or delirium tremens: treat even with a low score.
+1911	ABCD2
+1912	Early stroke risk after TIA
+1913	Age ≥ 60 years
+1914	BP ≥ 140/90 mmHg at presentation
+1915	Clinical features
+1916	Other
+1917	Speech disturbance without weakness
+1918	Unilateral weakness
+1919	Duration
+1920	< 10 min
+1921	10-59 min
+1922	≥ 60 min
+1923	Lower score
+1924	Still needs brain and vessel imaging and specialist review within 24 h if the TIA is recent. Aspirin.
+1925	Moderate risk
+1926	Imaging and vascular study today. Dual antiplatelet for 21 days if started within 24 h and no bleeding risk.
+1927	Admit or observe. Same imaging and dual antiplatelet treatment.
+1928	Stroke at 2 days: 1.0%, 4.1% and 8.1%. Do not use it alone to discharge: carotid stenosis and atrial fibrillation are not scored. With atrial fibrillation, anticoagulate instead.
+1929	Hunt and Hess scale
+1930	Clinical severity of subarachnoid hemorrhage
+1931	Worst clinical state
+1932	Asymptomatic, or mild headache and slight neck stiffness
+1933	Moderate to severe headache, neck stiffness, no deficit except cranial nerve palsy
+1934	Drowsy, confused or mild focal deficit
+1935	Stupor, moderate to severe hemiparesis
+1936	Deep coma, decerebrate posture
+1937	Good grade
+1938	Control BP and pain, nimodipine, urgent neurosurgery and early aneurysm treatment.
+1939	Intermediate grade
+1940	ICU. Repeat CT if worse: look for hydrocephalus and rebleeding.
+1941	Poor grade
+1942	Secure the airway, ICU, urgent ventricular drain if hydrocephalus. Do not withhold treatment from the grade alone.
+1943	Grade after initial resuscitation.
+1944	Canadian syncope risk score
+1945	30-day risk after syncope
+1946	Predisposition to vasovagal syncope (warm place, prolonged standing, fear, pain or emotion)
+1947	History of heart disease
+1948	Any systolic BP < 90 or > 180 mmHg
+1949	Troponin above the 99th percentile
+1950	Abnormal QRS axis (< -30° or > 100°)
+1951	QRS > 130 ms
+1952	Corrected QT > 480 ms
+1953	Diagnosis at the end of the ED visit
+1954	Neither vasovagal nor cardiac
+1955	Vasovagal syncope
+1956	Cardiac syncope
+1957	Discharge with advice.
+1958	Discharge with routine follow-up.
+1959	Medium risk
+1960	Observe or arrange prompt ambulatory monitoring, shared decision.
+1961	Admit with ECG monitoring and cardiology.
+1962	Very high risk
+1963	Admit with continuous monitoring. Urgent cardiology.
+1964	Apply only when no serious cause was found in the ED. Troponin only if clinically indicated: if not requested, 0 points. Heart disease: coronary, valvular, cardiomyopathy, heart failure or arrhythmia.
+1965	Simplified PESI
+1966	Confirmed PE: early mortality and outpatient care
+1967	Age > 80 years
+1968	Cancer
+1969	Chronic heart failure or chronic lung disease
+1970	Heart rate ≥ 110/min
+1971	Systolic BP < 100 mmHg
+1972	SpO2 < 90%
+1973	30-day mortality about 1%. Home treatment if no right ventricular dysfunction, no bleeding risk and good support.
+1974	Not low risk
+1975	30-day mortality about 11%. Admit. Troponin and right ventricular imaging.
+1976	Shock or persistent hypotension is high-risk PE whatever the score: assess reperfusion.
+1977	TIMI score for UA/NSTEMI
+1978	Risk in non-ST-elevation acute coronary syndrome
+1979	≥ 3 coronary risk factors
+1980	Known coronary stenosis ≥ 50%
+1981	Aspirin use in the last 7 days
+1982	≥ 2 angina episodes in the last 24 h
+1983	ST deviation ≥ 0.5 mm
+1984	Elevated cardiac markers
+1985	Serial ECG and troponin. It does not by itself allow discharge.
+1986	Admit, antithrombotic treatment, early invasive strategy usually favored.
+1987	Admit to a coronary unit. Early angiography, within 24 h.
+1988	14-day events: 0-1 point 4.7%, 2 points 8.3%, 3 points 13.2%, 4 points 19.9%, 5 points 26.2%, 6-7 points 40.9%. Instability or refractory pain: immediate angiography whatever the score.
+1989	Killip classification
+1990	Heart failure in myocardial infarction
+1991	Clinical findings
+1992	I: no signs of heart failure
+1993	II: crackles in the lower half of the lungs, third heart sound or raised jugular pressure
+1994	III: acute pulmonary edema
+1995	IV: cardiogenic shock
+1996	Class I
+1997	Standard infarction treatment and reperfusion.
+1998	Class II
+1999	Loop diuretic if congested. Avoid early IV beta-blocker.
+2000	Class III
+2001	Noninvasive ventilation, nitrates if BP allows, diuretic. Emergency angiography.
+2002	Class IV
+2003	Emergency revascularization whatever the time from onset. Norepinephrine, echo, ICU.
+2004	Original 1967 mortality was 6%, 17%, 38% and 81%. It is much lower today, but the order still holds.
+2005	Child-Pugh
+2006	Severity of cirrhosis
+2007	Albumin
+2008	> 3.5 g/dL
+2009	2.8-3.5 g/dL
+2010	< 2.8 g/dL
+2011	INR
+2012	Ascites
+2013	Mild or controlled with drugs
+2014	Moderate to severe or refractory
+2015	Encephalopathy
+2016	Grade 1-2
+2017	Grade 3-4
+2018	Class A
+2019	Compensated. Usual follow-up.
+2020	Class B
+2021	Significant impairment. Adjust drugs with hepatic metabolism.
+2022	Class C
+2023	Decompensated. Avoid NSAIDs and sedatives. Discuss with hepatology and transplant.
+2024	In variceal bleeding, class C (10-13) or class B > 7 with active bleeding at endoscopy: consider early TIPS within 72 h.
+2025	RASS
+2026	Sedation and agitation
+2027	Observe, then speak, then stimulate
+2028	0: alert and calm
+2029	+4: combative, danger to staff
+2030	+3: very agitated, pulls tubes
+2031	+2: agitated, fights the ventilator
+2032	+1: restless, anxious
+2033	-1: drowsy, eye contact > 10 s to voice
+2034	-2: light sedation, eye contact < 10 s to voice
+2035	-3: moves or opens eyes to voice, no eye contact
+2036	-4: no response to voice, moves to physical stimulation
+2037	-5: no response at all
+2038	Deep sedation
+2039	Reduce sedation unless deep sedation is intended: neuromuscular block, severe ARDS, status epilepticus, raised intracranial pressure.
+2040	Usual target
+2041	Light sedation or calm. Maintain.
+2042	Restless
+2043	Look for pain, hypoxemia, full bladder, delirium. Analgesia first.
+2044	Agitated
+2045	Protect the airway and staff. Correct hypoxemia, pain and ventilator asynchrony, then adjust sedation.
+2046	Delirium cannot be assessed at -4 or -5.
+2047	4AT
+2048	Delirium in under 2 minutes
+2049	Alertness
+2050	Normal, or sleepy < 10 s after waking and then normal
+2051	Clearly abnormal
+2052	AMT4: age, date of birth, place, current year
+2053	No mistakes
+2054	1 mistake
+2055	2 or more mistakes or untestable
+2056	Attention: months of the year backwards
+2057	7 months or more correct
+2058	Starts but < 7 months, or refuses
+2059	Untestable: unwell, drowsy, inattentive
+2060	Acute change or fluctuating course
+2061	Delirium unlikely
+2062	Severe cognitive impairment also unlikely. Repeat if the history is incomplete or the patient changes.
+2063	Possible cognitive impairment
+2064	Delirium less likely but not excluded. Ask the family about baseline.
+2065	Possible delirium
+2066	Look for the cause now: infection, drugs, urinary retention, pain, hypoxemia, glucose, sodium, head injury.
+2067	Acute change: evidence of significant change in alertness, cognition or mental function in the last 2 weeks and still present in the last 24 h.
+2068	Shock index
+2069	Hidden hypovolemia in trauma: pulse divided by systolic BP
+2070	Pulse divided by systolic BP
+2071	0.6 to < 1.0
+2072	1.0 to < 1.4
+2073	No shock
+2074	Continue reassessing: trend matters more than one value.
+2075	Mild shock or normal
+2076	Values up to 0.7 are usual at rest. Above 0.9 look actively for bleeding.
+2077	Moderate shock
+2078	Find and stop the bleeding. Blood products ready, tranexamic acid if < 3 h from trauma.
+2079	Severe shock
+2080	Activate massive transfusion and immediate hemorrhage control.
+2081	The points only identify the band. Example: pulse 110 and systolic 100 = 1.1. Falsely low with beta-blockers, pacemaker, older age or athletes. In postpartum bleeding ≥ 0.9 is already an alarm.
+2082	LRINEC
+2083	Necrotizing fasciitis: laboratory risk
+2084	C-reactive protein ≥ 150 mg/L
+2085	White cells per mm³
+2086	Sodium < 135 mEq/L
+2087	Creatinine > 1.6 mg/dL [141 mcmol/L]
+2088	Glucose > 180 mg/dL [10 mmol/L]
+2089	Low score
+2090	Does NOT exclude it. If pain is disproportionate, call surgery anyway.
+2091	Strong suspicion: surgical consultation now, broad-spectrum antibiotics.
+2092	Very likely: urgent surgical exploration, antibiotics including clindamycin or linezolid.
+2093	Low sensitivity. The diagnosis is clinical and surgical: never delay exploration for a score or an image.
+2094	LEMON
+2095	Predict a difficult intubation
+2096	Look: facial trauma
+2097	Look: large incisors
+2098	Look: beard or moustache
+2099	Look: large tongue
+2100	Evaluate: mouth opening < 3 fingers
+2101	Evaluate: chin to hyoid < 3 fingers
+2102	Evaluate: hyoid to thyroid notch < 2 fingers
+2103	Mallampati III or IV
+2104	Obstruction: epiglottitis, abscess, tumor, hematoma, stridor
+2105	Neck mobility reduced or collar
+2106	No predictors
+2107	Difficulty is still possible: always have a plan B and a supraglottic device ready.
+2108	Possible difficult airway
+2109	Most experienced operator, videolaryngoscope and bougie first, optimal preoxygenation, front-of-neck kit open. Consider awake technique.
+2110	More points mean more difficulty, but there is no validated cut-off. Obstruction alone is enough to call for help.
+2111	Centor score modified by McIsaac
+2112	Sore throat: who to test for streptococcus
+2113	Temperature > 38 °C
+2114	No cough
+2115	Tender anterior cervical nodes
+2116	Tonsillar swelling or exudate
+2117	15-44 years
+2118	≥ 45 years
+2119	No test, no antibiotic. Symptomatic treatment.
+2120	Rapid test or culture. Antibiotic only if positive.
+2121	Test and treat if positive. If no test is available, consider an antibiotic.
+2122	First exclude the dangerous sore throat: drooling, trismus, stridor, muffled voice, neck swelling. If treating: penicillin V 500 mg PO every 12 h for 10 days.
+2123	FOUR score
+2124	Coma, valid in the intubated patient
+2125	Eye response
+2126	Opens or opened, tracks or blinks to command
+2127	Open but does not track
+2128	Closed, opens to loud voice
+2129	Closed, opens to pain
+2130	Closed with pain
+2131	Motor response
+2132	Thumbs up, fist or peace sign
+2133	Localizes to pain
+2134	Flexion to pain
+2135	Extension to pain
+2136	No response or generalized myoclonic status
+2137	Brainstem reflexes
+2138	Pupil and corneal reflexes present
+2139	One pupil wide and fixed
+2140	Pupil or corneal reflexes absent
+2141	Pupil and corneal reflexes absent
+2142	Pupil, corneal and cough reflexes absent
+2143	Respiration
+2144	Not intubated, regular breathing
+2145	Not intubated, Cheyne-Stokes
+2146	Not intubated, irregular
+2147	Breathes above the ventilator rate
+2148	Breathes at the ventilator rate or apnea
+2149	No responses
+2150	Exclude sedation, hypothermia, intoxication and neuromuscular block. Then consider formal brain death assessment.
+2151	Severely impaired
+2152	Secure the airway, urgent CT, treat raised intracranial pressure if signs of herniation.
+2153	Impaired
+2154	Find the cause. Repeat every hour: a drop is an alarm.
+2155	No impairment on this scale.
+2156	The bands are descriptive: there is no universal cut-off. The lower the total, the higher the mortality.
+2157	Revised trauma score (triage)
+2158	Trauma triage at first contact
+2159	No signs of life
+2160	Treat as traumatic cardiac arrest: reversible causes first, unless futile.
+2161	Critical
+2162	Immediate resuscitation and trauma team. Transfer to a trauma center.
+2163	Urgent
+2164	Trauma center or trauma team assessment.
+2165	Normal physiology
+2166	Does not exclude serious injury: consider mechanism, anatomy and age.
+2167	Unweighted triage version (0-12), not the weighted one used for survival prediction.
+2168	Tokyo severity: acute cholecystitis
+2169	Severity grade once cholecystitis is diagnosed
+2170	Hypotension needing dopamine ≥ 5 mcg/kg/min or any norepinephrine (grade III)
+2171	Decreased level of consciousness (grade III)
+2172	PaO2/FiO2 < 300 (grade III)
+2173	Oliguria or creatinine > 2.0 mg/dL [177 mcmol/L] (grade III)

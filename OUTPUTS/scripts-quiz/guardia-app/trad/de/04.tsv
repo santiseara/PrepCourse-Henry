@@ -1,0 +1,596 @@
+1578	Überwachen: EKG und Troponin seriell, kardiologische Beurteilung, nichtinvasive Diagnostik.
+1579	Aufnehmen. Wie akutes Koronarsyndrom behandeln und frühe Koronarangiographie besprechen.
+1580	Nicht bei STEMI, Instabilität oder offensichtlicher Alternative wie Dissektion. Schwere Ereignisse nach 6 Wochen: etwa 1,7 %, 17 % und 50 %. Risikofaktoren: Hypertonie, Hypercholesterinämie, Diabetes, Adipositas, Rauchen, Familienanamnese.
+1581	CHA2DS2-VASc
+1582	Schlaganfallrisiko bei Vorhofflimmern
+1583	Herzinsuffizienz oder LV-Dysfunktion
+1584	Hypertonie
+1585	< 65 Jahre
+1586	65-74 Jahre
+1587	≥ 75 Jahre
+1588	Diabetes
+1589	Früherer Schlaganfall, TIA oder systemische Embolie
+1590	Gefäßerkrankung (Myokardinfarkt, pAVK, Aortenplaque)
+1591	Weibliches Geschlecht
+1592	Keine Antikoagulation zur Schlaganfallprophylaxe.
+1593	Niedrig bis mittel
+1594	Wenn der einzige Punkt das weibliche Geschlecht ist: keine Antikoagulation. Mann mit 1 Punkt: erwägen.
+1595	Mann ≥ 2 oder Frau ≥ 3: antikoagulieren, bevorzugt DOAK. Frau mit 2: erwägen.
+1596	Moderate oder schwere Mitralstenose oder mechanische Klappe: Warfarin unabhängig vom Score. Die ESC 2024 nutzt die Version ohne Geschlecht (CHA2DS2-VA): ab 1 erwägen, ab 2 empfohlen. Eine Kardioversion braucht ein eigenes Antikoagulationskonzept.
+1597	HAS-BLED
+1598	Blutungsrisiko unter Antikoagulation
+1599	Unkontrollierte Hypertonie (systolisch > 160 mmHg)
+1600	Eingeschränkte Nierenfunktion (Dialyse, Transplantation oder Kreatinin > 2,26 mg/dL [200 µmol/L])
+1601	Eingeschränkte Leberfunktion (Zirrhose, Bilirubin > 2-fach oder Transaminasen > 3-fach erhöht)
+1602	Früherer Schlaganfall
+1603	Frühere schwere Blutung oder Blutungsneigung
+1604	Labile INR unter Warfarin
+1605	Alter > 65 Jahre
+1606	Thrombozytenhemmer oder NSAR
+1607	Alkohol ≥ 8 Getränke pro Woche
+1608	Niedriges bis mittleres Risiko
+1609	Bei Indikation antikoagulieren. Übliche Kontrollen.
+1610	Beeinflussbare Faktoren korrigieren: RR, NSAR, Alkohol, INR. Früh kontrollieren.
+1611	Ein hoher Score ist kein Grund, die Antikoagulation vorzuenthalten.
+1612	NIHSS
+1613	Schweregrad des Schlaganfalls
+1614	1a. Bewusstseinslage
+1615	Wach
+1616	Schläfrig, durch leichte Reize erweckbar
+1617	Braucht wiederholte oder schmerzhafte Reize
+1618	Koma oder nur Reflexantworten
+1619	1b. Fragen: Monat und Alter
+1620	Beide richtig
+1621	Eine richtig
+1622	Keine richtig
+1623	1c. Aufforderungen: Augen schließen, Faust machen
+1624	Beide ausgeführt
+1625	Eine ausgeführt
+1626	Keine ausgeführt
+1627	2. Horizontale Blickbewegungen
+1628	Partielle Blickparese
+1629	Fixierte Blickdeviation
+1630	3. Gesichtsfeld
+1631	Partielle Hemianopsie
+1632	Komplette Hemianopsie
+1633	Bilateral oder blind
+1634	4. Fazialisparese
+1635	Gering
+1636	Partiell (untere Gesichtshälfte)
+1637	Komplett
+1638	5a. Linker Arm, 10 Sekunden
+1639	Kein Absinken
+1640	Sinkt ab, berührt das Bett nicht
+1641	Etwas Anstrengung gegen die Schwerkraft
+1642	Keine Anstrengung gegen die Schwerkraft
+1643	Keine Bewegung
+1644	5b. Rechter Arm, 10 Sekunden
+1645	6a. Linkes Bein, 5 Sekunden
+1646	6b. Rechtes Bein, 5 Sekunden
+1647	7. Extremitätenataxie
+1648	Fehlt
+1649	Eine Extremität
+1650	Zwei Extremitäten
+1651	8. Sensibilität
+1652	Leichter bis mittelschwerer Verlust
+1653	Schwerer oder vollständiger Verlust
+1654	9. Sprache
+1655	Leichte bis mittelschwere Aphasie
+1656	Schwere Aphasie
+1657	Stumm oder globale Aphasie
+1658	10. Dysarthrie
+1659	Leicht bis mittelschwer
+1660	Schwer oder unverständlich
+1661	11. Auslöschung und Neglect
+1662	Eine Modalität
+1663	Schwer oder mehr als eine Modalität
+1664	Kein gewertetes Defizit
+1665	Schließt einen Schlaganfall nicht aus: Gang, Gleichgewicht und transiente Symptome prüfen.
+1666	Leichter Schlaganfall
+1667	Bei behinderndem Defizit wie akuten Schlaganfall behandeln: Lyse prüfen. Wenn nicht behindernd: duale Plättchenhemmung nach Ausschluss einer Blutung.
+1668	Mittelschwerer Schlaganfall
+1669	Lyse im Zeitfenster ohne Kontraindikation. CT-Angiographie: ab 6 Punkten Thrombektomie prüfen.
+1670	Mittelschwerer bis schwerer Schlaganfall
+1671	Lyse, falls geeignet, und dringend Thrombektomie prüfen. Stroke Unit.
+1672	Schwerer Schlaganfall
+1673	Gleiche Reperfusionsprüfung. Auf Atemweg und Hirnödem achten. Intensivstation oder Stroke Unit.
+1674	Werte, was der Patient tut, nicht, was du ihm zutraust. Unterschätzt Schlaganfälle im hinteren Stromgebiet. Amputation, Gelenkversteifung oder Intubation: als nicht prüfbar vermerken, 0 Punkte.
+1675	qSOFA
+1676	Infektionsverdacht: Risiko für schlechten Verlauf
+1677	Atemfrequenz ≥ 22/min
+1678	Veränderte Bewusstseinslage (GCS < 15)
+1679	RR systolisch ≤ 100 mmHg
+1680	Nach qSOFA kein hohes Risiko
+1681	Schließt eine Sepsis nicht aus. Bei Verdacht: Laktat, NEWS2 und SOFA.
+1682	Als mögliche Sepsis behandeln: Laktat, Kulturen, frühe Antibiose, Organdysfunktion suchen, engmaschig überwachen.
+1683	Die Surviving Sepsis Campaign rät wegen der geringen Sensitivität vom qSOFA als alleinigem Screening ab.
+1684	SOFA
+1685	Organdysfunktion bei Sepsisverdacht
+1686	Atmung: PaO2/FiO2 in mmHg
+1687	200-299, oder < 200 ohne Beatmungsunterstützung
+1688	100-199 mit Beatmungsunterstützung
+1689	< 100 mit Beatmungsunterstützung
+1690	Thrombozyten × 1000/mm³
+1691	Bilirubin in mg/dL [µmol/L]
+1692	Kreislauf (Dosen in mcg/kg/min für ≥ 1 h)
+1693	MAP ≥ 70 mmHg
+1694	MAP < 70 mmHg
+1695	Dopamin ≤ 5 oder Dobutamin in jeder Dosis
+1696	Dopamin > 5 oder Adrenalin oder Noradrenalin ≤ 0,1
+1697	Dopamin > 15 oder Adrenalin oder Noradrenalin > 0,1
+1698	Kreatinin in mg/dL [µmol/L] oder Urinausscheidung
+1699	3,5-4,9 [300-440] oder Urin < 500 ml/Tag
+1700	≥ 5,0 [> 440] oder Urin < 200 ml/Tag
+1701	Keine relevante Dysfunktion
+1702	Sepsis definitionsgemäß unwahrscheinlich, bei Infektionsverdacht aber reevaluieren.
+1703	Organdysfunktion
+1704	Bei akutem Anstieg um ≥ 2 Punkte durch Infektion: Sepsis. Antibiotika, Laktat, Volumen, Fokussanierung.
+1705	Mittelschwere bis schwere Dysfunktion
+1706	Sepsis mit mehreren betroffenen Organen: Intensivstation prüfen.
+1707	Schwere Multiorgandysfunktion
+1708	Sofort Intensivstation. Sehr hohe Letalität.
+1709	Entscheidend ist die Änderung zum Ausgangswert (0 annehmen, wenn keine Vorerkrankung bekannt). Ein Anstieg ≥ 2 Punkte bedeutet etwa 10 % Krankenhausletalität. 2025 erschien ein aktualisierter SOFA-2 mit anderen Grenzwerten: dies hier ist das Original aus der Sepsis-3-Definition.
+1710	NEWS2
+1711	Früherkennung einer Verschlechterung
+1712	Atemfrequenz pro min
+1713	SpO2: Skala 1 für die meisten Patienten, Skala 2 nur bei gesichertem hyperkapnischem Versagen (Ziel 88-92 %)
+1714	Skala 1: ≥ 96 %
+1715	Skala 1: 94-95 %
+1716	Skala 1: 92-93 %
+1717	Skala 1: ≤ 91 %
+1718	Skala 2: 88-92 %, oder ≥ 93 % unter Raumluft
+1719	Skala 2: 86-87 %, oder 93-94 % unter Sauerstoff
+1720	Skala 2: 84-85 %, oder 95-96 % unter Sauerstoff
+1721	Skala 2: ≤ 83 %, oder ≥ 97 % unter Sauerstoff
+1722	Luft oder Sauerstoff
+1723	Raumluft
+1724	Zusätzlicher Sauerstoff
+1725	RR systolisch in mmHg
+1726	Puls pro min
+1727	Bewusstsein
+1728	Neue Verwirrtheit, reagiert nur auf Ansprache oder Schmerz oder gar nicht
+1729	Temperatur
+1730	36,1-38,0 °C
+1731	35,1-36,0 °C
+1732	38,1-39,0 °C
+1733	≥ 39,1 °C
+1734	≤ 35,0 °C
+1735	Niedrig
+1736	Überwachung auf Normalstation: alle 12 h bei 0 Punkten, alle 4-6 h bei 1-4. Wenn ein einzelner Parameter 3 ergibt: dringende ärztliche Beurteilung und stündliche Kontrollen.
+1737	Mittel
+1738	Dringende ärztliche Beurteilung. Vitalzeichen mindestens stündlich. An Sepsis denken.
+1739	Hoch
+1740	Notfallbeurteilung durch das Intensivteam. Kontinuierliches Monitoring.
+1741	Nicht bei Patienten unter 16 Jahren oder in der Schwangerschaft.
+1742	Glasgow-Blatchford-Score
+1743	Obere GI-Blutung: wer nach Hause kann
+1744	BUN in mg/dL [Harnstoff in mmol/L]
+1745	Hämoglobin in g/dL
+1746	Mann ≥ 13 oder Frau ≥ 12
+1747	Mann 12,0-12,9
+1748	Mann 10,0-11,9
+1749	Mann < 10
+1750	Frau 10,0-11,9
+1751	Frau < 10
+1752	Puls ≥ 100/min
+1753	Meläna
+1754	Synkope
+1755	Lebererkrankung
+1756	Herzinsuffizienz
+1757	Sehr niedriges Risiko
+1758	Entlassung mit früher ambulanter Endoskopie, wenn kein anderer Aufnahmegrund besteht.
+1759	Aufnahme nötig
+1760	PPI, Kreislaufstabilisierung und Endoskopie innerhalb von 24 h.
+1761	Endoskopische Therapie oder Transfusion sehr wahrscheinlich. Monitorplatz, stabilisieren, Endoskopie innerhalb von 24 h, sobald stabil.
+1762	Der einzige validierte Grenzwert für die Entlassung ist 0-1.
+1763	Canadian CT Head Rule
+1764	Leichtes SHT: wer ein CT braucht
+1765	GCS < 15 2 h nach dem Trauma (hohes Risiko)
+1766	V. a. offene oder Impressionsfraktur des Schädels (hohes Risiko)
+1767	Jedes Zeichen einer Schädelbasisfraktur (hohes Risiko)
+1768	Erbrechen ≥ 2 Episoden (hohes Risiko)
+1769	Alter ≥ 65 Jahre (hohes Risiko)
+1770	Amnesie von ≥ 30 min vor dem Aufprall (mittleres Risiko)
+1771	Gefährlicher Mechanismus: angefahrener Fußgänger, herausgeschleudert, Sturz > 1 m oder 5 Stufen (mittleres Risiko)
+1772	Kein CT nötig
+1773	Entlassung mit schriftlichen Warnzeichen und Begleitperson, wenn die übrige Untersuchung unauffällig ist.
+1774	CT indiziert
+1775	Schädel-CT anfordern. Hochrisikokriterien sagen einen neurochirurgischen Eingriff voraus.
+1776	Nur bei GCS 13-15 mit beobachtetem Bewusstseinsverlust, Amnesie oder Desorientiertheit. Nicht anwenden bei Antikoagulation, Gerinnungsstörung, Krampfanfall, fokalem Defizit, Schwangerschaft oder Alter < 16: direkt über CT entscheiden.
+1777	Canadian C-Spine Rule
+1778	HWS-Bildgebung bei wachem, stabilem Traumapatienten
+1779	Gefährlicher Mechanismus: Sturz ≥ 1 m oder 5 Stufen, axiale Stauchung, Hochgeschwindigkeitsunfall, Überschlag, Herausschleudern, motorisiertes Freizeitfahrzeug, Fahrradkollision
+1780	Parästhesien in den Extremitäten
+1781	KEIN Niedrigrisikofaktor vorhanden. Niedrigrisikofaktoren: einfacher Auffahrunfall, sitzt in der Notaufnahme, war zwischenzeitlich gehfähig, verzögerter Nackenschmerz, kein Druckschmerz in der Mittellinie
+1782	Kann den Kopf nicht aktiv 45° nach links und rechts drehen
+1783	Keine Bildgebung nötig
+1784	HWS-Orthese abnehmen.
+1785	HWS bildgebend abklären
+1786	Immobilisation belassen und CT anfordern.
+1787	Nur bei GCS 15 und stabil. Rotation nicht prüfen, wenn ein Hochrisikofaktor vorliegt oder kein Niedrigrisikofaktor: zuerst Bildgebung. Nicht bei bekannter Wirbelsäulenerkrankung, früherer HWS-OP, akuter Lähmung, Schwangerschaft oder Alter < 16.
+1788	NEXUS-Kriterien
+1789	HWS-Bildgebung bei stumpfem Trauma
+1790	Druckschmerz über der HWS-Mittellinie
+1791	Fokal-neurologisches Defizit
+1792	Veränderte Wachheit
+1793	Intoxikation
+1794	Schmerzhafte ablenkende Verletzung
+1795	Klinische Freigabe der HWS.
+1796	Über 65 Jahren weniger zuverlässig: niedrige Schwelle für CT.
+1797	Ottawa Ankle Rules (Sprunggelenk und Fuß)
+1798	Distorsion von Sprunggelenk oder Fuß: wer ein Röntgen braucht
+1799	Knöcherner Druckschmerz an Hinterkante oder Spitze des Außenknöchels (distale 6 cm)
+1800	Knöcherner Druckschmerz an Hinterkante oder Spitze des Innenknöchels (distale 6 cm)
+1801	Knöcherner Druckschmerz an der Basis des fünften Mittelfußknochens
+1802	Knöcherner Druckschmerz am Os naviculare
+1803	Kann keine 4 Schritte gehen, weder direkt danach noch in der Notaufnahme
+1804	Kein Röntgen nötig
+1805	Wie Distorsion behandeln: Kompression, frühe Belastung, Analgesie. Kontrolle, falls nach 5-7 Tagen nicht gehfähig.
+1806	Röntgen indiziert
+1807	Druckschmerz am Knöchel → Sprunggelenk röntgen. Druckschmerz am Mittelfuß → Fuß röntgen. Keine Belastung möglich → schmerzhafte Region röntgen.
+1808	Setzt Schmerzen im Knöchelbereich oder Mittelfuß voraus. Unzuverlässig bei Intoxikation, Neuropathie, anderer ablenkender Verletzung oder starker Schwellung.
+1809	Ottawa Knee Rule
+1810	Knieverletzung: wer ein Röntgen braucht
+1811	Alter ≥ 55 Jahre
+1812	Isolierter Druckschmerz der Patella
+1813	Druckschmerz am Fibulaköpfchen
+1814	Beugung bis 90° nicht möglich
+1815	Weichteilverletzung: Analgesie und Kontrolle in 5-7 Tagen. Bänder und Streckapparat untersuchen.
+1816	Knie röntgen.
+1817	Für akute Verletzungen < 7 Tage. Ein unauffälliges Röntgen schließt eine Knieluxation mit Gefäßverletzung nicht aus: Pulse prüfen.
+1818	Alvarado-Score
+1819	V. a. Appendizitis
+1820	Schmerzwanderung in den rechten Unterbauch
+1821	Appetitlosigkeit (oder Ketone im Urin)
+1822	Übelkeit oder Erbrechen
+1823	Druckschmerz im rechten Unterbauch
+1824	Loslassschmerz
+1825	Temperatur ≥ 37,3 °C
+1826	Leukozyten > 10.000/mm³
+1827	Neutrophile > 75 % (Linksverschiebung)
+1828	Geringe Wahrscheinlichkeit
+1829	Andere Diagnose suchen. Entlassung nur mit Wiedervorstellung in 12-24 h.
+1830	Mittelgradig
+1831	Sonographie oder CT und Beobachtung.
+1832	Hohe Wahrscheinlichkeit
+1833	Chirurgisches Konsil, nüchtern lassen, Analgesie, Antibiotika. Bildgebung bei den meisten Erwachsenen.
+1834	Überschätzt bei Frauen: immer Schwangerschaftstest, an gynäkologische Ursachen denken. Bei Älteren weniger zuverlässig: niedrige Schwelle für CT.
+1835	BISAP
+1836	Akute Pankreatitis: früher Schweregrad
+1837	BUN > 25 mg/dL (Harnstoff > 8,9 mmol/L)
+1838	Bewusstseinsstörung (GCS < 15)
+1839	SIRS: 2 oder mehr Kriterien
+1840	Alter > 60 Jahre
+1841	Pleuraerguss in der Bildgebung
+1842	Geringeres Risiko
+1843	Normalstation: moderate Volumengabe, Analgesie, früher oraler Kostaufbau. Nach 24-48 h wiederholen.
+1844	Höheres Risiko für Organversagen und Tod: Monitorplatz und Intensivstation prüfen.
+1845	Nutzt Daten der ersten 24 h. SIRS: Temperatur < 36 oder > 38 °C, Puls > 90, Atemfrequenz > 20 oder PaCO2 < 32 mmHg, Leukozyten < 4.000 oder > 12.000 oder > 10 % Stabkernige.
+1846	CIWA-Ar
+1847	Schweregrad des Alkoholentzugs
+1848	Leichte Übelkeit, kein Erbrechen
+1849	Zwischen leichter und intermittierender Übelkeit: 2
+1850	Zwischen leichter und intermittierender Übelkeit: 3
+1851	Intermittierende Übelkeit mit Würgen
+1852	Zwischen intermittierend und dauerhaft: 5
+1853	Zwischen intermittierend und dauerhaft: 6
+1854	Dauernde Übelkeit, häufiges Erbrechen
+1855	Tremor, Arme ausgestreckt
+1856	Nicht sichtbar, von Fingerspitze zu Fingerspitze fühlbar
+1857	Zwischen fühlbar und mäßig: 2
+1858	Zwischen fühlbar und mäßig: 3
+1859	Mäßig bei ausgestreckten Armen
+1860	Zwischen mäßig und schwer: 5
+1861	Zwischen mäßig und schwer: 6
+1862	Schwer, auch ohne ausgestreckte Arme
+1863	Schwitzen
+1864	Nicht sichtbar
+1865	Kaum wahrnehmbar, feuchte Handflächen
+1866	Zwischen feuchten Handflächen und Schweißperlen: 2
+1867	Zwischen feuchten Handflächen und Schweißperlen: 3
+1868	Schweißperlen auf der Stirn
+1869	Zwischen Schweißperlen und Schweißausbruch: 5
+1870	Zwischen Schweißperlen und Schweißausbruch: 6
+1871	Massiver Schweißausbruch
+1872	Angst
+1873	Keine, entspannt
+1874	Leicht ängstlich
+1875	Zwischen leicht und mäßig: 2
+1876	Zwischen leicht und mäßig: 3
+1877	Mäßig ängstlich oder abwehrend
+1878	Zwischen mäßig und Panik: 5
+1879	Zwischen mäßig und Panik: 6
+1880	Akute Panik
+1881	Agitation
+1882	Normale Aktivität
+1883	Etwas mehr als normal
+1884	Zwischen etwas und mäßig: 2
+1885	Zwischen etwas und mäßig: 3
+1886	Mäßig zappelig und unruhig
+1887	Läuft ständig umher oder schlägt um sich
+1888	Taktile Störungen (Jucken, Kribbeln, Brennen)
+1889	Sehr leicht
+1890	Leicht
+1891	Mäßig schwere Halluzinationen
+1892	Schwere Halluzinationen
+1893	Extrem schwere Halluzinationen
+1894	Ständige Halluzinationen
+1895	Auditive Störungen
+1896	Visuelle Störungen
+1897	Kopfschmerz oder Druckgefühl im Kopf
+1898	Mäßig schwer
+1899	Sehr schwer
+1900	Extrem schwer
+1901	Orientierung
+1902	Orientiert, kann fortlaufend addieren
+1903	Kann nicht fortlaufend addieren oder ist beim Datum unsicher
+1904	Datum um bis zu 2 Tage falsch
+1905	Datum um mehr als 2 Tage falsch
+1906	Zu Ort oder Person desorientiert
+1907	Thiamin, Flüssigkeit, alle 4-6 h reevaluieren. Viele Protokolle geben schon ab 8 Punkten ein Benzodiazepin.
+1908	Symptomgesteuert Benzodiazepin: Diazepam 10 mg p.o. oder Lorazepam 2 mg bei Lebererkrankung oder höherem Alter. In 1 h reevaluieren.
+1909	Benzodiazepin-Front-Loading, Monitorplatz. Intensivstation prüfen bei Delir, Krampfanfällen oder fehlendem Ansprechen.
+1910	Der Patient muss kommunizieren können. Diagnostiziert keinen Entzug: zuerst Infektion, SHT und Hypoglykämie ausschließen. Frühere Entzugsanfälle oder Delirium tremens: auch bei niedrigem Score behandeln.
+1911	ABCD2
+1912	Frühes Schlaganfallrisiko nach TIA
+1913	Alter ≥ 60 Jahre
+1914	RR ≥ 140/90 mmHg bei Vorstellung
+1915	Klinik
+1916	Andere
+1917	Sprachstörung ohne Parese
+1918	Einseitige Parese
+1919	Dauer
+1920	< 10 min
+1921	10-59 min
+1922	≥ 60 min
+1923	Niedrigerer Score
+1924	Bei frischer TIA trotzdem Bildgebung von Hirn und Gefäßen und fachärztliche Beurteilung innerhalb von 24 h. ASS.
+1925	Mittleres Risiko
+1926	Bildgebung und Gefäßdiagnostik heute. Duale Plättchenhemmung für 21 Tage, wenn innerhalb von 24 h begonnen und kein Blutungsrisiko.
+1927	Aufnehmen oder überwachen. Gleiche Bildgebung und duale Plättchenhemmung.
+1928	Schlaganfall nach 2 Tagen: 1,0 %, 4,1 % und 8,1 %. Nicht allein für die Entlassung nutzen: Karotisstenose und Vorhofflimmern werden nicht gewertet. Bei Vorhofflimmern stattdessen antikoagulieren.
+1929	Hunt-und-Hess-Skala
+1930	Klinischer Schweregrad der Subarachnoidalblutung
+1931	Schlechtester klinischer Zustand
+1932	Asymptomatisch oder leichter Kopfschmerz und geringe Nackensteife
+1933	Mäßiger bis starker Kopfschmerz, Nackensteife, kein Defizit außer Hirnnervenparese
+1934	Somnolent, verwirrt oder leichtes fokales Defizit
+1935	Stupor, mäßige bis schwere Hemiparese
+1936	Tiefes Koma, Dezerebrationshaltung
+1937	Günstiger Grad
+1938	RR und Schmerz kontrollieren, Nimodipin, dringend Neurochirurgie und frühe Aneurysmaversorgung.
+1939	Mittlerer Grad
+1940	Intensivstation. CT bei Verschlechterung wiederholen: Hydrozephalus und Nachblutung suchen.
+1941	Ungünstiger Grad
+1942	Atemweg sichern, Intensivstation, bei Hydrozephalus dringend Ventrikeldrainage. Therapie nicht allein wegen des Grades vorenthalten.
+1943	Grad nach initialer Stabilisierung.
+1944	Canadian Syncope Risk Score
+1945	30-Tage-Risiko nach Synkope
+1946	Vasovagale Prädisposition (warmer Ort, langes Stehen, Angst, Schmerz oder Emotion)
+1947	Herzerkrankung in der Anamnese
+1948	Irgendein RR systolisch < 90 oder > 180 mmHg
+1949	Troponin über der 99. Perzentile
+1950	Abnorme QRS-Achse (< -30° oder > 100°)
+1951	QRS > 130 ms
+1952	QTc > 480 ms
+1953	Diagnose am Ende des Notaufnahmebesuchs
+1954	Weder vasovagal noch kardial
+1955	Vasovagale Synkope
+1956	Kardiale Synkope
+1957	Entlassung mit Aufklärung.
+1958	Entlassung mit regulärer Kontrolle.
+1959	Mittleres Risiko
+1960	Überwachen oder zeitnahes ambulantes Monitoring organisieren, gemeinsam entscheiden.
+1961	Aufnahme mit EKG-Monitoring und Kardiologie.
+1962	Sehr hohes Risiko
+1963	Aufnahme mit kontinuierlichem Monitoring. Dringend Kardiologie.
+1964	Nur anwenden, wenn in der Notaufnahme keine ernste Ursache gefunden wurde. Troponin nur bei klinischer Indikation: nicht bestimmt = 0 Punkte. Herzerkrankung: KHK, Vitium, Kardiomyopathie, Herzinsuffizienz oder Arrhythmie.
+1965	Vereinfachter PESI (sPESI)
+1966	Gesicherte LAE: Frühletalität und ambulante Therapie
+1967	Alter > 80 Jahre
+1968	Malignom
+1969	Chronische Herzinsuffizienz oder chronische Lungenerkrankung
+1970	Herzfrequenz ≥ 110/min
+1971	RR systolisch < 100 mmHg
+1972	SpO2 < 90 %
+1973	30-Tage-Letalität etwa 1 %. Ambulante Therapie, wenn keine Rechtsherzdysfunktion, kein Blutungsrisiko und gute Versorgung.
+1974	Kein niedriges Risiko
+1975	30-Tage-Letalität etwa 11 %. Aufnehmen. Troponin und Rechtsherz-Bildgebung.
+1976	Schock oder anhaltende Hypotonie ist unabhängig vom Score eine Hochrisiko-LAE: Reperfusion prüfen.
+1977	TIMI-Score für IAP/NSTEMI
+1978	Risiko beim akuten Koronarsyndrom ohne ST-Hebung
+1979	≥ 3 koronare Risikofaktoren
+1980	Bekannte Koronarstenose ≥ 50 %
+1981	ASS-Einnahme in den letzten 7 Tagen
+1982	≥ 2 Angina-Episoden in den letzten 24 h
+1983	ST-Abweichung ≥ 0,5 mm
+1984	Erhöhte kardiale Marker
+1985	EKG und Troponin seriell. Erlaubt für sich allein keine Entlassung.
+1986	Aufnahme, antithrombotische Therapie, meist frühe invasive Strategie.
+1987	Aufnahme auf eine kardiologische Überwachungsstation. Frühe Koronarangiographie innerhalb von 24 h.
+1988	Ereignisse nach 14 Tagen: 0-1 Punkt 4,7 %, 2 Punkte 8,3 %, 3 Punkte 13,2 %, 4 Punkte 19,9 %, 5 Punkte 26,2 %, 6-7 Punkte 40,9 %. Instabilität oder refraktärer Schmerz: sofortige Koronarangiographie unabhängig vom Score.
+1989	Killip-Klassifikation
+1990	Herzinsuffizienz bei Myokardinfarkt
+1991	Klinischer Befund
+1992	I: keine Zeichen der Herzinsuffizienz
+1993	II: Rasselgeräusche in der unteren Lungenhälfte, dritter Herzton oder erhöhter Jugularvenendruck
+1994	III: akutes Lungenödem
+1995	IV: kardiogener Schock
+1996	Klasse I
+1997	Standardtherapie des Infarkts und Reperfusion.
+1998	Klasse II
+1999	Schleifendiuretikum bei Stauung. Keinen frühen Betablocker i.v.
+2000	Klasse III
+2001	Nichtinvasive Beatmung, Nitrate, wenn der RR es erlaubt, Diuretikum. Notfall-Koronarangiographie.
+2002	Klasse IV
+2003	Notfall-Revaskularisation unabhängig vom Symptombeginn. Noradrenalin, Echo, Intensivstation.
+2004	Die Letalität im Original von 1967 betrug 6 %, 17 %, 38 % und 81 %. Heute ist sie viel niedriger, die Reihenfolge gilt aber weiter.
+2005	Child-Pugh
+2006	Schweregrad der Zirrhose
+2007	Albumin
+2008	> 3,5 g/dL
+2009	2,8-3,5 g/dL
+2010	< 2,8 g/dL
+2011	INR
+2012	Aszites
+2013	Gering oder medikamentös kontrolliert
+2014	Mäßig bis ausgeprägt oder refraktär
+2015	Enzephalopathie
+2016	Grad 1-2
+2017	Grad 3-4
+2018	Klasse A
+2019	Kompensiert. Übliche Kontrollen.
+2020	Klasse B
+2021	Relevante Einschränkung. Hepatisch metabolisierte Medikamente anpassen.
+2022	Klasse C
+2023	Dekompensiert. Keine NSAR und Sedativa. Mit Hepatologie und Transplantationszentrum besprechen.
+2024	Bei Varizenblutung, Klasse C (10-13) oder Klasse B > 7 mit aktiver Blutung in der Endoskopie: früher TIPS innerhalb von 72 h erwägen.
+2025	RASS
+2026	Sedierung und Agitation
+2027	Beobachten, dann ansprechen, dann stimulieren
+2028	0: wach und ruhig
+2029	+4: streitlustig, Gefahr für das Personal
+2030	+3: sehr agitiert, zieht an Schläuchen
+2031	+2: agitiert, kämpft gegen das Beatmungsgerät
+2032	+1: unruhig, ängstlich
+2033	-1: schläfrig, Augenkontakt > 10 s auf Ansprache
+2034	-2: leichte Sedierung, Augenkontakt < 10 s auf Ansprache
+2035	-3: Bewegung oder Augenöffnen auf Ansprache, kein Augenkontakt
+2036	-4: keine Reaktion auf Ansprache, Bewegung auf körperlichen Reiz
+2037	-5: keinerlei Reaktion
+2038	Tiefe Sedierung
+2039	Sedierung reduzieren, außer tiefe Sedierung ist gewollt: Relaxierung, schweres ARDS, Status epilepticus, erhöhter Hirndruck.
+2040	Üblicher Zielbereich
+2041	Leichte Sedierung oder ruhig. Beibehalten.
+2042	Unruhig
+2043	Schmerz, Hypoxämie, volle Blase, Delir suchen. Zuerst Analgesie.
+2044	Agitiert
+2045	Atemweg und Personal schützen. Hypoxämie, Schmerz und Asynchronie mit dem Beatmungsgerät beheben, dann Sedierung anpassen.
+2046	Bei -4 oder -5 ist ein Delir nicht beurteilbar.
+2047	4AT
+2048	Delir in unter 2 Minuten
+2049	Wachheit
+2050	Normal, oder nach dem Wecken < 10 s schläfrig und dann normal
+2051	Eindeutig abnorm
+2052	AMT4: Alter, Geburtsdatum, Ort, aktuelles Jahr
+2053	Kein Fehler
+2054	1 Fehler
+2055	2 oder mehr Fehler oder nicht testbar
+2056	Aufmerksamkeit: Monate rückwärts aufzählen
+2057	7 Monate oder mehr richtig
+2058	Beginnt, aber < 7 Monate, oder verweigert
+2059	Nicht testbar: krank, schläfrig, unaufmerksam
+2060	Akute Veränderung oder fluktuierender Verlauf
+2061	Delir unwahrscheinlich
+2062	Schwere kognitive Störung ebenfalls unwahrscheinlich. Wiederholen, wenn die Anamnese unvollständig ist oder der Patient sich verändert.
+2063	Mögliche kognitive Störung
+2064	Delir weniger wahrscheinlich, aber nicht ausgeschlossen. Angehörige nach dem Ausgangszustand fragen.
+2065	Mögliches Delir
+2066	Ursache jetzt suchen: Infektion, Medikamente, Harnverhalt, Schmerz, Hypoxämie, BZ, Natrium, SHT.
+2067	Akute Veränderung: deutliche Änderung von Wachheit, Kognition oder mentaler Funktion in den letzten 2 Wochen, in den letzten 24 h noch vorhanden.
+2068	Schockindex
+2069	Verdeckte Hypovolämie beim Trauma: Puls geteilt durch RR systolisch
+2070	Puls geteilt durch RR systolisch
+2071	0,6 bis < 1,0
+2072	1,0 bis < 1,4
+2073	Kein Schock
+2074	Weiter reevaluieren: der Trend zählt mehr als ein Einzelwert.
+2075	Leichter Schock oder normal
+2076	Werte bis 0,7 sind in Ruhe üblich. Über 0,9 aktiv nach einer Blutung suchen.
+2077	Mittelschwerer Schock
+2078	Blutung finden und stoppen. Blutprodukte bereitstellen, Tranexamsäure, wenn < 3 h nach Trauma.
+2079	Schwerer Schock
+2080	Massivtransfusion auslösen und sofortige Blutungskontrolle.
+2081	Die Punkte zeigen nur den Bereich an. Beispiel: Puls 110 und systolisch 100 = 1,1. Falsch niedrig bei Betablockern, Schrittmacher, höherem Alter oder Sportlern. Bei postpartaler Blutung ist ≥ 0,9 schon ein Alarm.
+2082	LRINEC
+2083	Nekrotisierende Fasziitis: Laborrisiko
+2084	CRP ≥ 150 mg/L
+2085	Leukozyten pro mm³
+2086	Natrium < 135 mEq/L
+2087	Kreatinin > 1,6 mg/dL [141 µmol/L]
+2088	Glukose > 180 mg/dL [10 mmol/L]
+2089	Niedriger Score
+2090	Schließt sie NICHT aus. Bei unverhältnismäßig starkem Schmerz trotzdem Chirurgie rufen.
+2091	Starker Verdacht: sofort chirurgisches Konsil, Breitspektrumantibiotika.
+2092	Sehr wahrscheinlich: dringende chirurgische Exploration, Antibiotika inklusive Clindamycin oder Linezolid.
+2093	Geringe Sensitivität. Die Diagnose ist klinisch und chirurgisch: Exploration nie wegen eines Scores oder einer Bildgebung verzögern.
+2094	LEMON
+2095	Schwierige Intubation vorhersagen
+2096	Look: Gesichtstrauma
+2097	Look: große Schneidezähne
+2098	Look: Bart oder Schnurrbart
+2099	Look: große Zunge
+2100	Evaluate: Mundöffnung < 3 Querfinger
+2101	Evaluate: Kinn bis Zungenbein < 3 Querfinger
+2102	Evaluate: Zungenbein bis Schildknorpelkerbe < 2 Querfinger
+2103	Mallampati III oder IV
+2104	Obstruktion: Epiglottitis, Abszess, Tumor, Hämatom, Stridor
+2105	HWS-Beweglichkeit eingeschränkt oder Orthese
+2106	Keine Prädiktoren
+2107	Schwierigkeiten bleiben möglich: immer Plan B und supraglottische Atemwegshilfe bereithalten.
+2108	Möglicher schwieriger Atemweg
+2109	Erfahrenste Person, primär Videolaryngoskop und Bougie, optimale Präoxygenierung, Koniotomie-Set offen. Wachintubation erwägen.
+2110	Mehr Punkte bedeuten mehr Schwierigkeit, aber es gibt keinen validierten Grenzwert. Eine Obstruktion allein reicht, um Hilfe zu rufen.
+2111	Centor-Score, modifiziert nach McIsaac
+2112	Halsschmerzen: wen auf Streptokokken testen
+2113	Temperatur > 38 °C
+2114	Kein Husten
+2115	Schmerzhafte vordere Halslymphknoten
+2116	Tonsillenschwellung oder -exsudat
+2117	15-44 Jahre
+2118	≥ 45 Jahre
+2119	Kein Test, kein Antibiotikum. Symptomatische Therapie.
+2120	Schnelltest oder Kultur. Antibiotikum nur, wenn positiv.
+2121	Testen und behandeln, wenn positiv. Ohne Testmöglichkeit Antibiotikum erwägen.
+2122	Zuerst den gefährlichen Halsschmerz ausschließen: Speichelfluss, Trismus, Stridor, kloßige Sprache, Halsschwellung. Falls Therapie: Penicillin V 500 mg p.o. alle 12 h für 10 Tage.
+2123	FOUR-Score
+2124	Koma, auch beim intubierten Patienten gültig
+2125	Augenreaktion
+2126	Öffnet oder geöffnet, fixiert oder blinzelt auf Aufforderung
+2127	Offen, aber keine Blickfolge
+2128	Geschlossen, öffnet auf laute Ansprache
+2129	Geschlossen, öffnet auf Schmerz
+2130	Geschlossen auch bei Schmerz
+2131	Motorische Reaktion
+2132	Daumen hoch, Faust oder Victory-Zeichen
+2133	Lokalisiert Schmerz
+2134	Beugung auf Schmerz
+2135	Streckung auf Schmerz
+2136	Keine Reaktion oder generalisierter Myoklonus-Status
+2137	Hirnstammreflexe
+2138	Pupillen- und Kornealreflex vorhanden
+2139	Eine Pupille weit und lichtstarr
+2140	Pupillen- oder Kornealreflex fehlt
+2141	Pupillen- und Kornealreflex fehlen
+2142	Pupillen-, Korneal- und Hustenreflex fehlen
+2143	Atmung
+2144	Nicht intubiert, regelmäßige Atmung
+2145	Nicht intubiert, Cheyne-Stokes
+2146	Nicht intubiert, unregelmäßig
+2147	Atmet über der Beatmungsfrequenz
+2148	Atmet mit Beatmungsfrequenz oder Apnoe
+2149	Keine Reaktionen
+2150	Sedierung, Hypothermie, Intoxikation und Relaxierung ausschließen. Dann formale Hirntoddiagnostik erwägen.
+2151	Schwer beeinträchtigt
+2152	Atemweg sichern, Notfall-CT, erhöhten Hirndruck bei Einklemmungszeichen behandeln.
+2153	Beeinträchtigt
+2154	Ursache finden. Stündlich wiederholen: ein Abfall ist ein Alarm.
+2155	Keine Beeinträchtigung auf dieser Skala.
+2156	Die Bereiche sind beschreibend: es gibt keinen allgemeinen Grenzwert. Je niedriger die Summe, desto höher die Letalität.
+2157	Revised Trauma Score (Triage)
+2158	Trauma-Triage beim Erstkontakt
+2159	Keine Lebenszeichen
+2160	Als traumatischen Kreislaufstillstand behandeln: zuerst reversible Ursachen, außer bei Aussichtslosigkeit.
+2161	Kritisch
+2162	Sofortige Schockraumversorgung und Traumateam. Verlegung in ein Traumazentrum.
+2163	Dringend
+2164	Traumazentrum oder Beurteilung durch das Traumateam.
+2165	Normale Physiologie
+2166	Schließt eine schwere Verletzung nicht aus: Mechanismus, Anatomie und Alter berücksichtigen.
+2167	Ungewichtete Triage-Version (0-12), nicht die gewichtete zur Überlebensprognose.
+2168	Tokyo-Schweregrad: akute Cholezystitis
+2169	Schweregrad bei gesicherter Cholezystitis
+2170	Hypotonie mit Bedarf an Dopamin ≥ 5 mcg/kg/min oder Noradrenalin in jeder Dosis (Grad III)
+2171	Bewusstseinsminderung (Grad III)
+2172	PaO2/FiO2 < 300 (Grad III)
+2173	Oligurie oder Kreatinin > 2,0 mg/dL [177 µmol/L] (Grad III)

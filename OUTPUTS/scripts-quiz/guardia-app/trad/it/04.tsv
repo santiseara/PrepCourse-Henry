@@ -1,0 +1,596 @@
+1578	Osservazione: ECG e troponina seriati, valutazione cardiologica, test non invasivi.
+1579	Ricoverare. Trattare come sindrome coronarica acuta e discutere una coronarografia precoce.
+1580	Non per STEMI, instabilità o un'alternativa evidente come la dissezione. Eventi maggiori a 6 settimane: circa 1,7%, 17% e 50%. Fattori di rischio: ipertensione, ipercolesterolemia, diabete, obesità, fumo, familiarità.
+1581	CHA2DS2-VASc
+1582	Rischio di ictus nella fibrillazione atriale
+1583	Scompenso cardiaco o disfunzione del ventricolo sinistro
+1584	Ipertensione
+1585	< 65 anni
+1586	65-74 anni
+1587	≥ 75 anni
+1588	Diabete
+1589	Pregresso ictus, TIA o embolia sistemica
+1590	Malattia vascolare (infarto miocardico, arteriopatia periferica, placca aortica)
+1591	Sesso femminile
+1592	Nessuna anticoagulazione per la prevenzione dell'ictus.
+1593	Da basso a intermedio
+1594	Se l'unico punto è il sesso femminile: nessuna anticoagulazione. Uomo con 1 punto: valutarla.
+1595	Uomo ≥ 2 o donna ≥ 3: anticoagulare, preferibile un anticoagulante orale diretto. Donna con 2: valutare.
+1596	Stenosi mitralica moderata o grave o protesi valvolare meccanica: warfarin a prescindere dallo score. ESC 2024 usa la versione senza il sesso (CHA2DS2-VA): valutare da 1, raccomandare da 2. La cardioversione richiede un proprio piano di anticoagulazione.
+1597	HAS-BLED
+1598	Rischio emorragico in terapia anticoagulante
+1599	Ipertensione non controllata (PAS > 160 mmHg)
+1600	Funzione renale alterata (dialisi, trapianto o creatinina > 2,26 mg/dL [200 mcmol/L])
+1601	Funzione epatica alterata (cirrosi, bilirubina > 2 volte o transaminasi > 3 volte la norma)
+1602	Pregresso ictus
+1603	Pregressa emorragia maggiore o predisposizione
+1604	INR labile in warfarin
+1605	Età > 65 anni
+1606	Antiaggreganti o FANS
+1607	Alcol ≥ 8 bevande a settimana
+1608	Rischio da basso a moderato
+1609	Anticoagulare se indicato. Follow-up abituale.
+1610	Correggere i fattori modificabili: PA, FANS, alcol, INR. Controllo precoce.
+1611	Uno score alto non è un motivo per negare l'anticoagulazione.
+1612	NIHSS
+1613	Gravità dell'ictus
+1614	1a. Livello di coscienza
+1615	Vigile
+1616	Sonnolento, si risveglia con stimoli lievi
+1617	Richiede stimoli ripetuti o dolorosi
+1618	Coma o solo risposte riflesse
+1619	1b. Domande: mese ed età
+1620	Entrambe corrette
+1621	Una corretta
+1622	Nessuna corretta
+1623	1c. Ordini: chiudere gli occhi, stringere il pugno
+1624	Entrambi eseguiti
+1625	Uno eseguito
+1626	Nessuno eseguito
+1627	2. Sguardo orizzontale
+1628	Paralisi parziale
+1629	Deviazione forzata
+1630	3. Campo visivo
+1631	Emianopsia parziale
+1632	Emianopsia completa
+1633	Bilaterale o cecità
+1634	4. Paralisi facciale
+1635	Lieve
+1636	Parziale (parte inferiore del volto)
+1637	Completa
+1638	5a. Braccio sinistro, 10 secondi
+1639	Nessuno slivellamento
+1640	Slivella, senza toccare il letto
+1641	Qualche sforzo contro gravità
+1642	Nessuno sforzo contro gravità
+1643	Nessun movimento
+1644	5b. Braccio destro, 10 secondi
+1645	6a. Gamba sinistra, 5 secondi
+1646	6b. Gamba destra, 5 secondi
+1647	7. Atassia degli arti
+1648	Assente
+1649	Un arto
+1650	Due arti
+1651	8. Sensibilità
+1652	Deficit da lieve a moderato
+1653	Deficit grave o totale
+1654	9. Linguaggio
+1655	Afasia da lieve a moderata
+1656	Afasia grave
+1657	Mutismo o afasia globale
+1658	10. Disartria
+1659	Da lieve a moderata
+1660	Grave o incomprensibile
+1661	11. Estinzione e neglect
+1662	Una modalità
+1663	Grave o più di una modalità
+1664	Nessun deficit rilevato
+1665	Non esclude l'ictus: controllare marcia, equilibrio e sintomi transitori.
+1666	Ictus minore
+1667	Se il deficit è invalidante, trattare come ictus acuto: valutare la trombolisi. Se non invalidante, doppia antiaggregazione una volta esclusa l'emorragia.
+1668	Ictus moderato
+1669	Trombolisi se nella finestra e senza controindicazioni. Angio-TC: da 6 punti valutare la trombectomia.
+1670	Ictus da moderato a grave
+1671	Trombolisi se candidabile e valutazione urgente per trombectomia. Stroke unit.
+1672	Ictus grave
+1673	Stessa valutazione per la riperfusione. Sorvegliare vie aeree ed edema cerebrale. Rianimazione o stroke unit.
+1674	Assegnare il punteggio a ciò che il paziente fa, non a ciò che si pensa possa fare. Sottostima l'ictus del circolo posteriore. Amputazione, artrodesi o intubazione: segnare come non valutabile, 0 punti.
+1675	qSOFA
+1676	Sospetta infezione: rischio di esito sfavorevole
+1677	Frequenza respiratoria ≥ 22/min
+1678	Alterazione dello stato mentale (GCS < 15)
+1679	PAS ≤ 100 mmHg
+1680	Non ad alto rischio secondo qSOFA
+1681	Non esclude la sepsi. Se la sospetti: lattati, NEWS2 e SOFA.
+1682	Trattare come possibile sepsi: lattati, colture, antibiotico precoce, ricerca di disfunzione d'organo, stretto monitoraggio.
+1683	La Surviving Sepsis Campaign sconsiglia il qSOFA come unico strumento di screening per la bassa sensibilità.
+1684	SOFA
+1685	Disfunzione d'organo nella sospetta sepsi
+1686	Respirazione: PaO2/FiO2 in mmHg
+1687	200-299, o < 200 senza supporto ventilatorio
+1688	100-199 con supporto ventilatorio
+1689	< 100 con supporto ventilatorio
+1690	Piastrine × 1000/mm³
+1691	Bilirubina in mg/dL [mcmol/L]
+1692	Cardiovascolare (dosi in mcg/kg/min per ≥ 1 h)
+1693	PAM ≥ 70 mmHg
+1694	PAM < 70 mmHg
+1695	Dopamina ≤ 5 o dobutamina a qualsiasi dose
+1696	Dopamina > 5, o adrenalina o noradrenalina ≤ 0,1
+1697	Dopamina > 15, o adrenalina o noradrenalina > 0,1
+1698	Creatinina in mg/dL [mcmol/L] o diuresi
+1699	3,5-4,9 [300-440] o diuresi < 500 ml/die
+1700	≥ 5,0 [> 440] o diuresi < 200 ml/die
+1701	Nessuna disfunzione significativa
+1702	Sepsi improbabile per definizione, ma rivalutare se si sospetta un'infezione.
+1703	Disfunzione d'organo
+1704	Se è un aumento acuto di ≥ 2 punti dovuto a infezione: sepsi. Antibiotico, lattati, fluidi, controllo del focolaio.
+1705	Disfunzione da moderata a grave
+1706	Sepsi con più organi coinvolti: valutazione per la rianimazione.
+1707	Disfunzione multiorgano grave
+1708	Rianimazione subito. Mortalità molto alta.
+1709	Conta la variazione rispetto al basale (considerare 0 se non c'è patologia nota pregressa). Un aumento ≥ 2 punti comporta circa 10% di mortalità ospedaliera. Nel 2025 è stato pubblicato un SOFA-2 aggiornato con soglie diverse: questo è l'originale usato nella definizione Sepsis-3.
+1710	NEWS2
+1711	Riconoscimento precoce del deterioramento
+1712	Frequenza respiratoria al min
+1713	SpO2: scala 1 per la maggior parte dei pazienti, scala 2 solo per insufficienza ipercapnica confermata (obiettivo 88-92%)
+1714	Scala 1: ≥ 96%
+1715	Scala 1: 94-95%
+1716	Scala 1: 92-93%
+1717	Scala 1: ≤ 91%
+1718	Scala 2: 88-92%, o ≥ 93% in aria
+1719	Scala 2: 86-87%, o 93-94% in ossigeno
+1720	Scala 2: 84-85%, o 95-96% in ossigeno
+1721	Scala 2: ≤ 83%, o ≥ 97% in ossigeno
+1722	Aria o ossigeno
+1723	Aria ambiente
+1724	Ossigeno supplementare
+1725	PAS in mmHg
+1726	Polso al min
+1727	Coscienza
+1728	Confusione di nuova insorgenza, o risponde solo alla voce o al dolore, o non risponde
+1729	Temperatura
+1730	36,1-38,0 °C
+1731	35,1-36,0 °C
+1732	38,1-39,0 °C
+1733	≥ 39,1 °C
+1734	≤ 35,0 °C
+1735	Basso
+1736	Monitoraggio di reparto: ogni 12 h con 0 punti, ogni 4-6 h con 1-4. Se un singolo parametro vale 3: valutazione urgente e controlli ogni ora.
+1737	Medio
+1738	Valutazione medica urgente. Parametri almeno ogni ora. Pensare alla sepsi.
+1739	Alto
+1740	Valutazione in emergenza del team di area critica. Monitoraggio continuo.
+1741	Non per pazienti sotto i 16 anni o in gravidanza.
+1742	Score di Glasgow-Blatchford
+1743	Emorragia digestiva alta: chi può andare a casa
+1744	BUN in mg/dL [urea in mmol/L]
+1745	Emoglobina in g/dL
+1746	Uomo ≥ 13 o donna ≥ 12
+1747	Uomo 12,0-12,9
+1748	Uomo 10,0-11,9
+1749	Uomo < 10
+1750	Donna 10,0-11,9
+1751	Donna < 10
+1752	Polso ≥ 100/min
+1753	Melena
+1754	Sincope
+1755	Epatopatia
+1756	Scompenso cardiaco
+1757	Rischio molto basso
+1758	Dimettere con endoscopia ambulatoriale precoce se non ci sono altri motivi di ricovero.
+1759	Richiede ricovero
+1760	Inibitore di pompa protonica, rianimazione volemica ed endoscopia entro 24 h.
+1761	Alta probabilità di trattamento endoscopico o trasfusione. Letto monitorato, stabilizzare, endoscopia entro 24 h una volta stabile.
+1762	L'unica soglia validata per la dimissione è 0-1.
+1763	Canadian CT Head Rule
+1764	Trauma cranico minore: chi deve fare la TC
+1765	GCS < 15 a 2 h dal trauma (alto rischio)
+1766	Sospetta frattura cranica esposta o infossata (alto rischio)
+1767	Qualsiasi segno di frattura della base cranica (alto rischio)
+1768	Vomito ≥ 2 episodi (alto rischio)
+1769	Età ≥ 65 anni (alto rischio)
+1770	Amnesia di ≥ 30 min prima dell'impatto (medio rischio)
+1771	Dinamica pericolosa: pedone investito, sbalzato dal veicolo, caduta > 1 m o 5 gradini (medio rischio)
+1772	TC non necessaria
+1773	Dimettere con istruzioni scritte sui segnali d'allarme e un accompagnatore, se il resto della valutazione è normale.
+1774	TC indicata
+1775	Richiedere TC cranio. I criteri ad alto rischio predicono l'intervento neurochirurgico.
+1776	Solo per GCS 13-15 con perdita di coscienza testimoniata, amnesia o disorientamento. Non applicare in caso di anticoagulanti, coagulopatia, convulsioni, deficit focale, gravidanza o età < 16: decidere direttamente per la TC.
+1777	Canadian C-Spine Rule
+1778	Imaging cervicale nel trauma, paziente vigile e stabile
+1779	Dinamica pericolosa: caduta ≥ 1 m o 5 gradini, carico assiale, incidente ad alta velocità, ribaltamento, sbalzo dal veicolo, veicolo ricreativo a motore, collisione in bicicletta
+1780	Parestesie agli arti
+1781	NESSUN fattore di basso rischio presente. Fattori di basso rischio: tamponamento semplice, seduto in PS, ha camminato in qualsiasi momento, dolore cervicale tardivo, nessuna dolorabilità sulla linea mediana
+1782	Non ruota attivamente il collo di 45° a sinistra e a destra
+1783	Imaging non necessario
+1784	Togliere il collare.
+1785	Eseguire imaging del rachide cervicale
+1786	Mantenere l'immobilizzazione e richiedere la TC.
+1787	Solo GCS 15 e stabile. Non testare la rotazione se c'è un fattore di alto rischio o nessuno di basso rischio: prima l'imaging. Non per patologia vertebrale nota, pregressa chirurgia cervicale, paralisi acuta, gravidanza o età < 16.
+1788	Criteri NEXUS
+1789	Imaging cervicale nel trauma chiuso
+1790	Dolorabilità cervicale sulla linea mediana
+1791	Deficit neurologico focale
+1792	Alterazione della vigilanza
+1793	Intossicazione
+1794	Lesione distraente dolorosa
+1795	Rachide cervicale escluso clinicamente.
+1796	Meno affidabile oltre i 65 anni: soglia bassa per la TC.
+1797	Regole di Ottawa per caviglia e piede
+1798	Distorsione di caviglia o piede: chi deve fare la radiografia
+1799	Dolorabilità ossea al margine posteriore o all'apice del malleolo laterale (6 cm distali)
+1800	Dolorabilità ossea al margine posteriore o all'apice del malleolo mediale (6 cm distali)
+1801	Dolorabilità ossea alla base del quinto metatarso
+1802	Dolorabilità ossea allo scafoide tarsale
+1803	Non riesce a fare 4 passi, né subito dopo il trauma né in PS
+1804	Radiografia non necessaria
+1805	Trattare come distorsione: compressione, carico precoce, analgesia. Controllo se non cammina entro 5-7 giorni.
+1806	Radiografia indicata
+1807	Dolorabilità malleolare → proiezioni di caviglia. Dolorabilità del mesopiede → proiezioni del piede. Non carica → proiezioni della zona dolente.
+1808	Richiede dolore in zona malleolare o al mesopiede. Non affidabile con intossicazione, neuropatia, altra lesione distraente o gonfiore marcato.
+1809	Regola di Ottawa per il ginocchio
+1810	Trauma del ginocchio: chi deve fare la radiografia
+1811	Età ≥ 55 anni
+1812	Dolorabilità isolata della rotula
+1813	Dolorabilità alla testa del perone
+1814	Non riesce a flettere a 90°
+1815	Lesione dei tessuti molli: analgesia e controllo a 5-7 giorni. Esaminare legamenti e apparato estensore.
+1816	Richiedere radiografia del ginocchio.
+1817	Per traumi acuti da < 7 giorni. Una radiografia normale non esclude la lussazione di ginocchio con lesione vascolare: controllare i polsi.
+1818	Score di Alvarado
+1819	Sospetta appendicite
+1820	Dolore migrato in fossa iliaca destra
+1821	Anoressia (o chetoni nelle urine)
+1822	Nausea o vomito
+1823	Dolorabilità in fossa iliaca destra
+1824	Dolore di rimbalzo (Blumberg)
+1825	Temperatura ≥ 37,3 °C
+1826	Leucociti > 10.000/mm³
+1827	Neutrofili > 75% (deviazione a sinistra)
+1828	Probabilità bassa
+1829	Cercare un'altra diagnosi. Dimettere solo con rivalutazione a 12-24 h.
+1830	Intermedio
+1831	Ecografia o TC e osservazione.
+1832	Probabilità alta
+1833	Consulenza chirurgica, digiuno, analgesia, antibiotico. Imaging nella maggior parte degli adulti.
+1834	Sovrastima nella donna: sempre test di gravidanza e pensare alle cause ginecologiche. Meno affidabile nell'anziano: soglia bassa per la TC.
+1835	BISAP
+1836	Pancreatite acuta: gravità precoce
+1837	BUN > 25 mg/dL (urea > 8,9 mmol/L)
+1838	Stato mentale alterato (GCS < 15)
+1839	SIRS: 2 o più criteri
+1840	Età > 60 anni
+1841	Versamento pleurico all'imaging
+1842	Rischio minore
+1843	Reparto: fluidi moderati, analgesia, alimentazione orale precoce. Ripetere a 24-48 h.
+1844	Rischio maggiore di insufficienza d'organo e morte: letto monitorato e valutazione per la rianimazione.
+1845	Usa i dati delle prime 24 h. SIRS: temperatura < 36 o > 38 °C, polso > 90, frequenza respiratoria > 20 o PaCO2 < 32 mmHg, leucociti < 4.000 o > 12.000 o > 10% di forme immature.
+1846	CIWA-Ar
+1847	Gravità dell'astinenza alcolica
+1848	Nausea lieve, senza vomito
+1849	Tra nausea lieve e intermittente: 2
+1850	Tra nausea lieve e intermittente: 3
+1851	Nausea intermittente con conati
+1852	Tra intermittente e costante: 5
+1853	Tra intermittente e costante: 6
+1854	Nausea costante, vomito frequente
+1855	Tremore, braccia distese
+1856	Non visibile, percepito polpastrello contro polpastrello
+1857	Tra percepito e moderato: 2
+1858	Tra percepito e moderato: 3
+1859	Moderato a braccia distese
+1860	Tra moderato e grave: 5
+1861	Tra moderato e grave: 6
+1862	Grave, anche a braccia non distese
+1863	Sudorazione
+1864	Non visibile
+1865	Appena percettibile, palmi umidi
+1866	Tra palmi umidi e gocce: 2
+1867	Tra palmi umidi e gocce: 3
+1868	Gocce di sudore sulla fronte
+1869	Tra gocce e profusa: 5
+1870	Tra gocce e profusa: 6
+1871	Sudorazione profusa
+1872	Ansia
+1873	Assente, a proprio agio
+1874	Lievemente ansioso
+1875	Tra lieve e moderata: 2
+1876	Tra lieve e moderata: 3
+1877	Moderatamente ansioso o guardingo
+1878	Tra moderata e panico: 5
+1879	Tra moderata e panico: 6
+1880	Panico acuto
+1881	Agitazione
+1882	Attività normale
+1883	Poco più del normale
+1884	Tra leggera e moderata: 2
+1885	Tra leggera e moderata: 3
+1886	Moderatamente irrequieto
+1887	Cammina di continuo o si dimena
+1888	Disturbi tattili (prurito, formicolio, bruciore)
+1889	Molto lievi
+1890	Lievi
+1891	Allucinazioni moderatamente gravi
+1892	Allucinazioni gravi
+1893	Allucinazioni estremamente gravi
+1894	Allucinazioni continue
+1895	Disturbi uditivi
+1896	Disturbi visivi
+1897	Cefalea o senso di pienezza alla testa
+1898	Moderatamente grave
+1899	Molto grave
+1900	Estremamente grave
+1901	Orientamento
+1902	Orientato, esegue addizioni in serie
+1903	Non esegue addizioni in serie o incerto sulla data
+1904	Sbaglia la data fino a 2 giorni
+1905	Sbaglia la data di oltre 2 giorni
+1906	Disorientato nel luogo o nelle persone
+1907	Tiamina, idratazione, rivalutare ogni 4-6 h. Molti protocolli danno già una benzodiazepina da 8 punti.
+1908	Benzodiazepina in base ai sintomi: diazepam 10 mg per os, o lorazepam 2 mg se epatopatia o anziano. Rivalutare dopo 1 h.
+1909	Benzodiazepina a dosi di carico, letto monitorato. Valutare la rianimazione se delirium, convulsioni o nessuna risposta.
+1910	Richiede un paziente in grado di comunicare. Non fa diagnosi di astinenza: escludere prima infezione, trauma cranico e ipoglicemia. Pregresse convulsioni o delirium tremens: trattare anche con score basso.
+1911	ABCD2
+1912	Rischio precoce di ictus dopo TIA
+1913	Età ≥ 60 anni
+1914	PA ≥ 140/90 mmHg all'arrivo
+1915	Quadro clinico
+1916	Altro
+1917	Disturbo del linguaggio senza ipostenia
+1918	Ipostenia unilaterale
+1919	Durata
+1920	< 10 min
+1921	10-59 min
+1922	≥ 60 min
+1923	Score più basso
+1924	Servono comunque imaging cerebrale e vascolare e visita specialistica entro 24 h se il TIA è recente. Aspirina.
+1925	Rischio moderato
+1926	Imaging e studio vascolare oggi. Doppia antiaggregazione per 21 giorni se iniziata entro 24 h e senza rischio emorragico.
+1927	Ricovero o osservazione. Stesso imaging e doppia antiaggregazione.
+1928	Ictus a 2 giorni: 1,0%, 4,1% e 8,1%. Non usarlo da solo per dimettere: stenosi carotidea e fibrillazione atriale non danno punti. In caso di fibrillazione atriale, invece, anticoagulare.
+1929	Scala di Hunt e Hess
+1930	Gravità clinica dell'emorragia subaracnoidea
+1931	Peggiore stato clinico
+1932	Asintomatico, o cefalea lieve e modesta rigidità nucale
+1933	Cefalea da moderata a grave, rigidità nucale, nessun deficit salvo paralisi di un nervo cranico
+1934	Sonnolento, confuso o lieve deficit focale
+1935	Stupor, emiparesi da moderata a grave
+1936	Coma profondo, postura decerebrata
+1937	Grado buono
+1938	Controllo di PA e dolore, nimodipina, neurochirurgia urgente e trattamento precoce dell'aneurisma.
+1939	Grado intermedio
+1940	Rianimazione. Ripetere la TC se peggiora: cercare idrocefalo e risanguinamento.
+1941	Grado sfavorevole
+1942	Proteggere le vie aeree, rianimazione, derivazione ventricolare urgente se idrocefalo. Non negare il trattamento in base al solo grado.
+1943	Assegnare il grado dopo la stabilizzazione iniziale.
+1944	Canadian Syncope Risk Score
+1945	Rischio a 30 giorni dopo una sincope
+1946	Predisposizione alla sincope vasovagale (ambiente caldo, stazione eretta prolungata, paura, dolore o emozione)
+1947	Anamnesi di cardiopatia
+1948	PAS < 90 o > 180 mmHg in qualsiasi momento
+1949	Troponina oltre il 99º percentile
+1950	Asse del QRS anormale (< -30° o > 100°)
+1951	QRS > 130 ms
+1952	QT corretto > 480 ms
+1953	Diagnosi al termine della valutazione in PS
+1954	Né vasovagale né cardiaca
+1955	Sincope vasovagale
+1956	Sincope cardiaca
+1957	Dimettere con consigli.
+1958	Dimettere con follow-up di routine.
+1959	Rischio medio
+1960	Osservare o organizzare un monitoraggio ambulatoriale rapido, decisione condivisa.
+1961	Ricoverare con monitoraggio ECG e valutazione cardiologica.
+1962	Rischio molto alto
+1963	Ricoverare con monitoraggio continuo. Cardiologia urgente.
+1964	Applicare solo se in PS non è stata trovata una causa grave. Troponina solo se clinicamente indicata: se non richiesta, 0 punti. Cardiopatia: coronarica, valvolare, cardiomiopatia, scompenso cardiaco o aritmia.
+1965	PESI semplificato
+1966	EP confermata: mortalità precoce e gestione ambulatoriale
+1967	Età > 80 anni
+1968	Neoplasia
+1969	Scompenso cardiaco cronico o pneumopatia cronica
+1970	Frequenza cardiaca ≥ 110/min
+1971	PAS < 100 mmHg
+1972	SpO2 < 90%
+1973	Mortalità a 30 giorni circa 1%. Terapia a domicilio se nessuna disfunzione del ventricolo destro, nessun rischio emorragico e buon supporto.
+1974	Non a basso rischio
+1975	Mortalità a 30 giorni circa 11%. Ricoverare. Troponina e imaging del ventricolo destro.
+1976	Shock o ipotensione persistente è EP ad alto rischio qualunque sia lo score: valutare la riperfusione.
+1977	TIMI score per UA/NSTEMI
+1978	Rischio nella sindrome coronarica acuta senza sopraslivellamento ST
+1979	≥ 3 fattori di rischio coronarico
+1980	Stenosi coronarica nota ≥ 50%
+1981	Uso di aspirina negli ultimi 7 giorni
+1982	≥ 2 episodi di angina nelle ultime 24 h
+1983	Deviazione ST ≥ 0,5 mm
+1984	Marcatori cardiaci elevati
+1985	ECG e troponina seriati. Da solo non autorizza la dimissione.
+1986	Ricoverare, terapia antitrombotica, di solito preferibile una strategia invasiva precoce.
+1987	Ricoverare in UTIC. Coronarografia precoce, entro 24 h.
+1988	Eventi a 14 giorni: 0-1 punto 4,7%, 2 punti 8,3%, 3 punti 13,2%, 4 punti 19,9%, 5 punti 26,2%, 6-7 punti 40,9%. Instabilità o dolore refrattario: coronarografia immediata qualunque sia lo score.
+1989	Classificazione di Killip
+1990	Scompenso cardiaco nell'infarto miocardico
+1991	Reperti clinici
+1992	I: nessun segno di scompenso cardiaco
+1993	II: crepitii nella metà inferiore dei polmoni, terzo tono o turgore giugulare
+1994	III: edema polmonare acuto
+1995	IV: shock cardiogeno
+1996	Classe I
+1997	Terapia standard dell'infarto e riperfusione.
+1998	Classe II
+1999	Diuretico dell'ansa se congesto. Evitare beta-bloccante EV precoce.
+2000	Classe III
+2001	Ventilazione non invasiva, nitrati se la PA lo permette, diuretico. Coronarografia in emergenza.
+2002	Classe IV
+2003	Rivascolarizzazione in emergenza qualunque sia il tempo dall'esordio. Noradrenalina, ecocardiogramma, rianimazione.
+2004	La mortalità originale del 1967 era 6%, 17%, 38% e 81%. Oggi è molto più bassa, ma l'ordine resta valido.
+2005	Child-Pugh
+2006	Gravità della cirrosi
+2007	Albumina
+2008	> 3,5 g/dL
+2009	2,8-3,5 g/dL
+2010	< 2,8 g/dL
+2011	INR
+2012	Ascite
+2013	Lieve o controllata con farmaci
+2014	Da moderata a grave o refrattaria
+2015	Encefalopatia
+2016	Grado 1-2
+2017	Grado 3-4
+2018	Classe A
+2019	Compensata. Follow-up abituale.
+2020	Classe B
+2021	Compromissione significativa. Adeguare i farmaci a metabolismo epatico.
+2022	Classe C
+2023	Scompensata. Evitare FANS e sedativi. Discutere con epatologia e centro trapianti.
+2024	Nell'emorragia da varici, classe C (10-13) o classe B > 7 con sanguinamento attivo all'endoscopia: valutare TIPS precoce entro 72 h.
+2025	RASS
+2026	Sedazione e agitazione
+2027	Osservare, poi parlare, poi stimolare
+2028	0: vigile e calmo
+2029	+4: aggressivo, pericolo per il personale
+2030	+3: molto agitato, si strappa tubi e cateteri
+2031	+2: agitato, contrasta il ventilatore
+2032	+1: irrequieto, ansioso
+2033	-1: sonnolento, contatto visivo > 10 s alla voce
+2034	-2: sedazione leggera, contatto visivo < 10 s alla voce
+2035	-3: si muove o apre gli occhi alla voce, senza contatto visivo
+2036	-4: nessuna risposta alla voce, si muove allo stimolo fisico
+2037	-5: nessuna risposta
+2038	Sedazione profonda
+2039	Ridurre la sedazione salvo che sia voluta profonda: blocco neuromuscolare, ARDS grave, stato epilettico, ipertensione endocranica.
+2040	Obiettivo abituale
+2041	Sedazione leggera o calma. Mantenere.
+2042	Irrequieto
+2043	Cercare dolore, ipossiemia, globo vescicale, delirium. Prima l'analgesia.
+2044	Agitato
+2045	Proteggere le vie aeree e il personale. Correggere ipossiemia, dolore e asincronia con il ventilatore, poi regolare la sedazione.
+2046	Il delirium non è valutabile a -4 o -5.
+2047	4AT
+2048	Delirium in meno di 2 minuti
+2049	Vigilanza
+2050	Normale, o sonnolento < 10 s dopo il risveglio e poi normale
+2051	Chiaramente anormale
+2052	AMT4: età, data di nascita, luogo, anno in corso
+2053	Nessun errore
+2054	1 errore
+2055	2 o più errori o non valutabile
+2056	Attenzione: mesi dell'anno al contrario
+2057	7 mesi o più corretti
+2058	Inizia ma < 7 mesi, o si rifiuta
+2059	Non valutabile: sta male, sonnolento, disattento
+2060	Cambiamento acuto o decorso fluttuante
+2061	Delirium improbabile
+2062	Improbabile anche un grave deficit cognitivo. Ripetere se l'anamnesi è incompleta o il paziente cambia.
+2063	Possibile deficit cognitivo
+2064	Delirium meno probabile ma non escluso. Chiedere ai familiari lo stato basale.
+2065	Possibile delirium
+2066	Cercare subito la causa: infezione, farmaci, ritenzione urinaria, dolore, ipossiemia, glicemia, sodio, trauma cranico.
+2067	Cambiamento acuto: evidenza di variazione significativa di vigilanza, cognizione o funzioni mentali nelle ultime 2 settimane e ancora presente nelle ultime 24 h.
+2068	Shock index
+2069	Ipovolemia nascosta nel trauma: polso diviso PAS
+2070	Polso diviso PAS
+2071	Da 0,6 a < 1,0
+2072	Da 1,0 a < 1,4
+2073	Nessuno shock
+2074	Continuare a rivalutare: conta più l'andamento di un singolo valore.
+2075	Shock lieve o normale
+2076	Valori fino a 0,7 sono abituali a riposo. Oltre 0,9 cercare attivamente un'emorragia.
+2077	Shock moderato
+2078	Trovare e fermare l'emorragia. Emocomponenti pronti, acido tranexamico se < 3 h dal trauma.
+2079	Shock grave
+2080	Attivare la trasfusione massiva e il controllo immediato dell'emorragia.
+2081	I punti identificano solo la fascia. Esempio: polso 110 e PAS 100 = 1,1. Falsamente basso con beta-bloccanti, pacemaker, età avanzata o atleti. Nell'emorragia post-partum ≥ 0,9 è già un allarme.
+2082	LRINEC
+2083	Fascite necrotizzante: rischio in base al laboratorio
+2084	Proteina C reattiva ≥ 150 mg/L
+2085	Leucociti per mm³
+2086	Sodio < 135 mEq/L
+2087	Creatinina > 1,6 mg/dL [141 mcmol/L]
+2088	Glicemia > 180 mg/dL [10 mmol/L]
+2089	Score basso
+2090	NON la esclude. Se il dolore è sproporzionato, chiamare comunque il chirurgo.
+2091	Forte sospetto: consulenza chirurgica subito, antibiotici ad ampio spettro.
+2092	Molto probabile: esplorazione chirurgica urgente, antibiotici con clindamicina o linezolid.
+2093	Bassa sensibilità. La diagnosi è clinica e chirurgica: mai ritardare l'esplorazione per uno score o un'immagine.
+2094	LEMON
+2095	Prevedere un'intubazione difficile
+2096	Osservare: trauma facciale
+2097	Osservare: incisivi grandi
+2098	Osservare: barba o baffi
+2099	Osservare: lingua grande
+2100	Misurare: apertura della bocca < 3 dita
+2101	Misurare: distanza mento-ioide < 3 dita
+2102	Misurare: distanza ioide-incisura tiroidea < 2 dita
+2103	Mallampati III o IV
+2104	Ostruzione: epiglottite, ascesso, tumore, ematoma, stridore
+2105	Mobilità del collo ridotta o collare
+2106	Nessun predittore
+2107	La difficoltà resta possibile: avere sempre pronti un piano B e un presidio sovraglottico.
+2108	Possibile via aerea difficile
+2109	Operatore più esperto, videolaringoscopio e bougie da subito, preossigenazione ottimale, kit per cricotirotomia aperto. Valutare la tecnica da sveglio.
+2110	Più punti, più difficoltà, ma non c'è una soglia validata. La sola ostruzione basta per chiamare aiuto.
+2111	Score di Centor modificato da McIsaac
+2112	Mal di gola: a chi fare il test per lo streptococco
+2113	Temperatura > 38 °C
+2114	Assenza di tosse
+2115	Linfonodi cervicali anteriori dolenti
+2116	Tonsille gonfie o con essudato
+2117	15-44 anni
+2118	≥ 45 anni
+2119	Nessun test, nessun antibiotico. Terapia sintomatica.
+2120	Test rapido o tampone colturale. Antibiotico solo se positivo.
+2121	Fare il test e trattare se positivo. Se il test non è disponibile, valutare un antibiotico.
+2122	Escludere prima il mal di gola pericoloso: scialorrea, trisma, stridore, voce ovattata, tumefazione del collo. Se si tratta: penicillina V 500 mg per os ogni 12 h per 10 giorni.
+2123	FOUR score
+2124	Coma, valido nel paziente intubato
+2125	Risposta oculare
+2126	Occhi aperti o aperti dall'esaminatore, segue o ammicca su ordine
+2127	Aperti ma non segue
+2128	Chiusi, si aprono alla voce alta
+2129	Chiusi, si aprono al dolore
+2130	Chiusi anche al dolore
+2131	Risposta motoria
+2132	Pollice in su, pugno o segno di vittoria
+2133	Localizza il dolore
+2134	Flessione al dolore
+2135	Estensione al dolore
+2136	Nessuna risposta o stato mioclonico generalizzato
+2137	Riflessi del tronco encefalico
+2138	Riflessi pupillare e corneale presenti
+2139	Una pupilla midriatica e fissa
+2140	Riflesso pupillare o corneale assente
+2141	Riflessi pupillare e corneale assenti
+2142	Riflessi pupillare, corneale e della tosse assenti
+2143	Respirazione
+2144	Non intubato, respiro regolare
+2145	Non intubato, Cheyne-Stokes
+2146	Non intubato, irregolare
+2147	Respira oltre la frequenza del ventilatore
+2148	Respira alla frequenza del ventilatore o apnea
+2149	Nessuna risposta
+2150	Escludere sedazione, ipotermia, intossicazione e blocco neuromuscolare. Poi valutare l'accertamento formale di morte cerebrale.
+2151	Gravemente compromesso
+2152	Proteggere le vie aeree, TC urgente, trattare l'ipertensione endocranica se segni di erniazione.
+2153	Compromesso
+2154	Trovare la causa. Ripetere ogni ora: un calo è un allarme.
+2155	Nessuna compromissione in questa scala.
+2156	Le fasce sono descrittive: non esiste una soglia universale. Più basso il totale, più alta la mortalità.
+2157	Revised Trauma Score (triage)
+2158	Triage del trauma al primo contatto
+2159	Nessun segno di vita
+2160	Trattare come arresto cardiaco traumatico: prima le cause reversibili, salvo futilità.
+2161	Critico
+2162	Rianimazione immediata e trauma team. Trasferire in un trauma center.
+2163	Urgente
+2164	Trauma center o valutazione del trauma team.
+2165	Fisiologia normale
+2166	Non esclude lesioni gravi: considerare dinamica, anatomia ed età.
+2167	Versione da triage non ponderata (0-12), non quella ponderata usata per prevedere la sopravvivenza.
+2168	Gravità secondo Tokyo: colecistite acuta
+2169	Grado di gravità una volta diagnosticata la colecistite
+2170	Ipotensione che richiede dopamina ≥ 5 mcg/kg/min o noradrenalina a qualsiasi dose (grado III)
+2171	Riduzione del livello di coscienza (grado III)
+2172	PaO2/FiO2 < 300 (grado III)
+2173	Oliguria o creatinina > 2,0 mg/dL [177 mcmol/L] (grado III)

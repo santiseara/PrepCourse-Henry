@@ -1,3 +1,6 @@
+## 2026-12-30 — Comentarios de Facebook
+- Creada `WIKI/comentarios-de-facebook.md` con las reglas de moderación; index actualizado. RAW: nada procesado.
+
 ## 2026-12-30 — Le Protocole Jéricho FR: tienda, app y embudo
 - Creada `WIKI/protocole-jericho-fr.md`; guion del VSL y scripts en OUTPUTS. VSL terminado, con brolls en vez del avatar (pedido de Santiago); regla sumada a `vsl-reglas-de-armado.md`. Embed de Panda en vivo. RAW: nada procesado.
 
@@ -21,7 +24,7 @@
 - VP-FR3-01 a 05 terminados y en Drive ADS FRANCES; faltan los otros 5 de la tanda (a pedido). Descripción FR, scripts y `vidas-pasadas.md` actualizados. RAW: nada procesado.
 
 ## 2026-12-29 — Panel de disputas de Impul Pay
-- Skills del mentor instaladas (panel y bot de soporte). Panel armado con datos reales de Whop e Impul Pay; bot de soporte escrito para 62 tiendas y probado en seco, sin instalar. Actualizados `disputas-y-reembolsos.md`, `skills-launch-expert.md` e index. RAW: nada procesado.
+- Skills del mentor instaladas (panel y bot de soporte). Panel armado con datos reales de Whop e Impul Pay; bot de soporte escrito para 62 tiendas y activo, contesta solo (regla de accesos 29/12: con app, link; sin app, PDF adjunto; esto último falta instalarlo). Actualizados `disputas-y-reembolsos.md`, `skills-launch-expert.md` e index. RAW: nada procesado.
 
 ## 2026-12-29 — Vidas Pasadas Francia: renovaciones FR3
 - Análisis de la campaña francesa por anuncio y de 4 competidores; 5 guiones nuevos (FR + ES). Actualizados `vidas-pasadas.md` e `index.md`. RAW: nada procesado.

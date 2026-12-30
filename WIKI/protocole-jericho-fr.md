@@ -13,11 +13,11 @@
 
 ## Estado (30/12/2026)
 - Hecho: guion, voz, landing, 8 productos en PDF, checkout, app con 9 videos en francés, embudo **Activo**. Demo recorrida por la rama «sí» y por la rama «no».
-- En curso: el avatar que habla a cámara (6 momentos). La cuenta de HeyGen de Santiago estaba en 0 y se renueva el 30/12 a las 11:58. Imagen y audio ya subidos: assets `e1db4cbef6484e13820a5bd06496b048` y `4b4c0ce1b2d246b7922ddff5103db19e`.
-  - Al tenerlo: `walter/habla.mp4` → medir `desfase.txt` → `final2.py` partes 3, 4, 5, 7, 11 y 12 (de 16) → montar → recortar la lección `v6-laps` y resubirla a la app (hoy va sin avatar).
+- **VSL terminado:** `vsl/protocole-jericho-vsl-FR.mp4`, 27:00, 720p, sin avatar hablando. **30/12, Santiago: «no necesitás HeyGen, era todo blurreo».** En los 6 momentos del avatar van tomas de Henri callado e imágenes, así no hay labios en otro idioma.
 - De Santiago: subir el VSL a Panda y pasar el embed (la landing muestra «La vidéo arrive»), cobro, pixel y dominio.
 
 ## Aprendizajes
+- ⛔ **Pasar un VSL propio a otro idioma = misma base con los subtítulos borrados + voz y subtítulos nuevos.** No renderizar avatar en HeyGen salvo que lo pida.
 - **30/12, pedido de Santiago: fijarse que los subtítulos viejos estén borrados, como en el inglés.** Se mide toma por toma con `restos.py`. Quedaba una rayita en 2 tomas (planos 337 y 340), ya borrada.
 - ⛔ **Al pasar un VSL a otro idioma, partir del `clips.json` FINAL del original, no de `plan.py`.** En el inglés, 31 tomas se habían recortado o cambiado a mano después (bandera argentina, mate, cúpula) y el plan no lo sabía: en el francés volvieron a aparecer. El mapa sale de comparar `clips_antes.json` con `clips.json`.
 - HeyGen: la web abierta en Chrome puede ser la de otra persona. Mirar el nombre de la cuenta antes de gastar créditos. Sin créditos tampoco deja crear el photo avatar.

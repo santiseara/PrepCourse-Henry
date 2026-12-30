@@ -1,5 +1,7 @@
 # VSL: reglas de armado (checklist viva)
 
+> ⛔⛔ **REGLA VIGENTE (30/12/2026): HeyGen va SIEMPRE en Avatar 6 · Estándar · 720p.** Santiago: *«Avatar 6 estandar 720p es el que tenes que usar, no lo cambies»*. Nunca Pro ni 1080p. Anula todo lo que abajo diga «Avatar IV». La web abre cada video en Pro: cambiarlo y mirar el costo (~20 créditos/min) antes de Generar.
+
 - ⛔ **30/12/2026, Santiago:** el experto o avatar que no habla a cámara **no aparece** (nada de verlo sentado callado). En su lugar van brolls con movimiento, no placas ni imágenes quietas.
 
 ## 🆕 2026-12-14 · Labios corridos por pegar clips con `concat -c copy` (Memoria Activa)

@@ -1,5 +1,7 @@
 # Cómo trabajar con Santiago
 
+> ⛔⛔ **REGLA VIGENTE (30/12/2026): HeyGen va SIEMPRE en Avatar 6 · Estándar · 720p.** Santiago: *«Avatar 6 estandar 720p es el que tenes que usar, no lo cambies»*. Nunca Pro ni 1080p. Anula todo lo que abajo diga «Avatar IV». La web abre cada video en Pro: cambiarlo y mirar el costo (~20 créditos/min) antes de Generar.
+
 > Reglas de interacción, pedidos típicos y glosario. **Leer antes de cualquier tarea creativa.** (fuente: RAW/2026-10-10-contexto-maestro-santiago.md)
 
 ## Rol de Claude

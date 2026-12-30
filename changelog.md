@@ -1,3 +1,7 @@
+## 2026-12-30 — Numerología India HE: quiz y VSL
+- Creada `WIKI/numerologia-india-he.md`; index actualizado. Guion, quiz y scripts en OUTPUTS. RAW: nada procesado.
+- Regla fija de HeyGen al principio de `vsl-reglas-de-armado`, `como-trabajar-con-santiago` y `guiones-y-anuncios`: siempre Avatar 6 Estándar 720p.
+
 ## 2026-12-30 — Emergency Medicine: app de las 180 tarjetas en 16 idiomas
 - App nueva publicada en las 16 tiendas activas, bonos en PDF reemplazados y link puesto en BG, TR, DE, SK y UK. Creada `WIKI/emergency-app-tarjetas.md`; index y páginas de la oferta actualizados. RAW: nada procesado.
 

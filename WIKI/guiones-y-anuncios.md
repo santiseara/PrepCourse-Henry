@@ -1,5 +1,7 @@
 # Guiones y anuncios — reglas fijas
 
+> ⛔⛔ **REGLA VIGENTE (30/12/2026): HeyGen va SIEMPRE en Avatar 6 · Estándar · 720p.** Santiago: *«Avatar 6 estandar 720p es el que tenes que usar, no lo cambies»*. Nunca Pro ni 1080p. Anula todo lo que abajo diga «Avatar IV». La web abre cada video en Pro: cambiarlo y mirar el costo (~20 créditos/min) antes de Generar.
+
 > Reglas **personales** de Santiago para guiones. El método general (7 pasos, variación modular, niveles de conciencia) está en [[guiones-de-video-ads]] y los hooks en [[hooks]]. Cubre guiones (ad scripts), natives, descripciones UGC y primary text. Los ejemplos reales que ganaron están en [[scented-stones]]. (fuente: RAW/2026-10-10-contexto-maestro-santiago.md, RAW/2026-10-10-guiones-ganadores-scented-stones.md)
 
 - ⛔ **2026-12-01 · "No repitamos hooks super similares, deben tener otros buenos también."** Entregué la tanda 1 de [[cocina-resuelta]] con **tres de los seis guiones abriendo igual** ("No soy chismosa, pero…" / "No soy de andar comentando, pero…" / "No soy chismosa, pero en la peluquería…"), con el argumento de que esa familia se lleva el 41 % del peso del ganador y él mismo la duplica seis veces.

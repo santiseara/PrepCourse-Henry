@@ -1,3 +1,6 @@
+## 2026-12-30 — Comentarios de Facebook: IDs y privados
+- `WIKI/comentarios-de-facebook.md`: IDs de las 6 páginas, lectura de privados y límites del buscador de Impultienda. RAW: nada procesado.
+
 ## 2026-12-30 — Le Secret de l’Insuline FR: tienda
 - Tienda `secret-insuline-fr` creada con quiz, checkout y 4 ebooks provisorios de la IA de Impul. WIKI e index actualizados. RAW: nada procesado.
 

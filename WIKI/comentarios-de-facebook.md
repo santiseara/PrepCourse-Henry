@@ -20,11 +20,15 @@
 
 ## Detalles / notas
 - Elías Varela: `asset_id` 1106115075923878, `business_id` 4416456721917722 (portfolio Luxury Era Boutique).
+- Varga Gábor: 1003986106142525 (mismo portfolio). Martha Rivers: 1032685706593441, Martine Rivière: 1080164338518129 y Márta Rácz: 993503913849370 (`business_id` 2116446245795446). Marta Ríos: 1412119541994911 (sin portfolio).
+- Los privados se leen en `/latest/inbox/messenger` con los mismos IDs. Muchos compradores escriben ahí y no en los comentarios.
+- El buscador «Clientes» de Impultienda pide el mail completo, no busca por nombre. Si la compra figura «Pendiente» o no aparece, no hay nada para reenviar.
 - Se abre un anuncio directo con `selected_item_id=<id>&thread_type=FB_AD_POST` en la URL.
 - Tras responder, Meta ofrece «Responder automáticamente a los comentarios»: Cancelar, nunca Guardar.
 - Lo hecho queda en `localStorage.modDone` del navegador.
 
 ## Preguntas abiertas
+- Reclamos que piden reembolso invocando la garantía de 30 días: falta que Santiago defina qué se contesta.
 - Muchos comentarios dicen «no es gratis, te cobran»: el test es gratis y el mapa se paga. ¿Conviene aclararlo en el anuncio?
 
 ## Relacionado

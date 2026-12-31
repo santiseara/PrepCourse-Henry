@@ -1,6 +1,6 @@
 # Numerología India DA — Det Gamle Indiske Numerologiritual (Dinamarca)
 
-> Réplica en danés de [[numerologia-india-he]]: mismo quiz, mismo VSL plano por plano y misma tienda con pospagos. Hecho el 31/12/2026. Faltan embed de Panda, cobro, pixel, dominio y anuncios. Palabra clave: **NUMEROLOGIA DA**.
+> Réplica en danés de [[numerologia-india-he]]: mismo quiz, mismo VSL plano por plano y misma tienda con pospagos. Hecho el 31/12/2026. VSL de Panda en vivo. Faltan cobro, pixel, dominio y anuncios. Palabra clave: **NUMEROLOGIA DA**.
 
 ## Ideas clave
 - **Pedido de Santiago:** «el mismo embudo y VSL que hicimos, exactamente igual».
@@ -18,7 +18,7 @@
 - **https://indisk-numerologi.impultienda.ar** · copia de `numerologia-hodit`; checkout y pestaña sin bandera ni siglas.
 - Principal US$ 16,90 + 3 regalos. Pospagos **activos**, recorridos en demo rechazando todo: 59,90 · 39,90 · 20,90 · 59,90, con ruleta al 50 %.
 - Banner propio, botón «Få mit ritual», página de gracias en danés.
-- **Para poner el VSL:** guardar el embed en `~/Desktop/numerologia-da/.taller/quiz/embed.txt`, correr `quiz/arma.py` y volver a pegar el quiz en la tienda.
+- **VSL de Panda en vivo desde el 31/12/2026**, botón en el segundo 1112. Para cambiarlo: iframe (sin el div de afuera) en `~/Desktop/numerologia-da/.taller/quiz/embed.txt`, correr `quiz/arma.py` y pegar de nuevo.
 
 ## Producción
 - Voz Despina, Gemini 3.8 Flash TTS en AI Studio web, un solo modelo. Coincidencia con el guion: 95,6 a 99,1 %.

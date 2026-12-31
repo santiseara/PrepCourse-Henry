@@ -1,3 +1,6 @@
+## 2026-12-31 — Numerología India FR y DA: VSL de Panda en vivo
+- Embeds puestos y verificados en las dos tiendas; WIKI, index y quizzes actualizados. RAW: nada procesado.
+
 ## 2026-12-31 — Numerología India FR y DA: quiz, VSL y tiendas
 - Creadas `WIKI/numerologia-india-fr.md` y `WIKI/numerologia-india-da.md`; index actualizado. Guiones, quizzes y scripts en OUTPUTS. RAW: nada procesado.
 

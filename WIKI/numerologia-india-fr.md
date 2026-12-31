@@ -1,6 +1,6 @@
 # Numerología India FR — L'Ancien Rituel de Numérologie Indienne (Francia)
 
-> Réplica en francés de [[numerologia-india-he]]: mismo quiz, mismo VSL plano por plano y misma tienda con pospagos. Hecho el 31/12/2026. Faltan embed de Panda, cobro, pixel, dominio y anuncios. Palabra clave: **NUMEROLOGIA FR**.
+> Réplica en francés de [[numerologia-india-he]]: mismo quiz, mismo VSL plano por plano y misma tienda con pospagos. Hecho el 31/12/2026. VSL de Panda en vivo. Faltan cobro, pixel, dominio y anuncios. Palabra clave: **NUMEROLOGIA FR**.
 
 ## Ideas clave
 - **Pedido de Santiago:** «el mismo embudo y VSL que hicimos, exactamente igual».
@@ -18,7 +18,7 @@
 - **https://numerologie-indienne.impultienda.ar** · copia de `numerologia-hodit`; checkout y pestaña sin bandera ni siglas.
 - Principal US$ 16,90 + 3 regalos. Pospagos **activos**, recorridos en demo rechazando todo: 59,90 · 39,90 · 20,90 · 59,90, con ruleta al 50 %.
 - Banner propio, botón «Recevoir mon rituel», página de gracias en francés.
-- **Para poner el VSL:** guardar el embed en `~/Desktop/numerologia-fr/.taller/quiz/embed.txt`, correr `quiz/arma.py` y volver a pegar el quiz en la tienda.
+- **VSL de Panda en vivo desde el 31/12/2026**, botón en el segundo 1087. Para cambiarlo: iframe (sin el div de afuera) en `~/Desktop/numerologia-fr/.taller/quiz/embed.txt`, correr `quiz/arma.py` y pegar de nuevo.
 
 ## Producción
 - Voz Despina, Gemini 3.8 Flash TTS en AI Studio web, un solo modelo. Coincidencia con el guion: 97,3 a 99,2 %.

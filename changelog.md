@@ -1,3 +1,6 @@
+## 2026-12-31 — Numerología India FR y DA: quiz, VSL y tiendas
+- Creadas `WIKI/numerologia-india-fr.md` y `WIKI/numerologia-india-da.md`; index actualizado. Guiones, quizzes y scripts en OUTPUTS. RAW: nada procesado.
+
 ## 2026-12-30 — Numerología India HE: tienda publicada
 - Tienda `numerologia-hodit` con quiz, VSL de Panda, 8 ebooks controlados y pospagos activos. Actualizadas `WIKI/numerologia-india-he.md` e index. RAW: nada procesado.
 

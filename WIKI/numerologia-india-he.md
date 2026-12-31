@@ -19,7 +19,7 @@
 - Pospagos **activos** y recorridos en demo rechazando todo: 21 rituales 59,90 · números de la familia 39,90 · cortar el lazo familiar 20,90 · diario de 90 días 59,90. Downsells con ruleta al 50 %.
 - Checkout con banner propio, botón «לקבל את הטקס שלי» y vista de Israel en hebreo. Página de gracias en hebreo. El mail de entrega de Impul no se revisó como llega a un comprador de Israel (la vista previa sale en español).
 - Ebooks en `~/Desktop/numerologia-he/ebooks/`. Textos y scripts en `OUTPUTS/scripts-quiz/numerologia-he/tienda/`.
-- **Falta (de Santiago):** cobro, pixel y dominio.
+- **Falta (de Santiago):** pixel y dominio. El checkout ya mostraba Google Pay y tarjeta el 31/12/2026 (cobro conectado).
 
 ## Ebooks: qué se corrigió
 - La IA dejó sin tabla la página 27 del principal (número maestro): rehecha con las 10 terminaciones.
@@ -42,9 +42,16 @@
 - Al copiar una tienda revisar también el texto del botón del checkout y la página de gracias: quedan los de la oferta vieja.
 - El plano del auto (120) ya trae una franja borrosa en el original.
 
+## App de entrega (31/12/2026)
+- **https://numerologia-hodit-app.impultienda.ar/** · sin login; es el «Link de descarga externa» del producto principal, así que el mail de compra manda la app y no el PDF. Los 3 regalos siguen como PDF y además están dentro de la app.
+- La clienta pone nombre y fecha y sale su lectura: destino, día y planeta, nombre, los tres bloqueos medidos en sus letras, número maestro (**el mismo que le dio el quiz**), año personal 2027, ritual de 3 noches + 4.ª mañana + 7 días, calendario 2027 que se agrega al celular, revisión de nombre y firma, hojas y PDF para imprimir, y un video del ritual cortado del VSL.
+- Los 4 pospagos van en la app con su link a `/checkout?p=<id>` y el checkout muestra la tapa, el título y el precio de cada uno. **Precios escritos a mano:** si cambian, regenerar app y checkout.
+- Motor y pruebas: `OUTPUTS/scripts-quiz/numerologia-app/` (`build.py`, `checkout.py`, `prueba.py`, `prueba_ck.py`). Copia para pegar en `~/Desktop/numerologia-he/app/`.
+- Detalle del molde: [[app-de-entrega-area-impul]].
+
 ## Preguntas abiertas
 - ⚠️ Testimonios y la historia de Orit son inventados por el original. Los testimonios llevan el rótulo «סיפור להמחשה» (historia ilustrativa); Orit no. Reemplazar por reales antes de pautar.
-- ⚠️ El guion promete que Anaya hace cada cálculo en persona, «no es un robot, no es un PDF igual para todos»: el producto tiene que cumplirlo, o hay que cambiar esas frases.
+- ⚠️ El guion dice que Anaya hace cada cálculo en persona, «no es un robot». Desde el 31/12 la app sí da una lectura distinta para cada clienta, pero la calcula sola: esa frase sigue sin ser literal. Decide Santiago si se cambia.
 - Sin revisión de hablante nativo.
 
 ## Relacionado

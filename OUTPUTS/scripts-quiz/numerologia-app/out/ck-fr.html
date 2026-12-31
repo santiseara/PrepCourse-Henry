@@ -1,0 +1,28 @@
+<div id="ra-up" style="display:none"></div>
+<style>
+#ra-up{max-width:640px;margin:0 auto;font-family:system-ui,-apple-system,Roboto,sans-serif;color:#2a1a1d}
+#ra-up .c{background:#fff;border-radius:18px;overflow:hidden;box-shadow:0 6px 24px rgba(43,15,77,.12);border:1px solid #e8d9bd}
+#ra-up img{display:block;width:100%;aspect-ratio:16/9;object-fit:cover;margin:0}
+#ra-up .in{padding:16px 18px 18px}
+#ra-up .k{font:800 11px/1 system-ui;letter-spacing:.14em;text-transform:uppercase;color:#8a5608;margin:0 0 8px}
+#ra-up h2{font:700 23px/1.15 Georgia,"Times New Roman",serif;color:#2b0f4d;margin:0 0 8px}
+#ra-up .i{font-size:15px;line-height:1.5;color:#4a3539;margin:0 0 12px}
+#ra-up ul{list-style:none;padding:0;margin:0 0 14px}
+#ra-up li{position:relative;padding:0 0 0 26px;margin:0 0 8px;font-size:14.5px;line-height:1.45}
+#ra-up li:before{content:"\2713";position:absolute;left:0;top:1px;width:18px;height:18px;border-radius:50%;background:#2c8a57;color:#fff;font-size:11px;font-weight:800;display:flex;align-items:center;justify-content:center}
+#ra-up .p{display:flex;align-items:baseline;gap:10px;flex-wrap:wrap;background:#f6ecd8;border-radius:12px;padding:11px 14px}
+#ra-up .p s{color:#a89195;font-size:15px}#ra-up .p b{font-size:24px;color:#2b0f4d}#ra-up .p small{color:#7b6569;font-size:13px;flex-basis:100%}
+@media(max-width:560px){#ra-up .c{border-radius:14px}#ra-up img{aspect-ratio:2/1}#ra-up .in{padding:12px 14px 14px}#ra-up h2{font-size:20px;margin:0 0 10px}#ra-up .i,#ra-up li:nth-child(4){display:none}#ra-up li{font-size:13.5px;margin:0 0 6px}#ra-up ul{margin:0 0 10px}#ra-up .p{padding:8px 12px}#ra-up .p b{font-size:21px}}
+</style>
+<script>
+(function(){
+var P={"48af711c-fb42-4727-912e-d1b4c7c62e15": {"t": "Le cahier de mon père : 21 rituels des nombres", "i": "Le rituel des trois nuits ouvre. Mais une habitude de plusieurs années revient le quatrième jour. Ce cahier continue 21 jours de plus, avec un court rituel par jour.", "b": ["21 rituels, un par jour, avec ce que tu as déjà chez toi", "L’heure et la place de chacun", "Le signe à observer et un espace pour écrire", "Le rituel de la semaine, pour continuer après le jour 21"], "img": "https://cdn.impultienda.ar/ebook-images/d86988a4-5329-4979-901e-4fed208b6983/48af711c-fb42-4727-912e-d1b4c7c62e15-mockup-gmybo67ry.webp", "p": 59.9}, "4efb98dc-6443-4e4e-ba1c-1cc2a13fe309": {"t": "Les nombres de tes proches", "i": "Tu connais déjà tes nombres. Avec ce carnet, tu calcules ceux des gens que tu aimes et tu vois ce qui se passe entre vous.", "b": ["Des feuilles de calcul pour 8 personnes", "9 profils : comme conjoint, comme enfant et comme parent", "45 combinaisons : ce qui marche et où ça coince", "10 phrases pour rouvrir le dialogue"], "img": "https://cdn.impultienda.ar/ebook-images/d86988a4-5329-4979-901e-4fed208b6983/4efb98dc-6443-4e4e-ba1c-1cc2a13fe309-mockup-gmybo71my.webp", "p": 39.9}, "84387379-ce0f-45fe-9b4e-8357e7c6ca6c": {"t": "Couper le lien familial", "i": "Il y a des choses que tu n’as pas choisies : tu les as reçues à la maison. Ce guide t’aide à trouver le nombre qui revient dans ta famille et à y mettre fin.", "b": ["L’arbre des nombres sur 3 générations", "Les 9 schémas et ce qu’on peut faire autrement", "Le rituel du lien, pas à pas", "La lettre de clôture et la bénédiction pour tes enfants et tes petits-enfants"], "img": "https://cdn.impultienda.ar/ebook-images/d86988a4-5329-4979-901e-4fed208b6983/84387379-ce0f-45fe-9b4e-8357e7c6ca6c-mockup-gmybo8dwj.webp", "p": 20.9}, "fe94f8a4-d822-48a5-bf42-df500132e227": {"t": "Tes 90 jours : le journal des signes", "i": "Après le rituel, tu commences à faire attention. Ce journal t’accompagne pendant 90 jours, pour que tu voies ce qui a changé.", "b": ["Le dictionnaire des nombres qui se répètent", "90 jours guidés : une question et une action", "Le test des 5 questions : signe ou coïncidence", "4 pauses de bilan : jours 7, 30, 60 et 90"], "img": "https://cdn.impultienda.ar/ebook-images/d86988a4-5329-4979-901e-4fed208b6983/fe94f8a4-d822-48a5-bf42-df500132e227-mockup-gmybo8cof.webp", "p": 59.9}},K="Pour continuer après les 3 nuits",O="Paiement unique. Tu le reçois par e-mail en quelques minutes.",LOC="fr-FR";
+var u=P[new URLSearchParams(location.search).get('p')];if(!u)return;
+function m(n){try{return new Intl.NumberFormat(LOC,{style:'currency',currency:'USD',minimumFractionDigits:2}).format(n)}catch(e){return 'US$ '+n}}
+var s=document.createElement('style');s.textContent='img.block-image{display:none!important}';document.head.appendChild(s);
+function put(){var e=document.getElementById('ra-up');if(!e)return false;
+e.innerHTML='<div class="c"><img src="'+u.img+'" alt=""><div class="in"><p class="k">'+K+'</p><h2>'+u.t+'</h2><p class="i">'+u.i+'</p><ul>'+u.b.map(function(x){return '<li>'+x+'</li>'}).join('')+'</ul><div class="p"><b>'+m(u.p)+'</b><small>'+O+'</small></div></div></div>';
+e.style.display='block';return true}
+if(!put()){var n=0,t=setInterval(function(){if(put()||++n>50)clearInterval(t)},100)}
+})();
+</script>

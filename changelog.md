@@ -1,3 +1,6 @@
+## 2026-12-31 — Numerología India: app de entrega en HE, FR y DA
+- 3 apps publicadas y conectadas al producto principal, con los 4 pospagos adentro y checkout propio por pospago. Regla fija nueva: idioma nuevo = app. Actualizadas las 3 páginas de Numerología, `app-de-entrega-area-impul` e index. RAW: nada procesado.
+
 ## 2026-12-31 — Numerología India FR y DA: VSL de Panda en vivo
 - Embeds puestos y verificados en las dos tiendas; WIKI, index y quizzes actualizados. RAW: nada procesado.
 

@@ -33,9 +33,16 @@
 - **Subir PDF a Impul de a uno:** varios a la vez dan «Failed to fetch» y queda el viejo sin que se note. Bajar cada uno y comparar el tamaño exacto.
 - Poner en la ficha los datos ya resueltos (tabla de 10 terminaciones, 12 nombres calculados, 45 combinaciones, 90 días) evita que la IA corte o invente.
 
+## App de entrega (31/12/2026)
+- **https://numerologie-indienne-app.impultienda.ar/** · sin login; es el «Link de descarga externa» del producto principal, así que el mail de compra manda la app y no el PDF. Los 3 regalos siguen como PDF y además están dentro de la app.
+- La clienta pone nombre y fecha y sale su lectura: destino, día y planeta, nombre, los tres bloqueos medidos en sus letras, número maestro (**el mismo que le dio el quiz**), año personal 2027, ritual de 3 noches + 4.ª mañana + 7 días, calendario 2027 que se agrega al celular, revisión de nombre y firma, hojas y PDF para imprimir, y un video del ritual cortado del VSL.
+- Los 4 pospagos van en la app con su link a `/checkout?p=<id>` y el checkout muestra la tapa, el título y el precio de cada uno. **Precios escritos a mano:** si cambian, regenerar app y checkout.
+- Motor y pruebas: `OUTPUTS/scripts-quiz/numerologia-app/` (`build.py`, `checkout.py`, `prueba.py`, `prueba_ck.py`). Copia para pegar en `~/Desktop/numerologia-fr/app/`.
+- Detalle del molde: [[app-de-entrega-area-impul]].
+
 ## Preguntas abiertas
 - ⚠️ Testimonios inventados por el original, con rótulo «Histoire illustrative». La historia de Martine también es inventada y va sin rótulo. Reemplazar por reales antes de pautar.
-- ⚠️ El guion promete cálculo personal de Anaya, «no es un robot»: hoy el producto son ebooks. Hay que cumplirlo o cambiar esas frases.
+- ⚠️ El guion dice que Anaya hace cada cálculo en persona, «no es un robot». Desde el 31/12 la app sí da una lectura distinta para cada clienta, pero la calcula sola: esa frase sigue sin ser literal. Decide Santiago si se cambia.
 - Sin revisión de hablante nativo.
 
 ## Relacionado

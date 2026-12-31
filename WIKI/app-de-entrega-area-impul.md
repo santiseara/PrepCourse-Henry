@@ -7,6 +7,15 @@
 - Referencia de estructura y estilo que pidió Santiago: la app del Ritual Rojo del Hígado (`app.menteproposito.com/ar-higado`).
 - **Prueba, 21/12/2026:** hecha y **sin conectar** a la tienda, al embudo, a los mails ni a los anuncios. No conectarla hasta que él lo pida.
 
+## ⛔ Regla fija: idioma nuevo = app (31/12/2026)
+- Santiago: «siempre que armemos un idioma nuevo, le hacemos la app». Tienda, app conectada al principal y los pospagos adentro con su link de checkout, sin esperar que lo pida.
+
+## Numerología India: 3 apps con motor propio (31/12/2026)
+- `numerologia-hodit-app` (he), `numerologie-indienne-app` (fr), `indisk-numerologi-app` (da). Molde para ofertas de **cálculo personal**: la app usa la misma cuenta que el quiz, así el número coincide con el que ya vio. Ver [[numerologia-india-he]].
+- Impul resetea las listas: poner `list-style` con `!important` o salen sin viñetas ni números.
+- Pegar la landing sin portapapeles: cargar el HTML con un input de archivo temporal en la página y copiarlo al cuadro de texto.
+- El checkout se ve en español desde Argentina en todas las tiendas: sale en el idioma del visitante.
+
 ## Cómo quedó
 - 8 módulos, 57 contenidos: Empezá acá · Tu retrato (lectura completa + PDF) · Mi plan de 21 días (Soltar, Abrir, Reconocer) · los 3 regalos por capítulos + PDF · Tienda de Marta · Ayuda.
 - Arriba, carrusel: el primero abre el retrato y los otros 4 van directo al checkout de cada producto.

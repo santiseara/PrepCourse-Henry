@@ -11,6 +11,7 @@
 - VSL: `~/Desktop/numerologia-da/vsl/vsl-numerologia-da.mp4` (720x1280, 1191,5 s (19:51)). **Botón: segundo 1112.**
 - Quiz: `~/Desktop/numerologia-da/landing/index.html`; copia en `OUTPUTS/2026-12-31-quiz-numerologia-DA.html`.
 - Guion DA + ES: `OUTPUTS/2026-12-31-guion-vsl-numerologia-DA.md`.
+- Título y descripción de los ads (DA + ES): `OUTPUTS/2026-12-31-descripcion-ads-numerologia-DA.md`.
 - Ebooks: `~/Desktop/numerologia-da/ebooks/`.
 - Scripts: `OUTPUTS/scripts-vsl/numerologia-fr-da/` y `OUTPUTS/scripts-quiz/numerologia-fr-da/`; el taller compartido es `~/Desktop/numerologia-fr/.taller/` (primer argumento `fr` o `da`).
 

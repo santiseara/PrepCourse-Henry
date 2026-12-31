@@ -19,6 +19,7 @@
 - VSL: `~/Desktop/reset-vagal-fr/vsl/`. Quiz: `~/Desktop/reset-vagal-fr/landing/index.html` (560 KB, un solo archivo; copia en `OUTPUTS/2026-12-31-quiz-reset-vagal-FR.html`).
 - Guion FR + ES: `OUTPUTS/2026-12-31-guion-vsl-reset-vagal-FR.md`. Scripts: `OUTPUTS/scripts-quiz/reset-vagal-fr/` y `OUTPUTS/scripts-vsl/reset-vagal-fr/`.
 - **Panda puesto el 31/12/2026** (los 3, duración verificada contra los MP4). La barra sigue el segundo real del video y no avanza sin play. Para cambiarlo: pegar cada iframe (sin el div de afuera) en `~/Desktop/reset-vagal-fr/.taller/quiz/embed-nuque.txt`, `embed-nuit.txt` y `embed-analyses.txt`, y correr `arma.py` en esa carpeta.
+- Título y descripción de los ads (FR + ES): `OUTPUTS/2026-12-31-descripcion-ads-reset-vagal-FR.md`.
 
 ## Cambios frente al original
 - Afuera: «vale hasta el 31 de diciembre», «reservado 10 minutos», logo de Stanford (queda la cita del estudio), checkout de Hotmart y pixel del socio.

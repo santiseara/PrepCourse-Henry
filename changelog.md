@@ -1,3 +1,6 @@
+## 2026-12-31 — Reset Vagal 28 FR: título y descripción de los ads
+- Creado el texto en OUTPUTS y enlazado en WIKI e index. RAW: nada procesado.
+
 ## 2026-12-31 — Reset Vagal 28 FR: Panda puesto
 - Los 3 embeds en el quiz y verificados; WIKI, index y quiz actualizados. RAW: nada procesado.
 

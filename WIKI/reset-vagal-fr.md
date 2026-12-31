@@ -18,7 +18,7 @@
 ## Archivos
 - VSL: `~/Desktop/reset-vagal-fr/vsl/`. Quiz: `~/Desktop/reset-vagal-fr/landing/index.html` (560 KB, un solo archivo; copia en `OUTPUTS/2026-12-31-quiz-reset-vagal-FR.html`).
 - Guion FR + ES: `OUTPUTS/2026-12-31-guion-vsl-reset-vagal-FR.md`. Scripts: `OUTPUTS/scripts-quiz/reset-vagal-fr/` y `OUTPUTS/scripts-vsl/reset-vagal-fr/`.
-- **Para poner Panda:** pegar cada iframe (sin el div de afuera) en `~/Desktop/reset-vagal-fr/.taller/quiz/embed-nuque.txt`, `embed-nuit.txt` y `embed-analyses.txt`, y correr `arma.py` en esa carpeta.
+- **Panda puesto el 31/12/2026** (los 3, duración verificada contra los MP4). La barra sigue el segundo real del video y no avanza sin play. Para cambiarlo: pegar cada iframe (sin el div de afuera) en `~/Desktop/reset-vagal-fr/.taller/quiz/embed-nuque.txt`, `embed-nuit.txt` y `embed-analyses.txt`, y correr `arma.py` en esa carpeta.
 
 ## Cambios frente al original
 - Afuera: «vale hasta el 31 de diciembre», «reservado 10 minutos», logo de Stanford (queda la cita del estudio), checkout de Hotmart y pixel del socio.
@@ -30,7 +30,7 @@
 - Controles: labios con 0 de desfase; subtítulos a 0,16 s como máximo; 5 rutas del quiz completas; oferta probada con un video simulado.
 
 ## Preguntas abiertas
-- Faltan los 3 embeds de Panda, tienda, cobro, pixel y dominio.
+- Faltan tienda, cobro, pixel y dominio.
 - ⚠️ La app del socio tiene que existir en francés y traer lo prometido: 28 días con audio y video, SOS, Dormir d'une traite, módulo 3 h, test y diario. En las capturas del original la rutina de dormir decía «Audio en preparación».
 - La presentadora es la del VSL del socio. Confirmar con él que se puede usar en Francia.
 - «De jour» al comienzo del cuerpo suena casi igual a «deux jours»; el subtítulo lo aclara. Sin revisión de hablante nativo.

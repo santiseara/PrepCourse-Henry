@@ -1,3 +1,6 @@
+## 2026-12-31 — Reset Vagal 28 FR: Panda puesto
+- Los 3 embeds en el quiz y verificados; WIKI, index y quiz actualizados. RAW: nada procesado.
+
 ## 2026-12-31 — Reset Vagal 28 FR: quiz y 3 VSL
 - Creada `WIKI/reset-vagal-fr.md`; index actualizado. Guion, quiz y scripts en OUTPUTS. RAW: nada procesado.
 

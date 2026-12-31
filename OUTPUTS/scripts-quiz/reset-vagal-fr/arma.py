@@ -71,8 +71,11 @@ y=y[:a]+"""      var at = +V.liberarEm > 0 ? +V.liberarEm : 60, t0e = performanc
       started = true;
       window.addEventListener('message', function (e) {
         var d = e.data; if (typeof d === 'string') { try { d = JSON.parse(d); } catch (x) { return; } }
-        if (!d || d.message !== 'panda_timeupdate' || !/pandavideo/.test(e.origin)) return;
-        avisa = true; visto = Math.max(visto, +d.currentTime || 0); tick(Math.min(visto, at), at);
+        if (!d || !/^panda_/.test(d.message || '') || !/pandavideo/.test(e.origin)) return;
+        if (!avisa) { avisa = true; started = false; uBar.style.width = '0%'; uPct.textContent = '0%'; uHint.textContent = T.dicas.inicio; }
+        if (d.message !== 'panda_timeupdate') return;
+        if (+d.currentTime > 0) started = true;
+        visto = Math.max(visto, +d.currentTime || 0); tick(Math.min(visto, at), at);
       });
       var iv = setInterval(function () {
         if (avisa) { clearInterval(iv); return; }

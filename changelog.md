@@ -1,3 +1,6 @@
+## 2026-12-31 — Reset Vagal 28 FR: quiz y 3 VSL
+- Creada `WIKI/reset-vagal-fr.md`; index actualizado. Guion, quiz y scripts en OUTPUTS. RAW: nada procesado.
+
 ## 2026-12-31 — Numerología India: app de entrega en HE, FR y DA
 - 3 apps publicadas y conectadas al producto principal, con los 4 pospagos adentro y checkout propio por pospago. Regla fija nueva: idioma nuevo = app. Actualizadas las 3 páginas de Numerología, `app-de-entrega-area-impul` e index. RAW: nada procesado.
 

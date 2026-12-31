@@ -1,0 +1,62 @@
+# bloque|tipo|visual|texto     A=avatar  B=clip limpio(seg original 3am)  P=placa  S=pantalla app   +M/+G = etiqueta
+o1|A||Si au bout de trois jours la douleur revient, ce n'est pas le muscle. Tu es allée te faire masser lundi. Tu es ressortie légère.
+o1|A||Mercredi, tu en es déjà au même point : la nuque raide, la mâchoire serrée, comme si tu n'y étais jamais allée. Ce n'est pas que le massage ne sert à rien.
+o1|A||Il détend le muscle, mais il n'éteint pas l'alarme qui le bloque à nouveau. Cette alarme, c'est ton système nerveux.
+o1|A||Et dans cette vidéo, je te montre le frein qui l'éteint, pour que le soulagement dure plus de trois jours.
+o2|A||Il est trois heures douze du matin. Tu te réveilles d'un coup. Le cœur à cent à l'heure, la tête qui repasse tout ce que tu n'as pas réglé aujourd'hui.
+o2|A||Ce n'est pas que tu ne sais pas dormir. C'est que ton corps ne sait pas que le danger est passé. Il est resté le pied sur l'accélérateur, jour et nuit.
+o2|A||Et dans cette vidéo, je te montre le frein que ton corps a éteint, et comment lui apprendre à freiner tout seul.
+o3|A||On t'a fait un électrocardiogramme : normal. Les analyses, la thyroïde, le fer : tout est normal.
+o3|A||Et pourtant, tu te réveilles à trois heures du matin, le cœur à cent à l'heure, persuadée que quelque chose ne va pas.
+o3|A||Le pire, ce n'est pas la peur. C'est qu'on t'a dit que c'était le stress, et qu'on t'a renvoyée chez toi comme si c'était dans ta tête. Ce n'est pas dans ta tête.
+o3|A||Ces examens regardent les pièces, pas le système qui leur dit quand freiner. Et dans cette vidéo, je te montre ce frein, et comment le rallumer en sept minutes par jour.
+c1|A||De jour, tu as l'air d'aller bien. Tu travailles, tu cuisines, tu réponds aux messages,
+c1|B|26.45-26.95|mais tu vis suspendue à ton cachet :
+c1|A||qu'il n'en manque pas, que tu ne l'oublies pas. Un jour, tu as essayé de diminuer, et tout est revenu :
+c1|B|32.0-34.05|la poitrine serrée,
+c1|A||le cœur à cent à l'heure, la peur que ça te prenne là, tout de suite. Tu as essayé de respirer à fond, et parfois c'était pire.
+c1|A||Tu as essayé les tisanes, les vitamines, les gouttes. Et tu n'en parles à personne, parce que tu as honte d'en dépendre. Tu n'es pas folle.
+c1|P|faiblesse|Et ce n'est pas de la faiblesse.
+c1|B|45.5-48.45|On t'a fait l'électro, les analyses, tout est normal.
+c1|A||On a vérifié les pièces.
+c1|B|49.9-51.3|Personne n'a vérifié l'interrupteur.
+c2|A||Ton corps a un accélérateur et un frein.
+c2|B|53.9-55.5|Et ce frein, c'est le nerf vague.
+c2|A||Après des années à tout porter et à mal dormir,
+c2|B|58.5-62.7|ce frein s'éteint, et ton corps reste le pied sur l'accélérateur, jour et nuit.
+c2|A||Voilà pourquoi la crise arrive de nulle part, même quand tu dors.
+c2|P|frein|Elle ne vient pas de nulle part. Elle vient d'un frein que personne ne t'a appris à utiliser.
+c2|B|69.35-71.95|Le nerf vague s'entraîne comme un muscle,
+c2|A||avec quatre signaux que le corps comprend sans réfléchir. Expirer plus longtemps que tu n'inspires. Fredonner, la bouche fermée.
+c2|B|79.35-80.35|De l'eau froide sur le visage.
+c2|A||Et relâcher la nuque et la mâchoire. C'est l'inverse de ce qu'on t'a dit.
+c2|P|lentement|Il ne s'agit pas de prendre plus d'air, il s'agit de le relâcher plus lentement.
+c2|B+M|87.8-89.55|C'est la méthode Interrupteur Vagal.
+c2|A+M||Les quatre signaux, dans le bon ordre, vingt-huit jours, sept minutes par jour.
+c3|A||Essaie maintenant, pendant que tu m'écoutes.
+c3|S|respire|Inspire en comptant jusqu'à quatre. Expire en comptant jusqu'à huit, lentement, comme si tu soufflais sur une bougie sans l'éteindre. Encore une fois.
+c3|A||Regarde tes épaules : elles sont un peu descendues. Ce que tu viens de sentir, c'est le frein. Une seule fois.
+c3|A||Maintenant, imagine ce frein entraîné pendant vingt-huit jours. Ça s'appelle Reset Vagal vingt-huit, édition SOS.
+c3|S|accueil|Tu ouvres l'appli, et elle te dit quoi faire aujourd'hui. Sept minutes, chez toi, sans matériel.
+c3|S|sem1|La première semaine, tu fais baisser l'alarme.
+c3|S|sem2|La deuxième, tu relâches la nuque et la mâchoire. La troisième, tu retrouves ton énergie.
+c3|S|sem4|La quatrième, tu fais en sorte que ça dure.
+c4|S|accueil2|Sur le premier écran, tu as le bouton SOS :
+c4|S|sos|trois exercices de soixante secondes, pour quand ton cœur s'emballe,
+c4|A||dans le bus, au bureau, ou à trois heures du matin.
+c4|S|dormir|Et tu reçois aussi Dormir d'une traite :
+c4|S|dormir2|dix minutes avant de te coucher, pour ne plus te réveiller à trois heures.
+c4|A||Le tout vaut trente et un euros quatre-vingt-dix-neuf.
+c4|P|prix|Aujourd'hui, parce que tu as fait le test, c'est quinze euros quatre-vingt-dix-neuf. Un seul paiement.
+c4|A||Moins qu'une séance chez le psy. Moins qu'un seul massage.
+c4|A+G||Tu as trente jours. Fais-le. Utilise le SOS à ta prochaine crise. Endors-toi avec la routine.
+c4|A+G||Si en trente jours tu ne sens pas de changement, tu nous envoies un mail, et on te rembourse tes quinze euros quatre-vingt-dix-neuf, en entier, sans poser de questions.
+c5|A||C'est un prix de lancement. Ensuite, il passe à trente et un euros quatre-vingt-dix-neuf.
+c5|B|178.5-180.65|Je prends des cachets, je dois les arrêter ?
+c5|A||Non. Le plan ne te demande pas d'arrêter quoi que ce soit. Il apprend à ton corps à freiner tout seul, et tout changement de dose, tu en parles avec ton médecin.
+c5|A||Et si j'ai une crise entre-temps ?
+c5|S|sos2|C'est pour ça qu'il y a le SOS, sur le premier écran.
+c5|A||Tu n'as rien à retenir : tu appuies, et il te guide. J'ai déjà tout essayé. Tu as essayé par la tête : penser positif, méditer, lire.
+c5|P|corps|Là, ça passe par le corps. C'est pour ça que c'est différent.
+c5|A||Appuie sur le bouton juste en dessous. Ce soir, tu fais le jour un : sept minutes.
+c5|A||Et la prochaine fois que ton cœur s'emballe, tu sauras où est le frein. Appuie en dessous, et on commence.

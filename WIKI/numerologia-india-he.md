@@ -1,6 +1,6 @@
 # Numerología India HE — הטקס העתיק של הנומרולוגיה ההודית (Israel)
 
-> Clon hebreo de `numerologiaindia.online`: quiz + VSL de 20:42 con el mismo guion, frase por frase. Quiz y VSL terminados el 30/12/2026; faltan el embed de Panda y la tienda. Palabra clave: **NUMEROLOGIA HE**.
+> Clon hebreo de `numerologiaindia.online`: quiz + VSL de 20:42 con el mismo guion, frase por frase. Quiz, VSL y tienda publicados el 30/12/2026; faltan cobro, pixel, dominio y anuncios. Palabra clave: **NUMEROLOGIA HE**.
 
 ## Ideas clave
 - **Pedido:** mismo guion que el original, mismo avatar (Anaya), HeyGen sólo donde habla a cámara y el resto reusado del original con los subtítulos borrados.
@@ -13,10 +13,19 @@
 - Guion HE + ES: `OUTPUTS/2026-12-30-guion-vsl-numerologia-HE.md`.
 - Taller: `.taller/`; scripts en `OUTPUTS/scripts-vsl/numerologia-he/` y `OUTPUTS/scripts-quiz/numerologia-he/`.
 
-## Cómo se retoma
-1. Santiago sube el VSL a Panda y pasa el embed → pegarlo (sólo el `<iframe>`) en `.taller/quiz/embed.txt` y correr `python3 .taller/quiz/arma.py`.
-2. Crear la tienda «🇮🇱 (NI) הטקס העתיק של הנומרולוגיה ההודית», en hebreo y US$: principal 16,90 + «בדיקת השם» + «התאריכים הסודיים של הכסף 2027», garantía 30 días.
-3. Cobro, pixel y dominio: de Santiago.
+## Tienda (30/12/2026)
+- **https://numerologia-hodit.impultienda.ar** · «🇮🇱 (NI) הטקס העתיק של הנומרולוגיה ההודית»; checkout y pestaña sin bandera ni siglas. Quiz con el embed de Panda pegado y verificado en vivo.
+- Principal US$ 16,90 + 3 regalos: nombre, fechas 2027 y hojas de cálculo para imprimir.
+- Pospagos **activos** y recorridos en demo rechazando todo: 21 rituales 59,90 · números de la familia 39,90 · cortar el lazo familiar 20,90 · diario de 90 días 59,90. Downsells con ruleta al 50 %.
+- Checkout con banner propio, botón «לקבל את הטקס שלי» y vista de Israel en hebreo. Página de gracias en hebreo. El mail de entrega de Impul no se revisó como llega a un comprador de Israel (la vista previa sale en español).
+- Ebooks en `~/Desktop/numerologia-he/ebooks/`. Textos y scripts en `OUTPUTS/scripts-quiz/numerologia-he/tienda/`.
+- **Falta (de Santiago):** cobro, pixel y dominio.
+
+## Ebooks: qué se corrigió
+- La IA dejó sin tabla la página 27 del principal (número maestro): rehecha con las 10 terminaciones.
+- Regalos 2 y 3 hechos por script (`libros.py`): las fechas de 2027 se calculan, no las inventa la IA.
+- El diario de 90 días venía cortado en el día 75: agregados los días 76 a 90 y el cierre.
+- Mezcla de masculino y femenino («את/ה») corregida en las páginas encontradas, y 3 fotos fuera de tema cambiadas (`parche.py`, `fotos.py`).
 
 ## Producción
 - 202 planos: 44 de avatar (7:08), 143 de b-roll reusado, 15 placas nuevas en hebreo.
@@ -28,6 +37,9 @@
 - La web de HeyGen bloquea `127.0.0.1`: el audio entra creando un `<input type=file>` propio, `file_upload` ahí y soltando el archivo sobre el botón «Elige un archivo de audio».
 - HeyGen agrega 0,8 s exactos al inicio de cada audio subido.
 - Borrar subtítulos: máscara por color + contorno negro, relleno TELEA y desenfoque suave; sobre papel blanco no alcanza y conviene cambiar la toma. Revisar la franja ampliada de **todos** los planos, no sólo la hoja general.
+- **Ebooks con IA de Impul:** releer siempre índice, tablas, último capítulo y fotos. Fallan en tablas, listas numeradas largas y fechas; eso conviene hacerlo por script y subir el PDF.
+- Reemplazar un PDF: cada tarjeta de «Diseño de ebooks» tiene un `input` de PDF oculto; `file_upload` de a uno y comprobar el tamaño bajándolo.
+- Al copiar una tienda revisar también el texto del botón del checkout y la página de gracias: quedan los de la oferta vieja.
 - El plano del auto (120) ya trae una franja borrosa en el original.
 
 ## Preguntas abiertas

@@ -1,3 +1,6 @@
+## 2026-12-30 — Numerología India HE: tienda publicada
+- Tienda `numerologia-hodit` con quiz, VSL de Panda, 8 ebooks controlados y pospagos activos. Actualizadas `WIKI/numerologia-india-he.md` e index. RAW: nada procesado.
+
 ## 2026-12-30 — Numerología India HE: quiz y VSL
 - Creada `WIKI/numerologia-india-he.md`; index actualizado. Guion, quiz y scripts en OUTPUTS. RAW: nada procesado.
 - Regla fija de HeyGen al principio de `vsl-reglas-de-armado`, `como-trabajar-con-santiago` y `guiones-y-anuncios`: siempre Avatar 6 Estándar 720p.

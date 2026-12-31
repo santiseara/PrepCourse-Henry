@@ -18,10 +18,20 @@
 ## Tienda en ImpulTienda (29/12/2026)
 - **Tienda:** «🇦🇷 (PC) Preguntale a las Cartas», `preguntale-a-las-cartas.impultienda.ar`, copiada de Retrato del Amor AR. Chat como HTML propio.
 - **App de entrega:** `preguntale-a-las-cartas-app.impultienda.ar`, sin login. La clienta pone nombre, signos y sus 2 preguntas; recibe 10 cartas por pregunta (la primera es la misma que se abrió en el chat), respuesta, lo que puede esperar el año que viene, consejo de la semana y compatibilidad de signos. Con `?p=tercera` abre sólo la tercera pregunta. Código: `app.html` + `lectura.js`; prueba: `prueba_app.py`.
-- **Productos:** principal $17.990 (35.990) y 3 bonos con link a la app; upsells: tercera pregunta $17.990 (35.990), Asistente $23.990, 7 Señales $15.990, Corte de Linaje $16.990.
+- **Productos (31/12):** principal $17.990 (35.990) y 3 bonos con link a la app; upsells en uso: tercera, cuarta y quinta pregunta y La Carta del Fondo, todos a $17.990 (35.990). Asistente, 7 Señales y Corte de Linaje siguen cargados, fuera del embudo.
 - **Checkout:** banner propio (`tapas.py`), sellos, garantía de 30 días y cabecera propia para cada pospago.
-- **Embudo activo:** tercera pregunta → Asistente → 7 Señales → Corte de Linaje, cada uno con su downsell al 50 %. Demo recorrida rechazando todo.
+- **Embudo activo (31/12):** tercera → cuarta → quinta → La Carta del Fondo, cada uno con su downsell al 50 % ($8.995). Demo recorrida aceptando todo y rechazando todo.
 - 🔑 En Impul, esperar a que «Guardar» o «Crear área» termine antes de cambiar de página: si no, no se guarda.
+
+## Pospagos de preguntas (31/12/2026)
+- **Pedido de Santiago:** el segundo pospago es una cuarta pregunta, el tercero una quinta y el cuarto algo nuevo del mismo rubro. El chat de entrada no se toca.
+- **Por qué:** la tercera pregunta convertía al 52-55 % (11 de 21); el Asistente al 5,9 %, 7 Señales al 10 %, Corte de Linaje a 0 de 13. Historial completo al 31/12.
+- **Cuarta y quinta:** cada una ofrece 3 opciones, sin las que ya usó. Hay 6 preguntas nuevas (¿Piensa en mí?, ¿Qué me está ocultando?, ¿Es el amor de mi vida?, ¿Ya conozco a mi próximo amor?, ¿Estoy lista para volver a querer?, ¿Por qué repito siempre la misma historia?). Están sólo en pospagos y app (`datos2.js`, `lectura2.js`).
+- **Si rechazó la anterior**, la página dice «Una pregunta más» en vez de «Tu cuarta pregunta». Lo sabe por la marca `d.ok[n]` que deja el botón «Sí» en `localStorage.plc`.
+- **La Carta del Fondo** (idea de Claude): la carta de abajo del mazo, lo que no le están diciendo, una carta por cada uno de los próximos 12 meses, su mes clave y el mes para no apurarse.
+- **App:** `?p=cuarta`, `?p=quinta`, `?p=fondo`. La lectura principal y la tercera dan exactamente lo mismo que antes.
+- **Armar y probar:** `armar.py` → `rebajas.py` → `prueba_pospagos.py <tmp>`; `prueba_checkout.py <tmp>` mira los checkouts en vivo. Respaldo del embudo anterior: `respaldo-embudo-2026-12-31/`.
+- **A mirar en unos días:** conversión de la cuarta, la quinta y la Carta del Fondo contra lo de antes.
 
 ## Anuncios
 - Título y descripción (29/12/2026): `OUTPUTS/2026-12-29-descripcion-ads-preguntale-a-las-cartas-AR.md`. Faltan los videos.

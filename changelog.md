@@ -1,3 +1,6 @@
+## 2026-12-31 — Preguntale a las Cartas: pospagos de preguntas
+- Pospagos 2, 3 y 4 cambiados por cuarta pregunta, quinta pregunta y La Carta del Fondo; app y checkout actualizados. WIKI e index al día. RAW: nada procesado.
+
 ## 2026-12-31 — Numerología India DA: título y descripción de los ads
 - Creado el texto en OUTPUTS y enlazado en WIKI e index. RAW: nada procesado.
 

@@ -1,0 +1,29 @@
+<!-- Pospago 4: La Carta del Fondo. Mismo estilo que los de preguntas. -->
+{{CSS}}
+<style>
+#tp .bor{display:grid;gap:9px;margin-top:18px;text-align:left}#tp .bor div{background:#ffffff14;border:1px solid #f0cd8655;border-radius:14px;padding:10px 14px}#tp .bor small{letter-spacing:.02em;text-transform:none;font-size:14px}#tp .bor i{display:block;font-style:normal;font-weight:700;filter:blur(5.5px);user-select:none}
+#tp .sola{width:112px;margin:0 auto}#tp .doce{display:grid;grid-template-columns:repeat(6,1fr);gap:6px;margin-top:12px}#tp .doce i{font-style:normal;text-align:center;font-weight:800;font-size:12.5px;color:#5a21bd;background:#efe7ff;border-radius:9px;padding:9px 0}#tp .doce .k{background:#2a1450;color:#f0cd86}
+</style>
+<div id="tp">
+<div class="ok">{{OK}}</div>
+<div class="who"><img src="{{IMG:marta}}" alt=""><div><strong>Marta Ríos</strong><small>En línea</small></div></div>
+<div class="in">
+<p class="m" id="tp1">{{L1}}</p>
+<p class="m">{{L2}}</p>
+<div class="mesa"><small>La Carta del Fondo</small><h1>Lo que no preguntaste, y las cartas igual te muestran</h1><div class="ca n sola">?</div>
+<div class="bor"><div><small>Lo que no te están diciendo</small><i aria-hidden="true">hay una charla pendiente que esquiva</i></div><div><small>Tu mes clave</small><i aria-hidden="true">el mes que cambia</i></div><div><small>El mes para no apurarte</small><i aria-hidden="true">cuidado en ese mes</i></div></div></div>
+<p class="m">{{L3}}</p>
+<div class="li"><b>Y desde esa carta te abro los próximos 12 meses:</b><span>La carta del fondo, con lo que no te están diciendo</span><span>Una carta para cada mes, con lo que trae al amor</span><span>Tu mes clave y el mes para no apurarte</span><div class="doce" id="tpm"></div></div>
+<button class="si" data-pp-accept>Sí, quiero ver la carta del fondo</button>
+<p class="le">Precio: {price} (antes {{TACHADO}}). Pago único. Al tocar el botón aceptás sumarla a tu compra, sin volver a cargar la tarjeta. Te llega a tu mail, con su propio link.</p>
+<button class="no" data-pp-decline>No, gracias. Guardá el mazo</button>
+</div></div>
+<script>
+(function(){
+var d={};try{d=JSON.parse(localStorage.getItem('plc')||'{}')}catch(e){}
+if(d.n)document.getElementById('tp1').textContent=d.n+', junté las cartas para guardarlas… y di vuelta el mazo. 🃏';
+var M='Ene Feb Mar Abr May Jun Jul Ago Sep Oct Nov Dic'.split(' '),h=new Date(),e=document.getElementById('tpm');
+for(var i=0;i<12;i++){var b=document.createElement('i');b.textContent=M[(h.getMonth()+1+i)%12];e.appendChild(b)}
+[].forEach.call(document.querySelectorAll('#tp .m'),function(p,i){setTimeout(function(){p.classList.add('on')},200+i*650)});
+})();
+</script>

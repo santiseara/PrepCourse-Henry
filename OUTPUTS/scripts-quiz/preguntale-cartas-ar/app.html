@@ -18,33 +18,52 @@ body{margin:0;background:#120b2b}#pc{--v:#6d2fd6;font:500 17px/1.6 'Plus Jakarta
 <script>(function(){
 /*DATOS*/
 /*LECTURA*/
+var QB=Object.keys(Q);
+/*DATOS2*/
+/*LECTURA2*/
 var IM=/*IMGS*/{};
-var U3=/[?&]p=tercera/.test(location.search),N=U3?1:2,K='plc_lectura'+(U3?'_3':''),R=document.getElementById('pc'),M=R.querySelector('main'),D=null,B=null;
+/* ?p=tercera | cuarta | quinta: una pregunta sola. ?p=fondo: la carta del fondo y 12 meses */
+var PP=(/[?&]p=(tercera|cuarta|quinta|fondo)/.exec(location.search)||[])[1]||'',ORD=PP,U3=!!PP,FD=PP=='fondo',N=FD?0:U3?1:2,KS={tercera:'_3',cuarta:'_4',quinta:'_5',fondo:'_f'},K='plc_lectura'+(KS[PP]||''),R=document.getElementById('pc'),M=R.querySelector('main'),D=null,B=null;
 try{D=JSON.parse(localStorage.getItem(K));B=JSON.parse(localStorage.getItem('plc_lectura'))}catch(e){}
+function usadas(){var u=[];['','_3','_4','_5'].forEach(function(z){if('plc_lectura'+z==K)return;try{u=u.concat(JSON.parse(localStorage.getItem('plc_lectura'+z)).q)}catch(e){}});return u}
 function esc(s){return String(s).replace(/[&<>"]/g,function(c){return{'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]})}
 function cab(a,b){R.querySelector('h1').textContent=a;R.querySelector('.top p').textContent=b;scrollTo(0,0)}
 function rng(s){var h=2166136261;for(var i=0;i<s.length;i++){h^=s.charCodeAt(i);h=Math.imul(h,16777619)}return function(){h+=0x6D2B79F5;var t=h;t=Math.imul(t^t>>>15,t|1);t^=t+Math.imul(t^t>>>7,t|61);return((t^t>>>14)>>>0)/4294967296}}
 function ops(v,l){return '<option value="">'+l+'</option>'+SIG.map(function(s,i){return '<option value="'+i+'"'+(v!==''&&v!=null&&+v==i?' selected':'')+'>'+s[1]+' '+s[0]+'</option>'}).join('')}
-function form(){var d=D||(B?{n:B.n,s:B.s,o:B.o,q:[]}:{q:[]}),q=(d.q||[]).slice(0,N);
- cab(U3?'Abramos tu tercera pregunta':'Tu lectura está lista para abrirse','Completá esto y doy vuelta las cartas. Queda guardado solo en este teléfono.');
- M.innerHTML='<div class="f"><label for="n">Tu nombre</label><input id="n" maxlength="40" autocomplete="given-name" value="'+esc(d.n||'')+'"><label for="s">Tu signo</label><select id="s">'+ops(d.s,'Elegí tu signo')+'</select><label for="o">El signo de la otra persona</label><select id="o">'+ops(d.o,'No lo sé, o no aplica')+'</select><label>'+(U3?'¿Qué pregunta abrimos?':'Tus 2 preguntas')+'</label><div class="qs">'+Object.keys(Q).map(function(k){return '<button type="button" data-k="'+k+'"><span>'+Q[k].e+'</span><span>'+Q[k].t+'</span></button>'}).join('')+'</div><p class="er" role="alert"></p><button class="go">Dar vuelta mis cartas 🔮</button>'+(D?'<button class="se">Volver a mi lectura</button>':'')+'</div>';
+function form(){var D0=D,d=D||(B?{n:B.n,s:B.s,o:B.o,q:[]}:{q:[]}),q=(d.q||[]).slice(0,N);
+ var us=usadas(),LK=PP=='cuarta'||PP=='quinta'?Object.keys(Q).filter(function(k){return us.indexOf(k)<0||q.indexOf(k)>=0}):QB;
+ cab(FD?'Tu carta del fondo está lista':U3?'Abramos tu '+ORD+' pregunta':'Tu lectura está lista para abrirse','Completá esto y doy vuelta las cartas. Queda guardado solo en este teléfono.');
+ M.innerHTML='<div class="f"><label for="n">Tu nombre</label><input id="n" maxlength="40" autocomplete="given-name" value="'+esc(d.n||'')+'"><label for="s">Tu signo</label><select id="s">'+ops(d.s,'Elegí tu signo')+'</select><label for="o">El signo de la otra persona</label><select id="o">'+ops(d.o,'No lo sé, o no aplica')+'</select>'+(FD?'<div class="qs">':'<label>'+(U3?'¿Qué pregunta abrimos?':'Tus 2 preguntas')+'</label><div class="qs">')+(FD?[]:LK).map(function(k){return '<button type="button" data-k="'+k+'"><span>'+Q[k].e+'</span><span>'+Q[k].t+'</span></button>'}).join('')+'</div><p class="er" role="alert"></p><button class="go">'+(FD?'Ver la carta del fondo':'Dar vuelta mis cartas')+' 🔮</button>'+(D?'<button class="se">Volver a mi lectura</button>':'')+'</div>';
  var bs=M.querySelectorAll('.qs button');function pinta(){bs.forEach(function(b){var i=q.indexOf(b.dataset.k),e=b.querySelector('em');b.classList.toggle('on',i>=0);b.setAttribute('aria-pressed',i>=0);if(e)e.remove();if(i>=0){e=document.createElement('em');e.textContent=N>1?i+1:'✓';b.appendChild(e)}})}
  bs.forEach(function(b){b.onclick=function(){var k=b.dataset.k,i=q.indexOf(k);if(i>=0)q.splice(i,1);else{if(q.length==N)q.pop();q.push(k)}pinta()}});pinta();
  if(D)M.querySelector('.se').onclick=lee;
  M.querySelector('.go').onclick=function(){var n=M.querySelector('#n').value.trim().replace(/\s+/g,' '),s=M.querySelector('#s').value,f=!n?'Falta tu nombre.':s===''?'Falta tu signo.':q.length<N?(U3?'Elegí tu pregunta.':'Elegí las 2 preguntas.'):'';if(f){M.querySelector('.er').textContent=f;return}
-  D={n:n.charAt(0).toUpperCase()+n.slice(1),s:s,o:M.querySelector('#o').value,q:q};try{localStorage.setItem(K,JSON.stringify(D))}catch(e){}lee()}}
-function lee(){var r=rng([D.n.toLowerCase(),D.s,D.o,D.q.join(),U3].join('|'));
+  D={n:n.charAt(0).toUpperCase()+n.slice(1),s:s,o:M.querySelector('#o').value,q:q};if(FD){var hy=new Date(),m0=D0&&D0.m;D.m=m0||[hy.getFullYear(),hy.getMonth()+1]}try{localStorage.setItem(K,JSON.stringify(D))}catch(e){}lee()}}
+function lee(){if(FD)return fondo();var r=rng([D.n.toLowerCase(),D.s,D.o,D.q.join(),PP==''?false:PP=='tercera'?true:PP].join('|'));
  /* la primera carta de cada tirada es la misma que se abrió en el chat; ninguna carta se repite entre preguntas */
  var fija=D.q.map(function(k){return A.findIndex(function(a){return a[0]==Q[k].c})}),m=A.map(function(_,i){return i}).filter(function(i){return fija.indexOf(i)<0});for(var i=m.length-1;i>0;i--){var j=Math.floor(r()*(i+1)),t=m[i];m[i]=m[j];m[j]=t}
  cab(D.n+', estas son tus respuestas','Buscá un lugar tranquilo y leelas despacio.');
  var h='<nav class="nav no">'+D.q.map(function(k,i){return '<a href="#q'+i+'">'+(N>1?'Pregunta '+(i+1):'Tu pregunta')+'</a>'}).join('')+'<a href="#sig">Signos</a></nav>';
  D.q.forEach(function(k,n){var c=[fija[n]].concat(m.slice(n*9,n*9+9)),v=A[c[9]][2]*2+A[c[5]][2]+A[c[7]][2],t=v>=2?0:v<=-2?2:1;
-  h+='<section id="q'+n+'"><div class="k">'+(U3?'Tu tercera pregunta':'Pregunta '+(n+1))+'</div><h2>'+Q[k].t+'</h2><div class="gr">'+c.map(function(x,i){return '<div><i>'+(i+1)+'</i><img src="'+IM[A[x][1]]+'" alt="'+A[x][0]+'"></div>'}).join('')+'</div>'
-  +c.map(function(x,i){var P=k=='nuevo'&&i==7?['Lo que todavía te ata',3,'De la historia anterior quedó esto: ']:POS[i];return '<div class="c"><img src="'+IM[A[x][1]]+'" alt=""><div><small>'+(i+1)+'. '+P[0]+'</small><h3>'+A[x][0]+'</h3><p>'+P[2]+A[x][P[1]]+'</p></div></div>'}).join('')
+  h+='<section id="q'+n+'"><div class="k">'+(U3?'Tu '+ORD+' pregunta':'Pregunta '+(n+1))+'</div><h2>'+Q[k].t+'</h2><div class="gr">'+c.map(function(x,i){return '<div><i>'+(i+1)+'</i><img src="'+IM[A[x][1]]+'" alt="'+A[x][0]+'"></div>'}).join('')+'</div>'
+  +c.map(function(x,i){var P=['nuevo','conozco','lista','repito'].indexOf(k)>=0&&i==7?['Lo que todavía te ata',3,'De la historia anterior quedó esto: ']:POS[i];return '<div class="c"><img src="'+IM[A[x][1]]+'" alt=""><div><small>'+(i+1)+'. '+P[0]+'</small><h3>'+A[x][0]+'</h3><p>'+P[2]+A[x][P[1]]+'</p></div></div>'}).join('')
   +'<div class="re"><h3>'+esc(D.n)+', tu respuesta</h3><p>'+RES[k][t]+'</p></div><div class="co an"><h3>🌙 Lo que te puede esperar en '+ANIO+'</h3><p>Se ve '+AN[k][t]+'</p></div><div class="co"><h3>🕯️ Tu consejo para esta semana</h3><p>'+CON[k][Math.floor(r()*2)]+'</p></div></section>'});
  var a=SIG[+D.s],b=D.o===''?null:SIG[+D.o];
  h+='<section id="sig"><div class="k">Bonus</div><h2>'+(b?'La compatibilidad de sus signos':'Tu signo en el amor')+'</h2><div class="sg"><h3>'+a[1]+' Vos, '+a[0]+'</h3><p>'+a[3]+'</p></div>'+(b?'<div class="sg"><h3>'+b[1]+' Esa persona, '+b[0]+'</h3><p>Así suele querer '+b[0]+': '+OTR[b[0]]+'</p></div><div class="re"><h3>'+a[0]+' con '+b[0]+'</h3><p>'+(ELE[a[2]+'-'+b[2]]||ELE[b[2]+'-'+a[2]])+'</p></div>':'<p>Si más adelante sabés el signo de alguien que te interesa, volvé a «Cambiar mis datos», agregalo y vas a ver cómo se llevan.</p>')+'</section>';
- h+='<div class="no"><button class="go">Guardar en PDF</button><button class="se">Cambiar mis datos</button><div style="margin-top:28px"><details><summary>¿Cómo vuelvo a entrar?</summary><p>Con el mismo link del mail de tu compra. Tu lectura queda guardada en este teléfono.</p></details><details><summary>¿Por qué cambian las cartas si cambio mis datos?</summary><p>Porque se hace una tirada nueva. Si dejás los mismos datos, tu lectura es siempre la misma.</p></details><details><summary>Tengo un problema con mi compra</summary><p>Respondé el mail de tu compra y te ayudamos. Tenés 30 días de garantía.</p></details></div></div><p class="leg">Lectura simbólica de tarot, generada automáticamente a partir de tus datos, para entretenimiento y reflexión personal. No confirma hechos sobre otras personas ni reemplaza el consejo de un profesional.</p>';
- M.innerHTML=h;M.querySelector('.no .go').onclick=function(){print()};M.querySelector('.no .se').onclick=form}
+ h+=pie();
+ pone(h)}
+function pone(h){M.innerHTML=h;M.querySelector('.no .go').onclick=function(){print()};M.querySelector('.no .se').onclick=form}
+function pie(){return '<div class="no"><button class="go">Guardar en PDF</button><button class="se">Cambiar mis datos</button><div style="margin-top:28px"><details><summary>¿Cómo vuelvo a entrar?</summary><p>Con el mismo link del mail de tu compra. Tu lectura queda guardada en este teléfono.</p></details><details><summary>¿Por qué cambian las cartas si cambio mis datos?</summary><p>Porque se hace una tirada nueva. Si dejás los mismos datos, tu lectura es siempre la misma.</p></details><details><summary>Tengo un problema con mi compra</summary><p>Respondé el mail de tu compra y te ayudamos. Tenés 30 días de garantía.</p></details></div></div><p class="leg">Lectura simbólica de tarot, generada automáticamente a partir de tus datos, para entretenimiento y reflexión personal. No confirma hechos sobre otras personas ni reemplaza el consejo de un profesional.</p>'}
+/* La carta del fondo + una carta por mes. D.m guarda el primer mes para que no cambie al volver a entrar */
+function fondo(){var r=rng([D.n.toLowerCase(),D.s,D.o,'fondo'].join('|')),m=A.map(function(_,i){return i});for(var i=m.length-1;i>0;i--){var j=Math.floor(r()*(i+1)),t=m[i];m[i]=m[j];m[j]=t}
+ var f=m[0],ms=m.slice(1,13),MM='Enero Febrero Marzo Abril Mayo Junio Julio Agosto Septiembre Octubre Noviembre Diciembre'.split(' '),no=function(i){var x=D.m[1]+i;return MM[x%12]+' '+(D.m[0]+Math.floor(x/12))};
+ var mejor=[19,17,6,21,3,20,7,1,14,8,5],malo=[16,15,18,13,9,12,4,11,2,10,0],b=function(l){for(var i=0;i<l.length;i++){var p=ms.indexOf(l[i]);if(p>=0)return p}return 0},cl=b(mejor),cu=b(malo),im=function(x){return IM[A[x][1]]};
+ cab(D.n+', esta es tu carta del fondo','La que nadie eligió, y la que sostiene toda la lectura.');
+ var h='<nav class="nav no"><a href="#fo">La carta</a><a href="#cl">Tu mes clave</a><a href="#me">Los 12 meses</a></nav>'
+ +'<section id="fo"><div class="k">La carta del fondo</div><h2>'+A[f][0]+'</h2><div class="gr" style="grid-template-columns:minmax(0,170px);justify-content:center"><div><img src="'+im(f)+'" alt="'+A[f][0]+'"></div></div>'
+ +'<div class="sg"><h3>Lo que pasa debajo de todo</h3><p>En el fondo, '+A[f][3]+'</p></div><div class="re"><h3>🤫 Lo que no te están diciendo</h3><p>'+(D.o===''?'Si hay alguien en tu cabeza en este momento, la carta muestra ':'La carta muestra ')+FO[f][0]+'</p></div><div class="co an"><h3>👁️ Lo que no estás viendo vos</h3><p>La carta te dice '+FO[f][1]+'</p></div></section>'
+ +'<section id="cl"><div class="k">Los próximos 12 meses</div><h2>Tu mes clave es '+no(cl).toLowerCase()+'</h2><div class="re"><h3>✨ '+no(cl)+': '+A[ms[cl]][0]+'</h3><p>'+FO[ms[cl]][2]+'</p></div><div class="co"><h3>🕯️ El mes para no apurarte: '+no(cu).toLowerCase()+'</h3><p>'+A[ms[cu]][0]+'. '+FO[ms[cu]][2]+'</p></div></section>'
+ +'<section id="me"><div class="k">Mes a mes</div><h2>Una carta para cada mes</h2>'+ms.map(function(x,i){return '<div class="c"><img src="'+im(x)+'" alt=""><div><small>'+no(i)+(i==cl?' · tu mes clave':i==cu?' · sin apuro':'')+'</small><h3>'+A[x][0]+'</h3><p>'+FO[x][2]+'</p></div></div>'}).join('')+'</section>'+pie();
+ pone(h)}
 D&&D.q&&D.q.length==N?lee():form();
 })()</script></body></html>

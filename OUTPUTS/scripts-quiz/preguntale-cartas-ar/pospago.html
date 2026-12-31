@@ -21,29 +21,29 @@
 @media(prefers-reduced-motion:reduce){#tp *{animation:none!important;transition:none!important}}
 </style>
 <div id="tp">
-<div class="ok">✓ Tus 2 preguntas ya están confirmadas</div>
+<div class="ok">{{OK}}</div>
 <div class="who"><img src="{{IMG:marta}}" alt=""><div><strong>Marta Ríos</strong><small>En línea</small></div></div>
 <div class="in">
-<p class="m" id="tp1">Listo, ya tengo tus dos preguntas. 💜</p>
-<p class="m">Pero antes de levantar la mesa… <b>quedó una pregunta sin abrir.</b></p>
-<div class="mesa"><small>Tu tercera pregunta</small><h1 id="tpq">La pregunta que te quedó</h1><div class="fila"><div class="ca a">✓<br>Pregunta 1</div><div class="ca a">✓<br>Pregunta 2</div><div class="ca n">?</div></div></div>
-<p class="m">Las cartas todavía están mezcladas con tu energía. Si querés, elegí cuál abrimos:</p>
+<p class="m" id="tp1">{{L1}}</p>
+<p class="m">{{L2}}</p>
+<div class="mesa"><small id="tpk">{{ROT}}</small><h1 id="tpq">La pregunta que te quedó</h1><div class="fila">{{FILA}}</div></div>
+<p class="m">{{L3}}</p>
 <div class="el" id="tpe"></div>
-<div class="li"><span>Otra tirada de 10 cartas, solo para esa pregunta</span><span>Tu respuesta escrita, con tu nombre</span><span>Te llega junto con las otras dos</span></div>
-<button class="si" data-pp-accept>Sí, abrí mi tercera pregunta</button>
+<div class="li"><span>Otra tirada de 10 cartas, solo para esa pregunta</span><span>Tu respuesta escrita, con tu nombre</span><span>{{LLEGA}}</span></div>
+<button class="si" id="tpb" data-pp-accept>{{SI}}</button>
 <p class="le">Precio: {price} (antes {{TACHADO}}). Pago único. Al tocar el botón aceptás sumarla a tu compra, sin volver a cargar la tarjeta.</p>
-<button class="no" data-pp-decline>No, gracias. Me quedo con mis 2 preguntas</button>
+<button class="no" data-pp-decline>{{NO}}</button>
 </div></div>
 <script>
 (function(){
 /*DATOS*/
 var d={};try{d=JSON.parse(localStorage.getItem('plc')||'{}')}catch(e){}
 if(/*PRUEBA*/false)try{d=JSON.parse(decodeURIComponent(location.hash.slice(1)))}catch(e){}
-var x=(Array.isArray(d.x)?d.x:[]).filter(function(k){return Q[k]});if(!x.length)x=['siente','seguir'];
-if(d.n)document.getElementById('tp1').textContent='Listo, '+d.n+', ya tengo tus dos preguntas. 💜';
+/*ELEGIR*/
 var E=document.getElementById('tpe');
-function m(k){document.getElementById('tpq').textContent=Q[k].t;[].forEach.call(E.children,function(b){b.classList.toggle('on',b.dataset.k==k);b.setAttribute('aria-pressed',b.dataset.k==k)});try{d.t=k;localStorage.setItem('plc',JSON.stringify(d))}catch(e){}}
+function m(k){document.getElementById('tpq').textContent=Q[k].t;[].forEach.call(E.children,function(b){b.classList.toggle('on',b.dataset.k==k);b.setAttribute('aria-pressed',b.dataset.k==k)});try{d./*CLAVE*/=k;localStorage.setItem('plc',JSON.stringify(d))}catch(e){}}
 x.forEach(function(k){var b=document.createElement('button');b.type='button';b.dataset.k=k;b.textContent=Q[k].e+' '+Q[k].t;b.onclick=function(){m(k)};E.appendChild(b)});m(x[0]);
+document.querySelector('#tp [data-pp-accept]').addEventListener('click',function(){try{d.ok=d.ok||{};d.ok[/*N*/]=1;localStorage.setItem('plc',JSON.stringify(d))}catch(e){}},true);
 [].forEach.call(document.querySelectorAll('#tp .m'),function(p,i){setTimeout(function(){p.classList.add('on')},200+i*650)});
 })();
 </script>

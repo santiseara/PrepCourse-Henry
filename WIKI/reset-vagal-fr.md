@@ -49,6 +49,7 @@
 
 ## Preguntas abiertas
 - Faltan cobro, pixel y dominio (de Santiago). Impul Pay figura conectado en la tienda, heredado de la copia: confirmar si cobra ahí.
+- ⚠️ La tienda trae cargado un pixel (1129649456715952) heredado de la copia: cambiarlo antes de pautar si no es el de esta oferta. Las visitas de prueba del 31/12 le mandaron eventos.
 - Sin revisión médica ni de hablante nativo de la app y los ebooks.
 - El mate y el termo de la portada siguen; se le preguntó y no contestó.
 - La presentadora es la del VSL del socio. Confirmar con él que se puede usar en Francia.

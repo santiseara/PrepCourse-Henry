@@ -1,0 +1,726 @@
+[
+{
+"id": "soupir",
+"t": "Le double soupir",
+"L": 12,
+"n": 11,
+"c": [
+[
+0,
+"Assieds-toi, les pieds bien au sol. On commence par le double soupir."
+],
+[
+1,
+"Inspire par le nez. Reprends une petite gorgée d'air. Et souffle par la bouche, très lentement."
+],
+[
+2,
+"Encore. Deux petites inspirations, puis une longue expiration."
+],
+[
+4,
+"Pendant que tu souffles, laisse tomber tes épaules."
+],
+[
+6,
+"Ne force pas. L'air sort tout seul, comme un soupir de soulagement."
+],
+[
+9,
+"Encore deux fois, tranquillement."
+],
+[
+10,
+"C'est fait. Respire normalement et remarque ce qui a changé."
+]
+]
+},
+{
+"id": "expire",
+"t": "L'expiration longue",
+"L": 12,
+"n": 15,
+"c": [
+[
+0,
+"Pose tes pieds au sol et relâche les épaules. On va souffler plus longtemps qu'on inspire."
+],
+[
+1,
+"Inspire par le nez, un, deux, trois, quatre. Souffle doucement, jusqu'à huit."
+],
+[
+2,
+"Inspire sur quatre. Et souffle sur huit, comme sur une bougie que tu ne veux pas éteindre."
+],
+[
+4,
+"Si huit, c'est trop long, arrête-toi à six. L'important, c'est de ne jamais forcer."
+],
+[
+6,
+"Desserre les dents. Laisse ta langue se poser."
+],
+[
+9,
+"Si ta tête part ailleurs, c'est normal. Reviens au souffle suivant."
+],
+[
+12,
+"Encore deux respirations."
+],
+[
+14,
+"Voilà. C'est ça, le frein. Tu viens de l'utiliser."
+]
+]
+},
+{
+"id": "fredonne",
+"t": "Le fredonnement",
+"L": 12,
+"n": 11,
+"c": [
+[
+0,
+"Ferme la bouche, sans serrer les dents. On va fredonner sur l'expiration."
+],
+[
+1,
+"Inspire par le nez. Et fais mmm, tout doucement, jusqu'au bout du souffle."
+],
+[
+2,
+"Pose une main sur ta gorge ou sur ta poitrine, et sens la vibration."
+],
+[
+4,
+"Le son peut être grave et très discret. Personne n'a besoin de l'entendre."
+],
+[
+7,
+"Relâche la mâchoire. Laisse vibrer les lèvres."
+],
+[
+9,
+"Encore une fois, la plus longue de toutes."
+],
+[
+10,
+"C'est fait. Écoute le silence qui reste après."
+]
+]
+},
+{
+"id": "eau",
+"t": "L'eau fraîche",
+"L": 10,
+"n": 7,
+"c": [
+[
+0,
+"Va au lavabo et fais couler de l'eau fraîche. Fraîche, pas glacée."
+],
+[
+1,
+"Inspire. Puis pose tes mains mouillées sur tes joues et sur ton front, en soufflant lentement."
+],
+[
+3,
+"Encore une fois. L'eau sur le visage, et le souffle qui sort."
+],
+[
+5,
+"Une dernière fois, sans te presser."
+],
+[
+6,
+"Sèche ton visage doucement. C'est tout."
+]
+]
+},
+{
+"id": "nuque",
+"t": "La nuque qui se relâche",
+"L": 12,
+"n": 15,
+"c": [
+[
+0,
+"Assieds-toi bien droite. Les mouvements sont tout petits. Rien ne doit faire mal."
+],
+[
+1,
+"Fais un petit oui avec la tête. Descends en soufflant, remonte en inspirant."
+],
+[
+4,
+"Maintenant, un petit non. Tourne à droite en soufflant, reviens au centre, puis à gauche."
+],
+[
+7,
+"Penche l'oreille droite vers l'épaule, juste un peu. Reviens. Puis l'autre côté."
+],
+[
+10,
+"Tes épaules restent basses. Si ça tire, fais encore plus petit."
+],
+[
+12,
+"Reviens au centre et respire deux fois, sans bouger."
+],
+[
+14,
+"C'est fini. Tourne doucement la tête et sens la différence."
+]
+]
+},
+{
+"id": "machoire",
+"t": "La mâchoire qui lâche",
+"L": 12,
+"n": 10,
+"c": [
+[
+0,
+"Les lèvres se touchent, les dents ne se touchent pas. C'est la position de repos de ta mâchoire."
+],
+[
+1,
+"Pose le bout de la langue derrière les dents du haut. Entrouvre la bouche en soufflant, puis referme."
+],
+[
+4,
+"Avec deux doigts, fais de petits cercles devant tes oreilles, là où ça serre."
+],
+[
+6,
+"Appuie très peu. Inspire, et laisse la mâchoire s'alourdir quand tu souffles."
+],
+[
+8,
+"Bâille, si l'envie vient. C'est bon signe."
+],
+[
+9,
+"Terminé. Garde les dents décollées le plus longtemps possible."
+]
+]
+},
+{
+"id": "epaules",
+"t": "Les épaules qui tombent",
+"L": 12,
+"n": 10,
+"c": [
+[
+0,
+"Laisse pendre tes bras le long du corps."
+],
+[
+1,
+"Inspire et monte les épaules vers les oreilles. Souffle, et laisse-les tomber d'un coup."
+],
+[
+3,
+"Encore. Monte en inspirant, relâche en soufflant."
+],
+[
+5,
+"Maintenant, de grands cercles vers l'arrière, très lents."
+],
+[
+8,
+"Une dernière fois : monte, garde une seconde, et lâche tout."
+],
+[
+9,
+"C'est fait. Tes épaules sont plus basses qu'au début."
+]
+]
+},
+{
+"id": "regard",
+"t": "Le regard sur le côté",
+"L": 12,
+"n": 10,
+"c": [
+[
+0,
+"Allonge-toi, les mains croisées derrière la tête. Ta tête ne bouge pas. Seuls tes yeux bougent."
+],
+[
+1,
+"Regarde vers la droite, sans tourner la tête. Reste là et respire."
+],
+[
+4,
+"Si tu bâilles, si tu avales ou si tu soupires, c'est bien. Reviens au centre."
+],
+[
+5,
+"Maintenant, regarde vers la gauche. Reste là et respire."
+],
+[
+8,
+"Reviens au centre et ferme les yeux."
+],
+[
+9,
+"Prends ton temps pour te relever. D'abord sur le côté, puis assise."
+]
+]
+},
+{
+"id": "main",
+"t": "La main sur le ventre",
+"L": 10,
+"n": 15,
+"c": [
+[
+0,
+"Pose une main sur ton ventre, juste sous les côtes."
+],
+[
+1,
+"Inspire par le nez : la main monte. Souffle : la main redescend."
+],
+[
+3,
+"Il n'y a rien à réussir. Tu regardes juste ta main monter et descendre."
+],
+[
+6,
+"Souffle un peu plus lentement que tu n'inspires."
+],
+[
+9,
+"Tes épaules ne bougent pas. Tout se passe sous ta main."
+],
+[
+12,
+"Encore deux ou trois fois, à ton rythme."
+],
+[
+14,
+"C'est bien. Garde cette respiration pour la suite."
+]
+]
+},
+{
+"id": "energie",
+"t": "Réveiller le corps en douceur",
+"L": 12,
+"n": 15,
+"c": [
+[
+0,
+"Debout, près d'une chaise si tu en as besoin. On réveille le corps, sans l'épuiser."
+],
+[
+1,
+"Marche sur place, tout doucement. Inspire sur deux pas, souffle sur quatre."
+],
+[
+5,
+"Laisse tes bras se balancer. Le visage reste détendu."
+],
+[
+8,
+"Arrête-toi. Du bout des doigts, tapote tes bras, tes épaules, puis tes cuisses."
+],
+[
+11,
+"Reprends la marche, encore plus lentement."
+],
+[
+14,
+"Arrête-toi et respire. Tu as bougé sans vider la batterie."
+]
+]
+},
+{
+"id": "point",
+"t": "Le point fixe",
+"L": 12,
+"n": 15,
+"c": [
+[
+0,
+"Assieds-toi, le dos appuyé et les pieds au sol. Tends un bras et lève le pouce devant toi."
+],
+[
+1,
+"Regarde ton pouce sans le quitter des yeux. Respire lentement."
+],
+[
+4,
+"Garde les yeux sur le pouce et tourne la tête de quelques degrés à droite, puis à gauche."
+],
+[
+8,
+"Si la tête te tourne, arrête, pose ta main et regarde un objet immobile."
+],
+[
+10,
+"Encore un peu, tout petit, tout lent."
+],
+[
+12,
+"Baisse le bras. Sens tes pieds, sens la chaise."
+],
+[
+14,
+"C'est fini. Attends un moment avant de te lever."
+]
+]
+},
+{
+"id": "cercles",
+"t": "Les cercles sur le ventre",
+"L": 12,
+"n": 15,
+"c": [
+[
+0,
+"Allongée ou assise, pose une main à plat sur ton ventre, à côté du nombril."
+],
+[
+1,
+"Fais de grands cercles, dans le sens des aiguilles d'une montre, très lentement."
+],
+[
+4,
+"La pression est légère, comme si tu caressais un chat."
+],
+[
+7,
+"Souffle longuement, et laisse le ventre devenir mou."
+],
+[
+10,
+"Si un endroit est sensible, passe à côté. N'appuie jamais dessus."
+],
+[
+13,
+"Pose tes deux mains sur ton ventre et reste immobile."
+],
+[
+14,
+"C'est fait. Laisse la chaleur de tes mains faire le reste."
+]
+]
+},
+{
+"id": "contre",
+"t": "La nuque contre la main",
+"L": 12,
+"n": 15,
+"c": [
+[
+0,
+"Assieds-toi bien droite. Cette fois, la tête ne bouge pas du tout."
+],
+[
+1,
+"Pose une main sur ton front. Pousse à peine, avec un dixième de ta force. Puis relâche en soufflant."
+],
+[
+4,
+"Maintenant, la main derrière la tête. Pousse à peine vers l'arrière, et relâche."
+],
+[
+7,
+"La main sur la tempe droite. Une petite pression, et relâche. Puis à gauche."
+],
+[
+11,
+"Laisse tomber tes bras. Respire et sens la chaleur dans ta nuque."
+],
+[
+14,
+"Terminé. Moins tu forces, mieux ça marche."
+]
+]
+},
+{
+"id": "sos1",
+"t": "SOS : le double soupir",
+"L": 12,
+"n": 5,
+"c": [
+[
+0,
+"Je suis là. Inspire, reprends un peu d'air, et souffle lentement."
+],
+[
+1,
+"Encore. Deux petites inspirations, et une longue expiration."
+],
+[
+3,
+"Laisse tomber tes épaules. Continue, c'est bien."
+],
+[
+4,
+"Encore une. La vague descend."
+]
+]
+},
+{
+"id": "sos2",
+"t": "SOS : le souffle discret",
+"L": 12,
+"n": 5,
+"c": [
+[
+0,
+"Personne ne le remarquera. Inspire sur quatre, et souffle par le nez sur huit."
+],
+[
+1,
+"Desserre les dents. Encore, tout doucement."
+],
+[
+3,
+"Tu n'as rien à prouver. Juste souffler, plus longtemps que tu n'inspires."
+],
+[
+4,
+"Voilà. Tu peux recommencer autant de fois que tu veux."
+]
+]
+},
+{
+"id": "sos3",
+"t": "SOS : les pieds au sol",
+"L": 10,
+"n": 6,
+"c": [
+[
+0,
+"Appuie tes pieds dans le sol. Fort, puis relâche."
+],
+[
+1,
+"Regarde autour de toi et nomme trois choses que tu vois."
+],
+[
+3,
+"Maintenant, deux choses que tu entends. Et souffle lentement."
+],
+[
+5,
+"Tu es ici. Le moment passe. Respire."
+]
+]
+},
+{
+"id": "nuit1",
+"t": "3 h du matin : le souffle dans le noir",
+"L": 12,
+"n": 20,
+"c": [
+[
+0,
+"Reste allongée, les yeux fermés. Ne regarde pas l'heure. Tu n'as rien à faire."
+],
+[
+1,
+"Inspire doucement par le nez. Et souffle, longtemps, sans bruit."
+],
+[
+4,
+"À chaque souffle, ton corps s'enfonce un peu plus dans le matelas."
+],
+[
+8,
+"Si une pensée arrive, dis-lui : demain. Et reviens au souffle."
+],
+[
+12,
+"Ne cherche pas à dormir. Tu te reposes, et c'est déjà bien."
+],
+[
+16,
+"Continue seule, sans compter. Je te laisse dans le calme."
+]
+]
+},
+{
+"id": "nuit2",
+"t": "3 h du matin : de la tête aux pieds",
+"L": 12,
+"n": 25,
+"c": [
+[
+0,
+"Reste dans le noir, les yeux fermés. On va relâcher ton corps, un morceau après l'autre."
+],
+[
+1,
+"Ton front se détend. Tes paupières sont lourdes."
+],
+[
+4,
+"Ta mâchoire se desserre. Ta langue repose, toute molle."
+],
+[
+7,
+"Tes épaules s'enfoncent dans l'oreiller. Tes bras pèsent, jusqu'au bout des doigts."
+],
+[
+10,
+"Ta poitrine s'ouvre à peine. Ton ventre est mou."
+],
+[
+13,
+"Tes hanches se posent. Tes jambes deviennent lourdes, l'une après l'autre."
+],
+[
+16,
+"Tes pieds lâchent. Même tes orteils n'ont plus rien à tenir."
+],
+[
+19,
+"Tout ton corps est posé. Il n'y a plus rien à porter jusqu'à demain."
+],
+[
+22,
+"Reste là. Laisse venir le sommeil, s'il vient."
+]
+]
+},
+{
+"id": "nuit3",
+"t": "3 h du matin : compter à l'envers",
+"L": 12,
+"n": 20,
+"c": [
+[
+0,
+"Ton esprit tourne ? On va lui donner quelque chose de très ennuyeux à faire."
+],
+[
+1,
+"Compte à l'envers à partir de cent, de trois en trois, un nombre par souffle. Cent. Quatre-vingt-dix-sept. Quatre-vingt-quatorze."
+],
+[
+4,
+"Si tu te perds, recommence à cent. Se perdre, c'est justement le but."
+],
+[
+9,
+"Souffle longtemps. Un nombre. Un souffle."
+],
+[
+14,
+"Les nombres deviennent flous. Laisse-les partir."
+],
+[
+17,
+"Tu n'as plus besoin de compter. Repose-toi."
+]
+]
+},
+{
+"id": "dormir",
+"t": "Dormir d'une traite",
+"L": 12,
+"n": 50,
+"c": [
+[
+0,
+"La journée est finie. Baisse la lumière, pose ton téléphone et allonge-toi. Pendant dix minutes, tu n'as plus rien à décider."
+],
+[
+2,
+"On commence par un double soupir. Inspire, reprends un peu d'air, et souffle lentement."
+],
+[
+6,
+"Monte les épaules vers les oreilles. Garde une seconde. Et lâche tout."
+],
+[
+9,
+"Décolle les dents. Laisse ta mâchoire s'ouvrir un tout petit peu."
+],
+[
+12,
+"Maintenant, fredonne en soufflant, la bouche fermée, tout doucement."
+],
+[
+16,
+"Encore. La vibration descend de ta gorge vers ta poitrine."
+],
+[
+20,
+"Laisse le son s'éteindre. Inspire sur quatre, et souffle sur huit."
+],
+[
+24,
+"Le souffle sort sans bruit. Rien ne presse."
+],
+[
+28,
+"Pense à une chose de la journée qui était simple et agréable. Même toute petite."
+],
+[
+32,
+"Garde-la un moment. Et laisse le reste pour demain."
+],
+[
+36,
+"Ton visage est détendu. Tes épaules sont lourdes. Tes mains sont ouvertes."
+],
+[
+40,
+"Ton ventre est mou. Tes jambes pèsent sur le lit."
+],
+[
+44,
+"Tu n'as rien à réussir. Ton corps sait comment dormir."
+],
+[
+48,
+"Bonne nuit."
+]
+]
+},
+{
+"id": "dur",
+"t": "Jour difficile : trois minutes allongée",
+"L": 10,
+"n": 18,
+"c": [
+[
+0,
+"Aujourd'hui, c'est dur. Alors on fait petit. Allonge-toi, comme tu veux."
+],
+[
+1,
+"Pose une main sur ta poitrine et l'autre sur ton ventre."
+],
+[
+3,
+"Inspire doucement. Et souffle, sans compter."
+],
+[
+6,
+"Tu n'as pas besoin d'aller mieux tout de suite. Tu es là, et c'est suffisant."
+],
+[
+9,
+"Laisse le lit te porter. Tu peux tout poser."
+],
+[
+15,
+"Encore deux respirations, avec moi."
+],
+[
+17,
+"Trois minutes, ça compte. Ta journée est validée."
+]
+]
+}
+]

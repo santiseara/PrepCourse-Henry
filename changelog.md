@@ -1,3 +1,6 @@
+## 2026-12-31 — Reset Vagal 28 FR: tienda, pospagos y app
+- Tienda publicada con embudo activo, 7 ebooks propios, checkout y app de entrega. WIKI, index y scripts al día. RAW: nada procesado.
+
 ## 2026-12-31 — Preguntale a las Cartas: pospagos de preguntas
 - Pospagos 2, 3 y 4 cambiados por cuarta pregunta, quinta pregunta y La Carta del Fondo; app y checkout actualizados. WIKI e index al día. RAW: nada procesado.
 

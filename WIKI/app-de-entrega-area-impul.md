@@ -12,6 +12,7 @@
 
 ## Numerología India: 3 apps con motor propio (31/12/2026)
 - `numerologia-hodit-app` (he), `numerologie-indienne-app` (fr), `indisk-numerologi-app` (da). Molde para ofertas de **cálculo personal**: la app usa la misma cuenta que el quiz, así el número coincide con el que ya vio. Ver [[numerologia-india-he]].
+- `reset-vagal-28-fr-app` (fr). Molde para **programas guiados por días**: 21 sesiones en video con voz, plan según dolencia y minutos. Ver [[reset-vagal-fr]].
 - Impul resetea las listas: poner `list-style` con `!important` o salen sin viñetas ni números.
 - Pegar la landing sin portapapeles: cargar el HTML con un input de archivo temporal en la página y copiarlo al cuadro de texto.
 - El checkout se ve en español desde Argentina en todas las tiendas: sale en el idioma del visitante.

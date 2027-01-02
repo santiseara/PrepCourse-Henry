@@ -17,7 +17,7 @@ def ask(a):
     return n,['SIN REVISAR '+t[:12].strip()+' '+x]
 J=[]
 for n in N:
-    ps=open(os.path.expanduser(f'~/Desktop/numerologia-{L}/.taller/tienda_pdf/{n}.txt')).read().split('\n=== p')[1:]
+    ps=open(os.path.expanduser(f'~/Desktop/numerologia/numerologia-{L}/.taller/tienda_pdf/{n}.txt')).read().split('\n=== p')[1:]
     for i in range(0,len(ps),16): J.append((n,i,'\n=== p'.join(['']+ps[i:i+16])))
 for n,r in T(14).map(ask,J):
     for x in r: print(n,x if isinstance(x,str) else f"p{x.get('page')} | {str(x.get('original'))[:150]} => {str(x.get('fix'))[:150]} | {str(x.get('why'))[:110]}")

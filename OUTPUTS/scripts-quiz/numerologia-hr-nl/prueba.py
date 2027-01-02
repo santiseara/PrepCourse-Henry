@@ -1,5 +1,5 @@
 import json,subprocess,time,urllib.request,base64,websocket,tempfile
-U='file:///Users/santiagoseara/Desktop/numerologia-fr/landing/index.html?utm_source=t';D='/Users/santiagoseara/Desktop/numerologia-fr/.taller/chk/q'
+U='file:///Users/santiagoseara/Desktop/numerologia/numerologia-fr/landing/index.html?utm_source=t';D='/Users/santiagoseara/Desktop/numerologia/numerologia-fr/.taller/chk/q'
 c=subprocess.Popen(['/Applications/Google Chrome.app/Contents/MacOS/Google Chrome','--headless=new','--remote-debugging-port=9377','--remote-allow-origins=*','--mute-audio','--user-data-dir='+tempfile.mkdtemp(),'about:blank'],stderr=subprocess.DEVNULL)
 try:
     for _ in range(40):

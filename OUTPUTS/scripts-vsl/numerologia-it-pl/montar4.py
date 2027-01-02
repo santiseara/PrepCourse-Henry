@@ -1,5 +1,5 @@
 import os,sys
-IDI=sys.argv.pop(1);os.chdir(os.path.expanduser(f'~/Desktop/numerologia-{IDI}/.taller'))
+IDI=sys.argv.pop(1);os.chdir(os.path.expanduser(f'~/Desktop/numerologia/numerologia-{IDI}/.taller'))
 # montar.py i n : arma la parte i de n (720x1280, 30 fps)
 import json,sys,subprocess,re,os,cv2,numpy as np
 from PIL import Image,ImageDraw,ImageFont

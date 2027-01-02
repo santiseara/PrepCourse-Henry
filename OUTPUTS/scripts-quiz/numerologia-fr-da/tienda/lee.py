@@ -1,5 +1,5 @@
 import fitz,re,sys,os,unicodedata
-L=sys.argv[1];base=os.path.expanduser(f'~/Desktop/numerologia-{L}/.taller/tienda_pdf/')
+L=sys.argv[1];base=os.path.expanduser(f'~/Desktop/numerologia/numerologia-{L}/.taller/tienda_pdf/')
 for n in ('P','B1','B2','B3','U1','U2','U3','U4'):
     f=base+n+'_ok.pdf'
     if n in('B2','B3'): continue

@@ -1,6 +1,6 @@
 # Numerología India PL — Starożytny Rytuał Numerologii Indyjskiej (Polonia)
 
-> Réplica en polaco de [[numerologia-india-he]]: mismo quiz, mismo VSL plano por plano y misma tienda con pospagos. Hecho el 02/01/2027. Falta que Santiago suba el VSL a Panda; faltan también cobro, pixel y dominio. Palabra clave: **NUMEROLOGIA PL**.
+> Réplica en polaco de [[numerologia-india-he]]: mismo quiz, mismo VSL plano por plano y misma tienda con pospagos. Hecho el 02/01/2027. VSL de Panda en vivo. Faltan cobro, pixel y dominio. Palabra clave: **NUMEROLOGIA PL**.
 
 ## Ideas clave
 - **Pedido de Santiago:** «mismo proceso que utilizaste para hacer los otros idiomas». Sólo embudo y VSL: **los anuncios no** (lo aclaró el 02/01).
@@ -8,17 +8,17 @@
 - Cambian sólo Bydgoszcz, Poznań, Szczecin, Gdynia y Bożena, la moneda y el tramo del precio.
 
 ## Archivos
-- VSL: `~/Desktop/numerologia-pl/vsl/vsl-numerologia-pl.mp4` (720x1280, 1307,8 s (21:48)). **Botón: segundo 1224.**
-- Quiz: `~/Desktop/numerologia-pl/landing/index.html`; copia en `OUTPUTS/2027-01-02-quiz-numerologia-PL.html`.
+- VSL: `~/Desktop/numerologia/numerologia-pl/vsl/vsl-numerologia-pl.mp4` (720x1280, 1307,8 s (21:48)). **Botón: segundo 1224.**
+- Quiz: `~/Desktop/numerologia/numerologia-pl/landing/index.html`; copia en `OUTPUTS/2027-01-02-quiz-numerologia-PL.html`.
 - Guion PL + ES: `OUTPUTS/2027-01-02-guion-vsl-numerologia-PL.md`.
-- Ebooks: `~/Desktop/numerologia-pl/ebooks/`.
-- Scripts: `OUTPUTS/scripts-vsl/numerologia-it-pl/` y `OUTPUTS/scripts-quiz/numerologia-it-pl/`; el taller compartido es `~/Desktop/numerologia-fr/.taller/` (archivos terminados en 4; primer argumento `it` o `pl`).
+- Ebooks: `~/Desktop/numerologia/numerologia-pl/ebooks/`.
+- Scripts: `OUTPUTS/scripts-vsl/numerologia-it-pl/` y `OUTPUTS/scripts-quiz/numerologia-it-pl/`; el taller compartido es `~/Desktop/numerologia/numerologia-fr/.taller/` (archivos terminados en 4; primer argumento `it` o `pl`).
 
 ## Tienda
 - **https://numerologia-indyjska.impultienda.ar** · copia de `indisk-numerologi`; checkout y pestaña sin bandera ni siglas.
 - Principal US$ 16,90 + 3 regalos. Pospagos **activos**, recorridos en demo rechazando todo: 59,90 · 39,90 · 20,90 · 59,90, con ruleta al 50 %.
 - Banner propio, botón «Chcę mój rytuał», página de gracias en polaco.
-- **Falta Panda:** lo sube Santiago. El botón ya está cargado en el segundo 1224. Para ponerlo: iframe (sin el div de afuera) en `~/Desktop/numerologia-pl/.taller/quiz/embed.txt`, correr `quiz/arma4.py` y pegar de nuevo.
+- **VSL de Panda en vivo desde el 02/01/2027**, botón en el segundo 1224 (probado con el reproductor real: oculto 2 s antes, visible 1 s después). Para cambiarlo: el quiz de la tienda usa imágenes alojadas, así que se reemplaza sólo el iframe dentro de `<template id="vsl-template">` en el panel; copia local en `~/Desktop/numerologia/numerologia-pl/.taller/quiz/embed.txt` + `quiz/arma4.py`.
 
 ## Producción
 - Voz Despina, Gemini 3.8 Flash TTS en AI Studio web, un solo modelo.
@@ -37,7 +37,7 @@
 - **https://numerologia-indyjska-app.impultienda.ar/** · sin login; es el «Link de descarga externa» del producto principal, así que el mail de compra manda la app y no el PDF. Los 3 regalos siguen como PDF y además están dentro de la app.
 - La clienta pone nombre y fecha y sale su lectura: destino, día y planeta, nombre, los tres bloqueos medidos en sus letras, número maestro (**el mismo que le dio el quiz**), año personal 2027, ritual de 3 noches + 4.ª mañana + 7 días, calendario 2027 que se agrega al celular, revisión de nombre y firma, hojas y PDF para imprimir, y un video del ritual cortado del VSL.
 - Los 4 pospagos van en la app con su link a `/checkout?p=<id>` y el checkout muestra la tapa, el título y el precio de cada uno. **Precios escritos a mano:** si cambian, regenerar app y checkout.
-- Motor y pruebas: `OUTPUTS/scripts-quiz/numerologia-app/` (`build.py`, `checkout.py`, `prueba.py`, `prueba_ck.py`). Copia para pegar en `~/Desktop/numerologia-pl/app/`.
+- Motor y pruebas: `OUTPUTS/scripts-quiz/numerologia-app/` (`build.py`, `checkout.py`, `prueba.py`, `prueba_ck.py`). Copia para pegar en `~/Desktop/numerologia/numerologia-pl/app/`.
 - Detalle del molde: [[app-de-entrega-area-impul]].
 
 ## Preguntas abiertas

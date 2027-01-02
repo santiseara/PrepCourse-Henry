@@ -1,6 +1,6 @@
 # agrega al diario italiano los dias 46-59 uno por uno, despues de la p.48
 import fitz,os,subprocess,tempfile
-B=os.path.expanduser('~/Desktop/numerologia-it/.taller/tienda_pdf/')
+B=os.path.expanduser('~/Desktop/numerologia/numerologia-it/.taller/tienda_pdf/')
 D=[("Ritorni","Quale numero è tornato più spesso in queste settimane?","Scrivilo in grande in alto alla pagina di oggi."),
 ("Meno","Quale numero o pensiero compare meno di prima?","Annotalo e scrivi accanto: «lo lascio andare»."),
 ("Conferma","Che cosa, oggi, ti è sembrato più semplice da capire?","Racconta quel momento in una riga sola."),

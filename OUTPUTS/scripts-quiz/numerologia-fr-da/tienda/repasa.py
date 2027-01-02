@@ -1,7 +1,7 @@
 # repasa.py L n : reescribe en su lugar los renglones a corregir de un ebook de Impul (FR vous->tu, DA erratas/ingles). Sale tienda_pdf/n_ok.pdf
 import fitz,sys,os,json,re,urllib.request,time,subprocess,tempfile,html,collections,numpy as np
 from concurrent.futures import ThreadPoolExecutor as TP
-L,N=sys.argv[1:3];os.chdir(os.path.dirname(os.path.abspath(__file__)));B=os.path.expanduser(f'~/Desktop/numerologia-{L}/.taller/tienda_pdf/')
+L,N=sys.argv[1:3];os.chdir(os.path.dirname(os.path.abspath(__file__)));B=os.path.expanduser(f'~/Desktop/numerologia/numerologia-{L}/.taller/tienda_pdf/')
 d=fitz.open(B+N+'.pdf');key=[l.split('=',1)[1].strip().strip('"') for l in open(os.path.expanduser('~/.config/herrero/gemini.env')) if 'KEY' in l][0]
 def lineas(p):
     o=[]

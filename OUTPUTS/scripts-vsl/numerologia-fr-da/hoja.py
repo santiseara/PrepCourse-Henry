@@ -1,5 +1,5 @@
 import os,sys
-IDI=sys.argv.pop(1);os.chdir(os.path.expanduser(f'~/Desktop/numerologia-{IDI}/.taller'))
+IDI=sys.argv.pop(1);os.chdir(os.path.expanduser(f'~/Desktop/numerologia/numerologia-{IDI}/.taller'))
 import subprocess,sys
 from concurrent.futures import ThreadPoolExecutor
 F=f'../vsl/vsl-numerologia-{IDI}.mp4'

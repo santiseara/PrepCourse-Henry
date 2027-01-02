@@ -1,7 +1,7 @@
 # verifica bloques: voz.py L k... (texto vs whisper) y guarda tiempos por palabra
 import wave,json,re,difflib,sys,os,unicodedata
 from faster_whisper import WhisperModel
-L=sys.argv[1];os.chdir(os.path.expanduser(f'~/Desktop/numerologia-{L}/.taller'))
+L=sys.argv[1];os.chdir(os.path.expanduser(f'~/Desktop/numerologia/numerologia-{L}/.taller'))
 M=WhisperModel('medium' if L=='da' else 'small',compute_type='int8',cpu_threads=4);N=lambda s:re.findall(r'\w+',s.lower().replace('œ','oe'))
 for k in sys.argv[2:]:
     g=N(open(f'voz/txt/{k}.txt').read());sg,inf=M.transcribe(f'voz/b{k}.wav',language=L,word_timestamps=True,beam_size=1,condition_on_previous_text=False);W=[[x.word.strip(),x.start,x.end] for s in sg for x in s.words]

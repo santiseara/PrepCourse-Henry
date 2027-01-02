@@ -2,7 +2,7 @@
 import json,sys,base64,io,os
 from PIL import Image
 L=sys.argv[1];os.chdir(os.path.dirname(os.path.abspath(__file__)));D=json.load(open(f'txt/{L}.json'));T=json.load(open('tiendas.json'));t=T.get(L,T['fr'])
-im=Image.open(os.path.expanduser('~/Desktop/numerologia-he/.taller/orig/1797605928786_anaya-retrato-bb9ddda6.webp')).convert('RGB');im.thumbnail((300,300));b=io.BytesIO();im.save(b,'WEBP',quality=80)
+im=Image.open(os.path.expanduser('~/Desktop/numerologia/numerologia-he/.taller/orig/1797605928786_anaya-retrato-bb9ddda6.webp')).convert('RGB');im.thumbnail((300,300));b=io.BytesIO();im.save(b,'WEBP',quality=80)
 M=json.load(open('media.json')).get(L,{}) if os.path.exists('media.json') else {}
 if L=='hr': D['ui']['mesesG']='siječnja veljače ožujka travnja svibnja lipnja srpnja kolovoza rujna listopada studenoga prosinca'.split()
 if L=='pl': D['ui']['mesesG']='stycznia lutego marca kwietnia maja czerwca lipca sierpnia września października listopada grudnia'.split()

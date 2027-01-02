@@ -8,18 +8,18 @@
 - Cambian sólo Osijek, Split, Rijeka, Zadar y Vesna, la moneda y el tramo del precio.
 
 ## Archivos
-- VSL: `~/Desktop/numerologia-hr/vsl/vsl-numerologia-hr.mp4` (720x1280, 1285,6 s (21:25)). **Botón: segundo 1206.**
-- Quiz: `~/Desktop/numerologia-hr/landing/index.html`; copia en `OUTPUTS/2027-01-01-quiz-numerologia-HR.html`.
+- VSL: `~/Desktop/numerologia/numerologia-hr/vsl/vsl-numerologia-hr.mp4` (720x1280, 1285,6 s (21:25)). **Botón: segundo 1206.**
+- Quiz: `~/Desktop/numerologia/numerologia-hr/landing/index.html`; copia en `OUTPUTS/2027-01-01-quiz-numerologia-HR.html`.
 - Guion HR + ES: `OUTPUTS/2027-01-01-guion-vsl-numerologia-HR.md`.
 - Título y descripción de los ads (HR + ES): `OUTPUTS/2027-01-01-descripcion-ads-numerologia-HR.md`.
-- Ebooks: `~/Desktop/numerologia-hr/ebooks/`.
-- Scripts: `OUTPUTS/scripts-vsl/numerologia-hr-nl/` y `OUTPUTS/scripts-quiz/numerologia-hr-nl/`; el taller compartido es `~/Desktop/numerologia-fr/.taller/` (archivos terminados en 2 o 3; primer argumento `hr` o `nl`).
+- Ebooks: `~/Desktop/numerologia/numerologia-hr/ebooks/`.
+- Scripts: `OUTPUTS/scripts-vsl/numerologia-hr-nl/` y `OUTPUTS/scripts-quiz/numerologia-hr-nl/`; el taller compartido es `~/Desktop/numerologia/numerologia-fr/.taller/` (archivos terminados en 2 o 3; primer argumento `hr` o `nl`).
 
 ## Tienda
 - **https://indijska-numerologija.impultienda.ar** · copia de `indisk-numerologi`; checkout y pestaña sin bandera ni siglas.
 - Principal US$ 16,90 + 3 regalos. Pospagos **activos**, recorridos en demo rechazando todo: 59,90 · 39,90 · 20,90 · 59,90, con ruleta al 50 %.
 - Banner propio, botón «Želim svoj ritual», página de gracias en croata.
-- **VSL de Panda en vivo desde el 01/01/2027**, botón en el segundo 1206. Para cambiarlo: iframe (sin el div de afuera) en `~/Desktop/numerologia-hr/.taller/quiz/embed.txt`, correr `quiz/arma2.py` y pegar de nuevo.
+- **VSL de Panda en vivo desde el 01/01/2027**, botón en el segundo 1206. Para cambiarlo: iframe (sin el div de afuera) en `~/Desktop/numerologia/numerologia-hr/.taller/quiz/embed.txt`, correr `quiz/arma2.py` y pegar de nuevo.
 
 ## Producción
 - Voz Despina, Gemini 3.8 Flash TTS en AI Studio web, un solo modelo.
@@ -38,7 +38,7 @@
 - **https://indijska-numerologija-app.impultienda.ar/** · sin login; es el «Link de descarga externa» del producto principal, así que el mail de compra manda la app y no el PDF. Los 3 regalos siguen como PDF y además están dentro de la app.
 - La clienta pone nombre y fecha y sale su lectura: destino, día y planeta, nombre, los tres bloqueos medidos en sus letras, número maestro (**el mismo que le dio el quiz**), año personal 2027, ritual de 3 noches + 4.ª mañana + 7 días, calendario 2027 que se agrega al celular, revisión de nombre y firma, hojas y PDF para imprimir, y un video del ritual cortado del VSL.
 - Los 4 pospagos van en la app con su link a `/checkout?p=<id>` y el checkout muestra la tapa, el título y el precio de cada uno. **Precios escritos a mano:** si cambian, regenerar app y checkout.
-- Motor y pruebas: `OUTPUTS/scripts-quiz/numerologia-app/` (`build.py`, `checkout.py`, `prueba.py`, `prueba_ck.py`). Copia para pegar en `~/Desktop/numerologia-hr/app/`.
+- Motor y pruebas: `OUTPUTS/scripts-quiz/numerologia-app/` (`build.py`, `checkout.py`, `prueba.py`, `prueba_ck.py`). Copia para pegar en `~/Desktop/numerologia/numerologia-hr/app/`.
 - Detalle del molde: [[app-de-entrega-area-impul]].
 
 ## Preguntas abiertas

@@ -1,7 +1,7 @@
 # traducción croata de es.json -> hr.json ; uso: python3 txt/mk_hr.py
 import json,os,re
 os.chdir(os.path.dirname(os.path.abspath(__file__)))
-TI=os.path.expanduser('~/Desktop/numerologia-fr/.taller/tienda/')
+TI=os.path.expanduser('~/Desktop/numerologia/numerologia-fr/.taller/tienda/')
 lib=open(TI+'lib_hr.py').read()
 ns={};exec(re.search(r"ACC=\{.*?\n9:.*?\)\}",lib,re.S)[0],ns);ACC=ns['ACC']   # textos ya aprobados, tal cual
 def kv(t): return dict(l.split(': ',1) for l in t.strip().split('\n'))

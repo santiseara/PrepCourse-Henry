@@ -1,5 +1,5 @@
 import os,sys
-IDI=sys.argv.pop(1);os.chdir(os.path.expanduser(f'~/Desktop/numerologia-{IDI}/.taller'))
+IDI=sys.argv.pop(1);os.chdir(os.path.expanduser(f'~/Desktop/numerologia/numerologia-{IDI}/.taller'))
 # mide cuanto silencio agrega HeyGen al principio
 import subprocess,json,numpy as np
 from scipy.signal import fftconvolve

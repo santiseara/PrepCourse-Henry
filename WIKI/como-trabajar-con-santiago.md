@@ -223,6 +223,7 @@ Santiago, después de que las fotos de avatar del VSL de Monjaro se sacaran en H
 - **Volumen:** el ritmo de testeo es de ~10 creativos por día. Si pide "más", entregar tandas que alcancen para eso, con formatos rotados.
 
 ## Carpetas en el Escritorio (regla fija, 2026-10-22)
+- 🆕 **Los idiomas van dentro de la carpeta madre de la oferta** (2027-01-02): `~/Desktop/numerologia/numerologia-<idioma>/`, nunca una carpeta suelta por idioma. Santiago: *"no hagas una carpeta nueva por cada idioma que hacemos. Crea una carpeta de numerología y ahí dentro haces una carpeta nueva según cada idioma"*.
 - Cada oferta nueva va en **una sola carpeta** `~/Desktop/<oferta>/` con tres subcarpetas: `imagenes/`, `landing/` y `anuncios/`. Nada suelto en el Escritorio.
 - Imágenes de landing, tapas y mockups van a `imagenes/`. HTML, .txt para ImpulTienda y PRUEBA.html, a `landing/`. Videos, guiones, natives y descripciones de ads, a `anuncios/`.
 - Santiago: "siempre así lo quiero, para que no dejes cosas sueltas en mi escritorio".

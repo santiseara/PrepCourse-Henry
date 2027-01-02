@@ -1,6 +1,6 @@
 import base64,re,os,sys,json
 from PIL import Image
-D=os.path.expanduser('~/Desktop/numerologia-he/');S='/private/tmp/claude-501/s/071665632479/scratchpad/num/'
+D=os.path.expanduser('~/Desktop/numerologia/numerologia-he/');S='/private/tmp/claude-501/s/071665632479/scratchpad/num/'
 O=D+'.taller/orig/'
 css=open(D+'.taller/quiz/base.css').read();js=open(D+'.taller/quiz/quiz.js').read()
 def im(f,w,q):

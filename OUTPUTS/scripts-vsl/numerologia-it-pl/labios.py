@@ -1,5 +1,5 @@
 import os,sys
-IDI=sys.argv.pop(1);os.chdir(os.path.expanduser(f'~/Desktop/numerologia-{IDI}/.taller'))
+IDI=sys.argv.pop(1);os.chdir(os.path.expanduser(f'~/Desktop/numerologia/numerologia-{IDI}/.taller'))
 # cruza movimiento de cara del VSL final con el render de HeyGen, y arranque de voz contra subtitulo
 import json,subprocess,numpy as np
 from concurrent.futures import ThreadPoolExecutor

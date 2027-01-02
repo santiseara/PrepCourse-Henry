@@ -8,17 +8,17 @@
 - Cambian sólo Lille, Toulouse, Nantes, Brest y Martine, la moneda y el tramo del precio.
 
 ## Archivos
-- VSL: `~/Desktop/numerologia-fr/vsl/vsl-numerologia-fr.mp4` (720x1280, 1157,8 s (19:18)). **Botón: segundo 1087.**
-- Quiz: `~/Desktop/numerologia-fr/landing/index.html`; copia en `OUTPUTS/2026-12-31-quiz-numerologia-FR.html`.
+- VSL: `~/Desktop/numerologia/numerologia-fr/vsl/vsl-numerologia-fr.mp4` (720x1280, 1157,8 s (19:18)). **Botón: segundo 1087.**
+- Quiz: `~/Desktop/numerologia/numerologia-fr/landing/index.html`; copia en `OUTPUTS/2026-12-31-quiz-numerologia-FR.html`.
 - Guion FR + ES: `OUTPUTS/2026-12-31-guion-vsl-numerologia-FR.md`.
-- Ebooks: `~/Desktop/numerologia-fr/ebooks/`.
-- Scripts: `OUTPUTS/scripts-vsl/numerologia-fr-da/` y `OUTPUTS/scripts-quiz/numerologia-fr-da/`; el taller compartido es `~/Desktop/numerologia-fr/.taller/` (primer argumento `fr` o `da`).
+- Ebooks: `~/Desktop/numerologia/numerologia-fr/ebooks/`.
+- Scripts: `OUTPUTS/scripts-vsl/numerologia-fr-da/` y `OUTPUTS/scripts-quiz/numerologia-fr-da/`; el taller compartido es `~/Desktop/numerologia/numerologia-fr/.taller/` (primer argumento `fr` o `da`).
 
 ## Tienda
 - **https://numerologie-indienne.impultienda.ar** · copia de `numerologia-hodit`; checkout y pestaña sin bandera ni siglas.
 - Principal US$ 16,90 + 3 regalos. Pospagos **activos**, recorridos en demo rechazando todo: 59,90 · 39,90 · 20,90 · 59,90, con ruleta al 50 %.
 - Banner propio, botón «Recevoir mon rituel», página de gracias en francés.
-- **VSL de Panda en vivo desde el 31/12/2026**, botón en el segundo 1087. Para cambiarlo: iframe (sin el div de afuera) en `~/Desktop/numerologia-fr/.taller/quiz/embed.txt`, correr `quiz/arma.py` y pegar de nuevo.
+- **VSL de Panda en vivo desde el 31/12/2026**, botón en el segundo 1087. Para cambiarlo: iframe (sin el div de afuera) en `~/Desktop/numerologia/numerologia-fr/.taller/quiz/embed.txt`, correr `quiz/arma.py` y pegar de nuevo.
 
 ## Producción
 - Voz Despina, Gemini 3.8 Flash TTS en AI Studio web, un solo modelo. Coincidencia con el guion: 97,3 a 99,2 %.
@@ -37,7 +37,7 @@
 - **https://numerologie-indienne-app.impultienda.ar/** · sin login; es el «Link de descarga externa» del producto principal, así que el mail de compra manda la app y no el PDF. Los 3 regalos siguen como PDF y además están dentro de la app.
 - La clienta pone nombre y fecha y sale su lectura: destino, día y planeta, nombre, los tres bloqueos medidos en sus letras, número maestro (**el mismo que le dio el quiz**), año personal 2027, ritual de 3 noches + 4.ª mañana + 7 días, calendario 2027 que se agrega al celular, revisión de nombre y firma, hojas y PDF para imprimir, y un video del ritual cortado del VSL.
 - Los 4 pospagos van en la app con su link a `/checkout?p=<id>` y el checkout muestra la tapa, el título y el precio de cada uno. **Precios escritos a mano:** si cambian, regenerar app y checkout.
-- Motor y pruebas: `OUTPUTS/scripts-quiz/numerologia-app/` (`build.py`, `checkout.py`, `prueba.py`, `prueba_ck.py`). Copia para pegar en `~/Desktop/numerologia-fr/app/`.
+- Motor y pruebas: `OUTPUTS/scripts-quiz/numerologia-app/` (`build.py`, `checkout.py`, `prueba.py`, `prueba_ck.py`). Copia para pegar en `~/Desktop/numerologia/numerologia-fr/app/`.
 - Detalle del molde: [[app-de-entrega-area-impul]].
 
 ## Preguntas abiertas

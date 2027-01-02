@@ -1,5 +1,5 @@
 import os,sys
-IDI=sys.argv.pop(1);os.chdir(os.path.expanduser(f'~/Desktop/numerologia-{IDI}/.taller'))
+IDI=sys.argv.pop(1);os.chdir(os.path.expanduser(f'~/Desktop/numerologia/numerologia-{IDI}/.taller'))
 import json,cv2,numpy as np
 from concurrent.futures import ThreadPoolExecutor
 P=json.load(open('linea.json'))['P'];B=[p for p in P if p['t']=='B']

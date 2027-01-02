@@ -1,5 +1,5 @@
 import os,sys
-IDI=sys.argv.pop(1);os.chdir(os.path.expanduser(f'~/Desktop/numerologia-{IDI}/.taller'))
+IDI=sys.argv.pop(1);os.chdir(os.path.expanduser(f'~/Desktop/numerologia/numerologia-{IDI}/.taller'))
 # un audio por tramo largo de HeyGen: planos A con .5 s de silencio entre medio. mapa.json dice donde quedo cada plano
 import json,wave,numpy as np
 L=json.load(open('linea.json'));w=wave.open('voz/final.wav');SR=w.getframerate();x=np.frombuffer(w.readframes(w.getnframes()),np.int16)

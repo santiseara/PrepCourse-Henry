@@ -1,6 +1,6 @@
 import json,os,sys
 for L in('it','pl'):
-    T=os.path.expanduser(f'~/Desktop/numerologia-{L}/.taller/');H=os.path.expanduser('~/Desktop/numerologia-he/.taller/')
+    T=os.path.expanduser(f'~/Desktop/numerologia/numerologia-{L}/.taller/');H=os.path.expanduser('~/Desktop/numerologia/numerologia-he/.taller/')
     for d in('voz/txt','heygen/sube','placas','partes','chk','quiz','tienda'): os.makedirs(T+d,exist_ok=True)
     for d in('limpio','orig'):
         if not os.path.exists(T+d): os.symlink(H+d,T+d)

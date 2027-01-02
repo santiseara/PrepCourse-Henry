@@ -1,5 +1,5 @@
 import os,sys
-IDI=sys.argv.pop(1);os.chdir(os.path.expanduser(f'~/Desktop/numerologia-{IDI}/.taller'))
+IDI=sys.argv.pop(1);os.chdir(os.path.expanduser(f'~/Desktop/numerologia/numerologia-{IDI}/.taller'))
 PO={'it':'9397','pl':'9398'}[IDI]
 import json,subprocess,time,urllib.request,base64,websocket,tempfile
 R='‎'
@@ -58,7 +58,7 @@ try:
             r=json.loads(w.recv())
             if r.get('id')==k: return r.get('result')
     open('placas/p.html','w').write('<!doctype html><meta charset=utf-8>'+css+'<body><div id=c></div>')
-    X('Emulation.setDeviceMetricsOverride',width=720,height=1280,deviceScaleFactor=1,mobile=False);X('Page.navigate',url='file:///Users/santiagoseara/Desktop/numerologia-'+IDI+'/.taller/placas/p.html');time.sleep(2)
+    X('Emulation.setDeviceMetricsOverride',width=720,height=1280,deviceScaleFactor=1,mobile=False);X('Page.navigate',url='file:///Users/santiagoseara/Desktop/numerologia/numerologia-'+IDI+'/.taller/placas/p.html');time.sleep(2)
     X('Emulation.setDefaultBackgroundColorOverride',color=dict(r=0,g=0,b=0,a=0))
     for n,h in C.items():
         cl='lista' if n[:3] in('182','183') else 'tit' if n=='titulo' else ''

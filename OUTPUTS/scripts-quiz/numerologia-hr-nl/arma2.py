@@ -1,7 +1,7 @@
 # arma los quizzes fr y da a partir del quiz hebreo (mismo codigo y diseno; solo cambia idioma y sentido de lectura)
 import base64,re,os,json
 from PIL import Image
-B=os.path.expanduser('~/Desktop/');HE=B+'numerologia-he/.taller/'
+B=os.path.expanduser('~/Desktop/numerologia/');HE=B+'numerologia-he/.taller/'
 css0=open(HE+'quiz/base.css').read();js0=open(HE+'quiz/quiz.js').read()
 import sys;sys.path.insert(0,os.path.dirname(os.path.abspath(__file__)));from tx2 import Tx
 def im(f,w,q):

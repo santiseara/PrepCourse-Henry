@@ -1,7 +1,7 @@
 # genera it.json (italiano de Italia). Uso: python3 txt/mk_it.py
 import json,re,os
 os.chdir(os.path.dirname(os.path.abspath(__file__)))
-TI=os.path.expanduser('~/Desktop/numerologia-fr/.taller/tienda/')
+TI=os.path.expanduser('~/Desktop/numerologia/numerologia-fr/.taller/tienda/')
 ns={};exec(re.search(r"ACC=\{.*?\n9:.*?\)\}",open(TI+'lib_it.py').read(),re.S)[0],ns);ACC=ns['ACC']   # textos ya aprobados, tal cual
 # ojo: nunca «il {n}» ni «un {n}» con un número variable (sería «il 8»): se escribe «il numero {n}»
 D={}

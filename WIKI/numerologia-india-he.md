@@ -8,8 +8,8 @@
 - Único cambio de texto: ciudades (Haifa, Beer Sheva, Netanya, Ashkelon), Graciela → Orit y moneda.
 
 ## Archivos
-- VSL: `~/Desktop/numerologia-he/vsl/vsl-numerologia-he.mp4` (720x1280, 1241,8 s). **Botón: segundo 1156.**
-- Quiz: `~/Desktop/numerologia-he/landing/index.html` (135 KB, RTL, sin mail, botón a `/checkout` con UTM). Copia en `OUTPUTS/2026-12-30-quiz-numerologia-HE.html`.
+- VSL: `~/Desktop/numerologia/numerologia-he/vsl/vsl-numerologia-he.mp4` (720x1280, 1241,8 s). **Botón: segundo 1156.**
+- Quiz: `~/Desktop/numerologia/numerologia-he/landing/index.html` (135 KB, RTL, sin mail, botón a `/checkout` con UTM). Copia en `OUTPUTS/2026-12-30-quiz-numerologia-HE.html`.
 - Guion HE + ES: `OUTPUTS/2026-12-30-guion-vsl-numerologia-HE.md`.
 - Taller: `.taller/`; scripts en `OUTPUTS/scripts-vsl/numerologia-he/` y `OUTPUTS/scripts-quiz/numerologia-he/`.
 
@@ -18,7 +18,7 @@
 - Principal US$ 16,90 + 3 regalos: nombre, fechas 2027 y hojas de cálculo para imprimir.
 - Pospagos **activos** y recorridos en demo rechazando todo: 21 rituales 59,90 · números de la familia 39,90 · cortar el lazo familiar 20,90 · diario de 90 días 59,90. Downsells con ruleta al 50 %.
 - Checkout con banner propio, botón «לקבל את הטקס שלי» y vista de Israel en hebreo. Página de gracias en hebreo. El mail de entrega de Impul no se revisó como llega a un comprador de Israel (la vista previa sale en español).
-- Ebooks en `~/Desktop/numerologia-he/ebooks/`. Textos y scripts en `OUTPUTS/scripts-quiz/numerologia-he/tienda/`.
+- Ebooks en `~/Desktop/numerologia/numerologia-he/ebooks/`. Textos y scripts en `OUTPUTS/scripts-quiz/numerologia-he/tienda/`.
 - **Falta (de Santiago):** pixel y dominio. El checkout ya mostraba Google Pay y tarjeta el 31/12/2026 (cobro conectado).
 
 ## Ebooks: qué se corrigió
@@ -46,7 +46,7 @@
 - **https://numerologia-hodit-app.impultienda.ar/** · sin login; es el «Link de descarga externa» del producto principal, así que el mail de compra manda la app y no el PDF. Los 3 regalos siguen como PDF y además están dentro de la app.
 - La clienta pone nombre y fecha y sale su lectura: destino, día y planeta, nombre, los tres bloqueos medidos en sus letras, número maestro (**el mismo que le dio el quiz**), año personal 2027, ritual de 3 noches + 4.ª mañana + 7 días, calendario 2027 que se agrega al celular, revisión de nombre y firma, hojas y PDF para imprimir, y un video del ritual cortado del VSL.
 - Los 4 pospagos van en la app con su link a `/checkout?p=<id>` y el checkout muestra la tapa, el título y el precio de cada uno. **Precios escritos a mano:** si cambian, regenerar app y checkout.
-- Motor y pruebas: `OUTPUTS/scripts-quiz/numerologia-app/` (`build.py`, `checkout.py`, `prueba.py`, `prueba_ck.py`). Copia para pegar en `~/Desktop/numerologia-he/app/`.
+- Motor y pruebas: `OUTPUTS/scripts-quiz/numerologia-app/` (`build.py`, `checkout.py`, `prueba.py`, `prueba_ck.py`). Copia para pegar en `~/Desktop/numerologia/numerologia-he/app/`.
 - Detalle del molde: [[app-de-entrega-area-impul]].
 
 ## Preguntas abiertas

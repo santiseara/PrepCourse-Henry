@@ -1,5 +1,5 @@
 import os,sys
-IDI=sys.argv.pop(1);os.chdir(os.path.expanduser(f'~/Desktop/numerologia-{IDI}/.taller'))
+IDI=sys.argv.pop(1);os.chdir(os.path.expanduser(f'~/Desktop/numerologia/numerologia-{IDI}/.taller'))
 # une los bloques, recorta silencios largos y da a cada plano sus cuadros + palabras con tiempo
 import json,re,wave,difflib,numpy as np
 P=json.load(open('pl.json'));B=json.load(open('bloques.json'));SR=24000

@@ -1,3 +1,6 @@
+## 2027-01-02 — Numerología IT y PL: Panda puesto; carpeta madre de numerología
+- Los 2 embeds en vivo y probados. Los 7 idiomas pasaron a `~/Desktop/numerologia/`; rutas de scripts y WIKI corregidas; regla sumada a `como-trabajar-con-santiago`. RAW: nada procesado.
+
 ## 2027-01-02 — Numerología India IT y PL: quiz, VSL, tienda y app
 - Creadas `WIKI/numerologia-india-it.md` y `WIKI/numerologia-india-pl.md`; actualizados index y `app-de-entrega-area-impul`. Guiones, quizzes y scripts en OUTPUTS. Sin anuncios, a pedido de Santiago. RAW: nada procesado.
 

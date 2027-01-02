@@ -2,7 +2,7 @@ import sys,os,json,urllib.request
 from concurrent.futures import ThreadPoolExecutor as T
 key=[l.split('=',1)[1].strip().strip('"') for l in open(os.path.expanduser('~/.config/herrero/gemini.env')) if 'KEY' in l][0]
 def ask(a):
-    L,q=a;ls=open(os.path.expanduser(f'~/Desktop/numerologia-{L}/.taller/guion.txt')).read().split('\n')[q*68:(q+1)*68]
+    L,q=a;ls=open(os.path.expanduser(f'~/Desktop/numerologia/numerologia-{L}/.taller/guion.txt')).read().split('\n')[q*68:(q+1)*68]
     p=f"You are a native {dict(hr='Croatian (Croatia)',nl='Dutch (Netherlands)')[L]} copy editor. Spoken video script, informal 'ti/je', female speaker; wording deliberately avoids revealing the viewer's gender, numbered lines (some sentences continue in the next line). List ONLY real errors: grammar, spelling, unidiomatic phrases a native would notice, awkward spoken phrasing. Do not suggest stylistic preferences. JSON array of {{line, original, fix, why}} (why max 8 words).\n\n"+'\n'.join(ls)
     b={'contents':[{'parts':[{'text':p}]}],'generationConfig':{'responseMimeType':'application/json','temperature':0}}
     for m in('gemini-3.5-flash','gemini-3.5-flash','gemini-3.5-flash-lite'):

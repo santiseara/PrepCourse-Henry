@@ -1,5 +1,5 @@
 import http.server,os,re
-R=os.path.expanduser('~/Desktop/numerologia-%s/.taller/')
+R=os.path.expanduser('~/Desktop/numerologia/numerologia-%s/.taller/')
 class H(http.server.BaseHTTPRequestHandler):
     def h(s,c=200):
         o=s.headers.get('Origin','');s.send_response(c)

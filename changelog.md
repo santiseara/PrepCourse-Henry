@@ -1,3 +1,6 @@
+## 2027-01-01 — Numerología India HR y NL: quiz, VSL, tienda y app
+- Creadas `WIKI/numerologia-india-hr.md` y `WIKI/numerologia-india-nl.md`; actualizados index y `app-de-entrega-area-impul`. Guiones, quizzes, descripciones de ads y scripts en OUTPUTS. RAW: nada procesado.
+
 ## 2026-12-31 — Reset Vagal 28 FR: tienda, pospagos y app
 - Tienda publicada con embudo activo, 7 ebooks propios, checkout y app de entrega. WIKI, index y scripts al día. RAW: nada procesado.
 

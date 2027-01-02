@@ -1,0 +1,28 @@
+<div id="ra-up" style="display:none"></div>
+<style>
+#ra-up{max-width:640px;margin:0 auto;font-family:system-ui,-apple-system,Roboto,sans-serif;color:#2a1a1d}
+#ra-up .c{background:#fff;border-radius:18px;overflow:hidden;box-shadow:0 6px 24px rgba(43,15,77,.12);border:1px solid #e8d9bd}
+#ra-up img{display:block;width:100%;aspect-ratio:16/9;object-fit:cover;margin:0}
+#ra-up .in{padding:16px 18px 18px}
+#ra-up .k{font:800 11px/1 system-ui;letter-spacing:.14em;text-transform:uppercase;color:#8a5608;margin:0 0 8px}
+#ra-up h2{font:700 23px/1.15 Georgia,"Times New Roman",serif;color:#2b0f4d;margin:0 0 8px}
+#ra-up .i{font-size:15px;line-height:1.5;color:#4a3539;margin:0 0 12px}
+#ra-up ul{list-style:none;padding:0;margin:0 0 14px}
+#ra-up li{position:relative;padding:0 0 0 26px;margin:0 0 8px;font-size:14.5px;line-height:1.45}
+#ra-up li:before{content:"\2713";position:absolute;left:0;top:1px;width:18px;height:18px;border-radius:50%;background:#2c8a57;color:#fff;font-size:11px;font-weight:800;display:flex;align-items:center;justify-content:center}
+#ra-up .p{display:flex;align-items:baseline;gap:10px;flex-wrap:wrap;background:#f6ecd8;border-radius:12px;padding:11px 14px}
+#ra-up .p s{color:#a89195;font-size:15px}#ra-up .p b{font-size:24px;color:#2b0f4d}#ra-up .p small{color:#7b6569;font-size:13px;flex-basis:100%}
+@media(max-width:560px){#ra-up .c{border-radius:14px}#ra-up img{aspect-ratio:2/1}#ra-up .in{padding:12px 14px 14px}#ra-up h2{font-size:20px;margin:0 0 10px}#ra-up .i,#ra-up li:nth-child(4){display:none}#ra-up li{font-size:13.5px;margin:0 0 6px}#ra-up ul{margin:0 0 10px}#ra-up .p{padding:8px 12px}#ra-up .p b{font-size:21px}}
+</style>
+<script>
+(function(){
+var P={"00f5a34b-4fad-4005-984d-a2d6186a2ab8": {"t": "Het schrift van mijn vader: 21 getallenrituelen", "i": "Het ritueel van drie nachten opent. Een gewoonte van jaren komt op de vierde dag terug. Dit schrift gaat 21 dagen verder, met één kort ritueel per dag.", "b": ["21 rituelen, één per dag, met wat je al in huis hebt", "De tijd en de plek voor elk ritueel", "Het teken om op te letten en ruimte om te schrijven", "Het wekelijkse ritueel voor na dag 21"], "img": "https://cdn.impultienda.ar/ebook-images/a75b3f38-5803-49b1-af2d-e0eb70b1d612/00f5a34b-4fad-4005-984d-a2d6186a2ab8-mockup-gmydr97fc.webp", "p": 59.9}, "c79e754b-787d-48c8-a018-256f91ebbfb0": {"t": "De getallen van je dierbaren", "i": "Je kent je eigen getallen al. Met dit werkboek bereken je die van de mensen van wie je houdt en zie je wat er tussen jullie gebeurt.", "b": ["Rekenbladen voor 8 personen", "9 profielen: als partner, als kind en als ouder", "45 combinaties: wat werkt en waar het wringt", "10 zinnen om weer te praten"], "img": "https://cdn.impultienda.ar/ebook-images/a75b3f38-5803-49b1-af2d-e0eb70b1d612/c79e754b-787d-48c8-a018-256f91ebbfb0-mockup-gmydr9w34.webp", "p": 39.9}, "f515e70c-adbe-464a-9cb5-4e375788b7d1": {"t": "De familieband doorknippen", "i": "Er zijn dingen die je niet hebt gekozen: je kreeg ze thuis mee. Deze gids helpt je om het getal te vinden dat in je familie terugkomt, en er een punt achter te zetten.", "b": ["De getallenboom over 3 generaties", "De 9 patronen en wat je anders kunt doen", "Het draadritueel, stap voor stap", "De afsluitbrief en de zegen voor je kinderen en kleinkinderen"], "img": "https://cdn.impultienda.ar/ebook-images/a75b3f38-5803-49b1-af2d-e0eb70b1d612/f515e70c-adbe-464a-9cb5-4e375788b7d1-mockup-gmydraqaq.webp", "p": 20.9}, "518aae21-0077-437d-95f9-782d1c3fc78a": {"t": "Jouw 90 dagen: het dagboek van de tekens", "i": "Na het ritueel ga je opletten. Dit dagboek begeleidt je 90 dagen, zodat je ziet wat er is veranderd.", "b": ["Het woordenboek van getallen die zich herhalen", "90 begeleide dagen: één vraag en één actie", "De test met 5 vragen: teken of toeval", "4 terugblikpauzes: dag 7, 30, 60 en 90"], "img": "https://cdn.impultienda.ar/ebook-images/a75b3f38-5803-49b1-af2d-e0eb70b1d612/518aae21-0077-437d-95f9-782d1c3fc78a-mockup-gmydrbg7s.webp", "p": 59.9}},K="Om door te gaan na de 3 nachten",O="Eenmalige betaling. Je krijgt het binnen enkele minuten per e-mail.",LOC="nl-NL";
+var u=P[new URLSearchParams(location.search).get('p')];if(!u)return;
+function m(n){try{return new Intl.NumberFormat(LOC,{style:'currency',currency:'USD',minimumFractionDigits:2}).format(n)}catch(e){return 'US$ '+n}}
+var s=document.createElement('style');s.textContent='img.block-image{display:none!important}';document.head.appendChild(s);
+function put(){var e=document.getElementById('ra-up');if(!e)return false;
+e.innerHTML='<div class="c"><img src="'+u.img+'" alt=""><div class="in"><p class="k">'+K+'</p><h2>'+u.t+'</h2><p class="i">'+u.i+'</p><ul>'+u.b.map(function(x){return '<li>'+x+'</li>'}).join('')+'</ul><div class="p"><b>'+m(u.p)+'</b><small>'+O+'</small></div></div></div>';
+e.style.display='block';return true}
+if(!put()){var n=0,t=setInterval(function(){if(put()||++n>50)clearInterval(t)},100)}
+})();
+</script>

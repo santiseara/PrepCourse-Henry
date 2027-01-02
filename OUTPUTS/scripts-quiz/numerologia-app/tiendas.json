@@ -1,3 +1,117 @@
-{"fr":{"loc":"fr-FR","tienda":"numerologie-indienne","cdn":"d86988a4-5329-4979-901e-4fed208b6983","ups":[["48af711c-fb42-4727-912e-d1b4c7c62e15","gmybo67ry"],["4efb98dc-6443-4e4e-ba1c-1cc2a13fe309","gmybo71my"],["84387379-ce0f-45fe-9b4e-8357e7c6ca6c","gmybo8dwj"],["fe94f8a4-d822-48a5-bf42-df500132e227","gmybo8cof"]]},
-"da":{"loc":"da-DK","tienda":"indisk-numerologi","cdn":"2d0df942-da79-44c2-8d43-cf6d1f0f9b5c","ups":[["6267a38f-3a62-4b58-8b99-fabd5b0384c0","gmybnxyuc"],["c7198c15-70e9-468a-9d8c-5a22875bf196","gmybnzsiv"],["7b4b40cd-dadf-4265-9b80-8ef2b5f8d796","gmybnzcv2"],["523a11b5-f344-4863-866b-b00d1cfb8c64","gmybo02m2"]]},
-"he":{"loc":"he-IL","tienda":"numerologia-hodit","cdn":"422ef322-1491-4444-81e7-7205ba21a347","ups":[["3281f497-9876-4d36-bc8a-691ad84e8a55","gmyavanpu"],["b199f981-2f1b-4898-9a27-6d03a7f264d0","gmyavdlhs"],["1ec40ed1-74e2-4187-9eba-9dd6b7a3e086","gmyav0uct"],["d22c5e29-8bdc-428c-aa92-892ece464198","gmyavdwaz"]]}}
+{
+ "fr": {
+  "loc": "fr-FR",
+  "tienda": "numerologie-indienne",
+  "cdn": "d86988a4-5329-4979-901e-4fed208b6983",
+  "ups": [
+   [
+    "48af711c-fb42-4727-912e-d1b4c7c62e15",
+    "gmybo67ry"
+   ],
+   [
+    "4efb98dc-6443-4e4e-ba1c-1cc2a13fe309",
+    "gmybo71my"
+   ],
+   [
+    "84387379-ce0f-45fe-9b4e-8357e7c6ca6c",
+    "gmybo8dwj"
+   ],
+   [
+    "fe94f8a4-d822-48a5-bf42-df500132e227",
+    "gmybo8cof"
+   ]
+  ]
+ },
+ "da": {
+  "loc": "da-DK",
+  "tienda": "indisk-numerologi",
+  "cdn": "2d0df942-da79-44c2-8d43-cf6d1f0f9b5c",
+  "ups": [
+   [
+    "6267a38f-3a62-4b58-8b99-fabd5b0384c0",
+    "gmybnxyuc"
+   ],
+   [
+    "c7198c15-70e9-468a-9d8c-5a22875bf196",
+    "gmybnzsiv"
+   ],
+   [
+    "7b4b40cd-dadf-4265-9b80-8ef2b5f8d796",
+    "gmybnzcv2"
+   ],
+   [
+    "523a11b5-f344-4863-866b-b00d1cfb8c64",
+    "gmybo02m2"
+   ]
+  ]
+ },
+ "he": {
+  "loc": "he-IL",
+  "tienda": "numerologia-hodit",
+  "cdn": "422ef322-1491-4444-81e7-7205ba21a347",
+  "ups": [
+   [
+    "3281f497-9876-4d36-bc8a-691ad84e8a55",
+    "gmyavanpu"
+   ],
+   [
+    "b199f981-2f1b-4898-9a27-6d03a7f264d0",
+    "gmyavdlhs"
+   ],
+   [
+    "1ec40ed1-74e2-4187-9eba-9dd6b7a3e086",
+    "gmyav0uct"
+   ],
+   [
+    "d22c5e29-8bdc-428c-aa92-892ece464198",
+    "gmyavdwaz"
+   ]
+  ]
+ },
+ "hr": {
+  "loc": "hr-HR",
+  "tienda": "indijska-numerologija",
+  "cdn": "7064cbc1-6471-4813-9d34-d756584fa36e",
+  "ups": [
+   [
+    "a740aadf-d246-4c81-9e5f-6fd17e3e49ae",
+    "gmydqy345"
+   ],
+   [
+    "53f2d0b1-48f0-4ffc-97b7-2013b73bf6d0",
+    "gmydr0sig"
+   ],
+   [
+    "ecc872d3-d2e1-4247-8561-8c0888c01b31",
+    "gmydr0hfc"
+   ],
+   [
+    "8baa15d9-efb4-4478-a6a9-6a63f618a816",
+    "gmydr265d"
+   ]
+  ]
+ },
+ "nl": {
+  "loc": "nl-NL",
+  "tienda": "indiase-numerologie",
+  "cdn": "a75b3f38-5803-49b1-af2d-e0eb70b1d612",
+  "ups": [
+   [
+    "00f5a34b-4fad-4005-984d-a2d6186a2ab8",
+    "gmydr97fc"
+   ],
+   [
+    "c79e754b-787d-48c8-a018-256f91ebbfb0",
+    "gmydr9w34"
+   ],
+   [
+    "f515e70c-adbe-464a-9cb5-4e375788b7d1",
+    "gmydraqaq"
+   ],
+   [
+    "518aae21-0077-437d-95f9-782d1c3fc78a",
+    "gmydrbg7s"
+   ]
+  ]
+ }
+}

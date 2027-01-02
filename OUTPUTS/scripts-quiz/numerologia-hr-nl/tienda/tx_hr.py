@@ -1,0 +1,80 @@
+M='siječnja veljače ožujka travnja svibnja lipnja srpnja kolovoza rujna listopada studenoga prosinca'.split()
+TAB='\n'.join(f'Broj sudbine {k}: '+'; '.join(f'{", ".join(f"{x}." for x in v)} {M[m-1]}' for m,v in DD[k].items()) for k in DD)
+LET=f"Vrijednost slova: {ABC}. Kvačice i crtice se ne računaju (Č i Ć = C, Š = S, Ž = Z, Đ = D); Lj se računa kao L + J, Nj kao N + J, Dž kao D + Z."
+GOR="Broj sudbine: dan, mjesec i godina svedu se zasebno na jednu znamenku, zbroje se sva tri rezultata i zbroj se ponovno svede na jednu znamenku. Primjer: 14. 3. 1968. = 5 + 3 + 6 = 14, dakle 5."
+TONO="Obraćaj se čitateljici s 'ti', u ženskom rodu kad je rod potreban, toplim i jednostavnim glasom Anaye Sharme, voditeljice u indijskoj numerologiji. Prirodan suvremeni hrvatski standardni jezik (ijekavica), kratke rečenice, bez srpskih, engleskih i španjolskih riječi, i naslovi i oznake okvira na hrvatskom. Bez izmišljenih svjedočanstava, bez obećanja novca, zdravlja ili zajamčenog rezultata, ništa zastrašujuće. Na početku knjige samo jedna rečenica: sadržaj za osobni razvoj i zabavu, koji ne zamjenjuje liječnički, pravni ni financijski savjet."
+N="Drevni indijski numerološki ritual"
+FILA='; '.join(f'zadnja znamenka {i} = majstorski broj {A[i%5]}' for i in range(10))
+NOM='Ana Marija Ivana Vesna Petra Lucija Marko Ivan Horvat Kovačević Babić Šimić'.split()
+PROD=[dict(n='P',t=N,p='16.90',d=f'''Cjelovito čitanje tvojih brojeva i ritual od 3 noći, korak po korak.
+
+Sadržaj knjige, ovim redom:
+1. Kako koristiti ovu knjigu i što pripremiti: bijeli list papira, kemijsku olovku i mirno mjesto na 10 minuta.
+2. Broj sudbine. {GOR} Nakon primjera prazan list za izračun i značenje svakog broja od 1 do 9, jedna stranica po broju.
+3. Broj imena. {LET} Zbrajaju se sva slova punog imena. Jasna tablica, dva izračunata primjera i prazan list za izračun.
+4. Tri broja koja blokiraju: 8 (karmička blokada), 5 (poteškoće s novcem), 1 (manjak samopouzdanja). Za svaki: kako se pokazuje u svakodnevici, gdje pritišće, pitanja za promatranje sebe i kratka pisana vježba.
+5. Majstorski broj. Točan izračun: zbroj svih slova punog imena pomnožen s 2, plus dan rođenja pomnožen s 3, plus godina rođenja. Gleda se samo zadnja znamenka rezultata. Potpuna tablica od 10 redaka, koju treba prepisati cijelu i bez skraćivanja: {FILA}. Primjer: ime čiji je zbroj 38, rođenje 14. u mjesecu, godina 1968.: 76 + 42 + 1968 = 2086, zadnja znamenka 6, dakle majstorski je broj 22. Prazan list za izračun. Zatim po dvije stranice o svakom majstorskom broju: 11, 22, 33, 44, 88.
+6. Drevni ritual od 3 noći: majstorski broj napiše se u sredinu bijelog lista, tiho se izgovori mantra na sanskrtu „Om Gam Ganapataye Namaha” s izgovorom i značenjem, list se presavije 3 puta i stavi pod madrac 3 noći zaredom. Po jedna stranica za svaku noć: što napraviti, što napisati, što promatrati. I što napraviti s listom četvrtog jutra.
+7. Sljedećih 7 dana: jedna stranica po danu s rečenicom, malom radnjom i mjestom za pisanje.
+8. Česta pitanja: pogriješila sam u pisanju, preskočila sam jednu noć, promijenila sam prezime, mogu li ponoviti ritual.'''),
+dict(n='B1',t='Dar 1 · Provjera tvoga imena',p='0',d=f'''Praktičan vodič za provjeru imena, nadimka i potpisa, slovo po slovo.
+
+Sadržaj: {LET} Kako zasebno zbrojiti svako ime: ime, prezime, djevojačko prezime, nadimak i ime kojim se potpisuješ. Kako svesti na jednu znamenku. Značenje svakog rezultata od 1 do 9 u imenu. Što se događa kad ime s osobne iskaznice i ime koje svi koriste ne daju isti broj. Provjera potpisa: 10 jednostavnih znakova i mala ispravka za svaki. 12 već izračunatih primjera, koje treba prepisati točno i bez ikakvih promjena: {'; '.join(ej(x) for x in NOM)}. Prazni radni listovi za provjeru 5 imena. Plan od 7 dana za vježbanje novog potpisa. Naglasiti da nije potrebno službeno mijenjati ime.'''),
+dict(n='B2',t='Dar 2 · Tajni datumi novca 2027.',p='0',d=f'''Kalendar tvojih snažnih dana u 2027. prema tvome broju sudbine, mjesec po mjesec.
+
+Sadržaj: {GOR} Zatim po jedno poglavlje za svaki broj sudbine od 1 do 9 sa svim snažnim danima u 2027. Koristiti točno datume iz ove tablice, bez dodavanja, izostavljanja ili mijenjanja:
+{TAB}'''),
+dict(n='U1',t='Bilježnica moga oca: 21 ritual s brojevima',p='59.90',d='''21 mali ritual s brojevima, jedan na dan, s onim što već imaš kod kuće: papir, kemijska olovka, svijeća, čaša vode, novčić, riža, sol.
+
+Sadržaj: kako koristiti ovu bilježnicu nakon rituala od 3 noći. 21 ritual označen brojevima od dana 1 do dana 21, svaki na dvije stranice: broj dana, što treba, u koje vrijeme, gdje u kući, koraci jedan po jedan, rečenica koja se izgovara naglas, znak koji treba promatrati i mjesto za pisanje. Prvih 7 za broj 8 (olakšati stari teret), sljedećih 7 za broj 5 (red i mir oko novca), zadnjih 7 za broj 1 (samopouzdanje). Tjedni ritual koji ostaje nakon dana 21. Tablica za praćenje 21 dana. Sigurnosna pravila za svijeće. Predstaviti bilježnicu kao rituale nadahnute tradicijom, bez iznošenja povijesnih činjenica.'''),
+dict(n='U2',t='Brojevi tvojih najbližih',p='39.90',d=f'''Radna bilježnica za izračun brojeva tvoga partnera, djece, roditelja, braće i sestara te za razumijevanje onoga što se među vama ponavlja.
+
+Sadržaj: {GOR} {LET} Prazni listovi za izračun za 8 osoba. Profil svakog broja od 1 do 9 kao partnera, kao djeteta i kao roditelja: što mu treba, što ga smeta, kako s njim razgovarati. 45 kombinacija dvaju brojeva (napisati svih 45, jednu po jednu, bez preskakanja: {COMB}), jedan odlomak po kombinaciji: što funkcionira, gdje zapinje, jedna rečenica koja pomaže. Obiteljski ritual: jedan list za dva imena. 10 rečenica za početak razgovora nakon razdoblja udaljenosti. Kada je bolje pustiti i ne inzistirati. Poštovati privatnost: ne koristiti brojeve za osuđivanje ni odlučivanje umjesto drugih.'''),
+dict(n='U3',t='Presijecanje obiteljske veze',p='20.90',d=f'''Kratak vodič za pronalaženje onoga što u brojevima prelazi s generacije na generaciju i za stavljanje točke.
+
+Sadržaj: stablo brojeva kroz 3 generacije sa stranicom za ispunjavanje: bake i djedovi, roditelji, ti, djeca i unuci. {GOR} Kako pronaći broj koji se u obitelji vraća. 9 obrazaca, po jedan za svaki broj koji se vraća: kako izgleda, odakle može dolaziti, što se može napraviti drukčije. Završno pismo: gotov tekst za ispunjavanje. Ritual s niti: nit, tri čvora i škare, u jasnim koracima. Rečenica blagoslova za djecu i unuke. Plan od 7 dana za jednu novu naviku. Kada je bolje obratiti se stručnjaku. Jasno reći da se veza s obitelji ne prekida, nego samo obrazac koji se ponavlja.'''),
+dict(n='U4',t='Tvojih 90 dana: dnevnik znakova',p='59.90',d='''Vođeni dnevnik za 90 dana nakon rituala, s rječnikom brojeva koji se ponavljaju.
+
+Sadržaj: kako koristiti dnevnik u 3 minute na dan. Rječnik brojeva koji se ponavljaju: 11:11, 111, 222, 333, 444, 555, 666, 777, 888, 999, 1010, 1212, 1234 i dvostruki sati, za svaki značenje, pitanje i mala radnja. Test od 5 pitanja: znak ili slučajnost. 90 dana označenih brojevima od dana 1 do dana 90, svih 90 napisanih jedan po jedan, bez preskakanja, bez sažimanja i bez spajanja više dana, svaki dan s brojem, kratkim pitanjem i jednom radnjom. Stanke za pregled na dan 7, 30, 60 i 90 s pitanjima. Stranica „Što se promijenilo”, prije i poslije. Podsjetiti da su znakovi alat za promatranje, a ne predviđanje.'''),
+dict(n='B3',t='Dar 3 · Listovi za izračun za ispis',p='0',d='Prazni listovi za ispis: tablica slova, broj sudbine, broj imena, majstorski broj, po jedna stranica za svaku od 3 noći i list za praćenje sljedećih 7 dana.')]
+I_='Tvoja se narudžba upisuje…'
+UP={
+'UP1':tsl(I_,["Tvoj je ritual već na putu do tebe.","Za tri noći izvadit ćeš list ispod madraca.","I tada ćeš me pitati: <em>a što ću sutra ujutro?</em>"],"To je ono što produžuje ritual tijekom sljedećih 21 dana.",'📖','Iz kuće moga oca','21 ritual s brojevima',
+ [('3 noći','tvoj ritual'),('1. – 21. dan','jedan ritual na dan'),('Poslije','jednom tjedno')],
+ [('Prvi ritual',f"s {O('čašom vode')} i {O('presavijenim listom')}, kraj {O('ulaznih vrata')}"),('Novčić',f"novčić s {O('tvojim brojem')}, u {O('kuhinjskoj ladici')}"),('Onaj sa zadnje stranice',f"ritual koji se {O('ponavlja svaki tjedan')}")],
+ ['21 ritual već je složen po redu…','Svaki ima svoje vrijeme i svoje mjesto…','Još ih samo trebaš dodati.'],
+ ["Ritual od tri noći otvara. Ali višegodišnja navika ne mijenja se u tri noći i čeka te četvrtog dana, kad sve ponovno postane kao i prije.","Otac me naučio nečemu jednostavnom: <b>ono što radimo svaki dan jače je od onoga što napravimo samo jednom</b>. Zato sam njegove male rituale složila po redu: jedan tjedan za broj 8, jedan tjedan za broj 5 i jedan tjedan za broj 1."],
+ 'Da, želim 21 ritual',
+ [('21 ritual, jedan na dan',"S papirom, svijećom, vodom, soli i svime što već imaš kod kuće."),("Vrijeme i mjesto",'Svaki ti ritual kaže kada i gdje ga napraviti.'),('Znak koji promatraš',"I mjesto za zapisati što se toga dana dogodilo."),('Tjedni ritual',"Ono što se nastavlja i nakon 21. dana.")],
+ 'Dobivaš ih u PDF-u na e-mail, zajedno sa svojim ritualom.','Tri noći otvaraju vrata.<br>21 dan uči te kako ih držati otvorenima.','<span class="mark">da nastaviš i nakon treće noći</span>',"Dodaje se tvojoj narudžbi, na istu e-mail adresu, bez ponovnog upisivanja kartice i s istim jamstvom od 30 dana.",'Ne, hvala, dovoljan mi je ritual od 3 noći'),
+'UP2':tsl(I_,["U tvojoj obitelji postoji netko","s kim sve uvijek završi istom svađom.","Možda to nije do karaktera. <em>Možda su to dva broja koja ne govore istim jezikom</em>."],"To je ono što ti pokazuje što se događa između tvoga i njihova broja.",'💞','Za ljude koje voliš','Brojevi tvojih najbližih',
+ [('Ime','i datum'),('10 minuta','računanja'),('Kombinacija','između vas')],
+ [('Što ti treba',f"{O('puno ime')} i {O('datum rođenja')}"),('Tvoj broj uz njihov',f"gdje {O('funkcionira')}, a gdje {O('zapinje')}"),('Rečenica koja otvara',f"što reći {O('broju 8')} nakon razdoblja udaljenosti")],
+ ['Svih 45 kombinacija već je unutra…','Partner, djeca, roditelji, braća i sestre…','Još samo trebaš napisati ime.'],
+ ["Izračunaš svoje brojeve i odjednom ti mnogo toga postane jasno. A odmah zatim dođe pitanje: a moja kći? a moj muž?","Već znaš na koga sada misliš. <b>S ovom bilježnicom sama izračunaš njihov broj</b> i vidiš crno na bijelom što toj osobi treba, što je smeta i kako s njom razgovarati."],
+ 'Da, želim brojeve svojih najbližih',
+ [('Listovi za izračun za 8 osoba','Ti upišeš ime i datum, a tablica obavi ostalo.'),('9 profila','Svaki broj kao partner, kao dijete i kao roditelj.'),('45 kombinacija','Što među vama funkcionira, a gdje zapinje.'),('10 rečenica za novi razgovor','Za trenutak kad se želiš ponovno približiti.')],
+ 'Dobivaš je u PDF-u na e-mail.','Svoj broj već razumiješ.<br>Sada razumij broj osobe koja stoji pred tobom.','<span class="mark">da razumiješ svoje najbliže</span>',"Dodaje se tvojoj narudžbi bez ponovnog upisivanja kartice, uz jamstvo od 30 dana.",'Ne, hvala, dovoljni su mi moji brojevi'),
+'UP3':tsl(I_,["Pomisli na trenutak na svoju majku.","I na svoju kćer ili na svoga unuka.","<em>Koliko si puta vidjela kako se ista priča ponavlja?</em>"],"To je ono što ti pomaže reći: ovdje to staje.",'✂️','Ono što prelazi s generacije na generaciju','Presijecanje obiteljske veze',
+ [('Prije','bake, djedovi i roditelji'),('Danas','ti'),('Poslije','djeca i unuci')],
+ [('Broj koji se vraća',f"kod {O('tvoje bake')}, kod {O('tvoje majke')} i kod {O('tvoje djece')}"),('Što se radi',f"{O('nit')}, {O('tri čvora')} i {O('škare')}"),('Riječi',f"{O('završno pismo')}, spremno za ispunjavanje")],
+ ['Stablo brojeva kroz 3 generacije je spremno…','Završno pismo već je napisano…','Još samo trebaš upisati imena.'],
+ ["Ima stvari koje nisi sama odabrala. Dobila si ih kod kuće: kako se govori o novcu, čega se boji, o čemu se šuti.","U ovom vodiču nacrtaš stablo brojeva svoje obitelji, pronađeš onaj koji se vraća <b>i napraviš kratak, jasan ritual kojim stavljaš točku</b>. Bez miješanja u ičiji život."],
+ "Da, želim da to stane sa mnom",
+ [('Stablo brojeva kroz 3 generacije','Jedna stranica za ispunjavanje, od baka i djedova do unuka.'),('9 obrazaca','Kako izgleda svaki broj koji se vraća i što se može napraviti drukčije.'),('Ritual s niti','Nit, tri čvora i škare, korak po korak.'),('Završno pismo i blagoslov','Za tvoju djecu i unuke.')],
+ 'Dobivaš ga u PDF-u na e-mail.','Nisi birala što ćeš dobiti.<br>Ali biraš što ćeš prenijeti dalje.','<span class="mark">da to stane s tobom</span>',"Ovaj put to je i zbog njih. Dodaje se tvojoj narudžbi bez ponovnog upisivanja kartice, uz jamstvo od 30 dana.",'Ne, hvala, ostavljam sve kako jest'),
+'UP4':tsl(I_,["11:11 na satu.","Isti broj na registarskoj tablici, na računu, na vratima.","I pomisliš: <em>je li to znak ili samo slučajnost?</em>"],"To je ono što ti pomaže čitati brojeve tijekom sljedećih 90 dana.",'🔔','Tvojih sljedećih 90 dana','Dnevnik znakova',
+ [('7. dan','prva stanka'),('30. dan','što se mijenja'),('90. dan','prije i poslije')],
+ [('Vidjela si 11:11',f"to znači {O('započeti nešto')}"),('Vidjela si 888',f"to znači {O('pospremiti i primiti')}"),('Test',f"{O('5 pitanja')}: znak ili slučajnost")],
+ ['Svih 90 dana već je označeno brojevima…','Jedno pitanje i jedna radnja na dan…','3 minute na dan, ne više.'],
+ ["Nakon rituala počneš obraćati pozornost. Broj koji se ponavlja, neočekivani poziv, netko tko se ponovno pojavi. A nakon tjedan dana više se ne sjećaš što se dogodilo ni kada.","<b>Ono što ne zapišemo, zaboravimo</b>. Ovaj te dnevnik prati iz dana u dan, s rječnikom brojeva koji se ponavljaju i stankama na 7., 30., 60. i 90. dan, da vlastitim očima vidiš što se promijenilo."],
+ 'Da, želim dnevnik',
+ [('Rječnik brojeva koji se ponavljaju','11:11, 222, 777, 888 i drugi, sa značenjem i malom radnjom.'),('90 vođenih dana','Jedno pitanje i jedna radnja svaki dan.'),('Test od 5 pitanja','Da razlikuješ znak od slučajnosti.'),('4 stanke za pregled','Na 7., 30., 60. i 90. dan.')],
+ 'Dobivaš ga u PDF-u na e-mail.','Možeš reći: slučajnost.<br>A možeš i zapisati pa provjeriti.','<span class="mark">da ne zaboraviš što si vidjela</span>',"Ovo je zadnji zaslon, obećavam. Dodaje se tvojoj narudžbi bez ponovnog upisivanja kartice, uz jamstvo od 30 dana.",'Ne, hvala, zapamtit ću i sama')}
+DS={'DS1':('Čekaj. Ne dopusti da cijena odluči umjesto tebe.','21 ritual s brojevima: jedan na dan, s onim što već imaš kod kuće, svaki sa svojim vremenom, mjestom i znakom koji promatraš. Zavrti kolo, samo jednom.','Ne, hvala, nastavljam bez rituala'),
+'DS2':('Zadnja prilika, samo na ovom zaslonu.','Brojevi tvojih najbližih: listovi za izračun za 8 osoba, 9 profila i 45 kombinacija, da razumiješ što se među vama događa. Zavrti samo jednom.','Ne, hvala, dovoljni su mi moji brojevi'),
+'DS3':('Prije nego što nastaviš: još jedan okretaj.','Presijecanje obiteljske veze: stablo brojeva kroz 3 generacije, ritual s niti i gotovo završno pismo. Zavrti samo jednom.','Ne, hvala, ostavljam sve kako jest'),
+'DS4':('Zadnji okretaj, obećavam.','Dnevnik znakova: 90 vođenih dana, 3 minute na dan, s rječnikom brojeva koji se ponavljaju. Zavrti samo jednom.','Ne, hvala, zapamtit ću i sama')}
+X['hr']=dict(PROD=PROD,UP=UP,DS=DS,marca='✦ Indijska numerologija · Anaya',eye='Samo trenutak · ne zatvaraj još',h1='Ako ćeš uzeti samo još jednu stvar,<br>neka to bude <em>ova</em>.',cand="🔒 Otključava se čim ga dodaš svojoj narudžbi.",fin=('Ako uzmeš samo još jednu stvar, uzmi je ','.'),pd='P. S.',
+ legal="Cijena: {price}. Jednokratno plaćanje, tereti se ista kartica kao i za tvoju narudžbu.<br>Klikom na gumb prihvaćaš uvjete prodaje, uključujući naplatu iznosa prikazanog na ovom zaslonu za ovu dodatnu ponudu.",
+ brand='Indijska <b>numerologija</b>',steps='<span class="ok">✓ Kupnja</span><span class="now">🎁 {n} od 4</span>',etapa='Korak',spin='Zavrti kolo',ln='Jednokratno plaćanje · samo na ovom zaslonu',yes='Da, želim to',safe='🔒 Tereti se ista kartica, bez ponovnog upisivanja',de='od',res=(" % popusta",", najviša vrijednost na kolu."," Vrijedi samo na ovom zaslonu."))

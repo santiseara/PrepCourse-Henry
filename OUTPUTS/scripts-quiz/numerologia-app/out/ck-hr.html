@@ -1,0 +1,28 @@
+<div id="ra-up" style="display:none"></div>
+<style>
+#ra-up{max-width:640px;margin:0 auto;font-family:system-ui,-apple-system,Roboto,sans-serif;color:#2a1a1d}
+#ra-up .c{background:#fff;border-radius:18px;overflow:hidden;box-shadow:0 6px 24px rgba(43,15,77,.12);border:1px solid #e8d9bd}
+#ra-up img{display:block;width:100%;aspect-ratio:16/9;object-fit:cover;margin:0}
+#ra-up .in{padding:16px 18px 18px}
+#ra-up .k{font:800 11px/1 system-ui;letter-spacing:.14em;text-transform:uppercase;color:#8a5608;margin:0 0 8px}
+#ra-up h2{font:700 23px/1.15 Georgia,"Times New Roman",serif;color:#2b0f4d;margin:0 0 8px}
+#ra-up .i{font-size:15px;line-height:1.5;color:#4a3539;margin:0 0 12px}
+#ra-up ul{list-style:none;padding:0;margin:0 0 14px}
+#ra-up li{position:relative;padding:0 0 0 26px;margin:0 0 8px;font-size:14.5px;line-height:1.45}
+#ra-up li:before{content:"\2713";position:absolute;left:0;top:1px;width:18px;height:18px;border-radius:50%;background:#2c8a57;color:#fff;font-size:11px;font-weight:800;display:flex;align-items:center;justify-content:center}
+#ra-up .p{display:flex;align-items:baseline;gap:10px;flex-wrap:wrap;background:#f6ecd8;border-radius:12px;padding:11px 14px}
+#ra-up .p s{color:#a89195;font-size:15px}#ra-up .p b{font-size:24px;color:#2b0f4d}#ra-up .p small{color:#7b6569;font-size:13px;flex-basis:100%}
+@media(max-width:560px){#ra-up .c{border-radius:14px}#ra-up img{aspect-ratio:2/1}#ra-up .in{padding:12px 14px 14px}#ra-up h2{font-size:20px;margin:0 0 10px}#ra-up .i,#ra-up li:nth-child(4){display:none}#ra-up li{font-size:13.5px;margin:0 0 6px}#ra-up ul{margin:0 0 10px}#ra-up .p{padding:8px 12px}#ra-up .p b{font-size:21px}}
+</style>
+<script>
+(function(){
+var P={"a740aadf-d246-4c81-9e5f-6fd17e3e49ae": {"t": "Bilježnica moga oca: 21 ritual s brojevima", "i": "Ritual od tri noći otvara. Višegodišnja navika vraća se četvrtoga dana. Ova bilježnica nastavlja još 21 dan, s jednim kratkim ritualom na dan.", "b": ["21 ritual, jedan na dan, s onim što već imaš kod kuće", "Vrijeme i mjesto za svaki ritual", "Znak koji promatraš i mjesto za pisanje", "Tjedni ritual za nastavak nakon 21. dana"], "img": "https://cdn.impultienda.ar/ebook-images/7064cbc1-6471-4813-9d34-d756584fa36e/a740aadf-d246-4c81-9e5f-6fd17e3e49ae-mockup-gmydqy345.webp", "p": 59.9}, "53f2d0b1-48f0-4ffc-97b7-2013b73bf6d0": {"t": "Brojevi tvojih najbližih", "i": "Svoje brojeve već znaš. S ovom bilježnicom izračunaš brojeve ljudi koje voliš i vidiš što se događa među vama.", "b": ["Listovi za izračun za 8 osoba", "9 profila: kao partner, kao dijete i kao roditelj", "45 kombinacija: što funkcionira, a gdje zapinje", "10 rečenica za novi razgovor"], "img": "https://cdn.impultienda.ar/ebook-images/7064cbc1-6471-4813-9d34-d756584fa36e/53f2d0b1-48f0-4ffc-97b7-2013b73bf6d0-mockup-gmydr0sig.webp", "p": 39.9}, "ecc872d3-d2e1-4247-8561-8c0888c01b31": {"t": "Presijecanje obiteljske veze", "i": "Ima stvari koje nisi odabrala: dobila si ih kod kuće. Ovaj ti vodič pomaže pronaći broj koji se ponavlja u tvojoj obitelji i staviti točku.", "b": ["Stablo brojeva kroz 3 generacije", "9 obrazaca i što napraviti drukčije", "Ritual s niti, korak po korak", "Završno pismo i blagoslov za tvoju djecu i unuke"], "img": "https://cdn.impultienda.ar/ebook-images/7064cbc1-6471-4813-9d34-d756584fa36e/ecc872d3-d2e1-4247-8561-8c0888c01b31-mockup-gmydr0hfc.webp", "p": 20.9}, "8baa15d9-efb4-4478-a6a9-6a63f618a816": {"t": "Tvojih 90 dana: dnevnik znakova", "i": "Nakon rituala počneš obraćati pozornost. Ovaj te dnevnik prati 90 dana, da vidiš što se promijenilo.", "b": ["Rječnik brojeva koji se ponavljaju", "90 vođenih dana: jedno pitanje i jedna radnja", "Test od 5 pitanja: znak ili slučajnost", "4 stanke za pogled unatrag: 7., 30., 60. i 90. dan"], "img": "https://cdn.impultienda.ar/ebook-images/7064cbc1-6471-4813-9d34-d756584fa36e/8baa15d9-efb4-4478-a6a9-6a63f618a816-mockup-gmydr265d.webp", "p": 59.9}},K="Za nastavak nakon 3 noći",O="Jednokratno plaćanje. Stiže ti e-mailom za nekoliko minuta.",LOC="hr-HR";
+var u=P[new URLSearchParams(location.search).get('p')];if(!u)return;
+function m(n){try{return new Intl.NumberFormat(LOC,{style:'currency',currency:'USD',minimumFractionDigits:2}).format(n)}catch(e){return 'US$ '+n}}
+var s=document.createElement('style');s.textContent='img.block-image{display:none!important}';document.head.appendChild(s);
+function put(){var e=document.getElementById('ra-up');if(!e)return false;
+e.innerHTML='<div class="c"><img src="'+u.img+'" alt=""><div class="in"><p class="k">'+K+'</p><h2>'+u.t+'</h2><p class="i">'+u.i+'</p><ul>'+u.b.map(function(x){return '<li>'+x+'</li>'}).join('')+'</ul><div class="p"><b>'+m(u.p)+'</b><small>'+O+'</small></div></div></div>';
+e.style.display='block';return true}
+if(!put()){var n=0,t=setInterval(function(){if(put()||++n>50)clearInterval(t)},100)}
+})();
+</script>

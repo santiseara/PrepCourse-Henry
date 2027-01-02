@@ -8,7 +8,7 @@ function fm(t,o){return String(t).replace(/\{(\w+)\}/g,function(a,k){return o[k]
 /* ---------- cálculo: idéntico al del quiz ---------- */
 var P={"א":1,"ב":2,"ג":3,"ד":4,"ה":5,"ו":6,"ז":7,"ח":8,"ט":9,"י":1,"כ":2,"ך":2,"ל":3,"מ":4,"ם":4,"נ":5,"ן":5,"ס":6,"ע":7,"פ":8,"ף":8,"צ":9,"ץ":9,"ק":1,"ר":2,"ש":3,"ת":4};
 'ABCDEFGHIJKLMNOPQRSTUVWXYZ'.split('').forEach(function(c,i){P[c]=i%9+1});
-function limpia(s){return String(s||'').replace(/œ/g,'oe').replace(/Œ/g,'OE').replace(/æ/g,'ae').replace(/Æ/g,'AE').replace(/ß/g,'ss').replace(/ø/g,'o').replace(/Ø/g,'O').normalize('NFD').replace(/[\u0300-\u036f]/g,'')}
+function limpia(s){return String(s||'').replace(/œ/g,'oe').replace(/Œ/g,'OE').replace(/æ/g,'ae').replace(/Æ/g,'AE').replace(/ß/g,'ss').replace(/ø/g,'o').replace(/Ø/g,'O').replace(/đ/g,'d').replace(/Đ/g,'D').normalize('NFD').replace(/[\u0300-\u036f]/g,'')}
 function pal(n){return String(n||'').trim().split(/\s+/).map(function(w){return limpia(w).replace(/[^A-Za-zא-ת]/g,'').toUpperCase().split('').map(function(c){return{c:c,v:P[c]||0}})}).filter(function(w){return w.length})}
 function let_(n){return pal(n).reduce(function(a,b){return a.concat(b)},[])}
 function suma(n){return let_(n).reduce(function(a,l){return a+l.v},0)}
@@ -31,7 +31,7 @@ function yo(){return esc(lin(S.lla||pri()))}
 /* ---------- fechas ---------- */
 var H=new Date(),HOY=[H.getFullYear(),H.getMonth()+1,H.getDate()],Y=Math.max(2027,HOY[0]);
 function iso(y,m,d){return y+'-'+('0'+m).slice(-2)+'-'+('0'+d).slice(-2)}
-function fe(d,m){return fm(U.fecha,{d:D.lang=='fr'&&d==1?'1er':d,m:U.meses[m-1]})}
+function fe(d,m){return fm(U.fecha,{d:D.lang=='fr'&&d==1?'1er':d,m:(U.mesesG||U.meses)[m-1]})}
 function feI(s){var p=s.slice(0,10).split('-');return fe(+p[2],+p[1])}
 function pers(d,m,y){return red(red(S.d)+red(S.m)+ndia(d,m,y))}
 function mesD(y,m){var n=new Date(y,m,0).getDate(),o={f:[],t:{}},d,des=C.des,us={};
@@ -104,7 +104,7 @@ function ics(ev){var z=function(s){return s.replace(/[\\;,]/g,'\\$&')},t='BEGIN:
  window.__ics=t;var a=document.createElement('a');a.href=URL.createObjectURL(new Blob([t],{type:'text/calendar'}));a.download=D.id+'.ics';document.body.appendChild(a);a.click();a.remove();toast(U.tst_c)}
 function evM(m){return lisM(Y,m).map(function(x){return [iso(Y,m,x[0]).replace(/-/g,''),U.marca+': '+U.f_tip[x[1]][0],U.f_tip[x[1]][1]]})}
 /* ---------- nombre ---------- */
-function vars(){var p=S.nom.trim().split(/\s+/),f=p[0],l=p[p.length-1],o=[],seen={},I=function(w){return w.charAt(0)+'.'},ap=S.lla||f;
+function vars(){var p=S.nom.trim().replace(/\s((?:(?:van|de|der|den|ten|ter|het|'t|’t)\s)+)(?=\S+$)/i,function(_,x){return ' '+x.replace(/\s/g,'\u00a0')}).split(/ +/),f=p[0],l=p[p.length-1],o=[],seen={},I=function(w){return w.charAt(0)+'.'},ap=S.lla||f;
  [f+' '+l,ap+' '+l,I(f)+' '+l,f+' '+I(l)].concat(p.length>2?[f+' '+p[1],f+' '+I(p[1])+' '+l,I(f)+' '+I(p[1])+' '+l,p.slice(1).join(' '),f+' '+p.slice(2).join(' '),p[1]+' '+l]:[f+' '+I(f)+' '+l]).concat([f+' '+I(ap)+' '+l]).forEach(function(v){if(seen[v]||v==S.nom)return;seen[v]=1;var n=red(suma(v));o.push([v,n,rel(C.des,n)])});
  return o.sort(function(a,b){return a[2]-b[2]}).filter(function(x){return x[2]<2}).slice(0,4)}
 function nom5(){return [S.nom,S.alt[1]!=null?S.alt[1]:(S.lla||pri()),S.alt[2]||'',S.alt[3]||'',S.alt[4]||'']}

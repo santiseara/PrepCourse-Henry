@@ -5,6 +5,7 @@ L=sys.argv[1];os.chdir(os.path.dirname(os.path.abspath(__file__)));D=json.load(o
 im=Image.open(os.path.expanduser('~/Desktop/numerologia-he/.taller/orig/1797605928786_anaya-retrato-bb9ddda6.webp')).convert('RGB');im.thumbnail((300,300));b=io.BytesIO();im.save(b,'WEBP',quality=80)
 M=json.load(open('media.json')).get(L,{}) if os.path.exists('media.json') else {}
 if L=='hr': D['ui']['mesesG']='siječnja veljače ožujka travnja svibnja lipnja srpnja kolovoza rujna listopada studenoga prosinca'.split()
+if L=='pl': D['ui']['mesesG']='stycznia lutego marca kwietnia maja czerwca lipca sierpnia września października listopada grudnia'.split()
 D.update(id='ni-'+L,lang=L,loc=t['loc'] if L!='es' else 'es-AR',cur='USD',img=dict(anaya='data:image/webp;base64,'+base64.b64encode(b.getvalue()).decode()),media=M)
 for u,(i,k),p in zip(D['ups'],t['ups'],(59.9,39.9,20.9,59.9)): u.update(p=p,url=f'https://{t["tienda"]}.impultienda.ar/checkout?p={i}',img=f'https://cdn.impultienda.ar/ebook-images/{t["cdn"]}/{i}-mockup-{k}.webp')
 j=json.dumps(D,ensure_ascii=False).replace('</','<\\/');assert '{{' not in j

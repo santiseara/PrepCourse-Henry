@@ -10,8 +10,8 @@
 ## ⛔ Regla fija: idioma nuevo = app (31/12/2026)
 - Santiago: «siempre que armemos un idioma nuevo, le hacemos la app». Tienda, app conectada al principal y los pospagos adentro con su link de checkout, sin esperar que lo pida.
 
-## Numerología India: 5 apps con motor propio (31/12/2026 y 01/01/2027)
-- `numerologia-hodit-app` (he), `numerologie-indienne-app` (fr), `indisk-numerologi-app` (da), `indijska-numerologija-app` (hr), `indiase-numerologie-app` (nl). Molde para ofertas de **cálculo personal**: la app usa la misma cuenta que el quiz, así el número coincide con el que ya vio. Ver [[numerologia-india-he]].
+## Numerología India: 7 apps con motor propio (31/12/2026 al 02/01/2027)
+- `numerologia-hodit-app` (he), `numerologie-indienne-app` (fr), `indisk-numerologi-app` (da), `indijska-numerologija-app` (hr), `indiase-numerologie-app` (nl), `numerologia-indiana-app` (it), `numerologia-indyjska-app` (pl). Molde para ofertas de **cálculo personal**: la app usa la misma cuenta que el quiz, así el número coincide con el que ya vio. Ver [[numerologia-india-he]].
 - `reset-vagal-28-fr-app` (fr). Molde para **programas guiados por días**: 21 sesiones en video con voz, plan según dolencia y minutos. Ver [[reset-vagal-fr]].
 - Impul resetea las listas: poner `list-style` con `!important` o salen sin viñetas ni números.
 - Pegar la landing sin portapapeles: cargar el HTML con un input de archivo temporal en la página y copiarlo al cuadro de texto.

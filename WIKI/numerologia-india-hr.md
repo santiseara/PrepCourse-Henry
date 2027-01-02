@@ -25,7 +25,7 @@
 - Voz Despina, Gemini 3.8 Flash TTS en AI Studio web, un solo modelo.
 - HeyGen Avatar 6 Estándar 720p, 4 tramos, **157 (43 + 37 + 44 + 33) créditos**.
 - Controles: labios con 0 cuadros de desfase en los 44 planos; subtítulos a menos de 0,15 s; sin restos de los viejos.
-- El plano 142 del original dejaba un parche gris detrás del subtítulo: se reemplazó por el 68. El hebreo todavía lo tiene.
+- El plano 142 del original dejaba un parche gris detrás del subtítulo: se reemplazó por el 68. El hebreo todavía lo tiene. El 66 deja otra franja parecida y sigue en este video; en IT y PL ya se cambió por el 127.
 
 ## Aprendizajes
 - Los de [[numerologia-india-fr]] valen enteros. Nuevos de esta tanda:

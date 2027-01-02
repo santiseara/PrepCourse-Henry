@@ -1,0 +1,28 @@
+<div id="ra-up" style="display:none"></div>
+<style>
+#ra-up{max-width:640px;margin:0 auto;font-family:system-ui,-apple-system,Roboto,sans-serif;color:#2a1a1d}
+#ra-up .c{background:#fff;border-radius:18px;overflow:hidden;box-shadow:0 6px 24px rgba(43,15,77,.12);border:1px solid #e8d9bd}
+#ra-up img{display:block;width:100%;aspect-ratio:16/9;object-fit:cover;margin:0}
+#ra-up .in{padding:16px 18px 18px}
+#ra-up .k{font:800 11px/1 system-ui;letter-spacing:.14em;text-transform:uppercase;color:#8a5608;margin:0 0 8px}
+#ra-up h2{font:700 23px/1.15 Georgia,"Times New Roman",serif;color:#2b0f4d;margin:0 0 8px}
+#ra-up .i{font-size:15px;line-height:1.5;color:#4a3539;margin:0 0 12px}
+#ra-up ul{list-style:none;padding:0;margin:0 0 14px}
+#ra-up li{position:relative;padding:0 0 0 26px;margin:0 0 8px;font-size:14.5px;line-height:1.45}
+#ra-up li:before{content:"\2713";position:absolute;left:0;top:1px;width:18px;height:18px;border-radius:50%;background:#2c8a57;color:#fff;font-size:11px;font-weight:800;display:flex;align-items:center;justify-content:center}
+#ra-up .p{display:flex;align-items:baseline;gap:10px;flex-wrap:wrap;background:#f6ecd8;border-radius:12px;padding:11px 14px}
+#ra-up .p s{color:#a89195;font-size:15px}#ra-up .p b{font-size:24px;color:#2b0f4d}#ra-up .p small{color:#7b6569;font-size:13px;flex-basis:100%}
+@media(max-width:560px){#ra-up .c{border-radius:14px}#ra-up img{aspect-ratio:2/1}#ra-up .in{padding:12px 14px 14px}#ra-up h2{font-size:20px;margin:0 0 10px}#ra-up .i,#ra-up li:nth-child(4){display:none}#ra-up li{font-size:13.5px;margin:0 0 6px}#ra-up ul{margin:0 0 10px}#ra-up .p{padding:8px 12px}#ra-up .p b{font-size:21px}}
+</style>
+<script>
+(function(){
+var P={"41c9bbde-7082-4968-ad5d-2cbe18e87bc1": {"t": "Il quaderno di mio padre: 21 rituali dei numeri", "i": "Il rituale delle tre notti apre. Ma un’abitudine di anni torna il quarto giorno. Questo quaderno continua per altri 21 giorni, con un breve rituale al giorno.", "b": ["21 rituali, uno al giorno, con quello che hai già in casa", "L’ora e il luogo di ognuno", "Il segno da osservare e uno spazio per scrivere", "Il rituale settimanale per continuare dopo il giorno 21"], "img": "https://cdn.impultienda.ar/ebook-images/5d8c6774-a8b5-41ca-8191-363cb1919744/41c9bbde-7082-4968-ad5d-2cbe18e87bc1-mockup-gmyelh4nv.webp", "p": 59.9}, "26f00f98-dcfa-434a-bb9d-efc7ff434e82": {"t": "I numeri delle persone care", "i": "I tuoi numeri li conosci già. Con questo quaderno calcoli quelli delle persone a cui vuoi bene e vedi che cosa succede tra voi.", "b": ["Schede di calcolo per 8 persone", "9 profili: in coppia, come figlio e come genitore", "45 combinazioni: che cosa funziona e dove ci si blocca", "10 frasi per tornare a parlarsi"], "img": "https://cdn.impultienda.ar/ebook-images/5d8c6774-a8b5-41ca-8191-363cb1919744/26f00f98-dcfa-434a-bb9d-efc7ff434e82-mockup-gmyeli1ou.webp", "p": 39.9}, "b18f0dcd-4f12-40d8-bc14-801958a7672e": {"t": "Taglia il legame familiare", "i": "Ci sono cose che non hai scelto: le hai ricevute in casa. Questa guida ti aiuta a trovare il numero che si ripete nella tua famiglia e a mettergli fine.", "b": ["L’albero dei numeri di 3 generazioni", "I 9 schemi e che cosa fare di diverso", "Il rituale del filo, passo dopo passo", "La lettera di chiusura e la benedizione per i tuoi figli e nipoti"], "img": "https://cdn.impultienda.ar/ebook-images/5d8c6774-a8b5-41ca-8191-363cb1919744/b18f0dcd-4f12-40d8-bc14-801958a7672e-mockup-gmyeljgup.webp", "p": 20.9}, "afdf6b0d-cf6e-46c7-8b87-906447ca5cfb": {"t": "I tuoi 90 giorni: il diario dei segni", "i": "Dopo il rituale cominci a fare attenzione. Questo diario ti accompagna per 90 giorni, così vedi che cosa è cambiato.", "b": ["Il dizionario dei numeri che si ripetono", "90 giorni guidati: una domanda e un’azione", "Il test delle 5 domande: segno o coincidenza", "4 pause per guardare indietro: giorni 7, 30, 60 e 90"], "img": "https://cdn.impultienda.ar/ebook-images/5d8c6774-a8b5-41ca-8191-363cb1919744/afdf6b0d-cf6e-46c7-8b87-906447ca5cfb-mockup-gmyeljfd3.webp", "p": 59.9}},K="Per continuare dopo le 3 notti",O="Un solo pagamento. Ti arriva via email in pochi minuti.",LOC="it-IT";
+var u=P[new URLSearchParams(location.search).get('p')];if(!u)return;
+function m(n){try{return new Intl.NumberFormat(LOC,{style:'currency',currency:'USD',minimumFractionDigits:2}).format(n)}catch(e){return 'US$ '+n}}
+var s=document.createElement('style');s.textContent='img.block-image{display:none!important}';document.head.appendChild(s);
+function put(){var e=document.getElementById('ra-up');if(!e)return false;
+e.innerHTML='<div class="c"><img src="'+u.img+'" alt=""><div class="in"><p class="k">'+K+'</p><h2>'+u.t+'</h2><p class="i">'+u.i+'</p><ul>'+u.b.map(function(x){return '<li>'+x+'</li>'}).join('')+'</ul><div class="p"><b>'+m(u.p)+'</b><small>'+O+'</small></div></div></div>';
+e.style.display='block';return true}
+if(!put()){var n=0,t=setInterval(function(){if(put()||++n>50)clearInterval(t)},100)}
+})();
+</script>

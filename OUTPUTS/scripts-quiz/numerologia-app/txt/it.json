@@ -1,0 +1,1048 @@
+{
+ "ui": {
+  "marca": "Numerologia indiana",
+  "prod": "L’Antico Rituale della Numerologia Indiana",
+  "guia": "con Anaya Sharma",
+  "dir": "ltr",
+  "meses": [
+   "gennaio",
+   "febbraio",
+   "marzo",
+   "aprile",
+   "maggio",
+   "giugno",
+   "luglio",
+   "agosto",
+   "settembre",
+   "ottobre",
+   "novembre",
+   "dicembre"
+  ],
+  "dsem": "LMMGVSD",
+  "lun1": 1,
+  "fecha": "{d} {m}",
+  "veces": [
+   "nessuna volta",
+   "una volta",
+   "{n} volte"
+  ],
+  "b_k": "Il tuo rituale personale",
+  "b_h": "Ciao. Sono Anaya.",
+  "b_p": "Per preparare la tua lettura mi servono gli stessi dati del test: il tuo nome completo e la tua data di nascita.",
+  "b_nom": "Il tuo nome completo",
+  "b_nomh": "Come nel test, con tutti i tuoi cognomi.",
+  "b_ph": "Nome e cognome",
+  "b_lla": "Come ti chiamano?",
+  "b_llah": "Il nome che usi tutti i giorni o il tuo soprannome. Se lasci vuoto, uso il tuo primo nome.",
+  "b_fec": "La tua data di nascita",
+  "dia": "Giorno",
+  "mes": "Mese",
+  "ano": "Anno",
+  "b_go": "Prepara la mia lettura",
+  "e_nom": "Scrivi il tuo nome e almeno un cognome.",
+  "e_fec": "Scegli la tua data di nascita completa.",
+  "e_fec2": "Questa data non esiste. Controlla il giorno.",
+  "e_alf": "Scrivi il tuo nome con le lettere del nostro alfabeto, come nel test.",
+  "b_priv": "I tuoi dati restano su questo telefono. Non vengono inviati a nessuno.",
+  "c_h": "Sto preparando la tua lettura…",
+  "c1": "Leggo la tua data",
+  "c2": "Sommo le lettere del tuo nome",
+  "c3": "Cerco i tuoi tre nodi",
+  "c4": "Calcolo il tuo numero maestro",
+  "n_in": "Home",
+  "n_le": "Lettura",
+  "n_ri": "Rituale",
+  "n_fe": "Date",
+  "n_ma": "Altro",
+  "volver": "Indietro",
+  "cerrar": "Chiudi",
+  "letra": "Ingrandisci il testo",
+  "hola": "Ciao, {n}",
+  "i_k": "Il tuo numero maestro",
+  "i_b": "Leggi il mio numero",
+  "i_tres": "I tre numeri che ti bloccano",
+  "i_tresp": "Toccali uno per uno per vedere quanto pesano nel tuo nome.",
+  "i_sig": "Il tuo prossimo passo",
+  "i_hoy": "La tua giornata di oggi",
+  "i_hoyf": "Oggi per te è un giorno forte",
+  "i_preg": "La domanda di oggi:",
+  "i_prox": "Il tuo prossimo giorno forte: {f}",
+  "i_reg": "I tuoi regali",
+  "g1": "La revisione del tuo nome",
+  "g1s": "Il tuo nome, il tuo soprannome e la tua firma",
+  "g2": "Le Date Segrete del Denaro 2027",
+  "g2s": "I tuoi giorni, mese per mese",
+  "g3": "Le schede di calcolo da stampare",
+  "g3s": "Con i tuoi calcoli già fatti",
+  "s_lec": "Leggi la tua lettura completa",
+  "s_lecs": "Dieci minuti. Comincia dal tuo destino.",
+  "s_n": "{t}: {s}",
+  "s_ns": "Stasera, dieci minuti prima di dormire.",
+  "s_esp": "Torna stasera",
+  "s_esps": "La prossima notte del rituale è oggi, prima di dormire.",
+  "s_cua": "La quarta mattina",
+  "s_cuas": "Che cosa fare con il foglio.",
+  "s_d": "Giorno {n} di 7: {t}",
+  "s_ds": "Una frase e una piccola azione.",
+  "s_fin": "Hai concluso il tuo rituale",
+  "s_fins": "Rileggi le tue note e scegli il tuo prossimo giorno forte.",
+  "l_h": "La tua lettura",
+  "l_sub": "Calcolata con il tuo nome e la tua data di nascita.",
+  "l_leido": "Parti lette: {a} su {b}",
+  "l_pdf": "Salva la mia lettura in PDF",
+  "l_leer": "Segna come letta",
+  "l_ok": "Letta",
+  "sig": "Avanti",
+  "t_des": "Il tuo numero del destino",
+  "t_dess": "Che cosa dice di te la tua data",
+  "t_dia": "Il giorno e il pianeta",
+  "t_dias": "Che cosa c’era in cielo quando sei nata",
+  "t_nom": "Il tuo numero del nome",
+  "t_noms": "Come ti vedono gli altri",
+  "t_rel": "La tua data e il tuo nome",
+  "t_rels": "Quello di cui hai bisogno e quello che mostrano le tue lettere",
+  "t_blo": "I tuoi tre nodi",
+  "t_blos": "Quale pesa di più e dove agisce",
+  "t_fal": "I numeri che mancano",
+  "t_fals": "Quello che il tuo nome non ha e che si impara",
+  "t_mae": "Il tuo numero maestro",
+  "t_maes": "La chiave dei tre nodi",
+  "t_ano": "Il tuo anno personale",
+  "t_anos": "Che cosa ti chiede quest’anno",
+  "cuenta": "Il calcolo",
+  "r_dia": "Giorno",
+  "r_mes": "Mese",
+  "r_ano": "Anno",
+  "r_tot": "Totale",
+  "ult": "ultima cifra: {n}",
+  "planeta": "Pianeta: {p}",
+  "h_fue": "I tuoi punti di forza",
+  "h_som": "Che cosa ti frena",
+  "h_din": "Con il denaro",
+  "h_amo": "In amore e in famiglia",
+  "h_tra": "Sul lavoro",
+  "h_des": "Il tuo riposo",
+  "h_con": "Il tuo primo passo",
+  "h_fra": "La tua frase",
+  "d_num": "Il tuo numero di nascita è {n}",
+  "d_num2": "Si ricava solo dal giorno: {d}.",
+  "d_sem": "Sei nata di {d}",
+  "nm_full": "La somma del tuo nome completo è {s} e dà {n}",
+  "nm_lla": "Quando ti chiamano «{x}», risuona il numero {n}",
+  "nm_ini": "La porta del tuo nome",
+  "nm_init": "La tua prima lettera è {l}, con valore {n}: prima ancora che tu parli, il tuo nome dice già «{c}».",
+  "bl_h": "Oggi quello che ti pesa di più è il numero {n}",
+  "bl_p": "Lo misuro con le lettere del tuo nome, il tuo numero del destino e il tuo giorno di nascita.",
+  "bl_1": "Pesa di più",
+  "bl_2": "Pesa abbastanza",
+  "bl_3": "Pesa di meno",
+  "bl_des": "In più coincide con il tuo numero del destino: per questo si fa sentire nelle grandi decisioni.",
+  "bl_dia": "In più coincide con il tuo numero di nascita: per questo compare nel tuo modo di reagire.",
+  "bl_vida": "Come si mostra ogni giorno",
+  "bl_preg": "Domande per te",
+  "bl_ejer": "Un breve esercizio",
+  "bl_nota": "Le tue risposte",
+  "fa_no": "Il tuo nome contiene tutti e nove i numeri. Non te ne manca nessuno: il tuo compito è usarli in equilibrio.",
+  "fa_si": "Numeri assenti nel tuo nome: {l}. Non è un difetto. È quello che si impara con la pratica.",
+  "fa_mas": "Il numero che torna più spesso: {n}, {c}. È la risorsa che hai più a portata di mano, e anche il tuo eccesso.",
+  "fa_tab": "Le tue lettere, contate",
+  "ma_calc": "Il calcolo del numero maestro",
+  "ma_l1": "Somma del tuo nome × 2",
+  "ma_l2": "Giorno di nascita × 3",
+  "ma_l3": "Anno di nascita",
+  "ma_abre": "Che cosa apre",
+  "ma_hoja": "Come scriverlo sul foglio",
+  "ma_pedir": "Per che cosa usarlo",
+  "ma_dia": "Nella tua vita di ogni giorno",
+  "ma_rit": "Vai al rituale delle 3 notti",
+  "an_h": "Nel {y} sei in un anno {n}",
+  "r_h": "Il rituale delle 3 notti",
+  "r_sub": "Dieci minuti a notte. Tre notti di fila.",
+  "r_vid": "Anaya te lo spiega",
+  "r_nec": "Che cosa ti serve",
+  "r_necl": [
+   "Un foglio bianco, possibilmente senza righe",
+   "Una penna che ti piace",
+   "Dieci minuti senza interruzioni",
+   "Il tuo numero maestro: {m}"
+  ],
+  "r_hoja": "Ecco come sarà il tuo foglio",
+  "r_hojap": "Solo il numero, grande e al centro.",
+  "r_dob": [
+   "Prima piega: l’8",
+   "Seconda piega: il 5",
+   "Terza piega: l’1"
+  ],
+  "r_man": "Il mantra",
+  "r_mant": "Om Gam Ganapataye Namaha",
+  "r_manp": "Om · Gam · Gana-pa-ta-ye · Na-ma-ha",
+  "r_manq": "È sanscrito. Saluta Ganesha, colui che in India apre le strade. Significa più o meno: «Mi inchino davanti a chi toglie gli ostacoli».",
+  "r_manc": "Ascolta il mantra",
+  "r_manl": "A ogni «Om» lascia uscire l’aria. Dillo piano, senza cantare.",
+  "r_res": "Respira con Anaya",
+  "r_ins": "Inspira",
+  "r_exh": "Espira",
+  "r_listo": "Bene. Adesso scrivi.",
+  "r_cta": "Notte conclusa",
+  "r_ctad": "Giorno concluso",
+  "r_ctam": "L’ho fatto",
+  "r_hecha": "Fatto: {f}",
+  "r_des": "Annulla",
+  "r_nota": "Scrivi qui",
+  "r_temprano": "Hai concluso la notte precedente da poco. L’ideale è una notte al giorno: torna domani, prima di dormire. Se hai già dormito, continua.",
+  "r_igual": "Continua lo stesso",
+  "r_7": "I 7 giorni dopo",
+  "r_7p": "Una frase e un’azione al giorno. Cinque minuti.",
+  "r_fr": "La frase",
+  "r_ac": "L’azione",
+  "r_nd": "Che cosa ho notato oggi?",
+  "r_ics": "Aggiungi le 3 notti al mio calendario",
+  "r_icsn": "Da stasera, alle 22:00.",
+  "r_rep": "Ricomincia il rituale",
+  "r_repq": "I segni di spunta del rituale verranno cancellati. Le tue note restano. Continuiamo?",
+  "si": "Sì",
+  "no": "No",
+  "f_h": "Le tue date del {y}",
+  "f_sub": "Calcolate con il tuo numero del destino ({n}) e la tua data di nascita.",
+  "f_cu": "I tuoi giorni forti hanno lo stesso numero del tuo destino. In più, ogni mese ti segno una data per ogni cosa importante.",
+  "f_tip": [
+   [
+    "Giorno forte",
+    "Per quello che hai già deciso di fare."
+   ],
+   [
+    "Denaro",
+    "Farti pagare, trattare, mettere in ordine i conti."
+   ],
+   [
+    "Nuovo inizio",
+    "Cominciare qualcosa di nuovo."
+   ],
+   [
+    "Conquista",
+    "Chiedere, presentarti, convincere."
+   ],
+   [
+    "Riconciliazione",
+    "Parlare con chi ti sta a cuore."
+   ]
+  ],
+  "f_mes": "Questo mese",
+  "f_vis": "La sera prima",
+  "f_visl": [
+   "Scrivi un’azione per domani. Una sola.",
+   "Prepara i documenti e gli importi che ti serviranno.",
+   "Annota la domanda a cui vuoi una risposta."
+  ],
+  "f_dia": "Il giorno stesso",
+  "f_dial": [
+   "Un respiro profondo prima di cominciare.",
+   "Controlla ancora una volta l’importo, la data e le condizioni.",
+   "Fallo, e scrivi due righe su com’è andata."
+  ],
+  "f_ojo": "Se qualcuno ti mette fretta per firmare subito, fermati. Anche in un giorno forte si legge prima di firmare.",
+  "f_ics": "Aggiungi le mie date al calendario",
+  "f_icsm": "Aggiungi solo questo mese",
+  "f_nota": "Che cosa voglio fare questo mese",
+  "f_ant": "Mese precedente",
+  "f_sigm": "Mese successivo",
+  "f_acc": "Che cosa fare nel tuo giorno forte",
+  "no_h": "La revisione del tuo nome",
+  "no_sub": "Scrivi ogni forma in cui compare il tuo nome e guarda quale numero risuona.",
+  "no_tab": "I tuoi nomi",
+  "no_l": [
+   "Sulla tua carta d’identità",
+   "Come ti chiamano",
+   "Come firmi",
+   "Con il tuo cognome da nubile",
+   "Un’altra forma (social, lavoro)"
+  ],
+  "no_ph": "Scrivilo qui",
+  "no_vac": "Da completare",
+  "no_rel": [
+   "Ha lo stesso numero del tuo destino. È la forma che ti sostiene di più.",
+   "È della stessa famiglia del tuo destino. Ti accompagna bene.",
+   "È di un’altra famiglia rispetto al tuo destino. Va bene, ma ti chiede più sforzo."
+  ],
+  "no_rec": "Il mio consiglio",
+  "no_r1": "La tua forma più forte è «{x}». Usala per firmare, per presentarti e per chiedere.",
+  "no_r2": "Nessuna delle tue forme coincide del tutto con il tuo destino, ed è il caso più comune. Non serve cambiare nome. Prova queste varianti per firmare:",
+  "no_r3": "Non serve cambiare niente in modo ufficiale. Basta come firmi e come ti presenti.",
+  "no_var": "Varianti del tuo nome che accompagnano il tuo destino",
+  "no_fir": "Controlla la tua firma",
+  "no_firp": "Fai la tua firma su un foglio e rispondi guardandola.",
+  "no_ok": "Da correggere: {n}",
+  "no_bien": "La tua firma va molto bene. Falla sempre uguale.",
+  "no_7": "7 giorni per dare forza al tuo nome",
+  "hj_h": "Le tue schede di calcolo",
+  "hj_sub": "Tutti i tuoi calcoli, lettera per lettera. Puoi stamparli o copiarli a mano.",
+  "hj_imp": "Stampa le mie schede",
+  "hj_blk": "Schede per le 3 notti",
+  "hj_let": "Lettera",
+  "hj_val": "Valore",
+  "hj_tab": "La tabella delle lettere",
+  "hj_7": "Scheda di controllo dei 7 giorni",
+  "hj_not": "Che cosa ho notato",
+  "hj_acc": "Una piccola azione",
+  "m_h": "Altro",
+  "m_dat": "I miei dati",
+  "m_dats": "Nome e data",
+  "m_ay": "Aiuto e domande",
+  "m_ays": "Dubbi sul rituale e sull’app",
+  "m_not": "Le mie note",
+  "m_nots": "Tutto quello che hai scritto",
+  "m_tie": "Per continuare",
+  "m_ties": "I quattro extra",
+  "m_pdf": "La mia lettura in PDF",
+  "m_pdfs": "Da salvare o da stampare",
+  "m_let": "Dimensione del testo",
+  "m_nov": "Non hai ancora scritto niente. Le tue note del rituale compariranno qui.",
+  "buscar": "Cerca una domanda",
+  "nada": "Non ho trovato questa domanda. Rispondi all’email del tuo acquisto e ti aiutiamo.",
+  "dat_g": "Salva le modifiche",
+  "dat_a": "Se cambi il nome o la data, tutti i tuoi numeri vengono ricalcolati. Le tue note restano.",
+  "legal": "Contenuto per la crescita personale e l’intrattenimento. Non sostituisce il parere di un medico, di un avvocato o di un consulente finanziario.",
+  "u_k": "Per continuare dopo le 3 notti",
+  "u_h": "Completa il tuo rituale",
+  "u_p": "Si aggiungono al tuo acquisto e ti arrivano via email.",
+  "u_mas": "Scopri di più",
+  "u_c": "Aggiungi al mio rituale",
+  "u_uno": "Un solo pagamento. Ti arriva via email in pochi minuti.",
+  "u_gar": "Con 30 giorni di garanzia.",
+  "u_ya": "Ce l’ho già",
+  "u_tengo": "Ce l’hai già. È nell’email del tuo acquisto.",
+  "u_desh": "Non ce l’ho ancora",
+  "u_no": "Non adesso",
+  "u_lib": "I tuoi extra",
+  "uc_nom": "E i numeri della tua famiglia?",
+  "uc_blo": "Questo nodo si ripete nella tua famiglia?",
+  "uc_rit": "E domani mattina?",
+  "uc_7": "Hai cominciato a vedere numeri che si ripetono?",
+  "tst_g": "Salvato",
+  "tst_c": "Le tue date sono pronte per il calendario",
+  "tst_p": "Se la stampa non si apre, apri l’app in Safari o Chrome.",
+  "tst_s": "Questo browser non salva i tuoi progressi. Apri l’app in Safari o Chrome, senza navigazione privata."
+ },
+ "num": {
+  "1": {
+   "ti": "Quella che apre la strada",
+   "pl": "il Sole",
+   "cu": "iniziare",
+   "lead": "Sei venuta al mondo per dare inizio alle cose. Dove gli altri aspettano il permesso, tu hai già fatto il primo passo. L’1 è il numero del Sole: illumina, decide, va avanti. Per questo fai tanta fatica a chiedere aiuto, e per questo la gente ti cerca quando c’è un problema da risolvere.",
+   "fue": [
+    "Decidi in fretta quando una cosa ti sta a cuore",
+    "Non ti servono gli applausi per partire",
+    "Quando cadi, ti rialzi da sola"
+   ],
+   "som": [
+    "Ti carichi di tutto pur di non chiedere una mano",
+    "Ti innervosisce quello che va piano",
+    "Cominci tre cose e ne finisci una"
+   ],
+   "din": "Il denaro arriva quando mostri quello che sai fare. Se ne va quando paghi per evitare una discussione, o quando cominci una cosa nuova senza aver chiuso quella prima. La tua regola: un progetto alla volta, e un prezzo detto ad alta voce.",
+   "amo": "Tu ami con i fatti. Chi ti sta accanto a volte ha bisogno di parole. Di’ quello che senti prima di risolvere quello che manca. In famiglia sei già tu a sostenere tutti: lascia che qualcuno sostenga te.",
+   "tra": "Dai il meglio quando hai qualcosa di tuo da seguire, anche piccolo. Un capo sempre addosso ti spegne. Cerca la parte del lavoro in cui nessuno ti detta ogni passo.",
+   "des": "Il tuo riposo comincia quando lasci il controllo. Dieci minuti al giorno in cui non decidi niente, nemmeno che cosa si mangia a cena.",
+   "con": "Questa settimana chiedi aiuto per una cosa sola. Una. E non correggere il modo in cui la fanno.",
+   "fra": "Faccio il primo passo e mi lascio accompagnare.",
+   "nom": "Il tuo nome completo suona come un inizio. Gli altri ti vedono forte, anche nei giorni in cui non lo sei.",
+   "lla": "Quando ti chiamano, il tuo nome apre: suona deciso e diretto. Aiuta a chiedere, a presentarti e a mettere un limite.",
+   "dia": "Il giorno in cui sei nata ti ha dato slancio. Prima reagisci e poi pensi: conta fino a dieci prima di rispondere a un messaggio che ti infastidisce.",
+   "fal": "Nel tuo nome manca l’1. Fai fatica a dire «io voglio» senza dare spiegazioni. Esercizio: una volta al giorno di’ quello che vuoi con una frase breve, senza il perché.",
+   "anio": "Anno di inizio. Quello che semini nel 2027 segna i nove anni che seguono. Scegli una cosa sola e cominciala prima di marzo.",
+   "acc": [
+    "Inizia",
+    "Un giorno per cominciare una cosa sola: aprire una pratica, mandare il primo messaggio, presentare una domanda. Scegli un solo compito e porta a termine il primo passo.",
+    "Che cosa sto rimandando da più di un mese?"
+   ]
+  },
+  "2": {
+   "ti": "Quella che unisce",
+   "pl": "la Luna",
+   "cu": "unire",
+   "lead": "Senti che cosa succede in una stanza prima che qualcuno parli. Il 2 è il numero della Luna: percepisce, accompagna, riavvicina quello che è separato. La tua sensibilità non è una debolezza. È il tuo modo di sapere.",
+   "fue": [
+    "Ascolti davvero",
+    "Sai calmare un litigio",
+    "Ricordi quello che conta per gli altri"
+   ],
+   "som": [
+    "Taci per evitare problemi",
+    "Ti ferisce un tono di voce",
+    "Decidi in base a quello che gli altri si aspettano da te"
+   ],
+   "din": "Il denaro ti arriva attraverso altre persone: una segnalazione, un accordo, qualcuno che si ricorda di te. Se ne va in prestiti che non osi chiedere indietro. La tua regola: prima di prestare, chiediti se potresti regalarlo.",
+   "amo": "Dai molto e aspetti che l’altra persona se ne accorga. A volte non se ne accorge, e non è cattiveria. Chiedi con le parole. I legami ti fanno bene quando ognuno fa la sua parte.",
+   "tra": "Lavori meglio in due. Hai bisogno di un posto dove ci si parla bene. In un ambiente teso rendi la metà.",
+   "des": "Il tuo corpo ti avvisa prima della testa. Se ti sei chiusa di colpo, quel giorno non discutere: dormi, e parlane domani.",
+   "con": "Pensa a una cosa che questo mese hai tenuto per te. Dilla questa settimana, con calma e in due frasi.",
+   "fra": "Ascolto gli altri senza smettere di ascoltare me stessa.",
+   "nom": "Il tuo nome completo suona dolce e ispira fiducia. La gente ti racconta cose che non racconta a nessun altro.",
+   "lla": "Quando ti chiamano, il tuo nome avvicina. È adatto per fare pace e per trovare un accordo; per mettere dei limiti devi parlare con più fermezza di quanto ti venga naturale.",
+   "dia": "Il giorno in cui sei nata ti ha dato un intuito fine. La tua prima impressione spesso è giusta. Annotala prima che ti convincano del contrario.",
+   "fal": "Nel tuo nome manca il 2. Fai fatica a chiedere compagnia e a rispettare i tempi degli altri. Esercizio: lascia che l’altra persona finisca di parlare e conta fino a tre prima di rispondere.",
+   "anio": "Anno di legami e di pazienza. Quello che hai seminato cresce in silenzio. È un buon anno per gli accordi, per avvicinarti a qualcuno e per non avere fretta.",
+   "acc": [
+    "Condividi",
+    "Un giorno per parlare con calma: chiarire le aspettative, chiedere aiuto, risolvere un malinteso con qualcuno con cui dividi le spese.",
+    "Con chi devo parlare prima di decidere?"
+   ]
+  },
+  "3": {
+   "ti": "Quella che parla e porta allegria",
+   "pl": "Giove",
+   "cu": "parlare",
+   "lead": "Dove ci sei tu, la conversazione cambia. Il 3 è il numero di Giove, il maestro: insegna, racconta, trasmette entusiasmo. Hai un dono con le parole, e quando lo tieni per te diventa tristezza.",
+   "fue": [
+    "Spieghi in modo semplice le cose difficili",
+    "Strappi un sorriso a chiunque",
+    "Hai idee da vendere"
+   ],
+   "som": [
+    "Fai battute quando qualcosa ti fa male",
+    "Ti disperdi",
+    "Prometti più di quello che puoi"
+   ],
+   "din": "Il denaro arriva quando parli: proponi, chiedi, mostri. Se ne va nei piccoli sfizi che consolano una brutta giornata. La tua regola: annota ogni spesa sotto i dieci euro, sono quelle che non vedi.",
+   "amo": "Fai innamorare con le parole. E con le parole ferisci, quando la stanchezza si fa sentire. Una domanda sincera vale più di un buon consiglio.",
+   "tra": "Hai bisogno del contatto con la gente. Accogliere, insegnare, vendere, organizzare. Chiusa in mezzo alle carte ti spegni.",
+   "des": "Ti riposi creando qualcosa con le mani, o cantando mentre cucini. Lo schermo non ti riposa, ti distrae.",
+   "con": "Scegli una delle idee che ti girano in testa e raccontala oggi a una persona che può aiutarti.",
+   "fra": "Dico quello che sento e mantengo quello che dico.",
+   "nom": "Il tuo nome completo suona allegro. Si ricorda di te anche chi ti ha vista una volta sola.",
+   "lla": "Quando ti chiamano, il tuo nome invita a chiacchierare. Usalo per intero quando vuoi che ti prendano sul serio.",
+   "dia": "Il giorno in cui sei nata ti ha dato facilità nell’esprimerti. Scrivere ti aiuta a fare ordine: una pagina a settimana, senza rileggere.",
+   "fal": "Nel tuo nome manca il 3. Tieni per te quello che pensi finché non esplode. Esercizio: racconta a qualcuno una cosa bella della tua giornata, ogni giorno.",
+   "anio": "Anno per farti vedere. Parla, proponi, riprendi i contatti. Quello che si dice quest’anno trova chi lo ascolta.",
+   "acc": [
+    "Parla",
+    "Un giorno per le parole: telefonare, spiegare, presentare un’idea, chiedere un preventivo. Prepara prima la frase con cui cominciare.",
+    "Che cosa voglio chiedere, in una frase?"
+   ]
+  },
+  "4": {
+   "ti": "Quella che costruisce",
+   "pl": "Rahu",
+   "cu": "mettere ordine",
+   "lead": "Fai funzionare le cose. Il 4 è il numero di Rahu, colui che cerca quello che manca: per questo vedi subito che cosa è fuori posto. Costruisci piano, e quello che costruisci dura. Nessuno si accorge di quanto reggi, finché un giorno non ci sei.",
+   "fue": [
+    "Fai quello che dici",
+    "Trovi una soluzione con poco",
+    "Resti costante quando gli altri mollano"
+   ],
+   "som": [
+    "Fai fatica a cambiare programma",
+    "Lavori anche quando nessuno te lo chiede",
+    "Vedi per prima cosa quello che può andare storto"
+   ],
+   "din": "Il denaro arriva poco a poco, e resta quando c’è ordine. Se ne va in riparazioni urgenti che si potevano prevedere. La tua regola: una busta, o un conto a parte, solo per gli imprevisti.",
+   "amo": "Dimostri amore facendo: cucini, ripari, accompagni. Spiega che quello è affetto, perché non tutti lo capiscono. E lascia un po’ di tempo senza niente da fare, solo per stare insieme.",
+   "tra": "Sei la persona che le aziende non vogliono perdere, e a cui si dimenticano di dare l’aumento. Raccogli le prove di quello che fai e chiedi un incontro.",
+   "des": "Hai bisogno di orari. Andare a letto sempre alla stessa ora ti fa più bene di un intero fine settimana di riposo.",
+   "con": "Oggi porta fuori di casa una cosa rotta che conservi «per ogni evenienza».",
+   "fra": "Costruisco con calma. Non tutto dipende da me.",
+   "nom": "Il tuo nome completo suona solido. Ti affidano chiavi, soldi e segreti.",
+   "lla": "Quando ti chiamano, il tuo nome suona serio e affidabile. Se vuoi sembrare più vicina, usa il tuo soprannome con le persone di fiducia.",
+   "dia": "Il giorno in cui sei nata ti ha dato resistenza. Attenzione: resistere non è sempre la risposta. Chiediti se serve ancora.",
+   "fal": "Nel tuo nome manca il 4. Le carte e le scadenze ti sfuggono. Esercizio: dieci minuti fissi a settimana per i conti e le pratiche, sempre lo stesso giorno.",
+   "anio": "Anno di fondamenta. Lavoro, ordine e documenti in regola. Non è un anno appariscente, ma è quello che regge tutto ciò che viene dopo.",
+   "acc": [
+    "Metti in ordine",
+    "Un giorno per le carte: controllare gli addebiti sul conto, sistemare i documenti, disdire quello che non usi più. Bastano venti minuti.",
+    "Quale addebito non riconosco?"
+   ]
+  },
+  "5": {
+   "ti": "Quella che si muove",
+   "pl": "Mercurio",
+   "cu": "cambiare",
+   "lead": "Ti annoia quello che non cambia. Il 5 è il numero di Mercurio: il messaggero, quello che viaggia, confronta e impara in fretta. Hai vissuto più vite in una sola. La tua libertà non si negozia, e quando ti rinchiudono, qualcosa in te cerca la porta.",
+   "fue": [
+    "Ti adatti a qualsiasi posto",
+    "Impari in pochi giorni quello che ad altri richiede mesi",
+    "Trovi l’uscita quando tutto è chiuso"
+   ],
+   "som": [
+    "Lasci le cose a metà",
+    "Ti pesa la routine",
+    "Decidi d’impulso e spieghi dopo"
+   ],
+   "din": "Il denaro entra da più parti ed esce da ancora più parti. Il 5 è movimento, e senza argini straripa. La tua regola: lascia passare una notte prima di ogni acquisto che non era nella lista.",
+   "amo": "Hai bisogno d’aria dentro l’amore. Dillo così, con queste parole, prima che l’altra persona lo prenda per distacco. E proponi tu i programmi nuovi.",
+   "tra": "Cerca la varietà: gente diversa, compiti diversi. Un lavoro uguale tutti i giorni ti stanca, anche se è facile.",
+   "des": "La tua testa non si ferma mai. Camminare senza telefono per quindici minuti ti rimette in ordine più che sforzarti di non pensare.",
+   "con": "Scegli una cosa che hai lasciato a metà. Finiscila o dille addio, ma decidilo questa settimana.",
+   "fra": "Cambio quello che voglio cambiare e ho cura di quello che voglio conservare.",
+   "nom": "Il tuo nome completo suona agile. Ti immaginano indaffarata e con una vita piena, anche se oggi è tutto fermo.",
+   "lla": "Quando ti chiamano, il tuo nome suona leggero e curioso. È adatto per conoscere gente e per vendere un’idea.",
+   "dia": "Il giorno in cui sei nata ti ha dato curiosità. Usala con una direzione: un argomento al mese, e fino in fondo.",
+   "fal": "Nel tuo nome manca il 5. Il cambiamento ti spaventa più di quanto ammetti. Esercizio: una volta a settimana fai una cosa conosciuta in un modo nuovo.",
+   "anio": "Anno di cambiamenti. Possono muoversi la casa, il lavoro o le persone. Lascia un margine nel calendario, e anche nel portafoglio.",
+   "acc": [
+    "Muoviti",
+    "Un giorno per esplorare le possibilità: confrontare i prezzi, chiedere che cosa si può cambiare, aprire una porta senza impegno.",
+    "Quale possibilità non ho ancora guardato?"
+   ]
+  },
+  "6": {
+   "ti": "Quella che si prende cura",
+   "pl": "Venere",
+   "cu": "accudire",
+   "lead": "La tua casa è un rifugio per gli altri. Il 6 è il numero di Venere: bellezza, casa, affetto. Sai prenderti cura degli altri come poche persone. E la domanda che ti ha portata fin qui è un’altra: chi si prende cura di te?",
+   "fue": [
+    "Fai sentire chiunque a casa sua",
+    "Hai buon gusto anche con poco",
+    "Non abbandoni i tuoi cari"
+   ],
+   "som": [
+    "Ti metti in mezzo senza che te l’abbiano chiesto, con amore",
+    "Ti dimentichi di te",
+    "Tieni il conto di quello che hai dato"
+   ],
+   "din": "Il denaro arriva per la casa e se ne va per gli altri. Il 6 dà prima di contare. La tua regola: prima metti da parte la tua quota, anche piccola, e poi dividi il resto.",
+   "amo": "Ami prendendoti cura, e a volte la cura diventa controllo. Chiedi: «vuoi che ti aiuti o che ti ascolti?». Questa frase cambia una famiglia.",
+   "tra": "Brilli dove ci sono persone da accogliere o cose da rendere belle. Attenta a non essere sempre quella che resta fino a tardi.",
+   "des": "Ti riposi quando la casa è in silenzio. Tieni mezz’ora solo per te e avvisa che non sei disponibile.",
+   "con": "Questa settimana fai una cosa bella per te, che non serva a nessun altro.",
+   "fra": "Mi prendo cura di me con lo stesso amore che do agli altri.",
+   "nom": "Il tuo nome completo suona caldo. La gente si avvicina quando ha bisogno di conforto.",
+   "lla": "Quando ti chiamano, il tuo nome sa di famiglia. È adatto per riunire tutti e per chiedere scusa.",
+   "dia": "Il giorno in cui sei nata ti ha dato senso di responsabilità. Hai imparato presto a farti carico delle cose. Non tutto quello che porti è tuo.",
+   "fal": "Nel tuo nome manca il 6. Fai fatica a ricevere attenzioni senza ricambiare subito. Esercizio: quando ti offrono qualcosa, di’ «grazie» e nient’altro.",
+   "anio": "Anno di casa e di affetti. Decisioni di famiglia, lavori in casa, impegni. Metti i tuoi limiti per iscritto, anche su un foglio solo tuo.",
+   "acc": [
+    "Prenditi cura",
+    "Un giorno per le cose di casa: pagamenti di famiglia, impegni, accordi. Si firma solo dopo aver letto tutto fino in fondo.",
+    "Che cosa pago anche per gli altri?"
+   ]
+  },
+  "7": {
+   "ti": "Quella che vede oltre",
+   "pl": "Ketu",
+   "cu": "capire",
+   "lead": "Non ti accontenti della prima risposta. Il 7 è il numero di Ketu, quello dell’invisibile: cerca che cosa c’è dietro. Fin da bambina hai saputo delle cose senza sapere come. Hai bisogno di silenzio come altri hanno bisogno di compagnia.",
+   "fue": [
+    "Noti il dettaglio che nessuno ha visto",
+    "Pensi prima di parlare",
+    "Non te la danno a bere facilmente"
+   ],
+   "som": [
+    "Ti isoli quando hai più bisogno di qualcuno",
+    "Diffidi delle cose belle",
+    "Di notte rimugini sempre sulle stesse cose"
+   ],
+   "din": "Il denaro non è il tuo argomento preferito, e per questo ti finisce in disordine. Il 7 confida che si sistemerà. La tua regola: una volta a settimana guarda la cifra reale, senza giudicarla.",
+   "amo": "Ami in profondità e lo mostri poco. L’altra persona tira a indovinare, e indovina male. Racconta che cosa ti succede mentre ti succede, non tre settimane dopo.",
+   "tra": "Rendi quando ti lasciano concentrare. Fare ricerche, controllare, studiare, fare un lavoro di precisione. Le riunioni lunghe ti svuotano.",
+   "des": "Il tuo riposo è stare da sola senza sensi di colpa. Avvisa: «ho bisogno di un po’ di tempo», e poi torna. Così eviti metà dei litigi.",
+   "con": "Racconta a una persona di fiducia qualcosa a cui stai pensando da sola.",
+   "fra": "Mi fido di quello che vedo e anche di quello che sento.",
+   "nom": "Il tuo nome completo suona misterioso. Ti rispettano, e a volte non osano avvicinarsi.",
+   "lla": "Quando ti chiamano, il tuo nome chiede una pausa. È adatto per farti ascoltare; sorridi quando ti presenti e lo addolcirai.",
+   "dia": "Il giorno in cui sei nata ti ha dato uno sguardo tutto tuo. Annota i sogni e le intuizioni: in un mese vedrai un filo.",
+   "fal": "Nel tuo nome manca il 7. Fai fatica a stare ferma in compagnia di te stessa. Esercizio: cinque minuti al giorno senza telefono, senza musica e senza niente da fare.",
+   "anio": "Anno di pausa e di revisione. Studia, riposa, ricontrolla le carte. Non forzare quello che non viene: quest’anno mostra, il prossimo raccoglie.",
+   "acc": [
+    "Verifica",
+    "Un giorno tranquillo: leggere le clausole in piccolo, raccogliere informazioni, non avere fretta. Puoi finirlo anche senza decidere niente.",
+    "Quale dettaglio mi manca?"
+   ]
+  },
+  "8": {
+   "ti": "Quella che regge il potere",
+   "pl": "Saturno",
+   "cu": "realizzare",
+   "lead": "La tua vita non è stata facile, e lo sai. L’8 è il numero di Saturno, quello che prima chiede fatica e poi ripaga. È anche il numero dell’abbondanza. Sono vere tutte e due le cose: quello che altri ricevono di colpo, tu lo costruisci mattone su mattone, e non crolla.",
+   "fue": [
+    "Sopporti quello che altri non sopportano",
+    "Sai comandare quando serve",
+    "Hai fiuto per quello che vale"
+   ],
+   "som": [
+    "Fai fatica ad allentare la presa",
+    "Misuri il tuo valore da quello che hai ottenuto",
+    "Ti tieni dentro vecchi debiti"
+   ],
+   "din": "Il denaro è il tuo grande maestro. Compare quando ti fai rispettare, e si blocca quando accetti di meno per paura di perdere. La tua regola: prima di dire sì a un prezzo, di’ «ci penso e ti rispondo domani».",
+   "amo": "Proteggi molto e mostri poco quello che ti fa male. L’altra persona crede che tu non abbia bisogno di lei. Dille che non è così. In famiglia porti storie cominciate prima di te.",
+   "tra": "Puoi dirigere. Forse lo fai già, senza il titolo né lo stipendio. Metti per iscritto tutto quello di cui ti occupi: ti servirà per trattare.",
+   "des": "Ti fermi quando il corpo ti frena. Gioca d’anticipo: un pomeriggio a settimana senza niente di utile da fare.",
+   "con": "Fai una lista di tre vecchi debiti, di soldi o di parole. Scegli il più piccolo e chiudilo.",
+   "fra": "Ricevo quello che il mio lavoro vale.",
+   "nom": "Il tuo nome completo suona autorevole. Ti parlano con rispetto, e a volte con un po’ di timore.",
+   "lla": "Quando ti chiamano, il tuo nome ha peso. È adatto per trattare e per reclamare; a casa, abbassa un po’ il tono.",
+   "dia": "Il giorno in cui sei nata ti ha dato una maturità precoce. Sei cresciuta in fretta. Fai spazio ai giochi che non hai potuto fare.",
+   "fal": "Nel tuo nome manca l’8. Ti vergogni a parlare di soldi. Esercizio: una volta a settimana di’ una cifra ad alta voce: quanto guadagni, quanto chiedi o quanto vuoi.",
+   "anio": "Anno di raccolto e di conti chiari. Si vede il risultato di quello che hai fatto. Negozia, metti in ordine i debiti e fatti dare quello che ti devono.",
+   "acc": [
+    "Pianifica",
+    "Un giorno per le cifre: il bilancio di casa, l’obiettivo del mese prossimo, una trattativa. Siediti davanti agli importi reali.",
+    "Quanto entra, quanto esce e che cosa resta?"
+   ]
+  },
+  "9": {
+   "ti": "Quella che chiude i cicli",
+   "pl": "Marte",
+   "cu": "lasciar andare",
+   "lead": "Senti il dolore degli altri come se fosse tuo. Il 9 è il numero di Marte: coraggio, dedizione, fine di un ciclo. Hai aiutato tante persone che non fanno più parte della tua vita. Il tuo compito è difficile e bellissimo: imparare a finire bene le cose.",
+   "fue": [
+    "Dai senza calcolare",
+    "Difendi chi non può difendersi",
+    "Capisci persone molto diverse tra loro"
+   ],
+   "som": [
+    "Resti dove è già finita",
+    "L’ingiustizia ti accende, e dopo te ne penti",
+    "Prometti il tuo tempo a tutti"
+   ],
+   "din": "Il denaro ti arriva e passa oltre, verso qualcuno che ne aveva più bisogno. Il 9 lascia andare, anche quello che serviva. La tua regola: aiuta con una cifra fissa al mese. Quando è finita, è finita.",
+   "amo": "Ami in grande e fai fatica a chiudere. C’è una conversazione o una storia che è ancora aperta. Non sempre bisogna tornarci: a volte basta scriverla e metterla via.",
+   "tra": "Hai bisogno che il tuo lavoro serva a qualcuno. Se è solo per lo stipendio, ti svuoti. Cerca chi aiuti con quello che fai.",
+   "des": "Il tuo riposo è lasciar andare. A fine giornata scrivi su un foglio quello che non hai risolto e lascialo lì fino a domani.",
+   "con": "Scegli una cosa che è già finita e dalle una chiusura visibile: restituisci, archivia, saluta.",
+   "fra": "Ringrazio per quello che è stato e apro le mani.",
+   "nom": "Il tuo nome completo suona generoso. Ti chiedono favori prima ancora di salutarti.",
+   "lla": "Quando ti chiamano, il tuo nome commuove. È adatto per chiedere a favore degli altri; allenati a chiedere anche per te.",
+   "dia": "Il giorno in cui sei nata ti ha dato coraggio. Lo usi per gli altri. Una volta al mese usalo per te.",
+   "fal": "Nel tuo nome manca il 9. Fai fatica a dire addio e a buttare via le cose. Esercizio: regala un oggetto a settimana per un mese.",
+   "anio": "Anno di chiusura. Finisci, lascia andare, fai spazio. Non cominciare niente di grande fino all’ultimo trimestre: prima svuota la casa.",
+   "acc": [
+    "Concludi",
+    "Un giorno per finire: chiudere un vecchio conto, consegnare quello che hai promesso, salutare quello che non ti serve più.",
+    "Che cosa posso concludere oggi?"
+   ]
+  }
+ },
+ "bl": {
+  "8": {
+   "t": "Il nodo dell’8",
+   "s": "Blocco karmico",
+   "zona": "quello che ti trascini dietro",
+   "que": "L’8 racconta quello che viene da lontano: debiti, sensi di colpa, promesse, storie di famiglia. Quando è fuori posto lo senti come un peso, e non sai da dove arriva. Lavori, vai avanti, e qualcosa ti riporta allo stesso punto.",
+   "vacio": "Nel tuo nome non c’è nessuna lettera con valore 8. È un nodo per mancanza: non hai imparato a reclamare quello che è tuo. Cedi, regali il tuo lavoro, dici «non è niente». Il peso non si vede, perché lo porti in silenzio.",
+   "justo": "Nel tuo nome l’8 compare {c}. È un nodo lento: c’è, ma non comanda. Si stringe in certi periodi, quando un vecchio debito e una preoccupazione nuova arrivano insieme.",
+   "cargado": "Nel tuo nome l’8 compare {c}, più del solito. È un nodo per eccesso: ti sei fatta carico di troppo. Risolvi le cose di tutti, e le tue restano per dopo.",
+   "vida": [
+    "Paghi qualcosa che non toccava a te",
+    "Fai fatica a farti pagare o a reclamare",
+    "Ripeti una frase dei tuoi genitori sui soldi",
+    "Ti riposi con i sensi di colpa"
+   ],
+   "preg": [
+    "Quale debito, di soldi o di parola, mi porto ancora dietro?",
+    "Da chi ho imparato a sopportare così?",
+    "Che cosa succederebbe se questa settimana non lo risolvessi io?"
+   ],
+   "ejer": "Dividi un foglio in due. A sinistra, «questo è mio». A destra, «questo no». Annota cinque pesi della tua vita, uno per uno, dalla parte giusta. Piega il foglio a metà e taglia. Conserva solo la tua metà."
+  },
+  "5": {
+   "t": "Il nodo del 5",
+   "s": "Difficoltà con il denaro",
+   "zona": "il tuo denaro",
+   "que": "Il 5 è movimento. Quando è al suo posto, fa circolare il denaro. Quando è fuori posto, lo fa entrare da una porta e uscire da un’altra. Non è che non arrivi: è che non resta.",
+   "vacio": "Nel tuo nome non c’è nessuna lettera con valore 5. È un nodo per mancanza: il denaro ti fa paura o ti annoia, e lo guardi poco. Gli imprevisti ti trovano senza margine.",
+   "justo": "Nel tuo nome il 5 compare {c}. È un nodo lento: sai gestirti, e ogni tanto una spesa d’impulso ti scombina il mese.",
+   "cargado": "Nel tuo nome il 5 compare {c}, più del solito. È un nodo per eccesso: tutto si muove troppo in fretta. Entra, esce, e a fine mese non sai dove sia finito.",
+   "vida": [
+    "Le spese arrivano tutte insieme",
+    "Compri qualcosa dopo una brutta giornata",
+    "Eviti di guardare il conto",
+    "Quello che avevi risparmiato tappa un buco"
+   ],
+   "preg": [
+    "Che cosa sento un attimo prima di aprire il conto in banca?",
+    "Dove sono finiti gli ultimi soldi arrivati in più?",
+    "Quale spesa faccio per non sentire qualcosa?"
+   ],
+   "ejer": "Per sette giorni annota ogni spesa sul momento, con una parola accanto: bisogno, piacere o cerotto. Il settimo giorno conta i cerotti. Non giudicarli. Scegline uno solo da cambiare."
+  },
+  "1": {
+   "t": "Il nodo dell’1",
+   "s": "Mancanza di fiducia in te",
+   "zona": "la fiducia in te",
+   "que": "L’1 è la tua voce. Quando è al suo posto, dice «posso» e «voglio». Quando è fuori posto, chiede permesso, aspetta il momento perfetto e si fa piccolo proprio quando si apre una porta.",
+   "vacio": "Nel tuo nome non c’è nessuna lettera con valore 1. È un nodo per mancanza: conosci a memoria i bisogni degli altri, e fai fatica a dire che cosa vuoi tu.",
+   "justo": "Nel tuo nome l’1 compare {c}. È un nodo lento: hai sicurezza quando difendi gli altri, e la perdi quando si tratta di te.",
+   "cargado": "Nel tuo nome l’1 compare {c}, più del solito. È un nodo per eccesso: da fuori sembri sicura, e così nessuno si accorge di quando hai un dubbio. Te la cavi da sola.",
+   "vida": [
+    "Prepari un messaggio e non lo mandi",
+    "Dici «non importa» quando importa",
+    "Aspetti di sentirti pronta",
+    "Ti confronti con gli altri e ci perdi"
+   ],
+   "preg": [
+    "Che cosa farei se nessuno avesse niente da dire?",
+    "Chi mi ha insegnato a non disturbare?",
+    "Che cosa so già fare e non dico?"
+   ],
+   "ejer": "Mettiti davanti allo specchio e di’ il tuo nome completo ad alta voce, tre volte, ogni volta un po’ più lentamente. Poi completa: «Io, [il tuo nome], voglio…». Una cosa sola. Scrivila e lasciala dove la vedrai al mattino."
+  }
+ },
+ "ma": {
+  "11": {
+   "t": "L’11, la porta dell’intuizione",
+   "lead": "Il tuo numero maestro è l’11. Sono due 1, uno accanto all’altro, come due colonne con una porta in mezzo. È la chiave di chi sa le cose prima di poterle spiegare.",
+   "abre": "L’11 restituisce la voce all’1, toglie la fretta al 5 e mostra all’8 quale parte del peso non è tua. Lavora con la chiarezza: all’improvviso vedi quello che avevi davanti.",
+   "hoja": "Scrivi i due 1 ben dritti, con un po’ d’aria in mezzo. Quello spazio è la porta. Non unirli e non sottolinearli.",
+   "pedir": [
+    "Chiarezza per una decisione che rimandi",
+    "Riconoscere chi ti conviene ascoltare",
+    "Fidarti della tua prima impressione"
+   ],
+   "dia": "Fai attenzione alle 11 del mattino e alle 11 di sera. Fermati un minuto e chiediti: che cosa so già?",
+   "fra": "Conosco già il prossimo passo. Oggi ho il coraggio di guardarlo."
+  },
+  "22": {
+   "t": "Il 22, la porta della costruttrice",
+   "lead": "Il tuo numero maestro è il 22. Sono due 2 che si sostengono, e insieme danno 4, il numero delle fondamenta. È la chiave di chi trasforma un’idea in qualcosa che si può toccare.",
+   "abre": "Il 22 dà al 5 degli argini perché il denaro resti, dà all’1 un piano al posto di un dubbio e trasforma il peso dell’8 in una base solida. Lavora a passi: uno, poi un altro.",
+   "hoja": "Appoggia le due cifre su una stessa linea immaginaria, alla stessa altezza, come due fondamenta. Scrivile grandi e con calma.",
+   "pedir": [
+    "Finire qualcosa che hai cominciato",
+    "Ordine nei tuoi conti",
+    "Persone che costruiscano con te"
+   ],
+   "dia": "Scegli un compito di 22 minuti al giorno. Metti il timer, comincia e fermati quando suona, anche se non hai finito.",
+   "fra": "Costruisco un passo al giorno, e non crolla."
+  },
+  "33": {
+   "t": "Il 33, la porta del cuore",
+   "lead": "Il tuo numero maestro è il 33. Sono due 3, la parola ripetuta, e insieme danno 6, il numero della casa. È la chiave di chi porta pace in tutto quello che tocca, e non si è ancora messa nella lista.",
+   "abre": "Il 33 ricorda all’1 che la tua voce conta anche a casa, insegna al 5 a spendere per te senza sensi di colpa e ammorbidisce l’8, perché certi pesi se ne vanno solo quando li chiami per nome. Lavora attraverso i legami.",
+   "hoja": "Disegna le curve rotonde e chiudile con dolcezza. Se il segno viene un po’ tremante, va bene così. Non ripassarlo.",
+   "pedir": [
+    "Pace con qualcuno della famiglia",
+    "Ricevere senza sentirti in debito",
+    "Le parole giuste per una conversazione in sospeso"
+   ],
+   "dia": "Una volta al giorno di’ a qualcuno una cosa bella che hai pensato e non hai detto. Un giorno a settimana dilla a te.",
+   "fra": "Quello che do è anche per me."
+  },
+  "44": {
+   "t": "Il 44, la porta della forza serena",
+   "lead": "Il tuo numero maestro è il 44. Sono due 4, quattro pareti solide, e insieme danno 8: lo stesso numero che ti pesava, adesso al suo posto. È la chiave di chi ha già sopportato molto e vuole che dia i suoi frutti.",
+   "abre": "Il 44 lavora direttamente sull’8: mette in ordine quello che ti trascini dietro, finché non riesci a sollevarlo. Al 5 mette dei limiti chiari, e all’1 dimostra con i fatti che ce la fai. È lento ed è solido.",
+   "hoja": "Traccia le linee dritte e gli angoli ben marcati. Fai quattro respiri prima di cominciare a scrivere.",
+   "pedir": [
+    "Che il tuo lavoro venga riconosciuto",
+    "Chiudere un vecchio debito",
+    "Riposare senza che crolli tutto"
+   ],
+   "dia": "Ogni mattina scegli le quattro cose della giornata. Quattro, non dieci. Il resto aspetta.",
+   "fra": "Quello che ho fatto mi sostiene. Adesso posso riposarci sopra."
+  },
+  "88": {
+   "t": "L’88, la porta dell’abbondanza",
+   "lead": "Il tuo numero maestro è l’88. Sono due 8, due circuiti che non si interrompono: quello che esce, torna. È la chiave di chi deve imparare a ricevere tanto quanto dà.",
+   "abre": "L’88 prende l’8 che ti bloccava e lo mette in coppia, in equilibrio: dare e ricevere. Insegna al 5 a tornare a casa, e all’1 a dire un prezzo senza abbassare lo sguardo. Lavora sullo scambio.",
+   "hoja": "Traccia ogni 8 in un solo gesto, senza staccare la penna. La linea deve chiudersi dove è cominciata. Se non si chiude, prendi un altro foglio.",
+   "pedir": [
+    "Farti pagare quello che vale il tuo lavoro",
+    "Che torni qualcosa che hai prestato",
+    "Ricevere aiuto senza vergogna"
+   ],
+   "dia": "Ogni volta che paghi qualcosa, di’ dentro di te «esce e torna». Ogni volta che ricevi, di’ «grazie» e nient’altro.",
+   "fra": "Do e ricevo nella stessa misura."
+  }
+ },
+ "sem": [
+  [
+   "domenica",
+   "il Sole",
+   "Sei nata nel giorno del Sole. Si nota quando entri in un posto, anche quando vorresti passare inosservata. Il tuo giorno per farti vedere e per chiedere è la domenica."
+  ],
+  [
+   "lunedì",
+   "la Luna",
+   "Sei nata nel giorno della Luna. Il tuo umore ha le sue maree, e non è un difetto: è il tuo orologio. Il tuo giorno per ascoltare e per avvicinarti è il lunedì."
+  ],
+  [
+   "martedì",
+   "Marte",
+   "Sei nata nel giorno di Marte. Hai coraggio da vendere e poca pazienza. Il tuo giorno per affrontare quello che eviti è il martedì."
+  ],
+  [
+   "mercoledì",
+   "Mercurio",
+   "Sei nata nel giorno di Mercurio. La tua testa collega in fretta, e anche la tua parola. Il tuo giorno per telefonare, scrivere e trattare è il mercoledì."
+  ],
+  [
+   "giovedì",
+   "Giove",
+   "Sei nata nel giorno di Giove, il maestro. La gente ti chiede consiglio. Il tuo giorno per imparare, insegnare e chiedere un aumento è il giovedì."
+  ],
+  [
+   "venerdì",
+   "Venere",
+   "Sei nata nel giorno di Venere. Cerchi l’armonia e la bellezza in quello che fai. Il tuo giorno per fare pace e per concederti un piacere è il venerdì."
+  ],
+  [
+   "sabato",
+   "Saturno",
+   "Sei nata nel giorno di Saturno. Hai imparato presto che le cose costano fatica. Il tuo giorno per mettere in ordine, chiudere e pianificare è il sabato."
+  ]
+ ],
+ "rel": {
+  "igual": "La tua data e il tuo nome danno lo stesso numero: {a}. Succede di rado. Quello che sei dentro e quello che mostri vanno nella stessa direzione: {ca}. Questo ti dà molta forza, e ti lascia anche senza contrappeso. Quando esageri, cerca qualcuno che ti freni con affetto.",
+  "familia": "La tua data dà {a} e il tuo nome dà {b}. Sono numeri della stessa famiglia: si capiscono senza sforzo. La tua data ti chiede di {ca} e il tuo nome sa {cb}. Quando fai le due cose nella stessa settimana, senti che tutto scorre. Quando ne fai una sola, ti manca qualcosa e non sai che cosa.",
+  "distinta": "La tua data dà {a} e il tuo nome dà {b}. Sono di famiglie diverse, e la tua tensione di sempre è lì: dentro di te hai bisogno di {ca}, e tutti da te si aspettano altro: {cb}. Non devi scegliere. Dai a ognuno il suo momento: prima {ca}, per te; poi {cb}, per gli altri."
+ },
+ "noc": [
+  {
+   "t": "Prima notte",
+   "s": "Aprire",
+   "in_": "Questa notte apri. Non devi ottenere niente. Devi solo scrivere il tuo numero, dire il mantra e lasciare che il foglio faccia la sua parte.",
+   "pasos": [
+    "Spegni la televisione e metti il telefono in silenzioso. Siediti sul letto o a tavola, con un foglio bianco e una penna.",
+    "Respira tre volte, lentamente. Usa il pulsante della respirazione, se ti aiuta.",
+    "Scrivi il tuo numero maestro, {m}, grande e al centro del foglio. Nient’altro: né il tuo nome, né una richiesta.",
+    "Di’ il mantra a bassa voce, tre volte, guardando il numero: {mantra}.",
+    "Piega il foglio a metà: è per l’8, quello che ti trascini dietro. Piegalo di nuovo: è per il 5, il tuo denaro. Piegalo una terza volta: è per l’1, la fiducia in te.",
+    "Metti il foglio sotto il materasso, all’altezza del petto. Spegni la luce."
+   ],
+   "obs": "Prima di dormire: che cosa voglio lasciar andare?",
+   "man": "Al mattino: la prima cosa che ricordi, anche una sola parola."
+  },
+  {
+   "t": "Seconda notte",
+   "s": "Ascoltare",
+   "in_": "Questa notte non scrivi nessun numero. Il foglio resta dov’è. Il tuo compito è ascoltare.",
+   "pasos": [
+    "Controlla che il foglio sia ancora sotto il materasso. Non aprirlo.",
+    "Sdraiati e appoggia una mano sul petto.",
+    "Respira tre volte, lentamente.",
+    "Di’ il mantra a bassa voce, tre volte: {mantra}.",
+    "Pensa al nodo che ti pesa di più: {nudo}. Non cercare una soluzione. Chiediti soltanto: da quando?",
+    "Spegni la luce con questa domanda."
+   ],
+   "obs": "Prima di dormire: da quando mi pesa?",
+   "man": "Al mattino: è comparsa una persona, un luogo o una data?"
+  },
+  {
+   "t": "Terza notte",
+   "s": "Chiudere",
+   "in_": "È l’ultima notte. Chiudi il nodo e scegli che cosa prende il suo posto.",
+   "pasos": [
+    "Controlla che il foglio sia ancora al suo posto, piegato.",
+    "Sdraiati, una mano sul petto e l’altra sulla pancia.",
+    "Respira tre volte, lentamente.",
+    "Di’ il mantra a bassa voce, tre volte: {mantra}.",
+    "Di’ la tua frase: «{frase}»",
+    "Pensa a una sola cosa che farai in modo diverso questa settimana. Piccola e concreta."
+   ],
+   "obs": "Prima di dormire: che cosa voglio mettere in quel posto?",
+   "man": "Al mattino: togli il foglio da sotto il materasso e continua con la quarta mattina."
+  }
+ ],
+ "cua": {
+  "t": "La quarta mattina",
+  "s": "Che cosa fare con il foglio",
+  "tx": [
+   "Prendi il foglio senza aprirlo e tienilo un momento tra le mani.",
+   "Di’ «grazie, è fatta».",
+   "Scegli che cosa farne: strappalo in piccoli pezzi e buttalo, oppure sotterralo in un vaso. Se preferisci conservarlo, mettilo in un cassetto che usi poco.",
+   "Non bruciarlo in casa.",
+   "Annota in una riga come ti senti oggi. Farai il confronto tra sette giorni."
+  ]
+ },
+ "sie": [
+  {
+   "t": "Guardare",
+   "fra": "Oggi guardo la mia vita com’è, senza litigarci.",
+   "acc": "Annota tre cifre reali: quanto hai, quanto devi e quanto ti devono."
+  },
+  {
+   "t": "Dare un nome",
+   "fra": "Do un nome a quello che mi pesa.",
+   "acc": "Scrivi il nome del tuo nodo principale e dove l’hai sentito ieri."
+  },
+  {
+   "t": "Chiedere",
+   "fra": "Chiedo con chiarezza, senza scusarmi.",
+   "acc": "Manda il messaggio che stai rimandando. Bastano due frasi."
+  },
+  {
+   "t": "Chiudere",
+   "fra": "Quello che è finito è finito.",
+   "acc": "Chiudi una piccola cosa: un abbonamento, un cassetto, una risposta in sospeso."
+  },
+  {
+   "t": "Ricevere",
+   "fra": "Dico grazie e non lo sminuisco.",
+   "acc": "Oggi accetta un complimento, un aiuto o un caffè senza ricambiare subito."
+  },
+  {
+   "t": "Mettere in ordine",
+   "fra": "Ogni cosa al suo posto, a cominciare da me.",
+   "acc": "Venti minuti con le tue carte o con i tuoi conti. Metti il timer."
+  },
+  {
+   "t": "Scegliere",
+   "fra": "Scelgo che cosa mi accompagna da qui in avanti.",
+   "acc": "Rileggi quello che hai scritto nelle tre notti. Sottolinea una frase e lasciala in vista."
+  }
+ ],
+ "fir": [
+  [
+   "La tua firma scende verso la fine?",
+   "Traccia una linea dritta su un foglio e firma appoggiandoti sopra, finché non ti viene dritta o appena verso l’alto."
+  ],
+  [
+   "C’è una linea che taglia il tuo nome?",
+   "Porta quella linea sotto il nome, come un appoggio, oppure toglila."
+  ],
+  [
+   "Si legge almeno la tua iniziale?",
+   "Fai la prima lettera chiara. È la porta del tuo nome."
+  ],
+  [
+   "Firmi molto più piccolo di come scrivi?",
+   "Ingrandisci la firma finché non ha la dimensione della tua scrittura normale."
+  ],
+  [
+   "Manca il tuo nome e c’è solo il cognome?",
+   "Aggiungi almeno la tua iniziale. Il nome è la parte solo tua."
+  ],
+  [
+   "La prima lettera è più piccola delle altre?",
+   "Falla un po’ più alta del resto."
+  ],
+  [
+   "Il tratto si interrompe in più pezzi?",
+   "Allenati a farla in uno o due tratti, senza fretta."
+  ],
+  [
+   "L’ultima lettera resta aperta o cade?",
+   "Finisci con un breve tratto verso l’alto o in avanti."
+  ],
+  [
+   "Cambia ogni volta che firmi?",
+   "Scegli una versione e ripetila venti volte su un foglio."
+  ],
+  [
+   "Premi così tanto che resta il segno sul foglio sotto?",
+   "Rilassa la mano e lascia uscire l’aria mentre firmi."
+  ]
+ ],
+ "pra": [
+  "Scrivi il tuo nome completo dieci volte, lentamente, e guarda quale lettera ti viene sempre di fretta.",
+  "Scegli dalla lista la correzione che ti è piaciuta di più e provala venti volte.",
+  "Di’ il tuo nome completo ad alta voce, tre volte, davanti allo specchio.",
+  "Firma dieci volte tenendo gli occhi sulla prima lettera.",
+  "Oggi presentati con il nome che hai scelto, senza accorciarlo.",
+  "Prova la tua nuova firma su tre fogli senza importanza: una lista, un biglietto, una busta.",
+  "Confronta la firma del giorno 1 con quella di oggi. Tieni quella che ti fa raddrizzare la schiena."
+ ],
+ "faq": [
+  {
+   "q": "Mi esce un numero maestro diverso da quello del test",
+   "a": "Controlla che il nome sia scritto come nel test: con gli stessi cognomi e gli stessi secondi nomi. Una sola lettera cambia la somma. Controlla anche il giorno e l’anno. Puoi correggere in «Altro», poi «I miei dati»."
+  },
+  {
+   "q": "Quale nome devo scrivere?",
+   "a": "Il nome completo della tua carta d’identità. Il soprannome e la firma si controllano a parte, in «La revisione del tuo nome»."
+  },
+  {
+   "q": "Mi sono sposata e uso un altro cognome",
+   "a": "Usa il nome con cui hai fatto il test. Poi prova l’altro in «La revisione del tuo nome» e guarda che cosa cambia. Sono tuoi tutti e due: quello di nascita racconta da dove vieni, e quello che usi adesso come ti presenti."
+  },
+  {
+   "q": "Ho sbagliato a scrivere il numero",
+   "a": "Prendi un foglio nuovo e ricomincia quella notte. Non è un problema."
+  },
+  {
+   "q": "Ho saltato una notte",
+   "a": "Continua la notte seguente da dove eri rimasta. Se sono passati più di tre giorni, conviene tornare alla prima notte con un foglio nuovo."
+  },
+  {
+   "q": "Posso farlo se dormo con qualcuno?",
+   "a": "Sì. Metti il foglio dalla tua parte del letto. Non serve raccontarlo."
+  },
+  {
+   "q": "Il mio letto non ha un materasso che posso sollevare",
+   "a": "Metti il foglio dentro la federa del cuscino, oppure sotto il letto, all’altezza del petto."
+  },
+  {
+   "q": "Devo pronunciare il mantra alla perfezione?",
+   "a": "No. Dillo piano, a bassa voce, com’è scritto nella guida. Quello che conta è dargli la tua attenzione."
+  },
+  {
+   "q": "Posso dirlo se ho un’altra religione?",
+   "a": "Il mantra è un saluto tradizionale dell’India a Ganesha, colui che apre le strade. Se preferisci non usarlo, sostituiscilo con la tua frase personale o con una tua preghiera."
+  },
+  {
+   "q": "Quando posso ripetere il rituale?",
+   "a": "Quando hai finito i 7 giorni. Molte persone lo ripetono all’inizio di una nuova fase o nel loro giorno forte."
+  },
+  {
+   "q": "Che cos’è un giorno forte?",
+   "a": "Un giorno il cui numero coincide con il tuo numero del destino. Serve a scegliere quando fare una cosa che hai già deciso. Anche in un giorno forte, prima di firmare si legge tutto."
+  },
+  {
+   "q": "E se non sento niente?",
+   "a": "È comune nei primi giorni. Continua con i 7 giorni e prendi nota. Se alla fine senti che non fa per te, hai 30 giorni di garanzia dall’acquisto."
+  },
+  {
+   "q": "Le mie note si cancellano?",
+   "a": "Vengono salvate su questo telefono e in questo browser. I tuoi numeri si possono ricalcolare con il nome e la data; le tue note no. Per non perderle, salva la tua lettura in PDF."
+  },
+  {
+   "q": "Come salvo l’app sul telefono?",
+   "a": "iPhone: aprila in Safari, tocca Condividi e poi «Aggiungi alla schermata Home». Android: aprila in Chrome, tocca i tre puntini e poi «Aggiungi a schermata Home»."
+  },
+  {
+   "q": "Ho comprato un extra, dov’è?",
+   "a": "Ti arriva via email, all’indirizzo dell’acquisto. Guarda anche in Promozioni e in Spam. Se non lo trovi, rispondi all’email del tuo acquisto."
+  },
+  {
+   "q": "Ho un’altra domanda",
+   "a": "Rispondi all’email del tuo acquisto e raccontaci che cosa succede."
+  }
+ ],
+ "ups": [
+  {
+   "t": "Il quaderno di mio padre: 21 rituali dei numeri",
+   "s": "Un rituale al giorno, dopo le 3 notti",
+   "intro": "Il rituale delle tre notti apre. Ma un’abitudine di anni torna il quarto giorno. Questo quaderno continua per altri 21 giorni, con un breve rituale al giorno.",
+   "ben": [
+    "21 rituali, uno al giorno, con quello che hai già in casa",
+    "L’ora e il luogo di ognuno",
+    "Il segno da osservare e uno spazio per scrivere",
+    "Il rituale settimanale per continuare dopo il giorno 21"
+   ]
+  },
+  {
+   "t": "I numeri delle persone care",
+   "s": "Il tuo partner, i tuoi figli, i tuoi genitori",
+   "intro": "I tuoi numeri li conosci già. Con questo quaderno calcoli quelli delle persone a cui vuoi bene e vedi che cosa succede tra voi.",
+   "ben": [
+    "Schede di calcolo per 8 persone",
+    "9 profili: in coppia, come figlio e come genitore",
+    "45 combinazioni: che cosa funziona e dove ci si blocca",
+    "10 frasi per tornare a parlarsi"
+   ]
+  },
+  {
+   "t": "Taglia il legame familiare",
+   "s": "Quello che passa di generazione in generazione",
+   "intro": "Ci sono cose che non hai scelto: le hai ricevute in casa. Questa guida ti aiuta a trovare il numero che si ripete nella tua famiglia e a mettergli fine.",
+   "ben": [
+    "L’albero dei numeri di 3 generazioni",
+    "I 9 schemi e che cosa fare di diverso",
+    "Il rituale del filo, passo dopo passo",
+    "La lettera di chiusura e la benedizione per i tuoi figli e nipoti"
+   ]
+  },
+  {
+   "t": "I tuoi 90 giorni: il diario dei segni",
+   "s": "11:11, 222, 777, 888…",
+   "intro": "Dopo il rituale cominci a fare attenzione. Questo diario ti accompagna per 90 giorni, così vedi che cosa è cambiato.",
+   "ben": [
+    "Il dizionario dei numeri che si ripetono",
+    "90 giorni guidati: una domanda e un’azione",
+    "Il test delle 5 domande: segno o coincidenza",
+    "4 pause per guardare indietro: giorni 7, 30, 60 e 90"
+   ]
+  }
+ ]
+}

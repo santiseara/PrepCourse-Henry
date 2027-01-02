@@ -1,3 +1,6 @@
+## 2027-01-02 — Numerología India IT y PL: quiz, VSL, tienda y app
+- Creadas `WIKI/numerologia-india-it.md` y `WIKI/numerologia-india-pl.md`; actualizados index y `app-de-entrega-area-impul`. Guiones, quizzes y scripts en OUTPUTS. Sin anuncios, a pedido de Santiago. RAW: nada procesado.
+
 ## 2027-01-01 — Numerología India HR y NL: quiz, VSL, tienda y app
 - Creadas `WIKI/numerologia-india-hr.md` y `WIKI/numerologia-india-nl.md`; actualizados index y `app-de-entrega-area-impul`. Guiones, quizzes, descripciones de ads y scripts en OUTPUTS. RAW: nada procesado.
 

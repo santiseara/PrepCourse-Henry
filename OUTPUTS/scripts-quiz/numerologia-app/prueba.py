@@ -5,10 +5,10 @@ from PIL import Image
 L=sys.argv[1];H=os.path.dirname(os.path.abspath(__file__));U=sys.argv[2] if len(sys.argv)>2 else 'file://'+H+f'/out/{L}-local.html'
 OUT=os.environ.get('CAP','/tmp')+'/'+L;os.makedirs(OUT,exist_ok=True)
 c=C(9470+random.randint(0,400));c.go(U,2.5)
-J=lambda x:c.js(x);NOM={'es':'María Laura Fernández','fr':'Hélène Lefèvre','da':'Søren Kjær Åberg','he':'רחל כהן לוי','hr':'Željka Đurđević Šarić','nl':'Anneke van den Berg'}[L]
+J=lambda x:c.js(x);NOM={'es':'María Laura Fernández','fr':'Hélène Lefèvre','da':'Søren Kjær Åberg','he':'רחל כהן לוי','hr':'Željka Đurđević Šarić','nl':'Anneke van den Berg','it':'Niccolò D’Angelo Di Stefano','pl':'Łucja Żółć-Świątek'}[L]
 if L!='es':
     q=open(os.path.expanduser(f'~/Desktop/numerologia-{L}/landing/index.html')).read();a=q.index('var RIN = ');rin=q[a:q.index('})();',a)+5];J(rin.replace('var RIN','window.RIN'))
-    ns=json.dumps([NOM,'Anne-Sophie d’Œuvre','Mette Østergård Bæk','דנה שם טוב','Jean Paul Martin','מיכל אברהם','Åse Nygaard','Ljiljana Đokić','Njegoš Džep','Zoë de Vries','IJsbrand van ’t Hoff'])
+    ns=json.dumps([NOM,'Anne-Sophie d’Œuvre','Mette Østergård Bæk','דנה שם טוב','Jean Paul Martin','מיכל אברהם','Åse Nygaard','Ljiljana Đokić','Njegoš Džep','Zoë de Vries','Michał Łękawski','Nicolò Lo Bianco','IJsbrand van ’t Hoff'])
     print('cuentas',J('(()=>{let m=0,n=0;const f={};for(const x of '+ns+')for(let i=0;i<400;i++){const d=1+i%28,s=1+i%12,a=1931+i%75,r=__ni.calc(x,d,s,a);n++;if(r.mae!=RIN.maestro(x,d,s,a)||r.des!=RIN.destino(d,s,a).destino||r.s!=RIN.sumaNombre(x)){m++;f[x]=1}}return n+" casos, distintos "+m+" "+Object.keys(f)})()'))
 # formulario vacio, fecha falsa y alta
 c.shot(OUT+'/00.jpg');J("document.querySelector('[data-a=alta]').click()");e1=J("er.textContent")
